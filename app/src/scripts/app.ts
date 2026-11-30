@@ -901,6 +901,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/30-daniel': [
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳：以色列在等什么？', en: "Background · Kings, prophets, and exile" } },
     { id: 'deeper/64-guide-daniel', reason: { zh: '读深一点 · 逐卷导读：但以理书', en: "Going deeper · Book guide: Daniel" } },
+    { id: 'curious/33-esther', reason: { zh: '接着读 · 以斯帖：没有提到神名字的书', en: "Next · Esther: the book that never names God" } },
   ],
   'seeking/28-is-faith-wishful-thinking': [
     { id: 'seeking/03-does-god-exist', reason: { zh: '想查证 · 有神吗？可以从哪里开始想这个问题', en: "Checking the evidence · Does God exist? Where to start thinking about it" } },
@@ -983,6 +984,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/113-greek-philosophy-and-the-gospel': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+  ],
+  'curious/33-esther': [
+    { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
+    { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
   ],
 };
 
