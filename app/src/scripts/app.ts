@@ -245,6 +245,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/09-one-god-three-persons', reason: { zh: '相关一课 · 三位一体', en: 'Related lesson · The Trinity' } },
     { id: 'deeper/15-the-reformation', reason: { zh: '接着读 · 宗教改革', en: 'Next · The Reformation' } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Truly God and truly human" } },
+    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '接着读 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Next · The generation after the apostles" } },
   ],
   'deeper/15-the-reformation': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: 'Going deeper · Justification and sanctification' } },
@@ -1044,6 +1045,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/12-grace', reason: { zh: '背景 · 恩典：为什么得救不能靠自己挣？', en: "Background · Grace: why salvation can't be earned" } },
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着想 · “信”是什么意思？', en: "Thinking further · What does it mean to believe?" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son" } },
+  ],
+  'deeper/120-the-apostolic-fathers': [
+    { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Background · The early church and the creeds" } },
+    { id: 'deeper/66-early-christians-under-rome', reason: { zh: '接着读 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Next · Early Christians in the Roman Empire" } },
+    { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week" } },
   ],
 };
 
