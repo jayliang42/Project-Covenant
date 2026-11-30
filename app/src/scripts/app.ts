@@ -917,6 +917,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/11-ancient-near-east', reason: { zh: '背景 · 旧约的世界：古代近东背景', en: "Background · The world of the Old Testament" } },
     { id: 'curious/26-the-promised-land', reason: { zh: '相关一课 · 进入应许之地：约书亚、士师和路得', en: "Related lesson · Into the promised land" } },
     { id: 'curious/31-elijah', reason: { zh: '相关一课 · 以利亚：迦密山上的火和微小的声音', en: "Related lesson · Elijah: fire on Mount Carmel and a still small voice" } },
+    { id: 'deeper/109-the-cross-in-the-roman-world', reason: { zh: '接着读 · 十字架在罗马世界里意味着什么', en: "Next · What the cross meant in the Roman world" } },
   ],
   'deeper/106-exile-and-homecoming': [
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '背景 · 出埃及：贯穿全本圣经的救赎图画', en: "Background · The exodus: a picture of redemption" } },
@@ -944,6 +945,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '接着读 · 亚伯拉罕：一个家族和一个应许', en: "Next · Abraham: one family and one promise" } },
     { id: 'deeper/11-ancient-near-east', reason: { zh: '读深一点 · 旧约的世界：古代近东背景', en: "Going deeper · The world of the Old Testament" } },
     { id: 'deeper/21-guide-genesis', reason: { zh: '读深一点 · 逐卷导读：创世记', en: "Going deeper · Book guide: Genesis" } },
+  ],
+  'deeper/109-the-cross-in-the-roman-world': [
+    { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish?" } },
+    { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
+    { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus" } },
   ],
 };
 
