@@ -7,7 +7,7 @@ summary:
   en: "The Chinese word for sin often makes people think of crime. In the Bible, sin means something has gone wrong in our relationship with God. This lesson looks at what sin is and what it leads to."
 unit: invitation
 order: 1
-minutes: 6
+minutes: 9
 status: published
 review: checked
 art: lost-sheep
@@ -52,6 +52,13 @@ further:
   - label: { zh: "词汇表", en: "Glossary" }
     path: Glossary/README.md
     why: { zh: "可以查“罪”“悔改”“称义”等词在圣经里的意思。", en: "Look up what words like sin, repentance, and justification mean in the Bible." }
+sources:
+  - label: { zh: "原罪（大英百科）", en: "Original sin (Encyclopaedia Britannica)" }
+    url: "https://www.britannica.com/topic/original-sin"
+  - label: { zh: "荀子（斯坦福哲学百科）", en: "Xunzi (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/xunzi/"
+  - label: { zh: "孟子（斯坦福哲学百科）", en: "Mencius (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/mencius/"
 ---
 
 ## “罪”这个字 | The word “sin”
@@ -72,6 +79,25 @@ The Hebrew and Greek words most often translated “sin” in the Bible carry th
   **What happens in the heart**: Jesus said evil thoughts, murders, and thefts come “out of the heart” (Matthew 15:19). He also said that anyone who is angry with his brother will face judgment, just as a murderer does (Matthew 5:21–22).
 - **把别的东西放在神的位置上**：钱、成就、别人的认可、甚至家人，都可能成了人活着最看重的东西。圣经把这叫作拜偶像。<br>
   **Putting something else in God's place**: money, success, approval, even family can become what a person lives for most. The Bible calls this idolatry.
+
+## 罪从哪里来 | Where sin came from
+
+创世记说，神“照着自己的形像造人”，又看着一切所造的“都甚好”（创 1:27，31）。罪是后来进入的。创世记 3 章讲人违背神的命令以后，就躲起来。亚当说：“我就害怕；因为我赤身露体，我便藏了”（创 3:10）。保罗说：“罪是从一人入了世界，死又是从罪来的；于是死就临到众人，因为众人都犯了罪”（罗 5:12）。<br>
+Genesis says God “created man in his own image” and saw that everything he had made “was very good” (Genesis 1:27, 31). Sin came in afterwards. Genesis 3 tells how, after disobeying God's command, the man hid. Adam said, “I was afraid, because I was naked; so I hid myself” (Genesis 3:10). Paul writes, “Sin entered into the world through one man, and death through sin; so death passed to all men, because all sinned” (Romans 5:12).
+
+基督教常把这叫作“原罪”：人一生下来就处在罪的影响之下。这个教义在西方主要由奥古斯丁阐发。至于亚当的罪怎样影响后人，不同的教会传统讲法不完全一样；也有基督徒把亚当夏娃的故事读成比喻。各传统都同意的是：罪是普遍的，每个人都需要神的拯救。<br>
+Christians often call this “original sin”: every person is born under sin's influence. In the West the doctrine was developed above all by Augustine. Church traditions explain differently how Adam's sin affects his descendants, and some Christians read the story of Adam and Eve as a figurative account. What the traditions agree on is that sin is universal and everyone needs God's rescue.
+
+亚当的反应也显出罪带来的两种感受：一种是做错事的愧疚，一种是想躲起来的羞耻。新约说耶稣“轻看羞辱，忍受了十字架的苦难”（来 12:2）。福音既处理人的罪责，也处理人的羞耻。<br>
+Adam's response also shows two feelings that sin brings: the guilt of having done wrong, and the shame that makes people want to hide. The New Testament says Jesus “endured the cross, despising its shame” (Hebrews 12:2). The gospel deals with both guilt and shame.
+
+## 人性本善还是本恶？ | Is human nature good or bad?
+
+中国读者会想到孟子和荀子的争论。孟子认为人性善，人心里有恻隐、羞恶、辞让、是非“四端”，好好培养就能成德。荀子写《性恶》篇，说“人之性恶，其善者伪也”。他说的“伪”是人为的努力：人生来好利，顺着本性走就会争夺，所以要靠圣王的礼义和老师的教化来改变本性。两人都认为人人可以成为善人，也都认为需要下功夫。<br>
+Chinese readers will think of the debate between Mencius and Xunzi. Mencius held that human nature is good: the heart has “four beginnings” of compassion, shame, deference, and a sense of right and wrong, which grow into virtue when cultivated. Xunzi wrote a chapter titled “Human Nature Is Bad,” saying, “Human nature is bad; what is good in people is artifice.” By “artifice” he meant deliberate human effort: people are born fond of profit, and following that nature leads to strife, so it must be transformed through the rituals of the sage kings and the teaching of a teacher. Both thinkers held that anyone can become good, and both held that it takes effort.
+
+圣经的看法和两人都有相通的地方，也有不同。和孟子相通的是：人是照神的形像造的，人有尊严，也有良心。和荀子相通的是：人心有一种往坏处去的倾向，“人心比万物都诡诈”（耶 17:9）。保罗也说：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做”（罗 7:19）。不同的地方在出路：圣经说，单靠修身和教化改不了人心，需要神亲自更新。神应许：“我也要赐给你们一个新心，将新灵放在你们里面”（结 36:26）。<br>
+The Bible has points in common with both, and points of difference. With Mencius it shares this: people are made in God's image, and they have dignity and a conscience. With Xunzi it shares this: the human heart leans toward wrong. “The heart is deceitful above all things” (Jeremiah 17:9). Paul also says, “The good which I desire, I don't do; but the evil which I don't desire, that I practice” (Romans 7:19). The difference lies in the way out. The Bible says that self-cultivation and teaching alone cannot change the heart; God himself must renew it. God promises, “I will also give you a new heart, and I will put a new spirit within you” (Ezekiel 36:26).
 
 ## 罪带来什么 | What sin leads to
 

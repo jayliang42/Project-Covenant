@@ -7,7 +7,7 @@ summary:
   en: In Scripture, faith includes knowing, agreeing, and trusting, and it ends in entrusting yourself to Christ.
 unit: invitation
 order: 3
-minutes: 6
+minutes: 9
 status: published
 review: checked
 art: open-hands
@@ -57,6 +57,9 @@ further:
   - label: { zh: "第一步：怎样开始读圣经", en: "First Steps: How to Start" }
     path: Bible_Timeline/First_Steps_Bilingual.md
     why: { zh: "如果你想自己开始读圣经，这份指南给出一条轻松的入门路线。", en: "If you want to start reading Scripture for yourself, this guide offers a gentle starting route." }
+sources:
+  - label: { zh: "什么是得救的信心？（R. C. Sproul，Ligonier）", en: "What is saving faith? (R. C. Sproul, Ligonier)" }
+    url: "https://learn.ligonier.org/articles/what-saving-faith"
 ---
 
 ## “信”不等于闭着眼睛相信 | Faith does not mean believing with your eyes shut
@@ -64,15 +67,34 @@ further:
 日常说话里，有人把“信”理解成：没什么根据，也闭上眼睛强迫自己点头。如果信仰是这样，越认真的人越难信。<br>
 In everyday speech some people take "faith" to mean forcing yourself to agree with no grounds, eyes shut. If that were faith, the more careful a person was, the harder it would be to believe.
 
-新约希腊文里的“信”（*pistis* / *pisteuo*）意思是**信靠、托付、建立忠诚的关系**。传统的基督教教导把它分成三层：<br>
-In New Testament Greek, the word for faith (*pistis* / *pisteuo*) means **trust, entrusting, and a relationship of loyalty**. Classic Christian teaching describes three parts:
+新约希腊文里的“信”（*pistis* / *pisteuo*）意思是**信靠、托付、建立忠诚的关系**。宗教改革时期的神学家把它分成三层，用的是三个拉丁词：<br>
+In New Testament Greek, the word for faith (*pistis* / *pisteuo*) means **trust, entrusting, and a relationship of loyalty**. The Protestant Reformers described three parts, using three Latin words:
 
-1. **知道（Knowledge）**：先听明白福音讲的是什么：神是谁，耶稣是谁，他做了什么。<br>
-   **Knowledge**: First hearing clearly what the gospel says: who God is, who Jesus is, and what he has done.
-2. **认同（Assent）**：在理智和良心上承认这是真的。<br>
-   **Assent**: Accepting in mind and conscience that this is true.
-3. **信靠（Personal Trust）**：把自己的生命托付给这位复活的主。好比你承认一把椅子结实，然后真的坐上去。<br>
-   **Personal trust**: Entrusting your life to this risen Lord. It is like agreeing that a chair is sturdy and then actually sitting in it.
+1. **知道（*notitia*）**：先听明白福音讲的是什么：神是谁，耶稣是谁，他做了什么。<br>
+   **Knowledge** (*notitia*): First hearing clearly what the gospel says: who God is, who Jesus is, and what he has done.
+2. **认同（*assensus*）**：在理智和良心上承认这是真的。<br>
+   **Assent** (*assensus*): Accepting in mind and conscience that this is true.
+3. **信靠（*fiducia*）**：把自己的生命托付给这位复活的主。好比你承认一把椅子结实，然后真的坐上去。<br>
+   **Personal trust** (*fiducia*): Entrusting your life to this risen Lord. It is like agreeing that a chair is sturdy and then actually sitting in it.
+
+只有前两层还不够。雅各说：“你信神只有一位，你信的不错；鬼魔也信，却是战惊”（雅 2:19）。鬼魔知道，也承认，却不信靠神。圣经说的信，要走到第三层。<br>
+The first two parts are not enough on their own. James writes, “You believe that God is one. You do well. The demons also believe, and shudder” (James 2:19). Demons know and admit the truth, but they do not trust God. The faith the Bible speaks of goes on to the third part.
+
+## 信心和证据 | Faith and evidence
+
+圣经没有要人不问根据就信。路加写福音书，是要读者“知道所学之道都是确实的”（路 1:4）。约翰说：“记这些事要叫你们信耶稣是基督，是神的儿子”（约 20:31）。他们把见证写下来，让人可以查考。<br>
+The Bible does not ask people to believe without grounds. Luke wrote his Gospel so that readers “might know the certainty concerning the things in which you were instructed” (Luke 1:4). John says, “These are written, that you may believe that Jesus is the Christ, the Son of God” (John 20:31). They wrote down their testimony so that it could be examined.
+
+信心也不等于一切都已经看见。希伯来书说：“信就是所望之事的实底，是未见之事的确据”（来 11:1）。人在生活里也常这样：我们根据一个人过去的话和行为信任他，再把将来交给他。基督徒的信心，是根据耶稣的生平、死和复活的见证，把将来交托给他。<br>
+Faith also does not mean having seen everything. Hebrews says, “Faith is assurance of things hoped for, proof of things not seen” (Hebrews 11:1). Everyday life works this way too: we trust someone on the basis of their past words and actions, and entrust the future to them. Christian faith trusts Jesus with the future on the basis of the testimony to his life, death, and resurrection.
+
+## 有疑惑还能信吗 | Can you believe while you still have doubts?
+
+有一位父亲求耶稣医治他的孩子。耶稣说，在信的人凡事都能。这位父亲喊着说：“我信！但我信不足，求主帮助”（可 9:24）。耶稣没有责备他，医好了孩子。门徒也求过耶稣：“求主加增我们的信心”（路 17:5）。耶稣回答说，信心哪怕像一粒芥菜种那样小，也能成就大事（路 17:6）。<br>
+A father asked Jesus to heal his child. Jesus said that all things are possible to him who believes. The father cried out, “I believe. Help my unbelief!” (Mark 9:24). Jesus did not rebuke him, and he healed the child. The disciples also asked Jesus, “Increase our faith” (Luke 17:5). Jesus answered that faith as small as a mustard seed can do great things (Luke 17:6).
+
+所以，信心的大小没有信靠的对象重要。一个人可以带着问题来信，在信了以后继续查考、继续发问。疑惑可以带到神面前，也可以和教会里的人一起讨论。<br>
+So the size of faith matters less than the one it trusts. A person can come to faith with questions, and keep examining and asking after believing. Doubts can be brought to God, and talked through with others in the church.
 
 ## 恩典在先 | Grace comes first
 
@@ -84,6 +106,11 @@ This gets the order of the gospel backwards. If people could fix themselves and 
 
 医院是为病人开的，来的人要承认自己需要医治。信心也是这样：伸出空手，接受神白白赐下的赦免和新生命。它不是拿去向神邀功的奖状。<br>
 A hospital is for the sick, and those who come admit they need treatment. Faith is the same: holding out an empty hand to receive the forgiveness and new life God freely gives. It is not a certificate to present to God for credit.
+
+## 信心和行为 | Faith and works
+
+雅各书说：“信心若没有行为就是死的”（雅 2:17）。这和以弗所书说的“不是出于行为”并不冲突。好行为是真实信心长出来的果子。人得救不靠它们。宗教改革的传统常这样概括：人得称为义只是因着信，但这样的信心不会孤零零地存在。一棵活的树会结果子，信靠耶稣的人也会慢慢活出改变。<br>
+James says, “Faith, if it has no works, is dead in itself” (James 2:17). This does not contradict Ephesians, which says salvation is “not of works.” Good works are the fruit that real faith bears. Salvation does not rest on them. The Reformation tradition often summed it up this way: we are justified by faith alone, but such faith is never alone. A living tree bears fruit, and a person who trusts Jesus will gradually live a changed life.
 
 ## 如果你想回应 | If you want to respond
 

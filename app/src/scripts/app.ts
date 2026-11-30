@@ -147,6 +147,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/11-what-is-sin': [
     { id: 'seeking/12-grace', reason: { zh: '接着读 · 恩典', en: 'Next · Grace' } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 犯了错怎么办', en: 'Related lesson · What to do when you fail' } },
+    { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '读深一点 · 人是什么：神的形象、堕落和原罪', en: "Going deeper · Humanity, the fall, and original sin" } },
   ],
   'seeking/12-grace': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣的比喻', en: 'Background · The parables of Jesus' } },
@@ -379,6 +380,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/25-guide-mark': [
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 用四课读完马可福音', en: "Try it · Read Mark in four lessons" } },
     { id: 'seeking/10-four-gospels', reason: { zh: '相关一课 · 为什么有四本福音书', en: "Related lesson · Why four Gospels?" } },
+    { id: 'deeper/69-guide-luke', reason: { zh: '相关一课 · 逐卷导读：路加福音', en: "Related lesson · Book guide: Luke" } },
   ],
   'deeper/26-guide-john': [
     { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
@@ -387,6 +389,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/27-guide-romans': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: "Going deeper · Justification and sanctification" } },
     { id: 'deeper/09-reading-the-letters', reason: { zh: '接着读 · 怎样读书信', en: "Next · Reading the letters" } },
+    { id: 'deeper/68-guide-galatians', reason: { zh: '相关一课 · 逐卷导读：加拉太书', en: "Related lesson · Book guide: Galatians" } },
   ],
   'deeper/28-guide-hebrews': [
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 得救的确据', en: "Related lesson · Assurance of salvation" } },
@@ -509,12 +512,15 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/51-guide-acts': [
     { id: 'curious/14-the-church-begins', reason: { zh: '入门 · 教会的开始', en: "First look · The church begins" } },
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
+    { id: 'deeper/69-guide-luke', reason: { zh: '背景 · 逐卷导读：路加福音', en: "Background · Book guide: Luke" } },
   ],
   'deeper/52-guide-ephesians': [
     { id: 'deeper/09-reading-the-letters', reason: { zh: '相关一课 · 怎样读新约书信', en: "Related lesson · How to read the New Testament letters" } },
+    { id: 'deeper/70-guide-philippians', reason: { zh: '相关一课 · 逐卷导读：腓立比书', en: "Related lesson · Book guide: Philippians" } },
   ],
   'deeper/53-guide-james': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: "Going deeper · Justification and sanctification" } },
+    { id: 'deeper/68-guide-galatians', reason: { zh: '相关一课 · 逐卷导读：加拉太书', en: "Related lesson · Book guide: Galatians" } },
   ],
   'deeper/54-the-attributes-of-god': [
     { id: 'new/09-one-god-three-persons', reason: { zh: '相关一课 · 三位一体', en: "Related lesson · The Trinity" } },
@@ -603,6 +609,25 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/33-recognizing-false-teaching': [
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会怎样用信经分辨真道', en: "Background · How the early church used creeds to discern" } },
     { id: 'new/10-finding-a-church', reason: { zh: '相关一课 · 怎样找一间健康的教会', en: "Related lesson · How to find a healthy church" } },
+  ],
+  'deeper/68-guide-galatians': [
+    { id: 'deeper/27-guide-romans', reason: { zh: '相关一课 · 逐卷导读：罗马书', en: "Related lesson · Book guide: Romans" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: "Going deeper · Justification and sanctification" } },
+    { id: 'deeper/51-guide-acts', reason: { zh: '背景 · 逐卷导读：使徒行传', en: "Background · Book guide: Acts" } },
+    { id: 'deeper/53-guide-james', reason: { zh: '相关一课 · 雅各书怎样讲信心和行为', en: "Related lesson · How James speaks of faith and works" } },
+    { id: 'deeper/70-guide-philippians', reason: { zh: '相关一课 · 逐卷导读：腓立比书', en: "Related lesson · Book guide: Philippians" } },
+  ],
+  'deeper/69-guide-luke': [
+    { id: 'deeper/51-guide-acts', reason: { zh: '接着读 · 逐卷导读：使徒行传', en: "Next · Book guide: Acts" } },
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '读深一点 · 怎样读耶稣的比喻', en: "Going deeper · How to read Jesus' parables" } },
+    { id: 'deeper/38-reading-the-gospels', reason: { zh: '背景 · 怎样读四福音', en: "Background · How to read the four Gospels" } },
+    { id: 'deeper/25-guide-mark', reason: { zh: '相关一课 · 逐卷导读：马可福音', en: "Related lesson · Book guide: Mark" } },
+  ],
+  'deeper/70-guide-philippians': [
+    { id: 'deeper/51-guide-acts', reason: { zh: '背景 · 逐卷导读：使徒行传', en: "Background · Book guide: Acts" } },
+    { id: 'deeper/09-reading-the-letters', reason: { zh: '背景 · 怎样读新约书信', en: "Background · How to read the New Testament letters" } },
+    { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
+    { id: 'deeper/52-guide-ephesians', reason: { zh: '相关一课 · 逐卷导读：以弗所书', en: "Related lesson · Book guide: Ephesians" } },
   ],
 };
 
