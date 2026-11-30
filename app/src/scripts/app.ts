@@ -803,6 +803,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/81-guide-samuel', reason: { zh: '背景 · 逐卷导读：撒母耳记', en: "Background · Book guide: Samuel" } },
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '入门 · 君王、先知和被掳：以色列在等什么？', en: "First look · Kings, prophets, and exile" } },
     { id: 'deeper/11-ancient-near-east', reason: { zh: '想查证 · 旧约的世界：古代近东背景', en: "Checking the evidence · The world of the Old Testament" } },
+    { id: 'deeper/98-guide-chronicles', reason: { zh: '相关一课 · 逐卷导读：历代志', en: "Related lesson · Book guide: Chronicles" } },
   ],
   'deeper/92-guide-joshua-judges': [
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament" } },
@@ -833,6 +834,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
     { id: 'deeper/78-guide-deuteronomy', reason: { zh: '接着读 · 逐卷导读：申命记', en: "Next · Book guide: Deuteronomy" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
+  ],
+  'deeper/98-guide-chronicles': [
+    { id: 'deeper/91-guide-kings', reason: { zh: '背景 · 逐卷导读：列王纪', en: "Background · Book guide: Kings" } },
+    { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '接着读 · 逐卷导读：以斯拉记和尼希米记', en: "Next · Book guide: Ezra and Nehemiah" } },
+    { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread" } },
   ],
 };
 

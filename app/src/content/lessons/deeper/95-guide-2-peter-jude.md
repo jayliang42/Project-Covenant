@@ -6,7 +6,7 @@ summary:
   zh: "彼得后书和犹大书都很短，都在警告假教师，而且有一大段内容几乎相同。犹大书还引用了旧约以外的《以诺书》。这两卷书在早期教会里都曾有过争议。本课介绍它们的内容、两卷书的关系、作者和正典的讨论，以及几处常被引用的经文。"
   en: "2 Peter and Jude are both short, both warn against false teachers, and share a long stretch of nearly identical material. Jude also quotes the Book of Enoch, which is outside the Old Testament. Both books were disputed in the early church. This lesson introduces their contents, their relationship, the discussion of authorship and canon, and several often-quoted passages."
 unit: book-guides
-order: 39
+order: 40
 minutes: 8
 status: published
 review: checked
