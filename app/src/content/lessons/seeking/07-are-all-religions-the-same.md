@@ -7,7 +7,7 @@ summary:
   en: "Many religions teach people to do good. This lesson looks at where religions are alike, where they answer the big questions differently, and why the Christian claim about Jesus is hard to stay neutral about."
 unit: big-questions
 order: 4
-minutes: 7
+minutes: 10
 status: published
 review: checked
 art: compass-rose
@@ -47,6 +47,13 @@ further:
   - label: { zh: "福音的邀请（双语讲道研读笔记）", en: "The Gospel Invitation (Bilingual Study)" }
     path: Bilingual_Notes/2025-12-21_Sunday_The_Gospel_Invitation.md
     why: { zh: "讲福音是什么，以及它邀请人做什么。", en: "Explains what the gospel is and what it invites people to do." }
+sources:
+  - label: { zh: "宗教多样性的理论（网络哲学百科）", en: "Theories of Religious Diversity (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/reli-div/"
+  - label: { zh: "《教会对非基督宗教态度宣言》（1965，梵蒂冈）", en: "Nostra Aetate (1965, Vatican)" }
+    url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html"
+  - label: { zh: "盲人摸象的故事怎样适得其反（The Gospel Coalition）", en: "3 Ways the Blind Men and the Elephant Story Backfires (The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/blogs/trevin-wax/3-ways-the-blind-men-and-the-elephant-story-backfires/"
 ---
 
 ## 相近的地方 | Where religions are alike
@@ -71,6 +78,29 @@ When you set the major religions side by side, you find that they answer some ba
 
 这些回答不能同时都对。说“所有宗教都一样”听起来很宽容。可是这样说，就没有认真听每个宗教自己说了什么。<br>
 These answers cannot all be right at the same time. Saying “all religions are the same” sounds generous. Yet it ignores what each religion says about itself.
+
+## 盲人摸象 | The blind men and the elephant
+
+常有人用“盲人摸象”来说明宗教：几个盲人各摸到大象的一部分，有人说像柱子，有人说像绳子，其实摸的是同一头象。各宗教也是这样，各自只看到真理的一部分。<br>
+People often use the story of the blind men and the elephant to describe religions: each blind man touches one part of an elephant and says it is like a pillar or a rope, yet they are all touching the same animal. Religions, the story suggests, each see only part of the truth.
+
+宣教士和神学家纽毕真（Lesslie Newbigin）指出，这个故事有一个问题：讲故事的人（在原来的版本里是一位国王）能看见整头大象，所以才知道每个盲人只摸到一部分。他说，这个故事真正表达的，是“一个人自称看见了全部真理”的说法；“如果国王也是瞎的，就没有这个故事了。”换句话说，说“所有宗教都只看到一部分”的人，其实也在提出一个关于全部真理的主张。<br>
+The missionary and theologian Lesslie Newbigin pointed out a problem with the story: the one telling it (in the original version, a king) can see the whole elephant, and that is how he knows each blind man has only one part. He said the story actually expresses “the immensely arrogant claim of one who sees the full truth”; “If the king were also blind there would be no story.” In other words, someone who says “every religion sees only part” is also making a claim about the whole truth.
+
+## 基督徒的几种看法 | How Christians have thought about other religions
+
+按《网络哲学百科》的整理，关于其他宗教，大致有三种看法：<br>
+According to the Internet Encyclopedia of Philosophy, there are roughly three views about other religions:
+
+- **排他论**：只有一个宗教的基本主张是真的，其他宗教和它冲突的地方就是错的。许多福音派基督徒持这个看法，同时承认其他宗教里也有好的道德教导。<br>
+  **Exclusivism**: Only one religion's central claims are true; where other religions conflict with it, they are mistaken. Many evangelical Christians hold this view while recognising good moral teaching in other religions.
+- **包容论**：一个宗教最完整，但其他宗教也有真实的价值。天主教神学家拉纳（Karl Rahner）认为，其他宗教里真诚追求善的人，可能在不知道的情况下借着基督得救，他称他们为“匿名的基督徒”。1965 年第二次梵蒂冈大公会议的《教会对非基督宗教态度宣言》说天主教会不摒弃这些宗教里真实和神圣的东西，它们常常反映照亮所有人的真理之光；同时说，教会必须不断宣扬基督是道路、真理和生命。<br>
+  **Inclusivism**: One religion is fullest, but others have real value. The Catholic theologian Karl Rahner argued that people in other religions who sincerely pursue the good may be saved through Christ without knowing it, and called them “anonymous Christians.” The Second Vatican Council's declaration Nostra Aetate (1965) says that “The Catholic Church rejects nothing that is true and holy in these religions,” which “often reflect a ray of that Truth which enlightens all men”; it also says the Church “proclaims, and ever must proclaim Christ ‘the way, the truth, and the life.’”
+- **多元论**：哲学家希克（John Hick）认为，各大宗教都是对同一个终极实在的不同回应，在使人从以自我为中心转向他人和实在这方面，大致同样有效。批评者认为，多元论要求重新解释各宗教对自己的说法，而大多数信徒不会接受；它本身也是一种和其他宗教竞争的主张。<br>
+  **Pluralism**: The philosopher John Hick held that the major religions are different responses to one ultimate reality, roughly equally effective in turning people from self-centredness toward others and that reality. Critics argue that pluralism requires reinterpreting what religions say about themselves, which most believers would reject, and that it is itself a competing claim.
+
+关于从来没有听过福音的人会怎样，各传统的看法也不同，“地狱和审判”一课介绍过。<br>
+On what becomes of those who never hear the gospel, the traditions also differ; the lesson on hell and judgment introduces their views.
 
 ## 耶稣的说法 | What Jesus claimed
 

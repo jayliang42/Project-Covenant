@@ -7,7 +7,7 @@ summary:
   en: How did the risen Jesus explain Moses and the prophets to two disciples on the road to Emmaus? This lesson introduces typology and fulfillment and shows how they differ from arbitrary allegory.
 unit: whole-bible
 order: 4
-minutes: 8
+minutes: 11
 status: published
 review: checked
 art: stepping-stones
@@ -41,6 +41,11 @@ further:
   - label: { zh: "诗篇 150 篇：新约引用、重用与回响索引", en: "Psalms in the New Testament Index" }
     path: Bible_Timeline/诗篇150篇_新约引用重用与回响索引.md
     why: { zh: "列出新约作者引用诗篇的地方，看他们怎样用诗篇讲耶稣的受苦、复活和作王。", en: "Lists where New Testament writers quote and echo the Psalms, and how they use them to speak of Jesus' suffering, resurrection, and reign." }
+sources:
+  - label: { zh: "反对寓意解经的人（Christian History）", en: "Opponents of Allegory (Christian History)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/opponents-of-allegory"
+  - label: { zh: "Hopkin：诗篇 22:16 的争议（BYU Studies，2005）", en: "Hopkin, The Psalm 22:16 Controversy (BYU Studies, 2005)" }
+    url: "https://scholarsarchive.byu.edu/byusq/vol44/iss3/9"
 ---
 
 ## 以马忤斯路上的查经 | A Bible study on the road to Emmaus
@@ -72,3 +77,24 @@ The New Testament writers model three ways of reading that are grounded in histo
   **Historical typology**: The Passover lamb, the rescue from Egypt, God's presence in the tabernacle and temple, and the high priest's work as mediator all existed in history. Hebrews calls these institutions a "shadow" (Hebrews 8:5; 10:1). God set them up to prepare people to recognize the true Lamb and the true High Priest.
 - **人的失败与渴望（Human failure → Need）**：《士师记》说：“那时以色列中没有王，各人任意而行。”《列王纪》里的王一个接一个失败。读者因此盼望一位公义的君王，福音回应的正是这个盼望。<br>
   **Human failure and longing**: Judges says that in those days Israel had no king and everyone did what was right in his own eyes. In Kings, one ruler after another fails. Readers are left longing for a righteous king, and the Gospel answers that longing.
+
+## 一个例子：诗篇 22 篇 | An example: Psalm 22
+
+诗篇 22 篇是大卫的诗，开头是：“我的神，我的神！为什么离弃我？”（诗 22:1）诗人描写自己被仇敌围困，后半篇却转为赞美，说“地的四极都要想念耶和华”。<br>
+Psalm 22 is a psalm of David. It opens, “My God, my God, why have you forsaken me?” (Psalm 22:1). The psalmist describes being surrounded by enemies, and the second half turns to praise, saying “All the ends of the earth shall remember and turn to Yahweh.”
+
+先读它原来的意思：这是一个受苦的义人向神发出的哀求，也是以色列人在苦难中可以一同祷告的诗。然后再看新约怎样读它：耶稣在十字架上用这首诗的第一句呼喊（太 27:46）；约翰说兵丁为耶稣的里衣拈阄，应验了“他们分我的外衣，为我的里衣拈阄”（约 19:24；诗 22:18）。新约作者认为，这首诗所描写的义人受苦、后得高举，在耶稣身上得到最完全的实现。<br>
+First read it in its own setting: it is the cry of a righteous sufferer to God, a psalm Israel could pray together in times of suffering. Then see how the New Testament reads it: on the cross Jesus cried out with its first line (Matthew 27:46); John says the soldiers cast lots for Jesus' tunic to fulfil “They divide my garments among them. They cast lots for my clothing” (John 19:24; Psalm 22:18). The New Testament writers saw the psalm's pattern of a righteous sufferer later vindicated fulfilled most completely in Jesus.
+
+这首诗也有一处抄本的差异：22:16 的“他们扎了我的手，我的脚”，传统的希伯来文本（马所拉文本）读作“像狮子，我的手我的脚”，希腊文七十士译本读作“他们扎了”。学者霍普金（Hopkin）在 2005 年的文章中指出，这两种读法几百年来一直并存，争论有时很激烈。<br>
+The psalm also contains a textual variant. At 22:16, “They have pierced my hands and feet,” the traditional Hebrew (Masoretic) text reads “like a lion, my hands and my feet,” while the Greek Septuagint reads “they have pierced.” In a 2005 article, the scholar Hopkin notes that these two readings have existed side by side for centuries, and the debate has often been heated.
+
+## 教会历史上的两种读法 | Two approaches in church history
+
+- **亚历山大的寓意解经**：3 世纪初，俄利根在旧约的经文里寻找隐藏的属灵意义，常常把它读成关于基督的寓言。后来很多解经者跟随他。<br>
+  **Alexandrian allegory**: In the early third century Origen searched Old Testament passages for hidden spiritual meanings, often reading them as allegories of Christ. Many later interpreters followed him.
+- **安提阿学派**：塔尔苏的狄奥多若说：“我们宁可要经文的历史意义，而不要寓意。”他们允许更高的属灵领会（theoria），但必须符合作者的原意和上下文。狄奥多若的学生、摩普绥提亚的狄奥多若走得更远，认为只有诗篇 2、8、45、110 篇是弥赛亚诗篇，诗篇 22 篇不是指基督。批评者认为这样会把旧约和新约分开；553 年的君士坦丁堡会议定了他的罪。<br>
+  **The Antiochene school**: Diodore of Tarsus wrote, “we prefer much more the historical comprehension of the text than the allegorical.” The Antiochenes allowed a higher spiritual insight (theoria), but it had to fit the author's intent and the context. Diodore's student Theodore of Mopsuestia went further, limiting the messianic psalms to Psalms 2, 8, 45, and 110, and arguing that Psalm 22 does not refer to Christ. Critics said this risked separating the Old and New Testaments, and the Council of Constantinople in 553 condemned him.
+
+今天多数福音派学者走在两者之间：先按文法和历史读出经文原来的意思，再按新约作者的示范，看它在整本圣经的故事里怎样指向基督。彼得说，先知们“考察在他们心里基督的灵，预先证明基督受苦难，后来得荣耀，是指着什么时候”（彼前 1:11）。<br>
+Most evangelical scholars today take a path between the two: first read the passage's original meaning grammatically and historically, then, following the New Testament writers' example, see how it points to Christ within the whole biblical story. Peter says the prophets searched “for who or what kind of time the Spirit of Christ, which was in them, pointed to, when he predicted the sufferings of Christ, and the glories that would follow them” (1 Peter 1:11).

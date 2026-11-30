@@ -7,7 +7,7 @@ summary:
   en: This is one of the hardest questions there is. This lesson looks at how the Bible responds to people who suffer, in Job, in the Psalms, and at the cross.
 unit: big-questions
 order: 3
-minutes: 7
+minutes: 11
 status: published
 review: checked
 art: whirlwind
@@ -57,6 +57,11 @@ further:
   - label: { zh: "不同时刻的诗篇：哀歌与安慰", en: "Psalms for Different Times" }
     path: Bible_Timeline/Psalms_for_Different_Times_Bilingual.md
     why: { zh: "按焦虑、哀伤、孤独、等候分类整理诗篇。不知道怎样开口时，可以借用诗篇的话来祷告。", en: "Groups the Psalms by anxiety, grief, loneliness, and waiting, so you can pray in their words when you have none of your own." }
+sources:
+  - label: { zh: "逻辑的苦难问题（网络哲学百科）", en: "Logical Problem of Evil (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/evil-log/"
+  - label: { zh: "证据的苦难问题（网络哲学百科）", en: "The Evidential Problem of Evil (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/evil-evi/"
 ---
 
 ## 一个沉重的问题 | A heavy question
@@ -90,3 +95,26 @@ We should admit that when suffering comes to a particular person, no short theor
   **The present: God himself entered suffering** (Isaiah 53; Luke 23). In Jesus Christ, God came among us and went through poverty, betrayal, injustice, and the agony of the cross. When you suffer, you are speaking to a God who knows pain.
 - **未来：眼泪会被擦去**（启 21:4）。耶稣的复活表明，死亡和邪恶不会胜到最后。神应许，在万物更新的日子，他要亲自擦去人一切的眼泪。<br>
   **The future: tears will be wiped away** (Revelation 21:4). Jesus' resurrection shows that death and evil will not win in the end. God has promised that when all things are made new, he himself will wipe away every tear.
+
+## 哲学上的讨论 | The philosophical discussion
+
+“苦难问题”也是哲学讨论很多的题目。按《网络哲学百科》的介绍，它大致分成两种：<br>
+The “problem of evil” is also much discussed in philosophy. According to the Internet Encyclopedia of Philosophy, it falls roughly into two forms:
+
+- **逻辑的问题**：哲学家麦基（J. L. Mackie）在 1955 年的文章《恶与全能》中认为，“神全能、全知、全善”和“世上有恶”这几句话彼此矛盾，所以有神论不合理性。哲学家普兰丁格（Alvin Plantinga）提出“自由意志辩护”：神可能有充分的理由容许恶，例如创造有真正自由的受造者；神不能既让他们自由，又保证他们总是选择善。所以神和恶同时存在，在逻辑上是可能的。按《网络哲学百科》的说法，多数学者认为，普兰丁格回答了 20 世纪中期那种形式的逻辑问题；麦基也承认这不能证明有神论自相矛盾，但他怀疑这能不能算作对问题的解决。<br>
+  **The logical problem**: In his 1955 essay “Evil and Omnipotence,” the philosopher J. L. Mackie argued that “God is omnipotent, omniscient, and wholly good” and “evil exists” are mutually inconsistent, so theism is irrational. The philosopher Alvin Plantinga answered with the “free will defence”: God may have a morally sufficient reason for permitting evil, such as creating creatures who are free; God cannot make them free and also guarantee that they always choose rightly. So God and evil can logically coexist. According to the encyclopedia, most parties agree that Plantinga answered the logical problem as formulated in the mid-twentieth century; Mackie conceded it does not show theism is inconsistent, though he doubted it was “a real solution of the problem.”
+- **证据的问题**：今天的讨论更多集中在这一点：世上的苦难这么多、这么重，是不是证据，说明神可能不存在？哲学家罗威（William Rowe）在 1979 年举了一个例子：闪电引起森林大火，一只小鹿被烧伤，痛苦地死去，没有人知道。我们看不出这种苦难有什么意义，所以他认为很可能没有这样的意义，也就很可能没有神。<br>
+  **The evidential problem**: Current debate focuses more on this: does the amount and intensity of suffering count as evidence that God probably does not exist? In 1979 the philosopher William Rowe gave the example of a fawn badly burned in a forest fire started by lightning, dying in agony with no one knowing. Since we can see no purpose in such suffering, he argued, there probably is none, and so probably no God.
+
+对证据问题，有几种回应：<br>
+There are several responses to the evidential problem:
+
+- **自由意志**：许多恶来自人滥用神所给的自由。真实的道德自由使人能行大善，它的价值大于被滥用的风险。<br>
+  **Free will**: Much evil comes from humans misusing the freedom God gave them. Real moral freedom makes great good possible, and its value outweighs the risk of misuse.
+- **“塑造灵魂”**：神学家希克（John Hick）认为，一个有困难要克服的世界，才能让人在品格上成长，并且自由地学会爱神。<br>
+  **“Soul-making”**: The theologian John Hick argued that only a world with obstacles to overcome allows people to grow in character and freely come to love God.
+- **“怀疑式有神论”**：我们看不出神的理由，不等于神没有理由。人的理解有限，神的理由可能超出我们的认识。普兰丁格说：“为什么认为，如果神有理由容许恶，有神论者会是第一个知道的人？”批评者回应说，一位完全慈爱的神，应当让他的理由更清楚一些。<br>
+  **“Skeptical theism”**: Our not seeing God's reasons does not mean he has none. Human understanding is limited, and God's reasons may lie beyond it. Plantinga asks, “Why suppose that if God does have a reason for permitting evil, the theist would be the first to know?” Critics reply that a perfectly loving God would be expected to make his reasons clearer.
+
+这些讨论帮助人想清楚问题。但对正在受苦的人来说，最先需要的常常是有人陪伴，论证可以以后再说。约伯的朋友在开口讲道理以前，陪他坐了七天，那是他们做得最好的时候。<br>
+These discussions help people think the question through. But for someone in the middle of suffering, what is needed first is often company; argument can come later. Before Job's friends began to argue, they sat with him for seven days, and that was their best moment.

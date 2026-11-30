@@ -7,7 +7,7 @@ summary:
   en: Covenant runs through the whole of Scripture. Seeing how five covenants build on one another shows how the Old and New Testaments belong together.
 unit: whole-bible
 order: 1
-minutes: 8
+minutes: 11
 status: published
 review: checked
 art: eleven-threads
@@ -51,6 +51,11 @@ further:
   - label: { zh: "52 卷十一条主题线追踪矩阵", en: "Eleven Theme Threads Across 52 Books" }
     path: Bible_Timeline/52卷十一条主题线_逐卷追踪矩阵.md
     why: { zh: "按圣约、国度、圣殿、弥赛亚等十一条主题线，逐卷追踪旧约和新约之间的呼应。", en: "Follows eleven themes, including covenant, kingdom, temple, and Messiah, book by book through Scripture." }
+sources:
+  - label: { zh: "盟约（宗教）（大英百科）", en: "Covenant (religion) (Encyclopaedia Britannica)" }
+    url: "https://www.britannica.com/topic/covenant-religion"
+  - label: { zh: "书评：《借着圣约的国度》（Themelios）", en: "Review of Kingdom through Covenant (Themelios)" }
+    url: "https://www.thegospelcoalition.org/themelios/review/kingdom-through-covenant-a-biblical-theological-understanding-of-the-covena/"
 ---
 
 ## 圣经里的“约”是什么 | What a covenant is in the Bible
@@ -71,6 +76,25 @@ This project's name, Project Covenant, is taken from this thread that runs throu
 | **大卫之约 \| Davidic Covenant** | 撒下 7:8-16<br>2 Sam 7:8-16 | 宝座与君王谱系<br>Throne and royal line | 大卫的后裔中将有一位永远执掌公义国度的君王<br>A son of David will reign forever over a righteous kingdom |
 | **新约 \| New Covenant** | 耶 31:31-34；路 22:20；来 8–10<br>Jer 31:31-34; Luke 22:20; Heb 8–10 | 基督的宝血、洗礼与圣餐、内住圣灵<br>Christ's blood, Baptism & Supper, indwelling Spirit | 罪得完全赦免，律法写在心上，外邦人同蒙应许<br>Sins forgiven, God's law written on the heart, nations grafted into the promise |
 
+## 古代近东的盟约 | Covenants in the ancient Near East
+
+圣经里的盟约不是凭空出现的形式。大英百科说，古代的盟约是“以誓言担保的承诺”，常请神明作见证；立约时常把牲畜劈开，表示违约的人会落到同样的下场。约公元前 1500 年起的赫梯宗主条约，有固定的结构：序言、历史回顾、条款、存放和公开宣读、见证人、祝福和咒诅。<br>
+Biblical covenants did not appear out of nowhere. Britannica describes ancient covenants as “a promise that is sanctioned by an oath,” often with gods called as witnesses; the ritual of cutting an animal could dramatise what would happen to the one who broke the oath. Hittite suzerainty treaties from about 1500 BC followed a set structure: preamble, historical prologue, stipulations, deposit and public reading, witnesses, and curses and blessings.
+
+20 世纪以来，学者注意到西奈之约和这种条约形式很相似：十诫以“我是耶和华你的神，曾将你从埃及地为奴之家领出来”开头（出 20:2），先回顾神做过的事，再列出条款；申命记 28 章列出祝福和咒诅。大英百科说，形式上的相似无法否认，但由此得出的历史结论仍有争论，学界没有共识。<br>
+Since the twentieth century scholars have noticed how closely the Sinai covenant resembles this treaty form: the Ten Commandments open with “I am Yahweh your God, who brought you out of the land of Egypt” (Exodus 20:2), recalling what God has done before setting out the terms; Deuteronomy 28 lists blessings and curses. Britannica says the formal similarity cannot be denied, but the historical conclusions drawn from it remain disputed, with no scholarly consensus.
+
+## 单方的应许，还是双方的义务 | One-sided promise or mutual obligation?
+
+在创世记 15 章，亚伯兰按神的吩咐把牲畜劈开，摆成两行。天黑以后，“有冒烟的炉并烧着的火把从那些肉块中经过”（创 15:17）。耶利米书 34:18 说明了这个仪式的意思：立约的人从劈开的牛犊中间经过，等于说“若我违约，就像这牲畜一样”。在创世记 15 章，只有代表神的火从中间经过，亚伯兰没有。很多解经者认为，这表示神自己担保这个应许。<br>
+In Genesis 15 Abram cuts animals in two at God's command and lays the halves opposite each other. After dark “a smoking furnace and a flaming torch passed between these pieces” (Genesis 15:17). Jeremiah 34:18 explains the ritual: those who made a covenant “cut the calf in two and passed between its parts,” as if to say, “may this happen to me if I break it.” In Genesis 15 only the fire representing God passes through; Abram does not. Many interpreters take this to mean that God himself guarantees the promise.
+
+西奈之约却有明显的条件：“你们若实在听从我的话，遵守我的约，就要在万民中作属我的子民”（出 19:5）；百姓回答：“耶和华所吩咐的，我们都必遵行”（出 24:7）。大卫之约应许他的国位“必坚定，直到永远”（撒下 7:16），同时说他的后裔若犯罪，神必管教。<br>
+The Sinai covenant, by contrast, has clear conditions: “if you will indeed obey my voice, and keep my covenant, then you shall be my own possession from among all peoples” (Exodus 19:5); the people answer, “We will do all that Yahweh has said, and be obedient” (Exodus 24:7). The covenant with David promises that his throne “will be established forever” (2 Samuel 7:16), while warning that God will discipline his sons if they sin.
+
+这些约之间是什么关系？保罗说，四百三十年以后才有的律法，“不能……废掉”神先前向亚伯拉罕所立的约（加 3:17）。各传统怎样回答这个问题，正是下面几种看法的分别所在。<br>
+How do these covenants relate? Paul says the law, which came four hundred thirty years later, “does not annul” the covenant God had made with Abraham (Galatians 3:17). How the traditions answer this question is where the following views differ.
+
 ## 不同神学传统怎样读这条主线 | How theological traditions read this thread
 
 正统的基督教传统都承认，所有圣约最终在耶稣基督里成全（林后 1:20）。在细节的结构上，各传统的侧重不同：<br>
@@ -78,8 +102,12 @@ All orthodox Christian traditions agree that every covenant is finally fulfilled
 
 - **圣约神学（Covenant Theology，常见于改革宗、长老会等传统）**：强调人堕落之后，神只有一个恩典之约（Covenant of Grace）。旧约各约和新约是这同一个恩典之约在不同历史阶段的施行。<br>
   **Covenant Theology (common in Reformed and Presbyterian traditions)**: Stresses that after the fall God has one Covenant of Grace. The Old Testament covenants and the New Covenant are the same Covenant of Grace administered in different periods of history.
-- **渐进圣约主义（Progressive Covenantalism）与时代论传统（Dispensationalism）**：更强调每个历史圣约各自的阶段特征，以及各约怎样一步步在基督里成全。对于以色列和教会的关系，这些传统看法不一。<br>
-  **Progressive Covenantalism and Dispensational traditions**: Put more weight on the distinct character of each historical covenant and on how the covenants move step by step toward fulfillment in Christ. They hold differing views on the relationship between Israel and the church.
+  圣约神学内部对洗礼也有分歧：长老会认为神的约包括信徒的儿女，因此为婴儿施洗；1689 年的《伦敦浸信会信条》也采用圣约神学的框架，但只为信主的人施洗。<br>
+  Covenant theologians also differ on baptism: Presbyterians baptise infants on the ground that God's covenant includes believers' children, while the 1689 London Baptist Confession uses a covenant-theology framework but baptises believers only.
+- **时代论（Dispensationalism）**：强调以色列和教会的分别，认为神给亚伯拉罕的后裔关于土地和国家的应许，将来还要按字面在以色列民族身上应验。<br>
+  **Dispensationalism**: Stresses the distinction between Israel and the church, holding that God's promises of land and nationhood to Abraham's descendants will yet be fulfilled literally for the nation of Israel.
+- **渐进圣约主义（Progressive Covenantalism）**：真特立（Peter Gentry）和威伦（Stephen Wellum）在 2012 年出版的《借着圣约的国度》中提出这个名称，作为前两者之间的“中间道路”。他们认为每个圣约都推进神的救赎应许，最后在新约里成全；所有圣约都含有双方的条件，人一再失败，所以神必须亲自成全，最终在基督里成全。他们也认为，旧约的土地应许预表基督对全地的掌权。<br>
+  **Progressive Covenantalism**: Peter Gentry and Stephen Wellum coined the term in Kingdom through Covenant (2012), presenting it as a “via media” between the other two. They argue that each covenant advances God's saving promises toward fulfilment in the new covenant; that all the covenants have conditional elements, and because humans keep failing, God must keep them himself, finally in Christ. They also hold that the land promises typify Christ's rule over the whole earth.
 
 了解这些异同，读《加拉太书》《罗马书》《希伯来书》时，更容易看清使徒在论证什么。<br>
 Knowing these differences makes it easier to see what the apostles are arguing in Galatians, Romans, and Hebrews.

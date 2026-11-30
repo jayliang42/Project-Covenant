@@ -7,7 +7,7 @@ summary:
   en: "The kingdom of God was the theme of Jesus' preaching. This lesson traces the thread through Scripture: God as King, people entrusted with rule, Israel's hope for David's son, Jesus announcing the kingdom, and its final fulfilment."
 unit: whole-bible
 order: 2
-minutes: 8
+minutes: 11
 status: published
 review: checked
 art: royal-scepter
@@ -52,6 +52,11 @@ further:
   - label: { zh: "主祷文逐句读", en: "The Lord’s Prayer, Line by Line" }
     path: Bible_Timeline/Lords_Prayer_Bilingual.md
     why: { zh: "讲“愿你的国降临，愿你的旨意行在地上”这一句的意思。", en: "Explains the line “Let your Kingdom come. Let your will be done on earth.”" }
+sources:
+  - label: { zh: "Ralph P. Martin：近期著作中的神的国（Christianity Today，1964）", en: "Ralph P. Martin, The Kingdom of God in Recent Writing (Christianity Today, 1964)" }
+    url: "https://christianitytoday.com/ct/1964/january-17/kingdom-of-god-in-recent-writing.html"
+  - label: { zh: "已开始的末世论（维基百科）", en: "Inaugurated eschatology (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Inaugurated_eschatology"
 ---
 
 ## 神是王 | God is King
@@ -85,3 +90,23 @@ The New Testament describes God's kingdom in two stages. On the one hand, it has
 
 学者常把这叫作“已经，还没有”（already and not yet）。基督徒活在这两个阶段中间：一面跟随已经作王的基督，一面盼望他再来，使万物更新。<br>
 Scholars often call this “already and not yet.” Christians live between the two stages, following Christ who already reigns and waiting for his return, when all things will be made new.
+
+## 学者的讨论 | The scholarly discussion
+
+20 世纪，学者对耶稣讲的“神的国”有过很长的讨论：<br>
+In the twentieth century scholars debated at length what Jesus meant by the kingdom of God:
+
+- **“彻底的末世论”**：史怀哲（Albert Schweitzer）认为，耶稣以为世界的末了马上就要来到；末了没有来，他就上耶路撒冷，以为自己的死可以催促神行动。批评者认为，这个理论是强加在经文上的，忽略了说国度已经临到的经文。<br>
+  **“Consistent eschatology”**: Albert Schweitzer held that Jesus expected the end of the age to arrive at once; when it did not, he went to Jerusalem expecting his death to force God's hand. Critics say this theory was imposed on the evidence and ignores passages that speak of the kingdom as present.
+- **“已实现的末世论”**：英国学者多德（C. H. Dodd）认为，神的国已经随着耶稣基督来了，并不是还在将来。批评者认为，这样就失去了国度将来的一面；多德后来也改说“正在实现的末世论”。<br>
+  **“Realized eschatology”**: The British scholar C. H. Dodd argued that “the Kingdom of God is not something yet to come. It came with Jesus Christ.” Critics said this lost the future dimension, and Dodd himself later spoke of “eschatology in the process of realization.”
+- **“已开始的末世论”**：沃斯（Geerhardus Vos）在 1930 年的《保罗的末世论》中发展了这个看法，赖德（George Eldon Ladd）使它在美国福音派中普及。瑞士学者库尔曼（Oscar Cullmann）想把前两种看法结合起来，用第二次世界大战作比喻：耶稣的死和复活像“诺曼底登陆日”，决定性的一战已经打赢；他的再来像“胜利日”，战争最后结束。今天多数学者都承认国度既有现在的一面，也有将来的一面。<br>
+  **“Inaugurated eschatology”**: Geerhardus Vos developed this view in The Pauline Eschatology (1930), and George Eldon Ladd popularised it among American evangelicals. The Swiss scholar Oscar Cullmann sought to combine the first two views with an analogy from the Second World War: Jesus' death and resurrection are like D-Day, when the decisive battle was won; his return is like V-Day, when the war finally ends. Most scholars today accept that the kingdom has both a present and a future side.
+
+## 国度和教会、国度和今天的生活 | The kingdom, the church, and life today
+
+神的国和教会是什么关系？各传统的说法不同。天主教常说教会是神的国在地上的“开端和萌芽”；很多新教神学家强调国度比教会更大，教会是国度的群体和见证，但不等于国度本身。<br>
+How do the kingdom and the church relate? The traditions put it differently. Catholic teaching often speaks of the church as the beginning and seed of the kingdom on earth; many Protestant theologians stress that the kingdom is larger than the church, which is the community and witness of the kingdom but not identical with it.
+
+在生活上，国度的眼光提醒基督徒：神关心整个世界，包括人的灵魂，也包括身体和社会；工作、家庭、公义和怜悯都在神的国度之内。同时，国度最终的完成是神的工作，不是人靠自己的努力建成的。<br>
+For daily life, a kingdom perspective reminds Christians that God cares for the whole world: souls, bodies, and society alike; work, family, justice, and mercy all lie within God's reign. At the same time, the final completion of the kingdom is God's work, not something people build by their own efforts.
