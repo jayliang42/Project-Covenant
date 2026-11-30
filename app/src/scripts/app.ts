@@ -19,6 +19,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/03-how-the-bible-came-to-us': [
     { id: 'seeking/05-manuscripts', reason: { zh: '读深一点 · 死海古卷和抄本比对', en: 'Going deeper · The Dead Sea Scrolls and comparing manuscripts' } },
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 考古和史料能说明什么', en: 'Checking the evidence · What archaeology and sources can show' } },
+    { id: 'deeper/80-the-english-bible', reason: { zh: '读深一点 · 英文圣经的故事', en: "Going deeper · The story of the English Bible" } },
   ],
   'curious/04-one-story': [
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 贯穿全书的圣约', en: 'Going deeper · The covenants that run through the Bible' } },
@@ -204,6 +205,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳', en: 'Background · Kings, prophets, and exile' } },
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '相关一课 · 旧约怎样指向基督', en: 'Related lesson · How the Old Testament points to Christ' } },
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '接着读 · 逐卷导读：耶利米书', en: "Next · Book guide: Jeremiah" } },
+    { id: 'deeper/77-guide-the-twelve', reason: { zh: '接着读 · 逐卷导读：十二小先知书', en: "Next · Book guide: the Twelve" } },
   ],
   'deeper/09-reading-the-letters': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的城市', en: 'Background · The cities behind Paul’s letters' } },
@@ -216,6 +218,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/11-ancient-near-east': [
     { id: 'seeking/04-what-history-can-show', reason: { zh: '相关一课 · 考古能说明什么', en: 'Related lesson · What archaeology can show' } },
     { id: 'curious/10-out-of-egypt', reason: { zh: '概览 · 出埃及和西奈之约', en: 'Overview · The exodus and the Sinai covenant' } },
+    { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '相关一课 · 逐卷导读：以斯拉记和尼希米记', en: "Related lesson · Book guide: Ezra and Nehemiah" } },
   ],
   'deeper/12-pauls-cities': [
     { id: 'curious/14-the-church-begins', reason: { zh: '概览 · 教会是怎样开始的', en: 'Overview · How the church began' } },
@@ -237,6 +240,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/16-the-bible-in-chinese': [
     { id: 'curious/03-how-the-bible-came-to-us', reason: { zh: '概览 · 圣经是怎样传下来的', en: 'Overview · How the Bible came to us' } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 对照几个译本', en: 'Try it · Comparing translations' } },
+    { id: 'deeper/80-the-english-bible', reason: { zh: '背景 · 英文圣经的故事', en: "Background · The story of the English Bible" } },
   ],
   'deeper/17-justification-and-sanctification': [
     { id: 'seeking/12-grace', reason: { zh: '背景 · 恩典', en: 'Background · Grace' } },
@@ -582,7 +586,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/62-the-three-great-traditions': [
     { id: 'deeper/32-east-and-west', reason: { zh: '背景 · 1054 年的东西分裂', en: "Background · The East-West schism of 1054" } },
-    { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革', en: "Background · The Reformation" } },
+    { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
   ],
   'deeper/63-creation-and-new-creation': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '入门 · 故事的结局：新天新地', en: "First look · How the story ends: a new heaven and earth" } },
@@ -654,6 +658,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/28-jonah': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: "Going deeper · How to read the prophets" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son" } },
+    { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve" } },
   ],
   'deeper/72-guide-jeremiah': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
@@ -671,6 +676,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '背景 · 怎样读旧约的叙事和律法', en: "Background · How to read Old Testament narrative and law" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？', en: "Going deeper · What did the cross accomplish?" } },
+    { id: 'deeper/78-guide-deuteronomy', reason: { zh: '接着读 · 逐卷导读：申命记', en: "Next · Book guide: Deuteronomy" } },
   ],
   'new/34-loving-your-neighbour': [
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '读深一点 · 罗马帝国里的早期基督徒', en: "Going deeper · Early Christians in the Roman Empire" } },
@@ -696,6 +702,26 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/76-speech-truth-and-the-tongue': [
     { id: 'deeper/53-guide-james', reason: { zh: '相关一课 · 逐卷导读：雅各书', en: "Related lesson · Book guide: James" } },
     { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '动手做 · 小组里遇到难处时怎么办', en: "Try it · Handling hard moments in a small group" } },
+  ],
+  'deeper/77-guide-the-twelve': [
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
+    { id: 'curious/28-jonah', reason: { zh: '入门 · 约拿：一个不愿意去的先知', en: "First look · Jonah" } },
+    { id: 'deeper/72-guide-jeremiah', reason: { zh: '相关一课 · 逐卷导读：耶利米书', en: "Related lesson · Book guide: Jeremiah" } },
+  ],
+  'deeper/78-guide-deuteronomy': [
+    { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
+    { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚到新约', en: "Going deeper · The covenant thread from Noah to the new covenant" } },
+    { id: 'curious/26-the-promised-land', reason: { zh: '接着读 · 进入应许之地：约书亚、士师和路得', en: "Next · Into the promised land: Joshua, the judges, and Ruth" } },
+  ],
+  'deeper/79-guide-ezra-nehemiah': [
+    { id: 'deeper/11-ancient-near-east', reason: { zh: '背景 · 旧约的世界：古代近东背景', en: "Background · The world of the Old Testament: the ancient Near East" } },
+    { id: 'deeper/03-second-temple-world', reason: { zh: '接着读 · 新约背后的第二圣殿与罗马世界', en: "Next · The Second Temple and Roman world behind the New Testament" } },
+    { id: 'curious/11-kings-prophets-exile', reason: { zh: '入门 · 君王、先知和被掳：以色列在等什么？', en: "First look · Kings, prophets, and exile: what was Israel waiting for?" } },
+  ],
+  'deeper/80-the-english-bible': [
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '接着读 · 圣经怎样来到中文世界', en: "Next · How the Bible came into Chinese" } },
+    { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
+    { id: 'deeper/20-original-languages-and-tools', reason: { zh: '相关一课 · 原文和工具书：不懂原文也能用的方法', en: "Related lesson · Original languages and study tools" } },
   ],
 };
 

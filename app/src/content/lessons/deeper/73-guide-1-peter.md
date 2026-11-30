@@ -6,7 +6,7 @@ summary:
   zh: "《彼得前书》写给小亚细亚五个省份里的信徒，称他们是“客旅”和“寄居的”。他们因为信仰被邻居误解、毁谤。这封信讲活泼的盼望、受苦的意义，以及怎样在不友善的环境里过好的生活。本课介绍作者和年代的看法、信的主题和结构。"
   en: "1 Peter is written to believers in five provinces of Asia Minor, calling them “foreigners and pilgrims.” Their neighbours misunderstood and slandered them because of their faith. The letter speaks of a living hope, the meaning of suffering, and how to live well in an unfriendly setting. This lesson introduces views on its author and date, its themes, and its structure."
 unit: book-guides
-order: 21
+order: 24
 minutes: 9
 status: published
 review: checked

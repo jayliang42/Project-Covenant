@@ -16,13 +16,13 @@ units:
     summary: { zh: 叙事和律法、诗篇智慧书、先知书、福音书、比喻、书信、启示录、原文和工具书, en: "Narrative and law, Psalms and wisdom, prophets, Gospels, parables, letters, Revelation, original languages and tools" }
   - id: book-guides
     title: { zh: 逐卷导读, en: Book guides }
-    summary: { zh: 创世记、出埃及记、利未记、约伯记、诗篇、以赛亚书、耶利米书、但以理书、马太、马可、路加、约翰、使徒行传、罗马书、哥林多前书、加拉太书、以弗所书、腓立比书、希伯来书、雅各书、彼得前书, en: "Genesis, Exodus, Leviticus, Job, Psalms, Isaiah, Jeremiah, Daniel, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, Galatians, Ephesians, Philippians, Hebrews, James, 1 Peter" }
+    summary: { zh: 创世记、出埃及记、利未记、申命记、以斯拉记和尼希米记、约伯记、诗篇、以赛亚书、耶利米书、但以理书、十二小先知书、马太、马可、路加、约翰、使徒行传、罗马书、哥林多前书、加拉太书、以弗所书、腓立比书、希伯来书、雅各书、彼得前书, en: "Genesis, Exodus, Leviticus, Deuteronomy, Ezra–Nehemiah, Job, Psalms, Isaiah, Jeremiah, Daniel, the Twelve, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, Galatians, Ephesians, Philippians, Hebrews, James, 1 Peter" }
   - id: background
     title: { zh: 历史背景, en: Historical background }
     summary: { zh: 古代近东、第二圣殿、罗马城市、死海古卷, en: "Ancient Near East, Second Temple, Roman cities, the Dead Sea Scrolls" }
   - id: church-history
     title: { zh: 两千年的教会, en: Two thousand years of the church }
-    summary: { zh: 早期信经、罗马帝国里的早期基督徒、东西教会分裂、中世纪、宗教改革、敬虔运动和大觉醒、近代宣教、中文圣经、中国教会（至 1949 年）、20 世纪的教会, en: "Early creeds, early Christians under Rome, the East-West schism, the Middle Ages, the Reformation, Pietism and the Great Awakening, modern missions, the Chinese Bible, the church in China to 1949, the twentieth-century church" }
+    summary: { zh: 早期信经、罗马帝国里的早期基督徒、东西教会分裂、中世纪、宗教改革、英文圣经、敬虔运动和大觉醒、近代宣教、中文圣经、中国教会（至 1949 年）、20 世纪的教会, en: "Early creeds, early Christians under Rome, the East-West schism, the Middle Ages, the Reformation, the English Bible, Pietism and the Great Awakening, modern missions, the Chinese Bible, the church in China to 1949, the twentieth-century church" }
   - id: doctrine
     title: { zh: 更深地认识救恩, en: Understanding salvation more deeply }
     summary: { zh: 神的属性、人和原罪、基督的神人二性、十字架、称义和成圣、神的主权和人的选择, en: "The attributes of God, humanity and original sin, the person of Christ, the cross, justification and sanctification, sovereignty and choice" }

@@ -52,6 +52,9 @@ further:
   - label: { zh: "仆人式领导（双语讲道研读笔记）", en: "Servant Leadership (Bilingual Study)" }
     path: Bilingual_Notes/2026-01-25_Sunday_Servant_Leadership.md
     why: { zh: "从耶稣为门徒洗脚的榜样，讲带领者怎样谦卑地倾听和服事，以此造就群体。", en: "Starts from Jesus washing the disciples' feet and shows how leaders build up a group by listening humbly and serving." }
+sources:
+  - label: { zh: "归纳式查经的历史（Asbury 神学院图书馆）", en: "History of inductive Bible study (Asbury Theological Seminary library)" }
+    url: "https://guides.asburyseminary.edu/inductivebiblestudy/history"
 ---
 
 ## 两个要求：忠于经文，温和待人 | Two requirements: faithful to the text, gentle with people
@@ -75,6 +78,9 @@ You do not need to write a sermon to prepare. Read the passage carefully three t
    **Interpretation: what did it mean in context? (15 min, 2 questions)**: Help the group think with the context in view: "Why did the author record this? What does it show about God's purposes? How does the Lord Jesus fulfill the hope of the Old Testament here?"
 4. **应用与代祷（15 分钟，1–2 个问题）**：最后问：“这一周，这段经文会让我们在家庭、工作或忧虑的事上有哪一件具体的改变？”然后简短地彼此代祷。<br>
    **Application and prayer (15 min, 1–2 questions)**: Finally ask, "What one specific thing would this passage change this week in our family, work, or worries?" Then pray briefly for one another.
+
+“观察、解释、应用”这个次序常被称为“归纳式查经”，就是先从经文本身的细节出发，再得出结论。它在英语世界的推广和 20 世纪初纽约的“圣经神学院”有关。这所学校由怀特（Wilbert Webster White）创办，1900 年 10 月举行第一次公开聚会，目标是让传道人“认识圣经胜过认识任何别的书”。后来在这里任教的特雷纳（Robert Traina）把这种方法和传统的释经学结合起来。今天很多教会和学生团契的查经，都是从这个传统来的。<br>
+The order of observation, interpretation, and application is often called inductive Bible study: starting from the details of the text itself before drawing conclusions. Its spread in the English-speaking world is linked to the Biblical Seminary in New York in the early twentieth century. The school was founded by Wilbert Webster White, held its first public meeting in October 1900, and held that the ministry “must know its Bible better than any other book.” Robert Traina, who later taught there, connected the method with traditional exegesis. Many church and student-group Bible studies today come from this tradition.
 
 ## 带领者的四个习惯 | Four habits for study leaders
 

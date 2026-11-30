@@ -6,7 +6,7 @@ summary:
   zh: "耶利米在犹大亡国前后讲了四十年左右的话。他警告百姓不要倚靠圣殿，劝他们降服巴比伦，因此被当作卖国的人下在监里。同一卷书也有旧约里最清楚的“新约”应许。本课介绍耶利米的时代、他的信息、他向神的苦诉，以及这卷书是怎样成书的。"
   en: "Jeremiah spoke for about forty years before and after the fall of Judah. He warned the people not to trust in the temple and urged them to submit to Babylon, and was jailed as a traitor for it. The same book holds the clearest promise of a “new covenant” in the Old Testament. This lesson introduces Jeremiah's times, his message, his complaints to God, and how the book came together."
 unit: book-guides
-order: 7
+order: 9
 minutes: 10
 status: published
 review: checked
