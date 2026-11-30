@@ -6,7 +6,7 @@ summary:
   zh: "以斯拉记和尼希米记讲被掳的人回到耶路撒冷，重建圣殿、城墙和百姓的生活。在希伯来圣经里，这两卷原来是一卷书。本课介绍它们的时代、三次归回的经过、以斯拉宣读律法的那一天，以及读这两卷书时要注意的地方。"
   en: "Ezra and Nehemiah tell how exiles returned to Jerusalem and rebuilt the temple, the walls, and the life of the people. In the Hebrew Bible they were originally one book. This lesson introduces their times, the three stages of return, the day Ezra read the law, and points to notice when reading them."
 unit: book-guides
-order: 9
+order: 10
 minutes: 8
 status: published
 review: checked

@@ -682,6 +682,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/28-guide-hebrews', reason: { zh: '相关一课 · 逐卷导读：希伯来书', en: "Related lesson · Book guide: Hebrews" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '相关一课 · 陪伴受苦的人：探访、倾听和关怀', en: "Related lesson · Walking with those who suffer" } },
     { id: 'deeper/89-guide-ezekiel', reason: { zh: '接着读 · 逐卷导读：以西结书', en: "Next · Book guide: Ezekiel" } },
+    { id: 'deeper/96-guide-lamentations', reason: { zh: '相关一课 · 逐卷导读：耶利米哀歌', en: "Related lesson · Book guide: Lamentations" } },
   ],
   'deeper/73-guide-1-peter': [
     { id: 'curious/27-peter', reason: { zh: '背景 · 彼得：跌倒又被挽回的门徒', en: "Background · Peter: the disciple who fell and was restored" } },
@@ -694,7 +695,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '背景 · 怎样读旧约的叙事和律法', en: "Background · How to read Old Testament narrative and law" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？', en: "Going deeper · What did the cross accomplish?" } },
-    { id: 'deeper/78-guide-deuteronomy', reason: { zh: '接着读 · 逐卷导读：申命记', en: "Next · Book guide: Deuteronomy" } },
+    { id: 'deeper/78-guide-deuteronomy', reason: { zh: '相关一课 · 逐卷导读：申命记', en: "Related lesson · Book guide: Deuteronomy" } },
+    { id: 'deeper/97-guide-numbers', reason: { zh: '接着读 · 逐卷导读：民数记', en: "Next · Book guide: Numbers" } },
   ],
   'new/34-loving-your-neighbour': [
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '读深一点 · 罗马帝国里的早期基督徒', en: "Going deeper · Early Christians in the Roman Empire" } },
@@ -821,6 +823,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/73-guide-1-peter', reason: { zh: '背景 · 逐卷导读：彼得前书', en: "Background · Book guide: 1 Peter" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典', en: "Going deeper · Inspiration, authority, and canon" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '动手做 · 怎样分辨异端和有害的团体', en: "Try it · How to recognise false teaching and harmful groups" } },
+  ],
+  'deeper/96-guide-lamentations': [
+    { id: 'deeper/72-guide-jeremiah', reason: { zh: '背景 · 逐卷导读：耶利米书', en: "Background · Book guide: Jeremiah" } },
+    { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer" } },
+    { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+  ],
+  'deeper/97-guide-numbers': [
+    { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
+    { id: 'deeper/78-guide-deuteronomy', reason: { zh: '接着读 · 逐卷导读：申命记', en: "Next · Book guide: Deuteronomy" } },
+    { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
   ],
 };
 

@@ -6,7 +6,7 @@ summary:
   zh: "“虚空的虚空，凡事都是虚空。”传道书是圣经里最像哲学家沉思的一卷书。作者试过知识、享乐、工作和财富，发现“日光之下”一切都留不住；他也一再说，吃喝、劳碌中的喜乐是神的恩赐。本课介绍这卷书的说话人、“虚空”的意思、成书年代的讨论，以及它在圣经中的位置。"
   en: "“Vanity of vanities, all is vanity.” Ecclesiastes is the Bible's most philosophical book. Its speaker tried knowledge, pleasure, work, and wealth and found that nothing “under the sun” lasts; yet he says again and again that food, drink, and joy in work are gifts from God. This lesson introduces the speaker, the meaning of “vanity,” the discussion of the book's date, and its place in the Bible."
 unit: book-guides
-order: 13
+order: 14
 minutes: 8
 status: published
 review: checked

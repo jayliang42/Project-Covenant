@@ -6,7 +6,7 @@ summary:
   zh: "旧约里只有两卷书用女子的名字作书名。路得是一个摩押寡妇，跟随婆婆来到伯利恒，成了大卫的曾祖母；以斯帖是波斯王宫里的犹太王后，冒着生命危险为同胞求情。以斯帖记的希伯来文本从头到尾没有提到“神”。本课把这两卷书放在一起读。"
   en: "Only two Old Testament books are named after women. Ruth, a Moabite widow, followed her mother-in-law to Bethlehem and became David's great-grandmother; Esther, a Jewish queen in the Persian court, risked her life to plead for her people. The Hebrew text of Esther never mentions God. This lesson reads the two books together."
 unit: book-guides
-order: 6
+order: 7
 minutes: 9
 status: published
 review: checked

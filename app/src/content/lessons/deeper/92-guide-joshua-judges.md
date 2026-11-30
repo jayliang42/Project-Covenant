@@ -6,7 +6,7 @@ summary:
   zh: "约书亚记讲以色列人进入迦南、分配土地；士师记讲他们在那里一次次离开神、受欺压、又被拯救。两卷书一个以“一句也没有落空”作结，一个以“各人任意而行”作结。本课介绍两卷书的结构、主题、考古和历史的讨论，以及读这些战争故事时要注意的地方。"
   en: "Joshua tells how Israel entered Canaan and divided the land; Judges tells how they turned from God again and again, were oppressed, and were rescued. One book ends with “nothing failed,” the other with “everyone did what was right in his own eyes.” This lesson introduces both books' structure and themes, the archaeological and historical discussion, and what to keep in mind when reading their war stories."
 unit: book-guides
-order: 5
+order: 6
 minutes: 9
 status: published
 review: checked
