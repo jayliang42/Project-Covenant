@@ -6,7 +6,7 @@ summary:
   zh: "《使徒信经》第三段从“我信圣灵”开始。本课看圣灵是谁，他在信徒身上做什么，以及信经最后几句讲的盼望。"
   en: "The third part of the Apostles' Creed begins, “I believe in the Holy Spirit.” This lesson looks at who the Spirit is, what he does in believers, and the hope in the Creed's closing lines."
 unit: core
-order: 3
+order: 4
 minutes: 7
 status: published
 review: checked

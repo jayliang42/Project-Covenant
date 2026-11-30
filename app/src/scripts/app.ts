@@ -80,6 +80,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 旧约怎样指向基督', en: 'Going deeper · How the Old Testament points to Christ' } },
     { id: 'curious/06-who-is-jesus', reason: { zh: '相关一课 · 四福音书里的耶稣', en: 'Related lesson · Jesus in the four Gospels' } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Truly God and truly human" } },
+    { id: 'new/41-ascended-and-coming-again', reason: { zh: '接着读 · 升天、坐在父的右边、将来再来：信经里耶稣的后半段', en: "Next · Ascended, seated, coming again" } },
   ],
   'new/05-baptism-and-communion': [
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · “用我血所立的新约”从哪里来', en: 'Going deeper · Where “the new covenant in my blood” comes from' } },
@@ -1026,6 +1027,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/119-the-light-thread': [
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation" } },
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '相关一课 · 登山宝训：一段一段读马太福音 5–7 章', en: "Related lesson · The Sermon on the Mount, section by section" } },
+  ],
+  'new/41-ascended-and-coming-again': [
+    { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '背景 · 我信耶稣基督，上帝的独生子', en: "Background · I believe in Jesus Christ, his only Son" } },
+    { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '接着读 · 我信圣灵', en: "Next · I believe in the Holy Spirit" } },
+    { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the millennium" } },
   ],
 };
 
