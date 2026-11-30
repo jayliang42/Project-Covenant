@@ -7,7 +7,7 @@ summary:
   en: "From Eden to the tabernacle and temple, then to Jesus, the church, and the New Jerusalem, the Bible keeps returning to God's desire to live among people. This lesson follows that thread through the whole Bible."
 unit: whole-bible
 order: 3
-minutes: 8
+minutes: 10
 status: published
 review: checked
 art: temple-courts
@@ -52,6 +52,11 @@ further:
   - label: { zh: "在基督里显明的荣耀（双语讲道研读笔记）", en: "Glory Revealed in Christ (Bilingual Study)" }
     path: Bilingual_Notes/2026-02-25_Wednesday_Glory_Revealed_in_Christ.md
     why: { zh: "讲神的荣耀怎样在耶稣身上显明出来。", en: "Explains how God's glory is shown in Jesus." }
+sources:
+  - label: { zh: "希律的圣殿（圣经博物馆）", en: "Herod's Temple (Museum of the Bible)" }
+    url: "https://museumofthebible.org/book-minute/herods-temple"
+  - label: { zh: "书评：比尔《圣殿与教会的使命》（Themelios）", en: "Review of Beale, The Temple and the Church's Mission (Themelios)" }
+    url: "https://www.thegospelcoalition.org/themelios/review/the-temple-and-the-churchs-mission-a-biblical-theology-of-the-dwelling-place-of-god/"
 ---
 
 ## 伊甸园：神与人同在的地方 | Eden: where God and people were together
@@ -81,10 +86,26 @@ John writes, “The Word became flesh, and lived among us. We saw his glory” (
 耶稣死的时候，圣殿里的幔子裂开了（可 15:38）。从此人可以借着耶稣来到神面前。<br>
 When Jesus died, the veil in the temple was torn (Mark 15:38). From then on, people could come to God through Jesus.
 
+## 希律的圣殿和它的毁灭 | Herod's temple and its destruction
+
+耶稣时代的圣殿，是希律王大约从主前 20 年开始重修扩建的，工程持续了几十年。犹太人对耶稣说：“这殿是四十六年才造成的”（约 2:20）。门徒赞叹它的石头和殿宇，耶稣却说：“将来在这里没有一块石头留在石头上，不被拆毁了”（可 13:2）。主后 70 年，罗马军队平定犹太人的叛乱，攻进耶路撒冷，毁了圣殿。<br>
+The temple of Jesus' day was the one Herod began rebuilding and enlarging around 20 BC, a project that continued for decades. The Jews told Jesus, “It took forty-six years to build this temple!” (John 2:20). When the disciples admired its stones and buildings, Jesus said, “There will not be left here one stone on another, which will not be thrown down” (Mark 13:2). In AD 70 a Roman army marching into Jerusalem to put down a rebellion destroyed the temple.
+
+圣殿被毁以后，献祭停止了。希伯来书在这以前已经说明：基督“不用山羊和牛犊的血，乃用自己的血，只一次进入圣所”（来 9:11-12），他“并不是进了人手所造的圣所……乃是进了天堂，如今为我们显在神面前”（来 9:24）。<br>
+After the temple was destroyed, the sacrifices ceased. Hebrews had already explained that Christ came “nor yet through the blood of goats and calves, but through his own blood, entered in once for all into the Holy Place” (Hebrews 9:11-12), and that he “hasn't entered into holy places made with hands... but into heaven itself, now to appear in the presence of God for us” (Hebrews 9:24).
+
+## 伊甸园是第一座圣殿吗 | Was Eden the first temple?
+
+神学家比尔（G. K. Beale）在《圣殿与教会的使命》中认为，启示录 21–22 章的新耶路撒冷，同时是圣殿和园子；伊甸园是最早的圣所，后来会幕和圣殿的装饰，例如基路伯和象征生命树的灯台，都在模仿伊甸园。按这个读法，整本圣经讲的是神要和他的百姓同住，这个主题在基督和教会身上实现，在新天新地完成。书评者克里斯普（Oliver Crisp）认为这本书是做得好的圣经神学，但也说其中有些论证“相当牵强”，例如如果伊甸园是圣殿，那里的敬拜者、祭物和礼仪在哪里？<br>
+In The Temple and the Church's Mission, the theologian G. K. Beale argues that the New Jerusalem of Revelation 21–22 is both a temple and a garden; that Eden was the first sanctuary; and that later features of the tabernacle and temple, such as the cherubim and the lampstand that recalls the tree of life, imitate Eden. On this reading the whole Bible tells of God's purpose to dwell with his people, fulfilled in Christ and the church and completed in the new creation. The reviewer Oliver Crisp calls the book “biblical theology done well” but finds parts of the argument “rather fanciful,” asking, if Eden is a temple, what are “the analogues of the worshippers, the offerings, the ritual?”
+
 ## 教会和新耶路撒冷 | The church and the New Jerusalem
 
 五旬节圣灵降临以后，神住在信徒中间。保罗对哥林多教会说：“岂不知你们是神的殿，神的灵住在你们里头吗？”（林前 3:16）。<br>
 After the Spirit came at Pentecost, God lived among believers. Paul told the church in Corinth, “Don’t you know that you are a temple of God, and that God’s Spirit lives in you?” (1 Corinthians 3:16).
+
+保罗说，信徒“同被建造，成为神借着圣灵居住的所在”（弗 2:22）；彼得说，信徒“像活石，被建造成为灵宫，作圣洁的祭司”（彼前 2:5）。神的百姓自己成了圣殿。<br>
+Paul says believers “are built together for a habitation of God in the Spirit” (Ephesians 2:22); Peter says believers, “as living stones, are built up as a spiritual house, to be a holy priesthood” (1 Peter 2:5). God's people themselves have become the temple.
 
 到了圣经的结尾，有声音说：“神的帐幕在人间。他要与人同住”（启 21:3）。约翰说：“我未见城内有殿，因主神全能者和羔羊为城的殿”（启 21:22）。伊甸园里开始的事，在这里完成了：神与人同在，没有阻隔。<br>
 At the end of the Bible a voice says, “God’s dwelling is with people, and he will dwell with them” (Revelation 21:3). John says, “I saw no temple in it, for the Lord God, the Almighty, and the Lamb, are its temple” (Revelation 21:22). What began in Eden is completed here: God and people together, with nothing in between.

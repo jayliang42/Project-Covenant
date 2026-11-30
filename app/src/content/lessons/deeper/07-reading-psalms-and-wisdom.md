@@ -7,7 +7,7 @@ summary:
   en: "The Psalms are poems for prayer and song, and Proverbs, Job, and Ecclesiastes teach how to live wisely before God. This lesson explains features of Hebrew poetry and common mistakes in reading these books."
 unit: reading-books
 order: 2
-minutes: 8
+minutes: 12
 status: published
 review: checked
 art: david-harp
@@ -52,6 +52,15 @@ further:
   - label: { zh: "诗篇五卷结构与新约引用导航", en: "Psalms in Five Books and New Testament Citation Guide" }
     path: Bible_Timeline/诗篇五卷结构与新约引用导航.md
     why: { zh: "讲诗篇分成五卷的结构，以及新约怎样引用诗篇。", en: "Explains how the Psalms are arranged in five books and how the New Testament quotes them." }
+sources:
+  - label: { zh: "诗篇的标题是圣经的一部分吗？（Peter Gentry，Logos）", en: "Are the superscriptions in the Psalms part of Scripture? (Peter Gentry, Logos)" }
+    url: "https://www.logos.com/grow/bsm-superscriptions-in-psalms/"
+  - label: { zh: "怎样解读咒诅诗（Paul Copan，CRI）", en: "Hateful, vindictive psalmists? Interpreting the imprecatory psalms (Paul Copan, CRI)" }
+    url: "https://www.equip.org/article/hateful-vindictive-psalms/"
+  - label: { zh: "阿蒙尼姆普的教训（维基百科）", en: "Instruction of Amenemope (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Instruction_of_Amenemope"
+  - label: { zh: "埃及书吏风格的箴言（Bernd Schipper，TheTorah.com）", en: "Proverbs in Egyptian scribal style (Bernd Schipper, TheTorah.com)" }
+    url: "https://www.thetorah.com/article/proverbs-in-egyptian-scribal-style"
 ---
 
 ## 希伯来诗歌的特点 | Features of Hebrew poetry
@@ -72,16 +81,41 @@ When you read poetry, do not pull every word apart. Poets use many images, such 
 诗篇共 150 篇，分成五卷（1–41，42–72，73–89，90–106，107–150 篇）。它们原本是以色列敬拜时唱的诗歌和祷告。常见的几类有：赞美诗、感恩诗、哀歌、君王诗、智慧诗。<br>
 The Psalms number 150 and are arranged in five books (Psalms 1–41, 42–72, 73–89, 90–106, and 107–150). They were originally songs and prayers used in Israel's worship. Common types include praise, thanksgiving, lament, royal psalms, and wisdom psalms.
 
+五卷的结尾都有一句颂赞，例如第一卷结尾说：“耶和华以色列的神是应当称颂的，从亘古直到永远。阿们！阿们！”（诗 41:13）第二卷最后还加了一句：“耶西的儿子大卫的祈祷完毕”（诗 72:20），可是后面几卷里仍有标着大卫的诗。这说明诗篇是经过多次收集和编排才成为现在的样子。全书由第 1 篇“不从恶人的计谋”的那个人开头，到第 150 篇“凡有气息的都要赞美耶和华”结束。<br>
+Each of the five books ends with a blessing. Book One closes: “Blessed be Yahweh, the God of Israel, from everlasting and to everlasting! Amen and amen” (Psalm 41:13). Book Two adds a further line: “This ends the prayers by David, the son of Jesse” (Psalm 72:20), yet psalms marked as David's still appear in later books. This shows that the Psalter reached its present shape through several stages of collecting and arranging. The whole book opens in Psalm 1 with the person who “doesn't walk in the counsel of the wicked” and closes in Psalm 150 with “Let everything that has breath praise Yah!”
+
+## 诗篇的标题 | The psalm titles
+
+很多诗篇前面有一行标题，写着作者、场合或唱法，例如“大卫的诗，交与伶长”。在希伯来文里，“属大卫的”出现在 84 篇诗的标题里，略多于全书的一半。这个说法可以理解为“大卫写的”，也可以理解为“归入大卫诗集的”。学者对标题是否原本就有看法不一。研究旧约文本的学者金特里（Peter Gentry）指出，在死海古卷的马萨大诗篇抄本里，标题的排法和中世纪的阿勒坡抄本完全一样；而且到主前 2 世纪，标题里的一些词已经让希腊文译者看不懂了，所以标题应当很古老。<br>
+Many psalms open with a title line naming an author, an occasion, or directions for singing, such as “For the Chief Musician. A Psalm by David.” In Hebrew, “of David” appears in 84 titles, just over half the book. The phrase can mean “written by David” or “belonging to the David collection.” Scholars differ on whether the titles are original. Old Testament text scholar Peter Gentry notes that in the Masada Psalms scroll from the Dead Sea finds, the titles are laid out exactly as in the medieval Aleppo Codex, and that by the second century BC some of their words were already obscure to the Greek translators, so the titles must be old.
+
+在希伯来文圣经里，标题常算作第 1 节，所以有些诗篇的节数比中文和英文圣经多一节。查原文注释时，要留意这一点。<br>
+In the Hebrew Bible the title is usually counted as verse 1, so some psalms have one more verse number there than in Chinese and English Bibles. Keep this in mind when using commentaries on the Hebrew text.
+
 **哀歌**是诗篇里数量最多的一类。它们通常有几个部分：向神诉苦（“耶和华啊，你忘记我要到几时呢？”），向神求助，最后表达信靠和赞美（“但我倚靠你的慈爱……我要向耶和华歌唱”）。诗篇 13 篇只有六节，就有这几部分。<br>
 **Laments** are the largest group in the Psalms. They usually have several parts: a complaint to God (“How long, Yahweh? Will you forget me forever?”), a request for help, and finally trust and praise (“But I trust in your loving kindness ... I will sing to Yahweh”). Psalm 13 has all of these in just six verses.
 
 诗篇教人把真实的情绪带到神面前，包括愤怒、恐惧和疑问。很多基督徒用诗篇来祷告。<br>
 The Psalms teach people to bring real emotions to God, including anger, fear, and questions. Many Christians use the Psalms as their own prayers.
 
+## 诗篇里的咒诅 | Curses in the Psalms
+
+有些诗篇求神惩罚仇敌，话说得很重，例如“神啊，求你敲碎他们口中的牙”（诗 58:6）。诗篇 137 篇开头是“我们曾在巴比伦的河边坐下，一追想锡安就哭了”，结尾却是对巴比伦的严厉咒诅。这类诗常称为“咒诅诗”。耶稣却教导：“要爱你们的仇敌，为那逼迫你们的祷告”（太 5:44）。两者怎样放在一起读？<br>
+Some psalms ask God to punish enemies in strong words, such as “Break their teeth, God, in their mouth” (Psalm 58:6). Psalm 137 opens, “By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion,” and ends with harsh curses on Babylon. These are often called imprecatory psalms. Yet Jesus taught, “Love your enemies ... pray for those who mistreat you and persecute you” (Matthew 5:44). How do these fit together?
+
+护教学者柯潘（Paul Copan）归纳了几种读法：这些诗是受害者面对严重不义时的呼喊，说出来表示认真看待不义；诗里的话常是激动时的夸张，不是冷静的计划；诗人关心的是神的旨意受到抵挡，不是私人报复；诗人把审判交给神，自己不动手。他也认为，基督徒要从这里再往前走，盼望仇敌得救。保罗说：“不要自己伸冤……主说：伸冤在我，我必报应”（罗 12:19）。很多信徒的经验是，诗篇允许人把愤怒带到神面前，而不是带到报复的行动里。<br>
+Apologist Paul Copan sums up several ways to read them. They are cries from victims of grave injustice, and voicing them takes injustice seriously. Their language is often the exaggeration of anguish, not a calm plan. The psalmists' concern is opposition to God's purposes rather than private revenge. They leave judgment to God and do not take it into their own hands. Copan adds that Christians are called to go further and desire the salvation of their enemies. Paul wrote, “Don't seek revenge yourselves ... ‘Vengeance belongs to me; I will repay, says the Lord’” (Romans 12:19). Many believers find that the Psalms let them bring their anger to God and leave it there, instead of carrying it into acts of revenge.
+
 ## 读智慧书 | Reading the wisdom books
 
 **箴言**收集了很多简短的智慧话语，讲说话、工作、金钱、交友、家庭。箴言讲的是生活通常的规律。它们并不保证每个人都会这样。《箴言》26:4-5 把两句看似矛盾的话放在一起：一句说不要照愚昧人的话回答他，一句说要照他的话回答他。意思是要看情况判断。<br>
 **Proverbs** collects many short sayings about speech, work, money, friendship, and family. Proverbs describe how life usually works. They are not guarantees for every person. Proverbs 26:4–5 puts two apparently opposite sayings side by side: one says not to answer a fool according to his folly, and the next says to answer him according to his folly. The point is to judge which fits the situation.
+
+箴言 22:17 到 23:11 左右的一段，和一部古埃及的智慧书《阿蒙尼姆普的教训》有许多相似的地方。这部埃及书大约写于主前 1300–1075 年间，最完整的抄本现存大英博物馆。1924 年，德国埃及学者埃尔曼（Adolf Erman）指出了这些对应。例如，埃及书说“不要挪移田界的地标”，箴言说“不可挪移古时的地界”（箴 23:10）；箴言说钱财“必长翅膀，如鹰向天飞去”（箴 23:5），埃及书也用了飞走的鸟来比喻不义之财。埃及书共三十章，箴言 22:20 的一个词有学者读作“三十”，有些英文译本译作“三十条”，和合本译作“美事”。<br>
+A section of Proverbs, roughly 22:17 to 23:11, has many similarities to an Egyptian wisdom book, the Instruction of Amenemope. The Egyptian work was probably written between about 1300 and 1075 BC, and its most complete copy is in the British Museum. In 1924 the German Egyptologist Adolf Erman pointed out the correspondences. For example, the Egyptian text says, “Remove not the landmark from the bounds of the field,” and Proverbs says, “Don't move the ancient boundary stone” (Proverbs 23:10). Proverbs says wealth “sprouts wings like an eagle and flies in the sky” (Proverbs 23:5), and the Egyptian text also pictures ill-gotten goods flying away like birds. The Egyptian work has thirty chapters, and some scholars read a word in Proverbs 22:20 as “thirty”; some English versions translate “thirty sayings,” while the Chinese Union Version has “excellent things.”
+
+多数学者认为箴言这一段借用了埃及的材料，也有少数学者持不同意见。研究埃及学的旧约学者席佩尔（Bernd Schipper）认为，希伯来作者学的是埃及书吏学校的写作方法，写出了一篇“埃及风格”的智慧教训。不管哪种看法，箴言把这些话放在“敬畏耶和华”的框架里（箴 1:7）。圣经作者能够采用周围文化里好的观察，再把它们归向以色列的神。<br>
+Most scholars think this section of Proverbs draws on the Egyptian material, though a minority disagree. Bernd Schipper, an Old Testament scholar trained in Egyptology, argues that the Hebrew author adopted the writing methods of Egyptian scribal schools and produced a wisdom teaching “in Egyptian style.” On any view, Proverbs places these sayings within “the fear of Yahweh” (Proverbs 1:7). The biblical writers could take good observations from the surrounding culture and direct them toward the God of Israel.
 
 **约伯记**写一个义人无故受苦，三个朋友用“好人有好报、坏人有恶报”的公式指责他。全书说明，这个公式不能解释所有的苦难。最后约伯说：“我从前风闻有你，现在亲眼看见你”（伯 42:5）。<br>
 **Job** tells of a righteous man who suffers for no reason he can see, while three friends accuse him using the formula “the good are rewarded and the wicked are punished.” The book shows that this formula cannot explain all suffering. At the end Job says, “I had heard of you by the hearing of the ear, but now my eye sees you” (Job 42:5).

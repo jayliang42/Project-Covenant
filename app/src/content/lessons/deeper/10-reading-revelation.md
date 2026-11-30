@@ -7,7 +7,7 @@ summary:
   en: "Revelation is full of visions and symbols, and it often makes people anxious or curious. This lesson covers the book's genre and setting, the main ways of interpreting it, and the central message all of them recognize."
 unit: reading-books
 order: 7
-minutes: 8
+minutes: 11
 status: published
 review: checked
 art: seven-lamps
@@ -67,6 +67,22 @@ Apocalyptic writing was a form familiar to Jews of the time. The second half of 
 
 大多数学者认为这卷书写于主后 1 世纪末，罗马皇帝图密善在位的时候，也有学者认为更早。当时七个教会有的受逼迫，有的被罗马社会同化，有的冷淡（启 2–3 章）。<br>
 Most scholars date the book to the end of the 1st century AD, during the reign of the emperor Domitian, though some date it earlier. At the time, some of the seven churches were being persecuted, some were blending into Roman society, and some had grown lukewarm (Revelation 2–3).
+
+## 作者和在正典中的位置 | Author and place in the canon
+
+作者自称“约翰”，在拔摩海岛上看见异象（启 1:9）。教会传统多认为他就是使徒约翰。3 世纪亚历山大的主教狄奥尼修（Dionysius）比较了启示录和约翰福音、约翰书信的文笔，认为启示录的希腊文“不太像希腊文”，有“粗陋的说法”和语法错误，所以作者应当是另一位约翰。他讨论的是作者是谁，不是这卷书是否属于圣经。大英百科也说，经文本身没有说明这位约翰就是使徒约翰。<br>
+The author calls himself “John” and received his visions on the island of Patmos (Revelation 1:9). Church tradition has mostly identified him as the apostle John. In the third century, Bishop Dionysius of Alexandria compared Revelation with John's Gospel and letters and found Revelation's language “not really Greek,” with “barbarous idioms” and “solecisms,” so he concluded it was written by another John. His argument concerned who wrote it, not whether it belonged in Scripture. Britannica likewise notes that nothing in the text identifies this John with the apostle.
+
+启示录在东方教会有过争议。耶路撒冷的区利罗和劳底嘉会议（约 360 年）都对它有疑问。按优西比乌的记载，多数教会还是接受了它。宗教改革时，路德在 1522 年的序言里说它“既不是使徒的，也不是先知的”，但仍把它印在新约的末尾。从 1530 年起，他换了一篇长得多的序言，开始逐段解释书中的象征。<br>
+Revelation was disputed in the East. Cyril of Jerusalem and the Synod of Laodicea (about 360) both questioned it. According to Eusebius, most churches still accepted it. At the Reformation Luther's 1522 preface called it “neither apostolic nor prophetic,” yet he printed it at the end of his New Testament. From 1530 on he replaced that preface with a much longer one that works through the book's symbols.
+
+## 一个例子：666 | An example: 666
+
+“凡有聪明的，可以算计兽的数目；因为这是人的数目，它的数目是六百六十六”（启 13:18）。最常见的解释是用“数字代字母”的方法：把“尼禄·凯撒”用希伯来字母拼写，字母代表的数加起来正好是 666。尼禄曾逼迫基督徒，所以很多人觉得这个解释有说服力。大英百科也提到：有一份 3 世纪末或 4 世纪初、在埃及俄克喜林库斯出土的残片，把这个数字写作 616；去掉尼禄名字拼法里的一个字母，加起来正好是 616。<br>
+“He who has understanding, let him calculate the number of the beast, for it is the number of a man. His number is six hundred sixty-six” (Revelation 13:18). The most common explanation uses gematria, in which letters stand for numbers: “Nero Caesar” spelled in Hebrew letters adds up to 666. Since Nero persecuted Christians, many find this convincing. Britannica also notes that a fragment from Oxyrhynchus in Egypt, dated to the late third or early fourth century, gives the number as 616; dropping one letter from the spelling of Nero's name yields exactly 616.
+
+这个解释也有批评：“凯撒”的希伯来文拼法不是唯一的；启示录别处没有用这种算法；早期的注释者如爱任纽也没有提到尼禄。历史上，人们曾把 666 套在教宗、路德、希特勒等人身上，大英百科把这些比作“在云彩里看出形状”。读启示录的数字，最好先问它在 1 世纪的读者眼里是什么意思，不要急着把它套在今天的人或事上。<br>
+This explanation has its critics: the Hebrew spelling of “Caesar” is not certain; gematria is used nowhere else in Revelation; and early commentators such as Irenaeus did not mention Nero. Over the centuries people have applied 666 to popes, to Luther, to Hitler, and others; Britannica compares such exercises to seeing shapes in clouds. With Revelation's numbers, it is best to ask first what they meant to first-century readers, rather than hurrying to apply them to people and events today.
 
 ## 读象征的方法 | How to read the symbols
 
