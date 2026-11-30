@@ -421,6 +421,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/30-the-return-of-christ': [
     { id: 'deeper/10-reading-revelation', reason: { zh: '接着读 · 怎样读启示录', en: "Next · Reading Revelation" } },
     { id: 'new/14-forgiveness-resurrection-and-life-everlasting', reason: { zh: '相关一课 · 身体复活和永生', en: "Related lesson · The resurrection of the body and life everlasting" } },
+    { id: 'deeper/90-guide-thessalonians', reason: { zh: '相关一课 · 逐卷导读：帖撒罗尼迦前后书', en: "Related lesson · Book guide: 1 and 2 Thessalonians" } },
   ],
   'deeper/31-baptism-and-the-supper-across-traditions': [
     { id: 'new/05-baptism-and-communion', reason: { zh: '先读 · 洗礼和圣餐的基本意思', en: "Read first · The basic meaning of baptism and communion" } },
@@ -675,6 +676,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚到新约', en: "Going deeper · The covenant thread from Noah to the new covenant" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '相关一课 · 逐卷导读：希伯来书', en: "Related lesson · Book guide: Hebrews" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '相关一课 · 陪伴受苦的人：探访、倾听和关怀', en: "Related lesson · Walking with those who suffer" } },
+    { id: 'deeper/89-guide-ezekiel', reason: { zh: '接着读 · 逐卷导读：以西结书', en: "Next · Book guide: Ezekiel" } },
   ],
   'deeper/73-guide-1-peter': [
     { id: 'curious/27-peter', reason: { zh: '背景 · 彼得：跌倒又被挽回的门徒', en: "Background · Peter: the disciple who fell and was restored" } },
@@ -777,6 +779,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多前书', en: "Background · Book guide: 1 Corinthians" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer" } },
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
+  ],
+  'deeper/89-guide-ezekiel': [
+    { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread" } },
+    { id: 'deeper/72-guide-jeremiah', reason: { zh: '相关一课 · 逐卷导读：耶利米书', en: "Related lesson · Book guide: Jeremiah" } },
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
+  ],
+  'deeper/90-guide-thessalonians': [
+    { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the millennium" } },
+    { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after death?" } },
+    { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
   ],
 };
 

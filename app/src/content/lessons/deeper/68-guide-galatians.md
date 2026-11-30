@@ -6,7 +6,7 @@ summary:
   zh: "《加拉太书》是保罗语气最急切的一封信。有人教导外邦信徒必须受割礼、守律法，保罗回答说，人称义是因信基督，基督已经叫我们得自由。本课介绍收信人和年代的两种看法、全书的论证，以及这封信在宗教改革中的位置。"
   en: "Galatians is Paul's most urgent letter. Some were teaching Gentile believers that they must be circumcised and keep the law. Paul answers that a person is justified by faith in Christ, and that Christ has set us free. This lesson introduces two views on the recipients and date, the letter's argument, and its place in the Reformation."
 unit: book-guides
-order: 23
+order: 24
 minutes: 9
 status: published
 review: checked

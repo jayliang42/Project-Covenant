@@ -6,7 +6,7 @@ summary:
   zh: "《路加福音》是写给提阿非罗的两卷书的上卷，下卷是使徒行传。路加说他“从起头都详细考察了”，按次序写下耶稣的事。本课介绍作者和年代、全书的结构，以及路加特别留意的人和主题：穷人、妇女、罪人、祷告和圣灵。"
   en: "Luke is the first of two volumes written to Theophilus; the second is Acts. Luke says he “traced the course of all things accurately from the first” and wrote an orderly account of Jesus. This lesson introduces the author and date, the shape of the book, and the people and themes Luke pays special attention to: the poor, women, sinners, prayer, and the Holy Spirit."
 unit: book-guides
-order: 17
+order: 18
 minutes: 9
 status: published
 review: checked
