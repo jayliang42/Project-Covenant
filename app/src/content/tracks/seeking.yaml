@@ -19,4 +19,4 @@ units:
     summary: { zh: 证据能说明什么、抄本、圣经和别的古书、四福音、耶稣自称是谁、复活、复活是不是借来的神话, en: "What evidence can show, manuscripts, the Bible and other books, the four Gospels, Jesus' claims, the resurrection, and whether it was borrowed from myth" }
   - id: invitation
     title: { zh: 福音的邀请, en: The gospel invitation }
-    summary: { zh: 罪、恩典、信、跟随、家人和怎样信主, en: "Sin, grace, faith, following Jesus, family, and how to become a Christian" }
+    summary: { zh: 罪、恩典、悔改、信、跟随、家人和怎样信主, en: "Sin, grace, repentance, faith, following Jesus, family, and how to become a Christian" }

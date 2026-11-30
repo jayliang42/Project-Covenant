@@ -164,6 +164,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/12-grace': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣的比喻', en: 'Background · The parables of Jesus' } },
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着读 · “信”是什么意思', en: 'Next · What it means to believe' } },
+    { id: 'seeking/30-what-is-repentance', reason: { zh: '接着想 · “悔改”是什么意思？', en: "Thinking further · What does “repent” mean?" } },
   ],
   'seeking/13-counting-the-cost': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 开始每天读经', en: 'Try it · Start reading every day' } },
@@ -1038,6 +1039,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/14-the-church-begins', reason: { zh: '背景 · 从耶路撒冷到地极：教会是怎样开始的', en: "Background · From Jerusalem to the ends of the earth" } },
     { id: 'curious/24-paul', reason: { zh: '接着读 · 保罗：从逼迫教会的人到使徒', en: "Next · Paul: from persecutor of the church to apostle" } },
     { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
+  ],
+  'seeking/30-what-is-repentance': [
+    { id: 'seeking/12-grace', reason: { zh: '背景 · 恩典：为什么得救不能靠自己挣？', en: "Background · Grace: why salvation can't be earned" } },
+    { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着想 · “信”是什么意思？', en: "Thinking further · What does it mean to believe?" } },
+    { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son" } },
   ],
 };
 
