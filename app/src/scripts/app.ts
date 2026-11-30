@@ -572,6 +572,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/55-dead-sea-scrolls': [
     { id: 'seeking/05-manuscripts', reason: { zh: '背景 · 抄本是怎样保存下来的', en: "Background · How the manuscripts survived" } },
     { id: 'deeper/03-second-temple-world', reason: { zh: '相关一课 · 新约背后的第二圣殿世界', en: "Related lesson · The Second Temple world behind the New Testament" } },
+    { id: 'deeper/105-the-land-of-the-bible', reason: { zh: '接着读 · 圣经的地理：山地、谷地、湖和沙漠', en: "Next · The geography of the Bible" } },
   ],
   'deeper/56-saints-icons-and-intercession': [
     { id: 'deeper/44-mary-across-traditions', reason: { zh: '相关一课 · 各传统怎样看马利亚', en: "Related lesson · How the traditions see Mary" } },
@@ -905,6 +906,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Background · Early Christians in the Roman Empire" } },
     { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '读深一点 · 人是什么：神的形象、堕落和原罪', en: "Going deeper · What is a human being?" } },
     { id: 'deeper/32-east-and-west', reason: { zh: '接着读 · 东方和西方：1054 年的大分裂', en: "Next · East and West: the great schism of 1054" } },
+  ],
+  'deeper/105-the-land-of-the-bible': [
+    { id: 'deeper/11-ancient-near-east', reason: { zh: '背景 · 旧约的世界：古代近东背景', en: "Background · The world of the Old Testament" } },
+    { id: 'curious/26-the-promised-land', reason: { zh: '相关一课 · 进入应许之地：约书亚、士师和路得', en: "Related lesson · Into the promised land" } },
+    { id: 'curious/31-elijah', reason: { zh: '相关一课 · 以利亚：迦密山上的火和微小的声音', en: "Related lesson · Elijah: fire on Mount Carmel and a still small voice" } },
   ],
 };
 

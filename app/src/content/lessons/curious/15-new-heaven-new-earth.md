@@ -86,3 +86,6 @@ Because God means to renew this world, the things Christians do today, caring fo
 
 耶稣什么时候再来，他自己说：“那日子，那时辰，没有人知道……惟独父知道”（太 24:36）。圣经最后一句祷告是：“主耶稣啊，我愿你来！”（启 22:20）。<br>
 As for when Jesus will return, he himself said, “No one knows of that day and hour ... but my Father only” (Matthew 24:36). The Bible's last prayer is, “Yes, come, Lord Jesus” (Revelation 22:20).
+
+基督徒对末后的事怎样展开，例如“千禧年”指什么，看法并不一致。想深入了解的话，“扎根成长”路径里讲基督再来和千禧年的那一课，把几种看法并排介绍。<br>
+Christians do not all agree on how the last things will unfold, for example what the “millennium” means. If you want to go further, the lesson on the return of Christ and the millennium in the Going deeper path sets out the main views side by side.

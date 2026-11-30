@@ -79,5 +79,13 @@ Many people respect Jesus as a great moral teacher. Reading the four Gospels (Ma
 - **他用舍己的服事来行使权柄**。当时的民众期待一位用刀剑赶走罗马人的弥赛亚。耶稣骑驴进耶路撒冷，甘愿舍命作赎价（可 10:45），第三天从死里复活。<br>
   **He used his authority to serve and to give himself.** The crowds expected a Messiah who would drive out Rome by the sword. Jesus rode into Jerusalem on a donkey, gave his life as a ransom (Mark 10:45), and rose from the dead on the third day.
 
+## 人们的几种回答 | How people have answered
+
+在耶稣那个时代，人们的回答就不一样。有人说他是施洗的约翰，有人说他是以利亚，有人说他是“先知里的一位”（可 8:28）。听他赦罪的文士心里说：“除了神以外，谁能赦罪呢？”（可 2:7）。彼得的回答是：“你是基督”（可 8:29）。<br>
+In Jesus' own day people answered differently. Some said he was John the Baptizer, some said Elijah, others “one of the prophets” (Mark 8:28). The scribes who heard him forgive sins said to themselves, “Who can forgive sins but God alone?” (Mark 2:7). Peter's answer was, “You are the Christ” (Mark 8:29).
+
+今天也一样。有人把耶稣看作伟大的道德导师，伊斯兰教尊他为一位先知，基督徒则相信他是基督，是神的儿子。这条路径后面的几课会一段一段地读他的生平；“耶稣自己说他是谁？”一课（在“认真思考信仰”路径里）看他怎样讲论自己。<br>
+It is the same today. Some see Jesus as a great moral teacher, Islam honours him as a prophet, and Christians believe he is the Christ, the Son of God. The following lessons in this path read through his life step by step, and the lesson “Who did Jesus say he was?” (in the Seeking path) looks at how he spoke about himself.
+
 耶稣留给每个读者的问题，还是他在凯撒利亚·腓立比路上问门徒的那一句：**“你们说我是谁？”**<br>
 The question Jesus leaves with every reader is still the one he asked his disciples on the road to Caesarea Philippi: **"But who do you say that I am?"**

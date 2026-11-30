@@ -69,6 +69,11 @@ In John 1, Nathanael hears that the Messiah comes from the small town of Nazaret
 《约翰福音》第 20 章里，门徒多马没有亲眼见到复活的耶稣，就说：“我非看见他手上的钉痕……我总不信。”八天后耶稣再次显现。他没有赶走多马，对他说：“伸过你的指头来，摸我的手。”<br>
 In John 20, the disciple Thomas had not seen the risen Jesus himself, and said that unless he saw the nail marks in his hands he would not believe. Eight days later Jesus appeared again. He did not send Thomas away. He said to him, "Put your finger here, and see my hands."
 
+## 查考是被称赞的 | Checking is commended
+
+神在以赛亚书里说：“你们来，我们彼此辩论”（赛 1:18）。保罗在庇哩亚传道的时候，那里的人“天天考查圣经，要晓得这道是与不是”（徒 17:11）。路加称赞他们“贤于帖撒罗尼迦的人”。认真查证，在圣经里是被称赞的。<br>
+In Isaiah God says, “Come now, and let's reason together” (Isaiah 1:18). When Paul preached in Berea, the people there examined “the Scriptures daily to see whether these things were so” (Acts 17:11), and Luke says they were “more noble than those in Thessalonica.” Careful checking is commended in the Bible.
+
 ## 两种怀疑 | Two kinds of doubt
 
 寻求信仰的过程中，分清两种态度会有帮助：<br>
@@ -78,6 +83,11 @@ As you explore faith, it helps to tell two attitudes apart:
   **Doubt as an excuse**: Not wanting an answer, and asking questions only to keep the subject away.
 - **求真的怀疑**：觉得这件事重要，不愿糊里糊涂地信，所以认真查考证据，也认真面对自己心里的结。<br>
   **Doubt that seeks the truth**: Thinking the matter important enough that you will not believe carelessly, so you examine the evidence and face what troubles you.
+
+## 这条路径怎样走 | How this path works
+
+这条路径分成四个单元：“大问题”谈有没有神、苦难、科学和神迹等；“最难接受的地方”谈旧约的战争、地狱、教会的过错等；“历史与证据”看抄本、福音书和复活的证据；“福音的邀请”讲罪、恩典和怎样信。你可以按顺序读，也可以先读你最关心的那一课。<br>
+This path has four units. “The big questions” takes up whether God exists, suffering, science, miracles, and more. “The hardest parts” deals with the wars of the Old Testament, hell, the church's wrongs, and similar questions. “History and evidence” looks at the manuscripts, the Gospels, and the evidence for the resurrection. “The gospel invitation” speaks of sin, grace, and how to believe. You can read in order, or start with the lesson that matters most to you.
 
 “认真思考信仰”这条路径是为第二种人准备的。带着你的问题往下读，就像腓力说的：“你来看。”<br>
 The Seeking path is made for the second kind. Bring your questions and read on. As Philip said: "Come and see."

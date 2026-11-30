@@ -80,3 +80,16 @@ What does this passage show me about God? What does it show me about my own hear
 
 如果还没选好第一卷书，可以从<strong>《马可福音》</strong>（共 16 章，每天半章，一个月读完）或<strong>《腓立比书》</strong>（共 4 章，一封简短亲切的书信）开始。<br>
 If you have not chosen a first book, start with **Mark** (16 chapters; half a chapter a day finishes it in a month) or **Philippians** (4 chapters, a short and warm letter).
+
+这条路径的“读完一卷福音书”单元，用四课带你读完马可福音，可以和每天的读经配合着用。<br>
+The “Reading one Gospel through” unit in this path takes you through Mark in four lessons, and can go hand in hand with your daily reading.
+
+## 读不懂的时候 | When you don't understand
+
+圣经里一定会有读不懂的地方。不要因此停下来。可以把问题写在笔记本上，继续往下读；以后问教会里的牧者或朋友，或者查研读本圣经的注释。很多问题读到后面自然就清楚了。读之前也可以像诗人那样祷告：“求你开我的眼睛，使我看出你律法中的奇妙”（诗 119:18）。<br>
+There will always be parts of the Bible you do not understand. Don't let them stop you. Write the question in a notebook and keep reading; later, ask a pastor or friend at church, or check the notes in a study Bible. Many questions become clear as you read on. Before reading, you can pray as the psalmist did: “Open my eyes, that I may see wondrous things out of your law” (Psalm 119:18).
+
+## 漏了几天也没关系 | Missing a few days is all right
+
+如果漏读了几天，不用补读，也不用自责，从今天接着读就好。我们读经是为了认识神，读经计划只是一个帮助。“你的话是我脚前的灯，是我路上的光”（诗 119:105）。灯是每天走路时用的。<br>
+If you miss a few days, there is no need to catch up or to feel guilty; simply pick up again today. We read the Bible to know God, and a reading plan serves that. “Your word is a lamp to my feet, and a light for my path” (Psalm 119:105). A lamp is for the walk you take each day.
