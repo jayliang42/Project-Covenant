@@ -75,6 +75,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/04-jesus-christ-his-only-son': [
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 旧约怎样指向基督', en: 'Going deeper · How the Old Testament points to Christ' } },
     { id: 'curious/06-who-is-jesus', reason: { zh: '相关一课 · 四福音书里的耶稣', en: 'Related lesson · Jesus in the four Gospels' } },
+    { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Truly God and truly human" } },
   ],
   'new/05-baptism-and-communion': [
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · “用我血所立的新约”从哪里来', en: 'Going deeper · Where “the new covenant in my blood” comes from' } },
@@ -227,6 +228,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/14-early-church-and-creeds': [
     { id: 'new/09-one-god-three-persons', reason: { zh: '相关一课 · 三位一体', en: 'Related lesson · The Trinity' } },
     { id: 'deeper/15-the-reformation', reason: { zh: '接着读 · 宗教改革', en: 'Next · The Reformation' } },
+    { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Truly God and truly human" } },
   ],
   'deeper/15-the-reformation': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: 'Going deeper · Justification and sanctification' } },
@@ -356,6 +358,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/19-when-family-does-not-understand': [
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕和和好', en: "Related lesson · Forgiveness and reconciliation" } },
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 找一间教会', en: "Try it · Finding a church" } },
+    { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Related lesson · How believers honour their ancestors" } },
   ],
   'seeking/20-the-bible-and-other-ancient-books': [
     { id: 'seeking/05-manuscripts', reason: { zh: '想查证 · 抄本和文本', en: "Checking the evidence · Manuscripts and the text" } },
@@ -426,6 +429,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/34-the-church-in-china-1807-1949': [
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '先读 · 中文圣经的历史', en: "Read first · The history of the Chinese Bible" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关一课 · 祭祖和礼仪之争', en: "Related lesson · Ancestor rites and the Rites Controversy" } },
+    { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖', en: "Related lesson · Qingming, New Year, and ancestral rites" } },
   ],
   'deeper/35-marriage-divorce-remarriage': [
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕和和好', en: "Related lesson · Forgiveness and reconciliation" } },
@@ -529,6 +533,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/53-guide-james': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: "Going deeper · Justification and sanctification" } },
     { id: 'deeper/68-guide-galatians', reason: { zh: '相关一课 · 逐卷导读：加拉太书', en: "Related lesson · Book guide: Galatians" } },
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理', en: "Going deeper · The ethics of speech" } },
   ],
   'deeper/54-the-attributes-of-god': [
     { id: 'new/09-one-god-three-persons', reason: { zh: '相关一课 · 三位一体', en: "Related lesson · The Trinity" } },
@@ -676,6 +681,21 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/10-out-of-egypt', reason: { zh: '接着读 · 出埃及：神先拯救，再立约', en: "Next · Out of Egypt" } },
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
     { id: 'deeper/21-guide-genesis', reason: { zh: '读深一点 · 逐卷导读：创世记', en: "Going deeper · Book guide: Genesis" } },
+  ],
+  'new/35-honouring-ancestors': [
+    { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · The church in China, 1807–1949" } },
+    { id: 'new/32-the-church-year', reason: { zh: '相关一课 · 教会年历', en: "Related lesson · The church year" } },
+  ],
+  'deeper/75-the-person-of-christ': [
+    { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经', en: "Background · The early church and the creeds" } },
+    { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '入门 · 耶稣自己说他是谁？', en: "First look · Who did Jesus say he was?" } },
+    { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '入门 · 我信耶稣基督，上帝的独生子', en: "First look · I believe in Jesus Christ, his only Son" } },
+    { id: 'deeper/18-understanding-the-atonement', reason: { zh: '接着读 · 十字架成就了什么？', en: "Next · What did the cross accomplish?" } },
+  ],
+  'deeper/76-speech-truth-and-the-tongue': [
+    { id: 'deeper/53-guide-james', reason: { zh: '相关一课 · 逐卷导读：雅各书', en: "Related lesson · Book guide: James" } },
+    { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '动手做 · 小组里遇到难处时怎么办', en: "Try it · Handling hard moments in a small group" } },
   ],
 };
 
