@@ -64,6 +64,16 @@ You do not need to be a theologian first. Think about these three questions and 
 3. 这以后，我的生活有什么改变？<br>
    What has changed since then?
 
+## 福音的要点 | The heart of the message
+
+除了自己的经历，也要能简单说出福音的内容。保罗把它总结为：“基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了”（林前 15:3-4）。可以试着用自己的话，在一两分钟里说出：神是谁，人出了什么问题，耶稣做了什么，人可以怎样回应。<br>
+Besides your own story, it helps to be able to state the gospel simply. Paul summed it up: “Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures” (1 Corinthians 15:3-4). Try putting into your own words, in a minute or two, who God is, what has gone wrong with us, what Jesus has done, and how a person can respond.
+
+## 从对方熟悉的地方说起 | Start from what people know
+
+保罗在雅典看见一座坛，上面写着“未识之神”。他就从这里说起：“你们所不认识而敬拜的，我现在告诉你们”（徒 17:23）。他还引用了希腊诗人的话（徒 17:28）。和朋友谈信仰，也可以从对方关心的问题说起，例如人生的意义、家庭、苦难或死亡。<br>
+In Athens Paul saw an altar inscribed “TO AN UNKNOWN GOD,” and began there: “What therefore you worship in ignorance, I announce to you” (Acts 17:23). He also quoted Greek poets (Acts 17:28). When talking about faith with friends, you can likewise begin with questions they care about, such as the meaning of life, family, suffering, or death.
+
 ## 几个尊重人的做法 | Some respectful ways to go about it
 
 - **先听**：了解对方关心什么、经历过什么、对信仰有什么看法，再说话。<br>
@@ -86,3 +96,8 @@ Jesus said, “Let your light shine before men; that they may see your good work
 
 彼得也说，有人问你们心中盼望的缘由，“就要常作准备，以温柔、敬畏的心回答各人”（彼前 3:15）。生活和话语可以一起说明你为什么相信。<br>
 Peter also says that when anyone asks about the hope in you, you should “always be ready to give an answer ... with humility and fear” (1 Peter 3:15). Your life and your words can work together to show why you believe.
+
+## 邀请一起读 | An invitation to read together
+
+拿但业怀疑的时候，腓力只说：“你来看！”（约 1:46）。很多时候，最好的做法是邀请朋友一起读一卷福音书，例如马可福音，每次读一小段，一起讨论。“对圣经好奇”这条路径也适合推荐给刚开始想了解的朋友。<br>
+When Nathanael doubted, Philip simply said, “Come and see” (John 1:46). Often the best step is to invite a friend to read a Gospel together, such as Mark, a short passage at a time with discussion. The Curious path is also a good place to point friends who are just starting to explore.
