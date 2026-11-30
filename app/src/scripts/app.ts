@@ -115,6 +115,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: 'Going deeper · How to read the prophets' } },
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '读深一点 · 大卫的子孙和神的国', en: 'Going deeper · David’s son and the kingdom of God' } },
     { id: 'curious/28-jonah', reason: { zh: '接着读 · 约拿：一个不愿意去的先知', en: "Next · Jonah: the prophet who did not want to go" } },
+    { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
   ],
   'curious/12-why-the-cross': [
     { id: 'seeking/11-what-is-sin', reason: { zh: '相关问题 · 圣经说的罪是什么', en: 'Related question · What the Bible means by sin' } },
@@ -345,6 +346,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/14-old-testament-wars': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关一课 · 如果神良善，为什么有苦难', en: "Related lesson · If God is good, why is there suffering?" } },
     { id: 'deeper/11-ancient-near-east', reason: { zh: '读深一点 · 古代近东的背景', en: "Going deeper · The ancient Near East background" } },
+    { id: 'deeper/92-guide-joshua-judges', reason: { zh: '背景 · 逐卷导读：约书亚记和士师记', en: "Background · Book guide: Joshua and Judges" } },
   ],
   'seeking/15-wrongs-done-by-the-church': [
     { id: 'deeper/15-the-reformation', reason: { zh: '读深一点 · 宗教改革', en: "Going deeper · The Reformation" } },
@@ -577,6 +579,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争', en: "Related question · War in the Old Testament" } },
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '读深一点 · 怎样读旧约的叙事', en: "Going deeper · How to read Old Testament narrative" } },
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
+    { id: 'deeper/92-guide-joshua-judges', reason: { zh: '读深一点 · 逐卷导读：约书亚记和士师记', en: "Going deeper · Book guide: Joshua and Judges" } },
   ],
   'deeper/59-the-exodus-theme': [
     { id: 'curious/10-out-of-egypt', reason: { zh: '入门 · 出埃及的故事', en: "First look · The story of the exodus" } },
@@ -739,6 +742,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/21-david-and-the-psalms', reason: { zh: '入门 · 大卫和诗篇', en: "First look · David and the Psalms" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚到新约', en: "Going deeper · The covenant thread from Noah to the new covenant" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '相关一课 · 逐卷导读：诗篇', en: "Related lesson · Book guide: Psalms" } },
+    { id: 'deeper/91-guide-kings', reason: { zh: '接着读 · 逐卷导读：列王纪', en: "Next · Book guide: Kings" } },
   ],
   'deeper/82-guide-1-john': [
     { id: 'deeper/26-guide-john', reason: { zh: '相关一课 · 逐卷导读：约翰福音', en: "Related lesson · Book guide: John" } },
@@ -789,6 +793,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the millennium" } },
     { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after death?" } },
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
+  ],
+  'deeper/91-guide-kings': [
+    { id: 'deeper/81-guide-samuel', reason: { zh: '背景 · 逐卷导读：撒母耳记', en: "Background · Book guide: Samuel" } },
+    { id: 'curious/11-kings-prophets-exile', reason: { zh: '入门 · 君王、先知和被掳：以色列在等什么？', en: "First look · Kings, prophets, and exile" } },
+    { id: 'deeper/11-ancient-near-east', reason: { zh: '想查证 · 旧约的世界：古代近东背景', en: "Checking the evidence · The world of the Old Testament" } },
+  ],
+  'deeper/92-guide-joshua-judges': [
+    { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament" } },
+    { id: 'curious/26-the-promised-land', reason: { zh: '入门 · 进入应许之地：约书亚、士师和路得', en: "First look · Into the promised land" } },
+    { id: 'deeper/81-guide-samuel', reason: { zh: '接着读 · 逐卷导读：撒母耳记', en: "Next · Book guide: Samuel" } },
   ],
 };
 

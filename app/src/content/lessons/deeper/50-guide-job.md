@@ -6,7 +6,7 @@ summary:
   zh: "约伯是一个“完全正直”的人，却失去了儿女、财产和健康。他的朋友坚持说受苦一定是因为犯罪，约伯不接受，最后神从旋风中对他说话。本课介绍约伯记的结构、成书年代的不同看法，以及这卷书怎样帮助受苦的人。"
   en: "Job is a “blameless and upright” man who loses his children, property, and health. His friends insist suffering must come from sin; Job refuses to accept it; and at last God speaks to him from the whirlwind. This lesson introduces the book's structure, differing views on its date, and how it helps those who suffer."
 unit: book-guides
-order: 8
+order: 10
 minutes: 9
 status: published
 review: checked

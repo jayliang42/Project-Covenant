@@ -6,7 +6,7 @@ summary:
   zh: "从何西阿书到玛拉基书的十二卷书，在希伯来圣经里合成一卷，称为“十二先知书”。它们篇幅短，跨越亚述、巴比伦、波斯三个时代。本课介绍这十二卷书的时代背景、每卷书的重点，以及新约怎样引用它们。"
   en: "The twelve books from Hosea to Malachi form a single book in the Hebrew Bible, called “The Twelve.” They are short, and they span the Assyrian, Babylonian, and Persian eras. This lesson introduces their historical settings, the main point of each book, and how the New Testament uses them."
 unit: book-guides
-order: 15
+order: 17
 minutes: 10
 status: published
 review: checked

@@ -1,0 +1,98 @@
+---
+title:
+  zh: "逐卷导读：约书亚记和士师记"
+  en: "Book guide: Joshua and Judges"
+summary:
+  zh: "约书亚记讲以色列人进入迦南、分配土地；士师记讲他们在那里一次次离开神、受欺压、又被拯救。两卷书一个以“一句也没有落空”作结，一个以“各人任意而行”作结。本课介绍两卷书的结构、主题、考古和历史的讨论，以及读这些战争故事时要注意的地方。"
+  en: "Joshua tells how Israel entered Canaan and divided the land; Judges tells how they turned from God again and again, were oppressed, and were rescued. One book ends with “nothing failed,” the other with “everyone did what was right in his own eyes.” This lesson introduces both books' structure and themes, the archaeological and historical discussion, and what to keep in mind when reading their war stories."
+unit: book-guides
+order: 5
+minutes: 9
+status: published
+review: checked
+art: jericho-walls
+scripture:
+  - ref: 约书亚记 1:9
+    refEn: Joshua 1:9
+    text:
+      zh: "我岂没有吩咐你吗？你当刚强壮胆！不要惧怕，也不要惊惶；因为你无论往哪里去，耶和华─你的神必与你同在。”"
+      en: "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for Yahweh your God is with you wherever you go.”"
+  - ref: 约书亚记 24:15
+    refEn: Joshua 24:15
+    text:
+      zh: "若是你们以事奉耶和华为不好，今日就可以选择所要事奉的：是你们列祖在大河那边所事奉的神呢？是你们所住这地的亚摩利人的神呢？至于我和我家，我们必定事奉耶和华。”"
+      en: "If it seems evil to you to serve Yahweh, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve Yahweh.”"
+  - ref: 士师记 2:10
+    refEn: Judges 2:10
+    text:
+      zh: "那世代的人也都归了自己的列祖。后来有别的世代兴起，不知道耶和华，也不知道耶和华为以色列人所行的事。"
+      en: "After all that generation were gathered to their fathers, another generation arose after them who didn’t know Yahweh, nor the work which he had done for Israel."
+reflect:
+  - { zh: "士师记说，有一代人“不知道耶和华”。信仰怎样才能传给下一代？", en: "Judges says a generation arose “who didn't know Yahweh.” How can faith be passed on to the next generation?" }
+  - { zh: "基甸说：“我家在玛拿西支派中是至贫穷的。”神常常拣选看起来不合适的人。这对你有什么鼓励？", en: "Gideon said, “My family is the poorest in Manasseh.” God often chooses people who seem unsuitable. How does that encourage you?" }
+check:
+  - q: { zh: "士师记反复出现的循环是什么？", en: "What cycle recurs in Judges?" }
+    options:
+      - { zh: "离开神 → 受欺压 → 呼求 → 神兴起士师拯救 → 又离开神", en: "Turning from God → oppression → crying out → God raises a judge to save → turning away again" }
+      - { zh: "百姓一直忠心", en: "The people stay faithful throughout" }
+      - { zh: "每一位士师都作了王", en: "Every judge became king" }
+    answer: 0
+    explain: { zh: "士师记 2:18-19 概括了这个循环。书的最后几章越来越黑暗，反复说“那时，以色列中没有王”。", en: "Judges 2:18-19 summarizes the cycle. The book's last chapters grow darker and darker, repeating, “In those days there was no king in Israel.”" }
+  - q: { zh: "约书亚记本身怎样描写占领迦南的程度？", en: "How does Joshua itself describe the extent of the conquest?" }
+    options:
+      - { zh: "既说神的应许都应验了，也说“还有许多未得之地”", en: "It says God's promises were fulfilled, and also that “there remains yet very much land to be possessed”" }
+      - { zh: "说所有迦南人都离开了", en: "It says all the Canaanites left" }
+      - { zh: "没有提到这个问题", en: "It does not address the question" }
+    answer: 0
+    explain: { zh: "见约书亚记 13:1 和 21:45。士师记 1 章也列出许多没有被赶出的迦南城邑。", en: "See Joshua 13:1 and 21:45. Judges 1 also lists many Canaanite towns that were not driven out." }
+sources:
+  - label: { zh: "约书亚记（维基百科）", en: "Book of Joshua (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Book_of_Joshua"
+  - label: { zh: "士师记（维基百科）", en: "Book of Judges (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Book_of_Judges"
+  - label: { zh: "耶利哥（大英百科）", en: "Jericho (Encyclopaedia Britannica)" }
+    url: "https://www.britannica.com/place/Jericho-West-Bank"
+---
+
+## 约书亚记：进入应许之地 | Joshua: entering the promised land
+
+摩西死后，神对约书亚说：“你当刚强壮胆！不要惧怕，也不要惊惶；因为你无论往哪里去，耶和华你的神必与你同在”（书 1:9）。全书可以分成三部分：<br>
+After Moses' death God said to Joshua, “Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go” (Joshua 1:9). The book falls into three parts:
+
+- **1–12 章：进入迦南。** 过约旦河，耶利哥城墙倒塌，攻打艾城，以及南方和北方的战役。迦南女子喇合藏了探子，后来被列入信心的见证人（来 11:31）。<br>
+  **Chapters 1–12: entering Canaan.** Crossing the Jordan, the fall of Jericho's walls, the attack on Ai, and the southern and northern campaigns. Rahab, a Canaanite woman, hid the spies and was later counted among the witnesses of faith (Hebrews 11:31).
+- **13–21 章：分配土地。** 用抽签把地分给各支派，设立逃城和利未人的城。“耶和华应许赐福给以色列家的话一句也没有落空，都应验了”（书 21:45）。<br>
+  **Chapters 13–21: dividing the land.** The land is allotted to the tribes by lot, with cities of refuge and Levitical cities. “Nothing failed of any good thing which Yahweh had spoken to the house of Israel. All came to pass” (Joshua 21:45).
+- **23–24 章：重新立约。** 约书亚在示剑召集百姓：“今日就可以选择所要事奉的……至于我和我家，我们必定事奉耶和华”（书 24:15）。<br>
+  **Chapters 23–24: covenant renewal.** At Shechem Joshua gathers the people: “Choose today whom you will serve ... but as for me and my house, we will serve Yahweh” (Joshua 24:15).
+
+书中也有不同的说法放在一起：一方面说应许都应验了，另一方面神对年老的约书亚说：“还有许多未得之地”（书 13:1）。士师记 1 章也列出很多没有被赶出的迦南城邑，例如“没有把他们全然赶出”（士 1:28）。<br>
+The book also sets different emphases side by side: on the one hand, all the promises were fulfilled; on the other, God tells the aged Joshua, “There remains yet very much land to be possessed” (Joshua 13:1). Judges 1 likewise lists many Canaanite towns that were not driven out: “they ... didn't utterly drive them out” (Judges 1:28).
+
+## 士师记：一次又一次 | Judges: again and again
+
+约书亚那一代过去以后，“有别的世代兴起，不知道耶和华，也不知道耶和华为以色列人所行的事”（士 2:10）。接着是一个反复出现的循环：百姓离开神，被敌人欺压，向神呼求，神兴起一位士师拯救他们；士师死后，他们又离开神（士 2:18-19）。<br>
+After Joshua's generation passed, “another generation arose after them who didn't know Yahweh, nor the work which he had done for Israel” (Judges 2:10). Then comes a recurring cycle: the people turn from God, are oppressed by enemies, cry out to God, and God raises up a judge to save them; after the judge dies, they turn away again (Judges 2:18-19).
+
+书中有六位着墨较多的士师，也简短提到另外六位。几位有名的士师：<br>
+The book tells six judges' stories at length and briefly mentions six others. Some of the best known:
+
+- **底波拉**：一位女先知，当时作以色列的士师（士 4:4）。士师记 5 章的“底波拉之歌”，有学者认为保留了很早的记忆。<br>
+  **Deborah**: a prophetess who judged Israel at the time (Judges 4:4). Some scholars think the Song of Deborah in Judges 5 preserves very early memories.
+- **基甸**：他说：“我家在玛拿西支派中是至贫穷的。我在我父家是至微小的”（士 6:15）。神把他的军队从三万多人减到三百人，“免得以色列人向我夸大，说是我们自己的手救了我们”（士 7:2）。<br>
+  **Gideon**: he said, “My family is the poorest in Manasseh, and I am the least in my father's house” (Judges 6:15). God reduced his army from over thirty thousand to three hundred, “lest Israel brag against me, saying, ‘My own hand has saved me’” (Judges 7:2).
+- **参孙**：力大无穷，却一再被私欲牵引，最后被剜了双眼。临死前他求告：“主耶和华啊，求你眷念我”（士 16:28）。<br>
+  **Samson**: enormously strong but repeatedly led by his desires, he ended up blinded. Before he died he prayed, “Lord Yahweh, remember me, please” (Judges 16:28).
+
+士师们越到后面越有缺点。全书最后五章讲的是拜偶像、暴力和内战，并且反复说：“那时，以色列中没有王，各人任意而行”（士 21:25）。这为撒母耳记里君王的出现作了铺垫。希伯来书仍把基甸、参孙等人列在信心的名单里（来 11:32），可见神使用的是有缺点的人。<br>
+The judges grow more flawed as the book goes on. Its last five chapters tell of idolatry, violence, and civil war, and repeat, “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25). This sets the stage for the kings in Samuel. Hebrews still lists Gideon, Samson, and others among the faithful (Hebrews 11:32), which shows that God works through flawed people.
+
+## 历史和考古的讨论 | Historical and archaeological discussion
+
+学者常把约书亚记、士师记、撒母耳记和列王纪合称“申命记派史书”。关于约书亚记的历史性，许多学者认为书中的征服记载在历史上有问题，需要谨慎看待，例如有学者把耶利哥和艾城的毁灭定在比约书亚的时代早得多的时期。大英百科则说，耶利哥那一时期的城大部分被侵蚀掉了，毁坏可能在主前 14 世纪后半叶，但证据太少，说不准确。夏琐是少数在青铜时代晚期遭毁坏、和圣经年代相合的城市之一。士师记的历史性也有争议，有学者认为其中一些部分保留了早期的记忆。<br>
+Scholars often group Joshua, Judges, Samuel, and Kings as the Deuteronomistic History. On Joshua's historicity, many scholars consider the conquest account historically problematic and to be treated with caution; some date the destruction of Jericho and Ai to periods much earlier than Joshua's. Britannica, for its part, notes that most of Jericho from that period has eroded away, and its destruction may date to the second half of the fourteenth century BC, though the evidence is too thin to be precise. Hazor is one of the few cities with a Late Bronze Age destruction that fits the biblical timeframe. The historicity of Judges is also debated; some scholars think parts of it preserve early memories.
+
+## 读这些战争故事 | Reading the war stories
+
+约书亚记里有很多战争和毁灭的记载，今天的读者常常读得很难受。“认真思考信仰”路径里“旧约里的战争和审判”一课，专门介绍了基督徒的几种理解。读的时候，可以留意书中也有喇合这样的外邦人被接纳，以及神在士师记里对以色列人自己同样施行审判。<br>
+Joshua contains many accounts of war and destruction, which readers today often find painful. The lesson on war and judgment in the Old Testament, in the Seeking path, introduces several Christian understandings. As you read, notice that foreigners such as Rahab are welcomed, and that in Judges God brings the same judgment on Israel itself.
