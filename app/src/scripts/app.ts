@@ -172,6 +172,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/08-i-believe-in-the-holy-spirit': [
     { id: 'new/09-one-god-three-persons', reason: { zh: '接着读 · 三位一体', en: 'Next · The Trinity' } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事', en: 'Try it · Gifts and serving' } },
+    { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit from creation to Pentecost" } },
   ],
   'new/09-one-god-three-persons': [
     { id: 'new/03-i-believe-in-god-the-father', reason: { zh: '相关一课 · 我信天父', en: 'Related lesson · I believe in the Father' } },
@@ -269,6 +270,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/15-assurance': [
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When you doubt or are tempted" } },
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
+    { id: 'deeper/82-guide-1-john', reason: { zh: '读深一点 · 逐卷导读：约翰一书', en: "Going deeper · Book guide: 1 John" } },
   ],
   'new/16-forgiving-others': [
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 主祷文里的“免我们的债”', en: "Related lesson · “Forgive us our debts” in the Lord's Prayer" } },
@@ -330,6 +332,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/21-david-and-the-psalms': [
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '读深一点 · 怎样读诗篇和智慧书', en: "Going deeper · Reading the Psalms and wisdom books" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线里的大卫之约', en: "Going deeper · The covenant with David in the covenant thread" } },
+    { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
   ],
   'curious/22-feasts-of-israel': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线', en: "Going deeper · The temple thread" } },
@@ -399,6 +402,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/26-guide-john': [
     { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '相关一课 · 耶稣的神迹', en: "Related lesson · The miracles of Jesus" } },
+    { id: 'deeper/82-guide-1-john', reason: { zh: '接着读 · 逐卷导读：约翰一书', en: "Next · Book guide: 1 John" } },
   ],
   'deeper/27-guide-romans': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: "Going deeper · Justification and sanctification" } },
@@ -611,6 +615,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/31-marriage-family-and-singleness': [
     { id: 'deeper/35-marriage-divorce-remarriage', reason: { zh: '读深一点 · 婚姻、离婚和再婚', en: "Going deeper · Marriage, divorce, and remarriage" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办', en: "Related question · When family does not understand" } },
+    { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
   ],
   'curious/27-peter': [
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了怎么办', en: "Related lesson · When I fail after coming to faith" } },
@@ -722,6 +727,26 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '接着读 · 圣经怎样来到中文世界', en: "Next · How the Bible came into Chinese" } },
     { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '相关一课 · 原文和工具书：不懂原文也能用的方法', en: "Related lesson · Original languages and study tools" } },
+  ],
+  'deeper/81-guide-samuel': [
+    { id: 'curious/21-david-and-the-psalms', reason: { zh: '入门 · 大卫和诗篇', en: "First look · David and the Psalms" } },
+    { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚到新约', en: "Going deeper · The covenant thread from Noah to the new covenant" } },
+    { id: 'deeper/23-guide-psalms', reason: { zh: '相关一课 · 逐卷导读：诗篇', en: "Related lesson · Book guide: Psalms" } },
+  ],
+  'deeper/82-guide-1-john': [
+    { id: 'deeper/26-guide-john', reason: { zh: '相关一课 · 逐卷导读：约翰福音', en: "Related lesson · Book guide: John" } },
+    { id: 'new/15-assurance', reason: { zh: '入门 · 我怎么知道自己得救了？', en: "First look · How can I know that I am saved?" } },
+    { id: 'seeking/05-manuscripts', reason: { zh: '背景 · 新旧约抄本是怎么保存下来的', en: "Background · How biblical manuscripts were preserved" } },
+  ],
+  'new/36-reading-and-praying-at-home': [
+    { id: 'new/01-reading-every-day', reason: { zh: '背景 · 怎样开始每天读一点圣经', en: "Background · How to read a little every day" } },
+    { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
+    { id: 'deeper/78-guide-deuteronomy', reason: { zh: '读深一点 · 逐卷导读：申命记', en: "Going deeper · Book guide: Deuteronomy" } },
+  ],
+  'deeper/83-the-holy-spirit-through-scripture': [
+    { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '入门 · 我信圣灵', en: "First look · I believe in the Holy Spirit" } },
+    { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '读深一点 · 属灵恩赐今天还有吗？', en: "Going deeper · Are the spiritual gifts still given today?" } },
+    { id: 'deeper/32-east-and-west', reason: { zh: '背景 · 东方和西方：1054 年的大分裂', en: "Background · East and West: the great schism of 1054" } },
   ],
 };
 
