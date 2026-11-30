@@ -93,4 +93,3 @@ In 1535 Luther wrote a short book, A Simple Way to Pray, for a barber named Pete
 
 你也可以这样试：每次只取主祷文的一句，用自己的话把它展开，慢慢说给神听。<br>
 You can try this too: take one line of the Lord's Prayer at a time, put it into your own words, and say it slowly to God.
-
