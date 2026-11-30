@@ -52,6 +52,11 @@ further:
   - label: { zh: "神的名字与称号", en: "Names and Titles of God" }
     path: Bible_Timeline/Names_of_God_Bilingual.md
     why: { zh: "从神的名字看圣经怎样描述神的主权和信实。", en: "Shows from God's names how the Bible describes his sovereignty and faithfulness." }
+sources:
+  - label: { zh: "多特会议（维基百科）", en: "Synod of Dort (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Synod_of_Dort"
+  - label: { zh: "亚米念（维基百科）", en: "Jacobus Arminius (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Jacobus_Arminius"
 ---
 
 ## 圣经两方面的说法 | What the Bible says on both sides

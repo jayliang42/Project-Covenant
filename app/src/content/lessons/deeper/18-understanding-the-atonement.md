@@ -52,6 +52,11 @@ further:
   - label: { zh: "神圣洁的爱与公义的忿怒（双语讲道研读笔记）", en: "God's Holy Love and Righteous Wrath (Bilingual Study)" }
     path: Bilingual_Notes/2026-02-25_Wednesday_Gods_Holy_Love_and_Righteous_Wrath.md
     why: { zh: "讲十字架怎样同时显出神的爱和公义。", en: "Explains how the cross shows both God's love and his justice." }
+sources:
+  - label: { zh: "赎罪论的历史和理论（Thomas Nettles，The Gospel Coalition）", en: "History and theories of atonement (Thomas Nettles, The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/essay/history-theories-atonement/"
+  - label: { zh: "基督得胜（维基百科）", en: "Christus Victor (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Christus_Victor"
 ---
 
 ## 新约用了好几种画面 | The New Testament uses several pictures

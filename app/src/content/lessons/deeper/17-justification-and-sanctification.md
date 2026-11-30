@@ -52,6 +52,9 @@ further:
   - label: { zh: "补充学习：圣灵使人美善", en: "Supplemental Study: The Spirit Beautifies" }
     path: Bilingual_Notes/Supplemental_Delighting_in_the_Trinity_Chapter_4_The_Spirit_Beautifies.md
     why: { zh: "讲圣灵怎样一步步改变信徒的生命。", en: "Explains how the Spirit changes believers' lives step by step." }
+sources:
+  - label: { zh: "关于称义教义的联合声明（维基百科）", en: "Joint Declaration on the Doctrine of Justification (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Joint_Declaration_on_the_Doctrine_of_Justification"
 ---
 
 ## 两个词，两件事 | Two words, two things
@@ -95,5 +98,5 @@ The usual means of sanctification are ordinary: reading Scripture, prayer, churc
 
 ## 不同传统的说法 | How traditions put it
 
-天主教传统通常把称义理解为神使人内在成为义的过程，和成圣联系得更紧。新教传统强调称义是神的宣告，和成圣有分别。1999 年信义宗世界联会和天主教会的《关于称义教义的联合声明》，表示双方在基本真理上有共识，用词和侧重仍有不同。东正教传统常用“神化”（theosis）来描述人在基督里被更新、分享神的生命。<br>
-Catholic tradition usually understands justification as God making a person inwardly righteous, closely linked with sanctification. Protestant traditions stress that justification is God's declaration, distinct from sanctification. In the 1999 Joint Declaration on the Doctrine of Justification, the Lutheran World Federation and the Catholic Church stated a consensus on basic truths while their wording and emphases still differ. Eastern Orthodox tradition often uses “theosis” to describe being renewed in Christ and sharing in God's life.
+天主教传统通常把称义理解为神使人内在成为义的过程，和成圣联系得更紧。新教传统强调称义是神的宣告，和成圣有分别。1999 年信义宗世界联会和天主教会的《关于称义教义的联合声明》，表示双方在基本真理上有共识，用词和侧重仍有不同；声明说，特兰托会议在称义问题上的绝罚不适用于声明里所表述的信义宗教导。后来世界循道宗协会（2006 年）、普世圣公宗（2016 年）和世界归正教会联盟（2017 年）也先后表示认同。东正教传统常用“神化”（theosis）来描述人在基督里被更新、分享神的生命。<br>
+Catholic tradition usually understands justification as God making a person inwardly righteous, closely linked with sanctification. Protestant traditions stress that justification is God's declaration, distinct from sanctification. In the 1999 Joint Declaration on the Doctrine of Justification, the Lutheran World Federation and the Catholic Church stated a consensus on basic truths while their wording and emphases still differ; the declaration says that the Council of Trent's condemnations on justification do not apply to the Lutheran teaching it sets out. The World Methodist Council (2006), the Anglican Communion (2016), and the World Communion of Reformed Churches (2017) later affirmed it as well. Eastern Orthodox tradition often uses “theosis” to describe being renewed in Christ and sharing in God's life.
