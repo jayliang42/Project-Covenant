@@ -6,7 +6,7 @@ summary:
   zh: "哥林多教会有很多问题：分党、淫乱、彼此告状、祭偶像之物、聚会混乱、怀疑复活。保罗一个一个回答，并把一切都带回到十字架、爱和复活。本课介绍这封信的背景、结构，以及它怎样帮助今天的教会处理问题。"
   en: "The church at Corinth had many problems: factions, sexual immorality, lawsuits, food offered to idols, disorderly worship, doubts about the resurrection. Paul answers them one by one and brings everything back to the cross, love, and the resurrection. This lesson introduces the letter's background and structure and how it helps churches handle problems today."
 unit: book-guides
-order: 24
+order: 26
 minutes: 9
 status: published
 review: checked

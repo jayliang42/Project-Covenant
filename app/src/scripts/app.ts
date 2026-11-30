@@ -202,6 +202,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/07-reading-psalms-and-wisdom': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 苦难和约伯记', en: 'Related question · Suffering and Job' } },
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: 'Next · How to read the prophets' } },
+    { id: 'deeper/93-guide-ecclesiastes', reason: { zh: '读深一点 · 逐卷导读：传道书', en: "Going deeper · Book guide: Ecclesiastes" } },
+    { id: 'deeper/94-guide-proverbs', reason: { zh: '读深一点 · 逐卷导读：箴言', en: "Going deeper · Book guide: Proverbs" } },
   ],
   'deeper/08-reading-the-prophets': [
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳', en: 'Background · Kings, prophets, and exile' } },
@@ -685,6 +687,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/27-peter', reason: { zh: '背景 · 彼得：跌倒又被挽回的门徒', en: "Background · Peter: the disciple who fell and was restored" } },
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒', en: "Background · Early Christians in the Roman Empire" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '相关一课 · 陪伴受苦的人：探访、倾听和关怀', en: "Related lesson · Walking with those who suffer" } },
+    { id: 'deeper/95-guide-2-peter-jude', reason: { zh: '接着读 · 逐卷导读：彼得后书和犹大书', en: "Next · Book guide: 2 Peter and Jude" } },
   ],
   'deeper/74-guide-leviticus': [
     { id: 'deeper/22-guide-exodus', reason: { zh: '背景 · 逐卷导读：出埃及记', en: "Background · Book guide: Exodus" } },
@@ -803,6 +806,21 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament" } },
     { id: 'curious/26-the-promised-land', reason: { zh: '入门 · 进入应许之地：约书亚、士师和路得', en: "First look · Into the promised land" } },
     { id: 'deeper/81-guide-samuel', reason: { zh: '接着读 · 逐卷导读：撒母耳记', en: "Next · Book guide: Samuel" } },
+  ],
+  'deeper/93-guide-ecclesiastes': [
+    { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · How to read the Psalms and the wisdom books" } },
+    { id: 'deeper/50-guide-job', reason: { zh: '相关一课 · 逐卷导读：约伯记', en: "Related lesson · Book guide: Job" } },
+    { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after death?" } },
+  ],
+  'deeper/94-guide-proverbs': [
+    { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · How to read the Psalms and the wisdom books" } },
+    { id: 'deeper/93-guide-ecclesiastes', reason: { zh: '接着读 · 逐卷导读：传道书', en: "Next · Book guide: Ecclesiastes" } },
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理', en: "Related lesson · The ethics of speech" } },
+  ],
+  'deeper/95-guide-2-peter-jude': [
+    { id: 'deeper/73-guide-1-peter', reason: { zh: '背景 · 逐卷导读：彼得前书', en: "Background · Book guide: 1 Peter" } },
+    { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典', en: "Going deeper · Inspiration, authority, and canon" } },
+    { id: 'new/33-recognizing-false-teaching', reason: { zh: '动手做 · 怎样分辨异端和有害的团体', en: "Try it · How to recognise false teaching and harmful groups" } },
   ],
 };
 
