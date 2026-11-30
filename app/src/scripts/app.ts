@@ -37,6 +37,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/07-what-jesus-taught': [
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '相关问题 · 恩典和道德努力有什么不同', en: 'Related question · How grace differs from moral effort' } },
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 用主祷文祷告', en: 'Try it · Praying the Lord’s Prayer' } },
+    { id: 'curious/34-sermon-on-the-mount', reason: { zh: '接着读 · 登山宝训：一段一段读马太福音 5–7 章', en: "Next · The Sermon on the Mount, section by section" } },
   ],
   'seeking/01-questions-are-welcome': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '最常问 · 良善的神和苦难', en: 'Most asked · A good God and suffering' } },
@@ -988,6 +989,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/33-esther': [
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
     { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
+  ],
+  'curious/34-sermon-on-the-mount': [
+    { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣教导了什么：登山宝训与比喻', en: "Background · What Jesus taught" } },
+    { id: 'deeper/71-guide-matthew', reason: { zh: '读深一点 · 逐卷导读：马太福音', en: "Going deeper · Book guide: Matthew" } },
+    { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments" } },
   ],
 };
 
