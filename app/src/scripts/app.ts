@@ -446,6 +446,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/36-sexual-ethics': [
     { id: 'deeper/35-marriage-divorce-remarriage', reason: { zh: '先读 · 婚姻、离婚和再婚', en: "Read first · Marriage, divorce, and remarriage" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 面对试探', en: "Related lesson · Facing temptation" } },
+    { id: 'deeper/87-guide-song-of-songs', reason: { zh: '相关一课 · 逐卷导读：雅歌', en: "Related lesson · Book guide: the Song of Songs" } },
   ],
   'curious/24-paul': [
     { id: 'deeper/09-reading-the-letters', reason: { zh: '读深一点 · 怎样读保罗的书信', en: "Going deeper · How to read Paul's letters" } },
@@ -480,6 +481,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/42-church-government': [
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 找教会时了解它怎样治理', en: "Try it · Ask how a church is governed when looking for one" } },
+    { id: 'deeper/84-guide-pastoral-epistles', reason: { zh: '背景 · 逐卷导读：提摩太前后书和提多书', en: "Background · Book guide: 1 and 2 Timothy and Titus" } },
   ],
   'new/26-meditating-and-memorizing': [
     { id: 'new/01-reading-every-day', reason: { zh: '相关一课 · 每天读一点圣经', en: "Related lesson · Reading a little every day" } },
@@ -537,6 +539,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/52-guide-ephesians': [
     { id: 'deeper/09-reading-the-letters', reason: { zh: '相关一课 · 怎样读新约书信', en: "Related lesson · How to read the New Testament letters" } },
     { id: 'deeper/70-guide-philippians', reason: { zh: '相关一课 · 逐卷导读：腓立比书', en: "Related lesson · Book guide: Philippians" } },
+    { id: 'deeper/85-guide-colossians-philemon', reason: { zh: '相关一课 · 逐卷导读：歌罗西书和腓利门书', en: "Related lesson · Book guide: Colossians and Philemon" } },
   ],
   'deeper/53-guide-james': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: "Going deeper · Justification and sanctification" } },
@@ -572,6 +575,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/26-the-promised-land': [
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争', en: "Related question · War in the Old Testament" } },
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '读深一点 · 怎样读旧约的叙事', en: "Going deeper · How to read Old Testament narrative" } },
+    { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
   ],
   'deeper/59-the-exodus-theme': [
     { id: 'curious/10-out-of-egypt', reason: { zh: '入门 · 出埃及的故事', en: "First look · The story of the exodus" } },
@@ -625,6 +629,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/67-guide-1-corinthians': [
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗', en: "Related question · Did Jesus really rise?" } },
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
+    { id: 'deeper/88-guide-2-corinthians', reason: { zh: '接着读 · 逐卷导读：哥林多后书', en: "Next · Book guide: 2 Corinthians" } },
   ],
   'new/32-the-church-year': [
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '背景 · 圣诞节在纪念什么', en: "Background · What Christmas celebrates" } },
@@ -747,6 +752,31 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '入门 · 我信圣灵', en: "First look · I believe in the Holy Spirit" } },
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '读深一点 · 属灵恩赐今天还有吗？', en: "Going deeper · Are the spiritual gifts still given today?" } },
     { id: 'deeper/32-east-and-west', reason: { zh: '背景 · 东方和西方：1054 年的大分裂', en: "Background · East and West: the great schism of 1054" } },
+  ],
+  'deeper/84-guide-pastoral-epistles': [
+    { id: 'deeper/42-church-government', reason: { zh: '读深一点 · 教会怎样治理', en: "Going deeper · How churches are governed" } },
+    { id: 'deeper/41-women-in-ministry', reason: { zh: '相关一课 · 女性在教会中的服事', en: "Related lesson · Women in church ministry" } },
+    { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '相关一课 · 圣经的默示、权威和正典', en: "Related lesson · Inspiration, authority, and canon" } },
+  ],
+  'deeper/85-guide-colossians-philemon': [
+    { id: 'deeper/52-guide-ephesians', reason: { zh: '相关一课 · 逐卷导读：以弗所书', en: "Related lesson · Book guide: Ephesians" } },
+    { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
+    { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Truly God and truly human" } },
+  ],
+  'deeper/86-guide-ruth-esther': [
+    { id: 'curious/26-the-promised-land', reason: { zh: '入门 · 进入应许之地：约书亚、士师和路得', en: "First look · Into the promised land: Joshua, the judges, and Ruth" } },
+    { id: 'curious/22-feasts-of-israel', reason: { zh: '背景 · 圣经里的节期：以色列人一年怎样过', en: "Background · The feasts of the Bible: Israel's year" } },
+    { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '相关一课 · 逐卷导读：以斯拉记和尼希米记', en: "Related lesson · Book guide: Ezra and Nehemiah" } },
+  ],
+  'deeper/87-guide-song-of-songs': [
+    { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
+    { id: 'deeper/36-sexual-ethics', reason: { zh: '读深一点 · 性伦理', en: "Going deeper · Sexual ethics" } },
+    { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · How to read the Psalms and the wisdom books" } },
+  ],
+  'deeper/88-guide-2-corinthians': [
+    { id: 'deeper/67-guide-1-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多前书', en: "Background · Book guide: 1 Corinthians" } },
+    { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer" } },
+    { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
   ],
 };
 
