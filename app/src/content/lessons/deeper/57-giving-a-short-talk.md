@@ -49,6 +49,9 @@ further:
   - label: { zh: "读经工具箱", en: "Bible Reading Toolkit" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md
     why: { zh: "预备分享时可以用的读经方法和工具。", en: "Reading methods and tools to use when preparing." }
+sources:
+  - label: { zh: "罗宾逊（维基百科）", en: "Haddon Robinson (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Haddon_Robinson"
 ---
 
 ## 先自己读懂 | First understand it yourself
@@ -69,6 +72,9 @@ Nehemiah records that Ezra and the Levites “read in the book, in the law of Go
 
 试着用一句话说出这段经文的中心意思。例如路加福音 15 章浪子的比喻，可以说：“天父欢喜迎接每一个回家的人，也邀请留在家里的人一起欢喜。”整个分享都围绕这一句话来安排。<br>
 Try to state the passage's main point in one sentence. For the parable of the lost son in Luke 15, for example: “The Father joyfully welcomes everyone who comes home, and invites those who stayed home to rejoice too.” Arrange the whole talk around that one sentence.
+
+这个做法在讲道学里很常见。长期教授讲道的罗宾逊（Haddon Robinson）在 *Biblical Preaching*（1980 年初版）一书里主张，一篇讲道要有一个主要的意思，下面可以再分几个小点。<br>
+This approach is common in the teaching of preaching. Haddon Robinson, who taught preaching for many years, argued in *Biblical Preaching* (first published 1980) that a sermon should carry one major idea, even if that idea breaks down into several subpoints.
 
 ## 安排内容 | Arrange the content
 

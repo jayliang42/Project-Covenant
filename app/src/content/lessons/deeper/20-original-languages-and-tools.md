@@ -52,12 +52,19 @@ further:
   - label: { zh: "词汇表", en: "Glossary" }
     path: Glossary/README.md
     why: { zh: "查圣经里重要词语的中英文意思和出处。", en: "Look up key biblical terms in Chinese and English, with where they appear." }
+sources:
+  - label: { zh: "马所拉学者（维基百科）", en: "Masoretes (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Masoretes"
+  - label: { zh: "斯特朗经文汇编（维基百科）", en: "Strong's Concordance (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Strong%27s_Concordance"
+  - label: { zh: "书评：卡森《解经谬误》（9Marks）", en: "Book review: Exegetical Fallacies by D. A. Carson (9Marks)" }
+    url: "https://www.9marks.org/review/book-review-exegetical-fallacies-by-d-a-carson/"
 ---
 
 ## 三种原文 | Three original languages
 
-- **希伯来文**：旧约的大部分是用希伯来文写的。它从右往左写，有 22 个辅音字母。原来的抄本只写辅音，元音和诵读符号是马所拉学者大约在主后 7–10 世纪加上的。<br>
-  **Hebrew**: Most of the Old Testament is in Hebrew. It is written right to left, with 22 consonant letters. The original manuscripts had only consonants; the vowel and reading marks were added by the Masoretes roughly between the 7th and 10th centuries AD.
+- **希伯来文**：旧约的大部分是用希伯来文写的。它从右往左写，有 22 个辅音字母。原来的抄本只写辅音，元音和诵读符号是马所拉学者加上的，他们的工作大约从主后 5 世纪末延续到 10 世纪。<br>
+  **Hebrew**: Most of the Old Testament is in Hebrew. It is written right to left, with 22 consonant letters. The original manuscripts had only consonants; the vowel and reading marks were added by the Masoretes, whose work ran from about the late 5th to the 10th century AD.
 - **亚兰文**：旧约有几段是亚兰文，主要在《但以理书》2–7 章和《以斯拉记》4–7 章的一部分。耶稣日常说的很可能是亚兰文，福音书保留了几句，例如“大利大，古米！”（可 5:41）。<br>
   **Aramaic**: A few sections of the Old Testament are in Aramaic, mainly parts of Daniel 2–7 and Ezra 4–7. Jesus probably spoke Aramaic day to day, and the Gospels keep a few of his words, such as “Talitha cumi!” (Mark 5:41).
 - **希腊文**：新约是用当时通行的希腊文（Koine）写的。它有 24 个字母，动词变化很丰富，能表达细致的时态和语气。<br>
@@ -74,8 +81,8 @@ further:
 
 1. **对照几个译本**：这是最简单也最有用的办法。直译的译本贴近原文的结构，意译的译本读起来更顺。几个译本不同的地方，往往就是原文有讲究的地方。<br>
    **Compare translations**: This is the simplest and most useful method. Literal translations stay close to the original structure; meaning-based translations read more smoothly. Where translations differ is often where the original has something worth noticing.
-2. **经文汇编（concordance）**：可以查一个词在圣经里出现的所有地方。英文常用的有 19 世纪末出版的《斯特朗经文汇编》（Strong's），它给每个原文词编了号码。<br>
-   **Concordance**: Lets you find every place a word appears in the Bible. A common English one is Strong's Concordance, published in the late 19th century, which gives each original-language word a number.
+2. **经文汇编（concordance）**：可以查一个词在圣经里出现的所有地方。英文常用的有 1890 年出版的《斯特朗经文汇编》（Strong's），编者是美国学者斯特朗（James Strong）。它给每个原文词编了号码，叫作“斯特朗编号”，很多网上工具至今仍用这套编号。<br>
+   **Concordance**: Lets you find every place a word appears in the Bible. A common English one is Strong's Concordance, published in 1890 by the American scholar James Strong. It gives each original-language word a number, known as a “Strong's number,” and many online tools still use these numbers.
 3. **原文对照本（interlinear）**：在原文下面逐字标出中文或英文。适合查某个词，不适合拿来当译本读，因为逐字对照常常不通顺。<br>
    **Interlinear Bible**: Puts a Chinese or English word under each original word. It is good for looking up a word, but not for reading as a translation, because word-for-word renderings are often awkward.
 4. **研读本圣经和注释书**：研读本的注释会说明背景、难词和不同的解释。<br>
@@ -90,8 +97,8 @@ further:
 - **把所有意思都塞进去**：一个词在字典里有好几个意思，在一处经文里通常只用其中一个，要看上下文。<br>
   **Loading in every meaning**: A word may have several meanings in the dictionary, but in a given passage it usually carries one. The context decides.
 
-这些错误在讲道和网上文章里都常见。学者卡森（D. A. Carson）在 *Exegetical Fallacies*（《解经谬误》）一书里专门讨论过这些问题。<br>
-These mistakes are common in sermons and online articles. The scholar D. A. Carson discusses them in his book *Exegetical Fallacies*.
+这些错误在讲道和网上文章里都常见。学者卡森（D. A. Carson）在 *Exegetical Fallacies*（《解经谬误》，1984 年初版）一书里专门讨论过这些问题。第三种错误，他称为“不当的整体转移”（illegitimate totality transfer）。<br>
+These mistakes are common in sermons and online articles. The scholar D. A. Carson discusses them in his book *Exegetical Fallacies* (first published 1984). He calls the third mistake “illegitimate totality transfer.”
 
 以斯拉时代的利未人“清清楚楚地念神的律法书，讲明意思，使百姓明白所念的”（尼 8:8）。查原文和用工具书，目的也是这样：明白经文本来的意思。<br>
 In Ezra's time, the Levites “read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading” (Nehemiah 8:8). Looking at the original languages and using study tools serves the same purpose: understanding what the text means.

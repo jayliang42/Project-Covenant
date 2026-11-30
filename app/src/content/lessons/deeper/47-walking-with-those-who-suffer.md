@@ -45,6 +45,9 @@ check:
       - { zh: "对方请你帮忙接孩子", en: "The person asks you to help pick up their children" }
     answer: 0
     explain: { zh: "这时先顾安全，及时联系当地的紧急服务。“小组里遇到难处时怎么办”一课讲得更详细。", en: "Put safety first and contact local emergency services promptly. The lesson on hard moments in a group covers this in more detail." }
+sources:
+  - label: { zh: "圈子理论（维基百科）", en: "Ring theory (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Ring_theory_(psychology)"
 ---
 
 ## 先陪伴 | Be present first
@@ -84,6 +87,9 @@ Proverbs says, “As one who takes away a garment in cold weather... so is one w
   “I know exactly how you feel.” Even with similar experiences, each person's pain is different. Try instead, “I can't fully understand, but I want to be with you.”
 - 追问原因或给对方讲道理。约伯的朋友就是在这里出了错。<br>
   Probing for causes or lecturing. This is where Job's friends went wrong.
+
+临床心理学家西尔克（Susan Silk）和她的丈夫 2013 年在《洛杉矶时报》上提出一个简单的“圈子”图，后来常被称为“圈子理论”。把受苦的人放在最中间，往外一圈一圈是家人、朋友、同事和一般认识的人。原则是“往里安慰，往外倾诉”：对比自己更靠近中心的人，只给安慰和支持；自己的担心、害怕和难过，向更外圈的人说。<br>
+In 2013 the clinical psychologist Susan Silk and her husband described a simple diagram of circles in the *Los Angeles Times*, later often called “ring theory.” Put the person who is suffering in the centre, with rings of family, friends, colleagues, and acquaintances around them. The rule is “comfort in, dump out”: to anyone closer to the centre than you, offer only comfort and support; take your own worry, fear, and sadness to people in rings further out.
 
 ## 持续的关怀 | Ongoing care
 

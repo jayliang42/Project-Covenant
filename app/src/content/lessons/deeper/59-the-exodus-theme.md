@@ -49,6 +49,11 @@ further:
   - label: { zh: "圣经中的节期", en: "Feasts of the Bible" }
     path: Bible_Timeline/Feasts_of_the_Bible_Bilingual.md
     why: { zh: "了解逾越节和除酵节的来历和意义。", en: "Learn the origin and meaning of Passover and the Feast of Unleavened Bread." }
+sources:
+  - label: { zh: "讲述出埃及的故事（维基百科）", en: "Telling the Story of the Exodus (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Telling_the_Story_of_the_Exodus"
+  - label: { zh: "密西拿（维基百科）", en: "Mishnah (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Mishnah"
 ---
 
 ## 原来的出埃及 | The original exodus
@@ -67,10 +72,24 @@ The order matters. The Ten Commandments begin, “I am Yahweh your God, who brou
 以色列人每年守逾越节，记念出埃及（出 12 章）。诗篇一再述说神在埃及和红海行的奇事（例如诗 78、105、136 篇）。先知也常提醒百姓：神曾领他们出埃及。<br>
 Each year Israel kept the Passover to remember the exodus (Exodus 12). The Psalms retell again and again God's wonders in Egypt and at the Red Sea (for example Psalms 78, 105, and 136). The prophets also reminded the people that God had brought them out of Egypt.
 
+## 讲给下一代听 | Telling the next generation
+
+出埃及记吩咐父母在守节的时候讲给孩子听：“当那日，你要告诉你的儿子说：这是因耶和华在我出埃及的时候为我所行的事”（出 13:8）。申命记也设想孩子会问律例是什么意思，父母就回答：“我们在埃及作过法老的奴仆；耶和华用大能的手将我们从埃及领出来”（申 6:21）。<br>
+Exodus tells parents to explain the feast to their children: “You shall tell your son in that day, saying, ‘It is because of that which Yahweh did for me when I came out of Egypt’” (Exodus 13:8). Deuteronomy pictures a child asking what the laws mean, and the parent answering, “We were Pharaoh's slaves in Egypt. Yahweh brought us out of Egypt with a mighty hand” (Deuteronomy 6:21).
+
+以色列人献初熟的土产时，要在神面前说一段话，开头是“我祖原是一个将亡的亚兰人，下到埃及寄居”（申 26:5），接着简短地讲出埃及和进迦南。注意这些话用的是“我”和“我们”：后来的世代把出埃及当作自己的故事来讲。<br>
+When Israelites brought their firstfruits, they spoke a set confession before God, beginning, “My father was a Syrian ready to perish. He went down into Egypt” (Deuteronomy 26:5), and briefly retelling the exodus and the entry into Canaan. These words use “I” and “we”: later generations told the exodus as their own story.
+
+犹太传统延续了这个做法。《密西拿》（约主后 200 年编成）规定逾越节晚餐要讲出埃及的故事，并说每一代的人都要看自己好像亲身从埃及出来一样（Pesachim 10:5）。今天犹太家庭的逾越节家宴仍用问答的方式，把这个故事讲给孩子听。<br>
+Jewish tradition carried this on. The Mishnah (compiled around AD 200) requires the exodus story to be told at the Passover meal and says that in every generation a person should see himself as if he personally came out of Egypt (Pesachim 10:5). Jewish families today still tell the story to their children at the Passover Seder through questions and answers.
+
 ## 新的出埃及 | A new exodus
 
 被掳到巴比伦以后，先知用出埃及的图画来描写神将来的拯救。以赛亚说：“耶和华在沧海中开道，在大水中开路……你们不要记念从前的事……看哪，我要做一件新事”（赛 43:16-19）。神要再一次带领百姓穿过旷野回家，而且这一次比第一次更大。<br>
 After the exile to Babylon, the prophets used the picture of the exodus to describe God's coming salvation. Isaiah says, “Yahweh, who makes a way in the sea, and a path in the mighty waters... Don't remember the former things... Behold, I will do a new thing” (Isaiah 43:16-19). God would again lead his people home through the wilderness, and this time on a greater scale.
+
+以赛亚书 40 章也说：“有人声喊着说：在旷野预备耶和华的路”（赛 40:3）。四卷福音书都用这句话介绍施洗约翰（例如可 1:3）。福音书一开始，就把耶稣的到来放在“新的出埃及”这个盼望里。<br>
+Isaiah 40 also says, “The voice of one who calls out, ‘Prepare the way of Yahweh in the wilderness!’” (Isaiah 40:3). All four Gospels use this line to introduce John the Baptist (for example Mark 1:3). From their opening, the Gospels set the coming of Jesus within this hope of a “new exodus.”
 
 ## 在耶稣身上 | In Jesus
 
