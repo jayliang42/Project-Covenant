@@ -6,7 +6,7 @@ summary:
   zh: "耶稣教导门徒饶恕人，并把这件事和神对我们的饶恕连在一起。本课看饶恕是什么、不是什么，以及伤害很深的时候可以怎样开始。"
   en: "Jesus taught his disciples to forgive and tied this to God's forgiveness of us. This lesson looks at what forgiveness is and is not, and how to begin when the hurt is serious."
 unit: living
-order: 1
+order: 2
 minutes: 7
 status: published
 review: checked

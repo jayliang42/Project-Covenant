@@ -499,12 +499,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告', en: "Related lesson · How to pray" } },
   ],
   'new/28-why-gather-every-week': [
-    { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日', en: "Going deeper · The Sabbath and the Lord's Day" } },
+    { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day" } },
     { id: 'new/05-baptism-and-communion', reason: { zh: '相关一课 · 洗礼和圣餐', en: "Related lesson · Baptism and communion" } },
   ],
   'deeper/43-humanity-and-original-sin': [
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '接着读 · 神的主权和人的选择', en: "Next · God's sovereignty and human choice" } },
     { id: 'seeking/11-what-is-sin', reason: { zh: '入门 · 圣经说的“罪”是什么', en: "First look · What the Bible means by sin" } },
+    { id: 'deeper/103-the-image-thread', reason: { zh: '读深一点 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Going deeper · The image thread" } },
   ],
   'deeper/44-mary-across-traditions': [
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '背景 · 耶稣的降生和童女怀孕', en: "Background · The birth of Jesus and the virgin birth" } },
@@ -643,7 +644,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'new/32-the-church-year': [
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '背景 · 圣诞节在纪念什么', en: "Background · What Christmas celebrates" } },
-    { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日', en: "Going deeper · The Sabbath and the Lord's Day" } },
+    { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day" } },
   ],
   'new/33-recognizing-false-teaching': [
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会怎样用信经分辨真道', en: "Background · How the early church used creeds to discern" } },
@@ -856,6 +857,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '接着读 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Next · The lamb thread" } },
     { id: 'deeper/89-guide-ezekiel', reason: { zh: '相关一课 · 逐卷导读：以西结书', en: "Related lesson · Book guide: Ezekiel" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '相关一课 · 逐卷导读：诗篇', en: "Related lesson · Book guide: Psalms" } },
+    { id: 'deeper/103-the-image-thread', reason: { zh: '接着读 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Next · The image thread" } },
   ],
   'deeper/101-guide-2-3-john': [
     { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
@@ -870,6 +872,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/03-does-god-exist', reason: { zh: '背景 · 有神吗？可以从哪里开始想这个问题', en: "Background · Does God exist? Where to start thinking about it" } },
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '接着读 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Next · Did Jesus really rise? How historians look at the evidence" } },
     { id: 'seeking/08-science-and-faith', reason: { zh: '相关一课 · 科学和信仰一定有冲突吗？', en: "Related lesson · Must science and faith be in conflict?" } },
+  ],
+  'deeper/103-the-image-thread': [
+    { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '背景 · 人是什么：神的形象、堕落和原罪', en: "Background · What is a human being?" } },
+    { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
+    { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation" } },
+  ],
+  'new/37-the-ten-commandments': [
+    { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告：从耶稣教的主祷文开始', en: "Related lesson · How to pray, starting with the Lord's Prayer" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '接着读 · 饶恕得罪我的人', en: "Next · Forgiving those who wrong me" } },
+    { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day" } },
   ],
 };
 
