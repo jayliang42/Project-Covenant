@@ -253,6 +253,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/18-understanding-the-atonement': [
     { id: 'curious/12-why-the-cross', reason: { zh: '概览 · 耶稣为什么死在十字架上', en: 'Overview · Why Jesus died on a cross' } },
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 幔子裂开和神的同在', en: 'Related lesson · The torn veil and God’s presence' } },
+    { id: 'deeper/99-the-lamb-thread', reason: { zh: '背景 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Background · The lamb thread" } },
   ],
   'deeper/19-sovereignty-and-choice': [
     { id: 'seeking/13-counting-the-cost', reason: { zh: '相关一课 · 跟随耶稣的选择', en: 'Related lesson · The choice to follow Jesus' } },
@@ -586,6 +587,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/59-the-exodus-theme': [
     { id: 'curious/10-out-of-egypt', reason: { zh: '入门 · 出埃及的故事', en: "First look · The story of the exodus" } },
     { id: 'deeper/22-guide-exodus', reason: { zh: '相关一课 · 逐卷读出埃及记', en: "Related lesson · A guide to Exodus" } },
+    { id: 'deeper/99-the-lamb-thread', reason: { zh: '接着读 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Next · The lamb thread" } },
   ],
   'deeper/60-reading-the-parables': [
     { id: 'curious/19-the-lost-son', reason: { zh: '动手做 · 读浪子的比喻', en: "Try it · Read the parable of the lost son" } },
@@ -839,6 +841,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/91-guide-kings', reason: { zh: '背景 · 逐卷导读：列王纪', en: "Background · Book guide: Kings" } },
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '接着读 · 逐卷导读：以斯拉记和尼希米记', en: "Next · Book guide: Ezra and Nehemiah" } },
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread" } },
+  ],
+  'deeper/99-the-lamb-thread': [
+    { id: 'deeper/59-the-exodus-theme', reason: { zh: '背景 · 出埃及：贯穿全本圣经的救赎图画', en: "Background · The exodus: a picture of redemption" } },
+    { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？', en: "Going deeper · What did the cross accomplish?" } },
+    { id: 'deeper/74-guide-leviticus', reason: { zh: '相关一课 · 逐卷导读：利未记', en: "Related lesson · Book guide: Leviticus" } },
   ],
 };
 
