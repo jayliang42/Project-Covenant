@@ -74,13 +74,21 @@ Many churches hold a Sunday service of about one to two hours, usually with sing
 去过几次以后，可以试着参加一个小组或查经班。在大聚会里不容易认识人，小组里比较容易建立关系。<br>
 After a few visits, try joining a small group or Bible study. It is hard to get to know people in a large service, and easier in a small group.
 
+## 在一间教会扎根 | Putting down roots
+
+最早的信徒“都恒心遵守使徒的教训，彼此交接，擘饼，祈祷”（徒 2:42）。这四件事今天仍然是教会生活的样子：听神的话，彼此相交，守圣餐，一起祷告。<br>
+The earliest believers “continued steadfastly in the apostles' teaching and fellowship, in the breaking of bread, and prayer” (Acts 2:42). These four things still describe church life today: hearing God's word, sharing life together, the Lord's Supper, and praying together.
+
+找到一间教会以后，不要一直换来换去。固定在一个地方，别人才能认识你，你也才能认识别人。希伯来书说：“又要彼此相顾，激发爱心，勉励行善。你们不可停止聚会”（来 10:24-25）。很多教会有成为会员的课程，可以问问牧者。<br>
+Once you have found a church, try not to keep moving from one to another. Staying in one place lets people get to know you, and you them. Hebrews says, “Let's consider how to provoke one another to love and good works, not forsaking our own assembling together” (Hebrews 10:24-25). Many churches offer a membership class; you can ask a pastor about it.
+
 ## 教会让你失望的时候 | When church disappoints you
 
 教会是由蒙恩的罪人组成的。时间长了，你可能会被人误解、伤害，或者对一些做法有意见。保罗写给教会的信里，常常处理的就是这些问题。他劝信徒“用爱心互相宽容，用和平彼此联络，竭力保守圣灵所赐合而为一的心”（弗 4:2-3）。<br>
 The church is made up of forgiven sinners. Over time you may be misunderstood or hurt, or disagree with how things are done. Many of Paul's letters to churches deal with exactly these problems. He urges believers to bear “with one another in love, being eager to keep the unity of the Spirit in the bond of peace” (Ephesians 4:2–3).
 
-遇到问题时，可以先直接和对方谈（太 18:15），也可以找你信任的领袖聊。不要只在背后议论。<br>
-When problems come, first talk directly with the person involved (Matthew 18:15), or speak with a leader you trust. Avoid talking only behind people's backs.
+遇到问题时，可以先直接和对方谈（太 18:15），也可以找你信任的领袖聊。不要只在背后议论。“教会里有矛盾的时候”一课讲得更详细。<br>
+When problems come, first talk directly with the person involved (Matthew 18:15), or speak with a leader you trust. Avoid talking only behind people's backs. The lesson “When there is conflict in the church” goes into more detail.
 
 有些情况确实需要离开，例如教会不再讲纯正的福音，或者有人滥用权力、隐瞒伤害。这时可以请成熟的基督徒朋友帮你判断，再找一间新的教会。<br>
 Some situations do call for leaving, for example when a church no longer preaches the true gospel, or when leaders abuse their power or cover up harm. In that case, ask mature Christian friends to help you think it through, and then look for a new church.

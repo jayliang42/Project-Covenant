@@ -52,6 +52,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/Diatessaron"
   - label: { zh: "体裁的意义：福音书是哪一类古代传记？（The Bible and Interpretation）", en: "Genre Matters: What Kind of Bioi are the Canonical Gospels? (The Bible and Interpretation)" }
     url: "https://bibleinterp.arizona.edu/node/3135"
+  - label: { zh: "马可福音（维基百科）", en: "Gospel of Mark (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Gospel_of_Mark"
 ---
 
 ## 四个人写同一个人 | Four writers, one person
@@ -64,6 +66,14 @@ Scholars do not all agree on the dates. The majority view is that Mark was writt
 
 路加在书的开头说，他“从起头都详细考察了”，要按次序写下来，使读者“知道所学之道都是确实的”（路 1:3-4）。<br>
 Luke says at the start of his book that he “traced the course of all things accurately from the first” and wrote in order so that his reader might “know the certainty” of what he had been taught (Luke 1:3–4).
+
+## 是谁写的 | Who wrote them
+
+四福音书正文都没有写出作者的名字。古代的人物传记不署名也很常见，例如普鲁塔克和苏维托尼乌斯的作品。现存的抄本都有“马可福音”（“照马可所传的”）这类标题，而且写法一致，有学者认为这说明标题很早就加上了。<br>
+None of the four Gospels names its author in the text. That was common for ancient biographies, such as the works of Plutarch and Suetonius. The surviving manuscripts all carry titles such as “according to Mark,” and do so consistently; some scholars take this as a sign that the titles were attached early.
+
+2 世纪初，希拉波立的帕皮亚记下一个传统：马可福音是根据彼得的讲道写成的，马可曾是彼得的翻译和同工。学者对这些早期传统可信到什么程度看法不一：有人接受传统的作者，有人认为作者另有其人，也有人持中间的看法。<br>
+In the early second century Papias of Hierapolis recorded a tradition that Mark's Gospel was based on Peter's preaching, written down by Mark, Peter's interpreter and companion. Scholars differ on how far these early traditions can be trusted: some accept the traditional authors, some think the authors were others, and some take positions in between.
 
 ## 为什么不合成一本 | Why not merge them into one
 
