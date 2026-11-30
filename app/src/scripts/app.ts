@@ -683,7 +683,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'curious/28-jonah': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: "Going deeper · How to read the prophets" } },
-    { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son" } },
+    { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve" } },
     { id: 'curious/30-daniel', reason: { zh: '接着读 · 但以理：在异乡忠心的人', en: "Next · Daniel: faithful in a foreign land" } },
   ],
@@ -883,6 +883,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '背景 · 人是什么：神的形象、堕落和原罪', en: "Background · What is a human being?" } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation" } },
+    { id: 'deeper/106-exile-and-homecoming', reason: { zh: '接着读 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Next · Exile and homecoming" } },
   ],
   'new/37-the-ten-commandments': [
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告：从耶稣教的主祷文开始', en: "Related lesson · How to pray, starting with the Lord's Prayer" } },
@@ -911,6 +912,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/11-ancient-near-east', reason: { zh: '背景 · 旧约的世界：古代近东背景', en: "Background · The world of the Old Testament" } },
     { id: 'curious/26-the-promised-land', reason: { zh: '相关一课 · 进入应许之地：约书亚、士师和路得', en: "Related lesson · Into the promised land" } },
     { id: 'curious/31-elijah', reason: { zh: '相关一课 · 以利亚：迦密山上的火和微小的声音', en: "Related lesson · Elijah: fire on Mount Carmel and a still small voice" } },
+  ],
+  'deeper/106-exile-and-homecoming': [
+    { id: 'deeper/59-the-exodus-theme', reason: { zh: '背景 · 出埃及：贯穿全本圣经的救赎图画', en: "Background · The exodus: a picture of redemption" } },
+    { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
+    { id: 'deeper/63-creation-and-new-creation', reason: { zh: '接着读 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Next · Creation and new creation" } },
   ],
 };
 
