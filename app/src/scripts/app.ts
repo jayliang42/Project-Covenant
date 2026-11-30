@@ -596,6 +596,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗', en: "Related question · Did Jesus really rise?" } },
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
   ],
+  'new/32-the-church-year': [
+    { id: 'curious/16-the-birth-of-jesus', reason: { zh: '背景 · 圣诞节在纪念什么', en: "Background · What Christmas celebrates" } },
+    { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日', en: "Going deeper · The Sabbath and the Lord's Day" } },
+  ],
+  'new/33-recognizing-false-teaching': [
+    { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会怎样用信经分辨真道', en: "Background · How the early church used creeds to discern" } },
+    { id: 'new/10-finding-a-church', reason: { zh: '相关一课 · 怎样找一间健康的教会', en: "Related lesson · How to find a healthy church" } },
+  ],
 };
 
 const data: { tracks: TrackInfo[] } = JSON.parse(document.getElementById('app-data')?.textContent || '{"tracks":[]}');
