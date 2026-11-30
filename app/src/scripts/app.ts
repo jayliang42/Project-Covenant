@@ -257,6 +257,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/12-why-the-cross', reason: { zh: '概览 · 耶稣为什么死在十字架上', en: 'Overview · Why Jesus died on a cross' } },
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 幔子裂开和神的同在', en: 'Related lesson · The torn veil and God’s presence' } },
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '背景 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Background · The lamb thread" } },
+    { id: 'deeper/108-union-with-christ', reason: { zh: '接着读 · 在基督里：与基督联合', en: "Next · In Christ: union with Christ" } },
   ],
   'deeper/19-sovereignty-and-choice': [
     { id: 'seeking/13-counting-the-cost', reason: { zh: '相关一课 · 跟随耶稣的选择', en: 'Related lesson · The choice to follow Jesus' } },
@@ -922,6 +923,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/107-welcoming-newcomers': [
     { id: 'curious/23-common-words', reason: { zh: '相关一课 · 十个常听到的词：福音、恩典、罪、信……', en: "Related lesson · Ten words you keep hearing" } },
     { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
+  ],
+  'deeper/108-union-with-christ': [
+    { id: 'deeper/18-understanding-the-atonement', reason: { zh: '背景 · 十字架成就了什么？教会历史上的几种理解', en: "Background · What did the cross accomplish?" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '接着读 · 称义和成圣：神的宣告和一生的改变', en: "Next · Justification and sanctification" } },
+    { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '相关一课 · 洗礼和圣餐：各传统的理解', en: "Related lesson · Baptism and the Lord's Supper across the traditions" } },
   ],
 };
 
