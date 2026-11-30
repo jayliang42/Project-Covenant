@@ -132,6 +132,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/14-the-church-begins': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗去过的罗马城市', en: 'Background · The Roman cities Paul visited' } },
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '相关一课 · 圣灵是谁', en: 'Related lesson · Who the Holy Spirit is' } },
+    { id: 'curious/35-stephen-and-philip', reason: { zh: '接着读 · 司提反和腓利：福音走出耶路撒冷', en: "Next · Stephen and Philip" } },
   ],
   'curious/15-new-heaven-new-earth': [
     { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: 'Going deeper · How to read Revelation' } },
@@ -1032,6 +1033,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '背景 · 我信耶稣基督，上帝的独生子', en: "Background · I believe in Jesus Christ, his only Son" } },
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '接着读 · 我信圣灵', en: "Next · I believe in the Holy Spirit" } },
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the millennium" } },
+  ],
+  'curious/35-stephen-and-philip': [
+    { id: 'curious/14-the-church-begins', reason: { zh: '背景 · 从耶路撒冷到地极：教会是怎样开始的', en: "Background · From Jerusalem to the ends of the earth" } },
+    { id: 'curious/24-paul', reason: { zh: '接着读 · 保罗：从逼迫教会的人到使徒', en: "Next · Paul: from persecutor of the church to apostle" } },
+    { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
   ],
 };
 
