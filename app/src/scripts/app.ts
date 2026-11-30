@@ -1000,6 +1000,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
     { id: 'deeper/60-reading-the-parables', reason: { zh: '读深一点 · 怎样读耶稣的比喻', en: "Going deeper · How to read Jesus' parables" } },
+    { id: 'deeper/115-telling-time-in-the-bible', reason: { zh: '接着读 · 圣经里的时间：巳初、午正、四更天', en: "Next · Telling time in the Bible" } },
+  ],
+  'deeper/115-telling-time-in-the-bible': [
+    { id: 'deeper/114-coins-in-the-new-testament', reason: { zh: '相关一课 · 新约里的钱：一钱银子、他连得和寡妇的两个小钱', en: "Related lesson · Money in the New Testament" } },
+    { id: 'seeking/23-does-the-bible-contradict-itself', reason: { zh: '相关问题 · 圣经有没有自相矛盾？', en: "Related question · Does the Bible contradict itself?" } },
   ],
 };
 
