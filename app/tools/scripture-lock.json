@@ -2249,6 +2249,14 @@
    "Behold, Moses and Elijah appeared to them talking with him.",
    "忽然，有摩西、以利亚向他们显现，同耶稣说话。"
   ],
+  "Matthew 17:24": [
+   "When they had come to Capernaum, those who collected the didrachma coins came to Peter, and said, “Doesn’t your teacher pay the didrachma?”",
+   "到了迦百农，有收丁税的人来见彼得，说：「你们的先生不纳丁税（丁税约有半块钱）吗？」"
+  ],
+  "Matthew 17:27": [
+   "But, lest we cause them to stumble, go to the sea, cast a hook, and take up the first fish that comes up. When you have opened its mouth, you will find a stater coin. Take that, and give it to them for me and you.”",
+   "但恐怕触犯（触犯：原文是绊倒）他们，你且往海边去钓鱼，把先钓上来的鱼拿起来，开了牠的口，必得一块钱，可以拿去给他们，作你我的税银。」"
+  ],
   "Matthew 18:15": [
    "“If your brother sins against you, go, show him his fault between you and him alone. If he listens to you, you have gained back your brother.",
    "「倘若你的弟兄得罪你，你就去，趁着只有他和你在一处的时候，指出他的错来。他若听你，你便得了你的弟兄；"
@@ -2276,6 +2284,14 @@
   "Matthew 18:22": [
    "Jesus said to him, “I don’t tell you until seven times, but, until seventy times seven.",
    "耶稣说：「我对你说，不是到七次，乃是到七十个七次。"
+  ],
+  "Matthew 18:24": [
+   "When he had begun to reconcile, one was brought to him who owed him ten thousand talents.",
+   "才算的时候，有人带了一个欠一千万银子的来。"
+  ],
+  "Matthew 18:28": [
+   "“But that servant went out, and found one of his fellow servants, who owed him one hundred denarii, and he grabbed him, and took him by the throat, saying, ‘Pay me what you owe!’",
+   "「那仆人出来，遇见他的一个同伴欠他十两银子，便揪着他，掐住他的喉咙，说：『你把所欠的还我！』"
   ],
   "Matthew 18:33": [
    "Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?’",
@@ -2308,6 +2324,10 @@
   "Matthew 19:21": [
    "Jesus said to him, “If you want to be perfect, go, sell what you have, and give to the poor, and you will have treasure in heaven; and come, follow me.”",
    "耶稣说：「你若愿意作完全人，可去变卖你所有的，分给穷人，就必有财宝在天上；你还要来跟从我。」"
+  ],
+  "Matthew 20:2": [
+   "When he had agreed with the laborers for a denarius a day, he sent them into his vineyard.",
+   "和工人讲定一天一钱银子，就打发他们进葡萄园去。"
   ],
   "Matthew 20:14": [
    "Take that which is yours, and go your way. It is my desire to give to this last just as much as to you.",
@@ -2376,6 +2396,10 @@
   "Matthew 25:46": [
    "These will go away into eternal punishment, but the righteous into eternal life.”",
    "这些人要往永刑里去；那些义人要往永生里去。」"
+  ],
+  "Matthew 26:15": [
+   "and said, “What are you willing to give me, that I should deliver him to you?” They weighed out for him thirty pieces of silver.",
+   "「我把他交给你们，你们愿意给我多少钱？」他们就给了他三十块钱。"
   ],
   "Matthew 26:29": [
    "But I tell you that I will not drink of this fruit of the vine from now on, until that day when I drink it anew with you in my Father’s Kingdom.”",
@@ -2561,6 +2585,10 @@
    "He taught, saying to them, “Isn’t it written, ‘My house will be called a house of prayer for all the nations?’ But you have made it a den of robbers!”",
    "便教训他们说：「经上不是记着说：我的殿必称为万国祷告的殿吗？你们倒使它成为贼窝了。」"
   ],
+  "Mark 12:16": [
+   "They brought it. He said to them, “Whose is this image and inscription?” They said to him, “Caesar’s.”",
+   "他们就拿了来。耶稣说：「这像和这号是谁的？」他们说：「是凯撒的。」"
+  ],
   "Mark 12:29": [
    "Jesus answered, “The greatest is, ‘Hear, Israel, the Lord our God, the Lord is one:",
    "耶稣回答说：「第一要紧的就是说：『以色列啊，你要听，主─我们神是独一的主。"
@@ -2572,6 +2600,18 @@
   "Mark 12:31": [
    "The second is like this, ‘You shall love your neighbor as yourself.’ There is no other commandment greater than these.”",
    "其次就是说：『要爱人如己。』再没有比这两条诫命更大的了。」"
+  ],
+  "Mark 12:42": [
+   "A poor widow came, and she cast in two small brass coins, which equal a quadrans coin.",
+   "有一个穷寡妇来，往里投了两个小钱，就是一个大钱。"
+  ],
+  "Mark 12:43": [
+   "He called his disciples to himself, and said to them, “Most certainly I tell you, this poor widow gave more than all those who are giving into the treasury,",
+   "耶稣叫门徒来，说：「我实在告诉你们，这穷寡妇投入库里的，比众人所投的更多。"
+  ],
+  "Mark 12:44": [
+   "for they all gave out of their abundance, but she, out of her poverty, gave all that she had to live on.”",
+   "因为，他们都是自己有余，拿出来投在里头；但这寡妇是自己不足，把她一切养生的都投上了。」"
   ],
   "Mark 13:2": [
    "Jesus said to him, “Do you see these great buildings? There will not be left here one stone on another, which will not be thrown down.”",
@@ -2808,6 +2848,10 @@
   "Luke 10:30": [
    "Jesus answered, “A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and beat him, and departed, leaving him half dead.",
    "耶稣回答说：「有一个人从耶路撒冷下耶利哥去，落在强盗手中。他们剥去他的衣裳，把他打个半死，就丢下他走了。"
+  ],
+  "Luke 10:35": [
+   "On the next day, when he departed, he took out two denarii, gave them to the host, and said to him, ‘Take care of him. Whatever you spend beyond that, I will repay you when I return.’",
+   "第二天拿出二钱银子来，交给店主，说：『你且照应他；此外所费用的，我回来必还你。』"
   ],
   "Luke 10:36": [
    "Now which of these three do you think seemed to be a neighbor to him who fell among the robbers?”",
@@ -3236,6 +3280,10 @@
   "John 11:35": [
    "Jesus wept.",
    "耶稣哭了。"
+  ],
+  "John 12:5": [
+   "“Why wasn’t this ointment sold for three hundred denarii, and given to the poor?”",
+   "说：「这香膏为什么不卖三十两银子赒济穷人呢？」"
   ],
   "John 12:24": [
    "Most certainly I tell you, unless a grain of wheat falls into the earth and dies, it remains by itself alone. But if it dies, it bears much fruit.",

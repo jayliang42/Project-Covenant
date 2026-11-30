@@ -985,6 +985,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/113-greek-philosophy-and-the-gospel': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+    { id: 'deeper/114-coins-in-the-new-testament', reason: { zh: '接着读 · 新约里的钱：一钱银子、他连得和寡妇的两个小钱', en: "Next · Money in the New Testament" } },
   ],
   'curious/33-esther': [
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
@@ -994,6 +995,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣教导了什么：登山宝训与比喻', en: "Background · What Jesus taught" } },
     { id: 'deeper/71-guide-matthew', reason: { zh: '读深一点 · 逐卷导读：马太福音', en: "Going deeper · Book guide: Matthew" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments" } },
+  ],
+  'deeper/114-coins-in-the-new-testament': [
+    { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '读深一点 · 怎样读耶稣的比喻', en: "Going deeper · How to read Jesus' parables" } },
   ],
 };
 
