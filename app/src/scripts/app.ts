@@ -146,6 +146,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/09-did-jesus-rise': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '概览 · 福音书怎样记述复活', en: 'Overview · How the Gospels tell of the resurrection' } },
     { id: 'seeking/10-four-gospels', reason: { zh: '接着读 · 为什么有四本福音书', en: 'Next · Why four Gospels' } },
+    { id: 'seeking/29-was-the-resurrection-borrowed', reason: { zh: '接着想 · 耶稣复活的故事，是不是从古代神话借来的？', en: "Thinking further · Was the resurrection story borrowed from ancient myths?" } },
   ],
   'seeking/10-four-gospels': [
     { id: 'seeking/05-manuscripts', reason: { zh: '想查证 · 抄本是怎样保存的', en: 'Checking the evidence · How the manuscripts were kept' } },
@@ -950,6 +951,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish?" } },
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
     { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus" } },
+  ],
+  'seeking/29-was-the-resurrection-borrowed': [
+    { id: 'seeking/09-did-jesus-rise', reason: { zh: '背景 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Background · Did Jesus really rise? How historians look at the evidence" } },
+    { id: 'deeper/11-ancient-near-east', reason: { zh: '读深一点 · 旧约的世界：古代近东背景', en: "Going deeper · The world of the Old Testament" } },
   ],
 };
 
