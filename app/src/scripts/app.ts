@@ -1005,6 +1005,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/115-telling-time-in-the-bible': [
     { id: 'deeper/114-coins-in-the-new-testament', reason: { zh: '相关一课 · 新约里的钱：一钱银子、他连得和寡妇的两个小钱', en: "Related lesson · Money in the New Testament" } },
     { id: 'seeking/23-does-the-bible-contradict-itself', reason: { zh: '相关问题 · 圣经有没有自相矛盾？', en: "Related question · Does the Bible contradict itself?" } },
+    { id: 'deeper/116-weights-and-measures', reason: { zh: '接着读 · 圣经里的长度和容量：肘、里和伊法', en: "Next · Measures in the Bible" } },
+  ],
+  'deeper/116-weights-and-measures': [
+    { id: 'deeper/114-coins-in-the-new-testament', reason: { zh: '相关一课 · 新约里的钱：一钱银子、他连得和寡妇的两个小钱', en: "Related lesson · Money in the New Testament" } },
+    { id: 'deeper/105-the-land-of-the-bible', reason: { zh: '相关一课 · 圣经的地理：山地、谷地、湖和沙漠', en: "Related lesson · The geography of the Bible" } },
   ],
 };
 
