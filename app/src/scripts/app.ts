@@ -924,6 +924,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '背景 · 出埃及：贯穿全本圣经的救赎图画', en: "Background · The exodus: a picture of redemption" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '接着读 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Next · Creation and new creation" } },
+    { id: 'deeper/111-the-wisdom-thread', reason: { zh: '接着读 · 智慧主线：从“敬畏耶和华”到“基督是神的智慧”', en: "Next · The wisdom thread" } },
   ],
   'deeper/107-welcoming-newcomers': [
     { id: 'curious/23-common-words', reason: { zh: '相关一课 · 十个常听到的词：福音、恩典、罪、信……', en: "Related lesson · Ten words you keep hearing" } },
@@ -960,6 +961,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/110-the-synagogue': [
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week: what happens in Sunday worship" } },
+  ],
+  'deeper/111-the-wisdom-thread': [
+    { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · Reading the Psalms and wisdom books" } },
+    { id: 'deeper/94-guide-proverbs', reason: { zh: '相关一课 · 逐卷导读：箴言', en: "Related lesson · Book guide: Proverbs" } },
+    { id: 'new/19-making-decisions', reason: { zh: '动手做 · 怎样做决定：寻求神的带领', en: "Try it · Making decisions: seeking God's leading" } },
   ],
 };
 
