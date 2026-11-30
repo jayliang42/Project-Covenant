@@ -52,6 +52,11 @@ further:
   - label: { zh: "《喜乐于三一神》门徒训练指南", en: "Delighting in the Trinity Discipleship Guide" }
     path: Bilingual_Notes/2026-01-21_to_02-25_Delighting_in_the_Trinity_Discipleship_Guide.md
     why: { zh: "一套分几周读完的三一神学习材料，适合小组使用。", en: "A study guide on the Trinity spread over several weeks, suitable for small groups." }
+sources:
+  - label: { zh: "三位一体（维基百科）", en: "Trinity (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Trinity"
+  - label: { zh: "尼西亚信经（维基百科）", en: "Nicene Creed (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Nicene_Creed"
 ---
 
 ## 圣经说了两件事 | Two things the Bible says
@@ -67,8 +72,11 @@ And the Father, the Son, and the Spirit are distinct from one another. At Jesus'
 
 ## “三位一体”这个说法 | The word “Trinity”
 
-“三位一体”这个词在圣经里找不到。早期教会为了把圣经的这些话放在一起说清楚，才用了这个词。主后 325 年的尼西亚会议和 381 年的君士坦丁堡会议，把它写进了信经：一位神，有父、子、圣灵三个位格，三者同等、同永恒。<br>
-The word “Trinity” does not appear in the Bible. The early church used it to put these biblical statements together clearly. The Council of Nicaea in AD 325 and the Council of Constantinople in AD 381 set it down in the creeds: one God in three persons, Father, Son, and Spirit, equal and eternal.
+“三位一体”这个词在圣经里找不到。早期教会为了把圣经的这些话放在一起说清楚，才用了这个词。现存记录里最早用这个词的，是 2 世纪末安提阿的提阿非罗；稍后北非的德尔图良明确地用它来讲父、子、圣灵。<br>
+The word “Trinity” does not appear in the Bible. The early church used it to put these biblical statements together clearly. The earliest recorded use of the word is by Theophilus of Antioch in the late 2nd century; a little later Tertullian in North Africa explicitly used it of the Father, the Son, and the Spirit.
+
+主后 325 年的尼西亚会议在信经里说，子和父“同质”（homoousios）。381 年的君士坦丁堡会议又加上，圣灵“与父、子同受敬拜，同享尊荣”。到 4 世纪末，“一位神，三个位格”的说法大体定了下来：父、子、圣灵同等，同是永恒的。<br>
+The Council of Nicaea in AD 325 said in its creed that the Son is “of one substance” (homoousios) with the Father. The Council of Constantinople in AD 381 added that the Holy Spirit “is worshipped and glorified together with the Father and the Son.” By the end of the 4th century the formula “one God in three persons” had largely taken shape: Father, Son, and Spirit are equal and equally eternal.
 
 ## 三种常见的误解 | Three common misunderstandings
 
@@ -76,8 +84,8 @@ The word “Trinity” does not appear in the Bible. The early church used it to
   **Tritheism**: The idea that there are three gods. This contradicts the truth that God is one.
 - **形态论**：以为只有一位神，有时以父的身份出现，有时以子或圣灵的身份出现，就像一个人换三副面具。这和耶稣受洗时三位同时出现、耶稣向父祷告的记载对不上。<br>
   **Modalism**: The idea that there is one God who sometimes appears as the Father and sometimes as the Son or the Spirit, like one person wearing three masks. This does not fit the baptism of Jesus, where all three appear together, or Jesus praying to the Father.
-- **从属论**：以为只有父是神，子和圣灵是父造的。4 世纪的亚流（Arius）这样主张，尼西亚会议否定了这个看法。<br>
-  **Subordinationism**: The idea that only the Father is God, and the Son and the Spirit were made by him. Arius taught this in the 4th century, and the Council of Nicaea rejected it.
+- **从属论**：以为只有父是神，子和圣灵是父造的，地位比父低。4 世纪的亚流（Arius）主张子是被造的，尼西亚会议否定了这个看法；后来也有人否认圣灵是神，381 年的君士坦丁堡会议回应了这个问题。<br>
+  **Subordinationism**: The idea that only the Father is God, and the Son and the Spirit were made by him and are lesser. In the 4th century Arius taught that the Son was created, and the Council of Nicaea rejected this; later some denied that the Spirit is God, and the Council of Constantinople in 381 answered that question.
 
 人常用比喻来讲三位一体，例如水、冰和水蒸气。这些比喻都有局限，有的还会把人带到形态论那里去。三位一体是神启示给人的，人可以认识，却没有办法完全想透。<br>
 People often use analogies for the Trinity, such as water, ice, and steam. All of them fall short, and some lead toward modalism. The Trinity is something God has revealed. We can know it, but we cannot fully comprehend it.

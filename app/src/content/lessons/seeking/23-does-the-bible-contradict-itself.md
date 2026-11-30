@@ -6,7 +6,7 @@ summary:
   zh: "常有人说圣经里到处是矛盾。本课用几个常被提到的例子，说明怎样分辨：哪些是读法的问题，哪些和抄写有关，哪些至今没有公认的解答；并介绍各传统对“圣经无误”的不同理解。"
   en: "People often say the Bible is full of contradictions. Using a few commonly cited examples, this lesson shows how to sort them out: which come from how we read, which relate to copying, and which still have no agreed answer. It also introduces how the traditions understand the Bible's trustworthiness differently."
 unit: big-questions
-order: 7
+order: 8
 minutes: 8
 status: published
 review: checked

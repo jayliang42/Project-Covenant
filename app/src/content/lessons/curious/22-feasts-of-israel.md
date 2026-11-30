@@ -52,6 +52,13 @@ further:
   - label: { zh: "旧约时间线", en: "Old Testament Timeline" }
     path: Bible_Timeline/Old_Testament_Timeline_Bilingual.md
     why: { zh: "查看出埃及和西奈山立约在时间线上的位置。", en: "See where the exodus and the covenant at Sinai fall on the timeline." }
+sources:
+  - label: { zh: "七七节（维基百科）", en: "Shavuot (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Shavuot"
+  - label: { zh: "犹太新年（维基百科）", en: "Rosh Hashanah (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Rosh_Hashanah"
+  - label: { zh: "光明节（维基百科）", en: "Hanukkah (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Hanukkah"
 ---
 
 ## 为什么要有节期 | Why there were feasts

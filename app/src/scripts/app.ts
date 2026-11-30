@@ -140,6 +140,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/08-science-and-faith': [
     { id: 'seeking/03-does-god-exist', reason: { zh: '相关问题 · 有神吗', en: 'Related question · Does God exist?' } },
     { id: 'curious/05-creation-and-fall', reason: { zh: '背景 · 创造和堕落', en: 'Background · Creation and fall' } },
+    { id: 'seeking/27-can-miracles-happen', reason: { zh: '接着想 · 现代人还能相信神迹吗？', en: "Thinking further · Can a modern person believe in miracles?" } },
   ],
   'seeking/09-did-jesus-rise': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '概览 · 福音书怎样记述复活', en: 'Overview · How the Gospels tell of the resurrection' } },
@@ -218,6 +219,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/10-reading-revelation': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '概览 · 故事的结局', en: 'Overview · How the story ends' } },
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '相关一课 · 已经和还没有', en: 'Related lesson · Already and not yet' } },
+    { id: 'deeper/102-guide-revelation', reason: { zh: '接着读 · 逐卷导读：启示录', en: "Next · Book guide: Revelation" } },
   ],
   'deeper/11-ancient-near-east': [
     { id: 'seeking/04-what-history-can-show', reason: { zh: '相关一课 · 考古能说明什么', en: 'Related lesson · What archaeology can show' } },
@@ -755,6 +757,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/26-guide-john', reason: { zh: '相关一课 · 逐卷导读：约翰福音', en: "Related lesson · Book guide: John" } },
     { id: 'new/15-assurance', reason: { zh: '入门 · 我怎么知道自己得救了？', en: "First look · How can I know that I am saved?" } },
     { id: 'seeking/05-manuscripts', reason: { zh: '背景 · 新旧约抄本是怎么保存下来的', en: "Background · How biblical manuscripts were preserved" } },
+    { id: 'deeper/101-guide-2-3-john', reason: { zh: '接着读 · 逐卷导读：约翰二书和约翰三书', en: "Next · Book guide: 2 John and 3 John" } },
   ],
   'new/36-reading-and-praying-at-home': [
     { id: 'new/01-reading-every-day', reason: { zh: '背景 · 怎样开始每天读一点圣经', en: "Background · How to read a little every day" } },
@@ -853,6 +856,20 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '接着读 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Next · The lamb thread" } },
     { id: 'deeper/89-guide-ezekiel', reason: { zh: '相关一课 · 逐卷导读：以西结书', en: "Related lesson · Book guide: Ezekiel" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '相关一课 · 逐卷导读：诗篇', en: "Related lesson · Book guide: Psalms" } },
+  ],
+  'deeper/101-guide-2-3-john': [
+    { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
+    { id: 'deeper/102-guide-revelation', reason: { zh: '接着读 · 逐卷导读：启示录', en: "Next · Book guide: Revelation" } },
+  ],
+  'deeper/102-guide-revelation': [
+    { id: 'deeper/10-reading-revelation', reason: { zh: '背景 · 怎样读启示录', en: "Background · How to read Revelation" } },
+    { id: 'deeper/99-the-lamb-thread', reason: { zh: '读深一点 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Going deeper · The lamb thread" } },
+    { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation" } },
+  ],
+  'seeking/27-can-miracles-happen': [
+    { id: 'seeking/03-does-god-exist', reason: { zh: '背景 · 有神吗？可以从哪里开始想这个问题', en: "Background · Does God exist? Where to start thinking about it" } },
+    { id: 'seeking/09-did-jesus-rise', reason: { zh: '接着读 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Next · Did Jesus really rise? How historians look at the evidence" } },
+    { id: 'seeking/08-science-and-faith', reason: { zh: '相关一课 · 科学和信仰一定有冲突吗？', en: "Related lesson · Must science and faith be in conflict?" } },
   ],
 };
 

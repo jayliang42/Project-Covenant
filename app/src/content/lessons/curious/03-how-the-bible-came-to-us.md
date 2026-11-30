@@ -57,6 +57,15 @@ further:
   - label: { zh: "圣经译本与阅读指南", en: "Bible Translations & Reading Guide" }
     path: Bible_Translations/README.md
     why: { zh: "比较和合本、新译本、ESV、NIV 等常用中英译本的翻译取向，帮你选适合对照阅读的版本。", en: "Compares common Chinese and English translations (CUV, CNV, ESV, NIV) to help you choose a pair for side-by-side reading." }
+sources:
+  - label: { zh: "圣经正典（维基百科）", en: "Biblical canon (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Biblical_canon"
+  - label: { zh: "马所拉文本（维基百科）", en: "Masoretic Text (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Masoretic_Text"
+  - label: { zh: "死海古卷（维基百科）", en: "Dead Sea Scrolls (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+  - label: { zh: "和合本（维基百科）", en: "Chinese Union Version (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Chinese_Union_Version"
 ---
 
 ## 书写与正典 | Writing and the canon
@@ -69,8 +78,8 @@ The books of the Bible were first written on papyrus and parchment. The Old Test
 
 ## 手抄与核对 | Copying and checking
 
-印刷术出现之前，圣经靠手抄流传。犹太传统中的<strong>马所拉文士（Masoretes）</strong>抄写希伯来旧约时非常严谨，会统计字母、词频和中间字，防止漏抄。新约由早期基督徒在罗马帝国各地传抄，留下了数千份希腊文抄本和早期译本。<br>
-Before printing, Scripture was passed on by hand. Jewish **Masoretic scribes** copied the Hebrew Bible with great care, counting letters and words and marking the middle word to catch omissions. Early Christians copied the New Testament across the Roman Empire and left thousands of Greek manuscripts and early translations.
+印刷术出现之前，圣经靠手抄流传。犹太传统中的<strong>马所拉文士（Masoretes）</strong>抄写希伯来旧约时非常严谨，会统计一卷书的字母、词和经节的数目，还记下中间的一节在哪里（例如摩西五经的中间一节是利未记 8:23），以便核对有没有漏抄。新约由早期基督徒在罗马帝国各地传抄，留下了数千份希腊文抄本和早期译本。<br>
+Before printing, Scripture was passed on by hand. Jewish **Masoretic scribes** copied the Hebrew Bible with great care, counting the letters, words, and verses of each book and noting where the middle verse falls (the middle verse of the Pentateuch, for example, is Leviticus 8:23), so that omissions could be caught. Early Christians copied the New Testament across the Roman Empire and left thousands of Greek manuscripts and early translations.
 
 1947 年，在死海边的昆兰洞穴发现了**死海古卷（Dead Sea Scrolls）**。它把现存希伯来圣经抄本的年代往前推了一千多年，到主前 3 世纪至主后 1 世纪。学者因此可以直接比较相隔千年的抄本，看文本有多稳定、有哪些差异。<br>
 In 1947 the **Dead Sea Scrolls** were found in caves at Qumran, by the Dead Sea. They pushed the age of surviving Hebrew biblical manuscripts back by more than a thousand years, to the 3rd century BC through the 1st century AD. Scholars can now compare copies made a thousand years apart and see how stable the text is and where it differs.

@@ -52,6 +52,9 @@ further:
   - label: { zh: "基督是我们的大祭司（双语讲道研读笔记）", en: "Christ Our Great High Priest" }
     path: Bilingual_Notes/2026-02-04_Wednesday_Christ_Our_Great_High_Priest.md
     why: { zh: "根据希伯来书讲解：耶稣是替我们献上的羔羊，也是如今在天父右边体恤我们软弱的大祭司。", en: "Shows from Hebrews that Jesus is the once-for-all sacrifice and also the Great High Priest who sympathizes with us today." }
+sources:
+  - label: { zh: "拿先斯的贵格利：致克利多尼乌的信（New Advent 英译）", en: "Gregory of Nazianzus, Letter to Cledonius (Ep. 101, New Advent translation)" }
+    url: "https://www.newadvent.org/fathers/3103a.htm"
 ---
 
 ## 信经里讲耶稣的一段最长 | The longest part of the Creed is about Jesus
@@ -67,8 +70,11 @@ The center of Christianity is the redemption God accomplished for us in history 
 《约翰福音》1:14 说：“道成了肉身，住在我们中间。”永恒的圣子借着童女马利亚降生为人。他没有放下神性，取的也是真实的人性，有人的身体和灵魂。<br>
 John 1:14 says, "The Word became flesh, and lived among us." The eternal Son was born as a man through the virgin Mary. He did not lay aside his deity, and the humanity he took was real, with a human body and soul.
 
-这为什么重要？早期教父常这样总结：**只有完全的人，才能真实地代表人类顺服神，在十字架上替人受死，并体恤我们的软弱（来 4:15）。只有完全的神，才能胜过死亡，担当世人的罪，把永生赐给人。**<br>
-Why does this matter? The early church fathers often summed it up this way: **only one who is fully human can represent humanity in obeying God, die on the cross in our place, and sympathize with our weaknesses (Hebrews 4:15). Only one who is fully God can overcome death, bear the sins of the world, and give eternal life.**
+这为什么重要？教会常这样总结：**只有完全的人，才能真实地代表人类顺服神，在十字架上替人受死，并体恤我们的软弱（来 4:15）。只有完全的神，才能胜过死亡，担当世人的罪，把永生赐给人。**<br>
+Why does this matter? The church has often summed it up this way: **only one who is fully human can represent humanity in obeying God, die on the cross in our place, and sympathize with our weaknesses (Hebrews 4:15). Only one who is fully God can overcome death, bear the sins of the world, and give eternal life.**
+
+4 世纪有人教导说，耶稣有人的身体，却没有人的心智。拿先斯的贵格利在一封信里回答：“凡他没有取的，他就没有医治；与他神性联合的，也就得救。”意思是，基督取了完整的人性，人的每一部分才能得救。<br>
+In the 4th century some taught that Jesus had a human body but not a human mind. Gregory of Nazianzus answered in a letter, “For that which He has not assumed He has not healed; but that which is united to His Godhead is also saved.” His point was that Christ took on a complete human nature, so that every part of us could be saved.
 
 ## 十字架与复活 | The cross and the resurrection
 

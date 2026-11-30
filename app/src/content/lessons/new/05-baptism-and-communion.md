@@ -57,6 +57,9 @@ further:
   - label: { zh: "基督教不同传统与宗派导览", en: "Christian Traditions & Denominations Guide" }
     path: Christian_Traditions/01_How_to_Name_the_Groups.md
     why: { zh: "介绍不同基督教传统在教会治理和礼仪上的异同，以及它们共同承认的大公信仰。", en: "Explains how Christian traditions differ on church government and sacramental practice, and the creedal faith they share." }
+sources:
+  - label: { zh: "圣餐神学（维基百科）", en: "Eucharistic theology (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Eucharistic_theology"
 ---
 
 ## 基督徒需要教会 | Christians need the church
@@ -72,8 +75,8 @@ A glowing coal stays hot among the others in the stove. Taken out alone and set 
 主耶稣升天前吩咐门徒：“奉父、子、圣灵的名给他们施洗”（太 28:19）。洗礼用水表明两件事：**罪被洗净**，以及**与基督同死、同埋葬、同复活，进入新生命**（罗 6:3-4）。<br>
 Before he ascended, the Lord Jesus told his disciples to baptize "in the name of the Father and of the Son and of the Holy Spirit" (Matthew 28:19). Baptism uses water to show two things: **cleansing from sin**, and **dying, being buried, and rising with Christ into new life** (Romans 6:3–4).
 
-（各基督教传统的洗礼做法有所不同。浸信会和许多福音派教会为信徒施浸礼。改革宗／长老会、路德宗、圣公宗、卫理公会等传统为初信的成人施洗，也按圣约的应许为信徒家庭的婴孩施洗，等孩子长大后再行坚信礼。各传统都承认，奉三一真神的名施洗是严肃的事。）<br>
-(Christian traditions differ in how they baptize. Baptist and many evangelical churches baptize believers by immersion. Reformed and Presbyterian, Lutheran, Anglican, Methodist, and other traditions baptize adult converts and also, on the basis of the covenant promise, the infants of believing families, who are confirmed when they are older. All traditions hold that baptism in the name of the triune God is a serious matter.)
+（各基督教传统的洗礼做法有所不同。浸信会和许多福音派教会为信徒施浸礼。改革宗／长老会、路德宗、圣公宗、卫理公会等传统为初信的成人施洗，也按圣约的应许为信徒家庭的婴孩施洗，等孩子长大后再公开承认信仰（有的传统称为坚信礼）。各传统都承认，奉三一真神的名施洗是严肃的事。）<br>
+(Christian traditions differ in how they baptize. Baptist and many evangelical churches baptize believers by immersion. Reformed and Presbyterian, Lutheran, Anglican, Methodist, and other traditions baptize adult converts and also, on the basis of the covenant promise, the infants of believing families, who profess the faith for themselves when they are older (some traditions call this confirmation). All traditions hold that baptism in the name of the triune God is a serious matter.)
 
 ## 圣餐（主餐）：记念主，领受喂养 | The Lord's Supper (Communion): remembering the Lord and being fed
 
@@ -86,3 +89,6 @@ On the night he was betrayed, Jesus took bread and the cup and instituted the Lo
    **Looking within and around**: By faith, receiving spiritual nourishment from Christ in the Spirit. In sharing the one loaf we also examine ourselves and are reconciled with our brothers and sisters (1 Corinthians 10:16–17).
 3. **向前看，盼望等候**：“表明主的死，直等到他来”，预先尝到将来羔羊婚筵的喜乐。<br>
    **Looking ahead in hope**: Proclaiming the Lord's death "until he comes," with a foretaste of the joy of the coming marriage supper of the Lamb.
+
+（各传统对圣餐的理解也不同。天主教相信饼和酒的本质变成基督的身体和血，外在的样子不变（“变质说”）。路德宗相信基督的身体和血实在地“在、同、下”饼和酒里。改革宗相信信徒借着信心，在圣灵里领受基督，这领受是实在的，也是属灵的。许多浸信会和福音派教会把圣餐主要看作记念，饼和杯是记号。各传统都按主的吩咐守圣餐。）<br>
+(Christian traditions also understand the Lord's Supper differently. Catholics believe the substance of the bread and wine becomes the body and blood of Christ while their outward appearance remains (“transubstantiation”). Lutherans believe Christ's body and blood are really present “in, with, and under” the bread and wine. Reformed churches hold that believers receive Christ by faith through the Spirit, in a real but spiritual manner. Many Baptist and evangelical churches see the Supper mainly as a memorial, with the bread and cup as signs. All traditions keep the Supper at the Lord's command.)
