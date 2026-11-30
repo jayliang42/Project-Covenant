@@ -111,6 +111,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/11-kings-prophets-exile': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: 'Going deeper · How to read the prophets' } },
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '读深一点 · 大卫的子孙和神的国', en: 'Going deeper · David’s son and the kingdom of God' } },
+    { id: 'curious/28-jonah', reason: { zh: '接着读 · 约拿：一个不愿意去的先知', en: "Next · Jonah: the prophet who did not want to go" } },
   ],
   'curious/12-why-the-cross': [
     { id: 'seeking/11-what-is-sin', reason: { zh: '相关问题 · 圣经说的罪是什么', en: 'Related question · What the Bible means by sin' } },
@@ -200,6 +201,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/08-reading-the-prophets': [
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳', en: 'Background · Kings, prophets, and exile' } },
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '相关一课 · 旧约怎样指向基督', en: 'Related lesson · How the Old Testament points to Christ' } },
+    { id: 'deeper/72-guide-jeremiah', reason: { zh: '接着读 · 逐卷导读：耶利米书', en: "Next · Book guide: Jeremiah" } },
   ],
   'deeper/09-reading-the-letters': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的城市', en: 'Background · The cities behind Paul’s letters' } },
@@ -376,11 +378,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/24-guide-isaiah': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · Reading the prophets" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么', en: "Going deeper · What the cross accomplished" } },
+    { id: 'deeper/72-guide-jeremiah', reason: { zh: '相关一课 · 逐卷导读：耶利米书', en: "Related lesson · Book guide: Jeremiah" } },
   ],
   'deeper/25-guide-mark': [
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 用四课读完马可福音', en: "Try it · Read Mark in four lessons" } },
     { id: 'seeking/10-four-gospels', reason: { zh: '相关一课 · 为什么有四本福音书', en: "Related lesson · Why four Gospels?" } },
     { id: 'deeper/69-guide-luke', reason: { zh: '相关一课 · 逐卷导读：路加福音', en: "Related lesson · Book guide: Luke" } },
+    { id: 'deeper/71-guide-matthew', reason: { zh: '相关一课 · 逐卷导读：马太福音', en: "Related lesson · Book guide: Matthew" } },
   ],
   'deeper/26-guide-john': [
     { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
@@ -622,12 +626,29 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/60-reading-the-parables', reason: { zh: '读深一点 · 怎样读耶稣的比喻', en: "Going deeper · How to read Jesus' parables" } },
     { id: 'deeper/38-reading-the-gospels', reason: { zh: '背景 · 怎样读四福音', en: "Background · How to read the four Gospels" } },
     { id: 'deeper/25-guide-mark', reason: { zh: '相关一课 · 逐卷导读：马可福音', en: "Related lesson · Book guide: Mark" } },
+    { id: 'deeper/71-guide-matthew', reason: { zh: '相关一课 · 逐卷导读：马太福音', en: "Related lesson · Book guide: Matthew" } },
   ],
   'deeper/70-guide-philippians': [
     { id: 'deeper/51-guide-acts', reason: { zh: '背景 · 逐卷导读：使徒行传', en: "Background · Book guide: Acts" } },
     { id: 'deeper/09-reading-the-letters', reason: { zh: '背景 · 怎样读新约书信', en: "Background · How to read the New Testament letters" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
     { id: 'deeper/52-guide-ephesians', reason: { zh: '相关一课 · 逐卷导读：以弗所书', en: "Related lesson · Book guide: Ephesians" } },
+  ],
+  'deeper/71-guide-matthew': [
+    { id: 'deeper/38-reading-the-gospels', reason: { zh: '背景 · 怎样读四福音', en: "Background · How to read the four Gospels" } },
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: "Going deeper · How to read the prophets" } },
+    { id: 'deeper/05-kingdom-of-god', reason: { zh: '读深一点 · 神的国', en: "Going deeper · The kingdom of God" } },
+    { id: 'deeper/25-guide-mark', reason: { zh: '相关一课 · 逐卷导读：马可福音', en: "Related lesson · Book guide: Mark" } },
+  ],
+  'curious/28-jonah': [
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: "Going deeper · How to read the prophets" } },
+    { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son" } },
+  ],
+  'deeper/72-guide-jeremiah': [
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
+    { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚到新约', en: "Going deeper · The covenant thread from Noah to the new covenant" } },
+    { id: 'deeper/28-guide-hebrews', reason: { zh: '相关一课 · 逐卷导读：希伯来书', en: "Related lesson · Book guide: Hebrews" } },
+    { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '相关一课 · 陪伴受苦的人：探访、倾听和关怀', en: "Related lesson · Walking with those who suffer" } },
   ],
 };
 

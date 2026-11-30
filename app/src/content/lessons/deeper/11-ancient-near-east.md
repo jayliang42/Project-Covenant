@@ -7,7 +7,7 @@ summary:
   en: "Israel lived among great powers such as Egypt, Assyria, and Babylon. This lesson looks at how the Old Testament resembles and differs from neighbouring texts, and what to keep in mind when comparing them."
 unit: background
 order: 1
-minutes: 8
+minutes: 11
 status: published
 review: checked
 art: dig-layers
@@ -52,6 +52,19 @@ further:
   - label: { zh: "圣经史料与考古旁证索引", en: "Bible Historical and Archaeological Evidence Index" }
     path: Bible_Timeline/史料与考古旁证索引.md
     why: { zh: "按事件查找相关的碑文、文献和考古发现。", en: "Look up inscriptions, documents, and archaeological finds by event." }
+sources:
+  - label: { zh: "埃努玛·埃利什（大英百科）", en: "Enuma elish (Encyclopaedia Britannica)" }
+    url: "https://www.britannica.com/topic/Enuma-Elish"
+  - label: { zh: "汉谟拉比的“法典”（Caleb Howard，Tyndale House）", en: "The 'Law Code' of Hammurabi (Caleb Howard, Tyndale House)" }
+    url: "https://tyndale.cam.ac.uk/explore/articles/hammurabi/"
+  - label: { zh: "米沙石碑（卢浮宫藏品页）", en: "Mesha Stele (Louvre collection)" }
+    url: "https://collections.louvre.fr/en/ark:/53355/cl010120339"
+  - label: { zh: "米沙石碑译文（Livius）", en: "The Stela of Mesha, translation (Livius)" }
+    url: "https://livius.org/sources/content/anet/320-the-stela-of-mesha"
+  - label: { zh: "西拿基立年鉴（维基百科）", en: "Sennacherib's Annals (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Sennacherib%27s_Annals"
+  - label: { zh: "居鲁士圆柱（Biblical Archaeology Society）", en: "The Cyrus Cylinder (Biblical Archaeology Society)" }
+    url: "https://www.biblicalarchaeology.org/daily/ancient-cultures/the-cyrus-cylinder/"
 ---
 
 ## 以色列的邻居 | Israel's neighbours
@@ -64,22 +77,25 @@ Archaeologists have found a great many texts from these lands: cuneiform on clay
 
 ## 相似和不同 | Similarities and differences
 
-- **创造**：巴比伦的创世史诗《埃努玛·埃利什》讲诸神争战，世界是从被杀的女神身体造出来的。《创世记》1 章里只有一位神，用话语造了万物。它把太阳和月亮称为“大光”“小光”（创 1:16），没有叫出它们的名字。许多学者认为，这是在提醒读者：周围民族拜的日月只是神造的东西。<br>
-  **Creation**: The Babylonian creation epic Enuma Elish tells of war among the gods, with the world made from the body of a slain goddess. In Genesis 1 there is one God who makes everything by his word. It calls the sun and moon “the greater light” and “the lesser light” (Genesis 1:16) without naming them. Many scholars think this tells readers that the sun and moon their neighbours worshipped are only things God made.
+- **创造**：巴比伦的创世史诗《埃努玛·埃利什》讲诸神争战，世界是从被杀的女神身体造出来的。《创世记》1 章里只有一位神，用话语造了万物。它把太阳和月亮称为“大光”“小光”（创 1:16），没有叫出它们的名字。许多学者认为，这是在提醒读者：周围民族拜的日月只是神造的东西。大英百科介绍，在《埃努玛·埃利什》里，马尔杜克杀了女神提亚玛特，把她的身体劈成两半，一半造地，一半造天。<br>
+  **Creation**: The Babylonian creation epic Enuma Elish tells of war among the gods, with the world made from the body of a slain goddess. In Genesis 1 there is one God who makes everything by his word. It calls the sun and moon “the greater light” and “the lesser light” (Genesis 1:16) without naming them. Many scholars think this tells readers that the sun and moon their neighbours worshipped are only things God made. As Britannica summarises it, in Enuma Elish Marduk kills the goddess Tiamat and splits her body in two, using one half to make the earth and the other the heavens.
 - **洪水**：《吉尔伽美什史诗》等文献也有大洪水和方舟的故事，细节和《创世记》有相似之处。两者的差别在于诸神发洪水的原因，以及神和人的关系。<br>
   **The flood**: The Epic of Gilgamesh and other texts also tell of a great flood and a boat, with some details similar to Genesis. They differ in why the flood came and in how God or the gods relate to people.
-- **法律**：巴比伦的《汉谟拉比法典》（约主前 18 世纪）和《出埃及记》21 章有一些相似的条文，例如关于牛触死人的规定。旧约的律法放在神与百姓立约的框架里，开头是神的拯救。<br>
-  **Law**: The Babylonian Code of Hammurabi (around the 18th century BC) has some laws similar to Exodus 21, such as rules about an ox that gores someone. Old Testament law is set within God's covenant with his people and begins with God's rescue.
+- **法律**：汉谟拉比在主前 1792–1750 年统治巴比伦，刻着他法典的石碑现存卢浮宫。法典第 250–251 条和《出埃及记》21:28-29 都规定：牛触死人，要看牛主人是否早知道这牛有触人的毛病。处罚却不一样：汉谟拉比规定赔银子，出埃及记规定用石头打死牛，主人也可能被治死。旧约的律法放在神与百姓立约的框架里，开头是神的拯救；汉谟拉比的石碑则是要显明王的公正。<br>
+  **Law**: Hammurabi ruled Babylon from 1792 to 1750 BC, and the stele bearing his laws is now in the Louvre. Laws 250–251 and Exodus 21:28-29 both make the owner's liability for a goring ox depend on whether he knew it was dangerous. The penalties differ: Hammurabi requires a payment of silver, while Exodus requires the ox to be stoned, and the owner may be put to death. Old Testament law is set within God's covenant with his people and begins with God's rescue; Hammurabi's stele sets out to display the king's justice.
 - **条约**：古代赫人的宗主条约常有序言、历史回顾、条款、见证和祝福咒诅。不少学者认为，西奈之约和《申命记》的结构和这类条约相似，学者对细节仍有讨论。<br>
   **Treaties**: Ancient Hittite suzerain treaties often have a preamble, a historical prologue, stipulations, witnesses, and blessings and curses. Many scholars see a similar structure in the Sinai covenant and Deuteronomy, though the details are still debated.
 
 ## 历史记录的交汇 | Where the records meet
 
-有些外部记录提到圣经里的人物和事件。《列王纪下》18:13 说亚述王西拿基立攻打犹大。西拿基立自己的记录（通常称为“西拿基立棱柱”）也记载了这次出征，说他把希西家困在耶路撒冷，“像笼中鸟一样”。双方的记录角度不同，都没有说亚述攻下了耶路撒冷。<br>
-Some outside records mention people and events from the Bible. 2 Kings 18:13 says the Assyrian king Sennacherib attacked Judah. Sennacherib's own account, usually called Sennacherib's Prism, also records the campaign and says he shut Hezekiah up in Jerusalem “like a bird in a cage.” The two records see things from different sides, and neither says Assyria took Jerusalem.
+有些外部记录提到圣经里的人物和事件。《列王纪下》18:13 说亚述王西拿基立攻打犹大，希西家后来向他纳了银子和金子（王下 18:14）。西拿基立自己的记录刻在几个棱柱上，分别存在大英博物馆、芝加哥大学和以色列博物馆。上面说他攻取了犹大四十六座坚固城，又说：“至于希西家，我把他困在他的王城耶路撒冷，像笼中鸟一样。”双方的记录角度不同，都没有说亚述攻下了耶路撒冷。<br>
+Some outside records mention people and events from the Bible. 2 Kings 18:13 says the Assyrian king Sennacherib attacked Judah. Hezekiah later paid him silver and gold (2 Kings 18:14). Sennacherib's own account is inscribed on several prisms, now in the British Museum, the University of Chicago, and the Israel Museum. It says he captured forty-six of Judah's fortified cities, and: “As for Hezekiah, I shut him up like a caged bird in his royal city of Jerusalem.” The two records see things from different sides, and neither says Assyria took Jerusalem.
 
-波斯的《居鲁士圆柱》记载了塞鲁士（居鲁士）准许被掳的民族回乡、恢复神庙的政策。它没有提到犹太人，但这种政策和《以斯拉记》1 章的记载相符。<br>
-The Persian Cyrus Cylinder records Cyrus's policy of allowing deported peoples to return home and restore their temples. It does not mention the Jews. The policy it describes fits the account in Ezra 1.
+摩押王米沙的石碑（又称“摩押石”）在约旦的底本出土，现存卢浮宫，年代约在主前 9 世纪后期。碑文说：“暗利是以色列的王，他欺压摩押许多日子”，他的儿子继位；米沙又记载他从以色列夺回了许多土地，还提到他取了“耶和华的器皿”。列王纪下说：“摩押王米沙……每年……给以色列王进贡”，“亚哈死后，摩押王背叛以色列王”（王下 3:4-5）。<br>
+The stele of Mesha, king of Moab (also called the Moabite Stone), was found at Dhiban in Jordan and is now in the Louvre; it dates to the later ninth century BC. It says, “Omri was the king of Israel, and he oppressed Moab for many days,” and that his son succeeded him. Mesha records retaking many lands from Israel and mentions taking “the vessels of YHWH.” Second Kings says that “Mesha king of Moab ... supplied the king of Israel” with tribute, and “when Ahab was dead, the king of Moab rebelled against the king of Israel” (2 Kings 3:4-5).
+
+波斯的《居鲁士圆柱》1879 年在巴比伦出土，现存大英博物馆。它说巴比伦的神马尔杜克呼召塞鲁士（居鲁士），塞鲁士把神像和被掳的人送回原来的地方。圆柱讲的是巴比伦一带的神庙和人民，没有提到耶路撒冷和犹太人。《以斯拉记》1 章说，是“耶和华……激动波斯王塞鲁士的心”（拉 1:1），让犹太人回去建殿。许多学者认为两份文献没有直接关系，但都可能反映了波斯类似的政策。<br>
+The Persian Cyrus Cylinder was found at Babylon in 1879 and is now in the British Museum. It says that Marduk, the god of Babylon, summoned Cyrus, and that Cyrus returned divine images and deported people to their homes. It concerns Babylonian shrines and peoples and does not mention Jerusalem or the Jews. Ezra 1 says that “Yahweh stirred up the spirit of Cyrus king of Persia” (Ezra 1:1) to let the Jews go back and build the temple. Many scholars see no direct link between the two texts, though both may reflect a similar Persian policy.
 
 ## 比较时要注意什么 | What to keep in mind when comparing
 

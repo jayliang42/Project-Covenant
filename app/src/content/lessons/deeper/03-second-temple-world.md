@@ -7,7 +7,7 @@ summary:
   en: About four centuries lie between Malachi and Matthew. What happened in that time, and where did the Pharisees, Sadducees, Herod, and Roman rule come from?
 unit: background
 order: 2
-minutes: 8
+minutes: 11
 status: published
 review: checked
 art: temple-courts
@@ -57,6 +57,11 @@ further:
   - label: { zh: "使徒行传与保罗书信：旅程年代与城市史料对照", en: "Acts & Pauline Cities Historical Guide" }
     path: Bible_Timeline/使徒行传与保罗书信_旅程年代与城市史料对照.md
     why: { zh: "介绍安提阿、腓立比、哥林多、以弗所等罗马城市，说明保罗的书信是写给什么样的社会环境。", en: "Describes Roman cities such as Antioch, Philippi, Corinth, and Ephesus, and the social setting Paul's letters were written into." }
+sources:
+  - label: { zh: "第二圣殿时期犹太教的多样性（Philip Harland）", en: "Let's talk about sects: Diversity in Second-Temple Judaism (Philip Harland)" }
+    url: "https://www.philipharland.com/Blog/?p=177"
+  - label: { zh: "犹太人的弥赛亚盼望（Delbert Burkett，剑桥大学出版社）", en: "Jewish messianic hopes (Delbert Burkett, Cambridge University Press)" }
+    url: "https://www.cambridge.org/highereducation/books/an-introduction-to-the-new-testament-and-the-origins-of-christianity/32A6751C4FE08D443DC4BDD934A3C343/jewish-messianic-hopes/8235199E884A04A24940F4E03C763B43"
 ---
 
 ## 翻过一页，历史过了四百年 | One page turned, four hundred years passed
@@ -91,6 +96,22 @@ Rome ruled the land, and God's promises were still unfulfilled. In that situatio
   **Essenes**: They believed the Temple in Jerusalem had become corrupt, so they withdrew to the wilderness to live in strict purity. Many scholars think the Qumran community, which preserved the Dead Sea Scrolls, was connected with the Essenes.
 - **奋锐党和武装抗罗的运动（Zealots）**：主张效法马加比起义，用武力推翻罗马的统治。<br>
   **Zealots and armed resistance movements**: They wanted to follow the example of the Maccabean revolt and overthrow Roman rule by force.
+
+## 我们怎样知道这些 | How we know about them
+
+关于这些群体，最重要的古代记载来自犹太史家约瑟夫。他在 1 世纪 70 年代和 90 年代写成的《犹太战记》和《犹太古史》里，把法利赛人、撒都该人和爱色尼人称为犹太人的三种“哲学”，又提到“第四种哲学”。他说这一派和主后 6 年左右因罗马人口登记而起事的加利利人犹大有关。《使徒行传》也提到这件事：“报名上册的时候，又有加利利的犹大起来，引诱些百姓跟从他；他也灭亡”（徒 5:37）。<br>
+The most important ancient account of these groups comes from the Jewish historian Josephus. In his Jewish War and Jewish Antiquities, written in the 70s and 90s of the first century, he calls the Pharisees, Sadducees, and Essenes the three “philosophies” of the Jews and mentions a “fourth philosophy.” He links it to Judas the Galilean, who led a revolt around AD 6 over a Roman census. Acts mentions this too: “Judas of Galilee rose up in the days of the enrollment, and drew away some people after him. He also perished” (Acts 5:37).
+
+研究早期犹太教的学者哈兰德（Philip Harland）提醒读者，约瑟夫的描述很简短，也带着他自己的立场。他用“哲学”这个词，是为了让讲希腊语的读者明白。这几个群体的成员大多识字，人数不多；约瑟夫说爱色尼人约有四千人。大多数普通犹太人并不属于任何一派。福音书对法利赛人的描写也有它的角度，所以读的时候要把几种来源放在一起看。<br>
+Philip Harland, a scholar of early Judaism, cautions that Josephus's descriptions are brief and reflect his own views. He used the word “philosophies” to make sense to Greek-speaking readers. Members of these groups were mostly literate and few in number; Josephus says the Essenes numbered about four thousand. Most ordinary Jews belonged to none of them. The Gospels' portrayal of the Pharisees also has its own angle, so it helps to read the different sources side by side.
+
+## 等候弥赛亚 | Waiting for the Messiah
+
+当时犹太人对弥赛亚的盼望不只一种。主前 1 世纪中叶的《所罗门诗篇》第 17 篇是很清楚的一个例子。诗人求神“为他们兴起他们的王，大卫的子孙”，说这位王要聚集圣洁的百姓，用公义治理他们。<br>
+Jewish hopes for a Messiah in this period took more than one form. Psalm 17 of the Psalms of Solomon, from the middle of the first century BC, is a clear example. The poet asks God to “raise up for them their king, the son of David,” and says this king will gather a holy people and lead them with righteousness.
+
+在这样的期待下，有人想强逼耶稣作王（约 6:15），以马忤斯路上的门徒说：“我们素来所盼望、要赎以色列民的就是他！”（路 24:21）。迦玛列在公会里也提到杜达和加利利的犹大，他们都曾带领一群人，最后都散了（徒 5:36-37）。耶稣受苦、死在十字架上，和许多人心中的弥赛亚很不一样。<br>
+With expectations like these, some people tried to make Jesus king by force (John 6:15), and the disciples on the road to Emmaus said, “We were hoping that it was he who would redeem Israel” (Luke 24:21). In the council, Gamaliel recalled Theudas and Judas of Galilee, both of whom had led followers who were later scattered (Acts 5:36-37). A Messiah who suffered and died on a cross was very different from what many people expected.
 
 了解这些背景再读福音书，可以看到耶稣没有走撒都该人与罗马合作的路，也没有走奋锐党的武力路线。他呼召了税吏马太，也呼召了奋锐党的西门，让他们同作门徒。他自己走上十字架，成就救赎。<br>
 Reading the Gospels with this background, we can see that Jesus took neither the Sadducees' path of cooperation with Rome nor the Zealots' path of armed force. He called Matthew the tax collector and Simon the Zealot to be disciples together. He himself went to the cross to accomplish redemption.

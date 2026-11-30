@@ -7,7 +7,7 @@ summary:
   en: "Most of Paul's churches were in cities of the Roman Empire. This lesson introduces Philippi, Corinth, and Ephesus, and shows how the social setting of the time helps us understand the letters."
 unit: background
 order: 3
-minutes: 8
+minutes: 10
 status: published
 review: checked
 art: roman-road
@@ -55,6 +55,10 @@ further:
 sources:
   - label: { zh: "迦流铭文（Holy Land Photos）", en: "Gallio Inscription (Holy Land Photos)" }
     url: "https://holylandphotos.org/photos/GCTCDLAR14"
+  - label: { zh: "地方官（politarch，维基百科）", en: "Politarch (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Politarch"
+  - label: { zh: "苏埃托尼乌斯论基督徒（维基百科）", en: "Suetonius on Christians (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Suetonius_on_Christians"
 ---
 
 ## 城市里的教会 | Churches in cities
@@ -62,16 +66,27 @@ sources:
 保罗的旅程大多沿着罗马的大路和海路，从一个城市到另一个城市。他建立的教会在腓立比、帖撒罗尼迦、哥林多、以弗所这样的城市里。这些城市有罗马官员、商人、工匠、奴隶，也有各种神庙和宗教活动。<br>
 Paul's journeys mostly followed Roman roads and sea routes from one city to the next. The churches he planted were in cities such as Philippi, Thessalonica, Corinth, and Ephesus. These cities had Roman officials, merchants, craftsmen, and slaves, and many temples and religious activities.
 
-## 三座城市 | Three cities
+## 几座城市 | Some of the cities
 
 **腓立比**：路加说它是“马其顿这一方的头一个城，也是罗马的驻防城”（徒 16:12）。“驻防城”是罗马的殖民地，住着很多退伍军人，居民以拥有罗马公民身份为荣。保罗在这里说出自己是罗马人（徒 16:37）。后来他写信给腓立比教会说：“我们却是天上的国民”（腓 3:20）。<br>
 **Philippi**: Luke calls it “a city of Macedonia, the foremost of the district, a Roman colony” (Acts 16:12). As a Roman colony it had many retired soldiers, and its people were proud of their Roman citizenship. Paul revealed here that he was a Roman citizen (Acts 16:37). Later he wrote to the church at Philippi, “Our citizenship is in heaven” (Philippians 3:20).
 
+**帖撒罗尼迦**：马其顿的大城。保罗在这里传道以后，反对的人把耶孙和几个弟兄“拉到地方官那里”（徒 17:6）。“地方官”的希腊文是 *politarchēs*，指马其顿城市里的一种官员。帖撒罗尼迦原来的瓦尔达尔城门上有一块 2 世纪的铭文用了这个称呼；城门在 1876 年被拆，铭文现存大英博物馆。按当地铭文，帖撒罗尼迦在奥古斯都时期有五位这样的官员。<br>
+**Thessalonica**: a major city of Macedonia. After Paul preached there, opponents “dragged Jason and certain brothers before the rulers of the city” (Acts 17:6). The Greek word for these rulers is *politarchēs*, a kind of official in Macedonian cities. A second-century inscription on the city's old Vardar Gate uses this title; the gate was demolished in 1876, and the inscription is now in the British Museum. According to local inscriptions, Thessalonica had five such officials in the time of Augustus.
+
 **哥林多**：主前 146 年被罗马摧毁，主前 44 年由凯撒重建为罗马殖民地。它控制两个港口，商业发达，人口来自各地。在德尔斐发现的一块铭文提到迦流（Gallio）任亚该亚方伯，学者据此推定他的任期约在主后 51–52 年。《使徒行传》18:12 说保罗就是在这时被带到迦流面前。<br>
 **Corinth**: Destroyed by Rome in 146 BC, it was refounded as a Roman colony by Julius Caesar in 44 BC. It controlled two harbours, had busy trade, and drew people from everywhere. An inscription found at Delphi mentions Gallio as proconsul of Achaia, and scholars use it to date his term to about AD 51–52. Acts 18:12 says this is when Paul was brought before Gallio.
 
+保罗在哥林多遇见了亚居拉和百基拉，他们是因为“革老丢命犹太人都离开罗马”才来的（徒 18:2）。罗马史家苏埃托尼乌斯也记载，克劳狄（即革老丢）因为犹太人在一个叫“克雷斯图”（Chrestus）的人煽动下不断骚乱，把他们赶出罗马。多数学者把这件事定在主后 49–50 年左右。“克雷斯图”是不是指基督，学者看法不一；有人认为骚乱和基督信仰传到罗马有关，也有人认为这只是一个同名的人。<br>
+At Corinth Paul met Aquila and Priscilla, who had come “because Claudius had commanded all the Jews to depart from Rome” (Acts 18:2). The Roman historian Suetonius also records that Claudius expelled the Jews from Rome because they kept causing disturbances “at the instigation of Chrestus.” Most scholars date this to about AD 49–50. Scholars disagree about whether “Chrestus” means Christ. Some think the disturbances came from Christianity reaching Rome; others think Chrestus was simply someone else with that common name.
+
 **以弗所**：亚细亚省的大城，有著名的亚底米（Artemis）神庙，是古代世界七大奇观之一。做亚底米神龛的银匠担心生意受损，煽动群众涌进剧场，喊着“大哉，以弗所人的亚底米啊！”（徒 19:28-29）。这座剧场的遗址今天还在。<br>
 **Ephesus**: A great city of the province of Asia, home to the famous temple of Artemis, one of the seven wonders of the ancient world. Silversmiths who made shrines of Artemis feared for their business and stirred up a crowd that rushed into the theatre shouting, “Great is Artemis of the Ephesians!” (Acts 19:28–29). The remains of that theatre can still be seen today.
+
+## 保罗靠手艺生活 | Paul worked for a living
+
+保罗在哥林多和亚居拉、百基拉同住做工，“他们本是制造帐棚为业”（徒 18:3）。他提醒帖撒罗尼迦人：“你们记念我们的辛苦劳碌，昼夜做工，传神的福音给你们，免得叫你们一人受累”（帖前 2:9）。在城市里，作坊和店铺是人来人往的地方。保罗一边做工，也可能有机会和顾客、同行谈话。后来他问候“百基拉和亚居拉”，称他们为“在基督耶稣里与我同工”的人（罗 16:3）。<br>
+At Corinth Paul lived and worked with Aquila and Priscilla, “for by trade they were tent makers” (Acts 18:3). He reminded the Thessalonians, “You remember, brothers, our labor and travail; for working night and day, that we might not burden any of you, we preached to you the Good News of God” (1 Thessalonians 2:9). In a city, workshops and stalls were places where people came and went, so Paul's work may also have given him chances to talk with customers and fellow tradesmen. Later he greeted “Prisca and Aquila, my fellow workers in Christ Jesus” (Romans 16:3).
 
 ## 社会处境怎样影响书信 | How the social setting shapes the letters
 
