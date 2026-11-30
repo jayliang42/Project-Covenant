@@ -583,6 +583,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/58-leading-prayer-together': [
     { id: 'new/02-learning-to-pray', reason: { zh: '入门 · 怎样祷告', en: "First look · How to pray" } },
+    { id: 'deeper/107-welcoming-newcomers', reason: { zh: '接着读 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Next · Welcoming newcomers" } },
   ],
   'curious/26-the-promised-land': [
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争', en: "Related question · War in the Old Testament" } },
@@ -917,6 +918,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '背景 · 出埃及：贯穿全本圣经的救赎图画', en: "Background · The exodus: a picture of redemption" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '接着读 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Next · Creation and new creation" } },
+  ],
+  'deeper/107-welcoming-newcomers': [
+    { id: 'curious/23-common-words', reason: { zh: '相关一课 · 十个常听到的词：福音、恩典、罪、信……', en: "Related lesson · Ten words you keep hearing" } },
+    { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
   ],
 };
 
