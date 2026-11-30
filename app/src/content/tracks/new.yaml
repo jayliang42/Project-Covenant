@@ -10,7 +10,7 @@ art: stepping-stones
 units:
   - id: daily
     title: { zh: 每天的根基, en: Daily foundations }
-    summary: { zh: 读经、祷告、认罪、面对试探、得救的确据、默想背经、禁食、家庭读经和感恩, en: "Reading, prayer, confession, temptation, assurance, meditation and memorising, fasting, reading together at home, and giving thanks" }
+    summary: { zh: 读经、祷告、认罪、面对试探、得救的确据、默想背经、禁食、家庭读经、感恩和用诗篇祷告, en: "Reading, prayer, confession, temptation, assurance, meditation and memorising, fasting, reading together at home, giving thanks, and praying the Psalms" }
   - id: core
     title: { zh: 我们信什么, en: What we believe }
     summary: { zh: 逐句读使徒信经，认识三位一体, en: "The Apostles' Creed line by line, and the Trinity" }

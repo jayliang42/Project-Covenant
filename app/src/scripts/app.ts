@@ -69,6 +69,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/02-learning-to-pray': [
     { id: 'new/03-i-believe-in-god-the-father', reason: { zh: '相关一课 · 我们祷告时呼求的天父', en: 'Related lesson · The Father we pray to' } },
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 神是良善的，为什么有苦难', en: 'Related question · If God is good, why is there suffering?' } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '接着读 · 用诗篇祷告', en: "Next · Praying the Psalms" } },
   ],
   'new/03-i-believe-in-god-the-father': [
     { id: 'curious/05-creation-and-fall', reason: { zh: '背景 · 创造的美善和人的堕落', en: 'Background · The goodness of creation and the fall' } },
@@ -943,6 +944,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/39-giving-thanks': [
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '接着读 · 用诗篇祷告', en: "Next · Praying the Psalms" } },
   ],
   'curious/32-cain-noah-babel': [
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '接着读 · 亚伯拉罕：一个家族和一个应许', en: "Next · Abraham: one family and one promise" } },
@@ -972,6 +974,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '接着读 · 圣经怎样来到中文世界', en: "Next · How the Bible came into Chinese" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '接着读 · 中国教会的一段历史：1807–1949', en: "Next · A chapter in the history of the church in China: 1807–1949" } },
     { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Related lesson · Honouring ancestors" } },
+  ],
+  'new/40-praying-the-psalms': [
+    { id: 'new/02-learning-to-pray', reason: { zh: '背景 · 怎样祷告：从耶稣教的主祷文开始', en: "Background · How to pray, starting with the Lord's Prayer" } },
+    { id: 'deeper/23-guide-psalms', reason: { zh: '读深一点 · 逐卷导读：诗篇', en: "Going deeper · Book guide: Psalms" } },
   ],
 };
 
