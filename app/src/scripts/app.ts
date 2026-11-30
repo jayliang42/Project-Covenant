@@ -973,6 +973,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · Reading the Psalms and wisdom books" } },
     { id: 'deeper/94-guide-proverbs', reason: { zh: '相关一课 · 逐卷导读：箴言', en: "Related lesson · Book guide: Proverbs" } },
     { id: 'new/19-making-decisions', reason: { zh: '动手做 · 怎样做决定：寻求神的带领', en: "Try it · Making decisions: seeking God's leading" } },
+    { id: 'deeper/118-the-bread-thread', reason: { zh: '接着读 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Next · The bread thread" } },
   ],
   'deeper/112-christianity-in-china-before-1807': [
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '接着读 · 圣经怎样来到中文世界', en: "Next · How the Bible came into Chinese" } },
@@ -1016,6 +1017,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/54-the-attributes-of-god', reason: { zh: '背景 · 神是怎样的神：神的属性和几场争论', en: "Background · What is God like?" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告：从耶稣教的主祷文开始', en: "Try it · How to pray, starting with the Lord's Prayer" } },
+  ],
+  'deeper/118-the-bread-thread': [
+    { id: 'deeper/59-the-exodus-theme', reason: { zh: '背景 · 出埃及：贯穿全本圣经的救赎图画', en: "Background · The exodus: a picture of redemption" } },
+    { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '相关一课 · 洗礼和圣餐：各传统的理解', en: "Related lesson · Baptism and the Lord's Supper across the traditions" } },
   ],
 };
 
