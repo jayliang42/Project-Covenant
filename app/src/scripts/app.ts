@@ -951,10 +951,15 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish?" } },
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
     { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus" } },
+    { id: 'deeper/110-the-synagogue', reason: { zh: '接着读 · 会堂：耶稣和保罗讲道的地方', en: "Next · The synagogue: where Jesus and Paul taught" } },
   ],
   'seeking/29-was-the-resurrection-borrowed': [
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '背景 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Background · Did Jesus really rise? How historians look at the evidence" } },
     { id: 'deeper/11-ancient-near-east', reason: { zh: '读深一点 · 旧约的世界：古代近东背景', en: "Going deeper · The world of the Old Testament" } },
+  ],
+  'deeper/110-the-synagogue': [
+    { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
+    { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week: what happens in Sunday worship" } },
   ],
 };
 
