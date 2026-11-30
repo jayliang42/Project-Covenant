@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "马太福音 20 章里，工人一天的工钱是多少？", en: "In Matthew 20, what was a worker's daily wage?" }
     options:
-      - { zh: "一个“得拿利”（denarius），和合本译作“一钱银子”", en: "One denarius, rendered “one qian of silver” in the Chinese Union Version" }
+      - { zh: "一个“得拿利”（denarius），和合本译作“一钱银子”", en: "One denarius, rendered as one qian of silver in the Chinese Union Version" }
       - { zh: "一个他连得", en: "One talent" }
       - { zh: "两个小钱", en: "Two small coins" }
     answer: 0
@@ -50,7 +50,7 @@ sources:
 ## 和合本怎样译钱币 | How the Chinese Union Version renders coins
 
 新约时代通用罗马、希腊和犹太的几种钱币。和合本的译者没有直接音译，而是换成中国读者熟悉的“钱”“两”。例如原文的一个得拿利（denarius）译作“一钱银子”（太 20:2），一百得拿利译作“十两银子”（太 18:28），三百得拿利译作“三十两银子”（约 12:5）。读起来很自然，可是如果不知道原文，就不容易看出这些数目有多大。英文的 WEB 译本保留了原来的钱币名称，两个译本对照着读会很有帮助。<br>
-Several Roman, Greek, and Jewish coins circulated in New Testament times. The Chinese Union Version's translators did not transliterate them; they used the familiar Chinese units qian and liang. One denarius becomes “one qian of silver” (Matthew 20:2), one hundred denarii “ten liang of silver” (Matthew 18:28), and three hundred denarii “thirty liang of silver” (John 12:5). It reads naturally, but without knowing the original it is hard to tell how large these sums were. The English WEB keeps the original coin names, so reading the two side by side helps.
+Several Roman, Greek, and Jewish coins circulated in New Testament times. The Chinese Union Version's translators did not transliterate them; they used the familiar Chinese units qian and liang. In Matthew 20:2 one denarius becomes *yi qian yinzi*, one qian of silver; in Matthew 18:28 one hundred denarii become ten liang of silver; and in John 12:5 three hundred denarii become thirty liang of silver. It reads naturally, but without knowing the original it is hard to tell how large these sums were. The English WEB keeps the original coin names, so reading the two side by side helps.
 
 ## 得拿利：一天的工钱 | The denarius: a day's wage
 
@@ -63,7 +63,7 @@ When Jesus was asked about paying tax to Caesar, he asked for “a denarius” a
 ## 他连得：一大笔钱 | The talent: a huge sum
 
 他连得原来是重量单位，后来也用作很大的钱数。按照常见的算法，一个他连得等于六千个得拿利，也就是大约六千天的工钱。和合本在马太福音 25 章把五个他连得译作“五千”（太 25:15），在 18 章把一万他连得译作“一千万银子”（太 18:24）。<br>
-The talent was originally a unit of weight and came to mean a very large sum of money. By a common reckoning, one talent equalled six thousand denarii, about six thousand days' wages. The Chinese Union Version renders five talents as “five thousand” in Matthew 25 (Matthew 25:15) and ten thousand talents as “ten million (units) of silver” in Matthew 18 (Matthew 18:24).
+The talent was originally a unit of weight and came to mean a very large sum of money. By a common reckoning, one talent equalled six thousand denarii, about six thousand days' wages. The Chinese Union Version renders five talents as five thousand in Matthew 25 (Matthew 25:15) and ten thousand talents as ten million (units) of silver in Matthew 18 (Matthew 18:24).
 
 知道这些，不饶恕人的仆人的比喻就清楚了。那个仆人被免了一万他连得的债，大约是六千万天的工钱，一辈子也还不清；他出去却掐住欠他一百得拿利、大约一百天工钱的同伴（太 18:28）。两笔债相差大约六十万倍。耶稣用这个对比说明，神饶恕我们的，远远大过我们要饶恕别人的。“饶恕得罪我的人”一课讲到这个比喻。<br>
 Knowing this makes the parable of the unforgiving servant clear. The servant was forgiven ten thousand talents, roughly sixty million days' wages, a debt he could never repay in a lifetime; yet he went out and seized a fellow servant who owed him one hundred denarii, about a hundred days' wages (Matthew 18:28). The two debts differ by a factor of about six hundred thousand. Jesus used the contrast to show that what God forgives us far exceeds what we are asked to forgive others. The lesson on forgiving those who wrong us discusses this parable.
