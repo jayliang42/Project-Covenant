@@ -7,7 +7,7 @@ summary:
   en: "This lesson looks at the facts most historians accept, several common alternative explanations, and how far historical study can go on this question."
 unit: history
 order: 6
-minutes: 8
+minutes: 10
 status: published
 review: checked
 art: weighing-evidence
@@ -47,6 +47,11 @@ further:
   - label: { zh: "《铁证待判》版本辨析与全书研读指南", en: "Evidence That Demands a Verdict: Study Guide" }
     path: Book_Studies/铁证待判_版本辨析与全书研读指南.md
     why: { zh: "一本常见的护教书的研读指南，有“主题二：历史耶稣与复活”和“常见推理误区”两节。", en: "A study guide to a well-known apologetics book, with sections on the historical Jesus and resurrection and on common reasoning mistakes." }
+sources:
+  - label: { zh: "耶稣复活的历史性和起源（维基百科）", en: "Historicity and origin of the resurrection of Jesus (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Historicity_and_origin_of_the_resurrection_of_Jesus"
+  - label: { zh: "塔西佗论耶稣（维基百科）", en: "Tacitus on Jesus (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
 ---
 
 ## 历史学家怎样提问 | How historians ask the question
@@ -82,6 +87,17 @@ People have offered several other explanations for these facts:
   **Jesus did not really die**: Roman soldiers were experienced executioners. And a man who barely survived flogging and crucifixion would hardly convince his followers that he had conquered death.
 - **门徒看见的是幻觉**：幻觉通常是个人的经历。记载里有许多人在不同时间、不同地点一起看见，还有原来不信的雅各和保罗。<br>
   **The disciples had hallucinations**: Hallucinations are usually individual experiences. The accounts describe groups of people seeing him at different times and places, and they include sceptics like James and Paul.
+
+## 不同意的学者怎么看 | What scholars who disagree say
+
+学者之间的分歧也要说清楚。新约学者叶尔曼（Bart Ehrman）怀疑耶稣有没有被体面地安葬，也怀疑亚利马太的约瑟这段记载；他认为，空坟墓本身不会让人产生信心。他提出一个暂定的看法：起初只有少数跟随者看见了异象，后来他们说服了大部分同伴。德国学者吕德曼（Gerd Lüdemann）认为坟墓并没有空，显现是主观的异象；他和叶尔曼都提出，彼得可能是在悲伤中看见了耶稣。吕德曼的看法在学界属于少数。<br>
+The disagreements among scholars should also be stated plainly. New Testament scholar Bart Ehrman doubts that Jesus received a proper burial and questions the account of Joseph of Arimathea; he argues that an empty tomb by itself would not produce faith. His tentative suggestion is that only a few followers had visions at first, and they then convinced most of their companions. German scholar Gerd Lüdemann holds that the tomb was not empty and that the appearances were subjective visions; he and Ehrman both suggest that Peter may have seen Jesus in a vision brought on by grief. Lüdemann's view is a minority position.
+
+也有学者持相反的看法。邓恩（James Dunn）认为，耶稣得到妥善安葬的传统是稳固的；艾利森（Dale Allison）认为，很可能有一位名叫约瑟的人匆忙安葬了耶稣。还有学者说，空坟墓的历史性这个问题无法回答。<br>
+Other scholars take the opposite view. James Dunn argues that the tradition of Jesus' proper burial is firm, and Dale Allison thinks it likely that a man named Joseph arranged a hurried burial. Still others say the question of the empty tomb's historicity cannot be answered.
+
+这些讨论说明，几件基本的事（钉十字架、很早就宣讲复活、门徒相信自己见到了耶稣）得到广泛接受，怎样解释这些事则有很大分歧。<br>
+These debates show that a few basic facts (the crucifixion, the very early proclamation of the resurrection, and the disciples' belief that they had seen Jesus) are widely accepted, while how to explain them is sharply disputed.
 
 ## 历史研究能走多远 | How far history can go
 

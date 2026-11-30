@@ -7,7 +7,7 @@ summary:
   en: From the first line of the Apostles' Creed, getting to know the God Scripture reveals as Creator of heaven and earth, loving Father, and one God in three persons.
 unit: core
 order: 1
-minutes: 7
+minutes: 8
 status: published
 review: checked
 art: triune-light
@@ -57,15 +57,21 @@ further:
   - label: { zh: "喜乐于三一真神：门训研读指南", en: "Delighting in the Trinity Study Guide" }
     path: Bilingual_Notes/2026-01-21_to_02-25_Delighting_in_the_Trinity_Discipleship_Guide.md
     why: { zh: "用浅显的话解释：要理解天父的慈爱和救恩计划，为什么要先认识圣父、圣子、圣灵之间的爱。", en: "Explains in plain terms why knowing the love of Father, Son, and Spirit comes first in understanding God's fatherly love and his plan of salvation." }
+sources:
+  - label: { zh: "使徒信经（大英百科）", en: "Apostles' Creed (Encyclopaedia Britannica)" }
+    url: "https://www.britannica.com/topic/Apostles-Creed"
 ---
 
 ## 初信者需要一份信仰纲要 | New believers need a summary of the faith
 
-刚信主的时候，读经、听道会遇到很多新词：创造、救赎、称义、成圣、教会、复活。怎样把它们连成一个清楚的整体？从早期教会开始，基督徒受洗前都要学习一份简明的信仰告白。其中最著名、各宗派通用的是<strong>《使徒信经》（Apostles' Creed）</strong>。<br>
-When you first believe, reading the Bible and hearing sermons bring many new words: creation, redemption, justification, sanctification, the church, resurrection. How do they fit into one clear whole? From the early church on, Christians preparing for baptism learned a short confession of faith. The best known, used across denominations, is the **Apostles' Creed**.
+刚信主的时候，读经、听道会遇到很多新词：创造、救赎、称义、成圣、教会、复活。怎样把它们连成一个清楚的整体？从早期教会开始，基督徒受洗前都要学习一份简明的信仰告白。其中在西方教会最常用的是<strong>《使徒信经》（Apostles' Creed）</strong>。<br>
+When you first believe, reading the Bible and hearing sermons bring many new words: creation, redemption, justification, sanctification, the church, resurrection. How do they fit into one clear whole? From the early church on, Christians preparing for baptism learned a short confession of faith. The one most used in Western churches is the **Apostles' Creed**.
 
 《使徒信经》分三段：**一、我信上帝，全能的父；二、我信我主耶稣基督；三、我信圣灵。**<br>
 The Apostles' Creed has three parts: **1. I believe in God, the Father Almighty; 2. I believe in Jesus Christ our Lord; 3. I believe in the Holy Spirit.**
+
+这份信经不是十二使徒亲手写的，名字表示它概括了使徒的教导。它源于主教在洗礼前向学道者提出的问题。大约主后 200 年，罗马教会的洗礼问答里已经问：“你信神，全能的父吗？”现在的文字和 3–4 世纪罗马的洗礼信经很接近，大约在 6 世纪末或 7 世纪初定型。天主教、圣公会和许多新教教会使用它；东正教没有正式采用它。<br>
+The creed was not written by the twelve apostles; its name means that it sums up their teaching. It grew out of the questions a bishop asked people preparing for baptism. Around AD 200, the baptismal questions in Rome already asked, “Do you believe in God the Father almighty?” The present wording is close to the Roman baptismal creed of the third and fourth centuries and reached its final form around the late sixth or early seventh century. Catholic, Anglican, and many Protestant churches use it; the Eastern Orthodox churches do not officially recognize it.
 
 ## “我信上帝，全能的父，创造天地的主” | "I believe in God, the Father Almighty, Creator of heaven and earth"
 

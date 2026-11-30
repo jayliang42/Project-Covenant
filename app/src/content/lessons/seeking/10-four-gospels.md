@@ -7,7 +7,7 @@ summary:
   en: "The four Gospels tell of the same Jesus, but their details are not identical. This lesson looks at roughly when they were written, why they differ, and what the differences mean for their reliability."
 unit: history
 order: 4
-minutes: 7
+minutes: 8
 status: published
 review: checked
 art: four-clocks
@@ -47,6 +47,11 @@ further:
   - label: { zh: "《求真寻道：约翰福音研经问答》使用指南", en: "Seek the Truth, Find the Way: Study Guide" }
     path: Book_Studies/求真寻道_约翰福音研经问答_使用指南.md
     why: { zh: "一套逐章读《约翰福音》的问答材料，适合自己读或几个人一起读。", en: "A question-based guide to reading John chapter by chapter, alone or with a few others." }
+sources:
+  - label: { zh: "四福音合参（维基百科）", en: "Diatessaron (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Diatessaron"
+  - label: { zh: "体裁的意义：福音书是哪一类古代传记？（The Bible and Interpretation）", en: "Genre Matters: What Kind of Bioi are the Canonical Gospels? (The Bible and Interpretation)" }
+    url: "https://bibleinterp.arizona.edu/node/3135"
 ---
 
 ## 四个人写同一个人 | Four writers, one person
@@ -60,6 +65,11 @@ Scholars do not all agree on the dates. The majority view is that Mark was writt
 路加在书的开头说，他“从起头都详细考察了”，要按次序写下来，使读者“知道所学之道都是确实的”（路 1:3-4）。<br>
 Luke says at the start of his book that he “traced the course of all things accurately from the first” and wrote in order so that his reader might “know the certainty” of what he had been taught (Luke 1:3–4).
 
+## 为什么不合成一本 | Why not merge them into one
+
+2 世纪曾有人这样做。殉道者游斯丁的学生塔提安在主后 160–175 年左右，把四本福音书合编成一本连贯的耶稣生平，称为《四福音合参》（Diatessaron）。叙利亚语地区的一些教会从 2 世纪末到 5 世纪一直用它。不过在大约二十年之内，里昂的主教爱任纽明确主张四福音都有权威。后来这些叙利亚教会也改用分开的四福音。教会宁可保留四个角度，也不把它们磨平成一个版本。<br>
+Someone did this in the second century. Around AD 160–175, Tatian, a student of Justin Martyr, wove the four Gospels into a single continuous life of Jesus, known as the Diatessaron. Some Syriac-speaking churches used it from the late second century into the fifth. Yet within about twenty years, Irenaeus of Lyon was expressly arguing for the authority of the four Gospels. In time those Syriac churches also moved to the four separate Gospels. The church chose to keep four perspectives rather than smooth them into one version.
+
 ## 为什么有差别 | Why they differ
 
 读的时候会发现，四本书的细节有时不一样。例如去坟墓的妇女，《马太福音》提到一位天使（太 28:2），《路加福音》说有两个人（路 24:4）。十字架上牌子的字，四本书的写法也不完全相同。<br>
@@ -70,8 +80,8 @@ There are several reasons:
 
 - **每位作者有自己的读者和重点**：马太常引旧约，写给熟悉犹太传统的人。马可写得简短紧凑。路加注意穷人、妇女和外邦人。约翰挑了几个神迹，配上很长的讲论。<br>
   **Each author had his own readers and emphasis**: Matthew often quotes the Old Testament for readers who knew Jewish tradition. Mark is short and fast-moving. Luke pays attention to the poor, women, and Gentiles. John selects a few miracles and pairs them with long discourses.
-- **古代传记的写法**：当时的传记常常按主题安排材料，会概括别人说的话，不一定逐字引用，也不一定严格按时间排列。<br>
-  **How ancient biographies were written**: Biographies of the time often arranged material by topic, summarized speeches without quoting every word, and did not always keep strict chronological order.
+- **古代传记的写法**：英国学者伯里奇（Richard Burridge）比较了福音书和希腊罗马的传记，他的研究推动学界越来越多地把福音书看作古代传记。当时的传记常常按主题安排材料，会概括别人说的话，不一定逐字引用，也不一定严格按时间排列。<br>
+  **How ancient biographies were written**: British scholar Richard Burridge compared the Gospels with Greco-Roman biographies, and his work has moved scholarship increasingly toward reading the Gospels as ancient biography. Biographies of the time often arranged material by topic, summarized speeches without quoting every word, and did not always keep strict chronological order.
 - **作者必须选择**：约翰说，耶稣做的事若一一写出来，“所写的书就是世界也容不下了”（约 21:25）。<br>
   **The authors had to choose**: John says that if everything Jesus did were written down, “even the world itself wouldn’t have room for the books” (John 21:25).
 

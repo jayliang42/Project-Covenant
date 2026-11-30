@@ -7,7 +7,7 @@ summary:
   en: Is the Bible we read today far from what was first written? A look at the Dead Sea Scrolls and the early New Testament papyri.
 unit: history
 order: 2
-minutes: 7
+minutes: 9
 status: published
 review: checked
 art: scroll-jars
@@ -57,6 +57,13 @@ further:
   - label: { zh: "66 卷接收史深度审计", en: "66-Book Reception History Audit" }
     path: Bible_Timeline/66卷接收史深度审计_CAT_USE_COM_LEC_VER.md
     why: { zh: "逐卷核查 66 卷书在早期教父书目、礼仪诵读、注释和古代译本中的记录。", en: "Checks all 66 books against patristic lists, liturgical readings, commentaries, and ancient translations." }
+sources:
+  - label: { zh: "赖兰兹图书馆纸草 P52（维基百科）", en: "Rylands Library Papyrus P52 (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52"
+  - label: { zh: "西奈抄本（维基百科）", en: "Codex Sinaiticus (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Codex_Sinaiticus"
+  - label: { zh: "异文的数量和性质（Mark D. Roberts）", en: "The quantity and quality of textual variants (Mark D. Roberts)" }
+    url: "https://www.beliefnet.com/columnists/markdroberts/2007/06/the-quantity-and-quality-of-textual-variants.html"
 ---
 
 ## 一个常见的疑问 | A common question
@@ -77,6 +84,9 @@ A game of telephone distorts the message because there is only one chain and no 
 - **新约（希腊文）**：德国明斯特新约文本研究所登记的**希腊文抄本约有 5,700 个编号**（其中少数已毁或下落不明），在古代文献里很少见。其中有一般定在第二世纪的莎草纸残片 P52（也有学者认为更晚），有约主后 200 年前后的 P46、P66、P75，也有第四世纪的大型抄本《西奈抄本》（新约完整）和《梵蒂冈抄本》。此外还有上万份拉丁文、叙利亚文、科普特文的古译本，以及早期教父的大量引文。<br>
   **The New Testament (Greek)**: The Institute for New Testament Textual Research in Münster lists **about 5,700 Greek manuscript entries** (a few destroyed or now lost), which is rare for an ancient text. They include the papyrus fragment P52, usually dated to the second century (some scholars date it later), the papyri P46, P66, and P75 from around AD 200, and the great fourth-century codices Sinaiticus (with the complete New Testament) and Vaticanus. There are also more than ten thousand manuscripts of ancient translations in Latin, Syriac, and Coptic, and many quotations in the early church fathers.
 
+现存最早的新约残片之一是曼彻斯特约翰·赖兰兹图书馆收藏的 P52，大小像一张信用卡，正反面抄着约翰福音 18 章的几节。它 1920 年在埃及买到，1935 年发表。最初的研究者把它定在主后 100–150 年，后来有学者定在 125–175 年，也有学者认为可能晚到 3 世纪初。最早的完整新约抄本是 4 世纪中叶的西奈抄本，大部分现存大英图书馆，网上可以看到全部照片。<br>
+One of the earliest surviving New Testament fragments is P52, held at the John Rylands Library in Manchester. About the size of a credit card, it carries a few verses of John 18 on its two sides. It was bought in Egypt in 1920 and published in 1935. Its first editor dated it to AD 100–150; later scholars have proposed 125–175, and some think it could be as late as the early third century. The oldest complete copy of the New Testament is Codex Sinaiticus from the mid-fourth century, most of which is in the British Library and can be viewed in full online.
+
 新约很早就传遍了地中海沿岸。抄本分散在亚历山大、安提阿、罗马等地，没有哪一个皇帝或主教能把它们全部收回来改掉。<br>
 The New Testament spread around the Mediterranean very early. Copies were scattered in Alexandria, Antioch, Rome, and elsewhere, and no emperor or bishop could have gathered them all in to change them.
 
@@ -89,6 +99,9 @@ Hand copying always produces variants, that is, differences of wording between m
    **The great majority of variants are unintended copying slips**, such as differences in Greek spelling or changes in word order. They can be identified by comparing the early manuscript families.
 2. **少数较长的异文，现代圣经都公开标明**。例如《马可福音》16:9-20 和《约翰福音》7:53–8:11（行淫时被拿的妇人），最早的希腊文抄本里没有。今天严谨的中文和英文圣经都会用括号或脚注写明：“最早的古卷没有这一段”。<br>
    **The few longer variants are marked openly in modern Bibles.** For example, Mark 16:9–20 and John 7:53–8:11 (the woman caught in adultery) are absent from the earliest Greek manuscripts. Careful Chinese and English Bibles today bracket or footnote them with a note such as "the earliest manuscripts do not include this passage."
+
+异文的数量很多。新约学者叶尔曼（Bart Ehrman）在《错引耶稣》里估计有二十万到四十万处，并说“我们抄本之间的差异，比新约的字数还多”。另一些学者指出，要看异文的性质，不能只看数字；文本学者华莱士（Daniel Wallace）估计，对意思有实质影响的异文大约只占 1%。<br>
+The number of variants is large. In Misquoting Jesus, New Testament scholar Bart Ehrman estimates 200,000 to 400,000 and says, “There are more variations among our manuscripts than there are words in the New Testament.” Other scholars point out that the nature of the variants matters more than their number; textual scholar Daniel Wallace estimates that only about 1% make a substantive difference to the meaning.
 
 结论是：**基督教的主要信仰没有哪一条建立在某一处有争议的异文上**。我们今天读到的新旧约，忠实地保存了先知和使徒要传达的信息。<br>
 The conclusion: **no major Christian belief rests on a disputed variant.** The Old and New Testaments we read today faithfully preserve the message the prophets and apostles meant to pass on.

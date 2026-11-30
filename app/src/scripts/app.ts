@@ -103,6 +103,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/09-abraham-and-the-promise': [
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 亚伯拉罕之约和其他圣约', en: 'Going deeper · The covenant with Abraham and the others' } },
     { id: 'seeking/12-grace', reason: { zh: '相关一课 · 因信被算为义', en: 'Related lesson · Counted righteous by faith' } },
+    { id: 'curious/29-joseph', reason: { zh: '接着读 · 约瑟：被卖的弟弟和神的安排', en: "Next · Joseph: the brother who was sold" } },
   ],
   'curious/10-out-of-egypt': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 会幕和神的同在', en: 'Going deeper · The tabernacle and God’s presence' } },
@@ -270,6 +271,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/17-money-and-giving': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '相关一课 · 登山宝训里的财宝和忧虑', en: "Related lesson · Treasure and worry in the Sermon on the Mount" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '接着读 · 恩赐和服事', en: "Next · Gifts and serving" } },
+    { id: 'new/34-loving-your-neighbour', reason: { zh: '相关一课 · 爱邻舍：关心身边有需要的人', en: "Related lesson · Loving your neighbour" } },
   ],
   'new/18-work-and-study': [
     { id: 'new/11-gifts-and-serving', reason: { zh: '相关一课 · 每个人都有用处', en: "Related lesson · Everyone has a part" } },
@@ -370,6 +372,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/22-guide-exodus': [
     { id: 'curious/10-out-of-egypt', reason: { zh: '相关一课 · 出埃及', en: "Related lesson · Out of Egypt" } },
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '接着读 · 圣殿主线', en: "Next · The temple thread" } },
+    { id: 'deeper/74-guide-leviticus', reason: { zh: '接着读 · 逐卷导读：利未记', en: "Next · Book guide: Leviticus" } },
   ],
   'deeper/23-guide-psalms': [
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '接着读 · 怎样读诗篇和智慧书', en: "Next · Reading the Psalms and wisdom books" } },
@@ -398,6 +401,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/28-guide-hebrews': [
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 得救的确据', en: "Related lesson · Assurance of salvation" } },
     { id: 'curious/22-feasts-of-israel', reason: { zh: '相关一课 · 赎罪日和节期', en: "Related lesson · The Day of Atonement and the feasts" } },
+    { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
   ],
   'deeper/29-scripture-inspiration-and-canon': [
     { id: 'seeking/05-manuscripts', reason: { zh: '想查证 · 抄本和文本', en: "Checking the evidence · Manuscripts and the text" } },
@@ -656,6 +660,22 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/27-peter', reason: { zh: '背景 · 彼得：跌倒又被挽回的门徒', en: "Background · Peter: the disciple who fell and was restored" } },
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒', en: "Background · Early Christians in the Roman Empire" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '相关一课 · 陪伴受苦的人：探访、倾听和关怀', en: "Related lesson · Walking with those who suffer" } },
+  ],
+  'deeper/74-guide-leviticus': [
+    { id: 'deeper/22-guide-exodus', reason: { zh: '背景 · 逐卷导读：出埃及记', en: "Background · Book guide: Exodus" } },
+    { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
+    { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '背景 · 怎样读旧约的叙事和律法', en: "Background · How to read Old Testament narrative and law" } },
+    { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？', en: "Going deeper · What did the cross accomplish?" } },
+  ],
+  'new/34-loving-your-neighbour': [
+    { id: 'deeper/66-early-christians-under-rome', reason: { zh: '读深一点 · 罗马帝国里的早期基督徒', en: "Going deeper · Early Christians in the Roman Empire" } },
+    { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer" } },
+    { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
+  ],
+  'curious/29-joseph': [
+    { id: 'curious/10-out-of-egypt', reason: { zh: '接着读 · 出埃及：神先拯救，再立约', en: "Next · Out of Egypt" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
+    { id: 'deeper/21-guide-genesis', reason: { zh: '读深一点 · 逐卷导读：创世记', en: "Going deeper · Book guide: Genesis" } },
   ],
 };
 
