@@ -964,6 +964,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/110-the-synagogue': [
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week: what happens in Sunday worship" } },
+    { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '接着读 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Next · Paul in Athens: Stoics, Epicureans, and the gospel" } },
   ],
   'deeper/111-the-wisdom-thread': [
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · Reading the Psalms and wisdom books" } },
@@ -978,6 +979,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/40-praying-the-psalms': [
     { id: 'new/02-learning-to-pray', reason: { zh: '背景 · 怎样祷告：从耶稣教的主祷文开始', en: "Background · How to pray, starting with the Lord's Prayer" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '读深一点 · 逐卷导读：诗篇', en: "Going deeper · Book guide: Psalms" } },
+  ],
+  'deeper/113-greek-philosophy-and-the-gospel': [
+    { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
+    { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
   ],
 };
 
