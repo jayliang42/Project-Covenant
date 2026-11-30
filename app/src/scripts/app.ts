@@ -339,6 +339,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '读深一点 · 怎样读诗篇和智慧书', en: "Going deeper · Reading the Psalms and wisdom books" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线里的大卫之约', en: "Going deeper · The covenant with David in the covenant thread" } },
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
+    { id: 'curious/31-elijah', reason: { zh: '接着读 · 以利亚：迦密山上的火和微小的声音', en: "Next · Elijah: fire on Mount Carmel and a still small voice" } },
   ],
   'curious/22-feasts-of-israel': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线', en: "Going deeper · The temple thread" } },
@@ -621,6 +622,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/26-why-so-many-denominations': [
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '读深一点 · 三大传统概览', en: "Going deeper · The three great traditions" } },
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 怎样找一间教会', en: "Try it · How to find a church" } },
+    { id: 'seeking/28-is-faith-wishful-thinking', reason: { zh: '相关问题 · 信仰是不是一种心理安慰？', en: "Related question · Is faith just wishful thinking?" } },
   ],
   'deeper/66-early-christians-under-rome': [
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史和考古能说明什么', en: "Checking the evidence · What history and archaeology can show" } },
@@ -680,6 +682,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: "Going deeper · How to read the prophets" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve" } },
+    { id: 'curious/30-daniel', reason: { zh: '接着读 · 但以理：在异乡忠心的人', en: "Next · Daniel: faithful in a foreign land" } },
   ],
   'deeper/72-guide-jeremiah': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
@@ -882,6 +885,19 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告：从耶稣教的主祷文开始', en: "Related lesson · How to pray, starting with the Lord's Prayer" } },
     { id: 'new/16-forgiving-others', reason: { zh: '接着读 · 饶恕得罪我的人', en: "Next · Forgiving those who wrong me" } },
     { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day" } },
+  ],
+  'curious/30-daniel': [
+    { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳：以色列在等什么？', en: "Background · Kings, prophets, and exile" } },
+    { id: 'deeper/64-guide-daniel', reason: { zh: '读深一点 · 逐卷导读：但以理书', en: "Going deeper · Book guide: Daniel" } },
+  ],
+  'seeking/28-is-faith-wishful-thinking': [
+    { id: 'seeking/03-does-god-exist', reason: { zh: '想查证 · 有神吗？可以从哪里开始想这个问题', en: "Checking the evidence · Does God exist? Where to start thinking about it" } },
+    { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Checking the evidence · Did Jesus really rise? How historians look at the evidence" } },
+    { id: 'seeking/13-counting-the-cost', reason: { zh: '相关问题 · 跟随耶稣意味着什么？还没准备好怎么办？', en: "Related question · What does following Jesus involve?" } },
+  ],
+  'curious/31-elijah': [
+    { id: 'curious/11-kings-prophets-exile', reason: { zh: '接着读 · 君王、先知和被掳：以色列在等什么？', en: "Next · Kings, prophets, and exile" } },
+    { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
   ],
 };
 

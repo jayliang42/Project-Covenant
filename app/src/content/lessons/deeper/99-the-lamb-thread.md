@@ -45,6 +45,9 @@ check:
       - { zh: "希伯来书没有提到献祭", en: "Hebrews does not mention sacrifice" }
     answer: 0
     explain: { zh: "见希伯来书 10:4、10。“逐卷导读：利未记”和“逐卷导读：希伯来书”两课有更多介绍。", en: "See Hebrews 10:4, 10. The book guides to Leviticus and Hebrews say more." }
+sources:
+  - label: { zh: "神的羔羊（维基百科）", en: "Lamb of God (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Lamb_of_God"
 ---
 
 ## 起初：亚伯和亚伯拉罕 | The beginning: Abel and Abraham
