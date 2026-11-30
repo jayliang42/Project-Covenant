@@ -566,6 +566,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/54-the-attributes-of-god': [
     { id: 'new/09-one-god-three-persons', reason: { zh: '相关一课 · 三位一体', en: "Related lesson · The Trinity" } },
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '相关一课 · 神的主权和人的选择', en: "Related lesson · God's sovereignty and human choice" } },
+    { id: 'deeper/117-the-names-of-god', reason: { zh: '接着读 · 神的名字：神、耶和华、全能者和阿爸父', en: "Next · The names of God" } },
   ],
   'new/29-small-groups': [
     { id: 'deeper/04-leading-a-study', reason: { zh: '读深一点 · 怎样带一次查经', en: "Going deeper · How to lead a Bible study" } },
@@ -1010,6 +1011,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/116-weights-and-measures': [
     { id: 'deeper/114-coins-in-the-new-testament', reason: { zh: '相关一课 · 新约里的钱：一钱银子、他连得和寡妇的两个小钱', en: "Related lesson · Money in the New Testament" } },
     { id: 'deeper/105-the-land-of-the-bible', reason: { zh: '相关一课 · 圣经的地理：山地、谷地、湖和沙漠', en: "Related lesson · The geography of the Bible" } },
+  ],
+  'deeper/117-the-names-of-god': [
+    { id: 'deeper/54-the-attributes-of-god', reason: { zh: '背景 · 神是怎样的神：神的属性和几场争论', en: "Background · What is God like?" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
+    { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告：从耶稣教的主祷文开始', en: "Try it · How to pray, starting with the Lord's Prayer" } },
   ],
 };
 
