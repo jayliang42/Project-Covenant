@@ -6,7 +6,7 @@ summary:
   zh: "以色列人在埃及作奴隶，神借摩西带他们出来，在西奈山与他们立约。这段故事是旧约里最常被回想的一段。"
   en: "Israel was enslaved in Egypt. God brought them out through Moses and made a covenant with them at Mount Sinai. The Old Testament looks back to this story more than any other."
 unit: big-story
-order: 5
+order: 6
 minutes: 6
 status: published
 review: checked

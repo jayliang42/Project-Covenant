@@ -28,6 +28,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/05-creation-and-fall': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 世界上为什么有苦难', en: 'Related question · Why is there suffering?' } },
     { id: 'new/03-i-believe-in-god-the-father', reason: { zh: '相关一课 · 创造天地的主是谁', en: 'Related lesson · Who is the Maker of heaven and earth?' } },
+    { id: 'curious/32-cain-noah-babel', reason: { zh: '接着读 · 该隐、挪亚和巴别塔：罪的扩散和神的保守', en: "Next · Cain, Noah, and Babel" } },
   ],
   'curious/06-who-is-jesus': [
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史学家怎样看耶稣和空坟墓', en: 'Checking the evidence · Historians on Jesus and the empty tomb' } },
@@ -938,6 +939,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/39-giving-thanks': [
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+  ],
+  'curious/32-cain-noah-babel': [
+    { id: 'curious/09-abraham-and-the-promise', reason: { zh: '接着读 · 亚伯拉罕：一个家族和一个应许', en: "Next · Abraham: one family and one promise" } },
+    { id: 'deeper/11-ancient-near-east', reason: { zh: '读深一点 · 旧约的世界：古代近东背景', en: "Going deeper · The world of the Old Testament" } },
+    { id: 'deeper/21-guide-genesis', reason: { zh: '读深一点 · 逐卷导读：创世记', en: "Going deeper · Book guide: Genesis" } },
   ],
 };
 
