@@ -446,6 +446,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/33-the-modern-missionary-movement': [
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 分享你的信仰', en: "Try it · Sharing your faith" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 中文圣经的历史', en: "Related lesson · The history of the Chinese Bible" } },
+    { id: 'deeper/112-christianity-in-china-before-1807', reason: { zh: '相关一课 · 福音最早来到中国：从唐朝景教到利玛窦（635–1807）', en: "Related lesson · The gospel's earliest arrivals in China" } },
   ],
   'deeper/34-the-church-in-china-1807-1949': [
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '先读 · 中文圣经的历史', en: "Read first · The history of the Chinese Bible" } },
@@ -966,6 +967,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · Reading the Psalms and wisdom books" } },
     { id: 'deeper/94-guide-proverbs', reason: { zh: '相关一课 · 逐卷导读：箴言', en: "Related lesson · Book guide: Proverbs" } },
     { id: 'new/19-making-decisions', reason: { zh: '动手做 · 怎样做决定：寻求神的带领', en: "Try it · Making decisions: seeking God's leading" } },
+  ],
+  'deeper/112-christianity-in-china-before-1807': [
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '接着读 · 圣经怎样来到中文世界', en: "Next · How the Bible came into Chinese" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '接着读 · 中国教会的一段历史：1807–1949', en: "Next · A chapter in the history of the church in China: 1807–1949" } },
+    { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Related lesson · Honouring ancestors" } },
   ],
 };
 
