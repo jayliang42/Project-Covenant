@@ -593,6 +593,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/66-early-christians-under-rome': [
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史和考古能说明什么', en: "Checking the evidence · What history and archaeology can show" } },
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经', en: "Background · The early church and the creeds" } },
+    { id: 'deeper/73-guide-1-peter', reason: { zh: '相关一课 · 逐卷导读：彼得前书', en: "Related lesson · Book guide: 1 Peter" } },
   ],
   'new/31-marriage-family-and-singleness': [
     { id: 'deeper/35-marriage-divorce-remarriage', reason: { zh: '读深一点 · 婚姻、离婚和再婚', en: "Going deeper · Marriage, divorce, and remarriage" } },
@@ -601,6 +602,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/27-peter': [
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了怎么办', en: "Related lesson · When I fail after coming to faith" } },
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '读深一点 · 三大传统怎样看教会的权柄', en: "Going deeper · How the traditions see church authority" } },
+    { id: 'deeper/73-guide-1-peter', reason: { zh: '读深一点 · 逐卷导读：彼得前书', en: "Going deeper · Book guide: 1 Peter" } },
   ],
   'deeper/67-guide-1-corinthians': [
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗', en: "Related question · Did Jesus really rise?" } },
@@ -648,6 +650,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚到新约', en: "Going deeper · The covenant thread from Noah to the new covenant" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '相关一课 · 逐卷导读：希伯来书', en: "Related lesson · Book guide: Hebrews" } },
+    { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '相关一课 · 陪伴受苦的人：探访、倾听和关怀', en: "Related lesson · Walking with those who suffer" } },
+  ],
+  'deeper/73-guide-1-peter': [
+    { id: 'curious/27-peter', reason: { zh: '背景 · 彼得：跌倒又被挽回的门徒', en: "Background · Peter: the disciple who fell and was restored" } },
+    { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒', en: "Background · Early Christians in the Roman Empire" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '相关一课 · 陪伴受苦的人：探访、倾听和关怀', en: "Related lesson · Walking with those who suffer" } },
   ],
 };

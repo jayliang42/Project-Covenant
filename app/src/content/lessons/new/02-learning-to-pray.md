@@ -7,7 +7,7 @@ summary:
   en: Prayer is a child speaking to the Father, and needs no fine words. Jesus taught a prayer we can learn from.
 unit: daily
 order: 2
-minutes: 6
+minutes: 8
 status: published
 review: checked
 art: morning-prayer
@@ -41,6 +41,11 @@ further:
   - label: { zh: "圣经中的祷告选读", en: "Prayers in the Bible" }
     path: Bible_Timeline/Prayers_in_the_Bible_Bilingual.md
     why: { zh: "收集摩西、哈拿、大卫、但以理、耶稣和保罗的祷告，可以作为日常祷告的范本。", en: "Collects prayers of Moses, Hannah, David, Daniel, Jesus, and Paul as models for daily prayer." }
+sources:
+  - label: { zh: "十二使徒遗训（维基百科）", en: "Didache (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Didache"
+  - label: { zh: "路德《简明祷告法》（维基百科）", en: "A Simple Way to Pray (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/A_Simple_Way_to_Pray"
 ---
 
 ## 门徒也问过怎样祷告 | The disciples also asked how to pray
@@ -77,3 +82,15 @@ Then Jesus teaches us to pray for three concrete things:
    **Forgiveness and reconciliation**: "Forgive us our debts, as we also forgive our debtors." We admit our own wrongs, and ask God for strength to let go of bitterness toward others.
 3. **胜过试探，得蒙保守**：求神在我们软弱和受诱惑的时候保守我们的心。<br>
    **Strength in temptation, and protection**: We ask God to guard our hearts when we are weak and tempted.
+
+## 早期信徒怎样用主祷文 | How early believers used the Lord's Prayer
+
+《十二使徒遗训》（Didache）是很早的基督徒手册，多数学者认为写于 1 世纪。它教导信徒每天念主祷文三次。早期的信徒就是这样，把耶稣教的这段话放进每天的生活里。<br>
+The Didache is a very early Christian handbook, which most scholars now date to the first century. It instructs believers to say the Lord's Prayer three times a day. In this way the earliest believers made the words Jesus taught part of their daily life.
+
+1535 年，路德写了一本小书《简明祷告法》，是给一位名叫彼得的理发师的。他用主祷文、十诫和使徒信经作例子，示范怎样默想这些经文。他把默想比作用四股线编成的花环：教导、感谢、认罪、祈求。<br>
+In 1535 Luther wrote a short book, A Simple Way to Pray, for a barber named Peter. He used the Lord's Prayer, the Ten Commandments, and the Apostles' Creed as examples of how to meditate on such texts. He compared this meditation to a garland woven from four strands: instruction, thanksgiving, confession, and petition.
+
+你也可以这样试：每次只取主祷文的一句，用自己的话把它展开，慢慢说给神听。<br>
+You can try this too: take one line of the Lord's Prayer at a time, put it into your own words, and say it slowly to God.
+

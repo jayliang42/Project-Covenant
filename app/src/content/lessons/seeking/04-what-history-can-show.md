@@ -7,7 +7,7 @@ summary:
   en: Inscriptions, manuscripts, and ruins help us check the Bible's historical background. What they can prove is limited and should not be overstated.
 unit: history
 order: 1
-minutes: 7
+minutes: 10
 status: published
 review: checked
 art: weighing-evidence
@@ -49,6 +49,13 @@ further:
   - label: { zh: "《铁证待判》版本辨析与研读指南", en: "Evidence That Demands a Verdict Study Guide" }
     path: Book_Studies/铁证待判_版本辨析与全书研读指南.md
     why: { zh: "整理这本护教书的主要论据，并核查哪些数据今天仍然站得住、哪些旧数字应当停用。", en: "Reviews the book's main arguments and checks which figures still hold up in current scholarship and which older numbers should be dropped." }
+sources:
+  - label: { zh: "塔西佗论耶稣（维基百科）", en: "Tacitus on Jesus (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
+  - label: { zh: "约瑟夫论耶稣（维基百科）", en: "Josephus on Jesus (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+  - label: { zh: "耶利哥（大英百科）", en: "Jericho (Encyclopaedia Britannica)" }
+    url: "https://www.britannica.com/place/Jericho-West-Bank"
 ---
 
 ## 圣经写的是有年代、有地点的事 | The Bible records events with dates and places
@@ -67,6 +74,27 @@ Because it is written this way, later readers can check its historical setting a
    **Hezekiah's Tunnel and the Siloam Inscription (late 8th century BC)**: 2 Kings 20:20 records that King Hezekiah of Judah cut a tunnel to bring water into the city before the Assyrian siege. The rock-cut tunnel still runs beneath Jerusalem, and an inscription in ancient Hebrew was found inside it.
 3. **彼拉多石碑与迦百农**：1961 年在该撒利亚发现的一块石碑刻有本丢·彼拉多的名字和“犹太巡抚”的头衔。迦百农现存的白色会堂建于主后 4–5 世纪，下面压着更早的黑色玄武岩地基，不少学者认为属于第一世纪。新约提到的罗马长官、加利利城镇、税吏和公会制度，与第一世纪罗马和犹太的历史资料大体相符。<br>
    **The Pilate Stone and Capernaum**: A stone found at Caesarea in 1961 bears the name of Pontius Pilate and the title “prefect of Judea.” The white synagogue now standing at Capernaum dates from the 4th–5th century AD, built over older black basalt foundations that many scholars assign to the first century. The Roman officials, Galilean towns, tax collectors, and council system mentioned in the New Testament broadly agree with what is known of first-century Roman and Jewish history.
+
+## 圣经以外的古代作者怎样提到耶稣 | Ancient writers outside the Bible who mention Jesus
+
+除了新约，还有一些 1–2 世纪的非基督徒作者提到耶稣。<br>
+Besides the New Testament, some non-Christian writers of the first and second centuries mention Jesus.
+
+- **塔西佗**：罗马史家，约主后 115–116 年写《编年史》。他讲到尼禄把罗马大火归罪于基督徒，说这个名称来自“基督”，他“在提比留统治时，被巡抚本丢·彼拉多处以极刑”。多数学者认为这段话是塔西佗原文，是独立于基督教的罗马资料。<br>
+  **Tacitus**: a Roman historian who wrote his Annals around AD 115–116. Describing how Nero blamed the Christians for the great fire of Rome, he says the name came from “Christus,” who “suffered the extreme penalty during the reign of Tiberius” at the hands of the procurator Pontius Pilate. Most scholars regard the passage as genuine, an independent Roman source.
+- **约瑟夫**：犹太史家，约主后 93–94 年写成《犹太古史》。书中有一段讲耶稣在彼拉多手下被钉十字架，学者一般认为这段话部分是原文，部分是后来基督徒加上去的，例如“他是基督”一句。另一处讲到公会处死“那称为基督的耶稣的兄弟，名叫雅各”，学者几乎一致认为是原文。<br>
+  **Josephus**: a Jewish historian who completed his Jewish Antiquities around AD 93–94. One passage describes Jesus' crucifixion under Pilate; scholars generally consider it partly authentic, with later Christian additions such as the line “He was the Christ.” Another passage tells of the council putting to death “the brother of Jesus, who was called Christ, whose name was James”; scholars almost universally accept it as authentic.
+
+这些记载很简短，也不是站在信徒的立场写的。它们能说明，耶稣是 1 世纪真实存在、在彼拉多手下被处死的人。<br>
+These references are brief and were not written from a believer's point of view. They show that Jesus was a real first-century person who was executed under Pilate.
+
+## 考古也会留下难题 | Archaeology also leaves open questions
+
+考古材料并不都和圣经的记载对得上，或者还不足以下结论。耶利哥是一个例子。考古学家凯尼恩（Kathleen Kenyon）在 1952–1958 年发掘耶利哥，想确定以色列人进城时城被毁的年代。大英百科说，那个时期的城几乎全被侵蚀掉了，包括整圈城墙，留下的只能说明当时有一座城；毁坏可能在主前 14 世纪后半叶，但证据太少，说不准确。学者对以色列进入迦南的年代和方式至今看法不一。<br>
+Archaeological material does not always line up with the biblical account, or it is not yet enough to settle the question. Jericho is one example. Archaeologist Kathleen Kenyon excavated Jericho from 1952 to 1958, hoping to date the town's destruction when the Israelites entered. Britannica notes that erosion removed almost all of the town of that period, including the whole circuit of its walls; what remains only shows that a town existed then. Its destruction may date to the second half of the fourteenth century BC, but the evidence is too thin to be precise. Scholars still disagree about when and how Israel entered Canaan.
+
+遇到这样的地方，诚实的做法是说清楚：哪些是发掘出来的，哪些是推测，哪些目前还不知道。<br>
+In cases like this, the fair approach is to say clearly what has been excavated, what is conjecture, and what is not yet known.
 
 ## 证据不能做什么 | What evidence cannot do
 

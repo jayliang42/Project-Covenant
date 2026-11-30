@@ -7,7 +7,7 @@ summary:
   en: Cosmic order, human moral intuition, the scope of science, and the Creator who, according to Scripture, makes himself known.
 unit: big-questions
 order: 2
-minutes: 7
+minutes: 10
 status: published
 review: checked
 art: abraham-stars
@@ -57,6 +57,13 @@ further:
   - label: { zh: "神的名字与属性双语导读", en: "Names of God (Bilingual Guide)" }
     path: Bible_Timeline/Names_of_God_Bilingual.md
     why: { zh: "介绍圣经怎样用「自有永有者（YHWH）」等立约的名字说明这位创造主是谁。", en: "Shows how Scripture tells who the Creator is through covenant names such as YHWH ('I AM WHO I AM')." }
+sources:
+  - label: { zh: "宇宙论论证（斯坦福哲学百科）", en: "Cosmological Argument (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/cosmological-argument/"
+  - label: { zh: "宇宙的微调（斯坦福哲学百科）", en: "Fine-Tuning (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/fine-tuning/"
+  - label: { zh: "关于神存在的道德论证（斯坦福哲学百科）", en: "Moral Arguments for the Existence of God (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/moral-arguments-god/"
 ---
 
 ## 一个一直有人问的问题 | A question people keep asking
@@ -82,6 +89,23 @@ Almost everyone, in every culture, feels strongly that bullying the weak, betray
 
 《罗马书》2:15 说，这种是非之心（良知）是律法的功用刻在人心里。它指向一位公义良善的立法者。<br>
 Romans 2:15 describes conscience as the work of the law written on human hearts. It points to a just and good lawgiver.
+
+## 哲学家怎样讨论这些路标 | How philosophers discuss these signposts
+
+前两个路标在哲学里有正式的名字，讨论了很多世纪，正反两方都有认真的论证。<br>
+The first two signposts have formal names in philosophy. They have been debated for centuries, with serious arguments on both sides.
+
+**宇宙论论证。** 莱布尼茨问：为什么有万物，而不是什么都没有？依赖别的东西才存在的事物，需要一个解释；所以宇宙整体需要一位不依赖别的东西、必然存在的根源。另一种说法从“宇宙有开端”出发：凡有开端的都有原因。有人会问：“那谁造了神？”论证的回答是：它讲的是依赖别物而存在的东西，必然存在者不在这个范围里。批评的一方，例如休谟和罗素，认为不能从部分推到整体，宇宙也可能“就是存在”，不需要原因。<br>
+**The cosmological argument.** Leibniz asked why there is something rather than nothing. Whatever depends on something else for its existence needs an explanation, so the universe as a whole needs a source that depends on nothing and exists necessarily. Another version starts from the universe having a beginning: whatever begins to exist has a cause. Some ask, “Then who made God?” The argument replies that it concerns things that depend on others for their existence, and a necessary being is not among them. Critics such as Hume and Russell argue that we cannot reason from the parts to the whole, and that the universe may simply exist without needing a cause.
+
+**微调论证。** 许多物理学家指出，生命的存在对自然常数非常敏感。例如，引力和电磁力的相对强度、强核力的大小，只要稍有不同，恒星就难以正常形成，碳和氧也难以产生。支持者认为，这样的条件在有一位设计者的情况下更容易解释。回应的一方提出：如果有许多宇宙，总会有一个适合生命；我们只能在适合我们存在的宇宙里观察；也有人质疑这里的“概率”能不能这样算。这些讨论到现在还没有定论。<br>
+**The fine-tuning argument.** Many physicists point out that life depends sensitively on the constants of nature. If the relative strength of gravity and electromagnetism, or the strength of the strong nuclear force, were slightly different, stars would struggle to form and carbon and oxygen would be hard to produce. Supporters argue that such conditions are better explained if there is a designer. Responses include: if there are many universes, one is bound to suit life; we can only observe a universe that allows us to exist; and some question whether the “probability” here can be calculated this way. The debate remains unresolved.
+
+**道德论证。** C. S. 路易斯的《返璞归真》（Mere Christianity）一开头就讲道德论证：人人都感到有一个对错的标准，这个标准指向一位立法者。反对的一方认为，人的道德感可以用进化来解释；也有哲学家主张，没有神也可以有客观的道德。支持的一方回答，难题来自“进化加上没有神”的前提；如果神引导了进化，进化的解释和道德论证并不冲突。<br>
+**The moral argument.** C. S. Lewis's Mere Christianity begins with a moral argument: everyone senses a standard of right and wrong, and that standard points to a lawgiver. Opponents argue that our moral sense can be explained by evolution, and some philosophers hold that objective morality is possible without God. Supporters reply that the difficulty arises from evolution combined with the assumption that there is no God; if God guided evolution, an evolutionary account does not conflict with the moral argument.
+
+这些论证都不像数学证明那样让人无法反驳。很多人觉得，几条线索放在一起，比单独一条更有分量。它们能帮助人认真地问，最后还要看第三个路标。<br>
+None of these arguments compels agreement the way a mathematical proof does. Many people find that several clues taken together weigh more than any one alone. They can help a person ask the question seriously, and in the end the third signpost still matters most.
 
 ## 路标三：神有没有说话（约翰福音 1:14, 18） | Signpost 3: Has God spoken? (John 1:14, 18)
 

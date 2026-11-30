@@ -1,0 +1,102 @@
+---
+title:
+  zh: "逐卷导读：彼得前书"
+  en: "Book guide: 1 Peter"
+summary:
+  zh: "《彼得前书》写给小亚细亚五个省份里的信徒，称他们是“客旅”和“寄居的”。他们因为信仰被邻居误解、毁谤。这封信讲活泼的盼望、受苦的意义，以及怎样在不友善的环境里过好的生活。本课介绍作者和年代的看法、信的主题和结构。"
+  en: "1 Peter is written to believers in five provinces of Asia Minor, calling them “foreigners and pilgrims.” Their neighbours misunderstood and slandered them because of their faith. The letter speaks of a living hope, the meaning of suffering, and how to live well in an unfriendly setting. This lesson introduces views on its author and date, its themes, and its structure."
+unit: book-guides
+order: 20
+minutes: 9
+status: published
+review: checked
+art: refining-fire
+scripture:
+  - ref: 彼得前书 1:3
+    refEn: 1 Peter 1:3
+    text:
+      zh: "愿颂赞归与我们主耶稣基督的父神！他曾照自己的大怜悯，借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望，"
+      en: "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,"
+  - ref: 彼得前书 2:11
+    refEn: 1 Peter 2:11
+    text:
+      zh: "亲爱的弟兄啊，你们是客旅，是寄居的。我劝你们要禁戒肉体的私欲；这私欲是与灵魂争战的。"
+      en: "Beloved, I beg you as foreigners and pilgrims, to abstain from fleshly lusts, which war against the soul;"
+  - ref: 彼得前书 3:15
+    refEn: 1 Peter 3:15
+    text:
+      zh: "只要心里尊主基督为圣。有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人；"
+      en: "But sanctify the Lord God in your hearts. Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear,"
+reflect:
+  - { zh: "彼得说信徒是“客旅”和“寄居的”。你在什么时候感到自己和周围的人不太一样？", en: "Peter calls believers “foreigners and pilgrims.” When have you felt different from the people around you?" }
+  - { zh: "如果有人问你“心中盼望的缘由”，你会怎样用几句话回答？", en: "If someone asked you the reason for the hope that is in you, how would you answer in a few sentences?" }
+check:
+  - q: { zh: "彼得前书 5:13 说“在巴比伦与你们同蒙拣选的教会问你们安”。早期教会一般怎样理解这里的“巴比伦”？", en: "1 Peter 5:13 says, “She who is in Babylon ... greets you.” How did the early church generally understand “Babylon” here?" }
+    options:
+      - { zh: "指罗马", en: "As a code name for Rome" }
+      - { zh: "指两河流域的巴比伦古城", en: "As the old city of Babylon in Mesopotamia" }
+      - { zh: "指耶路撒冷", en: "As Jerusalem" }
+    answer: 0
+    explain: { zh: "“巴比伦”是早期教会对罗马的代称。传统认为彼得晚年在罗马，并在尼禄逼迫时殉道。", en: "“Babylon” was an early Christian code name for Rome. Tradition holds that Peter spent his last years in Rome and was martyred under Nero." }
+  - q: { zh: "关于信徒受苦，彼得前书怎样教导？", en: "What does 1 Peter teach about believers' suffering?" }
+    options:
+      - { zh: "不要以为奇怪；基督也受过苦，给我们留下榜样；为作基督徒受苦，不要羞耻", en: "Don't be surprised; Christ also suffered and left an example; if you suffer as a Christian, don't be ashamed" }
+      - { zh: "信徒如果受苦，一定是因为信心不够", en: "If believers suffer, it must be because their faith is weak" }
+      - { zh: "信徒应当用武力反击", en: "Believers should fight back by force" }
+    answer: 0
+    explain: { zh: "见彼得前书 2:21、4:12、4:16。信里也提醒，不要因为作恶受苦（彼前 4:15），要存着无亏的良心（彼前 3:16）。", en: "See 1 Peter 2:21; 4:12; 4:16. The letter also warns against suffering for doing wrong (1 Peter 4:15) and calls for a good conscience (1 Peter 3:16)." }
+further:
+  - label: { zh: "圣经地点", en: "Bible Places" }
+    path: Maps/Bible_Places_Bilingual.md
+    why: { zh: "查本都、加拉太、加帕多家、亚细亚、庇推尼这几个省份的位置。", en: "Locate the provinces of Pontus, Galatia, Cappadocia, Asia, and Bithynia." }
+  - label: { zh: "关键经文", en: "Key Passages" }
+    path: Bible_Timeline/Key_Passages_Bilingual.md
+    why: { zh: "和其他讲受苦和盼望的经文一起读。", en: "Read with other passages on suffering and hope." }
+sources:
+  - label: { zh: "彼得前书导论（美国天主教主教团圣经网站）", en: "Introduction to 1 Peter (USCCB New American Bible)" }
+    url: "https://bible.usccb.org/bible/1peter/0"
+---
+
+## 写给“寄居的” | To the “foreigners”
+
+信的开头说：“耶稣基督的使徒彼得写信给那分散在本都、加拉太、加帕多家、亚细亚、庇推尼寄居的”（彼前 1:1）。这五个地方都是小亚细亚（今天土耳其一带）的罗马省份。收信的人大多是外邦人，所以彼得说他们从前“与他们同奔那放荡无度的路”，现在不再这样，邻居就“以为怪，毁谤你们”（彼前 4:4）。<br>
+The letter begins, “Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia” (1 Peter 1:1). These were Roman provinces in Asia Minor, present-day Turkey. Most of the readers were Gentiles, so Peter says that now they no longer “run with them into the same excess of riot,” their neighbours “think it is strange” and speak against them (1 Peter 4:4).
+
+彼得用旧约称呼以色列的话来称呼这些外邦信徒：“惟有你们是被拣选的族类，是有君尊的祭司，是圣洁的国度，是属神的子民”（彼前 2:9）。他们在社会里像外人，在神面前却有新的身份。<br>
+Peter applies to these Gentile believers the titles the Old Testament gave Israel: “You are a chosen race, a royal priesthood, a holy nation, a people for God's own possession” (1 Peter 2:9). They were like outsiders in society, yet before God they had a new identity.
+
+## 作者和年代 | Author and date
+
+从 2 世纪末的爱任纽开始，教会一直认为这封信是使徒彼得在罗马写的，时间在他于尼禄逼迫中殉道（约主后 64–67 年）之前不久。信末说：“在巴比伦与你们同蒙拣选的教会问你们安”（彼前 5:13），“巴比伦”是早期教会对罗马的代称。<br>
+From Irenaeus at the end of the second century, the church held that the apostle Peter wrote this letter from Rome, shortly before his martyrdom under Nero (about AD 64–67). The letter closes, “She who is in Babylon, chosen together with you, greets you” (1 Peter 5:13); “Babylon” was an early Christian code name for Rome.
+
+有些现代学者认为是后人借彼得的名写的，理由包括信的希腊文很讲究、引用七十士译本、和保罗书信有相似之处。另一些学者回答说，彼得可能请西拉（Silvanus）帮他执笔。信上说：“我略略地写了这信，托我所看为忠心的兄弟西拉转交你们”（彼前 5:12）。这句话可以理解为西拉送信，也可以理解为西拉帮他写信。还有学者采取中间的看法，认为是彼得在罗马的门徒在主后 70–90 年左右写成的。<br>
+Some modern scholars think a later writer used Peter's name, pointing to the letter's polished Greek, its use of the Septuagint, and its similarities to Paul's letters. Others answer that Peter may have had Silvanus help him write. The letter says, “Through Silvanus, our faithful brother ... I have written to you briefly” (1 Peter 5:12). The Greek can mean that Silvanus carried the letter or that he helped write it. Still others take a middle view: a disciple of Peter in Rome wrote it around AD 70–90.
+
+## 他们受的是什么苦 | What kind of suffering
+
+信里常说到受苦：“有火炼的试验临到你们，不要以为奇怪”（彼前 4:12）。学者对这些苦难的看法不一样。有人认为是官方的逼迫；也有人认为更多是地方上的骚扰、邻居的毁谤和排斥，是在不友善的环境里过基督徒生活的困难。信里说他们被“毁谤你们是作恶的”（彼前 2:12），这和日常的压力很相符。<br>
+The letter often speaks of suffering: “Don't be astonished at the fiery trial which has come upon you to test you” (1 Peter 4:12). Scholars read this differently. Some see official persecution; others see mainly local harassment, slander, and exclusion by neighbours, the difficulty of living as a Christian in an unfriendly environment. The letter says they were spoken against “as evildoers” (1 Peter 2:12), which fits everyday pressures like these.
+
+## 信的主题 | Themes of the letter
+
+**活泼的盼望。** 信一开始就颂赞神：“借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望”（彼前 1:3）。这盼望让他们在“百般的试炼中暂时忧愁”时，仍然可以喜乐（彼前 1:6）。<br>
+**A living hope.** The letter opens by praising God, who “caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead” (1 Peter 1:3). This hope lets them rejoice even while they “have been grieved in various trials” for a little while (1 Peter 1:6).
+
+**跟随受苦的基督。** “基督也为你们受过苦，给你们留下榜样，叫你们跟随他的脚踪行”（彼前 2:21）。彼得接着引用以赛亚书 53 章，说基督被骂不还口，受害不说威吓的话。“若为作基督徒受苦，却不要羞耻，倒要因这名归荣耀给神”（彼前 4:16）。<br>
+**Following the Christ who suffered.** “Christ also suffered for us, leaving you an example, that you should follow his steps” (1 Peter 2:21). Peter goes on to draw on Isaiah 53, saying that Christ did not insult in return or threaten when he suffered. “If one of you suffers for being a Christian, let him not be ashamed; but let him glorify God in this matter” (1 Peter 4:16).
+
+**好的生活就是见证。** “你们在外邦人中，应当品行端正，叫那些毁谤你们是作恶的，因看见你们的好行为，便……归荣耀给神”（彼前 2:12）。彼得给社会、工作和家庭生活都提出了劝勉，并概括说：“务要尊敬众人，亲爱教中的弟兄，敬畏神，尊敬君王”（彼前 2:17）。<br>
+**A good life as witness.** “Having good behavior among the nations, so in that of which they speak against you as evildoers, they may by your good works, which they see, glorify God” (1 Peter 2:12). Peter gives guidance for life in society, at work, and at home, and sums it up: “Honor all men. Love the brotherhood. Fear God. Honor the king” (1 Peter 2:17).
+
+**温柔地说明盼望。** “有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人”（彼前 3:15）。下一节说要“存着无亏的良心”（彼前 3:16）。这两节常被用来讲怎样向人说明信仰：先有准备，态度温柔。<br>
+**Explaining hope with gentleness.** “Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear” (1 Peter 3:15). The next verse adds, “having a good conscience” (1 Peter 3:16). These verses are often used to describe how to explain one's faith: be prepared, and be gentle.
+
+## 读彼得前书的建议 | Suggestions for reading
+
+- 留意“盼望”“受苦”“寄居”“好行为”这几个词反复出现的地方。<br>
+  Watch for the words “hope,” “suffer,” “foreigner,” and “good works” as they recur.
+- 读到 2:9-10，翻到出埃及记 19:5-6 和何西阿书 1–2 章，看彼得怎样用旧约的话。<br>
+  At 2:9-10, turn to Exodus 19:5-6 and Hosea 1–2 to see how Peter uses the Old Testament.
+- 读完以后，再读“彼得：跌倒又被挽回的门徒”一课，想想写“你们要将一切的忧虑卸给神，因为他顾念你们”（彼前 5:7）的人，自己曾经怎样跌倒。<br>
+  Afterwards, read the lesson on Peter, the disciple who fell and was restored, and think about how the man who wrote “casting all your worries on him, because he cares for you” (1 Peter 5:7) had himself once fallen.
