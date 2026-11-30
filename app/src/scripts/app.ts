@@ -282,7 +282,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'new/16-forgiving-others': [
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 主祷文里的“免我们的债”', en: "Related lesson · “Forgive us our debts” in the Lord's Prayer" } },
-    { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '读深一点 · 小组里遇到难处', en: "Going deeper · Hard moments in a group" } },
+    { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '读深一点 · 小组里遇到难处', en: "Going deeper · Handling hard moments in a small group" } },
   ],
   'new/17-money-and-giving': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '相关一课 · 登山宝训里的财宝和忧虑', en: "Related lesson · Treasure and worry in the Sermon on the Mount" } },
@@ -656,6 +656,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/33-recognizing-false-teaching': [
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会怎样用信经分辨真道', en: "Background · How the early church used creeds to discern" } },
     { id: 'new/10-finding-a-church', reason: { zh: '相关一课 · 怎样找一间健康的教会', en: "Related lesson · How to find a healthy church" } },
+    { id: 'new/38-conflict-in-church', reason: { zh: '接着读 · 教会里有矛盾的时候', en: "Next · When there is conflict in the church" } },
   ],
   'deeper/68-guide-galatians': [
     { id: 'deeper/27-guide-romans', reason: { zh: '相关一课 · 逐卷导读：罗马书', en: "Related lesson · Book guide: Romans" } },
@@ -928,6 +929,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '背景 · 十字架成就了什么？教会历史上的几种理解', en: "Background · What did the cross accomplish?" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '接着读 · 称义和成圣：神的宣告和一生的改变', en: "Next · Justification and sanctification" } },
     { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '相关一课 · 洗礼和圣餐：各传统的理解', en: "Related lesson · Baptism and the Lord's Supper across the traditions" } },
+  ],
+  'new/38-conflict-in-church': [
+    { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
+    { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '读深一点 · 小组里遇到难处时怎么办', en: "Going deeper · Handling hard moments in a small group" } },
   ],
 };
 
