@@ -1715,10 +1715,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'curious/66-timothy': [
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
-    { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church" } },
     { id: 'deeper/84-guide-pastoral-epistles', reason: { zh: '读深一点 · 逐卷导读：提摩太前后书和提多书', en: "Going deeper · Book guide: 1 and 2 Timothy and Titus" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
+    { id: 'curious/71-philippi', reason: { zh: '接着读 · 腓立比：一个城里的三个人', en: "Next · Philippi: three people in one city" } },
   ],
   'deeper/155-reading-in-context': [
     { id: 'new/01-reading-every-day', reason: { zh: '入门 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "First look · How to read a little every day (observe, interpret, apply)" } },
@@ -1810,6 +1810,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/42-rest-and-sabbath', reason: { zh: '动手做 · 停下来：安息、休息和睡觉', en: "Try it · Stopping: Sabbath, rest, and sleep" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
     { id: 'deeper/150-the-wilderness-thread', reason: { zh: '相关一课 · 旷野主线：试验、供应和相遇的地方', en: "Related lesson · The wilderness thread: a place of testing, provision, and meeting" } },
+  ],
+  'curious/71-philippi': [
+    { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church" } },
+    { id: 'deeper/70-guide-philippians', reason: { zh: '读深一点 · 逐卷导读：腓立比书', en: "Going deeper · Book guide: Philippians" } },
+    { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
+    { id: 'new/67-fortune-and-luck', reason: { zh: '相关一课 · 算命、风水和运气：信徒怎样看', en: "Related lesson · Fortune-telling, feng shui, and luck: how believers see them" } },
+    { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
   ],
 };
 
