@@ -1779,11 +1779,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/59-after-the-resurrection', reason: { zh: '相关一课 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Related lesson · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
   ],
   'curious/69-rahab': [
-    { id: 'curious/43-gideon-and-samson', reason: { zh: '接着读 · 士师：底波拉、基甸和参孙', en: "Next · The judges: Deborah, Gideon, and Samson" } },
     { id: 'curious/26-the-promised-land', reason: { zh: '背景 · 进入应许之地：约书亚、士师和路得', en: "Background · Into the promised land: Joshua, the judges, and Ruth" } },
     { id: 'deeper/141-reading-genealogies', reason: { zh: '读深一点 · 怎样读圣经里的家谱', en: "Going deeper · How to read the genealogies in the Bible" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
+    { id: 'curious/93-caleb', reason: { zh: '接着读 · 迦勒：八十五岁还说“求你将这山地给我”', en: "Next · Caleb: at eighty-five, still saying “give me this hill country”" } },
   ],
   'new/66-evening-review': [
     { id: 'new/62-reading-the-whole-bible', reason: { zh: '接着读 · 读完整本圣经：几种读经计划', en: "Next · Reading the whole Bible: several reading plans" } },
@@ -2230,6 +2230,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/163-the-firstborn-thread', reason: { zh: '相关一课 · 长子的主线：从“以色列是我的长子”到“诸长子之会”', en: "Related lesson · The firstborn thread: from “Israel is my firstborn” to “the assembly of the firstborn”" } },
     { id: 'curious/90-naboth', reason: { zh: '入门 · 拿伯的葡萄园：贪心、假见证和神的公义', en: "First look · Naboth's vineyard: greed, false witness, and God's justice" } },
     { id: 'curious/26-the-promised-land', reason: { zh: '背景 · 进入应许之地：约书亚、士师和路得', en: "Background · Into the promised land: Joshua, the judges, and Ruth" } },
+  ],
+  'curious/93-caleb': [
+    { id: 'curious/43-gideon-and-samson', reason: { zh: '接着读 · 士师：底波拉、基甸和参孙', en: "Next · The judges: Deborah, Gideon, and Samson" } },
+    { id: 'curious/74-wilderness-years', reason: { zh: '背景 · 旷野四十年：十二个探子和铜蛇', en: "Background · Forty years in the wilderness: twelve spies and a bronze serpent" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+    { id: 'deeper/180-the-inheritance-thread', reason: { zh: '读深一点 · 产业的主线：从应许之地到“存留在天上的基业”', en: "Going deeper · The inheritance thread: from the promised land to “an inheritance reserved in heaven”" } },
   ],
 };
 
