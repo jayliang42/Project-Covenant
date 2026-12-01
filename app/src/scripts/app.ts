@@ -1925,6 +1925,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '读深一点 · 属灵恩赐今天还有吗？方言、预言和医病', en: "Going deeper · Are the spiritual gifts still given today? Tongues, prophecy, and healing" } },
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
+    { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '相关一课 · 石美玉和康成：九江的两位女医生', en: "Related lesson · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
   ],
   'curious/76-the-throne-and-the-lamb': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '接着读 · 故事的结局：新天新地', en: "Next · How the story ends: a new heaven and a new earth" } },
@@ -2313,9 +2314,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/184-xi-shengmo', reason: { zh: '接着读 · 席胜魔：山西的读书人、戒烟局和牧师', en: "Next · Xi Shengmo: a Shanxi scholar, opium refuges, and a pastor" } },
   ],
   'deeper/184-xi-shengmo': [
-    { id: 'deeper/173-john-sung', reason: { zh: '接着读 · 宋尚节：一位布道家的十七年', en: "Next · John Sung: an evangelist's seventeen years" } },
     { id: 'deeper/183-hudson-taylor', reason: { zh: '背景 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Background · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/177-gambling', reason: { zh: '相关一课 · 赌博和彩票：信徒怎样看', en: "Related lesson · Gambling and the lottery: how believers see it" } },
+    { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '接着读 · 石美玉和康成：九江的两位女医生', en: "Next · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
+  ],
+  'deeper/185-mary-stone-and-ida-kahn': [
+    { id: 'deeper/173-john-sung', reason: { zh: '接着读 · 宋尚节：一位布道家的十七年', en: "Next · John Sung: an evangelist's seventeen years" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+    { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
   ],
 };
 
