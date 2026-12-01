@@ -6,7 +6,7 @@ summary:
   zh: "使徒行传 17 章说，保罗在雅典和“伊壁鸠鲁和斯多亚两门的学士”争论。这两派是什么样的哲学？保罗在亚略巴古的讲论怎样引用希腊诗人的话，又在哪里和他们分道扬镳？本课介绍新约时代两个主要的哲学学派，以及早期基督徒怎样和希腊思想对话。"
   en: "Acts 17 says that in Athens Paul debated with “Epicurean and Stoic philosophers.” What were these schools? How did Paul's speech on the Areopagus quote Greek poets, and where did it part ways with them? This lesson introduces the two main philosophical schools of the New Testament era and how early Christians engaged with Greek thought."
 unit: background
-order: 8
+order: 9
 minutes: 8
 status: published
 review: checked

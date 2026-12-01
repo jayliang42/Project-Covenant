@@ -247,7 +247,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/12-pauls-cities': [
     { id: 'curious/14-the-church-begins', reason: { zh: '概览 · 教会是怎样开始的', en: 'Overview · How the church began' } },
-    { id: 'deeper/09-reading-the-letters', reason: { zh: '接着读 · 怎样读书信', en: 'Next · How to read the letters' } },
+    { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '接着读 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Next · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
   ],
   'deeper/13-hard-moments-in-a-group': [
     { id: 'deeper/04-leading-a-study', reason: { zh: '相关一课 · 怎样带查经', en: 'Related lesson · How to lead a study' } },
@@ -2285,6 +2285,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/65-waiting-on-god', reason: { zh: '动手做 · 等候神：还没有答案的时候', en: "Try it · Waiting on God: when the answer has not come" } },
     { id: 'curious/97-joseph-of-nazareth', reason: { zh: '背景 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Background · Joseph of Nazareth: a quiet, obedient, righteous man" } },
     { id: 'deeper/69-guide-luke', reason: { zh: '读深一点 · 逐卷导读：路加福音', en: "Going deeper · Book guide: Luke" } },
+  ],
+  'deeper/182-how-paul-wrote-letters': [
+    { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '接着读 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Next · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
+    { id: 'deeper/09-reading-the-letters', reason: { zh: '读深一点 · 怎样读新约书信', en: "Going deeper · How to read the New Testament letters" } },
+    { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
+    { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
   ],
 };
 
