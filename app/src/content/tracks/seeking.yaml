@@ -10,7 +10,7 @@ art: wanderer-home
 units:
   - id: big-questions
     title: { zh: 大问题, en: The big questions }
-    summary: { zh: 有没有神、神为什么好像藏起来、人活着为了什么、苦难、各宗教、科学、神迹、祷告、神为什么要人敬拜、圣经里的“矛盾”和死后, en: "Whether God exists, why God seems hidden, what life is for, suffering, the religions, science, miracles, prayer, why God wants worship, alleged contradictions in the Bible, and life after death" }
+    summary: { zh: 有没有神、神为什么好像藏起来、人活着为了什么、苦难、各宗教、科学、神迹、祷告、神为什么要人敬拜、神是男性吗、圣经里的“矛盾”和死后, en: "Whether God exists, why God seems hidden, what life is for, suffering, the religions, science, miracles, prayer, why God wants worship, whether God is male, alleged contradictions in the Bible, and life after death" }
   - id: hard-questions
     title: { zh: 最难接受的地方, en: The hardest parts }
     summary: { zh: 旧约里的战争、旧约和新约的神、圣经和奴隶制、动物献祭、地狱、不得赦免的罪、教会的过错、信仰和自由、基督教是不是“洋教”、为什么有那么多宗派、信仰是不是心理安慰、不信神也能做好人吗, en: "Wars in the Old Testament, the God of both Testaments, the Bible and slavery, animal sacrifice, hell, the unforgivable sin, the church's wrongs, faith and freedom, whether Christianity is a Western religion, why so many denominations, whether faith is wishful thinking, whether people can be good without God" }

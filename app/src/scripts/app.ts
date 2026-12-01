@@ -1364,6 +1364,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
     { id: 'seeking/31-what-is-life-for', reason: { zh: '接着想 · 人活着是为了什么？', en: "Thinking further · What is life for?" } },
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread: God wants to live among his people" } },
+    { id: 'seeking/41-is-god-male', reason: { zh: '接着想 · 神是男性吗？', en: "Thinking further · Is God male?" } },
   ],
   'deeper/135-the-stone-thread': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
@@ -1498,6 +1499,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
     { id: 'new/13-the-church-and-the-communion-of-saints', reason: { zh: '入门 · 我信圣而公之教会，我信圣徒相通', en: "First look · I believe in the holy catholic church, the communion of saints" } },
     { id: 'deeper/42-church-government', reason: { zh: '相关一课 · 教会怎样治理：主教制、长老制和会众制', en: "Related lesson · How churches are governed: episcopal, presbyterian, and congregational" } },
+  ],
+  'seeking/41-is-god-male': [
+    { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
+    { id: 'deeper/117-the-names-of-god', reason: { zh: '读深一点 · 神的名字：神、耶和华、全能者和阿爸父', en: "Going deeper · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
+    { id: 'deeper/103-the-image-thread', reason: { zh: '相关一课 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Related lesson · The image thread: from “in God's image” to “transformed into the same image”" } },
+    { id: 'new/03-i-believe-in-god-the-father', reason: { zh: '入门 · 我信上帝，全能的父', en: "First look · I believe in God, the Father Almighty" } },
   ],
 };
 
