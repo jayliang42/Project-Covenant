@@ -6,7 +6,7 @@ summary:
   zh: "登山宝训是耶稣最有名的一段教导，从“虚心的人有福了”开始，到“把房子盖在磐石上”结束。“耶稣教导了什么：登山宝训与比喻”一课简单介绍过它；这一课一段一段地读：八福、盐和光、律法的成全、爱仇敌、暗中行善、不要忧虑、不要论断、金律，以及两种盖房子的人。本课也介绍历史上几种读法。"
   en: "The Sermon on the Mount is Jesus' best-known teaching. It opens with “Blessed are the poor in spirit” and closes with the house built on the rock. The lesson “What Jesus taught: the Sermon on the Mount and parables” introduced it briefly; this lesson reads it section by section: the Beatitudes, salt and light, the law fulfilled, love for enemies, doing good in secret, not worrying, not judging, the Golden Rule, and the two builders. It also introduces several ways the sermon has been read through history."
 unit: jesus
-order: 4
+order: 5
 minutes: 9
 status: published
 review: checked

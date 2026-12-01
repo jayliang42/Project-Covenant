@@ -6,7 +6,7 @@ summary:
   zh: "耶稣选了十二个人，“要他们常和自己同在，也要差他们去传道”。他们有打鱼的、收税的、奋锐党人，常常争论谁为大，最后有一个出卖了他。本课认识这十二个人，看耶稣为什么选他们，以及他们后来怎样把福音传开。"
   en: "Jesus chose twelve men “that they might be with him, and that he might send them out to preach.” They included fishermen, a tax collector, and a Zealot; they often argued about who was greatest; and one betrayed him. This lesson introduces the twelve, asks why Jesus chose them, and looks at how they went on to spread the gospel."
 unit: jesus
-order: 7
+order: 8
 minutes: 7
 status: published
 review: checked
