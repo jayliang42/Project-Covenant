@@ -1234,6 +1234,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/23-common-words', reason: { zh: '入门 · 十个常听到的词：福音、恩典、罪、信……', en: "First look · Ten words you keep hearing: gospel, grace, sin, faith..." } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '相关一课 · 圣灵：从创造到五旬节', en: "Related lesson · The Holy Spirit: from creation to Pentecost" } },
+    { id: 'deeper/132-the-tree-thread', reason: { zh: '接着读 · 树的主线：从伊甸园的生命树到新耶路撒冷的生命树', en: "Next · The tree thread" } },
   ],
   'new/47-hope': [
     { id: 'new/20-when-suffering-comes', reason: { zh: '背景 · 受苦的时候', en: "Background · When suffering comes" } },
@@ -1264,6 +1265,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
     { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '读深一点 · 洗礼和圣餐：各传统的理解', en: "Going deeper · Baptism and the Lord's Supper across the traditions" } },
     { id: 'deeper/46-war-and-peace', reason: { zh: '相关一课 · 战争、暴力与和平：正义战争论和和平主义', en: "Related lesson · War, violence, and peace: just war and pacifism" } },
+  ],
+  'deeper/132-the-tree-thread': [
+    { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread" } },
+    { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation: from Eden to the New Jerusalem" } },
+    { id: 'curious/05-creation-and-fall', reason: { zh: '入门 · 世界为什么又美又痛', en: "First look · Why the world is both beautiful and broken" } },
   ],
 };
 
