@@ -2054,10 +2054,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/44-moses', reason: { zh: '入门 · 摩西：从尼罗河里的篮子到尼波山顶', en: "First look · Moses: from a basket on the Nile to the top of Mount Nebo" } },
   ],
   'deeper/170-borrowing-and-lending': [
-    { id: 'deeper/158-keeping-your-word', reason: { zh: '接着读 · 说话算话：誓言、承诺和守信', en: "Next · Keeping your word: oaths, promises, and faithfulness" } },
     { id: 'new/17-money-and-giving', reason: { zh: '入门 · 金钱和奉献', en: "First look · Money and giving" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '相关一课 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Related lesson · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关一课 · 成功神学：信心会带来健康和财富吗？', en: "Related lesson · The prosperity gospel: does faith bring health and wealth?" } },
+    { id: 'deeper/177-gambling', reason: { zh: '接着读 · 赌博和彩票：信徒怎样看', en: "Next · Gambling and the lottery: how believers see it" } },
   ],
   'new/78-short-prayers': [
     { id: 'new/54-silence-and-solitude', reason: { zh: '接着读 · 安静和独处：在神面前静下来', en: "Next · Silence and solitude: becoming still before God" } },
@@ -2162,6 +2162,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '相关问题 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Related question · Hell and judgment: how could a loving God condemn anyone?" } },
+  ],
+  'deeper/177-gambling': [
+    { id: 'deeper/158-keeping-your-word', reason: { zh: '接着读 · 说话算话：誓言、承诺和守信', en: "Next · Keeping your word: oaths, promises, and faithfulness" } },
+    { id: 'new/45-contentment', reason: { zh: '入门 · 知足：不再和别人比', en: "First look · Contentment: no longer comparing" } },
+    { id: 'new/67-fortune-and-luck', reason: { zh: '相关一课 · 算命、风水和运气：信徒怎样看', en: "Related lesson · Fortune-telling, feng shui, and luck: how believers see them" } },
+    { id: 'deeper/170-borrowing-and-lending', reason: { zh: '相关一课 · 借钱、欠债和利息：圣经怎样说', en: "Related lesson · Borrowing, debt, and interest: what Scripture says" } },
   ],
 };
 

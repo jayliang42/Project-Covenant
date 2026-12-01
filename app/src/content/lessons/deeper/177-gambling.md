@@ -1,0 +1,85 @@
+---
+title:
+  zh: "赌博和彩票：信徒怎样看"
+  en: "Gambling and the lottery: how believers see it"
+summary:
+  zh: "打麻将带点小钱、买彩票、网上投注、去赌场，这些算不算罪？圣经没有直接提到“赌博”，却多次提醒人不要贪财、不要想“急速发财”。各教会的看法也不一样：有的完全反对，有的认为在一定条件下不算违背道德，但都警告上瘾和对穷人的伤害。本课看圣经的相关原则和几种看法。"
+  en: "Playing mahjong for small stakes, buying lottery tickets, betting online, going to a casino: are these sins? Scripture never mentions gambling directly, yet it warns repeatedly against the love of money and the eagerness to “be rich” quickly. Churches differ: some oppose gambling entirely, while others hold that under certain conditions it is not immoral, yet all warn about addiction and harm to the poor. This lesson looks at the relevant biblical principles and several views."
+unit: ethics
+order: 10
+minutes: 7
+status: published
+review: checked
+art: open-hands
+scripture:
+  - ref: 箴言 13:11
+    refEn: Proverbs 13:11
+    text:
+      zh: "不劳而得之财必然消耗；勤劳积蓄的，必见加增。"
+      en: "Wealth gained dishonestly dwindles away, but he who gathers by hand makes it grow."
+  - ref: 希伯来书 13:5
+    refEn: Hebrews 13:5
+    text:
+      zh: "你们存心不可贪爱钱财，要以自己所有的为足；因为主曾说：“我总不撇下你，也不丢弃你。”"
+      en: "Be free from the love of money, content with such things as you have, for he has said, “I will in no way leave you, neither will I in any way forsake you.”"
+reflect:
+  - { zh: "你在什么情况下，最容易被“一夜致富”的想法吸引？", en: "When are you most drawn to the idea of getting rich overnight?" }
+  - { zh: "如果你身边有人因为赌博陷入困境，你可以怎样帮助他？", en: "If someone near you is in trouble because of gambling, how could you help?" }
+check:
+  - q: { zh: "箴言说，想要急速发财的人会怎样？", en: "According to Proverbs, what happens to one who is eager to be rich?" }
+    options:
+      - { zh: "不免受罚", en: "He will not go unpunished" }
+      - { zh: "必多得福", en: "He will be rich with blessings" }
+      - { zh: "必得长寿", en: "He will live long" }
+    answer: 0
+    explain: { zh: "见箴言 28:20。", en: "See Proverbs 28:20." }
+  - q: { zh: "圣经里的“拈阄”或“摇签”通常是用来做什么的？", en: "What was casting lots usually used for in Scripture?" }
+    options:
+      - { zh: "做决定或分配东西", en: "To make decisions or divide things" }
+      - { zh: "赢钱", en: "To win money" }
+      - { zh: "娱乐消遣", en: "For entertainment" }
+    answer: 0
+    explain: { zh: "例如使徒行传 1:26 摇签选马提亚，箴言 16:33 说“定事由耶和华”。", en: "For example, Acts 1:26 casting lots for Matthias, and Proverbs 16:33 says its decision is from the Lord." }
+sources:
+  - label: { zh: "基督教对赌博的看法（维基百科）", en: "Christian views on gambling (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Christian_views_on_gambling"
+---
+
+## 圣经没有直接提到赌博 | Scripture does not name gambling
+
+圣经里有“拈阄”或“摇签”，可那多半是用来做决定或分配东西。门徒“为他们摇签，摇出马提亚来”（徒 1:26）。箴言说：“签放在怀里，定事由耶和华”（箴 16:33）。兵丁在十字架下“拈阄分他的衣服”（太 27:35）。圣经没有直接谈到为了赢钱而下注的赌博。<br>
+Scripture mentions casting lots, but mostly as a way to make decisions or divide things. The disciples “drew lots for them, and the lot fell on Matthias” (Acts 1:26). Proverbs says, “The lot is cast into the lap, but its every decision is from Yahweh” (Proverbs 16:33). At the cross the soldiers “divided his clothing among them, casting lots” (Matthew 27:35). Scripture does not directly address betting money in order to win.
+
+## 相关的原则 | Relevant principles
+
+圣经虽然没有点名，却讲了不少相关的原则：<br>
+Although Scripture does not name it, it gives several relevant principles:
+
+- **不要贪财**：“贪财是万恶之根。”“那些想要发财的人，就陷在迷惑、落在网罗”（提前 6:9-10）。耶稣说：“你们要谨慎自守，免去一切的贪心，因为人的生命不在乎家道丰富”（路 12:15）。<br>
+  **Do not love money**: “the love of money is a root of all kinds of evil.” “those who are determined to be rich fall into a temptation, a snare” (1 Timothy 6:9-10). Jesus said, “Beware! Keep yourselves from covetousness, for a man's life doesn't consist of the abundance of the things which he possesses” (Luke 12:15).
+- **不要想急速发财**：“诚实人必多得福；想要急速发财的，不免受罚”（箴 28:20）。“不劳而得之财必然消耗；勤劳积蓄的，必见加增”（箴 13:11）。<br>
+  **Do not hurry after riches**: “A faithful man is rich with blessings; but one who is eager to be rich will not go unpunished” (Proverbs 28:20). “He who gathers by hand makes it grow” (Proverbs 13:11).
+- **靠劳力生活**：“总要劳力，亲手做正经事，就可有余分给那缺少的人”（弗 4:28）。<br>
+  **Live by work**: “let him labor, producing with his hands something that is good, that he may have something to give to him who has need” (Ephesians 4:28).
+- **知足**：“你们存心不可贪爱钱财，要以自己所有的为足”（来 13:5）。<br>
+  **Be content**: “Be free from the love of money, content with such things as you have” (Hebrews 13:5).
+- **爱邻舍**：赌博里一方赢的钱，往往来自另一方的损失。<br>
+  **Love your neighbour**: in gambling, one person's winnings usually come from another person's loss.
+
+## 各教会的看法 | How churches view it
+
+- **完全反对**：卫理宗传统的许多教会、救世军、拿撒勒人会、美南浸信会、神召会等，都反对赌博。卫理宗认为它是“以贪心为食的罪”。<br>
+  **Opposed altogether**: many churches in the Methodist tradition, the Salvation Army, the Church of the Nazarene, the Southern Baptist Convention, the Assemblies of God, and others oppose gambling. Methodists see it as “a sin that feeds on greed.”
+- **有条件地容许**：天主教认为，只要公平，赌博本身在道德上不一定有问题；条件是赌的人输得起、有节制、只是为了娱乐而不是为了赚钱。同时，天主教的主教们一般反对开设赌场，因为它容易使人上瘾，也伤害穷人。<br>
+  **Permitted under conditions**: the Catholic Church sees no moral impediment to gambling as long as it is fair, provided the gambler can afford to lose, stops at a limit, and plays for entertainment rather than gain. At the same time, Catholic bishops have generally opposed casino gambling because it tempts people into addiction and harms the poor.
+
+两种看法都同意：贪心、上瘾、拿家人生活需要的钱去赌，都是错的。<br>
+Both views agree that greed, addiction, and gambling away what one's family needs to live are wrong.
+
+## 如果已经陷进去了 | If you are already caught
+
+赌博很容易让人上瘾，也会带来债务、谎言和家庭破裂。如果你或身边的人已经控制不住，要尽早告诉一个信任的人，也可以寻求专业的戒赌辅导或相关的帮助机构。神说：“我总不撇下你，也不丢弃你”（来 13:5）。<br>
+Gambling easily becomes addictive and can bring debt, lies, and broken families. If you or someone near you can no longer control it, tell someone you trust as soon as possible, and seek professional gambling counselling or a support service. God says, “I will in no way leave you, neither will I in any way forsake you” (Hebrews 13:5).
+
+“借钱、欠债和利息：圣经怎样说”一课讲借贷，“知足：不再和别人比”一课讲知足，“算命、风水和运气：信徒怎样看”一课讲运气。<br>
+The lesson on borrowing and debt covers lending, the lesson on contentment discusses being content, and the lesson on fortune-telling and luck discusses luck.
