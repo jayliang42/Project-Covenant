@@ -2656,10 +2656,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/213-psalm-8', reason: { zh: '接着读 · 读诗篇 8 篇：人算什么，你竟顾念他？', en: "Next · Reading Psalm 8: what is man, that you think of him?" } },
   ],
   'deeper/213-psalm-8': [
-    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
     { id: 'deeper/103-the-image-thread', reason: { zh: '读深一点 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Going deeper · The image thread: from “in God's image” to “transformed into the same image”" } },
     { id: 'deeper/143-creation-and-stewardship', reason: { zh: '相关一课 · 受造的世界：管理、看守和顾惜', en: "Related lesson · The created world: rule, keeping, and care" } },
+    { id: 'deeper/214-psalm-19', reason: { zh: '接着读 · 读诗篇 19 篇：诸天述说神的荣耀', en: "Next · Reading Psalm 19: the heavens declare the glory of God" } },
+  ],
+  'deeper/214-psalm-19': [
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
+    { id: 'deeper/165-how-god-reveals-himself', reason: { zh: '读深一点 · 神怎样让人认识他：受造之物、良心、圣经和基督', en: "Going deeper · How God makes himself known: creation, conscience, Scripture, and Christ" } },
+    { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
+    { id: 'new/66-evening-review', reason: { zh: '动手做 · 一天结束的时候：感恩、省察和交托', en: "Try it · At the end of the day: thanks, reflection, and rest" } },
   ],
 };
 
