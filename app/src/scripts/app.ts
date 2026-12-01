@@ -489,7 +489,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/24-paul': [
     { id: 'deeper/09-reading-the-letters', reason: { zh: '读深一点 · 怎样读保罗的书信', en: "Going deeper · How to read Paul's letters" } },
     { id: 'deeper/27-guide-romans', reason: { zh: '读深一点 · 保罗最系统的一封信：罗马书', en: "Going deeper · Romans, Paul's most systematic letter" } },
-    { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church" } },
+    { id: 'curious/55-barnabas', reason: { zh: '接着读 · 巴拿巴：劝慰子', en: "Next · Barnabas: the son of encouragement" } },
   ],
   'curious/25-where-to-go-from-here': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 开始每天读一点圣经', en: "Try it · Start reading a little every day" } },
@@ -1383,6 +1383,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
     { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
     { id: 'curious/12-why-the-cross', reason: { zh: '入门 · 耶稣为什么死在十字架上？', en: "First look · Why did Jesus die on a cross?" } },
+  ],
+  'curious/55-barnabas': [
+    { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church" } },
+    { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
+    { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
+    { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
   ],
 };
 
