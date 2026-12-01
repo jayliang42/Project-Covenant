@@ -51,6 +51,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/04-what-history-can-show', reason: { zh: '接着读 · 历史能说明什么', en: 'Next · What history can show' } },
     { id: 'new/03-i-believe-in-god-the-father', reason: { zh: '相关一课 · 圣经所说的神是怎样的一位', en: 'Related lesson · Who is the God the Bible speaks of?' } },
     { id: 'seeking/31-what-is-life-for', reason: { zh: '接着想 · 人活着是为了什么？', en: "Thinking further · What is life for?" } },
+    { id: 'seeking/32-why-does-god-seem-hidden', reason: { zh: '接着想 · 如果有神，为什么他好像藏起来了？', en: "Thinking further · If God exists, why does he seem hidden?" } },
   ],
   'seeking/04-what-history-can-show': [
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 第二圣殿时期和罗马帝国', en: 'Background · The Second Temple period and the Roman Empire' } },
@@ -1115,6 +1116,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/39-jacob': [
     { id: 'curious/29-joseph', reason: { zh: '接着读 · 约瑟：被卖的弟弟和神的安排', en: "Next · Joseph: the brother who was sold, and God's purpose" } },
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
+  ],
+  'seeking/32-why-does-god-seem-hidden': [
+    { id: 'seeking/31-what-is-life-for', reason: { zh: '接着想 · 人活着是为了什么？', en: "Thinking further · What is life for?" } },
+    { id: 'seeking/27-can-miracles-happen', reason: { zh: '相关问题 · 现代人还能相信神迹吗？', en: "Related question · Can a modern person believe in miracles?" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
   ],
 };
 

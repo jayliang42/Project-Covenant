@@ -6,7 +6,7 @@ summary:
   zh: "考上好学校、找到好工作、买房、成家，然后呢？几乎每个人都会在某个时候问：人活着到底为了什么？圣经里有一卷书专门问这个问题，就是传道书。本课读传道书的追问，再看圣经怎样回答：人是照着神的形像造的，是为神造的，也是为了爱神爱人而活。"
   en: "Get into a good school, find a good job, buy a home, start a family, and then what? Almost everyone asks at some point what life is really for. One book of the Bible is devoted to this question: Ecclesiastes. This lesson reads its questions, then looks at the Bible's answer: people are made in God's image, made for God, and made to live by loving God and others."
 unit: big-questions
-order: 3
+order: 4
 minutes: 7
 status: published
 review: checked
