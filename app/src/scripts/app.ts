@@ -188,6 +188,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/06-when-i-fail': [
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告', en: 'Related lesson · How to pray' } },
     { id: 'seeking/12-grace', reason: { zh: '背景 · 为什么得救靠恩典', en: 'Background · Why salvation is by grace' } },
+    { id: 'curious/106-nathan-and-david', reason: { zh: '相关一课 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Related lesson · “You are the man!” Nathan, David, and Psalm 51" } },
   ],
   'new/07-doubt-and-temptation': [
     { id: 'seeking/01-questions-are-welcome', reason: { zh: '相关一课 · 圣经欢迎人提问', en: 'Related lesson · The Bible welcomes questions' } },
@@ -377,7 +378,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线里的大卫之约', en: "Going deeper · The covenant with David in the covenant thread" } },
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
     { id: 'curious/41-samuel-and-saul', reason: { zh: '背景 · 撒母耳和扫罗：以色列要一个王', en: "Background · Samuel and Saul: Israel asks for a king" } },
-    { id: 'curious/42-solomon', reason: { zh: '接着读 · 所罗门：智慧的王和他偏离的心', en: "Next · Solomon: the wise king and his wandering heart" } },
+    { id: 'curious/106-nathan-and-david', reason: { zh: '接着读 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Next · “You are the man!” Nathan, David, and Psalm 51" } },
   ],
   'curious/22-feasts-of-israel': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线', en: "Going deeper · The temple thread" } },
@@ -2461,6 +2462,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/41-samuel-and-saul', reason: { zh: '接着读 · 撒母耳和扫罗：以色列要一个王', en: "Next · Samuel and Saul: Israel asks for a king" } },
     { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
+  ],
+  'curious/106-nathan-and-david': [
+    { id: 'curious/42-solomon', reason: { zh: '接着读 · 所罗门：智慧的王和他偏离的心', en: "Next · Solomon: the wise king and his wandering heart" } },
+    { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
+    { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
   ],
 };
 

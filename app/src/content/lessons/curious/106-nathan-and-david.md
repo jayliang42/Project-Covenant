@@ -1,0 +1,80 @@
+---
+title:
+  zh: "“你就是那人！”拿单、大卫和诗篇 51 篇"
+  en: "“You are the man!” Nathan, David, and Psalm 51"
+summary:
+  zh: "大卫作王以后，取了部下乌利亚的妻子拔示巴，又借敌人的刀杀了乌利亚。神差先知拿单去见大卫，讲了一个富户夺走穷人唯一一只小羊羔的故事。大卫大怒，说那人该死。拿单说：“你就是那人！”大卫说：“我得罪耶和华了！”诗篇 51 篇的标题说，这首诗是在这件事以后写的。本课读撒母耳记下 11–12 章和诗篇 51 篇，看罪怎样被揭露，认罪和赦免是什么样子。"
+  en: "After becoming king, David took Bathsheba, the wife of his officer Uriah, and had Uriah killed by the enemy's sword. God sent the prophet Nathan, who told of a rich man who took a poor man's only little lamb. David burned with anger and said the man deserved to die. Nathan said, “You are the man!” David said, “I have sinned against Yahweh.” The heading of Psalm 51 links it to this event. This lesson reads 2 Samuel 11-12 and Psalm 51 to see how sin is exposed, and what confession and forgiveness look like."
+unit: big-story
+order: 26
+minutes: 7
+status: published
+review: checked
+art: lost-sheep
+scripture:
+  - ref: 撒母耳记下 12:13
+    refEn: 2 Samuel 12:13
+    text:
+      zh: "大卫对拿单说：“我得罪耶和华了！”拿单说：“耶和华已经除掉你的罪，你必不至于死。"
+      en: "David said to Nathan, “I have sinned against Yahweh.” Nathan said to David, “Yahweh also has put away your sin. You will not die."
+  - ref: 诗篇 51:10
+    refEn: Psalm 51:10
+    text:
+      zh: "神啊，求你为我造清洁的心，使我里面重新有正直（或译：坚定）的灵。"
+      en: "Create in me a clean heart, O God. Renew a right spirit within me."
+reflect:
+  - { zh: "大卫一眼看出别人的不公，却看不见自己的罪。有没有什么事，你容易在别人身上看见，却难在自己身上看见？", en: "David saw another man's injustice at once, but not his own sin. What do you easily see in others but find hard to see in yourself?" }
+  - { zh: "诗篇 51 篇求神“为我造清洁的心”。今天你想求神在你里面更新什么？", en: "Psalm 51 asks God to “create in me a clean heart.” What would you ask God to renew in you today?" }
+check:
+  - q: { zh: "拿单讲的比喻里，富户拿了什么来款待客人？", en: "In Nathan's parable, what did the rich man take to feed his guest?" }
+    options:
+      - { zh: "穷人唯一的一只小母羊羔", en: "The poor man's only little ewe lamb" }
+      - { zh: "自己最好的牛犊", en: "His own best calf" }
+      - { zh: "邻居的一只山羊", en: "A neighbour's goat" }
+    answer: 0
+    explain: { zh: "见撒母耳记下 12:4。", en: "See 2 Samuel 12:4." }
+  - q: { zh: "大卫听了拿单的话以后怎样回应？", en: "How did David respond to Nathan's words?" }
+    options:
+      - { zh: "“我得罪耶和华了！”", en: "“I have sinned against Yahweh.”" }
+      - { zh: "把拿单赶出王宫", en: "He drove Nathan out of the palace" }
+      - { zh: "说那只是一个故事", en: "He said it was only a story" }
+    answer: 0
+    explain: { zh: "见撒母耳记下 12:13。", en: "See 2 Samuel 12:13." }
+---
+
+## 王宫平顶上 | On the palace roof
+
+“过了一年，到列王出战的时候，大卫又差派约押……出战……大卫仍住在耶路撒冷。一日，太阳平西，大卫从床上起来，在王宫的平顶上游行，看见一个妇人沐浴”（撒下 11:1-2）。这个妇人是拔示巴，她的丈夫乌利亚正在前线为大卫打仗。大卫派人把她接进宫来，后来她怀了孕。<br>
+“At the return of the year, at the time when kings go out, David sent Joab ... But David stayed at Jerusalem. At evening, David arose from his bed and walked on the roof of the king's house. From the roof, he saw a woman bathing” (2 Samuel 11:1-2). The woman was Bathsheba, whose husband Uriah was at the front fighting for David. David sent for her and took her, and she became pregnant.
+
+大卫想掩盖这件事，叫乌利亚回家，乌利亚却不肯在战时回家享受。大卫就写信给约押，把乌利亚派到阵势最险的地方，让他死在敌人手里（撒下 11:6-17）。“但大卫所行的这事，耶和华甚不喜悦”（撒下 11:27）。<br>
+David tried to cover it up by calling Uriah home, but Uriah would not go home to comfort while the army was in the field. So David wrote to Joab to put Uriah where the fighting was fiercest, so that he would be killed by the enemy (2 Samuel 11:6-17). “But the thing that David had done displeased Yahweh” (2 Samuel 11:27).
+
+## 一只小羊羔 | One little lamb
+
+“耶和华差遣拿单去见大卫。”拿单讲了一个故事：一个富户有许多牛群羊群，一个穷人只有“一只小母羊羔”，这羊羔“在他家里和他儿女一同长大……在他看来如同女儿一样”。富户来了客人，“舍不得从自己的牛群羊群中取一只预备给客人吃，却取了那穷人的羊羔”（撒下 12:1-4）。<br>
+“Yahweh sent Nathan to David.” Nathan told a story: a rich man had many flocks and herds, and a poor man had only “one little ewe lamb,” which “grew up together with him, and with his children ... and was like a daughter to him.” When a guest came, the rich man “spared to take of his own flock and of his own herd ... but took the poor man's lamb” (2 Samuel 12:1-4).
+
+“大卫就甚恼怒那人，对拿单说”：“我指着永生的耶和华起誓，行这事的人该死！”拿单对大卫说：“你就是那人！”（撒下 12:5-7）。神借拿单说：“你为什么藐视耶和华的命令，行他眼中看为恶的事呢？你借亚扪人的刀杀害赫人乌利亚，又娶了他的妻为妻”（撒下 12:9）。<br>
+“David's anger burned hot against the man, and he said to Nathan,” “As Yahweh lives, the man who has done this deserves to die!” Nathan said to David, “You are the man” (2 Samuel 12:5-7). Through Nathan God said, “Why have you despised Yahweh's word, to do that which is evil in his sight? You have struck Uriah the Hittite with the sword, and have taken his wife to be your wife” (2 Samuel 12:9).
+
+## “我得罪耶和华了” | “I have sinned against Yahweh”
+
+大卫没有辩解，也没有杀拿单。“大卫对拿单说”：“我得罪耶和华了！”“拿单说”：“耶和华已经除掉你的罪，你必不至于死”（撒下 12:13）。罪得了赦免，后果却仍然存在：拿单说孩子要死，后来孩子果然死了，大卫的家里也接连出事（撒下 12:10-18）。<br>
+David did not make excuses, and he did not kill Nathan. “David said to Nathan,” “I have sinned against Yahweh.” “Nathan said to David,” “Yahweh also has put away your sin. You will not die” (2 Samuel 12:13). His sin was forgiven, yet consequences remained: Nathan said the child would die, the child did die, and trouble followed in David's household (2 Samuel 12:10-18).
+
+## 诗篇 51 篇 | Psalm 51
+
+和合本诗篇 51 篇的标题说明，这首诗是大卫与拔示巴同室以后、先知拿单来见他的时候作的。诗中说：“神啊，求你按你的慈爱怜恤我！按你丰盛的慈悲涂抹我的过犯！……我知道我的过犯；我的罪常在我面前”（诗 51:1-3）。<br>
+The heading of Psalm 51 in the Chinese Union Version links it to the time Nathan came to David after he had been with Bathsheba. The psalm says, “Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions ... For I know my transgressions. My sin is constantly before me” (Psalm 51:1-3).
+
+他除了求神赦免，也求一颗新的心：“神啊，求你为我造清洁的心……求你使我仍得救恩之乐”（诗 51:10-12）。“神所要的祭就是忧伤的灵；神啊，忧伤痛悔的心，你必不轻看”（诗 51:17）。<br>
+He asked for a new heart as well as release from punishment: “Create in me a clean heart, O God. Renew a right spirit within me ... Restore to me the joy of your salvation” (Psalm 51:10-12). “The sacrifices of God are a broken spirit. O God, you will not despise a broken and contrite heart” (Psalm 51:17).
+
+## 今天的认罪 | Confession today
+
+诗篇 32 篇说：“我闭口不认罪的时候，因终日唉哼而骨头枯干……我说：我要向耶和华承认我的过犯，你就赦免我的罪恶”（诗 32:3-5）。新约也应许：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义”（约壹 1:9）。<br>
+Psalm 32 says, “When I kept silence, my bones wasted away through my groaning all day long ... I said, I will confess my transgressions to Yahweh, and you forgave the iniquity of my sin” (Psalm 32:3-5). The New Testament promises, “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:9).
+
+认罪也包括面对我们伤害过的人。大卫的罪伤害了乌利亚、拔示巴和整个国家。“我得罪了别人：认错、道歉和弥补”一课讲怎样向人认错和弥补，“信主以后又犯错了，怎么办？”一课讲跌倒以后怎样回到神面前。<br>
+Confession also means facing the people we have harmed. David's sin harmed Uriah, Bathsheba, and the whole nation. The lesson on making amends explains how to admit wrongs to people and repair harm, and the lesson on failing after coming to faith explains how to return to God after a fall.
