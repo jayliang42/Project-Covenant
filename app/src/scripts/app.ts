@@ -1148,9 +1148,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/126-the-mountain-thread', reason: { zh: '接着读 · 山的主线：从摩利亚山到“一座高大的山”', en: "Next · The mountain thread" } },
   ],
   'deeper/123-the-desert-fathers': [
-    { id: 'deeper/104-augustine', reason: { zh: '接着读 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Next · Augustine: the Confessions and the City of God" } },
     { id: 'deeper/48-the-medieval-church', reason: { zh: '相关一课 · 中世纪的教会：修道院、托钵修会和经院神学', en: "Related lesson · The medieval church: monasteries, friars, and scholastic theology" } },
     { id: 'new/42-rest-and-sabbath', reason: { zh: '动手做 · 停下来：安息、休息和睡觉', en: "Try it · Stopping: Sabbath, rest, and sleep" } },
+    { id: 'deeper/153-chrysostom', reason: { zh: '接着读 · 金口约翰：讲道的人和穷人的朋友', en: "Next · John Chrysostom: preacher and friend of the poor" } },
   ],
   'curious/39-jacob': [
     { id: 'curious/29-joseph', reason: { zh: '接着读 · 约瑟：被卖的弟弟和神的安排', en: "Next · Joseph: the brother who was sold, and God's purpose" } },
@@ -1673,6 +1673,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/25-growing-in-character', reason: { zh: '背景 · 品格的成长：圣灵所结的果子', en: "Background · Growing in character: the fruit of the Spirit" } },
     { id: 'new/60-love', reason: { zh: '接着读 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Next · Love is patient: reading 1 Corinthians 13" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
+  ],
+  'deeper/153-chrysostom': [
+    { id: 'deeper/104-augustine', reason: { zh: '接着读 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Next · Augustine: the Confessions and the City of God" } },
+    { id: 'deeper/145-athanasius', reason: { zh: '相关一课 · 亚他那修：五次被流放的主教', en: "Related lesson · Athanasius: the bishop exiled five times" } },
+    { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
+    { id: 'deeper/57-giving-a-short-talk', reason: { zh: '动手做 · 怎样预备一次简短的分享', en: "Try it · How to prepare a short talk on a passage" } },
+    { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
   ],
 };
 
