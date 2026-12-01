@@ -4669,6 +4669,10 @@
    "He threw down the pieces of silver in the sanctuary, and departed. He went away and hanged himself.",
    "犹大就把那银钱丢在殿里，出去吊死了。"
   ],
+  "Matthew 27:19": [
+   "While he was sitting on the judgment seat, his wife sent to him, saying, “Have nothing to do with that righteous man, for I have suffered many things today in a dream because of him.”",
+   "正坐堂的时候，他的夫人打发人来说：「这义人的事，你一点不可管，因为我今天在梦中为他受了许多的苦。」"
+  ],
   "Matthew 27:28": [
    "They stripped him, and put a scarlet robe on him.",
    "他们给他脱了衣服，穿上一件朱红色袍子，"
@@ -5105,6 +5109,10 @@
    "You have heard the blasphemy! What do you think?” They all condemned him to be worthy of death.",
    "你们已经听见他这僭妄的话了。你们的意见如何？」他们都定他该死的罪。"
   ],
+  "Mark 15:15": [
+   "Pilate, wishing to please the multitude, released Barabbas to them, and handed over Jesus, when he had flogged him, to be crucified.",
+   "彼拉多要叫众人喜悦，就释放巴拉巴给他们，将耶稣鞭打了，交给人钉十字架。"
+  ],
   "Mark 15:25": [
    "It was the third hour, and they crucified him.",
    "钉他在十字架上是巳初的时候。"
@@ -5509,6 +5517,10 @@
    "They will be blessed if he comes in the second or third watch, and finds them so.",
    "或是二更天来，或是三更天来，看见仆人这样，那仆人就有福了。"
   ],
+  "Luke 13:1": [
+   "Now there were some present at the same time who told him about the Galileans, whose blood Pilate had mixed with their sacrifices.",
+   "正当那时，有人将彼拉多使加利利人的血搀杂在他们祭物中的事告诉耶稣。"
+  ],
   "Luke 13:31": [
    "On that same day, some Pharisees came, saying to him, “Get out of here, and go away, for Herod wants to kill you.”",
    "正当那时，有几个法利赛人来对耶稣说：「离开这里去吧，因为希律想要杀你。」"
@@ -5716,6 +5728,10 @@
   "Luke 22:62": [
    "He went out, and wept bitterly.",
    "他就出去痛哭。"
+  ],
+  "Luke 23:4": [
+   "Pilate said to the chief priests and the multitudes, “I find no basis for a charge against this man.”",
+   "彼拉多对祭司长和众人说：「我查不出这人有什么罪来。」"
   ],
   "Luke 23:8": [
    "Now when Herod saw Jesus, he was exceedingly glad, for he had wanted to see him for a long time, because he had heard many things about him. He hoped to see some miracle done by him.",
@@ -6421,13 +6437,41 @@
    "Jesus answered, “My Kingdom is not of this world. If my Kingdom were of this world, then my servants would fight, that I wouldn’t be delivered to the Jews. But now my Kingdom is not from here.”",
    "耶稣回答说：「我的国不属这世界；我的国若属这世界，我的臣仆必要争战，使我不至于被交给犹太人。只是我的国不属这世界。」"
   ],
+  "John 18:37": [
+   "Pilate therefore said to him, “Are you a king then?” Jesus answered, “You say that I am a king. For this reason I have been born, and for this reason I have come into the world, that I should testify to the truth. Everyone who is of the truth listens to my voice.”",
+   "彼拉多就对他说：「这样，你是王吗？」耶稣回答说：「你说我是王。我为此而生，也为此来到世间，特为给真理作见证。凡属真理的人就听我的话。」"
+  ],
+  "John 18:38": [
+   "Pilate said to him, “What is truth?” When he had said this, he went out again to the Jews, and said to them, “I find no basis for a charge against him.",
+   "彼拉多说：「真理是什么呢？」说了这话，又出来到犹太人那里，对他们说：「我查不出他有什么罪来。"
+  ],
+  "John 19:10": [
+   "Pilate therefore said to him, “Aren’t you speaking to me? Don’t you know that I have power to release you and have power to crucify you?”",
+   "彼拉多说：「你不对我说话吗？你岂不知我有权柄释放你，也有权柄把你钉十字架吗？」"
+  ],
+  "John 19:11": [
+   "Jesus answered, “You would have no power at all against me, unless it were given to you from above. Therefore he who delivered me to you has greater sin.”",
+   "耶稣回答说：「若不是从上头赐给你的，你就毫无权柄办我。所以，把我交给你的那人罪更重了。」"
+  ],
   "John 19:14": [
    "Now it was the Preparation Day of the Passover, at about the sixth hour. He said to the Jews, “Behold, your King!”",
    "那日是预备逾越节的日子，约有午正。彼拉多对犹太人说：「看哪，这是你们的王！」"
   ],
+  "John 19:19": [
+   "Pilate wrote a title also, and put it on the cross. There was written, “JESUS OF NAZARETH, THE KING OF THE JEWS.”",
+   "彼拉多又用牌子写了一个名号，安在十字架上，写的是：「犹太人的王，拿撒勒人耶稣。」"
+  ],
   "John 19:20": [
    "Therefore many of the Jews read this title, for the place where Jesus was crucified was near the city; and it was written in Hebrew, in Latin, and in Greek.",
    "有许多犹太人念这名号；因为耶稣被钉十字架的地方与城相近，并且是用希伯来、罗马、希腊三样文字写的。"
+  ],
+  "John 19:21": [
+   "The chief priests of the Jews therefore said to Pilate, “Don’t write, ‘The King of the Jews,’ but, ‘he said, “I am King of the Jews.” ’ ”",
+   "犹太人的祭司长就对彼拉多说：「不要写『犹太人的王』，要写『他自己说：我是犹太人的王』。」"
+  ],
+  "John 19:22": [
+   "Pilate answered, “What I have written, I have written.”",
+   "彼拉多说：「我所写的，我已经写上了。」"
   ],
   "John 19:26": [
    "Therefore when Jesus saw his mother, and the disciple whom he loved standing there, he said to his mother, “Woman, behold, your son!”",
@@ -6684,6 +6728,10 @@
   "Acts 4:27": [
    "“For truly, both Herod and Pontius Pilate, with the Gentiles and the people of Israel, were gathered together against your holy servant, Jesus, whom you anointed,",
    "希律和本丢•彼拉多，外邦人和以色列民，果然在这城里聚集，要攻打你所膏的圣仆（仆：或译子）耶稣，"
+  ],
+  "Acts 4:28": [
+   "to do whatever your hand and your council foreordained to happen.",
+   "成就你手和你意旨所预定必有的事。"
   ],
   "Acts 4:36": [
    "Joses, who by the apostles was also called Barnabas (which is, being interpreted, Son of Encouragement), a Levite, a man of Cyprus by race,",
@@ -8776,6 +8824,10 @@
   "I Timothy 6:10": [
    "For the love of money is a root of all kinds of evil. Some have been led astray from the faith in their greed, and have pierced themselves through with many sorrows.",
    "贪财是万恶之根。有人贪恋钱财，就被引诱离了真道，用许多愁苦把自己刺透了。"
+  ],
+  "I Timothy 6:13": [
+   "I command you before God, who gives life to all things, and before Christ Jesus, who before Pontius Pilate testified the good confession,",
+   "我在叫万物生活的神面前，并在向本丢•彼拉多作过那美好见证的基督耶稣面前嘱咐你："
   ],
   "I Timothy 6:17": [
    "Charge those who are rich in this present world that they not be arrogant, nor have their hope set on the uncertainty of riches, but on the living God, who richly provides us with everything to enjoy;",

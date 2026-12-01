@@ -1431,7 +1431,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '入门 · 耶稣的降生：圣诞节在纪念什么？', en: "First look · The birth of Jesus: what does Christmas remember?" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '相关一课 · 施洗约翰：为耶稣预备道路的人', en: "Related lesson · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
-    { id: 'deeper/148-the-burial-of-jesus', reason: { zh: '接着读 · 耶稣的埋葬：第一世纪的殡葬背景', en: "Next · The burial of Jesus: first-century burial background" } },
+    { id: 'deeper/156-pontius-pilate', reason: { zh: '接着读 · 本丢·彼拉多：审判耶稣的罗马巡抚', en: "Next · Pontius Pilate: the Roman governor who tried Jesus" } },
   ],
   'seeking/39-the-unforgivable-sin': [
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
@@ -1746,6 +1746,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/21-how-do-i-become-a-christian', reason: { zh: '接着想 · 怎样才算信了？', en: "Thinking further · How does someone become a Christian?" } },
     { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '读深一点 · 洗礼和圣餐：各传统的理解', en: "Going deeper · Baptism and the Lord's Supper across the traditions" } },
     { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
+  ],
+  'deeper/156-pontius-pilate': [
+    { id: 'deeper/148-the-burial-of-jesus', reason: { zh: '接着读 · 耶稣的埋葬：第一世纪的殡葬背景', en: "Next · The burial of Jesus: first-century burial background" } },
+    { id: 'deeper/138-the-herods', reason: { zh: '背景 · 新约里的几个希律', en: "Background · The Herods of the New Testament" } },
+    { id: 'deeper/109-the-cross-in-the-roman-world', reason: { zh: '相关一课 · 十字架在罗马世界里意味着什么', en: "Related lesson · What the cross meant in the Roman world" } },
+    { id: 'curious/12-why-the-cross', reason: { zh: '相关一课 · 耶稣为什么死在十字架上？', en: "Related lesson · Why did Jesus die on a cross?" } },
+    { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
   ],
 };
 
