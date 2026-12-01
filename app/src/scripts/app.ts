@@ -1222,6 +1222,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/87-guide-song-of-songs', reason: { zh: '相关一课 · 逐卷导读：雅歌', en: "Related lesson · Book guide: the Song of Songs" } },
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
     { id: 'deeper/118-the-bread-thread', reason: { zh: '相关一课 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Related lesson · The bread thread" } },
+    { id: 'deeper/130-the-anointed-thread', reason: { zh: '接着读 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Next · The anointed thread" } },
+  ],
+  'deeper/130-the-anointed-thread': [
+    { id: 'curious/23-common-words', reason: { zh: '入门 · 十个常听到的词：福音、恩典、罪、信……', en: "First look · Ten words you keep hearing: gospel, grace, sin, faith..." } },
+    { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
+    { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '相关一课 · 圣灵：从创造到五旬节', en: "Related lesson · The Holy Spirit: from creation to Pentecost" } },
   ],
 };
 
