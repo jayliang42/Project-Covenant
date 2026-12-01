@@ -6,7 +6,7 @@ summary:
   zh: "很多人第一次听福音，就会问：我的祖先没有听过耶稣，他们会怎样？那些生活在偏远地方、一辈子没有机会听的人呢？圣经说“除他以外，别无拯救”，也说“审判全地的主岂不行公义吗？”本课看圣经说了什么，介绍基督徒历史上的几种看法，也说明哪些地方圣经没有讲清楚。"
   en: "Many people who first hear the gospel ask: my ancestors never heard of Jesus, so what happens to them? And what about people in remote places who never had a chance to hear? Scripture says, “There is salvation in no one else,” and also asks, “Shouldn't the Judge of all the earth do right?” This lesson looks at what the Bible says, introduces several views Christians have held, and notes where Scripture is not explicit."
 unit: hard-questions
-order: 7
+order: 8
 minutes: 8
 status: published
 review: checked

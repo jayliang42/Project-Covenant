@@ -1342,7 +1342,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '接着想 · 教会做过很多错事，基督教还可信吗？', en: "Thinking further · The church has done great wrong. Can Christianity still be believed?" } },
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '读深一点 · 怎样读旧约的叙事和律法', en: "Going deeper · How to read Old Testament narrative and law" } },
     { id: 'curious/45-early-believers', reason: { zh: '相关一课 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Related lesson · Ordinary people in the early church" } },
-    { id: 'seeking/38-why-animal-sacrifices', reason: { zh: '接着想 · 旧约为什么要杀动物献祭？', en: "Thinking further · Why did the Old Testament require animal sacrifices?" } },
+    { id: 'seeking/47-polygamy-in-the-old-testament', reason: { zh: '接着想 · 旧约里的一夫多妻：圣经赞成吗？', en: "Thinking further · Polygamy in the Old Testament: does the Bible approve?" } },
   ],
   'new/49-hospitality': [
     { id: 'new/34-loving-your-neighbour', reason: { zh: '接着读 · 爱邻舍：关心身边有需要的人', en: "Next · Loving your neighbour: caring for people in need around you" } },
@@ -1864,6 +1864,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Checking the evidence · Did Jesus really rise? How historians look at the evidence" } },
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '读深一点 · 逐卷导读：哥林多前书', en: "Going deeper · Book guide: 1 Corinthians" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+  ],
+  'seeking/47-polygamy-in-the-old-testament': [
+    { id: 'seeking/38-why-animal-sacrifices', reason: { zh: '接着想 · 旧约为什么要杀动物献祭？', en: "Thinking further · Why did the Old Testament require animal sacrifices?" } },
+    { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '读深一点 · 怎样读旧约的叙事和律法', en: "Going deeper · How to read Old Testament narrative and law" } },
+    { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
+    { id: 'deeper/35-marriage-divorce-remarriage', reason: { zh: '读深一点 · 婚姻、离婚和再婚：各传统的教导', en: "Going deeper · Marriage, divorce, and remarriage: what the traditions teach" } },
+    { id: 'curious/39-jacob', reason: { zh: '相关一课 · 雅各：抓住脚跟的人，后来叫以色列', en: "Related lesson · Jacob: the heel-grabber who became Israel" } },
   ],
 };
 
