@@ -19,7 +19,7 @@ units:
     summary: { zh: 洗礼、圣餐、找教会、每周聚会、听讲道、唱诗、服事、分享信仰、小组、教会年历、分辨异端、处理矛盾、在次要的事上彼此接纳和在教会里受了伤, en: "Baptism, communion, finding a church, weekly worship, listening to sermons, singing, serving, sharing your faith, small groups, the church year, recognising false teaching, handling conflict, disagreeing on secondary matters, and being hurt in church" }
   - id: living
     title: { zh: 每天怎样生活, en: Living it out }
-    summary: { zh: 十诫、饶恕、金钱、知足、工作、安息、手机和网络、做决定、受苦、盼望、哀伤、品格的成长、忧虑、怒气、婚姻家庭和单身、孝敬父母、友谊、孤单、接待、关心有需要的人，以及怎样尊敬祖先, en: "The Ten Commandments, forgiveness, money, contentment, work, rest, phones and the internet, decisions, suffering, hope, grief, growing in character, anxiety, anger, marriage, family, and singleness, honouring parents, friendship, loneliness, hospitality, caring for people in need, and honouring ancestors" }
+    summary: { zh: 十诫、饶恕、金钱、知足、工作、安息、手机和网络、做决定、受苦、盼望、哀伤、品格的成长、忧虑、怒气、羞耻感、婚姻家庭和单身、孝敬父母、友谊、孤单、接待、关心有需要的人，以及怎样尊敬祖先, en: "The Ten Commandments, forgiveness, money, contentment, work, rest, phones and the internet, decisions, suffering, hope, grief, growing in character, anxiety, anger, shame, marriage, family, and singleness, honouring parents, friendship, loneliness, hospitality, caring for people in need, and honouring ancestors" }
   - id: gospel
     title: { zh: 读完一卷福音书, en: Reading one Gospel through }
     summary: { zh: 用四课读完《马可福音》, en: Mark's Gospel in four lessons }

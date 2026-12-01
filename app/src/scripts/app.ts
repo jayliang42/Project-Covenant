@@ -1348,10 +1348,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '读深一点 · 陪伴受苦的人：探访、倾听和关怀', en: "Going deeper · Walking with those who suffer: visiting, listening, and care" } },
   ],
   'new/51-anger': [
-    { id: 'new/16-forgiving-others', reason: { zh: '接着读 · 饶恕得罪我的人', en: "Next · Forgiving those who wrong me" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
     { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
     { id: 'new/25-growing-in-character', reason: { zh: '背景 · 品格的成长：圣灵所结的果子', en: "Background · Growing in character: the fruit of the Spirit" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
+    { id: 'new/59-shame', reason: { zh: '接着读 · 羞耻感：神怎样遮盖和医治', en: "Next · Shame: how God covers and heals" } },
   ],
   'curious/53-i-am-sayings': [
     { id: 'curious/18-people-jesus-met', reason: { zh: '接着读 · 耶稣遇见的三个人', en: "Next · Three people Jesus met" } },
@@ -1556,6 +1557,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '读深一点 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Going deeper · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
     { id: 'deeper/21-guide-genesis', reason: { zh: '读深一点 · 逐卷导读：创世记', en: "Going deeper · Book guide: Genesis" } },
+  ],
+  'new/59-shame': [
+    { id: 'new/31-marriage-family-and-singleness', reason: { zh: '接着读 · 婚姻、家庭和单身', en: "Next · Marriage, family, and singleness" } },
+    { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
+    { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
+    { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
   ],
 };
 
