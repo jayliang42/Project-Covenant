@@ -794,9 +794,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '入门 · 君王、先知和被掳：以色列在等什么？', en: "First look · Kings, prophets, and exile: what was Israel waiting for?" } },
   ],
   'deeper/80-the-english-bible': [
-    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '接着读 · 圣经怎样来到中文世界', en: "Next · How the Bible came into Chinese" } },
     { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '相关一课 · 原文和工具书：不懂原文也能用的方法', en: "Related lesson · Original languages and study tools" } },
+    { id: 'deeper/136-bunyan', reason: { zh: '接着读 · 班扬和《天路历程》', en: "Next · John Bunyan and The Pilgrim's Progress" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
   ],
   'deeper/81-guide-samuel': [
     { id: 'curious/21-david-and-the-psalms', reason: { zh: '入门 · 大卫和诗篇', en: "First look · David and the Psalms" } },
@@ -1363,6 +1364,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
     { id: 'deeper/50-guide-job', reason: { zh: '读深一点 · 逐卷导读：约伯记', en: "Going deeper · Book guide: Job" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
+  ],
+  'deeper/136-bunyan': [
+    { id: 'deeper/49-pietism-and-the-awakenings', reason: { zh: '接着读 · 敬虔运动和大觉醒：重生、小组和复兴', en: "Next · Pietism and the Great Awakening: new birth, small groups, and revival" } },
+    { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '相关一课 · 中国教会的一段历史：1807–1949', en: "Related lesson · A chapter in the history of the church in China: 1807–1949" } },
   ],
 };
 
