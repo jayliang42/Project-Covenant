@@ -678,7 +678,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/35-marriage-divorce-remarriage', reason: { zh: '读深一点 · 婚姻、离婚和再婚', en: "Going deeper · Marriage, divorce, and remarriage" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办', en: "Related question · When family does not understand" } },
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
-    { id: 'new/43-friendship', reason: { zh: '接着读 · 朋友：圣经怎样讲友谊', en: "Next · Friends: what the Bible says about friendship" } },
+    { id: 'new/58-honouring-parents', reason: { zh: '接着读 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Next · Honouring parents: respecting and caring for them as an adult" } },
   ],
   'curious/27-peter': [
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了怎么办', en: "Related lesson · When I fail after coming to faith" } },
@@ -1543,6 +1543,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Checking the evidence · Did Jesus really rise? How historians look at the evidence" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '动手做 · 有疑惑、受试探的时候', en: "Try it · When doubts and temptations come" } },
     { id: 'curious/14-the-church-begins', reason: { zh: '接着读 · 从耶路撒冷到地极：教会是怎样开始的', en: "Next · From Jerusalem to the ends of the earth: how the church began" } },
+  ],
+  'new/58-honouring-parents': [
+    { id: 'new/43-friendship', reason: { zh: '接着读 · 朋友：圣经怎样讲友谊', en: "Next · Friends: what the Bible says about friendship" } },
+    { id: 'new/37-the-ten-commandments', reason: { zh: '背景 · 十诫：神给蒙救之民的十句话', en: "Background · The Ten Commandments: ten words for a rescued people" } },
+    { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
+    { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Related lesson · Qingming, New Year, and ancestral rites: how believers honour their ancestors" } },
   ],
 };
 

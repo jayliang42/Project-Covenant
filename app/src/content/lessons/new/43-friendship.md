@@ -6,7 +6,7 @@ summary:
   zh: "信主以后，有的旧朋友疏远了，新的朋友还没有建立起来。圣经很看重友谊：箴言讲什么样的朋友可贵，大卫和约拿单的友谊在危难中坚固，耶稣称门徒为“朋友”。本课读圣经里的友谊，也想一想怎样做别人的好朋友，以及孤单的时候可以怎样做。"
   en: "After coming to faith, some old friends may drift away before new friendships have formed. Scripture values friendship: Proverbs describes the friends worth having, David and Jonathan's friendship held firm in danger, and Jesus called his disciples “friends.” This lesson reads about friendship in the Bible, and considers how to be a good friend and what to do when you are lonely."
 unit: living
-order: 16
+order: 17
 minutes: 7
 status: published
 review: checked
