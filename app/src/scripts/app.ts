@@ -122,8 +122,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/11-kings-prophets-exile': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: 'Going deeper · How to read the prophets' } },
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '读深一点 · 大卫的子孙和神的国', en: 'Going deeper · David’s son and the kingdom of God' } },
-    { id: 'curious/28-jonah', reason: { zh: '接着读 · 约拿：一个不愿意去的先知', en: "Next · Jonah: the prophet who did not want to go" } },
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
+    { id: 'curious/47-isaiah', reason: { zh: '接着读 · 以赛亚：圣者的异象和受苦的仆人', en: "Next · Isaiah: a vision of the Holy One and the suffering servant" } },
   ],
   'curious/12-why-the-cross': [
     { id: 'seeking/11-what-is-sin', reason: { zh: '相关问题 · 圣经说的罪是什么', en: 'Related question · What the Bible means by sin' } },
@@ -424,6 +424,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · Reading the prophets" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么', en: "Going deeper · What the cross accomplished" } },
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '相关一课 · 逐卷导读：耶利米书', en: "Related lesson · Book guide: Jeremiah" } },
+    { id: 'curious/47-isaiah', reason: { zh: '入门 · 以赛亚：圣者的异象和受苦的仆人', en: "First look · Isaiah: a vision of the Holy One and the suffering servant" } },
   ],
   'deeper/25-guide-mark': [
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 用四课读完马可福音', en: "Try it · Read Mark in four lessons" } },
@@ -1246,6 +1247,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/30-daniel', reason: { zh: '接着读 · 但以理：在异乡忠心的人', en: "Next · Daniel: faithful in a foreign land" } },
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '读深一点 · 逐卷导读：耶利米书', en: "Going deeper · Book guide: Jeremiah" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
+  ],
+  'curious/47-isaiah': [
+    { id: 'curious/28-jonah', reason: { zh: '接着读 · 约拿：一个不愿意去的先知', en: "Next · Jonah: the prophet who did not want to go" } },
+    { id: 'deeper/24-guide-isaiah', reason: { zh: '读深一点 · 逐卷导读：以赛亚书', en: "Going deeper · Book guide: Isaiah" } },
+    { id: 'curious/12-why-the-cross', reason: { zh: '相关一课 · 耶稣为什么死在十字架上？', en: "Related lesson · Why did Jesus die on a cross?" } },
   ],
 };
 
