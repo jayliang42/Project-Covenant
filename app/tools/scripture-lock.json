@@ -689,6 +689,10 @@
    "You shall count for yourselves seven weeks. From the time you begin to put the sickle to the standing grain you shall begin to count seven weeks.",
    "「你要计算七七日：从你开镰收割禾稼时算起，共计七七日。"
   ],
+  "Deuteronomy 17:17": [
+   "He shall not multiply wives to himself, that his heart not turn away. He shall not greatly multiply to himself silver and gold.",
+   "他也不可为自己多立妃嫔，恐怕他的心偏邪；也不可为自己多积金银。"
+  ],
   "Deuteronomy 18:22": [
    "When a prophet speaks in Yahweh’s name, if the thing doesn’t follow, nor happen, that is the thing which Yahweh has not spoken. The prophet has spoken it presumptuously. You shall not be afraid of him.",
    "先知托耶和华的名说话，所说的若不成就，也无效验，这就是耶和华所未曾吩咐的，是那先知擅自说的，你不要怕他。」"
@@ -965,21 +969,57 @@
    "The king was much moved, and went up to the room over the gate, and wept. As he went, he said, “My son Absalom! My son, my son Absalom! I wish I had died for you, Absalom, my son, my son!”",
    "王就心里伤恸，上城门楼去哀哭，一面走一面说：「我儿押沙龙啊！我儿，我儿押沙龙啊！我恨不得替你死，押沙龙啊，我儿！我儿！」"
   ],
+  "I Kings 3:5": [
+   "In Gibeon, Yahweh appeared to Solomon in a dream by night; and God said, “Ask for what I should give you.”",
+   "在基遍，夜间梦中，耶和华向所罗门显现，对他说：「你愿我赐你什么？你可以求。」"
+  ],
   "I Kings 3:9": [
    "Give your servant therefore an understanding heart to judge your people, that I may discern between good and evil; for who is able to judge this great people of yours?”",
    "所以求你赐我智慧，可以判断你的民，能辨别是非。不然，谁能判断这众多的民呢？」"
+  ],
+  "I Kings 3:11": [
+   "God said to him, “Because you have asked this thing, and have not asked for yourself long life, nor have you asked for riches for yourself, nor have you asked for the life of your enemies, but have asked for yourself understanding to discern justice;",
+   "神对他说：「你既然求这事，不为自己求寿、求富，也不求灭绝你仇敌的性命，单求智慧可以听讼，"
+  ],
+  "I Kings 3:28": [
+   "All Israel heard of the judgment which the king had judged; and they feared the king; for they saw that the wisdom of God was in him, to do justice.",
+   "以色列众人听见王这样判断，就都敬畏他；因为见他心里有神的智慧，能以断案。"
   ],
   "I Kings 4:29": [
    "God gave Solomon abundant wisdom and understanding, and very great understanding, even as the sand that is on the seashore.",
    "神赐给所罗门极大的智慧聪明和广大的心，如同海沙不可测量。"
   ],
+  "I Kings 4:30": [
+   "Solomon’s wisdom excelled the wisdom of all the children of the east and all the wisdom of Egypt.",
+   "所罗门的智慧超过东方人和埃及人的一切智慧。"
+  ],
+  "I Kings 8:10": [
+   "It came to pass, when the priests had come out of the holy place, that the cloud filled Yahweh’s house,",
+   "祭司从圣所出来的时候，有云充满耶和华的殿；"
+  ],
+  "I Kings 8:11": [
+   "so that the priests could not stand to minister by reason of the cloud; for Yahweh’s glory filled Yahweh’s house.",
+   "甚至祭司不能站立供职，因为耶和华的荣光充满了殿。"
+  ],
   "I Kings 8:27": [
    "But will God in very deed dwell on the earth? Behold, heaven and the heaven of heavens can’t contain you; how much less this house that I have built!",
    "「神果真住在地上吗？看哪，天和天上的天尚且不足你居住的，何况我所建的这殿呢？"
   ],
+  "I Kings 10:7": [
+   "However I didn’t believe the words until I came and my eyes had seen it. Behold, not even half was told me! Your wisdom and prosperity exceed the fame which I heard.",
+   "我先不信那些话，及至我来亲眼见了才知道人所告诉我的还不到一半。你的智慧和你的福分越过我所听见的风声。"
+  ],
+  "I Kings 11:3": [
+   "He had seven hundred wives, princesses, and three hundred concubines. His wives turned his heart away.",
+   "所罗门有妃七百，都是公主；还有嫔三百。这些妃嫔诱惑他的心。"
+  ],
   "I Kings 11:4": [
    "When Solomon was old, his wives turned away his heart after other gods; and his heart was not perfect with Yahweh his God, as the heart of David his father was.",
    "所罗门年老的时候，他的妃嫔诱惑他的心去随从别神，不效法他父亲大卫诚诚实实地顺服耶和华─他的神。"
+  ],
+  "I Kings 12:4": [
+   "“Your father made our yoke difficult. Now therefore make the hard service of your father, and his heavy yoke which he put on us, lighter, and we will serve you.”",
+   "「你父亲使我们负重轭，做苦工，现在求你使我们做的苦工、负的重轭轻松些，我们就事奉你。」"
   ],
   "I Kings 12:28": [
    "So the king took counsel, and made two calves of gold; and he said to them, “It is too much for you to go up to Jerusalem. Look and behold your gods, Israel, which brought you up out of the land of Egypt!”",
@@ -2540,6 +2580,10 @@
   "Matthew 6:27": [
    "“Which of you, by being anxious, can add one moment to his lifespan?",
    "你们哪一个能用思虑使寿数多加一刻呢（或译：使身量多加一肘呢）？"
+  ],
+  "Matthew 6:29": [
+   "yet I tell you that even Solomon in all his glory was not dressed like one of these.",
+   "然而我告诉你们，就是所罗门极荣华的时候，他所穿戴的，还不如这花一朵呢！"
   ],
   "Matthew 6:32": [
    "For the Gentiles seek after all these things; for your heavenly Father knows that you need all these things.",

@@ -357,8 +357,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '读深一点 · 怎样读诗篇和智慧书', en: "Going deeper · Reading the Psalms and wisdom books" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线里的大卫之约', en: "Going deeper · The covenant with David in the covenant thread" } },
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
-    { id: 'curious/31-elijah', reason: { zh: '接着读 · 以利亚：迦密山上的火和微小的声音', en: "Next · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'curious/41-samuel-and-saul', reason: { zh: '背景 · 撒母耳和扫罗：以色列要一个王', en: "Background · Samuel and Saul: Israel asks for a king" } },
+    { id: 'curious/42-solomon', reason: { zh: '接着读 · 所罗门：智慧的王和他偏离的心', en: "Next · Solomon: the wise king and his wandering heart" } },
   ],
   'curious/22-feasts-of-israel': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线', en: "Going deeper · The temple thread" } },
@@ -1003,6 +1003,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/94-guide-proverbs', reason: { zh: '相关一课 · 逐卷导读：箴言', en: "Related lesson · Book guide: Proverbs" } },
     { id: 'new/19-making-decisions', reason: { zh: '动手做 · 怎样做决定：寻求神的带领', en: "Try it · Making decisions: seeking God's leading" } },
     { id: 'deeper/118-the-bread-thread', reason: { zh: '接着读 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Next · The bread thread" } },
+    { id: 'curious/42-solomon', reason: { zh: '背景 · 所罗门：智慧的王和他偏离的心', en: "Background · Solomon: the wise king and his wandering heart" } },
   ],
   'deeper/112-christianity-in-china-before-1807': [
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '接着读 · 圣经怎样来到中文世界', en: "Next · How the Bible came into Chinese" } },
@@ -1146,6 +1147,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/41-samuel-and-saul': [
     { id: 'curious/21-david-and-the-psalms', reason: { zh: '接着读 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Next · David and the Psalms: a shepherd, a king, and his songs" } },
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
+  ],
+  'curious/42-solomon': [
+    { id: 'curious/11-kings-prophets-exile', reason: { zh: '接着读 · 君王、先知和被掳：以色列在等什么？', en: "Next · Kings, prophets, and exile: what was Israel waiting for?" } },
+    { id: 'deeper/111-the-wisdom-thread', reason: { zh: '读深一点 · 智慧主线：从“敬畏耶和华”到“基督是神的智慧”', en: "Going deeper · The wisdom thread" } },
+    { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
   ],
 };
 
