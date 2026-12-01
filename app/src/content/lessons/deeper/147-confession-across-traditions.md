@@ -6,7 +6,7 @@ summary:
   zh: "圣经说“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪”，又说“你们要彼此认罪，互相代求”。基督徒都认罪，可是方式不同：天主教有告解圣事，东正教在圣像前认罪，路德宗保留私人认罪和赦罪，圣公会说“人人可以，无人必须，有人应当”，改革宗多在崇拜中一起认罪。本课看圣经的基础和各传统的做法。"
   en: "Scripture says, “If we confess our sins, he is faithful and righteous to forgive us,” and, “Confess your offenses to one another, and pray for one another.” All Christians confess sin, but in different ways: Catholics have the sacrament of penance, Orthodox confess before an icon, Lutherans keep private confession and absolution, Anglicans say “all may, none must, some should,” and Reformed churches mostly confess together in worship. This lesson looks at the biblical basis and the traditions' practices."
 unit: church-teaching
-order: 10
+order: 11
 minutes: 7
 status: published
 review: checked

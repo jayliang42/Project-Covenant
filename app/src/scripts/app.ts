@@ -469,6 +469,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/31-baptism-and-the-supper-across-traditions': [
     { id: 'new/05-baptism-and-communion', reason: { zh: '先读 · 洗礼和圣餐的基本意思', en: "Read first · The basic meaning of baptism and communion" } },
     { id: 'deeper/15-the-reformation', reason: { zh: '读深一点 · 宗教改革', en: "Going deeper · The Reformation" } },
+    { id: 'deeper/159-sacraments-across-traditions', reason: { zh: '接着读 · 圣礼有几件？各传统的理解', en: "Next · How many sacraments? Understandings across the traditions" } },
   ],
   'deeper/32-east-and-west': [
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '先读 · 早期教会和信经', en: "Read first · The early church and the creeds" } },
@@ -1795,6 +1796,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/121-providence', reason: { zh: '读深一点 · 神的护理：神怎样托住并引导万事', en: "Going deeper · Providence: how God upholds and guides all things" } },
     { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '读深一点 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Going deeper · Angels, the devil, and spiritual warfare: what the Bible says" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
+  ],
+  'deeper/159-sacraments-across-traditions': [
+    { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '背景 · 洗礼和圣餐：各传统的理解', en: "Background · Baptism and the Lord's Supper across the traditions" } },
+    { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
+    { id: 'deeper/147-confession-across-traditions', reason: { zh: '相关一课 · 认罪：各传统怎样做', en: "Related lesson · Confession: how the traditions practise it" } },
+    { id: 'new/05-baptism-and-communion', reason: { zh: '入门 · 洗礼、圣餐与教会生活', en: "First look · Baptism, Communion, and life in the church" } },
+    { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '接着读 · 属灵恩赐今天还有吗？方言、预言和医病', en: "Next · Are the spiritual gifts still given today? Tongues, prophecy, and healing" } },
   ],
 };
 
