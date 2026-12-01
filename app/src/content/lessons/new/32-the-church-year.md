@@ -6,7 +6,7 @@ summary:
   zh: "很多教会按一年的节期来安排崇拜：等候基督降生的降临期，记念他受苦的大斋期，庆祝复活的复活节，记念圣灵降临的五旬节。也有教会只守主日，不守其他节期。本课介绍教会年历，以及各传统对节期的不同看法。"
   en: "Many churches shape their worship around a yearly cycle: Advent awaiting Christ's birth, Lent remembering his suffering, Easter celebrating the resurrection, Pentecost remembering the coming of the Spirit. Other churches keep only the Lord's Day. This lesson introduces the church year and the traditions' differing views on holy days."
 unit: church
-order: 9
+order: 10
 minutes: 7
 status: published
 review: checked

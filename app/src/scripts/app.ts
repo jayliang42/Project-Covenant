@@ -90,6 +90,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/05-baptism-and-communion': [
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · “用我血所立的新约”从哪里来', en: 'Going deeper · Where “the new covenant in my blood” comes from' } },
     { id: 'deeper/04-leading-a-study', reason: { zh: '动手做 · 和别人一起查经', en: 'Try it · Studying the Bible with others' } },
+    { id: 'new/71-preparing-for-communion', reason: { zh: '接着读 · 领圣餐以前：怎样预备自己', en: "Next · Before communion: how to prepare yourself" } },
   ],
   'deeper/01-covenant-thread': [
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '接着读 · 各个圣约怎样在基督里成全', en: 'Next · How the covenants are fulfilled in Christ' } },
@@ -1885,6 +1886,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
+  ],
+  'new/71-preparing-for-communion': [
+    { id: 'new/05-baptism-and-communion', reason: { zh: '背景 · 洗礼、圣餐与教会生活', en: "Background · Baptism, Communion, and life in the church" } },
+    { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '读深一点 · 洗礼和圣餐：各传统的理解', en: "Going deeper · Baptism and the Lord's Supper across the traditions" } },
+    { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
+    { id: 'new/66-evening-review', reason: { zh: '动手做 · 一天结束的时候：感恩、省察和交托', en: "Try it · At the end of the day: thanks, reflection, and rest" } },
+    { id: 'new/10-finding-a-church', reason: { zh: '接着读 · 怎样找一间教会，并在那里扎根', en: "Next · How to find a church and put down roots" } },
   ],
 };
 

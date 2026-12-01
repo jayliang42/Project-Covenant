@@ -6,7 +6,7 @@ summary:
   zh: "基督徒从一开始就在“七日的第一日”聚会。本课讲为什么要每周聚会，2 世纪的基督徒聚会时做些什么，以及今天主日崇拜里常见的几个部分各有什么意思。"
   en: "From the beginning Christians met on “the first day of the week.” This lesson explains why we gather weekly, what Christians did when they met in the second century, and what the common parts of Sunday worship today are for."
 unit: church
-order: 3
+order: 4
 minutes: 7
 status: published
 review: checked
