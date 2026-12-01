@@ -1673,9 +1673,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/44-those-who-never-heard': [
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '背景 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Background · Hell and judgment: how could a loving God condemn anyone?" } },
     { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Related lesson · Qingming, New Year, and ancestral rites: how believers honour their ancestors" } },
-    { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '接着想 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Thinking further · What is the “unforgivable sin”? Could I have committed it?" } },
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+    { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '接着想 · 为什么恶人亨通，好人受苦？', en: "Thinking further · Why do the wicked prosper while good people suffer?" } },
   ],
   'curious/64-amos-and-micah': [
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
@@ -1935,6 +1935,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
     { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
+  ],
+  'seeking/48-why-do-the-wicked-prosper': [
+    { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '接着想 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Thinking further · What is the “unforgivable sin”? Could I have committed it?" } },
+    { id: 'seeking/02-why-is-there-suffering', reason: { zh: '背景 · 如果神是良善的，为什么有苦难？', en: "Background · If God is good, why is there suffering?" } },
+    { id: 'curious/61-habakkuk', reason: { zh: '相关一课 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Related lesson · Habakkuk: a prophet who complained to God and ended up singing" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+    { id: 'deeper/152-the-wrath-of-god', reason: { zh: '读深一点 · 神的忿怒：慈爱的神为什么会发怒？', en: "Going deeper · The wrath of God: why would a loving God be angry?" } },
   ],
 };
 
