@@ -685,6 +685,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/64-guide-daniel': [
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '相关一课 · 基督再来和几种末世观', en: "Related lesson · Christ's return and views of the end" } },
     { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '相关问题 · 耶稣自己说他是谁', en: "Related question · Who did Jesus say he was?" } },
+    { id: 'curious/109-two-kings-of-babylon', reason: { zh: '相关一课 · 巴比伦的两个王：尼布甲尼撒举目望天，伯沙撒看见墙上的字', en: "Related lesson · Two kings of Babylon: Nebuchadnezzar looks up, Belshazzar sees the writing on the wall" } },
   ],
   'deeper/65-alcohol': [
     { id: 'new/19-making-decisions', reason: { zh: '相关一课 · 怎样做决定', en: "Related lesson · Making decisions" } },
@@ -981,7 +982,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/30-daniel': [
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳：以色列在等什么？', en: "Background · Kings, prophets, and exile" } },
     { id: 'deeper/64-guide-daniel', reason: { zh: '读深一点 · 逐卷导读：但以理书', en: "Going deeper · Book guide: Daniel" } },
-    { id: 'curious/33-esther', reason: { zh: '接着读 · 以斯帖：没有提到神名字的书', en: "Next · Esther: the book that never names God" } },
+    { id: 'curious/109-two-kings-of-babylon', reason: { zh: '接着读 · 巴比伦的两个王：尼布甲尼撒举目望天，伯沙撒看见墙上的字', en: "Next · Two kings of Babylon: Nebuchadnezzar looks up, Belshazzar sees the writing on the wall" } },
   ],
   'seeking/28-is-faith-wishful-thinking': [
     { id: 'seeking/03-does-god-exist', reason: { zh: '想查证 · 有神吗？可以从哪里开始想这个问题', en: "Checking the evidence · Does God exist? Where to start thinking about it" } },
@@ -2486,6 +2487,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/101-uzziah', reason: { zh: '接着读 · 乌西雅：强盛以后心高气傲的王', en: "Next · Uzziah: the king whose heart was lifted up when he grew strong" } },
     { id: 'curious/105-eli', reason: { zh: '相关一课 · 以利：教导撒母耳听神声音的老祭司', en: "Related lesson · Eli: the old priest who taught Samuel to listen" } },
     { id: 'new/88-generations-in-church', reason: { zh: '相关一课 · 教会是一个大家庭：老年人和年轻人一起', en: "Related lesson · The church as a family: old and young together" } },
+  ],
+  'curious/109-two-kings-of-babylon': [
+    { id: 'curious/33-esther', reason: { zh: '接着读 · 以斯帖：没有提到神名字的书', en: "Next · Esther: the book that never names God" } },
+    { id: 'curious/101-uzziah', reason: { zh: '相关一课 · 乌西雅：强盛以后心高气傲的王', en: "Related lesson · Uzziah: the king whose heart was lifted up when he grew strong" } },
+    { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
   ],
 };
 
