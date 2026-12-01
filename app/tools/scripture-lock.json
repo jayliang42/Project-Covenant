@@ -2577,6 +2577,10 @@
    "A man’s heart plans his course, but Yahweh directs his steps.",
    "人心筹算自己的道路；惟耶和华指引他的脚步。"
   ],
+  "Proverbs 16:18": [
+   "Pride goes before destruction, and an arrogant spirit before a fall.",
+   "骄傲在败坏以先；狂心在跌倒之前。"
+  ],
   "Proverbs 16:32": [
    "One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city.",
    "不轻易发怒的，胜过勇士；治服己心的，强如取城。"
@@ -2656,6 +2660,10 @@
   "Proverbs 26:20": [
    "For lack of wood a fire goes out. Without gossip, a quarrel dies down.",
    "火缺了柴就必熄灭；无人传舌，争竞便止息。"
+  ],
+  "Proverbs 27:2": [
+   "Let another man praise you, and not your own mouth; a stranger, and not your own lips.",
+   "要别人夸奖你，不可用口自夸；等外人称赞你，不可用嘴自称。"
   ],
   "Proverbs 27:6": [
    "The wounds of a friend are faithful, although the kisses of an enemy are profuse.",
@@ -5273,6 +5281,10 @@
    "He said to them, “Go and tell that fox, ‘Behold, I cast out demons and perform cures today and tomorrow, and the third day I complete my mission.",
    "耶稣说：「你们去告诉那个狐狸说：『今天、明天我赶鬼治病，第三天我的事就成全了。』"
   ],
+  "Luke 14:10": [
+   "But when you are invited, go and sit in the lowest place, so that when he who invited you comes, he may tell you, ‘Friend, move up higher.’ Then you will be honored in the presence of all who sit at the table with you.",
+   "你被请的时候，就去坐在末位上，好叫那请你的人来对你说：『朋友，请上座。』那时，你在同席的人面前就有光彩了。"
+  ],
   "Luke 14:12": [
    "He also said to the one who had invited him, “When you make a dinner or a supper, don’t call your friends, nor your brothers, nor your kinsmen, nor rich neighbors, or perhaps they might also return the favor, and pay you back.",
    "耶稣又对请他的人说：「你摆设午饭或晚饭，不要请你的朋友、弟兄、亲属，和富足的邻舍，恐怕他们也请你，你就得了报答。"
@@ -5388,6 +5400,10 @@
   "Luke 18:1": [
    "He also spoke a parable to them that they must always pray, and not give up,",
    "耶稣设一个比喻，是要人常常祷告，不可灰心。"
+  ],
+  "Luke 18:10": [
+   "“Two men went up into the temple to pray; one was a Pharisee, and the other was a tax collector.",
+   "说：「有两个人上殿里去祷告：一个是法利赛人，一个是税吏。"
   ],
   "Luke 18:11": [
    "The Pharisee stood and prayed to himself like this: ‘God, I thank you that I am not like the rest of men, extortionists, unrighteous, adulterers, or even like this tax collector.",
@@ -7065,6 +7081,10 @@
    "Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.",
    "不要效法这个世界，只要心意更新而变化，叫你们察验何为神的善良、纯全、可喜悦的旨意。"
   ],
+  "Romans 12:3": [
+   "For I say through the grace that was given me, to every man who is among you, not to think of himself more highly than he ought to think; but to think reasonably, as God has apportioned to each person a measure of faith.",
+   "我凭着所赐我的恩对你们各人说：不要看自己过于所当看的；要照着神所分给各人信心的大小，看得合乎中道。"
+  ],
   "Romans 12:9": [
    "Let love be without hypocrisy. Abhor that which is evil. Cling to that which is good.",
    "爱人不可虚假。恶，要厌恶；善，要亲近。"
@@ -7268,6 +7288,10 @@
   "I Corinthians 3:16": [
    "Don’t you know that you are a temple of God, and that God’s Spirit lives in you?",
    "岂不知你们是神的殿，神的灵住在你们里头吗？"
+  ],
+  "I Corinthians 4:7": [
+   "For who makes you different? And what do you have that you didn’t receive? But if you did receive it, why do you boast as if you had not received it?",
+   "使你与人不同的是谁呢？你有什么不是领受的呢？若是领受的，为何自夸，仿佛不是领受的呢？"
   ],
   "I Corinthians 5:7": [
    "Purge out the old yeast, that you may be a new lump, even as you are unleavened. For indeed Christ, our Passover, has been sacrificed in our place.",
@@ -7804,6 +7828,10 @@
   "Galatians 6:2": [
    "Bear one another’s burdens, and so fulfill the law of Christ.",
    "你们各人的重担要互相担当，如此，就完全了基督的律法。"
+  ],
+  "Galatians 6:3": [
+   "For if a man thinks himself to be something when he is nothing, he deceives himself.",
+   "人若无有，自己还以为有，就是自欺了。"
   ],
   "Galatians 6:4": [
    "But let each man examine his own work, and then he will have reason to boast in himself, and not in someone else.",
@@ -8992,6 +9020,14 @@
   "I Peter 5:4": [
    "When the chief Shepherd is revealed, you will receive the crown of glory that doesn’t fade away.",
    "到了牧长显现的时候，你们必得那永不衰残的荣耀冠冕。"
+  ],
+  "I Peter 5:5": [
+   "Likewise, you younger ones, be subject to the elder. Yes, all of you clothe yourselves with humility, to subject yourselves to one another; for “God resists the proud, but gives grace to the humble.”",
+   "你们年幼的，也要顺服年长的。就是你们众人也都要以谦卑束腰，彼此顺服；因为神阻挡骄傲的人，赐恩给谦卑的人。"
+  ],
+  "I Peter 5:6": [
+   "Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time,",
+   "所以，你们要自卑，服在神大能的手下，到了时候，他必叫你们升高。"
   ],
   "I Peter 5:7": [
    "casting all your worries on him, because he cares for you.",

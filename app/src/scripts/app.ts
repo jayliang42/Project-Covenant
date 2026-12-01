@@ -505,7 +505,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/25-growing-in-character': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 各传统怎样理解成圣', en: "Going deeper · How the traditions understand sanctification" } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 跌倒以后怎样回来', en: "Related lesson · Coming back after a fall" } },
-    { id: 'new/60-love', reason: { zh: '接着读 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Next · Love is patient: reading 1 Corinthians 13" } },
+    { id: 'new/64-humility', reason: { zh: '接着读 · 谦卑：看自己合乎中道', en: "Next · Humility: thinking of yourself rightly" } },
   ],
   'deeper/37-reading-narrative-and-law': [
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '相关一课 · 怎样在旧约里读出基督', en: "Related lesson · Reading Christ in the Old Testament" } },
@@ -1569,6 +1569,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
     { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
     { id: 'new/61-dating', reason: { zh: '接着读 · 恋爱和找对象：信徒可以怎样想', en: "Next · Dating and looking for a partner: how believers can think about it" } },
+    { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
   ],
   'new/60-love': [
     { id: 'new/30-worry-and-anxiety', reason: { zh: '接着读 · 忧虑的时候', en: "Next · When you are anxious" } },
@@ -1667,6 +1668,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '相关一课 · 耶稣的降生：圣诞节在纪念什么？', en: "Related lesson · The birth of Jesus: what does Christmas remember?" } },
+  ],
+  'new/64-humility': [
+    { id: 'new/25-growing-in-character', reason: { zh: '背景 · 品格的成长：圣灵所结的果子', en: "Background · Growing in character: the fruit of the Spirit" } },
+    { id: 'new/60-love', reason: { zh: '接着读 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Next · Love is patient: reading 1 Corinthians 13" } },
+    { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
   ],
 };
 

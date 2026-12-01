@@ -6,7 +6,7 @@ summary:
   zh: "很多华人信徒都会遇到这个问题：家里要上香、烧纸、在牌位前跪拜，我该怎么做？本课讲圣经怎样教导孝敬父母和纪念先人，历史上天主教和新教怎样讨论这个问题，以及一些信徒在家庭里尊敬祖先的做法。"
   en: "Many Chinese believers face this question: when the family burns incense and paper offerings and bows before ancestral tablets, what should I do? This lesson covers what the Bible teaches about honouring parents and remembering the dead, how Catholics and Protestants have discussed the question historically, and some ways believers honour their ancestors within the family."
 unit: living
-order: 25
+order: 26
 minutes: 8
 status: published
 review: checked
