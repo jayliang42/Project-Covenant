@@ -529,6 +529,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 各传统怎样理解成圣', en: "Going deeper · How the traditions understand sanctification" } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 跌倒以后怎样回来', en: "Related lesson · Coming back after a fall" } },
     { id: 'new/64-humility', reason: { zh: '接着读 · 谦卑：看自己合乎中道', en: "Next · Humility: thinking of yourself rightly" } },
+    { id: 'deeper/197-the-seven-deadly-sins', reason: { zh: '读深一点 · 七罪宗：教会传统里的一份品格清单', en: "Going deeper · The seven deadly sins: a list of character from church tradition" } },
   ],
   'deeper/37-reading-narrative-and-law': [
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '相关一课 · 怎样在旧约里读出基督', en: "Related lesson · Reading Christ in the Old Testament" } },
@@ -1636,7 +1637,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
-    { id: 'deeper/171-descended-to-the-dead', reason: { zh: '接着读 · “降在阴间”：使徒信经里一句有争议的话', en: "Next · “He descended to the dead”: a disputed line in the Apostles' Creed" } },
+    { id: 'deeper/197-the-seven-deadly-sins', reason: { zh: '接着读 · 七罪宗：教会传统里的一份品格清单', en: "Next · The seven deadly sins: a list of character from church tradition" } },
   ],
   'new/61-dating': [
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '接着读 · 婚姻、家庭和单身', en: "Next · Marriage, family, and singleness" } },
@@ -2504,6 +2505,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/58-paul-to-rome', reason: { zh: '接着读 · 保罗到罗马：风暴、船难和一个敞开的结尾', en: "Next · Paul to Rome: storm, shipwreck, and an open ending" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
     { id: 'deeper/138-the-herods', reason: { zh: '背景 · 新约里的几个希律', en: "Background · The Herods of the New Testament" } },
+  ],
+  'deeper/197-the-seven-deadly-sins': [
+    { id: 'deeper/171-descended-to-the-dead', reason: { zh: '接着读 · “降在阴间”：使徒信经里一句有争议的话', en: "Next · “He descended to the dead”: a disputed line in the Apostles' Creed" } },
+    { id: 'new/25-growing-in-character', reason: { zh: '相关一课 · 品格的成长：圣灵所结的果子', en: "Related lesson · Growing in character: the fruit of the Spirit" } },
+    { id: 'new/66-evening-review', reason: { zh: '动手做 · 一天结束的时候：感恩、省察和交托', en: "Try it · At the end of the day: thanks, reflection, and rest" } },
   ],
 };
 
