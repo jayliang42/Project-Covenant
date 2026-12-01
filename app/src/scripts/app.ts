@@ -349,8 +349,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/18-people-jesus-met': [
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着想 · “信”是什么意思', en: "Thinking further · What it means to believe" } },
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典', en: "Thinking further · Grace" } },
-    { id: 'curious/36-the-twelve', reason: { zh: '接着读 · 十二使徒：耶稣选了什么样的人', en: "Next · The twelve apostles: the kind of people Jesus chose" } },
     { id: 'deeper/133-the-samaritans', reason: { zh: '背景 · 撒马利亚人：近邻和外人', en: "Background · The Samaritans: neighbours and outsiders" } },
+    { id: 'curious/56-children-and-the-rich-man', reason: { zh: '接着读 · 小孩子和有钱的人：谁能进神的国？', en: "Next · The children and the rich man: who can enter God's kingdom?" } },
   ],
   'curious/19-the-lost-son': [
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 为什么得救不能靠自己挣', en: "Thinking further · Why salvation can't be earned" } },
@@ -1424,6 +1424,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/04-leading-a-study', reason: { zh: '相关一课 · 怎样带一次尊重经文、也尊重人的查经', en: "Related lesson · How to lead a Bible study that respects both the text and the people" } },
     { id: 'deeper/110-the-synagogue', reason: { zh: '背景 · 会堂：耶稣和保罗讲道的地方', en: "Background · The synagogue: where Jesus and Paul taught" } },
     { id: 'new/44-listening-to-a-sermon', reason: { zh: '相关一课 · 怎样听讲道', en: "Related lesson · How to listen to a sermon" } },
+  ],
+  'curious/56-children-and-the-rich-man': [
+    { id: 'curious/36-the-twelve', reason: { zh: '接着读 · 十二使徒：耶稣选了什么样的人', en: "Next · The twelve apostles: the kind of people Jesus chose" } },
+    { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
+    { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典：为什么得救不能靠自己挣？', en: "Thinking further · Grace: why salvation can't be earned" } },
+    { id: 'deeper/125-teaching-children', reason: { zh: '相关一课 · 带孩子认识圣经：在家里和在教会', en: "Related lesson · Helping children know the Bible: at home and at church" } },
   ],
 };
 
