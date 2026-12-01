@@ -1545,7 +1545,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'new/01-reading-every-day', reason: { zh: '背景 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Background · How to read a little every day (observe, interpret, apply)" } },
     { id: 'deeper/135-the-stone-thread', reason: { zh: '读深一点 · 磐石主线：从“他是磐石”到“活石”', en: "Going deeper · The rock thread: from “the Rock” to “living stones”" } },
-    { id: 'new/62-reading-the-whole-bible', reason: { zh: '接着读 · 读完整本圣经：几种读经计划', en: "Next · Reading the whole Bible: several reading plans" } },
+    { id: 'new/66-evening-review', reason: { zh: '接着读 · 一天结束的时候：感恩、省察和交托', en: "Next · At the end of the day: thanks, reflection, and rest" } },
   ],
   'deeper/146-the-city-thread': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
@@ -1767,6 +1767,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/141-reading-genealogies', reason: { zh: '读深一点 · 怎样读圣经里的家谱', en: "Going deeper · How to read the genealogies in the Bible" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
+  ],
+  'new/66-evening-review': [
+    { id: 'new/62-reading-the-whole-bible', reason: { zh: '接着读 · 读完整本圣经：几种读经计划', en: "Next · Reading the whole Bible: several reading plans" } },
+    { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
+    { id: 'new/39-giving-thanks', reason: { zh: '相关一课 · 感恩：不可忘记他的一切恩惠', en: "Related lesson · Giving thanks: do not forget all his benefits" } },
+    { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
+    { id: 'deeper/147-confession-across-traditions', reason: { zh: '读深一点 · 认罪：各传统怎样做', en: "Going deeper · Confession: how the traditions practise it" } },
   ],
 };
 
