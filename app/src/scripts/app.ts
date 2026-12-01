@@ -305,6 +305,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/16-forgiving-others': [
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 主祷文里的“免我们的债”', en: "Related lesson · “Forgive us our debts” in the Lord's Prayer" } },
     { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '读深一点 · 小组里遇到难处', en: "Going deeper · Handling hard moments in a small group" } },
+    { id: 'new/77-making-amends', reason: { zh: '接着读 · 我得罪了别人：认错、道歉和弥补', en: "Next · When I have wronged someone: admitting it, apologising, and making amends" } },
   ],
   'new/17-money-and-giving': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '相关一课 · 登山宝训里的财宝和忧虑', en: "Related lesson · Treasure and worry in the Sermon on the Mount" } },
@@ -2013,6 +2014,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · The generation after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
     { id: 'seeking/10-four-gospels', reason: { zh: '相关问题 · 为什么有四本福音书？它们说法不一样怎么办？', en: "Related question · Why are there four Gospels? Why four Gospels, and what about the differences?" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
+  ],
+  'new/77-making-amends': [
+    { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
+    { id: 'new/06-when-i-fail', reason: { zh: '背景 · 信主以后又犯错了，怎么办？', en: "Background · What if I fail after coming to faith?" } },
+    { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
+    { id: 'curious/19-the-lost-son', reason: { zh: '入门 · 浪子的比喻：一位父亲和两个儿子', en: "First look · The parable of the lost son: a father and two sons" } },
   ],
 };
 

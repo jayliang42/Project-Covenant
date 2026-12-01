@@ -6,7 +6,7 @@ summary:
   zh: "很多人每天花很长时间在手机和电脑上。圣经没有讲到手机，却讲了很多相关的原则：怎样使用时间，眼睛看什么，心里想什么，嘴里说什么，什么东西会辖制人。本课用这些原则来看上网、刷视频、社交媒体和网上的言语，也给一些实际的建议。"
   en: "Many people spend long hours each day on phones and computers. The Bible does not mention phones, yet it says a great deal that applies: how we use time, what we look at, what we dwell on, what we say, and what can come to control us. This lesson applies these principles to browsing, watching videos, social media, and online speech, and offers practical suggestions."
 unit: living
-order: 8
+order: 9
 minutes: 7
 status: published
 review: checked

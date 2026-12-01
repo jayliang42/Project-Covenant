@@ -6,7 +6,7 @@ summary:
   zh: "选专业、换工作、交朋友、搬家，信主以后这些决定该怎么做？本课看圣经已经说明的事和没有说明的事，并介绍信徒对“神的带领”的两种常见理解。"
   en: "Choosing a major, changing jobs, forming friendships, moving house: how should a believer decide? This lesson looks at what the Bible has stated and what it has left open, and describes two common ways believers understand God's leading."
 unit: living
-order: 9
+order: 10
 minutes: 7
 status: published
 review: checked

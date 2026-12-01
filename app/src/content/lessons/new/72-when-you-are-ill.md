@@ -6,7 +6,7 @@ summary:
   zh: "生病的时候，信徒可以为医治祷告，请教会的长老和弟兄姊妹代求；同时也可以看医生、吃药、好好休息。圣经里，以赛亚叫人给希西家敷无花果饼，保罗称路加为“所亲爱的医生”。有时神医治，有时病没有马上好，保罗自己也求过三次。本课看圣经怎样帮助我们面对疾病。"
   en: "When ill, believers can pray for healing and ask church elders and fellow believers to pray, while also seeing a doctor, taking medicine, and resting. In Scripture Isaiah had a fig poultice put on Hezekiah, and Paul called Luke “the beloved physician.” Sometimes God heals, and sometimes the illness does not go away at once. Paul himself prayed three times. This lesson looks at how Scripture helps us face illness."
 unit: living
-order: 11
+order: 12
 minutes: 6
 status: published
 review: checked
