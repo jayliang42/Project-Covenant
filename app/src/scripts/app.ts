@@ -485,6 +485,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/24-paul': [
     { id: 'deeper/09-reading-the-letters', reason: { zh: '读深一点 · 怎样读保罗的书信', en: "Going deeper · How to read Paul's letters" } },
     { id: 'deeper/27-guide-romans', reason: { zh: '读深一点 · 保罗最系统的一封信：罗马书', en: "Going deeper · Romans, Paul's most systematic letter" } },
+    { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church" } },
   ],
   'curious/25-where-to-go-from-here': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 开始每天读一点圣经', en: "Try it · Start reading a little every day" } },
@@ -1234,6 +1235,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/20-when-suffering-comes', reason: { zh: '背景 · 受苦的时候', en: "Background · When suffering comes" } },
     { id: 'new/14-forgiveness-resurrection-and-life-everlasting', reason: { zh: '相关一课 · 我信罪得赦免，我信身体复活，我信永生', en: "Related lesson · I believe in the forgiveness of sins, the resurrection of the body, and the life everlasting" } },
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '读深一点 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Going deeper · Creation and new creation: from Eden to the New Jerusalem" } },
+  ],
+  'curious/45-early-believers': [
+    { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
+    { id: 'deeper/41-women-in-ministry', reason: { zh: '读深一点 · 女性在教会中的服事：几种看法', en: "Going deeper · Women in church ministry: several views" } },
+    { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
   ],
 };
 
