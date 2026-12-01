@@ -317,6 +317,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/20-when-suffering-comes': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '想查证 · 如果神良善，为什么有苦难', en: "Checking the evidence · If God is good, why is there suffering?" } },
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '读深一点 · 诗篇里的哀歌和约伯记', en: "Going deeper · Laments in the Psalms, and Job" } },
+    { id: 'new/47-hope', reason: { zh: '接着读 · 盼望：灵魂的锚', en: "Next · Hope: an anchor for the soul" } },
   ],
   'new/21-mark-1-who-is-this': [
     { id: 'curious/06-who-is-jesus', reason: { zh: '相关一课 · 耶稣是谁', en: "Related lesson · Who is Jesus?" } },
@@ -1228,6 +1229,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/23-common-words', reason: { zh: '入门 · 十个常听到的词：福音、恩典、罪、信……', en: "First look · Ten words you keep hearing: gospel, grace, sin, faith..." } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '相关一课 · 圣灵：从创造到五旬节', en: "Related lesson · The Holy Spirit: from creation to Pentecost" } },
+  ],
+  'new/47-hope': [
+    { id: 'new/20-when-suffering-comes', reason: { zh: '背景 · 受苦的时候', en: "Background · When suffering comes" } },
+    { id: 'new/14-forgiveness-resurrection-and-life-everlasting', reason: { zh: '相关一课 · 我信罪得赦免，我信身体复活，我信永生', en: "Related lesson · I believe in the forgiveness of sins, the resurrection of the body, and the life everlasting" } },
+    { id: 'deeper/63-creation-and-new-creation', reason: { zh: '读深一点 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Going deeper · Creation and new creation: from Eden to the New Jerusalem" } },
   ],
 };
 
