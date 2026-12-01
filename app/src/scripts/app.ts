@@ -1515,10 +1515,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '相关一课 · 安息日和主日：基督徒怎样守第四条诫命', en: "Related lesson · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
   ],
   'new/55-loneliness': [
-    { id: 'new/49-hospitality', reason: { zh: '接着读 · 接待：打开家门和饭桌', en: "Next · Hospitality: opening your door and your table" } },
     { id: 'new/43-friendship', reason: { zh: '背景 · 朋友：圣经怎样讲友谊', en: "Background · Friends: what the Bible says about friendship" } },
     { id: 'new/29-small-groups', reason: { zh: '动手做 · 小组和团契：在几个人中间成长', en: "Try it · Small groups and fellowship: growing among a few" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
+    { id: 'new/81-far-from-home', reason: { zh: '接着读 · 离家在外：在异乡跟随耶稣', en: "Next · Far from home: following Jesus in a new place" } },
   ],
   'deeper/144-the-church': [
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '读深一点 · 天主教、东正教和新教：三大传统概览', en: "Going deeper · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
@@ -2111,6 +2111,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
     { id: 'curious/31-elijah', reason: { zh: '入门 · 以利亚：迦密山上的火和微小的声音', en: "First look · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'deeper/126-the-mountain-thread', reason: { zh: '相关一课 · 山的主线：从摩利亚山到“一座高大的山”', en: "Related lesson · The mountain thread: from Mount Moriah to “a great and high mountain”" } },
+  ],
+  'new/81-far-from-home': [
+    { id: 'new/49-hospitality', reason: { zh: '接着读 · 接待：打开家门和饭桌', en: "Next · Hospitality: opening your door and your table" } },
+    { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
+    { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 怎样找一间教会，并在那里扎根', en: "Try it · How to find a church and put down roots" } },
+    { id: 'curious/30-daniel', reason: { zh: '入门 · 但以理：在异乡忠心的人', en: "First look · Daniel: faithful in a foreign land" } },
   ],
 };
 
