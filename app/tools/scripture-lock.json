@@ -245,6 +245,22 @@
    "Yahweh appeared to Abram and said, “I will give this land to your offspring.” He built an altar there to Yahweh, who had appeared to him.",
    "耶和华向亚伯兰显现，说：「我要把这地赐给你的后裔。」亚伯兰就在那里为向他显现的耶和华筑了一座坛。"
   ],
+  "Genesis 14:18": [
+   "Melchizedek king of Salem brought out bread and wine. He was priest of God Most High.",
+   "又有撒冷王麦基洗德带着饼和酒出来迎接；他是至高神的祭司。"
+  ],
+  "Genesis 14:19": [
+   "He blessed him, and said, “Blessed be Abram of God Most High, possessor of heaven and earth.",
+   "他为亚伯兰祝福，说：「愿天地的主、至高的神赐福与亚伯兰！"
+  ],
+  "Genesis 14:20": [
+   "Blessed be God Most High, who has delivered your enemies into your hand.” Abram gave him a tenth of all.",
+   "至高的神把敌人交在你手里，是应当称颂的！」亚伯兰就把所得的拿出十分之一来，给麦基洗德。"
+  ],
+  "Genesis 14:23": [
+   "that I will not take a thread nor a sandal strap nor anything that is yours, lest you should say, ‘I have made Abram rich.’",
+   "凡是你的东西，就是一根线、一根鞋带，我都不拿，免得你说：『我使亚伯兰富足！』"
+  ],
   "Genesis 15:5": [
    "Yahweh brought him outside, and said, “Look now toward the sky, and count the stars, if you are able to count them.” He said to Abram, “So your offspring will be.”",
    "于是领他走到外边，说：「你向天观看，数算众星，能数得过来吗？」又对他说：「你的后裔将要如此。」"
@@ -3277,6 +3293,14 @@
    "In return for my love, they are my adversaries; but I am in prayer.",
    "他们与我为敌以报我爱，但我专心祈祷。"
   ],
+  "Psalms 110:1": [
+   "Yahweh says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”",
+   "（大卫的诗。）耶和华对我主说：你坐在我的右边，等我使你仇敌作你的脚凳。"
+  ],
+  "Psalms 110:4": [
+   "Yahweh has sworn, and will not change his mind: “You are a priest forever in the order of Melchizedek.”",
+   "耶和华起了誓，决不后悔，说：你是照着麦基洗德的等次永远为祭司。"
+  ],
   "Psalms 111:10": [
    "The fear of Yahweh is the beginning of wisdom. All those who do his work have a good understanding. His praise endures forever!",
    "敬畏耶和华是智慧的开端；凡遵行他命令的是聪明人。耶和华是永远当赞美的！"
@@ -6112,6 +6136,10 @@
   "Matthew 22:40": [
    "The whole law and the prophets depend on these two commandments.”",
    "这两条诫命是律法和先知一切道理的总纲。」"
+  ],
+  "Matthew 22:45": [
+   "“If then David calls him Lord, how is he his son?”",
+   "大卫既称他为主，他怎么又是大卫的子孙呢？」"
   ],
   "Matthew 23:4": [
    "For they bind heavy burdens that are grievous to be borne, and lay them on men’s shoulders; but they themselves will not lift a finger to help them.",
@@ -11745,9 +11773,41 @@
    "This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil;",
    "我们有这指望，如同灵魂的锚，又坚固又牢靠，且通入幔内。"
   ],
+  "Hebrews 6:20": [
+   "where as a forerunner Jesus entered for us, having become a high priest forever after the order of Melchizedek.",
+   "作先锋的耶稣，既照着麦基洗德的等次成了永远的大祭司，就为我们进入幔内。"
+  ],
+  "Hebrews 7:2": [
+   "to whom also Abraham divided a tenth part of all (being first, by interpretation, “king of righteousness”, and then also “king of Salem”, which means “king of peace”,",
+   "亚伯拉罕也将自己所得来的，取十分之一给他。他头一个名翻出来就是仁义王，他又名撒冷王，就是平安王的意思。"
+  ],
+  "Hebrews 7:3": [
+   "without father, without mother, without genealogy, having neither beginning of days nor end of life, but made like the Son of God), remains a priest continually.",
+   "他无父，无母，无族谱，无生之始，无命之终，乃是与神的儿子相似。"
+  ],
+  "Hebrews 7:4": [
+   "Now consider how great this man was, to whom even Abraham, the patriarch, gave a tenth out of the best plunder.",
+   "你们想一想，先祖亚伯拉罕将自己所掳来上等之物取十分之一给他，这人是何等尊贵呢！"
+  ],
+  "Hebrews 7:11": [
+   "Now if perfection was through the Levitical priesthood (for under it the people have received the law), what further need was there for another priest to arise after the order of Melchizedek, and not be called after the order of Aaron?",
+   "从前百姓在利未人祭司职任以下受律法，倘若借这职任能得完全，又何用另外兴起一位祭司，照麦基洗德的等次，不照亚伦的等次呢？"
+  ],
+  "Hebrews 7:23": [
+   "Many, indeed, have been made priests, because they are hindered from continuing by death.",
+   "那些成为祭司的，数目本来多，是因为有死阻隔，不能长久。"
+  ],
+  "Hebrews 7:24": [
+   "But he, because he lives forever, has his priesthood unchangeable.",
+   "这位既是永远常存的，他祭司的职任就长久不更换。"
+  ],
   "Hebrews 7:25": [
    "Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.",
    "凡靠着他进到神面前的人，他都能拯救到底；因为他是长远活着，替他们祈求。"
+  ],
+  "Hebrews 7:27": [
+   "who doesn’t need, like those high priests, to offer up sacrifices daily, first for his own sins, and then for the sins of the people. For he did this once for all, when he offered up himself.",
+   "他不像那些大祭司，每日必须先为自己的罪，后为百姓的罪献祭；因为他只一次将自己献上，就把这事成全了。"
   ],
   "Hebrews 9:11": [
    "But Christ having come as a high priest of the coming good things, through the greater and more perfect tabernacle, not made with hands, that is to say, not of this creation,",

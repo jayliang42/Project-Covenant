@@ -462,6 +462,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 得救的确据', en: "Related lesson · Assurance of salvation" } },
     { id: 'curious/22-feasts-of-israel', reason: { zh: '相关一课 · 赎罪日和节期', en: "Related lesson · The Day of Atonement and the feasts" } },
     { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
+    { id: 'deeper/186-melchizedek', reason: { zh: '相关一课 · 麦基洗德：从创世记到希伯来书的王和祭司', en: "Related lesson · Melchizedek: the king and priest from Genesis to Hebrews" } },
   ],
   'deeper/29-scripture-inspiration-and-canon': [
     { id: 'seeking/05-manuscripts', reason: { zh: '想查证 · 抄本和文本', en: "Checking the evidence · Manuscripts and the text" } },
@@ -1281,6 +1282,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '相关一课 · 圣灵：从创造到五旬节', en: "Related lesson · The Holy Spirit: from creation to Pentecost" } },
     { id: 'deeper/132-the-tree-thread', reason: { zh: '接着读 · 树的主线：从伊甸园的生命树到新耶路撒冷的生命树', en: "Next · The tree thread" } },
+    { id: 'deeper/186-melchizedek', reason: { zh: '读深一点 · 麦基洗德：从创世记到希伯来书的王和祭司', en: "Going deeper · Melchizedek: the king and priest from Genesis to Hebrews" } },
   ],
   'new/47-hope': [
     { id: 'new/20-when-suffering-comes', reason: { zh: '背景 · 受苦的时候', en: "Background · When suffering comes" } },
@@ -2329,6 +2331,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/04-what-history-can-show', reason: { zh: '背景 · 历史与考古能说明什么、不能说明什么', en: "Background · What history and archaeology can and cannot show" } },
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '接着想 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Thinking further · Did Jesus really rise? How historians look at the evidence" } },
     { id: 'deeper/156-pontius-pilate', reason: { zh: '相关一课 · 本丢·彼拉多：审判耶稣的罗马巡抚', en: "Related lesson · Pontius Pilate: the Roman governor who tried Jesus" } },
+  ],
+  'deeper/186-melchizedek': [
+    { id: 'deeper/130-the-anointed-thread', reason: { zh: '背景 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Background · The anointed thread: priest, king, prophet, and “Christ”" } },
+    { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
   ],
 };
 
