@@ -2475,6 +2475,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
     { id: 'deeper/146-the-city-thread', reason: { zh: '读深一点 · 城的主线：从巴别城到新耶路撒冷', en: "Going deeper · The city thread: from Babel to the New Jerusalem" } },
+    { id: 'deeper/204-the-door-thread', reason: { zh: '读深一点 · 门的主线：从方舟的门到“我站在门外叩门”', en: "Going deeper · The door thread: from the ark's door to “I stand at the door and knock”" } },
   ],
   'seeking/55-did-paul-invent-christianity': [
     { id: 'seeking/45-did-early-christians-worship-jesus', reason: { zh: '背景 · 耶稣是神，是后来才有的说法吗？', en: "Background · Was Jesus' divinity a later idea?" } },
@@ -2552,6 +2553,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
     { id: 'new/71-preparing-for-communion', reason: { zh: '动手做 · 领圣餐以前：怎样预备自己', en: "Try it · Before communion: how to prepare yourself" } },
+    { id: 'deeper/204-the-door-thread', reason: { zh: '接着读 · 门的主线：从方舟的门到“我站在门外叩门”', en: "Next · The door thread: from the ark's door to “I stand at the door and knock”" } },
   ],
   'new/89-growing-old': [
     { id: 'new/58-honouring-parents', reason: { zh: '相关一课 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Related lesson · Honouring parents: respecting and caring for them as an adult" } },
@@ -2581,6 +2583,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
     { id: 'deeper/142-honesty-in-work-and-business', reason: { zh: '相关一课 · 工作和生意中的诚实：公道的天平', en: "Related lesson · Honesty in work and business: just balances" } },
     { id: 'curious/108-joash', reason: { zh: '背景 · 约阿施：在圣殿里长大的王', en: "Background · Joash: the king who grew up in the temple" } },
+  ],
+  'deeper/204-the-door-thread': [
+    { id: 'deeper/196-the-city-gate', reason: { zh: '背景 · 城门：审判、买卖和聚会的地方', en: "Background · The city gate: a place of justice, trade, and gathering" } },
+    { id: 'deeper/100-the-shepherd-thread', reason: { zh: '相关一课 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Related lesson · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
+    { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
   ],
 };
 
