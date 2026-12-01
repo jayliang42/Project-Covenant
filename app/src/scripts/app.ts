@@ -1263,7 +1263,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/20-when-suffering-comes', reason: { zh: '背景 · 受苦的时候', en: "Background · When suffering comes" } },
     { id: 'new/14-forgiveness-resurrection-and-life-everlasting', reason: { zh: '相关一课 · 我信罪得赦免，我信身体复活，我信永生', en: "Related lesson · I believe in the forgiveness of sins, the resurrection of the body, and the life everlasting" } },
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '读深一点 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Going deeper · Creation and new creation: from Eden to the New Jerusalem" } },
-    { id: 'new/50-grief', reason: { zh: '接着读 · 失去亲人的时候', en: "Next · When someone you love dies" } },
+    { id: 'new/65-waiting-on-god', reason: { zh: '接着读 · 等候神：还没有答案的时候', en: "Next · Waiting on God: when the answer has not come" } },
   ],
   'curious/45-early-believers': [
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
@@ -1697,6 +1697,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
+  ],
+  'new/65-waiting-on-god': [
+    { id: 'new/47-hope', reason: { zh: '背景 · 盼望：灵魂的锚', en: "Background · Hope: an anchor for the soul" } },
+    { id: 'new/50-grief', reason: { zh: '接着读 · 失去亲人的时候', en: "Next · When someone you love dies" } },
+    { id: 'new/19-making-decisions', reason: { zh: '相关一课 · 怎样做决定：寻求神的带领', en: "Related lesson · Making decisions: seeking God's leading" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+    { id: 'curious/61-habakkuk', reason: { zh: '相关一课 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Related lesson · Habakkuk: a prophet who complained to God and ended up singing" } },
   ],
 };
 
