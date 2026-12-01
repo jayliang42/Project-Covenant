@@ -343,6 +343,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/17-miracles-of-jesus': [
     { id: 'seeking/08-science-and-faith', reason: { zh: '想查证 · 科学和信仰一定冲突吗', en: "Checking the evidence · Must science and faith conflict?" } },
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 读马可福音前八章', en: "Try it · Read Mark 1–8" } },
+    { id: 'curious/53-i-am-sayings', reason: { zh: '接着读 · 耶稣说“我是……”：约翰福音里的七句话', en: "Next · Jesus said “I am ...”: seven sayings in John's Gospel" } },
   ],
   'curious/18-people-jesus-met': [
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着想 · “信”是什么意思', en: "Thinking further · What it means to believe" } },
@@ -1336,6 +1337,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
     { id: 'new/25-growing-in-character', reason: { zh: '背景 · 品格的成长：圣灵所结的果子', en: "Background · Growing in character: the fruit of the Spirit" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
+  ],
+  'curious/53-i-am-sayings': [
+    { id: 'curious/18-people-jesus-met', reason: { zh: '接着读 · 耶稣遇见的三个人', en: "Next · Three people Jesus met" } },
+    { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
+    { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '相关问题 · 耶稣自己说他是谁？', en: "Related question · Who did Jesus say he was?" } },
+    { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
   ],
 };
 
