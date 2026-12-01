@@ -503,6 +503,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/22-who-did-jesus-say-he-was': [
     { id: 'new/09-one-god-three-persons', reason: { zh: '接着想 · 耶稣是神，神只有一位', en: "Thinking further · Jesus is God, and God is one" } },
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会怎样用信经说明耶稣是谁', en: "Background · How the early creeds stated who Jesus is" } },
+    { id: 'seeking/45-did-early-christians-worship-jesus', reason: { zh: '想查证 · 耶稣是神，是后来才有的说法吗？', en: "Checking the evidence · Was Jesus' divinity a later idea?" } },
   ],
   'new/25-growing-in-character': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 各传统怎样理解成圣', en: "Going deeper · How the traditions understand sanctification" } },
@@ -1718,6 +1719,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '接着读 · 怎样读旧约的叙事和律法', en: "Next · How to read Old Testament narrative and law" } },
     { id: 'curious/46-jeremiah', reason: { zh: '相关一课 · 耶利米：流泪的先知和新约的应许', en: "Related lesson · Jeremiah: the weeping prophet and the promise of a new covenant" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '读深一点 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Going deeper · Original languages and tools" } },
+  ],
+  'seeking/45-did-early-christians-worship-jesus': [
+    { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '背景 · 耶稣自己说他是谁？', en: "Background · Who did Jesus say he was?" } },
+    { id: 'seeking/40-did-constantine-choose-the-bible', reason: { zh: '相关问题 · 新约的书卷是君士坦丁定的吗？', en: "Related question · Did Constantine decide which books are in the New Testament?" } },
+    { id: 'seeking/09-did-jesus-rise', reason: { zh: '接着想 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Thinking further · Did Jesus really rise? How historians look at the evidence" } },
+    { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
+    { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Background · Early Christians in the Roman Empire: persecution, martyrdom, and love of neighbour" } },
   ],
 };
 
