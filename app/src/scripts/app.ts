@@ -1433,10 +1433,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
   ],
   'deeper/139-reading-scripture-aloud': [
-    { id: 'deeper/57-giving-a-short-talk', reason: { zh: '接着读 · 怎样预备一次简短的分享', en: "Next · How to prepare a short talk on a passage" } },
+    { id: 'deeper/57-giving-a-short-talk', reason: { zh: '相关一课 · 怎样预备一次简短的分享', en: "Related lesson · How to prepare a short talk on a passage" } },
     { id: 'deeper/04-leading-a-study', reason: { zh: '相关一课 · 怎样带一次尊重经文、也尊重人的查经', en: "Related lesson · How to lead a Bible study that respects both the text and the people" } },
     { id: 'deeper/110-the-synagogue', reason: { zh: '背景 · 会堂：耶稣和保罗讲道的地方', en: "Background · The synagogue: where Jesus and Paul taught" } },
     { id: 'new/44-listening-to-a-sermon', reason: { zh: '相关一课 · 怎样听讲道', en: "Related lesson · How to listen to a sermon" } },
+    { id: 'deeper/151-walking-with-doubters', reason: { zh: '接着读 · 陪伴有疑问的人', en: "Next · Walking with people who have doubts" } },
   ],
   'curious/56-children-and-the-rich-man': [
     { id: 'curious/36-the-twelve', reason: { zh: '接着读 · 十二使徒：耶稣选了什么样的人', en: "Next · The twelve apostles: the kind of people Jesus chose" } },
@@ -1628,6 +1629,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '读深一点 · 陪伴受苦的人：探访、倾听和关怀', en: "Going deeper · Walking with those who suffer: visiting, listening, and care" } },
+  ],
+  'deeper/151-walking-with-doubters': [
+    { id: 'seeking/01-questions-are-welcome', reason: { zh: '入门 · 圣经欢迎人提问', en: "First look · The Bible welcomes questions" } },
+    { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
+    { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '相关一课 · 陪伴一位初信的人：一对一的门徒训练', en: "Related lesson · Walking with a new believer: one-to-one discipleship" } },
+    { id: 'curious/59-after-the-resurrection', reason: { zh: '背景 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Background · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
   ],
 };
 
