@@ -1543,10 +1543,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/40-did-constantine-choose-the-bible', reason: { zh: '相关问题 · 新约的书卷是君士坦丁定的吗？', en: "Related question · Did Constantine decide which books are in the New Testament?" } },
   ],
   'seeking/42-the-virgin-birth': [
-    { id: 'seeking/35-other-gospels', reason: { zh: '接着想 · 其他的“福音书”呢？多马福音、犹大福音和新约正典', en: "Thinking further · What about the other “gospels”? Thomas, Judas, and the New Testament canon" } },
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '入门 · 耶稣的降生：圣诞节在纪念什么？', en: "First look · The birth of Jesus: what does Christmas remember?" } },
     { id: 'seeking/27-can-miracles-happen', reason: { zh: '相关问题 · 现代人还能相信神迹吗？', en: "Related question · Can a modern person believe in miracles?" } },
     { id: 'deeper/44-mary-across-traditions', reason: { zh: '读深一点 · 马利亚：各传统怎样看耶稣的母亲', en: "Going deeper · Mary: how the traditions see the mother of Jesus" } },
+    { id: 'seeking/49-what-did-jesus-look-like', reason: { zh: '接着想 · 耶稣长什么样？', en: "Thinking further · What did Jesus look like?" } },
   ],
   'new/57-keeping-a-journal': [
     { id: 'new/39-giving-thanks', reason: { zh: '相关一课 · 感恩：不可忘记他的一切恩惠', en: "Related lesson · Giving thanks: do not forget all his benefits" } },
@@ -2026,6 +2026,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/97-guide-numbers', reason: { zh: '读深一点 · 逐卷导读：民数记', en: "Going deeper · Book guide: Numbers" } },
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
     { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '相关一课 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Related lesson · Angels, the devil, and spiritual warfare: what the Bible says" } },
+  ],
+  'seeking/49-what-did-jesus-look-like': [
+    { id: 'seeking/35-other-gospels', reason: { zh: '接着想 · 其他的“福音书”呢？多马福音、犹大福音和新约正典', en: "Thinking further · What about the other “gospels”? Thomas, Judas, and the New Testament canon" } },
+    { id: 'curious/06-who-is-jesus', reason: { zh: '入门 · 耶稣是谁：一个历史人物，还是更多？', en: "First look · Who is Jesus: a historical figure, or more?" } },
+    { id: 'deeper/112-christianity-in-china-before-1807', reason: { zh: '背景 · 福音最早来到中国：从唐朝景教到利玛窦（635–1807）', en: "Background · The gospel's earliest arrivals in China: from the Tang dynasty to Matteo Ricci (635–1807)" } },
+    { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
   ],
 };
 

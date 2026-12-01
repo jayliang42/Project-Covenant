@@ -6,7 +6,7 @@ summary:
   zh: "有人说，耶稣的门徒起初只把他当作老师或先知，过了几百年，教会才说他是神。历史上的证据怎样？本课看新约书信里信徒怎样向耶稣祷告、称他为主，看二世纪初一位罗马官员的记载，也介绍学者们在这个问题上的不同看法。"
   en: "Some say Jesus' followers at first saw him only as a teacher or prophet, and only centuries later did the church call him God. What does the historical evidence show? This lesson looks at how believers in the New Testament letters prayed to Jesus and called him Lord, at a Roman official's report from the early second century, and at the different views scholars hold on this question."
 unit: history
-order: 9
+order: 10
 minutes: 8
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "常常听到一种说法：罗马皇帝君士坦丁在 325 年的尼西亚会议上挑选了圣经的书卷，把不喜欢的删掉了。本课看现存的历史资料怎样说：尼西亚会议讨论了什么，新约的书卷在之前和之后怎样被教会接受，哪些书卷有过争议，以及这个说法是从哪里来的。"
   en: "A common claim is that the Roman emperor Constantine chose the books of the Bible at the Council of Nicaea in 325 and removed the ones he disliked. This lesson looks at what the surviving historical sources say: what the Council of Nicaea discussed, how the New Testament books were received by the church before and after, which books were disputed, and where the claim came from."
 unit: history
-order: 7
+order: 8
 minutes: 7
 status: published
 review: checked
