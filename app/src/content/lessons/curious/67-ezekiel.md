@@ -6,7 +6,7 @@ summary:
   zh: "以西结是一位祭司，和一批犹太人一起被掳到巴比伦。在迦巴鲁河边，他看见了耶和华的荣耀。他说耶和华的荣耀离开了耶路撒冷的圣殿，也说神要亲自寻找他的羊，赐人新心，使枯干的骸骨复活。本课读这卷书里几个有名的异象。"
   en: "Ezekiel was a priest carried off to Babylon with a group of Judeans. By the river Chebar he saw the glory of Yahweh. He spoke of Yahweh's glory leaving the temple in Jerusalem, and also of God himself seeking his sheep, giving people a new heart, and bringing dry bones to life. This lesson reads several well-known visions in this book."
 unit: big-story
-order: 42
+order: 43
 minutes: 7
 status: published
 review: checked

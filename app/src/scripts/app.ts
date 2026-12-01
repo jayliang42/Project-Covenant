@@ -929,6 +929,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/91-guide-kings', reason: { zh: '背景 · 逐卷导读：列王纪', en: "Background · Book guide: Kings" } },
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '接着读 · 逐卷导读：以斯拉记和尼希米记', en: "Next · Book guide: Ezra and Nehemiah" } },
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread" } },
+    { id: 'curious/100-manasseh', reason: { zh: '相关一课 · 玛拿西：最坏的王也能悔改吗？', en: "Related lesson · Manasseh: can even the worst king repent?" } },
   ],
   'deeper/99-the-lamb-thread': [
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '背景 · 出埃及：贯穿全本圣经的救赎图画', en: "Background · The exodus: a picture of redemption" } },
@@ -1767,7 +1768,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳：以色列在等什么？', en: "Background · Kings, prophets, and exile: what was Israel waiting for?" } },
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
-    { id: 'curious/80-zephaniah', reason: { zh: '接着读 · 西番雅：耶和华的大日和因你欢呼的神', en: "Next · Zephaniah: the great day of Yahweh and the God who sings over you" } },
+    { id: 'curious/100-manasseh', reason: { zh: '接着读 · 玛拿西：最坏的王也能悔改吗？', en: "Next · Manasseh: can even the worst king repent?" } },
   ],
   'seeking/46-what-does-born-again-mean': [
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '背景 · “信”是什么意思？', en: "Background · What does it mean to \"believe\"?" } },
@@ -2335,6 +2336,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/186-melchizedek': [
     { id: 'deeper/130-the-anointed-thread', reason: { zh: '背景 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Background · The anointed thread: priest, king, prophet, and “Christ”" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
+  ],
+  'curious/100-manasseh': [
+    { id: 'curious/80-zephaniah', reason: { zh: '接着读 · 西番雅：耶和华的大日和因你欢呼的神', en: "Next · Zephaniah: the great day of Yahweh and the God who sings over you" } },
+    { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
+    { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
   ],
 };
 
