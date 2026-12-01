@@ -936,6 +936,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/03-does-god-exist', reason: { zh: '想查证 · 有神吗？可以从哪里开始想这个问题', en: "Checking the evidence · Does God exist? Where to start thinking about it" } },
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Checking the evidence · Did Jesus really rise? How historians look at the evidence" } },
     { id: 'seeking/13-counting-the-cost', reason: { zh: '相关问题 · 跟随耶稣意味着什么？还没准备好怎么办？', en: "Related question · What does following Jesus involve?" } },
+    { id: 'seeking/33-good-without-god', reason: { zh: '接着想 · 不信神也能做好人吗？', en: "Thinking further · Can people be good without God?" } },
   ],
   'curious/31-elijah': [
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '接着读 · 君王、先知和被掳：以色列在等什么？', en: "Next · Kings, prophets, and exile" } },
@@ -1164,6 +1165,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread" } },
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '相关一课 · 登山宝训：一段一段读马太福音 5–7 章', en: "Related lesson · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
+  ],
+  'seeking/33-good-without-god': [
+    { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典：为什么得救不能靠自己挣？', en: "Thinking further · Grace: why salvation can't be earned" } },
+    { id: 'seeking/03-does-god-exist', reason: { zh: '背景 · 有神吗？可以从哪里开始想这个问题', en: "Background · Does God exist? Where to start thinking about it" } },
+    { id: 'seeking/11-what-is-sin', reason: { zh: '相关问题 · 圣经说的“罪”是什么意思？', en: "Related question · What does the Bible mean by “sin”?" } },
   ],
 };
 
