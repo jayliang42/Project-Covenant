@@ -2011,6 +2011,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/01-covenant-thread', reason: { zh: '背景 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Background · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
     { id: 'new/71-preparing-for-communion', reason: { zh: '动手做 · 领圣餐以前：怎样预备自己', en: "Try it · Before communion: how to prepare yourself" } },
     { id: 'curious/20-the-last-week', reason: { zh: '入门 · 耶稣的最后一周：从进城到空坟墓', en: "First look · The last week of Jesus: from the entry to the empty tomb" } },
+    { id: 'deeper/172-the-vine-thread', reason: { zh: '接着读 · 葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”', en: "Next · The vine thread: from “the song of the vineyard” to “I am the true vine”" } },
   ],
   'deeper/167-irenaeus': [
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '接着读 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Next · Early Christians in the Roman Empire: persecution, martyrdom, and love of neighbour" } },
@@ -2083,6 +2084,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
     { id: 'curious/33-esther', reason: { zh: '入门 · 以斯帖：没有提到神名字的书', en: "First look · Esther: the book that never names God" } },
     { id: 'curious/26-the-promised-land', reason: { zh: '背景 · 进入应许之地：约书亚、士师和路得', en: "Background · Into the promised land: Joshua, the judges, and Ruth" } },
+  ],
+  'deeper/172-the-vine-thread': [
+    { id: 'deeper/166-the-cup-thread', reason: { zh: '相关一课 · 杯的主线：从“福杯满溢”到“新约的杯”', en: "Related lesson · The cup thread: from “my cup runs over” to “the cup of the new covenant”" } },
+    { id: 'curious/53-i-am-sayings', reason: { zh: '入门 · 耶稣说“我是……”：约翰福音里的七句话', en: "First look · Jesus said “I am ...”: seven sayings in John's Gospel" } },
+    { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
+    { id: 'new/25-growing-in-character', reason: { zh: '动手做 · 品格的成长：圣灵所结的果子', en: "Try it · Growing in character: the fruit of the Spirit" } },
   ],
 };
 
