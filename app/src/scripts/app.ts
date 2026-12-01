@@ -1653,10 +1653,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/59-after-the-resurrection', reason: { zh: '背景 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Background · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
   ],
   'curious/62-seven-churches': [
-    { id: 'curious/15-new-heaven-new-earth', reason: { zh: '接着读 · 故事的结局：新天新地', en: "Next · How the story ends: a new heaven and a new earth" } },
     { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: "Going deeper · How to read Revelation" } },
     { id: 'deeper/102-guide-revelation', reason: { zh: '读深一点 · 逐卷导读：启示录', en: "Going deeper · Book guide: Revelation" } },
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 怎样找一间教会，并在那里扎根', en: "Try it · How to find a church and put down roots" } },
+    { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '接着读 · 宝座和羔羊：启示录 4–5 章', en: "Next · The throne and the Lamb: Revelation 4–5" } },
   ],
   'deeper/152-the-wrath-of-god': [
     { id: 'deeper/117-the-names-of-god', reason: { zh: '接着读 · 神的名字：神、耶和华、全能者和阿爸父', en: "Next · The names of God" } },
@@ -1907,6 +1907,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '读深一点 · 属灵恩赐今天还有吗？方言、预言和医病', en: "Going deeper · Are the spiritual gifts still given today? Tongues, prophecy, and healing" } },
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
+  ],
+  'curious/76-the-throne-and-the-lamb': [
+    { id: 'curious/15-new-heaven-new-earth', reason: { zh: '接着读 · 故事的结局：新天新地', en: "Next · How the story ends: a new heaven and a new earth" } },
+    { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: "Going deeper · How to read Revelation" } },
+    { id: 'deeper/99-the-lamb-thread', reason: { zh: '读深一点 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Going deeper · The lamb thread" } },
+    { id: 'new/46-singing-together', reason: { zh: '动手做 · 为什么唱诗：一起歌唱的信仰', en: "Try it · Why we sing: a faith that sings together" } },
+    { id: 'seeking/37-why-does-god-want-worship', reason: { zh: '相关问题 · 神为什么要人敬拜他？', en: "Related question · Why does God want to be worshipped?" } },
   ],
 };
 
