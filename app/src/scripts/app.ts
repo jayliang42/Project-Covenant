@@ -705,6 +705,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办', en: "Related question · When family does not understand" } },
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
     { id: 'new/58-honouring-parents', reason: { zh: '接着读 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Next · Honouring parents: respecting and caring for them as an adult" } },
+    { id: 'curious/107-absalom', reason: { zh: '相关一课 · 押沙龙：大卫家里的伤痛', en: "Related lesson · Absalom: grief in David's household" } },
   ],
   'curious/27-peter': [
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了怎么办', en: "Related lesson · When I fail after coming to faith" } },
@@ -2466,14 +2467,19 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
   ],
   'curious/106-nathan-and-david': [
-    { id: 'curious/42-solomon', reason: { zh: '接着读 · 所罗门：智慧的王和他偏离的心', en: "Next · Solomon: the wise king and his wandering heart" } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
     { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
+    { id: 'curious/107-absalom', reason: { zh: '接着读 · 押沙龙：大卫家里的伤痛', en: "Next · Absalom: grief in David's household" } },
   ],
   'new/88-generations-in-church': [
     { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'new/58-honouring-parents', reason: { zh: '相关一课 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Related lesson · Honouring parents: respecting and caring for them as an adult" } },
+  ],
+  'curious/107-absalom': [
+    { id: 'curious/42-solomon', reason: { zh: '接着读 · 所罗门：智慧的王和他偏离的心', en: "Next · Solomon: the wise king and his wandering heart" } },
+    { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
   ],
 };
 
