@@ -1161,6 +1161,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/125-teaching-children': [
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '相关一课 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Related lesson · Welcoming newcomers: helping first-time visitors feel at home" } },
+    { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '接着读 · 陪伴一位初信的人：一对一的门徒训练', en: "Next · Walking with a new believer: one-to-one discipleship" } },
   ],
   'curious/41-samuel-and-saul': [
     { id: 'curious/21-david-and-the-psalms', reason: { zh: '接着读 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Next · David and the Psalms: a shepherd, a king, and his songs" } },
@@ -1289,6 +1290,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/18-people-jesus-met', reason: { zh: '入门 · 耶稣遇见的三个人', en: "First look · Three people Jesus met" } },
     { id: 'curious/35-stephen-and-philip', reason: { zh: '相关一课 · 司提反和腓利：福音走出耶路撒冷', en: "Related lesson · Stephen and Philip: the gospel moves beyond Jerusalem" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
+  ],
+  'deeper/134-walking-with-a-new-believer': [
+    { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 马可福音（一）：这到底是谁？（1:1–8:26）', en: "Try it · Mark (1): Who then is this? (1:1–8:26)" } },
+    { id: 'deeper/107-welcoming-newcomers', reason: { zh: '相关一课 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Related lesson · Welcoming newcomers: helping first-time visitors feel at home" } },
+    { id: 'curious/45-early-believers', reason: { zh: '背景 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Background · Ordinary people in the early church" } },
   ],
 };
 

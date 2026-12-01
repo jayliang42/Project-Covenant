@@ -1,0 +1,92 @@
+---
+title:
+  zh: "陪伴一位初信的人：一对一的门徒训练"
+  en: "Walking with a new believer: one-to-one discipleship"
+summary:
+  zh: "耶稣吩咐门徒“使万民作我的门徒”。保罗陪伴提摩太，巴拿巴给马可第二次机会，百基拉和亚居拉在家里给亚波罗讲解神的道。本课看圣经里一对一陪伴的例子，介绍陪伴初信者的一些做法，也提醒几条界线，免得陪伴变成控制。"
+  en: "Jesus told his disciples to “make disciples of all nations.” Paul walked with Timothy, Barnabas gave Mark a second chance, and Priscilla and Aquila explained the way of God to Apollos in their home. This lesson looks at biblical examples of one-to-one care, suggests practical ways to walk with a new believer, and sets out some boundaries so that care does not become control."
+unit: leading
+order: 8
+minutes: 7
+status: published
+review: checked
+art: shared-yoke
+scripture:
+  - ref: 提摩太后书 2:2
+    refEn: 2 Timothy 2:2
+    text:
+      zh: "你在许多见证人面前听见我所教训的，也要交托那忠心能教导别人的人。"
+      en: "The things which you have heard from me among many witnesses, commit the same things to faithful men, who will be able to teach others also."
+  - ref: 帖撒罗尼迦前书 2:8
+    refEn: 1 Thessalonians 2:8
+    text:
+      zh: "我们既是这样爱你们，不但愿意将神的福音给你们，连自己的性命也愿意给你们，因你们是我们所疼爱的。"
+      en: "Even so, affectionately longing for you, we were well pleased to impart to you, not the Good News of God only, but also our own souls, because you had become very dear to us."
+reflect:
+  - { zh: "你信主以后，谁陪伴过你？他做的哪一件事对你帮助最大？", en: "After you came to faith, who walked with you? What did they do that helped you most?" }
+  - { zh: "你身边有没有一位刚信主或刚来教会的人，你可以约他一起读经？", en: "Is there someone near you who is new to faith or new to church whom you could invite to read the Bible with you?" }
+check:
+  - q: { zh: "保罗嘱咐提摩太把所听见的交托给什么样的人？", en: "To what kind of people did Paul tell Timothy to entrust what he had heard?" }
+    options:
+      - { zh: "忠心能教导别人的人", en: "Faithful people who will be able to teach others" }
+      - { zh: "只有教会领袖", en: "Only church leaders" }
+      - { zh: "任何有钱的人", en: "Anyone wealthy" }
+    answer: 0
+    explain: { zh: "见提摩太后书 2:2。这里有好几代人：保罗、提摩太、忠心的人、别人。", en: "See 2 Timothy 2:2. Several generations appear here: Paul, Timothy, faithful people, and others." }
+  - q: { zh: "下面哪一项是陪伴初信者时应当避免的？", en: "Which of the following should be avoided when walking with a new believer?" }
+    options:
+      - { zh: "替对方做人生的重大决定，要求对方凡事听从自己", en: "Making major life decisions for them and expecting them to obey you in everything" }
+      - { zh: "一起读经、祷告", en: "Reading the Bible and praying together" }
+      - { zh: "鼓励对方参加教会和小组", en: "Encouraging them to join the church and a small group" }
+    answer: 0
+    explain: { zh: "陪伴的目的是帮助对方跟随基督。保罗说：“你们该效法我，像我效法基督一样”（林前 11:1）。", en: "The aim is to help them follow Christ. Paul says, “Be imitators of me, even as I also am of Christ” (1 Corinthians 11:1)." }
+---
+
+## 使人作门徒 | Making disciples
+
+耶稣复活以后吩咐门徒：“你们要去，使万民作我的门徒……凡我所吩咐你们的，都教训他们遵守，我就常与你们同在，直到世界的末了”（太 28:19-20）。使人作门徒，包括帮助人认识耶稣，也包括陪伴他们学习遵行耶稣的话。<br>
+After his resurrection Jesus told his disciples, “Go and make disciples of all nations ... teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age” (Matthew 28:19-20). Making disciples includes helping people come to know Jesus, and walking with them as they learn to obey his words.
+
+耶稣设立十二个门徒，首先是“要他们常和自己同在”（可 3:14）。门徒训练很大一部分是一起生活。<br>
+Jesus appointed the twelve first of all “that they might be with him” (Mark 3:14). Much of discipleship is sharing life together.
+
+## 圣经里的例子 | Examples in Scripture
+
+- **保罗和提摩太**：保罗说提摩太“待我像儿子待父亲一样”（腓 2:22），又嘱咐他：“你在许多见证人面前听见我所教训的，也要交托那忠心能教导别人的人”（提后 2:2）。<br>
+  **Paul and Timothy**: Paul said Timothy served with him “as a child serves a father” (Philippians 2:22), and told him, “The things which you have heard from me among many witnesses, commit the same things to faithful men, who will be able to teach others also” (2 Timothy 2:2).
+- **巴拿巴和马可**：马可曾经半途离开，保罗不愿再带他，巴拿巴却带着他继续服事（徒 15:37-39）。多年以后，保罗写信说：“你来的时候，要把马可带来，因为他在传道的事上于我有益处”（提后 4:11）。<br>
+  **Barnabas and Mark**: Mark had once turned back, and Paul refused to take him again, but Barnabas took him along (Acts 15:37-39). Years later Paul wrote, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11).
+- **百基拉、亚居拉和亚波罗**：他们听见亚波罗讲道，“就接他来，将神的道给他讲解更加详细”（徒 18:26）。他们私下和他谈。<br>
+  **Priscilla, Aquila, and Apollos**: hearing Apollos preach, “they took him aside, and explained to him the way of God more accurately” (Acts 18:26). They spoke with him privately.
+- **年长的妇女**：保罗嘱咐年长的妇女“用善道教训人，好指教少年妇人”（多 2:3-4）。<br>
+  **Older women**: Paul told older women to be “teachers of that which is good, that they may train the young wives” (Titus 2:3-4).
+
+保罗形容自己对信徒的心：“我们既是这样爱你们，不但愿意将神的福音给你们，连自己的性命也愿意给你们”（帖前 2:8）。<br>
+Paul described his heart for believers: “We were well pleased to impart to you, not the Good News of God only, but also our own souls, because you had become very dear to us” (1 Thessalonians 2:8).
+
+## 一些实际的做法 | Practical steps
+
+- **定期见面**：例如每一两周一次，时间不必太长。<br>
+  **Meet regularly**: for example every week or two, without needing long sessions.
+- **一起读一卷书**：例如马可福音，每次读一段，问：这段讲了什么？告诉我们神是怎样的？我可以怎样回应？“初信”路径里读马可福音的四课可以作为开始。<br>
+  **Read a book together**: for example Mark, a passage at a time, asking: What does it say? What does it show about God? How can I respond? The four lessons reading through Mark are a good starting point.
+- **一起祷告**：为彼此的需要祷告，也教对方怎样开口祷告。<br>
+  **Pray together**: pray for each other's needs, and help them learn to pray aloud.
+- **多听少讲**：问对方的问题和挣扎，不急着给答案。<br>
+  **Listen more than you speak**: ask about their questions and struggles, without rushing to answers.
+- **把对方带进教会**：介绍他认识更多信徒，鼓励他参加小组和聚会。也不要让对方只依靠你一个人。<br>
+  **Bring them into the church**: introduce them to other believers, and encourage them to join a small group and attend services. Do not let them depend on you alone.
+
+## 几条界线 | Some boundaries
+
+- **指向基督，不是指向自己**：保罗说：“你们该效法我，像我效法基督一样”（林前 11:1）。不要替对方做人生的重大决定，也不要要求对方凡事听你的。<br>
+  **Point to Christ, not to yourself**: Paul says, “Be imitators of me, even as I also am of Christ” (1 Corinthians 11:1). Do not make major life decisions for them or expect them to obey you in everything.
+- **尊重隐私**：对方告诉你的事，除非涉及安全问题，不要随便告诉别人。<br>
+  **Respect confidentiality**: do not pass on what they share, unless someone's safety is at risk.
+- **注意场合**：在公开、别人看得见的地方见面，遵守教会在这方面的规定。<br>
+  **Mind the setting**: meet in open, visible places, and follow your church's guidelines.
+- **知道自己的限度**：如果对方面对严重的心理、婚姻或安全问题，请帮助他寻求牧者和专业人员的帮助。<br>
+  **Know your limits**: if they face serious mental-health, marriage, or safety issues, help them seek help from pastors and professionals.
+
+保罗说他传扬基督，“要把各人在基督里完完全全地引到神面前”（西 1:28）。“接待新朋友：让第一次来的人觉得被欢迎”一课讲到怎样接待第一次来教会的人。<br>
+Paul says he proclaims Christ “that we may present every man perfect in Christ Jesus” (Colossians 1:28). The lesson on welcoming newcomers discusses how to receive first-time visitors.
