@@ -1110,8 +1110,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/120-the-apostolic-fathers': [
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Background · The early church and the creeds" } },
-    { id: 'deeper/66-early-christians-under-rome', reason: { zh: '接着读 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Next · Early Christians in the Roman Empire" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week" } },
+    { id: 'deeper/167-irenaeus', reason: { zh: '接着读 · 里昂的爱任纽：《驳异端》、四福音和“同归于一”', en: "Next · Irenaeus of Lyon: Against Heresies, the four Gospels, and “summing up all things”" } },
   ],
   'curious/36-the-twelve': [
     { id: 'curious/27-peter', reason: { zh: '接着读 · 彼得：跌倒又被挽回的门徒', en: "Next · Peter: the disciple who fell and was restored" } },
@@ -2007,6 +2007,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/01-covenant-thread', reason: { zh: '背景 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Background · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
     { id: 'new/71-preparing-for-communion', reason: { zh: '动手做 · 领圣餐以前：怎样预备自己', en: "Try it · Before communion: how to prepare yourself" } },
     { id: 'curious/20-the-last-week', reason: { zh: '入门 · 耶稣的最后一周：从进城到空坟墓', en: "First look · The last week of Jesus: from the entry to the empty tomb" } },
+  ],
+  'deeper/167-irenaeus': [
+    { id: 'deeper/66-early-christians-under-rome', reason: { zh: '接着读 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Next · Early Christians in the Roman Empire: persecution, martyrdom, and love of neighbour" } },
+    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · The generation after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
+    { id: 'seeking/10-four-gospels', reason: { zh: '相关问题 · 为什么有四本福音书？它们说法不一样怎么办？', en: "Related question · Why are there four Gospels? Why four Gospels, and what about the differences?" } },
+    { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
   ],
 };
 

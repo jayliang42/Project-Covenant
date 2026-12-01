@@ -6,7 +6,7 @@ summary:
   zh: "四世纪，在今天土耳其中部的卡帕多西亚，有一家人和他们的朋友影响了整个教会：巴西尔、他的弟弟尼撒的贵格利、他们的朋友拿先斯的贵格利，还有他们的姐姐玛克丽娜。他们帮助教会说明三位一体的信仰，巴西尔还在城外建了收容穷人和病人的地方。本课介绍他们的生平、思想和服事。"
   en: "In the fourth century, in Cappadocia in what is now central Turkey, one family and their friend shaped the whole church: Basil, his younger brother Gregory of Nyssa, their friend Gregory of Nazianzus, and their sister Macrina. They helped the church articulate faith in the Trinity, and Basil built a place outside his city to care for the poor and sick. This lesson introduces their lives, thought, and service."
 unit: church-history
-order: 6
+order: 7
 minutes: 8
 status: published
 review: checked

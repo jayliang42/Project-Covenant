@@ -6,7 +6,7 @@ summary:
   zh: "1525 年 1 月，苏黎世的几个年轻人彼此施洗，因为他们相信洗礼应该给已经认信基督的人。他们被称为“重洗派”，受到天主教和新教两边的逼迫。后来的门诺会、胡特尔派和阿米什人都来自这个传统。本课介绍重洗派的开始、主要信念和受到的逼迫，也介绍各传统对洗礼的不同看法。"
   en: "In January 1525 a few young men in Zurich baptized one another, convinced that baptism belongs to those who have confessed faith in Christ. Called “Anabaptists,” they were persecuted by Catholics and Protestants alike. The later Mennonites, Hutterites, and Amish all come from this tradition. This lesson introduces the Anabaptists' beginnings, main convictions, and persecution, and how different traditions view baptism."
 unit: church-history
-order: 13
+order: 14
 minutes: 8
 status: published
 review: checked

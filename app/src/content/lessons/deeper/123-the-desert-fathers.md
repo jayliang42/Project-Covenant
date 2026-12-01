@@ -6,7 +6,7 @@ summary:
   zh: "3、4 世纪，有一些基督徒离开城市，到埃及的旷野去祷告、劳动、过简朴的生活。安东尼独居旷野几十年，帕科米乌建立了第一批有规章的修道团体，他们的言行被收集成《旷野教父语录》。本课介绍这些人，看他们的生活怎样影响了后来的教会，也介绍不同传统对修道生活的看法。"
   en: "In the third and fourth centuries some Christians left the cities for the Egyptian desert to pray, work, and live simply. Antony lived alone in the desert for decades, Pachomius founded the first organized monastic communities, and their words were gathered into the Sayings of the Desert Fathers. This lesson introduces these figures, looks at how their way of life shaped the later church, and presents how different traditions view monastic life."
 unit: church-history
-order: 5
+order: 6
 minutes: 8
 status: published
 review: checked
