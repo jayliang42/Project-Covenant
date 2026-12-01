@@ -1154,8 +1154,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
-    { id: 'new/55-loneliness', reason: { zh: '接着读 · 孤单的时候', en: "Next · When you feel lonely" } },
     { id: 'curious/72-david-and-jonathan', reason: { zh: '相关一课 · 大卫和约拿单：立约的友谊', en: "Related lesson · David and Jonathan: a covenant friendship" } },
+    { id: 'new/84-betrayed', reason: { zh: '接着读 · 被朋友背叛的时候', en: "Next · When a friend betrays you" } },
   ],
   'deeper/122-the-water-thread': [
     { id: 'curious/22-feasts-of-israel', reason: { zh: '背景 · 圣经里的节期：以色列人一年怎样过', en: "Background · The feasts of the Bible: Israel's year" } },
@@ -2236,6 +2236,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/74-wilderness-years', reason: { zh: '背景 · 旷野四十年：十二个探子和铜蛇', en: "Background · Forty years in the wilderness: twelve spies and a bronze serpent" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
     { id: 'deeper/180-the-inheritance-thread', reason: { zh: '读深一点 · 产业的主线：从应许之地到“存留在天上的基业”', en: "Going deeper · The inheritance thread: from the promised land to “an inheritance reserved in heaven”" } },
+  ],
+  'new/84-betrayed': [
+    { id: 'new/55-loneliness', reason: { zh: '接着读 · 孤单的时候', en: "Next · When you feel lonely" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '动手做 · 饶恕得罪我的人', en: "Try it · Forgiving those who wrong me" } },
+    { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
   ],
 };
 
