@@ -2609,9 +2609,15 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '读深一点 · 怎样读诗篇和智慧书', en: "Going deeper · How to read the Psalms and the wisdom books" } },
   ],
   'deeper/205-psalm-46': [
-    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+    { id: 'deeper/206-psalm-139', reason: { zh: '接着读 · 读诗篇 139 篇：你已经鉴察我，认识我', en: "Next · Reading Psalm 139: you have searched me, and you know me" } },
+  ],
+  'deeper/206-psalm-139': [
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+    { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+    { id: 'seeking/52-imprecatory-psalms', reason: { zh: '难题 · 诗篇里求神报应的祷告，怎么读？', en: "Hard question · How should we read the psalms that call down judgment?" } },
   ],
 };
 
