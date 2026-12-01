@@ -1164,6 +1164,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/28-why-gather-every-week', reason: { zh: '背景 · 为什么每周聚会：主日崇拜里有什么', en: "Background · Why gather every week: what happens in Sunday worship" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
+    { id: 'new/46-singing-together', reason: { zh: '接着读 · 为什么唱诗：一起歌唱的信仰', en: "Next · Why we sing: a faith that sings together" } },
   ],
   'deeper/126-the-mountain-thread': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
@@ -1204,6 +1205,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '接着想 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Thinking further · Hell and judgment: how could a loving God condemn anyone?" } },
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
     { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
+  ],
+  'new/46-singing-together': [
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+    { id: 'new/28-why-gather-every-week', reason: { zh: '背景 · 为什么每周聚会：主日崇拜里有什么', en: "Background · Why gather every week: what happens in Sunday worship" } },
+    { id: 'deeper/49-pietism-and-the-awakenings', reason: { zh: '读深一点 · 敬虔运动和大觉醒：重生、小组和复兴', en: "Going deeper · Pietism and the Great Awakening: new birth, small groups, and revival" } },
   ],
 };
 
