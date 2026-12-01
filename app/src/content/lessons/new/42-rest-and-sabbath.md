@@ -78,8 +78,8 @@ Early believers gathered “on the first day of the week” to break bread (Acts
 - 也有很多基督徒认为，旧约安息日的具体规条已经在基督里成全了，信徒可以自由决定哪一天休息。他们引用保罗的话：“不拘在饮食上，或节期、月朔、安息日都不可让人论断你们。这些原是后事的影儿；那形体却是基督”（西 2:16-17）。<br>
   Many other Christians believe the specific Sabbath rules of the Old Testament are fulfilled in Christ, and believers are free to choose their day of rest. They cite Paul: “Let no one therefore judge you in eating, or in drinking, or with respect to a feast day or a new moon or a Sabbath day, which are a shadow of the things to come; but the body is Christ's” (Colossians 2:16-17).
 
-保罗也说：“有人看这日比那日强；有人看日日都是一样。只是各人心里要意见坚定”（罗 14:5）。不管哪一种看法，大家都同意：神的子民需要有规律地停下来敬拜和休息。希伯来书还说，“必另有一安息日的安息为神的子民存留”（来 4:9），指向将来在神那里完全的安息。<br>
-Paul also wrote, “One man esteems one day as more important. Another esteems every day alike. Let each man be fully assured in his own mind” (Romans 14:5). Whatever the view, all agree that God's people need to stop regularly for worship and rest. Hebrews adds, “There remains therefore a Sabbath rest for the people of God” (Hebrews 4:9), pointing to the full rest still to come with God.
+保罗也说：“有人看这日比那日强；有人看日日都是一样。只是各人心里要意见坚定”（罗 14:5）。不管哪一种看法，大家都同意：神的子民需要有规律地停下来敬拜和休息。希伯来书还说，“必另有一安息日的安息为神的子民存留”（来 4:9），指向将来在神那里完全的安息。“扎根成长”路径里的“安息日和主日”一课更详细地介绍这些看法。<br>
+Paul also wrote, “One man esteems one day as more important. Another esteems every day alike. Let each man be fully assured in his own mind” (Romans 14:5). Whatever the view, all agree that God's people need to stop regularly for worship and rest. Hebrews adds, “There remains therefore a Sabbath rest for the people of God” (Hebrews 4:9), pointing to the full rest still to come with God. The lesson on the Sabbath and the Lord's Day in the Going deeper path covers these views in more detail.
 
 ## 睡觉也是信靠 | Sleep is also trust
 
