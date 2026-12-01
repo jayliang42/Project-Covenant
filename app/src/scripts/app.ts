@@ -301,6 +301,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/07-what-jesus-taught', reason: { zh: '相关一课 · 登山宝训里的财宝和忧虑', en: "Related lesson · Treasure and worry in the Sermon on the Mount" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '接着读 · 恩赐和服事', en: "Next · Gifts and serving" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '相关一课 · 爱邻舍：关心身边有需要的人', en: "Related lesson · Loving your neighbour" } },
+    { id: 'new/45-contentment', reason: { zh: '接着读 · 知足：不再和别人比', en: "Next · Contentment: no longer comparing" } },
   ],
   'new/18-work-and-study': [
     { id: 'new/11-gifts-and-serving', reason: { zh: '相关一课 · 每个人都有用处', en: "Related lesson · Everyone has a part" } },
@@ -1175,6 +1176,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/32-east-and-west', reason: { zh: '接着读 · 东方和西方：1054 年的大分裂', en: "Next · East and West: the great schism of 1054" } },
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '相关一课 · 近代宣教运动：福音怎样传到世界各地', en: "Related lesson · The modern missionary movement: how the gospel reached the world" } },
     { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
+  ],
+  'new/45-contentment': [
+    { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
+    { id: 'new/17-money-and-giving', reason: { zh: '背景 · 金钱和奉献', en: "Background · Money and giving" } },
+    { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
   ],
 };
 

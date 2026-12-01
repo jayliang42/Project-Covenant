@@ -6,7 +6,7 @@ summary:
   zh: "信耶稣以后，人会慢慢改变。圣经说这是圣灵在人里面结果子，也要人自己操练。本课介绍加拉太书 5 章的九种果子，讲成长为什么慢，以及各传统对“今生能成长到什么地步”的不同看法。"
   en: "After coming to faith, a person changes slowly. The Bible calls this the Spirit bearing fruit in a person, and it also calls people to train themselves. This lesson introduces the nine fruits in Galatians 5, explains why growth is slow, and notes how traditions differ on how far a person can grow in this life."
 unit: living
-order: 8
+order: 9
 minutes: 7
 status: published
 review: checked

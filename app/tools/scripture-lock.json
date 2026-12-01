@@ -461,6 +461,10 @@
    "“You shall not give false testimony against your neighbor.",
    "「不可作假见证陷害人。"
   ],
+  "Exodus 20:17": [
+   "“You shall not covet your neighbor’s house. You shall not covet your neighbor’s wife, nor his male servant, nor his female servant, nor his ox, nor his donkey, nor anything that is your neighbor’s.”",
+   "「不可贪恋人的房屋；也不可贪恋人的妻子、仆婢、牛驴，并他一切所有的。」"
+  ],
   "Exodus 24:7": [
    "He took the book of the covenant and read it in the hearing of the people, and they said, “We will do all that Yahweh has said, and be obedient.”",
    "又将约书念给百姓听。他们说：「耶和华所吩咐的，我们都必遵行。」"
@@ -1337,6 +1341,10 @@
    "I will sing to Yahweh, because he has been good to me.",
    "我要向耶和华歌唱，因他用厚恩待我。"
   ],
+  "Psalms 16:6": [
+   "The lines have fallen to me in pleasant places. Yes, I have a good inheritance.",
+   "用绳量给我的地界，坐落在佳美之处；我的产业实在美好。"
+  ],
   "Psalms 19:1": [
    "The heavens declare the glory of God. The expanse shows his handiwork.",
    "（大卫的诗，交与伶长。）诸天述说神的荣耀；穹苍传扬他的手段。"
@@ -1449,9 +1457,25 @@
    "But as for me, my feet were almost gone. My steps had nearly slipped.",
    "至于我，我的脚几乎失闪；我的脚险些滑跌。"
   ],
+  "Psalms 73:3": [
+   "For I was envious of the arrogant, when I saw the prosperity of the wicked.",
+   "我见恶人和狂傲人享平安就心怀不平。"
+  ],
+  "Psalms 73:16": [
+   "When I tried to understand this, it was too painful for me,",
+   "我思索怎能明白这事，眼看实系为难，"
+  ],
   "Psalms 73:17": [
    "until I entered God’s sanctuary, and considered their latter end.",
    "等我进了神的圣所，思想他们的结局。"
+  ],
+  "Psalms 73:25": [
+   "Whom do I have in heaven? There is no one on earth whom I desire besides you.",
+   "除你以外，在天上我有谁呢？除你以外，在地上我也没有所爱慕的。"
+  ],
+  "Psalms 73:26": [
+   "My flesh and my heart fails, but God is the strength of my heart and my portion forever.",
+   "我的肉体和我的心肠衰残；但神是我心里的力量，又是我的福分，直到永远。"
   ],
   "Psalms 78:4": [
    "We will not hide them from their children, telling to the generation to come the praises of Yahweh, his strength, and his wondrous deeds that he has done.",
@@ -1645,6 +1669,10 @@
    "One who walks with wise men grows wise, but a companion of fools suffers harm.",
    "与智慧人同行的，必得智慧；和愚昧人作伴的，必受亏损。"
   ],
+  "Proverbs 14:30": [
+   "The life of the body is a heart at peace, but envy rots the bones.",
+   "心中安静是肉体的生命；嫉妒是骨中的朽烂。"
+  ],
   "Proverbs 15:1": [
    "A gentle answer turns away wrath, but a harsh word stirs up anger.",
    "回答柔和，使怒消退；言语暴戾，触动怒气。"
@@ -1764,6 +1792,10 @@
   "Ecclesiastes 3:11": [
    "He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can’t find out the work that God has done from the beginning even to the end.",
    "神造万物，各按其时成为美好，又将永生（原文是永远）安置在世人心里。然而神从始至终的作为，人不能参透。"
+  ],
+  "Ecclesiastes 4:4": [
+   "Then I saw all the labor and achievement that is the envy of a man’s neighbor. This also is vanity and a striving after wind.",
+   "我又见人为一切的劳碌和各样灵巧的工作就被邻舍嫉妒。这也是虚空，也是捕风。"
   ],
   "Ecclesiastes 4:9": [
    "Two are better than one, because they have a good reward for their labor.",
@@ -5529,6 +5561,10 @@
    "Bear one another’s burdens, and so fulfill the law of Christ.",
    "你们各人的重担要互相担当，如此，就完全了基督的律法。"
   ],
+  "Galatians 6:4": [
+   "But let each man examine his own work, and then he will have reason to boast in himself, and not in someone else.",
+   "各人应当察验自己的行为；这样，他所夸的就专在自己，不在别人了，"
+  ],
   "Galatians 6:10": [
    "So then, as we have opportunity, let’s do what is good toward all men, and especially toward those who are of the household of the faith.",
    "所以，有了机会就当向众人行善，向信徒一家的人更当这样。"
@@ -6256,6 +6292,10 @@
   "Hebrews 13:4": [
    "Let marriage be held in honor among all, and let the bed be undefiled; but God will judge the sexually immoral and adulterers.",
    "婚姻，人人都当尊重，床也不可污秽；因为苟合行淫的人，神必要审判。"
+  ],
+  "Hebrews 13:5": [
+   "Be free from the love of money, content with such things as you have, for he has said, “I will in no way leave you, neither will I in any way forsake you.”",
+   "你们存心不可贪爱钱财，要以自己所有的为足；因为主曾说：「我总不撇下你，也不丢弃你。」"
   ],
   "Hebrews 13:7": [
    "Remember your leaders, men who spoke to you the word of God, and considering the results of their conduct, imitate their faith.",
