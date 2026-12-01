@@ -1485,10 +1485,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/143-creation-and-stewardship', reason: { zh: '接着读 · 受造的世界：管理、看守和顾惜', en: "Next · The created world: rule, keeping, and care" } },
   ],
   'curious/58-paul-to-rome': [
-    { id: 'curious/15-new-heaven-new-earth', reason: { zh: '接着读 · 故事的结局：新天新地', en: "Next · How the story ends: a new heaven and a new earth" } },
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'deeper/138-the-herods', reason: { zh: '相关一课 · 新约里的几个希律', en: "Related lesson · The Herods of the New Testament" } },
     { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
+    { id: 'curious/62-seven-churches', reason: { zh: '接着读 · 启示录里的七封信：写给七个教会', en: "Next · The seven letters of Revelation: to seven churches" } },
   ],
   'deeper/143-creation-and-stewardship': [
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '读深一点 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Going deeper · Creation and new creation: from Eden to the New Jerusalem" } },
@@ -1635,6 +1635,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '相关一课 · 陪伴一位初信的人：一对一的门徒训练', en: "Related lesson · Walking with a new believer: one-to-one discipleship" } },
     { id: 'curious/59-after-the-resurrection', reason: { zh: '背景 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Background · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
+  ],
+  'curious/62-seven-churches': [
+    { id: 'curious/15-new-heaven-new-earth', reason: { zh: '接着读 · 故事的结局：新天新地', en: "Next · How the story ends: a new heaven and a new earth" } },
+    { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: "Going deeper · How to read Revelation" } },
+    { id: 'deeper/102-guide-revelation', reason: { zh: '读深一点 · 逐卷导读：启示录', en: "Going deeper · Book guide: Revelation" } },
+    { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 怎样找一间教会，并在那里扎根', en: "Try it · How to find a church and put down roots" } },
   ],
 };
 
