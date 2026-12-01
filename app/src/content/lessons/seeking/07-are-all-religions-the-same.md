@@ -6,7 +6,7 @@ summary:
   zh: "很多宗教都教人行善。本课看各宗教在哪些地方相近，在哪些问题上回答不同，以及基督教对耶稣的说法为什么让人无法中立。"
   en: "Many religions teach people to do good. This lesson looks at where religions are alike, where they answer the big questions differently, and why the Christian claim about Jesus is hard to stay neutral about."
 unit: big-questions
-order: 4
+order: 5
 minutes: 10
 status: published
 review: checked

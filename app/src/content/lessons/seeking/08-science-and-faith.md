@@ -6,7 +6,7 @@ summary:
   zh: "很多人以为信神就要反对科学。本课看历史上科学家和信仰的关系，基督徒对《创世记》的几种读法，以及科学能回答和不能回答的问题。"
   en: "Many people assume that believing in God means rejecting science. This lesson looks at how scientists have related to faith in history, the ways Christians read Genesis, and the questions science can and cannot answer."
 unit: big-questions
-order: 5
+order: 6
 minutes: 9
 status: published
 review: checked
