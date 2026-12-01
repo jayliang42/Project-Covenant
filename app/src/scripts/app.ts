@@ -1273,6 +1273,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '背景 · 为什么每周聚会：主日崇拜里有什么', en: "Background · Why gather every week: what happens in Sunday worship" } },
     { id: 'deeper/49-pietism-and-the-awakenings', reason: { zh: '读深一点 · 敬虔运动和大觉醒：重生、小组和复兴', en: "Going deeper · Pietism and the Great Awakening: new birth, small groups, and revival" } },
+    { id: 'deeper/195-music-in-the-bible', reason: { zh: '背景 · 圣经里的音乐：琴、鼓、号和歌唱', en: "Background · Music in the Bible: harps, tambourines, trumpets, and song" } },
   ],
   'seeking/35-other-gospels': [
     { id: 'seeking/10-four-gospels', reason: { zh: '背景 · 为什么有四本福音书？它们说法不一样怎么办？', en: "Background · Why four Gospels, and what about the differences?" } },
@@ -2433,9 +2434,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/194-travel-in-the-bible', reason: { zh: '接着读 · 圣经时代怎样出门：结伴步行、驴、车和船', en: "Next · Travel in biblical times: walking together, donkeys, chariots, and ships" } },
   ],
   'deeper/194-travel-in-the-bible': [
-    { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
     { id: 'deeper/149-songs-of-ascents', reason: { zh: '相关一课 · 上行之诗：诗篇 120–134 篇', en: "Related lesson · The Songs of Ascents: Psalms 120–134" } },
     { id: 'curious/58-paul-to-rome', reason: { zh: '相关一课 · 保罗到罗马：风暴、船难和一个敞开的结尾', en: "Related lesson · Paul to Rome: storm, shipwreck, and an open ending" } },
+    { id: 'deeper/195-music-in-the-bible', reason: { zh: '接着读 · 圣经里的音乐：琴、鼓、号和歌唱', en: "Next · Music in the Bible: harps, tambourines, trumpets, and song" } },
+  ],
+  'deeper/195-music-in-the-bible': [
+    { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
+    { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
+    { id: 'curious/21-david-and-the-psalms', reason: { zh: '相关一课 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Related lesson · David and the Psalms: a shepherd, a king, and his songs" } },
   ],
 };
 
