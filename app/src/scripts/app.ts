@@ -1308,6 +1308,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 马可福音（一）：这到底是谁？（1:1–8:26）', en: "Try it · Mark (1): Who then is this? (1:1–8:26)" } },
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '相关一课 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Related lesson · Welcoming newcomers: helping first-time visitors feel at home" } },
     { id: 'curious/45-early-believers', reason: { zh: '背景 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Background · Ordinary people in the early church" } },
+    { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '接着读 · 在聚会中读经：怎样把圣经念给大家听', en: "Next · Reading Scripture aloud: how to read the Bible to a gathering" } },
   ],
   'curious/51-elisha-and-naaman': [
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '接着读 · 君王、先知和被掳：以色列在等什么？', en: "Next · Kings, prophets, and exile: what was Israel waiting for?" } },
@@ -1417,6 +1418,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/06-when-i-fail', reason: { zh: '动手做 · 信主以后又犯错了，怎么办？', en: "Try it · What if I fail after coming to faith?" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '接着想 · “悔改”是什么意思？', en: "Thinking further · What does “repent” mean?" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
+  ],
+  'deeper/139-reading-scripture-aloud': [
+    { id: 'deeper/57-giving-a-short-talk', reason: { zh: '接着读 · 怎样预备一次简短的分享', en: "Next · How to prepare a short talk on a passage" } },
+    { id: 'deeper/04-leading-a-study', reason: { zh: '相关一课 · 怎样带一次尊重经文、也尊重人的查经', en: "Related lesson · How to lead a Bible study that respects both the text and the people" } },
+    { id: 'deeper/110-the-synagogue', reason: { zh: '背景 · 会堂：耶稣和保罗讲道的地方', en: "Background · The synagogue: where Jesus and Paul taught" } },
+    { id: 'new/44-listening-to-a-sermon', reason: { zh: '相关一课 · 怎样听讲道', en: "Related lesson · How to listen to a sermon" } },
   ],
 };
 
