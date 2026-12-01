@@ -1903,6 +1903,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '相关一课 · 出埃及：贯穿全本圣经的救赎图画', en: "Related lesson · The exodus: a picture of redemption across the whole Bible" } },
     { id: 'curious/39-jacob', reason: { zh: '入门 · 雅各：抓住脚跟的人，后来叫以色列', en: "First look · Jacob: the heel-grabber who became Israel" } },
+    { id: 'deeper/166-the-cup-thread', reason: { zh: '接着读 · 杯的主线：从“福杯满溢”到“新约的杯”', en: "Next · The cup thread: from “my cup runs over” to “the cup of the new covenant”" } },
   ],
   'new/72-when-you-are-ill': [
     { id: 'new/47-hope', reason: { zh: '接着读 · 盼望：灵魂的锚', en: "Next · Hope: an anchor for the soul" } },
@@ -2000,6 +2001,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '读深一点 · 洗礼和圣餐：各传统的理解', en: "Going deeper · Baptism and the Lord's Supper across the traditions" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
+  ],
+  'deeper/166-the-cup-thread': [
+    { id: 'deeper/118-the-bread-thread', reason: { zh: '相关一课 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Related lesson · The bread thread: from manna in the wilderness to “the bread of life”" } },
+    { id: 'deeper/01-covenant-thread', reason: { zh: '背景 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Background · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
+    { id: 'new/71-preparing-for-communion', reason: { zh: '动手做 · 领圣餐以前：怎样预备自己', en: "Try it · Before communion: how to prepare yourself" } },
+    { id: 'curious/20-the-last-week', reason: { zh: '入门 · 耶稣的最后一周：从进城到空坟墓', en: "First look · The last week of Jesus: from the entry to the empty tomb" } },
   ],
 };
 

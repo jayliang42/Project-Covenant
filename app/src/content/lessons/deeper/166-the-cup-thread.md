@@ -1,0 +1,83 @@
+---
+title:
+  zh: "杯的主线：从“福杯满溢”到“新约的杯”"
+  en: "The cup thread: from “my cup runs over” to “the cup of the new covenant”"
+summary:
+  zh: "圣经里的“杯”常常代表人从神手里领受的那一份：有“福杯满溢”和“救恩的杯”，也有先知说的“忿怒之杯”。耶稣在客西马尼园求父将“这杯”撤去，被捉拿的时候又说：“我父所给我的那杯，我岂可不喝呢？”在最后的晚餐，他拿起杯来，说这是“用我血所立的新约”。本课沿着这条线读，看审判的杯怎样变成恩典的杯。"
+  en: "In Scripture the “cup” often stands for the portion a person receives from God's hand: “my cup runs over” and “the cup of salvation,” and also the prophets' “cup of his wrath.” In Gethsemane Jesus asked the Father to remove “this cup,” and at his arrest he said, “The cup which the Father has given me, shall I not surely drink it?” At the Last Supper he took the cup and called it “the new covenant in my blood.” This lesson follows this thread and sees how the cup of judgment becomes a cup of grace."
+unit: whole-bible
+order: 26
+minutes: 8
+status: published
+review: checked
+art: bread-cup
+scripture:
+  - ref: 诗篇 23:5
+    refEn: Psalm 23:5
+    text:
+      zh: "在我敌人面前，你为我摆设筵席；你用油膏了我的头，使我的福杯满溢。"
+      en: "You prepare a table before me in the presence of my enemies. You anoint my head with oil. My cup runs over."
+  - ref: 路加福音 22:20
+    refEn: Luke 22:20
+    text:
+      zh: "饭后也照样拿起杯来，说：“这杯是用我血所立的新约，是为你们流出来的。"
+      en: "Likewise, he took the cup after supper, saying, “This cup is the new covenant in my blood, which is poured out for you."
+reflect:
+  - { zh: "诗篇说“我的福杯满溢”。今天你可以为哪些具体的恩典感谢神？", en: "A psalm says, “My cup runs over.” What specific gifts can you thank God for today?" }
+  - { zh: "耶稣喝了父给他的杯。下一次领圣餐举起杯的时候，你想记念什么？", en: "Jesus drank the cup the Father gave him. The next time you take the cup at communion, what do you want to remember?" }
+check:
+  - q: { zh: "以赛亚书 51 章说，神要从他百姓手中接过什么？", en: "According to Isaiah 51, what does God take out of his people's hand?" }
+    options:
+      - { zh: "那使人东倒西歪的杯", en: "The cup of staggering" }
+      - { zh: "他们的房屋", en: "Their houses" }
+      - { zh: "他们的律法书", en: "Their book of the law" }
+    answer: 0
+    explain: { zh: "见以赛亚书 51:17-22。", en: "See Isaiah 51:17-22." }
+  - q: { zh: "在最后的晚餐，耶稣说这杯是什么？", en: "At the Last Supper, what did Jesus say the cup was?" }
+    options:
+      - { zh: "用他的血所立的新约", en: "The new covenant in his blood" }
+      - { zh: "一杯普通的酒", en: "An ordinary cup of wine" }
+      - { zh: "忿怒的杯", en: "The cup of wrath" }
+    answer: 0
+    explain: { zh: "见路加福音 22:20 和哥林多前书 11:25。", en: "See Luke 22:20 and 1 Corinthians 11:25." }
+---
+
+## 杯中的分 | The cup as a portion
+
+“耶和华是我的产业，是我杯中的分；我所得的，你为我持守”（诗 16:5）。在这些诗篇里，杯代表神分给人的那一份。“在我敌人面前，你为我摆设筵席；你用油膏了我的头，使我的福杯满溢”（诗 23:5）。另一篇诗篇说：“我要举起救恩的杯，称扬耶和华的名”（诗 116:13）。<br>
+“Yahweh assigned my portion and my cup. You made my lot secure” (Psalm 16:5). In these psalms the cup stands for what God gives a person. “You prepare a table before me in the presence of my enemies. You anoint my head with oil. My cup runs over” (Psalm 23:5). Another psalm says, “I will take the cup of salvation, and call on Yahweh's name” (Psalm 116:13).
+
+杯也出现在宫廷里。约瑟在监里遇到法老的酒政，酒政说：“法老的杯在我手中”（创 40:11）。尼希米说：“我是作王酒政的”（尼 1:11）。<br>
+Cups also appear at royal courts. In prison Joseph met Pharaoh's cupbearer, who said, “Pharaoh's cup was in my hand” (Genesis 40:11). Nehemiah says, “Now I was cup bearer to the king” (Nehemiah 1:11).
+
+## 忿怒的杯 | The cup of wrath
+
+杯也可以盛着审判。“耶和华手里有杯，其中的酒起沫……地上的恶人必都喝这酒的渣滓，而且喝尽”（诗 75:8）。神对耶利米说：“你从我手中接这杯忿怒的酒，使我所差遣你去的各国的民喝”（耶 25:15）。哈巴谷说：“耶和华右手的杯必传到你那里”（哈 2:16）。<br>
+The cup could also hold judgment. “For in Yahweh's hand there is a cup, full of foaming wine ... the wicked of the earth drink and drink it to its very dregs” (Psalm 75:8). God told Jeremiah, “Take this cup of the wine of wrath from my hand, and cause all the nations to whom I send you to drink it” (Jeremiah 25:15). Habakkuk says, “The cup of Yahweh's right hand will come around to you” (Habakkuk 2:16).
+
+耶路撒冷自己也喝过这杯：“你从耶和华手中喝了他忿怒之杯，喝了那使人东倒西歪的爵，以致喝尽”（赛 51:17）。先知接着说：“看哪，我已将那使人东倒西歪的杯，就是我忿怒的爵，从你手中接过来；你必不致再喝”（赛 51:22）。神从百姓手中接过了那杯。这就留下一个问题：那杯到哪里去了？<br>
+Jerusalem itself had drunk this cup: “you who have drunk from Yahweh's hand the cup of his wrath. You have drunken the bowl of the cup of staggering, and drained it” (Isaiah 51:17). The prophet goes on: “Behold, I have taken out of your hand the cup of staggering, even the bowl of the cup of my wrath. You will not drink it any more” (Isaiah 51:22). God took the cup out of his people's hand. That leaves a question: where did the cup go?
+
+## 耶稣要喝的杯 | The cup Jesus would drink
+
+雅各和约翰求将来坐在耶稣左右，耶稣说：“你们不知道所求的是什么，我所喝的杯，你们能喝吗？我所受的洗，你们能受吗？”（可 10:38）。在客西马尼园，他祷告说：“阿爸！父啊！在你凡事都能；求你将这杯撤去”（可 14:36）。接着，他把自己的意思交给了父。<br>
+When James and John asked to sit at his right and left, Jesus said, “You don't know what you are asking. Are you able to drink the cup that I drink, and to be baptized with the baptism that I am baptized with?” (Mark 10:38). In Gethsemane he prayed, “Abba, Father, all things are possible to you. Please remove this cup from me” (Mark 14:36). Then he yielded his own will to the Father's.
+
+兵丁来捉拿他，彼得拔刀，耶稣说：“收刀入鞘吧，我父所给我的那杯，我岂可不喝呢？”（约 18:11）。按照先知书里杯的用法，这杯让人想到神的审判。彼得后来写道，基督“被挂在木头上，亲身担当了我们的罪”（彼前 2:24）。<br>
+When soldiers came to arrest him and Peter drew a sword, Jesus said, “Put the sword into its sheath. The cup which the Father has given me, shall I not surely drink it?” (John 18:11). Read alongside the prophets, this cup recalls God's judgment. Peter later wrote that Christ “bore our sins in his body on the tree” (1 Peter 2:24).
+
+## 新约的杯 | The cup of the new covenant
+
+耶利米曾传神的话：“日子将到，我要与以色列家和犹大家另立新约”（耶 31:31）。在最后的晚餐，耶稣饭后拿起杯来，说：“这杯是用我血所立的新约，是为你们流出来的”（路 22:20）。马可记载，“他们都喝了”（可 14:23）。耶稣又说：“从今以后，我不再喝这葡萄汁，直到我在我父的国里同你们喝新的那日子”（太 26:29）。<br>
+Jeremiah had brought God's word: “Behold, the days come ... that I will make a new covenant with the house of Israel, and with the house of Judah” (Jeremiah 31:31). At the Last Supper Jesus took the cup after the meal and said, “This cup is the new covenant in my blood, which is poured out for you” (Luke 22:20). Mark records, “They all drank of it” (Mark 14:23). Jesus also said, “I will not drink of this fruit of the vine from now on, until that day when I drink it anew with you in my Father's Kingdom” (Matthew 26:29).
+
+保罗称这杯为“祝福的杯”：“我们所祝福的杯，岂不是同领基督的血吗？”（林前 10:16）。“你们每逢吃这饼，喝这杯，是表明主的死，直等到他来”（林前 11:26）。耶稣喝了忿怒的杯，门徒领受的是祝福的杯。<br>
+Paul calls it the cup of blessing: “The cup of blessing which we bless, isn't it a sharing of the blood of Christ?” (1 Corinthians 10:16). “For as often as you eat this bread and drink this cup, you proclaim the Lord's death until he comes” (1 Corinthians 11:26). Jesus drank the cup of wrath, and his disciples receive the cup of blessing.
+
+## 一杯凉水 | A cup of cold water
+
+耶稣说：“无论何人，因为门徒的名，只把一杯凉水给这小子里的一个喝，我实在告诉你们，这人不能不得赏赐”（太 10:42）。领受了恩典之杯的人，也可以把一杯水递给身边的人。<br>
+Jesus said, “Whoever gives one of these little ones just a cup of cold water to drink in the name of a disciple, most certainly I tell you he will in no way lose his reward” (Matthew 10:42). Those who have received the cup of grace can also hand a cup of water to the people around them.
+
+“饼的主线”一课和这一课可以对照着读，“圣约主线”一课讲新约的应许，“领圣餐以前：怎样预备自己”一课谈到怎样领这杯。<br>
+The lesson on the bread thread pairs with this one, the covenant thread lesson covers the promise of the new covenant, and the lesson on preparing for communion discusses how to receive this cup.
