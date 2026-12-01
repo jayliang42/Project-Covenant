@@ -57,10 +57,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/04-what-history-can-show': [
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 第二圣殿时期和罗马帝国', en: 'Background · The Second Temple period and the Roman Empire' } },
     { id: 'seeking/05-manuscripts', reason: { zh: '想查证 · 抄本有没有被改过', en: 'Checking the evidence · Were the manuscripts changed?' } },
+    { id: 'seeking/53-did-jesus-exist', reason: { zh: '想查证 · 耶稣在历史上真的存在过吗？', en: "Checking the evidence · Did Jesus exist in history?" } },
   ],
   'seeking/05-manuscripts': [
     { id: 'curious/03-how-the-bible-came-to-us', reason: { zh: '概览 · 正典的形成和现代译本', en: 'Overview · How the canon formed, and modern translations' } },
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着读 · “信”是什么意思', en: 'Next · What it means to believe' } },
+    { id: 'seeking/53-did-jesus-exist', reason: { zh: '相关问题 · 耶稣在历史上真的存在过吗？', en: "Related question · Did Jesus exist in history?" } },
   ],
   'seeking/06-what-it-means-to-believe': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 怎样开始每天读圣经', en: 'Try it · How to start reading daily' } },
@@ -2322,6 +2324,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/173-john-sung', reason: { zh: '接着读 · 宋尚节：一位布道家的十七年', en: "Next · John Sung: an evangelist's seventeen years" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
     { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
+  ],
+  'seeking/53-did-jesus-exist': [
+    { id: 'seeking/04-what-history-can-show', reason: { zh: '背景 · 历史与考古能说明什么、不能说明什么', en: "Background · What history and archaeology can and cannot show" } },
+    { id: 'seeking/09-did-jesus-rise', reason: { zh: '接着想 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Thinking further · Did Jesus really rise? How historians look at the evidence" } },
+    { id: 'deeper/156-pontius-pilate', reason: { zh: '相关一课 · 本丢·彼拉多：审判耶稣的罗马巡抚', en: "Related lesson · Pontius Pilate: the Roman governor who tried Jesus" } },
   ],
 };
 
