@@ -31,7 +31,7 @@ units:
     summary: { zh: 三大传统概览、圣经的权威和正典、基督再来、洗礼和圣餐、属灵恩赐、女性的服事、教会治理、马利亚、圣徒和圣像、认罪, en: "An overview of the three traditions, Scripture's authority and canon, Christ's return, baptism and the Lord's Supper, spiritual gifts, women in ministry, church government, Mary, saints and icons, confession" }
   - id: ethics
     title: { zh: 基督徒的伦理, en: Christian ethics }
-    summary: { zh: 婚姻、离婚和再婚；性伦理；安息日和主日；战争与和平；成功神学；喝酒；说话的伦理；工作和生意中的诚实；受造世界的管理, en: "Marriage, divorce, and remarriage; sexual ethics; the Sabbath and the Lord's Day; war and peace; the prosperity gospel; alcohol; the ethics of speech; honesty in work and business; care for creation" }
+    summary: { zh: 婚姻、离婚和再婚；性伦理；安息日和主日；战争与和平；成功神学；喝酒；说话的伦理；工作和生意中的诚实；誓言和守信；受造世界的管理, en: "Marriage, divorce, and remarriage; sexual ethics; the Sabbath and the Lord's Day; war and peace; the prosperity gospel; alcohol; the ethics of speech; honesty in work and business; oaths and keeping your word; care for creation" }
   - id: leading
     title: { zh: 带领他人, en: Leading others }
     summary: { zh: 带查经、向耶稣学问问题、处理小组难处、陪伴受苦的人、预备分享、带领祷告、接待新朋友、带孩子认识圣经、一对一陪伴初信的人、在聚会中读经、陪伴有疑问的人, en: "Leading studies, learning to ask questions from Jesus, handling hard moments, caring for those who suffer, preparing a talk, leading prayer, welcoming newcomers, teaching children, walking one-to-one with new believers, reading Scripture aloud, and walking with people who have doubts" }

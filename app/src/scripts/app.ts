@@ -1490,7 +1490,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关一课 · 成功神学：信心会带来健康和财富吗？', en: "Related lesson · The prosperity gospel: does faith bring health and wealth?" } },
     { id: 'deeper/116-weights-and-measures', reason: { zh: '背景 · 圣经里的长度和容量：肘、里和伊法', en: "Background · Measures in the Bible: cubits, stadia, and ephahs" } },
-    { id: 'deeper/143-creation-and-stewardship', reason: { zh: '接着读 · 受造的世界：管理、看守和顾惜', en: "Next · The created world: rule, keeping, and care" } },
+    { id: 'deeper/158-keeping-your-word', reason: { zh: '接着读 · 说话算话：誓言、承诺和守信', en: "Next · Keeping your word: oaths, promises, and faithfulness" } },
   ],
   'curious/58-paul-to-rome': [
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
@@ -1774,6 +1774,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/39-giving-thanks', reason: { zh: '相关一课 · 感恩：不可忘记他的一切恩惠', en: "Related lesson · Giving thanks: do not forget all his benefits" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
     { id: 'deeper/147-confession-across-traditions', reason: { zh: '读深一点 · 认罪：各传统怎样做', en: "Going deeper · Confession: how the traditions practise it" } },
+  ],
+  'deeper/158-keeping-your-word': [
+    { id: 'deeper/143-creation-and-stewardship', reason: { zh: '接着读 · 受造的世界：管理、看守和顾惜', en: "Next · The created world: rule, keeping, and care" } },
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '背景 · 说话的伦理：诚实、传闲话和舌头', en: "Background · The ethics of speech: truthfulness, gossip, and the tongue" } },
+    { id: 'curious/34-sermon-on-the-mount', reason: { zh: '入门 · 登山宝训：一段一段读马太福音 5–7 章', en: "First look · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
+    { id: 'deeper/131-the-anabaptists', reason: { zh: '相关一课 · 重洗派：宗教改革里的另一支', en: "Related lesson · The Anabaptists: another branch of the Reformation" } },
   ],
 };
 
