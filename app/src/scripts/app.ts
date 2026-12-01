@@ -314,6 +314,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 主祷文里的“免我们的债”', en: "Related lesson · “Forgive us our debts” in the Lord's Prayer" } },
     { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '读深一点 · 小组里遇到难处', en: "Going deeper · Handling hard moments in a small group" } },
     { id: 'new/77-making-amends', reason: { zh: '接着读 · 我得罪了别人：认错、道歉和弥补', en: "Next · When I have wronged someone: admitting it, apologising, and making amends" } },
+    { id: 'curious/112-two-parables-of-grace', reason: { zh: '相关一课 · 葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻', en: "Related lesson · The vineyard workers and the unforgiving servant: two parables of grace" } },
   ],
   'new/17-money-and-giving': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '相关一课 · 登山宝训里的财宝和忧虑', en: "Related lesson · Treasure and worry in the Sermon on the Mount" } },
@@ -371,7 +372,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/19-the-lost-son': [
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 为什么得救不能靠自己挣', en: "Thinking further · Why salvation can't be earned" } },
     { id: 'seeking/11-what-is-sin', reason: { zh: '接着想 · 圣经说的“罪”', en: "Thinking further · What the Bible means by sin" } },
-    { id: 'curious/85-parables-of-prayer', reason: { zh: '接着读 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Next · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
+    { id: 'curious/112-two-parables-of-grace', reason: { zh: '接着读 · 葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻', en: "Next · The vineyard workers and the unforgiving servant: two parables of grace" } },
   ],
   'curious/20-the-last-week': [
     { id: 'new/23-mark-3-jerusalem', reason: { zh: '动手做 · 读马可福音 11–13 章', en: "Try it · Read Mark 11–13" } },
@@ -2588,6 +2589,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/196-the-city-gate', reason: { zh: '背景 · 城门：审判、买卖和聚会的地方', en: "Background · The city gate: a place of justice, trade, and gathering" } },
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '相关一课 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Related lesson · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
+  ],
+  'curious/112-two-parables-of-grace': [
+    { id: 'curious/85-parables-of-prayer', reason: { zh: '接着读 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Next · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
+    { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
   ],
 };
 
