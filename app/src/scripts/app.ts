@@ -1783,10 +1783,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/147-confession-across-traditions', reason: { zh: '读深一点 · 认罪：各传统怎样做', en: "Going deeper · Confession: how the traditions practise it" } },
   ],
   'deeper/158-keeping-your-word': [
-    { id: 'deeper/143-creation-and-stewardship', reason: { zh: '接着读 · 受造的世界：管理、看守和顾惜', en: "Next · The created world: rule, keeping, and care" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '背景 · 说话的伦理：诚实、传闲话和舌头', en: "Background · The ethics of speech: truthfulness, gossip, and the tongue" } },
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '入门 · 登山宝训：一段一段读马太福音 5–7 章', en: "First look · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
     { id: 'deeper/131-the-anabaptists', reason: { zh: '相关一课 · 重洗派：宗教改革里的另一支', en: "Related lesson · The Anabaptists: another branch of the Reformation" } },
+    { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '接着读 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Next · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
   ],
   'curious/70-parables-of-the-kingdom': [
     { id: 'curious/19-the-lost-son', reason: { zh: '接着读 · 浪子的比喻：一位父亲和两个儿子', en: "Next · The parable of the lost son: a father and two sons" } },
@@ -1914,6 +1914,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '读深一点 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Going deeper · The lamb thread" } },
     { id: 'new/46-singing-together', reason: { zh: '动手做 · 为什么唱诗：一起歌唱的信仰', en: "Try it · Why we sing: a faith that sings together" } },
     { id: 'seeking/37-why-does-god-want-worship', reason: { zh: '相关问题 · 神为什么要人敬拜他？', en: "Related question · Why does God want to be worshipped?" } },
+  ],
+  'deeper/164-the-poor-and-the-stranger': [
+    { id: 'deeper/143-creation-and-stewardship', reason: { zh: '接着读 · 受造的世界：管理、看守和顾惜', en: "Next · The created world: rule, keeping, and care" } },
+    { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
+    { id: 'curious/38-ruth', reason: { zh: '入门 · 路得：外族寡妇和大卫的家谱', en: "First look · Ruth: a foreign widow in David's family tree" } },
+    { id: 'curious/64-amos-and-micah', reason: { zh: '相关一课 · 阿摩司和弥迦：神向你所要的是什么', en: "Related lesson · Amos and Micah: what God requires of you" } },
+    { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
   ],
 };
 
