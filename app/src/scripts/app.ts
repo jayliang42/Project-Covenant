@@ -1128,6 +1128,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
+    { id: 'new/49-hospitality', reason: { zh: '接着读 · 接待：打开家门和饭桌', en: "Next · Hospitality: opening your door and your table" } },
   ],
   'deeper/122-the-water-thread': [
     { id: 'curious/22-feasts-of-israel', reason: { zh: '背景 · 圣经里的节期：以色列人一年怎样过', en: "Background · The feasts of the Bible: Israel's year" } },
@@ -1312,6 +1313,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '接着想 · 教会做过很多错事，基督教还可信吗？', en: "Thinking further · The church has done great wrong. Can Christianity still be believed?" } },
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '读深一点 · 怎样读旧约的叙事和律法', en: "Going deeper · How to read Old Testament narrative and law" } },
     { id: 'curious/45-early-believers', reason: { zh: '相关一课 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Related lesson · Ordinary people in the early church" } },
+  ],
+  'new/49-hospitality': [
+    { id: 'new/34-loving-your-neighbour', reason: { zh: '接着读 · 爱邻舍：关心身边有需要的人', en: "Next · Loving your neighbour: caring for people in need around you" } },
+    { id: 'deeper/107-welcoming-newcomers', reason: { zh: '读深一点 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Going deeper · Welcoming newcomers: helping first-time visitors feel at home" } },
+    { id: 'new/43-friendship', reason: { zh: '相关一课 · 朋友：圣经怎样讲友谊', en: "Related lesson · Friends: what the Bible says about friendship" } },
   ],
 };
 
