@@ -606,6 +606,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '读深一点 · 怎样读旧约的叙事', en: "Going deeper · How to read Old Testament narrative" } },
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
     { id: 'deeper/92-guide-joshua-judges', reason: { zh: '读深一点 · 逐卷导读：约书亚记和士师记', en: "Going deeper · Book guide: Joshua and Judges" } },
+    { id: 'curious/38-ruth', reason: { zh: '接着读 · 路得：外族寡妇和大卫的家谱', en: "Next · Ruth: a foreign widow in David's family tree" } },
   ],
   'deeper/59-the-exodus-theme': [
     { id: 'curious/10-out-of-egypt', reason: { zh: '入门 · 出埃及的故事', en: "First look · The story of the exodus" } },
@@ -810,6 +811,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/26-the-promised-land', reason: { zh: '入门 · 进入应许之地：约书亚、士师和路得', en: "First look · Into the promised land: Joshua, the judges, and Ruth" } },
     { id: 'curious/22-feasts-of-israel', reason: { zh: '背景 · 圣经里的节期：以色列人一年怎样过', en: "Background · The feasts of the Bible: Israel's year" } },
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '相关一课 · 逐卷导读：以斯拉记和尼希米记', en: "Related lesson · Book guide: Ezra and Nehemiah" } },
+    { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
   ],
   'deeper/87-guide-song-of-songs': [
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
@@ -1070,6 +1072,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/37-john-the-baptist': [
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
+  ],
+  'curious/38-ruth': [
+    { id: 'curious/21-david-and-the-psalms', reason: { zh: '接着读 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Next · David and the Psalms: a shepherd, a king, and his songs" } },
+    { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
   ],
 };
 
