@@ -1405,10 +1405,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/43-abraham-and-isaac', reason: { zh: '接着想 · 神为什么叫亚伯拉罕献以撒？', en: "Thinking further · Why did God tell Abraham to offer Isaac?" } },
   ],
   'curious/55-barnabas': [
-    { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church" } },
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
+    { id: 'curious/66-timothy', reason: { zh: '接着读 · 提摩太：年轻的同工', en: "Next · Timothy: a young co-worker" } },
   ],
   'deeper/137-adoption': [
     { id: 'deeper/121-providence', reason: { zh: '接着读 · 神的护理：神怎样托住并引导万事', en: "Next · Providence: how God upholds and guides all things" } },
@@ -1704,6 +1704,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/19-making-decisions', reason: { zh: '相关一课 · 怎样做决定：寻求神的带领', en: "Related lesson · Making decisions: seeking God's leading" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'curious/61-habakkuk', reason: { zh: '相关一课 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Related lesson · Habakkuk: a prophet who complained to God and ended up singing" } },
+  ],
+  'curious/66-timothy': [
+    { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
+    { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church" } },
+    { id: 'deeper/84-guide-pastoral-epistles', reason: { zh: '读深一点 · 逐卷导读：提摩太前后书和提多书', en: "Going deeper · Book guide: 1 and 2 Timothy and Titus" } },
+    { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
+    { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
   ],
 };
 
