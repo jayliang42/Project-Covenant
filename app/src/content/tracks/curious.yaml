@@ -16,7 +16,7 @@ units:
     summary: { zh: 从创造到被掳归回，包括挪亚、约瑟、节期、应许之地、大卫、以利亚、约拿、但以理和以斯帖, en: "From creation to the return from exile, including Noah, Joseph, the feasts, the promised land, David, Elijah, Jonah, Daniel, and Esther" }
   - id: jesus
     title: { zh: 耶稣是谁, en: Who is Jesus? }
-    summary: { zh: 他的降生、教导、登山宝训、神迹、遇见的人、死和复活, en: "His birth, teaching, the Sermon on the Mount, miracles, the people he met, his death and resurrection" }
+    summary: { zh: 他的降生、教导、登山宝训、神迹、遇见的人、十二使徒、死和复活, en: "His birth, teaching, the Sermon on the Mount, miracles, the people he met, the twelve apostles, his death and resurrection" }
   - id: story-end
     title: { zh: 故事的结局, en: How the story ends }
     summary: { zh: 教会的开始、司提反和腓利、彼得、保罗、新天新地，以及怎样自己读下去, en: "The church begins, Stephen and Philip, Peter, Paul, all things made new, and how to keep reading" }

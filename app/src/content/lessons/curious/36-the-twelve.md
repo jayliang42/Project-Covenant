@@ -1,0 +1,88 @@
+---
+title:
+  zh: "十二使徒：耶稣选了什么样的人"
+  en: "The twelve apostles: the kind of people Jesus chose"
+summary:
+  zh: "耶稣选了十二个人，“要他们常和自己同在，也要差他们去传道”。他们有打鱼的、收税的、奋锐党人，常常争论谁为大，最后有一个出卖了他。本课认识这十二个人，看耶稣为什么选他们，以及他们后来怎样把福音传开。"
+  en: "Jesus chose twelve men “that they might be with him, and that he might send them out to preach.” They included fishermen, a tax collector, and a Zealot; they often argued about who was greatest; and one betrayed him. This lesson introduces the twelve, asks why Jesus chose them, and looks at how they went on to spread the gospel."
+unit: jesus
+order: 7
+minutes: 7
+status: published
+review: checked
+art: galilee-boat
+scripture:
+  - ref: 马可福音 3:14
+    refEn: Mark 3:14
+    text:
+      zh: "他就设立十二个人，要他们常和自己同在，也要差他们去传道，"
+      en: "He appointed twelve, that they might be with him, and that he might send them out to preach,"
+  - ref: 使徒行传 4:13
+    refEn: Acts 4:13
+    text:
+      zh: "他们见彼得、约翰的胆量，又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的；"
+      en: "Now when they saw the boldness of Peter and John, and had perceived that they were unlearned and ignorant men, they marveled. They recognized that they had been with Jesus."
+reflect:
+  - { zh: "耶稣选的人很普通，也有很多缺点。这对你看自己有什么鼓励？", en: "Jesus chose ordinary people with many faults. How does that encourage you about yourself?" }
+  - { zh: "耶稣设立十二个人，首先是“要他们常和自己同在”。你怎样在日常生活里和耶稣同在？", en: "Jesus appointed the twelve first “that they might be with him.” How do you spend time with Jesus in daily life?" }
+check:
+  - q: { zh: "耶稣设立十二个人，首先是为了什么？", en: "What was the first reason Jesus appointed the twelve?" }
+    options:
+      - { zh: "要他们常和自己同在，然后差他们去传道", en: "That they might be with him, and then be sent out to preach" }
+      - { zh: "要他们管理圣殿", en: "To manage the temple" }
+      - { zh: "要他们组织军队", en: "To raise an army" }
+    answer: 0
+    explain: { zh: "见马可福音 3:14。先和耶稣同在，然后被差遣。", en: "See Mark 3:14. First being with Jesus, then being sent." }
+  - q: { zh: "犹大死后，谁被选出来补上十二使徒的位置？", en: "After Judas died, who was chosen to fill his place among the twelve?" }
+    options:
+      - { zh: "马提亚", en: "Matthias" }
+      - { zh: "保罗", en: "Paul" }
+      - { zh: "司提反", en: "Stephen" }
+    answer: 0
+    explain: { zh: "见使徒行传 1:26。", en: "See Acts 1:26." }
+sources:
+  - label: { zh: "十二使徒（维基百科）", en: "Apostles (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Apostles"
+  - label: { zh: "奋锐党（维基百科）", en: "Zealots (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Zealots"
+  - label: { zh: "税吏（维基百科）", en: "Publican (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Publican"
+---
+
+## 十二个人的名字 | The names of the twelve
+
+马太福音列出了十二使徒的名字：“头一个叫西门（又称彼得），还有他兄弟安得烈，西庇太的儿子雅各和雅各的兄弟约翰，腓力和巴多罗买，多马和税吏马太，亚勒腓的儿子雅各，和达太，奋锐党的西门，还有卖耶稣的加略人犹大”（太 10:2-4）。马可、路加和使徒行传也有名单，个别名字略有不同，例如路加没有“达太”，而有“雅各的儿子犹大”。<br>
+Matthew lists the twelve apostles: “The first, Simon, who is called Peter; Andrew, his brother; James the son of Zebedee; John, his brother; Philip; Bartholomew; Thomas; Matthew the tax collector; James the son of Alphaeus; Lebbaeus, who was also called Thaddaeus; Simon the Zealot; and Judas Iscariot, who also betrayed him” (Matthew 10:2-4). Mark, Luke, and Acts also give lists, with slight differences in some names; Luke, for example, has “Judas the son of James” in place of Thaddaeus.
+
+“十二”这个数目让人想起以色列的十二个支派。耶稣说，到复兴的时候，门徒“也要坐在十二个宝座上，审判以色列十二个支派”（太 19:28）。<br>
+The number twelve recalls the twelve tribes of Israel. Jesus said that in the renewal of all things his followers “will sit on twelve thrones, judging the twelve tribes of Israel” (Matthew 19:28).
+
+## 很不一样的一群人 | A very mixed group
+
+- **打鱼的**：彼得、安得烈、雅各、约翰都在加利利海打鱼。耶稣对他们说：“来跟从我，我要叫你们得人如得鱼一样”，“他们就立刻舍了网，跟从了他”（太 4:19-20）。<br>
+  **Fishermen**: Peter, Andrew, James, and John fished on the Sea of Galilee. Jesus told them, “Come after me, and I will make you fishers for men,” and “they immediately left their nets and followed him” (Matthew 4:19-20).
+- **收税的**：马太“坐在税关上”，耶稣对他说“你跟从我来”，他就起来跟从了耶稣（太 9:9）。税吏替当时的统治者收税，常被同胞看不起。<br>
+  **A tax collector**: Matthew was “sitting at the tax collection office” when Jesus said, “Follow me,” and he got up and followed (Matthew 9:9). Tax collectors gathered taxes for the ruling powers and were often despised by their own people.
+- **奋锐党的西门**：“奋锐党”也可以理解为“热心的人”。如果西门真的来自反对罗马统治的群体，那么他和收过税的马太，竟然成了同伴。<br>
+  **Simon the Zealot**: “Zealot” may also mean simply “zealous.” If Simon did come from a movement opposed to Roman rule, then he and Matthew, a former tax collector, became companions.
+
+彼得、约翰后来在公会面前说话，官长“看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的”（徒 4:13）。<br>
+When Peter and John later spoke before the council, the leaders “perceived that they were unlearned and ignorant men, they marveled. They recognized that they had been with Jesus” (Acts 4:13).
+
+## 他们的软弱 | Their weaknesses
+
+福音书没有把门徒写成英雄。他们在路上“彼此争论谁为大”（可 9:34）。雅各和约翰求耶稣让他们在他的荣耀里“一个坐在你右边，一个坐在你左边”（可 10:37）。多马说过“我们也去和他同死吧”（约 11:16），后来又说不看见钉痕总不信。耶稣被捕的时候，门徒都逃走了；彼得三次说不认识他；犹大出卖了他。<br>
+The Gospels do not portray the disciples as heroes. On the road they “had disputed with one another ... about who was the greatest” (Mark 9:34). James and John asked to sit “one at your right hand, and one at your left hand, in your glory” (Mark 10:37). Thomas once said, “Let's go also, that we may die with him” (John 11:16), yet later would not believe without seeing the nail marks. When Jesus was arrested the disciples fled; Peter denied him three times; Judas betrayed him.
+
+## 先和耶稣同在 | First, being with Jesus
+
+马可说，耶稣“设立十二个人，要他们常和自己同在，也要差他们去传道”（可 3:14）。次序很重要：先和耶稣同在，跟他生活、听他教导、看他怎样待人，然后才被差出去。耶稣也说：“你们若有彼此相爱的心，众人因此就认出你们是我的门徒了”（约 13:35）。<br>
+Mark says Jesus “appointed twelve, that they might be with him, and that he might send them out to preach” (Mark 3:14). The order matters: first being with Jesus, living with him, hearing him teach, watching how he treated people, and only then being sent. Jesus also said, “By this everyone will know that you are my disciples, if you have love for one another” (John 13:35).
+
+## 后来 | Afterwards
+
+复活的耶稣重新招聚了他们。犹大死后，门徒摇签选出马提亚，“他就和十一个使徒同列”（徒 1:26）。西庇太的儿子雅各是新约记载的第一位殉道的使徒，希律“用刀杀了约翰的哥哥雅各”（徒 12:2）。新约对大多数使徒后来的事记载很少；后世有许多关于他们去哪里传道、怎样殉道的传说，不同的传说可信程度也不一样。<br>
+The risen Jesus gathered them again. After Judas died, the disciples cast lots and chose Matthias, “and he was counted with the eleven apostles” (Acts 1:26). James the son of Zebedee is the first apostle whose martyrdom the New Testament records: Herod “killed James, the brother of John, with the sword” (Acts 12:2). The New Testament records little about what most of the apostles did later; there are many later traditions about where they preached and how they died, and these vary in how reliable they are.
+
+“彼得：跌倒又被挽回的门徒”一课讲了其中一位的故事。<br>
+The lesson on Peter tells the story of one of them.

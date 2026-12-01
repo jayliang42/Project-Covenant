@@ -336,6 +336,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/18-people-jesus-met': [
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着想 · “信”是什么意思', en: "Thinking further · What it means to believe" } },
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典', en: "Thinking further · Grace" } },
+    { id: 'curious/36-the-twelve', reason: { zh: '接着读 · 十二使徒：耶稣选了什么样的人', en: "Next · The twelve apostles: the kind of people Jesus chose" } },
   ],
   'curious/19-the-lost-son': [
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 为什么得救不能靠自己挣', en: "Thinking further · Why salvation can't be earned" } },
@@ -653,6 +654,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了怎么办', en: "Related lesson · When I fail after coming to faith" } },
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '读深一点 · 三大传统怎样看教会的权柄', en: "Going deeper · How the traditions see church authority" } },
     { id: 'deeper/73-guide-1-peter', reason: { zh: '读深一点 · 逐卷导读：彼得前书', en: "Going deeper · Book guide: 1 Peter" } },
+    { id: 'curious/36-the-twelve', reason: { zh: '背景 · 十二使徒：耶稣选了什么样的人', en: "Background · The twelve apostles: the kind of people Jesus chose" } },
   ],
   'deeper/67-guide-1-corinthians': [
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗', en: "Related question · Did Jesus really rise?" } },
@@ -1050,6 +1052,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Background · The early church and the creeds" } },
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '接着读 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Next · Early Christians in the Roman Empire" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week" } },
+  ],
+  'curious/36-the-twelve': [
+    { id: 'curious/27-peter', reason: { zh: '接着读 · 彼得：跌倒又被挽回的门徒', en: "Next · Peter: the disciple who fell and was restored" } },
+    { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
   ],
 };
 
