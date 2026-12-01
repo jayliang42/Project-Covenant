@@ -1840,10 +1840,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/42-church-government', reason: { zh: '读深一点 · 教会怎样治理：主教制、长老制和会众制', en: "Going deeper · How churches are governed: episcopal, presbyterian, and congregational" } },
   ],
   'curious/72-david-and-jonathan': [
-    { id: 'curious/21-david-and-the-psalms', reason: { zh: '接着读 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Next · David and the Psalms: a shepherd, a king, and his songs" } },
     { id: 'curious/41-samuel-and-saul', reason: { zh: '背景 · 撒母耳和扫罗：以色列要一个王', en: "Background · Samuel and Saul: Israel asks for a king" } },
     { id: 'new/43-friendship', reason: { zh: '动手做 · 朋友：圣经怎样讲友谊', en: "Try it · Friends: what the Bible says about friendship" } },
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
+    { id: 'curious/87-abigail', reason: { zh: '接着读 · 亚比该：拦阻大卫报仇的聪明妇人', en: "Next · Abigail: the wise woman who stopped David's revenge" } },
   ],
   'deeper/161-the-cappadocians': [
     { id: 'deeper/153-chrysostom', reason: { zh: '接着读 · 金口约翰：讲道的人和穷人的朋友', en: "Next · John Chrysostom: preacher and friend of the poor" } },
@@ -2168,6 +2168,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/45-contentment', reason: { zh: '入门 · 知足：不再和别人比', en: "First look · Contentment: no longer comparing" } },
     { id: 'new/67-fortune-and-luck', reason: { zh: '相关一课 · 算命、风水和运气：信徒怎样看', en: "Related lesson · Fortune-telling, feng shui, and luck: how believers see them" } },
     { id: 'deeper/170-borrowing-and-lending', reason: { zh: '相关一课 · 借钱、欠债和利息：圣经怎样说', en: "Related lesson · Borrowing, debt, and interest: what Scripture says" } },
+  ],
+  'curious/87-abigail': [
+    { id: 'curious/21-david-and-the-psalms', reason: { zh: '接着读 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Next · David and the Psalms: a shepherd, a king, and his songs" } },
+    { id: 'new/51-anger', reason: { zh: '动手做 · 生气的时候', en: "Try it · When you are angry" } },
+    { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
+    { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
   ],
 };
 
