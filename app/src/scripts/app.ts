@@ -1542,6 +1542,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/132-the-tree-thread', reason: { zh: '相关一课 · 树的主线：从伊甸园的生命树到新耶路撒冷的生命树', en: "Related lesson · The tree thread" } },
     { id: 'deeper/106-exile-and-homecoming', reason: { zh: '背景 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Background · Exile and homecoming: from east of Eden to the new Jerusalem" } },
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '入门 · 故事的结局：新天新地', en: "First look · How the story ends: a new heaven and a new earth" } },
+    { id: 'deeper/150-the-wilderness-thread', reason: { zh: '接着读 · 旷野主线：试验、供应和相遇的地方', en: "Next · The wilderness thread: a place of testing, provision, and meeting" } },
   ],
   'curious/59-after-the-resurrection': [
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
@@ -1608,6 +1609,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/32-why-does-god-seem-hidden', reason: { zh: '相关问题 · 如果有神，为什么他好像藏起来了？', en: "Related question · If God exists, why does he seem hidden?" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve" } },
+  ],
+  'deeper/150-the-wilderness-thread': [
+    { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '入门 · 旷野四十天：耶稣受试探', en: "First look · Forty days in the wilderness: the temptation of Jesus" } },
+    { id: 'deeper/59-the-exodus-theme', reason: { zh: '相关一课 · 出埃及：贯穿全本圣经的救赎图画', en: "Related lesson · The exodus: a picture of redemption across the whole Bible" } },
+    { id: 'deeper/118-the-bread-thread', reason: { zh: '相关一课 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Related lesson · The bread thread" } },
+    { id: 'deeper/123-the-desert-fathers', reason: { zh: '读深一点 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Going deeper · The Desert Fathers" } },
   ],
 };
 
