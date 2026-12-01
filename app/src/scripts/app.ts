@@ -483,12 +483,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 分享你的信仰', en: "Try it · Sharing your faith" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 中文圣经的历史', en: "Related lesson · The history of the Chinese Bible" } },
     { id: 'deeper/112-christianity-in-china-before-1807', reason: { zh: '相关一课 · 福音最早来到中国：从唐朝景教到利玛窦（635–1807）', en: "Related lesson · The gospel's earliest arrivals in China" } },
+    { id: 'deeper/183-hudson-taylor', reason: { zh: '读深一点 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Going deeper · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
   ],
   'deeper/34-the-church-in-china-1807-1949': [
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '先读 · 中文圣经的历史', en: "Read first · The history of the Chinese Bible" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关一课 · 祭祖和礼仪之争', en: "Related lesson · Ancestor rites and the Rites Controversy" } },
     { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖', en: "Related lesson · Qingming, New Year, and ancestral rites" } },
-    { id: 'deeper/173-john-sung', reason: { zh: '接着读 · 宋尚节：一位布道家的十七年', en: "Next · John Sung: an evangelist's seventeen years" } },
+    { id: 'deeper/183-hudson-taylor', reason: { zh: '接着读 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Next · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
   ],
   'deeper/35-marriage-divorce-remarriage': [
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕和和好', en: "Related lesson · Forgiveness and reconciliation" } },
@@ -2304,6 +2305,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/97-joseph-of-nazareth', reason: { zh: '接着读 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Next · Joseph of Nazareth: a quiet, obedient, righteous man" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '相关一课 · 施洗约翰：为耶稣预备道路的人', en: "Related lesson · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
+  ],
+  'deeper/183-hudson-taylor': [
+    { id: 'deeper/173-john-sung', reason: { zh: '接着读 · 宋尚节：一位布道家的十七年', en: "Next · John Sung: an evangelist's seventeen years" } },
+    { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
   ],
 };
 
