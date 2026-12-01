@@ -6,7 +6,7 @@ summary:
   zh: "每个人都会生气。有的人把怒气发出来，伤害身边的人；有的人把怒气压在心里，慢慢变成苦毒。圣经说“生气却不要犯罪”。耶稣也曾经发怒，神是“不轻易发怒”的神。本课看圣经怎样分辨怒气，怎样处理怒气，以及怎样在怒气里不犯罪。"
   en: "Everyone gets angry. Some let their anger out and hurt those around them; others push it down until it turns into bitterness. Scripture says, “Be angry, and don't sin.” Jesus himself was angry at times, and God is “slow to anger.” This lesson looks at how the Bible tells kinds of anger apart, how to deal with anger, and how to be angry without sinning."
 unit: living
-order: 13
+order: 14
 minutes: 6
 status: published
 review: checked
