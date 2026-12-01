@@ -320,6 +320,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/11-gifts-and-serving', reason: { zh: '接着读 · 恩赐和服事', en: "Next · Gifts and serving" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '相关一课 · 爱邻舍：关心身边有需要的人', en: "Related lesson · Loving your neighbour" } },
     { id: 'new/45-contentment', reason: { zh: '接着读 · 知足：不再和别人比', en: "Next · Contentment: no longer comparing" } },
+    { id: 'deeper/203-church-money', reason: { zh: '相关一课 · 管理教会的钱：忠心、透明和可信', en: "Related lesson · Handling the church's money: faithful, transparent, and trustworthy" } },
   ],
   'new/18-work-and-study': [
     { id: 'new/11-gifts-and-serving', reason: { zh: '相关一课 · 每个人都有用处', en: "Related lesson · Everyone has a part" } },
@@ -2104,6 +2105,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'curious/44-moses', reason: { zh: '入门 · 摩西：从尼罗河里的篮子到尼波山顶', en: "First look · Moses: from a basket on the Nile to the top of Mount Nebo" } },
+    { id: 'deeper/203-church-money', reason: { zh: '接着读 · 管理教会的钱：忠心、透明和可信', en: "Next · Handling the church's money: faithful, transparent, and trustworthy" } },
   ],
   'deeper/170-borrowing-and-lending': [
     { id: 'new/17-money-and-giving', reason: { zh: '入门 · 金钱和奉献', en: "First look · Money and giving" } },
@@ -2574,6 +2576,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/56-why-jesus-came-when-he-did': [
     { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
+  ],
+  'deeper/203-church-money': [
+    { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
+    { id: 'deeper/142-honesty-in-work-and-business', reason: { zh: '相关一课 · 工作和生意中的诚实：公道的天平', en: "Related lesson · Honesty in work and business: just balances" } },
+    { id: 'curious/108-joash', reason: { zh: '背景 · 约阿施：在圣殿里长大的王', en: "Background · Joash: the king who grew up in the temple" } },
   ],
 };
 
