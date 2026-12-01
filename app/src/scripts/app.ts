@@ -489,6 +489,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/112-christianity-in-china-before-1807', reason: { zh: '相关一课 · 福音最早来到中国：从唐朝景教到利玛窦（635–1807）', en: "Related lesson · The gospel's earliest arrivals in China" } },
     { id: 'deeper/183-hudson-taylor', reason: { zh: '读深一点 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Going deeper · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/189-george-muller', reason: { zh: '相关一课 · 慕勒：布里斯托的孤儿院和祷告', en: "Related lesson · George Müller: the orphan houses of Bristol and prayer" } },
+    { id: 'deeper/191-moody', reason: { zh: '相关一课 · 慕迪：卖鞋的青年和城市布道', en: "Related lesson · D. L. Moody: the shoe salesman and city evangelism" } },
   ],
   'deeper/34-the-church-in-china-1807-1949': [
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '先读 · 中文圣经的历史', en: "Read first · The history of the Chinese Bible" } },
@@ -2391,6 +2392,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/189-george-muller', reason: { zh: '相关一课 · 慕勒：布里斯托的孤儿院和祷告', en: "Related lesson · George Müller: the orphan houses of Bristol and prayer" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
     { id: 'deeper/183-hudson-taylor', reason: { zh: '相关一课 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Related lesson · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
+    { id: 'deeper/191-moody', reason: { zh: '接着读 · 慕迪：卖鞋的青年和城市布道', en: "Next · D. L. Moody: the shoe salesman and city evangelism" } },
   ],
   'curious/103-jairus-and-the-woman': [
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
@@ -2411,6 +2413,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/55-loneliness', reason: { zh: '接着读 · 孤单的时候', en: "Next · When you feel lonely" } },
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
     { id: 'new/16-forgiving-others', reason: { zh: '接着想 · 饶恕得罪我的人', en: "Thinking further · Forgiving those who wrong me" } },
+  ],
+  'deeper/191-moody': [
+    { id: 'deeper/190-spurgeon', reason: { zh: '相关一课 · 司布真：伦敦的讲道人和他的忧郁', en: "Related lesson · Charles Spurgeon: London's preacher and his darkness" } },
+    { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
+    { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
   ],
 };
 
