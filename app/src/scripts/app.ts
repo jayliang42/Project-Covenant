@@ -352,7 +352,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/17-miracles-of-jesus': [
     { id: 'seeking/08-science-and-faith', reason: { zh: '想查证 · 科学和信仰一定冲突吗', en: "Checking the evidence · Must science and faith conflict?" } },
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 读马可福音前八章', en: "Try it · Read Mark 1–8" } },
-    { id: 'curious/53-i-am-sayings', reason: { zh: '接着读 · 耶稣说“我是……”：约翰福音里的七句话', en: "Next · Jesus said “I am ...”: seven sayings in John's Gospel" } },
+    { id: 'curious/94-outsiders-faith', reason: { zh: '接着读 · 两个外族人的信心：百夫长和迦南妇人', en: "Next · The faith of two outsiders: the centurion and the Canaanite woman" } },
   ],
   'curious/18-people-jesus-met': [
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着想 · “信”是什么意思', en: "Thinking further · What it means to believe" } },
@@ -2242,6 +2242,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/16-forgiving-others', reason: { zh: '动手做 · 饶恕得罪我的人', en: "Try it · Forgiving those who wrong me" } },
     { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+  ],
+  'curious/94-outsiders-faith': [
+    { id: 'curious/53-i-am-sayings', reason: { zh: '接着读 · 耶稣说“我是……”：约翰福音里的七句话', en: "Next · Jesus said “I am ...”: seven sayings in John's Gospel" } },
+    { id: 'curious/17-miracles-of-jesus', reason: { zh: '背景 · 耶稣的神迹：这些故事想说明什么？', en: "Background · The miracles of Jesus: what are these stories for?" } },
+    { id: 'curious/85-parables-of-prayer', reason: { zh: '相关一课 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Related lesson · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
+    { id: 'seeking/24-is-christianity-western', reason: { zh: '相关问题 · 基督教是西方的宗教吗？', en: "Related question · Is Christianity a Western religion?" } },
   ],
 };
 
