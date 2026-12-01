@@ -507,6 +507,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/37-reading-narrative-and-law': [
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '相关一课 · 怎样在旧约里读出基督', en: "Related lesson · Reading Christ in the Old Testament" } },
+    { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
   ],
   'deeper/38-reading-the-gospels': [
     { id: 'deeper/25-guide-mark', reason: { zh: '动手做 · 用这些方法读马可福音', en: "Try it · Use these methods on Mark" } },
@@ -1451,6 +1452,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '相关一课 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Related lesson · The early church and the creeds: how the church put “who Jesus is” into words" } },
     { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '接着想 · 耶稣自己说他是谁？', en: "Thinking further · Who did Jesus say he was?" } },
+  ],
+  'deeper/141-reading-genealogies': [
+    { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '接着读 · 怎样读诗篇和智慧书', en: "Next · How to read the Psalms and the wisdom books" } },
+    { id: 'deeper/140-the-seed-thread', reason: { zh: '相关一课 · 后裔主线：从“女人的后裔”到“一粒麦子”', en: "Related lesson · The offspring thread: from “her offspring” to “a grain of wheat”" } },
+    { id: 'curious/38-ruth', reason: { zh: '入门 · 路得：外族寡妇和大卫的家谱', en: "First look · Ruth: a foreign widow in David's family tree" } },
+    { id: 'deeper/71-guide-matthew', reason: { zh: '读深一点 · 逐卷导读：马太福音', en: "Going deeper · Book guide: Matthew" } },
   ],
 };
 

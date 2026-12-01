@@ -125,9 +125,17 @@
    "Adam knew his wife again. She gave birth to a son, and named him Seth, saying, “for God has given me another child instead of Abel, for Cain killed him.”",
    "亚当又与妻子同房，她就生了一个儿子，起名叫塞特，意思说：「神另给我立了一个儿子代替亚伯，因为该隐杀了他。」"
   ],
+  "Genesis 5:1": [
+   "This is the book of the generations of Adam. In the day that God created man, he made him in God’s likeness.",
+   "亚当的后代记在下面。（当神造人的日子，是照着自己的样式造的，"
+  ],
   "Genesis 5:3": [
    "Adam lived one hundred thirty years, and became the father of a son in his own likeness, after his image, and named him Seth.",
    "亚当活到一百三十岁，生了一个儿子，形像样式和自己相似，就给他起名叫塞特。"
+  ],
+  "Genesis 5:24": [
+   "Enoch walked with God, and he was not found, for God took him.",
+   "以诺与神同行，神将他取去，他就不在世了。"
   ],
   "Genesis 6:5": [
    "Yahweh saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of man’s heart was continually only evil.",
@@ -1137,6 +1145,26 @@
    "The women, her neighbors, gave him a name, saying, “A son is born to Naomi”. They named him Obed. He is the father of Jesse, the father of David.",
    "邻舍的妇人说：「拿俄米得孩子了！」就给孩子起名叫俄备得。这俄备得是耶西的父，耶西是大卫的父。"
   ],
+  "Ruth 4:18": [
+   "Now this is the history of the generations of Perez: Perez became the father of Hezron,",
+   "法勒斯的后代记在下面：法勒斯生希斯仑；"
+  ],
+  "Ruth 4:19": [
+   "and Hezron became the father of Ram, and Ram became the father of Amminadab,",
+   "希斯仑生兰；兰生亚米拿达；"
+  ],
+  "Ruth 4:20": [
+   "and Amminadab became the father of Nahshon, and Nahshon became the father of Salmon,",
+   "亚米拿达生拿顺；拿顺生撒门；"
+  ],
+  "Ruth 4:21": [
+   "and Salmon became the father of Boaz, and Boaz became the father of Obed,",
+   "撒门生波阿斯；波阿斯生俄备得；"
+  ],
+  "Ruth 4:22": [
+   "and Obed became the father of Jesse, and Jesse became the father of David.",
+   "俄备得生耶西；耶西生大卫。"
+  ],
   "I Samuel 1:10": [
    "She was in bitterness of soul, and prayed to Yahweh, weeping bitterly.",
    "哈拿心里愁苦，就痛痛哭泣，祈祷耶和华，"
@@ -1493,6 +1521,10 @@
    "Adam, Seth, Enosh,",
    "亚当生塞特；塞特生以挪士；"
   ],
+  "I Chronicles 4:10": [
+   "Jabez called on the God of Israel, saying, “Oh that you would bless me indeed, and enlarge my border! May your hand be with me, and may you keep me from evil, that I may not cause pain!” God granted him that which he requested.",
+   "雅比斯求告以色列的神说：「甚愿你赐福与我，扩张我的境界，常与我同在，保佑我不遭患难，不受艰苦。」神就应允他所求的。"
+  ],
   "I Chronicles 29:11": [
    "Yours, Yahweh, is the greatness, the power, the glory, the victory, and the majesty! For all that is in the heavens and in the earth is yours. Yours is the kingdom, Yahweh, and you are exalted as head above all.",
    "耶和华啊，尊大、能力、荣耀、强胜、威严都是你的；凡天上地下的都是你的；国度也是你的，并且你为至高，为万有之首。"
@@ -1537,6 +1569,10 @@
    "Whoever there is among you of all his people, may his God be with him, and let him go up to Jerusalem, which is in Judah, and build the house of Yahweh, the God of Israel (he is God), which is in Jerusalem.",
    "在你们中间凡作他子民的，可以上犹大的耶路撒冷，在耶路撒冷重建耶和华─以色列神的殿（只有他是神）。愿神与这人同在。"
   ],
+  "Ezra 2:62": [
+   "These sought their place among those who were registered by genealogy, but they were not found: therefore were they deemed disqualified and removed from the priesthood.",
+   "这三家的人在族谱之中寻查自己的谱系，却寻不着，因此算为不洁，不准供祭司的职任。"
+  ],
   "Ezra 3:11": [
    "They sang to one another in praising and giving thanks to Yahweh, “For he is good, for his loving kindness endures forever toward Israel.” All the people shouted with a great shout, when they praised Yahweh, because the foundation of Yahweh’s house had been laid.",
    "他们彼此唱和，赞美称谢耶和华说：他本为善，他向以色列人永发慈爱。他们赞美耶和华的时候，众民大声呼喊，因耶和华殿的根基已经立定。"
@@ -1580,6 +1616,10 @@
   "Nehemiah 6:15": [
    "So the wall was finished in the twenty-fifth day of Elul, in fifty-two days.",
    "以禄月二十五日，城墙修完了，共修了五十二天。"
+  ],
+  "Nehemiah 7:5": [
+   "My God put into my heart to gather together the nobles, and the rulers, and the people, that they might be listed by genealogy. I found the book of the genealogy of those who came up at the first, and I found this written in it:",
+   "我的神感动我心，招聚贵胄、官长，和百姓，要照家谱计算。我找着第一次上来之人的家谱，其上写着："
   ],
   "Nehemiah 8:3": [
    "He read from it before the wide place that was in front of the water gate from early morning until midday, in the presence of the men and the women, and of those who could understand. The ears of all the people were attentive to the book of the law.",
@@ -3141,6 +3181,14 @@
    "Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse.",
    "撒门从喇合氏生波阿斯；波阿斯从路得氏生俄备得；俄备得生耶西；"
   ],
+  "Matthew 1:6": [
+   "Jesse became the father of King David. David became the father of Solomon by her who had been Uriah’s wife.",
+   "耶西生大卫王。大卫从乌利亚的妻子生所罗门；"
+  ],
+  "Matthew 1:17": [
+   "So all the generations from Abraham to David are fourteen generations; from David to the exile to Babylon fourteen generations; and from the carrying away to Babylon to the Christ, fourteen generations.",
+   "这样，从亚伯拉罕到大卫共有十四代；从大卫到迁至巴比伦的时候也有十四代；从迁至巴比伦的时候到基督又有十四代。"
+  ],
   "Matthew 1:19": [
    "Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly.",
    "她丈夫约瑟是个义人，不愿意明明地羞辱她，想要暗暗地把她休了。"
@@ -4444,6 +4492,14 @@
   "Luke 3:21": [
    "Now when all the people were baptized, Jesus also had been baptized, and was praying. The sky was opened,",
    "众百姓都受了洗，耶稣也受了洗。正祷告的时候，天就开了，"
+  ],
+  "Luke 3:23": [
+   "Jesus himself, when he began to teach, was about thirty years old, being the son (as was supposed) of Joseph, the son of Heli,",
+   "耶稣开头传道，年纪约有三十岁。依人看来，他是约瑟的儿子；约瑟是希里的儿子；"
+  ],
+  "Luke 3:38": [
+   "the son of Enos, the son of Seth, the son of Adam, the son of God.",
+   "以挪士是塞特的儿子；塞特是亚当的儿子；亚当是神的儿子。"
   ],
   "Luke 4:13": [
    "When the devil had completed every temptation, he departed from him until another time.",
@@ -7304,6 +7360,10 @@
   "II Thessalonians 3:13": [
    "But you, brothers, don’t be weary in doing what is right.",
    "弟兄们，你们行善不可丧志。"
+  ],
+  "I Timothy 1:4": [
+   "and not to pay attention to myths and endless genealogies, which cause disputes, rather than God’s stewardship, which is in faith—",
+   "也不可听从荒渺无凭的话语和无穷的家谱；这等事只生辩论，并不发明神在信上所立的章程。"
   ],
   "I Timothy 1:13": [
    "although I used to be a blasphemer, a persecutor, and insolent. However, I obtained mercy, because I did it ignorantly in unbelief.",
