@@ -1,0 +1,89 @@
+---
+title:
+  zh: "跟随耶稣的妇女：从加利利到空坟墓"
+  en: "The women who followed Jesus: from Galilee to the empty tomb"
+summary:
+  zh: "福音书说，除了十二个门徒，还有许多妇女跟随耶稣，用自己的财物供给他。马大和马利亚接待他，一位妇女用香膏膏他，几位妇女站在十字架旁边，又第一个看见空坟墓。抹大拉的马利亚是第一个见到复活耶稣的人。本课读这些妇女的故事，也澄清一个流传很久的误会。"
+  en: "The Gospels say that besides the twelve, many women followed Jesus and supported him from their own means. Martha and Mary welcomed him, a woman anointed him with perfume, and several women stood near the cross and were the first to find the empty tomb. Mary Magdalene was the first to see the risen Jesus. This lesson reads these women's stories and clears up a long-standing misunderstanding."
+unit: jesus
+order: 9
+minutes: 7
+status: published
+review: checked
+art: empty-tomb
+scripture:
+  - ref: 路加福音 8:1-3
+    refEn: Luke 8:1-3
+    text:
+      zh: "过了不多日，耶稣周游各城各乡传道，宣讲神国的福音。和他同去的有十二个门徒，还有被恶鬼所附、被疾病所累、已经治好的几个妇女，内中有称为抹大拉的马利亚（曾有七个鬼从她身上赶出来），又有希律的家宰苦撒的妻子约亚拿，并苏撒拿，和好些别的妇女，都是用自己的财物供给耶稣和门徒。"
+      en: "Soon afterwards, he went about through cities and villages, preaching and bringing the good news of God’s Kingdom. With him were the twelve, and certain women who had been healed of evil spirits and infirmities: Mary who was called Magdalene, from whom seven demons had gone out; and Joanna, the wife of Chuzas, Herod’s steward; Susanna; and many others; who served them from their possessions."
+  - ref: 约翰福音 20:18
+    refEn: John 20:18
+    text:
+      zh: "抹大拉的马利亚就去告诉门徒说：“我已经看见了主。”她又将主对她说的这话告诉他们。"
+      en: "Mary Magdalene came and told the disciples that she had seen the Lord, and that he had said these things to her."
+reflect:
+  - { zh: "马大“为许多的事思虑烦扰”。你现在有哪些事让你忙乱，没有时间安静地听耶稣说话？", en: "Martha was “anxious and troubled about many things.” What is keeping you so busy that you have no quiet time to listen to Jesus?" }
+  - { zh: "耶稣叫“马利亚”的名字，她就认出了他。你觉得耶稣认识你、叫得出你的名字吗？", en: "When Jesus called “Mary” by name, she recognized him. Do you sense that Jesus knows you and calls you by name?" }
+check:
+  - q: { zh: "谁第一个见到复活的耶稣？", en: "Who was the first to see the risen Jesus?" }
+    options:
+      - { zh: "抹大拉的马利亚", en: "Mary Magdalene" }
+      - { zh: "彼得", en: "Peter" }
+      - { zh: "多马", en: "Thomas" }
+    answer: 0
+    explain: { zh: "见约翰福音 20:14-18。", en: "See John 20:14-18." }
+  - q: { zh: "关于抹大拉的马利亚，下面哪一种说法有圣经根据？", en: "Which statement about Mary Magdalene has a biblical basis?" }
+    options:
+      - { zh: "耶稣从她身上赶出了七个鬼，她用自己的财物供给耶稣", en: "Jesus cast seven demons out of her, and she supported him from her own means" }
+      - { zh: "她以前是妓女", en: "She had been a prostitute" }
+      - { zh: "她就是伯大尼的马利亚", en: "She was the same person as Mary of Bethany" }
+    answer: 0
+    explain: { zh: "见路加福音 8:2-3。说她是妓女，或者把她和其他几位女子当成同一个人，是 591 年以后在西方流传的说法，圣经并没有这样说。", en: "See Luke 8:2-3. The idea that she was a prostitute, or the same person as other women in the Gospels, spread in the West after 591; the Bible does not say this." }
+sources:
+  - label: { zh: "抹大拉的马利亚（维基百科）", en: "Mary Magdalene (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Mary_Magdalene"
+---
+
+## 和十二个门徒同行的妇女 | The women who travelled with the twelve
+
+路加说，耶稣周游各城各乡传道的时候，和他同去的有十二个门徒，“还有被恶鬼所附、被疾病所累、已经治好的几个妇女，内中有称为抹大拉的马利亚（曾有七个鬼从她身上赶出来），又有希律的家宰苦撒的妻子约亚拿，并苏撒拿，和好些别的妇女，都是用自己的财物供给耶稣和门徒”（路 8:1-3）。<br>
+Luke says that as Jesus travelled through the towns and villages preaching, the twelve were with him, “and certain women who had been healed of evil spirits and infirmities: Mary who was called Magdalene, from whom seven demons had gone out; and Joanna, the wife of Chuzas, Herod's steward; Susanna; and many others; who served them from their possessions” (Luke 8:1-3).
+
+这些妇女有的被耶稣医治过，有的来自有地位的家庭，比如希律王管家的妻子约亚拿。她们跟着耶稣走路，也出钱供给他和门徒的需要。<br>
+Some of these women had been healed by Jesus; some came from prominent households, such as Joanna, wife of King Herod's steward. They travelled with Jesus and paid for his needs and those of his disciples.
+
+## 马大和马利亚 | Martha and Mary
+
+伯大尼有两姊妹，马大和马利亚。耶稣到她们家，马大忙着预备，马利亚“在耶稣脚前坐着听他的道”。马大抱怨，耶稣说：“马大！马大！你为许多的事思虑烦扰，但是不可少的只有一件；马利亚已经选择那上好的福分，是不能夺去的”（路 10:39-42）。<br>
+In Bethany lived two sisters, Martha and Mary. When Jesus came to their home, Martha was busy with preparations while Mary “sat at Jesus' feet, and heard his word.” When Martha complained, Jesus said, “Martha, Martha, you are anxious and troubled about many things, but one thing is needed. Mary has chosen the good part, which will not be taken away from her” (Luke 10:39-42).
+
+后来她们的兄弟拉撒路死了。马大对耶稣说：“主啊，你若早在这里，我兄弟必不死。”耶稣对她说：“复活在我，生命也在我。”马大回答：“主啊，是的，我信你是基督，是神的儿子，就是那要临到世界的”（约 11:21-27）。这是福音书里很清楚的一句信仰告白，是马大说的。<br>
+Later their brother Lazarus died. Martha told Jesus, “Lord, if you would have been here, my brother wouldn't have died.” Jesus told her, “I am the resurrection and the life.” Martha replied, “Yes, Lord. I have come to believe that you are the Christ, God's Son, he who comes into the world” (John 11:21-27). It is one of the clearest confessions of faith in the Gospels, and it was Martha who made it.
+
+## 膏耶稣的妇女 | The women who anointed Jesus
+
+福音书记载了几次妇女用香膏抹耶稣。在一个法利赛人家里，城里一个有罪的女人哭着用眼泪湿了耶稣的脚，用头发擦干，又把香膏抹上。耶稣说：“她许多的罪都赦免了，因为她的爱多”，又对她说：“你的罪赦免了”（路 7:47-48）。<br>
+The Gospels record more than one occasion when a woman anointed Jesus with perfume. In a Pharisee's house, a woman of the city known as a sinner wet his feet with her tears, wiped them with her hair, and poured perfume on them. Jesus said, “Her sins, which are many, are forgiven, for she loved much,” and told her, “Your sins are forgiven” (Luke 7:47-48).
+
+耶稣受难前不久，在伯大尼，马利亚“拿着一斤极贵的真哪哒香膏，抹耶稣的脚，又用自己头发去擦，屋里就满了膏的香气”（约 12:3）。马可记载有人责备一位用香膏膏耶稣的妇女浪费，耶稣却说：“普天之下，无论在什么地方传这福音，也要述说这女人所做的，以为记念”（可 14:9）。<br>
+Shortly before his death, in Bethany, Mary “took a pound of ointment of pure nard, very precious, and anointed Jesus's feet and wiped his feet with her hair. The house was filled with the fragrance of the ointment” (John 12:3). Mark records that some scolded a woman who anointed Jesus for wasting the perfume, but Jesus said, “Wherever this Good News may be preached throughout the whole world, that which this woman has done will also be spoken of for a memorial of her” (Mark 14:9).
+
+## 十字架旁和坟墓前 | At the cross and the tomb
+
+耶稣被钉十字架的时候，大部分门徒都逃走了。马可说：“还有些妇女远远地观看；内中有抹大拉的马利亚，又有小雅各和约西的母亲马利亚，并有撒罗米，就是耶稣在加利利的时候，跟随他、服事他的那些人”（可 15:40-41）。她们也跟着看见了坟墓和耶稣的身体怎样安放，然后回去预备香料（路 23:55-56）。<br>
+When Jesus was crucified, most of the disciples had fled. Mark says, “There were also women watching from afar, among whom were both Mary Magdalene, and Mary the mother of James the less and of Joses, and Salome; who, when he was in Galilee, followed him and served him” (Mark 15:40-41). They followed and saw the tomb and how his body was laid, then went home to prepare spices (Luke 23:55-56).
+
+安息日过后的清早，这些妇女带着香料去坟墓，发现坟墓空了。她们回去告诉使徒，“她们这些话，使徒以为是胡言，就不相信”（路 24:11）。<br>
+Early after the Sabbath, these women brought the spices to the tomb and found it empty. They went back and told the apostles, but “these words seemed to them to be nonsense, and they didn't believe them” (Luke 24:11).
+
+## 抹大拉的马利亚 | Mary Magdalene
+
+约翰福音记载，抹大拉的马利亚在坟墓外面哭。一个人问她：“妇人，为什么哭？你找谁呢？”她以为是看园的。那人说：“马利亚。”她转过来说：“拉波尼！”（就是夫子的意思）。复活的耶稣差她去告诉门徒。“抹大拉的马利亚就去告诉门徒说：我已经看见了主”（约 20:15-18）。<br>
+John records that Mary Magdalene stood weeping outside the tomb. Someone asked her, “Woman, why are you weeping? Who are you looking for?” She thought he was the gardener. He said, “Mary.” She turned and said, “Rabboni!” which means Teacher. The risen Jesus sent her to tell the disciples. “Mary Magdalene came and told the disciples that she had seen the Lord” (John 20:15-18).
+
+很多人以为抹大拉的马利亚从前是妓女。圣经里并没有这样的记载。这个说法始于 591 年，教宗格列高利一世在一篇讲道里，把她和路加福音 7 章那位有罪的女人、伯大尼的马利亚当成同一个人。东正教从来没有这样认为。1969 年，天主教也在礼仪年历里去掉了这种等同。<br>
+Many people assume Mary Magdalene had been a prostitute. The Bible says nothing of the kind. The idea began in 591, when Pope Gregory I, in a sermon, identified her with the sinful woman of Luke 7 and with Mary of Bethany. The Eastern Orthodox Church has never made this identification, and in 1969 the Catholic Church removed it from its liturgical calendar.
+
+“第三天的早晨：耶稣复活了”一课讲到复活的早晨。“十二使徒：耶稣选了什么样的人”一课介绍了和她们一起跟随耶稣的十二个人。<br>
+The lesson on the empty tomb covers the morning of the resurrection. The lesson on the twelve apostles introduces the twelve men who followed Jesus alongside these women.
