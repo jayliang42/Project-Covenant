@@ -1052,6 +1052,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/02-learning-to-pray', reason: { zh: '背景 · 怎样祷告：从耶稣教的主祷文开始', en: "Background · How to pray, starting with the Lord's Prayer" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '读深一点 · 逐卷导读：诗篇', en: "Going deeper · Book guide: Psalms" } },
     { id: 'new/52-praying-for-others', reason: { zh: '接着读 · 为别人祷告', en: "Next · Praying for others" } },
+    { id: 'seeking/52-imprecatory-psalms', reason: { zh: '相关问题 · 诗篇里求神报应的祷告，怎么读？', en: "Related question · How should we read the psalms that call down judgment?" } },
   ],
   'deeper/113-greek-philosophy-and-the-gospel': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
@@ -1218,6 +1219,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典：为什么得救不能靠自己挣？', en: "Thinking further · Grace: why salvation can't be earned" } },
     { id: 'seeking/03-does-god-exist', reason: { zh: '背景 · 有神吗？可以从哪里开始想这个问题', en: "Background · Does God exist? Where to start thinking about it" } },
     { id: 'seeking/11-what-is-sin', reason: { zh: '相关问题 · 圣经说的“罪”是什么意思？', en: "Related question · What does the Bible mean by “sin”?" } },
+    { id: 'seeking/52-imprecatory-psalms', reason: { zh: '接着想 · 诗篇里求神报应的祷告，怎么读？', en: "Thinking further · How should we read the psalms that call down judgment?" } },
   ],
   'deeper/127-patrick': [
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '相关一课 · 近代宣教运动：福音怎样传到世界各地', en: "Related lesson · The modern missionary movement: how the gospel reached the world" } },
@@ -2291,6 +2293,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/09-reading-the-letters', reason: { zh: '读深一点 · 怎样读新约书信', en: "Going deeper · How to read the New Testament letters" } },
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
     { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
+  ],
+  'seeking/52-imprecatory-psalms': [
+    { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '接着想 · 饶恕得罪我的人', en: "Thinking further · Forgiving those who wrong me" } },
   ],
 };
 
