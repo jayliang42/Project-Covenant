@@ -991,7 +991,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/38-conflict-in-church': [
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
     { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '读深一点 · 小组里遇到难处时怎么办', en: "Going deeper · Handling hard moments in a small group" } },
-    { id: 'new/48-hurt-in-church', reason: { zh: '接着读 · 在教会里受了伤怎么办？', en: "Next · What if you have been hurt in church?" } },
+    { id: 'new/56-disagreeing-in-love', reason: { zh: '接着读 · 在次要的事上意见不同：罗马书 14 章', en: "Next · Disagreeing on secondary matters: Romans 14" } },
   ],
   'new/39-giving-thanks': [
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
@@ -1505,6 +1505,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/117-the-names-of-god', reason: { zh: '读深一点 · 神的名字：神、耶和华、全能者和阿爸父', en: "Going deeper · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
     { id: 'deeper/103-the-image-thread', reason: { zh: '相关一课 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Related lesson · The image thread: from “in God's image” to “transformed into the same image”" } },
     { id: 'new/03-i-believe-in-god-the-father', reason: { zh: '入门 · 我信上帝，全能的父', en: "First look · I believe in God, the Father Almighty" } },
+  ],
+  'new/56-disagreeing-in-love': [
+    { id: 'new/48-hurt-in-church', reason: { zh: '接着读 · 在教会里受了伤怎么办？', en: "Next · What if you have been hurt in church?" } },
+    { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
+    { id: 'deeper/65-alcohol', reason: { zh: '读深一点 · 喝酒：节制还是禁戒？', en: "Going deeper · Alcohol: moderation or abstinence?" } },
+    { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
   ],
 };
 
