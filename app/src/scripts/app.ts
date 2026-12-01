@@ -2614,10 +2614,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/206-psalm-139', reason: { zh: '接着读 · 读诗篇 139 篇：你已经鉴察我，认识我', en: "Next · Reading Psalm 139: you have searched me, and you know me" } },
   ],
   'deeper/206-psalm-139': [
-    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
-    { id: 'seeking/52-imprecatory-psalms', reason: { zh: '难题 · 诗篇里求神报应的祷告，怎么读？', en: "Hard question · How should we read the psalms that call down judgment?" } },
+    { id: 'seeking/52-imprecatory-psalms', reason: { zh: '相关问题 · 诗篇里求神报应的祷告，怎么读？', en: "Related question · How should we read the psalms that call down judgment?" } },
+    { id: 'deeper/207-psalm-23', reason: { zh: '接着读 · 读诗篇 23 篇：耶和华是我的牧者', en: "Next · Reading Psalm 23: Yahweh is my shepherd" } },
+  ],
+  'deeper/207-psalm-23': [
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
+    { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
   ],
 };
 
