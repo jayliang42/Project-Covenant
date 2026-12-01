@@ -1280,9 +1280,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/67-ezekiel', reason: { zh: '接着读 · 以西结：被掳之地的异象和枯骨复活', en: "Next · Ezekiel: visions in exile and dry bones that live" } },
   ],
   'curious/47-isaiah': [
-    { id: 'curious/28-jonah', reason: { zh: '接着读 · 约拿：一个不愿意去的先知', en: "Next · Jonah: the prophet who did not want to go" } },
     { id: 'deeper/24-guide-isaiah', reason: { zh: '读深一点 · 逐卷导读：以赛亚书', en: "Going deeper · Book guide: Isaiah" } },
     { id: 'curious/12-why-the-cross', reason: { zh: '相关一课 · 耶稣为什么死在十字架上？', en: "Related lesson · Why did Jesus die on a cross?" } },
+    { id: 'curious/68-hezekiah-and-josiah', reason: { zh: '接着读 · 希西家和约西亚：两位归向神的王', en: "Next · Hezekiah and Josiah: two kings who turned to God" } },
   ],
   'curious/48-the-return': [
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '读深一点 · 逐卷导读：以斯拉记和尼希米记', en: "Going deeper · Book guide: Ezra and Nehemiah" } },
@@ -1733,6 +1733,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/89-guide-ezekiel', reason: { zh: '读深一点 · 逐卷导读：以西结书', en: "Going deeper · Book guide: Ezekiel" } },
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
     { id: 'deeper/106-exile-and-homecoming', reason: { zh: '相关一课 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Related lesson · Exile and homecoming: from east of Eden to the new Jerusalem" } },
+  ],
+  'curious/68-hezekiah-and-josiah': [
+    { id: 'curious/28-jonah', reason: { zh: '接着读 · 约拿：一个不愿意去的先知', en: "Next · Jonah: the prophet who did not want to go" } },
+    { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳：以色列在等什么？', en: "Background · Kings, prophets, and exile: what was Israel waiting for?" } },
+    { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
+    { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
   ],
 };
 
