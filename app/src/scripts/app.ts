@@ -780,6 +780,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/76-speech-truth-and-the-tongue': [
     { id: 'deeper/53-guide-james', reason: { zh: '相关一课 · 逐卷导读：雅各书', en: "Related lesson · Book guide: James" } },
     { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '动手做 · 小组里遇到难处时怎么办', en: "Try it · Handling hard moments in a small group" } },
+    { id: 'deeper/142-honesty-in-work-and-business', reason: { zh: '接着读 · 工作和生意中的诚实：公道的天平', en: "Next · Honesty in work and business: just balances" } },
   ],
   'deeper/77-guide-the-twelve': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
@@ -1464,6 +1465,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve" } },
     { id: 'deeper/129-the-bride-thread', reason: { zh: '读深一点 · 新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵', en: "Going deeper · The bridegroom and bride thread" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
+  ],
+  'deeper/142-honesty-in-work-and-business': [
+    { id: 'new/18-work-and-study', reason: { zh: '入门 · 工作和学业也是事奉', en: "First look · Work and study are service too" } },
+    { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
+    { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关一课 · 成功神学：信心会带来健康和财富吗？', en: "Related lesson · The prosperity gospel: does faith bring health and wealth?" } },
+    { id: 'deeper/116-weights-and-measures', reason: { zh: '背景 · 圣经里的长度和容量：肘、里和伊法', en: "Background · Measures in the Bible: cubits, stadia, and ephahs" } },
   ],
 };
 

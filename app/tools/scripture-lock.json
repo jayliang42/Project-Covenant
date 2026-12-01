@@ -625,6 +625,10 @@
    "“Anyone who kidnaps someone and sells him, or if he is found in his hand, he shall surely be put to death.",
    "「拐带人口，或是把人卖了，或是留在他手下，必要把他治死。"
   ],
+  "Exodus 23:8": [
+   "“You shall take no bribe, for a bribe blinds those who have sight and perverts the words of the righteous.",
+   "不可受贿赂；因为贿赂能叫明眼人变瞎了，又能颠倒义人的话。"
+  ],
   "Exodus 24:7": [
    "He took the book of the covenant and read it in the hearing of the people, and they said, “We will do all that Yahweh has said, and be obedient.”",
    "又将约书念给百姓听。他们说：「耶和华所吩咐的，我们都必遵行。」"
@@ -736,6 +740,14 @@
   "Leviticus 19:34": [
    "The stranger who lives as a foreigner with you shall be to you as the native-born among you, and you shall love him as yourself; for you lived as foreigners in the land of Egypt. I am Yahweh your God.",
    "和你们同居的外人，你们要看他如本地人一样，并要爱他如己，因为你们在埃及地也作过寄居的。我是耶和华─你们的神。"
+  ],
+  "Leviticus 19:35": [
+   "“ ‘You shall do no unrighteousness in judgment, in measures of length, of weight, or of quantity.",
+   "「你们施行审判，不可行不义；在尺、秤、升、斗上也是如此。"
+  ],
+  "Leviticus 19:36": [
+   "You shall have just balances, just weights, a just ephah, and a just hin. I am Yahweh your God, who brought you out of the land of Egypt.",
+   "要用公道天平、公道法码、公道升斗、公道秤。我是耶和华─你们的神，曾把你们从埃及地领出来的。"
   ],
   "Leviticus 23:42": [
    "You shall dwell in temporary shelters for seven days. All who are native-born in Israel shall dwell in temporary shelters,",
@@ -956,6 +968,14 @@
   "Deuteronomy 23:16": [
    "He shall dwell with you, among you, in the place which he shall choose within one of your gates, where it pleases him best. You shall not oppress him.",
    "他必在你那里与你同住，在你的城邑中，要由他选择一个所喜悦的地方居住；你不可欺负他。"
+  ],
+  "Deuteronomy 24:14": [
+   "You shall not oppress a hired servant who is poor and needy, whether he is one of your brothers or one of the foreigners who are in your land within your gates.",
+   "「困苦穷乏的雇工，无论是你的弟兄或是在你城里寄居的，你不可欺负他。"
+  ],
+  "Deuteronomy 24:15": [
+   "In his day you shall give him his wages, neither shall the sun go down on it; for he is poor and sets his heart on it; lest he cry against you to Yahweh, and it be sin to you.",
+   "要当日给他工价，不可等到日落─因为他穷苦，把心放在工价上─恐怕他因你求告耶和华，罪便归你了。"
   ],
   "Deuteronomy 24:19": [
    "When you reap your harvest in your field, and have forgotten a sheaf in the field, you shall not go again to get it. It shall be for the foreigner, for the fatherless, and for the widow, that Yahweh your God may bless you in all the work of your hands.",
@@ -1889,6 +1909,10 @@
    "Yahweh is near to those who have a broken heart, and saves those who have a crushed spirit.",
    "耶和华靠近伤心的人，拯救灵性痛悔的人。"
   ],
+  "Psalms 37:21": [
+   "The wicked borrow, and don’t pay back, but the righteous give generously.",
+   "恶人借贷而不偿还；义人却恩待人，并且施舍。"
+  ],
   "Psalms 40:6": [
    "Sacrifice and offering you didn’t desire. You have opened my ears. You have not required burnt offering and sin offering.",
    "祭物和礼物，你不喜悦；你已经开通我的耳朵。燔祭和赎罪祭非你所要。"
@@ -2225,6 +2249,10 @@
    "Don’t withhold good from those to whom it is due, when it is in the power of your hand to do it.",
    "你手若有行善的力量，不可推辞，就当向那应得的人施行。"
   ],
+  "Proverbs 3:28": [
+   "Don’t say to your neighbor, “Go, and come again; tomorrow I will give it to you,” when you have it by you.",
+   "你那里若有现成的，不可对邻舍说：去吧，明天再来，我必给你。"
+  ],
   "Proverbs 4:23": [
    "Keep your heart with all diligence, for out of it is the wellspring of life.",
    "你要保守你心，胜过保守一切（或译：你要切切保守你心），因为一生的果效是由心发出。"
@@ -2240,6 +2268,10 @@
   "Proverbs 10:19": [
    "In the multitude of words there is no lack of disobedience, but he who restrains his lips does wisely.",
    "多言多语难免有过；禁止嘴唇是有智慧。"
+  ],
+  "Proverbs 11:1": [
+   "A false balance is an abomination to Yahweh, but accurate weights are his delight.",
+   "诡诈的天平为耶和华所憎恶；公平的法码为他所喜悦。"
   ],
   "Proverbs 12:22": [
    "Lying lips are an abomination to Yahweh, but those who do the truth are his delight.",
@@ -2300,6 +2332,10 @@
   "Proverbs 22:6": [
    "Train up a child in the way he should go, and when he is old he will not depart from it.",
    "教养孩童，使他走当行的道，就是到老他也不偏离。"
+  ],
+  "Proverbs 22:7": [
+   "The rich rule over the poor. The borrower is servant to the lender.",
+   "富户管辖穷人；欠债的是债主的仆人。"
   ],
   "Proverbs 23:5": [
    "Why do you set your eyes on that which is not? For it certainly sprouts wings like an eagle and flies in the sky.",
@@ -3160,6 +3196,10 @@
   "Micah 6:8": [
    "He has shown you, O man, what is good. What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?",
    "世人哪，耶和华已指示你何为善。他向你所要的是什么呢？只要你行公义，好怜悯，存谦卑的心，与你的神同行。"
+  ],
+  "Micah 6:11": [
+   "Shall I be pure with dishonest scales, and with a bag of deceitful weights?",
+   "我若用不公道的天平和囊中诡诈的法码，岂可算为清洁呢？"
   ],
   "Nahum 1:7": [
    "Yahweh is good, a stronghold in the day of trouble; and he knows those who take refuge in him.",
@@ -4792,6 +4832,10 @@
   "Luke 15:32": [
    "But it was appropriate to celebrate and be glad, for this, your brother, was dead, and is alive again. He was lost, and is found.’ ”",
    "只是你这个兄弟是死而复活、失而又得的，所以我们理当欢喜快乐。』」"
+  ],
+  "Luke 16:10": [
+   "He who is faithful in a very little is faithful also in much. He who is dishonest in a very little is also dishonest in much.",
+   "人在最小的事上忠心，在大事上也忠心；在最小的事上不义，在大事上也不义。"
   ],
   "Luke 16:31": [
    "“He said to him, ‘If they don’t listen to Moses and the prophets, neither will they be persuaded if one rises from the dead.’ ”",
@@ -6721,6 +6765,10 @@
    "For you know the grace of our Lord Jesus Christ, that though he was rich, yet for your sakes he became poor, that you through his poverty might become rich.",
    "你们知道我们主耶稣基督的恩典：他本来富足，却为你们成了贫穷，叫你们因他的贫穷，可以成为富足。"
   ],
+  "II Corinthians 8:21": [
+   "Having regard for honorable things, not only in the sight of the Lord, but also in the sight of men.",
+   "我们留心行光明的事，不但在主面前，就在人面前也是这样。"
+  ],
   "II Corinthians 9:6": [
    "Remember this: he who sows sparingly will also reap sparingly. He who sows bountifully will also reap bountifully.",
    "「少种的少收，多种的多收」，这话是真的。"
@@ -6984,6 +7032,10 @@
   "Ephesians 4:27": [
    "and don’t give place to the devil.",
    "也不可给魔鬼留地步。"
+  ],
+  "Ephesians 4:28": [
+   "Let him who stole steal no more; but rather let him labor, producing with his hands something that is good, that he may have something to give to him who has need.",
+   "从前偷窃的，不要再偷；总要劳力，亲手做正经事，就可有余分给那缺少的人。"
   ],
   "Ephesians 4:29": [
    "Let no corrupt speech proceed out of your mouth, but only what is good for building others up as the need may be, that it may give grace to those who hear.",
@@ -7864,6 +7916,10 @@
   "James 4:17": [
    "To him therefore who knows to do good, and doesn’t do it, to him it is sin.",
    "人若知道行善，却不去行，这就是他的罪了。"
+  ],
+  "James 5:4": [
+   "Behold, the wages of the laborers who mowed your fields, which you have kept back by fraud, cry out, and the cries of those who reaped have entered into the ears of the Lord of Armies.",
+   "工人给你们收割庄稼，你们亏欠他们的工钱，这工钱有声音呼叫，并且那收割之人的冤声已经入了万军之主的耳了。"
   ],
   "James 5:7": [
    "Be patient therefore, brothers, until the coming of the Lord. Behold, the farmer waits for the precious fruit of the earth, being patient over it, until it receives the early and late rain.",
