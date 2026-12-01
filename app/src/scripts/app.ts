@@ -160,6 +160,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/05-manuscripts', reason: { zh: '想查证 · 抄本是怎样保存的', en: 'Checking the evidence · How the manuscripts were kept' } },
     { id: 'curious/08-how-to-look-up-a-verse', reason: { zh: '动手做 · 选一卷福音书开始读', en: 'Try it · Pick a Gospel and start reading' } },
     { id: 'seeking/35-other-gospels', reason: { zh: '接着想 · 其他的“福音书”呢？多马福音、犹大福音和新约正典', en: "Thinking further · What about the other “gospels”?" } },
+    { id: 'seeking/42-the-virgin-birth', reason: { zh: '接着想 · 童女怀孕：圣经怎样说，学者怎样争论？', en: "Thinking further · The virgin birth: what Scripture says and what scholars debate" } },
   ],
   'seeking/11-what-is-sin': [
     { id: 'seeking/12-grace', reason: { zh: '接着读 · 恩典', en: 'Next · Grace' } },
@@ -1516,6 +1517,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Background · The early church and the creeds" } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
     { id: 'seeking/40-did-constantine-choose-the-bible', reason: { zh: '相关问题 · 新约的书卷是君士坦丁定的吗？', en: "Related question · Did Constantine decide which books are in the New Testament?" } },
+  ],
+  'seeking/42-the-virgin-birth': [
+    { id: 'seeking/35-other-gospels', reason: { zh: '接着想 · 其他的“福音书”呢？多马福音、犹大福音和新约正典', en: "Thinking further · What about the other “gospels”? Thomas, Judas, and the New Testament canon" } },
+    { id: 'curious/16-the-birth-of-jesus', reason: { zh: '入门 · 耶稣的降生：圣诞节在纪念什么？', en: "First look · The birth of Jesus: what does Christmas remember?" } },
+    { id: 'seeking/27-can-miracles-happen', reason: { zh: '相关问题 · 现代人还能相信神迹吗？', en: "Related question · Can a modern person believe in miracles?" } },
+    { id: 'deeper/44-mary-across-traditions', reason: { zh: '读深一点 · 马利亚：各传统怎样看耶稣的母亲', en: "Going deeper · Mary: how the traditions see the mother of Jesus" } },
   ],
 };
 
