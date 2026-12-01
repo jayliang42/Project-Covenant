@@ -1450,6 +1450,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'deeper/123-the-desert-fathers', reason: { zh: '读深一点 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Going deeper · The Desert Fathers: Antony, Pachomius, and the beginnings of monastic life" } },
+    { id: 'new/57-keeping-a-journal', reason: { zh: '接着读 · 写灵修笔记：记下神的作为', en: "Next · Keeping a journal: recording what God has done" } },
   ],
   'seeking/40-did-constantine-choose-the-bible': [
     { id: 'seeking/35-other-gospels', reason: { zh: '背景 · 其他的“福音书”呢？多马福音、犹大福音和新约正典', en: "Background · What about the other “gospels”? Thomas, Judas, and the New Testament canon" } },
@@ -1523,6 +1524,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '入门 · 耶稣的降生：圣诞节在纪念什么？', en: "First look · The birth of Jesus: what does Christmas remember?" } },
     { id: 'seeking/27-can-miracles-happen', reason: { zh: '相关问题 · 现代人还能相信神迹吗？', en: "Related question · Can a modern person believe in miracles?" } },
     { id: 'deeper/44-mary-across-traditions', reason: { zh: '读深一点 · 马利亚：各传统怎样看耶稣的母亲', en: "Going deeper · Mary: how the traditions see the mother of Jesus" } },
+  ],
+  'new/57-keeping-a-journal': [
+    { id: 'new/39-giving-thanks', reason: { zh: '相关一课 · 感恩：不可忘记他的一切恩惠', en: "Related lesson · Giving thanks: do not forget all his benefits" } },
+    { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
+    { id: 'new/01-reading-every-day', reason: { zh: '背景 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Background · How to read a little every day (observe, interpret, apply)" } },
+    { id: 'deeper/135-the-stone-thread', reason: { zh: '读深一点 · 磐石主线：从“他是磐石”到“活石”', en: "Going deeper · The rock thread: from “the Rock” to “living stones”" } },
   ],
 };
 
