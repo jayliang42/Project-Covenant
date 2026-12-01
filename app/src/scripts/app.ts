@@ -38,6 +38,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '相关问题 · 恩典和道德努力有什么不同', en: 'Related question · How grace differs from moral effort' } },
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 用主祷文祷告', en: 'Try it · Praying the Lord’s Prayer' } },
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '接着读 · 登山宝训：一段一段读马太福音 5–7 章', en: "Next · The Sermon on the Mount, section by section" } },
+    { id: 'curious/65-the-good-samaritan', reason: { zh: '相关一课 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Related lesson · The parable of the Good Samaritan: who is my neighbour?" } },
   ],
   'seeking/01-questions-are-welcome': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '最常问 · 良善的神和苦难', en: 'Most asked · A good God and suffering' } },
@@ -760,6 +761,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '读深一点 · 罗马帝国里的早期基督徒', en: "Going deeper · Early Christians in the Roman Empire" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer" } },
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
+    { id: 'curious/65-the-good-samaritan', reason: { zh: '背景 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Background · The parable of the Good Samaritan: who is my neighbour?" } },
   ],
   'curious/29-joseph': [
     { id: 'curious/10-out-of-egypt', reason: { zh: '接着读 · 出埃及：神先拯救，再立约', en: "Next · Out of Egypt" } },
@@ -1310,6 +1312,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/35-stephen-and-philip', reason: { zh: '相关一课 · 司提反和腓利：福音走出耶路撒冷', en: "Related lesson · Stephen and Philip: the gospel moves beyond Jerusalem" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
     { id: 'deeper/138-the-herods', reason: { zh: '接着读 · 新约里的几个希律', en: "Next · The Herods of the New Testament" } },
+    { id: 'curious/65-the-good-samaritan', reason: { zh: '相关一课 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Related lesson · The parable of the Good Samaritan: who is my neighbour?" } },
   ],
   'deeper/134-walking-with-a-new-believer': [
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 马可福音（一）：这到底是谁？（1:1–8:26）', en: "Try it · Mark (1): Who then is this? (1:1–8:26)" } },
@@ -1680,6 +1683,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
     { id: 'deeper/57-giving-a-short-talk', reason: { zh: '动手做 · 怎样预备一次简短的分享', en: "Try it · How to prepare a short talk on a passage" } },
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
+  ],
+  'curious/65-the-good-samaritan': [
+    { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣教导了什么：登山宝训与比喻', en: "Background · What Jesus taught: the Sermon on the Mount and parables" } },
+    { id: 'curious/19-the-lost-son', reason: { zh: '接着读 · 浪子的比喻：一位父亲和两个儿子', en: "Next · The parable of the lost son: a father and two sons" } },
+    { id: 'deeper/133-the-samaritans', reason: { zh: '读深一点 · 撒马利亚人：近邻和外人', en: "Going deeper · The Samaritans: neighbours and outsiders" } },
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '读深一点 · 怎样读耶稣的比喻', en: "Going deeper · How to read Jesus' parables" } },
+    { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
   ],
 };
 

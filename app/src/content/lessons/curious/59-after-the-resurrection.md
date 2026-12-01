@@ -6,7 +6,7 @@ summary:
   zh: "耶稣复活以后，“四十天之久”向门徒显现。两个灰心的门徒在去以马忤斯的路上遇见他，却认不出他；多马说“我非看见……我总不信”，八天以后耶稣来到他面前；几个门徒打鱼一夜没有收获，天亮时有人在岸上请他们吃早饭。本课读这三次相遇，看复活的耶稣怎样对待灰心、疑惑和失败的人。"
   en: "After his resurrection Jesus appeared to his disciples “over a period of forty days.” Two discouraged disciples met him on the road to Emmaus but did not recognise him; Thomas said, “Unless I see ... I will not believe,” and eight days later Jesus stood before him; some disciples fished all night and caught nothing, and at dawn someone on the shore invited them to breakfast. This lesson reads these three meetings and sees how the risen Jesus treats the discouraged, the doubting, and those who have failed."
 unit: jesus
-order: 19
+order: 20
 minutes: 7
 status: published
 review: checked
