@@ -512,6 +512,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/09-one-god-three-persons', reason: { zh: '接着想 · 耶稣是神，神只有一位', en: "Thinking further · Jesus is God, and God is one" } },
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会怎样用信经说明耶稣是谁', en: "Background · How the early creeds stated who Jesus is" } },
     { id: 'seeking/45-did-early-christians-worship-jesus', reason: { zh: '想查证 · 耶稣是神，是后来才有的说法吗？', en: "Checking the evidence · Was Jesus' divinity a later idea?" } },
+    { id: 'seeking/51-isaiah-53', reason: { zh: '接着想 · 以赛亚书 53 章说的是谁？', en: "Thinking further · Who is Isaiah 53 about?" } },
   ],
   'new/25-growing-in-character': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 各传统怎样理解成圣', en: "Going deeper · How the traditions understand sanctification" } },
@@ -2129,6 +2130,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: "Going deeper · How to read Revelation" } },
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '相关一课 · 基督再来和“千禧年”：几种末世观', en: "Related lesson · The return of Christ and the “millennium”: views of the end" } },
     { id: 'deeper/116-weights-and-measures', reason: { zh: '背景 · 圣经里的长度和容量：肘、里和伊法', en: "Background · Measures in the Bible: cubits, stadia, and ephahs" } },
+  ],
+  'seeking/51-isaiah-53': [
+    { id: 'seeking/45-did-early-christians-worship-jesus', reason: { zh: '接着想 · 耶稣是神，是后来才有的说法吗？', en: "Thinking further · Was Jesus' divinity a later idea?" } },
+    { id: 'curious/47-isaiah', reason: { zh: '入门 · 以赛亚：圣者的异象和受苦的仆人', en: "First look · Isaiah: a vision of the Holy One and the suffering servant" } },
+    { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: "Going deeper · How to read the prophets" } },
   ],
 };
 
