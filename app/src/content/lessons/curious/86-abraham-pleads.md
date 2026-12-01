@@ -1,0 +1,77 @@
+---
+title:
+  zh: "亚伯拉罕为所多玛求情：“审判全地的主岂不行公义吗？”"
+  en: "Abraham pleads for Sodom: “Shouldn't the Judge of all the earth do right?”"
+summary:
+  zh: "三位客人来到亚伯拉罕的帐棚，应许撒拉明年要生一个儿子。临走的时候，神把要审判所多玛的事告诉亚伯拉罕。亚伯拉罕“近前来”，从五十个义人一路求到十个：“审判全地的主岂不行公义吗？”本课读创世记 18 章，看亚伯拉罕怎样和神说话，以及这个故事对代祷、对神的公义和怜悯有什么启发。"
+  en: "Three visitors came to Abraham's tent and promised that Sarah would have a son the next year. As they left, God told Abraham that he was about to judge Sodom. Abraham “came near” and pleaded, from fifty righteous people all the way down to ten: “Shouldn't the Judge of all the earth do right?” This lesson reads Genesis 18 and sees how Abraham spoke with God and what the story shows about intercession and about God's justice and mercy."
+unit: big-story
+order: 6
+minutes: 6
+status: published
+review: checked
+art: abraham-stars
+scripture:
+  - ref: 创世记 18:25
+    refEn: Genesis 18:25
+    text:
+      zh: "将义人与恶人同杀，将义人与恶人一样看待，这断不是你所行的。审判全地的主岂不行公义吗？”"
+      en: "May it be far from you to do things like that, to kill the righteous with the wicked, so that the righteous should be like the wicked. May that be far from you. Shouldn’t the Judge of all the earth do right?”"
+  - ref: 创世记 18:14
+    refEn: Genesis 18:14
+    text:
+      zh: "耶和华岂有难成的事吗？到了日期，明年这时候，我必回到你这里，撒拉必生一个儿子。”"
+      en: "Is anything too hard for Yahweh? At the set time I will return to you, when the season comes round, and Sarah will have a son.”"
+reflect:
+  - { zh: "亚伯拉罕为一个不属于自己的城求情。你可以为哪一个地方或哪一群人代祷？", en: "Abraham pleaded for a city that was not his own. For what place or group of people could you pray?" }
+  - { zh: "亚伯拉罕说“我虽然是灰尘，还敢对主说话”。你祷告的时候，怎样同时带着谦卑和胆量？", en: "Abraham said, “I am dust and ashes,” yet he spoke to the Lord. How can you pray with both humility and boldness?" }
+check:
+  - q: { zh: "亚伯拉罕最后求到城里有几个义人，神就不毁灭那城？", en: "In the end, how many righteous people did Abraham ask about, for whose sake God would not destroy the city?" }
+    options:
+      - { zh: "十个", en: "Ten" }
+      - { zh: "五十个", en: "Fifty" }
+      - { zh: "一个", en: "One" }
+    answer: 0
+    explain: { zh: "见创世记 18:32。", en: "See Genesis 18:32." }
+  - q: { zh: "神毁灭平原诸城的时候，为什么打发罗得出来？", en: "When God destroyed the cities of the plain, why did he send Lot out?" }
+    options:
+      - { zh: "神记念亚伯拉罕", en: "God remembered Abraham" }
+      - { zh: "罗得自己跑得快", en: "Lot ran fast on his own" }
+      - { zh: "城里的人帮助他", en: "The people of the city helped him" }
+    answer: 0
+    explain: { zh: "见创世记 19:29。", en: "See Genesis 19:29." }
+---
+
+## 帐棚门口的客人 | Visitors at the tent door
+
+“耶和华在幔利橡树那里向亚伯拉罕显现出来。那时正热，亚伯拉罕坐在帐棚门口，举目观看，见有三个人在对面站着。”亚伯拉罕跑去迎接他们，预备饼和牛犊款待他们（创 18:1-8）。客人说，明年这时候撒拉必生一个儿子。撒拉在帐棚里暗笑，神说：“耶和华岂有难成的事吗？”（创 18:14）。<br>
+“Yahweh appeared to him by the oaks of Mamre, as he sat in the tent door in the heat of the day. He lifted up his eyes and looked, and saw that three men stood near him.” Abraham ran to meet them and prepared bread and a calf for them (Genesis 18:1-8). The visitors said that by the same time next year Sarah would have a son. Sarah laughed inside the tent, and the Lord said, “Is anything too hard for Yahweh?” (Genesis 18:14).
+
+## 神不瞒着亚伯拉罕 | God does not hide it from Abraham
+
+客人要往所多玛去。神说：“我所要做的事岂可瞒着亚伯拉罕呢？”神眷顾亚伯拉罕，“为要叫他吩咐他的众子和他的眷属遵守我的道，秉公行义”（创 18:17-19）。神又说：“所多玛和蛾摩拉的罪恶甚重，声闻于我。我现在要下去，察看他们所行的”（创 18:20-21）。<br>
+The visitors set out toward Sodom. The Lord said, “Will I hide from Abraham what I do?” He had chosen Abraham “that he may command his children and his household after him, that they may keep the way of Yahweh, to do righteousness and justice” (Genesis 18:17-19). The Lord said, “Because the cry of Sodom and Gomorrah is great, and because their sin is very grievous, I will go down now, and see” (Genesis 18:20-21).
+
+## 从五十到十 | From fifty to ten
+
+亚伯拉罕近前来，说：“无论善恶，你都要剿灭吗？假若那城里有五十个义人，你还剿灭那地方吗？”他接着说：“审判全地的主岂不行公义吗？”（创 18:23-25）。神说，若有五十个义人，就为他们饶恕那城。<br>
+Abraham came near, and said, “Will you consume the righteous with the wicked? What if there are fifty righteous within the city?” He went on, “Shouldn't the Judge of all the earth do right?” (Genesis 18:23-25). The Lord said that if there were fifty righteous people, he would spare the city for their sake.
+
+亚伯拉罕说：“我虽然是灰尘，还敢对主说话”（创 18:27）。他一次又一次地问：四十五个呢？四十个呢？三十个、二十个呢？最后他说：“求主不要动怒，我再说这一次，假若在那里见有十个呢？”神回答：“为这十个的缘故，我也不毁灭那城”（创 18:32）。<br>
+Abraham said, “See now, I have taken it on myself to speak to the Lord, although I am dust and ashes” (Genesis 18:27). Again and again he asked: what about forty-five? forty? thirty? twenty? Finally he said, “Oh don't let the Lord be angry, and I will speak just once more. What if ten are found there?” The Lord answered, “I will not destroy it for the ten's sake” (Genesis 18:32).
+
+## 神记念亚伯拉罕 | God remembered Abraham
+
+后来，那城里连十个义人也没有。可是天使拉着亚伯拉罕的侄子罗得和他家人的手，“因为耶和华怜恤罗得”，把他们领出城外（创 19:16）。“当神毁灭平原诸城的时候，他记念亚伯拉罕……就打发罗得从倾覆之中出来”（创 19:29）。罗得的妻子却回头看，耶稣后来提醒人：“你们要回想罗得的妻子”（路 17:32）。<br>
+In the end not even ten righteous people were found. Yet the angels took the hands of Abraham's nephew Lot and his family, “Yahweh being merciful to him,” and brought them out of the city (Genesis 19:16). “When God destroyed the cities of the plain, God remembered Abraham, and sent Lot out of the middle of the overthrow” (Genesis 19:29). Lot's wife looked back, and Jesus later warned, “Remember Lot's wife!” (Luke 17:32).
+
+## 为别人求情 | Pleading for others
+
+亚伯拉罕为一个不属于自己的城求情。摩西也曾在神面前为犯罪的百姓恳求（出 32:11）。保罗说：“第一要为万人恳求、祷告、代求、祝谢”（提前 2:1）。“义人祈祷所发的力量是大有功效的”（雅 5:16）。今天，耶稣自己“长远活着，替他们祈求”（来 7:25）。<br>
+Abraham pleaded for a city that was not his own. Moses too pleaded with God for a people who had sinned (Exodus 32:11). Paul says, “first of all, that petitions, prayers, intercessions, and givings of thanks be made for all men” (1 Timothy 2:1). “The insistent prayer of a righteous person is powerfully effective” (James 5:16). Today Jesus himself “lives forever to make intercession for them” (Hebrews 7:25).
+
+亚伯拉罕的问题也是很多人的问题：神的审判公平吗？这个故事显示，神愿意听人真诚的提问，他的审判是公义的，他也乐意施怜悯。<br>
+Abraham's question is the question of many: is God's judgment fair? This story shows that God listens to sincere questions, that his judgment is just, and that he delights to show mercy.
+
+“为别人祷告”一课讲怎样代祷，“亚伯拉罕：一个家族和一个应许”一课讲亚伯拉罕的故事。<br>
+The lesson on praying for others explains how to intercede, and the lesson on Abraham tells his story.

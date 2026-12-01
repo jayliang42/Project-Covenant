@@ -1360,7 +1360,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/52-hagar': [
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
     { id: 'deeper/117-the-names-of-god', reason: { zh: '读深一点 · 神的名字：神、耶和华、全能者和阿爸父', en: "Going deeper · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
-    { id: 'curious/63-isaac-and-rebekah', reason: { zh: '接着读 · 以撒和利百加：井旁的祷告', en: "Next · Isaac and Rebekah: a prayer at the well" } },
+    { id: 'curious/86-abraham-pleads', reason: { zh: '接着读 · 亚伯拉罕为所多玛求情：“审判全地的主岂不行公义吗？”', en: "Next · Abraham pleads for Sodom: “Shouldn't the Judge of all the earth do right?”" } },
   ],
   'new/50-grief': [
     { id: 'new/47-hope', reason: { zh: '背景 · 盼望：灵魂的锚', en: "Background · Hope: an anchor for the soul" } },
@@ -2156,6 +2156,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Related lesson · Qingming, New Year, and ancestral rites: how believers honour their ancestors" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '读深一点 · 陪伴受苦的人：探访、倾听和关怀', en: "Going deeper · Walking with those who suffer: visiting, listening, and care" } },
     { id: 'curious/77-lazarus', reason: { zh: '入门 · 拉撒路：耶稣哭了，又叫死人出来', en: "First look · Lazarus: Jesus wept, and called the dead man out" } },
+  ],
+  'curious/86-abraham-pleads': [
+    { id: 'curious/63-isaac-and-rebekah', reason: { zh: '接着读 · 以撒和利百加：井旁的祷告', en: "Next · Isaac and Rebekah: a prayer at the well" } },
+    { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
+    { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
+    { id: 'seeking/16-hell-and-judgment', reason: { zh: '相关问题 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Related question · Hell and judgment: how could a loving God condemn anyone?" } },
   ],
 };
 

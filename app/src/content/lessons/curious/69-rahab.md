@@ -6,7 +6,7 @@ summary:
   zh: "喇合是耶利哥城里的一个妓女，也是迦南人。以色列的探子来到她家，她把他们藏起来，说：“耶和华你们的神本是上天下地的神。”她和全家因此得救，后来她的名字出现在耶稣的家谱里。本课读喇合的故事，看神怎样接纳一个意想不到的人。"
   en: "Rahab was a prostitute in Jericho and a Canaanite. When Israel's spies came to her house, she hid them and said, “Yahweh your God, he is God in heaven above, and on earth beneath.” She and her family were saved, and later her name appears in Jesus' genealogy. This lesson reads Rahab's story and sees how God welcomes an unexpected person."
 unit: big-story
-order: 15
+order: 16
 minutes: 6
 status: published
 review: checked
