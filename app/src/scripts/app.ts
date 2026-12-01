@@ -1219,6 +1219,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/07-doubt-and-temptation', reason: { zh: '入门 · 有疑惑、受试探的时候', en: "First look · When doubts and temptations come" } },
     { id: 'deeper/52-guide-ephesians', reason: { zh: '相关一课 · 逐卷导读：以弗所书', en: "Related lesson · Book guide: Ephesians" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
+    { id: 'deeper/144-the-church', reason: { zh: '接着读 · 教会是什么？“独一、神圣、大公、使徒的教会”', en: "Next · What is the church? “One, holy, catholic, and apostolic”" } },
   ],
   'curious/44-moses': [
     { id: 'curious/10-out-of-egypt', reason: { zh: '背景 · 出埃及：神先拯救，再立约', en: "Background · Out of Egypt: God rescues first, then makes a covenant" } },
@@ -1491,6 +1492,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/43-friendship', reason: { zh: '背景 · 朋友：圣经怎样讲友谊', en: "Background · Friends: what the Bible says about friendship" } },
     { id: 'new/29-small-groups', reason: { zh: '动手做 · 小组和团契：在几个人中间成长', en: "Try it · Small groups and fellowship: growing among a few" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
+  ],
+  'deeper/144-the-church': [
+    { id: 'deeper/62-the-three-great-traditions', reason: { zh: '读深一点 · 天主教、东正教和新教：三大传统概览', en: "Going deeper · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
+    { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
+    { id: 'new/13-the-church-and-the-communion-of-saints', reason: { zh: '入门 · 我信圣而公之教会，我信圣徒相通', en: "First look · I believe in the holy catholic church, the communion of saints" } },
+    { id: 'deeper/42-church-government', reason: { zh: '相关一课 · 教会怎样治理：主教制、长老制和会众制', en: "Related lesson · How churches are governed: episcopal, presbyterian, and congregational" } },
   ],
 };
 
