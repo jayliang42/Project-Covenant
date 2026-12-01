@@ -1686,8 +1686,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'new/64-humility': [
     { id: 'new/25-growing-in-character', reason: { zh: '背景 · 品格的成长：圣灵所结的果子', en: "Background · Growing in character: the fruit of the Spirit" } },
-    { id: 'new/60-love', reason: { zh: '接着读 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Next · Love is patient: reading 1 Corinthians 13" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
+    { id: 'new/73-where-worth-comes-from', reason: { zh: '接着读 · 我的价值从哪里来？', en: "Next · Where does my worth come from?" } },
   ],
   'deeper/153-chrysostom': [
     { id: 'deeper/104-augustine', reason: { zh: '接着读 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Next · Augustine: the Confessions and the City of God" } },
@@ -1921,6 +1921,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/38-ruth', reason: { zh: '入门 · 路得：外族寡妇和大卫的家谱', en: "First look · Ruth: a foreign widow in David's family tree" } },
     { id: 'curious/64-amos-and-micah', reason: { zh: '相关一课 · 阿摩司和弥迦：神向你所要的是什么', en: "Related lesson · Amos and Micah: what God requires of you" } },
     { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
+  ],
+  'new/73-where-worth-comes-from': [
+    { id: 'new/60-love', reason: { zh: '接着读 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Next · Love is patient: reading 1 Corinthians 13" } },
+    { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
+    { id: 'deeper/103-the-image-thread', reason: { zh: '读深一点 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Going deeper · The image thread: from “in God's image” to “transformed into the same image”" } },
+    { id: 'seeking/31-what-is-life-for', reason: { zh: '相关问题 · 人活着是为了什么？', en: "Related question · What is life for?" } },
+    { id: 'new/53-phones-and-screens', reason: { zh: '相关一课 · 手机和网络：在屏幕前跟随耶稣', en: "Related lesson · Phones and the internet: following Jesus in front of a screen" } },
   ],
 };
 
