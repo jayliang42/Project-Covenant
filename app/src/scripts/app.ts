@@ -374,6 +374,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关一课 · 如果神良善，为什么有苦难', en: "Related lesson · If God is good, why is there suffering?" } },
     { id: 'deeper/11-ancient-near-east', reason: { zh: '读深一点 · 古代近东的背景', en: "Going deeper · The ancient Near East background" } },
     { id: 'deeper/92-guide-joshua-judges', reason: { zh: '背景 · 逐卷导读：约书亚记和士师记', en: "Background · Book guide: Joshua and Judges" } },
+    { id: 'seeking/34-same-god-in-both-testaments', reason: { zh: '接着想 · 旧约的神和新约的神是同一位吗？', en: "Thinking further · Is the God of the Old Testament the same as the God of the New?" } },
   ],
   'seeking/15-wrongs-done-by-the-church': [
     { id: 'deeper/15-the-reformation', reason: { zh: '读深一点 · 宗教改革', en: "Going deeper · The Reformation" } },
@@ -1198,6 +1199,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/10-out-of-egypt', reason: { zh: '背景 · 出埃及：神先拯救，再立约', en: "Background · Out of Egypt: God rescues first, then makes a covenant" } },
     { id: 'deeper/22-guide-exodus', reason: { zh: '读深一点 · 逐卷导读：出埃及记', en: "Going deeper · Book guide: Exodus" } },
     { id: 'deeper/117-the-names-of-god', reason: { zh: '相关一课 · 神的名字：神、耶和华、全能者和阿爸父', en: "Related lesson · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
+  ],
+  'seeking/34-same-god-in-both-testaments': [
+    { id: 'seeking/16-hell-and-judgment', reason: { zh: '接着想 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Thinking further · Hell and judgment: how could a loving God condemn anyone?" } },
+    { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
+    { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
   ],
 };
 
