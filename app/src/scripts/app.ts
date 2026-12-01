@@ -101,6 +101,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/02-reading-the-ot-through-christ': [
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 第二圣殿时期', en: 'Background · The Second Temple period' } },
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '相关一课 · 信经里的耶稣基督', en: 'Related lesson · Jesus Christ in the Creed' } },
+    { id: 'deeper/187-how-the-nt-quotes-the-ot', reason: { zh: '读深一点 · 新约怎样引用旧约：应验、模式和鉴戒', en: "Going deeper · How the New Testament quotes the Old: fulfilment, pattern, and example" } },
   ],
   'deeper/03-second-temple-world': [
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 约瑟夫斯、塔西佗和考古铭文', en: 'Checking the evidence · Josephus, Tacitus, and inscriptions' } },
@@ -1751,6 +1752,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '接着读 · 怎样读旧约的叙事和律法', en: "Next · How to read Old Testament narrative and law" } },
     { id: 'curious/46-jeremiah', reason: { zh: '相关一课 · 耶利米：流泪的先知和新约的应许', en: "Related lesson · Jeremiah: the weeping prophet and the promise of a new covenant" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '读深一点 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Going deeper · Original languages and tools" } },
+    { id: 'deeper/187-how-the-nt-quotes-the-ot', reason: { zh: '相关一课 · 新约怎样引用旧约：应验、模式和鉴戒', en: "Related lesson · How the New Testament quotes the Old: fulfilment, pattern, and example" } },
   ],
   'seeking/45-did-early-christians-worship-jesus': [
     { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '背景 · 耶稣自己说他是谁？', en: "Background · Who did Jesus say he was?" } },
@@ -2347,6 +2349,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/47-isaiah', reason: { zh: '接着读 · 以赛亚：圣者的异象和受苦的仆人', en: "Next · Isaiah: a vision of the Holy One and the suffering servant" } },
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
+  ],
+  'deeper/187-how-the-nt-quotes-the-ot': [
+    { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '背景 · 怎样在旧约里读出基督', en: "Background · How to read the Old Testament through Christ" } },
+    { id: 'deeper/155-reading-in-context', reason: { zh: '相关一课 · 读上下文：几节容易被单独拿出来读的经文', en: "Related lesson · Reading in context: verses easily lifted out of their setting" } },
+    { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Try it · Original languages and study tools: methods you can use without Hebrew or Greek" } },
   ],
 };
 
