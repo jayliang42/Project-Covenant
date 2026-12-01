@@ -1,0 +1,77 @@
+---
+title:
+  zh: "认罪：各传统怎样做"
+  en: "Confession: how the traditions practise it"
+summary:
+  zh: "圣经说“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪”，又说“你们要彼此认罪，互相代求”。基督徒都认罪，可是方式不同：天主教有告解圣事，东正教在圣像前认罪，路德宗保留私人认罪和赦罪，圣公会说“人人可以，无人必须，有人应当”，改革宗多在崇拜中一起认罪。本课看圣经的基础和各传统的做法。"
+  en: "Scripture says, “If we confess our sins, he is faithful and righteous to forgive us,” and, “Confess your offenses to one another, and pray for one another.” All Christians confess sin, but in different ways: Catholics have the sacrament of penance, Orthodox confess before an icon, Lutherans keep private confession and absolution, Anglicans say “all may, none must, some should,” and Reformed churches mostly confess together in worship. This lesson looks at the biblical basis and the traditions' practices."
+unit: church-teaching
+order: 10
+minutes: 7
+status: published
+review: checked
+art: open-hands
+scripture:
+  - ref: 约翰一书 1:9
+    refEn: 1 John 1:9
+    text:
+      zh: "我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。"
+      en: "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness."
+  - ref: 雅各书 5:16
+    refEn: James 5:16
+    text:
+      zh: "所以你们要彼此认罪，互相代求，使你们可以得医治。义人祈祷所发的力量是大有功效的。"
+      en: "Confess your offenses to one another, and pray for one another, that you may be healed. The insistent prayer of a righteous person is powerfully effective."
+reflect:
+  - { zh: "你平时怎样认罪？有没有一件事一直藏在心里，需要带到神面前？", en: "How do you usually confess sin? Is there something you have kept hidden that you need to bring to God?" }
+  - { zh: "你身边有没有一个可以彼此认罪、互相代求的人？", en: "Is there someone with whom you can confess and pray for one another?" }
+check:
+  - q: { zh: "圣公会对私人认罪的态度常被概括为哪句话？", en: "How is the Anglican attitude to private confession often summarised?" }
+    options:
+      - { zh: "人人可以，无人必须，有人应当", en: "All may; none must; some should" }
+      - { zh: "人人必须", en: "Everyone must" }
+      - { zh: "禁止私人认罪", en: "Private confession is forbidden" }
+    answer: 0
+    explain: { zh: "这句话表示私人认罪是可选的。", en: "The phrase means private confession is optional." }
+  - q: { zh: "改革宗教会认罪的常规方式是什么？", en: "What is the normal form of confession in Reformed churches?" }
+    options:
+      - { zh: "在崇拜中一起认罪", en: "Corporate confession in worship" }
+      - { zh: "只向神父告解", en: "Only confession to a priest" }
+      - { zh: "从不认罪", en: "Never confessing" }
+    answer: 0
+    explain: { zh: "改革宗也引用雅各书 5:16 鼓励彼此认罪。", en: "Reformed churches also cite James 5:16 to encourage confessing to one another." }
+sources:
+  - label: { zh: "认罪（宗教）（维基百科）", en: "Confession (religion) (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Confession_(religion)"
+---
+
+## 圣经的基础 | The biblical basis
+
+大卫说：“我闭口不认罪的时候，因终日唉哼而骨头枯干”（诗 32:3）。“我向你陈明我的罪，不隐瞒我的恶。我说：我要向耶和华承认我的过犯，你就赦免我的罪恶”（诗 32:5）。箴言说：“遮掩自己罪过的，必不亨通；承认离弃罪过的，必蒙怜恤”（箴 28:13）。<br>
+David says, “When I kept silence, my bones wasted away through my groaning all day long” (Psalm 32:3). “I acknowledged my sin to you. I didn't hide my iniquity. I said, I will confess my transgressions to Yahweh, and you forgave the iniquity of my sin” (Psalm 32:5). Proverbs says, “He who conceals his sins doesn't prosper, but whoever confesses and renounces them finds mercy” (Proverbs 28:13).
+
+新约说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪”（约壹 1:9），也说：“你们要彼此认罪，互相代求，使你们可以得医治”（雅 5:16）。耶稣复活以后对门徒说：“你们受圣灵！你们赦免谁的罪，谁的罪就赦免了；你们留下谁的罪，谁的罪就留下了”（约 20:22-23）。各传统对这些经文有不同的理解。<br>
+The New Testament says, “If we confess our sins, he is faithful and righteous to forgive us the sins” (1 John 1:9), and, “Confess your offenses to one another, and pray for one another, that you may be healed” (James 5:16). After his resurrection Jesus told his disciples, “Receive the Holy Spirit! If you forgive anyone's sins, they have been forgiven them. If you retain anyone's sins, they have been retained” (John 20:22-23). The traditions understand these passages differently.
+
+## 各传统的做法 | The traditions' practices
+
+- **天主教**：告解圣事（也叫和好圣事）是信徒承认受洗以后所犯的罪的方式。罪借着神父的职分由神赦免。神父有责任对告解的内容保密。<br>
+  **Catholic**: the sacrament of penance (or reconciliation) is how believers confess sins committed after baptism. These sins are absolved by God through the ministry of a priest. Priests have a duty never to reveal what they learn in confession.
+- **东正教**：神父只是见证人，是神所使用的器皿。认罪常常在耶稣基督的圣像前进行。<br>
+  **Eastern Orthodox**: the priest stands only as a witness and vessel used by God. Confession often takes place before an icon of Jesus Christ.
+- **路德宗**：信徒可以私下向牧师认罪，牧师宣告赦罪：“我奉父、子、圣灵的名赦免你一切的罪。”路德的《小要理问答》说，牧师承诺不把私人认罪的内容告诉别人。<br>
+  **Lutheran**: believers may confess privately to a pastor, who pronounces absolution: “I forgive you all your sins in the name of the Father and of the Son and of the Holy Spirit.” Luther's Small Catechism says the pastor is pledged not to tell anyone what is confessed privately.
+- **圣公会**：私人认罪是可选的，常被概括为“人人可以，无人必须，有人应当”。<br>
+  **Anglican**: private confession is optional, often summed up as “All may; none must; some should.”
+- **改革宗和其他新教**：改革宗教会以崇拜中的集体认罪为常规；第二瑞士信条也引用雅各书 5:16，鼓励彼此认罪。重洗派的群体鼓励信徒向彼此或向长老认罪。<br>
+  **Reformed and other Protestants**: Reformed churches treat corporate confession in worship as the norm; the Second Helvetic Confession also cites James 5:16 to encourage confessing to one another. Anabaptist groups encourage confession to one another or to the elders.
+
+## 共同的地方 | What they share
+
+各传统都相信，赦罪的源头是神。法利赛人说：“除了神以外，谁能赦罪呢？”（可 2:7）。税吏“远远地站着……只捶着胸说：神啊，开恩可怜我这个罪人！”（路 18:13）。雅各书也把彼此认罪和得医治连在一起（雅 5:16）。<br>
+All the traditions hold that forgiveness comes from God. The Pharisees asked, “Who can forgive sins but God alone?” (Mark 2:7). The tax collector, “standing far away ... beat his breast, saying, ‘God, be merciful to me, a sinner!’” (Luke 18:13). James also links confessing to one another with healing (James 5:16).
+
+## 实际的建议 | A practical suggestion
+
+可以每天在祷告中向神认罪；也可以找一位可信任、能保密的成熟信徒，彼此认罪，互相代求。如果涉及伤害别人或违法的事，除了认罪，还需要承担责任，必要时寻求外部的帮助。“信主以后又犯错了，怎么办？”一课讲到更多。<br>
+You can confess to God daily in prayer, and you can find a trusted, discreet, mature believer with whom to confess and pray for one another. Where harm to others or illegal acts are involved, confession must also come with taking responsibility and, where needed, seeking outside help. The lesson on failing after coming to faith says more.

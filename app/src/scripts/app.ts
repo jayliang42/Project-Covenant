@@ -618,6 +618,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/56-saints-icons-and-intercession': [
     { id: 'deeper/44-mary-across-traditions', reason: { zh: '相关一课 · 各传统怎样看马利亚', en: "Related lesson · How the traditions see Mary" } },
     { id: 'new/13-the-church-and-the-communion-of-saints', reason: { zh: '入门 · 我信圣徒相通', en: "First look · The communion of saints" } },
+    { id: 'deeper/147-confession-across-traditions', reason: { zh: '接着读 · 认罪：各传统怎样做', en: "Next · Confession: how the traditions practise it" } },
   ],
   'deeper/57-giving-a-short-talk': [
     { id: 'deeper/04-leading-a-study', reason: { zh: '相关一课 · 怎样带一次查经', en: "Related lesson · How to lead a Bible study" } },
@@ -1570,6 +1571,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/25-growing-in-character', reason: { zh: '背景 · 品格的成长：圣灵所结的果子', en: "Background · Growing in character: the fruit of the Spirit" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '读深一点 · 逐卷导读：哥林多前书', en: "Going deeper · Book guide: 1 Corinthians" } },
+  ],
+  'deeper/147-confession-across-traditions': [
+    { id: 'new/06-when-i-fail', reason: { zh: '入门 · 信主以后又犯错了，怎么办？', en: "First look · What if I fail after coming to faith?" } },
+    { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
+    { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
+    { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
   ],
 };
 
