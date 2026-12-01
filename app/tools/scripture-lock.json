@@ -341,13 +341,33 @@
    "God dealt well with the midwives, and the people multiplied, and grew very mighty.",
    "神厚待收生婆。以色列人多起来，极其强盛。"
   ],
+  "Exodus 2:10": [
+   "The child grew, and she brought him to Pharaoh’s daughter, and he became her son. She named him Moses, and said, “Because I drew him out of the water.”",
+   "孩子渐长，妇人把他带到法老的女儿那里，就作了她的儿子。她给孩子起名叫摩西，意思说：「因我把他从水里拉出来。」"
+  ],
+  "Exodus 2:12": [
+   "He looked this way and that way, and when he saw that there was no one, he killed the Egyptian, and hid him in the sand.",
+   "他左右观看，见没有人，就把埃及人打死了，藏在沙土里。"
+  ],
   "Exodus 2:24": [
    "God heard their groaning, and God remembered his covenant with Abraham, with Isaac, and with Jacob.",
    "神听见他们的哀声，就记念他与亚伯拉罕、以撒、雅各所立的约。"
   ],
+  "Exodus 3:5": [
+   "He said, “Don’t come close. Take off your sandals, for the place you are standing on is holy ground.”",
+   "神说：「不要近前来。当把你脚上的鞋脱下来，因为你所站之地是圣地」；"
+  ],
   "Exodus 3:7": [
    "Yahweh said, “I have surely seen the affliction of my people who are in Egypt, and have heard their cry because of their taskmasters, for I know their sorrows.",
    "耶和华说：「我的百姓在埃及所受的困苦，我实在看见了；他们因受督工的辖制所发的哀声，我也听见了。我原知道他们的痛苦，"
+  ],
+  "Exodus 3:11": [
+   "Moses said to God, “Who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt?”",
+   "摩西对神说：「我是什么人，竟能去见法老，将以色列人从埃及领出来呢？」"
+  ],
+  "Exodus 3:12": [
+   "He said, “Certainly I will be with you. This will be the token to you, that I have sent you: when you have brought the people out of Egypt, you shall serve God on this mountain.”",
+   "神说：「我必与你同在。你将百姓从埃及领出来之后，你们必在这山上事奉我；这就是我打发你去的证据。」"
   ],
   "Exodus 3:14": [
    "God said to Moses, “I AM WHO I AM,” and he said, “You shall tell the children of Israel this: ‘I AM has sent me to you.’ ”",
@@ -356,6 +376,14 @@
   "Exodus 3:15": [
    "God said moreover to Moses, “You shall tell the children of Israel this, ‘Yahweh, the God of your fathers, the God of Abraham, the God of Isaac, and the God of Jacob, has sent me to you.’ This is my name forever, and this is my memorial to all generations.",
    "神又对摩西说：「你要对以色列人这样说：『耶和华─你们祖宗的神，就是亚伯拉罕的神，以撒的神，雅各的神，打发我到你们这里来。』耶和华是我的名，直到永远；这也是我的纪念，直到万代。"
+  ],
+  "Exodus 4:10": [
+   "Moses said to Yahweh, “O Lord, I am not eloquent, neither before now, nor since you have spoken to your servant; for I am slow of speech, and of a slow tongue.”",
+   "摩西对耶和华说：「主啊，我素日不是能言的人，就是从你对仆人说话以后，也是这样。我本是拙口笨舌的。」"
+  ],
+  "Exodus 4:13": [
+   "Moses said, “Oh, Lord, please send someone else.”",
+   "摩西说：「主啊，你愿意打发谁，就打发谁去吧！」"
   ],
   "Exodus 6:6": [
    "Therefore tell the children of Israel, ‘I am Yahweh, and I will bring you out from under the burdens of the Egyptians, and I will rid you out of their bondage, and I will redeem you with an outstretched arm, and with great judgments.",
@@ -477,6 +505,26 @@
    "When he finished speaking with him on Mount Sinai, he gave Moses the two tablets of the covenant, stone tablets, written with God’s finger.",
    "耶和华在西奈山和摩西说完了话，就把两块法版交给他，是神用指头写的石版。"
   ],
+  "Exodus 32:31": [
+   "Moses returned to Yahweh, and said, “Oh, this people have sinned a great sin, and have made themselves gods of gold.",
+   "摩西回到耶和华那里，说：「唉！这百姓犯了大罪，为自己做了金像。"
+  ],
+  "Exodus 32:32": [
+   "Yet now, if you will, forgive their sin—and if not, please blot me out of your book which you have written.”",
+   "倘或你肯赦免他们的罪……不然，求你从你所写的册上涂抹我的名。」"
+  ],
+  "Exodus 33:11": [
+   "Yahweh spoke to Moses face to face, as a man speaks to his friend. He turned again into the camp, but his servant Joshua, the son of Nun, a young man, didn’t depart from the Tent.",
+   "耶和华与摩西面对面说话，好像人与朋友说话一般。摩西转到营里去，惟有他的帮手─一个少年人嫩的儿子约书亚不离开会幕。"
+  ],
+  "Exodus 33:18": [
+   "Moses said, “Please show me your glory.”",
+   "摩西说：「求你显出你的荣耀给我看。」"
+  ],
+  "Exodus 33:19": [
+   "He said, “I will make all my goodness pass before you, and will proclaim Yahweh’s name before you. I will be gracious to whom I will be gracious, and will show mercy on whom I will show mercy.”",
+   "耶和华说：「我要显我一切的恩慈，在你面前经过，宣告我的名。我要恩待谁就恩待谁；要怜悯谁就怜悯谁」；"
+  ],
   "Exodus 33:20": [
    "He said, “You cannot see my face, for man may not see me and live.”",
    "又说：「你不能看见我的面，因为人见我的面不能存活。」"
@@ -581,6 +629,10 @@
    "Moses said to him, “Are you jealous for my sake? I wish that all Yahweh’s people were prophets, that Yahweh would put his Spirit on them!”",
    "摩西对他说：「你为我的缘故嫉妒人吗？惟愿耶和华的百姓都受感说话！愿耶和华把他的灵降在他们身上！」"
   ],
+  "Numbers 12:3": [
+   "Now the man Moses was very humble, more than all the men who were on the surface of the earth.",
+   "（摩西为人极其谦和，胜过世上的众人。）"
+  ],
   "Numbers 13:33": [
    "There we saw the Nephilim, the sons of Anak, who come from the Nephilim. We were in our own sight as grasshoppers, and so we were in their sight.”",
    "我们在那里看见亚衲族人，就是伟人；他们是伟人的后裔。据我们看，自己就如蚱蜢一样；据他们看，我们也是如此。」"
@@ -592,6 +644,10 @@
   "Numbers 14:18": [
    "‘Yahweh is slow to anger, and abundant in loving kindness, forgiving iniquity and disobedience; and he will by no means clear the guilty, visiting the iniquity of the fathers on the children, on the third and on the fourth generation.’",
    "『耶和华不轻易发怒，并有丰盛的慈爱，赦免罪孽和过犯；万不以有罪的为无罪，必追讨他的罪，自父及子，直到三、四代。』"
+  ],
+  "Numbers 20:12": [
+   "Yahweh said to Moses and Aaron, “Because you didn’t believe in me, to sanctify me in the eyes of the children of Israel, therefore you shall not bring this assembly into the land which I have given them.”",
+   "耶和华对摩西、亚伦说：「因为你们不信我，不在以色列人眼前尊我为圣，所以你们必不得领这会众进我所赐给他们的地去。」"
   ],
   "Numbers 21:9": [
    "Moses made a serpent of bronze, and set it on the pole. If a serpent had bitten any man, when he looked at the serpent of bronze, he lived.",
@@ -709,6 +765,10 @@
    "He shall not multiply wives to himself, that his heart not turn away. He shall not greatly multiply to himself silver and gold.",
    "他也不可为自己多立妃嫔，恐怕他的心偏邪；也不可为自己多积金银。"
   ],
+  "Deuteronomy 18:15": [
+   "Yahweh your God will raise up to you a prophet from among you, of your brothers, like me. You shall listen to him.",
+   "耶和华─你的神要从你们弟兄中间给你兴起一位先知，像我，你们要听从他。"
+  ],
   "Deuteronomy 18:22": [
    "When a prophet speaks in Yahweh’s name, if the thing doesn’t follow, nor happen, that is the thing which Yahweh has not spoken. The prophet has spoken it presumptuously. You shall not be afraid of him.",
    "先知托耶和华的名说话，所说的若不成就，也无效验，这就是耶和华所未曾吩咐的，是那先知擅自说的，你不要怕他。」"
@@ -732,6 +792,14 @@
   "Deuteronomy 30:19": [
    "I call heaven and earth to witness against you today that I have set before you life and death, the blessing and the curse. Therefore choose life, that you may live, you and your descendants,",
    "我今日呼天唤地向你作见证；我将生死祸福陈明在你面前，所以你要拣选生命，使你和你的后裔都得存活；"
+  ],
+  "Deuteronomy 34:4": [
+   "Yahweh said to him, “This is the land which I swore to Abraham, to Isaac, and to Jacob, saying, ‘I will give it to your offspring.’ I have caused you to see it with your eyes, but you shall not go over there.”",
+   "耶和华对他说：「这就是我向亚伯拉罕、以撒、雅各起誓应许之地，说：『我必将这地赐给你的后裔。』现在我使你眼睛看见了，你却不得过到那里去。」"
+  ],
+  "Deuteronomy 34:5": [
+   "So Moses the servant of Yahweh died there in the land of Moab, according to Yahweh’s word.",
+   "于是，耶和华的仆人摩西死在摩押地，正如耶和华所说的。"
   ],
   "Deuteronomy 34:10": [
    "Since then, there has not arisen a prophet in Israel like Moses, whom Yahweh knew face to face,",
@@ -6328,6 +6396,10 @@
   "Hebrews 11:16": [
    "But now they desire a better country, that is, a heavenly one. Therefore God is not ashamed of them, to be called their God, for he has prepared a city for them.",
    "他们却羡慕一个更美的家乡，就是在天上的。所以神被称为他们的神，并不以为耻，因为他已经给他们预备了一座城。"
+  ],
+  "Hebrews 11:26": [
+   "considering the reproach of Christ greater riches than the treasures of Egypt; for he looked to the reward.",
+   "他看为基督受的凌辱比埃及的财物更宝贵，因他想望所要得的赏赐。"
   ],
   "Hebrews 11:31": [
    "By faith, Rahab the prostitute didn’t perish with those who were disobedient, having received the spies in peace.",

@@ -117,6 +117,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/10-out-of-egypt': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 会幕和神的同在', en: 'Going deeper · The tabernacle and God’s presence' } },
     { id: 'deeper/11-ancient-near-east', reason: { zh: '背景 · 西奈之约和古代条约', en: 'Background · The Sinai covenant and ancient treaties' } },
+    { id: 'curious/44-moses', reason: { zh: '接着读 · 摩西：从尼罗河里的篮子到尼波山顶', en: "Next · Moses: from a basket on the Nile to the top of Mount Nebo" } },
   ],
   'curious/11-kings-prophets-exile': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: 'Going deeper · How to read the prophets' } },
@@ -1192,6 +1193,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/07-doubt-and-temptation', reason: { zh: '入门 · 有疑惑、受试探的时候', en: "First look · When doubts and temptations come" } },
     { id: 'deeper/52-guide-ephesians', reason: { zh: '相关一课 · 逐卷导读：以弗所书', en: "Related lesson · Book guide: Ephesians" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
+  ],
+  'curious/44-moses': [
+    { id: 'curious/10-out-of-egypt', reason: { zh: '背景 · 出埃及：神先拯救，再立约', en: "Background · Out of Egypt: God rescues first, then makes a covenant" } },
+    { id: 'deeper/22-guide-exodus', reason: { zh: '读深一点 · 逐卷导读：出埃及记', en: "Going deeper · Book guide: Exodus" } },
+    { id: 'deeper/117-the-names-of-god', reason: { zh: '相关一课 · 神的名字：神、耶和华、全能者和阿爸父', en: "Related lesson · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
   ],
 };
 
