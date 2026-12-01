@@ -636,7 +636,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '读深一点 · 怎样读旧约的叙事', en: "Going deeper · How to read Old Testament narrative" } },
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
     { id: 'deeper/92-guide-joshua-judges', reason: { zh: '读深一点 · 逐卷导读：约书亚记和士师记', en: "Going deeper · Book guide: Joshua and Judges" } },
-    { id: 'curious/43-gideon-and-samson', reason: { zh: '接着读 · 士师：底波拉、基甸和参孙', en: "Next · The judges: Deborah, Gideon, and Samson" } },
+    { id: 'curious/69-rahab', reason: { zh: '接着读 · 喇合：窗户上的朱红线绳', en: "Next · Rahab: the scarlet cord in the window" } },
   ],
   'deeper/59-the-exodus-theme': [
     { id: 'curious/10-out-of-egypt', reason: { zh: '入门 · 出埃及的故事', en: "First look · The story of the exodus" } },
@@ -1760,6 +1760,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '接着读 · 小组里遇到难处时怎么办', en: "Next · Handling hard moments in a small group" } },
     { id: 'deeper/151-walking-with-doubters', reason: { zh: '相关一课 · 陪伴有疑问的人', en: "Related lesson · Walking with people who have doubts" } },
     { id: 'curious/59-after-the-resurrection', reason: { zh: '相关一课 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Related lesson · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
+  ],
+  'curious/69-rahab': [
+    { id: 'curious/43-gideon-and-samson', reason: { zh: '接着读 · 士师：底波拉、基甸和参孙', en: "Next · The judges: Deborah, Gideon, and Samson" } },
+    { id: 'curious/26-the-promised-land', reason: { zh: '背景 · 进入应许之地：约书亚、士师和路得', en: "Background · Into the promised land: Joshua, the judges, and Ruth" } },
+    { id: 'deeper/141-reading-genealogies', reason: { zh: '读深一点 · 怎样读圣经里的家谱', en: "Going deeper · How to read the genealogies in the Bible" } },
+    { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
   ],
 };
 
