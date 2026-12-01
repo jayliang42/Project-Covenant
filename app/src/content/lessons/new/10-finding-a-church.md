@@ -6,7 +6,7 @@ summary:
   zh: "上一课讲了基督徒为什么需要教会。本课讲实际的事：找教会时看什么，第一次去会遇到什么，以及教会让你失望的时候怎么办。"
   en: "The previous lesson explained why Christians need the church. This lesson covers the practical side: what to look for in a church, what to expect the first time, and what to do when a church disappoints you."
 unit: church
-order: 3
+order: 4
 minutes: 6
 status: published
 review: checked

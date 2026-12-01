@@ -90,7 +90,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/05-baptism-and-communion': [
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · “用我血所立的新约”从哪里来', en: 'Going deeper · Where “the new covenant in my blood” comes from' } },
     { id: 'deeper/04-leading-a-study', reason: { zh: '动手做 · 和别人一起查经', en: 'Try it · Studying the Bible with others' } },
-    { id: 'new/71-preparing-for-communion', reason: { zh: '接着读 · 领圣餐以前：怎样预备自己', en: "Next · Before communion: how to prepare yourself" } },
+    { id: 'new/76-preparing-for-baptism', reason: { zh: '接着读 · 受洗以前：可以怎样预备', en: "Next · Before baptism: how to prepare" } },
   ],
   'deeper/01-covenant-thread': [
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '接着读 · 各个圣约怎样在基督里成全', en: 'Next · How the covenants are fulfilled in Christ' } },
@@ -1993,6 +1993,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
     { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+  ],
+  'new/76-preparing-for-baptism': [
+    { id: 'new/71-preparing-for-communion', reason: { zh: '接着读 · 领圣餐以前：怎样预备自己', en: "Next · Before communion: how to prepare yourself" } },
+    { id: 'new/05-baptism-and-communion', reason: { zh: '背景 · 洗礼、圣餐与教会生活', en: "Background · Baptism, Communion, and life in the church" } },
+    { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '读深一点 · 洗礼和圣餐：各传统的理解', en: "Going deeper · Baptism and the Lord's Supper across the traditions" } },
+    { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
+    { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
   ],
 };
 
