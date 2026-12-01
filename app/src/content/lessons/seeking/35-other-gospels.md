@@ -1,0 +1,82 @@
+---
+title:
+  zh: "其他的“福音书”呢？多马福音、犹大福音和新约正典"
+  en: "What about the other “gospels”? Thomas, Judas, and the New Testament canon"
+summary:
+  zh: "常听人说：教会把一些“福音书”藏起来了，例如多马福音、犹大福音。这些书是什么？它们是什么时候写的？为什么没有收进新约？本课介绍这两卷书的发现和学者对它们的看法，也介绍早期教会怎样认定新约的二十七卷书。"
+  en: "People often say the church hid some “gospels,” such as the Gospel of Thomas or the Gospel of Judas. What are these books? When were they written? Why are they not in the New Testament? This lesson introduces how these two texts were found and what scholars think of them, and explains how the early church came to recognize the twenty-seven books of the New Testament."
+unit: history
+order: 5
+minutes: 8
+status: published
+review: checked
+art: papyrus-codex
+scripture:
+  - ref: 路加福音 1:1-4
+    refEn: Luke 1:1-4
+    text:
+      zh: "提阿非罗大人哪，有好些人提笔作书，述说在我们中间所成就的事，是照传道的人从起初亲眼看见又传给我们的。这些事我既从起头都详细考察了，就定意要按着次序写给你，使你知道所学之道都是确实的。"
+      en: "Since many have undertaken to set in order a narrative concerning those matters which have been fulfilled among us, even as those who from the beginning were eyewitnesses and servants of the word delivered them to us, it seemed good to me also, having traced the course of all things accurately from the first, to write to you in order, most excellent Theophilus; that you might know the certainty concerning the things in which you were instructed."
+  - ref: 约翰一书 1:1
+    refEn: 1 John 1:1
+    text:
+      zh: "论到从起初原有的生命之道，就是我们所听见、所看见、亲眼看过、亲手摸过的。"
+      en: "That which was from the beginning, that which we have heard, that which we have seen with our eyes, that which we saw, and our hands touched, concerning the Word of life"
+reflect:
+  - { zh: "你以前听说过“被隐藏的福音书”吗？读了这一课以后，你会怎样回应这种说法？", en: "Had you heard of “hidden gospels” before? After this lesson, how would you respond to that claim?" }
+  - { zh: "路加说他“从起头都详细考察了”。你会怎样查考自己听到的说法？", en: "Luke says he “traced the course of all things accurately from the first.” How do you check the claims you hear?" }
+check:
+  - q: { zh: "多马福音的内容主要是什么？", en: "What does the Gospel of Thomas mainly contain?" }
+    options:
+      - { zh: "114 条据说是耶稣说的话，没有记载他的受难和复活", en: "114 sayings attributed to Jesus, with no account of his death and resurrection" }
+      - { zh: "耶稣一生的完整传记", en: "A full biography of Jesus" }
+      - { zh: "使徒们的书信", en: "Letters of the apostles" }
+    answer: 0
+    explain: { zh: "多马福音是一部语录集，大约三分之二的话和四福音里的话相似。", en: "Thomas is a collection of sayings; about two-thirds resemble sayings in the canonical Gospels." }
+  - q: { zh: "现存最早完整列出新约二十七卷书的是什么？", en: "What is the earliest known list naming exactly the twenty-seven New Testament books?" }
+    options:
+      - { zh: "亚他那修在 367 年写的复活节书信", en: "Athanasius's Easter letter of 367" }
+      - { zh: "宗教改革时期的一次会议", en: "A council during the Reformation" }
+      - { zh: "1945 年拿戈玛第的发现", en: "The 1945 discovery at Nag Hammadi" }
+    answer: 0
+    explain: { zh: "在这以前，四福音和保罗书信等主要书卷，到 2 世纪中叶已经被几乎所有基督徒作者接受。", en: "Before that, the major writings such as the four Gospels and Paul's letters had been accepted by almost all Christian authorities by the mid-second century." }
+sources:
+  - label: { zh: "多马福音（维基百科）", en: "Gospel of Thomas (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Gospel_of_Thomas"
+  - label: { zh: "犹大福音（维基百科）", en: "Gospel of Judas (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Gospel_of_Judas"
+  - label: { zh: "新约正典的形成（维基百科）", en: "Development of the New Testament canon (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Development_of_the_New_Testament_canon"
+---
+
+## 多马福音 | The Gospel of Thomas
+
+1945 年 12 月，埃及拿戈玛第附近的农民发现了一批古代抄本，其中有一部科普特文的多马福音，抄写年代大约在 340 年。更早在埃及的俄克喜林库斯，也发现过它的三块希腊文残片。<br>
+In December 1945, farmers near Nag Hammadi in Egypt found a cache of ancient manuscripts, including a Coptic copy of the Gospel of Thomas dated to around 340. Three Greek fragments of it had been found earlier at Oxyrhynchus in Egypt.
+
+多马福音是一部语录集，有 114 条据说是耶稣说的话，大约三分之二和四福音里的话相似。它没有讲耶稣的出生，也没有记载他的受难和复活。它的写作年代有争议：有学者认为其中一部分语录可以追溯到 1 世纪，多数学者认为是在 2 世纪，也就是四福音写成以后。有些学者认为它带有诺斯底思想的色彩，也有学者不同意。<br>
+The Gospel of Thomas is a collection of 114 sayings attributed to Jesus, about two-thirds of which resemble sayings in the canonical Gospels. It does not describe Jesus' birth, and does not narrate his crucifixion or resurrection. Its date is debated: some scholars trace part of the sayings to the first century, while most place its composition in the second century, after the canonical Gospels. Some scholars see Gnostic ideas in it; others disagree.
+
+## 犹大福音 | The Gospel of Judas
+
+主后 180 年左右，里昂的主教爱任纽在《驳异端》里提到一部“犹大福音”，称它是“虚构的历史”。2006 年，美国国家地理学会出版了在埃及发现的一部科普特文抄本的英译，抄本经碳十四测定约在 220–340 年。多数学者认为它译自 2 世纪的希腊文原本，不过它是否就是爱任纽提到的那一部，还不能确定。<br>
+Around AD 180, Irenaeus, bishop of Lyon, mentioned a “Gospel of Judas” in Against Heresies, calling it “fictitious history.” In 2006 the National Geographic Society published an English translation of a Coptic manuscript found in Egypt, radiocarbon-dated to around 220–340. Most scholars think it translates a second-century Greek original, though whether it is the same text Irenaeus mentioned is uncertain.
+
+这部书是耶稣和犹大的对话，里面有诺斯底派的宇宙观，讲到一位较低的造物神和一些天上的存在。最初的译本把犹大描写成正面人物，学者 April DeConick 认为，修正后的翻译显示书中的犹大仍然是出卖耶稣的人。<br>
+The book is a dialogue between Jesus and Judas, with a Gnostic cosmology featuring a lesser creator god and various heavenly beings. The first translation presented Judas positively; the scholar April DeConick argued that a corrected translation shows Judas still as the one who betrayed Jesus.
+
+## 四福音的特点 | What marks the four Gospels
+
+路加在福音书开头说，他写的是“照传道的人从起初亲眼看见又传给我们的”，而且他“从起头都详细考察了”（路 1:2-3）。约翰一书说：“就是我们所听见、所看见、亲眼看过、亲手摸过的”（约壹 1:1）。四福音都是 1 世纪写成的，和亲眼见过耶稣的人有直接关系。“为什么有四本福音书？它们说法不一样怎么办？”一课介绍四福音。<br>
+Luke opens his Gospel saying he writes what “those who from the beginning were eyewitnesses and servants of the word delivered” and that he “traced the course of all things accurately from the first” (Luke 1:2-3). 1 John says, “That which we have heard, that which we have seen with our eyes, that which we saw, and our hands touched” (1 John 1:1). The four Gospels were written in the first century and are directly connected to people who saw Jesus. The lesson on why there are four Gospels introduces them.
+
+## 早期教会怎样认定新约 | How the early church recognized the New Testament
+
+新约书卷不是某一次会议突然决定的。早期教会主要看几件事：这卷书是不是使徒或者他们身边的人写的；内容是不是和使徒传下来的信仰一致；是不是各地的教会普遍接受、在聚会中诵读。<br>
+The New Testament books were not decided suddenly at a single council. The early church mainly asked several questions: Was the book written by an apostle or a close associate? Did its content agree with the faith handed down by the apostles? Was it widely received and read in churches everywhere?
+
+四福音、保罗书信等主要书卷，到 2 世纪中叶已经被几乎所有基督徒作者接受。2 世纪末，爱任纽就主张福音书只有四卷。通常认为写于 2 世纪末的穆拉多利残篇，已经列出了大部分新约书卷。367 年，亚历山大的主教亚他那修在复活节书信里列出了新约二十七卷书，这是现存最早完整列出这些书卷的文献。<br>
+The main writings, such as the four Gospels and Paul's letters, were accepted by almost all Christian authorities by the middle of the second century. Late in that century Irenaeus argued that there are four Gospels, no more and no fewer. The Muratorian Fragment, usually dated to the late second century, already lists most New Testament books. In 367 Athanasius, bishop of Alexandria, listed the twenty-seven books of the New Testament in an Easter letter, the earliest known list naming exactly these books.
+
+保罗曾提醒：“无论是我们，是天上来的使者，若传福音给你们，与我们所传给你们的不同，他就应当被咒诅”（加 1:8）。“扎根成长”路径里的“圣经的默示、权威和正典：各传统怎样看”一课更详细地讲到正典的形成。<br>
+Paul warned, “Even though we, or an angel from heaven, should preach to you any ‘good news’ other than that which we preached to you, let him be cursed” (Galatians 1:8). The lesson on inspiration, authority, and canon in the Going deeper path covers the formation of the canon in more detail.
