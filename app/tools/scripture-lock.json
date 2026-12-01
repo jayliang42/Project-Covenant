@@ -629,6 +629,10 @@
    "“You shall take no bribe, for a bribe blinds those who have sight and perverts the words of the righteous.",
    "不可受贿赂；因为贿赂能叫明眼人变瞎了，又能颠倒义人的话。"
   ],
+  "Exodus 23:12": [
+   "“Six days you shall do your work, and on the seventh day you shall rest, that your ox and your donkey may have rest, and the son of your servant, and the alien may be refreshed.",
+   "「六日你要做工，第七日要安息，使牛、驴可以歇息，并使你婢女的儿子和寄居的都可以舒畅。"
+  ],
   "Exodus 24:7": [
    "He took the book of the covenant and read it in the hearing of the people, and they said, “We will do all that Yahweh has said, and be obedient.”",
    "又将约书念给百姓听。他们说：「耶和华所吩咐的，我们都必遵行。」"
@@ -756,6 +760,14 @@
   "Leviticus 23:43": [
    "that your generations may know that I made the children of Israel to dwell in temporary shelters when I brought them out of the land of Egypt. I am Yahweh your God.’ ”",
    "好叫你们世世代代知道，我领以色列人出埃及地的时候曾使他们住在棚里。我是耶和华─你们的神。」"
+  ],
+  "Leviticus 25:4": [
+   "but in the seventh year there shall be a Sabbath of solemn rest for the land, a Sabbath to Yahweh. You shall not sow your field or prune your vineyard.",
+   "第七年，地要守圣安息，就是向耶和华守的安息，不可耕种田地，也不可修理葡萄园。"
+  ],
+  "Leviticus 25:23": [
+   "“ ‘The land shall not be sold in perpetuity, for the land is mine; for you are strangers and live as foreigners with me.",
+   "「地不可永卖，因为地是我的；你们在我面前是客旅，是寄居的。"
   ],
   "Leviticus 25:25": [
    "“ ‘If your brother becomes poor, and sells some of his possessions, then his kinsman who is next to him shall come, and redeem that which his brother has sold.",
@@ -960,6 +972,10 @@
   "Deuteronomy 21:23": [
    "his body shall not remain all night on the tree, but you shall surely bury him the same day; for he who is hanged is accursed of God. Don’t defile your land which Yahweh your God gives you for an inheritance.",
    "他的尸首不可留在木头上过夜，必要当日将他葬埋，免得玷污了耶和华─你神所赐你为业之地。因为被挂的人是在神面前受咒诅的。"
+  ],
+  "Deuteronomy 22:7": [
+   "You shall surely let the hen go, but the young you may take for yourself, that it may be well with you, and that you may prolong your days.",
+   "总要放母，只可取雏；这样你就可以享福，日子得以长久。"
   ],
   "Deuteronomy 23:15": [
    "You shall not deliver to his master a servant who has escaped from his master to you.",
@@ -1761,6 +1777,10 @@
    "“Where were you when I laid the foundations of the earth? Declare, if you have understanding.",
    "我立大地根基的时候，你在哪里呢？你若有聪明，只管说吧！"
   ],
+  "Job 38:41": [
+   "Who provides for the raven his prey, when his young ones cry to God, and wander for lack of food?",
+   "乌鸦之雏因无食物飞来飞去，哀告神；那时，谁为牠预备食物呢？"
+  ],
   "Job 40:4": [
    "“Behold, I am of small account. What will I answer you? I lay my hand on my mouth.",
    "我是卑贱的！我用什么回答你呢？只好用手摀口。"
@@ -1880,6 +1900,10 @@
   "Psalms 23:4": [
    "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me.",
    "我虽然行过死荫的幽谷，也不怕遭害，因为你与我同在；你的杖，你的竿，都安慰我。"
+  ],
+  "Psalms 24:1": [
+   "The earth is Yahweh’s, with its fullness; the world, and those who dwell in it.",
+   "（大卫的诗。）地和其中所充满的，世界和住在其间的，都属耶和华。"
   ],
   "Psalms 24:3": [
    "Who may ascend to Yahweh’s hill? Who may stand in his holy place?",
@@ -2089,6 +2113,10 @@
    "wine that makes the heart of man glad, oil to make his face to shine, and bread that strengthens man’s heart.",
    "又得酒能悦人心，得油能润人面，得粮能养人心。"
   ],
+  "Psalms 104:24": [
+   "Yahweh, how many are your works! In wisdom, you have made them all. The earth is full of your riches.",
+   "耶和华啊，你所造的何其多！都是你用智慧造成的；遍地满了你的丰富。"
+  ],
   "Psalms 104:27": [
    "These all wait for you, that you may give them their food in due season.",
    "这都仰望你按时给牠食物。"
@@ -2272,6 +2300,10 @@
   "Proverbs 11:1": [
    "A false balance is an abomination to Yahweh, but accurate weights are his delight.",
    "诡诈的天平为耶和华所憎恶；公平的法码为他所喜悦。"
+  ],
+  "Proverbs 12:10": [
+   "A righteous man respects the life of his animal, but the tender mercies of the wicked are cruel.",
+   "义人顾惜他牲畜的命；恶人的怜悯也是残忍。"
   ],
   "Proverbs 12:22": [
    "Lying lips are an abomination to Yahweh, but those who do the truth are his delight.",
@@ -4733,6 +4765,10 @@
    "but one thing is needed. Mary has chosen the good part, which will not be taken away from her.”",
    "但是不可少的只有一件；马利亚已经选择那上好的福分，是不能夺去的。」"
   ],
+  "Luke 12:6": [
+   "“Aren’t five sparrows sold for two assaria coins? Not one of them is forgotten by God.",
+   "五个麻雀不是卖二分银子吗？但在神面前，一个也不忘记；"
+  ],
   "Luke 12:15": [
    "He said to them, “Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses.”",
    "于是对众人说：「你们要谨慎自守，免去一切的贪心，因为人的生命不在乎家道丰富。」"
@@ -5176,6 +5212,10 @@
   "John 5:22": [
    "For the Father judges no one, but he has given all judgment to the Son,",
    "父不审判什么人，乃将审判的事全交与子，"
+  ],
+  "John 6:12": [
+   "When they were filled, he said to his disciples, “Gather up the broken pieces which are left over, that nothing be lost.”",
+   "他们吃饱了，耶稣对门徒说：「把剩下的零碎收拾起来，免得有糟蹋的。」"
   ],
   "John 6:19": [
    "When therefore they had rowed about twenty-five or thirty stadia, they saw Jesus walking on the sea, and drawing near to the boat; and they were afraid.",

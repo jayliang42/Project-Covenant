@@ -1472,12 +1472,19 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关一课 · 成功神学：信心会带来健康和财富吗？', en: "Related lesson · The prosperity gospel: does faith bring health and wealth?" } },
     { id: 'deeper/116-weights-and-measures', reason: { zh: '背景 · 圣经里的长度和容量：肘、里和伊法', en: "Background · Measures in the Bible: cubits, stadia, and ephahs" } },
+    { id: 'deeper/143-creation-and-stewardship', reason: { zh: '接着读 · 受造的世界：管理、看守和顾惜', en: "Next · The created world: rule, keeping, and care" } },
   ],
   'curious/58-paul-to-rome': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '接着读 · 故事的结局：新天新地', en: "Next · How the story ends: a new heaven and a new earth" } },
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'deeper/138-the-herods', reason: { zh: '相关一课 · 新约里的几个希律', en: "Related lesson · The Herods of the New Testament" } },
     { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
+  ],
+  'deeper/143-creation-and-stewardship': [
+    { id: 'deeper/63-creation-and-new-creation', reason: { zh: '读深一点 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Going deeper · Creation and new creation: from Eden to the New Jerusalem" } },
+    { id: 'curious/05-creation-and-fall', reason: { zh: '入门 · 世界为什么又美又痛', en: "First look · Why the world is both beautiful and broken" } },
+    { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
+    { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '相关一课 · 安息日和主日：基督徒怎样守第四条诫命', en: "Related lesson · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
   ],
 };
 
