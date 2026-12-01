@@ -1,0 +1,74 @@
+---
+title:
+  zh: "神为什么等了那么久，才差耶稣来？"
+  en: "Why did God wait so long to send Jesus?"
+summary:
+  zh: "人类历史很长，耶稣却在大约两千年前才来。那以前的人怎么办？神为什么不早一点？圣经没有回答所有的细节，却给了几个方向：保罗说“及至时候满足，神就差遣他的儿子”；神在耶稣以前“多次多方地”借着先知说话；神“未尝不显出证据来”，也一直“宽容人先时所犯的罪”；在神看来，“一日如千年，千年如一日”。本课整理这些经文，也坦白承认我们知道的有限。"
+  en: "Human history is long, yet Jesus came only about two thousand years ago. What about those who lived before? Why didn't God act sooner? Scripture leaves some details unanswered, yet it points in several directions: Paul says, “when the fullness of the time came, God sent out his Son”; before Jesus, God spoke “at many times and in various ways” through the prophets; God “didn't leave himself without witness,” and in his forbearance passed over former sins; and with the Lord “one day is ... as a thousand years.” This lesson gathers these passages and admits the limits of what we know."
+unit: hard-questions
+order: 18
+minutes: 7
+status: published
+review: checked
+art: four-clocks
+scripture:
+  - ref: 加拉太书 4:4-5
+    refEn: Galatians 4:4-5
+    text:
+      zh: "及至时候满足，神就差遣他的儿子，为女子所生，且生在律法以下，要把律法以下的人赎出来，叫我们得着儿子的名分。"
+      en: "But when the fullness of the time came, God sent out his Son, born to a woman, born under the law, that he might redeem those who were under the law, that we might receive the adoption of children."
+  - ref: 希伯来书 1:1-2
+    refEn: Hebrews 1:1-2
+    text:
+      zh: "神既在古时借着众先知多次多方地晓谕列祖，就在这末世借着他儿子晓谕我们；又早已立他为承受万有的，也曾借着他创造诸世界。"
+      en: "God, having in the past spoken to the fathers through the prophets at many times and in various ways, has at the end of these days spoken to us by his Son, whom he appointed heir of all things, through whom also he made the worlds."
+reflect:
+  - { zh: "“时候满足”这个说法，对你怎样看神在你生命中的时间有什么帮助？", en: "How does the phrase “the fullness of the time” shape how you see God's timing in your own life?" }
+  - { zh: "神在耶稣以前也“未尝不显出证据来”。你在大自然或生活中，看见过哪些神的证据？", en: "Even before Jesus, God “didn't leave himself without witness.” What evidence of God have you seen in nature or in life?" }
+check:
+  - q: { zh: "加拉太书 4:4 说，神在什么时候差遣他的儿子？", en: "According to Galatians 4:4, when did God send his Son?" }
+    options:
+      - { zh: "及至时候满足", en: "When the fullness of the time came" }
+      - { zh: "在人类历史的一开始", en: "At the very beginning of human history" }
+      - { zh: "在世界末日", en: "At the end of the world" }
+    answer: 0
+    explain: { zh: "见加拉太书 4:4。", en: "See Galatians 4:4." }
+  - q: { zh: "保罗在路司得说，神在从前的世代怎样？", en: "In Lystra, what did Paul say about God in former generations?" }
+    options:
+      - { zh: "未尝不显出证据来，常施恩惠", en: "He left himself a witness by doing good" }
+      - { zh: "完全不理会万国", en: "He ignored the nations entirely" }
+      - { zh: "只向以色列显现", en: "He appeared only to Israel" }
+    answer: 0
+    explain: { zh: "见使徒行传 14:16-17。", en: "See Acts 14:16-17." }
+---
+
+## 时候满足 | The fullness of the time
+
+保罗说：“及至时候满足，神就差遣他的儿子，为女子所生，且生在律法以下”（加 4:4）。耶稣开始传道时说：“日期满了，神的国近了”（可 1:15）。保罗也说：“因我们还软弱的时候，基督就按所定的日期为罪人死”（罗 5:6）。新约的作者相信，耶稣来的时间是神定的，不是太晚。<br>
+Paul says, “when the fullness of the time came, God sent out his Son, born to a woman, born under the law” (Galatians 4:4). When Jesus began to preach he said, “The time is fulfilled, and God's Kingdom is at hand!” (Mark 1:15). Paul also says, “For while we were yet weak, at the right time Christ died for the ungodly” (Romans 5:6). The New Testament writers believed that the timing of Jesus' coming was set by God, and was not late.
+
+圣经没有详细解释为什么是那个时候。我们可以坦白地承认：有些事神没有告诉我们。<br>
+Scripture does not explain in detail why it was that moment. We can admit plainly that there are things God has not told us.
+
+## 耶稣以前，神也在说话 | Before Jesus, God was speaking
+
+“神既在古时借着众先知多次多方地晓谕列祖，就在这末世借着他儿子晓谕我们”（来 1:1-2）。旧约是一段很长的预备：神拣选亚伯拉罕，带领以色列出埃及，借着先知应许一位将要来的君王和受苦的仆人。复活的耶稣“从摩西和众先知起，凡经上所指着自己的话都给他们讲解明白了”（路 24:27）。<br>
+“God, having in the past spoken to the fathers through the prophets at many times and in various ways, has at the end of these days spoken to us by his Son” (Hebrews 1:1-2). The Old Testament is a long preparation: God chose Abraham, brought Israel out of Egypt, and through the prophets promised a coming king and a suffering servant. The risen Jesus, “Beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself” (Luke 24:27).
+
+## 万国也有见证 | A witness to all nations
+
+保罗在路司得对外邦人说，神“在从前的世代，任凭万国各行其道；然而为自己未尝不显出证据来，就如常施恩惠，从天降雨，赏赐丰年”（徒 14:16-17）。他在雅典说，神“预先定准他们的年限和所住的疆界，要叫他们寻求神，或者可以揣摩而得，其实他离我们各人不远”（徒 17:26-27）。<br>
+At Lystra Paul told the Gentiles that God “in the generations gone by allowed all the nations to walk in their own ways. Yet he didn't leave himself without witness, in that he did good and gave you rains from the sky and fruitful seasons” (Acts 14:16-17). In Athens he said God had determined “appointed seasons, and the boundaries of their dwellings, that they should seek the Lord, if perhaps they might reach out for him and find him, though he is not far from each one of us” (Acts 17:26-27).
+
+## 耶稣以前的人 | Those who lived before Jesus
+
+保罗说，神“用忍耐的心宽容人先时所犯的罪，好在今时显明他的义”（罗 3:25-26）。亚伯拉罕和旧约的信徒，是因信被神算为义的（罗 4:3）。至于从来没有听过福音的人，圣经没有给我们完整的答案，基督徒之间也有不同的看法；“从来没有听过福音的人会怎样？”一课介绍了这几种看法。<br>
+Paul says that God, “in God's forbearance,” passed over former sins “to demonstrate his righteousness at this present time” (Romans 3:25-26). Abraham and the believers of the Old Testament were counted righteous by faith (Romans 4:3). As for those who never heard the gospel, Scripture does not give us a complete answer, and Christians hold different views; the lesson on those who never heard introduces them.
+
+## 神的时间不同于我们的时间 | God's time is not our time
+
+彼得提醒我们：“主看一日如千年，千年如一日”（彼后 3:8）。我们觉得漫长的时间，在神看来不一样。他又说，神迟延审判，是因为他“宽容你们”（彼后 3:9）。神的时间常常超过我们的理解，可是十字架和复活告诉我们，他的心意是拯救。<br>
+Peter reminds us that “one day is with the Lord as a thousand years, and a thousand years as one day” (2 Peter 3:8). What seems long to us looks different to God. He adds that God delays judgment because “he is patient with us” (2 Peter 3:9). God's timing often goes beyond our understanding, yet the cross and resurrection show that his purpose is to save.
+
+“从来没有听过福音的人会怎样？”一课讨论没有听过福音的人，“怎样在旧约里读出基督”一课讲旧约怎样预备基督的来临。<br>
+The lesson on those who never heard discusses that question, and the lesson on reading the Old Testament through Christ shows how the Old Testament prepares for his coming.

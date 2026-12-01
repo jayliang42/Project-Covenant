@@ -1730,6 +1730,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
     { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '接着想 · 为什么恶人亨通，好人受苦？', en: "Thinking further · Why do the wicked prosper while good people suffer?" } },
+    { id: 'seeking/56-why-jesus-came-when-he-did', reason: { zh: '相关问题 · 神为什么等了那么久，才差耶稣来？', en: "Related question · Why did God wait so long to send Jesus?" } },
   ],
   'curious/64-amos-and-micah': [
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
@@ -2348,6 +2349,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'new/16-forgiving-others', reason: { zh: '接着想 · 饶恕得罪我的人', en: "Thinking further · Forgiving those who wrong me" } },
+    { id: 'seeking/56-why-jesus-came-when-he-did', reason: { zh: '接着想 · 神为什么等了那么久，才差耶稣来？', en: "Thinking further · Why did God wait so long to send Jesus?" } },
   ],
   'curious/99-zechariah-and-elizabeth': [
     { id: 'curious/97-joseph-of-nazareth', reason: { zh: '接着读 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Next · Joseph of Nazareth: a quiet, obedient, righteous man" } },
@@ -2568,6 +2570,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/01-reading-every-day', reason: { zh: '接着读 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Next · How to read a little every day (observe, interpret, apply)" } },
     { id: 'new/10-finding-a-church', reason: { zh: '相关一课 · 怎样找一间教会，并在那里扎根', en: "Related lesson · How to find a church and put down roots" } },
     { id: 'new/76-preparing-for-baptism', reason: { zh: '相关一课 · 受洗以前：可以怎样预备', en: "Related lesson · Before baptism: how to prepare" } },
+  ],
+  'seeking/56-why-jesus-came-when-he-did': [
+    { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
+    { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
   ],
 };
 
