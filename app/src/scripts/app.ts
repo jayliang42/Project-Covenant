@@ -1160,7 +1160,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/123-the-desert-fathers': [
     { id: 'deeper/48-the-medieval-church', reason: { zh: '相关一课 · 中世纪的教会：修道院、托钵修会和经院神学', en: "Related lesson · The medieval church: monasteries, friars, and scholastic theology" } },
     { id: 'new/42-rest-and-sabbath', reason: { zh: '动手做 · 停下来：安息、休息和睡觉', en: "Try it · Stopping: Sabbath, rest, and sleep" } },
-    { id: 'deeper/153-chrysostom', reason: { zh: '接着读 · 金口约翰：讲道的人和穷人的朋友', en: "Next · John Chrysostom: preacher and friend of the poor" } },
+    { id: 'deeper/161-the-cappadocians', reason: { zh: '接着读 · 卡帕多西亚教父：巴西尔、两位贵格利和玛克丽娜', en: "Next · The Cappadocian Fathers: Basil, the two Gregorys, and Macrina" } },
   ],
   'curious/39-jacob': [
     { id: 'curious/29-joseph', reason: { zh: '接着读 · 约瑟：被卖的弟弟和神的安排', en: "Next · Joseph: the brother who was sold, and God's purpose" } },
@@ -1830,6 +1830,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/41-samuel-and-saul', reason: { zh: '背景 · 撒母耳和扫罗：以色列要一个王', en: "Background · Samuel and Saul: Israel asks for a king" } },
     { id: 'new/43-friendship', reason: { zh: '动手做 · 朋友：圣经怎样讲友谊', en: "Try it · Friends: what the Bible says about friendship" } },
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
+  ],
+  'deeper/161-the-cappadocians': [
+    { id: 'deeper/153-chrysostom', reason: { zh: '接着读 · 金口约翰：讲道的人和穷人的朋友', en: "Next · John Chrysostom: preacher and friend of the poor" } },
+    { id: 'deeper/145-athanasius', reason: { zh: '背景 · 亚他那修：五次被流放的主教', en: "Background · Athanasius: the bishop exiled five times" } },
+    { id: 'new/09-one-god-three-persons', reason: { zh: '相关一课 · 一位神，三个位格：怎样理解三位一体', en: "Related lesson · One God in three persons: understanding the Trinity" } },
+    { id: 'deeper/14-early-church-and-creeds', reason: { zh: '读深一点 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Going deeper · The early church and the creeds: how the church put “who Jesus is” into words" } },
+    { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
   ],
 };
 
