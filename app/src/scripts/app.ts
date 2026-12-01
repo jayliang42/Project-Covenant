@@ -2205,6 +2205,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '相关一课 · 出埃及：贯穿全本圣经的救赎图画', en: "Related lesson · The exodus: a picture of redemption across the whole Bible" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '背景 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Background · The Jerusalem council: must Gentiles keep the law first?" } },
     { id: 'deeper/169-sharing-the-load', reason: { zh: '动手做 · 分担服事：叶忒罗给摩西的建议', en: "Try it · Sharing the load: Jethro's advice to Moses" } },
+    { id: 'deeper/180-the-inheritance-thread', reason: { zh: '接着读 · 产业的主线：从应许之地到“存留在天上的基业”', en: "Next · The inheritance thread: from the promised land to “an inheritance reserved in heaven”" } },
   ],
   'new/83-joy': [
     { id: 'new/65-waiting-on-god', reason: { zh: '接着读 · 等候神：还没有答案的时候', en: "Next · Waiting on God: when the answer has not come" } },
@@ -2223,6 +2224,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
     { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
+  ],
+  'deeper/180-the-inheritance-thread': [
+    { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
+    { id: 'deeper/163-the-firstborn-thread', reason: { zh: '相关一课 · 长子的主线：从“以色列是我的长子”到“诸长子之会”', en: "Related lesson · The firstborn thread: from “Israel is my firstborn” to “the assembly of the firstborn”" } },
+    { id: 'curious/90-naboth', reason: { zh: '入门 · 拿伯的葡萄园：贪心、假见证和神的公义', en: "First look · Naboth's vineyard: greed, false witness, and God's justice" } },
+    { id: 'curious/26-the-promised-land', reason: { zh: '背景 · 进入应许之地：约书亚、士师和路得', en: "Background · Into the promised land: Joshua, the judges, and Ruth" } },
   ],
 };
 
