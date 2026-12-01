@@ -1029,6 +1029,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/40-praying-the-psalms': [
     { id: 'new/02-learning-to-pray', reason: { zh: '背景 · 怎样祷告：从耶稣教的主祷文开始', en: "Background · How to pray, starting with the Lord's Prayer" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '读深一点 · 逐卷导读：诗篇', en: "Going deeper · Book guide: Psalms" } },
+    { id: 'new/52-praying-for-others', reason: { zh: '接着读 · 为别人祷告', en: "Next · Praying for others" } },
   ],
   'deeper/113-greek-philosophy-and-the-gospel': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
@@ -1369,6 +1370,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/49-pietism-and-the-awakenings', reason: { zh: '接着读 · 敬虔运动和大觉醒：重生、小组和复兴', en: "Next · Pietism and the Great Awakening: new birth, small groups, and revival" } },
     { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '相关一课 · 中国教会的一段历史：1807–1949', en: "Related lesson · A chapter in the history of the church in China: 1807–1949" } },
+  ],
+  'new/52-praying-for-others': [
+    { id: 'new/02-learning-to-pray', reason: { zh: '背景 · 怎样祷告：从耶稣教的主祷文开始', en: "Background · How to pray, starting with the Lord's Prayer" } },
+    { id: 'new/29-small-groups', reason: { zh: '动手做 · 小组和团契：在几个人中间成长', en: "Try it · Small groups and fellowship: growing among a few" } },
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
+    { id: 'deeper/58-leading-prayer-together', reason: { zh: '读深一点 · 怎样带领大家一起祷告', en: "Going deeper · How to lead a group in prayer" } },
   ],
 };
 
