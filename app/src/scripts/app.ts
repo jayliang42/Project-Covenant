@@ -1616,10 +1616,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/23-guide-psalms', reason: { zh: '读深一点 · 逐卷导读：诗篇', en: "Going deeper · Book guide: Psalms" } },
   ],
   'curious/60-the-man-born-blind': [
-    { id: 'curious/18-people-jesus-met', reason: { zh: '接着读 · 耶稣遇见的三个人', en: "Next · Three people Jesus met" } },
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '背景 · 耶稣的神迹：这些故事想说明什么？', en: "Background · The miracles of Jesus: what are these stories for?" } },
     { id: 'deeper/119-the-light-thread', reason: { zh: '读深一点 · 光的主线：从“要有光”到“不再有黑夜”', en: "Going deeper · The light thread: from “Let there be light” to “There will be no night”" } },
+    { id: 'curious/77-lazarus', reason: { zh: '接着读 · 拉撒路：耶稣哭了，又叫死人出来', en: "Next · Lazarus: Jesus wept, and called the dead man out" } },
   ],
   'curious/61-habakkuk': [
     { id: 'curious/30-daniel', reason: { zh: '接着读 · 但以理：在异乡忠心的人', en: "Next · Daniel: faithful in a foreign land" } },
@@ -1928,6 +1928,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/103-the-image-thread', reason: { zh: '读深一点 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Going deeper · The image thread: from “in God's image” to “transformed into the same image”" } },
     { id: 'seeking/31-what-is-life-for', reason: { zh: '相关问题 · 人活着是为了什么？', en: "Related question · What is life for?" } },
     { id: 'new/53-phones-and-screens', reason: { zh: '相关一课 · 手机和网络：在屏幕前跟随耶稣', en: "Related lesson · Phones and the internet: following Jesus in front of a screen" } },
+  ],
+  'curious/77-lazarus': [
+    { id: 'curious/18-people-jesus-met', reason: { zh: '接着读 · 耶稣遇见的三个人', en: "Next · Three people Jesus met" } },
+    { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
+    { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
   ],
 };
 
