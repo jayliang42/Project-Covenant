@@ -2275,10 +2275,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
   ],
   'curious/97-joseph-of-nazareth': [
-    { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '背景 · 耶稣的降生：圣诞节在纪念什么？', en: "Background · The birth of Jesus: what does Christmas remember?" } },
     { id: 'seeking/42-the-virgin-birth', reason: { zh: '相关问题 · 童女怀孕：圣经怎样说，学者怎样争论？', en: "Related question · The virgin birth: what Scripture says and what scholars debate" } },
     { id: 'deeper/138-the-herods', reason: { zh: '背景 · 新约里的几个希律', en: "Background · The Herods of the New Testament" } },
+    { id: 'curious/98-simeon-and-anna', reason: { zh: '接着读 · 西面和亚拿：在圣殿里等候的两位老人', en: "Next · Simeon and Anna: two old people waiting in the temple" } },
+  ],
+  'curious/98-simeon-and-anna': [
+    { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
+    { id: 'new/65-waiting-on-god', reason: { zh: '动手做 · 等候神：还没有答案的时候', en: "Try it · Waiting on God: when the answer has not come" } },
+    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '背景 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Background · Joseph of Nazareth: a quiet, obedient, righteous man" } },
+    { id: 'deeper/69-guide-luke', reason: { zh: '读深一点 · 逐卷导读：路加福音', en: "Going deeper · Book guide: Luke" } },
   ],
 };
 

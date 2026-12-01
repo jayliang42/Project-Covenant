@@ -6,7 +6,7 @@ summary:
   zh: "耶稣受洗以后，被圣灵引到旷野，禁食四十天，受魔鬼的试探。魔鬼三次试探他，耶稣三次都用“经上记着说”回答，引的都是申命记里以色列人在旷野四十年的经文。本课读这段故事，看耶稣怎样在以色列失败的地方得胜，以及这对受试探的人有什么帮助。"
   en: "After his baptism, Jesus was led by the Spirit into the wilderness, fasted forty days, and was tempted by the devil. Three times the devil tempted him, and three times Jesus answered, “It is written,” each time quoting Deuteronomy's words about Israel's forty years in the wilderness. This lesson reads the story, sees how Jesus succeeded where Israel failed, and asks how this helps those who are tempted."
 unit: jesus
-order: 5
+order: 6
 minutes: 7
 status: published
 review: checked
