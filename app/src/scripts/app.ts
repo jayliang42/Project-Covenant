@@ -211,6 +211,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/11-gifts-and-serving': [
     { id: 'deeper/04-leading-a-study', reason: { zh: '读深一点 · 学习带查经', en: 'Going deeper · Learning to lead a study' } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '接着读 · 怎样谈自己的信仰', en: 'Next · Talking about your faith' } },
+    { id: 'curious/113-jesus-washes-feet', reason: { zh: '背景 · 耶稣为门徒洗脚：“我给你们作了榜样”', en: "Background · Jesus washes his disciples' feet: “I have given you an example”" } },
   ],
   'new/12-sharing-your-faith': [
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教都一样吗', en: 'Related question · Are all religions the same?' } },
@@ -2128,10 +2129,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/13-the-empty-tomb', reason: { zh: '入门 · 第三天的早晨：耶稣复活了', en: "First look · The morning of the third day: Jesus is risen" } },
   ],
   'curious/83-matthew-25': [
-    { id: 'curious/20-the-last-week', reason: { zh: '接着读 · 耶稣的最后一周：从进城到空坟墓', en: "Next · The last week of Jesus: from the entry to the empty tomb" } },
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the “millennium”: views of the end" } },
     { id: 'deeper/71-guide-matthew', reason: { zh: '读深一点 · 逐卷导读：马太福音', en: "Going deeper · Book guide: Matthew" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
+    { id: 'curious/113-jesus-washes-feet', reason: { zh: '接着读 · 耶稣为门徒洗脚：“我给你们作了榜样”', en: "Next · Jesus washes his disciples' feet: “I have given you an example”" } },
   ],
   'new/79-online-and-in-person': [
     { id: 'new/44-listening-to-a-sermon', reason: { zh: '接着读 · 怎样听讲道', en: "Next · How to listen to a sermon" } },
@@ -2594,6 +2595,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/85-parables-of-prayer', reason: { zh: '接着读 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Next · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
+  ],
+  'curious/113-jesus-washes-feet': [
+    { id: 'curious/20-the-last-week', reason: { zh: '接着读 · 耶稣的最后一周：从进城到空坟墓', en: "Next · The last week of Jesus: from the entry to the empty tomb" } },
+    { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
+    { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
   ],
 };
 
