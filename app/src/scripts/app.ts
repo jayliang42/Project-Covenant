@@ -1925,11 +1925,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
   ],
   'new/73-where-worth-comes-from': [
-    { id: 'new/60-love', reason: { zh: '接着读 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Next · Love is patient: reading 1 Corinthians 13" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
     { id: 'deeper/103-the-image-thread', reason: { zh: '读深一点 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Going deeper · The image thread: from “in God's image” to “transformed into the same image”" } },
     { id: 'seeking/31-what-is-life-for', reason: { zh: '相关问题 · 人活着是为了什么？', en: "Related question · What is life for?" } },
     { id: 'new/53-phones-and-screens', reason: { zh: '相关一课 · 手机和网络：在屏幕前跟随耶稣', en: "Related lesson · Phones and the internet: following Jesus in front of a screen" } },
+    { id: 'new/75-inside-and-outside', reason: { zh: '接着读 · 表里如一：人前和暗中一样', en: "Next · The same inside and out: in public and in secret" } },
   ],
   'curious/77-lazarus': [
     { id: 'curious/18-people-jesus-met', reason: { zh: '接着读 · 耶稣遇见的三个人', en: "Next · Three people Jesus met" } },
@@ -1978,6 +1978,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus: from the entry to the empty tomb" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
     { id: 'deeper/03-second-temple-world', reason: { zh: '读深一点 · 新约背后的第二圣殿与罗马世界', en: "Going deeper · The Second Temple and Roman world behind the New Testament" } },
+  ],
+  'new/75-inside-and-outside': [
+    { id: 'new/60-love', reason: { zh: '接着读 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Next · Love is patient: reading 1 Corinthians 13" } },
+    { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
+    { id: 'new/66-evening-review', reason: { zh: '动手做 · 一天结束的时候：感恩、省察和交托', en: "Try it · At the end of the day: thanks, reflection, and rest" } },
+    { id: 'curious/34-sermon-on-the-mount', reason: { zh: '背景 · 登山宝训：一段一段读马太福音 5–7 章', en: "Background · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
+    { id: 'new/53-phones-and-screens', reason: { zh: '相关一课 · 手机和网络：在屏幕前跟随耶稣', en: "Related lesson · Phones and the internet: following Jesus in front of a screen" } },
   ],
 };
 
