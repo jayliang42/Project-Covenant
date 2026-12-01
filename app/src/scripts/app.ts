@@ -490,6 +490,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关一课 · 祭祖和礼仪之争', en: "Related lesson · Ancestor rites and the Rites Controversy" } },
     { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖', en: "Related lesson · Qingming, New Year, and ancestral rites" } },
     { id: 'deeper/183-hudson-taylor', reason: { zh: '接着读 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Next · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
+    { id: 'deeper/184-xi-shengmo', reason: { zh: '相关一课 · 席胜魔：山西的读书人、戒烟局和牧师', en: "Related lesson · Xi Shengmo: a Shanxi scholar, opium refuges, and a pastor" } },
   ],
   'deeper/35-marriage-divorce-remarriage': [
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕和和好', en: "Related lesson · Forgiveness and reconciliation" } },
@@ -2307,9 +2308,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
   ],
   'deeper/183-hudson-taylor': [
-    { id: 'deeper/173-john-sung', reason: { zh: '接着读 · 宋尚节：一位布道家的十七年', en: "Next · John Sung: an evangelist's seventeen years" } },
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+    { id: 'deeper/184-xi-shengmo', reason: { zh: '接着读 · 席胜魔：山西的读书人、戒烟局和牧师', en: "Next · Xi Shengmo: a Shanxi scholar, opium refuges, and a pastor" } },
+  ],
+  'deeper/184-xi-shengmo': [
+    { id: 'deeper/173-john-sung', reason: { zh: '接着读 · 宋尚节：一位布道家的十七年', en: "Next · John Sung: an evangelist's seventeen years" } },
+    { id: 'deeper/183-hudson-taylor', reason: { zh: '背景 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Background · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
+    { id: 'deeper/177-gambling', reason: { zh: '相关一课 · 赌博和彩票：信徒怎样看', en: "Related lesson · Gambling and the lottery: how believers see it" } },
   ],
 };
 
