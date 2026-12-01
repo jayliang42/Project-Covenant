@@ -1365,6 +1365,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '相关一课 · 神的国：从旧约的盼望到“已经”和“还没有”', en: "Related lesson · The kingdom of God: from Old Testament hope to “already” and “not yet”" } },
     { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread" } },
     { id: 'curious/27-peter', reason: { zh: '入门 · 彼得：跌倒又被挽回的门徒', en: "First look · Peter: the disciple who fell and was restored" } },
+    { id: 'deeper/140-the-seed-thread', reason: { zh: '接着读 · 后裔主线：从“女人的后裔”到“一粒麦子”', en: "Next · The offspring thread: from “her offspring” to “a grain of wheat”" } },
   ],
   'curious/54-job': [
     { id: 'curious/31-elijah', reason: { zh: '接着读 · 以利亚：迦密山上的火和微小的声音', en: "Next · Elijah: fire on Mount Carmel and a still small voice" } },
@@ -1430,6 +1431,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典：为什么得救不能靠自己挣？', en: "Thinking further · Grace: why salvation can't be earned" } },
     { id: 'deeper/125-teaching-children', reason: { zh: '相关一课 · 带孩子认识圣经：在家里和在教会', en: "Related lesson · Helping children know the Bible: at home and at church" } },
+  ],
+  'deeper/140-the-seed-thread': [
+    { id: 'deeper/01-covenant-thread', reason: { zh: '背景 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Background · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '相关一课 · 怎样读耶稣的比喻', en: "Related lesson · How to read Jesus' parables" } },
+    { id: 'curious/05-creation-and-fall', reason: { zh: '入门 · 世界为什么又美又痛', en: "First look · Why the world is both beautiful and broken" } },
+    { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
   ],
 };
 
