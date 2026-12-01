@@ -1814,6 +1814,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/42-rest-and-sabbath', reason: { zh: '动手做 · 停下来：安息、休息和睡觉', en: "Try it · Stopping: Sabbath, rest, and sleep" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
     { id: 'deeper/150-the-wilderness-thread', reason: { zh: '相关一课 · 旷野主线：试验、供应和相遇的地方', en: "Related lesson · The wilderness thread: a place of testing, provision, and meeting" } },
+    { id: 'deeper/163-the-firstborn-thread', reason: { zh: '接着读 · 长子的主线：从“以色列是我的长子”到“诸长子之会”', en: "Next · The firstborn thread: from “Israel is my firstborn” to “the assembly of the firstborn”" } },
   ],
   'curious/71-philippi': [
     { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church" } },
@@ -1893,6 +1894,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
     { id: 'new/66-evening-review', reason: { zh: '动手做 · 一天结束的时候：感恩、省察和交托', en: "Try it · At the end of the day: thanks, reflection, and rest" } },
     { id: 'new/10-finding-a-church', reason: { zh: '接着读 · 怎样找一间教会，并在那里扎根', en: "Next · How to find a church and put down roots" } },
+  ],
+  'deeper/163-the-firstborn-thread': [
+    { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
+    { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread" } },
+    { id: 'deeper/59-the-exodus-theme', reason: { zh: '相关一课 · 出埃及：贯穿全本圣经的救赎图画', en: "Related lesson · The exodus: a picture of redemption across the whole Bible" } },
+    { id: 'curious/39-jacob', reason: { zh: '入门 · 雅各：抓住脚跟的人，后来叫以色列', en: "First look · Jacob: the heel-grabber who became Israel" } },
   ],
 };
 
