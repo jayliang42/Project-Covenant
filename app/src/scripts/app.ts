@@ -2626,10 +2626,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
   ],
   'deeper/208-psalm-103': [
-    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
     { id: 'deeper/201-the-dust-thread', reason: { zh: '读深一点 · 尘土的主线：从“你本是尘土”到“属天的形状”', en: "Going deeper · The dust thread: from “you are dust” to “the image of the heavenly”" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
+    { id: 'deeper/209-psalm-90', reason: { zh: '接着读 · 读诗篇 90 篇：求你指教我们怎样数算自己的日子', en: "Next · Reading Psalm 90: teach us to count our days" } },
+  ],
+  'deeper/209-psalm-90': [
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
+    { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
+    { id: 'new/89-growing-old', reason: { zh: '相关一课 · 年老的时候：神说“我仍怀搋”', en: "Related lesson · Growing old: God says, “I will carry you”" } },
+    { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after we die?" } },
   ],
 };
 
