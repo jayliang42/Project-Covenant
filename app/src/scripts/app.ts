@@ -1247,6 +1247,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/20-when-suffering-comes', reason: { zh: '背景 · 受苦的时候', en: "Background · When suffering comes" } },
     { id: 'new/14-forgiveness-resurrection-and-life-everlasting', reason: { zh: '相关一课 · 我信罪得赦免，我信身体复活，我信永生', en: "Related lesson · I believe in the forgiveness of sins, the resurrection of the body, and the life everlasting" } },
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '读深一点 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Going deeper · Creation and new creation: from Eden to the New Jerusalem" } },
+    { id: 'new/50-grief', reason: { zh: '接着读 · 失去亲人的时候', en: "Next · When someone you love dies" } },
   ],
   'curious/45-early-believers': [
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
@@ -1322,6 +1323,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
     { id: 'curious/39-jacob', reason: { zh: '接着读 · 雅各：抓住脚跟的人，后来叫以色列', en: "Next · Jacob: the heel-grabber who became Israel" } },
     { id: 'deeper/117-the-names-of-god', reason: { zh: '读深一点 · 神的名字：神、耶和华、全能者和阿爸父', en: "Going deeper · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
+  ],
+  'new/50-grief': [
+    { id: 'new/47-hope', reason: { zh: '背景 · 盼望：灵魂的锚', en: "Background · Hope: an anchor for the soul" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+    { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after we die?" } },
+    { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '读深一点 · 陪伴受苦的人：探访、倾听和关怀', en: "Going deeper · Walking with those who suffer: visiting, listening, and care" } },
   ],
 };
 
