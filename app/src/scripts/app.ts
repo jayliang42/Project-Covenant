@@ -543,6 +543,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/38-reading-the-gospels': [
     { id: 'deeper/25-guide-mark', reason: { zh: '动手做 · 用这些方法读马可福音', en: "Try it · Use these methods on Mark" } },
+    { id: 'deeper/216-john-17', reason: { zh: '接着读 · 读约翰福音 17 章：耶稣为门徒，也为我们祷告', en: "Next · Reading John 17: Jesus prays for his disciples, and for us" } },
   ],
   'deeper/39-the-twentieth-century-church': [
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '接着读 · 恩赐今天还有吗：各传统的看法', en: "Next · Are the gifts still given today?" } },
@@ -2672,6 +2673,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
+  ],
+  'deeper/216-john-17': [
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
+    { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
+    { id: 'new/86-pauls-prayers', reason: { zh: '相关一课 · 跟着保罗为人祷告：书信里的几段祷告', en: "Related lesson · Praying with Paul: the prayers in his letters" } },
+    { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
   ],
 };
 
