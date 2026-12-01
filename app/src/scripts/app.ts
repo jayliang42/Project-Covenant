@@ -601,6 +601,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告', en: "Try it · How to pray" } },
     { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
+    { id: 'new/51-anger', reason: { zh: '接着读 · 生气的时候', en: "Next · When you are angry" } },
   ],
   'deeper/55-dead-sea-scrolls': [
     { id: 'seeking/05-manuscripts', reason: { zh: '背景 · 抄本是怎样保存下来的', en: "Background · How the manuscripts survived" } },
@@ -1329,6 +1330,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after we die?" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '读深一点 · 陪伴受苦的人：探访、倾听和关怀', en: "Going deeper · Walking with those who suffer: visiting, listening, and care" } },
+  ],
+  'new/51-anger': [
+    { id: 'new/16-forgiving-others', reason: { zh: '接着读 · 饶恕得罪我的人', en: "Next · Forgiving those who wrong me" } },
+    { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
+    { id: 'new/25-growing-in-character', reason: { zh: '背景 · 品格的成长：圣灵所结的果子', en: "Background · Growing in character: the fruit of the Spirit" } },
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
   ],
 };
 
