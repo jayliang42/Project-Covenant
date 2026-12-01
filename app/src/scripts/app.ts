@@ -1472,10 +1472,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/71-guide-matthew', reason: { zh: '读深一点 · 逐卷导读：马太福音', en: "Going deeper · Book guide: Matthew" } },
   ],
   'curious/57-hosea': [
-    { id: 'curious/46-jeremiah', reason: { zh: '接着读 · 耶利米：流泪的先知和新约的应许', en: "Next · Jeremiah: the weeping prophet and the promise of a new covenant" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve" } },
     { id: 'deeper/129-the-bride-thread', reason: { zh: '读深一点 · 新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵', en: "Going deeper · The bridegroom and bride thread" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
+    { id: 'curious/64-amos-and-micah', reason: { zh: '接着读 · 阿摩司和弥迦：神向你所要的是什么', en: "Next · Amos and Micah: what God requires of you" } },
   ],
   'deeper/142-honesty-in-work-and-business': [
     { id: 'new/18-work-and-study', reason: { zh: '入门 · 工作和学业也是事奉', en: "First look · Work and study are service too" } },
@@ -1660,6 +1660,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '接着想 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Thinking further · What is the “unforgivable sin”? Could I have committed it?" } },
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+  ],
+  'curious/64-amos-and-micah': [
+    { id: 'curious/46-jeremiah', reason: { zh: '接着读 · 耶利米：流泪的先知和新约的应许', en: "Next · Jeremiah: the weeping prophet and the promise of a new covenant" } },
+    { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
+    { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
+    { id: 'curious/16-the-birth-of-jesus', reason: { zh: '相关一课 · 耶稣的降生：圣诞节在纪念什么？', en: "Related lesson · The birth of Jesus: what does Christmas remember?" } },
   ],
 };
 
