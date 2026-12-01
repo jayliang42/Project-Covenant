@@ -6197,6 +6197,10 @@
    "and he said to him, ‘Friend, how did you come in here not wearing wedding clothing?’ He was speechless.",
    "就对他说：『朋友，你到这里来怎么不穿礼服呢？』那人无言可答。"
   ],
+  "Matthew 22:23": [
+   "On that day Sadducees (those who say that there is no resurrection) came to him. They asked him,",
+   "撒都该人常说没有复活的事。那天，他们来问耶稣说："
+  ],
   "Matthew 22:32": [
    "‘I am the God of Abraham, and the God of Isaac, and the God of Jacob?’ God is not the God of the dead, but of the living.”",
    "他说：『我是亚伯拉罕的神，以撒的神，雅各的神。』神不是死人的神，乃是活人的神。」"
@@ -6221,9 +6225,21 @@
    "“If then David calls him Lord, how is he his son?”",
    "大卫既称他为主，他怎么又是大卫的子孙呢？」"
   ],
+  "Matthew 23:2": [
+   "saying, “The scribes and the Pharisees sat on Moses’ seat.",
+   "说：「文士和法利赛人坐在摩西的位上，"
+  ],
+  "Matthew 23:3": [
+   "All things therefore whatever they tell you to observe, observe and do, but don’t do their works; for they say, and don’t do.",
+   "凡他们所吩咐你们的，你们都要谨守遵行。但不要效法他们的行为；因为他们能说，不能行。"
+  ],
   "Matthew 23:4": [
    "For they bind heavy burdens that are grievous to be borne, and lay them on men’s shoulders; but they themselves will not lift a finger to help them.",
    "他们把难担的重担捆起来，搁在人的肩上，但自己一个指头也不肯动。"
+  ],
+  "Matthew 23:23": [
+   "“Woe to you, scribes and Pharisees, hypocrites! For you tithe mint, dill, and cumin, and have left undone the weightier matters of the law: justice, mercy, and faith. But you ought to have done these, and not to have left the other undone.",
+   "「你们这假冒为善的文士和法利赛人有祸了！因为你们将薄荷、茴香、芹菜，献上十分之一，那律法上更重的事，就是公义、怜悯、信实，反倒不行了。这更重的是你们当行的；那也是不可不行的。"
   ],
   "Matthew 23:25": [
    "“Woe to you, scribes and Pharisees, hypocrites! For you clean the outside of the cup and of the platter, but within they are full of extortion and unrighteousness.",
@@ -6628,6 +6644,18 @@
   "Mark 6:50": [
    "for they all saw him, and were troubled. But he immediately spoke with them, and said to them, “Cheer up! It is I! Don’t be afraid.”",
    "因为他们都看见了他，且甚惊慌。耶稣连忙对他们说：「你们放心！是我，不要怕！」"
+  ],
+  "Mark 7:3": [
+   "(For the Pharisees and all the Jews don’t eat unless they wash their hands and forearms, holding to the tradition of the elders.",
+   "（原来法利赛人和犹太人都拘守古人的遗传，若不仔细洗手就不吃饭；"
+  ],
+  "Mark 7:4": [
+   "They don’t eat when they come from the marketplace unless they bathe themselves, and there are many other things, which they have received to hold to: washings of cups, pitchers, bronze vessels, and couches.)",
+   "从市上来，若不洗浴也不吃饭；还有好些别的规矩，他们历代拘守，就是洗杯、罐、铜器等物。）"
+  ],
+  "Mark 7:5": [
+   "The Pharisees and the scribes asked him, “Why don’t your disciples walk according to the tradition of the elders, but eat their bread with unwashed hands?”",
+   "法利赛人和文士问他说：「你的门徒为什么不照古人的遗传，用俗手吃饭呢？」"
   ],
   "Mark 7:11": [
    "But you say, ‘If a man tells his father or his mother, “Whatever profit you might have received from me is Corban,” ’ ” that is to say, given to God,",
@@ -7312,6 +7340,10 @@
   "Luke 6:12": [
    "In these days, he went out to the mountain to pray, and he continued all night in prayer to God.",
    "那时，耶稣出去，上山祷告，整夜祷告神；"
+  ],
+  "Luke 6:15": [
+   "Matthew; Thomas; James, the son of Alphaeus; Simon, who was called the Zealot;",
+   "马太和多马，亚勒腓的儿子雅各和奋锐党的西门，"
   ],
   "Luke 6:20": [
    "He lifted up his eyes to his disciples, and said, “Blessed are you who are poor, God’s Kingdom is yours.",
@@ -9645,6 +9677,18 @@
    "Now why do you wait? Arise, be baptized, and wash away your sins, calling on the name of the Lord.’",
    "现在你为什么耽延呢？起来，求告他的名受洗，洗去你的罪。』」"
   ],
+  "Acts 23:6": [
+   "But when Paul perceived that the one part were Sadducees and the other Pharisees, he cried out in the council, “Men and brothers, I am a Pharisee, a son of Pharisees. Concerning the hope and resurrection of the dead I am being judged!”",
+   "保罗看出大众一半是撒都该人，一半是法利赛人，就在公会中大声说：「弟兄们，我是法利赛人，也是法利赛人的子孙。我现在受审问，是为盼望死人复活。」"
+  ],
+  "Acts 23:7": [
+   "When he had said this, an argument arose between the Pharisees and Sadducees, and the crowd was divided.",
+   "说了这话，法利赛人和撒都该人就争论起来，会众分为两党。"
+  ],
+  "Acts 23:8": [
+   "For the Sadducees say that there is no resurrection, nor angel, nor spirit; but the Pharisees confess all of these.",
+   "因为撒都该人说，没有复活，也没有天使和鬼魂；法利赛人却说，两样都有。"
+  ],
   "Acts 23:11": [
    "The following night, the Lord stood by him and said, “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome.”",
    "当夜，主站在保罗旁边，说：「放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证。」"
@@ -11204,6 +11248,10 @@
   "Philippians 2:27": [
    "For indeed he was sick, nearly to death, but God had mercy on him, and not on him only, but on me also, that I might not have sorrow on sorrow.",
    "他实在是病了，几乎要死；然而神怜恤他，不但怜恤他，也怜恤我，免得我忧上加忧。"
+  ],
+  "Philippians 3:5": [
+   "circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; concerning the law, a Pharisee;",
+   "我第八天受割礼；我是以色列族、便雅悯支派的人，是希伯来人所生的希伯来人。就律法说，我是法利赛人；"
   ],
   "Philippians 3:8": [
    "Yes most certainly, and I count all things to be a loss for the excellency of the knowledge of Christ Jesus, my Lord, for whom I suffered the loss of all things, and count them nothing but refuse, that I may gain Christ",

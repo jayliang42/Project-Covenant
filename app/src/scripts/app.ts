@@ -1042,6 +1042,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week: what happens in Sunday worship" } },
     { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '接着读 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Next · Paul in Athens: Stoics, Epicureans, and the gospel" } },
+    { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '相关一课 · 法利赛人和撒都该人：福音书里的几群人', en: "Related lesson · Pharisees and Sadducees: groups we meet in the Gospels" } },
   ],
   'deeper/111-the-wisdom-thread': [
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · Reading the Psalms and wisdom books" } },
@@ -1339,8 +1340,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/18-people-jesus-met', reason: { zh: '入门 · 耶稣遇见的三个人', en: "First look · Three people Jesus met" } },
     { id: 'curious/35-stephen-and-philip', reason: { zh: '相关一课 · 司提反和腓利：福音走出耶路撒冷', en: "Related lesson · Stephen and Philip: the gospel moves beyond Jerusalem" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
-    { id: 'deeper/138-the-herods', reason: { zh: '接着读 · 新约里的几个希律', en: "Next · The Herods of the New Testament" } },
     { id: 'curious/65-the-good-samaritan', reason: { zh: '相关一课 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Related lesson · The parable of the Good Samaritan: who is my neighbour?" } },
+    { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '接着读 · 法利赛人和撒都该人：福音书里的几群人', en: "Next · Pharisees and Sadducees: groups we meet in the Gospels" } },
   ],
   'deeper/134-walking-with-a-new-believer': [
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 马可福音（一）：这到底是谁？（1:1–8:26）', en: "Try it · Mark (1): Who then is this? (1:1–8:26)" } },
@@ -2354,6 +2355,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '背景 · 怎样在旧约里读出基督', en: "Background · How to read the Old Testament through Christ" } },
     { id: 'deeper/155-reading-in-context', reason: { zh: '相关一课 · 读上下文：几节容易被单独拿出来读的经文', en: "Related lesson · Reading in context: verses easily lifted out of their setting" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Try it · Original languages and study tools: methods you can use without Hebrew or Greek" } },
+  ],
+  'deeper/188-pharisees-and-sadducees': [
+    { id: 'deeper/138-the-herods', reason: { zh: '接着读 · 新约里的几个希律', en: "Next · The Herods of the New Testament" } },
+    { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
+    { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '相关一课 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Related lesson · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
   ],
 };
 
