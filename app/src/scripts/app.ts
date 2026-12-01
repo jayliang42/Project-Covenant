@@ -653,6 +653,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经', en: "Background · The early church and the creeds" } },
     { id: 'deeper/73-guide-1-peter', reason: { zh: '相关一课 · 逐卷导读：彼得前书', en: "Related lesson · Book guide: 1 Peter" } },
     { id: 'deeper/104-augustine', reason: { zh: '接着读 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Next · Augustine: the Confessions and the City of God" } },
+    { id: 'deeper/123-the-desert-fathers', reason: { zh: '接着读 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Next · The Desert Fathers" } },
   ],
   'new/31-marriage-family-and-singleness': [
     { id: 'deeper/35-marriage-divorce-remarriage', reason: { zh: '读深一点 · 婚姻、离婚和再婚', en: "Going deeper · Marriage, divorce, and remarriage" } },
@@ -937,6 +938,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Background · Early Christians in the Roman Empire" } },
     { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '读深一点 · 人是什么：神的形象、堕落和原罪', en: "Going deeper · What is a human being?" } },
     { id: 'deeper/32-east-and-west', reason: { zh: '接着读 · 东方和西方：1054 年的大分裂', en: "Next · East and West: the great schism of 1054" } },
+    { id: 'deeper/123-the-desert-fathers', reason: { zh: '背景 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Background · The Desert Fathers" } },
   ],
   'deeper/105-the-land-of-the-bible': [
     { id: 'deeper/11-ancient-near-east', reason: { zh: '背景 · 旧约的世界：古代近东背景', en: "Background · The world of the Old Testament" } },
@@ -1102,6 +1104,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/22-feasts-of-israel', reason: { zh: '背景 · 圣经里的节期：以色列人一年怎样过', en: "Background · The feasts of the Bible: Israel's year" } },
     { id: 'new/05-baptism-and-communion', reason: { zh: '相关一课 · 洗礼、圣餐与教会生活', en: "Related lesson · Baptism, Communion, and life in the church" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '相关一课 · 圣灵：从创造到五旬节', en: "Related lesson · The Holy Spirit: from creation to Pentecost" } },
+  ],
+  'deeper/123-the-desert-fathers': [
+    { id: 'deeper/104-augustine', reason: { zh: '接着读 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Next · Augustine: the Confessions and the City of God" } },
+    { id: 'deeper/48-the-medieval-church', reason: { zh: '相关一课 · 中世纪的教会：修道院、托钵修会和经院神学', en: "Related lesson · The medieval church: monasteries, friars, and scholastic theology" } },
+    { id: 'new/42-rest-and-sabbath', reason: { zh: '动手做 · 停下来：安息、休息和睡觉', en: "Try it · Stopping: Sabbath, rest, and sleep" } },
   ],
 };
 
