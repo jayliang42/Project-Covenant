@@ -801,6 +801,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
     { id: 'deeper/78-guide-deuteronomy', reason: { zh: '读深一点 · 逐卷导读：申命记', en: "Going deeper · Book guide: Deuteronomy" } },
     { id: 'new/39-giving-thanks', reason: { zh: '接着读 · 感恩：不可忘记他的一切恩惠', en: "Next · Giving thanks: do not forget all his benefits" } },
+    { id: 'deeper/125-teaching-children', reason: { zh: '读深一点 · 带孩子认识圣经：在家里和在教会', en: "Going deeper · Helping children know the Bible: at home and at church" } },
   ],
   'deeper/83-the-holy-spirit-through-scripture': [
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '入门 · 我信圣灵', en: "First look · I believe in the Holy Spirit" } },
@@ -959,6 +960,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/107-welcoming-newcomers': [
     { id: 'curious/23-common-words', reason: { zh: '相关一课 · 十个常听到的词：福音、恩典、罪、信……', en: "Related lesson · Ten words you keep hearing" } },
     { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
+    { id: 'deeper/125-teaching-children', reason: { zh: '接着读 · 带孩子认识圣经：在家里和在教会', en: "Next · Helping children know the Bible: at home and at church" } },
   ],
   'deeper/108-union-with-christ': [
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '背景 · 十字架成就了什么？教会历史上的几种理解', en: "Background · What did the cross accomplish?" } },
@@ -1134,6 +1136,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/40-women-who-followed-jesus': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '接着读 · 第三天的早晨：耶稣复活了', en: "Next · The morning of the third day: Jesus is risen" } },
     { id: 'curious/36-the-twelve', reason: { zh: '相关一课 · 十二使徒：耶稣选了什么样的人', en: "Related lesson · The twelve apostles: the kind of people Jesus chose" } },
+  ],
+  'deeper/125-teaching-children': [
+    { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
+    { id: 'deeper/107-welcoming-newcomers', reason: { zh: '相关一课 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Related lesson · Welcoming newcomers: helping first-time visitors feel at home" } },
   ],
 };
 
