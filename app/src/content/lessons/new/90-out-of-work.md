@@ -1,0 +1,82 @@
+---
+title:
+  zh: "失业或找工作的时候"
+  en: "When you are out of work or looking for a job"
+summary:
+  zh: "失去工作，或者长时间找不到工作，会带来经济压力，也会让人怀疑自己的价值。圣经里也有人经历缺乏和不确定：路得在别人的田里拾麦穗，保罗知道“或有余，或缺乏”。耶稣说：“不要为明天忧虑。”本课看圣经怎样帮助我们在没有工作的日子里倚靠神、照顾好自己，也实际地寻找出路。"
+  en: "Losing a job, or searching a long time without finding one, brings financial pressure and can make us doubt our worth. People in Scripture also knew want and uncertainty: Ruth gleaned in another man's field, and Paul knew how “to abound and to be in need.” Jesus said, “don't be anxious for tomorrow.” This lesson looks at how Scripture helps us trust God in seasons without work, take care of ourselves, and look for a way forward in practical ways."
+unit: living
+order: 7
+minutes: 6
+status: published
+review: checked
+art: winding-path
+scripture:
+  - ref: 马太福音 6:33-34
+    refEn: Matthew 6:33-34
+    text:
+      zh: "你们要先求他的国和他的义，这些东西都要加给你们了。所以，不要为明天忧虑，因为明天自有明天的忧虑；一天的难处一天当就够了。”"
+      en: "But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well. Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient."
+  - ref: 彼得前书 5:7
+    refEn: 1 Peter 5:7
+    text:
+      zh: "你们要将一切的忧虑卸给神，因为他顾念你们。"
+      en: "casting all your worries on him, because he cares for you."
+reflect:
+  - { zh: "没有工作的时候，你最担心的是什么？你可以怎样把这份担心具体地告诉神？", en: "When you are without work, what worries you most? How could you tell God about it specifically?" }
+  - { zh: "你的价值来自工作，还是来自神？这段时间你可以怎样提醒自己？", en: "Does your worth come from your job or from God? How could you remind yourself of this during this season?" }
+check:
+  - q: { zh: "保罗说他学会了什么样的秘诀？", en: "What secret did Paul say he had learned?" }
+    options:
+      - { zh: "或饱足，或饥饿；或有余，或缺乏，随事随在都得了秘诀", en: "Being filled or hungry, abounding or in need, he had learned the secret in every situation" }
+      - { zh: "永远不缺钱的方法", en: "How never to lack money" }
+      - { zh: "怎样找到最好的工作", en: "How to find the best job" }
+    answer: 0
+    explain: { zh: "见腓立比书 4:12-13。", en: "See Philippians 4:12-13." }
+  - q: { zh: "彼得说要把忧虑卸给神，为什么？", en: "Why does Peter say to cast our worries on God?" }
+    options:
+      - { zh: "因为他顾念你们", en: "Because he cares for you" }
+      - { zh: "因为忧虑是罪", en: "Because worry is a sin" }
+      - { zh: "因为工作不重要", en: "Because work does not matter" }
+    answer: 0
+    explain: { zh: "见彼得前书 5:7。", en: "See 1 Peter 5:7." }
+---
+
+## 失业带来的压力 | The pressure of being out of work
+
+失去工作，就少了收入；很多人也会觉得失去了身份、失去了别人的尊重，开始怀疑自己。这些感受都是真实的，可以向神说出来。“你们要将一切的忧虑卸给神，因为他顾念你们”（彼前 5:7）。<br>
+Losing a job means losing income, and for many people it also feels like losing identity and respect, and they begin to doubt themselves. These feelings are real, and we can tell them to God. “casting all your worries on him, because he cares for you” (1 Peter 5:7).
+
+## 你的价值不在于工作 | Your worth does not rest on your job
+
+工作是神给的好事，可是人的价值来自神，不来自职位或收入。在没有工作的日子里，你仍然是神所爱的儿女。“我的价值从哪里来？”一课讲这个题目。<br>
+Work is a good gift from God, yet a person's worth comes from God, not from a position or a salary. Even without a job, you remain a beloved child of God. The lesson on where our worth comes from discusses this further.
+
+## 一天的难处一天当 | Each day's trouble is enough for the day
+
+耶稣说：“你们要先求他的国和他的义，这些东西都要加给你们了。所以，不要为明天忧虑，因为明天自有明天的忧虑；一天的难处一天当就够了”（太 6:33-34）。保罗说：“应当一无挂虑，只要凡事借着祷告、祈求，和感谢，将你们所要的告诉神。神所赐、出人意外的平安必在基督耶稣里保守你们的心怀意念”（腓 4:6-7）。<br>
+Jesus said, “But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well. Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient” (Matthew 6:33-34). Paul says, “In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus” (Philippians 4:6-7).
+
+## 圣经里经历缺乏的人 | People in Scripture who knew want
+
+路得和婆婆拿俄米回到伯利恒时，一无所有。路得去田里拾取麦穗，神借着波阿斯的善待供应了她们（得 2）。保罗也经历过缺乏，他说：“或饱足，或饥饿；或有余，或缺乏，随事随在，我都得了秘诀。我靠着那加给我力量的，凡事都能做”（腓 4:12-13）。<br>
+When Ruth and her mother-in-law Naomi returned to Bethlehem, they had nothing. Ruth went to glean in the fields, and God provided for them through Boaz's kindness (Ruth 2). Paul also knew want: “both to be filled and to be hungry, both to abound and to be in need. I can do all things through Christ, who strengthens me” (Philippians 4:12-13).
+
+## 几个实际的做法 | Some practical steps
+
+- **保持每天的节奏**：按时起床，安排找工作、运动、读经和祷告的时间。<br>
+  **Keep a daily rhythm**: get up on time and set aside time for job-seeking, exercise, Bible reading, and prayer.
+- **告诉教会和朋友**：让弟兄姊妹知道你的需要，他们可以为你祷告，也可能知道工作机会。<br>
+  **Tell your church and friends**: let fellow believers know your need; they can pray, and they may know of openings.
+- **认真准备**：整理简历，学习新技能，“无论做什么，都要从心里做，像是给主做的”（西 3:23）。<br>
+  **Prepare diligently**: update your résumé and learn new skills. “And whatever you do, work heartily, as for the Lord” (Colossians 3:23).
+- **把计划交给神**：“人心筹算自己的道路；惟耶和华指引他的脚步”（箴 16:9）。<br>
+  **Entrust your plans to God**: “A man's heart plans his course, but Yahweh directs his steps” (Proverbs 16:9).
+
+## 如果压力太大 | If the pressure becomes too much
+
+如果你因为失业背上了沉重的债务，或者长时间心情低落、睡不好，请不要一个人扛。可以向教会、信任的朋友、正规的理财或债务咨询机构，以及医生或心理咨询师寻求帮助。“耶和华必在你前面行；他必与你同在，必不撇下你，也不丢弃你”（申 31:8）。<br>
+If losing work has left you with heavy debt, or you have felt low or slept poorly for a long time, please do not carry it alone. Seek help from your church, trusted friends, reputable financial or debt counselling services, and a doctor or counsellor. “Yahweh himself is who goes before you. He will be with you. He will not fail you nor forsake you” (Deuteronomy 31:8).
+
+“工作和学业也是事奉”一课讲工作，“忧虑的时候”一课讲忧虑，“我的价值从哪里来？”一课讲人的价值。<br>
+The lesson on work and study as service discusses work, the lesson on anxiety speaks to worry, and the lesson on where our worth comes from discusses human value.

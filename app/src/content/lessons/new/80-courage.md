@@ -6,7 +6,7 @@ summary:
   zh: "要在众人面前说出自己的信仰，要做一件对的事却可能得罪人，要面对手术、考试或一个未知的将来，人都会害怕。圣经里的约书亚、以斯帖、彼得也害怕过。神对约书亚说：“你当刚强壮胆！不要惧怕……因为你无论往哪里去，耶和华─你的神必与你同在。”本课看圣经怎样讲惧怕和勇气，以及害怕的时候可以怎样倚靠神往前走。"
   en: "Speaking about our faith in front of others, doing the right thing when it may cost us, facing surgery, an exam, or an unknown future: everyone feels afraid. Joshua, Esther, and Peter were afraid too. God told Joshua, “Be strong and courageous. Don't be afraid ... for Yahweh your God is with you wherever you go.” This lesson looks at what Scripture says about fear and courage and how to keep going with God when we are afraid."
 unit: living
-order: 25
+order: 26
 minutes: 6
 status: published
 review: checked

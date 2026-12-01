@@ -6,7 +6,7 @@ summary:
   zh: "我们常常用成绩、收入、外表、别人的评价来衡量自己。考得好、被称赞，就觉得自己有价值；失败了、被比下去，就觉得自己一文不值。圣经说，人是照着神的形像造的，神看人“为宝为尊”，在我们还作罪人的时候，基督就为我们死。本课看信徒的价值从哪里来，以及这怎样影响我们看自己和看别人。"
   en: "We often measure ourselves by grades, income, appearance, and other people's opinions. When we do well and are praised, we feel worth something; when we fail or fall behind, we feel worthless. Scripture says people are made in God's image, that God sees us as “precious and honored,” and that Christ died for us while we were still sinners. This lesson looks at where a believer's worth comes from and how this shapes the way we see ourselves and others."
 unit: living
-order: 21
+order: 22
 minutes: 6
 status: published
 review: checked
