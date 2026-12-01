@@ -625,6 +625,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/04-leading-a-study', reason: { zh: '读深一点 · 怎样带一次查经', en: "Going deeper · How to lead a Bible study" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会', en: "Related lesson · Why gather every week" } },
     { id: 'new/43-friendship', reason: { zh: '相关一课 · 朋友：圣经怎样讲友谊', en: "Related lesson · Friends: what the Bible says about friendship" } },
+    { id: 'new/88-generations-in-church', reason: { zh: '相关一课 · 教会是一个大家庭：老年人和年轻人一起', en: "Related lesson · The church as a family: old and young together" } },
   ],
   'new/30-worry-and-anxiety': [
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
@@ -1605,6 +1606,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/37-the-ten-commandments', reason: { zh: '背景 · 十诫：神给蒙救之民的十句话', en: "Background · The Ten Commandments: ten words for a rescued people" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
     { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Related lesson · Qingming, New Year, and ancestral rites: how believers honour their ancestors" } },
+    { id: 'new/88-generations-in-church', reason: { zh: '相关一课 · 教会是一个大家庭：老年人和年轻人一起', en: "Related lesson · The church as a family: old and young together" } },
   ],
   'seeking/43-abraham-and-isaac': [
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '入门 · 亚伯拉罕：一个家族和一个应许', en: "First look · Abraham: one family and one promise" } },
@@ -2467,6 +2469,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/42-solomon', reason: { zh: '接着读 · 所罗门：智慧的王和他偏离的心', en: "Next · Solomon: the wise king and his wandering heart" } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
     { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
+  ],
+  'new/88-generations-in-church': [
+    { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
+    { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
+    { id: 'new/58-honouring-parents', reason: { zh: '相关一课 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Related lesson · Honouring parents: respecting and caring for them as an adult" } },
   ],
 };
 
