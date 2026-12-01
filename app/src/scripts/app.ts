@@ -111,6 +111,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 亚伯拉罕之约和其他圣约', en: 'Going deeper · The covenant with Abraham and the others' } },
     { id: 'seeking/12-grace', reason: { zh: '相关一课 · 因信被算为义', en: 'Related lesson · Counted righteous by faith' } },
     { id: 'curious/29-joseph', reason: { zh: '接着读 · 约瑟：被卖的弟弟和神的安排', en: "Next · Joseph: the brother who was sold" } },
+    { id: 'curious/39-jacob', reason: { zh: '接着读 · 雅各：抓住脚跟的人，后来叫以色列', en: "Next · Jacob: the heel-grabber who became Israel" } },
   ],
   'curious/10-out-of-egypt': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 会幕和神的同在', en: 'Going deeper · The tabernacle and God’s presence' } },
@@ -744,6 +745,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/10-out-of-egypt', reason: { zh: '接着读 · 出埃及：神先拯救，再立约', en: "Next · Out of Egypt" } },
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
     { id: 'deeper/21-guide-genesis', reason: { zh: '读深一点 · 逐卷导读：创世记', en: "Going deeper · Book guide: Genesis" } },
+    { id: 'curious/39-jacob', reason: { zh: '背景 · 雅各：抓住脚跟的人，后来叫以色列', en: "Background · Jacob: the heel-grabber who became Israel" } },
   ],
   'new/35-honouring-ancestors': [
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
@@ -1109,6 +1111,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/104-augustine', reason: { zh: '接着读 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Next · Augustine: the Confessions and the City of God" } },
     { id: 'deeper/48-the-medieval-church', reason: { zh: '相关一课 · 中世纪的教会：修道院、托钵修会和经院神学', en: "Related lesson · The medieval church: monasteries, friars, and scholastic theology" } },
     { id: 'new/42-rest-and-sabbath', reason: { zh: '动手做 · 停下来：安息、休息和睡觉', en: "Try it · Stopping: Sabbath, rest, and sleep" } },
+  ],
+  'curious/39-jacob': [
+    { id: 'curious/29-joseph', reason: { zh: '接着读 · 约瑟：被卖的弟弟和神的安排', en: "Next · Joseph: the brother who was sold, and God's purpose" } },
+    { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
   ],
 };
 
