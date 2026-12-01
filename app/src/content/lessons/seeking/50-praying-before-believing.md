@@ -1,0 +1,86 @@
+---
+title:
+  zh: "还没信，可以祷告吗？"
+  en: "Can I pray before I believe?"
+summary:
+  zh: "有人想：我还不确定有没有神，也还没决定信耶稣，这样向神祷告，算不算假？使徒行传里的哥尼流还没听过耶稣的福音，却“常常祷告神”，天使对他说：“你的祷告……已蒙记念了。”神说：“你们寻求我，若专心寻求我，就必寻见。”本课看圣经怎样讲寻求神的人，以及还在思考信仰的时候可以怎样祷告。"
+  en: "Some people wonder: I'm not sure God exists, and I haven't decided to follow Jesus. Would praying be dishonest? In Acts, Cornelius had not yet heard the gospel of Jesus, yet he “always prayed to God,” and an angel told him, “Your prayers ... have gone up for a memorial before God.” God says, “You shall seek me, and find me, when you search for me with all your heart.” This lesson looks at what Scripture says about people who seek God and how to pray while you are still thinking about faith."
+unit: invitation
+order: 7
+minutes: 6
+status: published
+review: checked
+art: morning-prayer
+scripture:
+  - ref: 耶利米书 29:13
+    refEn: Jeremiah 29:13
+    text:
+      zh: "你们寻求我，若专心寻求我，就必寻见。"
+      en: "You shall seek me, and find me, when you search for me with all your heart."
+  - ref: 使徒行传 17:27
+    refEn: Acts 17:27
+    text:
+      zh: "要叫他们寻求神，或者可以揣摩而得，其实他离我们各人不远；"
+      en: "that they should seek the Lord, if perhaps they might reach out for him and find him, though he is not far from each one of us."
+reflect:
+  - { zh: "如果今天你可以对神说一句话，你想说什么？", en: "If you could say one sentence to God today, what would it be?" }
+  - { zh: "你心里有哪些疑问，可以诚实地带到神面前？", en: "What questions in your heart could you bring openly to God?" }
+check:
+  - q: { zh: "哥尼流在听到彼得讲耶稣以前，有什么样的习惯？", en: "Before Cornelius heard Peter speak about Jesus, what was his habit?" }
+    options:
+      - { zh: "常常祷告神，多多赒济百姓", en: "He prayed to God regularly and gave generously to the needy" }
+      - { zh: "从来不想神的事", en: "He never thought about God" }
+      - { zh: "反对所有的宗教", en: "He opposed all religion" }
+    answer: 0
+    explain: { zh: "见使徒行传 10:1-2。", en: "See Acts 10:1-2." }
+  - q: { zh: "耶稣说，到他那里去的人，他会怎样？", en: "What did Jesus say he would do with those who come to him?" }
+    options:
+      - { zh: "总不丢弃他", en: "He will never throw them out" }
+      - { zh: "先考验他们够不够好", en: "First test whether they are good enough" }
+      - { zh: "只接受从小就信的人", en: "Accept only those who believed from childhood" }
+    answer: 0
+    explain: { zh: "见约翰福音 6:37。", en: "See John 6:37." }
+---
+
+## 哥尼流：还没听过福音的祷告 | Cornelius: praying before he heard the gospel
+
+哥尼流是凯撒利亚的一个百夫长。“他是个虔诚人，他和全家都敬畏神，多多赒济百姓，常常祷告神”（徒 10:2）。那时他还没有听过耶稣的福音。有一天，天使对他说：“你的祷告和你的赒济达到神面前，已蒙记念了”（徒 10:4）。<br>
+Cornelius was a centurion in Caesarea, “a devout man, and one who feared God with all his house, who gave gifts for the needy generously to the people, and always prayed to God” (Acts 10:2). At that time he had not yet heard the gospel of Jesus. One day an angel told him, “Your prayers and your gifts to the needy have gone up for a memorial before God” (Acts 10:4).
+
+天使吩咐他去请彼得来。彼得到了他家，讲耶稣的死和复活，哥尼流和他的亲友就信了（徒 10:34-48）。神听了一个还在寻求的人的祷告，带领他听见福音。<br>
+The angel told him to send for Peter. Peter came to his house and spoke of Jesus' death and resurrection, and Cornelius and his relatives and friends believed (Acts 10:34-48). God heard the prayers of a man who was still seeking and led him to hear the gospel.
+
+## 寻求的必寻见 | Those who seek will find
+
+神借耶利米说：“你们寻求我，若专心寻求我，就必寻见”（耶 29:13）。耶稣说：“你们祈求，就给你们；寻找，就寻见；叩门，就给你们开门”（太 7:7）。保罗在雅典对还不认识神的人说，神要叫人“寻求神，或者可以揣摩而得，其实他离我们各人不远”（徒 17:27）。<br>
+God said through Jeremiah, “You shall seek me, and find me, when you search for me with all your heart” (Jeremiah 29:13). Jesus said, “Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you” (Matthew 7:7). In Athens Paul told people who did not yet know God that God wants people to “seek the Lord, if perhaps they might reach out for him and find him, though he is not far from each one of us” (Acts 17:27).
+
+“凡求告耶和华的，就是诚心求告他的，耶和华便与他们相近”（诗 145:18）。“当趁耶和华可寻找的时候寻找他，相近的时候求告他”（赛 55:6）。<br>
+“Yahweh is near to all those who call on him, to all who call on him in truth” (Psalm 145:18). “Seek Yahweh while he may be found. Call on him while he is near” (Isaiah 55:6).
+
+## 带着疑问祷告 | Praying with your questions
+
+祷告不需要先把所有问题想通。一个父亲带着生病的孩子来找耶稣，他喊着说：“我信！但我信不足，求主帮助”（可 9:24）。耶稣没有赶他走，反倒医好了他的孩子。<br>
+Prayer does not require having every question settled first. A father brought his sick son to Jesus and cried out, “I believe. Help my unbelief!” (Mark 9:24). Jesus did not send him away; he healed the boy.
+
+希伯来书说：“到神面前来的人必须信有神，且信他赏赐那寻求他的人”（来 11:6）。一点点愿意相信“也许有神”、愿意寻求的心，就可以开始祷告。诚实的祷告，比说一些自己并不明白的话更好。<br>
+Hebrews says, “he who comes to God must believe that he exists, and that he is a rewarder of those who seek him” (Hebrews 11:6). A small willingness to believe that God may be there, and a heart willing to seek, is enough to begin praying. A sincere prayer is better than words you do not understand.
+
+## 可以怎样祷告 | How you might pray
+
+- **诚实地说**：例如：“神啊，如果你在，求你让我认识你。”<br>
+  **Speak plainly**: for example, “God, if you are there, help me to know you.”
+- **说出你的疑问**：圣经里的约伯和诗篇的作者，都把心里的疑问和不满告诉神。<br>
+  **Bring your questions**: Job and the psalmists brought their questions and complaints to God.
+- **一边读福音书一边祷告**：读一段耶稣的故事，然后问神：“这个人是谁？”<br>
+  **Pray while reading a Gospel**: read a story about Jesus, then ask God, “Who is this man?”
+- **请一位基督徒朋友和你一起祷告**：不必自己一个人摸索。<br>
+  **Ask a Christian friend to pray with you**: you need not search alone.
+
+## 到他那里去 | Coming to him
+
+耶稣讲过一个比喻：一个税吏“远远地站着，连举目望天也不敢”，只求神开恩可怜他。耶稣说“这人回家去……倒算为义了”（路 18:13-14）。耶稣又说：“到我这里来的，我总不丢弃他”（约 6:37）。<br>
+Jesus told a parable about a tax collector who, “standing far away, wouldn't even lift up his eyes to heaven,” prayed for mercy, and Jesus said “this man went down to his house justified” (Luke 18:13-14). Jesus also said, “He who comes to me I will in no way throw out” (John 6:37).
+
+“怎样才算信了？”一课接着讲怎样回应神，“有神吗？可以从哪里开始想这个问题”一课从另一个角度谈寻求神。<br>
+The lesson on how to become a Christian continues with how to respond to God, and the lesson on whether God exists approaches seeking God from another angle.

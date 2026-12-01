@@ -180,6 +180,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/13-counting-the-cost': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 开始每天读经', en: 'Try it · Start reading every day' } },
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 找一间教会', en: 'Try it · Find a church' } },
+    { id: 'seeking/50-praying-before-believing', reason: { zh: '接着想 · 还没信，可以祷告吗？', en: "Thinking further · Can I pray before I believe?" } },
   ],
   'new/06-when-i-fail': [
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告', en: 'Related lesson · How to pray' } },
@@ -2090,6 +2091,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/53-i-am-sayings', reason: { zh: '入门 · 耶稣说“我是……”：约翰福音里的七句话', en: "First look · Jesus said “I am ...”: seven sayings in John's Gospel" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
     { id: 'new/25-growing-in-character', reason: { zh: '动手做 · 品格的成长：圣灵所结的果子', en: "Try it · Growing in character: the fruit of the Spirit" } },
+  ],
+  'seeking/50-praying-before-believing': [
+    { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '接着想 · 家人不理解怎么办？', en: "Thinking further · What if my family does not understand?" } },
+    { id: 'seeking/21-how-do-i-become-a-christian', reason: { zh: '接着想 · 怎样才算信了？', en: "Thinking further · How does someone become a Christian?" } },
+    { id: 'seeking/03-does-god-exist', reason: { zh: '相关问题 · 有神吗？可以从哪里开始想这个问题', en: "Related question · Does God exist? Where to start thinking about it" } },
+    { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告：从耶稣教的主祷文开始', en: "Try it · How to pray, starting with the Lord's Prayer" } },
   ],
 };
 

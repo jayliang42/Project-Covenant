@@ -6,7 +6,7 @@ summary:
   zh: "对很多华人来说，信耶稣最大的顾虑是父母的反应，以及祭祖怎么办。本课看圣经怎样讲孝敬父母，并介绍天主教和新教各教会对祭祖的不同做法。"
   en: "For many Chinese people the greatest hesitation about believing in Jesus is how their parents will react, and what to do about ancestor rites. This lesson looks at what the Bible says about honouring parents and describes the different practices of Catholic and Protestant churches regarding ancestor rites."
 unit: invitation
-order: 7
+order: 8
 minutes: 8
 status: published
 review: checked
