@@ -1095,6 +1095,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/27-peter', reason: { zh: '接着读 · 彼得：跌倒又被挽回的门徒', en: "Next · Peter: the disciple who fell and was restored" } },
     { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
+    { id: 'curious/50-the-transfiguration', reason: { zh: '接着读 · 登山变像：三个门徒看见的荣耀', en: "Next · The transfiguration: the glory three disciples saw" } },
   ],
   'new/42-rest-and-sabbath': [
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
@@ -1276,6 +1277,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/07-what-jesus-taught', reason: { zh: '接着读 · 耶稣教导了什么：登山宝训与比喻', en: "Next · What Jesus taught: the Sermon on the Mount and parables" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '动手做 · 有疑惑、受试探的时候', en: "Try it · When doubts and temptations come" } },
     { id: 'deeper/78-guide-deuteronomy', reason: { zh: '读深一点 · 逐卷导读：申命记', en: "Going deeper · Book guide: Deuteronomy" } },
+  ],
+  'curious/50-the-transfiguration': [
+    { id: 'curious/20-the-last-week', reason: { zh: '接着读 · 耶稣的最后一周：从进城到空坟墓', en: "Next · The last week of Jesus: from the entry to the empty tomb" } },
+    { id: 'deeper/126-the-mountain-thread', reason: { zh: '读深一点 · 山的主线：从摩利亚山到“一座高大的山”', en: "Going deeper · The mountain thread" } },
+    { id: 'curious/44-moses', reason: { zh: '相关一课 · 摩西：从尼罗河里的篮子到尼波山顶', en: "Related lesson · Moses: from a basket on the Nile to the top of Mount Nebo" } },
   ],
 };
 
