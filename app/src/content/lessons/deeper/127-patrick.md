@@ -6,7 +6,7 @@ summary:
   zh: "5 世纪，一个罗马不列颠的少年被爱尔兰海盗掳去，在爱尔兰作了六年牧人。他逃回家乡，多年后却又回到爱尔兰传福音。他就是帕特里克。他留下了两篇可信是他本人写的文字：《忏悔录》和《致科罗提库斯士兵书》。本课介绍他的生平，区分历史和后来的传说。"
   en: "In the fifth century, a boy from Roman Britain was seized by Irish pirates and spent six years in Ireland as a herdsman. He escaped home, yet years later went back to Ireland to preach the gospel. This was Patrick. Two writings are accepted as his own: the Confession and the Letter to the Soldiers of Coroticus. This lesson introduces his life and distinguishes history from later legend."
 unit: church-history
-order: 10
+order: 11
 minutes: 7
 status: published
 review: checked
