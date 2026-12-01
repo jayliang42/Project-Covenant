@@ -1654,6 +1654,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '相关一课 · 陪伴一位初信的人：一对一的门徒训练', en: "Related lesson · Walking with a new believer: one-to-one discipleship" } },
     { id: 'curious/59-after-the-resurrection', reason: { zh: '背景 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Background · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
+    { id: 'deeper/169-sharing-the-load', reason: { zh: '接着读 · 分担服事：叶忒罗给摩西的建议', en: "Next · Sharing the load: Jethro's advice to Moses" } },
   ],
   'curious/62-seven-churches': [
     { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: "Going deeper · How to read Revelation" } },
@@ -2038,6 +2039,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/105-the-land-of-the-bible', reason: { zh: '背景 · 圣经的地理：山地、谷地、湖和沙漠', en: "Background · The geography of the Bible: hills, valleys, a lake, and the wilderness" } },
     { id: 'curious/27-peter', reason: { zh: '入门 · 彼得：跌倒又被挽回的门徒', en: "First look · Peter: the disciple who fell and was restored" } },
     { id: 'deeper/124-the-farming-year', reason: { zh: '相关一课 · 农夫的一年：圣经里的耕种和收割', en: "Related lesson · The farmer's year: sowing and harvest in the Bible" } },
+  ],
+  'deeper/169-sharing-the-load': [
+    { id: 'new/11-gifts-and-serving', reason: { zh: '相关一课 · 恩赐和服事：每个人都有用处', en: "Related lesson · Gifts and serving: everyone has a part" } },
+    { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
+    { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
+    { id: 'curious/44-moses', reason: { zh: '入门 · 摩西：从尼罗河里的篮子到尼波山顶', en: "First look · Moses: from a basket on the Nile to the top of Mount Nebo" } },
   ],
 };
 
