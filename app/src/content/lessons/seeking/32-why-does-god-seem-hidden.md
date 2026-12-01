@@ -65,7 +65,7 @@ Christian philosophers have offered several responses:
 
 - **更大的好处**：神暂时的隐藏，可能是为了我们看不到的更大好处，就像父母有时不马上出手帮孩子。<br>
   **A greater good**: God's hiddenness for a time may serve a greater good we cannot see, much as parents sometimes hold back from stepping in at once.
-- **留出自由的空间**：哲学家 Michael Murray 认为，如果神完全显明，人想要按自己意思去信、去行的心愿就会被压倒，人就没有真正自由地回应神的空间。<br>
+- **留出自由的空间**：哲学家 Michael Murray 认为，如果神完全显明，人想要按自己意思去信、去行的心愿就会被压倒，人就没有自由回应神的空间。<br>
   **Room for freedom**: the philosopher Michael Murray argues that if God were fully revealed, any desire to believe or act otherwise would be overwhelmed, leaving no room for a free response to God.
 - **要求证据的方式**：哲学家 Paul Moser 把要求神按照人定的条件提供证明，称为一种“认知上的偶像崇拜”。<br>
   **The kind of evidence we demand**: the philosopher Paul Moser calls the demand that God supply proof on our own terms “cognitive idolatry.”

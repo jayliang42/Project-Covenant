@@ -29,7 +29,7 @@ scripture:
       en: "You shall labor six days, and do all your work, but the seventh day is a Sabbath to Yahweh your God. You shall not do any work in it, you, nor your son, nor your daughter, your male servant, nor your female servant, nor your livestock, nor your stranger who is within your gates;"
 reflect:
   - { zh: "如果你今天的工作或功课是“给主做的”，你会有哪一件事做得不一样？", en: "If today's work or coursework were done “as for the Lord,” what is one thing you would do differently?" }
-  - { zh: "你每周有没有一段真正停下来休息、敬拜的时间？", en: "Do you have a time each week when you really stop to rest and worship?" }
+  - { zh: "你每周有没有一段停下来休息、敬拜的时间？", en: "Do you have a time each week when you really stop to rest and worship?" }
 check:
   - q: { zh: "按创世记 2:15，神让人工作是在什么时候？", en: "According to Genesis 2:15, when did God give humans work to do?" }
     options:

@@ -82,7 +82,7 @@ Jonah sat outside the city to see what would happen. God made a vine grow to giv
 
 ## 这卷书想说什么 | What the book is saying
 
-约拿书里，外邦水手和尼尼微人都比先知更快回应神。神的怜悯不只给以色列，也给敌人，甚至顾念城里的牲畜。这卷书也让读者照镜子：我们可能像约拿一样，自己领受了恩典，却不愿意别人也得到。<br>
+约拿书里，外邦水手和尼尼微人都比先知更快回应神。神的怜悯临到以色列，也临到以色列的敌人，甚至顾念城里的牲畜。这卷书也让读者照镜子：我们可能像约拿一样，自己领受了恩典，却不愿意别人也得到。<br>
 In Jonah, the foreign sailors and the people of Nineveh respond to God more readily than the prophet does. God's mercy reaches beyond Israel to its enemies, and even cares for the city's animals. The book also holds up a mirror: like Jonah, we may receive grace ourselves and still resent it when others receive it.
 
 耶稣也提到约拿。他说：“约拿三日三夜在大鱼肚腹中，人子也要这样三日三夜在地里头”（太 12:40）。他还说，尼尼微人听了约拿所传的就悔改了，“在这里有一人比约拿更大！”（太 12:41）<br>

@@ -61,7 +61,7 @@ The church in the New Testament already had disagreements. The Corinthians split
   **Major divisions**: The East-West schism of 1054 produced the Catholic and Orthodox churches; after the sixteenth-century Reformation came the Protestant traditions, such as Lutheran, Reformed (Presbyterian), Anglican, and Anabaptist.
 - **复兴和宣教**：后来又有浸信会、循道宗（卫理公会）、五旬节派等，很多是从复兴运动中产生的。<br>
   **Revivals and mission**: Later came Baptists, Methodists, Pentecostals, and others, many arising from revival movements.
-- **原因不只一种**：有的是因为对洗礼、圣餐、教会治理等问题理解不同；有的和语言、民族、地域有关；有的是因为人的骄傲和争竞。<br>
+- **原因有好几种**：有的是因为对洗礼、圣餐、教会治理等问题理解不同；有的和语言、民族、地域有关；有的是因为人的骄傲和争竞。<br>
   **More than one cause**: Some divisions come from different understandings of baptism, the Lord's Supper, or church government; some relate to language, ethnicity, or region; some come from human pride and rivalry.
 
 皮尤研究中心 2011 年的报告说，全世界基督徒中，天主教约占一半，新教约占 37%，东正教约占 12%。新教内部的宗派最多。<br>

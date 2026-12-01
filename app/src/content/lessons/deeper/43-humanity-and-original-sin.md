@@ -40,7 +40,7 @@ check:
     explain: { zh: "奥古斯丁反对伯拉纠，强调人完全需要神的恩典。529 年的奥朗日会议又定罪了“半伯拉纠主义”。", en: "Augustine opposed Pelagius and stressed that humans depend wholly on God's grace. The Council of Orange in 529 later condemned semi-Pelagianism." }
   - q: { zh: "按美国正教会的解答，东正教认为亚当的后代继承了什么？", en: "According to the Orthodox Church in America, what do Adam's descendants inherit in Orthodox teaching?" }
     options:
-      - { zh: "罪的后果，最主要的是死亡，而不是亚当的罪责", en: "The consequences of sin, above all death, and not Adam's guilt" }
+      - { zh: "罪的后果，最主要的是死亡；亚当的罪责并不归给后人", en: "The consequences of sin, above all death; Adam's guilt is not passed on" }
       - { zh: "亚当的罪责和后果", en: "Both Adam's guilt and its consequences" }
       - { zh: "什么也没有继承", en: "Nothing at all" }
     answer: 0

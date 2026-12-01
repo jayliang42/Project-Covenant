@@ -76,7 +76,7 @@ Monasteries copied and preserved many manuscripts of Scripture and ancient works
 1209 年，意大利亚西西的方济各（Francis of Assisi）为跟随他的人写了一份简单的会规，目的是“遵行我们主耶稣基督的教导，跟随他的脚踪”。按传统的说法，教宗英诺森三世在 1210 年口头批准了这个修会。方济各和他的弟兄们不拥有财产，在街头讲道。他特别看重甘心贫穷，常被联系到耶稣对少年官说的话：“去变卖你所有的，分给穷人……你还要来跟从我”（太 19:21）。<br>
 In 1209 Francis of Assisi wrote a simple rule for his followers, aiming “to follow the teachings of our Lord Jesus Christ and to walk in his footsteps.” According to tradition, Pope Innocent III gave oral approval to the order in 1210. Francis and his brothers owned nothing and preached in the streets. He placed great weight on voluntary poverty, often linked with Jesus' words to the rich young man: “go, sell what you have, and give to the poor... and come, follow me” (Matthew 19:21).
 
-同一时期还有道明会等其他托钵修会。他们不像传统修士那样住在乡间的修道院里，而是走进城市讲道和教学。<br>
+同一时期还有道明会等其他托钵修会。传统的修士住在乡间的修道院里，托钵修士则走进城市讲道和教学。<br>
 In the same period other mendicant orders arose, such as the Dominicans. Unlike traditional monks in rural monasteries, they went into the cities to preach and teach.
 
 ## 大学和经院神学 | Universities and scholastic theology

@@ -92,7 +92,7 @@ All three views agree on the same points: God is the Creator, and people are mad
 科学研究的是自然界怎样运作，用观察和实验来检验。它很擅长回答“怎样”的问题：星星怎样形成，疾病怎样传播。<br>
 Science studies how the natural world works and tests its ideas by observation and experiment. It is very good at “how” questions: how stars form, how diseases spread.
 
-有一些问题，实验室里测不出来：宇宙为什么存在，而不是什么都没有？人生有没有意义？为什么我们应该善待弱者？这些问题需要哲学、伦理和信仰一起来思考。<br>
+有一些问题，实验室里测不出来：为什么会有宇宙存在？人生有没有意义？为什么我们应该善待弱者？这些问题需要哲学、伦理和信仰一起来思考。<br>
 Some questions cannot be measured in a laboratory. Why does the universe exist at all? Does life have meaning? Why should we treat the weak with kindness? These questions call for philosophy, ethics, and faith to think about them together.
 
 基督徒也要小心一种做法：把科学暂时解释不了的地方都说成“这是神做的”。等科学解释了，神好像就被挤出去了。圣经说的神，是整个世界的创造主和托住者，“万有也靠他而立”（西 1:17）。科学能解释的部分，也在神的手里。<br>

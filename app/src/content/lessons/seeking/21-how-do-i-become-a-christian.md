@@ -83,7 +83,7 @@ These accounts share a common core. A person sees the need for God, turns to Jes
 人怎样“正式”成为基督徒，各教会的做法和理解不一样。<br>
 Churches differ in practice and understanding on how a person “formally” becomes a Christian.
 
-- **福音派和很多华人教会**：常常邀请人做“决志祷告”，用自己的话向神认罪，接受耶稣作救主和生命的主，然后在教会里学习，再受洗。这种祷告的固定说法圣经里没有，它是 19 世纪宣教运动中逐渐形成的，20 世纪的布道会使它广为流传。一些福音派牧者批评说，有人以为念过一次祷告就“保险”了，却没有真正悔改。2012 年美南浸信会通过决议，肯定这种祷告可以是悔改和信心在圣经上的表达。<br>
+- **福音派和很多华人教会**：常常邀请人做“决志祷告”，用自己的话向神认罪，接受耶稣作救主和生命的主，然后在教会里学习，再受洗。这种祷告的固定说法圣经里没有，它是 19 世纪宣教运动中逐渐形成的，20 世纪的布道会使它广为流传。一些福音派牧者批评说，有人以为念过一次祷告就“保险”了，却并没有悔改。2012 年美南浸信会通过决议，肯定这种祷告可以是悔改和信心在圣经上的表达。<br>
   **Evangelical and many Chinese churches**: They often invite a person to pray a “prayer of commitment,” confessing sin to God in their own words and receiving Jesus as Saviour and Lord, then to learn in the church and be baptized. No fixed form of this prayer appears in the Bible. It took shape in the 19th-century missionary movement and spread widely through 20th-century evangelistic campaigns. Some evangelical pastors criticise it, saying that some people think one recited prayer has made them safe without real repentance. In 2012 the Southern Baptist Convention adopted a resolution affirming such a prayer as a biblical expression of repentance and faith.
 - **浸信会和多数独立教会**：信的人受浸，作为公开见证。洗礼是顺服的行动，人在受洗以前已经因信得救。<br>
   **Baptist and most independent churches**: Believers are baptized by immersion as a public testimony. Baptism is an act of obedience, and a person is already saved by faith before being baptized.

@@ -60,7 +60,7 @@ Jesus said, “if two of you will agree on earth concerning anything that they w
 
 - **冷场**：大家不知道该说什么，或者不好意思先开口。<br>
   **Silence**: People don't know what to say, or are shy to go first.
-- **代祷事项讲太久**：分享代祷事项用掉了大部分时间，真正祷告的时间很少。<br>
+- **代祷事项讲太久**：分享代祷事项用掉了大部分时间，用来祷告的时间很少。<br>
   **Long prayer requests**: Sharing requests takes most of the time, leaving little for prayer itself.
 - **少数人包办**：几个人祷告得很长，其他人插不上。<br>
   **A few dominate**: A few people pray at length and others cannot get in.

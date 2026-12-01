@@ -76,7 +76,7 @@ Over several centuries the two halves came to differ in language, theological st
 1054 年，教宗利奥九世派枢机主教宏伯特到君士坦丁堡，和牧首米海尔·色路拉利乌斯谈判。谈判破裂。7 月 16 日，宏伯特把开除牧首教籍的诏书放在圣索菲亚大教堂的祭坛上；不久，牧首也开除了教宗使节的教籍。<br>
 In 1054 Pope Leo IX sent Cardinal Humbert to Constantinople to negotiate with Patriarch Michael Cerularius. The talks broke down. On 16 July Humbert laid a bull excommunicating the patriarch on the altar of Hagia Sophia, and soon afterwards the patriarch excommunicated the papal legates.
 
-当时很多人并不认为这就是永久的分裂。真正让双方关系难以挽回的是 1204 年：第四次十字军东征的军队攻破君士坦丁堡，大肆抢掠，并在那里设立了拉丁人的政权。东方信徒对这件事的记忆延续了好几百年。<br>
+当时很多人并不认为这就是永久的分裂。让双方关系难以挽回的是 1204 年：第四次十字军东征的军队攻破君士坦丁堡，大肆抢掠，并在那里设立了拉丁人的政权。东方信徒对这件事的记忆延续了好几百年。<br>
 At the time many did not see this as a permanent split. What made the breach very hard to heal was 1204: the army of the Fourth Crusade took Constantinople, plundered it, and set up a Latin regime there. Eastern Christians remembered this for centuries.
 
 后来双方几次尝试合一，例如 1439 年的佛罗伦萨会议，但东方的信徒和神职人员大多没有接受会议的决定。<br>

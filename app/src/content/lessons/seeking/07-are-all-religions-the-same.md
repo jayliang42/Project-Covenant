@@ -84,7 +84,7 @@ These answers cannot all be right at the same time. Saying “all religions are 
 常有人用“盲人摸象”来说明宗教：几个盲人各摸到大象的一部分，有人说像柱子，有人说像绳子，其实摸的是同一头象。各宗教也是这样，各自只看到真理的一部分。<br>
 People often use the story of the blind men and the elephant to describe religions: each blind man touches one part of an elephant and says it is like a pillar or a rope, yet they are all touching the same animal. Religions, the story suggests, each see only part of the truth.
 
-宣教士和神学家纽毕真（Lesslie Newbigin）指出，这个故事有一个问题：讲故事的人（在原来的版本里是一位国王）能看见整头大象，所以才知道每个盲人只摸到一部分。他说，这个故事真正表达的，是“一个人自称看见了全部真理”的说法；“如果国王也是瞎的，就没有这个故事了。”换句话说，说“所有宗教都只看到一部分”的人，其实也在提出一个关于全部真理的主张。<br>
+宣教士和神学家纽毕真（Lesslie Newbigin）指出，这个故事有一个问题：讲故事的人（在原来的版本里是一位国王）能看见整头大象，所以才知道每个盲人只摸到一部分。他说，这个故事表达的，其实是“一个人自称看见了全部真理”的说法；“如果国王也是瞎的，就没有这个故事了。”换句话说，说“所有宗教都只看到一部分”的人，其实也在提出一个关于全部真理的主张。<br>
 The missionary and theologian Lesslie Newbigin pointed out a problem with the story: the one telling it (in the original version, a king) can see the whole elephant, and that is how he knows each blind man has only one part. He said the story actually expresses “the immensely arrogant claim of one who sees the full truth”; “If the king were also blind there would be no story.” In other words, someone who says “every religion sees only part” is also making a claim about the whole truth.
 
 ## 基督徒的几种看法 | How Christians have thought about other religions

@@ -67,8 +67,8 @@ The traditions differ on many things, but the basic faith confessed by the churc
   Does it claim that some modern person is the returned Christ, a new saviour, or the only one who can unlock the Bible?
 - 有没有把某个人的“新启示”放在圣经之上？<br>
   Does it place someone's “new revelation” above Scripture?
-- 有没有说得救要靠加入他们的团体、交钱，或者遵守他们特别的规条，而不是靠基督的恩典？<br>
-  Does it say salvation depends on joining their group, paying money, or keeping their special rules, rather than on Christ's grace?
+- 有没有说得救要靠加入他们的团体、交钱，或者遵守他们特别的规条，把基督的恩典放在一边？<br>
+  Does it say salvation depends on joining their group, paying money, or keeping their special rules, setting Christ's grace aside?
 
 ## 看果子：团体怎样对待人 | Look at the fruit: how the group treats people
 

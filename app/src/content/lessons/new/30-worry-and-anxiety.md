@@ -37,7 +37,7 @@ check:
       - { zh: "假装没有问题", en: "Pretend there is no problem" }
       - { zh: "只要信心够大就不会有任何感觉", en: "With enough faith you will feel nothing at all" }
     answer: 0
-    explain: { zh: "保罗写这封信的时候正在坐监。他没有说问题会马上消失，而是说神的平安会保守人的心。", en: "Paul wrote this letter from prison. He does not say problems will vanish at once; he says God's peace will guard the heart." }
+    explain: { zh: "保罗写这封信的时候正在坐监。他没有说问题会马上消失。他说的是：神的平安会保守人的心。", en: "Paul wrote this letter from prison. He does not say problems will vanish at once; he says God's peace will guard the heart." }
   - q: { zh: "下面哪种情况，除了祷告，也应当尽快寻求医生或专业人士的帮助？", en: "In which situation should you, besides praying, quickly seek help from a doctor or professional?" }
     options:
       - { zh: "焦虑长期影响睡眠、饮食、工作，或者出现伤害自己的念头", en: "Anxiety that affects sleep, eating, or work for a long time, or thoughts of harming yourself" }
@@ -60,7 +60,7 @@ The Bible does not say believers will never feel heavy emotions. In Gethsemane J
 保罗说：“应当一无挂虑，只要凡事借着祷告、祈求，和感谢，将你们所要的告诉神。神所赐、出人意外的平安必在基督耶稣里保守你们的心怀意念”（腓 4:6-7）。彼得说：“你们要将一切的忧虑卸给神，因为他顾念你们”（彼前 5:7）。<br>
 Paul says, “In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus” (Philippians 4:6-7). Peter says, “casting all your worries on him, because he cares for you” (1 Peter 5:7).
 
-保罗写腓立比书的时候正在坐监。他没有说问题会马上消失，而是说神的平安会保守人的心。<br>
+保罗写腓立比书的时候正在坐监。他没有说问题会马上消失。他说的是：神的平安会保守人的心。<br>
 Paul wrote Philippians from prison. He does not promise that problems will disappear at once; he says God's peace will guard the heart.
 
 ## 几个实际的做法 | Some practical steps

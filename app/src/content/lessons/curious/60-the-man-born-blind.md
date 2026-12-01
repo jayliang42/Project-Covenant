@@ -3,7 +3,7 @@ title:
   zh: "生来瞎眼的人：从看不见到看见"
   en: "The man born blind: from blindness to sight"
 summary:
-  zh: "约翰福音第 9 章讲耶稣医好一个生来瞎眼的人。门徒先问：“是谁犯了罪？”法利赛人一再盘问这个人，最后把他赶出去。这个人对耶稣的认识一步一步加深：从“一个人，名叫耶稣”，到“是个先知”，到“从神来的”，最后说“主啊，我信！”本课读这个故事，看谁真正看见了，谁反而瞎了眼。"
+  zh: "约翰福音第 9 章讲耶稣医好一个生来瞎眼的人。门徒先问：“是谁犯了罪？”法利赛人一再盘问这个人，最后把他赶出去。这个人对耶稣的认识一步一步加深：从“一个人，名叫耶稣”，到“是个先知”，到“从神来的”，最后说“主啊，我信！”本课读这个故事，看谁看见了，谁反而瞎了眼。"
   en: "John 9 tells how Jesus healed a man born blind. The disciples first asked, “Who sinned?” The Pharisees questioned the man again and again and finally threw him out. His understanding of Jesus grew step by step: from “A man called Jesus,” to “He is a prophet,” to “from God,” and finally “Lord, I believe!” This lesson reads the story and asks who came to see and who became blind."
 unit: jesus
 order: 9
@@ -70,7 +70,7 @@ Jesus “spat on the ground, made mud with the saliva, anointed the blind man's 
 他的父母怕被赶出会堂，只说：“他已经成了人，你们问他吧”（约 9:21-23）。法利赛人一再盘问，最后“把他赶出去了”（约 9:34）。<br>
 His parents, afraid of being put out of the synagogue, said only, “He is of age. Ask him” (John 9:21-23). The Pharisees questioned him repeatedly and finally “threw him out” (John 9:34).
 
-## 谁真正看见了？ | Who really sees?
+## 谁看见了？ | Who really sees?
 
 耶稣说：“我为审判到这世上来，叫不能看见的，可以看见；能看见的，反瞎了眼。”法利赛人问：“难道我们也瞎了眼吗？”耶稣说：“你们若瞎了眼，就没有罪了；但如今你们说我们能看见，所以你们的罪还在”（约 9:39-41）。<br>
 Jesus said, “I came into this world for judgment, that those who don't see may see; and that those who see may become blind.” The Pharisees asked, “Are we also blind?” Jesus said, “If you were blind, you would have no sin; but now you say, ‘We see.’ Therefore your sin remains” (John 9:39-41).
