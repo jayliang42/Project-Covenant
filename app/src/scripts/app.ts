@@ -1559,7 +1559,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'new/01-reading-every-day', reason: { zh: '背景 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Background · How to read a little every day (observe, interpret, apply)" } },
     { id: 'deeper/135-the-stone-thread', reason: { zh: '读深一点 · 磐石主线：从“他是磐石”到“活石”', en: "Going deeper · The rock thread: from “the Rock” to “living stones”" } },
-    { id: 'new/66-evening-review', reason: { zh: '接着读 · 一天结束的时候：感恩、省察和交托', en: "Next · At the end of the day: thanks, reflection, and rest" } },
+    { id: 'new/85-morning-prayer', reason: { zh: '接着读 · 一天开始的时候：早晨的祷告', en: "Next · At the start of the day: morning prayer" } },
   ],
   'deeper/146-the-city-thread': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
@@ -2267,6 +2267,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '相关问题 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Related question · Hell and judgment: how could a loving God condemn anyone?" } },
+  ],
+  'new/85-morning-prayer': [
+    { id: 'new/66-evening-review', reason: { zh: '接着读 · 一天结束的时候：感恩、省察和交托', en: "Next · At the end of the day: thanks, reflection, and rest" } },
+    { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Try it · How to read a little every day (observe, interpret, apply)" } },
+    { id: 'new/78-short-prayers', reason: { zh: '相关一课 · 简短的祷告：“主啊，救我！”', en: "Related lesson · Short prayers: “Lord, save me!”" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
   ],
 };
 
