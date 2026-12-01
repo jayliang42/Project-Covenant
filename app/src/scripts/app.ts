@@ -2092,6 +2092,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/53-i-am-sayings', reason: { zh: '入门 · 耶稣说“我是……”：约翰福音里的七句话', en: "First look · Jesus said “I am ...”: seven sayings in John's Gospel" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
     { id: 'new/25-growing-in-character', reason: { zh: '动手做 · 品格的成长：圣灵所结的果子', en: "Try it · Growing in character: the fruit of the Spirit" } },
+    { id: 'deeper/174-the-fire-thread', reason: { zh: '接着读 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Next · The fire thread: from the burning bush to “tongues like fire”" } },
   ],
   'seeking/50-praying-before-believing': [
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '接着想 · 家人不理解怎么办？', en: "Thinking further · What if my family does not understand?" } },
@@ -2104,6 +2105,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
     { id: 'deeper/49-pietism-and-the-awakenings', reason: { zh: '相关一课 · 敬虔运动和大觉醒：重生、小组和复兴', en: "Related lesson · Pietism and the Great Awakening: new birth, small groups, and revival" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
+  ],
+  'deeper/174-the-fire-thread': [
+    { id: 'deeper/119-the-light-thread', reason: { zh: '相关一课 · 光的主线：从“要有光”到“不再有黑夜”', en: "Related lesson · The light thread: from “Let there be light” to “There will be no night”" } },
+    { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
+    { id: 'curious/31-elijah', reason: { zh: '入门 · 以利亚：迦密山上的火和微小的声音', en: "First look · Elijah: fire on Mount Carmel and a still small voice" } },
+    { id: 'deeper/126-the-mountain-thread', reason: { zh: '相关一课 · 山的主线：从摩利亚山到“一座高大的山”', en: "Related lesson · The mountain thread: from Mount Moriah to “a great and high mountain”" } },
   ],
 };
 

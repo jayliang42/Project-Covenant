@@ -581,6 +581,10 @@
    "God heard their groaning, and God remembered his covenant with Abraham, with Isaac, and with Jacob.",
    "神听见他们的哀声，就记念他与亚伯拉罕、以撒、雅各所立的约。"
   ],
+  "Exodus 3:2": [
+   "Yahweh’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed.",
+   "耶和华的使者从荆棘里火焰中向摩西显现。摩西观看，不料，荆棘被火烧着，却没有烧毁。"
+  ],
   "Exodus 3:5": [
    "He said, “Don’t come close. Take off your sandals, for the place you are standing on is holy ground.”",
    "神说：「不要近前来。当把你脚上的鞋脱下来，因为你所站之地是圣地」；"
@@ -865,9 +869,17 @@
    "“ ‘If he can’t afford a lamb, then he shall bring his trespass offering for that in which he has sinned, two turtledoves, or two young pigeons, to Yahweh; one for a sin offering, and the other for a burnt offering.",
    "「他的力量若不够献一只羊羔，就要因所犯的罪，把两只斑鸠或是两只雏鸽带到耶和华面前为赎愆祭：一只作赎罪祭，一只作燔祭。"
   ],
+  "Leviticus 6:13": [
+   "Fire shall be kept burning on the altar continually; it shall not go out.",
+   "在坛上必有常常烧着的火，不可熄灭。」"
+  ],
   "Leviticus 7:15": [
    "The flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten on the day of his offering. He shall not leave any of it until the morning.",
    "为感谢献平安祭牲的肉，要在献的日子吃，一点不可留到早晨。"
+  ],
+  "Leviticus 9:24": [
+   "Fire came out from before Yahweh, and consumed the burnt offering and the fat upon the altar. When all the people saw it, they shouted, and fell on their faces.",
+   "有火从耶和华面前出来，在坛上烧尽燔祭和脂油；众民一见，就都欢呼，俯伏在地。"
   ],
   "Leviticus 11:44": [
    "For I am Yahweh your God. Sanctify yourselves therefore, and be holy; for I am holy. You shall not defile yourselves with any kind of creeping thing that moves on the earth.",
@@ -1156,6 +1168,10 @@
   "Deuteronomy 4:16": [
    "lest you corrupt yourselves, and make yourself a carved image in the form of any figure, the likeness of male or female,",
    "惟恐你们败坏自己，雕刻偶像，仿佛什么男像女像，"
+  ],
+  "Deuteronomy 4:24": [
+   "For Yahweh your God is a devouring fire, a jealous God.",
+   "因为耶和华─你的神乃是烈火，是忌邪的神。"
   ],
   "Deuteronomy 5:14": [
    "but the seventh day is a Sabbath to Yahweh your God, in which you shall not do any work— neither you, nor your son, nor your daughter, nor your male servant, nor your female servant, nor your ox, nor your donkey, nor any of your livestock, nor your stranger who is within your gates; that your male servant and your female servant may rest as well as you.",
@@ -3621,6 +3637,10 @@
    "He won’t break a bruised reed. He won’t quench a dimly burning wick. He will faithfully bring justice.",
    "压伤的芦苇，他不折断；将残的灯火，他不吹灭。他凭真实将公理传开。"
   ],
+  "Isaiah 43:2": [
+   "When you pass through the waters, I will be with you, and through the rivers, they will not overflow you. When you walk through the fire, you will not be burned, and flame will not scorch you.",
+   "你从水中经过，我必与你同在；你蹚过江河，水必不漫过你；你从火中行过，必不被烧，火焰也不着在你身上。"
+  ],
   "Isaiah 43:4": [
    "Since you have been precious and honored in my sight, and I have loved you, therefore I will give people in your place, and nations instead of your life.",
    "因我看你为宝为尊；又因我爱你，所以我使人代替你，使列邦人替换你的生命。"
@@ -4609,6 +4629,10 @@
    "‘The latter glory of this house will be greater than the former,’ says Yahweh of Armies; ‘and in this place I will give peace,’ says Yahweh of Armies.”",
    "这殿后来的荣耀必大过先前的荣耀；在这地方我必赐平安。这是万军之耶和华说的。」"
   ],
+  "Zechariah 2:5": [
+   "For I,’ says Yahweh, ‘will be to her a wall of fire around it, and I will be the glory in the middle of her.",
+   "耶和华说：我要作耶路撒冷四围的火城，并要作其中的荣耀。」"
+  ],
   "Zechariah 3:3": [
    "Now Joshua was clothed with filthy garments, and was standing before the angel.",
    "约书亚穿着污秽的衣服站在使者面前。"
@@ -4636,6 +4660,14 @@
   "Malachi 3:1": [
    "“Behold, I send my messenger, and he will prepare the way before me; and the Lord, whom you seek, will suddenly come to his temple; and the messenger of the covenant, whom you desire, behold, he comes!” says Yahweh of Armies.",
    "万军之耶和华说：「我要差遣我的使者在我前面预备道路。你们所寻求的主必忽然进入他的殿；立约的使者，就是你们所仰慕的，快要来到。」"
+  ],
+  "Malachi 3:2": [
+   "“But who can endure the day of his coming? And who will stand when he appears? For he is like a refiner’s fire, and like launderers’ soap;",
+   "他来的日子，谁能当得起呢？他显现的时候，谁能立得住呢？因为他如炼金之人的火，如漂布之人的碱。"
+  ],
+  "Malachi 3:3": [
+   "and he will sit as a refiner and purifier of silver, and he will purify the sons of Levi, and refine them as gold and silver; and they shall offer to Yahweh offerings in righteousness.",
+   "他必坐下如炼净银子的，必洁净利未人，熬炼他们像金银一样；他们就凭公义献供物给耶和华。"
   ],
   "Malachi 3:6": [
    "“For I, Yahweh, don’t change; therefore you, sons of Jacob, are not consumed.",
@@ -6345,6 +6377,10 @@
    "Soldiers also asked him, saying, “What about us? What must we do?” He said to them, “Extort from no one by violence, neither accuse anyone wrongfully. Be content with your wages.”",
    "又有兵丁问他说：「我们当做什么呢？」约翰说：「不要以强暴待人，也不要讹诈人，自己有钱粮就当知足。」"
   ],
+  "Luke 3:16": [
+   "John answered them all, “I indeed baptize you with water, but he comes who is mightier than I, the strap of whose sandals I am not worthy to loosen. He will baptize you in the Holy Spirit and fire,",
+   "约翰说：「我是用水给你们施洗，但有一位能力比我更大的要来，我就是给他解鞋带也不配。他要用圣灵与火给你们施洗。"
+  ],
   "Luke 3:21": [
    "Now when all the people were baptized, Jesus also had been baptized, and was praying. The sky was opened,",
    "众百姓都受了洗，耶稣也受了洗。正祷告的时候，天就开了，"
@@ -6580,6 +6616,10 @@
   "Luke 12:38": [
    "They will be blessed if he comes in the second or third watch, and finds them so.",
    "或是二更天来，或是三更天来，看见仆人这样，那仆人就有福了。"
+  ],
+  "Luke 12:49": [
+   "“I came to throw fire on the earth. I wish it were already kindled.",
+   "「我来要把火丢在地上，倘若已经着起来，不也是我所愿意的吗？"
   ],
   "Luke 13:1": [
    "Now there were some present at the same time who told him about the Galileans, whose blood Pilate had mixed with their sacrifices.",
@@ -7792,6 +7832,10 @@
   "Acts 1:26": [
    "They drew lots for them, and the lot fell on Matthias, and he was counted with the eleven apostles.",
    "于是众人为他们摇签，摇出马提亚来；他就和十一个使徒同列。"
+  ],
+  "Acts 2:3": [
+   "Tongues like fire appeared and were distributed to them, and one sat on each of them.",
+   "又有舌头如火焰显现出来，分开落在他们各人头上。"
   ],
   "Acts 2:4": [
    "They were all filled with the Holy Spirit, and began to speak with other languages, as the Spirit gave them the ability to speak.",
@@ -10641,6 +10685,10 @@
    "to the festal gathering and assembly of the firstborn who are enrolled in heaven, to God the Judge of all, to the spirits of just men made perfect,",
    "有名录在天上诸长子之会所共聚的总会，有审判众人的神和被成全之义人的灵魂，"
   ],
+  "Hebrews 12:29": [
+   "for our God is a consuming fire.",
+   "因为我们的神乃是烈火。"
+  ],
   "Hebrews 13:2": [
    "Don’t forget to show hospitality to strangers, for in doing so, some have entertained angels without knowing it.",
    "不可忘记用爱心接待客旅；因为曾有接待客旅的，不知不觉就接待了天使。"
@@ -10836,6 +10884,10 @@
   "I Peter 1:3": [
    "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,",
    "愿颂赞归与我们主耶稣基督的父神！他曾照自己的大怜悯，借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望，"
+  ],
+  "I Peter 1:7": [
+   "that the proof of your faith, which is more precious than gold that perishes even though it is tested by fire, may be found to result in praise, glory, and honor at the revelation of Jesus Christ—",
+   "叫你们的信心既被试验，就比那被火试验仍然能坏的金子更显宝贵，可以在耶稣基督显现的时候得着称赞、荣耀、尊贵。"
   ],
   "I Peter 1:8": [
    "whom, not having known, you love. In him, though now you don’t see him, yet believing, you rejoice greatly with joy that is unspeakable and full of glory,",
