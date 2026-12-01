@@ -1825,11 +1825,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/163-the-firstborn-thread', reason: { zh: '接着读 · 长子的主线：从“以色列是我的长子”到“诸长子之会”', en: "Next · The firstborn thread: from “Israel is my firstborn” to “the assembly of the firstborn”" } },
   ],
   'curious/71-philippi': [
-    { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church" } },
     { id: 'deeper/70-guide-philippians', reason: { zh: '读深一点 · 逐卷导读：腓立比书', en: "Going deeper · Book guide: Philippians" } },
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
     { id: 'new/67-fortune-and-luck', reason: { zh: '相关一课 · 算命、风水和运气：信徒怎样看', en: "Related lesson · Fortune-telling, feng shui, and luck: how believers see them" } },
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
+    { id: 'curious/84-ephesus', reason: { zh: '接着读 · 以弗所：焚烧邪术书和一场骚乱', en: "Next · Ephesus: burning magic books and a riot" } },
   ],
   'new/68-praying-for-leaders': [
     { id: 'new/56-disagreeing-in-love', reason: { zh: '接着读 · 在次要的事上意见不同：罗马书 14 章', en: "Next · Disagreeing on secondary matters: Romans 14" } },
@@ -2117,6 +2117,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 怎样找一间教会，并在那里扎根', en: "Try it · How to find a church and put down roots" } },
     { id: 'curious/30-daniel', reason: { zh: '入门 · 但以理：在异乡忠心的人', en: "First look · Daniel: faithful in a foreign land" } },
+  ],
+  'curious/84-ephesus': [
+    { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
+    { id: 'deeper/52-guide-ephesians', reason: { zh: '读深一点 · 逐卷导读：以弗所书', en: "Going deeper · Book guide: Ephesians" } },
+    { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
+    { id: 'new/67-fortune-and-luck', reason: { zh: '相关一课 · 算命、风水和运气：信徒怎样看', en: "Related lesson · Fortune-telling, feng shui, and luck: how believers see them" } },
   ],
 };
 
