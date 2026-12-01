@@ -929,6 +929,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · How to read the Psalms and the wisdom books" } },
     { id: 'deeper/93-guide-ecclesiastes', reason: { zh: '接着读 · 逐卷导读：传道书', en: "Next · Book guide: Ecclesiastes" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理', en: "Related lesson · The ethics of speech" } },
+    { id: 'new/93-reading-proverbs', reason: { zh: '动手做 · 每天一章箴言：日常生活的智慧', en: "Try it · A chapter of Proverbs a day: wisdom for everyday life" } },
   ],
   'deeper/95-guide-2-peter-jude': [
     { id: 'deeper/73-guide-1-peter', reason: { zh: '背景 · 逐卷导读：彼得前书', en: "Background · Book guide: 1 Peter" } },
@@ -1693,7 +1694,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/04-one-story', reason: { zh: '入门 · 一个故事，分成六幕', en: "First look · One story in six acts" } },
     { id: 'deeper/141-reading-genealogies', reason: { zh: '读深一点 · 怎样读圣经里的家谱', en: "Going deeper · How to read the genealogies in the Bible" } },
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '读深一点 · 怎样读旧约的叙事和律法', en: "Going deeper · How to read Old Testament narrative and law" } },
-    { id: 'new/74-when-reading-feels-dry', reason: { zh: '接着读 · 读经觉得枯燥的时候', en: "Next · When Bible reading feels dry" } },
+    { id: 'new/93-reading-proverbs', reason: { zh: '接着读 · 每天一章箴言：日常生活的智慧', en: "Next · A chapter of Proverbs a day: wisdom for everyday life" } },
   ],
   'new/63-when-you-feel-down': [
     { id: 'new/51-anger', reason: { zh: '接着读 · 生气的时候', en: "Next · When you are angry" } },
@@ -2600,6 +2601,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/20-the-last-week', reason: { zh: '接着读 · 耶稣的最后一周：从进城到空坟墓', en: "Next · The last week of Jesus: from the entry to the empty tomb" } },
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
+  ],
+  'new/93-reading-proverbs': [
+    { id: 'new/74-when-reading-feels-dry', reason: { zh: '接着读 · 读经觉得枯燥的时候', en: "Next · When Bible reading feels dry" } },
+    { id: 'deeper/94-guide-proverbs', reason: { zh: '读深一点 · 逐卷导读：箴言', en: "Going deeper · Book guide: Proverbs" } },
+    { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '读深一点 · 怎样读诗篇和智慧书', en: "Going deeper · How to read the Psalms and the wisdom books" } },
   ],
 };
 
