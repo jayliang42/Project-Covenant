@@ -1208,6 +1208,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/60-reading-the-parables', reason: { zh: '相关一课 · 怎样读耶稣的比喻', en: "Related lesson · How to read Jesus' parables" } },
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
     { id: 'deeper/192-houses-in-the-bible', reason: { zh: '接着读 · 圣经里的房子：房顶、楼房和院子', en: "Next · Houses in the Bible: roofs, upper rooms, and courtyards" } },
+    { id: 'deeper/200-the-harvest-thread', reason: { zh: '读深一点 · 收割的主线：从“稼穑不停息”到“地上的庄稼已经熟透”', en: "Going deeper · The harvest thread: from “seed time and harvest” to “the harvest of the earth is ripe”" } },
   ],
   'curious/40-women-who-followed-jesus': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '接着读 · 第三天的早晨：耶稣复活了', en: "Next · The morning of the third day: Jesus is risen" } },
@@ -2370,6 +2371,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/186-melchizedek': [
     { id: 'deeper/130-the-anointed-thread', reason: { zh: '背景 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Background · The anointed thread: priest, king, prophet, and “Christ”" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
+    { id: 'deeper/200-the-harvest-thread', reason: { zh: '接着读 · 收割的主线：从“稼穑不停息”到“地上的庄稼已经熟透”', en: "Next · The harvest thread: from “seed time and harvest” to “the harvest of the earth is ripe”" } },
   ],
   'curious/100-manasseh': [
     { id: 'curious/80-zephaniah', reason: { zh: '接着读 · 西番雅：耶和华的大日和因你欢呼的神', en: "Next · Zephaniah: the great day of Yahweh and the God who sings over you" } },
@@ -2522,6 +2524,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/173-john-sung', reason: { zh: '接着读 · 宋尚节：一位布道家的十七年', en: "Next · John Sung: an evangelist's seventeen years" } },
     { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '相关一课 · 石美玉和康成：九江的两位女医生', en: "Related lesson · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+  ],
+  'deeper/200-the-harvest-thread': [
+    { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
+    { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
+    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '相关一课 · 身体的复活：读哥林多前书 15 章', en: "Related lesson · The resurrection of the body: reading 1 Corinthians 15" } },
   ],
 };
 
