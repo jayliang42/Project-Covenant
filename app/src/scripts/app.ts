@@ -1561,10 +1561,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/21-guide-genesis', reason: { zh: '读深一点 · 逐卷导读：创世记', en: "Going deeper · Book guide: Genesis" } },
   ],
   'new/59-shame': [
-    { id: 'new/31-marriage-family-and-singleness', reason: { zh: '接着读 · 婚姻、家庭和单身', en: "Next · Marriage, family, and singleness" } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
     { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
+    { id: 'new/61-dating', reason: { zh: '接着读 · 恋爱和找对象：信徒可以怎样想', en: "Next · Dating and looking for a partner: how believers can think about it" } },
   ],
   'new/60-love': [
     { id: 'new/30-worry-and-anxiety', reason: { zh: '接着读 · 忧虑的时候', en: "Next · When you are anxious" } },
@@ -1577,6 +1577,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
+  ],
+  'new/61-dating': [
+    { id: 'new/31-marriage-family-and-singleness', reason: { zh: '接着读 · 婚姻、家庭和单身', en: "Next · Marriage, family, and singleness" } },
+    { id: 'deeper/36-sexual-ethics', reason: { zh: '读深一点 · 性伦理：教会共同的教导和今天的分歧', en: "Going deeper · Sexual ethics: common teaching and today's disagreements" } },
+    { id: 'new/43-friendship', reason: { zh: '相关一课 · 朋友：圣经怎样讲友谊', en: "Related lesson · Friends: what the Bible says about friendship" } },
+    { id: 'deeper/129-the-bride-thread', reason: { zh: '读深一点 · 新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵', en: "Going deeper · The bridegroom and bride thread" } },
   ],
 };
 
