@@ -1,0 +1,77 @@
+---
+title:
+  zh: "尘土的主线：从“你本是尘土”到“属天的形状”"
+  en: "The dust thread: from “you are dust” to “the image of the heavenly”"
+summary:
+  zh: "神“用地上的尘土造人”，人犯罪以后，神说：“你本是尘土，仍要归于尘土。”亚伯拉罕说自己“是灰尘”，诗人说神“思念我们不过是尘土”，又说神“从灰尘里抬举贫寒人”。但以理和以赛亚说，“睡在尘埃中的”必要复醒。保罗说：“我们既有属土的形状，将来也必有属天的形状。”本课顺着尘土这条线，看人的软弱、神的怜悯和复活的盼望。"
+  en: "God “formed man from the dust of the ground,” and after the fall he said, “you are dust, and you shall return to dust.” Abraham called himself “dust and ashes”; a psalmist says God “remembers that we are dust,” and that he “raises up the poor out of the dust.” Daniel and Isaiah speak of those who sleep in the dust waking. Paul says, “As we have borne the image of those made of dust, let's also bear the image of the heavenly.” This lesson follows the dust thread to see human frailty, God's compassion, and the hope of resurrection."
+unit: whole-bible
+order: 34
+minutes: 6
+status: published
+review: checked
+art: creation-dawn
+scripture:
+  - ref: 诗篇 103:13-14
+    refEn: Psalm 103:13-14
+    text:
+      zh: "父亲怎样怜恤他的儿女，耶和华也怎样怜恤敬畏他的人！因为他知道我们的本体，思念我们不过是尘土。"
+      en: "Like a father has compassion on his children, so Yahweh has compassion on those who fear him. For he knows how we are made. He remembers that we are dust."
+  - ref: 哥林多前书 15:49
+    refEn: 1 Corinthians 15:49
+    text:
+      zh: "我们既有属土的形状，将来也必有属天的形状。"
+      en: "As we have borne the image of those made of dust, let's also bear the image of the heavenly."
+reflect:
+  - { zh: "“他知道我们的本体，思念我们不过是尘土。”这句话怎样安慰你面对自己的软弱？", en: "“He knows how we are made. He remembers that we are dust.” How does this comfort you as you face your own weakness?" }
+  - { zh: "神“从灰尘里抬举贫寒人”。你身边有没有被看轻的人，需要你的尊重和帮助？", en: "God “raises up the poor out of the dust.” Is there someone around you who is looked down on and needs your respect and help?" }
+check:
+  - q: { zh: "人犯罪以后，神对亚当说了什么？", en: "After the fall, what did God say to Adam?" }
+    options:
+      - { zh: "“你本是尘土，仍要归于尘土。”", en: "“You are dust, and you shall return to dust.”" }
+      - { zh: "“你要永远活着。”", en: "“You will live forever.”" }
+      - { zh: "“你要成为天上的星。”", en: "“You will become a star in heaven.”" }
+    answer: 0
+    explain: { zh: "见创世记 3:19。", en: "See Genesis 3:19." }
+  - q: { zh: "但以理书 12:2 说，睡在尘埃中的人会怎样？", en: "According to Daniel 12:2, what will happen to those who sleep in the dust?" }
+    options:
+      - { zh: "必有多人复醒", en: "Many will awake" }
+      - { zh: "永远沉睡", en: "They will sleep forever" }
+      - { zh: "变成尘土消失", en: "They will vanish as dust" }
+    answer: 0
+    explain: { zh: "见但以理书 12:2。", en: "See Daniel 12:2." }
+---
+
+## 从尘土造成 | Formed from dust
+
+“耶和华神用地上的尘土造人，将生气吹在他鼻孔里，他就成了有灵的活人”（创 2:7）。人是用尘土造的，也是神吹入生气的。人犯罪以后，神说：“你必汗流满面才得糊口，直到你归了土，因为你是从土而出的。你本是尘土，仍要归于尘土”（创 3:19）。<br>
+“Yahweh God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul” (Genesis 2:7). Humans are made of dust, and also filled with God's breath. After the fall God said, “You will eat bread by the sweat of your face until you return to the ground, for you were taken out of it. For you are dust, and you shall return to dust” (Genesis 3:19).
+
+## 灰尘一样的人 | Like dust
+
+亚伯拉罕为所多玛求情的时候说：“我虽然是灰尘，还敢对主说话”（创 18:27）。约伯见了神以后说：“我……在尘土和炉灰中懊悔”（伯 42:6）。在神面前，人承认自己的渺小。<br>
+Pleading for Sodom, Abraham said, “I have taken it on myself to speak to the Lord, although I am dust and ashes” (Genesis 18:27). After meeting God, Job said, “I ... repent in dust and ashes” (Job 42:6). Before God, people confess how small they are.
+
+传道书说：“尘土仍归于地，灵仍归于赐灵的神”（传 12:7）。<br>
+Ecclesiastes says, “the dust returns to the earth as it was, and the spirit returns to God who gave it” (Ecclesiastes 12:7).
+
+## 神记得我们是尘土 | God remembers we are dust
+
+诗篇说：“父亲怎样怜恤他的儿女，耶和华也怎样怜恤敬畏他的人！因为他知道我们的本体，思念我们不过是尘土”（诗 103:13-14）。神知道我们软弱，所以怜恤我们。<br>
+The psalm says, “Like a father has compassion on his children, so Yahweh has compassion on those who fear him. For he knows how we are made. He remembers that we are dust” (Psalm 103:13-14). God knows our weakness, and so he shows compassion.
+
+神也“从灰尘里抬举贫寒人，从粪堆中提拔穷乏人，使他们与王子同坐”（诗 113:7-8）。哈拿的祷告里也有同样的话（撒上 2:8）。尘土是卑微的地方，神却在那里抬举人。<br>
+God also “raises up the poor out of the dust. Lifts up the needy from the ash heap, that he may set him with princes” (Psalm 113:7-8). Hannah's prayer says the same (1 Samuel 2:8). Dust is a lowly place, yet there God lifts people up.
+
+## 睡在尘埃中的要醒来 | Those who sleep in the dust will awake
+
+神应许亚伯拉罕，他的后裔要像“地上的尘沙那样多”（创 13:16）。先知更进一步说到复活：“睡在尘埃中的，必有多人复醒”（但 12:2）。“睡在尘埃的啊，要醒起歌唱！”（赛 26:19）。<br>
+God promised Abraham that his offspring would be as many as “the dust of the earth” (Genesis 13:16). The prophets go further and speak of resurrection: “Many of those who sleep in the dust of the earth will awake” (Daniel 12:2). “Awake and sing, you who dwell in the dust” (Isaiah 26:19).
+
+## 属天的形状 | The image of the heavenly
+
+保罗说：“头一个人是出于地，乃属土；第二个人是出于天……我们既有属土的形状，将来也必有属天的形状”（林前 15:47-49）。人从尘土而来，归于尘土，却不停在尘土里。因着基督，属土的人有复活、得着属天形状的盼望。<br>
+Paul writes, “The first man is of the earth, made of dust. The second man is the Lord from heaven ... As we have borne the image of those made of dust, let's also bear the image of the heavenly” (1 Corinthians 15:47-49). We come from dust and return to dust, yet we do not end in the dust. Because of Christ, people of dust have the hope of resurrection and of bearing the image of the heavenly.
+
+“创造和新创造：从伊甸园到新耶路撒冷”一课讲创造，“身体的复活：读哥林多前书 15 章”一课讲复活的身体，“失去亲人的时候”一课讲面对死亡和哀伤。<br>
+The lesson on creation and new creation traces creation through Scripture, the lesson on the resurrection of the body reads 1 Corinthians 15, and the lesson on grief speaks to facing death and loss.

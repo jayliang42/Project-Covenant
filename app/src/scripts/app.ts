@@ -684,6 +684,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/63-creation-and-new-creation': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '入门 · 故事的结局：新天新地', en: "First look · How the story ends: a new heaven and earth" } },
     { id: 'deeper/21-guide-genesis', reason: { zh: '相关一课 · 逐卷读创世记', en: "Related lesson · A guide to Genesis" } },
+    { id: 'deeper/201-the-dust-thread', reason: { zh: '相关一课 · 尘土的主线：从“你本是尘土”到“属天的形状”', en: "Related lesson · The dust thread: from “you are dust” to “the image of the heavenly”" } },
   ],
   'deeper/64-guide-daniel': [
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '相关一课 · 基督再来和几种末世观', en: "Related lesson · Christ's return and views of the end" } },
@@ -2529,6 +2530,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '相关一课 · 身体的复活：读哥林多前书 15 章', en: "Related lesson · The resurrection of the body: reading 1 Corinthians 15" } },
+    { id: 'deeper/201-the-dust-thread', reason: { zh: '接着读 · 尘土的主线：从“你本是尘土”到“属天的形状”', en: "Next · The dust thread: from “you are dust” to “the image of the heavenly”" } },
+  ],
+  'deeper/201-the-dust-thread': [
+    { id: 'deeper/63-creation-and-new-creation', reason: { zh: '背景 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Background · Creation and new creation: from Eden to the New Jerusalem" } },
+    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
   ],
 };
 
