@@ -6,7 +6,7 @@ summary:
   zh: "哥林多前书 13 章常在婚礼上被读到，可是保罗原本是写给一个为属灵恩赐争吵的教会。他说，没有爱，再大的恩赐和牺牲都算不得什么。本课一段一段读这一章，看爱是什么样子，爱从哪里来，以及怎样在日常生活里学习去爱。"
   en: "1 Corinthians 13 is often read at weddings, but Paul first wrote it to a church quarrelling over spiritual gifts. He says that without love even the greatest gifts and sacrifices amount to nothing. This lesson reads the chapter section by section, to see what love looks like, where it comes from, and how to learn to love in daily life."
 unit: living
-order: 16
+order: 17
 minutes: 6
 status: published
 review: checked

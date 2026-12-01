@@ -324,7 +324,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/20-when-suffering-comes': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '想查证 · 如果神良善，为什么有苦难', en: "Checking the evidence · If God is good, why is there suffering?" } },
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '读深一点 · 诗篇里的哀歌和约伯记', en: "Going deeper · Laments in the Psalms, and Job" } },
-    { id: 'new/47-hope', reason: { zh: '接着读 · 盼望：灵魂的锚', en: "Next · Hope: an anchor for the soul" } },
+    { id: 'new/72-when-you-are-ill', reason: { zh: '接着读 · 生病的时候：祷告，也看医生', en: "Next · When you are ill: pray, and see a doctor" } },
   ],
   'new/21-mark-1-who-is-this': [
     { id: 'curious/06-who-is-jesus', reason: { zh: '相关一课 · 耶稣是谁', en: "Related lesson · Who is Jesus?" } },
@@ -1900,6 +1900,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '相关一课 · 出埃及：贯穿全本圣经的救赎图画', en: "Related lesson · The exodus: a picture of redemption across the whole Bible" } },
     { id: 'curious/39-jacob', reason: { zh: '入门 · 雅各：抓住脚跟的人，后来叫以色列', en: "First look · Jacob: the heel-grabber who became Israel" } },
+  ],
+  'new/72-when-you-are-ill': [
+    { id: 'new/47-hope', reason: { zh: '接着读 · 盼望：灵魂的锚', en: "Next · Hope: an anchor for the soul" } },
+    { id: 'new/20-when-suffering-comes', reason: { zh: '背景 · 受苦的时候', en: "Background · When suffering comes" } },
+    { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
+    { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '读深一点 · 属灵恩赐今天还有吗？方言、预言和医病', en: "Going deeper · Are the spiritual gifts still given today? Tongues, prophecy, and healing" } },
+    { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
   ],
 };
 
