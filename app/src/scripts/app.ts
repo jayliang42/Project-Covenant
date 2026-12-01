@@ -1109,6 +1109,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '接着读 · 神的主权和人的选择', en: "Next · God's sovereignty and human choice" } },
     { id: 'curious/29-joseph', reason: { zh: '背景 · 约瑟：被卖的弟弟和神的安排', en: "Background · Joseph: the brother who was sold, and God's purpose" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+    { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '相关一课 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Related lesson · Angels, the devil, and spiritual warfare: what the Bible says" } },
   ],
   'new/43-friendship': [
     { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
@@ -1186,6 +1187,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/38-ruth', reason: { zh: '接着读 · 路得：外族寡妇和大卫的家谱', en: "Next · Ruth: a foreign widow in David's family tree" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/92-guide-joshua-judges', reason: { zh: '读深一点 · 逐卷导读：约书亚记和士师记', en: "Going deeper · Book guide: Joshua and Judges" } },
+  ],
+  'deeper/128-angels-and-spiritual-powers': [
+    { id: 'new/07-doubt-and-temptation', reason: { zh: '入门 · 有疑惑、受试探的时候', en: "First look · When doubts and temptations come" } },
+    { id: 'deeper/52-guide-ephesians', reason: { zh: '相关一课 · 逐卷导读：以弗所书', en: "Related lesson · Book guide: Ephesians" } },
+    { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
   ],
 };
 

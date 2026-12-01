@@ -25,7 +25,7 @@ units:
     summary: { zh: 早期信经、使徒后教父、罗马帝国里的早期基督徒、旷野教父、奥古斯丁、帕特里克、东西教会分裂、中世纪、宗教改革、英文圣经、敬虔运动和大觉醒、近代宣教、福音最早来到中国（635–1807）、中文圣经、中国教会（至 1949 年）、20 世纪的教会, en: "Early creeds, the Apostolic Fathers, early Christians under Rome, the Desert Fathers, Augustine, Patrick, the East-West schism, the Middle Ages, the Reformation, the English Bible, Pietism and the Great Awakening, modern missions, the gospel in China before 1807, the Chinese Bible, the church in China to 1949, the twentieth-century church" }
   - id: doctrine
     title: { zh: 更深地认识救恩, en: Understanding salvation more deeply }
-    summary: { zh: 神的属性、神的名字、人和原罪、基督的神人二性、圣灵、十字架、与基督联合、称义和成圣、神的护理、神的主权和人的选择, en: "The attributes of God, the names of God, humanity and original sin, the person of Christ, the Holy Spirit, the cross, union with Christ, justification and sanctification, providence, sovereignty and choice" }
+    summary: { zh: 神的属性、神的名字、人和原罪、基督的神人二性、圣灵、十字架、与基督联合、称义和成圣、神的护理、神的主权和人的选择、天使和属灵的争战, en: "The attributes of God, the names of God, humanity and original sin, the person of Christ, the Holy Spirit, the cross, union with Christ, justification and sanctification, providence, sovereignty and choice, angels and spiritual warfare" }
   - id: church-teaching
     title: { zh: 各传统的不同教导, en: Where the traditions differ }
     summary: { zh: 三大传统概览、圣经的权威和正典、基督再来、洗礼和圣餐、属灵恩赐、女性的服事、教会治理、马利亚、圣徒和圣像, en: "An overview of the three traditions, Scripture's authority and canon, Christ's return, baptism and the Lord's Supper, spiritual gifts, women in ministry, church government, Mary, saints and icons" }
