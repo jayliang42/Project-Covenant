@@ -1,0 +1,80 @@
+---
+title:
+  zh: "读经觉得枯燥的时候"
+  en: "When Bible reading feels dry"
+summary:
+  zh: "刚开始读圣经时可能很兴奋，过了一段时间，常常会觉得枯燥：读不进去，读完就忘，好像没有什么感动。这很常见。诗篇的作者也说“我的心因愁苦而消化”，求神“照你的话使我坚立”。本课谈读经枯燥的几个原因，几个实际的方法，以及神的话怎样像雨水一样慢慢滋润人。"
+  en: "Reading the Bible may feel exciting at first, but after a while it often feels dry: hard to focus, quickly forgotten, without much response in the heart. This is common. A psalmist said, “My soul is weary with sorrow,” and asked God, “strengthen me according to your word.” This lesson discusses some reasons reading feels dry, some practical steps, and how God's word waters people slowly, like rain."
+unit: daily
+order: 17
+minutes: 6
+status: published
+review: checked
+art: open-bible
+scripture:
+  - ref: 诗篇 119:18
+    refEn: Psalm 119:18
+    text:
+      zh: "求你开我的眼睛，使我看出你律法中的奇妙。"
+      en: "Open my eyes, that I may see wondrous things out of your law."
+  - ref: 诗篇 1:2-3
+    refEn: Psalm 1:2-3
+    text:
+      zh: "惟喜爱耶和华的律法，昼夜思想，这人便为有福！他要像一棵树栽在溪水旁，按时候结果子，叶子也不枯干。凡他所做的尽都顺利。"
+      en: "but his delight is in Yahweh’s law. On his law he meditates day and night. He will be like a tree planted by the streams of water, that produces its fruit in its season, whose leaf also does not wither. Whatever he does shall prosper."
+reflect:
+  - { zh: "你最近读经的状态是怎样的？什么让你觉得枯燥？", en: "How has your Bible reading been lately? What makes it feel dry?" }
+  - { zh: "这个星期你可以试一试哪一个新方法？", en: "Which new approach could you try this week?" }
+check:
+  - q: { zh: "诗篇 1 篇说，昼夜思想神律法的人像什么？", en: "According to Psalm 1, what is the person who meditates on God's law like?" }
+    options:
+      - { zh: "一棵栽在溪水旁、按时候结果子的树", en: "A tree planted by streams of water that bears fruit in season" }
+      - { zh: "一阵风", en: "A gust of wind" }
+      - { zh: "一块石头", en: "A stone" }
+    answer: 0
+    explain: { zh: "见诗篇 1:2-3。", en: "See Psalm 1:2-3." }
+  - q: { zh: "以赛亚书 55 章把神的话比作什么？", en: "In Isaiah 55, what is God's word compared to?" }
+    options:
+      - { zh: "从天降下滋润地土的雨雪", en: "Rain and snow coming down to water the earth" }
+      - { zh: "一把剑", en: "A sword" }
+      - { zh: "一盏灯", en: "A lamp" }
+    answer: 0
+    explain: { zh: "见以赛亚书 55:10-11。", en: "See Isaiah 55:10-11." }
+---
+
+## 这很常见 | This is common
+
+读经觉得枯燥，并不表示你的信仰出了大问题。诗篇 119 篇是讲神的话最长的一篇，作者也说：“我的性命几乎归于尘土；求你照你的话将我救活！”（诗 119:25），“我的心因愁苦而消化；求你照你的话使我坚立！”（诗 119:28）。大卫在旷野说：“在干旱疲乏无水之地，我渴想你”（诗 63:1）。<br>
+Feeling that Bible reading is dry does not mean something is badly wrong with your faith. Psalm 119, the longest psalm about God's word, says, “My soul is laid low in the dust. Revive me according to your word!” (Psalm 119:25) and, “My soul is weary with sorrow: strengthen me according to your word” (Psalm 119:28). In the wilderness David said, “My soul thirsts for you ... in a dry and weary land, where there is no water” (Psalm 63:1).
+
+## 几个可能的原因 | Some possible reasons
+
+- **太累或太赶**：睡眠不足、匆忙读完，很难专心。<br>
+  **Too tired or rushed**: lack of sleep or reading in a hurry makes focus hard.
+- **读的方法一直不变**：同样的方式读久了，容易变成例行公事。<br>
+  **The same method for too long**: reading the same way for a long time can become routine.
+- **读到难懂的部分**：例如利未记的条例或先知书，读起来比较吃力。<br>
+  **Reaching difficult parts**: Leviticus's regulations or the prophets can be hard going.
+- **生活里有别的事**：压力、忧虑、没有处理的罪，都会影响我们安静下来听神说话。<br>
+  **Other things in life**: stress, worry, or unaddressed sin can all affect our ability to be still and listen.
+
+## 一些实际的方法 | Some practical steps
+
+- **先祷告**：“求你开我的眼睛，使我看出你律法中的奇妙”（诗 119:18）。<br>
+  **Pray first**: “Open my eyes, that I may see wondrous things out of your law” (Psalm 119:18).
+- **读少一点，读慢一点**：一段经文读两三遍，抓住一节就够了。<br>
+  **Read less, read slower**: read a passage two or three times and hold on to one verse.
+- **换一个方式**：出声读、听有声圣经、抄写一节、用自己的话写下来，或者换一卷书读。<br>
+  **Change the approach**: read aloud, listen to an audio Bible, copy out a verse, rewrite it in your own words, or switch to another book.
+- **和别人一起读**：以马忤斯路上的两个门徒说：“他……给我们讲解圣经的时候，我们的心岂不是火热的吗？”（路 24:32）。一起读常常带来新的发现。<br>
+  **Read with others**: the two disciples on the road to Emmaus said, “Weren't our hearts burning within us, while he spoke to us along the way, and while he opened the Scriptures to us?” (Luke 24:32). Reading together often brings fresh discoveries.
+- **用经文祷告**：把读到的话变成对神说的话。<br>
+  **Pray the text**: turn what you read into words spoken to God.
+
+## 神的话像雨水 | God's word is like rain
+
+神说，雨雪从天降下，“滋润地土，使地上发芽结实……我口所出的话也必如此，决不徒然返回”（赛 55:10-11）。雨水落进土里，常常看不出马上的变化，种子却在慢慢生长。诗篇说，昼夜思想神律法的人，“要像一棵树栽在溪水旁，按时候结果子”（诗 1:3）。<br>
+God says that rain and snow come down and water the earth, “and makes it grow and bud ... so is my word that goes out of my mouth: it will not return to me void” (Isaiah 55:10-11). When rain soaks into the ground, there is often no immediate change to see, yet the seed is slowly growing. The psalm says that one who meditates on God's law day and night “will be like a tree planted by the streams of water, that produces its fruit in its season” (Psalm 1:3).
+
+即使没有特别的感动，也可以继续读。何西阿说：“我们务要认识耶和华，竭力追求认识他。他出现确如晨光”（何 6:3）。“怎样开始每天读一点圣经（观察 · 解释 · 应用）”和“默想和背诵经文”两课有更多方法。<br>
+Even without any special feeling, you can keep reading. Hosea says, “Let's press on to know Yahweh. As surely as the sun rises, Yahweh will appear” (Hosea 6:3). The lessons on reading a little every day and on meditating on and memorising Scripture offer more approaches.

@@ -1639,6 +1639,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/04-one-story', reason: { zh: '入门 · 一个故事，分成六幕', en: "First look · One story in six acts" } },
     { id: 'deeper/141-reading-genealogies', reason: { zh: '读深一点 · 怎样读圣经里的家谱', en: "Going deeper · How to read the genealogies in the Bible" } },
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '读深一点 · 怎样读旧约的叙事和律法', en: "Going deeper · How to read Old Testament narrative and law" } },
+    { id: 'new/74-when-reading-feels-dry', reason: { zh: '接着读 · 读经觉得枯燥的时候', en: "Next · When Bible reading feels dry" } },
   ],
   'new/63-when-you-feel-down': [
     { id: 'new/51-anger', reason: { zh: '接着读 · 生气的时候', en: "Next · When you are angry" } },
@@ -1942,6 +1943,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/61-habakkuk', reason: { zh: '相关一课 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Related lesson · Habakkuk: a prophet who complained to God and ended up singing" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'deeper/152-the-wrath-of-god', reason: { zh: '读深一点 · 神的忿怒：慈爱的神为什么会发怒？', en: "Going deeper · The wrath of God: why would a loving God be angry?" } },
+  ],
+  'new/74-when-reading-feels-dry': [
+    { id: 'new/01-reading-every-day', reason: { zh: '背景 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Background · How to read a little every day (observe, interpret, apply)" } },
+    { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
+    { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
+    { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
   ],
 };
 
