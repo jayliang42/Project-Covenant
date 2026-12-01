@@ -596,8 +596,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/54-the-attributes-of-god': [
     { id: 'new/09-one-god-three-persons', reason: { zh: '相关一课 · 三位一体', en: "Related lesson · The Trinity" } },
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '相关一课 · 神的主权和人的选择', en: "Related lesson · God's sovereignty and human choice" } },
-    { id: 'deeper/117-the-names-of-god', reason: { zh: '接着读 · 神的名字：神、耶和华、全能者和阿爸父', en: "Next · The names of God" } },
-    { id: 'deeper/121-providence', reason: { zh: '接着读 · 神的护理：神怎样托住并引导万事', en: "Next · Providence: how God upholds and guides all things" } },
+    { id: 'deeper/152-the-wrath-of-god', reason: { zh: '接着读 · 神的忿怒：慈爱的神为什么会发怒？', en: "Next · The wrath of God: why would a loving God be angry?" } },
   ],
   'new/29-small-groups': [
     { id: 'deeper/04-leading-a-study', reason: { zh: '读深一点 · 怎样带一次查经', en: "Going deeper · How to lead a Bible study" } },
@@ -1641,6 +1640,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: "Going deeper · How to read Revelation" } },
     { id: 'deeper/102-guide-revelation', reason: { zh: '读深一点 · 逐卷导读：启示录', en: "Going deeper · Book guide: Revelation" } },
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 怎样找一间教会，并在那里扎根', en: "Try it · How to find a church and put down roots" } },
+  ],
+  'deeper/152-the-wrath-of-god': [
+    { id: 'deeper/117-the-names-of-god', reason: { zh: '接着读 · 神的名字：神、耶和华、全能者和阿爸父', en: "Next · The names of God" } },
+    { id: 'seeking/16-hell-and-judgment', reason: { zh: '相关问题 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Related question · Hell and judgment: how could a loving God condemn anyone?" } },
+    { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
+    { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
   ],
 };
 
