@@ -1664,11 +1664,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus: from the entry to the empty tomb" } },
   ],
   'deeper/149-songs-of-ascents': [
-    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'deeper/126-the-mountain-thread', reason: { zh: '相关一课 · 山的主线：从摩利亚山到“一座高大的山”', en: "Related lesson · The mountain thread: from Mount Moriah to “a great and high mountain”" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '读深一点 · 逐卷导读：诗篇', en: "Going deeper · Book guide: Psalms" } },
     { id: 'deeper/194-travel-in-the-bible', reason: { zh: '背景 · 圣经时代怎样出门：结伴步行、驴、车和船', en: "Background · Travel in biblical times: walking together, donkeys, chariots, and ships" } },
+    { id: 'deeper/205-psalm-46', reason: { zh: '接着读 · 读诗篇 46 篇：神是我们的避难所', en: "Next · Reading Psalm 46: God is our refuge" } },
   ],
   'curious/60-the-man-born-blind': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
@@ -2146,6 +2146,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
     { id: 'curious/33-esther', reason: { zh: '入门 · 以斯帖：没有提到神名字的书', en: "First look · Esther: the book that never names God" } },
     { id: 'curious/26-the-promised-land', reason: { zh: '背景 · 进入应许之地：约书亚、士师和路得', en: "Background · Into the promised land: Joshua, the judges, and Ruth" } },
+    { id: 'deeper/205-psalm-46', reason: { zh: '读深一点 · 读诗篇 46 篇：神是我们的避难所', en: "Going deeper · Reading Psalm 46: God is our refuge" } },
   ],
   'deeper/172-the-vine-thread': [
     { id: 'deeper/166-the-cup-thread', reason: { zh: '相关一课 · 杯的主线：从“福杯满溢”到“新约的杯”', en: "Related lesson · The cup thread: from “my cup runs over” to “the cup of the new covenant”" } },
@@ -2606,6 +2607,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/74-when-reading-feels-dry', reason: { zh: '接着读 · 读经觉得枯燥的时候', en: "Next · When Bible reading feels dry" } },
     { id: 'deeper/94-guide-proverbs', reason: { zh: '读深一点 · 逐卷导读：箴言', en: "Going deeper · Book guide: Proverbs" } },
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '读深一点 · 怎样读诗篇和智慧书', en: "Going deeper · How to read the Psalms and the wisdom books" } },
+  ],
+  'deeper/205-psalm-46': [
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
   ],
 };
 
