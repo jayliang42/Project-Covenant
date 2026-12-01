@@ -511,6 +511,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/09-reading-the-letters', reason: { zh: '读深一点 · 怎样读保罗的书信', en: "Going deeper · How to read Paul's letters" } },
     { id: 'deeper/27-guide-romans', reason: { zh: '读深一点 · 保罗最系统的一封信：罗马书', en: "Going deeper · Romans, Paul's most systematic letter" } },
     { id: 'curious/55-barnabas', reason: { zh: '接着读 · 巴拿巴：劝慰子', en: "Next · Barnabas: the son of encouragement" } },
+    { id: 'seeking/55-did-paul-invent-christianity', reason: { zh: '相关问题 · 基督教是保罗发明的吗？', en: "Related question · Did Paul invent Christianity?" } },
   ],
   'curious/25-where-to-go-from-here': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 开始每天读一点圣经', en: "Try it · Start reading a little every day" } },
@@ -1774,6 +1775,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '接着想 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Thinking further · Did Jesus really rise? How historians look at the evidence" } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Background · Early Christians in the Roman Empire: persecution, martyrdom, and love of neighbour" } },
+    { id: 'seeking/55-did-paul-invent-christianity', reason: { zh: '相关问题 · 基督教是保罗发明的吗？', en: "Related question · Did Paul invent Christianity?" } },
   ],
   'curious/67-ezekiel': [
     { id: 'curious/61-habakkuk', reason: { zh: '接着读 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Next · Habakkuk: a prophet who complained to God and ended up singing" } },
@@ -2448,6 +2450,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
     { id: 'deeper/146-the-city-thread', reason: { zh: '读深一点 · 城的主线：从巴别城到新耶路撒冷', en: "Going deeper · The city thread: from Babel to the New Jerusalem" } },
+  ],
+  'seeking/55-did-paul-invent-christianity': [
+    { id: 'seeking/45-did-early-christians-worship-jesus', reason: { zh: '背景 · 耶稣是神，是后来才有的说法吗？', en: "Background · Was Jesus' divinity a later idea?" } },
+    { id: 'seeking/09-did-jesus-rise', reason: { zh: '接着想 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Thinking further · Did Jesus really rise? How historians look at the evidence" } },
+    { id: 'curious/24-paul', reason: { zh: '相关一课 · 保罗：从逼迫教会的人到使徒', en: "Related lesson · Paul: from persecutor of the church to apostle" } },
   ],
 };
 

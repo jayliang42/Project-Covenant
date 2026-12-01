@@ -1,0 +1,80 @@
+---
+title:
+  zh: "基督教是保罗发明的吗？"
+  en: "Did Paul invent Christianity?"
+summary:
+  zh: "有人说，耶稣只是一位犹太教师，是保罗把他变成了神，创立了基督教。尼采、罗素等人都表达过类似的看法。可是保罗自己说，他把“所领受的”传给别人；他去见过彼得和主的兄弟雅各，耶路撒冷的“柱石”也向他行相交之礼。本课介绍这个说法和它受到的回应，也看保罗书信里比他更早的传统。"
+  en: "Some say Jesus was only a Jewish teacher, and that Paul turned him into a god and founded Christianity. Nietzsche and Bertrand Russell, among others, voiced similar ideas. Yet Paul himself says he handed on what he had “received”; he visited Peter and James the Lord's brother, and the “pillars” in Jerusalem gave him the right hand of fellowship. This lesson introduces the claim and the responses to it, and looks at traditions in Paul's letters that are older than Paul."
+unit: history
+order: 13
+minutes: 7
+status: published
+review: checked
+art: letter
+scripture:
+  - ref: 哥林多前书 15:3-5
+    refEn: 1 Corinthians 15:3-5
+    text:
+      zh: "我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了，并且显给矶法看，然后显给十二使徒看；"
+      en: "For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve."
+  - ref: 加拉太书 2:9
+    refEn: Galatians 2:9
+    text:
+      zh: "又知道所赐给我的恩典，那称为教会柱石的雅各、矶法、约翰，就向我和巴拿巴用右手行相交之礼，叫我们往外邦人那里去，他们往受割礼的人那里去。"
+      en: "and when they perceived the grace that was given to me, James and Cephas and John, those who were reputed to be pillars, gave to Barnabas and me the right hand of fellowship, that we should go to the Gentiles, and they to the circumcision."
+reflect:
+  - { zh: "保罗说他把“所领受的”传给别人。你所相信的，又是从谁那里“领受”的？", en: "Paul says he passed on what he had “received.” From whom did you “receive” what you believe?" }
+  - { zh: "保罗说：“不拘是我，是众使徒，我们如此传。”这对你判断各种关于耶稣的说法有什么帮助？", en: "Paul says, “Whether then it is I or they, so we preach.” How does that help you weigh different claims about Jesus?" }
+check:
+  - q: { zh: "哥林多前书 15:3-5 常被学者看作什么？", en: "How do scholars often regard 1 Corinthians 15:3-5?" }
+    options:
+      - { zh: "一段比保罗更早、可能来自耶路撒冷使徒群体的信条", en: "An early creed older than Paul, probably from the Jerusalem apostolic community" }
+      - { zh: "二世纪才加进去的经文", en: "A second-century addition" }
+      - { zh: "保罗晚年写的诗歌", en: "A poem Paul wrote late in life" }
+    answer: 0
+    explain: { zh: "维基百科说，这段信条很可能来自耶路撒冷的使徒群体，许多学者注意到它很古老。", en: "Wikipedia says the creed probably originated from the Jerusalem apostolic community, and many scholars have noted its antiquity." }
+  - q: { zh: "加拉太书 2:9 里，哪几位“柱石”向保罗行相交之礼？", en: "In Galatians 2:9, which “pillars” gave Paul the right hand of fellowship?" }
+    options:
+      - { zh: "雅各、矶法、约翰", en: "James, Cephas, and John" }
+      - { zh: "提摩太、提多、路加", en: "Timothy, Titus, and Luke" }
+      - { zh: "迦玛列、尼哥底母、亚波罗", en: "Gamaliel, Nicodemus, and Apollos" }
+    answer: 0
+    explain: { zh: "见加拉太书 2:9。", en: "See Galatians 2:9." }
+sources:
+  - label: { zh: "保罗派基督教（维基百科）", en: "Pauline Christianity (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Paulanism"
+---
+
+## 这个说法 | The claim
+
+维基百科介绍，有些作者认为保罗“扭曲了原本的教导”，或者认为“基督教大部分是他发明的”。尼采和罗素都表达过这类看法。19 世纪的学者鲍尔认为，保罗和其他门徒对立，后来的大公教会是把保罗和耶路撒冷教会的观点合在一起。不过维基百科也说，自从哈纳克以后，鲍尔的这个立场已经大体被放弃了。<br>
+According to Wikipedia, some writers argue that Paul “distorted the original and true doctrine,” or that “Christianity is largely his invention.” Friedrich Nietzsche and Bertrand Russell expressed views of this kind. The nineteenth-century scholar Ferdinand Christian Baur held that Paul was opposed to the other disciples and that later Catholic Christianity combined Paul's views with those of the Jerusalem church. Yet Wikipedia also notes that this Tübingen position “has been generally abandoned” since Adolf von Harnack.
+
+## 比保罗更早的信条 | A creed older than Paul
+
+保罗写道：“我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了，并且显给矶法看，然后显给十二使徒看”（林前 15:3-5）。维基百科说，这段信条“很可能来自耶路撒冷的使徒群体”，许多学者注意到它很古老。保罗传的，是他从别人那里领受的。<br>
+Paul wrote, “For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve” (1 Corinthians 15:3-5). Wikipedia says this creed was “probably originating from the Jerusalem apostolic community,” and many scholars have noted its antiquity. What Paul preached, he had first received.
+
+讲到圣餐，保罗也说：“我当日传给你们的，原是从主领受的，就是主耶稣被卖的那一夜，拿起饼来”（林前 11:23）。<br>
+On the Lord's Supper, too, Paul says, “For I received from the Lord that which also I delivered to you, that the Lord Jesus on the night in which he was betrayed took bread” (1 Corinthians 11:23).
+
+## 保罗和耶路撒冷的使徒 | Paul and the Jerusalem apostles
+
+保罗强调他的福音“乃是从耶稣基督启示来的”（加 1:12）。同时，他也去耶路撒冷见彼得，和他同住了十五天，还见了主的兄弟雅各（加 1:18-19）。后来他又上耶路撒冷，把所传的福音向有名望的人陈说，“那称为教会柱石的雅各、矶法、约翰，就向我和巴拿巴用右手行相交之礼”（加 2:2, 9）。<br>
+Paul stresses that his gospel “came to me through revelation of Jesus Christ” (Galatians 1:12). At the same time, he went to Jerusalem to visit Peter and stayed with him fifteen days, and he also saw James the Lord's brother (Galatians 1:18-19). Later he went up again and laid his gospel before the leaders, and “James and Cephas and John, those who were reputed to be pillars, gave to Barnabas and me the right hand of fellowship” (Galatians 2:2, 9).
+
+维基百科引用学者赫塔多的看法：保罗认为自己对基督的理解和耶路撒冷教会基本一致，这不利于“保罗和早期的犹太地耶稣运动截然不同”的说法。保罗自己也说：“不拘是我，是众使徒，我们如此传，你们也如此信了”（林前 15:11）。<br>
+Wikipedia cites the scholar Larry Hurtado: Paul regarded his views of Christ and those of the Jerusalem church as essentially similar, which works against claims of a sharp break from the Judean “Jesus movements.” Paul himself says, “Whether then it is I or they, so we preach, and so you believed” (1 Corinthians 15:11).
+
+## 一位犹太人保罗 | Paul the Jew
+
+保罗说：“我第八天受割礼；我是以色列族、便雅悯支派的人，是希伯来人所生的希伯来人。就律法说，我是法利赛人”（腓 3:5）。他为自己的同胞忧愁，说“那儿子的名分、荣耀、诸约、律法、礼仪、应许都是他们的”（罗 9:4）。维基百科说，越来越多的学者把保罗看作“一位根本上是犹太人的人物”，和耶路撒冷的门徒一脉相承。<br>
+Paul says he was “circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; concerning the law, a Pharisee” (Philippians 3:5). He grieved for his people, “whose is the adoption, the glory, the covenants, the giving of the law, the service, and the promises” (Romans 9:4). Wikipedia reports increasing acceptance of Paul as “a fundamentally Jewish figure,” in line with the Jerusalem disciples.
+
+## 小结 | Summary
+
+保罗对基督教的影响很大，这一点没有人否认。可是从他的书信看，他传的主要内容（基督的死、埋葬、复活和显现）是他从更早的信徒那里领受的，耶路撒冷的使徒也承认他。各大基督教传统都认为保罗的书信是对福音的正当解释。读者可以自己读保罗的书信和福音书，比较看看。<br>
+No one denies that Paul's influence on Christianity was great. But his letters show that what he preached at the centre (Christ's death, burial, resurrection, and appearances) he received from earlier believers, and the Jerusalem apostles accepted him. The major Christian traditions hold Paul's writings to be a legitimate interpretation of the gospel. Readers can read Paul's letters and the Gospels for themselves and compare.
+
+“耶稣是神，是后来才有的说法吗？”一课讨论早期信徒怎样敬拜耶稣，“保罗：从逼迫教会的人到使徒”一课讲保罗的生平。<br>
+The lesson on whether Jesus' divinity was a later idea discusses how early believers worshipped Jesus, and the lesson on Paul tells his life story.
