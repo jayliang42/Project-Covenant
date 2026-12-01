@@ -1484,10 +1484,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '接着想 · 耶稣自己说他是谁？', en: "Thinking further · Who did Jesus say he was?" } },
   ],
   'deeper/141-reading-genealogies': [
-    { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '接着读 · 怎样读诗篇和智慧书', en: "Next · How to read the Psalms and the wisdom books" } },
     { id: 'deeper/140-the-seed-thread', reason: { zh: '相关一课 · 后裔主线：从“女人的后裔”到“一粒麦子”', en: "Related lesson · The offspring thread: from “her offspring” to “a grain of wheat”" } },
     { id: 'curious/38-ruth', reason: { zh: '入门 · 路得：外族寡妇和大卫的家谱', en: "First look · Ruth: a foreign widow in David's family tree" } },
     { id: 'deeper/71-guide-matthew', reason: { zh: '读深一点 · 逐卷导读：马太福音', en: "Going deeper · Book guide: Matthew" } },
+    { id: 'deeper/175-numbers-in-the-bible', reason: { zh: '接着读 · 圣经里的数字：七、十二、四十和六百六十六', en: "Next · Numbers in the Bible: seven, twelve, forty, and six hundred sixty-six" } },
   ],
   'curious/57-hosea': [
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve" } },
@@ -2123,6 +2123,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/52-guide-ephesians', reason: { zh: '读深一点 · 逐卷导读：以弗所书', en: "Going deeper · Book guide: Ephesians" } },
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
     { id: 'new/67-fortune-and-luck', reason: { zh: '相关一课 · 算命、风水和运气：信徒怎样看', en: "Related lesson · Fortune-telling, feng shui, and luck: how believers see them" } },
+  ],
+  'deeper/175-numbers-in-the-bible': [
+    { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '接着读 · 怎样读诗篇和智慧书', en: "Next · How to read the Psalms and the wisdom books" } },
+    { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: "Going deeper · How to read Revelation" } },
+    { id: 'deeper/30-the-return-of-christ', reason: { zh: '相关一课 · 基督再来和“千禧年”：几种末世观', en: "Related lesson · The return of Christ and the “millennium”: views of the end" } },
+    { id: 'deeper/116-weights-and-measures', reason: { zh: '背景 · 圣经里的长度和容量：肘、里和伊法', en: "Background · Measures in the Bible: cubits, stadia, and ephahs" } },
   ],
 };
 
