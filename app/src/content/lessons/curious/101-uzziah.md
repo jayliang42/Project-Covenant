@@ -6,7 +6,7 @@ summary:
   zh: "乌西雅十六岁作犹大王，作王五十二年。他寻求神的时候，神使他亨通：打仗得胜、修城筑楼、名声远扬。可是“他既强盛，就心高气傲”，闯进圣殿要自己烧香，被祭司阻挡，额上发出大痲疯，一直到死。以赛亚说：“当乌西雅王崩的那年，我见主坐在高高的宝座上。”本课读历代志下 26 章，看成功怎样成为试探。"
   en: "Uzziah became king of Judah at sixteen and reigned fifty-two years. While he sought God, God made him prosper: victories in battle, towers and fortifications, and a far-reaching name. Yet “when he was strong, his heart was lifted up.” He pushed into the temple to burn incense himself, was confronted by the priests, and was struck with leprosy until his death. Isaiah wrote, “In the year that king Uzziah died, I saw the Lord sitting on a throne.” This lesson reads 2 Chronicles 26 and sees how success can become a temptation."
 unit: big-story
-order: 32
+order: 33
 minutes: 6
 status: published
 review: checked

@@ -1156,7 +1156,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/38-ruth': [
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
     { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
-    { id: 'curious/41-samuel-and-saul', reason: { zh: '接着读 · 撒母耳和扫罗：以色列要一个王', en: "Next · Samuel and Saul: Israel asks for a king" } },
+    { id: 'curious/105-eli', reason: { zh: '接着读 · 以利：教导撒母耳听神声音的老祭司', en: "Next · Eli: the old priest who taught Samuel to listen" } },
   ],
   'seeking/31-what-is-life-for': [
     { id: 'deeper/103-the-image-thread', reason: { zh: '读深一点 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Going deeper · The image thread" } },
@@ -1213,6 +1213,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/41-samuel-and-saul': [
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
     { id: 'curious/72-david-and-jonathan', reason: { zh: '接着读 · 大卫和约拿单：立约的友谊', en: "Next · David and Jonathan: a covenant friendship" } },
+    { id: 'curious/105-eli', reason: { zh: '背景 · 以利：教导撒母耳听神声音的老祭司', en: "Background · Eli: the old priest who taught Samuel to listen" } },
   ],
   'curious/42-solomon': [
     { id: 'deeper/111-the-wisdom-thread', reason: { zh: '读深一点 · 智慧主线：从“敬畏耶和华”到“基督是神的智慧”', en: "Going deeper · The wisdom thread" } },
@@ -2455,6 +2456,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/45-did-early-christians-worship-jesus', reason: { zh: '背景 · 耶稣是神，是后来才有的说法吗？', en: "Background · Was Jesus' divinity a later idea?" } },
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '接着想 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Thinking further · Did Jesus really rise? How historians look at the evidence" } },
     { id: 'curious/24-paul', reason: { zh: '相关一课 · 保罗：从逼迫教会的人到使徒', en: "Related lesson · Paul: from persecutor of the church to apostle" } },
+  ],
+  'curious/105-eli': [
+    { id: 'curious/41-samuel-and-saul', reason: { zh: '接着读 · 撒母耳和扫罗：以色列要一个王', en: "Next · Samuel and Saul: Israel asks for a king" } },
+    { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
+    { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
   ],
 };
 
