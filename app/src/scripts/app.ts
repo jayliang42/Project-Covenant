@@ -951,6 +951,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？', en: "Going deeper · What did the cross accomplish?" } },
     { id: 'deeper/74-guide-leviticus', reason: { zh: '相关一课 · 逐卷导读：利未记', en: "Related lesson · Book guide: Leviticus" } },
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '接着读 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Next · The shepherd thread" } },
+    { id: 'deeper/202-the-blood-thread', reason: { zh: '相关一课 · 血的主线：从亚伯的血到“说的比亚伯的血更美”', en: "Related lesson · The blood thread: from Abel's blood to blood that “speaks better than that of Abel”" } },
   ],
   'deeper/100-the-shepherd-thread': [
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '接着读 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Next · The lamb thread" } },
@@ -2536,6 +2537,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '背景 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Background · Creation and new creation: from Eden to the New Jerusalem" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'deeper/202-the-blood-thread', reason: { zh: '接着读 · 血的主线：从亚伯的血到“说的比亚伯的血更美”', en: "Next · The blood thread: from Abel's blood to blood that “speaks better than that of Abel”" } },
+  ],
+  'deeper/202-the-blood-thread': [
+    { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
+    { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
+    { id: 'new/71-preparing-for-communion', reason: { zh: '动手做 · 领圣餐以前：怎样预备自己', en: "Try it · Before communion: how to prepare yourself" } },
   ],
 };
 
