@@ -1299,7 +1299,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'deeper/41-women-in-ministry', reason: { zh: '读深一点 · 女性在教会中的服事：几种看法', en: "Going deeper · Women in church ministry: several views" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
-    { id: 'curious/58-paul-to-rome', reason: { zh: '接着读 · 保罗到罗马：风暴、船难和一个敞开的结尾', en: "Next · Paul to Rome: storm, shipwreck, and an open ending" } },
+    { id: 'curious/102-pauls-co-workers', reason: { zh: '接着读 · 保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马', en: "Next · Paul's co-workers: Epaphroditus, Epaphras, Onesiphorus, Mark, and Demas" } },
   ],
   'curious/46-jeremiah': [
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '读深一点 · 逐卷导读：耶利米书', en: "Going deeper · Book guide: Jeremiah" } },
@@ -1441,6 +1441,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '接着读 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Next · The Jerusalem council: must Gentiles keep the law first?" } },
+    { id: 'curious/102-pauls-co-workers', reason: { zh: '相关一课 · 保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马', en: "Related lesson · Paul's co-workers: Epaphroditus, Epaphras, Onesiphorus, Mark, and Demas" } },
   ],
   'deeper/137-adoption': [
     { id: 'deeper/121-providence', reason: { zh: '接着读 · 神的护理：神怎样托住并引导万事', en: "Next · Providence: how God upholds and guides all things" } },
@@ -2373,6 +2374,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/183-hudson-taylor', reason: { zh: '接着读 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Next · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '相关一课 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Related lesson · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
+  ],
+  'curious/102-pauls-co-workers': [
+    { id: 'curious/58-paul-to-rome', reason: { zh: '接着读 · 保罗到罗马：风暴、船难和一个敞开的结尾', en: "Next · Paul to Rome: storm, shipwreck, and an open ending" } },
+    { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
+    { id: 'curious/45-early-believers', reason: { zh: '背景 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Background · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
   ],
 };
 

@@ -6,7 +6,7 @@ summary:
   zh: "写完七封信以后，约翰看见“天上有门开了”，有一个宝座，四周的活物昼夜不住地说“圣哉！圣哉！圣哉！”坐宝座的手中有一卷用七印封严的书卷，没有人配展开它。约翰大哭。长老说：“不要哭！看哪，犹大支派中的狮子……”约翰转过来，看见的却是一只“像是被杀过的”羔羊。本课读启示录 4–5 章这幅天上敬拜的图画。"
   en: "After the seven letters, John saw “a door opened in heaven,” a throne, and living creatures saying day and night, “Holy, holy, holy.” The one on the throne held a scroll sealed with seven seals, and no one was worthy to open it. John wept. An elder said, “Don't weep. Behold, the Lion who is of the tribe of Judah ...” John turned and saw a Lamb, standing “as though it had been slain.” This lesson reads the picture of heavenly worship in Revelation 4–5."
 unit: story-end
-order: 15
+order: 16
 minutes: 7
 status: published
 review: checked
