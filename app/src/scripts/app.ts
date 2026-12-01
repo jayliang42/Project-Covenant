@@ -616,7 +616,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告', en: "Try it · How to pray" } },
     { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
-    { id: 'new/63-when-you-feel-down', reason: { zh: '接着读 · 心情低落的时候', en: "Next · When you feel low" } },
+    { id: 'new/80-courage', reason: { zh: '接着读 · 害怕的时候：“当刚强壮胆”', en: "Next · When you are afraid: “Be strong and courageous”" } },
   ],
   'deeper/55-dead-sea-scrolls': [
     { id: 'seeking/05-manuscripts', reason: { zh: '背景 · 抄本是怎样保存下来的', en: "Background · How the manuscripts survived" } },
@@ -2077,6 +2077,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/53-phones-and-screens', reason: { zh: '相关一课 · 手机和网络：在屏幕前跟随耶稣', en: "Related lesson · Phones and the internet: following Jesus in front of a screen" } },
     { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
+  ],
+  'new/80-courage': [
+    { id: 'new/63-when-you-feel-down', reason: { zh: '接着读 · 心情低落的时候', en: "Next · When you feel low" } },
+    { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
+    { id: 'curious/33-esther', reason: { zh: '入门 · 以斯帖：没有提到神名字的书', en: "First look · Esther: the book that never names God" } },
+    { id: 'curious/26-the-promised-land', reason: { zh: '背景 · 进入应许之地：约书亚、士师和路得', en: "Background · Into the promised land: Joshua, the judges, and Ruth" } },
   ],
 };
 
