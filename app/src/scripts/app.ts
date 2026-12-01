@@ -1598,6 +1598,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
+    { id: 'deeper/171-descended-to-the-dead', reason: { zh: '接着读 · “降在阴间”：使徒信经里一句有争议的话', en: "Next · “He descended to the dead”: a disputed line in the Apostles' Creed" } },
   ],
   'new/61-dating': [
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '接着读 · 婚姻、家庭和单身', en: "Next · Marriage, family, and singleness" } },
@@ -2057,6 +2058,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/02-learning-to-pray', reason: { zh: '背景 · 怎样祷告：从耶稣教的主祷文开始', en: "Background · How to pray, starting with the Lord's Prayer" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '相关一课 · 用诗篇祷告', en: "Related lesson · Praying the Psalms" } },
     { id: 'deeper/123-the-desert-fathers', reason: { zh: '读深一点 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Going deeper · The Desert Fathers: Antony, Pachomius, and the beginnings of monastic life" } },
+  ],
+  'deeper/171-descended-to-the-dead': [
+    { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Background · The early church and the creeds: how the church put “who Jesus is” into words" } },
+    { id: 'deeper/148-the-burial-of-jesus', reason: { zh: '相关一课 · 耶稣的埋葬：第一世纪的殡葬背景', en: "Related lesson · The burial of Jesus: first-century burial background" } },
+    { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
+    { id: 'curious/13-the-empty-tomb', reason: { zh: '入门 · 第三天的早晨：耶稣复活了', en: "First look · The morning of the third day: Jesus is risen" } },
   ],
 };
 
