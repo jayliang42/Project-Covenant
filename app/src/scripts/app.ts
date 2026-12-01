@@ -1036,6 +1036,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/116-weights-and-measures': [
     { id: 'deeper/114-coins-in-the-new-testament', reason: { zh: '相关一课 · 新约里的钱：一钱银子、他连得和寡妇的两个小钱', en: "Related lesson · Money in the New Testament" } },
     { id: 'deeper/105-the-land-of-the-bible', reason: { zh: '相关一课 · 圣经的地理：山地、谷地、湖和沙漠', en: "Related lesson · The geography of the Bible" } },
+    { id: 'deeper/124-the-farming-year', reason: { zh: '接着读 · 农夫的一年：圣经里的耕种和收割', en: "Next · The farmer's year: sowing and harvest in the Bible" } },
   ],
   'deeper/117-the-names-of-god': [
     { id: 'deeper/54-the-attributes-of-god', reason: { zh: '背景 · 神是怎样的神：神的属性和几场争论', en: "Background · What is God like?" } },
@@ -1088,6 +1089,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/38-ruth': [
     { id: 'curious/21-david-and-the-psalms', reason: { zh: '接着读 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Next · David and the Psalms: a shepherd, a king, and his songs" } },
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
+    { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
   ],
   'seeking/31-what-is-life-for': [
     { id: 'deeper/103-the-image-thread', reason: { zh: '读深一点 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Going deeper · The image thread" } },
@@ -1121,6 +1123,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/31-what-is-life-for', reason: { zh: '接着想 · 人活着是为了什么？', en: "Thinking further · What is life for?" } },
     { id: 'seeking/27-can-miracles-happen', reason: { zh: '相关问题 · 现代人还能相信神迹吗？', en: "Related question · Can a modern person believe in miracles?" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+  ],
+  'deeper/124-the-farming-year': [
+    { id: 'curious/22-feasts-of-israel', reason: { zh: '相关一课 · 圣经里的节期：以色列人一年怎样过', en: "Related lesson · The feasts of the Bible: Israel's year" } },
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '相关一课 · 怎样读耶稣的比喻', en: "Related lesson · How to read Jesus' parables" } },
+    { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
   ],
 };
 
