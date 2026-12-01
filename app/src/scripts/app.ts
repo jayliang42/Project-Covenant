@@ -1847,10 +1847,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
   ],
   'new/69-praying-aloud': [
-    { id: 'new/54-silence-and-solitude', reason: { zh: '接着读 · 安静和独处：在神面前静下来', en: "Next · Silence and solitude: becoming still before God" } },
     { id: 'new/02-learning-to-pray', reason: { zh: '背景 · 怎样祷告：从耶稣教的主祷文开始', en: "Background · How to pray, starting with the Lord's Prayer" } },
     { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
     { id: 'deeper/58-leading-prayer-together', reason: { zh: '读深一点 · 怎样带领大家一起祷告', en: "Going deeper · How to lead a group in prayer" } },
+    { id: 'new/78-short-prayers', reason: { zh: '接着读 · 简短的祷告：“主啊，救我！”', en: "Next · Short prayers: “Lord, save me!”" } },
   ],
   'curious/73-jerusalem-council': [
     { id: 'curious/66-timothy', reason: { zh: '接着读 · 提摩太：年轻的同工', en: "Next · Timothy: a young co-worker" } },
@@ -2051,6 +2051,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '入门 · 金钱和奉献', en: "First look · Money and giving" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '相关一课 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Related lesson · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关一课 · 成功神学：信心会带来健康和财富吗？', en: "Related lesson · The prosperity gospel: does faith bring health and wealth?" } },
+  ],
+  'new/78-short-prayers': [
+    { id: 'new/54-silence-and-solitude', reason: { zh: '接着读 · 安静和独处：在神面前静下来', en: "Next · Silence and solitude: becoming still before God" } },
+    { id: 'new/02-learning-to-pray', reason: { zh: '背景 · 怎样祷告：从耶稣教的主祷文开始', en: "Background · How to pray, starting with the Lord's Prayer" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '相关一课 · 用诗篇祷告', en: "Related lesson · Praying the Psalms" } },
+    { id: 'deeper/123-the-desert-fathers', reason: { zh: '读深一点 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Going deeper · The Desert Fathers: Antony, Pachomius, and the beginnings of monastic life" } },
   ],
 };
 
