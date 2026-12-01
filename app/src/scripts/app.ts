@@ -2141,10 +2141,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: "Going deeper · How to read the prophets" } },
   ],
   'curious/85-parables-of-prayer': [
-    { id: 'curious/83-matthew-25', reason: { zh: '接着读 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Next · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告：从耶稣教的主祷文开始', en: "Try it · How to pray, starting with the Lord's Prayer" } },
     { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
+    { id: 'curious/96-two-rich-men', reason: { zh: '接着读 · 耶稣讲的两个财主：无知的财主、财主和拉撒路', en: "Next · Two rich men in Jesus' parables: the rich fool, and the rich man and Lazarus" } },
   ],
   'deeper/176-the-sea-thread': [
     { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
@@ -2261,6 +2261,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/73-jerusalem-council', reason: { zh: '读深一点 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Going deeper · The Jerusalem council: must Gentiles keep the law first?" } },
     { id: 'seeking/50-praying-before-believing', reason: { zh: '相关问题 · 还没信，可以祷告吗？', en: "Related question · Can I pray before I believe?" } },
     { id: 'curious/94-outsiders-faith', reason: { zh: '相关一课 · 两个外族人的信心：百夫长和迦南妇人', en: "Related lesson · The faith of two outsiders: the centurion and the Canaanite woman" } },
+  ],
+  'curious/96-two-rich-men': [
+    { id: 'curious/83-matthew-25', reason: { zh: '接着读 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Next · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
+    { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
+    { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
+    { id: 'seeking/16-hell-and-judgment', reason: { zh: '相关问题 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Related question · Hell and judgment: how could a loving God condemn anyone?" } },
   ],
 };
 
