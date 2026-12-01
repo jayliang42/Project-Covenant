@@ -237,6 +237,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '相关一课 · 旧约怎样指向基督', en: 'Related lesson · How the Old Testament points to Christ' } },
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '接着读 · 逐卷导读：耶利米书', en: "Next · Book guide: Jeremiah" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '接着读 · 逐卷导读：十二小先知书', en: "Next · Book guide: the Twelve" } },
+    { id: 'deeper/217-isaiah-40', reason: { zh: '动手做 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Try it · Reading Isaiah 40: comfort, comfort my people" } },
   ],
   'deeper/09-reading-the-letters': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的城市', en: 'Background · The cities behind Paul’s letters' } },
@@ -2679,6 +2680,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
     { id: 'new/86-pauls-prayers', reason: { zh: '相关一课 · 跟着保罗为人祷告：书信里的几段祷告', en: "Related lesson · Praying with Paul: the prayers in his letters" } },
     { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
+  ],
+  'deeper/217-isaiah-40': [
+    { id: 'deeper/38-reading-the-gospels', reason: { zh: '接着读 · 怎样读四福音', en: "Next · How to read the four Gospels" } },
+    { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
+    { id: 'curious/37-john-the-baptist', reason: { zh: '相关一课 · 施洗约翰：为耶稣预备道路的人', en: "Related lesson · John the Baptist: the one who prepared the way for Jesus" } },
+    { id: 'new/65-waiting-on-god', reason: { zh: '动手做 · 等候神：还没有答案的时候', en: "Try it · Waiting on God: when the answer has not come" } },
   ],
 };
 
