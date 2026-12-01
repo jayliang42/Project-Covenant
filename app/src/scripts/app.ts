@@ -389,7 +389,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/16-hell-and-judgment': [
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么', en: "Going deeper · What the cross accomplished" } },
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '相关一课 · 新天新地', en: "Related lesson · The new heaven and new earth" } },
-    { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '接着想 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Thinking further · What is the “unforgivable sin”? Could I have committed it?" } },
+    { id: 'seeking/44-those-who-never-heard', reason: { zh: '接着想 · 从来没有听过福音的人会怎样？', en: "Thinking further · What about people who never heard the gospel?" } },
   ],
   'seeking/17-does-prayer-work': [
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 学习祷告', en: "Try it · Learning to pray" } },
@@ -771,6 +771,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · The church in China, 1807–1949" } },
     { id: 'new/32-the-church-year', reason: { zh: '相关一课 · 教会年历', en: "Related lesson · The church year" } },
+    { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
   ],
   'deeper/75-the-person-of-christ': [
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经', en: "Background · The early church and the creeds" } },
@@ -1652,6 +1653,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/39-jacob', reason: { zh: '接着读 · 雅各：抓住脚跟的人，后来叫以色列', en: "Next · Jacob: the heel-grabber who became Israel" } },
     { id: 'new/19-making-decisions', reason: { zh: '相关一课 · 怎样做决定：寻求神的带领', en: "Related lesson · Making decisions: seeking God's leading" } },
     { id: 'deeper/21-guide-genesis', reason: { zh: '读深一点 · 逐卷导读：创世记', en: "Going deeper · Book guide: Genesis" } },
+  ],
+  'seeking/44-those-who-never-heard': [
+    { id: 'seeking/16-hell-and-judgment', reason: { zh: '背景 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Background · Hell and judgment: how could a loving God condemn anyone?" } },
+    { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Related lesson · Qingming, New Year, and ancestral rites: how believers honour their ancestors" } },
+    { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '接着想 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Thinking further · What is the “unforgivable sin”? Could I have committed it?" } },
+    { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
+    { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
   ],
 };
 

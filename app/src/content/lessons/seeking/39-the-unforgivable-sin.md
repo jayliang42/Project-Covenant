@@ -6,7 +6,7 @@ summary:
   zh: "耶稣说“凡亵渎圣灵的，却永不得赦免”。有些人读到这句话非常害怕，担心自己已经犯了。本课看耶稣是在什么情况下说这句话的，介绍教会历史上几种主要的理解，也看圣经怎样一再应许赦免那些来到神面前的人。"
   en: "Jesus said that “whoever may blaspheme against the Holy Spirit never has forgiveness.” Some people are terrified by this and fear they have already done it. This lesson looks at the setting in which Jesus said it, introduces the main understandings in church history, and sees how Scripture repeatedly promises forgiveness to those who come to God."
 unit: hard-questions
-order: 7
+order: 8
 minutes: 7
 status: published
 review: checked

@@ -1,0 +1,86 @@
+---
+title:
+  zh: "从来没有听过福音的人会怎样？"
+  en: "What about people who never heard the gospel?"
+summary:
+  zh: "很多人第一次听福音，就会问：我的祖先没有听过耶稣，他们会怎样？那些生活在偏远地方、一辈子没有机会听的人呢？圣经说“除他以外，别无拯救”，也说“审判全地的主岂不行公义吗？”本课看圣经说了什么，介绍基督徒历史上的几种看法，也说明哪些地方圣经没有讲清楚。"
+  en: "Many people who first hear the gospel ask: my ancestors never heard of Jesus, so what happens to them? And what about people in remote places who never had a chance to hear? Scripture says, “There is salvation in no one else,” and also asks, “Shouldn't the Judge of all the earth do right?” This lesson looks at what the Bible says, introduces several views Christians have held, and notes where Scripture is not explicit."
+unit: hard-questions
+order: 7
+minutes: 8
+status: published
+review: checked
+art: unfolded-map
+scripture:
+  - ref: 创世记 18:25
+    refEn: Genesis 18:25
+    text:
+      zh: "将义人与恶人同杀，将义人与恶人一样看待，这断不是你所行的。审判全地的主岂不行公义吗？”"
+      en: "May it be far from you to do things like that, to kill the righteous with the wicked, so that the righteous should be like the wicked. May that be far from you. Shouldn’t the Judge of all the earth do right?”"
+  - ref: 使徒行传 17:26-27
+    refEn: Acts 17:26-27
+    text:
+      zh: "他从一本（本：有古卷是血脉）造出万族的人，住在全地上，并且预先定准他们的年限和所住的疆界，要叫他们寻求神，或者可以揣摩而得，其实他离我们各人不远；"
+      en: "He made from one blood every nation of men to dwell on all the surface of the earth, having determined appointed seasons, and the boundaries of their dwellings, that they should seek the Lord, if perhaps they might reach out for him and find him, though he is not far from each one of us."
+reflect:
+  - { zh: "这个问题对你来说是一个想法上的问题，还是和你认识、想念的人有关？", en: "Is this question an idea for you, or is it tied to people you know and miss?" }
+  - { zh: "“审判全地的主岂不行公义吗？”这句话怎样帮助你面对没有答案的部分？", en: "How does “Shouldn't the Judge of all the earth do right?” help you face the parts without an answer?" }
+check:
+  - q: { zh: "保罗在罗马书 1 章说，人可以借着什么晓得神的永能和神性？", en: "In Romans 1, through what does Paul say people can perceive God's power and divinity?" }
+    options:
+      - { zh: "借着神所造之物", en: "Through the things God has made" }
+      - { zh: "只能借着读圣经", en: "Only by reading the Bible" }
+      - { zh: "人完全无法知道", en: "People cannot know at all" }
+    answer: 0
+    explain: { zh: "见罗马书 1:20。", en: "See Romans 1:20." }
+  - q: { zh: "保罗说“没有传道的，怎能听见呢？”他接着讲的是什么？", en: "Paul asks, “How will they hear without a preacher?” What is he talking about?" }
+    options:
+      - { zh: "传福音的必要", en: "The need for the gospel to be preached" }
+      - { zh: "人不需要听福音", en: "That people do not need to hear the gospel" }
+      - { zh: "只有犹太人可以听", en: "That only Jews may hear" }
+    answer: 0
+    explain: { zh: "见罗马书 10:14-15。", en: "See Romans 10:14-15." }
+sources:
+  - label: { zh: "没有听过福音之人的命运（维基百科）", en: "Fate of the unlearned (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Fate_of_the_unlearned"
+  - label: { zh: "梵二《教会宪章》第 16 节", en: "Second Vatican Council, Lumen Gentium 16" }
+    url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html"
+---
+
+## 一个很自然的问题 | A natural question
+
+很多中国人第一次听福音，就会想到自己的祖父母和更早的祖先。他们没有机会听过耶稣。这个问题常常带着感情，因为问的是自己爱的人。如果你也在想念离世的家人，可以慢慢读这一课，也可以和信任的人谈一谈。<br>
+Many Chinese people who first hear the gospel think of their grandparents and earlier ancestors. They never had a chance to hear of Jesus. The question often carries feeling, because it is about people we love. If you are missing family members who have died, you can read this lesson slowly, and you may want to talk it over with someone you trust.
+
+## 圣经说了什么 | What Scripture says
+
+圣经说，得救只有借着耶稣。“除他以外，别无拯救；因为在天下人间，没有赐下别的名，我们可以靠着得救”（徒 4:12）。耶稣说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去”（约 14:6）。<br>
+Scripture says salvation comes only through Jesus. “There is salvation in no one else, for there is no other name under heaven that is given among men, by which we must be saved!” (Acts 4:12). Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6).
+
+圣经也说，神向所有人显明了自己。“自从造天地以来，神的永能和神性是明明可知的，虽是眼不能见，但借着所造之物就可以晓得”（罗 1:20）。神“为自己未尝不显出证据来，就如常施恩惠，从天降雨，赏赐丰年”（徒 14:17）。没有律法的人也有“是非之心”（罗 2:14-15）。<br>
+Scripture also says God has made himself known to all. “For the invisible things of him since the creation of the world are clearly seen, being perceived through the things that are made, even his everlasting power and divinity” (Romans 1:20). God “didn't leave himself without witness, in that he did good and gave you rains from the sky and fruitful seasons” (Acts 14:17). Those without the law still have a conscience (Romans 2:14-15).
+
+圣经还说，神公义，也不偏待人。亚伯拉罕问：“审判全地的主岂不行公义吗？”（创 18:25）。彼得说：“神是不偏待人。原来，各国中那敬畏主、行义的人都为主所悦纳”（徒 10:34-35）。耶稣说，知道主人意思的和不知道的，受的责罚不同（路 12:47-48）。<br>
+Scripture says too that God is just and shows no favouritism. Abraham asked, “Shouldn't the Judge of all the earth do right?” (Genesis 18:25). Peter said, “God doesn't show favoritism; but in every nation he who fears him and works righteousness is acceptable to him” (Acts 10:34-35). Jesus said that the servant who knew his master's will and the one who did not are judged differently (Luke 12:47-48).
+
+## 几种看法 | Several views
+
+基督徒都相信得救是借着耶稣，可是对于没有听过的人，看法不一样。<br>
+Christians agree that salvation is through Jesus, but they differ about those who never heard.
+
+- **需要在今生听见并相信**：奥古斯丁认为，没有听过福音的人不能得救。<br>
+  **One must hear and believe in this life**: Augustine held that those who never heard the gospel cannot be saved.
+- **借着基督得救，却不一定明确知道他**：有些神学家认为，一些没有听过的人可能凭着对神有限的认识回应神，仍然是因基督的工作得救。天主教梵二会议说，那些“非因自己的过错”而不认识福音、却真诚寻求神的人，也能得救。<br>
+  **Saved through Christ without explicitly knowing him**: some theologians hold that some who never heard may respond to God with the knowledge they have and still be saved because of Christ's work. The Second Vatican Council said that those who “through no fault of their own do not know the Gospel” but “sincerely seek God” can attain salvation.
+- **死后还有机会听**：早期教会的一些作者认为，基督曾向死人传福音，他们引用彼得前书 3:19 和 4:6。这两处经文怎样解释，学者们意见不同。<br>
+  **A chance to hear after death**: some early church writers held that Christ preached to the dead, citing 1 Peter 3:19 and 4:6. Scholars disagree on how to read these passages.
+- **把不知道的交给神**：有的基督徒在这个问题上不下结论，把它交给神的公义和怜悯。例如有的教会在葬礼祷文中，把不知道结局的人交托给神，相信神会行公义。“隐秘的事是属耶和华我们神的；惟有明显的事是永远属我们和我们子孙的”（申 29:29）。<br>
+  **Leaving the unknown with God**: some Christians draw no firm conclusion on this question and leave it with God's justice and mercy. Some churches, for example, commend the dead whose end they do not know to God in funeral prayers, trusting that God will do right. “The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever” (Deuteronomy 29:29).
+
+## 我们清楚知道的 | What we do know
+
+我们不知道每一个人的结局，可是我们知道神是怎样的神。“神爱世人，甚至将他的独生子赐给他们”（约 3:16）。神造万族的人，“要叫他们寻求神……其实他离我们各人不远”（徒 17:26-27）。将来在宝座前，有“从各国、各族、各民、各方来的”人（启 7:9）。<br>
+We cannot know every person's end. We do know what kind of God God is. “For God so loved the world, that he gave his one and only Son” (John 3:16). God made every nation “that they should seek the Lord ... though he is not far from each one of us” (Acts 17:26-27). Before the throne there will be people “out of every nation and of all tribes, peoples, and languages” (Revelation 7:9).
+
+这个问题也带出一个责任。保罗问：“没有传道的，怎能听见呢？”（罗 10:14）。对已经听见的人来说，问题也包括：我自己怎样回应？我可以怎样把福音告诉还没有听过的人？“清明、春节和祭祖：信徒怎样尊敬祖先”一课和“地狱和审判：慈爱的神怎么会定人的罪？”一课讨论相关的问题。<br>
+The question also brings a responsibility. Paul asks, “How will they hear without a preacher?” (Romans 10:14). For those who have heard, the question includes: How will I respond? How can I share the gospel with those who have not heard? The lessons on honouring ancestors and on hell and judgment discuss related questions.
