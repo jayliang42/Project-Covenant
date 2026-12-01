@@ -130,7 +130,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: 'Going deeper · How to read the prophets' } },
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '读深一点 · 大卫的子孙和神的国', en: 'Going deeper · David’s son and the kingdom of God' } },
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
-    { id: 'curious/101-uzziah', reason: { zh: '接着读 · 乌西雅：强盛以后心高气傲的王', en: "Next · Uzziah: the king whose heart was lifted up when he grew strong" } },
+    { id: 'curious/108-joash', reason: { zh: '接着读 · 约阿施：在圣殿里长大的王', en: "Next · Joash: the king who grew up in the temple" } },
   ],
   'curious/12-why-the-cross': [
     { id: 'seeking/11-what-is-sin', reason: { zh: '相关问题 · 圣经说的罪是什么', en: 'Related question · What the Bible means by sin' } },
@@ -939,6 +939,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '接着读 · 逐卷导读：以斯拉记和尼希米记', en: "Next · Book guide: Ezra and Nehemiah" } },
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread" } },
     { id: 'curious/100-manasseh', reason: { zh: '相关一课 · 玛拿西：最坏的王也能悔改吗？', en: "Related lesson · Manasseh: can even the worst king repent?" } },
+    { id: 'curious/108-joash', reason: { zh: '相关一课 · 约阿施：在圣殿里长大的王', en: "Related lesson · Joash: the king who grew up in the temple" } },
   ],
   'deeper/99-the-lamb-thread': [
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '背景 · 出埃及：贯穿全本圣经的救赎图画', en: "Background · The exodus: a picture of redemption" } },
@@ -2480,6 +2481,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/42-solomon', reason: { zh: '接着读 · 所罗门：智慧的王和他偏离的心', en: "Next · Solomon: the wise king and his wandering heart" } },
     { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
+  ],
+  'curious/108-joash': [
+    { id: 'curious/101-uzziah', reason: { zh: '接着读 · 乌西雅：强盛以后心高气傲的王', en: "Next · Uzziah: the king whose heart was lifted up when he grew strong" } },
+    { id: 'curious/105-eli', reason: { zh: '相关一课 · 以利：教导撒母耳听神声音的老祭司', en: "Related lesson · Eli: the old priest who taught Samuel to listen" } },
+    { id: 'new/88-generations-in-church', reason: { zh: '相关一课 · 教会是一个大家庭：老年人和年轻人一起', en: "Related lesson · The church as a family: old and young together" } },
   ],
 };
 
