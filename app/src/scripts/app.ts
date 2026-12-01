@@ -698,6 +698,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '读深一点 · 三大传统怎样看教会的权柄', en: "Going deeper · How the traditions see church authority" } },
     { id: 'deeper/73-guide-1-peter', reason: { zh: '读深一点 · 逐卷导读：彼得前书', en: "Going deeper · Book guide: 1 Peter" } },
     { id: 'curious/36-the-twelve', reason: { zh: '背景 · 十二使徒：耶稣选了什么样的人', en: "Background · The twelve apostles: the kind of people Jesus chose" } },
+    { id: 'curious/95-peter-and-cornelius', reason: { zh: '接着读 · 彼得和哥尼流：神不偏待人', en: "Next · Peter and Cornelius: God shows no favouritism" } },
   ],
   'deeper/67-guide-1-corinthians': [
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗', en: "Related question · Did Jesus really rise?" } },
@@ -2254,6 +2255,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/179-jerome', reason: { zh: '相关一课 · 耶柔米：把圣经译成拉丁文的人', en: "Related lesson · Jerome: the man who translated the Bible into Latin" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '相关一课 · 近代宣教运动：福音怎样传到世界各地', en: "Related lesson · The modern missionary movement: how the gospel reached the world" } },
+  ],
+  'curious/95-peter-and-cornelius': [
+    { id: 'curious/24-paul', reason: { zh: '接着读 · 保罗：从逼迫教会的人到使徒', en: "Next · Paul: from persecutor of the church to apostle" } },
+    { id: 'curious/73-jerusalem-council', reason: { zh: '读深一点 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Going deeper · The Jerusalem council: must Gentiles keep the law first?" } },
+    { id: 'seeking/50-praying-before-believing', reason: { zh: '相关问题 · 还没信，可以祷告吗？', en: "Related question · Can I pray before I believe?" } },
+    { id: 'curious/94-outsiders-faith', reason: { zh: '相关一课 · 两个外族人的信心：百夫长和迦南妇人', en: "Related lesson · The faith of two outsiders: the centurion and the Canaanite woman" } },
   ],
 };
 

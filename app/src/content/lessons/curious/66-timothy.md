@@ -6,7 +6,7 @@ summary:
   zh: "提摩太在路司得长大，母亲是信主的犹太人，父亲是希腊人。他从小跟外祖母和母亲学圣经，后来跟着保罗到各地传福音，被保罗称为“亲爱、有忠心的儿子”。保罗写给他两封信，劝他不要因为年轻被人小看。本课读提摩太的故事，也看信仰怎样一代一代传下去。"
   en: "Timothy grew up in Lystra. His mother was a Jewish believer and his father a Greek. He learned the Scriptures from childhood from his grandmother and mother, later travelled with Paul to spread the gospel, and was called by Paul “my beloved and faithful child in the Lord.” Paul wrote him two letters, urging him not to let anyone despise his youth. This lesson reads Timothy's story and how faith passes from one generation to the next."
 unit: story-end
-order: 7
+order: 8
 minutes: 6
 status: published
 review: checked
