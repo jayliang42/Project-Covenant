@@ -6,7 +6,7 @@ summary:
   zh: "耶稣说：“什么誓都不可起……你们的话，是，就说是；不是，就说不是。”这是不是说基督徒不可以在法庭上宣誓？圣经怎样看许愿和承诺？本课看旧约和新约怎样讲誓言，介绍基督徒对起誓的不同做法，也谈在日常生活里怎样做一个说话算话的人。"
   en: "Jesus said, “don't swear at all ... But let your ‘Yes’ be ‘Yes’ and your ‘No’ be ‘No.’” Does this mean Christians may not take an oath in court? How does Scripture view vows and promises? This lesson looks at what the Old and New Testaments say about oaths, introduces different Christian practices regarding oaths, and considers how to be people who keep our word in daily life."
 unit: ethics
-order: 9
+order: 10
 minutes: 7
 status: published
 review: checked
