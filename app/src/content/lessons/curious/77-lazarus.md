@@ -6,7 +6,7 @@ summary:
   zh: "拉撒路病了，他的姐姐打发人去找耶稣，耶稣却又住了两天。等耶稣来到伯大尼，拉撒路已经死了四天。耶稣对马大说：“复活在我，生命也在我。”他看见马利亚哭，自己也哭了。然后他站在坟墓前大声说：“拉撒路出来！”本课读约翰福音 11 章，看耶稣怎样面对死亡和悲伤。"
   en: "Lazarus was ill, and his sisters sent word to Jesus, yet Jesus stayed two more days. By the time he reached Bethany, Lazarus had been dead four days. Jesus told Martha, “I am the resurrection and the life.” Seeing Mary weep, he wept too. Then he stood before the tomb and cried out, “Lazarus, come out!” This lesson reads John 11 and how Jesus faced death and grief."
 unit: jesus
-order: 11
+order: 12
 minutes: 7
 status: published
 review: checked

@@ -347,7 +347,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/16-the-birth-of-jesus': [
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '读深一点 · 信经怎样讲耶稣', en: "Going deeper · What the creed says about Jesus" } },
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史和考古能说明什么', en: "Checking the evidence · What history and archaeology can show" } },
-    { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
+    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '接着读 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Next · Joseph of Nazareth: a quiet, obedient, righteous man" } },
   ],
   'curious/17-miracles-of-jesus': [
     { id: 'seeking/08-science-and-faith', reason: { zh: '想查证 · 科学和信仰一定冲突吗', en: "Checking the evidence · Must science and faith conflict?" } },
@@ -2273,6 +2273,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Try it · How to read a little every day (observe, interpret, apply)" } },
     { id: 'new/78-short-prayers', reason: { zh: '相关一课 · 简短的祷告：“主啊，救我！”', en: "Related lesson · Short prayers: “Lord, save me!”" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+  ],
+  'curious/97-joseph-of-nazareth': [
+    { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
+    { id: 'curious/16-the-birth-of-jesus', reason: { zh: '背景 · 耶稣的降生：圣诞节在纪念什么？', en: "Background · The birth of Jesus: what does Christmas remember?" } },
+    { id: 'seeking/42-the-virgin-birth', reason: { zh: '相关问题 · 童女怀孕：圣经怎样说，学者怎样争论？', en: "Related question · The virgin birth: what Scripture says and what scholars debate" } },
+    { id: 'deeper/138-the-herods', reason: { zh: '背景 · 新约里的几个希律', en: "Background · The Herods of the New Testament" } },
   ],
 };
 
