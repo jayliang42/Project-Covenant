@@ -1883,7 +1883,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/97-guide-numbers', reason: { zh: '读深一点 · 逐卷导读：民数记', en: "Going deeper · Book guide: Numbers" } },
     { id: 'deeper/150-the-wilderness-thread', reason: { zh: '读深一点 · 旷野主线：试验、供应和相遇的地方', en: "Going deeper · The wilderness thread: a place of testing, provision, and meeting" } },
     { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
-    { id: 'curious/26-the-promised-land', reason: { zh: '接着读 · 进入应许之地：约书亚、士师和路得', en: "Next · Into the promised land: Joshua, the judges, and Ruth" } },
+    { id: 'curious/82-balaam', reason: { zh: '接着读 · 巴兰和他的驴：想咒诅，却说出了祝福', en: "Next · Balaam and his donkey: hired to curse, he spoke blessing" } },
   ],
   'curious/75-joel': [
     { id: 'curious/46-jeremiah', reason: { zh: '接着读 · 耶利米：流泪的先知和新约的应许', en: "Next · Jeremiah: the weeping prophet and the promise of a new covenant" } },
@@ -2020,6 +2020,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/06-when-i-fail', reason: { zh: '背景 · 信主以后又犯错了，怎么办？', en: "Background · What if I fail after coming to faith?" } },
     { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '入门 · 浪子的比喻：一位父亲和两个儿子', en: "First look · The parable of the lost son: a father and two sons" } },
+  ],
+  'curious/82-balaam': [
+    { id: 'curious/26-the-promised-land', reason: { zh: '接着读 · 进入应许之地：约书亚、士师和路得', en: "Next · Into the promised land: Joshua, the judges, and Ruth" } },
+    { id: 'deeper/97-guide-numbers', reason: { zh: '读深一点 · 逐卷导读：民数记', en: "Going deeper · Book guide: Numbers" } },
+    { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
+    { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '相关一课 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Related lesson · Angels, the devil, and spiritual warfare: what the Bible says" } },
   ],
 };
 

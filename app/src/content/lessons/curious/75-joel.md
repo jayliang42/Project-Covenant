@@ -6,7 +6,7 @@ summary:
   zh: "约珥书开头是一场可怕的蝗灾，田里的庄稼被吃光。先知呼召百姓：“你们要撕裂心肠，不撕裂衣服。”神应许把“那些年所吃的”补还给他们，还要“将我的灵浇灌凡有血气的”。五旬节那天，彼得说：“这正是先知约珥所说的。”本课读这卷短短的先知书。"
   en: "Joel opens with a terrible locust plague that strips the fields bare. The prophet calls the people: “Tear your heart, and not your garments.” God promises to restore “the years that the swarming locust has eaten,” and to “pour out my Spirit on all flesh.” On the day of Pentecost Peter said, “this is what has been spoken through the prophet Joel.” This lesson reads this short prophetic book."
 unit: big-story
-order: 32
+order: 33
 minutes: 6
 status: published
 review: checked
