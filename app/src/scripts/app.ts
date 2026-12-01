@@ -946,8 +946,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/104-augustine': [
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Background · Early Christians in the Roman Empire" } },
     { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '读深一点 · 人是什么：神的形象、堕落和原罪', en: "Going deeper · What is a human being?" } },
-    { id: 'deeper/32-east-and-west', reason: { zh: '接着读 · 东方和西方：1054 年的大分裂', en: "Next · East and West: the great schism of 1054" } },
     { id: 'deeper/123-the-desert-fathers', reason: { zh: '背景 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Background · The Desert Fathers" } },
+    { id: 'deeper/127-patrick', reason: { zh: '接着读 · 帕特里克：被掳的奴隶，回去向掳他的人传福音', en: "Next · Patrick: the captive slave who returned to preach to his captors" } },
   ],
   'deeper/105-the-land-of-the-bible': [
     { id: 'deeper/11-ancient-near-east', reason: { zh: '背景 · 旧约的世界：古代近东背景', en: "Background · The world of the Old Testament" } },
@@ -1170,6 +1170,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典：为什么得救不能靠自己挣？', en: "Thinking further · Grace: why salvation can't be earned" } },
     { id: 'seeking/03-does-god-exist', reason: { zh: '背景 · 有神吗？可以从哪里开始想这个问题', en: "Background · Does God exist? Where to start thinking about it" } },
     { id: 'seeking/11-what-is-sin', reason: { zh: '相关问题 · 圣经说的“罪”是什么意思？', en: "Related question · What does the Bible mean by “sin”?" } },
+  ],
+  'deeper/127-patrick': [
+    { id: 'deeper/32-east-and-west', reason: { zh: '接着读 · 东方和西方：1054 年的大分裂', en: "Next · East and West: the great schism of 1054" } },
+    { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '相关一课 · 近代宣教运动：福音怎样传到世界各地', en: "Related lesson · The modern missionary movement: how the gospel reached the world" } },
+    { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
   ],
 };
 
