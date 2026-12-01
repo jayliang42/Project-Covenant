@@ -362,6 +362,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/19-the-lost-son': [
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 为什么得救不能靠自己挣', en: "Thinking further · Why salvation can't be earned" } },
     { id: 'seeking/11-what-is-sin', reason: { zh: '接着想 · 圣经说的“罪”', en: "Thinking further · What the Bible means by sin" } },
+    { id: 'curious/83-matthew-25', reason: { zh: '接着读 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Next · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
   ],
   'curious/20-the-last-week': [
     { id: 'new/23-mark-3-jerusalem', reason: { zh: '动手做 · 读马可福音 11–13 章', en: "Try it · Read Mark 11–13" } },
@@ -2064,6 +2065,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/148-the-burial-of-jesus', reason: { zh: '相关一课 · 耶稣的埋葬：第一世纪的殡葬背景', en: "Related lesson · The burial of Jesus: first-century burial background" } },
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
     { id: 'curious/13-the-empty-tomb', reason: { zh: '入门 · 第三天的早晨：耶稣复活了', en: "First look · The morning of the third day: Jesus is risen" } },
+  ],
+  'curious/83-matthew-25': [
+    { id: 'curious/20-the-last-week', reason: { zh: '接着读 · 耶稣的最后一周：从进城到空坟墓', en: "Next · The last week of Jesus: from the entry to the empty tomb" } },
+    { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the “millennium”: views of the end" } },
+    { id: 'deeper/71-guide-matthew', reason: { zh: '读深一点 · 逐卷导读：马太福音', en: "Going deeper · Book guide: Matthew" } },
+    { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
   ],
 };
 
