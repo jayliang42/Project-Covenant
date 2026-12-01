@@ -6,7 +6,7 @@ summary:
   zh: "大卫的儿子所罗门作王的时候，神问他想要什么，他求智慧。他断案的智慧传遍各国，他建了耶路撒冷的圣殿，示巴女王远道来访。可是他晚年被众多妃嫔引诱去拜别的神，他死后国家就分裂了。本课读所罗门的故事，也看耶稣怎样说“在这里有一人比所罗门更大”。"
   en: "When David's son Solomon became king, God asked what he wanted, and he asked for wisdom. His wise judgments became famous among the nations, he built the temple in Jerusalem, and the Queen of Sheba travelled to visit him. Yet in old age his many wives led him to worship other gods, and after his death the kingdom split. This lesson reads Solomon's story and how Jesus said “someone greater than Solomon is here.”"
 unit: big-story
-order: 15
+order: 16
 minutes: 7
 status: published
 review: checked

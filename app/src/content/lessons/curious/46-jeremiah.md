@@ -6,7 +6,7 @@ summary:
   zh: "耶利米在犹大国最后的四十年里作先知。他年轻时推辞神的呼召，一生传讲不受欢迎的信息，被人嘲笑、殴打、关进淤泥坑里，常常为百姓哭泣。耶路撒冷被毁以前，他却买了一块田，又宣告神要与百姓“另立新约”。本课读耶利米的故事。"
   en: "Jeremiah was a prophet during the last forty years of the kingdom of Judah. As a young man he tried to refuse God's call; all his life he delivered unpopular messages, was mocked, beaten, and lowered into a muddy pit, and often wept for his people. Yet before Jerusalem fell he bought a field, and announced that God would make “a new covenant” with his people. This lesson reads Jeremiah's story."
 unit: big-story
-order: 21
+order: 22
 minutes: 8
 status: published
 review: checked

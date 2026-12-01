@@ -111,8 +111,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/09-abraham-and-the-promise': [
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 亚伯拉罕之约和其他圣约', en: 'Going deeper · The covenant with Abraham and the others' } },
     { id: 'seeking/12-grace', reason: { zh: '相关一课 · 因信被算为义', en: 'Related lesson · Counted righteous by faith' } },
-    { id: 'curious/29-joseph', reason: { zh: '接着读 · 约瑟：被卖的弟弟和神的安排', en: "Next · Joseph: the brother who was sold" } },
-    { id: 'curious/39-jacob', reason: { zh: '接着读 · 雅各：抓住脚跟的人，后来叫以色列', en: "Next · Jacob: the heel-grabber who became Israel" } },
+    { id: 'curious/52-hagar', reason: { zh: '接着读 · 夏甲：看顾人的神', en: "Next · Hagar: the God who sees" } },
   ],
   'curious/10-out-of-egypt': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 会幕和神的同在', en: 'Going deeper · The tabernacle and God’s presence' } },
@@ -1318,6 +1317,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/34-loving-your-neighbour', reason: { zh: '接着读 · 爱邻舍：关心身边有需要的人', en: "Next · Loving your neighbour: caring for people in need around you" } },
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '读深一点 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Going deeper · Welcoming newcomers: helping first-time visitors feel at home" } },
     { id: 'new/43-friendship', reason: { zh: '相关一课 · 朋友：圣经怎样讲友谊', en: "Related lesson · Friends: what the Bible says about friendship" } },
+  ],
+  'curious/52-hagar': [
+    { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
+    { id: 'curious/39-jacob', reason: { zh: '接着读 · 雅各：抓住脚跟的人，后来叫以色列', en: "Next · Jacob: the heel-grabber who became Israel" } },
+    { id: 'deeper/117-the-names-of-god', reason: { zh: '读深一点 · 神的名字：神、耶和华、全能者和阿爸父', en: "Going deeper · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
   ],
 };
 

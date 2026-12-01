@@ -6,7 +6,7 @@ summary:
   zh: "士师时代末期，一位不能生育的妇人哈拿流泪祷告，生了撒母耳。撒母耳从小在圣殿里听见神的呼唤，后来成了先知和最后一位士师。百姓要求“像列国一样”有一个王，神让撒母耳膏了高大英俊的扫罗。扫罗一开始很谦卑，后来却一再不听从神。本课读撒母耳记上的这段故事，它是大卫王故事的序幕。"
   en: "At the end of the judges' era, a childless woman named Hannah prayed in tears and gave birth to Samuel. As a boy Samuel heard God's call at the sanctuary, and he became a prophet and the last of the judges. The people demanded a king “like all the nations,” and God had Samuel anoint the tall and handsome Saul. Saul began humbly but repeatedly disobeyed God. This lesson reads this part of 1 Samuel, the prelude to the story of King David."
 unit: big-story
-order: 13
+order: 14
 minutes: 7
 status: published
 review: checked

@@ -1,0 +1,75 @@
+---
+title:
+  zh: "夏甲：看顾人的神"
+  en: "Hagar: the God who sees"
+summary:
+  zh: "夏甲是撒拉的埃及使女。撒拉不能生育，就把夏甲给了亚伯拉罕，后来又苦待她，她两次被赶到旷野。在旷野里，神的使者找到她，神听见她和孩子的哭声。她给神起了一个名字：“看顾人的神”。本课读这个常被忽略的故事，看神怎样看见被边缘化的人。"
+  en: "Hagar was Sarah's Egyptian servant. Because Sarah could not have children, she gave Hagar to Abraham, then mistreated her; twice Hagar ended up in the wilderness. There the angel of the Lord found her, and God heard her and her child's cries. She gave God a name: “a God who sees.” This lesson reads this often-overlooked story and sees how God notices those pushed to the margins."
+unit: big-story
+order: 5
+minutes: 6
+status: published
+review: checked
+art: well-cup
+scripture:
+  - ref: 创世记 16:13
+    refEn: Genesis 16:13
+    text:
+      zh: "夏甲就称那对她说话的耶和华为“看顾人的神”。因而说：“在这里我也看见那看顾我的吗？”"
+      en: "She called the name of Yahweh who spoke to her, “You are a God who sees,” for she said, “Have I even stayed alive after seeing him?”"
+  - ref: 创世记 21:17
+    refEn: Genesis 21:17
+    text:
+      zh: "神听见童子的声音；神的使者从天上呼叫夏甲说：“夏甲，你为何这样呢？不要害怕，神已经听见童子的声音了。"
+      en: "God heard the voice of the boy. The angel of God called to Hagar out of the sky, and said to her, “What troubles you, Hagar? Don’t be afraid. For God has heard the voice of the boy where he is."
+reflect:
+  - { zh: "夏甲在最孤单的时候发现神看见了她。你有没有觉得没有人看见你的时候？", en: "At her loneliest, Hagar discovered that God saw her. Have you ever felt that no one sees you?" }
+  - { zh: "这个故事里，亚伯拉罕和撒拉都没有好好对待夏甲。在你的环境里，谁可能被忽略或者被苦待？", en: "In this story neither Abraham nor Sarah treated Hagar well. In your setting, who might be overlooked or mistreated?" }
+check:
+  - q: { zh: "夏甲给对她说话的耶和华起了什么名字？", en: "What name did Hagar give to Yahweh who spoke to her?" }
+    options:
+      - { zh: "看顾人的神", en: "A God who sees" }
+      - { zh: "全能的神", en: "God Almighty" }
+      - { zh: "耶和华以勒", en: "Yahweh Will Provide" }
+    answer: 0
+    explain: { zh: "见创世记 16:13。", en: "See Genesis 16:13." }
+  - q: { zh: "“以实玛利”这个名字是什么意思？", en: "What does the name “Ishmael” mean?" }
+    options:
+      - { zh: "神听见", en: "God hears" }
+      - { zh: "神看见", en: "God sees" }
+      - { zh: "神赐福", en: "God blesses" }
+    answer: 0
+    explain: { zh: "和合本注明“就是神听见的意思”，因为“耶和华听见了你的苦情”（创 16:11）。", en: "The Chinese Union Version notes that it means “God hears,” because “Yahweh has heard your affliction” (Genesis 16:11)." }
+---
+
+## 一个没有选择的使女 | A servant with no choice
+
+“亚伯兰的妻子撒莱不给他生儿女。撒莱有一个使女，名叫夏甲，是埃及人。”撒莱对亚伯兰说：“求你和我的使女同房，或者我可以因她得孩子”（创 16:1-2）。夏甲自己没有选择的余地。<br>
+“Sarai, Abram's wife, bore him no children. She had a servant, an Egyptian, whose name was Hagar.” Sarai said to Abram, “Please go in to my servant. It may be that I will obtain children by her” (Genesis 16:1-2). Hagar herself had no say in the matter.
+
+夏甲怀孕以后，“就小看她的主母”。亚伯兰对撒莱说：“使女在你手下，你可以随意待她。”“撒莱苦待她，她就从撒莱面前逃走了”（创 16:4-6）。圣经没有美化这个家庭里的任何一个人。<br>
+When Hagar conceived, “her mistress was despised in her eyes.” Abram told Sarai, “Your maid is in your hand. Do to her whatever is good in your eyes.” “Sarai dealt harshly with her, and she fled from her face” (Genesis 16:4-6). Scripture does not flatter anyone in this household.
+
+## 旷野里的水泉 | A spring in the wilderness
+
+“耶和华的使者在旷野书珥路上的水泉旁遇见她，对她说：撒莱的使女夏甲，你从哪里来？要往哪里去？”（创 16:7-8）。神的使者叫出她的名字。他应许她要生一个儿子，“可以给他起名叫以实玛利（就是神听见的意思），因为耶和华听见了你的苦情”（创 16:11）。<br>
+“Yahweh's angel found her by a fountain of water in the wilderness ... He said, ‘Hagar, Sarai's servant, where did you come from? Where are you going?’” (Genesis 16:7-8). The angel called her by name. He promised she would bear a son: “You shall call his name Ishmael, because Yahweh has heard your affliction” (Genesis 16:11).
+
+“夏甲就称那对她说话的耶和华为看顾人的神”（创 16:13）。一个被主人苦待、逃到旷野的使女，发现神看见了她。<br>
+“She called the name of Yahweh who spoke to her, ‘You are a God who sees’” (Genesis 16:13). A servant mistreated by her mistress and fleeing into the wilderness found that God saw her.
+
+## 第二次在旷野 | In the wilderness again
+
+多年以后，撒拉生了以撒，又要亚伯拉罕赶走夏甲和以实玛利。“亚伯拉罕清早起来，拿饼和一皮袋水，给了夏甲……打发她走。夏甲就走了，在别是巴的旷野走迷了路”（创 21:14）。水喝完了，她把孩子放在小树底下，自己走开，说：“我不忍见孩子死”，就放声大哭（创 21:16）。<br>
+Years later, after Sarah bore Isaac, she demanded that Abraham send Hagar and Ishmael away. “Abraham rose up early in the morning, and took bread and a container of water, and gave it to Hagar ... and sent her away. She departed, and wandered in the wilderness of Beersheba” (Genesis 21:14). When the water ran out, she left the boy under a shrub and sat at a distance, saying, “Don't let me see the death of the child,” and wept aloud (Genesis 21:16).
+
+“神听见童子的声音；神的使者从天上呼叫夏甲说：夏甲，你为何这样呢？不要害怕，神已经听见童子的声音了”（创 21:17）。“神使夏甲的眼睛明亮，她就看见一口水井”（创 21:19）。神也应许使以实玛利的后裔成为大国（创 21:18）。<br>
+“God heard the voice of the boy. The angel of God called to Hagar out of the sky, and said to her, ‘What troubles you, Hagar? Don't be afraid. For God has heard the voice of the boy where he is’” (Genesis 21:17). “God opened her eyes, and she saw a well of water” (Genesis 21:19). God also promised to make Ishmael's descendants a great nation (Genesis 21:18).
+
+## 看见、听见的神 | The God who sees and hears
+
+神拣选亚伯拉罕的家族来成就他的应许，可是他也看见了被这个家族苦待的埃及使女。诗篇说：“其实你已经观看；因为奸恶毒害，你都看见了……你向来是帮助孤儿的”（诗 10:14）。<br>
+God chose Abraham's family to carry out his promise, yet he also saw the Egyptian servant whom that family mistreated. The psalm says, “But you do see trouble and grief ... You help the victim and the fatherless” (Psalm 10:14).
+
+“亚伯拉罕：一个家族和一个应许”一课讲到亚伯拉罕的故事。如果你正在经历被苦待、被赶走的处境，请告诉一个可信任的人，也可以寻求有关的帮助。<br>
+The lesson on Abraham tells his story. If you are being mistreated or pushed out right now, please tell someone you trust and seek appropriate help.
