@@ -1444,6 +1444,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/60-reading-the-parables', reason: { zh: '相关一课 · 怎样读耶稣的比喻', en: "Related lesson · How to read Jesus' parables" } },
     { id: 'curious/05-creation-and-fall', reason: { zh: '入门 · 世界为什么又美又痛', en: "First look · Why the world is both beautiful and broken" } },
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
+    { id: 'deeper/146-the-city-thread', reason: { zh: '接着读 · 城的主线：从巴别城到新耶路撒冷', en: "Next · The city thread: from Babel to the New Jerusalem" } },
   ],
   'new/54-silence-and-solitude': [
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
@@ -1530,6 +1531,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'new/01-reading-every-day', reason: { zh: '背景 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Background · How to read a little every day (observe, interpret, apply)" } },
     { id: 'deeper/135-the-stone-thread', reason: { zh: '读深一点 · 磐石主线：从“他是磐石”到“活石”', en: "Going deeper · The rock thread: from “the Rock” to “living stones”" } },
+  ],
+  'deeper/146-the-city-thread': [
+    { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
+    { id: 'deeper/132-the-tree-thread', reason: { zh: '相关一课 · 树的主线：从伊甸园的生命树到新耶路撒冷的生命树', en: "Related lesson · The tree thread" } },
+    { id: 'deeper/106-exile-and-homecoming', reason: { zh: '背景 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Background · Exile and homecoming: from east of Eden to the new Jerusalem" } },
+    { id: 'curious/15-new-heaven-new-earth', reason: { zh: '入门 · 故事的结局：新天新地', en: "First look · How the story ends: a new heaven and a new earth" } },
   ],
 };
 

@@ -125,6 +125,10 @@
    "From now on, when you till the ground, it won’t yield its strength to you. You will be a fugitive and a wanderer in the earth.”",
    "你种地，地不再给你效力；你必流离飘荡在地上。」"
   ],
+  "Genesis 4:17": [
+   "Cain knew his wife. She conceived, and gave birth to Enoch. He built a city, and named the city after the name of his son, Enoch.",
+   "该隐与妻子同房，他妻子就怀孕，生了以诺。该隐建造了一座城，就按着他儿子的名将那城叫做以诺。"
+  ],
   "Genesis 4:25": [
    "Adam knew his wife again. She gave birth to a son, and named him Seth, saying, “for God has given me another child instead of Abel, for Cain killed him.”",
    "亚当又与妻子同房，她就生了一个儿子，起名叫塞特，意思说：「神另给我立了一个儿子代替亚伯，因为该隐杀了他。」"
@@ -1985,6 +1989,10 @@
    "Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him, the saving help of my countenance, and my God.",
    "我的心哪，你为何忧闷？为何在我里面烦躁？应当仰望神，因我还要称赞他。他是我脸上的光荣（原文是帮助），是我的神。"
   ],
+  "Psalms 46:4": [
+   "There is a river, the streams of which make the city of God glad, the holy place of the tents of the Most High.",
+   "有一道河，这河的分汊使神的城欢喜；这城就是至高者居住的圣所。"
+  ],
   "Psalms 48:1": [
    "Great is Yahweh, and greatly to be praised, in the city of our God, in his holy mountain.",
    "（可拉后裔的诗歌。）耶和华本为大！在我们神的城中，在他的圣山上，该受大赞美。"
@@ -2092,6 +2100,10 @@
   "Psalms 84:5": [
    "Blessed are those whose strength is in you, who have set their hearts on a pilgrimage.",
    "靠你有力量、心中想往锡安大道的，这人便为有福！"
+  ],
+  "Psalms 87:3": [
+   "Glorious things are spoken about you, city of God.",
+   "神的城啊，有荣耀的事乃指着你说的。（细拉）"
   ],
   "Psalms 88:18": [
    "You have put lover and friend far from me, and my friends into darkness.",
@@ -5033,6 +5045,14 @@
    "For the Son of Man came to seek and to save that which was lost.”",
    "人子来，为要寻找、拯救失丧的人。」"
   ],
+  "Luke 19:41": [
+   "When he came near, he saw the city and wept over it,",
+   "耶稣快到耶路撒冷，看见城，就为它哀哭，"
+  ],
+  "Luke 19:42": [
+   "saying, “If you, even you, had known today the things which belong to your peace! But now, they are hidden from your eyes.",
+   "说：「巴不得你在这日子知道关系你平安的事；无奈这事现在是隐藏的，叫你的眼看不出来。"
+  ],
   "Luke 20:38": [
    "Now he is not the God of the dead, but of the living, for all are alive to him.”",
    "神原不是死人的神，乃是活人的神；因为在他那里（那里：或译看来），人都是活的。」"
@@ -7125,6 +7145,10 @@
    "And because you are children, God sent out the Spirit of his Son into your hearts, crying, “Abba, Father!”",
    "你们既为儿子，神就差他儿子的灵进入你们（原文是我们）的心，呼叫：「阿爸！父！」"
   ],
+  "Galatians 4:26": [
+   "But the Jerusalem that is above is free, which is the mother of us all.",
+   "但那在上的耶路撒冷是自主的，她是我们的母。"
+  ],
   "Galatians 5:1": [
    "Stand firm therefore in the liberty by which Christ has made us free, and don’t be entangled again with a yoke of bondage.",
    "基督释放了我们，叫我们得以自由。所以要站立得稳，不要再被奴仆的轭挟制。"
@@ -7985,6 +8009,10 @@
    "By faith, Noah, being warned about things not yet seen, moved with godly fear, prepared a ship for the saving of his house, through which he condemned the world, and became heir of the righteousness which is according to faith.",
    "挪亚因着信，既蒙神指示他未见的事，动了敬畏的心，预备了一只方舟，使他全家得救。因此就定了那世代的罪，自己也承受了那从信而来的义。"
   ],
+  "Hebrews 11:10": [
+   "For he looked for the city which has the foundations, whose builder and maker is God.",
+   "因为他等候那座有根基的城，就是神所经营所建造的。"
+  ],
   "Hebrews 11:13": [
    "These all died in faith, not having received the promises, but having seen them and embraced them from afar, and having confessed that they were strangers and pilgrims on the earth.",
    "这些人都是存着信心死的，并没有得着所应许的；却从远处望见，且欢喜迎接，又承认自己在世上是客旅，是寄居的。"
@@ -8064,6 +8092,10 @@
   "Hebrews 13:8": [
    "Jesus Christ is the same yesterday, today, and forever.",
    "耶稣基督昨日、今日、一直到永远，是一样的。"
+  ],
+  "Hebrews 13:14": [
+   "For we don’t have here an enduring city, but we seek that which is to come.",
+   "我们在这里本没有常存的城，乃是寻求那将来的城。"
   ],
   "Hebrews 13:15": [
    "Through him, then, let’s offer up a sacrifice of praise to God continually, that is, the fruit of lips which proclaim allegiance to his name.",
@@ -8609,6 +8641,10 @@
    "They sang the song of Moses, the servant of God, and the song of the Lamb, saying, “Great and marvelous are your works, Lord God, the Almighty! Righteous and true are your ways, you King of the nations.",
    "唱神仆人摩西的歌和羔羊的歌，说：主神─全能者啊，你的作为大哉！奇哉！万世（或译：国）之王啊，你的道途义哉！诚哉！"
   ],
+  "Revelation of John 18:2": [
+   "He cried with a mighty voice, saying, “Fallen, fallen is Babylon the great, and she has become a habitation of demons, a prison of every unclean spirit, and a prison of every unclean and hateful bird!",
+   "他大声喊着说：巴比伦大城倾倒了！倾倒了！成了鬼魔的住处和各样污秽之灵的巢穴（或译：牢狱；下同），并各样污秽可憎之雀鸟的巢穴。"
+  ],
   "Revelation of John 19:7": [
    "Let’s rejoice and be exceedingly glad, and let’s give the glory to him. For the wedding of the Lamb has come, and his wife has made herself ready.”",
    "我们要欢喜快乐，将荣耀归给他。因为，羔羊婚娶的时候到了；新妇也自己预备好了，"
@@ -8660,6 +8696,14 @@
   "Revelation of John 21:23": [
    "The city has no need for the sun or moon to shine, for the very glory of God illuminated it, and its lamp is the Lamb.",
    "那城内又不用日月光照；因有神的荣耀光照，又有羔羊为城的灯。"
+  ],
+  "Revelation of John 21:25": [
+   "Its gates will in no way be shut by day (for there will be no night there),",
+   "城门白昼总不关闭，在那里原没有黑夜。"
+  ],
+  "Revelation of John 21:26": [
+   "and they shall bring the glory and the honor of the nations into it so that they may enter.",
+   "人必将列国的荣耀、尊贵归与那城。"
   ],
   "Revelation of John 22:1": [
    "He showed me a river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb,",

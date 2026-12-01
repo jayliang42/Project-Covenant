@@ -1,0 +1,79 @@
+---
+title:
+  zh: "城的主线：从巴别城到新耶路撒冷"
+  en: "The city thread: from Babel to the New Jerusalem"
+summary:
+  zh: "圣经从一个园子开始，以一座城结束。中间有很多城：该隐建造的城，人要“传扬我们的名”的巴别城，“大君王的城”锡安，被掳之民要为它求平安的巴比伦，耶稣为它哀哭的耶路撒冷，最后是从天而降的新耶路撒冷。本课沿着这条线读，看人建造的城和神建造的城。"
+  en: "The Bible begins in a garden and ends in a city. In between are many cities: the city Cain built, Babel where people wanted to “make a name for ourselves,” Zion “the city of the great King,” Babylon whose peace the exiles were to seek, Jerusalem over which Jesus wept, and finally the New Jerusalem coming down from heaven. This lesson follows the thread and contrasts the cities people build with the city God builds."
+unit: whole-bible
+order: 21
+minutes: 8
+status: published
+review: checked
+art: hill-city
+scripture:
+  - ref: 希伯来书 11:10
+    refEn: Hebrews 11:10
+    text:
+      zh: "因为他等候那座有根基的城，就是神所经营所建造的。"
+      en: "For he looked for the city which has the foundations, whose builder and maker is God."
+  - ref: 启示录 21:2
+    refEn: Revelation 21:2
+    text:
+      zh: "我又看见圣城新耶路撒冷由神那里从天而降，预备好了，就如新妇妆饰整齐，等候丈夫。"
+      en: "I saw the holy city, New Jerusalem, coming down out of heaven from God, prepared like a bride adorned for her husband."
+reflect:
+  - { zh: "你住的城市里，你可以怎样“为那城求平安”？", en: "In the city where you live, how could you “seek the peace of the city”?" }
+  - { zh: "你在为谁的名建造？巴别城的人想“传扬我们的名”。", en: "Whose name are you building for? The people of Babel wanted to “make a name for ourselves.”" }
+check:
+  - q: { zh: "巴别城的人建城建塔的目的是什么？", en: "Why did the people of Babel build their city and tower?" }
+    options:
+      - { zh: "为要传扬自己的名，免得分散在全地上", en: "To make a name for themselves and avoid being scattered" }
+      - { zh: "为了敬拜神", en: "To worship God" }
+      - { zh: "为了躲避洪水", en: "To escape a flood" }
+    answer: 0
+    explain: { zh: "见创世记 11:4。", en: "See Genesis 11:4." }
+  - q: { zh: "耶利米吩咐被掳到巴比伦的人怎样对待那城？", en: "What did Jeremiah tell the exiles in Babylon to do for that city?" }
+    options:
+      - { zh: "为那城求平安，为那城祷告耶和华", en: "Seek its peace and pray to Yahweh for it" }
+      - { zh: "尽快逃离", en: "Flee as soon as possible" }
+      - { zh: "不要和那城有任何关系", en: "Have nothing to do with it" }
+    answer: 0
+    explain: { zh: "见耶利米书 29:7。", en: "See Jeremiah 29:7." }
+---
+
+## 人建造的城 | Cities people build
+
+人类第一座城是该隐建造的：“该隐建造了一座城，就按着他儿子的名将那城叫做以诺”（创 4:17）。洪水以后，人说：“来吧！我们要建造一座城和一座塔，塔顶通天，为要传扬我们的名，免得我们分散在全地上”（创 11:4）。神变乱了他们的口音，使他们分散在全地。<br>
+The first city was built by Cain: “He built a city, and named the city after the name of his son, Enoch” (Genesis 4:17). After the flood people said, “Come, let's build ourselves a city, and a tower whose top reaches to the sky, and let's make a name for ourselves, lest we be scattered abroad on the surface of the whole earth” (Genesis 11:4). God confused their language and scattered them over the earth.
+
+巴别城的问题在于：人想靠自己的力量通天，为自己立名。紧接着，神呼召亚伯拉罕，应许说：“我必赐福给你，叫你的名为大”（创 12:2）。<br>
+Babel's problem was that people wanted to reach heaven by their own power and make a name for themselves. Right afterwards God called Abraham and promised, “I will bless you and make your name great” (Genesis 12:2).
+
+## 神的城 | The city of God
+
+后来，耶路撒冷成了神选择的城。“耶和华本为大！在我们神的城中，在他的圣山上，该受大赞美。锡安山大君王的城，在北面居高华美，为全地所喜悦”（诗 48:1-2）。“有一道河，这河的分汊使神的城欢喜”（诗 46:4）。“神的城啊，有荣耀的事乃指着你说的”（诗 87:3）。<br>
+Later Jerusalem became the city God chose. “Great is Yahweh, and greatly to be praised, in the city of our God, in his holy mountain. Beautiful in elevation, the joy of the whole earth, is Mount Zion ... the city of the great King” (Psalm 48:1-2). “There is a river, the streams of which make the city of God glad” (Psalm 46:4). “Glorious things are spoken about you, city of God” (Psalm 87:3).
+
+## 在别人的城里 | In someone else's city
+
+耶路撒冷后来被毁，百姓被掳到巴比伦。耶利米写信给他们：“我所使你们被掳到的那城，你们要为那城求平安，为那城祷告耶和华；因为那城得平安，你们也随着得平安”（耶 29:7）。信徒住在一座不属于自己的城里，仍然要为它的平安祷告。<br>
+Jerusalem was later destroyed and the people carried off to Babylon. Jeremiah wrote to them, “Seek the peace of the city where I have caused you to be carried away captive, and pray to Yahweh for it; for in its peace you will have peace” (Jeremiah 29:7). Living in a city not their own, believers were still to pray for its peace.
+
+## 耶稣为城哀哭 | Jesus weeps over the city
+
+耶稣进耶路撒冷以前，“看见城，就为它哀哭，说：巴不得你在这日子知道关系你平安的事”（路 19:41-42）。他也对门徒说：“你们是世上的光。城造在山上是不能隐藏的”（太 5:14）。<br>
+Before Jesus entered Jerusalem, “he saw the city and wept over it, saying, ‘If you, even you, had known today the things which belong to your peace!’” (Luke 19:41-42). He also told his disciples, “You are the light of the world. A city located on a hill can't be hidden” (Matthew 5:14).
+
+## 等候那座有根基的城 | Looking for the city with foundations
+
+希伯来书说亚伯拉罕“等候那座有根基的城，就是神所经营所建造的”（来 11:10）；古时的信徒“羡慕一个更美的家乡……他已经给他们预备了一座城”（来 11:16）。信徒在地上是“寻求那将来的城”（来 13:14）。保罗说：“那在上的耶路撒冷是自主的，她是我们的母”（加 4:26）。<br>
+Hebrews says Abraham “looked for the city which has the foundations, whose builder and maker is God” (Hebrews 11:10); the believers of old “desire a better country ... for he has prepared a city for them” (Hebrews 11:16). On earth believers “seek that which is to come” (Hebrews 13:14). Paul says, “the Jerusalem that is above is free, which is the mother of us all” (Galatians 4:26).
+
+## 两座城的结局 | How the two cities end
+
+启示录讲到一座骄傲的城倾倒：“巴比伦大城倾倒了！倾倒了！”（启 18:2）。接着，约翰看见“圣城新耶路撒冷由神那里从天而降，预备好了，就如新妇妆饰整齐，等候丈夫”（启 21:2）。“我未见城内有殿，因主神全能者和羔羊为城的殿”（启 21:22）。“城门白昼总不关闭……人必将列国的荣耀、尊贵归与那城”（启 21:25-26）。城里有生命树，“树上的叶子乃为医治万民”（启 22:2）。<br>
+Revelation tells of a proud city falling: “Fallen, fallen is Babylon the great” (Revelation 18:2). Then John sees “the holy city, New Jerusalem, coming down out of heaven from God, prepared like a bride adorned for her husband” (Revelation 21:2). “I saw no temple in it, for the Lord God, the Almighty, and the Lamb, are its temple” (Revelation 21:22). “Its gates will in no way be shut by day ... and they shall bring the glory and the honor of the nations into it” (Revelation 21:25-26). In the city stands the tree of life, and “The leaves of the tree were for the healing of the nations” (Revelation 22:2).
+
+人想建造通天的城，最后的城却是神从天上降下来的。“圣殿主线”和“树的主线”两课讲到这座城的其他画面。<br>
+People tried to build a city reaching to heaven; the final city is the one God sends down from heaven. The lessons on the temple thread and the tree thread discuss other pictures of this city.
