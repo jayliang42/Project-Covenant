@@ -347,7 +347,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/16-the-birth-of-jesus': [
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '读深一点 · 信经怎样讲耶稣', en: "Going deeper · What the creed says about Jesus" } },
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史和考古能说明什么', en: "Checking the evidence · What history and archaeology can show" } },
-    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '接着读 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Next · Joseph of Nazareth: a quiet, obedient, righteous man" } },
+    { id: 'curious/99-zechariah-and-elizabeth', reason: { zh: '接着读 · 撒迦利亚和伊利莎白：年老的祭司夫妇', en: "Next · Zechariah and Elizabeth: an elderly priest and his wife" } },
   ],
   'curious/17-miracles-of-jesus': [
     { id: 'seeking/08-science-and-faith', reason: { zh: '想查证 · 科学和信仰一定冲突吗', en: "Checking the evidence · Must science and faith conflict?" } },
@@ -1136,6 +1136,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
     { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '接着读 · 旷野四十天：耶稣受试探', en: "Next · Forty days in the wilderness: the temptation of Jesus" } },
+    { id: 'curious/99-zechariah-and-elizabeth', reason: { zh: '背景 · 撒迦利亚和伊利莎白：年老的祭司夫妇', en: "Background · Zechariah and Elizabeth: an elderly priest and his wife" } },
   ],
   'curious/38-ruth': [
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
@@ -2298,6 +2299,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'new/16-forgiving-others', reason: { zh: '接着想 · 饶恕得罪我的人', en: "Thinking further · Forgiving those who wrong me" } },
+  ],
+  'curious/99-zechariah-and-elizabeth': [
+    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '接着读 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Next · Joseph of Nazareth: a quiet, obedient, righteous man" } },
+    { id: 'curious/37-john-the-baptist', reason: { zh: '相关一课 · 施洗约翰：为耶稣预备道路的人', en: "Related lesson · John the Baptist: the one who prepared the way for Jesus" } },
+    { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
   ],
 };
 
