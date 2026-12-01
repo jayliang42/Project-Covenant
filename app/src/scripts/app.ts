@@ -266,6 +266,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/17-justification-and-sanctification': [
     { id: 'seeking/12-grace', reason: { zh: '背景 · 恩典', en: 'Background · Grace' } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 犯了错怎么办', en: 'Related lesson · When you fail' } },
+    { id: 'deeper/137-adoption', reason: { zh: '接着读 · 得儿子的名分：成为神的儿女', en: "Next · Adoption: becoming children of God" } },
   ],
   'deeper/18-understanding-the-atonement': [
     { id: 'curious/12-why-the-cross', reason: { zh: '概览 · 耶稣为什么死在十字架上', en: 'Overview · Why Jesus died on a cross' } },
@@ -1389,6 +1390,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
+  ],
+  'deeper/137-adoption': [
+    { id: 'deeper/121-providence', reason: { zh: '接着读 · 神的护理：神怎样托住并引导万事', en: "Next · Providence: how God upholds and guides all things" } },
+    { id: 'deeper/108-union-with-christ', reason: { zh: '背景 · 在基督里：与基督联合', en: "Background · In Christ: union with Christ" } },
+    { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告：从耶稣教的主祷文开始', en: "Try it · How to pray, starting with the Lord's Prayer" } },
+    { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
   ],
 };
 
