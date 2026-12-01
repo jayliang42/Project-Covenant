@@ -1,0 +1,74 @@
+---
+title:
+  zh: "以撒和利百加：井旁的祷告"
+  en: "Isaac and Rebekah: a prayer at the well"
+summary:
+  zh: "亚伯拉罕的仆人带着骆驼走了很远的路，为以撒找妻子。他在井旁祷告，话还没有说完，利百加就扛着水瓶出来了。后来以撒为不生育的妻子祈求，又在争水井的地方一次次退让。本课读以撒和利百加的故事，看神怎样一步一步引领这个家族。"
+  en: "Abraham's servant travelled far with his camels to find a wife for Isaac. He prayed at a well, and before he had finished speaking, Rebekah came out with her water jar. Later Isaac prayed for his childless wife, and gave way again and again when others quarrelled over his wells. This lesson reads the story of Isaac and Rebekah and sees how God led this family step by step."
+unit: big-story
+order: 6
+minutes: 6
+status: published
+review: checked
+art: well-cup
+scripture:
+  - ref: 创世记 24:27
+    refEn: Genesis 24:27
+    text:
+      zh: "说：“耶和华─我主人亚伯拉罕的神是应当称颂的，因他不断地以慈爱诚实待我主人。至于我，耶和华在路上引领我，直走到我主人的兄弟家里。”"
+      en: "He said, “Blessed be Yahweh, the God of my master Abraham, who has not forsaken his loving kindness and his truth toward my master. As for me, Yahweh has led me on the way to the house of my master’s relatives.”"
+  - ref: 创世记 26:22
+    refEn: Genesis 26:22
+    text:
+      zh: "以撒离开那里，又挖了一口井，他们不为这井争竞了，他就给那井起名叫利河伯（就是宽阔的意思）。他说：“耶和华现在给我们宽阔之地，我们必在这地昌盛。”"
+      en: "He left that place, and dug another well. They didn’t argue over that one. He called it Rehoboth. He said, “For now Yahweh has made room for us, and we will be fruitful in the land.”"
+reflect:
+  - { zh: "仆人在路上祷告，事后又感谢神“在路上引领我”。你可以怎样在做决定的过程中祷告？", en: "The servant prayed on the way and afterward thanked God who “led me on the way.” How could you pray through a decision?" }
+  - { zh: "以撒一次次让出水井。你在什么事上可以退让，相信神会给你“宽阔之地”？", en: "Isaac gave up well after well. Where might you give way, trusting God to make room for you?" }
+check:
+  - q: { zh: "亚伯拉罕的仆人在井旁祷告时，求神给他什么记号？", en: "What sign did Abraham's servant ask for at the well?" }
+    options:
+      - { zh: "那个女子愿意给他水喝，也给骆驼喝", en: "The young woman would give him a drink and water his camels too" }
+      - { zh: "天上有火降下来", en: "Fire falling from heaven" }
+      - { zh: "井水变成酒", en: "The well water turning into wine" }
+    answer: 0
+    explain: { zh: "见创世记 24:12-14。", en: "See Genesis 24:12-14." }
+  - q: { zh: "利百加不生育的时候，以撒做了什么？", en: "What did Isaac do when Rebekah could not have children?" }
+    options:
+      - { zh: "为她祈求耶和华", en: "He prayed to Yahweh for her" }
+      - { zh: "另娶一个妻子", en: "He took another wife" }
+      - { zh: "什么也没做", en: "Nothing" }
+    answer: 0
+    explain: { zh: "见创世记 25:21。", en: "See Genesis 25:21." }
+---
+
+## 为以撒找妻子 | Finding a wife for Isaac
+
+亚伯拉罕年纪老了，对仆人说：“你要往我本地本族去，为我的儿子以撒娶一个妻子”（创 24:4）。仆人带着十匹骆驼，走了很远的路，来到拿鹤的城外的井旁。<br>
+When Abraham was old, he told his servant, “you shall go to my country, and to my relatives, and take a wife for my son Isaac” (Genesis 24:4). The servant took ten camels and travelled a long way to a well outside the city of Nahor.
+
+## 井旁的祷告 | A prayer at the well
+
+仆人祷告：“耶和华我主人亚伯拉罕的神啊，求你施恩给我主人亚伯拉罕，使我今日遇见好机会。”他求神给一个记号：哪个女子愿意给他水喝，也愿意给骆驼喝，“愿那女子就作你所预定给你仆人以撒的妻”（创 24:12-14）。<br>
+The servant prayed, “Yahweh, the God of my master Abraham, please give me success today, and show kindness to my master Abraham.” He asked for a sign: the young woman who would give him a drink and also water his camels, “let her be the one you have appointed for your servant Isaac” (Genesis 24:12-14).
+
+“话还没有说完，不料，利百加肩头上扛着水瓶出来”（创 24:15）。她给仆人喝水，又为所有的骆驼打水。仆人“就低头向耶和华下拜”，说：“耶和华在路上引领我，直走到我主人的兄弟家里”（创 24:26-27）。<br>
+“Before he had finished speaking, behold, Rebekah came out ... with her pitcher on her shoulder” (Genesis 24:15). She gave him water and drew water for all the camels. The servant “bowed his head, and worshiped Yahweh,” saying, “Yahweh has led me on the way to the house of my master's relatives” (Genesis 24:26-27).
+
+家人问利百加：“你和这人同去吗？”她说：“我去”（创 24:58）。以撒娶了她，“并且爱她。以撒自从他母亲不在了，这才得了安慰”（创 24:67）。<br>
+Her family asked Rebekah, “Will you go with this man?” She said, “I will go” (Genesis 24:58). Isaac married her, “He loved her. So Isaac was comforted after his mother's death” (Genesis 24:67).
+
+## 为不生育的妻子祷告 | Praying for a childless wife
+
+和撒拉一样，利百加也不生育。“以撒因他妻子不生育，就为她祈求耶和华；耶和华应允他的祈求”（创 25:21）。神对利百加说：“两国在你腹内……将来大的要服事小的”（创 25:23）。她生了以扫和雅各。<br>
+Like Sarah, Rebekah could not have children. “Isaac entreated Yahweh for his wife, because she was barren. Yahweh was entreated by him” (Genesis 25:21). God told Rebekah, “Two nations are in your womb ... The elder will serve the younger” (Genesis 25:23). She bore Esau and Jacob.
+
+## 一口一口的井 | Well after well
+
+神向以撒显现，重申给亚伯拉罕的应许：“我必与你同在，赐福给你……地上万国必因你的后裔得福”（创 26:3-4）。非利士人塞住了亚伯拉罕挖的井，以撒重新挖出来。牧人为井争吵，他就离开再挖。最后，“他们不为这井争竞了，他就给那井起名叫利河伯（就是宽阔的意思）。他说：耶和华现在给我们宽阔之地”（创 26:22）。<br>
+God appeared to Isaac and renewed the promise to Abraham: “I will be with you, and will bless you ... In your offspring all the nations of the earth will be blessed” (Genesis 26:3-4). The Philistines had stopped up Abraham's wells, and Isaac dug them again. When herdsmen quarrelled over wells, he moved on and dug another. At last “They didn't argue over that one. He called it Rehoboth. He said, ‘For now Yahweh has made room for us’” (Genesis 26:22).
+
+## 一个不完美的家 | An imperfect family
+
+后来，以撒偏爱以扫，利百加偏爱雅各。利百加帮雅各骗了年老的以撒，得到长子的祝福，以扫因此想杀雅各（创 27 章）。圣经没有美化这个家庭，可是神的应许仍然一代一代地传下去。“雅各：抓住脚跟的人，后来叫以色列”一课接着讲这个故事。<br>
+Later Isaac favoured Esau and Rebekah favoured Jacob. Rebekah helped Jacob deceive the aged Isaac to receive the firstborn's blessing, and Esau then wanted to kill Jacob (Genesis 27). Scripture does not flatter this family, yet God's promise passed on from generation to generation. The lesson on Jacob continues the story.
