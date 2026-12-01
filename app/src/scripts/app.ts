@@ -738,7 +738,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: "Going deeper · How to read the prophets" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve" } },
-    { id: 'curious/57-hosea', reason: { zh: '接着读 · 何西阿：不肯放手的爱', en: "Next · Hosea: a love that will not let go" } },
+    { id: 'curious/78-nahum', reason: { zh: '接着读 · 那鸿：尼尼微的第二个故事', en: "Next · Nahum: the second story of Nineveh" } },
   ],
   'deeper/72-guide-jeremiah': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
@@ -1949,6 +1949,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
+  ],
+  'curious/78-nahum': [
+    { id: 'curious/57-hosea', reason: { zh: '接着读 · 何西阿：不肯放手的爱', en: "Next · Hosea: a love that will not let go" } },
+    { id: 'curious/28-jonah', reason: { zh: '背景 · 约拿：一个不愿意去的先知', en: "Background · Jonah: the prophet who did not want to go" } },
+    { id: 'deeper/152-the-wrath-of-god', reason: { zh: '读深一点 · 神的忿怒：慈爱的神为什么会发怒？', en: "Going deeper · The wrath of God: why would a loving God be angry?" } },
+    { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
+    { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '相关问题 · 为什么恶人亨通，好人受苦？', en: "Related question · Why do the wicked prosper while good people suffer?" } },
   ],
 };
 
