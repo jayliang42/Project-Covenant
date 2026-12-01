@@ -1589,6 +1589,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/106-exile-and-homecoming', reason: { zh: '背景 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Background · Exile and homecoming: from east of Eden to the new Jerusalem" } },
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '入门 · 故事的结局：新天新地', en: "First look · How the story ends: a new heaven and a new earth" } },
     { id: 'deeper/150-the-wilderness-thread', reason: { zh: '接着读 · 旷野主线：试验、供应和相遇的地方', en: "Next · The wilderness thread: a place of testing, provision, and meeting" } },
+    { id: 'deeper/196-the-city-gate', reason: { zh: '背景 · 城门：审判、买卖和聚会的地方', en: "Background · The city gate: a place of justice, trade, and gathering" } },
   ],
   'curious/59-after-the-resurrection': [
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
@@ -2439,9 +2440,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/195-music-in-the-bible', reason: { zh: '接着读 · 圣经里的音乐：琴、鼓、号和歌唱', en: "Next · Music in the Bible: harps, tambourines, trumpets, and song" } },
   ],
   'deeper/195-music-in-the-bible': [
-    { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
     { id: 'curious/21-david-and-the-psalms', reason: { zh: '相关一课 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Related lesson · David and the Psalms: a shepherd, a king, and his songs" } },
+    { id: 'deeper/196-the-city-gate', reason: { zh: '接着读 · 城门：审判、买卖和聚会的地方', en: "Next · The city gate: a place of justice, trade, and gathering" } },
+  ],
+  'deeper/196-the-city-gate': [
+    { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
+    { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
+    { id: 'deeper/146-the-city-thread', reason: { zh: '读深一点 · 城的主线：从巴别城到新耶路撒冷', en: "Going deeper · The city thread: from Babel to the New Jerusalem" } },
   ],
 };
 
