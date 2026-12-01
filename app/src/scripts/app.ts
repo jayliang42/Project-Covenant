@@ -1966,6 +1966,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '相关一课 · 石美玉和康成：九江的两位女医生', en: "Related lesson · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
     { id: 'curious/103-jairus-and-the-woman', reason: { zh: '相关一课 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Related lesson · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
     { id: 'new/89-growing-old', reason: { zh: '接着读 · 年老的时候：神说“我仍怀搋”', en: "Next · Growing old: God says, “I will carry you”" } },
+    { id: 'new/91-caregiving', reason: { zh: '相关一课 · 照顾家人的时候：担当重担，也让别人帮你担', en: "Related lesson · When you are caring for family: bearing burdens, and letting others help" } },
   ],
   'curious/76-the-throne-and-the-lamb': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '接着读 · 故事的结局：新天新地', en: "Next · How the story ends: a new heaven and a new earth" } },
@@ -2547,14 +2548,19 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/71-preparing-for-communion', reason: { zh: '动手做 · 领圣餐以前：怎样预备自己', en: "Try it · Before communion: how to prepare yourself" } },
   ],
   'new/89-growing-old': [
-    { id: 'new/47-hope', reason: { zh: '接着读 · 盼望：灵魂的锚', en: "Next · Hope: an anchor for the soul" } },
     { id: 'new/58-honouring-parents', reason: { zh: '相关一课 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Related lesson · Honouring parents: respecting and caring for them as an adult" } },
     { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
+    { id: 'new/91-caregiving', reason: { zh: '接着读 · 照顾家人的时候：担当重担，也让别人帮你担', en: "Next · When you are caring for family: bearing burdens, and letting others help" } },
   ],
   'new/90-out-of-work': [
     { id: 'new/70-using-time', reason: { zh: '接着读 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Next · Making the most of time: diligent, without being swallowed by busyness" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+  ],
+  'new/91-caregiving': [
+    { id: 'new/47-hope', reason: { zh: '接着读 · 盼望：灵魂的锚', en: "Next · Hope: an anchor for the soul" } },
+    { id: 'deeper/169-sharing-the-load', reason: { zh: '相关一课 · 分担服事：叶忒罗给摩西的建议', en: "Related lesson · Sharing the load: Jethro's advice to Moses" } },
+    { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
   ],
 };
 

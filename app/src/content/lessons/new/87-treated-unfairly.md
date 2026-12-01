@@ -6,7 +6,7 @@ summary:
   zh: "在工作、学校、家里或教会，我们都可能被冤枉、受委屈。圣经怎样教我们面对？彼得说，基督“被骂不还口……只将自己交托那按公义审判人的主”。保罗说：“不要以恶报恶。”可是耶稣被打的时候也问：“我若说的是，你为什么打我呢？”保罗被不公平对待时，也说明了自己的权利。本课看圣经怎样帮助我们在冤屈中交托神、不报复，也在合适的时候说话。"
   en: "At work, at school, at home, or in church, we may be wrongly accused or treated unfairly. How does Scripture teach us to respond? Peter says that Christ, “When he was cursed, he didn't curse back ... but committed himself to him who judges righteously.” Paul says, “Repay no one evil for evil.” Yet when Jesus was struck, he asked, “if well, why do you beat me?” And when Paul was treated unjustly, he stated his rights. This lesson looks at how Scripture helps us entrust ourselves to God in injustice, refuse revenge, and speak up when it is right to do so."
 unit: living
-order: 35
+order: 36
 minutes: 7
 status: published
 review: checked

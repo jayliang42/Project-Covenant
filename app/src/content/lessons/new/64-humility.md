@@ -6,7 +6,7 @@ summary:
   zh: "谦卑常被误会成看不起自己，或者总说“我不行”。圣经说的谦卑，是照着真实的样子看自己：我们所有的都是领受的，我们也需要神的怜悯。耶稣说“我心里柔和谦卑”，还亲自为门徒洗脚。本课看圣经怎样讲骄傲和谦卑，也谈谈在生活中怎样学习谦卑。"
   en: "Humility is often mistaken for looking down on yourself or always saying, “I'm no good.” The humility Scripture describes means seeing yourself as you are: all we have is received, and we need God's mercy. Jesus said, “I am gentle and humble in heart,” and he washed his disciples' feet. This lesson looks at what the Bible says about pride and humility and how to learn humility in daily life."
 unit: living
-order: 21
+order: 22
 minutes: 6
 status: published
 review: checked
