@@ -1219,6 +1219,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '接着想 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Thinking further · Hell and judgment: how could a loving God condemn anyone?" } },
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
     { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
+    { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '接着想 · 圣经支持奴隶制吗？', en: "Thinking further · Does the Bible support slavery?" } },
   ],
   'new/46-singing-together': [
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
@@ -1306,6 +1307,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/38-conflict-in-church', reason: { zh: '背景 · 教会里有矛盾的时候', en: "Background · When there is conflict in the church" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '相关问题 · 教会做过很多错事，基督教还可信吗？', en: "Related question · The church has done great wrong. Can Christianity still be believed?" } },
+  ],
+  'seeking/36-the-bible-and-slavery': [
+    { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '接着想 · 教会做过很多错事，基督教还可信吗？', en: "Thinking further · The church has done great wrong. Can Christianity still be believed?" } },
+    { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '读深一点 · 怎样读旧约的叙事和律法', en: "Going deeper · How to read Old Testament narrative and law" } },
+    { id: 'curious/45-early-believers', reason: { zh: '相关一课 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Related lesson · Ordinary people in the early church" } },
   ],
 };
 
