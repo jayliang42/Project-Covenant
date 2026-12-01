@@ -2112,6 +2112,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
     { id: 'curious/31-elijah', reason: { zh: '入门 · 以利亚：迦密山上的火和微小的声音', en: "First look · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'deeper/126-the-mountain-thread', reason: { zh: '相关一课 · 山的主线：从摩利亚山到“一座高大的山”', en: "Related lesson · The mountain thread: from Mount Moriah to “a great and high mountain”" } },
+    { id: 'deeper/176-the-sea-thread', reason: { zh: '接着读 · 海的主线：从“渊面黑暗”到“海也不再有了”', en: "Next · The sea thread: from “darkness on the surface of the deep” to “the sea is no more”" } },
   ],
   'new/81-far-from-home': [
     { id: 'new/49-hospitality', reason: { zh: '接着读 · 接待：打开家门和饭桌', en: "Next · Hospitality: opening your door and your table" } },
@@ -2142,6 +2143,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告：从耶稣教的主祷文开始', en: "Try it · How to pray, starting with the Lord's Prayer" } },
     { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
+  ],
+  'deeper/176-the-sea-thread': [
+    { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
+    { id: 'deeper/168-fishing-on-galilee', reason: { zh: '背景 · 加利利海上打鱼：门徒原来的行业', en: "Background · Fishing on the Sea of Galilee: the disciples' first trade" } },
+    { id: 'curious/28-jonah', reason: { zh: '入门 · 约拿：一个不愿意去的先知', en: "First look · Jonah: the prophet who did not want to go" } },
+    { id: 'deeper/59-the-exodus-theme', reason: { zh: '相关一课 · 出埃及：贯穿全本圣经的救赎图画', en: "Related lesson · The exodus: a picture of redemption across the whole Bible" } },
   ],
 };
 
