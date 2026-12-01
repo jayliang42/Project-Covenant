@@ -1704,6 +1704,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
+    { id: 'deeper/160-the-rest-thread', reason: { zh: '接着读 · 安息的主线：从第七日到神的子民的安息', en: "Next · The rest thread: from the seventh day to the rest of God's people" } },
   ],
   'new/65-waiting-on-god': [
     { id: 'new/47-hope', reason: { zh: '背景 · 盼望：灵魂的锚', en: "Background · Hope: an anchor for the soul" } },
@@ -1803,6 +1804,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/147-confession-across-traditions', reason: { zh: '相关一课 · 认罪：各传统怎样做', en: "Related lesson · Confession: how the traditions practise it" } },
     { id: 'new/05-baptism-and-communion', reason: { zh: '入门 · 洗礼、圣餐与教会生活', en: "First look · Baptism, Communion, and life in the church" } },
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '接着读 · 属灵恩赐今天还有吗？方言、预言和医病', en: "Next · Are the spiritual gifts still given today? Tongues, prophecy, and healing" } },
+  ],
+  'deeper/160-the-rest-thread': [
+    { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
+    { id: 'new/42-rest-and-sabbath', reason: { zh: '动手做 · 停下来：安息、休息和睡觉', en: "Try it · Stopping: Sabbath, rest, and sleep" } },
+    { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
+    { id: 'deeper/150-the-wilderness-thread', reason: { zh: '相关一课 · 旷野主线：试验、供应和相遇的地方', en: "Related lesson · The wilderness thread: a place of testing, provision, and meeting" } },
   ],
 };
 

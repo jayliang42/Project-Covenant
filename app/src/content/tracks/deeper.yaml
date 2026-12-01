@@ -10,7 +10,7 @@ art: river-of-life
 units:
   - id: whole-bible
     title: { zh: 整本圣经的脉络, en: The shape of the whole Bible }
-    summary: { zh: 圣约、国度、圣殿、出埃及、创造和新创造、羔羊和献祭、牧人和羊群、神的形像、离家和回家、智慧、饼和粮、光、水、山、新郎和新妇、受膏者、树、磐石和石头、后裔和种子、城、旷野、衣服，以及怎样在旧约里读出基督, en: "Covenant, kingdom, temple, the exodus, creation and new creation, the lamb and sacrifice, the shepherd and the flock, the image of God, exile and homecoming, wisdom, bread, light, water, mountains, the bridegroom and bride, the anointed one, trees, rocks and stones, offspring and seed, cities, the wilderness, garments, and reading Christ in the Old Testament" }
+    summary: { zh: 圣约、国度、圣殿、出埃及、创造和新创造、羔羊和献祭、牧人和羊群、神的形像、离家和回家、智慧、饼和粮、光、水、山、新郎和新妇、受膏者、树、磐石和石头、后裔和种子、城、旷野、衣服、安息，以及怎样在旧约里读出基督, en: "Covenant, kingdom, temple, the exodus, creation and new creation, the lamb and sacrifice, the shepherd and the flock, the image of God, exile and homecoming, wisdom, bread, light, water, mountains, the bridegroom and bride, the anointed one, trees, rocks and stones, offspring and seed, cities, the wilderness, garments, rest, and reading Christ in the Old Testament" }
   - id: reading-books
     title: { zh: 读不同的书卷, en: Reading different kinds of books }
     summary: { zh: 上下文、叙事和律法、家谱、诗篇智慧书、上行之诗、先知书、福音书、比喻、书信、启示录、原文和工具书, en: "Context, narrative and law, genealogies, Psalms and wisdom, the Songs of Ascents, prophets, Gospels, parables, letters, Revelation, original languages and tools" }
