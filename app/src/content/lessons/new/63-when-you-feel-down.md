@@ -6,7 +6,7 @@ summary:
   zh: "信徒也会心情低落，有时持续很久。诗人问：“我的心哪，你为何忧闷？”以利亚在罗腾树下求死，保罗说“甚至连活命的指望都绝了”。圣经没有把低落当成信心不够，也没有给简单的答案。本课看圣经里低落的人，神怎样照顾他们，也谈怎样寻求帮助。"
   en: "Believers can feel low too, sometimes for a long time. The psalmist asks, “Why are you in despair, my soul?” Elijah begged to die under a broom tree, and Paul said, “we despaired even of life.” Scripture neither treats low mood as weak faith nor offers easy answers. This lesson looks at people in the Bible who felt low, how God cared for them, and how to seek help."
 unit: living
-order: 24
+order: 25
 minutes: 7
 status: published
 review: checked

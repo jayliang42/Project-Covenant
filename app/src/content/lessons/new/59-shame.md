@@ -6,7 +6,7 @@ summary:
   zh: "罪疚感说：“我做错了。”羞耻感常常说：“我这个人不好，不配被爱。”人第一次犯罪以后，亚当和夏娃就躲了起来。可是神来找他们，为他们做衣服。耶稣接纳一个被人看不起的女人，也“轻看羞辱，忍受了十字架”。本课看圣经怎样讲羞耻，神怎样遮盖和医治，也谈别人伤害造成的羞耻。"
   en: "Guilt says, “I did something wrong.” Shame often says, “I am bad, unworthy of love.” After the first sin Adam and Eve hid. But God came looking for them and made them clothes. Jesus welcomed a woman others despised, and he “endured the cross, despising its shame.” This lesson looks at what Scripture says about shame, how God covers and heals, and shame caused by what others have done to us."
 unit: living
-order: 26
+order: 27
 minutes: 7
 status: published
 review: checked

@@ -1278,7 +1278,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/20-when-suffering-comes', reason: { zh: '背景 · 受苦的时候', en: "Background · When suffering comes" } },
     { id: 'new/14-forgiveness-resurrection-and-life-everlasting', reason: { zh: '相关一课 · 我信罪得赦免，我信身体复活，我信永生', en: "Related lesson · I believe in the forgiveness of sins, the resurrection of the body, and the life everlasting" } },
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '读深一点 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Going deeper · Creation and new creation: from Eden to the New Jerusalem" } },
-    { id: 'new/65-waiting-on-god', reason: { zh: '接着读 · 等候神：还没有答案的时候', en: "Next · Waiting on God: when the answer has not come" } },
+    { id: 'new/83-joy', reason: { zh: '接着读 · 喜乐：在难处中也能喜乐吗？', en: "Next · Joy: can we rejoice even in hard times?" } },
   ],
   'curious/45-early-believers': [
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
@@ -2205,6 +2205,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '相关一课 · 出埃及：贯穿全本圣经的救赎图画', en: "Related lesson · The exodus: a picture of redemption across the whole Bible" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '背景 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Background · The Jerusalem council: must Gentiles keep the law first?" } },
     { id: 'deeper/169-sharing-the-load', reason: { zh: '动手做 · 分担服事：叶忒罗给摩西的建议', en: "Try it · Sharing the load: Jethro's advice to Moses" } },
+  ],
+  'new/83-joy': [
+    { id: 'new/65-waiting-on-god', reason: { zh: '接着读 · 等候神：还没有答案的时候', en: "Next · Waiting on God: when the answer has not come" } },
+    { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
+    { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+    { id: 'curious/71-philippi', reason: { zh: '背景 · 腓立比：一个城里的三个人', en: "Background · Philippi: three people in one city" } },
   ],
 };
 
