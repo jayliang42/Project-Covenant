@@ -1,0 +1,76 @@
+---
+title:
+  zh: "第一次在别人面前开口祷告"
+  en: "Praying aloud with others for the first time"
+summary:
+  zh: "在小组或聚会里，大家轮流祷告，很多刚信主的人会紧张：不知道说什么，怕说错，怕说得不好听。圣经说神看重的是心，不在乎话多。税吏只说了一句话，神就垂听了。本课谈怎样开始在别人面前祷告，几个简单的方法，以及不想开口的时候怎么办。"
+  en: "When people take turns praying in a group or gathering, many new believers feel nervous: they don't know what to say, fear saying it wrong, or worry it won't sound good. Scripture says God looks at the heart and is not impressed by many words. The tax collector prayed one sentence, and God heard him. This lesson discusses how to begin praying aloud with others, some simple ways to do it, and what to do when you'd rather not speak."
+unit: daily
+order: 12
+minutes: 5
+status: published
+review: checked
+art: voices-together
+scripture:
+  - ref: 马太福音 6:7-8
+    refEn: Matthew 6:7-8
+    text:
+      zh: "你们祷告，不可像外邦人，用许多重复话，他们以为话多了必蒙垂听。你们不可效法他们；因为你们没有祈求以先，你们所需用的，你们的父早已知道了。"
+      en: "In praying, don’t use vain repetitions, as the Gentiles do; for they think that they will be heard for their much speaking. Therefore don’t be like them, for your Father knows what things you need, before you ask him."
+  - ref: 罗马书 8:26
+    refEn: Romans 8:26
+    text:
+      zh: "况且，我们的软弱有圣灵帮助；我们本不晓得当怎样祷告，只是圣灵亲自用说不出来的叹息替我们祷告。"
+      en: "In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered."
+reflect:
+  - { zh: "在别人面前祷告，你最担心的是什么？", en: "What worries you most about praying in front of others?" }
+  - { zh: "下次小组祷告时，你可以先准备哪一句简短的祷告？", en: "For your next group prayer time, what short prayer could you prepare?" }
+check:
+  - q: { zh: "耶稣说祷告的时候不要怎样？", en: "What did Jesus say not to do when praying?" }
+    options:
+      - { zh: "用许多重复话，以为话多了必蒙垂听", en: "Use vain repetitions, thinking many words will be heard" }
+      - { zh: "说得太短", en: "Pray too briefly" }
+      - { zh: "用自己的话", en: "Use your own words" }
+    answer: 0
+    explain: { zh: "见马太福音 6:7-8。", en: "See Matthew 6:7-8." }
+  - q: { zh: "罗马书 8:26 说，我们不晓得怎样祷告的时候，谁帮助我们？", en: "According to Romans 8:26, who helps us when we don't know how to pray?" }
+    options:
+      - { zh: "圣灵", en: "The Spirit" }
+      - { zh: "没有人", en: "No one" }
+      - { zh: "只有牧师", en: "Only the pastor" }
+    answer: 0
+    explain: { zh: "见罗马书 8:26。", en: "See Romans 8:26." }
+---
+
+## 紧张是很正常的 | Feeling nervous is normal
+
+第一次在别人面前开口祷告，紧张是很正常的。门徒也曾经对耶稣说：“求主教导我们祷告”（路 11:1）。保罗说：“我们本不晓得当怎样祷告，只是圣灵亲自用说不出来的叹息替我们祷告”（罗 8:26）。祷告是学习来的，也有圣灵的帮助。<br>
+Feeling nervous the first time you pray aloud with others is normal. The disciples once said to Jesus, “Lord, teach us to pray” (Luke 11:1). Paul says, “we don't know how to pray as we ought. But the Spirit himself makes intercession for us” (Romans 8:26). Prayer is learned, and the Spirit helps us.
+
+## 神看重的是心 | God looks at the heart
+
+耶稣说：“你们祷告，不可像外邦人，用许多重复话，他们以为话多了必蒙垂听……你们没有祈求以先，你们所需用的，你们的父早已知道了”（太 6:7-8）。税吏只说了一句：“神啊，开恩可怜我这个罪人！”（路 18:13），耶稣说他回家去算为义了。诗篇说：“在他面前倾心吐意”（诗 62:8）。祷告是对神说话，不是给别人听的演讲。<br>
+Jesus said, “In praying, don't use vain repetitions, as the Gentiles do; for they think that they will be heard for their much speaking ... your Father knows what things you need, before you ask him” (Matthew 6:7-8). The tax collector prayed only one sentence, “God, be merciful to me, a sinner!” (Luke 18:13), and Jesus said he went home justified. The psalm says, “Pour out your heart before him” (Psalm 62:8). Prayer is speaking to God. It is not a speech for others to hear.
+
+## 几个简单的方法 | Some simple ways to begin
+
+- **一两句就够**：例如：“天父，谢谢你今天的保守。求你帮助小明找到工作。奉耶稣的名，阿们。”<br>
+  **One or two sentences are enough**: for example, “Father, thank you for keeping us today. Please help Ming find a job. In Jesus' name, amen.”
+- **用简单的格式**：感谢一件事，为一个人或一件事祈求，奉耶稣的名结束。<br>
+  **Use a simple pattern**: thank God for one thing, ask for one person or need, and close in Jesus' name.
+- **用经文祷告**：读一节诗篇，用自己的话说给神听。<br>
+  **Pray with Scripture**: read a verse from the Psalms and say it to God in your own words.
+- **说“阿们”也是参与**：别人祷告的时候，你心里同意，说“阿们”，也是一起祷告（林前 14:16）。<br>
+  **Saying “amen” is taking part**: when others pray and you agree in your heart and say “amen,” you are praying together too (1 Corinthians 14:16).
+- **先在家里练习**：自己出声祷告，慢慢就会习惯。<br>
+  **Practise at home first**: praying aloud by yourself helps you get used to it.
+
+## 一起祷告的力量 | The strength of praying together
+
+早期的信徒常常一起祷告。他们“同心合意地高声向神说：主啊！你是造天、地、海，和其中万物的”（徒 4:24）。彼得在监里的时候，“好些人聚集祷告”（徒 12:12）。耶稣说：“若是你们中间有两个人在地上同心合意地求什么事，我在天上的父必为他们成全”（太 18:19）。<br>
+The early believers often prayed together. “They lifted up their voice to God with one accord, and said, ‘O Lord, you are God, who made the heaven, the earth, the sea, and all that is in them’” (Acts 4:24). While Peter was in prison, “many were gathered together and were praying” (Acts 12:12). Jesus said, “if two of you will agree on earth concerning anything that they will ask, it will be done for them by my Father who is in heaven” (Matthew 18:19).
+
+## 还不想开口的时候 | When you're not ready to speak
+
+如果你还不想出声祷告，可以先默默祷告，或者告诉带领的人：“今天我先听。”好的小组不会勉强人。“怎样祷告：从耶稣教的主祷文开始”和“为别人祷告”两课有更多帮助，带领小组的人可以读“怎样带领大家一起祷告”一课。<br>
+If you are not ready to pray aloud yet, you can pray silently, or tell the leader, “I'll listen today.” A good group will not pressure anyone. The lessons on how to pray and on praying for others offer more help, and group leaders can read the lesson on leading prayer together.

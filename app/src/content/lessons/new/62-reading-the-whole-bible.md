@@ -6,7 +6,7 @@ summary:
   zh: "每天读一点圣经是好习惯。读了一段时间以后，很多人想把整本圣经从头到尾读一遍。本课看圣经怎样鼓励人“天天考查圣经”，介绍几种常见的读经方式：按书卷顺序、新旧约交替、大致按时间顺序、按主题，也给一些读到难处时的建议。"
   en: "Reading a little Scripture each day is a good habit. After a while many people want to read the whole Bible from beginning to end. This lesson looks at how Scripture encourages “examining the Scriptures daily,” introduces several common approaches: in book order, alternating Old and New Testaments, roughly in time order, and by theme, and offers suggestions for the hard parts."
 unit: daily
-order: 15
+order: 16
 minutes: 6
 status: published
 review: checked
