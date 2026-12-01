@@ -1061,6 +1061,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/23-guide-psalms', reason: { zh: '读深一点 · 逐卷导读：诗篇', en: "Going deeper · Book guide: Psalms" } },
     { id: 'new/52-praying-for-others', reason: { zh: '接着读 · 为别人祷告', en: "Next · Praying for others" } },
     { id: 'seeking/52-imprecatory-psalms', reason: { zh: '相关问题 · 诗篇里求神报应的祷告，怎么读？', en: "Related question · How should we read the psalms that call down judgment?" } },
+    { id: 'new/86-pauls-prayers', reason: { zh: '相关一课 · 跟着保罗为人祷告：书信里的几段祷告', en: "Related lesson · Praying with Paul: the prayers in his letters" } },
   ],
   'deeper/113-greek-philosophy-and-the-gospel': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
@@ -1425,7 +1426,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/29-small-groups', reason: { zh: '动手做 · 小组和团契：在几个人中间成长', en: "Try it · Small groups and fellowship: growing among a few" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
     { id: 'deeper/58-leading-prayer-together', reason: { zh: '读深一点 · 怎样带领大家一起祷告', en: "Going deeper · How to lead a group in prayer" } },
-    { id: 'new/69-praying-aloud', reason: { zh: '接着读 · 第一次在别人面前开口祷告', en: "Next · Praying aloud with others for the first time" } },
+    { id: 'new/86-pauls-prayers', reason: { zh: '接着读 · 跟着保罗为人祷告：书信里的几段祷告', en: "Next · Praying with Paul: the prayers in his letters" } },
   ],
   'seeking/38-why-animal-sacrifices': [
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '读深一点 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Going deeper · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
@@ -2360,6 +2361,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/138-the-herods', reason: { zh: '接着读 · 新约里的几个希律', en: "Next · The Herods of the New Testament" } },
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
     { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '相关一课 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Related lesson · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
+  ],
+  'new/86-pauls-prayers': [
+    { id: 'new/69-praying-aloud', reason: { zh: '接着读 · 第一次在别人面前开口祷告', en: "Next · Praying aloud with others for the first time" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '相关一课 · 用诗篇祷告', en: "Related lesson · Praying the Psalms" } },
+    { id: 'deeper/52-guide-ephesians', reason: { zh: '读深一点 · 逐卷导读：以弗所书', en: "Going deeper · Book guide: Ephesians" } },
   ],
 };
 
