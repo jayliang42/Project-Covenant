@@ -130,8 +130,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'curious/13-the-empty-tomb': [
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 历史学家怎样看复活', en: 'Checking the evidence · How historians see the resurrection' } },
-    { id: 'curious/14-the-church-begins', reason: { zh: '接着读 · 教会是怎样开始的', en: 'Next · How the church began' } },
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '背景 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Background · The women who followed Jesus: from Galilee to the empty tomb" } },
+    { id: 'curious/59-after-the-resurrection', reason: { zh: '接着读 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Next · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
   ],
   'curious/14-the-church-begins': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗去过的罗马城市', en: 'Background · The Roman cities Paul visited' } },
@@ -1537,6 +1537,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/132-the-tree-thread', reason: { zh: '相关一课 · 树的主线：从伊甸园的生命树到新耶路撒冷的生命树', en: "Related lesson · The tree thread" } },
     { id: 'deeper/106-exile-and-homecoming', reason: { zh: '背景 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Background · Exile and homecoming: from east of Eden to the new Jerusalem" } },
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '入门 · 故事的结局：新天新地', en: "First look · How the story ends: a new heaven and a new earth" } },
+  ],
+  'curious/59-after-the-resurrection': [
+    { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
+    { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Checking the evidence · Did Jesus really rise? How historians look at the evidence" } },
+    { id: 'new/07-doubt-and-temptation', reason: { zh: '动手做 · 有疑惑、受试探的时候', en: "Try it · When doubts and temptations come" } },
+    { id: 'curious/14-the-church-begins', reason: { zh: '接着读 · 从耶路撒冷到地极：教会是怎样开始的', en: "Next · From Jerusalem to the ends of the earth: how the church began" } },
   ],
 };
 
