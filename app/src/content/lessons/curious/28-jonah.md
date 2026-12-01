@@ -6,7 +6,7 @@ summary:
   zh: "神叫约拿去敌国的大城尼尼微传警告，约拿却坐船往反方向逃。这卷只有四章的书里有一条大鱼，但它的重点是神的怜悯有多宽，以及人心里有多不愿意别人蒙怜悯。"
   en: "God sent Jonah to warn Nineveh, a great city of an enemy nation, but Jonah took a ship in the opposite direction. This four-chapter book has a great fish in it, but its focus is how wide God's mercy is, and how unwilling the human heart can be for others to receive it."
 unit: big-story
-order: 27
+order: 28
 minutes: 6
 status: published
 review: checked

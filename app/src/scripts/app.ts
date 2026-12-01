@@ -1745,10 +1745,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/106-exile-and-homecoming', reason: { zh: '相关一课 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Related lesson · Exile and homecoming: from east of Eden to the new Jerusalem" } },
   ],
   'curious/68-hezekiah-and-josiah': [
-    { id: 'curious/28-jonah', reason: { zh: '接着读 · 约拿：一个不愿意去的先知', en: "Next · Jonah: the prophet who did not want to go" } },
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳：以色列在等什么？', en: "Background · Kings, prophets, and exile: what was Israel waiting for?" } },
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
+    { id: 'curious/80-zephaniah', reason: { zh: '接着读 · 西番雅：耶和华的大日和因你欢呼的神', en: "Next · Zephaniah: the great day of Yahweh and the God who sings over you" } },
   ],
   'seeking/46-what-does-born-again-mean': [
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '背景 · “信”是什么意思？', en: "Background · What does it mean to \"believe\"?" } },
@@ -1963,6 +1963,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
     { id: 'curious/65-the-good-samaritan', reason: { zh: '相关一课 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Related lesson · The parable of the Good Samaritan: who is my neighbour?" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
+  ],
+  'curious/80-zephaniah': [
+    { id: 'curious/28-jonah', reason: { zh: '接着读 · 约拿：一个不愿意去的先知', en: "Next · Jonah: the prophet who did not want to go" } },
+    { id: 'curious/68-hezekiah-and-josiah', reason: { zh: '背景 · 希西家和约西亚：两位归向神的王', en: "Background · Hezekiah and Josiah: two kings who turned to God" } },
+    { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
+    { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
+    { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
   ],
 };
 
