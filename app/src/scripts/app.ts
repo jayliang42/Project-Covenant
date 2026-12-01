@@ -1172,9 +1172,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
   ],
   'curious/42-solomon': [
-    { id: 'curious/11-kings-prophets-exile', reason: { zh: '接着读 · 君王、先知和被掳：以色列在等什么？', en: "Next · Kings, prophets, and exile: what was Israel waiting for?" } },
     { id: 'deeper/111-the-wisdom-thread', reason: { zh: '读深一点 · 智慧主线：从“敬畏耶和华”到“基督是神的智慧”', en: "Going deeper · The wisdom thread" } },
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
+    { id: 'curious/54-job', reason: { zh: '接着读 · 约伯：一个向神发问的义人', en: "Next · Job: a righteous man who questioned God" } },
   ],
   'new/44-listening-to-a-sermon': [
     { id: 'new/28-why-gather-every-week', reason: { zh: '背景 · 为什么每周聚会：主日崇拜里有什么', en: "Background · Why gather every week: what happens in Sunday worship" } },
@@ -1357,6 +1357,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '相关一课 · 神的国：从旧约的盼望到“已经”和“还没有”', en: "Related lesson · The kingdom of God: from Old Testament hope to “already” and “not yet”" } },
     { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread" } },
     { id: 'curious/27-peter', reason: { zh: '入门 · 彼得：跌倒又被挽回的门徒', en: "First look · Peter: the disciple who fell and was restored" } },
+  ],
+  'curious/54-job': [
+    { id: 'curious/31-elijah', reason: { zh: '接着读 · 以利亚：迦密山上的火和微小的声音', en: "Next · Elijah: fire on Mount Carmel and a still small voice" } },
+    { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
+    { id: 'deeper/50-guide-job', reason: { zh: '读深一点 · 逐卷导读：约伯记', en: "Going deeper · Book guide: Job" } },
+    { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
   ],
 };
 
