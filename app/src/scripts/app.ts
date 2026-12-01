@@ -1942,11 +1942,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/75-inside-and-outside', reason: { zh: '接着读 · 表里如一：人前和暗中一样', en: "Next · The same inside and out: in public and in secret" } },
   ],
   'curious/77-lazarus': [
-    { id: 'curious/18-people-jesus-met', reason: { zh: '接着读 · 耶稣遇见的三个人', en: "Next · Three people Jesus met" } },
     { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
     { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
+    { id: 'curious/92-mary-and-martha', reason: { zh: '接着读 · 马大和马利亚：忙着伺候和坐在脚前', en: "Next · Martha and Mary: busy serving and sitting at his feet" } },
   ],
   'seeking/48-why-do-the-wicked-prosper': [
     { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '接着想 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Thinking further · What is the “unforgivable sin”? Could I have committed it?" } },
@@ -2217,6 +2217,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
     { id: 'deeper/80-the-english-bible', reason: { zh: '相关一课 · 英文圣经的故事：从威克里夫到钦定本', en: "Related lesson · The story of the English Bible: from Wycliffe to the King James Version" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
+  ],
+  'curious/92-mary-and-martha': [
+    { id: 'curious/18-people-jesus-met', reason: { zh: '接着读 · 耶稣遇见的三个人', en: "Next · Three people Jesus met" } },
+    { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
+    { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
+    { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
   ],
 };
 
