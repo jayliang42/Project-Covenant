@@ -144,7 +144,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/14-the-church-begins': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗去过的罗马城市', en: 'Background · The Roman cities Paul visited' } },
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '相关一课 · 圣灵是谁', en: 'Related lesson · Who the Holy Spirit is' } },
-    { id: 'curious/35-stephen-and-philip', reason: { zh: '接着读 · 司提反和腓利：福音走出耶路撒冷', en: "Next · Stephen and Philip" } },
+    { id: 'curious/110-ananias-and-sapphira', reason: { zh: '接着读 · 亚拿尼亚和撒非喇：在奉献上说谎', en: "Next · Ananias and Sapphira: lying about a gift" } },
   ],
   'curious/15-new-heaven-new-earth': [
     { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: 'Going deeper · How to read Revelation' } },
@@ -2034,6 +2034,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/66-evening-review', reason: { zh: '动手做 · 一天结束的时候：感恩、省察和交托', en: "Try it · At the end of the day: thanks, reflection, and rest" } },
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '背景 · 登山宝训：一段一段读马太福音 5–7 章', en: "Background · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
     { id: 'new/53-phones-and-screens', reason: { zh: '相关一课 · 手机和网络：在屏幕前跟随耶稣', en: "Related lesson · Phones and the internet: following Jesus in front of a screen" } },
+    { id: 'curious/110-ananias-and-sapphira', reason: { zh: '相关一课 · 亚拿尼亚和撒非喇：在奉献上说谎', en: "Related lesson · Ananias and Sapphira: lying about a gift" } },
   ],
   'deeper/165-how-god-reveals-himself': [
     { id: 'seeking/03-does-god-exist', reason: { zh: '入门 · 有神吗？可以从哪里开始想这个问题', en: "First look · Does God exist? Where to start thinking about it" } },
@@ -2492,6 +2493,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/33-esther', reason: { zh: '接着读 · 以斯帖：没有提到神名字的书', en: "Next · Esther: the book that never names God" } },
     { id: 'curious/101-uzziah', reason: { zh: '相关一课 · 乌西雅：强盛以后心高气傲的王', en: "Related lesson · Uzziah: the king whose heart was lifted up when he grew strong" } },
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
+  ],
+  'curious/110-ananias-and-sapphira': [
+    { id: 'curious/35-stephen-and-philip', reason: { zh: '接着读 · 司提反和腓利：福音走出耶路撒冷', en: "Next · Stephen and Philip" } },
+    { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
+    { id: 'new/75-inside-and-outside', reason: { zh: '相关一课 · 表里如一：人前和暗中一样', en: "Related lesson · The same inside and out: in public and in secret" } },
   ],
 };
 
