@@ -6,7 +6,7 @@ summary:
   zh: "亲人离世是人生最痛的经历之一。有的信徒以为，有信心就不应该太难过。圣经并不这样说：耶稣在拉撒路的坟前哭了，大卫为儿子痛哭，诗篇里有很多哀歌。本课讲到哀伤本身不是缺乏信心，信徒怎样带着盼望哀伤，亲人不信主时怎样面对，以及怎样陪伴自己和别人度过哀伤。"
   en: "The death of someone you love is among life's deepest pains. Some believers think that with enough faith they should not grieve much. Scripture says otherwise: Jesus wept at Lazarus's tomb, David wept for his son, and the Psalms are full of laments. This lesson considers that grief is not a lack of faith, how believers grieve with hope, how to face the death of a loved one who did not believe, and how to walk through grief yourself and with others."
 unit: living
-order: 12
+order: 13
 minutes: 7
 status: published
 review: checked

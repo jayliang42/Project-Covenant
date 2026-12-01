@@ -314,7 +314,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/18-work-and-study': [
     { id: 'new/11-gifts-and-serving', reason: { zh: '相关一课 · 每个人都有用处', en: "Related lesson · Everyone has a part" } },
     { id: 'deeper/15-the-reformation', reason: { zh: '读深一点 · 宗教改革和“信徒皆祭司”', en: "Going deeper · The Reformation and the priesthood of all believers" } },
-    { id: 'new/42-rest-and-sabbath', reason: { zh: '接着读 · 停下来：安息、休息和睡觉', en: "Next · Stopping: Sabbath, rest, and sleep" } },
+    { id: 'new/70-using-time', reason: { zh: '接着读 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Next · Making the most of time: diligent, without being swallowed by busyness" } },
   ],
   'new/19-making-decisions': [
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 为这个决定祷告', en: "Try it · Pray about the decision" } },
@@ -1850,6 +1850,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/56-disagreeing-in-love', reason: { zh: '相关一课 · 在次要的事上意见不同：罗马书 14 章', en: "Related lesson · Disagreeing on secondary matters: Romans 14" } },
     { id: 'seeking/12-grace', reason: { zh: '背景 · 恩典：为什么得救不能靠自己挣？', en: "Background · Grace: why salvation can't be earned" } },
     { id: 'curious/64-amos-and-micah', reason: { zh: '相关一课 · 阿摩司和弥迦：神向你所要的是什么', en: "Related lesson · Amos and Micah: what God requires of you" } },
+  ],
+  'new/70-using-time': [
+    { id: 'new/42-rest-and-sabbath', reason: { zh: '接着读 · 停下来：安息、休息和睡觉', en: "Next · Stopping: Sabbath, rest, and sleep" } },
+    { id: 'new/18-work-and-study', reason: { zh: '背景 · 工作和学业也是事奉', en: "Background · Work and study are service too" } },
+    { id: 'new/53-phones-and-screens', reason: { zh: '相关一课 · 手机和网络：在屏幕前跟随耶稣', en: "Related lesson · Phones and the internet: following Jesus in front of a screen" } },
+    { id: 'deeper/160-the-rest-thread', reason: { zh: '读深一点 · 安息的主线：从第七日到神的子民的安息', en: "Going deeper · The rest thread: from the seventh day to the rest of God's people" } },
   ],
 };
 
