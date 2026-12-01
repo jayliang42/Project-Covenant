@@ -1264,6 +1264,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'deeper/41-women-in-ministry', reason: { zh: '读深一点 · 女性在教会中的服事：几种看法', en: "Going deeper · Women in church ministry: several views" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
+    { id: 'curious/58-paul-to-rome', reason: { zh: '接着读 · 保罗到罗马：风暴、船难和一个敞开的结尾', en: "Next · Paul to Rome: storm, shipwreck, and an open ending" } },
   ],
   'curious/46-jeremiah': [
     { id: 'curious/30-daniel', reason: { zh: '接着读 · 但以理：在异乡忠心的人', en: "Next · Daniel: faithful in a foreign land" } },
@@ -1471,6 +1472,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关一课 · 成功神学：信心会带来健康和财富吗？', en: "Related lesson · The prosperity gospel: does faith bring health and wealth?" } },
     { id: 'deeper/116-weights-and-measures', reason: { zh: '背景 · 圣经里的长度和容量：肘、里和伊法', en: "Background · Measures in the Bible: cubits, stadia, and ephahs" } },
+  ],
+  'curious/58-paul-to-rome': [
+    { id: 'curious/15-new-heaven-new-earth', reason: { zh: '接着读 · 故事的结局：新天新地', en: "Next · How the story ends: a new heaven and a new earth" } },
+    { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
+    { id: 'deeper/138-the-herods', reason: { zh: '相关一课 · 新约里的几个希律', en: "Related lesson · The Herods of the New Testament" } },
+    { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
   ],
 };
 
