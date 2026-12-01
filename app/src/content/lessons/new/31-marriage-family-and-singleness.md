@@ -6,7 +6,7 @@ summary:
   zh: "信主以后，夫妻、父母、儿女的关系会有什么不同？配偶还没有信主怎么办？单身的人在教会里是不是“少了什么”？本课介绍圣经对婚姻、家庭和单身的基本教导，以及几条实际的建议。"
   en: "After coming to faith, how do relationships between husband and wife, parents and children change? What if your spouse does not yet believe? Are single people in the church “missing something”? This lesson introduces the Bible's basic teaching on marriage, family, and singleness, with some practical suggestions."
 unit: living
-order: 27
+order: 28
 minutes: 8
 status: published
 review: checked

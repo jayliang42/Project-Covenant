@@ -1367,6 +1367,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after we die?" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '读深一点 · 陪伴受苦的人：探访、倾听和关怀', en: "Going deeper · Walking with those who suffer: visiting, listening, and care" } },
+    { id: 'new/82-funerals', reason: { zh: '接着读 · 参加丧礼：陪伴哀哭的人，也带着盼望', en: "Next · At a funeral: staying with those who mourn, and holding on to hope" } },
   ],
   'new/51-anger': [
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
@@ -2149,6 +2150,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/168-fishing-on-galilee', reason: { zh: '背景 · 加利利海上打鱼：门徒原来的行业', en: "Background · Fishing on the Sea of Galilee: the disciples' first trade" } },
     { id: 'curious/28-jonah', reason: { zh: '入门 · 约拿：一个不愿意去的先知', en: "First look · Jonah: the prophet who did not want to go" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '相关一课 · 出埃及：贯穿全本圣经的救赎图画', en: "Related lesson · The exodus: a picture of redemption across the whole Bible" } },
+  ],
+  'new/82-funerals': [
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Related lesson · Qingming, New Year, and ancestral rites: how believers honour their ancestors" } },
+    { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '读深一点 · 陪伴受苦的人：探访、倾听和关怀', en: "Going deeper · Walking with those who suffer: visiting, listening, and care" } },
+    { id: 'curious/77-lazarus', reason: { zh: '入门 · 拉撒路：耶稣哭了，又叫死人出来', en: "First look · Lazarus: Jesus wept, and called the dead man out" } },
   ],
 };
 
