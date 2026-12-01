@@ -1197,7 +1197,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/22-feasts-of-israel', reason: { zh: '相关一课 · 圣经里的节期：以色列人一年怎样过', en: "Related lesson · The feasts of the Bible: Israel's year" } },
     { id: 'deeper/60-reading-the-parables', reason: { zh: '相关一课 · 怎样读耶稣的比喻', en: "Related lesson · How to read Jesus' parables" } },
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
-    { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
+    { id: 'deeper/192-houses-in-the-bible', reason: { zh: '接着读 · 圣经里的房子：房顶、楼房和院子', en: "Next · Houses in the Bible: roofs, upper rooms, and courtyards" } },
   ],
   'curious/40-women-who-followed-jesus': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '接着读 · 第三天的早晨：耶稣复活了', en: "Next · The morning of the third day: Jesus is risen" } },
@@ -1374,6 +1374,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/34-loving-your-neighbour', reason: { zh: '接着读 · 爱邻舍：关心身边有需要的人', en: "Next · Loving your neighbour: caring for people in need around you" } },
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '读深一点 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Going deeper · Welcoming newcomers: helping first-time visitors feel at home" } },
     { id: 'new/43-friendship', reason: { zh: '相关一课 · 朋友：圣经怎样讲友谊', en: "Related lesson · Friends: what the Bible says about friendship" } },
+    { id: 'deeper/192-houses-in-the-bible', reason: { zh: '背景 · 圣经里的房子：房顶、楼房和院子', en: "Background · Houses in the Bible: roofs, upper rooms, and courtyards" } },
   ],
   'curious/52-hagar': [
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
@@ -2418,6 +2419,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/190-spurgeon', reason: { zh: '相关一课 · 司布真：伦敦的讲道人和他的忧郁', en: "Related lesson · Charles Spurgeon: London's preacher and his darkness" } },
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
+  ],
+  'deeper/192-houses-in-the-bible': [
+    { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
+    { id: 'deeper/105-the-land-of-the-bible', reason: { zh: '背景 · 圣经的地理：山地、谷地、湖和沙漠', en: "Background · The geography of the Bible: hills, valleys, a lake, and the wilderness" } },
+    { id: 'new/49-hospitality', reason: { zh: '相关一课 · 接待：打开家门和饭桌', en: "Related lesson · Hospitality: opening your door and your table" } },
   ],
 };
 
