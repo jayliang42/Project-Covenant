@@ -1644,6 +1644,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'deeper/126-the-mountain-thread', reason: { zh: '相关一课 · 山的主线：从摩利亚山到“一座高大的山”', en: "Related lesson · The mountain thread: from Mount Moriah to “a great and high mountain”" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '读深一点 · 逐卷导读：诗篇', en: "Going deeper · Book guide: Psalms" } },
+    { id: 'deeper/194-travel-in-the-bible', reason: { zh: '背景 · 圣经时代怎样出门：结伴步行、驴、车和船', en: "Background · Travel in biblical times: walking together, donkeys, chariots, and ships" } },
   ],
   'curious/60-the-man-born-blind': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
@@ -2427,9 +2428,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/193-food-in-the-bible', reason: { zh: '接着读 · 圣经里的饮食：饼、鱼、油和酒', en: "Next · Food in the Bible: bread, fish, oil, and wine" } },
   ],
   'deeper/193-food-in-the-bible': [
-    { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
     { id: 'deeper/118-the-bread-thread', reason: { zh: '读深一点 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Going deeper · The bread thread: from manna in the wilderness to “the bread of life”" } },
     { id: 'new/49-hospitality', reason: { zh: '相关一课 · 接待：打开家门和饭桌', en: "Related lesson · Hospitality: opening your door and your table" } },
+    { id: 'deeper/194-travel-in-the-bible', reason: { zh: '接着读 · 圣经时代怎样出门：结伴步行、驴、车和船', en: "Next · Travel in biblical times: walking together, donkeys, chariots, and ships" } },
+  ],
+  'deeper/194-travel-in-the-bible': [
+    { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
+    { id: 'deeper/149-songs-of-ascents', reason: { zh: '相关一课 · 上行之诗：诗篇 120–134 篇', en: "Related lesson · The Songs of Ascents: Psalms 120–134" } },
+    { id: 'curious/58-paul-to-rome', reason: { zh: '相关一课 · 保罗到罗马：风暴、船难和一个敞开的结尾', en: "Related lesson · Paul to Rome: storm, shipwreck, and an open ending" } },
   ],
 };
 
