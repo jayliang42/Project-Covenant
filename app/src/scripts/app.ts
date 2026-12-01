@@ -274,6 +274,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/03-how-the-bible-came-to-us', reason: { zh: '概览 · 圣经是怎样传下来的', en: 'Overview · How the Bible came to us' } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 对照几个译本', en: 'Try it · Comparing translations' } },
     { id: 'deeper/80-the-english-bible', reason: { zh: '背景 · 英文圣经的故事', en: "Background · The story of the English Bible" } },
+    { id: 'deeper/198-liang-fa', reason: { zh: '相关一课 · 梁发：刻字工人和第一位华人新教传道人', en: "Related lesson · Liang Fa: the woodblock carver who became the first Chinese Protestant evangelist" } },
   ],
   'deeper/17-justification-and-sanctification': [
     { id: 'seeking/12-grace', reason: { zh: '背景 · 恩典', en: 'Background · Grace' } },
@@ -497,8 +498,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '先读 · 中文圣经的历史', en: "Read first · The history of the Chinese Bible" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关一课 · 祭祖和礼仪之争', en: "Related lesson · Ancestor rites and the Rites Controversy" } },
     { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖', en: "Related lesson · Qingming, New Year, and ancestral rites" } },
-    { id: 'deeper/183-hudson-taylor', reason: { zh: '接着读 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Next · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/184-xi-shengmo', reason: { zh: '相关一课 · 席胜魔：山西的读书人、戒烟局和牧师', en: "Related lesson · Xi Shengmo: a Shanxi scholar, opium refuges, and a pastor" } },
+    { id: 'deeper/198-liang-fa', reason: { zh: '接着读 · 梁发：刻字工人和第一位华人新教传道人', en: "Next · Liang Fa: the woodblock carver who became the first Chinese Protestant evangelist" } },
   ],
   'deeper/35-marriage-divorce-remarriage': [
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕和和好', en: "Related lesson · Forgiveness and reconciliation" } },
@@ -2510,6 +2511,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/171-descended-to-the-dead', reason: { zh: '接着读 · “降在阴间”：使徒信经里一句有争议的话', en: "Next · “He descended to the dead”: a disputed line in the Apostles' Creed" } },
     { id: 'new/25-growing-in-character', reason: { zh: '相关一课 · 品格的成长：圣灵所结的果子', en: "Related lesson · Growing in character: the fruit of the Spirit" } },
     { id: 'new/66-evening-review', reason: { zh: '动手做 · 一天结束的时候：感恩、省察和交托', en: "Try it · At the end of the day: thanks, reflection, and rest" } },
+  ],
+  'deeper/198-liang-fa': [
+    { id: 'deeper/183-hudson-taylor', reason: { zh: '接着读 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Next · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
   ],
 };
 
