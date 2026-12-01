@@ -1831,7 +1831,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
     { id: 'new/67-fortune-and-luck', reason: { zh: '相关一课 · 算命、风水和运气：信徒怎样看', en: "Related lesson · Fortune-telling, feng shui, and luck: how believers see them" } },
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
-    { id: 'curious/84-ephesus', reason: { zh: '接着读 · 以弗所：焚烧邪术书和一场骚乱', en: "Next · Ephesus: burning magic books and a riot" } },
+    { id: 'curious/88-apollos', reason: { zh: '接着读 · 亚波罗：有口才、也肯受教的传道人', en: "Next · Apollos: an eloquent preacher who was willing to learn" } },
   ],
   'new/68-praying-for-leaders': [
     { id: 'new/56-disagreeing-in-love', reason: { zh: '接着读 · 在次要的事上意见不同：罗马书 14 章', en: "Next · Disagreeing on secondary matters: Romans 14" } },
@@ -2174,6 +2174,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/51-anger', reason: { zh: '动手做 · 生气的时候', en: "Try it · When you are angry" } },
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
+  ],
+  'curious/88-apollos': [
+    { id: 'curious/84-ephesus', reason: { zh: '接着读 · 以弗所：焚烧邪术书和一场骚乱', en: "Next · Ephesus: burning magic books and a riot" } },
+    { id: 'curious/45-early-believers', reason: { zh: '相关一课 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Related lesson · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
+    { id: 'deeper/67-guide-1-corinthians', reason: { zh: '读深一点 · 逐卷导读：哥林多前书', en: "Going deeper · Book guide: 1 Corinthians" } },
+    { id: 'new/64-humility', reason: { zh: '动手做 · 谦卑：看自己合乎中道', en: "Try it · Humility: thinking of yourself rightly" } },
   ],
 };
 
