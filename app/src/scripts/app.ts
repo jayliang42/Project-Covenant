@@ -1243,7 +1243,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/10-out-of-egypt', reason: { zh: '背景 · 出埃及：神先拯救，再立约', en: "Background · Out of Egypt: God rescues first, then makes a covenant" } },
     { id: 'deeper/22-guide-exodus', reason: { zh: '读深一点 · 逐卷导读：出埃及记', en: "Going deeper · Book guide: Exodus" } },
     { id: 'deeper/117-the-names-of-god', reason: { zh: '相关一课 · 神的名字：神、耶和华、全能者和阿爸父', en: "Related lesson · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
-    { id: 'curious/74-wilderness-years', reason: { zh: '接着读 · 旷野四十年：十二个探子和铜蛇', en: "Next · Forty years in the wilderness: twelve spies and a bronze serpent" } },
+    { id: 'curious/91-miriam', reason: { zh: '接着读 · 米利暗：河边的姊姊、海边的歌者', en: "Next · Miriam: the sister by the river and the singer by the sea" } },
   ],
   'seeking/34-same-god-in-both-testaments': [
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '接着想 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Thinking further · Hell and judgment: how could a loving God condemn anyone?" } },
@@ -2192,6 +2192,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
     { id: 'new/45-contentment', reason: { zh: '动手做 · 知足：不再和别人比', en: "Try it · Contentment: no longer comparing" } },
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
+  ],
+  'curious/91-miriam': [
+    { id: 'curious/74-wilderness-years', reason: { zh: '接着读 · 旷野四十年：十二个探子和铜蛇', en: "Next · Forty years in the wilderness: twelve spies and a bronze serpent" } },
+    { id: 'curious/44-moses', reason: { zh: '背景 · 摩西：从尼罗河里的篮子到尼波山顶', en: "Background · Moses: from a basket on the Nile to the top of Mount Nebo" } },
+    { id: 'new/46-singing-together', reason: { zh: '动手做 · 为什么唱诗：一起歌唱的信仰', en: "Try it · Why we sing: a faith that sings together" } },
+    { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
   ],
 };
 

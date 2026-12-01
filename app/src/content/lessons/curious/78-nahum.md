@@ -6,7 +6,7 @@ summary:
   zh: "约拿书里，尼尼微人悔改，神后悔不降灾。那鸿书却宣告这座“流人血的城”要倾覆。同一座城，为什么有两个不同的结局？两卷书都引用了神向摩西宣告的名：约拿说神“有恩典、有怜悯……不轻易发怒”，那鸿说神“不轻易发怒……万不以有罪的为无罪”。本课把这两卷书放在一起读。"
   en: "In Jonah, Nineveh repents and God relents from disaster. Nahum, however, announces that this “bloody city” will fall. Why two different outcomes for the same city? Both books echo the name God proclaimed to Moses: Jonah says God is “gracious ... merciful, slow to anger,” while Nahum says God is “slow to anger ... and will by no means leave the guilty unpunished.” This lesson reads the two books together."
 unit: big-story
-order: 34
+order: 35
 minutes: 6
 status: published
 review: checked
