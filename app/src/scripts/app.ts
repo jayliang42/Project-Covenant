@@ -975,7 +975,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/31-elijah': [
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
-    { id: 'curious/51-elisha-and-naaman', reason: { zh: '接着读 · 以利沙和乃缦：在约旦河里沐浴七回', en: "Next · Elisha and Naaman: washing seven times in the Jordan" } },
+    { id: 'curious/89-jehoshaphat', reason: { zh: '接着读 · 约沙法：“我们的眼目单仰望你”', en: "Next · Jehoshaphat: “our eyes are on you”" } },
   ],
   'deeper/104-augustine': [
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Background · Early Christians in the Roman Empire" } },
@@ -2180,6 +2180,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/45-early-believers', reason: { zh: '相关一课 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Related lesson · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '读深一点 · 逐卷导读：哥林多前书', en: "Going deeper · Book guide: 1 Corinthians" } },
     { id: 'new/64-humility', reason: { zh: '动手做 · 谦卑：看自己合乎中道', en: "Try it · Humility: thinking of yourself rightly" } },
+  ],
+  'curious/89-jehoshaphat': [
+    { id: 'curious/51-elisha-and-naaman', reason: { zh: '接着读 · 以利沙和乃缦：在约旦河里沐浴七回', en: "Next · Elisha and Naaman: washing seven times in the Jordan" } },
+    { id: 'deeper/98-guide-chronicles', reason: { zh: '读深一点 · 逐卷导读：历代志', en: "Going deeper · Book guide: Chronicles" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+    { id: 'new/27-fasting', reason: { zh: '动手做 · 禁食：为什么，怎样做', en: "Try it · Fasting: why and how" } },
   ],
 };
 
