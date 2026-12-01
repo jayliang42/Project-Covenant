@@ -2150,6 +2150,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/168-fishing-on-galilee', reason: { zh: '背景 · 加利利海上打鱼：门徒原来的行业', en: "Background · Fishing on the Sea of Galilee: the disciples' first trade" } },
     { id: 'curious/28-jonah', reason: { zh: '入门 · 约拿：一个不愿意去的先知', en: "First look · Jonah: the prophet who did not want to go" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '相关一课 · 出埃及：贯穿全本圣经的救赎图画', en: "Related lesson · The exodus: a picture of redemption across the whole Bible" } },
+    { id: 'deeper/178-the-yoke-thread', reason: { zh: '接着读 · 轭的主线：从“折断你们所负的轭”到“我的轭是容易的”', en: "Next · The yoke thread: from “I have broken the bars of your yoke” to “my yoke is easy”" } },
   ],
   'new/82-funerals': [
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
@@ -2198,6 +2199,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/44-moses', reason: { zh: '背景 · 摩西：从尼罗河里的篮子到尼波山顶', en: "Background · Moses: from a basket on the Nile to the top of Mount Nebo" } },
     { id: 'new/46-singing-together', reason: { zh: '动手做 · 为什么唱诗：一起歌唱的信仰', en: "Try it · Why we sing: a faith that sings together" } },
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
+  ],
+  'deeper/178-the-yoke-thread': [
+    { id: 'deeper/160-the-rest-thread', reason: { zh: '相关一课 · 安息的主线：从第七日到神的子民的安息', en: "Related lesson · The rest thread: from the seventh day to the rest of God's people" } },
+    { id: 'deeper/59-the-exodus-theme', reason: { zh: '相关一课 · 出埃及：贯穿全本圣经的救赎图画', en: "Related lesson · The exodus: a picture of redemption across the whole Bible" } },
+    { id: 'curious/73-jerusalem-council', reason: { zh: '背景 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Background · The Jerusalem council: must Gentiles keep the law first?" } },
+    { id: 'deeper/169-sharing-the-load', reason: { zh: '动手做 · 分担服事：叶忒罗给摩西的建议', en: "Try it · Sharing the load: Jethro's advice to Moses" } },
   ],
 };
 
