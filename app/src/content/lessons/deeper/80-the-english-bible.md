@@ -6,7 +6,7 @@ summary:
   zh: "这个网站用中英对照读圣经。英文圣经也有一段曲折的历史：手抄的威克里夫圣经、为翻译圣经被处死的丁道尔、流亡者编的日内瓦圣经，以及沿用四百年的钦定本。中文和合本的底本，也和这段历史有关。"
   en: "This site reads the Bible in Chinese and English side by side. The English Bible has its own eventful history: the hand-copied Wycliffe Bible, Tyndale executed for translating, the Geneva Bible made by exiles, and the King James Version used for four centuries. The base text of the Chinese Union Version is also tied to this story."
 unit: church-history
-order: 10
+order: 11
 minutes: 8
 status: published
 review: checked

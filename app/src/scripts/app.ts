@@ -257,6 +257,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: 'Going deeper · Justification and sanctification' } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '接着读 · 中文圣经的历史', en: 'Next · The history of the Chinese Bible' } },
     { id: 'deeper/104-augustine', reason: { zh: '背景 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Background · Augustine" } },
+    { id: 'deeper/131-the-anabaptists', reason: { zh: '接着读 · 重洗派：宗教改革里的另一支', en: "Next · The Anabaptists: another branch of the Reformation" } },
   ],
   'deeper/16-the-bible-in-chinese': [
     { id: 'curious/03-how-the-bible-came-to-us', reason: { zh: '概览 · 圣经是怎样传下来的', en: 'Overview · How the Bible came to us' } },
@@ -1258,6 +1259,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '读深一点 · 逐卷导读：以斯拉记和尼希米记', en: "Going deeper · Book guide: Ezra and Nehemiah" } },
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '接着读 · 耶稣的降生：圣诞节在纪念什么？', en: "Next · The birth of Jesus: what does Christmas remember?" } },
     { id: 'deeper/106-exile-and-homecoming', reason: { zh: '读深一点 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Going deeper · Exile and homecoming: from east of Eden to the new Jerusalem" } },
+  ],
+  'deeper/131-the-anabaptists': [
+    { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
+    { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '读深一点 · 洗礼和圣餐：各传统的理解', en: "Going deeper · Baptism and the Lord's Supper across the traditions" } },
+    { id: 'deeper/46-war-and-peace', reason: { zh: '相关一课 · 战争、暴力与和平：正义战争论和和平主义', en: "Related lesson · War, violence, and peace: just war and pacifism" } },
   ],
 };
 
