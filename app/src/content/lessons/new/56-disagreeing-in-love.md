@@ -6,7 +6,7 @@ summary:
   zh: "信徒之间常常在一些事上看法不同：能不能喝酒，哪一天聚会，用什么方式敬拜，过不过某些节日。罗马的教会也有这样的分歧：有人什么都吃，有人只吃蔬菜；有人看重某些日子，有人看日日都一样。本课读罗马书 14 章和哥林多前书 8 章，看保罗怎样教导信徒在次要的事上彼此接纳。"
   en: "Believers often disagree on some matters: whether to drink alcohol, which day to gather, how to worship, whether to observe certain festivals. The church in Rome had disagreements like these: some ate anything, others only vegetables; some honoured certain days, others treated every day alike. This lesson reads Romans 14 and 1 Corinthians 8 to see how Paul taught believers to accept one another on secondary matters."
 unit: church
-order: 15
+order: 16
 minutes: 7
 status: published
 review: checked

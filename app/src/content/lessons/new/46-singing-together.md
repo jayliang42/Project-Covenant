@@ -6,7 +6,7 @@ summary:
   zh: "第一次去教会的人常常会问：为什么要唱那么多歌？圣经从头到尾都有歌：摩西过红海以后唱歌，诗篇是一本诗歌集，耶稣和门徒在最后的晚餐以后唱诗，保罗和西拉在监里唱诗，启示录里天上的人唱新歌。本课看圣经怎样讲唱诗，介绍教会诗歌的一点历史，也给不会唱、不想唱的人一些建议。"
   en: "First-time visitors to church often ask: why so much singing? Scripture is full of songs from beginning to end: Moses sang after crossing the sea, the Psalms are a songbook, Jesus and his disciples sang a hymn after the Last Supper, Paul and Silas sang in prison, and in Revelation the redeemed sing a new song. This lesson looks at what the Bible says about singing, gives a little history of church hymns, and offers suggestions for those who can't or don't feel like singing."
 unit: church
-order: 7
+order: 8
 minutes: 6
 status: published
 review: checked

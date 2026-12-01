@@ -1,0 +1,80 @@
+---
+title:
+  zh: "网上聚会和面对面：线上崇拜可以代替去教会吗？"
+  en: "Online and in person: can online worship replace going to church?"
+summary:
+  zh: "今天很多教会在网上直播崇拜，也有网上的查经和祷告会。生病、出远门、住得很远的时候，这些很有帮助。可是，在家看直播和到教会和大家一起聚会，是一样的吗？保罗和约翰也常常“隔空”写信，却又说盼望“当面谈论”。本课看圣经怎样讲聚会和面对面的交通，以及怎样善用网上的聚会。"
+  en: "Many churches today livestream their services and hold online Bible studies and prayer meetings. These are a real help when we are ill, travelling, or living far away. Yet is watching a stream at home the same as gathering with others at church? Paul and John often ministered at a distance by letter, yet they longed to “speak face to face.” This lesson looks at what Scripture says about gathering and face-to-face fellowship, and how to make good use of online meetings."
+unit: church
+order: 6
+minutes: 6
+status: published
+review: checked
+art: table-fellowship
+scripture:
+  - ref: 歌罗西书 2:5
+    refEn: Colossians 2:5
+    text:
+      zh: "我身子虽与你们相离，心却与你们同在，见你们循规蹈矩，信基督的心也坚固，我就欢喜了。"
+      en: "For though I am absent in the flesh, yet I am with you in the spirit, rejoicing and seeing your order, and the steadfastness of your faith in Christ."
+  - ref: 使徒行传 2:46
+    refEn: Acts 2:46
+    text:
+      zh: "他们天天同心合意恒切地在殿里，且在家中擘饼，存着欢喜、诚实的心用饭，"
+      en: "Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart,"
+reflect:
+  - { zh: "你参加网上聚会和到教会聚会的时候，各有什么不同的感受？", en: "How does taking part in an online meeting feel different from gathering at church?" }
+  - { zh: "如果你常在网上聚会，这个月可以怎样和一两个弟兄姊妹见一次面？", en: "If you often meet online, how could you see one or two fellow believers in person this month?" }
+check:
+  - q: { zh: "约翰在约翰二书结尾说，他盼望怎样？", en: "At the end of 2 John, what does John say he hopes to do?" }
+    options:
+      - { zh: "到他们那里，当面谈论", en: "Come to them and speak face to face" }
+      - { zh: "以后只写信", en: "Only write letters from now on" }
+      - { zh: "不再联系", en: "Stop keeping in touch" }
+    answer: 0
+    explain: { zh: "见约翰二书 1:12。", en: "See 2 John 1:12." }
+  - q: { zh: "保罗不在歌罗西人那里的时候，他说自己怎样？", en: "When Paul was away from the Colossians, what did he say?" }
+    options:
+      - { zh: "身子虽与他们相离，心却与他们同在", en: "Though absent in body, he was with them in spirit" }
+      - { zh: "已经忘了他们", en: "He had forgotten them" }
+      - { zh: "不再为他们祷告", en: "He no longer prayed for them" }
+    answer: 0
+    explain: { zh: "见歌罗西书 2:5。", en: "See Colossians 2:5." }
+---
+
+## 隔着距离的服事 | Ministry at a distance
+
+新约里有很多书信，是使徒不能亲自到场时写的。保罗对歌罗西人说：“我身子虽与你们相离，心却与你们同在，见你们循规蹈矩，信基督的心也坚固，我就欢喜了”（西 2:5）。他也说：“我每逢想念你们，就感谢我的神”（腓 1:3）。不能见面的时候，书信、代祷和问安仍然把信徒连在一起。<br>
+Many New Testament letters were written when the apostles could not be present. Paul told the Colossians, “though I am absent in the flesh, yet I am with you in the spirit, rejoicing and seeing your order, and the steadfastness of your faith in Christ” (Colossians 2:5). He also said, “I thank my God whenever I remember you” (Philippians 1:3). When believers could not meet, letters, prayer, and greetings still held them together.
+
+今天的网上聚会也有同样的帮助：生病在家、出差、住得离教会很远、照顾家人走不开的人，都可以一起听道、一起祷告。<br>
+Online meetings today help in a similar way: people who are ill at home, travelling, living far from a church, or unable to leave someone in their care can still hear the word and pray together.
+
+## 盼望当面 | Longing to meet face to face
+
+可是，写信的使徒常常说，他们盼望见面。约翰说：“我还有许多事要写给你们，却不愿意用纸墨写出来，但盼望到你们那里，与你们当面谈论，使你们的喜乐满足”（约贰 1:12；又见约叁 1:13-14）。保罗说：“我们暂时与你们离别，是面目离别，心里却不离别；我们极力地想法子，很愿意见你们的面”（帖前 2:17）。他写信给罗马人说：“我切切地想见你们……因你与我彼此的信心，就可以同得安慰”（罗 1:11-12）。<br>
+Yet the apostles who wrote letters often said they longed to meet. John writes, “I hope to come to you, and to speak face to face, that our joy may be made full” (2 John 1:12; see also 3 John 1:13-14). Paul says, “being bereaved of you for a short season, in presence, not in heart, tried even harder to see your face with great desire” (1 Thessalonians 2:17). To the Romans he wrote, “I long to see you ... that I with you may be encouraged in you, each of us by the other's faith” (Romans 1:11-12).
+
+## 一起的身体 | Gathered in body
+
+早期的信徒“天天同心合意恒切地在殿里，且在家中擘饼，存着欢喜、诚实的心用饭”（徒 2:46）。新约里很多“彼此”的吩咐，需要人在一起才能做到：保罗说，“你们聚会吃的时候，要彼此等待”（林前 11:33），又说要“亲嘴问安”（罗 16:16）。圣餐、洗礼、按手祷告、陪伴病人，都需要人在场。<br>
+The early believers, “Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart” (Acts 2:46). Many of the New Testament's “one another” instructions need people to be together: Paul says, “when you come together to eat, wait for one another” (1 Corinthians 11:33), and tells believers to “Greet one another with a holy kiss” (Romans 16:16). Communion, baptism, laying on of hands in prayer, and sitting with the sick all require people to be present.
+
+希伯来书说：“又要彼此相顾，激发爱心，勉励行善。你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉”（来 10:24-25）。“道成了肉身，住在我们中间”（约 1:14）。神自己来到人中间，信徒也在彼此中间认识他。<br>
+Hebrews says, “Let's consider how to provoke one another to love and good works,” urging believers to keep meeting together and encourage one another (Hebrews 10:24-25). “The Word became flesh, and lived among us” (John 1:14). God himself came to live among people, and believers come to know him among one another.
+
+## 怎样善用网上聚会 | Making good use of online meetings
+
+- **把它当作桥梁**：不能到场的时候用它，能到场的时候尽量去。<br>
+  **Treat it as a bridge**: use it when you cannot be present, and go in person when you can.
+- **专心参与**：像在教会里一样，关掉别的窗口，跟着唱、跟着祷告。<br>
+  **Take part attentively**: as you would in a room, close other windows, sing along, and pray along.
+- **保持联系**：和一两个弟兄姊妹约好会后通话或见面，不要只做观众。<br>
+  **Stay connected**: arrange to call or meet one or two fellow believers afterwards, so you are more than a viewer.
+- **记得那些不能出门的人**：网上聚会也是关心他们的机会，可以在聚会以后去探望他们。<br>
+  **Remember those who cannot go out**: online meetings are also a way to care for them, and you can visit them afterwards.
+- **网上的群组也要有分寸**：分享信仰的同时，也要保护别人的隐私。<br>
+  **Use online groups with care**: when sharing faith, also protect others' privacy.
+
+“为什么每周聚会：主日崇拜里有什么”一课讲聚会的意义，“手机和网络：在屏幕前跟随耶稣”一课讲怎样使用屏幕。<br>
+The lesson on why we gather every week explains the meaning of worship together, and the lesson on phones and the internet discusses how to use screens well.

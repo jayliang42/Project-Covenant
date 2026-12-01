@@ -6,7 +6,7 @@ summary:
   zh: "每周聚会都有讲道，可是听完常常很快就忘了。耶稣说：“你们应当小心怎样听。”本课看圣经怎样讲“听道”，介绍聚会前、聚会中和聚会后可以做的几件事，也讲到怎样像庇哩亚人那样拿圣经来查考所听见的。"
   en: "Every Sunday gathering has a sermon, yet we often forget it soon afterwards. Jesus said, “Be careful therefore how you hear.” This lesson looks at what Scripture says about hearing the word, suggests a few things to do before, during, and after the service, and explains how to check what you hear against Scripture as the Bereans did."
 unit: church
-order: 6
+order: 7
 minutes: 6
 status: published
 review: checked

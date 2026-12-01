@@ -6,7 +6,7 @@ summary:
   zh: "教会是由不完全的人组成的，弟兄姊妹之间难免有误会和矛盾。连保罗和巴拿巴也曾“起了争论，甚至彼此分开”。本课看耶稣在马太福音 18 章教的步骤，怎样先私下谈、怎样说话，什么时候请别人帮忙，以及遇到伤害和虐待时为什么要先顾安全。"
   en: "The church is made up of imperfect people, so misunderstandings and conflicts are bound to happen. Even Paul and Barnabas had “a sharp contention” and parted ways. This lesson looks at the steps Jesus taught in Matthew 18, how to talk privately first, how to speak, when to ask others for help, and why safety comes first when there is harm or abuse."
 unit: church
-order: 13
+order: 14
 minutes: 7
 status: published
 review: checked

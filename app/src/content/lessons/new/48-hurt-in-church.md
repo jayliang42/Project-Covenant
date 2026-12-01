@@ -6,7 +6,7 @@ summary:
   zh: "教会由不完全的人组成，有时信徒会被别的信徒或领袖伤害。这种伤害特别痛，因为它来自本该彼此相爱的人。圣经没有回避这一点：诗人被知己的朋友背叛，保罗在受审时被众人离弃，先知严厉责备只顾自己、辖制群羊的牧人。本课讲到怎样把伤痛带到神面前，分辨一般的冲突和需要外部帮助的伤害，以及怎样继续前行。"
   en: "The church is made up of imperfect people, and believers are sometimes hurt by other believers or by leaders. Such hurt is especially painful, because it comes from those who should love one another. Scripture does not avoid this: a psalmist is betrayed by a close friend, Paul is deserted by everyone at his trial, and the prophet sharply rebukes shepherds who feed themselves and rule harshly. This lesson discusses bringing the pain to God, telling ordinary conflict apart from harm that needs outside help, and finding a way forward."
 unit: church
-order: 16
+order: 17
 minutes: 8
 status: published
 review: checked
