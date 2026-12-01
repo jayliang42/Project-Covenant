@@ -1219,9 +1219,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/11-what-is-sin', reason: { zh: '相关问题 · 圣经说的“罪”是什么意思？', en: "Related question · What does the Bible mean by “sin”?" } },
   ],
   'deeper/127-patrick': [
-    { id: 'deeper/32-east-and-west', reason: { zh: '接着读 · 东方和西方：1054 年的大分裂', en: "Next · East and West: the great schism of 1054" } },
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '相关一课 · 近代宣教运动：福音怎样传到世界各地', en: "Related lesson · The modern missionary movement: how the gospel reached the world" } },
     { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
+    { id: 'deeper/181-cyril-and-methodius', reason: { zh: '接着读 · 西里尔和美多德：为斯拉夫人造字译经', en: "Next · Cyril and Methodius: an alphabet and a Bible for the Slavs" } },
   ],
   'new/45-contentment': [
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
@@ -2248,6 +2248,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '背景 · 耶稣的神迹：这些故事想说明什么？', en: "Background · The miracles of Jesus: what are these stories for?" } },
     { id: 'curious/85-parables-of-prayer', reason: { zh: '相关一课 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Related lesson · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
     { id: 'seeking/24-is-christianity-western', reason: { zh: '相关问题 · 基督教是西方的宗教吗？', en: "Related question · Is Christianity a Western religion?" } },
+  ],
+  'deeper/181-cyril-and-methodius': [
+    { id: 'deeper/32-east-and-west', reason: { zh: '接着读 · 东方和西方：1054 年的大分裂', en: "Next · East and West: the great schism of 1054" } },
+    { id: 'deeper/179-jerome', reason: { zh: '相关一课 · 耶柔米：把圣经译成拉丁文的人', en: "Related lesson · Jerome: the man who translated the Bible into Latin" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
+    { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '相关一课 · 近代宣教运动：福音怎样传到世界各地', en: "Related lesson · The modern missionary movement: how the gospel reached the world" } },
   ],
 };
 
