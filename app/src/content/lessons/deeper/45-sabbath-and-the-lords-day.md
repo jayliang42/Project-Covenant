@@ -28,7 +28,7 @@ scripture:
       zh: "这样看来，必另有一安息日的安息为神的子民存留。因为那进入安息的，乃是歇了自己的工，正如神歇了他的工一样。"
       en: "There remains therefore a Sabbath rest for the people of God. For he who has entered into his rest has himself also rested from his works, as God did from his."
 reflect:
-  - { zh: "你的一周里有没有一段真正停下来的时间？什么最常占据你本该休息的时候？", en: "Is there a time in your week when you stop? What most often takes over the time you meant to rest?" }
+  - { zh: "你的一周里有没有一段停下来的时间？什么最常占据你本该休息的时候？", en: "Is there a time in your week when you stop? What most often takes over the time you meant to rest?" }
   - { zh: "申命记把安息日和“你在埃及作过奴仆”连在一起。休息怎样提醒你，你的价值不在于你做了多少？", en: "Deuteronomy links the Sabbath with “you were a servant in the land of Egypt.” How does rest remind you that your worth does not lie in how much you produce?" }
 check:
   - q: { zh: "《威斯敏斯德信条》第 21 章怎样看主日？", en: "How does chapter 21 of the Westminster Confession view the Lord's Day?" }

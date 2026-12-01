@@ -37,7 +37,7 @@ check:
       - { zh: "永远消失", en: "To disappear forever" }
       - { zh: "保持现在的样子", en: "To stay as it is" }
     answer: 0
-    explain: { zh: "保罗说一切受造之物“一同叹息，劳苦”，等候得赎。这说明神的救赎不只关于人的灵魂。", en: "Paul says the whole creation “groans and travails” as it waits for redemption. God's redemption reaches beyond human souls." }
+    explain: { zh: "保罗说一切受造之物“一同叹息，劳苦”，等候得赎。这说明神的救赎也关乎整个受造界。", en: "Paul says the whole creation “groans and travails” as it waits for redemption. God's redemption concerns the whole creation as well." }
   - q: { zh: "彼得后书 3:10 有一处抄本差异，涉及什么？", en: "What does the textual variant in 2 Peter 3:10 concern?" }
     options:
       - { zh: "较晚的抄本说地和其上的物“都要烧尽”，较早的西乃抄本和梵蒂冈抄本作“要被显露（被发现）”", en: "Later manuscripts say the earth and its works “will be burned up,” while the earlier Sinaiticus and Vaticanus read “will be found” (exposed)" }

@@ -107,7 +107,7 @@ Philip Harland, a scholar of early Judaism, cautions that Josephus's description
 
 ## 等候弥赛亚 | Waiting for the Messiah
 
-当时犹太人对弥赛亚的盼望不只一种。主前 1 世纪中叶的《所罗门诗篇》第 17 篇是很清楚的一个例子。诗人求神“为他们兴起他们的王，大卫的子孙”，说这位王要聚集圣洁的百姓，用公义治理他们。<br>
+当时犹太人对弥赛亚的盼望有好几种。主前 1 世纪中叶的《所罗门诗篇》第 17 篇是很清楚的一个例子。诗人求神“为他们兴起他们的王，大卫的子孙”，说这位王要聚集圣洁的百姓，用公义治理他们。<br>
 Jewish hopes for a Messiah in this period took more than one form. Psalm 17 of the Psalms of Solomon, from the middle of the first century BC, is a clear example. The poet asks God to “raise up for them their king, the son of David,” and says this king will gather a holy people and lead them with righteousness.
 
 在这样的期待下，有人想强逼耶稣作王（约 6:15），以马忤斯路上的门徒说：“我们素来所盼望、要赎以色列民的就是他！”（路 24:21）。迦玛列在公会里也提到杜达和加利利的犹大，他们都曾带领一群人，最后都散了（徒 5:36-37）。耶稣受苦、死在十字架上，和许多人心中的弥赛亚很不一样。<br>

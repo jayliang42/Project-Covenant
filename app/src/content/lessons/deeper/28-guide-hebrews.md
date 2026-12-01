@@ -102,7 +102,7 @@ This passage bears directly on the disagreement described in the lesson on assur
 
 - **真信徒可能离弃信仰而失落**：这是卫斯理宗和许多阿民念派信徒的理解。警告是真实的，所以信徒要持守。<br>
   **True believers can fall away and be lost**: This is the reading of Wesleyans and many Arminians. The warning is real, so believers must hold fast.
-- **说的是从来没有真正重生的人**：他们接触过信仰、经历过教会生活，但离开以后显明他们本来就不是真信徒。很多改革宗信徒这样理解。<br>
+- **说的是从来没有重生的人**：他们接触过信仰、经历过教会生活，但离开以后显明他们本来就不是真信徒。很多改革宗信徒这样理解。<br>
   **It describes people who were never born again**: They had contact with the faith and the life of the church, and their falling away shows they were never true believers. Many Reformed believers read it this way.
 - **警告本身是神保守信徒的方法**：作者真诚地警告，神正是借着这样的警告使真信徒坚持到底。作者接着就说：“亲爱的弟兄们，我们虽是这样说，却深信你们的行为强过这些，而且近乎得救”（来 6:9）。<br>
   **The warning is itself God's means of keeping believers**: The author warns sincerely, and God uses such warnings to keep true believers to the end. The author goes straight on: “But, beloved, we are persuaded of better things for you, and things that accompany salvation” (Hebrews 6:9).
