@@ -1692,10 +1692,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'curious/65-the-good-samaritan': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣教导了什么：登山宝训与比喻', en: "Background · What Jesus taught: the Sermon on the Mount and parables" } },
-    { id: 'curious/19-the-lost-son', reason: { zh: '接着读 · 浪子的比喻：一位父亲和两个儿子', en: "Next · The parable of the lost son: a father and two sons" } },
     { id: 'deeper/133-the-samaritans', reason: { zh: '读深一点 · 撒马利亚人：近邻和外人', en: "Going deeper · The Samaritans: neighbours and outsiders" } },
     { id: 'deeper/60-reading-the-parables', reason: { zh: '读深一点 · 怎样读耶稣的比喻', en: "Going deeper · How to read Jesus' parables" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
+    { id: 'curious/70-parables-of-the-kingdom', reason: { zh: '接着读 · 天国的比喻：种子、面酵、宝贝和珠子', en: "Next · Parables of the kingdom: seeds, yeast, treasure, and a pearl" } },
   ],
   'deeper/154-the-garment-thread': [
     { id: 'curious/05-creation-and-fall', reason: { zh: '入门 · 世界为什么又美又痛', en: "First look · Why the world is both beautiful and broken" } },
@@ -1780,6 +1780,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '背景 · 说话的伦理：诚实、传闲话和舌头', en: "Background · The ethics of speech: truthfulness, gossip, and the tongue" } },
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '入门 · 登山宝训：一段一段读马太福音 5–7 章', en: "First look · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
     { id: 'deeper/131-the-anabaptists', reason: { zh: '相关一课 · 重洗派：宗教改革里的另一支', en: "Related lesson · The Anabaptists: another branch of the Reformation" } },
+  ],
+  'curious/70-parables-of-the-kingdom': [
+    { id: 'curious/19-the-lost-son', reason: { zh: '接着读 · 浪子的比喻：一位父亲和两个儿子', en: "Next · The parable of the lost son: a father and two sons" } },
+    { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣教导了什么：登山宝训与比喻', en: "Background · What Jesus taught: the Sermon on the Mount and parables" } },
+    { id: 'deeper/05-kingdom-of-god', reason: { zh: '读深一点 · 神的国：从旧约的盼望到“已经”和“还没有”', en: "Going deeper · The kingdom of God: from Old Testament hope to “already” and “not yet”" } },
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '读深一点 · 怎样读耶稣的比喻', en: "Going deeper · How to read Jesus' parables" } },
+    { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
   ],
 };
 
