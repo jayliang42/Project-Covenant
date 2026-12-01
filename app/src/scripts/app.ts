@@ -1416,7 +1416,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
-    { id: 'curious/66-timothy', reason: { zh: '接着读 · 提摩太：年轻的同工', en: "Next · Timothy: a young co-worker" } },
+    { id: 'curious/73-jerusalem-council', reason: { zh: '接着读 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Next · The Jerusalem council: must Gentiles keep the law first?" } },
   ],
   'deeper/137-adoption': [
     { id: 'deeper/121-providence', reason: { zh: '接着读 · 神的护理：神怎样托住并引导万事', en: "Next · Providence: how God upholds and guides all things" } },
@@ -1843,6 +1843,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/02-learning-to-pray', reason: { zh: '背景 · 怎样祷告：从耶稣教的主祷文开始', en: "Background · How to pray, starting with the Lord's Prayer" } },
     { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
     { id: 'deeper/58-leading-prayer-together', reason: { zh: '读深一点 · 怎样带领大家一起祷告', en: "Going deeper · How to lead a group in prayer" } },
+  ],
+  'curious/73-jerusalem-council': [
+    { id: 'curious/66-timothy', reason: { zh: '接着读 · 提摩太：年轻的同工', en: "Next · Timothy: a young co-worker" } },
+    { id: 'deeper/68-guide-galatians', reason: { zh: '读深一点 · 逐卷导读：加拉太书', en: "Going deeper · Book guide: Galatians" } },
+    { id: 'new/56-disagreeing-in-love', reason: { zh: '相关一课 · 在次要的事上意见不同：罗马书 14 章', en: "Related lesson · Disagreeing on secondary matters: Romans 14" } },
+    { id: 'seeking/12-grace', reason: { zh: '背景 · 恩典：为什么得救不能靠自己挣？', en: "Background · Grace: why salvation can't be earned" } },
+    { id: 'curious/64-amos-and-micah', reason: { zh: '相关一课 · 阿摩司和弥迦：神向你所要的是什么', en: "Related lesson · Amos and Micah: what God requires of you" } },
   ],
 };
 
