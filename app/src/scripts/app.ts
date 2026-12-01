@@ -2085,6 +2085,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/02-learning-to-pray', reason: { zh: '背景 · 怎样祷告：从耶稣教的主祷文开始', en: "Background · How to pray, starting with the Lord's Prayer" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '相关一课 · 用诗篇祷告', en: "Related lesson · Praying the Psalms" } },
     { id: 'deeper/123-the-desert-fathers', reason: { zh: '读深一点 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Going deeper · The Desert Fathers: Antony, Pachomius, and the beginnings of monastic life" } },
+    { id: 'curious/104-walking-on-the-water', reason: { zh: '背景 · 耶稣在海面上走：彼得的一步和“主啊，救我！”', en: "Background · Jesus walks on the sea: Peter's step and “Lord, save me!”" } },
   ],
   'deeper/171-descended-to-the-dead': [
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Background · The early church and the creeds: how the church put “who Jesus is” into words" } },
@@ -2389,9 +2390,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/183-hudson-taylor', reason: { zh: '相关一课 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Related lesson · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
   ],
   'curious/103-jairus-and-the-woman': [
-    { id: 'curious/94-outsiders-faith', reason: { zh: '接着读 · 两个外族人的信心：百夫长和迦南妇人', en: "Next · The faith of two outsiders: the centurion and the Canaanite woman" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'curious/104-walking-on-the-water', reason: { zh: '接着读 · 耶稣在海面上走：彼得的一步和“主啊，救我！”', en: "Next · Jesus walks on the sea: Peter's step and “Lord, save me!”" } },
+  ],
+  'curious/104-walking-on-the-water': [
+    { id: 'curious/94-outsiders-faith', reason: { zh: '接着读 · 两个外族人的信心：百夫长和迦南妇人', en: "Next · The faith of two outsiders: the centurion and the Canaanite woman" } },
+    { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
   ],
 };
 

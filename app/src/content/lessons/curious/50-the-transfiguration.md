@@ -6,7 +6,7 @@ summary:
   zh: "彼得说耶稣是“基督，是永生神的儿子”以后，耶稣开始告诉门徒他要受苦、被杀、第三天复活。六天以后，他带着彼得、雅各和约翰上了高山，在他们面前变了形像，摩西和以利亚出现，和他谈论他在耶路撒冷“将要成的事”。云中有声音说：“你们要听他！”本课读这段故事。"
   en: "After Peter called Jesus “the Christ, the Son of the living God,” Jesus began telling his disciples that he must suffer, be killed, and rise on the third day. Six days later he took Peter, James, and John up a high mountain and was transfigured before them; Moses and Elijah appeared and spoke with him about what he was “about to accomplish at Jerusalem.” A voice from the cloud said, “Listen to him!” This lesson reads the story."
 unit: jesus
-order: 20
+order: 21
 minutes: 6
 status: published
 review: checked
