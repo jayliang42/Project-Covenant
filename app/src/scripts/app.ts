@@ -300,6 +300,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/18-work-and-study': [
     { id: 'new/11-gifts-and-serving', reason: { zh: '相关一课 · 每个人都有用处', en: "Related lesson · Everyone has a part" } },
     { id: 'deeper/15-the-reformation', reason: { zh: '读深一点 · 宗教改革和“信徒皆祭司”', en: "Going deeper · The Reformation and the priesthood of all believers" } },
+    { id: 'new/42-rest-and-sabbath', reason: { zh: '接着读 · 停下来：安息、休息和睡觉', en: "Next · Stopping: Sabbath, rest, and sleep" } },
   ],
   'new/19-making-decisions': [
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 为这个决定祷告', en: "Try it · Pray about the decision" } },
@@ -580,6 +581,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/30-worry-and-anxiety': [
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告', en: "Try it · How to pray" } },
+    { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
   ],
   'deeper/55-dead-sea-scrolls': [
     { id: 'seeking/05-manuscripts', reason: { zh: '背景 · 抄本是怎样保存下来的', en: "Background · How the manuscripts survived" } },
@@ -1056,6 +1058,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/36-the-twelve': [
     { id: 'curious/27-peter', reason: { zh: '接着读 · 彼得：跌倒又被挽回的门徒', en: "Next · Peter: the disciple who fell and was restored" } },
     { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
+  ],
+  'new/42-rest-and-sabbath': [
+    { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
+    { id: 'new/37-the-ten-commandments', reason: { zh: '背景 · 十诫：神给蒙救之民的十句话', en: "Background · The Ten Commandments: ten words for a rescued people" } },
   ],
 };
 
