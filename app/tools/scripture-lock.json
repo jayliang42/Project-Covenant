@@ -1221,6 +1221,10 @@
    "You shall surely let the hen go, but the young you may take for yourself, that it may be well with you, and that you may prolong your days.",
    "总要放母，只可取雏；这样你就可以享福，日子得以长久。"
   ],
+  "Deuteronomy 23:7": [
+   "You shall not abhor an Edomite, for he is your brother. You shall not abhor an Egyptian, because you lived as a foreigner in his land.",
+   "「不可憎恶以东人，因为他是你的弟兄。不可憎恶埃及人，因为你在他的地上作过寄居的。"
+  ],
   "Deuteronomy 23:15": [
    "You shall not deliver to his master a servant who has escaped from his master to you.",
    "「若有奴仆脱了主人的手，逃到你那里，你不可将他交付他的主人。"
@@ -2837,6 +2841,10 @@
    "By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion.",
    "我们曾在巴比伦的河边坐下，一追想锡安就哭了。"
   ],
+  "Psalms 137:7": [
+   "Remember, Yahweh, against the children of Edom in the day of Jerusalem, who said, “Raze it! Raze it even to its foundation!”",
+   "耶路撒冷遭难的日子，以东人说：拆毁！拆毁！直拆到根基！耶和华啊，求你记念这仇！"
+  ],
   "Psalms 137:9": [
    "Happy shall he be, who takes and dashes your little ones against the rock.",
    "拿你的婴孩摔在磐石上的，那人便为有福！"
@@ -3072,6 +3080,10 @@
   "Proverbs 23:30": [
    "Those who stay long at the wine; those who go to seek out mixed wine.",
    "就是那流连饮酒、常去寻找调和酒的人。"
+  ],
+  "Proverbs 24:17": [
+   "Don’t rejoice when your enemy falls. Don’t let your heart be glad when he is overthrown,",
+   "你仇敌跌倒，你不要欢喜；他倾倒，你心不要快乐；"
   ],
   "Proverbs 25:1": [
    "These also are proverbs of Solomon, which the men of Hezekiah king of Judah copied out.",
@@ -4061,9 +4073,33 @@
    "In that day I will raise up the tent of David who is fallen, and close up its breaches, and I will raise up its ruins, and I will build it as in the days of old;",
    "到那日，我必建立大卫倒塌的帐幕，堵住其中的破口，把那破坏的建立起来，重新修造，像古时一样，"
   ],
+  "Obadiah 1:3": [
+   "The pride of your heart has deceived you, you who dwell in the clefts of the rock, whose habitation is high, who says in his heart, ‘Who will bring me down to the ground?’",
+   "住在山穴中、居所在高处的啊，你因狂傲自欺，心里说：谁能将我拉下地去呢？"
+  ],
+  "Obadiah 1:4": [
+   "Though you mount on high as the eagle, and though your nest is set among the stars, I will bring you down from there,” says Yahweh.",
+   "你虽如大鹰高飞，在星宿之间搭窝，我必从那里拉下你来。这是耶和华说的。"
+  ],
+  "Obadiah 1:10": [
+   "For the violence done to your brother Jacob, shame will cover you, and you will be cut off forever.",
+   "因你向兄弟雅各行强暴，羞愧必遮盖你，你也必永远断绝。"
+  ],
+  "Obadiah 1:11": [
+   "In the day that you stood on the other side, in the day that strangers carried away his substance, and foreigners entered into his gates, and cast lots for Jerusalem, even you were like one of them.",
+   "当外人掳掠雅各的财物，外邦人进入他的城门，为耶路撒冷拈阄的日子，你竟站在一旁，像与他们同伙。"
+  ],
+  "Obadiah 1:12": [
+   "But don’t look down on your brother in the day of his disaster, and don’t rejoice over the children of Judah in the day of their destruction. Don’t speak proudly in the day of distress.",
+   "你兄弟遭难的日子，你不当瞪眼看着；犹大人被灭的日子，你不当因此欢乐；他们遭难的日子，你不当说狂傲的话。"
+  ],
   "Obadiah 1:15": [
    "For the day of Yahweh is near all the nations! As you have done, it will be done to you. Your deeds will return upon your own head.",
    "耶和华降罚的日子临近万国。你怎样行，他也必照样向你行；你的报应必归到你头上。"
+  ],
+  "Obadiah 1:21": [
+   "Saviors will go up on Mount Zion to judge the mountains of Esau, and the kingdom will be Yahweh’s.",
+   "必有拯救者上到锡安山，审判以扫山；国度就归耶和华了。"
   ],
   "Jonah 1:2": [
    "“Arise, go to Nineveh, that great city, and preach against it, for their wickedness has come up before me.”",

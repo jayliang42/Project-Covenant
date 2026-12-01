@@ -1284,7 +1284,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/46-jeremiah': [
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '读深一点 · 逐卷导读：耶利米书', en: "Going deeper · Book guide: Jeremiah" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
-    { id: 'curious/67-ezekiel', reason: { zh: '接着读 · 以西结：被掳之地的异象和枯骨复活', en: "Next · Ezekiel: visions in exile and dry bones that live" } },
+    { id: 'curious/79-obadiah', reason: { zh: '接着读 · 俄巴底亚：兄弟遭难的日子', en: "Next · Obadiah: the day of a brother's disaster" } },
   ],
   'curious/47-isaiah': [
     { id: 'deeper/24-guide-isaiah', reason: { zh: '读深一点 · 逐卷导读：以赛亚书', en: "Going deeper · Book guide: Isaiah" } },
@@ -1956,6 +1956,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/152-the-wrath-of-god', reason: { zh: '读深一点 · 神的忿怒：慈爱的神为什么会发怒？', en: "Going deeper · The wrath of God: why would a loving God be angry?" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
     { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '相关问题 · 为什么恶人亨通，好人受苦？', en: "Related question · Why do the wicked prosper while good people suffer?" } },
+  ],
+  'curious/79-obadiah': [
+    { id: 'curious/67-ezekiel', reason: { zh: '接着读 · 以西结：被掳之地的异象和枯骨复活', en: "Next · Ezekiel: visions in exile and dry bones that live" } },
+    { id: 'curious/39-jacob', reason: { zh: '背景 · 雅各：抓住脚跟的人，后来叫以色列', en: "Background · Jacob: the heel-grabber who became Israel" } },
+    { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
+    { id: 'curious/65-the-good-samaritan', reason: { zh: '相关一课 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Related lesson · The parable of the Good Samaritan: who is my neighbour?" } },
+    { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
   ],
 };
 

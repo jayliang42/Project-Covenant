@@ -1,0 +1,69 @@
+---
+title:
+  zh: "俄巴底亚：兄弟遭难的日子"
+  en: "Obadiah: the day of a brother's disaster"
+summary:
+  zh: "俄巴底亚书是旧约最短的一卷书，只有一章，讲的是以东。以东人是以扫的后代，以色列人是雅各的后代，两国本是兄弟。可是耶路撒冷遭难的时候，以东人站在一旁看热闹，甚至趁火打劫。先知说：“你兄弟遭难的日子，你不当瞪眼看着。”本课读这卷短书，看骄傲、旁观和幸灾乐祸。"
+  en: "Obadiah is the shortest book in the Old Testament, a single chapter about Edom. The Edomites descended from Esau and the Israelites from Jacob, so the two nations were brothers. Yet when Jerusalem fell, Edom stood by and watched, even joining in the plunder. The prophet says, “don't look down on your brother in the day of his disaster.” This lesson reads this short book on pride, standing by, and gloating."
+unit: big-story
+order: 33
+minutes: 5
+status: published
+review: checked
+art: ruined-city
+scripture:
+  - ref: 俄巴底亚书 1:12
+    refEn: Obadiah 1:12
+    text:
+      zh: "你兄弟遭难的日子，你不当瞪眼看着；犹大人被灭的日子，你不当因此欢乐；他们遭难的日子，你不当说狂傲的话。"
+      en: "But don’t look down on your brother in the day of his disaster, and don’t rejoice over the children of Judah in the day of their destruction. Don’t speak proudly in the day of distress."
+  - ref: 箴言 24:17
+    refEn: Proverbs 24:17
+    text:
+      zh: "你仇敌跌倒，你不要欢喜；他倾倒，你心不要快乐；"
+      en: "Don’t rejoice when your enemy falls. Don’t let your heart be glad when he is overthrown,"
+reflect:
+  - { zh: "当和你关系不好的人遇到困难时，你心里的第一个反应是什么？", en: "When someone you don't get along with runs into trouble, what is your first reaction inside?" }
+  - { zh: "以东“站在一旁”。你在什么时候容易做一个旁观者？", en: "Edom “stood on the other side.” When are you inclined to be a bystander?" }
+check:
+  - q: { zh: "以东人是谁的后代？", en: "From whom were the Edomites descended?" }
+    options:
+      - { zh: "以扫", en: "Esau" }
+      - { zh: "约瑟", en: "Joseph" }
+      - { zh: "摩西", en: "Moses" }
+    answer: 0
+    explain: { zh: "见创世记 36:1 和俄巴底亚书 1:10。", en: "See Genesis 36:1 and Obadiah 1:10." }
+  - q: { zh: "俄巴底亚书说以东的根本问题是什么？", en: "According to Obadiah, what was Edom's root problem?" }
+    options:
+      - { zh: "因狂傲自欺", en: "The pride of their heart deceived them" }
+      - { zh: "太穷", en: "Poverty" }
+      - { zh: "人口太少", en: "Too few people" }
+    answer: 0
+    explain: { zh: "见俄巴底亚书 1:3-4。", en: "See Obadiah 1:3-4." }
+---
+
+## 兄弟之国 | Brother nations
+
+以东人是以扫的后代（创 36:1），以色列人是雅各的后代。雅各和以扫后来和好了，“以扫跑来迎接他，将他抱住……两个人就哭了”（创 33:4）。可是两国之间的关系一直很紧张。以色列人出埃及以后，摩西请求经过以东，说“你的弟兄以色列人这样说”，以东王却拒绝了（民 20:14-18）。律法仍然说：“不可憎恶以东人，因为他是你的弟兄”（申 23:7）。<br>
+The Edomites descended from Esau (Genesis 36:1), and the Israelites from Jacob. Jacob and Esau were eventually reconciled: “Esau ran to meet him, embraced him ... and they wept” (Genesis 33:4). Yet relations between the two nations remained tense. After the exodus, Moses asked to pass through Edom, saying, “Your brother Israel says,” but Edom's king refused (Numbers 20:14-18). Still, the law said, “You shall not abhor an Edomite, for he is your brother” (Deuteronomy 23:7).
+
+## 骄傲的山城 | A proud mountain city
+
+神借俄巴底亚说：“住在山穴中、居所在高处的啊，你因狂傲自欺，心里说：谁能将我拉下地去呢？你虽如大鹰高飞，在星宿之间搭窝，我必从那里拉下你来”（俄 1:3-4）。以东住在高山上，觉得自己很安全。骄傲让人以为没有人能碰得了自己。<br>
+God said through Obadiah, “The pride of your heart has deceived you, you who dwell in the clefts of the rock, whose habitation is high, who says in his heart, ‘Who will bring me down to the ground?’ Though you mount on high as the eagle, and though your nest is set among the stars, I will bring you down from there” (Obadiah 1:3-4). Edom lived high in the mountains and felt secure. Pride makes people think no one can touch them.
+
+## 站在一旁 | Standing by
+
+“因你向兄弟雅各行强暴，羞愧必遮盖你……当外人掳掠雅各的财物……你竟站在一旁，像与他们同伙”（俄 1:10-11）。诗篇也记得：“耶路撒冷遭难的日子，以东人说：拆毁！拆毁！直拆到根基！”（诗 137:7）。<br>
+“For the violence done to your brother Jacob, shame will cover you ... in the day that strangers carried away his substance ... even you were like one of them” (Obadiah 1:10-11). A psalm also remembers: “Remember, Yahweh, against the children of Edom in the day of Jerusalem, who said, ‘Raze it! Raze it even to its foundation!’” (Psalm 137:7).
+
+先知列出以东的错：“你兄弟遭难的日子，你不当瞪眼看着；犹大人被灭的日子，你不当因此欢乐；他们遭难的日子，你不当说狂傲的话”（俄 1:12）。旁观、幸灾乐祸、说狂傲的话，都被神看在眼里。“你仇敌跌倒，你不要欢喜”（箴 24:17）。<br>
+The prophet lists Edom's wrongs: “But don't look down on your brother in the day of his disaster, and don't rejoice over the children of Judah in the day of their destruction. Don't speak proudly in the day of distress” (Obadiah 1:12). Standing by, gloating, and speaking proudly are all seen by God. “Don't rejoice when your enemy falls” (Proverbs 24:17).
+
+## 国度归耶和华 | The kingdom will be Yahweh's
+
+“你怎样行，他也必照样向你行；你的报应必归到你头上”（俄 1:15）。书的最后一句是：“必有拯救者上到锡安山，审判以扫山；国度就归耶和华了”（俄 1:21）。最后掌权的是神。<br>
+“As you have done, it will be done to you. Your deeds will return upon your own head” (Obadiah 1:15). The book ends, “Saviors will go up on Mount Zion to judge the mountains of Esau, and the kingdom will be Yahweh's” (Obadiah 1:21). In the end, God reigns.
+
+“雅各：抓住脚跟的人，后来叫以色列”一课讲雅各和以扫的故事，“谦卑：看自己合乎中道”一课讲骄傲和谦卑，“好撒马利亚人的比喻：谁是我的邻舍？”一课讲另一种不愿旁观的人。<br>
+The lesson on Jacob tells the story of Jacob and Esau, the lesson on humility discusses pride and humility, and the lesson on the Good Samaritan tells of someone who refused to stand by.
