@@ -1032,6 +1032,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/33-esther': [
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
     { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
+    { id: 'curious/48-the-return', reason: { zh: '接着读 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Next · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
   ],
   'curious/34-sermon-on-the-mount': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣教导了什么：登山宝训与比喻', en: "Background · What Jesus taught" } },
@@ -1252,6 +1253,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/28-jonah', reason: { zh: '接着读 · 约拿：一个不愿意去的先知', en: "Next · Jonah: the prophet who did not want to go" } },
     { id: 'deeper/24-guide-isaiah', reason: { zh: '读深一点 · 逐卷导读：以赛亚书', en: "Going deeper · Book guide: Isaiah" } },
     { id: 'curious/12-why-the-cross', reason: { zh: '相关一课 · 耶稣为什么死在十字架上？', en: "Related lesson · Why did Jesus die on a cross?" } },
+  ],
+  'curious/48-the-return': [
+    { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '读深一点 · 逐卷导读：以斯拉记和尼希米记', en: "Going deeper · Book guide: Ezra and Nehemiah" } },
+    { id: 'curious/16-the-birth-of-jesus', reason: { zh: '接着读 · 耶稣的降生：圣诞节在纪念什么？', en: "Next · The birth of Jesus: what does Christmas remember?" } },
+    { id: 'deeper/106-exile-and-homecoming', reason: { zh: '读深一点 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Going deeper · Exile and homecoming: from east of Eden to the new Jerusalem" } },
   ],
 };
 
