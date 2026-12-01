@@ -616,7 +616,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '读深一点 · 怎样读旧约的叙事', en: "Going deeper · How to read Old Testament narrative" } },
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
     { id: 'deeper/92-guide-joshua-judges', reason: { zh: '读深一点 · 逐卷导读：约书亚记和士师记', en: "Going deeper · Book guide: Joshua and Judges" } },
-    { id: 'curious/38-ruth', reason: { zh: '接着读 · 路得：外族寡妇和大卫的家谱', en: "Next · Ruth: a foreign widow in David's family tree" } },
+    { id: 'curious/43-gideon-and-samson', reason: { zh: '接着读 · 士师：底波拉、基甸和参孙', en: "Next · The judges: Deborah, Gideon, and Samson" } },
   ],
   'deeper/59-the-exodus-theme': [
     { id: 'curious/10-out-of-egypt', reason: { zh: '入门 · 出埃及的故事', en: "First look · The story of the exodus" } },
@@ -1181,6 +1181,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
     { id: 'new/17-money-and-giving', reason: { zh: '背景 · 金钱和奉献', en: "Background · Money and giving" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
+  ],
+  'curious/43-gideon-and-samson': [
+    { id: 'curious/38-ruth', reason: { zh: '接着读 · 路得：外族寡妇和大卫的家谱', en: "Next · Ruth: a foreign widow in David's family tree" } },
+    { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
+    { id: 'deeper/92-guide-joshua-judges', reason: { zh: '读深一点 · 逐卷导读：约书亚记和士师记', en: "Going deeper · Book guide: Joshua and Judges" } },
   ],
 };
 
