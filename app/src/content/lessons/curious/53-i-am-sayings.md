@@ -6,7 +6,7 @@ summary:
   zh: "约翰福音记载耶稣用七个日常的画面介绍自己：粮、光、门、牧人、复活和生命、道路、葡萄树。这些话常常和他行的神迹或者当时的场景连在一起。本课一句一句地读，看耶稣怎样说自己是谁，以及他请人怎样回应。"
   en: "John's Gospel records Jesus describing himself with seven everyday pictures: bread, light, a door, a shepherd, the resurrection and the life, the way, and a vine. These sayings are often tied to a miracle he did or to the scene around him. This lesson reads them one by one to see how Jesus described who he is and how he invited people to respond."
 unit: jesus
-order: 12
+order: 13
 minutes: 7
 status: published
 review: checked

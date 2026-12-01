@@ -355,7 +355,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/17-miracles-of-jesus': [
     { id: 'seeking/08-science-and-faith', reason: { zh: '想查证 · 科学和信仰一定冲突吗', en: "Checking the evidence · Must science and faith conflict?" } },
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 读马可福音前八章', en: "Try it · Read Mark 1–8" } },
-    { id: 'curious/94-outsiders-faith', reason: { zh: '接着读 · 两个外族人的信心：百夫长和迦南妇人', en: "Next · The faith of two outsiders: the centurion and the Canaanite woman" } },
+    { id: 'curious/103-jairus-and-the-woman', reason: { zh: '接着读 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Next · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
   ],
   'curious/18-people-jesus-met': [
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着想 · “信”是什么意思', en: "Thinking further · What it means to believe" } },
@@ -1939,6 +1939,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '读深一点 · 属灵恩赐今天还有吗？方言、预言和医病', en: "Going deeper · Are the spiritual gifts still given today? Tongues, prophecy, and healing" } },
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
     { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '相关一课 · 石美玉和康成：九江的两位女医生', en: "Related lesson · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
+    { id: 'curious/103-jairus-and-the-woman', reason: { zh: '相关一课 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Related lesson · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
   ],
   'curious/76-the-throne-and-the-lamb': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '接着读 · 故事的结局：新天新地', en: "Next · How the story ends: a new heaven and a new earth" } },
@@ -2386,6 +2387,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/189-george-muller', reason: { zh: '相关一课 · 慕勒：布里斯托的孤儿院和祷告', en: "Related lesson · George Müller: the orphan houses of Bristol and prayer" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
     { id: 'deeper/183-hudson-taylor', reason: { zh: '相关一课 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Related lesson · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
+  ],
+  'curious/103-jairus-and-the-woman': [
+    { id: 'curious/94-outsiders-faith', reason: { zh: '接着读 · 两个外族人的信心：百夫长和迦南妇人', en: "Next · The faith of two outsiders: the centurion and the Canaanite woman" } },
+    { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
   ],
 };
 
