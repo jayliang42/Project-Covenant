@@ -69,6 +69,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/01-reading-every-day': [
     { id: 'curious/02-many-kinds-of-writing', reason: { zh: '读经工具 · 分辨叙事、诗歌和书信', en: 'Reading tool · Telling narrative, poetry, and letters apart' } },
     { id: 'deeper/04-leading-a-study', reason: { zh: '读深一点 · 观察、解释、应用', en: 'Going deeper · Observation, interpretation, application' } },
+    { id: 'deeper/155-reading-in-context', reason: { zh: '读深一点 · 读上下文：几节容易被单独拿出来读的经文', en: "Going deeper · Reading in context: verses easily lifted out of their setting" } },
   ],
   'new/02-learning-to-pray': [
     { id: 'new/03-i-believe-in-god-the-father', reason: { zh: '相关一课 · 我们祷告时呼求的天父', en: 'Related lesson · The Father we pray to' } },
@@ -1711,6 +1712,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/84-guide-pastoral-epistles', reason: { zh: '读深一点 · 逐卷导读：提摩太前后书和提多书', en: "Going deeper · Book guide: 1 and 2 Timothy and Titus" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
+  ],
+  'deeper/155-reading-in-context': [
+    { id: 'new/01-reading-every-day', reason: { zh: '入门 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "First look · How to read a little every day (observe, interpret, apply)" } },
+    { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '接着读 · 怎样读旧约的叙事和律法', en: "Next · How to read Old Testament narrative and law" } },
+    { id: 'curious/46-jeremiah', reason: { zh: '相关一课 · 耶利米：流泪的先知和新约的应许', en: "Related lesson · Jeremiah: the weeping prophet and the promise of a new covenant" } },
+    { id: 'deeper/20-original-languages-and-tools', reason: { zh: '读深一点 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Going deeper · Original languages and tools" } },
   ],
 };
 
