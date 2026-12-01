@@ -1171,6 +1171,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread" } },
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '相关一课 · 登山宝训：一段一段读马太福音 5–7 章', en: "Related lesson · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
+    { id: 'deeper/129-the-bride-thread', reason: { zh: '接着读 · 新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵', en: "Next · The bridegroom and bride thread" } },
   ],
   'seeking/33-good-without-god': [
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典：为什么得救不能靠自己挣？', en: "Thinking further · Grace: why salvation can't be earned" } },
@@ -1216,6 +1217,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/10-four-gospels', reason: { zh: '背景 · 为什么有四本福音书？它们说法不一样怎么办？', en: "Background · Why four Gospels, and what about the differences?" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
     { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '相关一课 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Related lesson · The generation after the apostles" } },
+  ],
+  'deeper/129-the-bride-thread': [
+    { id: 'deeper/87-guide-song-of-songs', reason: { zh: '相关一课 · 逐卷导读：雅歌', en: "Related lesson · Book guide: the Song of Songs" } },
+    { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
+    { id: 'deeper/118-the-bread-thread', reason: { zh: '相关一课 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Related lesson · The bread thread" } },
   ],
 };
 
