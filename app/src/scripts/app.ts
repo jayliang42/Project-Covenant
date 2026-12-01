@@ -562,6 +562,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '接着读 · 神的主权和人的选择', en: "Next · God's sovereignty and human choice" } },
     { id: 'seeking/11-what-is-sin', reason: { zh: '入门 · 圣经说的“罪”是什么', en: "First look · What the Bible means by sin" } },
     { id: 'deeper/103-the-image-thread', reason: { zh: '读深一点 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Going deeper · The image thread" } },
+    { id: 'seeking/54-body-and-soul', reason: { zh: '相关问题 · 人有灵魂吗？圣经怎样讲身体、魂和灵', en: "Related question · Do we have a soul? What the Bible says about body, soul, and spirit" } },
   ],
   'deeper/44-mary-across-traditions': [
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '背景 · 耶稣的降生和童女怀孕', en: "Background · The birth of Jesus and the virgin birth" } },
@@ -667,6 +668,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/25-what-happens-after-death': [
     { id: 'new/14-forgiveness-resurrection-and-life-everlasting', reason: { zh: '读深一点 · 我信身体复活，我信永生', en: "Going deeper · The resurrection of the body and life everlasting" } },
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '相关问题 · 地狱和审判', en: "Related question · Hell and judgment" } },
+    { id: 'seeking/54-body-and-soul', reason: { zh: '接着想 · 人有灵魂吗？圣经怎样讲身体、魂和灵', en: "Thinking further · Do we have a soul? What the Bible says about body, soul, and spirit" } },
   ],
   'deeper/62-the-three-great-traditions': [
     { id: 'deeper/32-east-and-west', reason: { zh: '背景 · 1054 年的东西分裂', en: "Background · The East-West schism of 1054" } },
@@ -2398,6 +2400,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/94-outsiders-faith', reason: { zh: '接着读 · 两个外族人的信心：百夫长和迦南妇人', en: "Next · The faith of two outsiders: the centurion and the Canaanite woman" } },
     { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+  ],
+  'seeking/54-body-and-soul': [
+    { id: 'seeking/25-what-happens-after-death', reason: { zh: '背景 · 人死了以后会怎样？', en: "Background · What happens after we die?" } },
+    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
+    { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '读深一点 · 人是什么：神的形象、堕落和原罪', en: "Going deeper · What is a human being? God's image, the fall, and original sin" } },
   ],
 };
 
