@@ -129,7 +129,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '读深一点 · 怎样读先知书', en: 'Going deeper · How to read the prophets' } },
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '读深一点 · 大卫的子孙和神的国', en: 'Going deeper · David’s son and the kingdom of God' } },
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
-    { id: 'curious/47-isaiah', reason: { zh: '接着读 · 以赛亚：圣者的异象和受苦的仆人', en: "Next · Isaiah: a vision of the Holy One and the suffering servant" } },
+    { id: 'curious/101-uzziah', reason: { zh: '接着读 · 乌西雅：强盛以后心高气傲的王', en: "Next · Uzziah: the king whose heart was lifted up when he grew strong" } },
   ],
   'curious/12-why-the-cross': [
     { id: 'seeking/11-what-is-sin', reason: { zh: '相关问题 · 圣经说的罪是什么', en: 'Related question · What the Bible means by sin' } },
@@ -1709,6 +1709,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/25-growing-in-character', reason: { zh: '背景 · 品格的成长：圣灵所结的果子', en: "Background · Growing in character: the fruit of the Spirit" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '接着读 · 我的价值从哪里来？', en: "Next · Where does my worth come from?" } },
+    { id: 'curious/101-uzziah', reason: { zh: '相关一课 · 乌西雅：强盛以后心高气傲的王', en: "Related lesson · Uzziah: the king whose heart was lifted up when he grew strong" } },
   ],
   'deeper/153-chrysostom': [
     { id: 'deeper/145-athanasius', reason: { zh: '相关一课 · 亚他那修：五次被流放的主教', en: "Related lesson · Athanasius: the bishop exiled five times" } },
@@ -2341,6 +2342,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/80-zephaniah', reason: { zh: '接着读 · 西番雅：耶和华的大日和因你欢呼的神', en: "Next · Zephaniah: the great day of Yahweh and the God who sings over you" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
     { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
+  ],
+  'curious/101-uzziah': [
+    { id: 'curious/47-isaiah', reason: { zh: '接着读 · 以赛亚：圣者的异象和受苦的仆人', en: "Next · Isaiah: a vision of the Holy One and the suffering servant" } },
+    { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
+    { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
   ],
 };
 
