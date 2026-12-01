@@ -1295,6 +1295,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '读深一点 · 逐卷导读：以斯拉记和尼希米记', en: "Going deeper · Book guide: Ezra and Nehemiah" } },
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '接着读 · 耶稣的降生：圣诞节在纪念什么？', en: "Next · The birth of Jesus: what does Christmas remember?" } },
     { id: 'deeper/106-exile-and-homecoming', reason: { zh: '读深一点 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Going deeper · Exile and homecoming: from east of Eden to the new Jerusalem" } },
+    { id: 'curious/81-haggai-zechariah-malachi', reason: { zh: '接着读 · 哈该、撒迦利亚和玛拉基：归回以后的三位先知', en: "Next · Haggai, Zechariah, and Malachi: three prophets after the return" } },
   ],
   'deeper/131-the-anabaptists': [
     { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
@@ -1970,6 +1971,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+  ],
+  'curious/81-haggai-zechariah-malachi': [
+    { id: 'curious/48-the-return', reason: { zh: '背景 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Background · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
+    { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
+    { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus: from the entry to the empty tomb" } },
+    { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
+    { id: 'deeper/03-second-temple-world', reason: { zh: '读深一点 · 新约背后的第二圣殿与罗马世界', en: "Going deeper · The Second Temple and Roman world behind the New Testament" } },
   ],
 };
 
