@@ -1,0 +1,84 @@
+---
+title:
+  zh: "新约的书卷是君士坦丁定的吗？"
+  en: "Did Constantine decide which books are in the New Testament?"
+summary:
+  zh: "常常听到一种说法：罗马皇帝君士坦丁在 325 年的尼西亚会议上挑选了圣经的书卷，把不喜欢的删掉了。本课看现存的历史资料怎样说：尼西亚会议讨论了什么，新约的书卷在之前和之后怎样被教会接受，哪些书卷有过争议，以及这个说法是从哪里来的。"
+  en: "A common claim is that the Roman emperor Constantine chose the books of the Bible at the Council of Nicaea in 325 and removed the ones he disliked. This lesson looks at what the surviving historical sources say: what the Council of Nicaea discussed, how the New Testament books were received by the church before and after, which books were disputed, and where the claim came from."
+unit: history
+order: 6
+minutes: 7
+status: published
+review: checked
+art: papyrus-codex
+scripture:
+  - ref: 路加福音 1:3-4
+    refEn: Luke 1:3-4
+    text:
+      zh: "这些事我既从起头都详细考察了，就定意要按着次序写给你，使你知道所学之道都是确实的。"
+      en: "it seemed good to me also, having traced the course of all things accurately from the first, to write to you in order, most excellent Theophilus; that you might know the certainty concerning the things in which you were instructed."
+  - ref: 彼得后书 3:15-16
+    refEn: 2 Peter 3:15-16
+    text:
+      zh: "并且要以我主长久忍耐为得救的因由，就如我们所亲爱的兄弟保罗，照着所赐给他的智慧写了信给你们。他一切的信上也都是讲论这事。信中有些难明白的，那无学问、不坚固的人强解，如强解别的经书一样，就自取沉沦。"
+      en: "Regard the patience of our Lord as salvation; even as our beloved brother Paul also, according to the wisdom given to him, wrote to you, as also in all of his letters, speaking in them of these things. In those, there are some things that are hard to understand, which the ignorant and unsettled twist, as they also do to the other Scriptures, to their own destruction."
+reflect:
+  - { zh: "你以前听过“君士坦丁决定了圣经”的说法吗？读完这一课，你会怎样回应？", en: "Had you heard that “Constantine decided the Bible”? After this lesson, how would you respond?" }
+  - { zh: "遇到一个听起来很有说服力的历史说法，你可以怎样查证？", en: "When you meet a persuasive-sounding historical claim, how can you check it?" }
+check:
+  - q: { zh: "尼西亚会议主要讨论了什么？", en: "What did the Council of Nicaea mainly discuss?" }
+    options:
+      - { zh: "基督的神性，以及统一复活节的日期", en: "The deity of Christ, and a uniform date for Easter" }
+      - { zh: "决定新约有哪些书卷", en: "Deciding which books belong in the New Testament" }
+      - { zh: "翻译圣经", en: "Translating the Bible" }
+    answer: 0
+    explain: { zh: "现存的资料没有会议讨论正典的记录。", en: "The surviving sources contain no record of any discussion of the canon at the council." }
+  - q: { zh: "最早列出现在这 27 卷新约书卷的是谁？", en: "Who first listed the 27 books of today's New Testament?" }
+    options:
+      - { zh: "亚他那修，在 367 年的复活节书信里", en: "Athanasius, in his Easter letter of 367" }
+      - { zh: "君士坦丁，在 325 年", en: "Constantine, in 325" }
+      - { zh: "马丁·路德，在 16 世纪", en: "Martin Luther, in the sixteenth century" }
+    answer: 0
+    explain: { zh: "亚他那修的书信在尼西亚会议之后四十多年，也不是皇帝的命令。", en: "Athanasius's letter came more than forty years after Nicaea, and it was not an imperial decree." }
+sources:
+  - label: { zh: "第一次尼西亚会议（维基百科）", en: "First Council of Nicaea (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
+  - label: { zh: "新约正典的发展（维基百科）", en: "Development of the New Testament canon (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Development_of_the_New_Testament_canon"
+---
+
+## 尼西亚会议讨论了什么 | What Nicaea discussed
+
+325 年 5 月到 7 月，君士坦丁皇帝召集各地的主教在尼西亚开会。会议主要处理的是基督的神性问题，也就是关于阿里乌的争论；会议还定下统一庆祝复活节的日期，并写成了尼西亚信经的第一部分。<br>
+From May to July 325 the emperor Constantine summoned bishops to a council at Nicaea. It dealt mainly with the deity of Christ, the controversy over Arius; it also set a uniform date for celebrating Easter and produced the first part of the Nicene Creed.
+
+现存的资料里，没有会议讨论圣经正典的记录。君士坦丁也没有在会上下令抄写圣经。<br>
+The surviving sources contain no record of any discussion of the biblical canon at the council. Nor did Constantine commission any Bibles at the council.
+
+## 在尼西亚以前 | Before Nicaea
+
+早在 2 世纪，主要的新约书卷已经被各地教会普遍接受。到 2 世纪中叶，“主要”的书卷几乎被所有的教会领袖接受。约在 180 年，爱任纽坚持福音书有四卷。通常认为写于 2 世纪末的“穆拉托利残篇”，是现存最早的大致列出新约书卷的清单，其中包括四福音。<br>
+As early as the second century the main New Testament books were widely received by the churches. By the middle of that century the “major” writings were accepted by almost all Christian leaders. Around 180 Irenaeus insisted on four Gospels. The Muratorian fragment, usually dated to the late second century, is the earliest known list of mostly New Testament books, and it includes four Gospels.
+
+新约本身也显出这个过程的开始。彼得把保罗的信和“别的经书”相提并论（彼后 3:15-16）。保罗吩咐他的信要在各教会之间传读（西 4:16）。提摩太前书 5:18 说“经上说”，接着引了两句话；第二句“工人得工价是应当的”和耶稣在路加福音 10:7 说的话相同。<br>
+The New Testament itself shows the beginning of this process. Peter places Paul's letters alongside “the other Scriptures” (2 Peter 3:15-16). Paul directed that his letters be read from church to church (Colossians 4:16). 1 Timothy 5:18 says “the Scripture says” and quotes two lines; the second, “The laborer is worthy of his wages,” matches Jesus' words in Luke 10:7.
+
+## 有争议的书卷 | Disputed books
+
+有几卷书曾经有过较长时间的讨论：希伯来书、雅各书、彼得后书、约翰二书、约翰三书、犹大书和启示录。教会对这些书卷的讨论在尼西亚以后还继续了一段时间。<br>
+Several books were discussed for a long time: Hebrews, James, 2 Peter, 2 John, 3 John, Jude, and Revelation. The church's discussion of these books continued for some time after Nicaea.
+
+## 在尼西亚以后 | After Nicaea
+
+367 年，亚历山大的主教亚他那修在一封复活节书信里，列出了今天新约的 27 卷书。393 年的希坡会议可能是第一个接受现在这份新约目录的会议，后来 397 年和 419 年的迦太基会议也接受了它。这些都是教会内部的讨论，并不是皇帝的命令。<br>
+In 367 Athanasius, bishop of Alexandria, listed the twenty-seven books of today's New Testament in an Easter letter. The Synod of Hippo in 393 may have been the first council to accept the present New Testament list, and the Councils of Carthage in 397 and 419 accepted it as well. These were discussions within the church, not imperial decrees.
+
+## 这个说法从哪里来 | Where the claim came from
+
+“尼西亚会议定下正典”这个说法，主要来源似乎是 18 世纪的伏尔泰。他引用的故事出自一部叫作 Synodicon Vetus 的晚期文献，被学者称为“虚构的轶事”。<br>
+The idea that the canon was created at Nicaea seems to come mainly from Voltaire in the eighteenth century. The story he drew on comes from a late document called the Synodicon Vetus, which scholars describe as a “fictitious anecdote.”
+
+## 怎样查证 | How to check
+
+遇到听起来很有把握的历史说法，可以问：最早的出处是什么？那个时代的人自己怎么说？“其他的‘福音书’呢？”一课讲到教会怎样看待其他福音书，“圣经的默示、权威和正典”一课从不同传统的角度谈正典。<br>
+When you meet a confident-sounding historical claim, ask: what is the earliest source? What did people of that time say themselves? The lesson on the other gospels discusses how the church regarded them, and the lesson on inspiration, authority, and canon looks at the canon from the perspective of different traditions.

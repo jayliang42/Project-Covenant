@@ -1238,6 +1238,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/10-four-gospels', reason: { zh: '背景 · 为什么有四本福音书？它们说法不一样怎么办？', en: "Background · Why four Gospels, and what about the differences?" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
     { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '相关一课 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Related lesson · The generation after the apostles" } },
+    { id: 'seeking/40-did-constantine-choose-the-bible', reason: { zh: '接着想 · 新约的书卷是君士坦丁定的吗？', en: "Thinking further · Did Constantine decide which books are in the New Testament?" } },
   ],
   'deeper/129-the-bride-thread': [
     { id: 'deeper/87-guide-song-of-songs', reason: { zh: '相关一课 · 逐卷导读：雅歌', en: "Related lesson · Book guide: the Song of Songs" } },
@@ -1444,6 +1445,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'deeper/123-the-desert-fathers', reason: { zh: '读深一点 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Going deeper · The Desert Fathers: Antony, Pachomius, and the beginnings of monastic life" } },
+  ],
+  'seeking/40-did-constantine-choose-the-bible': [
+    { id: 'seeking/35-other-gospels', reason: { zh: '背景 · 其他的“福音书”呢？多马福音、犹大福音和新约正典', en: "Background · What about the other “gospels”? Thomas, Judas, and the New Testament canon" } },
+    { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
+    { id: 'deeper/14-early-church-and-creeds', reason: { zh: '相关一课 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Related lesson · The early church and the creeds: how the church put “who Jesus is” into words" } },
+    { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '接着想 · 耶稣自己说他是谁？', en: "Thinking further · Who did Jesus say he was?" } },
   ],
 };
 
