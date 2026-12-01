@@ -6,7 +6,7 @@ summary:
   zh: "信仰在主日的教会里，也在每天的饭桌旁。本课讲圣经怎样鼓励在家中传承信仰，历史上的信徒怎样在家里一起敬拜，以及怎样开始一个简短、可以坚持的家庭读经和祷告时间。"
   en: "Faith lives at the dinner table every day as well as in church on Sunday. This lesson covers how the Bible encourages passing on faith at home, how believers in history worshipped together at home, and how to start a short family time of Bible reading and prayer that you can keep up."
 unit: daily
-order: 8
+order: 9
 minutes: 6
 status: published
 review: checked

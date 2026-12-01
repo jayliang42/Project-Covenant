@@ -6,7 +6,7 @@ summary:
   zh: "读完一段经文，很快就忘了，这很常见。圣经说要“昼夜思想”神的话，把它“藏在心里”。本课介绍两种简单的做法：慢慢默想一小段经文，以及背诵经文。"
   en: "It is common to forget a passage soon after reading it. The Bible speaks of meditating on God's word “day and night” and hiding it in the heart. This lesson introduces two simple practices: slowly meditating on a short passage, and memorising Scripture."
 unit: daily
-order: 6
+order: 7
 minutes: 6
 status: published
 review: checked

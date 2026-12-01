@@ -184,6 +184,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 开始每天读经', en: 'Try it · Start reading every day' } },
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 找一间教会', en: 'Try it · Find a church' } },
     { id: 'seeking/50-praying-before-believing', reason: { zh: '接着想 · 还没信，可以祷告吗？', en: "Thinking further · Can I pray before I believe?" } },
+    { id: 'new/92-first-year-roadmap', reason: { zh: '接着读 · 信主第一年：一份简单的路线图', en: "Next · Your first year of faith: a simple roadmap" } },
   ],
   'new/06-when-i-fail': [
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告', en: 'Related lesson · How to pray' } },
@@ -519,6 +520,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/25-where-to-go-from-here': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 开始每天读一点圣经', en: "Try it · Start reading a little every day" } },
     { id: 'seeking/01-questions-are-welcome', reason: { zh: '接着想 · 还有疑问，可以认真想一想', en: "Thinking further · Still have questions? Think them through" } },
+    { id: 'new/92-first-year-roadmap', reason: { zh: '接着想 · 信主第一年：一份简单的路线图', en: "Thinking further · Your first year of faith: a simple roadmap" } },
   ],
   'seeking/22-who-did-jesus-say-he-was': [
     { id: 'new/09-one-god-three-persons', reason: { zh: '接着想 · 耶稣是神，神只有一位', en: "Thinking further · Jesus is God, and God is one" } },
@@ -2561,6 +2563,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/47-hope', reason: { zh: '接着读 · 盼望：灵魂的锚', en: "Next · Hope: an anchor for the soul" } },
     { id: 'deeper/169-sharing-the-load', reason: { zh: '相关一课 · 分担服事：叶忒罗给摩西的建议', en: "Related lesson · Sharing the load: Jethro's advice to Moses" } },
     { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
+  ],
+  'new/92-first-year-roadmap': [
+    { id: 'new/01-reading-every-day', reason: { zh: '接着读 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Next · How to read a little every day (observe, interpret, apply)" } },
+    { id: 'new/10-finding-a-church', reason: { zh: '相关一课 · 怎样找一间教会，并在那里扎根', en: "Related lesson · How to find a church and put down roots" } },
+    { id: 'new/76-preparing-for-baptism', reason: { zh: '相关一课 · 受洗以前：可以怎样预备', en: "Related lesson · Before baptism: how to prepare" } },
   ],
 };
 

@@ -6,7 +6,7 @@ summary:
   zh: 不用一次读很多。每天 10 分钟，问三个简单的问题，慢慢养成习惯。
   en: You do not need to read a lot at once. Ten minutes a day with three simple questions slowly builds a habit.
 unit: daily
-order: 1
+order: 2
 minutes: 6
 status: published
 review: checked

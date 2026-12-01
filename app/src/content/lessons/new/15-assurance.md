@@ -6,7 +6,7 @@ summary:
   zh: "很多初信的人会担心：我信得够不够？我会不会失去救恩？本课看圣经给人的确据建立在什么上面，并介绍各传统对“得救的确据”和“会不会失落”的不同看法。"
   en: "Many new believers worry: is my faith enough, and could I lose my salvation? This lesson looks at what the Bible's assurance rests on and describes how the traditions differ on assurance and on whether a believer can fall away."
 unit: daily
-order: 5
+order: 6
 minutes: 8
 status: published
 review: checked

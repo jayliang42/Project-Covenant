@@ -6,7 +6,7 @@ summary:
   zh: 祷告是儿女对天父说话，不需要漂亮的词句。耶稣教了一篇可以照着学的祷文。
   en: Prayer is a child speaking to the Father, and needs no fine words. Jesus taught a prayer we can learn from.
 unit: daily
-order: 2
+order: 3
 minutes: 8
 status: published
 review: checked

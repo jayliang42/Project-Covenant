@@ -6,7 +6,7 @@ summary:
   zh: "信主以后，人还是会犯错。本课看圣经怎样讲认罪和赦免，以及彼得失败以后，耶稣怎样待他。"
   en: "People still fail after they come to faith. This lesson looks at what the Bible says about confession and forgiveness, and how Jesus treated Peter after he failed."
 unit: daily
-order: 3
+order: 4
 minutes: 6
 status: published
 review: checked
