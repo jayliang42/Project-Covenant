@@ -865,6 +865,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '相关一课 · 逐卷导读：耶利米书', en: "Related lesson · Book guide: Jeremiah" } },
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread" } },
+    { id: 'curious/67-ezekiel', reason: { zh: '入门 · 以西结：被掳之地的异象和枯骨复活', en: "First look · Ezekiel: visions in exile and dry bones that live" } },
   ],
   'deeper/90-guide-thessalonians': [
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the millennium" } },
@@ -1276,7 +1277,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/46-jeremiah': [
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '读深一点 · 逐卷导读：耶利米书', en: "Going deeper · Book guide: Jeremiah" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
-    { id: 'curious/61-habakkuk', reason: { zh: '接着读 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Next · Habakkuk: a prophet who complained to God and ended up singing" } },
+    { id: 'curious/67-ezekiel', reason: { zh: '接着读 · 以西结：被掳之地的异象和枯骨复活', en: "Next · Ezekiel: visions in exile and dry bones that live" } },
   ],
   'curious/47-isaiah': [
     { id: 'curious/28-jonah', reason: { zh: '接着读 · 约拿：一个不愿意去的先知', en: "Next · Jonah: the prophet who did not want to go" } },
@@ -1726,6 +1727,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '接着想 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Thinking further · Did Jesus really rise? How historians look at the evidence" } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Background · Early Christians in the Roman Empire: persecution, martyrdom, and love of neighbour" } },
+  ],
+  'curious/67-ezekiel': [
+    { id: 'curious/61-habakkuk', reason: { zh: '接着读 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Next · Habakkuk: a prophet who complained to God and ended up singing" } },
+    { id: 'deeper/89-guide-ezekiel', reason: { zh: '读深一点 · 逐卷导读：以西结书', en: "Going deeper · Book guide: Ezekiel" } },
+    { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
+    { id: 'deeper/106-exile-and-homecoming', reason: { zh: '相关一课 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Related lesson · Exile and homecoming: from east of Eden to the new Jerusalem" } },
   ],
 };
 

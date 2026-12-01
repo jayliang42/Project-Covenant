@@ -1,0 +1,77 @@
+---
+title:
+  zh: "以西结：被掳之地的异象和枯骨复活"
+  en: "Ezekiel: visions in exile and dry bones that live"
+summary:
+  zh: "以西结是一位祭司，和一批犹太人一起被掳到巴比伦。在迦巴鲁河边，他看见了耶和华的荣耀。他说耶和华的荣耀离开了耶路撒冷的圣殿，也说神要亲自寻找他的羊，赐人新心，使枯干的骸骨复活。本课读这卷书里几个有名的异象。"
+  en: "Ezekiel was a priest carried off to Babylon with a group of Judeans. By the river Chebar he saw the glory of Yahweh. He spoke of Yahweh's glory leaving the temple in Jerusalem, and also of God himself seeking his sheep, giving people a new heart, and bringing dry bones to life. This lesson reads several well-known visions in this book."
+unit: big-story
+order: 27
+minutes: 7
+status: published
+review: checked
+art: dry-bones
+scripture:
+  - ref: 以西结书 36:26-27
+    refEn: Ezekiel 36:26-27
+    text:
+      zh: "我也要赐给你们一个新心，将新灵放在你们里面，又从你们的肉体中除掉石心，赐给你们肉心。我必将我的灵放在你们里面，使你们顺从我的律例，谨守遵行我的典章。"
+      en: "I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh. I will put my Spirit within you, and cause you to walk in my statutes. You will keep my ordinances and do them."
+  - ref: 以西结书 37:3
+    refEn: Ezekiel 37:3
+    text:
+      zh: "他对我说：“人子啊，这些骸骨能复活吗？”我说：“主耶和华啊，你是知道的。”"
+      en: "He said to me, “Son of man, can these bones live?” I answered, “Lord Yahweh, you know.”"
+reflect:
+  - { zh: "被掳的人说：“我们的指望失去了。”你生活中有没有看起来像“枯骨”的地方？", en: "The exiles said, “our hope is lost.” Is there any part of your life that looks like “dry bones”?" }
+  - { zh: "神应许把“石心”换成“肉心”。你希望神在你心里改变什么？", en: "God promised to replace a “stony heart” with a “heart of flesh.” What would you like God to change in your heart?" }
+check:
+  - q: { zh: "以西结在哪里看见神的异象？", en: "Where did Ezekiel see visions of God?" }
+    options:
+      - { zh: "在迦勒底人之地的迦巴鲁河边", en: "By the river Chebar in the land of the Chaldeans" }
+      - { zh: "在耶路撒冷的圣殿里", en: "In the temple in Jerusalem" }
+      - { zh: "在西奈山上", en: "On Mount Sinai" }
+    answer: 0
+    explain: { zh: "见以西结书 1:1-3。", en: "See Ezekiel 1:1-3." }
+  - q: { zh: "以西结书最后说，那城的名字要叫什么？", en: "At the end of Ezekiel, what is the city's name to be?" }
+    options:
+      - { zh: "耶和华的所在", en: "Yahweh is there" }
+      - { zh: "新巴比伦", en: "New Babylon" }
+      - { zh: "大卫的城", en: "The city of David" }
+    answer: 0
+    explain: { zh: "见以西结书 48:35。", en: "See Ezekiel 48:35." }
+---
+
+## 河边的祭司 | A priest by the river
+
+以西结是“布西的儿子祭司以西结”。“约雅斤王被掳去第五年”，他在“迦勒底人之地、迦巴鲁河边”，和被掳的人在一起。那时“天就开了，得见神的异象”（结 1:1-3）。他看见的光辉像“云中虹”，“这就是耶和华荣耀的形像。我一看见就俯伏在地”（结 1:28）。<br>
+Ezekiel was “Ezekiel the priest, the son of Buzi.” In “the fifth year of king Jehoiachin's captivity,” he was among the captives “in the land of the Chaldeans by the river Chebar.” There “the heavens were opened, and I saw visions of God” (Ezekiel 1:1-3). The brightness he saw was like “the rainbow that is in the cloud”: “This was the appearance of the likeness of Yahweh's glory. When I saw it, I fell on my face” (Ezekiel 1:28).
+
+被掳的人远离圣殿，神却在异乡向他们显出荣耀。神说：“我还要在他们所到的列邦，暂作他们的圣所”（结 11:16）。<br>
+The exiles were far from the temple, yet God showed his glory to them in a foreign land. God said, “I will be to them a sanctuary for a little while in the countries where they have come” (Ezekiel 11:16).
+
+## 守望的人和离开的荣耀 | The watchman and the departing glory
+
+神对以西结说：“人子啊，我立你作以色列家守望的人，所以你要听我口中的话，替我警戒他们”（结 3:17）。在异象里，以西结看见“耶和华的荣耀从殿的门槛那里出去”（结 10:18）。因为百姓的罪，神的同在离开了圣殿。<br>
+God told Ezekiel, “Son of man, I have made you a watchman to the house of Israel. Therefore hear the word from my mouth, and warn them from me” (Ezekiel 3:17). In a vision Ezekiel saw “Yahweh's glory went out from over the threshold of the house” (Ezekiel 10:18). Because of the people's sin, God's presence left the temple.
+
+神也呼唤人回转：“自做一个新心和新灵。以色列家啊，你们何必死亡呢？主耶和华说：我不喜悦那死人之死，所以你们当回头而存活”（结 18:31-32）。<br>
+God also called people to return: “make yourself a new heart and a new spirit: for why will you die, house of Israel? For I have no pleasure in the death of him who dies,” says the Lord Yahweh. “Therefore turn yourselves, and live!” (Ezekiel 18:31-32).
+
+## 神亲自作牧人 | God himself as shepherd
+
+以色列的首领没有好好照顾百姓（结 34:2-4）。神说：“看哪，我必亲自寻找我的羊，将牠们寻见”（结 34:11）。他又说：“我必立一牧人照管他们，牧养他们，就是我的仆人大卫”（结 34:23）。后来耶稣说：“我是好牧人；好牧人为羊舍命”（约 10:11）。<br>
+Israel's leaders had not cared for the people (Ezekiel 34:2-4). God said, “Behold, I myself, even I, will search for my sheep, and will seek them out” (Ezekiel 34:11). He also said, “I will set up one shepherd over them, and he will feed them, even my servant David” (Ezekiel 34:23). Later Jesus said, “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11).
+
+## 新心和枯骨 | A new heart and dry bones
+
+神应许：“我也要赐给你们一个新心，将新灵放在你们里面，又从你们的肉体中除掉石心，赐给你们肉心。我必将我的灵放在你们里面”（结 36:26-27）。<br>
+God promised, “I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh. I will put my Spirit within you” (Ezekiel 36:26-27).
+
+以西结在异象中看见满了枯骨的平原。神问他：“人子啊，这些骸骨能复活吗？”他说：“主耶和华啊，你是知道的”（结 37:3）。他遵命说预言，“气息就进入骸骨，骸骨便活了，并且站起来，成为极大的军队”。神说，这些骸骨就是以色列全家，他们说：“我们的骨头枯干了，我们的指望失去了”（结 37:10-11）。神给失去盼望的人带来生命。<br>
+In a vision Ezekiel saw a valley full of dry bones. God asked, “Son of man, can these bones live?” He answered, “Lord Yahweh, you know” (Ezekiel 37:3). He prophesied as commanded, “and the breath came into them, and they lived, and stood up on their feet, an exceedingly great army.” God said these bones were the whole house of Israel, who were saying, “Our bones are dried up, and our hope is lost” (Ezekiel 37:10-11). God brings life to people who have lost hope.
+
+## 荣耀回来，河水流出 | The glory returns, the river flows
+
+书的最后，以西结看见新的圣殿，“耶和华的荣光充满了殿”（结 43:5）。殿里有水流出来，“这河水所到之处，百物都必生活”（结 47:9）。那城的名字要叫“耶和华的所在”（结 48:35）。启示录的结尾也有从宝座流出的生命水的河（启 22:1）。<br>
+At the end of the book Ezekiel sees a new temple, and “Yahweh's glory filled the house” (Ezekiel 43:5). Water flows out from the temple, and “everything will live wherever the river comes” (Ezekiel 47:9). The city's name will be “Yahweh is there” (Ezekiel 48:35). The end of Revelation also has a river of the water of life flowing from the throne (Revelation 22:1).
