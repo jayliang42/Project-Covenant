@@ -1045,6 +1045,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/119-the-light-thread': [
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation" } },
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '相关一课 · 登山宝训：一段一段读马太福音 5–7 章', en: "Related lesson · The Sermon on the Mount, section by section" } },
+    { id: 'deeper/122-the-water-thread', reason: { zh: '接着读 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Next · The water thread" } },
   ],
   'new/41-ascended-and-coming-again': [
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '背景 · 我信耶稣基督，上帝的独生子', en: "Background · I believe in Jesus Christ, his only Son" } },
@@ -1096,6 +1097,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
+  ],
+  'deeper/122-the-water-thread': [
+    { id: 'curious/22-feasts-of-israel', reason: { zh: '背景 · 圣经里的节期：以色列人一年怎样过', en: "Background · The feasts of the Bible: Israel's year" } },
+    { id: 'new/05-baptism-and-communion', reason: { zh: '相关一课 · 洗礼、圣餐与教会生活', en: "Related lesson · Baptism, Communion, and life in the church" } },
+    { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '相关一课 · 圣灵：从创造到五旬节', en: "Related lesson · The Holy Spirit: from creation to Pentecost" } },
   ],
 };
 
