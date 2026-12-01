@@ -1149,6 +1149,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
     { id: 'new/55-loneliness', reason: { zh: '接着读 · 孤单的时候', en: "Next · When you feel lonely" } },
+    { id: 'curious/72-david-and-jonathan', reason: { zh: '相关一课 · 大卫和约拿单：立约的友谊', en: "Related lesson · David and Jonathan: a covenant friendship" } },
   ],
   'deeper/122-the-water-thread': [
     { id: 'curious/22-feasts-of-israel', reason: { zh: '背景 · 圣经里的节期：以色列人一年怎样过', en: "Background · The feasts of the Bible: Israel's year" } },
@@ -1186,8 +1187,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '接着读 · 陪伴一位初信的人：一对一的门徒训练', en: "Next · Walking with a new believer: one-to-one discipleship" } },
   ],
   'curious/41-samuel-and-saul': [
-    { id: 'curious/21-david-and-the-psalms', reason: { zh: '接着读 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Next · David and the Psalms: a shepherd, a king, and his songs" } },
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
+    { id: 'curious/72-david-and-jonathan', reason: { zh: '接着读 · 大卫和约拿单：立约的友谊', en: "Next · David and Jonathan: a covenant friendship" } },
   ],
   'curious/42-solomon': [
     { id: 'deeper/111-the-wisdom-thread', reason: { zh: '读深一点 · 智慧主线：从“敬畏耶和华”到“基督是神的智慧”', en: "Going deeper · The wisdom thread" } },
@@ -1823,6 +1824,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/52-praying-for-others', reason: { zh: '背景 · 为别人祷告', en: "Background · Praying for others" } },
     { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
     { id: 'deeper/42-church-government', reason: { zh: '读深一点 · 教会怎样治理：主教制、长老制和会众制', en: "Going deeper · How churches are governed: episcopal, presbyterian, and congregational" } },
+  ],
+  'curious/72-david-and-jonathan': [
+    { id: 'curious/21-david-and-the-psalms', reason: { zh: '接着读 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Next · David and the Psalms: a shepherd, a king, and his songs" } },
+    { id: 'curious/41-samuel-and-saul', reason: { zh: '背景 · 撒母耳和扫罗：以色列要一个王', en: "Background · Samuel and Saul: Israel asks for a king" } },
+    { id: 'new/43-friendship', reason: { zh: '动手做 · 朋友：圣经怎样讲友谊', en: "Try it · Friends: what the Bible says about friendship" } },
+    { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
   ],
 };
 
