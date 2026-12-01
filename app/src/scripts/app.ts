@@ -106,6 +106,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/04-leading-a-study': [
     { id: 'new/01-reading-every-day', reason: { zh: '相关一课 · 先养成自己每天读经的习惯', en: 'Related lesson · Build your own daily reading habit first' } },
     { id: 'curious/02-many-kinds-of-writing', reason: { zh: '读经工具 · 帮组员分清叙事和书信', en: 'Reading tool · Helping a group tell narrative from letters' } },
+    { id: 'deeper/157-the-questions-jesus-asked', reason: { zh: '接着读 · 向耶稣学问问题', en: "Next · Learning to ask questions from Jesus" } },
   ],
   'curious/08-how-to-look-up-a-verse': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 每天读一点圣经', en: 'Try it · Reading a little every day' } },
@@ -1753,6 +1754,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/109-the-cross-in-the-roman-world', reason: { zh: '相关一课 · 十字架在罗马世界里意味着什么', en: "Related lesson · What the cross meant in the Roman world" } },
     { id: 'curious/12-why-the-cross', reason: { zh: '相关一课 · 耶稣为什么死在十字架上？', en: "Related lesson · Why did Jesus die on a cross?" } },
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
+  ],
+  'deeper/157-the-questions-jesus-asked': [
+    { id: 'deeper/04-leading-a-study', reason: { zh: '背景 · 怎样带一次尊重经文、也尊重人的查经', en: "Background · How to lead a Bible study that respects both the text and the people" } },
+    { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '接着读 · 小组里遇到难处时怎么办', en: "Next · Handling hard moments in a small group" } },
+    { id: 'deeper/151-walking-with-doubters', reason: { zh: '相关一课 · 陪伴有疑问的人', en: "Related lesson · Walking with people who have doubts" } },
+    { id: 'curious/59-after-the-resurrection', reason: { zh: '相关一课 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Related lesson · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
   ],
 };
 

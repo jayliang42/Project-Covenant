@@ -6,7 +6,7 @@ summary:
   zh: "朋友、组员或者刚信主的人，常常会带着疑问来：神真的存在吗？为什么有苦难？圣经可信吗？有时候，疑问背后还有伤痛。圣经里，施洗约翰在监里问“那将要来的是你吗”，一个父亲说“我信！但我信不足”。本课看耶稣怎样对待疑问，也给陪伴的人一些实际的建议。"
   en: "Friends, group members, or new believers often come with questions: Does God really exist? Why is there suffering? Can the Bible be trusted? Sometimes there is pain behind the questions. In Scripture, John the Baptist in prison asked, “Are you he who comes?” and a father cried, “I believe. Help my unbelief!” This lesson looks at how Jesus treated doubt and offers practical suggestions for those who walk alongside."
 unit: leading
-order: 10
+order: 11
 minutes: 7
 status: published
 review: checked

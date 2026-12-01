@@ -6,7 +6,7 @@ summary:
   zh: "带小组时，难免遇到有人很痛苦、讨论起争执、有人一直说话，或者有人可能有危险。本课讲遇到这些情况时可以怎样做。"
   en: "Anyone who leads a small group will meet hard moments: someone in deep pain, an argument, someone who talks all the time, or someone who may be in danger. This lesson covers what you can do in each case."
 unit: leading
-order: 2
+order: 3
 minutes: 8
 status: published
 review: checked

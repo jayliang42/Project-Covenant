@@ -6,7 +6,7 @@ summary:
   zh: "第一次走进教会或小组的人，常常紧张、不认识人、听不懂一些教会用语。圣经一再吩咐信徒“彼此接纳”“用爱心接待客旅”。本课讲接待新朋友的几个具体做法：怎样打招呼、怎样不让人有压力、怎样解释教会用语、怎样跟进，以及哪些做法容易让人不舒服。"
   en: "People who walk into a church or small group for the first time are often nervous, know no one, and do not understand some church language. Scripture repeatedly tells believers to “accept one another” and to “show hospitality to strangers.” This lesson covers practical ways to welcome newcomers: how to greet them, how to avoid pressure, how to explain church language, how to follow up, and what tends to make people uncomfortable."
 unit: leading
-order: 6
+order: 7
 minutes: 7
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "教会里总有人生病、失去亲人、失业或经历别的难处。约伯的朋友开始做得很好，后来说错了话。本课讲怎样探访和陪伴受苦的人，哪些话最好不说，以及什么时候需要请专业的人帮助。"
   en: "In every church someone is ill, bereaved, out of work, or going through some other hardship. Job's friends began well and then said the wrong things. This lesson covers how to visit and stay with people who suffer, what is better left unsaid, and when to bring in professional help."
 unit: leading
-order: 3
+order: 4
 minutes: 8
 status: published
 review: checked

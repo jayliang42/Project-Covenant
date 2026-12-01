@@ -6,7 +6,7 @@ summary:
   zh: "在小组、团契或家庭聚会里，常常需要有人用十几分钟分享一段经文。本课介绍一个简单的预备过程：先自己读懂经文，找出一个中心意思，再想怎样讲清楚、怎样应用，以及要避免的几种常见毛病。"
   en: "In small groups, fellowships, and home gatherings, someone often needs to share on a passage for ten or fifteen minutes. This lesson introduces a simple process: understand the passage yourself, find one main point, then work out how to explain and apply it, and avoid a few common faults."
 unit: leading
-order: 4
+order: 5
 minutes: 8
 status: published
 review: checked

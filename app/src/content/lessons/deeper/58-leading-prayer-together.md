@@ -6,7 +6,7 @@ summary:
   zh: "很多小组的祷告时间不是冷场，就是变成很长的分享。本课介绍带领集体祷告的几种方法：用经文引导、按主题分段、短句祷告，以及怎样让新来的人也能自在地参与。"
   en: "In many groups prayer time either falls silent or turns into long sharing. This lesson introduces several ways to lead prayer together: guiding it with Scripture, dividing it by theme, praying in short sentences, and helping newcomers feel at ease taking part."
 unit: leading
-order: 5
+order: 6
 minutes: 7
 status: published
 review: checked
