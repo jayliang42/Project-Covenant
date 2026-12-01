@@ -1107,6 +1107,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '背景 · 出埃及：贯穿全本圣经的救赎图画', en: "Background · The exodus: a picture of redemption" } },
     { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '相关一课 · 洗礼和圣餐：各传统的理解', en: "Related lesson · Baptism and the Lord's Supper across the traditions" } },
     { id: 'deeper/119-the-light-thread', reason: { zh: '接着读 · 光的主线：从“要有光”到“不再有黑夜”', en: "Next · The light thread" } },
+    { id: 'deeper/193-food-in-the-bible', reason: { zh: '背景 · 圣经里的饮食：饼、鱼、油和酒', en: "Background · Food in the Bible: bread, fish, oil, and wine" } },
   ],
   'deeper/119-the-light-thread': [
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation" } },
@@ -2421,8 +2422,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
   ],
   'deeper/192-houses-in-the-bible': [
-    { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
     { id: 'deeper/105-the-land-of-the-bible', reason: { zh: '背景 · 圣经的地理：山地、谷地、湖和沙漠', en: "Background · The geography of the Bible: hills, valleys, a lake, and the wilderness" } },
+    { id: 'new/49-hospitality', reason: { zh: '相关一课 · 接待：打开家门和饭桌', en: "Related lesson · Hospitality: opening your door and your table" } },
+    { id: 'deeper/193-food-in-the-bible', reason: { zh: '接着读 · 圣经里的饮食：饼、鱼、油和酒', en: "Next · Food in the Bible: bread, fish, oil, and wine" } },
+  ],
+  'deeper/193-food-in-the-bible': [
+    { id: 'deeper/168-fishing-on-galilee', reason: { zh: '接着读 · 加利利海上打鱼：门徒原来的行业', en: "Next · Fishing on the Sea of Galilee: the disciples' first trade" } },
+    { id: 'deeper/118-the-bread-thread', reason: { zh: '读深一点 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Going deeper · The bread thread: from manna in the wilderness to “the bread of life”" } },
     { id: 'new/49-hospitality', reason: { zh: '相关一课 · 接待：打开家门和饭桌', en: "Related lesson · Hospitality: opening your door and your table" } },
   ],
 };
