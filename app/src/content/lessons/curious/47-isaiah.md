@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚在圣殿里看见神坐在高高的宝座上，听见天使呼喊“圣哉！圣哉！圣哉！”他说：“我在这里，请差遣我！”以赛亚书讲到将要来的婴孩、和平的国度、对被掳之民的安慰，还有一位“为我们的过犯受害”的仆人。新约引用以赛亚书的地方很多。本课读以赛亚的呼召和他书中几段有名的话。"
   en: "In the temple Isaiah saw the Lord seated on a high throne and heard the seraphim cry, “Holy, holy, holy!” He said, “Here I am. Send me!” His book speaks of a child to be born, a kingdom of peace, comfort for exiles, and a servant who “was pierced for our transgressions.” The New Testament quotes Isaiah often. This lesson reads Isaiah's call and several well-known passages from his book."
 unit: big-story
-order: 29
+order: 30
 minutes: 8
 status: published
 review: checked

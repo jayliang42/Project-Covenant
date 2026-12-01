@@ -975,7 +975,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/31-elijah': [
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
-    { id: 'curious/89-jehoshaphat', reason: { zh: '接着读 · 约沙法：“我们的眼目单仰望你”', en: "Next · Jehoshaphat: “our eyes are on you”" } },
+    { id: 'curious/90-naboth', reason: { zh: '接着读 · 拿伯的葡萄园：贪心、假见证和神的公义', en: "Next · Naboth's vineyard: greed, false witness, and God's justice" } },
   ],
   'deeper/104-augustine': [
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Background · Early Christians in the Roman Empire" } },
@@ -2186,6 +2186,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/98-guide-chronicles', reason: { zh: '读深一点 · 逐卷导读：历代志', en: "Going deeper · Book guide: Chronicles" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
     { id: 'new/27-fasting', reason: { zh: '动手做 · 禁食：为什么，怎样做', en: "Try it · Fasting: why and how" } },
+  ],
+  'curious/90-naboth': [
+    { id: 'curious/89-jehoshaphat', reason: { zh: '接着读 · 约沙法：“我们的眼目单仰望你”', en: "Next · Jehoshaphat: “our eyes are on you”" } },
+    { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
+    { id: 'new/45-contentment', reason: { zh: '动手做 · 知足：不再和别人比', en: "Try it · Contentment: no longer comparing" } },
+    { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
   ],
 };
 
