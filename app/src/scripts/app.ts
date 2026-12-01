@@ -671,8 +671,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史和考古能说明什么', en: "Checking the evidence · What history and archaeology can show" } },
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经', en: "Background · The early church and the creeds" } },
     { id: 'deeper/73-guide-1-peter', reason: { zh: '相关一课 · 逐卷导读：彼得前书', en: "Related lesson · Book guide: 1 Peter" } },
-    { id: 'deeper/104-augustine', reason: { zh: '接着读 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Next · Augustine: the Confessions and the City of God" } },
-    { id: 'deeper/123-the-desert-fathers', reason: { zh: '接着读 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Next · The Desert Fathers" } },
+    { id: 'deeper/145-athanasius', reason: { zh: '接着读 · 亚他那修：五次被流放的主教', en: "Next · Athanasius: the bishop exiled five times" } },
   ],
   'new/31-marriage-family-and-singleness': [
     { id: 'deeper/35-marriage-divorce-remarriage', reason: { zh: '读深一点 · 婚姻、离婚和再婚', en: "Going deeper · Marriage, divorce, and remarriage" } },
@@ -1511,6 +1510,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
     { id: 'deeper/65-alcohol', reason: { zh: '读深一点 · 喝酒：节制还是禁戒？', en: "Going deeper · Alcohol: moderation or abstinence?" } },
     { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
+  ],
+  'deeper/145-athanasius': [
+    { id: 'deeper/123-the-desert-fathers', reason: { zh: '接着读 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Next · The Desert Fathers" } },
+    { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Background · The early church and the creeds" } },
+    { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
+    { id: 'seeking/40-did-constantine-choose-the-bible', reason: { zh: '相关问题 · 新约的书卷是君士坦丁定的吗？', en: "Related question · Did Constantine decide which books are in the New Testament?" } },
   ],
 };
 
