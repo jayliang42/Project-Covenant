@@ -65,6 +65,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/06-what-it-means-to-believe': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 怎样开始每天读圣经', en: 'Try it · How to start reading daily' } },
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '相关一课 · 耶稣基督和他的救恩', en: 'Related lesson · Jesus Christ and his salvation' } },
+    { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '接着读 · “重生”是什么意思？', en: "Next · What does “born again” mean?" } },
   ],
   'new/01-reading-every-day': [
     { id: 'curious/02-many-kinds-of-writing', reason: { zh: '读经工具 · 分辨叙事、诗歌和书信', en: 'Reading tool · Telling narrative, poetry, and letters apart' } },
@@ -1739,6 +1740,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳：以色列在等什么？', en: "Background · Kings, prophets, and exile: what was Israel waiting for?" } },
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
+  ],
+  'seeking/46-what-does-born-again-mean': [
+    { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '背景 · “信”是什么意思？', en: "Background · What does it mean to \"believe\"?" } },
+    { id: 'seeking/21-how-do-i-become-a-christian', reason: { zh: '接着想 · 怎样才算信了？', en: "Thinking further · How does someone become a Christian?" } },
+    { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '读深一点 · 洗礼和圣餐：各传统的理解', en: "Going deeper · Baptism and the Lord's Supper across the traditions" } },
+    { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
   ],
 };
 
