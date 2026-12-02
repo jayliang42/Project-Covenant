@@ -2703,7 +2703,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
     { id: 'seeking/43-abraham-and-isaac', reason: { zh: '相关问题 · 神为什么叫亚伯拉罕献以撒？', en: "Related question · Why did God tell Abraham to offer Isaac?" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关一课 · 成功神学：信心会带来健康和财富吗？', en: "Related lesson · The prosperity gospel: does faith bring health and wealth?" } },
-    { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
+    { id: 'deeper/223-james-1', reason: { zh: '接着读 · 读雅各书 1 章：在试炼中喜乐，要行道', en: "Next · Reading James 1: joy in trials, and doing the word" } },
   ],
   'deeper/221-1-john-4': [
     { id: 'deeper/10-reading-revelation', reason: { zh: '接着读 · 怎样读启示录', en: "Next · How to read Revelation" } },
@@ -2716,6 +2716,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+  ],
+  'deeper/223-james-1': [
+    { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
+    { id: 'deeper/53-guide-james', reason: { zh: '背景 · 逐卷导读：雅各书', en: "Background · Book guide: James" } },
+    { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
   ],
 };
 
