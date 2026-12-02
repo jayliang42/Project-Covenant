@@ -6,7 +6,7 @@ summary:
   zh: "戴德生（1832–1905）是英国约克郡人，十七岁信主，不久就觉得神呼召他去中国。他 1854 年到上海，后来改穿中国衣服、留辫子，被外国人讥笑。1865 年他创立中国内地会，不保证薪金，要把福音带到中国内地各省。他在中国失去了妻子和几个孩子，最后在长沙去世，葬在镇江。本课介绍他的生平、内地会的做法，以及当时人对他的批评。"
   en: "Hudson Taylor (1832-1905), from Yorkshire, England, came to faith at seventeen and soon sensed God calling him to China. He reached Shanghai in 1854 and later adopted Chinese dress and a queue, to the ridicule of other foreigners. In 1865 he founded the China Inland Mission, with no guaranteed salary, to take the gospel to the inland provinces. He lost his wife and several children in China, and died in Changsha and was buried in Zhenjiang. This lesson introduces his life, the mission's practices, and the criticism he faced in his day."
 unit: church-history
-order: 29
+order: 30
 minutes: 7
 status: published
 review: checked

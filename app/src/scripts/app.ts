@@ -597,7 +597,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/15-the-reformation', reason: { zh: '接着读 · 宗教改革', en: "Next · The Reformation" } },
   ],
   'deeper/49-pietism-and-the-awakenings': [
-    { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '接着读 · 近代宣教运动', en: "Next · The modern missionary movement" } },
+    { id: 'deeper/225-wilberforce', reason: { zh: '接着读 · 威伯福斯：一位议员和废除奴隶贸易的漫长努力', en: "Next · William Wilberforce: a member of Parliament and the long fight against the slave trade" } },
   ],
   'seeking/23-does-the-bible-contradict-itself': [
     { id: 'seeking/10-four-gospels', reason: { zh: '相关问题 · 四本福音书说法不一样怎么办', en: "Related question · Why the four Gospels differ" } },
@@ -2746,6 +2746,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '相关一课 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Related lesson · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
     { id: 'deeper/112-christianity-in-china-before-1807', reason: { zh: '接着读 · 福音最早来到中国：从唐朝景教到利玛窦（635–1807）', en: "Next · The gospel's earliest arrivals in China: from the Tang dynasty to Matteo Ricci (635–1807)" } },
+  ],
+  'deeper/225-wilberforce': [
+    { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '接着读 · 近代宣教运动', en: "Next · The modern missionary movement" } },
+    { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
+    { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '相关问题 · 教会做过很多错事，基督教还可信吗？', en: "Related question · The church has done great wrong. Can Christianity still be believed?" } },
   ],
 };
 
