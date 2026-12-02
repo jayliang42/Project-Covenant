@@ -2120,11 +2120,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/177-gambling', reason: { zh: '接着读 · 赌博和彩票：信徒怎样看', en: "Next · Gambling and the lottery: how believers see it" } },
   ],
   'new/78-short-prayers': [
-    { id: 'new/54-silence-and-solitude', reason: { zh: '接着读 · 安静和独处：在神面前静下来', en: "Next · Silence and solitude: becoming still before God" } },
     { id: 'new/02-learning-to-pray', reason: { zh: '背景 · 怎样祷告：从耶稣教的主祷文开始', en: "Background · How to pray, starting with the Lord's Prayer" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '相关一课 · 用诗篇祷告', en: "Related lesson · Praying the Psalms" } },
     { id: 'deeper/123-the-desert-fathers', reason: { zh: '读深一点 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Going deeper · The Desert Fathers: Antony, Pachomius, and the beginnings of monastic life" } },
     { id: 'curious/104-walking-on-the-water', reason: { zh: '背景 · 耶稣在海面上走：彼得的一步和“主啊，救我！”', en: "Background · Jesus walks on the sea: Peter's step and “Lord, save me!”" } },
+    { id: 'new/95-unanswered-prayer', reason: { zh: '接着读 · 祷告好像没有回应的时候', en: "Next · When prayer seems to go unanswered" } },
   ],
   'deeper/171-descended-to-the-dead': [
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Background · The early church and the creeds: how the church put “who Jesus is” into words" } },
@@ -2782,6 +2782,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/57-keeping-a-journal', reason: { zh: '接着读 · 写灵修笔记：记下神的作为', en: "Next · Keeping a journal: recording what God has done" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
+  ],
+  'new/95-unanswered-prayer': [
+    { id: 'new/54-silence-and-solitude', reason: { zh: '接着读 · 安静和独处：在神面前静下来', en: "Next · Silence and solitude: becoming still before God" } },
+    { id: 'seeking/17-does-prayer-work', reason: { zh: '相关问题 · 祷告有用吗？', en: "Related question · Does prayer work?" } },
+    { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
+    { id: 'curious/85-parables-of-prayer', reason: { zh: '背景 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Background · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
   ],
 };
 

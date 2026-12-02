@@ -10,7 +10,7 @@ art: stepping-stones
 units:
   - id: daily
     title: { zh: 每天的根基, en: Daily foundations }
-    summary: { zh: 第一年的路线图、读经、祷告、认罪、面对试探、得救的确据、默想背经、禁食、家庭读经、感恩、用诗篇祷告、为别人祷告、跟着保罗祷告、开口祷告、简短的祷告、安静独处、祷告时分心、写灵修笔记、早晨的祷告、晚间的省察、读完整本圣经、每天一章箴言和读经枯燥的时候, en: "A first-year roadmap, reading, prayer, confession, temptation, assurance, meditation and memorising, fasting, reading together at home, giving thanks, praying the Psalms, praying for others, praying with Paul, praying aloud, short prayers, silence and solitude, distraction in prayer, keeping a journal, morning prayer, evening reflection, reading the whole Bible, a chapter of Proverbs a day, and when reading feels dry" }
+    summary: { zh: 第一年的路线图、读经、祷告、认罪、面对试探、得救的确据、默想背经、禁食、家庭读经、感恩、用诗篇祷告、为别人祷告、跟着保罗祷告、开口祷告、简短的祷告、祷告好像没有回应的时候、安静独处、祷告时分心、写灵修笔记、早晨的祷告、晚间的省察、读完整本圣经、每天一章箴言和读经枯燥的时候, en: "A first-year roadmap, reading, prayer, confession, temptation, assurance, meditation and memorising, fasting, reading together at home, giving thanks, praying the Psalms, praying for others, praying with Paul, praying aloud, short prayers, prayer that seems unanswered, silence and solitude, distraction in prayer, keeping a journal, morning prayer, evening reflection, reading the whole Bible, a chapter of Proverbs a day, and when reading feels dry" }
   - id: core
     title: { zh: 我们信什么, en: What we believe }
     summary: { zh: 逐句读使徒信经，认识三位一体, en: "The Apostles' Creed line by line, and the Trinity" }
