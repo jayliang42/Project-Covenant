@@ -1262,7 +1262,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/127-patrick': [
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '相关一课 · 近代宣教运动：福音怎样传到世界各地', en: "Related lesson · The modern missionary movement: how the gospel reached the world" } },
     { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
-    { id: 'deeper/181-cyril-and-methodius', reason: { zh: '接着读 · 西里尔和美多德：为斯拉夫人造字译经', en: "Next · Cyril and Methodius: an alphabet and a Bible for the Slavs" } },
+    { id: 'deeper/246-benedict', reason: { zh: '接着读 · 本笃和他的会规：祷告、工作、读书和接待', en: "Next · Benedict and his Rule: prayer, work, reading, and hospitality" } },
   ],
   'new/45-contentment': [
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
@@ -2869,6 +2869,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '接着读 · 法利赛人和撒都该人：福音书里的几群人', en: "Next · Pharisees and Sadducees: groups we meet in the Gospels" } },
     { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
     { id: 'curious/85-parables-of-prayer', reason: { zh: '相关一课 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Related lesson · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
+  ],
+  'deeper/246-benedict': [
+    { id: 'deeper/181-cyril-and-methodius', reason: { zh: '接着读 · 西里尔和美多德：为斯拉夫人造字译经', en: "Next · Cyril and Methodius: an alphabet and a Bible for the Slavs" } },
+    { id: 'deeper/123-the-desert-fathers', reason: { zh: '背景 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Background · The Desert Fathers: Antony, Pachomius, and the beginnings of monastic life" } },
+    { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
   ],
 };
 
