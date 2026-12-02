@@ -2446,6 +2446,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/25-what-happens-after-death', reason: { zh: '背景 · 人死了以后会怎样？', en: "Background · What happens after we die?" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
     { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '读深一点 · 人是什么：神的形象、堕落和原罪', en: "Going deeper · What is a human being? God's image, the fall, and original sin" } },
+    { id: 'seeking/58-foreknowledge-and-freedom', reason: { zh: '接着想 · 神如果预先知道一切，人还有自由吗？', en: "Thinking further · If God knows everything in advance, are we still free?" } },
   ],
   'new/87-treated-unfairly': [
     { id: 'new/55-loneliness', reason: { zh: '接着读 · 孤单的时候', en: "Next · When you feel lonely" } },
@@ -2728,6 +2729,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son" } },
     { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '相关问题 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Related question · What is the “unforgivable sin”? Could I have committed it?" } },
+  ],
+  'seeking/58-foreknowledge-and-freedom': [
+    { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
+    { id: 'deeper/121-providence', reason: { zh: '读深一点 · 神的护理：神怎样托住并引导万事', en: "Going deeper · Providence: how God upholds and guides all things" } },
+    { id: 'deeper/54-the-attributes-of-god', reason: { zh: '相关一课 · 神是怎样的神：神的属性和几场争论', en: "Related lesson · What is God like? God's attributes and some debates" } },
   ],
 };
 
