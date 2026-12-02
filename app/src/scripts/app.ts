@@ -2700,10 +2700,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
   ],
   'deeper/220-hebrews-11': [
-    { id: 'deeper/10-reading-revelation', reason: { zh: '接着读 · 怎样读启示录', en: "Next · How to read Revelation" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
     { id: 'seeking/43-abraham-and-isaac', reason: { zh: '相关问题 · 神为什么叫亚伯拉罕献以撒？', en: "Related question · Why did God tell Abraham to offer Isaac?" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关一课 · 成功神学：信心会带来健康和财富吗？', en: "Related lesson · The prosperity gospel: does faith bring health and wealth?" } },
+    { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
+  ],
+  'deeper/221-1-john-4': [
+    { id: 'deeper/10-reading-revelation', reason: { zh: '接着读 · 怎样读启示录', en: "Next · How to read Revelation" } },
+    { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
+    { id: 'new/60-love', reason: { zh: '相关一课 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Related lesson · Love is patient: reading 1 Corinthians 13" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
   ],
 };
 
