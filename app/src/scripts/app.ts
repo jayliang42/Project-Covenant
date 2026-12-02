@@ -271,7 +271,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: 'Going deeper · Justification and sanctification' } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '接着读 · 中文圣经的历史', en: 'Next · The history of the Chinese Bible' } },
     { id: 'deeper/104-augustine', reason: { zh: '背景 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Background · Augustine" } },
-    { id: 'deeper/131-the-anabaptists', reason: { zh: '接着读 · 重洗派：宗教改革里的另一支', en: "Next · The Anabaptists: another branch of the Reformation" } },
+    { id: 'deeper/247-council-of-trent', reason: { zh: '接着读 · 特兰托会议：天主教会对宗教改革的回应', en: "Next · The Council of Trent: the Catholic Church's response to the Reformation" } },
   ],
   'deeper/16-the-bible-in-chinese': [
     { id: 'curious/03-how-the-bible-came-to-us', reason: { zh: '概览 · 圣经是怎样传下来的', en: 'Overview · How the Bible came to us' } },
@@ -2874,6 +2874,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/181-cyril-and-methodius', reason: { zh: '接着读 · 西里尔和美多德：为斯拉夫人造字译经', en: "Next · Cyril and Methodius: an alphabet and a Bible for the Slavs" } },
     { id: 'deeper/123-the-desert-fathers', reason: { zh: '背景 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Background · The Desert Fathers: Antony, Pachomius, and the beginnings of monastic life" } },
     { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
+  ],
+  'deeper/247-council-of-trent': [
+    { id: 'deeper/131-the-anabaptists', reason: { zh: '接着读 · 重洗派：宗教改革里的另一支', en: "Next · The Anabaptists: another branch of the Reformation" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
+    { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
   ],
 };
 
