@@ -6,7 +6,7 @@ summary:
   zh: "耶稣请人先计算代价再跟从他。本课看跟随耶稣会带来哪些改变，也给还在考虑的人一些可以做的事。"
   en: "Jesus asked people to count the cost before following him. This lesson looks at what following Jesus changes, and suggests some steps for those still thinking it over."
 unit: invitation
-order: 6
+order: 7
 minutes: 6
 status: published
 review: checked
