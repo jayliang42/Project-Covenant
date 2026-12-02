@@ -183,8 +183,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/13-counting-the-cost': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 开始每天读经', en: 'Try it · Start reading every day' } },
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 找一间教会', en: 'Try it · Find a church' } },
-    { id: 'seeking/50-praying-before-believing', reason: { zh: '接着想 · 还没信，可以祷告吗？', en: "Thinking further · Can I pray before I believe?" } },
     { id: 'new/92-first-year-roadmap', reason: { zh: '接着读 · 信主第一年：一份简单的路线图', en: "Next · Your first year of faith: a simple roadmap" } },
+    { id: 'seeking/59-believing-with-questions', reason: { zh: '接着想 · 还有很多问题没想通，可以先信吗？', en: "Thinking further · I still have many unanswered questions. Can I believe anyway?" } },
   ],
   'new/06-when-i-fail': [
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告', en: 'Related lesson · How to pray' } },
@@ -2734,6 +2734,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
     { id: 'deeper/121-providence', reason: { zh: '读深一点 · 神的护理：神怎样托住并引导万事', en: "Going deeper · Providence: how God upholds and guides all things" } },
     { id: 'deeper/54-the-attributes-of-god', reason: { zh: '相关一课 · 神是怎样的神：神的属性和几场争论', en: "Related lesson · What is God like? God's attributes and some debates" } },
+  ],
+  'seeking/59-believing-with-questions': [
+    { id: 'seeking/50-praying-before-believing', reason: { zh: '接着想 · 还没信，可以祷告吗？', en: "Thinking further · Can I pray before I believe?" } },
+    { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '背景 · “信”是什么意思？', en: "Background · What does it mean to believe?" } },
+    { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Related question · Did Jesus really rise? How historians look at the evidence" } },
   ],
 };
 
