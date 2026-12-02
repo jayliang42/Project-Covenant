@@ -1587,10 +1587,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
   ],
   'deeper/145-athanasius': [
-    { id: 'deeper/123-the-desert-fathers', reason: { zh: '接着读 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Next · The Desert Fathers" } },
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Background · The early church and the creeds" } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
     { id: 'seeking/40-did-constantine-choose-the-bible', reason: { zh: '相关问题 · 新约的书卷是君士坦丁定的吗？', en: "Related question · Did Constantine decide which books are in the New Testament?" } },
+    { id: 'deeper/227-ethiopian-church', reason: { zh: '接着读 · 埃塞俄比亚的古老教会：弗鲁门修和阿克苏姆王国', en: "Next · The ancient church of Ethiopia: Frumentius and the kingdom of Aksum" } },
   ],
   'seeking/42-the-virgin-birth': [
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '入门 · 耶稣的降生：圣诞节在纪念什么？', en: "First look · The birth of Jesus: what does Christmas remember?" } },
@@ -2756,6 +2756,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/15-the-reformation', reason: { zh: '接着读 · 宗教改革', en: "Next · The Reformation" } },
     { id: 'deeper/80-the-english-bible', reason: { zh: '相关一课 · 英文圣经的故事：从威克里夫到钦定本', en: "Related lesson · The story of the English Bible: from Wycliffe to the King James Version" } },
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '相关问题 · 教会做过很多错事，基督教还可信吗？', en: "Related question · The church has done great wrong. Can Christianity still be believed?" } },
+  ],
+  'deeper/227-ethiopian-church': [
+    { id: 'deeper/123-the-desert-fathers', reason: { zh: '接着读 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Next · The Desert Fathers" } },
+    { id: 'seeking/24-is-christianity-western', reason: { zh: '相关问题 · 基督教是西方的宗教吗？', en: "Related question · Is Christianity a Western religion?" } },
+    { id: 'curious/35-stephen-and-philip', reason: { zh: '相关一课 · 司提反和腓利：福音走出耶路撒冷', en: "Related lesson · Stephen and Philip: the gospel moves beyond Jerusalem" } },
   ],
 };
 

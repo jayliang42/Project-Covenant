@@ -6,7 +6,7 @@ summary:
   zh: "扬·胡斯（Jan Hus，约 1370–1415）是波希米亚（今天捷克）的神父和布拉格大学的学者。他在伯利恒礼拜堂讲道，批评神职人员的腐败和赎罪券的买卖。他被召到康斯坦茨会议，虽然得到皇帝的安全通行保证，却被逮捕、受审，1415 年 7 月 6 日被处火刑。他常被称为最早的教会改革者之一。本课介绍他的一生，也介绍历史学者对他和威克里夫关系的不同看法。"
   en: "Jan Hus (c. 1370–1415) was a priest of Bohemia (today's Czech Republic) and a scholar at the University of Prague. Preaching at the Bethlehem Chapel, he criticised clerical corruption and the sale of indulgences. Summoned to the Council of Constance, he was arrested and tried despite a safe-conduct from the emperor, and was burned at the stake on 6 July 1415. He is often called one of the first church reformers. This lesson introduces his life, and the different views historians hold on his relationship to Wycliffe."
 unit: church-history
-order: 15
+order: 16
 minutes: 7
 status: published
 review: checked
