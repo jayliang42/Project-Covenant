@@ -2468,7 +2468,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/193-food-in-the-bible': [
     { id: 'deeper/118-the-bread-thread', reason: { zh: '读深一点 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Going deeper · The bread thread: from manna in the wilderness to “the bread of life”" } },
     { id: 'new/49-hospitality', reason: { zh: '相关一课 · 接待：打开家门和饭桌', en: "Related lesson · Hospitality: opening your door and your table" } },
-    { id: 'deeper/194-travel-in-the-bible', reason: { zh: '接着读 · 圣经时代怎样出门：结伴步行、驴、车和船', en: "Next · Travel in biblical times: walking together, donkeys, chariots, and ships" } },
+    { id: 'deeper/244-weddings-in-the-bible', reason: { zh: '接着读 · 圣经里的婚礼：许配、七日筵席和半夜迎接新郎', en: "Next · Weddings in the Bible: betrothal, seven-day feasts, and meeting the bridegroom at midnight" } },
   ],
   'deeper/194-travel-in-the-bible': [
     { id: 'deeper/149-songs-of-ascents', reason: { zh: '相关一课 · 上行之诗：诗篇 120–134 篇', en: "Related lesson · The Songs of Ascents: Psalms 120–134" } },
@@ -2859,6 +2859,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '接着读 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Next · Paul in Athens: Stoics, Epicureans, and the gospel" } },
     { id: 'curious/103-jairus-and-the-woman', reason: { zh: '相关一课 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Related lesson · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
     { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
+  ],
+  'deeper/244-weddings-in-the-bible': [
+    { id: 'deeper/194-travel-in-the-bible', reason: { zh: '接着读 · 圣经时代怎样出门：结伴步行、驴、车和船', en: "Next · Travel in biblical times: walking together, donkeys, chariots, and ships" } },
+    { id: 'deeper/129-the-bride-thread', reason: { zh: '读深一点 · 新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵', en: "Going deeper · The bridegroom and bride thread: from the marriage in Eden to the wedding supper of the Lamb" } },
+    { id: 'curious/83-matthew-25', reason: { zh: '相关一课 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Related lesson · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
   ],
 };
 
