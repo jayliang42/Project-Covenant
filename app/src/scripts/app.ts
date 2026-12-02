@@ -1066,8 +1066,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/110-the-synagogue': [
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week: what happens in Sunday worship" } },
-    { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '接着读 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Next · Paul in Athens: Stoics, Epicureans, and the gospel" } },
     { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '相关一课 · 法利赛人和撒都该人：福音书里的几群人', en: "Related lesson · Pharisees and Sadducees: groups we meet in the Gospels" } },
+    { id: 'deeper/243-clean-and-unclean', reason: { zh: '接着读 · 洁净和不洁净：耶稣摸了谁', en: "Next · Clean and unclean: whom Jesus touched" } },
   ],
   'deeper/111-the-wisdom-thread': [
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · Reading the Psalms and wisdom books" } },
@@ -2854,6 +2854,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/59-after-the-resurrection', reason: { zh: '背景 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Background · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
     { id: 'deeper/187-how-the-nt-quotes-the-ot', reason: { zh: '读深一点 · 新约怎样引用旧约：应验、模式和鉴戒', en: "Going deeper · How the New Testament quotes the Old: fulfilment, pattern, and example" } },
+  ],
+  'deeper/243-clean-and-unclean': [
+    { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '接着读 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Next · Paul in Athens: Stoics, Epicureans, and the gospel" } },
+    { id: 'curious/103-jairus-and-the-woman', reason: { zh: '相关一课 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Related lesson · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
+    { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
   ],
 };
 
