@@ -6,7 +6,7 @@ summary:
   zh: "以弗所书的结尾说：“你们要靠着主，倚赖他的大能大力作刚强的人。要穿戴神所赐的全副军装。”保罗用一个兵丁的装备，讲信徒怎样站立得住：真理的带子、公义的护心镜、平安福音的鞋、信德的盾牌、救恩的头盔和圣灵的宝剑，最后是“随时多方祷告”。本课一段一段地读这段经文，看这些“军装”大多来自以赛亚书，而且都和基督有关。"
   en: "Ephesians closes, “be strong in the Lord, and in the strength of his might. Put on the whole armor of God.” Paul uses a soldier's equipment to describe how believers stand firm: the belt of truth, the breastplate of righteousness, shoes of the gospel of peace, the shield of faith, the helmet of salvation, and the sword of the Spirit, and finally “praying at all times.” This lesson reads the passage section by section, noting that much of this armor comes from Isaiah and is bound up with Christ."
 unit: reading-books
-order: 33
+order: 34
 minutes: 7
 status: published
 review: checked
