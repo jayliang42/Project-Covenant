@@ -2697,10 +2697,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/233-colossians-1', reason: { zh: '接着读 · 读歌罗西书 1 章：爱子是那不能看见之神的像', en: "Next · Reading Colossians 1: the image of the invisible God" } },
   ],
   'deeper/219-ephesians-2': [
-    { id: 'deeper/218-philippians-2', reason: { zh: '接着读 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Next · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
     { id: 'deeper/52-guide-ephesians', reason: { zh: '背景 · 逐卷导读：以弗所书', en: "Background · Book guide: Ephesians" } },
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
+    { id: 'deeper/238-ephesians-6', reason: { zh: '接着读 · 读以弗所书 6 章：穿戴神所赐的全副军装', en: "Next · Reading Ephesians 6: put on the whole armor of God" } },
   ],
   'deeper/220-hebrews-11': [
     { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
@@ -2827,6 +2827,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/232-jeremiah-31', reason: { zh: '接着读 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Next · Reading Jeremiah 31: an everlasting love and a new covenant" } },
     { id: 'deeper/122-the-water-thread', reason: { zh: '读深一点 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Going deeper · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
+  ],
+  'deeper/238-ephesians-6': [
+    { id: 'deeper/218-philippians-2', reason: { zh: '接着读 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Next · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
+    { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '读深一点 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Going deeper · Angels, the devil, and spiritual warfare: what the Bible says" } },
+    { id: 'deeper/52-guide-ephesians', reason: { zh: '背景 · 逐卷导读：以弗所书', en: "Background · Book guide: Ephesians" } },
   ],
 };
 
