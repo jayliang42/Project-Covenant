@@ -845,8 +845,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/80-the-english-bible': [
     { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '相关一课 · 原文和工具书：不懂原文也能用的方法', en: "Related lesson · Original languages and study tools" } },
-    { id: 'deeper/136-bunyan', reason: { zh: '接着读 · 班扬和《天路历程》', en: "Next · John Bunyan and The Pilgrim's Progress" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
+    { id: 'deeper/229-pascal', reason: { zh: '接着读 · 帕斯卡：数学家、科学家和《思想录》', en: "Next · Blaise Pascal: mathematician, scientist, and the Pensées" } },
   ],
   'deeper/81-guide-samuel': [
     { id: 'curious/21-david-and-the-psalms', reason: { zh: '入门 · 大卫和诗篇', en: "First look · David and the Psalms" } },
@@ -2767,6 +2767,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/189-george-muller', reason: { zh: '接着读 · 慕勒：布里斯托的孤儿院和祷告', en: "Next · George Müller: the orphan houses of Bristol and prayer" } },
     { id: 'deeper/225-wilberforce', reason: { zh: '背景 · 威伯福斯：一位议员和废除奴隶贸易的漫长努力', en: "Background · William Wilberforce: a member of Parliament and the long fight against the slave trade" } },
     { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
+  ],
+  'deeper/229-pascal': [
+    { id: 'deeper/136-bunyan', reason: { zh: '接着读 · 班扬和《天路历程》', en: "Next · John Bunyan and The Pilgrim's Progress" } },
+    { id: 'seeking/08-science-and-faith', reason: { zh: '相关问题 · 科学和信仰一定有冲突吗？', en: "Related question · Must science and faith be in conflict?" } },
+    { id: 'seeking/32-why-does-god-seem-hidden', reason: { zh: '相关问题 · 如果有神，为什么他好像藏起来了？', en: "Related question · If God exists, why does he seem hidden?" } },
   ],
 };
 

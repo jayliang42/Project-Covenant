@@ -6,7 +6,7 @@ summary:
   zh: "慕勒（1805–1898）生在普鲁士，年轻时偷窃、说谎、赌博，二十岁左右在一次家庭祷告会上归信基督。他后来到英国布里斯托作传道人，1836 年开始收养孤儿，一生照顾了一万多个孤儿。他不领薪水，也不向人募款，只把需要告诉神。本课介绍他的生平和他对祷告的信靠，也看看教会怎样从圣经理解“只向神求”和“向人说明需要”。"
   en: "George Müller (1805-1898) was born in Prussia. As a youth he was a thief, liar, and gambler, and at about twenty he came to faith at a prayer meeting held in a home. He later became a preacher in Bristol, England, began caring for orphans in 1836, and over his life cared for more than ten thousand of them. He took no salary and made no requests for money, telling his needs to God alone. This lesson introduces his life and his reliance on prayer, and looks at how Scripture speaks both of asking God alone and of making needs known to others."
 unit: church-history
-order: 25
+order: 26
 minutes: 7
 status: published
 review: checked
