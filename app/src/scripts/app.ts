@@ -2688,7 +2688,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '相关一课 · 施洗约翰：为耶稣预备道路的人', en: "Related lesson · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '动手做 · 等候神：还没有答案的时候', en: "Try it · Waiting on God: when the answer has not come" } },
-    { id: 'deeper/232-jeremiah-31', reason: { zh: '接着读 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Next · Reading Jeremiah 31: an everlasting love and a new covenant" } },
+    { id: 'deeper/237-isaiah-55', reason: { zh: '接着读 · 读以赛亚书 55 章：你们一切干渴的都当就近水来', en: "Next · Reading Isaiah 55: come, everyone who thirsts" } },
   ],
   'deeper/218-philippians-2': [
     { id: 'deeper/70-guide-philippians', reason: { zh: '背景 · 逐卷导读：腓立比书', en: "Background · Book guide: Philippians" } },
@@ -2822,6 +2822,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/96-guide-lamentations', reason: { zh: '背景 · 逐卷导读：耶利米哀歌', en: "Background · Book guide: Lamentations" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'new/85-morning-prayer', reason: { zh: '动手做 · 一天开始的时候：早晨的祷告', en: "Try it · At the start of the day: morning prayer" } },
+  ],
+  'deeper/237-isaiah-55': [
+    { id: 'deeper/232-jeremiah-31', reason: { zh: '接着读 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Next · Reading Jeremiah 31: an everlasting love and a new covenant" } },
+    { id: 'deeper/122-the-water-thread', reason: { zh: '读深一点 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Going deeper · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
+    { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
   ],
 };
 
