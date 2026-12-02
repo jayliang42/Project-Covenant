@@ -2379,7 +2379,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/185-mary-stone-and-ida-kahn': [
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
     { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
-    { id: 'deeper/199-dora-yu', reason: { zh: '接着读 · 余慈度：从医生到奋兴布道家', en: "Next · Dora Yu: from doctor to revival preacher" } },
+    { id: 'deeper/230-ding-limei', reason: { zh: '接着读 · 丁立美：山东的牧师和学生中的奋兴布道', en: "Next · Ding Limei: a Shandong pastor and revival among students" } },
   ],
   'seeking/53-did-jesus-exist': [
     { id: 'seeking/04-what-history-can-show', reason: { zh: '背景 · 历史与考古能说明什么、不能说明什么', en: "Background · What history and archaeology can and cannot show" } },
@@ -2772,6 +2772,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/136-bunyan', reason: { zh: '接着读 · 班扬和《天路历程》', en: "Next · John Bunyan and The Pilgrim's Progress" } },
     { id: 'seeking/08-science-and-faith', reason: { zh: '相关问题 · 科学和信仰一定有冲突吗？', en: "Related question · Must science and faith be in conflict?" } },
     { id: 'seeking/32-why-does-god-seem-hidden', reason: { zh: '相关问题 · 如果有神，为什么他好像藏起来了？', en: "Related question · If God exists, why does he seem hidden?" } },
+  ],
+  'deeper/230-ding-limei': [
+    { id: 'deeper/199-dora-yu', reason: { zh: '接着读 · 余慈度：从医生到奋兴布道家', en: "Next · Dora Yu: from doctor to revival preacher" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+    { id: 'deeper/173-john-sung', reason: { zh: '相关一课 · 宋尚节：一位布道家的十七年', en: "Related lesson · John Sung: an evangelist's seventeen years" } },
   ],
 };
 
