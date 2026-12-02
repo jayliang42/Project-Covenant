@@ -2673,7 +2673,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
-    { id: 'deeper/219-ephesians-2', reason: { zh: '接着读 · 读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙', en: "Next · Reading Ephesians 2: saved by grace through faith; the dividing wall broken down" } },
+    { id: 'deeper/222-2-corinthians-4', reason: { zh: '接着读 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Next · Reading 2 Corinthians 4: treasure in clay vessels" } },
   ],
   'deeper/216-john-17': [
     { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
@@ -2710,6 +2710,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
     { id: 'new/60-love', reason: { zh: '相关一课 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Related lesson · Love is patient: reading 1 Corinthians 13" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+  ],
+  'deeper/222-2-corinthians-4': [
+    { id: 'deeper/219-ephesians-2', reason: { zh: '接着读 · 读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙', en: "Next · Reading Ephesians 2: saved by grace through faith; the dividing wall broken down" } },
+    { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
+    { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+    { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
   ],
 };
 
