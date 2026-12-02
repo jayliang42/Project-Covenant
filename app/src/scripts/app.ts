@@ -498,6 +498,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/183-hudson-taylor', reason: { zh: '读深一点 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Going deeper · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/189-george-muller', reason: { zh: '相关一课 · 慕勒：布里斯托的孤儿院和祷告', en: "Related lesson · George Müller: the orphan houses of Bristol and prayer" } },
     { id: 'deeper/191-moody', reason: { zh: '相关一课 · 慕迪：卖鞋的青年和城市布道', en: "Related lesson · D. L. Moody: the shoe salesman and city evangelism" } },
+    { id: 'deeper/228-samuel-ajayi-crowther', reason: { zh: '接着读 · 克劳瑟：从被卖的奴隶少年到西非的主教', en: "Next · Samuel Ajayi Crowther: from enslaved boy to bishop in West Africa" } },
   ],
   'deeper/34-the-church-in-china-1807-1949': [
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '先读 · 中文圣经的历史', en: "Read first · The history of the Chinese Bible" } },
@@ -2761,6 +2762,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/123-the-desert-fathers', reason: { zh: '接着读 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Next · The Desert Fathers" } },
     { id: 'seeking/24-is-christianity-western', reason: { zh: '相关问题 · 基督教是西方的宗教吗？', en: "Related question · Is Christianity a Western religion?" } },
     { id: 'curious/35-stephen-and-philip', reason: { zh: '相关一课 · 司提反和腓利：福音走出耶路撒冷', en: "Related lesson · Stephen and Philip: the gospel moves beyond Jerusalem" } },
+  ],
+  'deeper/228-samuel-ajayi-crowther': [
+    { id: 'deeper/189-george-muller', reason: { zh: '接着读 · 慕勒：布里斯托的孤儿院和祷告', en: "Next · George Müller: the orphan houses of Bristol and prayer" } },
+    { id: 'deeper/225-wilberforce', reason: { zh: '背景 · 威伯福斯：一位议员和废除奴隶贸易的漫长努力', en: "Background · William Wilberforce: a member of Parliament and the long fight against the slave trade" } },
+    { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
   ],
 };
 
