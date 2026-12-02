@@ -1371,7 +1371,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/35-stephen-and-philip', reason: { zh: '相关一课 · 司提反和腓利：福音走出耶路撒冷', en: "Related lesson · Stephen and Philip: the gospel moves beyond Jerusalem" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
     { id: 'curious/65-the-good-samaritan', reason: { zh: '相关一课 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Related lesson · The parable of the Good Samaritan: who is my neighbour?" } },
-    { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '接着读 · 法利赛人和撒都该人：福音书里的几群人', en: "Next · Pharisees and Sadducees: groups we meet in the Gospels" } },
+    { id: 'deeper/245-tax-collectors', reason: { zh: '接着读 · 税吏：被看作罪人的同胞', en: "Next · Tax collectors: neighbours counted as sinners" } },
   ],
   'deeper/134-walking-with-a-new-believer': [
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 马可福音（一）：这到底是谁？（1:1–8:26）', en: "Try it · Mark (1): Who then is this? (1:1–8:26)" } },
@@ -2864,6 +2864,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/194-travel-in-the-bible', reason: { zh: '接着读 · 圣经时代怎样出门：结伴步行、驴、车和船', en: "Next · Travel in biblical times: walking together, donkeys, chariots, and ships" } },
     { id: 'deeper/129-the-bride-thread', reason: { zh: '读深一点 · 新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵', en: "Going deeper · The bridegroom and bride thread: from the marriage in Eden to the wedding supper of the Lamb" } },
     { id: 'curious/83-matthew-25', reason: { zh: '相关一课 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Related lesson · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
+  ],
+  'deeper/245-tax-collectors': [
+    { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '接着读 · 法利赛人和撒都该人：福音书里的几群人', en: "Next · Pharisees and Sadducees: groups we meet in the Gospels" } },
+    { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
+    { id: 'curious/85-parables-of-prayer', reason: { zh: '相关一课 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Related lesson · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
   ],
 };
 
