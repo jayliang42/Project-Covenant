@@ -541,7 +541,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/37-reading-narrative-and-law': [
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '相关一课 · 怎样在旧约里读出基督', en: "Related lesson · Reading Christ in the Old Testament" } },
-    { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
+    { id: 'deeper/231-deuteronomy-6', reason: { zh: '接着读 · 读申命记 6 章：以色列啊，你要听', en: "Next · Reading Deuteronomy 6: hear, Israel" } },
   ],
   'deeper/38-reading-the-gospels': [
     { id: 'deeper/25-guide-mark', reason: { zh: '动手做 · 用这些方法读马可福音', en: "Try it · Use these methods on Mark" } },
@@ -2788,6 +2788,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/17-does-prayer-work', reason: { zh: '相关问题 · 祷告有用吗？', en: "Related question · Does prayer work?" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
     { id: 'curious/85-parables-of-prayer', reason: { zh: '背景 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Background · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
+  ],
+  'deeper/231-deuteronomy-6': [
+    { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
+    { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
+    { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
   ],
 };
 
