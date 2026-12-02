@@ -545,7 +545,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/38-reading-the-gospels': [
     { id: 'deeper/25-guide-mark', reason: { zh: '动手做 · 用这些方法读马可福音', en: "Try it · Use these methods on Mark" } },
-    { id: 'deeper/241-john-15', reason: { zh: '接着读 · 读约翰福音 15 章：我是葡萄树，你们是枝子', en: "Next · Reading John 15: I am the vine, you are the branches" } },
+    { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
   ],
   'deeper/39-the-twentieth-century-church': [
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '接着读 · 恩赐今天还有吗：各传统的看法', en: "Next · Are the gifts still given today?" } },
@@ -2848,6 +2848,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/216-john-17', reason: { zh: '接着读 · 读约翰福音 17 章：耶稣为门徒，也为我们祷告', en: "Next · Reading John 17: Jesus prays for his disciples, and for us" } },
     { id: 'deeper/172-the-vine-thread', reason: { zh: '读深一点 · 葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”', en: "Going deeper · The vine thread: from “the song of the vineyard” to “I am the true vine”" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
+  ],
+  'deeper/242-luke-24-emmaus': [
+    { id: 'deeper/241-john-15', reason: { zh: '接着读 · 读约翰福音 15 章：我是葡萄树，你们是枝子', en: "Next · Reading John 15: I am the vine, you are the branches" } },
+    { id: 'curious/59-after-the-resurrection', reason: { zh: '背景 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Background · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
+    { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
+    { id: 'deeper/187-how-the-nt-quotes-the-ot', reason: { zh: '读深一点 · 新约怎样引用旧约：应验、模式和鉴戒', en: "Going deeper · How the New Testament quotes the Old: fulfilment, pattern, and example" } },
   ],
 };
 
