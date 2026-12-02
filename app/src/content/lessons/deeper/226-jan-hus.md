@@ -1,0 +1,85 @@
+---
+title:
+  zh: "扬·胡斯：布拉格的讲道人和康斯坦茨会议"
+  en: "Jan Hus: the preacher of Prague and the Council of Constance"
+summary:
+  zh: "扬·胡斯（Jan Hus，约 1370–1415）是波希米亚（今天捷克）的神父和布拉格大学的学者。他在伯利恒礼拜堂讲道，批评神职人员的腐败和赎罪券的买卖。他被召到康斯坦茨会议，虽然得到皇帝的安全通行保证，却被逮捕、受审，1415 年 7 月 6 日被处火刑。他常被称为最早的教会改革者之一。本课介绍他的一生，也介绍历史学者对他和威克里夫关系的不同看法。"
+  en: "Jan Hus (c. 1370–1415) was a priest of Bohemia (today's Czech Republic) and a scholar at the University of Prague. Preaching at the Bethlehem Chapel, he criticised clerical corruption and the sale of indulgences. Summoned to the Council of Constance, he was arrested and tried despite a safe-conduct from the emperor, and was burned at the stake on 6 July 1415. He is often called one of the first church reformers. This lesson introduces his life, and the different views historians hold on his relationship to Wycliffe."
+unit: church-history
+order: 15
+minutes: 7
+status: published
+review: checked
+art: refining-fire
+sources:
+  - label: { zh: "大英百科：Jan Hus 概要（英文）", en: "Encyclopaedia Britannica: Jan Hus summary" }
+    url: "https://www.britannica.com/summary/Jan-Hus"
+  - label: { zh: "维基百科：Jan Hus（英文）", en: "Wikipedia: Jan Hus" }
+    url: "https://en.wikipedia.org/wiki/Jan_Hus"
+scripture:
+  - ref: 使徒行传 5:29
+    refEn: Acts 5:29
+    text:
+      zh: "彼得和众使徒回答说：“顺从神，不顺从人，是应当的。"
+      en: "But Peter and the apostles answered, “We must obey God rather than men."
+  - ref: 提摩太后书 4:2
+    refEn: 2 Timothy 4:2
+    text:
+      zh: "务要传道，无论得时不得时，总要专心，并用百般的忍耐、各样的教训责备人，警戒人，劝勉人。"
+      en: "preach the word; be urgent in season and out of season; reprove, rebuke, and exhort with all patience and teaching."
+reflect:
+  - { zh: "胡斯说，如果有人用圣经指出他的错误，他愿意收回。你愿意让圣经来纠正自己的哪些看法？", en: "Hus said he would recant if shown his errors from Scripture. Which of your own views are you willing to let Scripture correct?" }
+  - { zh: "1999 年，教宗约翰·保禄二世对胡斯受的残酷对待表示深切的遗憾。教会历史里的伤痛，今天可以怎样面对？", en: "In 1999 Pope John Paul II expressed deep regret for Hus's cruel death. How can the wounds of church history be faced today?" }
+check:
+  - q: { zh: "胡斯去康斯坦茨会议的时候，得到了什么保证？", en: "What guarantee did Hus have when he went to the Council of Constance?" }
+    options:
+      - { zh: "西吉斯蒙德王的安全通行保证", en: "A safe-conduct from King Sigismund" }
+      - { zh: "教宗的赦免", en: "A papal pardon" }
+      - { zh: "什么保证都没有", en: "No guarantee at all" }
+    answer: 0
+    explain: { zh: "他得到了安全通行保证，却在到达后不久被关押。", en: "He had a safe-conduct, yet was imprisoned soon after arriving." }
+  - q: { zh: "胡斯在受审时怎样回应？", en: "How did Hus respond at his trial?" }
+    options:
+      - { zh: "愿意在有人用圣经指出错误时收回，但拒绝收回他说自己从未主张过的观点", en: "He would recant if shown errors from Scripture, but refused to recant views he said he never held" }
+      - { zh: "立刻收回了所有观点", en: "He recanted everything at once" }
+      - { zh: "拒绝说话", en: "He refused to speak" }
+    answer: 0
+    explain: { zh: "见本课“康斯坦茨会议”一段。", en: "See the section on the Council of Constance." }
+---
+
+## 布拉格的讲道人 | The preacher of Prague
+
+胡斯大约在 1370 年生于波希米亚南部的胡西内茨，确切的年份有不同说法。1400 年他成为神父，1402 年被任命为布拉格伯利恒礼拜堂的讲道人，也在布拉格大学任教，并担任过校长。<br>
+Hus was born around 1370 in Husinec, in southern Bohemia; the exact year is disputed. He became a priest in 1400, and in 1402 was appointed preacher at the Bethlehem Chapel in Prague. He also taught at the University of Prague and served as its rector.
+
+他读了英格兰学者威克里夫的著作，受到很大的影响。他批评神职人员的腐败，呼吁教会改革。保罗对提摩太说：“务要传道，无论得时不得时，总要专心”（提后 4:2）。胡斯在压力越来越大的时候，仍然讲道。<br>
+He read the works of the English scholar John Wycliffe and was strongly influenced by them. He criticised clerical corruption and called for church reform. Paul told Timothy, “preach the word; be urgent in season and out of season” (2 Timothy 4:2). Hus kept preaching as the pressure on him grew.
+
+## 赎罪券和放逐 | Indulgences and exile
+
+1412 年，他公开反对出售赎罪券。不久，布拉格被禁止举行圣事，他离开城市，到乡间讲道和写作。1413 年，他写了《论教会》一书，前十章和威克里夫的同名著作很接近。他也开始用捷克语为拉丁文不好的神父写书，并被认为推动了捷克语书写的改革。<br>
+In 1412 he spoke publicly against the sale of indulgences. Soon an interdict was laid on Prague, and he left the city to preach and write in the countryside. In 1413 he wrote *On the Church*, whose first ten chapters closely follow Wycliffe's work of the same name. He also began writing in Czech for priests with weak Latin, and is credited with reforms in Czech spelling.
+
+## 康斯坦茨会议 | The Council of Constance
+
+1414 年，胡斯被召到康斯坦茨会议，说明自己的看法。西吉斯蒙德王给了他安全通行的保证。他 11 月 3 日到达，11 月 28 日就被关押了。<br>
+In 1414 Hus was summoned to the Council of Constance to explain his views. King Sigismund gave him a safe-conduct. He arrived on 3 November, and on 28 November he was imprisoned.
+
+1415 年 6 月，会议审问他，宣读了三十九条罪状。胡斯说，如果有人用圣经指出他的错误，他愿意收回；可是对于他说自己从来没有主张过的观点，他拒绝收回。1415 年 7 月 6 日，他在康斯坦茨被当作异端处以火刑。<br>
+In June 1415 the council tried him and read thirty-nine charges against him. Hus said he would recant if shown his errors from Scripture; but he refused to recant views he said he had never held. On 6 July 1415 he was burned at the stake in Constance as a heretic.
+
+彼得和众使徒曾对公会说：“顺从神，不顺从人，是应当的”（徒 5:29）。胡斯面对会议，也选择了按着良心和圣经站立。<br>
+Peter and the apostles once told the council, “We must obey God rather than men” (Acts 5:29). Facing the council, Hus also chose to stand by conscience and Scripture.
+
+## 以后的影响 | His legacy
+
+胡斯的跟随者被称为“胡斯派”，在波希米亚形成了长期的影响。1999 年，教宗约翰·保禄二世对胡斯所受的残酷死刑表示“深切的遗憾”。今天，胡斯常被称为最早的教会改革者；也有人认为这个称号应当属于威克里夫。<br>
+Hus's followers were called Hussites, and their influence in Bohemia lasted for generations. In 1999 Pope John Paul II expressed “deep regret for the cruel death inflicted” on Hus. Today Hus is often called the first church reformer, though some give that title to Wycliffe.
+
+## 学者的不同看法 | Differing views among scholars
+
+历史学者对胡斯和威克里夫的关系看法不一。有人认为胡斯基本上是在传讲威克里夫的思想；也有人指出，胡斯在受审时否认自己主张威克里夫关于圣餐的看法，他反对的是不经分辨就一概定罪威克里夫的做法。关于他的一些生动故事，例如临刑前的某些话，来源并不可靠。<br>
+Historians differ on Hus's relationship to Wycliffe. Some see Hus as largely spreading Wycliffe's ideas; others point out that at his trial Hus denied holding Wycliffe's view of the Lord's Supper, and that what he opposed was the wholesale condemnation of Wycliffe's articles without discernment. Some vivid stories about him, such as certain words attributed to him before his death, rest on unreliable sources.
+
+“中世纪的教会：修道院、托钵修会和经院神学”一课讲胡斯以前的教会，“宗教改革：回到圣经，回到恩典”一课讲一百年后的改革，“英文圣经的故事：从威克里夫到钦定本”一课介绍威克里夫。<br>
+The lesson on the medieval church describes the church before Hus, the lesson on the Reformation tells of the reform a century later, and the lesson on the story of the English Bible introduces Wycliffe.
