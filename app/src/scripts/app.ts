@@ -2871,14 +2871,19 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/85-parables-of-prayer', reason: { zh: '相关一课 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Related lesson · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
   ],
   'deeper/246-benedict': [
-    { id: 'deeper/181-cyril-and-methodius', reason: { zh: '接着读 · 西里尔和美多德：为斯拉夫人造字译经', en: "Next · Cyril and Methodius: an alphabet and a Bible for the Slavs" } },
     { id: 'deeper/123-the-desert-fathers', reason: { zh: '背景 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Background · The Desert Fathers: Antony, Pachomius, and the beginnings of monastic life" } },
     { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
+    { id: 'deeper/248-iconoclasm', reason: { zh: '接着读 · 圣像之争：教会里可以有图像吗？', en: "Next · The iconoclast controversy: may the church use images?" } },
   ],
   'deeper/247-council-of-trent': [
     { id: 'deeper/131-the-anabaptists', reason: { zh: '接着读 · 重洗派：宗教改革里的另一支', en: "Next · The Anabaptists: another branch of the Reformation" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
+  ],
+  'deeper/248-iconoclasm': [
+    { id: 'deeper/181-cyril-and-methodius', reason: { zh: '接着读 · 西里尔和美多德：为斯拉夫人造字译经', en: "Next · Cyril and Methodius: an alphabet and a Bible for the Slavs" } },
+    { id: 'deeper/32-east-and-west', reason: { zh: '相关一课 · 东方和西方：1054 年的大分裂', en: "Related lesson · East and West: the great schism of 1054" } },
+    { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
   ],
 };
 
