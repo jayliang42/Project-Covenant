@@ -2685,10 +2685,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
   ],
   'deeper/217-isaiah-40': [
-    { id: 'deeper/38-reading-the-gospels', reason: { zh: '接着读 · 怎样读四福音', en: "Next · How to read the four Gospels" } },
     { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '相关一课 · 施洗约翰：为耶稣预备道路的人', en: "Related lesson · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '动手做 · 等候神：还没有答案的时候', en: "Try it · Waiting on God: when the answer has not come" } },
+    { id: 'deeper/232-jeremiah-31', reason: { zh: '接着读 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Next · Reading Jeremiah 31: an everlasting love and a new covenant" } },
   ],
   'deeper/218-philippians-2': [
     { id: 'deeper/70-guide-philippians', reason: { zh: '背景 · 逐卷导读：腓立比书', en: "Background · Book guide: Philippians" } },
@@ -2793,6 +2793,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
+  ],
+  'deeper/232-jeremiah-31': [
+    { id: 'deeper/38-reading-the-gospels', reason: { zh: '接着读 · 怎样读四福音', en: "Next · How to read the four Gospels" } },
+    { id: 'curious/46-jeremiah', reason: { zh: '背景 · 耶利米：流泪的先知和新约的应许', en: "Background · Jeremiah: the weeping prophet and the promise of a new covenant" } },
+    { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
+    { id: 'deeper/72-guide-jeremiah', reason: { zh: '背景 · 逐卷导读：耶利米书', en: "Background · Book guide: Jeremiah" } },
   ],
 };
 
