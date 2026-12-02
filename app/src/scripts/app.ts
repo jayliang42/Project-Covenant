@@ -2721,10 +2721,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
   ],
   'deeper/223-james-1': [
-    { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
     { id: 'deeper/53-guide-james', reason: { zh: '背景 · 逐卷导读：雅各书', en: "Background · Book guide: James" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
+    { id: 'deeper/239-1-peter-1', reason: { zh: '接着读 · 读彼得前书 1 章：活泼的盼望，在世寄居', en: "Next · Reading 1 Peter 1: a living hope for those living as foreigners" } },
   ],
   'seeking/57-too-bad-to-be-forgiven': [
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着想 · “信”是什么意思？', en: "Thinking further · What does it mean to believe?" } },
@@ -2832,6 +2832,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/218-philippians-2', reason: { zh: '接着读 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Next · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
     { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '读深一点 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Going deeper · Angels, the devil, and spiritual warfare: what the Bible says" } },
     { id: 'deeper/52-guide-ephesians', reason: { zh: '背景 · 逐卷导读：以弗所书', en: "Background · Book guide: Ephesians" } },
+  ],
+  'deeper/239-1-peter-1': [
+    { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
+    { id: 'deeper/73-guide-1-peter', reason: { zh: '背景 · 逐卷导读：彼得前书', en: "Background · Book guide: 1 Peter" } },
+    { id: 'new/47-hope', reason: { zh: '相关一课 · 盼望：灵魂的锚', en: "Related lesson · Hope: an anchor for the soul" } },
   ],
 };
 
