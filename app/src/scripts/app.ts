@@ -2798,7 +2798,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/46-jeremiah', reason: { zh: '背景 · 耶利米：流泪的先知和新约的应许', en: "Background · Jeremiah: the weeping prophet and the promise of a new covenant" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '背景 · 逐卷导读：耶利米书', en: "Background · Book guide: Jeremiah" } },
-    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
+    { id: 'deeper/236-lamentations-3', reason: { zh: '接着读 · 读耶利米哀歌 3 章：每早晨，这都是新的', en: "Next · Reading Lamentations 3: new every morning" } },
   ],
   'deeper/233-colossians-1': [
     { id: 'deeper/220-hebrews-11', reason: { zh: '接着读 · 读希伯来书 11 章：信就是所望之事的实底', en: "Next · Reading Hebrews 11: faith is assurance of things hoped for" } },
@@ -2816,6 +2816,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/61-habakkuk', reason: { zh: '背景 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Background · Habakkuk: a prophet who complained to God and ended up singing" } },
     { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
     { id: 'new/83-joy', reason: { zh: '相关一课 · 喜乐：在难处中也能喜乐吗？', en: "Related lesson · Joy: can we rejoice even in hard times?" } },
+  ],
+  'deeper/236-lamentations-3': [
+    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
+    { id: 'deeper/96-guide-lamentations', reason: { zh: '背景 · 逐卷导读：耶利米哀歌', en: "Background · Book guide: Lamentations" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'new/85-morning-prayer', reason: { zh: '动手做 · 一天开始的时候：早晨的祷告', en: "Try it · At the start of the day: morning prayer" } },
   ],
 };
 
