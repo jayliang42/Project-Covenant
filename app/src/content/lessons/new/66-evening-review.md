@@ -6,7 +6,7 @@ summary:
   zh: "诗篇说：“在床上的时候，要心里思想，并要肃静。”一天结束的时候，可以用几分钟回顾这一天：为神的恩典感谢，请神鉴察自己的心，承认做错的事，把明天交给神，然后安然睡觉。本课介绍一个简单的晚间祷告方式，也提醒省察自己的时候不要变成自责。"
   en: "The psalm says, “Search your own heart on your bed, and be still.” At the end of the day you can spend a few minutes looking back: thanking God for his grace, asking him to search your heart, confessing what went wrong, entrusting tomorrow to him, and then sleeping in peace. This lesson introduces a simple evening prayer and cautions against letting self-examination turn into self-blame."
 unit: daily
-order: 19
+order: 20
 minutes: 6
 status: published
 review: checked

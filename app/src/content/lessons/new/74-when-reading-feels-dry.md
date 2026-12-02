@@ -6,7 +6,7 @@ summary:
   zh: "刚开始读圣经时可能很兴奋，过了一段时间，常常会觉得枯燥：读不进去，读完就忘，好像没有什么感动。这很常见。诗篇的作者也说“我的心因愁苦而消化”，求神“照你的话使我坚立”。本课谈读经枯燥的几个原因，几个实际的方法，以及神的话怎样像雨水一样慢慢滋润人。"
   en: "Reading the Bible may feel exciting at first, but after a while it often feels dry: hard to focus, quickly forgotten, without much response in the heart. This is common. A psalmist said, “My soul is weary with sorrow,” and asked God, “strengthen me according to your word.” This lesson discusses some reasons reading feels dry, some practical steps, and how God's word waters people slowly, like rain."
 unit: daily
-order: 22
+order: 23
 minutes: 6
 status: published
 review: checked
