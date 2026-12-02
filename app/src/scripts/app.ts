@@ -2673,7 +2673,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
-    { id: 'deeper/218-philippians-2', reason: { zh: '接着读 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Next · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
+    { id: 'deeper/219-ephesians-2', reason: { zh: '接着读 · 读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙', en: "Next · Reading Ephesians 2: saved by grace through faith; the dividing wall broken down" } },
   ],
   'deeper/216-john-17': [
     { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
@@ -2692,6 +2692,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/70-guide-philippians', reason: { zh: '背景 · 逐卷导读：腓立比书', en: "Background · Book guide: Philippians" } },
     { id: 'new/64-humility', reason: { zh: '动手做 · 谦卑：看自己合乎中道', en: "Try it · Humility: thinking of yourself rightly" } },
     { id: 'seeking/45-did-early-christians-worship-jesus', reason: { zh: '相关问题 · 耶稣是神，是后来才有的说法吗？', en: "Related question · Was Jesus' divinity a later idea?" } },
+  ],
+  'deeper/219-ephesians-2': [
+    { id: 'deeper/218-philippians-2', reason: { zh: '接着读 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Next · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
+    { id: 'deeper/52-guide-ephesians', reason: { zh: '背景 · 逐卷导读：以弗所书', en: "Background · Book guide: Ephesians" } },
+    { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
+    { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
   ],
 };
 
