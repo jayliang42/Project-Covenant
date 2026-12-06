@@ -190,8 +190,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/13-counting-the-cost': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 开始每天读经', en: 'Try it · Start reading every day' } },
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 找一间教会', en: 'Try it · Find a church' } },
-    { id: 'new/92-first-year-roadmap', reason: { zh: '接着读 · 信主第一年：一份简单的路线图', en: "Next · Your first year of faith: a simple roadmap" } },
     { id: 'seeking/59-believing-with-questions', reason: { zh: '接着想 · 还有很多问题没想通，可以先信吗？', en: "Thinking further · I still have many unanswered questions. Can I believe anyway?" } },
+    { id: 'seeking/71-will-life-get-better', reason: { zh: '接着读 · 信了耶稣，日子就会顺利吗？', en: "Next · If I believe in Jesus, will life go smoothly?" } },
+    { id: 'new/92-first-year-roadmap', reason: { zh: '相关一课 · 信主第一年：一份简单的路线图', en: "Related lesson · Your first year of faith: a simple roadmap" } },
   ],
   'new/06-when-i-fail': [
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告', en: 'Related lesson · How to pray' } },
@@ -712,6 +713,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/61-the-prosperity-gospel': [
     { id: 'new/17-money-and-giving', reason: { zh: '入门 · 金钱和奉献', en: "First look · Money and giving" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+    { id: 'seeking/71-will-life-get-better', reason: { zh: '相关问题 · 信了耶稣，日子就会顺利吗？', en: "Related question · If I believe in Jesus, will life go smoothly?" } },
   ],
   'seeking/25-what-happens-after-death': [
     { id: 'new/14-forgiveness-resurrection-and-life-everlasting', reason: { zh: '读深一点 · 我信身体复活，我信永生', en: "Going deeper · The resurrection of the body and life everlasting" } },
@@ -3894,6 +3896,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
     { id: 'curious/54-job', reason: { zh: '相关一课 · 约伯：一个向神发问的义人', en: "Related lesson · Job: a righteous man who questioned God" } },
     { id: 'deeper/50-guide-job', reason: { zh: '读深一点 · 逐卷导读：约伯记', en: "Going deeper · Book guide: Job" } },
+  ],
+  'seeking/71-will-life-get-better': [
+    { id: 'seeking/59-believing-with-questions', reason: { zh: '接着读 · 还有很多问题没想通，可以先信吗？', en: "Next · I still have many unanswered questions. Can I believe anyway?" } },
+    { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '读深一点 · 成功神学：信心会带来健康和财富吗？', en: "Going deeper · The prosperity gospel: does faith bring health and wealth?" } },
+    { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
   ],
 };
 
