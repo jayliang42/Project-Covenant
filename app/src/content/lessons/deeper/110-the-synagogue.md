@@ -6,7 +6,7 @@ summary:
   zh: "福音书常说耶稣“在安息日进了会堂”，保罗到一个新城市，也常先去会堂。会堂是什么？它从哪里来？里面做些什么？本课介绍会堂的来历、考古发现的第一世纪会堂、会堂里读经和讲解的习惯，以及会堂对早期教会聚会方式的影响。"
   en: "The Gospels often say Jesus “entered into the synagogue on the Sabbath,” and when Paul reached a new city he often went to the synagogue first. What was a synagogue, where did it come from, and what happened there? This lesson introduces the origins of the synagogue, first-century synagogues found by archaeologists, the practice of reading and explaining Scripture there, and how the synagogue shaped early Christian gatherings."
 unit: background
-order: 9
+order: 10
 minutes: 7
 status: published
 review: checked

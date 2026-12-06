@@ -6,7 +6,7 @@ summary:
   zh: "圣经里有很多关于撒种、收割、打谷、葡萄园的话，因为古代以色列人大多是农夫。考古发现的“基色历”列出了一年里的农活；摩西五经提到秋雨春雨、大麦和小麦的收割；耶稣的比喻常从田里取材。本课介绍古代以色列的农业年历，帮助你读懂这些经文。"
   en: "The Bible speaks often of sowing, harvest, threshing, and vineyards, because most ancient Israelites were farmers. The Gezer Calendar found by archaeologists lists a year's farm work; the books of Moses mention the early and latter rains and the barley and wheat harvests; and Jesus' parables often draw on the fields. This lesson introduces the agricultural year of ancient Israel to help you read these passages."
 unit: background
-order: 16
+order: 17
 minutes: 8
 status: published
 review: checked

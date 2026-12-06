@@ -63,6 +63,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/03-how-the-bible-came-to-us', reason: { zh: '概览 · 正典的形成和现代译本', en: 'Overview · How the canon formed, and modern translations' } },
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着读 · “信”是什么意思', en: 'Next · What it means to believe' } },
     { id: 'seeking/53-did-jesus-exist', reason: { zh: '相关问题 · 耶稣在历史上真的存在过吗？', en: "Related question · Did Jesus exist in history?" } },
+    { id: 'deeper/326-writing-in-the-bible', reason: { zh: '背景 · 圣经里的书写：石版、书卷、笔墨和皮卷', en: "Background · Writing in the Bible: stone tablets, scrolls, pen and ink, and parchments" } },
   ],
   'seeking/06-what-it-means-to-believe': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 怎样开始每天读圣经', en: 'Try it · How to start reading daily' } },
@@ -2396,10 +2397,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/69-guide-luke', reason: { zh: '读深一点 · 逐卷导读：路加福音', en: "Going deeper · Book guide: Luke" } },
   ],
   'deeper/182-how-paul-wrote-letters': [
-    { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '接着读 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Next · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
     { id: 'deeper/09-reading-the-letters', reason: { zh: '读深一点 · 怎样读新约书信', en: "Going deeper · How to read the New Testament letters" } },
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
     { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
+    { id: 'deeper/326-writing-in-the-bible', reason: { zh: '接着读 · 圣经里的书写：石版、书卷、笔墨和皮卷', en: "Next · Writing in the Bible: stone tablets, scrolls, pen and ink, and parchments" } },
   ],
   'seeking/52-imprecatory-psalms': [
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
@@ -3743,6 +3744,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/110-ananias-and-sapphira', reason: { zh: '接着读 · 亚拿尼亚和撒非喇：在奉献上说谎', en: "Next · Ananias and Sapphira: lying about a gift" } },
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+  ],
+  'deeper/326-writing-in-the-bible': [
+    { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '接着读 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Next · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
+    { id: 'seeking/05-manuscripts', reason: { zh: '相关问题 · 新旧约抄本是怎么保存下来的', en: "Related question · How biblical manuscripts were preserved" } },
+    { id: 'curious/46-jeremiah', reason: { zh: '相关一课 · 耶利米：流泪的先知和新约的应许', en: "Related lesson · Jeremiah: the weeping prophet and the promise of a new covenant" } },
   ],
 };
 

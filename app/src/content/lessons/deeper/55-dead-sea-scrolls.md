@@ -6,7 +6,7 @@ summary:
   zh: "1947 年在死海边的山洞里发现的古卷，除了圣经抄本，还有一个犹太群体自己的规章、注释和祷文。本课介绍这些古卷是什么，那个群体可能是谁，以及它们怎样帮助我们读懂新约的背景。"
   en: "The scrolls found in caves by the Dead Sea from 1947 include biblical manuscripts, along with the rules, commentaries, and prayers of a Jewish community. This lesson introduces what the scrolls are, who that community may have been, and how they help us understand the background of the New Testament."
 unit: background
-order: 6
+order: 7
 minutes: 8
 status: published
 review: checked
