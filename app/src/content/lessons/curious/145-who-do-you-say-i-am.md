@@ -6,7 +6,7 @@ summary:
   zh: "在凯撒利亚·腓立比，耶稣先问门徒：人说我是谁？又问：“你们说我是谁？”彼得回答：“你是基督，是永生神的儿子。”可是耶稣接着说他要受苦、被杀、第三日复活，彼得就劝他不可如此，耶稣严厉地责备了他，又说：“若有人要跟从我，就当舍己，背起他的十字架来跟从我。”本课读马太福音 16:13-28。"
   en: "At Caesarea Philippi Jesus first asked his disciples who people said he was, and then, “But who do you say that I am?” Peter answered, “You are the Christ, the Son of the living God.” Yet when Jesus went on to say that he must suffer, be killed, and rise on the third day, Peter tried to talk him out of it. Jesus rebuked him sharply, and said, “If anyone desires to come after me, let him deny himself, and take up his cross, and follow me.” This lesson reads Matthew 16:13-28."
 unit: jesus
-order: 36
+order: 37
 minutes: 7
 status: published
 review: checked

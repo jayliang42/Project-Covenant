@@ -6,7 +6,7 @@ summary:
   zh: "文士和法利赛人把一个行淫时被拿的妇人带到耶稣面前，要试探他：摩西的律法说要用石头打死，你怎么说？耶稣弯腰在地上画字，然后说：“你们中间谁是没有罪的，谁就可以先拿石头打她。”众人一个一个地走了。耶稣对妇人说：“我也不定你的罪。去吧，从此不要再犯罪了！”本课读约翰福音 7:53–8:11，也说明这段经文在古抄本中的情况。"
   en: "The scribes and Pharisees brought to Jesus a woman caught in adultery to test him: Moses' law says to stone such women; what do you say? Jesus stooped and wrote on the ground, then said, “He who is without sin among you, let him throw the first stone at her.” One by one they went away. Jesus said to the woman, “Neither do I condemn you. Go your way. From now on, sin no more.” This lesson reads John 7:53–8:11 and explains the passage's place in the ancient manuscripts."
 unit: jesus
-order: 31
+order: 32
 minutes: 6
 status: published
 review: checked

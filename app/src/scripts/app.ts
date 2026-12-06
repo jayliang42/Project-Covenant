@@ -615,6 +615,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/45-sabbath-and-the-lords-day': [
     { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '背景 · 基督徒怎样读旧约律法', en: "Background · How Christians read Old Testament law" } },
     { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
+    { id: 'curious/148-lord-of-the-sabbath', reason: { zh: '相关一课 · 安息日的主：麦穗、枯干的手和直不起腰的女人', en: "Related lesson · Lord of the Sabbath: grain, a withered hand, and a woman bent double" } },
   ],
   'deeper/46-war-and-peace': [
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争', en: "Related question · War in the Old Testament" } },
@@ -3251,7 +3252,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/192-houses-in-the-bible', reason: { zh: '背景 · 圣经里的房子：房顶、楼房和院子', en: "Background · Houses in the Bible: roofs, upper rooms, and courtyards" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '相关一课 · 耶稣的神迹：这些故事想说明什么？', en: "Related lesson · The miracles of Jesus: what are these stories for?" } },
-    { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '接着读 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Next · Five loaves and two fish: what are these among so many?" } },
+    { id: 'curious/148-lord-of-the-sabbath', reason: { zh: '接着读 · 安息日的主：麦穗、枯干的手和直不起腰的女人', en: "Next · Lord of the Sabbath: grain, a withered hand, and a woman bent double" } },
   ],
   'curious/120-bartimaeus': [
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
@@ -3869,6 +3870,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/133-the-samaritans', reason: { zh: '接着读 · 撒马利亚人：近邻和外人', en: "Next · The Samaritans: neighbours and outsiders" } },
     { id: 'new/18-work-and-study', reason: { zh: '动手做 · 工作和学业也是事奉', en: "Try it · Work and study are service too" } },
     { id: 'curious/97-joseph-of-nazareth', reason: { zh: '相关一课 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Related lesson · Joseph of Nazareth: a quiet, obedient, righteous man" } },
+  ],
+  'curious/148-lord-of-the-sabbath': [
+    { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '接着读 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Next · Five loaves and two fish: what are these among so many?" } },
+    { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
+    { id: 'new/42-rest-and-sabbath', reason: { zh: '动手做 · 停下来：安息、休息和睡觉', en: "Try it · Stopping: Sabbath, rest, and sleep" } },
   ],
 };
 
