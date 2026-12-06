@@ -2317,10 +2317,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/87-treated-unfairly', reason: { zh: '接着读 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Next · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
   ],
   'curious/94-outsiders-faith': [
-    { id: 'curious/131-widow-of-nain', reason: { zh: '接着读 · 拿因城的寡妇：主看见她，就怜悯她', en: "Next · The widow of Nain: when the Lord saw her, he had compassion" } },
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '背景 · 耶稣的神迹：这些故事想说明什么？', en: "Background · The miracles of Jesus: what are these stories for?" } },
     { id: 'curious/85-parables-of-prayer', reason: { zh: '相关一课 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Related lesson · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
     { id: 'seeking/24-is-christianity-western', reason: { zh: '相关问题 · 基督教是西方的宗教吗？', en: "Related question · Is Christianity a Western religion?" } },
+    { id: 'curious/139-ephphatha', reason: { zh: '接着读 · 耳聋舌结的人：“以法大！”就是“开了吧！”', en: "Next · The deaf man: “Ephphatha!” that is, “Be opened!”" } },
   ],
   'deeper/181-cyril-and-methodius': [
     { id: 'deeper/32-east-and-west', reason: { zh: '接着读 · 东方和西方：1054 年的大分裂', en: "Next · East and West: the great schism of 1054" } },
@@ -3420,6 +3420,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/285-psalm-91', reason: { zh: '读深一点 · 读诗篇 91 篇：住在至高者隐密处的', en: "Going deeper · Reading Psalm 91: he who dwells in the secret place of the Most High" } },
     { id: 'deeper/217-isaiah-40', reason: { zh: '读深一点 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Going deeper · Reading Isaiah 40: comfort, comfort my people" } },
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
+  ],
+  'curious/139-ephphatha': [
+    { id: 'curious/131-widow-of-nain', reason: { zh: '接着读 · 拿因城的寡妇：主看见她，就怜悯她', en: "Next · The widow of Nain: when the Lord saw her, he had compassion" } },
+    { id: 'curious/123-the-man-among-the-tombs', reason: { zh: '相关一课 · 住在坟茔里的人：将主为你所做的告诉他们', en: "Related lesson · The man among the tombs: tell them what the Lord has done for you" } },
+    { id: 'curious/17-miracles-of-jesus', reason: { zh: '背景 · 耶稣的神迹：这些故事想说明什么？', en: "Background · The miracles of Jesus: what are these stories for?" } },
   ],
 };
 
