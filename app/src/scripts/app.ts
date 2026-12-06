@@ -1707,6 +1707,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/118-the-bread-thread', reason: { zh: '相关一课 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Related lesson · The bread thread" } },
     { id: 'deeper/123-the-desert-fathers', reason: { zh: '读深一点 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Going deeper · The Desert Fathers" } },
     { id: 'deeper/154-the-garment-thread', reason: { zh: '接着读 · 衣服的主线：从无花果树叶到洁白的细麻衣', en: "Next · The garment thread: from fig leaves to fine white linen" } },
+    { id: 'deeper/314-psalm-63', reason: { zh: '相关一课 · 读诗篇 63 篇：在干旱疲乏无水之地，我渴想你', en: "Related lesson · Reading Psalm 63: my soul thirsts for you in a dry and weary land" } },
   ],
   'new/62-reading-the-whole-bible': [
     { id: 'new/01-reading-every-day', reason: { zh: '背景 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Background · How to read a little every day (observe, interpret, apply)" } },
@@ -3377,7 +3378,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
     { id: 'deeper/210-psalms-42-43', reason: { zh: '相关一课 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Related lesson · Reading Psalms 42–43: why are you in despair, my soul?" } },
     { id: 'curious/129-hannah', reason: { zh: '相关一课 · 哈拿：在耶和华面前倾心吐意', en: "Related lesson · Hannah: pouring out her soul before Yahweh" } },
-    { id: 'deeper/305-psalm-34', reason: { zh: '接着读 · 读诗篇 34 篇：你们要尝尝主恩的滋味', en: "Next · Reading Psalm 34: taste and see that Yahweh is good" } },
+    { id: 'deeper/314-psalm-63', reason: { zh: '接着读 · 读诗篇 63 篇：在干旱疲乏无水之地，我渴想你', en: "Next · Reading Psalm 63: my soul thirsts for you in a dry and weary land" } },
   ],
   'seeking/63-does-god-care-about-small-things': [
     { id: 'seeking/31-what-is-life-for', reason: { zh: '接着读 · 人活着是为了什么？', en: "Next · What is life for?" } },
@@ -3567,6 +3568,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/289-mourning-in-the-bible', reason: { zh: '接着读 · 圣经里的哀哭：撕裂衣服、麻衣和灰尘', en: "Next · Mourning in the Bible: torn clothes, sackcloth, and ashes" } },
     { id: 'deeper/125-teaching-children', reason: { zh: '动手做 · 带孩子认识圣经：在家里和在教会', en: "Try it · Helping children know the Bible: at home and at church" } },
     { id: 'new/99-being-a-parent', reason: { zh: '相关一课 · 做父母的时候：爱、教导和交托', en: "Related lesson · When you are a parent: love, teaching, and entrusting" } },
+  ],
+  'deeper/314-psalm-63': [
+    { id: 'deeper/305-psalm-34', reason: { zh: '接着读 · 读诗篇 34 篇：你们要尝尝主恩的滋味', en: "Next · Reading Psalm 34: taste and see that Yahweh is good" } },
+    { id: 'deeper/150-the-wilderness-thread', reason: { zh: '读深一点 · 旷野主线：试验、供应和相遇的地方', en: "Going deeper · The wilderness thread: a place of testing, provision, and meeting" } },
+    { id: 'new/74-when-reading-feels-dry', reason: { zh: '动手做 · 读经觉得枯燥的时候', en: "Try it · When Bible reading feels dry" } },
   ],
 };
 
