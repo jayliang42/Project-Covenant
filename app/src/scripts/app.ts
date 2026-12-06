@@ -2757,7 +2757,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/52-guide-ephesians', reason: { zh: '背景 · 逐卷导读：以弗所书', en: "Background · Book guide: Ephesians" } },
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
-    { id: 'deeper/238-ephesians-6', reason: { zh: '接着读 · 读以弗所书 6 章：穿戴神所赐的全副军装', en: "Next · Reading Ephesians 6: put on the whole armor of God" } },
+    { id: 'deeper/331-ephesians-4', reason: { zh: '接着读 · 读以弗所书 4 章：竭力保守合一，脱去旧人，穿上新人', en: "Next · Reading Ephesians 4: keep the unity, put off the old self, put on the new" } },
   ],
   'deeper/220-hebrews-11': [
     { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
@@ -3780,6 +3780,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/112-christianity-in-china-before-1807', reason: { zh: '接着读 · 福音最早来到中国：从唐朝景教到利玛窦（635–1807）', en: "Next · The gospel's earliest arrivals in China: from the Tang dynasty to Matteo Ricci (635–1807)" } },
     { id: 'deeper/294-keeping-the-vulnerable-safe', reason: { zh: '相关一课 · 保护孩子和弱势的人：让教会成为安全的地方', en: "Related lesson · Keeping children and vulnerable people safe: making church a safe place" } },
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
+  ],
+  'deeper/331-ephesians-4': [
+    { id: 'deeper/238-ephesians-6', reason: { zh: '接着读 · 读以弗所书 6 章：穿戴神所赐的全副军装', en: "Next · Reading Ephesians 6: put on the whole armor of God" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '动手做 · 饶恕得罪我的人', en: "Try it · Forgiving those who wrong me" } },
+    { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
   ],
 };
 
