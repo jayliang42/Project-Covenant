@@ -6,7 +6,7 @@ summary:
   zh: "新约里有好几个人都叫“希律”。杀伯利恒男孩的是一个，杀施洗约翰的是另一个，杀使徒雅各的又是另一个，听保罗申辩的亚基帕王也属于这个家族。本课按时间顺序介绍希律家族里出现在新约中的几个人，帮助读者分清他们，也看他们和耶稣、使徒的相遇。"
   en: "Several people in the New Testament are called “Herod.” One killed the boys of Bethlehem, another killed John the Baptist, another killed the apostle James, and King Agrippa, who heard Paul's defence, belonged to the same family. This lesson introduces, in order, the members of the Herodian family who appear in the New Testament, helping readers tell them apart and seeing their encounters with Jesus and the apostles."
 unit: background
-order: 27
+order: 28
 minutes: 8
 status: published
 review: checked

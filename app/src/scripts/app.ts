@@ -2872,9 +2872,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/194-travel-in-the-bible', reason: { zh: '接着读 · 圣经时代怎样出门：结伴步行、驴、车和船', en: "Next · Travel in biblical times: walking together, donkeys, chariots, and ships" } },
     { id: 'deeper/129-the-bride-thread', reason: { zh: '读深一点 · 新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵', en: "Going deeper · The bridegroom and bride thread: from the marriage in Eden to the wedding supper of the Lamb" } },
     { id: 'curious/83-matthew-25', reason: { zh: '相关一课 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Related lesson · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
+    { id: 'deeper/289-mourning-in-the-bible', reason: { zh: '接着读 · 圣经里的哀哭：撕裂衣服、麻衣和灰尘', en: "Next · Mourning in the Bible: torn clothes, sackcloth, and ashes" } },
   ],
   'deeper/245-tax-collectors': [
-    { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '接着读 · 法利赛人和撒都该人：福音书里的几群人', en: "Next · Pharisees and Sadducees: groups we meet in the Gospels" } },
     { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
     { id: 'curious/85-parables-of-prayer', reason: { zh: '相关一课 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Related lesson · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
   ],
@@ -3275,6 +3275,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
+  ],
+  'deeper/289-mourning-in-the-bible': [
+    { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '接着读 · 法利赛人和撒都该人：福音书里的几群人', en: "Next · Pharisees and Sadducees: groups we meet in the Gospels" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'new/82-funerals', reason: { zh: '动手做 · 参加丧礼：陪伴哀哭的人，也带着盼望', en: "Try it · At a funeral: staying with those who mourn, and holding on to hope" } },
+    { id: 'deeper/148-the-burial-of-jesus', reason: { zh: '背景 · 耶稣的埋葬：第一世纪的殡葬背景', en: "Background · The burial of Jesus: first-century burial background" } },
   ],
 };
 
