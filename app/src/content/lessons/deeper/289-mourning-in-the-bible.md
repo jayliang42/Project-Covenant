@@ -6,7 +6,7 @@ summary:
   zh: "圣经里的人遇到丧事和大难，常常撕裂衣服、腰束麻布、把灰尘撒在头上，哀哭七天甚至三十天；也有专门被请来哀哭的妇女和吹手。本课从经文里看这些哀哭的习俗，看朋友怎样陪伴哀哭的人，也看圣经怎样应许哀哭终有一天变为跳舞。"
   en: "When death or disaster struck, people in the Bible often tore their clothes, put on sackcloth, threw dust on their heads, and mourned for seven or even thirty days; there were also women called in to wail and flute players at funerals. This lesson looks at these customs in Scripture, at how friends kept company with mourners, and at the promise that mourning will one day be turned into dancing."
 unit: background
-order: 21
+order: 22
 minutes: 7
 status: published
 review: checked

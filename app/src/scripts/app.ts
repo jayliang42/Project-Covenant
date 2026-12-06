@@ -1227,8 +1227,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/22-feasts-of-israel', reason: { zh: '相关一课 · 圣经里的节期：以色列人一年怎样过', en: "Related lesson · The feasts of the Bible: Israel's year" } },
     { id: 'deeper/60-reading-the-parables', reason: { zh: '相关一课 · 怎样读耶稣的比喻', en: "Related lesson · How to read Jesus' parables" } },
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
-    { id: 'deeper/192-houses-in-the-bible', reason: { zh: '接着读 · 圣经里的房子：房顶、楼房和院子', en: "Next · Houses in the Bible: roofs, upper rooms, and courtyards" } },
     { id: 'deeper/200-the-harvest-thread', reason: { zh: '读深一点 · 收割的主线：从“稼穑不停息”到“地上的庄稼已经熟透”', en: "Going deeper · The harvest thread: from “seed time and harvest” to “the harvest of the earth is ripe”" } },
+    { id: 'deeper/308-water-in-a-dry-land', reason: { zh: '接着读 · 干旱之地的水：井、池子和秋雨春雨', en: "Next · Water in a dry land: wells, cisterns, and the early and latter rain" } },
   ],
   'curious/40-women-who-followed-jesus': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '接着读 · 第三天的早晨：耶稣复活了', en: "Next · The morning of the third day: Jesus is risen" } },
@@ -3487,6 +3487,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
     { id: 'deeper/04-leading-a-study', reason: { zh: '动手做 · 怎样带一次尊重经文、也尊重人的查经', en: "Try it · How to lead a Bible study that respects both the text and the people" } },
     { id: 'new/83-joy', reason: { zh: '相关一课 · 喜乐：在难处中也能喜乐吗？', en: "Related lesson · Joy: can we rejoice even in hard times?" } },
+  ],
+  'deeper/308-water-in-a-dry-land': [
+    { id: 'deeper/192-houses-in-the-bible', reason: { zh: '接着读 · 圣经里的房子：房顶、楼房和院子', en: "Next · Houses in the Bible: roofs, upper rooms, and courtyards" } },
+    { id: 'deeper/122-the-water-thread', reason: { zh: '读深一点 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Going deeper · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
+    { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
   ],
 };
 
