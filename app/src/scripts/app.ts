@@ -2192,10 +2192,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/30-daniel', reason: { zh: '入门 · 但以理：在异乡忠心的人', en: "First look · Daniel: faithful in a foreign land" } },
   ],
   'curious/84-ephesus': [
-    { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
     { id: 'deeper/52-guide-ephesians', reason: { zh: '读深一点 · 逐卷导读：以弗所书', en: "Going deeper · Book guide: Ephesians" } },
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
     { id: 'new/67-fortune-and-luck', reason: { zh: '相关一课 · 算命、风水和运气：信徒怎样看', en: "Related lesson · Fortune-telling, feng shui, and luck: how believers see them" } },
+    { id: 'curious/132-troas-and-miletus', reason: { zh: '接着读 · 特罗亚和米利都：讲到半夜的聚会和一场告别', en: "Next · Troas and Miletus: a meeting that ran past midnight, and a farewell" } },
   ],
   'deeper/175-numbers-in-the-bible': [
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '接着读 · 怎样读诗篇和智慧书', en: "Next · How to read the Psalms and the wisdom books" } },
@@ -3312,6 +3312,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/22-feasts-of-israel', reason: { zh: '背景 · 圣经里的节期：以色列人一年怎样过', en: "Background · The feasts of the Bible: Israel's year" } },
     { id: 'deeper/270-1-thessalonians-4', reason: { zh: '读深一点 · 读帖撒罗尼迦前书 4 章：不要像没有指望的人一样忧伤', en: "Going deeper · Reading 1 Thessalonians 4: do not grieve like those who have no hope" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
+  ],
+  'curious/132-troas-and-miletus': [
+    { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
+    { id: 'deeper/42-church-government', reason: { zh: '读深一点 · 教会怎样治理：主教制、长老制和会众制', en: "Going deeper · How churches are governed: episcopal, presbyterian, and congregational" } },
+    { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week: what happens in Sunday worship" } },
   ],
 };
 
