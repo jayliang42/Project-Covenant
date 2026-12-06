@@ -6,7 +6,7 @@ summary:
   zh: "圣经说：“儿女是耶和华所赐的产业。”做父母是喜乐，也是重担。圣经吩咐父母“不要惹儿女的气”，要在日常生活里把神的话教给他们；也提醒我们，父母自己也需要天父的怜恤。本课看圣经怎样讲做父母，也谈到孩子长大后离开信仰时父母的心情。"
   en: "Scripture says, “children are a heritage of Yahweh.” Being a parent is a joy and a weight. Scripture tells parents, “don’t provoke your children,” and to pass on God's words in everyday life; it also reminds us that parents themselves need the heavenly Father's compassion. This lesson looks at what Scripture says about parenting, including the grief of parents whose grown children turn away from faith."
 unit: living
-order: 36
+order: 37
 minutes: 6
 status: published
 review: checked

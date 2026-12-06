@@ -1286,6 +1286,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
     { id: 'new/17-money-and-giving', reason: { zh: '背景 · 金钱和奉献', en: "Background · Money and giving" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
+    { id: 'new/109-envy', reason: { zh: '接着读 · 嫉妒的时候：看见别人比我好', en: "Next · When envy rises: seeing others doing better than me" } },
   ],
   'curious/43-gideon-and-samson': [
     { id: 'curious/38-ruth', reason: { zh: '接着读 · 路得：外族寡妇和大卫的家谱', en: "Next · Ruth: a foreign widow in David's family tree" } },
@@ -3172,6 +3173,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '相关问题 · 为什么恶人亨通，好人受苦？', en: "Related question · Why do the wicked prosper while good people suffer?" } },
     { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+    { id: 'new/109-envy', reason: { zh: '动手做 · 嫉妒的时候：看见别人比我好', en: "Try it · When envy rises: seeing others doing better than me" } },
   ],
   'deeper/280-psalm-130': [
     { id: 'deeper/212-psalm-22', reason: { zh: '接着读 · 读诗篇 22 篇：我的神，我的神！为什么离弃我？', en: "Next · Reading Psalm 22: my God, my God, why have you forsaken me?" } },
@@ -3631,6 +3633,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/193-food-in-the-bible', reason: { zh: '接着读 · 圣经里的饮食：饼、鱼、油和酒', en: "Next · Food in the Bible: bread, fish, oil, and wine" } },
     { id: 'deeper/119-the-light-thread', reason: { zh: '读深一点 · 光的主线：从“要有光”到“不再有黑夜”', en: "Going deeper · The light thread: from “Let there be light” to “There will be no night”" } },
     { id: 'curious/83-matthew-25', reason: { zh: '相关一课 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Related lesson · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
+  ],
+  'new/109-envy': [
+    { id: 'new/18-work-and-study', reason: { zh: '接着读 · 工作和学业也是事奉', en: "Next · Work and study are service too" } },
+    { id: 'deeper/279-psalm-73', reason: { zh: '读深一点 · 读诗篇 73 篇：等我进了神的圣所', en: "Going deeper · Reading Psalm 73: until I entered God's sanctuary" } },
+    { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
   ],
 };
 

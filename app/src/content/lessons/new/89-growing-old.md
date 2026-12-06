@@ -6,7 +6,7 @@ summary:
   zh: "人会年老，力气会衰弱，朋友会离开，记忆也可能变差。圣经没有回避这些，诗人祷告：“我年老的时候，求你不要丢弃我！”神也应许：“直到你们发白，我仍怀搋。”迦勒八十五岁还说“我还是强壮”；诗篇说义人“年老的时候仍要结果子”。本课看圣经怎样讲年老，也给年长的信徒和照顾他们的人一些具体的建议。"
   en: "People grow old: strength fails, friends pass away, memory may fade. Scripture does not avoid this. A psalmist prayed, “Don't reject me in my old age.” And God promised, “even to gray hairs I will carry you.” At eighty-five Caleb said, “I am as strong today”; a psalm says the righteous “will still produce fruit in old age.” This lesson looks at what Scripture says about growing old and offers practical suggestions for older believers and those who care for them."
 unit: living
-order: 15
+order: 16
 minutes: 6
 status: published
 review: checked
