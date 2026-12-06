@@ -3009,6 +3009,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/260-psalm-1', reason: { zh: '相关一课 · 读诗篇 1 篇：两条道路，一棵栽在溪水旁的树', en: "Related lesson · Reading Psalm 1: two ways, and a tree planted by streams of water" } },
     { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
     { id: 'deeper/217-isaiah-40', reason: { zh: '相关一课 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Related lesson · Reading Isaiah 40: comfort, comfort my people" } },
+    { id: 'deeper/265-the-name-thread', reason: { zh: '接着读 · 名字的主线：神给人起新名', en: "Next · The name thread: God gives new names" } },
   ],
   'seeking/61-must-i-go-to-church': [
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '接着想 · 家人不理解怎么办？', en: "Thinking further · What if my family does not understand?" } },
@@ -3033,6 +3034,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/66-timothy', reason: { zh: '相关一课 · 提摩太：年轻的同工', en: "Related lesson · Timothy: a young co-worker" } },
     { id: 'deeper/165-how-god-reveals-himself', reason: { zh: '读深一点 · 神怎样让人认识他：受造之物、良心、圣经和基督', en: "Going deeper · How God makes himself known: creation, conscience, Scripture, and Christ" } },
     { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '相关一课 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Related lesson · Paul in Athens: Stoics, Epicureans, and the gospel" } },
+  ],
+  'deeper/265-the-name-thread': [
+    { id: 'deeper/117-the-names-of-god', reason: { zh: '相关一课 · 神的名字：神、耶和华、全能者和阿爸父', en: "Related lesson · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
+    { id: 'curious/39-jacob', reason: { zh: '相关一课 · 雅各：抓住脚跟的人，后来叫以色列', en: "Related lesson · Jacob: the heel-grabber who became Israel" } },
+    { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
+    { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
   ],
 };
 

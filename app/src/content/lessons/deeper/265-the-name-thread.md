@@ -1,0 +1,87 @@
+---
+title:
+  zh: "名字的主线：神给人起新名"
+  en: "The name thread: God gives new names"
+summary:
+  zh: "圣经里的名字常常带着意思。神把亚伯兰改名为亚伯拉罕，把雅各改名为以色列；耶稣给西门起名叫彼得；使徒称约瑟为“巴拿巴”，就是劝慰子。拿俄米在苦难中说“要叫我玛拉”。先知应许神的百姓“必得新名的称呼”，启示录说得胜的人要得一块写着新名的白石。本课沿着这条线读，看神怎样借着名字说出他对人的心意。"
+  en: "Names in Scripture often carry meaning. God renamed Abram as Abraham and Jacob as Israel; Jesus named Simon Peter; the apostles called Joseph “Barnabas,” Son of Encouragement. In her grief Naomi said, “Call me Mara.” The prophet promised God's people “a new name,” and Revelation says the one who overcomes will receive a white stone with a new name written on it. This lesson follows the thread and sees how God speaks his purposes for people through names."
+unit: whole-bible
+order: 40
+minutes: 6
+status: published
+review: checked
+art: abraham-stars
+scripture:
+  - ref: 以赛亚书 43:1
+    refEn: Isaiah 43:1
+    text:
+      zh: "雅各啊，创造你的耶和华，以色列啊，造成你的那位，现在如此说：你不要害怕！因为我救赎了你。我曾提你的名召你，你是属我的。"
+      en: "But now Yahweh who created you, Jacob, and he who formed you, Israel, says: “Don’t be afraid, for I have redeemed you. I have called you by your name. You are mine."
+  - ref: 以赛亚书 62:2
+    refEn: Isaiah 62:2
+    text:
+      zh: "列国必见你的公义；列王必见你的荣耀。你必得新名的称呼，是耶和华亲口所起的。"
+      en: "The nations will see your righteousness, and all kings your glory. You will be called by a new name, which Yahweh’s mouth will name."
+reflect:
+  - { zh: "别人给你起过什么“名字”或标签？神怎样称呼你？", en: "What names or labels have others given you? What does God call you?" }
+  - { zh: "“我曾提你的名召你，你是属我的。”这句话今天对你有什么意义？", en: "“I have called you by your name. You are mine.” What does this mean to you today?" }
+check:
+  - q: { zh: "神把亚伯兰改名为亚伯拉罕的时候，说明了什么原因？", en: "When God renamed Abram as Abraham, what reason did he give?" }
+    options:
+      - { zh: "因为神已立他作多国的父", en: "Because God had made him the father of a multitude of nations" }
+      - { zh: "因为他的旧名太难念", en: "Because his old name was hard to say" }
+      - { zh: "因为他搬了家", en: "Because he had moved house" }
+    answer: 0
+    explain: { zh: "见创世记 17:5。", en: "See Genesis 17:5." }
+  - q: { zh: "“巴拿巴”这个名字翻出来是什么意思？", en: "What does the name “Barnabas” mean, according to Acts?" }
+    options:
+      - { zh: "劝慰子", en: "Son of Encouragement" }
+      - { zh: "雷子", en: "Son of Thunder" }
+      - { zh: "磐石", en: "Rock" }
+    answer: 0
+    explain: { zh: "见使徒行传 4:36。", en: "See Acts 4:36." }
+---
+
+## 起名字 | Giving names
+
+在创造的故事里，神把各样活物带到亚当面前，“看他叫什么。那人怎样叫各样的活物，那就是牠的名字”（创 2:19）。在圣经里，起名字常常表示认识、关心和托付。<br>
+In the creation story God brought every creature to Adam “to see what he would call them. Whatever the man called every living creature became its name” (Genesis 2:19). In Scripture, naming often expresses knowing, caring, and entrusting.
+
+## 亚伯拉罕和撒拉 | Abraham and Sarah
+
+神与亚伯兰立约的时候说：“从此以后，你的名不再叫亚伯兰，要叫亚伯拉罕，因为我已立你作多国的父”（创 17:5）。神也说：“你的妻子撒莱不可再叫撒莱，她的名要叫撒拉”（创 17:15）。那时他们还没有儿子，新名字却已经说出了神的应许。<br>
+When God made his covenant with Abram he said that his name would no longer be Abram, but Abraham, “for I have made you the father of a multitude of nations” (Genesis 17:5). God also renamed Sarai as Sarah (Genesis 17:15). At that time they still had no son, yet the new names already spoke God's promise.
+
+## 雅各成为以色列 | Jacob becomes Israel
+
+雅各在雅博渡口和一个人摔跤到天亮。那人问他：“你名叫什么？”他说：“我名叫雅各。”那人说：“你的名不要再叫雅各，要叫以色列；因为你与神与人较力，都得了胜”（创 32:27-28）。整个民族后来都用了这个新名字。<br>
+Jacob wrestled with a man until daybreak at the Jabbok. The man asked, “What is your name?” He said, “Jacob.” The man then gave him the name Israel, “for you have fought with God and with men, and have prevailed” (Genesis 32:27-28). The whole nation later bore this new name.
+
+## 拿俄米说“要叫我玛拉” | Naomi: “Call me Mara”
+
+拿俄米失去了丈夫和两个儿子，回到伯利恒，对人说：“不要叫我拿俄米（就是甜的意思），要叫我玛拉（就是苦的意思），因为全能者使我受了大苦”（得 1:20）。她给自己起了一个苦的名字。可是路得记的结尾，邻舍的妇人说：“拿俄米得孩子了！”（得 4:17）。神没有让她停在苦里。<br>
+Naomi lost her husband and two sons and returned to Bethlehem, telling people, “Don’t call me Naomi. Call me Mara, for the Almighty has dealt very bitterly with me” (Ruth 1:20). The Chinese Union Version notes that Naomi means “sweet” and Mara “bitter.” She gave herself a bitter name. Yet at the end of Ruth, the neighbour women say that a son has been born to Naomi (Ruth 4:17). God did not leave her in bitterness.
+
+## 耶稣给门徒起名 | Jesus names his disciples
+
+耶稣第一次见到西门，就说：“你是约翰的儿子西门……你要称为矶法。”（矶法翻出来就是彼得。）（约 1:42）。后来耶稣又说：“你是彼得，我要把我的教会建造在这磐石上”（太 16:18）。这句话怎样理解，各个传统有不同的看法。<br>
+When Jesus first met Simon, he said, “You are Simon the son of Jonah. You shall be called Cephas” (which is by interpretation, Peter) (John 1:42). Later Jesus said, “you are Peter, and on this rock I will build my assembly” (Matthew 16:18). Traditions differ on how to understand these words.
+
+使徒们也给约瑟起名为巴拿巴，“巴拿巴翻出来就是劝慰子”（徒 4:36）。这个名字说出了他一生的样子：他接纳了刚信主的扫罗，又给了马可第二次机会。<br>
+The apostles gave Joseph the name Barnabas, “which is, being interpreted, Son of Encouragement” (Acts 4:36). The name describes his life: he welcomed the newly converted Saul and gave Mark a second chance.
+
+## 耶稣的名字 | The name of Jesus
+
+天使对约瑟说：“你要给他起名叫耶稣，因他要将自己的百姓从罪恶里救出来”（太 1:21）。这个名字说明了他来的目的。<br>
+The angel told Joseph, “You shall name him Jesus, for it is he who shall save his people from their sins” (Matthew 1:21). The name declares why he came.
+
+## 新名 | A new name
+
+神对他的百姓说：“我曾提你的名召你，你是属我的”（赛 43:1）。先知又应许：“你必得新名的称呼，是耶和华亲口所起的”（赛 62:2）。启示录里，耶稣应许得胜的人：“我必……赐他一块白石，石上写着新名”（启 2:17）。<br>
+God says to his people, “I have called you by your name. You are mine” (Isaiah 43:1). The prophet also promises, “You will be called by a new name, which Yahweh’s mouth will name” (Isaiah 62:2). In Revelation, Jesus promises the one who overcomes “a white stone, and on the stone a new name written” (Revelation 2:17).
+
+别人给我们的名字和标签，不是最后的定论。神认识我们，按名呼召我们，还要给我们新的名字。<br>
+The names and labels others give us are not the final word. God knows us, calls us by name, and will give us a new name.
+
+“亚伯拉罕：一个家族和一个应许”“雅各：抓住脚跟的人，后来叫以色列”和“巴拿巴：劝慰子”几课讲这几个人的故事，“神的名字：神、耶和华、全能者和阿爸父”一课讲神自己的名字。<br>
+The lessons on Abraham, Jacob, and Barnabas tell these people's stories, and the lesson on the names of God discusses God's own names.
