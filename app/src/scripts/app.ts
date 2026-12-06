@@ -141,6 +141,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 历史学家怎样看复活', en: 'Checking the evidence · How historians see the resurrection' } },
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '背景 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Background · The women who followed Jesus: from Galilee to the empty tomb" } },
     { id: 'curious/59-after-the-resurrection', reason: { zh: '接着读 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Next · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
+    { id: 'deeper/320-matthew-28', reason: { zh: '读深一点 · 读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒', en: "Going deeper · Reading Matthew 28: he is not here, he has risen; go and make disciples of all nations" } },
   ],
   'curious/14-the-church-begins': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗去过的罗马城市', en: 'Background · The Roman cities Paul visited' } },
@@ -3421,10 +3422,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
   ],
   'deeper/298-matthew-11': [
-    { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '背景 · 施洗约翰：为耶稣预备道路的人', en: "Background · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'deeper/178-the-yoke-thread', reason: { zh: '读深一点 · 轭的主线：从“折断你们所负的轭”到“我的轭是容易的”', en: "Going deeper · The yoke thread: from “I have broken the bars of your yoke” to “my yoke is easy”" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
+    { id: 'deeper/320-matthew-28', reason: { zh: '接着读 · 读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒', en: "Next · Reading Matthew 28: he is not here, he has risen; go and make disciples of all nations" } },
   ],
   'curious/138-sayings-from-the-cross': [
     { id: 'curious/12-why-the-cross', reason: { zh: '接着读 · 耶稣为什么死在十字架上？', en: "Next · Why did Jesus die on a cross?" } },
@@ -3638,6 +3639,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/18-work-and-study', reason: { zh: '接着读 · 工作和学业也是事奉', en: "Next · Work and study are service too" } },
     { id: 'deeper/279-psalm-73', reason: { zh: '读深一点 · 读诗篇 73 篇：等我进了神的圣所', en: "Going deeper · Reading Psalm 73: until I entered God's sanctuary" } },
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
+  ],
+  'deeper/320-matthew-28': [
+    { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
+    { id: 'curious/13-the-empty-tomb', reason: { zh: '相关一课 · 第三天的早晨：耶稣复活了', en: "Related lesson · The morning of the third day: Jesus is risen" } },
+    { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
   ],
 };
 
