@@ -1044,6 +1044,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '背景 · 十字架成就了什么？教会历史上的几种理解', en: "Background · What did the cross accomplish?" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '接着读 · 称义和成圣：神的宣告和一生的改变', en: "Next · Justification and sanctification" } },
     { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '相关一课 · 洗礼和圣餐：各传统的理解', en: "Related lesson · Baptism and the Lord's Supper across the traditions" } },
+    { id: 'deeper/311-romans-6', reason: { zh: '相关一课 · 读罗马书 6 章：向罪死，向神活', en: "Related lesson · Reading Romans 6: dead to sin, alive to God" } },
   ],
   'new/38-conflict-in-church': [
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
@@ -3062,10 +3063,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
   ],
   'deeper/266-romans-5': [
-    { id: 'deeper/215-romans-8', reason: { zh: '接着读 · 读罗马书 8 章：没有定罪，也没有隔绝', en: "Next · Reading Romans 8: no condemnation, and no separation" } },
     { id: 'deeper/27-guide-romans', reason: { zh: '背景 · 逐卷导读：罗马书', en: "Background · Book guide: Romans" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '读深一点 · 人是什么：神的形象、堕落和原罪', en: "Going deeper · What is a human being? God's image, the fall, and original sin" } },
+    { id: 'deeper/311-romans-6', reason: { zh: '接着读 · 读罗马书 6 章：向罪死，向神活', en: "Next · Reading Romans 6: dead to sin, alive to God" } },
   ],
   'deeper/267-genesis-3': [
     { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
@@ -3298,6 +3299,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'curious/114-the-woman-at-simons-house', reason: { zh: '相关一课 · 法利赛人家里的女人：赦免多的，爱也多', en: "Related lesson · The woman in the Pharisee's house: forgiven much, she loved much" } },
+    { id: 'deeper/311-romans-6', reason: { zh: '读深一点 · 读罗马书 6 章：向罪死，向神活', en: "Going deeper · Reading Romans 6: dead to sin, alive to God" } },
   ],
   'deeper/290-cable-and-the-french-sisters': [
     { id: 'deeper/173-john-sung', reason: { zh: '接着读 · 宋尚节：一位布道家的十七年', en: "Next · John Sung: an evangelist's seventeen years" } },
@@ -3525,6 +3527,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/116-lystra', reason: { zh: '接着读 · 路司得：被当作神，又被石头打', en: "Next · Lystra: hailed as gods, then stoned" } },
     { id: 'deeper/110-the-synagogue', reason: { zh: '背景 · 会堂：耶稣和保罗讲道的地方', en: "Background · The synagogue: where Jesus and Paul taught" } },
     { id: 'curious/24-paul', reason: { zh: '相关一课 · 保罗：从逼迫教会的人到使徒', en: "Related lesson · Paul: from persecutor of the church to apostle" } },
+  ],
+  'deeper/311-romans-6': [
+    { id: 'deeper/215-romans-8', reason: { zh: '接着读 · 读罗马书 8 章：没有定罪，也没有隔绝', en: "Next · Reading Romans 8: no condemnation, and no separation" } },
+    { id: 'seeking/62-grace-and-continuing-in-sin', reason: { zh: '相关问题 · 恩典既然白白赐下，那我可以继续犯罪吗？', en: "Related question · If grace is free, can I just keep on sinning?" } },
+    { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
   ],
 };
 
