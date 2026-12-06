@@ -601,7 +601,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/262-francis-of-assisi', reason: { zh: '接着读 · 亚西西的方济各：布商的儿子选择贫穷', en: "Next · Francis of Assisi: the cloth merchant's son who chose poverty" } },
   ],
   'deeper/49-pietism-and-the-awakenings': [
-    { id: 'deeper/225-wilberforce', reason: { zh: '接着读 · 威伯福斯：一位议员和废除奴隶贸易的漫长努力', en: "Next · William Wilberforce: a member of Parliament and the long fight against the slave trade" } },
+    { id: 'deeper/277-john-newton', reason: { zh: '接着读 · 约翰·牛顿：贩奴船长、牧师和《奇异恩典》', en: "Next · John Newton: slave-ship captain, pastor, and “Amazing Grace”" } },
   ],
   'seeking/23-does-the-bible-contradict-itself': [
     { id: 'seeking/10-four-gospels', reason: { zh: '相关问题 · 四本福音书说法不一样怎么办', en: "Related question · Why the four Gospels differ" } },
@@ -3121,6 +3121,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '背景 · 逐卷导读：以斯拉记和尼希米记', en: "Background · Book guide: Ezra and Nehemiah" } },
     { id: 'curious/48-the-return', reason: { zh: '入门 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "First look · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
     { id: 'new/78-short-prayers', reason: { zh: '相关一课 · 简短的祷告：“主啊，救我！”', en: "Related lesson · Short prayers: “Lord, save me!”" } },
+  ],
+  'deeper/277-john-newton': [
+    { id: 'deeper/225-wilberforce', reason: { zh: '接着读 · 威伯福斯：一位议员和废除奴隶贸易的漫长努力', en: "Next · William Wilberforce: a member of Parliament and the long fight against the slave trade" } },
+    { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
+    { id: 'new/77-making-amends', reason: { zh: '相关一课 · 我得罪了别人：认错、道歉和弥补', en: "Related lesson · When I have wronged someone: admitting it, apologising, and making amends" } },
+    { id: 'seeking/57-too-bad-to-be-forgiven', reason: { zh: '相关问题 · 我做过很坏的事，神还会接纳我吗？', en: "Related question · I have done terrible things. Will God still accept me?" } },
   ],
 };
 

@@ -6,7 +6,7 @@ summary:
   zh: "阿贾伊（Ajayi）大约十三岁时被抓去卖作奴隶，运奴船被英国的巡逻船拦截，他在塞拉利昂获得自由，受洗时取名塞缪尔·克劳瑟。后来他成为牧师，主持把圣经译成约鲁巴语，在家乡找到了失散多年的母亲；1864 年，他被祝圣为主教，常被称为第一位非洲籍的圣公会主教。他晚年也经历了差会政策改变带来的打击。本课介绍他的一生。"
   en: "Ajayi was about thirteen when he was captured and sold into slavery. A British patrol intercepted the slave ship, and he was freed in Sierra Leone, taking the name Samuel Crowther at baptism. He later became a clergyman, led the translation of the Bible into Yoruba, and found his long-lost mother in his homeland. In 1864 he was consecrated bishop, and is often called the first African Anglican bishop. In his last years he also suffered the blows of a changed mission policy. This lesson introduces his life."
 unit: church-history
-order: 30
+order: 31
 minutes: 7
 status: published
 review: checked
