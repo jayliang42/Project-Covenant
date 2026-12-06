@@ -3123,10 +3123,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/31-what-is-life-for', reason: { zh: '相关问题 · 人活着是为了什么？', en: "Related question · What is life for?" } },
   ],
   'deeper/276-nehemiah-1-2': [
-    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '背景 · 逐卷导读：以斯拉记和尼希米记', en: "Background · Book guide: Ezra and Nehemiah" } },
     { id: 'curious/48-the-return', reason: { zh: '入门 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "First look · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
     { id: 'new/78-short-prayers', reason: { zh: '相关一课 · 简短的祷告：“主啊，救我！”', en: "Related lesson · Short prayers: “Lord, save me!”" } },
+    { id: 'deeper/307-nehemiah-8', reason: { zh: '接着读 · 读尼希米记 8 章：清清楚楚地念，讲明意思', en: "Next · Reading Nehemiah 8: reading distinctly and giving the sense" } },
   ],
   'deeper/277-john-newton': [
     { id: 'deeper/225-wilberforce', reason: { zh: '接着读 · 威伯福斯：一位议员和废除奴隶贸易的漫长努力', en: "Next · William Wilberforce: a member of Parliament and the long fight against the slave trade" } },
@@ -3481,6 +3481,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'curious/52-hagar', reason: { zh: '相关一课 · 夏甲：看顾人的神', en: "Related lesson · Hagar: the God who sees" } },
+  ],
+  'deeper/307-nehemiah-8': [
+    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
+    { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
+    { id: 'deeper/04-leading-a-study', reason: { zh: '动手做 · 怎样带一次尊重经文、也尊重人的查经', en: "Try it · How to lead a Bible study that respects both the text and the people" } },
+    { id: 'new/83-joy', reason: { zh: '相关一课 · 喜乐：在难处中也能喜乐吗？', en: "Related lesson · Joy: can we rejoice even in hard times?" } },
   ],
 };
 
