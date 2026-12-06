@@ -358,6 +358,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/24-mark-4-cross-and-empty-tomb': [
     { id: 'curious/12-why-the-cross', reason: { zh: '相关一课 · 耶稣为什么死在十字架上', en: "Related lesson · Why Jesus died on the cross" } },
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 历史学家怎样看复活的证据', en: "Checking the evidence · How historians weigh the resurrection" } },
+    { id: 'new/102-1-john-part-1', reason: { zh: '接着读 · 约翰一书（一）：在光明中行（1:1–2:27）', en: "Next · 1 John (1): Walking in the light (1:1–2:27)" } },
   ],
   'curious/16-the-birth-of-jesus': [
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '读深一点 · 信经怎样讲耶稣', en: "Going deeper · What the creed says about Jesus" } },
@@ -3431,6 +3432,18 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
     { id: 'new/86-pauls-prayers', reason: { zh: '动手做 · 跟着保罗为人祷告：书信里的几段祷告', en: "Try it · Praying with Paul: the prayers in his letters" } },
+  ],
+  'new/102-1-john-part-1': [
+    { id: 'new/103-1-john-part-2', reason: { zh: '接着读 · 约翰一书（二）：神就是爱（2:28–5:21）', en: "Next · 1 John (2): God is love (2:28–5:21)" } },
+    { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
+    { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
+    { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
+  ],
+  'new/103-1-john-part-2': [
+    { id: 'deeper/221-1-john-4', reason: { zh: '读深一点 · 读约翰一书 4 章：神就是爱', en: "Going deeper · Reading 1 John 4: God is love" } },
+    { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
+    { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
+    { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
   ],
 };
 

@@ -23,3 +23,6 @@ units:
   - id: gospel
     title: { zh: 读完一卷福音书, en: Reading one Gospel through }
     summary: { zh: 用四课读完《马可福音》, en: Mark's Gospel in four lessons }
+  - id: letter
+    title: { zh: 读完一封书信, en: Reading one letter through }
+    summary: { zh: 用两课读完《约翰一书》, en: 1 John in two lessons }
