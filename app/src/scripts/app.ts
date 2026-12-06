@@ -1383,9 +1383,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '接着读 · 在聚会中读经：怎样把圣经念给大家听', en: "Next · Reading Scripture aloud: how to read the Bible to a gathering" } },
   ],
   'curious/51-elisha-and-naaman': [
-    { id: 'curious/11-kings-prophets-exile', reason: { zh: '接着读 · 君王、先知和被掳：以色列在等什么？', en: "Next · Kings, prophets, and exile: what was Israel waiting for?" } },
     { id: 'deeper/133-the-samaritans', reason: { zh: '相关一课 · 撒马利亚人：近邻和外人', en: "Related lesson · The Samaritans: neighbours and outsiders" } },
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
+    { id: 'curious/117-elisha-at-dothan', reason: { zh: '接着读 · 以利沙在多坍：求你开他的眼目', en: "Next · Elisha at Dothan: open his eyes" } },
   ],
   'new/48-hurt-in-church': [
     { id: 'new/38-conflict-in-church', reason: { zh: '背景 · 教会里有矛盾的时候', en: "Background · When there is conflict in the church" } },
@@ -3083,6 +3083,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
     { id: 'deeper/264-hebrews-12', reason: { zh: '相关一课 · 读希伯来书 12 章：存心忍耐，仰望耶稣', en: "Related lesson · Reading Hebrews 12: running with perseverance, looking to Jesus" } },
+  ],
+  'curious/117-elisha-at-dothan': [
+    { id: 'curious/11-kings-prophets-exile', reason: { zh: '接着读 · 君王、先知和被掳：以色列在等什么？', en: "Next · Kings, prophets, and exile: what was Israel waiting for?" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+    { id: 'deeper/240-romans-12', reason: { zh: '相关一课 · 读罗马书 12 章：献上活祭，以善胜恶', en: "Related lesson · Reading Romans 12: a living sacrifice, and overcoming evil with good" } },
+    { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '读深一点 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Going deeper · Angels, the devil, and spiritual warfare: what the Bible says" } },
   ],
 };
 
