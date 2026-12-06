@@ -2726,7 +2726,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
-    { id: 'deeper/268-galatians-5', reason: { zh: '接着读 · 读加拉太书 5 章：在自由中顺着圣灵而行', en: "Next · Reading Galatians 5: walking by the Spirit in freedom" } },
+    { id: 'deeper/283-2-corinthians-12', reason: { zh: '接着读 · 读哥林多后书 12 章：我的恩典够你用的', en: "Next · Reading 2 Corinthians 12: my grace is sufficient for you" } },
   ],
   'deeper/223-james-1': [
     { id: 'deeper/53-guide-james', reason: { zh: '背景 · 逐卷导读：雅各书', en: "Background · Book guide: James" } },
@@ -3158,6 +3158,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/180-the-inheritance-thread', reason: { zh: '读深一点 · 产业的主线：从应许之地到“存留在天上的基业”', en: "Going deeper · The inheritance thread: from the promised land to “an inheritance reserved in heaven”" } },
     { id: 'curious/13-the-empty-tomb', reason: { zh: '相关一课 · 第三天的早晨：耶稣复活了', en: "Related lesson · The morning of the third day: Jesus is risen" } },
     { id: 'deeper/187-how-the-nt-quotes-the-ot', reason: { zh: '读深一点 · 新约怎样引用旧约：应验、模式和鉴戒', en: "Going deeper · How the New Testament quotes the Old: fulfilment, pattern, and example" } },
+  ],
+  'deeper/283-2-corinthians-12': [
+    { id: 'deeper/268-galatians-5', reason: { zh: '接着读 · 读加拉太书 5 章：在自由中顺着圣灵而行', en: "Next · Reading Galatians 5: walking by the Spirit in freedom" } },
+    { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
+    { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
+    { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
   ],
 };
 
