@@ -217,6 +217,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/10-finding-a-church': [
     { id: 'new/05-baptism-and-communion', reason: { zh: '相关一课 · 基督徒为什么需要教会', en: 'Related lesson · Why Christians need the church' } },
     { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '读深一点 · 小组里的难处', en: 'Going deeper · Hard moments in a group' } },
+    { id: 'new/120-changing-churches', reason: { zh: '相关一课 · 想换教会的时候：留下、离开，和怎样好好地离开', en: "Related lesson · When you think about changing churches: staying, leaving, and leaving well" } },
   ],
   'new/11-gifts-and-serving': [
     { id: 'deeper/04-leading-a-study', reason: { zh: '读深一点 · 学习带查经', en: 'Going deeper · Learning to lead a study' } },
@@ -1438,6 +1439,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/38-conflict-in-church', reason: { zh: '背景 · 教会里有矛盾的时候', en: "Background · When there is conflict in the church" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '相关问题 · 教会做过很多错事，基督教还可信吗？', en: "Related question · The church has done great wrong. Can Christianity still be believed?" } },
+    { id: 'new/120-changing-churches', reason: { zh: '接着读 · 想换教会的时候：留下、离开，和怎样好好地离开', en: "Next · When you think about changing churches: staying, leaving, and leaving well" } },
   ],
   'seeking/36-the-bible-and-slavery': [
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '接着想 · 教会做过很多错事，基督教还可信吗？', en: "Thinking further · The church has done great wrong. Can Christianity still be believed?" } },
@@ -3907,6 +3909,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/341-the-stone-thread': [
     { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
     { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的认信和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's confession and taking up the cross" } },
+  ],
+  'new/120-changing-churches': [
+    { id: 'new/10-finding-a-church', reason: { zh: '相关一课 · 怎样找一间教会，并在那里扎根', en: "Related lesson · How to find a church and put down roots" } },
+    { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
+    { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
   ],
 };
 
