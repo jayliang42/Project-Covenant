@@ -311,6 +311,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/13-counting-the-cost', reason: { zh: '相关一课 · 跟随耶稣的选择', en: 'Related lesson · The choice to follow Jesus' } },
     { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '动手做 · 小组里讨论分歧', en: 'Try it · Discussing disagreements in a group' } },
     { id: 'deeper/121-providence', reason: { zh: '背景 · 神的护理：神怎样托住并引导万事', en: "Background · Providence: how God upholds and guides all things" } },
+    { id: 'deeper/338-can-salvation-be-lost', reason: { zh: '相关一课 · 得救以后还会失去救恩吗？各传统的看法', en: "Related lesson · Can salvation be lost? How the traditions see it" } },
   ],
   'deeper/20-original-languages-and-tools': [
     { id: 'curious/08-how-to-look-up-a-verse', reason: { zh: '入门 · 怎样查经文', en: 'First look · How to look up a passage' } },
@@ -328,6 +329,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When you doubt or are tempted" } },
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
     { id: 'deeper/82-guide-1-john', reason: { zh: '读深一点 · 逐卷导读：约翰一书', en: "Going deeper · Book guide: 1 John" } },
+    { id: 'deeper/338-can-salvation-be-lost', reason: { zh: '读深一点 · 得救以后还会失去救恩吗？各传统的看法', en: "Going deeper · Can salvation be lost? How the traditions see it" } },
   ],
   'new/16-forgiving-others': [
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 主祷文里的“免我们的债”', en: "Related lesson · “Forgive us our debts” in the Lord's Prayer" } },
@@ -2190,6 +2192,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/148-the-burial-of-jesus', reason: { zh: '相关一课 · 耶稣的埋葬：第一世纪的殡葬背景', en: "Related lesson · The burial of Jesus: first-century burial background" } },
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
     { id: 'curious/13-the-empty-tomb', reason: { zh: '入门 · 第三天的早晨：耶稣复活了', en: "First look · The morning of the third day: Jesus is risen" } },
+    { id: 'deeper/338-can-salvation-be-lost', reason: { zh: '接着读 · 得救以后还会失去救恩吗？各传统的看法', en: "Next · Can salvation be lost? How the traditions see it" } },
   ],
   'curious/83-matthew-25': [
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the “millennium”: views of the end" } },
@@ -3855,6 +3858,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/247-council-of-trent', reason: { zh: '接着读 · 特兰托会议：天主教会对宗教改革的回应', en: "Next · The Council of Trent: the Catholic Church's response to the Reformation" } },
     { id: 'deeper/336-romans-3', reason: { zh: '相关一课 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Related lesson · Reading Romans 3: all have sinned, and are justified freely" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
+  ],
+  'deeper/338-can-salvation-be-lost': [
+    { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
+    { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '相关问题 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Related question · What is the “unforgivable sin”? Could I have committed it?" } },
+    { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
   ],
 };
 
