@@ -2821,10 +2821,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/83-joy', reason: { zh: '相关一课 · 喜乐：在难处中也能喜乐吗？', en: "Related lesson · Joy: can we rejoice even in hard times?" } },
   ],
   'deeper/236-lamentations-3': [
-    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
     { id: 'deeper/96-guide-lamentations', reason: { zh: '背景 · 逐卷导读：耶利米哀歌', en: "Background · Book guide: Lamentations" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'new/85-morning-prayer', reason: { zh: '动手做 · 一天开始的时候：早晨的祷告', en: "Try it · At the start of the day: morning prayer" } },
+    { id: 'deeper/257-ezekiel-37', reason: { zh: '接着读 · 读以西结书 37 章：这些骸骨能复活吗？', en: "Next · Reading Ezekiel 37: can these bones live?" } },
   ],
   'deeper/237-isaiah-55': [
     { id: 'deeper/232-jeremiah-31', reason: { zh: '接着读 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Next · Reading Jeremiah 31: an everlasting love and a new covenant" } },
@@ -2951,6 +2951,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/39-giving-thanks', reason: { zh: '相关一课 · 感恩：不可忘记他的一切恩惠', en: "Related lesson · Giving thanks: do not forget all his benefits" } },
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
     { id: 'deeper/150-the-wilderness-thread', reason: { zh: '读深一点 · 旷野主线：试验、供应和相遇的地方', en: "Going deeper · The wilderness thread: a place of testing, provision, and meeting" } },
+  ],
+  'deeper/257-ezekiel-37': [
+    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
+    { id: 'curious/67-ezekiel', reason: { zh: '入门 · 以西结：被掳之地的异象和枯骨复活', en: "First look · Ezekiel: visions in exile and dry bones that live" } },
+    { id: 'deeper/89-guide-ezekiel', reason: { zh: '背景 · 逐卷导读：以西结书', en: "Background · Book guide: Ezekiel" } },
+    { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
   ],
 };
 
