@@ -1067,7 +1067,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week: what happens in Sunday worship" } },
     { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '相关一课 · 法利赛人和撒都该人：福音书里的几群人', en: "Related lesson · Pharisees and Sadducees: groups we meet in the Gospels" } },
-    { id: 'deeper/243-clean-and-unclean', reason: { zh: '接着读 · 洁净和不洁净：耶稣摸了谁', en: "Next · Clean and unclean: whom Jesus touched" } },
+    { id: 'deeper/251-the-temple-in-jesus-day', reason: { zh: '接着读 · 耶稣时代的圣殿：外院、栏杆和所罗门的廊下', en: "Next · The temple in Jesus' day: the outer court, the barrier, and Solomon's porch" } },
   ],
   'deeper/111-the-wisdom-thread': [
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · Reading the Psalms and wisdom books" } },
@@ -2896,6 +2896,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/106-nathan-and-david', reason: { zh: '背景 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Background · “You are the man!” Nathan, David, and Psalm 51" } },
     { id: 'deeper/147-confession-across-traditions', reason: { zh: '读深一点 · 认罪：各传统怎样做', en: "Going deeper · Confession: how the traditions practise it" } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
+  ],
+  'deeper/251-the-temple-in-jesus-day': [
+    { id: 'deeper/243-clean-and-unclean', reason: { zh: '接着读 · 洁净和不洁净：耶稣摸了谁', en: "Next · Clean and unclean: whom Jesus touched" } },
+    { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread: God wants to live among his people" } },
+    { id: 'curious/48-the-return', reason: { zh: '背景 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Background · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
+    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
   ],
 };
 

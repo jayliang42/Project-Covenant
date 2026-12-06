@@ -6,7 +6,7 @@ summary:
   zh: "福音书里常把“税吏和罪人”放在一起。马太原来坐在税关上，撒该是税吏长，耶稣讲的比喻里也有一个捶胸认罪的税吏。为什么税吏这么被人看不起？本课介绍罗马时代包税的做法，看福音书里的税吏是什么样的人，也看耶稣怎样和他们一同吃饭，被人称为“税吏和罪人的朋友”。"
   en: "The Gospels often put “tax collectors and sinners” together. Matthew was sitting at the tax office, Zacchaeus was a chief tax collector, and one of Jesus' parables features a tax collector beating his breast. Why were tax collectors so despised? This lesson introduces the Roman practice of tax farming, looks at who the tax collectors in the Gospels were, and sees how Jesus ate with them and was called “a friend of tax collectors and sinners.”"
 unit: background
-order: 23
+order: 24
 minutes: 6
 status: published
 review: checked
