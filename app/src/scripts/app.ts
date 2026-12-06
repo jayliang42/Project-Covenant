@@ -162,6 +162,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/05-creation-and-fall', reason: { zh: '背景 · 创造和堕落', en: 'Background · Creation and fall' } },
     { id: 'seeking/27-can-miracles-happen', reason: { zh: '接着想 · 现代人还能相信神迹吗？', en: "Thinking further · Can a modern person believe in miracles?" } },
     { id: 'seeking/65-who-made-god', reason: { zh: '相关问题 · 如果万物都是神造的，那神是谁造的？', en: "Related question · If God made everything, who made God?" } },
+    { id: 'deeper/333-genesis-1', reason: { zh: '读深一点 · 读创世记 1 章：起初，神创造天地', en: "Going deeper · Reading Genesis 1: in the beginning, God created the heavens and the earth" } },
   ],
   'seeking/09-did-jesus-rise': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '概览 · 福音书怎样记述复活', en: 'Overview · How the Gospels tell of the resurrection' } },
@@ -562,8 +563,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/37-reading-narrative-and-law': [
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '相关一课 · 怎样在旧约里读出基督', en: "Related lesson · Reading Christ in the Old Testament" } },
-    { id: 'deeper/267-genesis-3', reason: { zh: '接着读 · 读创世记 3 章：蛇、果子和“你在哪里？”', en: "Next · Reading Genesis 3: the serpent, the fruit, and “Where are you?”" } },
     { id: 'deeper/321-christians-and-the-law', reason: { zh: '读深一点 · 基督徒和旧约的律法：成全、不在律法以下，也要善用律法', en: "Going deeper · Christians and the Old Testament law: fulfilled, not under it, and using it rightly" } },
+    { id: 'deeper/333-genesis-1', reason: { zh: '接着读 · 读创世记 1 章：起初，神创造天地', en: "Next · Reading Genesis 1: in the beginning, God created the heavens and the earth" } },
   ],
   'deeper/38-reading-the-gospels': [
     { id: 'deeper/25-guide-mark', reason: { zh: '动手做 · 用这些方法读马可福音', en: "Try it · Use these methods on Mark" } },
@@ -3803,6 +3804,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/07-what-jesus-taught', reason: { zh: '接着读 · 耶稣教导了什么：登山宝训与比喻', en: "Next · What Jesus taught: the Sermon on the Mount and parables" } },
     { id: 'deeper/110-the-synagogue', reason: { zh: '背景 · 会堂：耶稣和保罗讲道的地方', en: "Background · The synagogue: where Jesus and Paul taught" } },
     { id: 'curious/133-the-widow-of-zarephath', reason: { zh: '相关一课 · 撒勒法的寡妇：一把面和一点油', en: "Related lesson · The widow of Zarephath: a handful of meal and a little oil" } },
+  ],
+  'deeper/333-genesis-1': [
+    { id: 'deeper/267-genesis-3', reason: { zh: '接着读 · 读创世记 3 章：蛇、果子和“你在哪里？”', en: "Next · Reading Genesis 3: the serpent, the fruit, and “Where are you?”" } },
+    { id: 'seeking/08-science-and-faith', reason: { zh: '相关问题 · 科学和信仰一定有冲突吗？', en: "Related question · Must science and faith be in conflict?" } },
+    { id: 'deeper/63-creation-and-new-creation', reason: { zh: '读深一点 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Going deeper · Creation and new creation: from Eden to the New Jerusalem" } },
   ],
 };
 
