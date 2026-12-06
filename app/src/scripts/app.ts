@@ -1948,6 +1948,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
     { id: 'deeper/35-marriage-divorce-remarriage', reason: { zh: '读深一点 · 婚姻、离婚和再婚：各传统的教导', en: "Going deeper · Marriage, divorce, and remarriage: what the traditions teach" } },
     { id: 'curious/39-jacob', reason: { zh: '相关一课 · 雅各：抓住脚跟的人，后来叫以色列', en: "Related lesson · Jacob: the heel-grabber who became Israel" } },
+    { id: 'seeking/64-how-does-the-bible-see-women', reason: { zh: '接着读 · 圣经轻看女性吗？', en: "Next · Does the Bible look down on women?" } },
   ],
   'curious/74-wilderness-years': [
     { id: 'deeper/97-guide-numbers', reason: { zh: '读深一点 · 逐卷导读：民数记', en: "Going deeper · Book guide: Numbers" } },
@@ -3407,6 +3408,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/160-the-rest-thread', reason: { zh: '读深一点 · 安息的主线：从第七日到神的子民的安息', en: "Going deeper · The rest thread: from the seventh day to the rest of God's people" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
     { id: 'curious/74-wilderness-years', reason: { zh: '先读 · 旷野四十年：十二个探子和铜蛇', en: "Read first · Forty years in the wilderness: twelve spies and a bronze serpent" } },
+  ],
+  'seeking/64-how-does-the-bible-see-women': [
+    { id: 'seeking/38-why-animal-sacrifices', reason: { zh: '接着读 · 旧约为什么要杀动物献祭？', en: "Next · Why did the Old Testament require animal sacrifices?" } },
+    { id: 'deeper/41-women-in-ministry', reason: { zh: '读深一点 · 女性在教会中的服事：几种看法', en: "Going deeper · Women in church ministry: several views" } },
+    { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
+    { id: 'seeking/41-is-god-male', reason: { zh: '相关问题 · 神是男性吗？', en: "Related question · Is God male?" } },
   ],
 };
 
