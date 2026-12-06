@@ -3706,6 +3706,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/288-john-14', reason: { zh: '读深一点 · 读约翰福音 14 章：你们心里不要忧愁', en: "Going deeper · Reading John 14: don't let your heart be troubled" } },
     { id: 'deeper/216-john-17', reason: { zh: '读深一点 · 读约翰福音 17 章：耶稣为门徒，也为我们祷告', en: "Going deeper · Reading John 17: Jesus prays for his disciples, and for us" } },
     { id: 'curious/77-lazarus', reason: { zh: '相关一课 · 拉撒路：耶稣哭了，又叫死人出来', en: "Related lesson · Lazarus: Jesus wept, and called the dead man out" } },
+    { id: 'new/114-john-part-4', reason: { zh: '接着读 · 约翰福音（四）：成了！我的主，我的神！你跟从我吧！（18–21 章）', en: "Next · John (4): It is finished! My Lord and my God! Follow me! (chapters 18–21)" } },
+  ],
+  'new/114-john-part-4': [
+    { id: 'curious/59-after-the-resurrection', reason: { zh: '相关一课 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Related lesson · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
+    { id: 'curious/138-sayings-from-the-cross', reason: { zh: '相关一课 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Related lesson · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
+    { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
   ],
 };
 
