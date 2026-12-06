@@ -1737,8 +1737,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Related lesson · Qingming, New Year, and ancestral rites: how believers honour their ancestors" } },
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
-    { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '接着想 · 为什么恶人亨通，好人受苦？', en: "Thinking further · Why do the wicked prosper while good people suffer?" } },
     { id: 'seeking/56-why-jesus-came-when-he-did', reason: { zh: '相关问题 · 神为什么等了那么久，才差耶稣来？', en: "Related question · Why did God wait so long to send Jesus?" } },
+    { id: 'seeking/60-why-did-god-choose-israel', reason: { zh: '接着想 · 神为什么拣选以色列？这对别的民族公平吗？', en: "Thinking further · Why did God choose Israel? Is that fair to other peoples?" } },
   ],
   'curious/64-amos-and-micah': [
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
@@ -2914,6 +2914,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/145-athanasius', reason: { zh: '接着读 · 亚他那修：五次被流放的主教', en: "Next · Athanasius: the bishop exiled five times" } },
     { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · The generation after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
     { id: 'deeper/104-augustine', reason: { zh: '相关一课 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Related lesson · Augustine: the Confessions and the City of God" } },
+  ],
+  'seeking/60-why-did-god-choose-israel': [
+    { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '接着想 · 为什么恶人亨通，好人受苦？', en: "Thinking further · Why do the wicked prosper while good people suffer?" } },
+    { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
+    { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
+    { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
   ],
 };
 

@@ -6,7 +6,7 @@ summary:
   zh: "欺骗人的发了财，老实人吃了亏；有权的人作恶好像没有后果。这个问题由来已久，圣经里的诗人、先知和约伯都问过：“恶人的道路为何亨通呢？”诗篇 73 篇的作者差一点因此跌倒，直到他“进了神的圣所”。本课看圣经怎样面对这个问题，没有简单的答案，却有盼望。"
   en: "Cheats get rich while upright people lose out; those in power escape the results of their wrongdoing. This is an old question. Psalmists, prophets, and Job all asked, “Why does the way of the wicked prosper?” The writer of Psalm 73 nearly stumbled over it, until he “entered God's sanctuary.” This lesson looks at how Scripture faces this question, without easy answers but with hope."
 unit: hard-questions
-order: 9
+order: 10
 minutes: 7
 status: published
 review: checked
