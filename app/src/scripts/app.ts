@@ -597,7 +597,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/48-the-medieval-church': [
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '相关问题 · 教会做过的错事', en: "Related question · Wrongs done by the church" } },
-    { id: 'deeper/226-jan-hus', reason: { zh: '接着读 · 扬·胡斯：布拉格的讲道人和康斯坦茨会议', en: "Next · Jan Hus: the preacher of Prague and the Council of Constance" } },
+    { id: 'deeper/262-francis-of-assisi', reason: { zh: '接着读 · 亚西西的方济各：布商的儿子选择贫穷', en: "Next · Francis of Assisi: the cloth merchant's son who chose poverty" } },
   ],
   'deeper/49-pietism-and-the-awakenings': [
     { id: 'deeper/225-wilberforce', reason: { zh: '接着读 · 威伯福斯：一位议员和废除奴隶贸易的漫长努力', en: "Next · William Wilberforce: a member of Parliament and the long fight against the slave trade" } },
@@ -2996,6 +2996,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/44-moses', reason: { zh: '入门 · 摩西：从尼罗河里的篮子到尼波山顶', en: "First look · Moses: from a basket on the Nile to the top of Mount Nebo" } },
     { id: 'deeper/117-the-names-of-god', reason: { zh: '读深一点 · 神的名字：神、耶和华、全能者和阿爸父', en: "Going deeper · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
+  ],
+  'deeper/262-francis-of-assisi': [
+    { id: 'deeper/226-jan-hus', reason: { zh: '接着读 · 扬·胡斯：布拉格的讲道人和康斯坦茨会议', en: "Next · Jan Hus: the preacher of Prague and the Council of Constance" } },
+    { id: 'deeper/246-benedict', reason: { zh: '相关一课 · 本笃和他的会规：祷告、工作、读书和接待', en: "Related lesson · Benedict and his Rule: prayer, work, reading, and hospitality" } },
+    { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
+    { id: 'curious/56-children-and-the-rich-man', reason: { zh: '相关一课 · 小孩子和有钱的人：谁能进神的国？', en: "Related lesson · The children and the rich man: who can enter God's kingdom?" } },
   ],
 };
 
