@@ -1570,6 +1570,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/05-creation-and-fall', reason: { zh: '入门 · 世界为什么又美又痛', en: "First look · Why the world is both beautiful and broken" } },
     { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
     { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '相关一课 · 安息日和主日：基督徒怎样守第四条诫命', en: "Related lesson · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
+    { id: 'deeper/310-prejudice-and-partiality', reason: { zh: '接着读 · 偏见和偏待人：在基督里合而为一', en: "Next · Prejudice and partiality: made one in Christ" } },
   ],
   'new/55-loneliness': [
     { id: 'new/43-friendship', reason: { zh: '背景 · 朋友：圣经怎样讲友谊', en: "Background · Friends: what the Bible says about friendship" } },
@@ -2001,6 +2002,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/38-ruth', reason: { zh: '入门 · 路得：外族寡妇和大卫的家谱', en: "First look · Ruth: a foreign widow in David's family tree" } },
     { id: 'curious/64-amos-and-micah', reason: { zh: '相关一课 · 阿摩司和弥迦：神向你所要的是什么', en: "Related lesson · Amos and Micah: what God requires of you" } },
     { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
+    { id: 'deeper/310-prejudice-and-partiality', reason: { zh: '相关一课 · 偏见和偏待人：在基督里合而为一', en: "Related lesson · Prejudice and partiality: made one in Christ" } },
   ],
   'new/73-where-worth-comes-from': [
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
@@ -2334,6 +2336,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/50-praying-before-believing', reason: { zh: '相关问题 · 还没信，可以祷告吗？', en: "Related question · Can I pray before I believe?" } },
     { id: 'curious/94-outsiders-faith', reason: { zh: '相关一课 · 两个外族人的信心：百夫长和迦南妇人', en: "Related lesson · The faith of two outsiders: the centurion and the Canaanite woman" } },
     { id: 'curious/115-peter-freed-from-prison', reason: { zh: '接着读 · 彼得出监：教会为他切切地祷告', en: "Next · Peter freed from prison: the church prayed earnestly for him" } },
+    { id: 'deeper/310-prejudice-and-partiality', reason: { zh: '相关一课 · 偏见和偏待人：在基督里合而为一', en: "Related lesson · Prejudice and partiality: made one in Christ" } },
   ],
   'curious/96-two-rich-men': [
     { id: 'curious/83-matthew-25', reason: { zh: '接着读 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Next · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
@@ -3504,6 +3507,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/257-ezekiel-37', reason: { zh: '读深一点 · 读以西结书 37 章：这些骸骨能复活吗？', en: "Going deeper · Reading Ezekiel 37: can these bones live?" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
     { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
+  ],
+  'deeper/310-prejudice-and-partiality': [
+    { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
+    { id: 'deeper/219-ephesians-2', reason: { zh: '读深一点 · 读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙', en: "Going deeper · Reading Ephesians 2: saved by grace through faith; the dividing wall broken down" } },
+    { id: 'deeper/133-the-samaritans', reason: { zh: '背景 · 撒马利亚人：近邻和外人', en: "Background · The Samaritans: neighbours and outsiders" } },
   ],
 };
 
