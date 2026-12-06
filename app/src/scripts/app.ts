@@ -606,7 +606,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/262-francis-of-assisi', reason: { zh: '接着读 · 亚西西的方济各：布商的儿子选择贫穷', en: "Next · Francis of Assisi: the cloth merchant's son who chose poverty" } },
   ],
   'deeper/49-pietism-and-the-awakenings': [
-    { id: 'deeper/277-john-newton', reason: { zh: '接着读 · 约翰·牛顿：贩奴船长、牧师和《奇异恩典》', en: "Next · John Newton: slave-ship captain, pastor, and “Amazing Grace”" } },
+    { id: 'deeper/317-john-wesley', reason: { zh: '接着读 · 约翰·卫斯理：“心里异样地温暖”和马背上的传道人', en: "Next · John Wesley: a heart “strangely warmed” and a preacher on horseback" } },
   ],
   'seeking/23-does-the-bible-contradict-itself': [
     { id: 'seeking/10-four-gospels', reason: { zh: '相关问题 · 四本福音书说法不一样怎么办', en: "Related question · Why the four Gospels differ" } },
@@ -2779,6 +2779,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '相关问题 · 教会做过很多错事，基督教还可信吗？', en: "Related question · The church has done great wrong. Can Christianity still be believed?" } },
     { id: 'deeper/286-william-carey', reason: { zh: '接着读 · 克理威廉：鞋匠、塞兰坡和一场烧毁译稿的大火', en: "Next · William Carey: a shoemaker, Serampore, and the fire that burned the translations" } },
+    { id: 'deeper/317-john-wesley', reason: { zh: '相关一课 · 约翰·卫斯理：“心里异样地温暖”和马背上的传道人', en: "Related lesson · John Wesley: a heart “strangely warmed” and a preacher on horseback" } },
   ],
   'deeper/226-jan-hus': [
     { id: 'deeper/15-the-reformation', reason: { zh: '接着读 · 宗教改革', en: "Next · The Reformation" } },
@@ -3597,6 +3598,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/108-1-peter-part-2': [
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+  ],
+  'deeper/317-john-wesley': [
+    { id: 'deeper/277-john-newton', reason: { zh: '接着读 · 约翰·牛顿：贩奴船长、牧师和《奇异恩典》', en: "Next · John Newton: slave-ship captain, pastor, and “Amazing Grace”" } },
+    { id: 'deeper/225-wilberforce', reason: { zh: '相关一课 · 威伯福斯：一位议员和废除奴隶贸易的漫长努力', en: "Related lesson · William Wilberforce: a member of Parliament and the long fight against the slave trade" } },
+    { id: 'new/29-small-groups', reason: { zh: '动手做 · 小组和团契：在几个人中间成长', en: "Try it · Small groups and fellowship: growing among a few" } },
   ],
 };
 

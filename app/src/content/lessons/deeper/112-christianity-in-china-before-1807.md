@@ -6,7 +6,7 @@ summary:
   zh: "很多人以为基督教是 19 世纪才传到中国的。其实早在唐朝，东方教会的传教士就来到长安；元朝时有东方教会的信徒，也有从欧洲来的方济各会修士；明朝末年，利玛窦来到北京。本课介绍 1807 年马礼逊来华以前，福音几次来到中国的历史。"
   en: "Many assume Christianity first reached China in the nineteenth century. In fact, missionaries of the Church of the East reached Chang'an in the Tang dynasty; in the Yuan dynasty there were Church of the East believers as well as Franciscan friars from Europe; and in the late Ming, Matteo Ricci came to Beijing. This lesson introduces the several arrivals of the gospel in China before Robert Morrison came in 1807."
 unit: church-history
-order: 38
+order: 39
 minutes: 8
 status: published
 review: checked
