@@ -3700,6 +3700,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
+    { id: 'new/113-john-part-3', reason: { zh: '接着读 · 约翰福音（三）：复活在我，彼此相爱，我留下平安（11–17 章）', en: "Next · John (3): I am the resurrection; love one another; my peace I give you (chapters 11–17)" } },
+  ],
+  'new/113-john-part-3': [
+    { id: 'deeper/288-john-14', reason: { zh: '读深一点 · 读约翰福音 14 章：你们心里不要忧愁', en: "Going deeper · Reading John 14: don't let your heart be troubled" } },
+    { id: 'deeper/216-john-17', reason: { zh: '读深一点 · 读约翰福音 17 章：耶稣为门徒，也为我们祷告', en: "Going deeper · Reading John 17: Jesus prays for his disciples, and for us" } },
+    { id: 'curious/77-lazarus', reason: { zh: '相关一课 · 拉撒路：耶稣哭了，又叫死人出来', en: "Related lesson · Lazarus: Jesus wept, and called the dead man out" } },
   ],
 };
 
