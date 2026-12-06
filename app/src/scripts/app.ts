@@ -3694,6 +3694,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/254-john-1', reason: { zh: '读深一点 · 读约翰福音 1 章：太初有道，道成了肉身', en: "Going deeper · Reading John 1: in the beginning was the Word, and the Word became flesh" } },
     { id: 'deeper/26-guide-john', reason: { zh: '背景 · 逐卷导读：约翰福音', en: "Background · Book guide: John" } },
     { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
+    { id: 'new/112-john-part-2', reason: { zh: '接着读 · 约翰福音（二）：生命的粮，世界的光，好牧人（5–10 章）', en: "Next · John (2): The bread of life, the light of the world, the good shepherd (chapters 5–10)" } },
+  ],
+  'new/112-john-part-2': [
+    { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
+    { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
+    { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
   ],
 };
 
