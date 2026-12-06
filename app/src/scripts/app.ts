@@ -284,9 +284,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/15-the-reformation': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: 'Going deeper · Justification and sanctification' } },
-    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '接着读 · 中文圣经的历史', en: 'Next · The history of the Chinese Bible' } },
     { id: 'deeper/104-augustine', reason: { zh: '背景 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Background · Augustine" } },
     { id: 'deeper/247-council-of-trent', reason: { zh: '接着读 · 特兰托会议：天主教会对宗教改革的回应', en: "Next · The Council of Trent: the Catholic Church's response to the Reformation" } },
+    { id: 'deeper/337-martin-luther', reason: { zh: '接着读 · 马丁·路德：雷雨中的誓言、“义人必因信得生”和德文圣经', en: "Next · Martin Luther: a vow in a thunderstorm, “the righteous shall live by faith,” and the German Bible" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
   ],
   'deeper/16-the-bible-in-chinese': [
     { id: 'curious/03-how-the-bible-came-to-us', reason: { zh: '概览 · 圣经是怎样传下来的', en: 'Overview · How the Bible came to us' } },
@@ -3838,6 +3839,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/266-romans-5', reason: { zh: '接着读 · 读罗马书 5 章：因信称义，就得与神相和', en: "Next · Reading Romans 5: justified by faith, we have peace with God" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
+    { id: 'deeper/337-martin-luther', reason: { zh: '相关一课 · 马丁·路德：雷雨中的誓言、“义人必因信得生”和德文圣经', en: "Related lesson · Martin Luther: a vow in a thunderstorm, “the righteous shall live by faith,” and the German Bible" } },
   ],
   'new/118-receiving-criticism': [
     { id: 'new/77-making-amends', reason: { zh: '相关一课 · 我得罪了别人：认错、道歉和弥补', en: "Related lesson · When I have wronged someone: admitting it, apologising, and making amends" } },
@@ -3848,6 +3850,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/69-what-will-heaven-be-like', reason: { zh: '接着读 · 天堂是什么样子？永远在那里会不会很无聊？', en: "Next · What will heaven be like? Won't forever be boring?" } },
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
+  ],
+  'deeper/337-martin-luther': [
+    { id: 'deeper/247-council-of-trent', reason: { zh: '接着读 · 特兰托会议：天主教会对宗教改革的回应', en: "Next · The Council of Trent: the Catholic Church's response to the Reformation" } },
+    { id: 'deeper/336-romans-3', reason: { zh: '相关一课 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Related lesson · Reading Romans 3: all have sinned, and are justified freely" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
   ],
 };
 

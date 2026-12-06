@@ -6,7 +6,7 @@ summary:
   zh: "艾米·卡迈克尔（Amy Carmichael，1867–1951）生在今天的北爱尔兰，年轻时在贝尔法斯特为纺织厂女工开主日班，后来去日本，又在 1895 年来到印度南部，此后再没有离开。她在杜纳威（Dohnavur）收容和照顾被送进庙里、处境危险的孩子，后来成立了杜纳威团契，照顾过一千多个孩子。晚年她因跌伤长期卧床，仍然写作。本课介绍她的一生。"
   en: "Amy Carmichael (1867–1951) was born in what is now Northern Ireland. As a young woman she started a Sunday class for mill girls in Belfast, went to Japan, and in 1895 came to South India, which she never left. At Dohnavur she took in and cared for children who had been dedicated to temple service and were in danger, and the Dohnavur Fellowship she founded became a refuge for more than a thousand children. Late in life a fall left her an invalid, yet she kept writing. This lesson introduces her life."
 unit: church-history
-order: 39
+order: 40
 minutes: 7
 status: published
 review: checked
