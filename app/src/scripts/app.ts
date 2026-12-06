@@ -2957,10 +2957,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/150-the-wilderness-thread', reason: { zh: '读深一点 · 旷野主线：试验、供应和相遇的地方', en: "Going deeper · The wilderness thread: a place of testing, provision, and meeting" } },
   ],
   'deeper/257-ezekiel-37': [
-    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
     { id: 'curious/67-ezekiel', reason: { zh: '入门 · 以西结：被掳之地的异象和枯骨复活', en: "First look · Ezekiel: visions in exile and dry bones that live" } },
     { id: 'deeper/89-guide-ezekiel', reason: { zh: '背景 · 逐卷导读：以西结书', en: "Background · Book guide: Ezekiel" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
+    { id: 'deeper/276-nehemiah-1-2', reason: { zh: '接着读 · 读尼希米记 1–2 章：先祷告，再起来建造', en: "Next · Reading Nehemiah 1–2: praying first, then rising to build" } },
   ],
   'curious/114-the-woman-at-simons-house': [
     { id: 'curious/56-children-and-the-rich-man', reason: { zh: '接着读 · 小孩子和有钱的人：谁能进神的国？', en: "Next · The children and the rich man: who can enter God's kingdom?" } },
@@ -3115,6 +3115,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/93-guide-ecclesiastes', reason: { zh: '背景 · 逐卷导读：传道书', en: "Background · Book guide: Ecclesiastes" } },
     { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
     { id: 'seeking/31-what-is-life-for', reason: { zh: '相关问题 · 人活着是为了什么？', en: "Related question · What is life for?" } },
+  ],
+  'deeper/276-nehemiah-1-2': [
+    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
+    { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '背景 · 逐卷导读：以斯拉记和尼希米记', en: "Background · Book guide: Ezra and Nehemiah" } },
+    { id: 'curious/48-the-return', reason: { zh: '入门 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "First look · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
+    { id: 'new/78-short-prayers', reason: { zh: '相关一课 · 简短的祷告：“主啊，救我！”', en: "Related lesson · Short prayers: “Lord, save me!”" } },
   ],
 };
 
