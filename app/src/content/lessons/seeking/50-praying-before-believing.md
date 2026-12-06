@@ -6,7 +6,7 @@ summary:
   zh: "有人想：我还不确定有没有神，也还没决定信耶稣，这样向神祷告，算不算假？使徒行传里的哥尼流还没听过耶稣的福音，却“常常祷告神”，天使对他说：“你的祷告……已蒙记念了。”神说：“你们寻求我，若专心寻求我，就必寻见。”本课看圣经怎样讲寻求神的人，以及还在思考信仰的时候可以怎样祷告。"
   en: "Some people wonder: I'm not sure God exists, and I haven't decided to follow Jesus. Would praying be dishonest? In Acts, Cornelius had not yet heard the gospel of Jesus, yet he “always prayed to God,” and an angel told him, “Your prayers ... have gone up for a memorial before God.” God says, “You shall seek me, and find me, when you search for me with all your heart.” This lesson looks at what Scripture says about people who seek God and how to pray while you are still thinking about faith."
 unit: invitation
-order: 9
+order: 10
 minutes: 6
 status: published
 review: checked

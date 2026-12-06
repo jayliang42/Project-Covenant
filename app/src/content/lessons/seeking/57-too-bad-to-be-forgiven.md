@@ -6,7 +6,7 @@ summary:
   zh: "有些人对信仰有兴趣，心里却有一个声音：“你做过那些事，神不会要你的。”圣经里有不少人做过很坏的事：逼迫教会的扫罗，杀人的君王玛拿西，同钉十字架的强盗。本课看圣经怎样说神的赦免有多大，也看蒙赦免的人怎样面对自己伤害过的人。"
   en: "Some people are drawn to faith, yet a voice inside says, “After what you have done, God will not want you.” Scripture includes many who did terrible things: Saul, who persecuted the church; King Manasseh, who shed innocent blood; the criminal crucified beside Jesus. This lesson looks at how great God's forgiveness is, according to Scripture, and at how forgiven people face those they have harmed."
 unit: invitation
-order: 4
+order: 5
 minutes: 6
 status: published
 review: checked

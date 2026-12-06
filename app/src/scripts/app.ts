@@ -177,8 +177,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'seeking/12-grace': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣的比喻', en: 'Background · The parables of Jesus' } },
-    { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着读 · “信”是什么意思', en: 'Next · What it means to believe' } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '接着想 · “悔改”是什么意思？', en: "Thinking further · What does “repent” mean?" } },
+    { id: 'seeking/62-grace-and-continuing-in-sin', reason: { zh: '接着读 · 恩典既然白白赐下，那我可以继续犯罪吗？', en: "Next · If grace is free, can I just keep on sinning?" } },
   ],
   'seeking/13-counting-the-cost': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 开始每天读经', en: 'Try it · Start reading every day' } },
@@ -3281,6 +3281,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'new/82-funerals', reason: { zh: '动手做 · 参加丧礼：陪伴哀哭的人，也带着盼望', en: "Try it · At a funeral: staying with those who mourn, and holding on to hope" } },
     { id: 'deeper/148-the-burial-of-jesus', reason: { zh: '背景 · 耶稣的埋葬：第一世纪的殡葬背景', en: "Background · The burial of Jesus: first-century burial background" } },
+  ],
+  'seeking/62-grace-and-continuing-in-sin': [
+    { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着读 · “信”是什么意思', en: "Next · What it means to believe' } }," } },
+    { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
+    { id: 'curious/114-the-woman-at-simons-house', reason: { zh: '相关一课 · 法利赛人家里的女人：赦免多的，爱也多', en: "Related lesson · The woman in the Pharisee's house: forgiven much, she loved much" } },
   ],
 };
 

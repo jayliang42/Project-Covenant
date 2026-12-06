@@ -6,7 +6,7 @@ summary:
   zh: "“重生”这个词来自耶稣和尼哥底母的一次夜谈。耶稣说：“人若不重生，就不能见神的国。”这是什么意思？是一种特别的感受，一次洗礼，还是一个新的开始？本课看圣经怎样讲重生，介绍不同教会传统的理解，也看重生以后的生活是什么样子。"
   en: "The phrase “born again” comes from a night conversation between Jesus and Nicodemus. Jesus said, “unless one is born anew, he can't see God's Kingdom.” What does that mean? Is it a special feeling, a baptism, or a new beginning? This lesson looks at what Scripture says about new birth, introduces how different church traditions understand it, and considers what life after new birth looks like."
 unit: invitation
-order: 6
+order: 7
 minutes: 7
 status: published
 review: checked

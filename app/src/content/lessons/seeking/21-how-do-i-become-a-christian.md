@@ -6,7 +6,7 @@ summary:
   zh: "有人做过“决志祷告”，有人受过洗，有人说不清自己哪一天信的。本课看新约里人们怎样回应福音，并介绍各教会在“信主”和“入教”上的不同做法。"
   en: "Some people have prayed a “prayer of commitment,” some have been baptized, and some cannot say on which day they came to believe. This lesson looks at how people responded to the gospel in the New Testament and describes how churches differ in how a person comes to faith and is received."
 unit: invitation
-order: 12
+order: 13
 minutes: 8
 status: published
 review: checked

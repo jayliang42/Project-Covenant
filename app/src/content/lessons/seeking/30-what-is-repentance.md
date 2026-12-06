@@ -6,7 +6,7 @@ summary:
   zh: "耶稣开始传道时说：“你们当悔改，信福音！”很多人以为悔改就是难过、哭泣，或者下决心以后做好人。圣经讲的悔改是什么？本课介绍“悔改”在希伯来文和希腊文里的意思，浪子和撒该的例子，“依着神的意思忧愁”和“世俗的忧愁”的分别，以及悔改和信心的关系。"
   en: "When Jesus began to preach, he said, “Repent, and believe in the Good News.” Many think repentance means feeling sorry, crying, or resolving to be good from now on. What does the Bible mean by repentance? This lesson introduces the meaning of the word in Hebrew and Greek, the examples of the lost son and Zacchaeus, the difference between godly sorrow and worldly sorrow, and how repentance relates to faith."
 unit: invitation
-order: 3
+order: 4
 minutes: 7
 status: published
 review: checked
