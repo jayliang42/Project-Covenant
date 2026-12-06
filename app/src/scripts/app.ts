@@ -722,6 +722,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
     { id: 'new/58-honouring-parents', reason: { zh: '接着读 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Next · Honouring parents: respecting and caring for them as an adult" } },
     { id: 'curious/107-absalom', reason: { zh: '相关一课 · 押沙龙：大卫家里的伤痛', en: "Related lesson · Absalom: grief in David's household" } },
+    { id: 'new/99-being-a-parent', reason: { zh: '相关一课 · 做父母的时候：爱、教导和交托', en: "Related lesson · When you are a parent: love, teaching, and entrusting" } },
   ],
   'curious/27-peter': [
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了怎么办', en: "Related lesson · When I fail after coming to faith" } },
@@ -3040,6 +3041,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/39-jacob', reason: { zh: '相关一课 · 雅各：抓住脚跟的人，后来叫以色列', en: "Related lesson · Jacob: the heel-grabber who became Israel" } },
     { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+  ],
+  'new/99-being-a-parent': [
+    { id: 'deeper/125-teaching-children', reason: { zh: '动手做 · 带孩子认识圣经：在家里和在教会', en: "Try it · Helping children know the Bible: at home and at church" } },
+    { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
+    { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
+    { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
   ],
 };
 
