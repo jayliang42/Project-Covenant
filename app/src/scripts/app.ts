@@ -2702,7 +2702,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/70-guide-philippians', reason: { zh: '背景 · 逐卷导读：腓立比书', en: "Background · Book guide: Philippians" } },
     { id: 'new/64-humility', reason: { zh: '动手做 · 谦卑：看自己合乎中道', en: "Try it · Humility: thinking of yourself rightly" } },
     { id: 'seeking/45-did-early-christians-worship-jesus', reason: { zh: '相关问题 · 耶稣是神，是后来才有的说法吗？', en: "Related question · Was Jesus' divinity a later idea?" } },
-    { id: 'deeper/269-philippians-4', reason: { zh: '接着读 · 读腓立比书 4 章：靠主常常喜乐，一无挂虑', en: "Next · Reading Philippians 4: rejoice in the Lord always, be anxious for nothing" } },
+    { id: 'deeper/291-philippians-3', reason: { zh: '接着读 · 读腓立比书 3 章：忘记背后，努力面前，向着标竿直跑', en: "Next · Reading Philippians 3: forgetting what is behind, I press on toward the goal" } },
   ],
   'deeper/219-ephesians-2': [
     { id: 'deeper/52-guide-ephesians', reason: { zh: '背景 · 逐卷导读：以弗所书', en: "Background · Book guide: Ephesians" } },
@@ -3299,6 +3299,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/77-lazarus', reason: { zh: '相关一课 · 拉撒路：耶稣哭了，又叫死人出来', en: "Related lesson · Lazarus: Jesus wept, and called the dead man out" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '背景 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Background · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
+  ],
+  'deeper/291-philippians-3': [
+    { id: 'deeper/269-philippians-4', reason: { zh: '接着读 · 读腓立比书 4 章：靠主常常喜乐，一无挂虑', en: "Next · Reading Philippians 4: rejoice in the Lord always, be anxious for nothing" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
+    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '相关一课 · 身体的复活：读哥林多前书 15 章', en: "Related lesson · The resurrection of the body: reading 1 Corinthians 15" } },
+    { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
   ],
 };
 
