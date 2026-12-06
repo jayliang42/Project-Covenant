@@ -2721,10 +2721,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
   ],
   'deeper/222-2-corinthians-4': [
-    { id: 'deeper/219-ephesians-2', reason: { zh: '接着读 · 读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙', en: "Next · Reading Ephesians 2: saved by grace through faith; the dividing wall broken down" } },
     { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+    { id: 'deeper/268-galatians-5', reason: { zh: '接着读 · 读加拉太书 5 章：在自由中顺着圣灵而行', en: "Next · Reading Galatians 5: walking by the Spirit in freedom" } },
   ],
   'deeper/223-james-1': [
     { id: 'deeper/53-guide-james', reason: { zh: '背景 · 逐卷导读：雅各书', en: "Background · Book guide: James" } },
@@ -3059,6 +3059,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/05-creation-and-fall', reason: { zh: '入门 · 世界为什么又美又痛', en: "First look · Why the world is both beautiful and broken" } },
     { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '读深一点 · 人是什么：神的形象、堕落和原罪', en: "Going deeper · What is a human being? God's image, the fall, and original sin" } },
     { id: 'deeper/154-the-garment-thread', reason: { zh: '相关一课 · 衣服的主线：从无花果树叶到洁白的细麻衣', en: "Related lesson · The garment thread: from fig leaves to fine white linen" } },
+  ],
+  'deeper/268-galatians-5': [
+    { id: 'deeper/219-ephesians-2', reason: { zh: '接着读 · 读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙', en: "Next · Reading Ephesians 2: saved by grace through faith; the dividing wall broken down" } },
+    { id: 'deeper/68-guide-galatians', reason: { zh: '背景 · 逐卷导读：加拉太书', en: "Background · Book guide: Galatians" } },
+    { id: 'new/25-growing-in-character', reason: { zh: '动手做 · 品格的成长：圣灵所结的果子', en: "Try it · Growing in character: the fruit of the Spirit" } },
+    { id: 'curious/73-jerusalem-council', reason: { zh: '背景 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Background · The Jerusalem council: must Gentiles keep the law first?" } },
   ],
 };
 
