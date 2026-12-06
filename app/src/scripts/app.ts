@@ -2733,7 +2733,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/165-how-god-reveals-himself', reason: { zh: '读深一点 · 神怎样让人认识他：受造之物、良心、圣经和基督', en: "Going deeper · How God makes himself known: creation, conscience, Scripture, and Christ" } },
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'new/66-evening-review', reason: { zh: '动手做 · 一天结束的时候：感恩、省察和交托', en: "Try it · At the end of the day: thanks, reflection, and rest" } },
-    { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
+    { id: 'deeper/335-psalm-145', reason: { zh: '接着读 · 读诗篇 145 篇：我的神我的王啊，我要尊崇你', en: "Next · Reading Psalm 145: I will exalt you, my God, the King" } },
   ],
   'deeper/215-romans-8': [
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
@@ -3691,6 +3691,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/41-samuel-and-saul', reason: { zh: '相关一课 · 撒母耳和扫罗：以色列要一个王', en: "Related lesson · Samuel and Saul: Israel asks for a king" } },
     { id: 'deeper/156-pontius-pilate', reason: { zh: '背景 · 本丢·彼拉多：审判耶稣的罗马巡抚', en: "Background · Pontius Pilate: the Roman governor who tried Jesus" } },
     { id: 'deeper/325-the-star-thread', reason: { zh: '接着读 · 星的主线：从“数算众星”到“明亮的晨星”', en: "Next · The star thread: from “count the stars” to “the Bright and Morning Star”" } },
+    { id: 'deeper/335-psalm-145', reason: { zh: '读深一点 · 读诗篇 145 篇：我的神我的王啊，我要尊崇你', en: "Going deeper · Reading Psalm 145: I will exalt you, my God, the King" } },
   ],
   'new/110-thanks-at-meals': [
     { id: 'new/40-praying-the-psalms', reason: { zh: '接着读 · 用诗篇祷告', en: "Next · Praying the Psalms" } },
@@ -3823,6 +3824,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/138-the-herods', reason: { zh: '接着读 · 新约里的几个希律', en: "Next · The Herods of the New Testament" } },
     { id: 'deeper/156-pontius-pilate', reason: { zh: '相关一课 · 本丢·彼拉多：审判耶稣的罗马巡抚', en: "Related lesson · Pontius Pilate: the Roman governor who tried Jesus" } },
     { id: 'curious/35-stephen-and-philip', reason: { zh: '相关一课 · 司提反和腓利：福音走出耶路撒冷', en: "Related lesson · Stephen and Philip: the gospel moves beyond Jerusalem" } },
+  ],
+  'deeper/335-psalm-145': [
+    { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
+    { id: 'deeper/208-psalm-103', reason: { zh: '相关一课 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Related lesson · Reading Psalm 103: praise Yahweh, my soul" } },
+    { id: 'new/110-thanks-at-meals', reason: { zh: '动手做 · 吃饭以前的感谢：一天三次想起神的供应', en: "Try it · Giving thanks before meals: remembering God's provision three times a day" } },
   ],
 };
 
