@@ -157,6 +157,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/07-are-all-religions-the-same': [
     { id: 'curious/06-who-is-jesus', reason: { zh: '相关一课 · 耶稣是谁', en: 'Related lesson · Who Jesus is' } },
     { id: 'seeking/12-grace', reason: { zh: '相关一课 · 恩典', en: 'Related lesson · Grace' } },
+    { id: 'seeking/70-reincarnation-and-karma', reason: { zh: '相关问题 · 轮回和因果报应：圣经怎样看？', en: "Related question · Reincarnation and karma: what does the Bible say?" } },
   ],
   'seeking/08-science-and-faith': [
     { id: 'seeking/03-does-god-exist', reason: { zh: '相关问题 · 有神吗', en: 'Related question · Does God exist?' } },
@@ -710,7 +711,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/14-forgiveness-resurrection-and-life-everlasting', reason: { zh: '读深一点 · 我信身体复活，我信永生', en: "Going deeper · The resurrection of the body and life everlasting" } },
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '相关问题 · 地狱和审判', en: "Related question · Hell and judgment" } },
     { id: 'seeking/54-body-and-soul', reason: { zh: '接着想 · 人有灵魂吗？圣经怎样讲身体、魂和灵', en: "Thinking further · Do we have a soul? What the Bible says about body, soul, and spirit" } },
-    { id: 'seeking/69-what-will-heaven-be-like', reason: { zh: '接着读 · 天堂是什么样子？永远在那里会不会很无聊？', en: "Next · What will heaven be like? Won't forever be boring?" } },
+    { id: 'seeking/70-reincarnation-and-karma', reason: { zh: '接着读 · 轮回和因果报应：圣经怎样看？', en: "Next · Reincarnation and karma: what does the Bible say?" } },
   ],
   'deeper/62-the-three-great-traditions': [
     { id: 'deeper/32-east-and-west', reason: { zh: '背景 · 1054 年的东西分裂', en: "Background · The East-West schism of 1054" } },
@@ -3842,6 +3843,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/77-making-amends', reason: { zh: '相关一课 · 我得罪了别人：认错、道歉和弥补', en: "Related lesson · When I have wronged someone: admitting it, apologising, and making amends" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
     { id: 'curious/88-apollos', reason: { zh: '背景 · 亚波罗：有口才、也肯受教的传道人', en: "Background · Apollos: an eloquent preacher who was willing to learn" } },
+  ],
+  'seeking/70-reincarnation-and-karma': [
+    { id: 'seeking/69-what-will-heaven-be-like', reason: { zh: '接着读 · 天堂是什么样子？永远在那里会不会很无聊？', en: "Next · What will heaven be like? Won't forever be boring?" } },
+    { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
+    { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
   ],
 };
 
