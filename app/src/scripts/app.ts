@@ -2815,7 +2815,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/233-colossians-1': [
     { id: 'deeper/85-guide-colossians-philemon', reason: { zh: '背景 · 逐卷导读：歌罗西书和腓利门书', en: "Background · Book guide: Colossians and Philemon" } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
-    { id: 'deeper/270-1-thessalonians-4', reason: { zh: '接着读 · 读帖撒罗尼迦前书 4 章：不要像没有指望的人一样忧伤', en: "Next · Reading 1 Thessalonians 4: do not grieve like those who have no hope" } },
+    { id: 'deeper/304-colossians-3', reason: { zh: '接着读 · 读歌罗西书 3 章：思念上面的事，脱去旧人，穿上新人', en: "Next · Reading Colossians 3: set your mind on things above; put off the old, put on the new" } },
   ],
   'deeper/234-micah-6': [
     { id: 'curious/64-amos-and-micah', reason: { zh: '背景 · 阿摩司和弥迦：神向你所要的是什么', en: "Background · Amos and Micah: what God requires of you" } },
@@ -3450,6 +3450,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
     { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
     { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
+  ],
+  'deeper/304-colossians-3': [
+    { id: 'deeper/270-1-thessalonians-4', reason: { zh: '接着读 · 读帖撒罗尼迦前书 4 章：不要像没有指望的人一样忧伤', en: "Next · Reading 1 Thessalonians 4: do not grieve like those who have no hope" } },
+    { id: 'deeper/103-the-image-thread', reason: { zh: '读深一点 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Going deeper · The image thread: from “in God's image” to “transformed into the same image”" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
+    { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
   ],
 };
 
