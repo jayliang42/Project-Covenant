@@ -3172,10 +3172,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/119-the-light-thread', reason: { zh: '读深一点 · 光的主线：从“要有光”到“不再有黑夜”', en: "Going deeper · The light thread: from “Let there be light” to “There will be no night”" } },
   ],
   'curious/118-wedding-at-cana': [
-    { id: 'curious/103-jairus-and-the-woman', reason: { zh: '接着读 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Next · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
     { id: 'deeper/244-weddings-in-the-bible', reason: { zh: '背景 · 圣经里的婚礼：许配、七日筵席和半夜迎接新郎', en: "Background · Weddings in the Bible: betrothal, seven-day feasts, and meeting the bridegroom at midnight" } },
     { id: 'deeper/172-the-vine-thread', reason: { zh: '读深一点 · 葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”', en: "Going deeper · The vine thread: from “the song of the vineyard” to “I am the true vine”" } },
     { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
+    { id: 'curious/124-cleansing-the-temple', reason: { zh: '接着读 · 耶稣洁净圣殿：不要将我父的殿当作买卖的地方', en: "Next · Jesus clears the temple: don't make my Father's house a marketplace" } },
   ],
   'curious/119-the-paralysed-man': [
     { id: 'curious/104-walking-on-the-water', reason: { zh: '接着读 · 耶稣在海面上走：彼得的一步和“主啊，救我！”', en: "Next · Jesus walks on the sea: Peter's step and “Lord, save me!”" } },
@@ -3206,6 +3206,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '读深一点 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Going deeper · Angels, the devil, and spiritual warfare: what the Bible says" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+  ],
+  'curious/124-cleansing-the-temple': [
+    { id: 'curious/103-jairus-and-the-woman', reason: { zh: '接着读 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Next · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
+    { id: 'deeper/251-the-temple-in-jesus-day', reason: { zh: '背景 · 耶稣时代的圣殿：外院、栏杆和所罗门的廊下', en: "Background · The temple in Jesus' day: the outer court, the barrier, and Solomon's porch" } },
+    { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus: from the entry to the empty tomb" } },
+    { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
   ],
 };
 
