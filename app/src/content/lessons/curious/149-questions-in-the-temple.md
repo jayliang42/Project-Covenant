@@ -1,0 +1,71 @@
+---
+title:
+  zh: "圣殿里的三个问题：凯撒的物、复活和第一要紧的诫命"
+  en: "Three questions in the temple: Caesar's coin, the resurrection, and the greatest commandment"
+summary:
+  zh: "耶稣受难前的那几天，在耶路撒冷的圣殿里，几群人轮流来问他问题：法利赛人和希律党的人问该不该纳税给凯撒；撒都该人用七兄弟娶一个妇人的故事来问复活；一个文士问哪一条诫命第一要紧。本课读马可福音 12 章的这几段对话，看耶稣怎样回答，也看这些回答对我们有什么意义。"
+  en: "In the days before his death, in the temple at Jerusalem, several groups came one after another to question Jesus: Pharisees and Herodians asked whether to pay taxes to Caesar; Sadducees asked about the resurrection with a story of seven brothers and one wife; a scribe asked which commandment is the greatest. This lesson reads these conversations in Mark 12, looking at how Jesus answered and what his answers mean for us."
+unit: jesus
+order: 49
+minutes: 7
+status: published
+review: checked
+art: weighing-evidence
+scripture:
+  - ref: 马可福音 12:16
+    refEn: Mark 12:16
+    text:
+      zh: "他们就拿了来。耶稣说：“这像和这号是谁的？”他们说：“是凯撒的。”"
+      en: "They brought it. He said to them, “Whose is this image and inscription?” They said to him, “Caesar’s.”"
+  - ref: 马可福音 12:29-31
+    refEn: Mark 12:29-31
+    text:
+      zh: "耶稣回答说：“第一要紧的就是说：‘以色列啊，你要听，主─我们神是独一的主。你要尽心、尽性、尽意、尽力爱主─你的神。’其次就是说：‘要爱人如己。’再没有比这两条诫命更大的了。”"
+      en: "Jesus answered, “The greatest is, ‘Hear, Israel, the Lord our God, the Lord is one: you shall love the Lord your God with all your heart, and with all your soul, and with all your mind, and with all your strength.’ This is the first commandment. The second is like this, ‘You shall love your neighbor as yourself.’ There is no other commandment greater than these.”"
+reflect:
+  - { zh: "钱币上有凯撒的像，人身上有神的形像。把“神的物”归给神，对你来说意味着什么？", en: "The coin bore Caesar's image; people bear God's image. What would it mean for you to give God what belongs to God?" }
+  - { zh: "耶稣把爱神和爱人放在一起。在你的生活里，哪一条比较难？", en: "Jesus put love for God and love for neighbor together. In your life, which is harder?" }
+check:
+  - q: { zh: "耶稣看了银钱以后问了什么？", en: "What did Jesus ask after looking at the coin?" }
+    options:
+      - { zh: "这像和这号是谁的？", en: "Whose is this image and inscription?" }
+      - { zh: "这钱值多少？", en: "How much is this worth?" }
+      - { zh: "这钱是谁铸的？", en: "Who minted this coin?" }
+    answer: 0
+    explain: { zh: "见马可福音 12:16。", en: "See Mark 12:16." }
+  - q: { zh: "耶稣对那个文士说了什么？", en: "What did Jesus say to the scribe?" }
+    options:
+      - { zh: "你离神的国不远了", en: "You are not far from God's Kingdom" }
+      - { zh: "你已经在神的国里了", en: "You are already in God's Kingdom" }
+      - { zh: "你离神的国很远", en: "You are far from God's Kingdom" }
+    answer: 0
+    explain: { zh: "见马可福音 12:34。", en: "See Mark 12:34." }
+---
+
+## 在圣殿里的那几天 | Those days in the temple
+
+耶稣进了耶路撒冷以后，每天在圣殿里教训人。祭司长、文士和长老想找机会捉拿他，就打发人来，“要就着他的话陷害他”（可 12:13）。“耶稣的最后一周：从进城到空坟墓”一课讲了这一周的经过。<br>
+After Jesus entered Jerusalem he taught in the temple each day. The chief priests, scribes, and elders looked for a chance to arrest him, and sent people “that they might trap him with words” (Mark 12:13). The lesson on the last week of Jesus tells the events of that week.
+
+## 凯撒的物和神的物 | Caesar's things and God's things
+
+几个法利赛人和希律党的人来问：“纳税给凯撒可以不可以？我们该纳不该纳？”（可 12:14-15）。这个问题像一个圈套：若说该纳，可能失去百姓的心；若说不该纳，就可能被交到巡抚那里（参路 20:20）。耶稣说：“拿一个银钱来给我看！”他们拿了来，耶稣问：“这像和这号是谁的？”他们说：“是凯撒的。”耶稣说：“凯撒的物当归给凯撒，神的物当归给神。”（可 12:15-17）。<br>
+Some Pharisees and Herodians came and asked, “Is it lawful to pay taxes to Caesar, or not? Shall we give, or shall we not give?” (Mark 12:14-15). The question was a trap: answering yes might lose the people's support, while answering no could get him handed over to the governor (see Luke 20:20). Jesus said, “Bring me a denarius, that I may see it.” When they brought it he asked, “Whose is this image and inscription?” They said, “Caesar’s.” Jesus said, “Render to Caesar the things that are Caesar’s, and to God the things that are God’s” (Mark 12:15-17).
+
+钱币上有凯撒的像。许多解经的人指出，人是照着神的形像造的（创 1:27），所以“神的物”包括我们自己整个人。耶稣的回答承认人在地上有当尽的本分，同时提醒人，最终的效忠属于神。<br>
+The coin bore Caesar's image. Many interpreters point out that people are made in God's image (Genesis 1:27), so “the things that are God's” include our whole selves. Jesus' answer acknowledges that people have duties on earth, while reminding them that their final allegiance belongs to God.
+
+## 复活的问题 | The question about the resurrection
+
+撒都该人“常说没有复活的事”（可 12:18）。他们讲了一个故事：七个兄弟先后娶了同一个妇人，都死了，没有孩子；复活的时候，她是谁的妻子？耶稣说：“你们所以错了，岂不是因为不明白圣经，不晓得神的大能吗？”（可 12:24）。复活以后的生命和现在不一样，“也不娶也不嫁，乃像天上的使者一样”（可 12:25）。耶稣又引用神在荆棘中对摩西说的话：“我是亚伯拉罕的神，以撒的神，雅各的神。”神是活人的神，那些先祖在神面前是活着的（可 12:26-27）。“法利赛人和撒都该人：福音书里的几群人”一课介绍了撒都该人。<br>
+The Sadducees “say that there is no resurrection” (Mark 12:18). They told a story: seven brothers married the same woman one after another, and all died without children; in the resurrection, whose wife would she be? Jesus said, “Isn’t this because you are mistaken, not knowing the Scriptures, nor the power of God?” (Mark 12:24). Life after the resurrection is different from life now; people “neither marry, nor are given in marriage, but are like angels in heaven” (Mark 12:25). Jesus also quoted God's words to Moses at the bush: “I am the God of Abraham, the God of Isaac, and the God of Jacob.” God is the God of the living, and the patriarchs are alive before him (Mark 12:26-27). The lesson on Pharisees and Sadducees introduces the Sadducees.
+
+## 第一要紧的诫命 | The greatest commandment
+
+有一个文士听见耶稣回答得好，就问：“诫命中哪是第一要紧的呢？”（可 12:28）。耶稣引用申命记 6 章和利未记 19 章回答：要尽心、尽性、尽意、尽力爱主你的神；其次是要爱人如己（可 12:29-31）。那文士同意，说这“就比一切燔祭和各样祭祀好的多”。耶稣说：“你离神的国不远了。”（可 12:33-34）。“读申命记 6 章：以色列啊，你要听”一课和“爱邻舍：关心身边有需要的人”一课讲了这两条诫命。<br>
+A scribe who heard Jesus answer well asked, “Which commandment is the greatest of all?” (Mark 12:28). Jesus answered from Deuteronomy 6 and Leviticus 19: love the Lord your God with all your heart, soul, mind, and strength; and second, love your neighbor as yourself (Mark 12:29-31). The scribe agreed that this “is more important than all whole burnt offerings and sacrifices.” Jesus said, “You are not far from God’s Kingdom” (Mark 12:33-34). The lessons on Deuteronomy 6 and on loving your neighbor discuss these two commandments.
+
+## 耶稣的问题 | Jesus' own question
+
+“从此以后，没有人敢再问他什么。”（可 12:34）。接着耶稣反问：经上称基督为“大卫的子孙”，可是大卫在诗篇 110 篇里称他为“主”，他怎么又是大卫的子孙呢（可 12:35-37）？这些人来考问耶稣，最后要面对的，是耶稣自己是谁的问题。““你们说我是谁？”彼得的认信和背起十字架”一课讲了这个问题。<br>
+“No one dared ask him any question after that” (Mark 12:34). Then Jesus asked his own question: Scripture calls the Christ the son of David, yet David in Psalm 110 calls him “Lord,” so how can he be David's son (Mark 12:35-37)? Those who came to test Jesus were finally left facing the question of who Jesus himself is. The lesson on Peter's confession takes up this question.

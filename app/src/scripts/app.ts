@@ -402,7 +402,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/20-the-last-week': [
     { id: 'new/23-mark-3-jerusalem', reason: { zh: '动手做 · 读马可福音 11–13 章', en: "Try it · Read Mark 11–13" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么', en: "Going deeper · What the cross accomplished" } },
-    { id: 'curious/141-gethsemane', reason: { zh: '接着读 · 客西马尼园：“愿你的意旨成全”', en: "Next · Gethsemane: “your desire be done”" } },
+    { id: 'curious/149-questions-in-the-temple', reason: { zh: '接着读 · 圣殿里的三个问题：凯撒的物、复活和第一要紧的诫命', en: "Next · Three questions in the temple: Caesar's coin, the resurrection, and the greatest commandment" } },
   ],
   'curious/21-david-and-the-psalms': [
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '读深一点 · 怎样读诗篇和智慧书', en: "Going deeper · Reading the Psalms and wisdom books" } },
@@ -2478,6 +2478,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
     { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '相关一课 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Related lesson · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
     { id: 'deeper/334-the-council', reason: { zh: '接着读 · 公会：审问耶稣和使徒的议会', en: "Next · The council: the assembly that questioned Jesus and the apostles" } },
+    { id: 'curious/149-questions-in-the-temple', reason: { zh: '相关一课 · 圣殿里的三个问题：凯撒的物、复活和第一要紧的诫命', en: "Related lesson · Three questions in the temple: Caesar's coin, the resurrection, and the greatest commandment" } },
   ],
   'new/86-pauls-prayers': [
     { id: 'new/69-praying-aloud', reason: { zh: '接着读 · 第一次在别人面前开口祷告', en: "Next · Praying aloud with others for the first time" } },
@@ -3875,6 +3876,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '接着读 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Next · Five loaves and two fish: what are these among so many?" } },
     { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
     { id: 'new/42-rest-and-sabbath', reason: { zh: '动手做 · 停下来：安息、休息和睡觉', en: "Try it · Stopping: Sabbath, rest, and sleep" } },
+  ],
+  'curious/149-questions-in-the-temple': [
+    { id: 'curious/141-gethsemane', reason: { zh: '接着读 · 客西马尼园：“愿你的意旨成全”', en: "Next · Gethsemane: “your desire be done”" } },
+    { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '背景 · 法利赛人和撒都该人：福音书里的几群人', en: "Background · Pharisees and Sadducees: groups we meet in the Gospels" } },
+    { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
   ],
 };
 
