@@ -2652,7 +2652,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/106-nathan-and-david', reason: { zh: '相关一课 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Related lesson · “You are the man!” Nathan, David, and Psalm 51" } },
     { id: 'deeper/147-confession-across-traditions', reason: { zh: '读深一点 · 认罪：各传统怎样做', en: "Going deeper · Confession: how the traditions practise it" } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
-    { id: 'deeper/212-psalm-22', reason: { zh: '接着读 · 读诗篇 22 篇：我的神，我的神！为什么离弃我？', en: "Next · Reading Psalm 22: my God, my God, why have you forsaken me?" } },
+    { id: 'deeper/250-psalm-51', reason: { zh: '接着读 · 读诗篇 51 篇：神啊，求你为我造清洁的心', en: "Next · Reading Psalm 51: create in me a clean heart, O God" } },
   ],
   'deeper/212-psalm-22': [
     { id: 'curious/12-why-the-cross', reason: { zh: '相关问题 · 耶稣为什么死在十字架上？', en: "Related question · Why did Jesus die on a cross?" } },
@@ -2890,6 +2890,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'deeper/169-sharing-the-load', reason: { zh: '相关一课 · 分担服事：叶忒罗给摩西的建议', en: "Related lesson · Sharing the load: Jethro's advice to Moses" } },
+  ],
+  'deeper/250-psalm-51': [
+    { id: 'deeper/212-psalm-22', reason: { zh: '接着读 · 读诗篇 22 篇：我的神，我的神！为什么离弃我？', en: "Next · Reading Psalm 22: my God, my God, why have you forsaken me?" } },
+    { id: 'curious/106-nathan-and-david', reason: { zh: '背景 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Background · “You are the man!” Nathan, David, and Psalm 51" } },
+    { id: 'deeper/147-confession-across-traditions', reason: { zh: '读深一点 · 认罪：各传统怎样做', en: "Going deeper · Confession: how the traditions practise it" } },
+    { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
   ],
 };
 

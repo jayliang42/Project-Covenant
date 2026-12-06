@@ -761,6 +761,10 @@
    "The blood shall be to you for a token on the houses where you are. When I see the blood, I will pass over you, and no plague will be on you to destroy you when I strike the land of Egypt.",
    "这血要在你们所住的房屋上作记号；我一见这血，就越过你们去。我击杀埃及地头生的时候，灾殃必不临到你们身上灭你们。」"
   ],
+  "Exodus 12:22": [
+   "You shall take a bunch of hyssop, and dip it in the blood that is in the basin, and strike the lintel and the two door posts with the blood that is in the basin. None of you shall go out of the door of his house until the morning.",
+   "拿一把牛膝草，蘸盆里的血，打在门楣上和左右的门框上。你们谁也不可出自己的房门，直到早晨。"
+  ],
   "Exodus 13:8": [
    "You shall tell your son in that day, saying, ‘It is because of that which Yahweh did for me when I came out of Egypt.’",
    "当那日，你要告诉你的儿子说：『这是因耶和华在我出埃及的时候为我所行的事。"
@@ -1028,6 +1032,10 @@
   "Leviticus 13:46": [
    "All the days in which the plague is in him he shall be unclean. He is unclean. He shall dwell alone. His dwelling shall be outside of the camp.",
    "灾病在他身上的日子，他便是不洁净；他既是不洁净，就要独居营外。」"
+  ],
+  "Leviticus 14:4": [
+   "then the priest shall command them to take for him who is to be cleansed two living clean birds, cedar wood, scarlet, and hyssop.",
+   "就要吩咐人为那求洁净的拿两只洁净的活鸟和香柏木、朱红色线，并牛膝草来。"
   ],
   "Leviticus 16:30": [
    "for on this day shall atonement be made for you, to cleanse you. You shall be clean from all your sins before Yahweh.",
@@ -3677,9 +3685,21 @@
    "For I know my transgressions. My sin is constantly before me.",
    "因为，我知道我的过犯；我的罪常在我面前。"
   ],
+  "Psalms 51:4": [
+   "Against you, and you only, I have sinned, and done that which is evil in your sight, so you may be proved right when you speak, and justified when you judge.",
+   "我向你犯罪，惟独得罪了你；在你眼前行了这恶，以致你责备我的时候显为公义，判断我的时候显为清正。"
+  ],
+  "Psalms 51:5": [
+   "Behold, I was born in iniquity. My mother conceived me in sin.",
+   "我是在罪孽里生的，在我母亲怀胎的时候就有了罪。"
+  ],
   "Psalms 51:6": [
    "Behold, you desire truth in the inward parts. You teach me wisdom in the inmost place.",
    "你所喜爱的是内里诚实；你在我隐密处，必使我得智慧。"
+  ],
+  "Psalms 51:7": [
+   "Purify me with hyssop, and I will be clean. Wash me, and I will be whiter than snow.",
+   "求你用牛膝草洁净我，我就干净；求你洗涤我，我就比雪更白。"
   ],
   "Psalms 51:10": [
    "Create in me a clean heart, O God. Renew a right spirit within me.",
@@ -3693,9 +3713,25 @@
    "Restore to me the joy of your salvation. Uphold me with a willing spirit.",
    "求你使我仍得救恩之乐，赐我乐意的灵扶持我，"
   ],
+  "Psalms 51:13": [
+   "Then I will teach transgressors your ways. Sinners will be converted to you.",
+   "我就把你的道指教有过犯的人，罪人必归顺你。"
+  ],
+  "Psalms 51:15": [
+   "Lord, open my lips. My mouth will declare your praise.",
+   "主啊，求你使我嘴唇张开，我的口便传扬赞美你的话！"
+  ],
+  "Psalms 51:16": [
+   "For you don’t delight in sacrifice, or else I would give it. You have no pleasure in burnt offering.",
+   "你本不喜爱祭物，若喜爱，我就献上；燔祭，你也不喜悦。"
+  ],
   "Psalms 51:17": [
    "The sacrifices of God are a broken spirit. O God, you will not despise a broken and contrite heart.",
    "神所要的祭就是忧伤的灵；神啊，忧伤痛悔的心，你必不轻看。"
+  ],
+  "Psalms 51:19": [
+   "Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.",
+   "那时，你必喜爱公义的祭和燔祭并全牲的燔祭；那时，人必将公牛献在你坛上。"
   ],
   "Psalms 55:12": [
    "For it was not an enemy who insulted me, then I could have endured it. Neither was it he who hated me who raised himself up against me, then I would have hidden myself from him.",
