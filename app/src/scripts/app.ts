@@ -1309,6 +1309,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/28-why-gather-every-week', reason: { zh: '背景 · 为什么每周聚会：主日崇拜里有什么', en: "Background · Why gather every week: what happens in Sunday worship" } },
     { id: 'deeper/49-pietism-and-the-awakenings', reason: { zh: '读深一点 · 敬虔运动和大觉醒：重生、小组和复兴', en: "Going deeper · Pietism and the Great Awakening: new birth, small groups, and revival" } },
     { id: 'deeper/195-music-in-the-bible', reason: { zh: '背景 · 圣经里的音乐：琴、鼓、号和歌唱', en: "Background · Music in the Bible: harps, tambourines, trumpets, and song" } },
+    { id: 'deeper/312-the-song-thread', reason: { zh: '读深一点 · 歌的主线：从“我要向耶和华歌唱”到“唱新歌”', en: "Going deeper · The song thread: from “I will sing to Yahweh” to “a new song”" } },
   ],
   'seeking/35-other-gospels': [
     { id: 'seeking/10-four-gospels', reason: { zh: '背景 · 为什么有四本福音书？它们说法不一样怎么办？', en: "Background · Why four Gospels, and what about the differences?" } },
@@ -3516,6 +3517,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/257-ezekiel-37', reason: { zh: '读深一点 · 读以西结书 37 章：这些骸骨能复活吗？', en: "Going deeper · Reading Ezekiel 37: can these bones live?" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
     { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
+    { id: 'deeper/312-the-song-thread', reason: { zh: '接着读 · 歌的主线：从“我要向耶和华歌唱”到“唱新歌”', en: "Next · The song thread: from “I will sing to Yahweh” to “a new song”" } },
   ],
   'deeper/310-prejudice-and-partiality': [
     { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
@@ -3553,6 +3555,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
     { id: 'deeper/208-psalm-103', reason: { zh: '读深一点 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Going deeper · Reading Psalm 103: praise Yahweh, my soul" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
+  ],
+  'deeper/312-the-song-thread': [
+    { id: 'new/46-singing-together', reason: { zh: '动手做 · 为什么唱诗：一起歌唱的信仰', en: "Try it · Why we sing: a faith that sings together" } },
+    { id: 'curious/91-miriam', reason: { zh: '相关一课 · 米利暗：河边的姊姊、海边的歌者', en: "Related lesson · Miriam: the sister by the river and the singer by the sea" } },
+    { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
   ],
 };
 
