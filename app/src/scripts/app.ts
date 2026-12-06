@@ -2636,7 +2636,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
-    { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
+    { id: 'deeper/282-psalm-16', reason: { zh: '接着读 · 读诗篇 16 篇：你必将生命的道路指示我', en: "Next · Reading Psalm 16: you will show me the path of life" } },
   ],
   'deeper/208-psalm-103': [
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
@@ -3152,6 +3152,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/149-songs-of-ascents', reason: { zh: '相关一课 · 上行之诗：诗篇 120–134 篇', en: "Related lesson · The Songs of Ascents: Psalms 120–134" } },
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread: God wants to live among his people" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+  ],
+  'deeper/282-psalm-16': [
+    { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
+    { id: 'deeper/180-the-inheritance-thread', reason: { zh: '读深一点 · 产业的主线：从应许之地到“存留在天上的基业”', en: "Going deeper · The inheritance thread: from the promised land to “an inheritance reserved in heaven”" } },
+    { id: 'curious/13-the-empty-tomb', reason: { zh: '相关一课 · 第三天的早晨：耶稣复活了', en: "Related lesson · The morning of the third day: Jesus is risen" } },
+    { id: 'deeper/187-how-the-nt-quotes-the-ot', reason: { zh: '读深一点 · 新约怎样引用旧约：应验、模式和鉴戒', en: "Going deeper · How the New Testament quotes the Old: fulfilment, pattern, and example" } },
   ],
 };
 
