@@ -2277,10 +2277,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
   ],
   'curious/91-miriam': [
-    { id: 'curious/74-wilderness-years', reason: { zh: '接着读 · 旷野四十年：十二个探子和铜蛇', en: "Next · Forty years in the wilderness: twelve spies and a bronze serpent" } },
     { id: 'curious/44-moses', reason: { zh: '背景 · 摩西：从尼罗河里的篮子到尼波山顶', en: "Background · Moses: from a basket on the Nile to the top of Mount Nebo" } },
     { id: 'new/46-singing-together', reason: { zh: '动手做 · 为什么唱诗：一起歌唱的信仰', en: "Try it · Why we sing: a faith that sings together" } },
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
+    { id: 'curious/143-the-golden-calf', reason: { zh: '接着读 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Next · The golden calf and Moses' prayer: a merciful and gracious God" } },
   ],
   'deeper/178-the-yoke-thread': [
     { id: 'deeper/160-the-rest-thread', reason: { zh: '相关一课 · 安息的主线：从第七日到神的子民的安息', en: "Related lesson · The rest thread: from the seventh day to the rest of God's people" } },
@@ -2656,6 +2656,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/201-the-dust-thread', reason: { zh: '读深一点 · 尘土的主线：从“你本是尘土”到“属天的形状”', en: "Going deeper · The dust thread: from “you are dust” to “the image of the heavenly”" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
     { id: 'deeper/209-psalm-90', reason: { zh: '接着读 · 读诗篇 90 篇：求你指教我们怎样数算自己的日子', en: "Next · Reading Psalm 90: teach us to count our days" } },
+    { id: 'curious/143-the-golden-calf', reason: { zh: '背景 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Background · The golden calf and Moses' prayer: a merciful and gracious God" } },
   ],
   'deeper/209-psalm-90': [
     { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
@@ -3546,6 +3547,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/04-what-history-can-show', reason: { zh: '接着读 · 历史能说明什么', en: "Next · What history can show" } },
     { id: 'seeking/08-science-and-faith', reason: { zh: '相关问题 · 科学和信仰一定有冲突吗？', en: "Related question · Must science and faith be in conflict?" } },
     { id: 'deeper/117-the-names-of-god', reason: { zh: '读深一点 · 神的名字：神、耶和华、全能者和阿爸父', en: "Going deeper · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
+  ],
+  'curious/143-the-golden-calf': [
+    { id: 'curious/74-wilderness-years', reason: { zh: '接着读 · 旷野四十年：十二个探子和铜蛇', en: "Next · Forty years in the wilderness: twelve spies and a bronze serpent" } },
+    { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
+    { id: 'deeper/208-psalm-103', reason: { zh: '读深一点 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Going deeper · Reading Psalm 103: praise Yahweh, my soul" } },
+    { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
   ],
 };
 

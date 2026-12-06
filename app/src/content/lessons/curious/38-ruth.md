@@ -6,7 +6,7 @@ summary:
   zh: "士师时代，一个伯利恒的家庭因为饥荒搬到摩押，三个男人都死在那里，只剩下婆婆拿俄米和两个摩押儿媳。路得跟着婆婆回到伯利恒，在田里拾麦穗，遇见了波阿斯，后来成了大卫王的曾祖母，名字也出现在耶稣的家谱里。本课读这个短短四章的故事。"
   en: "In the days of the judges, a family from Bethlehem moved to Moab because of a famine. The three men all died there, leaving the mother-in-law Naomi and two Moabite daughters-in-law. Ruth went back to Bethlehem with Naomi, gleaned in the fields, met Boaz, and became the great-grandmother of King David; her name also appears in the family tree of Jesus. This lesson reads the four short chapters of her story."
 unit: big-story
-order: 20
+order: 21
 minutes: 7
 status: published
 review: checked
