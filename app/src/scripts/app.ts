@@ -1075,6 +1075,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week: what happens in Sunday worship" } },
     { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '相关一课 · 法利赛人和撒都该人：福音书里的几群人', en: "Related lesson · Pharisees and Sadducees: groups we meet in the Gospels" } },
     { id: 'deeper/251-the-temple-in-jesus-day', reason: { zh: '接着读 · 耶稣时代的圣殿：外院、栏杆和所罗门的廊下', en: "Next · The temple in Jesus' day: the outer court, the barrier, and Solomon's porch" } },
+    { id: 'curious/142-cyprus-and-pisidian-antioch', reason: { zh: '相关一课 · 塞浦路斯和彼西底的安提阿：第一次出去传福音', en: "Related lesson · Cyprus and Pisidian Antioch: the first journey out" } },
   ],
   'deeper/111-the-wisdom-thread': [
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · Reading the Psalms and wisdom books" } },
@@ -1480,7 +1481,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
     { id: 'curious/102-pauls-co-workers', reason: { zh: '相关一课 · 保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马', en: "Related lesson · Paul's co-workers: Epaphroditus, Epaphras, Onesiphorus, Mark, and Demas" } },
-    { id: 'curious/116-lystra', reason: { zh: '接着读 · 路司得：被当作神，又被石头打', en: "Next · Lystra: hailed as gods, then stoned" } },
+    { id: 'curious/142-cyprus-and-pisidian-antioch', reason: { zh: '接着读 · 塞浦路斯和彼西底的安提阿：第一次出去传福音', en: "Next · Cyprus and Pisidian Antioch: the first journey out" } },
   ],
   'deeper/137-adoption': [
     { id: 'deeper/121-providence', reason: { zh: '接着读 · 神的护理：神怎样托住并引导万事', en: "Next · Providence: how God upholds and guides all things" } },
@@ -3519,6 +3520,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/138-sayings-from-the-cross', reason: { zh: '接着读 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Next · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
     { id: 'deeper/166-the-cup-thread', reason: { zh: '读深一点 · 杯的主线：从“福杯满溢”到“新约的杯”', en: "Going deeper · The cup thread: from “my cup runs over” to “the cup of the new covenant”" } },
     { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
+  ],
+  'curious/142-cyprus-and-pisidian-antioch': [
+    { id: 'curious/116-lystra', reason: { zh: '接着读 · 路司得：被当作神，又被石头打', en: "Next · Lystra: hailed as gods, then stoned" } },
+    { id: 'deeper/110-the-synagogue', reason: { zh: '背景 · 会堂：耶稣和保罗讲道的地方', en: "Background · The synagogue: where Jesus and Paul taught" } },
+    { id: 'curious/24-paul', reason: { zh: '相关一课 · 保罗：从逼迫教会的人到使徒', en: "Related lesson · Paul: from persecutor of the church to apostle" } },
   ],
 };
 
