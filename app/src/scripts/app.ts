@@ -191,6 +191,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/12-grace', reason: { zh: '背景 · 为什么得救靠恩典', en: 'Background · Why salvation is by grace' } },
     { id: 'curious/106-nathan-and-david', reason: { zh: '相关一课 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Related lesson · “You are the man!” Nathan, David, and Psalm 51" } },
     { id: 'new/96-when-guilt-lingers', reason: { zh: '接着读 · 已经认罪了，心里还是不安的时候', en: "Next · When guilt lingers after confession" } },
+    { id: 'new/106-when-plans-fail', reason: { zh: '相关一课 · 考试没考好、计划失败的时候', en: "Related lesson · When an exam goes badly or a plan falls through" } },
   ],
   'new/07-doubt-and-temptation': [
     { id: 'seeking/01-questions-are-welcome', reason: { zh: '相关一课 · 圣经欢迎人提问', en: 'Related lesson · The Bible welcomes questions' } },
@@ -2012,6 +2013,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/31-what-is-life-for', reason: { zh: '相关问题 · 人活着是为了什么？', en: "Related question · What is life for?" } },
     { id: 'new/53-phones-and-screens', reason: { zh: '相关一课 · 手机和网络：在屏幕前跟随耶稣', en: "Related lesson · Phones and the internet: following Jesus in front of a screen" } },
     { id: 'new/75-inside-and-outside', reason: { zh: '接着读 · 表里如一：人前和暗中一样', en: "Next · The same inside and out: in public and in secret" } },
+    { id: 'new/106-when-plans-fail', reason: { zh: '相关一课 · 考试没考好、计划失败的时候', en: "Related lesson · When an exam goes badly or a plan falls through" } },
   ],
   'curious/77-lazarus': [
     { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
@@ -2587,9 +2589,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/91-caregiving', reason: { zh: '接着读 · 照顾家人的时候：担当重担，也让别人帮你担', en: "Next · When you are caring for family: bearing burdens, and letting others help" } },
   ],
   'new/90-out-of-work': [
-    { id: 'new/70-using-time', reason: { zh: '接着读 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Next · Making the most of time: diligent, without being swallowed by busyness" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+    { id: 'new/106-when-plans-fail', reason: { zh: '接着读 · 考试没考好、计划失败的时候', en: "Next · When an exam goes badly or a plan falls through" } },
   ],
   'new/91-caregiving': [
     { id: 'new/47-hope', reason: { zh: '接着读 · 盼望：灵魂的锚', en: "Next · Hope: an anchor for the soul" } },
@@ -3532,6 +3534,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/215-romans-8', reason: { zh: '接着读 · 读罗马书 8 章：没有定罪，也没有隔绝', en: "Next · Reading Romans 8: no condemnation, and no separation" } },
     { id: 'seeking/62-grace-and-continuing-in-sin', reason: { zh: '相关问题 · 恩典既然白白赐下，那我可以继续犯罪吗？', en: "Related question · If grace is free, can I just keep on sinning?" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
+  ],
+  'new/106-when-plans-fail': [
+    { id: 'new/70-using-time', reason: { zh: '接着读 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Next · Making the most of time: diligent, without being swallowed by busyness" } },
+    { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+    { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
+    { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
   ],
 };
 

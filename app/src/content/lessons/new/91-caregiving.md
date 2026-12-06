@@ -6,7 +6,7 @@ summary:
   zh: "照顾生病、年老或有特殊需要的家人，是一份爱，也是一份很重的担子。路得对婆婆说：“你往哪里去，我也往那里去。”耶稣在十字架上，还把母亲托付给门徒照顾。可是叶忒罗也提醒摩西：“这事太重，你独自一人办理不了。”本课看圣经怎样肯定照顾家人的爱，也提醒照顾者要休息、求助，让别人一同担当。"
   en: "Caring for a family member who is ill, elderly, or has special needs is an act of love and also a heavy burden. Ruth told her mother-in-law, “where you go, I will go.” On the cross, Jesus entrusted his mother to a disciple's care. Yet Jethro warned Moses, “the thing is too heavy for you. You are not able to perform it yourself alone.” This lesson looks at how Scripture honours the love of caregiving, and reminds caregivers to rest, ask for help, and let others share the load."
 unit: living
-order: 15
+order: 16
 minutes: 6
 status: published
 review: checked

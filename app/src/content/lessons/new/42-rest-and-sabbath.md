@@ -6,7 +6,7 @@ summary:
   zh: "很多人一直很忙，休息的时候也觉得内疚。圣经从创造开始就讲到安息：神在第七日歇了工，又吩咐他的百姓每周停下来。本课读圣经怎样讲安息日、休息和睡觉，介绍基督徒对守安息日的几种看法，也想一想怎样在忙碌中有规律地停下来。"
   en: "Many people are always busy and feel guilty when they rest. Scripture speaks of rest from creation onward: God rested on the seventh day and told his people to stop every week. This lesson reads what the Bible says about the Sabbath, rest, and sleep, introduces several Christian views on keeping the Sabbath, and considers how to stop regularly in a busy life."
 unit: living
-order: 9
+order: 10
 minutes: 7
 status: published
 review: checked
