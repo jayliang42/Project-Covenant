@@ -1239,8 +1239,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'curious/41-samuel-and-saul': [
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
-    { id: 'curious/72-david-and-jonathan', reason: { zh: '接着读 · 大卫和约拿单：立约的友谊', en: "Next · David and Jonathan: a covenant friendship" } },
     { id: 'curious/105-eli', reason: { zh: '背景 · 以利：教导撒母耳听神声音的老祭司', en: "Background · Eli: the old priest who taught Samuel to listen" } },
+    { id: 'curious/137-jonathan-at-michmash', reason: { zh: '接着读 · 约拿单在密抹：耶和华使人得胜，不在乎人多人少', en: "Next · Jonathan at Michmash: Yahweh can save by many or by few" } },
   ],
   'curious/42-solomon': [
     { id: 'deeper/111-the-wisdom-thread', reason: { zh: '读深一点 · 智慧主线：从“敬畏耶和华”到“基督是神的智慧”', en: "Going deeper · The wisdom thread" } },
@@ -3376,6 +3376,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/111-paul-before-agrippa', reason: { zh: '接着读 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Next · Paul before King Agrippa: telling how he met Christ" } },
     { id: 'deeper/256-centurions', reason: { zh: '背景 · 百夫长：新约里的罗马军官', en: "Background · Centurions: Roman officers in the New Testament" } },
     { id: 'deeper/251-the-temple-in-jesus-day', reason: { zh: '背景 · 耶稣时代的圣殿：外院、栏杆和所罗门的廊下', en: "Background · The temple in Jesus' day: the outer court, the barrier, and Solomon's porch" } },
+  ],
+  'curious/137-jonathan-at-michmash': [
+    { id: 'curious/72-david-and-jonathan', reason: { zh: '接着读 · 大卫和约拿单：立约的友谊', en: "Next · David and Jonathan: a covenant friendship" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
   ],
 };
 
