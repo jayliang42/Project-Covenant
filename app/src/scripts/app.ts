@@ -2781,9 +2781,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
   ],
   'deeper/229-pascal': [
-    { id: 'deeper/136-bunyan', reason: { zh: '接着读 · 班扬和《天路历程》', en: "Next · John Bunyan and The Pilgrim's Progress" } },
     { id: 'seeking/08-science-and-faith', reason: { zh: '相关问题 · 科学和信仰一定有冲突吗？', en: "Related question · Must science and faith be in conflict?" } },
     { id: 'seeking/32-why-does-god-seem-hidden', reason: { zh: '相关问题 · 如果有神，为什么他好像藏起来了？', en: "Related question · If God exists, why does he seem hidden?" } },
+    { id: 'deeper/303-brother-lawrence', reason: { zh: '接着读 · 劳伦斯弟兄：在厨房里操练与神同在', en: "Next · Brother Lawrence: practising the presence of God in the kitchen" } },
   ],
   'deeper/230-ding-limei': [
     { id: 'deeper/199-dora-yu', reason: { zh: '接着读 · 余慈度：从医生到奋兴布道家', en: "Next · Dora Yu: from doctor to revival preacher" } },
@@ -3444,6 +3444,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
     { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
+  ],
+  'deeper/303-brother-lawrence': [
+    { id: 'deeper/136-bunyan', reason: { zh: '接着读 · 班扬和《天路历程》', en: "Next · John Bunyan and The Pilgrim's Progress" } },
+    { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
+    { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
+    { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
   ],
 };
 

@@ -6,7 +6,7 @@ summary:
   zh: "洛蒂·穆恩（Lottie Moon，1840–1912）是美国南方浸信会的女宣教士。她在美国受过很好的教育，1873 年来到山东登州，先在学校教书。1885 年，她独自搬到平度的乡间，学着当地人的样子生活，到各家去探访妇女、讲福音。她写回国的信，推动了一项为宣教的圣诞节奉献。本课讲她的故事。"
   en: "Lottie Moon (1840–1912) was a Southern Baptist woman missionary. Well educated in the United States, she came to Dengzhou in Shandong in 1873 and first taught in a school. In 1885 she moved alone to rural Pingdu, lived as local people did, and visited women in their homes to share the gospel. Her letters home helped inspire a Christmas offering for missions. This lesson tells her story."
 unit: church-history
-order: 44
+order: 45
 minutes: 7
 status: published
 review: checked
