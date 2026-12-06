@@ -1219,6 +1219,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/31-what-is-life-for', reason: { zh: '接着想 · 人活着是为了什么？', en: "Thinking further · What is life for?" } },
     { id: 'seeking/27-can-miracles-happen', reason: { zh: '相关问题 · 现代人还能相信神迹吗？', en: "Related question · Can a modern person believe in miracles?" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+    { id: 'seeking/63-does-god-care-about-small-things', reason: { zh: '接着读 · 神这么大，会在乎我生活里的小事吗？', en: "Next · God is so great. Does he care about the small things in my life?" } },
   ],
   'deeper/124-the-farming-year': [
     { id: 'curious/22-feasts-of-israel', reason: { zh: '相关一课 · 圣经里的节期：以色列人一年怎样过', en: "Related lesson · The feasts of the Bible: Israel's year" } },
@@ -3358,6 +3359,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
     { id: 'deeper/210-psalms-42-43', reason: { zh: '相关一课 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Related lesson · Reading Psalms 42–43: why are you in despair, my soul?" } },
     { id: 'curious/129-hannah', reason: { zh: '相关一课 · 哈拿：在耶和华面前倾心吐意', en: "Related lesson · Hannah: pouring out her soul before Yahweh" } },
+  ],
+  'seeking/63-does-god-care-about-small-things': [
+    { id: 'seeking/31-what-is-life-for', reason: { zh: '接着读 · 人活着是为了什么？', en: "Next · What is life for?" } },
+    { id: 'deeper/213-psalm-8', reason: { zh: '读深一点 · 读诗篇 8 篇：人算什么，你竟顾念他？', en: "Going deeper · Reading Psalm 8: what is man, that you think of him?" } },
+    { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
+    { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
   ],
 };
 

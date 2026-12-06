@@ -10,7 +10,7 @@ art: wanderer-home
 units:
   - id: big-questions
     title: { zh: 大问题, en: The big questions }
-    summary: { zh: 有没有神、神为什么好像藏起来、人活着为了什么、苦难、各宗教、科学、神迹、祷告、神为什么要人敬拜、神是男性吗、圣经里的“矛盾”、死后、人有没有灵魂和神的预知与人的自由, en: "Whether God exists, why God seems hidden, what life is for, suffering, the religions, science, miracles, prayer, why God wants worship, whether God is male, alleged contradictions in the Bible, life after death, whether we have a soul, and God's foreknowledge and human freedom" }
+    summary: { zh: 有没有神、神为什么好像藏起来、神会不会在乎小事、人活着为了什么、苦难、各宗教、科学、神迹、祷告、神为什么要人敬拜、神是男性吗、圣经里的“矛盾”、死后、人有没有灵魂和神的预知与人的自由, en: "Whether God exists, why God seems hidden, whether God cares about small things, what life is for, suffering, the religions, science, miracles, prayer, why God wants worship, whether God is male, alleged contradictions in the Bible, life after death, whether we have a soul, and God's foreknowledge and human freedom" }
   - id: hard-questions
     title: { zh: 最难接受的地方, en: The hardest parts }
     summary: { zh: 旧约里的战争、旧约和新约的神、圣经和奴隶制、旧约里的一夫多妻、动物献祭、亚伯拉罕献以撒、地狱、没有听过福音的人、神为什么拣选以色列、恶人为什么亨通、不得赦免的罪、教会的过错、信仰和自由、基督教是不是“洋教”、为什么有那么多宗派、信仰是不是心理安慰、不信神也能做好人吗、咒诅诗、神为什么等那么久才差耶稣来, en: "Wars in the Old Testament, the God of both Testaments, the Bible and slavery, polygamy in the Old Testament, animal sacrifice, Abraham and Isaac, hell, those who never heard the gospel, why God chose Israel, why the wicked prosper, the unforgivable sin, the church's wrongs, faith and freedom, whether Christianity is a Western religion, why so many denominations, whether faith is wishful thinking, whether people can be good without God, the imprecatory psalms, and why God waited to send Jesus" }
