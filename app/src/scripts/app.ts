@@ -366,6 +366,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/12-why-the-cross', reason: { zh: '相关一课 · 耶稣为什么死在十字架上', en: "Related lesson · Why Jesus died on the cross" } },
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 历史学家怎样看复活的证据', en: "Checking the evidence · How historians weigh the resurrection" } },
     { id: 'new/102-1-john-part-1', reason: { zh: '接着读 · 约翰一书（一）：在光明中行（1:1–2:27）', en: "Next · 1 John (1): Walking in the light (1:1–2:27)" } },
+    { id: 'new/111-john-part-1', reason: { zh: '相关一课 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Related lesson · John (1): The Word became flesh; come and see (chapters 1–4)" } },
   ],
   'curious/16-the-birth-of-jesus': [
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '读深一点 · 信经怎样讲耶稣', en: "Going deeper · What the creed says about Jesus" } },
@@ -475,6 +476,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '相关一课 · 耶稣的神迹', en: "Related lesson · The miracles of Jesus" } },
     { id: 'deeper/82-guide-1-john', reason: { zh: '接着读 · 逐卷导读：约翰一书', en: "Next · Book guide: 1 John" } },
+    { id: 'new/111-john-part-1', reason: { zh: '动手做 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Try it · John (1): The Word became flesh; come and see (chapters 1–4)" } },
   ],
   'deeper/27-guide-romans': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: "Going deeper · Justification and sanctification" } },
@@ -3618,6 +3620,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/108-1-peter-part-2': [
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
   ],
   'deeper/317-john-wesley': [
     { id: 'deeper/277-john-newton', reason: { zh: '接着读 · 约翰·牛顿：贩奴船长、牧师和《奇异恩典》', en: "Next · John Newton: slave-ship captain, pastor, and “Amazing Grace”" } },
@@ -3686,6 +3689,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/171-descended-to-the-dead', reason: { zh: '接着读 · “降在阴间”：使徒信经里一句有争议的话', en: "Next · “He descended to the dead”: a disputed line in the Apostles' Creed" } },
     { id: 'new/25-growing-in-character', reason: { zh: '动手做 · 品格的成长：圣灵所结的果子', en: "Try it · Growing in character: the fruit of the Spirit" } },
     { id: 'new/60-love', reason: { zh: '相关一课 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Related lesson · Love is patient: reading 1 Corinthians 13" } },
+  ],
+  'new/111-john-part-1': [
+    { id: 'deeper/254-john-1', reason: { zh: '读深一点 · 读约翰福音 1 章：太初有道，道成了肉身', en: "Going deeper · Reading John 1: in the beginning was the Word, and the Word became flesh" } },
+    { id: 'deeper/26-guide-john', reason: { zh: '背景 · 逐卷导读：约翰福音', en: "Background · Book guide: John" } },
+    { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
   ],
 };
 

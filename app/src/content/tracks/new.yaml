@@ -26,3 +26,6 @@ units:
   - id: letter
     title: { zh: 读完一封书信, en: Reading one letter through }
     summary: { zh: 用两课读完《约翰一书》，再用两课读完《雅各书》，最后用两课读完《彼得前书》, en: "1 John in two lessons, then James in two, then 1 Peter in two" }
+  - id: john
+    title: { zh: 读完《约翰福音》, en: Reading John's Gospel through }
+    summary: { zh: 一课一课读完《约翰福音》, en: "John's Gospel, lesson by lesson" }
