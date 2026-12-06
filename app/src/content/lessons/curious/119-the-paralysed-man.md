@@ -1,0 +1,80 @@
+---
+title:
+  zh: "从房顶缒下来的瘫子：朋友的信心和赦罪的权柄"
+  en: "The paralysed man let down through the roof: friends' faith and the authority to forgive"
+summary:
+  zh: "耶稣在迦百农的一所房子里讲道，人多得连门前都没有空地。四个人抬着一个瘫子来，进不去，就拆了房顶，把他缒下来。耶稣看见他们的信心，先对瘫子说：“小子，你的罪赦了。”文士心里议论：除了神以外，谁能赦罪呢？耶稣就叫瘫子起来走路，证明人子在地上有赦罪的权柄。本课读马可福音 2:1-12。"
+  en: "Jesus was teaching in a house in Capernaum, so crowded that there was no room even by the door. Four men carried a paralysed man to him and, unable to get in, opened the roof and let him down. Seeing their faith, Jesus first said to the man, “Son, your sins are forgiven you.” The scribes reasoned in their hearts that only God can forgive sins. Jesus then told the man to get up and walk, showing that the Son of Man has authority on earth to forgive sins. This lesson reads Mark 2:1-12."
+unit: jesus
+order: 13
+minutes: 6
+status: published
+review: checked
+art: open-hands
+scripture:
+  - ref: 马可福音 2:5
+    refEn: Mark 2:5
+    text:
+      zh: "耶稣见他们的信心，就对瘫子说：“小子，你的罪赦了。”"
+      en: "Jesus, seeing their faith, said to the paralytic, “Son, your sins are forgiven you.”"
+  - ref: 马可福音 2:12
+    refEn: Mark 2:12
+    text:
+      zh: "那人就起来，立刻拿着褥子，当众人面前出去了，以致众人都惊奇，归荣耀与神，说：“我们从来没有见过这样的事！”"
+      en: "He arose, and immediately took up the mat, and went out in front of them all; so that they were all amazed, and glorified God, saying, “We never saw anything like this!”"
+reflect:
+  - { zh: "你身边有没有一个人，需要你像那四个朋友一样，把他“抬”到耶稣面前？可以怎样为他祷告、帮助他？", en: "Is there someone near you whom, like the four friends, you could carry to Jesus? How could you pray for and help them?" }
+  - { zh: "耶稣先说“你的罪赦了”。你最需要的，是身体的帮助，还是罪的赦免？还是两者都需要？", en: "Jesus first said, “your sins are forgiven.” What do you most need: help for your body, forgiveness of sin, or both?" }
+check:
+  - q: { zh: "四个人进不去的时候，做了什么？", en: "What did the four men do when they could not get in?" }
+    options:
+      - { zh: "拆了房顶，把瘫子缒下来", en: "Opened the roof and let the man down" }
+      - { zh: "放弃回家了", en: "Gave up and went home" }
+      - { zh: "在门外等了好几天", en: "Waited outside for days" }
+    answer: 0
+    explain: { zh: "见马可福音 2:4。", en: "See Mark 2:4." }
+  - q: { zh: "文士为什么心里议论？", en: "Why did the scribes question in their hearts?" }
+    options:
+      - { zh: "因为他们认为只有神能赦罪", en: "Because they believed only God can forgive sins" }
+      - { zh: "因为房顶被拆坏了", en: "Because the roof was damaged" }
+      - { zh: "因为那天是安息日", en: "Because it was the Sabbath" }
+    answer: 0
+    explain: { zh: "见马可福音 2:6-7。", en: "See Mark 2:6-7." }
+---
+
+## 挤满人的房子 | A crowded house
+
+“过了些日子，耶稣又进了迦百农。人听见他在房子里，就有许多人聚集，甚至连门前都没有空地；耶稣就对他们讲道”（可 2:1-2）。<br>
+“When he entered again into Capernaum after some days, it was heard that he was in the house. Immediately many were gathered together, so that there was no more room, not even around the door; and he spoke the word to them” (Mark 2:1-2).
+
+## 四个朋友 | Four friends
+
+“有人带着一个瘫子来见耶稣，是用四个人抬来的；因为人多，不得近前，就把耶稣所在的房子，拆了房顶，既拆通了，就把瘫子连所躺卧的褥子都缒下来”（可 2:3-4）。当时的房顶多半是平的，可以上去；“圣经里的房子：房顶、楼房和院子”一课介绍了这个背景。<br>
+“Four people came, carrying a paralytic to him. When they could not come near to him for the crowd, they removed the roof where he was. When they had broken it up, they let down the mat that the paralytic was lying on” (Mark 2:3-4). Roofs at the time were generally flat and could be reached; the lesson on houses in the Bible explains the background.
+
+这四个朋友不肯放弃。瘫子自己走不到耶稣面前，他们就把他抬来。<br>
+These four friends would not give up. The man could not reach Jesus by himself, so they carried him.
+
+## “你的罪赦了” | “Your sins are forgiven”
+
+“耶稣见他们的信心，就对瘫子说”：“小子，你的罪赦了。”（可 2:5）。耶稣看见的是“他们的”信心，包括那几个抬他来的朋友。<br>
+“Jesus, seeing their faith, said to the paralytic,” “Son, your sins are forgiven you” (Mark 2:5). Jesus saw “their” faith, including the friends who carried him.
+
+大家可能以为耶稣会先医治他的身体，耶稣却先说他的罪赦了。这并不表示他瘫痪是因为犯了什么罪；耶稣是在处理人最深的需要。<br>
+People might have expected Jesus to heal his body first, but Jesus first declared his sins forgiven. This does not mean his paralysis was caused by a particular sin; Jesus was dealing with the deepest human need.
+
+## 谁能赦罪？ | Who can forgive sins?
+
+几个文士心里议论：“这个人为什么这样说呢？他说僭妄的话了。除了神以外，谁能赦罪呢？”（可 2:7）。他们说得对：只有神能赦罪。耶稣知道他们的心思，就问：“或对瘫子说‘你的罪赦了’，或说‘起来！拿你的褥子行走’；哪一样容易呢？”（可 2:9）。<br>
+Some scribes reasoned in their hearts, “Why does this man speak blasphemies like that? Who can forgive sins but God alone?” (Mark 2:7). They were right that only God can forgive sins. Knowing their thoughts, Jesus asked, “Which is easier, to tell the paralytic, ‘Your sins are forgiven;’ or to say, ‘Arise, and take up your bed, and walk?’” (Mark 2:9).
+
+说“你的罪赦了”，别人看不见；说“起来行走”，大家马上就能看见是真是假。耶稣说：“但要叫你们知道，人子在地上有赦罪的权柄。”就对瘫子说：“我吩咐你，起来！拿你的褥子回家去吧”（可 2:10-11）。<br>
+No one can see whether “your sins are forgiven” has come true; everyone can see at once whether “get up and walk” does. Jesus said, “But that you may know that the Son of Man has authority on earth to forgive sins,” and he said to the man, “I tell you, arise, take up your mat, and go to your house” (Mark 2:10-11).
+
+## “我们从来没有见过这样的事！” | “We never saw anything like this!”
+
+“那人就起来，立刻拿着褥子，当众人面前出去了，以致众人都惊奇，归荣耀与神，说”：“我们从来没有见过这样的事！”（可 2:12）。看得见的医治，证明了看不见的赦罪。<br>
+“He arose, and immediately took up the mat, and went out in front of them all; so that they were all amazed, and glorified God, saying,” “We never saw anything like this!” (Mark 2:12). The visible healing confirmed the invisible forgiveness.
+
+“耶稣的神迹：这些故事想说明什么？”一课讲耶稣的神迹，“圣经里的房子：房顶、楼房和院子”一课讲当时的房子，“为别人祷告”一课讲怎样把别人带到神面前。<br>
+The lesson on Jesus' miracles explains their purpose, the lesson on houses in the Bible describes homes of the time, and the lesson on praying for others explains how to bring others before God.

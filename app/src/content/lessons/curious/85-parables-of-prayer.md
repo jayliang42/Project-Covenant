@@ -6,7 +6,7 @@ summary:
   zh: "门徒求耶稣教他们祷告，耶稣除了教主祷文，还讲了几个比喻：半夜去敲朋友的门借饼；一个寡妇不停地去找不讲理的官；两个人上圣殿祷告，一个自夸，一个捶胸求怜悯。本课读路加福音 11 章和 18 章的这三个比喻，看耶稣怎样教人恒切、有信心、谦卑地祷告。"
   en: "When the disciples asked Jesus to teach them to pray, he gave them the Lord's Prayer and also told several parables: a man knocks on a friend's door at midnight to borrow bread; a widow keeps going to an unjust judge; two men go to the temple to pray, one boasting and one beating his breast for mercy. This lesson reads these three parables in Luke 11 and 18 and sees how Jesus taught people to pray persistently, in faith, and with humility."
 unit: jesus
-order: 29
+order: 30
 minutes: 7
 status: published
 review: checked
