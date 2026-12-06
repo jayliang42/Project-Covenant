@@ -2448,7 +2448,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/104-walking-on-the-water': [
     { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
-    { id: 'curious/123-the-man-among-the-tombs', reason: { zh: '接着读 · 住在坟茔里的人：将主为你所做的告诉他们', en: "Next · The man among the tombs: tell them what the Lord has done for you" } },
+    { id: 'curious/126-calming-the-storm', reason: { zh: '接着读 · 平静风和海：夫子，我们丧命，你不顾吗？', en: "Next · Jesus calms the storm: Teacher, don't you care that we are dying?" } },
   ],
   'seeking/54-body-and-soul': [
     { id: 'seeking/25-what-happens-after-death', reason: { zh: '背景 · 人死了以后会怎样？', en: "Background · What happens after we die?" } },
@@ -3228,6 +3228,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '接着读 · 近代宣教运动', en: "Next · The modern missionary movement" } },
     { id: 'deeper/255-robert-morrison', reason: { zh: '相关一课 · 马礼逊：翻译圣经、编字典，等候第一位信徒', en: "Related lesson · Robert Morrison: translating the Bible, compiling a dictionary, and waiting for the first believer" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
+  ],
+  'curious/126-calming-the-storm': [
+    { id: 'curious/123-the-man-among-the-tombs', reason: { zh: '接着读 · 住在坟茔里的人：将主为你所做的告诉他们', en: "Next · The man among the tombs: tell them what the Lord has done for you" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+    { id: 'new/97-complaining-and-lament', reason: { zh: '相关一课 · 想抱怨的时候：发怨言和向神倾诉有什么分别？', en: "Related lesson · When you want to complain: grumbling and pouring out your heart to God" } },
+    { id: 'new/21-mark-1-who-is-this', reason: { zh: '读深一点 · 马可福音（一）：这到底是谁？（1:1–8:26）', en: "Going deeper · Mark (1): Who then is this? (1:1–8:26)" } },
   ],
 };
 
