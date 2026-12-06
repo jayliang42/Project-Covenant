@@ -6,7 +6,7 @@ summary:
   zh: "保罗的教会大多在罗马帝国的城市里。本课介绍腓立比、哥林多、以弗所这几座城的特点，以及当时的社会处境怎样帮助我们读懂书信。"
   en: "Most of Paul's churches were in cities of the Roman Empire. This lesson introduces Philippi, Corinth, and Ephesus, and shows how the social setting of the time helps us understand the letters."
 unit: background
-order: 3
+order: 4
 minutes: 10
 status: published
 review: checked

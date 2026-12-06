@@ -6,7 +6,7 @@ summary:
   zh: "圣经里常说“上耶路撒冷”“下耶利哥”，耶稣在加利利海边教导，以色列人盼望“秋雨春雨”。这些说法都和这片土地的地形、气候有关。本课从西到东、从北到南走一遍圣经的土地，看地理怎样帮助我们读懂经文。"
   en: "The Bible often speaks of going “up to Jerusalem” and “down to Jericho”; Jesus taught by the Sea of Galilee; Israel longed for “the early rain and the latter rain.” These expressions all reflect the land's terrain and climate. This lesson walks through the land of the Bible from west to east and north to south, to see how geography helps us read the text."
 unit: background
-order: 6
+order: 7
 minutes: 8
 status: published
 review: checked

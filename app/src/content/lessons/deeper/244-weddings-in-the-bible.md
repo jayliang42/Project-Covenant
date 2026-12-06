@@ -6,7 +6,7 @@ summary:
   zh: "耶稣的第一个神迹发生在迦拿的婚宴上，他讲的好几个比喻也和婚礼有关：十个童女拿着灯迎接新郎，王为儿子摆设娶亲的筵席，没有穿礼服的客人。本课从经文本身的线索，看圣经时代的婚礼大概是什么样子：许配有约束力，筵席可以长达七日，新郎有陪伴的朋友，宾客要穿礼服。了解这些，能帮助我们更具体地读这些故事。"
   en: "Jesus' first sign took place at a wedding in Cana, and several of his parables involve weddings: ten virgins with lamps going out to meet the bridegroom, a king's wedding feast for his son, a guest without wedding clothes. Drawing on clues in the text itself, this lesson looks at what weddings were like in biblical times: betrothal was binding, feasts could last seven days, the bridegroom had friends attending him, and guests wore wedding clothes. Knowing this helps us read these stories more concretely."
 unit: background
-order: 18
+order: 19
 minutes: 6
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "彼得、安得烈、雅各和约翰原来都是加利利海边打鱼的人。福音书里有撒网、补网、整夜劳力却打不着鱼、两只船装满鱼几乎要沉，还有一百五十三条大鱼。1986 年，加利利海水位下降，人们在岸边泥里发现了一只大约两千年前的木船。本课介绍门徒打鱼的生活，以及知道这些背景以后读福音书会注意到什么。"
   en: "Peter, Andrew, James, and John all fished on the Sea of Galilee before they followed Jesus. The Gospels mention casting nets, mending nets, working all night and catching nothing, two boats so full of fish they began to sink, and one hundred fifty-three large fish. In 1986, when the lake's water level dropped, a wooden boat about two thousand years old was found in the mud along the shore. This lesson describes the disciples' fishing life and what this background helps us notice in the Gospels."
 unit: background
-order: 22
+order: 23
 minutes: 7
 status: published
 review: checked

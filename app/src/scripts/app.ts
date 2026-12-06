@@ -254,6 +254,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/04-what-history-can-show', reason: { zh: '相关一课 · 考古能说明什么', en: 'Related lesson · What archaeology can show' } },
     { id: 'curious/10-out-of-egypt', reason: { zh: '概览 · 出埃及和西奈之约', en: 'Overview · The exodus and the Sinai covenant' } },
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '相关一课 · 逐卷导读：以斯拉记和尼希米记', en: "Related lesson · Book guide: Ezra and Nehemiah" } },
+    { id: 'deeper/272-cyrus', reason: { zh: '接着读 · 波斯王塞鲁士：被掳的人得以回家', en: "Next · Cyrus king of Persia: the exiles go home" } },
   ],
   'deeper/12-pauls-cities': [
     { id: 'curious/14-the-church-begins', reason: { zh: '概览 · 教会是怎样开始的', en: 'Overview · How the church began' } },
@@ -3089,6 +3090,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
     { id: 'deeper/240-romans-12', reason: { zh: '相关一课 · 读罗马书 12 章：献上活祭，以善胜恶', en: "Related lesson · Reading Romans 12: a living sacrifice, and overcoming evil with good" } },
     { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '读深一点 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Going deeper · Angels, the devil, and spiritual warfare: what the Bible says" } },
+  ],
+  'deeper/272-cyrus': [
+    { id: 'deeper/03-second-temple-world', reason: { zh: '接着读 · 新约背后的第二圣殿与罗马世界', en: "Next · The Second Temple and Roman world behind the New Testament" } },
+    { id: 'curious/48-the-return', reason: { zh: '相关一课 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Related lesson · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
+    { id: 'deeper/24-guide-isaiah', reason: { zh: '相关一课 · 逐卷导读：以赛亚书', en: "Related lesson · Book guide: Isaiah" } },
+    { id: 'curious/109-two-kings-of-babylon', reason: { zh: '背景 · 巴比伦的两个王：尼布甲尼撒举目望天，伯沙撒看见墙上的字', en: "Background · Two kings of Babylon: Nebuchadnezzar looks up, Belshazzar sees the writing on the wall" } },
   ],
 };
 
