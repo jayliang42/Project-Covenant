@@ -2142,6 +2142,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/06-when-i-fail', reason: { zh: '背景 · 信主以后又犯错了，怎么办？', en: "Background · What if I fail after coming to faith?" } },
     { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '入门 · 浪子的比喻：一位父亲和两个儿子', en: "First look · The parable of the lost son: a father and two sons" } },
+    { id: 'new/118-receiving-criticism', reason: { zh: '相关一课 · 被批评的时候：受教的心，也不被话压垮', en: "Related lesson · When you are criticized: a teachable heart that is not crushed" } },
   ],
   'curious/82-balaam': [
     { id: 'curious/26-the-promised-land', reason: { zh: '接着读 · 进入应许之地：约书亚、士师和路得', en: "Next · Into the promised land: Joshua, the judges, and Ruth" } },
@@ -2302,6 +2303,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/45-early-believers', reason: { zh: '相关一课 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Related lesson · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '读深一点 · 逐卷导读：哥林多前书', en: "Going deeper · Book guide: 1 Corinthians" } },
     { id: 'new/64-humility', reason: { zh: '动手做 · 谦卑：看自己合乎中道', en: "Try it · Humility: thinking of yourself rightly" } },
+    { id: 'new/118-receiving-criticism', reason: { zh: '动手做 · 被批评的时候：受教的心，也不被话压垮', en: "Try it · When you are criticized: a teachable heart that is not crushed" } },
   ],
   'curious/89-jehoshaphat': [
     { id: 'curious/51-elisha-and-naaman', reason: { zh: '接着读 · 以利沙和乃缦：在约旦河里沐浴七回', en: "Next · Elisha and Naaman: washing seven times in the Jordan" } },
@@ -3835,6 +3837,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/266-romans-5', reason: { zh: '接着读 · 读罗马书 5 章：因信称义，就得与神相和', en: "Next · Reading Romans 5: justified by faith, we have peace with God" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
+  ],
+  'new/118-receiving-criticism': [
+    { id: 'new/77-making-amends', reason: { zh: '相关一课 · 我得罪了别人：认错、道歉和弥补', en: "Related lesson · When I have wronged someone: admitting it, apologising, and making amends" } },
+    { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+    { id: 'curious/88-apollos', reason: { zh: '背景 · 亚波罗：有口才、也肯受教的传道人', en: "Background · Apollos: an eloquent preacher who was willing to learn" } },
   ],
 };
 

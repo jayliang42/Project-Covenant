@@ -6,7 +6,7 @@ summary:
   zh: "圣经没有讲“约会”这件事；圣经里的婚姻常常由家庭安排，例如创世记 24 章以撒和利百加的婚事。可是圣经讲了很多相关的原则：婚姻是什么，信徒可以和谁结婚，怎样看外貌和内心，怎样保守身体，怎样尊重对方。本课用这些原则来看恋爱和找对象，也谈单身的价值和不健康的关系。"
   en: "The Bible says nothing about “dating”; marriages in Scripture were often arranged by families, as with Isaac and Rebekah in Genesis 24. Yet Scripture gives many relevant principles: what marriage is, whom believers may marry, how to weigh appearance and heart, how to honour the body, and how to respect the other person. This lesson applies these principles to dating and looking for a partner, and also discusses the value of singleness and unhealthy relationships."
 unit: living
-order: 35
+order: 36
 minutes: 7
 status: published
 review: checked

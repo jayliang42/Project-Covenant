@@ -6,7 +6,7 @@ summary:
   zh: "耶稣谈钱的次数很多，因为钱很容易占据人的心。本课看圣经怎样讲财物、知足和奉献，并介绍各教会对“十一奉献”的不同看法。"
   en: "Jesus spoke about money often, because money so easily takes hold of the heart. This lesson looks at what the Bible says about possessions, contentment, and giving, and describes how churches differ on the tithe."
 unit: living
-order: 4
+order: 5
 minutes: 8
 status: published
 review: checked

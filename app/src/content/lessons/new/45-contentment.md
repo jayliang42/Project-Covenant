@@ -6,7 +6,7 @@ summary:
   zh: "手机上每天都能看到别人的好成绩、好工作、好房子、好假期，很容易觉得自己不够。十诫最后一条说“不可贪恋”，保罗说他“无论在什么景况都可以知足，这是我已经学会了”。本课看圣经怎样讲比较和嫉妒，诗篇 73 篇的作者怎样走出来，以及知足怎样可以学会。"
   en: "Every day our phones show us other people's grades, jobs, homes, and holidays, and it is easy to feel we fall short. The last of the Ten Commandments says “You shall not covet,” and Paul says, “I have learned in whatever state I am, to be content in it.” This lesson looks at what the Bible says about comparison and envy, how the writer of Psalm 73 found his way out, and how contentment can be learned."
 unit: living
-order: 5
+order: 6
 minutes: 7
 status: published
 review: checked

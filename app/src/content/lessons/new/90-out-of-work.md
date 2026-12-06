@@ -6,7 +6,7 @@ summary:
   zh: "失去工作，或者长时间找不到工作，会带来经济压力，也会让人怀疑自己的价值。圣经里也有人经历缺乏和不确定：路得在别人的田里拾麦穗，保罗知道“或有余，或缺乏”。耶稣说：“不要为明天忧虑。”本课看圣经怎样帮助我们在没有工作的日子里倚靠神、照顾好自己，也实际地寻找出路。"
   en: "Losing a job, or searching a long time without finding one, brings financial pressure and can make us doubt our worth. People in Scripture also knew want and uncertainty: Ruth gleaned in another man's field, and Paul knew how “to abound and to be in need.” Jesus said, “don't be anxious for tomorrow.” This lesson looks at how Scripture helps us trust God in seasons without work, take care of ourselves, and look for a way forward in practical ways."
 unit: living
-order: 8
+order: 9
 minutes: 6
 status: published
 review: checked
