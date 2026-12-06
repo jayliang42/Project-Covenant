@@ -2624,7 +2624,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/205-psalm-46': [
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
-    { id: 'deeper/206-psalm-139', reason: { zh: '接着读 · 读诗篇 139 篇：你已经鉴察我，认识我', en: "Next · Reading Psalm 139: you have searched me, and you know me" } },
+    { id: 'deeper/281-psalm-84', reason: { zh: '接着读 · 读诗篇 84 篇：你的居所何等可爱', en: "Next · Reading Psalm 84: how lovely are your dwellings" } },
   ],
   'deeper/206-psalm-139': [
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
@@ -3146,6 +3146,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/149-songs-of-ascents', reason: { zh: '背景 · 上行之诗：诗篇 120–134 篇', en: "Background · The Songs of Ascents: Psalms 120–134" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
     { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
+  ],
+  'deeper/281-psalm-84': [
+    { id: 'deeper/206-psalm-139', reason: { zh: '接着读 · 读诗篇 139 篇：你已经鉴察我，认识我', en: "Next · Reading Psalm 139: you have searched me, and you know me" } },
+    { id: 'deeper/149-songs-of-ascents', reason: { zh: '相关一课 · 上行之诗：诗篇 120–134 篇', en: "Related lesson · The Songs of Ascents: Psalms 120–134" } },
+    { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread: God wants to live among his people" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
   ],
 };
 
