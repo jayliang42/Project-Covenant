@@ -2015,6 +2015,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/103-jairus-and-the-woman', reason: { zh: '相关一课 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Related lesson · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
     { id: 'new/89-growing-old', reason: { zh: '接着读 · 年老的时候：神说“我仍怀搋”', en: "Next · Growing old: God says, “I will carry you”" } },
     { id: 'new/91-caregiving', reason: { zh: '相关一课 · 照顾家人的时候：担当重担，也让别人帮你担', en: "Related lesson · When you are caring for family: bearing burdens, and letting others help" } },
+    { id: 'seeking/67-why-not-heal-everyone', reason: { zh: '相关问题 · 神既然能医治，为什么没有医好每一个人？', en: "Related question · If God can heal, why doesn't he heal everyone?" } },
   ],
   'curious/76-the-throne-and-the-lamb': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '接着读 · 故事的结局：新天新地', en: "Next · How the story ends: a new heaven and a new earth" } },
@@ -2632,6 +2633,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/56-why-jesus-came-when-he-did': [
     { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
+    { id: 'seeking/67-why-not-heal-everyone', reason: { zh: '接着读 · 神既然能医治，为什么没有医好每一个人？', en: "Next · If God can heal, why doesn't he heal everyone?" } },
   ],
   'deeper/203-church-money': [
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
@@ -3724,6 +3726,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
     { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
     { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
+  ],
+  'seeking/67-why-not-heal-everyone': [
+    { id: 'new/72-when-you-are-ill', reason: { zh: '动手做 · 生病的时候：祷告，也看医生', en: "Try it · When you are ill: pray, and see a doctor" } },
+    { id: 'deeper/283-2-corinthians-12', reason: { zh: '读深一点 · 读哥林多后书 12 章：我的恩典够你用的', en: "Going deeper · Reading 2 Corinthians 12: my grace is sufficient for you" } },
+    { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
   ],
 };
 
