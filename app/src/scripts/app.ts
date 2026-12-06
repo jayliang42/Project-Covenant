@@ -2970,6 +2970,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
     { id: 'curious/50-the-transfiguration', reason: { zh: '相关一课 · 登山变像：三个门徒看见的荣耀', en: "Related lesson · The transfiguration: the glory three disciples saw" } },
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the “millennium”: views of the end" } },
+    { id: 'deeper/259-the-remnant-thread', reason: { zh: '接着读 · 余民的主线：神总为自己留下一些人', en: "Next · The remnant thread: God always keeps some for himself" } },
+  ],
+  'deeper/259-the-remnant-thread': [
+    { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
+    { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
+    { id: 'seeking/60-why-did-god-choose-israel', reason: { zh: '相关问题 · 神为什么拣选以色列？这对别的民族公平吗？', en: "Related question · Why did God choose Israel? Is that fair to other peoples?" } },
+    { id: 'deeper/106-exile-and-homecoming', reason: { zh: '相关一课 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Related lesson · Exile and homecoming: from east of Eden to the new Jerusalem" } },
   ],
 };
 
