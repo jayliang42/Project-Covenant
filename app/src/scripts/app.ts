@@ -1577,6 +1577,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
     { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '相关一课 · 安息日和主日：基督徒怎样守第四条诫命', en: "Related lesson · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
     { id: 'deeper/310-prejudice-and-partiality', reason: { zh: '接着读 · 偏见和偏待人：在基督里合而为一', en: "Next · Prejudice and partiality: made one in Christ" } },
+    { id: 'deeper/316-animals-in-gods-world', reason: { zh: '相关一课 · 动物：圣经怎样看神所造的活物', en: "Related lesson · Animals: how the Bible sees the creatures God made" } },
   ],
   'new/55-loneliness': [
     { id: 'new/43-friendship', reason: { zh: '背景 · 朋友：圣经怎样讲友谊', en: "Background · Friends: what the Bible says about friendship" } },
@@ -3527,6 +3528,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
     { id: 'deeper/219-ephesians-2', reason: { zh: '读深一点 · 读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙', en: "Going deeper · Reading Ephesians 2: saved by grace through faith; the dividing wall broken down" } },
     { id: 'deeper/133-the-samaritans', reason: { zh: '背景 · 撒马利亚人：近邻和外人', en: "Background · The Samaritans: neighbours and outsiders" } },
+    { id: 'deeper/316-animals-in-gods-world', reason: { zh: '接着读 · 动物：圣经怎样看神所造的活物', en: "Next · Animals: how the Bible sees the creatures God made" } },
   ],
   'curious/141-gethsemane': [
     { id: 'curious/138-sayings-from-the-cross', reason: { zh: '接着读 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Next · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
@@ -3580,6 +3582,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/253-isaiah-6', reason: { zh: '读深一点 · 读以赛亚书 6 章：圣哉！圣哉！圣哉！我在这里，请差遣我', en: "Going deeper · Reading Isaiah 6: holy, holy, holy; here I am, send me" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'deeper/243-clean-and-unclean', reason: { zh: '背景 · 洁净和不洁净：耶稣摸了谁', en: "Background · Clean and unclean: whom Jesus touched" } },
+  ],
+  'deeper/316-animals-in-gods-world': [
+    { id: 'deeper/143-creation-and-stewardship', reason: { zh: '相关一课 · 受造的世界：管理、看守和顾惜', en: "Related lesson · The created world: rule, keeping, and care" } },
+    { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
   ],
 };
 
