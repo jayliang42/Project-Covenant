@@ -2170,11 +2170,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/61-must-i-go-to-church', reason: { zh: '接着想 · 信耶稣一定要去教会吗？我自己信不行吗？', en: "Thinking further · Do I have to go to church to follow Jesus? Can't I believe on my own?" } },
   ],
   'deeper/173-john-sung': [
-    { id: 'deeper/39-the-twentieth-century-church', reason: { zh: '接着读 · 20 世纪的教会：五旬节运动、合一运动和南方的增长', en: "Next · The church in the twentieth century: Pentecostalism, ecumenism, and growth in the South" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
     { id: 'deeper/49-pietism-and-the-awakenings', reason: { zh: '相关一课 · 敬虔运动和大觉醒：重生、小组和复兴', en: "Related lesson · Pietism and the Great Awakening: new birth, small groups, and revival" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
     { id: 'deeper/199-dora-yu', reason: { zh: '相关一课 · 余慈度：从医生到奋兴布道家', en: "Related lesson · Dora Yu: from doctor to revival preacher" } },
+    { id: 'deeper/271-eric-liddell', reason: { zh: '接着读 · 利德尔：奥运冠军回到中国教书', en: "Next · Eric Liddell: the Olympic champion who returned to China to teach" } },
   ],
   'deeper/174-the-fire-thread': [
     { id: 'deeper/119-the-light-thread', reason: { zh: '相关一课 · 光的主线：从“要有光”到“不再有黑夜”', en: "Related lesson · The light thread: from “Let there be light” to “There will be no night”" } },
@@ -3077,6 +3077,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
     { id: 'deeper/90-guide-thessalonians', reason: { zh: '背景 · 逐卷导读：帖撒罗尼迦前后书', en: "Background · Book guide: 1 and 2 Thessalonians" } },
+  ],
+  'deeper/271-eric-liddell': [
+    { id: 'deeper/39-the-twentieth-century-church', reason: { zh: '接着读 · 20 世纪的教会：五旬节运动、合一运动和南方的增长', en: "Next · The church in the twentieth century: Pentecostalism, ecumenism, and growth in the South" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+    { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
+    { id: 'deeper/264-hebrews-12', reason: { zh: '相关一课 · 读希伯来书 12 章：存心忍耐，仰望耶稣', en: "Related lesson · Reading Hebrews 12: running with perseverance, looking to Jesus" } },
   ],
 };
 
