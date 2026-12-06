@@ -152,6 +152,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/15-new-heaven-new-earth': [
     { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: 'Going deeper · How to read Revelation' } },
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 神与人同住', en: 'Going deeper · God living among people' } },
+    { id: 'seeking/69-what-will-heaven-be-like', reason: { zh: '相关问题 · 天堂是什么样子？永远在那里会不会很无聊？', en: "Related question · What will heaven be like? Won't forever be boring?" } },
   ],
   'seeking/07-are-all-religions-the-same': [
     { id: 'curious/06-who-is-jesus', reason: { zh: '相关一课 · 耶稣是谁', en: 'Related lesson · Who Jesus is' } },
@@ -708,6 +709,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/14-forgiveness-resurrection-and-life-everlasting', reason: { zh: '读深一点 · 我信身体复活，我信永生', en: "Going deeper · The resurrection of the body and life everlasting" } },
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '相关问题 · 地狱和审判', en: "Related question · Hell and judgment" } },
     { id: 'seeking/54-body-and-soul', reason: { zh: '接着想 · 人有灵魂吗？圣经怎样讲身体、魂和灵', en: "Thinking further · Do we have a soul? What the Bible says about body, soul, and spirit" } },
+    { id: 'seeking/69-what-will-heaven-be-like', reason: { zh: '接着读 · 天堂是什么样子？永远在那里会不会很无聊？', en: "Next · What will heaven be like? Won't forever be boring?" } },
   ],
   'deeper/62-the-three-great-traditions': [
     { id: 'deeper/32-east-and-west', reason: { zh: '背景 · 1054 年的东西分裂', en: "Background · The East-West schism of 1054" } },
@@ -3809,6 +3811,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/267-genesis-3', reason: { zh: '接着读 · 读创世记 3 章：蛇、果子和“你在哪里？”', en: "Next · Reading Genesis 3: the serpent, the fruit, and “Where are you?”" } },
     { id: 'seeking/08-science-and-faith', reason: { zh: '相关问题 · 科学和信仰一定有冲突吗？', en: "Related question · Must science and faith be in conflict?" } },
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '读深一点 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Going deeper · Creation and new creation: from Eden to the New Jerusalem" } },
+  ],
+  'seeking/69-what-will-heaven-be-like': [
+    { id: 'seeking/54-body-and-soul', reason: { zh: '接着读 · 人有灵魂吗？圣经怎样讲身体、魂和灵', en: "Next · Do we have a soul? What the Bible says about body, soul, and spirit" } },
+    { id: 'curious/15-new-heaven-new-earth', reason: { zh: '相关一课 · 故事的结局：新天新地', en: "Related lesson · How the story ends: a new heaven and a new earth" } },
+    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
   ],
 };
 
