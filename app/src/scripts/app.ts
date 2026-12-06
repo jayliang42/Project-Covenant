@@ -1807,6 +1807,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
     { id: 'curious/71-philippi', reason: { zh: '接着读 · 腓立比：一个城里的三个人', en: "Next · Philippi: three people in one city" } },
+    { id: 'deeper/318-raising-new-leaders', reason: { zh: '动手做 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Try it · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
   ],
   'deeper/155-reading-in-context': [
     { id: 'new/01-reading-every-day', reason: { zh: '入门 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "First look · How to read a little every day (observe, interpret, apply)" } },
@@ -2138,6 +2139,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'curious/44-moses', reason: { zh: '入门 · 摩西：从尼罗河里的篮子到尼波山顶', en: "First look · Moses: from a basket on the Nile to the top of Mount Nebo" } },
     { id: 'deeper/249-when-leaders-are-tired', reason: { zh: '接着读 · 带领的人也会累：休息、界限和求助', en: "Next · Leaders get tired too: rest, limits, and asking for help" } },
+    { id: 'deeper/318-raising-new-leaders', reason: { zh: '相关一课 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Related lesson · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
   ],
   'deeper/170-borrowing-and-lending': [
     { id: 'new/17-money-and-giving', reason: { zh: '入门 · 金钱和奉献', en: "First look · Money and giving" } },
@@ -2619,6 +2621,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
     { id: 'deeper/142-honesty-in-work-and-business', reason: { zh: '相关一课 · 工作和生意中的诚实：公道的天平', en: "Related lesson · Honesty in work and business: just balances" } },
     { id: 'curious/108-joash', reason: { zh: '背景 · 约阿施：在圣殿里长大的王', en: "Background · Joash: the king who grew up in the temple" } },
+    { id: 'deeper/318-raising-new-leaders', reason: { zh: '接着读 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Next · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
   ],
   'deeper/204-the-door-thread': [
     { id: 'deeper/196-the-city-gate', reason: { zh: '背景 · 城门：审判、买卖和聚会的地方', en: "Background · The city gate: a place of justice, trade, and gathering" } },
@@ -3610,6 +3613,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/62-grace-and-continuing-in-sin', reason: { zh: '接着读 · 恩典既然白白赐下，那我可以继续犯罪吗？', en: "Next · If grace is free, can I just keep on sinning?" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
     { id: 'curious/12-why-the-cross', reason: { zh: '相关一课 · 耶稣为什么死在十字架上？', en: "Related lesson · Why did Jesus die on a cross?" } },
+  ],
+  'deeper/318-raising-new-leaders': [
+    { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '相关一课 · 陪伴一位初信的人：一对一的门徒训练', en: "Related lesson · Walking with a new believer: one-to-one discipleship" } },
+    { id: 'deeper/169-sharing-the-load', reason: { zh: '相关一课 · 分担服事：叶忒罗给摩西的建议', en: "Related lesson · Sharing the load: Jethro's advice to Moses" } },
+    { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
   ],
 };
 
