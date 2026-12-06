@@ -2323,10 +2323,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '相关一课 · 近代宣教运动：福音怎样传到世界各地', en: "Related lesson · The modern missionary movement: how the gospel reached the world" } },
   ],
   'curious/95-peter-and-cornelius': [
-    { id: 'curious/24-paul', reason: { zh: '接着读 · 保罗：从逼迫教会的人到使徒', en: "Next · Paul: from persecutor of the church to apostle" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '读深一点 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Going deeper · The Jerusalem council: must Gentiles keep the law first?" } },
     { id: 'seeking/50-praying-before-believing', reason: { zh: '相关问题 · 还没信，可以祷告吗？', en: "Related question · Can I pray before I believe?" } },
     { id: 'curious/94-outsiders-faith', reason: { zh: '相关一课 · 两个外族人的信心：百夫长和迦南妇人', en: "Related lesson · The faith of two outsiders: the centurion and the Canaanite woman" } },
+    { id: 'curious/115-peter-freed-from-prison', reason: { zh: '接着读 · 彼得出监：教会为他切切地祷告', en: "Next · Peter freed from prison: the church prayed earnestly for him" } },
   ],
   'curious/96-two-rich-men': [
     { id: 'curious/83-matthew-25', reason: { zh: '接着读 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Next · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
@@ -3021,6 +3021,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'deeper/258-the-cloud-thread', reason: { zh: '相关一课 · 云的主线：从云柱到驾云降临', en: "Related lesson · The cloud thread: from the pillar of cloud to coming with the clouds" } },
+  ],
+  'curious/115-peter-freed-from-prison': [
+    { id: 'curious/24-paul', reason: { zh: '接着读 · 保罗：从逼迫教会的人到使徒', en: "Next · Paul: from persecutor of the church to apostle" } },
+    { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
+    { id: 'deeper/138-the-herods', reason: { zh: '背景 · 新约里的几个希律', en: "Background · The Herods of the New Testament" } },
+    { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
   ],
 };
 
