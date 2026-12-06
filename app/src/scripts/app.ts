@@ -49,10 +49,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 在困惑和眼泪中怎样祷告', en: 'Try it · Praying in confusion and tears' } },
   ],
   'seeking/03-does-god-exist': [
-    { id: 'seeking/04-what-history-can-show', reason: { zh: '接着读 · 历史能说明什么', en: 'Next · What history can show' } },
     { id: 'new/03-i-believe-in-god-the-father', reason: { zh: '相关一课 · 圣经所说的神是怎样的一位', en: 'Related lesson · Who is the God the Bible speaks of?' } },
     { id: 'seeking/31-what-is-life-for', reason: { zh: '接着想 · 人活着是为了什么？', en: "Thinking further · What is life for?" } },
     { id: 'seeking/32-why-does-god-seem-hidden', reason: { zh: '接着想 · 如果有神，为什么他好像藏起来了？', en: "Thinking further · If God exists, why does he seem hidden?" } },
+    { id: 'seeking/65-who-made-god', reason: { zh: '接着读 · 如果万物都是神造的，那神是谁造的？', en: "Next · If God made everything, who made God?" } },
   ],
   'seeking/04-what-history-can-show': [
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 第二圣殿时期和罗马帝国', en: 'Background · The Second Temple period and the Roman Empire' } },
@@ -158,6 +158,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/03-does-god-exist', reason: { zh: '相关问题 · 有神吗', en: 'Related question · Does God exist?' } },
     { id: 'curious/05-creation-and-fall', reason: { zh: '背景 · 创造和堕落', en: 'Background · Creation and fall' } },
     { id: 'seeking/27-can-miracles-happen', reason: { zh: '接着想 · 现代人还能相信神迹吗？', en: "Thinking further · Can a modern person believe in miracles?" } },
+    { id: 'seeking/65-who-made-god', reason: { zh: '相关问题 · 如果万物都是神造的，那神是谁造的？', en: "Related question · If God made everything, who made God?" } },
   ],
   'seeking/09-did-jesus-rise': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '概览 · 福音书怎样记述复活', en: 'Overview · How the Gospels tell of the resurrection' } },
@@ -3540,6 +3541,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
+  ],
+  'seeking/65-who-made-god': [
+    { id: 'seeking/04-what-history-can-show', reason: { zh: '接着读 · 历史能说明什么', en: "Next · What history can show" } },
+    { id: 'seeking/08-science-and-faith', reason: { zh: '相关问题 · 科学和信仰一定有冲突吗？', en: "Related question · Must science and faith be in conflict?" } },
+    { id: 'deeper/117-the-names-of-god', reason: { zh: '读深一点 · 神的名字：神、耶和华、全能者和阿爸父', en: "Going deeper · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
   ],
 };
 

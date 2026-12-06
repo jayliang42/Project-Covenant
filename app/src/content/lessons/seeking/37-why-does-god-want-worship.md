@@ -6,7 +6,7 @@ summary:
   zh: "有人觉得，一个要求别人不停赞美自己的神，听起来很自我。这是一个合理的疑问。本课看圣经怎样回答：神并不缺少什么，敬拜对人有益处；人总会把心交给某样东西；耶稣自己来服事人；圣经里的敬拜也包括公义和怜悯。"
   en: "Some feel that a God who demands constant praise sounds self-centred. It is a fair question. This lesson looks at how the Bible answers it: God lacks nothing, and worship does people good; everyone gives their heart to something; Jesus himself came to serve; and worship in Scripture includes justice and mercy."
 unit: big-questions
-order: 11
+order: 12
 minutes: 6
 status: published
 review: checked

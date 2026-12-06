@@ -6,7 +6,7 @@ summary:
   zh: "宇宙这么大，人这么小，神会注意到一个普通人的担心、眼泪和日常小事吗？诗人也问过：“人算什么，你竟顾念他？”耶稣说，一个麻雀掉在地上，父都知道；连人的头发都被数过了。本课看圣经怎样回答这个问题，也看“神在乎”和“事事顺利”有什么不同。"
   en: "The universe is so vast and a person so small. Does God notice one ordinary person's worries, tears, and daily concerns? The psalmist asked too: “what is man, that you think of him?” Jesus said that not one sparrow falls to the ground apart from the Father, and that even the hairs of our heads are numbered. This lesson looks at how the Bible answers this question, and at how God's care differs from everything going smoothly."
 unit: big-questions
-order: 4
+order: 5
 minutes: 6
 status: published
 review: checked

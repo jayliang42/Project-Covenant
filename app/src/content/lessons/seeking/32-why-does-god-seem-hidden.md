@@ -6,7 +6,7 @@ summary:
   zh: "很多人说：如果神存在，为什么不清楚地显明自己，让每个人都能相信？哲学家把这叫作“神的隐藏”问题。圣经并没有回避它：先知说“你实在是自隐的神”，诗人问“为什么离弃我”。本课介绍这个问题的哲学讨论，看圣经怎样说神显明自己，也看信徒在感到神沉默的时候可以怎样做。"
   en: "Many people ask: if God exists, why doesn't he show himself clearly so that everyone can believe? Philosophers call this the problem of divine hiddenness. The Bible does not avoid it: a prophet says “you are a God who has hidden yourself,” and a psalmist asks “why have you forsaken me?” This lesson introduces the philosophical discussion, looks at how Scripture says God has made himself known, and considers what believers can do when God seems silent."
 unit: big-questions
-order: 3
+order: 4
 minutes: 8
 status: published
 review: checked
