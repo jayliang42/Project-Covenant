@@ -543,7 +543,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/37-reading-narrative-and-law': [
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '相关一课 · 怎样在旧约里读出基督', en: "Related lesson · Reading Christ in the Old Testament" } },
-    { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
+    { id: 'deeper/267-genesis-3', reason: { zh: '接着读 · 读创世记 3 章：蛇、果子和“你在哪里？”', en: "Next · Reading Genesis 3: the serpent, the fruit, and “Where are you?”" } },
   ],
   'deeper/38-reading-the-gospels': [
     { id: 'deeper/25-guide-mark', reason: { zh: '动手做 · 用这些方法读马可福音', en: "Try it · Use these methods on Mark" } },
@@ -3053,6 +3053,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/27-guide-romans', reason: { zh: '背景 · 逐卷导读：罗马书', en: "Background · Book guide: Romans" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '读深一点 · 人是什么：神的形象、堕落和原罪', en: "Going deeper · What is a human being? God's image, the fall, and original sin" } },
+  ],
+  'deeper/267-genesis-3': [
+    { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
+    { id: 'curious/05-creation-and-fall', reason: { zh: '入门 · 世界为什么又美又痛', en: "First look · Why the world is both beautiful and broken" } },
+    { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '读深一点 · 人是什么：神的形象、堕落和原罪', en: "Going deeper · What is a human being? God's image, the fall, and original sin" } },
+    { id: 'deeper/154-the-garment-thread', reason: { zh: '相关一课 · 衣服的主线：从无花果树叶到洁白的细麻衣', en: "Related lesson · The garment thread: from fig leaves to fine white linen" } },
   ],
 };
 
