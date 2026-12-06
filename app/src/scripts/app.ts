@@ -3108,10 +3108,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/287-the-heart-thread', reason: { zh: '接着读 · 心的主线：从“石心”到“写在心上”', en: "Next · The heart thread: from “the stony heart” to “written in their heart”" } },
   ],
   'deeper/274-matthew-6': [
-    { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '背景 · 登山宝训：一段一段读马太福音 5–7 章', en: "Background · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
     { id: 'new/75-inside-and-outside', reason: { zh: '相关一课 · 表里如一：人前和暗中一样', en: "Related lesson · The same inside and out: in public and in secret" } },
+    { id: 'deeper/298-matthew-11', reason: { zh: '接着读 · 读马太福音 11 章：那将要来的是你吗？凡劳苦担重担的人可以到我这里来', en: "Next · Reading Matthew 11: are you the one who comes? Come to me, all who labour" } },
   ],
   'deeper/275-ecclesiastes-3': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
@@ -3385,6 +3385,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/237-isaiah-55', reason: { zh: '接着读 · 读以赛亚书 55 章：你们一切干渴的都当就近水来', en: "Next · Reading Isaiah 55: come, everyone who thirsts" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+  ],
+  'deeper/298-matthew-11': [
+    { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
+    { id: 'curious/37-john-the-baptist', reason: { zh: '背景 · 施洗约翰：为耶稣预备道路的人', en: "Background · John the Baptist: the one who prepared the way for Jesus" } },
+    { id: 'deeper/178-the-yoke-thread', reason: { zh: '读深一点 · 轭的主线：从“折断你们所负的轭”到“我的轭是容易的”', en: "Going deeper · The yoke thread: from “I have broken the bars of your yoke” to “my yoke is easy”" } },
+    { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
   ],
 };
 
