@@ -3166,10 +3166,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
   ],
   'deeper/284-psalm-27': [
-    { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
     { id: 'deeper/119-the-light-thread', reason: { zh: '读深一点 · 光的主线：从“要有光”到“不再有黑夜”', en: "Going deeper · The light thread: from “Let there be light” to “There will be no night”" } },
+    { id: 'deeper/285-psalm-91', reason: { zh: '接着读 · 读诗篇 91 篇：住在至高者隐密处的', en: "Next · Reading Psalm 91: he who dwells in the secret place of the Most High" } },
   ],
   'curious/118-wedding-at-cana': [
     { id: 'deeper/244-weddings-in-the-bible', reason: { zh: '背景 · 圣经里的婚礼：许配、七日筵席和半夜迎接新郎', en: "Background · Weddings in the Bible: betrothal, seven-day feasts, and meeting the bridegroom at midnight" } },
@@ -3217,6 +3217,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/104-walking-on-the-water', reason: { zh: '接着读 · 耶稣在海面上走：彼得的一步和“主啊，救我！”', en: "Next · Jesus walks on the sea: Peter's step and “Lord, save me!”" } },
     { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
     { id: 'deeper/118-the-bread-thread', reason: { zh: '读深一点 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Going deeper · The bread thread: from manna in the wilderness to “the bread of life”" } },
+  ],
+  'deeper/285-psalm-91': [
+    { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
+    { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '相关一课 · 旷野四十天：耶稣受试探', en: "Related lesson · Forty days in the wilderness: the temptation of Jesus" } },
+    { id: 'deeper/205-psalm-46', reason: { zh: '相关一课 · 读诗篇 46 篇：神是我们的避难所', en: "Related lesson · Reading Psalm 46: God is our refuge" } },
+    { id: 'deeper/215-romans-8', reason: { zh: '读深一点 · 读罗马书 8 章：没有定罪，也没有隔绝', en: "Going deeper · Reading Romans 8: no condemnation, and no separation" } },
   ],
 };
 

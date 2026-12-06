@@ -6,7 +6,7 @@ summary:
   zh: "尼希米在波斯王宫里作酒政，听说耶路撒冷的城墙仍然拆毁、城门被火焚烧，就坐下哭泣，禁食祷告了好些日子。后来王问他为什么面带愁容，他在开口之前“默祷天上的神”，然后请求回去重建。回到耶路撒冷以后，他先察看城墙，再召集百姓：“我们起来建造吧！”本课读尼希米记 1–2 章。"
   en: "Nehemiah served as cupbearer in the Persian court. When he heard that Jerusalem's wall was still broken down and its gates burned, he sat down and wept, and fasted and prayed for days. Later, when the king asked why he looked sad, he “prayed to the God of heaven” before answering, then asked to be sent back to rebuild. In Jerusalem he first inspected the wall, then rallied the people: “Let's rise up and build.” This lesson reads Nehemiah 1–2."
 unit: reading-books
-order: 35
+order: 36
 minutes: 6
 status: published
 review: checked
