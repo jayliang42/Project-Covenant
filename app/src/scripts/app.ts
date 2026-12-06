@@ -2700,7 +2700,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/70-guide-philippians', reason: { zh: '背景 · 逐卷导读：腓立比书', en: "Background · Book guide: Philippians" } },
     { id: 'new/64-humility', reason: { zh: '动手做 · 谦卑：看自己合乎中道', en: "Try it · Humility: thinking of yourself rightly" } },
     { id: 'seeking/45-did-early-christians-worship-jesus', reason: { zh: '相关问题 · 耶稣是神，是后来才有的说法吗？', en: "Related question · Was Jesus' divinity a later idea?" } },
-    { id: 'deeper/233-colossians-1', reason: { zh: '接着读 · 读歌罗西书 1 章：爱子是那不能看见之神的像', en: "Next · Reading Colossians 1: the image of the invisible God" } },
+    { id: 'deeper/269-philippians-4', reason: { zh: '接着读 · 读腓立比书 4 章：靠主常常喜乐，一无挂虑', en: "Next · Reading Philippians 4: rejoice in the Lord always, be anxious for nothing" } },
   ],
   'deeper/219-ephesians-2': [
     { id: 'deeper/52-guide-ephesians', reason: { zh: '背景 · 逐卷导读：以弗所书', en: "Background · Book guide: Ephesians" } },
@@ -3065,6 +3065,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/68-guide-galatians', reason: { zh: '背景 · 逐卷导读：加拉太书', en: "Background · Book guide: Galatians" } },
     { id: 'new/25-growing-in-character', reason: { zh: '动手做 · 品格的成长：圣灵所结的果子', en: "Try it · Growing in character: the fruit of the Spirit" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '背景 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Background · The Jerusalem council: must Gentiles keep the law first?" } },
+  ],
+  'deeper/269-philippians-4': [
+    { id: 'deeper/233-colossians-1', reason: { zh: '接着读 · 读歌罗西书 1 章：爱子是那不能看见之神的像', en: "Next · Reading Colossians 1: the image of the invisible God" } },
+    { id: 'deeper/70-guide-philippians', reason: { zh: '背景 · 逐卷导读：腓立比书', en: "Background · Book guide: Philippians" } },
+    { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
+    { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
   ],
 };
 
