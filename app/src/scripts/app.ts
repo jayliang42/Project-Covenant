@@ -3067,10 +3067,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/154-the-garment-thread', reason: { zh: '相关一课 · 衣服的主线：从无花果树叶到洁白的细麻衣', en: "Related lesson · The garment thread: from fig leaves to fine white linen" } },
   ],
   'deeper/268-galatians-5': [
-    { id: 'deeper/219-ephesians-2', reason: { zh: '接着读 · 读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙', en: "Next · Reading Ephesians 2: saved by grace through faith; the dividing wall broken down" } },
     { id: 'deeper/68-guide-galatians', reason: { zh: '背景 · 逐卷导读：加拉太书', en: "Background · Book guide: Galatians" } },
     { id: 'new/25-growing-in-character', reason: { zh: '动手做 · 品格的成长：圣灵所结的果子', en: "Try it · Growing in character: the fruit of the Spirit" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '背景 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Background · The Jerusalem council: must Gentiles keep the law first?" } },
+    { id: 'deeper/302-ephesians-1', reason: { zh: '接着读 · 读以弗所书 1 章：在基督里，天上各样属灵的福气', en: "Next · Reading Ephesians 1: every spiritual blessing in Christ" } },
   ],
   'deeper/269-philippians-4': [
     { id: 'deeper/233-colossians-1', reason: { zh: '接着读 · 读歌罗西书 1 章：爱子是那不能看见之神的像', en: "Next · Reading Colossians 1: the image of the invisible God" } },
@@ -3425,6 +3425,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/131-widow-of-nain', reason: { zh: '接着读 · 拿因城的寡妇：主看见她，就怜悯她', en: "Next · The widow of Nain: when the Lord saw her, he had compassion" } },
     { id: 'curious/123-the-man-among-the-tombs', reason: { zh: '相关一课 · 住在坟茔里的人：将主为你所做的告诉他们', en: "Related lesson · The man among the tombs: tell them what the Lord has done for you" } },
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '背景 · 耶稣的神迹：这些故事想说明什么？', en: "Background · The miracles of Jesus: what are these stories for?" } },
+  ],
+  'deeper/302-ephesians-1': [
+    { id: 'deeper/219-ephesians-2', reason: { zh: '接着读 · 读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙', en: "Next · Reading Ephesians 2: saved by grace through faith; the dividing wall broken down" } },
+    { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
+    { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
+    { id: 'new/86-pauls-prayers', reason: { zh: '动手做 · 跟着保罗为人祷告：书信里的几段祷告', en: "Try it · Praying with Paul: the prayers in his letters" } },
   ],
 };
 
