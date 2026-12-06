@@ -1198,7 +1198,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
     { id: 'curious/72-david-and-jonathan', reason: { zh: '相关一课 · 大卫和约拿单：立约的友谊', en: "Related lesson · David and Jonathan: a covenant friendship" } },
-    { id: 'new/84-betrayed', reason: { zh: '接着读 · 被朋友背叛的时候', en: "Next · When a friend betrays you" } },
+    { id: 'new/100-encouraging-one-another', reason: { zh: '接着读 · 彼此劝勉：怎样坚固别人', en: "Next · Encouraging one another: how to strengthen others" } },
   ],
   'deeper/122-the-water-thread': [
     { id: 'curious/22-feasts-of-israel', reason: { zh: '背景 · 圣经里的节期：以色列人一年怎样过', en: "Background · The feasts of the Bible: Israel's year" } },
@@ -3269,6 +3269,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/106-nathan-and-david', reason: { zh: '接着读 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Next · “You are the man!” Nathan, David, and Psalm 51" } },
     { id: 'curious/72-david-and-jonathan', reason: { zh: '先读 · 大卫和约拿单：立约的友谊', en: "Read first · David and Jonathan: a covenant friendship" } },
     { id: 'curious/107-absalom', reason: { zh: '相关一课 · 押沙龙：大卫家里的伤痛', en: "Related lesson · Absalom: grief in David's household" } },
+  ],
+  'new/100-encouraging-one-another': [
+    { id: 'new/84-betrayed', reason: { zh: '接着读 · 被朋友背叛的时候', en: "Next · When a friend betrays you" } },
+    { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
+    { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
   ],
 };
 
