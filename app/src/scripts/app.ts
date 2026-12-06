@@ -1801,8 +1801,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/64-humility': [
     { id: 'new/25-growing-in-character', reason: { zh: '背景 · 品格的成长：圣灵所结的果子', en: "Background · Growing in character: the fruit of the Spirit" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
-    { id: 'new/73-where-worth-comes-from', reason: { zh: '接着读 · 我的价值从哪里来？', en: "Next · Where does my worth come from?" } },
     { id: 'curious/101-uzziah', reason: { zh: '相关一课 · 乌西雅：强盛以后心高气傲的王', en: "Related lesson · Uzziah: the king whose heart was lifted up when he grew strong" } },
+    { id: 'new/119-judging-others', reason: { zh: '接着读 · 论断人的时候：先去掉自己眼中的梁木', en: "Next · When we judge others: first remove the beam from your own eye" } },
   ],
   'deeper/153-chrysostom': [
     { id: 'deeper/145-athanasius', reason: { zh: '相关一课 · 亚他那修：五次被流放的主教', en: "Related lesson · Athanasius: the bishop exiled five times" } },
@@ -3851,6 +3851,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/77-making-amends', reason: { zh: '相关一课 · 我得罪了别人：认错、道歉和弥补', en: "Related lesson · When I have wronged someone: admitting it, apologising, and making amends" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
     { id: 'curious/88-apollos', reason: { zh: '背景 · 亚波罗：有口才、也肯受教的传道人', en: "Background · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'new/119-judging-others', reason: { zh: '相关一课 · 论断人的时候：先去掉自己眼中的梁木', en: "Related lesson · When we judge others: first remove the beam from your own eye" } },
   ],
   'seeking/70-reincarnation-and-karma': [
     { id: 'seeking/69-what-will-heaven-be-like', reason: { zh: '接着读 · 天堂是什么样子？永远在那里会不会很无聊？', en: "Next · What will heaven be like? Won't forever be boring?" } },
@@ -3881,6 +3882,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/141-gethsemane', reason: { zh: '接着读 · 客西马尼园：“愿你的意旨成全”', en: "Next · Gethsemane: “your desire be done”" } },
     { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '背景 · 法利赛人和撒都该人：福音书里的几群人', en: "Background · Pharisees and Sadducees: groups we meet in the Gospels" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
+  ],
+  'new/119-judging-others': [
+    { id: 'new/73-where-worth-comes-from', reason: { zh: '接着读 · 我的价值从哪里来？', en: "Next · Where does my worth come from?" } },
+    { id: 'new/56-disagreeing-in-love', reason: { zh: '相关一课 · 在次要的事上意见不同：罗马书 14 章', en: "Related lesson · Disagreeing on secondary matters: Romans 14" } },
+    { id: 'new/118-receiving-criticism', reason: { zh: '相关一课 · 被批评的时候：受教的心，也不被话压垮', en: "Related lesson · When you are criticized: a teachable heart that is not crushed" } },
   ],
 };
 
