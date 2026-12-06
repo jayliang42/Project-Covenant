@@ -348,6 +348,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/11-gifts-and-serving', reason: { zh: '相关一课 · 每个人都有用处', en: "Related lesson · Everyone has a part" } },
     { id: 'deeper/15-the-reformation', reason: { zh: '读深一点 · 宗教改革和“信徒皆祭司”', en: "Going deeper · The Reformation and the priesthood of all believers" } },
     { id: 'new/90-out-of-work', reason: { zh: '接着读 · 失业或找工作的时候', en: "Next · When you are out of work or looking for a job" } },
+    { id: 'deeper/339-trades-in-the-bible', reason: { zh: '背景 · 圣经里的手艺和行业：木匠、制造帐棚的、窑匠和卖紫色布的', en: "Background · Trades in the Bible: carpenters, tentmakers, potters, and a seller of purple" } },
   ],
   'new/19-making-decisions': [
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 为这个决定祷告', en: "Try it · Pray about the decision" } },
@@ -2161,10 +2162,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
   ],
   'deeper/168-fishing-on-galilee': [
-    { id: 'deeper/133-the-samaritans', reason: { zh: '接着读 · 撒马利亚人：近邻和外人', en: "Next · The Samaritans: neighbours and outsiders" } },
     { id: 'deeper/105-the-land-of-the-bible', reason: { zh: '背景 · 圣经的地理：山地、谷地、湖和沙漠', en: "Background · The geography of the Bible: hills, valleys, a lake, and the wilderness" } },
     { id: 'curious/27-peter', reason: { zh: '入门 · 彼得：跌倒又被挽回的门徒', en: "First look · Peter: the disciple who fell and was restored" } },
     { id: 'deeper/124-the-farming-year', reason: { zh: '相关一课 · 农夫的一年：圣经里的耕种和收割', en: "Related lesson · The farmer's year: sowing and harvest in the Bible" } },
+    { id: 'deeper/339-trades-in-the-bible', reason: { zh: '接着读 · 圣经里的手艺和行业：木匠、制造帐棚的、窑匠和卖紫色布的', en: "Next · Trades in the Bible: carpenters, tentmakers, potters, and a seller of purple" } },
   ],
   'deeper/169-sharing-the-load': [
     { id: 'new/11-gifts-and-serving', reason: { zh: '相关一课 · 恩赐和服事：每个人都有用处', en: "Related lesson · Gifts and serving: everyone has a part" } },
@@ -3863,6 +3864,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
     { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '相关问题 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Related question · What is the “unforgivable sin”? Could I have committed it?" } },
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
+  ],
+  'deeper/339-trades-in-the-bible': [
+    { id: 'deeper/133-the-samaritans', reason: { zh: '接着读 · 撒马利亚人：近邻和外人', en: "Next · The Samaritans: neighbours and outsiders" } },
+    { id: 'new/18-work-and-study', reason: { zh: '动手做 · 工作和学业也是事奉', en: "Try it · Work and study are service too" } },
+    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '相关一课 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Related lesson · Joseph of Nazareth: a quiet, obedient, righteous man" } },
   ],
 };
 
