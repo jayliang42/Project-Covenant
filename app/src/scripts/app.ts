@@ -2477,7 +2477,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/193-food-in-the-bible': [
     { id: 'deeper/118-the-bread-thread', reason: { zh: '读深一点 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Going deeper · The bread thread: from manna in the wilderness to “the bread of life”" } },
     { id: 'new/49-hospitality', reason: { zh: '相关一课 · 接待：打开家门和饭桌', en: "Related lesson · Hospitality: opening your door and your table" } },
-    { id: 'deeper/244-weddings-in-the-bible', reason: { zh: '接着读 · 圣经里的婚礼：许配、七日筵席和半夜迎接新郎', en: "Next · Weddings in the Bible: betrothal, seven-day feasts, and meeting the bridegroom at midnight" } },
+    { id: 'deeper/299-clothing-in-the-bible', reason: { zh: '接着读 · 圣经里的衣着：里衣、外衣、腰带和鞋', en: "Next · Clothing in the Bible: tunic, cloak, belt, and sandals" } },
   ],
   'deeper/194-travel-in-the-bible': [
     { id: 'deeper/149-songs-of-ascents', reason: { zh: '相关一课 · 上行之诗：诗篇 120–134 篇', en: "Related lesson · The Songs of Ascents: Psalms 120–134" } },
@@ -3396,6 +3396,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/138-sayings-from-the-cross': [
     { id: 'curious/12-why-the-cross', reason: { zh: '接着读 · 耶稣为什么死在十字架上？', en: "Next · Why did Jesus die on a cross?" } },
     { id: 'deeper/212-psalm-22', reason: { zh: '读深一点 · 读诗篇 22 篇：我的神，我的神！为什么离弃我？', en: "Going deeper · Reading Psalm 22: my God, my God, why have you forsaken me?" } },
+  ],
+  'deeper/299-clothing-in-the-bible': [
+    { id: 'deeper/244-weddings-in-the-bible', reason: { zh: '接着读 · 圣经里的婚礼：许配、七日筵席和半夜迎接新郎', en: "Next · Weddings in the Bible: betrothal, seven-day feasts, and meeting the bridegroom at midnight" } },
+    { id: 'deeper/154-the-garment-thread', reason: { zh: '读深一点 · 衣服的主线：从无花果树叶到洁白的细麻衣', en: "Going deeper · The garment thread: from fig leaves to fine white linen" } },
+    { id: 'deeper/170-borrowing-and-lending', reason: { zh: '相关一课 · 借钱、欠债和利息：圣经怎样说', en: "Related lesson · Borrowing, debt, and interest: what Scripture says" } },
   ],
 };
 
