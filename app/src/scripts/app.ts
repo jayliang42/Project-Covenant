@@ -2803,7 +2803,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '相关一课 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Related lesson · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
-    { id: 'deeper/112-christianity-in-china-before-1807', reason: { zh: '接着读 · 福音最早来到中国：从唐朝景教到利玛窦（635–1807）', en: "Next · The gospel's earliest arrivals in China: from the Tang dynasty to Matteo Ricci (635–1807)" } },
+    { id: 'deeper/330-amy-carmichael', reason: { zh: '接着读 · 艾米·卡迈克尔：杜纳威的“阿妈”', en: "Next · Amy Carmichael: “Amma” of Dohnavur" } },
   ],
   'deeper/225-wilberforce': [
     { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
@@ -3775,6 +3775,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/232-jeremiah-31', reason: { zh: '接着读 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Next · Reading Jeremiah 31: an everlasting love and a new covenant" } },
     { id: 'deeper/155-reading-in-context', reason: { zh: '相关一课 · 读上下文：几节容易被单独拿出来读的经文', en: "Related lesson · Reading in context: verses easily lifted out of their setting" } },
     { id: 'new/81-far-from-home', reason: { zh: '动手做 · 离家在外：在异乡跟随耶稣', en: "Try it · Far from home: following Jesus in a new place" } },
+  ],
+  'deeper/330-amy-carmichael': [
+    { id: 'deeper/112-christianity-in-china-before-1807', reason: { zh: '接着读 · 福音最早来到中国：从唐朝景教到利玛窦（635–1807）', en: "Next · The gospel's earliest arrivals in China: from the Tang dynasty to Matteo Ricci (635–1807)" } },
+    { id: 'deeper/294-keeping-the-vulnerable-safe', reason: { zh: '相关一课 · 保护孩子和弱势的人：让教会成为安全的地方', en: "Related lesson · Keeping children and vulnerable people safe: making church a safe place" } },
+    { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
   ],
 };
 
