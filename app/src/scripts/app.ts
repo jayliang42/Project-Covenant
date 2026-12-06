@@ -217,6 +217,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/04-leading-a-study', reason: { zh: '读深一点 · 学习带查经', en: 'Going deeper · Learning to lead a study' } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '接着读 · 怎样谈自己的信仰', en: 'Next · Talking about your faith' } },
     { id: 'curious/113-jesus-washes-feet', reason: { zh: '背景 · 耶稣为门徒洗脚：“我给你们作了榜样”', en: "Background · Jesus washes his disciples' feet: “I have given you an example”" } },
+    { id: 'deeper/323-1-corinthians-12', reason: { zh: '读深一点 · 读哥林多前书 12 章：一个身子，许多肢体', en: "Going deeper · Reading 1 Corinthians 12: one body, many members" } },
   ],
   'new/12-sharing-your-faith': [
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教都一样吗', en: 'Related question · Are all religions the same?' } },
@@ -2884,10 +2885,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/47-hope', reason: { zh: '相关一课 · 盼望：灵魂的锚', en: "Related lesson · Hope: an anchor for the soul" } },
   ],
   'deeper/240-romans-12': [
-    { id: 'deeper/222-2-corinthians-4', reason: { zh: '接着读 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Next · Reading 2 Corinthians 4: treasure in clay vessels" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'deeper/27-guide-romans', reason: { zh: '背景 · 逐卷导读：罗马书', en: "Background · Book guide: Romans" } },
+    { id: 'deeper/323-1-corinthians-12', reason: { zh: '接着读 · 读哥林多前书 12 章：一个身子，许多肢体', en: "Next · Reading 1 Corinthians 12: one body, many members" } },
   ],
   'deeper/241-john-15': [
     { id: 'deeper/216-john-17', reason: { zh: '接着读 · 读约翰福音 17 章：耶稣为门徒，也为我们祷告', en: "Next · Reading John 17: Jesus prays for his disciples, and for us" } },
@@ -3673,6 +3674,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/40-praying-the-psalms', reason: { zh: '接着读 · 用诗篇祷告', en: "Next · Praying the Psalms" } },
     { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '相关一课 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Related lesson · Five loaves and two fish: what are these among so many?" } },
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '相关一课 · 在家里一起读经祷告', en: "Related lesson · Reading the Bible and praying together at home" } },
+  ],
+  'deeper/323-1-corinthians-12': [
+    { id: 'deeper/222-2-corinthians-4', reason: { zh: '接着读 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Next · Reading 2 Corinthians 4: treasure in clay vessels" } },
+    { id: 'new/60-love', reason: { zh: '读深一点 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Going deeper · Love is patient: reading 1 Corinthians 13" } },
+    { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
+    { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '相关一课 · 属灵恩赐今天还有吗？方言、预言和医病', en: "Related lesson · Are the spiritual gifts still given today? Tongues, prophecy, and healing" } },
   ],
 };
 
