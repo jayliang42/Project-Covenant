@@ -1872,6 +1872,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/12-why-the-cross', reason: { zh: '相关一课 · 耶稣为什么死在十字架上？', en: "Related lesson · Why did Jesus die on a cross?" } },
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
     { id: 'deeper/256-centurions', reason: { zh: '接着读 · 百夫长：新约里的罗马军官', en: "Next · Centurions: Roman officers in the New Testament" } },
+    { id: 'deeper/334-the-council', reason: { zh: '背景 · 公会：审问耶稣和使徒的议会', en: "Background · The council: the assembly that questioned Jesus and the apostles" } },
   ],
   'deeper/157-the-questions-jesus-asked': [
     { id: 'deeper/04-leading-a-study', reason: { zh: '背景 · 怎样带一次尊重经文、也尊重人的查经', en: "Background · How to lead a Bible study that respects both the text and the people" } },
@@ -2464,9 +2465,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Try it · Original languages and study tools: methods you can use without Hebrew or Greek" } },
   ],
   'deeper/188-pharisees-and-sadducees': [
-    { id: 'deeper/138-the-herods', reason: { zh: '接着读 · 新约里的几个希律', en: "Next · The Herods of the New Testament" } },
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
     { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '相关一课 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Related lesson · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
+    { id: 'deeper/334-the-council', reason: { zh: '接着读 · 公会：审问耶稣和使徒的议会', en: "Next · The council: the assembly that questioned Jesus and the apostles" } },
   ],
   'new/86-pauls-prayers': [
     { id: 'new/69-praying-aloud', reason: { zh: '接着读 · 第一次在别人面前开口祷告', en: "Next · Praying aloud with others for the first time" } },
@@ -3757,6 +3758,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/110-ananias-and-sapphira', reason: { zh: '接着读 · 亚拿尼亚和撒非喇：在奉献上说谎', en: "Next · Ananias and Sapphira: lying about a gift" } },
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+    { id: 'deeper/334-the-council', reason: { zh: '背景 · 公会：审问耶稣和使徒的议会', en: "Background · The council: the assembly that questioned Jesus and the apostles" } },
   ],
   'deeper/326-writing-in-the-bible': [
     { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '接着读 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Next · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
@@ -3816,6 +3818,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/54-body-and-soul', reason: { zh: '接着读 · 人有灵魂吗？圣经怎样讲身体、魂和灵', en: "Next · Do we have a soul? What the Bible says about body, soul, and spirit" } },
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '相关一课 · 故事的结局：新天新地', en: "Related lesson · How the story ends: a new heaven and a new earth" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
+  ],
+  'deeper/334-the-council': [
+    { id: 'deeper/138-the-herods', reason: { zh: '接着读 · 新约里的几个希律', en: "Next · The Herods of the New Testament" } },
+    { id: 'deeper/156-pontius-pilate', reason: { zh: '相关一课 · 本丢·彼拉多：审判耶稣的罗马巡抚', en: "Related lesson · Pontius Pilate: the Roman governor who tried Jesus" } },
+    { id: 'curious/35-stephen-and-philip', reason: { zh: '相关一课 · 司提反和腓利：福音走出耶路撒冷', en: "Related lesson · Stephen and Philip: the gospel moves beyond Jerusalem" } },
   ],
 };
 
