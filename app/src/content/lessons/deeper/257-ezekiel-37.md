@@ -6,7 +6,7 @@ summary:
   zh: "以西结在被掳之地看见一个异象：一个满了枯干骸骨的平原。神问他：“人子啊，这些骸骨能复活吗？”他照神的吩咐说预言，骸骨就联络起来，气息进入，便活了。神说，这些骸骨就是失去指望的以色列全家，他要开他们的坟墓，将他的灵放在他们里面。本课一段一段地读这一章，也看它和新约的关系。"
   en: "In exile Ezekiel saw a vision: a valley full of dry bones. God asked him, “Son of man, can these bones live?” He prophesied as God commanded, the bones came together, breath entered them, and they lived. God said these bones were the whole house of Israel, who had lost hope, and that he would open their graves and put his Spirit within them. This lesson reads the chapter section by section and looks at its links to the New Testament."
 unit: reading-books
-order: 28
+order: 29
 minutes: 7
 status: published
 review: checked

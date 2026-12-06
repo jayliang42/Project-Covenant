@@ -2674,10 +2674,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/214-psalm-19', reason: { zh: '接着读 · 读诗篇 19 篇：诸天述说神的荣耀', en: "Next · Reading Psalm 19: the heavens declare the glory of God" } },
   ],
   'deeper/214-psalm-19': [
-    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
     { id: 'deeper/165-how-god-reveals-himself', reason: { zh: '读深一点 · 神怎样让人认识他：受造之物、良心、圣经和基督', en: "Going deeper · How God makes himself known: creation, conscience, Scripture, and Christ" } },
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'new/66-evening-review', reason: { zh: '动手做 · 一天结束的时候：感恩、省察和交托', en: "Try it · At the end of the day: thanks, reflection, and rest" } },
+    { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
   ],
   'deeper/215-romans-8': [
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
@@ -3109,6 +3109,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '背景 · 登山宝训：一段一段读马太福音 5–7 章', en: "Background · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
     { id: 'new/75-inside-and-outside', reason: { zh: '相关一课 · 表里如一：人前和暗中一样', en: "Related lesson · The same inside and out: in public and in secret" } },
+  ],
+  'deeper/275-ecclesiastes-3': [
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
+    { id: 'deeper/93-guide-ecclesiastes', reason: { zh: '背景 · 逐卷导读：传道书', en: "Background · Book guide: Ecclesiastes" } },
+    { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
+    { id: 'seeking/31-what-is-life-for', reason: { zh: '相关问题 · 人活着是为了什么？', en: "Related question · What is life for?" } },
   ],
 };
 
