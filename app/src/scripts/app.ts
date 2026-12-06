@@ -231,7 +231,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 苦难和约伯记', en: 'Related question · Suffering and Job' } },
     { id: 'deeper/93-guide-ecclesiastes', reason: { zh: '读深一点 · 逐卷导读：传道书', en: "Going deeper · Book guide: Ecclesiastes" } },
     { id: 'deeper/94-guide-proverbs', reason: { zh: '读深一点 · 逐卷导读：箴言', en: "Going deeper · Book guide: Proverbs" } },
-    { id: 'deeper/149-songs-of-ascents', reason: { zh: '接着读 · 上行之诗：诗篇 120–134 篇', en: "Next · The Songs of Ascents: Psalms 120–134" } },
+    { id: 'deeper/260-psalm-1', reason: { zh: '接着读 · 读诗篇 1 篇：两条道路，一棵栽在溪水旁的树', en: "Next · Reading Psalm 1: two ways, and a tree planted by streams of water" } },
   ],
   'deeper/08-reading-the-prophets': [
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳', en: 'Background · Kings, prophets, and exile' } },
@@ -2977,6 +2977,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
     { id: 'seeking/60-why-did-god-choose-israel', reason: { zh: '相关问题 · 神为什么拣选以色列？这对别的民族公平吗？', en: "Related question · Why did God choose Israel? Is that fair to other peoples?" } },
     { id: 'deeper/106-exile-and-homecoming', reason: { zh: '相关一课 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Related lesson · Exile and homecoming: from east of Eden to the new Jerusalem" } },
+  ],
+  'deeper/260-psalm-1': [
+    { id: 'deeper/149-songs-of-ascents', reason: { zh: '接着读 · 上行之诗：诗篇 120–134 篇', en: "Next · The Songs of Ascents: Psalms 120–134" } },
+    { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
+    { id: 'deeper/132-the-tree-thread', reason: { zh: '读深一点 · 树的主线：从伊甸园的生命树到新耶路撒冷的生命树', en: "Going deeper · The tree thread: from the tree of life in Eden to the tree of life in the new Jerusalem" } },
+    { id: 'deeper/23-guide-psalms', reason: { zh: '背景 · 逐卷导读：诗篇', en: "Background · Book guide: Psalms" } },
   ],
 };
 
