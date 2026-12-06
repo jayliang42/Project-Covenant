@@ -371,7 +371,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着想 · “信”是什么意思', en: "Thinking further · What it means to believe" } },
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典', en: "Thinking further · Grace" } },
     { id: 'deeper/133-the-samaritans', reason: { zh: '背景 · 撒马利亚人：近邻和外人', en: "Background · The Samaritans: neighbours and outsiders" } },
-    { id: 'curious/56-children-and-the-rich-man', reason: { zh: '接着读 · 小孩子和有钱的人：谁能进神的国？', en: "Next · The children and the rich man: who can enter God's kingdom?" } },
+    { id: 'curious/114-the-woman-at-simons-house', reason: { zh: '接着读 · 法利赛人家里的女人：赦免多的，爱也多', en: "Next · The woman in the Pharisee's house: forgiven much, she loved much" } },
   ],
   'curious/19-the-lost-son': [
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 为什么得救不能靠自己挣', en: "Thinking further · Why salvation can't be earned" } },
@@ -2957,6 +2957,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/67-ezekiel', reason: { zh: '入门 · 以西结：被掳之地的异象和枯骨复活', en: "First look · Ezekiel: visions in exile and dry bones that live" } },
     { id: 'deeper/89-guide-ezekiel', reason: { zh: '背景 · 逐卷导读：以西结书', en: "Background · Book guide: Ezekiel" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
+  ],
+  'curious/114-the-woman-at-simons-house': [
+    { id: 'curious/56-children-and-the-rich-man', reason: { zh: '接着读 · 小孩子和有钱的人：谁能进神的国？', en: "Next · The children and the rich man: who can enter God's kingdom?" } },
+    { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
+    { id: 'curious/112-two-parables-of-grace', reason: { zh: '相关一课 · 葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻', en: "Related lesson · The vineyard workers and the unforgiving servant: two parables of grace" } },
+    { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典：为什么得救不能靠自己挣？', en: "Thinking further · Grace: why salvation can't be earned" } },
   ],
 };
 

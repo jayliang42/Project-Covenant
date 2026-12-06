@@ -6,7 +6,7 @@ summary:
   zh: "耶稣被钉十字架以前几天，在橄榄山上对门徒讲将来的事，最后连着讲了三个比喻：有的童女预备了油，有的没有；有的仆人用主人交托的银子去做买卖，有一个却把银子埋在地里；人子要把万民分开，像牧人分别绵羊和山羊。本课读马太福音 25 章，看耶稣怎样教门徒在等候中警醒、忠心、爱人。"
   en: "A few days before his crucifixion, Jesus spoke to his disciples on the Mount of Olives about things to come, and he ended with three parables: some virgins had oil and others did not; some servants put their master's money to work while one buried it in the ground; the Son of Man will separate the nations as a shepherd separates sheep from goats. This lesson reads Matthew 25 and sees how Jesus taught his disciples to be watchful, faithful, and loving while they wait."
 unit: jesus
-order: 29
+order: 30
 minutes: 7
 status: published
 review: checked
