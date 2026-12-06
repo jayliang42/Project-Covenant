@@ -6,7 +6,7 @@ summary:
   zh: "诗篇的第一篇只有六节，却把人生摆成两条道路：一条是喜爱耶和华的律法、昼夜思想的人，他像一棵栽在溪水旁的树；另一条是恶人的道路，像糠秕被风吹散。本课一节一节地读这首诗，看它为整本诗篇开了一个什么样的头，也看今天怎样“昼夜思想”神的话。"
   en: "The first psalm has only six verses, yet it sets out life as two ways: the person who delights in Yahweh's law and meditates on it day and night is like a tree planted by streams of water, while the way of the wicked is like chaff that the wind drives away. This lesson reads the psalm verse by verse, asks how it opens the whole Psalter, and considers how to meditate on God's word day and night today."
 unit: reading-books
-order: 7
+order: 8
 minutes: 6
 status: published
 review: checked
