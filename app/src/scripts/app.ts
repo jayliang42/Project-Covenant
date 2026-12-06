@@ -1391,6 +1391,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation: from Eden to the New Jerusalem" } },
     { id: 'curious/05-creation-and-fall', reason: { zh: '入门 · 世界为什么又美又痛', en: "First look · Why the world is both beautiful and broken" } },
     { id: 'deeper/135-the-stone-thread', reason: { zh: '接着读 · 磐石主线：从“他是磐石”到“活石”', en: "Next · The rock thread: from “the Rock” to “living stones”" } },
+    { id: 'deeper/332-the-garden-thread', reason: { zh: '相关一课 · 园子的主线：从伊甸园到客西马尼园和空坟墓的园子', en: "Related lesson · The garden thread: from Eden to Gethsemane and the garden of the empty tomb" } },
   ],
   'curious/49-temptation-in-the-wilderness': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '接着读 · 耶稣教导了什么：登山宝训与比喻', en: "Next · What Jesus taught: the Sermon on the Mount and parables" } },
@@ -3745,6 +3746,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/119-the-light-thread', reason: { zh: '相关一课 · 光的主线：从“要有光”到“不再有黑夜”', en: "Related lesson · The light thread: from “Let there be light” to “There will be no night”" } },
     { id: 'deeper/213-psalm-8', reason: { zh: '读深一点 · 读诗篇 8 篇：人算什么，你竟顾念他？', en: "Going deeper · Reading Psalm 8: what is man, that you think of him?" } },
     { id: 'new/67-fortune-and-luck', reason: { zh: '相关一课 · 算命、风水和运气：信徒怎样看', en: "Related lesson · Fortune-telling, feng shui, and luck: how believers see them" } },
+    { id: 'deeper/332-the-garden-thread', reason: { zh: '接着读 · 园子的主线：从伊甸园到客西马尼园和空坟墓的园子', en: "Next · The garden thread: from Eden to Gethsemane and the garden of the empty tomb" } },
   ],
   'curious/146-the-beautiful-gate': [
     { id: 'curious/110-ananias-and-sapphira', reason: { zh: '接着读 · 亚拿尼亚和撒非喇：在奉献上说谎', en: "Next · Ananias and Sapphira: lying about a gift" } },
@@ -3785,6 +3787,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/238-ephesians-6', reason: { zh: '接着读 · 读以弗所书 6 章：穿戴神所赐的全副军装', en: "Next · Reading Ephesians 6: put on the whole armor of God" } },
     { id: 'new/16-forgiving-others', reason: { zh: '动手做 · 饶恕得罪我的人', en: "Try it · Forgiving those who wrong me" } },
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
+  ],
+  'deeper/332-the-garden-thread': [
+    { id: 'deeper/132-the-tree-thread', reason: { zh: '相关一课 · 树的主线：从伊甸园的生命树到新耶路撒冷的生命树', en: "Related lesson · The tree thread: from the tree of life in Eden to the tree of life in the new Jerusalem" } },
+    { id: 'curious/141-gethsemane', reason: { zh: '相关一课 · 客西马尼园：“愿你的意旨成全”', en: "Related lesson · Gethsemane: “your desire be done”" } },
+    { id: 'deeper/143-creation-and-stewardship', reason: { zh: '相关一课 · 受造的世界：管理、看守和顾惜', en: "Related lesson · The created world: rule, keeping, and care" } },
   ],
 };
 
