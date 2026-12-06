@@ -781,6 +781,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/09-reading-the-letters', reason: { zh: '背景 · 怎样读新约书信', en: "Background · How to read the New Testament letters" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
     { id: 'deeper/52-guide-ephesians', reason: { zh: '相关一课 · 逐卷导读：以弗所书', en: "Related lesson · Book guide: Ephesians" } },
+    { id: 'new/115-philippians-part-1', reason: { zh: '动手做 · 腓立比书（一）：活着就是基督，以基督的心为心（1–2 章）', en: "Try it · Philippians (1): To live is Christ; have the mind of Christ (chapters 1–2)" } },
   ],
   'deeper/71-guide-matthew': [
     { id: 'deeper/38-reading-the-gospels', reason: { zh: '背景 · 怎样读四福音', en: "Background · How to read the four Gospels" } },
@@ -3620,7 +3621,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/108-1-peter-part-2': [
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
-    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
+    { id: 'new/115-philippians-part-1', reason: { zh: '接着读 · 腓立比书（一）：活着就是基督，以基督的心为心（1–2 章）', en: "Next · Philippians (1): To live is Christ; have the mind of Christ (chapters 1–2)" } },
   ],
   'deeper/317-john-wesley': [
     { id: 'deeper/277-john-newton', reason: { zh: '接着读 · 约翰·牛顿：贩奴船长、牧师和《奇异恩典》', en: "Next · John Newton: slave-ship captain, pastor, and “Amazing Grace”" } },
@@ -3712,6 +3713,17 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/59-after-the-resurrection', reason: { zh: '相关一课 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Related lesson · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
     { id: 'curious/138-sayings-from-the-cross', reason: { zh: '相关一课 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Related lesson · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
     { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
+  ],
+  'new/115-philippians-part-1': [
+    { id: 'new/116-philippians-part-2', reason: { zh: '接着读 · 腓立比书（二）：向着标竿直跑，靠主常常喜乐（3–4 章）', en: "Next · Philippians (2): Press on toward the goal; rejoice in the Lord always (chapters 3–4)" } },
+    { id: 'deeper/218-philippians-2', reason: { zh: '读深一点 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Going deeper · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
+    { id: 'curious/71-philippi', reason: { zh: '背景 · 腓立比：一个城里的三个人', en: "Background · Philippi: three people in one city" } },
+  ],
+  'new/116-philippians-part-2': [
+    { id: 'deeper/269-philippians-4', reason: { zh: '读深一点 · 读腓立比书 4 章：靠主常常喜乐，一无挂虑', en: "Going deeper · Reading Philippians 4: rejoice in the Lord always, be anxious for nothing" } },
+    { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
+    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
+    { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
   ],
 };
 
