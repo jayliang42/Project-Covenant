@@ -6,7 +6,7 @@ summary:
   zh: "耶稣在迦百农的一所房子里讲道，人多得连门前都没有空地。四个人抬着一个瘫子来，进不去，就拆了房顶，把他缒下来。耶稣看见他们的信心，先对瘫子说：“小子，你的罪赦了。”文士心里议论：除了神以外，谁能赦罪呢？耶稣就叫瘫子起来走路，证明人子在地上有赦罪的权柄。本课读马可福音 2:1-12。"
   en: "Jesus was teaching in a house in Capernaum, so crowded that there was no room even by the door. Four men carried a paralysed man to him and, unable to get in, opened the roof and let him down. Seeing their faith, Jesus first said to the man, “Son, your sins are forgiven you.” The scribes reasoned in their hearts that only God can forgive sins. Jesus then told the man to get up and walk, showing that the Son of Man has authority on earth to forgive sins. This lesson reads Mark 2:1-12."
 unit: jesus
-order: 15
+order: 16
 minutes: 6
 status: published
 review: checked

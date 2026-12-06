@@ -1394,9 +1394,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/332-the-garden-thread', reason: { zh: '相关一课 · 园子的主线：从伊甸园到客西马尼园和空坟墓的园子', en: "Related lesson · The garden thread: from Eden to Gethsemane and the garden of the empty tomb" } },
   ],
   'curious/49-temptation-in-the-wilderness': [
-    { id: 'curious/07-what-jesus-taught', reason: { zh: '接着读 · 耶稣教导了什么：登山宝训与比喻', en: "Next · What Jesus taught: the Sermon on the Mount and parables" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '动手做 · 有疑惑、受试探的时候', en: "Try it · When doubts and temptations come" } },
     { id: 'deeper/78-guide-deuteronomy', reason: { zh: '读深一点 · 逐卷导读：申命记', en: "Going deeper · Book guide: Deuteronomy" } },
+    { id: 'curious/147-the-synagogue-at-nazareth', reason: { zh: '接着读 · 拿撒勒的会堂：“主的灵在我身上”', en: "Next · The synagogue at Nazareth: “The Spirit of the Lord is on me”" } },
   ],
   'curious/50-the-transfiguration': [
     { id: 'curious/20-the-last-week', reason: { zh: '接着读 · 耶稣的最后一周：从进城到空坟墓', en: "Next · The last week of Jesus: from the entry to the empty tomb" } },
@@ -3798,6 +3798,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/68-when-a-child-dies': [
     { id: 'new/50-grief', reason: { zh: '动手做 · 失去亲人的时候', en: "Try it · When someone you love dies" } },
     { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
+  ],
+  'curious/147-the-synagogue-at-nazareth': [
+    { id: 'curious/07-what-jesus-taught', reason: { zh: '接着读 · 耶稣教导了什么：登山宝训与比喻', en: "Next · What Jesus taught: the Sermon on the Mount and parables" } },
+    { id: 'deeper/110-the-synagogue', reason: { zh: '背景 · 会堂：耶稣和保罗讲道的地方', en: "Background · The synagogue: where Jesus and Paul taught" } },
+    { id: 'curious/133-the-widow-of-zarephath', reason: { zh: '相关一课 · 撒勒法的寡妇：一把面和一点油', en: "Related lesson · The widow of Zarephath: a handful of meal and a little oil" } },
   ],
 };
 
