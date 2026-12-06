@@ -2978,6 +2978,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
     { id: 'seeking/60-why-did-god-choose-israel', reason: { zh: '相关问题 · 神为什么拣选以色列？这对别的民族公平吗？', en: "Related question · Why did God choose Israel? Is that fair to other peoples?" } },
     { id: 'deeper/106-exile-and-homecoming', reason: { zh: '相关一课 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Related lesson · Exile and homecoming: from east of Eden to the new Jerusalem" } },
+    { id: 'deeper/263-the-way-thread', reason: { zh: '接着读 · 道路的主线：从生命树的道路到“我就是道路”', en: "Next · The way thread: from the way to the tree of life to “I am the way”" } },
   ],
   'deeper/260-psalm-1': [
     { id: 'deeper/149-songs-of-ascents', reason: { zh: '接着读 · 上行之诗：诗篇 120–134 篇', en: "Next · The Songs of Ascents: Psalms 120–134" } },
@@ -3002,6 +3003,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/246-benedict', reason: { zh: '相关一课 · 本笃和他的会规：祷告、工作、读书和接待', en: "Related lesson · Benedict and his Rule: prayer, work, reading, and hospitality" } },
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
     { id: 'curious/56-children-and-the-rich-man', reason: { zh: '相关一课 · 小孩子和有钱的人：谁能进神的国？', en: "Related lesson · The children and the rich man: who can enter God's kingdom?" } },
+  ],
+  'deeper/263-the-way-thread': [
+    { id: 'deeper/106-exile-and-homecoming', reason: { zh: '相关一课 · 离家和回家：从伊甸园东边到新耶路撒冷', en: "Related lesson · Exile and homecoming: from east of Eden to the new Jerusalem" } },
+    { id: 'deeper/260-psalm-1', reason: { zh: '相关一课 · 读诗篇 1 篇：两条道路，一棵栽在溪水旁的树', en: "Related lesson · Reading Psalm 1: two ways, and a tree planted by streams of water" } },
+    { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
+    { id: 'deeper/217-isaiah-40', reason: { zh: '相关一课 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Related lesson · Reading Isaiah 40: comfort, comfort my people" } },
   ],
 };
 

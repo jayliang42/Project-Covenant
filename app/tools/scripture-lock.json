@@ -1433,6 +1433,10 @@
    "You shall remember that you were a servant in the land of Egypt, and Yahweh your God brought you out of there by a mighty hand and by an outstretched arm. Therefore Yahweh your God commanded you to keep the Sabbath day.",
    "你也要记念你在埃及地作过奴仆；耶和华─你神用大能的手和伸出来的膀臂将你从那里领出来。因此，耶和华─你的神吩咐你守安息日。"
   ],
+  "Deuteronomy 5:33": [
+   "You shall walk in all the way which Yahweh your God has commanded you, that you may live and that it may be well with you, and that you may prolong your days in the land which you shall possess.",
+   "耶和华─你们神所吩咐你们行的，你们都要去行，使你们可以存活得福，并使你们的日子在所要承受的地上得以长久。」"
+  ],
   "Deuteronomy 6:4": [
    "Hear, Israel: Yahweh is our God. Yahweh is one.",
    "「以色列啊，你要听！耶和华─我们神是独一的主。"
@@ -4613,6 +4617,10 @@
    "One who walks with wise men grows wise, but a companion of fools suffers harm.",
    "与智慧人同行的，必得智慧；和愚昧人作伴的，必受亏损。"
   ],
+  "Proverbs 14:12": [
+   "There is a way which seems right to a man, but in the end it leads to death.",
+   "有一条路，人以为正，至终成为死亡之路。"
+  ],
   "Proverbs 14:30": [
    "The life of the body is a heart at peace, but envy rots the bones.",
    "心中安静是肉体的生命；嫉妒是骨中的朽烂。"
@@ -5093,6 +5101,10 @@
    "For thus said the Lord Yahweh, the Holy One of Israel, “You will be saved in returning and rest. Your strength will be in quietness and in confidence.” You refused,",
    "主耶和华─以色列的圣者曾如此说：你们得救在乎归回安息；你们得力在乎平静安稳；你们竟自不肯。"
   ],
+  "Isaiah 30:21": [
+   "and when you turn to the right hand, and when you turn to the left, your ears will hear a voice behind you, saying, “This is the way. Walk in it.”",
+   "你或向左或向右，你必听见后边有声音说：「这是正路，要行在其间。」"
+  ],
   "Isaiah 38:21": [
    "Now Isaiah had said, “Let them take a cake of figs, and lay it for a poultice on the boil, and he shall recover.”",
    "以赛亚说：「当取一块无花果饼来，贴在疮上，王必痊愈。」"
@@ -5436,6 +5448,10 @@
   "Jeremiah 2:21": [
    "Yet I had planted you a noble vine, a pure and faithful seed. How then have you turned into the degenerate branches of a foreign vine to me?",
    "然而，我栽你是上等的葡萄树，全然是真种子；你怎么向我变为外邦葡萄树的坏枝子呢？"
+  ],
+  "Jeremiah 6:16": [
+   "Yahweh says, “Stand in the ways and see, and ask for the old paths, ‘Where is the good way?’ and walk in it, and you will find rest for your souls. But they said, ‘We will not walk in it.’",
+   "耶和华如此说：你们当站在路上察看，访问古道，哪是善道，便行在其间；这样，你们心里必得安息。他们却说：我们不行在其间。"
   ],
   "Jeremiah 7:4": [
    "Don’t trust in lying words, saying, ‘Yahweh’s temple, Yahweh’s temple, Yahweh’s temple, are these.’",
@@ -6917,6 +6933,10 @@
    "“Enter in by the narrow gate; for wide is the gate and broad is the way that leads to destruction, and many are those who enter in by it.",
    "「你们要进窄门。因为引到灭亡，那门是宽的，路是大的，进去的人也多；"
   ],
+  "Matthew 7:14": [
+   "How narrow is the gate, and restricted is the way that leads to life! Few are those who find it.",
+   "引到永生，那门是窄的，路是小的，找着的人也少。」"
+  ],
   "Matthew 7:15": [
    "“Beware of false prophets, who come to you in sheep’s clothing, but inwardly are ravening wolves.",
    "「你们要防备假先知。他们到你们这里来，外面披着羊皮，里面却是残暴的狼。"
@@ -7852,6 +7872,14 @@
   "Mark 1:1": [
    "The beginning of the Good News of Jesus Christ, the Son of God.",
    "神的儿子，耶稣基督福音的起头。"
+  ],
+  "Mark 1:2": [
+   "As it is written in the prophets, “Behold, I send my messenger before your face, who will prepare your way before you:",
+   "正如先知以赛亚（有古卷没有以赛亚三个字）书上记着说：看哪，我要差遣我的使者在你前面，预备道路。"
+  ],
+  "Mark 1:3": [
+   "the voice of one crying in the wilderness, ‘Make ready the way of the Lord! Make his paths straight!’ ”",
+   "在旷野有人声喊着说：预备主的道，修直他的路。"
   ],
   "Mark 1:4": [
    "John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins.",
@@ -10981,6 +11009,10 @@
    "But Saul, still breathing threats and slaughter against the disciples of the Lord, went to the high priest",
    "扫罗仍然向主的门徒口吐威吓凶煞的话，去见大祭司，"
   ],
+  "Acts 9:2": [
+   "and asked for letters from him to the synagogues of Damascus, that if he found any who were of the Way, whether men or women, he might bring them bound to Jerusalem.",
+   "求文书给大马士革的各会堂，若是找着信奉这道的人，无论男女，都准他捆绑带到耶路撒冷。"
+  ],
   "Acts 9:3": [
    "As he traveled, he got close to Damascus, and suddenly a light from the sky shone around him.",
    "扫罗行路，将到大马士革，忽然从天上发光，四面照着他；"
@@ -11509,6 +11541,10 @@
    "Now after these things had ended, Paul determined in the Spirit, when he had passed through Macedonia and Achaia, to go to Jerusalem, saying, “After I have been there, I must also see Rome.”",
    "这些事完了，保罗心里定意经过了马其顿、亚该亚，就往耶路撒冷去；又说：「我到了那里以后，也必须往罗马去看看。」"
   ],
+  "Acts 19:23": [
+   "About that time there arose no small disturbance concerning the Way.",
+   "那时，因为这道起的扰乱不小。"
+  ],
   "Acts 19:28": [
    "When they heard this they were filled with anger, and cried out, saying, “Great is Artemis of the Ephesians!”",
    "众人听见，就怒气填胸，喊着说：「大哉，以弗所人的亚底米啊！」"
@@ -11592,6 +11628,10 @@
   "Acts 23:11": [
    "The following night, the Lord stood by him and said, “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome.”",
    "当夜，主站在保罗旁边，说：「放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证。」"
+  ],
+  "Acts 24:14": [
+   "But this I confess to you, that after the Way, which they call a sect, so I serve the God of our fathers, believing all things which are according to the law, and which are written in the prophets;",
+   "但有一件事，我向你承认，就是他们所称为异端的道，我正按着那道事奉我祖宗的神，又信合乎律法的和先知书上一切所记载的，"
   ],
   "Acts 24:24": [
    "But after some days, Felix came with Drusilla, his wife, who was a Jewess, and sent for Paul, and heard him concerning the faith in Christ Jesus.",
@@ -14348,6 +14388,10 @@
   "Hebrews 10:12": [
    "but he, when he had offered one sacrifice for sins forever, sat down on the right hand of God,",
    "但基督献了一次永远的赎罪祭，就在神的右边坐下了。"
+  ],
+  "Hebrews 10:20": [
+   "by the way which he dedicated for us, a new and living way, through the veil, that is to say, his flesh,",
+   "是借着他给我们开了一条又新又活的路，从幔子经过，这幔子就是他的身体。"
   ],
   "Hebrews 10:24": [
    "Let’s consider how to provoke one another to love and good works,",
