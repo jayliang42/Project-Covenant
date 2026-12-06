@@ -3481,6 +3481,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'curious/52-hagar', reason: { zh: '相关一课 · 夏甲：看顾人的神', en: "Related lesson · Hagar: the God who sees" } },
+    { id: 'deeper/309-the-breath-thread', reason: { zh: '接着读 · 气息的主线：从“将生气吹在他鼻孔里”到“你们受圣灵”', en: "Next · The breath thread: from “breathed into his nostrils the breath of life” to “Receive the Holy Spirit”" } },
   ],
   'deeper/307-nehemiah-8': [
     { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
@@ -3497,6 +3498,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/56-children-and-the-rich-man', reason: { zh: '接着读 · 小孩子和有钱的人：谁能进神的国？', en: "Next · The children and the rich man: who can enter God's kingdom?" } },
     { id: 'seeking/05-manuscripts', reason: { zh: '背景 · 新旧约抄本是怎么保存下来的', en: "Background · How biblical manuscripts were preserved" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
+  ],
+  'deeper/309-the-breath-thread': [
+    { id: 'deeper/201-the-dust-thread', reason: { zh: '相关一课 · 尘土的主线：从“你本是尘土”到“属天的形状”', en: "Related lesson · The dust thread: from “you are dust” to “the image of the heavenly”" } },
+    { id: 'deeper/257-ezekiel-37', reason: { zh: '读深一点 · 读以西结书 37 章：这些骸骨能复活吗？', en: "Going deeper · Reading Ezekiel 37: can these bones live?" } },
+    { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
+    { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
   ],
 };
 
