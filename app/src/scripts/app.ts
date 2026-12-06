@@ -1823,11 +1823,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
   ],
   'deeper/156-pontius-pilate': [
-    { id: 'deeper/148-the-burial-of-jesus', reason: { zh: '接着读 · 耶稣的埋葬：第一世纪的殡葬背景', en: "Next · The burial of Jesus: first-century burial background" } },
     { id: 'deeper/138-the-herods', reason: { zh: '背景 · 新约里的几个希律', en: "Background · The Herods of the New Testament" } },
     { id: 'deeper/109-the-cross-in-the-roman-world', reason: { zh: '相关一课 · 十字架在罗马世界里意味着什么', en: "Related lesson · What the cross meant in the Roman world" } },
     { id: 'curious/12-why-the-cross', reason: { zh: '相关一课 · 耶稣为什么死在十字架上？', en: "Related lesson · Why did Jesus die on a cross?" } },
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史与考古能说明什么、不能说明什么', en: "Checking the evidence · What history and archaeology can and cannot show" } },
+    { id: 'deeper/256-centurions', reason: { zh: '接着读 · 百夫长：新约里的罗马军官', en: "Next · Centurions: Roman officers in the New Testament" } },
   ],
   'deeper/157-the-questions-jesus-asked': [
     { id: 'deeper/04-leading-a-study', reason: { zh: '背景 · 怎样带一次尊重经文、也尊重人的查经', en: "Background · How to lead a Bible study that respects both the text and the people" } },
@@ -2938,6 +2938,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/198-liang-fa', reason: { zh: '接着读 · 梁发：刻字工人和第一位华人新教传道人', en: "Next · Liang Fa: the woodblock carver who became the first Chinese Protestant evangelist" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '背景 · 圣经怎样来到中文世界', en: "Background · How the Bible came into Chinese" } },
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
+  ],
+  'deeper/256-centurions': [
+    { id: 'deeper/148-the-burial-of-jesus', reason: { zh: '接着读 · 耶稣的埋葬：第一世纪的殡葬背景', en: "Next · The burial of Jesus: first-century burial background" } },
+    { id: 'curious/94-outsiders-faith', reason: { zh: '相关一课 · 两个外族人的信心：百夫长和迦南妇人', en: "Related lesson · The faith of two outsiders: the centurion and the Canaanite woman" } },
+    { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
+    { id: 'deeper/109-the-cross-in-the-roman-world', reason: { zh: '背景 · 十字架在罗马世界里意味着什么', en: "Background · What the cross meant in the Roman world" } },
   ],
 };
 
