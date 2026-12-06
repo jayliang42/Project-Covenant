@@ -1423,9 +1423,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
     { id: 'new/25-growing-in-character', reason: { zh: '背景 · 品格的成长：圣灵所结的果子', en: "Background · Growing in character: the fruit of the Spirit" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
-    { id: 'new/59-shame', reason: { zh: '接着读 · 羞耻感：神怎样遮盖和医治', en: "Next · Shame: how God covers and heals" } },
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'new/97-complaining-and-lament', reason: { zh: '相关一课 · 想抱怨的时候：发怨言和向神倾诉有什么分别？', en: "Related lesson · When you want to complain: grumbling and pouring out your heart to God" } },
+    { id: 'new/101-patience', reason: { zh: '接着读 · 学习忍耐：对人、对事，也对自己', en: "Next · Learning patience: with people, with circumstances, and with ourselves" } },
   ],
   'curious/53-i-am-sayings': [
     { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
@@ -3322,6 +3322,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/90-naboth', reason: { zh: '接着读 · 拿伯的葡萄园：贪心、假见证和神的公义', en: "Next · Naboth's vineyard: greed, false witness, and God's justice" } },
     { id: 'curious/131-widow-of-nain', reason: { zh: '相关一课 · 拿因城的寡妇：主看见她，就怜悯她', en: "Related lesson · The widow of Nain: when the Lord saw her, he had compassion" } },
     { id: 'curious/51-elisha-and-naaman', reason: { zh: '相关一课 · 以利沙和乃缦：在约旦河里沐浴七回', en: "Related lesson · Elisha and Naaman: washing seven times in the Jordan" } },
+  ],
+  'new/101-patience': [
+    { id: 'new/59-shame', reason: { zh: '接着读 · 羞耻感：神怎样遮盖和医治', en: "Next · Shame: how God covers and heals" } },
+    { id: 'new/25-growing-in-character', reason: { zh: '相关一课 · 品格的成长：圣灵所结的果子', en: "Related lesson · Growing in character: the fruit of the Spirit" } },
+    { id: 'new/60-love', reason: { zh: '相关一课 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Related lesson · Love is patient: reading 1 Corinthians 13" } },
+    { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
   ],
 };
 

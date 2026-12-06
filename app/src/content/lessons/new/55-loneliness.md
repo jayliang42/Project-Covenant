@@ -6,7 +6,7 @@ summary:
   zh: "搬到一个新城市、在外地读书工作、家人不理解自己的信仰，都可能让人觉得很孤单。圣经里的人也经历过孤单：诗人说“没有人眷顾我”，以利亚说“只剩下我一个人”，耶稣在客西马尼园里门徒睡着了，保罗在受审时“竟都离弃我”。本课看神怎样在孤单中同在，也看信徒怎样一步一步走出孤单。"
   en: "Moving to a new city, studying or working far from home, or having family who do not understand your faith can all leave you feeling lonely. People in the Bible knew loneliness too: a psalmist said “No one cares for my soul,” Elijah said “I, even I only, am left,” the disciples slept while Jesus prayed in Gethsemane, and at Paul's trial “all left me.” This lesson looks at how God is present in loneliness and how believers can take steps out of it."
 unit: living
-order: 40
+order: 41
 minutes: 6
 status: published
 review: checked
