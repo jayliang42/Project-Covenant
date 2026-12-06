@@ -6,7 +6,7 @@ summary:
   zh: "腓立比书 3 章里，保罗列出他从前引以为傲的一切：第八天受割礼、便雅悯支派、法利赛人、律法上的义无可指摘。然后他说，这些他都当作有损的，“因我以认识我主基督耶稣为至宝”。他承认自己还没有完全，只是“忘记背后，努力面前的，向着标竿直跑”。本课一段一段地读这一章。"
   en: "In Philippians 3 Paul lists everything he once took pride in: circumcised on the eighth day, of the tribe of Benjamin, a Pharisee, blameless in the righteousness of the law. Then he says he counts all of it as loss “for the excellency of the knowledge of Christ Jesus, my Lord.” He admits he is not yet perfect, but “forgetting the things which are behind, and stretching forward to the things which are before, I press on toward the goal.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 61
+order: 62
 minutes: 7
 status: published
 review: checked
