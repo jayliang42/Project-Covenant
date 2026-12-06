@@ -2111,7 +2111,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'curious/44-moses', reason: { zh: '入门 · 摩西：从尼罗河里的篮子到尼波山顶', en: "First look · Moses: from a basket on the Nile to the top of Mount Nebo" } },
-    { id: 'deeper/203-church-money', reason: { zh: '接着读 · 管理教会的钱：忠心、透明和可信', en: "Next · Handling the church's money: faithful, transparent, and trustworthy" } },
+    { id: 'deeper/249-when-leaders-are-tired', reason: { zh: '接着读 · 带领的人也会累：休息、界限和求助', en: "Next · Leaders get tired too: rest, limits, and asking for help" } },
   ],
   'deeper/170-borrowing-and-lending': [
     { id: 'new/17-money-and-giving', reason: { zh: '入门 · 金钱和奉献', en: "First look · Money and giving" } },
@@ -2884,6 +2884,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/181-cyril-and-methodius', reason: { zh: '接着读 · 西里尔和美多德：为斯拉夫人造字译经', en: "Next · Cyril and Methodius: an alphabet and a Bible for the Slavs" } },
     { id: 'deeper/32-east-and-west', reason: { zh: '相关一课 · 东方和西方：1054 年的大分裂', en: "Related lesson · East and West: the great schism of 1054" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
+  ],
+  'deeper/249-when-leaders-are-tired': [
+    { id: 'deeper/203-church-money', reason: { zh: '接着读 · 管理教会的钱：忠心、透明和可信', en: "Next · Handling the church's money: faithful, transparent, and trustworthy" } },
+    { id: 'new/42-rest-and-sabbath', reason: { zh: '相关一课 · 停下来：安息、休息和睡觉', en: "Related lesson · Stopping: Sabbath, rest, and sleep" } },
+    { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
+    { id: 'deeper/169-sharing-the-load', reason: { zh: '相关一课 · 分担服事：叶忒罗给摩西的建议', en: "Related lesson · Sharing the load: Jethro's advice to Moses" } },
   ],
 };
 
