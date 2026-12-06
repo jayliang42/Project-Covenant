@@ -6,7 +6,7 @@ summary:
   zh: "圣经里常提到衣服：穷人的外衣当了当头，日落以前要还给他；耶稣的里衣没有缝儿，兵丁为它拈阄；“腰里要束上带”是预备行动的意思；以利亚把外衣搭在以利沙身上；以色列人要在衣服边上做䍁子。本课从经文看圣经时代的衣着，也看这些细节怎样帮助我们读懂经文。"
   en: "Clothing comes up often in the Bible: a poor man's cloak taken in pledge had to be returned before sunset; Jesus' seamless tunic was gambled for by soldiers; “let your waist be dressed” meant being ready for action; Elijah threw his mantle over Elisha; Israelites wore fringes on their garments. This lesson looks at clothing in Bible times from the texts themselves, and at how these details help us read Scripture."
 unit: background
-order: 20
+order: 21
 minutes: 7
 status: published
 review: checked

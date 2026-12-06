@@ -1149,6 +1149,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation" } },
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '相关一课 · 登山宝训：一段一段读马太福音 5–7 章', en: "Related lesson · The Sermon on the Mount, section by section" } },
     { id: 'deeper/122-the-water-thread', reason: { zh: '接着读 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Next · The water thread" } },
+    { id: 'deeper/319-lamps-in-the-bible', reason: { zh: '背景 · 圣经里的灯：橄榄油、灯台和夜里不灭的灯', en: "Background · Lamps in the Bible: olive oil, lampstands, and lamps that burn through the night" } },
   ],
   'new/41-ascended-and-coming-again': [
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '背景 · 我信耶稣基督，上帝的独生子', en: "Background · I believe in Jesus Christ, his only Son" } },
@@ -2166,6 +2167,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/71-guide-matthew', reason: { zh: '读深一点 · 逐卷导读：马太福音', en: "Going deeper · Book guide: Matthew" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
     { id: 'curious/113-jesus-washes-feet', reason: { zh: '接着读 · 耶稣为门徒洗脚：“我给你们作了榜样”', en: "Next · Jesus washes his disciples' feet: “I have given you an example”" } },
+    { id: 'deeper/319-lamps-in-the-bible', reason: { zh: '背景 · 圣经里的灯：橄榄油、灯台和夜里不灭的灯', en: "Background · Lamps in the Bible: olive oil, lampstands, and lamps that burn through the night" } },
   ],
   'new/79-online-and-in-person': [
     { id: 'new/44-listening-to-a-sermon', reason: { zh: '接着读 · 怎样听讲道', en: "Next · How to listen to a sermon" } },
@@ -2493,7 +2495,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/192-houses-in-the-bible': [
     { id: 'deeper/105-the-land-of-the-bible', reason: { zh: '背景 · 圣经的地理：山地、谷地、湖和沙漠', en: "Background · The geography of the Bible: hills, valleys, a lake, and the wilderness" } },
     { id: 'new/49-hospitality', reason: { zh: '相关一课 · 接待：打开家门和饭桌', en: "Related lesson · Hospitality: opening your door and your table" } },
-    { id: 'deeper/193-food-in-the-bible', reason: { zh: '接着读 · 圣经里的饮食：饼、鱼、油和酒', en: "Next · Food in the Bible: bread, fish, oil, and wine" } },
+    { id: 'deeper/319-lamps-in-the-bible', reason: { zh: '接着读 · 圣经里的灯：橄榄油、灯台和夜里不灭的灯', en: "Next · Lamps in the Bible: olive oil, lampstands, and lamps that burn through the night" } },
   ],
   'deeper/193-food-in-the-bible': [
     { id: 'deeper/118-the-bread-thread', reason: { zh: '读深一点 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Going deeper · The bread thread: from manna in the wilderness to “the bread of life”" } },
@@ -3624,6 +3626,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/72-david-and-jonathan', reason: { zh: '接着读 · 大卫和约拿单：立约的友谊', en: "Next · David and Jonathan: a covenant friendship" } },
     { id: 'curious/21-david-and-the-psalms', reason: { zh: '相关一课 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Related lesson · David and the Psalms: a shepherd, a king, and his songs" } },
     { id: 'curious/89-jehoshaphat', reason: { zh: '相关一课 · 约沙法：“我们的眼目单仰望你”', en: "Related lesson · Jehoshaphat: “our eyes are on you”" } },
+  ],
+  'deeper/319-lamps-in-the-bible': [
+    { id: 'deeper/193-food-in-the-bible', reason: { zh: '接着读 · 圣经里的饮食：饼、鱼、油和酒', en: "Next · Food in the Bible: bread, fish, oil, and wine" } },
+    { id: 'deeper/119-the-light-thread', reason: { zh: '读深一点 · 光的主线：从“要有光”到“不再有黑夜”', en: "Going deeper · The light thread: from “Let there be light” to “There will be no night”" } },
+    { id: 'curious/83-matthew-25', reason: { zh: '相关一课 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Related lesson · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
   ],
 };
 
