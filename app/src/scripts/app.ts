@@ -3104,6 +3104,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/166-the-cup-thread', reason: { zh: '相关一课 · 杯的主线：从“福杯满溢”到“新约的杯”', en: "Related lesson · The cup thread: from “my cup runs over” to “the cup of the new covenant”" } },
     { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
     { id: 'deeper/129-the-bride-thread', reason: { zh: '相关一课 · 新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵', en: "Related lesson · The bridegroom and bride thread: from the marriage in Eden to the wedding supper of the Lamb" } },
+    { id: 'deeper/287-the-heart-thread', reason: { zh: '接着读 · 心的主线：从“石心”到“写在心上”', en: "Next · The heart thread: from “the stony heart” to “written in their heart”" } },
   ],
   'deeper/274-matthew-6': [
     { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
@@ -3234,6 +3235,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
     { id: 'new/97-complaining-and-lament', reason: { zh: '相关一课 · 想抱怨的时候：发怨言和向神倾诉有什么分别？', en: "Related lesson · When you want to complain: grumbling and pouring out your heart to God" } },
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '读深一点 · 马可福音（一）：这到底是谁？（1:1–8:26）', en: "Going deeper · Mark (1): Who then is this? (1:1–8:26)" } },
+  ],
+  'deeper/287-the-heart-thread': [
+    { id: 'deeper/232-jeremiah-31', reason: { zh: '读深一点 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Going deeper · Reading Jeremiah 31: an everlasting love and a new covenant" } },
+    { id: 'deeper/257-ezekiel-37', reason: { zh: '读深一点 · 读以西结书 37 章：这些骸骨能复活吗？', en: "Going deeper · Reading Ezekiel 37: can these bones live?" } },
+    { id: 'deeper/250-psalm-51', reason: { zh: '相关一课 · 读诗篇 51 篇：神啊，求你为我造清洁的心', en: "Related lesson · Reading Psalm 51: create in me a clean heart, O God" } },
+    { id: 'deeper/103-the-image-thread', reason: { zh: '相关一课 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Related lesson · The image thread: from “in God's image” to “transformed into the same image”" } },
   ],
 };
 
