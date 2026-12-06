@@ -3210,10 +3210,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
   ],
   'curious/124-cleansing-the-temple': [
-    { id: 'curious/103-jairus-and-the-woman', reason: { zh: '接着读 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Next · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
     { id: 'deeper/251-the-temple-in-jesus-day', reason: { zh: '背景 · 耶稣时代的圣殿：外院、栏杆和所罗门的廊下', en: "Background · The temple in Jesus' day: the outer court, the barrier, and Solomon's porch" } },
     { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus: from the entry to the empty tomb" } },
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
+    { id: 'curious/135-the-officials-son', reason: { zh: '接着读 · 大臣的儿子：回去吧，你的儿子活了！', en: "Next · The official's son: go your way, your son lives" } },
   ],
   'curious/125-feeding-the-five-thousand': [
     { id: 'curious/104-walking-on-the-water', reason: { zh: '接着读 · 耶稣在海面上走：彼得的一步和“主啊，救我！”', en: "Next · Jesus walks on the sea: Peter's step and “Lord, save me!”" } },
@@ -3365,6 +3365,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/213-psalm-8', reason: { zh: '读深一点 · 读诗篇 8 篇：人算什么，你竟顾念他？', en: "Going deeper · Reading Psalm 8: what is man, that you think of him?" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
+  ],
+  'curious/135-the-officials-son': [
+    { id: 'curious/103-jairus-and-the-woman', reason: { zh: '接着读 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Next · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
+    { id: 'curious/118-wedding-at-cana', reason: { zh: '先读 · 迦拿的婚宴：耶稣行的头一件神迹', en: "Read first · The wedding at Cana: the first of Jesus' signs" } },
+    { id: 'deeper/115-telling-time-in-the-bible', reason: { zh: '背景 · 圣经里的时间：巳初、午正、四更天', en: "Background · Telling time in the Bible: the third hour, the sixth hour, the fourth watch" } },
+    { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
   ],
 };
 

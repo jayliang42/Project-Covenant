@@ -6,7 +6,7 @@ summary:
   zh: "一个法利赛人请耶稣吃饭，城里一个被看作罪人的女人进来，站在耶稣背后哭，用眼泪湿了他的脚，用头发擦干，又抹上香膏。主人心里看不起她，耶稣就讲了一个两人欠债的比喻。本课读路加福音 7:36-50，看耶稣怎样对待这个女人，也看我们怎样回应神的赦免。"
   en: "A Pharisee invited Jesus to a meal, and a woman of the city known as a sinner came in, stood behind Jesus weeping, wet his feet with her tears, wiped them with her hair, and anointed them with ointment. The host looked down on her in his heart, so Jesus told a parable about two debtors. This lesson reads Luke 7:36-50, seeing how Jesus treated this woman and how we respond to God's forgiveness."
 unit: jesus
-order: 27
+order: 28
 minutes: 6
 status: published
 review: checked

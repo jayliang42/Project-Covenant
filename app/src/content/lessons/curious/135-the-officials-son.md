@@ -1,0 +1,77 @@
+---
+title:
+  zh: "大臣的儿子：回去吧，你的儿子活了！"
+  en: "The official's son: go your way, your son lives"
+summary:
+  zh: "耶稣又到了迦拿。一个大臣的儿子在迦百农病得快要死了，他赶来求耶稣下去医治。耶稣没有跟他去，只说：“回去吧，你的儿子活了！”那人信了耶稣的话就回去，路上仆人来报信，说孩子活了，热退的时间正是耶稣说话的那一刻。这是约翰福音记载的第二件神迹。本课读约翰福音 4:46-54。"
+  en: "Jesus came again to Cana. An official's son lay dying in Capernaum, and the man hurried to ask Jesus to come and heal him. Jesus did not go with him; he said only, “Go your way. Your son lives.” The man believed Jesus' word and went home. On the way his servants met him with news that the boy was alive, and the fever had left at the very hour Jesus spoke. This was the second sign recorded in John's Gospel. This lesson reads John 4:46-54."
+unit: jesus
+order: 13
+minutes: 5
+status: published
+review: checked
+art: lamp-light
+scripture:
+  - ref: 约翰福音 4:50
+    refEn: John 4:50
+    text:
+      zh: "耶稣对他说：“回去吧，你的儿子活了！”那人信耶稣所说的话就回去了。"
+      en: "Jesus said to him, “Go your way. Your son lives.” The man believed the word that Jesus spoke to him, and he went his way."
+  - ref: 约翰福音 4:53
+    refEn: John 4:53
+    text:
+      zh: "他便知道这正是耶稣对他说“你儿子活了”的时候；他自己和全家就都信了。"
+      en: "So the father knew that it was at that hour in which Jesus said to him, “Your son lives.” He believed, as did his whole house."
+reflect:
+  - { zh: "大臣还没有看见儿子好了，就“信耶稣所说的话”上路了。你有没有在还看不见结果时，凭着神的话往前走？", en: "The official “believed the word that Jesus spoke” and set off before he saw his son well. Have you ever moved forward on God's word before seeing the outcome?" }
+  - { zh: "他起初“信”了耶稣的话，后来又和全家“都信了”。你的信心是怎样一步一步长大的？", en: "He first believed Jesus' word, and later he and his whole household believed. How has your own faith grown step by step?" }
+check:
+  - q: { zh: "大臣求耶稣做什么？耶稣怎样回应？", en: "What did the official ask, and how did Jesus respond?" }
+    options:
+      - { zh: "求耶稣下去医治儿子；耶稣说“回去吧，你的儿子活了”", en: "He asked Jesus to come and heal his son; Jesus said, “Go your way. Your son lives”" }
+      - { zh: "求耶稣给他钱；耶稣拒绝了", en: "He asked for money; Jesus refused" }
+      - { zh: "求耶稣跟他回家；耶稣就跟他去了", en: "He asked Jesus to come home with him; Jesus went" }
+    answer: 0
+    explain: { zh: "见约翰福音 4:47-50。", en: "See John 4:47-50." }
+  - q: { zh: "孩子热退的时间是什么时候？", en: "When did the boy's fever leave?" }
+    options:
+      - { zh: "正是耶稣对大臣说“你儿子活了”的时候", en: "At the very hour Jesus told the official, “Your son lives”" }
+      - { zh: "大臣回到家以后", en: "After the official reached home" }
+      - { zh: "第二个星期", en: "The following week" }
+    answer: 0
+    explain: { zh: "见约翰福音 4:52-53。", en: "See John 4:52-53." }
+---
+
+## 又到了迦拿 | Back in Cana
+
+“耶稣又到了加利利的迦拿，就是他从前变水为酒的地方”（约 4:46）。“迦拿的婚宴：耶稣行的头一件神迹”一课讲了第一件神迹。<br>
+“Jesus came therefore again to Cana of Galilee, where he made the water into wine” (John 4:46). The lesson on the wedding at Cana tells of the first sign.
+
+“有一个大臣，他的儿子在迦百农患病。他听见耶稣从犹太到了加利利，就来见他，求他下去医治他的儿子，因为他儿子快要死了”（约 4:46-47）。英文 WEB 译本称他为“贵族”（nobleman），可能是在王室底下做事的官员。<br>
+“There was a certain nobleman whose son was sick at Capernaum. When he heard that Jesus had come out of Judea into Galilee, he went to him, and begged him that he would come down and heal his son, for he was at the point of death” (John 4:46-47). The Chinese Union Version calls him a “high official”; he was probably someone serving in the royal administration.
+
+## “先生，求你……就下去” | “Sir, come down”
+
+耶稣先说：“若不看见神迹奇事，你们总是不信。”（约 4:48）。这句话是对“你们”说的，指着当时只想看神迹的众人。<br>
+Jesus first said, “Unless you see signs and wonders, you will in no way believe” (John 4:48). The words are addressed to “you” in the plural, the crowds who only wanted to see signs.
+
+这位父亲没有辩论，只是再求：“先生，求你趁着我的孩子还没有死就下去。”（约 4:49）。他心里只有一件事：孩子快不行了。<br>
+The father did not argue; he only pleaded again: “Sir, come down before my child dies” (John 4:49). He had only one thing on his mind: his child was dying.
+
+## 信了这话，就回去 | Believing the word, he went
+
+“耶稣对他说”：“回去吧，你的儿子活了！”“那人信耶稣所说的话就回去了”（约 4:50）。耶稣没有跟他走，没有摸孩子，只说了一句话。这位父亲要带着这句话，走回迦百农。<br>
+“Jesus said to him,” “Go your way. Your son lives.” “The man believed the word that Jesus spoke to him, and he went his way” (John 4:50). Jesus did not go with him or touch the child; he spoke one sentence. The father had to walk back to Capernaum carrying only that word.
+
+## 就在那个时候 | At that very hour
+
+“正下去的时候，他的仆人迎见他，说他的儿子活了”（约 4:51）。他问孩子什么时候好起来，仆人说：“昨日未时热就退了。”（约 4:52）。英文译本作“第七时”。“圣经里的时间：巳初、午正、四更天”一课介绍了这种计时的方法。<br>
+“As he was now going down, his servants met him and reported, saying” “Your child lives!” (John 4:51). He asked when the boy had begun to recover, and they said, “Yesterday at the seventh hour, the fever left him” (John 4:52). The Chinese Union Version renders the hour with a traditional Chinese time name. The lesson on telling time in the Bible explains this way of counting hours.
+
+他便知道，热退的时候“正是耶稣对他说”“你儿子活了”的那一刻；“他自己和全家就都信了”（约 4:53）。他起初信了耶稣的一句话；看见话应验以后，他和全家都信了耶稣。<br>
+“So the father knew that it was at that hour in which Jesus said to him,” “Your son lives.” “He believed, as did his whole house” (John 4:53). At first he believed one word of Jesus; after seeing it fulfilled, he and his whole household believed in Jesus.
+
+## 第二件神迹 | The second sign
+
+约翰说：“这是耶稣在加利利行的第二件神迹”（约 4:54）。约翰福音称耶稣行的这些事为“神迹”，英文 WEB 译本作 sign，就是“记号”；它们指向耶稣是谁。这一次，耶稣的话隔着一段路也有能力。“耶稣说“我是……”：约翰福音里的七句话”一课和“逐卷导读：约翰福音”一课介绍约翰福音的写法。<br>
+John says, “This is again the second sign that Jesus did, having come out of Judea into Galilee” (John 4:54). John calls Jesus' miracles “signs,” pointing to who Jesus is. This time Jesus' word had power across a distance. The lesson on the seven “I am” sayings and the book guide to John introduce how John's Gospel is written.

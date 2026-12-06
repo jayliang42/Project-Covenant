@@ -6,7 +6,7 @@ summary:
   zh: "马可福音第十章接连记了两件事：门徒拦阻人带小孩子来见耶稣，耶稣却抱起他们祝福；一个从小遵守诫命的有钱人来问怎样得永生，最后忧忧愁愁地走了。门徒希奇地问：“这样谁能得救呢？”本课读这两个故事，看耶稣怎样说人进入神的国。"
   en: "Mark 10 records two events side by side. The disciples tried to stop people bringing children to Jesus, but he took the children in his arms and blessed them. Then a wealthy man who had kept the commandments since youth asked how to inherit eternal life, and went away sorrowful. The astonished disciples asked, “Then who can be saved?” This lesson reads both stories and sees what Jesus said about entering God's kingdom."
 unit: jesus
-order: 28
+order: 29
 minutes: 6
 status: published
 review: checked
