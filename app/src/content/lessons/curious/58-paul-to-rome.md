@@ -6,7 +6,7 @@ summary:
   zh: "保罗一直想去罗马。他最后是作为囚犯去的：在耶路撒冷被捕，受审多次，上告凯撒，坐船时遇上风暴，在米利大岛船破，最后到了罗马。使徒行传结束的时候，保罗在租来的房子里“放胆传讲神国的道……并没有人禁止”。本课读使徒行传最后几章的故事。"
   en: "Paul had long wanted to go to Rome. In the end he went as a prisoner: arrested in Jerusalem, tried several times, appealing to Caesar, caught in a storm at sea, shipwrecked on Malta, and finally arriving in Rome. Acts ends with Paul in a rented house “preaching God's Kingdom ... without hindrance.” This lesson reads the story of the last chapters of Acts."
 unit: story-end
-order: 17
+order: 18
 minutes: 7
 status: published
 review: checked

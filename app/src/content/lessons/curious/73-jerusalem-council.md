@@ -6,7 +6,7 @@ summary:
   zh: "越来越多外邦人信了耶稣。有人说：“你们若不按摩西的规条受割礼，不能得救。”这个问题关系到福音的根本，早期教会为此在耶路撒冷开会。彼得、巴拿巴、保罗和雅各都发了言，最后写了一封让外邦信徒“欢喜”的信。本课读使徒行传 15 章，看早期教会怎样一起处理一个大分歧。"
   en: "More and more Gentiles were coming to faith in Jesus. Some said, “Unless you are circumcised after the custom of Moses, you can't be saved.” The question went to the heart of the gospel, and the early church met in Jerusalem to address it. Peter, Barnabas, Paul, and James all spoke, and in the end they wrote a letter that made the Gentile believers “rejoice.” This lesson reads Acts 15 and sees how the early church worked through a major disagreement together."
 unit: story-end
-order: 9
+order: 10
 minutes: 7
 status: published
 review: checked

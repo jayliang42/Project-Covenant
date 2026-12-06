@@ -1473,8 +1473,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '动手做 · 陪伴一位初信的人：一对一的门徒训练', en: "Try it · Walking with a new believer: one-to-one discipleship" } },
     { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
-    { id: 'curious/73-jerusalem-council', reason: { zh: '接着读 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Next · The Jerusalem council: must Gentiles keep the law first?" } },
     { id: 'curious/102-pauls-co-workers', reason: { zh: '相关一课 · 保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马', en: "Related lesson · Paul's co-workers: Epaphroditus, Epaphras, Onesiphorus, Mark, and Demas" } },
+    { id: 'curious/116-lystra', reason: { zh: '接着读 · 路司得：被当作神，又被石头打', en: "Next · Lystra: hailed as gods, then stoned" } },
   ],
   'deeper/137-adoption': [
     { id: 'deeper/121-providence', reason: { zh: '接着读 · 神的护理：神怎样托住并引导万事', en: "Next · Providence: how God upholds and guides all things" } },
@@ -3027,6 +3027,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
     { id: 'deeper/138-the-herods', reason: { zh: '背景 · 新约里的几个希律', en: "Background · The Herods of the New Testament" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
+  ],
+  'curious/116-lystra': [
+    { id: 'curious/73-jerusalem-council', reason: { zh: '接着读 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Next · The Jerusalem council: must Gentiles keep the law first?" } },
+    { id: 'curious/66-timothy', reason: { zh: '相关一课 · 提摩太：年轻的同工', en: "Related lesson · Timothy: a young co-worker" } },
+    { id: 'deeper/165-how-god-reveals-himself', reason: { zh: '读深一点 · 神怎样让人认识他：受造之物、良心、圣经和基督', en: "Going deeper · How God makes himself known: creation, conscience, Scripture, and Christ" } },
+    { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '相关一课 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Related lesson · Paul in Athens: Stoics, Epicureans, and the gospel" } },
   ],
 };
 

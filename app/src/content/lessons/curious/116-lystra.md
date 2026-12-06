@@ -1,0 +1,80 @@
+---
+title:
+  zh: "路司得：被当作神，又被石头打"
+  en: "Lystra: hailed as gods, then stoned"
+summary:
+  zh: "保罗和巴拿巴在路司得医好了一个生来瘸腿的人。众人以为神降临了，要向他们献祭。两位使徒撕开衣裳，喊着说：“我们也是人。”没过多久，众人又被挑唆，用石头打保罗，把他拖到城外。本课读使徒行传 14 章，看使徒怎样面对称赞和逼迫，也看他们怎样向不认识圣经的人讲神。"
+  en: "At Lystra, Paul and Barnabas healed a man lame from birth. The crowd thought the gods had come down and wanted to offer sacrifices to them. The apostles tore their clothes and cried out, “We also are men.” Soon afterward the crowd was stirred up, stoned Paul, and dragged him out of the city. This lesson reads Acts 14, seeing how the apostles faced both praise and persecution, and how they spoke of God to people who did not know the Scriptures."
+unit: story-end
+order: 9
+minutes: 6
+status: published
+review: checked
+art: weighing-evidence
+scripture:
+  - ref: 使徒行传 14:15
+    refEn: Acts 14:15
+    text:
+      zh: "“诸君，为什么做这事呢？我们也是人，性情和你们一样。我们传福音给你们，是叫你们离弃这些虚妄，归向那创造天、地、海，和其中万物的永生神。"
+      en: "“Men, why are you doing these things? We also are men of like passions with you, and bring you good news, that you should turn from these vain things to the living God, who made the sky, the earth, the sea, and all that is in them;"
+  - ref: 使徒行传 14:22
+    refEn: Acts 14:22
+    text:
+      zh: "坚固门徒的心，劝他们恒守所信的道；又说：“我们进入神的国，必须经历许多艰难。”"
+      en: "strengthening the souls of the disciples, exhorting them to continue in the faith, and that through many afflictions we must enter into God’s Kingdom."
+reflect:
+  - { zh: "别人称赞你的时候，你怎样把荣耀归给神？", en: "When people praise you, how do you give the glory to God?" }
+  - { zh: "保罗被石头打以后，第二天又出发了，后来还回到路司得坚固门徒。是什么让人在受挫以后还能继续走下去？", en: "After being stoned, Paul set out again the next day, and later returned to Lystra to strengthen the disciples. What helps someone keep going after a setback?" }
+check:
+  - q: { zh: "路司得的众人看见瘸腿的人被医好，以为发生了什么？", en: "When the crowd at Lystra saw the lame man healed, what did they think had happened?" }
+    options:
+      - { zh: "神借着人形降临了", en: "The gods had come down in human form" }
+      - { zh: "医生来了", en: "A doctor had arrived" }
+      - { zh: "这是一场骗局", en: "It was a trick" }
+    answer: 0
+    explain: { zh: "见使徒行传 14:11。他们称巴拿巴为宙斯，称保罗为希耳米。", en: "See Acts 14:11. They called Barnabas Zeus and Paul Hermes (Jupiter and Mercury in the WEB)." }
+  - q: { zh: "保罗在路司得向众人讲神的时候，从哪里讲起？", en: "When Paul spoke of God to the crowd at Lystra, where did he begin?" }
+    options:
+      - { zh: "神创造天地海，又从天降雨、赏赐丰年", en: "God who made sky, earth, and sea, and gives rain and fruitful seasons" }
+      - { zh: "摩西律法的细节", en: "Details of the law of Moses" }
+      - { zh: "以色列的家谱", en: "Israel's genealogies" }
+    answer: 0
+    explain: { zh: "见使徒行传 14:15-17。", en: "See Acts 14:15-17." }
+---
+
+## 生来瘸腿的人 | A man lame from birth
+
+“路司得城里坐着一个两脚无力的人，生来是瘸腿的，从来没有走过。”他听保罗讲道，保罗看他有信心，就大声说：“你起来，两脚站直！”“那人就跳起来，而且行走”（徒 14:8-10）。<br>
+“At Lystra a certain man sat, impotent in his feet, a cripple from his mother’s womb, who never had walked.” He listened to Paul speak, and Paul, seeing that he had faith, said with a loud voice, “Stand upright on your feet!” “He leaped up and walked” (Acts 14:8-10).
+
+## “有神借着人形降临” | “The gods have come down”
+
+众人看见了，就用本地的吕高尼话大声说：“有神借着人形降临在我们中间了。”他们称巴拿巴为宙斯，称保罗为希耳米（英文 WEB 译本用的是罗马的名字朱庇特和墨丘利），因为保罗说话领首。城外宙斯庙的祭司牵着牛、拿着花圈来，要向他们献祭（徒 14:11-13）。<br>
+Seeing this, the crowd cried out in the local Lycaonian language, “The gods have come down to us in the likeness of men!” They called Barnabas Zeus and Paul Hermes (the WEB uses the Roman names, Jupiter and Mercury), because Paul was the chief speaker. The priest from the temple outside the city brought oxen and garlands to offer sacrifice to them (Acts 14:11-13).
+
+## “我们也是人” | “We also are men”
+
+巴拿巴和保罗听见，就撕开衣裳，跳进众人中间，喊着说：“诸君，为什么做这事呢？我们也是人，性情和你们一样”（徒 14:14-15）。被人当作神来敬拜，是很大的试探；两位使徒立刻拒绝了。<br>
+When Barnabas and Paul heard, they tore their clothes and rushed into the crowd, crying out, “Men, why are you doing these things? We also are men of like passions with you” (Acts 14:14-15). Being worshipped as gods was a great temptation, and the apostles refused it at once.
+
+## 向不认识圣经的人讲神 | Speaking of God to those without the Scriptures
+
+在会堂里，保罗常从旧约讲起。路司得的这些人却不认识圣经，所以他从他们每天看得见的事讲起：神是“创造天、地、海，和其中万物的永生神”；“他在从前的世代，任凭万国各行其道；然而为自己未尝不显出证据来，就如常施恩惠，从天降雨，赏赐丰年，叫你们饮食饱足，满心喜乐”（徒 14:15-17）。<br>
+In synagogues Paul usually began from the Old Testament. These people at Lystra did not know the Scriptures, so he began with what they saw every day: God is “the living God, who made the sky, the earth, the sea, and all that is in them”; “who in the generations gone by allowed all the nations to walk in their own ways. Yet he didn’t leave himself without witness, in that he did good and gave you rains from the sky and fruitful seasons, filling our hearts with food and gladness” (Acts 14:15-17).
+
+雨水、收成、饮食和喜乐，都是神良善的见证。“神怎样让人认识他：受造之物、良心、圣经和基督”一课讲这个题目。<br>
+Rain, harvests, food, and gladness are all witnesses to God's goodness. The lesson on how God reveals himself takes up this subject.
+
+## 从称赞到石头 | From praise to stones
+
+可是不久，从安提阿和以哥念来的一些犹太人挑唆众人，“就用石头打保罗，以为他是死了，便拖到城外”（徒 14:19）。同一群人，前一刻要献祭，后一刻却拿起了石头。<br>
+Yet soon some Jews from Antioch and Iconium stirred up the crowd, and “they stoned Paul, and dragged him out of the city, supposing that he was dead” (Acts 14:19). The same crowd that wanted to offer sacrifice now picked up stones.
+
+“门徒正围着他，他就起来，走进城去。第二天，同巴拿巴往特庇去”（徒 14:20）。后来他们还回到路司得、以哥念、安提阿，“坚固门徒的心，劝他们恒守所信的道；又说”：“我们进入神的国，必须经历许多艰难。”（徒 14:22）。<br>
+“But as the disciples stood around him, he rose up, and entered into the city. On the next day he went out with Barnabas to Derbe” (Acts 14:20). Later they even returned to Lystra, Iconium, and Antioch, “strengthening the souls of the disciples, exhorting them to continue in the faith, and that through many afflictions we must enter into God’s Kingdom” (Acts 14:22).
+
+多年以后，保罗在写给提摩太的信里还提起“我在安提阿、以哥念、路司得所遭遇的逼迫、苦难”，又说：“从这一切苦难中，主都把我救出来了”（提后 3:11）。提摩太就是路司得一带的人（徒 16:1）。<br>
+Years later, writing to Timothy, Paul still recalled “those things that happened to me at Antioch, Iconium, and Lystra,” and said, “The Lord delivered me out of them all” (2 Timothy 3:11). Timothy himself came from the area of Lystra (Acts 16:1).
+
+“巴拿巴：劝慰子”一课讲保罗的这位同伴，“提摩太：年轻的同工”一课讲从路司得出来的提摩太，“神怎样让人认识他：受造之物、良心、圣经和基督”一课讲神怎样借着受造之物向人显明自己。<br>
+The lesson on Barnabas tells of Paul's companion, the lesson on Timothy tells of the young man from Lystra, and the lesson on how God reveals himself discusses how God makes himself known through creation.
