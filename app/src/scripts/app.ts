@@ -507,7 +507,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关一课 · 祭祖和礼仪之争', en: "Related lesson · Ancestor rites and the Rites Controversy" } },
     { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖', en: "Related lesson · Qingming, New Year, and ancestral rites" } },
     { id: 'deeper/184-xi-shengmo', reason: { zh: '相关一课 · 席胜魔：山西的读书人、戒烟局和牧师', en: "Related lesson · Xi Shengmo: a Shanxi scholar, opium refuges, and a pastor" } },
-    { id: 'deeper/198-liang-fa', reason: { zh: '接着读 · 梁发：刻字工人和第一位华人新教传道人', en: "Next · Liang Fa: the woodblock carver who became the first Chinese Protestant evangelist" } },
+    { id: 'deeper/255-robert-morrison', reason: { zh: '接着读 · 马礼逊：翻译圣经、编字典，等候第一位信徒', en: "Next · Robert Morrison: translating the Bible, compiling a dictionary, and waiting for the first believer" } },
   ],
   'deeper/35-marriage-divorce-remarriage': [
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕和和好', en: "Related lesson · Forgiveness and reconciliation" } },
@@ -2933,6 +2933,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/26-guide-john', reason: { zh: '背景 · 逐卷导读：约翰福音', en: "Background · Book guide: John" } },
     { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
+  ],
+  'deeper/255-robert-morrison': [
+    { id: 'deeper/198-liang-fa', reason: { zh: '接着读 · 梁发：刻字工人和第一位华人新教传道人', en: "Next · Liang Fa: the woodblock carver who became the first Chinese Protestant evangelist" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '背景 · 圣经怎样来到中文世界', en: "Background · How the Bible came into Chinese" } },
+    { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
   ],
 };
 
