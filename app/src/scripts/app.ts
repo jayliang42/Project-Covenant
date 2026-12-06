@@ -2021,6 +2021,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
+    { id: 'new/98-when-you-dont-understand', reason: { zh: '相关一课 · 读经遇到看不懂的地方，怎么办？', en: "Related lesson · What to do when you don't understand a passage" } },
   ],
   'curious/78-nahum': [
     { id: 'curious/57-hosea', reason: { zh: '接着读 · 何西阿：不肯放手的爱', en: "Next · Hosea: a love that will not let go" } },
@@ -2983,6 +2984,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'deeper/132-the-tree-thread', reason: { zh: '读深一点 · 树的主线：从伊甸园的生命树到新耶路撒冷的生命树', en: "Going deeper · The tree thread: from the tree of life in Eden to the tree of life in the new Jerusalem" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '背景 · 逐卷导读：诗篇', en: "Background · Book guide: Psalms" } },
+  ],
+  'new/98-when-you-dont-understand': [
+    { id: 'new/01-reading-every-day', reason: { zh: '先读 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Read first · How to read a little every day (observe, interpret, apply)" } },
+    { id: 'deeper/155-reading-in-context', reason: { zh: '读深一点 · 读上下文：几节容易被单独拿出来读的经文', en: "Going deeper · Reading in context: verses easily lifted out of their setting" } },
+    { id: 'new/74-when-reading-feels-dry', reason: { zh: '相关一课 · 读经觉得枯燥的时候', en: "Related lesson · When Bible reading feels dry" } },
+    { id: 'deeper/20-original-languages-and-tools', reason: { zh: '读深一点 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Going deeper · Original languages and study tools: methods you can use without Hebrew or Greek" } },
   ],
 };
 
