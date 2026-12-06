@@ -2056,6 +2056,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/61-habakkuk', reason: { zh: '相关一课 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Related lesson · Habakkuk: a prophet who complained to God and ended up singing" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'deeper/152-the-wrath-of-god', reason: { zh: '读深一点 · 神的忿怒：慈爱的神为什么会发怒？', en: "Going deeper · The wrath of God: why would a loving God be angry?" } },
+    { id: 'deeper/328-psalm-37', reason: { zh: '读深一点 · 读诗篇 37 篇：不要心怀不平，当将你的事交托耶和华', en: "Going deeper · Reading Psalm 37: don't fret; commit your way to Yahweh" } },
   ],
   'new/74-when-reading-feels-dry': [
     { id: 'new/01-reading-every-day', reason: { zh: '背景 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Background · How to read a little every day (observe, interpret, apply)" } },
@@ -3507,9 +3508,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
   ],
   'deeper/305-psalm-34': [
-    { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'curious/41-samuel-and-saul', reason: { zh: '背景 · 撒母耳和扫罗：以色列要一个王', en: "Background · Samuel and Saul: Israel asks for a king" } },
+    { id: 'deeper/328-psalm-37', reason: { zh: '接着读 · 读诗篇 37 篇：不要心怀不平，当将你的事交托耶和华', en: "Next · Reading Psalm 37: don't fret; commit your way to Yahweh" } },
   ],
   'new/104-james-part-1': [
     { id: 'new/105-james-part-2', reason: { zh: '接着读 · 雅各书（二）：舌头、从上头来的智慧和忍耐（3–5 章）', en: "Next · James (2): The tongue, wisdom from above, and patience (chapters 3–5)" } },
@@ -3756,6 +3757,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
     { id: 'curious/69-rahab', reason: { zh: '背景 · 喇合：窗户上的朱红线绳', en: "Background · Rahab: the scarlet cord in the window" } },
     { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
+  ],
+  'deeper/328-psalm-37': [
+    { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
+    { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '相关问题 · 为什么恶人亨通，好人受苦？', en: "Related question · Why do the wicked prosper while good people suffer?" } },
+    { id: 'deeper/279-psalm-73', reason: { zh: '相关一课 · 读诗篇 73 篇：等我进了神的圣所', en: "Related lesson · Reading Psalm 73: until I entered God's sanctuary" } },
   ],
 };
 
