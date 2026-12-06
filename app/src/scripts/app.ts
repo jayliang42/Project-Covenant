@@ -3243,10 +3243,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/103-the-image-thread', reason: { zh: '相关一课 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Related lesson · The image thread: from “in God's image” to “transformed into the same image”" } },
   ],
   'curious/127-thessalonica-and-berea': [
-    { id: 'curious/88-apollos', reason: { zh: '接着读 · 亚波罗：有口才、也肯受教的传道人', en: "Next · Apollos: an eloquent preacher who was willing to learn" } },
     { id: 'deeper/155-reading-in-context', reason: { zh: '动手做 · 读上下文：几节容易被单独拿出来读的经文', en: "Try it · Reading in context: verses easily lifted out of their setting" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
     { id: 'deeper/90-guide-thessalonians', reason: { zh: '读深一点 · 逐卷导读：帖撒罗尼迦前后书', en: "Going deeper · Book guide: 1 and 2 Thessalonians" } },
+    { id: 'curious/128-corinth', reason: { zh: '接着读 · 哥林多：不要怕，只管讲，在这城里我有许多的百姓', en: "Next · Corinth: don't be afraid, speak, for I have many people in this city" } },
+  ],
+  'curious/128-corinth': [
+    { id: 'curious/88-apollos', reason: { zh: '接着读 · 亚波罗：有口才、也肯受教的传道人', en: "Next · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'curious/45-early-believers', reason: { zh: '相关一课 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Related lesson · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
+    { id: 'deeper/67-guide-1-corinthians', reason: { zh: '读深一点 · 逐卷导读：哥林多前书', en: "Going deeper · Book guide: 1 Corinthians" } },
+    { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
   ],
 };
 
