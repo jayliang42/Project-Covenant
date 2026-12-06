@@ -553,6 +553,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 跌倒以后怎样回来', en: "Related lesson · Coming back after a fall" } },
     { id: 'new/64-humility', reason: { zh: '接着读 · 谦卑：看自己合乎中道', en: "Next · Humility: thinking of yourself rightly" } },
     { id: 'deeper/197-the-seven-deadly-sins', reason: { zh: '读深一点 · 七罪宗：教会传统里的一份品格清单', en: "Going deeper · The seven deadly sins: a list of character from church tradition" } },
+    { id: 'deeper/324-the-seven-virtues', reason: { zh: '读深一点 · 七德：四种枢德和信、望、爱', en: "Going deeper · The seven virtues: four cardinal virtues and faith, hope, and love" } },
   ],
   'deeper/37-reading-narrative-and-law': [
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '相关一课 · 怎样在旧约里读出基督', en: "Related lesson · Reading Christ in the Old Testament" } },
@@ -2573,9 +2574,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/138-the-herods', reason: { zh: '背景 · 新约里的几个希律', en: "Background · The Herods of the New Testament" } },
   ],
   'deeper/197-the-seven-deadly-sins': [
-    { id: 'deeper/171-descended-to-the-dead', reason: { zh: '接着读 · “降在阴间”：使徒信经里一句有争议的话', en: "Next · “He descended to the dead”: a disputed line in the Apostles' Creed" } },
     { id: 'new/25-growing-in-character', reason: { zh: '相关一课 · 品格的成长：圣灵所结的果子', en: "Related lesson · Growing in character: the fruit of the Spirit" } },
     { id: 'new/66-evening-review', reason: { zh: '动手做 · 一天结束的时候：感恩、省察和交托', en: "Try it · At the end of the day: thanks, reflection, and rest" } },
+    { id: 'deeper/324-the-seven-virtues', reason: { zh: '接着读 · 七德：四种枢德和信、望、爱', en: "Next · The seven virtues: four cardinal virtues and faith, hope, and love" } },
   ],
   'deeper/198-liang-fa': [
     { id: 'deeper/183-hudson-taylor', reason: { zh: '接着读 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Next · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
@@ -3680,6 +3681,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/60-love', reason: { zh: '读深一点 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Going deeper · Love is patient: reading 1 Corinthians 13" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '相关一课 · 属灵恩赐今天还有吗？方言、预言和医病', en: "Related lesson · Are the spiritual gifts still given today? Tongues, prophecy, and healing" } },
+  ],
+  'deeper/324-the-seven-virtues': [
+    { id: 'deeper/171-descended-to-the-dead', reason: { zh: '接着读 · “降在阴间”：使徒信经里一句有争议的话', en: "Next · “He descended to the dead”: a disputed line in the Apostles' Creed" } },
+    { id: 'new/25-growing-in-character', reason: { zh: '动手做 · 品格的成长：圣灵所结的果子', en: "Try it · Growing in character: the fruit of the Spirit" } },
+    { id: 'new/60-love', reason: { zh: '相关一课 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Related lesson · Love is patient: reading 1 Corinthians 13" } },
   ],
 };
 
