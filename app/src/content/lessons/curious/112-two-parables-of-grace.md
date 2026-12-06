@@ -6,7 +6,7 @@ summary:
   zh: "彼得问耶稣：“我弟兄得罪我，我当饶恕他几次呢？到七次可以吗？”耶稣说：“到七十个七次。”接着讲了一个仆人被免了巨额的债，却不肯免同伴一点小债的比喻。后来，耶稣又讲了葡萄园的家主：最后一小时来的工人，和清早就来的人拿到一样的工钱。本课读马太福音 18 章和 20 章的这两个比喻，看神的恩典怎样超过我们的算计，也怎样改变我们待人的方式。"
   en: "Peter asked Jesus, “how often shall my brother sin against me, and I forgive him? Until seven times?” Jesus said, “until seventy times seven,” and told of a servant forgiven a huge debt who would not forgive a fellow servant a small one. Later Jesus told of a vineyard owner who paid the workers hired in the last hour the same as those who came at dawn. This lesson reads these two parables in Matthew 18 and 20 to see how God's grace goes beyond our reckoning and changes the way we treat others."
 unit: jesus
-order: 32
+order: 33
 minutes: 7
 status: published
 review: checked

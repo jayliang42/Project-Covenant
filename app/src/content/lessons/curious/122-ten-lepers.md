@@ -6,7 +6,7 @@ summary:
   zh: "耶稣往耶路撒冷去，路上有十个长大麻风的人远远地站着，高声求他怜悯。耶稣叫他们去给祭司察看，他们去的时候就洁净了。十个人里只有一个回来，俯伏在耶稣脚前感谢他，而这个人是撒马利亚人。耶稣问：“那九个在哪里呢？”本课读路加福音 17:11-19。"
   en: "On his way to Jerusalem, Jesus was met by ten men with leprosy who stood at a distance and called out for mercy. He told them to show themselves to the priests, and as they went they were cleansed. Only one came back and fell at Jesus' feet to thank him, and he was a Samaritan. Jesus asked, “Where are the nine?” This lesson reads Luke 17:11-19."
 unit: jesus
-order: 25
+order: 26
 minutes: 5
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "逾越节的晚上，耶稣知道自己离世归父的时候到了，“他既然爱世间属自己的人，就爱他们到底”。他离席站起来，拿手巾束腰，把水倒在盆里，一个一个洗门徒的脚。彼得说：“你永不可洗我的脚！”耶稣说：“我若不洗你，你就与我无分了。”洗完以后，他说：“我给你们作了榜样。”本课读约翰福音 13 章，看主怎样服事，也看我们怎样彼此服事。"
   en: "On Passover night, knowing that his hour had come to leave the world for the Father, Jesus, “having loved his own who were in the world, ... loved them to the end.” He rose from supper, wrapped a towel around his waist, poured water into a basin, and washed his disciples' feet one by one. Peter said, “You will never wash my feet!” Jesus answered, “If I don't wash you, you have no part with me.” Afterward he said, “I have given you an example.” This lesson reads John 13 to see how the Lord served, and how we are to serve one another."
 unit: jesus
-order: 36
+order: 37
 minutes: 6
 status: published
 review: checked
