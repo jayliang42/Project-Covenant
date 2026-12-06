@@ -713,7 +713,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/04-what-history-can-show', reason: { zh: '想查证 · 历史和考古能说明什么', en: "Checking the evidence · What history and archaeology can show" } },
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会和信经', en: "Background · The early church and the creeds" } },
     { id: 'deeper/73-guide-1-peter', reason: { zh: '相关一课 · 逐卷导读：彼得前书', en: "Related lesson · Book guide: 1 Peter" } },
-    { id: 'deeper/145-athanasius', reason: { zh: '接着读 · 亚他那修：五次被流放的主教', en: "Next · Athanasius: the bishop exiled five times" } },
+    { id: 'deeper/252-perpetua-and-felicity', reason: { zh: '接着读 · 佩蓓图阿和菲丽西塔斯：迦太基的两位女殉道者', en: "Next · Perpetua and Felicity: two women martyrs of Carthage" } },
   ],
   'new/31-marriage-family-and-singleness': [
     { id: 'deeper/35-marriage-divorce-remarriage', reason: { zh: '读深一点 · 婚姻、离婚和再婚', en: "Going deeper · Marriage, divorce, and remarriage" } },
@@ -2909,6 +2909,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
     { id: 'deeper/250-psalm-51', reason: { zh: '读深一点 · 读诗篇 51 篇：神啊，求你为我造清洁的心', en: "Going deeper · Reading Psalm 51: create in me a clean heart, O God" } },
+  ],
+  'deeper/252-perpetua-and-felicity': [
+    { id: 'deeper/145-athanasius', reason: { zh: '接着读 · 亚他那修：五次被流放的主教', en: "Next · Athanasius: the bishop exiled five times" } },
+    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · The generation after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
+    { id: 'deeper/104-augustine', reason: { zh: '相关一课 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Related lesson · Augustine: the Confessions and the City of God" } },
   ],
 };
 

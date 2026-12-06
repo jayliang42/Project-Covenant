@@ -6,7 +6,7 @@ summary:
   zh: "梁发（1789–1855）是广东高明人，年轻时在广州学刻印刷木版。他为马礼逊的新约译本刻版，又跟着米怜到马六甲，1816 年受洗。他印发福音单张，曾被捕受杖，后来又遭搜捕，逃到澳门和南洋。1827 年他被按立为传道人，被认为是第一位华人新教传道人。晚年他在广州的医院里作院牧，1855 年去世。本课介绍这位普通工人怎样一生传福音。"
   en: "Liang Fa (1789-1855), from Gaoming in Guangdong, trained in Guangzhou as a carver of woodblocks for printing. He carved blocks for Robert Morrison's New Testament, went with William Milne to Malacca, and was baptized in 1816. He printed gospel tracts, was arrested and beaten, later fled a manhunt to Macao and Southeast Asia, and in 1827 was ordained as a minister, regarded as the first Chinese Protestant evangelist. In his later years he served as chaplain of a hospital in Guangzhou, and he died in 1855. This lesson introduces how this ordinary worker spent his life spreading the gospel."
 unit: church-history
-order: 36
+order: 37
 minutes: 7
 status: published
 review: checked

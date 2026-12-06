@@ -6,7 +6,7 @@ summary:
   zh: "亚他那修是 4 世纪亚历山大的主教。年轻时他作为执事参加了尼西亚会议；后来他一生坚持子与父“同质”，五次被流放，前后约十七年。他写了《论道成肉身》，也写了影响深远的《安东尼传》；367 年的复活节书信列出了今天新约的 27 卷书。本课介绍他的生平和他为什么这样坚持。"
   en: "Athanasius was a fourth-century bishop of Alexandria. As a young deacon he attended the Council of Nicaea; for the rest of his life he held that the Son is “of one substance” with the Father, and he was exiled five times for about seventeen years in all. He wrote On the Incarnation and the much-read Life of Antony, and his Easter letter of 367 listed the twenty-seven books of today's New Testament. This lesson introduces his life and why he held firm."
 unit: church-history
-order: 5
+order: 6
 minutes: 8
 status: published
 review: checked
