@@ -6,7 +6,7 @@ summary:
   zh: "有些团体自称是基督教，却否认耶稣是神，或者说某个人是新的救主；有些团体控制成员、切断他们和家人的联系、索取钱财。本课介绍圣经怎样提醒信徒分辨，以及几个常见的警告信号。"
   en: "Some groups call themselves Christian but deny that Jesus is God, or claim someone is a new saviour; some control their members, cut them off from family, and demand money. This lesson introduces how the Bible warns believers to discern, and some common warning signs."
 unit: church
-order: 14
+order: 15
 minutes: 7
 status: published
 review: checked

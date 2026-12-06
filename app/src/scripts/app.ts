@@ -224,6 +224,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教都一样吗', en: 'Related question · Are all religions the same?' } },
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 复活的证据', en: 'Checking the evidence · The evidence for the resurrection' } },
     { id: 'curious/111-paul-before-agrippa', reason: { zh: '相关一课 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Related lesson · Paul before King Agrippa: telling how he met Christ" } },
+    { id: 'new/117-telling-your-story', reason: { zh: '接着读 · 怎样讲自己信主的经历：简单、真实、指向耶稣', en: "Next · How to tell the story of how you came to faith: simple, true, and pointing to Jesus" } },
   ],
   'deeper/05-kingdom-of-god': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣讲的神的国', en: 'Background · Jesus on the kingdom of God' } },
@@ -2580,6 +2581,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/58-paul-to-rome', reason: { zh: '接着读 · 保罗到罗马：风暴、船难和一个敞开的结尾', en: "Next · Paul to Rome: storm, shipwreck, and an open ending" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
     { id: 'deeper/138-the-herods', reason: { zh: '背景 · 新约里的几个希律', en: "Background · The Herods of the New Testament" } },
+    { id: 'new/117-telling-your-story', reason: { zh: '动手做 · 怎样讲自己信主的经历：简单、真实、指向耶稣', en: "Try it · How to tell the story of how you came to faith: simple, true, and pointing to Jesus" } },
   ],
   'deeper/197-the-seven-deadly-sins': [
     { id: 'new/25-growing-in-character', reason: { zh: '相关一课 · 品格的成长：圣灵所结的果子', en: "Related lesson · Growing in character: the fruit of the Spirit" } },
@@ -3762,6 +3764,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
     { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '相关问题 · 为什么恶人亨通，好人受苦？', en: "Related question · Why do the wicked prosper while good people suffer?" } },
     { id: 'deeper/279-psalm-73', reason: { zh: '相关一课 · 读诗篇 73 篇：等我进了神的圣所', en: "Related lesson · Reading Psalm 73: until I entered God's sanctuary" } },
+  ],
+  'new/117-telling-your-story': [
+    { id: 'new/29-small-groups', reason: { zh: '接着读 · 小组和团契：在几个人中间成长', en: "Next · Small groups and fellowship: growing among a few" } },
+    { id: 'curious/111-paul-before-agrippa', reason: { zh: '相关一课 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Related lesson · Paul before King Agrippa: telling how he met Christ" } },
+    { id: 'curious/123-the-man-among-the-tombs', reason: { zh: '相关一课 · 住在坟茔里的人：将主为你所做的告诉他们', en: "Related lesson · The man among the tombs: tell them what the Lord has done for you" } },
   ],
 };
 

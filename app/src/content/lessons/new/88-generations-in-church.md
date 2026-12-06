@@ -6,7 +6,7 @@ summary:
   zh: "耶稣指着跟随他的人说：“凡遵行神旨意的人就是我的弟兄姊妹和母亲了。”保罗教提摩太，劝老年人“如同父亲”，劝老年妇女“如同母亲”，劝少年人“如同弟兄”。诗篇说：“这代要对那代颂赞你的作为。”在教会里，不同年龄的人可以彼此尊重、彼此学习。本课看圣经怎样描述教会里的老年人和年轻人，也提供几个具体的做法。"
   en: "Pointing to those who followed him, Jesus said, “whoever does the will of God is my brother, my sister, and mother.” Paul told Timothy to exhort an older man “as a father,” older women “as mothers,” and younger men “as brothers.” A psalm says, “One generation will commend your works to another.” In the church, people of different ages can respect and learn from one another. This lesson looks at how Scripture describes old and young in the church, and offers some practical steps."
 unit: church
-order: 12
+order: 13
 minutes: 6
 status: published
 review: checked
