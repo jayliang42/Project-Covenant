@@ -2968,10 +2968,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/276-nehemiah-1-2', reason: { zh: '接着读 · 读尼希米记 1–2 章：先祷告，再起来建造', en: "Next · Reading Nehemiah 1–2: praying first, then rising to build" } },
   ],
   'curious/114-the-woman-at-simons-house': [
-    { id: 'curious/56-children-and-the-rich-man', reason: { zh: '接着读 · 小孩子和有钱的人：谁能进神的国？', en: "Next · The children and the rich man: who can enter God's kingdom?" } },
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
     { id: 'curious/112-two-parables-of-grace', reason: { zh: '相关一课 · 葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻', en: "Related lesson · The vineyard workers and the unforgiving servant: two parables of grace" } },
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典：为什么得救不能靠自己挣？', en: "Thinking further · Grace: why salvation can't be earned" } },
+    { id: 'curious/140-the-woman-caught-in-adultery', reason: { zh: '接着读 · 行淫时被拿的妇人：我也不定你的罪', en: "Next · The woman caught in adultery: neither do I condemn you" } },
   ],
   'deeper/258-the-cloud-thread': [
     { id: 'deeper/174-the-fire-thread', reason: { zh: '相关一课 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Related lesson · The fire thread: from the burning bush to “tongues like fire”" } },
@@ -3492,6 +3492,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/192-houses-in-the-bible', reason: { zh: '接着读 · 圣经里的房子：房顶、楼房和院子', en: "Next · Houses in the Bible: roofs, upper rooms, and courtyards" } },
     { id: 'deeper/122-the-water-thread', reason: { zh: '读深一点 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Going deeper · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
     { id: 'curious/18-people-jesus-met', reason: { zh: '相关一课 · 耶稣遇见的三个人', en: "Related lesson · Three people Jesus met" } },
+  ],
+  'curious/140-the-woman-caught-in-adultery': [
+    { id: 'curious/56-children-and-the-rich-man', reason: { zh: '接着读 · 小孩子和有钱的人：谁能进神的国？', en: "Next · The children and the rich man: who can enter God's kingdom?" } },
+    { id: 'seeking/05-manuscripts', reason: { zh: '背景 · 新旧约抄本是怎么保存下来的', en: "Background · How biblical manuscripts were preserved" } },
+    { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
   ],
 };
 

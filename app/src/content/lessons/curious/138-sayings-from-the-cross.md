@@ -6,7 +6,7 @@ summary:
   zh: "四本福音书一共记下了耶稣在十字架上说的七句话。没有一本福音书把七句全部记下；后来的教会把它们收集在一起，常在受难节默想。这七句话里有赦免、应许、照顾、呼求、口渴、完成和交托。本课按常见的顺序一句一句地读。"
   en: "Together the four Gospels record seven sayings of Jesus from the cross. No single Gospel records all seven; the later church gathered them together and often meditates on them on Good Friday. They speak of forgiveness, promise, care, anguish, thirst, completion, and trust. This lesson reads them one by one in their traditional order."
 unit: jesus
-order: 45
+order: 46
 minutes: 8
 status: published
 review: checked
