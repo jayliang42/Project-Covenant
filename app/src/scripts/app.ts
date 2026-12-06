@@ -367,7 +367,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/17-miracles-of-jesus': [
     { id: 'seeking/08-science-and-faith', reason: { zh: '想查证 · 科学和信仰一定冲突吗', en: "Checking the evidence · Must science and faith conflict?" } },
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '动手做 · 读马可福音前八章', en: "Try it · Read Mark 1–8" } },
-    { id: 'curious/103-jairus-and-the-woman', reason: { zh: '接着读 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Next · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
+    { id: 'curious/118-wedding-at-cana', reason: { zh: '接着读 · 迦拿的婚宴：耶稣行的头一件神迹', en: "Next · The wedding at Cana: the first of Jesus' signs" } },
   ],
   'curious/18-people-jesus-met': [
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着想 · “信”是什么意思', en: "Thinking further · What it means to believe" } },
@@ -3170,6 +3170,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
     { id: 'deeper/119-the-light-thread', reason: { zh: '读深一点 · 光的主线：从“要有光”到“不再有黑夜”', en: "Going deeper · The light thread: from “Let there be light” to “There will be no night”" } },
+  ],
+  'curious/118-wedding-at-cana': [
+    { id: 'curious/103-jairus-and-the-woman', reason: { zh: '接着读 · 睚鲁的女儿和患血漏的女人：路上被打断的神迹', en: "Next · Jairus's daughter and the woman who touched his cloak: an interrupted miracle" } },
+    { id: 'deeper/244-weddings-in-the-bible', reason: { zh: '背景 · 圣经里的婚礼：许配、七日筵席和半夜迎接新郎', en: "Background · Weddings in the Bible: betrothal, seven-day feasts, and meeting the bridegroom at midnight" } },
+    { id: 'deeper/172-the-vine-thread', reason: { zh: '读深一点 · 葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”', en: "Going deeper · The vine thread: from “the song of the vineyard” to “I am the true vine”" } },
+    { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
   ],
 };
 

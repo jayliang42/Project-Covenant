@@ -6,7 +6,7 @@ summary:
   zh: "管会堂的睚鲁俯伏在耶稣脚前，求他去救快要死的小女儿。耶稣跟他同去，路上却停了下来：一个患了十二年血漏的女人，从后头摸了他的衣裳。耶稣转过身来找她，称她为“女儿”。就在这时，有人来报信：“你的女儿死了。”耶稣说：“不要怕，只要信！”本课读马可福音 5 章，看耶稣怎样对待一个有地位的父亲和一个被人忽略的女人。"
   en: "Jairus, a synagogue ruler, fell at Jesus' feet and begged him to save his dying little daughter. Jesus went with him, but stopped on the way: a woman who had suffered from bleeding for twelve years touched his clothes from behind. Jesus turned to find her and called her “Daughter.” Just then word came: “Your daughter is dead.” Jesus said, “Don't be afraid, only believe.” This lesson reads Mark 5 and sees how Jesus treated a father of standing and a woman others overlooked."
 unit: jesus
-order: 11
+order: 12
 minutes: 6
 status: published
 review: checked
