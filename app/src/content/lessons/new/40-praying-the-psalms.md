@@ -6,7 +6,7 @@ summary:
   zh: "不知道怎样祷告的时候，可以借用圣经里的祷告。诗篇有赞美、感谢，也有哀求、认罪，甚至有“要到几时呢”的呼喊。耶稣在十字架上也用诗篇祷告。本课介绍诗篇里几种不同的祷告，以及一个简单的方法：读一篇诗篇，然后用自己的话把它祷告出来。"
   en: "When you don't know how to pray, you can borrow the Bible's own prayers. The Psalms contain praise and thanksgiving, pleas and confession, even the cry “How long?” Jesus himself prayed the Psalms on the cross. This lesson introduces several kinds of prayer in the Psalms and a simple method: read a psalm, then pray it back to God in your own words."
 unit: daily
-order: 11
+order: 12
 minutes: 7
 status: published
 review: checked

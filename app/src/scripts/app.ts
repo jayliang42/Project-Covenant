@@ -190,6 +190,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告', en: 'Related lesson · How to pray' } },
     { id: 'seeking/12-grace', reason: { zh: '背景 · 为什么得救靠恩典', en: 'Background · Why salvation is by grace' } },
     { id: 'curious/106-nathan-and-david', reason: { zh: '相关一课 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Related lesson · “You are the man!” Nathan, David, and Psalm 51" } },
+    { id: 'new/96-when-guilt-lingers', reason: { zh: '接着读 · 已经认罪了，心里还是不安的时候', en: "Next · When guilt lingers after confession" } },
   ],
   'new/07-doubt-and-temptation': [
     { id: 'seeking/01-questions-are-welcome', reason: { zh: '相关一课 · 圣经欢迎人提问', en: 'Related lesson · The Bible welcomes questions' } },
@@ -2902,6 +2903,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread: God wants to live among his people" } },
     { id: 'curious/48-the-return', reason: { zh: '背景 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Background · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
     { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
+  ],
+  'new/96-when-guilt-lingers': [
+    { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
+    { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
+    { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
+    { id: 'deeper/250-psalm-51', reason: { zh: '读深一点 · 读诗篇 51 篇：神啊，求你为我造清洁的心', en: "Going deeper · Reading Psalm 51: create in me a clean heart, O God" } },
   ],
 };
 

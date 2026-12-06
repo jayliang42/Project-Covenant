@@ -6,7 +6,7 @@ summary:
   zh: "耶稣说“你们禁食的时候”，好像默认门徒会禁食。各传统禁食的做法很不相同：天主教和东正教有固定的禁食日和节期，多数新教教会让信徒自己决定。本课介绍圣经怎样讲禁食、各传统的做法，以及要注意的地方。"
   en: "Jesus says, “when you fast,” as if he assumes his disciples will fast. The traditions practise fasting very differently: Catholics and Orthodox have set fast days and seasons, while most Protestant churches leave it to the believer. This lesson covers what the Bible says about fasting, the practice of different traditions, and some cautions."
 unit: daily
-order: 8
+order: 9
 minutes: 7
 status: published
 review: checked

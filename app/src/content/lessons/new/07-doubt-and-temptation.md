@@ -6,7 +6,7 @@ summary:
   zh: "信主以后，疑惑和试探还会来。本课看圣经里的人怎样面对疑惑，耶稣怎样胜过试探，以及我们可以怎样做。"
   en: "Doubts and temptations still come after you believe. This lesson looks at how people in the Bible faced doubt, how Jesus resisted temptation, and what we can do."
 unit: daily
-order: 5
+order: 6
 minutes: 6
 status: published
 review: checked
