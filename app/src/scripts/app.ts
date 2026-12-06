@@ -249,6 +249,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '概览 · 故事的结局', en: 'Overview · How the story ends' } },
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '相关一课 · 已经和还没有', en: 'Related lesson · Already and not yet' } },
     { id: 'deeper/102-guide-revelation', reason: { zh: '接着读 · 逐卷导读：启示录', en: "Next · Book guide: Revelation" } },
+    { id: 'deeper/278-revelation-21-22', reason: { zh: '动手做 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Try it · Reading Revelation 21–22: behold, God's dwelling is with people" } },
   ],
   'deeper/11-ancient-near-east': [
     { id: 'seeking/04-what-history-can-show', reason: { zh: '相关一课 · 考古能说明什么', en: 'Related lesson · What archaeology can show' } },
@@ -3127,6 +3128,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
     { id: 'new/77-making-amends', reason: { zh: '相关一课 · 我得罪了别人：认错、道歉和弥补', en: "Related lesson · When I have wronged someone: admitting it, apologising, and making amends" } },
     { id: 'seeking/57-too-bad-to-be-forgiven', reason: { zh: '相关问题 · 我做过很坏的事，神还会接纳我吗？', en: "Related question · I have done terrible things. Will God still accept me?" } },
+  ],
+  'deeper/278-revelation-21-22': [
+    { id: 'curious/15-new-heaven-new-earth', reason: { zh: '入门 · 故事的结局：新天新地', en: "First look · How the story ends: a new heaven and a new earth" } },
+    { id: 'deeper/63-creation-and-new-creation', reason: { zh: '读深一点 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Going deeper · Creation and new creation: from Eden to the New Jerusalem" } },
+    { id: 'deeper/10-reading-revelation', reason: { zh: '背景 · 怎样读启示录', en: "Background · How to read Revelation" } },
+    { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
   ],
 };
 
