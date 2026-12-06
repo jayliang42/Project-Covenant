@@ -638,7 +638,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/54-the-attributes-of-god': [
     { id: 'new/09-one-god-three-persons', reason: { zh: '相关一课 · 三位一体', en: "Related lesson · The Trinity" } },
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '相关一课 · 神的主权和人的选择', en: "Related lesson · God's sovereignty and human choice" } },
-    { id: 'deeper/152-the-wrath-of-god', reason: { zh: '接着读 · 神的忿怒：慈爱的神为什么会发怒？', en: "Next · The wrath of God: why would a loving God be angry?" } },
+    { id: 'deeper/315-the-holiness-of-god', reason: { zh: '接着读 · 神的圣洁：“圣哉！圣哉！圣哉！”和“你们要圣洁”', en: "Next · The holiness of God: “Holy, holy, holy” and “You shall be holy”" } },
   ],
   'new/29-small-groups': [
     { id: 'deeper/04-leading-a-study', reason: { zh: '读深一点 · 怎样带一次查经', en: "Going deeper · How to lead a Bible study" } },
@@ -2951,6 +2951,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/47-isaiah', reason: { zh: '入门 · 以赛亚：圣者的异象和受苦的仆人', en: "First look · Isaiah: a vision of the Holy One and the suffering servant" } },
     { id: 'curious/101-uzziah', reason: { zh: '背景 · 乌西雅：强盛以后心高气傲的王', en: "Background · Uzziah: the king whose heart was lifted up when he grew strong" } },
     { id: 'deeper/174-the-fire-thread', reason: { zh: '读深一点 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Going deeper · The fire thread: from the burning bush to “tongues like fire”" } },
+    { id: 'deeper/315-the-holiness-of-god', reason: { zh: '相关一课 · 神的圣洁：“圣哉！圣哉！圣哉！”和“你们要圣洁”', en: "Related lesson · The holiness of God: “Holy, holy, holy” and “You shall be holy”" } },
   ],
   'deeper/254-john-1': [
     { id: 'deeper/26-guide-john', reason: { zh: '背景 · 逐卷导读：约翰福音', en: "Background · Book guide: John" } },
@@ -3573,6 +3574,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/305-psalm-34', reason: { zh: '接着读 · 读诗篇 34 篇：你们要尝尝主恩的滋味', en: "Next · Reading Psalm 34: taste and see that Yahweh is good" } },
     { id: 'deeper/150-the-wilderness-thread', reason: { zh: '读深一点 · 旷野主线：试验、供应和相遇的地方', en: "Going deeper · The wilderness thread: a place of testing, provision, and meeting" } },
     { id: 'new/74-when-reading-feels-dry', reason: { zh: '动手做 · 读经觉得枯燥的时候', en: "Try it · When Bible reading feels dry" } },
+  ],
+  'deeper/315-the-holiness-of-god': [
+    { id: 'deeper/152-the-wrath-of-god', reason: { zh: '接着读 · 神的忿怒：慈爱的神为什么会发怒？', en: "Next · The wrath of God: why would a loving God be angry?" } },
+    { id: 'deeper/253-isaiah-6', reason: { zh: '读深一点 · 读以赛亚书 6 章：圣哉！圣哉！圣哉！我在这里，请差遣我', en: "Going deeper · Reading Isaiah 6: holy, holy, holy; here I am, send me" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
+    { id: 'deeper/243-clean-and-unclean', reason: { zh: '背景 · 洁净和不洁净：耶稣摸了谁', en: "Background · Clean and unclean: whom Jesus touched" } },
   ],
 };
 
