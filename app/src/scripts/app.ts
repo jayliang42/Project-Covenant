@@ -2711,7 +2711,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
     { id: 'seeking/43-abraham-and-isaac', reason: { zh: '相关问题 · 神为什么叫亚伯拉罕献以撒？', en: "Related question · Why did God tell Abraham to offer Isaac?" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关一课 · 成功神学：信心会带来健康和财富吗？', en: "Related lesson · The prosperity gospel: does faith bring health and wealth?" } },
-    { id: 'deeper/223-james-1', reason: { zh: '接着读 · 读雅各书 1 章：在试炼中喜乐，要行道', en: "Next · Reading James 1: joy in trials, and doing the word" } },
+    { id: 'deeper/264-hebrews-12', reason: { zh: '接着读 · 读希伯来书 12 章：存心忍耐，仰望耶稣', en: "Next · Reading Hebrews 12: running with perseverance, looking to Jesus" } },
   ],
   'deeper/221-1-john-4': [
     { id: 'deeper/10-reading-revelation', reason: { zh: '接着读 · 怎样读启示录', en: "Next · How to read Revelation" } },
@@ -3015,6 +3015,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 怎样找一间教会，并在那里扎根', en: "Try it · How to find a church and put down roots" } },
     { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '相关问题 · 教会做过很多错事，基督教还可信吗？', en: "Related question · The church has done great wrong. Can Christianity still be believed?" } },
+  ],
+  'deeper/264-hebrews-12': [
+    { id: 'deeper/223-james-1', reason: { zh: '接着读 · 读雅各书 1 章：在试炼中喜乐，要行道', en: "Next · Reading James 1: joy in trials, and doing the word" } },
+    { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
+    { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+    { id: 'deeper/258-the-cloud-thread', reason: { zh: '相关一课 · 云的主线：从云柱到驾云降临', en: "Related lesson · The cloud thread: from the pillar of cloud to coming with the clouds" } },
   ],
 };
 
