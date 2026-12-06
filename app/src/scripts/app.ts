@@ -548,7 +548,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/38-reading-the-gospels': [
     { id: 'deeper/25-guide-mark', reason: { zh: '动手做 · 用这些方法读马可福音', en: "Try it · Use these methods on Mark" } },
-    { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
+    { id: 'deeper/274-matthew-6', reason: { zh: '接着读 · 读马太福音 6 章：在暗中察看的父', en: "Next · Reading Matthew 6: the Father who sees in secret" } },
   ],
   'deeper/39-the-twentieth-century-church': [
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '接着读 · 恩赐今天还有吗：各传统的看法', en: "Next · Are the gifts still given today?" } },
@@ -3103,6 +3103,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/166-the-cup-thread', reason: { zh: '相关一课 · 杯的主线：从“福杯满溢”到“新约的杯”', en: "Related lesson · The cup thread: from “my cup runs over” to “the cup of the new covenant”" } },
     { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
     { id: 'deeper/129-the-bride-thread', reason: { zh: '相关一课 · 新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵', en: "Related lesson · The bridegroom and bride thread: from the marriage in Eden to the wedding supper of the Lamb" } },
+  ],
+  'deeper/274-matthew-6': [
+    { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
+    { id: 'curious/34-sermon-on-the-mount', reason: { zh: '背景 · 登山宝训：一段一段读马太福音 5–7 章', en: "Background · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
+    { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
+    { id: 'new/75-inside-and-outside', reason: { zh: '相关一课 · 表里如一：人前和暗中一样', en: "Related lesson · The same inside and out: in public and in secret" } },
   ],
 };
 
