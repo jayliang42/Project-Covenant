@@ -2935,10 +2935,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/174-the-fire-thread', reason: { zh: '读深一点 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Going deeper · The fire thread: from the burning bush to “tongues like fire”" } },
   ],
   'deeper/254-john-1': [
-    { id: 'deeper/241-john-15', reason: { zh: '接着读 · 读约翰福音 15 章：我是葡萄树，你们是枝子', en: "Next · Reading John 15: I am the vine, you are the branches" } },
     { id: 'deeper/26-guide-john', reason: { zh: '背景 · 逐卷导读：约翰福音', en: "Background · Book guide: John" } },
     { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
+    { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
   ],
   'deeper/255-robert-morrison': [
     { id: 'deeper/198-liang-fa', reason: { zh: '接着读 · 梁发：刻字工人和第一位华人新教传道人', en: "Next · Liang Fa: the woodblock carver who became the first Chinese Protestant evangelist" } },
@@ -3253,6 +3253,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/45-early-believers', reason: { zh: '相关一课 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Related lesson · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '读深一点 · 逐卷导读：哥林多前书', en: "Going deeper · Book guide: 1 Corinthians" } },
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
+  ],
+  'deeper/288-john-14': [
+    { id: 'deeper/241-john-15', reason: { zh: '接着读 · 读约翰福音 15 章：我是葡萄树，你们是枝子', en: "Next · Reading John 15: I am the vine, you are the branches" } },
+    { id: 'curious/113-jesus-washes-feet', reason: { zh: '先读 · 耶稣为门徒洗脚：“我给你们作了榜样”', en: "Read first · Jesus washes his disciples' feet: “I have given you an example”" } },
+    { id: 'deeper/263-the-way-thread', reason: { zh: '读深一点 · 道路的主线：从生命树的道路到“我就是道路”', en: "Going deeper · The way thread: from the way to the tree of life to “I am the way”" } },
+    { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '相关一课 · 圣灵：从创造到五旬节', en: "Related lesson · The Holy Spirit: from creation to Pentecost" } },
   ],
 };
 
