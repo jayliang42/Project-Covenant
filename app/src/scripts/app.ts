@@ -642,6 +642,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/50-guide-job': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难', en: "Related question · Why is there suffering?" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人', en: "Try it · Walking with those who suffer" } },
+    { id: 'deeper/340-job-38-42', reason: { zh: '读深一点 · 读约伯记 38–42 章：耶和华从旋风中回答约伯', en: "Going deeper · Reading Job 38–42: Yahweh answers Job out of the whirlwind" } },
   ],
   'deeper/51-guide-acts': [
     { id: 'curious/14-the-church-begins', reason: { zh: '入门 · 教会的开始', en: "First look · The church begins" } },
@@ -1495,6 +1496,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
     { id: 'deeper/50-guide-job', reason: { zh: '读深一点 · 逐卷导读：约伯记', en: "Going deeper · Book guide: Job" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
+    { id: 'deeper/340-job-38-42', reason: { zh: '读深一点 · 读约伯记 38–42 章：耶和华从旋风中回答约伯', en: "Going deeper · Reading Job 38–42: Yahweh answers Job out of the whirlwind" } },
   ],
   'deeper/136-bunyan': [
     { id: 'deeper/49-pietism-and-the-awakenings', reason: { zh: '接着读 · 敬虔运动和大觉醒：重生、小组和复兴', en: "Next · Pietism and the Great Awakening: new birth, small groups, and revival" } },
@@ -3837,9 +3839,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/35-stephen-and-philip', reason: { zh: '相关一课 · 司提反和腓利：福音走出耶路撒冷', en: "Related lesson · Stephen and Philip: the gospel moves beyond Jerusalem" } },
   ],
   'deeper/335-psalm-145': [
-    { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
     { id: 'deeper/208-psalm-103', reason: { zh: '相关一课 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Related lesson · Reading Psalm 103: praise Yahweh, my soul" } },
     { id: 'new/110-thanks-at-meals', reason: { zh: '动手做 · 吃饭以前的感谢：一天三次想起神的供应', en: "Try it · Giving thanks before meals: remembering God's provision three times a day" } },
+    { id: 'deeper/340-job-38-42', reason: { zh: '接着读 · 读约伯记 38–42 章：耶和华从旋风中回答约伯', en: "Next · Reading Job 38–42: Yahweh answers Job out of the whirlwind" } },
   ],
   'deeper/336-romans-3': [
     { id: 'deeper/266-romans-5', reason: { zh: '接着读 · 读罗马书 5 章：因信称义，就得与神相和', en: "Next · Reading Romans 5: justified by faith, we have peace with God" } },
@@ -3887,6 +3889,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/73-where-worth-comes-from', reason: { zh: '接着读 · 我的价值从哪里来？', en: "Next · Where does my worth come from?" } },
     { id: 'new/56-disagreeing-in-love', reason: { zh: '相关一课 · 在次要的事上意见不同：罗马书 14 章', en: "Related lesson · Disagreeing on secondary matters: Romans 14" } },
     { id: 'new/118-receiving-criticism', reason: { zh: '相关一课 · 被批评的时候：受教的心，也不被话压垮', en: "Related lesson · When you are criticized: a teachable heart that is not crushed" } },
+  ],
+  'deeper/340-job-38-42': [
+    { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
+    { id: 'curious/54-job', reason: { zh: '相关一课 · 约伯：一个向神发问的义人', en: "Related lesson · Job: a righteous man who questioned God" } },
+    { id: 'deeper/50-guide-job', reason: { zh: '读深一点 · 逐卷导读：约伯记', en: "Going deeper · Book guide: Job" } },
   ],
 };
 

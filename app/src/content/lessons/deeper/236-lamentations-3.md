@@ -6,7 +6,7 @@ summary:
   zh: "耶利米哀歌是为耶路撒冷陷落写的哀歌。第 3 章开头，诗人说自己行在黑暗中，“在耶和华那里毫无指望”。可是在最深的地方，他说：“我想起这事，心里就有指望。我们不致消灭，是出于耶和华诸般的慈爱……每早晨，这都是新的。”本课一段一段地读这一章，看在废墟中怎样找到盼望。"
   en: "Lamentations is a set of laments over the fall of Jerusalem. At the start of chapter 3 the poet says he walks in darkness, and that his hope from Yahweh has perished. Yet at the lowest point he says, “This I recall to my mind; therefore I have hope. It is because of Yahweh’s loving kindnesses that we are not consumed ... They are new every morning.” This lesson reads the chapter section by section and sees how hope is found among ruins."
 unit: reading-books
-order: 42
+order: 43
 minutes: 6
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "罗马书 1 至 4 章讲人怎样因信称义；5 章接着说称义带来什么：与神相和，站在恩典中，盼望神的荣耀，甚至在患难中也能喜乐。保罗说，基督在我们还作罪人、作仇敌的时候为我们死。这一章后半把亚当和基督对比：罪从一人入了世界，恩典也借着一人临到众人。本课一段一段地读这一章。"
   en: "Romans 1 to 4 explain how people are justified by faith; chapter 5 goes on to say what justification brings: peace with God, standing in grace, hope of God's glory, and rejoicing even in suffering. Paul says Christ died for us while we were still sinners and enemies. The second half of the chapter compares Adam and Christ: sin entered the world through one man, and grace came to many through one man. This lesson reads the chapter section by section."
 unit: reading-books
-order: 60
+order: 61
 minutes: 7
 status: published
 review: checked
