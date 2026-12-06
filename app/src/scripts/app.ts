@@ -3078,10 +3078,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
   ],
   'deeper/270-1-thessalonians-4': [
-    { id: 'deeper/220-hebrews-11', reason: { zh: '接着读 · 读希伯来书 11 章：信就是所望之事的实底', en: "Next · Reading Hebrews 11: faith is assurance of things hoped for" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
     { id: 'deeper/90-guide-thessalonians', reason: { zh: '背景 · 逐卷导读：帖撒罗尼迦前后书', en: "Background · Book guide: 1 and 2 Thessalonians" } },
+    { id: 'deeper/300-hebrews-4', reason: { zh: '接着读 · 读希伯来书 4 章：进入安息，坦然来到施恩的宝座前', en: "Next · Reading Hebrews 4: entering God's rest, and coming boldly to the throne of grace" } },
   ],
   'deeper/271-eric-liddell': [
     { id: 'deeper/39-the-twentieth-century-church', reason: { zh: '接着读 · 20 世纪的教会：五旬节运动、合一运动和南方的增长', en: "Next · The church in the twentieth century: Pentecostalism, ecumenism, and growth in the South" } },
@@ -3401,6 +3401,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/244-weddings-in-the-bible', reason: { zh: '接着读 · 圣经里的婚礼：许配、七日筵席和半夜迎接新郎', en: "Next · Weddings in the Bible: betrothal, seven-day feasts, and meeting the bridegroom at midnight" } },
     { id: 'deeper/154-the-garment-thread', reason: { zh: '读深一点 · 衣服的主线：从无花果树叶到洁白的细麻衣', en: "Going deeper · The garment thread: from fig leaves to fine white linen" } },
     { id: 'deeper/170-borrowing-and-lending', reason: { zh: '相关一课 · 借钱、欠债和利息：圣经怎样说', en: "Related lesson · Borrowing, debt, and interest: what Scripture says" } },
+  ],
+  'deeper/300-hebrews-4': [
+    { id: 'deeper/220-hebrews-11', reason: { zh: '接着读 · 读希伯来书 11 章：信就是所望之事的实底', en: "Next · Reading Hebrews 11: faith is assurance of things hoped for" } },
+    { id: 'deeper/160-the-rest-thread', reason: { zh: '读深一点 · 安息的主线：从第七日到神的子民的安息', en: "Going deeper · The rest thread: from the seventh day to the rest of God's people" } },
+    { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
+    { id: 'curious/74-wilderness-years', reason: { zh: '先读 · 旷野四十年：十二个探子和铜蛇', en: "Read first · Forty years in the wilderness: twelve spies and a bronze serpent" } },
   ],
 };
 
