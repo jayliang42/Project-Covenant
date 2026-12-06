@@ -850,6 +850,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/53-guide-james', reason: { zh: '相关一课 · 逐卷导读：雅各书', en: "Related lesson · Book guide: James" } },
     { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '动手做 · 小组里遇到难处时怎么办', en: "Try it · Handling hard moments in a small group" } },
     { id: 'deeper/142-honesty-in-work-and-business', reason: { zh: '接着读 · 工作和生意中的诚实：公道的天平', en: "Next · Honesty in work and business: just balances" } },
+    { id: 'deeper/327-is-lying-ever-right', reason: { zh: '读深一点 · 说谎有时候是对的吗？收生婆、喇合和诚实的难题', en: "Going deeper · Is lying ever right? The midwives, Rahab, and a hard question about truthfulness" } },
   ],
   'deeper/77-guide-the-twelve': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '背景 · 怎样读先知书', en: "Background · How to read the prophets" } },
@@ -3616,6 +3617,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/316-animals-in-gods-world': [
     { id: 'deeper/143-creation-and-stewardship', reason: { zh: '相关一课 · 受造的世界：管理、看守和顾惜', en: "Related lesson · The created world: rule, keeping, and care" } },
     { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
+    { id: 'deeper/327-is-lying-ever-right', reason: { zh: '接着读 · 说谎有时候是对的吗？收生婆、喇合和诚实的难题', en: "Next · Is lying ever right? The midwives, Rahab, and a hard question about truthfulness" } },
   ],
   'new/107-1-peter-part-1': [
     { id: 'new/108-1-peter-part-2', reason: { zh: '接着读 · 彼得前书（二）：在苦难中行善（2:11–5:14）', en: "Next · 1 Peter (2): Doing good in suffering (2:11–5:14)" } },
@@ -3749,6 +3751,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '接着读 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Next · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
     { id: 'seeking/05-manuscripts', reason: { zh: '相关问题 · 新旧约抄本是怎么保存下来的', en: "Related question · How biblical manuscripts were preserved" } },
     { id: 'curious/46-jeremiah', reason: { zh: '相关一课 · 耶利米：流泪的先知和新约的应许', en: "Related lesson · Jeremiah: the weeping prophet and the promise of a new covenant" } },
+  ],
+  'deeper/327-is-lying-ever-right': [
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
+    { id: 'curious/69-rahab', reason: { zh: '背景 · 喇合：窗户上的朱红线绳', en: "Background · Rahab: the scarlet cord in the window" } },
+    { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
   ],
 };
 
