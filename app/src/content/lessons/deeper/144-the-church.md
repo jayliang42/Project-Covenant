@@ -6,7 +6,7 @@ summary:
   zh: "381 年的尼西亚-君士坦丁堡信经说：“我信独一、神圣、大公、使徒的教会。”这四个词从哪里来？各传统怎样理解？本课从新约看教会的几个画面，逐一读这四个特征，也介绍天主教、东正教和新教对它们的不同理解。"
   en: "The Nicene-Constantinopolitan Creed of 381 says, “I believe in one, holy, catholic, and apostolic Church.” Where do these four words come from, and how do different traditions understand them? This lesson looks at several New Testament pictures of the church, reads the four marks one by one, and introduces Catholic, Orthodox, and Protestant understandings of them."
 unit: doctrine
-order: 15
+order: 16
 minutes: 8
 status: published
 review: checked

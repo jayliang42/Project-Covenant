@@ -290,7 +290,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/17-justification-and-sanctification': [
     { id: 'seeking/12-grace', reason: { zh: '背景 · 恩典', en: 'Background · Grace' } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 犯了错怎么办', en: 'Related lesson · When you fail' } },
-    { id: 'deeper/137-adoption', reason: { zh: '接着读 · 得儿子的名分：成为神的儿女', en: "Next · Adoption: becoming children of God" } },
+    { id: 'deeper/321-christians-and-the-law', reason: { zh: '接着读 · 基督徒和旧约的律法：成全、不在律法以下，也要善用律法', en: "Next · Christians and the Old Testament law: fulfilled, not under it, and using it rightly" } },
   ],
   'deeper/18-understanding-the-atonement': [
     { id: 'curious/12-why-the-cross', reason: { zh: '概览 · 耶稣为什么死在十字架上', en: 'Overview · Why Jesus died on a cross' } },
@@ -554,6 +554,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/37-reading-narrative-and-law': [
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '相关一课 · 怎样在旧约里读出基督', en: "Related lesson · Reading Christ in the Old Testament" } },
     { id: 'deeper/267-genesis-3', reason: { zh: '接着读 · 读创世记 3 章：蛇、果子和“你在哪里？”', en: "Next · Reading Genesis 3: the serpent, the fruit, and “Where are you?”" } },
+    { id: 'deeper/321-christians-and-the-law', reason: { zh: '读深一点 · 基督徒和旧约的律法：成全、不在律法以下，也要善用律法', en: "Going deeper · Christians and the Old Testament law: fulfilled, not under it, and using it rightly" } },
   ],
   'deeper/38-reading-the-gospels': [
     { id: 'deeper/25-guide-mark', reason: { zh: '动手做 · 用这些方法读马可福音', en: "Try it · Use these methods on Mark" } },
@@ -1007,6 +1008,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告：从耶稣教的主祷文开始', en: "Related lesson · How to pray, starting with the Lord's Prayer" } },
     { id: 'new/16-forgiving-others', reason: { zh: '接着读 · 饶恕得罪我的人', en: "Next · Forgiving those who wrong me" } },
     { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day" } },
+    { id: 'deeper/321-christians-and-the-law', reason: { zh: '读深一点 · 基督徒和旧约的律法：成全、不在律法以下，也要善用律法', en: "Going deeper · Christians and the Old Testament law: fulfilled, not under it, and using it rightly" } },
   ],
   'curious/30-daniel': [
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '背景 · 君王、先知和被掳：以色列在等什么？', en: "Background · Kings, prophets, and exile" } },
@@ -3644,6 +3646,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
     { id: 'curious/13-the-empty-tomb', reason: { zh: '相关一课 · 第三天的早晨：耶稣复活了', en: "Related lesson · The morning of the third day: Jesus is risen" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+  ],
+  'deeper/321-christians-and-the-law': [
+    { id: 'deeper/137-adoption', reason: { zh: '接着读 · 得儿子的名分：成为神的儿女', en: "Next · Adoption: becoming children of God" } },
+    { id: 'new/37-the-ten-commandments', reason: { zh: '动手做 · 十诫：神给蒙救之民的十句话', en: "Try it · The Ten Commandments: ten words for a rescued people" } },
+    { id: 'deeper/37-reading-narrative-and-law', reason: { zh: '背景 · 怎样读旧约的叙事和律法', en: "Background · How to read Old Testament narrative and law" } },
+    { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
   ],
 };
 
