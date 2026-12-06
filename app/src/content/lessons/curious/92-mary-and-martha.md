@@ -6,7 +6,7 @@ summary:
   zh: "伯大尼有两姊妹：马大接耶稣到家里，忙着伺候；马利亚坐在耶稣脚前听道。马大抱怨，耶稣温和地说：“不可少的只有一件。”后来拉撒路死了，马大说出了“我信你是基督，是神的儿子”；马利亚用极贵的香膏抹耶稣的脚。本课读路加福音 10 章和约翰福音 11–12 章，看耶稣怎样爱这两个性格不同的人。"
   en: "In Bethany lived two sisters. Martha welcomed Jesus into her home and busied herself with serving; Mary sat at Jesus' feet and listened. When Martha complained, Jesus said gently, “one thing is needed.” Later, when Lazarus died, Martha confessed, “you are the Christ, God's Son,” and Mary anointed Jesus' feet with costly ointment. This lesson reads Luke 10 and John 11-12 and sees how Jesus loved two very different people."
 unit: jesus
-order: 24
+order: 25
 minutes: 6
 status: published
 review: checked
