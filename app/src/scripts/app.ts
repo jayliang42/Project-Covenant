@@ -3178,10 +3178,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/124-cleansing-the-temple', reason: { zh: '接着读 · 耶稣洁净圣殿：不要将我父的殿当作买卖的地方', en: "Next · Jesus clears the temple: don't make my Father's house a marketplace" } },
   ],
   'curious/119-the-paralysed-man': [
-    { id: 'curious/104-walking-on-the-water', reason: { zh: '接着读 · 耶稣在海面上走：彼得的一步和“主啊，救我！”', en: "Next · Jesus walks on the sea: Peter's step and “Lord, save me!”" } },
     { id: 'deeper/192-houses-in-the-bible', reason: { zh: '背景 · 圣经里的房子：房顶、楼房和院子', en: "Background · Houses in the Bible: roofs, upper rooms, and courtyards" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '相关一课 · 耶稣的神迹：这些故事想说明什么？', en: "Related lesson · The miracles of Jesus: what are these stories for?" } },
+    { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '接着读 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Next · Five loaves and two fish: what are these among so many?" } },
   ],
   'curious/120-bartimaeus': [
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
@@ -3212,6 +3212,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/251-the-temple-in-jesus-day', reason: { zh: '背景 · 耶稣时代的圣殿：外院、栏杆和所罗门的廊下', en: "Background · The temple in Jesus' day: the outer court, the barrier, and Solomon's porch" } },
     { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus: from the entry to the empty tomb" } },
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
+  ],
+  'curious/125-feeding-the-five-thousand': [
+    { id: 'curious/104-walking-on-the-water', reason: { zh: '接着读 · 耶稣在海面上走：彼得的一步和“主啊，救我！”', en: "Next · Jesus walks on the sea: Peter's step and “Lord, save me!”" } },
+    { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
+    { id: 'deeper/118-the-bread-thread', reason: { zh: '读深一点 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Going deeper · The bread thread: from manna in the wilderness to “the bread of life”" } },
   ],
 };
 

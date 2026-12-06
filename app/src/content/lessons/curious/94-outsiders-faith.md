@@ -6,7 +6,7 @@ summary:
   zh: "一个罗马百夫长对耶稣说：“只要你说一句话，我的仆人就必好了。”耶稣说：“这么大的信心，就是在以色列中，我也没有遇见过。”一个迦南妇人为被鬼附的女儿一再求耶稣，连门徒都想打发她走，耶稣最后说：“妇人，你的信心是大的！”本课读马太福音 8 章和 15 章，看两个不属于以色列的人，怎样用信心来到耶稣面前。"
   en: "A Roman centurion said to Jesus, “Just say the word, and my servant will be healed.” Jesus said, “I haven't found so great a faith, not even in Israel.” A Canaanite woman pleaded again and again for her demon-possessed daughter, even when the disciples wanted to send her away, and Jesus finally said, “Woman, great is your faith!” This lesson reads Matthew 8 and 15 and sees how two people outside Israel came to Jesus in faith."
 unit: jesus
-order: 17
+order: 18
 minutes: 6
 status: published
 review: checked

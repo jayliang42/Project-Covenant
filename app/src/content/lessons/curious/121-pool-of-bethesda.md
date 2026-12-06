@@ -6,7 +6,7 @@ summary:
   zh: "耶路撒冷羊门旁边有一个池子叫毕士大，许多病人躺在廊子里等候水动。有一个人病了三十八年。耶稣问他：“你要痊愈吗？”他回答说没有人帮他下水。耶稣说：“起来，拿你的褥子走吧！”那天是安息日，这件事引起了争论。本课读约翰福音 5:1-18。"
   en: "By the sheep gate in Jerusalem was a pool called Bethesda, where many sick people lay in the porches. One man had been ill for thirty-eight years. Jesus asked him, “Do you want to be made well?” He answered that he had no one to help him into the water. Jesus said, “Arise, take up your mat, and walk.” It was the Sabbath, and the healing caused controversy. This lesson reads John 5:1-18."
 unit: jesus
-order: 19
+order: 20
 minutes: 6
 status: published
 review: checked
