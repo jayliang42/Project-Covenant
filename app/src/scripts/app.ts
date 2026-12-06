@@ -1013,7 +1013,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/31-elijah': [
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
-    { id: 'curious/90-naboth', reason: { zh: '接着读 · 拿伯的葡萄园：贪心、假见证和神的公义', en: "Next · Naboth's vineyard: greed, false witness, and God's justice" } },
+    { id: 'curious/133-the-widow-of-zarephath', reason: { zh: '接着读 · 撒勒法的寡妇：一把面和一点油', en: "Next · The widow of Zarephath: a handful of meal and a little oil" } },
   ],
   'deeper/104-augustine': [
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Background · Early Christians in the Roman Empire" } },
@@ -3317,6 +3317,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
     { id: 'deeper/42-church-government', reason: { zh: '读深一点 · 教会怎样治理：主教制、长老制和会众制', en: "Going deeper · How churches are governed: episcopal, presbyterian, and congregational" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week: what happens in Sunday worship" } },
+  ],
+  'curious/133-the-widow-of-zarephath': [
+    { id: 'curious/90-naboth', reason: { zh: '接着读 · 拿伯的葡萄园：贪心、假见证和神的公义', en: "Next · Naboth's vineyard: greed, false witness, and God's justice" } },
+    { id: 'curious/131-widow-of-nain', reason: { zh: '相关一课 · 拿因城的寡妇：主看见她，就怜悯她', en: "Related lesson · The widow of Nain: when the Lord saw her, he had compassion" } },
+    { id: 'curious/51-elisha-and-naaman', reason: { zh: '相关一课 · 以利沙和乃缦：在约旦河里沐浴七回', en: "Related lesson · Elisha and Naaman: washing seven times in the Jordan" } },
   ],
 };
 
