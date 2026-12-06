@@ -1234,7 +1234,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/125-teaching-children': [
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '相关一课 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Related lesson · Welcoming newcomers: helping first-time visitors feel at home" } },
-    { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '接着读 · 陪伴一位初信的人：一对一的门徒训练', en: "Next · Walking with a new believer: one-to-one discipleship" } },
+    { id: 'deeper/294-keeping-the-vulnerable-safe', reason: { zh: '接着读 · 保护孩子和弱势的人：让教会成为安全的地方', en: "Next · Keeping children and vulnerable people safe: making church a safe place" } },
   ],
   'curious/41-samuel-and-saul': [
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
@@ -3335,6 +3335,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '相关一课 · 登山宝训：一段一段读马太福音 5–7 章', en: "Related lesson · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
     { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '动手做 · 说话的伦理：诚实、传闲话和舌头', en: "Try it · The ethics of speech: truthfulness, gossip, and the tongue" } },
+  ],
+  'deeper/294-keeping-the-vulnerable-safe': [
+    { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '接着读 · 陪伴一位初信的人：一对一的门徒训练', en: "Next · Walking with a new believer: one-to-one discipleship" } },
+    { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
+    { id: 'deeper/169-sharing-the-load', reason: { zh: '相关一课 · 分担服事：叶忒罗给摩西的建议', en: "Related lesson · Sharing the load: Jethro's advice to Moses" } },
+    { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '背景 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Background · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
   ],
 };
 

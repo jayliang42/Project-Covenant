@@ -6,7 +6,7 @@ summary:
   zh: "在主日、小组或者家庭聚会里，常常有人要站起来读一段经文。圣经里，以斯拉在水门前清清楚楚地念律法书，耶稣在拿撒勒的会堂里念以赛亚书，保罗的信也是在教会里念给大家听的。本课看圣经怎样看公开读经，也给预备和朗读的一些实际建议。"
   en: "In Sunday services, small groups, or family gatherings, someone often stands to read a passage aloud. In Scripture, Ezra read the law distinctly before the Water Gate, Jesus read from Isaiah in the synagogue at Nazareth, and Paul's letters were read aloud to the churches. This lesson looks at how the Bible regards public reading and offers practical suggestions for preparing and reading."
 unit: leading
-order: 10
+order: 11
 minutes: 6
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "耶稣吩咐门徒“使万民作我的门徒”。保罗陪伴提摩太，巴拿巴给马可第二次机会，百基拉和亚居拉在家里给亚波罗讲解神的道。本课看圣经里一对一陪伴的例子，介绍陪伴初信者的一些做法，也提醒几条界线，免得陪伴变成控制。"
   en: "Jesus told his disciples to “make disciples of all nations.” Paul walked with Timothy, Barnabas gave Mark a second chance, and Priscilla and Aquila explained the way of God to Apollos in their home. This lesson looks at biblical examples of one-to-one care, suggests practical ways to walk with a new believer, and sets out some boundaries so that care does not become control."
 unit: leading
-order: 9
+order: 10
 minutes: 7
 status: published
 review: checked
