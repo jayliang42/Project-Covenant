@@ -6,7 +6,7 @@ summary:
   zh: "如果得救是靠恩典，不靠行为，那么一个人是不是可以随便犯罪，反正会被赦免？保罗在罗马书 6 章自己提出这个问题，回答是“断乎不可！”本课看保罗为什么这样回答，也看一个真心想改、却一再跌倒的人，可以从圣经里得到什么安慰。"
   en: "If salvation is by grace and not by works, can a person sin freely, knowing they will be forgiven anyway? Paul raises this question himself in Romans 6, and his answer is “May it never be!” This lesson looks at why Paul answers this way, and at what comfort Scripture offers someone who sincerely wants to change yet keeps falling."
 unit: invitation
-order: 3
+order: 4
 minutes: 6
 status: published
 review: checked

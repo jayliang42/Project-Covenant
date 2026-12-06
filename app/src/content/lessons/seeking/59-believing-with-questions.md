@@ -6,7 +6,7 @@ summary:
   zh: "有些人说：“等我把所有问题都想清楚了，再决定信不信。”可是有些问题，信了很多年的人也还在想。圣经里有一位父亲对耶稣说：“我信！但我信不足，求主帮助。”彼得也有很多不明白的事，却说：“主啊，你有永生之道，我们还归从谁呢？”本课看信心和疑问可以怎样同时存在，以及带着问题来到耶稣面前是什么样子。"
   en: "Some people say, “Once I have figured out every question, I will decide whether to believe.” Yet some questions remain open even for those who have believed for many years. In Scripture a father said to Jesus, “I believe. Help my unbelief!” Peter did not understand many things, yet he said, “Lord, to whom would we go? You have the words of eternal life.” This lesson looks at how faith and questions can exist together, and what it looks like to come to Jesus with questions still open."
 unit: invitation
-order: 9
+order: 10
 minutes: 6
 status: published
 review: checked

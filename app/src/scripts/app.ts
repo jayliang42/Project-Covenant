@@ -135,6 +135,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/12-why-the-cross': [
     { id: 'seeking/11-what-is-sin', reason: { zh: '相关问题 · 圣经说的罪是什么', en: 'Related question · What the Bible means by sin' } },
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '相关一课 · 信经里的受难和复活', en: 'Related lesson · The suffering and resurrection in the Creed' } },
+    { id: 'seeking/66-why-not-just-forgive', reason: { zh: '相关问题 · 神既然有能力，为什么不直接饶恕？耶稣为什么一定要死？', en: "Related question · If God is all-powerful, why does forgiveness need the cross? Why did Jesus have to die?" } },
   ],
   'curious/13-the-empty-tomb': [
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 历史学家怎样看复活', en: 'Checking the evidence · How historians see the resurrection' } },
@@ -179,7 +180,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/12-grace': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣的比喻', en: 'Background · The parables of Jesus' } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '接着想 · “悔改”是什么意思？', en: "Thinking further · What does “repent” mean?" } },
-    { id: 'seeking/62-grace-and-continuing-in-sin', reason: { zh: '接着读 · 恩典既然白白赐下，那我可以继续犯罪吗？', en: "Next · If grace is free, can I just keep on sinning?" } },
+    { id: 'seeking/66-why-not-just-forgive', reason: { zh: '接着读 · 神既然有能力，为什么不直接饶恕？耶稣为什么一定要死？', en: "Next · If God is all-powerful, why does forgiveness need the cross? Why did Jesus have to die?" } },
   ],
   'seeking/13-counting-the-cost': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 开始每天读经', en: 'Try it · Start reading every day' } },
@@ -295,6 +296,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 幔子裂开和神的同在', en: 'Related lesson · The torn veil and God’s presence' } },
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '背景 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Background · The lamb thread" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '接着读 · 在基督里：与基督联合', en: "Next · In Christ: union with Christ" } },
+    { id: 'seeking/66-why-not-just-forgive', reason: { zh: '相关问题 · 神既然有能力，为什么不直接饶恕？耶稣为什么一定要死？', en: "Related question · If God is all-powerful, why does forgiveness need the cross? Why did Jesus have to die?" } },
   ],
   'deeper/19-sovereignty-and-choice': [
     { id: 'seeking/13-counting-the-cost', reason: { zh: '相关一课 · 跟随耶稣的选择', en: 'Related lesson · The choice to follow Jesus' } },
@@ -3603,6 +3605,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/277-john-newton', reason: { zh: '接着读 · 约翰·牛顿：贩奴船长、牧师和《奇异恩典》', en: "Next · John Newton: slave-ship captain, pastor, and “Amazing Grace”" } },
     { id: 'deeper/225-wilberforce', reason: { zh: '相关一课 · 威伯福斯：一位议员和废除奴隶贸易的漫长努力', en: "Related lesson · William Wilberforce: a member of Parliament and the long fight against the slave trade" } },
     { id: 'new/29-small-groups', reason: { zh: '动手做 · 小组和团契：在几个人中间成长', en: "Try it · Small groups and fellowship: growing among a few" } },
+  ],
+  'seeking/66-why-not-just-forgive': [
+    { id: 'seeking/62-grace-and-continuing-in-sin', reason: { zh: '接着读 · 恩典既然白白赐下，那我可以继续犯罪吗？', en: "Next · If grace is free, can I just keep on sinning?" } },
+    { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
+    { id: 'curious/12-why-the-cross', reason: { zh: '相关一课 · 耶稣为什么死在十字架上？', en: "Related lesson · Why did Jesus die on a cross?" } },
   ],
 };
 
