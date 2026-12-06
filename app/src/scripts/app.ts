@@ -3444,6 +3444,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
     { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
+    { id: 'new/104-james-part-1', reason: { zh: '接着读 · 雅各书（一）：在试炼中喜乐，行道的人（1–2 章）', en: "Next · James (1): Joy in trials, doers of the word (chapters 1–2)" } },
   ],
   'deeper/303-brother-lawrence': [
     { id: 'deeper/136-bunyan', reason: { zh: '接着读 · 班扬和《天路历程》', en: "Next · John Bunyan and The Pilgrim's Progress" } },
@@ -3461,6 +3462,18 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'curious/41-samuel-and-saul', reason: { zh: '背景 · 撒母耳和扫罗：以色列要一个王', en: "Background · Samuel and Saul: Israel asks for a king" } },
+  ],
+  'new/104-james-part-1': [
+    { id: 'new/105-james-part-2', reason: { zh: '接着读 · 雅各书（二）：舌头、从上头来的智慧和忍耐（3–5 章）', en: "Next · James (2): The tongue, wisdom from above, and patience (chapters 3–5)" } },
+    { id: 'deeper/53-guide-james', reason: { zh: '背景 · 逐卷导读：雅各书', en: "Background · Book guide: James" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
+    { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
+  ],
+  'new/105-james-part-2': [
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
+    { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
+    { id: 'new/101-patience', reason: { zh: '相关一课 · 学习忍耐：对人、对事，也对自己', en: "Related lesson · Learning patience: with people, with circumstances, and with ourselves" } },
+    { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
   ],
 };
 
