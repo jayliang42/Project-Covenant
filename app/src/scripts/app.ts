@@ -3184,16 +3184,22 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '相关一课 · 耶稣的神迹：这些故事想说明什么？', en: "Related lesson · The miracles of Jesus: what are these stories for?" } },
   ],
   'curious/120-bartimaeus': [
-    { id: 'curious/36-the-twelve', reason: { zh: '接着读 · 十二使徒：耶稣选了什么样的人', en: "Next · The twelve apostles: the kind of people Jesus chose" } },
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
     { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus: from the entry to the empty tomb" } },
     { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
+    { id: 'curious/122-ten-lepers', reason: { zh: '接着读 · 十个长大麻风的：那九个在哪里呢？', en: "Next · Ten lepers: where are the nine?" } },
   ],
   'curious/121-pool-of-bethesda': [
     { id: 'curious/60-the-man-born-blind', reason: { zh: '接着读 · 生来瞎眼的人：从看不见到看见', en: "Next · The man born blind: from blindness to sight" } },
     { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
     { id: 'seeking/05-manuscripts', reason: { zh: '相关问题 · 新旧约抄本是怎么保存下来的', en: "Related question · How biblical manuscripts were preserved" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
+  ],
+  'curious/122-ten-lepers': [
+    { id: 'curious/36-the-twelve', reason: { zh: '接着读 · 十二使徒：耶稣选了什么样的人', en: "Next · The twelve apostles: the kind of people Jesus chose" } },
+    { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
+    { id: 'deeper/243-clean-and-unclean', reason: { zh: '背景 · 洁净和不洁净：耶稣摸了谁', en: "Background · Clean and unclean: whom Jesus touched" } },
+    { id: 'deeper/133-the-samaritans', reason: { zh: '背景 · 撒马利亚人：近邻和外人', en: "Background · The Samaritans: neighbours and outsiders" } },
   ],
 };
 
