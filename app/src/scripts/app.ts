@@ -3241,6 +3241,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/257-ezekiel-37', reason: { zh: '读深一点 · 读以西结书 37 章：这些骸骨能复活吗？', en: "Going deeper · Reading Ezekiel 37: can these bones live?" } },
     { id: 'deeper/250-psalm-51', reason: { zh: '相关一课 · 读诗篇 51 篇：神啊，求你为我造清洁的心', en: "Related lesson · Reading Psalm 51: create in me a clean heart, O God" } },
     { id: 'deeper/103-the-image-thread', reason: { zh: '相关一课 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Related lesson · The image thread: from “in God's image” to “transformed into the same image”" } },
+    { id: 'deeper/292-the-trumpet-thread', reason: { zh: '接着读 · 角声的主线：从西奈山的角声到“号筒末次吹响”', en: "Next · The trumpet thread: from the trumpet at Sinai to “the last trumpet”" } },
   ],
   'curious/127-thessalonica-and-berea': [
     { id: 'deeper/155-reading-in-context', reason: { zh: '动手做 · 读上下文：几节容易被单独拿出来读的经文', en: "Try it · Reading in context: verses easily lifted out of their setting" } },
@@ -3305,6 +3306,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '相关一课 · 身体的复活：读哥林多前书 15 章', en: "Related lesson · The resurrection of the body: reading 1 Corinthians 15" } },
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
+  ],
+  'deeper/292-the-trumpet-thread': [
+    { id: 'deeper/195-music-in-the-bible', reason: { zh: '背景 · 圣经里的音乐：琴、鼓、号和歌唱', en: "Background · Music in the Bible: harps, tambourines, trumpets, and song" } },
+    { id: 'curious/22-feasts-of-israel', reason: { zh: '背景 · 圣经里的节期：以色列人一年怎样过', en: "Background · The feasts of the Bible: Israel's year" } },
+    { id: 'deeper/270-1-thessalonians-4', reason: { zh: '读深一点 · 读帖撒罗尼迦前书 4 章：不要像没有指望的人一样忧伤', en: "Going deeper · Reading 1 Thessalonians 4: do not grieve like those who have no hope" } },
+    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
   ],
 };
 

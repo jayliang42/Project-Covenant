@@ -949,9 +949,17 @@
    "Yahweh said to Moses, “Behold, I come to you in a thick cloud, that the people may hear when I speak with you, and may also believe you forever.” Moses told the words of the people to Yahweh.",
    "耶和华对摩西说：「我要在密云中临到你那里，叫百姓在我与你说话的时候可以听见，也可以永远信你了。」于是，摩西将百姓的话奏告耶和华。"
   ],
+  "Exodus 19:16": [
+   "On the third day, when it was morning, there were thunders and lightnings, and a thick cloud on the mountain, and the sound of an exceedingly loud trumpet; and all the people who were in the camp trembled.",
+   "到了第三天早晨，在山上有雷轰、闪电，和密云，并且角声甚大，营中的百姓尽都发颤。"
+  ],
   "Exodus 19:18": [
    "All of Mount Sinai smoked, because Yahweh descended on it in fire; and its smoke ascended like the smoke of a furnace, and the whole mountain quaked greatly.",
    "西奈全山冒烟，因为耶和华在火中降于山上。山的烟气上腾，如烧窑一般，遍山大大地震动。"
+  ],
+  "Exodus 19:19": [
+   "When the sound of the trumpet grew louder and louder, Moses spoke, and God answered him by a voice.",
+   "角声渐渐地高而又高，摩西就说话，神有声音答应他。"
   ],
   "Exodus 19:20": [
    "Yahweh came down on Mount Sinai, to the top of the mountain. Yahweh called Moses to the top of the mountain, and Moses went up.",
@@ -1193,6 +1201,10 @@
    "He shall wave the sheaf before Yahweh, to be accepted for you. On the next day after the Sabbath the priest shall wave it.",
    "他要把这一捆在耶和华面前摇一摇，使你们得蒙悦纳。祭司要在安息日的次日把这捆摇一摇。"
   ],
+  "Leviticus 23:24": [
+   "“Speak to the children of Israel, saying, ‘In the seventh month, on the first day of the month, there shall be a solemn rest for you, a memorial of blowing of trumpets, a holy convocation.",
+   "「你晓谕以色列人说：七月初一，你们要守为圣安息日，要吹角作纪念，当有圣会。"
+  ],
   "Leviticus 23:42": [
    "You shall dwell in temporary shelters for seven days. All who are native-born in Israel shall dwell in temporary shelters,",
    "你们要住在棚里七日；凡以色列家的人都要住在棚里，"
@@ -1204,6 +1216,10 @@
   "Leviticus 25:4": [
    "but in the seventh year there shall be a Sabbath of solemn rest for the land, a Sabbath to Yahweh. You shall not sow your field or prune your vineyard.",
    "第七年，地要守圣安息，就是向耶和华守的安息，不可耕种田地，也不可修理葡萄园。"
+  ],
+  "Leviticus 25:9": [
+   "Then you shall sound the loud trumpet on the tenth day of the seventh month. On the Day of Atonement you shall sound the trumpet throughout all your land.",
+   "当年七月初十日，你要大发角声；这日就是赎罪日，要在遍地发出角声。"
   ],
   "Leviticus 25:10": [
    "You shall make the fiftieth year holy, and proclaim liberty throughout the land to all its inhabitants. It shall be a jubilee to you; and each of you shall return to his own property, and each of you shall return to his family.",
@@ -1256,6 +1272,14 @@
   "Numbers 9:17": [
    "Whenever the cloud was taken up from over the Tent, then after that the children of Israel traveled; and in the place where the cloud remained, there the children of Israel encamped.",
    "云彩几时从帐幕收上去，以色列人就几时起行；云彩在哪里停住，以色列人就在那里安营。"
+  ],
+  "Numbers 10:2": [
+   "“Make two trumpets of silver. You shall make them of beaten work. You shall use them for the calling of the congregation, and for the journeying of the camps.",
+   "「你要用银子做两枝号，都要锤出来的，用以招聚会众，并叫众营起行。"
+  ],
+  "Numbers 10:9": [
+   "When you go to war in your land against the adversary who oppresses you, then you shall sound an alarm with the trumpets. Then you will be remembered before Yahweh your God, and you will be saved from your enemies.",
+   "你们在自己的地，与欺压你们的敌人打仗，就要用号吹出大声，便在耶和华─你们的神面前得蒙纪念，也蒙拯救脱离仇敌。"
   ],
   "Numbers 10:10": [
    "“Also in the day of your gladness, and in your set feasts, and in the beginnings of your months, you shall blow the trumpets over your burnt offerings, and over the sacrifices of your peace offerings; and they shall be to you for a memorial before your God. I am Yahweh your God.”",
@@ -5509,6 +5533,10 @@
    "I, Yahweh, am its keeper. I will water it every moment. Lest anyone damage it, I will keep it night and day.",
    "我─耶和华是看守葡萄园的；我必时刻浇灌，昼夜看守，免得有人损害。"
   ],
+  "Isaiah 27:13": [
+   "It will happen in that day that a great trumpet will be blown; and those who were ready to perish in the land of Assyria, and those who were outcasts in the land of Egypt, shall come; and they will worship Yahweh in the holy mountain at Jerusalem.",
+   "当那日，必大发角声，在亚述地将要灭亡的，并在埃及地被赶散的，都要来，他们就在耶路撒冷圣山上敬拜耶和华。"
+  ],
   "Isaiah 28:16": [
    "Therefore the Lord Yahweh says, “Behold, I lay in Zion for a foundation a stone, a tried stone, a precious cornerstone of a sure foundation. He who believes shall not act hastily.",
    "所以，主耶和华如此说：看哪，我在锡安放一块石头作为根基，是试验过的石头，是稳固根基，宝贵的房角石；信靠的人必不着急。"
@@ -6541,6 +6569,10 @@
    "Alas for the day! For the day of Yahweh is at hand, and it will come as destruction from the Almighty.",
    "哀哉！耶和华的日子临近了。这日来到，好像毁灭从全能者来到。"
   ],
+  "Joel 2:1": [
+   "Blow the trumpet in Zion, and sound an alarm in my holy mountain! Let all the inhabitants of the land tremble, for the day of Yahweh comes, for it is close at hand:",
+   "你们要在锡安吹角，在我圣山吹出大声。国中的居民都要发颤；因为耶和华的日子将到，已经临近。"
+  ],
   "Joel 2:12": [
    "“Yet even now,” says Yahweh, “turn to me with all your heart, and with fasting, and with weeping, and with mourning.”",
    "耶和华说：虽然如此，你们应当禁食、哭泣、悲哀，一心归向我。"
@@ -6548,6 +6580,10 @@
   "Joel 2:13": [
    "Tear your heart, and not your garments, and turn to Yahweh, your God; for he is gracious and merciful, slow to anger, and abundant in loving kindness, and relents from sending calamity.",
    "你们要撕裂心肠，不撕裂衣服。归向耶和华─你们的神；因为他有恩典，有怜悯，不轻易发怒，有丰盛的慈爱，并且后悔不降所说的灾。"
+  ],
+  "Joel 2:15": [
+   "Blow the trumpet in Zion! Sanctify a fast. Call a solemn assembly.",
+   "你们要在锡安吹角，分定禁食的日子，宣告严肃会。"
   ],
   "Joel 2:25": [
    "I will restore to you the years that the swarming locust has eaten, the great locust, the grasshopper, and the caterpillar, my great army, which I sent among you.",
@@ -8176,6 +8212,10 @@
   "Matthew 24:24": [
    "For there will arise false christs, and false prophets, and they will show great signs and wonders, so as to lead astray, if possible, even the chosen ones.",
    "因为假基督、假先知将要起来，显大神迹、大奇事，倘若能行，连选民也就迷惑了。"
+  ],
+  "Matthew 24:31": [
+   "He will send out his angels with a great sound of a trumpet, and they will gather together his chosen ones from the four winds, from one end of the sky to the other.",
+   "他要差遣使者，用号筒的大声，将他的选民，从四方（方：原文是风），从天这边到天那边，都招聚了来。」"
   ],
   "Matthew 24:36": [
    "But no one knows of that day and hour, not even the angels of heaven, but my Father only.",
@@ -15660,6 +15700,10 @@
   "Hebrews 12:18": [
    "For you have not come to a mountain that might be touched, and that burned with fire, and to blackness, darkness, storm,",
    "你们原不是来到那能摸的山；此山有火焰、密云、黑暗、暴风、"
+  ],
+  "Hebrews 12:19": [
+   "the sound of a trumpet, and the voice of words; which those who heard it begged that not one more word should be spoken to them,",
+   "角声与说话的声音。那些听见这声音的，都求不要再向他们说话；"
   ],
   "Hebrews 12:22": [
    "But you have come to Mount Zion, and to the city of the living God, the heavenly Jerusalem, and to innumerable multitudes of angels,",
