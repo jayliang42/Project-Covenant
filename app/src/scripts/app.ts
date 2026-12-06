@@ -2233,6 +2233,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
     { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 怎样找一间教会，并在那里扎根', en: "Try it · How to find a church and put down roots" } },
     { id: 'curious/30-daniel', reason: { zh: '入门 · 但以理：在异乡忠心的人', en: "First look · Daniel: faithful in a foreign land" } },
+    { id: 'deeper/329-jeremiah-29', reason: { zh: '读深一点 · 读耶利米书 29 章：在异乡盖房、栽种，为那城求平安', en: "Going deeper · Reading Jeremiah 29: build, plant, and seek the peace of the city" } },
   ],
   'curious/84-ephesus': [
     { id: 'deeper/52-guide-ephesians', reason: { zh: '读深一点 · 逐卷导读：以弗所书', en: "Going deeper · Book guide: Ephesians" } },
@@ -2882,9 +2883,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/257-ezekiel-37', reason: { zh: '接着读 · 读以西结书 37 章：这些骸骨能复活吗？', en: "Next · Reading Ezekiel 37: can these bones live?" } },
   ],
   'deeper/237-isaiah-55': [
-    { id: 'deeper/232-jeremiah-31', reason: { zh: '接着读 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Next · Reading Jeremiah 31: an everlasting love and a new covenant" } },
     { id: 'deeper/122-the-water-thread', reason: { zh: '读深一点 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Going deeper · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
+    { id: 'deeper/329-jeremiah-29', reason: { zh: '接着读 · 读耶利米书 29 章：在异乡盖房、栽种，为那城求平安', en: "Next · Reading Jeremiah 29: build, plant, and seek the peace of the city" } },
   ],
   'deeper/238-ephesians-6': [
     { id: 'deeper/218-philippians-2', reason: { zh: '接着读 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Next · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
@@ -3769,6 +3770,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/29-small-groups', reason: { zh: '接着读 · 小组和团契：在几个人中间成长', en: "Next · Small groups and fellowship: growing among a few" } },
     { id: 'curious/111-paul-before-agrippa', reason: { zh: '相关一课 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Related lesson · Paul before King Agrippa: telling how he met Christ" } },
     { id: 'curious/123-the-man-among-the-tombs', reason: { zh: '相关一课 · 住在坟茔里的人：将主为你所做的告诉他们', en: "Related lesson · The man among the tombs: tell them what the Lord has done for you" } },
+  ],
+  'deeper/329-jeremiah-29': [
+    { id: 'deeper/232-jeremiah-31', reason: { zh: '接着读 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Next · Reading Jeremiah 31: an everlasting love and a new covenant" } },
+    { id: 'deeper/155-reading-in-context', reason: { zh: '相关一课 · 读上下文：几节容易被单独拿出来读的经文', en: "Related lesson · Reading in context: verses easily lifted out of their setting" } },
+    { id: 'new/81-far-from-home', reason: { zh: '动手做 · 离家在外：在异乡跟随耶稣', en: "Try it · Far from home: following Jesus in a new place" } },
   ],
 };
 
