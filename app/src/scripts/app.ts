@@ -2757,9 +2757,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/112-christianity-in-china-before-1807', reason: { zh: '接着读 · 福音最早来到中国：从唐朝景教到利玛窦（635–1807）', en: "Next · The gospel's earliest arrivals in China: from the Tang dynasty to Matteo Ricci (635–1807)" } },
   ],
   'deeper/225-wilberforce': [
-    { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '接着读 · 近代宣教运动', en: "Next · The modern missionary movement" } },
     { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '相关问题 · 教会做过很多错事，基督教还可信吗？', en: "Related question · The church has done great wrong. Can Christianity still be believed?" } },
+    { id: 'deeper/286-william-carey', reason: { zh: '接着读 · 克理威廉：鞋匠、塞兰坡和一场烧毁译稿的大火', en: "Next · William Carey: a shoemaker, Serampore, and the fire that burned the translations" } },
   ],
   'deeper/226-jan-hus': [
     { id: 'deeper/15-the-reformation', reason: { zh: '接着读 · 宗教改革', en: "Next · The Reformation" } },
@@ -3223,6 +3223,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '相关一课 · 旷野四十天：耶稣受试探', en: "Related lesson · Forty days in the wilderness: the temptation of Jesus" } },
     { id: 'deeper/205-psalm-46', reason: { zh: '相关一课 · 读诗篇 46 篇：神是我们的避难所', en: "Related lesson · Reading Psalm 46: God is our refuge" } },
     { id: 'deeper/215-romans-8', reason: { zh: '读深一点 · 读罗马书 8 章：没有定罪，也没有隔绝', en: "Going deeper · Reading Romans 8: no condemnation, and no separation" } },
+  ],
+  'deeper/286-william-carey': [
+    { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '接着读 · 近代宣教运动', en: "Next · The modern missionary movement" } },
+    { id: 'deeper/255-robert-morrison', reason: { zh: '相关一课 · 马礼逊：翻译圣经、编字典，等候第一位信徒', en: "Related lesson · Robert Morrison: translating the Bible, compiling a dictionary, and waiting for the first believer" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
   ],
 };
 
