@@ -1892,7 +1892,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的罗马城市', en: "Background · The Roman cities behind Paul's letters" } },
     { id: 'new/67-fortune-and-luck', reason: { zh: '相关一课 · 算命、风水和运气：信徒怎样看', en: "Related lesson · Fortune-telling, feng shui, and luck: how believers see them" } },
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
-    { id: 'curious/88-apollos', reason: { zh: '接着读 · 亚波罗：有口才、也肯受教的传道人', en: "Next · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'curious/127-thessalonica-and-berea', reason: { zh: '接着读 · 帖撒罗尼迦和庇哩亚：天天考查圣经', en: "Next · Thessalonica and Berea: examining the Scriptures daily" } },
   ],
   'new/68-praying-for-leaders': [
     { id: 'new/56-disagreeing-in-love', reason: { zh: '接着读 · 在次要的事上意见不同：罗马书 14 章', en: "Next · Disagreeing on secondary matters: Romans 14" } },
@@ -3241,6 +3241,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/257-ezekiel-37', reason: { zh: '读深一点 · 读以西结书 37 章：这些骸骨能复活吗？', en: "Going deeper · Reading Ezekiel 37: can these bones live?" } },
     { id: 'deeper/250-psalm-51', reason: { zh: '相关一课 · 读诗篇 51 篇：神啊，求你为我造清洁的心', en: "Related lesson · Reading Psalm 51: create in me a clean heart, O God" } },
     { id: 'deeper/103-the-image-thread', reason: { zh: '相关一课 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Related lesson · The image thread: from “in God's image” to “transformed into the same image”" } },
+  ],
+  'curious/127-thessalonica-and-berea': [
+    { id: 'curious/88-apollos', reason: { zh: '接着读 · 亚波罗：有口才、也肯受教的传道人', en: "Next · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'deeper/155-reading-in-context', reason: { zh: '动手做 · 读上下文：几节容易被单独拿出来读的经文', en: "Try it · Reading in context: verses easily lifted out of their setting" } },
+    { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
+    { id: 'deeper/90-guide-thessalonians', reason: { zh: '读深一点 · 逐卷导读：帖撒罗尼迦前后书', en: "Going deeper · Book guide: 1 and 2 Thessalonians" } },
   ],
 };
 
