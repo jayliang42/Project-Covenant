@@ -3700,6 +3700,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
     { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '相关问题 · 耶稣自己说他是谁？', en: "Related question · Who did Jesus say he was?" } },
     { id: 'seeking/13-counting-the-cost', reason: { zh: '相关问题 · 跟随耶稣意味着什么？还没准备好怎么办？', en: "Related question · What does following Jesus involve, and what if I'm not ready?" } },
+    { id: 'deeper/341-the-stone-thread', reason: { zh: '读深一点 · 石头和磐石的主线：从伯特利的柱子到“活石”', en: "Going deeper · The stone thread: from the pillar at Bethel to “living stones”" } },
   ],
   'deeper/322-the-king-thread': [
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '读深一点 · 神的国：从旧约的盼望到“已经”和“还没有”', en: "Going deeper · The kingdom of God: from Old Testament hope to “already” and “not yet”" } },
@@ -3815,6 +3816,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/132-the-tree-thread', reason: { zh: '相关一课 · 树的主线：从伊甸园的生命树到新耶路撒冷的生命树', en: "Related lesson · The tree thread: from the tree of life in Eden to the tree of life in the new Jerusalem" } },
     { id: 'curious/141-gethsemane', reason: { zh: '相关一课 · 客西马尼园：“愿你的意旨成全”', en: "Related lesson · Gethsemane: “your desire be done”" } },
     { id: 'deeper/143-creation-and-stewardship', reason: { zh: '相关一课 · 受造的世界：管理、看守和顾惜', en: "Related lesson · The created world: rule, keeping, and care" } },
+    { id: 'deeper/341-the-stone-thread', reason: { zh: '接着读 · 石头和磐石的主线：从伯特利的柱子到“活石”', en: "Next · The stone thread: from the pillar at Bethel to “living stones”" } },
   ],
   'seeking/68-when-a-child-dies': [
     { id: 'new/50-grief', reason: { zh: '动手做 · 失去亲人的时候', en: "Try it · When someone you love dies" } },
@@ -3901,6 +3903,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/59-believing-with-questions', reason: { zh: '接着读 · 还有很多问题没想通，可以先信吗？', en: "Next · I still have many unanswered questions. Can I believe anyway?" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '读深一点 · 成功神学：信心会带来健康和财富吗？', en: "Going deeper · The prosperity gospel: does faith bring health and wealth?" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+  ],
+  'deeper/341-the-stone-thread': [
+    { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
+    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的认信和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's confession and taking up the cross" } },
   ],
 };
 
