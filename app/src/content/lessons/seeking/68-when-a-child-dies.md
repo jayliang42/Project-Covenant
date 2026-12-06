@@ -1,0 +1,87 @@
+---
+title:
+  zh: "婴孩或年幼的孩子死了，会去哪里？"
+  en: "When a baby or young child dies, where do they go?"
+summary:
+  zh: "失去孩子是人生中最深的痛之一，许多父母会问：我的孩子现在在哪里？圣经没有用一段经文直接、详细地回答这个问题，但它告诉我们神是怎样的神：他怜恤孩子，耶稣抱起小孩子祝福，审判全地的主必行公义。基督徒对这个问题有几种不同的说法，许多人都怀着盼望。本课把相关的经文和看法摆出来，也想陪伴正在哀伤的人。"
+  en: "Losing a child is one of the deepest sorrows in life, and many parents ask: where is my child now? Scripture does not answer this directly and in detail in any single passage, yet it tells us what God is like: he has compassion on children, Jesus took little children in his arms and blessed them, and the Judge of all the earth will do right. Christians express this in several ways, and many hold a firm hope. This lesson sets out the relevant passages and views, and seeks to walk with those who are grieving."
+unit: hard-questions
+order: 22
+minutes: 7
+status: published
+review: checked
+art: anchor-hope
+scripture:
+  - ref: 马可福音 10:14
+    refEn: Mark 10:14
+    text:
+      zh: "耶稣看见就恼怒，对门徒说：“让小孩子到我这里来，不要禁止他们；因为在神国的，正是这样的人。"
+      en: "But when Jesus saw it, he was moved with indignation, and said to them, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these."
+  - ref: 以赛亚书 40:11
+    refEn: Isaiah 40:11
+    text:
+      zh: "他必像牧人牧养自己的羊群，用膀臂聚集羊羔抱在怀中，慢慢引导那乳养小羊的。"
+      en: "He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young."
+reflect:
+  - { zh: "如果你曾经失去孩子，或陪伴过失去孩子的人，你最需要听到的是什么？", en: "If you have lost a child, or walked with someone who has, what did you most need to hear?" }
+  - { zh: "“审判全地的主岂不行公义吗？”这句话在你面对没有答案的问题时，能带来什么样的安慰？", en: "“Shouldn't the Judge of all the earth do right?” What comfort can this bring when you face questions without full answers?" }
+check:
+  - q: { zh: "大卫的孩子死后，他说了什么？", en: "What did David say after his child died?" }
+    options:
+      - { zh: "我必往他那里去，他却不能回我这里来", en: "I will go to him, but he will not return to me" }
+      - { zh: "我要继续禁食，让他回来", en: "I will keep fasting so that he returns" }
+      - { zh: "我再也不想他了", en: "I will never think of him again" }
+    answer: 0
+    explain: { zh: "见撒母耳记下 12:23。", en: "See 2 Samuel 12:23." }
+  - q: { zh: "耶稣对带小孩子来的人怎样？", en: "How did Jesus respond to those bringing little children?" }
+    options:
+      - { zh: "让小孩子到他那里去，抱着他们祝福", en: "He let the children come and took them in his arms to bless them" }
+      - { zh: "叫他们离开", en: "He sent them away" }
+      - { zh: "说孩子太小，听不懂", en: "He said the children were too young to understand" }
+    answer: 0
+    explain: { zh: "见马可福音 10:14-16。", en: "See Mark 10:14-16." }
+---
+
+## 先说给正在哀伤的人 | First, to those who are grieving
+
+如果你正在为失去的孩子哭泣，你的痛是真实的。马太福音引用耶利米的话：“是拉结哭她儿女，不肯受安慰，因为他们都不在了。”（太 2:18）。圣经没有要人马上止住眼泪。请让信任的人陪伴你，不要一个人承受；如果哀伤让你长时间无法生活，也请寻求专业的帮助。“失去亲人的时候”一课可以陪你走一段路。<br>
+If you are weeping for a child you have lost, your pain is real. Matthew quotes Jeremiah: “Rachel weeping for her children; she wouldn’t be comforted, because they are no more” (Matthew 2:18). Scripture does not ask people to stop their tears at once. Please let people you trust walk with you, and do not carry this alone; if grief keeps you from functioning for a long time, please seek professional help as well. The lesson on grief can walk with you for a while.
+
+## 圣经告诉我们神是怎样的神 | What Scripture tells us about God
+
+圣经没有一段经文详细回答“夭折的孩子去了哪里”，但它清楚地说明神的心意：<br>
+No passage in Scripture answers in detail where children who die go, yet it shows clearly what God's heart is like:
+
+- 耶稣说：“让小孩子到我这里来，不要禁止他们；因为在神国的，正是这样的人。”然后他抱着小孩子，为他们祝福（可 10:14-16）。<br>
+  Jesus said, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these,” and then took them in his arms and blessed them (Mark 10:14-16).
+- “你们在天上的父也是这样，不愿意这小子里失丧一个。”（太 18:14）。<br>
+  “Even so it is not the will of your Father who is in heaven that one of these little ones should perish” (Matthew 18:14).
+- 神像牧人，“用膀臂聚集羊羔抱在怀中”（赛 40:11）。<br>
+  God is like a shepherd who “will gather the lambs in his arm, and carry them in his bosom” (Isaiah 40:11).
+- 亚伯拉罕说：“审判全地的主岂不行公义吗？”（创 18:25）。<br>
+  Abraham said, “Shouldn’t the Judge of all the earth do right?” (Genesis 18:25).
+
+## 大卫的话 | David's words
+
+大卫的孩子病死以后，他说：“孩子死了，我何必禁食，我岂能使他返回呢？我必往他那里去，他却不能回我这里来。”（撒下 12:23）。许多基督徒从这句话得到安慰，认为大卫相信将来会与孩子再见；也有解经家认为这句话可能只是说他自己将来也会死。<br>
+After his child died, David said, “But now he is dead, why should I fast? Can I bring him back again? I will go to him, but he will not return to me” (2 Samuel 12:23). Many Christians find comfort here, reading it as David's hope of seeing his child again; some interpreters think it may simply mean that he too would one day die.
+
+## 几种看法 | Several views
+
+基督徒对这个问题有不同的表达方式：<br>
+Christians express their understanding in different ways:
+
+- 有人认为，年幼的孩子还不能分辨善恶（参申 1:39），神会以怜悯对待他们。<br>
+  Some hold that young children cannot yet tell good from evil (compare Deuteronomy 1:39), and God will treat them with mercy.
+- 有人强调神的拣选和恩典，相信神的救恩不取决于孩子自己能做什么。<br>
+  Some emphasize God's choosing and grace, trusting that God's salvation does not depend on what a child can do.
+- 也有传统说，可以把这些孩子交托给神的慈爱，怀着盼望。<br>
+  Some traditions speak of entrusting these children to God's mercy with hope.
+
+这些看法的理由不同，但许多人都对神的怜悯怀着盼望。“地狱和审判：慈爱的神怎么会定人的罪？”一课和“从来没有听过福音的人会怎样？”一课讨论了相关的问题。<br>
+These views rest on different reasons, yet many share a hope in God's mercy. The lessons on hell and judgment and on those who never heard the gospel discuss related questions.
+
+## 将来的盼望 | The hope to come
+
+启示录说：“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛，因为以前的事都过去了。”（启 21:4）。对失去孩子的父母，基督徒能给的，常常是陪伴、祷告，和把孩子交托给那位抱起小孩子的耶稣。<br>
+Revelation says, “He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away” (Revelation 21:4). What Christians can most often offer grieving parents is presence, prayer, and entrusting their child to the Jesus who took little children in his arms.

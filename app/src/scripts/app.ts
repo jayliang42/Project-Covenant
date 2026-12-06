@@ -1449,6 +1449,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after we die?" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '读深一点 · 陪伴受苦的人：探访、倾听和关怀', en: "Going deeper · Walking with those who suffer: visiting, listening, and care" } },
     { id: 'new/82-funerals', reason: { zh: '接着读 · 参加丧礼：陪伴哀哭的人，也带着盼望', en: "Next · At a funeral: staying with those who mourn, and holding on to hope" } },
+    { id: 'seeking/68-when-a-child-dies', reason: { zh: '相关问题 · 婴孩或年幼的孩子死了，会去哪里？', en: "Related question · When a baby or young child dies, where do they go?" } },
   ],
   'new/51-anger': [
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
@@ -3741,6 +3742,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/72-when-you-are-ill', reason: { zh: '动手做 · 生病的时候：祷告，也看医生', en: "Try it · When you are ill: pray, and see a doctor" } },
     { id: 'deeper/283-2-corinthians-12', reason: { zh: '读深一点 · 读哥林多后书 12 章：我的恩典够你用的', en: "Going deeper · Reading 2 Corinthians 12: my grace is sufficient for you" } },
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
+    { id: 'seeking/68-when-a-child-dies', reason: { zh: '接着读 · 婴孩或年幼的孩子死了，会去哪里？', en: "Next · When a baby or young child dies, where do they go?" } },
   ],
   'deeper/325-the-star-thread': [
     { id: 'deeper/119-the-light-thread', reason: { zh: '相关一课 · 光的主线：从“要有光”到“不再有黑夜”', en: "Related lesson · The light thread: from “Let there be light” to “There will be no night”" } },
@@ -3792,6 +3794,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/132-the-tree-thread', reason: { zh: '相关一课 · 树的主线：从伊甸园的生命树到新耶路撒冷的生命树', en: "Related lesson · The tree thread: from the tree of life in Eden to the tree of life in the new Jerusalem" } },
     { id: 'curious/141-gethsemane', reason: { zh: '相关一课 · 客西马尼园：“愿你的意旨成全”', en: "Related lesson · Gethsemane: “your desire be done”" } },
     { id: 'deeper/143-creation-and-stewardship', reason: { zh: '相关一课 · 受造的世界：管理、看守和顾惜', en: "Related lesson · The created world: rule, keeping, and care" } },
+  ],
+  'seeking/68-when-a-child-dies': [
+    { id: 'new/50-grief', reason: { zh: '动手做 · 失去亲人的时候', en: "Try it · When someone you love dies" } },
+    { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
   ],
 };
 
