@@ -1242,6 +1242,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '相关一课 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Related lesson · Welcoming newcomers: helping first-time visitors feel at home" } },
     { id: 'deeper/294-keeping-the-vulnerable-safe', reason: { zh: '接着读 · 保护孩子和弱势的人：让教会成为安全的地方', en: "Next · Keeping children and vulnerable people safe: making church a safe place" } },
+    { id: 'deeper/313-children-in-bible-times', reason: { zh: '背景 · 圣经时代的孩子：断奶、提问和长大', en: "Background · Children in Bible times: weaning, questions, and growing up" } },
   ],
   'curious/41-samuel-and-saul': [
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
@@ -2885,9 +2886,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
   ],
   'deeper/244-weddings-in-the-bible': [
-    { id: 'deeper/289-mourning-in-the-bible', reason: { zh: '接着读 · 圣经里的哀哭：撕裂衣服、麻衣和灰尘', en: "Next · Mourning in the Bible: torn clothes, sackcloth, and ashes" } },
     { id: 'deeper/129-the-bride-thread', reason: { zh: '读深一点 · 新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵', en: "Going deeper · The bridegroom and bride thread: from the marriage in Eden to the wedding supper of the Lamb" } },
     { id: 'curious/83-matthew-25', reason: { zh: '相关一课 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Related lesson · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
+    { id: 'deeper/313-children-in-bible-times', reason: { zh: '接着读 · 圣经时代的孩子：断奶、提问和长大', en: "Next · Children in Bible times: weaning, questions, and growing up" } },
   ],
   'deeper/245-tax-collectors': [
     { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '接着读 · 法利赛人和撒都该人：福音书里的几群人', en: "Next · Pharisees and Sadducees: groups we meet in the Gospels" } },
@@ -3066,6 +3067,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
+    { id: 'deeper/313-children-in-bible-times', reason: { zh: '背景 · 圣经时代的孩子：断奶、提问和长大', en: "Background · Children in Bible times: weaning, questions, and growing up" } },
   ],
   'deeper/266-romans-5': [
     { id: 'deeper/27-guide-romans', reason: { zh: '背景 · 逐卷导读：罗马书', en: "Background · Book guide: Romans" } },
@@ -3560,6 +3562,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/46-singing-together', reason: { zh: '动手做 · 为什么唱诗：一起歌唱的信仰', en: "Try it · Why we sing: a faith that sings together" } },
     { id: 'curious/91-miriam', reason: { zh: '相关一课 · 米利暗：河边的姊姊、海边的歌者', en: "Related lesson · Miriam: the sister by the river and the singer by the sea" } },
     { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
+  ],
+  'deeper/313-children-in-bible-times': [
+    { id: 'deeper/289-mourning-in-the-bible', reason: { zh: '接着读 · 圣经里的哀哭：撕裂衣服、麻衣和灰尘', en: "Next · Mourning in the Bible: torn clothes, sackcloth, and ashes" } },
+    { id: 'deeper/125-teaching-children', reason: { zh: '动手做 · 带孩子认识圣经：在家里和在教会', en: "Try it · Helping children know the Bible: at home and at church" } },
+    { id: 'new/99-being-a-parent', reason: { zh: '相关一课 · 做父母的时候：爱、教导和交托', en: "Related lesson · When you are a parent: love, teaching, and entrusting" } },
   ],
 };
 
