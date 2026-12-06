@@ -3312,6 +3312,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/22-feasts-of-israel', reason: { zh: '背景 · 圣经里的节期：以色列人一年怎样过', en: "Background · The feasts of the Bible: Israel's year" } },
     { id: 'deeper/270-1-thessalonians-4', reason: { zh: '读深一点 · 读帖撒罗尼迦前书 4 章：不要像没有指望的人一样忧伤', en: "Going deeper · Reading 1 Thessalonians 4: do not grieve like those who have no hope" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
+    { id: 'deeper/293-the-salt-thread', reason: { zh: '接着读 · 盐的主线：从“立约的盐”到“你们是世上的盐”', en: "Next · The salt thread: from “the salt of the covenant” to “you are the salt of the earth”" } },
   ],
   'curious/132-troas-and-miletus': [
     { id: 'curious/45-early-believers', reason: { zh: '接着读 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Next · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
@@ -3328,6 +3329,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/25-growing-in-character', reason: { zh: '相关一课 · 品格的成长：圣灵所结的果子', en: "Related lesson · Growing in character: the fruit of the Spirit" } },
     { id: 'new/60-love', reason: { zh: '相关一课 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Related lesson · Love is patient: reading 1 Corinthians 13" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
+  ],
+  'deeper/293-the-salt-thread': [
+    { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
+    { id: 'curious/34-sermon-on-the-mount', reason: { zh: '相关一课 · 登山宝训：一段一段读马太福音 5–7 章', en: "Related lesson · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
+    { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '动手做 · 说话的伦理：诚实、传闲话和舌头', en: "Try it · The ethics of speech: truthfulness, gossip, and the tongue" } },
   ],
 };
 
