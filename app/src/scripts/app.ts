@@ -389,7 +389,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线里的大卫之约', en: "Going deeper · The covenant with David in the covenant thread" } },
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
     { id: 'curious/41-samuel-and-saul', reason: { zh: '背景 · 撒母耳和扫罗：以色列要一个王', en: "Background · Samuel and Saul: Israel asks for a king" } },
-    { id: 'curious/106-nathan-and-david', reason: { zh: '接着读 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Next · “You are the man!” Nathan, David, and Psalm 51" } },
+    { id: 'curious/130-mephibosheth', reason: { zh: '接着读 · 米非波设：常与王同席吃饭', en: "Next · Mephibosheth: eating at the king's table" } },
   ],
   'curious/22-feasts-of-israel': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线', en: "Going deeper · The temple thread" } },
@@ -3264,6 +3264,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/105-eli', reason: { zh: '接着读 · 以利：教导撒母耳听神声音的老祭司', en: "Next · Eli: the old priest who taught Samuel to listen" } },
     { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
     { id: 'seeking/47-polygamy-in-the-old-testament', reason: { zh: '相关问题 · 旧约里的一夫多妻：圣经赞成吗？', en: "Related question · Polygamy in the Old Testament: does the Bible approve?" } },
+  ],
+  'curious/130-mephibosheth': [
+    { id: 'curious/106-nathan-and-david', reason: { zh: '接着读 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Next · “You are the man!” Nathan, David, and Psalm 51" } },
+    { id: 'curious/72-david-and-jonathan', reason: { zh: '先读 · 大卫和约拿单：立约的友谊', en: "Read first · David and Jonathan: a covenant friendship" } },
+    { id: 'curious/107-absalom', reason: { zh: '相关一课 · 押沙龙：大卫家里的伤痛', en: "Related lesson · Absalom: grief in David's household" } },
   ],
 };
 
