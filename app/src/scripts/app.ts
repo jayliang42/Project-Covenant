@@ -3042,6 +3042,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/39-jacob', reason: { zh: '相关一课 · 雅各：抓住脚跟的人，后来叫以色列', en: "Related lesson · Jacob: the heel-grabber who became Israel" } },
     { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+    { id: 'deeper/273-the-feast-thread', reason: { zh: '接着读 · 筵席的主线：从西奈山上的吃喝到羔羊的婚筵', en: "Next · The feast thread: from eating on Sinai to the wedding supper of the Lamb" } },
   ],
   'new/99-being-a-parent': [
     { id: 'deeper/125-teaching-children', reason: { zh: '动手做 · 带孩子认识圣经：在家里和在教会', en: "Try it · Helping children know the Bible: at home and at church" } },
@@ -3096,6 +3097,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/48-the-return', reason: { zh: '相关一课 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Related lesson · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
     { id: 'deeper/24-guide-isaiah', reason: { zh: '相关一课 · 逐卷导读：以赛亚书', en: "Related lesson · Book guide: Isaiah" } },
     { id: 'curious/109-two-kings-of-babylon', reason: { zh: '背景 · 巴比伦的两个王：尼布甲尼撒举目望天，伯沙撒看见墙上的字', en: "Background · Two kings of Babylon: Nebuchadnezzar looks up, Belshazzar sees the writing on the wall" } },
+  ],
+  'deeper/273-the-feast-thread': [
+    { id: 'deeper/118-the-bread-thread', reason: { zh: '相关一课 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Related lesson · The bread thread: from manna in the wilderness to “the bread of life”" } },
+    { id: 'deeper/166-the-cup-thread', reason: { zh: '相关一课 · 杯的主线：从“福杯满溢”到“新约的杯”', en: "Related lesson · The cup thread: from “my cup runs over” to “the cup of the new covenant”" } },
+    { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
+    { id: 'deeper/129-the-bride-thread', reason: { zh: '相关一课 · 新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵', en: "Related lesson · The bridegroom and bride thread: from the marriage in Eden to the wedding supper of the Lamb" } },
   ],
 };
 
