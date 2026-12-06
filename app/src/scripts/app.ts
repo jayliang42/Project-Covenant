@@ -2163,10 +2163,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/174-the-fire-thread', reason: { zh: '接着读 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Next · The fire thread: from the burning bush to “tongues like fire”" } },
   ],
   'seeking/50-praying-before-believing': [
-    { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '接着想 · 家人不理解怎么办？', en: "Thinking further · What if my family does not understand?" } },
     { id: 'seeking/21-how-do-i-become-a-christian', reason: { zh: '接着想 · 怎样才算信了？', en: "Thinking further · How does someone become a Christian?" } },
     { id: 'seeking/03-does-god-exist', reason: { zh: '相关问题 · 有神吗？可以从哪里开始想这个问题', en: "Related question · Does God exist? Where to start thinking about it" } },
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告：从耶稣教的主祷文开始', en: "Try it · How to pray, starting with the Lord's Prayer" } },
+    { id: 'seeking/61-must-i-go-to-church', reason: { zh: '接着想 · 信耶稣一定要去教会吗？我自己信不行吗？', en: "Thinking further · Do I have to go to church to follow Jesus? Can't I believe on my own?" } },
   ],
   'deeper/173-john-sung': [
     { id: 'deeper/39-the-twentieth-century-church', reason: { zh: '接着读 · 20 世纪的教会：五旬节运动、合一运动和南方的增长', en: "Next · The church in the twentieth century: Pentecostalism, ecumenism, and growth in the South" } },
@@ -3009,6 +3009,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/260-psalm-1', reason: { zh: '相关一课 · 读诗篇 1 篇：两条道路，一棵栽在溪水旁的树', en: "Related lesson · Reading Psalm 1: two ways, and a tree planted by streams of water" } },
     { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
     { id: 'deeper/217-isaiah-40', reason: { zh: '相关一课 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Related lesson · Reading Isaiah 40: comfort, comfort my people" } },
+  ],
+  'seeking/61-must-i-go-to-church': [
+    { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '接着想 · 家人不理解怎么办？', en: "Thinking further · What if my family does not understand?" } },
+    { id: 'new/10-finding-a-church', reason: { zh: '动手做 · 怎样找一间教会，并在那里扎根', en: "Try it · How to find a church and put down roots" } },
+    { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
+    { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '相关问题 · 教会做过很多错事，基督教还可信吗？', en: "Related question · The church has done great wrong. Can Christianity still be believed?" } },
   ],
 };
 
