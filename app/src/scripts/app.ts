@@ -384,7 +384,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/20-the-last-week': [
     { id: 'new/23-mark-3-jerusalem', reason: { zh: '动手做 · 读马可福音 11–13 章', en: "Try it · Read Mark 11–13" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么', en: "Going deeper · What the cross accomplished" } },
-    { id: 'curious/138-sayings-from-the-cross', reason: { zh: '接着读 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Next · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
+    { id: 'curious/141-gethsemane', reason: { zh: '接着读 · 客西马尼园：“愿你的意旨成全”', en: "Next · Gethsemane: “your desire be done”" } },
   ],
   'curious/21-david-and-the-psalms': [
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '读深一点 · 怎样读诗篇和智慧书', en: "Going deeper · Reading the Psalms and wisdom books" } },
@@ -2088,6 +2088,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/71-preparing-for-communion', reason: { zh: '动手做 · 领圣餐以前：怎样预备自己', en: "Try it · Before communion: how to prepare yourself" } },
     { id: 'curious/20-the-last-week', reason: { zh: '入门 · 耶稣的最后一周：从进城到空坟墓', en: "First look · The last week of Jesus: from the entry to the empty tomb" } },
     { id: 'deeper/172-the-vine-thread', reason: { zh: '接着读 · 葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”', en: "Next · The vine thread: from “the song of the vineyard” to “I am the true vine”" } },
+    { id: 'curious/141-gethsemane', reason: { zh: '相关一课 · 客西马尼园：“愿你的意旨成全”', en: "Related lesson · Gethsemane: “your desire be done”" } },
   ],
   'deeper/167-irenaeus': [
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '接着读 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Next · Early Christians in the Roman Empire: persecution, martyrdom, and love of neighbour" } },
@@ -2803,6 +2804,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/17-does-prayer-work', reason: { zh: '相关问题 · 祷告有用吗？', en: "Related question · Does prayer work?" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
     { id: 'curious/85-parables-of-prayer', reason: { zh: '背景 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Background · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
+    { id: 'curious/141-gethsemane', reason: { zh: '相关一课 · 客西马尼园：“愿你的意旨成全”', en: "Related lesson · Gethsemane: “your desire be done”" } },
   ],
   'deeper/231-deuteronomy-6': [
     { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
@@ -3512,6 +3514,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
     { id: 'deeper/219-ephesians-2', reason: { zh: '读深一点 · 读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙', en: "Going deeper · Reading Ephesians 2: saved by grace through faith; the dividing wall broken down" } },
     { id: 'deeper/133-the-samaritans', reason: { zh: '背景 · 撒马利亚人：近邻和外人', en: "Background · The Samaritans: neighbours and outsiders" } },
+  ],
+  'curious/141-gethsemane': [
+    { id: 'curious/138-sayings-from-the-cross', reason: { zh: '接着读 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Next · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
+    { id: 'deeper/166-the-cup-thread', reason: { zh: '读深一点 · 杯的主线：从“福杯满溢”到“新约的杯”', en: "Going deeper · The cup thread: from “my cup runs over” to “the cup of the new covenant”" } },
+    { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
   ],
 };
 
