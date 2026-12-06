@@ -226,6 +226,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/05-kingdom-of-god': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣讲的神的国', en: 'Background · Jesus on the kingdom of God' } },
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '接着读 · 圣殿主线', en: 'Next · The temple thread' } },
+    { id: 'deeper/322-the-king-thread', reason: { zh: '相关一课 · 君王的主线：从“耶和华必作王”到“万王之王”', en: "Related lesson · The king thread: from “Yahweh will reign” to “King of kings”" } },
   ],
   'deeper/06-god-dwelling-with-people': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '概览 · 新天新地', en: 'Overview · The new heaven and new earth' } },
@@ -3584,6 +3585,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/46-singing-together', reason: { zh: '动手做 · 为什么唱诗：一起歌唱的信仰', en: "Try it · Why we sing: a faith that sings together" } },
     { id: 'curious/91-miriam', reason: { zh: '相关一课 · 米利暗：河边的姊姊、海边的歌者', en: "Related lesson · Miriam: the sister by the river and the singer by the sea" } },
     { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
+    { id: 'deeper/322-the-king-thread', reason: { zh: '接着读 · 君王的主线：从“耶和华必作王”到“万王之王”', en: "Next · The king thread: from “Yahweh will reign” to “King of kings”" } },
   ],
   'deeper/313-children-in-bible-times': [
     { id: 'deeper/289-mourning-in-the-bible', reason: { zh: '接着读 · 圣经里的哀哭：撕裂衣服、麻衣和灰尘', en: "Next · Mourning in the Bible: torn clothes, sackcloth, and ashes" } },
@@ -3660,6 +3662,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
     { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '相关问题 · 耶稣自己说他是谁？', en: "Related question · Who did Jesus say he was?" } },
     { id: 'seeking/13-counting-the-cost', reason: { zh: '相关问题 · 跟随耶稣意味着什么？还没准备好怎么办？', en: "Related question · What does following Jesus involve, and what if I'm not ready?" } },
+  ],
+  'deeper/322-the-king-thread': [
+    { id: 'deeper/05-kingdom-of-god', reason: { zh: '读深一点 · 神的国：从旧约的盼望到“已经”和“还没有”', en: "Going deeper · The kingdom of God: from Old Testament hope to “already” and “not yet”" } },
+    { id: 'curious/41-samuel-and-saul', reason: { zh: '相关一课 · 撒母耳和扫罗：以色列要一个王', en: "Related lesson · Samuel and Saul: Israel asks for a king" } },
+    { id: 'deeper/156-pontius-pilate', reason: { zh: '背景 · 本丢·彼拉多：审判耶稣的罗马巡抚', en: "Background · Pontius Pilate: the Roman governor who tried Jesus" } },
   ],
 };
 
