@@ -6,7 +6,7 @@ summary:
   zh: "玛拿西是好王希西家的儿子，十二岁登基，作王五十五年，是犹大在位最久的王。列王纪说他做尽了恶事，流了许多无辜人的血。历代志却多记了一段：他被亚述人用铜炼锁住带到巴比伦，在急难中自卑祷告，神垂听了他，使他回到耶路撒冷。本课读这两卷书的记载，看神的怜悯有多大，也看罪留下的后果。"
   en: "Manasseh, son of the good king Hezekiah, became king at twelve and reigned fifty-five years, longer than any other king of Judah. Kings says he did great evil and shed much innocent blood. Chronicles adds more: he was taken in chains by the Assyrians to Babylon, humbled himself and prayed in his distress, and God heard him and brought him back to Jerusalem. This lesson reads both accounts to see how great God's mercy is, and what consequences sin leaves behind."
 unit: big-story
-order: 43
+order: 44
 minutes: 6
 status: published
 review: checked
