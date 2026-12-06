@@ -884,6 +884,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/78-guide-deuteronomy', reason: { zh: '读深一点 · 逐卷导读：申命记', en: "Going deeper · Book guide: Deuteronomy" } },
     { id: 'new/39-giving-thanks', reason: { zh: '接着读 · 感恩：不可忘记他的一切恩惠', en: "Next · Giving thanks: do not forget all his benefits" } },
     { id: 'deeper/125-teaching-children', reason: { zh: '读深一点 · 带孩子认识圣经：在家里和在教会', en: "Going deeper · Helping children know the Bible: at home and at church" } },
+    { id: 'new/110-thanks-at-meals', reason: { zh: '动手做 · 吃饭以前的感谢：一天三次想起神的供应', en: "Try it · Giving thanks before meals: remembering God's provision three times a day" } },
   ],
   'deeper/83-the-holy-spirit-through-scripture': [
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '入门 · 我信圣灵', en: "First look · I believe in the Holy Spirit" } },
@@ -1065,7 +1066,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/39-giving-thanks': [
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
-    { id: 'new/40-praying-the-psalms', reason: { zh: '接着读 · 用诗篇祷告', en: "Next · Praying the Psalms" } },
+    { id: 'new/110-thanks-at-meals', reason: { zh: '接着读 · 吃饭以前的感谢：一天三次想起神的供应', en: "Next · Giving thanks before meals: remembering God's provision three times a day" } },
   ],
   'curious/32-cain-noah-babel': [
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '接着读 · 亚伯拉罕：一个家族和一个应许', en: "Next · Abraham: one family and one promise" } },
@@ -3667,6 +3668,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '读深一点 · 神的国：从旧约的盼望到“已经”和“还没有”', en: "Going deeper · The kingdom of God: from Old Testament hope to “already” and “not yet”" } },
     { id: 'curious/41-samuel-and-saul', reason: { zh: '相关一课 · 撒母耳和扫罗：以色列要一个王', en: "Related lesson · Samuel and Saul: Israel asks for a king" } },
     { id: 'deeper/156-pontius-pilate', reason: { zh: '背景 · 本丢·彼拉多：审判耶稣的罗马巡抚', en: "Background · Pontius Pilate: the Roman governor who tried Jesus" } },
+  ],
+  'new/110-thanks-at-meals': [
+    { id: 'new/40-praying-the-psalms', reason: { zh: '接着读 · 用诗篇祷告', en: "Next · Praying the Psalms" } },
+    { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '相关一课 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Related lesson · Five loaves and two fish: what are these among so many?" } },
+    { id: 'new/36-reading-and-praying-at-home', reason: { zh: '相关一课 · 在家里一起读经祷告', en: "Related lesson · Reading the Bible and praying together at home" } },
   ],
 };
 
