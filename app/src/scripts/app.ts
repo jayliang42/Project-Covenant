@@ -2549,9 +2549,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
   ],
   'deeper/199-dora-yu': [
-    { id: 'deeper/173-john-sung', reason: { zh: '接着读 · 宋尚节：一位布道家的十七年', en: "Next · John Sung: an evangelist's seventeen years" } },
     { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '相关一课 · 石美玉和康成：九江的两位女医生', en: "Related lesson · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+    { id: 'deeper/290-cable-and-the-french-sisters', reason: { zh: '接着读 · 盖群英和冯氏姐妹：赶着马车带圣经穿越戈壁的三位女宣教士', en: "Next · Mildred Cable and the French sisters: three women who carried the Bible across the Gobi" } },
   ],
   'deeper/200-the-harvest-thread': [
     { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
@@ -3287,6 +3287,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'curious/114-the-woman-at-simons-house', reason: { zh: '相关一课 · 法利赛人家里的女人：赦免多的，爱也多', en: "Related lesson · The woman in the Pharisee's house: forgiven much, she loved much" } },
+  ],
+  'deeper/290-cable-and-the-french-sisters': [
+    { id: 'deeper/173-john-sung', reason: { zh: '接着读 · 宋尚节：一位布道家的十七年', en: "Next · John Sung: an evangelist's seventeen years" } },
+    { id: 'deeper/183-hudson-taylor', reason: { zh: '背景 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Background · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
   ],
 };
 
