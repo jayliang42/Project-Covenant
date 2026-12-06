@@ -239,6 +239,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '接着读 · 逐卷导读：耶利米书', en: "Next · Book guide: Jeremiah" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '接着读 · 逐卷导读：十二小先知书', en: "Next · Book guide: the Twelve" } },
     { id: 'deeper/217-isaiah-40', reason: { zh: '动手做 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Try it · Reading Isaiah 40: comfort, comfort my people" } },
+    { id: 'deeper/253-isaiah-6', reason: { zh: '动手做 · 读以赛亚书 6 章：圣哉！圣哉！圣哉！我在这里，请差遣我', en: "Try it · Reading Isaiah 6: holy, holy, holy; here I am, send me" } },
   ],
   'deeper/09-reading-the-letters': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的城市', en: 'Background · The cities behind Paul’s letters' } },
@@ -2920,6 +2921,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
     { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
+  ],
+  'deeper/253-isaiah-6': [
+    { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
+    { id: 'curious/47-isaiah', reason: { zh: '入门 · 以赛亚：圣者的异象和受苦的仆人', en: "First look · Isaiah: a vision of the Holy One and the suffering servant" } },
+    { id: 'curious/101-uzziah', reason: { zh: '背景 · 乌西雅：强盛以后心高气傲的王', en: "Background · Uzziah: the king whose heart was lifted up when he grew strong" } },
+    { id: 'deeper/174-the-fire-thread', reason: { zh: '读深一点 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Going deeper · The fire thread: from the burning bush to “tongues like fire”" } },
   ],
 };
 
