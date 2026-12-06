@@ -6,7 +6,7 @@ summary:
   zh: "约拿单是扫罗王的儿子，本来可能继承王位。大卫打败歌利亚以后，“约拿单的心与大卫的心深相契合”。扫罗要杀大卫，约拿单冒险保护他，在大卫逃亡的时候“使他倚靠神得以坚固”。多年以后，大卫为了约拿单，恩待他瘸腿的儿子。本课读这段友谊，看圣经怎样讲忠诚的朋友。"
   en: "Jonathan was King Saul's son and might have inherited the throne. After David defeated Goliath, “the soul of Jonathan was knit with the soul of David.” When Saul tried to kill David, Jonathan risked himself to protect him, and while David was a fugitive Jonathan “strengthened his hand in God.” Years later, for Jonathan's sake, David showed kindness to Jonathan's lame son. This lesson reads this friendship and what Scripture says about faithful friends."
 unit: big-story
-order: 23
+order: 24
 minutes: 6
 status: published
 review: checked

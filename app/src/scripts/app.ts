@@ -1181,7 +1181,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/38-ruth': [
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
     { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
-    { id: 'curious/105-eli', reason: { zh: '接着读 · 以利：教导撒母耳听神声音的老祭司', en: "Next · Eli: the old priest who taught Samuel to listen" } },
+    { id: 'curious/129-hannah', reason: { zh: '接着读 · 哈拿：在耶和华面前倾心吐意', en: "Next · Hannah: pouring out her soul before Yahweh" } },
   ],
   'seeking/31-what-is-life-for': [
     { id: 'deeper/103-the-image-thread', reason: { zh: '读深一点 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Going deeper · The image thread" } },
@@ -3259,6 +3259,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/113-jesus-washes-feet', reason: { zh: '先读 · 耶稣为门徒洗脚：“我给你们作了榜样”', en: "Read first · Jesus washes his disciples' feet: “I have given you an example”" } },
     { id: 'deeper/263-the-way-thread', reason: { zh: '读深一点 · 道路的主线：从生命树的道路到“我就是道路”', en: "Going deeper · The way thread: from the way to the tree of life to “I am the way”" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '相关一课 · 圣灵：从创造到五旬节', en: "Related lesson · The Holy Spirit: from creation to Pentecost" } },
+  ],
+  'curious/129-hannah': [
+    { id: 'curious/105-eli', reason: { zh: '接着读 · 以利：教导撒母耳听神声音的老祭司', en: "Next · Eli: the old priest who taught Samuel to listen" } },
+    { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
+    { id: 'seeking/47-polygamy-in-the-old-testament', reason: { zh: '相关问题 · 旧约里的一夫多妻：圣经赞成吗？', en: "Related question · Polygamy in the Old Testament: does the Bible approve?" } },
   ],
 };
 

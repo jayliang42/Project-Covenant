@@ -6,7 +6,7 @@ summary:
   zh: "亚她利雅要剿灭王室，婴孩约阿施被姑妈偷偷救出，在耶和华的殿里藏了六年。七岁那年，祭司耶何耶大立他作王。“祭司耶何耶大在世的时候，约阿施行耶和华眼中看为正的事”，还重修了圣殿。可是耶何耶大死后，约阿施听从众首领，离弃了神，甚至下令用石头打死耶何耶大的儿子撒迦利亚。本课读列王纪下 11–12 章和历代志下 24 章，看一个靠着别人信仰的人，怎样在扶持他的人离开以后跌倒。"
   en: "When Athaliah set out to destroy the royal family, the infant Joash was rescued by his aunt and hidden in the house of the Lord for six years. At seven, the priest Jehoiada made him king. “Joash did that which was right in Yahweh's eyes all the days of Jehoiada the priest,” and he repaired the temple. But after Jehoiada died, Joash listened to the officials, abandoned God, and even ordered the stoning of Jehoiada's son Zechariah. This lesson reads 2 Kings 11-12 and 2 Chronicles 24 to see how a man who leaned on another's faith fell once that support was gone."
 unit: big-story
-order: 36
+order: 37
 minutes: 6
 status: published
 review: checked
