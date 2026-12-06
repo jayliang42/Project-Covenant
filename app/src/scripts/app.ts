@@ -2381,7 +2381,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/184-xi-shengmo': [
     { id: 'deeper/183-hudson-taylor', reason: { zh: '背景 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Background · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/177-gambling', reason: { zh: '相关一课 · 赌博和彩票：信徒怎样看', en: "Related lesson · Gambling and the lottery: how believers see it" } },
-    { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '接着读 · 石美玉和康成：九江的两位女医生', en: "Next · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
+    { id: 'deeper/295-lottie-moon', reason: { zh: '接着读 · 洛蒂·穆恩：在山东乡间挨家挨户讲福音的女教师', en: "Next · Lottie Moon: the teacher who went house to house in rural Shandong" } },
   ],
   'deeper/185-mary-stone-and-ida-kahn': [
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
@@ -3346,6 +3346,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/54-job', reason: { zh: '接着读 · 约伯：一个向神发问的义人', en: "Next · Job: a righteous man who questioned God" } },
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '读深一点 · 君王、先知和被掳：以色列在等什么？', en: "Going deeper · Kings, prophets, and exile: what was Israel waiting for?" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
+  ],
+  'deeper/295-lottie-moon': [
+    { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '接着读 · 石美玉和康成：九江的两位女医生', en: "Next · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
+    { id: 'deeper/183-hudson-taylor', reason: { zh: '相关一课 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Related lesson · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+    { id: 'deeper/249-when-leaders-are-tired', reason: { zh: '相关一课 · 带领的人也会累：休息、界限和求助', en: "Related lesson · Leaders get tired too: rest, limits, and asking for help" } },
   ],
 };
 
