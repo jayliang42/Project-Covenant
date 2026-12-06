@@ -6,7 +6,7 @@ summary:
   zh: "大卫作王以后，取了部下乌利亚的妻子拔示巴，又借敌人的刀杀了乌利亚。神差先知拿单去见大卫，讲了一个富户夺走穷人唯一一只小羊羔的故事。大卫大怒，说那人该死。拿单说：“你就是那人！”大卫说：“我得罪耶和华了！”诗篇 51 篇的标题说，这首诗是在这件事以后写的。本课读撒母耳记下 11–12 章和诗篇 51 篇，看罪怎样被揭露，认罪和赦免是什么样子。"
   en: "After becoming king, David took Bathsheba, the wife of his officer Uriah, and had Uriah killed by the enemy's sword. God sent the prophet Nathan, who told of a rich man who took a poor man's only little lamb. David burned with anger and said the man deserved to die. Nathan said, “You are the man!” David said, “I have sinned against Yahweh.” The heading of Psalm 51 links it to this event. This lesson reads 2 Samuel 11-12 and Psalm 51 to see how sin is exposed, and what confession and forgiveness look like."
 unit: big-story
-order: 30
+order: 31
 minutes: 7
 status: published
 review: checked

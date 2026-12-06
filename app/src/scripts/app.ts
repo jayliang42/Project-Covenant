@@ -396,6 +396,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
     { id: 'curious/41-samuel-and-saul', reason: { zh: '背景 · 撒母耳和扫罗：以色列要一个王', en: "Background · Samuel and Saul: Israel asks for a king" } },
     { id: 'curious/130-mephibosheth', reason: { zh: '接着读 · 米非波设：常与王同席吃饭', en: "Next · Mephibosheth: eating at the king's table" } },
+    { id: 'curious/144-david-and-goliath', reason: { zh: '相关一课 · 大卫和歌利亚：“争战的胜败全在乎耶和华”', en: "Related lesson · David and Goliath: “the battle is Yahweh’s”" } },
   ],
   'curious/22-feasts-of-israel': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线', en: "Going deeper · The temple thread" } },
@@ -3407,8 +3408,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/251-the-temple-in-jesus-day', reason: { zh: '背景 · 耶稣时代的圣殿：外院、栏杆和所罗门的廊下', en: "Background · The temple in Jesus' day: the outer court, the barrier, and Solomon's porch" } },
   ],
   'curious/137-jonathan-at-michmash': [
-    { id: 'curious/72-david-and-jonathan', reason: { zh: '接着读 · 大卫和约拿单：立约的友谊', en: "Next · David and Jonathan: a covenant friendship" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+    { id: 'curious/144-david-and-goliath', reason: { zh: '接着读 · 大卫和歌利亚：“争战的胜败全在乎耶和华”', en: "Next · David and Goliath: “the battle is Yahweh’s”" } },
   ],
   'deeper/297-isaiah-43': [
     { id: 'deeper/237-isaiah-55', reason: { zh: '接着读 · 读以赛亚书 55 章：你们一切干渴的都当就近水来', en: "Next · Reading Isaiah 55: come, everyone who thirsts" } },
@@ -3618,6 +3619,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '相关一课 · 陪伴一位初信的人：一对一的门徒训练', en: "Related lesson · Walking with a new believer: one-to-one discipleship" } },
     { id: 'deeper/169-sharing-the-load', reason: { zh: '相关一课 · 分担服事：叶忒罗给摩西的建议', en: "Related lesson · Sharing the load: Jethro's advice to Moses" } },
     { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
+  ],
+  'curious/144-david-and-goliath': [
+    { id: 'curious/72-david-and-jonathan', reason: { zh: '接着读 · 大卫和约拿单：立约的友谊', en: "Next · David and Jonathan: a covenant friendship" } },
+    { id: 'curious/21-david-and-the-psalms', reason: { zh: '相关一课 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Related lesson · David and the Psalms: a shepherd, a king, and his songs" } },
+    { id: 'curious/89-jehoshaphat', reason: { zh: '相关一课 · 约沙法：“我们的眼目单仰望你”', en: "Related lesson · Jehoshaphat: “our eyes are on you”" } },
   ],
 };
 
