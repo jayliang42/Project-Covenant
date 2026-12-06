@@ -2852,10 +2852,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
   ],
   'deeper/242-luke-24-emmaus': [
-    { id: 'deeper/241-john-15', reason: { zh: '接着读 · 读约翰福音 15 章：我是葡萄树，你们是枝子', en: "Next · Reading John 15: I am the vine, you are the branches" } },
     { id: 'curious/59-after-the-resurrection', reason: { zh: '背景 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Background · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
     { id: 'deeper/187-how-the-nt-quotes-the-ot', reason: { zh: '读深一点 · 新约怎样引用旧约：应验、模式和鉴戒', en: "Going deeper · How the New Testament quotes the Old: fulfilment, pattern, and example" } },
+    { id: 'deeper/254-john-1', reason: { zh: '接着读 · 读约翰福音 1 章：太初有道，道成了肉身', en: "Next · Reading John 1: in the beginning was the Word, and the Word became flesh" } },
   ],
   'deeper/243-clean-and-unclean': [
     { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '接着读 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Next · Paul in Athens: Stoics, Epicureans, and the gospel" } },
@@ -2927,6 +2927,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/47-isaiah', reason: { zh: '入门 · 以赛亚：圣者的异象和受苦的仆人', en: "First look · Isaiah: a vision of the Holy One and the suffering servant" } },
     { id: 'curious/101-uzziah', reason: { zh: '背景 · 乌西雅：强盛以后心高气傲的王', en: "Background · Uzziah: the king whose heart was lifted up when he grew strong" } },
     { id: 'deeper/174-the-fire-thread', reason: { zh: '读深一点 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Going deeper · The fire thread: from the burning bush to “tongues like fire”" } },
+  ],
+  'deeper/254-john-1': [
+    { id: 'deeper/241-john-15', reason: { zh: '接着读 · 读约翰福音 15 章：我是葡萄树，你们是枝子', en: "Next · Reading John 15: I am the vine, you are the branches" } },
+    { id: 'deeper/26-guide-john', reason: { zh: '背景 · 逐卷导读：约翰福音', en: "Background · Book guide: John" } },
+    { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
+    { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
   ],
 };
 
