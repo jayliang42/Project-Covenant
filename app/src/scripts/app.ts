@@ -2600,6 +2600,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/196-the-city-gate', reason: { zh: '背景 · 城门：审判、买卖和聚会的地方', en: "Background · The city gate: a place of justice, trade, and gathering" } },
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '相关一课 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Related lesson · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '相关一课 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Related lesson · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
+    { id: 'deeper/258-the-cloud-thread', reason: { zh: '接着读 · 云的主线：从云柱到驾云降临', en: "Next · The cloud thread: from the pillar of cloud to coming with the clouds" } },
   ],
   'curious/112-two-parables-of-grace': [
     { id: 'curious/85-parables-of-prayer', reason: { zh: '接着读 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Next · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
@@ -2963,6 +2964,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
     { id: 'curious/112-two-parables-of-grace', reason: { zh: '相关一课 · 葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻', en: "Related lesson · The vineyard workers and the unforgiving servant: two parables of grace" } },
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典：为什么得救不能靠自己挣？', en: "Thinking further · Grace: why salvation can't be earned" } },
+  ],
+  'deeper/258-the-cloud-thread': [
+    { id: 'deeper/174-the-fire-thread', reason: { zh: '相关一课 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Related lesson · The fire thread: from the burning bush to “tongues like fire”" } },
+    { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
+    { id: 'curious/50-the-transfiguration', reason: { zh: '相关一课 · 登山变像：三个门徒看见的荣耀', en: "Related lesson · The transfiguration: the glory three disciples saw" } },
+    { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the “millennium”: views of the end" } },
   ],
 };
 
