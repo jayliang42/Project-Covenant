@@ -6,7 +6,7 @@ summary:
   zh: "彼得是渔夫，性子急，常常第一个开口。他认出耶稣是基督，也在耶稣受审的晚上三次不认他。复活的耶稣没有放弃他，后来他成了教会的领袖。本课讲彼得的故事，以及各传统对“在这磐石上”这句话的不同理解。"
   en: "Peter was a fisherman, impulsive, often the first to speak. He recognised Jesus as the Christ, and on the night of Jesus' trial he denied him three times. The risen Jesus did not give up on him, and he became a leader of the church. This lesson tells Peter's story and notes how traditions understand “on this rock” differently."
 unit: story-end
-order: 4
+order: 5
 minutes: 7
 status: published
 review: checked

@@ -146,7 +146,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/14-the-church-begins': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗去过的罗马城市', en: 'Background · The Roman cities Paul visited' } },
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '相关一课 · 圣灵是谁', en: 'Related lesson · Who the Holy Spirit is' } },
-    { id: 'curious/110-ananias-and-sapphira', reason: { zh: '接着读 · 亚拿尼亚和撒非喇：在奉献上说谎', en: "Next · Ananias and Sapphira: lying about a gift" } },
+    { id: 'curious/146-the-beautiful-gate', reason: { zh: '接着读 · 美门口的瘸腿人：“只把我所有的给你”', en: "Next · The lame man at the Beautiful Gate: “what I have, that I give you”" } },
   ],
   'curious/15-new-heaven-new-earth': [
     { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: 'Going deeper · How to read Revelation' } },
@@ -3738,6 +3738,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/119-the-light-thread', reason: { zh: '相关一课 · 光的主线：从“要有光”到“不再有黑夜”', en: "Related lesson · The light thread: from “Let there be light” to “There will be no night”" } },
     { id: 'deeper/213-psalm-8', reason: { zh: '读深一点 · 读诗篇 8 篇：人算什么，你竟顾念他？', en: "Going deeper · Reading Psalm 8: what is man, that you think of him?" } },
     { id: 'new/67-fortune-and-luck', reason: { zh: '相关一课 · 算命、风水和运气：信徒怎样看', en: "Related lesson · Fortune-telling, feng shui, and luck: how believers see them" } },
+  ],
+  'curious/146-the-beautiful-gate': [
+    { id: 'curious/110-ananias-and-sapphira', reason: { zh: '接着读 · 亚拿尼亚和撒非喇：在奉献上说谎', en: "Next · Ananias and Sapphira: lying about a gift" } },
+    { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
+    { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
   ],
 };
 

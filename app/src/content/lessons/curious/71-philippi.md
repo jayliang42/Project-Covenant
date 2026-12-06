@@ -6,7 +6,7 @@ summary:
   zh: "保罗在异象中看见一个马其顿人求他：“请你过到马其顿来帮助我们。”他来到腓立比，遇见了三个很不一样的人：一个卖紫色布的商人吕底亚，一个被巫鬼所附、被主人利用的使女，还有一个看守监狱的禁卒。本课读使徒行传 16 章，看福音怎样临到这三个人。"
   en: "In a vision Paul saw a man of Macedonia begging him, “Come over into Macedonia and help us.” He came to Philippi and met three very different people: Lydia, a merchant who sold purple cloth; a slave girl with a spirit of divination, exploited by her owners; and the jailer who guarded the prison. This lesson reads Acts 16 and sees how the gospel reached these three people."
 unit: story-end
-order: 13
+order: 14
 minutes: 7
 status: published
 review: checked

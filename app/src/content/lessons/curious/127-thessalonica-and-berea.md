@@ -6,7 +6,7 @@ summary:
   zh: "保罗和西拉离开腓立比，来到帖撒罗尼迦，一连三个安息日本着圣经讲解基督必须受害、从死里复活。有人相信了，也有人招聚匪类闹事，弟兄们只好连夜把他们送走。到了庇哩亚，那里的人“甘心领受这道，天天考查圣经，要晓得这道是与不是”。本课读使徒行传 17:1-15。"
   en: "After leaving Philippi, Paul and Silas came to Thessalonica, where for three Sabbaths Paul reasoned from the Scriptures that the Christ had to suffer and rise from the dead. Some believed; others gathered a mob, and the believers sent the two away by night. In Berea the people “received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so.” This lesson reads Acts 17:1-15."
 unit: story-end
-order: 14
+order: 15
 minutes: 6
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "早期教会“都是一心一意的”，有人卖了田产，把价银放在使徒脚前，巴拿巴就是其中一位。亚拿尼亚和妻子撒非喇也卖了田产，却私自留下一部分，又假装全部献上。彼得说：“田地还没有卖，不是你自己的吗？……你不是欺哄人，是欺哄神了。”亚拿尼亚当场倒下死了。本课读使徒行传 4–5 章，看这件令人害怕的事说明了什么：神看重的是诚实，奉献要出于甘心。"
   en: "The early church was “of one heart and soul,” and some sold property and laid the money at the apostles' feet, Barnabas among them. Ananias and his wife Sapphira also sold land, but kept back part of the price while pretending to give it all. Peter said, “While you kept it, didn't it remain your own? ... You haven't lied to men, but to God.” Ananias fell down and died. This lesson reads Acts 4-5 and asks what this fearful event shows: God values truthfulness, and giving must be freely chosen."
 unit: story-end
-order: 2
+order: 3
 minutes: 6
 status: published
 review: checked

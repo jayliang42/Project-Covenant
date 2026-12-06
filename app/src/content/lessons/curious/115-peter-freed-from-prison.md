@@ -6,7 +6,7 @@ summary:
   zh: "希律王杀了使徒雅各，又把彼得关进监牢，打算过了逾越节就当众处置他。“教会却为他切切地祷告神。”就在行刑前一夜，天使把彼得领出了监牢。彼得去敲一个信徒家的门，开门的使女高兴得忘了开门，里面祷告的人还以为她疯了。本课读使徒行传 12 章。"
   en: "King Herod killed the apostle James and put Peter in prison, intending to bring him before the people after Passover. “But constant prayer was made by the assembly to God for him.” On the night before, an angel led Peter out of prison. Peter knocked at a believer's door; the servant girl was so glad she forgot to open it, and the people praying inside thought she was out of her mind. This lesson reads Acts 12."
 unit: story-end
-order: 6
+order: 7
 minutes: 6
 status: published
 review: checked

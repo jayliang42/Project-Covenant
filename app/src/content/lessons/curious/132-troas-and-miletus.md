@@ -6,7 +6,7 @@ summary:
   zh: "保罗在特罗亚和信徒擘饼，一直讲到半夜，一个叫犹推古的少年人坐在窗台上睡着了，从三层楼上掉下去。保罗下去抱着他，说“他的灵魂还在身上”。几天以后，保罗在米利都请以弗所的长老来，向他们告别：他提醒他们牧养神的教会，把他们交托神和他恩惠的道，又跪下和他们一同祷告。本课读使徒行传 20:7-38。"
   en: "At Troas Paul broke bread with the believers and talked until midnight; a young man named Eutychus, sitting in a window, fell asleep and dropped from the third floor. Paul went down, embraced him, and said, “his life is in him.” A few days later, at Miletus, Paul called the elders of Ephesus to say goodbye: he urged them to shepherd God's church, entrusted them to God and the word of his grace, and knelt to pray with them. This lesson reads Acts 20:7-38."
 unit: story-end
-order: 18
+order: 19
 minutes: 7
 status: published
 review: checked

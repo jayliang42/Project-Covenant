@@ -6,7 +6,7 @@ summary:
   zh: "亚波罗生在亚历山大，口才好，又“最能讲解圣经”，在以弗所的会堂里放胆讲耶稣。可是他只晓得约翰的洗礼。百基拉和亚居拉听了，就接他到家里，把神的道给他讲解得更详细。后来在哥林多，有人说“我是属亚波罗的”，保罗却说：“我栽种了，亚波罗浇灌了，惟有神叫他生长。”本课看亚波罗的故事，谈受教的心和同工的关系。"
   en: "Apollos was from Alexandria, an eloquent man “mighty in the Scriptures,” who spoke boldly about Jesus in the synagogue at Ephesus. Yet he knew only the baptism of John. When Priscilla and Aquila heard him, they took him aside and explained the way of God to him more accurately. Later in Corinth some said, “I follow Apollos,” but Paul said, “I planted. Apollos watered. But God gave the increase.” This lesson looks at Apollos's story, a teachable heart, and working together in ministry."
 unit: story-end
-order: 16
+order: 17
 minutes: 6
 status: published
 review: checked
