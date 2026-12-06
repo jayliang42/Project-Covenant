@@ -3421,6 +3421,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/285-psalm-91', reason: { zh: '读深一点 · 读诗篇 91 篇：住在至高者隐密处的', en: "Going deeper · Reading Psalm 91: he who dwells in the secret place of the Most High" } },
     { id: 'deeper/217-isaiah-40', reason: { zh: '读深一点 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Going deeper · Reading Isaiah 40: comfort, comfort my people" } },
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
+    { id: 'deeper/306-the-tears-thread', reason: { zh: '接着读 · 眼泪的主线：从夏甲的哭声到“神要擦去他们一切的眼泪”', en: "Next · The tears thread: from Hagar's weeping to “he will wipe away every tear”" } },
   ],
   'curious/139-ephphatha': [
     { id: 'curious/131-widow-of-nain', reason: { zh: '接着读 · 拿因城的寡妇：主看见她，就怜悯她', en: "Next · The widow of Nain: when the Lord saw her, he had compassion" } },
@@ -3474,6 +3475,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
     { id: 'new/101-patience', reason: { zh: '相关一课 · 学习忍耐：对人、对事，也对自己', en: "Related lesson · Learning patience: with people, with circumstances, and with ourselves" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
+  ],
+  'deeper/306-the-tears-thread': [
+    { id: 'new/97-complaining-and-lament', reason: { zh: '相关一课 · 想抱怨的时候：发怨言和向神倾诉有什么分别？', en: "Related lesson · When you want to complain: grumbling and pouring out your heart to God" } },
+    { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'curious/52-hagar', reason: { zh: '相关一课 · 夏甲：看顾人的神', en: "Related lesson · Hagar: the God who sees" } },
   ],
 };
 
