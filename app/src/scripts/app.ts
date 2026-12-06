@@ -253,7 +253,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/09-reading-the-letters': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的城市', en: 'Background · The cities behind Paul’s letters' } },
-    { id: 'deeper/266-romans-5', reason: { zh: '接着读 · 读罗马书 5 章：因信称义，就得与神相和', en: "Next · Reading Romans 5: justified by faith, we have peace with God" } },
+    { id: 'deeper/336-romans-3', reason: { zh: '接着读 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Next · Reading Romans 3: all have sinned, and are justified freely" } },
   ],
   'deeper/10-reading-revelation': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '概览 · 故事的结局', en: 'Overview · How the story ends' } },
@@ -487,6 +487,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: "Going deeper · Justification and sanctification" } },
     { id: 'deeper/09-reading-the-letters', reason: { zh: '接着读 · 怎样读书信', en: "Next · Reading the letters" } },
     { id: 'deeper/68-guide-galatians', reason: { zh: '相关一课 · 逐卷导读：加拉太书', en: "Related lesson · Book guide: Galatians" } },
+    { id: 'deeper/336-romans-3', reason: { zh: '读深一点 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Going deeper · Reading Romans 3: all have sinned, and are justified freely" } },
   ],
   'deeper/28-guide-hebrews': [
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 得救的确据', en: "Related lesson · Assurance of salvation" } },
@@ -3829,6 +3830,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
     { id: 'deeper/208-psalm-103', reason: { zh: '相关一课 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Related lesson · Reading Psalm 103: praise Yahweh, my soul" } },
     { id: 'new/110-thanks-at-meals', reason: { zh: '动手做 · 吃饭以前的感谢：一天三次想起神的供应', en: "Try it · Giving thanks before meals: remembering God's provision three times a day" } },
+  ],
+  'deeper/336-romans-3': [
+    { id: 'deeper/266-romans-5', reason: { zh: '接着读 · 读罗马书 5 章：因信称义，就得与神相和', en: "Next · Reading Romans 5: justified by faith, we have peace with God" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
+    { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
   ],
 };
 

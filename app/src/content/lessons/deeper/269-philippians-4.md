@@ -6,7 +6,7 @@ summary:
   zh: "保罗写腓立比书的时候正在坐监，却一再说到喜乐。4 章里，他劝两位同工和好，劝信徒“靠主常常喜乐”“应当一无挂虑”，要思念一切真实、可敬、可爱的事；他也说自己学会了在任何景况都知足，并感谢腓立比教会的供给。本课一段一段地读这一章，也看常被引用的“我靠着那加给我力量的，凡事都能做”在上下文里是什么意思。"
   en: "Paul wrote Philippians from prison, yet he speaks of joy again and again. In chapter 4 he urges two co-workers to agree, tells believers to “Rejoice in the Lord always” and “In nothing be anxious,” and to think on whatever is true, honourable, and lovely; he also says he has learned to be content in any circumstance, and thanks the Philippian church for its gifts. This lesson reads the chapter section by section and looks at what the often-quoted “I can do all things through Christ” means in context."
 unit: reading-books
-order: 73
+order: 74
 minutes: 7
 status: published
 review: checked
