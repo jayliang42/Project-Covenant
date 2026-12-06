@@ -2433,7 +2433,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/102-pauls-co-workers': [
     { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
     { id: 'curious/45-early-believers', reason: { zh: '背景 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Background · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
-    { id: 'curious/111-paul-before-agrippa', reason: { zh: '接着读 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Next · Paul before King Agrippa: telling how he met Christ" } },
+    { id: 'curious/136-paul-arrested-in-jerusalem', reason: { zh: '接着读 · 保罗在耶路撒冷被捕：“放心吧！”和一个报信的外甥', en: "Next · Paul arrested in Jerusalem: “Cheer up!” and a nephew who brought word" } },
   ],
   'deeper/190-spurgeon': [
     { id: 'deeper/189-george-muller', reason: { zh: '相关一课 · 慕勒：布里斯托的孤儿院和祷告', en: "Related lesson · George Müller: the orphan houses of Bristol and prayer" } },
@@ -3371,6 +3371,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/118-wedding-at-cana', reason: { zh: '先读 · 迦拿的婚宴：耶稣行的头一件神迹', en: "Read first · The wedding at Cana: the first of Jesus' signs" } },
     { id: 'deeper/115-telling-time-in-the-bible', reason: { zh: '背景 · 圣经里的时间：巳初、午正、四更天', en: "Background · Telling time in the Bible: the third hour, the sixth hour, the fourth watch" } },
     { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
+  ],
+  'curious/136-paul-arrested-in-jerusalem': [
+    { id: 'curious/111-paul-before-agrippa', reason: { zh: '接着读 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Next · Paul before King Agrippa: telling how he met Christ" } },
+    { id: 'deeper/256-centurions', reason: { zh: '背景 · 百夫长：新约里的罗马军官', en: "Background · Centurions: Roman officers in the New Testament" } },
+    { id: 'deeper/251-the-temple-in-jesus-day', reason: { zh: '背景 · 耶稣时代的圣殿：外院、栏杆和所罗门的廊下', en: "Background · The temple in Jesus' day: the outer court, the barrier, and Solomon's porch" } },
   ],
 };
 
