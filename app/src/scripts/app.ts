@@ -797,6 +797,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '背景 · 罗马帝国里的早期基督徒', en: "Background · Early Christians in the Roman Empire" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '相关一课 · 陪伴受苦的人：探访、倾听和关怀', en: "Related lesson · Walking with those who suffer" } },
     { id: 'deeper/95-guide-2-peter-jude', reason: { zh: '接着读 · 逐卷导读：彼得后书和犹大书', en: "Next · Book guide: 2 Peter and Jude" } },
+    { id: 'new/107-1-peter-part-1', reason: { zh: '动手做 · 彼得前书（一）：活泼的盼望，被拣选的子民（1:1–2:10）', en: "Try it · 1 Peter (1): A living hope, a chosen people (1:1–2:10)" } },
   ],
   'deeper/74-guide-leviticus': [
     { id: 'deeper/22-guide-exodus', reason: { zh: '背景 · 逐卷导读：出埃及记', en: "Background · Book guide: Exodus" } },
@@ -3493,6 +3494,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
     { id: 'new/101-patience', reason: { zh: '相关一课 · 学习忍耐：对人、对事，也对自己', en: "Related lesson · Learning patience: with people, with circumstances, and with ourselves" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
+    { id: 'new/107-1-peter-part-1', reason: { zh: '接着读 · 彼得前书（一）：活泼的盼望，被拣选的子民（1:1–2:10）', en: "Next · 1 Peter (1): A living hope, a chosen people (1:1–2:10)" } },
   ],
   'deeper/306-the-tears-thread': [
     { id: 'new/97-complaining-and-lament', reason: { zh: '相关一课 · 想抱怨的时候：发怨言和向神倾诉有什么分别？', en: "Related lesson · When you want to complain: grumbling and pouring out your heart to God" } },
@@ -3586,6 +3588,15 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/316-animals-in-gods-world': [
     { id: 'deeper/143-creation-and-stewardship', reason: { zh: '相关一课 · 受造的世界：管理、看守和顾惜', en: "Related lesson · The created world: rule, keeping, and care" } },
     { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
+  ],
+  'new/107-1-peter-part-1': [
+    { id: 'new/108-1-peter-part-2', reason: { zh: '接着读 · 彼得前书（二）：在苦难中行善（2:11–5:14）', en: "Next · 1 Peter (2): Doing good in suffering (2:11–5:14)" } },
+    { id: 'deeper/239-1-peter-1', reason: { zh: '读深一点 · 读彼得前书 1 章：活泼的盼望，在世寄居', en: "Going deeper · Reading 1 Peter 1: a living hope for those living as foreigners" } },
+    { id: 'deeper/73-guide-1-peter', reason: { zh: '背景 · 逐卷导读：彼得前书', en: "Background · Book guide: 1 Peter" } },
+  ],
+  'new/108-1-peter-part-2': [
+    { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
+    { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
   ],
 };
 
