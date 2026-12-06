@@ -3338,6 +3338,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '相关一课 · 登山宝训：一段一段读马太福音 5–7 章', en: "Related lesson · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
     { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '动手做 · 说话的伦理：诚实、传闲话和舌头', en: "Try it · The ethics of speech: truthfulness, gossip, and the tongue" } },
+    { id: 'deeper/301-the-wings-thread', reason: { zh: '接着读 · 翅膀的主线：从“如鹰将你们背在翅膀上”到“好像母鸡把小鸡聚集在翅膀底下”', en: "Next · The wings thread: from “I bore you on eagles’ wings” to “as a hen gathers her chicks under her wings”" } },
   ],
   'deeper/294-keeping-the-vulnerable-safe': [
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '接着读 · 陪伴一位初信的人：一对一的门徒训练', en: "Next · Walking with a new believer: one-to-one discipleship" } },
@@ -3414,6 +3415,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/41-women-in-ministry', reason: { zh: '读深一点 · 女性在教会中的服事：几种看法', en: "Going deeper · Women in church ministry: several views" } },
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
     { id: 'seeking/41-is-god-male', reason: { zh: '相关问题 · 神是男性吗？', en: "Related question · Is God male?" } },
+  ],
+  'deeper/301-the-wings-thread': [
+    { id: 'deeper/285-psalm-91', reason: { zh: '读深一点 · 读诗篇 91 篇：住在至高者隐密处的', en: "Going deeper · Reading Psalm 91: he who dwells in the secret place of the Most High" } },
+    { id: 'deeper/217-isaiah-40', reason: { zh: '读深一点 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Going deeper · Reading Isaiah 40: comfort, comfort my people" } },
+    { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
   ],
 };
 
