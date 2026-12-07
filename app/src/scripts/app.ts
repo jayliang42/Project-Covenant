@@ -4170,6 +4170,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
+    { id: 'deeper/385-the-ark-thread', reason: { zh: '接着读 · 约柜的主线：从施恩座到“在他殿中现出他的约柜”', en: "Next · The ark thread: from the mercy seat to “the ark of the Lord's covenant was seen in his temple”" } },
   ],
   'curious/157-philemon-and-onesimus': [
     { id: 'curious/62-seven-churches', reason: { zh: '接着读 · 启示录里的七封信：写给七个教会', en: "Next · The seven letters of Revelation: to seven churches" } },
@@ -4312,6 +4313,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/43-gideon-and-samson', reason: { zh: '接着读 · 士师：底波拉、基甸和参孙', en: "Next · The judges: Deborah, Gideon, and Samson" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/318-raising-new-leaders', reason: { zh: '相关一课 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Related lesson · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
+  ],
+  'deeper/385-the-ark-thread': [
+    { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
+    { id: 'curious/105-eli', reason: { zh: '相关一课 · 以利：教导撒母耳听神声音的老祭司', en: "Related lesson · Eli: the old priest who taught Samuel to listen" } },
+    { id: 'deeper/278-revelation-21-22', reason: { zh: '读深一点 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Going deeper · Reading Revelation 21–22: behold, God's dwelling is with people" } },
   ],
 };
 
