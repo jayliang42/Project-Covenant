@@ -1214,7 +1214,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '背景 · 十诫：神给蒙救之民的十句话', en: "Background · The Ten Commandments: ten words for a rescued people" } },
     { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day" } },
-    { id: 'new/53-phones-and-screens', reason: { zh: '接着读 · 手机和网络：在屏幕前跟随耶稣', en: "Next · Phones and the internet: following Jesus in front of a screen" } },
+    { id: 'new/121-caring-for-the-body', reason: { zh: '接着读 · 身体是圣灵的殿：照顾身体，也不被外貌捆绑', en: "Next · The body is a temple of the Holy Spirit: caring for the body without being ruled by appearance" } },
   ],
   'curious/37-john-the-baptist': [
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
@@ -2066,6 +2066,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/53-phones-and-screens', reason: { zh: '相关一课 · 手机和网络：在屏幕前跟随耶稣', en: "Related lesson · Phones and the internet: following Jesus in front of a screen" } },
     { id: 'new/75-inside-and-outside', reason: { zh: '接着读 · 表里如一：人前和暗中一样', en: "Next · The same inside and out: in public and in secret" } },
     { id: 'new/106-when-plans-fail', reason: { zh: '相关一课 · 考试没考好、计划失败的时候', en: "Related lesson · When an exam goes badly or a plan falls through" } },
+    { id: 'new/121-caring-for-the-body', reason: { zh: '相关一课 · 身体是圣灵的殿：照顾身体，也不被外貌捆绑', en: "Related lesson · The body is a temple of the Holy Spirit: caring for the body without being ruled by appearance" } },
   ],
   'curious/77-lazarus': [
     { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
@@ -3941,6 +3942,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/345-psalm-119': [
     { id: 'deeper/335-psalm-145', reason: { zh: '接着读 · 读诗篇 145 篇：我的神我的王啊，我要尊崇你', en: "Next · Reading Psalm 145: I will exalt you, my God, the King" } },
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
+  ],
+  'new/121-caring-for-the-body': [
+    { id: 'new/53-phones-and-screens', reason: { zh: '接着读 · 手机和网络：在屏幕前跟随耶稣', en: "Next · Phones and the internet: following Jesus in front of a screen" } },
+    { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+    { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
   ],
 };
 

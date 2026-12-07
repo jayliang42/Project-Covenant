@@ -6,7 +6,7 @@ summary:
   zh: "圣经多次吩咐信徒“要一味地款待”“不可忘记用爱心接待客旅”。亚伯拉罕在帐棚门口跑去迎接陌生人，撒该欢欢喜喜地接耶稣到家里，吕底亚请保罗一行人住在她家。本课看圣经怎样讲接待，耶稣怎样请我们接待那些无法回报的人，也给一些简单、实际的建议。"
   en: "Scripture repeatedly tells believers to be “given to hospitality” and not to “forget to show hospitality to strangers.” Abraham ran from his tent door to welcome strangers, Zacchaeus joyfully received Jesus into his home, and Lydia urged Paul's team to stay with her. This lesson looks at what the Bible says about hospitality, how Jesus calls us to welcome those who cannot repay, and offers simple, practical suggestions."
 unit: living
-order: 47
+order: 48
 minutes: 6
 status: published
 review: checked
