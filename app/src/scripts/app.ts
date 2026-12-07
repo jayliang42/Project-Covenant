@@ -4371,9 +4371,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '相关问题 · 耶稣自己说他是谁？', en: "Related question · Who did Jesus say he was?" } },
   ],
   'deeper/392-the-wisdom-of-god': [
-    { id: 'deeper/117-the-names-of-god', reason: { zh: '接着读 · 神的名字：神、耶和华、全能者和阿爸父', en: "Next · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
     { id: 'deeper/121-providence', reason: { zh: '相关一课 · 神的护理：神怎样托住并引导万事', en: "Related lesson · Providence: how God upholds and guides all things" } },
     { id: 'deeper/386-1-corinthians-1-2', reason: { zh: '读深一点 · 读哥林多前书 1–2 章：十字架的道理，神的愚拙比人智慧', en: "Going deeper · Reading 1 Corinthians 1–2: the message of the cross; God's foolishness is wiser than men" } },
+    { id: 'deeper/409-the-presence-of-god', reason: { zh: '接着读 · 神的同在：“我往哪里逃、躲避你的面？”和“以马内利”', en: "Next · The presence of God: “Where could I flee from your presence?” and “Immanuel”" } },
   ],
   'deeper/393-john-4': [
     { id: 'deeper/390-john-6', reason: { zh: '接着读 · 读约翰福音 6 章：我就是生命的粮，你有永生之道', en: "Next · Reading John 6: I am the bread of life; you have the words of eternal life" } },
@@ -4508,6 +4508,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/135-galatians-part-1', reason: { zh: '接着读 · 加拉太书（一）：别的福音，因信称义，在基督里都成为一（1–3 章）', en: "Next · Galatians (1): A different gospel, justified by faith, all one in Christ (chapters 1–3)" } },
     { id: 'deeper/222-2-corinthians-4', reason: { zh: '读深一点 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Going deeper · Reading 2 Corinthians 4: treasure in clay vessels" } },
     { id: 'deeper/283-2-corinthians-12', reason: { zh: '读深一点 · 读哥林多后书 12 章：我的恩典够你用的', en: "Going deeper · Reading 2 Corinthians 12: my grace is sufficient for you" } },
+  ],
+  'deeper/409-the-presence-of-god': [
+    { id: 'deeper/117-the-names-of-god', reason: { zh: '接着读 · 神的名字：神、耶和华、全能者和阿爸父', en: "Next · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
+    { id: 'seeking/32-why-does-god-seem-hidden', reason: { zh: '相关问题 · 如果有神，为什么他好像藏起来了？', en: "Related question · If God exists, why does he seem hidden?" } },
+    { id: 'deeper/303-brother-lawrence', reason: { zh: '动手做 · 劳伦斯弟兄：在厨房里操练与神同在', en: "Try it · Brother Lawrence: practising the presence of God in the kitchen" } },
   ],
 };
 

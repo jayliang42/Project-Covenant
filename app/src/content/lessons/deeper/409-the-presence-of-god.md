@@ -1,0 +1,73 @@
+---
+title:
+  zh: "神的同在：“我往哪里逃、躲避你的面？”和“以马内利”"
+  en: "The presence of God: “Where could I flee from your presence?” and “Immanuel”"
+summary:
+  zh: "诗人问：“我往哪里逃、躲避你的面？”神充满天地，没有一个地方在他以外，神学家称为神的“无所不在”。圣经也讲神特别地与他的百姓同在：在会幕里，在耶稣身上，借着圣灵住在信徒里面，最后在新天新地里“神要亲自与他们同在”。本课看圣经怎样讲神的同在，以及感觉不到神的时候怎样面对。"
+  en: "The psalmist asks, “Where could I flee from your presence?” God fills heaven and earth, and there is no place outside him; theologians call this God's omnipresence. Scripture also speaks of God being present with his people in a special way: in the tabernacle, in Jesus, by the Spirit dwelling in believers, and finally in the new creation, where “God himself will be with them.” This lesson looks at what the Bible says about God's presence and how to respond when we cannot feel him near."
+unit: doctrine
+order: 9
+minutes: 8
+status: published
+review: checked
+art: secret-room
+scripture:
+  - ref: 诗篇 139:7-10
+    refEn: Psalm 139:7-10
+    text:
+      zh: "我往哪里去躲避你的灵？我往哪里逃、躲避你的面？我若升到天上，你在那里；我若在阴间下榻，你也在那里。我若展开清晨的翅膀，飞到海极居住，就是在那里，你的手必引导我；你的右手也必扶持我。"
+      en: "Where could I go from your Spirit? Or where could I flee from your presence? If I ascend up into heaven, you are there. If I make my bed in Sheol, behold, you are there! If I take the wings of the dawn, and settle in the uttermost parts of the sea, even there your hand will lead me, and your right hand will hold me."
+  - ref: 马太福音 28:20
+    refEn: Matthew 28:20
+    text:
+      zh: "凡我所吩咐你们的，都教训他们遵守，我就常与你们同在，直到世界的末了。”"
+      en: "teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen."
+reflect:
+  - { zh: "“我往哪里逃、躲避你的面？”想到神无处不在，你感到安慰，还是有些不安？为什么？", en: "“Where could I flee from your presence?” When you think of God being everywhere, do you feel comforted or uneasy? Why?" }
+  - { zh: "耶稣说：“我就常与你们同在。”今天你可以在什么平常的事上记得神与你同在？", en: "Jesus said, “I am with you always.” In what ordinary activity today could you remember that God is with you?" }
+check:
+  - q: { zh: "“以马内利”是什么意思？", en: "What does “Immanuel” mean?" }
+    options:
+      - { zh: "神与我们同在", en: "God with us" }
+      - { zh: "神是牧者", en: "God is shepherd" }
+      - { zh: "神是磐石", en: "God is a rock" }
+    answer: 0
+    explain: { zh: "见马太福音 1:23。", en: "See Matthew 1:23." }
+  - q: { zh: "摩西对神说，若神不亲自同去，他就怎样？", en: "What did Moses say if God's presence would not go with them?" }
+    options:
+      - { zh: "不要把我们从这里领上去", en: "Don't carry us up from here" }
+      - { zh: "我们自己走", en: "We will go by ourselves" }
+      - { zh: "我们回埃及", en: "We will go back to Egypt" }
+    answer: 0
+    explain: { zh: "见出埃及记 33:15。", en: "See Exodus 33:15." }
+---
+
+## 神充满天地 | God fills heaven and earth
+
+诗人说：“我往哪里去躲避你的灵？我往哪里逃、躲避你的面？我若升到天上，你在那里；我若在阴间下榻，你也在那里。”（诗 139:7-8）。神借耶利米说：“人岂能在隐密处藏身，使我看不见他呢？”“我岂不充满天地吗？”（耶 23:24）。神学家把这称为神的“无所不在”：神不受空间限制，没有一个地方在他的同在以外。保罗在雅典也说，神“离我们各人不远；我们生活、动作、存留，都在乎他”（徒 17:27-28）。“读诗篇 139 篇：你已经鉴察我，认识我”一课读了这篇诗。<br>
+The psalmist says, “Where could I go from your Spirit? Or where could I flee from your presence? If I ascend up into heaven, you are there. If I make my bed in Sheol, behold, you are there!” (Psalm 139:7-8). Through Jeremiah God says, “Can anyone hide himself in secret places so that I can’t see him?” and, “Don’t I fill heaven and earth?” (Jeremiah 23:24). Theologians call this God's omnipresence: God is not limited by space, and no place lies outside his presence. In Athens Paul also said that God “is not far from each one of us. ‘For in him we live, move, and have our being’” (Acts 17:27-28). The lesson on Psalm 139 reads this psalm.
+
+## 我必亲自和你同去 | My presence will go with you
+
+神无所不在，圣经也说神特别地与他的百姓同在。以色列人拜金牛犊以后，摩西求神继续同行。神说：“我必亲自和你同去，使你得安息。”摩西说：“你若不亲自和我同去，就不要把我们从这里领上去。”（出 33:14-15）。会幕和圣殿就是神同在的记号，神的荣光充满其中。“圣殿主线：神要与人同住”一课讲了这条主线。<br>
+God is everywhere, and Scripture also says that God is present with his people in a special way. After Israel worshiped the golden calf, Moses asked God to keep going with them. God said, “My presence will go with you, and I will give you rest.” Moses said to him, “If your presence doesn’t go with me, don’t carry us up from here” (Exodus 33:14-15). The tabernacle and the temple were signs of God's presence, and his glory filled them. The lesson on the temple thread follows this theme.
+
+## 以马内利 | Immanuel
+
+耶稣降生的时候，马太引用以赛亚的预言：“人要称他的名为以马内利”，又解释说，以马内利翻出来就是“神与我们同在”（太 1:23）。在耶稣身上，神亲自来到人中间，和人一起吃饭、行路、哭泣。约翰说：“道成了肉身，住在我们中间”（约 1:14）。“读约翰福音 1 章：太初有道，道成了肉身”一课读了这段经文。<br>
+At Jesus' birth Matthew quotes Isaiah's prophecy: “They shall call his name Immanuel;” which is, being interpreted, “God with us” (Matthew 1:23). In Jesus, God himself came among people, ate with them, walked with them, and wept with them. John says, “The Word became flesh, and lived among us” (John 1:14). The lesson on John 1 reads this passage.
+
+## 圣灵住在信徒里面 | The Spirit dwelling in believers
+
+耶稣离开以前应许：“我要求父，父就另外赐给你们一位保惠师，叫他永远与你们同在，就是真理的圣灵……你们却认识他，因他常与你们同在，也要在你们里面。”（约 14:16-17）。复活的耶稣也说：“我就常与你们同在，直到世界的末了。”（太 28:20）。借着圣灵，神住在每一个信徒里面，也在聚会的信徒中间。“我信圣灵”一课谈了圣灵的工作。<br>
+Before he left, Jesus promised, “I will pray to the Father, and he will give you another Counselor, that he may be with you forever: the Spirit of truth ... You know him, for he lives with you, and will be in you” (John 14:16-17). The risen Jesus also said, “Behold, I am with you always, even to the end of the age” (Matthew 28:20). Through the Spirit, God dwells in each believer and among believers when they gather. The lesson on the Holy Spirit discusses the Spirit's work.
+
+## 感觉不到的时候 | When we cannot feel it
+
+神的同在不取决于我们的感觉。诗篇里有许多人感到神远离、掩面（诗 13:1），后来又经历神的同在。当你感觉不到神的时候，你可以照着神的应许祷告，继续读经、聚会，也可以和信得过的人谈谈。“在你面前有满足的喜乐”（诗 16:11），这是神给的应许。“如果有神，为什么他好像藏起来了？”一课谈了这个问题，“劳伦斯弟兄：在厨房里操练与神同在”一课讲了一个人怎样在日常生活中操练与神同在。<br>
+God's presence does not depend on our feelings. Many people in the Psalms felt that God was far away or had hidden his face (Psalm 13:1), and later experienced his presence again. When you cannot feel God, you can pray according to his promises, keep reading Scripture and gathering with the church, and talk with someone you trust. “In your presence is fullness of joy” (Psalm 16:11); this is God's promise. The lesson on why God seems hidden discusses this question, and the lesson on Brother Lawrence tells how one man practiced God's presence in daily life.
+
+## 神要亲自与他们同在 | God himself will be with them
+
+圣经的结尾，约翰听见有声音说：“看哪，神的帐幕在人间。他要与人同住，他们要作他的子民。神要亲自与他们同在，作他们的神。”（启 21:3）。从伊甸园到新耶路撒冷，神一直想要与人同住。“神的名字：神、耶和华、全能者和阿爸父”一课接着讲神是谁。<br>
+At the end of the Bible John hears a voice say, “Behold, God’s dwelling is with people, and he will dwell with them, and they will be his people, and God himself will be with them as their God” (Revelation 21:3). From Eden to the new Jerusalem, God has wanted to dwell with people. The lesson on the names of God continues with who God is.
