@@ -2560,7 +2560,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/190-spurgeon', reason: { zh: '相关一课 · 司布真：伦敦的讲道人和他的忧郁', en: "Related lesson · Charles Spurgeon: London's preacher and his darkness" } },
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
-    { id: 'deeper/224-pandita-ramabai', reason: { zh: '接着读 · 拉玛拜：为寡妇和孤儿开学校、把圣经译成马拉地语的人', en: "Next · Pandita Ramabai: schools for widows and orphans, and a Marathi Bible" } },
+    { id: 'deeper/416-fanny-crosby', reason: { zh: '接着读 · 芬妮·克罗斯比：看不见的诗人和几千首诗歌', en: "Next · Fanny Crosby: the blind poet and her thousands of hymns" } },
   ],
   'deeper/192-houses-in-the-bible': [
     { id: 'deeper/105-the-land-of-the-bible', reason: { zh: '背景 · 圣经的地理：山地、谷地、湖和沙漠', en: "Background · The geography of the Bible: hills, valleys, a lake, and the wilderness" } },
@@ -4544,6 +4544,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/320-matthew-28', reason: { zh: '接着读 · 读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒', en: "Next · Reading Matthew 28: he is not here, he has risen; go and make disciples of all nations" } },
     { id: 'curious/70-parables-of-the-kingdom', reason: { zh: '相关一课 · 天国的比喻：种子、面酵、宝贝和珠子', en: "Related lesson · Parables of the kingdom: seeds, yeast, treasure, and a pearl" } },
     { id: 'deeper/60-reading-the-parables', reason: { zh: '背景 · 怎样读耶稣的比喻', en: "Background · How to read Jesus' parables" } },
+  ],
+  'deeper/416-fanny-crosby': [
+    { id: 'deeper/224-pandita-ramabai', reason: { zh: '接着读 · 拉玛拜：为寡妇和孤儿开学校、把圣经译成马拉地语的人', en: "Next · Pandita Ramabai: schools for widows and orphans, and a Marathi Bible" } },
+    { id: 'deeper/277-john-newton', reason: { zh: '相关一课 · 约翰·牛顿：贩奴船长、牧师和《奇异恩典》', en: "Related lesson · John Newton: slave-ship captain, pastor, and “Amazing Grace”" } },
+    { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
   ],
 };
 
