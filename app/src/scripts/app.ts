@@ -2797,7 +2797,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '相关一课 · 施洗约翰：为耶稣预备道路的人', en: "Related lesson · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '动手做 · 等候神：还没有答案的时候', en: "Try it · Waiting on God: when the answer has not come" } },
-    { id: 'deeper/297-isaiah-43', reason: { zh: '接着读 · 读以赛亚书 43 章：你从水中经过，我必与你同在', en: "Next · Reading Isaiah 43: when you pass through the waters, I will be with you" } },
+    { id: 'deeper/446-isaiah-42', reason: { zh: '接着读 · 读以赛亚书 42 章：压伤的芦苇，他不折断', en: "Next · Reading Isaiah 42: a bruised reed he will not break" } },
   ],
   'deeper/218-philippians-2': [
     { id: 'deeper/70-guide-philippians', reason: { zh: '背景 · 逐卷导读：腓立比书', en: "Background · Book guide: Philippians" } },
@@ -4778,6 +4778,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
     { id: 'deeper/130-the-anointed-thread', reason: { zh: '读深一点 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Going deeper · The anointed thread: priest, king, prophet, and “Christ”" } },
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '相关一课 · 故事的结局：新天新地', en: "Related lesson · How the story ends: a new heaven and a new earth" } },
+  ],
+  'deeper/446-isaiah-42': [
+    { id: 'deeper/297-isaiah-43', reason: { zh: '接着读 · 读以赛亚书 43 章：你从水中经过，我必与你同在', en: "Next · Reading Isaiah 43: when you pass through the waters, I will be with you" } },
+    { id: 'deeper/421-isaiah-53', reason: { zh: '读深一点 · 读以赛亚书 53 章：他为我们的过犯受害', en: "Going deeper · Reading Isaiah 53: he was pierced for our transgressions" } },
+    { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
   ],
 };
 
