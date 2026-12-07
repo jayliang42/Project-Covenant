@@ -3589,10 +3589,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/309-the-breath-thread', reason: { zh: '接着读 · 气息的主线：从“将生气吹在他鼻孔里”到“你们受圣灵”', en: "Next · The breath thread: from “breathed into his nostrils the breath of life” to “Receive the Holy Spirit”" } },
   ],
   'deeper/307-nehemiah-8': [
-    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
     { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
     { id: 'deeper/04-leading-a-study', reason: { zh: '动手做 · 怎样带一次尊重经文、也尊重人的查经', en: "Try it · How to lead a Bible study that respects both the text and the people" } },
     { id: 'new/83-joy', reason: { zh: '相关一课 · 喜乐：在难处中也能喜乐吗？', en: "Related lesson · Joy: can we rejoice even in hard times?" } },
+    { id: 'deeper/424-hosea-11', reason: { zh: '接着读 · 读何西阿书 11 章：以法莲哪，我怎能舍弃你？', en: "Next · Reading Hosea 11: how can I give you up, Ephraim?" } },
   ],
   'deeper/308-water-in-a-dry-land': [
     { id: 'deeper/192-houses-in-the-bible', reason: { zh: '接着读 · 圣经里的房子：房顶、楼房和院子', en: "Next · Houses in the Bible: roofs, upper rooms, and courtyards" } },
@@ -4589,6 +4589,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/86-pauls-prayers', reason: { zh: '动手做 · 跟着保罗为人祷告：书信里的几段祷告', en: "Try it · Praying with Paul: the prayers in his letters" } },
     { id: 'deeper/347-the-love-of-god', reason: { zh: '读深一点 · 神的爱：“神就是爱”是什么意思', en: "Going deeper · The love of God: what “God is love” means" } },
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
+  ],
+  'deeper/424-hosea-11': [
+    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
+    { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：不肯放手的爱', en: "Background · Hosea: a love that will not let go" } },
+    { id: 'deeper/347-the-love-of-god', reason: { zh: '读深一点 · 神的爱：“神就是爱”是什么意思', en: "Going deeper · The love of God: what “God is love” means" } },
+    { id: 'seeking/34-same-god-in-both-testaments', reason: { zh: '相关问题 · 旧约的神和新约的神是同一位吗？', en: "Related question · Is the God of the Old Testament the same as the God of the New?" } },
   ],
 };
 
