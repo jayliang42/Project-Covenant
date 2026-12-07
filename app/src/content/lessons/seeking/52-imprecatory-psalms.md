@@ -6,7 +6,7 @@ summary:
   zh: "诗篇里有一些很“不客气”的祷告：“求你将你的恼恨倒在他们身上”“神啊，求你敲碎他们口中的牙”。耶稣却教人“要爱你们的仇敌”。这些咒诅诗为什么在圣经里？基督徒今天还能这样祷告吗？本课介绍这些诗篇、教会历史上的几种看法，以及我们可以从中学到什么。"
   en: "The Psalms contain some fierce prayers: “Pour out your indignation on them,” “Break their teeth, God, in their mouth.” Yet Jesus taught, “love your enemies.” Why are these imprecatory psalms in the Bible, and can Christians pray like this today? This lesson introduces these psalms, several views from church history, and what we can learn from them."
 unit: hard-questions
-order: 19
+order: 20
 minutes: 7
 status: published
 review: checked

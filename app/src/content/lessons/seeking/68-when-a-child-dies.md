@@ -6,7 +6,7 @@ summary:
   zh: "失去孩子是人生中最深的痛之一，许多父母会问：我的孩子现在在哪里？圣经没有用一段经文直接、详细地回答这个问题，但它告诉我们神是怎样的神：他怜恤孩子，耶稣抱起小孩子祝福，审判全地的主必行公义。基督徒对这个问题有几种不同的说法，许多人都怀着盼望。本课把相关的经文和看法摆出来，也想陪伴正在哀伤的人。"
   en: "Losing a child is one of the deepest sorrows in life, and many parents ask: where is my child now? Scripture does not answer this directly and in detail in any single passage, yet it tells us what God is like: he has compassion on children, Jesus took little children in his arms and blessed them, and the Judge of all the earth will do right. Christians express this in several ways, and many hold a firm hope. This lesson sets out the relevant passages and views, and seeks to walk with those who are grieving."
 unit: hard-questions
-order: 22
+order: 23
 minutes: 7
 status: published
 review: checked

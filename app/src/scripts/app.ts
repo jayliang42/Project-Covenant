@@ -433,6 +433,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/15-wrongs-done-by-the-church': [
     { id: 'deeper/15-the-reformation', reason: { zh: '读深一点 · 宗教改革', en: "Going deeper · The Reformation" } },
     { id: 'seeking/11-what-is-sin', reason: { zh: '接着想 · 圣经说的“罪”', en: "Thinking further · What the Bible means by sin" } },
+    { id: 'seeking/76-christians-who-disappoint', reason: { zh: '接着读 · 我认识的基督徒并不好，为什么还要考虑信耶稣？', en: "Next · The Christians I know are not good people. Why should I still consider Jesus?" } },
   ],
   'seeking/16-hell-and-judgment': [
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么', en: "Going deeper · What the cross accomplished" } },
@@ -4359,6 +4360,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/54-job', reason: { zh: '接着读 · 约伯：一个向神发问的义人', en: "Next · Job: a righteous man who questioned God" } },
     { id: 'curious/89-jehoshaphat', reason: { zh: '相关一课 · 约沙法：“我们的眼目单仰望你”', en: "Related lesson · Jehoshaphat: “our eyes are on you”" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关问题 · 生病的时候：祷告，也看医生', en: "Related question · When you are ill: pray, and see a doctor" } },
+  ],
+  'seeking/76-christians-who-disappoint': [
+    { id: 'seeking/18-will-i-lose-my-freedom', reason: { zh: '接着读 · 信了会不会失去自由？', en: "Next · Will I lose my freedom if I believe?" } },
+    { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
+    { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '相关问题 · 耶稣自己说他是谁？', en: "Related question · Who did Jesus say he was?" } },
   ],
 };
 

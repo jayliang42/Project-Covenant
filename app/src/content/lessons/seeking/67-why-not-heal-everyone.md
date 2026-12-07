@@ -6,7 +6,7 @@ summary:
   zh: "福音书里耶稣医好了许多人，教会也为病人祷告。可是许多信徒为自己或家人迫切祷告，病还是没有好。这让人困惑，也让人难过。圣经里也有没有被医好的人，连保罗和他的同工也是这样。本课看圣经怎样讲医治、软弱和将来的盼望，也提醒：不要把没有得医治归咎于信心不够。"
   en: "In the Gospels Jesus healed many people, and the church prays for the sick. Yet many believers pray earnestly for themselves or their families and the illness remains. This is confusing and painful. Scripture also records people who were not healed, including Paul and his co-workers. This lesson looks at what the Bible says about healing, weakness, and future hope, and cautions against blaming a lack of healing on a lack of faith."
 unit: hard-questions
-order: 21
+order: 22
 minutes: 7
 status: published
 review: checked
