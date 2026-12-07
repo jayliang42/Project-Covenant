@@ -6,7 +6,7 @@ summary:
   zh: "保罗责备哥林多的信徒：“你们竟是弟兄与弟兄告状，而且告在不信主的人面前。”他还问：“为什么不情愿受欺呢？”可是保罗自己也曾向罗马百夫长提出公民的权利，又上告于凯撒。本课看圣经怎样讲争讼、和解和公正的审判，介绍基督徒对哥林多前书 6 章的几种理解，也说明遇到犯罪和伤害的时候，应当报告有关机构。"
   en: "Paul rebuked the Corinthian believers: “brother goes to law with brother, and that before unbelievers!” He also asked, “Why not rather be wronged?” Yet Paul himself claimed his rights as a citizen before a Roman centurion and appealed to Caesar. This lesson looks at what Scripture says about disputes, reconciliation, and just judgment, presents several Christian understandings of 1 Corinthians 6, and explains that crime and abuse should be reported to the proper authorities."
 unit: ethics
-order: 17
+order: 18
 minutes: 8
 status: published
 review: checked

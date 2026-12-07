@@ -6,7 +6,7 @@ summary:
   zh: "打麻将带点小钱、买彩票、网上投注、去赌场，这些算不算罪？圣经没有直接提到“赌博”，却多次提醒人不要贪财、不要想“急速发财”。各教会的看法也不一样：有的完全反对，有的认为在一定条件下不算违背道德，但都警告上瘾和对穷人的伤害。本课看圣经的相关原则和几种看法。"
   en: "Playing mahjong for small stakes, buying lottery tickets, betting online, going to a casino: are these sins? Scripture never mentions gambling directly, yet it warns repeatedly against the love of money and the eagerness to “be rich” quickly. Churches differ: some oppose gambling entirely, while others hold that under certain conditions it is not immoral, yet all warn about addiction and harm to the poor. This lesson looks at the relevant biblical principles and several views."
 unit: ethics
-order: 10
+order: 11
 minutes: 7
 status: published
 review: checked

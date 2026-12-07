@@ -1623,7 +1623,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关一课 · 成功神学：信心会带来健康和财富吗？', en: "Related lesson · The prosperity gospel: does faith bring health and wealth?" } },
     { id: 'deeper/116-weights-and-measures', reason: { zh: '背景 · 圣经里的长度和容量：肘、里和伊法', en: "Background · Measures in the Bible: cubits, stadia, and ephahs" } },
-    { id: 'deeper/170-borrowing-and-lending', reason: { zh: '接着读 · 借钱、欠债和利息：圣经怎样说', en: "Next · Borrowing, debt, and interest: what Scripture says" } },
+    { id: 'deeper/401-employers-and-workers', reason: { zh: '接着读 · 雇主和员工：按时给工价，从心里做工', en: "Next · Employers and workers: pay wages on time, work from the heart" } },
   ],
   'curious/58-paul-to-rome': [
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
@@ -4446,6 +4446,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/91-miriam', reason: { zh: '接着读 · 米利暗：河边的姊姊、海边的歌者', en: "Next · Miriam: the sister by the river and the singer by the sea" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
+  ],
+  'deeper/401-employers-and-workers': [
+    { id: 'deeper/170-borrowing-and-lending', reason: { zh: '接着读 · 借钱、欠债和利息：圣经怎样说', en: "Next · Borrowing, debt, and interest: what Scripture says" } },
+    { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
+    { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
   ],
 };
 
