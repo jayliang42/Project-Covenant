@@ -4230,7 +4230,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/377-william-soothill': [
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
     { id: 'deeper/370-languages-in-the-bible', reason: { zh: '背景 · 圣经时代的语言：希伯来文、亚兰文、希腊文和拉丁文', en: "Background · Languages in Bible times: Hebrew, Aramaic, Greek, and Latin" } },
-    { id: 'deeper/391-calvin-mateer', reason: { zh: '接着读 · 狄考文：登州的教书先生和官话《和合本》的翻译', en: "Next · Calvin Mateer: the teacher of Dengzhou and the Mandarin Union Version" } },
+    { id: 'deeper/435-samuel-pollard', reason: { zh: '接着读 · 柏格理：为苗族同胞创制文字的宣教士', en: "Next · Samuel Pollard: the missionary who devised a script for the A-Hmao" } },
   ],
   'deeper/378-acts-2': [
     { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
@@ -4656,6 +4656,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/434-psalm-146': [
     { id: 'deeper/340-job-38-42', reason: { zh: '接着读 · 读约伯记 38–42 章：耶和华从旋风中回答约伯', en: "Next · Reading Job 38–42: Yahweh answers Job out of the whirlwind" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
+  ],
+  'deeper/435-samuel-pollard': [
+    { id: 'deeper/391-calvin-mateer', reason: { zh: '接着读 · 狄考文：登州的教书先生和官话《和合本》的翻译', en: "Next · Calvin Mateer: the teacher of Dengzhou and the Mandarin Union Version" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '背景 · 圣经怎样来到中文世界', en: "Background · How the Bible came into Chinese" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
   ],
 };
 
