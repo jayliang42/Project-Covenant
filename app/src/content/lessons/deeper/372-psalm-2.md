@@ -6,7 +6,7 @@ summary:
   zh: "诗篇 2 篇问：“外邦为什么争闹？”世上的君王起来敌挡耶和华和他的受膏者，坐在天上的却发笑，因为他已经立了他的君在锡安。耶和华对受膏者说：“你是我的儿子，我今日生你。”新约多次引用这篇诗，用来讲耶稣。诗的结尾说：“凡投靠他的，都是有福的。”本课一段一段地读这篇诗。"
   en: "Psalm 2 asks, “Why do the nations rage?” The kings of the earth rise against Yahweh and his Anointed, but the One who sits in the heavens laughs, for he has set his King on Zion. Yahweh says to his Anointed, “You are my son. Today I have become your father.” The New Testament quotes this psalm several times in speaking of Jesus. The psalm ends, “Blessed are all those who take refuge in him.” This lesson reads the psalm section by section."
 unit: reading-books
-order: 14
+order: 15
 minutes: 7
 status: published
 review: checked

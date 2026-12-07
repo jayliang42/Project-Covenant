@@ -4039,8 +4039,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/37-why-does-god-want-worship', reason: { zh: '相关问题 · 神为什么要人敬拜他？', en: "Related question · Why does God want to be worshipped?" } },
   ],
   'deeper/352-genesis-12': [
-    { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '相关一课 · 亚伯拉罕：一个家族和一个应许', en: "Related lesson · Abraham: one family and one promise" } },
+    { id: 'deeper/402-genesis-15', reason: { zh: '接着读 · 读创世记 15 章：亚伯兰信耶和华，耶和华就以此为他的义', en: "Next · Reading Genesis 15: Abram believed Yahweh, who credited it to him for righteousness" } },
   ],
   'deeper/353-isaiah-9': [
     { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
@@ -4457,6 +4457,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/28-why-gather-every-week', reason: { zh: '接着读 · 为什么每周聚会：主日崇拜里有什么', en: "Next · Why gather every week: what happens in Sunday worship" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
     { id: 'deeper/42-church-government', reason: { zh: '读深一点 · 教会怎样治理：主教制、长老制和会众制', en: "Going deeper · How churches are governed: episcopal, presbyterian, and congregational" } },
+  ],
+  'deeper/402-genesis-15': [
+    { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
+    { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
   ],
 };
 

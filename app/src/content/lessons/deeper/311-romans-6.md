@@ -6,7 +6,7 @@ summary:
   zh: "保罗在罗马书 5 章说“罪在哪里显多，恩典就更显多了”，接着就问：那我们可以仍在罪中、叫恩典显多吗？他回答“断乎不可”，然后讲洗礼的意义：信徒已经与基督同死、同埋葬，也要与他同活，一举一动有新生的样式。本课一段一段地读这一章。"
   en: "In Romans 5 Paul says that where sin abounded, grace abounded more. Then he asks: Shall we continue in sin, that grace may abound? He answers, “May it never be!” and explains what baptism means: believers have died and been buried with Christ, and will live with him, walking in newness of life. This lesson reads the chapter section by section."
 unit: reading-books
-order: 83
+order: 84
 minutes: 7
 status: published
 review: checked

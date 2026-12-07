@@ -6,7 +6,7 @@ summary:
   zh: "耶利米书 29 章是一封信，写给被掳到巴比伦的人。当时有先知说很快就能回家，耶利米却说：要在那里盖房、栽种、成家，为那城求平安，七十年满了以后神才会带他们回来。著名的“赐平安的意念”就在这封信里。本课一段一段地读这封信，也看它对在异乡生活的人有什么提醒。"
   en: "Jeremiah 29 is a letter written to those carried into exile in Babylon. Some prophets were saying they would soon go home, but Jeremiah told them to build houses, plant gardens, raise families, and seek the peace of the city, because God would bring them back only after seventy years. The well-known “thoughts of peace” are in this letter. This lesson reads the letter section by section and asks what it says to people living far from home."
 unit: reading-books
-order: 51
+order: 52
 minutes: 7
 status: published
 review: checked
