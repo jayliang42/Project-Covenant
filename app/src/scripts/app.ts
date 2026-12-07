@@ -4519,6 +4519,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/322-the-king-thread', reason: { zh: '相关一课 · 君王的主线：从“耶和华必作王”到“万王之王”', en: "Related lesson · The king thread: from “Yahweh will reign” to “King of kings”" } },
     { id: 'deeper/213-psalm-8', reason: { zh: '读深一点 · 读诗篇 8 篇：人算什么，你竟顾念他？', en: "Going deeper · Reading Psalm 8: what is man, that you think of him?" } },
     { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
+    { id: 'deeper/419-the-dream-thread', reason: { zh: '接着读 · 梦的主线：从雅各的梯子到“老年人要做异梦”', en: "Next · The dream thread: from Jacob's stairway to “your old men will dream dreams”" } },
   ],
   'deeper/411-romans-1': [
     { id: 'deeper/336-romans-3', reason: { zh: '接着读 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Next · Reading Romans 3: all have sinned, and are justified freely" } },
@@ -4559,6 +4560,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
     { id: 'deeper/245-tax-collectors', reason: { zh: '背景 · 税吏：被看作罪人的同胞', en: "Background · Tax collectors: neighbours counted as sinners" } },
     { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
+  ],
+  'deeper/419-the-dream-thread': [
+    { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
+    { id: 'new/67-fortune-and-luck', reason: { zh: '相关问题 · 算命、风水和运气：信徒怎样看', en: "Related question · Fortune-telling, feng shui, and luck: how believers see them" } },
   ],
 };
 
