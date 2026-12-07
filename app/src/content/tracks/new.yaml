@@ -25,7 +25,7 @@ units:
     summary: { zh: 用四课读完《马可福音》, en: Mark's Gospel in four lessons }
   - id: letter
     title: { zh: 读完一封书信, en: Reading one letter through }
-    summary: { zh: 用两课读完《约翰一书》，再用两课读完《雅各书》，用两课读完《彼得前书》，再用两课读完《腓立比书》，用两课读完《以弗所书》，再用两课读完《歌罗西书》, en: "1 John in two lessons, then James in two, then 1 Peter in two, then Philippians in two, then Ephesians in two, then Colossians in two" }
+    summary: { zh: 用两课读完《约翰一书》，再用两课读完《雅各书》，用两课读完《彼得前书》，再用两课读完《腓立比书》，用两课读完《以弗所书》，再用两课读完《歌罗西书》，用三课读完《罗马书》, en: "1 John in two lessons, then James in two, then 1 Peter in two, then Philippians in two, then Ephesians in two, then Colossians in two, then Romans in three" }
   - id: john
     title: { zh: 读完《约翰福音》, en: Reading John's Gospel through }
     summary: { zh: 用四课读完《约翰福音》：道成肉身、生命的粮、世界的光、好牧人、拉撒路复活、最后的晚餐中的教导，以及十字架和复活, en: "John's Gospel in four lessons: the Word made flesh, the bread of life, the light of the world, the good shepherd, the raising of Lazarus, the teaching at the Last Supper, and the cross and resurrection" }

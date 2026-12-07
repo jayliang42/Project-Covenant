@@ -4156,8 +4156,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/233-colossians-1', reason: { zh: '读深一点 · 读歌罗西书 1 章：爱子是那不能看见之神的像', en: "Going deeper · Reading Colossians 1: the image of the invisible God" } },
   ],
   'new/129-colossians-part-2': [
-    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
     { id: 'deeper/304-colossians-3', reason: { zh: '读深一点 · 读歌罗西书 3 章：思念上面的事，脱去旧人，穿上新人', en: "Going deeper · Reading Colossians 3: set your mind on things above; put off the old, put on the new" } },
+    { id: 'new/132-romans-part-1', reason: { zh: '接着读 · 罗马书（一）：我不以福音为耻，因信称义（1–5 章）', en: "Next · Romans (1): Not ashamed of the gospel; justified by faith (chapters 1–5)" } },
   ],
   'deeper/370-languages-in-the-bible': [
     { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '接着读 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Next · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
@@ -4248,6 +4248,18 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/243-clean-and-unclean', reason: { zh: '接着读 · 洁净和不洁净：耶稣摸了谁', en: "Next · Clean and unclean: whom Jesus touched" } },
     { id: 'deeper/186-melchizedek', reason: { zh: '读深一点 · 麦基洗德：从创世记到希伯来书的王和祭司', en: "Going deeper · Melchizedek: the king and priest from Genesis to Hebrews" } },
     { id: 'curious/65-the-good-samaritan', reason: { zh: '相关一课 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Related lesson · The parable of the Good Samaritan: who is my neighbour?" } },
+  ],
+  'new/132-romans-part-1': [
+    { id: 'new/133-romans-part-2', reason: { zh: '接着读 · 罗马书（二）：在基督里的新生命，没有定罪，也没有隔绝（6–8 章）', en: "Next · Romans (2): New life in Christ; no condemnation, no separation (chapters 6–8)" } },
+    { id: 'deeper/336-romans-3', reason: { zh: '读深一点 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Going deeper · Reading Romans 3: all have sinned, and are justified freely" } },
+  ],
+  'new/133-romans-part-2': [
+    { id: 'new/134-romans-part-3', reason: { zh: '接着读 · 罗马书（三）：以色列和外邦人，献上活祭（9–16 章）', en: "Next · Romans (3): Israel and the Gentiles; a living sacrifice (chapters 9–16)" } },
+    { id: 'deeper/215-romans-8', reason: { zh: '读深一点 · 读罗马书 8 章：没有定罪，也没有隔绝', en: "Going deeper · Reading Romans 8: no condemnation, and no separation" } },
+  ],
+  'new/134-romans-part-3': [
+    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
+    { id: 'deeper/240-romans-12', reason: { zh: '读深一点 · 读罗马书 12 章：献上活祭，以善胜恶', en: "Going deeper · Reading Romans 12: a living sacrifice, and overcoming evil with good" } },
   ],
 };
 
