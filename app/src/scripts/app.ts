@@ -230,6 +230,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 复活的证据', en: 'Checking the evidence · The evidence for the resurrection' } },
     { id: 'curious/111-paul-before-agrippa', reason: { zh: '相关一课 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Related lesson · Paul before King Agrippa: telling how he met Christ" } },
     { id: 'new/117-telling-your-story', reason: { zh: '接着读 · 怎样讲自己信主的经历：简单、真实、指向耶稣', en: "Next · How to tell the story of how you came to faith: simple, true, and pointing to Jesus" } },
+    { id: 'new/124-when-mocked-for-faith', reason: { zh: '相关一课 · 因为信仰被人取笑的时候', en: "Related lesson · When you are mocked for your faith" } },
   ],
   'deeper/05-kingdom-of-god': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣讲的神的国', en: 'Background · Jesus on the kingdom of God' } },
@@ -2537,9 +2538,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/58-foreknowledge-and-freedom', reason: { zh: '接着想 · 神如果预先知道一切，人还有自由吗？', en: "Thinking further · If God knows everything in advance, are we still free?" } },
   ],
   'new/87-treated-unfairly': [
-    { id: 'new/55-loneliness', reason: { zh: '接着读 · 孤单的时候', en: "Next · When you feel lonely" } },
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
     { id: 'new/16-forgiving-others', reason: { zh: '接着想 · 饶恕得罪我的人', en: "Thinking further · Forgiving those who wrong me" } },
+    { id: 'new/124-when-mocked-for-faith', reason: { zh: '接着读 · 因为信仰被人取笑的时候', en: "Next · When you are mocked for your faith" } },
   ],
   'deeper/191-moody': [
     { id: 'deeper/190-spurgeon', reason: { zh: '相关一课 · 司布真：伦敦的讲道人和他的忧郁', en: "Related lesson · Charles Spurgeon: London's preacher and his darkness" } },
@@ -4002,6 +4003,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/350-matthew-5-beatitudes': [
     { id: 'deeper/274-matthew-6', reason: { zh: '接着读 · 读马太福音 6 章：在暗中察看的父', en: "Next · Reading Matthew 6: the Father who sees in secret" } },
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '相关一课 · 登山宝训：一段一段读马太福音 5–7 章', en: "Related lesson · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
+  ],
+  'new/124-when-mocked-for-faith': [
+    { id: 'new/55-loneliness', reason: { zh: '接着读 · 孤单的时候', en: "Next · When you feel lonely" } },
+    { id: 'new/12-sharing-your-faith', reason: { zh: '相关一课 · 怎样和别人谈自己的信仰', en: "Related lesson · How to talk with others about your faith" } },
   ],
 };
 
