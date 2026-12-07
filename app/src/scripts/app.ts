@@ -1440,7 +1440,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/51-elisha-and-naaman': [
     { id: 'deeper/133-the-samaritans', reason: { zh: '相关一课 · 撒马利亚人：近邻和外人', en: "Related lesson · The Samaritans: neighbours and outsiders" } },
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
-    { id: 'curious/117-elisha-at-dothan', reason: { zh: '接着读 · 以利沙在多坍：求你开他的眼目', en: "Next · Elisha at Dothan: open his eyes" } },
+    { id: 'curious/152-the-shunammite-woman', reason: { zh: '接着读 · 书念的妇人：墙上的小楼和“平安”', en: "Next · The woman of Shunem: a room on the roof and “It is well”" } },
   ],
   'new/48-hurt-in-church': [
     { id: 'new/38-conflict-in-church', reason: { zh: '背景 · 教会里有矛盾的时候', en: "Background · When there is conflict in the church" } },
@@ -1459,6 +1459,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '读深一点 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Going deeper · Welcoming newcomers: helping first-time visitors feel at home" } },
     { id: 'new/43-friendship', reason: { zh: '相关一课 · 朋友：圣经怎样讲友谊', en: "Related lesson · Friends: what the Bible says about friendship" } },
     { id: 'deeper/192-houses-in-the-bible', reason: { zh: '背景 · 圣经里的房子：房顶、楼房和院子', en: "Background · Houses in the Bible: roofs, upper rooms, and courtyards" } },
+    { id: 'curious/152-the-shunammite-woman', reason: { zh: '相关一课 · 书念的妇人：墙上的小楼和“平安”', en: "Related lesson · The woman of Shunem: a room on the roof and “It is well”" } },
   ],
   'curious/52-hagar': [
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
@@ -3980,6 +3981,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/331-ephesians-4', reason: { zh: '读深一点 · 读以弗所书 4 章：竭力保守合一，脱去旧人，穿上新人', en: "Going deeper · Reading Ephesians 4: keep the unity, put off the old self, put on the new" } },
     { id: 'deeper/238-ephesians-6', reason: { zh: '读深一点 · 读以弗所书 6 章：穿戴神所赐的全副军装', en: "Going deeper · Reading Ephesians 6: put on the whole armor of God" } },
     { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
+  ],
+  'curious/152-the-shunammite-woman': [
+    { id: 'curious/117-elisha-at-dothan', reason: { zh: '接着读 · 以利沙在多坍：求你开他的眼目', en: "Next · Elisha at Dothan: open his eyes" } },
+    { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
+    { id: 'seeking/68-when-a-child-dies', reason: { zh: '相关问题 · 婴孩或年幼的孩子死了，会去哪里？', en: "Related question · When a baby or young child dies, where do they go?" } },
   ],
 };
 
