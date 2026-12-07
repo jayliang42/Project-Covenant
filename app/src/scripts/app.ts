@@ -1936,11 +1936,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '接着读 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Next · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
   ],
   'curious/70-parables-of-the-kingdom': [
-    { id: 'curious/19-the-lost-son', reason: { zh: '接着读 · 浪子的比喻：一位父亲和两个儿子', en: "Next · The parable of the lost son: a father and two sons" } },
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣教导了什么：登山宝训与比喻', en: "Background · What Jesus taught: the Sermon on the Mount and parables" } },
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '读深一点 · 神的国：从旧约的盼望到“已经”和“还没有”', en: "Going deeper · The kingdom of God: from Old Testament hope to “already” and “not yet”" } },
     { id: 'deeper/60-reading-the-parables', reason: { zh: '读深一点 · 怎样读耶稣的比喻', en: "Going deeper · How to read Jesus' parables" } },
     { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
+    { id: 'curious/161-the-great-banquet', reason: { zh: '接着读 · 大筵席的比喻：“请来吧！样样都齐备了”', en: "Next · The parable of the great banquet: “Come, for everything is ready now”" } },
   ],
   'new/67-fortune-and-luck': [
     { id: 'new/35-honouring-ancestors', reason: { zh: '背景 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Background · Qingming, New Year, and ancestral rites: how believers honour their ancestors" } },
@@ -4389,6 +4389,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/135-galatians-part-1', reason: { zh: '接着读 · 加拉太书（一）：别的福音，因信称义，在基督里都成为一（1–3 章）', en: "Next · Galatians (1): A different gospel, justified by faith, all one in Christ (chapters 1–3)" } },
     { id: 'new/60-love', reason: { zh: '相关一课 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Related lesson · Love is patient: reading 1 Corinthians 13" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
+  ],
+  'curious/161-the-great-banquet': [
+    { id: 'curious/19-the-lost-son', reason: { zh: '接着读 · 浪子的比喻：一位父亲和两个儿子', en: "Next · The parable of the lost son: a father and two sons" } },
+    { id: 'deeper/273-the-feast-thread', reason: { zh: '读深一点 · 筵席的主线：从西奈山上的吃喝到羔羊的婚筵', en: "Going deeper · The feast thread: from eating on Sinai to the wedding supper of the Lamb" } },
+    { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
   ],
 };
 
