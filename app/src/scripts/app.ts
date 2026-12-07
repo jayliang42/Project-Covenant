@@ -638,6 +638,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/23-does-the-bible-contradict-itself': [
     { id: 'seeking/10-four-gospels', reason: { zh: '相关问题 · 四本福音书说法不一样怎么办', en: "Related question · Why the four Gospels differ" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 各传统怎样看圣经的权威', en: "Going deeper · How the traditions see Scripture's authority" } },
+    { id: 'seeking/72-flawed-heroes', reason: { zh: '相关问题 · 圣经里的“英雄”为什么都有那么多毛病？', en: "Related question · Why do the Bible's “heroes” have so many flaws?" } },
   ],
   'seeking/24-is-christianity-western': [
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '读深一点 · 圣经怎样来到中文世界', en: "Going deeper · How the Bible came to the Chinese world" } },
@@ -3829,6 +3830,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/68-when-a-child-dies': [
     { id: 'new/50-grief', reason: { zh: '动手做 · 失去亲人的时候', en: "Try it · When someone you love dies" } },
     { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
+    { id: 'seeking/72-flawed-heroes', reason: { zh: '接着读 · 圣经里的“英雄”为什么都有那么多毛病？', en: "Next · Why do the Bible's “heroes” have so many flaws?" } },
   ],
   'curious/147-the-synagogue-at-nazareth': [
     { id: 'curious/07-what-jesus-taught', reason: { zh: '接着读 · 耶稣教导了什么：登山宝训与比喻', en: "Next · What Jesus taught: the Sermon on the Mount and parables" } },
@@ -3952,6 +3954,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/346-shepherds-in-the-bible': [
     { id: 'deeper/308-water-in-a-dry-land', reason: { zh: '接着读 · 干旱之地的水：井、池子和秋雨春雨', en: "Next · Water in a dry land: wells, cisterns, and the early and latter rain" } },
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
+  ],
+  'seeking/72-flawed-heroes': [
+    { id: 'seeking/57-too-bad-to-be-forgiven', reason: { zh: '相关问题 · 我做过很坏的事，神还会接纳我吗？', en: "Related question · I have done terrible things. Will God still accept me?" } },
+    { id: 'curious/106-nathan-and-david', reason: { zh: '相关一课 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Related lesson · “You are the man!” Nathan, David, and Psalm 51" } },
   ],
 };
 
