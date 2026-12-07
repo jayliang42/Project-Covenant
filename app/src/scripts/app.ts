@@ -1626,7 +1626,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'deeper/138-the-herods', reason: { zh: '相关一课 · 新约里的几个希律', en: "Related lesson · The Herods of the New Testament" } },
     { id: 'deeper/51-guide-acts', reason: { zh: '读深一点 · 逐卷导读：使徒行传', en: "Going deeper · Book guide: Acts" } },
-    { id: 'curious/62-seven-churches', reason: { zh: '接着读 · 启示录里的七封信：写给七个教会', en: "Next · The seven letters of Revelation: to seven churches" } },
+    { id: 'curious/157-philemon-and-onesimus', reason: { zh: '接着读 · 腓利门和阿尼西谋：保罗在捆锁中写的一封短信', en: "Next · Philemon and Onesimus: a short letter Paul wrote in chains" } },
   ],
   'deeper/143-creation-and-stewardship': [
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '读深一点 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Going deeper · Creation and new creation: from Eden to the New Jerusalem" } },
@@ -4167,6 +4167,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
+  ],
+  'curious/157-philemon-and-onesimus': [
+    { id: 'curious/62-seven-churches', reason: { zh: '接着读 · 启示录里的七封信：写给七个教会', en: "Next · The seven letters of Revelation: to seven churches" } },
+    { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
+    { id: 'deeper/85-guide-colossians-philemon', reason: { zh: '读深一点 · 逐卷导读：歌罗西书和腓利门书', en: "Going deeper · Book guide: Colossians and Philemon" } },
   ],
 };
 
