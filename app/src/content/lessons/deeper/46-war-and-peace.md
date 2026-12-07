@@ -6,7 +6,7 @@ summary:
   zh: "耶稣说“要爱你们的仇敌”，保罗又说执政的“不是空空地佩剑”。基督徒可以当兵、参战吗？教会历史上主要有两种回答：正义战争论和和平主义。本课介绍两种立场的经文根据、主要条件和代表教会。"
   en: "Jesus says, “love your enemies,” and Paul says the ruler “doesn't bear the sword in vain.” May Christians serve as soldiers and fight in war? Church history gives two main answers: just war and pacifism. This lesson introduces the biblical grounds, main conditions, and representative churches of each."
 unit: ethics
-order: 4
+order: 5
 minutes: 9
 status: published
 review: checked

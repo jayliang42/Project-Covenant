@@ -6,7 +6,7 @@ summary:
   zh: "神造了各样活物，看着是好的；他喂养乌鸦，一只麻雀掉在地上也在他的看顾之中。律法吩咐人让牛驴安息，不可笼住踹谷之牛的嘴；箴言说“义人顾惜他牲畜的命”。圣经也允许人吃肉、用牲畜做工。本课看圣经怎样讲人和动物的关系。"
   en: "God made every kind of living creature and saw that it was good; he feeds the ravens, and not one sparrow falls to the ground apart from him. The law told people to let their ox and donkey rest and not to muzzle the ox treading grain; Proverbs says, “A righteous man respects the life of his animal.” Scripture also allows people to eat meat and to work with animals. This lesson looks at what the Bible says about people and animals."
 unit: ethics
-order: 16
+order: 17
 minutes: 6
 status: published
 review: checked

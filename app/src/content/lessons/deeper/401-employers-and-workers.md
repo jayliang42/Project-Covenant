@@ -6,7 +6,7 @@ summary:
   zh: "律法说：“雇工人的工价，不可在你那里过夜。”雅各书说，被亏欠的工钱“有声音呼叫”，传到主的耳中。保罗吩咐作主人的“要公公平平地待仆人”，也劝作工的人“无论做什么，都要从心里做，像是给主做的”。本课看圣经怎样教导雇主和员工彼此对待，以及这些古代的教导今天可以怎样应用。"
   en: "The law says, “The wages of a hired servant shall not remain with you all night until the morning.” James says that wages kept back by fraud “cry out” and reach the Lord's ears. Paul tells masters to give their servants “that which is just and equal,” and urges workers, “whatever you do, work heartily, as for the Lord.” This lesson looks at what the Bible teaches about how employers and workers should treat each other, and how these ancient teachings can apply today."
 unit: ethics
-order: 9
+order: 10
 minutes: 7
 status: published
 review: checked

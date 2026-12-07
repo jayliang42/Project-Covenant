@@ -6,7 +6,7 @@ summary:
   zh: "神吩咐人“治理这地”，又把人安置在伊甸园“修理，看守”。圣经说“地和其中所充满的……都属耶和华”，律法要人让牲畜和土地也得安息，耶稣说神养活飞鸟、不忘记一只麻雀。本课看圣经怎样讲人和受造世界的关系，介绍对“治理”的不同理解，也看信徒可以怎样在日常生活里爱惜神所造的。"
   en: "God told humans to “subdue” the earth and placed the man in Eden “to cultivate and keep it.” Scripture says “The earth is Yahweh's, with its fullness,” the law gave rest to animals and land, and Jesus said God feeds the birds and forgets not one sparrow. This lesson looks at what the Bible says about humanity and the created world, introduces different readings of “dominion,” and considers how believers can care for what God has made in daily life."
 unit: ethics
-order: 14
+order: 15
 minutes: 7
 status: published
 review: checked

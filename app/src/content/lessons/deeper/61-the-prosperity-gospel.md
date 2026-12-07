@@ -6,7 +6,7 @@ summary:
   zh: "“只要信心够大、奉献够多，神就一定让你健康富足。”这种教导称为成功神学或“健康财富福音”，在世界各地传播很广。本课介绍它的来历和常用的经文，以及福音派、天主教等各方的批评，和圣经对金钱与受苦的整体教导。"
   en: "“If your faith is strong enough and you give enough, God will surely make you healthy and rich.” This teaching, called the prosperity gospel or “health and wealth gospel,” has spread widely around the world. This lesson introduces its origins and favourite verses, the criticisms made by evangelicals, Catholics, and others, and the Bible's wider teaching on money and suffering."
 unit: ethics
-order: 5
+order: 6
 minutes: 9
 status: published
 review: checked

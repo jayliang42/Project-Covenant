@@ -4565,6 +4565,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
     { id: 'new/67-fortune-and-luck', reason: { zh: '相关问题 · 算命、风水和运气：信徒怎样看', en: "Related question · Fortune-telling, feng shui, and luck: how believers see them" } },
   ],
+  'deeper/420-conscience': [
+    { id: 'deeper/35-marriage-divorce-remarriage', reason: { zh: '接着读 · 婚姻、离婚和再婚：各传统的教导', en: "Next · Marriage, divorce, and remarriage: what the traditions teach" } },
+    { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
+    { id: 'new/56-disagreeing-in-love', reason: { zh: '相关一课 · 在次要的事上意见不同：罗马书 14 章', en: "Related lesson · Disagreeing on secondary matters: Romans 14" } },
+    { id: 'deeper/165-how-god-reveals-himself', reason: { zh: '背景 · 神怎样让人认识他：受造之物、良心、圣经和基督', en: "Background · How God makes himself known: creation, conscience, Scripture, and Christ" } },
+  ],
 };
 
 const data: { tracks: TrackInfo[] } = JSON.parse(document.getElementById('app-data')?.textContent || '{"tracks":[]}');

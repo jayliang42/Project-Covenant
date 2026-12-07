@@ -6,7 +6,7 @@ summary:
   zh: "十诫里有一条专讲说话：“不可作假见证陷害人。”雅各说舌头像一点火能点着整片树林。本课讲圣经对诚实、传闲话、恶言的教导，基督教历史上关于“能不能为救人说谎”的争论，以及在网上和群聊里怎样说话。"
   en: "One of the Ten Commandments is about speech: “You shall not give false testimony against your neighbor.” James says the tongue is like a small fire that can set a whole forest ablaze. This lesson covers what the Bible teaches about truthfulness, gossip, and harsh words, the Christian debate over whether one may lie to save a life, and how to speak online and in group chats."
 unit: ethics
-order: 7
+order: 8
 minutes: 8
 status: published
 review: checked

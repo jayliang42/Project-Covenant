@@ -6,7 +6,7 @@ summary:
   zh: "圣经说酒“能悦人心”，耶稣在婚宴上把水变成酒；圣经也严厉警告醉酒。基督徒可以喝酒吗？有的教会要求完全不喝，有的教会认为可以适量。本课介绍双方的经文和理由，以及各方都同意的原则。"
   en: "The Bible says wine “makes the heart of man glad,” and Jesus turned water into wine at a wedding; the Bible also warns sternly against drunkenness. May Christians drink alcohol? Some churches require total abstinence; others allow moderate drinking. This lesson introduces the passages and reasons on each side, and the principles all agree on."
 unit: ethics
-order: 6
+order: 7
 minutes: 7
 status: published
 review: checked

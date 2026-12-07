@@ -6,7 +6,7 @@ summary:
   zh: "圣经对做生意、雇人、借钱、拿工资讲得很具体：要用公道的天平，要按时给工钱，不可受贿，借了要还。施洗约翰对税吏和兵丁的回答，也落在日常工作上。本课看圣经关于工作和金钱往来的诚实，讨论一些常见的灰色地带，也看信徒怎样在“小事上忠心”。"
   en: "Scripture is concrete about business, hiring, borrowing, and wages: use just balances, pay wages on time, take no bribes, repay what you borrow. John the Baptist's answers to tax collectors and soldiers also concern everyday work. This lesson looks at what the Bible says about honesty in work and money, discusses some common grey areas, and considers how believers can be “faithful in a very little.”"
 unit: ethics
-order: 8
+order: 9
 minutes: 8
 status: published
 review: checked
