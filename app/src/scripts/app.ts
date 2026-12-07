@@ -4037,6 +4037,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/354-the-wilderness-thread': [
     { id: 'curious/74-wilderness-years', reason: { zh: '相关一课 · 旷野四十年：十二个探子和铜蛇', en: "Related lesson · Forty years in the wilderness: twelve spies and a bronze serpent" } },
     { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '相关一课 · 旷野四十天：耶稣受试探', en: "Related lesson · Forty days in the wilderness: the temptation of Jesus" } },
+    { id: 'deeper/357-the-seal-thread', reason: { zh: '接着读 · 印的主线：从法老的戒指到“受了所应许的圣灵为印记”', en: "Next · The seal thread: from Pharaoh's ring to “sealed with the promised Holy Spirit”" } },
   ],
   'curious/153-judas-iscariot': [
     { id: 'curious/141-gethsemane', reason: { zh: '接着读 · 客西马尼园：“愿你的意旨成全”', en: "Next · Gethsemane: “your desire be done”" } },
@@ -4051,6 +4052,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/152-the-wrath-of-god', reason: { zh: '接着读 · 神的忿怒：慈爱的神为什么会发怒？', en: "Next · The wrath of God: why would a loving God be angry?" } },
     { id: 'new/96-when-guilt-lingers', reason: { zh: '动手做 · 已经认罪了，心里还是不安的时候', en: "Try it · When guilt lingers after confession" } },
     { id: 'new/47-hope', reason: { zh: '相关一课 · 盼望：灵魂的锚', en: "Related lesson · Hope: an anchor for the soul" } },
+  ],
+  'deeper/357-the-seal-thread': [
+    { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '相关一课 · 我信圣灵', en: "Related lesson · I believe in the Holy Spirit" } },
+    { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
   ],
 };
 
