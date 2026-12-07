@@ -6,7 +6,7 @@ summary:
   zh: "雅各书 1 章一开头就说：“你们落在百般试炼中，都要以为大喜乐。”这一章讲试炼怎样生出忍耐，缺少智慧的时候怎样向神求，试探从哪里来；也讲“快快地听，慢慢地说，慢慢地动怒”，以及“要行道，不要单单听道”。本课一段一段地读这一章，看信心怎样落实在每天的生活里。"
   en: "James 1 opens, “Count it all joy, my brothers, when you fall into various temptations.” The chapter shows how testing produces endurance, how to ask God for wisdom, and where temptation comes from. It also calls us to be “swift to hear, slow to speak, and slow to anger,” and to be “doers of the word.” This lesson reads the chapter section by section and sees how faith takes shape in everyday life."
 unit: reading-books
-order: 130
+order: 131
 minutes: 7
 status: published
 review: checked

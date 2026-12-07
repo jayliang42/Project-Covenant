@@ -4461,9 +4461,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/42-church-government', reason: { zh: '读深一点 · 教会怎样治理：主教制、长老制和会众制', en: "Going deeper · How churches are governed: episcopal, presbyterian, and congregational" } },
   ],
   'deeper/402-genesis-15': [
-    { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
+    { id: 'deeper/433-genesis-50', reason: { zh: '接着读 · 读创世记 50 章：你们的意思是要害我，但神的意思原是好的', en: "Next · Reading Genesis 50: you meant evil against me, but God meant it for good" } },
   ],
   'deeper/403-roman-citizenship': [
     { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '接着读 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Next · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
@@ -4645,6 +4645,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/318-raising-new-leaders', reason: { zh: '相关一课 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Related lesson · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
+  ],
+  'deeper/433-genesis-50': [
+    { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
+    { id: 'curious/29-joseph', reason: { zh: '背景 · 约瑟：被卖的弟弟和神的安排', en: "Background · Joseph: the brother who was sold, and God's purpose" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '动手做 · 饶恕得罪我的人', en: "Try it · Forgiving those who wrong me" } },
+    { id: 'deeper/121-providence', reason: { zh: '读深一点 · 神的护理：神怎样托住并引导万事', en: "Going deeper · Providence: how God upholds and guides all things" } },
+    { id: 'new/126-brothers-and-sisters', reason: { zh: '相关一课 · 兄弟姊妹之间：从该隐和亚伯到“弟兄和睦同居”', en: "Related lesson · Between brothers and sisters: from Cain and Abel to “brothers living together in unity”" } },
   ],
 };
 

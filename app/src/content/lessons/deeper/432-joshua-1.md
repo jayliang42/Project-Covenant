@@ -6,7 +6,7 @@ summary:
   zh: "约书亚记 1 章开头，摩西死了，约书亚要带领百姓过约旦河。神对他说：“我怎样与摩西同在，也必照样与你同在；我必不撇下你，也不丢弃你。”神三次吩咐他“刚强壮胆”，又说：“这律法书不可离开你的口，总要昼夜思想。”本课一段一段地读这一章。"
   en: "Joshua 1 opens after the death of Moses, when Joshua must lead the people across the Jordan. God tells him, “As I was with Moses, so I will be with you. I will not fail you nor forsake you.” Three times God tells him to be strong and courageous, and he tells him to meditate on the book of the law day and night. This lesson reads the chapter section by section."
 unit: reading-books
-order: 10
+order: 11
 minutes: 7
 status: published
 review: checked
