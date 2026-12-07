@@ -1267,8 +1267,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/161-the-cappadocians', reason: { zh: '接着读 · 卡帕多西亚教父：巴西尔、两位贵格利和玛克丽娜', en: "Next · The Cappadocian Fathers: Basil, the two Gregorys, and Macrina" } },
   ],
   'curious/39-jacob': [
-    { id: 'curious/29-joseph', reason: { zh: '接着读 · 约瑟：被卖的弟弟和神的安排', en: "Next · Joseph: the brother who was sold, and God's purpose" } },
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
+    { id: 'curious/155-leah-and-rachel', reason: { zh: '接着读 · 利亚和拉结：一个家里的两姐妹', en: "Next · Leah and Rachel: two sisters in one household" } },
   ],
   'seeking/32-why-does-god-seem-hidden': [
     { id: 'seeking/31-what-is-life-for', reason: { zh: '接着想 · 人活着是为了什么？', en: "Thinking further · What is life for?" } },
@@ -4113,6 +4113,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/268-galatians-5', reason: { zh: '接着读 · 读加拉太书 5 章：在自由中顺着圣灵而行', en: "Next · Reading Galatians 5: walking by the Spirit in freedom" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '背景 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Background · The Jerusalem council: must Gentiles keep the law first?" } },
+  ],
+  'curious/155-leah-and-rachel': [
+    { id: 'curious/29-joseph', reason: { zh: '接着读 · 约瑟：被卖的弟弟和神的安排', en: "Next · Joseph: the brother who was sold, and God's purpose" } },
+    { id: 'seeking/47-polygamy-in-the-old-testament', reason: { zh: '相关问题 · 旧约里的一夫多妻：圣经赞成吗？', en: "Related question · Polygamy in the Old Testament: does the Bible approve?" } },
+    { id: 'curious/129-hannah', reason: { zh: '相关一课 · 哈拿：在耶和华面前倾心吐意', en: "Related lesson · Hannah: pouring out her soul before Yahweh" } },
   ],
 };
 

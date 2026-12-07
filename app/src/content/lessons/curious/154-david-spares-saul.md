@@ -6,7 +6,7 @@ summary:
   zh: "扫罗王嫉妒大卫，一次又一次要杀他。有一天，扫罗进了大卫藏身的洞，跟随大卫的人说：“耶和华将你的仇敌交在你手里了！”大卫却只悄悄割下扫罗外袍的衣襟，事后还心中自责。他说：“我在耶和华面前万不敢伸手害他。”后来他又一次饶了扫罗。本课读撒母耳记上 24 章和 26 章，看大卫怎样把伸冤的事交给神。"
   en: "King Saul, jealous of David, tried again and again to kill him. One day Saul entered the same cave where David was hiding, and David's men said that Yahweh had delivered his enemy into his hand. Yet David only secretly cut off a corner of Saul's robe, and afterward his heart struck him. He said, “Yahweh forbid that I should do this thing to my lord, Yahweh’s anointed.” Later he spared Saul a second time. This lesson reads 1 Samuel 24 and 26 to see how David left vengeance to God."
 unit: big-story
-order: 28
+order: 29
 minutes: 6
 status: published
 review: checked
