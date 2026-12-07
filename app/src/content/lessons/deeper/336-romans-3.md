@@ -6,7 +6,7 @@ summary:
   zh: "罗马书 3 章是保罗论证的转折点。前半章他引用一串旧约经文，说明犹太人和外邦人都在罪恶之下：“没有义人，连一个也没有。”后半章用“但如今”转过来：神的义在律法以外显明出来，世人都犯了罪，却因基督耶稣的救赎，就白白地称义。本课一段一段地读这一章，也介绍“挽回祭”这个词的几种理解。"
   en: "Romans 3 is the turning point of Paul's argument. In the first half he strings together Old Testament passages to show that Jews and Gentiles alike are under sin: “There is no one righteous; no, not one.” The second half turns with “But now”: the righteousness of God has been revealed apart from the law; all have sinned, yet are justified freely through the redemption in Christ Jesus. This lesson reads the chapter section by section and introduces several ways of understanding the word “atoning sacrifice.”"
 unit: reading-books
-order: 97
+order: 98
 minutes: 8
 status: published
 review: checked

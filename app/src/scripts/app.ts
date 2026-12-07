@@ -4593,10 +4593,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
   ],
   'deeper/424-hosea-11': [
-    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
     { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：不肯放手的爱', en: "Background · Hosea: a love that will not let go" } },
     { id: 'deeper/347-the-love-of-god', reason: { zh: '读深一点 · 神的爱：“神就是爱”是什么意思', en: "Going deeper · The love of God: what “God is love” means" } },
     { id: 'seeking/34-same-god-in-both-testaments', reason: { zh: '相关问题 · 旧约的神和新约的神是同一位吗？', en: "Related question · Is the God of the Old Testament the same as the God of the New?" } },
+    { id: 'deeper/444-amos-5', reason: { zh: '接着读 · 读阿摩司书 5 章：惟愿公平如大水滚滚', en: "Next · Reading Amos 5: let justice roll on like rivers" } },
   ],
   'deeper/425-psalm-86': [
     { id: 'deeper/212-psalm-22', reason: { zh: '接着读 · 读诗篇 22 篇：我的神，我的神！为什么离弃我？', en: "Next · Reading Psalm 22: my God, my God, why have you forsaken me?" } },
@@ -4767,6 +4767,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
     { id: 'deeper/397-the-character-of-leaders', reason: { zh: '相关一课 · 带领者的品格：提摩太前书 3 章和提多书 1 章', en: "Related lesson · The character of leaders: 1 Timothy 3 and Titus 1" } },
     { id: 'curious/67-ezekiel', reason: { zh: '背景 · 以西结：被掳之地的异象和枯骨复活', en: "Background · Ezekiel: visions in exile and dry bones that live" } },
+  ],
+  'deeper/444-amos-5': [
+    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
+    { id: 'curious/64-amos-and-micah', reason: { zh: '背景 · 阿摩司和弥迦：神向你所要的是什么', en: "Background · Amos and Micah: what God requires of you" } },
+    { id: 'deeper/196-the-city-gate', reason: { zh: '背景 · 城门：审判、买卖和聚会的地方', en: "Background · The city gate: a place of justice, trade, and gathering" } },
+    { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
   ],
 };
 
