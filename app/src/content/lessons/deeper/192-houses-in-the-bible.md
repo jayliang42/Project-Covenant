@@ -6,7 +6,7 @@ summary:
   zh: "读圣经时，常常读到人在房顶上：喇合把探子藏在房顶的麻秸里，彼得上房顶祷告，四个人拆了房顶把瘫子缒下来。也常读到“楼房”：书念的妇人为以利沙盖小楼，耶稣在一间大楼里和门徒吃逾越节的筵席，犹推古从三层楼上掉下去。本课从经文本身的线索，看圣经时代的房子是什么样子，也帮助我们更具体地读这些故事。"
   en: "Reading the Bible, we often find people on rooftops: Rahab hid the spies under flax on her roof, Peter went up on the housetop to pray, and four men broke through a roof to lower a paralysed man. We also read of upper rooms: the Shunammite woman built a room for Elisha, Jesus ate the Passover with his disciples in a large upper room, and Eutychus fell from the third floor. This lesson follows the clues in the texts themselves to see what houses were like in biblical times, helping us read these stories more concretely."
 unit: background
-order: 20
+order: 21
 minutes: 6
 status: published
 review: checked

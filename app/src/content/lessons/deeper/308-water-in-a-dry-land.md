@@ -6,7 +6,7 @@ summary:
   zh: "以色列地不像埃及有尼罗河可以引水灌溉，它是“有山有谷、雨水滋润之地”。人靠秋雨春雨耕种，挖井、凿池子存水，为水井争执，也在井边相遇。了解这些，读到“活水的泉源”“破裂不能存水的池子”“人若渴了，可以到我这里来喝”的时候，会更明白其中的意思。本课从经文看圣经时代的水。"
   en: "Unlike Egypt with its Nile, the land of Israel was “a land of hills and valleys which drinks water from the rain of the sky.” People depended on the early and latter rains to farm, dug wells and cut cisterns to store water, quarrelled over wells, and met beside them. Knowing this helps us understand phrases like “the spring of living waters,” “broken cisterns that can’t hold water,” and “If anyone is thirsty, let him come to me and drink.” This lesson looks at water in Bible times from the texts themselves."
 unit: background
-order: 19
+order: 20
 minutes: 7
 status: published
 review: checked

@@ -3804,9 +3804,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/334-the-council', reason: { zh: '背景 · 公会：审问耶稣和使徒的议会', en: "Background · The council: the assembly that questioned Jesus and the apostles" } },
   ],
   'deeper/326-writing-in-the-bible': [
-    { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '接着读 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Next · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
     { id: 'seeking/05-manuscripts', reason: { zh: '相关问题 · 新旧约抄本是怎么保存下来的', en: "Related question · How biblical manuscripts were preserved" } },
     { id: 'curious/46-jeremiah', reason: { zh: '相关一课 · 耶利米：流泪的先知和新约的应许', en: "Related lesson · Jeremiah: the weeping prophet and the promise of a new covenant" } },
+    { id: 'deeper/370-languages-in-the-bible', reason: { zh: '接着读 · 圣经时代的语言：希伯来文、亚兰文、希腊文和拉丁文', en: "Next · Languages in Bible times: Hebrew, Aramaic, Greek, and Latin" } },
   ],
   'deeper/327-is-lying-ever-right': [
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
@@ -4156,6 +4156,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/129-colossians-part-2': [
     { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
     { id: 'deeper/304-colossians-3', reason: { zh: '读深一点 · 读歌罗西书 3 章：思念上面的事，脱去旧人，穿上新人', en: "Going deeper · Reading Colossians 3: set your mind on things above; put off the old, put on the new" } },
+  ],
+  'deeper/370-languages-in-the-bible': [
+    { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '接着读 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Next · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
+    { id: 'seeking/73-is-translation-reliable', reason: { zh: '相关问题 · 圣经翻译了那么多次，意思会不会走样？', en: "Related question · The Bible has been translated so many times. Hasn't the meaning drifted?" } },
+    { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Try it · Original languages and study tools: methods you can use without Hebrew or Greek" } },
   ],
 };
 
