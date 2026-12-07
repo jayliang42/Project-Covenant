@@ -2051,6 +2051,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/89-growing-old', reason: { zh: '接着读 · 年老的时候：神说“我仍怀搋”', en: "Next · Growing old: God says, “I will carry you”" } },
     { id: 'new/91-caregiving', reason: { zh: '相关一课 · 照顾家人的时候：担当重担，也让别人帮你担', en: "Related lesson · When you are caring for family: bearing burdens, and letting others help" } },
     { id: 'seeking/67-why-not-heal-everyone', reason: { zh: '相关问题 · 神既然能医治，为什么没有医好每一个人？', en: "Related question · If God can heal, why doesn't he heal everyone?" } },
+    { id: 'deeper/351-illness-and-healing', reason: { zh: '背景 · 圣经时代的疾病和医治：医生、膏油和“大麻风”', en: "Background · Illness and healing in Bible times: physicians, oil, and “leprosy”" } },
   ],
   'curious/76-the-throne-and-the-lamb': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '接着读 · 故事的结局：新天新地', en: "Next · How the story ends: a new heaven and a new earth" } },
@@ -3639,9 +3640,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/322-the-king-thread', reason: { zh: '接着读 · 君王的主线：从“耶和华必作王”到“万王之王”', en: "Next · The king thread: from “Yahweh will reign” to “King of kings”" } },
   ],
   'deeper/313-children-in-bible-times': [
-    { id: 'deeper/289-mourning-in-the-bible', reason: { zh: '接着读 · 圣经里的哀哭：撕裂衣服、麻衣和灰尘', en: "Next · Mourning in the Bible: torn clothes, sackcloth, and ashes" } },
     { id: 'deeper/125-teaching-children', reason: { zh: '动手做 · 带孩子认识圣经：在家里和在教会', en: "Try it · Helping children know the Bible: at home and at church" } },
     { id: 'new/99-being-a-parent', reason: { zh: '相关一课 · 做父母的时候：爱、教导和交托', en: "Related lesson · When you are a parent: love, teaching, and entrusting" } },
+    { id: 'deeper/351-illness-and-healing', reason: { zh: '接着读 · 圣经时代的疾病和医治：医生、膏油和“大麻风”', en: "Next · Illness and healing in Bible times: physicians, oil, and “leprosy”" } },
   ],
   'deeper/314-psalm-63': [
     { id: 'deeper/305-psalm-34', reason: { zh: '接着读 · 读诗篇 34 篇：你们要尝尝主恩的滋味', en: "Next · Reading Psalm 34: taste and see that Yahweh is good" } },
@@ -4007,6 +4008,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/124-when-mocked-for-faith': [
     { id: 'new/55-loneliness', reason: { zh: '接着读 · 孤单的时候', en: "Next · When you feel lonely" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '相关一课 · 怎样和别人谈自己的信仰', en: "Related lesson · How to talk with others about your faith" } },
+  ],
+  'deeper/351-illness-and-healing': [
+    { id: 'deeper/289-mourning-in-the-bible', reason: { zh: '接着读 · 圣经里的哀哭：撕裂衣服、麻衣和灰尘', en: "Next · Mourning in the Bible: torn clothes, sackcloth, and ashes" } },
+    { id: 'new/72-when-you-are-ill', reason: { zh: '动手做 · 生病的时候：祷告，也看医生', en: "Try it · When you are ill: pray, and see a doctor" } },
+    { id: 'deeper/243-clean-and-unclean', reason: { zh: '相关一课 · 洁净和不洁净：耶稣摸了谁', en: "Related lesson · Clean and unclean: whom Jesus touched" } },
   ],
 };
 
