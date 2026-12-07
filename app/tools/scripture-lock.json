@@ -1477,6 +1477,14 @@
    "He shall wave the sheaf before Yahweh, to be accepted for you. On the next day after the Sabbath the priest shall wave it.",
    "他要把这一捆在耶和华面前摇一摇，使你们得蒙悦纳。祭司要在安息日的次日把这捆摇一摇。"
   ],
+  "Leviticus 23:15": [
+   "“ ‘You shall count from the next day after the Sabbath, from the day that you brought the sheaf of the wave offering: seven Sabbaths shall be completed.",
+   "「你们要从安息日的次日，献禾捆为摇祭的那日算起，要满了七个安息日。"
+  ],
+  "Leviticus 23:16": [
+   "The next day after the seventh Sabbath you shall count fifty days; and you shall offer a new meal offering to Yahweh.",
+   "到第七个安息日的次日，共计五十天，又要将新素祭献给耶和华。"
+  ],
   "Leviticus 23:24": [
    "“Speak to the children of Israel, saying, ‘In the seventh month, on the first day of the month, there shall be a solemn rest for you, a memorial of blowing of trumpets, a holy convocation.",
    "「你晓谕以色列人说：七月初一，你们要守为圣安息日，要吹角作纪念，当有圣会。"
@@ -13929,6 +13937,10 @@
    "They drew lots for them, and the lot fell on Matthias, and he was counted with the eleven apostles.",
    "于是众人为他们摇签，摇出马提亚来；他就和十一个使徒同列。"
   ],
+  "Acts 2:1": [
+   "Now when the day of Pentecost had come, they were all with one accord in one place.",
+   "五旬节到了，门徒都聚集在一处。"
+  ],
   "Acts 2:2": [
    "Suddenly there came from the sky a sound like the rushing of a mighty wind, and it filled all the house where they were sitting.",
    "忽然，从天上有响声下来，好像一阵大风吹过，充满了他们所坐的屋子，"
@@ -13940,6 +13952,14 @@
   "Acts 2:4": [
    "They were all filled with the Holy Spirit, and began to speak with other languages, as the Spirit gave them the ability to speak.",
    "他们就都被圣灵充满，按着圣灵所赐的口才说起别国的话来。"
+  ],
+  "Acts 2:5": [
+   "Now there were dwelling in Jerusalem Jews, devout men, from every nation under the sky.",
+   "那时，有虔诚的犹太人从天下各国来，住在耶路撒冷。"
+  ],
+  "Acts 2:6": [
+   "When this sound was heard, the multitude came together and were bewildered, because everyone heard them speaking in his own language.",
+   "这声音一响，众人都来聚集，各人听见门徒用众人的乡谈说话，就甚纳闷；"
   ],
   "Acts 2:8": [
    "How do we hear, everyone in our own native language?",
@@ -13956,6 +13976,14 @@
   "Acts 2:11": [
    "Cretans and Arabians: we hear them speaking in our languages the mighty works of God!”",
    "克里特和阿拉伯人，都听见他们用我们的乡谈，讲说神的大作为。」"
+  ],
+  "Acts 2:12": [
+   "They were all amazed, and were perplexed, saying to one another, “What does this mean?”",
+   "众人就都惊讶猜疑，彼此说：「这是什么意思呢？」"
+  ],
+  "Acts 2:13": [
+   "Others, mocking, said, “They are filled with new wine.”",
+   "还有人讥诮说：「他们无非是新酒灌满了。」"
   ],
   "Acts 2:15": [
    "For these aren’t drunken, as you suppose, seeing it is only the third hour of the day.",
@@ -13977,9 +14005,17 @@
    "It will be that whoever will call on the name of the Lord will be saved.’",
    "到那时候，凡求告主名的，就必得救。"
   ],
+  "Acts 2:22": [
+   "“Men of Israel, hear these words! Jesus of Nazareth, a man approved by God to you by mighty works and wonders and signs which God did by him among you, even as you yourselves know,",
+   "「以色列人哪，请听我的话：神借着拿撒勒人耶稣在你们中间施行异能、奇事、神迹，将他证明出来，这是你们自己知道的。"
+  ],
   "Acts 2:23": [
    "him, being delivered up by the determined counsel and foreknowledge of God, you have taken by the hand of lawless men, crucified and killed;",
    "他既按着神的定旨先见被交与人，你们就借着无法之人的手，把他钉在十字架上，杀了。"
+  ],
+  "Acts 2:24": [
+   "whom God raised up, having freed him from the agony of death, because it was not possible that he should be held by it.",
+   "神却将死的痛苦解释了，叫他复活，因为他原不能被死拘禁。"
   ],
   "Acts 2:31": [
    "he foreseeing this spoke about the resurrection of the Christ, that his soul wasn’t left in Hades, and his flesh didn’t see decay.",
@@ -13988,6 +14024,10 @@
   "Acts 2:32": [
    "This Jesus God raised up, to which we all are witnesses.",
    "这耶稣，神已经叫他复活了，我们都为这事作见证。"
+  ],
+  "Acts 2:36": [
+   "“Let all the house of Israel therefore know certainly that God has made him both Lord and Christ, this Jesus whom you crucified.”",
+   "「故此，以色列全家当确实地知道，你们钉在十字架上的这位耶稣，神已经立他为主，为基督了。」"
   ],
   "Acts 2:37": [
    "Now when they heard this, they were cut to the heart, and said to Peter and the rest of the apostles, “Brothers, what shall we do?”",

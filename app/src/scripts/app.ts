@@ -4089,9 +4089,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/115-philippians-part-1', reason: { zh: '相关一课 · 腓立比书（一）：活着就是基督，以基督的心为心（1–2 章）', en: "Related lesson · Philippians (1): To live is Christ; have the mind of Christ (chapters 1–2)" } },
   ],
   'deeper/361-john-20': [
-    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
     { id: 'curious/59-after-the-resurrection', reason: { zh: '相关一课 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Related lesson · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Related question · Did Jesus really rise? How historians look at the evidence" } },
+    { id: 'deeper/378-acts-2', reason: { zh: '接着读 · 读使徒行传 2 章：五旬节、彼得的讲道和最早的教会', en: "Next · Reading Acts 2: Pentecost, Peter's sermon, and the first church" } },
   ],
   'deeper/362-1-john-3': [
     { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
@@ -4223,6 +4223,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '接着读 · 石美玉和康成：九江的两位女医生', en: "Next · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
     { id: 'deeper/370-languages-in-the-bible', reason: { zh: '背景 · 圣经时代的语言：希伯来文、亚兰文、希腊文和拉丁文', en: "Background · Languages in Bible times: Hebrew, Aramaic, Greek, and Latin" } },
+  ],
+  'deeper/378-acts-2': [
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
+    { id: 'curious/14-the-church-begins', reason: { zh: '相关一课 · 从耶路撒冷到地极：教会是怎样开始的', en: "Related lesson · From Jerusalem to the ends of the earth: how the church began" } },
+    { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
   ],
 };
 
