@@ -3209,7 +3209,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '背景 · 登山宝训：一段一段读马太福音 5–7 章', en: "Background · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
     { id: 'new/75-inside-and-outside', reason: { zh: '相关一课 · 表里如一：人前和暗中一样', en: "Related lesson · The same inside and out: in public and in secret" } },
-    { id: 'deeper/298-matthew-11', reason: { zh: '接着读 · 读马太福音 11 章：那将要来的是你吗？凡劳苦担重担的人可以到我这里来', en: "Next · Reading Matthew 11: are you the one who comes? Come to me, all who labour" } },
+    { id: 'deeper/374-matthew-7', reason: { zh: '接着读 · 读马太福音 7 章：先去掉自己眼中的梁木，把房子盖在磐石上', en: "Next · Reading Matthew 7: first remove the beam from your own eye; build your house on the rock" } },
   ],
   'deeper/275-ecclesiastes-3': [
     { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
@@ -4197,6 +4197,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/69-what-will-heaven-be-like', reason: { zh: '接着读 · 天堂是什么样子？永远在那里会不会很无聊？', en: "Next · What will heaven be like? Won't forever be boring?" } },
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
+  ],
+  'deeper/374-matthew-7': [
+    { id: 'deeper/298-matthew-11', reason: { zh: '接着读 · 读马太福音 11 章：那将要来的是你吗？凡劳苦担重担的人可以到我这里来', en: "Next · Reading Matthew 11: are you the one who comes? Come to me, all who labour" } },
+    { id: 'new/119-judging-others', reason: { zh: '动手做 · 论断人的时候：先去掉自己眼中的梁木', en: "Try it · When we judge others: first remove the beam from your own eye" } },
+    { id: 'curious/85-parables-of-prayer', reason: { zh: '相关一课 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Related lesson · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
   ],
 };
 
