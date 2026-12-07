@@ -1334,9 +1334,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/127-when-things-go-well', reason: { zh: '接着读 · 日子顺利的时候：吃得饱足，不要忘记神', en: "Next · When life goes well: full, and still remembering God" } },
   ],
   'curious/43-gideon-and-samson': [
-    { id: 'curious/38-ruth', reason: { zh: '接着读 · 路得：外族寡妇和大卫的家谱', en: "Next · Ruth: a foreign widow in David's family tree" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/92-guide-joshua-judges', reason: { zh: '读深一点 · 逐卷导读：约书亚记和士师记', en: "Going deeper · Book guide: Joshua and Judges" } },
+    { id: 'curious/156-jephthah', reason: { zh: '接着读 · 耶弗他：被赶出家门的勇士和一个轻率的誓言', en: "Next · Jephthah: the warrior driven from home and a rash vow" } },
   ],
   'deeper/128-angels-and-spiritual-powers': [
     { id: 'new/07-doubt-and-temptation', reason: { zh: '入门 · 有疑惑、受试探的时候', en: "First look · When doubts and temptations come" } },
@@ -4143,6 +4143,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
     { id: 'deeper/245-tax-collectors', reason: { zh: '背景 · 税吏：被看作罪人的同胞', en: "Background · Tax collectors: neighbours counted as sinners" } },
+  ],
+  'curious/156-jephthah': [
+    { id: 'curious/38-ruth', reason: { zh: '接着读 · 路得：外族寡妇和大卫的家谱', en: "Next · Ruth: a foreign widow in David's family tree" } },
+    { id: 'deeper/158-keeping-your-word', reason: { zh: '相关一课 · 说话算话：誓言、承诺和守信', en: "Related lesson · Keeping your word: oaths, promises, and faithfulness" } },
+    { id: 'seeking/72-flawed-heroes', reason: { zh: '相关问题 · 圣经里的“英雄”为什么都有那么多毛病？', en: "Related question · Why do the Bible's “heroes” have so many flaws?" } },
   ],
 };
 

@@ -6,7 +6,7 @@ summary:
   zh: "约伯是一个完全正直、敬畏神的人，却在很短的时间里失去了财产、儿女和健康。他的三个朋友说，一定是他犯了罪。约伯坚持自己无辜，向神发出很多问题。最后神从旋风中对他说话。本课读这卷书的故事，看它怎样面对“好人为什么受苦”。"
   en: "Job was blameless and upright, a man who feared God, yet in a short time he lost his wealth, his children, and his health. His three friends said he must have sinned. Job insisted he was innocent and poured out questions to God. In the end God spoke to him out of the whirlwind. This lesson reads the book's story and sees how it faces the question of why good people suffer."
 unit: big-story
-order: 37
+order: 38
 minutes: 7
 status: published
 review: checked

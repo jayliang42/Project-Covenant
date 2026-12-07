@@ -6,7 +6,7 @@ summary:
   zh: "被掳的人回到耶路撒冷以后，圣殿还荒凉着，百姓却忙着盖自己的房子。哈该和撒迦利亚劝勉他们重建圣殿。撒迦利亚看见将来的王“谦谦和和地骑着驴”。中文圣经旧约的最后一卷玛拉基书，应许神要差遣使者“在我前面预备道路”。本课读这三位先知，看旧约怎样在等候中结束。"
   en: "After the exiles returned to Jerusalem, the temple still lay in ruins while the people busied themselves with their own houses. Haggai and Zechariah urged them to rebuild. Zechariah saw a coming king “lowly, and riding on a donkey.” Malachi, the last book of the Old Testament in Protestant Bibles, promises that God will send a messenger to “prepare the way before me.” This lesson reads these three prophets and sees how the Old Testament ends in waiting."
 unit: big-story
-order: 66
+order: 67
 minutes: 7
 status: published
 review: checked

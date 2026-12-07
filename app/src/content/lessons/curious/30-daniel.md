@@ -6,7 +6,7 @@ summary:
   zh: "耶路撒冷被巴比伦攻陷以后，一批年轻人被带到巴比伦王宫里受训。但以理和他的三个朋友要学外国的语言，吃王的饭，事奉外国的王。他们怎样在异乡生活，又不失去自己的信仰？本课读但以理书里几个有名的故事：王的膳、火窑、狮子坑，以及“人子”的异象。"
   en: "After Babylon conquered Jerusalem, a group of young men were taken to the Babylonian court to be trained. Daniel and his three friends had to learn a foreign language, eat the king's food, and serve a foreign king. How could they live in a foreign land without losing their faith? This lesson reads some famous stories from the book of Daniel: the king's food, the fiery furnace, the lions' den, and the vision of “one like a son of man.”"
 unit: big-story
-order: 62
+order: 63
 minutes: 7
 status: published
 review: checked

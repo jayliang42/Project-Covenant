@@ -1,0 +1,76 @@
+---
+title:
+  zh: "耶弗他：被赶出家门的勇士和一个轻率的誓言"
+  en: "Jephthah: the warrior driven from home and a rash vow"
+summary:
+  zh: "耶弗他是妓女的儿子，被兄弟赶出家门，后来以色列人有难，又请他回来作首领。他打败亚扪人以前许了一个愿：凡先从家门出来迎接他的，必献给耶和华。结果出来迎接他的是他的独生女儿。这是士师记里最令人心痛的故事之一。本课讲这个故事，说明解经者对结局的几种理解，也看圣经怎样记载那个“各人任意而行”的时代。"
+  en: "Jephthah was the son of a prostitute, driven from home by his brothers; later, when Israel was in trouble, they asked him back to be their leader. Before defeating the Ammonites he made a vow: whatever first came out of his house to meet him would belong to Yahweh. The one who came out was his only daughter. This is one of the most painful stories in Judges. This lesson tells the story, explains several ways interpreters understand its ending, and looks at how Scripture records an age when “everyone did that which was right in his own eyes.”"
+unit: big-story
+order: 22
+minutes: 7
+status: published
+review: checked
+art: split-crown
+scripture:
+  - ref: 士师记 11:34
+    refEn: Judges 11:34
+    text:
+      zh: "耶弗他回米斯巴到了自己的家，不料，他女儿拿着鼓跳舞出来迎接他，是他独生的，此外无儿无女。"
+      en: "Jephthah came to Mizpah to his house; and behold, his daughter came out to meet him with tambourines and with dances. She was his only child. Besides her he had neither son nor daughter."
+  - ref: 传道书 5:2
+    refEn: Ecclesiastes 5:2
+    text:
+      zh: "你在神面前不可冒失开口，也不可心急发言；因为神在天上，你在地下，所以你的言语要寡少。"
+      en: "Don’t be rash with your mouth, and don’t let your heart be hasty to utter anything before God; for God is in heaven, and you on earth. Therefore let your words be few."
+reflect:
+  - { zh: "耶弗他想用一个誓言换取胜利。你有没有想过用某种“交换”来求神帮助？这和信靠神有什么不同？", en: "Jephthah tried to secure victory with a vow. Have you ever tried to bargain with God for help? How is that different from trusting him?" }
+  - { zh: "耶弗他自己曾被家人排斥。我们受过的伤，可能怎样影响我们对待别人？", en: "Jephthah had himself been rejected by his family. How might the hurts we have suffered affect the way we treat others?" }
+check:
+  - q: { zh: "耶弗他为什么被兄弟赶出家门？", en: "Why did Jephthah's brothers drive him out?" }
+    options:
+      - { zh: "因为他是妓女的儿子", en: "Because he was the son of a prostitute" }
+      - { zh: "因为他偷了家里的钱", en: "Because he stole the family's money" }
+      - { zh: "因为他拜了别的神", en: "Because he worshiped other gods" }
+    answer: 0
+    explain: { zh: "见士师记 11:1-2。", en: "See Judges 11:1-2." }
+  - q: { zh: "士师记怎样描写那个时代？", en: "How does Judges describe that era?" }
+    options:
+      - { zh: "以色列中没有王，各人任意而行", en: "There was no king in Israel; everyone did what was right in his own eyes" }
+      - { zh: "人人都敬畏神，遵守律法", en: "Everyone feared God and kept the law" }
+      - { zh: "以色列在所罗门治下太平", en: "Israel was at peace under Solomon" }
+    answer: 0
+    explain: { zh: "见士师记 21:25。", en: "See Judges 21:25." }
+---
+
+## 被赶出家门的人 | The one driven from home
+
+“基列人耶弗他是个大能的勇士，是妓女的儿子。”（士 11:1）。他父亲的妻子所生的儿子们长大了，赶逐他，说：“你不可在我们父家承受产业，因为你是妓女的儿子。”（士 11:2）。耶弗他逃到陀伯地，有些匪徒聚集在他身边。后来亚扪人攻打以色列，基列的长老来请他回去作首领。耶弗他问他们：“从前你们不是恨我、赶逐我出离父家吗？现在你们遭遇急难为何到我这里来呢？”（士 11:7）。被排斥的人，成了大家需要的人。“士师：底波拉、基甸和参孙”一课介绍了士师的时代。<br>
+“Now Jephthah the Gileadite was a mighty man of valor. He was the son of a prostitute” (Judges 11:1). When his father's wife's sons grew up, they drove him out, saying, “You will not inherit in our father’s house, for you are the son of another woman” (Judges 11:2). Jephthah fled to the land of Tob, and outlaws gathered around him. Later, when the Ammonites attacked Israel, the elders of Gilead came to ask him back as their leader. Jephthah asked them, “Didn’t you hate me, and drive me out of my father’s house? Why have you come to me now when you are in distress?” (Judges 11:7). The rejected man became the one everyone needed. The lesson on the judges introduces the era of the judges.
+
+## 一个轻率的誓言 | A rash vow
+
+耶弗他先派人和亚扪王讲理，回顾以色列的历史（士 11:12-27）。然后“耶和华的灵降在耶弗他身上”（士 11:29）。就在这时，他许了一个愿：“你若将亚扪人交在我手中，我从亚扪人那里平平安安回来的时候，无论什么人，先从我家门出来迎接我，就必归你，我也必将他献上为燔祭。”（士 11:30-31）。耶和华的灵已经降在他身上，他却还想用誓言来确保胜利。传道书提醒：“你在神面前不可冒失开口，也不可心急发言”（传 5:2）。“说话算话：誓言、承诺和守信”一课讲了许愿和守信。<br>
+Jephthah first sent messengers to reason with the Ammonite king, retelling Israel's history (Judges 11:12-27). Then “Yahweh’s Spirit came on Jephthah” (Judges 11:29). At that point he made a vow: if Yahweh delivered the Ammonites into his hand, “whatever comes out of the doors of my house to meet me when I return in peace from the children of Ammon, it shall be Yahweh’s, and I will offer it up for a burnt offering” (Judges 11:31). The Spirit of Yahweh had already come on him, yet he still tried to secure victory with a vow. Ecclesiastes warns, “Don’t be rash with your mouth, and don’t let your heart be hasty to utter anything before God” (Ecclesiastes 5:2). The lesson on keeping your word discusses vows and promises.
+
+## 出来迎接他的女儿 | The daughter who came out
+
+耶和华使耶弗他打败了亚扪人。他回到米斯巴的家，“不料，他女儿拿着鼓跳舞出来迎接他，是他独生的，此外无儿无女。”（士 11:34）。耶弗他撕裂衣服，说：“哀哉！我的女儿啊，你使我甚是愁苦，叫我作难了；因为我已经向耶和华开口许愿，不能挽回。”（士 11:35）。女儿请求父亲容她和同伴到山上两个月，为自己终为处女哀哭。两个月以后，“父亲就照所许的愿向她行了。女儿终身没有亲近男子。”（士 11:39）。以色列的女子每年为她哀哭四天（士 11:40）。经文记下了她的名字以外的一切：她的勇气、她的哀哭，和别人对她的记念。<br>
+Yahweh gave Jephthah victory over the Ammonites. He came home to Mizpah, “and behold, his daughter came out to meet him with tambourines and with dances. She was his only child. Besides her he had neither son nor daughter” (Judges 11:34). Jephthah tore his clothes and cried, “Alas, my daughter!” He said that he had opened his mouth to Yahweh and could not go back (Judges 11:35). His daughter asked to go with her companions to the mountains for two months to mourn that she would never marry. After two months, “she returned to her father, who did with her according to his vow which he had vowed. She was a virgin” (Judges 11:39). The daughters of Israel mourned her four days each year (Judges 11:40). The text records everything about her except her name: her courage, her grief, and how others remembered her.
+
+## 结局的几种理解 | Several readings of the ending
+
+“父亲就照所许的愿向她行了”到底是什么意思，解经者有不同看法：<br>
+Interpreters disagree about what “did with her according to his vow” means:
+
+- 许多古今解经者认为，耶弗他真的把女儿献为燔祭。律法明明禁止这样的事，神憎恶人“将自己的儿女用火焚烧”（申 12:31），所以这是一件可怕的恶事，经文照实记下来，并不表示神赞成。<br>
+  Many interpreters, ancient and modern, think Jephthah did offer his daughter as a burnt offering. The law plainly forbade such a thing; God hates it when people “burn their sons and their daughters in the fire” (Deuteronomy 12:31). On this reading it was a terrible evil, recorded as it happened, without God's approval.
+- 也有解经者认为，他是把女儿终身献给耶和华，让她不出嫁，在圣所服事。他们指出，经文强调的是“终为处女”和“终身没有亲近男子”。另外，利未记 27 章有许愿献人、可以按价赎回的规定。<br>
+  Other interpreters think he dedicated his daughter to Yahweh for life, so that she remained unmarried and served at the sanctuary. They point out that the text stresses her virginity and that she never knew a man. They also note that Leviticus 27 has rules for persons vowed to Yahweh being redeemed at a set price.
+
+无论哪种理解，这个誓言都是轻率的，给一个无辜的女儿带来很大的痛苦。如果你在家里受到伤害，或者知道有孩子正在受伤害，请告诉信任的人，或者寻求有关机构的帮助。<br>
+On either reading, the vow was rash and brought great suffering on an innocent daughter. If you are being harmed at home, or know of a child who is, please tell someone you trust or seek help from the appropriate authorities.
+
+## 各人任意而行 | Everyone did what was right in his own eyes
+
+士师记最后说：“那时，以色列中没有王，各人任意而行。”（士 21:25）。耶弗他的故事正是那个时代的一个例子：神仍然拯救他的百姓，可是连士师自己也不明白神的心意。希伯来书在信心的名单里提到耶弗他（来 11:32），可见神使用了这个不完全的人；这并不等于认可他所做的一切。圣经照实记下英雄的失败，叫读者看见人需要一位更好的王。“怎样读旧约的叙事和律法”和“圣经里的“英雄”为什么都有那么多毛病？”两课讨论了怎样读这类故事。<br>
+The book of Judges ends: “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25). Jephthah's story is an example of that age: God still saved his people, yet even a judge did not understand God's heart. Hebrews names Jephthah in its list of faith (Hebrews 11:32), which shows that God used this flawed man; that does not mean approving everything he did. Scripture records its heroes' failures as they were, showing readers the need for a better king. The lessons on reading Old Testament narrative and on why the Bible's heroes have so many flaws discuss how to read such stories.
