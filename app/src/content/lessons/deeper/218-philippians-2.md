@@ -6,7 +6,7 @@ summary:
   zh: "保罗在监狱里写信给腓立比的教会，劝他们“意念相同，爱心相同”，“各人看别人比自己强”。为了说明这样的心，他写下一段讲基督的话：基督本有神的形像，却“虚己，取了奴仆的形像”，顺服以至于死；所以神将他升为至高。接着保罗提到两个活出这种心的人：提摩太和以巴弗提。本课一段一段地读这一章，看基督的谦卑怎样改变信徒彼此相待。"
   en: "Writing from prison to the church in Philippi, Paul urges them to be “like-minded, having the same love,” “each counting others better than himself.” To show what this mind looks like, he writes a passage about Christ: though existing in the form of God, he “emptied himself, taking the form of a servant,” and was obedient to the point of death; therefore God highly exalted him. Paul then names two people who lived out this mind: Timothy and Epaphroditus. This lesson reads the chapter section by section and sees how Christ's humility reshapes how believers treat one another."
 unit: reading-books
-order: 97
+order: 98
 minutes: 7
 status: published
 review: checked

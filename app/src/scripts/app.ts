@@ -2745,7 +2745,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
     { id: 'new/89-growing-old', reason: { zh: '相关一课 · 年老的时候：神说“我仍怀搋”', en: "Related lesson · Growing old: God says, “I will carry you”" } },
     { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after we die?" } },
-    { id: 'deeper/210-psalms-42-43', reason: { zh: '接着读 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Next · Reading Psalms 42–43: why are you in despair, my soul?" } },
+    { id: 'deeper/398-psalm-13', reason: { zh: '接着读 · 读诗篇 13 篇：耶和华啊，你忘记我要到几时呢？', en: "Next · Reading Psalm 13: How long, Yahweh? Will you forget me forever?" } },
   ],
   'deeper/210-psalms-42-43': [
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
@@ -4410,6 +4410,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/318-raising-new-leaders', reason: { zh: '接着读 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Next · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
     { id: 'deeper/84-guide-pastoral-epistles', reason: { zh: '背景 · 逐卷导读：提摩太前后书和提多书', en: "Background · Book guide: 1 and 2 Timothy and Titus" } },
     { id: 'deeper/42-church-government', reason: { zh: '相关一课 · 教会怎样治理：主教制、长老制和会众制', en: "Related lesson · How churches are governed: episcopal, presbyterian, and congregational" } },
+  ],
+  'deeper/398-psalm-13': [
+    { id: 'deeper/210-psalms-42-43', reason: { zh: '接着读 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Next · Reading Psalms 42–43: why are you in despair, my soul?" } },
+    { id: 'new/97-complaining-and-lament', reason: { zh: '相关一课 · 想抱怨的时候：发怨言和向神倾诉有什么分别？', en: "Related lesson · When you want to complain: grumbling and pouring out your heart to God" } },
+    { id: 'new/63-when-you-feel-down', reason: { zh: '相关问题 · 心情低落的时候', en: "Related question · When you feel low" } },
   ],
 };
 
