@@ -6,7 +6,7 @@ summary:
   zh: "教会为什么存在？耶稣复活以后吩咐门徒：“你们要去，使万民作我的门徒。”他升天以前又说：“你们……要在耶路撒冷……直到地极，作我的见证。”彼得说，信徒是“有君尊的祭司”，要“宣扬那召你们出黑暗入奇妙光明者的美德”。本课看圣经怎样讲教会的使命，以及基督徒对传福音和社会关怀怎样配合的不同强调。"
   en: "Why does the church exist? After his resurrection Jesus told his disciples, “Go and make disciples of all nations.” Before his ascension he said, “You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.” Peter says believers are “a royal priesthood” who are to “proclaim the excellence of him who called you out of darkness into his marvelous light.” This lesson looks at how Scripture describes the church's mission, and at the different emphases Christians place on how evangelism and social care fit together."
 unit: doctrine
-order: 24
+order: 25
 minutes: 8
 status: published
 review: checked

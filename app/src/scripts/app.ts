@@ -1247,10 +1247,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/93-guide-ecclesiastes', reason: { zh: '读深一点 · 逐卷导读：传道书', en: "Going deeper · Book guide: Ecclesiastes" } },
   ],
   'deeper/121-providence': [
-    { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '接着读 · 神的主权和人的选择', en: "Next · God's sovereignty and human choice" } },
     { id: 'curious/29-joseph', reason: { zh: '背景 · 约瑟：被卖的弟弟和神的安排', en: "Background · Joseph: the brother who was sold, and God's purpose" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '相关一课 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Related lesson · Angels, the devil, and spiritual warfare: what the Bible says" } },
+    { id: 'deeper/440-common-grace', reason: { zh: '接着读 · 神善待万民：阳光、雨水和所有人身上的恩赐', en: "Next · God is good to all: sun, rain, and gifts given to every person" } },
   ],
   'new/43-friendship': [
     { id: 'new/29-small-groups', reason: { zh: '相关一课 · 小组和团契：在几个人中间成长', en: "Related lesson · Small groups and fellowship: growing among a few" } },
@@ -4729,6 +4729,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
+  ],
+  'deeper/440-common-grace': [
+    { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '接着读 · 神的主权和人的选择', en: "Next · God's sovereignty and human choice" } },
+    { id: 'curious/116-lystra', reason: { zh: '背景 · 路司得：被当作神，又被石头打', en: "Background · Lystra: hailed as gods, then stoned" } },
+    { id: 'new/18-work-and-study', reason: { zh: '动手做 · 工作和学业也是事奉', en: "Try it · Work and study are service too" } },
+    { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
   ],
 };
 
