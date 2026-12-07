@@ -6,7 +6,7 @@ summary:
   zh: "哥林多前书 10 章里，保罗回顾以色列人在旷野的历史：他们都过了海，吃了灵食，喝了灵水，许多人却因拜偶像、贪恋恶事倒毙在旷野。他说：“这些事都是我们的鉴戒”，又说：“神是信实的”，在受试探的时候“总要给你们开一条出路”。接着他讲到主的杯和主的饼，最后说：“你们或吃或喝，无论做什么，都要为荣耀神而行。”本课一段一段地读这一章。"
   en: "In 1 Corinthians 10 Paul looks back at Israel in the wilderness: they all passed through the sea, ate spiritual food, and drank spiritual drink, yet many fell in the wilderness through idolatry and evil desires. He says, “Now these things were our examples,” and also that “God is faithful” and with the temptation “will also make the way of escape.” Then he speaks of the Lord's cup and bread, and ends by saying, “Whether therefore you eat, or drink, or whatever you do, do all to the glory of God.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 102
+order: 103
 minutes: 8
 status: published
 review: checked

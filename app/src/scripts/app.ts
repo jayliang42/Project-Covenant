@@ -4534,9 +4534,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
   ],
   'deeper/413-exodus-14-15': [
-    { id: 'deeper/231-deuteronomy-6', reason: { zh: '接着读 · 读申命记 6 章：以色列啊，你要听', en: "Next · Reading Deuteronomy 6: hear, Israel" } },
     { id: 'curious/163-the-plagues-and-passover', reason: { zh: '背景 · 十样灾和逾越节：“容我的百姓去”', en: "Background · The ten plagues and the Passover: “Let my people go”" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
+    { id: 'deeper/441-leviticus-16', reason: { zh: '接着读 · 读利未记 16 章：赎罪日和两只山羊', en: "Next · Reading Leviticus 16: the Day of Atonement and the two goats" } },
   ],
   'deeper/414-leading-a-gathering': [
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '接着读 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Next · Welcoming newcomers: helping first-time visitors feel at home" } },
@@ -4747,6 +4747,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/74-is-god-punishing-me', reason: { zh: '接着读 · 遇到不好的事，是不是神在惩罚我？', en: "Next · When bad things happen, is God punishing me?" } },
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+  ],
+  'deeper/441-leviticus-16': [
+    { id: 'deeper/231-deuteronomy-6', reason: { zh: '接着读 · 读申命记 6 章：以色列啊，你要听', en: "Next · Reading Deuteronomy 6: hear, Israel" } },
+    { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
+    { id: 'seeking/38-why-animal-sacrifices', reason: { zh: '相关问题 · 旧约为什么要杀动物献祭？', en: "Related question · Why did the Old Testament require animal sacrifices?" } },
+    { id: 'deeper/99-the-lamb-thread', reason: { zh: '读深一点 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Going deeper · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
+    { id: 'deeper/385-the-ark-thread', reason: { zh: '相关一课 · 约柜的主线：从施恩座到“在他殿中现出他的约柜”', en: "Related lesson · The ark thread: from the mercy seat to “the ark of the Lord's covenant was seen in his temple”" } },
   ],
 };
 

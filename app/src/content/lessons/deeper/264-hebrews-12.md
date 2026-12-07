@@ -6,7 +6,7 @@ summary:
   zh: "希伯来书 11 章列出了许多凭信心生活的人，12 章接着说：“我们既有这许多的见证人，如同云彩围着我们”，就当放下重担，存心忍耐，奔前面的路程，仰望耶稣。这一章也讲到神像父亲一样管教儿女，并说我们来到的是锡安山、天上的耶路撒冷，得的是不能震动的国。本课一段一段地读这一章。"
   en: "Hebrews 11 lists many who lived by faith, and chapter 12 continues: “seeing we are surrounded by so great a cloud of witnesses,” let us lay aside every weight, run with perseverance, and look to Jesus. The chapter also speaks of God disciplining his children as a father does, and says we have come to Mount Zion, the heavenly Jerusalem, and are receiving a kingdom that cannot be shaken. This lesson reads the chapter section by section."
 unit: reading-books
-order: 131
+order: 132
 minutes: 7
 status: published
 review: checked
