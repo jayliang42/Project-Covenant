@@ -3172,7 +3172,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/68-guide-galatians', reason: { zh: '背景 · 逐卷导读：加拉太书', en: "Background · Book guide: Galatians" } },
     { id: 'new/25-growing-in-character', reason: { zh: '动手做 · 品格的成长：圣灵所结的果子', en: "Try it · Growing in character: the fruit of the Spirit" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '背景 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Background · The Jerusalem council: must Gentiles keep the law first?" } },
-    { id: 'deeper/302-ephesians-1', reason: { zh: '接着读 · 读以弗所书 1 章：在基督里，天上各样属灵的福气', en: "Next · Reading Ephesians 1: every spiritual blessing in Christ" } },
+    { id: 'deeper/430-galatians-6', reason: { zh: '接着读 · 读加拉太书 6 章：互相担当重担，只夸十字架', en: "Next · Reading Galatians 6: bear one another's burdens, boast only in the cross" } },
   ],
   'deeper/269-philippians-4': [
     { id: 'deeper/233-colossians-1', reason: { zh: '接着读 · 读歌罗西书 1 章：爱子是那不能看见之神的像', en: "Next · Reading Colossians 1: the image of the invisible God" } },
@@ -4626,6 +4626,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
     { id: 'deeper/203-church-money', reason: { zh: '相关一课 · 管理教会的钱：忠心、透明和可信', en: "Related lesson · Handling the church's money: faithful, transparent, and trustworthy" } },
     { id: 'deeper/218-philippians-2', reason: { zh: '相关一课 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Related lesson · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
+  ],
+  'deeper/430-galatians-6': [
+    { id: 'deeper/302-ephesians-1', reason: { zh: '接着读 · 读以弗所书 1 章：在基督里，天上各样属灵的福气', en: "Next · Reading Ephesians 1: every spiritual blessing in Christ" } },
+    { id: 'new/100-encouraging-one-another', reason: { zh: '动手做 · 彼此劝勉：怎样坚固别人', en: "Try it · Encouraging one another: how to strengthen others" } },
+    { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '背景 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Background · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
+    { id: 'seeking/70-reincarnation-and-karma', reason: { zh: '相关问题 · 轮回和因果报应：圣经怎样看？', en: "Related question · Reincarnation and karma: what does the Bible say?" } },
   ],
 };
 
