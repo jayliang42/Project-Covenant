@@ -4484,6 +4484,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/202-the-blood-thread', reason: { zh: '相关一课 · 血的主线：从亚伯的血到“说的比亚伯的血更美”', en: "Related lesson · The blood thread: from Abel's blood to blood that “speaks better than that of Abel”" } },
     { id: 'deeper/371-the-incense-thread', reason: { zh: '相关一课 · 香的主线：从会幕的香坛到“众圣徒的祈祷”', en: "Related lesson · The incense thread: from the altar of incense to “the prayers of the saints”" } },
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
+    { id: 'deeper/410-the-crown-thread', reason: { zh: '接着读 · 冠冕的主线：从“荣耀尊贵为冠冕”到荆棘冠冕和生命的冠冕', en: "Next · The crown thread: from “crowned with glory and honor” to the crown of thorns and the crown of life" } },
   ],
   'deeper/406-1-timothy-6': [
     { id: 'deeper/343-2-timothy-3', reason: { zh: '接着读 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Next · Reading 2 Timothy 3: all Scripture is God-breathed" } },
@@ -4513,6 +4514,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/117-the-names-of-god', reason: { zh: '接着读 · 神的名字：神、耶和华、全能者和阿爸父', en: "Next · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
     { id: 'seeking/32-why-does-god-seem-hidden', reason: { zh: '相关问题 · 如果有神，为什么他好像藏起来了？', en: "Related question · If God exists, why does he seem hidden?" } },
     { id: 'deeper/303-brother-lawrence', reason: { zh: '动手做 · 劳伦斯弟兄：在厨房里操练与神同在', en: "Try it · Brother Lawrence: practising the presence of God in the kitchen" } },
+  ],
+  'deeper/410-the-crown-thread': [
+    { id: 'deeper/322-the-king-thread', reason: { zh: '相关一课 · 君王的主线：从“耶和华必作王”到“万王之王”', en: "Related lesson · The king thread: from “Yahweh will reign” to “King of kings”" } },
+    { id: 'deeper/213-psalm-8', reason: { zh: '读深一点 · 读诗篇 8 篇：人算什么，你竟顾念他？', en: "Going deeper · Reading Psalm 8: what is man, that you think of him?" } },
+    { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
   ],
 };
 
