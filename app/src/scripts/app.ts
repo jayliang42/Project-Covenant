@@ -492,6 +492,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '相关一课 · 耶稣的神迹', en: "Related lesson · The miracles of Jesus" } },
     { id: 'deeper/82-guide-1-john', reason: { zh: '接着读 · 逐卷导读：约翰一书', en: "Next · Book guide: 1 John" } },
     { id: 'new/111-john-part-1', reason: { zh: '动手做 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Try it · John (1): The Word became flesh; come and see (chapters 1–4)" } },
+    { id: 'deeper/364-john-3', reason: { zh: '读深一点 · 读约翰福音 3 章：重生、神爱世人、他必兴旺', en: "Going deeper · Reading John 3: born anew, God so loved the world, he must increase" } },
   ],
   'deeper/27-guide-romans': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: "Going deeper · Justification and sanctification" } },
@@ -3034,7 +3035,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/26-guide-john', reason: { zh: '背景 · 逐卷导读：约翰福音', en: "Background · Book guide: John" } },
     { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
-    { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
+    { id: 'deeper/364-john-3', reason: { zh: '接着读 · 读约翰福音 3 章：重生、神爱世人、他必兴旺', en: "Next · Reading John 3: born anew, God so loved the world, he must increase" } },
   ],
   'deeper/255-robert-morrison': [
     { id: 'deeper/198-liang-fa', reason: { zh: '接着读 · 梁发：刻字工人和第一位华人新教传道人', en: "Next · Liang Fa: the woodblock carver who became the first Chinese Protestant evangelist" } },
@@ -4097,6 +4098,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/363-hebrews-1-2': [
     { id: 'deeper/300-hebrews-4', reason: { zh: '接着读 · 读希伯来书 4 章：进入安息，坦然来到施恩的宝座前', en: "Next · Reading Hebrews 4: entering God's rest, and coming boldly to the throne of grace" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
+  ],
+  'deeper/364-john-3': [
+    { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
+    { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
   ],
 };
 
