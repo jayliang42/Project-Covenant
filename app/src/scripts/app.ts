@@ -2932,7 +2932,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/237-isaiah-55': [
     { id: 'deeper/122-the-water-thread', reason: { zh: '读深一点 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Going deeper · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
-    { id: 'deeper/329-jeremiah-29', reason: { zh: '接着读 · 读耶利米书 29 章：在异乡盖房、栽种，为那城求平安', en: "Next · Reading Jeremiah 29: build, plant, and seek the peace of the city" } },
+    { id: 'deeper/389-isaiah-61', reason: { zh: '接着读 · 读以赛亚书 61 章：主耶和华的灵在我身上，喜乐油代替悲哀', en: "Next · Reading Isaiah 61: the Spirit of the Lord is on me; the oil of joy for mourning" } },
   ],
   'deeper/238-ephesians-6': [
     { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '读深一点 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Going deeper · Angels, the devil, and spiritual warfare: what the Bible says" } },
@@ -4333,6 +4333,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
     { id: 'curious/60-the-man-born-blind', reason: { zh: '背景 · 生来瞎眼的人：从看不见到看见', en: "Background · The man born blind: from blindness to sight" } },
+  ],
+  'deeper/389-isaiah-61': [
+    { id: 'deeper/329-jeremiah-29', reason: { zh: '接着读 · 读耶利米书 29 章：在异乡盖房、栽种，为那城求平安', en: "Next · Reading Jeremiah 29: build, plant, and seek the peace of the city" } },
+    { id: 'curious/147-the-synagogue-at-nazareth', reason: { zh: '相关一课 · 拿撒勒的会堂：“主的灵在我身上”', en: "Related lesson · The synagogue at Nazareth: “The Spirit of the Lord is on me”" } },
+    { id: 'deeper/130-the-anointed-thread', reason: { zh: '读深一点 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Going deeper · The anointed thread: priest, king, prophet, and “Christ”" } },
   ],
 };
 
