@@ -4055,9 +4055,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/42-solomon', reason: { zh: '背景 · 所罗门：智慧的王和他偏离的心', en: "Background · Solomon: the wise king and his wandering heart" } },
   ],
   'deeper/356-the-faithfulness-of-god': [
-    { id: 'deeper/152-the-wrath-of-god', reason: { zh: '接着读 · 神的忿怒：慈爱的神为什么会发怒？', en: "Next · The wrath of God: why would a loving God be angry?" } },
     { id: 'new/96-when-guilt-lingers', reason: { zh: '动手做 · 已经认罪了，心里还是不安的时候', en: "Try it · When guilt lingers after confession" } },
     { id: 'new/47-hope', reason: { zh: '相关一课 · 盼望：灵魂的锚', en: "Related lesson · Hope: an anchor for the soul" } },
+    { id: 'deeper/368-the-justice-of-god', reason: { zh: '接着读 · 神的公义：审判全地的主岂不行公义吗？', en: "Next · The justice of God: shall not the Judge of all the earth do right?" } },
   ],
   'deeper/357-the-seal-thread': [
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '相关一课 · 我信圣灵', en: "Related lesson · I believe in the Holy Spirit" } },
@@ -4133,6 +4133,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/15-the-reformation', reason: { zh: '接着读 · 宗教改革：回到圣经，回到恩典', en: "Next · The Reformation: back to Scripture, back to grace" } },
     { id: 'deeper/246-benedict', reason: { zh: '相关一课 · 本笃和他的会规：祷告、工作、读书和接待', en: "Related lesson · Benedict and his Rule: prayer, work, reading, and hospitality" } },
     { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
+  ],
+  'deeper/368-the-justice-of-god': [
+    { id: 'deeper/152-the-wrath-of-god', reason: { zh: '接着读 · 神的忿怒：慈爱的神为什么会发怒？', en: "Next · The wrath of God: why would a loving God be angry?" } },
+    { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '相关问题 · 为什么恶人亨通，好人受苦？', en: "Related question · Why do the wicked prosper while good people suffer?" } },
+    { id: 'new/87-treated-unfairly', reason: { zh: '动手做 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Try it · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
   ],
 };
 
