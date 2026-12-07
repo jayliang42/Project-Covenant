@@ -2783,7 +2783,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
-    { id: 'deeper/359-romans-10', reason: { zh: '接着读 · 读罗马书 10 章：口里认耶稣为主，心里信神叫他复活', en: "Next · Reading Romans 10: confess Jesus as Lord, believe God raised him from the dead" } },
+    { id: 'deeper/422-romans-9', reason: { zh: '接着读 · 读罗马书 9 章：保罗的忧愁和神的怜悯', en: "Next · Reading Romans 9: Paul's sorrow and God's mercy" } },
   ],
   'deeper/216-john-17': [
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
@@ -4578,6 +4578,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/35-stephen-and-philip', reason: { zh: '相关一课 · 司提反和腓利：福音走出耶路撒冷', en: "Related lesson · Stephen and Philip: the gospel moves beyond Jerusalem" } },
     { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
     { id: 'curious/47-isaiah', reason: { zh: '背景 · 以赛亚：圣者的异象和受苦的仆人', en: "Background · Isaiah: a vision of the Holy One and the suffering servant" } },
+  ],
+  'deeper/422-romans-9': [
+    { id: 'deeper/359-romans-10', reason: { zh: '接着读 · 读罗马书 10 章：口里认耶稣为主，心里信神叫他复活', en: "Next · Reading Romans 10: confess Jesus as Lord, believe God raised him from the dead" } },
+    { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
+    { id: 'deeper/259-the-remnant-thread', reason: { zh: '相关一课 · 余民的主线：神总为自己留下一些人', en: "Related lesson · The remnant thread: God always keeps some for himself" } },
   ],
 };
 

@@ -6,7 +6,7 @@ summary:
   zh: "希伯来书 11 章一开始说：“信就是所望之事的实底，是未见之事的确据。”接着一个一个地列出“因着信”的人：亚伯拉罕离开本地，摩西宁可和神的百姓同受苦害，妓女喇合接待探子。有人因信得胜，也有人因信受苦，至死没有得着所应许的。这一章的结尾把目光引向耶稣。本课一段一段地读这一章，看信心在不同的人生里是什么样子。"
   en: "Hebrews 11 opens, “Now faith is assurance of things hoped for, proof of things not seen.” It then lists, one by one, those who acted “by faith”: Abraham left his homeland, Moses chose to share ill treatment with God's people, and Rahab received the spies. Some by faith won victories; others by faith suffered, and died without receiving what was promised. The chapter ends by turning our eyes to Jesus. This lesson reads the chapter section by section and sees what faith looked like in very different lives."
 unit: reading-books
-order: 117
+order: 118
 minutes: 7
 status: published
 review: checked
