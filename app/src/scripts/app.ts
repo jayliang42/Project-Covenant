@@ -3497,7 +3497,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/37-john-the-baptist', reason: { zh: '背景 · 施洗约翰：为耶稣预备道路的人', en: "Background · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'deeper/178-the-yoke-thread', reason: { zh: '读深一点 · 轭的主线：从“折断你们所负的轭”到“我的轭是容易的”', en: "Going deeper · The yoke thread: from “I have broken the bars of your yoke” to “my yoke is easy”" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
-    { id: 'deeper/320-matthew-28', reason: { zh: '接着读 · 读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒', en: "Next · Reading Matthew 28: he is not here, he has risen; go and make disciples of all nations" } },
+    { id: 'deeper/415-matthew-13', reason: { zh: '接着读 · 读马太福音 13 章：撒种的比喻和天国的七个比喻', en: "Next · Reading Matthew 13: the parable of the sower and seven parables of the kingdom" } },
   ],
   'curious/138-sayings-from-the-cross': [
     { id: 'curious/12-why-the-cross', reason: { zh: '接着读 · 耶稣为什么死在十字架上？', en: "Next · Why did Jesus die on a cross?" } },
@@ -4539,6 +4539,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '接着读 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Next · Welcoming newcomers: helping first-time visitors feel at home" } },
     { id: 'deeper/384-forms-of-worship', reason: { zh: '背景 · 崇拜的方式：礼仪传统和比较自由的敬拜', en: "Background · Ways of worship: liturgical traditions and freer forms" } },
     { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
+  ],
+  'deeper/415-matthew-13': [
+    { id: 'deeper/320-matthew-28', reason: { zh: '接着读 · 读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒', en: "Next · Reading Matthew 28: he is not here, he has risen; go and make disciples of all nations" } },
+    { id: 'curious/70-parables-of-the-kingdom', reason: { zh: '相关一课 · 天国的比喻：种子、面酵、宝贝和珠子', en: "Related lesson · Parables of the kingdom: seeds, yeast, treasure, and a pearl" } },
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '背景 · 怎样读耶稣的比喻', en: "Background · How to read Jesus' parables" } },
   ],
 };
 
