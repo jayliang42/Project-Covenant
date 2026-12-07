@@ -6,7 +6,7 @@ summary:
   zh: "为别人祷告的时候，我们常常只求身体健康、工作顺利。保罗在书信里也写下了他为信徒的祷告：求神使他们“知道他的恩召有何等指望”，使基督“住在你们心里”，使他们的爱心“多而又多”，“满心知道神的旨意”。本课读以弗所书、腓立比书和歌罗西书里的几段祷告，学习用这些话为家人、朋友和自己祷告。"
   en: "When we pray for others, we often ask only for health and success at work. In his letters Paul also wrote down his prayers for believers: that they would “know what is the hope of his calling,” that Christ would “dwell in your hearts,” that their love would “abound yet more and more,” and that they would “be filled with the knowledge of his will.” This lesson reads several prayers from Ephesians, Philippians, and Colossians, and shows how to use them to pray for family, friends, and yourself."
 unit: daily
-order: 15
+order: 16
 minutes: 6
 status: published
 review: checked

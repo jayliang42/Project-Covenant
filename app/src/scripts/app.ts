@@ -1096,7 +1096,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/39-giving-thanks': [
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
-    { id: 'new/110-thanks-at-meals', reason: { zh: '接着读 · 吃饭以前的感谢：一天三次想起神的供应', en: "Next · Giving thanks before meals: remembering God's provision three times a day" } },
+    { id: 'new/125-praise', reason: { zh: '接着读 · 赞美：为神是谁而称颂他', en: "Next · Praise: honoring God for who he is" } },
   ],
   'curious/32-cain-noah-babel': [
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '接着读 · 亚伯拉罕：一个家族和一个应许', en: "Next · Abraham: one family and one promise" } },
@@ -3863,6 +3863,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/208-psalm-103', reason: { zh: '相关一课 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Related lesson · Reading Psalm 103: praise Yahweh, my soul" } },
     { id: 'new/110-thanks-at-meals', reason: { zh: '动手做 · 吃饭以前的感谢：一天三次想起神的供应', en: "Try it · Giving thanks before meals: remembering God's provision three times a day" } },
     { id: 'deeper/340-job-38-42', reason: { zh: '接着读 · 读约伯记 38–42 章：耶和华从旋风中回答约伯', en: "Next · Reading Job 38–42: Yahweh answers Job out of the whirlwind" } },
+    { id: 'new/125-praise', reason: { zh: '动手做 · 赞美：为神是谁而称颂他', en: "Try it · Praise: honoring God for who he is" } },
   ],
   'deeper/336-romans-3': [
     { id: 'deeper/266-romans-5', reason: { zh: '接着读 · 读罗马书 5 章：因信称义，就得与神相和', en: "Next · Reading Romans 5: justified by faith, we have peace with God" } },
@@ -4013,6 +4014,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/289-mourning-in-the-bible', reason: { zh: '接着读 · 圣经里的哀哭：撕裂衣服、麻衣和灰尘', en: "Next · Mourning in the Bible: torn clothes, sackcloth, and ashes" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '动手做 · 生病的时候：祷告，也看医生', en: "Try it · When you are ill: pray, and see a doctor" } },
     { id: 'deeper/243-clean-and-unclean', reason: { zh: '相关一课 · 洁净和不洁净：耶稣摸了谁', en: "Related lesson · Clean and unclean: whom Jesus touched" } },
+  ],
+  'new/125-praise': [
+    { id: 'new/110-thanks-at-meals', reason: { zh: '接着读 · 吃饭以前的感谢：一天三次想起神的供应', en: "Next · Giving thanks before meals: remembering God's provision three times a day" } },
+    { id: 'deeper/335-psalm-145', reason: { zh: '读深一点 · 读诗篇 145 篇：我的神我的王啊，我要尊崇你', en: "Going deeper · Reading Psalm 145: I will exalt you, my God, the King" } },
+    { id: 'seeking/37-why-does-god-want-worship', reason: { zh: '相关问题 · 神为什么要人敬拜他？', en: "Related question · Why does God want to be worshipped?" } },
   ],
 };
 

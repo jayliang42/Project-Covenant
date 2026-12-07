@@ -6,7 +6,7 @@ summary:
   zh: "很多基督徒吃饭以前会简短地祷告感谢。这不是一条规定，却是一个很好的习惯：耶稣分饼以前祝谢，保罗在风浪中的船上当着众人祝谢神。本课看圣经怎样讲饭前的感谢，也给出几种简单的做法，包括和不信主的家人、朋友一起吃饭的时候可以怎样做。"
   en: "Many Christians pray a short prayer of thanks before eating. It is no rule, yet it is a good habit: Jesus gave thanks before breaking bread, and Paul gave thanks to God before everyone on a storm-tossed ship. This lesson looks at what Scripture says about giving thanks at meals and offers a few simple ways to do it, including when eating with family or friends who do not share your faith."
 unit: daily
-order: 12
+order: 13
 minutes: 5
 status: published
 review: checked
