@@ -6,7 +6,7 @@ summary:
   zh: "耶稣说他来不是要废掉律法，乃是要成全；保罗说信徒“不在律法以下”，又说律法是圣洁、良善的。那么，基督徒今天还要守摩西的律法吗？要守哪些？本课看新约怎样讲律法，也介绍几个教会传统的不同理解。"
   en: "Jesus said he came to fulfill the law, and that he did not come to destroy it; Paul says believers are no longer under a tutor, yet also that the law is holy and good. So do Christians still keep the law of Moses today, and if so, which parts? This lesson looks at what the New Testament says about the law and introduces how several church traditions understand it."
 unit: doctrine
-order: 14
+order: 15
 minutes: 8
 status: published
 review: checked

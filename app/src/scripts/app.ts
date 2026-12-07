@@ -1796,11 +1796,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '接着读 · 宝座和羔羊：启示录 4–5 章', en: "Next · The throne and the Lamb: Revelation 4–5" } },
   ],
   'deeper/152-the-wrath-of-god': [
-    { id: 'deeper/117-the-names-of-god', reason: { zh: '接着读 · 神的名字：神、耶和华、全能者和阿爸父', en: "Next · The names of God" } },
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '相关问题 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Related question · Hell and judgment: how could a loving God condemn anyone?" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
     { id: 'deeper/347-the-love-of-god', reason: { zh: '相关一课 · 神的爱：“神就是爱”是什么意思', en: "Related lesson · The love of God: what “God is love” means" } },
+    { id: 'deeper/381-the-mercy-of-god', reason: { zh: '接着读 · 神的怜悯：有怜悯有恩典，不轻易发怒', en: "Next · The mercy of God: merciful and gracious, slow to anger" } },
   ],
   'curious/63-isaac-and-rebekah': [
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
@@ -4238,6 +4238,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/362-1-john-3', reason: { zh: '接着读 · 读约翰一书 3 章：我们现在是神的儿女', en: "Next · Reading 1 John 3: now we are children of God" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
     { id: 'deeper/318-raising-new-leaders', reason: { zh: '相关一课 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Related lesson · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
+  ],
+  'deeper/381-the-mercy-of-god': [
+    { id: 'deeper/117-the-names-of-god', reason: { zh: '接着读 · 神的名字：神、耶和华、全能者和阿爸父', en: "Next · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
+    { id: 'curious/143-the-golden-calf', reason: { zh: '相关一课 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Related lesson · The golden calf and Moses' prayer: a merciful and gracious God" } },
+    { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
   ],
 };
 

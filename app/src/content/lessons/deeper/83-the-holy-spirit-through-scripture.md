@@ -6,7 +6,7 @@ summary:
   zh: "旧约里，神的灵运行在水面上，降在士师、君王和先知身上；先知盼望有一天神要把他的灵放在百姓里面。新约里，圣灵在五旬节降下，住在每一个信徒里面。本课沿着圣经的故事看圣灵的工作，也介绍教会怎样在信经里认信圣灵。"
   en: "In the Old Testament, God's Spirit hovered over the waters and came upon judges, kings, and prophets, and the prophets hoped for a day when God would put his Spirit within his people. In the New Testament the Spirit came at Pentecost to live in every believer. This lesson follows the Spirit's work through the biblical story and introduces how the church confesses the Spirit in its creeds."
 unit: doctrine
-order: 10
+order: 11
 minutes: 9
 status: published
 review: checked
