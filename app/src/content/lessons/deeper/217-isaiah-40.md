@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚书 40 章以“你们要安慰，安慰我的百姓”开始，语气从前面的审判转向安慰。这一章有旷野里预备道路的声音，有“草必枯干，花必凋残，惟有我们神的话必永远立定”，有“看哪，你们的神！”，最后是“那等候耶和华的必重新得力”。新约用这一章介绍施洗约翰。本课一段一段地读这一章，看神怎样安慰疲乏的人。"
   en: "Isaiah 40 opens with “Comfort, comfort my people,” and its tone turns from the judgment of earlier chapters to comfort. The chapter holds the voice preparing the way in the wilderness; “The grass withers, the flower fades; but the word of our God stands forever”; “Behold, your God!”; and finally, “those who wait for Yahweh will renew their strength.” The New Testament uses this chapter to introduce John the Baptist. This lesson reads the chapter section by section and sees how God comforts the weary."
 unit: reading-books
-order: 50
+order: 51
 minutes: 7
 status: published
 review: checked
