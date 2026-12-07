@@ -6,7 +6,7 @@ summary:
   zh: "耶稣又到了迦拿。一个大臣的儿子在迦百农病得快要死了，他赶来求耶稣下去医治。耶稣没有跟他去，只说：“回去吧，你的儿子活了！”那人信了耶稣的话就回去，路上仆人来报信，说孩子活了，热退的时间正是耶稣说话的那一刻。这是约翰福音记载的第二件神迹。本课读约翰福音 4:46-54。"
   en: "Jesus came again to Cana. An official's son lay dying in Capernaum, and the man hurried to ask Jesus to come and heal him. Jesus did not go with him; he said only, “Go your way. Your son lives.” The man believed Jesus' word and went home. On the way his servants met him with news that the boy was alive, and the fever had left at the very hour Jesus spoke. This was the second sign recorded in John's Gospel. This lesson reads John 4:46-54."
 unit: jesus
-order: 14
+order: 15
 minutes: 5
 status: published
 review: checked

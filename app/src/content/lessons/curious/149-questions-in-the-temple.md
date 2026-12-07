@@ -6,7 +6,7 @@ summary:
   zh: "耶稣受难前的那几天，在耶路撒冷的圣殿里，几群人轮流来问他问题：法利赛人和希律党的人问该不该纳税给凯撒；撒都该人用七兄弟娶一个妇人的故事来问复活；一个文士问哪一条诫命第一要紧。本课读马可福音 12 章的这几段对话，看耶稣怎样回答，也看这些回答对我们有什么意义。"
   en: "In the days before his death, in the temple at Jerusalem, several groups came one after another to question Jesus: Pharisees and Herodians asked whether to pay taxes to Caesar; Sadducees asked about the resurrection with a story of seven brothers and one wife; a scribe asked which commandment is the greatest. This lesson reads these conversations in Mark 12, looking at how Jesus answered and what his answers mean for us."
 unit: jesus
-order: 49
+order: 50
 minutes: 7
 status: published
 review: checked

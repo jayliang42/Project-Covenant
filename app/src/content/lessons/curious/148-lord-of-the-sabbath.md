@@ -6,7 +6,7 @@ summary:
   zh: "福音书里，耶稣常常因为安息日和人起争论：门徒在安息日掐麦穗；耶稣在会堂里医好一个枯干了一只手的人；又医好一个病了十八年、腰直不起来的女人。耶稣说：“安息日是为人设立的，人不是为安息日设立的。”本课读这几段故事，看安息日原来的意思，以及耶稣怎样说自己是“安息日的主”。"
   en: "In the Gospels Jesus often clashed with people over the Sabbath: his disciples plucked grain on the Sabbath; he healed a man with a withered hand in the synagogue; and he healed a woman who had been bent over for eighteen years. Jesus said, “The Sabbath was made for man, not man for the Sabbath.” This lesson reads these stories to see what the Sabbath was meant to be and how Jesus called himself “lord even of the Sabbath.”"
 unit: jesus
-order: 17
+order: 18
 minutes: 6
 status: published
 review: checked
