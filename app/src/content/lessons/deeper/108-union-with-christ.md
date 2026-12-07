@@ -6,7 +6,7 @@ summary:
   zh: "保罗书信里一再出现“在基督里”这个说法。耶稣说“我是葡萄树，你们是枝子”。信徒和基督的这种联合，是新约讲救恩的一个重要角度：称义、成圣、得儿子的名分，都和“在基督里”连在一起。本课看圣经怎样讲这种联合，也介绍加尔文、东正教的“成神”（theosis）等不同传统的理解。"
   en: "The phrase “in Christ” recurs throughout Paul's letters, and Jesus said, “I am the vine. You are the branches.” This union between believers and Christ is an important way the New Testament speaks of salvation: justification, sanctification, and adoption are all bound up with being “in Christ.” This lesson looks at how Scripture describes this union and introduces how different traditions, such as Calvin and Orthodox teaching on theosis, have understood it."
 unit: doctrine
-order: 10
+order: 11
 minutes: 8
 status: published
 review: checked

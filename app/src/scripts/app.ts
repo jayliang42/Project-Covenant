@@ -3978,9 +3978,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/36-the-twelve', reason: { zh: '相关一课 · 十二使徒：耶稣选了什么样的人', en: "Related lesson · The twelve apostles: the kind of people Jesus chose" } },
   ],
   'deeper/347-the-love-of-god': [
-    { id: 'deeper/152-the-wrath-of-god', reason: { zh: '接着读 · 神的忿怒：慈爱的神为什么会发怒？', en: "Next · The wrath of God: why would a loving God be angry?" } },
     { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：不肯放手的爱', en: "Related lesson · Hosea: a love that will not let go" } },
     { id: 'new/60-love', reason: { zh: '动手做 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Try it · Love is patient: reading 1 Corinthians 13" } },
+    { id: 'deeper/356-the-faithfulness-of-god', reason: { zh: '接着读 · 神的信实：他应许的，一句也没有落空', en: "Next · The faithfulness of God: not one of his promises has failed" } },
   ],
   'new/122-ephesians-part-1': [
     { id: 'new/123-ephesians-part-2', reason: { zh: '接着读 · 以弗所书（二）：行事为人与蒙召的恩相称（4–6 章）', en: "Next · Ephesians (2): Walk worthily of your calling (chapters 4–6)" } },
@@ -4046,6 +4046,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/355-1-kings-8': [
     { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
     { id: 'curious/42-solomon', reason: { zh: '背景 · 所罗门：智慧的王和他偏离的心', en: "Background · Solomon: the wise king and his wandering heart" } },
+  ],
+  'deeper/356-the-faithfulness-of-god': [
+    { id: 'deeper/152-the-wrath-of-god', reason: { zh: '接着读 · 神的忿怒：慈爱的神为什么会发怒？', en: "Next · The wrath of God: why would a loving God be angry?" } },
+    { id: 'new/96-when-guilt-lingers', reason: { zh: '动手做 · 已经认罪了，心里还是不安的时候', en: "Try it · When guilt lingers after confession" } },
+    { id: 'new/47-hope', reason: { zh: '相关一课 · 盼望：灵魂的锚', en: "Related lesson · Hope: an anchor for the soul" } },
   ],
 };
 
