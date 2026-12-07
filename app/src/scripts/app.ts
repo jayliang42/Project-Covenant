@@ -4275,9 +4275,21 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/138-2-timothy', reason: { zh: '接着读 · 提摩太后书：在恩典上刚强，美好的仗已经打过（1–4 章）', en: "Next · 2 Timothy: be strong in grace; the good fight fought (chapters 1–4)" } },
   ],
   'new/138-2-timothy': [
-    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
     { id: 'deeper/343-2-timothy-3', reason: { zh: '读深一点 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Going deeper · Reading 2 Timothy 3: all Scripture is God-breathed" } },
     { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
+    { id: 'new/139-hebrews-part-1', reason: { zh: '接着读 · 希伯来书（一）：神借着他儿子说话，坦然来到施恩的宝座前（1–6 章）', en: "Next · Hebrews (1): God has spoken by his Son; come boldly to the throne of grace (chapters 1–6)" } },
+  ],
+  'new/139-hebrews-part-1': [
+    { id: 'new/140-hebrews-part-2', reason: { zh: '接着读 · 希伯来书（二）：更美的大祭司，一次永远的献祭（7–10 章）', en: "Next · Hebrews (2): A better high priest; a once-for-all sacrifice (chapters 7–10)" } },
+    { id: 'deeper/300-hebrews-4', reason: { zh: '读深一点 · 读希伯来书 4 章：进入安息，坦然来到施恩的宝座前', en: "Going deeper · Reading Hebrews 4: entering God's rest, and coming boldly to the throne of grace" } },
+  ],
+  'new/140-hebrews-part-2': [
+    { id: 'new/141-hebrews-part-3', reason: { zh: '接着读 · 希伯来书（三）：信心的云彩，奔那摆在前头的路程（11–13 章）', en: "Next · Hebrews (3): A cloud of witnesses; running the race set before us (chapters 11–13)" } },
+    { id: 'deeper/186-melchizedek', reason: { zh: '读深一点 · 麦基洗德：从创世记到希伯来书的王和祭司', en: "Going deeper · Melchizedek: the king and priest from Genesis to Hebrews" } },
+  ],
+  'new/141-hebrews-part-3': [
+    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
+    { id: 'deeper/220-hebrews-11', reason: { zh: '读深一点 · 读希伯来书 11 章：信就是所望之事的实底', en: "Going deeper · Reading Hebrews 11: faith is assurance of things hoped for" } },
   ],
 };
 

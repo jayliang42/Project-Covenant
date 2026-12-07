@@ -1,0 +1,68 @@
+---
+title:
+  zh: "希伯来书（三）：信心的云彩，奔那摆在前头的路程（11–13 章）"
+  en: "Hebrews (3): A cloud of witnesses; running the race set before us (chapters 11–13)"
+summary:
+  zh: "希伯来书 11–13 章先说：“信就是所望之事的实底，是未见之事的确据”，接着列出一长串信心的见证人；然后劝读者：“我们既有这许多的见证人，如同云彩围着我们，就当……存心忍耐，奔那摆在我们前头的路程，仰望……耶稣。”第 12 章讲神的管教，第 13 章讲日常生活：接待客旅、不贪爱钱财，因为“耶稣基督昨日、今日、一直到永远，是一样的”。本课带你读这三章，读完整封希伯来书。"
+  en: "Hebrews 11–13 begins, “Now faith is assurance of things hoped for, proof of things not seen,” and then lists a long line of witnesses of faith. It urges readers, “seeing we are surrounded by so great a cloud of witnesses,” to “run with perseverance the race that is set before us, looking to Jesus.” Chapter 12 speaks of God's discipline, and chapter 13 of daily life: show hospitality, be free from the love of money, for “Jesus Christ is the same yesterday, today, and forever.” This lesson guides you through these three chapters and completes the letter."
+unit: letter
+order: 22
+minutes: 9
+status: published
+review: checked
+art: anchor-hope
+scripture:
+  - ref: 希伯来书 12:1-2
+    refEn: Hebrews 12:1-2
+    text:
+      zh: "我们既有这许多的见证人，如同云彩围着我们，就当放下各样的重担，脱去容易缠累我们的罪，存心忍耐，奔那摆在我们前头的路程，仰望为我们信心创始成终的耶稣（或译：仰望那将真道创始成终的耶稣）。他因那摆在前面的喜乐，就轻看羞辱，忍受了十字架的苦难，便坐在神宝座的右边。"
+      en: "Therefore let’s also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let’s run with perseverance the race that is set before us, looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God."
+  - ref: 希伯来书 13:8
+    refEn: Hebrews 13:8
+    text:
+      zh: "耶稣基督昨日、今日、一直到永远，是一样的。"
+      en: "Jesus Christ is the same yesterday, today, and forever."
+reflect:
+  - { zh: "希伯来书 11 章里，哪一位信心的见证人最让你得着鼓励？为什么？", en: "Which witness of faith in Hebrews 11 encourages you most? Why?" }
+  - { zh: "有什么“重担”或“容易缠累的罪”，你需要放下，好继续往前跑？", en: "What “weight” or “sin which so easily entangles” do you need to lay aside so you can keep running?" }
+check:
+  - q: { zh: "希伯来书 11:1 怎样形容信心？", en: "How does Hebrews 11:1 describe faith?" }
+    options:
+      - { zh: "所望之事的实底，未见之事的确据", en: "Assurance of things hoped for, proof of things not seen" }
+      - { zh: "看见了才相信", en: "Believing only after seeing" }
+      - { zh: "一种好心情", en: "A good mood" }
+    answer: 0
+    explain: { zh: "见希伯来书 11:1。", en: "See Hebrews 11:1." }
+  - q: { zh: "希伯来书 13:5 引用神的应许说什么？", en: "What promise of God does Hebrews 13:5 quote?" }
+    options:
+      - { zh: "我总不撇下你，也不丢弃你", en: "I will in no way leave you, neither will I in any way forsake you" }
+      - { zh: "你必大大富足", en: "You will become rich" }
+      - { zh: "你必永远不受苦", en: "You will never suffer" }
+    answer: 0
+    explain: { zh: "见希伯来书 13:5。", en: "See Hebrews 13:5." }
+---
+
+## 信就是所望之事的实底 | Faith is assurance
+
+“信就是所望之事的实底，是未见之事的确据。”（来 11:1）。“人非有信，就不能得神的喜悦；因为到神面前来的人必须信有神，且信他赏赐那寻求他的人。”（来 11:6）。接着是一长串名字：亚伯、以诺、挪亚、亚伯拉罕、撒拉、以撒、雅各、约瑟、摩西、喇合，还有许多没有留下名字的人。他们“都是存着信心死的，并没有得着所应许的”，却从远处望见，承认自己在世上是客旅（来 11:13）。“读希伯来书 11 章：信就是所望之事的实底”一课细读了这一章。<br>
+“Now faith is assurance of things hoped for, proof of things not seen” (Hebrews 11:1). “Without faith it is impossible to be well pleasing to him, for he who comes to God must believe that he exists, and that he is a rewarder of those who seek him” (Hebrews 11:6). Then comes a long list of names: Abel, Enoch, Noah, Abraham, Sarah, Isaac, Jacob, Joseph, Moses, Rahab, and many who remain unnamed. They all died in faith without receiving what was promised, yet they saw it from afar and confessed that they were strangers and pilgrims on the earth (Hebrews 11:13). The lesson on Hebrews 11 reads this chapter closely.
+
+## 仰望耶稣 | Looking to Jesus
+
+“我们既有这许多的见证人，如同云彩围着我们，就当放下各样的重担，脱去容易缠累我们的罪，存心忍耐，奔那摆在我们前头的路程”，并且仰望耶稣，“他因那摆在前面的喜乐，就轻看羞辱，忍受了十字架的苦难”（来 12:1-2）。信心的旅程像一场长跑，要靠忍耐，也要定睛在耶稣身上。“读希伯来书 12 章：存心忍耐，仰望耶稣”一课细读了这一章。<br>
+“Therefore let’s also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let’s run with perseverance the race that is set before us, looking to Jesus,” who “for the joy that was set before him endured the cross, despising its shame” (Hebrews 12:1-2). The journey of faith is like a long-distance race; it takes perseverance and eyes fixed on Jesus. The lesson on Hebrews 12 reads this chapter closely.
+
+## 主所爱的，他必管教 | The Lord disciplines those he loves
+
+作者提醒读者，苦难中也有神的管教：“因为主所爱的，他必管教”（来 12:6）。“凡管教的事，当时不觉得快乐，反觉得愁苦；后来却为那经练过的人结出平安的果子，就是义。”（来 12:11）。所以要“把下垂的手、发酸的腿挺起来”（来 12:12）。管教是父亲的爱，不是报复。如果你正在难处中，也可以读“遇到不好的事，是不是神在惩罚我？”这一课。<br>
+The author reminds readers that God's discipline is present even in suffering: “for whom the Lord loves, he disciplines” (Hebrews 12:6). All discipline seems painful at the time, “yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it” (Hebrews 12:11). So, “lift up the hands that hang down and the feeble knees” (Hebrews 12:12). Discipline is a father's love; it is not revenge. If you are going through hardship, you may also read the lesson on whether hardship is God's punishment.
+
+## 日常的生活 | Daily life
+
+第 13 章给了许多具体的劝勉：“不可忘记用爱心接待客旅；因为曾有接待客旅的，不知不觉就接待了天使。”（来 13:2）。“你们存心不可贪爱钱财，要以自己所有的为足”，因为主曾说：“我总不撇下你，也不丢弃你。”（来 13:5）。理由是：“耶稣基督昨日、今日、一直到永远，是一样的。”（来 13:8）。“我们在这里本没有常存的城，乃是寻求那将来的城。”（来 13:14）。“接待：打开家门和饭桌”和“知足：不再和别人比”两课讲了这些。<br>
+Chapter 13 gives many concrete exhortations: “Don’t forget to show hospitality to strangers, for in doing so, some have entertained angels without knowing it” (Hebrews 13:2). “Be free from the love of money, content with such things as you have,” for God has said he will never leave or forsake us (Hebrews 13:5). The reason: “Jesus Christ is the same yesterday, today, and forever” (Hebrews 13:8). “For we don’t have here an enduring city, but we seek that which is to come” (Hebrews 13:14). The lessons on hospitality and on contentment discuss these things.
+
+## 群羊的大牧人 | The great shepherd of the sheep
+
+信的结尾是一段祝福：“但愿赐平安的神，就是那凭永约之血、使群羊的大牧人─我主耶稣从死里复活的神，在各样善事上成全你们，叫你们遵行他的旨意”（来 13:20-21）。读完希伯来书以后，“约翰福音（一）：道成了肉身，你们来看（1–4 章）”一课带你接着读福音书。<br>
+The letter closes with a blessing: “Now may the God of peace, who brought again from the dead the great shepherd of the sheep with the blood of an eternal covenant, our Lord Jesus, make you complete in every good work to do his will” (Hebrews 13:20-21). After finishing Hebrews, the lesson John (1) guides you on into the Gospels.
