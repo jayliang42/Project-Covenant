@@ -658,6 +658,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/09-reading-the-letters', reason: { zh: '相关一课 · 怎样读新约书信', en: "Related lesson · How to read the New Testament letters" } },
     { id: 'deeper/70-guide-philippians', reason: { zh: '相关一课 · 逐卷导读：腓立比书', en: "Related lesson · Book guide: Philippians" } },
     { id: 'deeper/85-guide-colossians-philemon', reason: { zh: '相关一课 · 逐卷导读：歌罗西书和腓利门书', en: "Related lesson · Book guide: Colossians and Philemon" } },
+    { id: 'new/122-ephesians-part-1', reason: { zh: '相关一课 · 以弗所书（一）：在基督里的福气，本乎恩也因着信（1–3 章）', en: "Related lesson · Ephesians (1): Blessings in Christ, saved by grace through faith (chapters 1–3)" } },
   ],
   'deeper/53-guide-james': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: "Going deeper · Justification and sanctification" } },
@@ -3766,8 +3767,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/116-philippians-part-2': [
     { id: 'deeper/269-philippians-4', reason: { zh: '读深一点 · 读腓立比书 4 章：靠主常常喜乐，一无挂虑', en: "Going deeper · Reading Philippians 4: rejoice in the Lord always, be anxious for nothing" } },
     { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
-    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
     { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
+    { id: 'new/122-ephesians-part-1', reason: { zh: '接着读 · 以弗所书（一）：在基督里的福气，本乎恩也因着信（1–3 章）', en: "Next · Ephesians (1): Blessings in Christ, saved by grace through faith (chapters 1–3)" } },
   ],
   'seeking/67-why-not-heal-everyone': [
     { id: 'new/72-when-you-are-ill', reason: { zh: '动手做 · 生病的时候：祷告，也看医生', en: "Try it · When you are ill: pray, and see a doctor" } },
@@ -3969,6 +3970,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/152-the-wrath-of-god', reason: { zh: '接着读 · 神的忿怒：慈爱的神为什么会发怒？', en: "Next · The wrath of God: why would a loving God be angry?" } },
     { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：不肯放手的爱', en: "Related lesson · Hosea: a love that will not let go" } },
     { id: 'new/60-love', reason: { zh: '动手做 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Try it · Love is patient: reading 1 Corinthians 13" } },
+  ],
+  'new/122-ephesians-part-1': [
+    { id: 'new/123-ephesians-part-2', reason: { zh: '接着读 · 以弗所书（二）：行事为人与蒙召的恩相称（4–6 章）', en: "Next · Ephesians (2): Walk worthily of your calling (chapters 4–6)" } },
+    { id: 'deeper/52-guide-ephesians', reason: { zh: '读深一点 · 逐卷导读：以弗所书', en: "Going deeper · Book guide: Ephesians" } },
+    { id: 'deeper/219-ephesians-2', reason: { zh: '读深一点 · 读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙', en: "Going deeper · Reading Ephesians 2: saved by grace through faith; the dividing wall broken down" } },
+  ],
+  'new/123-ephesians-part-2': [
+    { id: 'deeper/331-ephesians-4', reason: { zh: '读深一点 · 读以弗所书 4 章：竭力保守合一，脱去旧人，穿上新人', en: "Going deeper · Reading Ephesians 4: keep the unity, put off the old self, put on the new" } },
+    { id: 'deeper/238-ephesians-6', reason: { zh: '读深一点 · 读以弗所书 6 章：穿戴神所赐的全副军装', en: "Going deeper · Reading Ephesians 6: put on the whole armor of God" } },
+    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
   ],
 };
 
