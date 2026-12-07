@@ -6,7 +6,7 @@ summary:
   zh: "很多人想象天堂是坐在云上弹琴，觉得永远这样会很无聊。圣经讲的盼望要丰富得多：死后与基督同在；将来有新天新地，神要与人同住，擦去一切眼泪；人要建造、栽种、事奉神、见他的面。本课看圣经怎样描写永远的家，也承认还有许多事是我们现在看不清的。"
   en: "Many people picture heaven as sitting on clouds playing harps, and think forever would be boring. The hope Scripture describes is much richer: after death, being with Christ; in the end, a new heaven and a new earth where God dwells with people and wipes away every tear; where people build, plant, serve God, and see his face. This lesson looks at how Scripture describes our eternal home, and admits that much is not yet clear to us."
 unit: big-questions
-order: 18
+order: 19
 minutes: 7
 status: published
 review: checked

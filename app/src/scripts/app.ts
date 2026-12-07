@@ -3899,7 +3899,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/70-reincarnation-and-karma': [
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
-    { id: 'seeking/74-is-god-punishing-me', reason: { zh: '接着读 · 遇到不好的事，是不是神在惩罚我？', en: "Next · When bad things happen, is God punishing me?" } },
+    { id: 'seeking/80-buddhism-and-suffering', reason: { zh: '接着读 · 佛教和基督教怎样看人生的苦？', en: "Next · How do Buddhism and Christianity see the suffering of life?" } },
   ],
   'deeper/337-martin-luther': [
     { id: 'deeper/336-romans-3', reason: { zh: '相关一课 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Related lesson · Reading Romans 3: all have sinned, and are justified freely" } },
@@ -4742,6 +4742,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/58-honouring-parents', reason: { zh: '相关一课 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Related lesson · Honouring parents: respecting and caring for them as an adult" } },
     { id: 'deeper/420-conscience', reason: { zh: '读深一点 · 良心：心里的是非之心，可以信靠到什么程度？', en: "Going deeper · Conscience: the inner sense of right and wrong, and how far to trust it" } },
     { id: 'deeper/112-christianity-in-china-before-1807', reason: { zh: '背景 · 福音最早来到中国：从唐朝景教到利玛窦（635–1807）', en: "Background · The gospel's earliest arrivals in China: from the Tang dynasty to Matteo Ricci (635–1807)" } },
+  ],
+  'seeking/80-buddhism-and-suffering': [
+    { id: 'seeking/74-is-god-punishing-me', reason: { zh: '接着读 · 遇到不好的事，是不是神在惩罚我？', en: "Next · When bad things happen, is God punishing me?" } },
+    { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
+    { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
   ],
 };
 

@@ -6,7 +6,7 @@ summary:
   zh: "如果神早就知道我明天会做什么，那我明天还能选别的吗？这是一个很古老的问题。圣经一方面说神“从起初指明末后的事”，一方面又要人“拣选生命”，为自己的选择负责。本课先看圣经怎样把这两件事放在一起，再介绍历史上几种主要的回答：奥古斯丁、波爱修、奥卡姆、莫利纳和开放神论，以及它们各自受到的批评。"
   en: "If God already knows what I will do tomorrow, can I still choose otherwise? This is an ancient question. Scripture says that God declares “the end from the beginning,” and also calls people to “choose life” and holds them responsible for their choices. This lesson first looks at how Scripture holds these together, then introduces several major answers from history: Augustine, Boethius, Ockham, Molina, and open theism, along with the criticisms each has faced."
 unit: big-questions
-order: 20
+order: 21
 minutes: 7
 status: published
 review: checked
