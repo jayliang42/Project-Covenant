@@ -2031,8 +2031,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/97-guide-numbers', reason: { zh: '读深一点 · 逐卷导读：民数记', en: "Going deeper · Book guide: Numbers" } },
     { id: 'deeper/150-the-wilderness-thread', reason: { zh: '读深一点 · 旷野主线：试验、供应和相遇的地方', en: "Going deeper · The wilderness thread: a place of testing, provision, and meeting" } },
     { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
-    { id: 'curious/82-balaam', reason: { zh: '接着读 · 巴兰和他的驴：想咒诅，却说出了祝福', en: "Next · Balaam and his donkey: hired to curse, he spoke blessing" } },
     { id: 'deeper/354-the-wilderness-thread', reason: { zh: '读深一点 · 旷野的主线：从夏甲的水泉到“在旷野预备耶和华的路”', en: "Going deeper · The wilderness thread: from Hagar's spring to “Prepare the way of Yahweh in the wilderness”" } },
+    { id: 'curious/171-korah', reason: { zh: '接着读 · 可拉的背叛，和后来写诗的可拉后裔', en: "Next · Korah's rebellion, and the sons of Korah who later wrote psalms" } },
   ],
   'curious/75-joel': [
     { id: 'curious/46-jeremiah', reason: { zh: '接着读 · 耶利米：流泪的先知和新约的应许', en: "Next · Jeremiah: the weeping prophet and the promise of a new covenant" } },
@@ -4711,6 +4711,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/93-caleb', reason: { zh: '接着读 · 迦勒：八十五岁还说“求你将这山地给我”', en: "Next · Caleb: at eighty-five, still saying “give me this hill country”" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：不肯放手的爱', en: "Related lesson · Hosea: a love that will not let go" } },
+  ],
+  'curious/171-korah': [
+    { id: 'curious/82-balaam', reason: { zh: '接着读 · 巴兰和他的驴：想咒诅，却说出了祝福', en: "Next · Balaam and his donkey: hired to curse, he spoke blessing" } },
+    { id: 'deeper/281-psalm-84', reason: { zh: '读深一点 · 读诗篇 84 篇：你的居所何等可爱', en: "Going deeper · Reading Psalm 84: how lovely are your dwellings" } },
+    { id: 'deeper/210-psalms-42-43', reason: { zh: '读深一点 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Going deeper · Reading Psalms 42–43: why are you in despair, my soul?" } },
   ],
 };
 
