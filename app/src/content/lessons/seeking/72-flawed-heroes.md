@@ -6,7 +6,7 @@ summary:
   zh: "挪亚喝醉了，亚伯拉罕说谎，雅各骗了父亲，摩西杀过人，大卫犯了奸淫，彼得三次不认主。很多人读圣经会奇怪：这些人怎么会是信心的榜样？圣经为什么把他们的丑事都写出来？本课看圣经记载这些缺点的原因：它记下的事不等于它赞成的事；故事的主角是神；神使用软弱有罪的人，这对我们是好消息。"
   en: "Noah got drunk, Abraham lied, Jacob deceived his father, Moses killed a man, David committed adultery, and Peter denied Jesus three times. Many readers wonder: how can these people be examples of faith? Why does the Bible record their failures? This lesson looks at why Scripture records these flaws: what it records it does not necessarily approve; the main character of the story is God; and God uses weak and sinful people, which is good news for us."
 unit: hard-questions
-order: 24
+order: 25
 minutes: 6
 status: published
 review: checked

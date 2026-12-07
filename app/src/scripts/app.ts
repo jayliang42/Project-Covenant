@@ -652,6 +652,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/24-is-christianity-western': [
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '读深一点 · 圣经怎样来到中文世界', en: "Going deeper · How the Bible came to the Chinese world" } },
     { id: 'deeper/39-the-twentieth-century-church', reason: { zh: '背景 · 20 世纪基督徒分布的变化', en: "Background · How the Christian map changed in the twentieth century" } },
+    { id: 'seeking/79-confucius-and-jesus', reason: { zh: '接着读 · 孔子和耶稣：儒家传统和福音有什么相通、有什么不同？', en: "Next · Confucius and Jesus: where do the Confucian tradition and the gospel meet, and where do they differ?" } },
   ],
   'deeper/50-guide-job': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难', en: "Related question · Why is there suffering?" } },
@@ -4735,6 +4736,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/116-lystra', reason: { zh: '背景 · 路司得：被当作神，又被石头打', en: "Background · Lystra: hailed as gods, then stoned" } },
     { id: 'new/18-work-and-study', reason: { zh: '动手做 · 工作和学业也是事奉', en: "Try it · Work and study are service too" } },
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
+  ],
+  'seeking/79-confucius-and-jesus': [
+    { id: 'seeking/26-why-so-many-denominations', reason: { zh: '接着读 · 基督教为什么有那么多宗派？', en: "Next · Why are there so many Christian denominations?" } },
+    { id: 'new/58-honouring-parents', reason: { zh: '相关一课 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Related lesson · Honouring parents: respecting and caring for them as an adult" } },
+    { id: 'deeper/420-conscience', reason: { zh: '读深一点 · 良心：心里的是非之心，可以信靠到什么程度？', en: "Going deeper · Conscience: the inner sense of right and wrong, and how far to trust it" } },
+    { id: 'deeper/112-christianity-in-china-before-1807', reason: { zh: '背景 · 福音最早来到中国：从唐朝景教到利玛窦（635–1807）', en: "Background · The gospel's earliest arrivals in China: from the Tang dynasty to Matteo Ricci (635–1807)" } },
   ],
 };
 

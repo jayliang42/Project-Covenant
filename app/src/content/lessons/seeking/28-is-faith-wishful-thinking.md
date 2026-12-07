@@ -6,7 +6,7 @@ summary:
   zh: "有人说，人信神是因为害怕、孤单，需要一个依靠。弗洛伊德在 1927 年的《一个幻觉的未来》里就这样主张。本课认真看这个说法有道理的地方，也介绍几种回应：一个信念从哪里来，和它是不是真的，是两个问题；圣经里的信仰也常常带来不安和代价；而不信的一方同样可能有自己的愿望。"
   en: "Some say people believe in God because they are afraid or lonely and need something to lean on. Freud argued this in The Future of an Illusion (1927). This lesson takes the point seriously and introduces several responses: where a belief comes from and whether it is true are two separate questions; faith in the Bible often brings unease and cost; and unbelief can have its own wishes too."
 unit: hard-questions
-order: 18
+order: 19
 minutes: 8
 status: published
 review: checked
