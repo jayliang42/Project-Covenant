@@ -2646,7 +2646,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/199-dora-yu': [
     { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '相关一课 · 石美玉和康成：九江的两位女医生', en: "Related lesson · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
-    { id: 'deeper/290-cable-and-the-french-sisters', reason: { zh: '接着读 · 盖群英和冯氏姐妹：赶着马车带圣经穿越戈壁的三位女宣教士', en: "Next · Mildred Cable and the French sisters: three women who carried the Bible across the Gobi" } },
+    { id: 'deeper/400-cheng-jingyi', reason: { zh: '接着读 · 诚静怡：在爱丁堡发言的中国牧师和教会合一的盼望', en: "Next · Cheng Jingyi: the Chinese pastor who spoke at Edinburgh and his hope for church unity" } },
   ],
   'deeper/200-the-harvest-thread': [
     { id: 'deeper/124-the-farming-year', reason: { zh: '背景 · 农夫的一年：圣经里的耕种和收割', en: "Background · The farmer's year: sowing and harvest in the Bible" } },
@@ -4436,6 +4436,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/257-ezekiel-37', reason: { zh: '接着读 · 读以西结书 37 章：这些骸骨能复活吗？', en: "Next · Reading Ezekiel 37: can these bones live?" } },
     { id: 'deeper/287-the-heart-thread', reason: { zh: '读深一点 · 心的主线：从“石心”到“写在心上”', en: "Going deeper · The heart thread: from “the stony heart” to “written in their heart”" } },
     { id: 'deeper/364-john-3', reason: { zh: '相关一课 · 读约翰福音 3 章：重生、神爱世人、他必兴旺', en: "Related lesson · Reading John 3: born anew, God so loved the world, he must increase" } },
+  ],
+  'deeper/400-cheng-jingyi': [
+    { id: 'deeper/290-cable-and-the-french-sisters', reason: { zh: '接着读 · 盖群英和冯氏姐妹：赶着马车带圣经穿越戈壁的三位女宣教士', en: "Next · Mildred Cable and the French sisters: three women who carried the Bible across the Gobi" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+    { id: 'deeper/39-the-twentieth-century-church', reason: { zh: '相关一课 · 20 世纪的教会：五旬节运动、合一运动和南方的增长', en: "Related lesson · The church in the twentieth century: Pentecostalism, ecumenism, and growth in the South" } },
   ],
 };
 
