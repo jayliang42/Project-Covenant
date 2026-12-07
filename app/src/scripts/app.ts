@@ -505,6 +505,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/29-scripture-inspiration-and-canon': [
     { id: 'seeking/05-manuscripts', reason: { zh: '想查证 · 抄本和文本', en: "Checking the evidence · Manuscripts and the text" } },
     { id: 'seeking/20-the-bible-and-other-ancient-books', reason: { zh: '相关一课 · 圣经和别的古书', en: "Related lesson · The Bible and other ancient books" } },
+    { id: 'deeper/343-2-timothy-3', reason: { zh: '相关一课 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Related lesson · Reading 2 Timothy 3: all Scripture is God-breathed" } },
   ],
   'deeper/30-the-return-of-christ': [
     { id: 'deeper/10-reading-revelation', reason: { zh: '接着读 · 怎样读启示录', en: "Next · Reading Revelation" } },
@@ -918,6 +919,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/42-church-government', reason: { zh: '读深一点 · 教会怎样治理', en: "Going deeper · How churches are governed" } },
     { id: 'deeper/41-women-in-ministry', reason: { zh: '相关一课 · 女性在教会中的服事', en: "Related lesson · Women in church ministry" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '相关一课 · 圣经的默示、权威和正典', en: "Related lesson · Inspiration, authority, and canon" } },
+    { id: 'deeper/343-2-timothy-3', reason: { zh: '读深一点 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Going deeper · Reading 2 Timothy 3: all Scripture is God-breathed" } },
   ],
   'deeper/85-guide-colossians-philemon': [
     { id: 'deeper/52-guide-ephesians', reason: { zh: '相关一课 · 逐卷导读：以弗所书', en: "Related lesson · Book guide: Ephesians" } },
@@ -3156,7 +3158,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
     { id: 'deeper/90-guide-thessalonians', reason: { zh: '背景 · 逐卷导读：帖撒罗尼迦前后书', en: "Background · Book guide: 1 and 2 Thessalonians" } },
-    { id: 'deeper/300-hebrews-4', reason: { zh: '接着读 · 读希伯来书 4 章：进入安息，坦然来到施恩的宝座前', en: "Next · Reading Hebrews 4: entering God's rest, and coming boldly to the throne of grace" } },
+    { id: 'deeper/343-2-timothy-3', reason: { zh: '接着读 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Next · Reading 2 Timothy 3: all Scripture is God-breathed" } },
   ],
   'deeper/271-eric-liddell': [
     { id: 'deeper/39-the-twentieth-century-church', reason: { zh: '接着读 · 20 世纪的教会：五旬节运动、合一运动和南方的增长', en: "Next · The church in the twentieth century: Pentecostalism, ecumenism, and growth in the South" } },
@@ -3924,6 +3926,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/51-elisha-and-naaman', reason: { zh: '接着读 · 以利沙和乃缦：在约旦河里沐浴七回', en: "Next · Elisha and Naaman: washing seven times in the Jordan" } },
     { id: 'curious/90-naboth', reason: { zh: '相关一课 · 拿伯的葡萄园：贪心、假见证和神的公义', en: "Related lesson · Naboth's vineyard: greed, false witness, and God's justice" } },
     { id: 'new/118-receiving-criticism', reason: { zh: '动手做 · 被批评的时候：受教的心，也不被话压垮', en: "Try it · When you are criticized: a teachable heart that is not crushed" } },
+  ],
+  'deeper/343-2-timothy-3': [
+    { id: 'deeper/300-hebrews-4', reason: { zh: '接着读 · 读希伯来书 4 章：进入安息，坦然来到施恩的宝座前', en: "Next · Reading Hebrews 4: entering God's rest, and coming boldly to the throne of grace" } },
+    { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
+    { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
   ],
 };
 
