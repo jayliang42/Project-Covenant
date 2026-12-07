@@ -3714,7 +3714,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/320-matthew-28': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '相关一课 · 第三天的早晨：耶稣复活了', en: "Related lesson · The morning of the third day: Jesus is risen" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
-    { id: 'deeper/369-luke-15', reason: { zh: '接着读 · 读路加福音 15 章：失羊、失钱、失儿子，天上的欢喜', en: "Next · Reading Luke 15: the lost sheep, the lost coin, the lost son, and joy in heaven" } },
+    { id: 'deeper/387-luke-2', reason: { zh: '接着读 · 读路加福音 2 章：马槽、牧羊人、西面和殿里的少年耶稣', en: "Next · Reading Luke 2: the manger, the shepherds, Simeon, and the boy Jesus in the temple" } },
   ],
   'deeper/321-christians-and-the-law': [
     { id: 'deeper/137-adoption', reason: { zh: '接着读 · 得儿子的名分：成为神的儿女', en: "Next · Adoption: becoming children of God" } },
@@ -4323,6 +4323,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/323-1-corinthians-12', reason: { zh: '接着读 · 读哥林多前书 12 章：一个身子，许多肢体', en: "Next · Reading 1 Corinthians 12: one body, many members" } },
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多前书', en: "Background · Book guide: 1 Corinthians" } },
     { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才、也肯受教的传道人', en: "Related lesson · Apollos: an eloquent preacher who was willing to learn" } },
+  ],
+  'deeper/387-luke-2': [
+    { id: 'deeper/369-luke-15', reason: { zh: '接着读 · 读路加福音 15 章：失羊、失钱、失儿子，天上的欢喜', en: "Next · Reading Luke 15: the lost sheep, the lost coin, the lost son, and joy in heaven" } },
+    { id: 'curious/16-the-birth-of-jesus', reason: { zh: '相关一课 · 耶稣的降生：圣诞节在纪念什么？', en: "Related lesson · The birth of Jesus: what does Christmas remember?" } },
+    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
   ],
 };
 
