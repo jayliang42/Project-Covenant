@@ -270,7 +270,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/04-what-history-can-show', reason: { zh: '相关一课 · 考古能说明什么', en: 'Related lesson · What archaeology can show' } },
     { id: 'curious/10-out-of-egypt', reason: { zh: '概览 · 出埃及和西奈之约', en: 'Overview · The exodus and the Sinai covenant' } },
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '相关一课 · 逐卷导读：以斯拉记和尼希米记', en: "Related lesson · Book guide: Ezra and Nehemiah" } },
-    { id: 'deeper/272-cyrus', reason: { zh: '接着读 · 波斯王塞鲁士：被掳的人得以回家', en: "Next · Cyrus king of Persia: the exiles go home" } },
+    { id: 'deeper/394-the-philistines', reason: { zh: '接着读 · 非利士人：海边的五座城、铁匠和大衮', en: "Next · The Philistines: five cities on the coast, blacksmiths, and Dagon" } },
   ],
   'deeper/12-pauls-cities': [
     { id: 'curious/14-the-church-begins', reason: { zh: '概览 · 教会是怎样开始的', en: 'Overview · How the church began' } },
@@ -4375,6 +4375,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/390-john-6', reason: { zh: '接着读 · 读约翰福音 6 章：我就是生命的粮，你有永生之道', en: "Next · Reading John 6: I am the bread of life; you have the words of eternal life" } },
     { id: 'deeper/133-the-samaritans', reason: { zh: '背景 · 撒马利亚人：近邻和外人', en: "Background · The Samaritans: neighbours and outsiders" } },
     { id: 'new/130-inviting-friends', reason: { zh: '动手做 · 邀请朋友认识耶稣：“你来看！”', en: "Try it · Inviting friends to meet Jesus: “Come and see”" } },
+  ],
+  'deeper/394-the-philistines': [
+    { id: 'deeper/272-cyrus', reason: { zh: '接着读 · 波斯王塞鲁士：被掳的人得以回家', en: "Next · Cyrus king of Persia: the exiles go home" } },
+    { id: 'curious/144-david-and-goliath', reason: { zh: '相关一课 · 大卫和歌利亚：“争战的胜败全在乎耶和华”', en: "Related lesson · David and Goliath: “the battle is Yahweh’s”" } },
+    { id: 'deeper/385-the-ark-thread', reason: { zh: '读深一点 · 约柜的主线：从施恩座到“在他殿中现出他的约柜”', en: "Going deeper · The ark thread: from the mercy seat to “the ark of the Lord's covenant was seen in his temple”" } },
   ],
 };
 

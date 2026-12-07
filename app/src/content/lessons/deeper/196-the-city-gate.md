@@ -6,7 +6,7 @@ summary:
   zh: "今天的城门多半只是一个地标，圣经时代的城门却是一座城最热闹的地方。波阿斯在城门口请十位长老作见证，解决路得的事；押沙龙站在城门旁，拦住来求王判断的人；以利沙预言撒马利亚城门口的粮价；以斯拉在水门前的宽阔处宣读律法。先知说：“在城门口秉公行义。”本课从经文看城门的用处，也看“城门”在圣经里带出的意义。"
   en: "Today a city gate is often just a landmark, but in biblical times the gate was the busiest place in town. Boaz gathered ten elders at the gate to settle the matter of Ruth; Absalom stood by the gate to intercept people seeking the king's judgment; Elisha foretold grain prices at the gate of Samaria; and Ezra read the law in the square before the Water Gate. The prophet said, “establish justice in the courts,” literally at the gate. This lesson looks at how the gate was used and what it came to mean in Scripture."
 unit: background
-order: 32
+order: 33
 minutes: 6
 status: published
 review: checked

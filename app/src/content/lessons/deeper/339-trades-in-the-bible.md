@@ -6,7 +6,7 @@ summary:
   zh: "圣经里的人大多靠手艺和劳力生活。拿撒勒人称耶稣为“木匠”；保罗和百基拉、亚居拉一同制造帐棚；耶利米在窑匠的家里领受信息；吕底亚卖紫色布，西门是硝皮匠，路加是医生；比撒列被神的灵充满，做会幕里的各样巧工。本课看圣经里的各种行业，也看圣经怎样看待人手的工作。"
   en: "Most people in the Bible lived by their skills and their labor. The people of Nazareth called Jesus “the carpenter”; Paul made tents alongside Priscilla and Aquila; Jeremiah received a message at a potter's house; Lydia sold purple cloth, Simon was a tanner, and Luke a physician; Bezalel was filled with the Spirit of God to make the skilled work of the tabernacle. This lesson looks at the trades of the Bible and at how Scripture views the work of human hands."
 unit: background
-order: 34
+order: 35
 minutes: 6
 status: published
 review: checked

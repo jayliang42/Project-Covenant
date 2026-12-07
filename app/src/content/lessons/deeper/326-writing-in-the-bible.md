@@ -6,7 +6,7 @@ summary:
   zh: "圣经本身就是写下来的书，经文里也常常讲到书写：神用指头写在石版上；耶利米口述、巴录写在书卷上，被王割破烧掉，又重新写了一卷；耶稣在会堂里打开以赛亚的书卷；保罗在监里请提摩太带来那些皮卷。本课从经文看圣经时代人们怎样书写和保存神的话。"
   en: "The Bible is itself a written book, and its pages often mention writing: God wrote on stone tablets with his finger; Jeremiah dictated a scroll that a king cut up and burned, and it was written again; Jesus opened the scroll of Isaiah in the synagogue; Paul in prison asked Timothy to bring the parchments. This lesson looks at how people in Bible times wrote and kept God's words, from the texts themselves."
 unit: background
-order: 6
+order: 7
 minutes: 6
 status: published
 review: checked

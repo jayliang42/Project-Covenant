@@ -6,7 +6,7 @@ summary:
   zh: "圣经里有许多孩子：以撒断奶时父亲摆筵席，撒母耳小时候就在殿里侍立，十二岁的耶稣在殿里一面听一面问，提摩太从小明白圣经。律法吩咐父母在家里、路上把神的话讲给儿女听，也预备好回答孩子的问题。本课从经文看圣经时代孩子的成长。"
   en: "The Bible has many children in it: Abraham held a feast when Isaac was weaned, the boy Samuel served at the house of God, twelve-year-old Jesus listened and asked questions in the temple, and Timothy knew the Scriptures from childhood. The law told parents to talk about God's words at home and on the road, and to be ready to answer their children's questions. This lesson looks at growing up in Bible times from the texts themselves."
 unit: background
-order: 27
+order: 28
 minutes: 7
 status: published
 review: checked
