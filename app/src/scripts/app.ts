@@ -260,7 +260,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/09-reading-the-letters': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗书信背后的城市', en: 'Background · The cities behind Paul’s letters' } },
-    { id: 'deeper/336-romans-3', reason: { zh: '接着读 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Next · Reading Romans 3: all have sinned, and are justified freely" } },
+    { id: 'deeper/411-romans-1', reason: { zh: '接着读 · 读罗马书 1 章：我不以福音为耻，神的义和神的忿怒', en: "Next · Reading Romans 1: not ashamed of the gospel; God's righteousness and God's wrath" } },
   ],
   'deeper/10-reading-revelation': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '概览 · 故事的结局', en: 'Overview · How the story ends' } },
@@ -4519,6 +4519,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/322-the-king-thread', reason: { zh: '相关一课 · 君王的主线：从“耶和华必作王”到“万王之王”', en: "Related lesson · The king thread: from “Yahweh will reign” to “King of kings”" } },
     { id: 'deeper/213-psalm-8', reason: { zh: '读深一点 · 读诗篇 8 篇：人算什么，你竟顾念他？', en: "Going deeper · Reading Psalm 8: what is man, that you think of him?" } },
     { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
+  ],
+  'deeper/411-romans-1': [
+    { id: 'deeper/336-romans-3', reason: { zh: '接着读 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Next · Reading Romans 3: all have sinned, and are justified freely" } },
+    { id: 'deeper/165-how-god-reveals-himself', reason: { zh: '相关一课 · 神怎样让人认识他：受造之物、良心、圣经和基督', en: "Related lesson · How God makes himself known: creation, conscience, Scripture, and Christ" } },
+    { id: 'deeper/27-guide-romans', reason: { zh: '背景 · 逐卷导读：罗马书', en: "Background · Book guide: Romans" } },
   ],
 };
 
