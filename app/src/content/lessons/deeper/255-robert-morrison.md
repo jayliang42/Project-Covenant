@@ -6,7 +6,7 @@ summary:
   zh: "马礼逊（1782–1834）是第一位来华的新教宣教士。1807 年他到了广州，当时外国人不能公开传教，他就以东印度公司翻译的身份留下来，翻译新约，又和米怜一起译完全本圣经，还编了一部三卷的华英字典。七年以后，才有第一位中国人蔡高受洗。本课介绍他的一生，以及他留给后来者的工作。"
   en: "Robert Morrison (1782–1834) was the first Protestant missionary to China. He reached Guangzhou in 1807, when foreigners could not preach openly, so he stayed on as a translator for the East India Company. He translated the New Testament, completed the whole Bible with William Milne, and compiled a three-volume Chinese-English dictionary. Seven years passed before the first Chinese believer, Cai Gao, was baptised. This lesson introduces his life and the groundwork he left for those who followed."
 unit: church-history
-order: 44
+order: 45
 minutes: 6
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "威伯福斯（William Wilberforce，1759–1833）是英国的国会议员。1785 年他成为福音派基督徒，一度想离开政界，牧师约翰·牛顿劝他留下。此后他在国会里一次又一次提出废除奴隶贸易，屡次失败，直到 1807 年才通过。他去世前三天，听到废除奴隶制的法案已经确定会通过。本课介绍他的一生，也介绍同时代人对他的批评。"
   en: "William Wilberforce (1759–1833) was a member of the British Parliament. In 1785 he became an evangelical Christian and considered leaving politics; the clergyman John Newton urged him to stay. For years afterwards he pressed Parliament to abolish the slave trade, failing again and again until success came in 1807. Three days before he died, he heard that the bill to abolish slavery itself was assured of passing. This lesson introduces his life, along with criticisms from his own time."
 unit: church-history
-order: 32
+order: 33
 minutes: 7
 status: published
 review: checked

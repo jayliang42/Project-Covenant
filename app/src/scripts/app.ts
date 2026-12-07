@@ -3870,9 +3870,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
   ],
   'deeper/337-martin-luther': [
-    { id: 'deeper/247-council-of-trent', reason: { zh: '接着读 · 特兰托会议：天主教会对宗教改革的回应', en: "Next · The Council of Trent: the Catholic Church's response to the Reformation" } },
     { id: 'deeper/336-romans-3', reason: { zh: '相关一课 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Related lesson · Reading Romans 3: all have sinned, and are justified freely" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
+    { id: 'deeper/344-john-calvin', reason: { zh: '接着读 · 加尔文：《基督教要义》、日内瓦和一段不能回避的历史', en: "Next · John Calvin: the Institutes, Geneva, and a history that cannot be ignored" } },
   ],
   'deeper/338-can-salvation-be-lost': [
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
@@ -3931,6 +3931,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/300-hebrews-4', reason: { zh: '接着读 · 读希伯来书 4 章：进入安息，坦然来到施恩的宝座前', en: "Next · Reading Hebrews 4: entering God's rest, and coming boldly to the throne of grace" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
     { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
+  ],
+  'deeper/344-john-calvin': [
+    { id: 'deeper/247-council-of-trent', reason: { zh: '接着读 · 特兰托会议：天主教会对宗教改革的回应', en: "Next · The Council of Trent: the Catholic Church's response to the Reformation" } },
+    { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '相关一课 · 神的主权和人的选择', en: "Related lesson · God's sovereignty and human choice" } },
+    { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
   ],
 };
 

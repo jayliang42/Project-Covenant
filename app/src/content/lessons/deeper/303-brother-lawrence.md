@@ -6,7 +6,7 @@ summary:
   zh: "劳伦斯弟兄（Brother Lawrence，约 1614–1691）原名尼古拉·赫尔曼，是法国一个农家的孩子，当过兵，受伤落下终身跛脚，后来进了巴黎的一所修道院，做了几十年厨房和修鞋的粗活。他在平凡的工作中操练时时与神同在。他去世以后，别人把他的谈话和书信整理成《与神同在》（The Practice of the Presence of God），流传至今。本课讲他的故事。"
   en: "Brother Lawrence (c. 1614–1691), born Nicolas Herman to a peasant family in France, served as a soldier, was wounded and left permanently lame, and later entered a monastery in Paris, where for decades he did the humble work of the kitchen and of mending sandals. In this ordinary work he practised living continually in God's presence. After his death his conversations and letters were gathered into The Practice of the Presence of God, still read today. This lesson tells his story."
 unit: church-history
-order: 27
+order: 28
 minutes: 6
 status: published
 review: checked

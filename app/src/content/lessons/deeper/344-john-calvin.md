@@ -1,0 +1,80 @@
+---
+title:
+  zh: "加尔文：《基督教要义》、日内瓦和一段不能回避的历史"
+  en: "John Calvin: the Institutes, Geneva, and a history that cannot be ignored"
+summary:
+  zh: "加尔文是法国人，学过法律，年轻时归信了强调“靠恩典得救”的改革运动。他二十多岁就写成《基督教要义》第一版，后来在日内瓦讲道、教学、写圣经注释，一度被驱逐，又被请回来。他的著作影响了后来的许多教会传统。他也有严重的过错：日内瓦以异端罪烧死塞尔维特，他是推动定罪的人之一。本课介绍他的一生，也看他的功与过。"
+  en: "John Calvin was a Frenchman who studied law and as a young man joined the reform movement that stressed salvation by grace. In his twenties he wrote the first edition of the Institutes of the Christian Religion; later in Geneva he preached, taught, and wrote biblical commentaries, was once expelled, and was invited back. His writings shaped many later church traditions. He also bears grave fault: Geneva burned Michael Servetus as a heretic, and Calvin was among those who pressed for his condemnation. This lesson introduces his life and weighs both what he gave and where he failed."
+unit: church-history
+order: 23
+minutes: 7
+status: published
+review: checked
+art: lamp-light
+sources:
+  - label: { zh: "加尔文简介（大英百科全书）", en: "John Calvin summary (Encyclopaedia Britannica)" }
+    url: "https://www.britannica.com/summary/John-Calvin"
+  - label: { zh: "加尔文其人（加尔文大学）", en: "The man behind the name (Calvin University)" }
+    url: "https://www.calvin.edu/about/history/john-calvin.html"
+  - label: { zh: "加尔文年表（World History Encyclopedia）", en: "John Calvin timeline (World History Encyclopedia)" }
+    url: "https://www.worldhistory.org/timeline/John_Calvin/"
+scripture:
+  - ref: 罗马书 11:36
+    refEn: Romans 11:36
+    text:
+      zh: "因为万有都是本于他，倚靠他，归于他。愿荣耀归给他，直到永远。阿们！"
+      en: "For of him, and through him, and to him are all things. To him be the glory for ever! Amen."
+  - ref: 诗篇 119:105
+    refEn: Psalm 119:105
+    text:
+      zh: "你的话是我脚前的灯，是我路上的光。"
+      en: "Your word is a lamp to my feet, and a light for my path."
+reflect:
+  - { zh: "加尔文一生花了很多时间讲解和注释圣经。你可以怎样让圣经更多地塑造你的生活？", en: "Calvin spent much of his life expounding Scripture and writing commentaries. How could you let Scripture shape your life more?" }
+  - { zh: "塞尔维特的事提醒我们，敬虔的人也会犯严重的错。这会怎样影响你对待和你意见不同的人？", en: "The Servetus affair reminds us that devout people can commit grave wrongs. How might this shape the way you treat people who disagree with you?" }
+check:
+  - q: { zh: "加尔文的《基督教要义》第一版在哪一年、在哪里写成？", en: "When and where was the first edition of Calvin's Institutes written?" }
+    options:
+      - { zh: "1536 年，在瑞士巴塞尔", en: "1536, in Basel, Switzerland" }
+      - { zh: "1517 年，在维登堡", en: "1517, in Wittenberg" }
+      - { zh: "1611 年，在伦敦", en: "1611, in London" }
+    answer: 0
+    explain: { zh: "见本课的资料来源。", en: "See this lesson's sources." }
+  - q: { zh: "1553 年塞尔维特在日内瓦发生了什么事？", en: "What happened to Michael Servetus in Geneva in 1553?" }
+    options:
+      - { zh: "被定为异端，烧死了；加尔文是推动定罪的人之一", en: "He was condemned as a heretic and burned; Calvin was among those who pressed for his condemnation" }
+      - { zh: "成了加尔文的同工", en: "He became Calvin's co-worker" }
+      - { zh: "被释放回国", en: "He was released and went home" }
+    answer: 0
+    explain: { zh: "见本课的资料来源。", en: "See this lesson's sources." }
+---
+
+## 学法律的年轻人 | A young student of law
+
+加尔文 1509 年生于法国北部的努瓦永，在天主教家庭长大。他十四岁去巴黎读书，后来在奥尔良学法律。大约 1533 年，他经历了归信；他后来在《诗篇注释》的序言里讲到这件事。他加入了一个强调“靠恩典得救，不靠行为”的改革运动。<br>
+Calvin was born in 1509 in Noyon in northern France and raised in a Catholic family. At fourteen he went to Paris to study, and later studied law at Orléans. Around 1533 he experienced a conversion, which he later described in the preface to his commentary on the Psalms. He joined a reform movement that stressed salvation by grace rather than by works.
+
+## 《基督教要义》 | The Institutes
+
+1536 年，加尔文在瑞士的巴塞尔写成《基督教要义》第一版，很快就广为流传。他一生多次修订、扩充这本书。同一年，他路过日内瓦，被人劝说留下来讲道、教学。“宗教改革：回到圣经，回到恩典”一课和“马丁·路德：雷雨中的誓言、“义人必因信得生”和德文圣经”一课讲了改革的背景。<br>
+In 1536 Calvin wrote the first edition of the Institutes of the Christian Religion in Basel, Switzerland; it quickly became widely read. He revised and expanded it many times over his life. That same year, passing through Geneva, he was persuaded to stay and preach and teach. The lessons on the Reformation and on Martin Luther give the background to the reform.
+
+## 被驱逐，又被请回 | Expelled and invited back
+
+1538 年，因为神学和教会管理上的冲突，日内瓦的市议会把加尔文驱逐出城。他到了斯特拉斯堡，在那里牧养法国难民，直到 1541 年。1540 年，他和寡妇伊德莱特·德布尔结婚。1541 年，日内瓦议会请他回去，并按他起草的《教会法规》建立教会秩序。他后来的年日，都在讲道、讲课、写圣经注释和修订《基督教要义》中度过，1564 年在日内瓦去世。<br>
+In 1538, after conflicts over theology and church order, Geneva's city fathers expelled Calvin. He went to Strasbourg, where he pastored French refugees until 1541. In 1540 he married the widow Idelette de Bure. In 1541 the Geneva council asked him back and adopted the church order of his Ecclesiastical Ordinances. He spent his remaining years preaching, lecturing, writing commentaries, and revising the Institutes, and died in Geneva in 1564.
+
+## 他留下了什么 | What he left
+
+加尔文一生讲道、讲课，写了许多卷圣经注释，又多次修订《基督教要义》。后来的改革宗和长老会传统，常常追溯到他的教导。关于他和别的传统在神的主权、预定等问题上的不同看法，“神的主权和人的选择”一课有介绍。<br>
+Calvin spent his life preaching and lecturing, wrote many volumes of biblical commentary, and revised the Institutes again and again. Later Reformed and Presbyterian traditions often trace their roots to his teaching. The lesson on God's sovereignty and human choice introduces how he and other traditions differ on questions such as God's sovereignty and predestination.
+
+## 塞尔维特事件 | The Servetus affair
+
+1553 年，西班牙人塞尔维特在日内瓦被捕。加尔文认定他是异端，并推动对他定罪；塞尔维特和他的书一同被烧死。今天回看，这是加尔文和当时日内瓦的严重过错。用刑罚和死亡来对付不同的信仰，和耶稣的教导相违背：耶稣责备想叫火从天上降下来烧灭撒马利亚人的门徒（路 9:54-55）。<br>
+In 1553 Michael Servetus, a Spaniard, was arrested in Geneva. Calvin judged him a heretic and pressed for his condemnation; Servetus was burned along with his books. Looking back, it was a grave wrong by Calvin and the Geneva of his day. Using punishment and death against differing beliefs contradicts the teaching of Jesus, who rebuked his disciples when they wanted to call down fire from heaven on a Samaritan village (Luke 9:54-55).
+
+## 怎样看待前人 | How to view those before us
+
+加尔文和路德一样，留给教会许多宝贵的东西，也犯过严重的错。我们可以感谢神借他们所做的，学习他们对圣经的重视；也要承认他们的过失，不把任何人当作完美的榜样。“你的话是我脚前的灯，是我路上的光。”（诗 119:105）。我们要跟随的，是圣经所指向的基督；“万有都是本于他，倚靠他，归于他。愿荣耀归给他，直到永远。”（罗 11:36）。“特兰托会议：天主教会对宗教改革的回应”一课介绍了天主教会在同一时期的回应。<br>
+Like Luther, Calvin left the church much of value and also committed grave wrongs. We can thank God for what he did through them and learn from their devotion to Scripture, while acknowledging their faults and treating no one as a perfect model. “Your word is a lamp to my feet, and a light for my path” (Psalm 119:105). The one we follow is the Christ to whom Scripture points: “For of him, and through him, and to him are all things. To him be the glory for ever!” (Romans 11:36). The lesson on the Council of Trent describes the Catholic Church's response in the same period.
