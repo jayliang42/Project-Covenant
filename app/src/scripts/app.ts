@@ -3996,7 +3996,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/123-ephesians-part-2': [
     { id: 'deeper/331-ephesians-4', reason: { zh: '读深一点 · 读以弗所书 4 章：竭力保守合一，脱去旧人，穿上新人', en: "Going deeper · Reading Ephesians 4: keep the unity, put off the old self, put on the new" } },
     { id: 'deeper/238-ephesians-6', reason: { zh: '读深一点 · 读以弗所书 6 章：穿戴神所赐的全副军装', en: "Going deeper · Reading Ephesians 6: put on the whole armor of God" } },
-    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
+    { id: 'new/128-colossians-part-1', reason: { zh: '接着读 · 歌罗西书（一）：基督在万有之先，在他里面生根建造（1–2 章）', en: "Next · Colossians (1): Christ before all things; rooted and built up in him (chapters 1–2)" } },
   ],
   'curious/152-the-shunammite-woman': [
     { id: 'curious/117-elisha-at-dothan', reason: { zh: '接着读 · 以利沙在多坍：求你开他的眼目', en: "Next · Elisha at Dothan: open his eyes" } },
@@ -4148,6 +4148,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/38-ruth', reason: { zh: '接着读 · 路得：外族寡妇和大卫的家谱', en: "Next · Ruth: a foreign widow in David's family tree" } },
     { id: 'deeper/158-keeping-your-word', reason: { zh: '相关一课 · 说话算话：誓言、承诺和守信', en: "Related lesson · Keeping your word: oaths, promises, and faithfulness" } },
     { id: 'seeking/72-flawed-heroes', reason: { zh: '相关问题 · 圣经里的“英雄”为什么都有那么多毛病？', en: "Related question · Why do the Bible's “heroes” have so many flaws?" } },
+  ],
+  'new/128-colossians-part-1': [
+    { id: 'new/129-colossians-part-2', reason: { zh: '接着读 · 歌罗西书（二）：思念上面的事，无论做什么都为主做（3–4 章）', en: "Next · Colossians (2): Set your mind on things above; whatever you do, do it for the Lord (chapters 3–4)" } },
+    { id: 'deeper/233-colossians-1', reason: { zh: '读深一点 · 读歌罗西书 1 章：爱子是那不能看见之神的像', en: "Going deeper · Reading Colossians 1: the image of the invisible God" } },
+  ],
+  'new/129-colossians-part-2': [
+    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
+    { id: 'deeper/304-colossians-3', reason: { zh: '读深一点 · 读歌罗西书 3 章：思念上面的事，脱去旧人，穿上新人', en: "Going deeper · Reading Colossians 3: set your mind on things above; put off the old, put on the new" } },
   ],
 };
 
