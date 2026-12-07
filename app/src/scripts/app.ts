@@ -2827,7 +2827,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/53-guide-james', reason: { zh: '背景 · 逐卷导读：雅各书', en: "Background · Book guide: James" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
-    { id: 'deeper/239-1-peter-1', reason: { zh: '接着读 · 读彼得前书 1 章：活泼的盼望，在世寄居', en: "Next · Reading 1 Peter 1: a living hope for those living as foreigners" } },
+    { id: 'deeper/379-james-2', reason: { zh: '接着读 · 读雅各书 2 章：不可按外貌待人，信心没有行为是死的', en: "Next · Reading James 2: show no partiality; faith without works is dead" } },
   ],
   'seeking/57-too-bad-to-be-forgiven': [
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着想 · “信”是什么意思？', en: "Thinking further · What does it mean to believe?" } },
@@ -4228,6 +4228,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
     { id: 'curious/14-the-church-begins', reason: { zh: '相关一课 · 从耶路撒冷到地极：教会是怎样开始的', en: "Related lesson · From Jerusalem to the ends of the earth: how the church began" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
+  ],
+  'deeper/379-james-2': [
+    { id: 'deeper/239-1-peter-1', reason: { zh: '接着读 · 读彼得前书 1 章：活泼的盼望，在世寄居', en: "Next · Reading 1 Peter 1: a living hope for those living as foreigners" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
+    { id: 'deeper/310-prejudice-and-partiality', reason: { zh: '相关一课 · 偏见和偏待人：在基督里合而为一', en: "Related lesson · Prejudice and partiality: made one in Christ" } },
   ],
 };
 
