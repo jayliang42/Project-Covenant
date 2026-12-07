@@ -1691,12 +1691,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/14-the-church-begins', reason: { zh: '接着读 · 从耶路撒冷到地极：教会是怎样开始的', en: "Next · From Jerusalem to the ends of the earth: how the church began" } },
   ],
   'new/58-honouring-parents': [
-    { id: 'new/43-friendship', reason: { zh: '接着读 · 朋友：圣经怎样讲友谊', en: "Next · Friends: what the Bible says about friendship" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '背景 · 十诫：神给蒙救之民的十句话', en: "Background · The Ten Commandments: ten words for a rescued people" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
     { id: 'new/35-honouring-ancestors', reason: { zh: '相关一课 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Related lesson · Qingming, New Year, and ancestral rites: how believers honour their ancestors" } },
     { id: 'new/88-generations-in-church', reason: { zh: '相关一课 · 教会是一个大家庭：老年人和年轻人一起', en: "Related lesson · The church as a family: old and young together" } },
     { id: 'new/89-growing-old', reason: { zh: '相关一课 · 年老的时候：神说“我仍怀搋”', en: "Related lesson · Growing old: God says, “I will carry you”" } },
+    { id: 'new/126-brothers-and-sisters', reason: { zh: '接着读 · 兄弟姊妹之间：从该隐和亚伯到“弟兄和睦同居”', en: "Next · Between brothers and sisters: from Cain and Abel to “brothers living together in unity”" } },
   ],
   'seeking/43-abraham-and-isaac': [
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '入门 · 亚伯拉罕：一个家族和一个应许', en: "First look · Abraham: one family and one promise" } },
@@ -4056,6 +4056,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/357-the-seal-thread': [
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '相关一课 · 我信圣灵', en: "Related lesson · I believe in the Holy Spirit" } },
     { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
+  ],
+  'new/126-brothers-and-sisters': [
+    { id: 'new/43-friendship', reason: { zh: '接着读 · 朋友：圣经怎样讲友谊', en: "Next · Friends: what the Bible says about friendship" } },
+    { id: 'curious/29-joseph', reason: { zh: '背景 · 约瑟：被卖的弟弟和神的安排', en: "Background · Joseph: the brother who was sold, and God's purpose" } },
+    { id: 'new/109-envy', reason: { zh: '相关一课 · 嫉妒的时候：看见别人比我好', en: "Related lesson · When envy rises: seeing others doing better than me" } },
   ],
 };
 
