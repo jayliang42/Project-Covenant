@@ -2710,9 +2710,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
   ],
   'curious/113-jesus-washes-feet': [
-    { id: 'curious/20-the-last-week', reason: { zh: '接着读 · 耶稣的最后一周：从进城到空坟墓', en: "Next · The last week of Jesus: from the entry to the empty tomb" } },
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
+    { id: 'curious/164-anointing-at-bethany', reason: { zh: '接着读 · 伯大尼的香膏：“她在我身上做的是一件美事”', en: "Next · The anointing at Bethany: “She has done a good work for me”" } },
   ],
   'new/93-reading-proverbs': [
     { id: 'new/74-when-reading-feels-dry', reason: { zh: '接着读 · 读经觉得枯燥的时候', en: "Next · When Bible reading feels dry" } },
@@ -4472,6 +4472,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/389-isaiah-61', reason: { zh: '接着读 · 读以赛亚书 61 章：主耶和华的灵在我身上，喜乐油代替悲哀', en: "Next · Reading Isaiah 61: the Spirit of the Lord is on me; the oil of joy for mourning" } },
     { id: 'new/27-fasting', reason: { zh: '相关一课 · 禁食：为什么，怎样做', en: "Related lesson · Fasting: why and how" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
+  ],
+  'curious/164-anointing-at-bethany': [
+    { id: 'curious/20-the-last-week', reason: { zh: '接着读 · 耶稣的最后一周：从进城到空坟墓', en: "Next · The last week of Jesus: from the entry to the empty tomb" } },
+    { id: 'curious/92-mary-and-martha', reason: { zh: '相关一课 · 马大和马利亚：忙着伺候和坐在脚前', en: "Related lesson · Martha and Mary: busy serving and sitting at his feet" } },
+    { id: 'deeper/114-coins-in-the-new-testament', reason: { zh: '背景 · 新约里的钱：一钱银子、他连得和寡妇的两个小钱', en: "Background · Money in the New Testament: the denarius, the talent, and the widow's two coins" } },
   ],
 };
 
