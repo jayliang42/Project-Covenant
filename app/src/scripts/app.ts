@@ -2807,7 +2807,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/52-guide-ephesians', reason: { zh: '背景 · 逐卷导读：以弗所书', en: "Background · Book guide: Ephesians" } },
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
-    { id: 'deeper/331-ephesians-4', reason: { zh: '接着读 · 读以弗所书 4 章：竭力保守合一，脱去旧人，穿上新人', en: "Next · Reading Ephesians 4: keep the unity, put off the old self, put on the new" } },
+    { id: 'deeper/423-ephesians-3', reason: { zh: '接着读 · 读以弗所书 3 章：福音的奥秘和基督长阔高深的爱', en: "Next · Reading Ephesians 3: the mystery of the gospel and the breadth and depth of Christ's love" } },
   ],
   'deeper/220-hebrews-11': [
     { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
@@ -4583,6 +4583,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/359-romans-10', reason: { zh: '接着读 · 读罗马书 10 章：口里认耶稣为主，心里信神叫他复活', en: "Next · Reading Romans 10: confess Jesus as Lord, believe God raised him from the dead" } },
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
     { id: 'deeper/259-the-remnant-thread', reason: { zh: '相关一课 · 余民的主线：神总为自己留下一些人', en: "Related lesson · The remnant thread: God always keeps some for himself" } },
+  ],
+  'deeper/423-ephesians-3': [
+    { id: 'deeper/331-ephesians-4', reason: { zh: '接着读 · 读以弗所书 4 章：竭力保守合一，脱去旧人，穿上新人', en: "Next · Reading Ephesians 4: keep the unity, put off the old self, put on the new" } },
+    { id: 'new/86-pauls-prayers', reason: { zh: '动手做 · 跟着保罗为人祷告：书信里的几段祷告', en: "Try it · Praying with Paul: the prayers in his letters" } },
+    { id: 'deeper/347-the-love-of-god', reason: { zh: '读深一点 · 神的爱：“神就是爱”是什么意思', en: "Going deeper · The love of God: what “God is love” means" } },
+    { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
   ],
 };
 
