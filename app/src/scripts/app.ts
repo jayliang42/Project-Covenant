@@ -3906,9 +3906,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/42-rest-and-sabbath', reason: { zh: '动手做 · 停下来：安息、休息和睡觉', en: "Try it · Stopping: Sabbath, rest, and sleep" } },
   ],
   'curious/149-questions-in-the-temple': [
-    { id: 'curious/141-gethsemane', reason: { zh: '接着读 · 客西马尼园：“愿你的意旨成全”', en: "Next · Gethsemane: “your desire be done”" } },
     { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '背景 · 法利赛人和撒都该人：福音书里的几群人', en: "Background · Pharisees and Sadducees: groups we meet in the Gospels" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
+    { id: 'curious/153-judas-iscariot', reason: { zh: '接着读 · 加略人犹大：跟随耶稣三年，却出卖了他', en: "Next · Judas Iscariot: three years with Jesus, then betrayal" } },
   ],
   'new/119-judging-others': [
     { id: 'new/73-where-worth-comes-from', reason: { zh: '接着读 · 我的价值从哪里来？', en: "Next · Where does my worth come from?" } },
@@ -4036,6 +4036,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/354-the-wilderness-thread': [
     { id: 'curious/74-wilderness-years', reason: { zh: '相关一课 · 旷野四十年：十二个探子和铜蛇', en: "Related lesson · Forty years in the wilderness: twelve spies and a bronze serpent" } },
     { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '相关一课 · 旷野四十天：耶稣受试探', en: "Related lesson · Forty days in the wilderness: the temptation of Jesus" } },
+  ],
+  'curious/153-judas-iscariot': [
+    { id: 'curious/141-gethsemane', reason: { zh: '接着读 · 客西马尼园：“愿你的意旨成全”', en: "Next · Gethsemane: “your desire be done”" } },
+    { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
+    { id: 'seeking/57-too-bad-to-be-forgiven', reason: { zh: '相关问题 · 我做过很坏的事，神还会接纳我吗？', en: "Related question · I have done terrible things. Will God still accept me?" } },
   ],
 };
 
