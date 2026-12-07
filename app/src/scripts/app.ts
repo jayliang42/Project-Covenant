@@ -3612,9 +3612,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/316-animals-in-gods-world', reason: { zh: '接着读 · 动物：圣经怎样看神所造的活物', en: "Next · Animals: how the Bible sees the creatures God made" } },
   ],
   'curious/141-gethsemane': [
-    { id: 'curious/138-sayings-from-the-cross', reason: { zh: '接着读 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Next · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
     { id: 'deeper/166-the-cup-thread', reason: { zh: '读深一点 · 杯的主线：从“福杯满溢”到“新约的杯”', en: "Going deeper · The cup thread: from “my cup runs over” to “the cup of the new covenant”" } },
     { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
+    { id: 'curious/158-jesus-on-trial', reason: { zh: '接着读 · 耶稣受审：在大祭司、彼拉多和希律面前', en: "Next · Jesus on trial: before the high priest, Pilate, and Herod" } },
   ],
   'curious/142-cyprus-and-pisidian-antioch': [
     { id: 'curious/116-lystra', reason: { zh: '接着读 · 路司得：被当作神，又被石头打', en: "Next · Lystra: hailed as gods, then stoned" } },
@@ -4187,6 +4187,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/169-sharing-the-load', reason: { zh: '接着读 · 分担服事：叶忒罗给摩西的建议', en: "Next · Sharing the load: Jethro's advice to Moses" } },
     { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才、也肯受教的传道人', en: "Related lesson · Apollos: an eloquent preacher who was willing to learn" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Try it · Original languages and study tools: methods you can use without Hebrew or Greek" } },
+  ],
+  'curious/158-jesus-on-trial': [
+    { id: 'curious/138-sayings-from-the-cross', reason: { zh: '接着读 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Next · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
+    { id: 'deeper/334-the-council', reason: { zh: '背景 · 公会：审问耶稣和使徒的议会', en: "Background · The council: the assembly that questioned Jesus and the apostles" } },
+    { id: 'new/87-treated-unfairly', reason: { zh: '动手做 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Try it · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
   ],
 };
 
