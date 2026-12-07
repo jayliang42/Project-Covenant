@@ -2694,7 +2694,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
     { id: 'deeper/142-honesty-in-work-and-business', reason: { zh: '相关一课 · 工作和生意中的诚实：公道的天平', en: "Related lesson · Honesty in work and business: just balances" } },
     { id: 'curious/108-joash', reason: { zh: '背景 · 约阿施：在圣殿里长大的王', en: "Background · Joash: the king who grew up in the temple" } },
-    { id: 'deeper/318-raising-new-leaders', reason: { zh: '接着读 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Next · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
+    { id: 'deeper/397-the-character-of-leaders', reason: { zh: '接着读 · 带领者的品格：提摩太前书 3 章和提多书 1 章', en: "Next · The character of leaders: 1 Timothy 3 and Titus 1" } },
   ],
   'deeper/204-the-door-thread': [
     { id: 'deeper/196-the-city-gate', reason: { zh: '背景 · 城门：审判、买卖和聚会的地方', en: "Background · The city gate: a place of justice, trade, and gathering" } },
@@ -4405,6 +4405,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/338-can-salvation-be-lost', reason: { zh: '接着读 · 得救以后还会失去救恩吗？各传统的看法', en: "Next · Can salvation be lost? How the traditions see it" } },
     { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after we die?" } },
     { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
+  ],
+  'deeper/397-the-character-of-leaders': [
+    { id: 'deeper/318-raising-new-leaders', reason: { zh: '接着读 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Next · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
+    { id: 'deeper/84-guide-pastoral-epistles', reason: { zh: '背景 · 逐卷导读：提摩太前后书和提多书', en: "Background · Book guide: 1 and 2 Timothy and Titus" } },
+    { id: 'deeper/42-church-government', reason: { zh: '相关一课 · 教会怎样治理：主教制、长老制和会众制', en: "Related lesson · How churches are governed: episcopal, presbyterian, and congregational" } },
   ],
 };
 
