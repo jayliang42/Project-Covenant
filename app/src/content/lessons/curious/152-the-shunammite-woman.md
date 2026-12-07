@@ -6,7 +6,7 @@ summary:
   zh: "书念有一个大户的妇人，常常接待经过的先知以利沙，还和丈夫为他盖了一间小楼。以利沙要报答她，她却说：“我在我本乡安居无事。”后来她得了一个儿子；孩子长大以后突然死了。她把孩子放在神人的床上，骑驴去找以利沙，见了面就抱住他的脚。以利沙为孩子祷告，孩子活了过来。本课读列王纪下 4 章，看接待、失去和神的怜悯。"
   en: "A prominent woman of Shunem often welcomed the prophet Elisha as he passed by, and with her husband built him a small room on the roof. When Elisha wanted to repay her, she said, “I dwell among my own people.” Later she bore a son; when the boy had grown, he suddenly died. She laid him on the man of God's bed, rode to find Elisha, and caught hold of his feet. Elisha prayed for the boy, and he came back to life. This lesson reads 2 Kings 4 and looks at hospitality, loss, and God's mercy."
 unit: big-story
-order: 48
+order: 49
 minutes: 6
 status: published
 review: checked

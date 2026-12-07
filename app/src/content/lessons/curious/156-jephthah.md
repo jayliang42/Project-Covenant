@@ -6,7 +6,7 @@ summary:
   zh: "耶弗他是妓女的儿子，被兄弟赶出家门，后来以色列人有难，又请他回来作首领。他打败亚扪人以前许了一个愿：凡先从家门出来迎接他的，必献给耶和华。结果出来迎接他的是他的独生女儿。这是士师记里最令人心痛的故事之一。本课讲这个故事，说明解经者对结局的几种理解，也看圣经怎样记载那个“各人任意而行”的时代。"
   en: "Jephthah was the son of a prostitute, driven from home by his brothers; later, when Israel was in trouble, they asked him back to be their leader. Before defeating the Ammonites he made a vow: whatever first came out of his house to meet him would belong to Yahweh. The one who came out was his only daughter. This is one of the most painful stories in Judges. This lesson tells the story, explains several ways interpreters understand its ending, and looks at how Scripture records an age when “everyone did that which was right in his own eyes.”"
 unit: big-story
-order: 24
+order: 25
 minutes: 7
 status: published
 review: checked

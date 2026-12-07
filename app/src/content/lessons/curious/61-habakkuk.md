@@ -6,7 +6,7 @@ summary:
   zh: "哈巴谷书很特别：书中大部分是先知向神发问。他问：“要到几时呢？”“你为何看着奸恶而不理呢？”神的回答让他更困惑。他站在望楼上等候，听见“义人因信得生”。最后他唱出：“虽然无花果树不发旺……然而，我要因耶和华欢欣。”本课读这卷短短三章的书。"
   en: "The book of Habakkuk is unusual: much of it is the prophet questioning God. He asks, “How long?” and “Why do you tolerate those who deal treacherously?” God's answer puzzles him even more. He stands at his watchpost and waits, and hears that “the righteous will live by his faith.” At the end he sings, “Though the fig tree doesn't flourish ... yet I will rejoice in Yahweh.” This lesson reads this short three-chapter book."
 unit: big-story
-order: 65
+order: 66
 minutes: 6
 status: published
 review: checked

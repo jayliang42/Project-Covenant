@@ -6,7 +6,7 @@ summary:
   zh: "十二个探子窥探迦南回来，十个说“我们不能上去”，只有迦勒和约书亚说“我们足能得胜”。神说迦勒“另有一个心志，专一跟从我”。四十五年后，八十五岁的迦勒对约书亚说：“求你将耶和华那日应许我的这山地给我。”本课读民数记 13–14 章和约书亚记 14 章，看一个人怎样一生专心跟从神。"
   en: "When the twelve spies returned from Canaan, ten said, “We aren't able to go up,” and only Caleb and Joshua said, “we are well able to overcome it!” God said Caleb “had another spirit with him, and has followed me fully.” Forty-five years later, at eighty-five, Caleb told Joshua, “give me this hill country.” This lesson reads Numbers 13-14 and Joshua 14 and sees how one man followed God wholeheartedly all his life."
 unit: big-story
-order: 21
+order: 22
 minutes: 6
 status: published
 review: checked

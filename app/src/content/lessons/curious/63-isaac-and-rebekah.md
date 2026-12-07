@@ -6,7 +6,7 @@ summary:
   zh: "亚伯拉罕的仆人带着骆驼走了很远的路，为以撒找妻子。他在井旁祷告，话还没有说完，利百加就扛着水瓶出来了。后来以撒为不生育的妻子祈求，又在争水井的地方一次次退让。本课读以撒和利百加的故事，看神怎样一步一步引领这个家族。"
   en: "Abraham's servant travelled far with his camels to find a wife for Isaac. He prayed at a well, and before he had finished speaking, Rebekah came out with her water jar. Later Isaac prayed for his childless wife, and gave way again and again when others quarrelled over his wells. This lesson reads the story of Isaac and Rebekah and sees how God led this family step by step."
 unit: big-story
-order: 7
+order: 8
 minutes: 6
 status: published
 review: checked

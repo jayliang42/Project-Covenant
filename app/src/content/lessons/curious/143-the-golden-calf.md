@@ -6,7 +6,7 @@ summary:
   zh: "摩西在西奈山上领受律法的时候，百姓在山下叫亚伦铸了一只金牛犊，说“这是领你出埃及地的神”。神发怒，摩西为百姓恳求；他摔碎了石版，又回到神面前，求神赦免，求神同去。最后神在摩西面前宣告自己的名：“耶和华，耶和华，是有怜悯有恩典的神”。本课读出埃及记 32–34 章。"
   en: "While Moses was on Mount Sinai receiving the law, the people at the foot of the mountain had Aaron make a golden calf and said, “These are your gods, Israel, which brought you up out of the land of Egypt.” God was angry, and Moses pleaded for the people. He broke the stone tablets, then returned to God to ask for forgiveness and for God's presence to go with them. Finally God proclaimed his name before Moses: “Yahweh! Yahweh, a merciful and gracious God.” This lesson reads Exodus 32–34."
 unit: big-story
-order: 15
+order: 16
 minutes: 7
 status: published
 review: checked

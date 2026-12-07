@@ -2321,10 +2321,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/77-lazarus', reason: { zh: '入门 · 拉撒路：耶稣哭了，又叫死人出来', en: "First look · Lazarus: Jesus wept, and called the dead man out" } },
   ],
   'curious/86-abraham-pleads': [
-    { id: 'curious/63-isaac-and-rebekah', reason: { zh: '接着读 · 以撒和利百加：井旁的祷告', en: "Next · Isaac and Rebekah: a prayer at the well" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '相关问题 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Related question · Hell and judgment: how could a loving God condemn anyone?" } },
+    { id: 'curious/165-lot', reason: { zh: '接着读 · 罗得：选了滋润的平原，又被拉出所多玛', en: "Next · Lot: choosing the well-watered plain, and being pulled out of Sodom" } },
   ],
   'deeper/177-gambling': [
     { id: 'deeper/158-keeping-your-word', reason: { zh: '接着读 · 说话算话：誓言、承诺和守信', en: "Next · Keeping your word: oaths, promises, and faithfulness" } },
@@ -4600,6 +4600,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/212-psalm-22', reason: { zh: '接着读 · 读诗篇 22 篇：我的神，我的神！为什么离弃我？', en: "Next · Reading Psalm 22: my God, my God, why have you forsaken me?" } },
     { id: 'curious/143-the-golden-calf', reason: { zh: '背景 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Background · The golden calf and Moses' prayer: a merciful and gracious God" } },
     { id: 'deeper/208-psalm-103', reason: { zh: '相关一课 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Related lesson · Reading Psalm 103: praise Yahweh, my soul" } },
+    { id: 'new/94-distracted-in-prayer', reason: { zh: '动手做 · 祷告的时候总是分心，怎么办？', en: "Try it · What if my mind keeps wandering when I pray?" } },
   ],
   'deeper/426-2-timothy-4': [
     { id: 'deeper/363-hebrews-1-2', reason: { zh: '接着读 · 读希伯来书 1–2 章：神借着他儿子晓谕我们', en: "Next · Reading Hebrews 1–2: God has spoken to us by his Son" } },
@@ -4645,6 +4646,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/318-raising-new-leaders', reason: { zh: '相关一课 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Related lesson · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
   ],
   'deeper/433-genesis-50': [
     { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
@@ -4678,6 +4680,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/35-honouring-ancestors', reason: { zh: '动手做 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Try it · Qingming, New Year, and ancestral rites: how believers honour their ancestors" } },
     { id: 'new/58-honouring-parents', reason: { zh: '相关一课 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Related lesson · Honouring parents: respecting and caring for them as an adult" } },
     { id: 'new/124-when-mocked-for-faith', reason: { zh: '相关一课 · 因为信仰被人取笑的时候', en: "Related lesson · When you are mocked for your faith" } },
+  ],
+  'curious/165-lot': [
+    { id: 'curious/63-isaac-and-rebekah', reason: { zh: '接着读 · 以撒和利百加：井旁的祷告', en: "Next · Isaac and Rebekah: a prayer at the well" } },
+    { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
   ],
 };
 
