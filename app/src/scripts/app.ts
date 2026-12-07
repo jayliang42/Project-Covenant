@@ -4237,9 +4237,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
   ],
   'deeper/379-james-2': [
-    { id: 'deeper/239-1-peter-1', reason: { zh: '接着读 · 读彼得前书 1 章：活泼的盼望，在世寄居', en: "Next · Reading 1 Peter 1: a living hope for those living as foreigners" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'deeper/310-prejudice-and-partiality', reason: { zh: '相关一课 · 偏见和偏待人：在基督里合而为一', en: "Related lesson · Prejudice and partiality: made one in Christ" } },
+    { id: 'deeper/407-james-3', reason: { zh: '接着读 · 读雅各书 3 章：舌头是火，从上头来的智慧', en: "Next · Reading James 3: the tongue is a fire; the wisdom from above" } },
   ],
   'deeper/380-1-peter-5': [
     { id: 'deeper/362-1-john-3', reason: { zh: '接着读 · 读约翰一书 3 章：我们现在是神的儿女', en: "Next · Reading 1 John 3: now we are children of God" } },
@@ -4488,6 +4488,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/343-2-timothy-3', reason: { zh: '接着读 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Next · Reading 2 Timothy 3: all Scripture is God-breathed" } },
     { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关问题 · 成功神学：信心会带来健康和财富吗？', en: "Related question · The prosperity gospel: does faith bring health and wealth?" } },
+  ],
+  'deeper/407-james-3': [
+    { id: 'deeper/239-1-peter-1', reason: { zh: '接着读 · 读彼得前书 1 章：活泼的盼望，在世寄居', en: "Next · Reading 1 Peter 1: a living hope for those living as foreigners" } },
+    { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
+    { id: 'deeper/392-the-wisdom-of-god', reason: { zh: '读深一点 · 神的智慧：“深哉，神丰富的智慧和知识！”', en: "Going deeper · The wisdom of God: “Oh the depth of the riches both of the wisdom and the knowledge of God!”" } },
   ],
 };
 
