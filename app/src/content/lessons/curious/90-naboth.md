@@ -6,7 +6,7 @@ summary:
   zh: "亚哈王想要邻居拿伯的葡萄园，拿伯却说：“我敬畏耶和华，万不敢将我先人留下的产业给你。”亚哈闷闷不乐，王后耶洗别就找人作假见证，害死了拿伯。神差以利亚去对亚哈说：“你杀了人，又得他的产业吗？”本课读列王纪上 21 章，看贪心怎样一步步变成罪，以及神怎样为无力自辩的人伸冤，又怎样回应人的悔改。"
   en: "King Ahab wanted his neighbour Naboth's vineyard, but Naboth said, “May Yahweh forbid me, that I should give the inheritance of my fathers to you!” Ahab sulked, and Queen Jezebel arranged false witnesses to have Naboth killed. God sent Elijah to tell Ahab, “Have you killed and also taken possession?” This lesson reads 1 Kings 21 and sees how covetousness grows step by step into sin, how God defends those who cannot defend themselves, and how he responds to repentance."
 unit: big-story
-order: 45
+order: 46
 minutes: 6
 status: published
 review: checked

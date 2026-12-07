@@ -6,7 +6,7 @@ summary:
   zh: "拿单说过，刀剑必不离开大卫的家。后来，大卫的儿子暗嫩玷辱了妹妹她玛，大卫“甚发怒”，却没有处理。押沙龙恨暗嫩，两年后杀了他，逃到外地。大卫想念押沙龙，却不见他的面。押沙龙后来在城门口收买人心，起兵叛变，最后死在战场上。大卫哭着说：“我儿押沙龙啊！我恨不得替你死。”本课读撒母耳记下 13–18 章，看一个家庭里没有处理的伤痛，怎样一步步变成悲剧。"
   en: "Nathan had said the sword would never depart from David's house. Later David's son Amnon violated his sister Tamar, and David “was very angry,” yet did nothing. Absalom hated Amnon, killed him two years later, and fled. David longed for Absalom but would not see him. Absalom later won people's hearts at the city gate, rebelled, and died in battle. David wept, “My son Absalom! I wish I had died for you.” This lesson reads 2 Samuel 13-18 to see how unaddressed wounds in a family turned step by step into tragedy."
 unit: big-story
-order: 38
+order: 39
 minutes: 7
 status: published
 review: checked

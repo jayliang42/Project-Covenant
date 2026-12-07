@@ -6,7 +6,7 @@ summary:
   zh: "神呼召亚伯拉罕离开家乡，应许借他使万族得福。这个应许经过以撒、雅各和约瑟，一直延续下去。"
   en: "God called Abraham to leave his homeland and promised to bless all nations through him. The promise passed on through Isaac, Jacob, and Joseph."
 unit: big-story
-order: 4
+order: 5
 minutes: 6
 status: published
 review: checked

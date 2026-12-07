@@ -1107,9 +1107,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/125-praise', reason: { zh: '接着读 · 赞美：为神是谁而称颂他', en: "Next · Praise: honoring God for who he is" } },
   ],
   'curious/32-cain-noah-babel': [
-    { id: 'curious/09-abraham-and-the-promise', reason: { zh: '接着读 · 亚伯拉罕：一个家族和一个应许', en: "Next · Abraham: one family and one promise" } },
     { id: 'deeper/11-ancient-near-east', reason: { zh: '读深一点 · 旧约的世界：古代近东背景', en: "Going deeper · The world of the Old Testament" } },
     { id: 'deeper/21-guide-genesis', reason: { zh: '读深一点 · 逐卷导读：创世记', en: "Going deeper · Book guide: Genesis" } },
+    { id: 'curious/167-enoch', reason: { zh: '接着读 · 以诺：与神同行，神将他取去', en: "Next · Enoch: he walked with God, and God took him" } },
   ],
   'deeper/109-the-cross-in-the-roman-world': [
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish?" } },
@@ -4689,6 +4689,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/33-esther', reason: { zh: '接着读 · 以斯帖：没有提到神名字的书', en: "Next · Esther: the book that never names God" } },
     { id: 'curious/48-the-return', reason: { zh: '相关一课 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Related lesson · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
     { id: 'deeper/24-guide-isaiah', reason: { zh: '读深一点 · 逐卷导读：以赛亚书', en: "Going deeper · Book guide: Isaiah" } },
+  ],
+  'curious/167-enoch': [
+    { id: 'curious/09-abraham-and-the-promise', reason: { zh: '接着读 · 亚伯拉罕：一个家族和一个应许', en: "Next · Abraham: one family and one promise" } },
+    { id: 'deeper/141-reading-genealogies', reason: { zh: '读深一点 · 怎样读圣经里的家谱', en: "Going deeper · How to read the genealogies in the Bible" } },
+    { id: 'deeper/234-micah-6', reason: { zh: '相关一课 · 读弥迦书 6 章：神向你所要的是什么', en: "Related lesson · Reading Micah 6: what does God require of you?" } },
   ],
 };
 

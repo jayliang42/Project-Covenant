@@ -6,7 +6,7 @@ summary:
   zh: "尼布甲尼撒站在王宫上夸口：“这大巴比伦不是我用大能大力建为京都的吗？”话还没说完，他就失去了国位，与野地的兽同居。七期过后，他“举目望天”，聪明复归，就称颂至高者。多年以后，伯沙撒用耶路撒冷圣殿的器皿开宴饮酒，墙上忽然出现了写字的指头，当夜他就被杀。本课读但以理书 4–5 章，看两个骄傲的王，一个谦卑下来，一个没有。"
   en: "Nebuchadnezzar boasted on his palace roof, “Is not this great Babylon, which I have built ... by the might of my power?” Before he finished speaking he lost his throne and lived among the animals of the field. After seven periods he “lifted up my eyes to heaven,” his understanding returned, and he blessed the Most High. Years later Belshazzar feasted with vessels taken from the temple in Jerusalem; fingers appeared and wrote on the wall, and that night he was killed. This lesson reads Daniel 4-5: two proud kings, one humbled and one not."
 unit: big-story
-order: 68
+order: 69
 minutes: 7
 status: published
 review: checked

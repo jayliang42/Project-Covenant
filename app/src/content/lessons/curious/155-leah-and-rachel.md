@@ -6,7 +6,7 @@ summary:
   zh: "雅各爱拉结，却在婚礼后发现娶的是利亚。从此两姐妹在同一个家里，一个不被爱，一个没有孩子，彼此嫉妒。神看见利亚的苦情，她给第四个儿子起名叫犹大，说：“这回我要赞美耶和华。”神也顾念拉结，她生了约瑟，后来在生便雅悯的时候死在路上。本课讲这两姐妹的故事，也说明圣经怎样记载这个充满伤痛的家。"
   en: "Jacob loved Rachel, but after the wedding he found he had married Leah. From then on the two sisters lived in one household, one unloved and one childless, envying each other. God saw Leah's affliction, and she named her fourth son Judah, saying, “This time I will praise Yahweh.” God also remembered Rachel; she bore Joseph and later died on the road giving birth to Benjamin. This lesson tells the story of these two sisters and how the Bible records this household full of hurt."
 unit: big-story
-order: 10
+order: 11
 minutes: 7
 status: published
 review: checked

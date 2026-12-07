@@ -6,7 +6,7 @@ summary:
   zh: "古列（和合本在以斯拉记和以赛亚书里译作“塞鲁士”）是波斯王。以赛亚书称他为耶和华的“牧人”和“所膏的”，又说：“你虽不认识我，我也加给你名号。”以斯拉记说，耶和华激动古列的心，他就下诏，让被掳的犹太人回耶路撒冷重建圣殿，并把尼布甲尼撒掠去的圣殿器皿交还。本课看神怎样使用一位外邦君王成就他的应许。"
   en: "Cyrus was a king of Persia. Isaiah calls him Yahweh's “shepherd” and “anointed,” and says, “I have given you a title, though you have not known me.” Ezra says that Yahweh stirred up the spirit of Cyrus, and he issued a decree allowing the exiled Jews to return to Jerusalem and rebuild the temple, and he gave back the temple vessels Nebuchadnezzar had taken. This lesson looks at how God used a foreign king to keep his promise."
 unit: big-story
-order: 69
+order: 70
 minutes: 6
 status: published
 review: checked

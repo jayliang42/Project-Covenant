@@ -6,7 +6,7 @@ summary:
   zh: "以斯帖是被掳后住在波斯的犹太孤女，后来成了王后。当宰相哈曼要灭绝所有犹太人的时候，她冒着生命危险去见王。这本书从头到尾没有直接提到“神”，可是整个故事处处都是巧合和转折。本课读以斯帖的故事，看神怎样在看不见的地方工作。"
   en: "Esther was a Jewish orphan living in Persia after the exile who became queen. When the official Haman plotted to destroy all the Jews, she risked her life to go before the king. The book never directly mentions God, yet the story is full of coincidences and reversals. This lesson reads Esther's story and asks how God works where he cannot be seen."
 unit: big-story
-order: 70
+order: 71
 minutes: 7
 status: published
 review: checked

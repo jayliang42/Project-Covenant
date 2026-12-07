@@ -6,7 +6,7 @@ summary:
   zh: "以色列人快要走完旷野的路，摩押王巴勒害怕了，就花钱请先知巴兰来咒诅他们。路上，巴兰的驴看见了拿着刀的天使，巴兰自己却看不见，驴竟开口说话。到了山顶，巴兰三次张口，说出来的都是祝福。本课读民数记里这个奇特的故事，也介绍一块在约旦出土、提到“比珥的儿子巴兰”的古代铭文。"
   en: "As Israel neared the end of its wilderness journey, Balak king of Moab grew afraid and hired the prophet Balaam to curse them. On the road Balaam's donkey saw an angel with a drawn sword that Balaam himself could not see, and the donkey spoke. On the mountaintops Balaam opened his mouth three times, and each time blessing came out. This lesson reads this unusual story in Numbers and introduces an ancient inscription found in Jordan that names “Balaam son of Beor.”"
 unit: big-story
-order: 18
+order: 19
 minutes: 6
 status: published
 review: checked

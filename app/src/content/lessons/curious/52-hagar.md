@@ -6,7 +6,7 @@ summary:
   zh: "夏甲是撒拉的埃及使女。撒拉不能生育，就把夏甲给了亚伯拉罕，后来又苦待她，她两次被赶到旷野。在旷野里，神的使者找到她，神听见她和孩子的哭声。她给神起了一个名字：“看顾人的神”。本课读这个常被忽略的故事，看神怎样看见被边缘化的人。"
   en: "Hagar was Sarah's Egyptian servant. Because Sarah could not have children, she gave Hagar to Abraham, then mistreated her; twice Hagar ended up in the wilderness. There the angel of the Lord found her, and God heard her and her child's cries. She gave God a name: “a God who sees.” This lesson reads this often-overlooked story and sees how God notices those pushed to the margins."
 unit: big-story
-order: 5
+order: 6
 minutes: 6
 status: published
 review: checked
