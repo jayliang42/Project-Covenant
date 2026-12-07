@@ -2843,6 +2843,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
     { id: 'deeper/121-providence', reason: { zh: '读深一点 · 神的护理：神怎样托住并引导万事', en: "Going deeper · Providence: how God upholds and guides all things" } },
     { id: 'deeper/54-the-attributes-of-god', reason: { zh: '相关一课 · 神是怎样的神：神的属性和几场争论', en: "Related lesson · What is God like? God's attributes and some debates" } },
+    { id: 'seeking/78-does-god-change-his-mind', reason: { zh: '接着读 · 圣经说神“后悔”，神会改变心意吗？', en: "Next · The Bible says God “relented.” Does God change his mind?" } },
   ],
   'seeking/59-believing-with-questions': [
     { id: 'seeking/50-praying-before-believing', reason: { zh: '接着想 · 还没信，可以祷告吗？', en: "Thinking further · Can I pray before I believe?" } },
@@ -4493,6 +4494,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/239-1-peter-1', reason: { zh: '接着读 · 读彼得前书 1 章：活泼的盼望，在世寄居', en: "Next · Reading 1 Peter 1: a living hope for those living as foreigners" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
     { id: 'deeper/392-the-wisdom-of-god', reason: { zh: '读深一点 · 神的智慧：“深哉，神丰富的智慧和知识！”', en: "Going deeper · The wisdom of God: “Oh the depth of the riches both of the wisdom and the knowledge of God!”" } },
+  ],
+  'seeking/78-does-god-change-his-mind': [
+    { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
+    { id: 'deeper/356-the-faithfulness-of-god', reason: { zh: '读深一点 · 神的信实：他应许的，一句也没有落空', en: "Going deeper · The faithfulness of God: not one of his promises has failed" } },
   ],
 };
 
