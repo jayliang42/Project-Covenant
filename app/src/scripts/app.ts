@@ -1787,7 +1787,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
     { id: 'deeper/134-walking-with-a-new-believer', reason: { zh: '相关一课 · 陪伴一位初信的人：一对一的门徒训练', en: "Related lesson · Walking with a new believer: one-to-one discipleship" } },
     { id: 'curious/59-after-the-resurrection', reason: { zh: '背景 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Background · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
-    { id: 'deeper/169-sharing-the-load', reason: { zh: '接着读 · 分担服事：叶忒罗给摩西的建议', en: "Next · Sharing the load: Jethro's advice to Moses" } },
+    { id: 'deeper/373-when-you-dont-know', reason: { zh: '接着读 · 被问倒的时候：可以说“我不知道”', en: "Next · When you are stumped: it is fine to say “I don't know”" } },
   ],
   'curious/62-seven-churches': [
     { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: "Going deeper · How to read Revelation" } },
@@ -4182,6 +4182,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/149-songs-of-ascents', reason: { zh: '接着读 · 上行之诗：诗篇 120–134 篇', en: "Next · The Songs of Ascents: Psalms 120–134" } },
     { id: 'deeper/130-the-anointed-thread', reason: { zh: '读深一点 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Going deeper · The anointed thread: priest, king, prophet, and “Christ”" } },
     { id: 'deeper/363-hebrews-1-2', reason: { zh: '相关一课 · 读希伯来书 1–2 章：神借着他儿子晓谕我们', en: "Related lesson · Reading Hebrews 1–2: God has spoken to us by his Son" } },
+  ],
+  'deeper/373-when-you-dont-know': [
+    { id: 'deeper/169-sharing-the-load', reason: { zh: '接着读 · 分担服事：叶忒罗给摩西的建议', en: "Next · Sharing the load: Jethro's advice to Moses" } },
+    { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才、也肯受教的传道人', en: "Related lesson · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Try it · Original languages and study tools: methods you can use without Hebrew or Greek" } },
   ],
 };
 

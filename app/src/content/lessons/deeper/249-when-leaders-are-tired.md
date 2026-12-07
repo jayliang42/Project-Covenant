@@ -6,7 +6,7 @@ summary:
   zh: "在教会里服事、带小组、照顾别人的人，常常把自己放在最后。圣经里，以利亚累到求死，摩西被岳父提醒“你独自一人办理不了”，保罗说为众教会挂心的事“天天压在我身上”。耶稣也带门徒“到旷野地方去歇一歇”，自己常常退到旷野祷告。本课看圣经怎样看待带领者的疲惫，也提供几个实际的做法。"
   en: "People who serve in church, lead small groups, and care for others often put themselves last. In Scripture, Elijah was so worn out he asked to die; Moses was told by his father-in-law, “You are not able to perform it yourself alone”; Paul said anxiety for all the churches pressed on him daily. Jesus too took his disciples “into a deserted place” to rest, and often withdrew to pray. This lesson looks at how Scripture regards a leader's exhaustion and offers some practical steps."
 unit: leading
-order: 15
+order: 16
 minutes: 6
 status: published
 review: checked
