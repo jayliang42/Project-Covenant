@@ -3169,10 +3169,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/343-2-timothy-3', reason: { zh: '接着读 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Next · Reading 2 Timothy 3: all Scripture is God-breathed" } },
   ],
   'deeper/271-eric-liddell': [
-    { id: 'deeper/39-the-twentieth-century-church', reason: { zh: '接着读 · 20 世纪的教会：五旬节运动、合一运动和南方的增长', en: "Next · The church in the twentieth century: Pentecostalism, ecumenism, and growth in the South" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
     { id: 'deeper/264-hebrews-12', reason: { zh: '相关一课 · 读希伯来书 12 章：存心忍耐，仰望耶稣', en: "Related lesson · Reading Hebrews 12: running with perseverance, looking to Jesus" } },
+    { id: 'deeper/349-gladys-aylward', reason: { zh: '接着读 · 艾伟德：伦敦的女佣、阳城的客栈和带孩子们翻山越岭', en: "Next · Gladys Aylward: a London housemaid, an inn in Yangcheng, and children led over the mountains" } },
   ],
   'curious/117-elisha-at-dothan': [
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '接着读 · 君王、先知和被掳：以色列在等什么？', en: "Next · Kings, prophets, and exile: what was Israel waiting for?" } },
@@ -3992,6 +3992,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '动手做 · 等候神：还没有答案的时候', en: "Try it · Waiting on God: when the answer has not come" } },
     { id: 'new/117-telling-your-story', reason: { zh: '相关一课 · 怎样讲自己信主的经历：简单、真实、指向耶稣', en: "Related lesson · How to tell the story of how you came to faith: simple, true, and pointing to Jesus" } },
+  ],
+  'deeper/349-gladys-aylward': [
+    { id: 'deeper/39-the-twentieth-century-church', reason: { zh: '接着读 · 20 世纪的教会：五旬节运动、合一运动和南方的增长', en: "Next · The church in the twentieth century: Pentecostalism, ecumenism, and growth in the South" } },
+    { id: 'deeper/183-hudson-taylor', reason: { zh: '相关一课 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Related lesson · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
   ],
 };
 
