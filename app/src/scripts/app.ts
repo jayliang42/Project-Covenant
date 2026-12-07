@@ -3350,7 +3350,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/155-reading-in-context', reason: { zh: '动手做 · 读上下文：几节容易被单独拿出来读的经文', en: "Try it · Reading in context: verses easily lifted out of their setting" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
     { id: 'deeper/90-guide-thessalonians', reason: { zh: '读深一点 · 逐卷导读：帖撒罗尼迦前后书', en: "Going deeper · Book guide: 1 and 2 Thessalonians" } },
-    { id: 'curious/128-corinth', reason: { zh: '接着读 · 哥林多：不要怕，只管讲，在这城里我有许多的百姓', en: "Next · Corinth: don't be afraid, speak, for I have many people in this city" } },
+    { id: 'curious/162-the-unknown-god', reason: { zh: '接着读 · 亚略巴古的讲论：保罗向雅典人讲“未识之神”', en: "Next · The speech at the Areopagus: Paul tells the Athenians about the “unknown god”" } },
   ],
   'curious/128-corinth': [
     { id: 'curious/88-apollos', reason: { zh: '接着读 · 亚波罗：有口才、也肯受教的传道人', en: "Next · Apollos: an eloquent preacher who was willing to learn" } },
@@ -4415,6 +4415,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/210-psalms-42-43', reason: { zh: '接着读 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Next · Reading Psalms 42–43: why are you in despair, my soul?" } },
     { id: 'new/97-complaining-and-lament', reason: { zh: '相关一课 · 想抱怨的时候：发怨言和向神倾诉有什么分别？', en: "Related lesson · When you want to complain: grumbling and pouring out your heart to God" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关问题 · 心情低落的时候', en: "Related question · When you feel low" } },
+  ],
+  'curious/162-the-unknown-god': [
+    { id: 'curious/128-corinth', reason: { zh: '接着读 · 哥林多：不要怕，只管讲，在这城里我有许多的百姓', en: "Next · Corinth: don't be afraid, speak, for I have many people in this city" } },
+    { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '读深一点 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Going deeper · Paul in Athens: Stoics, Epicureans, and the gospel" } },
+    { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
   ],
 };
 
