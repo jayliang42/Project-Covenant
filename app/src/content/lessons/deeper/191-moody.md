@@ -6,7 +6,7 @@ summary:
   zh: "慕迪（1837–1899）生在美国麻省北田的农家，十七岁到波士顿在舅舅的鞋店工作，在主日学老师的影响下归信基督。他后来在芝加哥卖鞋，生意很好，1860 年却放下生意，专心传福音。他开主日学，主持基督教青年会，和诗歌作者桑基一起在英美各大城市布道，又在北田开办学校和聚会，在芝加哥创办圣经学院。本课介绍这位没有受过多少神学训练的布道家，也提到不同的人对他的评价。"
   en: "D. L. Moody (1837-1899) was born on a farm in Northfield, Massachusetts. At seventeen he went to work in his uncle's shoe store in Boston, where he came to faith through the influence of his Sunday school teacher. He later prospered selling shoes in Chicago, but in 1860 he gave up business for missionary work. He started a Sunday school, led the Chicago YMCA, held campaigns in the great cities of Britain and America with the hymn writer Ira Sankey, founded schools and conferences at Northfield, and helped found a Bible institute in Chicago. This lesson introduces this evangelist with little formal theological training and notes how people have assessed him."
 unit: church-history
-order: 39
+order: 40
 minutes: 7
 status: published
 review: checked

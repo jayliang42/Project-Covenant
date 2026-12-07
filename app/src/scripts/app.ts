@@ -2858,9 +2858,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/317-john-wesley', reason: { zh: '相关一课 · 约翰·卫斯理：“心里异样地温暖”和马背上的传道人', en: "Related lesson · John Wesley: a heart “strangely warmed” and a preacher on horseback" } },
   ],
   'deeper/226-jan-hus': [
-    { id: 'deeper/15-the-reformation', reason: { zh: '接着读 · 宗教改革', en: "Next · The Reformation" } },
     { id: 'deeper/80-the-english-bible', reason: { zh: '相关一课 · 英文圣经的故事：从威克里夫到钦定本', en: "Related lesson · The story of the English Bible: from Wycliffe to the King James Version" } },
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '相关问题 · 教会做过很多错事，基督教还可信吗？', en: "Related question · The church has done great wrong. Can Christianity still be believed?" } },
+    { id: 'deeper/367-thomas-a-kempis', reason: { zh: '接着读 · 托马斯·厄·肯培：修道院里的抄经人和《效法基督》', en: "Next · Thomas à Kempis: the copyist in the monastery and The Imitation of Christ" } },
   ],
   'deeper/227-ethiopian-church': [
     { id: 'deeper/123-the-desert-fathers', reason: { zh: '接着读 · 旷野教父：安东尼、帕科米乌和修道生活的开始', en: "Next · The Desert Fathers" } },
@@ -4128,6 +4128,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着读 · “信”是什么意思？', en: "Next · What does it mean to \"believe\"?" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Try it · Original languages and study tools: methods you can use without Hebrew or Greek" } },
     { id: 'deeper/80-the-english-bible', reason: { zh: '读深一点 · 英文圣经的故事：从威克里夫到钦定本', en: "Going deeper · The story of the English Bible: from Wycliffe to the King James Version" } },
+  ],
+  'deeper/367-thomas-a-kempis': [
+    { id: 'deeper/15-the-reformation', reason: { zh: '接着读 · 宗教改革：回到圣经，回到恩典', en: "Next · The Reformation: back to Scripture, back to grace" } },
+    { id: 'deeper/246-benedict', reason: { zh: '相关一课 · 本笃和他的会规：祷告、工作、读书和接待', en: "Related lesson · Benedict and his Rule: prayer, work, reading, and hospitality" } },
+    { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
   ],
 };
 

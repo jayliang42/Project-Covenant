@@ -1,0 +1,75 @@
+---
+title:
+  zh: "托马斯·厄·肯培：修道院里的抄经人和《效法基督》"
+  en: "Thomas à Kempis: the copyist in the monastery and The Imitation of Christ"
+summary:
+  zh: "托马斯·厄·肯培（约 1380–1471）生在今天德国的肯彭，少年时到荷兰的代芬特尔求学，后来在兹沃勒附近的一间修道院住了七十多年，抄写书卷、教导初入修道院的人。他抄写过整本圣经至少四次。一般认为《效法基督》出自他手，不过作者是谁仍有争论。这本书语言简朴，教人在日常生活中跟随基督，是基督教文学里影响很大的书之一。"
+  en: "Thomas à Kempis (c. 1380–1471) was born in Kempen, in today's Germany. As a youth he went to study in Deventer in the Netherlands, and later lived for over seventy years in a monastery near Zwolle, copying books and guiding novices. He copied the whole Bible at least four times. He is generally thought to have written The Imitation of Christ, though its authorship is still debated. Written in simple language, the book teaches readers to follow Christ in everyday life and is counted among the most influential works of Christian literature."
+unit: church-history
+order: 21
+minutes: 7
+status: published
+review: checked
+art: secret-room
+sources:
+  - label: { zh: "托马斯·厄·肯培（大英百科全书）", en: "Thomas à Kempis (Britannica)" }
+    url: "https://www.britannica.com/biography/Thomas-a-Kempis"
+  - label: { zh: "托马斯·厄·肯培（维基百科）", en: "Thomas à Kempis (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Thomas_%C3%A0_Kempis"
+  - label: { zh: "托马斯·厄·肯培（基督教经典电子图书馆）", en: "Thomas à Kempis (Christian Classics Ethereal Library)" }
+    url: "https://www.ccel.org/ccel/kempis"
+scripture:
+  - ref: 彼得前书 2:21
+    refEn: 1 Peter 2:21
+    text:
+      zh: "你们蒙召原是为此；因基督也为你们受过苦，给你们留下榜样，叫你们跟随他的脚踪行。"
+      en: "For you were called to this, because Christ also suffered for us, leaving you an example, that you should follow his steps,"
+  - ref: 哥林多前书 11:1
+    refEn: 1 Corinthians 11:1
+    text:
+      zh: "你们该效法我，像我效法基督一样。"
+      en: "Be imitators of me, even as I also am of Christ."
+reflect:
+  - { zh: "托马斯一生大部分时间在做抄写这样安静、重复的工作。你的日常工作里，有哪些平凡的事可以当作服事神来做？", en: "Thomas spent most of his life on quiet, repetitive work such as copying. What ordinary tasks in your daily work could you do as service to God?" }
+  - { zh: "“效法基督”这个说法，对你今天的生活有什么具体的意思？", en: "What does “imitating Christ” mean concretely for your life today?" }
+check:
+  - q: { zh: "托马斯在修道院里主要做什么工作？", en: "What was Thomas's main work in the monastery?" }
+    options:
+      - { zh: "抄写书卷，教导初入修道院的人", en: "Copying manuscripts and guiding novices" }
+      - { zh: "带领军队", en: "Leading armies" }
+      - { zh: "在大学里教天文学", en: "Teaching astronomy at a university" }
+    answer: 0
+    explain: { zh: "根据大英百科全书，他一生致力于抄写书卷和指导初学修士。", en: "According to Britannica, he devoted his life to copying manuscripts and directing novices." }
+  - q: { zh: "关于《效法基督》的作者，下面哪种说法比较准确？", en: "Which statement about the authorship of The Imitation of Christ is most accurate?" }
+    options:
+      - { zh: "一般认为是托马斯写的，但仍有争论", en: "It is generally attributed to Thomas, though this is debated" }
+      - { zh: "毫无疑问是马丁·路德写的", en: "It was certainly written by Martin Luther" }
+      - { zh: "是新约的一卷书", en: "It is a book of the New Testament" }
+    answer: 0
+    explain: { zh: "见“《效法基督》”一段。", en: "See the section “The Imitation of Christ.”" }
+---
+
+## 肯彭来的少年 | A youth from Kempen
+
+托马斯原名托马斯·赫默肯，约 1380 年生在莱茵河地区的肯彭，就在杜塞尔多夫附近；“厄·肯培”的意思就是“从肯彭来的”。大约 1392 年，他跟随哥哥约翰到荷兰的代芬特尔。那里是“共同生活弟兄会”的中心，这是一群过简朴生活、一起祷告和工作的信徒。托马斯在那里跟随弗洛伦修·拉德温斯学习。“中世纪的教会：修道院、托钵修会和经院神学”一课介绍了那个时代的教会。<br>
+Thomas, originally named Thomas Hemerken, was born around 1380 in Kempen in the Rhineland, near Düsseldorf; “à Kempis” means “from Kempen.” About 1392 he followed his brother John to Deventer in the Netherlands. It was the center of the Brethren of the Common Life, a community of believers who lived plain lives and prayed and worked together. There Thomas studied under Florentius Radewyns. The lesson on the medieval church introduces the church of that era.
+
+## 七十多年的修道院生活 | Over seventy years in the monastery
+
+托马斯后来进了兹沃勒附近的阿格尼腾贝格修道院，几乎一直住在那里七十多年。他 1408 年发愿，1413 年被按立为神父。根据大英百科全书，他一生致力于抄写书卷和指导初学修士。维基百科记载，他抄写整本圣经至少四次，其中一部五卷的抄本今天还保存在达姆施塔特。印刷术普及以前，圣经和其他书都要靠人一笔一笔地抄。他也写过讲章、祷告和默想的书，以及几位前辈的传记。他的哥哥约翰晚年在阿纳姆，托马斯在那里照顾他，直到他 1432 年去世。“本笃和他的会规：祷告、工作、读书和接待”一课讲了修道生活的另一个传统。<br>
+Thomas later entered the monastery of Agnietenberg near Zwolle and stayed there almost continually for over seventy years. He took his vows in 1408 and was ordained a priest in 1413. According to Britannica, he devoted his life to copying manuscripts and directing novices. Wikipedia records that he copied the whole Bible at least four times, and that one copy, in five volumes, survives in Darmstadt. Before printing was widespread, the Bible and other books had to be copied by hand, stroke by stroke. He also wrote sermons, books of prayer and meditation, and biographies of several earlier leaders. In his brother John's last years Thomas cared for him in Arnhem until John died in 1432. The lesson on Benedict and his Rule discusses another tradition of monastic life.
+
+## 《效法基督》 | The Imitation of Christ
+
+根据维基百科，1418 到 1427 年间写成的四本小书，后来合在一起，以第一本第一章的题目为名，就是《效法基督》。大英百科全书说，作者是谁“仍有争论”，但很可能是托马斯写的。这本书用简朴的话，劝人看重属灵的事过于物质，谦卑认识自己，在日常生活中跟随基督。大英百科全书说，除了圣经以外，这本书被认为是基督教文学里影响最大的作品之一；基督教经典电子图书馆也说，它是圣经以外翻译最广的基督教书籍。<br>
+According to Wikipedia, four small books written between 1418 and 1427 were later gathered together and named after the title of the first chapter of the first book: The Imitation of Christ. Britannica says the authorship is “in dispute,” but that Thomas probably wrote it. In simple words, the book urges readers to value spiritual things above material ones, to know themselves humbly, and to follow Christ in everyday life. Britannica says that, apart from the Bible, it has been considered one of the most influential works in Christian literature; the Christian Classics Ethereal Library also calls it the most widely translated book in Christian literature after the Bible.
+
+## 跟随他的脚踪行 | Following in his steps
+
+“效法基督”的想法来自圣经。彼得说，基督“给你们留下榜样，叫你们跟随他的脚踪行。”（彼前 2:21）。保罗说：“你们该效法我，像我效法基督一样。”（林前 11:1）。耶稣自己说：“我心里柔和谦卑，你们当负我的轭，学我的样式”（太 11:29）。读《效法基督》这样的古书，可以把它和圣经对照着读：它出自中世纪修道院的环境，有些说法反映那个时代和那个传统。读的时候，可以留意哪些地方和圣经相合。“安静和独处：在神面前静下来”一课讲了在安静中亲近神。<br>
+The idea of imitating Christ comes from the Bible. Peter says Christ left “you an example, that you should follow his steps” (1 Peter 2:21). Paul says, “Be imitators of me, even as I also am of Christ” (1 Corinthians 11:1). Jesus himself says, “learn from me, for I am gentle and humble in heart” (Matthew 11:29). An old book like The Imitation of Christ can be read alongside the Bible: it comes from the setting of a medieval monastery, and some of its expressions reflect that era and that tradition. As you read, you can notice where it agrees with Scripture. The lesson on silence and solitude discusses drawing near to God in quiet.
+
+## 平凡的忠心 | Ordinary faithfulness
+
+托马斯没有做过轰动的事。他没有带领运动，也没有长途宣教；他在同一个地方住了七十多年，抄书、教导、祷告，1471 年 8 月 8 日在修道院去世。可是一般认为出自他手的这本书，几百年来被许多人读。“宗教改革：回到圣经，回到恩典”一课接着讲下一个时代。<br>
+Thomas did nothing dramatic. He led no movement and made no long missionary journeys; he lived in one place for over seventy years, copying, teaching, and praying, and died in the monastery on August 8, 1471. Yet the book generally attributed to him has been read by many people over the centuries. The lesson on the Reformation continues with the next era.
