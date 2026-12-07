@@ -694,7 +694,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/58-leading-prayer-together': [
     { id: 'new/02-learning-to-pray', reason: { zh: '入门 · 怎样祷告', en: "First look · How to pray" } },
-    { id: 'deeper/107-welcoming-newcomers', reason: { zh: '接着读 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Next · Welcoming newcomers" } },
+    { id: 'deeper/342-leading-singing', reason: { zh: '接着读 · 带大家一起唱诗：怎样选歌，怎样带领', en: "Next · Leading people in song: choosing songs and leading them" } },
   ],
   'curious/26-the-promised-land': [
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争', en: "Related question · War in the Old Testament" } },
@@ -1347,6 +1347,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/49-pietism-and-the-awakenings', reason: { zh: '读深一点 · 敬虔运动和大觉醒：重生、小组和复兴', en: "Going deeper · Pietism and the Great Awakening: new birth, small groups, and revival" } },
     { id: 'deeper/195-music-in-the-bible', reason: { zh: '背景 · 圣经里的音乐：琴、鼓、号和歌唱', en: "Background · Music in the Bible: harps, tambourines, trumpets, and song" } },
     { id: 'deeper/312-the-song-thread', reason: { zh: '读深一点 · 歌的主线：从“我要向耶和华歌唱”到“唱新歌”', en: "Going deeper · The song thread: from “I will sing to Yahweh” to “a new song”" } },
+    { id: 'deeper/342-leading-singing', reason: { zh: '读深一点 · 带大家一起唱诗：怎样选歌，怎样带领', en: "Going deeper · Leading people in song: choosing songs and leading them" } },
   ],
   'seeking/35-other-gospels': [
     { id: 'seeking/10-four-gospels', reason: { zh: '背景 · 为什么有四本福音书？它们说法不一样怎么办？', en: "Background · Why four Gospels, and what about the differences?" } },
@@ -3914,6 +3915,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/10-finding-a-church', reason: { zh: '相关一课 · 怎样找一间教会，并在那里扎根', en: "Related lesson · How to find a church and put down roots" } },
     { id: 'new/38-conflict-in-church', reason: { zh: '相关一课 · 教会里有矛盾的时候', en: "Related lesson · When there is conflict in the church" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
+  ],
+  'deeper/342-leading-singing': [
+    { id: 'deeper/107-welcoming-newcomers', reason: { zh: '接着读 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Next · Welcoming newcomers: helping first-time visitors feel at home" } },
+    { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
   ],
 };
 
