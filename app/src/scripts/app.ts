@@ -3812,6 +3812,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
     { id: 'curious/69-rahab', reason: { zh: '背景 · 喇合：窗户上的朱红线绳', en: "Background · Rahab: the scarlet cord in the window" } },
     { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
+    { id: 'deeper/375-going-to-court', reason: { zh: '接着读 · 打官司：信徒可以上法庭吗？', en: "Next · Going to court: may Christians take legal action?" } },
   ],
   'deeper/328-psalm-37': [
     { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '相关问题 · 为什么恶人亨通，好人受苦？', en: "Related question · Why do the wicked prosper while good people suffer?" } },
@@ -4202,6 +4203,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/298-matthew-11', reason: { zh: '接着读 · 读马太福音 11 章：那将要来的是你吗？凡劳苦担重担的人可以到我这里来', en: "Next · Reading Matthew 11: are you the one who comes? Come to me, all who labour" } },
     { id: 'new/119-judging-others', reason: { zh: '动手做 · 论断人的时候：先去掉自己眼中的梁木', en: "Try it · When we judge others: first remove the beam from your own eye" } },
     { id: 'curious/85-parables-of-prayer', reason: { zh: '相关一课 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Related lesson · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
+  ],
+  'deeper/375-going-to-court': [
+    { id: 'new/38-conflict-in-church', reason: { zh: '动手做 · 教会里有矛盾的时候', en: "Try it · When there is conflict in the church" } },
+    { id: 'deeper/294-keeping-the-vulnerable-safe', reason: { zh: '相关一课 · 保护孩子和弱势的人：让教会成为安全的地方', en: "Related lesson · Keeping children and vulnerable people safe: making church a safe place" } },
+    { id: 'deeper/368-the-justice-of-god', reason: { zh: '读深一点 · 神的公义：审判全地的主岂不行公义吗？', en: "Going deeper · The justice of God: shall not the Judge of all the earth do right?" } },
   ],
 };
 

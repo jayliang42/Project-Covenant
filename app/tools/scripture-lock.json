@@ -1185,6 +1185,10 @@
    "“You shall not spread a false report. Don’t join your hand with the wicked to be a malicious witness.",
    "「不可随伙布散谣言；不可与恶人连手妄作见证。"
   ],
+  "Exodus 23:6": [
+   "“You shall not deny justice to your poor people in their lawsuits.",
+   "「不可在穷人争讼的事上屈枉正直。"
+  ],
   "Exodus 23:8": [
    "“You shall take no bribe, for a bribe blinds those who have sight and perverts the words of the righteous.",
    "不可受贿赂；因为贿赂能叫明眼人变瞎了，又能颠倒义人的话。"
@@ -1996,6 +2000,18 @@
   "Deuteronomy 16:9": [
    "You shall count for yourselves seven weeks. From the time you begin to put the sickle to the standing grain you shall begin to count seven weeks.",
    "「你要计算七七日：从你开镰收割禾稼时算起，共计七七日。"
+  ],
+  "Deuteronomy 16:18": [
+   "You shall make judges and officers in all your gates, which Yahweh your God gives you, according to your tribes; and they shall judge the people with righteous judgment.",
+   "「你要在耶和华─你神所赐的各城里，按着各支派设立审判官和官长。他们必按公义的审判判断百姓。"
+  ],
+  "Deuteronomy 16:19": [
+   "You shall not pervert justice. You shall not show partiality. You shall not take a bribe, for a bribe blinds the eyes of the wise and perverts the words of the righteous.",
+   "不可屈枉正直；不可看人的外貌。也不可受贿赂；因为贿赂能叫智慧人的眼变瞎了，又能颠倒义人的话。"
+  ],
+  "Deuteronomy 16:20": [
+   "You shall follow that which is altogether just, that you may live and inherit the land which Yahweh your God gives you.",
+   "你要追求至公至义，好叫你存活，承受耶和华─你神所赐你的地。"
   ],
   "Deuteronomy 17:17": [
    "He shall not multiply wives to himself, that his heart not turn away. He shall not greatly multiply to himself silver and gold.",
@@ -8801,6 +8817,10 @@
    "leave your gift there before the altar, and go your way. First be reconciled to your brother, and then come and offer your gift.",
    "就把礼物留在坛前，先去同弟兄和好，然后来献礼物。"
   ],
+  "Matthew 5:25": [
+   "Agree with your adversary quickly, while you are with him on the way; lest perhaps the prosecutor deliver you to the judge, and the judge deliver you to the officer, and you be cast into prison.",
+   "你同告你的对头还在路上，就赶紧与他和息，恐怕他把你送给审判官，审判官交付衙役，你就下在监里了。"
+  ],
   "Matthew 5:28": [
    "but I tell you that everyone who gazes at a woman to lust after her has committed adultery with her already in his heart.",
    "只是我告诉你们，凡看见妇女就动淫念的，这人心里已经与她犯奸淫了。"
@@ -15097,6 +15117,10 @@
    "As he reasoned about righteousness, self-control, and the judgment to come, Felix was terrified, and answered, “Go your way for this time, and when it is convenient for me, I will summon you.”",
    "保罗讲论公义、节制，和将来的审判。腓力斯甚觉恐惧，说：「你暂且去吧，等我得便再叫你来。」"
   ],
+  "Acts 25:10": [
+   "But Paul said, “I am standing before Caesar’s judgment seat, where I ought to be tried. I have done no wrong to the Jews, as you also know very well.",
+   "保罗说：「我站在凯撒的堂前，这就是我应当受审的地方。我向犹太人并没有行过什么不义的事，这也是你明明知道的。"
+  ],
   "Acts 25:11": [
    "For if I have done wrong and have committed anything worthy of death, I don’t refuse to die; but if none of those things is true that they accuse me of, no one can give me up to them. I appeal to Caesar!”",
    "我若行了不义的事，犯了什么该死的罪，就是死，我也不辞。他们所告我的事若都不实，就没有人可以把我交给他们。我要上告于凯撒。」"
@@ -16032,6 +16056,26 @@
   "I Corinthians 5:7": [
    "Purge out the old yeast, that you may be a new lump, even as you are unleavened. For indeed Christ, our Passover, has been sacrificed in our place.",
    "你们既是无酵的面，应当把旧酵除净，好使你们成为新团；因为我们逾越节的羔羊基督已经被杀献祭了。"
+  ],
+  "I Corinthians 6:1": [
+   "Dare any of you, having a matter against his neighbor, go to law before the unrighteous, and not before the saints?",
+   "你们中间有彼此相争的事，怎敢在不义的人面前求审，不在圣徒面前求审呢？"
+  ],
+  "I Corinthians 6:5": [
+   "I say this to move you to shame. Isn’t there even one wise man among you who would be able to decide between his brothers?",
+   "我说这话是要叫你们羞耻。难道你们中间没有一个智慧人能审断弟兄们的事吗？"
+  ],
+  "I Corinthians 6:6": [
+   "But brother goes to law with brother, and that before unbelievers!",
+   "你们竟是弟兄与弟兄告状，而且告在不信主的人面前。"
+  ],
+  "I Corinthians 6:7": [
+   "Therefore it is already altogether a defect in you, that you have lawsuits one with another. Why not rather be wronged? Why not rather be defrauded?",
+   "你们彼此告状，这已经是你们的大错了。为什么不情愿受欺呢？为什么不情愿吃亏呢？"
+  ],
+  "I Corinthians 6:8": [
+   "No, but you yourselves do wrong and defraud, and that against your brothers.",
+   "你们倒是欺压人、亏负人，况且所欺压所亏负的就是弟兄。"
   ],
   "I Corinthians 6:11": [
    "Some of you were such, but you were washed. But you were sanctified. But you were justified in the name of the Lord Jesus, and in the Spirit of our God.",
