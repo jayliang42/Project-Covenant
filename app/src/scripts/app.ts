@@ -305,7 +305,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/17-justification-and-sanctification': [
     { id: 'seeking/12-grace', reason: { zh: '背景 · 恩典', en: 'Background · Grace' } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 犯了错怎么办', en: 'Related lesson · When you fail' } },
-    { id: 'deeper/321-christians-and-the-law', reason: { zh: '接着读 · 基督徒和旧约的律法：成全、不在律法以下，也要善用律法', en: "Next · Christians and the Old Testament law: fulfilled, not under it, and using it rightly" } },
+    { id: 'deeper/438-what-is-faith', reason: { zh: '接着读 · 信心是什么：知道、认同和信靠', en: "Next · What is faith? Knowing, agreeing, and trusting" } },
   ],
   'deeper/18-understanding-the-atonement': [
     { id: 'curious/12-why-the-cross', reason: { zh: '概览 · 耶稣为什么死在十字架上', en: 'Overview · Why Jesus died on a cross' } },
@@ -4716,6 +4716,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/82-balaam', reason: { zh: '接着读 · 巴兰和他的驴：想咒诅，却说出了祝福', en: "Next · Balaam and his donkey: hired to curse, he spoke blessing" } },
     { id: 'deeper/281-psalm-84', reason: { zh: '读深一点 · 读诗篇 84 篇：你的居所何等可爱', en: "Going deeper · Reading Psalm 84: how lovely are your dwellings" } },
     { id: 'deeper/210-psalms-42-43', reason: { zh: '读深一点 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Going deeper · Reading Psalms 42–43: why are you in despair, my soul?" } },
+  ],
+  'deeper/438-what-is-faith': [
+    { id: 'deeper/321-christians-and-the-law', reason: { zh: '接着读 · 基督徒和旧约的律法：成全、不在律法以下，也要善用律法', en: "Next · Christians and the Old Testament law: fulfilled, not under it, and using it rightly" } },
+    { id: 'deeper/379-james-2', reason: { zh: '相关一课 · 读雅各书 2 章：不可按外貌待人，信心没有行为是死的', en: "Related lesson · Reading James 2: show no partiality; faith without works is dead" } },
+    { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
+    { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
   ],
 };
 
