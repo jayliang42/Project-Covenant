@@ -578,7 +578,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/38-reading-the-gospels': [
     { id: 'deeper/25-guide-mark', reason: { zh: '动手做 · 用这些方法读马可福音', en: "Try it · Use these methods on Mark" } },
-    { id: 'deeper/274-matthew-6', reason: { zh: '接着读 · 读马太福音 6 章：在暗中察看的父', en: "Next · Reading Matthew 6: the Father who sees in secret" } },
+    { id: 'deeper/350-matthew-5-beatitudes', reason: { zh: '接着读 · 读马太福音 5:1-12：八福，谁是有福的人', en: "Next · Reading Matthew 5:1-12: the Beatitudes, who is blessed" } },
   ],
   'deeper/39-the-twentieth-century-church': [
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '接着读 · 恩赐今天还有吗：各传统的看法', en: "Next · Are the gifts still given today?" } },
@@ -1152,6 +1152,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/07-what-jesus-taught', reason: { zh: '背景 · 耶稣教导了什么：登山宝训与比喻', en: "Background · What Jesus taught" } },
     { id: 'deeper/71-guide-matthew', reason: { zh: '读深一点 · 逐卷导读：马太福音', en: "Going deeper · Book guide: Matthew" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments" } },
+    { id: 'deeper/350-matthew-5-beatitudes', reason: { zh: '读深一点 · 读马太福音 5:1-12：八福，谁是有福的人', en: "Going deeper · Reading Matthew 5:1-12: the Beatitudes, who is blessed" } },
   ],
   'deeper/114-coins-in-the-new-testament': [
     { id: 'new/17-money-and-giving', reason: { zh: '相关一课 · 金钱和奉献', en: "Related lesson · Money and giving" } },
@@ -3997,6 +3998,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/39-the-twentieth-century-church', reason: { zh: '接着读 · 20 世纪的教会：五旬节运动、合一运动和南方的增长', en: "Next · The church in the twentieth century: Pentecostalism, ecumenism, and growth in the South" } },
     { id: 'deeper/183-hudson-taylor', reason: { zh: '相关一课 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Related lesson · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+  ],
+  'deeper/350-matthew-5-beatitudes': [
+    { id: 'deeper/274-matthew-6', reason: { zh: '接着读 · 读马太福音 6 章：在暗中察看的父', en: "Next · Reading Matthew 6: the Father who sees in secret" } },
+    { id: 'curious/34-sermon-on-the-mount', reason: { zh: '相关一课 · 登山宝训：一段一段读马太福音 5–7 章', en: "Related lesson · The Sermon on the Mount: reading Matthew 5–7 section by section" } },
   ],
 };
 
