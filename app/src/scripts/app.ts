@@ -3962,7 +3962,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/343-2-timothy-3': [
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
     { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
-    { id: 'deeper/363-hebrews-1-2', reason: { zh: '接着读 · 读希伯来书 1–2 章：神借着他儿子晓谕我们', en: "Next · Reading Hebrews 1–2: God has spoken to us by his Son" } },
+    { id: 'deeper/426-2-timothy-4', reason: { zh: '接着读 · 读提摩太后书 4 章：那美好的仗我已经打过了', en: "Next · Reading 2 Timothy 4: I have fought the good fight" } },
   ],
   'deeper/344-john-calvin': [
     { id: 'deeper/247-council-of-trent', reason: { zh: '接着读 · 特兰托会议：天主教会对宗教改革的回应', en: "Next · The Council of Trent: the Catholic Church's response to the Reformation" } },
@@ -4600,6 +4600,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/212-psalm-22', reason: { zh: '接着读 · 读诗篇 22 篇：我的神，我的神！为什么离弃我？', en: "Next · Reading Psalm 22: my God, my God, why have you forsaken me?" } },
     { id: 'curious/143-the-golden-calf', reason: { zh: '背景 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Background · The golden calf and Moses' prayer: a merciful and gracious God" } },
     { id: 'deeper/208-psalm-103', reason: { zh: '相关一课 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Related lesson · Reading Psalm 103: praise Yahweh, my soul" } },
+  ],
+  'deeper/426-2-timothy-4': [
+    { id: 'deeper/363-hebrews-1-2', reason: { zh: '接着读 · 读希伯来书 1–2 章：神借着他儿子晓谕我们', en: "Next · Reading Hebrews 1–2: God has spoken to us by his Son" } },
+    { id: 'curious/102-pauls-co-workers', reason: { zh: '背景 · 保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马', en: "Background · Paul's co-workers: Epaphroditus, Epaphras, Onesiphorus, Mark, and Demas" } },
+    { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
+    { id: 'deeper/410-the-crown-thread', reason: { zh: '读深一点 · 冠冕的主线：从“荣耀尊贵为冠冕”到荆棘冠冕和生命的冠冕', en: "Going deeper · The crown thread: from “crowned with glory and honor” to the crown of thorns and the crown of life" } },
+    { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
   ],
 };
 
