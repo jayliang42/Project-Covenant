@@ -6,7 +6,7 @@ summary:
   zh: "有人说，耶稣只是一位犹太教师，是保罗把他变成了神，创立了基督教。尼采、罗素等人都表达过类似的看法。可是保罗自己说，他把“所领受的”传给别人；他去见过彼得和主的兄弟雅各，耶路撒冷的“柱石”也向他行相交之礼。本课介绍这个说法和它受到的回应，也看保罗书信里比他更早的传统。"
   en: "Some say Jesus was only a Jewish teacher, and that Paul turned him into a god and founded Christianity. Nietzsche and Bertrand Russell, among others, voiced similar ideas. Yet Paul himself says he handed on what he had “received”; he visited Peter and James the Lord's brother, and the “pillars” in Jerusalem gave him the right hand of fellowship. This lesson introduces the claim and the responses to it, and looks at traditions in Paul's letters that are older than Paul."
 unit: history
-order: 15
+order: 16
 minutes: 7
 status: published
 review: checked

@@ -177,6 +177,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/08-how-to-look-up-a-verse', reason: { zh: '动手做 · 选一卷福音书开始读', en: 'Try it · Pick a Gospel and start reading' } },
     { id: 'seeking/35-other-gospels', reason: { zh: '接着想 · 其他的“福音书”呢？多马福音、犹大福音和新约正典', en: "Thinking further · What about the other “gospels”?" } },
     { id: 'seeking/42-the-virgin-birth', reason: { zh: '接着想 · 童女怀孕：圣经怎样说，学者怎样争论？', en: "Thinking further · The virgin birth: what Scripture says and what scholars debate" } },
+    { id: 'seeking/77-who-wrote-the-gospels', reason: { zh: '接着读 · 福音书是谁写的？什么时候写的？', en: "Next · Who wrote the Gospels, and when?" } },
   ],
   'seeking/11-what-is-sin': [
     { id: 'seeking/12-grace', reason: { zh: '接着读 · 恩典', en: 'Next · Grace' } },
@@ -4420,6 +4421,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/128-corinth', reason: { zh: '接着读 · 哥林多：不要怕，只管讲，在这城里我有许多的百姓', en: "Next · Corinth: don't be afraid, speak, for I have many people in this city" } },
     { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '读深一点 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Going deeper · Paul in Athens: Stoics, Epicureans, and the gospel" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+  ],
+  'seeking/77-who-wrote-the-gospels': [
+    { id: 'seeking/42-the-virgin-birth', reason: { zh: '接着读 · 童女怀孕：圣经怎样说，学者怎样争论？', en: "Next · The virgin birth: what Scripture says and what scholars debate" } },
+    { id: 'seeking/04-what-history-can-show', reason: { zh: '背景 · 历史与考古能说明什么、不能说明什么', en: "Background · What history and archaeology can and cannot show" } },
+    { id: 'seeking/75-who-wrote-pauls-letters', reason: { zh: '相关问题 · 保罗书信都是保罗写的吗？学者怎样讨论作者问题', en: "Related question · Did Paul write all the letters under his name? How scholars discuss authorship" } },
   ],
 };
 

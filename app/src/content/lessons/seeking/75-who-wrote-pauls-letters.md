@@ -6,7 +6,7 @@ summary:
   zh: "新约里有十三封书信开头写着“保罗”，希伯来书却没有署名。学者对这些书信的作者有不同看法：七封书信几乎没有人怀疑是保罗写的；以弗所书、歌罗西书、帖撒罗尼迦后书有争议；提摩太前后书和提多书争议最大。也有许多学者主张传统的看法。本课说明学者用什么方法讨论作者问题、各方的主要理由，以及这对读圣经有什么影响。"
   en: "Thirteen New Testament letters open with the name “Paul,” while Hebrews is unsigned. Scholars hold different views about the authorship of these letters: hardly anyone doubts that Paul wrote seven of them; Ephesians, Colossians, and 2 Thessalonians are disputed; 1 and 2 Timothy and Titus are the most disputed. Many scholars also defend the traditional view. This lesson explains the methods scholars use to discuss authorship, the main reasons on each side, and what this means for reading the Bible."
 unit: history
-order: 11
+order: 12
 minutes: 8
 status: published
 review: checked
