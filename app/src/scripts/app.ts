@@ -138,6 +138,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/11-what-is-sin', reason: { zh: '相关问题 · 圣经说的罪是什么', en: 'Related question · What the Bible means by sin' } },
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '相关一课 · 信经里的受难和复活', en: 'Related lesson · The suffering and resurrection in the Creed' } },
     { id: 'seeking/66-why-not-just-forgive', reason: { zh: '相关问题 · 神既然有能力，为什么不直接饶恕？耶稣为什么一定要死？', en: "Related question · If God is all-powerful, why does forgiveness need the cross? Why did Jesus have to die?" } },
+    { id: 'curious/168-joseph-and-nicodemus', reason: { zh: '接着读 · 亚利马太的约瑟和尼哥底母：安葬耶稣的两个人', en: "Next · Joseph of Arimathea and Nicodemus: the two men who buried Jesus" } },
   ],
   'curious/13-the-empty-tomb': [
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 历史学家怎样看复活', en: 'Checking the evidence · How historians see the resurrection' } },
@@ -4694,6 +4695,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '接着读 · 亚伯拉罕：一个家族和一个应许', en: "Next · Abraham: one family and one promise" } },
     { id: 'deeper/141-reading-genealogies', reason: { zh: '读深一点 · 怎样读圣经里的家谱', en: "Going deeper · How to read the genealogies in the Bible" } },
     { id: 'deeper/234-micah-6', reason: { zh: '相关一课 · 读弥迦书 6 章：神向你所要的是什么', en: "Related lesson · Reading Micah 6: what does God require of you?" } },
+  ],
+  'curious/168-joseph-and-nicodemus': [
+    { id: 'curious/13-the-empty-tomb', reason: { zh: '接着读 · 第三天的早晨：耶稣复活了', en: "Next · The morning of the third day: Jesus is risen" } },
+    { id: 'deeper/364-john-3', reason: { zh: '相关一课 · 读约翰福音 3 章：重生、神爱世人、他必兴旺', en: "Related lesson · Reading John 3: born anew, God so loved the world, he must increase" } },
+    { id: 'deeper/421-isaiah-53', reason: { zh: '读深一点 · 读以赛亚书 53 章：他为我们的过犯受害', en: "Going deeper · Reading Isaiah 53: he was pierced for our transgressions" } },
   ],
 };
 
