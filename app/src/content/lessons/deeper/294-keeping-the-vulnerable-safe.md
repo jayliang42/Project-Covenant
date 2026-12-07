@@ -6,7 +6,7 @@ summary:
   zh: "耶稣说“让小孩子到我这里来”，也严厉警告使小子跌倒的人。教会接待孩子、老人和其他容易受伤害的人，就有责任保护他们。本课从圣经看神怎样看重弱小的人，也介绍许多教会采用的一些基本做法，以及发现问题时应当怎样做。"
   en: "Jesus said, “Allow the little children to come to me,” and gave a stern warning to anyone who causes a little one to stumble. A church that welcomes children, older people, and others who are easily harmed has a duty to protect them. This lesson looks at how God values the vulnerable, introduces some basic practices many churches follow, and explains what to do when there is a concern."
 unit: leading
-order: 10
+order: 11
 minutes: 7
 status: published
 review: checked

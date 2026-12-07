@@ -6,7 +6,7 @@ summary:
   zh: "保罗写信给提摩太和提多，告诉他们怎样选立监督和执事。他列出的条件，大多数是品格：无可指责、有节制、乐意接待人、不贪财、好好管理自己的家、在教外有好名声。能力只占一小部分。本课读这几段经文，看教会怎样选立带领者，带领者怎样看守自己，教会又怎样保护大家。"
   en: "Paul wrote to Timothy and Titus about choosing overseers and deacons. Most of the qualifications he lists concern character: being without reproach, self-controlled, hospitable, free from the love of money, managing one's own household well, and having a good reputation with outsiders. Ability makes up only a small part. This lesson reads these passages to see how a church chooses leaders, how leaders watch over themselves, and how the church protects everyone."
 unit: leading
-order: 18
+order: 19
 minutes: 8
 status: published
 review: checked

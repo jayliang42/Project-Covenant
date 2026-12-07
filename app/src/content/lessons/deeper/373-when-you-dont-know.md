@@ -6,7 +6,7 @@ summary:
   zh: "带查经、陪伴初信的人或回答朋友问题的时候，总会遇到答不上来的问题。圣经说：“隐秘的事是属耶和华我们神的；惟有明显的事是永远属我们和我们子孙的。”保罗也说：“我如今所知道的有限。”本课谈被问倒的时候怎样诚实地回应、一起去查考，也看百基拉和亚居拉怎样私下帮助亚波罗，以及怎样分辨哪些事圣经说得清楚、哪些事基督徒有不同看法。"
   en: "When you lead a Bible study, walk with a new believer, or answer a friend's questions, you will meet questions you cannot answer. Scripture says, “The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever.” Paul also says, “Now I know in part.” This lesson looks at how to respond truthfully when you are stumped and look into the question together, at how Priscilla and Aquila quietly helped Apollos, and at telling apart what Scripture says clearly from what Christians hold differing views on."
 unit: leading
-order: 14
+order: 15
 minutes: 6
 status: published
 review: checked

@@ -3951,8 +3951,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
   ],
   'deeper/342-leading-singing': [
-    { id: 'deeper/107-welcoming-newcomers', reason: { zh: '接着读 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Next · Welcoming newcomers: helping first-time visitors feel at home" } },
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
+    { id: 'deeper/414-leading-a-gathering', reason: { zh: '接着读 · 怎样主持一次聚会：预备、次序和祝福', en: "Next · How to lead a gathering: preparation, order, and blessing" } },
   ],
   'curious/150-micaiah': [
     { id: 'curious/51-elisha-and-naaman', reason: { zh: '接着读 · 以利沙和乃缦：在约旦河里沐浴七回', en: "Next · Elisha and Naaman: washing seven times in the Jordan" } },
@@ -4534,6 +4534,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/231-deuteronomy-6', reason: { zh: '接着读 · 读申命记 6 章：以色列啊，你要听', en: "Next · Reading Deuteronomy 6: hear, Israel" } },
     { id: 'curious/163-the-plagues-and-passover', reason: { zh: '背景 · 十样灾和逾越节：“容我的百姓去”', en: "Background · The ten plagues and the Passover: “Let my people go”" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
+  ],
+  'deeper/414-leading-a-gathering': [
+    { id: 'deeper/107-welcoming-newcomers', reason: { zh: '接着读 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Next · Welcoming newcomers: helping first-time visitors feel at home" } },
+    { id: 'deeper/384-forms-of-worship', reason: { zh: '背景 · 崇拜的方式：礼仪传统和比较自由的敬拜', en: "Background · Ways of worship: liturgical traditions and freer forms" } },
+    { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
   ],
 };
 
