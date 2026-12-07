@@ -4402,6 +4402,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/140-the-seed-thread', reason: { zh: '相关一课 · 后裔主线：从“女人的后裔”到“一粒麦子”', en: "Related lesson · The offspring thread: from “her offspring” to “a grain of wheat”" } },
     { id: 'deeper/364-john-3', reason: { zh: '读深一点 · 读约翰福音 3 章：重生、神爱世人、他必兴旺', en: "Going deeper · Reading John 3: born anew, God so loved the world, he must increase" } },
     { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '相关问题 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Related question · Angels, the devil, and spiritual warfare: what the Bible says" } },
+    { id: 'deeper/405-the-altar-thread', reason: { zh: '接着读 · 祭坛的主线：从挪亚筑坛到“我们有一祭坛”', en: "Next · The altar thread: from Noah's altar to “We have an altar”" } },
   ],
   'deeper/396-purgatory-across-traditions': [
     { id: 'deeper/338-can-salvation-be-lost', reason: { zh: '接着读 · 得救以后还会失去救恩吗？各传统的看法', en: "Next · Can salvation be lost? How the traditions see it" } },
@@ -4477,6 +4478,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/20-the-last-week', reason: { zh: '接着读 · 耶稣的最后一周：从进城到空坟墓', en: "Next · The last week of Jesus: from the entry to the empty tomb" } },
     { id: 'curious/92-mary-and-martha', reason: { zh: '相关一课 · 马大和马利亚：忙着伺候和坐在脚前', en: "Related lesson · Martha and Mary: busy serving and sitting at his feet" } },
     { id: 'deeper/114-coins-in-the-new-testament', reason: { zh: '背景 · 新约里的钱：一钱银子、他连得和寡妇的两个小钱', en: "Background · Money in the New Testament: the denarius, the talent, and the widow's two coins" } },
+  ],
+  'deeper/405-the-altar-thread': [
+    { id: 'deeper/202-the-blood-thread', reason: { zh: '相关一课 · 血的主线：从亚伯的血到“说的比亚伯的血更美”', en: "Related lesson · The blood thread: from Abel's blood to blood that “speaks better than that of Abel”" } },
+    { id: 'deeper/371-the-incense-thread', reason: { zh: '相关一课 · 香的主线：从会幕的香坛到“众圣徒的祈祷”', en: "Related lesson · The incense thread: from the altar of incense to “the prayers of the saints”" } },
+    { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
   ],
 };
 
