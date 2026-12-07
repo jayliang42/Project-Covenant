@@ -6,7 +6,7 @@ summary:
   zh: "哥林多后书 5 章接着 4 章“我们有这宝贝放在瓦器里”往下讲：我们现在住在会拆毁的“帐棚”里，盼望神所造的永远的房屋；我们行事为人凭着信心，不凭着眼见。保罗说，基督的爱激励他，“若有人在基督里，他就是新造的人”；神借着基督使人与他和好，又把劝人与神和好的职分交给信徒。本课一段一段地读这一章。"
   en: "2 Corinthians 5 continues from chapter 4's “treasure in clay vessels”: we now live in a “tent” that will be taken down, longing for the eternal house God has made; we walk by faith, not by sight. Paul says the love of Christ constrains him; “if anyone is in Christ, he is a new creation”; God reconciled people to himself through Christ and gave believers the ministry of reconciliation. This lesson reads the chapter section by section."
 unit: reading-books
-order: 91
+order: 92
 minutes: 7
 status: published
 review: checked

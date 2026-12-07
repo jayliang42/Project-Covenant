@@ -2935,7 +2935,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/237-isaiah-55': [
     { id: 'deeper/122-the-water-thread', reason: { zh: '读深一点 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Going deeper · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
-    { id: 'deeper/389-isaiah-61', reason: { zh: '接着读 · 读以赛亚书 61 章：主耶和华的灵在我身上，喜乐油代替悲哀', en: "Next · Reading Isaiah 61: the Spirit of the Lord is on me; the oil of joy for mourning" } },
+    { id: 'deeper/404-isaiah-58', reason: { zh: '接着读 · 读以赛亚书 58 章：神所拣选的禁食', en: "Next · Reading Isaiah 58: the fast that God has chosen" } },
   ],
   'deeper/238-ephesians-6': [
     { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '读深一点 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Going deeper · Angels, the devil, and spiritual warfare: what the Bible says" } },
@@ -4467,6 +4467,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '接着读 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Next · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
     { id: 'curious/136-paul-arrested-in-jerusalem', reason: { zh: '相关一课 · 保罗在耶路撒冷被捕：“放心吧！”和一个报信的外甥', en: "Related lesson · Paul arrested in Jerusalem: “Cheer up!” and a nephew who brought word" } },
     { id: 'deeper/291-philippians-3', reason: { zh: '读深一点 · 读腓立比书 3 章：忘记背后，努力面前，向着标竿直跑', en: "Going deeper · Reading Philippians 3: forgetting what is behind, I press on toward the goal" } },
+  ],
+  'deeper/404-isaiah-58': [
+    { id: 'deeper/389-isaiah-61', reason: { zh: '接着读 · 读以赛亚书 61 章：主耶和华的灵在我身上，喜乐油代替悲哀', en: "Next · Reading Isaiah 61: the Spirit of the Lord is on me; the oil of joy for mourning" } },
+    { id: 'new/27-fasting', reason: { zh: '相关一课 · 禁食：为什么，怎样做', en: "Related lesson · Fasting: why and how" } },
+    { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
   ],
 };
 
