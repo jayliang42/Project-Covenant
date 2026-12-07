@@ -1,0 +1,71 @@
+---
+title:
+  zh: "敬畏神的外邦人：哥尼流、吕底亚和会堂里的“敬拜神的人”"
+  en: "God-fearing Gentiles: Cornelius, Lydia, and the “worshipers of God” in the synagogue"
+summary:
+  zh: "使徒行传里常常提到一群“敬畏神的人”或“敬拜神的人”：百夫长哥尼流、卖紫色布的吕底亚、住在会堂隔壁的提多犹士都。他们不是犹太人，却相信以色列的神，常到会堂听经。学者一般称他们为“敬畏神者”。本课介绍这群人，看他们在福音传到外邦人的过程中扮演了什么角色。"
+  en: "Acts often mentions people who “feared God” or “worshiped God”: the centurion Cornelius, Lydia the seller of purple, and Titius Justus, whose house was next to the synagogue. They were not Jews, yet they believed in the God of Israel and often went to the synagogue to hear the Scriptures. Scholars usually call them “God-fearers.” This lesson introduces these people and looks at the part they played as the gospel spread to the Gentiles."
+unit: background
+order: 14
+minutes: 7
+status: published
+review: checked
+art: voices-together
+sources:
+  - label: { zh: "敬畏神者（维基百科）", en: "Godfearers (Wikipedia)" }
+    url: "https://www.wikiwand.com/en/articles/Godfearers"
+scripture:
+  - ref: 使徒行传 10:1-2
+    refEn: Acts 10:1-2
+    text:
+      zh: "在凯撒利亚有一个人，名叫哥尼流，是“意大利营”的百夫长。他是个虔诚人，他和全家都敬畏神，多多赒济百姓，常常祷告神。"
+      en: "Now there was a certain man in Caesarea, Cornelius by name, a centurion of what was called the Italian Regiment, a devout man, and one who feared God with all his house, who gave gifts for the needy generously to the people, and always prayed to God."
+  - ref: 使徒行传 13:26
+    refEn: Acts 13:26
+    text:
+      zh: "“弟兄们，亚伯拉罕的子孙和你们中间敬畏神的人哪，这救世的道是传给我们的。"
+      en: "Brothers, children of the stock of Abraham, and those among you who fear God, the word of this salvation is sent out to you."
+reflect:
+  - { zh: "哥尼流还没有认识耶稣，已经在祷告、帮助穷人。你身边有没有对信仰有兴趣、却还没有信的人？你可以怎样陪伴他？", en: "Before Cornelius knew Jesus, he was already praying and helping the poor. Is there someone around you who is interested in faith but has not yet believed? How could you walk with them?" }
+  - { zh: "“主就开导她的心。”你认为神现在怎样开导人的心？", en: "“The Lord opened her heart.” How do you think God opens people's hearts today?" }
+check:
+  - q: { zh: "哥尼流是什么人？", en: "Who was Cornelius?" }
+    options:
+      - { zh: "一位敬畏神的罗马百夫长", en: "A God-fearing Roman centurion" }
+      - { zh: "耶路撒冷的大祭司", en: "The high priest in Jerusalem" }
+      - { zh: "一位犹太法利赛人", en: "A Jewish Pharisee" }
+    answer: 0
+    explain: { zh: "见使徒行传 10:1-2。", en: "See Acts 10:1-2." }
+  - q: { zh: "保罗在彼西底的安提阿讲道时，称呼哪两群听众？", en: "When Paul preached in Pisidian Antioch, which two groups did he address?" }
+    options:
+      - { zh: "以色列人和一切敬畏神的人", en: "Israelites and all who fear God" }
+      - { zh: "罗马人和希腊人", en: "Romans and Greeks" }
+      - { zh: "祭司和利未人", en: "Priests and Levites" }
+    answer: 0
+    explain: { zh: "见使徒行传 13:16。", en: "See Acts 13:16." }
+---
+
+## 会堂里的外邦人 | Gentiles in the synagogue
+
+保罗在彼西底的安提阿会堂讲道，开口就说：“以色列人和一切敬畏神的人，请听。”（徒 13:16）。后来他又说：“亚伯拉罕的子孙和你们中间敬畏神的人哪，这救世的道是传给我们的。”（徒 13:26）。会堂里除了犹太人，还有一些外邦人。根据维基百科的介绍，学者把这些人称为“敬畏神者”：他们是同情犹太教的外邦人，遵守一部分犹太的规矩，却没有完全归入犹太教，例如没有受割礼。“会堂：耶稣和保罗讲道的地方”一课介绍了会堂。<br>
+In the synagogue at Pisidian Antioch Paul began, “Men of Israel, and you who fear God, listen” (Acts 13:16). Later he said, “Brothers, children of the stock of Abraham, and those among you who fear God, the word of this salvation is sent out to you” (Acts 13:26). Besides Jews, there were some Gentiles in the synagogue. According to Wikipedia, scholars call these people “God-fearers”: Gentiles sympathetic to Judaism who kept some Jewish practices without fully converting, for example without being circumcised. The lesson on the synagogue introduces the synagogue.
+
+## 哥尼流 | Cornelius
+
+在凯撒利亚有一个百夫长，名叫哥尼流。“他是个虔诚人，他和全家都敬畏神，多多赒济百姓，常常祷告神。”（徒 10:2）。他派来的人对彼得说，哥尼流“是个义人，敬畏神，为犹太通国所称赞”（徒 10:22）。福音书里也有一位百夫长，犹太人的长老说他“爱我们的百姓，给我们建造会堂”（路 7:5）。彼得到了哥尼流家里，说：“各国中那敬畏主、行义的人都为主所悦纳。”（徒 10:35）。“彼得和哥尼流：神不偏待人”和“百夫长：新约里的罗马军官”两课讲了这些人。<br>
+In Caesarea there was a centurion named Cornelius, “a devout man, and one who feared God with all his house, who gave gifts for the needy generously to the people, and always prayed to God” (Acts 10:2). His messengers told Peter that Cornelius was “a righteous man and one who fears God, and well spoken of by all the nation of the Jews” (Acts 10:22). The Gospels also tell of a centurion whom the Jewish elders described this way: “he loves our nation, and he built our synagogue for us” (Luke 7:5). When Peter came to Cornelius' house, he said that “in every nation he who fears him and works righteousness is acceptable to him” (Acts 10:35). The lessons on Peter and Cornelius and on centurions tell about these men.
+
+## 吕底亚和提多犹士都 | Lydia and Titius Justus
+
+在腓立比的河边，保罗遇见一位“卖紫色布疋的妇人，名叫吕底亚，是推雅推喇城的人，素来敬拜神。她听见了，主就开导她的心，叫她留心听保罗所讲的话。”（徒 16:14）。在帖撒罗尼迦，“有许多虔敬的希腊人”附从保罗（徒 17:4）。在哥林多，保罗离开会堂以后，到了提多犹士都家中，“是敬拜神的，他的家靠近会堂。”（徒 18:7）。这些人早已认识以色列的神，熟悉旧约，所以很快就能明白耶稣是旧约所应许的那一位。“腓立比：一个城里的三个人”一课讲了吕底亚。<br>
+By the river at Philippi Paul met “a certain woman named Lydia, a seller of purple, of the city of Thyatira, one who worshiped God,” and “The Lord opened her heart to listen to the things which were spoken by Paul” (Acts 16:14). In Thessalonica “the devout Greeks a great multitude” joined Paul (Acts 17:4). In Corinth, after Paul left the synagogue, he went to the house of a man named Justus, “one who worshiped God, whose house was next door to the synagogue” (Acts 18:7). These people already knew the God of Israel and were familiar with the Old Testament, so they could quickly understand that Jesus was the one the Old Testament had promised. The lesson on Philippi tells about Lydia.
+
+## 学者的讨论 | The scholarly discussion
+
+学者对“敬畏神者”有一些讨论。在小亚细亚的阿芙洛狄西亚等地发现的铭文里，出现了“敬畏神者”这个词，这些铭文常被学者引用来讨论这群人。也有学者，例如克拉贝尔（A. Thomas Kraabel），对使徒行传的描写提出质疑；还有学者指出，这个词在不同时代、不同地方的意思可能不一样。多数学者认为，这群人在早期教会的发展中很重要。<br>
+Scholars have discussed the “God-fearers” in various ways. Inscriptions found at Aphrodisias in Asia Minor and elsewhere use the term, and scholars often cite these inscriptions in discussing this group. Some scholars, such as A. Thomas Kraabel, have questioned the picture in Acts; others point out that the term may have meant different things in different times and places. Most scholars think this group was important in the growth of the early church.
+
+## 不用先成为犹太人 | No need to become Jews first
+
+许多外邦人被犹太人的一神信仰和道德吸引，却因为割礼和许多规矩，没有完全加入犹太教。保罗传的福音告诉他们，可以借着信耶稣成为神的子民，不必先受割礼。耶路撒冷会议的决定是：“不可难为那归服神的外邦人”（徒 15:19）。许多学者认为，这是福音在外邦人中快速传开的原因之一。“耶路撒冷会议：外邦人要先守律法吗？”一课讲了这次会议。<br>
+Many Gentiles were drawn to Jewish belief in one God and to Jewish ethics, yet did not fully join Judaism because of circumcision and many other requirements. Paul's gospel told them that through faith in Jesus they could become God's people without first being circumcised. The Jerusalem council decided, “we don’t trouble those from among the Gentiles who turn to God” (Acts 15:19). Many scholars think this was one reason the gospel spread quickly among the Gentiles. The lesson on the Jerusalem council tells about this meeting.

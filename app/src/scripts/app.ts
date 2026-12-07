@@ -1125,8 +1125,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/03-second-temple-world', reason: { zh: '背景 · 新约背后的第二圣殿与罗马世界', en: "Background · The Second Temple and Roman world behind the New Testament" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '相关一课 · 为什么每周聚会：主日崇拜里有什么', en: "Related lesson · Why gather every week: what happens in Sunday worship" } },
     { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '相关一课 · 法利赛人和撒都该人：福音书里的几群人', en: "Related lesson · Pharisees and Sadducees: groups we meet in the Gospels" } },
-    { id: 'deeper/251-the-temple-in-jesus-day', reason: { zh: '接着读 · 耶稣时代的圣殿：外院、栏杆和所罗门的廊下', en: "Next · The temple in Jesus' day: the outer court, the barrier, and Solomon's porch" } },
     { id: 'curious/142-cyprus-and-pisidian-antioch', reason: { zh: '相关一课 · 塞浦路斯和彼西底的安提阿：第一次出去传福音', en: "Related lesson · Cyprus and Pisidian Antioch: the first journey out" } },
+    { id: 'deeper/412-god-fearers', reason: { zh: '接着读 · 敬畏神的外邦人：哥尼流、吕底亚和会堂里的“敬拜神的人”', en: "Next · God-fearing Gentiles: Cornelius, Lydia, and the “worshipers of God” in the synagogue" } },
   ],
   'deeper/111-the-wisdom-thread': [
     { id: 'deeper/07-reading-psalms-and-wisdom', reason: { zh: '背景 · 怎样读诗篇和智慧书', en: "Background · Reading the Psalms and wisdom books" } },
@@ -4524,6 +4524,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/336-romans-3', reason: { zh: '接着读 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Next · Reading Romans 3: all have sinned, and are justified freely" } },
     { id: 'deeper/165-how-god-reveals-himself', reason: { zh: '相关一课 · 神怎样让人认识他：受造之物、良心、圣经和基督', en: "Related lesson · How God makes himself known: creation, conscience, Scripture, and Christ" } },
     { id: 'deeper/27-guide-romans', reason: { zh: '背景 · 逐卷导读：罗马书', en: "Background · Book guide: Romans" } },
+  ],
+  'deeper/412-god-fearers': [
+    { id: 'deeper/251-the-temple-in-jesus-day', reason: { zh: '接着读 · 耶稣时代的圣殿：外院、栏杆和所罗门的廊下', en: "Next · The temple in Jesus' day: the outer court, the barrier, and Solomon's porch" } },
+    { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
+    { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
   ],
 };
 

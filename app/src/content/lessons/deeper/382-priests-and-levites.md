@@ -6,7 +6,7 @@ summary:
   zh: "旧约里，神拣选亚伦和他的子孙作祭司，又拣选利未支派在会幕和圣殿里服事。祭司献祭、烧香、为百姓祝福，也教导律法；利未人看守器具、守门、早晚称谢赞美。他们在以色列地没有产业，因为“我就是你的分”。新约里，撒迦利亚按班次进殿烧香；好撒马利亚人的比喻里，祭司和利未人却从旁边走过去了。希伯来书说耶稣是永远的大祭司，彼得说信徒是“有君尊的祭司”。本课介绍这些背景。"
   en: "In the Old Testament God chose Aaron and his sons as priests and chose the tribe of Levi to serve in the tabernacle and the temple. Priests offered sacrifices, burned incense, blessed the people, and taught the law; Levites guarded the furnishings, kept the gates, and gave thanks and praise morning and evening. They had no inheritance in the land, because “I am your portion.” In the New Testament Zechariah entered the temple by his division to burn incense, while in the parable of the Good Samaritan a priest and a Levite passed by on the other side. Hebrews calls Jesus the eternal high priest, and Peter calls believers “a royal priesthood.” This lesson introduces this background."
 unit: background
-order: 15
+order: 16
 minutes: 7
 status: published
 review: checked
