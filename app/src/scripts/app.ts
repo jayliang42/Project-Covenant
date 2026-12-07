@@ -1643,7 +1643,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/43-friendship', reason: { zh: '背景 · 朋友：圣经怎样讲友谊', en: "Background · Friends: what the Bible says about friendship" } },
     { id: 'new/29-small-groups', reason: { zh: '动手做 · 小组和团契：在几个人中间成长', en: "Try it · Small groups and fellowship: growing among a few" } },
     { id: 'seeking/19-when-family-does-not-understand', reason: { zh: '相关问题 · 家人不理解怎么办？', en: "Related question · What if my family does not understand?" } },
-    { id: 'new/81-far-from-home', reason: { zh: '接着读 · 离家在外：在异乡跟随耶稣', en: "Next · Far from home: following Jesus in a new place" } },
+    { id: 'new/145-when-rejected', reason: { zh: '接着读 · 被拒绝的时候：“我父母离弃我，耶和华必收留我”', en: "Next · When you are rejected: “When my father and my mother forsake me, then Yahweh will take me up”" } },
   ],
   'deeper/144-the-church': [
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '读深一点 · 天主教、东正教和新教：三大传统概览', en: "Going deeper · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
@@ -4426,6 +4426,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/42-the-virgin-birth', reason: { zh: '接着读 · 童女怀孕：圣经怎样说，学者怎样争论？', en: "Next · The virgin birth: what Scripture says and what scholars debate" } },
     { id: 'seeking/04-what-history-can-show', reason: { zh: '背景 · 历史与考古能说明什么、不能说明什么', en: "Background · What history and archaeology can and cannot show" } },
     { id: 'seeking/75-who-wrote-pauls-letters', reason: { zh: '相关问题 · 保罗书信都是保罗写的吗？学者怎样讨论作者问题', en: "Related question · Did Paul write all the letters under his name? How scholars discuss authorship" } },
+  ],
+  'new/145-when-rejected': [
+    { id: 'new/81-far-from-home', reason: { zh: '接着读 · 离家在外：在异乡跟随耶稣', en: "Next · Far from home: following Jesus in a new place" } },
+    { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+    { id: 'curious/52-hagar', reason: { zh: '相关一课 · 夏甲：看顾人的神', en: "Related lesson · Hagar: the God who sees" } },
   ],
 };
 

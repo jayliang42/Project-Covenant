@@ -1,0 +1,68 @@
+---
+title:
+  zh: "被拒绝的时候：“我父母离弃我，耶和华必收留我”"
+  en: "When you are rejected: “When my father and my mother forsake me, then Yahweh will take me up”"
+summary:
+  zh: "求职被拒、感情被拒、被朋友圈子排斥、被家人冷落，被拒绝的感觉会让人怀疑自己的价值。圣经里有许多被拒绝的人：失宠的利亚、被赶走的夏甲，还有“被藐视，被人厌弃”的耶稣。本课看神怎样看顾被拒绝的人，被拒绝时怎样向神倾诉，也怎样不让别人的拒绝决定你是谁。"
+  en: "Being turned down for a job, rejected in love, shut out by a circle of friends, or neglected by family: the feeling of rejection can make people doubt their own worth. The Bible has many people who were rejected: Leah, who was unloved; Hagar, who was driven away; and Jesus, who “was despised and rejected by men.” This lesson looks at how God cares for the rejected, how to pour out your heart to him when you are rejected, and how not to let other people's rejection decide who you are."
+unit: living
+order: 51
+minutes: 6
+status: published
+review: checked
+art: wanderer-home
+scripture:
+  - ref: 诗篇 27:10
+    refEn: Psalm 27:10
+    text:
+      zh: "我父母离弃我，耶和华必收留我。"
+      en: "When my father and my mother forsake me, then Yahweh will take me up."
+  - ref: 诗篇 34:18
+    refEn: Psalm 34:18
+    text:
+      zh: "耶和华靠近伤心的人，拯救灵性痛悔的人。"
+      en: "Yahweh is near to those who have a broken heart, and saves those who have a crushed spirit."
+reflect:
+  - { zh: "最近一次被拒绝，你心里对自己说了什么？那些话和神对你说的话一样吗？", en: "The last time you were rejected, what did you tell yourself? Do those words match what God says about you?" }
+  - { zh: "身边有没有一个觉得被排斥的人，你可以怎样接纳他？", en: "Is there someone around you who feels left out? How could you welcome them?" }
+check:
+  - q: { zh: "夏甲在旷野里怎样称呼对她说话的耶和华？", en: "What did Hagar call Yahweh, who spoke to her in the wilderness?" }
+    options:
+      - { zh: "看顾人的神", en: "A God who sees" }
+      - { zh: "审判人的神", en: "A God who judges" }
+      - { zh: "遥远的神", en: "A distant God" }
+    answer: 0
+    explain: { zh: "见创世记 16:13。", en: "See Genesis 16:13." }
+  - q: { zh: "以赛亚书 53 章怎样描写那受苦的仆人？", en: "How does Isaiah 53 describe the suffering servant?" }
+    options:
+      - { zh: "被藐视，被人厌弃", en: "Despised and rejected by men" }
+      - { zh: "人人都欢迎他", en: "Welcomed by everyone" }
+      - { zh: "住在王宫里", en: "Living in a palace" }
+    answer: 0
+    explain: { zh: "见以赛亚书 53:3。", en: "See Isaiah 53:3." }
+---
+
+## 被拒绝的痛 | The pain of rejection
+
+被拒绝的方式有很多：投了很多份简历都没有回音，表白被拒，朋友聚会不再叫你，家人对你冷淡，甚至因为信仰被人疏远。被拒绝以后，人常常开始怀疑：“是不是我不够好？”这种痛是真实的，不必假装不在乎。“我的价值从哪里来？”一课谈了人的价值。<br>
+Rejection comes in many forms: sending out many applications with no reply, being turned down by someone you love, no longer being invited when friends gather, coldness from family, or being shunned because of your faith. After a rejection, people often begin to wonder, “Am I not good enough?” This pain is real, and there is no need to pretend you do not care. The lesson on where our worth comes from discusses human worth.
+
+## 神看见被冷落的人 | God sees those who are overlooked
+
+雅各爱拉结，冷落了利亚，“耶和华见利亚失宠”（创 29:31）。利亚给头几个儿子起名，都盼望丈夫爱她；生第四个儿子时，她说：“这回我要赞美耶和华”（创 29:35）。夏甲被撒莱苦待，逃到旷野，神的使者在水泉旁找到她；她称那对她说话的耶和华为“看顾人的神”（创 16:13）。人可能看不见你，神看见。“利亚和拉结：一个家里的两姐妹”和“夏甲：看顾人的神”两课讲了她们的故事。<br>
+Jacob loved Rachel and neglected Leah, and “Yahweh saw that Leah was hated” (Genesis 29:31). Leah named her first sons in the hope that her husband would love her; at the birth of her fourth son she said, “This time I will praise Yahweh” (Genesis 29:35). Hagar, mistreated by Sarai, fled into the wilderness, and the angel of the LORD found her by a spring; she called Yahweh, who spoke to her, “You are a God who sees” (Genesis 16:13). People may overlook you; God sees you. The lessons on Leah and Rachel and on Hagar tell their stories.
+
+## 耶稣也被人厌弃 | Jesus was rejected too
+
+以赛亚描写那受苦的仆人：“他被藐视，被人厌弃；多受痛苦，常经忧患。”（赛 53:3）。约翰说：“他到自己的地方来，自己的人倒不接待他。”（约 1:11）。耶稣被家乡的人赶出城，被门徒离弃，被众人要求钉十字架。你被拒绝的时候，耶稣明白那种滋味。彼得说，耶稣是“活石，固然是被人所弃的，却是被神所拣选、所宝贵的”（彼前 2:4）。<br>
+Isaiah describes the suffering servant: “He was despised and rejected by men, a man of suffering and acquainted with disease” (Isaiah 53:3). John says, “He came to his own, and those who were his own didn’t receive him” (John 1:11). Jesus was driven out of his hometown, deserted by his disciples, and the crowd demanded his crucifixion. When you are rejected, Jesus knows what it feels like. Peter calls Jesus “a living stone,” rejected by people yet “chosen by God, precious” (1 Peter 2:4).
+
+## 向神倾诉 | Pouring out your heart to God
+
+诗人说：“我父母离弃我，耶和华必收留我。”（诗 27:10）。“耶和华靠近伤心的人，拯救灵性痛悔的人。”（诗 34:18）。被拒绝以后，可以把伤心、愤怒、羞愧都告诉神。神说：“妇人焉能忘记她吃奶的婴孩……即或有忘记的，我却不忘记你。看哪，我将你铭刻在我掌上”（赛 49:15-16）。“想抱怨的时候：发怨言和向神倾诉有什么分别？”一课谈了怎样向神倾诉。<br>
+The psalmist says, “When my father and my mother forsake me, then Yahweh will take me up” (Psalm 27:10). “Yahweh is near to those who have a broken heart, and saves those who have a crushed spirit” (Psalm 34:18). After being rejected, you can tell God about your hurt, anger, and shame. God says, “Can a woman forget her nursing child, that she should not have compassion on the son of her womb? Yes, these may forget, yet I will not forget you! Behold, I have engraved you on the palms of my hands” (Isaiah 49:15-16). The lesson on complaining and lament discusses how to pour out your heart to God.
+
+## 不让拒绝决定你是谁 | Don't let rejection define you
+
+一次被拒绝，不等于你这个人没有价值。“凡接待他的，就是信他名的人，他就赐他们权柄作神的儿女。”（约 1:12）。没有什么“能叫我们与神的爱隔绝”（罗 8:39）。被拒绝以后，可以诚实地想一想有没有需要改进的地方，也可以向信得过的朋友倾诉，再继续往前走。如果被拒绝的痛让你长时间吃不下、睡不好，或觉得活着没有意义，请找信得过的人谈，也可以寻求专业辅导的帮助。“孤单的时候”一课谈了相关的事，“离家在外：在异乡跟随耶稣”一课接着谈另一种处境。<br>
+Being rejected once does not mean that you have no worth. “But as many as received him, to them he gave the right to become God’s children, to those who believe in his name” (John 1:12). Nothing “will be able to separate us from God’s love which is in Christ Jesus our Lord” (Romans 8:39). After a rejection, you can think carefully about whether there is anything to improve, talk with a trusted friend, and keep going. If the pain of rejection leaves you unable to eat or sleep for a long time, or makes you feel that life has no meaning, please talk with someone you trust, and consider seeking help from a professional counselor. The lesson on loneliness discusses related matters, and the lesson on living far from home takes up another situation.
