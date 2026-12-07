@@ -6,7 +6,7 @@ summary:
   zh: "人只是一个身体吗？还是有一个离开身体也能存在的灵魂？圣经说神“将生气吹在他鼻孔里，他就成了有灵的活人”，耶稣说有人“杀身体、不能杀灵魂”，保罗又提到“灵与魂与身子”。基督徒对人的构成有几种看法：二分说、三分说，以及近代一些学者主张的整体观。本课介绍这几种看法和它们引用的经文，也看各种看法共同肯定的地方：身体是好的，人是一个整体，最终的盼望是身体复活。"
   en: "Is a person only a body, or is there a soul that can exist apart from it? Scripture says God “breathed into his nostrils the breath of life; and man became a living soul.” Jesus speaks of those who “kill the body, but are not able to kill the soul,” and Paul mentions “spirit, soul, and body.” Christians have held several views of human makeup: dichotomy, trichotomy, and a holistic view held by some modern scholars. This lesson introduces these views and the passages they cite, and what they share: the body is good, a person is a whole, and the final hope is bodily resurrection."
 unit: big-questions
-order: 18
+order: 19
 minutes: 8
 status: published
 review: checked

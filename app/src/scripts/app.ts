@@ -3888,9 +3888,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/119-judging-others', reason: { zh: '相关一课 · 论断人的时候：先去掉自己眼中的梁木', en: "Related lesson · When we judge others: first remove the beam from your own eye" } },
   ],
   'seeking/70-reincarnation-and-karma': [
-    { id: 'seeking/69-what-will-heaven-be-like', reason: { zh: '接着读 · 天堂是什么样子？永远在那里会不会很无聊？', en: "Next · What will heaven be like? Won't forever be boring?" } },
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
     { id: 'seeking/07-are-all-religions-the-same', reason: { zh: '相关问题 · 所有宗教不都差不多吗？', en: "Related question · Aren't all religions basically the same?" } },
+    { id: 'seeking/74-is-god-punishing-me', reason: { zh: '接着读 · 遇到不好的事，是不是神在惩罚我？', en: "Next · When bad things happen, is God punishing me?" } },
   ],
   'deeper/337-martin-luther': [
     { id: 'deeper/336-romans-3', reason: { zh: '相关一课 · 读罗马书 3 章：世人都犯了罪，如今却白白地称义', en: "Related lesson · Reading Romans 3: all have sinned, and are justified freely" } },
@@ -4192,6 +4192,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/138-sayings-from-the-cross', reason: { zh: '接着读 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Next · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
     { id: 'deeper/334-the-council', reason: { zh: '背景 · 公会：审问耶稣和使徒的议会', en: "Background · The council: the assembly that questioned Jesus and the apostles" } },
     { id: 'new/87-treated-unfairly', reason: { zh: '动手做 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Try it · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
+  ],
+  'seeking/74-is-god-punishing-me': [
+    { id: 'seeking/69-what-will-heaven-be-like', reason: { zh: '接着读 · 天堂是什么样子？永远在那里会不会很无聊？', en: "Next · What will heaven be like? Won't forever be boring?" } },
+    { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
+    { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
   ],
 };
 
