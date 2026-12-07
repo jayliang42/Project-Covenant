@@ -1350,7 +1350,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/10-out-of-egypt', reason: { zh: '背景 · 出埃及：神先拯救，再立约', en: "Background · Out of Egypt: God rescues first, then makes a covenant" } },
     { id: 'deeper/22-guide-exodus', reason: { zh: '读深一点 · 逐卷导读：出埃及记', en: "Going deeper · Book guide: Exodus" } },
     { id: 'deeper/117-the-names-of-god', reason: { zh: '相关一课 · 神的名字：神、耶和华、全能者和阿爸父', en: "Related lesson · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
-    { id: 'curious/91-miriam', reason: { zh: '接着读 · 米利暗：河边的姊姊、海边的歌者', en: "Next · Miriam: the sister by the river and the singer by the sea" } },
+    { id: 'curious/163-the-plagues-and-passover', reason: { zh: '接着读 · 十样灾和逾越节：“容我的百姓去”', en: "Next · The ten plagues and the Passover: “Let my people go”" } },
   ],
   'seeking/34-same-god-in-both-testaments': [
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '接着想 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Thinking further · Hell and judgment: how could a loving God condemn anyone?" } },
@@ -4441,6 +4441,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/290-cable-and-the-french-sisters', reason: { zh: '接着读 · 盖群英和冯氏姐妹：赶着马车带圣经穿越戈壁的三位女宣教士', en: "Next · Mildred Cable and the French sisters: three women who carried the Bible across the Gobi" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
     { id: 'deeper/39-the-twentieth-century-church', reason: { zh: '相关一课 · 20 世纪的教会：五旬节运动、合一运动和南方的增长', en: "Related lesson · The church in the twentieth century: Pentecostalism, ecumenism, and growth in the South" } },
+  ],
+  'curious/163-the-plagues-and-passover': [
+    { id: 'curious/91-miriam', reason: { zh: '接着读 · 米利暗：河边的姊姊、海边的歌者', en: "Next · Miriam: the sister by the river and the singer by the sea" } },
+    { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
+    { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
   ],
 };
 
