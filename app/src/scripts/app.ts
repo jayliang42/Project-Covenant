@@ -2929,7 +2929,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/96-guide-lamentations', reason: { zh: '背景 · 逐卷导读：耶利米哀歌', en: "Background · Book guide: Lamentations" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'new/85-morning-prayer', reason: { zh: '动手做 · 一天开始的时候：早晨的祷告', en: "Try it · At the start of the day: morning prayer" } },
-    { id: 'deeper/257-ezekiel-37', reason: { zh: '接着读 · 读以西结书 37 章：这些骸骨能复活吗？', en: "Next · Reading Ezekiel 37: can these bones live?" } },
+    { id: 'deeper/399-ezekiel-36', reason: { zh: '接着读 · 读以西结书 36 章：我要赐给你们一个新心，将新灵放在你们里面', en: "Next · Reading Ezekiel 36: I will give you a new heart and put a new spirit within you" } },
   ],
   'deeper/237-isaiah-55': [
     { id: 'deeper/122-the-water-thread', reason: { zh: '读深一点 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Going deeper · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
@@ -4431,6 +4431,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/81-far-from-home', reason: { zh: '接着读 · 离家在外：在异乡跟随耶稣', en: "Next · Far from home: following Jesus in a new place" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
     { id: 'curious/52-hagar', reason: { zh: '相关一课 · 夏甲：看顾人的神', en: "Related lesson · Hagar: the God who sees" } },
+  ],
+  'deeper/399-ezekiel-36': [
+    { id: 'deeper/257-ezekiel-37', reason: { zh: '接着读 · 读以西结书 37 章：这些骸骨能复活吗？', en: "Next · Reading Ezekiel 37: can these bones live?" } },
+    { id: 'deeper/287-the-heart-thread', reason: { zh: '读深一点 · 心的主线：从“石心”到“写在心上”', en: "Going deeper · The heart thread: from “the stony heart” to “written in their heart”" } },
+    { id: 'deeper/364-john-3', reason: { zh: '相关一课 · 读约翰福音 3 章：重生、神爱世人、他必兴旺', en: "Related lesson · Reading John 3: born anew, God so loved the world, he must increase" } },
   ],
 };
 
