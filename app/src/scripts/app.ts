@@ -4105,8 +4105,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
   ],
   'deeper/364-john-3': [
-    { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
     { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
+    { id: 'deeper/388-john-10', reason: { zh: '接着读 · 读约翰福音 10 章：我是好牧人，我的羊听我的声音', en: "Next · Reading John 10: I am the good shepherd; my sheep hear my voice" } },
   ],
   'deeper/365-revelation-1': [
     { id: 'deeper/278-revelation-21-22', reason: { zh: '接着读 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Next · Reading Revelation 21–22: behold, God's dwelling is with people" } },
@@ -4328,6 +4328,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/369-luke-15', reason: { zh: '接着读 · 读路加福音 15 章：失羊、失钱、失儿子，天上的欢喜', en: "Next · Reading Luke 15: the lost sheep, the lost coin, the lost son, and joy in heaven" } },
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '相关一课 · 耶稣的降生：圣诞节在纪念什么？', en: "Related lesson · The birth of Jesus: what does Christmas remember?" } },
     { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
+  ],
+  'deeper/388-john-10': [
+    { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
+    { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
+    { id: 'curious/60-the-man-born-blind', reason: { zh: '背景 · 生来瞎眼的人：从看不见到看见', en: "Background · The man born blind: from blindness to sight" } },
   ],
 };
 
