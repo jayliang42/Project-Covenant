@@ -1602,6 +1602,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '相关一课 · 早期教会和信经：教会怎样说清楚“耶稣是谁”', en: "Related lesson · The early church and the creeds: how the church put “who Jesus is” into words" } },
     { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '接着想 · 耶稣自己说他是谁？', en: "Thinking further · Who did Jesus say he was?" } },
+    { id: 'seeking/75-who-wrote-pauls-letters', reason: { zh: '相关问题 · 保罗书信都是保罗写的吗？学者怎样讨论作者问题', en: "Related question · Did Paul write all the letters under his name? How scholars discuss authorship" } },
   ],
   'deeper/141-reading-genealogies': [
     { id: 'deeper/140-the-seed-thread', reason: { zh: '相关一课 · 后裔主线：从“女人的后裔”到“一粒麦子”', en: "Related lesson · The offspring thread: from “her offspring” to “a grain of wheat”" } },
@@ -4301,6 +4302,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
     { id: 'new/28-why-gather-every-week', reason: { zh: '动手做 · 为什么每周聚会：主日崇拜里有什么', en: "Try it · Why gather every week: what happens in Sunday worship" } },
     { id: 'deeper/195-music-in-the-bible', reason: { zh: '相关一课 · 圣经里的音乐：琴、鼓、号和歌唱', en: "Related lesson · Music in the Bible: harps, tambourines, trumpets, and song" } },
+  ],
+  'seeking/75-who-wrote-pauls-letters': [
+    { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: '接着读 · 耶稣自己说他是谁？', en: "Next · Who did Jesus say he was?" } },
+    { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '背景 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Background · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
+    { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
   ],
 };
 
