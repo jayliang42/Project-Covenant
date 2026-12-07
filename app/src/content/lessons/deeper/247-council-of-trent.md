@@ -6,7 +6,7 @@ summary:
   zh: "宗教改革以后，天主教会在 1545 到 1563 年间召开特兰托会议，一方面重申自己的教义，一方面改革教会里的弊病：禁止出售赎罪券，加强神职人员的培养。会议在圣经和传统、正典、称义和圣礼等问题上，和新教的立场明确分开。四百多年后，天主教会和信义宗在 1999 年发表了关于称义的联合声明。本课介绍这段历史，也列出各方的看法。"
   en: "After the Reformation the Catholic Church held the Council of Trent from 1545 to 1563. It reaffirmed Catholic doctrine and also reformed abuses in the church: it banned the sale of indulgences and strengthened the training of clergy. On Scripture and tradition, the canon, justification, and the sacraments, it clearly parted from Protestant positions. More than four centuries later, in 1999, the Catholic Church and the Lutheran World Federation issued a joint declaration on justification. This lesson introduces this history and sets out the views on different sides."
 unit: church-history
-order: 25
+order: 26
 minutes: 7
 status: published
 review: checked

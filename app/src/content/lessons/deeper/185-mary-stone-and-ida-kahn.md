@@ -6,7 +6,7 @@ summary:
   zh: "石美玉和康成都生于 1873 年的江西九江。石美玉出生在一个基督徒家庭，父母不给她缠脚；康成出身贫寒，被美国宣教士格特鲁德·豪收养。1896 年，两人一起从美国密歇根大学医学院毕业，回到九江行医。后来石美玉在九江主持医院、训练护士，又在上海创办伯特利；康成到南昌开设医院。本课介绍这两位女医生怎样用医术服事人。"
   en: "Mary Stone (Shi Meiyu) and Ida Kahn (Kang Cheng) were both born in 1873 in Jiujiang, Jiangxi. Stone was born into a Christian family whose parents refused to bind her feet; Kahn came from a poor family and was adopted by the American missionary Gertrude Howe. In 1896 the two graduated together from the University of Michigan medical school and returned to practise in Jiujiang. Stone later led a hospital and trained nurses in Jiujiang and founded the Bethel Mission in Shanghai, while Kahn founded a hospital in Nanchang. This lesson shows how these two women served people through medicine."
 unit: church-history
-order: 53
+order: 54
 minutes: 7
 status: published
 review: checked

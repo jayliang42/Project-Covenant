@@ -6,7 +6,7 @@ summary:
   zh: "托马斯·厄·肯培（约 1380–1471）生在今天德国的肯彭，少年时到荷兰的代芬特尔求学，后来在兹沃勒附近的一间修道院住了七十多年，抄写书卷、教导初入修道院的人。他抄写过整本圣经至少四次。一般认为《效法基督》出自他手，不过作者是谁仍有争论。这本书语言简朴，教人在日常生活中跟随基督，是基督教文学里影响很大的书之一。"
   en: "Thomas à Kempis (c. 1380–1471) was born in Kempen, in today's Germany. As a youth he went to study in Deventer in the Netherlands, and later lived for over seventy years in a monastery near Zwolle, copying books and guiding novices. He copied the whole Bible at least four times. He is generally thought to have written The Imitation of Christ, though its authorship is still debated. Written in simple language, the book teaches readers to follow Christ in everyday life and is counted among the most influential works of Christian literature."
 unit: church-history
-order: 21
+order: 22
 minutes: 7
 status: published
 review: checked

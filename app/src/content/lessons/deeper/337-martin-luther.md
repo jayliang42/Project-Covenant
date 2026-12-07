@@ -6,7 +6,7 @@ summary:
   zh: "马丁·路德是德国的修士和圣经教授。他长年为“神的义”挣扎，后来从罗马书 1:17 明白了因信称义；1517 年他就赎罪券发表《九十五条论纲》，1521 年在沃尔姆斯会议上拒绝收回自己的著作；躲藏期间他把新约译成德文。他也有严重的过失，晚年写过激烈攻击犹太人的文字，后来的信义宗教会公开拒绝了这些话。本课介绍他的一生，也看他留给教会的功与过。"
   en: "Martin Luther was a German monk and professor of the Bible. After years of struggle over “the righteousness of God,” he came to understand justification by faith from Romans 1:17. In 1517 he issued the Ninety-five Theses on indulgences; in 1521 at the Diet of Worms he refused to recant his writings; while in hiding he translated the New Testament into German. He also had grave faults: late in life he wrote violent attacks on Jews, which Lutheran churches have since publicly rejected. This lesson introduces his life and looks at both what he gave the church and where he failed."
 unit: church-history
-order: 23
+order: 24
 minutes: 8
 status: published
 review: checked

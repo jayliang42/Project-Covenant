@@ -6,7 +6,7 @@ summary:
   zh: "方济各（约 1181–1226）是意大利亚西西一位富裕布商的儿子。年轻时他上过战场、做过俘虏，后来却放下家业，过贫穷的生活，四处劝人悔改。他创立了小兄弟会（方济各会），又和亚西西的佳兰一起创立了圣佳兰修会。本课根据大英百科全书介绍他的一生，也看他从福音书里读到了什么。"
   en: "Francis (about 1181–1226) was the son of a wealthy cloth merchant in Assisi, Italy. As a young man he went to war and was taken prisoner, but later he gave up his inheritance, lived in poverty, and travelled preaching repentance. He founded the Friars Minor (the Franciscans), and with Clare of Assisi founded an order for women. Drawing on the Encyclopaedia Britannica, this lesson introduces his life and what he read in the Gospels."
 unit: church-history
-order: 19
+order: 20
 minutes: 6
 status: published
 review: checked

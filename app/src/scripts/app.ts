@@ -2377,10 +2377,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/71-philippi', reason: { zh: '背景 · 腓立比：一个城里的三个人', en: "Background · Philippi: three people in one city" } },
   ],
   'deeper/179-jerome': [
-    { id: 'deeper/104-augustine', reason: { zh: '接着读 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Next · Augustine: the Confessions and the City of God" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
     { id: 'deeper/80-the-english-bible', reason: { zh: '相关一课 · 英文圣经的故事：从威克里夫到钦定本', en: "Related lesson · The story of the English Bible: from Wycliffe to the King James Version" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
+    { id: 'deeper/408-ambrose', reason: { zh: '接着读 · 安波罗修：米兰的主教、诗歌和一位悔罪的皇帝', en: "Next · Ambrose: bishop of Milan, hymns, and an emperor who did penance" } },
   ],
   'curious/92-mary-and-martha': [
     { id: 'curious/18-people-jesus-met', reason: { zh: '接着读 · 耶稣遇见的三个人', en: "Next · Three people Jesus met" } },
@@ -4498,6 +4498,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/78-does-god-change-his-mind': [
     { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
     { id: 'deeper/356-the-faithfulness-of-god', reason: { zh: '读深一点 · 神的信实：他应许的，一句也没有落空', en: "Going deeper · The faithfulness of God: not one of his promises has failed" } },
+  ],
+  'deeper/408-ambrose': [
+    { id: 'deeper/104-augustine', reason: { zh: '接着读 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Next · Augustine: the Confessions and the City of God" } },
+    { id: 'deeper/145-athanasius', reason: { zh: '背景 · 亚他那修：五次被流放的主教', en: "Background · Athanasius: the bishop exiled five times" } },
+    { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
   ],
 };
 
