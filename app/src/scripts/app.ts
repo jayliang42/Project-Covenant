@@ -4749,11 +4749,17 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
   ],
   'deeper/441-leviticus-16': [
-    { id: 'deeper/231-deuteronomy-6', reason: { zh: '接着读 · 读申命记 6 章：以色列啊，你要听', en: "Next · Reading Deuteronomy 6: hear, Israel" } },
     { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
     { id: 'seeking/38-why-animal-sacrifices', reason: { zh: '相关问题 · 旧约为什么要杀动物献祭？', en: "Related question · Why did the Old Testament require animal sacrifices?" } },
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '读深一点 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Going deeper · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
     { id: 'deeper/385-the-ark-thread', reason: { zh: '相关一课 · 约柜的主线：从施恩座到“在他殿中现出他的约柜”', en: "Related lesson · The ark thread: from the mercy seat to “the ark of the Lord's covenant was seen in his temple”" } },
+    { id: 'deeper/442-numbers-6', reason: { zh: '接着读 · 读民数记 6 章：拿细耳人的愿和亚伦的祝福', en: "Next · Reading Numbers 6: the Nazirite vow and Aaron's blessing" } },
+  ],
+  'deeper/442-numbers-6': [
+    { id: 'deeper/231-deuteronomy-6', reason: { zh: '接着读 · 读申命记 6 章：以色列啊，你要听', en: "Next · Reading Deuteronomy 6: hear, Israel" } },
+    { id: 'deeper/97-guide-numbers', reason: { zh: '背景 · 逐卷导读：民数记', en: "Background · Book guide: Numbers" } },
+    { id: 'deeper/382-priests-and-levites', reason: { zh: '背景 · 祭司和利未人：会幕和圣殿里的服事', en: "Background · Priests and Levites: serving in the tabernacle and the temple" } },
+    { id: 'deeper/414-leading-a-gathering', reason: { zh: '动手做 · 怎样主持一次聚会：预备、次序和祝福', en: "Try it · How to lead a gathering: preparation, order, and blessing" } },
   ],
 };
 
