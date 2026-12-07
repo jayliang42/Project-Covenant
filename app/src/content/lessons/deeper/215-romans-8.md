@@ -6,7 +6,7 @@ summary:
   zh: "罗马书 8 章以“如今，那些在基督耶稣里的就不定罪了”开始，以“都不能叫我们与神的爱隔绝”结束。中间讲圣灵的工作：圣灵使我们呼叫“阿爸！父！”，在我们不晓得怎样祷告的时候替我们祷告；也讲受造之物一同叹息，等候将来的荣耀。本课一段一段地读这一章，也提醒读者怎样小心地用“万事都互相效力”这句话安慰人。"
   en: "Romans 8 begins, “There is therefore now no condemnation to those who are in Christ Jesus,” and ends, “nor any other created thing will be able to separate us from God’s love.” In between, it describes the work of the Spirit: the Spirit leads us to cry, “Abba! Father!” and intercedes for us when we do not know how to pray. It also describes the whole creation groaning as it waits for the coming glory. This lesson reads the chapter section by section, and offers a caution about how we use “all things work together for good” to comfort others."
 unit: reading-books
-order: 101
+order: 102
 minutes: 8
 status: published
 review: checked

@@ -4046,9 +4046,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/402-genesis-15', reason: { zh: '接着读 · 读创世记 15 章：亚伯兰信耶和华，耶和华就以此为他的义', en: "Next · Reading Genesis 15: Abram believed Yahweh, who credited it to him for righteousness" } },
   ],
   'deeper/353-isaiah-9': [
-    { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
     { id: 'deeper/119-the-light-thread', reason: { zh: '相关一课 · 光的主线：从“要有光”到“不再有黑夜”', en: "Related lesson · The light thread: from “Let there be light” to “There will be no night”" } },
     { id: 'seeking/51-isaiah-53', reason: { zh: '相关问题 · 以赛亚书 53 章说的是谁？', en: "Related question · Who is Isaiah 53 about?" } },
+    { id: 'deeper/445-isaiah-11', reason: { zh: '接着读 · 读以赛亚书 11 章：从耶西的本必发一条，豺狼必与绵羊羔同居', en: "Next · Reading Isaiah 11: a shoot from the stock of Jesse, the wolf living with the lamb" } },
   ],
   'deeper/354-the-wilderness-thread': [
     { id: 'curious/74-wilderness-years', reason: { zh: '相关一课 · 旷野四十年：十二个探子和铜蛇', en: "Related lesson · Forty years in the wilderness: twelve spies and a bronze serpent" } },
@@ -4773,6 +4773,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/64-amos-and-micah', reason: { zh: '背景 · 阿摩司和弥迦：神向你所要的是什么', en: "Background · Amos and Micah: what God requires of you" } },
     { id: 'deeper/196-the-city-gate', reason: { zh: '背景 · 城门：审判、买卖和聚会的地方', en: "Background · The city gate: a place of justice, trade, and gathering" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
+  ],
+  'deeper/445-isaiah-11': [
+    { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
+    { id: 'deeper/130-the-anointed-thread', reason: { zh: '读深一点 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Going deeper · The anointed thread: priest, king, prophet, and “Christ”" } },
+    { id: 'curious/15-new-heaven-new-earth', reason: { zh: '相关一课 · 故事的结局：新天新地', en: "Related lesson · How the story ends: a new heaven and a new earth" } },
   ],
 };
 

@@ -6,7 +6,7 @@ summary:
   zh: "城墙修好以后，百姓如同一人聚集在水门前，请文士以斯拉把律法书带来。以斯拉从清早念到晌午，众民侧耳而听；利未人“清清楚楚地念神的律法书，讲明意思，使百姓明白”。百姓听了都哭了，领袖却说：“你们不要忧愁，因靠耶和华而得的喜乐是你们的力量。”本课一段一段地读这一章。"
   en: "After the walls were rebuilt, the people gathered as one in front of the Water Gate and asked Ezra the scribe to bring the book of the law. Ezra read from early morning until midday, and all the people listened attentively; the Levites “read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading.” The people wept as they listened, but their leaders said, “Don’t be grieved, for the joy of Yahweh is your strength.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 69
+order: 70
 minutes: 7
 status: published
 review: checked
