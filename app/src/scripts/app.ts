@@ -504,6 +504,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/22-feasts-of-israel', reason: { zh: '相关一课 · 赎罪日和节期', en: "Related lesson · The Day of Atonement and the feasts" } },
     { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
     { id: 'deeper/186-melchizedek', reason: { zh: '相关一课 · 麦基洗德：从创世记到希伯来书的王和祭司', en: "Related lesson · Melchizedek: the king and priest from Genesis to Hebrews" } },
+    { id: 'deeper/363-hebrews-1-2', reason: { zh: '读深一点 · 读希伯来书 1–2 章：神借着他儿子晓谕我们', en: "Going deeper · Reading Hebrews 1–2: God has spoken to us by his Son" } },
   ],
   'deeper/29-scripture-inspiration-and-canon': [
     { id: 'seeking/05-manuscripts', reason: { zh: '想查证 · 抄本和文本', en: "Checking the evidence · Manuscripts and the text" } },
@@ -3949,9 +3950,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/118-receiving-criticism', reason: { zh: '动手做 · 被批评的时候：受教的心，也不被话压垮', en: "Try it · When you are criticized: a teachable heart that is not crushed" } },
   ],
   'deeper/343-2-timothy-3': [
-    { id: 'deeper/300-hebrews-4', reason: { zh: '接着读 · 读希伯来书 4 章：进入安息，坦然来到施恩的宝座前', en: "Next · Reading Hebrews 4: entering God's rest, and coming boldly to the throne of grace" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
     { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
+    { id: 'deeper/363-hebrews-1-2', reason: { zh: '接着读 · 读希伯来书 1–2 章：神借着他儿子晓谕我们', en: "Next · Reading Hebrews 1–2: God has spoken to us by his Son" } },
   ],
   'deeper/344-john-calvin': [
     { id: 'deeper/247-council-of-trent', reason: { zh: '接着读 · 特兰托会议：天主教会对宗教改革的回应', en: "Next · The Council of Trent: the Catholic Church's response to the Reformation" } },
@@ -4092,6 +4093,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
     { id: 'deeper/137-adoption', reason: { zh: '相关一课 · 得儿子的名分：成为神的儿女', en: "Related lesson · Adoption: becoming children of God" } },
     { id: 'new/06-when-i-fail', reason: { zh: '动手做 · 信主以后又犯错了，怎么办？', en: "Try it · What if I fail after coming to faith?" } },
+  ],
+  'deeper/363-hebrews-1-2': [
+    { id: 'deeper/300-hebrews-4', reason: { zh: '接着读 · 读希伯来书 4 章：进入安息，坦然来到施恩的宝座前', en: "Next · Reading Hebrews 4: entering God's rest, and coming boldly to the throne of grace" } },
+    { id: 'deeper/28-guide-hebrews', reason: { zh: '读深一点 · 逐卷导读：希伯来书', en: "Going deeper · Book guide: Hebrews" } },
   ],
 };
 
