@@ -794,6 +794,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/51-guide-acts', reason: { zh: '背景 · 逐卷导读：使徒行传', en: "Background · Book guide: Acts" } },
     { id: 'deeper/53-guide-james', reason: { zh: '相关一课 · 雅各书怎样讲信心和行为', en: "Related lesson · How James speaks of faith and works" } },
     { id: 'deeper/70-guide-philippians', reason: { zh: '相关一课 · 逐卷导读：腓立比书', en: "Related lesson · Book guide: Philippians" } },
+    { id: 'deeper/366-galatians-2', reason: { zh: '读深一点 · 读加拉太书 2 章：当面抵挡彼得，与基督同钉十字架', en: "Going deeper · Reading Galatians 2: opposing Peter to his face, crucified with Christ" } },
   ],
   'deeper/69-guide-luke': [
     { id: 'deeper/51-guide-acts', reason: { zh: '接着读 · 逐卷导读：使徒行传', en: "Next · Book guide: Acts" } },
@@ -3260,10 +3261,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/284-psalm-27', reason: { zh: '接着读 · 读诗篇 27 篇：耶和华是我的亮光', en: "Next · Reading Psalm 27: Yahweh is my light" } },
   ],
   'deeper/283-2-corinthians-12': [
-    { id: 'deeper/268-galatians-5', reason: { zh: '接着读 · 读加拉太书 5 章：在自由中顺着圣灵而行', en: "Next · Reading Galatians 5: walking by the Spirit in freedom" } },
     { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
     { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+    { id: 'deeper/366-galatians-2', reason: { zh: '接着读 · 读加拉太书 2 章：当面抵挡彼得，与基督同钉十字架', en: "Next · Reading Galatians 2: opposing Peter to his face, crucified with Christ" } },
   ],
   'deeper/284-psalm-27': [
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
@@ -4107,6 +4108,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/278-revelation-21-22', reason: { zh: '接着读 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Next · Reading Revelation 21–22: behold, God's dwelling is with people" } },
     { id: 'deeper/102-guide-revelation', reason: { zh: '读深一点 · 逐卷导读：启示录', en: "Going deeper · Book guide: Revelation" } },
     { id: 'curious/62-seven-churches', reason: { zh: '相关一课 · 启示录里的七封信：写给七个教会', en: "Related lesson · The seven letters of Revelation: to seven churches" } },
+  ],
+  'deeper/366-galatians-2': [
+    { id: 'deeper/268-galatians-5', reason: { zh: '接着读 · 读加拉太书 5 章：在自由中顺着圣灵而行', en: "Next · Reading Galatians 5: walking by the Spirit in freedom" } },
+    { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
+    { id: 'curious/73-jerusalem-council', reason: { zh: '背景 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Background · The Jerusalem council: must Gentiles keep the law first?" } },
   ],
 };
 
