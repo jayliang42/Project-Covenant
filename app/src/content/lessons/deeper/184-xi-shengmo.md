@@ -6,7 +6,7 @@ summary:
   zh: "席胜魔（约 1830 年代–1896）是山西临汾附近的读书人，生病时吸上鸦片，后来成了一个穷困的烟瘾者。1877 年山西大饥荒时，他参加宣教士举办的征文，认识了英国宣教士李修善，开始读圣经，归信基督。他在祷告中熬过了戒烟的痛苦，改名“胜魔”，后来开设戒烟局，帮助许多烟瘾者，也写了不少中文诗歌。戴德生按立他作晋南的牧师。本课介绍他的生平，也说明不同资料的出入。"
   en: "Xi Shengmo (c. 1830s-1896) was a scholar from near Linfen in Shanxi who took opium during an illness and became an impoverished addict. During the great Shanxi famine of 1877 he entered an essay contest held by missionaries, met the English missionary David Hill, began reading the Bible, and came to faith in Christ. Through prayer he endured the agony of withdrawal, took the name Shengmo, “Conqueror of Demons,” opened opium refuges that helped many addicts, and wrote many Chinese hymns. Hudson Taylor ordained him as a pastor in southern Shanxi. This lesson introduces his life and notes where the sources differ."
 unit: church-history
-order: 51
+order: 52
 minutes: 7
 status: published
 review: checked

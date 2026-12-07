@@ -6,7 +6,7 @@ summary:
   zh: "埃里克·利德尔（Eric Liddell，1902–1945）生在天津，父母是苏格兰宣教士。1924 年巴黎奥运会，他因为 100 米决赛安排在星期日而没有参加，后来却在 400 米赛跑中夺得金牌。一年以后，他回到中国，在天津的学校教书，后来到乡村服事。抗战期间他被关进潍县集中营，在那里照顾孩子，1945 年在营中病逝。本课根据大英百科全书和《中国基督教人物传记辞典》介绍他的一生。"
   en: "Eric Liddell (1902–1945) was born in Tianjin to Scottish missionary parents. At the 1924 Paris Olympics he did not run the 100 metres because the final was on a Sunday, but went on to win gold in the 400 metres. A year later he returned to China, taught at a school in Tianjin, and later served in the countryside. During the war he was interned at the Weihsien camp, where he cared for children, and he died there in 1945. Drawing on the Encyclopaedia Britannica and the Biographical Dictionary of Chinese Christianity, this lesson introduces his life."
 unit: church-history
-order: 62
+order: 63
 minutes: 6
 status: published
 review: checked

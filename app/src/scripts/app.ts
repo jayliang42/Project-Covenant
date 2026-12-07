@@ -2469,8 +2469,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/183-hudson-taylor': [
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
-    { id: 'deeper/184-xi-shengmo', reason: { zh: '接着读 · 席胜魔：山西的读书人、戒烟局和牧师', en: "Next · Xi Shengmo: a Shanxi scholar, opium refuges, and a pastor" } },
     { id: 'deeper/189-george-muller', reason: { zh: '相关一课 · 慕勒：布里斯托的孤儿院和祷告', en: "Related lesson · George Müller: the orphan houses of Bristol and prayer" } },
+    { id: 'deeper/436-timothy-richard', reason: { zh: '接着读 · 李提摩太：赈灾、办报和一场关于宣教方法的争论', en: "Next · Timothy Richard: famine relief, publishing, and a debate over mission methods" } },
   ],
   'deeper/184-xi-shengmo': [
     { id: 'deeper/183-hudson-taylor', reason: { zh: '背景 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Background · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
@@ -4660,6 +4660,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/435-samuel-pollard': [
     { id: 'deeper/391-calvin-mateer', reason: { zh: '接着读 · 狄考文：登州的教书先生和官话《和合本》的翻译', en: "Next · Calvin Mateer: the teacher of Dengzhou and the Mandarin Union Version" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '背景 · 圣经怎样来到中文世界', en: "Background · How the Bible came into Chinese" } },
+    { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+  ],
+  'deeper/436-timothy-richard': [
+    { id: 'deeper/184-xi-shengmo', reason: { zh: '接着读 · 席胜魔：山西的读书人、戒烟局和牧师', en: "Next · Xi Shengmo: a Shanxi scholar, opium refuges, and a pastor" } },
+    { id: 'deeper/183-hudson-taylor', reason: { zh: '相关一课 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Related lesson · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
+    { id: 'deeper/391-calvin-mateer', reason: { zh: '相关一课 · 狄考文：登州的教书先生和官话《和合本》的翻译', en: "Related lesson · Calvin Mateer: the teacher of Dengzhou and the Mandarin Union Version" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
   ],
 };

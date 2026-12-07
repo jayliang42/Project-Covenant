@@ -6,7 +6,7 @@ summary:
   zh: "狄考文（Calvin Wilson Mateer，1836–1908）是美国长老会的宣教士，1864 年初和妻子狄邦就烈来到山东登州。他们收了六个穷人家的男孩，办起一所学校，后来发展成文会馆。狄考文坚持用中文教学，自己编算术课本、做实验仪器，也走路到乡间讲道。晚年他主持官话圣经的修订，和中国同工一起工作了十几年，为后来的《和合本》打下基础。"
   en: "Calvin Wilson Mateer (1836–1908) was an American Presbyterian missionary who arrived in Dengzhou, Shandong, in early 1864 with his wife, Julia Brown Mateer. They took in six boys from poor families and started a school that later grew into Tengchow College. Mateer insisted on teaching in Chinese, wrote his own arithmetic textbook, built his own apparatus, and walked the countryside to preach. In his later years he led the revision of the Mandarin Bible, working for well over a decade alongside Chinese colleagues and laying groundwork for the Chinese Union Version."
 unit: church-history
-order: 55
+order: 56
 minutes: 7
 status: published
 review: checked
