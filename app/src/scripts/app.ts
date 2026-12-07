@@ -121,6 +121,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 亚伯拉罕之约和其他圣约', en: 'Going deeper · The covenant with Abraham and the others' } },
     { id: 'seeking/12-grace', reason: { zh: '相关一课 · 因信被算为义', en: 'Related lesson · Counted righteous by faith' } },
     { id: 'curious/52-hagar', reason: { zh: '接着读 · 夏甲：看顾人的神', en: "Next · Hagar: the God who sees" } },
+    { id: 'deeper/352-genesis-12', reason: { zh: '读深一点 · 读创世记 12 章：你要离开本地，地上的万族都要因你得福', en: "Going deeper · Reading Genesis 12: leave your country, and all the families of the earth will be blessed through you" } },
   ],
   'curious/10-out-of-egypt': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 会幕和神的同在', en: 'Going deeper · The tabernacle and God’s presence' } },
@@ -3148,10 +3149,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/311-romans-6', reason: { zh: '接着读 · 读罗马书 6 章：向罪死，向神活', en: "Next · Reading Romans 6: dead to sin, alive to God" } },
   ],
   'deeper/267-genesis-3': [
-    { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
     { id: 'curious/05-creation-and-fall', reason: { zh: '入门 · 世界为什么又美又痛', en: "First look · Why the world is both beautiful and broken" } },
     { id: 'deeper/43-humanity-and-original-sin', reason: { zh: '读深一点 · 人是什么：神的形象、堕落和原罪', en: "Going deeper · What is a human being? God's image, the fall, and original sin" } },
     { id: 'deeper/154-the-garment-thread', reason: { zh: '相关一课 · 衣服的主线：从无花果树叶到洁白的细麻衣', en: "Related lesson · The garment thread: from fig leaves to fine white linen" } },
+    { id: 'deeper/352-genesis-12', reason: { zh: '接着读 · 读创世记 12 章：你要离开本地，地上的万族都要因你得福', en: "Next · Reading Genesis 12: leave your country, and all the families of the earth will be blessed through you" } },
   ],
   'deeper/268-galatians-5': [
     { id: 'deeper/68-guide-galatians', reason: { zh: '背景 · 逐卷导读：加拉太书', en: "Background · Book guide: Galatians" } },
@@ -4019,6 +4020,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/110-thanks-at-meals', reason: { zh: '接着读 · 吃饭以前的感谢：一天三次想起神的供应', en: "Next · Giving thanks before meals: remembering God's provision three times a day" } },
     { id: 'deeper/335-psalm-145', reason: { zh: '读深一点 · 读诗篇 145 篇：我的神我的王啊，我要尊崇你', en: "Going deeper · Reading Psalm 145: I will exalt you, my God, the King" } },
     { id: 'seeking/37-why-does-god-want-worship', reason: { zh: '相关问题 · 神为什么要人敬拜他？', en: "Related question · Why does God want to be worshipped?" } },
+  ],
+  'deeper/352-genesis-12': [
+    { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
+    { id: 'curious/09-abraham-and-the-promise', reason: { zh: '相关一课 · 亚伯拉罕：一个家族和一个应许', en: "Related lesson · Abraham: one family and one promise" } },
   ],
 };
 
