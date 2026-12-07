@@ -1188,6 +1188,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/34-sermon-on-the-mount', reason: { zh: '相关一课 · 登山宝训：一段一段读马太福音 5–7 章', en: "Related lesson · The Sermon on the Mount, section by section" } },
     { id: 'deeper/122-the-water-thread', reason: { zh: '接着读 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Next · The water thread" } },
     { id: 'deeper/319-lamps-in-the-bible', reason: { zh: '背景 · 圣经里的灯：橄榄油、灯台和夜里不灭的灯', en: "Background · Lamps in the Bible: olive oil, lampstands, and lamps that burn through the night" } },
+    { id: 'deeper/353-isaiah-9', reason: { zh: '读深一点 · 读以赛亚书 9 章：在黑暗中行走的百姓看见了大光', en: "Going deeper · Reading Isaiah 9: the people who walked in darkness have seen a great light" } },
   ],
   'new/41-ascended-and-coming-again': [
     { id: 'new/04-jesus-christ-his-only-son', reason: { zh: '背景 · 我信耶稣基督，上帝的独生子', en: "Background · I believe in Jesus Christ, his only Son" } },
@@ -3018,11 +3019,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
   ],
   'deeper/253-isaiah-6': [
-    { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
     { id: 'curious/47-isaiah', reason: { zh: '入门 · 以赛亚：圣者的异象和受苦的仆人', en: "First look · Isaiah: a vision of the Holy One and the suffering servant" } },
     { id: 'curious/101-uzziah', reason: { zh: '背景 · 乌西雅：强盛以后心高气傲的王', en: "Background · Uzziah: the king whose heart was lifted up when he grew strong" } },
     { id: 'deeper/174-the-fire-thread', reason: { zh: '读深一点 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Going deeper · The fire thread: from the burning bush to “tongues like fire”" } },
     { id: 'deeper/315-the-holiness-of-god', reason: { zh: '相关一课 · 神的圣洁：“圣哉！圣哉！圣哉！”和“你们要圣洁”', en: "Related lesson · The holiness of God: “Holy, holy, holy” and “You shall be holy”" } },
+    { id: 'deeper/353-isaiah-9', reason: { zh: '接着读 · 读以赛亚书 9 章：在黑暗中行走的百姓看见了大光', en: "Next · Reading Isaiah 9: the people who walked in darkness have seen a great light" } },
   ],
   'deeper/254-john-1': [
     { id: 'deeper/26-guide-john', reason: { zh: '背景 · 逐卷导读：约翰福音', en: "Background · Book guide: John" } },
@@ -4024,6 +4025,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/352-genesis-12': [
     { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '相关一课 · 亚伯拉罕：一个家族和一个应许', en: "Related lesson · Abraham: one family and one promise" } },
+  ],
+  'deeper/353-isaiah-9': [
+    { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
+    { id: 'deeper/119-the-light-thread', reason: { zh: '相关一课 · 光的主线：从“要有光”到“不再有黑夜”', en: "Related lesson · The light thread: from “Let there be light” to “There will be no night”" } },
+    { id: 'seeking/51-isaiah-53', reason: { zh: '相关问题 · 以赛亚书 53 章说的是谁？', en: "Related question · Who is Isaiah 53 about?" } },
   ],
 };
 
