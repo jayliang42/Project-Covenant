@@ -2021,6 +2021,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/150-the-wilderness-thread', reason: { zh: '读深一点 · 旷野主线：试验、供应和相遇的地方', en: "Going deeper · The wilderness thread: a place of testing, provision, and meeting" } },
     { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
     { id: 'curious/82-balaam', reason: { zh: '接着读 · 巴兰和他的驴：想咒诅，却说出了祝福', en: "Next · Balaam and his donkey: hired to curse, he spoke blessing" } },
+    { id: 'deeper/354-the-wilderness-thread', reason: { zh: '读深一点 · 旷野的主线：从夏甲的水泉到“在旷野预备耶和华的路”', en: "Going deeper · The wilderness thread: from Hagar's spring to “Prepare the way of Yahweh in the wilderness”" } },
   ],
   'curious/75-joel': [
     { id: 'curious/46-jeremiah', reason: { zh: '接着读 · 耶利米：流泪的先知和新约的应许', en: "Next · Jeremiah: the weeping prophet and the promise of a new covenant" } },
@@ -3927,6 +3928,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/341-the-stone-thread': [
     { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
     { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的认信和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's confession and taking up the cross" } },
+    { id: 'deeper/354-the-wilderness-thread', reason: { zh: '接着读 · 旷野的主线：从夏甲的水泉到“在旷野预备耶和华的路”', en: "Next · The wilderness thread: from Hagar's spring to “Prepare the way of Yahweh in the wilderness”" } },
   ],
   'new/120-changing-churches': [
     { id: 'new/10-finding-a-church', reason: { zh: '相关一课 · 怎样找一间教会，并在那里扎根', en: "Related lesson · How to find a church and put down roots" } },
@@ -4030,6 +4032,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
     { id: 'deeper/119-the-light-thread', reason: { zh: '相关一课 · 光的主线：从“要有光”到“不再有黑夜”', en: "Related lesson · The light thread: from “Let there be light” to “There will be no night”" } },
     { id: 'seeking/51-isaiah-53', reason: { zh: '相关问题 · 以赛亚书 53 章说的是谁？', en: "Related question · Who is Isaiah 53 about?" } },
+  ],
+  'deeper/354-the-wilderness-thread': [
+    { id: 'curious/74-wilderness-years', reason: { zh: '相关一课 · 旷野四十年：十二个探子和铜蛇', en: "Related lesson · Forty years in the wilderness: twelve spies and a bronze serpent" } },
+    { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '相关一课 · 旷野四十天：耶稣受试探', en: "Related lesson · Forty days in the wilderness: the temptation of Jesus" } },
   ],
 };
 
