@@ -3450,10 +3450,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
   ],
   'deeper/295-lottie-moon': [
-    { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '接着读 · 石美玉和康成：九江的两位女医生', en: "Next · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
     { id: 'deeper/183-hudson-taylor', reason: { zh: '相关一课 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Related lesson · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
     { id: 'deeper/249-when-leaders-are-tired', reason: { zh: '相关一课 · 带领的人也会累：休息、界限和求助', en: "Related lesson · Leaders get tired too: rest, limits, and asking for help" } },
+    { id: 'deeper/377-william-soothill', reason: { zh: '接着读 · 苏慧廉：在温州学方言、译圣经的宣教士', en: "Next · William Soothill: the missionary who learned the Wenzhou dialect and translated the Bible" } },
   ],
   'deeper/296-psalm-62': [
     { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
@@ -4218,6 +4218,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/51-anger', reason: { zh: '接着读 · 生气的时候', en: "Next · When you are angry" } },
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'deeper/249-when-leaders-are-tired', reason: { zh: '相关一课 · 带领的人也会累：休息、界限和求助', en: "Related lesson · Leaders get tired too: rest, limits, and asking for help" } },
+  ],
+  'deeper/377-william-soothill': [
+    { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '接着读 · 石美玉和康成：九江的两位女医生', en: "Next · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
+    { id: 'deeper/370-languages-in-the-bible', reason: { zh: '背景 · 圣经时代的语言：希伯来文、亚兰文、希腊文和拉丁文', en: "Background · Languages in Bible times: Hebrew, Aramaic, Greek, and Latin" } },
   ],
 };
 
