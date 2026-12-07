@@ -6,7 +6,7 @@ summary:
   zh: "以色列王亚哈想去攻打基列的拉末，四百个先知都说：“可以上去。”只有一个先知米该雅，王说“我恨他”，因为他不说吉语。使者劝米该雅和众人说一样的话，他却说：“耶和华对我说什么，我就说什么。”结果正如米该雅所说。本课读列王纪上 22 章，看听真话和说真话需要的勇气。"
   en: "King Ahab of Israel wanted to attack Ramoth Gilead, and four hundred prophets all said, “Go up.” There was one prophet, Micaiah, whom the king said he hated because he never prophesied good concerning him. A messenger urged Micaiah to say what the others said, but he answered, “what Yahweh says to me, that I will speak.” Things turned out as Micaiah said. This lesson reads 1 Kings 22 and looks at the courage it takes to hear the truth and to speak it."
 unit: big-story
-order: 43
+order: 44
 minutes: 6
 status: published
 review: checked
