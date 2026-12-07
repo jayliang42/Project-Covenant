@@ -1846,6 +1846,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/19-making-decisions', reason: { zh: '相关一课 · 怎样做决定：寻求神的带领', en: "Related lesson · Making decisions: seeking God's leading" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'curious/61-habakkuk', reason: { zh: '相关一课 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Related lesson · Habakkuk: a prophet who complained to God and ended up singing" } },
+    { id: 'deeper/348-psalm-40', reason: { zh: '读深一点 · 读诗篇 40 篇：他从祸坑里把我拉上来', en: "Going deeper · Reading Psalm 40: he brought me up out of a horrible pit" } },
   ],
   'curious/66-timothy': [
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
@@ -3800,9 +3801,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
   ],
   'deeper/328-psalm-37': [
-    { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
     { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '相关问题 · 为什么恶人亨通，好人受苦？', en: "Related question · Why do the wicked prosper while good people suffer?" } },
     { id: 'deeper/279-psalm-73', reason: { zh: '相关一课 · 读诗篇 73 篇：等我进了神的圣所', en: "Related lesson · Reading Psalm 73: until I entered God's sanctuary" } },
+    { id: 'deeper/348-psalm-40', reason: { zh: '接着读 · 读诗篇 40 篇：他从祸坑里把我拉上来', en: "Next · Reading Psalm 40: he brought me up out of a horrible pit" } },
   ],
   'new/117-telling-your-story': [
     { id: 'new/29-small-groups', reason: { zh: '接着读 · 小组和团契：在几个人中间成长', en: "Next · Small groups and fellowship: growing among a few" } },
@@ -3986,6 +3987,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/117-elisha-at-dothan', reason: { zh: '接着读 · 以利沙在多坍：求你开他的眼目', en: "Next · Elisha at Dothan: open his eyes" } },
     { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
     { id: 'seeking/68-when-a-child-dies', reason: { zh: '相关问题 · 婴孩或年幼的孩子死了，会去哪里？', en: "Related question · When a baby or young child dies, where do they go?" } },
+  ],
+  'deeper/348-psalm-40': [
+    { id: 'deeper/208-psalm-103', reason: { zh: '接着读 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Next · Reading Psalm 103: praise Yahweh, my soul" } },
+    { id: 'new/65-waiting-on-god', reason: { zh: '动手做 · 等候神：还没有答案的时候', en: "Try it · Waiting on God: when the answer has not come" } },
+    { id: 'new/117-telling-your-story', reason: { zh: '相关一课 · 怎样讲自己信主的经历：简单、真实、指向耶稣', en: "Related lesson · How to tell the story of how you came to faith: simple, true, and pointing to Jesus" } },
   ],
 };
 
