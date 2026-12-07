@@ -3902,6 +3902,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
     { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '相关问题 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Related question · What is the “unforgivable sin”? Could I have committed it?" } },
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '读深一点 · 神的主权和人的选择', en: "Going deeper · God's sovereignty and human choice" } },
+    { id: 'deeper/384-forms-of-worship', reason: { zh: '接着读 · 崇拜的方式：礼仪传统和比较自由的敬拜', en: "Next · Ways of worship: liturgical traditions and freer forms" } },
   ],
   'deeper/339-trades-in-the-bible': [
     { id: 'deeper/133-the-samaritans', reason: { zh: '接着读 · 撒马利亚人：近邻和外人', en: "Next · The Samaritans: neighbours and outsiders" } },
@@ -4295,6 +4296,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
     { id: 'new/93-reading-proverbs', reason: { zh: '动手做 · 每天一章箴言：日常生活的智慧', en: "Try it · A chapter of Proverbs a day: wisdom for everyday life" } },
     { id: 'deeper/111-the-wisdom-thread', reason: { zh: '读深一点 · 智慧主线：从“敬畏耶和华”到“基督是神的智慧”', en: "Going deeper · The wisdom thread: from “the fear of Yahweh” to “Christ, the wisdom of God”" } },
+  ],
+  'deeper/384-forms-of-worship': [
+    { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
+    { id: 'new/28-why-gather-every-week', reason: { zh: '动手做 · 为什么每周聚会：主日崇拜里有什么', en: "Try it · Why gather every week: what happens in Sunday worship" } },
+    { id: 'deeper/195-music-in-the-bible', reason: { zh: '相关一课 · 圣经里的音乐：琴、鼓、号和歌唱', en: "Related lesson · Music in the Bible: harps, tambourines, trumpets, and song" } },
   ],
 };
 
