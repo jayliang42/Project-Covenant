@@ -6,7 +6,7 @@ summary:
   zh: "耶稣的比喻和故事里常提到钱：葡萄园工人一天“一钱银子”，欠债的仆人欠了“一千万银子”，穷寡妇投了“两个小钱”。和合本把原文的钱币换成了中国人熟悉的“钱”“两”，读起来顺口，却容易看不出原来的数目。本课介绍新约里常见的几种钱币，以及知道它们的价值以后，几个比喻会读出什么新的意思。"
   en: "Jesus' parables and stories often mention money: vineyard workers paid “a denarius a day,” a servant who owed “ten thousand talents,” a poor widow who gave “two small coins.” The Chinese Union Version renders these coins in traditional Chinese units, which reads smoothly but can hide the original amounts. This lesson introduces the common coins of the New Testament and shows what several parables gain once we know their value."
 unit: background
-order: 17
+order: 18
 minutes: 7
 status: published
 review: checked

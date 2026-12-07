@@ -6,7 +6,7 @@ summary:
   zh: "基督徒在《使徒信经》里说耶稣“在本丢·彼拉多手下受难”。彼拉多是谁？他大约在公元 26 至 36 年间做罗马犹太省的巡抚。除了福音书，罗马和犹太作家也写到他，1961 年在该撒利亚还发现了刻着他名字的石碑。本课介绍历史上的彼拉多，福音书里的彼拉多，以及教会为什么在信经里提到他。"
   en: "In the Apostles' Creed Christians say Jesus “suffered under Pontius Pilate.” Who was Pilate? He was the Roman prefect of Judaea from about AD 26 to 36. Besides the Gospels, Roman and Jewish writers mention him, and in 1961 a stone bearing his name was found at Caesarea. This lesson introduces the Pilate of history, the Pilate of the Gospels, and why the church names him in the creed."
 unit: background
-order: 41
+order: 42
 minutes: 7
 status: published
 review: checked

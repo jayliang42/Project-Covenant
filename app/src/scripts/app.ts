@@ -276,7 +276,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/12-pauls-cities': [
     { id: 'curious/14-the-church-begins', reason: { zh: '概览 · 教会是怎样开始的', en: 'Overview · How the church began' } },
-    { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '接着读 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Next · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
+    { id: 'deeper/403-roman-citizenship', reason: { zh: '接着读 · 罗马公民：保罗说“我生来就是”', en: "Next · Roman citizenship: Paul said, “I was born a Roman”" } },
   ],
   'deeper/13-hard-moments-in-a-group': [
     { id: 'deeper/04-leading-a-study', reason: { zh: '相关一课 · 怎样带查经', en: 'Related lesson · How to lead a study' } },
@@ -4462,6 +4462,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
+  ],
+  'deeper/403-roman-citizenship': [
+    { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '接着读 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Next · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
+    { id: 'curious/136-paul-arrested-in-jerusalem', reason: { zh: '相关一课 · 保罗在耶路撒冷被捕：“放心吧！”和一个报信的外甥', en: "Related lesson · Paul arrested in Jerusalem: “Cheer up!” and a nephew who brought word" } },
+    { id: 'deeper/291-philippians-3', reason: { zh: '读深一点 · 读腓立比书 3 章：忘记背后，努力面前，向着标竿直跑', en: "Going deeper · Reading Philippians 3: forgetting what is behind, I press on toward the goal" } },
   ],
 };
 

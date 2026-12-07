@@ -6,7 +6,7 @@ summary:
   zh: "福音书里常出现撒马利亚人：井边的妇人、好撒马利亚人的比喻、回来感谢耶稣的长大麻风的人。为什么“犹太人和撒马利亚人没有来往”？本课介绍撒马利亚人的来历、他们和犹太人在敬拜地点和圣经上的分歧，以及耶稣和早期教会怎样跨过这道墙。"
   en: "Samaritans appear often in the Gospels: the woman at the well, the parable of the good Samaritan, the healed leper who returned to thank Jesus. Why did “Jews have no dealings with Samaritans”? This lesson introduces where the Samaritans came from, how they differed from Jews over the place of worship and the Scriptures, and how Jesus and the early church crossed this wall."
 unit: background
-order: 36
+order: 37
 minutes: 7
 status: published
 review: checked
