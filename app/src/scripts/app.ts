@@ -3924,9 +3924,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/118-receiving-criticism', reason: { zh: '相关一课 · 被批评的时候：受教的心，也不被话压垮', en: "Related lesson · When you are criticized: a teachable heart that is not crushed" } },
   ],
   'deeper/340-job-38-42': [
-    { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
     { id: 'curious/54-job', reason: { zh: '相关一课 · 约伯：一个向神发问的义人', en: "Related lesson · Job: a righteous man who questioned God" } },
     { id: 'deeper/50-guide-job', reason: { zh: '读深一点 · 逐卷导读：约伯记', en: "Going deeper · Book guide: Job" } },
+    { id: 'deeper/383-proverbs-3', reason: { zh: '接着读 · 读箴言 3 章：你要专心仰赖耶和华', en: "Next · Reading Proverbs 3: trust in Yahweh with all your heart" } },
   ],
   'seeking/71-will-life-get-better': [
     { id: 'seeking/59-believing-with-questions', reason: { zh: '接着读 · 还有很多问题没想通，可以先信吗？', en: "Next · I still have many unanswered questions. Can I believe anyway?" } },
@@ -4290,6 +4290,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/141-hebrews-part-3': [
     { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
     { id: 'deeper/220-hebrews-11', reason: { zh: '读深一点 · 读希伯来书 11 章：信就是所望之事的实底', en: "Going deeper · Reading Hebrews 11: faith is assurance of things hoped for" } },
+  ],
+  'deeper/383-proverbs-3': [
+    { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
+    { id: 'new/93-reading-proverbs', reason: { zh: '动手做 · 每天一章箴言：日常生活的智慧', en: "Try it · A chapter of Proverbs a day: wisdom for everyday life" } },
+    { id: 'deeper/111-the-wisdom-thread', reason: { zh: '读深一点 · 智慧主线：从“敬畏耶和华”到“基督是神的智慧”', en: "Going deeper · The wisdom thread: from “the fear of Yahweh” to “Christ, the wisdom of God”" } },
   ],
 };
 

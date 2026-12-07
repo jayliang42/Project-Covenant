@@ -6,7 +6,7 @@ summary:
   zh: "歌罗西书 3 章说，信徒既与基督一同复活，就要思念上面的事；生命与基督一同藏在神里面。接着保罗用脱衣服、穿衣服的图画：脱去恼恨、毁谤和说谎，穿上怜悯、恩慈、谦虚、温柔、忍耐，最后加上爱心。基督的平安要在心里作主，基督的道理要丰丰富富地存在心里。本课一段一段地读这一章的前半部分（3:1-17）。"
   en: "Colossians 3 says that believers, raised with Christ, are to set their minds on things above; their life is hidden with Christ in God. Paul then uses the picture of changing clothes: put off anger, slander, and lying; put on compassion, kindness, humility, gentleness, and patience, and over all these, love. Let the peace of Christ rule in your hearts, and let the word of Christ dwell in you richly. This lesson reads the first part of the chapter (3:1-17) section by section."
 unit: reading-books
-order: 94
+order: 95
 minutes: 7
 status: published
 review: checked

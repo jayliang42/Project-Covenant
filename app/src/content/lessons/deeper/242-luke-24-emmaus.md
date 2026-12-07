@@ -6,7 +6,7 @@ summary:
   zh: "复活那天，两个灰心的门徒走在去以马忤斯的路上。耶稣亲自和他们同行，他们却不认识他。耶稣“从摩西和众先知起，凡经上所指着自己的话都给他们讲解明白了”。直到擘饼的时候，他们的眼睛才明亮了。他们说：“我们的心岂不是火热的吗？”本课一段一段地读这段经文，也看耶稣怎样教门徒读整本旧约。"
   en: "On the day of the resurrection two discouraged disciples were walking to Emmaus. Jesus himself came and walked with them, yet they did not recognize him. “Beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself.” Only when he broke the bread were their eyes opened. They said, “Weren’t our hearts burning within us?” This lesson reads the passage section by section, and sees how Jesus taught his disciples to read the whole Old Testament."
 unit: reading-books
-order: 63
+order: 64
 minutes: 7
 status: published
 review: checked
