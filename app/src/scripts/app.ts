@@ -2913,7 +2913,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/233-colossians-1': [
     { id: 'deeper/85-guide-colossians-philemon', reason: { zh: '背景 · 逐卷导读：歌罗西书和腓利门书', en: "Background · Book guide: Colossians and Philemon" } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Who is Jesus? Truly God and truly human" } },
-    { id: 'deeper/304-colossians-3', reason: { zh: '接着读 · 读歌罗西书 3 章：思念上面的事，脱去旧人，穿上新人', en: "Next · Reading Colossians 3: set your mind on things above; put off the old, put on the new" } },
+    { id: 'deeper/431-colossians-2', reason: { zh: '接着读 · 读歌罗西书 2 章：在他里面生根建造，在他里面得了丰盛', en: "Next · Reading Colossians 2: rooted and built up in him, made full in him" } },
   ],
   'deeper/234-micah-6': [
     { id: 'curious/64-amos-and-micah', reason: { zh: '背景 · 阿摩司和弥迦：神向你所要的是什么', en: "Background · Amos and Micah: what God requires of you" } },
@@ -4632,6 +4632,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/100-encouraging-one-another', reason: { zh: '动手做 · 彼此劝勉：怎样坚固别人', en: "Try it · Encouraging one another: how to strengthen others" } },
     { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '背景 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Background · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
     { id: 'seeking/70-reincarnation-and-karma', reason: { zh: '相关问题 · 轮回和因果报应：圣经怎样看？', en: "Related question · Reincarnation and karma: what does the Bible say?" } },
+  ],
+  'deeper/431-colossians-2': [
+    { id: 'deeper/304-colossians-3', reason: { zh: '接着读 · 读歌罗西书 3 章：思念上面的事，脱去旧人，穿上新人', en: "Next · Reading Colossians 3: set your mind on things above; put off the old, put on the new" } },
+    { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '背景 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Background · Paul in Athens: Stoics, Epicureans, and the gospel" } },
+    { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
+    { id: 'new/121-caring-for-the-body', reason: { zh: '相关一课 · 身体是圣灵的殿：照顾身体，也不被外貌捆绑', en: "Related lesson · The body is a temple of the Holy Spirit: caring for the body without being ruled by appearance" } },
   ],
 };
 
