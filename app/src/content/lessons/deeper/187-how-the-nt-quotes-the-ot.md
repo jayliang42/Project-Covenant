@@ -6,7 +6,7 @@ summary:
   zh: "新约常说“这是要应验先知所说的话”。可是翻到旧约原处，有时那段话看起来讲的是别的事。例如何西阿书说“从埃及召出我的儿子来”，原来讲的是以色列出埃及；马太却用在婴孩耶稣身上。本课用几个例子，看新约引用旧约的几种方式：直接的预言、重演的模式、给后人的鉴戒，以及“这正是”那件事；也提供一个查考的方法：回到旧约的上下文去读。"
   en: "The New Testament often says, “that it might be fulfilled which was spoken by the prophet.” Yet when we turn to the Old Testament passage, it sometimes seems to speak of something else. Hosea's “called my son out of Egypt,” for example, first described Israel's exodus, but Matthew applies it to the infant Jesus. Using several examples, this lesson looks at the ways the New Testament uses the Old: direct prediction, a pattern repeated, an example for later readers, and “this is what” was spoken. It also offers a method: go back and read the Old Testament context."
 unit: reading-books
-order: 124
+order: 125
 minutes: 8
 status: published
 review: checked

@@ -3100,10 +3100,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/142-when-faith-grows-cold', reason: { zh: '接着读 · 信心变冷淡的时候：回想、悔改，行起初所行的事', en: "Next · When your faith grows cold: remember, repent, and do the first works" } },
   ],
   'deeper/261-exodus-3': [
-    { id: 'deeper/231-deuteronomy-6', reason: { zh: '接着读 · 读申命记 6 章：以色列啊，你要听', en: "Next · Reading Deuteronomy 6: hear, Israel" } },
     { id: 'curious/44-moses', reason: { zh: '入门 · 摩西：从尼罗河里的篮子到尼波山顶', en: "First look · Moses: from a basket on the Nile to the top of Mount Nebo" } },
     { id: 'deeper/117-the-names-of-god', reason: { zh: '读深一点 · 神的名字：神、耶和华、全能者和阿爸父', en: "Going deeper · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
+    { id: 'deeper/413-exodus-14-15', reason: { zh: '接着读 · 读出埃及记 14–15 章：过红海和摩西的歌', en: "Next · Reading Exodus 14–15: crossing the sea and the song of Moses" } },
   ],
   'deeper/262-francis-of-assisi': [
     { id: 'deeper/226-jan-hus', reason: { zh: '接着读 · 扬·胡斯：布拉格的讲道人和康斯坦茨会议', en: "Next · Jan Hus: the preacher of Prague and the Council of Constance" } },
@@ -4529,6 +4529,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/251-the-temple-in-jesus-day', reason: { zh: '接着读 · 耶稣时代的圣殿：外院、栏杆和所罗门的廊下', en: "Next · The temple in Jesus' day: the outer court, the barrier, and Solomon's porch" } },
     { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '相关一课 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Related lesson · The Jerusalem council: must Gentiles keep the law first?" } },
+  ],
+  'deeper/413-exodus-14-15': [
+    { id: 'deeper/231-deuteronomy-6', reason: { zh: '接着读 · 读申命记 6 章：以色列啊，你要听', en: "Next · Reading Deuteronomy 6: hear, Israel" } },
+    { id: 'curious/163-the-plagues-and-passover', reason: { zh: '背景 · 十样灾和逾越节：“容我的百姓去”', en: "Background · The ten plagues and the Passover: “Let my people go”" } },
+    { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
   ],
 };
 
