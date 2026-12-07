@@ -4390,9 +4390,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/386-1-corinthians-1-2', reason: { zh: '读深一点 · 读哥林多前书 1–2 章：十字架的道理，神的愚拙比人智慧', en: "Going deeper · Reading 1 Corinthians 1–2: the message of the cross; God's foolishness is wiser than men" } },
   ],
   'new/144-1-corinthians-part-2': [
-    { id: 'new/135-galatians-part-1', reason: { zh: '接着读 · 加拉太书（一）：别的福音，因信称义，在基督里都成为一（1–3 章）', en: "Next · Galatians (1): A different gospel, justified by faith, all one in Christ (chapters 1–3)" } },
     { id: 'new/60-love', reason: { zh: '相关一课 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Related lesson · Love is patient: reading 1 Corinthians 13" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
+    { id: 'new/147-2-corinthians', reason: { zh: '接着读 · 哥林多后书：瓦器里的宝贝，软弱中的能力（1–13 章）', en: "Next · 2 Corinthians: treasure in clay jars, power in weakness (chapters 1–13)" } },
   ],
   'curious/161-the-great-banquet': [
     { id: 'curious/19-the-lost-son', reason: { zh: '接着读 · 浪子的比喻：一位父亲和两个儿子', en: "Next · The parable of the lost son: a father and two sons" } },
@@ -4503,6 +4503,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/104-augustine', reason: { zh: '接着读 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Next · Augustine: the Confessions and the City of God" } },
     { id: 'deeper/145-athanasius', reason: { zh: '背景 · 亚他那修：五次被流放的主教', en: "Background · Athanasius: the bishop exiled five times" } },
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
+  ],
+  'new/147-2-corinthians': [
+    { id: 'new/135-galatians-part-1', reason: { zh: '接着读 · 加拉太书（一）：别的福音，因信称义，在基督里都成为一（1–3 章）', en: "Next · Galatians (1): A different gospel, justified by faith, all one in Christ (chapters 1–3)" } },
+    { id: 'deeper/222-2-corinthians-4', reason: { zh: '读深一点 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Going deeper · Reading 2 Corinthians 4: treasure in clay vessels" } },
+    { id: 'deeper/283-2-corinthians-12', reason: { zh: '读深一点 · 读哥林多后书 12 章：我的恩典够你用的', en: "Going deeper · Reading 2 Corinthians 12: my grace is sufficient for you" } },
   ],
 };
 

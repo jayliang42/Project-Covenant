@@ -6,7 +6,7 @@ summary:
   zh: "《希伯来书》共 13 章，作者没有署名，看来是写给一群受了苦、想要退后的信徒。全书一再说明耶稣比天使、比摩西、比旧约的祭司更美，并劝读者不要随流失去。前六章说：神借着他儿子向我们说话；耶稣成了血肉之体，能搭救被试探的人；要趁着还有今日天天彼此相劝；我们的大祭司能体恤我们的软弱，所以可以坦然来到施恩的宝座前。本课介绍这封信，并带你读前六章。"
   en: "Hebrews has thirteen chapters. Its author is not named, and it seems to have been written to believers who had suffered and were tempted to turn back. The letter shows again and again that Jesus is greater than the angels, than Moses, and than the Old Testament priests, and urges readers not to drift away. Chapters 1–6 say that God has spoken to us by his Son; that Jesus shared our flesh and blood and can help those who are tempted; that we should encourage one another daily while it is still “today”; and that our high priest sympathizes with our weaknesses, so we can come boldly to the throne of grace. This lesson introduces the letter and guides you through its first six chapters."
 unit: letter
-order: 22
+order: 23
 minutes: 9
 status: published
 review: checked

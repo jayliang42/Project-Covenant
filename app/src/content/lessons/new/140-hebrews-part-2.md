@@ -6,7 +6,7 @@ summary:
   zh: "希伯来书 7–10 章说明耶稣为什么是更美的大祭司：他照着麦基洗德的等次，永远活着替我们祈求；他是更美之约的中保，这约就是神“要将我的律法放在他们里面，写在他们心上”；他不用山羊和牛犊的血，乃用自己的血，只一次进入圣所。所以我们可以借着耶稣的血坦然进到神面前，也要彼此相顾，不可停止聚会。本课带你读这四章。"
   en: "Hebrews 7–10 explains why Jesus is a better high priest: he is a priest after the order of Melchizedek, living forever to intercede for us; he is the mediator of a better covenant, in which God says, “I will put my laws into their mind, I will also write them on their heart”; and he entered the Holy Place once for all with his own blood, apart from the blood of goats and calves. So we can draw near to God with confidence through the blood of Jesus, and we are to spur one another on and not give up meeting together. This lesson guides you through these four chapters."
 unit: letter
-order: 23
+order: 24
 minutes: 9
 status: published
 review: checked
