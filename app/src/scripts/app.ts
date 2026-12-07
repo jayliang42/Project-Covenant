@@ -460,6 +460,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'seeking/21-how-do-i-become-a-christian': [
     { id: 'new/01-reading-every-day', reason: { zh: '下一步 · 每天读经', en: "Next step · Reading every day" } },
     { id: 'new/05-baptism-and-communion', reason: { zh: '下一步 · 洗礼和圣餐', en: "Next step · Baptism and communion" } },
+    { id: 'deeper/359-romans-10', reason: { zh: '读深一点 · 读罗马书 10 章：口里认耶稣为主，心里信神叫他复活', en: "Going deeper · Reading Romans 10: confess Jesus as Lord, believe God raised him from the dead" } },
   ],
   'deeper/21-guide-genesis': [
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '相关一课 · 亚伯拉罕和应许', en: "Related lesson · Abraham and the promise" } },
@@ -2774,7 +2775,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
-    { id: 'deeper/240-romans-12', reason: { zh: '接着读 · 读罗马书 12 章：献上活祭，以善胜恶', en: "Next · Reading Romans 12: a living sacrifice, and overcoming evil with good" } },
+    { id: 'deeper/359-romans-10', reason: { zh: '接着读 · 读罗马书 10 章：口里认耶稣为主，心里信神叫他复活', en: "Next · Reading Romans 10: confess Jesus as Lord, believe God raised him from the dead" } },
   ],
   'deeper/216-john-17': [
     { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
@@ -4070,6 +4071,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/283-2-corinthians-12', reason: { zh: '接着读 · 读哥林多后书 12 章：我的恩典够你用的', en: "Next · Reading 2 Corinthians 12: my grace is sufficient for you" } },
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation: from Eden to the New Jerusalem" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
+  ],
+  'deeper/359-romans-10': [
+    { id: 'deeper/240-romans-12', reason: { zh: '接着读 · 读罗马书 12 章：献上活祭，以善胜恶', en: "Next · Reading Romans 12: a living sacrifice, and overcoming evil with good" } },
+    { id: 'seeking/21-how-do-i-become-a-christian', reason: { zh: '相关问题 · 怎样才算信了？', en: "Related question · How does someone become a Christian?" } },
+    { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
   ],
 };
 
