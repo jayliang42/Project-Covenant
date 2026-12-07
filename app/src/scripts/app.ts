@@ -1973,7 +1973,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/41-samuel-and-saul', reason: { zh: '背景 · 撒母耳和扫罗：以色列要一个王', en: "Background · Samuel and Saul: Israel asks for a king" } },
     { id: 'new/43-friendship', reason: { zh: '动手做 · 朋友：圣经怎样讲友谊', en: "Try it · Friends: what the Bible says about friendship" } },
     { id: 'deeper/81-guide-samuel', reason: { zh: '读深一点 · 逐卷导读：撒母耳记', en: "Going deeper · Book guide: Samuel" } },
-    { id: 'curious/87-abigail', reason: { zh: '接着读 · 亚比该：拦阻大卫报仇的聪明妇人', en: "Next · Abigail: the wise woman who stopped David's revenge" } },
+    { id: 'curious/154-david-spares-saul', reason: { zh: '接着读 · 大卫在洞里：饶了要杀他的扫罗', en: "Next · David in the cave: sparing the king who wanted him dead" } },
   ],
   'deeper/161-the-cappadocians': [
     { id: 'deeper/153-chrysostom', reason: { zh: '接着读 · 金口约翰：讲道的人和穷人的朋友', en: "Next · John Chrysostom: preacher and friend of the poor" } },
@@ -4061,6 +4061,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/43-friendship', reason: { zh: '接着读 · 朋友：圣经怎样讲友谊', en: "Next · Friends: what the Bible says about friendship" } },
     { id: 'curious/29-joseph', reason: { zh: '背景 · 约瑟：被卖的弟弟和神的安排', en: "Background · Joseph: the brother who was sold, and God's purpose" } },
     { id: 'new/109-envy', reason: { zh: '相关一课 · 嫉妒的时候：看见别人比我好', en: "Related lesson · When envy rises: seeing others doing better than me" } },
+  ],
+  'curious/154-david-spares-saul': [
+    { id: 'curious/87-abigail', reason: { zh: '接着读 · 亚比该：拦阻大卫报仇的聪明妇人', en: "Next · Abigail: the wise woman who stopped David's revenge" } },
+    { id: 'new/87-treated-unfairly', reason: { zh: '动手做 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Try it · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
   ],
 };
 

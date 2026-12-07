@@ -6,7 +6,7 @@ summary:
   zh: "米非波设是约拿单的儿子、扫罗的孙子，五岁那年逃难时摔瘸了腿。大卫作王以后，问：“扫罗家还有剩下的人没有？我要因约拿单的缘故向他施恩。”他把米非波设从罗·底巴接来，归还扫罗的田地，让他常与王同席吃饭。米非波设说：“仆人算什么，不过如死狗一般。”本课读撒母耳记下 9 章。"
   en: "Mephibosheth, Jonathan's son and Saul's grandson, was lamed at the age of five when his nurse fled with him. After David became king, he asked, “Is there yet any who is left of Saul’s house, that I may show him kindness for Jonathan’s sake?” He brought Mephibosheth from Lo Debar, restored Saul's land to him, and had him eat at the king's table continually. Mephibosheth said, “What is your servant, that you should look at such a dead dog as I am?” This lesson reads 2 Samuel 9."
 unit: big-story
-order: 30
+order: 31
 minutes: 6
 status: published
 review: checked
