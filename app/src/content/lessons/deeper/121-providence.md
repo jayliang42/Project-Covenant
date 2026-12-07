@@ -6,7 +6,7 @@ summary:
   zh: "神创造了世界以后，还在做什么？基督教神学用“护理”这个词，讲神继续托住万有、供应受造之物、引导历史，连人的恶行也在他的掌管之下。本课读圣经怎样讲护理，介绍几种神学传统的不同理解，也看护理的教导怎样帮助人面对苦难，又不会变成宿命论。"
   en: "After God created the world, what does he go on doing? Christian theology uses the word “providence” for God's continuing work of upholding all things, providing for his creatures, and guiding history, with even human evil under his rule. This lesson reads what Scripture says about providence, introduces how several theological traditions understand it, and considers how the doctrine helps people face suffering without becoming fatalism."
 unit: doctrine
-order: 17
+order: 18
 minutes: 9
 status: published
 review: checked
