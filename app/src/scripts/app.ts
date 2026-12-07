@@ -596,6 +596,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'new/26-meditating-and-memorizing': [
     { id: 'new/01-reading-every-day', reason: { zh: '相关一课 · 每天读一点圣经', en: "Related lesson · Reading a little every day" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '读深一点 · 逐卷读诗篇', en: "Going deeper · A guide to the Psalms" } },
+    { id: 'deeper/345-psalm-119', reason: { zh: '读深一点 · 读诗篇 119 篇：你的话是我脚前的灯', en: "Going deeper · Reading Psalm 119: your word is a lamp to my feet" } },
   ],
   'new/27-fasting': [
     { id: 'new/02-learning-to-pray', reason: { zh: '相关一课 · 怎样祷告', en: "Related lesson · How to pray" } },
@@ -2753,7 +2754,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/165-how-god-reveals-himself', reason: { zh: '读深一点 · 神怎样让人认识他：受造之物、良心、圣经和基督', en: "Going deeper · How God makes himself known: creation, conscience, Scripture, and Christ" } },
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'new/66-evening-review', reason: { zh: '动手做 · 一天结束的时候：感恩、省察和交托', en: "Try it · At the end of the day: thanks, reflection, and rest" } },
-    { id: 'deeper/335-psalm-145', reason: { zh: '接着读 · 读诗篇 145 篇：我的神我的王啊，我要尊崇你', en: "Next · Reading Psalm 145: I will exalt you, my God, the King" } },
+    { id: 'deeper/345-psalm-119', reason: { zh: '接着读 · 读诗篇 119 篇：你的话是我脚前的灯', en: "Next · Reading Psalm 119: your word is a lamp to my feet" } },
   ],
   'deeper/215-romans-8': [
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
@@ -3936,6 +3937,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/247-council-of-trent', reason: { zh: '接着读 · 特兰托会议：天主教会对宗教改革的回应', en: "Next · The Council of Trent: the Catholic Church's response to the Reformation" } },
     { id: 'deeper/19-sovereignty-and-choice', reason: { zh: '相关一课 · 神的主权和人的选择', en: "Related lesson · God's sovereignty and human choice" } },
     { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
+  ],
+  'deeper/345-psalm-119': [
+    { id: 'deeper/335-psalm-145', reason: { zh: '接着读 · 读诗篇 145 篇：我的神我的王啊，我要尊崇你', en: "Next · Reading Psalm 145: I will exalt you, my God, the King" } },
+    { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
   ],
 };
 
