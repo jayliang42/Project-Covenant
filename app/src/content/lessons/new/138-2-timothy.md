@@ -6,7 +6,7 @@ summary:
   zh: "《提摩太后书》共 4 章，信里说，这是保罗在监里、知道自己离世的时候快到了，写给他“亲爱的儿子”提摩太的。保罗提醒他不要胆怯，要把所学的交托给忠心的人；要像精兵、像无愧的工人；要持守从小明白的圣经；要传道，无论得时不得时。最后保罗说：“那美好的仗我已经打过了，当跑的路我已经跑尽了，所信的道我已经守住了。”本课带你读完这封信。"
   en: "2 Timothy has four chapters. According to the letter, Paul wrote it from prison, knowing his death was near, to Timothy, his “beloved child.” Paul reminds him not to be fearful; to entrust what he has learned to faithful people; to be like a good soldier and an unashamed worker; to hold to the Scriptures he has known from childhood; and to preach the word in season and out of season. Finally Paul says, “I have fought the good fight. I have finished the course. I have kept the faith.” This lesson guides you through the whole letter."
 unit: letter
-order: 19
+order: 21
 minutes: 8
 status: published
 review: checked

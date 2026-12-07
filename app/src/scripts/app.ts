@@ -4264,7 +4264,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'new/134-romans-part-3': [
     { id: 'deeper/240-romans-12', reason: { zh: '读深一点 · 读罗马书 12 章：献上活祭，以善胜恶', en: "Going deeper · Reading Romans 12: a living sacrifice, and overcoming evil with good" } },
-    { id: 'new/135-galatians-part-1', reason: { zh: '接着读 · 加拉太书（一）：别的福音，因信称义，在基督里都成为一（1–3 章）', en: "Next · Galatians (1): A different gospel, justified by faith, all one in Christ (chapters 1–3)" } },
+    { id: 'new/143-1-corinthians-part-1', reason: { zh: '接着读 · 哥林多前书（一）：十字架的道理，你们是神的殿（1–7 章）', en: "Next · 1 Corinthians (1): the message of the cross; you are God's temple (chapters 1–7)" } },
   ],
   'new/135-galatians-part-1': [
     { id: 'new/136-galatians-part-2', reason: { zh: '接着读 · 加拉太书（二）：儿子的名分，在自由中顺着圣灵而行（4–6 章）', en: "Next · Galatians (2): Adopted as children; walking by the Spirit in freedom (chapters 4–6)" } },
@@ -4380,6 +4380,15 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/272-cyrus', reason: { zh: '接着读 · 波斯王塞鲁士：被掳的人得以回家', en: "Next · Cyrus king of Persia: the exiles go home" } },
     { id: 'curious/144-david-and-goliath', reason: { zh: '相关一课 · 大卫和歌利亚：“争战的胜败全在乎耶和华”', en: "Related lesson · David and Goliath: “the battle is Yahweh’s”" } },
     { id: 'deeper/385-the-ark-thread', reason: { zh: '读深一点 · 约柜的主线：从施恩座到“在他殿中现出他的约柜”', en: "Going deeper · The ark thread: from the mercy seat to “the ark of the Lord's covenant was seen in his temple”" } },
+  ],
+  'new/143-1-corinthians-part-1': [
+    { id: 'new/144-1-corinthians-part-2', reason: { zh: '接着读 · 哥林多前书（二）：爱心造就人，基督已经复活（8–16 章）', en: "Next · 1 Corinthians (2): love builds up; Christ has been raised (chapters 8–16)" } },
+    { id: 'deeper/386-1-corinthians-1-2', reason: { zh: '读深一点 · 读哥林多前书 1–2 章：十字架的道理，神的愚拙比人智慧', en: "Going deeper · Reading 1 Corinthians 1–2: the message of the cross; God's foolishness is wiser than men" } },
+  ],
+  'new/144-1-corinthians-part-2': [
+    { id: 'new/135-galatians-part-1', reason: { zh: '接着读 · 加拉太书（一）：别的福音，因信称义，在基督里都成为一（1–3 章）', en: "Next · Galatians (1): A different gospel, justified by faith, all one in Christ (chapters 1–3)" } },
+    { id: 'new/60-love', reason: { zh: '相关一课 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Related lesson · Love is patient: reading 1 Corinthians 13" } },
+    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
   ],
 };
 

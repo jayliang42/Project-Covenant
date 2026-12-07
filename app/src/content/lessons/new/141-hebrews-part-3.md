@@ -6,7 +6,7 @@ summary:
   zh: "希伯来书 11–13 章先说：“信就是所望之事的实底，是未见之事的确据”，接着列出一长串信心的见证人；然后劝读者：“我们既有这许多的见证人，如同云彩围着我们，就当……存心忍耐，奔那摆在我们前头的路程，仰望……耶稣。”第 12 章讲神的管教，第 13 章讲日常生活：接待客旅、不贪爱钱财，因为“耶稣基督昨日、今日、一直到永远，是一样的”。本课带你读这三章，读完整封希伯来书。"
   en: "Hebrews 11–13 begins, “Now faith is assurance of things hoped for, proof of things not seen,” and then lists a long line of witnesses of faith. It urges readers, “seeing we are surrounded by so great a cloud of witnesses,” to “run with perseverance the race that is set before us, looking to Jesus.” Chapter 12 speaks of God's discipline, and chapter 13 of daily life: show hospitality, be free from the love of money, for “Jesus Christ is the same yesterday, today, and forever.” This lesson guides you through these three chapters and completes the letter."
 unit: letter
-order: 22
+order: 24
 minutes: 9
 status: published
 review: checked
