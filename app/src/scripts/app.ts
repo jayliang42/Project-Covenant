@@ -3184,7 +3184,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
     { id: 'deeper/90-guide-thessalonians', reason: { zh: '背景 · 逐卷导读：帖撒罗尼迦前后书', en: "Background · Book guide: 1 and 2 Thessalonians" } },
-    { id: 'deeper/406-1-timothy-6', reason: { zh: '接着读 · 读提摩太前书 6 章：敬虔加上知足的心便是大利', en: "Next · Reading 1 Timothy 6: godliness with contentment is great gain" } },
+    { id: 'deeper/427-1-thessalonians-5', reason: { zh: '接着读 · 读帖撒罗尼迦前书 5 章：要常常喜乐，不住地祷告，凡事谢恩', en: "Next · Reading 1 Thessalonians 5: always rejoice, pray without ceasing, in everything give thanks" } },
   ],
   'deeper/271-eric-liddell': [
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
@@ -4607,6 +4607,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
     { id: 'deeper/410-the-crown-thread', reason: { zh: '读深一点 · 冠冕的主线：从“荣耀尊贵为冠冕”到荆棘冠冕和生命的冠冕', en: "Going deeper · The crown thread: from “crowned with glory and honor” to the crown of thorns and the crown of life" } },
     { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
+  ],
+  'deeper/427-1-thessalonians-5': [
+    { id: 'deeper/406-1-timothy-6', reason: { zh: '接着读 · 读提摩太前书 6 章：敬虔加上知足的心便是大利', en: "Next · Reading 1 Timothy 6: godliness with contentment is great gain" } },
+    { id: 'new/100-encouraging-one-another', reason: { zh: '动手做 · 彼此劝勉：怎样坚固别人', en: "Try it · Encouraging one another: how to strengthen others" } },
+    { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
+    { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
   ],
 };
 
