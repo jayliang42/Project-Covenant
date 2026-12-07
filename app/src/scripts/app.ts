@@ -2936,9 +2936,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/360-philippians-1', reason: { zh: '接着读 · 读腓立比书 1 章：我活着就是基督', en: "Next · Reading Philippians 1: for me to live is Christ" } },
   ],
   'deeper/239-1-peter-1': [
-    { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
     { id: 'deeper/73-guide-1-peter', reason: { zh: '背景 · 逐卷导读：彼得前书', en: "Background · Book guide: 1 Peter" } },
     { id: 'new/47-hope', reason: { zh: '相关一课 · 盼望：灵魂的锚', en: "Related lesson · Hope: an anchor for the soul" } },
+    { id: 'deeper/362-1-john-3', reason: { zh: '接着读 · 读约翰一书 3 章：我们现在是神的儿女', en: "Next · Reading 1 John 3: now we are children of God" } },
   ],
   'deeper/240-romans-12': [
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
@@ -3533,6 +3533,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
     { id: 'new/06-when-i-fail', reason: { zh: '相关一课 · 信主以后又犯错了，怎么办？', en: "Related lesson · What if I fail after coming to faith?" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
+    { id: 'deeper/362-1-john-3', reason: { zh: '读深一点 · 读约翰一书 3 章：我们现在是神的儿女', en: "Going deeper · Reading 1 John 3: now we are children of God" } },
   ],
   'new/103-1-john-part-2': [
     { id: 'deeper/221-1-john-4', reason: { zh: '读深一点 · 读约翰一书 4 章：神就是爱', en: "Going deeper · Reading 1 John 4: God is love" } },
@@ -4086,6 +4087,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
     { id: 'curious/59-after-the-resurrection', reason: { zh: '相关一课 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Related lesson · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Related question · Did Jesus really rise? How historians look at the evidence" } },
+  ],
+  'deeper/362-1-john-3': [
+    { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
+    { id: 'deeper/137-adoption', reason: { zh: '相关一课 · 得儿子的名分：成为神的儿女', en: "Related lesson · Adoption: becoming children of God" } },
+    { id: 'new/06-when-i-fail', reason: { zh: '动手做 · 信主以后又犯错了，怎么办？', en: "Try it · What if I fail after coming to faith?" } },
   ],
 };
 
