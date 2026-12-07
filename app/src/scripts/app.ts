@@ -4258,8 +4258,16 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/215-romans-8', reason: { zh: '读深一点 · 读罗马书 8 章：没有定罪，也没有隔绝', en: "Going deeper · Reading Romans 8: no condemnation, and no separation" } },
   ],
   'new/134-romans-part-3': [
-    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
     { id: 'deeper/240-romans-12', reason: { zh: '读深一点 · 读罗马书 12 章：献上活祭，以善胜恶', en: "Going deeper · Reading Romans 12: a living sacrifice, and overcoming evil with good" } },
+    { id: 'new/135-galatians-part-1', reason: { zh: '接着读 · 加拉太书（一）：别的福音，因信称义，在基督里都成为一（1–3 章）', en: "Next · Galatians (1): A different gospel, justified by faith, all one in Christ (chapters 1–3)" } },
+  ],
+  'new/135-galatians-part-1': [
+    { id: 'new/136-galatians-part-2', reason: { zh: '接着读 · 加拉太书（二）：儿子的名分，在自由中顺着圣灵而行（4–6 章）', en: "Next · Galatians (2): Adopted as children; walking by the Spirit in freedom (chapters 4–6)" } },
+    { id: 'deeper/366-galatians-2', reason: { zh: '读深一点 · 读加拉太书 2 章：当面抵挡彼得，与基督同钉十字架', en: "Going deeper · Reading Galatians 2: opposing Peter to his face, crucified with Christ" } },
+  ],
+  'new/136-galatians-part-2': [
+    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
+    { id: 'deeper/268-galatians-5', reason: { zh: '读深一点 · 读加拉太书 5 章：在自由中顺着圣灵而行', en: "Going deeper · Reading Galatians 5: walking by the Spirit in freedom" } },
   ],
 };
 
