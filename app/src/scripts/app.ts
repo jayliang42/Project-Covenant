@@ -4062,6 +4062,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/357-the-seal-thread': [
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '相关一课 · 我信圣灵', en: "Related lesson · I believe in the Holy Spirit" } },
     { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
+    { id: 'deeper/371-the-incense-thread', reason: { zh: '接着读 · 香的主线：从会幕的香坛到“众圣徒的祈祷”', en: "Next · The incense thread: from the altar of incense to “the prayers of the saints”" } },
   ],
   'new/126-brothers-and-sisters': [
     { id: 'new/43-friendship', reason: { zh: '接着读 · 朋友：圣经怎样讲友谊', en: "Next · Friends: what the Bible says about friendship" } },
@@ -4161,6 +4162,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/55-dead-sea-scrolls', reason: { zh: '接着读 · 死海古卷和昆兰：耶稣时代以前的一个犹太群体', en: "Next · The Dead Sea Scrolls and Qumran: a Jewish community before Jesus" } },
     { id: 'seeking/73-is-translation-reliable', reason: { zh: '相关问题 · 圣经翻译了那么多次，意思会不会走样？', en: "Related question · The Bible has been translated so many times. Hasn't the meaning drifted?" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Try it · Original languages and study tools: methods you can use without Hebrew or Greek" } },
+  ],
+  'deeper/371-the-incense-thread': [
+    { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
+    { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
+    { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
   ],
 };
 
