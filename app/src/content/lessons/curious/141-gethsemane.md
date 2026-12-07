@@ -6,7 +6,7 @@ summary:
   zh: "被捕前的那个晚上，耶稣带门徒到客西马尼祷告。他心里忧伤，俯伏在地，求父叫这杯离开他，又说要照父的意思。门徒却睡着了。犹大带人来拿他，彼得拔刀砍人，耶稣却医好了那人的耳朵，门徒都逃走了。本课读福音书里客西马尼的这一段。"
   en: "On the night before his arrest, Jesus took his disciples to Gethsemane to pray. Filled with sorrow, he fell on his face and asked the Father to let the cup pass from him, and he also asked that the Father's will be done. The disciples fell asleep. Judas came with a crowd to seize him, Peter drew a sword, Jesus healed the injured man's ear, and all the disciples fled. This lesson reads the Gethsemane account in the Gospels."
 unit: jesus
-order: 54
+order: 55
 minutes: 6
 status: published
 review: checked

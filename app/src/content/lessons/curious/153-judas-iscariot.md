@@ -6,7 +6,7 @@ summary:
   zh: "犹大是耶稣亲自拣选的十二门徒之一，还替大家管钱囊。可是他私下拿钱囊里的钱，后来又去见祭司长，用三十块钱把耶稣出卖了；他用亲嘴作暗号，在客西马尼园把耶稣交给捉拿的人。同一个晚上，彼得也三次不认主。两个人都失败了，结局却很不一样。本课读福音书里犹大的故事，也看失败以后可以往哪里去。"
   en: "Judas was one of the Twelve whom Jesus himself chose, and he kept the group's money box. Yet he stole from it, and later went to the chief priests and betrayed Jesus for thirty pieces of silver; with a kiss as his signal, he handed Jesus over in Gethsemane. That same night Peter denied Jesus three times. Both men failed, yet their endings were far apart. This lesson reads the Gospels' account of Judas and asks where we can turn after failure."
 unit: jesus
-order: 53
+order: 54
 minutes: 7
 status: published
 review: checked

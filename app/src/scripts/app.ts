@@ -3924,7 +3924,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/149-questions-in-the-temple': [
     { id: 'deeper/188-pharisees-and-sadducees', reason: { zh: '背景 · 法利赛人和撒都该人：福音书里的几群人', en: "Background · Pharisees and Sadducees: groups we meet in the Gospels" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
-    { id: 'curious/153-judas-iscariot', reason: { zh: '接着读 · 加略人犹大：跟随耶稣三年，却出卖了他', en: "Next · Judas Iscariot: three years with Jesus, then betrayal" } },
+    { id: 'curious/169-the-widows-offering', reason: { zh: '接着读 · 寡妇的两个小钱：她比众人投得更多', en: "Next · The widow's two small coins: she gave more than all the others" } },
   ],
   'new/119-judging-others': [
     { id: 'new/73-where-worth-comes-from', reason: { zh: '接着读 · 我的价值从哪里来？', en: "Next · Where does my worth come from?" } },
@@ -4700,6 +4700,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/13-the-empty-tomb', reason: { zh: '接着读 · 第三天的早晨：耶稣复活了', en: "Next · The morning of the third day: Jesus is risen" } },
     { id: 'deeper/364-john-3', reason: { zh: '相关一课 · 读约翰福音 3 章：重生、神爱世人、他必兴旺', en: "Related lesson · Reading John 3: born anew, God so loved the world, he must increase" } },
     { id: 'deeper/421-isaiah-53', reason: { zh: '读深一点 · 读以赛亚书 53 章：他为我们的过犯受害', en: "Going deeper · Reading Isaiah 53: he was pierced for our transgressions" } },
+  ],
+  'curious/169-the-widows-offering': [
+    { id: 'curious/153-judas-iscariot', reason: { zh: '接着读 · 加略人犹大：跟随耶稣三年，却出卖了他', en: "Next · Judas Iscariot: three years with Jesus, then betrayal" } },
+    { id: 'deeper/114-coins-in-the-new-testament', reason: { zh: '背景 · 新约里的钱：一钱银子、他连得和寡妇的两个小钱', en: "Background · Money in the New Testament: the denarius, the talent, and the widow's two coins" } },
+    { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
+    { id: 'deeper/429-2-corinthians-8-9', reason: { zh: '相关一课 · 读哥林多后书 8–9 章：捐得乐意的人是神所喜爱的', en: "Related lesson · Reading 2 Corinthians 8–9: God loves a cheerful giver" } },
   ],
 };
 
