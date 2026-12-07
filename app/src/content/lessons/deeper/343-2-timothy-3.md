@@ -6,7 +6,7 @@ summary:
   zh: "保罗在监里写信给提摩太，提醒他末世会有危险的日子：人专顾自己、贪爱钱财，“有敬虔的外貌，却背了敬虔的实意”。面对这样的世代，保罗请提摩太记得两件事：他从保罗身上看见的榜样，以及他从小明白的圣经。“圣经都是神所默示的”，能使人有得救的智慧，也叫属神的人预备行各样的善事。本课一段一段地读这一章。"
   en: "Writing to Timothy from prison, Paul warns that in the last days grievous times will come: people will be lovers of self and lovers of money, “holding a form of godliness, but having denied its power.” Facing such times, Paul asks Timothy to remember two things: the example he had seen in Paul, and the Scriptures he had known since childhood. “Every Scripture is God-breathed,” able to make people wise for salvation and to equip God's people for every good work. This lesson reads the chapter section by section."
 unit: reading-books
-order: 97
+order: 98
 minutes: 7
 status: published
 review: checked

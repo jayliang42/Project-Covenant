@@ -2948,7 +2948,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'deeper/27-guide-romans', reason: { zh: '背景 · 逐卷导读：罗马书', en: "Background · Book guide: Romans" } },
-    { id: 'deeper/323-1-corinthians-12', reason: { zh: '接着读 · 读哥林多前书 12 章：一个身子，许多肢体', en: "Next · Reading 1 Corinthians 12: one body, many members" } },
+    { id: 'deeper/386-1-corinthians-1-2', reason: { zh: '接着读 · 读哥林多前书 1–2 章：十字架的道理，神的愚拙比人智慧', en: "Next · Reading 1 Corinthians 1–2: the message of the cross; God's foolishness is wiser than men" } },
   ],
   'deeper/241-john-15': [
     { id: 'deeper/216-john-17', reason: { zh: '接着读 · 读约翰福音 17 章：耶稣为门徒，也为我们祷告', en: "Next · Reading John 17: Jesus prays for his disciples, and for us" } },
@@ -4318,6 +4318,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
     { id: 'curious/105-eli', reason: { zh: '相关一课 · 以利：教导撒母耳听神声音的老祭司', en: "Related lesson · Eli: the old priest who taught Samuel to listen" } },
     { id: 'deeper/278-revelation-21-22', reason: { zh: '读深一点 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Going deeper · Reading Revelation 21–22: behold, God's dwelling is with people" } },
+  ],
+  'deeper/386-1-corinthians-1-2': [
+    { id: 'deeper/323-1-corinthians-12', reason: { zh: '接着读 · 读哥林多前书 12 章：一个身子，许多肢体', en: "Next · Reading 1 Corinthians 12: one body, many members" } },
+    { id: 'deeper/67-guide-1-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多前书', en: "Background · Book guide: 1 Corinthians" } },
+    { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才、也肯受教的传道人', en: "Related lesson · Apollos: an eloquent preacher who was willing to learn" } },
   ],
 };
 
