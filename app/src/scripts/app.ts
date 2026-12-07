@@ -1652,7 +1652,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
     { id: 'new/13-the-church-and-the-communion-of-saints', reason: { zh: '入门 · 我信圣而公之教会，我信圣徒相通', en: "First look · I believe in the holy catholic church, the communion of saints" } },
     { id: 'deeper/42-church-government', reason: { zh: '相关一课 · 教会怎样治理：主教制、长老制和会众制', en: "Related lesson · How churches are governed: episcopal, presbyterian, and congregational" } },
-    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '接着读 · 身体的复活：读哥林多前书 15 章', en: "Next · The resurrection of the body: reading 1 Corinthians 15" } },
+    { id: 'deeper/439-the-mission-of-the-church', reason: { zh: '接着读 · 教会的使命：敬拜、作门徒、作见证和服事', en: "Next · The mission of the church: worship, discipleship, witness, and service" } },
   ],
   'seeking/41-is-god-male': [
     { id: 'deeper/137-adoption', reason: { zh: '读深一点 · 得儿子的名分：成为神的儿女', en: "Going deeper · Adoption: becoming children of God" } },
@@ -4722,6 +4722,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/379-james-2', reason: { zh: '相关一课 · 读雅各书 2 章：不可按外貌待人，信心没有行为是死的', en: "Related lesson · Reading James 2: show no partiality; faith without works is dead" } },
     { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
+  ],
+  'deeper/439-the-mission-of-the-church': [
+    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '接着读 · 身体的复活：读哥林多前书 15 章', en: "Next · The resurrection of the body: reading 1 Corinthians 15" } },
+    { id: 'deeper/320-matthew-28', reason: { zh: '读深一点 · 读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒', en: "Going deeper · Reading Matthew 28: he is not here, he has risen; go and make disciples of all nations" } },
+    { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+    { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
+    { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '背景 · 近代宣教运动：福音怎样传到世界各地', en: "Background · The modern missionary movement: how the gospel reached the world" } },
   ],
 };
 
