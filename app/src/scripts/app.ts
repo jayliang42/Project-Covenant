@@ -1923,7 +1923,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/141-reading-genealogies', reason: { zh: '读深一点 · 怎样读圣经里的家谱', en: "Going deeper · How to read the genealogies in the Bible" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
-    { id: 'curious/93-caleb', reason: { zh: '接着读 · 迦勒：八十五岁还说“求你将这山地给我”', en: "Next · Caleb: at eighty-five, still saying “give me this hill country”" } },
+    { id: 'curious/170-achan', reason: { zh: '接着读 · 亚干：藏在帐棚里的东西和“指望的门”', en: "Next · Achan: what was hidden in the tent, and “a door of hope”" } },
   ],
   'new/66-evening-review': [
     { id: 'new/62-reading-the-whole-bible', reason: { zh: '接着读 · 读完整本圣经：几种读经计划', en: "Next · Reading the whole Bible: several reading plans" } },
@@ -4706,6 +4706,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/114-coins-in-the-new-testament', reason: { zh: '背景 · 新约里的钱：一钱银子、他连得和寡妇的两个小钱', en: "Background · Money in the New Testament: the denarius, the talent, and the widow's two coins" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
     { id: 'deeper/429-2-corinthians-8-9', reason: { zh: '相关一课 · 读哥林多后书 8–9 章：捐得乐意的人是神所喜爱的', en: "Related lesson · Reading 2 Corinthians 8–9: God loves a cheerful giver" } },
+  ],
+  'curious/170-achan': [
+    { id: 'curious/93-caleb', reason: { zh: '接着读 · 迦勒：八十五岁还说“求你将这山地给我”', en: "Next · Caleb: at eighty-five, still saying “give me this hill country”" } },
+    { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
+    { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：不肯放手的爱', en: "Related lesson · Hosea: a love that will not let go" } },
   ],
 };
 

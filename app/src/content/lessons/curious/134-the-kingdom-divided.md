@@ -6,7 +6,7 @@ summary:
   zh: "所罗门死后，百姓求他的儿子罗波安减轻他们的重轭。老年人劝他“用好话回答他们”，他却听了少年人的主意，说：“我父亲使你们负重轭，我必使你们负更重的轭！”十个支派就离开了大卫家，立耶罗波安作王。耶罗波安怕百姓上耶路撒冷敬拜以后回心归向罗波安，就铸了两个金牛犊。本课读列王纪上 11–12 章。"
   en: "After Solomon died, the people asked his son Rehoboam to lighten their heavy yoke. The older men advised him to “answer them with good words,” but he followed the young men's advice and said, “My father made your yoke heavy, but I will add to your yoke.” Ten tribes broke away from the house of David and made Jeroboam king. Afraid that the people would turn back to Rehoboam if they went to worship in Jerusalem, Jeroboam made two golden calves. This lesson reads 1 Kings 11–12."
 unit: big-story
-order: 41
+order: 42
 minutes: 6
 status: published
 review: checked
