@@ -3082,10 +3082,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/263-the-way-thread', reason: { zh: '接着读 · 道路的主线：从生命树的道路到“我就是道路”', en: "Next · The way thread: from the way to the tree of life to “I am the way”" } },
   ],
   'deeper/260-psalm-1': [
-    { id: 'deeper/149-songs-of-ascents', reason: { zh: '接着读 · 上行之诗：诗篇 120–134 篇', en: "Next · The Songs of Ascents: Psalms 120–134" } },
     { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
     { id: 'deeper/132-the-tree-thread', reason: { zh: '读深一点 · 树的主线：从伊甸园的生命树到新耶路撒冷的生命树', en: "Going deeper · The tree thread: from the tree of life in Eden to the tree of life in the new Jerusalem" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '背景 · 逐卷导读：诗篇', en: "Background · Book guide: Psalms" } },
+    { id: 'deeper/372-psalm-2', reason: { zh: '接着读 · 读诗篇 2 篇：外邦为什么争闹？你是我的儿子', en: "Next · Reading Psalm 2: why do the nations rage? You are my Son" } },
   ],
   'new/98-when-you-dont-understand': [
     { id: 'new/01-reading-every-day', reason: { zh: '先读 · 怎样开始每天读一点圣经（观察 · 解释 · 应用）', en: "Read first · How to read a little every day (observe, interpret, apply)" } },
@@ -4177,6 +4177,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/29-small-groups', reason: { zh: '接着读 · 小组和团契：在几个人中间成长', en: "Next · Small groups and fellowship: growing among a few" } },
     { id: 'deeper/151-walking-with-doubters', reason: { zh: '读深一点 · 陪伴有疑问的人', en: "Going deeper · Walking with people who have doubts" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
+  ],
+  'deeper/372-psalm-2': [
+    { id: 'deeper/149-songs-of-ascents', reason: { zh: '接着读 · 上行之诗：诗篇 120–134 篇', en: "Next · The Songs of Ascents: Psalms 120–134" } },
+    { id: 'deeper/130-the-anointed-thread', reason: { zh: '读深一点 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Going deeper · The anointed thread: priest, king, prophet, and “Christ”" } },
+    { id: 'deeper/363-hebrews-1-2', reason: { zh: '相关一课 · 读希伯来书 1–2 章：神借着他儿子晓谕我们', en: "Related lesson · Reading Hebrews 1–2: God has spoken to us by his Son" } },
   ],
 };
 
