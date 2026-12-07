@@ -6,7 +6,7 @@ summary:
   zh: "今天很多教会在网上直播崇拜，也有网上的查经和祷告会。生病、出远门、住得很远的时候，这些很有帮助。可是，在家看直播和到教会和大家一起聚会，是一样的吗？保罗和约翰也常常“隔空”写信，却又说盼望“当面谈论”。本课看圣经怎样讲聚会和面对面的交通，以及怎样善用网上的聚会。"
   en: "Many churches today livestream their services and hold online Bible studies and prayer meetings. These are a real help when we are ill, travelling, or living far away. Yet is watching a stream at home the same as gathering with others at church? Paul and John often ministered at a distance by letter, yet they longed to “speak face to face.” This lesson looks at what Scripture says about gathering and face-to-face fellowship, and how to make good use of online meetings."
 unit: church
-order: 6
+order: 7
 minutes: 6
 status: published
 review: checked

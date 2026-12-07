@@ -220,6 +220,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/05-baptism-and-communion', reason: { zh: '相关一课 · 基督徒为什么需要教会', en: 'Related lesson · Why Christians need the church' } },
     { id: 'deeper/13-hard-moments-in-a-group', reason: { zh: '读深一点 · 小组里的难处', en: 'Going deeper · Hard moments in a group' } },
     { id: 'new/120-changing-churches', reason: { zh: '相关一课 · 想换教会的时候：留下、离开，和怎样好好地离开', en: "Related lesson · When you think about changing churches: staying, leaving, and leaving well" } },
+    { id: 'new/146-joining-a-church', reason: { zh: '接着读 · 加入一间教会：成为会友是什么意思？', en: "Next · Joining a church: what does it mean to become a member?" } },
   ],
   'new/11-gifts-and-serving': [
     { id: 'deeper/04-leading-a-study', reason: { zh: '读深一点 · 学习带查经', en: 'Going deeper · Learning to lead a study' } },
@@ -4451,6 +4452,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/170-borrowing-and-lending', reason: { zh: '接着读 · 借钱、欠债和利息：圣经怎样说', en: "Next · Borrowing, debt, and interest: what Scripture says" } },
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
     { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
+  ],
+  'new/146-joining-a-church': [
+    { id: 'new/28-why-gather-every-week', reason: { zh: '接着读 · 为什么每周聚会：主日崇拜里有什么', en: "Next · Why gather every week: what happens in Sunday worship" } },
+    { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
+    { id: 'deeper/42-church-government', reason: { zh: '读深一点 · 教会怎样治理：主教制、长老制和会众制', en: "Going deeper · How churches are governed: episcopal, presbyterian, and congregational" } },
   ],
 };
 

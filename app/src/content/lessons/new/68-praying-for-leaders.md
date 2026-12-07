@@ -6,7 +6,7 @@ summary:
   zh: "牧师、长老和小组长也是有软弱、会疲倦的人。保罗常常请教会为他祷告。圣经也教导信徒敬重在主里劳苦的人，同时要求带领者作群羊的榜样，不可辖制人。本课看怎样为带领者祷告，怎样尊重和支持他们，以及遇到问题时可以怎样做。"
   en: "Pastors, elders, and small group leaders are people with weaknesses who get tired. Paul often asked churches to pray for him. Scripture teaches believers to honour those who labour in the Lord, and it also requires leaders to be examples to the flock without lording it over them. This lesson looks at how to pray for leaders, how to respect and support them, and what to do when problems arise."
 unit: church
-order: 18
+order: 19
 minutes: 6
 status: published
 review: checked

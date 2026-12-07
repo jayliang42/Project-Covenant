@@ -6,7 +6,7 @@ summary:
   zh: "耶稣对被医好的人说：“你回家去……将主为你所做的是何等大的事……都告诉他们。”讲自己信主的经历，是一种很自然的分享方式。本课从保罗、撒马利亚妇人和生来瞎眼的人身上学习，介绍一个简单的结构：信主以前、怎样认识耶稣、信主以后，也提醒几件要注意的事。"
   en: "Jesus told a man he had healed, “Go to your house, to your friends, and tell them what great things the Lord has done for you.” Telling how you came to faith is a natural way to share it. This lesson learns from Paul, the Samaritan woman, and the man born blind, offers a simple structure (before, how you met Jesus, and after), and gives a few things to keep in mind."
 unit: church
-order: 11
+order: 12
 minutes: 6
 status: published
 review: checked

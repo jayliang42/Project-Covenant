@@ -6,7 +6,7 @@ summary:
   zh: "福音书里，许多人是被朋友或家人带到耶稣面前的：安得烈找着哥哥西门，“领他去见耶稣”；腓力对怀疑的拿但业说：“你来看！”；撒马利亚妇人回城里对众人说：“你们来看！”；四个人抬着瘫子，从房顶缒到耶稣面前。本课讲邀请人的几个榜样，也谈怎样自然地邀请身边的人，以及别人拒绝的时候怎么办。"
   en: "In the Gospels many people were brought to Jesus by a friend or family member: Andrew found his brother Simon and “brought him to Jesus”; Philip told the doubting Nathanael, “Come and see”; the Samaritan woman went back to town and said, “Come, see a man”; four men carried a paralyzed friend and let him down through a roof to Jesus. This lesson looks at these examples of invitation, how to invite people around you naturally, and what to do when someone says no."
 unit: church
-order: 12
+order: 13
 minutes: 6
 status: published
 review: checked
