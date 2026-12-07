@@ -4149,9 +4149,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/87-treated-unfairly', reason: { zh: '动手做 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Try it · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
   ],
   'deeper/369-luke-15': [
-    { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
     { id: 'deeper/245-tax-collectors', reason: { zh: '背景 · 税吏：被看作罪人的同胞', en: "Background · Tax collectors: neighbours counted as sinners" } },
+    { id: 'deeper/418-luke-19', reason: { zh: '接着读 · 读路加福音 19 章：撒该、十锭银子和为城哀哭', en: "Next · Reading Luke 19: Zacchaeus, the ten minas, and weeping over the city" } },
   ],
   'curious/156-jephthah': [
     { id: 'curious/38-ruth', reason: { zh: '接着读 · 路得：外族寡妇和大卫的家谱', en: "Next · Ruth: a foreign widow in David's family tree" } },
@@ -4554,6 +4554,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/209-psalm-90', reason: { zh: '接着读 · 读诗篇 90 篇：求你指教我们怎样数算自己的日子', en: "Next · Reading Psalm 90: teach us to count our days" } },
     { id: 'deeper/143-creation-and-stewardship', reason: { zh: '相关一课 · 受造的世界：管理、看守和顾惜', en: "Related lesson · The created world: rule, keeping, and care" } },
     { id: 'new/110-thanks-at-meals', reason: { zh: '动手做 · 吃饭以前的感谢：一天三次想起神的供应', en: "Try it · Giving thanks before meals: remembering God's provision three times a day" } },
+  ],
+  'deeper/418-luke-19': [
+    { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
+    { id: 'deeper/245-tax-collectors', reason: { zh: '背景 · 税吏：被看作罪人的同胞', en: "Background · Tax collectors: neighbours counted as sinners" } },
+    { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
   ],
 };
 
