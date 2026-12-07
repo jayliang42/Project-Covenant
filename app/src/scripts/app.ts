@@ -4326,9 +4326,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/395-the-serpent-thread', reason: { zh: '接着读 · 蛇的主线：从伊甸园的古蛇到“人子也必照样被举起来”', en: "Next · The serpent thread: from the ancient serpent in Eden to “even so must the Son of Man be lifted up”" } },
   ],
   'deeper/386-1-corinthians-1-2': [
-    { id: 'deeper/323-1-corinthians-12', reason: { zh: '接着读 · 读哥林多前书 12 章：一个身子，许多肢体', en: "Next · Reading 1 Corinthians 12: one body, many members" } },
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多前书', en: "Background · Book guide: 1 Corinthians" } },
     { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才、也肯受教的传道人', en: "Related lesson · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'deeper/428-1-corinthians-10', reason: { zh: '接着读 · 读哥林多前书 10 章：神是信实的，总要给你们开一条出路', en: "Next · Reading 1 Corinthians 10: God is faithful and will make the way of escape" } },
   ],
   'deeper/387-luke-2': [
     { id: 'deeper/369-luke-15', reason: { zh: '接着读 · 读路加福音 15 章：失羊、失钱、失儿子，天上的欢喜', en: "Next · Reading Luke 15: the lost sheep, the lost coin, the lost son, and joy in heaven" } },
@@ -4613,6 +4613,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/100-encouraging-one-another', reason: { zh: '动手做 · 彼此劝勉：怎样坚固别人', en: "Try it · Encouraging one another: how to strengthen others" } },
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+  ],
+  'deeper/428-1-corinthians-10': [
+    { id: 'deeper/323-1-corinthians-12', reason: { zh: '接着读 · 读哥林多前书 12 章：一个身子，许多肢体', en: "Next · Reading 1 Corinthians 12: one body, many members" } },
+    { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
+    { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '读深一点 · 洗礼和圣餐：各传统的理解', en: "Going deeper · Baptism and the Lord's Supper across the traditions" } },
+    { id: 'new/56-disagreeing-in-love', reason: { zh: '相关一课 · 在次要的事上意见不同：罗马书 14 章', en: "Related lesson · Disagreeing on secondary matters: Romans 14" } },
+    { id: 'curious/143-the-golden-calf', reason: { zh: '背景 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Background · The golden calf and Moses' prayer: a merciful and gracious God" } },
   ],
 };
 
