@@ -2902,7 +2902,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/231-deuteronomy-6': [
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
-    { id: 'deeper/376-2-samuel-7', reason: { zh: '接着读 · 读撒母耳记下 7 章：你要为我建殿吗？我要为你建立家室', en: "Next · Reading 2 Samuel 7: will you build me a house? I will build you a house" } },
+    { id: 'deeper/432-joshua-1', reason: { zh: '接着读 · 读约书亚记 1 章：你当刚强壮胆，耶和华必与你同在', en: "Next · Reading Joshua 1: be strong and courageous, for Yahweh is with you" } },
   ],
   'deeper/232-jeremiah-31': [
     { id: 'curious/46-jeremiah', reason: { zh: '背景 · 耶利米：流泪的先知和新约的应许', en: "Background · Jeremiah: the weeping prophet and the promise of a new covenant" } },
@@ -4638,6 +4638,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '背景 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Background · Paul in Athens: Stoics, Epicureans, and the gospel" } },
     { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
     { id: 'new/121-caring-for-the-body', reason: { zh: '相关一课 · 身体是圣灵的殿：照顾身体，也不被外貌捆绑', en: "Related lesson · The body is a temple of the Holy Spirit: caring for the body without being ruled by appearance" } },
+  ],
+  'deeper/432-joshua-1': [
+    { id: 'deeper/376-2-samuel-7', reason: { zh: '接着读 · 读撒母耳记下 7 章：你要为我建殿吗？我要为你建立家室', en: "Next · Reading 2 Samuel 7: will you build me a house? I will build you a house" } },
+    { id: 'curious/159-joshua', reason: { zh: '背景 · 约书亚：从摩西的帮手到“我和我家必定事奉耶和华”', en: "Background · Joshua: from Moses' assistant to “as for me and my house”" } },
+    { id: 'new/26-meditating-and-memorizing', reason: { zh: '动手做 · 默想和背诵经文', en: "Try it · Meditating on and memorising Scripture" } },
+    { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
+    { id: 'deeper/318-raising-new-leaders', reason: { zh: '相关一课 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Related lesson · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
   ],
 };
 
