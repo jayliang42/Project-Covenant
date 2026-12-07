@@ -4223,9 +4223,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/249-when-leaders-are-tired', reason: { zh: '相关一课 · 带领的人也会累：休息、界限和求助', en: "Related lesson · Leaders get tired too: rest, limits, and asking for help" } },
   ],
   'deeper/377-william-soothill': [
-    { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '接着读 · 石美玉和康成：九江的两位女医生', en: "Next · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
     { id: 'deeper/370-languages-in-the-bible', reason: { zh: '背景 · 圣经时代的语言：希伯来文、亚兰文、希腊文和拉丁文', en: "Background · Languages in Bible times: Hebrew, Aramaic, Greek, and Latin" } },
+    { id: 'deeper/391-calvin-mateer', reason: { zh: '接着读 · 狄考文：登州的教书先生和官话《和合本》的翻译', en: "Next · Calvin Mateer: the teacher of Dengzhou and the Mandarin Union Version" } },
   ],
   'deeper/378-acts-2': [
     { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
@@ -4343,6 +4343,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/388-john-10', reason: { zh: '接着读 · 读约翰福音 10 章：我是好牧人，我的羊听我的声音', en: "Next · Reading John 10: I am the good shepherd; my sheep hear my voice" } },
     { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '相关一课 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Related lesson · Five loaves and two fish: what are these among so many?" } },
     { id: 'deeper/118-the-bread-thread', reason: { zh: '读深一点 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Going deeper · The bread thread: from manna in the wilderness to “the bread of life”" } },
+  ],
+  'deeper/391-calvin-mateer': [
+    { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '接着读 · 石美玉和康成：九江的两位女医生', en: "Next · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
+    { id: 'deeper/230-ding-limei', reason: { zh: '相关一课 · 丁立美：山东的牧师和学生中的奋兴布道', en: "Related lesson · Ding Limei: a Shandong pastor and revival among students" } },
+    { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '背景 · 圣经怎样来到中文世界', en: "Background · How the Bible came into Chinese" } },
   ],
 };
 
