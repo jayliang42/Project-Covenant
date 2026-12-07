@@ -3183,7 +3183,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
     { id: 'deeper/90-guide-thessalonians', reason: { zh: '背景 · 逐卷导读：帖撒罗尼迦前后书', en: "Background · Book guide: 1 and 2 Thessalonians" } },
-    { id: 'deeper/343-2-timothy-3', reason: { zh: '接着读 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Next · Reading 2 Timothy 3: all Scripture is God-breathed" } },
+    { id: 'deeper/406-1-timothy-6', reason: { zh: '接着读 · 读提摩太前书 6 章：敬虔加上知足的心便是大利', en: "Next · Reading 1 Timothy 6: godliness with contentment is great gain" } },
   ],
   'deeper/271-eric-liddell': [
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
@@ -4483,6 +4483,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/202-the-blood-thread', reason: { zh: '相关一课 · 血的主线：从亚伯的血到“说的比亚伯的血更美”', en: "Related lesson · The blood thread: from Abel's blood to blood that “speaks better than that of Abel”" } },
     { id: 'deeper/371-the-incense-thread', reason: { zh: '相关一课 · 香的主线：从会幕的香坛到“众圣徒的祈祷”', en: "Related lesson · The incense thread: from the altar of incense to “the prayers of the saints”" } },
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
+  ],
+  'deeper/406-1-timothy-6': [
+    { id: 'deeper/343-2-timothy-3', reason: { zh: '接着读 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Next · Reading 2 Timothy 3: all Scripture is God-breathed" } },
+    { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
+    { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关问题 · 成功神学：信心会带来健康和财富吗？', en: "Related question · The prosperity gospel: does faith bring health and wealth?" } },
   ],
 };
 
