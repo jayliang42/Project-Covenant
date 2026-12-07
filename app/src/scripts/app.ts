@@ -1298,6 +1298,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/111-the-wisdom-thread', reason: { zh: '读深一点 · 智慧主线：从“敬畏耶和华”到“基督是神的智慧”', en: "Going deeper · The wisdom thread" } },
     { id: 'deeper/91-guide-kings', reason: { zh: '读深一点 · 逐卷导读：列王纪', en: "Going deeper · Book guide: Kings" } },
     { id: 'curious/134-the-kingdom-divided', reason: { zh: '接着读 · 国分为二：罗波安的严厉回答和耶罗波安的金牛犊', en: "Next · The kingdom divided: Rehoboam's harsh answer and Jeroboam's golden calves" } },
+    { id: 'deeper/355-1-kings-8', reason: { zh: '读深一点 · 读列王纪上 8 章：所罗门献殿的祷告', en: "Going deeper · Reading 1 Kings 8: Solomon's prayer at the dedication of the temple" } },
   ],
   'new/44-listening-to-a-sermon': [
     { id: 'new/28-why-gather-every-week', reason: { zh: '背景 · 为什么每周聚会：主日崇拜里有什么', en: "Background · Why gather every week: what happens in Sunday worship" } },
@@ -2889,9 +2890,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/141-gethsemane', reason: { zh: '相关一课 · 客西马尼园：“愿你的意旨成全”', en: "Related lesson · Gethsemane: “your desire be done”" } },
   ],
   'deeper/231-deuteronomy-6': [
-    { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
+    { id: 'deeper/355-1-kings-8', reason: { zh: '接着读 · 读列王纪上 8 章：所罗门献殿的祷告', en: "Next · Reading 1 Kings 8: Solomon's prayer at the dedication of the temple" } },
   ],
   'deeper/232-jeremiah-31': [
     { id: 'curious/46-jeremiah', reason: { zh: '背景 · 耶利米：流泪的先知和新约的应许', en: "Background · Jeremiah: the weeping prophet and the promise of a new covenant" } },
@@ -4041,6 +4042,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/141-gethsemane', reason: { zh: '接着读 · 客西马尼园：“愿你的意旨成全”', en: "Next · Gethsemane: “your desire be done”" } },
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
     { id: 'seeking/57-too-bad-to-be-forgiven', reason: { zh: '相关问题 · 我做过很坏的事，神还会接纳我吗？', en: "Related question · I have done terrible things. Will God still accept me?" } },
+  ],
+  'deeper/355-1-kings-8': [
+    { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
+    { id: 'curious/42-solomon', reason: { zh: '背景 · 所罗门：智慧的王和他偏离的心', en: "Background · Solomon: the wise king and his wandering heart" } },
   ],
 };
 
