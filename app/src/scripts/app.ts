@@ -2816,7 +2816,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
-    { id: 'deeper/283-2-corinthians-12', reason: { zh: '接着读 · 读哥林多后书 12 章：我的恩典够你用的', en: "Next · Reading 2 Corinthians 12: my grace is sufficient for you" } },
+    { id: 'deeper/358-2-corinthians-5', reason: { zh: '接着读 · 读哥林多后书 5 章：新造的人，劝人与神和好', en: "Next · Reading 2 Corinthians 5: a new creation, and the ministry of reconciliation" } },
   ],
   'deeper/223-james-1': [
     { id: 'deeper/53-guide-james', reason: { zh: '背景 · 逐卷导读：雅各书', en: "Background · Book guide: James" } },
@@ -4065,6 +4065,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/154-david-spares-saul': [
     { id: 'curious/87-abigail', reason: { zh: '接着读 · 亚比该：拦阻大卫报仇的聪明妇人', en: "Next · Abigail: the wise woman who stopped David's revenge" } },
     { id: 'new/87-treated-unfairly', reason: { zh: '动手做 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Try it · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
+  ],
+  'deeper/358-2-corinthians-5': [
+    { id: 'deeper/283-2-corinthians-12', reason: { zh: '接着读 · 读哥林多后书 12 章：我的恩典够你用的', en: "Next · Reading 2 Corinthians 12: my grace is sufficient for you" } },
+    { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation: from Eden to the New Jerusalem" } },
+    { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
   ],
 };
 
