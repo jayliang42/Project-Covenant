@@ -2640,9 +2640,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/324-the-seven-virtues', reason: { zh: '接着读 · 七德：四种枢德和信、望、爱', en: "Next · The seven virtues: four cardinal virtues and faith, hope, and love" } },
   ],
   'deeper/198-liang-fa': [
-    { id: 'deeper/183-hudson-taylor', reason: { zh: '接着读 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Next · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '相关一课 · 圣经怎样来到中文世界', en: "Related lesson · How the Bible came into Chinese" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+    { id: 'deeper/437-william-burns', reason: { zh: '接着读 · 宾惠廉：苏格兰的奋兴布道家和戴德生的老师', en: "Next · William Chalmers Burns: the Scottish revival preacher who taught Hudson Taylor" } },
   ],
   'deeper/199-dora-yu': [
     { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '相关一课 · 石美玉和康成：九江的两位女医生', en: "Related lesson · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
@@ -4667,6 +4667,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/183-hudson-taylor', reason: { zh: '相关一课 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Related lesson · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/391-calvin-mateer', reason: { zh: '相关一课 · 狄考文：登州的教书先生和官话《和合本》的翻译', en: "Related lesson · Calvin Mateer: the teacher of Dengzhou and the Mandarin Union Version" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
+  ],
+  'deeper/437-william-burns': [
+    { id: 'deeper/183-hudson-taylor', reason: { zh: '接着读 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Next · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
+    { id: 'deeper/136-bunyan', reason: { zh: '相关一课 · 班扬和《天路历程》', en: "Related lesson · John Bunyan and The Pilgrim's Progress" } },
+    { id: 'deeper/49-pietism-and-the-awakenings', reason: { zh: '背景 · 敬虔运动和大觉醒：重生、小组和复兴', en: "Background · Pietism and the Great Awakening: new birth, small groups, and revival" } },
   ],
 };
 

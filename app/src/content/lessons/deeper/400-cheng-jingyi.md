@@ -6,7 +6,7 @@ summary:
   zh: "诚静怡（1881–1939）是牧师的儿子，年轻时帮助宣教士修订中文新约，后来在北京米市胡同堂作牧师。1910 年，他在爱丁堡世界宣教大会上用七分钟发言，盼望中国有一个“没有宗派之分”的合一教会。此后二十多年，他投身中华全国基督教协进会和中华基督教会的工作，盼望中国信徒自己承担教会的责任。"
   en: "Cheng Jingyi (1881–1939) was a pastor's son who as a young man helped a missionary revise the Chinese New Testament, and later served as pastor of the Mi-shih Hutung Church in Beijing. At the 1910 World Missionary Conference in Edinburgh, he spoke for seven minutes and expressed the hope for a united church in China “without any denominational distinctions.” For the next two decades and more he worked with the National Christian Council and the Church of Christ in China, hoping that Chinese believers would take up responsibility for their own church."
 unit: church-history
-order: 60
+order: 61
 minutes: 7
 status: published
 review: checked

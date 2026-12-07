@@ -6,7 +6,7 @@ summary:
   zh: "柏格理（Samuel Pollard，1864–1915）是英国宣教士，1888 年来到云南，后来在昭通一带工作。1905 年起，他在说 A-Hmao 语的苗族同胞中传福音，并和当地助手一起创制了一种拼音文字，后来人们称它为“柏格理文字”。1915 年他在贵州威宁因伤寒去世。1936 年，用这种文字翻译的新约出版。"
   en: "Samuel Pollard (1864–1915) was a British missionary who came to Yunnan in 1888 and later worked around Zhaotong. From 1905 he shared the gospel among the A-Hmao people and, with local helpers, devised a script that came to be known as the Pollard script. He died of typhoid in Weining, Guizhou, in 1915. In 1936 a New Testament translated into this script was published."
 unit: church-history
-order: 55
+order: 56
 minutes: 6
 status: published
 review: checked
