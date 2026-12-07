@@ -3093,6 +3093,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/155-reading-in-context', reason: { zh: '读深一点 · 读上下文：几节容易被单独拿出来读的经文', en: "Going deeper · Reading in context: verses easily lifted out of their setting" } },
     { id: 'new/74-when-reading-feels-dry', reason: { zh: '相关一课 · 读经觉得枯燥的时候', en: "Related lesson · When Bible reading feels dry" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '读深一点 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Going deeper · Original languages and study tools: methods you can use without Hebrew or Greek" } },
+    { id: 'new/142-when-faith-grows-cold', reason: { zh: '接着读 · 信心变冷淡的时候：回想、悔改，行起初所行的事', en: "Next · When your faith grows cold: remember, repent, and do the first works" } },
   ],
   'deeper/261-exodus-3': [
     { id: 'deeper/231-deuteronomy-6', reason: { zh: '接着读 · 读申命记 6 章：以色列啊，你要听', en: "Next · Reading Deuteronomy 6: hear, Israel" } },
@@ -4348,6 +4349,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '接着读 · 石美玉和康成：九江的两位女医生', en: "Next · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
     { id: 'deeper/230-ding-limei', reason: { zh: '相关一课 · 丁立美：山东的牧师和学生中的奋兴布道', en: "Related lesson · Ding Limei: a Shandong pastor and revival among students" } },
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '背景 · 圣经怎样来到中文世界', en: "Background · How the Bible came into Chinese" } },
+  ],
+  'new/142-when-faith-grows-cold': [
+    { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
+    { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+    { id: 'curious/62-seven-churches', reason: { zh: '背景 · 启示录里的七封信：写给七个教会', en: "Background · The seven letters of Revelation: to seven churches" } },
   ],
 };
 
