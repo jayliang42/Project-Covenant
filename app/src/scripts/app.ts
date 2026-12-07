@@ -2897,7 +2897,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/231-deuteronomy-6': [
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
-    { id: 'deeper/355-1-kings-8', reason: { zh: '接着读 · 读列王纪上 8 章：所罗门献殿的祷告', en: "Next · Reading 1 Kings 8: Solomon's prayer at the dedication of the temple" } },
+    { id: 'deeper/376-2-samuel-7', reason: { zh: '接着读 · 读撒母耳记下 7 章：你要为我建殿吗？我要为你建立家室', en: "Next · Reading 2 Samuel 7: will you build me a house? I will build you a house" } },
   ],
   'deeper/232-jeremiah-31': [
     { id: 'curious/46-jeremiah', reason: { zh: '背景 · 耶利米：流泪的先知和新约的应许', en: "Background · Jeremiah: the weeping prophet and the promise of a new covenant" } },
@@ -4208,6 +4208,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/38-conflict-in-church', reason: { zh: '动手做 · 教会里有矛盾的时候', en: "Try it · When there is conflict in the church" } },
     { id: 'deeper/294-keeping-the-vulnerable-safe', reason: { zh: '相关一课 · 保护孩子和弱势的人：让教会成为安全的地方', en: "Related lesson · Keeping children and vulnerable people safe: making church a safe place" } },
     { id: 'deeper/368-the-justice-of-god', reason: { zh: '读深一点 · 神的公义：审判全地的主岂不行公义吗？', en: "Going deeper · The justice of God: shall not the Judge of all the earth do right?" } },
+  ],
+  'deeper/376-2-samuel-7': [
+    { id: 'deeper/355-1-kings-8', reason: { zh: '接着读 · 读列王纪上 8 章：所罗门献殿的祷告', en: "Next · Reading 1 Kings 8: Solomon's prayer at the dedication of the temple" } },
+    { id: 'deeper/322-the-king-thread', reason: { zh: '读深一点 · 君王的主线：从“耶和华必作王”到“万王之王”', en: "Going deeper · The king thread: from “Yahweh will reign” to “King of kings”" } },
+    { id: 'curious/21-david-and-the-psalms', reason: { zh: '相关一课 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Related lesson · David and the Psalms: a shepherd, a king, and his songs" } },
   ],
 };
 
