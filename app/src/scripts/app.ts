@@ -4270,9 +4270,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/137-1-thessalonians', reason: { zh: '接着读 · 帖撒罗尼迦前书：信心的工夫，爱心的劳苦，盼望的忍耐（1–5 章）', en: "Next · 1 Thessalonians: work of faith, labor of love, perseverance of hope (chapters 1–5)" } },
   ],
   'new/137-1-thessalonians': [
-    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
     { id: 'deeper/270-1-thessalonians-4', reason: { zh: '读深一点 · 读帖撒罗尼迦前书 4 章：不要像没有指望的人一样忧伤', en: "Going deeper · Reading 1 Thessalonians 4: do not grieve like those who have no hope" } },
     { id: 'curious/127-thessalonica-and-berea', reason: { zh: '背景 · 帖撒罗尼迦和庇哩亚：天天考查圣经', en: "Background · Thessalonica and Berea: examining the Scriptures daily" } },
+    { id: 'new/138-2-timothy', reason: { zh: '接着读 · 提摩太后书：在恩典上刚强，美好的仗已经打过（1–4 章）', en: "Next · 2 Timothy: be strong in grace; the good fight fought (chapters 1–4)" } },
+  ],
+  'new/138-2-timothy': [
+    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
+    { id: 'deeper/343-2-timothy-3', reason: { zh: '读深一点 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Going deeper · Reading 2 Timothy 3: all Scripture is God-breathed" } },
+    { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
   ],
 };
 
