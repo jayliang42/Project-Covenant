@@ -6,7 +6,7 @@ summary:
   zh: "走进不同的教会，会看见很不一样的崇拜：有的有固定的礼文、圣像、香和祭衣，有的以讲道为中心，有的唱诗时间很长、气氛比较自由。新约没有留下一套完整的崇拜程序，却说明了几件要紧的事：用心灵和诚实敬拜，凡事造就人，规规矩矩按着次序行。本课介绍几种主要的崇拜传统和它们的理由，也谈怎样在不同的方式中彼此尊重。"
   en: "Walk into different churches and you will see quite different worship: some use set liturgical texts, icons, incense, and vestments; some center on preaching; some have long times of singing in a freer atmosphere. The New Testament gives no complete order of service, yet it makes several things clear: worship in spirit and truth, let everything build others up, and do all things decently and in order. This lesson introduces several main worship traditions and their reasons, and discusses respecting one another across these differences."
 unit: church-teaching
-order: 16
+order: 17
 minutes: 8
 status: published
 review: checked

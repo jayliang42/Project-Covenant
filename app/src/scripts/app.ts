@@ -2225,7 +2225,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/148-the-burial-of-jesus', reason: { zh: '相关一课 · 耶稣的埋葬：第一世纪的殡葬背景', en: "Related lesson · The burial of Jesus: first-century burial background" } },
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
     { id: 'curious/13-the-empty-tomb', reason: { zh: '入门 · 第三天的早晨：耶稣复活了', en: "First look · The morning of the third day: Jesus is risen" } },
-    { id: 'deeper/338-can-salvation-be-lost', reason: { zh: '接着读 · 得救以后还会失去救恩吗？各传统的看法', en: "Next · Can salvation be lost? How the traditions see it" } },
+    { id: 'deeper/396-purgatory-across-traditions', reason: { zh: '接着读 · 炼狱：各传统怎样看死后的洁净', en: "Next · Purgatory: how the traditions view purification after death" } },
   ],
   'curious/83-matthew-25': [
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the “millennium”: views of the end" } },
@@ -4400,6 +4400,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/140-the-seed-thread', reason: { zh: '相关一课 · 后裔主线：从“女人的后裔”到“一粒麦子”', en: "Related lesson · The offspring thread: from “her offspring” to “a grain of wheat”" } },
     { id: 'deeper/364-john-3', reason: { zh: '读深一点 · 读约翰福音 3 章：重生、神爱世人、他必兴旺', en: "Going deeper · Reading John 3: born anew, God so loved the world, he must increase" } },
     { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '相关问题 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Related question · Angels, the devil, and spiritual warfare: what the Bible says" } },
+  ],
+  'deeper/396-purgatory-across-traditions': [
+    { id: 'deeper/338-can-salvation-be-lost', reason: { zh: '接着读 · 得救以后还会失去救恩吗？各传统的看法', en: "Next · Can salvation be lost? How the traditions see it" } },
+    { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after we die?" } },
+    { id: 'deeper/15-the-reformation', reason: { zh: '背景 · 宗教改革：回到圣经，回到恩典', en: "Background · The Reformation: back to Scripture, back to grace" } },
   ],
 };
 
