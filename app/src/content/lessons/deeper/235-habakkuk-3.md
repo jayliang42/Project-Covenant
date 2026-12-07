@@ -6,7 +6,7 @@ summary:
   zh: "哈巴谷书以抱怨开始：“我呼求你，你不应允，要到几时呢？”以祷告和歌唱结束：“虽然无花果树不发旺……然而，我要因耶和华欢欣。”3 章是先知的祷告，他回想神从前的作为，承认自己害怕得发抖，然后决定在一无所有的时候仍然因神喜乐。本课先简要看这卷书的走向，再一段一段地读 3 章。"
   en: "The book of Habakkuk begins with a complaint, “how long will I cry, and you will not hear?”, and ends with a prayer and song: “though the fig tree doesn’t flourish ... yet I will rejoice in Yahweh.” Chapter 3 is the prophet's prayer: he recalls God's past deeds, admits that he trembles with fear, and resolves to rejoice in God even when he has nothing. This lesson briefly traces the book's movement, then reads chapter 3 section by section."
 unit: reading-books
-order: 71
+order: 72
 minutes: 6
 status: published
 review: checked

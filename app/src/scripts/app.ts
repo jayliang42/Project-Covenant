@@ -2933,7 +2933,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/96-guide-lamentations', reason: { zh: '背景 · 逐卷导读：耶利米哀歌', en: "Background · Book guide: Lamentations" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'new/85-morning-prayer', reason: { zh: '动手做 · 一天开始的时候：早晨的祷告', en: "Try it · At the start of the day: morning prayer" } },
-    { id: 'deeper/399-ezekiel-36', reason: { zh: '接着读 · 读以西结书 36 章：我要赐给你们一个新心，将新灵放在你们里面', en: "Next · Reading Ezekiel 36: I will give you a new heart and put a new spirit within you" } },
+    { id: 'deeper/443-ezekiel-34', reason: { zh: '接着读 · 读以西结书 34 章：祸哉，只知牧养自己的牧人；我必亲自寻找我的羊', en: "Next · Reading Ezekiel 34: woe to the shepherds who feed themselves; I myself will seek my sheep" } },
   ],
   'deeper/237-isaiah-55': [
     { id: 'deeper/122-the-water-thread', reason: { zh: '读深一点 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Going deeper · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
@@ -4760,6 +4760,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/97-guide-numbers', reason: { zh: '背景 · 逐卷导读：民数记', en: "Background · Book guide: Numbers" } },
     { id: 'deeper/382-priests-and-levites', reason: { zh: '背景 · 祭司和利未人：会幕和圣殿里的服事', en: "Background · Priests and Levites: serving in the tabernacle and the temple" } },
     { id: 'deeper/414-leading-a-gathering', reason: { zh: '动手做 · 怎样主持一次聚会：预备、次序和祝福', en: "Try it · How to lead a gathering: preparation, order, and blessing" } },
+  ],
+  'deeper/443-ezekiel-34': [
+    { id: 'deeper/399-ezekiel-36', reason: { zh: '接着读 · 读以西结书 36 章：我要赐给你们一个新心，将新灵放在你们里面', en: "Next · Reading Ezekiel 36: I will give you a new heart and put a new spirit within you" } },
+    { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
+    { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
+    { id: 'deeper/397-the-character-of-leaders', reason: { zh: '相关一课 · 带领者的品格：提摩太前书 3 章和提多书 1 章', en: "Related lesson · The character of leaders: 1 Timothy 3 and Titus 1" } },
+    { id: 'curious/67-ezekiel', reason: { zh: '背景 · 以西结：被掳之地的异象和枯骨复活', en: "Background · Ezekiel: visions in exile and dry bones that live" } },
   ],
 };
 
