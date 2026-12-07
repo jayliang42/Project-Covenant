@@ -6,7 +6,7 @@ summary:
   zh: "圣经里有很多吃饭的场面：亚伯拉罕在树下款待客人，波阿斯请路得“将饼蘸在醋里”，复活的耶稣在岸边烤鱼和饼，又在门徒面前吃了一片烧鱼。申命记列出应许之地的出产：小麦、大麦、葡萄、无花果、石榴、橄榄和蜜。本课从经文里的线索，看圣经时代的人吃什么，也看耶稣怎样借着饭桌接纳人。"
   en: "Scripture is full of meals: Abraham serving guests under a tree, Boaz inviting Ruth to “dip your morsel in the vinegar,” and the risen Jesus cooking fish and bread on the shore and eating broiled fish in front of his disciples. Deuteronomy lists the produce of the promised land: wheat, barley, vines, figs, pomegranates, olives, and honey. This lesson follows clues in the texts to see what people ate in biblical times, and how Jesus welcomed people at the table."
 unit: background
-order: 23
+order: 24
 minutes: 6
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "米利暗手里拿着鼓，带领妇女跳舞歌唱；少年大卫弹琴，扫罗便舒畅爽快；大卫在圣殿里设立歌唱和奏乐的利未人；所罗门献殿的时候，吹号的、歌唱的“声合为一”，耶和华的殿就有云充满。新约里，耶稣和门徒唱了诗才往橄榄山去，保罗和西拉半夜在监里唱诗。本课看圣经里的乐器和音乐，也看音乐在敬拜里的位置。"
   en: "Miriam took a tambourine and led the women in dancing and song; young David played the harp, and Saul was refreshed; David appointed Levites to sing and play in worship; at the dedication of the temple, trumpeters and singers made “one sound,” and a cloud filled the house of the Lord. In the New Testament, Jesus and his disciples sang a hymn before going to the Mount of Olives, and Paul and Silas sang in prison at midnight. This lesson looks at instruments and music in Scripture, and at the place of music in worship."
 unit: background
-order: 30
+order: 31
 minutes: 6
 status: published
 review: checked

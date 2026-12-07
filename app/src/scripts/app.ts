@@ -3003,10 +3003,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/280-psalm-130', reason: { zh: '接着读 · 读诗篇 130 篇：我从深处向你求告', en: "Next · Reading Psalm 130: out of the depths I have cried to you" } },
   ],
   'deeper/251-the-temple-in-jesus-day': [
-    { id: 'deeper/243-clean-and-unclean', reason: { zh: '接着读 · 洁净和不洁净：耶稣摸了谁', en: "Next · Clean and unclean: whom Jesus touched" } },
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread: God wants to live among his people" } },
     { id: 'curious/48-the-return', reason: { zh: '背景 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Background · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
     { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
+    { id: 'deeper/382-priests-and-levites', reason: { zh: '接着读 · 祭司和利未人：会幕和圣殿里的服事', en: "Next · Priests and Levites: serving in the tabernacle and the temple" } },
   ],
   'new/96-when-guilt-lingers': [
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
@@ -4243,6 +4243,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/117-the-names-of-god', reason: { zh: '接着读 · 神的名字：神、耶和华、全能者和阿爸父', en: "Next · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
     { id: 'curious/143-the-golden-calf', reason: { zh: '相关一课 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Related lesson · The golden calf and Moses' prayer: a merciful and gracious God" } },
     { id: 'curious/28-jonah', reason: { zh: '相关一课 · 约拿：一个不愿意去的先知', en: "Related lesson · Jonah: the prophet who did not want to go" } },
+  ],
+  'deeper/382-priests-and-levites': [
+    { id: 'deeper/243-clean-and-unclean', reason: { zh: '接着读 · 洁净和不洁净：耶稣摸了谁', en: "Next · Clean and unclean: whom Jesus touched" } },
+    { id: 'deeper/186-melchizedek', reason: { zh: '读深一点 · 麦基洗德：从创世记到希伯来书的王和祭司', en: "Going deeper · Melchizedek: the king and priest from Genesis to Hebrews" } },
+    { id: 'curious/65-the-good-samaritan', reason: { zh: '相关一课 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Related lesson · The parable of the Good Samaritan: who is my neighbour?" } },
   ],
 };
 
