@@ -64,5 +64,5 @@ Paul says to “walk by the Spirit,” and contrasts the works of the flesh with
 
 ## 只夸十字架 | Boasting only in the cross
 
-信的最后，保罗亲笔写：“但我断不以别的夸口，只夸我们主耶稣基督的十字架”，又说：“受割礼不受割礼都无关紧要，要紧的就是作新造的人。”（加 6:14-15）。外在的记号不能使人成为神的子民，要紧的是在基督里成为新造的人。读完加拉太书以后，“约翰福音（一）：道成了肉身，你们来看（1–4 章）”一课带你接着读福音书。<br>
-At the end Paul writes in his own hand, “But far be it from me to boast, except in the cross of our Lord Jesus Christ,” and adds, “For in Christ Jesus neither is circumcision anything, nor uncircumcision, but a new creation” (Galatians 6:14-15). Outward marks cannot make someone one of God's people; what matters is becoming a new creation in Christ. After finishing Galatians, the lesson John (1) guides you on into the Gospels.
+信的最后，保罗亲笔写：“但我断不以别的夸口，只夸我们主耶稣基督的十字架”，又说：“受割礼不受割礼都无关紧要，要紧的就是作新造的人。”（加 6:14-15）。外在的记号不能使人成为神的子民，要紧的是在基督里成为新造的人。读完加拉太书以后，“帖撒罗尼迦前书：信心的工夫，爱心的劳苦，盼望的忍耐（1–5 章）”一课接着读保罗的另一封信。<br>
+At the end Paul writes in his own hand, “But far be it from me to boast, except in the cross of our Lord Jesus Christ,” and adds, “For in Christ Jesus neither is circumcision anything, nor uncircumcision, but a new creation” (Galatians 6:14-15). Outward marks cannot make someone one of God's people; what matters is becoming a new creation in Christ. After finishing Galatians, the lesson on 1 Thessalonians reads another of Paul's letters.

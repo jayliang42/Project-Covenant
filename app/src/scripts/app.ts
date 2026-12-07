@@ -4266,8 +4266,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/366-galatians-2', reason: { zh: '读深一点 · 读加拉太书 2 章：当面抵挡彼得，与基督同钉十字架', en: "Going deeper · Reading Galatians 2: opposing Peter to his face, crucified with Christ" } },
   ],
   'new/136-galatians-part-2': [
-    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
     { id: 'deeper/268-galatians-5', reason: { zh: '读深一点 · 读加拉太书 5 章：在自由中顺着圣灵而行', en: "Going deeper · Reading Galatians 5: walking by the Spirit in freedom" } },
+    { id: 'new/137-1-thessalonians', reason: { zh: '接着读 · 帖撒罗尼迦前书：信心的工夫，爱心的劳苦，盼望的忍耐（1–5 章）', en: "Next · 1 Thessalonians: work of faith, labor of love, perseverance of hope (chapters 1–5)" } },
+  ],
+  'new/137-1-thessalonians': [
+    { id: 'new/111-john-part-1', reason: { zh: '接着读 · 约翰福音（一）：道成了肉身，你们来看（1–4 章）', en: "Next · John (1): The Word became flesh; come and see (chapters 1–4)" } },
+    { id: 'deeper/270-1-thessalonians-4', reason: { zh: '读深一点 · 读帖撒罗尼迦前书 4 章：不要像没有指望的人一样忧伤', en: "Going deeper · Reading 1 Thessalonians 4: do not grieve like those who have no hope" } },
+    { id: 'curious/127-thessalonica-and-berea', reason: { zh: '背景 · 帖撒罗尼迦和庇哩亚：天天考查圣经', en: "Background · Thessalonica and Berea: examining the Scriptures daily" } },
   ],
 };
 
