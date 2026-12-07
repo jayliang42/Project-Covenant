@@ -6,7 +6,7 @@ summary:
   zh: "大多数人醒着的时间有一大半花在工作或学习上。本课看圣经怎样讲工作：它在堕落以前就有，现在很辛苦，但可以“像是给主做的”。"
   en: "Most people spend more than half their waking hours working or studying. This lesson looks at how the Bible speaks about work: it existed before the fall, it is now hard, and it can be done “as for the Lord.”"
 unit: living
-order: 8
+order: 9
 minutes: 7
 status: published
 review: checked

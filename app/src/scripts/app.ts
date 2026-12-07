@@ -1331,7 +1331,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
     { id: 'new/17-money-and-giving', reason: { zh: '背景 · 金钱和奉献', en: "Background · Money and giving" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
-    { id: 'new/109-envy', reason: { zh: '接着读 · 嫉妒的时候：看见别人比我好', en: "Next · When envy rises: seeing others doing better than me" } },
+    { id: 'new/127-when-things-go-well', reason: { zh: '接着读 · 日子顺利的时候：吃得饱足，不要忘记神', en: "Next · When life goes well: full, and still remembering God" } },
   ],
   'curious/43-gideon-and-samson': [
     { id: 'curious/38-ruth', reason: { zh: '接着读 · 路得：外族寡妇和大卫的家谱', en: "Next · Ruth: a foreign widow in David's family tree" } },
@@ -4118,6 +4118,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/29-joseph', reason: { zh: '接着读 · 约瑟：被卖的弟弟和神的安排', en: "Next · Joseph: the brother who was sold, and God's purpose" } },
     { id: 'seeking/47-polygamy-in-the-old-testament', reason: { zh: '相关问题 · 旧约里的一夫多妻：圣经赞成吗？', en: "Related question · Polygamy in the Old Testament: does the Bible approve?" } },
     { id: 'curious/129-hannah', reason: { zh: '相关一课 · 哈拿：在耶和华面前倾心吐意', en: "Related lesson · Hannah: pouring out her soul before Yahweh" } },
+  ],
+  'new/127-when-things-go-well': [
+    { id: 'new/109-envy', reason: { zh: '接着读 · 嫉妒的时候：看见别人比我好', en: "Next · When envy rises: seeing others doing better than me" } },
+    { id: 'curious/101-uzziah', reason: { zh: '相关一课 · 乌西雅：强盛以后心高气傲的王', en: "Related lesson · Uzziah: the king whose heart was lifted up when he grew strong" } },
+    { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '读深一点 · 成功神学：信心会带来健康和财富吗？', en: "Going deeper · The prosperity gospel: does faith bring health and wealth?" } },
   ],
 };
 

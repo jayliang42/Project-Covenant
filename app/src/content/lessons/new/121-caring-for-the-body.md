@@ -6,7 +6,7 @@ summary:
   zh: "有人不在乎身体，熬夜、乱吃、不休息；也有人太在乎身体，为外貌焦虑，拿自己和别人比。圣经说身体是神造的，“奇妙可畏”；信徒的身子“就是圣灵的殿”；耶稣也会叫疲倦的门徒去歇一歇。圣经同时提醒，人的价值不在外貌，神看的是内心。本课看怎样用身体荣耀神，既照顾它，也不被它捆绑。"
   en: "Some people neglect their bodies, staying up late, eating carelessly, never resting; others are preoccupied with their bodies, anxious about appearance and comparing themselves with others. Scripture says the body is God's work, “fearfully and wonderfully made”; a believer's body “is a temple of the Holy Spirit”; and Jesus sent his tired disciples to rest. Scripture also reminds us that a person's worth is not in appearance, for God looks at the heart. This lesson looks at how to honor God with the body, caring for it without being ruled by it."
 unit: living
-order: 13
+order: 14
 minutes: 6
 status: published
 review: checked

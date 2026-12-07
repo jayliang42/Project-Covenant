@@ -6,7 +6,7 @@ summary:
   zh: "同学、同事或家人知道你信了耶稣，有人好奇，也有人取笑：“你怎么会信这个？”“那都是迷信。”被人取笑的时候，人容易觉得羞愧，想躲起来，或者生气反击。耶稣自己被人嗤笑过；保罗在雅典讲复活，也有人讥诮。圣经教我们不以福音为耻，以温柔敬畏的心回答，为取笑我们的人祝福。本课看怎样面对这样的时刻。"
   en: "When classmates, colleagues, or family learn that you believe in Jesus, some are curious and some mock: “How can you believe that?” “That's just superstition.” When mocked, people easily feel ashamed and want to hide, or get angry and hit back. Jesus himself was scoffed at; when Paul spoke of the resurrection in Athens, some mocked. Scripture teaches us not to be ashamed of the gospel, to answer with gentleness and respect, and to bless those who mock us. This lesson looks at how to face such moments."
 unit: living
-order: 47
+order: 48
 minutes: 6
 status: published
 review: checked
