@@ -1012,6 +1012,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/89-guide-ezekiel', reason: { zh: '相关一课 · 逐卷导读：以西结书', en: "Related lesson · Book guide: Ezekiel" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '相关一课 · 逐卷导读：诗篇', en: "Related lesson · Book guide: Psalms" } },
     { id: 'deeper/103-the-image-thread', reason: { zh: '接着读 · 形像主线：从“照着神的形像”到“变成主的形状”', en: "Next · The image thread" } },
+    { id: 'deeper/346-shepherds-in-the-bible', reason: { zh: '背景 · 圣经里的牧羊人：日晒夜寒、狮子和熊、按名叫羊', en: "Background · Shepherds in the Bible: heat and frost, lions and bears, calling sheep by name" } },
   ],
   'deeper/101-guide-2-3-john': [
     { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
@@ -1270,7 +1271,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/60-reading-the-parables', reason: { zh: '相关一课 · 怎样读耶稣的比喻', en: "Related lesson · How to read Jesus' parables" } },
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
     { id: 'deeper/200-the-harvest-thread', reason: { zh: '读深一点 · 收割的主线：从“稼穑不停息”到“地上的庄稼已经熟透”', en: "Going deeper · The harvest thread: from “seed time and harvest” to “the harvest of the earth is ripe”" } },
-    { id: 'deeper/308-water-in-a-dry-land', reason: { zh: '接着读 · 干旱之地的水：井、池子和秋雨春雨', en: "Next · Water in a dry land: wells, cisterns, and the early and latter rain" } },
+    { id: 'deeper/346-shepherds-in-the-bible', reason: { zh: '接着读 · 圣经里的牧羊人：日晒夜寒、狮子和熊、按名叫羊', en: "Next · Shepherds in the Bible: heat and frost, lions and bears, calling sheep by name" } },
   ],
   'curious/40-women-who-followed-jesus': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '接着读 · 第三天的早晨：耶稣复活了', en: "Next · The morning of the third day: Jesus is risen" } },
@@ -3947,6 +3948,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/53-phones-and-screens', reason: { zh: '接着读 · 手机和网络：在屏幕前跟随耶稣', en: "Next · Phones and the internet: following Jesus in front of a screen" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
+  ],
+  'deeper/346-shepherds-in-the-bible': [
+    { id: 'deeper/308-water-in-a-dry-land', reason: { zh: '接着读 · 干旱之地的水：井、池子和秋雨春雨', en: "Next · Water in a dry land: wells, cisterns, and the early and latter rain" } },
+    { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
   ],
 };
 
