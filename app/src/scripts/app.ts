@@ -2930,9 +2930,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/329-jeremiah-29', reason: { zh: '接着读 · 读耶利米书 29 章：在异乡盖房、栽种，为那城求平安', en: "Next · Reading Jeremiah 29: build, plant, and seek the peace of the city" } },
   ],
   'deeper/238-ephesians-6': [
-    { id: 'deeper/218-philippians-2', reason: { zh: '接着读 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Next · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
     { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '读深一点 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Going deeper · Angels, the devil, and spiritual warfare: what the Bible says" } },
     { id: 'deeper/52-guide-ephesians', reason: { zh: '背景 · 逐卷导读：以弗所书', en: "Background · Book guide: Ephesians" } },
+    { id: 'deeper/360-philippians-1', reason: { zh: '接着读 · 读腓立比书 1 章：我活着就是基督', en: "Next · Reading Philippians 1: for me to live is Christ" } },
   ],
   'deeper/239-1-peter-1': [
     { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
@@ -4076,6 +4076,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/240-romans-12', reason: { zh: '接着读 · 读罗马书 12 章：献上活祭，以善胜恶', en: "Next · Reading Romans 12: a living sacrifice, and overcoming evil with good" } },
     { id: 'seeking/21-how-do-i-become-a-christian', reason: { zh: '相关问题 · 怎样才算信了？', en: "Related question · How does someone become a Christian?" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+  ],
+  'deeper/360-philippians-1': [
+    { id: 'deeper/218-philippians-2', reason: { zh: '接着读 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Next · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
+    { id: 'new/115-philippians-part-1', reason: { zh: '相关一课 · 腓立比书（一）：活着就是基督，以基督的心为心（1–2 章）', en: "Related lesson · Philippians (1): To live is Christ; have the mind of Christ (chapters 1–2)" } },
   ],
 };
 
