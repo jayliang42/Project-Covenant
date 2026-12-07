@@ -1690,6 +1690,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '想查证 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Checking the evidence · Did Jesus really rise? How historians look at the evidence" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '动手做 · 有疑惑、受试探的时候', en: "Try it · When doubts and temptations come" } },
     { id: 'curious/14-the-church-begins', reason: { zh: '接着读 · 从耶路撒冷到地极：教会是怎样开始的', en: "Next · From Jerusalem to the ends of the earth: how the church began" } },
+    { id: 'deeper/361-john-20', reason: { zh: '读深一点 · 读约翰福音 20 章：“马利亚”“愿你们平安”“我的主！我的神！”', en: "Going deeper · Reading John 20: “Mary,” “Peace be to you,” “My Lord and my God!”" } },
   ],
   'new/58-honouring-parents': [
     { id: 'new/37-the-ten-commandments', reason: { zh: '背景 · 十诫：神给蒙救之民的十句话', en: "Background · The Ten Commandments: ten words for a rescued people" } },
@@ -2778,10 +2779,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/359-romans-10', reason: { zh: '接着读 · 读罗马书 10 章：口里认耶稣为主，心里信神叫他复活', en: "Next · Reading Romans 10: confess Jesus as Lord, believe God raised him from the dead" } },
   ],
   'deeper/216-john-17': [
-    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
     { id: 'new/86-pauls-prayers', reason: { zh: '相关一课 · 跟着保罗为人祷告：书信里的几段祷告', en: "Related lesson · Praying with Paul: the prayers in his letters" } },
     { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
+    { id: 'deeper/361-john-20', reason: { zh: '接着读 · 读约翰福音 20 章：“马利亚”“愿你们平安”“我的主！我的神！”', en: "Next · Reading John 20: “Mary,” “Peace be to you,” “My Lord and my God!”" } },
   ],
   'deeper/217-isaiah-40': [
     { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
@@ -4080,6 +4081,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/360-philippians-1': [
     { id: 'deeper/218-philippians-2', reason: { zh: '接着读 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Next · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
     { id: 'new/115-philippians-part-1', reason: { zh: '相关一课 · 腓立比书（一）：活着就是基督，以基督的心为心（1–2 章）', en: "Related lesson · Philippians (1): To live is Christ; have the mind of Christ (chapters 1–2)" } },
+  ],
+  'deeper/361-john-20': [
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
+    { id: 'curious/59-after-the-resurrection', reason: { zh: '相关一课 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Related lesson · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
+    { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Related question · Did Jesus really rise? How historians look at the evidence" } },
   ],
 };
 
