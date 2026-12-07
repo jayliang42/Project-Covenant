@@ -3185,6 +3185,42 @@
    "He said to Jehoshaphat, “Will you go with me to battle to Ramoth Gilead?” Jehoshaphat said to the king of Israel, “I am as you are, my people as your people, my horses as your horses.”",
    "亚哈问约沙法说：「你肯同我去攻取基列的拉末吗？」约沙法对以色列王说：「你我不分彼此，我的民与你的民一样，我的马与你的马一样。」"
   ],
+  "I Kings 22:5": [
+   "Jehoshaphat said to the king of Israel, “Please inquire first for Yahweh’s word.”",
+   "约沙法对以色列王说：「请你先求问耶和华。」"
+  ],
+  "I Kings 22:6": [
+   "Then the king of Israel gathered the prophets together, about four hundred men, and said to them, “Should I go against Ramoth Gilead to battle, or should I refrain?” They said, “Go up; for the Lord will deliver it into the hand of the king.”",
+   "于是以色列王招聚先知，约有四百人，问他们说：「我上去攻取基列的拉末可以不可以？」他们说：「可以上去，因为主必将那城交在王的手里。」"
+  ],
+  "I Kings 22:7": [
+   "But Jehoshaphat said, “Isn’t there here a prophet of Yahweh, that we may inquire of him?”",
+   "约沙法说：「这里不是还有耶和华的先知，我们可以求问他吗？」"
+  ],
+  "I Kings 22:8": [
+   "The king of Israel said to Jehoshaphat, “There is yet one man by whom we may inquire of Yahweh, Micaiah the son of Imlah; but I hate him, for he does not prophesy good concerning me, but evil.” Jehoshaphat said, “Don’t let the king say so.”",
+   "以色列王对约沙法说：「还有一个人，是音拉的儿子米该雅，我们可以托他求问耶和华。只是我恨他；因为他指着我所说的预言，不说吉语，单说凶言。」约沙法说：「王不必这样说。」"
+  ],
+  "I Kings 22:13": [
+   "The messenger who went to call Micaiah spoke to him, saying, “See now, the prophets declare good to the king with one mouth. Please let your word be like the word of one of them, and speak good.”",
+   "那去召米该雅的使者对米该雅说：「众先知一口同音地都向王说吉言，你不如与他们说一样的话，也说吉言。」"
+  ],
+  "I Kings 22:14": [
+   "Micaiah said, “As Yahweh lives, what Yahweh says to me, that I will speak.”",
+   "米该雅说：「我指着永生的耶和华起誓，耶和华对我说什么，我就说什么。」"
+  ],
+  "I Kings 22:16": [
+   "The king said to him, “How many times do I have to adjure you that you speak to me nothing but the truth in Yahweh’s name?”",
+   "王对他说：「我当嘱咐你几次，你才奉耶和华的名向我说实话呢？」"
+  ],
+  "I Kings 22:17": [
+   "He said, “I saw all Israel scattered on the mountains, as sheep that have no shepherd. Yahweh said, ‘These have no master. Let them each return to his house in peace.’ ”",
+   "米该雅说：「我看见以色列众民散在山上，如同没有牧人的羊群一般。耶和华说：『这民没有主人，他们可以平平安安地各归各家去。』」"
+  ],
+  "I Kings 22:28": [
+   "Micaiah said, “If you return at all in peace, Yahweh has not spoken by me.” He said, “Listen, all you people!”",
+   "米该雅说：「你若能平平安安地回来，那就是耶和华没有借我说这话了」；又说：「众民哪，你们都要听！」"
+  ],
   "II Kings 2:9": [
    "When they had gone over, Elijah said to Elisha, “Ask what I shall do for you, before I am taken from you.” Elisha said, “Please let a double portion of your spirit be on me.”",
    "过去之后，以利亚对以利沙说：「我未曾被接去离开你，你要我为你做什么，只管求我。」以利沙说：「愿感动你的灵加倍地感动我。」"
@@ -6928,6 +6964,10 @@
   "Jeremiah 23:1": [
    "“Woe to the shepherds who destroy and scatter the sheep of my pasture!” says Yahweh.",
    "耶和华说：「那些残害、赶散我草场之羊的牧人有祸了！」"
+  ],
+  "Jeremiah 23:16": [
+   "Yahweh of Armies says, “Don’t listen to the words of the prophets who prophesy to you. They teach you vanity. They speak a vision of their own heart, and not out of the mouth of Yahweh.",
+   "万军之耶和华如此说：「这些先知向你们说预言，你们不要听他们的话。他们以虚空教训你们，所说的异象是出于自己的心，不是出于耶和华的口。"
   ],
   "Jeremiah 25:10": [
    "Moreover I will take from them the voice of mirth and the voice of gladness, the voice of the bridegroom and the voice of the bride, the sound of the millstones, and the light of the lamp.",
@@ -17316,6 +17356,10 @@
   "II Timothy 4:2": [
    "preach the word; be urgent in season and out of season; reprove, rebuke, and exhort with all patience and teaching.",
    "务要传道，无论得时不得时，总要专心，并用百般的忍耐、各样的教训责备人，警戒人，劝勉人。"
+  ],
+  "II Timothy 4:3": [
+   "For the time will come when they will not listen to the sound doctrine, but having itching ears, will heap up for themselves teachers after their own lusts,",
+   "因为时候要到，人必厌烦纯正的道理，耳朵发痒，就随从自己的情欲增添好些师傅，"
   ],
   "II Timothy 4:7": [
    "I have fought the good fight. I have finished the course. I have kept the faith.",

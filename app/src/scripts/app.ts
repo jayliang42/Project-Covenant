@@ -2320,10 +2320,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/118-receiving-criticism', reason: { zh: '动手做 · 被批评的时候：受教的心，也不被话压垮', en: "Try it · When you are criticized: a teachable heart that is not crushed" } },
   ],
   'curious/89-jehoshaphat': [
-    { id: 'curious/51-elisha-and-naaman', reason: { zh: '接着读 · 以利沙和乃缦：在约旦河里沐浴七回', en: "Next · Elisha and Naaman: washing seven times in the Jordan" } },
     { id: 'deeper/98-guide-chronicles', reason: { zh: '读深一点 · 逐卷导读：历代志', en: "Going deeper · Book guide: Chronicles" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
     { id: 'new/27-fasting', reason: { zh: '动手做 · 禁食：为什么，怎样做', en: "Try it · Fasting: why and how" } },
+    { id: 'curious/150-micaiah', reason: { zh: '接着读 · 米该雅：四百个先知和一个说实话的先知', en: "Next · Micaiah: four hundred prophets and one who told the truth" } },
   ],
   'curious/90-naboth': [
     { id: 'curious/89-jehoshaphat', reason: { zh: '接着读 · 约沙法：“我们的眼目单仰望你”', en: "Next · Jehoshaphat: “our eyes are on you”" } },
@@ -3919,6 +3919,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/342-leading-singing': [
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '接着读 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Next · Welcoming newcomers: helping first-time visitors feel at home" } },
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
+  ],
+  'curious/150-micaiah': [
+    { id: 'curious/51-elisha-and-naaman', reason: { zh: '接着读 · 以利沙和乃缦：在约旦河里沐浴七回', en: "Next · Elisha and Naaman: washing seven times in the Jordan" } },
+    { id: 'curious/90-naboth', reason: { zh: '相关一课 · 拿伯的葡萄园：贪心、假见证和神的公义', en: "Related lesson · Naboth's vineyard: greed, false witness, and God's justice" } },
+    { id: 'new/118-receiving-criticism', reason: { zh: '动手做 · 被批评的时候：受教的心，也不被话压垮', en: "Try it · When you are criticized: a teachable heart that is not crushed" } },
   ],
 };
 
