@@ -6,7 +6,7 @@ summary:
   zh: "四福音书写的是同一位耶稣，细节却不完全一样。本课看它们大约什么时候写成，为什么会有差别，以及这些差别对可信度有什么影响。"
   en: "The four Gospels tell of the same Jesus, but their details are not identical. This lesson looks at roughly when they were written, why they differ, and what the differences mean for their reliability."
 unit: history
-order: 5
+order: 6
 minutes: 8
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "很多人心里的耶稣，是画里那位长发、白皮肤的男子。可是四福音没有描写耶稣的长相。学者根据一世纪犹太人的遗骨等资料，推测他大概的样子。最早的耶稣画像是年轻、没有胡子的；后来，各地的基督徒常常照自己的样子画耶稣。本课看圣经说了什么、没说什么，以及这对我们认识耶稣有什么意义。"
   en: "Many people picture Jesus as the long-haired, fair-skinned man in paintings. Yet the Gospels never describe his appearance. Scholars estimate what he probably looked like from first-century Judean remains and other evidence. The earliest images show a young man without a beard, and later Christians in many places often painted Jesus in their own likeness. This lesson looks at what Scripture says and does not say, and what this means for knowing Jesus."
 unit: history
-order: 7
+order: 8
 minutes: 6
 status: published
 review: checked

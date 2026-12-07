@@ -1,0 +1,87 @@
+---
+title:
+  zh: "圣经翻译了那么多次，意思会不会走样？"
+  en: "The Bible has been translated so many times. Hasn't the meaning drifted?"
+summary:
+  zh: "有人说，圣经像传话游戏，从一种语言翻到另一种，再翻到另一种，最后早就走样了。其实现代主要译本多数直接从希伯来文、亚兰文和希腊文翻译，没有经过一连串转译；读者也可以把几个译本对照着读，看分别在哪里。本课说明翻译是怎样做的、译本之间的差别通常是什么，以及圣经本身怎样看待用人听得懂的语言传讲神的话。"
+  en: "Some say the Bible is like a game of telephone: translated from one language into another and then another, until the meaning has long since drifted. In fact most major modern translations are made directly from the Hebrew, Aramaic, and Greek, without a chain of translations in between, and readers can compare several translations side by side to see where they differ. This lesson explains how translation is done, what the differences between translations usually are, and how the Bible itself views speaking God's word in a language people understand."
+unit: history
+order: 3
+minutes: 7
+status: published
+review: checked
+art: voices-together
+sources:
+  - label: { zh: "和合本（维基百科）", en: "Chinese Union Version (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Chinese_Union_Version"
+  - label: { zh: "七十士译本（大英百科全书）", en: "Septuagint (Britannica)" }
+    url: "https://www.britannica.com/topic/Septuagint"
+scripture:
+  - ref: 尼希米记 8:8
+    refEn: Nehemiah 8:8
+    text:
+      zh: "他们清清楚楚地念神的律法书，讲明意思，使百姓明白所念的。"
+      en: "They read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading."
+  - ref: 使徒行传 2:8
+    refEn: Acts 2:8
+    text:
+      zh: "我们各人怎么听见他们说我们生来所用的乡谈呢？"
+      en: "How do we hear, everyone in our own native language?"
+reflect:
+  - { zh: "找一节你熟悉的经文，对照中文和英文读。你注意到什么分别？这个分别会改变经文的意思吗？", en: "Take a verse you know and read it in Chinese and English side by side. What differences do you notice? Do they change the verse's meaning?" }
+  - { zh: "五旬节那天，各人听见神的大作为是用自己的乡谈。用自己的语言读圣经，对你有什么意义？", en: "On the day of Pentecost, each person heard the mighty works of God in their own language. What does reading the Bible in your own language mean to you?" }
+check:
+  - q: { zh: "现代主要的圣经译本，多数是从什么翻译的？", en: "Most major modern Bible translations are made from what?" }
+    options:
+      - { zh: "希伯来文、亚兰文和希腊文的原文校勘本", en: "Critical editions of the Hebrew, Aramaic, and Greek texts" }
+      - { zh: "前一个译本的译本，一层一层转译", en: "Translations of earlier translations, one after another" }
+      - { zh: "现代人的口头传说", en: "Modern oral traditions" }
+    answer: 0
+    explain: { zh: "见“不是传话游戏”一段。", en: "See the section “Not a game of telephone.”" }
+  - q: { zh: "尼希米记 8 章，以斯拉等人念律法书的时候还做了什么？", en: "In Nehemiah 8, what else did Ezra and the others do as they read the law?" }
+    options:
+      - { zh: "讲明意思，使百姓明白", en: "Gave the sense so the people understood" }
+      - { zh: "只念不讲", en: "Read without explaining" }
+      - { zh: "只让祭司听", en: "Let only the priests listen" }
+    answer: 0
+    explain: { zh: "见尼希米记 8:8。", en: "See Nehemiah 8:8." }
+---
+
+## 不是传话游戏 | Not a game of telephone
+
+传话游戏的问题，在于每个人只听见上一个人的话，听不到最初的那句。圣经翻译通常不是这样做的：近几十年出版的主要中英文译本，多数是学者根据希伯来文、亚兰文和希腊文的校勘本直接翻译的。译者手里有最早的文字，也有大量古代抄本可以比对。中文《和合本》（1919）情况有些不同：它以英文《修订本》为基础，再用原文核对。“新旧约抄本是怎么保存下来的”一课讲了抄本，“圣经是怎样传到我们手中的”一课介绍了中英文译本。<br>
+The trouble with the telephone game is that each person hears only the previous person, never the original sentence. Bible translation is usually not done this way: most major Chinese and English translations of recent decades were made by scholars directly from critical editions of the Hebrew, Aramaic, and Greek texts. The translators have the earliest wording in front of them, along with many ancient manuscripts to compare. The Chinese Union Version (1919) is somewhat different: it took the English Revised Version as its base and checked it against the original languages. The lesson on manuscripts discusses the manuscripts, and the lesson on how the Bible came to us introduces Chinese and English translations.
+
+## 译本之间的差别通常是什么 | What the differences between translations usually are
+
+把几个译本放在一起读，会看到差别，比如：<br>
+Reading several translations together, you will see differences, such as:
+
+- 用词不同：一个词在原文里有几层意思，译者只能选一个。例如约翰福音 3 章的“重生”，原文也可以理解为“从上头生”。<br>
+  Word choice: a word in the original may carry several senses, and the translator has to choose one. For example, the word in John 3 translated “born anew” can also mean “born from above.”
+- 句子的处理不同：有的译本尽量照原文的句式，有的译本用读者习惯的说法表达同一个意思。<br>
+  How sentences are handled: some translations keep close to the original sentence structure, while others express the same meaning in the reader's usual way of speaking.
+- 抄本的选择不同：有几处经文，古代抄本的写法不一样，译者要判断哪一种更早。<br>
+  Choice of manuscript reading: in some places ancient manuscripts differ, and translators must judge which reading is earlier.
+
+这些差别，好的译本通常会在小字注明。和合本里常见的“或译”“原文是”就是这样的注。比如约翰福音 3:17：“因为神差他的儿子降世，不是要定世人的罪（或译：审判世人；下同），乃是要叫世人因他得救。”（约 3:17）。译者把另一种可能的翻译告诉读者，让读者自己看见。<br>
+Good translations usually mark such differences in a note. The Chinese Union Version's frequent notes, “or translated” and “the original is,” are notes of this kind. For example, in John 3:17 the Chinese Union Version translates one phrase “condemn the world” and adds a note that it can also be translated “judge the world.” The translators show the reader the other possible rendering.
+
+## 圣经从一开始就在翻译 | Translation from early on
+
+翻译并不是现代才有的事。根据《大英百科全书》，旧约在主前 3 到 2 世纪被译成希腊文，称为七十士译本，早期许多基督徒都使用这个译本。尼希米记里，以斯拉等人向百姓念律法书的时候，“清清楚楚地念神的律法书，讲明意思，使百姓明白所念的。”（尼 8:8）。神的话要让人听得明白。“读尼希米记 8 章：清清楚楚地念，讲明意思”一课读了这一段。<br>
+Translation is nothing new. According to Britannica, the Old Testament was translated into Greek in the 3rd and 2nd centuries BC, in what is called the Septuagint, and many early Christians relied on it. In Nehemiah, when Ezra and others read the law to the people, “They read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading” (Nehemiah 8:8). God's word is meant to be understood. The lesson on Nehemiah 8 reads this passage.
+
+## 用自己的乡谈听见 | Hearing in our own language
+
+五旬节那天，从各地来的人听见门徒说话，都惊讶地说：“我们各人怎么听见他们说我们生来所用的乡谈呢？”（徒 2:8）。他们说：“都听见他们用我们的乡谈，讲说神的大作为。”（徒 2:11）。启示录也看见将来有许多人“是从各国、各族、各民、各方来的，站在宝座和羔羊面前”（启 7:9）。圣经本身并不认为神的话只能用一种语言来听。<br>
+On the day of Pentecost, people from many places heard the disciples and asked in amazement, “How do we hear, everyone in our own native language?” (Acts 2:8). They said, “we hear them speaking in our languages the mighty works of God!” (Acts 2:11). Revelation also sees a great multitude “out of every nation and of all tribes, peoples, and languages, standing before the throne and before the Lamb” (Revelation 7:9). The Bible itself does not treat God's word as something that can be heard in only one language.
+
+## 自己可以怎样查 | How you can check for yourself
+
+- 对照读：用本应用的中英对照模式，或者把两三个译本放在一起读。<br>
+  Read side by side: use this app's bilingual mode, or read two or three translations together.
+- 留意注释：看到“或译”“原文是”，停下来想一想两种译法有什么分别。<br>
+  Pay attention to the notes: when you see “or translated” or “the original is,” stop and consider the difference between the two renderings.
+- 用工具书：不懂原文也可以查原文的意思。“原文和工具书：不懂希伯来文、希腊文也能用的方法”一课介绍了几种方法。<br>
+  Use study tools: you can look up the meaning of the original without knowing the languages. The lesson on original languages and study tools introduces several methods.

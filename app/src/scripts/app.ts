@@ -61,9 +61,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'seeking/05-manuscripts': [
     { id: 'curious/03-how-the-bible-came-to-us', reason: { zh: '概览 · 正典的形成和现代译本', en: 'Overview · How the canon formed, and modern translations' } },
-    { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着读 · “信”是什么意思', en: 'Next · What it means to believe' } },
     { id: 'seeking/53-did-jesus-exist', reason: { zh: '相关问题 · 耶稣在历史上真的存在过吗？', en: "Related question · Did Jesus exist in history?" } },
     { id: 'deeper/326-writing-in-the-bible', reason: { zh: '背景 · 圣经里的书写：石版、书卷、笔墨和皮卷', en: "Background · Writing in the Bible: stone tablets, scrolls, pen and ink, and parchments" } },
+    { id: 'seeking/73-is-translation-reliable', reason: { zh: '接着读 · 圣经翻译了那么多次，意思会不会走样？', en: "Next · The Bible has been translated so many times. Hasn't the meaning drifted?" } },
   ],
   'seeking/06-what-it-means-to-believe': [
     { id: 'new/01-reading-every-day', reason: { zh: '动手做 · 怎样开始每天读圣经', en: 'Try it · How to start reading daily' } },
@@ -4123,6 +4123,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/109-envy', reason: { zh: '接着读 · 嫉妒的时候：看见别人比我好', en: "Next · When envy rises: seeing others doing better than me" } },
     { id: 'curious/101-uzziah', reason: { zh: '相关一课 · 乌西雅：强盛以后心高气傲的王', en: "Related lesson · Uzziah: the king whose heart was lifted up when he grew strong" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '读深一点 · 成功神学：信心会带来健康和财富吗？', en: "Going deeper · The prosperity gospel: does faith bring health and wealth?" } },
+  ],
+  'seeking/73-is-translation-reliable': [
+    { id: 'seeking/06-what-it-means-to-believe', reason: { zh: '接着读 · “信”是什么意思？', en: "Next · What does it mean to \"believe\"?" } },
+    { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Try it · Original languages and study tools: methods you can use without Hebrew or Greek" } },
+    { id: 'deeper/80-the-english-bible', reason: { zh: '读深一点 · 英文圣经的故事：从威克里夫到钦定本', en: "Going deeper · The story of the English Bible: from Wycliffe to the King James Version" } },
   ],
 };
 
