@@ -1776,11 +1776,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/93-reading-proverbs', reason: { zh: '接着读 · 每天一章箴言：日常生活的智慧', en: "Next · A chapter of Proverbs a day: wisdom for everyday life" } },
   ],
   'new/63-when-you-feel-down': [
-    { id: 'new/51-anger', reason: { zh: '接着读 · 生气的时候', en: "Next · When you are angry" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '读深一点 · 陪伴受苦的人：探访、倾听和关怀', en: "Going deeper · Walking with those who suffer: visiting, listening, and care" } },
     { id: 'deeper/190-spurgeon', reason: { zh: '相关一课 · 司布真：伦敦的讲道人和他的忧郁', en: "Related lesson · Charles Spurgeon: London's preacher and his darkness" } },
+    { id: 'new/131-when-you-are-worn-out', reason: { zh: '接着读 · 累垮了的时候：罗腾树下的以利亚', en: "Next · When you are worn out: Elijah under the broom tree" } },
   ],
   'deeper/151-walking-with-doubters': [
     { id: 'seeking/01-questions-are-welcome', reason: { zh: '入门 · 圣经欢迎人提问', en: "First look · The Bible welcomes questions" } },
@@ -4213,6 +4213,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/355-1-kings-8', reason: { zh: '接着读 · 读列王纪上 8 章：所罗门献殿的祷告', en: "Next · Reading 1 Kings 8: Solomon's prayer at the dedication of the temple" } },
     { id: 'deeper/322-the-king-thread', reason: { zh: '读深一点 · 君王的主线：从“耶和华必作王”到“万王之王”', en: "Going deeper · The king thread: from “Yahweh will reign” to “King of kings”" } },
     { id: 'curious/21-david-and-the-psalms', reason: { zh: '相关一课 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Related lesson · David and the Psalms: a shepherd, a king, and his songs" } },
+  ],
+  'new/131-when-you-are-worn-out': [
+    { id: 'new/51-anger', reason: { zh: '接着读 · 生气的时候', en: "Next · When you are angry" } },
+    { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
+    { id: 'deeper/249-when-leaders-are-tired', reason: { zh: '相关一课 · 带领的人也会累：休息、界限和求助', en: "Related lesson · Leaders get tired too: rest, limits, and asking for help" } },
   ],
 };
 
