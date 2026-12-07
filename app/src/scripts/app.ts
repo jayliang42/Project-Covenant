@@ -1788,6 +1788,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/16-hell-and-judgment', reason: { zh: '相关问题 · 地狱和审判：慈爱的神怎么会定人的罪？', en: "Related question · Hell and judgment: how could a loving God condemn anyone?" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
+    { id: 'deeper/347-the-love-of-god', reason: { zh: '相关一课 · 神的爱：“神就是爱”是什么意思', en: "Related lesson · The love of God: what “God is love” means" } },
   ],
   'curious/63-isaac-and-rebekah': [
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
@@ -3643,10 +3644,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/74-when-reading-feels-dry', reason: { zh: '动手做 · 读经觉得枯燥的时候', en: "Try it · When Bible reading feels dry" } },
   ],
   'deeper/315-the-holiness-of-god': [
-    { id: 'deeper/152-the-wrath-of-god', reason: { zh: '接着读 · 神的忿怒：慈爱的神为什么会发怒？', en: "Next · The wrath of God: why would a loving God be angry?" } },
     { id: 'deeper/253-isaiah-6', reason: { zh: '读深一点 · 读以赛亚书 6 章：圣哉！圣哉！圣哉！我在这里，请差遣我', en: "Going deeper · Reading Isaiah 6: holy, holy, holy; here I am, send me" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'deeper/243-clean-and-unclean', reason: { zh: '背景 · 洁净和不洁净：耶稣摸了谁', en: "Background · Clean and unclean: whom Jesus touched" } },
+    { id: 'deeper/347-the-love-of-god', reason: { zh: '接着读 · 神的爱：“神就是爱”是什么意思', en: "Next · The love of God: what “God is love” means" } },
   ],
   'deeper/316-animals-in-gods-world': [
     { id: 'deeper/143-creation-and-stewardship', reason: { zh: '相关一课 · 受造的世界：管理、看守和顾惜', en: "Related lesson · The created world: rule, keeping, and care" } },
@@ -3963,6 +3964,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/07-what-jesus-taught', reason: { zh: '接着读 · 耶稣教导了什么：登山宝训与比喻', en: "Next · What Jesus taught: the Sermon on the Mount and parables" } },
     { id: 'deeper/168-fishing-on-galilee', reason: { zh: '背景 · 加利利海上打鱼：门徒原来的行业', en: "Background · Fishing on the Sea of Galilee: the disciples' first trade" } },
     { id: 'curious/36-the-twelve', reason: { zh: '相关一课 · 十二使徒：耶稣选了什么样的人', en: "Related lesson · The twelve apostles: the kind of people Jesus chose" } },
+  ],
+  'deeper/347-the-love-of-god': [
+    { id: 'deeper/152-the-wrath-of-god', reason: { zh: '接着读 · 神的忿怒：慈爱的神为什么会发怒？', en: "Next · The wrath of God: why would a loving God be angry?" } },
+    { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：不肯放手的爱', en: "Related lesson · Hosea: a love that will not let go" } },
+    { id: 'new/60-love', reason: { zh: '动手做 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Try it · Love is patient: reading 1 Corinthians 13" } },
   ],
 };
 
