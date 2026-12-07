@@ -4320,6 +4320,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
     { id: 'curious/105-eli', reason: { zh: '相关一课 · 以利：教导撒母耳听神声音的老祭司', en: "Related lesson · Eli: the old priest who taught Samuel to listen" } },
     { id: 'deeper/278-revelation-21-22', reason: { zh: '读深一点 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Going deeper · Reading Revelation 21–22: behold, God's dwelling is with people" } },
+    { id: 'deeper/395-the-serpent-thread', reason: { zh: '接着读 · 蛇的主线：从伊甸园的古蛇到“人子也必照样被举起来”', en: "Next · The serpent thread: from the ancient serpent in Eden to “even so must the Son of Man be lifted up”" } },
   ],
   'deeper/386-1-corinthians-1-2': [
     { id: 'deeper/323-1-corinthians-12', reason: { zh: '接着读 · 读哥林多前书 12 章：一个身子，许多肢体', en: "Next · Reading 1 Corinthians 12: one body, many members" } },
@@ -4394,6 +4395,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/19-the-lost-son', reason: { zh: '接着读 · 浪子的比喻：一位父亲和两个儿子', en: "Next · The parable of the lost son: a father and two sons" } },
     { id: 'deeper/273-the-feast-thread', reason: { zh: '读深一点 · 筵席的主线：从西奈山上的吃喝到羔羊的婚筵', en: "Going deeper · The feast thread: from eating on Sinai to the wedding supper of the Lamb" } },
     { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
+  ],
+  'deeper/395-the-serpent-thread': [
+    { id: 'deeper/140-the-seed-thread', reason: { zh: '相关一课 · 后裔主线：从“女人的后裔”到“一粒麦子”', en: "Related lesson · The offspring thread: from “her offspring” to “a grain of wheat”" } },
+    { id: 'deeper/364-john-3', reason: { zh: '读深一点 · 读约翰福音 3 章：重生、神爱世人、他必兴旺', en: "Going deeper · Reading John 3: born anew, God so loved the world, he must increase" } },
+    { id: 'deeper/128-angels-and-spiritual-powers', reason: { zh: '相关问题 · 天使、魔鬼和属灵的争战：圣经说了什么', en: "Related question · Angels, the devil, and spiritual warfare: what the Bible says" } },
   ],
 };
 
