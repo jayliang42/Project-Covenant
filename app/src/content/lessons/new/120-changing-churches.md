@@ -6,7 +6,7 @@ summary:
   zh: "有人搬了家，要找新的教会；有人和教会里的人有矛盾；有人觉得讲道不合口味；也有人遇到了错误的教导或者不当的对待。什么时候应该留下来，一起面对难处？什么时候离开是合理的？如果要离开，怎样离开才好？本课从圣经里找一些原则，帮助你在神面前做这个决定。"
   en: "Some people move house and need a new church; some have conflicts with people in their church; some find the preaching not to their taste; and some meet false teaching or mistreatment. When should you stay and face the difficulties together? When is leaving reasonable? And if you leave, how can you leave well? This lesson draws principles from Scripture to help you make this decision before God."
 unit: church
-order: 20
+order: 21
 minutes: 6
 status: published
 review: checked

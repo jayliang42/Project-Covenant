@@ -3819,9 +3819,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/348-psalm-40', reason: { zh: '接着读 · 读诗篇 40 篇：他从祸坑里把我拉上来', en: "Next · Reading Psalm 40: he brought me up out of a horrible pit" } },
   ],
   'new/117-telling-your-story': [
-    { id: 'new/29-small-groups', reason: { zh: '接着读 · 小组和团契：在几个人中间成长', en: "Next · Small groups and fellowship: growing among a few" } },
     { id: 'curious/111-paul-before-agrippa', reason: { zh: '相关一课 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Related lesson · Paul before King Agrippa: telling how he met Christ" } },
     { id: 'curious/123-the-man-among-the-tombs', reason: { zh: '相关一课 · 住在坟茔里的人：将主为你所做的告诉他们', en: "Related lesson · The man among the tombs: tell them what the Lord has done for you" } },
+    { id: 'new/130-inviting-friends', reason: { zh: '接着读 · 邀请朋友认识耶稣：“你来看！”', en: "Next · Inviting friends to meet Jesus: “Come and see”" } },
   ],
   'deeper/329-jeremiah-29': [
     { id: 'deeper/232-jeremiah-31', reason: { zh: '接着读 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Next · Reading Jeremiah 31: an everlasting love and a new covenant" } },
@@ -4172,6 +4172,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/62-seven-churches', reason: { zh: '接着读 · 启示录里的七封信：写给七个教会', en: "Next · The seven letters of Revelation: to seven churches" } },
     { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
     { id: 'deeper/85-guide-colossians-philemon', reason: { zh: '读深一点 · 逐卷导读：歌罗西书和腓利门书', en: "Going deeper · Book guide: Colossians and Philemon" } },
+  ],
+  'new/130-inviting-friends': [
+    { id: 'new/29-small-groups', reason: { zh: '接着读 · 小组和团契：在几个人中间成长', en: "Next · Small groups and fellowship: growing among a few" } },
+    { id: 'deeper/151-walking-with-doubters', reason: { zh: '读深一点 · 陪伴有疑问的人', en: "Going deeper · Walking with people who have doubts" } },
+    { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
   ],
 };
 
