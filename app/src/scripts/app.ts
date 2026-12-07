@@ -3879,8 +3879,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/335-psalm-145': [
     { id: 'deeper/208-psalm-103', reason: { zh: '相关一课 · 读诗篇 103 篇：我的心哪，你要称颂耶和华', en: "Related lesson · Reading Psalm 103: praise Yahweh, my soul" } },
     { id: 'new/110-thanks-at-meals', reason: { zh: '动手做 · 吃饭以前的感谢：一天三次想起神的供应', en: "Try it · Giving thanks before meals: remembering God's provision three times a day" } },
-    { id: 'deeper/340-job-38-42', reason: { zh: '接着读 · 读约伯记 38–42 章：耶和华从旋风中回答约伯', en: "Next · Reading Job 38–42: Yahweh answers Job out of the whirlwind" } },
     { id: 'new/125-praise', reason: { zh: '动手做 · 赞美：为神是谁而称颂他', en: "Try it · Praise: honoring God for who he is" } },
+    { id: 'deeper/434-psalm-146', reason: { zh: '接着读 · 读诗篇 146 篇：不要倚靠世人，以雅各的神为帮助', en: "Next · Reading Psalm 146: do not trust in mortals, make the God of Jacob your help" } },
   ],
   'deeper/336-romans-3': [
     { id: 'deeper/266-romans-5', reason: { zh: '接着读 · 读罗马书 5 章：因信称义，就得与神相和', en: "Next · Reading Romans 5: justified by faith, we have peace with God" } },
@@ -4652,6 +4652,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/16-forgiving-others', reason: { zh: '动手做 · 饶恕得罪我的人', en: "Try it · Forgiving those who wrong me" } },
     { id: 'deeper/121-providence', reason: { zh: '读深一点 · 神的护理：神怎样托住并引导万事', en: "Going deeper · Providence: how God upholds and guides all things" } },
     { id: 'new/126-brothers-and-sisters', reason: { zh: '相关一课 · 兄弟姊妹之间：从该隐和亚伯到“弟兄和睦同居”', en: "Related lesson · Between brothers and sisters: from Cain and Abel to “brothers living together in unity”" } },
+  ],
+  'deeper/434-psalm-146': [
+    { id: 'deeper/340-job-38-42', reason: { zh: '接着读 · 读约伯记 38–42 章：耶和华从旋风中回答约伯', en: "Next · Reading Job 38–42: Yahweh answers Job out of the whirlwind" } },
+    { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
   ],
 };
 

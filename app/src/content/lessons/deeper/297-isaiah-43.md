@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚书 43 章是写给被掳、灰心的以色列人的。神说：“你不要害怕！因为我救赎了你。我曾提你的名召你，你是属我的。”他应许在水中、火中与他们同在，说“我看你为宝为尊”，又说：“看哪，我要做一件新事。”本课一段一段地读以赛亚书 43:1-21。"
   en: "Isaiah 43 was written to discouraged Israelites facing exile. God says, “Don’t be afraid, for I have redeemed you. I have called you by your name. You are mine.” He promises to be with them through water and fire, says they are “precious and honored” in his sight, and announces, “Behold, I will do a new thing.” This lesson reads Isaiah 43:1-21 section by section."
 unit: reading-books
-order: 54
+order: 55
 minutes: 7
 status: published
 review: checked
