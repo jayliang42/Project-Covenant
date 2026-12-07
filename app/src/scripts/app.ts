@@ -2619,9 +2619,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/88-generations-in-church', reason: { zh: '相关一课 · 教会是一个大家庭：老年人和年轻人一起', en: "Related lesson · The church as a family: old and young together" } },
   ],
   'curious/109-two-kings-of-babylon': [
-    { id: 'curious/33-esther', reason: { zh: '接着读 · 以斯帖：没有提到神名字的书', en: "Next · Esther: the book that never names God" } },
     { id: 'curious/101-uzziah', reason: { zh: '相关一课 · 乌西雅：强盛以后心高气傲的王', en: "Related lesson · Uzziah: the king whose heart was lifted up when he grew strong" } },
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
+    { id: 'curious/166-cyrus', reason: { zh: '接着读 · 古列（塞鲁士）：神所膏的波斯王', en: "Next · Cyrus: the Persian king whom God called his anointed" } },
   ],
   'curious/110-ananias-and-sapphira': [
     { id: 'curious/35-stephen-and-philip', reason: { zh: '接着读 · 司提反和腓利：福音走出耶路撒冷', en: "Next · Stephen and Philip" } },
@@ -4684,6 +4684,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'curious/165-lot': [
     { id: 'curious/63-isaac-and-rebekah', reason: { zh: '接着读 · 以撒和利百加：井旁的祷告', en: "Next · Isaac and Rebekah: a prayer at the well" } },
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
+  ],
+  'curious/166-cyrus': [
+    { id: 'curious/33-esther', reason: { zh: '接着读 · 以斯帖：没有提到神名字的书', en: "Next · Esther: the book that never names God" } },
+    { id: 'curious/48-the-return', reason: { zh: '相关一课 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Related lesson · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
+    { id: 'deeper/24-guide-isaiah', reason: { zh: '读深一点 · 逐卷导读：以赛亚书', en: "Going deeper · Book guide: Isaiah" } },
   ],
 };
 
