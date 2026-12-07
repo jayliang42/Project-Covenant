@@ -4082,9 +4082,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/87-treated-unfairly', reason: { zh: '动手做 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Try it · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
   ],
   'deeper/358-2-corinthians-5': [
-    { id: 'deeper/283-2-corinthians-12', reason: { zh: '接着读 · 读哥林多后书 12 章：我的恩典够你用的', en: "Next · Reading 2 Corinthians 12: my grace is sufficient for you" } },
     { id: 'deeper/63-creation-and-new-creation', reason: { zh: '相关一课 · 创造和新创造：从伊甸园到新耶路撒冷', en: "Related lesson · Creation and new creation: from Eden to the New Jerusalem" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
+    { id: 'deeper/429-2-corinthians-8-9', reason: { zh: '接着读 · 读哥林多后书 8–9 章：捐得乐意的人是神所喜爱的', en: "Next · Reading 2 Corinthians 8–9: God loves a cheerful giver" } },
   ],
   'deeper/359-romans-10': [
     { id: 'deeper/240-romans-12', reason: { zh: '接着读 · 读罗马书 12 章：献上活祭，以善胜恶', en: "Next · Reading Romans 12: a living sacrifice, and overcoming evil with good" } },
@@ -4620,6 +4620,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '读深一点 · 洗礼和圣餐：各传统的理解', en: "Going deeper · Baptism and the Lord's Supper across the traditions" } },
     { id: 'new/56-disagreeing-in-love', reason: { zh: '相关一课 · 在次要的事上意见不同：罗马书 14 章', en: "Related lesson · Disagreeing on secondary matters: Romans 14" } },
     { id: 'curious/143-the-golden-calf', reason: { zh: '背景 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Background · The golden calf and Moses' prayer: a merciful and gracious God" } },
+  ],
+  'deeper/429-2-corinthians-8-9': [
+    { id: 'deeper/283-2-corinthians-12', reason: { zh: '接着读 · 读哥林多后书 12 章：我的恩典够你用的', en: "Next · Reading 2 Corinthians 12: my grace is sufficient for you" } },
+    { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
+    { id: 'deeper/203-church-money', reason: { zh: '相关一课 · 管理教会的钱：忠心、透明和可信', en: "Related lesson · Handling the church's money: faithful, transparent, and trustworthy" } },
+    { id: 'deeper/218-philippians-2', reason: { zh: '相关一课 · 读腓立比书 2 章：以基督耶稣的心为心', en: "Related lesson · Reading Philippians 2: have this mind, which was also in Christ Jesus" } },
   ],
 };
 

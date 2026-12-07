@@ -6,7 +6,7 @@ summary:
   zh: "加拉太书 2 章记下两件事：保罗上耶路撒冷，教会的柱石雅各、矶法、约翰向他用右手行相交之礼；后来彼得在安提阿因为怕人，退去不和外邦信徒一同吃饭，保罗当面抵挡他。这一章最后是保罗的名句：“我已经与基督同钉十字架，现在活着的不再是我，乃是基督在我里面活着。”本课一段一段地读这一章。"
   en: "Galatians 2 records two events: Paul went up to Jerusalem, and James, Cephas, and John, the pillars of the church, gave him the right hand of fellowship; later, in Antioch, Peter drew back from eating with Gentile believers out of fear, and Paul opposed him to his face. The chapter ends with Paul's well-known words: “I have been crucified with Christ, and it is no longer I who live, but Christ lives in me.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 104
+order: 105
 minutes: 8
 status: published
 review: checked
