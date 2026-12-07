@@ -4108,7 +4108,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/364-john-3': [
     { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
-    { id: 'deeper/390-john-6', reason: { zh: '接着读 · 读约翰福音 6 章：我就是生命的粮，你有永生之道', en: "Next · Reading John 6: I am the bread of life; you have the words of eternal life" } },
+    { id: 'deeper/393-john-4', reason: { zh: '接着读 · 读约翰福音 4 章：井旁的撒马利亚妇人和活水', en: "Next · Reading John 4: the Samaritan woman at the well and living water" } },
   ],
   'deeper/365-revelation-1': [
     { id: 'deeper/278-revelation-21-22', reason: { zh: '接着读 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Next · Reading Revelation 21–22: behold, God's dwelling is with people" } },
@@ -4370,6 +4370,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/117-the-names-of-god', reason: { zh: '接着读 · 神的名字：神、耶和华、全能者和阿爸父', en: "Next · The names of God: Elohim, Yahweh, the Almighty, and Abba" } },
     { id: 'deeper/121-providence', reason: { zh: '相关一课 · 神的护理：神怎样托住并引导万事', en: "Related lesson · Providence: how God upholds and guides all things" } },
     { id: 'deeper/386-1-corinthians-1-2', reason: { zh: '读深一点 · 读哥林多前书 1–2 章：十字架的道理，神的愚拙比人智慧', en: "Going deeper · Reading 1 Corinthians 1–2: the message of the cross; God's foolishness is wiser than men" } },
+  ],
+  'deeper/393-john-4': [
+    { id: 'deeper/390-john-6', reason: { zh: '接着读 · 读约翰福音 6 章：我就是生命的粮，你有永生之道', en: "Next · Reading John 6: I am the bread of life; you have the words of eternal life" } },
+    { id: 'deeper/133-the-samaritans', reason: { zh: '背景 · 撒马利亚人：近邻和外人', en: "Background · The Samaritans: neighbours and outsiders" } },
+    { id: 'new/130-inviting-friends', reason: { zh: '动手做 · 邀请朋友认识耶稣：“你来看！”', en: "Try it · Inviting friends to meet Jesus: “Come and see”" } },
   ],
 };
 
