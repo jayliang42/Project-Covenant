@@ -2740,8 +2740,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
     { id: 'deeper/201-the-dust-thread', reason: { zh: '读深一点 · 尘土的主线：从“你本是尘土”到“属天的形状”', en: "Going deeper · The dust thread: from “you are dust” to “the image of the heavenly”" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
-    { id: 'deeper/209-psalm-90', reason: { zh: '接着读 · 读诗篇 90 篇：求你指教我们怎样数算自己的日子', en: "Next · Reading Psalm 90: teach us to count our days" } },
     { id: 'curious/143-the-golden-calf', reason: { zh: '背景 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Background · The golden calf and Moses' prayer: a merciful and gracious God" } },
+    { id: 'deeper/417-psalm-104', reason: { zh: '接着读 · 读诗篇 104 篇：耶和华啊，你所造的何其多', en: "Next · Reading Psalm 104: Yahweh, how many are your works" } },
   ],
   'deeper/209-psalm-90': [
     { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
@@ -4549,6 +4549,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/224-pandita-ramabai', reason: { zh: '接着读 · 拉玛拜：为寡妇和孤儿开学校、把圣经译成马拉地语的人', en: "Next · Pandita Ramabai: schools for widows and orphans, and a Marathi Bible" } },
     { id: 'deeper/277-john-newton', reason: { zh: '相关一课 · 约翰·牛顿：贩奴船长、牧师和《奇异恩典》', en: "Related lesson · John Newton: slave-ship captain, pastor, and “Amazing Grace”" } },
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
+  ],
+  'deeper/417-psalm-104': [
+    { id: 'deeper/209-psalm-90', reason: { zh: '接着读 · 读诗篇 90 篇：求你指教我们怎样数算自己的日子', en: "Next · Reading Psalm 90: teach us to count our days" } },
+    { id: 'deeper/143-creation-and-stewardship', reason: { zh: '相关一课 · 受造的世界：管理、看守和顾惜', en: "Related lesson · The created world: rule, keeping, and care" } },
+    { id: 'new/110-thanks-at-meals', reason: { zh: '动手做 · 吃饭以前的感谢：一天三次想起神的供应', en: "Try it · Giving thanks before meals: remembering God's provision three times a day" } },
   ],
 };
 
