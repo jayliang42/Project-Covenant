@@ -4073,9 +4073,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/371-the-incense-thread', reason: { zh: '接着读 · 香的主线：从会幕的香坛到“众圣徒的祈祷”', en: "Next · The incense thread: from the altar of incense to “the prayers of the saints”" } },
   ],
   'new/126-brothers-and-sisters': [
-    { id: 'new/43-friendship', reason: { zh: '接着读 · 朋友：圣经怎样讲友谊', en: "Next · Friends: what the Bible says about friendship" } },
     { id: 'curious/29-joseph', reason: { zh: '背景 · 约瑟：被卖的弟弟和神的安排', en: "Background · Joseph: the brother who was sold, and God's purpose" } },
     { id: 'new/109-envy', reason: { zh: '相关一课 · 嫉妒的时候：看见别人比我好', en: "Related lesson · When envy rises: seeing others doing better than me" } },
+    { id: 'new/148-only-believer-at-home', reason: { zh: '接着读 · 家里只有我信主的时候：爱、尊重和耐心等候', en: "Next · When you are the only believer at home: love, respect, and patient waiting" } },
   ],
   'curious/154-david-spares-saul': [
     { id: 'curious/87-abigail', reason: { zh: '接着读 · 亚比该：拦阻大卫报仇的聪明妇人', en: "Next · Abigail: the wise woman who stopped David's revenge" } },
@@ -4672,6 +4672,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/183-hudson-taylor', reason: { zh: '接着读 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Next · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/136-bunyan', reason: { zh: '相关一课 · 班扬和《天路历程》', en: "Related lesson · John Bunyan and The Pilgrim's Progress" } },
     { id: 'deeper/49-pietism-and-the-awakenings', reason: { zh: '背景 · 敬虔运动和大觉醒：重生、小组和复兴', en: "Background · Pietism and the Great Awakening: new birth, small groups, and revival" } },
+  ],
+  'new/148-only-believer-at-home': [
+    { id: 'new/43-friendship', reason: { zh: '接着读 · 朋友：圣经怎样讲友谊', en: "Next · Friends: what the Bible says about friendship" } },
+    { id: 'new/35-honouring-ancestors', reason: { zh: '动手做 · 清明、春节和祭祖：信徒怎样尊敬祖先', en: "Try it · Qingming, New Year, and ancestral rites: how believers honour their ancestors" } },
+    { id: 'new/58-honouring-parents', reason: { zh: '相关一课 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Related lesson · Honouring parents: respecting and caring for them as an adult" } },
+    { id: 'new/124-when-mocked-for-faith', reason: { zh: '相关一课 · 因为信仰被人取笑的时候', en: "Related lesson · When you are mocked for your faith" } },
   ],
 };
 
