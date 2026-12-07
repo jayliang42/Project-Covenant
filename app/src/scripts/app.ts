@@ -3489,9 +3489,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/144-david-and-goliath', reason: { zh: '接着读 · 大卫和歌利亚：“争战的胜败全在乎耶和华”', en: "Next · David and Goliath: “the battle is Yahweh’s”" } },
   ],
   'deeper/297-isaiah-43': [
-    { id: 'deeper/237-isaiah-55', reason: { zh: '接着读 · 读以赛亚书 55 章：你们一切干渴的都当就近水来', en: "Next · Reading Isaiah 55: come, everyone who thirsts" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
+    { id: 'deeper/421-isaiah-53', reason: { zh: '接着读 · 读以赛亚书 53 章：他为我们的过犯受害', en: "Next · Reading Isaiah 53: he was pierced for our transgressions" } },
   ],
   'deeper/298-matthew-11': [
     { id: 'curious/37-john-the-baptist', reason: { zh: '背景 · 施洗约翰：为耶稣预备道路的人', en: "Background · John the Baptist: the one who prepared the way for Jesus" } },
@@ -4570,6 +4570,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
     { id: 'new/56-disagreeing-in-love', reason: { zh: '相关一课 · 在次要的事上意见不同：罗马书 14 章', en: "Related lesson · Disagreeing on secondary matters: Romans 14" } },
     { id: 'deeper/165-how-god-reveals-himself', reason: { zh: '背景 · 神怎样让人认识他：受造之物、良心、圣经和基督', en: "Background · How God makes himself known: creation, conscience, Scripture, and Christ" } },
+  ],
+  'deeper/421-isaiah-53': [
+    { id: 'deeper/237-isaiah-55', reason: { zh: '接着读 · 读以赛亚书 55 章：你们一切干渴的都当就近水来', en: "Next · Reading Isaiah 55: come, everyone who thirsts" } },
+    { id: 'curious/12-why-the-cross', reason: { zh: '相关问题 · 耶稣为什么死在十字架上？', en: "Related question · Why did Jesus die on a cross?" } },
+    { id: 'deeper/99-the-lamb-thread', reason: { zh: '读深一点 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Going deeper · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
+    { id: 'curious/35-stephen-and-philip', reason: { zh: '相关一课 · 司提反和腓利：福音走出耶路撒冷', en: "Related lesson · Stephen and Philip: the gospel moves beyond Jerusalem" } },
+    { id: 'deeper/02-reading-the-ot-through-christ', reason: { zh: '读深一点 · 怎样在旧约里读出基督', en: "Going deeper · How to read the Old Testament through Christ" } },
+    { id: 'curious/47-isaiah', reason: { zh: '背景 · 以赛亚：圣者的异象和受苦的仆人', en: "Background · Isaiah: a vision of the Holy One and the suffering servant" } },
   ],
 };
 

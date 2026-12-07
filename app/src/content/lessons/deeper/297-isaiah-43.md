@@ -84,5 +84,5 @@ God reminds them that he is the one “who makes a way in the sea, and a path in
 从前神在海中开路，让他们出埃及；现在他要在旷野开路，领他们从巴比伦回家。“出埃及：贯穿全本圣经的救赎图画”一课讲了这个主题。<br>
 Long ago God made a way through the sea to bring them out of Egypt; now he would make a way through the wilderness to bring them home from Babylon. The lesson on the exodus as a picture of redemption explores this theme.
 
-“读以赛亚书 55 章：你们一切干渴的都当就近水来”一课接着读以赛亚书后面的部分。<br>
-The lesson on Isaiah 55 reads a later part of Isaiah.
+“读以赛亚书 53 章：他为我们的过犯受害”一课接着读以赛亚书后面的部分。<br>
+The lesson on Isaiah 53 reads a later part of Isaiah.
