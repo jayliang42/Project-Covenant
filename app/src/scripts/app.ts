@@ -3447,9 +3447,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '背景 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Background · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
   ],
   'curious/134-the-kingdom-divided': [
-    { id: 'curious/54-job', reason: { zh: '接着读 · 约伯：一个向神发问的义人', en: "Next · Job: a righteous man who questioned God" } },
     { id: 'curious/11-kings-prophets-exile', reason: { zh: '读深一点 · 君王、先知和被掳：以色列在等什么？', en: "Going deeper · Kings, prophets, and exile: what was Israel waiting for?" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
+    { id: 'curious/160-asa', reason: { zh: '接着读 · 亚撒：起初仰赖耶和华，后来却仰赖亚兰王', en: "Next · Asa: a king who first relied on Yahweh, and later on the king of Syria" } },
   ],
   'deeper/295-lottie-moon': [
     { id: 'deeper/183-hudson-taylor', reason: { zh: '相关一课 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Related lesson · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
@@ -4354,6 +4354,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/19-the-lost-son', reason: { zh: '相关一课 · 浪子的比喻：一位父亲和两个儿子', en: "Related lesson · The parable of the lost son: a father and two sons" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
     { id: 'curious/62-seven-churches', reason: { zh: '背景 · 启示录里的七封信：写给七个教会', en: "Background · The seven letters of Revelation: to seven churches" } },
+  ],
+  'curious/160-asa': [
+    { id: 'curious/54-job', reason: { zh: '接着读 · 约伯：一个向神发问的义人', en: "Next · Job: a righteous man who questioned God" } },
+    { id: 'curious/89-jehoshaphat', reason: { zh: '相关一课 · 约沙法：“我们的眼目单仰望你”', en: "Related lesson · Jehoshaphat: “our eyes are on you”" } },
+    { id: 'new/72-when-you-are-ill', reason: { zh: '相关问题 · 生病的时候：祷告，也看医生', en: "Related question · When you are ill: pray, and see a doctor" } },
   ],
 };
 
