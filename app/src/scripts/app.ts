@@ -263,8 +263,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/10-reading-revelation': [
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '概览 · 故事的结局', en: 'Overview · How the story ends' } },
     { id: 'deeper/05-kingdom-of-god', reason: { zh: '相关一课 · 已经和还没有', en: 'Related lesson · Already and not yet' } },
-    { id: 'deeper/102-guide-revelation', reason: { zh: '接着读 · 逐卷导读：启示录', en: "Next · Book guide: Revelation" } },
     { id: 'deeper/278-revelation-21-22', reason: { zh: '动手做 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Try it · Reading Revelation 21–22: behold, God's dwelling is with people" } },
+    { id: 'deeper/365-revelation-1', reason: { zh: '接着读 · 读启示录 1 章：我是首先的，我是末后的，又是那存活的', en: "Next · Reading Revelation 1: I am the first and the last, and the Living one" } },
   ],
   'deeper/11-ancient-near-east': [
     { id: 'seeking/04-what-history-can-show', reason: { zh: '相关一课 · 考古能说明什么', en: 'Related lesson · What archaeology can show' } },
@@ -4102,6 +4102,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/364-john-3': [
     { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
     { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
+  ],
+  'deeper/365-revelation-1': [
+    { id: 'deeper/278-revelation-21-22', reason: { zh: '接着读 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Next · Reading Revelation 21–22: behold, God's dwelling is with people" } },
+    { id: 'deeper/102-guide-revelation', reason: { zh: '读深一点 · 逐卷导读：启示录', en: "Going deeper · Book guide: Revelation" } },
+    { id: 'curious/62-seven-churches', reason: { zh: '相关一课 · 启示录里的七封信：写给七个教会', en: "Related lesson · The seven letters of Revelation: to seven churches" } },
   ],
 };
 
