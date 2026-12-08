@@ -4421,9 +4421,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/42-church-government', reason: { zh: '相关一课 · 教会怎样治理：主教制、长老制和会众制', en: "Related lesson · How churches are governed: episcopal, presbyterian, and congregational" } },
   ],
   'deeper/398-psalm-13': [
-    { id: 'deeper/210-psalms-42-43', reason: { zh: '接着读 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Next · Reading Psalms 42–43: why are you in despair, my soul?" } },
     { id: 'new/97-complaining-and-lament', reason: { zh: '相关一课 · 想抱怨的时候：发怨言和向神倾诉有什么分别？', en: "Related lesson · When you want to complain: grumbling and pouring out your heart to God" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关问题 · 心情低落的时候', en: "Related question · When you feel low" } },
+    { id: 'deeper/482-psalm-56', reason: { zh: '接着读 · 读诗篇 56 篇：我惧怕的时候要倚靠你', en: "Next · Reading Psalm 56: when I am afraid, I will trust in you" } },
   ],
   'curious/162-the-unknown-god': [
     { id: 'curious/128-corinth', reason: { zh: '接着读 · 哥林多：不要怕，只管讲，在这城里我有许多的百姓', en: "Next · Corinth: don't be afraid, speak, for I have many people in this city" } },
@@ -5043,6 +5043,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/148-only-believer-at-home', reason: { zh: '相关一课 · 家里只有我信主的时候：爱、尊重和耐心等候', en: "Related lesson · When you are the only believer at home: love, respect, and patient waiting" } },
     { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
+  ],
+  'deeper/482-psalm-56': [
+    { id: 'deeper/210-psalms-42-43', reason: { zh: '接着读 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Next · Reading Psalms 42–43: why are you in despair, my soul?" } },
+    { id: 'curious/154-david-spares-saul', reason: { zh: '背景 · 大卫在洞里：饶了要杀他的扫罗', en: "Background · David in the cave: sparing the king who wanted him dead" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+    { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
+    { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
   ],
 };
 
