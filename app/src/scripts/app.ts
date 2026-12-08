@@ -2793,7 +2793,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },
     { id: 'new/86-pauls-prayers', reason: { zh: '相关一课 · 跟着保罗为人祷告：书信里的几段祷告', en: "Related lesson · Praying with Paul: the prayers in his letters" } },
     { id: 'seeking/26-why-so-many-denominations', reason: { zh: '相关问题 · 基督教为什么有那么多宗派？', en: "Related question · Why are there so many Christian denominations?" } },
-    { id: 'deeper/361-john-20', reason: { zh: '接着读 · 读约翰福音 20 章：“马利亚”“愿你们平安”“我的主！我的神！”', en: "Next · Reading John 20: “Mary,” “Peace be to you,” “My Lord and my God!”" } },
+    { id: 'deeper/538-john-19', reason: { zh: '接着读 · 读约翰福音 19 章：你们看这个人，成了', en: "Next · Reading John 19: behold the man; it is finished" } },
   ],
   'deeper/217-isaiah-40': [
     { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
@@ -5388,6 +5388,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/141-gethsemane', reason: { zh: '相关一课 · 客西马尼园：“愿你的意旨成全”', en: "Related lesson · Gethsemane: “your desire be done”" } },
     { id: 'curious/164-anointing-at-bethany', reason: { zh: '相关一课 · 伯大尼的香膏：“她在我身上做的是一件美事”', en: "Related lesson · The anointing at Bethany: “She has done a good work for me”" } },
     { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '相关问题 · 洗礼和圣餐：各传统的理解', en: "Related question · Baptism and the Lord's Supper across the traditions" } },
+  ],
+  'deeper/538-john-19': [
+    { id: 'deeper/361-john-20', reason: { zh: '接着读 · 读约翰福音 20 章：“马利亚”“愿你们平安”“我的主！我的神！”', en: "Next · Reading John 20: “Mary,” “Peace be to you,” “My Lord and my God!”" } },
+    { id: 'curious/12-why-the-cross', reason: { zh: '相关问题 · 耶稣为什么死在十字架上？', en: "Related question · Why did Jesus die on a cross?" } },
+    { id: 'curious/168-joseph-and-nicodemus', reason: { zh: '相关一课 · 亚利马太的约瑟和尼哥底母：安葬耶稣的两个人', en: "Related lesson · Joseph of Arimathea and Nicodemus: the two men who buried Jesus" } },
+    { id: 'new/114-john-part-4', reason: { zh: '背景 · 约翰福音（四）：成了！我的主，我的神！你跟从我吧！（18–21 章）', en: "Background · John (4): It is finished! My Lord and my God! Follow me! (chapters 18–21)" } },
   ],
 };
 
