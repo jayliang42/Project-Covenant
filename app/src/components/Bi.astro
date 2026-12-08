@@ -8,5 +8,5 @@ interface Props { text: Text; class?: string }
 const { text, class: cls } = Astro.props;
 ---
 {text.en
-  ? <><span data-lang="zh" class:list={['bi-zh', cls]}>{text.zh}</span><span data-lang="en" class:list={['bi-en', cls]}>{text.en}</span></>
+  ? <><span data-lang="zh" class:list={['bi-zh', cls]}>{text.zh}</span><span data-lang="en" lang="en" class:list={['bi-en', cls]}>{text.en}</span></>
   : <span data-lang="both" class:list={['bi-zh', cls]}>{text.zh}</span>}

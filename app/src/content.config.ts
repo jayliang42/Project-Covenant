@@ -60,6 +60,9 @@ const lessons = defineCollection({
     minutes: z.number().int().positive().default(5),
     status: z.enum(['published', 'planned']).default('published'),
     review: z.enum(['draft', 'checked', 'reviewed']).default('draft'),
+    /** Set together with review: reviewed. Role of the person who reviewed (no names needed) and the month, e.g. "2027-01". */
+    reviewedBy: z.string().optional(),
+    reviewedOn: z.string().regex(/^\d{4}-\d{2}$/).optional(),
     art: z.string().optional(),
     scripture: z.array(scripture).default([]),
     reflect: z.array(text).default([]),

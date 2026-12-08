@@ -5,7 +5,7 @@ tagline: { zh: 不需要任何背景，从零开始, en: No background needed. S
 description:
   zh: 每课几分钟。了解圣经是一本什么样的书，它讲的大故事，故事的中心人物，以及故事怎样结局。不预设你信什么。
   en: A few minutes per lesson. Learn what kind of book the Bible is, the big story it tells, the person at its centre, and how the story ends. No faith commitment is assumed.
-color: "#c27a1a"
+color: "#8f5608"
 art: bible-library
 units:
   - id: what-is-it

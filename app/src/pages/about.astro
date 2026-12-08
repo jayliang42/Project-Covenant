@@ -1,0 +1,45 @@
+---
+import AppLayout from '../layouts/AppLayout.astro';
+import T from '../components/T.astro';
+import { url, loadTracks } from '../lib/content';
+const tracks = await loadTracks();
+const all = tracks.flatMap((t) => t.path);
+const reviewed = all.filter((l) => l.data.review === 'reviewed').length;
+---
+<AppLayout title="关于本站" description="本站的立场、这些课是怎么写的、怎样报告错误">
+  <article class="lesson about-page">
+    <header class="lesson-head">
+      <h1><T zh="关于本站" en="About this site" /></h1>
+      <p class="lead"><T zh="读者有权知道三件事：这个网站站在什么立场，课是怎么写出来的，发现错误怎么办。" en="A reader is entitled to know three things: where this site stands, how the lessons are written, and what to do about a mistake." /></p>
+    </header>
+
+    <div class="prose">
+      <h2 id="stance"><T zh="本站立场" en="Where this site stands" /></h2>
+      <ul>
+        <li><T zh="以使徒信经和尼西亚信经所承认的信仰为共同的基础。" en="The faith confessed in the Apostles' Creed and the Nicene Creed is the common ground." /></li>
+        <li><T zh="经文和书卷按新教的 66 卷正典编排。天主教和东正教的旧约另有若干书卷，相关的课里有说明。" en="Scripture is arranged by the 66-book Protestant canon. Catholic and Orthodox Old Testaments include further books, as the relevant lessons explain." /></li>
+        <li><T zh="各基督教传统看法不同的题目，例如洗礼、圣餐、末世、教会治理，本站并列介绍各自的看法和理由，不替读者下结论。" en="Where Christian traditions differ, for example on baptism, the Lord's Supper, the last things and church government, the lessons set out each view with its reasons and leave the conclusion to the reader." /></li>
+        <li><T zh="经文引用用两种公有领域译本：1919 年的《和合本》和 World English Bible。" en="Quotations come from two public-domain translations: the Chinese Union Version of 1919 and the World English Bible." /></li>
+        <li><T zh="本站不能代替教会、牧者和一起读经的弟兄姊妹。读到的内容，请对照圣经，并在你所在的教会里求证。" en="This site cannot take the place of a church, a pastor, or brothers and sisters who read the Bible with you. Test what you read against Scripture and within your own church." /></li>
+        <li><T zh="遇到身体或心理上的危急情况，请先联系当地的急救或危机服务，以及你信任的人。课程不是医疗或心理治疗的建议。" en="In a physical or mental-health emergency, contact local emergency or crisis services and someone you trust first. The lessons are not medical or therapeutic advice." /></li>
+      </ul>
+
+      <h2 id="how"><T zh="这些课是怎么写的" en="How the lessons are written" /></h2>
+      <p><T zh={`课程由 AI 起草。全站目前 ${all.length} 课，其中 ${reviewed} 课经过人工审阅。每课标题下面的标签写明它的状态。`} en={`The lessons are drafted by AI. Of the ${all.length} lessons on the site, ${reviewed} have been reviewed by a person. The label under each lesson title shows its status.`} /></p>
+      <ul>
+        <li><strong><T zh="草稿" en="Draft" /></strong>：<T zh="AI 写完，还没有做任何核对。" en="written by AI, with no checks yet." /></li>
+        <li><strong><T zh="AI 起草 · 经文引用已自动核对 · 未经人工审阅" en="AI draft · quotations auto-checked · not human reviewed" /></strong>：<T zh="程序把课里带出处的经文引用，对照两种译本的原文逐字核对过；中英文两边成对。程序不检查解释是否妥当、历史事实是否准确、教义的表述是否平衡。" en="a script has checked every quotation that carries a reference, word for word, against the two translations, and that the Chinese and English are paired. It does not check whether an explanation is sound, a historical fact accurate, or a doctrinal statement balanced." /></li>
+        <li><strong><T zh="已人工审阅" en="Reviewed by a person" /></strong>：<T zh="有人逐段读过并核对过，标签上写审阅的年月。内容以后有改动，会重新审。" en="someone has read and checked it section by section; the label gives the month of the review. If the lesson changes later, it is reviewed again." /></li>
+      </ul>
+      <p><T zh="历史、背景和各传统的课，在课末列出资料来源。来源是为了让你自己去查，不是为了让你不必查。" en="Lessons on history, background and the traditions list their sources at the end. The sources are there so that you can check, not so that you need not." /></p>
+
+      <h2 id="corrections"><T zh="发现错误" en="If you find a mistake" /></h2>
+      <p><T zh="这些课一定有错。如果你发现经文引错、事实不准、翻译不通，或者某个传统的看法被说偏了，请告诉把这个网站介绍给你的人，或者带到你所在的教会里讨论。更正过的地方会记在这一页。" en="There will be mistakes in these lessons. If you find a misquoted verse, an inaccurate fact, a poor translation, or a tradition's view described unfairly, tell the person who pointed you to this site, or raise it in your own church. Corrections will be recorded on this page." /></p>
+      <p class="muted"><T zh="更正记录：暂无。" en="Corrections so far: none recorded." /></p>
+
+      <h2 id="privacy"><T zh="你的数据" en="Your data" /></h2>
+      <p><T zh="本站没有账号，不放统计脚本，不加载外部字体。学习进度、笔记和收藏只存在你自己的浏览器里，可以在“我的”页面导出备份。" en="There are no accounts, no analytics scripts and no remote fonts. Your progress, notes and saved verses stay in your own browser, and you can export a backup from the Me page." /></p>
+      <p><a href={url('me/')}><T zh="去“我的”页面" en="Go to the Me page" /></a></p>
+    </div>
+  </article>
+</AppLayout>

@@ -1,4 +1,5 @@
 ---
+import { url } from '../lib/content';
 import AppLayout from '../layouts/AppLayout.astro';
 import TrackCard from '../components/TrackCard.astro';
 import T from '../components/T.astro';
@@ -72,5 +73,6 @@ const tracks = await loadTracks();
   <h2 class="section-title left"><T zh="关于" en="About" /></h2>
   <section class="card about">
     <p><T zh="课程由 AI 起草。带出处的经文引用由程序对照经文原文逐字核对；解释、历史事实和教义表述还没有经过人工审阅，请对照圣经并向你信任的牧者求证。课内摘录的经文均采用公有领域译本（1919 年《官话和合本》与 World English Bible），点经文出处可以在站内读整章；本应用不内置受版权保护的现代译本。" en="Lessons are drafted by AI. Quotations with a reference are checked word for word against the source texts by a script; the explanations, historical facts and doctrinal wording have not yet been reviewed by a person, so please test them against Scripture and with a pastor you trust. Quoted verses use public-domain translations (1919 Chinese Union Version and World English Bible), and every reference opens the full chapter on this site; no copyrighted translations are bundled." /></p>
+    <p><a class="btn" href={url('about/')}><T zh="本站立场、写作方式和勘误" en="Stance, method and corrections" /></a></p>
   </section>
 </AppLayout>
