@@ -3127,10 +3127,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/15-wrongs-done-by-the-church', reason: { zh: '相关问题 · 教会做过很多错事，基督教还可信吗？', en: "Related question · The church has done great wrong. Can Christianity still be believed?" } },
   ],
   'deeper/264-hebrews-12': [
-    { id: 'deeper/223-james-1', reason: { zh: '接着读 · 读雅各书 1 章：在试炼中喜乐，要行道', en: "Next · Reading James 1: joy in trials, and doing the word" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'deeper/258-the-cloud-thread', reason: { zh: '相关一课 · 云的主线：从云柱到驾云降临', en: "Related lesson · The cloud thread: from the pillar of cloud to coming with the clouds" } },
+    { id: 'deeper/455-hebrews-13', reason: { zh: '接着读 · 读希伯来书 13 章：耶稣基督昨日、今日、一直到永远是一样的', en: "Next · Reading Hebrews 13: Jesus Christ is the same yesterday, today, and forever" } },
   ],
   'curious/115-peter-freed-from-prison': [
     { id: 'curious/24-paul', reason: { zh: '接着读 · 保罗：从逼迫教会的人到使徒', en: "Next · Paul: from persecutor of the church to apostle" } },
@@ -4833,6 +4833,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
     { id: 'deeper/439-the-mission-of-the-church', reason: { zh: '相关一课 · 教会的使命：敬拜、作门徒、作见证和服事', en: "Related lesson · The mission of the church: worship, discipleship, witness, and service" } },
+  ],
+  'deeper/455-hebrews-13': [
+    { id: 'deeper/223-james-1', reason: { zh: '接着读 · 读雅各书 1 章：在试炼中喜乐，要行道', en: "Next · Reading James 1: joy in trials, and doing the word" } },
+    { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
+    { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
+    { id: 'deeper/443-ezekiel-34', reason: { zh: '相关一课 · 读以西结书 34 章：祸哉，只知牧养自己的牧人；我必亲自寻找我的羊', en: "Related lesson · Reading Ezekiel 34: woe to the shepherds who feed themselves; I myself will seek my sheep" } },
   ],
 };
 
