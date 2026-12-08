@@ -6,7 +6,7 @@ summary:
   zh: "哥林多后书一开头，保罗称颂神是“发慈悲的父，赐各样安慰的神”。他说，神在一切患难中安慰我们，叫我们能用所得的安慰去安慰别人。保罗也坦白地说，他在亚细亚遭遇的苦难“被压太重，力不能胜，甚至连活命的指望都绝了”，这使他学会“不靠自己，只靠叫死人复活的神”。本课一段一段地读这一章。"
   en: "At the opening of 2 Corinthians, Paul blesses God as “the Father of mercies and God of all comfort.” He says God comforts us in all our affliction so that we can comfort others with the comfort we have received. Paul also admits plainly that the trouble he met in Asia was so heavy that he “despaired even of life,” and that it taught him to rely on “God who raises the dead.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 137
+order: 138
 minutes: 7
 status: published
 review: checked

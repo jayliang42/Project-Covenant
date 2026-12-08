@@ -6,7 +6,7 @@ summary:
   zh: "罗马书 9–11 章讲神对以色列的心意。第 10 章一开头，保罗说他心里所愿的，是要以色列人得救。接着他说，信心的义离人不远：“你若口里认耶稣为主，心里信神叫他从死里复活，就必得救。”“凡求告主名的就必得救”，犹太人和希腊人没有分别。可是人未曾听见，怎能信呢？所以需要有人去传。本课一段一段地读这一章。"
   en: "Romans 9–11 speaks of God's purposes for Israel. Chapter 10 opens with Paul's heart's desire that Israel be saved. He then says that the righteousness of faith is near: “if you will confess with your mouth that Jesus is Lord, and believe in your heart that God raised him from the dead, you will be saved.” “Whoever will call on the name of the Lord will be saved,” with no distinction between Jew and Greek. Yet how can people believe in one they have not heard? So someone must go and tell. This lesson reads the chapter section by section."
 unit: reading-books
-order: 131
+order: 132
 minutes: 7
 status: published
 review: checked

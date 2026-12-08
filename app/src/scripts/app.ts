@@ -5080,16 +5080,22 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/260-psalm-1', reason: { zh: '相关一课 · 读诗篇 1 篇：两条道路，一棵栽在溪水旁的树', en: "Related lesson · Reading Psalm 1: two ways, and a tree planted by streams of water" } },
   ],
   'deeper/487-psalm-30': [
-    { id: 'deeper/285-psalm-91', reason: { zh: '接着读 · 读诗篇 91 篇：住在至高者隐密处的', en: "Next · Reading Psalm 91: he who dwells in the secret place of the Most High" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'new/127-when-things-go-well', reason: { zh: '相关一课 · 日子顺利的时候：吃得饱足，不要忘记神', en: "Related lesson · When life goes well: full, and still remembering God" } },
+    { id: 'deeper/489-psalm-31', reason: { zh: '接着读 · 读诗篇 31 篇：我将我的灵魂交在你手里', en: "Next · Reading Psalm 31: into your hand I commit my spirit" } },
   ],
   'deeper/488-psalm-116': [
     { id: 'deeper/417-psalm-104', reason: { zh: '接着读 · 读诗篇 104 篇：耶和华啊，你所造的何其多', en: "Next · Reading Psalm 104: Yahweh, how many are your works" } },
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/222-2-corinthians-4', reason: { zh: '相关一课 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Related lesson · Reading 2 Corinthians 4: treasure in clay vessels" } },
+  ],
+  'deeper/489-psalm-31': [
+    { id: 'deeper/285-psalm-91', reason: { zh: '接着读 · 读诗篇 91 篇：住在至高者隐密处的', en: "Next · Reading Psalm 91: he who dwells in the secret place of the Most High" } },
+    { id: 'curious/138-sayings-from-the-cross', reason: { zh: '相关一课 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Related lesson · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
+    { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+    { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
   ],
 };
 
