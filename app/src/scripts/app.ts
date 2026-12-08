@@ -3513,10 +3513,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/170-borrowing-and-lending', reason: { zh: '相关一课 · 借钱、欠债和利息：圣经怎样说', en: "Related lesson · Borrowing, debt, and interest: what Scripture says" } },
   ],
   'deeper/300-hebrews-4': [
-    { id: 'deeper/220-hebrews-11', reason: { zh: '接着读 · 读希伯来书 11 章：信就是所望之事的实底', en: "Next · Reading Hebrews 11: faith is assurance of things hoped for" } },
     { id: 'deeper/160-the-rest-thread', reason: { zh: '读深一点 · 安息的主线：从第七日到神的子民的安息', en: "Going deeper · The rest thread: from the seventh day to the rest of God's people" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
     { id: 'curious/74-wilderness-years', reason: { zh: '先读 · 旷野四十年：十二个探子和铜蛇', en: "Read first · Forty years in the wilderness: twelve spies and a bronze serpent" } },
+    { id: 'deeper/469-hebrews-10', reason: { zh: '接着读 · 读希伯来书 10 章：一次献祭，又新又活的路', en: "Next · Reading Hebrews 10: one sacrifice, and a new and living way" } },
   ],
   'seeking/64-how-does-the-bible-see-women': [
     { id: 'seeking/38-why-animal-sacrifices', reason: { zh: '接着读 · 旧约为什么要杀动物献祭？', en: "Next · Why did the Old Testament require animal sacrifices?" } },
@@ -4943,6 +4943,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
     { id: 'curious/111-paul-before-agrippa', reason: { zh: '相关一课 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Related lesson · Paul before King Agrippa: telling how he met Christ" } },
+  ],
+  'deeper/469-hebrews-10': [
+    { id: 'deeper/220-hebrews-11', reason: { zh: '接着读 · 读希伯来书 11 章：信就是所望之事的实底', en: "Next · Reading Hebrews 11: faith is assurance of things hoped for" } },
+    { id: 'new/140-hebrews-part-2', reason: { zh: '背景 · 希伯来书（二）：更美的大祭司，一次永远的献祭（7–10 章）', en: "Background · Hebrews (2): A better high priest; a once-for-all sacrifice (chapters 7–10)" } },
+    { id: 'deeper/441-leviticus-16', reason: { zh: '相关一课 · 读利未记 16 章：赎罪日和两只山羊', en: "Related lesson · Reading Leviticus 16: the Day of Atonement and the two goats" } },
+    { id: 'new/28-why-gather-every-week', reason: { zh: '动手做 · 为什么每周聚会：主日崇拜里有什么', en: "Try it · Why gather every week: what happens in Sunday worship" } },
+    { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '相关问题 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Related question · What is the “unforgivable sin”? Could I have committed it?" } },
+    { id: 'deeper/232-jeremiah-31', reason: { zh: '相关一课 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Related lesson · Reading Jeremiah 31: an everlasting love and a new covenant" } },
   ],
 };
 

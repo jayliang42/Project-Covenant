@@ -81,5 +81,5 @@ Being laid bare by God's word could make us afraid. The writer goes straight on:
 “所以，我们只管坦然无惧地来到施恩的宝座前，为要得怜恤，蒙恩惠，作随时的帮助”（来 4:16）。这是“施恩的宝座”；我们来，是为了得怜恤和帮助。<br>
 “Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need” (Hebrews 4:16). It is a “throne of grace”; we come to receive mercy and help.
 
-“逐卷导读：希伯来书”一课介绍整卷书，“读希伯来书 11 章：信就是所望之事的实底”一课接着读后面的章节。<br>
-The book guide to Hebrews introduces the whole letter, and the lesson on Hebrews 11 reads a later chapter.
+“逐卷导读：希伯来书”一课介绍整卷书，“读希伯来书 10 章：一次献祭，又新又活的路”一课接着读后面的章节。<br>
+The book guide to Hebrews introduces the whole letter, and the lesson on Hebrews 10 reads a later chapter.
