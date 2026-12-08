@@ -4799,11 +4799,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/356-the-faithfulness-of-god', reason: { zh: '读深一点 · 神的信实：他应许的，一句也没有落空', en: "Going deeper · The faithfulness of God: not one of his promises has failed" } },
   ],
   'deeper/449-acts-4': [
-    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
     { id: 'curious/146-the-beautiful-gate', reason: { zh: '背景 · 美门口的瘸腿人：“只把我所有的给你”', en: "Background · The lame man at the Beautiful Gate: “what I have, that I give you”" } },
     { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
     { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
     { id: 'deeper/372-psalm-2', reason: { zh: '读深一点 · 读诗篇 2 篇：外邦为什么争闹？你是我的儿子', en: "Going deeper · Reading Psalm 2: why do the nations rage? You are my Son" } },
+    { id: 'deeper/468-acts-9', reason: { zh: '接着读 · 读使徒行传 9 章：扫罗遇见主，亚拿尼亚和巴拿巴接纳他', en: "Next · Reading Acts 9: Saul meets the Lord, and Ananias and Barnabas take him in" } },
   ],
   'deeper/450-2-corinthians-1': [
     { id: 'deeper/222-2-corinthians-4', reason: { zh: '接着读 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Next · Reading 2 Corinthians 4: treasure in clay vessels" } },
@@ -4937,6 +4937,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/51-isaiah-53', reason: { zh: '相关问题 · 以赛亚书 53 章说的是谁？', en: "Related question · Who is Isaiah 53 about?" } },
     { id: 'new/145-when-rejected', reason: { zh: '相关一课 · 被拒绝的时候：“我父母离弃我，耶和华必收留我”', en: "Related lesson · When you are rejected: “When my father and my mother forsake me, then Yahweh will take me up”" } },
     { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
+  ],
+  'deeper/468-acts-9': [
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
+    { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
+    { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
+    { id: 'curious/111-paul-before-agrippa', reason: { zh: '相关一课 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Related lesson · Paul before King Agrippa: telling how he met Christ" } },
   ],
 };
 
