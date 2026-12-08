@@ -4615,10 +4615,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/452-titus-2-3', reason: { zh: '接着读 · 读提多书 2–3 章：神救众人的恩典显明出来', en: "Next · Reading Titus 2–3: the grace of God has appeared" } },
   ],
   'deeper/427-1-thessalonians-5': [
-    { id: 'deeper/406-1-timothy-6', reason: { zh: '接着读 · 读提摩太前书 6 章：敬虔加上知足的心便是大利', en: "Next · Reading 1 Timothy 6: godliness with contentment is great gain" } },
     { id: 'new/100-encouraging-one-another', reason: { zh: '动手做 · 彼此劝勉：怎样坚固别人', en: "Try it · Encouraging one another: how to strengthen others" } },
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+    { id: 'deeper/493-2-thessalonians-3', reason: { zh: '接着读 · 读帖撒罗尼迦后书 3 章：主是信实的，行善不可丧志', en: "Next · Reading 2 Thessalonians 3: the Lord is faithful; do not grow weary in doing good" } },
   ],
   'deeper/428-1-corinthians-10': [
     { id: 'deeper/323-1-corinthians-12', reason: { zh: '接着读 · 读哥林多前书 12 章：一个身子，许多肢体', en: "Next · Reading 1 Corinthians 12: one body, many members" } },
@@ -5115,6 +5115,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/232-jeremiah-31', reason: { zh: '背景 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Background · Reading Jeremiah 31: an everlasting love and a new covenant" } },
     { id: 'curious/143-the-golden-calf', reason: { zh: '相关一课 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Related lesson · The golden calf and Moses' prayer: a merciful and gracious God" } },
     { id: 'new/25-growing-in-character', reason: { zh: '相关一课 · 品格的成长：圣灵所结的果子', en: "Related lesson · Growing in character: the fruit of the Spirit" } },
+  ],
+  'deeper/493-2-thessalonians-3': [
+    { id: 'deeper/406-1-timothy-6', reason: { zh: '接着读 · 读提摩太前书 6 章：敬虔加上知足的心便是大利', en: "Next · Reading 1 Timothy 6: godliness with contentment is great gain" } },
+    { id: 'deeper/90-guide-thessalonians', reason: { zh: '背景 · 逐卷导读：帖撒罗尼迦前后书', en: "Background · Book guide: 1 and 2 Thessalonians" } },
+    { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
+    { id: 'new/90-out-of-work', reason: { zh: '相关一课 · 失业或找工作的时候', en: "Related lesson · When you are out of work or looking for a job" } },
+    { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '读深一点 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Going deeper · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
   ],
 };
 

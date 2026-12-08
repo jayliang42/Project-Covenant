@@ -69,5 +69,5 @@ Waiting for the Lord's return does not mean waiting idly. Paul says, “Therefor
 
 ## 他必成就这事 | He will do it
 
-保罗的祝福说：“愿赐平安的神亲自使你们全然成圣！又愿你们的灵与魂与身子得蒙保守，在我们主耶稣基督降临的时候，完全无可指摘！”（帖前 5:23）。接着他说：“那召你们的本是信实的，他必成就这事。”（帖前 5:24）。信徒成圣，最后靠的是神的信实。“读提摩太前书 6 章：敬虔加上知足的心便是大利”一课接着读书信。<br>
-Paul's blessing says, “May the God of peace himself sanctify you completely. May your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ” (1 Thessalonians 5:23). Then he says, “He who calls you is faithful, who will also do it” (1 Thessalonians 5:24). In the end, a believer's growth in holiness rests on God's faithfulness. The lesson on 1 Timothy 6 reads on in the letters.
+保罗的祝福说：“愿赐平安的神亲自使你们全然成圣！又愿你们的灵与魂与身子得蒙保守，在我们主耶稣基督降临的时候，完全无可指摘！”（帖前 5:23）。接着他说：“那召你们的本是信实的，他必成就这事。”（帖前 5:24）。信徒成圣，最后靠的是神的信实。“读帖撒罗尼迦后书 3 章：主是信实的，行善不可丧志”一课接着读书信。<br>
+Paul's blessing says, “May the God of peace himself sanctify you completely. May your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ” (1 Thessalonians 5:23). Then he says, “He who calls you is faithful, who will also do it” (1 Thessalonians 5:24). In the end, a believer's growth in holiness rests on God's faithfulness. The lesson on 2 Thessalonians 3 reads on in the letters.
