@@ -4491,9 +4491,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/410-the-crown-thread', reason: { zh: '接着读 · 冠冕的主线：从“荣耀尊贵为冠冕”到荆棘冠冕和生命的冠冕', en: "Next · The crown thread: from “crowned with glory and honor” to the crown of thorns and the crown of life" } },
   ],
   'deeper/406-1-timothy-6': [
-    { id: 'deeper/343-2-timothy-3', reason: { zh: '接着读 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Next · Reading 2 Timothy 3: all Scripture is God-breathed" } },
     { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关问题 · 成功神学：信心会带来健康和财富吗？', en: "Related question · The prosperity gospel: does faith bring health and wealth?" } },
+    { id: 'deeper/476-2-timothy-1', reason: { zh: '接着读 · 读提摩太后书 1 章：不是胆怯的心，乃是刚强、仁爱、谨守的心', en: "Next · Reading 2 Timothy 1: a spirit of power, love, and self-control" } },
   ],
   'deeper/407-james-3': [
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '相关一课 · 说话的伦理：诚实、传闲话和舌头', en: "Related lesson · The ethics of speech: truthfulness, gossip, and the tongue" } },
@@ -4998,6 +4998,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/83-joy', reason: { zh: '相关一课 · 喜乐：在难处中也能喜乐吗？', en: "Related lesson · Joy: can we rejoice even in hard times?" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
     { id: 'deeper/288-john-14', reason: { zh: '背景 · 读约翰福音 14 章：你们心里不要忧愁', en: "Background · Reading John 14: don't let your heart be troubled" } },
+  ],
+  'deeper/476-2-timothy-1': [
+    { id: 'deeper/343-2-timothy-3', reason: { zh: '接着读 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Next · Reading 2 Timothy 3: all Scripture is God-breathed" } },
+    { id: 'new/138-2-timothy', reason: { zh: '背景 · 提摩太后书：在恩典上刚强，美好的仗已经打过（1–4 章）', en: "Background · 2 Timothy: be strong in grace; the good fight fought (chapters 1–4)" } },
+    { id: 'curious/66-timothy', reason: { zh: '相关一课 · 提摩太：年轻的同工', en: "Related lesson · Timothy: a young co-worker" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+    { id: 'new/99-being-a-parent', reason: { zh: '相关一课 · 做父母的时候：爱、教导和交托', en: "Related lesson · When you are a parent: love, teaching, and entrusting" } },
+    { id: 'curious/102-pauls-co-workers', reason: { zh: '相关一课 · 保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马', en: "Related lesson · Paul's co-workers: Epaphroditus, Epaphras, Onesiphorus, Mark, and Demas" } },
   ],
 };
 
