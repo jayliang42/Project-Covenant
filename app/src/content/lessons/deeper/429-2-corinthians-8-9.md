@@ -6,7 +6,7 @@ summary:
   zh: "哥林多后书 8–9 章讲到保罗为耶路撒冷穷困的信徒募捐。马其顿的教会“在极穷之间”还乐意捐助；保罗提醒哥林多人：“他本来富足，却为你们成了贫穷”。他说捐献要照着所有的，要“均平”，要“随本心所酌定的，不要作难，不要勉强”，因为“捐得乐意的人是神所喜爱的”。本课一段一段地读这两章。"
   en: "2 Corinthians 8–9 tell of Paul's collection for poor believers in Jerusalem. The churches of Macedonia gave gladly out of “their deep poverty”; Paul reminds the Corinthians that “though he was rich, yet for your sakes he became poor.” He says giving should be according to what one has, should aim at “equality,” and should be given “not grudgingly or under compulsion, for God loves a cheerful giver.” This lesson reads these two chapters section by section."
 unit: reading-books
-order: 163
+order: 164
 minutes: 8
 status: published
 review: checked

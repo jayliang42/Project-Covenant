@@ -6,7 +6,7 @@ summary:
   zh: "希伯来书 4 章接着讲以色列人在旷野因不信不能进入安息，劝读者“竭力进入那安息”。然后讲到神的道活泼有功效，比两刃的剑更快；最后说我们有一位能体恤我们软弱的大祭司，所以可以坦然无惧地来到施恩的宝座前。本课一段一段地读这一章。"
   en: "Hebrews 4 continues from Israel's failure to enter God's rest in the wilderness through unbelief, and urges readers to “give diligence to enter into that rest.” It then speaks of God's word, living and active and sharper than any two-edged sword, and ends with a high priest who sympathizes with our weaknesses, so that we may draw near with boldness to the throne of grace. This lesson reads the chapter section by section."
 unit: reading-books
-order: 194
+order: 195
 minutes: 7
 status: published
 review: checked

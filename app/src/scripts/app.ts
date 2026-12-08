@@ -4987,12 +4987,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/512-matthew-25', reason: { zh: '接着读 · 读马太福音 25 章：警醒、忠心，做在最小的一个身上', en: "Next · Reading Matthew 25: watchful, faithful, done to the least of these" } },
   ],
   'deeper/474-mark-1': [
-    { id: 'deeper/470-luke-1', reason: { zh: '接着读 · 读路加福音 1 章：马利亚的顺服和两首赞美诗', en: "Next · Reading Luke 1: Mary's yes and two songs of praise" } },
     { id: 'deeper/25-guide-mark', reason: { zh: '背景 · 逐卷导读：马可福音和“对观福音”', en: "Background · Book guide: Mark and the Synoptic Gospels" } },
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '相关一课 · 马可福音（一）：这到底是谁？（1:1–8:26）', en: "Related lesson · Mark (1): Who then is this? (1:1–8:26)" } },
     { id: 'curious/151-a-day-in-capernaum', reason: { zh: '相关一课 · 迦百农的一天：打鱼的人、会堂、彼得的岳母和清早的祷告', en: "Related lesson · A day in Capernaum: fishermen, the synagogue, Peter's mother-in-law, and prayer before dawn" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
     { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '相关一课 · 旷野四十天：耶稣受试探', en: "Related lesson · Forty days in the wilderness: the temptation of Jesus" } },
+    { id: 'deeper/521-mark-10', reason: { zh: '接着读 · 读马可福音 10 章：小孩子、富有的人和人子来服事人', en: "Next · Reading Mark 10: little children, a rich man, and the Son of Man who came to serve" } },
   ],
   'deeper/475-john-16': [
     { id: 'deeper/216-john-17', reason: { zh: '接着读 · 读约翰福音 17 章：耶稣为门徒，也为我们祷告', en: "Next · Reading John 17: Jesus prays for his disciples, and for us" } },
@@ -5295,6 +5295,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/75-joel', reason: { zh: '背景 · 约珥：蝗灾、撕裂心肠和圣灵浇灌', en: "Background · Joel: locusts, torn hearts, and the Spirit poured out" } },
     { id: 'deeper/378-acts-2', reason: { zh: '相关一课 · 读使徒行传 2 章：五旬节、彼得的讲道和最早的教会', en: "Related lesson · Reading Acts 2: Pentecost, Peter's sermon, and the first church" } },
     { id: 'deeper/519-jonah-4', reason: { zh: '相关一课 · 读约拿书 4 章：我岂能不爱惜呢？', en: "Related lesson · Reading Jonah 4: should I not be concerned?" } },
+  ],
+  'deeper/521-mark-10': [
+    { id: 'deeper/470-luke-1', reason: { zh: '接着读 · 读路加福音 1 章：马利亚的顺服和两首赞美诗', en: "Next · Reading Luke 1: Mary's yes and two songs of praise" } },
+    { id: 'curious/56-children-and-the-rich-man', reason: { zh: '相关一课 · 小孩子和有钱的人：谁能进神的国？', en: "Related lesson · The children and the rich man: who can enter God's kingdom?" } },
+    { id: 'curious/120-bartimaeus', reason: { zh: '相关一课 · 瞎子巴底买：大卫的子孙啊，可怜我吧！', en: "Related lesson · Blind Bartimaeus: Son of David, have mercy on me!" } },
+    { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
   ],
 };
 
