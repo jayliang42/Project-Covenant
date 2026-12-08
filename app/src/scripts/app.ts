@@ -4822,10 +4822,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
   ],
   'deeper/453-james-4': [
-    { id: 'deeper/239-1-peter-1', reason: { zh: '接着读 · 读彼得前书 1 章：活泼的盼望，在世寄居', en: "Next · Reading 1 Peter 1: a living hope for those living as foreigners" } },
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
     { id: 'new/119-judging-others', reason: { zh: '相关一课 · 论断人的时候：先去掉自己眼中的梁木', en: "Related lesson · When we judge others: first remove the beam from your own eye" } },
     { id: 'new/19-making-decisions', reason: { zh: '动手做 · 怎样做决定：寻求神的带领', en: "Try it · Making decisions: seeking God's leading" } },
+    { id: 'deeper/456-james-5', reason: { zh: '接着读 · 读雅各书 5 章：忍耐等候主来，出于信心的祈祷', en: "Next · Reading James 5: patient waiting for the Lord, and the prayer of faith" } },
   ],
   'deeper/454-1-peter-2': [
     { id: 'deeper/380-1-peter-5', reason: { zh: '接着读 · 读彼得前书 5 章：牧养群羊，将一切忧虑卸给神', en: "Next · Reading 1 Peter 5: shepherd the flock; cast all your worries on him" } },
@@ -4839,6 +4839,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/49-hospitality', reason: { zh: '动手做 · 接待：打开家门和饭桌', en: "Try it · Hospitality: opening your door and your table" } },
     { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
     { id: 'deeper/443-ezekiel-34', reason: { zh: '相关一课 · 读以西结书 34 章：祸哉，只知牧养自己的牧人；我必亲自寻找我的羊', en: "Related lesson · Reading Ezekiel 34: woe to the shepherds who feed themselves; I myself will seek my sheep" } },
+  ],
+  'deeper/456-james-5': [
+    { id: 'deeper/239-1-peter-1', reason: { zh: '接着读 · 读彼得前书 1 章：活泼的盼望，在世寄居', en: "Next · Reading 1 Peter 1: a living hope for those living as foreigners" } },
+    { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
+    { id: 'seeking/67-why-not-heal-everyone', reason: { zh: '相关问题 · 神既然能医治，为什么没有医好每一个人？', en: "Related question · If God can heal, why doesn't he heal everyone?" } },
+    { id: 'deeper/401-employers-and-workers', reason: { zh: '相关一课 · 雇主和员工：按时给工价，从心里做工', en: "Related lesson · Employers and workers: pay wages on time, work from the heart" } },
   ],
 };
 
