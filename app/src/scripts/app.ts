@@ -4119,9 +4119,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/393-john-4', reason: { zh: '接着读 · 读约翰福音 4 章：井旁的撒马利亚妇人和活水', en: "Next · Reading John 4: the Samaritan woman at the well and living water" } },
   ],
   'deeper/365-revelation-1': [
-    { id: 'deeper/278-revelation-21-22', reason: { zh: '接着读 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Next · Reading Revelation 21–22: behold, God's dwelling is with people" } },
     { id: 'deeper/102-guide-revelation', reason: { zh: '读深一点 · 逐卷导读：启示录', en: "Going deeper · Book guide: Revelation" } },
     { id: 'curious/62-seven-churches', reason: { zh: '相关一课 · 启示录里的七封信：写给七个教会', en: "Related lesson · The seven letters of Revelation: to seven churches" } },
+    { id: 'deeper/502-revelation-7', reason: { zh: '接着读 · 读启示录 7 章：从各国各族来的许多人', en: "Next · Reading Revelation 7: a great multitude from every nation" } },
   ],
   'deeper/366-galatians-2': [
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
@@ -5177,6 +5177,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/138-2-timothy', reason: { zh: '背景 · 提摩太后书：在恩典上刚强，美好的仗已经打过（1–4 章）', en: "Background · 2 Timothy: be strong in grace; the good fight fought (chapters 1–4)" } },
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
     { id: 'new/98-when-you-dont-understand', reason: { zh: '动手做 · 读经遇到看不懂的地方，怎么办？', en: "Try it · What to do when you don't understand a passage" } },
+  ],
+  'deeper/502-revelation-7': [
+    { id: 'deeper/278-revelation-21-22', reason: { zh: '接着读 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Next · Reading Revelation 21–22: behold, God's dwelling is with people" } },
+    { id: 'deeper/10-reading-revelation', reason: { zh: '背景 · 怎样读启示录', en: "Background · How to read Revelation" } },
+    { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
+    { id: 'deeper/175-numbers-in-the-bible', reason: { zh: '读深一点 · 圣经里的数字：七、十二、四十和六百六十六', en: "Going deeper · Numbers in the Bible: seven, twelve, forty, and six hundred sixty-six" } },
   ],
 };
 
