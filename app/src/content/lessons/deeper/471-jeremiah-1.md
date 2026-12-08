@@ -6,7 +6,7 @@ summary:
   zh: "耶利米书 1 章记载耶利米蒙召。神对他说：“我未将你造在腹中，我已晓得你。”耶利米说：“我不知怎样说，因为我是年幼的。”神回答：“你不要惧怕他们，因为我与你同在，要拯救你。”神给他看杏树枝和烧开的锅两个异象，又应许使他成为“坚城、铁柱、铜墙”。本课一段一段地读这一章。"
   en: "Jeremiah 1 tells of Jeremiah's call. God says to him, “Before I formed you in the womb, I knew you.” Jeremiah answers, “Behold, I don’t know how to speak; for I am a child.” God replies, “Don’t be afraid because of them, for I am with you to rescue you.” God shows him two visions, an almond branch and a boiling pot, and promises to make him “a fortified city, an iron pillar, and bronze walls.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 90
+order: 91
 minutes: 6
 status: published
 review: checked

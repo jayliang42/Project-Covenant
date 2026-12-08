@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚书 11 章说，从耶西的本要发出一条嫩枝，“耶和华的灵必住在他身上”。这位君王“以公义审判贫穷人”，他的国里“豺狼必与绵羊羔同居”，“认识耶和华的知识要充满遍地，好像水充满洋海一般”。新约把“耶西的根”应用在耶稣身上。本课一段一段地读这一章。"
   en: "Isaiah 11 says that a shoot will come out of the stock of Jesse, and “Yahweh’s Spirit will rest on him.” This king “will judge the poor with righteousness,” and in his kingdom “The wolf will live with the lamb,” for “the earth will be full of the knowledge of Yahweh, as the waters cover the sea.” The New Testament applies “the root of Jesse” to Jesus. This lesson reads the chapter section by section."
 unit: reading-books
-order: 78
+order: 79
 minutes: 7
 status: published
 review: checked

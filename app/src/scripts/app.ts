@@ -4065,7 +4065,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   ],
   'deeper/355-1-kings-8': [
     { id: 'curious/42-solomon', reason: { zh: '背景 · 所罗门：智慧的王和他偏离的心', en: "Background · Solomon: the wise king and his wandering heart" } },
-    { id: 'deeper/508-1-kings-19', reason: { zh: '接着读 · 读列王纪上 19 章：罗腾树下和何烈山上', en: "Next · Reading 1 Kings 19: under the broom tree and on Mount Horeb" } },
+    { id: 'deeper/535-1-kings-18', reason: { zh: '接着读 · 读列王纪上 18 章：迦密山上的火', en: "Next · Reading 1 Kings 18: fire on Mount Carmel" } },
   ],
   'deeper/356-the-faithfulness-of-god': [
     { id: 'new/96-when-guilt-lingers', reason: { zh: '动手做 · 已经认罪了，心里还是不安的时候', en: "Try it · When guilt lingers after confession" } },
@@ -5371,6 +5371,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/511-ruth-1', reason: { zh: '接着读 · 读路得记 1 章：你的神就是我的神', en: "Next · Reading Ruth 1: your God will be my God" } },
     { id: 'deeper/506-deuteronomy-30', reason: { zh: '相关一课 · 读申命记 30 章：你要拣选生命', en: "Related lesson · Reading Deuteronomy 30: choose life" } },
     { id: 'deeper/92-guide-joshua-judges', reason: { zh: '背景 · 逐卷导读：约书亚记和士师记', en: "Background · Book guide: Joshua and Judges" } },
+  ],
+  'deeper/535-1-kings-18': [
+    { id: 'deeper/508-1-kings-19', reason: { zh: '接着读 · 读列王纪上 19 章：罗腾树下和何烈山上', en: "Next · Reading 1 Kings 19: under the broom tree and on Mount Horeb" } },
+    { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
+    { id: 'deeper/174-the-fire-thread', reason: { zh: '读深一点 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Going deeper · The fire thread: from the burning bush to “tongues like fire”" } },
   ],
 };
 
