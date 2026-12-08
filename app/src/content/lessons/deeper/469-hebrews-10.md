@@ -6,7 +6,7 @@ summary:
   zh: "希伯来书 10 章说，旧约的祭物年年重复，“公牛和山羊的血，断不能除罪”；基督却“献了一次永远的赎罪祭”，就在神的右边坐下了。所以信徒可以“因耶稣的血得以坦然进入至圣所”，走那“又新又活的路”。作者劝读者坚守所承认的指望，彼此相顾，“不可停止聚会”，也不可丢弃勇敢的心。本课一段一段地读这一章。"
   en: "Hebrews 10 says that the old sacrifices were repeated year after year, for “it is impossible that the blood of bulls and goats should take away sins”; but Christ “offered one sacrifice for sins forever” and sat down at God's right hand. So believers have “boldness to enter into the holy place by the blood of Jesus,” by “a new and living way.” The writer urges readers to hold fast their hope, to consider one another, not to give up meeting together, and not to throw away their boldness. This lesson reads the chapter section by section."
 unit: reading-books
-order: 215
+order: 216
 minutes: 8
 status: published
 review: checked

@@ -70,5 +70,5 @@ In this celebration, those with nothing prepared were to receive portions too. �
 
 ## 照着读到的去行 | Doing what they read
 
-第二天，他们读到律法里关于住棚节的吩咐，就去搭棚，住在棚里。“从嫩的儿子约书亚的时候直到这日，以色列人没有这样行。于是众人大大喜乐”（尼 8:17）。以斯拉每天都念律法书，一连七天（尼 8:18）。“圣经里的节期：以色列人一年怎样过”一课介绍了住棚节。<br>
-The next day they read in the law about the Feast of Booths, and they made booths and lived in them. “For since the days of Jeshua the son of Nun to that day the children of Israel had not done so” (Nehemiah 8:17), and they celebrated with great gladness. Ezra read from the book of the law every day for seven days (Nehemiah 8:18). The lesson on the feasts of the Bible introduces the Feast of Booths.
+第二天，他们读到律法里关于住棚节的吩咐，就去搭棚，住在棚里。“从嫩的儿子约书亚的时候直到这日，以色列人没有这样行。于是众人大大喜乐”（尼 8:17）。以斯拉每天都念律法书，一连七天（尼 8:18）。“圣经里的节期：以色列人一年怎样过”一课介绍了住棚节，“读以斯帖记 4 章：焉知你不是为现今的机会”一课接着读旧约。<br>
+The next day they read in the law about the Feast of Booths, and they made booths and lived in them. “For since the days of Jeshua the son of Nun to that day the children of Israel had not done so” (Nehemiah 8:17), and they celebrated with great gladness. Ezra read from the book of the law every day for seven days (Nehemiah 8:18). The lesson on the feasts of the Bible introduces the Feast of Booths, and the lesson on Esther 4 reads on in the Old Testament.

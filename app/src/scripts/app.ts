@@ -3597,7 +3597,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
     { id: 'deeper/04-leading-a-study', reason: { zh: '动手做 · 怎样带一次尊重经文、也尊重人的查经', en: "Try it · How to lead a Bible study that respects both the text and the people" } },
     { id: 'new/83-joy', reason: { zh: '相关一课 · 喜乐：在难处中也能喜乐吗？', en: "Related lesson · Joy: can we rejoice even in hard times?" } },
-    { id: 'deeper/485-hosea-6', reason: { zh: '接着读 · 读何西阿书 6 章：我们务要认识耶和华', en: "Next · Reading Hosea 6: let us press on to know the Lord" } },
+    { id: 'deeper/540-esther-4', reason: { zh: '接着读 · 读以斯帖记 4 章：焉知你不是为现今的机会', en: "Next · Reading Esther 4: for such a time as this" } },
   ],
   'deeper/308-water-in-a-dry-land': [
     { id: 'deeper/192-houses-in-the-bible', reason: { zh: '接着读 · 圣经里的房子：房顶、楼房和院子', en: "Next · Houses in the Bible: roofs, upper rooms, and courtyards" } },
@@ -5400,6 +5400,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/58-paul-to-rome', reason: { zh: '相关一课 · 保罗到罗马：风暴、船难和一个敞开的结尾', en: "Related lesson · Paul to Rome: storm, shipwreck, and an open ending" } },
     { id: 'deeper/194-travel-in-the-bible', reason: { zh: '背景 · 圣经时代怎样出门：结伴步行、驴、车和船', en: "Background · Travel in biblical times: walking together, donkeys, chariots, and ships" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+  ],
+  'deeper/540-esther-4': [
+    { id: 'deeper/485-hosea-6', reason: { zh: '接着读 · 读何西阿书 6 章：我们务要认识耶和华', en: "Next · Reading Hosea 6: let us press on to know the Lord" } },
+    { id: 'curious/33-esther', reason: { zh: '背景 · 以斯帖：没有提到神名字的书', en: "Background · Esther: the book that never names God" } },
+    { id: 'new/27-fasting', reason: { zh: '动手做 · 禁食：为什么，怎样做', en: "Try it · Fasting: why and how" } },
+    { id: 'deeper/86-guide-ruth-esther', reason: { zh: '读深一点 · 逐卷导读：路得记和以斯帖记', en: "Going deeper · Book guide: Ruth and Esther" } },
   ],
 };
 
