@@ -6,7 +6,7 @@ summary:
   zh: "大卫住进香柏木的宫殿，想为神的约柜建一座殿。神却借先知拿单对他说：你岂可建造殿宇给我居住呢？我要为你建立家室。神应许大卫：他的后裔要坐在他的位上，“我要作他的父，他要作我的子”，他的国位“必坚定，直到永远”。大卫进去坐在耶和华面前，说：“主耶和华啊，我是谁？”本课一段一段地读这一章，也看新约怎样把这个应许和耶稣连在一起。"
   en: "David, now living in a palace of cedar, wanted to build a house for God's ark. But through the prophet Nathan God told him: should you build me a house to live in? I will build you a house. God promised David that his offspring would sit on his throne, “I will be his father, and he will be my son,” and that his throne would “be established forever.” David went in, sat before Yahweh, and said, “Who am I, Lord Yahweh?” This lesson reads the chapter section by section and looks at how the New Testament connects this promise with Jesus."
 unit: reading-books
-order: 15
+order: 16
 minutes: 8
 status: published
 review: checked

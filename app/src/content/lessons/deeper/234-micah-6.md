@@ -6,7 +6,7 @@ summary:
   zh: "弥迦书 6 章像一场法庭上的辩论：神请山岭作见证，问他的百姓：“我向你做了什么呢？”百姓问，要献上什么才能讨神喜悦，千千的公羊，还是自己的长子？先知回答：“他向你所要的是什么呢？只要你行公义，好怜悯，存谦卑的心，与你的神同行。”本课一段一段地读这一章，也看耶稣怎样提到“律法上更重的事”。"
   en: "Micah 6 reads like a courtroom argument: God calls the mountains as witnesses and asks his people, “My people, what have I done to you?” The people ask what offering would please God: thousands of rams, or even their firstborn? The prophet answers, “What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?” This lesson reads the chapter section by section, and looks at how Jesus spoke of “the weightier matters of the law.”"
 unit: reading-books
-order: 91
+order: 92
 minutes: 6
 status: published
 review: checked

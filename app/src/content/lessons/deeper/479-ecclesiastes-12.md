@@ -6,7 +6,7 @@ summary:
   zh: "传道书最后一章说：“你趁着年幼……当记念造你的主。”接着用一连串图画描写人渐渐衰老，直到“尘土仍归于地，灵仍归于赐灵的神”。传道者再说一次“虚空的虚空”，然后作出总结：“敬畏神，谨守他的诫命，这是人所当尽的本分。”本课一段一段地读这一章。"
   en: "The last chapter of Ecclesiastes says, “Remember also your Creator in the days of your youth.” It then pictures the slow decline of old age, until “the dust returns to the earth as it was, and the spirit returns to God who gave it.” The Preacher says once more, “Vanity of vanities,” and then concludes, “Fear God and keep his commandments; for this is the whole duty of man.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 60
+order: 61
 minutes: 6
 status: published
 review: checked
