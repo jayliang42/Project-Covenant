@@ -2924,10 +2924,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/235-habakkuk-3', reason: { zh: '接着读 · 读哈巴谷书 3 章：虽然无花果树不发旺', en: "Next · Reading Habakkuk 3: though the fig tree does not flourish" } },
   ],
   'deeper/235-habakkuk-3': [
-    { id: 'deeper/38-reading-the-gospels', reason: { zh: '接着读 · 怎样读四福音', en: "Next · How to read the four Gospels" } },
     { id: 'curious/61-habakkuk', reason: { zh: '背景 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Background · Habakkuk: a prophet who complained to God and ended up singing" } },
     { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
     { id: 'new/83-joy', reason: { zh: '相关一课 · 喜乐：在难处中也能喜乐吗？', en: "Related lesson · Joy: can we rejoice even in hard times?" } },
+    { id: 'deeper/448-malachi-3', reason: { zh: '接着读 · 读玛拉基书 3 章：炼金之人的火和我是不改变的', en: "Next · Reading Malachi 3: the refiner's fire and “I, Yahweh, don’t change”" } },
   ],
   'deeper/236-lamentations-3': [
     { id: 'deeper/96-guide-lamentations', reason: { zh: '背景 · 逐卷导读：耶利米哀歌', en: "Background · Book guide: Lamentations" } },
@@ -4789,6 +4789,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/46-jeremiah', reason: { zh: '背景 · 耶利米：流泪的先知和新约的应许', en: "Background · Jeremiah: the weeping prophet and the promise of a new covenant" } },
     { id: 'deeper/260-psalm-1', reason: { zh: '相关一课 · 读诗篇 1 篇：两条道路，一棵栽在溪水旁的树', en: "Related lesson · Reading Psalm 1: two ways, and a tree planted by streams of water" } },
     { id: 'deeper/287-the-heart-thread', reason: { zh: '读深一点 · 心的主线：从“石心”到“写在心上”', en: "Going deeper · The heart thread: from “the stony heart” to “written in their heart”" } },
+  ],
+  'deeper/448-malachi-3': [
+    { id: 'deeper/38-reading-the-gospels', reason: { zh: '接着读 · 怎样读四福音', en: "Next · How to read the four Gospels" } },
+    { id: 'curious/81-haggai-zechariah-malachi', reason: { zh: '背景 · 哈该、撒迦利亚和玛拉基：归回以后的三位先知', en: "Background · Haggai, Zechariah, and Malachi: three prophets after the return" } },
+    { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关问题 · 成功神学：信心会带来健康和财富吗？', en: "Related question · The prosperity gospel: does faith bring health and wealth?" } },
+    { id: 'deeper/356-the-faithfulness-of-god', reason: { zh: '读深一点 · 神的信实：他应许的，一句也没有落空', en: "Going deeper · The faithfulness of God: not one of his promises has failed" } },
   ],
 };
 
