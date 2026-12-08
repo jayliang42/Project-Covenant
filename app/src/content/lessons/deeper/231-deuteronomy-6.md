@@ -6,7 +6,7 @@ summary:
   zh: "“以色列啊，你要听！耶和华─我们神是独一的主。你要尽心、尽性、尽力爱耶和华─你的神。”这几句话，犹太人称为“示玛”，至今早晚诵读。耶稣说，这是诫命中第一要紧的。申命记 6 章还说，要把神的话记在心上，在家里、在路上和儿女谈论；进了美地吃饱以后，要谨慎，不可忘记神。本课一段一段地读这一章。"
   en: "“Hear, Israel: Yahweh is our God. Yahweh is one. You shall love Yahweh your God with all your heart, with all your soul, and with all your might.” Jews call these words the Shema and still recite them morning and evening. Jesus called this the greatest commandment. Deuteronomy 6 also says to keep God's words on the heart and talk of them with our children at home and on the road, and to beware of forgetting God once we are full in a good land. This lesson reads the chapter section by section."
 unit: reading-books
-order: 13
+order: 14
 minutes: 6
 status: published
 review: checked

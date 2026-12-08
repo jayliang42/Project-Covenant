@@ -4539,7 +4539,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/413-exodus-14-15': [
     { id: 'curious/163-the-plagues-and-passover', reason: { zh: '背景 · 十样灾和逾越节：“容我的百姓去”', en: "Background · The ten plagues and the Passover: “Let my people go”" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
-    { id: 'deeper/441-leviticus-16', reason: { zh: '接着读 · 读利未记 16 章：赎罪日和两只山羊', en: "Next · Reading Leviticus 16: the Day of Atonement and the two goats" } },
+    { id: 'deeper/515-exodus-20', reason: { zh: '接着读 · 读出埃及记 20 章：西奈山上的十诫', en: "Next · Reading Exodus 20: the Ten Commandments at Sinai" } },
   ],
   'deeper/414-leading-a-gathering': [
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '接着读 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Next · Welcoming newcomers: helping first-time visitors feel at home" } },
@@ -5260,6 +5260,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/149-songs-of-ascents', reason: { zh: '背景 · 上行之诗：诗篇 120–134 篇', en: "Background · The Songs of Ascents: Psalms 120–134" } },
     { id: 'deeper/285-psalm-91', reason: { zh: '相关一课 · 读诗篇 91 篇：住在至高者隐密处的', en: "Related lesson · Reading Psalm 91: he who dwells in the secret place of the Most High" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+  ],
+  'deeper/515-exodus-20': [
+    { id: 'deeper/441-leviticus-16', reason: { zh: '接着读 · 读利未记 16 章：赎罪日和两只山羊', en: "Next · Reading Leviticus 16: the Day of Atonement and the two goats" } },
+    { id: 'new/37-the-ten-commandments', reason: { zh: '背景 · 十诫：神给蒙救之民的十句话', en: "Background · The Ten Commandments: ten words for a rescued people" } },
+    { id: 'deeper/321-christians-and-the-law', reason: { zh: '相关问题 · 基督徒和旧约的律法：成全、不在律法以下，也要善用律法', en: "Related question · Christians and the Old Testament law: fulfilled, not under it, and using it rightly" } },
+    { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
   ],
 };
 

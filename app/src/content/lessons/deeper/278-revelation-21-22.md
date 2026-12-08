@@ -6,7 +6,7 @@ summary:
   zh: "圣经的最后两章，约翰看见新天新地和从天而降的新耶路撒冷，听见宝座上的声音说：“看哪，神的帐幕在人间。”神要擦去一切的眼泪，不再有死亡。城里有生命水的河、生命树，神的仆人要见他的面。这卷书以邀请和祷告结束：“来！”“主耶稣啊，我愿你来！”本课一段一段地读这两章，看它们怎样把整本圣经的线收在一起。"
   en: "In the Bible's last two chapters, John sees a new heaven and a new earth and the New Jerusalem coming down from heaven, and hears a voice from the throne: “Behold, God’s dwelling is with people.” God will wipe away every tear; death will be no more. In the city are the river of the water of life and the tree of life, and God's servants will see his face. The book ends with an invitation and a prayer: “Come!” and “Come, Lord Jesus.” This lesson reads the two chapters section by section and sees how they gather up the threads of the whole Bible."
 unit: reading-books
-order: 215
+order: 216
 minutes: 7
 status: published
 review: checked

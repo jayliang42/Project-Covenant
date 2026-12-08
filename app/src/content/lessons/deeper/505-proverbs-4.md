@@ -6,7 +6,7 @@ summary:
   zh: "箴言 4 章是一位父亲对儿子的教导，他转述自己父亲当年教他的话：“要得智慧，要得聪明。”他说：“义人的路好像黎明的光，越照越明，直到日午。”最后劝勉：“你要保守你心，胜过保守一切，因为一生的果效是由心发出。”眼目要向前正看，脚要离开邪恶。本课一段一段地读这一章。"
   en: "Proverbs 4 is a father's instruction to his sons, passing on what his own father once taught him: “Get wisdom. Get understanding.” He says, “But the path of the righteous is like the dawning light that shines more and more until the perfect day.” Finally he urges, “Keep your heart with all diligence, for out of it is the wellspring of life,” to look straight ahead, and to turn the feet from evil. This lesson reads the chapter section by section."
 unit: reading-books
-order: 64
+order: 65
 minutes: 6
 status: published
 review: checked

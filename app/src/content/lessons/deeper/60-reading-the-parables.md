@@ -6,7 +6,7 @@ summary:
   zh: "耶稣常用比喻讲道。教会历史上，比喻曾被读成层层寓意，后来又有学者说每个比喻只有一个要点。本课介绍这段读法的历史，以及几个实用的问题：耶稣对谁讲的？听的人会怎样反应？故事的转折在哪里？"
   en: "Jesus often taught in parables. In church history, parables were once read as layered allegories; later some scholars said each parable makes only one point. This lesson introduces that history and some practical questions: To whom was Jesus speaking? How would the hearers react? Where is the twist in the story?"
 unit: reading-books
-order: 136
+order: 137
 minutes: 8
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚书 41 章是神对被掳之民说的话。神在列国面前宣告自己是首先的，也是末后的，又对以色列说：“你不要害怕，因为我与你同在；不要惊惶，因为我是你的神。我必坚固你，我必帮助你；我必用我公义的右手扶持你。”神应许要在沙漠中开江河，并质问偶像能不能预言将来。本课一段一段地读这一章。"
   en: "Isaiah 41 is God's word to his exiled people. Before the nations God declares that he is the first and the last, and he says to Israel, “Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.” God promises to open rivers in the desert, and challenges the idols to foretell the future. This lesson reads the chapter section by section."
 unit: reading-books
-order: 73
+order: 74
 minutes: 6
 status: published
 review: checked
