@@ -6,7 +6,7 @@ summary:
   zh: "马太福音 6 章是登山宝训的中段。耶稣先讲施舍、祷告和禁食，三次说“你父在暗中察看，必然报答你”；然后讲财宝要积攒在天上，一个人不能事奉两个主；最后讲不要忧虑，要先求神的国和神的义。本课一段一段地读这一章，看这几段怎样连在一起：都关乎我们为谁而活。"
   en: "Matthew 6 is the middle of the Sermon on the Mount. Jesus first speaks of giving, prayer, and fasting, saying three times, “your Father who sees in secret will reward you”; then he speaks of storing treasure in heaven and of being unable to serve two masters; finally he speaks of not worrying, and of seeking first God's kingdom and righteousness. This lesson reads the chapter section by section and sees how the parts hold together: they all concern whom we live for."
 unit: reading-books
-order: 95
+order: 96
 minutes: 7
 status: published
 review: checked

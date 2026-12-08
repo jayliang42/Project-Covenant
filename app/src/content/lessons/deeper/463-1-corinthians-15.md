@@ -6,7 +6,7 @@ summary:
   zh: "哥林多前书 15 章是新约里专门讲复活的一章。保罗先重述他所领受的福音：“基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了”，并列出复活的见证人。他说：“基督若没有复活，你们的信便是徒然”；可是“基督已经从死里复活，成为睡了之人初熟的果子”。他又用种子的比喻讲复活的身体，最后宣告：“死啊！你得胜的权势在哪里？”本课一段一段地读这一章。"
   en: "1 Corinthians 15 is the New Testament chapter devoted to the resurrection. Paul first restates the gospel he received: “that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures,” and lists the witnesses of the resurrection. He says, “If Christ has not been raised, your faith is vain”; yet “now Christ has been raised from the dead. He became the first fruits of those who are asleep.” He then speaks of the resurrection body through the picture of a seed, and ends, “Death, where is your sting?” This lesson reads the chapter section by section."
 unit: reading-books
-order: 135
+order: 136
 minutes: 8
 status: published
 review: checked

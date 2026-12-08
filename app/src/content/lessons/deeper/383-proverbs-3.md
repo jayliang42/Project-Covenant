@@ -6,7 +6,7 @@ summary:
   zh: "箴言 3 章是一位父亲对儿子的劝勉：不可使慈爱、诚实离开你；“你要专心仰赖耶和华，不可倚靠自己的聪明”；要以财物尊荣耶和华；不可轻看耶和华的管教；得智慧胜过得银子，她“与持守她的作生命树”；有行善的力量，不可推辞。本课一段一段地读这一章，也说明怎样读箴言里的应许。"
   en: "Proverbs 3 is a father's counsel to his son: do not let kindness and truth leave you; “Trust in Yahweh with all your heart, and don’t lean on your own understanding”; honor Yahweh with your wealth; do not despise Yahweh's discipline; wisdom is worth more than silver, and “She is a tree of life to those who lay hold of her”; do not withhold good when it is in your power to do it. This lesson reads the chapter section by section and explains how to read the promises in Proverbs."
 unit: reading-books
-order: 55
+order: 56
 minutes: 7
 status: published
 review: checked

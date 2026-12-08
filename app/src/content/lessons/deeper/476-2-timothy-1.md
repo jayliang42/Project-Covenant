@@ -6,7 +6,7 @@ summary:
   zh: "提摩太后书是保罗在监狱里写给“亲爱的儿子提摩太”的信。他想起提摩太的眼泪，也想起他外祖母罗以和母亲友妮基的信心。他提醒提摩太把神的恩赐“再如火挑旺起来”，因为“神赐给我们，不是胆怯的心，乃是刚强、仁爱、谨守的心”。保罗说：“我知道我所信的是谁。”本课一段一段地读这一章。"
   en: "2 Timothy is a letter Paul wrote from prison to “Timothy, my beloved child.” He remembers Timothy's tears and the faith of his grandmother Lois and his mother Eunice. He urges Timothy to “stir up the gift of God,” for “God didn’t give us a spirit of fear, but of power, love, and self-control.” Paul says, “I know him whom I have believed.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 159
+order: 160
 minutes: 7
 status: published
 review: checked

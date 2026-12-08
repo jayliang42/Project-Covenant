@@ -2745,7 +2745,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/201-the-dust-thread', reason: { zh: '读深一点 · 尘土的主线：从“你本是尘土”到“属天的形状”', en: "Going deeper · The dust thread: from “you are dust” to “the image of the heavenly”" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
     { id: 'curious/143-the-golden-calf', reason: { zh: '背景 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Background · The golden calf and Moses' prayer: a merciful and gracious God" } },
-    { id: 'deeper/417-psalm-104', reason: { zh: '接着读 · 读诗篇 104 篇：耶和华啊，你所造的何其多', en: "Next · Reading Psalm 104: Yahweh, how many are your works" } },
+    { id: 'deeper/488-psalm-116', reason: { zh: '接着读 · 读诗篇 116 篇：我爱耶和华，因为他听了我的声音', en: "Next · Reading Psalm 116: I love the Lord, because he listens to my voice" } },
   ],
   'deeper/209-psalm-90': [
     { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
@@ -5084,6 +5084,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'new/127-when-things-go-well', reason: { zh: '相关一课 · 日子顺利的时候：吃得饱足，不要忘记神', en: "Related lesson · When life goes well: full, and still remembering God" } },
+  ],
+  'deeper/488-psalm-116': [
+    { id: 'deeper/417-psalm-104', reason: { zh: '接着读 · 读诗篇 104 篇：耶和华啊，你所造的何其多', en: "Next · Reading Psalm 104: Yahweh, how many are your works" } },
+    { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'deeper/222-2-corinthians-4', reason: { zh: '相关一课 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Related lesson · Reading 2 Corinthians 4: treasure in clay vessels" } },
   ],
 };
 
