@@ -4351,9 +4351,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/471-jeremiah-1', reason: { zh: '接着读 · 读耶利米书 1 章：我未将你造在腹中，我已晓得你', en: "Next · Reading Jeremiah 1: before I formed you in the womb, I knew you" } },
   ],
   'deeper/390-john-6': [
-    { id: 'deeper/388-john-10', reason: { zh: '接着读 · 读约翰福音 10 章：我是好牧人，我的羊听我的声音', en: "Next · Reading John 10: I am the good shepherd; my sheep hear my voice" } },
     { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '相关一课 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Related lesson · Five loaves and two fish: what are these among so many?" } },
     { id: 'deeper/118-the-bread-thread', reason: { zh: '读深一点 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Going deeper · The bread thread: from manna in the wilderness to “the bread of life”" } },
+    { id: 'deeper/531-john-9', reason: { zh: '接着读 · 读约翰福音 9 章：从前我是眼瞎的，如今能看见了', en: "Next · Reading John 9: I was blind, now I see" } },
   ],
   'deeper/391-calvin-mateer': [
     { id: 'deeper/185-mary-stone-and-ida-kahn', reason: { zh: '接着读 · 石美玉和康成：九江的两位女医生', en: "Next · Mary Stone and Ida Kahn: two women doctors from Jiujiang" } },
@@ -5349,6 +5349,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/433-genesis-50', reason: { zh: '接着读 · 读创世记 50 章：你们的意思是要害我，但神的意思原是好的', en: "Next · Reading Genesis 50: you meant evil against me, but God meant it for good" } },
     { id: 'curious/39-jacob', reason: { zh: '背景 · 雅各：抓住脚跟的人，后来叫以色列', en: "Background · Jacob: the heel-grabber who became Israel" } },
     { id: 'new/16-forgiving-others', reason: { zh: '动手做 · 饶恕得罪我的人', en: "Try it · Forgiving those who wrong me" } },
+  ],
+  'deeper/531-john-9': [
+    { id: 'deeper/388-john-10', reason: { zh: '接着读 · 读约翰福音 10 章：我是好牧人，我的羊听我的声音', en: "Next · Reading John 10: I am the good shepherd; my sheep hear my voice" } },
+    { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
+    { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
   ],
 };
 
