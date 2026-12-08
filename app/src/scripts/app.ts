@@ -1721,6 +1721,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/48-hurt-in-church', reason: { zh: '相关一课 · 在教会里受了伤怎么办？', en: "Related lesson · What if you have been hurt in church?" } },
     { id: 'new/61-dating', reason: { zh: '接着读 · 恋爱和找对象：信徒可以怎样想', en: "Next · Dating and looking for a partner: how believers can think about it" } },
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
+    { id: 'new/149-regret', reason: { zh: '相关一课 · 后悔的时候：过去的事，神还能用吗？', en: "Related lesson · When you live with regret: can God still use what is past?" } },
   ],
   'new/60-love': [
     { id: 'new/30-worry-and-anxiety', reason: { zh: '接着读 · 忧虑的时候', en: "Next · When you are anxious" } },
@@ -3020,6 +3021,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
     { id: 'new/15-assurance', reason: { zh: '相关一课 · 我怎么知道自己得救了？', en: "Related lesson · How can I know that I am saved?" } },
     { id: 'deeper/250-psalm-51', reason: { zh: '读深一点 · 读诗篇 51 篇：神啊，求你为我造清洁的心', en: "Going deeper · Reading Psalm 51: create in me a clean heart, O God" } },
+    { id: 'new/149-regret', reason: { zh: '相关一课 · 后悔的时候：过去的事，神还能用吗？', en: "Related lesson · When you live with regret: can God still use what is past?" } },
   ],
   'deeper/252-perpetua-and-felicity': [
     { id: 'deeper/145-athanasius', reason: { zh: '接着读 · 亚他那修：五次被流放的主教', en: "Next · Athanasius: the bishop exiled five times" } },
@@ -4891,6 +4893,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '相关问题 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Related question · What is the “unforgivable sin”? Could I have committed it?" } },
     { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
     { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
+  ],
+  'new/149-regret': [
+    { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
+    { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
+    { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
+    { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
+    { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
   ],
 };
 
