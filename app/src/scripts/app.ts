@@ -5121,7 +5121,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
     { id: 'new/90-out-of-work', reason: { zh: '相关一课 · 失业或找工作的时候', en: "Related lesson · When you are out of work or looking for a job" } },
     { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '读深一点 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Going deeper · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
-    { id: 'deeper/499-1-timothy-4', reason: { zh: '接着读 · 读提摩太前书 4 章：不可叫人小看你年轻', en: "Next · Reading 1 Timothy 4: let no one despise your youth" } },
+    { id: 'deeper/500-1-timothy-1', reason: { zh: '接着读 · 读提摩太前书 1 章：基督耶稣降世，为要拯救罪人', en: "Next · Reading 1 Timothy 1: Christ Jesus came into the world to save sinners" } },
   ],
   'deeper/494-ephesians-5': [
     { id: 'deeper/238-ephesians-6', reason: { zh: '接着读 · 读以弗所书 6 章：穿戴神所赐的全副军装', en: "Next · Reading Ephesians 6: put on the whole armor of God" } },
@@ -5165,6 +5165,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/121-caring-for-the-body', reason: { zh: '相关一课 · 身体是圣灵的殿：照顾身体，也不被外貌捆绑', en: "Related lesson · The body is a temple of the Holy Spirit: caring for the body without being ruled by appearance" } },
     { id: 'new/110-thanks-at-meals', reason: { zh: '动手做 · 吃饭以前的感谢：一天三次想起神的供应', en: "Try it · Giving thanks before meals: remembering God's provision three times a day" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
+  ],
+  'deeper/500-1-timothy-1': [
+    { id: 'deeper/499-1-timothy-4', reason: { zh: '接着读 · 读提摩太前书 4 章：不可叫人小看你年轻', en: "Next · Reading 1 Timothy 4: let no one despise your youth" } },
+    { id: 'curious/24-paul', reason: { zh: '相关一课 · 保罗：从逼迫教会的人到使徒', en: "Related lesson · Paul: from persecutor of the church to apostle" } },
+    { id: 'seeking/57-too-bad-to-be-forgiven', reason: { zh: '相关问题 · 我做过很坏的事，神还会接纳我吗？', en: "Related question · I have done terrible things. Will God still accept me?" } },
+    { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
   ],
 };
 

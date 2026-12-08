@@ -6,7 +6,7 @@ summary:
   zh: "希伯来书一开头说，神从前借着众先知多次多方地说话，如今借着他儿子向我们说话。这位儿子是神荣耀所发的光辉，托住万有，洗净了人的罪；他比天使更尊贵。第 2 章接着说，这位儿子成了血肉之体，“为人人尝了死味”，要释放一生因怕死而为奴仆的人，成为慈悲忠信的大祭司。本课一段一段地读这两章。"
   en: "Hebrews opens by saying that God spoke long ago through the prophets at many times and in various ways, and now has spoken to us by his Son. This Son is the radiance of God's glory, upholds all things, and has made purification for sins; he is far greater than the angels. Chapter 2 goes on to say that this Son shared in flesh and blood, tasted death for everyone, frees those held in slavery by the fear of death, and became a merciful and faithful high priest. This lesson reads these two chapters section by section."
 unit: reading-books
-order: 173
+order: 174
 minutes: 8
 status: published
 review: checked
