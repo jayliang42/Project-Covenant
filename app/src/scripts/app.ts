@@ -3723,7 +3723,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/320-matthew-28': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '相关一课 · 第三天的早晨：耶稣复活了', en: "Related lesson · The morning of the third day: Jesus is risen" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
-    { id: 'deeper/387-luke-2', reason: { zh: '接着读 · 读路加福音 2 章：马槽、牧羊人、西面和殿里的少年耶稣', en: "Next · Reading Luke 2: the manger, the shepherds, Simeon, and the boy Jesus in the temple" } },
+    { id: 'deeper/470-luke-1', reason: { zh: '接着读 · 读路加福音 1 章：马利亚的顺服和两首赞美诗', en: "Next · Reading Luke 1: Mary's yes and two songs of praise" } },
   ],
   'deeper/321-christians-and-the-law': [
     { id: 'deeper/137-adoption', reason: { zh: '接着读 · 得儿子的名分：成为神的儿女', en: "Next · Adoption: becoming children of God" } },
@@ -4951,6 +4951,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/28-why-gather-every-week', reason: { zh: '动手做 · 为什么每周聚会：主日崇拜里有什么', en: "Try it · Why gather every week: what happens in Sunday worship" } },
     { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '相关问题 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Related question · What is the “unforgivable sin”? Could I have committed it?" } },
     { id: 'deeper/232-jeremiah-31', reason: { zh: '相关一课 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Related lesson · Reading Jeremiah 31: an everlasting love and a new covenant" } },
+  ],
+  'deeper/470-luke-1': [
+    { id: 'deeper/387-luke-2', reason: { zh: '接着读 · 读路加福音 2 章：马槽、牧羊人、西面和殿里的少年耶稣', en: "Next · Reading Luke 2: the manger, the shepherds, Simeon, and the boy Jesus in the temple" } },
+    { id: 'deeper/69-guide-luke', reason: { zh: '背景 · 逐卷导读：路加福音', en: "Background · Book guide: Luke" } },
+    { id: 'curious/99-zechariah-and-elizabeth', reason: { zh: '相关一课 · 撒迦利亚和伊利莎白：年老的祭司夫妇', en: "Related lesson · Zechariah and Elizabeth: an elderly priest and his wife" } },
+    { id: 'seeking/42-the-virgin-birth', reason: { zh: '相关问题 · 童女怀孕：圣经怎样说，学者怎样争论？', en: "Related question · The virgin birth: what Scripture says and what scholars debate" } },
+    { id: 'curious/129-hannah', reason: { zh: '相关一课 · 哈拿：在耶和华面前倾心吐意', en: "Related lesson · Hannah: pouring out her soul before Yahweh" } },
+    { id: 'curious/16-the-birth-of-jesus', reason: { zh: '相关一课 · 耶稣的降生：圣诞节在纪念什么？', en: "Related lesson · The birth of Jesus: what does Christmas remember?" } },
   ],
 };
 

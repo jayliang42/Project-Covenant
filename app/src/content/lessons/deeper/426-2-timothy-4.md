@@ -6,7 +6,7 @@ summary:
   zh: "提摩太后书 4 章大概是保罗留下的最后几段话。他嘱咐提摩太“务要传道”，说自己“离世的时候到了”，又说：“那美好的仗我已经打过了，当跑的路我已经跑尽了，所信的道我已经守住了。”他请提摩太在冬天以前来，带上外衣和皮卷，也把马可带来。他说许多人离弃了他，“惟有主站在我旁边”。本课一段一段地读这一章。"
   en: "2 Timothy 4 may contain some of the last words Paul wrote. He charges Timothy to “preach the word,” says that “the time of my departure has come,” and writes, “I have fought the good fight. I have finished the course. I have kept the faith.” He asks Timothy to come before winter, to bring his cloak and the parchments, and to bring Mark. He says many deserted him, “But the Lord stood by me.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 143
+order: 144
 minutes: 7
 status: published
 review: checked
