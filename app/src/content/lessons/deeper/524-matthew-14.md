@@ -6,7 +6,7 @@ summary:
   zh: "马太福音 14 章，施洗约翰被希律杀害，耶稣听见后退到野地里，众人跟随他，他“就怜悯他们”。耶稣用五个饼两条鱼使五千男人吃饱。夜里门徒在海中被浪摇撼，耶稣在海面上走过来，说：“你们放心，是我，不要怕！”彼得走向耶稣，因见风甚大就害怕下沉，喊着：“主啊，救我！”本课一段一段地读这一章。"
   en: "In Matthew 14 John the Baptist is killed by Herod; Jesus withdraws to a deserted place, the crowds follow, and he has compassion on them. With five loaves and two fish he feeds about five thousand men. At night, while the disciples are battered by the waves, Jesus comes walking on the sea and says, “Cheer up! It is I! Don’t be afraid.” Peter walks toward Jesus, sees the wind, begins to sink, and cries, “Lord, save me!” This lesson reads the chapter section by section."
 unit: reading-books
-order: 130
+order: 131
 minutes: 7
 status: published
 review: checked

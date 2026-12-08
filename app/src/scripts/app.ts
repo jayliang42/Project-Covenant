@@ -5285,10 +5285,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
   ],
   'deeper/519-jonah-4': [
-    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
     { id: 'curious/28-jonah', reason: { zh: '背景 · 约拿：一个不愿意去的先知', en: "Background · Jonah: the prophet who did not want to go" } },
     { id: 'deeper/381-the-mercy-of-god', reason: { zh: '读深一点 · 神的怜悯：有怜悯有恩典，不轻易发怒', en: "Going deeper · The mercy of God: merciful and gracious, slow to anger" } },
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
+    { id: 'deeper/549-micah-5', reason: { zh: '接着读 · 读弥迦书 5 章：伯利恒的以法他啊，你在犹大诸城中为小', en: "Next · Reading Micah 5: Bethlehem Ephrathah, small among the clans of Judah" } },
   ],
   'deeper/520-joel-2': [
     { id: 'deeper/444-amos-5', reason: { zh: '接着读 · 读阿摩司书 5 章：惟愿公平如大水滚滚', en: "Next · Reading Amos 5: let justice roll on like rivers" } },
@@ -5448,6 +5448,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/548-jeremiah-32': [
     { id: 'deeper/236-lamentations-3', reason: { zh: '接着读 · 读耶利米哀歌 3 章：每早晨，这都是新的', en: "Next · Reading Lamentations 3: new every morning" } },
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '背景 · 逐卷导读：耶利米书', en: "Background · Book guide: Jeremiah" } },
+  ],
+  'deeper/549-micah-5': [
+    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
+    { id: 'deeper/387-luke-2', reason: { zh: '相关一课 · 读路加福音 2 章：马槽、牧羊人、西面和殿里的少年耶稣', en: "Related lesson · Reading Luke 2: the manger, the shepherds, Simeon, and the boy Jesus in the temple" } },
   ],
 };
 
