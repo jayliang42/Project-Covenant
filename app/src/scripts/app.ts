@@ -3749,10 +3749,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '相关一课 · 在家里一起读经祷告', en: "Related lesson · Reading the Bible and praying together at home" } },
   ],
   'deeper/323-1-corinthians-12': [
-    { id: 'deeper/222-2-corinthians-4', reason: { zh: '接着读 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Next · Reading 2 Corinthians 4: treasure in clay vessels" } },
     { id: 'new/60-love', reason: { zh: '读深一点 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Going deeper · Love is patient: reading 1 Corinthians 13" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '相关一课 · 属灵恩赐今天还有吗？方言、预言和医病', en: "Related lesson · Are the spiritual gifts still given today? Tongues, prophecy, and healing" } },
+    { id: 'deeper/450-2-corinthians-1', reason: { zh: '接着读 · 读哥林多后书 1 章：赐各样安慰的神', en: "Next · Reading 2 Corinthians 1: the God of all comfort" } },
   ],
   'deeper/324-the-seven-virtues': [
     { id: 'deeper/171-descended-to-the-dead', reason: { zh: '接着读 · “降在阴间”：使徒信经里一句有争议的话', en: "Next · “He descended to the dead”: a disputed line in the Apostles' Creed" } },
@@ -4802,6 +4802,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
     { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
     { id: 'deeper/372-psalm-2', reason: { zh: '读深一点 · 读诗篇 2 篇：外邦为什么争闹？你是我的儿子', en: "Going deeper · Reading Psalm 2: why do the nations rage? You are my Son" } },
+  ],
+  'deeper/450-2-corinthians-1': [
+    { id: 'deeper/222-2-corinthians-4', reason: { zh: '接着读 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Next · Reading 2 Corinthians 4: treasure in clay vessels" } },
+    { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
+    { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
+    { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
   ],
 };
 
