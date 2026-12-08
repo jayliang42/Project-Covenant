@@ -6,7 +6,7 @@ summary:
   zh: "以西结书 47 章是一个异象：水从圣殿的门槛下流出来，起初只到踝子骨，越流越深，最后成了不能蹚过的河。这河流到哪里，哪里就有生命，连盐海的水也“变甜”了。河两岸长满果树，“叶子不枯干，果子不断绝”，“叶子乃为治病”。本课一段一段地读这一章，也看它怎样在约翰福音和启示录里再次出现。"
   en: "Ezekiel 47 is a vision: water flows out from under the threshold of the temple, ankle-deep at first, then deeper and deeper until it is a river too deep to cross. Wherever the river goes, life follows; even the waters of the Dead Sea are healed. Fruit trees line both banks, whose “leaf won’t wither, neither will its fruit fail,” and “its leaf for healing.” This lesson reads the chapter section by section and traces how the image returns in John's Gospel and Revelation."
 unit: reading-books
-order: 104
+order: 105
 minutes: 6
 status: published
 review: checked

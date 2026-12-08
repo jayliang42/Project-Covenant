@@ -4759,10 +4759,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/442-numbers-6', reason: { zh: '接着读 · 读民数记 6 章：拿细耳人的愿和亚伦的祝福', en: "Next · Reading Numbers 6: the Nazirite vow and Aaron's blessing" } },
   ],
   'deeper/442-numbers-6': [
-    { id: 'deeper/231-deuteronomy-6', reason: { zh: '接着读 · 读申命记 6 章：以色列啊，你要听', en: "Next · Reading Deuteronomy 6: hear, Israel" } },
     { id: 'deeper/97-guide-numbers', reason: { zh: '背景 · 逐卷导读：民数记', en: "Background · Book guide: Numbers" } },
     { id: 'deeper/382-priests-and-levites', reason: { zh: '背景 · 祭司和利未人：会幕和圣殿里的服事', en: "Background · Priests and Levites: serving in the tabernacle and the temple" } },
     { id: 'deeper/414-leading-a-gathering', reason: { zh: '动手做 · 怎样主持一次聚会：预备、次序和祝福', en: "Try it · How to lead a gathering: preparation, order, and blessing" } },
+    { id: 'deeper/545-numbers-13-14', reason: { zh: '接着读 · 读民数记 13–14 章：十二个探子和迦勒的另一个心志', en: "Next · Reading Numbers 13–14: the twelve spies and Caleb's different spirit" } },
   ],
   'deeper/443-ezekiel-34': [
     { id: 'deeper/399-ezekiel-36', reason: { zh: '接着读 · 读以西结书 36 章：我要赐给你们一个新心，将新灵放在你们里面', en: "Next · Reading Ezekiel 36: I will give you a new heart and put a new spirit within you" } },
@@ -5428,6 +5428,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/515-exodus-20', reason: { zh: '接着读 · 读出埃及记 20 章：西奈山上的十诫', en: "Next · Reading Exodus 20: the Ten Commandments at Sinai" } },
     { id: 'deeper/118-the-bread-thread', reason: { zh: '读深一点 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Going deeper · The bread thread: from manna in the wilderness to “the bread of life”" } },
     { id: 'new/97-complaining-and-lament', reason: { zh: '相关一课 · 想抱怨的时候：发怨言和向神倾诉有什么分别？', en: "Related lesson · When you want to complain: grumbling and pouring out your heart to God" } },
+  ],
+  'deeper/545-numbers-13-14': [
+    { id: 'deeper/231-deuteronomy-6', reason: { zh: '接着读 · 读申命记 6 章：以色列啊，你要听', en: "Next · Reading Deuteronomy 6: hear, Israel" } },
+    { id: 'curious/93-caleb', reason: { zh: '相关一课 · 迦勒：八十五岁还说“求你将这山地给我”', en: "Related lesson · Caleb: at eighty-five, still saying “give me this hill country”" } },
+    { id: 'curious/74-wilderness-years', reason: { zh: '背景 · 旷野四十年：十二个探子和铜蛇', en: "Background · Forty years in the wilderness: twelve spies and a bronze serpent" } },
+    { id: 'new/80-courage', reason: { zh: '动手做 · 害怕的时候：“当刚强壮胆”', en: "Try it · When you are afraid: “Be strong and courageous”" } },
   ],
 };
 

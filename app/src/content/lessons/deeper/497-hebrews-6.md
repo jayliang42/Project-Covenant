@@ -6,7 +6,7 @@ summary:
   zh: "希伯来书 6 章先劝读者不要停在信仰的开端，要“竭力进到完全的地步”。接着是一段严肃的警告，说到那些离弃道理的人。然后作者转而安慰：“我们虽是这样说，却深信你们的行为强过这些。”他提到神对亚伯拉罕的起誓，说神“决不能说谎”，并说：“我们有这指望，如同灵魂的锚，又坚固又牢靠，且通入幔内。”本课一段一段地读这一章。"
   en: "Hebrews 6 first urges readers not to stop at the beginnings of faith, and to press on to maturity. Then comes a solemn warning about those who fall away. The writer then turns to reassurance: “But, beloved, we are persuaded of better things for you.” He recalls God's oath to Abraham, says that it is “impossible for God to lie,” and declares, “This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 219
+order: 220
 minutes: 7
 status: published
 review: checked

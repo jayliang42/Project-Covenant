@@ -64,5 +64,5 @@ In Scripture, God hiding his face often signals displeasure, while God making hi
 
 ## 我也要赐福给他们 | I will bless them
 
-“他们要如此奉我的名为以色列人祝福；我也要赐福给他们。”（民 6:27）。祝福的源头是神。今天许多教会在聚会结束时用这段话或保罗的祝福祝福会众：“愿主耶稣基督的恩惠、神的慈爱、圣灵的感动常与你们众人同在！”（林后 13:14）。“怎样主持一次聚会：预备、次序和祝福”一课谈了怎样用祝福结束聚会，“读申命记 6 章：以色列啊，你要听”一课接着读旧约。<br>
-“So they shall put my name on the children of Israel; and I will bless them” (Numbers 6:27). God is the source of blessing. Many churches today end their gatherings with these words or with Paul's blessing: “The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all” (2 Corinthians 13:14). The lesson on leading a gathering discusses closing a gathering with a blessing, and the lesson on Deuteronomy 6 reads on in the Old Testament.
+“他们要如此奉我的名为以色列人祝福；我也要赐福给他们。”（民 6:27）。祝福的源头是神。今天许多教会在聚会结束时用这段话或保罗的祝福祝福会众：“愿主耶稣基督的恩惠、神的慈爱、圣灵的感动常与你们众人同在！”（林后 13:14）。“怎样主持一次聚会：预备、次序和祝福”一课谈了怎样用祝福结束聚会，“读民数记 13–14 章：十二个探子和迦勒的另一个心志”一课接着读旧约。<br>
+“So they shall put my name on the children of Israel; and I will bless them” (Numbers 6:27). God is the source of blessing. Many churches today end their gatherings with these words or with Paul's blessing: “The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all” (2 Corinthians 13:14). The lesson on leading a gathering discusses closing a gathering with a blessing, and the lesson on Numbers 13–14 reads on in the Old Testament.
