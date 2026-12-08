@@ -37,7 +37,7 @@ const hasLang = (n) => n.properties && (n.properties.lang || n.properties.dataLa
 const span = (lang, children) => ({
   type: 'element',
   tagName: 'span',
-  properties: { dataLang: lang, className: ['lang-seg'] },
+  properties: lang === 'en' ? { dataLang: lang, lang: 'en', className: ['lang-seg'] } : { dataLang: lang, className: ['lang-seg'] },
   children,
 });
 

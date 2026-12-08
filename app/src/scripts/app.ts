@@ -44,9 +44,9 @@ function getJson<T>(path: string): Promise<T> {
 const trackOf = (id: string) => id.split('/')[0];
 const $$ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = document) => Array.from(root.querySelectorAll<T & Element>(sel)) as T[];
 const esc = (s = '') => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
-const ui = (zh: string, en: string) => `<span data-ui="zh">${esc(zh)}</span><span data-ui="en">${esc(en)}</span>`;
+const ui = (zh: string, en: string) => `<span data-ui="zh">${esc(zh)}</span><span data-ui="en" lang="en">${esc(en)}</span>`;
 const bi = (t: Text) =>
-  t.en ? `<span data-lang="zh" class="bi-zh">${esc(t.zh)}</span><span data-lang="en" class="bi-en">${esc(t.en)}</span>` : `<span data-lang="both">${esc(t.zh)}</span>`;
+  t.en ? `<span data-lang="zh" class="bi-zh">${esc(t.zh)}</span><span data-lang="en" lang="en" class="bi-en">${esc(t.en)}</span>` : `<span data-lang="both">${esc(t.zh)}</span>`;
 const trackById = (id?: string) => data.tracks.find((t) => t.id === id);
 const doneIn = (t: TrackInfo, s: State) => t.lessons.filter((l) => s.completed[l.id]).length;
 const nextIn = (t: TrackInfo, s: State) => t.lessons.find((l) => !s.completed[l.id]);
@@ -73,6 +73,7 @@ function applySettings(s: State) {
   if (s.track) d.dataset.track = s.track;
   else delete d.dataset.track;
   d.lang = s.settings.lang === 'en' ? 'en' : 'zh-Hans';
+  $$<HTMLTextAreaElement>('[data-placeholder-zh]').forEach((el) => (el.placeholder = (s.settings.lang === 'en' ? el.dataset.placeholderEn : el.dataset.placeholderZh) || ''));
   $$('[data-lang-label]').forEach((el) => (el.textContent = LANG_LABEL[s.settings.lang]));
   $$('[data-set-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setLang === s.settings.lang)));
   $$('[data-set-theme]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setTheme === s.settings.theme)));

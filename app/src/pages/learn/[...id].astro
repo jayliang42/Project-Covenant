@@ -74,8 +74,8 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
         {d.review === 'draft'
           ? <span class="badge draft" title="AI draft; not human reviewed"><T zh="草稿 · 待人工审阅" en="Draft · not yet reviewed" /></span>
           : d.review === 'checked'
-            ? <span class="badge checked" title="Drafted by AI. Scripture quotations are checked automatically against the source texts. Not yet reviewed by a person."><T zh="AI 起草 · 经文引用已自动核对 · 未经人工审阅" en="AI draft · quotations auto-checked · not human reviewed" /></span>
-            : <span class="badge reviewed"><T zh="已人工审阅" en="Reviewed by a person" /></span>}
+            ? <a class="badge checked" href={url('about/#how')} title="Drafted by AI. Scripture quotations are checked automatically against the source texts. Not yet reviewed by a person."><T zh="AI 起草 · 经文引用已自动核对 · 未经人工审阅" en="AI draft · quotations auto-checked · not human reviewed" /></a>
+            : <a class="badge reviewed" href={url('about/#how')}><T zh={`已人工审阅${d.reviewedOn ? ` · ${d.reviewedOn}` : ''}`} en={`Reviewed by a person${d.reviewedOn ? ` · ${d.reviewedOn}` : ''}`} /></a>}
       </p>
     </header>
 
@@ -136,7 +136,7 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
             class="reflect-textarea"
             rows="3"
             data-lesson-note
-            placeholder="写下你的疑问、亮光或回应…… / Write your questions, insights, or response..."
+            placeholder="写下你的疑问、亮光或回应……" data-placeholder-zh="写下你的疑问、亮光或回应……" data-placeholder-en="Write your questions, insights, or response..."
           ></textarea>
         </div>
       </section>

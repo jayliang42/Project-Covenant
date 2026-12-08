@@ -21,7 +21,7 @@
      two so dark mode can lift a dark accent to a readable tone. */
   --accent-text: var(--accent);
   --accent-fill: var(--accent);
-  --gold: #94662b;
+  --gold: #7d5520;
   --on-accent: #ffffff;
   --good: #2d6a4f;
   --bad: #9e2a2b;
@@ -281,7 +281,7 @@ html[lang="en"] .display { letter-spacing: -0.03em; }
 .question-card::before {
   content: counter(question, decimal-leading-zero);
   font-family: var(--font-serif); font-size: 2rem; line-height: 1; font-weight: 500;
-  color: color-mix(in srgb, var(--gold) 55%, var(--surface)); font-variant-numeric: lining-nums;
+  color: color-mix(in srgb, var(--gold) 78%, var(--surface)); font-variant-numeric: lining-nums;
 }
 .question-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: transparent; }
 .question-tag {
@@ -393,7 +393,7 @@ html[data-theme="dark"] :is(.track-art, .track-hero-art, .lesson-art) { filter: 
 .unit-num {
   grid-row: span 2; align-self: start; min-width: 36px;
   font-family: var(--font-serif); font-weight: 500; font-size: 1.9rem; line-height: 1.1;
-  color: color-mix(in srgb, var(--accent-text) 70%, var(--bg)); font-variant-numeric: lining-nums;
+  color: color-mix(in srgb, var(--accent-text) 88%, var(--bg)); font-variant-numeric: lining-nums;
 }
 .unit-bar { grid-column: 2; height: 4px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
 .unit-bar span { display: block; height: 100%; width: calc(var(--p, 0) * 100%); background: var(--accent-fill); border-radius: inherit; transition: width 0.5s; }
@@ -693,3 +693,11 @@ html[data-lang-mode="both"] .verse-text .bi-en { color: var(--muted); font-size:
 .chapter-jump > summary { cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; color: var(--accent-text); font-weight: 650; }
 .prose a.ref-link { text-decoration: none; border-bottom: 1px dotted currentColor; color: inherit; }
 .prose a.ref-link:hover { color: var(--accent-text); }
+
+/* ---------- accessibility touches ---------- */
+.scripture-ref { min-height: 44px; }
+.about-page h2 { font-family: var(--font-serif); margin-top: 34px; scroll-margin-top: 80px; }
+.about-page li { margin-bottom: 6px; }
+.lesson-meta a.badge { text-decoration: none; }
+.side-about { display: block; margin: 0 4px 10px; font-size: 0.82rem; color: var(--muted); text-decoration: none; }
+.side-about:hover { color: var(--accent-text); }

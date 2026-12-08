@@ -5,7 +5,7 @@ tagline: { zh: 带着问题来，问题是受欢迎的, en: Bring your questions
 description:
   zh: 为慕道朋友准备：面对几个大问题和最难接受的地方，了解历史和证据能说明什么、不能说明什么，再了解福音邀请人做什么。
   en: For seekers. Face the big questions and the hardest parts, see what history and evidence can and cannot show, and learn what the gospel invites you to do.
-color: "#2a7f86"
+color: "#1f6a70"
 art: wanderer-home
 units:
   - id: big-questions
