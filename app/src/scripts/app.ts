@@ -5117,11 +5117,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/25-growing-in-character', reason: { zh: '相关一课 · 品格的成长：圣灵所结的果子', en: "Related lesson · Growing in character: the fruit of the Spirit" } },
   ],
   'deeper/493-2-thessalonians-3': [
-    { id: 'deeper/406-1-timothy-6', reason: { zh: '接着读 · 读提摩太前书 6 章：敬虔加上知足的心便是大利', en: "Next · Reading 1 Timothy 6: godliness with contentment is great gain" } },
     { id: 'deeper/90-guide-thessalonians', reason: { zh: '背景 · 逐卷导读：帖撒罗尼迦前后书', en: "Background · Book guide: 1 and 2 Thessalonians" } },
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
     { id: 'new/90-out-of-work', reason: { zh: '相关一课 · 失业或找工作的时候', en: "Related lesson · When you are out of work or looking for a job" } },
     { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '读深一点 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Going deeper · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
+    { id: 'deeper/499-1-timothy-4', reason: { zh: '接着读 · 读提摩太前书 4 章：不可叫人小看你年轻', en: "Next · Reading 1 Timothy 4: let no one despise your youth" } },
   ],
   'deeper/494-ephesians-5': [
     { id: 'deeper/238-ephesians-6', reason: { zh: '接着读 · 读以弗所书 6 章：穿戴神所赐的全副军装', en: "Next · Reading Ephesians 6: put on the whole armor of God" } },
@@ -5158,6 +5158,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/41-women-in-ministry', reason: { zh: '读深一点 · 女性在教会中的服事：几种看法', en: "Going deeper · Women in church ministry: several views" } },
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'new/05-baptism-and-communion', reason: { zh: '相关一课 · 洗礼、圣餐与教会生活', en: "Related lesson · Baptism, Communion, and life in the church" } },
+  ],
+  'deeper/499-1-timothy-4': [
+    { id: 'deeper/406-1-timothy-6', reason: { zh: '接着读 · 读提摩太前书 6 章：敬虔加上知足的心便是大利', en: "Next · Reading 1 Timothy 6: godliness with contentment is great gain" } },
+    { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
+    { id: 'new/121-caring-for-the-body', reason: { zh: '相关一课 · 身体是圣灵的殿：照顾身体，也不被外貌捆绑', en: "Related lesson · The body is a temple of the Holy Spirit: caring for the body without being ruled by appearance" } },
+    { id: 'new/110-thanks-at-meals', reason: { zh: '动手做 · 吃饭以前的感谢：一天三次想起神的供应', en: "Try it · Giving thanks before meals: remembering God's provision three times a day" } },
+    { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
   ],
 };
 
