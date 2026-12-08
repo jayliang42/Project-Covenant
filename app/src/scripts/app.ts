@@ -2912,7 +2912,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/46-jeremiah', reason: { zh: '背景 · 耶利米：流泪的先知和新约的应许', en: "Background · Jeremiah: the weeping prophet and the promise of a new covenant" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '背景 · 逐卷导读：耶利米书', en: "Background · Book guide: Jeremiah" } },
-    { id: 'deeper/236-lamentations-3', reason: { zh: '接着读 · 读耶利米哀歌 3 章：每早晨，这都是新的', en: "Next · Reading Lamentations 3: new every morning" } },
+    { id: 'deeper/548-jeremiah-32', reason: { zh: '接着读 · 读耶利米书 32 章：在被围困的城里买一块地', en: "Next · Reading Jeremiah 32: buying a field in a besieged city" } },
   ],
   'deeper/233-colossians-1': [
     { id: 'deeper/85-guide-colossians-philemon', reason: { zh: '背景 · 逐卷导读：歌罗西书和腓利门书', en: "Background · Book guide: Colossians and Philemon" } },
@@ -5444,6 +5444,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
     { id: 'deeper/509-luke-10', reason: { zh: '相关一课 · 读路加福音 10 章：谁是我的邻舍？不可少的只有一件', en: "Related lesson · Reading Luke 10: who is my neighbor? One thing is needed" } },
     { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
+  ],
+  'deeper/548-jeremiah-32': [
+    { id: 'deeper/236-lamentations-3', reason: { zh: '接着读 · 读耶利米哀歌 3 章：每早晨，这都是新的', en: "Next · Reading Lamentations 3: new every morning" } },
+    { id: 'deeper/72-guide-jeremiah', reason: { zh: '背景 · 逐卷导读：耶利米书', en: "Background · Book guide: Jeremiah" } },
   ],
 };
 

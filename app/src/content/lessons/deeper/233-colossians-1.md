@@ -6,7 +6,7 @@ summary:
   zh: "保罗从没去过歌罗西，却为那里的信徒“不住地祷告祈求”。在歌罗西书 1 章，他写下一段讲基督的话：爱子“是那不能看见之神的像”，“万有都是靠他造的”，“万有也靠他而立”，他又借着十字架的血叫万有与神和好。这一章最后说，福音的奥秘就是“基督在你们心里成了有荣耀的盼望”。本课一段一段地读这一章。"
   en: "Paul had never visited Colossae, yet he did not cease praying for the believers there. In Colossians 1 he writes a passage about Christ: the Son “is the image of the invisible God,” “by him all things were created,” and “in him all things are held together”; through the blood of his cross he reconciles all things to God. The chapter ends by saying that the mystery of the gospel is “Christ in you, the hope of glory.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 206
+order: 207
 minutes: 7
 status: published
 review: checked

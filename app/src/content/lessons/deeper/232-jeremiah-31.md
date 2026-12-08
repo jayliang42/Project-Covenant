@@ -73,5 +73,5 @@ The new covenant has several marks: God will write his law “in their heart”;
 耶稣在最后的晚餐，“饭后也照样拿起杯来，说”：“这杯是用我血所立的新约，是为你们流出来的”（路 22:20）。希伯来书 8 章完整地引用了耶利米书 31 章的这段话，说这应许在基督里实现了（来 8:8-12）。每次领圣餐，教会都在记念这个新约。<br>
 At the Last Supper Jesus “took the cup after supper, saying,” “This cup is the new covenant in my blood, which is poured out for you” (Luke 22:20). Hebrews 8 quotes this passage of Jeremiah 31 in full and says that the promise is fulfilled in Christ (Hebrews 8:8-12). Each time the church shares the Lord's Supper, it remembers this new covenant.
 
-“耶利米：流泪的先知和新约的应许”一课介绍耶利米的一生，“圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约”一课顺着圣经看神的约，“逐卷导读：耶利米书”一课介绍全书。<br>
-The lesson on Jeremiah introduces his life, the lesson on the covenant thread traces God's covenants through Scripture, and the book guide to Jeremiah introduces the whole book.
+“耶利米：流泪的先知和新约的应许”一课介绍耶利米的一生，“圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约”一课顺着圣经看神的约，“逐卷导读：耶利米书”一课介绍全书，“读耶利米书 32 章：在被围困的城里买一块地”一课接着读耶利米书。<br>
+The lesson on Jeremiah introduces his life, the lesson on the covenant thread traces God's covenants through Scripture, the book guide to Jeremiah introduces the whole book, and the lesson on Jeremiah 32 reads on in Jeremiah.

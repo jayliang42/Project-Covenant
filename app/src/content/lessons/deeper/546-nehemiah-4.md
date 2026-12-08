@@ -6,7 +6,7 @@ summary:
   zh: "尼希米记 4 章，百姓重建耶路撒冷城墙，参巴拉嗤笑说：“这些软弱的犹大人做什么呢？”多比雅说狐狸上去也会把墙跐倒。百姓“专心做工”，城墙高至一半。敌人谋害，他们“祷告我们的神，又……派人看守”。尼希米说：“不要怕他们！当记念主是大而可畏的。”修造的人一手做工一手拿兵器。本课一段一段地读这一章。"
   en: "In Nehemiah 4 the people are rebuilding Jerusalem's wall, and Sanballat mocks, “What are these feeble Jews doing?” Tobiah says a fox could knock it down. The people “had a mind to work,” and the wall rises to half its height. When enemies plot, “we made our prayer to our God, and set a watch.” Nehemiah says, “Don’t be afraid of them! Remember the Lord, who is great and awesome.” The builders work with one hand and hold a weapon with the other. This lesson reads the chapter section by section."
 unit: reading-books
-order: 110
+order: 111
 minutes: 6
 status: published
 review: checked
