@@ -6,7 +6,7 @@ summary:
   zh: "歌罗西书 2 章里，保罗提醒信徒：“你们既然接受了主基督耶稣，就当遵他而行，在他里面生根建造”。他警告不要被“理学和虚空的妄言”掳去，因为“神本性一切的丰盛都有形有体地居住在基督里面”。基督已经把攻击我们的字据“钉在十字架上”，所以信徒不必让人用饮食、节期的规条论断，那些“不可拿、不可尝、不可摸”的规条也不能胜过情欲。本课一段一段地读这一章。"
   en: "In Colossians 2 Paul reminds believers, “As therefore you received Christ Jesus, the Lord, walk in him, rooted and built up in him.” He warns them not to be taken captive “through his philosophy and vain deceit,” because “in him all the fullness of the Deity dwells bodily.” Christ has taken away the record against us, “nailing it to the cross,” so believers need not let anyone judge them by rules about food and festivals, and rules such as “Don’t handle, nor taste, nor touch” have no power against the flesh. This lesson reads the chapter section by section."
 unit: reading-books
-order: 127
+order: 128
 minutes: 8
 status: published
 review: checked

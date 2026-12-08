@@ -4343,9 +4343,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/60-the-man-born-blind', reason: { zh: '背景 · 生来瞎眼的人：从看不见到看见', en: "Background · The man born blind: from blindness to sight" } },
   ],
   'deeper/389-isaiah-61': [
-    { id: 'deeper/329-jeremiah-29', reason: { zh: '接着读 · 读耶利米书 29 章：在异乡盖房、栽种，为那城求平安', en: "Next · Reading Jeremiah 29: build, plant, and seek the peace of the city" } },
     { id: 'curious/147-the-synagogue-at-nazareth', reason: { zh: '相关一课 · 拿撒勒的会堂：“主的灵在我身上”', en: "Related lesson · The synagogue at Nazareth: “The Spirit of the Lord is on me”" } },
     { id: 'deeper/130-the-anointed-thread', reason: { zh: '读深一点 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Going deeper · The anointed thread: priest, king, prophet, and “Christ”" } },
+    { id: 'deeper/447-jeremiah-17', reason: { zh: '接着读 · 读耶利米书 17 章：栽于水旁的树，和比万物都诡诈的心', en: "Next · Reading Jeremiah 17: a tree planted by the waters, and a heart deceitful above all things" } },
   ],
   'deeper/390-john-6': [
     { id: 'deeper/388-john-10', reason: { zh: '接着读 · 读约翰福音 10 章：我是好牧人，我的羊听我的声音', en: "Next · Reading John 10: I am the good shepherd; my sheep hear my voice" } },
@@ -4783,6 +4783,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/297-isaiah-43', reason: { zh: '接着读 · 读以赛亚书 43 章：你从水中经过，我必与你同在', en: "Next · Reading Isaiah 43: when you pass through the waters, I will be with you" } },
     { id: 'deeper/421-isaiah-53', reason: { zh: '读深一点 · 读以赛亚书 53 章：他为我们的过犯受害', en: "Going deeper · Reading Isaiah 53: he was pierced for our transgressions" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+  ],
+  'deeper/447-jeremiah-17': [
+    { id: 'deeper/329-jeremiah-29', reason: { zh: '接着读 · 读耶利米书 29 章：在异乡盖房、栽种，为那城求平安', en: "Next · Reading Jeremiah 29: build, plant, and seek the peace of the city" } },
+    { id: 'curious/46-jeremiah', reason: { zh: '背景 · 耶利米：流泪的先知和新约的应许', en: "Background · Jeremiah: the weeping prophet and the promise of a new covenant" } },
+    { id: 'deeper/260-psalm-1', reason: { zh: '相关一课 · 读诗篇 1 篇：两条道路，一棵栽在溪水旁的树', en: "Related lesson · Reading Psalm 1: two ways, and a tree planted by streams of water" } },
+    { id: 'deeper/287-the-heart-thread', reason: { zh: '读深一点 · 心的主线：从“石心”到“写在心上”', en: "Going deeper · The heart thread: from “the stony heart” to “written in their heart”" } },
   ],
 };
 

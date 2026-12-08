@@ -6,7 +6,7 @@ summary:
   zh: "马太福音 13 章收集了耶稣讲天国的一组比喻：撒种的、麦子和稗子、芥菜种、面酵、藏在地里的宝贝、重价的珠子、撒在海里的网。门徒问：“对众人讲话，为什么用比喻呢？”耶稣解释了撒种的比喻：同样的种子落在不同的土里，结果不同。本课一段一段地读这一章，看耶稣怎样描写神的国。"
   en: "Matthew 13 gathers a set of Jesus' parables about the kingdom: the sower, the wheat and the weeds, the mustard seed, the yeast, the treasure hidden in a field, the pearl of great price, and the net cast into the sea. The disciples ask, “Why do you speak to them in parables?” Jesus explains the parable of the sower: the same seed falls on different soils, with different results. This lesson reads the chapter section by section to see how Jesus describes the kingdom of God."
 unit: reading-books
-order: 81
+order: 82
 minutes: 8
 status: published
 review: checked
