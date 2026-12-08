@@ -4861,12 +4861,20 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/459-2-peter-3', reason: { zh: '接着读 · 读彼得后书 3 章：主看一日如千年', en: "Next · Reading 2 Peter 3: with the Lord one day is as a thousand years" } },
   ],
   'deeper/459-2-peter-3': [
-    { id: 'deeper/451-1-john-1', reason: { zh: '接着读 · 读约翰一书 1 章：神就是光；我们若认自己的罪', en: "Next · Reading 1 John 1: God is light; if we confess our sins" } },
     { id: 'deeper/95-guide-2-peter-jude', reason: { zh: '背景 · 逐卷导读：彼得后书和犹大书', en: "Background · Book guide: 2 Peter and Jude" } },
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '相关一课 · 故事的结局：新天新地', en: "Related lesson · How the story ends: a new heaven and a new earth" } },
     { id: 'curious/83-matthew-25', reason: { zh: '相关一课 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Related lesson · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the “millennium”: views of the end" } },
+    { id: 'deeper/460-jude', reason: { zh: '接着读 · 读犹大书：为真道竭力争辩，在神的爱中保守自己', en: "Next · Reading Jude: contend for the faith, keep yourselves in God's love" } },
+  ],
+  'deeper/460-jude': [
+    { id: 'deeper/451-1-john-1', reason: { zh: '接着读 · 读约翰一书 1 章：神就是光；我们若认自己的罪', en: "Next · Reading 1 John 1: God is light; if we confess our sins" } },
+    { id: 'deeper/95-guide-2-peter-jude', reason: { zh: '背景 · 逐卷导读：彼得后书和犹大书', en: "Background · Book guide: 2 Peter and Jude" } },
+    { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
+    { id: 'new/07-doubt-and-temptation', reason: { zh: '相关问题 · 有疑惑、受试探的时候', en: "Related question · When doubts and temptations come" } },
+    { id: 'curious/82-balaam', reason: { zh: '相关一课 · 巴兰和他的驴：想咒诅，却说出了祝福', en: "Related lesson · Balaam and his donkey: hired to curse, he spoke blessing" } },
+    { id: 'curious/171-korah', reason: { zh: '相关一课 · 可拉的背叛，和后来写诗的可拉后裔', en: "Related lesson · Korah's rebellion, and the sons of Korah who later wrote psalms" } },
   ],
 };
 
