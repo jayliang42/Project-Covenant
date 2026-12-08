@@ -4599,7 +4599,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：不肯放手的爱', en: "Background · Hosea: a love that will not let go" } },
     { id: 'deeper/347-the-love-of-god', reason: { zh: '读深一点 · 神的爱：“神就是爱”是什么意思', en: "Going deeper · The love of God: what “God is love” means" } },
     { id: 'seeking/34-same-god-in-both-testaments', reason: { zh: '相关问题 · 旧约的神和新约的神是同一位吗？', en: "Related question · Is the God of the Old Testament the same as the God of the New?" } },
-    { id: 'deeper/444-amos-5', reason: { zh: '接着读 · 读阿摩司书 5 章：惟愿公平如大水滚滚', en: "Next · Reading Amos 5: let justice roll on like rivers" } },
+    { id: 'deeper/520-joel-2', reason: { zh: '接着读 · 读约珥书 2 章：撕裂心肠，我要将我的灵浇灌', en: "Next · Reading Joel 2: tear your heart; I will pour out my Spirit" } },
   ],
   'deeper/425-psalm-86': [
     { id: 'deeper/212-psalm-22', reason: { zh: '接着读 · 读诗篇 22 篇：我的神，我的神！为什么离弃我？', en: "Next · Reading Psalm 22: my God, my God, why have you forsaken me?" } },
@@ -5289,6 +5289,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/28-jonah', reason: { zh: '背景 · 约拿：一个不愿意去的先知', en: "Background · Jonah: the prophet who did not want to go" } },
     { id: 'deeper/381-the-mercy-of-god', reason: { zh: '读深一点 · 神的怜悯：有怜悯有恩典，不轻易发怒', en: "Going deeper · The mercy of God: merciful and gracious, slow to anger" } },
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
+  ],
+  'deeper/520-joel-2': [
+    { id: 'deeper/444-amos-5', reason: { zh: '接着读 · 读阿摩司书 5 章：惟愿公平如大水滚滚', en: "Next · Reading Amos 5: let justice roll on like rivers" } },
+    { id: 'curious/75-joel', reason: { zh: '背景 · 约珥：蝗灾、撕裂心肠和圣灵浇灌', en: "Background · Joel: locusts, torn hearts, and the Spirit poured out" } },
+    { id: 'deeper/378-acts-2', reason: { zh: '相关一课 · 读使徒行传 2 章：五旬节、彼得的讲道和最早的教会', en: "Related lesson · Reading Acts 2: Pentecost, Peter's sermon, and the first church" } },
+    { id: 'deeper/519-jonah-4', reason: { zh: '相关一课 · 读约拿书 4 章：我岂能不爱惜呢？', en: "Related lesson · Reading Jonah 4: should I not be concerned?" } },
   ],
 };
 
