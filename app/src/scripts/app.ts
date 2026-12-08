@@ -2923,7 +2923,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/64-amos-and-micah', reason: { zh: '背景 · 阿摩司和弥迦：神向你所要的是什么', en: "Background · Amos and Micah: what God requires of you" } },
     { id: 'deeper/142-honesty-in-work-and-business', reason: { zh: '相关一课 · 工作和生意中的诚实：公道的天平', en: "Related lesson · Honesty in work and business: just balances" } },
     { id: 'curious/82-balaam', reason: { zh: '相关一课 · 巴兰和他的驴：想咒诅，却说出了祝福', en: "Related lesson · Balaam and his donkey: hired to curse, he spoke blessing" } },
-    { id: 'deeper/235-habakkuk-3', reason: { zh: '接着读 · 读哈巴谷书 3 章：虽然无花果树不发旺', en: "Next · Reading Habakkuk 3: though the fig tree does not flourish" } },
+    { id: 'deeper/481-micah-7', reason: { zh: '接着读 · 读弥迦书 7 章：我虽跌倒，却要起来；有何神像你', en: "Next · Reading Micah 7: when I fall, I will arise; who is a God like you?" } },
   ],
   'deeper/235-habakkuk-3': [
     { id: 'curious/61-habakkuk', reason: { zh: '背景 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Background · Habakkuk: a prophet who complained to God and ended up singing" } },
@@ -5036,6 +5036,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/30-daniel', reason: { zh: '相关一课 · 但以理：在异乡忠心的人', en: "Related lesson · Daniel: faithful in a foreign land" } },
     { id: 'new/124-when-mocked-for-faith', reason: { zh: '相关一课 · 因为信仰被人取笑的时候', en: "Related lesson · When you are mocked for your faith" } },
     { id: 'deeper/220-hebrews-11', reason: { zh: '读深一点 · 读希伯来书 11 章：信就是所望之事的实底', en: "Going deeper · Reading Hebrews 11: faith is assurance of things hoped for" } },
+  ],
+  'deeper/481-micah-7': [
+    { id: 'deeper/235-habakkuk-3', reason: { zh: '接着读 · 读哈巴谷书 3 章：虽然无花果树不发旺', en: "Next · Reading Habakkuk 3: though the fig tree does not flourish" } },
+    { id: 'curious/64-amos-and-micah', reason: { zh: '背景 · 阿摩司和弥迦：神向你所要的是什么', en: "Background · Amos and Micah: what God requires of you" } },
+    { id: 'new/148-only-believer-at-home', reason: { zh: '相关一课 · 家里只有我信主的时候：爱、尊重和耐心等候', en: "Related lesson · When you are the only believer at home: love, respect, and patient waiting" } },
+    { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
+    { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
   ],
 };
 
