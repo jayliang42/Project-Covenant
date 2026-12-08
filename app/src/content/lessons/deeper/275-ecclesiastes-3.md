@@ -74,5 +74,5 @@ The Preacher also saw that “in the place of justice, that wickedness was there
 全书最后的结论是：“敬畏神，谨守他的诫命，这是人所当尽的本分”（传 12:13）。<br>
 The book's final conclusion is, “Fear God and keep his commandments; for this is the whole duty of man” (Ecclesiastes 12:13).
 
-“逐卷导读：传道书”一课介绍整卷书，“爱惜光阴：勤劳，也不被忙碌吞没”一课讲怎样使用时间，“人活着是为了什么？”一课讨论人生意义的问题。<br>
-The book guide to Ecclesiastes introduces the whole book, the lesson on making the most of time discusses how to use time, and the lesson on what life is for takes up the question of meaning.
+“逐卷导读：传道书”一课介绍整卷书，“爱惜光阴：勤劳，也不被忙碌吞没”一课讲怎样使用时间，“人活着是为了什么？”一课讨论人生意义的问题，“读传道书 12 章：趁着年幼，当记念造你的主”一课读这卷书的结尾。<br>
+The book guide to Ecclesiastes introduces the whole book, the lesson on making the most of time discusses how to use time, the lesson on what life is for takes up the question of meaning, and the lesson on Ecclesiastes 12 reads the end of the book.

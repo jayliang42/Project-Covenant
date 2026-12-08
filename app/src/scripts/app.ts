@@ -3222,10 +3222,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/374-matthew-7', reason: { zh: '接着读 · 读马太福音 7 章：先去掉自己眼中的梁木，把房子盖在磐石上', en: "Next · Reading Matthew 7: first remove the beam from your own eye; build your house on the rock" } },
   ],
   'deeper/275-ecclesiastes-3': [
-    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
     { id: 'deeper/93-guide-ecclesiastes', reason: { zh: '背景 · 逐卷导读：传道书', en: "Background · Book guide: Ecclesiastes" } },
     { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
     { id: 'seeking/31-what-is-life-for', reason: { zh: '相关问题 · 人活着是为了什么？', en: "Related question · What is life for?" } },
+    { id: 'deeper/479-ecclesiastes-12', reason: { zh: '接着读 · 读传道书 12 章：趁着年幼，当记念造你的主', en: "Next · Reading Ecclesiastes 12: remember your Creator in the days of your youth" } },
   ],
   'deeper/276-nehemiah-1-2': [
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '背景 · 逐卷导读：以斯拉记和尼希米记', en: "Background · Book guide: Ezra and Nehemiah" } },
@@ -5020,6 +5020,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/48-the-return', reason: { zh: '相关一课 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Related lesson · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
     { id: 'deeper/319-lamps-in-the-bible', reason: { zh: '读深一点 · 圣经里的灯：橄榄油、灯台和夜里不灭的灯', en: "Going deeper · Lamps in the Bible: olive oil, lampstands, and lamps that burn through the night" } },
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '相关一课 · 我信圣灵', en: "Related lesson · I believe in the Holy Spirit" } },
+  ],
+  'deeper/479-ecclesiastes-12': [
+    { id: 'deeper/08-reading-the-prophets', reason: { zh: '接着读 · 怎样读先知书', en: "Next · How to read the prophets" } },
+    { id: 'deeper/93-guide-ecclesiastes', reason: { zh: '背景 · 逐卷导读：传道书', en: "Background · Book guide: Ecclesiastes" } },
+    { id: 'new/89-growing-old', reason: { zh: '相关一课 · 年老的时候：神说“我仍怀搋”', en: "Related lesson · Growing old: God says, “I will carry you”" } },
+    { id: 'seeking/31-what-is-life-for', reason: { zh: '相关问题 · 人活着是为了什么？', en: "Related question · What is life for?" } },
+    { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
   ],
 };
 
