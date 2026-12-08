@@ -6,7 +6,7 @@ summary:
   zh: "以斯帖记 4 章，波斯王降旨要灭绝犹大人，末底改穿麻衣蒙灰尘，痛哭哀号。他请王后以斯帖去求王，以斯帖说没有召见擅自进去的人要被治死。末底改回复她：“焉知你得了王后的位分不是为现今的机会吗？”以斯帖请众人为她禁食三天，说：“我若死就死吧！”本课一段一段地读这一章。"
   en: "In Esther 4 the Persian king has decreed the destruction of the Jews, and Mordecai puts on sackcloth and ashes and wails. He asks Queen Esther to plead with the king, but she replies that anyone who enters uninvited may be put to death. Mordecai answers, “Who knows if you haven’t come to the kingdom for such a time as this?” Esther asks the people to fast for her three days and says, “if I perish, I perish.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 107
+order: 108
 minutes: 6
 status: published
 review: checked

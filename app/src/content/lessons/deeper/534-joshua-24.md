@@ -64,5 +64,5 @@ The people said they too would serve Yahweh. But Joshua said, “You can’t ser
 
 ## 这石头可以作见证 | This stone shall be a witness
 
-约书亚与百姓立约，把这些话写在神的律法书上，“又将一块大石头立在橡树下耶和华的圣所旁边”（书 24:26）。石头提醒他们记得自己的承诺。不久约书亚就去世了。经文说：“约书亚在世和约书亚死后，那些知道耶和华为以色列人所行诸事的长老还在的时候，以色列人事奉耶和华。”（书 24:31）。“读路得记 1 章：你的神就是我的神”一课接着读旧约。<br>
-Joshua made a covenant with the people, wrote these words in the book of the law of God, “and he took a great stone, and set it up there under the oak that was by the sanctuary of Yahweh” (Joshua 24:26). The stone would remind them of their promise. Soon afterward Joshua died. The text says, “Israel served Yahweh all the days of Joshua, and all the days of the elders who outlived Joshua, and had known all the work of Yahweh, that he had worked for Israel” (Joshua 24:31). The lesson on Ruth 1 reads on in the Old Testament.
+约书亚与百姓立约，把这些话写在神的律法书上，“又将一块大石头立在橡树下耶和华的圣所旁边”（书 24:26）。石头提醒他们记得自己的承诺。不久约书亚就去世了。经文说：“约书亚在世和约书亚死后，那些知道耶和华为以色列人所行诸事的长老还在的时候，以色列人事奉耶和华。”（书 24:31）。“读士师记 6–7 章：大能的勇士啊，耶和华与你同在”一课接着读旧约。<br>
+Joshua made a covenant with the people, wrote these words in the book of the law of God, “and he took a great stone, and set it up there under the oak that was by the sanctuary of Yahweh” (Joshua 24:26). The stone would remind them of their promise. Soon afterward Joshua died. The text says, “Israel served Yahweh all the days of Joshua, and all the days of the elders who outlived Joshua, and had known all the work of Yahweh, that he had worked for Israel” (Joshua 24:31). The lesson on Judges 6–7 reads on in the Old Testament.

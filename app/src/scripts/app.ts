@@ -5368,9 +5368,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/310-prejudice-and-partiality', reason: { zh: '读深一点 · 偏见和偏待人：在基督里合而为一', en: "Going deeper · Prejudice and partiality: made one in Christ" } },
   ],
   'deeper/534-joshua-24': [
-    { id: 'deeper/511-ruth-1', reason: { zh: '接着读 · 读路得记 1 章：你的神就是我的神', en: "Next · Reading Ruth 1: your God will be my God" } },
     { id: 'deeper/506-deuteronomy-30', reason: { zh: '相关一课 · 读申命记 30 章：你要拣选生命', en: "Related lesson · Reading Deuteronomy 30: choose life" } },
     { id: 'deeper/92-guide-joshua-judges', reason: { zh: '背景 · 逐卷导读：约书亚记和士师记', en: "Background · Book guide: Joshua and Judges" } },
+    { id: 'deeper/543-judges-6-7', reason: { zh: '接着读 · 读士师记 6–7 章：大能的勇士啊，耶和华与你同在', en: "Next · Reading Judges 6–7: the Lord is with you, mighty man of valor" } },
   ],
   'deeper/535-1-kings-18': [
     { id: 'deeper/508-1-kings-19', reason: { zh: '接着读 · 读列王纪上 19 章：罗腾树下和何烈山上', en: "Next · Reading 1 Kings 19: under the broom tree and on Mount Horeb" } },
@@ -5417,6 +5417,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/355-1-kings-8', reason: { zh: '接着读 · 读列王纪上 8 章：所罗门献殿的祷告', en: "Next · Reading 1 Kings 8: Solomon's prayer at the dedication of the temple" } },
     { id: 'curious/106-nathan-and-david', reason: { zh: '相关一课 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Related lesson · “You are the man!” Nathan, David, and Psalm 51" } },
     { id: 'deeper/250-psalm-51', reason: { zh: '读深一点 · 读诗篇 51 篇：神啊，求你为我造清洁的心', en: "Going deeper · Reading Psalm 51: create in me a clean heart, O God" } },
+  ],
+  'deeper/543-judges-6-7': [
+    { id: 'deeper/511-ruth-1', reason: { zh: '接着读 · 读路得记 1 章：你的神就是我的神', en: "Next · Reading Ruth 1: your God will be my God" } },
+    { id: 'curious/43-gideon-and-samson', reason: { zh: '背景 · 士师：底波拉、基甸和参孙', en: "Background · The judges: Deborah, Gideon, and Samson" } },
+    { id: 'new/19-making-decisions', reason: { zh: '相关一课 · 怎样做决定：寻求神的带领', en: "Related lesson · Making decisions: seeking God's leading" } },
+    { id: 'deeper/92-guide-joshua-judges', reason: { zh: '读深一点 · 逐卷导读：约书亚记和士师记', en: "Going deeper · Book guide: Joshua and Judges" } },
   ],
 };
 
