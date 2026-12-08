@@ -6,7 +6,7 @@ summary:
   zh: "加拉太的信徒受到压力，要他们受割礼、守律法才算完全属神。保罗在 5 章说：“基督释放了我们，叫我们得以自由。”可是这自由并非放纵；保罗说要“用爱心互相服事”。他把“情欲的事”和“圣灵所结的果子”放在一起对比，劝信徒顺着圣灵而行。本课一段一段地读这一章。"
   en: "The Galatian believers were under pressure to be circumcised and keep the law in order to belong fully to God. In chapter 5 Paul writes, “Stand firm therefore in the liberty by which Christ has made us free.” Yet this freedom is no licence; it is for serving one another in love. He sets “the deeds of the flesh” beside “the fruit of the Spirit” and urges believers to walk by the Spirit. This lesson reads the chapter section by section."
 unit: reading-books
-order: 123
+order: 124
 minutes: 7
 status: published
 review: checked

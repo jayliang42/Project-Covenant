@@ -3495,7 +3495,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/297-isaiah-43': [
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
-    { id: 'deeper/421-isaiah-53', reason: { zh: '接着读 · 读以赛亚书 53 章：他为我们的过犯受害', en: "Next · Reading Isaiah 53: he was pierced for our transgressions" } },
+    { id: 'deeper/467-isaiah-49', reason: { zh: '接着读 · 读以赛亚书 49 章：妇人焉能忘记她吃奶的婴孩', en: "Next · Reading Isaiah 49: can a woman forget her nursing child?" } },
   ],
   'deeper/298-matthew-11': [
     { id: 'curious/37-john-the-baptist', reason: { zh: '背景 · 施洗约翰：为耶稣预备道路的人', en: "Background · John the Baptist: the one who prepared the way for Jesus" } },
@@ -4930,6 +4930,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
     { id: 'deeper/210-psalms-42-43', reason: { zh: '相关一课 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Related lesson · Reading Psalms 42–43: why are you in despair, my soul?" } },
     { id: 'deeper/398-psalm-13', reason: { zh: '相关一课 · 读诗篇 13 篇：耶和华啊，你忘记我要到几时呢？', en: "Related lesson · Reading Psalm 13: How long, Yahweh? Will you forget me forever?" } },
+  ],
+  'deeper/467-isaiah-49': [
+    { id: 'deeper/421-isaiah-53', reason: { zh: '接着读 · 读以赛亚书 53 章：他为我们的过犯受害', en: "Next · Reading Isaiah 53: he was pierced for our transgressions" } },
+    { id: 'deeper/446-isaiah-42', reason: { zh: '相关一课 · 读以赛亚书 42 章：压伤的芦苇，他不折断', en: "Related lesson · Reading Isaiah 42: a bruised reed he will not break" } },
+    { id: 'seeking/51-isaiah-53', reason: { zh: '相关问题 · 以赛亚书 53 章说的是谁？', en: "Related question · Who is Isaiah 53 about?" } },
+    { id: 'new/145-when-rejected', reason: { zh: '相关一课 · 被拒绝的时候：“我父母离弃我，耶和华必收留我”', en: "Related lesson · When you are rejected: “When my father and my mother forsake me, then Yahweh will take me up”" } },
+    { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
   ],
 };
 
