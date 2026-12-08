@@ -4852,13 +4852,21 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/124-when-mocked-for-faith', reason: { zh: '相关一课 · 因为信仰被人取笑的时候', en: "Related lesson · When you are mocked for your faith" } },
   ],
   'deeper/458-2-peter-1': [
-    { id: 'deeper/451-1-john-1', reason: { zh: '接着读 · 读约翰一书 1 章：神就是光；我们若认自己的罪', en: "Next · Reading 1 John 1: God is light; if we confess our sins" } },
     { id: 'deeper/95-guide-2-peter-jude', reason: { zh: '背景 · 逐卷导读：彼得后书和犹大书', en: "Background · Book guide: 2 Peter and Jude" } },
     { id: 'new/25-growing-in-character', reason: { zh: '相关一课 · 品格的成长：圣灵所结的果子', en: "Related lesson · Growing in character: the fruit of the Spirit" } },
     { id: 'deeper/324-the-seven-virtues', reason: { zh: '读深一点 · 七德：四种枢德和信、望、爱', en: "Going deeper · The seven virtues: four cardinal virtues and faith, hope, and love" } },
     { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
     { id: 'curious/50-the-transfiguration', reason: { zh: '相关一课 · 登山变像：三个门徒看见的荣耀', en: "Related lesson · The transfiguration: the glory three disciples saw" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
+    { id: 'deeper/459-2-peter-3', reason: { zh: '接着读 · 读彼得后书 3 章：主看一日如千年', en: "Next · Reading 2 Peter 3: with the Lord one day is as a thousand years" } },
+  ],
+  'deeper/459-2-peter-3': [
+    { id: 'deeper/451-1-john-1', reason: { zh: '接着读 · 读约翰一书 1 章：神就是光；我们若认自己的罪', en: "Next · Reading 1 John 1: God is light; if we confess our sins" } },
+    { id: 'deeper/95-guide-2-peter-jude', reason: { zh: '背景 · 逐卷导读：彼得后书和犹大书', en: "Background · Book guide: 2 Peter and Jude" } },
+    { id: 'curious/15-new-heaven-new-earth', reason: { zh: '相关一课 · 故事的结局：新天新地', en: "Related lesson · How the story ends: a new heaven and a new earth" } },
+    { id: 'curious/83-matthew-25', reason: { zh: '相关一课 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Related lesson · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
+    { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
+    { id: 'deeper/30-the-return-of-christ', reason: { zh: '读深一点 · 基督再来和“千禧年”：几种末世观', en: "Going deeper · The return of Christ and the “millennium”: views of the end" } },
   ],
 };
 
