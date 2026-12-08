@@ -4549,7 +4549,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/415-matthew-13': [
     { id: 'curious/70-parables-of-the-kingdom', reason: { zh: '相关一课 · 天国的比喻：种子、面酵、宝贝和珠子', en: "Related lesson · Parables of the kingdom: seeds, yeast, treasure, and a pearl" } },
     { id: 'deeper/60-reading-the-parables', reason: { zh: '背景 · 怎样读耶稣的比喻', en: "Background · How to read Jesus' parables" } },
-    { id: 'deeper/473-matthew-18', reason: { zh: '接着读 · 读马太福音 18 章：像小孩子，找迷羊，饶恕七十个七次', en: "Next · Reading Matthew 18: like a child, seeking the lost sheep, forgiving seventy times seven" } },
+    { id: 'deeper/524-matthew-14', reason: { zh: '接着读 · 读马太福音 14 章：五饼二鱼，是我，不要怕', en: "Next · Reading Matthew 14: five loaves and two fish; it is I, don't be afraid" } },
   ],
   'deeper/416-fanny-crosby': [
     { id: 'deeper/224-pandita-ramabai', reason: { zh: '接着读 · 拉玛拜：为寡妇和孤儿开学校、把圣经译成马拉地语的人', en: "Next · Pandita Ramabai: schools for widows and orphans, and a Marathi Bible" } },
@@ -5311,6 +5311,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/296-psalm-62', reason: { zh: '接着读 · 读诗篇 62 篇：我的心默默无声，专等候神', en: "Next · Reading Psalm 62: my soul rests in God alone" } },
     { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
     { id: 'deeper/207-psalm-23', reason: { zh: '相关一课 · 读诗篇 23 篇：耶和华是我的牧者', en: "Related lesson · Reading Psalm 23: Yahweh is my shepherd" } },
+  ],
+  'deeper/524-matthew-14': [
+    { id: 'deeper/473-matthew-18', reason: { zh: '接着读 · 读马太福音 18 章：像小孩子，找迷羊，饶恕七十个七次', en: "Next · Reading Matthew 18: like a child, seeking the lost sheep, forgiving seventy times seven" } },
+    { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '相关一课 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Related lesson · Five loaves and two fish: what are these among so many?" } },
+    { id: 'curious/104-walking-on-the-water', reason: { zh: '相关一课 · 耶稣在海面上走：彼得的一步和“主啊，救我！”', en: "Related lesson · Jesus walks on the sea: Peter's step and “Lord, save me!”" } },
+    { id: 'new/80-courage', reason: { zh: '动手做 · 害怕的时候：“当刚强壮胆”', en: "Try it · When you are afraid: “Be strong and courageous”" } },
   ],
 };
 

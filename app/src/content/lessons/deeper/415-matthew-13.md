@@ -69,5 +69,5 @@ Another parable tells of an enemy sowing weeds in a wheat field; the master says
 
 ## 新旧的东西 | New and old things
 
-这一章最后，耶稣说：“凡文士受教作天国的门徒，就像一个家主从他库里拿出新旧的东西来。”（太 13:52）。明白天国的人，能把旧约的应许和耶稣带来的新事连在一起。“读马太福音 18 章：像小孩子，找迷羊，饶恕七十个七次”一课接着读马太福音。<br>
-At the end of the chapter Jesus says, “Therefore every scribe who has been made a disciple in the Kingdom of Heaven is like a man who is a householder, who brings out of his treasure new and old things” (Matthew 13:52). Those who understand the kingdom can connect the promises of the Old Testament with the new things Jesus brings. The lesson on Matthew 18 reads on in Matthew.
+这一章最后，耶稣说：“凡文士受教作天国的门徒，就像一个家主从他库里拿出新旧的东西来。”（太 13:52）。明白天国的人，能把旧约的应许和耶稣带来的新事连在一起。“读马太福音 14 章：五饼二鱼，是我，不要怕”一课接着读马太福音。<br>
+At the end of the chapter Jesus says, “Therefore every scribe who has been made a disciple in the Kingdom of Heaven is like a man who is a householder, who brings out of his treasure new and old things” (Matthew 13:52). Those who understand the kingdom can connect the promises of the Old Testament with the new things Jesus brings. The lesson on Matthew 14 reads on in Matthew.
