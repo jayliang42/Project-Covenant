@@ -6,7 +6,7 @@ summary:
   zh: "登山宝训一开头，耶稣说了八句“有福了”：虚心的、哀恸的、温柔的、饥渴慕义的、怜恤人的、清心的、使人和睦的、为义受逼迫的。这些人在世人眼中常常不算成功，耶稣却说他们有福。许多句子呼应了诗篇和以赛亚书。本课一句一句地读八福，也介绍几种读法：它们是进天国的条件，还是神向这样的人宣告的祝福？"
   en: "The Sermon on the Mount opens with eight sayings of “Blessed are”: the poor in spirit, those who mourn, the gentle, those who hunger and thirst after righteousness, the merciful, the pure in heart, the peacemakers, and those persecuted for righteousness' sake. Such people often look unsuccessful in the world's eyes, yet Jesus calls them blessed. Many of the sayings echo the Psalms and Isaiah. This lesson reads the Beatitudes one by one and introduces several readings: are they conditions for entering the kingdom, or blessings God announces to such people?"
 unit: reading-books
-order: 92
+order: 93
 minutes: 8
 status: published
 review: checked

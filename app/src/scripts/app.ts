@@ -3069,7 +3069,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/67-ezekiel', reason: { zh: '入门 · 以西结：被掳之地的异象和枯骨复活', en: "First look · Ezekiel: visions in exile and dry bones that live" } },
     { id: 'deeper/89-guide-ezekiel', reason: { zh: '背景 · 逐卷导读：以西结书', en: "Background · Book guide: Ezekiel" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
-    { id: 'deeper/480-daniel-3', reason: { zh: '接着读 · 读但以理书 3 章：即或不然', en: "Next · Reading Daniel 3: but if not" } },
+    { id: 'deeper/486-ezekiel-47', reason: { zh: '接着读 · 读以西结书 47 章：从圣所流出来的河', en: "Next · Reading Ezekiel 47: the river flowing from the sanctuary" } },
   ],
   'curious/114-the-woman-at-simons-house': [
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
@@ -5071,6 +5071,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：不肯放手的爱', en: "Background · Hosea: a love that will not let go" } },
     { id: 'new/142-when-faith-grows-cold', reason: { zh: '相关一课 · 信心变冷淡的时候：回想、悔改，行起初所行的事', en: "Related lesson · When your faith grows cold: remember, repent, and do the first works" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '背景 · 逐卷导读：十二小先知书', en: "Background · Book guide: the Twelve Minor Prophets" } },
+  ],
+  'deeper/486-ezekiel-47': [
+    { id: 'deeper/480-daniel-3', reason: { zh: '接着读 · 读但以理书 3 章：即或不然', en: "Next · Reading Daniel 3: but if not" } },
+    { id: 'deeper/89-guide-ezekiel', reason: { zh: '背景 · 逐卷导读：以西结书', en: "Background · Book guide: Ezekiel" } },
+    { id: 'deeper/122-the-water-thread', reason: { zh: '读深一点 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Going deeper · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
+    { id: 'deeper/278-revelation-21-22', reason: { zh: '相关一课 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Related lesson · Reading Revelation 21–22: behold, God's dwelling is with people" } },
+    { id: 'deeper/260-psalm-1', reason: { zh: '相关一课 · 读诗篇 1 篇：两条道路，一棵栽在溪水旁的树', en: "Related lesson · Reading Psalm 1: two ways, and a tree planted by streams of water" } },
   ],
 };
 

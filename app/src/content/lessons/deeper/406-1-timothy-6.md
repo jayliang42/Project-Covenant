@@ -6,7 +6,7 @@ summary:
   zh: "提摩太前书 6 章里，保罗提醒提摩太：有些人以敬虔为得利的门路，“然而，敬虔加上知足的心便是大利了”。他说：“只要有衣有食，就当知足”；想要发财的人会陷在网罗里，“贪财是万恶之根”。他吩咐提摩太逃避这些事，为真道打美好的仗；也嘱咐富足的人不要倚靠无定的钱财，要甘心施舍。本课一段一段地读这一章。"
   en: "In 1 Timothy 6 Paul warns Timothy that some treat godliness as a means of gain, “But godliness with contentment is great gain.” He says, “having food and clothing, we will be content with that”; those determined to be rich fall into a snare, for “the love of money is a root of all kinds of evil.” He tells Timothy to flee these things and fight the good fight of faith, and he charges the rich not to set their hope on uncertain riches and to be generous. This lesson reads the chapter section by section."
 unit: reading-books
-order: 156
+order: 157
 minutes: 7
 status: published
 review: checked
