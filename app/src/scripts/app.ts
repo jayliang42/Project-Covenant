@@ -4605,11 +4605,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/94-distracted-in-prayer', reason: { zh: '动手做 · 祷告的时候总是分心，怎么办？', en: "Try it · What if my mind keeps wandering when I pray?" } },
   ],
   'deeper/426-2-timothy-4': [
-    { id: 'deeper/363-hebrews-1-2', reason: { zh: '接着读 · 读希伯来书 1–2 章：神借着他儿子晓谕我们', en: "Next · Reading Hebrews 1–2: God has spoken to us by his Son" } },
     { id: 'curious/102-pauls-co-workers', reason: { zh: '背景 · 保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马', en: "Background · Paul's co-workers: Epaphroditus, Epaphras, Onesiphorus, Mark, and Demas" } },
     { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
     { id: 'deeper/410-the-crown-thread', reason: { zh: '读深一点 · 冠冕的主线：从“荣耀尊贵为冠冕”到荆棘冠冕和生命的冠冕', en: "Going deeper · The crown thread: from “crowned with glory and honor” to the crown of thorns and the crown of life" } },
     { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
+    { id: 'deeper/452-titus-2-3', reason: { zh: '接着读 · 读提多书 2–3 章：神救众人的恩典显明出来', en: "Next · Reading Titus 2–3: the grace of God has appeared" } },
   ],
   'deeper/427-1-thessalonians-5': [
     { id: 'deeper/406-1-timothy-6', reason: { zh: '接着读 · 读提摩太前书 6 章：敬虔加上知足的心便是大利', en: "Next · Reading 1 Timothy 6: godliness with contentment is great gain" } },
@@ -4814,6 +4814,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
     { id: 'deeper/147-confession-across-traditions', reason: { zh: '读深一点 · 认罪：各传统怎样做', en: "Going deeper · Confession: how the traditions practise it" } },
     { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
+  ],
+  'deeper/452-titus-2-3': [
+    { id: 'deeper/363-hebrews-1-2', reason: { zh: '接着读 · 读希伯来书 1–2 章：神借着他儿子晓谕我们', en: "Next · Reading Hebrews 1–2: God has spoken to us by his Son" } },
+    { id: 'deeper/84-guide-pastoral-epistles', reason: { zh: '背景 · 逐卷导读：提摩太前后书和提多书', en: "Background · Book guide: 1 and 2 Timothy and Titus" } },
+    { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
+    { id: 'seeking/46-what-does-born-again-mean', reason: { zh: '相关问题 · “重生”是什么意思？', en: "Related question · What does “born again” mean?" } },
   ],
 };
 
