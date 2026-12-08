@@ -2928,7 +2928,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/61-habakkuk', reason: { zh: '背景 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Background · Habakkuk: a prophet who complained to God and ended up singing" } },
     { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
     { id: 'new/83-joy', reason: { zh: '相关一课 · 喜乐：在难处中也能喜乐吗？', en: "Related lesson · Joy: can we rejoice even in hard times?" } },
-    { id: 'deeper/448-malachi-3', reason: { zh: '接着读 · 读玛拉基书 3 章：炼金之人的火和我是不改变的', en: "Next · Reading Malachi 3: the refiner's fire and “I, Yahweh, don’t change”" } },
+    { id: 'deeper/478-zechariah-4', reason: { zh: '接着读 · 读撒迦利亚书 4 章：不是倚靠势力，乃是倚靠我的灵', en: "Next · Reading Zechariah 4: by my Spirit, says the Lord" } },
   ],
   'deeper/236-lamentations-3': [
     { id: 'deeper/96-guide-lamentations', reason: { zh: '背景 · 逐卷导读：耶利米哀歌', en: "Background · Book guide: Lamentations" } },
@@ -5013,6 +5013,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/341-the-stone-thread', reason: { zh: '读深一点 · 石头和磐石的主线：从伯特利的柱子到“活石”', en: "Going deeper · The stone thread: from the pillar at Bethel to “living stones”" } },
     { id: 'new/81-far-from-home', reason: { zh: '相关一课 · 离家在外：在异乡跟随耶稣', en: "Related lesson · Far from home: following Jesus in a new place" } },
     { id: 'deeper/254-john-1', reason: { zh: '相关一课 · 读约翰福音 1 章：太初有道，道成了肉身', en: "Related lesson · Reading John 1: in the beginning was the Word, and the Word became flesh" } },
+  ],
+  'deeper/478-zechariah-4': [
+    { id: 'deeper/448-malachi-3', reason: { zh: '接着读 · 读玛拉基书 3 章：炼金之人的火和我是不改变的', en: "Next · Reading Malachi 3: the refiner's fire and “I, Yahweh, don’t change”" } },
+    { id: 'curious/81-haggai-zechariah-malachi', reason: { zh: '背景 · 哈该、撒迦利亚和玛拉基：归回以后的三位先知', en: "Background · Haggai, Zechariah, and Malachi: three prophets after the return" } },
+    { id: 'curious/48-the-return', reason: { zh: '相关一课 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Related lesson · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
+    { id: 'deeper/319-lamps-in-the-bible', reason: { zh: '读深一点 · 圣经里的灯：橄榄油、灯台和夜里不灭的灯', en: "Going deeper · Lamps in the Bible: olive oil, lampstands, and lamps that burn through the night" } },
+    { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '相关一课 · 我信圣灵', en: "Related lesson · I believe in the Holy Spirit" } },
   ],
 };
 
