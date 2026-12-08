@@ -2958,9 +2958,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/386-1-corinthians-1-2', reason: { zh: '接着读 · 读哥林多前书 1–2 章：十字架的道理，神的愚拙比人智慧', en: "Next · Reading 1 Corinthians 1–2: the message of the cross; God's foolishness is wiser than men" } },
   ],
   'deeper/241-john-15': [
-    { id: 'deeper/216-john-17', reason: { zh: '接着读 · 读约翰福音 17 章：耶稣为门徒，也为我们祷告', en: "Next · Reading John 17: Jesus prays for his disciples, and for us" } },
     { id: 'deeper/172-the-vine-thread', reason: { zh: '读深一点 · 葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”', en: "Going deeper · The vine thread: from “the song of the vineyard” to “I am the true vine”" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
+    { id: 'deeper/475-john-16', reason: { zh: '接着读 · 读约翰福音 16 章：保惠师要来，忧愁要变为喜乐', en: "Next · Reading John 16: the Counselor will come, and sorrow will turn into joy" } },
   ],
   'deeper/242-luke-24-emmaus': [
     { id: 'curious/59-after-the-resurrection', reason: { zh: '背景 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Background · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
@@ -4991,6 +4991,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/151-a-day-in-capernaum', reason: { zh: '相关一课 · 迦百农的一天：打鱼的人、会堂、彼得的岳母和清早的祷告', en: "Related lesson · A day in Capernaum: fishermen, the synagogue, Peter's mother-in-law, and prayer before dawn" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
     { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '相关一课 · 旷野四十天：耶稣受试探', en: "Related lesson · Forty days in the wilderness: the temptation of Jesus" } },
+  ],
+  'deeper/475-john-16': [
+    { id: 'deeper/216-john-17', reason: { zh: '接着读 · 读约翰福音 17 章：耶稣为门徒，也为我们祷告', en: "Next · Reading John 17: Jesus prays for his disciples, and for us" } },
+    { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '相关一课 · 我信圣灵', en: "Related lesson · I believe in the Holy Spirit" } },
+    { id: 'new/83-joy', reason: { zh: '相关一课 · 喜乐：在难处中也能喜乐吗？', en: "Related lesson · Joy: can we rejoice even in hard times?" } },
+    { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+    { id: 'deeper/288-john-14', reason: { zh: '背景 · 读约翰福音 14 章：你们心里不要忧愁', en: "Background · Reading John 14: don't let your heart be troubled" } },
   ],
 };
 
