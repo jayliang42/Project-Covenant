@@ -3334,7 +3334,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '相关一课 · 旷野四十天：耶稣受试探', en: "Related lesson · Forty days in the wilderness: the temptation of Jesus" } },
     { id: 'deeper/205-psalm-46', reason: { zh: '相关一课 · 读诗篇 46 篇：神是我们的避难所', en: "Related lesson · Reading Psalm 46: God is our refuge" } },
     { id: 'deeper/215-romans-8', reason: { zh: '读深一点 · 读罗马书 8 章：没有定罪，也没有隔绝', en: "Going deeper · Reading Romans 8: no condemnation, and no separation" } },
-    { id: 'deeper/296-psalm-62', reason: { zh: '接着读 · 读诗篇 62 篇：我的心默默无声，专等候神', en: "Next · Reading Psalm 62: my soul rests in God alone" } },
+    { id: 'deeper/523-psalm-100', reason: { zh: '接着读 · 读诗篇 100 篇：当称谢进入他的门', en: "Next · Reading Psalm 100: enter his gates with thanksgiving" } },
   ],
   'deeper/286-william-carey': [
     { id: 'deeper/33-the-modern-missionary-movement', reason: { zh: '接着读 · 近代宣教运动', en: "Next · The modern missionary movement" } },
@@ -5306,6 +5306,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
     { id: 'curious/51-elisha-and-naaman', reason: { zh: '相关一课 · 以利沙和乃缦：在约旦河里沐浴七回', en: "Related lesson · Elisha and Naaman: washing seven times in the Jordan" } },
     { id: 'deeper/91-guide-kings', reason: { zh: '背景 · 逐卷导读：列王纪', en: "Background · Book guide: Kings" } },
+  ],
+  'deeper/523-psalm-100': [
+    { id: 'deeper/296-psalm-62', reason: { zh: '接着读 · 读诗篇 62 篇：我的心默默无声，专等候神', en: "Next · Reading Psalm 62: my soul rests in God alone" } },
+    { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
+    { id: 'deeper/207-psalm-23', reason: { zh: '相关一课 · 读诗篇 23 篇：耶和华是我的牧者', en: "Related lesson · Reading Psalm 23: Yahweh is my shepherd" } },
   ],
 };
 

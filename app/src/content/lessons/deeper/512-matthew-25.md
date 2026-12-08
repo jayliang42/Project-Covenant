@@ -6,7 +6,7 @@ summary:
   zh: "马太福音 25 章有三段关于主再来的教导。十个童女的比喻叫人“要警醒”；按才受托的比喻称赞“又良善又忠心的仆人”，也说到那个因害怕而把银子埋在地里的仆人；最后，人子坐在宝座上，像牧羊人分别绵羊山羊，说：“这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了。”本课一段一段地读这一章。"
   en: "Matthew 25 holds three teachings about the Lord's return. The parable of the ten virgins says, “Watch therefore.” The parable of the talents praises the “good and faithful servant” and tells of the servant who hid his talent in the ground out of fear. Finally the Son of Man sits on his throne and separates people as a shepherd separates the sheep from the goats, saying, “because you did it to one of the least of these my brothers, you did it to me.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 115
+order: 116
 minutes: 7
 status: published
 review: checked

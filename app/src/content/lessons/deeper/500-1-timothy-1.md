@@ -6,7 +6,7 @@ summary:
   zh: "提摩太前书是保罗写给在以弗所牧养教会的提摩太的信。第一章，保罗说：“命令的总归就是爱。”他回顾自己的过去：“我从前是亵渎神的，逼迫人的，侮慢人的；然而我还蒙了怜悯。”他说：“基督耶稣降世，为要拯救罪人”，又说：“在罪人中我是个罪魁。”然后发出赞美，并嘱咐提摩太打那美好的仗。本课一段一段地读这一章。"
   en: "1 Timothy is Paul's letter to Timothy, who was caring for the church in Ephesus. In the first chapter Paul says, “the goal of this command is love.” He looks back on his past: “I used to be a blasphemer, a persecutor, and insolent. However, I obtained mercy.” He says, “The saying is faithful and worthy of all acceptance, that Christ Jesus came into the world to save sinners, of whom I am chief.” Then he bursts into praise, and charges Timothy to fight the good fight. This lesson reads the chapter section by section."
 unit: reading-books
-order: 187
+order: 188
 minutes: 6
 status: published
 review: checked

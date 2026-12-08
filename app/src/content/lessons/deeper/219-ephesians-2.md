@@ -6,7 +6,7 @@ summary:
   zh: "以弗所书 2 章分成两半。前一半讲个人：我们从前“死在过犯罪恶之中”，神因他的大爱叫我们活过来，“你们得救是本乎恩，也因着信”。后一半讲群体：从前远离神的外邦人，借着基督的十字架得以亲近；基督“拆毁了中间隔断的墙”，使犹太人和外邦人成为一个新人，同为神家里的人。本课一段一段地读这一章，看恩典怎样救人，也怎样把人联结在一起。"
   en: "Ephesians 2 falls into two halves. The first half is personal: we were once “dead in transgressions and sins,” and God, because of his great love, made us alive; “by grace you have been saved through faith.” The second half is about a people: Gentiles who were once far off are brought near through the cross; Christ “broke down the middle wall of separation,” making Jews and Gentiles one new humanity, members together of God's household. This lesson reads the chapter section by section and sees how grace both saves people and joins them together."
 unit: reading-books
-order: 172
+order: 173
 minutes: 7
 status: published
 review: checked
