@@ -64,5 +64,5 @@ check:
 
 ## 耶西的根，万民的大旗 | The root of Jesse, a banner for the peoples
 
-“到那日，耶西的根立作万民的大旗；外邦人必寻求他，他安息之所大有荣耀。”（赛 11:10）。保罗在罗马书引用这句话，说明外邦人也要仰望基督：“将来有耶西的根，就是那兴起来要治理外邦的；外邦人要仰望他。”（罗 15:12）。启示录称耶稣为“大卫的根”（启 5:5）。“读以赛亚书 40 章：你们要安慰，安慰我的百姓”一课接着读以赛亚书。<br>
-“It will happen in that day that the nations will seek the root of Jesse, who stands as a banner of the peoples; and his resting place will be glorious” (Isaiah 11:10). In Romans Paul quotes this to show that the Gentiles too will hope in Christ: “There will be the root of Jesse, he who arises to rule over the Gentiles; in him the Gentiles will hope” (Romans 15:12). Revelation calls Jesus “the Root of David” (Revelation 5:5). The lesson on Isaiah 40 reads on in Isaiah.
+“到那日，耶西的根立作万民的大旗；外邦人必寻求他，他安息之所大有荣耀。”（赛 11:10）。保罗在罗马书引用这句话，说明外邦人也要仰望基督：“将来有耶西的根，就是那兴起来要治理外邦的；外邦人要仰望他。”（罗 15:12）。启示录称耶稣为“大卫的根”（启 5:5）。“读以赛亚书 25–26 章：山上的筵席，坚心倚赖你的”一课接着读以赛亚书。<br>
+“It will happen in that day that the nations will seek the root of Jesse, who stands as a banner of the peoples; and his resting place will be glorious” (Isaiah 11:10). In Romans Paul quotes this to show that the Gentiles too will hope in Christ: “There will be the root of Jesse, he who arises to rule over the Gentiles; in him the Gentiles will hope” (Romans 15:12). Revelation calls Jesus “the Root of David” (Revelation 5:5). The lesson on Isaiah 25–26 reads on in Isaiah.

@@ -4777,9 +4777,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
   ],
   'deeper/445-isaiah-11': [
-    { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
     { id: 'deeper/130-the-anointed-thread', reason: { zh: '读深一点 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Going deeper · The anointed thread: priest, king, prophet, and “Christ”" } },
     { id: 'curious/15-new-heaven-new-earth', reason: { zh: '相关一课 · 故事的结局：新天新地', en: "Related lesson · How the story ends: a new heaven and a new earth" } },
+    { id: 'deeper/472-isaiah-25-26', reason: { zh: '接着读 · 读以赛亚书 25–26 章：山上的筵席，坚心倚赖你的', en: "Next · Reading Isaiah 25–26: a feast on the mountain, and perfect peace" } },
   ],
   'deeper/446-isaiah-42': [
     { id: 'deeper/297-isaiah-43', reason: { zh: '接着读 · 读以赛亚书 43 章：你从水中经过，我必与你同在', en: "Next · Reading Isaiah 43: when you pass through the waters, I will be with you" } },
@@ -4966,6 +4966,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/46-jeremiah', reason: { zh: '相关一课 · 耶利米：流泪的先知和新约的应许', en: "Related lesson · Jeremiah: the weeping prophet and the promise of a new covenant" } },
     { id: 'deeper/206-psalm-139', reason: { zh: '相关一课 · 读诗篇 139 篇：你已经鉴察我，认识我', en: "Related lesson · Reading Psalm 139: you have searched me, and you know me" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+  ],
+  'deeper/472-isaiah-25-26': [
+    { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
+    { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
+    { id: 'curious/161-the-great-banquet', reason: { zh: '相关一课 · 大筵席的比喻：“请来吧！样样都齐备了”', en: "Related lesson · The parable of the great banquet: “Come, for everything is ready now”" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
+    { id: 'deeper/463-1-corinthians-15', reason: { zh: '读深一点 · 读哥林多前书 15 章：基督已经从死里复活', en: "Going deeper · Reading 1 Corinthians 15: Christ has been raised from the dead" } },
   ],
 };
 

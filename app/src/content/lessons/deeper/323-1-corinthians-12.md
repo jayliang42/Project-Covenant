@@ -6,7 +6,7 @@ summary:
   zh: "哥林多教会恩赐很多，问题也很多，有人看重某些恩赐，看轻别人。保罗说：恩赐有分别，圣灵却是一位；教会像一个身子，有许多肢体，眼不能对手说“我用不着你”；一个肢体受苦，所有的肢体一同受苦。本课一段一段地读这一章，它也引出下一章“爱的真谛”。"
   en: "The church in Corinth had many gifts and many problems; some prized certain gifts and looked down on others. Paul says there are various gifts but the same Spirit; the church is like a body with many members, and the eye cannot say to the hand, “I have no need for you”; when one member suffers, all suffer with it. This lesson reads the chapter section by section; it also leads into the next chapter on love."
 unit: reading-books
-order: 119
+order: 120
 minutes: 7
 status: published
 review: checked
