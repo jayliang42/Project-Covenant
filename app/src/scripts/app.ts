@@ -3723,7 +3723,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/320-matthew-28': [
     { id: 'curious/13-the-empty-tomb', reason: { zh: '相关一课 · 第三天的早晨：耶稣复活了', en: "Related lesson · The morning of the third day: Jesus is risen" } },
     { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
-    { id: 'deeper/470-luke-1', reason: { zh: '接着读 · 读路加福音 1 章：马利亚的顺服和两首赞美诗', en: "Next · Reading Luke 1: Mary's yes and two songs of praise" } },
+    { id: 'deeper/474-mark-1', reason: { zh: '接着读 · 读马可福音 1 章：日期满了，神的国近了', en: "Next · Reading Mark 1: the time is fulfilled, God's Kingdom is at hand" } },
   ],
   'deeper/321-christians-and-the-law': [
     { id: 'deeper/137-adoption', reason: { zh: '接着读 · 得儿子的名分：成为神的儿女', en: "Next · Adoption: becoming children of God" } },
@@ -4983,6 +4983,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/48-hurt-in-church', reason: { zh: '相关问题 · 在教会里受了伤怎么办？', en: "Related question · What if you have been hurt in church?" } },
     { id: 'curious/112-two-parables-of-grace', reason: { zh: '相关一课 · 葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻', en: "Related lesson · The vineyard workers and the unforgiving servant: two parables of grace" } },
     { id: 'deeper/369-luke-15', reason: { zh: '相关一课 · 读路加福音 15 章：失羊、失钱、失儿子，天上的欢喜', en: "Related lesson · Reading Luke 15: the lost sheep, the lost coin, the lost son, and joy in heaven" } },
+  ],
+  'deeper/474-mark-1': [
+    { id: 'deeper/470-luke-1', reason: { zh: '接着读 · 读路加福音 1 章：马利亚的顺服和两首赞美诗', en: "Next · Reading Luke 1: Mary's yes and two songs of praise" } },
+    { id: 'deeper/25-guide-mark', reason: { zh: '背景 · 逐卷导读：马可福音和“对观福音”', en: "Background · Book guide: Mark and the Synoptic Gospels" } },
+    { id: 'new/21-mark-1-who-is-this', reason: { zh: '相关一课 · 马可福音（一）：这到底是谁？（1:1–8:26）', en: "Related lesson · Mark (1): Who then is this? (1:1–8:26)" } },
+    { id: 'curious/151-a-day-in-capernaum', reason: { zh: '相关一课 · 迦百农的一天：打鱼的人、会堂、彼得的岳母和清早的祷告', en: "Related lesson · A day in Capernaum: fishermen, the synagogue, Peter's mother-in-law, and prayer before dawn" } },
+    { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
+    { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '相关一课 · 旷野四十天：耶稣受试探', en: "Related lesson · Forty days in the wilderness: the temptation of Jesus" } },
   ],
 };
 
