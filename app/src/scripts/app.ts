@@ -4978,13 +4978,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/463-1-corinthians-15', reason: { zh: '读深一点 · 读哥林多前书 15 章：基督已经从死里复活', en: "Going deeper · Reading 1 Corinthians 15: Christ has been raised from the dead" } },
   ],
   'deeper/473-matthew-18': [
-    { id: 'deeper/320-matthew-28', reason: { zh: '接着读 · 读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒', en: "Next · Reading Matthew 28: he is not here, he has risen; go and make disciples of all nations" } },
     { id: 'deeper/71-guide-matthew', reason: { zh: '背景 · 逐卷导读：马太福音', en: "Background · Book guide: Matthew" } },
     { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
     { id: 'new/38-conflict-in-church', reason: { zh: '动手做 · 教会里有矛盾的时候', en: "Try it · When there is conflict in the church" } },
     { id: 'new/48-hurt-in-church', reason: { zh: '相关问题 · 在教会里受了伤怎么办？', en: "Related question · What if you have been hurt in church?" } },
     { id: 'curious/112-two-parables-of-grace', reason: { zh: '相关一课 · 葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻', en: "Related lesson · The vineyard workers and the unforgiving servant: two parables of grace" } },
     { id: 'deeper/369-luke-15', reason: { zh: '相关一课 · 读路加福音 15 章：失羊、失钱、失儿子，天上的欢喜', en: "Related lesson · Reading Luke 15: the lost sheep, the lost coin, the lost son, and joy in heaven" } },
+    { id: 'deeper/512-matthew-25', reason: { zh: '接着读 · 读马太福音 25 章：警醒、忠心，做在最小的一个身上', en: "Next · Reading Matthew 25: watchful, faithful, done to the least of these" } },
   ],
   'deeper/474-mark-1': [
     { id: 'deeper/470-luke-1', reason: { zh: '接着读 · 读路加福音 1 章：马利亚的顺服和两首赞美诗', en: "Next · Reading Luke 1: Mary's yes and two songs of praise" } },
@@ -5242,6 +5242,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
     { id: 'deeper/86-guide-ruth-esther', reason: { zh: '背景 · 逐卷导读：路得记和以斯帖记', en: "Background · Book guide: Ruth and Esther" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+  ],
+  'deeper/512-matthew-25': [
+    { id: 'deeper/320-matthew-28', reason: { zh: '接着读 · 读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒', en: "Next · Reading Matthew 28: he is not here, he has risen; go and make disciples of all nations" } },
+    { id: 'curious/83-matthew-25', reason: { zh: '相关一课 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Related lesson · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
+    { id: 'deeper/30-the-return-of-christ', reason: { zh: '相关问题 · 基督再来和“千禧年”：几种末世观', en: "Related question · The return of Christ and the “millennium”: views of the end" } },
+    { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
   ],
 };
 
