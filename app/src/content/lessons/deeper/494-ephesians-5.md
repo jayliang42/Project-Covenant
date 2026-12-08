@@ -6,7 +6,7 @@ summary:
   zh: "以弗所书 5 章开头说：“你们该效法神，好像蒙慈爱的儿女一样。也要凭爱心行事，正如基督爱我们，为我们舍了自己。”保罗劝信徒“行事为人就当像光明的子女”，“要爱惜光阴”，“乃要被圣灵充满”，用诗章、颂词、灵歌彼此对说。最后一段讲夫妻关系，以“存敬畏基督的心，彼此顺服”开始。本课一段一段地读这一章。"
   en: "Ephesians 5 opens, “Be therefore imitators of God, as beloved children. Walk in love, even as Christ also loved us and gave himself up for us.” Paul urges believers to “Walk as children of light,” to redeem the time, and to “be filled with the Spirit,” speaking to one another in psalms, hymns, and spiritual songs. The last section speaks of husbands and wives, beginning with “subjecting yourselves to one another in the fear of Christ.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 159
+order: 160
 minutes: 8
 status: published
 review: checked

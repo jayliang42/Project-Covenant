@@ -4103,7 +4103,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/361-john-20': [
     { id: 'curious/59-after-the-resurrection', reason: { zh: '相关一课 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Related lesson · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Related question · Did Jesus really rise? How historians look at the evidence" } },
-    { id: 'deeper/496-acts-1', reason: { zh: '接着读 · 读使徒行传 1 章：你们要作我的见证，直到地极', en: "Next · Reading Acts 1: you will be my witnesses to the ends of the earth" } },
+    { id: 'deeper/507-john-21', reason: { zh: '接着读 · 读约翰福音 21 章：你爱我吗？你跟从我吧', en: "Next · Reading John 21: do you love me? Follow me" } },
   ],
   'deeper/362-1-john-3': [
     { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
@@ -5211,6 +5211,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/78-guide-deuteronomy', reason: { zh: '背景 · 逐卷导读：申命记', en: "Background · Book guide: Deuteronomy" } },
     { id: 'deeper/359-romans-10', reason: { zh: '相关一课 · 读罗马书 10 章：口里认耶稣为主，心里信神叫他复活', en: "Related lesson · Reading Romans 10: confess Jesus as Lord, believe God raised him from the dead" } },
     { id: 'seeking/58-foreknowledge-and-freedom', reason: { zh: '相关问题 · 神如果预先知道一切，人还有自由吗？', en: "Related question · If God knows everything in advance, are we still free?" } },
+  ],
+  'deeper/507-john-21': [
+    { id: 'deeper/496-acts-1', reason: { zh: '接着读 · 读使徒行传 1 章：你们要作我的见证，直到地极', en: "Next · Reading Acts 1: you will be my witnesses to the ends of the earth" } },
+    { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
+    { id: 'curious/59-after-the-resurrection', reason: { zh: '背景 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Background · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
+    { id: 'new/109-envy', reason: { zh: '相关一课 · 嫉妒的时候：看见别人比我好', en: "Related lesson · When envy rises: seeing others doing better than me" } },
   ],
 };
 
