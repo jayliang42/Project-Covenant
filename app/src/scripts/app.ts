@@ -4661,8 +4661,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/126-brothers-and-sisters', reason: { zh: '相关一课 · 兄弟姊妹之间：从该隐和亚伯到“弟兄和睦同居”', en: "Related lesson · Between brothers and sisters: from Cain and Abel to “brothers living together in unity”" } },
   ],
   'deeper/434-psalm-146': [
-    { id: 'deeper/340-job-38-42', reason: { zh: '接着读 · 读约伯记 38–42 章：耶和华从旋风中回答约伯', en: "Next · Reading Job 38–42: Yahweh answers Job out of the whirlwind" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
+    { id: 'deeper/490-psalm-136', reason: { zh: '接着读 · 读诗篇 136 篇：他的慈爱永远长存', en: "Next · Reading Psalm 136: his loving kindness endures forever" } },
   ],
   'deeper/435-samuel-pollard': [
     { id: 'deeper/391-calvin-mateer', reason: { zh: '接着读 · 狄考文：登州的教书先生和官话《和合本》的翻译', en: "Next · Calvin Mateer: the teacher of Dengzhou and the Mandarin Union Version" } },
@@ -5096,6 +5096,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/138-sayings-from-the-cross', reason: { zh: '相关一课 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Related lesson · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
     { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
+  ],
+  'deeper/490-psalm-136': [
+    { id: 'deeper/340-job-38-42', reason: { zh: '接着读 · 读约伯记 38–42 章：耶和华从旋风中回答约伯', en: "Next · Reading Job 38–42: Yahweh answers Job out of the whirlwind" } },
+    { id: 'new/39-giving-thanks', reason: { zh: '动手做 · 感恩：不可忘记他的一切恩惠', en: "Try it · Giving thanks: do not forget all his benefits" } },
+    { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
+    { id: 'deeper/413-exodus-14-15', reason: { zh: '背景 · 读出埃及记 14–15 章：过红海和摩西的歌', en: "Background · Reading Exodus 14–15: crossing the sea and the song of Moses" } },
+    { id: 'deeper/347-the-love-of-god', reason: { zh: '读深一点 · 神的爱：“神就是爱”是什么意思', en: "Going deeper · The love of God: what “God is love” means" } },
   ],
 };
 

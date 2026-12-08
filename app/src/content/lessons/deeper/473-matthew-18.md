@@ -6,7 +6,7 @@ summary:
   zh: "马太福音 18 章是耶稣关于门徒群体生活的教导。门徒问：“天国里谁是最大的？”耶稣叫一个小孩子站在当中。他警告不可使“小子”跌倒，讲了一百只羊里找回一只的比喻，又教导弟兄得罪人时怎样处理。彼得问要饶恕几次，耶稣说“到七十个七次”，并讲了不饶恕人的仆人的比喻。本课一段一段地读这一章。"
   en: "Matthew 18 is Jesus' teaching on life in the community of disciples. The disciples ask, “Who then is greatest in the Kingdom of Heaven?” Jesus sets a little child among them. He warns against causing “little ones” to stumble, tells of the shepherd who leaves the ninety-nine to find one lost sheep, and teaches what to do when a brother sins against you. When Peter asks how often to forgive, Jesus answers “until seventy times seven” and tells the parable of the unforgiving servant. This lesson reads the chapter section by section."
 unit: reading-books
-order: 101
+order: 102
 minutes: 8
 status: published
 review: checked
