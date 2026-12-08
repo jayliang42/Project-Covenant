@@ -6,7 +6,7 @@ summary:
   zh: "以弗所书前三章讲神在基督里为我们成就的事，从第 4 章开始讲“行事为人就当与蒙召的恩相称”。保罗劝信徒竭力保守合一：一个身体、一位圣灵、一主、一信、一洗；基督赐下各样恩赐，叫教会在爱中长大；信徒要脱去旧人、穿上新人，说实话、不含怒到日落、彼此饶恕。本课一段一段地读这一章。"
   en: "The first three chapters of Ephesians describe what God has done for us in Christ; from chapter 4 Paul turns to walking “worthily of the calling with which you were called.” He urges believers to keep the unity of the Spirit: one body, one Spirit, one Lord, one faith, one baptism; Christ gives gifts so the church grows up in love; believers are to put off the old self and put on the new, speak the truth, not let the sun go down on their anger, and forgive one another. This lesson reads the chapter section by section."
 unit: reading-books
-order: 151
+order: 152
 minutes: 7
 status: published
 review: checked

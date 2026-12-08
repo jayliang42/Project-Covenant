@@ -6,7 +6,7 @@ summary:
   zh: "以弗所书 1 章一开头就是一长段赞美：神在基督里拣选我们、预定我们得儿子的名分、借爱子的血救赎我们、叫我们知道他旨意的奥秘，又赐下圣灵作印记。接着保罗为读者祷告，求神照明他们心中的眼睛。本课一段一段地读这一章，也说明“拣选”和“预定”在基督徒中有不同的理解。"
   en: "Ephesians 1 opens with a long burst of praise: in Christ God chose us, predestined us for adoption, redeemed us through the blood of his Beloved, made known the mystery of his will, and sealed us with the Holy Spirit. Paul then prays that God will enlighten the eyes of his readers' hearts. This lesson reads the chapter section by section, and notes that Christians understand “choosing” and “predestining” in different ways."
 unit: reading-books
-order: 148
+order: 149
 minutes: 8
 status: published
 review: checked

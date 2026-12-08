@@ -64,5 +64,5 @@ Paul does not pretend to be strong. He tells of the affliction that came upon th
 
 ## 在基督都是是的 | Yes in Christ
 
-有人批评保罗改变行程，说话反复。保罗回答，神的应许不会忽是忽非：“神的应许，不论有多少，在基督都是是的。所以借着他也都是实在（实在：原文是阿们）的”（林后 1:20）。神“又用印印了我们，并赐圣灵在我们心里作凭据”（林后 1:22）。“读哥林多后书 4 章：宝贝放在瓦器里”一课接着读哥林多后书。<br>
-Some criticized Paul for changing his travel plans, as if his word wavered. Paul answers that God's promises do not waver: in Christ every promise of God is “Yes,” and through him comes the “Amen” (2 Corinthians 1:20). God “also sealed us, and gave us the down payment of the Spirit in our hearts” (2 Corinthians 1:22). The lesson on 2 Corinthians 4 reads on in 2 Corinthians.
+有人批评保罗改变行程，说话反复。保罗回答，神的应许不会忽是忽非：“神的应许，不论有多少，在基督都是是的。所以借着他也都是实在（实在：原文是阿们）的”（林后 1:20）。神“又用印印了我们，并赐圣灵在我们心里作凭据”（林后 1:22）。“读哥林多后书 3 章：新约的执事，荣上加荣”一课接着读哥林多后书。<br>
+Some criticized Paul for changing his travel plans, as if his word wavered. Paul answers that God's promises do not waver: in Christ every promise of God is “Yes,” and through him comes the “Amen” (2 Corinthians 1:20). God “also sealed us, and gave us the down payment of the Spirit in our hearts” (2 Corinthians 1:22). The lesson on 2 Corinthians 3 reads on in 2 Corinthians.

@@ -4807,10 +4807,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/468-acts-9', reason: { zh: '接着读 · 读使徒行传 9 章：扫罗遇见主，亚拿尼亚和巴拿巴接纳他', en: "Next · Reading Acts 9: Saul meets the Lord, and Ananias and Barnabas take him in" } },
   ],
   'deeper/450-2-corinthians-1': [
-    { id: 'deeper/222-2-corinthians-4', reason: { zh: '接着读 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Next · Reading 2 Corinthians 4: treasure in clay vessels" } },
     { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+    { id: 'deeper/492-2-corinthians-3', reason: { zh: '接着读 · 读哥林多后书 3 章：新约的执事，荣上加荣', en: "Next · Reading 2 Corinthians 3: ministers of a new covenant, from glory to glory" } },
   ],
   'deeper/451-1-john-1': [
     { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
@@ -5109,6 +5109,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/56-disagreeing-in-love', reason: { zh: '背景 · 在次要的事上意见不同：罗马书 14 章', en: "Background · Disagreeing on secondary matters: Romans 14" } },
     { id: 'new/47-hope', reason: { zh: '相关一课 · 盼望：灵魂的锚', en: "Related lesson · Hope: an anchor for the soul" } },
     { id: 'deeper/429-2-corinthians-8-9', reason: { zh: '相关一课 · 读哥林多后书 8–9 章：捐得乐意的人是神所喜爱的', en: "Related lesson · Reading 2 Corinthians 8–9: God loves a cheerful giver" } },
+  ],
+  'deeper/492-2-corinthians-3': [
+    { id: 'deeper/222-2-corinthians-4', reason: { zh: '接着读 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Next · Reading 2 Corinthians 4: treasure in clay vessels" } },
+    { id: 'deeper/232-jeremiah-31', reason: { zh: '背景 · 读耶利米书 31 章：我以永远的爱爱你，要另立新约', en: "Background · Reading Jeremiah 31: an everlasting love and a new covenant" } },
+    { id: 'curious/143-the-golden-calf', reason: { zh: '相关一课 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Related lesson · The golden calf and Moses' prayer: a merciful and gracious God" } },
+    { id: 'new/25-growing-in-character', reason: { zh: '相关一课 · 品格的成长：圣灵所结的果子', en: "Related lesson · Growing in character: the fruit of the Spirit" } },
   ],
 };
 
