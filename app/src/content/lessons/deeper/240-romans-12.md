@@ -6,7 +6,7 @@ summary:
   zh: "罗马书前 11 章讲神的怜悯，12 章以“所以”开始：“我以神的慈悲劝你们，将身体献上，当作活祭。”接着保罗讲心意更新、按恩赐彼此服事、爱人不可虚假，一直讲到怎样对待逼迫我们的人：“你不可为恶所胜，反要以善胜恶。”本课一段一段地读这一章，看恩典怎样落实为日常的样子。"
   en: "The first eleven chapters of Romans speak of God's mercy; chapter 12 begins with “therefore”: “I urge you, brothers, by the mercies of God, to present your bodies a living sacrifice.” Paul goes on to the renewing of the mind, serving one another with our gifts, and sincere love, all the way to how we treat those who persecute us: “Don’t be overcome by evil, but overcome evil with good.” This lesson reads the chapter section by section and sees how grace takes everyday shape."
 unit: reading-books
-order: 110
+order: 111
 minutes: 7
 status: published
 review: checked

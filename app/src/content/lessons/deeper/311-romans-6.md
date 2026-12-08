@@ -76,5 +76,5 @@ Paul asks again whether being under grace means we may sin, and again answers, �
 保罗问：“你们现今所看为羞耻的事，当日有什么果子呢？那些事的结局就是死”（罗 6:21）。可是现在，信徒“作了神的奴仆，就有成圣的果子，那结局就是永生”（罗 6:22）。<br>
 Paul asks, “What fruit then did you have at that time in the things of which you are now ashamed? For the end of those things is death” (Romans 6:21). But now, Paul tells believers, “having become servants of God, you have your fruit of sanctification and the result of eternal life” (Romans 6:22).
 
-这一章的最后一句是：“因为罪的工价乃是死；惟有神的恩赐，在我们的主基督耶稣里，乃是永生”（罗 6:23）。死是挣来的工价，永生却是白白的恩赐。“读罗马书 8 章：没有定罪，也没有隔绝”一课接着读下去。<br>
-The chapter ends: “For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord” (Romans 6:23). Death is a wage that is earned; eternal life is a free gift. The lesson on Romans 8 reads on.
+这一章的最后一句是：“因为罪的工价乃是死；惟有神的恩赐，在我们的主基督耶稣里，乃是永生”（罗 6:23）。死是挣来的工价，永生却是白白的恩赐。“读罗马书 7 章：我所愿意的善，我反不做”一课接着读下去。<br>
+The chapter ends: “For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord” (Romans 6:23). Death is a wage that is earned; eternal life is a free gift. The lesson on Romans 7 reads on.

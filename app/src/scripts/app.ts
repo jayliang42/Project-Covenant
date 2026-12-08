@@ -3632,9 +3632,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/24-paul', reason: { zh: '相关一课 · 保罗：从逼迫教会的人到使徒', en: "Related lesson · Paul: from persecutor of the church to apostle" } },
   ],
   'deeper/311-romans-6': [
-    { id: 'deeper/215-romans-8', reason: { zh: '接着读 · 读罗马书 8 章：没有定罪，也没有隔绝', en: "Next · Reading Romans 8: no condemnation, and no separation" } },
     { id: 'seeking/62-grace-and-continuing-in-sin', reason: { zh: '相关问题 · 恩典既然白白赐下，那我可以继续犯罪吗？', en: "Related question · If grace is free, can I just keep on sinning?" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
+    { id: 'deeper/465-romans-7', reason: { zh: '接着读 · 读罗马书 7 章：我所愿意的善，我反不做', en: "Next · Reading Romans 7: the good I want to do, I do not do" } },
   ],
   'new/106-when-plans-fail': [
     { id: 'new/70-using-time', reason: { zh: '接着读 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Next · Making the most of time: diligent, without being swallowed by busyness" } },
@@ -4917,6 +4917,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'deeper/211-psalm-32', reason: { zh: '相关一课 · 读诗篇 32 篇：得赦免其过的，这人是有福的', en: "Related lesson · Reading Psalm 32: blessed is he whose disobedience is forgiven" } },
+  ],
+  'deeper/465-romans-7': [
+    { id: 'deeper/215-romans-8', reason: { zh: '接着读 · 读罗马书 8 章：没有定罪，也没有隔绝', en: "Next · Reading Romans 8: no condemnation, and no separation" } },
+    { id: 'new/06-when-i-fail', reason: { zh: '相关问题 · 信主以后又犯错了，怎么办？', en: "Related question · What if I fail after coming to faith?" } },
+    { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
   ],
 };
 
