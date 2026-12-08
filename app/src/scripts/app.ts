@@ -4941,10 +4941,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/55-loneliness', reason: { zh: '相关一课 · 孤单的时候', en: "Related lesson · When you feel lonely" } },
   ],
   'deeper/468-acts-9': [
-    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
     { id: 'curious/111-paul-before-agrippa', reason: { zh: '相关一课 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Related lesson · Paul before King Agrippa: telling how he met Christ" } },
+    { id: 'deeper/513-acts-16', reason: { zh: '接着读 · 读使徒行传 16 章：过到马其顿来，半夜唱诗', en: "Next · Reading Acts 16: come over to Macedonia, singing at midnight" } },
   ],
   'deeper/469-hebrews-10': [
     { id: 'deeper/220-hebrews-11', reason: { zh: '接着读 · 读希伯来书 11 章：信就是所望之事的实底', en: "Next · Reading Hebrews 11: faith is assurance of things hoped for" } },
@@ -5248,6 +5248,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/83-matthew-25', reason: { zh: '相关一课 · 等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊', en: "Related lesson · Three parables about waiting for the Lord: the ten virgins, the talents, and the sheep and goats" } },
     { id: 'deeper/30-the-return-of-christ', reason: { zh: '相关问题 · 基督再来和“千禧年”：几种末世观', en: "Related question · The return of Christ and the “millennium”: views of the end" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
+  ],
+  'deeper/513-acts-16': [
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
+    { id: 'curious/71-philippi', reason: { zh: '相关一课 · 腓立比：一个城里的三个人', en: "Related lesson · Philippi: three people in one city" } },
+    { id: 'deeper/360-philippians-1', reason: { zh: '读深一点 · 读腓立比书 1 章：我活着就是基督', en: "Going deeper · Reading Philippians 1: for me to live is Christ" } },
+    { id: 'new/125-praise', reason: { zh: '动手做 · 赞美：为神是谁而称颂他', en: "Try it · Praise: honoring God for who he is" } },
   ],
 };
 
