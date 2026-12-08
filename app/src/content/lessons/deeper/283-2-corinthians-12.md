@@ -6,7 +6,7 @@ summary:
   zh: "哥林多有人夸自己的口才和属灵经历，看不起保罗。保罗说，他也可以夸，他曾被提到第三层天上；可是他选择夸自己的软弱。他身上有一根“刺”，三次求主挪去，主却对他说：“我的恩典够你用的，因为我的能力是在人的软弱上显得完全。”本课一段一段地读这一章。"
   en: "Some in Corinth boasted of their eloquence and spiritual experiences and looked down on Paul. Paul says he too could boast, for he was once caught up to the third heaven; yet he chooses to boast of his weakness. He had a “thorn in the flesh” and asked the Lord three times to remove it, but the Lord said, “My grace is sufficient for you, for my power is made perfect in weakness.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 160
+order: 161
 minutes: 6
 status: published
 review: checked

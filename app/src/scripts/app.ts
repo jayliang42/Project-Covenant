@@ -4338,7 +4338,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/387-luke-2': [
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '相关一课 · 耶稣的降生：圣诞节在纪念什么？', en: "Related lesson · The birth of Jesus: what does Christmas remember?" } },
     { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
-    { id: 'deeper/509-luke-10', reason: { zh: '接着读 · 读路加福音 10 章：谁是我的邻舍？不可少的只有一件', en: "Next · Reading Luke 10: who is my neighbor? One thing is needed" } },
+    { id: 'deeper/517-luke-5', reason: { zh: '接着读 · 读路加福音 5 章：把船开到水深之处，我来召罪人悔改', en: "Next · Reading Luke 5: put out into the deep; calling sinners to repentance" } },
   ],
   'deeper/388-john-10': [
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
@@ -5272,6 +5272,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/43-abraham-and-isaac', reason: { zh: '相关问题 · 神为什么叫亚伯拉罕献以撒？', en: "Related question · Why did God tell Abraham to offer Isaac?" } },
     { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
     { id: 'deeper/126-the-mountain-thread', reason: { zh: '读深一点 · 山的主线：从摩利亚山到“一座高大的山”', en: "Going deeper · The mountain thread: from Mount Moriah to “a great and high mountain”" } },
+  ],
+  'deeper/517-luke-5': [
+    { id: 'deeper/509-luke-10', reason: { zh: '接着读 · 读路加福音 10 章：谁是我的邻舍？不可少的只有一件', en: "Next · Reading Luke 10: who is my neighbor? One thing is needed" } },
+    { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
+    { id: 'curious/119-the-paralysed-man', reason: { zh: '相关一课 · 从房顶缒下来的瘫子：朋友的信心和赦罪的权柄', en: "Related lesson · The paralysed man let down through the roof: friends' faith and the authority to forgive" } },
+    { id: 'deeper/245-tax-collectors', reason: { zh: '背景 · 税吏：被看作罪人的同胞', en: "Background · Tax collectors: neighbours counted as sinners" } },
   ],
 };
 

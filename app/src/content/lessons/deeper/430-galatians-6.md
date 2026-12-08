@@ -6,7 +6,7 @@ summary:
   zh: "加拉太书 6 章是这封信的结尾。保罗教导信徒用温柔的心挽回被过犯所胜的人，“你们各人的重担要互相担当”；又提醒“人种的是什么，收的也是什么”，所以“我们行善，不可丧志”。最后他亲手写下大字：“我断不以别的夸口，只夸我们主耶稣基督的十字架”。本课一段一段地读这一章。"
   en: "Galatians 6 closes the letter. Paul teaches believers to restore those caught in a fault with gentleness, and to “bear one another’s burdens”; he reminds them that “whatever a man sows, that he will also reap,” so “let’s not be weary in doing good.” Finally, writing in large letters with his own hand, he says, “But far be it from me to boast, except in the cross of our Lord Jesus Christ.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 164
+order: 165
 minutes: 7
 status: published
 review: checked
