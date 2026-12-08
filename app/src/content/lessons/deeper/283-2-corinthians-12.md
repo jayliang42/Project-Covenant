@@ -74,5 +74,5 @@ Paul concludes, “Most gladly therefore I will rather glory in my weaknesses, t
 这不是说软弱本身是好的，也不是叫人去找苦吃。保罗是说，人的软弱成了神显出能力的地方。他在前面也说过：“我们有这宝贝放在瓦器里，要显明这莫大的能力是出于神，不是出于我们”（林后 4:7）。<br>
 This does not mean weakness is good in itself, nor does it tell us to seek out suffering. Paul means that human weakness becomes the place where God's power is shown. He said earlier, “we have this treasure in clay vessels” (2 Corinthians 4:7).
 
-“读哥林多后书 4 章：宝贝放在瓦器里”一课读前面的经文，“逐卷导读：哥林多后书”一课介绍整封信，“祷告好像没有回应的时候”一课讲祷告没有照所求得到回应时怎么办。<br>
-The lesson on 2 Corinthians 4 reads an earlier passage, the book guide to 2 Corinthians introduces the whole letter, and the lesson on unanswered prayer discusses what to do when prayer is not answered as we asked.
+“读哥林多后书 4 章：宝贝放在瓦器里”一课读前面的经文，“逐卷导读：哥林多后书”一课介绍整封信，“祷告好像没有回应的时候”一课讲祷告没有照所求得到回应时怎么办，“读加拉太书 1 章：没有别的福音，神施恩召我”一课接着读保罗书信。<br>
+The lesson on 2 Corinthians 4 reads an earlier passage, the book guide to 2 Corinthians introduces the whole letter, the lesson on unanswered prayer discusses what to do when prayer is not answered as we asked, and the lesson on Galatians 1 reads on in Paul's letters.

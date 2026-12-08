@@ -3275,7 +3275,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
     { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
-    { id: 'deeper/366-galatians-2', reason: { zh: '接着读 · 读加拉太书 2 章：当面抵挡彼得，与基督同钉十字架', en: "Next · Reading Galatians 2: opposing Peter to his face, crucified with Christ" } },
+    { id: 'deeper/527-galatians-1', reason: { zh: '接着读 · 读加拉太书 1 章：没有别的福音，神施恩召我', en: "Next · Reading Galatians 1: no other gospel; God called me by his grace" } },
   ],
   'deeper/284-psalm-27': [
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
@@ -5328,6 +5328,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/162-the-unknown-god', reason: { zh: '相关一课 · 亚略巴古的讲论：保罗向雅典人讲“未识之神”', en: "Related lesson · The speech at the Areopagus: Paul tells the Athenians about the “unknown god”" } },
     { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '背景 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Background · Paul in Athens: Stoics, Epicureans, and the gospel" } },
     { id: 'curious/127-thessalonica-and-berea', reason: { zh: '相关一课 · 帖撒罗尼迦和庇哩亚：天天考查圣经', en: "Related lesson · Thessalonica and Berea: examining the Scriptures daily" } },
+  ],
+  'deeper/527-galatians-1': [
+    { id: 'deeper/366-galatians-2', reason: { zh: '接着读 · 读加拉太书 2 章：当面抵挡彼得，与基督同钉十字架', en: "Next · Reading Galatians 2: opposing Peter to his face, crucified with Christ" } },
+    { id: 'deeper/68-guide-galatians', reason: { zh: '背景 · 逐卷导读：加拉太书', en: "Background · Book guide: Galatians" } },
+    { id: 'curious/24-paul', reason: { zh: '相关一课 · 保罗：从逼迫教会的人到使徒', en: "Related lesson · Paul: from persecutor of the church to apostle" } },
   ],
 };
 
