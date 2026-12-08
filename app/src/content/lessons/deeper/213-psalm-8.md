@@ -6,7 +6,7 @@ summary:
   zh: "“我观看你指头所造的天，并你所陈设的月亮星宿，便说：人算什么，你竟顾念他？”诗篇 8 篇的诗人仰望夜空，觉得人很渺小；可是他又说，神赐人荣耀尊贵为冠冕，派人管理神手所造的。这篇诗开头和结尾是同一句赞美。希伯来书引用它来讲耶稣。本课一段一段地读这篇诗，看人在宇宙中的位置。"
   en: "“When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained; what is man, that you think of him?” The psalmist of Psalm 8 looks up at the night sky and feels how small human beings are; yet he also says that God has crowned them with glory and honor and made them rulers over the works of his hands. The psalm begins and ends with the same words of praise. Hebrews quotes it to speak of Jesus. This lesson reads the psalm section by section and considers the place of human beings in the universe."
 unit: reading-books
-order: 45
+order: 46
 minutes: 6
 status: published
 review: checked

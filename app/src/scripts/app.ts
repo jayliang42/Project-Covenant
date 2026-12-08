@@ -3246,11 +3246,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '相关一课 · 圣殿主线：神要与人同住', en: "Related lesson · The temple thread: God wants to live among his people" } },
   ],
   'deeper/279-psalm-73': [
-    { id: 'deeper/211-psalm-32', reason: { zh: '接着读 · 读诗篇 32 篇：得赦免其过的，这人是有福的', en: "Next · Reading Psalm 32: blessed is he whose disobedience is forgiven" } },
     { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '相关问题 · 为什么恶人亨通，好人受苦？', en: "Related question · Why do the wicked prosper while good people suffer?" } },
     { id: 'new/45-contentment', reason: { zh: '相关一课 · 知足：不再和别人比', en: "Related lesson · Contentment: no longer comparing" } },
     { id: 'new/40-praying-the-psalms', reason: { zh: '动手做 · 用诗篇祷告', en: "Try it · Praying the Psalms" } },
     { id: 'new/109-envy', reason: { zh: '动手做 · 嫉妒的时候：看见别人比我好', en: "Try it · When envy rises: seeing others doing better than me" } },
+    { id: 'deeper/466-psalm-77', reason: { zh: '接着读 · 读诗篇 77 篇：难道主要永远丢弃我吗？', en: "Next · Reading Psalm 77: will the Lord reject us forever?" } },
   ],
   'deeper/280-psalm-130': [
     { id: 'deeper/149-songs-of-ascents', reason: { zh: '背景 · 上行之诗：诗篇 120–134 篇', en: "Background · The Songs of Ascents: Psalms 120–134" } },
@@ -4923,6 +4923,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/06-when-i-fail', reason: { zh: '相关问题 · 信主以后又犯错了，怎么办？', en: "Related question · What if I fail after coming to faith?" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
+  ],
+  'deeper/466-psalm-77': [
+    { id: 'deeper/211-psalm-32', reason: { zh: '接着读 · 读诗篇 32 篇：得赦免其过的，这人是有福的', en: "Next · Reading Psalm 32: blessed is he whose disobedience is forgiven" } },
+    { id: 'deeper/413-exodus-14-15', reason: { zh: '背景 · 读出埃及记 14–15 章：过红海和摩西的歌', en: "Background · Reading Exodus 14–15: crossing the sea and the song of Moses" } },
+    { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+    { id: 'deeper/210-psalms-42-43', reason: { zh: '相关一课 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Related lesson · Reading Psalms 42–43: why are you in despair, my soul?" } },
+    { id: 'deeper/398-psalm-13', reason: { zh: '相关一课 · 读诗篇 13 篇：耶和华啊，你忘记我要到几时呢？', en: "Related lesson · Reading Psalm 13: How long, Yahweh? Will you forget me forever?" } },
   ],
 };
 

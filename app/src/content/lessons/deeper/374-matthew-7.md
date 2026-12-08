@@ -6,7 +6,7 @@ summary:
   zh: "马太福音 7 章是登山宝训的最后一部分：不要论断人，先去掉自己眼中的梁木；祈求、寻找、叩门；你们愿意人怎样待你们，你们也要怎样待人；要进窄门；凭着果子认出假先知；最后是两个盖房子的人，一个盖在磐石上，一个盖在沙土上。本课一段一段地读这一章。"
   en: "Matthew 7 is the last part of the Sermon on the Mount: before judging, first remove the beam from your own eye; ask, seek, knock; do to others what you would have them do to you; enter by the narrow gate; recognize false prophets by their fruit; and finally two builders, one who built on the rock and one who built on the sand. This lesson reads the chapter section by section."
 unit: reading-books
-order: 81
+order: 82
 minutes: 8
 status: published
 review: checked

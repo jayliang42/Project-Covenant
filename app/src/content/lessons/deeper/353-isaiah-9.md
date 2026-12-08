@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚书 9 章写给一个在战争和黑暗中的百姓：北方的西布伦地和拿弗他利地曾被藐视，神却应许那里要看见大光。为什么？“因有一婴孩为我们而生；有一子赐给我们。”他的名称为“奇妙策士、全能的神、永在的父、和平的君”，要在大卫的宝座上以公平公义治理，直到永远。马太福音说，耶稣在加利利开始传道，应验了这段话。本课一段一段地读这一章。"
   en: "Isaiah 9 speaks to a people in war and darkness: the northern lands of Zebulun and Naphtali had been brought into contempt, yet God promised that they would see a great light. Why? “For a child is born to us. A son is given to us.” His name will be called “Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace,” and he will reign on David's throne with justice and righteousness forever. Matthew says that when Jesus began preaching in Galilee, these words were fulfilled. This lesson reads the passage section by section."
 unit: reading-books
-order: 55
+order: 56
 minutes: 7
 status: published
 review: checked
