@@ -6,7 +6,7 @@ summary:
   zh: "士师记 6–7 章，以色列受米甸人欺压，基甸躲在酒醡里打麦子。耶和华的使者对他说：“大能的勇士啊，耶和华与你同在！”基甸却问：“耶和华若与我们同在，我们何致遭遇这一切事呢？”他觉得自己“至微小”，又用羊毛求证据。神把他的军队从三万二千人减到三百人，“免得以色列人向我夸大”。本课一段一段地读这两章。"
   en: "In Judges 6–7, Israel is oppressed by Midian, and Gideon is threshing wheat hidden in a winepress. The angel of the Lord says to him, “Yahweh is with you, you mighty man of valor!” Gideon asks, “if Yahweh is with us, why then has all this happened to us?” He feels he is the least in his family and asks for signs with a fleece. God reduces his army from thirty-two thousand to three hundred, lest Israel boast that its own hand saved it. This lesson reads the two chapters section by section."
 unit: reading-books
-order: 23
+order: 24
 minutes: 7
 status: published
 review: checked

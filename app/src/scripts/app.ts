@@ -4756,7 +4756,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/38-why-animal-sacrifices', reason: { zh: '相关问题 · 旧约为什么要杀动物献祭？', en: "Related question · Why did the Old Testament require animal sacrifices?" } },
     { id: 'deeper/99-the-lamb-thread', reason: { zh: '读深一点 · 羔羊主线：从亚伯的献祭到启示录的羔羊', en: "Going deeper · The lamb thread: from Abel's offering to the Lamb of Revelation" } },
     { id: 'deeper/385-the-ark-thread', reason: { zh: '相关一课 · 约柜的主线：从施恩座到“在他殿中现出他的约柜”', en: "Related lesson · The ark thread: from the mercy seat to “the ark of the Lord's covenant was seen in his temple”" } },
-    { id: 'deeper/442-numbers-6', reason: { zh: '接着读 · 读民数记 6 章：拿细耳人的愿和亚伦的祝福', en: "Next · Reading Numbers 6: the Nazirite vow and Aaron's blessing" } },
+    { id: 'deeper/547-leviticus-19', reason: { zh: '接着读 · 读利未记 19 章：你们要圣洁，要爱人如己', en: "Next · Reading Leviticus 19: be holy; love your neighbor as yourself" } },
   ],
   'deeper/442-numbers-6': [
     { id: 'deeper/97-guide-numbers', reason: { zh: '背景 · 逐卷导读：民数记', en: "Background · Book guide: Numbers" } },
@@ -5438,6 +5438,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/546-nehemiah-4': [
     { id: 'deeper/307-nehemiah-8', reason: { zh: '接着读 · 读尼希米记 8 章：清清楚楚地念，讲明意思', en: "Next · Reading Nehemiah 8: reading distinctly and giving the sense" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '相关一课 · 恩赐和服事：每个人都有用处', en: "Related lesson · Gifts and serving: everyone has a part" } },
+  ],
+  'deeper/547-leviticus-19': [
+    { id: 'deeper/442-numbers-6', reason: { zh: '接着读 · 读民数记 6 章：拿细耳人的愿和亚伦的祝福', en: "Next · Reading Numbers 6: the Nazirite vow and Aaron's blessing" } },
+    { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
+    { id: 'deeper/509-luke-10', reason: { zh: '相关一课 · 读路加福音 10 章：谁是我的邻舍？不可少的只有一件', en: "Related lesson · Reading Luke 10: who is my neighbor? One thing is needed" } },
+    { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
   ],
 };
 

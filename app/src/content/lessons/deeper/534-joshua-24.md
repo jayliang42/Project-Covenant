@@ -6,7 +6,7 @@ summary:
   zh: "约书亚记 24 章，年老的约书亚在示剑召集以色列众人，回顾神从亚伯拉罕到进迦南的带领：“我赐给你们地土，非你们所修治的。”然后他说：“今日就可以选择所要事奉的……至于我和我家，我们必定事奉耶和华。”百姓说要事奉耶和华，约书亚就与他们立约，立一块大石头作见证。本课一段一段地读这一章。"
   en: "In Joshua 24, the aged Joshua gathers all Israel at Shechem and recounts God's leading from Abraham to the conquest of Canaan: “I gave you a land on which you had not labored.” Then he says, “choose today whom you will serve ... but as for me and my house, we will serve Yahweh.” The people say they will serve the Lord, and Joshua makes a covenant with them and sets up a great stone as a witness. This lesson reads the chapter section by section."
 unit: reading-books
-order: 22
+order: 23
 minutes: 6
 status: published
 review: checked
