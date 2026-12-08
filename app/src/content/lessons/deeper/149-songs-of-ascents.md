@@ -6,7 +6,7 @@ summary:
   zh: "诗篇 120 到 134 篇这十五篇诗，每一篇开头都标着“上行之诗”。很多学者认为，这是朝圣的人上耶路撒冷过节时一路唱的诗。这组诗从“我在急难中求告耶和华”开始，到“你们当称颂耶和华”结束。本课介绍这组诗的背景和几种理解，并一篇一篇地读其中的重点。"
   en: "Psalms 120 to 134, fifteen psalms in all, each begin with the heading “A Song of Ascents.” Many scholars think pilgrims sang them on the way up to Jerusalem for the festivals. The collection begins with “In my distress, I cried to Yahweh” and ends with “Praise Yahweh.” This lesson introduces the background of the collection and several readings of it, and walks through key lines psalm by psalm."
 unit: reading-books
-order: 29
+order: 30
 minutes: 8
 status: published
 review: checked

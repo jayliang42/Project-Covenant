@@ -6,7 +6,7 @@ summary:
   zh: "耶利米说了很多审判的话，可是在 31 章，他传出一连串安慰：“我以永远的爱爱你”；拉结为儿女哀哭，神说“你末后必有指望”；最后是新约的应许：“我要将我的律法放在他们里面，写在他们心上……我要赦免他们的罪孽。”耶稣在最后的晚餐说：“这杯是用我血所立的新约。”本课一段一段地读这一章。"
   en: "Jeremiah spoke many words of judgment, yet in chapter 31 he brings a series of comforts: “I have loved you with an everlasting love”; Rachel weeps for her children, and God says, “There is hope for your latter end”; and finally the promise of a new covenant: “I will put my law in their inward parts, and I will write it in their heart ... for I will forgive their iniquity.” At the Last Supper Jesus said, “This cup is the new covenant in my blood.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 90
+order: 91
 minutes: 7
 status: published
 review: checked

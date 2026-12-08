@@ -5192,12 +5192,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/510-john-13', reason: { zh: '接着读 · 读约翰福音 13 章：爱他们到底，彼此洗脚', en: "Next · Reading John 13: loved to the end, washing one another's feet" } },
   ],
   'deeper/504-1-samuel-16': [
-    { id: 'deeper/376-2-samuel-7', reason: { zh: '接着读 · 读撒母耳记下 7 章：你要为我建殿吗？我要为你建立家室', en: "Next · Reading 2 Samuel 7: will you build me a house? I will build you a house" } },
     { id: 'curious/41-samuel-and-saul', reason: { zh: '背景 · 撒母耳和扫罗：以色列要一个王', en: "Background · Samuel and Saul: Israel asks for a king" } },
     { id: 'curious/21-david-and-the-psalms', reason: { zh: '相关一课 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Related lesson · David and the Psalms: a shepherd, a king, and his songs" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关问题 · 我的价值从哪里来？', en: "Related question · Where does my worth come from?" } },
     { id: 'deeper/287-the-heart-thread', reason: { zh: '读深一点 · 心的主线：从“石心”到“写在心上”', en: "Going deeper · The heart thread: from “the stony heart” to “written in their heart”" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+    { id: 'deeper/525-1-samuel-17', reason: { zh: '接着读 · 读撒母耳记上 17 章：大卫和歌利亚', en: "Next · Reading 1 Samuel 17: David and Goliath" } },
   ],
   'deeper/505-proverbs-4': [
     { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
@@ -5316,6 +5316,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/473-matthew-18', reason: { zh: '接着读 · 读马太福音 18 章：像小孩子，找迷羊，饶恕七十个七次', en: "Next · Reading Matthew 18: like a child, seeking the lost sheep, forgiving seventy times seven" } },
     { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '相关一课 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Related lesson · Five loaves and two fish: what are these among so many?" } },
     { id: 'curious/104-walking-on-the-water', reason: { zh: '相关一课 · 耶稣在海面上走：彼得的一步和“主啊，救我！”', en: "Related lesson · Jesus walks on the sea: Peter's step and “Lord, save me!”" } },
+    { id: 'new/80-courage', reason: { zh: '动手做 · 害怕的时候：“当刚强壮胆”', en: "Try it · When you are afraid: “Be strong and courageous”" } },
+  ],
+  'deeper/525-1-samuel-17': [
+    { id: 'deeper/376-2-samuel-7', reason: { zh: '接着读 · 读撒母耳记下 7 章：你要为我建殿吗？我要为你建立家室', en: "Next · Reading 2 Samuel 7: will you build me a house? I will build you a house" } },
+    { id: 'curious/144-david-and-goliath', reason: { zh: '相关一课 · 大卫和歌利亚：“争战的胜败全在乎耶和华”', en: "Related lesson · David and Goliath: “the battle is Yahweh’s”" } },
     { id: 'new/80-courage', reason: { zh: '动手做 · 害怕的时候：“当刚强壮胆”', en: "Try it · When you are afraid: “Be strong and courageous”" } },
   ],
 };
