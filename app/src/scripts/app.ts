@@ -3281,7 +3281,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
     { id: 'deeper/119-the-light-thread', reason: { zh: '读深一点 · 光的主线：从“要有光”到“不再有黑夜”', en: "Going deeper · The light thread: from “Let there be light” to “There will be no night”" } },
-    { id: 'deeper/285-psalm-91', reason: { zh: '接着读 · 读诗篇 91 篇：住在至高者隐密处的', en: "Next · Reading Psalm 91: he who dwells in the secret place of the Most High" } },
+    { id: 'deeper/487-psalm-30', reason: { zh: '接着读 · 读诗篇 30 篇：一宿虽然有哭泣，早晨便必欢呼', en: "Next · Reading Psalm 30: weeping may stay for the night, but joy comes in the morning" } },
   ],
   'curious/118-wedding-at-cana': [
     { id: 'deeper/244-weddings-in-the-bible', reason: { zh: '背景 · 圣经里的婚礼：许配、七日筵席和半夜迎接新郎', en: "Background · Weddings in the Bible: betrothal, seven-day feasts, and meeting the bridegroom at midnight" } },
@@ -5078,6 +5078,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/122-the-water-thread', reason: { zh: '读深一点 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Going deeper · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
     { id: 'deeper/278-revelation-21-22', reason: { zh: '相关一课 · 读启示录 21–22 章：看哪，神的帐幕在人间', en: "Related lesson · Reading Revelation 21–22: behold, God's dwelling is with people" } },
     { id: 'deeper/260-psalm-1', reason: { zh: '相关一课 · 读诗篇 1 篇：两条道路，一棵栽在溪水旁的树', en: "Related lesson · Reading Psalm 1: two ways, and a tree planted by streams of water" } },
+  ],
+  'deeper/487-psalm-30': [
+    { id: 'deeper/285-psalm-91', reason: { zh: '接着读 · 读诗篇 91 篇：住在至高者隐密处的', en: "Next · Reading Psalm 91: he who dwells in the secret place of the Most High" } },
+    { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'new/127-when-things-go-well', reason: { zh: '相关一课 · 日子顺利的时候：吃得饱足，不要忘记神', en: "Related lesson · When life goes well: full, and still remembering God" } },
   ],
 };
 

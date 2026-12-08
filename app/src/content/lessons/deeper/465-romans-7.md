@@ -6,7 +6,7 @@ summary:
   zh: "罗马书 7 章谈律法和罪。保罗说，信徒借着基督在律法上死了，归于那从死里复活的；律法本身是“圣洁、公义、良善的”，罪却借着诫命叫人死。接着是一段常被引用的挣扎：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做。”最后他喊出：“我真是苦啊！谁能救我脱离这取死的身体呢？感谢神，靠着我们的主耶稣基督就能脱离了。”本课一段一段地读这一章。"
   en: "Romans 7 speaks of the law and sin. Paul says believers have died to the law through Christ and now belong to the one raised from the dead; the law itself is “holy, and righteous, and good,” yet sin uses the commandment to bring death. Then comes an often-quoted struggle: “For the good which I desire, I don’t do; but the evil which I don’t desire, that I practice.” Finally he cries out, “What a wretched man I am! Who will deliver me out of the body of this death? I thank God through Jesus Christ, our Lord!” This lesson reads the chapter section by section."
 unit: reading-books
-order: 126
+order: 127
 minutes: 7
 status: published
 review: checked

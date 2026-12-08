@@ -6,7 +6,7 @@ summary:
   zh: "雅各书 4 章问：“你们中间的争战斗殴是从哪里来的呢？”雅各说，争吵来自心里的私欲。神“阻挡骄傲的人，赐恩给谦卑的人”，所以要顺服神，抵挡魔鬼，“你们亲近神，神就必亲近你们”。这一章也提醒那些计划明年要去哪里做生意的人：“你们的生命是什么呢？你们原来是一片云雾”，所以要说：“主若愿意”。本课一段一段地读这一章。"
   en: "James 4 asks, “Where do wars and fightings among you come from?” James says quarrels come from desires within. God “resists the proud, but gives grace to the humble,” so submit to God, resist the devil, and “Draw near to God, and he will draw near to you.” The chapter also challenges those planning next year's business trip: “For what is your life? For you are a vapor,” so we should say, “If the Lord wills.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 171
+order: 172
 minutes: 7
 status: published
 review: checked
