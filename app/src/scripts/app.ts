@@ -4124,9 +4124,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/62-seven-churches', reason: { zh: '相关一课 · 启示录里的七封信：写给七个教会', en: "Related lesson · The seven letters of Revelation: to seven churches" } },
   ],
   'deeper/366-galatians-2': [
-    { id: 'deeper/268-galatians-5', reason: { zh: '接着读 · 读加拉太书 5 章：在自由中顺着圣灵而行', en: "Next · Reading Galatians 5: walking by the Spirit in freedom" } },
     { id: 'deeper/108-union-with-christ', reason: { zh: '读深一点 · 在基督里：与基督联合', en: "Going deeper · In Christ: union with Christ" } },
     { id: 'curious/73-jerusalem-council', reason: { zh: '背景 · 耶路撒冷会议：外邦人要先守律法吗？', en: "Background · The Jerusalem council: must Gentiles keep the law first?" } },
+    { id: 'deeper/495-galatians-3', reason: { zh: '接着读 · 读加拉太书 3 章：因信称义，在基督里都成为一', en: "Next · Reading Galatians 3: justified by faith, all one in Christ" } },
   ],
   'curious/155-leah-and-rachel': [
     { id: 'curious/29-joseph', reason: { zh: '接着读 · 约瑟：被卖的弟弟和神的安排', en: "Next · Joseph: the brother who was sold, and God's purpose" } },
@@ -5130,6 +5130,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/31-marriage-family-and-singleness', reason: { zh: '相关一课 · 婚姻、家庭和单身', en: "Related lesson · Marriage, family, and singleness" } },
     { id: 'new/46-singing-together', reason: { zh: '相关一课 · 为什么唱诗：一起歌唱的信仰', en: "Related lesson · Why we sing: a faith that sings together" } },
     { id: 'deeper/294-keeping-the-vulnerable-safe', reason: { zh: '相关一课 · 保护孩子和弱势的人：让教会成为安全的地方', en: "Related lesson · Keeping children and vulnerable people safe: making church a safe place" } },
+  ],
+  'deeper/495-galatians-3': [
+    { id: 'deeper/268-galatians-5', reason: { zh: '接着读 · 读加拉太书 5 章：在自由中顺着圣灵而行', en: "Next · Reading Galatians 5: walking by the Spirit in freedom" } },
+    { id: 'new/135-galatians-part-1', reason: { zh: '背景 · 加拉太书（一）：别的福音，因信称义，在基督里都成为一（1–3 章）', en: "Background · Galatians (1): A different gospel, justified by faith, all one in Christ (chapters 1–3)" } },
+    { id: 'deeper/464-romans-4', reason: { zh: '相关一课 · 读罗马书 4 章：亚伯拉罕信神，这就算为他的义', en: "Related lesson · Reading Romans 4: Abraham believed God, and it was credited to him as righteousness" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
+    { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
   ],
 };
 
