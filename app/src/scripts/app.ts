@@ -5002,12 +5002,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/288-john-14', reason: { zh: '背景 · 读约翰福音 14 章：你们心里不要忧愁', en: "Background · Reading John 14: don't let your heart be troubled" } },
   ],
   'deeper/476-2-timothy-1': [
-    { id: 'deeper/343-2-timothy-3', reason: { zh: '接着读 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Next · Reading 2 Timothy 3: all Scripture is God-breathed" } },
     { id: 'new/138-2-timothy', reason: { zh: '背景 · 提摩太后书：在恩典上刚强，美好的仗已经打过（1–4 章）', en: "Background · 2 Timothy: be strong in grace; the good fight fought (chapters 1–4)" } },
     { id: 'curious/66-timothy', reason: { zh: '相关一课 · 提摩太：年轻的同工', en: "Related lesson · Timothy: a young co-worker" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
     { id: 'new/99-being-a-parent', reason: { zh: '相关一课 · 做父母的时候：爱、教导和交托', en: "Related lesson · When you are a parent: love, teaching, and entrusting" } },
     { id: 'curious/102-pauls-co-workers', reason: { zh: '相关一课 · 保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马', en: "Related lesson · Paul's co-workers: Epaphroditus, Epaphras, Onesiphorus, Mark, and Demas" } },
+    { id: 'deeper/501-2-timothy-2', reason: { zh: '接着读 · 读提摩太后书 2 章：在恩典上刚强，作无愧的工人', en: "Next · Reading 2 Timothy 2: strong in grace, a workman unashamed" } },
   ],
   'deeper/477-genesis-28': [
     { id: 'deeper/433-genesis-50', reason: { zh: '接着读 · 读创世记 50 章：你们的意思是要害我，但神的意思原是好的', en: "Next · Reading Genesis 50: you meant evil against me, but God meant it for good" } },
@@ -5171,6 +5171,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/24-paul', reason: { zh: '相关一课 · 保罗：从逼迫教会的人到使徒', en: "Related lesson · Paul: from persecutor of the church to apostle" } },
     { id: 'seeking/57-too-bad-to-be-forgiven', reason: { zh: '相关问题 · 我做过很坏的事，神还会接纳我吗？', en: "Related question · I have done terrible things. Will God still accept me?" } },
     { id: 'curious/66-timothy', reason: { zh: '背景 · 提摩太：年轻的同工', en: "Background · Timothy: a young co-worker" } },
+  ],
+  'deeper/501-2-timothy-2': [
+    { id: 'deeper/343-2-timothy-3', reason: { zh: '接着读 · 读提摩太后书 3 章：圣经都是神所默示的', en: "Next · Reading 2 Timothy 3: all Scripture is God-breathed" } },
+    { id: 'new/138-2-timothy', reason: { zh: '背景 · 提摩太后书：在恩典上刚强，美好的仗已经打过（1–4 章）', en: "Background · 2 Timothy: be strong in grace; the good fight fought (chapters 1–4)" } },
+    { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
+    { id: 'new/98-when-you-dont-understand', reason: { zh: '动手做 · 读经遇到看不懂的地方，怎么办？', en: "Try it · What to do when you don't understand a passage" } },
   ],
 };
 

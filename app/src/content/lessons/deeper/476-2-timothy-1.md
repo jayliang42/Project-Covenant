@@ -69,5 +69,5 @@ Paul recalls “the sincere faith that is in you, which lived first in your gran
 
 ## 被离弃，也被找着 | Deserted, and also sought out
 
-“凡在亚细亚的人都离弃我”（提后 1:15）。可是阿尼色弗“屡次使我畅快，不以我的锁链为耻”，在罗马的时候“殷勤地找我，并且找着了”（提后 1:16-17）。在别人离开的时候，一个愿意来探望的朋友十分宝贵。“保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马”一课讲了阿尼色弗，“读提摩太后书 3 章：圣经都是神所默示的”一课接着读提摩太后书。<br>
-“All who are in Asia turned away from me” (2 Timothy 1:15). Yet Onesiphorus “often refreshed me,” and when he was in Rome, “he sought me diligently and found me” (2 Timothy 1:16-17). When others walk away, a friend who comes to visit is precious. The lesson on Paul's co-workers tells about Onesiphorus, and the lesson on 2 Timothy 3 reads on in 2 Timothy.
+“凡在亚细亚的人都离弃我”（提后 1:15）。可是阿尼色弗“屡次使我畅快，不以我的锁链为耻”，在罗马的时候“殷勤地找我，并且找着了”（提后 1:16-17）。在别人离开的时候，一个愿意来探望的朋友十分宝贵。“保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马”一课讲了阿尼色弗，“读提摩太后书 2 章：在恩典上刚强，作无愧的工人”一课接着读提摩太后书。<br>
+“All who are in Asia turned away from me” (2 Timothy 1:15). Yet Onesiphorus “often refreshed me,” and when he was in Rome, “he sought me diligently and found me” (2 Timothy 1:16-17). When others walk away, a friend who comes to visit is precious. The lesson on Paul's co-workers tells about Onesiphorus, and the lesson on 2 Timothy 2 reads on in 2 Timothy.
