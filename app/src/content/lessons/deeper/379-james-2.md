@@ -6,7 +6,7 @@ summary:
   zh: "雅各书 2 章先讲不可按外貌待人：教会里不可重看穿华美衣服的人，轻看穷人；要遵守“爱人如己”这至尊的律法。接着雅各问：“若有人说自己有信心，却没有行为，有什么益处呢？”他用亚伯拉罕和喇合作例子，说“信心没有行为也是死的”。这一章和保罗说的“人称义是因着信”是什么关系，历来有几种理解。本课一段一段地读这一章。"
   en: "James 2 first teaches against partiality: the church must never honor the well-dressed and despise the poor; it is to keep the royal law, “You shall love your neighbor as yourself.” Then James asks, “What good is it, my brothers, if a man says he has faith, but has no works?” Using Abraham and Rahab as examples, he says that “faith apart from works is dead.” How this chapter relates to Paul's statement that a person is justified by faith has been understood in several ways. This lesson reads the chapter section by section."
 unit: reading-books
-order: 209
+order: 210
 minutes: 8
 status: published
 review: checked

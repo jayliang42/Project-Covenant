@@ -6,7 +6,7 @@ summary:
   zh: "“凡事都有定期，天下万务都有定时。”传道书 3 章用十四对“有时”描写人生：生和死、哭和笑、拆毁和建造。传道者又说，神“造万物，各按其时成为美好，又将永远安置在世人心里”，可是人不能参透神的作为。本课一段一段地读这一章，看它怎样帮助我们面对人生的起伏，以及人的有限。"
   en: "“For everything there is a season, and a time for every purpose under heaven.” Ecclesiastes 3 describes life in fourteen pairs of times: birth and death, weeping and laughing, tearing down and building up. The Preacher adds that God “has made everything beautiful in its time” and “has also set eternity in their hearts,” yet people cannot fathom God's work. This lesson reads the chapter section by section and sees how it helps us face life's changes and our own limits."
 unit: reading-books
-order: 70
+order: 71
 minutes: 6
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚书 35 章是一幅盼望的图画：“旷野和干旱之地必然欢喜；沙漠也必快乐；又像玫瑰开花。”先知对胆怯的人说：“你们要刚强，不要惧怕。”那时瞎子的眼必睁开，瘸子必跳跃像鹿。沙漠里要有一条“圣路”，耶和华救赎的民必歌唱归回锡安，“忧愁叹息尽都逃避”。本课一段一段地读这一章。"
   en: "Isaiah 35 is a picture of hope: “The wilderness and the dry land will be glad. The desert will rejoice and blossom like a rose.” The prophet tells the fearful, “Be strong! Don’t be afraid!” Then the eyes of the blind will be opened and the lame will leap like a deer. A highway called “The Holy Way” will run through the desert, and the Lord's ransomed will return to Zion with singing, as “sorrow and sighing will flee away.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 77
+order: 78
 minutes: 6
 status: published
 review: checked

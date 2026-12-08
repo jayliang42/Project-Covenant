@@ -6,7 +6,7 @@ summary:
   zh: "利未记 16 章讲赎罪日：每年七月初十，大祭司一年一次进入至圣所，把赎罪祭的血弹在施恩座上；又把两手按在另一只活羊的头上，承认以色列人一切的罪，把羊送到旷野。“因在这日要为你们赎罪，使你们洁净。”希伯来书说，基督“用自己的血，只一次进入圣所，成了永远赎罪的事”。本课一段一段地读这一章。"
   en: "Leviticus 16 describes the Day of Atonement: once a year, on the tenth day of the seventh month, the high priest entered the Most Holy Place and sprinkled the blood of the sin offering on the mercy seat; then he laid both hands on the head of a live goat, confessed over it all Israel's sins, and sent it into the wilderness. “for on this day shall atonement be made for you, to cleanse you.” Hebrews says that Christ, through his own blood, “entered in once for all into the Holy Place, having obtained eternal redemption.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 13
+order: 14
 minutes: 8
 status: published
 review: checked

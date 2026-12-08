@@ -6,7 +6,7 @@ summary:
   zh: "民数记 6 章前半讲拿细耳人的愿：无论男女，都可以许愿“离俗归耶和华”一段时间，不喝酒、不剃头、不挨近死尸。后半是神交给亚伦的祝福：“愿耶和华赐福给你，保护你。愿耶和华使他的脸光照你，赐恩给你。愿耶和华向你仰脸，赐你平安。”神说：“我也要赐福给他们。”本课一段一段地读这一章。"
   en: "The first half of Numbers 6 describes the Nazirite vow: any man or woman could vow “to separate himself to Yahweh” for a time, abstaining from wine, leaving the hair uncut, and avoiding contact with the dead. The second half is the blessing God gave Aaron: “Yahweh bless you, and keep you. Yahweh make his face to shine on you, and be gracious to you. Yahweh lift up his face toward you, and give you peace.” God says, “and I will bless them.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 14
+order: 15
 minutes: 7
 status: published
 review: checked

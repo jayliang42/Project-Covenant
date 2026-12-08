@@ -6,7 +6,7 @@ summary:
   zh: "加拉太书 3 章里，保罗问加拉太人：“你们受了圣灵，是因行律法呢？是因听信福音呢？”他用亚伯拉罕说明，“那以信为本的人，就是亚伯拉罕的子孙”。基督“为我们受了咒诅”，好叫亚伯拉罕的福临到外邦人。律法像“训蒙的师傅”，引人到基督那里。最后保罗说：“你们在基督耶稣里都成为一了。”本课一段一段地读这一章。"
   en: "In Galatians 3 Paul asks the Galatians, “Did you receive the Spirit by the works of the law, or by hearing of faith?” Using Abraham, he shows that “those who are of faith are children of Abraham.” Christ became “a curse for us” so that the blessing of Abraham might come to the Gentiles. The law served as a “tutor” to bring people to Christ. Finally Paul says, “for you are all one in Christ Jesus.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 174
+order: 175
 minutes: 7
 status: published
 review: checked

@@ -5262,10 +5262,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
   ],
   'deeper/515-exodus-20': [
-    { id: 'deeper/441-leviticus-16', reason: { zh: '接着读 · 读利未记 16 章：赎罪日和两只山羊', en: "Next · Reading Leviticus 16: the Day of Atonement and the two goats" } },
     { id: 'new/37-the-ten-commandments', reason: { zh: '背景 · 十诫：神给蒙救之民的十句话', en: "Background · The Ten Commandments: ten words for a rescued people" } },
     { id: 'deeper/321-christians-and-the-law', reason: { zh: '相关问题 · 基督徒和旧约的律法：成全、不在律法以下，也要善用律法', en: "Related question · Christians and the Old Testament law: fulfilled, not under it, and using it rightly" } },
     { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
+    { id: 'deeper/529-exodus-33-34', reason: { zh: '接着读 · 读出埃及记 33–34 章：求你显出你的荣耀给我看', en: "Next · Reading Exodus 33–34: please show me your glory" } },
   ],
   'deeper/516-genesis-22': [
     { id: 'deeper/477-genesis-28', reason: { zh: '接着读 · 读创世记 28 章：伯特利的梯子，我也与你同在', en: "Next · Reading Genesis 28: the stairway at Bethel, and “I am with you”" } },
@@ -5339,6 +5339,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/30-daniel', reason: { zh: '背景 · 但以理：在异乡忠心的人', en: "Background · Daniel: faithful in a foreign land" } },
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告：从耶稣教的主祷文开始', en: "Try it · How to pray, starting with the Lord's Prayer" } },
     { id: 'deeper/64-guide-daniel', reason: { zh: '读深一点 · 逐卷导读：但以理书', en: "Going deeper · Book guide: Daniel" } },
+  ],
+  'deeper/529-exodus-33-34': [
+    { id: 'deeper/441-leviticus-16', reason: { zh: '接着读 · 读利未记 16 章：赎罪日和两只山羊', en: "Next · Reading Leviticus 16: the Day of Atonement and the two goats" } },
+    { id: 'curious/143-the-golden-calf', reason: { zh: '背景 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Background · The golden calf and Moses' prayer: a merciful and gracious God" } },
+    { id: 'deeper/381-the-mercy-of-god', reason: { zh: '读深一点 · 神的怜悯：有怜悯有恩典，不轻易发怒', en: "Going deeper · The mercy of God: merciful and gracious, slow to anger" } },
   ],
 };
 
