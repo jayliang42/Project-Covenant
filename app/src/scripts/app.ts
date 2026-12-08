@@ -2020,6 +2020,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '读深一点 · 逐卷导读：哥林多前书', en: "Going deeper · Book guide: 1 Corinthians" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/165-how-god-reveals-himself', reason: { zh: '接着读 · 神怎样让人认识他：受造之物、良心、圣经和基督', en: "Next · How God makes himself known: creation, conscience, Scripture, and Christ" } },
+    { id: 'deeper/463-1-corinthians-15', reason: { zh: '相关一课 · 读哥林多前书 15 章：基督已经从死里复活', en: "Related lesson · Reading 1 Corinthians 15: Christ has been raised from the dead" } },
   ],
   'seeking/47-polygamy-in-the-old-testament': [
     { id: 'seeking/38-why-animal-sacrifices', reason: { zh: '接着想 · 旧约为什么要杀动物献祭？', en: "Thinking further · Why did the Old Testament require animal sacrifices?" } },
@@ -3068,7 +3069,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/67-ezekiel', reason: { zh: '入门 · 以西结：被掳之地的异象和枯骨复活', en: "First look · Ezekiel: visions in exile and dry bones that live" } },
     { id: 'deeper/89-guide-ezekiel', reason: { zh: '背景 · 逐卷导读：以西结书', en: "Background · Book guide: Ezekiel" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
-    { id: 'deeper/276-nehemiah-1-2', reason: { zh: '接着读 · 读尼希米记 1–2 章：先祷告，再起来建造', en: "Next · Reading Nehemiah 1–2: praying first, then rising to build" } },
+    { id: 'deeper/480-daniel-3', reason: { zh: '接着读 · 读但以理书 3 章：即或不然', en: "Next · Reading Daniel 3: but if not" } },
   ],
   'curious/114-the-woman-at-simons-house': [
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
@@ -4909,6 +4910,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/266-romans-5', reason: { zh: '读深一点 · 读罗马书 5 章：因信称义，就得与神相和', en: "Going deeper · Reading Romans 5: justified by faith, we have peace with God" } },
     { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after we die?" } },
+    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
   ],
   'deeper/464-romans-4': [
     { id: 'deeper/266-romans-5', reason: { zh: '接着读 · 读罗马书 5 章：因信称义，就得与神相和', en: "Next · Reading Romans 5: justified by faith, we have peace with God" } },
@@ -5027,6 +5029,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/89-growing-old', reason: { zh: '相关一课 · 年老的时候：神说“我仍怀搋”', en: "Related lesson · Growing old: God says, “I will carry you”" } },
     { id: 'seeking/31-what-is-life-for', reason: { zh: '相关问题 · 人活着是为了什么？', en: "Related question · What is life for?" } },
     { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
+  ],
+  'deeper/480-daniel-3': [
+    { id: 'deeper/276-nehemiah-1-2', reason: { zh: '接着读 · 读尼希米记 1–2 章：先祷告，再起来建造', en: "Next · Reading Nehemiah 1–2: praying first, then rising to build" } },
+    { id: 'deeper/64-guide-daniel', reason: { zh: '背景 · 逐卷导读：但以理书', en: "Background · Book guide: Daniel" } },
+    { id: 'curious/30-daniel', reason: { zh: '相关一课 · 但以理：在异乡忠心的人', en: "Related lesson · Daniel: faithful in a foreign land" } },
+    { id: 'new/124-when-mocked-for-faith', reason: { zh: '相关一课 · 因为信仰被人取笑的时候', en: "Related lesson · When you are mocked for your faith" } },
+    { id: 'deeper/220-hebrews-11', reason: { zh: '读深一点 · 读希伯来书 11 章：信就是所望之事的实底', en: "Going deeper · Reading Hebrews 11: faith is assurance of things hoped for" } },
   ],
 };
 

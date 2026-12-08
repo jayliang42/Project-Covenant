@@ -6,7 +6,7 @@ summary:
   zh: "福音书是讲耶稣的古代传记。四卷书讲同一位耶稣，内容有重合，也各有侧重。本课介绍福音书属于什么文体，前三卷书为什么那么相似，以及读福音书的几个方法。"
   en: "The Gospels are ancient biographies of Jesus. All four tell of the same Jesus, overlapping in content and differing in emphasis. This lesson explains what kind of writing the Gospels are, why the first three are so alike, and some ways to read them."
 unit: reading-books
-order: 85
+order: 86
 minutes: 9
 status: published
 review: checked
