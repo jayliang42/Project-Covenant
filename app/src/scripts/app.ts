@@ -4305,9 +4305,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/220-hebrews-11', reason: { zh: '读深一点 · 读希伯来书 11 章：信就是所望之事的实底', en: "Going deeper · Reading Hebrews 11: faith is assurance of things hoped for" } },
   ],
   'deeper/383-proverbs-3': [
-    { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
     { id: 'new/93-reading-proverbs', reason: { zh: '动手做 · 每天一章箴言：日常生活的智慧', en: "Try it · A chapter of Proverbs a day: wisdom for everyday life" } },
     { id: 'deeper/111-the-wisdom-thread', reason: { zh: '读深一点 · 智慧主线：从“敬畏耶和华”到“基督是神的智慧”', en: "Going deeper · The wisdom thread: from “the fear of Yahweh” to “Christ, the wisdom of God”" } },
+    { id: 'deeper/505-proverbs-4', reason: { zh: '接着读 · 读箴言 4 章：你要保守你心，胜过保守一切', en: "Next · Reading Proverbs 4: keep your heart with all diligence" } },
   ],
   'deeper/384-forms-of-worship': [
     { id: 'deeper/62-the-three-great-traditions', reason: { zh: '背景 · 天主教、东正教和新教：三大传统概览', en: "Background · Catholic, Orthodox, and Protestant: an overview of the three great traditions" } },
@@ -5198,6 +5198,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关问题 · 我的价值从哪里来？', en: "Related question · Where does my worth come from?" } },
     { id: 'deeper/287-the-heart-thread', reason: { zh: '读深一点 · 心的主线：从“石心”到“写在心上”', en: "Going deeper · The heart thread: from “the stony heart” to “written in their heart”" } },
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
+  ],
+  'deeper/505-proverbs-4': [
+    { id: 'deeper/275-ecclesiastes-3', reason: { zh: '接着读 · 读传道书 3 章：凡事都有定期', en: "Next · Reading Ecclesiastes 3: for everything there is a season" } },
+    { id: 'deeper/94-guide-proverbs', reason: { zh: '背景 · 逐卷导读：箴言', en: "Background · Book guide: Proverbs" } },
+    { id: 'new/93-reading-proverbs', reason: { zh: '动手做 · 每天一章箴言：日常生活的智慧', en: "Try it · A chapter of Proverbs a day: wisdom for everyday life" } },
+    { id: 'new/53-phones-and-screens', reason: { zh: '相关一课 · 手机和网络：在屏幕前跟随耶稣', en: "Related lesson · Phones and the internet: following Jesus in front of a screen" } },
+    { id: 'deeper/287-the-heart-thread', reason: { zh: '读深一点 · 心的主线：从“石心”到“写在心上”', en: "Going deeper · The heart thread: from “the stony heart” to “written in their heart”" } },
   ],
 };
 
