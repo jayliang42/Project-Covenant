@@ -4467,7 +4467,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/402-genesis-15': [
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
-    { id: 'deeper/433-genesis-50', reason: { zh: '接着读 · 读创世记 50 章：你们的意思是要害我，但神的意思原是好的', en: "Next · Reading Genesis 50: you meant evil against me, but God meant it for good" } },
+    { id: 'deeper/477-genesis-28', reason: { zh: '接着读 · 读创世记 28 章：伯特利的梯子，我也与你同在', en: "Next · Reading Genesis 28: the stairway at Bethel, and “I am with you”" } },
   ],
   'deeper/403-roman-citizenship': [
     { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '接着读 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Next · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
@@ -5006,6 +5006,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
     { id: 'new/99-being-a-parent', reason: { zh: '相关一课 · 做父母的时候：爱、教导和交托', en: "Related lesson · When you are a parent: love, teaching, and entrusting" } },
     { id: 'curious/102-pauls-co-workers', reason: { zh: '相关一课 · 保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马', en: "Related lesson · Paul's co-workers: Epaphroditus, Epaphras, Onesiphorus, Mark, and Demas" } },
+  ],
+  'deeper/477-genesis-28': [
+    { id: 'deeper/433-genesis-50', reason: { zh: '接着读 · 读创世记 50 章：你们的意思是要害我，但神的意思原是好的', en: "Next · Reading Genesis 50: you meant evil against me, but God meant it for good" } },
+    { id: 'curious/39-jacob', reason: { zh: '背景 · 雅各：抓住脚跟的人，后来叫以色列', en: "Background · Jacob: the heel-grabber who became Israel" } },
+    { id: 'deeper/341-the-stone-thread', reason: { zh: '读深一点 · 石头和磐石的主线：从伯特利的柱子到“活石”', en: "Going deeper · The stone thread: from the pillar at Bethel to “living stones”" } },
+    { id: 'new/81-far-from-home', reason: { zh: '相关一课 · 离家在外：在异乡跟随耶稣', en: "Related lesson · Far from home: following Jesus in a new place" } },
+    { id: 'deeper/254-john-1', reason: { zh: '相关一课 · 读约翰福音 1 章：太初有道，道成了肉身', en: "Related lesson · Reading John 1: in the beginning was the Word, and the Word became flesh" } },
   ],
 };
 
