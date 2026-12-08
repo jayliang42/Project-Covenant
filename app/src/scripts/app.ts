@@ -3517,7 +3517,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/160-the-rest-thread', reason: { zh: '读深一点 · 安息的主线：从第七日到神的子民的安息', en: "Going deeper · The rest thread: from the seventh day to the rest of God's people" } },
     { id: 'deeper/28-guide-hebrews', reason: { zh: '背景 · 逐卷导读：希伯来书', en: "Background · Book guide: Hebrews" } },
     { id: 'curious/74-wilderness-years', reason: { zh: '先读 · 旷野四十年：十二个探子和铜蛇', en: "Read first · Forty years in the wilderness: twelve spies and a bronze serpent" } },
-    { id: 'deeper/469-hebrews-10', reason: { zh: '接着读 · 读希伯来书 10 章：一次献祭，又新又活的路', en: "Next · Reading Hebrews 10: one sacrifice, and a new and living way" } },
+    { id: 'deeper/497-hebrews-6', reason: { zh: '接着读 · 读希伯来书 6 章：如同灵魂的锚，又坚固又牢靠', en: "Next · Reading Hebrews 6: an anchor of the soul, sure and steadfast" } },
   ],
   'seeking/64-how-does-the-bible-see-women': [
     { id: 'seeking/38-why-animal-sacrifices', reason: { zh: '接着读 · 旧约为什么要杀动物献祭？', en: "Next · Why did the Old Testament require animal sacrifices?" } },
@@ -5144,6 +5144,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/14-the-church-begins', reason: { zh: '相关一课 · 从耶路撒冷到地极：教会是怎样开始的', en: "Related lesson · From Jerusalem to the ends of the earth: how the church began" } },
     { id: 'new/41-ascended-and-coming-again', reason: { zh: '相关一课 · 升天、坐在父的右边、将来再来：信经里耶稣的后半段', en: "Related lesson · Ascended, seated at the Father's right hand, coming again: the rest of the Creed's lines on Jesus" } },
     { id: 'new/19-making-decisions', reason: { zh: '相关一课 · 怎样做决定：寻求神的带领', en: "Related lesson · Making decisions: seeking God's leading" } },
+  ],
+  'deeper/497-hebrews-6': [
+    { id: 'deeper/469-hebrews-10', reason: { zh: '接着读 · 读希伯来书 10 章：一次献祭，又新又活的路', en: "Next · Reading Hebrews 10: one sacrifice, and a new and living way" } },
+    { id: 'new/47-hope', reason: { zh: '相关一课 · 盼望：灵魂的锚', en: "Related lesson · Hope: an anchor for the soul" } },
+    { id: 'deeper/186-melchizedek', reason: { zh: '读深一点 · 麦基洗德：从创世记到希伯来书的王和祭司', en: "Going deeper · Melchizedek: the king and priest from Genesis to Hebrews" } },
+    { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
+    { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '相关问题 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Related question · What is the “unforgivable sin”? Could I have committed it?" } },
   ],
 };
 
