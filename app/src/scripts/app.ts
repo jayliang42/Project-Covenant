@@ -3232,7 +3232,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/79-guide-ezra-nehemiah', reason: { zh: '背景 · 逐卷导读：以斯拉记和尼希米记', en: "Background · Book guide: Ezra and Nehemiah" } },
     { id: 'curious/48-the-return', reason: { zh: '入门 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "First look · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
     { id: 'new/78-short-prayers', reason: { zh: '相关一课 · 简短的祷告：“主啊，救我！”', en: "Related lesson · Short prayers: “Lord, save me!”" } },
-    { id: 'deeper/307-nehemiah-8', reason: { zh: '接着读 · 读尼希米记 8 章：清清楚楚地念，讲明意思', en: "Next · Reading Nehemiah 8: reading distinctly and giving the sense" } },
+    { id: 'deeper/546-nehemiah-4', reason: { zh: '接着读 · 读尼希米记 4 章：一手做工，一手拿兵器', en: "Next · Reading Nehemiah 4: working with one hand, armed with the other" } },
   ],
   'deeper/277-john-newton': [
     { id: 'deeper/225-wilberforce', reason: { zh: '接着读 · 威伯福斯：一位议员和废除奴隶贸易的漫长努力', en: "Next · William Wilberforce: a member of Parliament and the long fight against the slave trade" } },
@@ -5434,6 +5434,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/93-caleb', reason: { zh: '相关一课 · 迦勒：八十五岁还说“求你将这山地给我”', en: "Related lesson · Caleb: at eighty-five, still saying “give me this hill country”" } },
     { id: 'curious/74-wilderness-years', reason: { zh: '背景 · 旷野四十年：十二个探子和铜蛇', en: "Background · Forty years in the wilderness: twelve spies and a bronze serpent" } },
     { id: 'new/80-courage', reason: { zh: '动手做 · 害怕的时候：“当刚强壮胆”', en: "Try it · When you are afraid: “Be strong and courageous”" } },
+  ],
+  'deeper/546-nehemiah-4': [
+    { id: 'deeper/307-nehemiah-8', reason: { zh: '接着读 · 读尼希米记 8 章：清清楚楚地念，讲明意思', en: "Next · Reading Nehemiah 8: reading distinctly and giving the sense" } },
+    { id: 'new/11-gifts-and-serving', reason: { zh: '相关一课 · 恩赐和服事：每个人都有用处', en: "Related lesson · Gifts and serving: everyone has a part" } },
   ],
 };
 
