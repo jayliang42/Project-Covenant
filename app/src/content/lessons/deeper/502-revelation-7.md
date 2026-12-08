@@ -6,7 +6,7 @@ summary:
   zh: "启示录 7 章在审判的异象中间停下来，先看见神的众仆人额上受了印，然后看见“许多的人，没有人能数过来，是从各国、各族、各民、各方来的”，站在宝座和羔羊面前，大声说：“愿救恩归与坐在宝座上我们的神，也归与羔羊！”长老说，他们是从大患难中出来的；羔羊要牧养他们，“神也必擦去他们一切的眼泪”。本课一段一段地读这一章。"
   en: "Revelation 7 pauses in the middle of visions of judgment. First God's servants are sealed on their foreheads; then John sees “a great multitude, which no man could count, out of every nation and of all tribes, peoples, and languages,” standing before the throne and the Lamb and crying, “Salvation be to our God, who sits on the throne, and to the Lamb!” An elder explains that they have come out of the great suffering; the Lamb will shepherd them, “And God will wipe away every tear from their eyes.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 241
+order: 242
 minutes: 7
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "马太福音的最后一章很短：妇女们清早来看坟墓，天使说“他不在这里，照他所说的，已经复活了”；耶稣亲自遇见她们；祭司长给兵丁银钱，要他们说门徒偷了尸体；最后，复活的耶稣在加利利的山上说：“天上地下所有的权柄都赐给我了……我就常与你们同在，直到世界的末了。”本课一段一段地读这一章。"
   en: "The last chapter of Matthew is short: the women came at dawn to see the tomb, and the angel said, “He is not here, for he has risen, just like he said”; Jesus himself met them; the chief priests paid the soldiers to say the disciples had stolen the body; and finally, on a mountain in Galilee, the risen Jesus said, “All authority has been given to me in heaven and on earth ... I am with you always, even to the end of the age.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 126
+order: 127
 minutes: 7
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "“当乌西雅王崩的那年，我见主坐在高高的宝座上。”以赛亚书 6 章记载先知看见神的异象：撒拉弗彼此呼喊“圣哉！圣哉！圣哉！”，以赛亚觉得自己灭亡了，一块从坛上取来的红炭除去了他的罪，然后他回应神的呼召：“我在这里，请差遣我！”接下来神交给他的使命却很难。本课一段一段地读这一章，也看新约怎样引用它。"
   en: "“In the year that king Uzziah died, I saw the Lord sitting on a throne, high and lifted up.” Isaiah 6 records the prophet's vision of God: the seraphim call to one another, “Holy, holy, holy,” Isaiah thinks he is undone, a live coal from the altar takes away his sin, and he answers God's call: “Here I am. Send me!” Yet the task God then gives him is a hard one. This lesson reads the chapter section by section and looks at how the New Testament quotes it."
 unit: reading-books
-order: 78
+order: 79
 minutes: 7
 status: published
 review: checked

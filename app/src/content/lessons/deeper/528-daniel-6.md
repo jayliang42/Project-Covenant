@@ -6,7 +6,7 @@ summary:
   zh: "但以理书 6 章，但以理在波斯王大流士手下作总长，“忠心办事，毫无错误过失”。嫉妒他的人设下禁令，三十天内不准向王以外的神求什么。但以理知道了，仍然回家开窗，“一日三次，双膝跪在他神面前，祷告感谢，与素常一样”。他被扔进狮子坑，神“封住狮子的口”。王降旨，叫全国在但以理的神面前敬畏。本课一段一段地读这一章。"
   en: "In Daniel 6, Daniel serves under the Persian king Darius and is found faithful, with no error or fault. Jealous officials arrange a decree forbidding prayer to anyone but the king for thirty days. Knowing this, Daniel goes home, opens his windows, and “he kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before.” He is thrown into the lions' den, and God “has shut the lions’ mouths.” The king then decrees that all his kingdom should fear the God of Daniel. This lesson reads the chapter section by section."
 unit: reading-books
-order: 103
+order: 104
 minutes: 7
 status: published
 review: checked

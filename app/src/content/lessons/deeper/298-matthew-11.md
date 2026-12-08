@@ -6,7 +6,7 @@ summary:
   zh: "马太福音 11 章从施洗约翰在监里的疑问开始：“那将要来的是你吗？”耶稣没有责备他，反而称赞他。接着耶稣说这世代像街上赌气的孩子，责备那些看见神迹却不悔改的城，又感谢父把这些事向婴孩显出来。最后他邀请：“凡劳苦担重担的人可以到我这里来，我就使你们得安息。”本课一段一段地读这一章。"
   en: "Matthew 11 opens with John the Baptist's question from prison: “Are you he who comes, or should we look for another?” Jesus does not rebuke him; he praises him. Jesus then compares his generation to sulking children in the marketplace, rebukes cities that saw his works and did not repent, and thanks the Father for revealing these things to infants. He ends with an invitation: “Come to me, all you who labor and are heavily burdened, and I will give you rest.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 121
+order: 122
 minutes: 7
 status: published
 review: checked

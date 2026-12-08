@@ -4223,9 +4223,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/368-the-justice-of-god', reason: { zh: '读深一点 · 神的公义：审判全地的主岂不行公义吗？', en: "Going deeper · The justice of God: shall not the Judge of all the earth do right?" } },
   ],
   'deeper/376-2-samuel-7': [
-    { id: 'deeper/355-1-kings-8', reason: { zh: '接着读 · 读列王纪上 8 章：所罗门献殿的祷告', en: "Next · Reading 1 Kings 8: Solomon's prayer at the dedication of the temple" } },
     { id: 'deeper/322-the-king-thread', reason: { zh: '读深一点 · 君王的主线：从“耶和华必作王”到“万王之王”', en: "Going deeper · The king thread: from “Yahweh will reign” to “King of kings”" } },
     { id: 'curious/21-david-and-the-psalms', reason: { zh: '相关一课 · 大卫和诗篇：一个牧童、一位君王和他的诗', en: "Related lesson · David and the Psalms: a shepherd, a king, and his songs" } },
+    { id: 'deeper/542-2-samuel-11-12', reason: { zh: '接着读 · 读撒母耳记下 11–12 章：你就是那人', en: "Next · Reading 2 Samuel 11–12: you are the man" } },
   ],
   'new/131-when-you-are-worn-out': [
     { id: 'new/51-anger', reason: { zh: '接着读 · 生气的时候', en: "Next · When you are angry" } },
@@ -5412,6 +5412,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/54-job', reason: { zh: '背景 · 约伯：一个向神发问的义人', en: "Background · Job: a righteous man who questioned God" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
+  ],
+  'deeper/542-2-samuel-11-12': [
+    { id: 'deeper/355-1-kings-8', reason: { zh: '接着读 · 读列王纪上 8 章：所罗门献殿的祷告', en: "Next · Reading 1 Kings 8: Solomon's prayer at the dedication of the temple" } },
+    { id: 'curious/106-nathan-and-david', reason: { zh: '相关一课 · “你就是那人！”拿单、大卫和诗篇 51 篇', en: "Related lesson · “You are the man!” Nathan, David, and Psalm 51" } },
+    { id: 'deeper/250-psalm-51', reason: { zh: '读深一点 · 读诗篇 51 篇：神啊，求你为我造清洁的心', en: "Going deeper · Reading Psalm 51: create in me a clean heart, O God" } },
   ],
 };
 
