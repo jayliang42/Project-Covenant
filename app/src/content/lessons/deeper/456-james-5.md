@@ -6,7 +6,7 @@ summary:
   zh: "雅各书最后一章先警告那些亏欠工人工钱的富足人，然后劝信徒：“你们要忍耐，直到主来”，像农夫等候秋雨春雨。他提到约伯的忍耐，说“主是满心怜悯，大有慈悲”。他又说：有受苦的就该祷告，有病的可以请长老来为他祷告；要彼此认罪，互相代求。以利亚“与我们是一样性情的人”，他的祷告却蒙了应允。本课一段一段地读这一章。"
   en: "The last chapter of James first warns the rich who withheld workers' wages, then urges believers: “Be patient therefore, brothers, until the coming of the Lord,” like a farmer waiting for the early and late rain. James mentions Job's perseverance and says “the Lord is full of compassion and mercy.” He adds that those who suffer should pray, the sick may call the elders to pray over them, and believers should confess their offenses to one another and pray for one another. Elijah “was a man with a nature like ours,” yet his prayer was answered. This lesson reads the chapter section by section."
 unit: reading-books
-order: 192
+order: 193
 minutes: 7
 status: published
 review: checked

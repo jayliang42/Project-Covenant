@@ -6,7 +6,7 @@ summary:
   zh: "罗马书 9 章开头，保罗说他为骨肉之亲的以色列人“大有忧愁，心里时常伤痛”。他问：神的应许落空了吗？他讲到以撒和以实玛利、雅各和以扫，引用神对摩西说的“我要怜悯谁就怜悯谁”，又讲到窑匠和泥。这一章是基督徒争论“拣选”时常读的经文。本课一段一段地读这一章，也介绍几种不同的读法。"
   en: "Romans 9 opens with Paul saying he has “great sorrow and unceasing pain” in his heart for his fellow Israelites. He asks whether God's word has failed. He speaks of Isaac and Ishmael, of Jacob and Esau, quotes God's word to Moses, “I will have mercy on whom I have mercy,” and speaks of the potter and the clay. Christians often turn to this chapter when they debate “election.” This lesson reads the chapter section by section and introduces several ways of reading it."
 unit: reading-books
-order: 139
+order: 140
 minutes: 8
 status: published
 review: checked

@@ -4336,9 +4336,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/428-1-corinthians-10', reason: { zh: '接着读 · 读哥林多前书 10 章：神是信实的，总要给你们开一条出路', en: "Next · Reading 1 Corinthians 10: God is faithful and will make the way of escape" } },
   ],
   'deeper/387-luke-2': [
-    { id: 'deeper/369-luke-15', reason: { zh: '接着读 · 读路加福音 15 章：失羊、失钱、失儿子，天上的欢喜', en: "Next · Reading Luke 15: the lost sheep, the lost coin, the lost son, and joy in heaven" } },
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '相关一课 · 耶稣的降生：圣诞节在纪念什么？', en: "Related lesson · The birth of Jesus: what does Christmas remember?" } },
     { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
+    { id: 'deeper/509-luke-10', reason: { zh: '接着读 · 读路加福音 10 章：谁是我的邻舍？不可少的只有一件', en: "Next · Reading Luke 10: who is my neighbor? One thing is needed" } },
   ],
   'deeper/388-john-10': [
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
@@ -5223,6 +5223,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'new/131-when-you-are-worn-out', reason: { zh: '相关一课 · 累垮了的时候：罗腾树下的以利亚', en: "Related lesson · When you are worn out: Elijah under the broom tree" } },
     { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
+  ],
+  'deeper/509-luke-10': [
+    { id: 'deeper/369-luke-15', reason: { zh: '接着读 · 读路加福音 15 章：失羊、失钱、失儿子，天上的欢喜', en: "Next · Reading Luke 15: the lost sheep, the lost coin, the lost son, and joy in heaven" } },
+    { id: 'curious/65-the-good-samaritan', reason: { zh: '相关一课 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Related lesson · The parable of the Good Samaritan: who is my neighbour?" } },
+    { id: 'curious/92-mary-and-martha', reason: { zh: '相关一课 · 马大和马利亚：忙着伺候和坐在脚前', en: "Related lesson · Martha and Mary: busy serving and sitting at his feet" } },
+    { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
   ],
 };
 
