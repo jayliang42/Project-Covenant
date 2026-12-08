@@ -447,7 +447,7 @@ html[data-theme="dark"] :is(.track-art, .track-hero-art, .lesson-art) { filter: 
 .badge { font-weight: 650; }
 .lesson-meta > .badge.draft { background: color-mix(in srgb, var(--gold) 15%, transparent); color: var(--gold); }
 .lesson-meta > .badge.reviewed,
-.lesson-meta > .badge.checked { background: color-mix(in srgb, var(--good) 15%, transparent); color: var(--good); }
+.lesson-meta > .badge.checked { background: var(--surface-2, color-mix(in srgb, currentColor 8%, transparent)); color: var(--muted, inherit); }
 .lesson-art { width: 100%; border-radius: var(--radius); margin: 0 0 28px; aspect-ratio: 16 / 9; object-fit: cover; }
 
 .block-title {

@@ -41,7 +41,7 @@ const endsUnit = unitDone.length > 1 && unitDone[unitDone.length - 1].id === les
         {d.review === 'draft'
           ? <span class="badge draft" title="AI draft; not human reviewed"><T zh="草稿 · 待人工审阅" en="Draft · not yet reviewed" /></span>
           : d.review === 'checked'
-            ? <span class="badge checked" title="Reviewed and fact-checked by AI against Scripture and public sources"><T zh="AI 已审阅核对" en="Checked by AI" /></span>
+            ? <span class="badge checked" title="Drafted by AI. Scripture quotations are checked automatically against the source texts. Not yet reviewed by a person."><T zh="AI 起草 · 经文引用已自动核对 · 未经人工审阅" en="AI draft · quotations auto-checked · not human reviewed" /></span>
             : <span class="badge reviewed"><T zh="已人工审阅" en="Reviewed by a person" /></span>}
       </p>
     </header>

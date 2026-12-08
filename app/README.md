@@ -72,8 +72,8 @@ app/
   **温和的进度：**只显示“本周学习天数”，不搞连续打卡压力，漏一天不扣任何东西。
 - **Private by default:** progress is stored only in the browser's localStorage. There are no accounts, analytics or remote fonts, and backups are exported and imported as files.<br>
   **默认私密：**进度只存在浏览器 localStorage；没有账号、统计或远程字体；可以导出/导入备份文件。
-- **Offline:** after the first visit, every page and illustration works offline through the generated service worker.<br>
-  **离线：**首次访问后，所有页面和插画都能离线使用（由构建生成的 service worker 负责）。
+- **Offline:** the service worker precaches only the app shell (styles, script, icons, the course index, the home page). Lessons are cached as the reader opens them, so a first visit downloads well under 1 MB. The course map lives in `data/course.json`, not inside each page.<br>
+  **离线：**service worker 只预缓存外壳（样式、脚本、图标、课程索引、首页）；课程读到哪一课缓存到哪一课，首次访问的下载量在 1 MB 以内。课程表放在 `data/course.json`，不再内嵌进每个页面。
 - **Store-ready later:** the static output can be wrapped with Capacitor. Before submitting to the app stores, add native features such as reading reminders and widgets so it passes App Store guideline 4.2.<br>
   **以后可上架：**静态产物可以用 Capacitor 打包；提交商店前要先加原生功能（读经提醒、小组件等），才能通过 App Store 4.2 审核。
 

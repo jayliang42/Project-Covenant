@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import { APP } from '../config';
-import { loadTracks, url, trackUrl, lessonUrl } from '../lib/content';
+import { loadTracks, url, trackUrl } from '../lib/content';
 import Icon from '../components/Icon.astro';
 import T from '../components/T.astro';
 import Bi from '../components/Bi.astro';
@@ -21,17 +21,6 @@ const tracks = await loadTracks();
 
 const here = Astro.url.pathname;
 
-// Compact course map for the client script (progress, "continue", stats).
-const appData = {
-  tracks: tracks.map((t) => ({
-    id: t.id,
-    color: t.data.color,
-    title: t.data.title,
-    url: trackUrl(t.id),
-    lessons: t.path.map((l) => ({ id: l.id, title: l.data.title, summary: l.data.summary, unit: l.data.unit, minutes: l.data.minutes, url: lessonUrl(l) })),
-    units: t.units.map((u) => ({ id: u.id, title: u.title, lessons: u.lessons.filter((l) => l.data.status === 'published').map((l) => l.id) })),
-  })),
-};
 const tabs = [
   { href: url(''), icon: 'home', zh: '首页', en: 'Home', match: (p: string) => p === url('') },
   { href: url('tracks/'), icon: 'path', zh: '路径', en: 'Paths', match: (p: string) => p.startsWith(url('tracks/')) || p.startsWith(url('learn/')) || p.startsWith(url('review/')) },
@@ -40,7 +29,7 @@ const tabs = [
 ] as const;
 ---
 <!doctype html>
-<html lang="zh-Hans" data-lang-mode="zh" data-theme="system" data-size="m" data-has-track="no" style={accent ? `--accent:${accent}` : undefined}>
+<html lang="zh-Hans" data-lang-mode="zh" data-theme="system" data-size="m" data-has-track="no" style={accent ? `--accent:${accent}` : undefined} data-base={url('')}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -121,7 +110,6 @@ const tabs = [
       ))}
     </nav>
 
-    <script type="application/json" id="app-data" set:html={JSON.stringify(appData).replace(/</g, "\\u003c")} />
     <div class="toast" role="status" aria-live="polite" data-toast></div>
 
     <script>

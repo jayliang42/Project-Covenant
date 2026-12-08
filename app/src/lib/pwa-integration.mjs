@@ -1,6 +1,6 @@
 // Small Astro integration that writes dist/sw.js after every build.
-// The service worker precaches every built file so the whole app works
-// offline once installed, and bumps its cache name whenever content changes.
+// The service worker precaches the app shell; pages are cached on use.
+// The shell cache name changes whenever a shell file changes.
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
@@ -23,9 +23,18 @@ export default function pwa() {
       },
       'astro:build:done': ({ dir, logger }) => {
         const out = fileURLToPath(dir);
+        // Only the shell is precached. Lessons are cached as they are opened (see sw-template.js),
+        // so a first visit downloads well under 1 MB instead of the whole site.
+        const isShell = (rel) =>
+          rel === 'index.html' ||
+          rel === '404.html' ||
+          rel === 'manifest.webmanifest' ||
+          rel === 'data/course.json' ||
+          rel.startsWith('_astro/') ||
+          rel.startsWith('icons/');
         const files = walk(out)
           .filter((f) => !f.endsWith('sw.js') && !f.endsWith('.map'))
-          .filter((f) => !f.includes(`${sep}repo-assets${sep}illustrations${sep}`)); // large JPGs: cached on use
+          .filter((f) => isShell(relative(out, f).split(sep).join('/')));
         const hash = createHash('sha256');
         const urls = files.map((f) => {
           hash.update(f).update(readFileSync(f));
