@@ -3887,10 +3887,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/434-psalm-146', reason: { zh: '接着读 · 读诗篇 146 篇：不要倚靠世人，以雅各的神为帮助', en: "Next · Reading Psalm 146: do not trust in mortals, make the God of Jacob your help" } },
   ],
   'deeper/336-romans-3': [
-    { id: 'deeper/266-romans-5', reason: { zh: '接着读 · 读罗马书 5 章：因信称义，就得与神相和', en: "Next · Reading Romans 5: justified by faith, we have peace with God" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
     { id: 'deeper/337-martin-luther', reason: { zh: '相关一课 · 马丁·路德：雷雨中的誓言、“义人必因信得生”和德文圣经', en: "Related lesson · Martin Luther: a vow in a thunderstorm, “the righteous shall live by faith,” and the German Bible" } },
+    { id: 'deeper/464-romans-4', reason: { zh: '接着读 · 读罗马书 4 章：亚伯拉罕信神，这就算为他的义', en: "Next · Reading Romans 4: Abraham believed God, and it was credited to him as righteousness" } },
   ],
   'new/118-receiving-criticism': [
     { id: 'new/77-making-amends', reason: { zh: '相关一课 · 我得罪了别人：认错、道歉和弥补', en: "Related lesson · When I have wronged someone: admitting it, apologising, and making amends" } },
@@ -4909,6 +4909,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/266-romans-5', reason: { zh: '读深一点 · 读罗马书 5 章：因信称义，就得与神相和', en: "Going deeper · Reading Romans 5: justified by faith, we have peace with God" } },
     { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after we die?" } },
+  ],
+  'deeper/464-romans-4': [
+    { id: 'deeper/266-romans-5', reason: { zh: '接着读 · 读罗马书 5 章：因信称义，就得与神相和', en: "Next · Reading Romans 5: justified by faith, we have peace with God" } },
+    { id: 'deeper/402-genesis-15', reason: { zh: '背景 · 读创世记 15 章：亚伯兰信耶和华，耶和华就以此为他的义', en: "Background · Reading Genesis 15: Abram believed Yahweh, who credited it to him for righteousness" } },
+    { id: 'curious/09-abraham-and-the-promise', reason: { zh: '相关一课 · 亚伯拉罕：一个家族和一个应许', en: "Related lesson · Abraham: one family and one promise" } },
+    { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
+    { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
+    { id: 'deeper/211-psalm-32', reason: { zh: '相关一课 · 读诗篇 32 篇：得赦免其过的，这人是有福的', en: "Related lesson · Reading Psalm 32: blessed is he whose disobedience is forgiven" } },
   ],
 };
 

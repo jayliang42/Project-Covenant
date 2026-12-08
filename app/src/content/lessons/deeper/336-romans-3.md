@@ -67,5 +67,5 @@ God sent Jesus “to be an atoning sacrifice, through faith in his blood, for a 
 
 ## 没有可夸的 | No room for boasting
 
-“既是这样，哪里能夸口呢？没有可夸的了。”（罗 3:27）。保罗说：“我们看定了：人称义是因着信，不在乎遵行律法。”（罗 3:28）。神是犹太人的神，也是外邦人的神，他要因信称受割礼的和未受割礼的为义（罗 3:29-30）。保罗说，因信并没有废掉律法，反而坚固了律法（罗 3:31）。“读罗马书 5 章：因信称义，就得与神相和”一课接着讲称义带来什么。<br>
-“Where then is the boasting? It is excluded” (Romans 3:27). Paul says, “We maintain therefore that a man is justified by faith apart from the works of the law” (Romans 3:28). God is the God of Jews and of Gentiles, and he will justify the circumcised and the uncircumcised by faith (Romans 3:29-30). Faith does not cancel the law; Paul says, “we establish the law” (Romans 3:31). The lesson on Romans 5 goes on to show what justification brings.
+“既是这样，哪里能夸口呢？没有可夸的了。”（罗 3:27）。保罗说：“我们看定了：人称义是因着信，不在乎遵行律法。”（罗 3:28）。神是犹太人的神，也是外邦人的神，他要因信称受割礼的和未受割礼的为义（罗 3:29-30）。保罗说，因信并没有废掉律法，反而坚固了律法（罗 3:31）。“读罗马书 4 章：亚伯拉罕信神，这就算为他的义”一课接着读亚伯拉罕的例子。<br>
+“Where then is the boasting? It is excluded” (Romans 3:27). Paul says, “We maintain therefore that a man is justified by faith apart from the works of the law” (Romans 3:28). God is the God of Jews and of Gentiles, and he will justify the circumcised and the uncircumcised by faith (Romans 3:29-30). Faith does not cancel the law; Paul says, “we establish the law” (Romans 3:31). The lesson on Romans 4 goes on to the example of Abraham.
