@@ -4235,9 +4235,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/435-samuel-pollard', reason: { zh: '接着读 · 柏格理：为苗族同胞创制文字的宣教士', en: "Next · Samuel Pollard: the missionary who devised a script for the A-Hmao" } },
   ],
   'deeper/378-acts-2': [
-    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
     { id: 'curious/14-the-church-begins', reason: { zh: '相关一课 · 从耶路撒冷到地极：教会是怎样开始的', en: "Related lesson · From Jerusalem to the ends of the earth: how the church began" } },
     { id: 'deeper/83-the-holy-spirit-through-scripture', reason: { zh: '读深一点 · 圣灵：从创造到五旬节', en: "Going deeper · The Holy Spirit: from creation to Pentecost" } },
+    { id: 'deeper/449-acts-4', reason: { zh: '接着读 · 读使徒行传 4 章：除他以外，别无拯救；我们所看见所听见的，不能不说', en: "Next · Reading Acts 4: salvation in no one else; we can't help telling what we saw and heard" } },
   ],
   'deeper/379-james-2': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
@@ -4795,6 +4795,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/81-haggai-zechariah-malachi', reason: { zh: '背景 · 哈该、撒迦利亚和玛拉基：归回以后的三位先知', en: "Background · Haggai, Zechariah, and Malachi: three prophets after the return" } },
     { id: 'deeper/61-the-prosperity-gospel', reason: { zh: '相关问题 · 成功神学：信心会带来健康和财富吗？', en: "Related question · The prosperity gospel: does faith bring health and wealth?" } },
     { id: 'deeper/356-the-faithfulness-of-god', reason: { zh: '读深一点 · 神的信实：他应许的，一句也没有落空', en: "Going deeper · The faithfulness of God: not one of his promises has failed" } },
+  ],
+  'deeper/449-acts-4': [
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
+    { id: 'curious/146-the-beautiful-gate', reason: { zh: '背景 · 美门口的瘸腿人：“只把我所有的给你”', en: "Background · The lame man at the Beautiful Gate: “what I have, that I give you”" } },
+    { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
+    { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
+    { id: 'deeper/372-psalm-2', reason: { zh: '读深一点 · 读诗篇 2 篇：外邦为什么争闹？你是我的儿子', en: "Going deeper · Reading Psalm 2: why do the nations rage? You are my Son" } },
   ],
 };
 
