@@ -6,7 +6,7 @@ summary:
   zh: "摩西在旷野放羊，看见荆棘被火烧着却没有烧毁。神从荆棘里呼叫他，说自己看见了百姓的困苦、听见了他们的哀声，要差摩西去见法老。摩西问：“我是什么人？”神回答：“我必与你同在。”摩西又问神的名字，神说：“我是自有永有的。”本课一段一段地读这一章。"
   en: "While Moses was keeping sheep in the wilderness, he saw a bush burning without being consumed. God called to him from the bush, said he had seen his people's affliction and heard their cry, and sent Moses to Pharaoh. Moses asked, “Who am I?” God answered, “Certainly I will be with you.” When Moses asked God's name, God said, “I AM WHO I AM.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 10
+order: 11
 minutes: 7
 status: published
 review: checked

@@ -69,5 +69,5 @@ Jacob vowed, “If God will be with me, and will keep me in this way that I go, 
 
 ## 天开了 | Heaven opened
 
-耶稣对拿但业说：“你们将要看见天开了，神的使者上去下来在人子身上。”（约 1:51）。许多解经者认为，耶稣是在引用雅各的梦：连接天和地的，就是耶稣自己。“读创世记 50 章：你们的意思是要害我，但神的意思原是好的”一课接着读创世记。<br>
-Jesus told Nathanael, “hereafter you will see heaven opened, and the angels of God ascending and descending on the Son of Man” (John 1:51). Many interpreters think Jesus was alluding to Jacob's dream: he himself is the one who joins heaven and earth. The lesson on Genesis 50 reads on in Genesis.
+耶稣对拿但业说：“你们将要看见天开了，神的使者上去下来在人子身上。”（约 1:51）。许多解经者认为，耶稣是在引用雅各的梦：连接天和地的，就是耶稣自己。“读创世记 32 章：雅各在毗努伊勒摔跤”一课接着读创世记。<br>
+Jesus told Nathanael, “hereafter you will see heaven opened, and the angels of God ascending and descending on the Son of Man” (John 1:51). Many interpreters think Jesus was alluding to Jacob's dream: he himself is the one who joins heaven and earth. The lesson on Genesis 32 reads on in Genesis.

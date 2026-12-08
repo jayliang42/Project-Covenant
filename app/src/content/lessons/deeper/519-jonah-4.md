@@ -6,7 +6,7 @@ summary:
   zh: "约拿书 4 章，神没有毁灭悔改的尼尼微，约拿却“大大不悦，且甚发怒”。他说：“我知道你是有恩典、有怜悯的神。”他坐在城外看结局，神安排一棵蓖麻为他遮阴，又安排虫子把它咬死。约拿为蓖麻发怒，神就问他：“何况这尼尼微大城……我岂能不爱惜呢？”全书就在这个问题上结束。本课一段一段地读这一章。"
   en: "In Jonah 4, God spares repentant Nineveh, and Jonah is displeased and angry. He says, “I knew that you are a gracious God, and merciful.” He sits outside the city to watch; God provides a vine to shade him, then a worm that destroys it. When Jonah is angry about the vine, God asks him, “Shouldn’t I be concerned for Nineveh, that great city?” The book ends on this question. This lesson reads the chapter section by section."
 unit: reading-books
-order: 106
+order: 107
 minutes: 6
 status: published
 review: checked

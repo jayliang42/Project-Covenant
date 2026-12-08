@@ -6,7 +6,7 @@ summary:
   zh: "以西结书 36 章是对被掳之民的应许。以色列人在列国中使神的名被亵渎，神却说，他要为自己的圣名行事：把他们从各国领回来，用清水洒在他们身上，又说：“我也要赐给你们一个新心，将新灵放在你们里面”，除掉石心，赐给肉心，把神的灵放在他们里面。荒废的地要变得“如伊甸园”。本课一段一段地读这一章。"
   en: "Ezekiel 36 is a promise to a people in exile. Among the nations the Israelites had caused God's name to be profaned, yet God says he will act for the sake of his holy name: he will bring them back from the nations and sprinkle clean water on them, and he says, “I will also give you a new heart, and I will put a new spirit within you,” taking away the heart of stone, giving a heart of flesh, and putting his Spirit within them. The desolate land will become “like the garden of Eden.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 95
+order: 96
 minutes: 7
 status: published
 review: checked

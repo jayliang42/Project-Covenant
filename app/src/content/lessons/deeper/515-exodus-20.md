@@ -6,7 +6,7 @@ summary:
   zh: "出埃及记 20 章，神在西奈山上颁布十诫。十诫的开头先说：“我是耶和华─你的神，曾将你从埃及地为奴之家领出来。”神先拯救，然后才吩咐。前几条说到人和神的关系，后几条说到人和人的关系。百姓看见雷轰、闪电、山上冒烟，就远远地站立，摩西却“挨近神所在的幽暗之中”。本课一段一段地读这一章。"
   en: "In Exodus 20 God gives the Ten Commandments on Mount Sinai. They open with, “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage.” God rescues first, and then commands. The first commandments concern our relationship with God; the later ones concern our relationships with one another. The people see the thunder, lightning, and smoking mountain and stand at a distance, while Moses “came near to the thick darkness where God was.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 12
+order: 13
 minutes: 7
 status: published
 review: checked

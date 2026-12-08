@@ -5010,11 +5010,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/501-2-timothy-2', reason: { zh: '接着读 · 读提摩太后书 2 章：在恩典上刚强，作无愧的工人', en: "Next · Reading 2 Timothy 2: strong in grace, a workman unashamed" } },
   ],
   'deeper/477-genesis-28': [
-    { id: 'deeper/433-genesis-50', reason: { zh: '接着读 · 读创世记 50 章：你们的意思是要害我，但神的意思原是好的', en: "Next · Reading Genesis 50: you meant evil against me, but God meant it for good" } },
     { id: 'curious/39-jacob', reason: { zh: '背景 · 雅各：抓住脚跟的人，后来叫以色列', en: "Background · Jacob: the heel-grabber who became Israel" } },
     { id: 'deeper/341-the-stone-thread', reason: { zh: '读深一点 · 石头和磐石的主线：从伯特利的柱子到“活石”', en: "Going deeper · The stone thread: from the pillar at Bethel to “living stones”" } },
     { id: 'new/81-far-from-home', reason: { zh: '相关一课 · 离家在外：在异乡跟随耶稣', en: "Related lesson · Far from home: following Jesus in a new place" } },
     { id: 'deeper/254-john-1', reason: { zh: '相关一课 · 读约翰福音 1 章：太初有道，道成了肉身', en: "Related lesson · Reading John 1: in the beginning was the Word, and the Word became flesh" } },
+    { id: 'deeper/530-genesis-32', reason: { zh: '接着读 · 读创世记 32 章：雅各在毗努伊勒摔跤', en: "Next · Reading Genesis 32: Jacob wrestles at Peniel" } },
   ],
   'deeper/478-zechariah-4': [
     { id: 'deeper/448-malachi-3', reason: { zh: '接着读 · 读玛拉基书 3 章：炼金之人的火和我是不改变的', en: "Next · Reading Malachi 3: the refiner's fire and “I, Yahweh, don’t change”" } },
@@ -5344,6 +5344,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/441-leviticus-16', reason: { zh: '接着读 · 读利未记 16 章：赎罪日和两只山羊', en: "Next · Reading Leviticus 16: the Day of Atonement and the two goats" } },
     { id: 'curious/143-the-golden-calf', reason: { zh: '背景 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Background · The golden calf and Moses' prayer: a merciful and gracious God" } },
     { id: 'deeper/381-the-mercy-of-god', reason: { zh: '读深一点 · 神的怜悯：有怜悯有恩典，不轻易发怒', en: "Going deeper · The mercy of God: merciful and gracious, slow to anger" } },
+  ],
+  'deeper/530-genesis-32': [
+    { id: 'deeper/433-genesis-50', reason: { zh: '接着读 · 读创世记 50 章：你们的意思是要害我，但神的意思原是好的', en: "Next · Reading Genesis 50: you meant evil against me, but God meant it for good" } },
+    { id: 'curious/39-jacob', reason: { zh: '背景 · 雅各：抓住脚跟的人，后来叫以色列', en: "Background · Jacob: the heel-grabber who became Israel" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '动手做 · 饶恕得罪我的人', en: "Try it · Forgiving those who wrong me" } },
   ],
 };
 
