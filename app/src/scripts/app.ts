@@ -4944,7 +4944,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
     { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
     { id: 'curious/111-paul-before-agrippa', reason: { zh: '相关一课 · 保罗在亚基帕王面前：讲自己遇见基督的经过', en: "Related lesson · Paul before King Agrippa: telling how he met Christ" } },
-    { id: 'deeper/513-acts-16', reason: { zh: '接着读 · 读使徒行传 16 章：过到马其顿来，半夜唱诗', en: "Next · Reading Acts 16: come over to Macedonia, singing at midnight" } },
+    { id: 'deeper/533-acts-10', reason: { zh: '接着读 · 读使徒行传 10 章：神是不偏待人', en: "Next · Reading Acts 10: God shows no favoritism" } },
   ],
   'deeper/469-hebrews-10': [
     { id: 'deeper/220-hebrews-11', reason: { zh: '接着读 · 读希伯来书 11 章：信就是所望之事的实底', en: "Next · Reading Hebrews 11: faith is assurance of things hoped for" } },
@@ -5360,6 +5360,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/131-widow-of-nain', reason: { zh: '相关一课 · 拿因城的寡妇：主看见她，就怜悯她', en: "Related lesson · The widow of Nain: when the Lord saw her, he had compassion" } },
     { id: 'curious/94-outsiders-faith', reason: { zh: '相关一课 · 两个外族人的信心：百夫长和迦南妇人', en: "Related lesson · The faith of two outsiders: the centurion and the Canaanite woman" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+  ],
+  'deeper/533-acts-10': [
+    { id: 'deeper/513-acts-16', reason: { zh: '接着读 · 读使徒行传 16 章：过到马其顿来，半夜唱诗', en: "Next · Reading Acts 16: come over to Macedonia, singing at midnight" } },
+    { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
+    { id: 'deeper/412-god-fearers', reason: { zh: '背景 · 敬畏神的外邦人：哥尼流、吕底亚和会堂里的“敬拜神的人”', en: "Background · God-fearing Gentiles: Cornelius, Lydia, and the “worshipers of God” in the synagogue" } },
+    { id: 'deeper/310-prejudice-and-partiality', reason: { zh: '读深一点 · 偏见和偏待人：在基督里合而为一', en: "Going deeper · Prejudice and partiality: made one in Christ" } },
   ],
 };
 
