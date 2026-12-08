@@ -2948,7 +2948,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/239-1-peter-1': [
     { id: 'deeper/73-guide-1-peter', reason: { zh: '背景 · 逐卷导读：彼得前书', en: "Background · Book guide: 1 Peter" } },
     { id: 'new/47-hope', reason: { zh: '相关一课 · 盼望：灵魂的锚', en: "Related lesson · Hope: an anchor for the soul" } },
-    { id: 'deeper/380-1-peter-5', reason: { zh: '接着读 · 读彼得前书 5 章：牧养群羊，将一切忧虑卸给神', en: "Next · Reading 1 Peter 5: shepherd the flock; cast all your worries on him" } },
+    { id: 'deeper/454-1-peter-2', reason: { zh: '接着读 · 读彼得前书 2 章：活石、君尊的祭司和跟随他的脚踪', en: "Next · Reading 1 Peter 2: living stones, a royal priesthood, and following in his steps" } },
   ],
   'deeper/240-romans-12': [
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
@@ -4826,6 +4826,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/64-humility', reason: { zh: '相关一课 · 谦卑：看自己合乎中道', en: "Related lesson · Humility: thinking of yourself rightly" } },
     { id: 'new/119-judging-others', reason: { zh: '相关一课 · 论断人的时候：先去掉自己眼中的梁木', en: "Related lesson · When we judge others: first remove the beam from your own eye" } },
     { id: 'new/19-making-decisions', reason: { zh: '动手做 · 怎样做决定：寻求神的带领', en: "Try it · Making decisions: seeking God's leading" } },
+  ],
+  'deeper/454-1-peter-2': [
+    { id: 'deeper/380-1-peter-5', reason: { zh: '接着读 · 读彼得前书 5 章：牧养群羊，将一切忧虑卸给神', en: "Next · Reading 1 Peter 5: shepherd the flock; cast all your worries on him" } },
+    { id: 'deeper/341-the-stone-thread', reason: { zh: '读深一点 · 石头和磐石的主线：从伯特利的柱子到“活石”', en: "Going deeper · The stone thread: from the pillar at Bethel to “living stones”" } },
+    { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
+    { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
+    { id: 'deeper/439-the-mission-of-the-church', reason: { zh: '相关一课 · 教会的使命：敬拜、作门徒、作见证和服事', en: "Related lesson · The mission of the church: worship, discipleship, witness, and service" } },
   ],
 };
 
