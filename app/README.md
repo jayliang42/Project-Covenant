@@ -36,10 +36,10 @@ BASE_PATH=/Project-Covenant/learn/ npm run build
 ## Editing Content | 修改内容
 
 See [CONTENT_GUIDE.md](./CONTENT_GUIDE.md). In short, each lesson is one Markdown file in `src/content/lessons/<track>/`, and each track is one YAML file in `src/content/tracks/`.<br>
+详见 [CONTENT_GUIDE.md](./CONTENT_GUIDE.md)。简单说：一课一个 Markdown 文件，放在 `src/content/lessons/<路径>/`；一条路径一个 YAML，放在 `src/content/tracks/`。
 
 Which lessons a person should review first, and how to record a review: [REVIEW_PLAN.md](./REVIEW_PLAN.md).<br>
 先请人审哪些课、审完怎样记录，见 [REVIEW_PLAN.md](./REVIEW_PLAN.md)。
-详见 [CONTENT_GUIDE.md](./CONTENT_GUIDE.md)。简单说：一课一个 Markdown 文件，放在 `src/content/lessons/<路径>/`；一条路径一个 YAML，放在 `src/content/tracks/`。
 
 <a id="structure"></a>
 ## Project Structure | 项目结构

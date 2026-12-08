@@ -3,8 +3,8 @@ title:
   zh: "读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙"
   en: "Reading Ephesians 2: saved by grace through faith; the dividing wall broken down"
 summary:
-  zh: "以弗所书 2 章分成两半。前一半讲个人：我们从前“死在过犯罪恶之中”，神因他的大爱叫我们活过来，“你们得救是本乎恩，也因着信”。后一半讲群体：从前远离神的外邦人，借着基督的十字架得以亲近；基督“拆毁了中间隔断的墙”，使犹太人和外邦人成为一个新人，同为神家里的人。本课一段一段地读这一章，看恩典怎样救人，也怎样把人联结在一起。"
-  en: "Ephesians 2 falls into two halves. The first half is personal: we were once “dead in transgressions and sins,” and God, because of his great love, made us alive; “by grace you have been saved through faith.” The second half is about a people: Gentiles who were once far off are brought near through the cross; Christ “broke down the middle wall of separation,” making Jews and Gentiles one new humanity, members together of God's household. This lesson reads the chapter section by section and sees how grace both saves people and joins them together."
+  zh: "保罗用两个对比讲救恩：从前死在罪中，如今与基督一同活过来；从前外邦人和犹太人隔绝，如今在基督里成为一家。"
+  en: "Paul explains salvation by two contrasts: once dead in sins, now made alive with Christ; once Gentile and Jew divided, now one household in Christ."
 unit: read-prison
 order: 7
 minutes: 7
@@ -25,24 +25,45 @@ scripture:
     text:
       zh: "这样，你们不再作外人和客旅，是与圣徒同国，是神家里的人了；并且被建造在使徒和先知的根基上，有基督耶稣自己为房角石，"
       en: "So then you are no longer strangers and foreigners, but you are fellow citizens with the saints and of the household of God, being built on the foundation of the apostles and prophets, Christ Jesus himself being the chief cornerstone;"
+before: { zh: "第 1 章讲神在基督里赐下的福气。第 2 章回头看读者原来的光景，再看神做了什么。全章有两半：1–10 节讲人和神的关系，11–22 节讲人和人的关系。读的时候留意两处转折：第 4 节的“然而”，和第 13 节的“如今”。", en: "Chapter 1 told of God's blessings in Christ. Chapter 2 looks back at where the readers were, then at what God did. It has two halves: verses 1–10 on people and God, verses 11–22 on people and one another. Watch for two turns: “But God” in verse 4 and “But now” in verse 13." }
+study:
+  observe:
+    - { zh: "1–3 节用了哪些说法描写人从前的光景？4–6 节的主语换成了谁？", en: "Which expressions in verses 1–3 describe what people once were? Who becomes the subject in verses 4–6?" }
+    - { zh: "11–22 节里，外邦人从前“没有”什么，如今“是”什么？列出来。", en: "In verses 11–22, what did the Gentiles once lack, and what are they now? List both." }
+  interpret:
+    - { zh: "第 8–10 节里，“行为”出现了两次：一次说得救不是出于行为，一次说要行善。两处怎样连在一起？", en: "Works appear twice in verses 8–10: salvation does not come from works, and believers are to walk in good works. How do the two fit together?" }
+    - { zh: "“中间隔断的墙”在当时可能让读者想到什么？基督怎样拆毁了它？", en: "What might “the middle wall of separation” have brought to mind then? How did Christ break it down?" }
+  apply:
+    - { zh: "你有没有把自己的好行为当作神接纳你的理由？第 8–9 节对此说什么？", en: "Have you treated your good conduct as the reason God accepts you? What do verses 8–9 say to that?" }
+    - { zh: "你所在的教会里，哪两群人之间还有“墙”？你可以做哪一件小事？", en: "In your church, between which two groups does a wall still stand? What one small thing could you do?" }
+hard:
+  q: { zh: "“这并不是出于自己，乃是神所赐的”，“这”指什么？", en: "“that not of yourselves; it is the gift of God”: what is “that”?" }
+  a: { zh: "有人认为“这”指信心，意思是连信心也是神赐的。也有许多解经者根据希腊文的词性指出，“这”更可能指前面整件事，就是本乎恩、因着信得救这件事。两种读法都同意保罗的结论：没有人可以自夸。", en: "Some take “that” to be faith, so that faith itself is God's gift. Many interpreters point out from the Greek gender that “that” more likely refers to the whole matter just stated, salvation by grace through faith. Both readings agree with Paul's conclusion: no one can boast." }
 reflect:
   - { zh: "“本乎恩，也因着信……免得有人自夸。”你有没有时候还想靠自己的表现在神面前站得住？", en: "“By grace ... through faith ... that no one would boast.” Do you sometimes still try to stand before God on your own performance?" }
   - { zh: "在你的教会或团契里，有没有一道“中间隔断的墙”？你可以怎样为拆毁它出一份力？", en: "Is there a “middle wall of separation” in your church or fellowship? How could you help break it down?" }
 check:
-  - q: { zh: "以弗所书 2:8-9 说，我们得救是怎样来的？", en: "According to Ephesians 2:8-9, how are we saved?" }
+  - q: { zh: "按第 8–10 节，善行在得救这件事上处在什么位置？", en: "According to verses 8–10, where do good works stand in salvation?" }
     options:
-      - { zh: "本乎恩，也因着信，是神所赐的", en: "By grace through faith, as the gift of God" }
-      - { zh: "靠自己的好行为", en: "By our own good works" }
-      - { zh: "靠出生在好的家庭", en: "By being born into a good family" }
+      - { zh: "是得救以后的结果，神预备叫我们去行的", en: "They follow salvation; God prepared them for us to walk in" }
+      - { zh: "是得救的条件，做够了才蒙恩", en: "They are the condition; grace comes when enough are done" }
+      - { zh: "和信徒没有关系", en: "They have nothing to do with believers" }
     answer: 0
-    explain: { zh: "见以弗所书 2:8-9。", en: "See Ephesians 2:8-9." }
-  - q: { zh: "以弗所书 2 章说，基督拆毁了什么？", en: "According to Ephesians 2, what did Christ break down?" }
+    explain: { zh: "得救是本乎恩、因着信，不是出于行为；得救的人是神的工作，为要行善。", en: "Salvation is by grace through faith and not from works; the saved are God's workmanship, made for good works." }
+  - q: { zh: "第 14 节说基督“使我们和睦”。这里的“我们”首先指哪两群人？", en: "Verse 14 says Christ “is our peace.” Who are the two groups first in view?" }
     options:
-      - { zh: "中间隔断的墙", en: "The middle wall of separation" }
-      - { zh: "耶利哥的城墙", en: "The walls of Jericho" }
-      - { zh: "圣殿", en: "The temple" }
+      - { zh: "犹太人和外邦人", en: "Jews and Gentiles" }
+      - { zh: "保罗和彼得", en: "Paul and Peter" }
+      - { zh: "天使和人", en: "Angels and humans" }
     answer: 0
-    explain: { zh: "见以弗所书 2:14。", en: "See Ephesians 2:14." }
+    explain: { zh: "11–13 节讲的是外邦人和以色列从前的隔绝。见以弗所书 2:14-16。", en: "Verses 11–13 speak of the old separation of Gentiles from Israel. See Ephesians 2:14-16." }
+  - q: { zh: "全章结尾用什么图画描写教会？", en: "With what picture does the chapter end?" }
+    options:
+      - { zh: "一座以基督为房角石、神借着圣灵居住的殿", en: "A temple with Christ as cornerstone, where God lives by the Spirit" }
+      - { zh: "一支出征的军队", en: "An army on the march" }
+      - { zh: "一所学校", en: "A school" }
+    answer: 0
+    explain: { zh: "见以弗所书 2:19-22。", en: "See Ephesians 2:19-22." }
 ---
 
 ## 从前是死的 | Once dead
@@ -79,5 +100,5 @@ Paul does not say exactly what this wall refers to. In the Jerusalem temple of h
 恩典救了个人，也把不同背景的人放进同一个家。今天教会里有不同的民族、语言和背景，以弗所书 2 章提醒我们，十字架已经拆毁了隔断的墙。<br>
 Grace saves individuals and places people of different backgrounds into one household. Today the church gathers people of many peoples, languages, and backgrounds; Ephesians 2 reminds us that the cross has broken down the dividing wall.
 
-“逐卷导读：以弗所书”一课介绍全书，“恩典：为什么得救不能靠自己挣？”一课讲恩典，“耶路撒冷会议：外邦人要先守律法吗？”一课讲早期教会怎样接纳外邦信徒。<br>
-The book guide to Ephesians introduces the whole letter, the lesson on grace explains why salvation cannot be earned, and the lesson on the Jerusalem council tells how the early church welcomed Gentile believers.
+“逐卷导读：以弗所书”一课介绍全书，“恩典：为什么得救不能靠自己挣？”一课讲恩典，<br>
+The book guide to Ephesians introduces the whole letter, the lesson on grace explains why salvation cannot be earned,

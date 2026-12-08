@@ -3,8 +3,8 @@ title:
   zh: "读罗马书 8 章：没有定罪，也没有隔绝"
   en: "Reading Romans 8: no condemnation, and no separation"
 summary:
-  zh: "罗马书 8 章以“如今，那些在基督耶稣里的就不定罪了”开始，以“都不能叫我们与神的爱隔绝”结束。中间讲圣灵的工作：圣灵使我们呼叫“阿爸！父！”，在我们不晓得怎样祷告的时候替我们祷告；也讲受造之物一同叹息，等候将来的荣耀。本课一段一段地读这一章，也提醒读者怎样小心地用“万事都互相效力”这句话安慰人。"
-  en: "Romans 8 begins, “There is therefore now no condemnation to those who are in Christ Jesus,” and ends, “nor any other created thing will be able to separate us from God’s love.” In between, it describes the work of the Spirit: the Spirit leads us to cry, “Abba! Father!” and intercedes for us when we do not know how to pray. It also describes the whole creation groaning as it waits for the coming glory. This lesson reads the chapter section by section, and offers a caution about how we use “all things work together for good” to comfort others."
+  zh: "这一章以“不定罪”开头，以“不能隔绝”结束。中间讲随从圣灵的生活、儿子的名分，以及现在的苦楚和将来的荣耀。"
+  en: "The chapter begins with no condemnation and ends with no separation. Between them it speaks of life by the Spirit, adoption, present suffering and coming glory."
 unit: read-romans
 order: 7
 minutes: 8
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "因为我深信无论是死，是生，是天使，是掌权的，是有能的，是现在的事，是将来的事，是高处的，是低处的，是别的受造之物，都不能叫我们与神的爱隔绝；这爱是在我们的主基督耶稣里的。"
       en: "For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing will be able to separate us from God’s love which is in Christ Jesus our Lord."
+before: { zh: "罗马书 7 章结尾，保罗喊出：“我真是苦啊！谁能救我脱离这取死的身体呢？”第 8 章是回答。前七章里圣灵只出现过几次，这一章却出现了约二十次。读的时候留意开头的“如今”，和 31 节以后的一连串问句。", en: "Romans 7 ends with a cry: “What a wretched man I am! Who will deliver me out of the body of this death?” Chapter 8 answers. The Spirit is named only a few times in chapters 1 to 7 and about twenty times here. Watch for the opening “now” and for the run of questions from verse 31." }
+study:
+  observe:
+    - { zh: "1–17 节里，“随从肉体”和“随从圣灵”各自带来什么？列出来。", en: "In verses 1–17, what comes of living according to the flesh, and what of living according to the Spirit? List both." }
+    - { zh: "18–27 节里，谁在“叹息”？一共有几处？", en: "In verses 18–27, who groans? How many groanings are there?" }
+  interpret:
+    - { zh: "第 28 节说万事互相效力，叫爱神的人得益处。第 29 节怎样说明这个“益处”是什么？", en: "Verse 28 says all things work together for good for those who love God. How does verse 29 define that good?" }
+    - { zh: "35–39 节列的那些事，哪些是保罗自己经历过的？这对理解他的“深信”有什么帮助？", en: "Which of the things listed in verses 35–39 had Paul himself been through? How does that help in reading his “I am persuaded”?" }
+  apply:
+    - { zh: "你最容易在哪件事上觉得自己被定罪？第 1 节和第 34 节对此说什么？", en: "Where do you most easily feel condemned? What do verses 1 and 34 say to that?" }
+    - { zh: "第 26 节说，我们不晓得怎样祷告的时候，圣灵帮助我们。你最近有没有不知道怎样祷告的事？", en: "Verse 26 says the Spirit helps when we do not know how to pray. Is there something lately you have not known how to pray about?" }
+hard:
+  q: { zh: "“万事都互相效力，叫爱神的人得益处”，是说坏事其实是好事吗？", en: "Does “all things work together for good” mean that bad things are really good?" }
+  a: { zh: "保罗没有这样说。同一章里，他把苦难叫作苦楚，把受造之物的光景叫作叹息和劳苦。他说的是：神在万事之中作工，使它们一同成就一个益处，就是第 29 节说的“效法他儿子的模样”。有些古抄本在这一节多了“神”字，读作“神使万事互相效力”，意思更清楚。这句话是给人信靠的，不宜用来对正在受苦的人解释他的苦。", en: "Paul does not say that. In the same chapter he calls suffering suffering and speaks of creation groaning in pain. His claim is that God is at work in all things, bringing them together toward one good, which verse 29 names: being conformed to the image of his Son. Some early manuscripts add “God” as the subject, “God works all things together,” which makes the sense plainer. The sentence is given to be trusted; it is not well used to explain a sufferer's pain to them." }
 reflect:
   - { zh: "你心里还有哪些“定罪”的声音？读罗马书 8:1，把它们交给神。", en: "What voices of condemnation still speak in your heart? Read Romans 8:1 and hand them over to God." }
   - { zh: "不知道怎样祷告的时候，想到圣灵“用说不出来的叹息”替你祷告，对你有什么帮助？", en: "When you do not know how to pray, how does it help to know that the Spirit intercedes for you “with groanings which can’t be uttered”?" }
 check:
-  - q: { zh: "罗马书 8 章说，圣灵使我们呼叫什么？", en: "According to Romans 8, what does the Spirit lead us to cry?" }
+  - q: { zh: "罗马书 8 章的开头和结尾各说了什么？", en: "What do the opening and the close of Romans 8 say?" }
     options:
-      - { zh: "阿爸！父！", en: "Abba! Father!" }
-      - { zh: "和散那！", en: "Hosanna!" }
-      - { zh: "阿们！", en: "Amen!" }
+      - { zh: "开头是不定罪，结尾是不能与神的爱隔绝", en: "No condemnation at the start; no separation from God's love at the end" }
+      - { zh: "开头是律法，结尾是割礼", en: "Law at the start; circumcision at the end" }
+      - { zh: "开头是问安，结尾是行程", en: "Greetings at the start; travel plans at the end" }
     answer: 0
-    explain: { zh: "见罗马书 8:15。", en: "See Romans 8:15." }
-  - q: { zh: "保罗列出了哪些东西不能叫我们与神的爱隔绝？", en: "What does Paul list as unable to separate us from God's love?" }
+    explain: { zh: "见罗马书 8:1 和 8:38-39。", en: "See Romans 8:1 and 8:38-39." }
+  - q: { zh: "按第 29 节，第 28 节说的“益处”是什么？", en: "According to verse 29, what is the good spoken of in verse 28?" }
     options:
-      - { zh: "死、生、天使、掌权的、现在的事、将来的事，以及别的受造之物", en: "Death, life, angels, principalities, things present, things to come, and any other created thing" }
-      - { zh: "只有小的困难", en: "Only small difficulties" }
-      - { zh: "只有别人的意见", en: "Only other people's opinions" }
+      - { zh: "效法神儿子的模样", en: "Being conformed to the image of God's Son" }
+      - { zh: "凡事顺利", en: "Everything going smoothly" }
+      - { zh: "不再遇到苦难", en: "Meeting no more suffering" }
     answer: 0
-    explain: { zh: "见罗马书 8:38-39。", en: "See Romans 8:38-39." }
+    explain: { zh: "两节要连起来读。保罗在这一章里并没有说信徒不受苦。", en: "The two verses belong together. Nowhere in the chapter does Paul say believers are spared suffering." }
+  - q: { zh: "这一章说了三处“叹息”，是谁在叹息？", en: "The chapter names three groanings. Who groans?" }
+    options:
+      - { zh: "受造之物、我们自己，和圣灵", en: "Creation, we ourselves, and the Spirit" }
+      - { zh: "律法、先知和诗篇", en: "The law, the prophets and the psalms" }
+      - { zh: "犹太人、外邦人和罗马人", en: "Jews, Gentiles and Romans" }
+    answer: 0
+    explain: { zh: "见罗马书 8:22、23、26。", en: "See Romans 8:22, 23, 26." }
 ---
 
 ## 不定罪了 | No condemnation
@@ -84,5 +105,5 @@ This verse can bring great comfort, yet quoting it too quickly to someone in fre
 保罗的回答是：“然而，靠着爱我们的主，在这一切的事上已经得胜有余了”（罗 8:37）。这一章从“不定罪”开始，以“都不能叫我们与神的爱隔绝”结束（罗 8:39）。<br>
 Paul's answer is, “No, in all these things, we are more than conquerors through him who loved us” (Romans 8:37). The chapter begins with “no condemnation” and ends with nothing that “will be able to separate us from God’s love” (Romans 8:39).
 
-“得儿子的名分：成为神的儿女”一课讲神儿女的身份，“受苦的时候”一课讲在苦难中怎样走下去，“我怎么知道自己得救了？”一课讲得救的确据。<br>
+“得儿子的名分：成为神的儿女”一课讲神儿女的身份，“受苦的时候”一课讲在苦难中怎样走下去，<br>
 The lesson on adoption discusses our identity as God's children, the lesson on suffering discusses how to keep going through hardship, and the lesson on assurance discusses how we can know we are saved.
