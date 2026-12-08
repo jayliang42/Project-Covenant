@@ -4245,9 +4245,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/407-james-3', reason: { zh: '接着读 · 读雅各书 3 章：舌头是火，从上头来的智慧', en: "Next · Reading James 3: the tongue is a fire; the wisdom from above" } },
   ],
   'deeper/380-1-peter-5': [
-    { id: 'deeper/362-1-john-3', reason: { zh: '接着读 · 读约翰一书 3 章：我们现在是神的儿女', en: "Next · Reading 1 John 3: now we are children of God" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
     { id: 'deeper/318-raising-new-leaders', reason: { zh: '相关一课 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Related lesson · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
+    { id: 'deeper/451-1-john-1', reason: { zh: '接着读 · 读约翰一书 1 章：神就是光；我们若认自己的罪', en: "Next · Reading 1 John 1: God is light; if we confess our sins" } },
   ],
   'deeper/381-the-mercy-of-god': [
     { id: 'curious/143-the-golden-calf', reason: { zh: '相关一课 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Related lesson · The golden calf and Moses' prayer: a merciful and gracious God" } },
@@ -4808,6 +4808,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
     { id: 'deeper/47-walking-with-those-who-suffer', reason: { zh: '动手做 · 陪伴受苦的人：探访、倾听和关怀', en: "Try it · Walking with those who suffer: visiting, listening, and care" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+  ],
+  'deeper/451-1-john-1': [
+    { id: 'deeper/362-1-john-3', reason: { zh: '接着读 · 读约翰一书 3 章：我们现在是神的儿女', en: "Next · Reading 1 John 3: now we are children of God" } },
+    { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
+    { id: 'deeper/147-confession-across-traditions', reason: { zh: '读深一点 · 认罪：各传统怎样做', en: "Going deeper · Confession: how the traditions practise it" } },
+    { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
   ],
 };
 
