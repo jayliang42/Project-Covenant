@@ -6,7 +6,7 @@ summary:
   zh: "玛拉基是旧约最后一卷书。第 3 章说，神要差遣使者预备道路，主必忽然进入他的殿；“他如炼金之人的火”，要洁净祭司。神说：“我─耶和华是不改变的”，又呼唤百姓：“你们要转向我，我就转向你们。”这一章也讲到十分之一，还有那些说“事奉神是徒然的”的人，以及神面前记录敬畏他之人的“纪念册”。本课一段一段地读这一章。"
   en: "Malachi is the last book of the Old Testament. Chapter 3 says God will send his messenger to prepare the way, and the Lord will suddenly come to his temple; “he is like a refiner’s fire,” purifying the priests. God says, “For I, Yahweh, don’t change,” and calls to the people, “Return to me, and I will return to you.” The chapter also speaks of the tithe, of those who say “It is vain to serve God,” and of “a book of memory” written before God for those who fear him. This lesson reads the chapter section by section."
 unit: reading-books
-order: 102
+order: 103
 minutes: 8
 status: published
 review: checked

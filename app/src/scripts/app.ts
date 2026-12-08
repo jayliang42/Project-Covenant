@@ -4468,7 +4468,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/402-genesis-15': [
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '相关一课 · 称义和成圣：神的宣告和一生的改变', en: "Related lesson · Justification and sanctification: God's verdict and a lifetime of change" } },
-    { id: 'deeper/477-genesis-28', reason: { zh: '接着读 · 读创世记 28 章：伯特利的梯子，我也与你同在', en: "Next · Reading Genesis 28: the stairway at Bethel, and “I am with you”" } },
+    { id: 'deeper/516-genesis-22', reason: { zh: '接着读 · 读创世记 22 章：神必自己预备', en: "Next · Reading Genesis 22: God will provide" } },
   ],
   'deeper/403-roman-citizenship': [
     { id: 'deeper/182-how-paul-wrote-letters', reason: { zh: '接着读 · 保罗怎样写信：代笔、亲笔、送信和读信', en: "Next · How Paul wrote letters: scribes, signatures, couriers, and public reading" } },
@@ -5266,6 +5266,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/37-the-ten-commandments', reason: { zh: '背景 · 十诫：神给蒙救之民的十句话', en: "Background · The Ten Commandments: ten words for a rescued people" } },
     { id: 'deeper/321-christians-and-the-law', reason: { zh: '相关问题 · 基督徒和旧约的律法：成全、不在律法以下，也要善用律法', en: "Related question · Christians and the Old Testament law: fulfilled, not under it, and using it rightly" } },
     { id: 'deeper/45-sabbath-and-the-lords-day', reason: { zh: '读深一点 · 安息日和主日：基督徒怎样守第四条诫命', en: "Going deeper · The Sabbath and the Lord's Day: how Christians keep the fourth commandment" } },
+  ],
+  'deeper/516-genesis-22': [
+    { id: 'deeper/477-genesis-28', reason: { zh: '接着读 · 读创世记 28 章：伯特利的梯子，我也与你同在', en: "Next · Reading Genesis 28: the stairway at Bethel, and “I am with you”" } },
+    { id: 'seeking/43-abraham-and-isaac', reason: { zh: '相关问题 · 神为什么叫亚伯拉罕献以撒？', en: "Related question · Why did God tell Abraham to offer Isaac?" } },
+    { id: 'curious/09-abraham-and-the-promise', reason: { zh: '背景 · 亚伯拉罕：一个家族和一个应许', en: "Background · Abraham: one family and one promise" } },
+    { id: 'deeper/126-the-mountain-thread', reason: { zh: '读深一点 · 山的主线：从摩利亚山到“一座高大的山”', en: "Going deeper · The mountain thread: from Mount Moriah to “a great and high mountain”" } },
   ],
 };
 

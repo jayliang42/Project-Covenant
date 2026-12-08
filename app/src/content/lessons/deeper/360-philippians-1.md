@@ -6,7 +6,7 @@ summary:
   zh: "腓立比书第 1 章是保罗在捆锁中写的：他为腓立比人感谢神，深信神必成全在他们心里动了的善工；他说自己受的捆锁反倒叫福音兴旺；有人出于嫉妒传基督，他仍然欢喜，因为基督被传开了；他说“我活着就是基督，我死了就有益处”，却为了信徒的缘故愿意继续活着服事。本课一段一段地读这一章。"
   en: "Paul wrote Philippians 1 in chains: he thanks God for the Philippians, confident that God will complete the good work he began in them; he says his imprisonment has actually advanced the gospel; even when some preach Christ out of envy, he rejoices that Christ is proclaimed; and he says, “For to me to live is Christ, and to die is gain,” yet for the believers' sake he is willing to remain and serve. This lesson reads the chapter section by section."
 unit: reading-books
-order: 170
+order: 171
 minutes: 7
 status: published
 review: checked

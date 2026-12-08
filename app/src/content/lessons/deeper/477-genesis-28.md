@@ -6,7 +6,7 @@ summary:
   zh: "创世记 28 章讲雅各离家逃往哈兰的路上，在野地里枕着石头睡觉，梦见一个梯子立在地上，顶着天，神的使者上去下来。耶和华对他说：“我也与你同在。你无论往哪里去，我必保佑你。”雅各醒来说：“耶和华真在这里，我竟不知道！”他给那地方起名叫伯特利。本课一段一段地读这一段经文。"
   en: "Genesis 28 tells how Jacob, fleeing from home toward Haran, slept in the open with a stone for a pillow and dreamed of a stairway set on the earth, reaching to heaven, with God's angels ascending and descending on it. Yahweh said to him, “Behold, I am with you, and will keep you, wherever you go.” When Jacob woke, he realized that Yahweh was in that place, though he had not known it. He named the place Bethel. This lesson reads the passage section by section."
 unit: reading-books
-order: 7
+order: 8
 minutes: 6
 status: published
 review: checked
