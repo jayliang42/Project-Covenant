@@ -59,5 +59,5 @@ Yahweh says: “Cursed is the man who trusts in man, relies on strength of flesh
 
 ## 求你医治我 | Heal me
 
-面对这样的心，耶利米祷告：“耶和华啊，求你医治我，我便痊愈，拯救我，我便得救；因你是我所赞美的。”（耶 17:14）。人心的问题，人自己医治不了，可是神能医治。这一章后半还讲到守安息日（耶 17:21-22），提醒百姓在日常生活中表明自己倚靠神。“读耶利米书 29 章：在异乡盖房、栽种，为那城求平安”一课接着读耶利米书。<br>
-Facing such a heart, Jeremiah prays, “Heal me, O Yahweh, and I will be healed. Save me, and I will be saved; for you are my praise” (Jeremiah 17:14). People cannot heal the problem of the heart themselves, but God can. The latter part of the chapter also speaks of keeping the Sabbath (Jeremiah 17:21-22), reminding the people to show in daily life that they rely on God. The lesson on Jeremiah 29 reads on in Jeremiah.
+面对这样的心，耶利米祷告：“耶和华啊，求你医治我，我便痊愈，拯救我，我便得救；因你是我所赞美的。”（耶 17:14）。人心的问题，人自己医治不了，可是神能医治。这一章后半还讲到守安息日（耶 17:21-22），提醒百姓在日常生活中表明自己倚靠神。“读耶利米书 18 章：泥在窑匠的手中”一课接着读耶利米书。<br>
+Facing such a heart, Jeremiah prays, “Heal me, O Yahweh, and I will be healed. Save me, and I will be saved; for you are my praise” (Jeremiah 17:14). People cannot heal the problem of the heart themselves, but God can. The latter part of the chapter also speaks of keeping the Sabbath (Jeremiah 17:21-22), reminding the people to show in daily life that they rely on God. The lesson on Jeremiah 18 reads on in Jeremiah.

@@ -6,7 +6,7 @@ summary:
   zh: "犹大书只有一章。犹大本想写“我们同得救恩”，却不得不劝信徒“要为从前一次交付圣徒的真道竭力地争辩”，因为有人“将我们神的恩变作放纵情欲的机会”。他用旧约的例子警告这些人，又劝信徒在真道上造就自己，“保守自己常在神的爱中”，怜悯那些存疑心的人。信末是一段常被引用的颂赞。本课一段一段地读这封短信。"
   en: "Jude is a single chapter. Jude had wanted to write about “our common salvation,” but felt he had to urge believers “to contend earnestly for the faith which was once for all delivered to the saints,” because some were “turning the grace of our God into indecency.” He warns against such people with Old Testament examples, then urges believers to build themselves up in the faith, “Keep yourselves in God’s love,” and show mercy to those who doubt. The letter closes with an often-quoted doxology. This lesson reads the short letter section by section."
 unit: reading-books
-order: 176
+order: 177
 minutes: 7
 status: published
 review: checked

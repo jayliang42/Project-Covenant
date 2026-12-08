@@ -4788,10 +4788,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
   ],
   'deeper/447-jeremiah-17': [
-    { id: 'deeper/329-jeremiah-29', reason: { zh: '接着读 · 读耶利米书 29 章：在异乡盖房、栽种，为那城求平安', en: "Next · Reading Jeremiah 29: build, plant, and seek the peace of the city" } },
     { id: 'curious/46-jeremiah', reason: { zh: '背景 · 耶利米：流泪的先知和新约的应许', en: "Background · Jeremiah: the weeping prophet and the promise of a new covenant" } },
     { id: 'deeper/260-psalm-1', reason: { zh: '相关一课 · 读诗篇 1 篇：两条道路，一棵栽在溪水旁的树', en: "Related lesson · Reading Psalm 1: two ways, and a tree planted by streams of water" } },
     { id: 'deeper/287-the-heart-thread', reason: { zh: '读深一点 · 心的主线：从“石心”到“写在心上”', en: "Going deeper · The heart thread: from “the stony heart” to “written in their heart”" } },
+    { id: 'deeper/484-jeremiah-18', reason: { zh: '接着读 · 读耶利米书 18 章：泥在窑匠的手中', en: "Next · Reading Jeremiah 18: clay in the potter's hand" } },
   ],
   'deeper/448-malachi-3': [
     { id: 'deeper/38-reading-the-gospels', reason: { zh: '接着读 · 怎样读四福音', en: "Next · How to read the four Gospels" } },
@@ -5058,6 +5058,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
     { id: 'deeper/308-water-in-a-dry-land', reason: { zh: '读深一点 · 干旱之地的水：井、池子和秋雨春雨', en: "Going deeper · Water in a dry land: wells, cisterns, and the early and latter rain" } },
     { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
+  ],
+  'deeper/484-jeremiah-18': [
+    { id: 'deeper/329-jeremiah-29', reason: { zh: '接着读 · 读耶利米书 29 章：在异乡盖房、栽种，为那城求平安', en: "Next · Reading Jeremiah 29: build, plant, and seek the peace of the city" } },
+    { id: 'seeking/78-does-god-change-his-mind', reason: { zh: '相关问题 · 圣经说神“后悔”，神会改变心意吗？', en: "Related question · The Bible says God “relented.” Does God change his mind?" } },
+    { id: 'deeper/222-2-corinthians-4', reason: { zh: '相关一课 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Related lesson · Reading 2 Corinthians 4: treasure in clay vessels" } },
+    { id: 'deeper/422-romans-9', reason: { zh: '读深一点 · 读罗马书 9 章：保罗的忧愁和神的怜悯', en: "Going deeper · Reading Romans 9: Paul's sorrow and God's mercy" } },
+    { id: 'deeper/339-trades-in-the-bible', reason: { zh: '背景 · 圣经里的手艺和行业：木匠、制造帐棚的、窑匠和卖紫色布的', en: "Background · Trades in the Bible: carpenters, tentmakers, potters, and a seller of purple" } },
   ],
 };
 
