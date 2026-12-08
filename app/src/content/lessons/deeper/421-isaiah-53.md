@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚书 52:13 到 53:12 讲到一位“耶和华的仆人”：他被藐视、被人厌弃，像羊羔被牵到宰杀之地，却不开口；“他为我们的过犯受害，为我们的罪孽压伤”。埃塞俄比亚的太监读到这段经，问腓利“先知说这话是指着谁”，腓利就从这经上对他传讲耶稣。本课一段一段地读这段经文，也看不同的读法。"
   en: "Isaiah 52:13 to 53:12 speaks of a “servant” of Yahweh: despised and rejected, led like a lamb to the slaughter without opening his mouth, he “was pierced for our transgressions” and “crushed for our iniquities.” When an Ethiopian eunuch read this passage and asked Philip, “Who is the prophet talking about?”, Philip began from this Scripture and preached to him about Jesus. This lesson reads the passage section by section and looks at different ways it has been read."
 unit: reading-books
-order: 75
+order: 76
 minutes: 8
 status: published
 review: checked

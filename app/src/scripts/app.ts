@@ -4651,7 +4651,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/318-raising-new-leaders', reason: { zh: '相关一课 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Related lesson · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
-    { id: 'deeper/504-1-samuel-16', reason: { zh: '接着读 · 读撒母耳记上 16 章：人是看外貌，耶和华是看内心', en: "Next · Reading 1 Samuel 16: man looks at the outward appearance, but the Lord looks at the heart" } },
+    { id: 'deeper/511-ruth-1', reason: { zh: '接着读 · 读路得记 1 章：你的神就是我的神', en: "Next · Reading Ruth 1: your God will be my God" } },
   ],
   'deeper/433-genesis-50': [
     { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
@@ -5236,6 +5236,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/153-judas-iscariot', reason: { zh: '相关一课 · 加略人犹大：跟随耶稣三年，却出卖了他', en: "Related lesson · Judas Iscariot: three years with Jesus, then betrayal" } },
     { id: 'new/113-john-part-3', reason: { zh: '背景 · 约翰福音（三）：复活在我，彼此相爱，我留下平安（11–17 章）', en: "Background · John (3): I am the resurrection; love one another; my peace I give you (chapters 11–17)" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
+  ],
+  'deeper/511-ruth-1': [
+    { id: 'deeper/504-1-samuel-16', reason: { zh: '接着读 · 读撒母耳记上 16 章：人是看外貌，耶和华是看内心', en: "Next · Reading 1 Samuel 16: man looks at the outward appearance, but the Lord looks at the heart" } },
+    { id: 'curious/38-ruth', reason: { zh: '相关一课 · 路得：外族寡妇和大卫的家谱', en: "Related lesson · Ruth: a foreign widow in David's family tree" } },
+    { id: 'deeper/86-guide-ruth-esther', reason: { zh: '背景 · 逐卷导读：路得记和以斯帖记', en: "Background · Book guide: Ruth and Esther" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
   ],
 };
 

@@ -6,7 +6,7 @@ summary:
   zh: "哥林多后书 3 章里，保罗说哥林多信徒就是他的“荐信”，是用永生神的灵写在心版上的。他说自己能承当“新约的执事”，是出于神。他比较摩西脸上渐渐退去的荣光，和圣灵所带来更大、长存的荣光，最后说：“主的灵在哪里，那里就得以自由。我们众人既然敞着脸……就变成主的形状，荣上加荣。”本课一段一段地读这一章。"
   en: "In 2 Corinthians 3, Paul says the Corinthian believers are his letter of recommendation, written by the Spirit of the living God on hearts. He says his ability to serve as a minister of a new covenant comes from God. He compares the fading glory on Moses' face with the greater and lasting glory the Spirit brings, and ends: “where the Spirit of the Lord is, there is liberty. But we all, with unveiled face seeing the glory of the Lord as in a mirror, are transformed into the same image from glory to glory.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 150
+order: 151
 minutes: 7
 status: published
 review: checked
