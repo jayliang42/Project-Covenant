@@ -4539,7 +4539,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/413-exodus-14-15': [
     { id: 'curious/163-the-plagues-and-passover', reason: { zh: '背景 · 十样灾和逾越节：“容我的百姓去”', en: "Background · The ten plagues and the Passover: “Let my people go”" } },
     { id: 'deeper/59-the-exodus-theme', reason: { zh: '读深一点 · 出埃及：贯穿全本圣经的救赎图画', en: "Going deeper · The exodus: a picture of redemption across the whole Bible" } },
-    { id: 'deeper/515-exodus-20', reason: { zh: '接着读 · 读出埃及记 20 章：西奈山上的十诫', en: "Next · Reading Exodus 20: the Ten Commandments at Sinai" } },
+    { id: 'deeper/544-exodus-16', reason: { zh: '接着读 · 读出埃及记 16 章：天上降下的吗哪', en: "Next · Reading Exodus 16: manna from heaven" } },
   ],
   'deeper/414-leading-a-gathering': [
     { id: 'deeper/107-welcoming-newcomers', reason: { zh: '接着读 · 接待新朋友：让第一次来的人觉得被欢迎', en: "Next · Welcoming newcomers: helping first-time visitors feel at home" } },
@@ -5423,6 +5423,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/43-gideon-and-samson', reason: { zh: '背景 · 士师：底波拉、基甸和参孙', en: "Background · The judges: Deborah, Gideon, and Samson" } },
     { id: 'new/19-making-decisions', reason: { zh: '相关一课 · 怎样做决定：寻求神的带领', en: "Related lesson · Making decisions: seeking God's leading" } },
     { id: 'deeper/92-guide-joshua-judges', reason: { zh: '读深一点 · 逐卷导读：约书亚记和士师记', en: "Going deeper · Book guide: Joshua and Judges" } },
+  ],
+  'deeper/544-exodus-16': [
+    { id: 'deeper/515-exodus-20', reason: { zh: '接着读 · 读出埃及记 20 章：西奈山上的十诫', en: "Next · Reading Exodus 20: the Ten Commandments at Sinai" } },
+    { id: 'deeper/118-the-bread-thread', reason: { zh: '读深一点 · 饼的主线：从旷野的吗哪到“生命的粮”', en: "Going deeper · The bread thread: from manna in the wilderness to “the bread of life”" } },
+    { id: 'new/97-complaining-and-lament', reason: { zh: '相关一课 · 想抱怨的时候：发怨言和向神倾诉有什么分别？', en: "Related lesson · When you want to complain: grumbling and pouring out your heart to God" } },
   ],
 };
 

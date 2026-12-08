@@ -6,7 +6,7 @@ summary:
   zh: "出埃及记 20 章，神在西奈山上颁布十诫。十诫的开头先说：“我是耶和华─你的神，曾将你从埃及地为奴之家领出来。”神先拯救，然后才吩咐。前几条说到人和神的关系，后几条说到人和人的关系。百姓看见雷轰、闪电、山上冒烟，就远远地站立，摩西却“挨近神所在的幽暗之中”。本课一段一段地读这一章。"
   en: "In Exodus 20 God gives the Ten Commandments on Mount Sinai. They open with, “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage.” God rescues first, and then commands. The first commandments concern our relationship with God; the later ones concern our relationships with one another. The people see the thunder, lightning, and smoking mountain and stand at a distance, while Moses “came near to the thick darkness where God was.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 13
+order: 14
 minutes: 7
 status: published
 review: checked
@@ -44,8 +44,8 @@ check:
 
 ## 先拯救，后吩咐 | Rescue first, then commands
 
-神吩咐这一切的话说：“我是耶和华─你的神，曾将你从埃及地为奴之家领出来。”（出 20:1-2）。十诫的第一句话是神做过的事，然后才是人要做的事。以色列人守诫命，是为了回应救他们的神，并不是为了换取拯救。“十诫：神给蒙救之民的十句话”一课介绍了十诫，“读出埃及记 14–15 章：过红海和摩西的歌”一课读了前面的故事。<br>
-God spoke all these words, saying, “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage.” (Exodus 20:1-2). The first words of the Ten Commandments describe what God has done; only after that come the things people are to do. Israel kept the commandments in response to the God who had rescued them, and not in order to earn rescue. The lesson on the Ten Commandments introduces them, and the lesson on Exodus 14–15 reads the earlier story.
+神吩咐这一切的话说：“我是耶和华─你的神，曾将你从埃及地为奴之家领出来。”（出 20:1-2）。十诫的第一句话是神做过的事，然后才是人要做的事。以色列人守诫命，是为了回应救他们的神，并不是为了换取拯救。“十诫：神给蒙救之民的十句话”一课介绍了十诫，“读出埃及记 16 章：天上降下的吗哪”一课读了前面的故事。<br>
+God spoke all these words, saying, “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage.” (Exodus 20:1-2). The first words of the Ten Commandments describe what God has done; only after that come the things people are to do. Israel kept the commandments in response to the God who had rescued them, and not in order to earn rescue. The lesson on the Ten Commandments introduces them, and the lesson on Exodus 16 reads the earlier story.
 
 ## 人和神的关系 | Our relationship with God
 

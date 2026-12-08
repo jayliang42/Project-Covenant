@@ -6,7 +6,7 @@ summary:
   zh: "申命记 30 章是摩西临终前对以色列人的劝勉。他预先说，百姓即使被分散到万国，只要归向神，神必怜恤他们，招聚他们回来，还要“将你心里……的污秽除掉，好叫你尽心尽性爱耶和华”。他说神的诫命“不是你难行的，也不是离你远的”。最后他说：“我将生死祸福陈明在你面前，所以你要拣选生命。”本课一段一段地读这一章。"
   en: "Deuteronomy 30 is Moses' appeal to Israel near the end of his life. He foretells that even if the people are scattered among the nations, when they return to God, God will have compassion and gather them back, and will “circumcise your heart ... to love Yahweh your God with all your heart and with all your soul.” He says God's commandment “is not too hard for you or too distant.” Finally he says, “I have set before you life and death, the blessing and the curse. Therefore choose life.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 18
+order: 19
 minutes: 6
 status: published
 review: checked
