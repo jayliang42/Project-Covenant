@@ -93,6 +93,7 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
                   <span data-lang="zh">{s.ref}</span><span class="ref-sep" aria-hidden="true"> · </span><span data-lang="en">{s.refEn}</span>
                   <Icon name="right" size={14} />
                 </a>
+                {s.text && <button type="button" class="save-verse" data-save-verse data-ref={s.ref} data-ref-en={s.refEn} data-zh={s.text.zh} data-en={s.text.en || ''} data-lesson={lesson.id} aria-pressed="false"><span class="when-off"><T zh="收藏这节经文" en="Save this verse" /></span><span class="when-on"><T zh="已收藏" en="Saved" /></span></button>}
                 {s.text && <small class="muted"><T zh="和合本（1919）/ WEB 公有领域译本" en="CUV (1919) / WEB public domain" /></small>}
               </div>
             </li>
@@ -146,7 +147,7 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
       <section class="checks">
         <h2 class="block-title"><Icon name="quiz" size={18} /><T zh="小测验" en="Quick check" /></h2>
         {d.check.map((q, qi) => (
-          <div class="quiz" data-quiz data-answer={q.answer}>
+          <div class="quiz" data-quiz data-answer={q.answer} data-lesson={lesson.id} data-qi={qi}>
             <p class="quiz-q"><span class="quiz-n">{qi + 1}</span><span><Bi text={q.q} /></span></p>
             <div class="quiz-options">
               {q.options.map((o, oi) => <button type="button" data-option={oi}><Bi text={o} /></button>)}
@@ -190,6 +191,8 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
         </ul>
       </section>
     )}
+
+    <p class="print-row"><button type="button" class="btn btn-ghost" data-print><T zh="打印这一课（可作小组讨论单）" en="Print this lesson (works as a group handout)" /></button></p>
 
     <div class="complete-bar">
       <button type="button" class="btn btn-primary btn-complete" data-complete aria-pressed="false">

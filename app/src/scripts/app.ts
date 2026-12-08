@@ -315,7 +315,9 @@ function setupLesson() {
     const done = !store.get().completed[id];
     store.setComplete(id, done);
     if (done) {
-      toast('完成了！做得好', 'Lesson complete. Well done.');
+      const n = Object.keys(store.get().completed).length;
+      if (n > 0 && n % 10 === 0) toast(`已经完成 ${n} 课。建议到“我的”页面导出一次备份。`, `${n} lessons done. Consider exporting a backup from the Me page.`);
+      else toast('完成了！做得好', 'Lesson complete. Well done.');
       after?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
   });
@@ -324,8 +326,8 @@ function setupLesson() {
 }
 
 // ---------- quick check ----------
-function setupQuizzes() {
-  $$('[data-quiz]').forEach((quiz) => {
+function setupQuizzes(root: ParentNode = document) {
+  $$('[data-quiz]', root).forEach((quiz) => {
     const answer = Number(quiz.dataset.answer);
     const options = $$<HTMLButtonElement>('[data-option]', quiz);
     // Shuffle the display order so the position of the right answer carries no hint.
@@ -348,6 +350,11 @@ function setupQuizzes() {
         if (!right) opt.classList.add('wrong');
         quiz.classList.add(right ? 'answered-right' : 'answered-wrong');
         quiz.querySelector('[data-quiz-result]')?.removeAttribute('hidden');
+        // Remember the answer so the question can come back in the daily review.
+        if (quiz.dataset.lesson && quiz.dataset.qi !== undefined && !quiz.dataset.recorded) {
+          quiz.dataset.recorded = '1';
+          store.recordQuiz(quiz.dataset.lesson, Number(quiz.dataset.qi), right);
+        }
       }),
     );
   });
@@ -442,8 +449,184 @@ function setupReviewSample() {
   document.querySelector('[data-review-again]')?.addEventListener('click', () => { draw(); box.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
 }
 
+// ---------- saved verses, daily review, reading plans, print ----------
+function setupVerses() {
+  const buttons = $$<HTMLButtonElement>('[data-save-verse]');
+  const paint = (s: State) => buttons.forEach((b) => b.setAttribute('aria-pressed', String(Boolean(s.verses?.[b.dataset.refEn || '']))));
+  buttons.forEach((b) =>
+    b.addEventListener('click', () => {
+      const d = b.dataset;
+      store.toggleVerse({ ref: d.ref || '', refEn: d.refEn || '', zh: d.zh || '', en: d.en || undefined, lesson: d.lesson || '' });
+      if (store.get().verses?.[d.refEn || '']) toast('已收藏，明天会出现在“今日复习”里', 'Saved. It will appear in your review tomorrow.');
+    }),
+  );
+  if (buttons.length) {
+    store.subscribe(paint);
+    paint(store.get());
+  }
+  document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
+}
+
+function renderReviewCount(s: State) {
+  const n = store.dueQuestions(s).length + store.dueVerses(s).length;
+  $$('[data-review-count]').forEach((el) => (el.textContent = n ? String(n) : ''));
+  $$('[data-review-card]').forEach((el) => el.toggleAttribute('hidden', !n));
+  $$('[data-review-card-n]').forEach((el) => (el.textContent = String(n)));
+}
+
+/** Hide the second half of a verse; the reader recalls it, then reveals and marks how it went. */
+function clozeCard(v: store.SavedVerse) {
+  const zh = v.zh;
+  const cut = Math.max(4, Math.floor(zh.length / 2));
+  const en = v.en || '';
+  const cutEn = en.indexOf(' ', Math.floor(en.length / 2));
+  return `<div class="quiz verse-card" data-verse="${esc(v.refEn)}">
+    <p class="quiz-q"><span>${bi({ zh: v.ref, en: v.refEn })}</span></p>
+    <blockquote><span data-lang="zh" class="bi-zh">${esc(zh.slice(0, cut))}<span class="cloze" data-cloze>${esc(zh.slice(cut))}</span></span>${en ? `<span data-lang="en" lang="en" class="bi-en">${esc(en.slice(0, cutEn))}<span class="cloze" data-cloze>${esc(en.slice(cutEn))}</span></span>` : ''}</blockquote>
+    <p class="verse-actions"><button type="button" class="btn" data-verse-show>${ui('先回想，再点开', 'Recall, then reveal')}</button>
+    <span data-verse-grade hidden><button type="button" class="btn" data-verse-right>${ui('想起来了', 'I remembered')}</button> <button type="button" class="btn" data-verse-wrong>${ui('没想起来', 'Not yet')}</button></span></p>
+  </div>`;
+}
+
+async function setupDailyReview() {
+  const box = document.querySelector<HTMLElement>('[data-daily-review]');
+  if (!box) return;
+  const s = store.get();
+  const due = store.dueQuestions(s);
+  const verses = store.dueVerses(s).slice(0, 3);
+  const pick = due.slice(0, 5);
+  const empty = box.querySelector<HTMLElement>('[data-review-empty]');
+  if (!pick.length && !verses.length) {
+    empty?.removeAttribute('hidden');
+    return;
+  }
+  const vBox = box.querySelector<HTMLElement>('[data-review-verses]')!;
+  vBox.innerHTML = verses.map(clozeCard).join('');
+  $$('[data-verse]', vBox).forEach((card) => {
+    card.querySelector('[data-verse-show]')?.addEventListener('click', (e) => {
+      card.classList.add('shown');
+      (e.currentTarget as HTMLElement).hidden = true;
+      card.querySelector('[data-verse-grade]')?.removeAttribute('hidden');
+    });
+    const grade = (right: boolean) => {
+      store.recordVerse(card.dataset.verse || '', right);
+      card.classList.add(right ? 'answered-right' : 'answered-wrong');
+      card.querySelector('[data-verse-grade]')?.setAttribute('hidden', '');
+    };
+    card.querySelector('[data-verse-right]')?.addEventListener('click', () => grade(true));
+    card.querySelector('[data-verse-wrong]')?.addEventListener('click', () => grade(false));
+  });
+
+  type Q = { q: Text; options: Text[]; answer: number; explain?: Text };
+  const tracks = [...new Set(pick.map((k) => trackOf(k)))];
+  const sets = Object.assign({}, ...(await Promise.all(tracks.map((t) => getJson<Record<string, Q[]>>(`data/quiz/${t}.json`))))) as Record<string, Q[]>;
+  const all = data.tracks.flatMap((t) => t.lessons);
+  const qBox = box.querySelector<HTMLElement>('[data-review-questions]')!;
+  let n = 0;
+  qBox.innerHTML = pick
+    .map((key) => {
+      const [lessonId, idx] = key.split('#');
+      const q = sets[lessonId]?.[Number(idx)];
+      const lesson = all.find((l) => l.id === lessonId);
+      if (!q || !lesson) return '';
+      n += 1;
+      return `<div class="quiz" data-quiz data-answer="${q.answer}" data-lesson="${esc(lessonId)}" data-qi="${esc(idx)}">
+        <p class="quiz-q"><span class="quiz-n">${n}</span><span>${bi(q.q)}</span></p>
+        <div class="quiz-options">${q.options.map((o, i) => `<button type="button" data-option="${i}">${bi(o)}</button>`).join('')}</div>
+        <p class="quiz-result" data-quiz-result hidden>
+          <strong class="right-msg">${ui('答对了。', 'Correct.')}</strong><strong class="wrong-msg">${ui('再想想，正确答案已标出。', 'Not quite. The right answer is marked.')}</strong>
+          ${q.explain ? bi(q.explain) : ''} <a class="review-back" href="${lesson.url}">${ui('回到这一课', 'Back to this lesson')}：${bi(lesson.title)}</a>
+        </p></div>`;
+    })
+    .join('');
+  setupQuizzes(qBox);
+  const left = due.length - pick.length;
+  const leftEl = box.querySelector<HTMLElement>('[data-review-left]');
+  if (leftEl && left > 0) leftEl.innerHTML = ui(`还有 ${left} 题到期，做完这几题刷新页面可以继续。`, `${left} more are due. Reload the page after these to continue.`);
+}
+
+function renderSavedVerses(s: State) {
+  const box = document.querySelector<HTMLElement>('[data-my-verses]');
+  if (!box) return;
+  const list = Object.values(s.verses || {}).sort((a, b) => b.added.localeCompare(a.added));
+  if (!list.length) {
+    box.innerHTML = `<p class="muted small">${ui('还没有收藏的经文。在任意一课“今天读的经文”下面点“收藏这节经文”。', 'No saved verses yet. Tap "Save this verse" under "Read today" in any lesson.')}</p>`;
+    return;
+  }
+  box.innerHTML = `<ul class="notes-list">${list
+    .map(
+      (v) => `<li class="note-card"><div class="note-head"><a class="note-lesson-link" href="${BASE}learn/${esc(v.lesson)}/">${bi({ zh: v.ref, en: v.refEn })}</a>
+      <button type="button" class="btn btn-ghost" data-drop-verse="${esc(v.refEn)}">${ui('移除', 'Remove')}</button></div>
+      <p class="note-text">${bi({ zh: v.zh, en: v.en })}</p></li>`,
+    )
+    .join('')}</ul>`;
+  $$<HTMLButtonElement>('[data-drop-verse]', box).forEach((b) =>
+    b.addEventListener('click', () => {
+      const v = store.get().verses?.[b.dataset.dropVerse || ''];
+      if (v) store.toggleVerse(v);
+    }),
+  );
+}
+
+function setupPlans() {
+  const plans = $$<HTMLDetailsElement>('[data-plan]');
+  if (!plans.length) return;
+  const paint = (s: State) =>
+    plans.forEach((el) => {
+      const id = el.dataset.plan!;
+      const p = s.plans?.[id];
+      el.classList.toggle('is-on', Boolean(p));
+      el.querySelector('[data-plan-start]')?.setAttribute('aria-pressed', String(Boolean(p)));
+      const total = Number(el.dataset.planDays);
+      const count = el.querySelector('[data-plan-count]');
+      if (count) count.textContent = p ? `${p.done.length}/${total}` : '';
+      $$<HTMLButtonElement>('[data-plan-toggle]', el).forEach((b) => {
+        const on = Boolean(p?.done.includes(Number(b.dataset.planToggle)));
+        b.setAttribute('aria-pressed', String(on));
+        b.closest('li')?.classList.toggle('done', on);
+      });
+    });
+  plans.forEach((el) => {
+    const id = el.dataset.plan!;
+    el.querySelector('[data-plan-start]')?.addEventListener('click', () => store.startPlan(id, !store.get().plans?.[id]));
+    $$<HTMLButtonElement>('[data-plan-toggle]', el).forEach((b) => b.addEventListener('click', () => store.togglePlanDay(id, Number(b.dataset.planToggle))));
+    el.querySelector('[data-plan-ics]')?.addEventListener('click', () => {
+      // A calendar file the reader imports into their own calendar. Nothing is sent anywhere.
+      const total = Number(el.dataset.planDays);
+      const step = Number(el.dataset.planStep) || 1;
+      const start = new Date();
+      const stamp = (d: Date) => `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+      const fold = (t: string) => t.replace(/[,;\\]/g, (c) => `\\${c}`);
+      const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Covenant Learn//Reading plan//ZH'];
+      for (let i = 0; i < total; i++) {
+        const day = new Date(start);
+        day.setDate(start.getDate() + i * step);
+        const next = new Date(day);
+        next.setDate(day.getDate() + 1);
+        const refs = $$('.plan-ref', el.querySelector(`[data-plan-day="${i + 1}"]`) || el).map((r) => (r.querySelector('[data-ui="zh"]')?.textContent || '').trim()).filter(Boolean).join('、');
+        lines.push('BEGIN:VEVENT', `UID:${id}-${i + 1}-${stamp(start)}@covenant-learn`, `DTSTAMP:${stamp(start)}T000000Z`, `DTSTART;VALUE=DATE:${stamp(day)}`, `DTEND;VALUE=DATE:${stamp(next)}`, `SUMMARY:${fold(`${el.dataset.planTitle}：${refs}`)}`, `URL:${location.origin}${location.pathname}`, 'END:VEVENT');
+      }
+      lines.push('END:VCALENDAR');
+      const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([lines.join('\r\n')], { type: 'text/calendar' })), download: `${id}.ics` });
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+  });
+  store.subscribe(paint);
+  paint(store.get());
+  const mine = plans.find((el) => store.get().plans?.[el.dataset.plan!]);
+  (mine || plans[0]).open = true;
+}
+
 // ---------- me page ----------
 function setupMe() {
+  document.querySelector('[data-export-notes]')?.addEventListener('click', () => {
+    const all = data.tracks.flatMap((t) => t.lessons);
+    const text = store.notesAsText((id) => all.find((l) => l.id === id)?.title.zh || id);
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([text || ''], { type: 'text/plain;charset=utf-8' })), download: `covenant-notes-${store.today()}.txt` });
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
   document.querySelector('[data-export]')?.addEventListener('click', () => {
     const blob = new Blob([store.exportJson()], { type: 'application/json' });
     const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `covenant-learn-${store.today()}.json` });
@@ -520,6 +703,8 @@ function renderAll(s: State) {
   applySettings(s);
   renderProgress(s);
   renderHome(s);
+  renderReviewCount(s);
+  renderSavedVerses(s);
 }
 
 applySettings(store.get());
@@ -530,9 +715,12 @@ loadCourse()
     store.subscribe(renderAll);
     renderAll(store.get());
     setupSearch();
+    setupDailyReview();
     if (!document.querySelector('details.unit-body[open]')) document.querySelector('details.unit-body')?.setAttribute('open', '');
   });
 setupReviewSample();
+setupVerses();
+setupPlans();
 setupLesson();
 setupQuizzes();
 setupMe();

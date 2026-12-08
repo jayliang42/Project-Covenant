@@ -701,3 +701,37 @@ html[data-lang-mode="both"] .verse-text .bi-en { color: var(--muted); font-size:
 .lesson-meta a.badge { text-decoration: none; }
 .side-about { display: block; margin: 0 4px 10px; font-size: 0.82rem; color: var(--muted); text-decoration: none; }
 .side-about:hover { color: var(--accent-text); }
+
+/* ---------- study tools: saved verses, review, plans, print ---------- */
+.save-verse { min-height: 44px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--accent-text); font: inherit; font-size: 0.86rem; font-weight: 650; cursor: pointer; }
+.save-verse[aria-pressed="true"] { background: color-mix(in srgb, var(--accent-text) 12%, transparent); border-color: transparent; }
+[aria-pressed="true"] > .when-off, [aria-pressed="false"] > .when-on { display: none; }
+.count-badge:not(:empty) { display: inline-flex; min-width: 1.5em; justify-content: center; padding: 0 6px; border-radius: 999px; background: var(--accent-fill); color: var(--on-accent); font-size: 0.78rem; }
+.cloze { filter: blur(6px); user-select: none; transition: filter 0.2s; }
+.verse-card.shown .cloze { filter: none; user-select: auto; }
+.verse-card blockquote { margin: 8px 0 12px; display: flex; flex-direction: column; gap: 6px; line-height: 1.8; }
+.verse-actions .btn { margin-right: 6px; }
+.review-home-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; margin: 16px 0; text-decoration: none; }
+.plan { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 4px 18px; margin-bottom: 14px; }
+.plan > summary { cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 64px; list-style: none; }
+.plan > summary::-webkit-details-marker { display: none; }
+.plan-title { display: flex; flex-direction: column; gap: 2px; }
+.plan-title strong { font-family: var(--font-serif); font-size: 1.1rem; }
+.plan-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 14px; }
+.plan-days { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-direction: column; }
+.plan-days li { display: grid; grid-template-columns: 44px 5.2em 1fr; align-items: center; gap: 6px; min-height: 48px; border-top: 1px solid var(--line-soft); }
+.plan-days li.done .plan-refs, .plan-days li.done .plan-day-n { color: var(--muted); }
+.plan-check { width: 28px; height: 28px; margin: 8px; border-radius: 999px; border: 1.5px solid var(--line); background: transparent; cursor: pointer; }
+.plan-check[aria-pressed="true"] { background: var(--good); border-color: var(--good); }
+.plan-day-n { font-size: 0.86rem; color: var(--muted); }
+.plan-refs { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.plan-lesson { margin-left: 6px; font-size: 0.78rem; padding: 1px 8px; border-radius: 999px; background: var(--surface-2); text-decoration: none; }
+.print-row { margin: 18px 0 0; }
+@media print {
+  .print-row, .save-verse, .reflect-note, .quiz-result, .related, .book-chip, .full-chapter > summary, .kbd-hint, .lesson-art { display: none !important; }
+  details.full-chapter:not([open]) { display: none; }
+  .prose a, .scripture-ref { color: inherit; text-decoration: none; border: 0; }
+  .quiz-options button { border: 1px solid #999; background: none; }
+}
+@media (min-width: 760px) { .home-find { grid-template-columns: repeat(3, 1fr); } }
+.home-find { margin: 8px 0 26px; }

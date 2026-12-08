@@ -72,6 +72,8 @@ const tabs = [
         ))}
       </nav>
       <nav class="side-nav side-find" aria-label="Find / 查找">
+        <a href={url('review/')} aria-current={here === url('review/') ? 'page' : undefined}><Icon name="quiz" /><T zh="今日复习" en="Review" /><span class="side-count" data-review-count></span></a>
+        <a href={url('plans/')} aria-current={here.startsWith(url('plans/')) ? 'page' : undefined}><Icon name="clock" /><T zh="读经计划" en="Plans" /></a>
         <a href={url('search/')} aria-current={here.startsWith(url('search/')) ? 'page' : undefined}><Icon name="search" /><T zh="搜索" en="Search" /></a>
         <a href={url('books/')} aria-current={here.startsWith(url('books/')) ? 'page' : undefined}><Icon name="book" /><T zh="按书卷找课" en="By book" /></a>
         {hasBibleText && <a href={url('bible/')} aria-current={here.startsWith(url('bible/')) ? 'page' : undefined}><Icon name="library" /><T zh="读圣经" en="Bible" /></a>}

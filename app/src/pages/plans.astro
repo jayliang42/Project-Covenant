@@ -1,0 +1,48 @@
+---
+import AppLayout from '../layouts/AppLayout.astro';
+import T from '../components/T.astro';
+import { loadTracks, lessonUrl, url } from '../lib/content';
+import { BOOKS, buildBookIndex, hasBibleText } from '../lib/bible';
+import { PLANS } from '../data/plans';
+const index = buildBookIndex(await loadTracks());
+const book = (slug: string) => BOOKS.find((b) => b.slug === slug)!;
+const label = (slug: string, c: number) => ({ zh: `${book(slug).zh} ${c}`, en: `${slug === 'psalms' ? 'Psalm' : book(slug).en} ${c}` });
+---
+<AppLayout title="读经计划" description="几个现成的读经计划，每天读一点">
+  <header class="page-head">
+    <h1><T zh="读经计划" en="Reading plans" /></h1>
+    <p class="muted"><T zh="选一个计划，每天读一点。进度只记在这台设备上。漏了几天不用补，接着读就好。" en="Pick a plan and read a little each day. Progress is kept on this device only. If you miss days, just carry on." /></p>
+  </header>
+  {PLANS.map((p) => (
+    <details class="plan" data-plan={p.id} data-plan-days={p.days.length} data-plan-title={p.title.zh} data-plan-title-en={p.title.en} data-plan-step={p.unit.zh === '周' ? 7 : 1}>
+      <summary>
+        <span class="plan-title"><strong><T zh={p.title.zh} en={p.title.en} /></strong><small class="muted"><T zh={p.blurb.zh} en={p.blurb.en} /></small></span>
+        <small class="plan-count" data-plan-count></small>
+      </summary>
+      <p class="plan-actions">
+        <button type="button" class="btn btn-primary" data-plan-start><span class="when-off"><T zh="开始这个计划" en="Start this plan" /></span><span class="when-on"><T zh="已开始 · 点这里停止" en="Started · tap to stop" /></span></button>
+        <button type="button" class="btn" data-plan-ics><T zh="下载日历提醒（.ics）" en="Download calendar reminders (.ics)" /></button>
+      </p>
+      <ol class="plan-days">
+        {p.days.map((day, i) => (
+          <li data-plan-day={i + 1}>
+            <button type="button" class="plan-check" data-plan-toggle={i + 1} aria-pressed="false" aria-label={`${p.unit.en} ${i + 1}`}></button>
+            <span class="plan-day-n"><T zh={`第 ${i + 1} ${p.unit.zh}`} en={`${p.unit.en} ${i + 1}`} /></span>
+            <span class="plan-refs">
+              {day.map(([slug, c]) => {
+                const lesson = index.get(slug)?.readings.get(c)?.[0];
+                const l = label(slug, c);
+                return (
+                  <span class="plan-ref">
+                    {hasBibleText ? <a href={url(`bible/${slug}/${c}/`)}><T zh={l.zh} en={l.en} /></a> : <T zh={l.zh} en={l.en} />}
+                    {lesson && <a class="plan-lesson" href={lessonUrl(lesson)}><T zh="有课" en="lesson" /></a>}
+                  </span>
+                );
+              })}
+            </span>
+          </li>
+        ))}
+      </ol>
+    </details>
+  ))}
+</AppLayout>

@@ -16,7 +16,14 @@ export interface State {
   /** distinct local dates (YYYY-MM-DD) with any completed lesson */
   days: string[];
   settings: { lang: LangMode; theme: 'system' | 'light' | 'dark'; size: 'm' | 'l' | 'xl' };
+  /** Spaced review of quiz questions: "lessonId#index" -> next due date and how many times in a row it was right. */
+  review?: Record<string, { due: string; step: number }>;
+  /** Verses the reader saved, keyed by English reference. Reviewed the same way. */
+  verses?: Record<string, SavedVerse>;
+  /** Reading plans the reader started: plan id -> start date and finished day numbers. */
+  plans?: Record<string, { start: string; done: number[] }>;
 }
+export interface SavedVerse { ref: string; refEn: string; zh: string; en?: string; lesson: string; added: string; due: string; step: number }
 
 const fresh = (): State => ({
   v: 1,
@@ -109,4 +116,61 @@ export function importJson(text: string) {
 }
 export function reset() {
   update((s) => Object.assign(s, fresh(), { settings: s.settings }));
+}
+
+// ---------- spaced review (all on this device) ----------
+/** Days until a question or verse comes back after 1, 2, 3, 4 right answers in a row. After that it rests. */
+const GAPS = [1, 3, 7, 21];
+const addDays = (n: number) => {
+  const d = new Date();
+  d.setDate(d.getDate() + n);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+};
+const nextStep = (step: number, right: boolean) => {
+  const s = right ? step + 1 : 0;
+  return { step: s, due: s > GAPS.length ? '9999-12-31' : addDays(GAPS[Math.max(0, s - 1)]) };
+};
+export function recordQuiz(lessonId: string, index: number, right: boolean) {
+  update((s) => {
+    const key = `${lessonId}#${index}`;
+    s.review = { ...(s.review || {}), [key]: nextStep(s.review?.[key]?.step || 0, right) };
+  });
+}
+export const dueQuestions = (s = state) => Object.entries(s.review || {}).filter(([, v]) => v.due <= today()).sort((a, b) => a[1].due.localeCompare(b[1].due)).map(([k]) => k);
+export function toggleVerse(v: Omit<SavedVerse, 'added' | 'due' | 'step'>) {
+  update((s) => {
+    const all = { ...(s.verses || {}) };
+    if (all[v.refEn]) delete all[v.refEn];
+    else all[v.refEn] = { ...v, added: today(), due: addDays(1), step: 0 };
+    s.verses = all;
+  });
+}
+export function recordVerse(refEn: string, right: boolean) {
+  update((s) => {
+    const v = s.verses?.[refEn];
+    if (v) s.verses = { ...s.verses, [refEn]: { ...v, ...nextStep(v.step, right) } };
+  });
+}
+export const dueVerses = (s = state) => Object.values(s.verses || {}).filter((v) => v.due <= today());
+export function startPlan(id: string, on: boolean) {
+  update((s) => {
+    const all = { ...(s.plans || {}) };
+    if (on) all[id] = all[id] || { start: today(), done: [] };
+    else delete all[id];
+    s.plans = all;
+  });
+}
+export function togglePlanDay(id: string, day: number) {
+  update((s) => {
+    const p = s.plans?.[id] || { start: today(), done: [] };
+    const done = p.done.includes(day) ? p.done.filter((d) => d !== day) : [...p.done, day];
+    s.plans = { ...(s.plans || {}), [id]: { ...p, done } };
+  });
+}
+/** All notes as plain text, for people who want them outside the app. */
+export function notesAsText(titleOf: (id: string) => string) {
+  return Object.entries(state.notes || {})
+    .filter(([, t]) => t.trim())
+    .map(([id, t]) => `# ${titleOf(id)}\n\n${t.trim()}\n`)
+    .join('\n');
 }

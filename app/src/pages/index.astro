@@ -94,6 +94,17 @@ const firstLook = bigQuestions[1];
       </article>
     </div>
 
+    <a class="card review-home-card" href={url('review/')} data-review-card hidden>
+      <span><strong><T zh="今日复习" en="Today's review" /></strong><br /><small class="muted"><T zh="学过的题和收藏的经文到期了" en="Questions and saved verses are due" /></small></span>
+      <span class="count-badge" data-review-card-n></span>
+    </a>
+
+    <div class="find-row home-find">
+      <a class="card find-card" href={url('books/')}><strong><T zh="读一卷书" en="Read a book" /></strong><small class="muted"><T zh="按书卷找课" en="Lessons by book" /></small></a>
+      <a class="card find-card" href={url('search/')}><strong><T zh="查一个问题" en="Look something up" /></strong><small class="muted"><T zh="搜索课程和经文出处" en="Search lessons and references" /></small></a>
+      <a class="card find-card" href={url('plans/')}><strong><T zh="每天读一点" en="Read a little each day" /></strong><small class="muted"><T zh="读经计划" en="Reading plans" /></small></a>
+    </div>
+
     <div class="for-you-block" data-for-you-wrap hidden>
       <div class="section-head-row">
         <h2 class="section-title left"><T zh="为你推荐下一步" en="Recommended for you" /></h2>

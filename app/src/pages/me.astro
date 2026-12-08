@@ -30,6 +30,12 @@ const tracks = await loadTracks();
   </div>
 
   <h2 class="section-title left"><T zh="阅读设置" en="Reading settings" /></h2>
+  <section class="card" id="verses">
+    <h2><T zh="我收藏的经文" en="My saved verses" /></h2>
+    <div data-my-verses></div>
+    <p><a class="btn" href={url('review/')}><T zh="今日复习" en="Today's review" /> <span class="count-badge" data-review-count></span></a> <a class="btn" href={url('plans/')}><T zh="读经计划" en="Reading plans" /></a></p>
+  </section>
+
   <section class="card settings">
     <div class="setting">
       <span><T zh="语言" en="Language" /></span>
@@ -61,6 +67,7 @@ const tracks = await loadTracks();
   <section class="card settings">
     <p class="muted"><T zh="学习记录只保存在这台设备的浏览器里，不上传、不需要账号。换手机前可以先导出备份。" en="Progress is stored only in this device's browser. Nothing is uploaded and no account is needed. Export a backup before switching devices." /></p>
     <div class="actions">
+      <button type="button" class="btn" data-export-notes><T zh="导出笔记（文本）" en="Export notes (text)" /></button>
       <button type="button" class="btn" data-export><T zh="导出备份" en="Export backup" /></button>
       <label class="btn"><T zh="导入备份" en="Import backup" /><input type="file" accept="application/json,.json" data-import hidden /></label>
       <button type="button" class="btn btn-danger" data-reset>

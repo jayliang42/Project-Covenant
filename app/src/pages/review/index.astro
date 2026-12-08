@@ -1,0 +1,18 @@
+---
+import AppLayout from '../../layouts/AppLayout.astro';
+import T from '../../components/T.astro';
+import { url } from '../../lib/content';
+---
+<AppLayout title="今日复习" description="学过的课和收藏的经文，隔几天再回来">
+  <header class="page-head">
+    <h1><T zh="今日复习" en="Today's review" /></h1>
+    <p class="muted"><T zh="你答过的测验题和收藏的经文，会在 1 天、3 天、7 天、21 天以后再出现。排期只存在这台设备上。" en="Quiz questions you have answered and verses you have saved come back after 1, 3, 7 and 21 days. The schedule stays on this device." /></p>
+  </header>
+  <section class="checks" data-daily-review>
+    <p class="muted" data-review-empty hidden><T zh="今天没有要复习的内容。读完一课、做了测验，明天这里就会有题。" en="Nothing is due today. Finish a lesson and its quick check, and questions will appear here tomorrow." /></p>
+    <div data-review-verses></div>
+    <div data-review-questions></div>
+    <p class="muted small" data-review-left></p>
+  </section>
+  <p><a class="btn" href={url('me/#verses')}><T zh="我收藏的经文" en="My saved verses" /></a></p>
+</AppLayout>
