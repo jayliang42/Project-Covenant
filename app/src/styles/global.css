@@ -735,3 +735,13 @@ html[data-lang-mode="both"] .verse-text .bi-en { color: var(--muted); font-size:
 }
 @media (min-width: 760px) { .home-find { grid-template-columns: repeat(3, 1fr); } }
 .home-find { margin: 8px 0 26px; }
+
+/* ---------- lesson: subtitle, study layers, hard spot ---------- */
+.lesson-subtitle { font-family: var(--font-serif); font-size: 1.22rem; line-height: 1.5; color: var(--muted); margin: -4px 0 12px; }
+.before-reading, .hard-spot { margin: 22px 0; padding: 16px 18px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); }
+.before-reading p, .hard-spot p { margin: 0 0 8px; line-height: 1.85; }
+.question-group h3 { font-size: 0.96rem; margin: 14px 0 6px; color: var(--accent-text); }
+.explain-quote { display: block; margin-top: 6px; padding-left: 12px; border-left: 3px solid var(--line); color: var(--muted); }
+.offline-row { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
+.print-row { display: flex; flex-wrap: wrap; gap: 4px; }
+@media print { [data-read-aloud], .offline-row { display: none !important; } }

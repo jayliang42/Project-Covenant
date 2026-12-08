@@ -42,6 +42,7 @@ const d = track.data;
           <span class="unit-bar" aria-hidden="true"><span></span></span>
           <small class="unit-label" data-unit-label></small>
         </summary>
+        <p class="offline-row"><button type="button" class="btn btn-ghost" data-offline-unit hidden><T zh="离线保存这门课" en="Save this course for offline reading" /></button><small class="muted" data-offline-status aria-live="polite"></small></p>
         <ol class="path">
           {unit.lessons.map((l) =>
             l.data.status === 'published' ? (

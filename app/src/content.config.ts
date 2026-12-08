@@ -65,6 +65,14 @@ const lessons = defineCollection({
     reviewedOn: z.string().regex(/^\d{4}-\d{2}$/).optional(),
     art: z.string().optional(),
     scripture: z.array(scripture).default([]),
+    /** "Before you read": two or three sentences placing the passage, and one thing to look for. */
+    before: text.optional(),
+    /** Study questions in three layers (observe, interpret, apply). When present they replace `reflect` on the page. */
+    study: z
+      .object({ observe: z.array(text).default([]), interpret: z.array(text).default([]), apply: z.array(text).default([]) })
+      .optional(),
+    /** One place where readers really get stuck, with the main ways it is read. */
+    hard: z.object({ q: text, a: text }).optional(),
     reflect: z.array(text).default([]),
     check: z.array(question).default([]),
     further: z

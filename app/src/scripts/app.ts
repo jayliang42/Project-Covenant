@@ -568,6 +568,61 @@ function renderSavedVerses(s: State) {
   );
 }
 
+function setupOffline() {
+  const buttons = $$<HTMLButtonElement>('[data-offline-unit]');
+  if (!buttons.length || !('serviceWorker' in navigator)) return;
+  navigator.serviceWorker.ready.then((reg) => {
+    buttons.forEach((b) => {
+      b.hidden = false;
+      b.addEventListener('click', () => {
+        const unit = b.closest('details');
+        const status = unit?.querySelector<HTMLElement>('[data-offline-status]');
+        const urls = $$<HTMLAnchorElement>('[data-lesson-node] a', unit || document).map((a) => a.href);
+        const id = String(Date.now());
+        const onMsg = (e: MessageEvent) => {
+          if (e.data?.type !== 'cache-progress' || e.data.id !== id || !status) return;
+          const { done, total, failed } = e.data;
+          status.innerHTML = done < total ? ui(` 正在保存 ${done}/${total}`, ` Saving ${done}/${total}`) : failed ? ui(` 保存了 ${total - failed} 课，${failed} 课失败，稍后再试`, ` Saved ${total - failed}; ${failed} failed, try again later`) : ui(` 已保存 ${total} 课，可以离线读`, ` ${total} lessons saved for offline reading`);
+          if (done >= total) navigator.serviceWorker.removeEventListener('message', onMsg);
+        };
+        navigator.serviceWorker.addEventListener('message', onMsg);
+        reg.active?.postMessage({ type: 'cache-urls', id, urls });
+      });
+    });
+  });
+}
+
+function setupReadAloud() {
+  const btn = document.querySelector<HTMLButtonElement>('[data-read-aloud]');
+  if (!btn || !('speechSynthesis' in window)) return;
+  btn.hidden = false;
+  btn.setAttribute('aria-pressed', 'false');
+  const stop = () => {
+    speechSynthesis.cancel();
+    btn.setAttribute('aria-pressed', 'false');
+  };
+  btn.addEventListener('click', () => {
+    if (btn.getAttribute('aria-pressed') === 'true') return stop();
+    const en = store.get().settings.lang === 'en';
+    const want = en ? 'en' : 'zh';
+    const parts = $$('.lesson h1, .scripture blockquote, .prose h2, .prose p, .prose li')
+      .map((el) => {
+        const seg = $$(`[data-lang="${want}"]`, el);
+        return (seg.length ? seg.map((s) => s.textContent || '').join(' ') : $$('[data-lang]', el).length ? '' : el.textContent || '').trim();
+      })
+      .filter(Boolean);
+    if (!parts.length) return;
+    btn.setAttribute('aria-pressed', 'true');
+    parts.forEach((text, i) => {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = en ? 'en-US' : 'zh-CN';
+      if (i === parts.length - 1) u.onend = () => btn.setAttribute('aria-pressed', 'false');
+      speechSynthesis.speak(u);
+    });
+  });
+  window.addEventListener('pagehide', stop);
+}
+
 function setupPlans() {
   const plans = $$<HTMLDetailsElement>('[data-plan]');
   if (!plans.length) return;
@@ -721,6 +776,8 @@ loadCourse()
 setupReviewSample();
 setupVerses();
 setupPlans();
+setupOffline();
+setupReadAloud();
 setupLesson();
 setupQuizzes();
 setupMe();

@@ -5,7 +5,7 @@ import Bi from '../../components/Bi.astro';
 import T from '../../components/T.astro';
 import Icon from '../../components/Icon.astro';
 import { loadTracks, artUrl, lessonUrl, trackUrl, reviewUrl, passageUrl, libraryUrl, url, type LessonEntry, type TrackNode } from '../../lib/content';
-import { booksOfLesson, bookText, buildBookIndex, hasBibleText, readingScope, refPath } from '../../lib/bible';
+import { booksOfLesson, bookText, buildBookIndex, hasBibleText, quoteForExplain, readingScope, refPath } from '../../lib/bible';
 import Verses from '../../components/Verses.astro';
 import { RELATED_BRIDGES } from '../../data/related';
 
@@ -54,6 +54,22 @@ for (const b of RELATED_BRIDGES[lesson.id] || []) {
 // A chapter-reading lesson carries the whole chapter on the page (up to three chapters).
 const fullText = hasBibleText && scope && scope.to - scope.from < 3 ? await bookText(scope.book.slug) : undefined;
 const fullChapters = fullText && scope ? Array.from({ length: scope.to - scope.from + 1 }, (_, i) => scope.from + i) : [];
+// "读尼希米记 4 章：一手做工，一手拿兵器" shows as a main title and a subtitle.
+const splitTitle = (s?: string) => {
+  if (!s) return undefined;
+  const i = s.search(/[：:]/);
+  return i > 0 && i < s.length - 1 ? [s.slice(0, i), s.slice(i + 1).trim()] : [s, ''];
+};
+const [mainZh, subZh] = splitTitle(d.title.zh)!;
+const [mainEn, subEn] = splitTitle(d.title.en) || ['', ''];
+const explainQuotes = await Promise.all(d.check.map((q) => quoteForExplain(q.explain?.zh)));
+const questionGroups = d.study
+  ? ([
+      { zh: '观察：经文说了什么', en: 'Observe: what does the text say?', items: d.study.observe },
+      { zh: '解释：这是什么意思', en: 'Interpret: what does it mean?', items: d.study.interpret },
+      { zh: '应用：我怎样回应', en: 'Apply: how do I respond?', items: d.study.apply },
+    ].filter((g) => g.items.length))
+  : [];
 const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
 ---
 <AppLayout title={d.title.zh} description={d.summary.zh} accent={track.data.color} back={{ href: trackUrl(track.id), label: track.data.title }}>
@@ -65,7 +81,8 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
         <span aria-hidden="true">›</span>
         <Bi text={unit.title} />
       </p>
-      <h1><Bi text={d.title} /></h1>
+      <h1><Bi text={{ zh: mainZh, en: mainEn || undefined }} /></h1>
+      {subZh && <p class="lesson-subtitle"><Bi text={{ zh: subZh, en: subEn || undefined }} /></p>}
       <p class="lead"><Bi text={d.summary} /></p>
       <p class="lesson-meta">
         <span><Icon name="clock" size={16} /><T zh={`约 ${d.minutes} 分钟`} en={`${d.minutes} min read`} /></span>
@@ -102,6 +119,13 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
       </section>
     )}
 
+    {d.before && (
+      <section class="before-reading">
+        <h2 class="block-title"><Icon name="sparkle" size={18} /><T zh="读之前" en="Before you read" /></h2>
+        <p><Bi text={d.before} /></p>
+      </section>
+    )}
+
     {fullText && scope && (
       <details class="full-chapter">
         <summary><Icon name="book" size={18} /><T zh={`先读经文：${scope.book.zh} ${scope.from}${scope.to > scope.from ? `–${scope.to}` : ''} ${scope.book.slug === 'psalms' ? '篇' : '章'}全文`} en={`Read the text first: ${scope.book.slug === 'psalms' ? 'Psalm' : scope.book.en} ${scope.from}${scope.to > scope.from ? `–${scope.to}` : ''} in full`} /></summary>
@@ -119,10 +143,25 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
       <Content />
     </div>
 
-    {d.reflect.length > 0 && (
+    {d.hard && (
+      <section class="hard-spot">
+        <h2 class="block-title"><Icon name="quiz" size={18} /><T zh="难点" en="A hard spot" /></h2>
+        <p class="hard-q"><strong><Bi text={d.hard.q} /></strong></p>
+        <p><Bi text={d.hard.a} /></p>
+      </section>
+    )}
+
+    {(d.reflect.length > 0 || questionGroups.length > 0) && (
       <section class="reflect">
-        <h2 class="block-title"><Icon name="pen" size={18} /><T zh="想一想" en="Reflect" /></h2>
-        <ol>{d.reflect.map((r) => <li><Bi text={r} /></li>)}</ol>
+        <h2 class="block-title"><Icon name="pen" size={18} /><T zh={questionGroups.length ? "查经问题" : "想一想"} en={questionGroups.length ? "Study questions" : "Reflect"} /></h2>
+        {questionGroups.length > 0
+          ? questionGroups.map((g) => (
+              <div class="question-group">
+                <h3><T zh={g.zh} en={g.en} /></h3>
+                <ol>{g.items.map((r) => <li><Bi text={r} /></li>)}</ol>
+              </div>
+            ))
+          : <ol>{d.reflect.map((r) => <li><Bi text={r} /></li>)}</ol>}
         <div class="reflect-note">
           <div class="reflect-note-head">
             <label for="lesson-note-input" class="reflect-note-label">
@@ -156,6 +195,7 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
               <strong class="right-msg"><T zh="答对了。" en="Correct." /></strong>
               <strong class="wrong-msg"><T zh="再想想，正确答案已标出。" en="Not quite. The right answer is marked." /></strong>
               {q.explain && <> <Bi text={q.explain} /></>}
+              {explainQuotes[qi] && <span class="explain-quote"><Bi text={{ zh: explainQuotes[qi]!.zh, en: explainQuotes[qi]!.en }} /></span>}
             </p>
           </div>
         ))}
@@ -192,7 +232,8 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
       </section>
     )}
 
-    <p class="print-row"><button type="button" class="btn btn-ghost" data-print><T zh="打印这一课（可作小组讨论单）" en="Print this lesson (works as a group handout)" /></button></p>
+    <p class="print-row"><button type="button" class="btn btn-ghost" data-read-aloud hidden><span class="when-off"><T zh="朗读这一课" en="Read this lesson aloud" /></span><span class="when-on"><T zh="停止朗读" en="Stop reading" /></span></button>
+      <button type="button" class="btn btn-ghost" data-print><T zh="打印这一课（可作小组讨论单）" en="Print this lesson (works as a group handout)" /></button></p>
 
     <div class="complete-bar">
       <button type="button" class="btn btn-primary btn-complete" data-complete aria-pressed="false">

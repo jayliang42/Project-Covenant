@@ -124,3 +124,22 @@ export function refPath(refEn: string): string | undefined {
   const v = /:(\d+)/.exec(refEn);
   return chapterUrlPath(r.book.slug, r.chapter, v ? Number(v[1]) : undefined);
 }
+
+/**
+ * A quiz explanation that only says "见尼希米记 4:9。" gets the verse itself shown under it.
+ * Returns the text for a single reference of up to three verses; anything else returns undefined.
+ */
+export async function quoteForExplain(explainZh?: string): Promise<{ ref: Book; chapter: number; zh: string; en?: string } | undefined> {
+  if (!hasBibleText || !explainZh) return undefined;
+  const m = /^见(.+?) ?(\d+):(\d+)(?:[-–](\d+))?。?$/.exec(explainZh.trim());
+  if (!m) return undefined;
+  const book = BOOKS.find((b) => b.zh === m[1].replace(/^《|》$/g, ''));
+  if (!book) return undefined;
+  const chapter = Number(m[2]);
+  const from = Number(m[3]);
+  const to = Math.min(Number(m[4] || m[3]), from + 2);
+  const text = await bookText(book.slug);
+  const zh = (text.zh[chapter - 1] || []).slice(from - 1, to).filter(Boolean).join('');
+  const en = (text.en[chapter - 1] || []).slice(from - 1, to).filter(Boolean).join(' ');
+  return zh ? { ref: book, chapter, zh, en: en || undefined } : undefined;
+}

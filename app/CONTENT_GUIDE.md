@@ -133,6 +133,49 @@ Lessons should read like one person explaining something to a friend. The full r
 - When traditions disagree on a topic, describe each view in its own words and name the tradition that holds it. Do not present one view as the only Christian view.<br>各传统看法不同的题目，要按各自的说法分别写出来，并写明是哪个传统的看法。不要把其中一种写成基督教唯一的看法。
 - Every unit with two or more published lessons gets a review page at `review/<track>/<unit>/`. The page is built from the lessons: it lists each summary and takes the last quiz question of each lesson. There is nothing extra to write.<br>有两课以上已上线课程的单元，会自动生成单元回顾页 `review/<路径>/<单元>/`。页面内容来自各课：列出每课的摘要，并取每课的最后一道测验题。不需要另外写内容。
 
+<a id="study-template"></a>
+## Chapter-Reading Template | 逐章读经的模板
+
+A chapter-reading lesson should take the reader through the text, in the order observe, interpret, apply. The whole chapter is shown on the page automatically, so the body does not need long quotations.<br>
+逐章读经课要带读者按“观察、解释、应用”读经文。整章经文由页面自动放出来，正文不需要大段引用。
+
+```yaml
+before:                       # 读之前：两三句定位，加一个读的时候要留意的事
+  zh: "……"
+  en: "..."
+study:                        # 三层问题；有了它，页面不再显示 reflect
+  observe:                    # 观察：看着经文就能回答
+    - { zh: "……", en: "..." }
+  interpret:                  # 解释：这是什么意思
+    - { zh: "……", en: "..." }
+  apply:                      # 应用：我怎样回应
+    - { zh: "……", en: "..." }
+hard:                         # 难点：读者真会卡住的一处，写出主要的几种读法
+  q: { zh: "……", en: "..." }
+  a: { zh: "……", en: "..." }
+```
+
+- Summary: at most 60 Chinese characters, no quotations. One sentence on what the passage is, one on why it matters.<br>摘要不超过 60 个汉字，不放引文：一句讲这段经文是什么，一句讲为什么值得读。
+- Body: for each section, first what the text says (structure, repeated words, contrasts), then what it means (setting, key words, and the main readings where interpreters differ), then how it connects to the rest of Scripture. Aim for at least 500 Chinese characters of explanation, not counting quotations.<br>正文每一段先写经文说了什么（结构、重复的词、对比），再写它的意思（背景、关键词、解经者有分歧处的主要读法），最后连到整本圣经。讲解（不算引文）不少于 500 个汉字。
+- Do not write sentences whose only job is to point at another lesson. The page lists the earlier and next chapter, the book guide and related lessons by itself. Mention another lesson only when it adds something, using its exact title in “ ” so that it becomes a link.<br>不要写只为了指向另一课的句子。上一章、下一章、导读和相关课程由页面自动列出。只有确实有帮助的时候才提另一课，用“ ”括住它的准确标题，页面会自动变成链接。
+- Quiz: three or four questions, at least one that tests understanding. Wrong options come from the same chapter or from common misreadings. The explanation says why. The page shuffles the options, so the order in the file does not matter.<br>测验三到四题，至少一题考理解。错误选项取自同一章或常见的误读。解释要说明为什么。页面会打乱选项，文件里的顺序无所谓。
+
+<a id="unit-size"></a>
+## Course Size | 课程的大小
+
+A unit is a course a reader can finish: 5 to 15 lessons is ideal, 25 is the limit. When a unit grows past that, split it in the track's YAML and set `unit` and `order` in the lessons. Lesson file names never change, so readers keep their progress.<br>
+一个单元就是读者读得完的一门课：5 到 15 课最好，上限 25 课。超过了就在路径的 YAML 里拆开，并改课程里的 `unit` 和 `order`。课程的文件名不改，读者的进度就不会丢。
+
+<a id="source-tiers"></a>
+## Source Tiers | 来源的分级
+
+1. Primary texts: Scripture, creeds, confessions, council documents, the writings of the person discussed.<br>一手文献：圣经、信经、信条、会议文献、所讲人物自己的著作。
+2. Standard reference works and academic or institutional pages.<br>标准工具书，学术机构或教会机构的页面。
+3. General encyclopedias. Use them to find the first two kinds; do not rely on one alone for a disputed claim.<br>综合性百科。用来找到前两类；有争议的说法不能只靠它。
+
+Say which sentence in the lesson a source supports when that is not obvious. A lesson that states historical facts lists its sources; see also [REVIEW_PLAN.md](./REVIEW_PLAN.md).<br>
+来源支持的是正文里的哪一句，不明显的时候要写出来。讲历史事实的课要列来源；另见 [REVIEW_PLAN.md](./REVIEW_PLAN.md)。
+
 <a id="lesson-checks"></a>
 ## Checking Lessons | 检查课程
 
