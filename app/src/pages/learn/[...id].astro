@@ -5,7 +5,8 @@ import Bi from '../../components/Bi.astro';
 import T from '../../components/T.astro';
 import Icon from '../../components/Icon.astro';
 import { loadTracks, artUrl, lessonUrl, trackUrl, reviewUrl, passageUrl, libraryUrl, url, type LessonEntry, type TrackNode } from '../../lib/content';
-import { booksOfLesson, buildBookIndex, readingScope } from '../../lib/bible';
+import { booksOfLesson, bookText, buildBookIndex, readingScope, refPath } from '../../lib/bible';
+import Verses from '../../components/Verses.astro';
 import { RELATED_BRIDGES } from '../../data/related';
 
 export async function getStaticPaths() {
@@ -50,6 +51,9 @@ for (const b of RELATED_BRIDGES[lesson.id] || []) {
   const [kindEn] = (b.reason.en || '').split(' · ');
   addRelated(byId.get(b.id)?.lesson, { zh: kind, en: kindEn || undefined });
 }
+// A chapter-reading lesson carries the whole chapter on the page (up to three chapters).
+const fullText = scope && scope.to - scope.from < 3 ? await bookText(scope.book.slug) : undefined;
+const fullChapters = fullText && scope ? Array.from({ length: scope.to - scope.from + 1 }, (_, i) => scope.from + i) : [];
 const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
 ---
 <AppLayout title={d.title.zh} description={d.summary.zh} accent={track.data.color} back={{ href: trackUrl(track.id), label: track.data.title }}>
@@ -85,9 +89,9 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
             <li>
               {s.text && <blockquote><Bi text={s.text} /></blockquote>}
               <div class="scripture-foot">
-                <a class="scripture-ref" href={passageUrl(s.refEn)} target="_blank" rel="noopener">
+                <a class="scripture-ref" href={refPath(s.refEn) ? url(refPath(s.refEn)!) : passageUrl(s.refEn)}>
                   <span data-lang="zh">{s.ref}</span><span class="ref-sep" aria-hidden="true"> · </span><span data-lang="en">{s.refEn}</span>
-                  <Icon name="external" size={14} />
+                  <Icon name="right" size={14} />
                 </a>
                 {s.text && <small class="muted"><T zh="和合本（1919）/ WEB 公有领域译本" en="CUV (1919) / WEB public domain" /></small>}
               </div>
@@ -95,6 +99,19 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
           ))}
         </ul>
       </section>
+    )}
+
+    {fullText && scope && (
+      <details class="full-chapter">
+        <summary><Icon name="book" size={18} /><T zh={`先读经文：${scope.book.zh} ${scope.from}${scope.to > scope.from ? `–${scope.to}` : ''} ${scope.book.slug === 'psalms' ? '篇' : '章'}全文`} en={`Read the text first: ${scope.book.slug === 'psalms' ? 'Psalm' : scope.book.en} ${scope.from}${scope.to > scope.from ? `–${scope.to}` : ''} in full`} /></summary>
+        {fullChapters.map((c) => (
+          <div class="full-chapter-part">
+            {fullChapters.length > 1 && <h3><T zh={`第 ${c} ${scope.book.slug === 'psalms' ? '篇' : '章'}`} en={`${scope.book.slug === 'psalms' ? 'Psalm' : 'Chapter'} ${c}`} /></h3>}
+            <Verses zh={fullText.zh[c - 1] || []} en={fullText.en[c - 1] || []} />
+          </div>
+        ))}
+        <p class="muted small"><T zh="和合本（1919）/ World English Bible，公有领域译本" en="Chinese Union Version (1919) / World English Bible, public domain" /></p>
+      </details>
     )}
 
     <div class="prose">

@@ -1,0 +1,75 @@
+---
+import AppLayout from '../../../layouts/AppLayout.astro';
+import Bi from '../../../components/Bi.astro';
+import T from '../../../components/T.astro';
+import Icon from '../../../components/Icon.astro';
+import Verses from '../../../components/Verses.astro';
+import { loadTracks, lessonUrl, url, type LessonEntry } from '../../../lib/content';
+import { BOOKS, bookText, buildBookIndex, type Book } from '../../../lib/bible';
+
+export async function getStaticPaths() {
+  const index = buildBookIndex(await loadTracks());
+  const out = [];
+  for (const [bi, book] of BOOKS.entries()) {
+    const text = await bookText(book.slug);
+    for (let c = 1; c <= book.chapters; c++) {
+      const idx = index.get(book.slug)!;
+      const prev = c > 1 ? { book, c: c - 1 } : BOOKS[bi - 1] ? { book: BOOKS[bi - 1], c: BOOKS[bi - 1].chapters } : undefined;
+      const next = c < book.chapters ? { book, c: c + 1 } : BOOKS[bi + 1] ? { book: BOOKS[bi + 1], c: 1 } : undefined;
+      out.push({
+        params: { book: book.slug, chapter: String(c) },
+        props: { book, c, zh: text.zh[c - 1] || [], en: text.en[c - 1] || [], readings: idx.readings.get(c) || [], cited: idx.cited.get(c) || [], prev, next },
+      });
+    }
+  }
+  return out;
+}
+type Step = { book: Book; c: number };
+const { book, c, zh, en, readings, cited, prev, next } = Astro.props as {
+  book: Book; c: number; zh: string[]; en: string[]; readings: LessonEntry[]; cited: LessonEntry[]; prev?: Step; next?: Step;
+};
+const psalm = book.slug === 'psalms';
+const nameZh = (s: Step) => `${s.book.zh} ${s.c}${s.book.slug === 'psalms' ? ' 篇' : ' 章'}`;
+const nameEn = (s: Step) => `${s.book.slug === 'psalms' ? 'Psalm' : s.book.en} ${s.c}`;
+const here = { book, c };
+const lessons = [...readings, ...cited.filter((l) => !readings.includes(l))];
+---
+<AppLayout title={nameZh(here)} description={`${nameZh(here)}：和合本与 WEB 对照`} back={{ href: url(`books/${book.slug}/`), label: { zh: book.zh, en: book.en } }}>
+  <article class="lesson chapter-page">
+    <header class="lesson-head">
+      <p class="crumbs">
+        <a href={url('bible/')}><T zh="读圣经" en="Bible" /></a><span aria-hidden="true">›</span><a href={url(`books/${book.slug}/`)}><T zh={book.zh} en={book.en} /></a>
+      </p>
+      <h1><T zh={nameZh(here)} en={nameEn(here)} /></h1>
+      <p class="muted small"><T zh="和合本（1919）/ World English Bible，公有领域译本" en="Chinese Union Version (1919) / World English Bible, public domain" /></p>
+      {book.chapters > 1 && (
+        <details class="chapter-jump">
+          <summary><T zh={psalm ? '换一篇' : '换一章'} en={psalm ? 'Another psalm' : 'Another chapter'} /></summary>
+          <ol class="chapter-grid">
+            {Array.from({ length: book.chapters }, (_, i) => i + 1).map((n) => (
+              <li><a class:list={['chapter', { 'has-reading': n === c }]} href={url(`bible/${book.slug}/${n}/`)} aria-current={n === c ? 'page' : undefined}>{n}</a></li>
+            ))}
+          </ol>
+        </details>
+      )}
+    </header>
+
+    <Verses zh={zh} en={en} />
+
+    {lessons.length > 0 && (
+      <section class="further">
+        <h2 class="block-title"><Icon name="book" size={18} /><T zh={psalm ? '读这一篇的课' : '读这一章的课'} en="Lessons on this chapter" /></h2>
+        <ul>
+          {lessons.map((l) => (
+            <li><a href={lessonUrl(l)}><span class="further-copy"><strong class="further-label"><Bi text={l.data.title} /></strong></span><Icon name="right" size={14} /></a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <nav class="pager">
+      {prev ? <a href={url(`bible/${prev.book.slug}/${prev.c}/`)}><Icon name="left" size={18} /><span><T zh={nameZh(prev)} en={nameEn(prev)} /></span></a> : <span></span>}
+      {next ? <a href={url(`bible/${next.book.slug}/${next.c}/`)} class="right"><span><T zh={nameZh(next)} en={nameEn(next)} /></span><Icon name="right" size={18} /></a> : <span></span>}
+    </nav>
+  </article>
+</AppLayout>

@@ -73,6 +73,7 @@ const tabs = [
       <nav class="side-nav side-find" aria-label="Find / 查找">
         <a href={url('search/')} aria-current={here.startsWith(url('search/')) ? 'page' : undefined}><Icon name="search" /><T zh="搜索" en="Search" /></a>
         <a href={url('books/')} aria-current={here.startsWith(url('books/')) ? 'page' : undefined}><Icon name="book" /><T zh="按书卷找课" en="By book" /></a>
+        <a href={url('bible/')} aria-current={here.startsWith(url('bible/')) ? 'page' : undefined}><Icon name="library" /><T zh="读圣经" en="Bible" /></a>
       </nav>
       <div class="side-tracks">
         <p class="side-label"><T zh="学习路径" en="Learning paths" /></p>
