@@ -4828,11 +4828,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/456-james-5', reason: { zh: '接着读 · 读雅各书 5 章：忍耐等候主来，出于信心的祈祷', en: "Next · Reading James 5: patient waiting for the Lord, and the prayer of faith" } },
   ],
   'deeper/454-1-peter-2': [
-    { id: 'deeper/380-1-peter-5', reason: { zh: '接着读 · 读彼得前书 5 章：牧养群羊，将一切忧虑卸给神', en: "Next · Reading 1 Peter 5: shepherd the flock; cast all your worries on him" } },
     { id: 'deeper/341-the-stone-thread', reason: { zh: '读深一点 · 石头和磐石的主线：从伯特利的柱子到“活石”', en: "Going deeper · The stone thread: from the pillar at Bethel to “living stones”" } },
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
     { id: 'deeper/439-the-mission-of-the-church', reason: { zh: '相关一课 · 教会的使命：敬拜、作门徒、作见证和服事', en: "Related lesson · The mission of the church: worship, discipleship, witness, and service" } },
+    { id: 'deeper/457-1-peter-4', reason: { zh: '接着读 · 读彼得前书 4 章：彼此切实相爱，火炼的试验不要以为奇怪', en: "Next · Reading 1 Peter 4: love one another earnestly; do not be surprised at the fiery trial" } },
   ],
   'deeper/455-hebrews-13': [
     { id: 'deeper/223-james-1', reason: { zh: '接着读 · 读雅各书 1 章：在试炼中喜乐，要行道', en: "Next · Reading James 1: joy in trials, and doing the word" } },
@@ -4845,6 +4845,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
     { id: 'seeking/67-why-not-heal-everyone', reason: { zh: '相关问题 · 神既然能医治，为什么没有医好每一个人？', en: "Related question · If God can heal, why doesn't he heal everyone?" } },
     { id: 'deeper/401-employers-and-workers', reason: { zh: '相关一课 · 雇主和员工：按时给工价，从心里做工', en: "Related lesson · Employers and workers: pay wages on time, work from the heart" } },
+  ],
+  'deeper/457-1-peter-4': [
+    { id: 'deeper/380-1-peter-5', reason: { zh: '接着读 · 读彼得前书 5 章：牧养群羊，将一切忧虑卸给神', en: "Next · Reading 1 Peter 5: shepherd the flock; cast all your worries on him" } },
+    { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
+    { id: 'new/124-when-mocked-for-faith', reason: { zh: '相关一课 · 因为信仰被人取笑的时候', en: "Related lesson · When you are mocked for your faith" } },
   ],
 };
 
