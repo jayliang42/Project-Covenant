@@ -1,0 +1,17 @@
+---
+/** One chapter, verse by verse, in both languages. */
+interface Props { zh: string[]; en: string[]; from?: number; to?: number }
+const { zh, en, from = 1, to = Math.max(zh.length, en.length) } = Astro.props;
+const rows = Array.from({ length: Math.max(zh.length, en.length) }, (_, i) => i + 1).filter((n) => n >= from && n <= to);
+---
+<ol class="verses">
+  {rows.map((n) => (
+    <li id={`v${n}`} value={n}>
+      <span class="verse-n" aria-hidden="true">{n}</span>
+      <span class="verse-text">
+        {zh[n - 1] !== undefined && <span data-lang="zh" class="bi-zh">{zh[n - 1] || '（和合本把这一节并在上一节里）'}</span>}
+        {en[n - 1] !== undefined && <span data-lang="en" class="bi-en" lang="en">{en[n - 1] || '(WEB joins this verse to the previous one.)'}</span>}
+      </span>
+    </li>
+  ))}
+</ol>

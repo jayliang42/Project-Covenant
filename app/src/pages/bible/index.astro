@@ -1,0 +1,23 @@
+---
+import AppLayout from '../../layouts/AppLayout.astro';
+import T from '../../components/T.astro';
+import { url } from '../../lib/content';
+import { BOOKS, GROUPS, hasBibleText } from '../../lib/bible';
+---
+<AppLayout title="读圣经" description="和合本（1919）与 World English Bible 对照" wide>
+  <header class="page-head">
+    <h1><T zh="读圣经" en="Read the Bible" /></h1>
+    <p class="muted"><T zh="和合本（1919）与 World English Bible 对照，两种译本都属于公有领域。每一章旁边列出讲到它的课。" en="The Chinese Union Version (1919) beside the World English Bible, both public domain. Each chapter lists the lessons that read it." /></p>
+  </header>
+  {!hasBibleText && <p class="muted"><T zh="这一版网站没有带经文。" en="This build does not include the Bible text." /></p>}
+  {hasBibleText && GROUPS.map((g) => (
+    <section class="book-group">
+      <h2><T zh={g.zh} en={g.en} /></h2>
+      <ul class="book-grid">
+        {BOOKS.filter((b) => b.group === g.id).map((b) => (
+          <li><a class="book-card" href={url(`bible/${b.slug}/1/`)}><strong><T zh={b.zh} en={b.en} /></strong><small class="muted"><T zh={`${b.chapters} 章`} en={`${b.chapters} ch.`} /></small></a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</AppLayout>

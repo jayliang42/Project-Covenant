@@ -49,6 +49,12 @@ jobs:
           python3 scripts/build_static_site.py build --snapshot "$snapshot_dir" --expected-content-set-sha256 "$content_digest" --output "$site_dir"
           python3 scripts/build_static_site.py verify --snapshot "$snapshot_dir" --expected-content-set-sha256 "$content_digest" --input "$site_dir"
 
+      - name: Prepare public-domain Bible text for chapter pages
+        run: |
+          python3 -m pip install --break-system-packages 'opencc-python-reimplemented==0.1.7'
+          python3 app/tools/fetch_sources.py
+          python3 app/tools/build_bible.py
+
       - name: Set up Node.js for learning app
         uses: actions/setup-node@v4
         with:

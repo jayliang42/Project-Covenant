@@ -4,7 +4,7 @@ import Bi from '../../components/Bi.astro';
 import T from '../../components/T.astro';
 import Icon from '../../components/Icon.astro';
 import { loadTracks, lessonUrl, url, type LessonEntry } from '../../lib/content';
-import { BOOKS, buildBookIndex, type BookIndex } from '../../lib/bible';
+import { BOOKS, buildBookIndex, hasBibleText, type BookIndex } from '../../lib/bible';
 
 export async function getStaticPaths() {
   const index = buildBookIndex(await loadTracks());
@@ -57,12 +57,13 @@ const unit = b.slug === 'psalms' ? { zh: '篇', en: 'Psalm' } : { zh: '章', en:
                 ? <a class="chapter has-reading" href={lessonUrl(l)} data-lesson-node={l.id} title={l.data.title.zh}>{c}</a>
                 : also
                   ? <a class="chapter has-cited" href={`#c${c}`}>{c}</a>
-                  : <span class="chapter">{c}</span>}
+                  : hasBibleText ? <a class="chapter" href={url(`bible/${b.slug}/${c}/`)}>{c}</a> : <span class="chapter">{c}</span>}
             </li>
           );
         })}
       </ol>
-      <p class="muted small"><T zh="深色格子：这一章有逐章读经课。浅色格子：别的课读到过这一章，见下面的列表。" en="Dark squares have a chapter-reading lesson. Light squares are read in other lessons, listed below." /></p>
+      {hasBibleText && <p><a class="btn" href={url(`bible/${b.slug}/1/`)}><T zh="读经文" en="Read the text" /></a></p>}
+      <p class="muted small"><T zh="深色格子：这一章有逐章读经课。浅色格子：别的课读到过这一章，见下面的列表。空白格子：打开经文。" en="Dark squares have a chapter-reading lesson. Light squares are read in other lessons, listed below. Plain squares open the text." /></p>
       {readingLessons.length > 0 && (
         <div class="further"><ul>
           {readingLessons.map((l) => (

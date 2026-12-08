@@ -2,10 +2,9 @@
 // Used by the book pages, the scripture index and the lesson page.
 import type { LessonEntry, TrackNode } from './content';
 
-export interface Book { slug: string; en: string; zh: string; chapters: number; group: string }
-const B = (en: string, zh: string, chapters: number, group: string): Book => ({
-  slug: en.toLowerCase().replace(/ /g, '-'), en, zh, chapters, group,
-});
+import { BOOK_ROWS, slugOf } from './bible-books.mjs';
+
+export interface Book { slug: string; en: string; zh: string; abbr: string; chapters: number; group: string }
 export const GROUPS: { id: string; zh: string; en: string }[] = [
   { id: 'law', zh: '摩西五经', en: 'The Law' },
   { id: 'history', zh: '历史书', en: 'History' },
@@ -16,22 +15,9 @@ export const GROUPS: { id: string; zh: string; en: string }[] = [
   { id: 'paul', zh: '保罗书信', en: "Paul's Letters" },
   { id: 'general', zh: '普通书信和启示录', en: 'General Letters and Revelation' },
 ];
-export const BOOKS: Book[] = [
-  B('Genesis', '创世记', 50, 'law'), B('Exodus', '出埃及记', 40, 'law'), B('Leviticus', '利未记', 27, 'law'), B('Numbers', '民数记', 36, 'law'), B('Deuteronomy', '申命记', 34, 'law'),
-  B('Joshua', '约书亚记', 24, 'history'), B('Judges', '士师记', 21, 'history'), B('Ruth', '路得记', 4, 'history'), B('1 Samuel', '撒母耳记上', 31, 'history'), B('2 Samuel', '撒母耳记下', 24, 'history'),
-  B('1 Kings', '列王纪上', 22, 'history'), B('2 Kings', '列王纪下', 25, 'history'), B('1 Chronicles', '历代志上', 29, 'history'), B('2 Chronicles', '历代志下', 36, 'history'),
-  B('Ezra', '以斯拉记', 10, 'history'), B('Nehemiah', '尼希米记', 13, 'history'), B('Esther', '以斯帖记', 10, 'history'),
-  B('Job', '约伯记', 42, 'wisdom'), B('Psalms', '诗篇', 150, 'wisdom'), B('Proverbs', '箴言', 31, 'wisdom'), B('Ecclesiastes', '传道书', 12, 'wisdom'), B('Song of Solomon', '雅歌', 8, 'wisdom'),
-  B('Isaiah', '以赛亚书', 66, 'major'), B('Jeremiah', '耶利米书', 52, 'major'), B('Lamentations', '耶利米哀歌', 5, 'major'), B('Ezekiel', '以西结书', 48, 'major'), B('Daniel', '但以理书', 12, 'major'),
-  B('Hosea', '何西阿书', 14, 'minor'), B('Joel', '约珥书', 3, 'minor'), B('Amos', '阿摩司书', 9, 'minor'), B('Obadiah', '俄巴底亚书', 1, 'minor'), B('Jonah', '约拿书', 4, 'minor'), B('Micah', '弥迦书', 7, 'minor'),
-  B('Nahum', '那鸿书', 3, 'minor'), B('Habakkuk', '哈巴谷书', 3, 'minor'), B('Zephaniah', '西番雅书', 3, 'minor'), B('Haggai', '哈该书', 2, 'minor'), B('Zechariah', '撒迦利亚书', 14, 'minor'), B('Malachi', '玛拉基书', 4, 'minor'),
-  B('Matthew', '马太福音', 28, 'gospels'), B('Mark', '马可福音', 16, 'gospels'), B('Luke', '路加福音', 24, 'gospels'), B('John', '约翰福音', 21, 'gospels'), B('Acts', '使徒行传', 28, 'gospels'),
-  B('Romans', '罗马书', 16, 'paul'), B('1 Corinthians', '哥林多前书', 16, 'paul'), B('2 Corinthians', '哥林多后书', 13, 'paul'), B('Galatians', '加拉太书', 6, 'paul'), B('Ephesians', '以弗所书', 6, 'paul'),
-  B('Philippians', '腓立比书', 4, 'paul'), B('Colossians', '歌罗西书', 4, 'paul'), B('1 Thessalonians', '帖撒罗尼迦前书', 5, 'paul'), B('2 Thessalonians', '帖撒罗尼迦后书', 3, 'paul'),
-  B('1 Timothy', '提摩太前书', 6, 'paul'), B('2 Timothy', '提摩太后书', 4, 'paul'), B('Titus', '提多书', 3, 'paul'), B('Philemon', '腓利门书', 1, 'paul'),
-  B('Hebrews', '希伯来书', 13, 'general'), B('James', '雅各书', 5, 'general'), B('1 Peter', '彼得前书', 5, 'general'), B('2 Peter', '彼得后书', 3, 'general'),
-  B('1 John', '约翰一书', 5, 'general'), B('2 John', '约翰二书', 1, 'general'), B('3 John', '约翰三书', 1, 'general'), B('Jude', '犹大书', 1, 'general'), B('Revelation', '启示录', 22, 'general'),
-];
+export const BOOKS: Book[] = (BOOK_ROWS as [string, string, string, number, string][]).map(([en, zh, abbr, chapters, group]) => ({
+  slug: slugOf(en), en, zh, abbr, chapters, group,
+}));
 const ALIAS: Record<string, string> = { Psalm: 'Psalms', 'Song of Songs': 'Song of Solomon' };
 const BY_EN = new Map(BOOKS.map((b) => [b.en, b]));
 export const bookBySlug = (slug: string) => BOOKS.find((b) => b.slug === slug);
@@ -119,4 +105,22 @@ export function booksOfLesson(lesson: LessonEntry): Book[] {
   overviewBooks(lesson).forEach(add);
   lesson.data.scripture.forEach((s) => add(parseRef(s.refEn)?.book));
   return seen;
+}
+
+// ---------- the Bible text itself (public domain: CUV 1919 simplified, WEB) ----------
+const texts = import.meta.glob<{ zh: string[][]; en: string[][] }>('../data/bible/*.json', { import: 'default' });
+/** False when build_bible.py has not been run; the site then builds without chapter pages. */
+export const hasBibleText = Object.keys(texts).length >= 66;
+export async function bookText(slug: string) {
+  const load = texts[`../data/bible/${slug}.json`];
+  if (!load) throw new Error(`no Bible text for ${slug}`);
+  return load();
+}
+export const chapterUrlPath = (slug: string, chapter: number, verse?: number) => `bible/${slug}/${chapter}/${verse ? `#v${verse}` : ''}`;
+/** "John 3:16-18" → site path of that chapter, at the first verse. */
+export function refPath(refEn: string): string | undefined {
+  const r = hasBibleText ? parseRef(refEn) : undefined;
+  if (!r) return undefined;
+  const v = /:(\d+)/.exec(refEn);
+  return chapterUrlPath(r.book.slug, r.chapter, v ? Number(v[1]) : undefined);
 }

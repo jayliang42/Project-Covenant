@@ -677,3 +677,19 @@ details.unit-body[open] > summary .unit-summary { -webkit-line-clamp: 4; }
 .review-points-wrap { margin: 22px 0; }
 .review-points-wrap > summary { cursor: pointer; font-weight: 650; min-height: 44px; display: flex; align-items: center; }
 html[data-lang-mode="both"] :is(.book-card, .book-chip, .search-hit .question-cta, .chapter-grid) .bi-en { display: none; }
+
+/* ---------- Bible text ---------- */
+.verses { list-style: none; margin: 0 0 24px; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.verses li { display: grid; grid-template-columns: 2.2em 1fr; gap: 4px; scroll-margin-top: 90px; border-radius: 8px; padding: 2px 4px; }
+.verses li:target { background: color-mix(in srgb, var(--gold) 16%, transparent); }
+.verse-n { color: var(--muted); font-size: 0.78rem; padding-top: 0.45em; font-variant-numeric: tabular-nums; }
+.verse-text { display: flex; flex-direction: column; gap: 2px; line-height: 1.85; }
+html[data-lang-mode="both"] .verse-text .bi-en { color: var(--muted); font-size: 0.94em; line-height: 1.6; }
+.full-chapter { margin: 22px 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 4px 16px; }
+.full-chapter > summary { cursor: pointer; display: flex; align-items: center; gap: 8px; min-height: 52px; font-weight: 650; color: var(--accent-text); }
+.full-chapter[open] > summary { border-bottom: 1px solid var(--line-soft); margin-bottom: 14px; }
+.full-chapter-part h3 { font-family: var(--font-serif); margin: 12px 0; }
+.chapter-jump { margin-top: 10px; }
+.chapter-jump > summary { cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; color: var(--accent-text); font-weight: 650; }
+.prose a.ref-link { text-decoration: none; border-bottom: 1px dotted currentColor; color: inherit; }
+.prose a.ref-link:hover { color: var(--accent-text); }

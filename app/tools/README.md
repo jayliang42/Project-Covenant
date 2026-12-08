@@ -47,3 +47,9 @@ python3 app/tools/check_lessons.py --update-lock
 - Chinese: Chinese Union Version of 1919, public domain, converted to simplified characters.<br>中文：1919 年出版的和合本，公有领域，已转换成简体字。
 
 [Back to app README | 返回应用说明](../README.md)
+
+## build_bible.py
+
+`python3 app/tools/build_bible.py` writes the two public-domain texts (Chinese Union Version 1919, simplified; World English Bible) to `app/src/data/bible/<book>.json`, one file per book. The site builds its chapter pages (`/bible/<book>/<chapter>/`) and the full-chapter panel on chapter-reading lessons from these files. The files are not kept in the repository (`.gitignore`); the workflows run `fetch_sources.py` and this script before building. Without them the site still builds, just without chapter pages.
+
+`python3 app/tools/build_bible.py` 把两种公有领域译本（1919 年和合本简体、World English Bible）写成 `app/src/data/bible/<书卷>.json`，每卷一个文件。网站的章节页和逐章读经课里的“整章经文”都从这些文件生成。这些文件不进仓库（见 `.gitignore`），流水线在构建前先跑 `fetch_sources.py` 和这个脚本。没有这些文件网站照样能构建，只是没有章节页。
