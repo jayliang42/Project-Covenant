@@ -4341,9 +4341,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
   ],
   'deeper/388-john-10': [
-    { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
     { id: 'deeper/100-the-shepherd-thread', reason: { zh: '读深一点 · 牧人主线：从“耶和华是我的牧者”到“好牧人”', en: "Going deeper · The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”" } },
     { id: 'curious/60-the-man-born-blind', reason: { zh: '背景 · 生来瞎眼的人：从看不见到看见', en: "Background · The man born blind: from blindness to sight" } },
+    { id: 'deeper/503-john-11', reason: { zh: '接着读 · 读约翰福音 11 章：复活在我，生命也在我', en: "Next · Reading John 11: I am the resurrection and the life" } },
   ],
   'deeper/389-isaiah-61': [
     { id: 'curious/147-the-synagogue-at-nazareth', reason: { zh: '相关一课 · 拿撒勒的会堂：“主的灵在我身上”', en: "Related lesson · The synagogue at Nazareth: “The Spirit of the Lord is on me”" } },
@@ -5183,6 +5183,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/10-reading-revelation', reason: { zh: '背景 · 怎样读启示录', en: "Background · How to read Revelation" } },
     { id: 'curious/76-the-throne-and-the-lamb', reason: { zh: '相关一课 · 宝座和羔羊：启示录 4–5 章', en: "Related lesson · The throne and the Lamb: Revelation 4–5" } },
     { id: 'deeper/175-numbers-in-the-bible', reason: { zh: '读深一点 · 圣经里的数字：七、十二、四十和六百六十六', en: "Going deeper · Numbers in the Bible: seven, twelve, forty, and six hundred sixty-six" } },
+  ],
+  'deeper/503-john-11': [
+    { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
+    { id: 'curious/77-lazarus', reason: { zh: '背景 · 拉撒路：耶稣哭了，又叫死人出来', en: "Background · Lazarus: Jesus wept, and called the dead man out" } },
+    { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
   ],
 };
 

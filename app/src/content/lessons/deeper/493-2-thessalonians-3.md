@@ -6,7 +6,7 @@ summary:
   zh: "帖撒罗尼迦后书最后一章，保罗请信徒为他祷告，又说：“主是信实的，要坚固你们，保护你们脱离那恶者。”他提醒那些“什么工都不做，反倒专管闲事”的人要安静做工，并说：“若有人不肯做工，就不可吃饭。”他劝众人：“你们行善不可丧志。”最后以平安的祝福结束。本课一段一段地读这一章。"
   en: "In the last chapter of 2 Thessalonians, Paul asks the believers to pray for him and says, “But the Lord is faithful, who will establish you and guard you from the evil one.” He tells those who “don’t work at all, but are busybodies” to work quietly, and says, “If anyone is not willing to work, don’t let him eat.” He urges everyone, “don’t be weary in doing what is right.” The letter ends with a blessing of peace. This lesson reads the chapter section by section."
 unit: reading-books
-order: 166
+order: 167
 minutes: 6
 status: published
 review: checked
