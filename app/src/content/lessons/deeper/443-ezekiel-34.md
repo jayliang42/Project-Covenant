@@ -6,7 +6,7 @@ summary:
   zh: "以西结书 34 章里，神责备以色列的领袖：“祸哉！以色列的牧人只知牧养自己。牧人岂不当牧养群羊吗？”他们没有医治有病的，没有寻找失丧的，反倒用强暴辖制。神说：“看哪，我必亲自寻找我的羊”，又应许要立“我的仆人大卫”作他们的牧人，与他们立“平安的约”。耶稣后来说：“我是好牧人。”本课一段一段地读这一章。"
   en: "In Ezekiel 34 God rebukes Israel's leaders: “Woe to the shepherds of Israel who feed themselves! Shouldn’t the shepherds feed the sheep?” They had not healed the sick or sought the lost, and instead ruled with force and harshness. God says, “Behold, I myself, even I, will search for my sheep,” and promises to set up “my servant David” as their shepherd and to make with them “a covenant of peace.” Later Jesus said, “I am the good shepherd.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 90
+order: 91
 minutes: 8
 status: published
 review: checked

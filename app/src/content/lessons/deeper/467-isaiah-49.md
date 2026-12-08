@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚书 49 章是第二首“仆人之歌”。仆人说：“我劳碌是徒然”，神却要使他“作外邦人的光”，把救恩带到地极。锡安说：“耶和华离弃了我；主忘记了我。”神回答：“妇人焉能忘记她吃奶的婴孩……即或有忘记的，我却不忘记你。看哪，我将你铭刻在我掌上。”本课一段一段地读这一章。"
   en: "Isaiah 49 is the second of the Servant Songs. The servant says, “I have labored in vain,” yet God will make him “a light to the nations” and bring salvation to the end of the earth. Zion says, “Yahweh has forsaken me, and the Lord has forgotten me.” God answers, “Can a woman forget her nursing child ... Yes, these may forget, yet I will not forget you! Behold, I have engraved you on the palms of my hands.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 79
+order: 80
 minutes: 7
 status: published
 review: checked

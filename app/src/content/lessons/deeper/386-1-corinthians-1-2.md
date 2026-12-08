@@ -6,7 +6,7 @@ summary:
   zh: "哥林多教会分成好几派：有人说“我是属保罗的”，有人说“我是属亚波罗的”。保罗问：“基督是分开的吗？”他接着说，十字架的道理在灭亡的人看为愚拙，在得救的人却是神的大能；神拣选世上愚拙的、软弱的，叫有智慧的羞愧；保罗自己到哥林多，“只知道耶稣基督并他钉十字架”。本课一段一段地读这两章。"
   en: "The Corinthian church had split into factions: some said, “I follow Paul,” others, “I follow Apollos.” Paul asks, “Is Christ divided?” He goes on to say that the message of the cross is foolishness to those who are perishing but the power of God to those being saved; that God chose the foolish and weak things of the world to shame the wise; and that when Paul came to Corinth he resolved to know nothing “except Jesus Christ and him crucified.” This lesson reads these two chapters section by section."
 unit: reading-books
-order: 156
+order: 157
 minutes: 8
 status: published
 review: checked

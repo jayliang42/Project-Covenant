@@ -5219,10 +5219,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/109-envy', reason: { zh: '相关一课 · 嫉妒的时候：看见别人比我好', en: "Related lesson · When envy rises: seeing others doing better than me" } },
   ],
   'deeper/508-1-kings-19': [
-    { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'new/131-when-you-are-worn-out', reason: { zh: '相关一课 · 累垮了的时候：罗腾树下的以利亚', en: "Related lesson · When you are worn out: Elijah under the broom tree" } },
     { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
+    { id: 'deeper/522-2-kings-5', reason: { zh: '接着读 · 读列王纪下 5 章：乃缦在约旦河里沐浴七回', en: "Next · Reading 2 Kings 5: Naaman washes seven times in the Jordan" } },
   ],
   'deeper/509-luke-10': [
     { id: 'deeper/369-luke-15', reason: { zh: '接着读 · 读路加福音 15 章：失羊、失钱、失儿子，天上的欢喜', en: "Next · Reading Luke 15: the lost sheep, the lost coin, the lost son, and joy in heaven" } },
@@ -5301,6 +5301,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/56-children-and-the-rich-man', reason: { zh: '相关一课 · 小孩子和有钱的人：谁能进神的国？', en: "Related lesson · The children and the rich man: who can enter God's kingdom?" } },
     { id: 'curious/120-bartimaeus', reason: { zh: '相关一课 · 瞎子巴底买：大卫的子孙啊，可怜我吧！', en: "Related lesson · Blind Bartimaeus: Son of David, have mercy on me!" } },
     { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
+  ],
+  'deeper/522-2-kings-5': [
+    { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
+    { id: 'curious/51-elisha-and-naaman', reason: { zh: '相关一课 · 以利沙和乃缦：在约旦河里沐浴七回', en: "Related lesson · Elisha and Naaman: washing seven times in the Jordan" } },
+    { id: 'deeper/91-guide-kings', reason: { zh: '背景 · 逐卷导读：列王纪', en: "Background · Book guide: Kings" } },
   ],
 };
 

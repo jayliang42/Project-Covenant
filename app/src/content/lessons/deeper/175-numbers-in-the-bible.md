@@ -6,7 +6,7 @@ summary:
   zh: "创造有七日，以色列有十二支派，耶稣禁食四十昼夜，启示录说兽的数目是六百六十六。圣经里的一些数字除了记数，似乎也带着象征的意思。可是，读得太过，也会把经文变成猜谜。本课介绍几个常见数字的用法，以及读这些数字时要注意的地方。"
   en: "Creation has seven days, Israel has twelve tribes, Jesus fasted forty days and forty nights, and Revelation says the number of the beast is six hundred sixty-six. Some numbers in Scripture seem to carry symbolic meaning as well as counting. Yet reading too much into them can turn Scripture into a puzzle. This lesson introduces how several common numbers are used and what to keep in mind when reading them."
 unit: reading-books
-order: 24
+order: 25
 minutes: 8
 status: published
 review: checked

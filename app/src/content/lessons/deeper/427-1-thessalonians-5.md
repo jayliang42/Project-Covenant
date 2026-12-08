@@ -6,7 +6,7 @@ summary:
   zh: "帖撒罗尼迦前书 5 章讲到主的日子“好像夜间的贼一样”忽然来到，所以信徒要像白昼之子那样警醒谨守，把信和爱当作护心镜，把得救的盼望当作头盔。接着保罗给了一连串简短的劝勉：敬重劳苦的人，勉励灰心的人，扶助软弱的人；“要常常喜乐，不住地祷告，凡事谢恩”。最后他说：“那召你们的本是信实的，他必成就这事。”本课一段一段地读这一章。"
   en: "1 Thessalonians 5 says that the day of the Lord comes suddenly, “like a thief in the night,” so believers are to stay awake and sober as children of the day, putting on the breastplate of faith and love and the helmet of the hope of salvation. Then Paul gives a string of short exhortations: honor those who labor, encourage the faint-hearted, support the weak; “Always rejoice. Pray without ceasing. In everything give thanks.” Finally he says, “He who calls you is faithful, who will also do it.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 184
+order: 185
 minutes: 7
 status: published
 review: checked
