@@ -6,7 +6,7 @@ summary:
   zh: "罗马书 15 章接着上一章的话，劝“坚固的人”担代软弱人的软弱，因为“基督也不求自己的喜悦”。保罗说：“你们要彼此接纳，如同基督接纳你们一样。”他引用旧约说明外邦人也要赞美神，然后祝福：“但愿使人有盼望的神，因信将诸般的喜乐、平安充满你们的心。”最后保罗谈到自己的宣教计划，并请罗马的信徒为他代祷。本课一段一段地读这一章。"
   en: "Romans 15 continues the previous chapter, urging “we who are strong” to bear with the weaknesses of the weak, “For even Christ didn’t please himself.” Paul says, “Therefore accept one another, even as Christ also accepted you.” He quotes the Old Testament to show that the Gentiles too will praise God, and then blesses them: “Now may the God of hope fill you with all joy and peace in believing.” Finally Paul shares his mission plans and asks the believers in Rome to pray for him. This lesson reads the chapter section by section."
 unit: reading-books
-order: 160
+order: 161
 minutes: 7
 status: published
 review: checked

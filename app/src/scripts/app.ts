@@ -5031,11 +5031,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/70-using-time', reason: { zh: '动手做 · 爱惜光阴：勤劳，也不被忙碌吞没', en: "Try it · Making the most of time: diligent, without being swallowed by busyness" } },
   ],
   'deeper/480-daniel-3': [
-    { id: 'deeper/276-nehemiah-1-2', reason: { zh: '接着读 · 读尼希米记 1–2 章：先祷告，再起来建造', en: "Next · Reading Nehemiah 1–2: praying first, then rising to build" } },
     { id: 'deeper/64-guide-daniel', reason: { zh: '背景 · 逐卷导读：但以理书', en: "Background · Book guide: Daniel" } },
     { id: 'curious/30-daniel', reason: { zh: '相关一课 · 但以理：在异乡忠心的人', en: "Related lesson · Daniel: faithful in a foreign land" } },
     { id: 'new/124-when-mocked-for-faith', reason: { zh: '相关一课 · 因为信仰被人取笑的时候', en: "Related lesson · When you are mocked for your faith" } },
     { id: 'deeper/220-hebrews-11', reason: { zh: '读深一点 · 读希伯来书 11 章：信就是所望之事的实底', en: "Going deeper · Reading Hebrews 11: faith is assurance of things hoped for" } },
+    { id: 'deeper/528-daniel-6', reason: { zh: '接着读 · 读但以理书 6 章：狮子坑里的但以理', en: "Next · Reading Daniel 6: Daniel in the lions' den" } },
   ],
   'deeper/481-micah-7': [
     { id: 'deeper/235-habakkuk-3', reason: { zh: '接着读 · 读哈巴谷书 3 章：虽然无花果树不发旺', en: "Next · Reading Habakkuk 3: though the fig tree does not flourish" } },
@@ -5333,6 +5333,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/366-galatians-2', reason: { zh: '接着读 · 读加拉太书 2 章：当面抵挡彼得，与基督同钉十字架', en: "Next · Reading Galatians 2: opposing Peter to his face, crucified with Christ" } },
     { id: 'deeper/68-guide-galatians', reason: { zh: '背景 · 逐卷导读：加拉太书', en: "Background · Book guide: Galatians" } },
     { id: 'curious/24-paul', reason: { zh: '相关一课 · 保罗：从逼迫教会的人到使徒', en: "Related lesson · Paul: from persecutor of the church to apostle" } },
+  ],
+  'deeper/528-daniel-6': [
+    { id: 'deeper/276-nehemiah-1-2', reason: { zh: '接着读 · 读尼希米记 1–2 章：先祷告，再起来建造', en: "Next · Reading Nehemiah 1–2: praying first, then rising to build" } },
+    { id: 'curious/30-daniel', reason: { zh: '背景 · 但以理：在异乡忠心的人', en: "Background · Daniel: faithful in a foreign land" } },
+    { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 怎样祷告：从耶稣教的主祷文开始', en: "Try it · How to pray, starting with the Lord's Prayer" } },
+    { id: 'deeper/64-guide-daniel', reason: { zh: '读深一点 · 逐卷导读：但以理书', en: "Going deeper · Book guide: Daniel" } },
   ],
 };
 

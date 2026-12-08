@@ -6,7 +6,7 @@ summary:
   zh: "希伯来书最后一章是一连串具体的劝勉：常存弟兄相爱的心，用爱心接待客旅，记念被捆绑和遭苦害的人，尊重婚姻，不贪爱钱财。作者引用神的应许：“我总不撇下你，也不丢弃你。”又说：“耶稣基督昨日、今日、一直到永远，是一样的。”最后的祝福称耶稣为“群羊的大牧人”。本课一段一段地读这一章。"
   en: "The last chapter of Hebrews is a series of practical exhortations: let brotherly love continue, show hospitality to strangers, remember those in prison and those mistreated, honor marriage, and be free from the love of money. The writer quotes God's promise, “I will in no way leave you, neither will I in any way forsake you,” and says, “Jesus Christ is the same yesterday, today, and forever.” The closing blessing calls Jesus “the great shepherd of the sheep.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 206
+order: 207
 minutes: 7
 status: published
 review: checked
