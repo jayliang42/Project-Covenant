@@ -75,5 +75,5 @@ The first psalm begins in distress: “In my distress, I cried to Yahweh. He ans
 
 ## 怎样读和用 | How to read and use them
 
-这十五篇都很短，适合每天读一篇，或者在旅途中读。“怎样读诗篇和智慧书”一课讲到读诗篇的方法，“用诗篇祷告”一课讲到怎样把诗篇变成自己的祷告，“山的主线：从摩利亚山到‘一座高大的山’”一课讲到圣经里山的画面。<br>
-These fifteen psalms are all short, suitable for reading one a day or while travelling. The lesson on reading the Psalms and wisdom books covers how to read psalms, the lesson on praying the Psalms covers turning them into your own prayers, and the lesson on the mountain thread discusses mountain imagery in the Bible.
+这十五篇都很短，适合每天读一篇，或者在旅途中读。“怎样读诗篇和智慧书”一课讲到读诗篇的方法，“用诗篇祷告”一课讲到怎样把诗篇变成自己的祷告，“山的主线：从摩利亚山到‘一座高大的山’”一课讲到圣经里山的画面，“读诗篇 121 篇：我的帮助从造天地的耶和华而来”一课读了其中一篇。<br>
+These fifteen psalms are all short, suitable for reading one a day or while travelling. The lesson on reading the Psalms and wisdom books covers how to read psalms, the lesson on praying the Psalms covers turning them into your own prayers, the lesson on the mountain thread discusses mountain imagery in the Bible, and the lesson on Psalm 121 reads one of these psalms.

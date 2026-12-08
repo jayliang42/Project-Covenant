@@ -6,7 +6,7 @@ summary:
   zh: "但以理书 3 章讲尼布甲尼撒王立了一个金像，命令众人下拜。沙得拉、米煞、亚伯尼歌不肯拜，王要把他们扔进烈火的窑中。他们回答：“我们所事奉的神能将我们从烈火的窑中救出来……即或不然，王啊，你当知道我们决不事奉你的神。”王看见火中有四个人在行走，三人毫发无伤地出来了。本课一段一段地读这一章。"
   en: "Daniel 3 tells how King Nebuchadnezzar set up a golden image and commanded everyone to bow down. Shadrach, Meshach, and Abednego refused, and the king threatened to throw them into a burning furnace. They answered, “our God whom we serve is able to deliver us from the burning fiery furnace ... But if not, let it be known to you, O king, that we will not serve your gods.” The king saw four men walking in the fire, and the three came out unharmed. This lesson reads the chapter section by section."
 unit: reading-books
-order: 90
+order: 91
 minutes: 7
 status: published
 review: checked

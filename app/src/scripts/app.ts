@@ -1753,7 +1753,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/126-the-mountain-thread', reason: { zh: '相关一课 · 山的主线：从摩利亚山到“一座高大的山”', en: "Related lesson · The mountain thread: from Mount Moriah to “a great and high mountain”" } },
     { id: 'deeper/23-guide-psalms', reason: { zh: '读深一点 · 逐卷导读：诗篇', en: "Going deeper · Book guide: Psalms" } },
     { id: 'deeper/194-travel-in-the-bible', reason: { zh: '背景 · 圣经时代怎样出门：结伴步行、驴、车和船', en: "Background · Travel in biblical times: walking together, donkeys, chariots, and ships" } },
-    { id: 'deeper/205-psalm-46', reason: { zh: '接着读 · 读诗篇 46 篇：神是我们的避难所', en: "Next · Reading Psalm 46: God is our refuge" } },
+    { id: 'deeper/514-psalm-121', reason: { zh: '接着读 · 读诗篇 121 篇：我的帮助从造天地的耶和华而来', en: "Next · Reading Psalm 121: my help comes from the Lord, who made heaven and earth" } },
   ],
   'curious/60-the-man-born-blind': [
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
@@ -5254,6 +5254,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/71-philippi', reason: { zh: '相关一课 · 腓立比：一个城里的三个人', en: "Related lesson · Philippi: three people in one city" } },
     { id: 'deeper/360-philippians-1', reason: { zh: '读深一点 · 读腓立比书 1 章：我活着就是基督', en: "Going deeper · Reading Philippians 1: for me to live is Christ" } },
     { id: 'new/125-praise', reason: { zh: '动手做 · 赞美：为神是谁而称颂他', en: "Try it · Praise: honoring God for who he is" } },
+  ],
+  'deeper/514-psalm-121': [
+    { id: 'deeper/205-psalm-46', reason: { zh: '接着读 · 读诗篇 46 篇：神是我们的避难所', en: "Next · Reading Psalm 46: God is our refuge" } },
+    { id: 'deeper/149-songs-of-ascents', reason: { zh: '背景 · 上行之诗：诗篇 120–134 篇', en: "Background · The Songs of Ascents: Psalms 120–134" } },
+    { id: 'deeper/285-psalm-91', reason: { zh: '相关一课 · 读诗篇 91 篇：住在至高者隐密处的', en: "Related lesson · Reading Psalm 91: he who dwells in the secret place of the Most High" } },
+    { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
   ],
 };
 

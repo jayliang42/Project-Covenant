@@ -6,7 +6,7 @@ summary:
   zh: "撒迦利亚书 4 章是先知看见的一个异象：一个纯金的灯台，两旁有两棵橄榄树。天使解释说，这是神对重建圣殿的所罗巴伯说的话：“不是倚靠势力，不是倚靠才能，乃是倚靠我的灵方能成事。”神又问：“谁藐视这日的事为小呢？”本课一段一段地读这一章，看神怎样鼓励一群在小小开端中做工的人。"
   en: "Zechariah 4 records a vision: a golden lampstand with an olive tree on each side. The angel explains that it carries God's word to Zerubbabel, who was rebuilding the temple: the work would be done by God's Spirit, and not by human might or power. God also asks, “who despises the day of small things?” This lesson reads the chapter section by section, to see how God encouraged people working through small beginnings."
 unit: reading-books
-order: 99
+order: 100
 minutes: 6
 status: published
 review: checked
