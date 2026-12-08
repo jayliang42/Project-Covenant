@@ -4810,10 +4810,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
   ],
   'deeper/451-1-john-1': [
-    { id: 'deeper/362-1-john-3', reason: { zh: '接着读 · 读约翰一书 3 章：我们现在是神的儿女', en: "Next · Reading 1 John 3: now we are children of God" } },
     { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
     { id: 'deeper/147-confession-across-traditions', reason: { zh: '读深一点 · 认罪：各传统怎样做', en: "Going deeper · Confession: how the traditions practise it" } },
     { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
+    { id: 'deeper/461-1-john-2', reason: { zh: '接着读 · 读约翰一书 2 章：照主所行的去行，不要爱世界', en: "Next · Reading 1 John 2: walk as he walked, do not love the world" } },
   ],
   'deeper/452-titus-2-3': [
     { id: 'deeper/363-hebrews-1-2', reason: { zh: '接着读 · 读希伯来书 1–2 章：神借着他儿子晓谕我们', en: "Next · Reading Hebrews 1–2: God has spoken to us by his Son" } },
@@ -4875,6 +4875,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关问题 · 有疑惑、受试探的时候', en: "Related question · When doubts and temptations come" } },
     { id: 'curious/82-balaam', reason: { zh: '相关一课 · 巴兰和他的驴：想咒诅，却说出了祝福', en: "Related lesson · Balaam and his donkey: hired to curse, he spoke blessing" } },
     { id: 'curious/171-korah', reason: { zh: '相关一课 · 可拉的背叛，和后来写诗的可拉后裔', en: "Related lesson · Korah's rebellion, and the sons of Korah who later wrote psalms" } },
+  ],
+  'deeper/461-1-john-2': [
+    { id: 'deeper/362-1-john-3', reason: { zh: '接着读 · 读约翰一书 3 章：我们现在是神的儿女', en: "Next · Reading 1 John 3: now we are children of God" } },
+    { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
+    { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关问题 · 怎样分辨异端和有害的团体', en: "Related question · How to recognise false teaching and harmful groups" } },
+    { id: 'deeper/241-john-15', reason: { zh: '相关一课 · 读约翰福音 15 章：我是葡萄树，你们是枝子', en: "Related lesson · Reading John 15: I am the vine, you are the branches" } },
+    { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
   ],
 };
 
