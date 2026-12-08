@@ -4103,7 +4103,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/361-john-20': [
     { id: 'curious/59-after-the-resurrection', reason: { zh: '相关一课 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Related lesson · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
     { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Related question · Did Jesus really rise? How historians look at the evidence" } },
-    { id: 'deeper/378-acts-2', reason: { zh: '接着读 · 读使徒行传 2 章：五旬节、彼得的讲道和最早的教会', en: "Next · Reading Acts 2: Pentecost, Peter's sermon, and the first church" } },
+    { id: 'deeper/496-acts-1', reason: { zh: '接着读 · 读使徒行传 1 章：你们要作我的见证，直到地极', en: "Next · Reading Acts 1: you will be my witnesses to the ends of the earth" } },
   ],
   'deeper/362-1-john-3': [
     { id: 'deeper/221-1-john-4', reason: { zh: '接着读 · 读约翰一书 4 章：神就是爱', en: "Next · Reading 1 John 4: God is love" } },
@@ -5137,6 +5137,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/464-romans-4', reason: { zh: '相关一课 · 读罗马书 4 章：亚伯拉罕信神，这就算为他的义', en: "Related lesson · Reading Romans 4: Abraham believed God, and it was credited to him as righteousness" } },
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣：神的宣告和一生的改变', en: "Going deeper · Justification and sanctification: God's verdict and a lifetime of change" } },
     { id: 'seeking/12-grace', reason: { zh: '相关问题 · 恩典：为什么得救不能靠自己挣？', en: "Related question · Grace: why salvation can't be earned" } },
+  ],
+  'deeper/496-acts-1': [
+    { id: 'deeper/378-acts-2', reason: { zh: '接着读 · 读使徒行传 2 章：五旬节、彼得的讲道和最早的教会', en: "Next · Reading Acts 2: Pentecost, Peter's sermon, and the first church" } },
+    { id: 'deeper/51-guide-acts', reason: { zh: '背景 · 逐卷导读：使徒行传', en: "Background · Book guide: Acts" } },
+    { id: 'curious/14-the-church-begins', reason: { zh: '相关一课 · 从耶路撒冷到地极：教会是怎样开始的', en: "Related lesson · From Jerusalem to the ends of the earth: how the church began" } },
+    { id: 'new/41-ascended-and-coming-again', reason: { zh: '相关一课 · 升天、坐在父的右边、将来再来：信经里耶稣的后半段', en: "Related lesson · Ascended, seated at the Father's right hand, coming again: the rest of the Creed's lines on Jesus" } },
+    { id: 'new/19-making-decisions', reason: { zh: '相关一课 · 怎样做决定：寻求神的带领', en: "Related lesson · Making decisions: seeking God's leading" } },
   ],
 };
 
