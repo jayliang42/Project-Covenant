@@ -36,34 +36,17 @@ const title = `单元回顾：${unit.title.zh}`;
       <h1><T zh={title} en={`Unit review: ${unit.title.en || unit.title.zh}`} /></h1>
       <p class="lead">
         <T
-          zh={`这个单元有 ${lessons.length} 课。下面列出每一课讲了什么，再用 ${questions.length} 道题复习。`}
-          en={`This unit has ${lessons.length} lessons. Below is what each one covered, followed by ${questions.length} review questions.`}
+          zh={`这个单元有 ${lessons.length} 课。先做 ${Math.min(10, questions.length)} 道复习题，再看每一课讲了什么。`}
+          en={`This unit has ${lessons.length} lessons. Try ${Math.min(10, questions.length)} review questions, then look back at what each lesson covered.`}
         />
       </p>
     </header>
 
-    <section class="further review-points">
-      <h2 class="block-title"><Icon name="book" size={18} /><T zh="这个单元讲了什么" en="What this unit covered" /></h2>
-      <ul>
-        {lessons.map((l) => (
-          <li>
-            <a href={lessonUrl(l)}>
-              <span class="further-copy">
-                <strong class="further-label"><Bi text={l.data.title} /></strong>
-                <small class="further-why muted"><Bi text={l.data.summary} /></small>
-              </span>
-              <Icon name="right" size={14} />
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
-
     {questions.length > 0 && (
-      <section class="checks">
+      <section class="checks" data-review-sample="10">
         <h2 class="block-title"><Icon name="quiz" size={18} /><T zh="复习题" en="Review questions" /></h2>
         {questions.map(({ lesson, q }, qi) => (
-          <div class="quiz" data-quiz data-answer={q.answer}>
+          <div class="quiz" data-quiz data-answer={q.answer} data-lesson={lesson.id}>
             <p class="quiz-q"><span class="quiz-n">{qi + 1}</span><span><Bi text={q.q} /></span></p>
             <div class="quiz-options">
               {q.options.map((o, oi) => <button type="button" data-option={oi}><Bi text={o} /></button>)}
@@ -76,8 +59,27 @@ const title = `单元回顾：${unit.title.zh}`;
             </p>
           </div>
         ))}
+        {questions.length > 10 && <p><button type="button" class="btn" data-review-again><T zh="换一组题" en="Another set" /></button></p>}
       </section>
     )}
+
+    <details class="review-points-wrap"><summary><T zh={`这个单元的 ${lessons.length} 课`} en={`The ${lessons.length} lessons in this unit`} /></summary>
+    <section class="further review-points">
+      <h2 class="block-title"><Icon name="book" size={18} /><T zh="这个单元讲了什么" en="What this unit covered" /></h2>
+      <ul>
+        {lessons.map((l) => (
+          <li>
+            <a href={lessonUrl(l)}>
+              <span class="further-copy">
+                <strong class="further-label"><Bi text={l.data.title} /></strong>
+              </span>
+              <Icon name="right" size={14} />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+    </details>
 
     <section class="after-complete">
       {nextLesson

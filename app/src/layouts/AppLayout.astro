@@ -63,12 +63,16 @@ const tabs = [
         <img src={url('icons/icon.svg')} alt="" width="36" height="36" />
         <span><strong><T zh={APP.name.zh} en={APP.name.en} /></strong><small><T zh={APP.name.en} en={APP.name.zh} /></small></span>
       </a>
-      <nav class="side-nav">
+      <nav class="side-nav" aria-label="Main / 主导航">
         {tabs.map((t) => (
           <a href={t.href} aria-current={t.match(here) ? 'page' : undefined}>
             <Icon name={t.icon} /><T zh={t.zh} en={t.en} />
           </a>
         ))}
+      </nav>
+      <nav class="side-nav side-find" aria-label="Find / 查找">
+        <a href={url('search/')} aria-current={here.startsWith(url('search/')) ? 'page' : undefined}><Icon name="search" /><T zh="搜索" en="Search" /></a>
+        <a href={url('books/')} aria-current={here.startsWith(url('books/')) ? 'page' : undefined}><Icon name="book" /><T zh="按书卷找课" en="By book" /></a>
       </nav>
       <div class="side-tracks">
         <p class="side-label"><T zh="学习路径" en="Learning paths" /></p>
@@ -93,9 +97,12 @@ const tabs = [
       {back
         ? <a class="topbar-back" href={back.href}><Icon name="left" /><span>{typeof back.label === 'string' ? back.label : <T zh={back.label.zh} en={back.label.en} />}</span></a>
         : <a class="topbar-brand" href={url('')}><img src={url('icons/icon.svg')} alt="" width="28" height="28" /><T zh={APP.name.zh} en={APP.name.en} /></a>}
+      <span class="topbar-tools">
+      <a class="topbar-icon" href={url('search/')} aria-label="搜索 / Search"><Icon name="search" size={22} /></a>
       <button type="button" class="lang-cycle" data-cycle-lang aria-label="切换语言 / Switch language">
         <Icon name="lang" size={20} /><span data-lang-label>中文</span>
       </button>
+      </span>
     </header>
 
     <main id="main" class:list={['main', { wide }]}>

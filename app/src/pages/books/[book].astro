@@ -1,0 +1,96 @@
+---
+import AppLayout from '../../layouts/AppLayout.astro';
+import Bi from '../../components/Bi.astro';
+import T from '../../components/T.astro';
+import Icon from '../../components/Icon.astro';
+import { loadTracks, lessonUrl, url, type LessonEntry } from '../../lib/content';
+import { BOOKS, buildBookIndex, type BookIndex } from '../../lib/bible';
+
+export async function getStaticPaths() {
+  const index = buildBookIndex(await loadTracks());
+  return BOOKS.map((b, i) => ({ params: { book: b.slug }, props: { entry: index.get(b.slug)!, prev: BOOKS[i - 1], next: BOOKS[i + 1] } }));
+}
+const { entry, prev, next } = Astro.props as { entry: BookIndex; prev?: (typeof BOOKS)[number]; next?: (typeof BOOKS)[number] };
+const b = entry.book;
+const tracks = await loadTracks();
+const trackTitle = (l: LessonEntry) => tracks.find((t) => t.id === l.id.split('/')[0])!.data.title;
+const chapters = Array.from({ length: b.chapters }, (_, i) => i + 1);
+const readingLessons = [...new Set([...entry.readings.values()].flat())];
+const firstChapter = (l: LessonEntry) => Math.min(...[...entry.readings.entries()].filter(([, ls]) => ls.includes(l)).map(([c]) => c));
+readingLessons.sort((a, z) => firstChapter(a) - firstChapter(z));
+const citedChapters = [...entry.cited.keys()].sort((a, z) => a - z);
+const unit = b.slug === 'psalms' ? { zh: '篇', en: 'Psalm' } : { zh: '章', en: 'ch.' };
+---
+<AppLayout title={`${b.zh} · 按书卷找课`} description={`${b.zh}：导读、逐章读，以及讲到这卷书的课`} back={{ href: url('books/'), label: { zh: '书卷', en: 'Books' } }}>
+  <article class="lesson book-page">
+    <header class="lesson-head">
+      <p class="crumbs"><a href={url('books/')}><T zh="按书卷找课" en="Lessons by book" /></a></p>
+      <h1><T zh={b.zh} en={b.en} /></h1>
+      <p class="lead">
+        <T
+          zh={`共 ${b.chapters} ${unit.zh}，其中 ${entry.readings.size} ${unit.zh}有逐章读经课。`}
+          en={`${b.chapters} chapters; ${entry.readings.size} have a chapter-reading lesson.`}
+        />
+      </p>
+    </header>
+
+    {entry.guides.length + entry.parts.length > 0 && (
+      <section class="further">
+        <h2 class="block-title"><Icon name="book" size={18} /><T zh="先看全貌" en="Start with the whole book" /></h2>
+        <ul>
+          {[...entry.guides, ...entry.parts].map((l) => (
+            <li><a href={lessonUrl(l)}><span class="further-copy"><strong class="further-label"><Bi text={l.data.title} /></strong><small class="further-why muted"><Bi text={trackTitle(l)} /> · <T zh={`${l.data.minutes} 分钟`} en={`${l.data.minutes} min`} /></small></span><Icon name="right" size={14} /></a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <section>
+      <h2 class="block-title"><Icon name="path" size={18} /><T zh="逐章" en="Chapter by chapter" /></h2>
+      <ol class="chapter-grid" aria-label="Chapters">
+        {chapters.map((c) => {
+          const l = entry.readings.get(c)?.[0];
+          const also = entry.cited.has(c);
+          return (
+            <li>
+              {l
+                ? <a class="chapter has-reading" href={lessonUrl(l)} data-lesson-node={l.id} title={l.data.title.zh}>{c}</a>
+                : also
+                  ? <a class="chapter has-cited" href={`#c${c}`}>{c}</a>
+                  : <span class="chapter">{c}</span>}
+            </li>
+          );
+        })}
+      </ol>
+      <p class="muted small"><T zh="深色格子：这一章有逐章读经课。浅色格子：别的课读到过这一章，见下面的列表。" en="Dark squares have a chapter-reading lesson. Light squares are read in other lessons, listed below." /></p>
+      {readingLessons.length > 0 && (
+        <div class="further"><ul>
+          {readingLessons.map((l) => (
+            <li><a href={lessonUrl(l)} data-lesson-node={l.id}><span class="further-copy"><strong class="further-label"><Bi text={l.data.title} /></strong></span><Icon name="right" size={14} /></a></li>
+          ))}
+        </ul></div>
+      )}
+    </section>
+
+    {citedChapters.length > 0 && (
+      <section class="further cited-list">
+        <h2 class="block-title"><Icon name="sparkle" size={18} /><T zh="读到这卷书的其他课" en="Other lessons that read from this book" /></h2>
+        {citedChapters.map((c) => (
+          <div id={`c${c}`} class="cited-chapter">
+            <h3><T zh={`第 ${c} ${unit.zh}`} en={`${b.slug === 'psalms' ? 'Psalm' : 'Chapter'} ${c}`} /></h3>
+            <ul>
+              {entry.cited.get(c)!.map((l) => (
+                <li><a href={lessonUrl(l)}><span class="further-copy"><strong class="further-label"><Bi text={l.data.title} /></strong><small class="further-why muted"><Bi text={trackTitle(l)} /></small></span><Icon name="right" size={14} /></a></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+    )}
+
+    <nav class="pager">
+      {prev ? <a href={url(`books/${prev.slug}/`)}><Icon name="left" size={18} /><span><T zh={prev.zh} en={prev.en} /></span></a> : <span></span>}
+      {next ? <a href={url(`books/${next.slug}/`)} class="right"><span><T zh={next.zh} en={next.en} /></span><Icon name="right" size={18} /></a> : <span></span>}
+    </nav>
+  </article>
+</AppLayout>

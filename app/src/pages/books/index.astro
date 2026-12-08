@@ -1,0 +1,40 @@
+---
+import AppLayout from '../../layouts/AppLayout.astro';
+import T from '../../components/T.astro';
+import { loadTracks, url } from '../../lib/content';
+import { BOOKS, GROUPS, buildBookIndex } from '../../lib/bible';
+const index = buildBookIndex(await loadTracks());
+const count = (slug: string) => {
+  const x = index.get(slug)!;
+  const ids = new Set<string>();
+  [...x.guides, ...x.parts, ...[...x.readings.values()].flat(), ...[...x.cited.values()].flat()].forEach((l) => ids.add(l.id));
+  return { lessons: ids.size, read: x.readings.size };
+};
+---
+<AppLayout title="按书卷找课" description="圣经 66 卷，每一卷有哪些课" wide>
+  <header class="page-head">
+    <h1><T zh="按书卷找课" en="Find lessons by book" /></h1>
+    <p class="muted"><T zh="圣经 66 卷。点开一卷，看它的导读、分段读、逐章读，以及讲到它的其他课。" en="The 66 books of the Bible. Open one to see its guide, part-by-part readings, chapter readings, and other lessons that draw on it." /></p>
+  </header>
+  {GROUPS.map((g) => (
+    <section class="book-group">
+      <h2><T zh={g.zh} en={g.en} /></h2>
+      <ul class="book-grid">
+        {BOOKS.filter((b) => b.group === g.id).map((b) => {
+          const c = count(b.slug);
+          return (
+            <li>
+              <a class="book-card" href={url(`books/${b.slug}/`)}>
+                <strong><T zh={b.zh} en={b.en} /></strong>
+                <small class="muted">
+                  <T zh={`${c.lessons} 课`} en={`${c.lessons} lessons`} />
+                  {c.read > 0 && <> · <T zh={`逐章 ${c.read}/${b.chapters}`} en={`chapters ${c.read}/${b.chapters}`} /></>}
+                </small>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  ))}
+</AppLayout>

@@ -31,15 +31,17 @@ const d = track.data;
   <ol class="units">
     {track.units.map((unit, ui) => (
       <li class="unit">
-        <div class="unit-head" data-unit-progress={`${track.id}:${unit.id}`}>
+        <details class="unit-body">
+        <summary class="unit-head" data-unit-progress={`${track.id}:${unit.id}`}>
           <span class="unit-num">{String(ui + 1).padStart(2, '0')}</span>
           <div>
             <h2><Bi text={unit.title} /></h2>
-            {unit.summary && <p class="muted"><Bi text={unit.summary} /></p>}
+            {unit.summary && <p class="muted unit-summary"><Bi text={unit.summary} /></p>}
+            <p class="muted small unit-count"><T zh={`${unit.lessons.filter((l) => l.data.status === 'published').length} 课 · 点开看课程`} en={`${unit.lessons.filter((l) => l.data.status === 'published').length} lessons · open to see them`} /></p>
           </div>
           <span class="unit-bar" aria-hidden="true"><span></span></span>
           <small class="unit-label" data-unit-label></small>
-        </div>
+        </summary>
         <ol class="path">
           {unit.lessons.map((l) =>
             l.data.status === 'published' ? (
@@ -49,7 +51,6 @@ const d = track.data;
                   <span class="node-card">
                     <span class="node-text">
                       <strong><Bi text={l.data.title} /></strong>
-                      <small class="muted"><Bi text={l.data.summary} /></small>
                     </span>
                     <span class="node-time"><T zh={`${l.data.minutes} 分钟`} en={`${l.data.minutes} min`} /></span>
                   </span>
@@ -84,6 +85,7 @@ const d = track.data;
           )}
           {unit.lessons.length === 0 && <li class="node planned"><div><span class="node-dot"></span><span class="node-card"><span class="node-text muted"><T zh="本单元的课程筹备中" en="Lessons for this unit are coming" /></span></span></div></li>}
         </ol>
+        </details>
       </li>
     ))}
   </ol>

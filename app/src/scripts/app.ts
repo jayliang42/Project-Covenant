@@ -101,6 +101,7 @@ document.addEventListener('click', (e) => {
 });
 
 // ---------- progress everywhere ----------
+let openedCurrent = false;
 function renderProgress(s: State) {
   for (const t of data.tracks) {
     const done = doneIn(t, s);
@@ -126,9 +127,11 @@ function renderProgress(s: State) {
       $$(`[data-lesson-node="${l.id}"]`).forEach((el) => {
         el.classList.toggle('done', Boolean(s.completed[l.id]));
         el.classList.toggle('current', next?.id === l.id);
+        if (next?.id === l.id && !openedCurrent) el.closest<HTMLDetailsElement>('details.unit-body')?.setAttribute('open', '');
       });
     }
   }
+  if (data.tracks.length) openedCurrent = true;
   const lessons = data.tracks.flatMap((x) => x.lessons).filter((l) => s.completed[l.id]);
   const noteKeys = Object.keys(s.notes || {}).filter((k) => s.notes[k]?.trim());
   const stat = (k: string, v: number) => $$(`[data-stat="${k}"]`).forEach((el) => (el.textContent = String(v)));
@@ -349,6 +352,95 @@ function setupQuizzes() {
   });
 }
 
+
+// ---------- search ----------
+function setupSearch() {
+  const input = document.querySelector<HTMLInputElement>('[data-search-input]');
+  const list = document.querySelector<HTMLElement>('[data-search-results]');
+  const status = document.querySelector<HTMLElement>('[data-search-status]');
+  if (!input || !list) return;
+  document.querySelector('[data-search-form]')?.addEventListener('submit', (e) => e.preventDefault());
+  type Row = [string, string, string, string];
+  let rows: Map<string, Row> | undefined;
+  const norm = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
+  const run = async () => {
+    const q = norm(input.value);
+    history.replaceState(null, '', q ? `?q=${encodeURIComponent(input.value.trim())}` : location.pathname);
+    if (!q) {
+      list.innerHTML = '';
+      if (status) status.textContent = '';
+      return;
+    }
+    rows ??= new Map((await getJson<Row[]>('data/search.json')).map((r) => [r[0], r]));
+    if (norm(input.value) !== q) return;
+    const terms = q.split(' ');
+    const hits: { l: LessonInfo; t: TrackInfo; score: number; sum: Text }[] = [];
+    for (const t of data.tracks) {
+      for (const l of t.lessons) {
+        const r = rows.get(l.id);
+        const title = norm(`${l.title.zh} ${l.title.en || ''}`);
+        const refs = norm(r?.[3] || '');
+        const body = norm(`${r?.[1] || ''} ${r?.[2] || ''}`);
+        let score = 0;
+        for (const term of terms) {
+          const s = title.includes(term) ? 5 : refs.includes(term) ? 3 : body.includes(term) ? 1 : 0;
+          if (!s) { score = 0; break; }
+          score += s;
+        }
+        if (title.includes(q) || refs.includes(q)) score += 4;
+        if (score) hits.push({ l, t, score, sum: { zh: r?.[1] || '', en: r?.[2] || '' } });
+      }
+    }
+    hits.sort((a, b) => b.score - a.score);
+    if (status) status.innerHTML = hits.length ? ui(`找到 ${hits.length} 课${hits.length > 60 ? '，显示前 60 课' : ''}`, `${hits.length} lessons${hits.length > 60 ? ', showing the first 60' : ''}`) : ui('没有找到。换一个词试试，或者按书卷找。', 'Nothing found. Try another word, or browse by book.');
+    list.innerHTML = hits
+      .slice(0, 60)
+      .map(
+        ({ l, t, sum }) => `<li><a class="search-hit" href="${l.url}">
+          <strong>${bi(l.title)}</strong>
+          <small class="muted">${bi(sum)}</small>
+          <span class="question-cta" style="--accent:${esc(t.color)}">${bi(t.title)} · ${ui(`约 ${l.minutes} 分钟`, `${l.minutes} min`)}</span>
+        </a></li>`,
+      )
+      .join('');
+  };
+  let timer: number | undefined;
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = window.setTimeout(run, 160);
+  });
+  const initial = new URLSearchParams(location.search).get('q');
+  if (initial) input.value = initial;
+  if (input.value) run();
+  else input.focus();
+}
+
+// ---------- unit review: a short random set instead of every question ----------
+function setupReviewSample() {
+  const box = document.querySelector<HTMLElement>('[data-review-sample]');
+  if (!box) return;
+  const size = Number(box.dataset.reviewSample) || 10;
+  const all = $$('[data-quiz]', box);
+  if (all.length <= size) return;
+  const draw = () => {
+    const done = store.get().completed;
+    const pool = all.slice().sort(() => Math.random() - 0.5);
+    // Questions from lessons the reader has finished come first.
+    pool.sort((a, b) => Number(Boolean(done[b.dataset.lesson || ''])) - Number(Boolean(done[a.dataset.lesson || ''])));
+    const pick = new Set(pool.slice(0, size));
+    let n = 0;
+    all.forEach((q) => {
+      q.hidden = !pick.has(q);
+      q.classList.remove('answered-right', 'answered-wrong');
+      $$<HTMLButtonElement>('[data-option]', q).forEach((o) => { o.disabled = false; o.classList.remove('correct', 'wrong'); });
+      q.querySelector('[data-quiz-result]')?.setAttribute('hidden', '');
+      if (pick.has(q)) { const num = q.querySelector('.quiz-n'); if (num) num.textContent = String(++n); }
+    });
+  };
+  draw();
+  document.querySelector('[data-review-again]')?.addEventListener('click', () => { draw(); box.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+}
+
 // ---------- me page ----------
 function setupMe() {
   document.querySelector('[data-export]')?.addEventListener('click', () => {
@@ -436,7 +528,10 @@ loadCourse()
   .then(() => {
     store.subscribe(renderAll);
     renderAll(store.get());
+    setupSearch();
+    if (!document.querySelector('details.unit-body[open]')) document.querySelector('details.unit-body')?.setAttribute('open', '');
   });
+setupReviewSample();
 setupLesson();
 setupQuizzes();
 setupMe();

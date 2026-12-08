@@ -1,0 +1,18 @@
+---
+import AppLayout from '../layouts/AppLayout.astro';
+import T from '../components/T.astro';
+import { url } from '../lib/content';
+---
+<AppLayout title="搜索" description="按标题、摘要和经文出处搜索课程">
+  <header class="page-head">
+    <h1><T zh="搜索" en="Search" /></h1>
+    <p class="muted"><T zh="搜标题、摘要和经文出处。例如：饶恕、罗马书 8、Psalm 23。" en="Search titles, summaries and Scripture references. For example: forgive, Romans 8, 诗篇 23." /></p>
+  </header>
+  <form class="search-form" role="search" data-search-form>
+    <label class="visually-hidden" for="q">搜索 / Search</label>
+    <input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="搜索课程 / Search lessons" data-search-input />
+  </form>
+  <p class="muted small" data-search-status aria-live="polite"></p>
+  <ol class="search-results" data-search-results></ol>
+  <p class="muted small"><a href={url('books/')}><T zh="也可以按书卷找课" en="Or find lessons by book" /></a></p>
+</AppLayout>

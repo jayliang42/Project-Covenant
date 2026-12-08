@@ -2,7 +2,7 @@
 import AppLayout from '../../layouts/AppLayout.astro';
 import TrackCard from '../../components/TrackCard.astro';
 import T from '../../components/T.astro';
-import { loadTracks } from '../../lib/content';
+import { loadTracks, url } from '../../lib/content';
 const tracks = await loadTracks();
 ---
 <AppLayout title="学习路径" wide>
@@ -13,4 +13,8 @@ const tracks = await loadTracks();
   <div class="track-grid">
     {tracks.map((t) => <TrackCard track={t} />)}
   </div>
+  <section class="find-row">
+    <a class="card find-card" href={url('books/')}><strong><T zh="按书卷找课" en="Find lessons by book" /></strong><small class="muted"><T zh="想读某一卷书？看它有哪些课。" en="Want to read one book? See its lessons." /></small></a>
+    <a class="card find-card" href={url('search/')}><strong><T zh="搜索" en="Search" /></strong><small class="muted"><T zh="按标题、摘要和经文出处找课。" en="Find lessons by title, summary or Scripture reference." /></small></a>
+  </section>
 </AppLayout>

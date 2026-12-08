@@ -4,7 +4,9 @@ import AppLayout from '../../layouts/AppLayout.astro';
 import Bi from '../../components/Bi.astro';
 import T from '../../components/T.astro';
 import Icon from '../../components/Icon.astro';
-import { loadTracks, artUrl, lessonUrl, trackUrl, reviewUrl, passageUrl, libraryUrl, type LessonEntry, type TrackNode } from '../../lib/content';
+import { loadTracks, artUrl, lessonUrl, trackUrl, reviewUrl, passageUrl, libraryUrl, url, type LessonEntry, type TrackNode } from '../../lib/content';
+import { booksOfLesson, buildBookIndex, readingScope } from '../../lib/bible';
+import { RELATED_BRIDGES } from '../../data/related';
 
 export async function getStaticPaths() {
   const tracks = await loadTracks();
@@ -15,14 +17,40 @@ export async function getStaticPaths() {
     })),
   );
 }
-const { lesson, track, prev, next, index } = Astro.props as {
-  lesson: LessonEntry; track: TrackNode; prev?: LessonEntry; next?: LessonEntry; index: number;
+const { lesson, track, prev, next } = Astro.props as {
+  lesson: LessonEntry; track: TrackNode; prev?: LessonEntry; next?: LessonEntry; index?: number;
 };
 const d = lesson.data;
 const unit = track.units.find((u) => u.id === d.unit)!;
 const { Content } = await render(lesson);
 const unitDone = unit.lessons.filter((l) => l.data.status === 'published');
 const endsUnit = unitDone.length > 1 && unitDone[unitDone.length - 1].id === lesson.id;
+const unitIndex = unitDone.findIndex((l) => l.id === lesson.id);
+
+// Where this lesson sits in the Bible, and the lessons that go with it.
+const allTracks = await loadTracks();
+const byId = new Map(allTracks.flatMap((t) => t.path.map((l) => [l.id, { lesson: l, track: t }] as const)));
+const books = booksOfLesson(lesson).slice(0, 3);
+const scope = readingScope(lesson);
+const related: { lesson: LessonEntry; reason: { zh: string; en?: string } }[] = [];
+const addRelated = (l: LessonEntry | undefined, reason: { zh: string; en?: string }) => {
+  if (l && l.id !== lesson.id && !related.some((r) => r.lesson.id === l.id)) related.push({ lesson: l, reason });
+};
+if (scope) {
+  const idx = buildBookIndex(allTracks).get(scope.book.slug)!;
+  const chapters = [...idx.readings.keys()].sort((a, b) => a - b);
+  const before = chapters.filter((c) => c < scope.from).pop();
+  const after = chapters.find((c) => c > scope.to);
+  if (before) addRelated(idx.readings.get(before)![0], { zh: `${scope.book.zh} 上一课`, en: `Earlier in ${scope.book.en}` });
+  if (after) addRelated(idx.readings.get(after)![0], { zh: `${scope.book.zh} 下一课`, en: `Next in ${scope.book.en}` });
+  idx.guides.forEach((g) => addRelated(g, { zh: '这卷书的导读', en: 'Guide to this book' }));
+}
+for (const b of RELATED_BRIDGES[lesson.id] || []) {
+  const [kind] = b.reason.zh.split(' · ');
+  const [kindEn] = (b.reason.en || '').split(' · ');
+  addRelated(byId.get(b.id)?.lesson, { zh: kind, en: kindEn || undefined });
+}
+const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
 ---
 <AppLayout title={d.title.zh} description={d.summary.zh} accent={track.data.color} back={{ href: trackUrl(track.id), label: track.data.title }}>
   <div class="read-progress" aria-hidden="true"></div>
@@ -37,7 +65,8 @@ const endsUnit = unitDone.length > 1 && unitDone[unitDone.length - 1].id === les
       <p class="lead"><Bi text={d.summary} /></p>
       <p class="lesson-meta">
         <span><Icon name="clock" size={16} /><T zh={`约 ${d.minutes} 分钟`} en={`${d.minutes} min read`} /></span>
-        <span><T zh={`第 ${index + 1} / ${track.path.length} 课`} en={`Lesson ${index + 1} of ${track.path.length}`} /></span>
+        <span><T zh={`本单元第 ${unitIndex + 1} / ${unitDone.length} 课`} en={`Lesson ${unitIndex + 1} of ${unitDone.length} in this unit`} /></span>
+        {books.map((b) => <a class="book-chip" href={url(`books/${b.slug}/`)}><T zh={b.zh} en={b.en} /></a>)}
         {d.review === 'draft'
           ? <span class="badge draft" title="AI draft; not human reviewed"><T zh="草稿 · 待人工审阅" en="Draft · not yet reviewed" /></span>
           : d.review === 'checked'
@@ -173,6 +202,25 @@ const endsUnit = unitDone.length > 1 && unitDone[unitDone.length - 1].id === les
             <Icon name="right" />
           </a>}
     </section>
+
+    {related.length > 0 && (
+      <section class="further related">
+        <h2 class="block-title"><Icon name="sparkle" size={18} /><T zh="相关课程" en="Related lessons" /></h2>
+        <ul>
+          {related.slice(0, 8).map((r) => (
+            <li>
+              <a href={lessonUrl(r.lesson)}>
+                <span class="further-copy">
+                  <strong class="further-label"><Bi text={r.lesson.data.title} /></strong>
+                  <small class="further-why muted"><T zh={r.reason.zh} en={r.reason.en || r.reason.zh} /> · <Bi text={trackTitleOf(r.lesson)} /></small>
+                </span>
+                <Icon name="right" size={14} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
 
     <nav class="pager">
       {prev ? <a href={lessonUrl(prev)} data-prev-lesson><Icon name="left" size={18} /><span><Bi text={prev.data.title} /></span></a> : <span></span>}
