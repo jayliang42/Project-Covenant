@@ -3754,7 +3754,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/60-love', reason: { zh: '读深一点 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Going deeper · Love is patient: reading 1 Corinthians 13" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
     { id: 'deeper/40-spiritual-gifts-today', reason: { zh: '相关一课 · 属灵恩赐今天还有吗？方言、预言和医病', en: "Related lesson · Are the spiritual gifts still given today? Tongues, prophecy, and healing" } },
-    { id: 'deeper/450-2-corinthians-1', reason: { zh: '接着读 · 读哥林多后书 1 章：赐各样安慰的神', en: "Next · Reading 2 Corinthians 1: the God of all comfort" } },
+    { id: 'deeper/463-1-corinthians-15', reason: { zh: '接着读 · 读哥林多前书 15 章：基督已经从死里复活', en: "Next · Reading 1 Corinthians 15: Christ has been raised from the dead" } },
   ],
   'deeper/324-the-seven-virtues': [
     { id: 'deeper/171-descended-to-the-dead', reason: { zh: '接着读 · “降在阴间”：使徒信经里一句有争议的话', en: "Next · “He descended to the dead”: a disputed line in the Apostles' Creed" } },
@@ -4900,6 +4900,15 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
     { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
     { id: 'new/59-shame', reason: { zh: '相关一课 · 羞耻感：神怎样遮盖和医治', en: "Related lesson · Shame: how God covers and heals" } },
+  ],
+  'deeper/463-1-corinthians-15': [
+    { id: 'deeper/450-2-corinthians-1', reason: { zh: '接着读 · 读哥林多后书 1 章：赐各样安慰的神', en: "Next · Reading 2 Corinthians 1: the God of all comfort" } },
+    { id: 'deeper/67-guide-1-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多前书', en: "Background · Book guide: 1 Corinthians" } },
+    { id: 'seeking/09-did-jesus-rise', reason: { zh: '相关问题 · 耶稣真的复活了吗？历史学家怎样看证据', en: "Related question · Did Jesus really rise? How historians look at the evidence" } },
+    { id: 'new/14-forgiveness-resurrection-and-life-everlasting', reason: { zh: '相关一课 · 我信罪得赦免，我信身体复活，我信永生', en: "Related lesson · I believe in the forgiveness of sins, the resurrection of the body, and the life everlasting" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+    { id: 'deeper/266-romans-5', reason: { zh: '读深一点 · 读罗马书 5 章：因信称义，就得与神相和', en: "Going deeper · Reading Romans 5: justified by faith, we have peace with God" } },
+    { id: 'seeking/25-what-happens-after-death', reason: { zh: '相关问题 · 人死了以后会怎样？', en: "Related question · What happens after we die?" } },
   ],
 };
 
