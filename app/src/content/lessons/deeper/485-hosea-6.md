@@ -6,7 +6,7 @@ summary:
   zh: "何西阿书 6 章以一段归回的呼召开始：“来吧，我们归向耶和华！他撕裂我们，也必医治。”“我们务要认识耶和华，竭力追求认识他。”神却叹息说，百姓的良善“如同早晨的云雾，又如速散的甘露”。他说：“我喜爱良善，不喜爱祭祀；喜爱认识神，胜于燔祭。”耶稣后来两次引用这句话。本课一段一段地读这一章。"
   en: "Hosea 6 opens with a call to return: “Come! Let’s return to Yahweh; for he has torn us to pieces, and he will heal us.” “Let’s acknowledge Yahweh. Let’s press on to know Yahweh.” Yet God laments that the people's love “is like a morning cloud, and like the dew that disappears early.” He says, “For I desire mercy, and not sacrifice; and the knowledge of God more than burnt offerings.” Jesus later quoted this line twice. This lesson reads the chapter section by section."
 unit: reading-books
-order: 96
+order: 97
 minutes: 6
 status: published
 review: checked

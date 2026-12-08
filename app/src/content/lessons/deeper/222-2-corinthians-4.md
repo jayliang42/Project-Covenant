@@ -6,7 +6,7 @@ summary:
   zh: "“我们有这宝贝放在瓦器里，要显明这莫大的能力是出于神，不是出于我们。”保罗在哥林多后书 4 章讲福音的光，也讲传福音的人有多软弱：四面受敌，心里作难，遭逼迫，打倒了。可是他说：“我们不丧胆。外体虽然毁坏，内心却一天新似一天。”本课一段一段地读这一章，看软弱的器皿怎样盛装神的荣耀。"
   en: "“But we have this treasure in clay vessels.” In 2 Corinthians 4 Paul speaks of the light of the gospel, and of how weak its messengers are: pressed on every side, perplexed, pursued, struck down. Yet he says, “Therefore we don’t faint,” for “though our outward man is decaying, yet our inward man is renewed day by day.” This lesson reads the chapter section by section and sees how fragile vessels carry the glory of God."
 unit: reading-books
-order: 158
+order: 159
 minutes: 7
 status: published
 review: checked

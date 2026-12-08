@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚书 42 章开头说：“看哪，我的仆人─我所扶持所拣选、心里所喜悦的！”这位仆人要将公理传给外邦，可是他“不喧嚷，不扬声”，“压伤的芦苇，他不折断；将残的灯火，他不吹灭”。神要使他“作外邦人的光，开瞎子的眼，领被囚的出牢狱”。马太福音说，这段话应验在耶稣身上。本课一段一段地读这一章。"
   en: "Isaiah 42 opens, “Behold, my servant, whom I uphold, my chosen, in whom my soul delights.” This servant will bring justice to the nations, yet “He will not shout, nor raise his voice”; “He won’t break a bruised reed. He won’t quench a dimly burning wick.” God will make him “a light for the nations, to open the blind eyes, to bring the prisoners out of the dungeon.” Matthew says these words were fulfilled in Jesus. This lesson reads the chapter section by section."
 unit: reading-books
-order: 76
+order: 77
 minutes: 7
 status: published
 review: checked

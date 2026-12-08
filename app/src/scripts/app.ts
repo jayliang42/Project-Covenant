@@ -4970,12 +4970,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
   ],
   'deeper/472-isaiah-25-26': [
-    { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
     { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
     { id: 'curious/161-the-great-banquet', reason: { zh: '相关一课 · 大筵席的比喻：“请来吧！样样都齐备了”', en: "Related lesson · The parable of the great banquet: “Come, for everything is ready now”" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
     { id: 'deeper/463-1-corinthians-15', reason: { zh: '读深一点 · 读哥林多前书 15 章：基督已经从死里复活', en: "Going deeper · Reading 1 Corinthians 15: Christ has been raised from the dead" } },
+    { id: 'deeper/518-isaiah-35', reason: { zh: '接着读 · 读以赛亚书 35 章：旷野开花，圣路上的归回', en: "Next · Reading Isaiah 35: the desert in bloom, the return on the Holy Way" } },
   ],
   'deeper/473-matthew-18': [
     { id: 'deeper/71-guide-matthew', reason: { zh: '背景 · 逐卷导读：马太福音', en: "Background · Book guide: Matthew" } },
@@ -5278,6 +5278,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
     { id: 'curious/119-the-paralysed-man', reason: { zh: '相关一课 · 从房顶缒下来的瘫子：朋友的信心和赦罪的权柄', en: "Related lesson · The paralysed man let down through the roof: friends' faith and the authority to forgive" } },
     { id: 'deeper/245-tax-collectors', reason: { zh: '背景 · 税吏：被看作罪人的同胞', en: "Background · Tax collectors: neighbours counted as sinners" } },
+  ],
+  'deeper/518-isaiah-35': [
+    { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
+    { id: 'deeper/298-matthew-11', reason: { zh: '相关一课 · 读马太福音 11 章：那将要来的是你吗？凡劳苦担重担的人可以到我这里来', en: "Related lesson · Reading Matthew 11: are you the one who comes? Come to me, all who labour" } },
+    { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
   ],
 };
 
