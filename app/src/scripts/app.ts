@@ -4835,7 +4835,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'seeking/36-the-bible-and-slavery', reason: { zh: '相关问题 · 圣经支持奴隶制吗？', en: "Related question · Does the Bible support slavery?" } },
     { id: 'deeper/439-the-mission-of-the-church', reason: { zh: '相关一课 · 教会的使命：敬拜、作门徒、作见证和服事', en: "Related lesson · The mission of the church: worship, discipleship, witness, and service" } },
-    { id: 'deeper/457-1-peter-4', reason: { zh: '接着读 · 读彼得前书 4 章：彼此切实相爱，火炼的试验不要以为奇怪', en: "Next · Reading 1 Peter 4: love one another earnestly; do not be surprised at the fiery trial" } },
+    { id: 'deeper/498-1-peter-3', reason: { zh: '接着读 · 读彼得前书 3 章：常作准备，回答心中盼望的缘由', en: "Next · Reading 1 Peter 3: always ready to give a reason for your hope" } },
   ],
   'deeper/455-hebrews-13': [
     { id: 'deeper/223-james-1', reason: { zh: '接着读 · 读雅各书 1 章：在试炼中喜乐，要行道', en: "Next · Reading James 1: joy in trials, and doing the word" } },
@@ -5151,6 +5151,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/186-melchizedek', reason: { zh: '读深一点 · 麦基洗德：从创世记到希伯来书的王和祭司', en: "Going deeper · Melchizedek: the king and priest from Genesis to Hebrews" } },
     { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
     { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '相关问题 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Related question · What is the “unforgivable sin”? Could I have committed it?" } },
+  ],
+  'deeper/498-1-peter-3': [
+    { id: 'deeper/457-1-peter-4', reason: { zh: '接着读 · 读彼得前书 4 章：彼此切实相爱，火炼的试验不要以为奇怪', en: "Next · Reading 1 Peter 4: love one another earnestly; do not be surprised at the fiery trial" } },
+    { id: 'new/12-sharing-your-faith', reason: { zh: '动手做 · 怎样和别人谈自己的信仰', en: "Try it · How to talk with others about your faith" } },
+    { id: 'deeper/41-women-in-ministry', reason: { zh: '读深一点 · 女性在教会中的服事：几种看法', en: "Going deeper · Women in church ministry: several views" } },
+    { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
+    { id: 'new/05-baptism-and-communion', reason: { zh: '相关一课 · 洗礼、圣餐与教会生活', en: "Related lesson · Baptism, Communion, and life in the church" } },
   ],
 };
 
