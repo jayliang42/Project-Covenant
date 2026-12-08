@@ -6,7 +6,7 @@ summary:
   zh: "提摩太前书 4 章先警告有人会禁止嫁娶、禁戒食物，保罗却说：“凡神所造的物都是好的，若感谢着领受，就没有一样可弃的。”他劝提摩太“在敬虔上操练自己”，因为“操练身体，益处还少；惟独敬虔，凡事都有益处”。他又说：“不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样。”本课一段一段地读这一章。"
   en: "1 Timothy 4 first warns of people who forbid marriage and certain foods, but Paul says, “For every creature of God is good, and nothing is to be rejected, if it is received with thanksgiving.” He urges Timothy to “Exercise yourself toward godliness,” for “bodily exercise has some value, but godliness has value in all things.” He adds, “Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 184
+order: 185
 minutes: 6
 status: published
 review: checked

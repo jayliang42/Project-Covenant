@@ -4772,10 +4772,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/67-ezekiel', reason: { zh: '背景 · 以西结：被掳之地的异象和枯骨复活', en: "Background · Ezekiel: visions in exile and dry bones that live" } },
   ],
   'deeper/444-amos-5': [
-    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
     { id: 'curious/64-amos-and-micah', reason: { zh: '背景 · 阿摩司和弥迦：神向你所要的是什么', en: "Background · Amos and Micah: what God requires of you" } },
     { id: 'deeper/196-the-city-gate', reason: { zh: '背景 · 城门：审判、买卖和聚会的地方', en: "Background · The city gate: a place of justice, trade, and gathering" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
+    { id: 'deeper/519-jonah-4', reason: { zh: '接着读 · 读约拿书 4 章：我岂能不爱惜呢？', en: "Next · Reading Jonah 4: should I not be concerned?" } },
   ],
   'deeper/445-isaiah-11': [
     { id: 'deeper/130-the-anointed-thread', reason: { zh: '读深一点 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Going deeper · The anointed thread: priest, king, prophet, and “Christ”" } },
@@ -5283,6 +5283,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
     { id: 'deeper/298-matthew-11', reason: { zh: '相关一课 · 读马太福音 11 章：那将要来的是你吗？凡劳苦担重担的人可以到我这里来', en: "Related lesson · Reading Matthew 11: are you the one who comes? Come to me, all who labour" } },
     { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
+  ],
+  'deeper/519-jonah-4': [
+    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
+    { id: 'curious/28-jonah', reason: { zh: '背景 · 约拿：一个不愿意去的先知', en: "Background · Jonah: the prophet who did not want to go" } },
+    { id: 'deeper/381-the-mercy-of-god', reason: { zh: '读深一点 · 神的怜悯：有怜悯有恩典，不轻易发怒', en: "Going deeper · The mercy of God: merciful and gracious, slow to anger" } },
+    { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
   ],
 };
 

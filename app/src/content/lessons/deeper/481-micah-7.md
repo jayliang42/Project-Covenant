@@ -6,7 +6,7 @@ summary:
   zh: "弥迦书最后一章先是先知的哀叹：“地上虔诚人灭尽”，连家里的人也彼此为敌。可是他说：“至于我，我要仰望耶和华，要等候那救我的神。”“我虽跌倒，却要起来；我虽坐在黑暗里，耶和华却作我的光。”全书以赞美结束：“有何神像你，赦免罪孽……不永远怀怒，喜爱施恩？……又将我们的一切罪投于深海。”本课一段一段地读这一章。"
   en: "The last chapter of Micah opens with the prophet's lament: “The godly man has perished out of the earth,” and even family members turn against one another. Yet he says, “But as for me, I will look to Yahweh. I will wait for the God of my salvation.” “When I fall, I will arise. When I sit in darkness, Yahweh will be a light to me.” The book ends in praise: “Who is a God like you, who pardons iniquity ... He doesn’t retain his anger forever, because he delights in loving kindness ... and you will cast all their sins into the depths of the sea.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 101
+order: 102
 minutes: 6
 status: published
 review: checked
