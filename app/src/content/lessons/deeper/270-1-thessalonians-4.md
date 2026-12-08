@@ -6,7 +6,7 @@ summary:
   zh: "帖撒罗尼迦教会是一个年轻的教会，有些信徒已经去世，活着的人很担心他们会怎样。保罗在 4 章先劝他们过圣洁、彼此相爱、安静做工的生活，然后说：“论到睡了的人……恐怕你们忧伤，像那些没有指望的人一样。”信徒仍会忧伤，但忧伤里有盼望。本课一段一段地读这一章。"
   en: "The Thessalonian church was young, some of its members had died, and those still living worried about them. In chapter 4 Paul first urges a life of holiness, mutual love, and quiet work, then writes, “concerning those who have fallen asleep, so that you don’t grieve like the rest, who have no hope.” Believers still grieve, but their grief holds hope. This lesson reads the chapter section by section."
 unit: reading-books
-order: 140
+order: 141
 minutes: 6
 status: published
 review: checked

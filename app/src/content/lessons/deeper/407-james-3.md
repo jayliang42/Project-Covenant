@@ -6,7 +6,7 @@ summary:
   zh: "雅各书 3 章先讲舌头：小小的嚼环能调动马的全身，小小的舵能转动大船，舌头虽小，“却能说大话”，“最小的火能点着最大的树林”。人用同一个口颂赞神，又咒诅照着神形像被造的人，“这是不应当的”。接着雅各对比两种智慧：带着嫉妒纷争的智慧，和“从上头来的智慧，先是清洁，后是和平”。本课一段一段地读这一章。"
   en: "James 3 begins with the tongue: a small bit turns a horse's whole body, a small rudder steers a large ship, and the tongue, though small, “boasts great things.” “See how a small fire can spread to a large forest!” With the same mouth people bless God and curse those made in God's image, and “these things ought not to be so.” Then James contrasts two kinds of wisdom: the kind that comes with jealousy and selfish ambition, and “the wisdom that is from above,” which “is first pure, then peaceful.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 154
+order: 155
 minutes: 7
 status: published
 review: checked

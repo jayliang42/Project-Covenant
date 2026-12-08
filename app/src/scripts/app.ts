@@ -4347,7 +4347,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/389-isaiah-61': [
     { id: 'curious/147-the-synagogue-at-nazareth', reason: { zh: '相关一课 · 拿撒勒的会堂：“主的灵在我身上”', en: "Related lesson · The synagogue at Nazareth: “The Spirit of the Lord is on me”" } },
     { id: 'deeper/130-the-anointed-thread', reason: { zh: '读深一点 · 受膏者的主线：祭司、君王、先知和“基督”', en: "Going deeper · The anointed thread: priest, king, prophet, and “Christ”" } },
-    { id: 'deeper/447-jeremiah-17', reason: { zh: '接着读 · 读耶利米书 17 章：栽于水旁的树，和比万物都诡诈的心', en: "Next · Reading Jeremiah 17: a tree planted by the waters, and a heart deceitful above all things" } },
+    { id: 'deeper/471-jeremiah-1', reason: { zh: '接着读 · 读耶利米书 1 章：我未将你造在腹中，我已晓得你', en: "Next · Reading Jeremiah 1: before I formed you in the womb, I knew you" } },
   ],
   'deeper/390-john-6': [
     { id: 'deeper/388-john-10', reason: { zh: '接着读 · 读约翰福音 10 章：我是好牧人，我的羊听我的声音', en: "Next · Reading John 10: I am the good shepherd; my sheep hear my voice" } },
@@ -4959,6 +4959,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/42-the-virgin-birth', reason: { zh: '相关问题 · 童女怀孕：圣经怎样说，学者怎样争论？', en: "Related question · The virgin birth: what Scripture says and what scholars debate" } },
     { id: 'curious/129-hannah', reason: { zh: '相关一课 · 哈拿：在耶和华面前倾心吐意', en: "Related lesson · Hannah: pouring out her soul before Yahweh" } },
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '相关一课 · 耶稣的降生：圣诞节在纪念什么？', en: "Related lesson · The birth of Jesus: what does Christmas remember?" } },
+  ],
+  'deeper/471-jeremiah-1': [
+    { id: 'deeper/447-jeremiah-17', reason: { zh: '接着读 · 读耶利米书 17 章：栽于水旁的树，和比万物都诡诈的心', en: "Next · Reading Jeremiah 17: a tree planted by the waters, and a heart deceitful above all things" } },
+    { id: 'deeper/72-guide-jeremiah', reason: { zh: '背景 · 逐卷导读：耶利米书', en: "Background · Book guide: Jeremiah" } },
+    { id: 'curious/46-jeremiah', reason: { zh: '相关一课 · 耶利米：流泪的先知和新约的应许', en: "Related lesson · Jeremiah: the weeping prophet and the promise of a new covenant" } },
+    { id: 'deeper/206-psalm-139', reason: { zh: '相关一课 · 读诗篇 139 篇：你已经鉴察我，认识我', en: "Related lesson · Reading Psalm 139: you have searched me, and you know me" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
   ],
 };
 
