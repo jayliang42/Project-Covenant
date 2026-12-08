@@ -6,7 +6,7 @@ summary:
   zh: "启示录第 1 章是整卷书的开头：这是“耶稣基督的启示”，写给亚细亚的七个教会；约翰称颂那爱我们、用自己的血使我们脱离罪恶的耶稣；他在拔摩海岛上看见一位“好像人子”的在七个金灯台中间，就仆倒在他脚前；这位按着他说：“不要惧怕！”本课一段一段地读这一章，也说明几处象征的几种理解。"
   en: "Revelation 1 opens the whole book: this is “the Revelation of Jesus Christ,” written to seven churches in Asia; John praises Jesus, who loves us and freed us from our sins by his blood; on the island of Patmos he sees “one like a son of man” among seven golden lampstands and falls at his feet; this one lays his hand on him and says, “Don’t be afraid.” This lesson reads the chapter section by section and explains several ways of understanding some of its symbols."
 unit: reading-books
-order: 193
+order: 194
 minutes: 8
 status: published
 review: checked

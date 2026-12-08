@@ -81,5 +81,5 @@ Paul then lists several concrete things:
 - “不要叫神的圣灵担忧”（弗 4:30）。<br>
   “Don’t grieve the Holy Spirit of God” (Ephesians 4:30).
 
-最后一节说：“并要以恩慈相待，存怜悯的心，彼此饶恕，正如神在基督里饶恕了你们一样。”（弗 4:32）。我们饶恕人，是因为先被神饶恕了。“饶恕得罪我的人”一课讲了饶恕，“读以弗所书 6 章：穿戴神所赐的全副军装”一课接着读下去。<br>
-The last verse says, “And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you” (Ephesians 4:32). We forgive because God first forgave us. The lesson on forgiving others discusses forgiveness, and the lesson on Ephesians 6 reads on.
+最后一节说：“并要以恩慈相待，存怜悯的心，彼此饶恕，正如神在基督里饶恕了你们一样。”（弗 4:32）。我们饶恕人，是因为先被神饶恕了。“饶恕得罪我的人”一课讲了饶恕，“读以弗所书 5 章：凭爱心行事，像光明的子女”一课接着读下去。<br>
+The last verse says, “And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you” (Ephesians 4:32). We forgive because God first forgave us. The lesson on forgiving others discusses forgiveness, and the lesson on Ephesians 5 reads on.
