@@ -5297,10 +5297,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/519-jonah-4', reason: { zh: '相关一课 · 读约拿书 4 章：我岂能不爱惜呢？', en: "Related lesson · Reading Jonah 4: should I not be concerned?" } },
   ],
   'deeper/521-mark-10': [
-    { id: 'deeper/470-luke-1', reason: { zh: '接着读 · 读路加福音 1 章：马利亚的顺服和两首赞美诗', en: "Next · Reading Luke 1: Mary's yes and two songs of praise" } },
     { id: 'curious/56-children-and-the-rich-man', reason: { zh: '相关一课 · 小孩子和有钱的人：谁能进神的国？', en: "Related lesson · The children and the rich man: who can enter God's kingdom?" } },
     { id: 'curious/120-bartimaeus', reason: { zh: '相关一课 · 瞎子巴底买：大卫的子孙啊，可怜我吧！', en: "Related lesson · Blind Bartimaeus: Son of David, have mercy on me!" } },
     { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
+    { id: 'deeper/537-mark-14', reason: { zh: '接着读 · 读马可福音 14 章：香膏、最后的晚餐和客西马尼', en: "Next · Reading Mark 14: the ointment, the Last Supper, and Gethsemane" } },
   ],
   'deeper/522-2-kings-5': [
     { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
@@ -5382,6 +5382,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/138-sayings-from-the-cross', reason: { zh: '相关一课 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Related lesson · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
     { id: 'curious/12-why-the-cross', reason: { zh: '相关问题 · 耶稣为什么死在十字架上？', en: "Related question · Why did Jesus die on a cross?" } },
     { id: 'deeper/156-pontius-pilate', reason: { zh: '背景 · 本丢·彼拉多：审判耶稣的罗马巡抚', en: "Background · Pontius Pilate: the Roman governor who tried Jesus" } },
+  ],
+  'deeper/537-mark-14': [
+    { id: 'deeper/470-luke-1', reason: { zh: '接着读 · 读路加福音 1 章：马利亚的顺服和两首赞美诗', en: "Next · Reading Luke 1: Mary's yes and two songs of praise" } },
+    { id: 'curious/141-gethsemane', reason: { zh: '相关一课 · 客西马尼园：“愿你的意旨成全”', en: "Related lesson · Gethsemane: “your desire be done”" } },
+    { id: 'curious/164-anointing-at-bethany', reason: { zh: '相关一课 · 伯大尼的香膏：“她在我身上做的是一件美事”', en: "Related lesson · The anointing at Bethany: “She has done a good work for me”" } },
+    { id: 'deeper/31-baptism-and-the-supper-across-traditions', reason: { zh: '相关问题 · 洗礼和圣餐：各传统的理解', en: "Related question · Baptism and the Lord's Supper across the traditions" } },
   ],
 };
 
