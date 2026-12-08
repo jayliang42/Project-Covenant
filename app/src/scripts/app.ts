@@ -4247,7 +4247,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/380-1-peter-5': [
     { id: 'new/30-worry-and-anxiety', reason: { zh: '动手做 · 忧虑的时候', en: "Try it · When you are anxious" } },
     { id: 'deeper/318-raising-new-leaders', reason: { zh: '相关一课 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Related lesson · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
-    { id: 'deeper/451-1-john-1', reason: { zh: '接着读 · 读约翰一书 1 章：神就是光；我们若认自己的罪', en: "Next · Reading 1 John 1: God is light; if we confess our sins" } },
+    { id: 'deeper/458-2-peter-1', reason: { zh: '接着读 · 读彼得后书 1 章：有了信心，又要加上德行', en: "Next · Reading 2 Peter 1: add to your faith moral excellence" } },
   ],
   'deeper/381-the-mercy-of-god': [
     { id: 'curious/143-the-golden-calf', reason: { zh: '相关一课 · 金牛犊和摩西的代求：有怜悯有恩典的神', en: "Related lesson · The golden calf and Moses' prayer: a merciful and gracious God" } },
@@ -4850,6 +4850,15 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/380-1-peter-5', reason: { zh: '接着读 · 读彼得前书 5 章：牧养群羊，将一切忧虑卸给神', en: "Next · Reading 1 Peter 5: shepherd the flock; cast all your worries on him" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
     { id: 'new/124-when-mocked-for-faith', reason: { zh: '相关一课 · 因为信仰被人取笑的时候', en: "Related lesson · When you are mocked for your faith" } },
+  ],
+  'deeper/458-2-peter-1': [
+    { id: 'deeper/451-1-john-1', reason: { zh: '接着读 · 读约翰一书 1 章：神就是光；我们若认自己的罪', en: "Next · Reading 1 John 1: God is light; if we confess our sins" } },
+    { id: 'deeper/95-guide-2-peter-jude', reason: { zh: '背景 · 逐卷导读：彼得后书和犹大书', en: "Background · Book guide: 2 Peter and Jude" } },
+    { id: 'new/25-growing-in-character', reason: { zh: '相关一课 · 品格的成长：圣灵所结的果子', en: "Related lesson · Growing in character: the fruit of the Spirit" } },
+    { id: 'deeper/324-the-seven-virtues', reason: { zh: '读深一点 · 七德：四种枢德和信、望、爱', en: "Going deeper · The seven virtues: four cardinal virtues and faith, hope, and love" } },
+    { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
+    { id: 'curious/50-the-transfiguration', reason: { zh: '相关一课 · 登山变像：三个门徒看见的荣耀', en: "Related lesson · The transfiguration: the glory three disciples saw" } },
+    { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
   ],
 };
 
