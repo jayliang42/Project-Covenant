@@ -81,5 +81,5 @@ Yet the people complain, “My way is hidden from Yahweh, and the justice due me
 “疲乏的，他赐能力；软弱的，他加力量。就是少年人也要疲乏困倦；强壮的也必全然跌倒。但那等候耶和华的必重新得力。他们必如鹰展翅上腾；他们奔跑却不困倦，行走却不疲乏”（赛 40:29-31）。这一章开头安慰的话，到这里落在每一个疲乏的人身上。<br>
 “He gives power to the weak. He increases the strength of him who has no might. Even the youths faint and get weary, and the young men utterly fall; but those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint” (Isaiah 40:29-31). The comfort that opened the chapter comes to rest here on everyone who is weary.
 
-“逐卷导读：以赛亚书”一课介绍全书，“施洗约翰：为耶稣预备道路的人”一课讲旷野里的那个声音，“等候神：还没有答案的时候”一课讲等候。<br>
-The book guide to Isaiah introduces the whole book, the lesson on John the Baptist tells of the voice in the wilderness, and the lesson on waiting on God discusses waiting.
+“逐卷导读：以赛亚书”一课介绍全书，“施洗约翰：为耶稣预备道路的人”一课讲旷野里的那个声音，“等候神：还没有答案的时候”一课讲等候，“读以赛亚书 41 章：你不要害怕，因为我与你同在”一课接着读以赛亚书。<br>
+The book guide to Isaiah introduces the whole book, the lesson on John the Baptist tells of the voice in the wilderness, the lesson on waiting on God discusses waiting, and the lesson on Isaiah 41 reads on in Isaiah.

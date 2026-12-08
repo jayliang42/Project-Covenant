@@ -2799,7 +2799,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '相关一课 · 施洗约翰：为耶稣预备道路的人', en: "Related lesson · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '动手做 · 等候神：还没有答案的时候', en: "Try it · Waiting on God: when the answer has not come" } },
-    { id: 'deeper/446-isaiah-42', reason: { zh: '接着读 · 读以赛亚书 42 章：压伤的芦苇，他不折断', en: "Next · Reading Isaiah 42: a bruised reed he will not break" } },
+    { id: 'deeper/483-isaiah-41', reason: { zh: '接着读 · 读以赛亚书 41 章：你不要害怕，因为我与你同在', en: "Next · Reading Isaiah 41: do not be afraid, for I am with you" } },
   ],
   'deeper/218-philippians-2': [
     { id: 'deeper/70-guide-philippians', reason: { zh: '背景 · 逐卷导读：腓立比书', en: "Background · Book guide: Philippians" } },
@@ -5051,6 +5051,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
+  ],
+  'deeper/483-isaiah-41': [
+    { id: 'deeper/446-isaiah-42', reason: { zh: '接着读 · 读以赛亚书 42 章：压伤的芦苇，他不折断', en: "Next · Reading Isaiah 42: a bruised reed he will not break" } },
+    { id: 'curious/166-cyrus', reason: { zh: '背景 · 古列（塞鲁士）：神所膏的波斯王', en: "Background · Cyrus: the Persian king whom God called his anointed" } },
+    { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+    { id: 'deeper/308-water-in-a-dry-land', reason: { zh: '读深一点 · 干旱之地的水：井、池子和秋雨春雨', en: "Going deeper · Water in a dry land: wells, cisterns, and the early and latter rain" } },
+    { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
   ],
 };
 
