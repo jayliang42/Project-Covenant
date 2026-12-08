@@ -6,7 +6,7 @@ summary:
   zh: "以弗所书 3 章里，保罗从监狱里写信，讲到一个“历代以来隐藏”的奥秘：外邦人在基督里“同为后嗣，同为一体，同蒙应许”。接着他屈膝为信徒祷告，求神叫他们“明白基督的爱是何等长阔高深”。这一章以一段赞美结束：神能成就一切，“超过我们所求所想的”。本课一段一段地读这一章。"
   en: "In Ephesians 3 Paul writes from prison about a mystery “hidden in God” for ages: that the Gentiles are “fellow heirs and fellow members of the body, and fellow partakers of his promise in Christ Jesus.” He then bows his knees in prayer, asking that believers may comprehend “the width and length and height and depth” of Christ's love. The chapter ends in praise of God, who is able to do far more than all we ask or think. This lesson reads the chapter section by section."
 unit: reading-books
-order: 182
+order: 183
 minutes: 7
 status: published
 review: checked

@@ -5274,10 +5274,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/126-the-mountain-thread', reason: { zh: '读深一点 · 山的主线：从摩利亚山到“一座高大的山”', en: "Going deeper · The mountain thread: from Mount Moriah to “a great and high mountain”" } },
   ],
   'deeper/517-luke-5': [
-    { id: 'deeper/509-luke-10', reason: { zh: '接着读 · 读路加福音 10 章：谁是我的邻舍？不可少的只有一件', en: "Next · Reading Luke 10: who is my neighbor? One thing is needed" } },
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
     { id: 'curious/119-the-paralysed-man', reason: { zh: '相关一课 · 从房顶缒下来的瘫子：朋友的信心和赦罪的权柄', en: "Related lesson · The paralysed man let down through the roof: friends' faith and the authority to forgive" } },
     { id: 'deeper/245-tax-collectors', reason: { zh: '背景 · 税吏：被看作罪人的同胞', en: "Background · Tax collectors: neighbours counted as sinners" } },
+    { id: 'deeper/532-luke-7', reason: { zh: '接着读 · 读路加福音 7 章：百夫长的信心，拿因城的寡妇，用眼泪湿脚的女人', en: "Next · Reading Luke 7: the centurion's faith, the widow of Nain, the woman who wet his feet with tears" } },
   ],
   'deeper/518-isaiah-35': [
     { id: 'deeper/217-isaiah-40', reason: { zh: '接着读 · 读以赛亚书 40 章：你们要安慰，安慰我的百姓', en: "Next · Reading Isaiah 40: comfort, comfort my people" } },
@@ -5354,6 +5354,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/388-john-10', reason: { zh: '接着读 · 读约翰福音 10 章：我是好牧人，我的羊听我的声音', en: "Next · Reading John 10: I am the good shepherd; my sheep hear my voice" } },
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
+  ],
+  'deeper/532-luke-7': [
+    { id: 'deeper/509-luke-10', reason: { zh: '接着读 · 读路加福音 10 章：谁是我的邻舍？不可少的只有一件', en: "Next · Reading Luke 10: who is my neighbor? One thing is needed" } },
+    { id: 'curious/131-widow-of-nain', reason: { zh: '相关一课 · 拿因城的寡妇：主看见她，就怜悯她', en: "Related lesson · The widow of Nain: when the Lord saw her, he had compassion" } },
+    { id: 'curious/94-outsiders-faith', reason: { zh: '相关一课 · 两个外族人的信心：百夫长和迦南妇人', en: "Related lesson · The faith of two outsiders: the centurion and the Canaanite woman" } },
+    { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
   ],
 };
 

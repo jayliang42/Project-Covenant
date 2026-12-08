@@ -6,7 +6,7 @@ summary:
   zh: "罗马书 1 章是保罗写给罗马教会这封信的开头。他介绍自己是“耶稣基督的仆人”，说他切切地想见他们；接着说出全书的主题：“我不以福音为耻；这福音本是神的大能，要救一切相信的”，“义人必因信得生”。然后他讲到神的忿怒：人从受造之物可以认识神，却不荣耀他，反而去拜偶像。本课一段一段地读这一章。"
   en: "Romans 1 opens Paul's letter to the church in Rome. He introduces himself as “a servant of Jesus Christ” and says how much he longs to see them; then he states the theme of the whole letter: “For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who believes,” and “the righteous shall live by faith.” Then he speaks of God's wrath: people can know God from what he has made, yet they do not glorify him and turn to idols instead. This lesson reads the chapter section by section."
 unit: reading-books
-order: 154
+order: 155
 minutes: 8
 status: published
 review: checked
