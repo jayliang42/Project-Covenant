@@ -5185,11 +5185,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/175-numbers-in-the-bible', reason: { zh: '读深一点 · 圣经里的数字：七、十二、四十和六百六十六', en: "Going deeper · Numbers in the Bible: seven, twelve, forty, and six hundred sixty-six" } },
   ],
   'deeper/503-john-11': [
-    { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
     { id: 'curious/77-lazarus', reason: { zh: '背景 · 拉撒路：耶稣哭了，又叫死人出来', en: "Background · Lazarus: Jesus wept, and called the dead man out" } },
     { id: 'curious/53-i-am-sayings', reason: { zh: '相关一课 · 耶稣说“我是……”：约翰福音里的七句话', en: "Related lesson · Jesus said “I am ...”: seven sayings in John's Gospel" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'deeper/162-the-resurrection-of-the-body', reason: { zh: '读深一点 · 身体的复活：读哥林多前书 15 章', en: "Going deeper · The resurrection of the body: reading 1 Corinthians 15" } },
+    { id: 'deeper/510-john-13', reason: { zh: '接着读 · 读约翰福音 13 章：爱他们到底，彼此洗脚', en: "Next · Reading John 13: loved to the end, washing one another's feet" } },
   ],
   'deeper/504-1-samuel-16': [
     { id: 'deeper/376-2-samuel-7', reason: { zh: '接着读 · 读撒母耳记下 7 章：你要为我建殿吗？我要为你建立家室', en: "Next · Reading 2 Samuel 7: will you build me a house? I will build you a house" } },
@@ -5229,6 +5229,13 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/65-the-good-samaritan', reason: { zh: '相关一课 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Related lesson · The parable of the Good Samaritan: who is my neighbour?" } },
     { id: 'curious/92-mary-and-martha', reason: { zh: '相关一课 · 马大和马利亚：忙着伺候和坐在脚前', en: "Related lesson · Martha and Mary: busy serving and sitting at his feet" } },
     { id: 'new/34-loving-your-neighbour', reason: { zh: '动手做 · 爱邻舍：关心身边有需要的人', en: "Try it · Loving your neighbour: caring for people in need around you" } },
+  ],
+  'deeper/510-john-13': [
+    { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
+    { id: 'curious/113-jesus-washes-feet', reason: { zh: '相关一课 · 耶稣为门徒洗脚：“我给你们作了榜样”', en: "Related lesson · Jesus washes his disciples' feet: “I have given you an example”" } },
+    { id: 'curious/153-judas-iscariot', reason: { zh: '相关一课 · 加略人犹大：跟随耶稣三年，却出卖了他', en: "Related lesson · Judas Iscariot: three years with Jesus, then betrayal" } },
+    { id: 'new/113-john-part-3', reason: { zh: '背景 · 约翰福音（三）：复活在我，彼此相爱，我留下平安（11–17 章）', en: "Background · John (3): I am the resurrection; love one another; my peace I give you (chapters 11–17)" } },
+    { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
   ],
 };
 
