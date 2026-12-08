@@ -4546,9 +4546,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
   ],
   'deeper/415-matthew-13': [
-    { id: 'deeper/320-matthew-28', reason: { zh: '接着读 · 读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒', en: "Next · Reading Matthew 28: he is not here, he has risen; go and make disciples of all nations" } },
     { id: 'curious/70-parables-of-the-kingdom', reason: { zh: '相关一课 · 天国的比喻：种子、面酵、宝贝和珠子', en: "Related lesson · Parables of the kingdom: seeds, yeast, treasure, and a pearl" } },
     { id: 'deeper/60-reading-the-parables', reason: { zh: '背景 · 怎样读耶稣的比喻', en: "Background · How to read Jesus' parables" } },
+    { id: 'deeper/473-matthew-18', reason: { zh: '接着读 · 读马太福音 18 章：像小孩子，找迷羊，饶恕七十个七次', en: "Next · Reading Matthew 18: like a child, seeking the lost sheep, forgiving seventy times seven" } },
   ],
   'deeper/416-fanny-crosby': [
     { id: 'deeper/224-pandita-ramabai', reason: { zh: '接着读 · 拉玛拜：为寡妇和孤儿开学校、把圣经译成马拉地语的人', en: "Next · Pandita Ramabai: schools for widows and orphans, and a Marathi Bible" } },
@@ -4974,6 +4974,15 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
     { id: 'new/30-worry-and-anxiety', reason: { zh: '相关一课 · 忧虑的时候', en: "Related lesson · When you are anxious" } },
     { id: 'deeper/463-1-corinthians-15', reason: { zh: '读深一点 · 读哥林多前书 15 章：基督已经从死里复活', en: "Going deeper · Reading 1 Corinthians 15: Christ has been raised from the dead" } },
+  ],
+  'deeper/473-matthew-18': [
+    { id: 'deeper/320-matthew-28', reason: { zh: '接着读 · 读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒', en: "Next · Reading Matthew 28: he is not here, he has risen; go and make disciples of all nations" } },
+    { id: 'deeper/71-guide-matthew', reason: { zh: '背景 · 逐卷导读：马太福音', en: "Background · Book guide: Matthew" } },
+    { id: 'new/16-forgiving-others', reason: { zh: '相关一课 · 饶恕得罪我的人', en: "Related lesson · Forgiving those who wrong me" } },
+    { id: 'new/38-conflict-in-church', reason: { zh: '动手做 · 教会里有矛盾的时候', en: "Try it · When there is conflict in the church" } },
+    { id: 'new/48-hurt-in-church', reason: { zh: '相关问题 · 在教会里受了伤怎么办？', en: "Related question · What if you have been hurt in church?" } },
+    { id: 'curious/112-two-parables-of-grace', reason: { zh: '相关一课 · 葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻', en: "Related lesson · The vineyard workers and the unforgiving servant: two parables of grace" } },
+    { id: 'deeper/369-luke-15', reason: { zh: '相关一课 · 读路加福音 15 章：失羊、失钱、失儿子，天上的欢喜', en: "Related lesson · Reading Luke 15: the lost sheep, the lost coin, the lost son, and joy in heaven" } },
   ],
 };
 
