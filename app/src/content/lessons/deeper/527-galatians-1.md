@@ -6,7 +6,7 @@ summary:
   zh: "加拉太书 1 章，保罗一开口就说基督“为我们的罪舍己，要救我们脱离这罪恶的世代”。他惊讶加拉太人这么快就去从“别的福音”，说：“那并不是福音。”他问：“我岂是讨人的喜欢吗？”接着讲自己从前“怎样极力逼迫残害神的教会”，后来神“施恩召我”。犹太的教会听说了，“就为我的缘故，归荣耀给神”。本课一段一段地读这一章。"
   en: "Galatians 1 opens by saying Christ “gave himself for our sins, that he might deliver us out of this present evil age.” Paul is astonished that the Galatians are so quickly turning to a different “good news” and asks, “am I striving to please men?” He tells how he once persecuted the church of God beyond measure, until God “called me through his grace.” When the churches of Judea heard this, “they glorified God in me.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 179
+order: 180
 minutes: 6
 status: published
 review: checked

@@ -4562,9 +4562,9 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/110-thanks-at-meals', reason: { zh: '动手做 · 吃饭以前的感谢：一天三次想起神的供应', en: "Try it · Giving thanks before meals: remembering God's provision three times a day" } },
   ],
   'deeper/418-luke-19': [
-    { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
     { id: 'deeper/245-tax-collectors', reason: { zh: '背景 · 税吏：被看作罪人的同胞', en: "Background · Tax collectors: neighbours counted as sinners" } },
     { id: 'new/77-making-amends', reason: { zh: '动手做 · 我得罪了别人：认错、道歉和弥补', en: "Try it · When I have wronged someone: admitting it, apologising, and making amends" } },
+    { id: 'deeper/536-luke-23', reason: { zh: '接着读 · 读路加福音 23 章：父啊，赦免他们；今日你要同我在乐园里', en: "Next · Reading Luke 23: Father, forgive them; today you will be with me in Paradise" } },
   ],
   'deeper/419-the-dream-thread': [
     { id: 'curious/29-joseph', reason: { zh: '相关一课 · 约瑟：被卖的弟弟和神的安排', en: "Related lesson · Joseph: the brother who was sold, and God's purpose" } },
@@ -5376,6 +5376,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/508-1-kings-19', reason: { zh: '接着读 · 读列王纪上 19 章：罗腾树下和何烈山上', en: "Next · Reading 1 Kings 19: under the broom tree and on Mount Horeb" } },
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'deeper/174-the-fire-thread', reason: { zh: '读深一点 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Going deeper · The fire thread: from the burning bush to “tongues like fire”" } },
+  ],
+  'deeper/536-luke-23': [
+    { id: 'deeper/242-luke-24-emmaus', reason: { zh: '接着读 · 读路加福音 24 章：以马忤斯路上，他给我们讲解圣经', en: "Next · Reading Luke 24: on the road to Emmaus, he opened the Scriptures" } },
+    { id: 'curious/138-sayings-from-the-cross', reason: { zh: '相关一课 · 十字架上的七句话：从“父啊，赦免他们”到“成了”', en: "Related lesson · Seven sayings from the cross: from “Father, forgive them” to “It is finished”" } },
+    { id: 'curious/12-why-the-cross', reason: { zh: '相关问题 · 耶稣为什么死在十字架上？', en: "Related question · Why did Jesus die on a cross?" } },
+    { id: 'deeper/156-pontius-pilate', reason: { zh: '背景 · 本丢·彼拉多：审判耶稣的罗马巡抚', en: "Background · Pontius Pilate: the Roman governor who tried Jesus" } },
   ],
 };
 
