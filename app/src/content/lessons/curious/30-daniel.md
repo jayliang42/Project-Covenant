@@ -24,7 +24,7 @@ scripture:
       en: "When Daniel knew that the writing was signed, he went into his house (now his windows were open in his room toward Jerusalem) and he kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before."
 reflect:
   - { zh: "但以理和朋友们学了巴比伦的语言和学问，也为王做事，可是在几件事上坚持不让步。你在学校、工作或新的环境里，有没有类似的处境？", en: "Daniel and his friends learned Babylon's language and learning and served the king, yet held firm on a few things. Have you faced something similar at school, at work, or in a new place?" }
-  - { zh: "三个朋友说：“即或不然……我们决不事奉你的神。”如果神没有照你希望的方式救你，你还会信靠他吗？", en: "The three friends said, “But if not ... we will not serve your gods.” If God did not rescue you in the way you hoped, would you still trust him?" }
+  - { zh: "三个朋友说：“即或不然……我们决不事奉你的神。”一种不以结果为条件的信任，在你看来是什么样的？", en: "The three friends said that even if God did not rescue them, they would not serve the king's gods. What does trust that does not depend on the outcome look like to you?" }
 check:
   - q: { zh: "但以理听说禁止向王以外的神祷告的命令以后，做了什么？", en: "What did Daniel do after hearing of the decree forbidding prayer to anyone but the king?" }
     options:

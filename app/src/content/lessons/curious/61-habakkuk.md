@@ -24,7 +24,7 @@ scripture:
       en: "For the vision is yet for the appointed time, and it hurries toward the end, and won’t prove false. Though it takes time, wait for it; because it will surely come. It won’t delay."
 reflect:
   - { zh: "你有没有像哈巴谷一样问过神“要到几时呢？”你可以把这个问题写下来带到神面前。", en: "Have you, like Habakkuk, asked God “How long?” Write the question down and bring it to him." }
-  - { zh: "“虽然……然而……”试着用这个句式写一句你自己的祷告。", en: "“Though ... yet ...” Try writing a prayer of your own using this pattern." }
+  - { zh: "哈巴谷用“虽然……然而……”结束他的诗。试着用这个句式写一句你自己的话。", en: "Habakkuk ends his poem with “though … yet ….” Try writing one sentence of your own in that shape." }
 check:
   - q: { zh: "哈巴谷一开始向神发出什么样的问题？", en: "What kind of questions does Habakkuk first put to God?" }
     options:

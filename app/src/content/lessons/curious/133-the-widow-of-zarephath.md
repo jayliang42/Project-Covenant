@@ -23,7 +23,7 @@ scripture:
       zh: "妇人对以利亚说：“现在我知道你是神人，耶和华借你口所说的话是真的。”"
       en: "The woman said to Elijah, “Now I know that you are a man of God, and that Yahweh’s word in your mouth is truth.”"
 reflect:
-  - { zh: "这个寡妇在只剩最后一点的时候，先拿出来给别人。你手里“最后的一点”是什么？你愿意交给神吗？", en: "When she had almost nothing left, this widow gave first to someone else. What is the “last little bit” in your hands? Are you willing to entrust it to God?" }
+  - { zh: "这个寡妇在只剩最后一点的时候，先拿出来给了别人。是什么让人在自己也缺乏的时候还肯给？", en: "With only a little left, the widow gave to someone else first. What makes a person give when they are in need themselves?" }
   - { zh: "神供养以利亚，先用乌鸦，再用一个穷寡妇。神有没有用你意想不到的方式供应过你？", en: "God provided for Elijah first through ravens, then through a poor widow. Has God ever provided for you in a way you did not expect?" }
 check:
   - q: { zh: "以利亚到撒勒法的时候，那寡妇家里还有什么？", en: "When Elijah came to Zarephath, what did the widow have left?" }

@@ -23,7 +23,7 @@ scripture:
       zh: "次日早晨，天未亮的时候，耶稣起来，到旷野地方去，在那里祷告。"
       en: "Early in the morning, while it was still dark, he rose up and went out, and departed into a deserted place, and prayed there."
 reflect:
-  - { zh: "耶稣在忙碌的一天以后，清早起来去祷告。在你忙碌的生活里，什么时候可以安静下来祷告？", en: "After a busy day, Jesus rose early to pray. In your busy life, when could you be still and pray?" }
+  - { zh: "忙碌的一天以后，耶稣清早起来，到旷野地方去祷告。你觉得他为什么这样做？", en: "After a crowded day Jesus rose early and went to a deserted place to pray. Why do you think he did that?" }
   - { zh: "彼得的岳母病好了，就服事他们。耶稣为你做过的事，可以怎样变成你服事别人的动力？", en: "When Peter's mother-in-law was healed, she served them. How might what Jesus has done for you move you to serve others?" }
 check:
   - q: { zh: "耶稣对西门和安得烈说了什么？", en: "What did Jesus say to Simon and Andrew?" }

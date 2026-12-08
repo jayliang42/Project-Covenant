@@ -24,7 +24,7 @@ scripture:
       en: "Is anything too hard for Yahweh? At the set time I will return to you, when the season comes round, and Sarah will have a son.”"
 reflect:
   - { zh: "亚伯拉罕为一个不属于自己的城求情。你可以为哪一个地方或哪一群人代祷？", en: "Abraham pleaded for a city that was not his own. For what place or group of people could you pray?" }
-  - { zh: "亚伯拉罕说“我虽然是灰尘，还敢对主说话”。你祷告的时候，怎样同时带着谦卑和胆量？", en: "Abraham said, “I am dust and ashes,” yet he spoke to the Lord. How can you pray with both humility and boldness?" }
+  - { zh: "亚伯拉罕说“我虽然是灰尘，还敢对主说话”。他是怎样把谦卑和胆量放在一起的？", en: "Abraham said that though he was dust and ashes he had dared to speak to the Lord. How does he hold humility and boldness together?" }
 check:
   - q: { zh: "亚伯拉罕最后求到城里有几个义人，神就不毁灭那城？", en: "In the end, how many righteous people did Abraham ask about, for whose sake God would not destroy the city?" }
     options:

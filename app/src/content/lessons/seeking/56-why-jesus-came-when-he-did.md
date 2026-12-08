@@ -23,7 +23,7 @@ scripture:
       zh: "神既在古时借着众先知多次多方地晓谕列祖，就在这末世借着他儿子晓谕我们；又早已立他为承受万有的，也曾借着他创造诸世界。"
       en: "God, having in the past spoken to the fathers through the prophets at many times and in various ways, has at the end of these days spoken to us by his Son, whom he appointed heir of all things, through whom also he made the worlds."
 reflect:
-  - { zh: "“时候满足”这个说法，对你怎样看神在你生命中的时间有什么帮助？", en: "How does the phrase “the fullness of the time” shape how you see God's timing in your own life?" }
+  - { zh: "“时候满足”这个说法背后，是怎样看待历史的？这和把历史看作偶然有什么不同？", en: "What view of history lies behind the phrase “the fullness of the time”? How does it differ from seeing history as chance?" }
   - { zh: "神在耶稣以前也“未尝不显出证据来”。你在大自然或生活中，看见过哪些神的证据？", en: "Even before Jesus, God “didn't leave himself without witness.” What evidence of God have you seen in nature or in life?" }
 check:
   - q: { zh: "加拉太书 4:4 说，神在什么时候差遣他的儿子？", en: "According to Galatians 4:4, when did God send his Son?" }

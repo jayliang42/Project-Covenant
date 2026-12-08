@@ -24,7 +24,7 @@ scripture:
       en: "He said to me, “Son of man, can these bones live?” I answered, “Lord Yahweh, you know.”"
 reflect:
   - { zh: "被掳的人说：“我们的指望失去了。”你生活中有没有看起来像“枯骨”的地方？", en: "The exiles said, “our hope is lost.” Is there any part of your life that looks like “dry bones”?" }
-  - { zh: "神应许把“石心”换成“肉心”。你希望神在你心里改变什么？", en: "God promised to replace a “stony heart” with a “heart of flesh.” What would you like God to change in your heart?" }
+  - { zh: "神应许把“石心”换成“肉心”。你觉得“石心”说的是人心里的什么光景？", en: "God promises to replace a heart of stone with a heart of flesh. What condition of the heart do you think “stone” describes?" }
 check:
   - q: { zh: "以西结在哪里看见神的异象？", en: "Where did Ezekiel see visions of God?" }
     options:

@@ -23,7 +23,7 @@ scripture:
       zh: "众人都惊奇，归荣耀与神，说：“有大先知在我们中间兴起来了！”又说：“神眷顾了他的百姓！”"
       en: "Fear took hold of all, and they glorified God, saying, “A great prophet has arisen among us!” and, “God has visited his people!”"
 reflect:
-  - { zh: "那寡妇没有开口求耶稣，耶稣却先看见了她。你有没有经历过，神在你还没开口时就看见了你的需要？", en: "The widow did not ask Jesus for anything, yet he saw her first. Have you known God to see your need before you spoke?" }
+  - { zh: "那寡妇没有开口求，耶稣却先看见了她。这个细节让你对耶稣有什么印象？", en: "The widow asked for nothing; Jesus saw her first. What impression of Jesus does that detail give you?" }
   - { zh: "耶稣对她说“不要哭”，然后为她做了事。你可以怎样在别人的伤痛里，既说安慰的话，也伸出实际的手？", en: "Jesus said “Don’t cry,” and then acted for her. How could you both speak comfort and offer practical help in someone else's grief?" }
 check:
   - q: { zh: "死的人是谁？", en: "Who was the man who had died?" }

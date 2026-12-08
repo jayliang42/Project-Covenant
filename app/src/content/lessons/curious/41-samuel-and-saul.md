@@ -23,7 +23,7 @@ scripture:
       zh: "撒母耳说：耶和华喜悦燔祭和平安祭，岂如喜悦人听从他的话呢？听命胜于献祭；顺从胜于公羊的脂油。"
       en: "Samuel said, “Has Yahweh as great delight in burnt offerings and sacrifices, as in obeying Yahweh’s voice? Behold, to obey is better than sacrifice, and to listen than the fat of rams."
 reflect:
-  - { zh: "哈拿把心里的愁苦带到神面前。你有什么愁苦，可以像她那样向神倾诉？", en: "Hannah brought her bitterness to God. What sorrow could you pour out to him as she did?" }
+  - { zh: "哈拿把心里的愁苦直接说给神听。你心里有愁苦的时候，通常怎样处理？", en: "Hannah told her grief straight to God. What do you usually do with grief?" }
   - { zh: "以色列人想“像列国一样”。你在哪些方面也很想和身边的人一样？这会影响你听从神吗？", en: "Israel wanted to be “like all the nations.” In what ways do you want to be like the people around you? Does that affect how you listen to God?" }
 check:
   - q: { zh: "撒母耳听见神呼唤时，以利教他怎样回答？", en: "When Samuel heard God calling, how did Eli teach him to answer?" }

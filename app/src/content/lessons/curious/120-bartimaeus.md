@@ -24,7 +24,7 @@ scripture:
       en: "Jesus said to him, “Go your way. Your faith has made you well.” Immediately he received his sight, and followed Jesus on the way."
 reflect:
   - { zh: "如果耶稣今天问你：“要我为你做什么？”你会怎样回答？", en: "If Jesus asked you today, “What do you want me to do for you?” how would you answer?" }
-  - { zh: "有人叫巴底买不要作声，他却喊得更大声。有什么声音在叫你不要向神求？", en: "People told Bartimaeus to be quiet, but he cried out more. What voices tell you not to call on God?" }
+  - { zh: "有人叫巴底买不要作声，他却喊得更大声。是什么让一个人这样不肯放弃？", en: "People told Bartimaeus to be quiet, and he shouted all the more. What makes a person refuse to give up like that?" }
 check:
   - q: { zh: "巴底买怎样称呼耶稣？", en: "What did Bartimaeus call Jesus?" }
     options:

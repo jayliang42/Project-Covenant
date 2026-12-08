@@ -24,7 +24,7 @@ scripture:
       en: "But about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them."
 reflect:
   - { zh: "这三个人的背景很不一样。你身边有哪些不同背景的人，可能也需要听到福音？", en: "These three people had very different backgrounds. Who around you, from different backgrounds, might also need to hear the gospel?" }
-  - { zh: "保罗和西拉在监里半夜唱诗。你在困难的时候，可以怎样向神祷告和赞美？", en: "Paul and Silas sang hymns at midnight in prison. How could you pray and praise God in hard times?" }
+  - { zh: "保罗和西拉在监里半夜唱诗。你觉得人怎么能在那样的地方唱歌？", en: "Paul and Silas sang in prison at midnight. How do you think people can sing in a place like that?" }
 check:
   - q: { zh: "吕底亚听保罗讲道时，经文说发生了什么？", en: "What does the text say happened when Lydia listened to Paul?" }
     options:

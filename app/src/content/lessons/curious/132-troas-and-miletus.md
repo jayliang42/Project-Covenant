@@ -23,7 +23,7 @@ scripture:
       zh: "如今我把你们交托神和他恩惠的道；这道能建立你们，叫你们和一切成圣的人同得基业。"
       en: "Now, brothers, I entrust you to God and to the word of his grace, which is able to build up, and to give you the inheritance among all those who are sanctified."
 reflect:
-  - { zh: "保罗离开以前，把长老们“交托神和他恩惠的道”。你身边有没有你可以为他这样祷告的人？", en: "Before leaving, Paul entrusted the elders “to God and to the word of his grace.” Is there someone near you for whom you could pray this way?" }
+  - { zh: "保罗离开以前，把长老们“交托神和他恩惠的道”。当你不得不离开你关心的人时，你最放不下的是什么？", en: "Before leaving, Paul entrusted the elders to God and to the word of his grace. When you have to leave people you care about, what is hardest to let go of?" }
   - { zh: "保罗说“施比受更为有福”。你在什么时候体会过这句话？", en: "Paul quoted, “It is more blessed to give than to receive.” When have you found this to be so?" }
 check:
   - q: { zh: "犹推古为什么从楼上掉下去？", en: "Why did Eutychus fall from the window?" }

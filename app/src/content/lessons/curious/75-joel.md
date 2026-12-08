@@ -24,7 +24,7 @@ scripture:
       en: "“It will happen afterward, that I will pour out my Spirit on all flesh; and your sons and your daughters will prophesy. Your old men will dream dreams. Your young men will see visions."
 reflect:
   - { zh: "“撕裂心肠，不撕裂衣服。”你的悔改是外表的，还是从心里来的？", en: "“Tear your heart, and not your garments.” Is your repentance outward, or does it come from the heart?" }
-  - { zh: "神应许补还“那些年所吃的”。你的生活里有没有像被蝗虫吃掉的岁月，需要交给神？", en: "God promises to restore “the years that the swarming locust has eaten.” Are there years in your life that feel eaten away, which you need to bring to God?" }
+  - { zh: "神应许补还“那些年所吃的”。你的生活里有没有像被蝗虫吃掉的岁月？这个应许听起来怎样？", en: "God promises to restore the years the locust has eaten. Are there years in your life that feel eaten away? How does the promise sound to you?" }
 check:
   - q: { zh: "五旬节那天，彼得引用约珥书哪一段？", en: "On Pentecost, which passage of Joel did Peter quote?" }
     options:

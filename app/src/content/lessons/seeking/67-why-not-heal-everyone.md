@@ -23,7 +23,7 @@ scripture:
       zh: "神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛，因为以前的事都过去了。”"
       en: "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away.”"
 reflect:
-  - { zh: "你有没有为一个没有得医治的人祷告过？那时候你对神有什么感受？", en: "Have you prayed for someone who was not healed? How did you feel toward God then?" }
+  - { zh: "你认识的人里，有没有很多人为他祷告、却没有得医治的？那件事让你怎样看神？", en: "Do you know someone many prayed for who was not healed? What did that do to the way you see God?" }
   - { zh: "保罗三次求主挪去那根刺，神的回答是“我的恩典够你用的”。这样的回答对你有什么意义？", en: "Paul asked three times for the thorn to be removed, and God answered, “My grace is sufficient for you.” What does an answer like that mean to you?" }
 check:
   - q: { zh: "保罗三次求主挪去身上的刺，主怎样回答？", en: "When Paul asked three times for the thorn to be removed, how did the Lord answer?" }

@@ -23,8 +23,8 @@ scripture:
       zh: "神的道日见兴旺，越发广传。"
       en: "But the word of God grew and multiplied."
 reflect:
-  - { zh: "教会为彼得“切切地祷告”，可是彼得真的来了，他们却不敢相信。你祷告的时候，是否也期待神回应？", en: "The church prayed earnestly for Peter, yet when he came they could not believe it. When you pray, do you expect God to answer?" }
-  - { zh: "雅各被杀了，彼得却被救出来。面对这样的不同，你会怎样信靠神？", en: "James was killed, while Peter was rescued. Facing such different outcomes, how would you go on trusting God?" }
+  - { zh: "教会为彼得“切切地祷告”，彼得真的来了，他们却不敢相信。你觉得路加为什么把这个细节记下来？", en: "The church prayed earnestly for Peter, yet could not believe it when he came. Why do you think Luke recorded that detail?" }
+  - { zh: "同一章里，雅各被杀，彼得被救。这一章有没有解释为什么？这样的写法让你想到什么？", en: "In the same chapter James is killed and Peter is rescued. Does the chapter explain why? What does its way of telling the story suggest to you?" }
 check:
   - q: { zh: "彼得被关在监里的时候，教会做了什么？", en: "While Peter was in prison, what did the church do?" }
     options:

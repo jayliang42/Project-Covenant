@@ -23,7 +23,7 @@ scripture:
       zh: "（上行之诗。）我要向山举目；我的帮助从何而来？我的帮助从造天地的耶和华而来。"
       en: "I will lift up my eyes to the hills. Where does my help come from? My help comes from Yahweh, who made heaven and earth."
 reflect:
-  - { zh: "你现在有没有一件“不知道怎样行”的事？可以怎样把眼目转向神？", en: "Is there something right now where you “don't know what to do”? How could you turn your eyes to God?" }
+  - { zh: "约沙法说：“我们也不知道怎样行，我们的眼目单仰望你。”你上一次承认“不知道怎样行”是什么时候？", en: "Jehoshaphat said, “We don’t know what to do, but our eyes are on you.” When did you last admit that you did not know what to do?" }
   - { zh: "约沙法在还没有得胜以前，就派人唱歌赞美神。你可以在等候中怎样赞美神？", en: "Jehoshaphat sent singers to praise God before the victory came. How could you praise God while you are still waiting?" }
 check:
   - q: { zh: "约沙法听说大军来攻，第一件事做了什么？", en: "When Jehoshaphat heard that a great army was coming, what did he do first?" }

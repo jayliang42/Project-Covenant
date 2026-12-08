@@ -23,7 +23,7 @@ scripture:
       zh: "耶稣说：“洁净了的不是十个人吗？那九个在哪里呢？除了这外族人，再没有别人回来归荣耀与神吗？”"
       en: "Jesus answered, “Weren’t the ten cleansed? But where are the nine? Were there none found who returned to give glory to God, except this foreigner?”"
 reflect:
-  - { zh: "神在你身上做过什么事，你还没有回来向他道谢？", en: "What has God done for you that you have not yet come back to thank him for?" }
+  - { zh: "十个人都得了洁净，只有一个回来道谢。你上一次专门回头向人道谢，是为了什么事？", en: "Ten were healed and one came back to give thanks. When did you last go back to thank someone, and for what?" }
   - { zh: "回来感谢的是一个被看作“外族人”的撒马利亚人。这对你看待“外人”有什么提醒？", en: "The one who returned was a Samaritan, seen as a foreigner. What does this suggest about how you view outsiders?" }
 check:
   - q: { zh: "耶稣叫十个长大麻风的人做什么？", en: "What did Jesus tell the ten men to do?" }

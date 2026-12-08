@@ -24,7 +24,7 @@ scripture:
       en: "For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin."
 reflect:
   - { zh: "你最常受到哪一种试探？有没有一节经文，可以在那个时候提醒你？", en: "Which temptation do you face most often? Is there a verse that could remind you of the truth in that moment?" }
-  - { zh: "希伯来书说耶稣“凡事受过试探，与我们一样”。知道这一点，对你来到他面前祷告有什么帮助？", en: "Hebrews says Jesus “has been in all points tempted like we are.” How does knowing this help you come to him in prayer?" }
+  - { zh: "希伯来书说耶稣“凡事受过试探，与我们一样”。一位受过试探的救主，和一位没有受过的，有什么不同？", en: "Hebrews says Jesus was tempted in every way as we are. What difference does it make that he was tempted and not spared?" }
 check:
   - q: { zh: "耶稣回答魔鬼的三句话，都引自哪一卷书？", en: "From which book did Jesus quote all three answers to the devil?" }
     options:

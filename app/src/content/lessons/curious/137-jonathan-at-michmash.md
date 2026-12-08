@@ -24,7 +24,7 @@ scripture:
       en: "So Yahweh saved Israel that day; and the battle passed over by Beth Aven."
 reflect:
   - { zh: "约拿单说“或者耶和华为我们施展能力”。他有信心，也不假装知道一切结果。你怎样看这种信心？", en: "Jonathan said, “It may be that Yahweh will work for us.” He had faith without pretending to know the outcome. What do you make of this kind of faith?" }
-  - { zh: "拿兵器的少年人说“我必跟随你，与你同心”。你身边有没有这样一同冒险、一同信靠神的同伴？", en: "The armour bearer said, “I am with you according to your heart.” Do you have a companion like this, who will step out and trust God with you?" }
+  - { zh: "拿兵器的少年人说“我必跟随你，与你同心”。你身边有没有这样肯和你一同冒险的同伴？", en: "The armor bearer said he was with Jonathan heart and soul. Do you have a companion who would take a risk with you like that?" }
 check:
   - q: { zh: "约拿单说耶和华使人得胜，在乎什么？", en: "According to Jonathan, what does Yahweh's saving depend on?" }
     options:

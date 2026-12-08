@@ -24,7 +24,7 @@ scripture:
       en: "Have I any pleasure in the death of the wicked?” says the Lord Yahweh; “and not rather that he should return from his way, and live?"
 reflect:
   - { zh: "你有没有觉得自己或某个人“坏到没救了”？玛拿西的故事怎样改变这个想法？", en: "Have you ever thought that you or someone else was beyond saving? How does Manasseh's story challenge that thought?" }
-  - { zh: "玛拿西悔改以后，拆毁了自己立的偶像。悔改以后，你可能需要拆掉或改变什么？", en: "After repenting, Manasseh tore down the idols he had set up. After repenting, what might you need to remove or change?" }
+  - { zh: "玛拿西回转以后，拆毁了自己立的偶像。你觉得真心的回转为什么常常带来看得见的行动？", en: "After turning back, Manasseh tore down the idols he had set up. Why do you think a real change of heart so often shows in visible action?" }
 check:
   - q: { zh: "哪一卷书记载了玛拿西在巴比伦的祷告和悔改？", en: "Which book records Manasseh's prayer and repentance in Babylon?" }
     options:

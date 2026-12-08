@@ -24,7 +24,7 @@ scripture:
       en: "Don’t be afraid of the things which you are about to suffer. Behold, the devil is about to throw some of you into prison, that you may be tested; and you will have oppression for ten days. Be faithful to death, and I will give you the crown of life."
 reflect:
   - { zh: "如果耶稣给你的教会写一封信，你觉得他会称赞什么、提醒什么？", en: "If Jesus wrote a letter to your church, what might he praise, and what might he warn about?" }
-  - { zh: "“你把起初的爱心离弃了。”你和神的关系里，有没有需要“回想”的地方？", en: "“You left your first love.” Is there something in your relationship with God you need to “remember”?" }
+  - { zh: "“你把起初的爱心离弃了。”一段关系里的“起初的爱”是怎样慢慢冷下来的？", en: "“You left your first love.” How does first love in any relationship slowly grow cold?" }
 check:
   - q: { zh: "耶稣责备以弗所教会什么？", en: "What did Jesus rebuke the church in Ephesus for?" }
     options:

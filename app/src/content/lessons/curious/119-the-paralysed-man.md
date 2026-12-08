@@ -23,7 +23,7 @@ scripture:
       zh: "那人就起来，立刻拿着褥子，当众人面前出去了，以致众人都惊奇，归荣耀与神，说：“我们从来没有见过这样的事！”"
       en: "He arose, and immediately took up the mat, and went out in front of them all; so that they were all amazed, and glorified God, saying, “We never saw anything like this!”"
 reflect:
-  - { zh: "你身边有没有一个人，需要你像那四个朋友一样，把他“抬”到耶稣面前？可以怎样为他祷告、帮助他？", en: "Is there someone near you whom, like the four friends, you could carry to Jesus? How could you pray for and help them?" }
+  - { zh: "四个朋友拆了房顶，把瘫子缒到耶稣面前。你身边有没有人为你这样费过力？你为别人这样做过吗？", en: "Four friends opened the roof to lower the paralysed man to Jesus. Has anyone gone to such trouble for you? Have you done so for someone else?" }
   - { zh: "耶稣先说“你的罪赦了”。你最需要的，是身体的帮助，还是罪的赦免？还是两者都需要？", en: "Jesus first said, “your sins are forgiven.” What do you most need: help for your body, forgiveness of sin, or both?" }
 check:
   - q: { zh: "四个人进不去的时候，做了什么？", en: "What did the four men do when they could not get in?" }

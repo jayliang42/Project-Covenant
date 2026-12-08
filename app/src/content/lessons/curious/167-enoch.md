@@ -24,7 +24,7 @@ scripture:
       en: "By faith, Enoch was taken away, so that he wouldn’t see death, and he was not found, because God translated him. For he has had testimony given to him that before his translation he had been well pleasing to God. Without faith it is impossible to be well pleasing to him, for he who comes to God must believe that he exists, and that he is a rewarder of those who seek him."
 reflect:
   - { zh: "以诺是在生儿养女、过日常生活的时候与神同行的。在你平常的一天里，与神同行可能是什么样子？", en: "Enoch walked with God while raising sons and daughters and living ordinary days. What might walking with God look like in an ordinary day of yours?" }
-  - { zh: "“二人若不同心，岂能同行呢？”你和神之间，有没有什么事需要先“同心”？", en: "“Do two walk together, unless they have agreed?” Is there anything between you and God that needs to be agreed on first?" }
+  - { zh: "“二人若不同心，岂能同行呢？”如果与神同行像两个人一起走路，你觉得“同心”指的是什么？", en: "“Do two walk together, unless they have agreed?” If walking with God is like two people walking together, what do you think the agreement is?" }
 check:
   - q: { zh: "创世记 5 章说以诺怎样了？", en: "What does Genesis 5 say happened to Enoch?" }
     options:

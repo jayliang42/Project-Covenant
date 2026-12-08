@@ -23,7 +23,7 @@ scripture:
       zh: "在你的院宇住一日，胜似在别处住千日；宁可在我神殿中看门，不愿住在恶人的帐棚里。"
       en: "For a day in your courts is better than a thousand. I would rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness."
 reflect:
-  - { zh: "可拉已经有很重要的服事，却还想要更多。你有没有因为羡慕别人的位置，而看轻了神交给你的事？", en: "Korah already had an important ministry, yet he wanted more. Have you ever undervalued what God gave you to do because you envied someone else's position?" }
+  - { zh: "可拉已经有很重要的职分，却还想要更多。你有没有因为羡慕别人的位置，而看轻了自己手上的事？", en: "Korah already had an important role and wanted more. Have you slighted what is in your own hands out of envy for someone else's place?" }
   - { zh: "可拉的后裔没有重复父亲的路，后来写出赞美神的诗。这对出身于艰难家庭的人有什么鼓励？", en: "Korah's descendants did not repeat their father's path, and later wrote psalms praising God. What encouragement does this offer to people from difficult family backgrounds?" }
 check:
   - q: { zh: "摩西问可拉，他们还想要求什么职任？", en: "Moses asked Korah what further office they were seeking. What was it?" }

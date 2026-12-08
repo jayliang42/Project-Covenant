@@ -23,7 +23,7 @@ scripture:
       zh: "你在神面前不可冒失开口，也不可心急发言；因为神在天上，你在地下，所以你的言语要寡少。"
       en: "Don’t be rash with your mouth, and don’t let your heart be hasty to utter anything before God; for God is in heaven, and you on earth. Therefore let your words be few."
 reflect:
-  - { zh: "耶弗他想用一个誓言换取胜利。你有没有想过用某种“交换”来求神帮助？这和信靠神有什么不同？", en: "Jephthah tried to secure victory with a vow. Have you ever tried to bargain with God for help? How is that different from trusting him?" }
+  - { zh: "耶弗他想用一个誓言换取胜利。人为什么常常想和神“做交换”？这和信任有什么不同？", en: "Jephthah tried to buy victory with a vow. Why do people so often try to bargain with God? How is that different from trust?" }
   - { zh: "耶弗他自己曾被家人排斥。我们受过的伤，可能怎样影响我们对待别人？", en: "Jephthah had himself been rejected by his family. How might the hurts we have suffered affect the way we treat others?" }
 check:
   - q: { zh: "耶弗他为什么被兄弟赶出家门？", en: "Why did Jephthah's brothers drive him out?" }

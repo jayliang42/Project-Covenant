@@ -24,7 +24,7 @@ scripture:
       en: "Jesus took the loaves; and having given thanks, he distributed to the disciples, and the disciples to those who were sitting down; likewise also of the fish as much as they desired."
 reflect:
   - { zh: "腓力先算钱，安得烈说“还算什么呢”。面对一个比你大得多的需要，你通常是怎样想的？", en: "Philip counted the money; Andrew asked, “What are these among so many?” When you face a need far bigger than you, how do you usually think?" }
-  - { zh: "那个孩童手里只有五个饼两条鱼。你手里有什么，可以交给耶稣使用？", en: "The boy had only five loaves and two fish. What do you have that you could put into Jesus' hands?" }
+  - { zh: "那个孩童手里只有五个饼两条鱼。你觉得这个故事为什么特意提到饼和鱼是一个孩子带来的？", en: "The boy had only five loaves and two fish. Why do you think the account bothers to say that a child brought them?" }
 check:
   - q: { zh: "那个孩童带着什么？", en: "What did the boy have with him?" }
     options:

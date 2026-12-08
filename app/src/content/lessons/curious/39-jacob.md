@@ -24,7 +24,7 @@ scripture:
       en: "He said, “Your name will no longer be called Jacob, but Israel; for you have fought with God and with men, and have prevailed.”"
 reflect:
   - { zh: "雅各醒来说：“耶和华真在这里，我竟不知道！”你有没有在很低落的时候，后来才发现神其实在那里？", en: "Jacob woke and said, “Surely Yahweh is in this place, and I didn't know it.” Have you ever found, looking back on a low point, that God was there?" }
-  - { zh: "雅各抓住那人说：“你不给我祝福，我就不容你去。”你有没有一件事，需要像这样恒切地向神祷告？", en: "Jacob held on and said, “I won't let you go unless you bless me.” Is there something you need to pray about with that kind of persistence?" }
+  - { zh: "雅各抓住那人说：“你不给我祝福，我就不容你去。”雅各一生都在抓，这一次抓住的有什么不同？", en: "Jacob held on and said, “I won’t let you go unless you bless me.” Jacob had been grasping all his life. What is different about what he holds on to this time?" }
 check:
   - q: { zh: "雅各在逃往哈兰的路上梦见了什么？", en: "What did Jacob dream on his way to Haran?" }
     options:

@@ -24,7 +24,7 @@ scripture:
       en: "He arose and took the young child and his mother by night, and departed into Egypt,"
 reflect:
   - { zh: "约瑟在还不明白的时候，先想到不要羞辱马利亚。你在困难中怎样顾及别人的尊严？", en: "Before he understood what was happening, Joseph's first thought was not to shame Mary. How do you protect others' dignity in hard situations?" }
-  - { zh: "约瑟没有留下一句话，却留下了顺服的行动。你的信仰在哪些安静的行动里表现出来？", en: "Joseph left no recorded words, only acts of obedience. In what quiet actions does your faith show?" }
+  - { zh: "约瑟在福音书里没有留下一句话，只留下了行动。你认识这样安静做事的人吗？", en: "Joseph speaks no word in the Gospels; only his actions remain. Do you know someone who acts quietly like that?" }
 check:
   - q: { zh: "约瑟听说马利亚怀孕，起初打算怎样做？", en: "When Joseph learned Mary was pregnant, what did he first intend to do?" }
     options:

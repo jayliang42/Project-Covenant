@@ -23,8 +23,8 @@ scripture:
       zh: "妓女喇合因着信，曾和和平平地接待探子，就不与那些不顺从的人一同灭亡。"
       en: "By faith, Rahab the prostitute didn’t perish with those who were disobedient, having received the spies in peace."
 reflect:
-  - { zh: "喇合的过去并没有拦阻她归向神。你会不会觉得自己的过去让你离神太远？", en: "Rahab's past did not stop her from turning to God. Do you ever feel your past has put you too far from God?" }
-  - { zh: "喇合为家人求平安。你可以为家里哪一位祷告？", en: "Rahab asked for her family's safety. Which family member could you pray for?" }
+  - { zh: "喇合的过去没有拦阻她被接纳。你会不会觉得，有些人的过去让他们离神太远？这个故事怎么说？", en: "Rahab's past did not keep her from being received. Do you think some people's past puts them too far from God? What does this story say?" }
+  - { zh: "喇合为全家求平安。你最挂念家里的哪一位？", en: "Rahab asked for the safety of her whole family. Which member of your family is most on your mind?" }
 check:
   - q: { zh: "喇合怎样说到以色列的神？", en: "What did Rahab say about Israel's God?" }
     options:

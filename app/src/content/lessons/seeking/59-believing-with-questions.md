@@ -23,7 +23,7 @@ scripture:
       zh: "西门•彼得回答说：“主啊，你有永生之道，我们还归从谁呢？"
       en: "Simon Peter answered him, “Lord, to whom would we go? You have the words of eternal life."
 reflect:
-  - { zh: "你现在最大的一个疑问是什么？试着把它写下来，也把它当作祷告告诉神。", en: "What is your biggest question right now? Try writing it down, and bring it to God as a prayer." }
+  - { zh: "你现在最大的一个疑问是什么？试着把它写下来。如果你愿意，也可以把它直接说给神听。", en: "What is your biggest question now? Try writing it down. If you are willing, you could also say it straight to God." }
   - { zh: "你对耶稣已经知道、也愿意相信的是什么？从那里开始，可以迈出哪一步？", en: "What do you already know about Jesus and are willing to trust? From there, what step could you take?" }
 check:
   - q: { zh: "那位父亲对耶稣说了什么？", en: "What did the father say to Jesus?" }

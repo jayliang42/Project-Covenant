@@ -23,8 +23,8 @@ scripture:
       zh: "你们虽然不好，尚且知道拿好东西给儿女；何况天父，岂不更将圣灵给求他的人吗？”"
       en: "If you then, being evil, know how to give good gifts to your children, how much more will your heavenly Father give the Holy Spirit to those who ask him?”"
 reflect:
-  - { zh: "有没有一件事，你祷告了很久还没有答案？这几个比喻对你有什么鼓励？", en: "Is there something you have prayed about for a long time without an answer? How do these parables encourage you?" }
-  - { zh: "你祷告的时候，更像法利赛人还是税吏？", en: "When you pray, are you more like the Pharisee or the tax collector?" }
+  - { zh: "这三个比喻里，神分别被比作什么样的人？耶稣是在说神像他们，还是在说神不像他们？", en: "To what kind of person is God compared in each of the three parables? Is Jesus saying God is like them, or unlike them?" }
+  - { zh: "法利赛人和税吏都上殿里去祷告。两个人的祷告差在哪里？", en: "The Pharisee and the tax collector both went up to pray. What is the difference between their prayers?" }
 check:
   - q: { zh: "耶稣讲寡妇和官的比喻，是要人怎样？", en: "Why did Jesus tell the parable of the widow and the judge?" }
     options:

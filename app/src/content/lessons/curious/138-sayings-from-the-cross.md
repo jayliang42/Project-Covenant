@@ -23,7 +23,7 @@ scripture:
       zh: "耶稣尝（原文是受）了那醋，就说：“成了！”便低下头，将灵魂交付神了。"
       en: "When Jesus therefore had received the vinegar, he said, “It is finished.” He bowed his head, and gave up his spirit."
 reflect:
-  - { zh: "耶稣在最痛苦的时候为钉他的人祷告。这对你饶恕伤害你的人，有什么提醒？", en: "In his worst agony Jesus prayed for those who crucified him. What does this say to you about forgiving those who have hurt you?" }
+  - { zh: "耶稣在最痛苦的时候为钉他的人求赦免。这和人通常对待伤害自己的人的方式有什么不同？", en: "In his worst pain Jesus asked forgiveness for those crucifying him. How does that differ from the way people usually treat those who hurt them?" }
   - { zh: "这七句话里，哪一句今天最打动你？为什么？", en: "Which of these seven sayings speaks to you most today, and why?" }
 check:
   - q: { zh: "耶稣对同钉的一个犯人说了什么？", en: "What did Jesus say to one of the criminals crucified with him?" }

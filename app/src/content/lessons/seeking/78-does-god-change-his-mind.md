@@ -23,7 +23,7 @@ scripture:
       zh: "神非人，必不致说谎，也非人子，必不致后悔。他说话岂不照着行呢？他发言岂不要成就呢？"
       en: "God is not a man, that he should lie, nor a son of man, that he should repent. Has he said, and will he not do it? Or has he spoken, and will he not make it good?"
 reflect:
-  - { zh: "神既不改变，又回应人的悔改和祷告。这对你祷告的方式有什么影响？", en: "God does not change, and he also responds to repentance and prayer. How does this affect the way you pray?" }
+  - { zh: "如果神的品格不改变，却会回应人的回转和祈求，那么祷告在你看来还有没有意义？", en: "If God's character does not change and yet he responds when people turn and ask, does prayer make sense to you?" }
   - { zh: "约拿知道神“后悔不降所说的灾”，却因此不高兴。你有没有希望神惩罚某些人，而不是怜悯他们？", en: "Jonah knew that God would “relent of doing harm,” and he was unhappy about it. Have you ever wanted God to punish someone instead of showing them mercy?" }
 check:
   - q: { zh: "尼尼微人离开恶道以后，神怎样做？", en: "What did God do after the people of Nineveh turned from their evil ways?" }

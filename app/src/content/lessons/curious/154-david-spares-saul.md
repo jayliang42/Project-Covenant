@@ -23,7 +23,7 @@ scripture:
       zh: "亲爱的弟兄，不要自己伸冤，宁可让步，听凭主怒（或译：让人发怒）；因为经上记着：“主说：‘伸冤在我，我必报应。’”"
       en: "Don’t seek revenge yourselves, beloved, but give place to God’s wrath. For it is written, “Vengeance belongs to me; I will repay, says the Lord.”"
 reflect:
-  - { zh: "大卫有机会报复，却没有这样做。你有没有一个想报复的人？你可以怎样把这件事交给神？", en: "David had the chance to take revenge and did not. Is there someone you want to get back at? How could you hand this over to God?" }
+  - { zh: "大卫有机会报复，却没有下手。你有没有很想报复的时候？是什么拦住了你，或者没有拦住你？", en: "David had the chance for revenge and did not take it. Have you badly wanted revenge? What held you back, or failed to?" }
   - { zh: "大卫只是割了衣襟，心里就自责。你的良心在哪些小事上提醒过你？", en: "David merely cut a piece of cloth, and his conscience troubled him. In what small matters has your conscience spoken to you?" }
 check:
   - q: { zh: "大卫在洞里对扫罗做了什么？", en: "What did David do to Saul in the cave?" }

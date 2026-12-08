@@ -23,7 +23,7 @@ scripture:
       zh: "凡父所赐给我的人必到我这里来；到我这里来的，我总不丢弃他。"
       en: "All those whom the Father gives me will come to me. He who comes to me I will in no way throw out."
 reflect:
-  - { zh: "有没有一件事，让你觉得自己“不配”来到神面前？你可以照着约翰一书 1:9，把它告诉神。", en: "Is there something that makes you feel unworthy to come to God? You can tell him about it, as 1 John 1:9 invites." }
+  - { zh: "有没有一件事，让你觉得自己“不配”？约翰一书 1:9 对这样的人说了什么？", en: "Is there something that makes you feel unworthy? What does 1 John 1:9 say to a person who feels that?" }
   - { zh: "如果你伤害过某个人，今天可以为修补这段关系做哪一小步？", en: "If you have hurt someone, what small step could you take today toward repairing that relationship?" }
 check:
   - q: { zh: "保罗说自己在罪人中是什么？", en: "What does Paul call himself among sinners?" }

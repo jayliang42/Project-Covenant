@@ -23,7 +23,7 @@ scripture:
       zh: "他从灰尘里抬举贫寒人，从粪堆中提拔穷乏人，使他们与王子同坐，得着荣耀的座位。地的柱子属于耶和华；他将世界立在其上。"
       en: "He raises up the poor out of the dust. He lifts up the needy from the dunghill to make them sit with princes and inherit the throne of glory. For the pillars of the earth are Yahweh’s. He has set the world on them."
 reflect:
-  - { zh: "哈拿把心里的愁苦全部带到神面前。有什么事，是你一直藏在心里、还没有向神说出来的？", en: "Hannah brought all her sorrow before God. Is there something you have kept inside and not yet told him?" }
+  - { zh: "哈拿把心里的愁苦全部说了出来。有没有一件事，是你一直藏在心里、没有对任何人说过的？", en: "Hannah poured out all her grief. Is there something you have kept inside and told no one?" }
   - { zh: "以利误会了哈拿，她却没有走开，而是平静地说明。被人误会的时候，你通常怎样回应？", en: "Eli misjudged Hannah, yet she stayed and calmly explained. How do you usually respond when you are misunderstood?" }
 check:
   - q: { zh: "以利看见哈拿祷告，以为她怎么了？", en: "When Eli saw Hannah praying, what did he think?" }

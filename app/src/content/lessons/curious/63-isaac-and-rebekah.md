@@ -23,7 +23,7 @@ scripture:
       zh: "以撒离开那里，又挖了一口井，他们不为这井争竞了，他就给那井起名叫利河伯（就是宽阔的意思）。他说：“耶和华现在给我们宽阔之地，我们必在这地昌盛。”"
       en: "He left that place, and dug another well. They didn’t argue over that one. He called it Rehoboth. He said, “For now Yahweh has made room for us, and we will be fruitful in the land.”"
 reflect:
-  - { zh: "仆人在路上祷告，事后又感谢神“在路上引领我”。你可以怎样在做决定的过程中祷告？", en: "The servant prayed on the way and afterward thanked God who “led me on the way.” How could you pray through a decision?" }
+  - { zh: "仆人在路上祷告，事后又说神“在路上引领我”。他是怎样把祷告和自己的行动放在一起的？", en: "The servant prayed on the road and afterward said that God had led him on the way. How did he hold prayer and his own action together?" }
   - { zh: "以撒一次次让出水井。你在什么事上可以退让，相信神会给你“宽阔之地”？", en: "Isaac gave up well after well. Where might you give way, trusting God to make room for you?" }
 check:
   - q: { zh: "亚伯拉罕的仆人在井旁祷告时，求神给他什么记号？", en: "What sign did Abraham's servant ask for at the well?" }

@@ -24,7 +24,7 @@ scripture:
       en: "Yahweh spoke to Moses face to face, as a man speaks to his friend. He turned again into the camp, but his servant Joshua, the son of Nun, a young man, didn’t depart from the Tent."
 reflect:
   - { zh: "摩西问：“我是什么人？”神回答：“我必与你同在。”你有没有觉得自己不配、做不到的时候？神的这句话对你有什么意义？", en: "Moses asked, “Who am I?” God answered, “Certainly I will be with you.” Have you felt unworthy or unable? What do God's words mean for you?" }
-  - { zh: "摩西为犯罪的百姓向神求情。你可以为谁这样代求？", en: "Moses pleaded with God for a people who had sinned. For whom could you intercede like this?" }
+  - { zh: "摩西为犯了罪的百姓向神求情，甚至愿意自己被涂抹。这让你对“带领者”有什么新的想法？", en: "Moses pleaded for the people who had sinned and was even willing to be blotted out himself. What does that suggest to you about what a leader is?" }
 check:
   - q: { zh: "神在燃烧的荆棘中怎样回答摩西“我是什么人”？", en: "At the burning bush, how did God answer Moses' question, “Who am I?”" }
     options:

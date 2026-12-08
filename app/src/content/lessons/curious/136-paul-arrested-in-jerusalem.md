@@ -23,7 +23,7 @@ scripture:
       zh: "保罗的外甥听见他们设下埋伏，就来到营楼里告诉保罗。"
       en: "But Paul’s sister’s son heard they were lying in wait, and he came and entered into the barracks and told Paul."
 reflect:
-  - { zh: "朋友们流泪劝保罗，最后只说“愿主的旨意成就”。当你爱的人要走一条艰难的路时，你会怎样为他祷告？", en: "His friends wept and urged Paul, and finally said only, “The Lord’s will be done.” When someone you love chooses a hard path, how would you pray for them?" }
+  - { zh: "朋友们流泪劝保罗，最后只说“愿主的旨意成就”。你爱的人要走一条艰难的路时，你会怎样对待他的决定？", en: "Paul's friends pleaded with tears and at last said, “The Lord’s will be done.” When someone you love chooses a hard road, how do you treat their decision?" }
   - { zh: "保罗的外甥是一个名字都没有留下的年轻人，神却用了他。你觉得自己做的小事，在神手里可能有什么用处？", en: "Paul's nephew is a young man whose name is not even recorded, yet God used him. How might the small things you do be useful in God's hands?" }
 check:
   - q: { zh: "当夜主对保罗说了什么？", en: "What did the Lord say to Paul that night?" }

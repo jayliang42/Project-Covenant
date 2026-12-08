@@ -23,7 +23,7 @@ scripture:
       zh: "基督在肉体的时候，既大声哀哭，流泪祷告，恳求那能救他免死的主，就因他的虔诚蒙了应允。"
       en: "He, in the days of his flesh, having offered up prayers and petitions with strong crying and tears to him who was able to save him from death, and having been heard for his godly fear,"
 reflect:
-  - { zh: "耶稣把心里的忧伤和请求都告诉了父。你在祷告中敢把真实的感受告诉神吗？", en: "Jesus told the Father both his sorrow and his request. Do you dare to tell God how you really feel when you pray?" }
+  - { zh: "耶稣把心里的忧伤和请求都告诉了父，没有掩饰。这一幕让你怎样看“祷告”这件事？", en: "Jesus told the Father his sorrow and his request without hiding them. What does the scene suggest to you about what prayer is?" }
   - { zh: "“愿你的意旨成全”。在你现在面对的事上，说这句话难在哪里？", en: "“Your desire be done.” What makes this prayer hard to pray about something you are facing now?" }
 check:
   - q: { zh: "耶稣在客西马尼求父叫什么离开他？", en: "In Gethsemane, what did Jesus ask the Father to take away?" }

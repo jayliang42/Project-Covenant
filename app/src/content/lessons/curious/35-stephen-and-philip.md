@@ -23,7 +23,7 @@ scripture:
       zh: "腓利就跑到太监那里，听见他念先知以赛亚的书，便问他说：“你所念的，你明白吗？”他说：“没有人指教我，怎能明白呢？”于是请腓利上车，与他同坐。"
       en: "Philip ran to him, and heard him reading Isaiah the prophet, and said, “Do you understand what you are reading?” He said, “How can I, unless someone explains it to me?” He begged Philip to come up and sit with him."
 reflect:
-  - { zh: "司提反临死时为杀他的人祷告。你身边有没有一个你很难为他祷告的人？", en: "As he died, Stephen prayed for those killing him. Is there someone you find it hard to pray for?" }
+  - { zh: "司提反临死时为杀他的人祷告。这和耶稣在十字架上说的话有什么相似？", en: "As he died, Stephen prayed for those killing him. How does that resemble what Jesus said on the cross?" }
   - { zh: "那位官员说：“没有人指教我，怎能明白呢？”你读圣经时，有谁可以帮助你？你可以帮助谁？", en: "The official said, “How can I, unless someone explains it to me?” Who could help you read the Bible, and whom could you help?" }
 check:
   - q: { zh: "司提反被石头打死以后，耶路撒冷的信徒怎样了？", en: "What happened to the believers in Jerusalem after Stephen was stoned?" }

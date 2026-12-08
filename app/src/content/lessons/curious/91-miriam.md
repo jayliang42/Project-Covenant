@@ -23,7 +23,7 @@ scripture:
       zh: "我曾将你从埃及地领出来，从作奴仆之家救赎你；我也差遣摩西、亚伦，和米利暗在你前面行。"
       en: "For I brought you up out of the land of Egypt, and redeemed you out of the house of bondage. I sent before you Moses, Aaron, and Miriam."
 reflect:
-  - { zh: "米利暗带领众人歌颂神。你最近可以为什么事带着别人一起感谢神？", en: "Miriam led others in praising God. What could you thank God for together with others recently?" }
+  - { zh: "过了红海，米利暗带领众人唱歌。人为什么会在得救以后唱歌？", en: "After the sea, Miriam led the people in song. Why do people sing after being rescued?" }
   - { zh: "米利暗和亚伦说：“难道耶和华单与摩西说话吗？”你什么时候会羡慕或不服别人的位置？", en: "Miriam and Aaron asked, “Has Yahweh indeed spoken only with Moses?” When are you tempted to envy or resent someone else's role?" }
 check:
   - q: { zh: "过了红海以后，米利暗做了什么？", en: "What did Miriam do after the crossing of the Red Sea?" }

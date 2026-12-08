@@ -23,7 +23,7 @@ scripture:
       zh: "他说：“主啊，我信！”就拜耶稣。"
       en: "He said, “Lord, I believe!” and he worshiped him."
 reflect:
-  - { zh: "“有一件事我知道，从前我是眼瞎的，如今能看见了。”你能用一句话说出神在你生命里做的一件事吗？", en: "“One thing I do know: that though I was blind, now I see.” Can you say in one sentence something God has done in your life?" }
+  - { zh: "“有一件事我知道，从前我是眼瞎的，如今能看见了。”这个人没有回答所有的问题，只说了自己知道的。你觉得这样的回答有分量吗？", en: "“One thing I do know: that though I was blind, now I see.” He did not answer every question, only said what he knew. Does an answer like that carry weight with you?" }
   - { zh: "门徒看见受苦的人，先问“是谁犯了罪”。你看见别人受苦时，第一个反应是什么？", en: "Seeing a suffering man, the disciples first asked, “Who sinned?” What is your first reaction when you see others suffer?" }
 check:
   - q: { zh: "门徒问这人生来瞎眼是谁犯了罪，耶稣怎样回答？", en: "When the disciples asked who sinned, how did Jesus answer?" }

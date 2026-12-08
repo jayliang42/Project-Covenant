@@ -24,7 +24,7 @@ scripture:
       en: "Immediately the father of the child cried out with tears, “I believe. Help my unbelief!”"
 reflect:
   - { zh: "你对神迹最大的疑问是什么？这个疑问更多来自证据，还是来自你对“世界是怎样的”这个大问题的看法？", en: "What is your biggest question about miracles? Does it come more from the evidence, or from your larger view of what the world is like?" }
-  - { zh: "那位父亲说：“我信！但我信不足，求主帮助。”你能不能也这样带着疑问向神说话？", en: "The father said, “I believe. Help my unbelief!” Could you speak to God like that, questions and all?" }
+  - { zh: "那位父亲说：“我信！但我信不足，求主帮助。”信和疑问可以同时存在吗？你怎么看这句话？", en: "The father said, “I believe. Help my unbelief!” Can belief and doubt exist together? What do you make of his words?" }
 check:
   - q: { zh: "休谟反对神迹的论证，主要是什么？", en: "What is the main point of Hume's argument against miracles?" }
     options:

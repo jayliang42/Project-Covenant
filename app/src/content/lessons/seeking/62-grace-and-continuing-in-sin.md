@@ -24,7 +24,7 @@ scripture:
       en: "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness."
 reflect:
   - { zh: "保罗说恩典“教训我们”过敬虔的生活。你觉得被饶恕的经历，会怎样改变一个人想要的东西？", en: "Paul says grace instructs us to live godly lives. How might being forgiven change what a person wants?" }
-  - { zh: "你有没有一个一再跌倒的地方？读了罗马书 7 章和约翰一书 1 章，你可以怎样向神说？", en: "Is there an area where you keep falling? After reading Romans 7 and 1 John 1, how might you speak to God about it?" }
+  - { zh: "你有没有一个一再跌倒的地方？罗马书 7 章和约翰一书 1 章对这样的经历怎么说？", en: "Is there a place where you fall again and again? What do Romans 7 and 1 John 1 say about that experience?" }
 check:
   - q: { zh: "保罗问“我们可以仍在罪中、叫恩典显多吗？”他怎样回答？", en: "Paul asks, “Shall we continue in sin, that grace may abound?” How does he answer?" }
     options:

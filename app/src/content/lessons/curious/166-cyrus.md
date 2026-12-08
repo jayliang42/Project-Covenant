@@ -24,7 +24,7 @@ scripture:
       en: "The king’s heart is in Yahweh’s hand like the watercourses. He turns it wherever he desires."
 reflect:
   - { zh: "神使用了一位不认识他的君王。这对你看待身边不信主的人有什么提醒？", en: "God used a king who did not know him. What does this suggest about how you view people around you who do not believe?" }
-  - { zh: "“王的心在耶和华手中。”当你担心掌权的人做的决定时，这句话怎样帮助你祷告？", en: "“The king’s heart is in Yahweh’s hand.” When you worry about decisions made by people in power, how does this help you pray?" }
+  - { zh: "“王的心在耶和华手中。”如果这句话是真的，它会怎样改变人看待掌权者的方式？", en: "“The king’s heart is in Yahweh’s hand.” If that is true, how would it change the way people look at those in power?" }
 check:
   - q: { zh: "以赛亚书怎样称呼古列？", en: "What does Isaiah call Cyrus?" }
     options:

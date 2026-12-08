@@ -24,7 +24,7 @@ scripture:
       en: "Create in me a clean heart, O God. Renew a right spirit within me."
 reflect:
   - { zh: "大卫一眼看出别人的不公，却看不见自己的罪。有没有什么事，你容易在别人身上看见，却难在自己身上看见？", en: "David saw another man's injustice at once, but not his own sin. What do you easily see in others but find hard to see in yourself?" }
-  - { zh: "诗篇 51 篇求神“为我造清洁的心”。今天你想求神在你里面更新什么？", en: "Psalm 51 asks God to “create in me a clean heart.” What would you ask God to renew in you today?" }
+  - { zh: "诗篇 51 篇求神“为我造清洁的心”。大卫求了赦免，为什么还要求一颗新的心？", en: "Psalm 51 asks God to “create in me a clean heart.” Why does David ask for a new heart as well as for pardon?" }
 check:
   - q: { zh: "拿单讲的比喻里，富户拿了什么来款待客人？", en: "In Nathan's parable, what did the rich man take to feed his guest?" }
     options:

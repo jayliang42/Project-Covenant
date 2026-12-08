@@ -24,7 +24,7 @@ scripture:
       en: "Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour."
 reflect:
   - { zh: "百夫长相信耶稣“只要说一句话”就够了。你在什么事上需要这样的信心？", en: "The centurion believed that a single word from Jesus was enough. Where do you need that kind of faith?" }
-  - { zh: "迦南妇人没有因为沉默和拒绝就放弃。你有没有一件事，需要继续向神求？", en: "The Canaanite woman did not give up in the face of silence and refusal. Is there something you need to keep asking God for?" }
+  - { zh: "迦南妇人没有因为沉默和拒绝就放弃。你觉得耶稣为什么称赞她的信心大？", en: "The Canaanite woman did not give up at silence or refusal. Why do you think Jesus called her faith great?" }
 check:
   - q: { zh: "百夫长为什么请耶稣不必到他家里去？", en: "Why did the centurion tell Jesus he need not come to his house?" }
     options:
