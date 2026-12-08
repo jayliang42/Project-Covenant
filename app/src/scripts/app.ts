@@ -5250,10 +5250,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
   ],
   'deeper/513-acts-16': [
-    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
     { id: 'curious/71-philippi', reason: { zh: '相关一课 · 腓立比：一个城里的三个人', en: "Related lesson · Philippi: three people in one city" } },
     { id: 'deeper/360-philippians-1', reason: { zh: '读深一点 · 读腓立比书 1 章：我活着就是基督', en: "Going deeper · Reading Philippians 1: for me to live is Christ" } },
     { id: 'new/125-praise', reason: { zh: '动手做 · 赞美：为神是谁而称颂他', en: "Try it · Praise: honoring God for who he is" } },
+    { id: 'deeper/526-acts-17', reason: { zh: '接着读 · 读使徒行传 17 章：天天考查圣经，未识之神', en: "Next · Reading Acts 17: examining the Scriptures daily; the unknown god" } },
   ],
   'deeper/514-psalm-121': [
     { id: 'deeper/205-psalm-46', reason: { zh: '接着读 · 读诗篇 46 篇：神是我们的避难所', en: "Next · Reading Psalm 46: God is our refuge" } },
@@ -5322,6 +5322,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/376-2-samuel-7', reason: { zh: '接着读 · 读撒母耳记下 7 章：你要为我建殿吗？我要为你建立家室', en: "Next · Reading 2 Samuel 7: will you build me a house? I will build you a house" } },
     { id: 'curious/144-david-and-goliath', reason: { zh: '相关一课 · 大卫和歌利亚：“争战的胜败全在乎耶和华”', en: "Related lesson · David and Goliath: “the battle is Yahweh’s”" } },
     { id: 'new/80-courage', reason: { zh: '动手做 · 害怕的时候：“当刚强壮胆”', en: "Try it · When you are afraid: “Be strong and courageous”" } },
+  ],
+  'deeper/526-acts-17': [
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
+    { id: 'curious/162-the-unknown-god', reason: { zh: '相关一课 · 亚略巴古的讲论：保罗向雅典人讲“未识之神”', en: "Related lesson · The speech at the Areopagus: Paul tells the Athenians about the “unknown god”" } },
+    { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '背景 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Background · Paul in Athens: Stoics, Epicureans, and the gospel" } },
+    { id: 'curious/127-thessalonica-and-berea', reason: { zh: '相关一课 · 帖撒罗尼迦和庇哩亚：天天考查圣经', en: "Related lesson · Thessalonica and Berea: examining the Scriptures daily" } },
   ],
 };
 
