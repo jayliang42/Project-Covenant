@@ -4064,8 +4064,8 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/57-too-bad-to-be-forgiven', reason: { zh: '相关问题 · 我做过很坏的事，神还会接纳我吗？', en: "Related question · I have done terrible things. Will God still accept me?" } },
   ],
   'deeper/355-1-kings-8': [
-    { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
     { id: 'curious/42-solomon', reason: { zh: '背景 · 所罗门：智慧的王和他偏离的心', en: "Background · Solomon: the wise king and his wandering heart" } },
+    { id: 'deeper/508-1-kings-19', reason: { zh: '接着读 · 读列王纪上 19 章：罗腾树下和何烈山上', en: "Next · Reading 1 Kings 19: under the broom tree and on Mount Horeb" } },
   ],
   'deeper/356-the-faithfulness-of-god': [
     { id: 'new/96-when-guilt-lingers', reason: { zh: '动手做 · 已经认罪了，心里还是不安的时候', en: "Try it · When guilt lingers after confession" } },
@@ -5217,6 +5217,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
     { id: 'curious/59-after-the-resurrection', reason: { zh: '背景 · 复活以后的相遇：以马忤斯、多马和加利利海边', en: "Background · Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee" } },
     { id: 'new/109-envy', reason: { zh: '相关一课 · 嫉妒的时候：看见别人比我好', en: "Related lesson · When envy rises: seeing others doing better than me" } },
+  ],
+  'deeper/508-1-kings-19': [
+    { id: 'deeper/141-reading-genealogies', reason: { zh: '接着读 · 怎样读圣经里的家谱', en: "Next · How to read the genealogies in the Bible" } },
+    { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
+    { id: 'new/131-when-you-are-worn-out', reason: { zh: '相关一课 · 累垮了的时候：罗腾树下的以利亚', en: "Related lesson · When you are worn out: Elijah under the broom tree" } },
+    { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
   ],
 };
 
