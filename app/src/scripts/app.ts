@@ -2906,7 +2906,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
   'deeper/231-deuteronomy-6': [
     { id: 'new/37-the-ten-commandments', reason: { zh: '相关一课 · 十诫：神给蒙救之民的十句话', en: "Related lesson · The Ten Commandments: ten words for a rescued people" } },
     { id: 'new/36-reading-and-praying-at-home', reason: { zh: '动手做 · 在家里一起读经祷告', en: "Try it · Reading the Bible and praying together at home" } },
-    { id: 'deeper/432-joshua-1', reason: { zh: '接着读 · 读约书亚记 1 章：你当刚强壮胆，耶和华必与你同在', en: "Next · Reading Joshua 1: be strong and courageous, for Yahweh is with you" } },
+    { id: 'deeper/506-deuteronomy-30', reason: { zh: '接着读 · 读申命记 30 章：你要拣选生命', en: "Next · Reading Deuteronomy 30: choose life" } },
   ],
   'deeper/232-jeremiah-31': [
     { id: 'curious/46-jeremiah', reason: { zh: '背景 · 耶利米：流泪的先知和新约的应许', en: "Background · Jeremiah: the weeping prophet and the promise of a new covenant" } },
@@ -5205,6 +5205,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/93-reading-proverbs', reason: { zh: '动手做 · 每天一章箴言：日常生活的智慧', en: "Try it · A chapter of Proverbs a day: wisdom for everyday life" } },
     { id: 'new/53-phones-and-screens', reason: { zh: '相关一课 · 手机和网络：在屏幕前跟随耶稣', en: "Related lesson · Phones and the internet: following Jesus in front of a screen" } },
     { id: 'deeper/287-the-heart-thread', reason: { zh: '读深一点 · 心的主线：从“石心”到“写在心上”', en: "Going deeper · The heart thread: from “the stony heart” to “written in their heart”" } },
+  ],
+  'deeper/506-deuteronomy-30': [
+    { id: 'deeper/432-joshua-1', reason: { zh: '接着读 · 读约书亚记 1 章：你当刚强壮胆，耶和华必与你同在', en: "Next · Reading Joshua 1: be strong and courageous, for Yahweh is with you" } },
+    { id: 'deeper/78-guide-deuteronomy', reason: { zh: '背景 · 逐卷导读：申命记', en: "Background · Book guide: Deuteronomy" } },
+    { id: 'deeper/359-romans-10', reason: { zh: '相关一课 · 读罗马书 10 章：口里认耶稣为主，心里信神叫他复活', en: "Related lesson · Reading Romans 10: confess Jesus as Lord, believe God raised him from the dead" } },
+    { id: 'seeking/58-foreknowledge-and-freedom', reason: { zh: '相关问题 · 神如果预先知道一切，人还有自由吗？', en: "Related question · If God knows everything in advance, are we still free?" } },
   ],
 };
 
