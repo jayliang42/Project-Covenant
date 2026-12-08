@@ -5,8 +5,8 @@ title:
 summary:
   zh: "约翰福音第 9 章讲耶稣医好一个生来瞎眼的人。门徒先问：“是谁犯了罪？”法利赛人一再盘问这个人，最后把他赶出去。这个人对耶稣的认识一步一步加深：从“一个人，名叫耶稣”，到“是个先知”，到“从神来的”，最后说“主啊，我信！”本课读这个故事，看谁看见了，谁反而瞎了眼。"
   en: "John 9 tells how Jesus healed a man born blind. The disciples first asked, “Who sinned?” The Pharisees questioned the man again and again and finally threw him out. His understanding of Jesus grew step by step: from “A man called Jesus,” to “He is a prophet,” to “from God,” and finally “Lord, I believe!” This lesson reads the story and asks who came to see and who became blind."
-unit: jesus
-order: 28
+unit: jesus-people
+order: 3
 minutes: 7
 status: published
 review: checked

@@ -5,7 +5,7 @@ title:
 summary:
   zh: "路加福音的故事，从圣殿里一位年老的祭司开始。撒迦利亚和伊利莎白“在神面前都是义人”，却一直没有孩子。撒迦利亚进殿烧香的时候，天使说：“你的祈祷已经被听见了。”他不信，就哑了口；孩子出生后，他写下“他的名字是约翰”，口就开了，称颂神。本课读路加福音 1 章，看这对夫妇的等候、疑问和赞美。"
   en: "Luke's Gospel opens in the temple with an elderly priest. Zechariah and Elizabeth “were both righteous before God,” yet they had no child. While Zechariah burned incense, an angel said, “your request has been heard.” He doubted and was struck mute; when the child was born he wrote, “His name is John,” and his mouth was opened to bless God. This lesson reads Luke 1 and follows this couple's waiting, questions, and praise."
-unit: jesus
+unit: jesus-beginning
 order: 3
 minutes: 6
 status: published

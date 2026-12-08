@@ -5,8 +5,8 @@ title:
 summary:
   zh: "今天十字架常被做成首饰、挂在教堂顶上。可是在第一世纪，十字架是罗马人用来处死奴隶、海盗和叛乱者的刑具，又痛苦又羞辱。本课介绍罗马的十字架刑罚、考古发现、古代人怎样嘲笑钉十字架的神，以及保罗为什么偏偏“只夸十字架”。"
   en: "Today the cross is worn as jewellery and placed on church roofs. Yet in the first century the cross was the Roman means of executing slaves, pirates, and rebels: agonizing and shameful. This lesson introduces Roman crucifixion, archaeological finds, how ancient people mocked a crucified god, and why Paul chose to “boast only in the cross.”"
-unit: background
-order: 12
+unit: background-worship
+order: 2
 minutes: 7
 status: published
 review: checked

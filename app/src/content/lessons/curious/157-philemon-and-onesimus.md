@@ -6,7 +6,7 @@ summary:
   zh: "《腓利门书》是新约里很短的一卷书，只有一章。保罗在捆锁中写信给歌罗西的信徒腓利门，为他的奴仆阿尼西谋求情。阿尼西谋在保罗身边信了主，保罗称他是“我在捆锁中所生的儿子”，请腓利门收纳他，“不再是奴仆，乃是高过奴仆，是亲爱的兄弟”，还说他若欠了什么，“都归在我的帐上”。本课讲这封信的故事，也谈它对今天的我们有什么意义。"
   en: "Philemon is one of the shortest books in the New Testament, a single chapter. Writing in chains, Paul sends it to Philemon, a believer in Colossae, to plead for his slave Onesimus. Onesimus had come to faith while with Paul, and Paul calls him “my child, whom I have become the father of in my chains.” He asks Philemon to receive him “no longer as a slave, but more than a slave, a beloved brother,” and says that if he owes anything, “put that to my account.” This lesson tells the story of this letter and what it means for us today."
 unit: story-end
-order: 26
+order: 14
 minutes: 7
 status: published
 review: checked

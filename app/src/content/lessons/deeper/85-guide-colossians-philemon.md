@@ -5,8 +5,8 @@ title:
 summary:
   zh: "歌罗西书和腓利门书写给同一个城里的人，由同一批同工带去。歌罗西书高举基督是“那不能看见之神的像”，提醒信徒不要被别的“理学”掳去；腓利门书是一封私人的短信，为一个逃走的奴隶求情。本课把两封信放在一起读。"
   en: "Colossians and Philemon were written to people in the same town and carried by the same co-workers. Colossians exalts Christ as “the image of the invisible God” and warns believers not to be taken captive by other “philosophy”; Philemon is a short personal letter pleading for a runaway slave. This lesson reads the two together."
-unit: book-guides
-order: 34
+unit: guides-nt
+order: 12
 minutes: 9
 status: published
 review: checked

@@ -6,7 +6,7 @@ summary:
   zh: "使徒行传和保罗书信里，除了彼得和保罗，还有很多普通信徒的名字：为寡妇做衣服的多加，开放自己家的布商吕底亚，一边做帐棚一边教导人的百基拉和亚居拉，劝慰人的巴拿巴，被保罗称为“亲爱的兄弟”的奴仆阿尼西母。本课认识这些人，看福音怎样借着普通人的生活传开。"
   en: "Besides Peter and Paul, Acts and Paul's letters name many ordinary believers: Dorcas, who made clothes for widows; Lydia, the cloth merchant who opened her home; Priscilla and Aquila, tentmakers who also taught; Barnabas the encourager; and Onesimus, a slave whom Paul called “a beloved brother.” This lesson meets these people and sees how the gospel spread through ordinary lives."
 unit: story-end
-order: 21
+order: 9
 minutes: 7
 status: published
 review: checked

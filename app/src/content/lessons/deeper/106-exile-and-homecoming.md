@@ -5,8 +5,8 @@ title:
 summary:
   zh: "人被赶出伊甸园，亚伯拉罕离开本地本族，以色列在埃及寄居，后来又被掳到巴比伦。“离家”和“回家”一再出现在圣经里。新约称信徒为“客旅”和“寄居的”，又说他们是“神家里的人”。本课沿着这条线读整本圣经。"
   en: "Humanity is driven out of Eden, Abraham leaves his country and kin, Israel lives as foreigners in Egypt and later goes into exile in Babylon. Leaving home and coming home recur throughout the Bible. The New Testament calls believers “foreigners and pilgrims,” and also “the household of God.” This lesson follows this thread through the whole Bible."
-unit: whole-bible
-order: 10
+unit: images-1
+order: 2
 minutes: 8
 status: published
 review: checked

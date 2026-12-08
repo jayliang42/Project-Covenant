@@ -2905,7 +2905,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/46-jeremiah', reason: { zh: '背景 · 耶利米：流泪的先知和新约的应许', en: "Background · Jeremiah: the weeping prophet and the promise of a new covenant" } },
     { id: 'deeper/01-covenant-thread', reason: { zh: '读深一点 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Going deeper · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
     { id: 'deeper/72-guide-jeremiah', reason: { zh: '背景 · 逐卷导读：耶利米书', en: "Background · Book guide: Jeremiah" } },
-    { id: 'deeper/236-lamentations-3', reason: { zh: '接着读 · 读耶利米哀歌 3 章：每早晨，这都是新的', en: "Next · Reading Lamentations 3: new every morning" } },
+    { id: 'deeper/548-jeremiah-32', reason: { zh: '接着读 · 读耶利米书 32 章：在被围困的城里买一块地', en: "Next · Reading Jeremiah 32: buying a field in a besieged city" } },
   ],
   'deeper/233-colossians-1': [
     { id: 'deeper/85-guide-colossians-philemon', reason: { zh: '背景 · 逐卷导读：歌罗西书和腓利门书', en: "Background · Book guide: Colossians and Philemon" } },
@@ -5031,11 +5031,11 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/528-daniel-6', reason: { zh: '接着读 · 读但以理书 6 章：狮子坑里的但以理', en: "Next · Reading Daniel 6: Daniel in the lions' den" } },
   ],
   'deeper/481-micah-7': [
-    { id: 'deeper/235-habakkuk-3', reason: { zh: '接着读 · 读哈巴谷书 3 章：虽然无花果树不发旺', en: "Next · Reading Habakkuk 3: though the fig tree does not flourish" } },
     { id: 'curious/64-amos-and-micah', reason: { zh: '背景 · 阿摩司和弥迦：神向你所要的是什么', en: "Background · Amos and Micah: what God requires of you" } },
     { id: 'new/148-only-believer-at-home', reason: { zh: '相关一课 · 家里只有我信主的时候：爱、尊重和耐心等候', en: "Related lesson · When you are the only believer at home: love, respect, and patient waiting" } },
     { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
+    { id: 'deeper/550-habakkuk-1-2', reason: { zh: '接着读 · 读哈巴谷书 1–2 章：要到几时呢？义人因信得生', en: "Next · Reading Habakkuk 1–2: how long? The righteous will live by faith" } },
   ],
   'deeper/482-psalm-56': [
     { id: 'deeper/210-psalms-42-43', reason: { zh: '接着读 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Next · Reading Psalms 42–43: why are you in despair, my soul?" } },
@@ -5278,10 +5278,10 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/24-guide-isaiah', reason: { zh: '背景 · 逐卷导读：以赛亚书', en: "Background · Book guide: Isaiah" } },
   ],
   'deeper/519-jonah-4': [
-    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
     { id: 'curious/28-jonah', reason: { zh: '背景 · 约拿：一个不愿意去的先知', en: "Background · Jonah: the prophet who did not want to go" } },
     { id: 'deeper/381-the-mercy-of-god', reason: { zh: '读深一点 · 神的怜悯：有怜悯有恩典，不轻易发怒', en: "Going deeper · The mercy of God: merciful and gracious, slow to anger" } },
     { id: 'new/51-anger', reason: { zh: '相关一课 · 生气的时候', en: "Related lesson · When you are angry" } },
+    { id: 'deeper/549-micah-5', reason: { zh: '接着读 · 读弥迦书 5 章：伯利恒的以法他啊，你在犹大诸城中为小', en: "Next · Reading Micah 5: Bethlehem Ephrathah, small among the clans of Judah" } },
   ],
   'deeper/520-joel-2': [
     { id: 'deeper/444-amos-5', reason: { zh: '接着读 · 读阿摩司书 5 章：惟愿公平如大水滚滚', en: "Next · Reading Amos 5: let justice roll on like rivers" } },
@@ -5437,5 +5437,19 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
     { id: 'deeper/509-luke-10', reason: { zh: '相关一课 · 读路加福音 10 章：谁是我的邻舍？不可少的只有一件', en: "Related lesson · Reading Luke 10: who is my neighbor? One thing is needed" } },
     { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },
+  ],
+  'deeper/548-jeremiah-32': [
+    { id: 'deeper/236-lamentations-3', reason: { zh: '接着读 · 读耶利米哀歌 3 章：每早晨，这都是新的', en: "Next · Reading Lamentations 3: new every morning" } },
+    { id: 'deeper/72-guide-jeremiah', reason: { zh: '背景 · 逐卷导读：耶利米书', en: "Background · Book guide: Jeremiah" } },
+  ],
+  'deeper/549-micah-5': [
+    { id: 'deeper/234-micah-6', reason: { zh: '接着读 · 读弥迦书 6 章：神向你所要的是什么', en: "Next · Reading Micah 6: what does God require of you?" } },
+    { id: 'deeper/387-luke-2', reason: { zh: '相关一课 · 读路加福音 2 章：马槽、牧羊人、西面和殿里的少年耶稣', en: "Related lesson · Reading Luke 2: the manger, the shepherds, Simeon, and the boy Jesus in the temple" } },
+  ],
+  'deeper/550-habakkuk-1-2': [
+    { id: 'deeper/235-habakkuk-3', reason: { zh: '接着读 · 读哈巴谷书 3 章：虽然无花果树不发旺', en: "Next · Reading Habakkuk 3: though the fig tree does not flourish" } },
+    { id: 'curious/61-habakkuk', reason: { zh: '背景 · 哈巴谷：一个向神抱怨、最后歌唱的先知', en: "Background · Habakkuk: a prophet who complained to God and ended up singing" } },
+    { id: 'deeper/411-romans-1', reason: { zh: '相关一课 · 读罗马书 1 章：我不以福音为耻，神的义和神的忿怒', en: "Related lesson · Reading Romans 1: not ashamed of the gospel; God's righteousness and God's wrath" } },
+    { id: 'seeking/48-why-do-the-wicked-prosper', reason: { zh: '相关问题 · 为什么恶人亨通，好人受苦？', en: "Related question · Why do the wicked prosper while good people suffer?" } },
   ],
 };

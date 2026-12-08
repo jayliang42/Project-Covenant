@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经第一次记载神说话，是“要有光”；最后一章说“不再有黑夜”。中间有旷野的火柱、诗篇的“耶和华是我的亮光”、以赛亚书“在黑暗中行走的百姓看见了大光”，还有耶稣说“我是世界的光”和“你们是世上的光”。本课沿着光这条线读整本圣经。"
   en: "The first words God speaks in the Bible are “Let there be light”; the last chapter says “There will be no night.” In between come the pillar of fire in the wilderness, the psalmist's “Yahweh is my light,” Isaiah's “The people who walked in darkness have seen a great light,” and Jesus saying both “I am the light of the world” and “You are the light of the world.” This lesson follows the thread of light through the whole Bible."
-unit: whole-bible
-order: 13
+unit: images-1
+order: 5
 minutes: 7
 status: published
 review: checked

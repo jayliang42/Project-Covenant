@@ -5,8 +5,8 @@ title:
 summary:
   zh: "创世记 3 章讲人怎样第一次背离神：蛇问“神岂是真说……”，女人和她丈夫吃了神不许吃的果子，然后躲起来。神在园中呼唤：“你在哪里？”这一章讲到罪带来的破裂，也在审判中留下了第一线盼望：女人的后裔要伤蛇的头。神还亲手用皮子给他们做衣服。本课一段一段地读这一章。"
   en: "Genesis 3 tells how humanity first turned from God: the serpent asks, “Has God really said ...?”, the woman and her husband eat the fruit God had forbidden, and then they hide. God calls in the garden, “Where are you?” The chapter shows the brokenness sin brings, yet within the judgment it leaves a first ray of hope: the woman's offspring will bruise the serpent's head. And God himself makes garments of skin for them. This lesson reads the chapter section by section."
-unit: reading-books
-order: 4
+unit: read-law
+order: 2
 minutes: 7
 status: published
 review: checked

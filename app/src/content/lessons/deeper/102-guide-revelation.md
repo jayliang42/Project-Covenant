@@ -5,8 +5,8 @@ title:
 summary:
   zh: "“怎样读启示录”一课介绍了这卷书的文体、作者和几种解读方式。这一课按顺序走一遍全书：开头的异象，写给亚细亚七个教会的信，天上宝座前的敬拜，七印、七号、七碗，最后的新天新地。本课也借着老底嘉“如温水”这个例子，看城市的背景怎样帮助我们读这些信，以及学者的不同看法。"
   en: "The lesson “How to read Revelation” introduced the book's genre, author, and several ways of interpreting it. This lesson walks through the book in order: the opening vision, the letters to the seven churches of Asia, the worship around the throne in heaven, the seven seals, trumpets, and bowls, and finally the new heaven and new earth. Using the example of “lukewarm” Laodicea, it also looks at how a city's background can help us read these letters, and at the different views scholars hold."
-unit: book-guides
-order: 43
+unit: guides-nt
+order: 21
 minutes: 9
 status: published
 review: checked

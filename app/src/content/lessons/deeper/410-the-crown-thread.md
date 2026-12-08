@@ -5,8 +5,8 @@ title:
 summary:
   zh: "诗篇说，神赐人“荣耀尊贵为冠冕”；人犯罪以后，地长出荆棘和蒺藜。耶稣受审时，兵丁用荆棘编做冠冕戴在他头上。希伯来书说，耶稣“因为受死的苦，就得了尊贵荣耀为冠冕”。新约应许忠心的人要得“生命的冠冕”，启示录里的长老却把冠冕放在宝座前。本课顺着冠冕这条主线，看荣耀怎样经过十字架。"
   en: "A psalm says that God “crowned him with glory and honor”; after humanity sinned, the ground brought forth thorns and thistles. At Jesus' trial, soldiers braided a crown of thorns and put it on his head. Hebrews says that Jesus, “because of the suffering of death,” was “crowned with glory and honor.” The New Testament promises the faithful “the crown of life,” yet in Revelation the elders throw their crowns before the throne. This lesson follows the thread of the crown to see how glory comes through the cross."
-unit: whole-bible
-order: 59
+unit: images-4
+order: 12
 minutes: 7
 status: published
 review: checked

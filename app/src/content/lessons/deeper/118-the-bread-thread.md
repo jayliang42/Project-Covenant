@@ -5,8 +5,8 @@ title:
 summary:
   zh: "从“汗流满面才得糊口”，到旷野里从天降下的吗哪，到“人活着不是单靠食物”，再到耶稣说“我就是生命的粮”、在最后的晚餐擘开饼，饼和粮食的图画贯穿整本圣经。本课沿着这条线读，也提醒中文读者：和合本常把“饼”译作“食物”“粮”“饮食”，对照英文会看得更清楚。"
   en: "From eating bread “by the sweat of your face,” to manna raining from heaven in the wilderness, to “man does not live by bread only,” to Jesus saying “I am the bread of life” and breaking bread at the Last Supper, the image of bread runs through the whole Bible. This lesson follows that thread and notes for Chinese readers that the Chinese Union Version often renders “bread” as food, grain, or provisions, so comparing with English makes the thread clearer."
-unit: whole-bible
-order: 12
+unit: images-1
+order: 4
 minutes: 8
 status: published
 review: checked

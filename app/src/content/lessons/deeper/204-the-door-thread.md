@@ -5,8 +5,8 @@ title:
 summary:
   zh: "神对该隐说：“罪就伏在门前。”洪水来临前，“耶和华就把他关在方舟里头”。逾越节的晚上，羔羊的血涂在门框上。耶稣说：“我就是门”，又说：“叩门，就给你们开门。”在比喻里，迟来的童女发现“门就关了”。启示录里，主说：“看哪，我站在门外叩门。”本课顺着门这条线，看救恩的门怎样打开，也看门关上以前的提醒。"
   en: "God told Cain, “sin crouches at the door.” Before the flood, “Yahweh shut him in” the ark. On Passover night, the lamb's blood marked the doorposts. Jesus said, “I am the door,” and “Knock, and it will be opened for you.” In the parable, the late virgins found that “the door was shut.” In Revelation the Lord says, “Behold, I stand at the door and knock.” This lesson follows the door thread to see how the door of salvation is opened, and the warnings given before it closes."
-unit: whole-bible
-order: 36
+unit: images-3
+order: 2
 minutes: 6
 status: published
 review: checked

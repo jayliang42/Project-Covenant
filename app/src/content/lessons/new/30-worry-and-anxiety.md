@@ -5,8 +5,8 @@ title:
 summary:
   zh: "工作、学业、钱、健康、家人，都可能让人忧虑。圣经说“应当一无挂虑”，也记载了耶稣和诗人的忧伤。本课讲怎样把忧虑带到神面前，几个实际的做法，以及什么时候需要寻求专业的帮助。"
   en: "Work, study, money, health, and family can all make us anxious. The Bible says, “In nothing be anxious,” and it also records the sorrow of Jesus and the psalmists. This lesson covers how to bring worry to God, some practical steps, and when to seek professional help."
-unit: living
-order: 32
+unit: living-heart
+order: 7
 minutes: 6
 status: published
 review: checked

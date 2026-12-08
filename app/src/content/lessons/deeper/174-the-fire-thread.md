@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经里的火常常标示神的同在：荆棘被火烧着却没有烧毁，火柱在夜间引路，西奈山上神在火中降临，迦密山上火从天降。火也表示洁净和试炼：撒拉弗用红炭沾以赛亚的嘴，玛拉基说主“如炼金之人的火”。到了五旬节，“有舌头如火焰显现出来”。本课沿着这条线读，看“我们的神乃是烈火”是什么意思。"
   en: "In Scripture fire often marks God's presence: a bush burned without being consumed, a pillar of fire led by night, God descended on Sinai in fire, and fire fell from heaven on Mount Carmel. Fire also speaks of cleansing and testing: a seraph touched Isaiah's lips with a live coal, and Malachi says the Lord is “like a refiner's fire.” At Pentecost “Tongues like fire appeared.” This lesson follows this thread and asks what it means that “our God is a consuming fire.”"
-unit: whole-bible
-order: 28
+unit: images-2
+order: 7
 minutes: 8
 status: published
 review: checked

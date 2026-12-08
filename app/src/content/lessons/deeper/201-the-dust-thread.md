@@ -5,8 +5,8 @@ title:
 summary:
   zh: "神“用地上的尘土造人”，人犯罪以后，神说：“你本是尘土，仍要归于尘土。”亚伯拉罕说自己“是灰尘”，诗人说神“思念我们不过是尘土”，又说神“从灰尘里抬举贫寒人”。但以理和以赛亚说，“睡在尘埃中的”必要复醒。保罗说：“我们既有属土的形状，将来也必有属天的形状。”本课顺着尘土这条线，看人的软弱、神的怜悯和复活的盼望。"
   en: "God “formed man from the dust of the ground,” and after the fall he said, “you are dust, and you shall return to dust.” Abraham called himself “dust and ashes”; a psalmist says God “remembers that we are dust,” and that he “raises up the poor out of the dust.” Daniel and Isaiah speak of those who sleep in the dust waking. Paul says, “As we have borne the image of those made of dust, let's also bear the image of the heavenly.” This lesson follows the dust thread to see human frailty, God's compassion, and the hope of resurrection."
-unit: whole-bible
-order: 34
+unit: images-2
+order: 13
 minutes: 6
 status: published
 review: checked

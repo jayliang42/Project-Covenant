@@ -5,7 +5,7 @@ title:
 summary:
   zh: "雅歌是一组男女之间的爱情诗，几乎不直接讲神。犹太人和基督徒两千年来常把它读成神和他百姓之间的爱的比喻，现代学者多半先按字面把它读成爱情诗。本课介绍这几种读法，以及这卷书怎样帮助信徒看待爱情、婚姻和身体。"
   en: "The Song of Songs is a collection of love poems between a man and a woman, and it says almost nothing directly about God. For two thousand years Jews and Christians often read it as a picture of the love between God and his people; most modern scholars first read it literally as love poetry. This lesson introduces these readings and how the book helps believers think about love, marriage, and the body."
-unit: book-guides
+unit: guides-ot
 order: 16
 minutes: 7
 status: published

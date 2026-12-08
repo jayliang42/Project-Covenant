@@ -5,8 +5,8 @@ title:
 summary:
   zh: "《使徒信经》说“我信身体复活”。哥林多教会里有人说“没有死人复活的事”。保罗用整整一章回答：基督若没有复活，我们的信就是枉然；基督已经复活，成为“初熟的果子”。死人怎样复活？带着什么身体来？本课一段一段读哥林多前书 15 章，看圣经怎样讲将来的复活。"
   en: "The Apostles' Creed says, “I believe in the resurrection of the body.” Some in the Corinthian church said, “there is no resurrection of the dead.” Paul answered with a whole chapter: if Christ has not been raised, our faith is in vain; but Christ has been raised, “the first fruits.” How are the dead raised? With what kind of body? This lesson reads 1 Corinthians 15 section by section to see what Scripture says about the coming resurrection."
-unit: doctrine
-order: 26
+unit: doctrine-salvation
+order: 16
 minutes: 8
 status: published
 review: checked

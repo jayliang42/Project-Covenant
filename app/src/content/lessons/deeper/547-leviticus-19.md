@@ -5,8 +5,8 @@ title:
 summary:
   zh: "利未记 19 章以一句话开头：“你们要圣洁，因为我耶和华─你们的神是圣洁的。”接下来讲的圣洁，很多都在日常生活里：收割时要给穷人和寄居的留下，雇工的工价不可留到早晨，不可将绊脚石放在瞎子面前，要尊敬老人，要爱寄居的外人如己。这一章也有那句耶稣称为第二大诫命的话：“要爱人如己。”本课一段一段地读这一章。"
   en: "Leviticus 19 opens with one sentence: “You shall be holy; for I, Yahweh your God, am holy.” Much of the holiness that follows is about everyday life: leaving some of the harvest for the poor and the foreigner, paying a worker before morning, not putting a stumbling block before the blind, honoring the elderly, and loving the foreigner as yourself. The chapter also contains the words Jesus called the second great commandment: “love your neighbor as yourself.” This lesson reads the chapter section by section."
-unit: reading-books
-order: 17
+unit: read-law
+order: 15
 minutes: 6
 status: published
 review: checked

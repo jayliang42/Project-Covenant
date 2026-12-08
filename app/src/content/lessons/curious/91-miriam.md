@@ -5,8 +5,8 @@ title:
 summary:
   zh: "摩西被放在尼罗河边的篮子里，他的姊姊远远站着看。以色列人过了红海，女先知米利暗拿着鼓，带领妇女唱歌：“你们要歌颂耶和华，因他大大战胜。”后来她和亚伦毁谤摩西，受了神的管教，摩西为她哀求，百姓等她七天才起行。弥迦书说，神差遣“摩西、亚伦，和米利暗”在百姓前面行。本课看米利暗的一生。"
   en: "When Moses was placed in a basket by the Nile, his sister stood at a distance to watch. After Israel crossed the Red Sea, Miriam the prophetess took a tambourine and led the women in song: “Sing to Yahweh, for he has triumphed gloriously.” Later she and Aaron spoke against Moses and were disciplined by God; Moses cried out for her healing, and the people waited seven days for her before moving on. Micah says God sent “Moses, Aaron, and Miriam” before his people. This lesson looks at Miriam's life."
-unit: big-story
-order: 16
+unit: story-exodus
+order: 4
 minutes: 6
 status: published
 review: checked

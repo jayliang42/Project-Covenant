@@ -5,8 +5,8 @@ title:
 summary:
   zh: "刚信主的时候，读经、祷告、聚会都很有热情；过了一段日子，心可能慢慢冷下来。启示录里，主对以弗所教会说：“你把起初的爱心离弃了”，又说：“应当回想你是从哪里坠落的，并要悔改，行起初所行的事。”本课看冷淡可能从哪里来，怎样回到神面前，也提醒：浪子还在远处，父亲就跑去迎接他。"
   en: "When you first believe, reading the Bible, praying, and gathering with the church may be full of warmth; after a while your heart may slowly cool. In Revelation the Lord told the church in Ephesus, “you left your first love,” and, “Remember therefore from where you have fallen, and repent and do the first works.” This lesson looks at where coldness may come from and how to return to God, and it recalls that while the lost son was still far off, his father ran to meet him."
-unit: daily
-order: 29
+unit: daily-practice
+order: 16
 minutes: 6
 status: published
 review: checked

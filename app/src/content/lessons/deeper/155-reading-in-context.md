@@ -5,7 +5,7 @@ title:
 summary:
   zh: "诗篇 14:1 有一句“没有神”，可是整句是：“愚顽人心里说：没有神。”一节经文离开上下文，意思可能完全改变。本课用几节常被引用的经文做练习：耶利米书 29:11、腓立比书 4:13、马太福音 18:20 和 7:1，看前后文怎样帮助我们读懂一节经文，也介绍几个读上下文的简单问题。"
   en: "Psalm 14:1 contains the words “There is no God,” yet the full sentence is, “The fool has said in his heart, ‘There is no God.’” A verse taken out of its setting can change its meaning entirely. This lesson practises with several often-quoted verses, Jeremiah 29:11, Philippians 4:13, Matthew 18:20, and Matthew 7:1, to see how the surrounding text helps us understand a verse, and offers a few simple questions for reading in context."
-unit: reading-books
+unit: how-to-read
 order: 1
 minutes: 8
 status: published

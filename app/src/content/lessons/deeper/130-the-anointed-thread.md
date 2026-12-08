@@ -5,8 +5,8 @@ title:
 summary:
   zh: "“基督”不是耶稣的姓。它是希腊文，和希伯来文的“弥赛亚”一样，意思是“受膏者”。旧约里，祭司、君王和先知被膏油膏抹，分别出来事奉神；先知应许将来有一位被圣灵膏抹的人。耶稣在拿撒勒的会堂里读以赛亚书，说“今天这经应验了”。本课沿着“膏抹”这条线读整本圣经。"
   en: "“Christ” is not Jesus' surname. It is a Greek word that, like the Hebrew “Messiah,” means “anointed one.” In the Old Testament, priests, kings, and prophets were anointed with oil and set apart to serve God; the prophets promised one who would be anointed by the Spirit. In the synagogue at Nazareth Jesus read from Isaiah and said, “Today, this Scripture has been fulfilled.” This lesson follows the thread of anointing through the whole Bible."
-unit: whole-bible
-order: 17
+unit: images-1
+order: 9
 minutes: 7
 status: published
 review: checked

@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经常常说到“心”。洪水以前，人心里所思想的尽都是恶；神拣选大卫时说，人看外貌，耶和华看内心；先知应许神要除掉石心、赐下肉心，把律法写在人心上；耶稣说，恶念从心里发出来，清心的人必得见神。本课沿着整本圣经看“心”这条线，看神怎样一步步更新人的心。"
   en: "The Bible speaks often of the heart. Before the flood, every thought of the human heart was evil; when God chose David, he said that people look at the outward appearance but Yahweh looks at the heart; the prophets promised that God would take away the stony heart, give a heart of flesh, and write his law on human hearts; Jesus said that evil thoughts come out of the heart and that the pure in heart will see God. This lesson follows the heart through the whole Bible and sees how God renews it step by step."
-unit: whole-bible
-order: 42
+unit: images-3
+order: 8
 minutes: 8
 status: published
 review: checked

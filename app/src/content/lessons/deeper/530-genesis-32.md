@@ -5,8 +5,8 @@ title:
 summary:
   zh: "创世记 32 章，雅各离家二十年后要回乡，却害怕哥哥以扫。他祷告说：“你向仆人所施的一切慈爱和诚实，我一点也不配得。”那一夜，“有一个人来和他摔跤，直到黎明”。雅各说：“你不给我祝福，我就不容你去。”那人给他改名叫以色列。雅各说：“我面对面见了神，我的性命仍得保全。”第二天，以扫跑来抱住他，两人都哭了。本课一段一段地读这一章。"
   en: "In Genesis 32 Jacob is returning home after twenty years, but he fears his brother Esau. He prays, “I am not worthy of the least of all the loving kindnesses, and of all the truth, which you have shown to your servant.” That night he wrestles with a man until daybreak. Jacob says, “I won’t let you go unless you bless me,” and the man renames him Israel. Jacob says, “I have seen God face to face, and my life is preserved.” The next day Esau runs to embrace him, and they weep. This lesson reads the chapter section by section."
-unit: reading-books
-order: 9
+unit: read-law
+order: 7
 minutes: 7
 status: published
 review: checked

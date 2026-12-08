@@ -5,8 +5,8 @@ title:
 summary:
   zh: "信了主，生活里仍然会有疾病、失去和不公平。本课看圣经对受苦的信徒说了什么，没有说什么，以及这时候可以怎样祷告、怎样陪伴别人。"
   en: "Believers still meet illness, loss, and injustice. This lesson looks at what the Bible says to believers who suffer, what it does not say, and how to pray and how to stay beside others at such times."
-unit: living
-order: 17
+unit: living-suffering
+order: 1
 minutes: 7
 status: published
 review: checked

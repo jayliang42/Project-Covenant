@@ -5,8 +5,8 @@ title:
 summary:
   zh: "麦基洗德在创世记里只出现了三节经文：撒冷王带着饼和酒出来迎接亚伯兰，为他祝福，亚伯兰把十分之一给他。一千年后，诗篇 110 篇说：“你是照着麦基洗德的等次永远为祭司。”希伯来书再用这两段经文讲耶稣作大祭司。本课顺着这条线，看一个很少被提到的人怎样帮助我们认识基督。"
   en: "In Genesis, Melchizedek appears in only three verses: the king of Salem brings out bread and wine to meet Abram, blesses him, and receives a tenth from him. Centuries later Psalm 110 says, “You are a priest forever in the order of Melchizedek.” Hebrews then uses both passages to describe Jesus as high priest. This lesson follows that line to see how a figure rarely mentioned helps us know Christ."
-unit: whole-bible
-order: 32
+unit: images-2
+order: 11
 minutes: 7
 status: published
 review: checked

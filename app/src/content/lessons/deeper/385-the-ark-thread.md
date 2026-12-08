@@ -5,8 +5,8 @@ title:
 summary:
   zh: "神吩咐摩西用皂荚木做一个柜，里面放法版，上面安施恩座，说：“我要在那里与你相会。”约柜随着以色列人过约旦河、绕耶利哥城；后来被非利士人掳去，大衮像仆倒在它面前；大卫欢欢喜喜地把它抬进耶路撒冷，所罗门把它放进圣殿的至圣所。耶利米说，将来人不再提说约柜；启示录却看见天上的殿开了，现出他的约柜。本课顺着这条主线，看神怎样住在他百姓中间。"
   en: "God told Moses to make a chest of acacia wood, place the tablets of the covenant inside, and set the mercy seat on top, saying, “There I will meet with you.” The ark went with Israel across the Jordan and around Jericho; it was later captured by the Philistines, and the idol Dagon fell before it; David joyfully brought it into Jerusalem, and Solomon placed it in the Most Holy Place of the temple. Jeremiah said people would no longer speak of the ark; yet Revelation sees heaven's temple opened and the ark of his covenant appear. This lesson follows this thread to see how God dwells among his people."
-unit: whole-bible
-order: 56
+unit: images-4
+order: 9
 minutes: 8
 status: published
 review: checked

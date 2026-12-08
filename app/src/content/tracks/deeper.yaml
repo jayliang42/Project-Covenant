@@ -8,30 +8,120 @@ description:
 color: "#4a4f9c"
 art: river-of-life
 units:
+  - id: how-to-read
+    title: { zh: "怎样读圣经", en: "How to read the Bible" }
+    summary: { zh: "读上下文，读叙事、律法、诗篇、先知书、福音书、比喻、书信和启示录的方法，以及工具书。", en: "Context, and how to read narrative, law, psalms, prophets, Gospels, parables, letters and Revelation, with study tools." }
   - id: whole-bible
-    title: { zh: 整本圣经的脉络, en: The shape of the whole Bible }
-    summary: { zh: 圣约、国度、圣殿、出埃及、创造和新创造、羔羊和献祭、牧人和羊群、神的形像、离家和回家、智慧、饼和粮、光、水、山、新郎和新妇、受膏者、树、磐石和石头、后裔和种子、城、旷野、衣服、安息、长子、杯、葡萄树、火、海、轭、产业、麦基洗德、收割、尘土、血、门、云、余民、道路、名字、筵席、心、角声、盐、翅膀、眼泪、气息、歌、君王、星、园子、石头和磐石、旷野、印、香、约柜、蛇、祭坛、冠冕、梦，以及怎样在旧约里读出基督, en: "Covenant, kingdom, temple, the exodus, creation and new creation, the lamb and sacrifice, the shepherd and the flock, the image of God, exile and homecoming, wisdom, bread, light, water, mountains, the bridegroom and bride, the anointed one, trees, rocks and stones, offspring and seed, cities, the wilderness, garments, rest, the firstborn, the cup, the vine, fire, the sea, the yoke, inheritance, Melchizedek, the harvest, dust, blood, the door, the cloud, the remnant, the way, names, the feast, the heart, the trumpet, salt, wings, tears, breath, song, the king, the stars, the garden, stone and rock, the wilderness, the seal, incense, the ark, the serpent, the altar, the crown, dreams, and reading Christ in the Old Testament" }
-  - id: reading-books
-    title: { zh: 读不同的书卷, en: Reading different kinds of books }
-    summary: { zh: 上下文、叙事和律法、创世记 1 章、创世记 3 章、创世记 12 章、创世记 15 章、创世记 22 章、创世记 28 章、创世记 32 章、创世记 50 章、出埃及记 3 章、出埃及记 14–15 章、出埃及记 16 章、出埃及记 20 章、出埃及记 33–34 章、利未记 16 章、利未记 19 章、民数记 6 章、民数记 13–14 章、申命记 6 章、申命记 30 章、约书亚记 1 章、约书亚记 24 章、士师记 6–7 章、路得记 1 章、撒母耳记上 16 章、撒母耳记上 17 章、撒母耳记下 7 章、撒母耳记下 11–12 章、列王纪上 8 章、列王纪上 18 章、列王纪上 19 章、列王纪下 5 章、家谱、圣经里的数字、诗篇智慧书、诗篇 1 篇、诗篇 2 篇、上行之诗、诗篇 121 篇、诗篇 46 篇、诗篇 84 篇、诗篇 139 篇、诗篇 23 篇、诗篇 16 篇、诗篇 27 篇、诗篇 30 篇、诗篇 31 篇、诗篇 91 篇、诗篇 100 篇、诗篇 62 篇、诗篇 63 篇、诗篇 34 篇、诗篇 37 篇、诗篇 40 篇、诗篇 103 篇、诗篇 116 篇、诗篇 104 篇、诗篇 90 篇、诗篇 13 篇、诗篇 56 篇、诗篇 42–43 篇、诗篇 73 篇、诗篇 77 篇、诗篇 32 篇、诗篇 51 篇、诗篇 130 篇、诗篇 86 篇、诗篇 22 篇、诗篇 8 篇、诗篇 19 篇、诗篇 119 篇、诗篇 145 篇、诗篇 146 篇、诗篇 136 篇、约伯记 1–2 章、约伯记 38–42 章、箴言 3 章、箴言 4 章、传道书 3 章、传道书 12 章、先知书、以赛亚书 6 章、以赛亚书 9 章、以赛亚书 11 章、以赛亚书 25–26 章、以赛亚书 35 章、以赛亚书 40 章、以赛亚书 41 章、以赛亚书 42 章、以赛亚书 43 章、以赛亚书 49 章、以赛亚书 53 章、以赛亚书 55 章、以赛亚书 58 章、以赛亚书 61 章、耶利米书 1 章、耶利米书 17 章、耶利米书 18 章、耶利米书 29 章、耶利米书 31 章、耶利米哀歌 3 章、以西结书 34 章、以西结书 36 章、以西结书 37 章、以西结书 47 章、但以理书 3 章、但以理书 6 章、尼希米记 1–2 章、尼希米记 4 章、尼希米记 8 章、以斯帖记 4 章、何西阿书 6 章、何西阿书 11 章、约珥书 2 章、阿摩司书 5 章、约拿书 4 章、弥迦书 6 章、弥迦书 7 章、哈巴谷书 3 章、撒迦利亚书 4 章、玛拉基书 3 章、福音书、马太福音 5:1-12、马太福音 6 章、马太福音 7 章、马太福音 11 章、马太福音 13 章、马太福音 14 章、马太福音 18 章、马太福音 25 章、马太福音 28 章、马可福音 1 章、马可福音 10 章、马可福音 14 章、路加福音 1 章、路加福音 2 章、路加福音 5 章、路加福音 7 章、路加福音 10 章、路加福音 15 章、路加福音 19 章、路加福音 23 章、路加福音 24 章、约翰福音 1 章、约翰福音 3 章、约翰福音 4 章、约翰福音 6 章、约翰福音 9 章、约翰福音 10 章、约翰福音 11 章、约翰福音 13 章、约翰福音 14 章、约翰福音 15 章、约翰福音 16 章、约翰福音 17 章、约翰福音 19 章、约翰福音 20 章、约翰福音 21 章、使徒行传 1 章、使徒行传 2 章、使徒行传 4 章、使徒行传 9 章、使徒行传 10 章、使徒行传 16 章、使徒行传 17 章、使徒行传 27 章、比喻、书信、罗马书 1 章、罗马书 3 章、罗马书 4 章、罗马书 5 章、罗马书 6 章、罗马书 7 章、罗马书 8 章、罗马书 9 章、罗马书 10 章、罗马书 12 章、罗马书 15 章、哥林多前书 1–2 章、哥林多前书 10 章、哥林多前书 12 章、哥林多前书 15 章、哥林多后书 1 章、哥林多后书 3 章、哥林多后书 4 章、哥林多后书 5 章、哥林多后书 8–9 章、哥林多后书 12 章、加拉太书 1 章、加拉太书 2 章、加拉太书 3 章、加拉太书 5 章、加拉太书 6 章、以弗所书 1 章、以弗所书 2 章、以弗所书 3 章、以弗所书 4 章、以弗所书 5 章、以弗所书 6 章、腓立比书 1 章、腓立比书 2 章、腓立比书 3 章、腓立比书 4 章、歌罗西书 1 章、歌罗西书 2 章、歌罗西书 3 章、帖撒罗尼迦前书 4 章、帖撒罗尼迦前书 5 章、帖撒罗尼迦后书 3 章、提摩太前书 1 章、提摩太前书 4 章、提摩太前书 6 章、提摩太后书 1 章、提摩太后书 2 章、提摩太后书 3 章、提摩太后书 4 章、提多书 2–3 章、希伯来书 1–2 章、希伯来书 4 章、希伯来书 6 章、希伯来书 10 章、希伯来书 11 章、希伯来书 12 章、希伯来书 13 章、雅各书 1 章、雅各书 2 章、雅各书 3 章、雅各书 4 章、雅各书 5 章、彼得前书 1 章、彼得前书 2 章、彼得前书 3 章、彼得前书 4 章、彼得前书 5 章、彼得后书 1 章和 3 章、犹大书、约翰一书 1 章、约翰一书 2 章、约翰一书 3 章、约翰一书 4 章、约翰一书 5 章、启示录、启示录 1 章、启示录 7 章、启示录 21–22 章、新约怎样引用旧约、原文和工具书, en: "Context, narrative and law, Genesis 1, Genesis 3, Genesis 12, Genesis 15, Genesis 22, Genesis 28, Genesis 32, Genesis 50, Exodus 3, Exodus 14–15, Exodus 16, Exodus 20, Exodus 33–34, Leviticus 16, Leviticus 19, Numbers 6, Numbers 13–14, Deuteronomy 6, Deuteronomy 30, Joshua 1, Joshua 24, Judges 6–7, Ruth 1, 1 Samuel 16, 1 Samuel 17, 2 Samuel 7, 2 Samuel 11–12, 1 Kings 8, 1 Kings 18, 1 Kings 19, 2 Kings 5, genealogies, numbers in the Bible, Psalms and wisdom, Psalm 1, Psalm 2, the Songs of Ascents, Psalm 121, Psalm 46, Psalm 84, Psalm 139, Psalm 23, Psalm 16, Psalm 27, Psalm 30, Psalm 31, Psalm 91, Psalm 100, Psalm 62, Psalm 63, Psalm 34, Psalm 37, Psalm 40, Psalm 103, Psalm 116, Psalm 104, Psalm 90, Psalm 13, Psalm 56, Psalms 42–43, Psalm 73, Psalm 77, Psalm 32, Psalm 51, Psalm 130, Psalm 86, Psalm 22, Psalm 8, Psalm 19, Psalm 119, Psalm 145, Psalm 146, Psalm 136, Job 1–2, Job 38–42, Proverbs 3, Proverbs 4, Ecclesiastes 3, Ecclesiastes 12, prophets, Isaiah 6, Isaiah 9, Isaiah 11, Isaiah 25–26, Isaiah 35, Isaiah 40, Isaiah 41, Isaiah 42, Isaiah 43, Isaiah 49, Isaiah 53, Isaiah 55, Isaiah 58, Isaiah 61, Jeremiah 1, Jeremiah 17, Jeremiah 18, Jeremiah 29, Jeremiah 31, Lamentations 3, Ezekiel 34, Ezekiel 36, Ezekiel 37, Ezekiel 47, Daniel 3, Daniel 6, Nehemiah 1–2, Nehemiah 4, Nehemiah 8, Esther 4, Hosea 6, Hosea 11, Joel 2, Amos 5, Jonah 4, Micah 6, Micah 7, Habakkuk 3, Zechariah 4, Malachi 3, Gospels, Matthew 5:1-12, Matthew 6, Matthew 7, Matthew 11, Matthew 13, Matthew 14, Matthew 18, Matthew 25, Matthew 28, Mark 1, Mark 10, Mark 14, Luke 1, Luke 2, Luke 5, Luke 7, Luke 10, Luke 15, Luke 19, Luke 23, Luke 24, John 1, John 3, John 4, John 6, John 9, John 10, John 11, John 13, John 14, John 15, John 16, John 17, John 19, John 20, John 21, Acts 1, Acts 2, Acts 4, Acts 9, Acts 10, Acts 16, Acts 17, Acts 27, parables, letters, Romans 1, Romans 3, Romans 4, Romans 5, Romans 6, Romans 7, Romans 8, Romans 9, Romans 10, Romans 12, Romans 15, 1 Corinthians 1–2, 1 Corinthians 10, 1 Corinthians 12, 1 Corinthians 15, 2 Corinthians 1, 2 Corinthians 3, 2 Corinthians 4, 2 Corinthians 5, 2 Corinthians 8–9, 2 Corinthians 12, Galatians 1, Galatians 2, Galatians 3, Galatians 5, Galatians 6, Ephesians 1, Ephesians 2, Ephesians 3, Ephesians 4, Ephesians 5, Ephesians 6, Philippians 1, Philippians 2, Philippians 3, Philippians 4, Colossians 1, Colossians 2, Colossians 3, 1 Thessalonians 4, 1 Thessalonians 5, 2 Thessalonians 3, 1 Timothy 1, 1 Timothy 4, 1 Timothy 6, 2 Timothy 1, 2 Timothy 2, 2 Timothy 3, 2 Timothy 4, Titus 2–3, Hebrews 1–2, Hebrews 4, Hebrews 6, Hebrews 10, Hebrews 11, Hebrews 12, Hebrews 13, James 1, James 2, James 3, James 4, James 5, 1 Peter 1, 1 Peter 2, 1 Peter 3, 1 Peter 4, 1 Peter 5, 2 Peter 1 and 3, Jude, 1 John 1, 1 John 2, 1 John 3, 1 John 4, 1 John 5, Revelation, Revelation 1, Revelation 7, Revelation 21–22, how the New Testament quotes the Old, original languages and tools" }
-  - id: book-guides
-    title: { zh: 逐卷导读, en: Book guides }
-    summary: { zh: 创世记、出埃及记、利未记、民数记、申命记、约书亚记和士师记、路得记和以斯帖记、撒母耳记、列王纪、历代志、以斯拉记和尼希米记、约伯记、诗篇、箴言、传道书、雅歌、以赛亚书、耶利米书、耶利米哀歌、以西结书、但以理书、十二小先知书、马太、马可、路加、约翰、使徒行传、罗马书、哥林多前后书、加拉太书、以弗所书、腓立比书、歌罗西书和腓利门书、帖撒罗尼迦前后书、提摩太前后书和提多书、希伯来书、雅各书、彼得前书、彼得后书和犹大书、约翰一书、约翰二书和三书、启示录, en: "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua and Judges, Ruth and Esther, Samuel, Kings, Chronicles, Ezra–Nehemiah, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, the Twelve, Matthew, Mark, Luke, John, Acts, Romans, 1 and 2 Corinthians, Galatians, Ephesians, Philippians, Colossians and Philemon, 1–2 Thessalonians, 1–2 Timothy and Titus, Hebrews, James, 1 Peter, 2 Peter and Jude, 1 John, 2 and 3 John, Revelation" }
+    title: { zh: "整本圣经的脉络", en: "The shape of the whole Bible" }
+    summary: { zh: "八条贯穿全本圣经的主线：圣约、国度、圣殿、出埃及、创造、羔羊、牧人，以及怎样在旧约里读出基督。", en: "Eight lines through the whole Bible: covenant, kingdom, temple, exodus, creation, lamb, shepherd, and reading Christ in the Old Testament." }
+  - id: images-1
+    title: { zh: "圣经里的意象（一）", en: "Images in the Bible 1" }
+    summary: { zh: "形像、家、智慧、饼、光、水、山、婚筵、受膏者、树、磐石、后裔、城。", en: "Image, home, wisdom, bread, light, water, mountain, wedding, the anointed, tree, rock, seed, city." }
+  - id: images-2
+    title: { zh: "圣经里的意象（二）", en: "Images in the Bible 2" }
+    summary: { zh: "旷野、衣服、安息、长子、杯、葡萄树、火、海、轭、产业、麦基洗德、收割、尘土。", en: "Wilderness, clothing, rest, firstborn, cup, vine, fire, sea, yoke, inheritance, Melchizedek, harvest, dust." }
+  - id: images-3
+    title: { zh: "圣经里的意象（三）", en: "Images in the Bible 3" }
+    summary: { zh: "血、门、云、余民、道路、名字、筵席、心、角声、盐、翅膀、眼泪、气息。", en: "Blood, door, cloud, remnant, way, name, feast, heart, trumpet, salt, wings, tears, breath." }
+  - id: images-4
+    title: { zh: "圣经里的意象（四）", en: "Images in the Bible 4" }
+    summary: { zh: "歌、君王、星、园子、石头、印、香、约柜、蛇、祭坛、冠冕、梦。", en: "Song, king, star, garden, stone, seal, incense, ark, serpent, altar, crown, dream." }
+  - id: read-law
+    title: { zh: "逐章读：摩西五经", en: "Chapter by chapter: the Law" }
+    summary: { zh: "创世记到申命记里的名章。", en: "Well-known chapters from Genesis to Deuteronomy." }
+  - id: read-history
+    title: { zh: "逐章读：历史书", en: "Chapter by chapter: History" }
+    summary: { zh: "约书亚记到以斯帖记里的名章。", en: "Well-known chapters from Joshua to Esther." }
+  - id: read-psalms-1
+    title: { zh: "逐章读：诗篇（一）", en: "Chapter by chapter: Psalms 1" }
+    summary: { zh: "信靠和赞美的诗。", en: "Psalms of trust and praise." }
+  - id: read-psalms-2
+    title: { zh: "逐章读：诗篇（二）", en: "Chapter by chapter: Psalms 2" }
+    summary: { zh: "感恩和哀告的诗。", en: "Psalms of thanksgiving and lament." }
+  - id: read-psalms-3
+    title: { zh: "逐章读：诗篇（三）", en: "Chapter by chapter: Psalms 3" }
+    summary: { zh: "悔改、默想和颂赞的诗。", en: "Psalms of repentance, meditation and praise." }
+  - id: read-wisdom
+    title: { zh: "逐章读：约伯记、箴言和传道书", en: "Chapter by chapter: Job, Proverbs, Ecclesiastes" }
+    summary: { zh: "智慧书里的几章。", en: "Chapters from the wisdom books." }
+  - id: read-isaiah
+    title: { zh: "逐章读：以赛亚书", en: "Chapter by chapter: Isaiah" }
+    summary: { zh: "从圣殿里的异象到受苦的仆人。", en: "From the temple vision to the suffering servant." }
+  - id: read-prophets
+    title: { zh: "逐章读：耶利米书到但以理书", en: "Chapter by chapter: Jeremiah to Daniel" }
+    summary: { zh: "耶利米书、耶利米哀歌、以西结书和但以理书里的名章。", en: "Well-known chapters from Jeremiah, Lamentations, Ezekiel and Daniel." }
+  - id: read-minor
+    title: { zh: "逐章读：十二小先知书", en: "Chapter by chapter: the Twelve" }
+    summary: { zh: "何西阿书到玛拉基书里的名章。", en: "Well-known chapters from Hosea to Malachi." }
+  - id: read-matthew-mark
+    title: { zh: "逐章读：马太福音和马可福音", en: "Chapter by chapter: Matthew and Mark" }
+    summary: { zh: "两卷福音书里的名章。", en: "Well-known chapters from the two Gospels." }
+  - id: read-luke-acts
+    title: { zh: "逐章读：路加福音和使徒行传", en: "Chapter by chapter: Luke and Acts" }
+    summary: { zh: "路加写的两卷书里的名章。", en: "Well-known chapters from Luke's two books." }
+  - id: read-john
+    title: { zh: "逐章读：约翰福音", en: "Chapter by chapter: John" }
+    summary: { zh: "约翰福音 21 章里的 15 章。", en: "Fifteen of the twenty-one chapters of John." }
+  - id: read-romans
+    title: { zh: "逐章读：罗马书", en: "Chapter by chapter: Romans" }
+    summary: { zh: "罗马书 16 章里的 11 章。", en: "Eleven of the sixteen chapters of Romans." }
+  - id: read-corinthians
+    title: { zh: "逐章读：哥林多前后书", en: "Chapter by chapter: 1 and 2 Corinthians" }
+    summary: { zh: "两封写给哥林多教会的信里的名章。", en: "Well-known chapters from the two letters to Corinth." }
+  - id: read-prison
+    title: { zh: "逐章读：加拉太书到歌罗西书", en: "Chapter by chapter: Galatians to Colossians" }
+    summary: { zh: "加拉太书、以弗所书、腓立比书和歌罗西书。", en: "Galatians, Ephesians, Philippians and Colossians." }
+  - id: read-pastoral
+    title: { zh: "逐章读：帖撒罗尼迦书信和教牧书信", en: "Chapter by chapter: Thessalonians and the Pastorals" }
+    summary: { zh: "帖撒罗尼迦前后书、提摩太前后书和提多书。", en: "1 and 2 Thessalonians, 1 and 2 Timothy and Titus." }
+  - id: read-hebrews-james
+    title: { zh: "逐章读：希伯来书和雅各书", en: "Chapter by chapter: Hebrews and James" }
+    summary: { zh: "更美的大祭司，和行出来的信心。", en: "A better high priest, and faith that acts." }
+  - id: read-general
+    title: { zh: "逐章读：彼得、约翰、犹大的书信和启示录", en: "Chapter by chapter: Peter, John, Jude and Revelation" }
+    summary: { zh: "彼得前后书、约翰一书、犹大书和启示录里的名章。", en: "1 and 2 Peter, 1 John, Jude, and well-known chapters of Revelation." }
+  - id: guides-ot
+    title: { zh: "逐卷导读：旧约", en: "Book guides: Old Testament" }
+    summary: { zh: "旧约各卷的背景、结构和读法。", en: "Setting, structure and how to read each Old Testament book." }
+  - id: guides-nt
+    title: { zh: "逐卷导读：新约", en: "Book guides: New Testament" }
+    summary: { zh: "新约各卷的背景、结构和读法。", en: "Setting, structure and how to read each New Testament book." }
   - id: background
-    title: { zh: 历史背景, en: Historical background }
-    summary: { zh: 古代近东、非利士人、波斯王塞鲁士、第二圣殿、罗马城市、罗马公民、保罗怎样写信、圣经里的书写、圣经时代的语言、死海古卷、圣经的地理、罗马世界里的十字架、会堂、敬畏神的外邦人、耶稣时代的圣殿、祭司和利未人、洁净和不洁净、希腊哲学和福音、新约里的钱币、圣经里的时间、长度和容量、农夫的一年、牧羊人、干旱之地的水、圣经里的房子、圣经里的灯、圣经里的饮食、圣经里的衣着、圣经里的婚礼、圣经时代的孩子、疾病和医治、圣经里的哀哭、怎样出门、圣经里的音乐、城门、加利利海上打鱼、各种手艺和行业、撒马利亚人、税吏、法利赛人和撒都该人、公会、希律家族、本丢·彼拉多、百夫长、耶稣的埋葬, en: "Ancient Near East, the Philistines, Cyrus king of Persia, Second Temple, Roman cities, Roman citizenship, how Paul wrote letters, writing in the Bible, languages in Bible times, the Dead Sea Scrolls, the geography of the Bible, the cross in the Roman world, the synagogue, God-fearing Gentiles, the temple in Jesus' day, priests and Levites, clean and unclean, Greek philosophy and the gospel, money in the New Testament, telling time in the Bible, measures, the farming year, shepherds, water in a dry land, houses in the Bible, lamps in the Bible, food in the Bible, clothing in the Bible, weddings in the Bible, children in Bible times, illness and healing, mourning in the Bible, travel, music in the Bible, the city gate, fishing on the Sea of Galilee, trades and crafts, the Samaritans, tax collectors, the Pharisees and Sadducees, the council, the Herods, Pontius Pilate, centurions, the burial of Jesus" }
+    title: { zh: "背景（一）：世界、文字和语言", en: "Background 1: world, writing and languages" }
+    summary: { zh: "古代近东、波斯、罗马，以及圣经时代的书写和语言。", en: "The ancient Near East, Persia, Rome, and writing and languages in Bible times." }
+  - id: background-worship
+    title: { zh: "背景（二）：圣殿、会堂和度量", en: "Background 2: temple, synagogue and measures" }
+    summary: { zh: "地理、十字架、会堂、圣殿、祭司、洁净，以及钱币、时间和度量。", en: "Geography, crucifixion, synagogue, temple, priests, purity, and money, time and measures." }
+  - id: background-daily
+    title: { zh: "背景（三）：日常生活", en: "Background 3: daily life" }
+    summary: { zh: "耕种、牧羊、房屋、饮食、衣着、婚礼、疾病、出行、音乐和手艺。", en: "Farming, shepherding, houses, food, clothing, weddings, illness, travel, music and trades." }
+  - id: background-people
+    title: { zh: "背景（四）：福音书里的人群", en: "Background 4: groups in the Gospels" }
+    summary: { zh: "撒马利亚人、税吏、法利赛人、公会、希律、彼拉多和百夫长。", en: "Samaritans, tax collectors, Pharisees, the council, the Herods, Pilate and centurions." }
   - id: church-history
-    title: { zh: 两千年的教会, en: Two thousand years of the church }
-    summary: { zh: 早期信经、使徒后教父、爱任纽、罗马帝国里的早期基督徒、佩蓓图阿和菲丽西塔斯、亚他那修、埃塞俄比亚的古老教会、旷野教父、卡帕多西亚教父、金口约翰、耶柔米、安波罗修、奥古斯丁、帕特里克、本笃、圣像之争、西里尔和美多德、东西教会分裂、中世纪、亚西西的方济各、扬·胡斯、托马斯·厄·肯培、宗教改革、马丁·路德、加尔文、特兰托会议、重洗派、英文圣经、帕斯卡、劳伦斯弟兄、班扬和《天路历程》、敬虔运动和大觉醒、约翰·卫斯理、约翰·牛顿、威伯福斯、克理威廉、近代宣教、克劳瑟、慕勒、司布真、慕迪、芬妮·克罗斯比、拉玛拜、艾米·卡迈克尔、福音最早来到中国（635–1807）、中文圣经、中国教会（至 1949 年）、马礼逊、梁发、宾惠廉、戴德生、李提摩太、席胜魔、洛蒂·穆恩、苏慧廉、柏格理、狄考文、石美玉和康成、丁立美、余慈度、诚静怡、盖群英和冯氏姐妹、宋尚节、利德尔、艾伟德、20 世纪的教会, en: "Early creeds, the Apostolic Fathers, Irenaeus, early Christians under Rome, Perpetua and Felicity, Athanasius, the ancient church of Ethiopia, the Desert Fathers, the Cappadocian Fathers, John Chrysostom, Jerome, Ambrose, Augustine, Patrick, Benedict, the iconoclast controversy, Cyril and Methodius, the East-West schism, the Middle Ages, Francis of Assisi, Jan Hus, Thomas à Kempis, the Reformation, Martin Luther, John Calvin, the Council of Trent, the Anabaptists, the English Bible, Blaise Pascal, Brother Lawrence, John Bunyan and The Pilgrim's Progress, Pietism and the Great Awakening, John Wesley, John Newton, William Wilberforce, William Carey, modern missions, Samuel Ajayi Crowther, George Müller, Charles Spurgeon, D. L. Moody, Fanny Crosby, Pandita Ramabai, Amy Carmichael, the gospel in China before 1807, the Chinese Bible, the church in China to 1949, Robert Morrison, Liang Fa, William Burns, Hudson Taylor, Timothy Richard, Xi Shengmo, Lottie Moon, William Soothill, Samuel Pollard, Calvin Mateer, Mary Stone and Ida Kahn, Ding Limei, Dora Yu, Cheng Jingyi, Mildred Cable and the French sisters, John Sung, Eric Liddell, Gladys Aylward, the twentieth-century church" }
+    title: { zh: "教会历史（一）：早期教会", en: "Church history 1: the early church" }
+    summary: { zh: "从使徒之后到九世纪：信经、殉道者、教父和修道。", en: "From the generation after the apostles to the ninth century: creeds, martyrs, fathers and monasteries." }
+  - id: history-reformation
+    title: { zh: "教会历史（二）：中世纪到大觉醒", en: "Church history 2: Middle Ages to the awakenings" }
+    summary: { zh: "东西方分裂、中世纪、宗教改革，以及敬虔运动和大觉醒。", en: "The East–West schism, the Middle Ages, the Reformation, and Pietism and the awakenings." }
+  - id: history-mission
+    title: { zh: "教会历史（三）：宣教的年代", en: "Church history 3: the age of missions" }
+    summary: { zh: "近代宣教运动，以及 19、20 世纪的几位人物。", en: "The modern missionary movement and several figures of the 19th and 20th centuries." }
+  - id: history-china
+    title: { zh: "教会历史（四）：福音来到中国", en: "Church history 4: the gospel comes to China" }
+    summary: { zh: "从唐朝景教到 1949 年：中文圣经、宣教士和中国信徒。", en: "From the Tang-dynasty Church of the East to 1949: the Chinese Bible, missionaries and Chinese believers." }
   - id: doctrine
-    title: { zh: 更深地认识救恩, en: Understanding salvation more deeply }
-    summary: { zh: 神的属性、神的圣洁、神的爱、神的信实、神的公义、神的忿怒、神的怜悯、智慧、同在、神的名字、人和原罪、基督的神人二性、圣灵、十字架、与基督联合、称义和成圣、信心是什么、基督徒和旧约律法、得儿子的名分、神的护理、神善待万民、神的主权和人的选择、天使和属灵的争战、教会的四个特征、教会的使命、身体的复活、神的启示, en: "The attributes of God, the holiness of God, the love of God, the faithfulness of God, the justice of God, the wrath of God, the mercy of God, the wisdom of God, the presence of God, the names of God, humanity and original sin, the person of Christ, the Holy Spirit, the cross, union with Christ, justification and sanctification, what faith is, Christians and the Old Testament law, adoption, providence, God's kindness to all, sovereignty and choice, angels and spiritual warfare, the four marks of the church, the mission of the church, the resurrection of the body, how God reveals himself" }
+    title: { zh: "教义（一）：神是怎样的神", en: "Doctrine 1: what God is like" }
+    summary: { zh: "神的属性和神的名字。", en: "The attributes and names of God." }
+  - id: doctrine-salvation
+    title: { zh: "教义（二）：救恩和教会", en: "Doctrine 2: salvation and the church" }
+    summary: { zh: "人、基督、圣灵、十字架、称义和成圣、护理、教会和复活。", en: "Humanity, Christ, the Spirit, the cross, justification and sanctification, providence, the church and the resurrection." }
   - id: church-teaching
-    title: { zh: 各传统的不同教导, en: Where the traditions differ }
-    summary: { zh: 三大传统概览、圣经的权威和正典、基督再来、洗礼和圣餐、圣礼的数目、属灵恩赐、女性的服事、教会治理、马利亚、圣徒和圣像、认罪、七罪宗、七德、“降在阴间”、炼狱、会不会失去救恩、崇拜的方式, en: "An overview of the three traditions, Scripture's authority and canon, Christ's return, baptism and the Lord's Supper, the number of sacraments, spiritual gifts, women in ministry, church government, Mary, saints and icons, confession, the seven deadly sins, the seven virtues, “he descended to the dead,” purgatory, whether salvation can be lost, and ways of worship" }
+    title: { zh: "各传统的不同教导", en: "Where the traditions differ" }
+    summary: { zh: "天主教、东正教和新教在圣经、圣礼、末世、教会治理等题目上的看法。", en: "How Catholic, Orthodox and Protestant traditions see Scripture, the sacraments, the last things, church government and more." }
   - id: ethics
-    title: { zh: 基督徒的伦理, en: Christian ethics }
-    summary: { zh: 良心；婚姻、离婚和再婚；性伦理；安息日和主日；战争与和平；成功神学；喝酒；说话的伦理；工作和生意中的诚实；雇主和员工；借贷和利息；赌博和彩票；誓言和守信；关心穷人和寄居的；受造世界的管理；偏见和偏待人；人和动物；说谎的难题；打官司, en: "Conscience; marriage, divorce, and remarriage; sexual ethics; the Sabbath and the Lord's Day; war and peace; the prosperity gospel; alcohol; the ethics of speech; honesty in work and business; employers and workers; borrowing, debt, and interest; gambling; oaths and keeping your word; care for the poor and the foreigner; care for creation; prejudice and partiality; people and animals; hard questions about lying; going to court" }
+    title: { zh: "基督徒的伦理", en: "Christian ethics" }
+    summary: { zh: "良心、婚姻、性、战争、金钱、说话、工作和照管受造的世界。", en: "Conscience, marriage, sex, war, money, speech, work and care for creation." }
   - id: leading
-    title: { zh: 带领他人, en: Leading others }
-    summary: { zh: 带查经、向耶稣学问问题、处理小组难处、陪伴受苦的人、预备分享、带领祷告、带领唱诗、主持聚会、接待新朋友、带孩子认识圣经、保护孩子和弱势的人、一对一陪伴初信的人、在聚会中读经、陪伴有疑问的人、被问倒的时候、分担服事、带领者的疲惫、管理教会的钱、带领者的品格、培养接班的人, en: "Leading studies, learning to ask questions from Jesus, handling hard moments, caring for those who suffer, preparing a talk, leading prayer, leading singing, leading a gathering, welcoming newcomers, teaching children, keeping children and vulnerable people safe, walking one-to-one with new believers, reading Scripture aloud, walking with people who have doubts, when you are stumped, sharing the load, tiredness in leaders, handling church money, the character of leaders, and raising up new leaders" }
+    title: { zh: "带领他人", en: "Leading others" }
+    summary: { zh: "带查经、带祷告、带聚会、陪伴人，以及带领者自己的品格和休息。", en: "Leading Bible study, prayer and gatherings, walking with people, and a leader's own character and rest." }

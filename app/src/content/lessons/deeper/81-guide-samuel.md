@@ -5,7 +5,7 @@ title:
 summary:
   zh: "撒母耳记讲以色列从士师时代走到君王时代：哈拿的祷告、撒母耳的呼召、扫罗的兴起和失败、大卫的被选和犯罪，以及神给大卫的永约。本课介绍全书的结构、主要的人物和主题、学者对成书的讨论，以及它和新约的关系。"
   en: "Samuel tells how Israel moved from the time of the judges to the time of kings: Hannah's prayer, Samuel's call, Saul's rise and failure, David's choosing and sin, and God's everlasting covenant with David. This lesson introduces the book's structure, its main characters and themes, scholarly discussion of its composition, and its link to the New Testament."
-unit: book-guides
+unit: guides-ot
 order: 8
 minutes: 9
 status: published

@@ -5,8 +5,8 @@ title:
 summary:
   zh: "会幕里有一座烧香的坛，亚伦每天早晚在耶和华面前烧香。诗人祷告说：“愿我的祷告如香陈列在你面前！”施洗约翰的父亲撒迦利亚在殿里烧香的时候，众百姓在外面祷告。博士献给婴孩耶稣的礼物里有乳香。保罗说基督为我们舍了自己，“当作馨香的供物”。到了启示录，金炉里盛满的香，“就是众圣徒的祈祷”。本课顺着这条主线读圣经。"
   en: "The tabernacle had an altar for burning incense, and Aaron burned incense before Yahweh every morning and evening. The psalmist prayed, “Let my prayer be set before you like incense.” When Zechariah, father of John the Baptist, burned incense in the temple, the people prayed outside. The Magi's gifts to the child Jesus included frankincense. Paul says Christ gave himself for us as “a sweet-smelling fragrance.” In Revelation, the golden bowls full of incense “are the prayers of the saints.” This lesson follows this thread through the Bible."
-unit: whole-bible
-order: 55
+unit: images-4
+order: 8
 minutes: 8
 status: published
 review: checked

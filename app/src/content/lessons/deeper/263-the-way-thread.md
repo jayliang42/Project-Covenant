@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经常用“道路”来说人的一生：伊甸园东边有基路伯把守通往生命树的道路；诗篇说有义人的道路，也有恶人的道路；先知呼喊“在旷野预备耶和华的路”；耶稣说“我就是道路”；最早的信徒甚至被称为“信奉这道的人”。本课沿着这条线读一遍。"
   en: "Scripture often speaks of life as a way: east of Eden cherubim guarded the way to the tree of life; the Psalms speak of the way of the righteous and the way of the wicked; the prophet cried, “Prepare the way of Yahweh in the wilderness”; Jesus said, “I am the way”; and the first believers were even called those “of the Way.” This lesson follows that thread."
-unit: whole-bible
-order: 39
+unit: images-3
+order: 5
 minutes: 6
 status: published
 review: checked

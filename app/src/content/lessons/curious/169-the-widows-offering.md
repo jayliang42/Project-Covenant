@@ -5,8 +5,8 @@ title:
 summary:
   zh: "耶稣在圣殿里坐在银库对面，看人怎样投钱。许多财主投了很多，一个穷寡妇只投了两个小钱。耶稣说：“这穷寡妇投入库里的，比众人所投的更多。”就在这之前，耶稣刚刚警告门徒要防备那些“侵吞寡妇的家产”的文士。本课读马可福音 12:38-44，看耶稣怎样看奉献，也介绍对这段经文的几种读法。"
   en: "In the temple, Jesus sat opposite the treasury and watched how people gave. Many rich people put in large amounts; a poor widow put in only two small coins. Jesus said, “this poor widow gave more than all those who are giving into the treasury.” Just before this, Jesus had warned his disciples about scribes “who devour widows’ houses.” This lesson reads Mark 12:38-44 to see how Jesus views giving, and introduces several ways of reading the passage."
-unit: jesus
-order: 53
+unit: jesus-cross
+order: 5
 minutes: 6
 status: published
 review: checked

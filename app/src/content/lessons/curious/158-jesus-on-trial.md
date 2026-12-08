@@ -5,8 +5,8 @@ title:
 summary:
   zh: "耶稣在客西马尼园被捉拿以后，一夜之间被带到几个审判者面前：大祭司和公会找不到相合的见证，最后因为他承认自己是基督，定他该死的罪；罗马巡抚彼拉多三次说查不出他有什么罪，却为了叫众人喜悦，释放了巴拉巴，把耶稣交给人钉十字架；希律想看他行神迹，耶稣一言不答。本课顺着福音书读这几场审判，也谈怎样正确地读这段历史。"
   en: "After his arrest in Gethsemane, Jesus was brought overnight before several judges. The high priest and the council could find no consistent witnesses, and finally condemned him to death when he confessed that he was the Christ. The Roman governor Pilate said three times that he found no fault in him, yet to please the crowd he released Barabbas and handed Jesus over to be crucified. Herod hoped to see him perform a miracle, and Jesus gave him no answer. This lesson follows the Gospels through these trials and discusses how to read this history rightly."
-unit: jesus
-order: 56
+unit: jesus-cross
+order: 8
 minutes: 8
 status: published
 review: checked

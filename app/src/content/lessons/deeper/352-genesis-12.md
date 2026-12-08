@@ -5,8 +5,8 @@ title:
 summary:
   zh: "创世记前十一章讲到罪怎样扩散，最后是巴别塔，人要“传扬我们的名”。第 12 章，神呼召亚伯兰离开本地、本族、父家，应许叫他的名为大，并且“地上的万族都要因你得福”。亚伯兰就照着耶和华的吩咐去了。可是同一章的后半，他就因为害怕，在埃及说了谎。本课一段一段地读这一章，看神的应许怎样成为整本圣经故事的转折。"
   en: "Genesis 1–11 tells how sin spread, ending with the tower of Babel, where people wanted to “make a name for ourselves.” In chapter 12 God calls Abram to leave his country, his relatives, and his father's house, promising to make his name great and that “All the families of the earth will be blessed through you.” So Abram went, as Yahweh had told him. Yet in the second half of the same chapter, out of fear, he lies in Egypt. This lesson reads the chapter section by section and sees how God's promise becomes a turning point for the whole biblical story."
-unit: reading-books
-order: 5
+unit: read-law
+order: 3
 minutes: 7
 status: published
 review: checked

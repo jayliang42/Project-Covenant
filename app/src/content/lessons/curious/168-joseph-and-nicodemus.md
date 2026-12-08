@@ -5,8 +5,8 @@ title:
 summary:
   zh: "耶稣死在十字架上以后，两个犹太公会里的人出来了：亚利马太的约瑟“放胆进去见彼拉多，求耶稣的身体”，尼哥底母带来约一百斤没药和沉香。两人原本都不敢公开跟随耶稣：约瑟“因怕犹太人，就暗暗地作门徒”，尼哥底母第一次是“夜里来见耶稣”。本课看这两个人怎样在耶稣死后站出来。"
   en: "After Jesus died on the cross, two members of the Jewish council came forward: Joseph of Arimathea “boldly went in to Pilate, and asked for Jesus’ body,” and Nicodemus brought about a hundred pounds of myrrh and aloes. Neither had followed Jesus openly before: Joseph was a disciple “but secretly for fear of the Jews,” and Nicodemus had first come to Jesus “by night.” This lesson looks at how these two men stepped forward after Jesus' death."
-unit: jesus
-order: 59
+unit: jesus-cross
+order: 11
 minutes: 6
 status: published
 review: checked

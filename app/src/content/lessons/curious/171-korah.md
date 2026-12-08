@@ -5,8 +5,8 @@ title:
 summary:
   zh: "在旷野里，利未人可拉联合二百五十个首领攻击摩西和亚伦，说：“你们擅自专权！”摩西提醒他，神已经让利未人亲近他、办帐幕的事，“这岂为小事？你们还要求祭司的职任吗？”结果地开了口，可拉一党灭亡了。可是经文特别说：“然而可拉的众子没有死亡。”后来诗篇里有好几篇的标题写着“可拉后裔的诗”，其中一句说：“宁可在我神殿中看门”。本课读民数记 16 章，看嫉妒和野心，也看神的恩典怎样临到下一代。"
   en: "In the wilderness, Korah the Levite joined with two hundred fifty leaders to confront Moses and Aaron, saying, “You take too much on yourself.” Moses reminded him that God had already brought the Levites near to serve at the tabernacle: “Is it a small thing to you ... Do you seek the priesthood also?” The ground opened and Korah's company perished. Yet the text adds, “Notwithstanding, the sons of Korah didn’t die.” Later, several psalms carry headings naming the sons of Korah, and one of them says, “I would rather be a doorkeeper in the house of my God.” This lesson reads Numbers 16 to look at envy and ambition, and at how God's grace reached the next generation."
-unit: big-story
-order: 19
+unit: story-exodus
+order: 7
 minutes: 7
 status: published
 review: checked

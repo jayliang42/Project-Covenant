@@ -5,8 +5,8 @@ title:
 summary:
   zh: "轭是套在牛颈上、让它拉犁拉车的横木。在圣经里，轭常常代表压迫和重担：埃及的奴役、所罗门之后的重税、巴比伦的铁轭。神应许要“折断”这些轭。耶稣却邀请人说：“你们当负我的轭……因为我的轭是容易的，我的担子是轻省的。”本课沿着这条线读，看人从哪一种轭里得释放，又负起哪一种轭。"
   en: "A yoke is the wooden beam laid across an ox's neck so it can pull a plough or cart. In Scripture the yoke often stands for oppression and burden: slavery in Egypt, heavy labour after Solomon, the iron yoke of Babylon. God promises to break these yokes. Yet Jesus invites people, “Take my yoke upon you ... For my yoke is easy, and my burden is light.” This lesson follows this thread and asks which yoke we are freed from and which yoke we take up."
-unit: whole-bible
-order: 30
+unit: images-2
+order: 9
 minutes: 7
 status: published
 review: checked

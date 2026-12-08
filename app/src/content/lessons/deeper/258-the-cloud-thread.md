@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经里，云常常和神的同在、神的荣耀连在一起。在旷野，耶和华在云柱中领以色列人的路；会幕和圣殿建成时，云彩充满了神的殿。在新约，耶稣登山变像时有云彩遮盖门徒，他升天时有云彩把他接去，他也说人子要“驾着天上的云降临”。本课沿着这条线读一遍。"
   en: "In Scripture, cloud is often linked with God's presence and glory. In the wilderness Yahweh led Israel in a pillar of cloud; when the tabernacle and the temple were completed, cloud filled God's house. In the New Testament a cloud overshadowed the disciples at the transfiguration, a cloud received Jesus at his ascension, and he said the Son of Man would come “with the clouds of the sky.” This lesson follows that thread."
-unit: whole-bible
-order: 37
+unit: images-3
+order: 3
 minutes: 6
 status: published
 review: checked

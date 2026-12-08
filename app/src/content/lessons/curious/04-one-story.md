@@ -5,7 +5,7 @@ title:
 summary:
   zh: 创造、失落、应许与以色列、耶稣、教会、新创造。66 卷书讲的是同一个故事。
   en: Creation, fall, Israel, Jesus, the church, and new creation. The 66 books tell one story.
-unit: big-story
+unit: story-beginnings
 order: 1
 minutes: 6
 status: published

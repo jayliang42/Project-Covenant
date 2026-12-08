@@ -5,7 +5,7 @@ title:
 summary:
   zh: "五旬节以后不久，彼得和约翰上圣殿祷告，遇见一个生来瘸腿、天天在殿门口求钱的人。彼得说：“金银我都没有，只把我所有的给你：我奉拿撒勒人耶稣基督的名，叫你起来行走！”那人就跳起来赞美神。彼得、约翰因此被带到公会，却放胆说：“我们所看见所听见的，不能不说。”本课读使徒行传 3–4 章。"
   en: "Not long after Pentecost, Peter and John went up to the temple to pray and met a man, lame from birth, who begged at the temple gate every day. Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!” The man leapt up praising God. Peter and John were brought before the council because of it, yet they boldly said, “we can't help telling the things which we saw and heard.” This lesson reads Acts 3–4."
-unit: story-end
+unit: church-begins
 order: 2
 minutes: 6
 status: published

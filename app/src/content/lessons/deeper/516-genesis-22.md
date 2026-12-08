@@ -5,8 +5,8 @@ title:
 summary:
   zh: "创世记 22 章，“神要试验亚伯拉罕”，叫他把独生的儿子以撒献为燔祭。路上以撒问：“燔祭的羊羔在哪里呢？”亚伯拉罕说：“我儿，神必自己预备作燔祭的羊羔。”在最后一刻，天使拦阻他：“你不可在这童子身上下手。”亚伯拉罕看见一只公羊，就献上代替儿子，给那地方起名叫“耶和华以勒”。这是圣经里很难读的一章，本课一段一段地读它，也说到读者常有的疑问。"
   en: "In Genesis 22, “God tested Abraham,” telling him to offer his only son Isaac as a burnt offering. On the way Isaac asks, “where is the lamb for a burnt offering?” Abraham answers, “God will provide himself the lamb for a burnt offering, my son.” At the last moment the angel stops him: “Don’t lay your hand on the boy.” Abraham sees a ram and offers it instead of his son, naming the place “Yahweh Will Provide.” This is one of the hardest chapters in the Bible to read; this lesson reads it section by section and addresses questions readers often have."
-unit: reading-books
-order: 7
+unit: read-law
+order: 5
 minutes: 8
 status: published
 review: checked

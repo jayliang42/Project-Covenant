@@ -5,7 +5,7 @@ title:
 summary:
   zh: "《出埃及记》讲神怎样救以色列人脱离为奴之地，在西奈山和他们立约，并住在他们中间。本课介绍全书的三个部分，以及学者对出埃及年代的几种看法。"
   en: "Exodus tells how God rescued Israel from slavery, made a covenant with them at Sinai, and came to dwell among them. This lesson introduces the book's three parts and the views scholars hold on the date of the exodus."
-unit: book-guides
+unit: guides-ot
 order: 2
 minutes: 9
 status: published

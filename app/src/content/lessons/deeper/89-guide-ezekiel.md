@@ -5,7 +5,7 @@ title:
 summary:
   zh: "以西结是被掳到巴比伦的祭司。他在异象里看见神的荣耀离开耶路撒冷的圣殿，又看见枯骨复活、荣耀回到新的圣殿。这卷书的图像很奇特，读起来不容易。本课介绍以西结的时代、全书的三部分，以及“神的荣耀”这条主线。"
   en: "Ezekiel was a priest exiled to Babylon. In visions he saw God's glory leave the temple in Jerusalem, and later saw dry bones live again and the glory return to a new temple. The book's imagery is strange and not easy to read. This lesson introduces Ezekiel's times, the book's three parts, and the thread of “God's glory.”"
-unit: book-guides
+unit: guides-ot
 order: 20
 minutes: 9
 status: published

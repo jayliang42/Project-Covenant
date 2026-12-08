@@ -9,14 +9,44 @@ color: "#8f5608"
 art: bible-library
 units:
   - id: what-is-it
-    title: { zh: 圣经是一本什么书, en: What kind of book is it? }
-    summary: { zh: 66 卷、两约、多种文体、怎样查经文、常见的词, en: "66 books, two testaments, kinds of writing, finding a verse, common words" }
-  - id: big-story
-    title: { zh: 一条大故事, en: One big story }
-    summary: { zh: 从创造到被掳归回，包括以诺、挪亚、亚伯拉罕和夏甲、亚伯拉罕为所多玛求情、罗得、以撒和利百加、雅各、利亚和拉结、约瑟、摩西、十样灾和逾越节、米利暗、金牛犊、旷野四十年、可拉的背叛、巴兰、节期、应许之地、喇合、亚干、迦勒、约书亚、士师、耶弗他、路得、哈拿、以利、撒母耳和扫罗、约拿单在密抹、大卫和歌利亚、大卫和约拿单、大卫在洞里饶了扫罗、亚比该、大卫、米非波设、拿单和大卫的认罪、押沙龙、所罗门、国分为二、亚撒、约伯、以利亚、撒勒法的寡妇、拿伯的葡萄园、约沙法、米该雅、以利沙和乃缦、书念的妇人、以利沙在多坍、约阿施、乌西雅、以赛亚、希西家和约西亚、玛拿西、西番雅、约拿、那鸿、何西阿、阿摩司和弥迦、约珥、耶利米、俄巴底亚、以西结、哈巴谷、但以理、巴比伦的两个王、古列、以斯帖、归回重建，以及哈该、撒迦利亚和玛拉基, en: "From creation to the return from exile, including Enoch, Noah, Abraham and Hagar, Abraham pleading for Sodom, Lot, Isaac and Rebekah, Jacob, Leah and Rachel, Joseph, Moses, the plagues and the Passover, Miriam, the golden calf, the wilderness years, Korah's rebellion, Balaam, the feasts, the promised land, Rahab, Achan, Caleb, Joshua, the judges, Jephthah, Ruth, Hannah, Eli, Samuel and Saul, Jonathan at Michmash, David and Goliath, David and Jonathan, David sparing Saul, Abigail, David, Mephibosheth, Nathan and David's confession, Absalom, Solomon, the divided kingdom, Asa, Job, Elijah, the widow of Zarephath, Naboth's vineyard, Jehoshaphat, Micaiah, Elisha and Naaman, the woman of Shunem, Elisha at Dothan, Joash, Uzziah, Isaiah, Hezekiah and Josiah, Manasseh, Zephaniah, Jonah, Nahum, Hosea, Amos and Micah, Joel, Jeremiah, Obadiah, Ezekiel, Habakkuk, Daniel, two kings of Babylon, Cyrus, Esther, the return, and Haggai, Zechariah, and Malachi" }
-  - id: jesus
-    title: { zh: 耶稣是谁, en: Who is Jesus? }
-    summary: { zh: 他的降生、撒迦利亚和伊利莎白、拿撒勒的约瑟、西面和亚拿、施洗约翰、旷野受试探、拿撒勒的会堂、迦百农的一天、教导、登山宝训、神迹、迦拿的婚宴、洁净圣殿、大臣的儿子、睚鲁的女儿和患血漏的女人、从房顶缒下来的瘫子、安息日的争论、五个饼两条鱼、在海面上走、平静风和海、住在坟茔里的人、百夫长和迦南妇人、耳聋舌结的人、拿因城的寡妇、“我是”的七句话、毕士大池边、生来瞎眼的人、拉撒路、马大和马利亚、遇见的人、法利赛人家里的女人、行淫时被拿的妇人、小孩子和有钱的人、瞎子巴底买、十个长大麻风的、十二使徒、彼得认耶稣是基督、登山变像、跟随他的妇女、好撒马利亚人的比喻、天国的比喻、大筵席的比喻、浪子的比喻、葡萄园工人和不饶恕人的仆人、讲祷告的比喻、两个财主的比喻、等候主再来的比喻、为门徒洗脚、伯大尼的香膏、圣殿里的三个问题、寡妇的两个小钱、加略人犹大、客西马尼园、耶稣受审、十字架上的七句话、安葬耶稣的约瑟和尼哥底母、死和复活、复活后的显现, en: "His birth, Zechariah and Elizabeth, Joseph of Nazareth, Simeon and Anna, John the Baptist, the temptation in the wilderness, the synagogue at Nazareth, a day in Capernaum, teaching, the Sermon on the Mount, miracles, the wedding at Cana, clearing the temple, the official's son, Jairus's daughter and the bleeding woman, the paralysed man let down through the roof, the Sabbath controversies, the five loaves and two fish, walking on the sea, calming the storm, the man among the tombs, the centurion and the Canaanite woman, the deaf man, the widow of Nain, the seven “I am” sayings, the pool of Bethesda, the man born blind, Lazarus, Martha and Mary, the people he met, the woman in the Pharisee's house, the woman caught in adultery, the children and the rich man, blind Bartimaeus, the ten lepers, the twelve apostles, Peter's confession, the transfiguration, the women who followed him, the parable of the Good Samaritan, the parables of the kingdom, the great banquet, the lost son, the vineyard workers and the unforgiving servant, the parables about prayer, the two rich men, the parables of waiting for his return, washing the disciples' feet, the anointing at Bethany, three questions in the temple, the widow's two coins, Judas Iscariot, Gethsemane, the trials of Jesus, the seven sayings from the cross, Joseph and Nicodemus at his burial, his death and resurrection, and his appearances after rising" }
+    title: { zh: "圣经是一本什么书", en: "What kind of book is it?" }
+    summary: { zh: "五课认识圣经的样子：66 卷、两约、文体、怎样查经文、常见的词。", en: "Five lessons on what the Bible is: 66 books, two testaments, kinds of writing, finding a verse, common words." }
+  - id: story-beginnings
+    title: { zh: "大故事（一）：起初和族长", en: "The big story 1: beginnings and the patriarchs" }
+    summary: { zh: "从创造到约瑟：世界怎样开始，神怎样拣选一个家族。", en: "From creation to Joseph: how the world began and how God chose one family." }
+  - id: story-exodus
+    title: { zh: "大故事（二）：出埃及和旷野", en: "The big story 2: exodus and wilderness" }
+    summary: { zh: "神救以色列人出埃及，在西奈立约，带他们走过旷野。", en: "God brings Israel out of Egypt, makes a covenant at Sinai and leads them through the wilderness." }
+  - id: story-land
+    title: { zh: "大故事（三）：进迦南和士师时代", en: "The big story 3: into the land and the judges" }
+    summary: { zh: "从约书亚到以利：进入应许之地，以及没有王的年代。", en: "From Joshua to Eli: entering the promised land, and the years without a king." }
+  - id: story-kings
+    title: { zh: "大故事（四）：扫罗、大卫和所罗门", en: "The big story 4: Saul, David and Solomon" }
+    summary: { zh: "以色列有了王。大卫的一生，所罗门的智慧和偏离，还有约伯的故事。", en: "Israel gets a king. David's life, Solomon's wisdom and his drift, and the story of Job." }
+  - id: story-divided
+    title: { zh: "大故事（五）：分裂的王国", en: "The big story 5: the divided kingdom" }
+    summary: { zh: "国分为二以后：以利亚、以利沙，以及南北两国的几位王。", en: "After the kingdom splits: Elijah, Elisha, and kings of north and south." }
+  - id: story-exile
+    title: { zh: "大故事（六）：先知、被掳和归回", en: "The big story 6: prophets, exile and return" }
+    summary: { zh: "先知的警告和应许，被掳到巴比伦，后来回到耶路撒冷。", en: "The prophets' warnings and promises, exile in Babylon, and the return to Jerusalem." }
+  - id: jesus-beginning
+    title: { zh: "耶稣（一）：降生和开始传道", en: "Jesus 1: birth and first days of ministry" }
+    summary: { zh: "耶稣是谁，他怎样降生，怎样开始传道。", en: "Who Jesus is, how he was born and how his ministry began." }
+  - id: jesus-works
+    title: { zh: "耶稣（二）：教导和神迹", en: "Jesus 2: teaching and miracles" }
+    summary: { zh: "登山宝训，以及耶稣行的神迹：这些事要说明什么。", en: "The Sermon on the Mount and the miracles of Jesus: what they are meant to show." }
+  - id: jesus-people
+    title: { zh: "耶稣（三）：遇见耶稣的人", en: "Jesus 3: people who met him" }
+    summary: { zh: "“我是”的七句话，以及一个个遇见耶稣的人。", en: "The seven \"I am\" sayings, and people who met Jesus one by one." }
+  - id: jesus-parables
+    title: { zh: "耶稣（四）：比喻", en: "Jesus 4: parables" }
+    summary: { zh: "好撒马利亚人、浪子、天国的比喻，以及耶稣讲的其他故事。", en: "The good Samaritan, the lost son, the kingdom parables and other stories Jesus told." }
+  - id: jesus-cross
+    title: { zh: "耶稣（五）：最后一周、十字架和复活", en: "Jesus 5: the last week, the cross and the resurrection" }
+    summary: { zh: "从洗脚和进耶路撒冷，到十字架、空坟墓和复活以后的相遇。", en: "From the footwashing and the entry into Jerusalem to the cross, the empty tomb and the meetings after the resurrection." }
+  - id: church-begins
+    title: { zh: "教会的开始", en: "The church begins" }
+    summary: { zh: "从五旬节到耶路撒冷会议：福音怎样走出耶路撒冷。", en: "From Pentecost to the Jerusalem council: how the gospel left Jerusalem." }
   - id: story-end
-    title: { zh: 故事的结局, en: How the story ends }
-    summary: { zh: 教会的开始、美门口的瘸腿人、亚拿尼亚和撒非喇、司提反和腓利、彼得、彼得和哥尼流、彼得出监、保罗、巴拿巴、塞浦路斯和彼西底的安提阿、路司得、耶路撒冷会议、提摩太、腓立比、帖撒罗尼迦和庇哩亚、雅典、哥林多、亚波罗、以弗所、特罗亚和米利都、早期教会里的普通人、保罗身边的同工、保罗在耶路撒冷被捕、保罗在亚基帕王面前、保罗到罗马、腓利门和阿尼西谋、启示录的七封信、宝座和羔羊、新天新地，以及怎样自己读下去, en: "The church begins, the lame man at the Beautiful Gate, Ananias and Sapphira, Stephen and Philip, Peter, Peter and Cornelius, Peter freed from prison, Paul, Barnabas, Cyprus and Pisidian Antioch, Lystra, the Jerusalem council, Timothy, Philippi, Thessalonica and Berea, Athens, Corinth, Apollos, Ephesus, Troas and Miletus, ordinary early believers, Paul's co-workers, Paul's arrest in Jerusalem, Paul before Agrippa, Paul's journey to Rome, Philemon and Onesimus, the seven letters of Revelation, the throne and the Lamb, all things made new, and how to keep reading" }
+    title: { zh: "保罗的旅程和故事的结局", en: "Paul's journeys and how the story ends" }
+    summary: { zh: "保罗和同工走过的城市，写给教会的信，以及启示录里的结局。", en: "The cities Paul and his coworkers visited, letters to churches, and the ending in Revelation." }

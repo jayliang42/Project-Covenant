@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经说：“信就是所望之事的实底，是未见之事的确据。”信心不等于盲目相信，也比心里同意几条道理更多；雅各说“鬼魔也信，却是战惊”。许多神学家把信心分成知道、认同和信靠三个方面。信心是神所赐的，也会成长；有时候它弱得只能说：“我信！但我信不足，求主帮助。”本课看圣经怎样讲信心，以及各传统在哪里一致、在哪里有不同的说法。"
   en: "Scripture says, “Now faith is assurance of things hoped for, proof of things not seen.” Faith is no blind leap, and it is more than agreeing with a few doctrines; James says, “The demons also believe, and shudder.” Many theologians describe faith as having three aspects: knowing, agreeing, and trusting. Faith is a gift of God, and it grows; sometimes it is so weak that all it can say is, “I believe. Help my unbelief!” This lesson looks at how Scripture speaks of faith, and where the Christian traditions agree and differ."
-unit: doctrine
-order: 17
+unit: doctrine-salvation
+order: 7
 minutes: 8
 status: published
 review: checked

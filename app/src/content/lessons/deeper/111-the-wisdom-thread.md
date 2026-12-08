@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经一再讲智慧：箴言说“敬畏耶和华是知识的开端”，所罗门求神赐他智慧，约伯问“智慧有何处可寻”，传道书在人生的虚空里寻找意义。新约说有“一人比所罗门更大”，保罗说基督是“神的智慧”。本课沿着智慧这条线读整本圣经，也看雅各书怎样讲“从上头来的智慧”。"
   en: "Scripture speaks often of wisdom: Proverbs says “the fear of Yahweh is the beginning of knowledge,” Solomon asks God for wisdom, Job asks, “Where will wisdom be found?”, and Ecclesiastes searches for meaning amid life's vapour. The New Testament says “someone greater than Solomon is here,” and Paul calls Christ “the wisdom of God.” This lesson follows the thread of wisdom through the whole Bible and looks at how James describes “the wisdom that is from above.”"
-unit: whole-bible
-order: 11
+unit: images-1
+order: 3
 minutes: 8
 status: published
 review: checked

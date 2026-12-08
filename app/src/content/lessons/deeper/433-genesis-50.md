@@ -5,8 +5,8 @@ title:
 summary:
   zh: "创世记最后一章，雅各死了，约瑟的哥哥们害怕约瑟要报复。约瑟哭了，说：“不要害怕，我岂能代替神呢？从前你们的意思是要害我，但神的意思原是好的，要保全许多人的性命。”他用亲爱的话安慰他们。临死前，约瑟吩咐以色列人将来把他的骸骨带回应许之地。本课一段一段地读这一章。"
   en: "In the last chapter of Genesis, Jacob dies, and Joseph's brothers fear that Joseph will take revenge. Joseph weeps and says, “Don’t be afraid, for am I in the place of God? As for you, you meant evil against me, but God meant it for good, to save many people alive.” He comforts them and speaks kindly to them. Before he dies, Joseph has the Israelites promise to carry his bones to the promised land. This lesson reads the chapter section by section."
-unit: reading-books
-order: 10
+unit: read-law
+order: 8
 minutes: 7
 status: published
 review: checked

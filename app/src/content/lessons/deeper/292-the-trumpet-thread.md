@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经里常常响起角声和号声：神在西奈山降临时角声甚大；以色列人用号招聚会众、出征打仗、守节献祭；禧年用角声宣告自由；先知说要在锡安吹角，呼召百姓悔改；新约说主再来的时候，“号筒末次吹响”，死人要复活。本课沿着整本圣经看这条线。"
   en: "Trumpets sound throughout the Bible: a loud trumpet blast when God came down on Sinai; trumpets to gather the people, to go to war, and at feasts and sacrifices; a trumpet to proclaim liberty in the year of jubilee; the prophets' call to blow the trumpet in Zion and return to God; and in the New Testament, “the last trumpet” at the Lord's return, when the dead will be raised. This lesson follows this thread through the whole Bible."
-unit: whole-bible
-order: 43
+unit: images-3
+order: 9
 minutes: 7
 status: published
 review: checked

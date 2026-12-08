@@ -5,7 +5,7 @@ title:
 summary:
   zh: "巴拿巴的名字意思是“劝慰子”。他卖了田地帮助穷人；别人都怕刚信主的扫罗，他却接待扫罗；他到安提阿鼓励新的教会；他和保罗一起出去传福音；后来他又给半途离开的马可第二次机会。本课读巴拿巴的故事，看一个常在别人背后支持别人的人。"
   en: "Barnabas's name means “son of encouragement.” He sold a field to help the poor; when everyone feared the newly converted Saul, he welcomed him; he encouraged the new church in Antioch; he travelled with Paul to spread the gospel; and later he gave Mark, who had turned back, a second chance. This lesson reads the story of Barnabas, a man who often stood behind others to support them."
-unit: story-end
+unit: church-begins
 order: 9
 minutes: 6
 status: published

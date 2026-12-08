@@ -5,8 +5,8 @@ title:
 summary:
   zh: "摩西是旧约里最重要的人物之一。他在法老的宫里长大，杀了人逃到旷野，四十年后在燃烧的荆棘前推辞神的呼召，后来带领以色列出埃及，在西奈山领受律法，为百姓向神求情，最后却没能进入应许之地。本课读摩西一生的故事，看神怎样塑造这个人。"
   en: "Moses is one of the most important figures in the Old Testament. He grew up in Pharaoh's palace, killed a man and fled to the wilderness, and forty years later tried to refuse God's call at the burning bush. He went on to lead Israel out of Egypt, receive the law at Sinai, and plead with God for the people, yet in the end he did not enter the promised land. This lesson reads the story of Moses' life and how God shaped him."
-unit: big-story
-order: 14
+unit: story-exodus
+order: 2
 minutes: 8
 status: published
 review: checked

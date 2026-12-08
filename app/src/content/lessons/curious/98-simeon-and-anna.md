@@ -5,7 +5,7 @@ title:
 summary:
   zh: "约瑟和马利亚带着婴孩耶稣到圣殿去，遇见了两位老人。西面“素常盼望以色列的安慰者来到”，他把孩子抱在怀里，说：“我的眼睛已经看见你的救恩。”年老的女先知亚拿“并不离开圣殿，禁食祈求，昼夜事奉神”，她也称谢神，向盼望救赎的人讲说这孩子。本课读路加福音 2 章，看长久的等候怎样得着回应。"
   en: "When Joseph and Mary brought the infant Jesus to the temple, they met two old people. Simeon had been “looking for the consolation of Israel,” and taking the child in his arms he said, “my eyes have seen your salvation.” The aged prophetess Anna “didn't depart from the temple, worshiping with fastings and petitions night and day,” and she too gave thanks and spoke of the child to those waiting for redemption. This lesson reads Luke 2 and sees how long waiting was answered."
-unit: jesus
+unit: jesus-beginning
 order: 5
 minutes: 5
 status: published

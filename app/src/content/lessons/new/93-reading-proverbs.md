@@ -5,8 +5,8 @@ title:
 summary:
   zh: "箴言一共 31 章，正好可以一个月每天读一章。它讲说话、勤劳、交友、金钱、管教和敬畏神，用简短的句子把智慧放进日常生活。本课介绍怎样读箴言：先看它的根基“敬畏耶和华是知识的开端”，再留意它的说话方式，有时两句看起来相反的话放在一起；最后提供一个一个月的读法。"
   en: "Proverbs has 31 chapters, just right for reading one a day for a month. It speaks of words, diligence, friendship, money, discipline, and the fear of God, setting wisdom into everyday life in short sayings. This lesson introduces how to read Proverbs: start from its foundation, “The fear of Yahweh is the beginning of knowledge”; notice its way of speaking, which sometimes sets two seemingly opposite sayings side by side; and try a simple plan for one month."
-unit: daily
-order: 26
+unit: daily-practice
+order: 13
 minutes: 6
 status: published
 review: checked

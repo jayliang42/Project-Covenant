@@ -5,8 +5,8 @@ title:
 summary:
   zh: "神应许亚伯拉罕：“我要把这地赐给你的后裔。”以色列各支派按着地界分得产业，利未人却没有地，因为“我就是你的分，是你的产业”。诗人说：“耶和华是我的产业。”耶稣说温柔的人“必承受地土”，新约说信徒是“神的后嗣，和基督同作后嗣”，有“存留在天上的基业”。本课沿着这条线读，看神给他子民的产业是什么。"
   en: "God promised Abraham, “I will give this land to your offspring.” Israel's tribes received their inheritance by allotted boundaries, but the Levites received no land, because “I am your portion and your inheritance.” A psalmist says, “Yahweh assigned my portion.” Jesus said the gentle “shall inherit the earth,” and the New Testament calls believers “heirs of God and joint heirs with Christ,” with “an incorruptible and undefiled inheritance ... reserved in Heaven.” This lesson follows this thread and asks what inheritance God gives his people."
-unit: whole-bible
-order: 31
+unit: images-2
+order: 10
 minutes: 7
 status: published
 review: checked

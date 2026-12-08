@@ -5,8 +5,8 @@ title:
 summary:
   zh: "许多人信主以后，发现家里只有自己一个人信。家人可能不理解，担心，甚至反对。耶稣对一个被医治的人说：“你回家去，到你的亲属那里，将主为你所做的……都告诉他们。”耶稣自己的弟兄起初也不信他，后来却和门徒一同祷告。本课看圣经怎样帮助我们在家里活出信仰：尊敬家人，用温柔的话回答，用生活作见证，也耐心为他们祷告。"
   en: "Many people come to faith and find that they are the only believer in their family. Family members may not understand, may worry, or may even object. Jesus told a man he had healed, “Go to your house, to your friends, and tell them what great things the Lord has done for you.” Jesus' own brothers did not believe in him at first, yet later they prayed together with the disciples. This lesson looks at how Scripture helps us live out our faith at home: honoring our family, answering gently, letting our lives bear witness, and praying for them patiently."
-unit: living
-order: 45
+unit: living-people
+order: 6
 minutes: 7
 status: published
 review: checked

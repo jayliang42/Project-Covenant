@@ -5,7 +5,7 @@ title:
 summary:
   zh: "耶稣回到他长大的拿撒勒，安息日在会堂里打开以赛亚书，念道：“主的灵在我身上，因为他用膏膏我，叫我传福音给贫穷的人……”然后说：“今天这经应验在你们耳中了。”家乡的人起初称赞他，后来却怒气满胸，要把他推下山崖。本课读路加福音 4:14-30，看耶稣怎样说明他来的使命。"
   en: "Jesus returned to Nazareth, where he had grown up, and on the Sabbath in the synagogue he opened the scroll of Isaiah and read: “The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor ...” Then he said, “Today, this Scripture has been fulfilled in your hearing.” His hometown at first spoke well of him, then grew furious and tried to throw him off a cliff. This lesson reads Luke 4:14-30 and looks at how Jesus described his mission."
-unit: jesus
+unit: jesus-beginning
 order: 8
 minutes: 6
 status: published

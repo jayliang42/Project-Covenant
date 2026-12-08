@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经里的旷野是缺水、危险、孤单的地方，也是神常常遇见人的地方。夏甲在旷野遇见“看顾人的神”；以色列在旷野四十年，学习人活着要靠神的话；以利亚在旷野求死，天使给他饼和水；施洗约翰在旷野预备主的道；耶稣在旷野受试探，也常退到旷野去祷告。先知还应许，旷野将来要开花。本课顺着这条主线读圣经。"
   en: "In Scripture the wilderness is a place of thirst, danger, and loneliness, and also a place where God often meets people. Hagar met “a God who sees” in the wilderness; Israel spent forty years there learning to live by God's word; Elijah asked to die in the wilderness, and an angel brought him bread and water; John the Baptist prepared the Lord's way in the wilderness; Jesus was tempted there and often withdrew there to pray. The prophets also promised that the wilderness would one day blossom. This lesson follows this thread through Scripture."
-unit: whole-bible
-order: 53
+unit: images-4
+order: 6
 minutes: 8
 status: published
 review: checked

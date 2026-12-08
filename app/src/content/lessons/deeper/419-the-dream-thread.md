@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经里有许多梦：雅各梦见一个梯子通到天上，约瑟梦见禾捆向他下拜，又为法老解梦；但以理为尼布甲尼撒解梦；约瑟在梦中得知要娶马利亚。可是圣经也提醒：“多梦和多言，其中多有虚幻”，做梦的人若叫人随从别神，就不可听他。本课顺着梦这条主线，看神怎样说话，也看今天怎样看待梦。"
   en: "The Bible contains many dreams: Jacob dreamed of a stairway reaching to heaven; Joseph dreamed of sheaves bowing to his, and later interpreted Pharaoh's dreams; Daniel interpreted Nebuchadnezzar's dream; and Joseph of Nazareth learned in a dream to take Mary as his wife. Yet Scripture also warns that “in the multitude of dreams there are vanities,” and that a dreamer who leads people after other gods must not be heeded. This lesson follows the thread of dreams to see how God speaks and how to think about dreams today."
-unit: whole-bible
-order: 60
+unit: images-4
+order: 13
 minutes: 7
 status: published
 review: checked

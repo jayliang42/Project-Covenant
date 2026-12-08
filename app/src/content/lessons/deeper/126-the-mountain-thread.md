@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经里很多重要的事发生在山上：亚伯拉罕在摩利亚山献以撒，神在西奈山颁布律法，以利亚在迦密山求火，圣殿建在锡安山，耶稣在山上教训人、变像，复活后在山上差遣门徒。最后，约翰在“一座高大的山”上看见新耶路撒冷。本课沿着山这条线读整本圣经。"
   en: "Many key events in the Bible happen on mountains: Abraham offers Isaac on Moriah, God gives the law at Sinai, Elijah calls down fire on Carmel, the temple stands on Zion, and Jesus teaches on a mountain, is transfigured on a high mountain, and after rising sends out his disciples from a mountain. At the end, John sees the new Jerusalem from “a great and high mountain.” This lesson follows the thread of mountains through the whole Bible."
-unit: whole-bible
-order: 15
+unit: images-1
+order: 7
 minutes: 8
 status: published
 review: checked

@@ -5,7 +5,7 @@ title:
 summary:
   zh: "伊甸园以后，创世记 4–11 章讲了三个有名的故事：该隐杀了弟弟亚伯，挪亚的洪水，还有巴别塔。罪从一个家庭扩散到全地，神却一再保守，最后呼召亚伯拉罕，要“地上的万族都因你得福”。本课读这几个故事，也介绍古代近东的洪水故事和学者的不同看法。"
   en: "After Eden, Genesis 4–11 tells three well-known stories: Cain killing his brother Abel, Noah's flood, and the tower of Babel. Sin spreads from one family to the whole earth, yet God keeps preserving, and finally calls Abraham so that “all the families of the earth will be blessed.” This lesson reads these stories and introduces the flood stories of the ancient Near East and the different views scholars hold."
-unit: big-story
+unit: story-beginnings
 order: 3
 minutes: 8
 status: published

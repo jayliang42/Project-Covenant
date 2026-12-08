@@ -5,7 +5,7 @@ title:
 summary:
   zh: "三位客人来到亚伯拉罕的帐棚，应许撒拉明年要生一个儿子。临走的时候，神把要审判所多玛的事告诉亚伯拉罕。亚伯拉罕“近前来”，从五十个义人一路求到十个：“审判全地的主岂不行公义吗？”本课读创世记 18 章，看亚伯拉罕怎样和神说话，以及这个故事对代祷、对神的公义和怜悯有什么启发。"
   en: "Three visitors came to Abraham's tent and promised that Sarah would have a son the next year. As they left, God told Abraham that he was about to judge Sodom. Abraham “came near” and pleaded, from fifty righteous people all the way down to ten: “Shouldn't the Judge of all the earth do right?” This lesson reads Genesis 18 and sees how Abraham spoke with God and what the story shows about intercession and about God's justice and mercy."
-unit: big-story
+unit: story-beginnings
 order: 7
 minutes: 6
 status: published

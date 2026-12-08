@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经时代没有电灯，夜里要靠油灯。会幕里的灯用清橄榄油，从晚上点到早晨；家里的灯放在灯台上，照亮一家的人；妇人点灯找失落的钱，童女等新郎要预备油。了解这些，读到“你的话是我脚前的灯”“将残的灯火，他不吹灭”的时候，会更明白其中的意思。本课从经文看圣经时代的灯。"
   en: "In Bible times there was no electric light; nights depended on oil lamps. The lamp in the tabernacle burned pure olive oil from evening to morning; a household lamp was set on a stand to light everyone in the house; a woman lit a lamp to search for a lost coin; bridesmaids waiting for the bridegroom needed oil. Knowing this helps us understand sayings like “Your word is a lamp to my feet” and “He won’t quench a smoking flax.” This lesson looks at lamps in Bible times from the texts themselves."
-unit: background
-order: 26
+unit: background-daily
+order: 5
 minutes: 6
 status: published
 review: checked

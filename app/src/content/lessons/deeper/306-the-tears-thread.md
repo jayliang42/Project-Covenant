@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经里有许多眼泪：旷野里夏甲放声大哭，神听见了；希西家病重痛哭，神说“我看见了你的眼泪”；诗人每夜流泪，求神把眼泪装在皮袋里；耶稣在拉撒路坟前哭了，也为耶路撒冷哀哭；在新天新地，神要擦去一切的眼泪。本课沿着整本圣经看这条线。"
   en: "The Bible is full of tears: Hagar wept aloud in the wilderness, and God heard; Hezekiah wept in his illness, and God said, “I have seen your tears”; the psalmist wept every night and asked God to keep his tears in a bottle; Jesus wept at Lazarus's tomb and over Jerusalem; and in the new creation God will wipe away every tear. This lesson follows this thread through the whole Bible."
-unit: whole-bible
-order: 46
+unit: images-3
+order: 12
 minutes: 7
 status: published
 review: checked

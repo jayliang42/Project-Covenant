@@ -5,8 +5,8 @@ title:
 summary:
   zh: "洪水以后，神应许：“地还存留的时候，稼穑、寒暑、冬夏、昼夜就永不停息了。”以色列人收割的时候，要把初熟的一捆献给神，也要留下田角给穷人和寄居的。诗人说：“流泪撒种的，必欢呼收割！”耶稣说：“要收的庄稼多，做工的人少。”保罗称复活的基督为“初熟的果子”。启示录说：“地上的庄稼已经熟透了。”本课顺着收割这条线，看神的信实、慷慨、宣教和最后的审判。"
   en: "After the flood God promised, “While the earth remains, seed time and harvest ... will not cease.” At harvest Israel brought the first sheaf to God and left the field's edges for the poor and the foreigner. A psalmist sang, “Those who sow in tears will reap in joy.” Jesus said, “The harvest indeed is plentiful, but the laborers are few.” Paul called the risen Christ “the first fruits.” Revelation says, “the harvest of the earth is ripe!” This lesson follows the harvest through Scripture to see God's faithfulness, generosity, mission, and final judgment."
-unit: whole-bible
-order: 33
+unit: images-2
+order: 12
 minutes: 7
 status: published
 review: checked

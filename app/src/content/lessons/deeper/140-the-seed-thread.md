@@ -5,8 +5,8 @@ title:
 summary:
   zh: "人刚刚犯罪，神就应许“女人的后裔要伤你的头”。后来神应许亚伯拉罕“地上万国都必因你的后裔得福”，又应许大卫“我必使你的后裔接续你的位”。保罗说这个后裔“就是基督”。耶稣自己也用种子的画面讲神的国和他的死。本课沿着这条线读，并介绍对创世记 3:15 的不同理解。"
   en: "Right after humanity's first sin, God promised that the woman's offspring “will bruise your head.” Later God promised Abraham that “all the nations of the earth will be blessed by your offspring,” and promised David, “I will set up your offspring after you.” Paul says this offspring “is Christ.” Jesus himself used the picture of seed to speak of God's kingdom and of his death. This lesson follows the thread and introduces different readings of Genesis 3:15."
-unit: whole-bible
-order: 20
+unit: images-1
+order: 12
 minutes: 8
 status: published
 review: checked

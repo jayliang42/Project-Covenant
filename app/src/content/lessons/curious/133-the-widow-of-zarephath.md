@@ -5,8 +5,8 @@ title:
 summary:
   zh: "以利亚宣告旱灾以后，神先用乌鸦在基立溪旁供养他，溪水干了，又差他到西顿的撒勒法，去找一个寡妇。那寡妇只剩一把面、一点油，准备做最后一餐，和儿子“吃了，死就死吧”。她照以利亚的话先做饼给他，坛内的面果然不减少，瓶里的油也不缺短。后来她的儿子死了，以利亚求告耶和华，孩子又活了过来。本课读列王纪上 17 章。"
   en: "After Elijah announced the drought, God first fed him by ravens at the brook Cherith; when the brook dried up, God sent him to Zarephath in Sidon, to a widow. She had only a handful of meal and a little oil left, and was preparing a last meal for herself and her son, “that we may eat it, and die.” She did as Elijah said and made him a cake first, and the jar of meal did not run out, nor the jar of oil fail. Later her son died, Elijah cried to Yahweh, and the child lived again. This lesson reads 1 Kings 17."
-unit: big-story
-order: 47
+unit: story-divided
+order: 2
 minutes: 6
 status: published
 review: checked

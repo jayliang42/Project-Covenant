@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经从一场婚姻开始，以一场婚筵结束。中间，先知把神和以色列的关系比作丈夫和妻子，何西阿用自己的婚姻来表明神对不忠之民的爱；耶稣称自己为“新郎”，在迦拿的婚宴上行了第一个神迹；保罗说婚姻是基督和教会的奥秘；启示录说“羔羊婚娶的时候到了”。本课沿着这条线读整本圣经。"
   en: "The Bible begins with a marriage and ends with a wedding feast. In between, the prophets picture God and Israel as husband and wife, and Hosea's own marriage shows God's love for an unfaithful people; Jesus calls himself “the bridegroom” and performs his first sign at a wedding in Cana; Paul calls marriage a mystery about Christ and the church; and Revelation announces, “The wedding of the Lamb has come.” This lesson follows this thread through the whole Bible."
-unit: whole-bible
-order: 16
+unit: images-1
+order: 8
 minutes: 8
 status: published
 review: checked

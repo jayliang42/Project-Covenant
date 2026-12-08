@@ -5,7 +5,7 @@ title:
 summary:
   zh: 人类能写出交响乐，也会制造大屠杀。《创世记》前几章怎样解释这两面？
   en: Humanity can compose symphonies and also commit atrocities. How do the opening chapters of Genesis explain both?
-unit: big-story
+unit: story-beginnings
 order: 2
 minutes: 6
 status: published

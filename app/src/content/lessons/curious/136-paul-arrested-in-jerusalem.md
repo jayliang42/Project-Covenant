@@ -6,7 +6,7 @@ summary:
   zh: "先知亚迦布用保罗的腰带捆住自己的手脚，预言保罗会在耶路撒冷被捆绑，众人劝他不要去，保罗还是去了。在圣殿里，众人拿住他要杀他，罗马千夫长把他救出来。当夜主站在他旁边说：“放心吧！”四十多人起誓不杀保罗就不吃不喝，保罗的外甥听见了埋伏的消息，赶来报信。本课读使徒行传 21–23 章。"
   en: "The prophet Agabus bound his own hands and feet with Paul's belt and foretold that Paul would be bound in Jerusalem. Everyone urged Paul to stay away; he went anyway. In the temple a crowd seized him to kill him, and a Roman commander rescued him. That night the Lord stood by him and said, “Cheer up, Paul.” More than forty men swore to fast until they had killed him; Paul's nephew heard of the ambush and came to warn him. This lesson reads Acts 21–23."
 unit: story-end
-order: 23
+order: 11
 minutes: 7
 status: published
 review: checked

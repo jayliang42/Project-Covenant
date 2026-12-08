@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经从一个园子开始，以一座城结束。中间有很多城：该隐建造的城，人要“传扬我们的名”的巴别城，“大君王的城”锡安，被掳之民要为它求平安的巴比伦，耶稣为它哀哭的耶路撒冷，最后是从天而降的新耶路撒冷。本课沿着这条线读，看人建造的城和神建造的城。"
   en: "The Bible begins in a garden and ends in a city. In between are many cities: the city Cain built, Babel where people wanted to “make a name for ourselves,” Zion “the city of the great King,” Babylon whose peace the exiles were to seek, Jerusalem over which Jesus wept, and finally the New Jerusalem coming down from heaven. This lesson follows the thread and contrasts the cities people build with the city God builds."
-unit: whole-bible
-order: 21
+unit: images-1
+order: 13
 minutes: 8
 status: published
 review: checked

@@ -5,7 +5,7 @@ title:
 summary:
   zh: "耶稣升天以后，圣灵在五旬节降临，门徒开始在各地传讲耶稣。《使徒行传》记下了这个过程。"
   en: "After Jesus ascended, the Holy Spirit came at Pentecost and the disciples began to tell others about Jesus in place after place. The book of Acts records how it happened."
-unit: story-end
+unit: church-begins
 order: 1
 minutes: 6
 status: published

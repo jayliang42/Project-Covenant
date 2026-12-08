@@ -5,8 +5,8 @@ title:
 summary:
   zh: "古时的人用刻了名字的印章或戒指在文件上盖印，表示权柄、归属和不可更改。法老把打印的戒指戴在约瑟手上；王用戒指盖印的谕旨，人不能废除；耶利米买地时把地契封缄。新约说，信徒“受了所应许的圣灵为印记”；启示录里，神的仆人额上有印，只有被杀的羔羊配揭开书卷的七印。本课顺着“印”这条主线读圣经。"
   en: "In ancient times people used seals or signet rings engraved with names to stamp documents, signifying authority, ownership, and permanence. Pharaoh put his signet ring on Joseph's hand; a decree sealed with the king's ring could not be reversed; Jeremiah sealed the deed when he bought a field. The New Testament says believers “were sealed with the promised Holy Spirit”; in Revelation God's servants are sealed on their foreheads, and only the Lamb who was slain is worthy to open the scroll's seven seals. This lesson follows the thread of the seal through Scripture."
-unit: whole-bible
-order: 54
+unit: images-4
+order: 7
 minutes: 7
 status: published
 review: checked

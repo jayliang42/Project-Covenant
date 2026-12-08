@@ -5,7 +5,7 @@ title:
 summary:
   zh: "民数记的名字来自书中两次数点人数，希伯来文书名的意思却是“在旷野”。这卷书讲以色列从西奈山到摩押平原的旅程：抱怨、悖逆、四十年的漂流，也有神一路的带领和祝福。本课介绍全书的结构、几段重要的故事，以及和它有关的两项考古发现。"
   en: "Numbers takes its name from the two censuses in the book, but its Hebrew title means “in the wilderness.” It tells of Israel's journey from Mount Sinai to the plains of Moab: complaint, rebellion, forty years of wandering, and God's guidance and blessing all the way. This lesson introduces the book's structure, several key stories, and two archaeological finds related to it."
-unit: book-guides
+unit: guides-ot
 order: 4
 minutes: 8
 status: published

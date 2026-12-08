@@ -5,8 +5,8 @@ title:
 summary:
   zh: "洪水以后，挪亚为耶和华筑了一座坛。亚伯拉罕走到哪里，就在哪里筑坛；会幕里有燔祭坛；以利亚在迦密山上重修耶和华的坛，火从天降下。以赛亚看见撒拉弗用坛上的红炭洁净他的嘴。耶稣说，在坛前献礼物以前，先去同弟兄和好。希伯来书说：“我们有一祭坛”。本课顺着祭坛这条主线，看人怎样来到神面前。"
   en: "After the flood, Noah built an altar to Yahweh. Wherever Abraham went, he built an altar; the tabernacle had an altar of burnt offering; and on Mount Carmel Elijah repaired Yahweh's altar, and fire fell from heaven. Isaiah saw a seraph cleanse his lips with a coal from the altar. Jesus said to be reconciled to your brother before offering your gift at the altar. Hebrews says, “We have an altar.” This lesson follows the thread of the altar to see how people come before God."
-unit: whole-bible
-order: 58
+unit: images-4
+order: 11
 minutes: 8
 status: published
 review: checked

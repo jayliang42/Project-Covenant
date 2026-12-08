@@ -5,8 +5,8 @@ title:
 summary:
   zh: "和合本里常读到“巳初”“午正”“申初”“四更天”，这些都是中国古代的时辰说法。原文其实是“第三时”“第六时”“第九时”“第四更”。本课介绍圣经时代怎样计算一天的时辰和夜里的更次，和合本怎样把它们换成中国的时辰，以及知道这些以后读福音书时会注意到的地方。"
   en: "In the Chinese Union Version one often reads si chu, wu zheng, shen chu, and si geng tian, traditional Chinese terms for times of day. The original texts say “the third hour,” “the sixth hour,” “the ninth hour,” and “the fourth watch.” This lesson explains how hours of the day and watches of the night were counted in biblical times, how the Chinese Union Version converted them into Chinese time terms, and what this helps us notice in the Gospels."
-unit: background
-order: 20
+unit: background-worship
+order: 10
 minutes: 7
 status: published
 review: checked

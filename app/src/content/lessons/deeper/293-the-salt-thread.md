@@ -5,8 +5,8 @@ title:
 summary:
   zh: "盐在圣经里出现的地方不少：素祭要配盐，神和祭司、和大卫立的是“盐约”；以利沙用盐治好了耶利哥的水；罗得的妻子变成盐柱，被攻下的城撒上盐；耶稣说“你们是世上的盐”，保罗说言语要“好像用盐调和”。本课沿着整本圣经看这条线。"
   en: "Salt appears in many places in the Bible: grain offerings were seasoned with salt, and God made “a covenant of salt” with the priests and with David; Elisha healed the water of Jericho with salt; Lot's wife became a pillar of salt, and a conquered city was sown with salt; Jesus said, “You are the salt of the earth,” and Paul said our speech should be “seasoned with salt.” This lesson follows this thread through the whole Bible."
-unit: whole-bible
-order: 44
+unit: images-3
+order: 10
 minutes: 6
 status: published
 review: checked

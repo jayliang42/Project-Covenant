@@ -5,8 +5,8 @@ title:
 summary:
   zh: "耶稣说，天父“叫日头照好人，也照歹人；降雨给义人，也给不义的人”。诗篇说：“耶和华善待万民。”保罗对路司得的外邦人说，神“为自己未尝不显出证据来，就如常施恩惠，从天降雨，赏赐丰年”。神对所有人都有恩待，不论他们信不信他。改革宗传统把这称为“普遍恩典”。本课看圣经怎样讲神对万民的恩待，以及这对我们看待不信主的人和他们的成就有什么意义。"
   en: "Jesus said the Father “makes his sun to rise on the evil and the good, and sends rain on the just and the unjust.” A psalm says, “Yahweh is good to all.” Paul told the Gentiles of Lystra that God “didn’t leave himself without witness, in that he did good and gave you rains from the sky and fruitful seasons.” God is kind to all people, whether or not they believe in him. The Reformed tradition calls this “common grace.” This lesson looks at how Scripture speaks of God's kindness to all, and what it means for how we view people who do not believe and what they achieve."
-unit: doctrine
-order: 21
+unit: doctrine-salvation
+order: 11
 minutes: 7
 status: published
 review: checked

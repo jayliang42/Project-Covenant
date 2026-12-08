@@ -5,8 +5,8 @@ title:
 summary:
   zh: "最深的伤，常常来自最亲近的人。大卫说：“原来不是仇敌辱骂我……不料是你……是我知己的朋友！”耶稣也被一同吃饭的门徒出卖，被其他门徒离弃。保罗受审的时候，“竟都离弃我”。本课看圣经里被背叛的人怎样把伤痛带到神面前，怎样不以恶报恶，又怎样在神里面重新得着力量。"
   en: "The deepest wounds often come from those closest to us. David said, “For it was not an enemy who insulted me ... But it was you ... my companion, and my familiar friend.” Jesus too was betrayed by a disciple who ate with him and deserted by the others. When Paul stood trial, “all left me.” This lesson looks at how people in Scripture brought the pain of betrayal to God, refused to repay evil for evil, and found new strength in him."
-unit: living
-order: 48
+unit: living-people
+order: 9
 minutes: 6
 status: published
 review: checked

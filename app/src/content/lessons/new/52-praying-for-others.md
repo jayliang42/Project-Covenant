@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经常常吩咐信徒“互相代求”。亚伯拉罕为所多玛求情，撒母耳说他断不停止为百姓祷告，耶稣为彼得祈求，早期教会为坐监的彼得切切祷告。本课看圣经怎样讲为别人祷告，耶稣自己怎样为我们代求，也给一些简单、实际的做法。"
   en: "Scripture often tells believers to “pray for one another.” Abraham pleaded for Sodom, Samuel said he would never stop praying for the people, Jesus prayed for Peter, and the early church prayed earnestly for Peter in prison. This lesson looks at what the Bible says about praying for others, how Jesus himself intercedes for us, and offers some simple, practical ways to do it."
-unit: daily
-order: 15
+unit: daily-practice
+order: 2
 minutes: 6
 status: published
 review: checked

@@ -5,8 +5,8 @@ title:
 summary:
   zh: "求职被拒、感情被拒、被朋友圈子排斥、被家人冷落，被拒绝的感觉会让人怀疑自己的价值。圣经里有许多被拒绝的人：失宠的利亚、被赶走的夏甲，还有“被藐视，被人厌弃”的耶稣。本课看神怎样看顾被拒绝的人，被拒绝时怎样向神倾诉，也怎样不让别人的拒绝决定你是谁。"
   en: "Being turned down for a job, rejected in love, shut out by a circle of friends, or neglected by family: the feeling of rejection can make people doubt their own worth. The Bible has many people who were rejected: Leah, who was unloved; Hagar, who was driven away; and Jesus, who “was despised and rejected by men.” This lesson looks at how God cares for the rejected, how to pour out your heart to him when you are rejected, and how not to let other people's rejection decide who you are."
-unit: living
-order: 52
+unit: living-people
+order: 13
 minutes: 6
 status: published
 review: checked

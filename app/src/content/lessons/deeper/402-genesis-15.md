@@ -5,8 +5,8 @@ title:
 summary:
   zh: "创世记 15 章里，亚伯兰已经老了，还没有儿子。神对他说：“你不要惧怕！我是你的盾牌”，又领他到外边数天上的星，说：“你的后裔将要如此。”亚伯兰信耶和华，耶和华就以此为他的义。接着神用劈开的祭牲和亚伯兰立约，冒烟的炉和烧着的火把从肉块中间经过。本课一段一段地读这一章，也看保罗怎样引用它。"
   en: "In Genesis 15 Abram is old and still has no son. God tells him, “Don’t be afraid, Abram. I am your shield,” and takes him outside to count the stars, saying, “So your offspring will be.” Abram believed Yahweh, who credited it to him for righteousness. Then God makes a covenant with Abram using animals cut in two, and a smoking furnace and a flaming torch pass between the pieces. This lesson reads the chapter section by section and looks at how Paul quotes it."
-unit: reading-books
-order: 6
+unit: read-law
+order: 4
 minutes: 7
 status: published
 review: checked

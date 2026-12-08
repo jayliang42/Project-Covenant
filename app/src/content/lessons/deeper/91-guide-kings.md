@@ -5,7 +5,7 @@ title:
 summary:
   zh: "列王纪从所罗门作王讲到耶路撒冷被毁，大约四百年。王国分裂成南北两国，一个个王被评为“行耶和华眼中看为正的事”或“看为恶的事”，先知以利亚、以利沙在中间出现。本课介绍全书的结构、它评价君王的标准、几段重要的故事，以及结尾那一线盼望。"
   en: "Kings covers about four hundred years, from Solomon's reign to the destruction of Jerusalem. The kingdom splits into north and south, king after king is judged as doing “right” or “evil in Yahweh's sight,” and the prophets Elijah and Elisha appear along the way. This lesson introduces the book's structure, its standard for judging kings, several key stories, and the glimmer of hope at its end."
-unit: book-guides
+unit: guides-ot
 order: 9
 minutes: 9
 status: published

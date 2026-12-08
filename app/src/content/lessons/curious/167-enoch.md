@@ -5,7 +5,7 @@ title:
 summary:
   zh: "创世记 5 章是一长串家谱，每个人的结尾几乎都是“就死了”。只有以诺不一样：“以诺与神同行，神将他取去，他就不在世了。”希伯来书说，他“因着信”被接去，在这以前“已经得了神喜悦他的明证”。本课看这几节短短的经文，以及“与神同行”在今天是什么意思。"
   en: "Genesis 5 is a long genealogy in which almost every entry ends with “then he died.” Enoch alone is different: “Enoch walked with God, and he was not found, for God took him.” Hebrews says that he was taken “by faith,” and that before this “he had been well pleasing to God.” This lesson looks at these few short verses and at what it means to walk with God today."
-unit: big-story
+unit: story-beginnings
 order: 4
 minutes: 5
 status: published

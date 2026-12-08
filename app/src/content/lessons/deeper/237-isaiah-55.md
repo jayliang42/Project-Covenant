@@ -5,8 +5,8 @@ title:
 summary:
   zh: "以赛亚书 55 章是一份邀请：“你们一切干渴的都当就近水来；没有银钱的也可以来。”神问人为什么花钱买那不使人饱足的；他呼召人“当趁耶和华可寻找的时候寻找他”，并说“我的意念非同你们的意念”。他的话像雨雪降下，“决不徒然返回”。本课一段一段地读这一章，也看耶稣和启示录怎样回应这个邀请。"
   en: "Isaiah 55 is an invitation: “Come, everyone who thirsts, to the waters! Come, he who has no money, buy, and eat!” God asks why people spend money on what does not satisfy; he calls them to “Seek Yahweh while he may be found,” and says, “my thoughts are not your thoughts.” His word comes down like rain and snow and does its work. This lesson reads the chapter section by section, and sees how Jesus and Revelation echo the invitation."
-unit: reading-books
-order: 94
+unit: read-isaiah
+order: 12
 minutes: 6
 status: published
 review: checked

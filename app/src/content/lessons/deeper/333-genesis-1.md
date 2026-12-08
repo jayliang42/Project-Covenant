@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经的第一章讲神怎样创造世界：神说“要有光”，就有了光；六日里神把空虚混沌的地分开、装满；神照着自己的形像造男造女，赐福给他们；神看着一切所造的都甚好；第七日神歇了工。本课一段一段地读这一章，也简单介绍基督徒对“六日”的几种理解。"
   en: "The Bible's first chapter tells how God created the world: God said, “Let there be light,” and there was light; over six days God shaped and filled the earth that had been formless and empty; God created male and female in his own image and blessed them; God saw that everything he had made was good; and on the seventh day God rested. This lesson reads the chapter section by section and briefly introduces several ways Christians understand the six days."
-unit: reading-books
-order: 3
+unit: read-law
+order: 1
 minutes: 8
 status: published
 review: checked

@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经里很多重要的事发生在旷野：夏甲在旷野遇见神，以色列在旷野四十年吃吗哪，以利亚在旷野求死又被天使喂养，施洗约翰在旷野预备主的路，耶稣在旷野受试探四十天。旷野是缺乏和试验的地方，也是神供应、说话和与人相遇的地方。本课沿着这条线读。"
   en: "Many key events in Scripture happen in the wilderness: Hagar met God there, Israel ate manna there for forty years, Elijah begged to die there and was fed by an angel, John the Baptist prepared the Lord's way there, and Jesus was tempted there for forty days. The wilderness is a place of lack and testing, and also a place where God provides, speaks, and meets people. This lesson follows the thread."
-unit: whole-bible
-order: 22
+unit: images-2
+order: 1
 minutes: 8
 status: published
 review: checked

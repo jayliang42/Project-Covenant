@@ -5,8 +5,8 @@ title:
 summary:
   zh: "这三封信写给两位年轻的同工，讲教会的带领、纯正的教导和敬虔的生活，常合称“教牧书信”。提摩太后书像是保罗临终前的嘱咐。本课介绍三封信的内容、作者问题的讨论，以及几处常被引用的经文。"
   en: "These three letters, addressed to two younger co-workers, deal with church leadership, sound teaching, and godly living, and are often called the Pastoral Epistles. 2 Timothy reads like Paul's last charge before his death. This lesson introduces their contents, the discussion about their authorship, and several often-quoted passages."
-unit: book-guides
-order: 36
+unit: guides-nt
+order: 14
 minutes: 9
 status: published
 review: checked

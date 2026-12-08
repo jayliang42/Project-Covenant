@@ -5,8 +5,8 @@ title:
 summary:
   zh: "创世记说神照着自己的形像造人。后来以色列被禁止为神造任何形像，新约却说基督“是那不能看见之神的像”，又说信徒正在“变成主的形状”。本课沿着“形像”这条线读整本圣经，也介绍古代近东的背景和神学家的几种理解。"
   en: "Genesis says God made humankind in his own image. Later Israel was forbidden to make any image of God, yet the New Testament says Christ “is the image of the invisible God” and that believers are being “transformed into the same image.” This lesson follows the thread of the “image” through the whole Bible, with its ancient Near Eastern background and several ways theologians have understood it."
-unit: whole-bible
-order: 9
+unit: images-1
+order: 1
 minutes: 8
 status: published
 review: checked

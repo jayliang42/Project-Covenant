@@ -5,8 +5,8 @@ title:
 summary:
   zh: "每个人都有后悔的事：说错的话、错过的机会、伤害过的人。圣经里的彼得三次不认主，后来“出去痛哭”，复活的耶稣却重新把羊交给他。保罗说，“依着神的意思忧愁”会带人悔改，“世俗的忧愁是叫人死”。本课谈怎样把后悔带到神面前，能弥补的去弥补，也学会“忘记背后，努力面前的”。"
   en: "Everyone has regrets: words spoken wrongly, missed chances, people we have hurt. Peter denied Jesus three times and “went out, and wept bitterly,” yet the risen Jesus entrusted his sheep to him again. Paul says that “godly sorrow produces repentance,” while “the sorrow of the world produces death.” This lesson looks at how to bring regret to God, make amends where we can, and learn to forget what is behind and press on."
-unit: living
-order: 58
+unit: living-people
+order: 19
 minutes: 6
 status: published
 review: checked

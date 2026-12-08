@@ -5,8 +5,8 @@ title:
 summary:
   zh: "圣经里的星星常常指向神：神造了众星，一一称它们的名；神叫亚伯拉罕数算众星，应许他的后裔也要这样多；巴兰预言“有星要出于雅各”；东方的博士跟着星找到了耶稣；最后耶稣说：“我是明亮的晨星。”圣经也提醒人不要敬拜星辰。本课沿着整本圣经看这条线。"
   en: "In the Bible the stars often point to God: God made the stars and calls them each by name; he told Abraham to count the stars and promised that his offspring would be as many; Balaam foretold that “A star will come out of Jacob”; the wise men from the east followed a star to Jesus; and at the end Jesus says, “I am ... the Bright and Morning Star.” Scripture also warns people against worshipping the stars. This lesson follows this thread through the whole Bible."
-unit: whole-bible
-order: 50
+unit: images-4
+order: 3
 minutes: 7
 status: published
 review: checked

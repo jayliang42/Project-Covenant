@@ -5,8 +5,8 @@ title:
 summary:
   zh: "阿摩司是一个牧人，弥迦来自一个小地方。他们生活的年代，以色列和犹大的宗教活动很热闹，节期、献祭、歌唱样样都有，可是穷人被欺负。两位先知说，神要看的是公平和公义。弥迦还说，将来的掌权者要从小小的伯利恒出来。本课读这两卷小先知书。"
   en: "Amos was a herdsman, and Micah came from a small town. In their day Israel and Judah were busy with religion, with feasts, sacrifices, and songs, while the poor were oppressed. The two prophets said that God looks for justice and righteousness. Micah also said that a future ruler would come from little Bethlehem. This lesson reads these two minor prophets."
-unit: big-story
-order: 64
+unit: story-exile
+order: 5
 minutes: 7
 status: published
 review: checked

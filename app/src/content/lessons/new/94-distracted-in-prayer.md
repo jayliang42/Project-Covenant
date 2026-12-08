@@ -5,8 +5,8 @@ title:
 summary:
   zh: "很多人一闭上眼睛祷告，脑子里就冒出待办的事、手机上的消息、昨天的一句话。几分钟后才发现，自己早就不在祷告了。门徒在客西马尼园也睡着了，耶稣说：“你们心灵固然愿意，肉体却软弱了。”本课看圣经怎样体谅人的软弱，也介绍几个简单的做法：把分心的事变成祷告，出声祷告或写下来，用诗篇祷告，从短的时间开始。"
   en: "Many people close their eyes to pray, and at once their minds fill with errands, phone messages, and something said yesterday. A few minutes later they realise they stopped praying long ago. In Gethsemane the disciples fell asleep, and Jesus said, “Watch and pray, that you don’t enter into temptation.” This lesson looks at how Scripture understands our weakness, and offers a few simple practices: turning distractions into prayer, praying aloud or in writing, praying the Psalms, and starting with short times."
-unit: daily
-order: 21
+unit: daily-practice
+order: 8
 minutes: 6
 status: published
 review: checked

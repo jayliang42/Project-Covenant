@@ -5,8 +5,8 @@ title:
 summary:
   zh: "先知以利亚在迦密山上经历了大胜利，接着却逃到旷野，坐在罗腾树下说：“耶和华啊，罢了！求你取我的性命。”神没有责备他，先让他睡觉，派天使给他饼和水，说：“起来吃吧！因为你当走的路甚远。”然后在微小的声音中向他说话。本课谈身心疲惫、撑不下去的时候，神怎样照顾人，我们可以怎样休息、求助、重新得力。"
   en: "The prophet Elijah had a great victory on Mount Carmel, and then fled into the wilderness, sat under a broom tree, and said, “It is enough. Now, O Yahweh, take away my life.” God did not rebuke him. First he let him sleep and sent an angel with bread and water, saying, “Arise and eat, because the journey is too great for you.” Then he spoke to him in a still small voice. This lesson looks at how God cares for people who are worn out in body and spirit, and how we can rest, ask for help, and have our strength renewed."
-unit: living
-order: 35
+unit: living-heart
+order: 10
 minutes: 7
 status: published
 review: checked

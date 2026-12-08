@@ -5,7 +5,7 @@ title:
 summary:
   zh: "很多人按计划通读圣经，读到《利未记》就停下来了：献祭、洁净、皮肤病、节期，好像离今天很远。可是“爱人如己”这句话就出自这卷书。本课介绍利未记的结构、它要回答的问题，以及基督徒可以怎样读它。"
   en: "Many people reading through the Bible stall at Leviticus: sacrifices, purity, skin diseases, and festivals seem far from today. Yet “love your neighbor as yourself” comes from this book. This lesson introduces the structure of Leviticus, the question it answers, and how Christians can read it."
-unit: book-guides
+unit: guides-ot
 order: 3
 minutes: 9
 status: published

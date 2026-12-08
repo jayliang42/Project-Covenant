@@ -9,23 +9,35 @@ color: "#3d7030"
 art: stepping-stones
 units:
   - id: daily
-    title: { zh: 每天的根基, en: Daily foundations }
-    summary: { zh: 第一年的路线图、读经、祷告、认罪、认罪以后仍然不安、面对试探、得救的确据、默想背经、禁食、家庭读经、感恩、赞美、饭前的感谢、用诗篇祷告、为别人祷告、跟着保罗祷告、开口祷告、简短的祷告、祷告好像没有回应的时候、安静独处、祷告时分心、写灵修笔记、早晨的祷告、晚间的省察、读完整本圣经、每天一章箴言、读经枯燥的时候、读经看不懂的时候和信心变冷淡的时候, en: "A first-year roadmap, reading, prayer, confession, lingering guilt, temptation, assurance, meditation and memorising, fasting, reading together at home, giving thanks, praise, thanks before meals, praying the Psalms, praying for others, praying with Paul, praying aloud, short prayers, prayer that seems unanswered, silence and solitude, distraction in prayer, keeping a journal, morning prayer, evening reflection, reading the whole Bible, a chapter of Proverbs a day, when reading feels dry, when you don't understand a passage, and when faith grows cold" }
+    title: { zh: "每天的根基（一）：起步", en: "Daily foundations 1: getting started" }
+    summary: { zh: "信主第一年的路线图：读经、祷告、认罪、确据，以及感恩和赞美。", en: "A map for the first year: reading, prayer, confession, assurance, thanksgiving and praise." }
+  - id: daily-practice
+    title: { zh: "每天的根基（二）：祷告和读经的操练", en: "Daily foundations 2: practising prayer and reading" }
+    summary: { zh: "用诗篇祷告、为人祷告、安静独处、写灵修笔记，以及读经枯燥或看不懂的时候。", en: "Praying the Psalms, praying for others, silence, journalling, and what to do when reading is dry or hard." }
   - id: core
-    title: { zh: 我们信什么, en: What we believe }
-    summary: { zh: 逐句读使徒信经，认识三位一体, en: "The Apostles' Creed line by line, and the Trinity" }
+    title: { zh: "我们信什么", en: "What we believe" }
+    summary: { zh: "逐句读使徒信经，认识三位一体。", en: "The Apostles' Creed line by line, and the Trinity." }
   - id: church
-    title: { zh: 在教会中成长, en: Growing in the church }
-    summary: { zh: 洗礼、圣餐、怎样预备受洗和领圣餐、找教会、成为会友、每周聚会、网上聚会和面对面、听讲道、唱诗、服事、分享信仰、讲自己的见证、邀请朋友、小组、不同年龄的人一起、教会年历、分辨异端、处理矛盾、为带领者祷告、在次要的事上彼此接纳、在教会里受了伤和想换教会的时候, en: "Baptism, communion, preparing for baptism and communion, finding a church, becoming a member, weekly worship, online and in-person gathering, listening to sermons, singing, serving, sharing your faith, telling your story, inviting friends, small groups, old and young together, the church year, recognising false teaching, handling conflict, praying for leaders, disagreeing on secondary matters, being hurt in church, and changing churches" }
+    title: { zh: "在教会中成长", en: "Growing in the church" }
+    summary: { zh: "洗礼、圣餐、找教会、聚会、服事、分享信仰，以及教会里的难处。", en: "Baptism, the Lord's Supper, finding a church, gathering, serving, sharing faith, and hard things in church life." }
   - id: living
-    title: { zh: 每天怎样生活, en: Living it out }
-    summary: { zh: 十诫、饶恕、认错和弥补、被批评的时候、金钱、知足、日子顺利的时候、嫉妒、工作、失业、失败、时间、安息、照顾身体、手机和网络、做决定、受苦、生病、年老、照顾家人、盼望、喜乐、等候神、哀伤、参加丧礼、品格的成长、谦卑、不论断人、人的价值、表里如一、爱、忧虑、害怕和勇气、心情低落、累垮了的时候、怒气、忍耐、抱怨和哀告、羞耻感、后悔、恋爱和找对象、婚姻家庭和单身、做父母、孝敬父母、兄弟姊妹之间、家里只有我信主、友谊、彼此劝勉、被朋友背叛、受了冤屈、因信仰被取笑、孤单、被拒绝、离家在外、接待、关心有需要的人、怎样尊敬祖先，以及算命和运气, en: "The Ten Commandments, forgiveness, making amends, receiving criticism, money, contentment, when life goes well, envy, work, unemployment, failure, time, rest, caring for the body, phones and the internet, decisions, suffering, illness, growing old, caregiving, hope, joy, waiting on God, grief, attending funerals, growing in character, humility, not judging others, where our worth comes from, integrity, love, anxiety, fear and courage, low mood, being worn out, anger, patience, complaining and lament, shame, regret, dating, marriage, family, and singleness, parenting, honouring parents, siblings, being the only believer at home, friendship, encouraging one another, betrayal by a friend, being treated unfairly, being mocked for faith, loneliness, rejection, living far from home, hospitality, caring for people in need, honouring ancestors, and fortune-telling and luck" }
+    title: { zh: "生活（一）：饶恕、金钱、工作和时间", en: "Living it out 1: forgiveness, money, work and time" }
+    summary: { zh: "十诫，以及饶恕、认错、金钱、工作、休息和做决定。", en: "The Ten Commandments, and forgiveness, apology, money, work, rest and decisions." }
+  - id: living-suffering
+    title: { zh: "生活（二）：受苦和盼望", en: "Living it out 2: suffering and hope" }
+    summary: { zh: "受苦、生病、年老、哀伤的时候，以及盼望、喜乐和等候。", en: "Suffering, illness, old age and grief, and hope, joy and waiting." }
+  - id: living-heart
+    title: { zh: "生活（三）：品格和情绪", en: "Living it out 3: character and emotions" }
+    summary: { zh: "圣灵的果子、谦卑、爱，以及忧虑、害怕、低落、怒气和羞耻。", en: "The fruit of the Spirit, humility, love, and worry, fear, low mood, anger and shame." }
+  - id: living-people
+    title: { zh: "生活（四）：家庭和关系", en: "Living it out 4: family and relationships" }
+    summary: { zh: "恋爱、婚姻、父母、朋友、孤单，以及祭祖、算命这些华人家庭常遇到的事。", en: "Dating, marriage, parents, friends, loneliness, and matters Chinese families often face such as ancestor rites and fortune-telling." }
   - id: gospel
-    title: { zh: 读完一卷福音书, en: Reading one Gospel through }
-    summary: { zh: 用四课读完《马可福音》, en: Mark's Gospel in four lessons }
-  - id: letter
-    title: { zh: 读完一封书信, en: Reading one letter through }
-    summary: { zh: 用两课读完《约翰一书》，再用两课读完《雅各书》，用两课读完《彼得前书》，再用两课读完《腓立比书》，用两课读完《以弗所书》，再用两课读完《歌罗西书》，用三课读完《罗马书》，再用两课读完《哥林多前书》，用一课读完《哥林多后书》，再用两课读完《加拉太书》，用一课读完《帖撒罗尼迦前书》，再用一课读完《提摩太后书》，用三课读完《希伯来书》, en: "1 John in two lessons, then James in two, then 1 Peter in two, then Philippians in two, then Ephesians in two, then Colossians in two, then Romans in three, then 1 Corinthians in two, then 2 Corinthians in one, then Galatians in two, then 1 Thessalonians in one, then 2 Timothy in one, then Hebrews in three" }
+    title: { zh: "读完一卷福音书", en: "Reading one Gospel through" }
+    summary: { zh: "用四课读完《马可福音》。", en: "Mark's Gospel in four lessons." }
   - id: john
-    title: { zh: 读完《约翰福音》, en: Reading John's Gospel through }
-    summary: { zh: 用四课读完《约翰福音》：道成肉身、生命的粮、世界的光、好牧人、拉撒路复活、最后的晚餐中的教导，以及十字架和复活, en: "John's Gospel in four lessons: the Word made flesh, the bread of life, the light of the world, the good shepherd, the raising of Lazarus, the teaching at the Last Supper, and the cross and resurrection" }
+    title: { zh: "读完《约翰福音》", en: "Reading John's Gospel through" }
+    summary: { zh: "用四课读完《约翰福音》。", en: "John's Gospel in four lessons." }
+  - id: letter
+    title: { zh: "读完一封书信", en: "Reading one letter through" }
+    summary: { zh: "分段读完十三封书信，从约翰一书到希伯来书。", en: "Thirteen letters read through in parts, from 1 John to Hebrews." }

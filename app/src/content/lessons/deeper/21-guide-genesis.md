@@ -5,7 +5,7 @@ title:
 summary:
   zh: "《创世记》讲世界、人类和以色列的开端。本课介绍它的结构和主线，以及学者和信徒对作者问题、第 1 章“六日”的不同理解。"
   en: "Genesis tells of the beginnings of the world, of humanity, and of Israel. This lesson introduces its structure and main thread, and the different views scholars and believers hold on its authorship and on the “six days” of chapter 1."
-unit: book-guides
+unit: guides-ot
 order: 1
 minutes: 9
 status: published

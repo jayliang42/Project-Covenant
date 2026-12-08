@@ -5,8 +5,8 @@ title:
 summary:
   zh: "保罗在监狱里写信说：“你们要靠主常常喜乐。”保罗和西拉半夜在牢里唱诗。哈巴谷在田地不出粮食的时候说：“我要因耶和华欢欣。”圣经说的喜乐，跟顺利的时候的快乐不完全一样，也不要求人假装没有忧伤。本课看圣经怎样讲喜乐、喜乐从哪里来，以及怎样在生活中操练喜乐。"
   en: "Writing from prison, Paul said, “Rejoice in the Lord always!” Paul and Silas sang hymns in jail at midnight. When the fields yielded no food, Habakkuk said, “yet I will rejoice in Yahweh.” The joy Scripture speaks of is different from happiness when things go well, and it does not ask us to pretend we feel no sorrow. This lesson looks at what Scripture says about joy, where joy comes from, and how to practise it in daily life."
-unit: living
-order: 22
+unit: living-suffering
+order: 6
 minutes: 6
 status: published
 review: checked

@@ -5,8 +5,8 @@ title:
 summary:
   zh: "出埃及记 16 章，以色列人出埃及以后不久，在旷野发怨言，说宁愿死在埃及的肉锅旁边。神说：“我要将粮食从天降给你们。百姓可以出去，每天收每天的分。”早晨地上有如白霜的小圆物，百姓问：“这是什么呢？”这就是吗哪。“多收的也没有余，少收的也没有缺”，留到第二天的就生虫变臭。以色列人吃吗哪共四十年。本课一段一段地读这一章。"
   en: "In Exodus 16, soon after leaving Egypt, the Israelites grumble in the wilderness, saying they would rather have died by the meat pots of Egypt. God says, “Behold, I will rain bread from the sky for you, and the people shall go out and gather a day’s portion every day.” In the morning a fine, frost-like substance covers the ground, and the people ask, “What is it?” It is manna. “He who gathered much had nothing over, and he who gathered little had no lack,” and what was kept overnight bred worms. Israel ate manna for forty years. This lesson reads the chapter section by section."
-unit: reading-books
-order: 13
+unit: read-law
+order: 11
 minutes: 6
 status: published
 review: checked

@@ -5,7 +5,7 @@ title:
 summary:
   zh: "耶稣升天前说，门徒要在耶路撒冷、犹太、撒马利亚，直到地极作见证。福音怎样走出耶路撒冷？使徒行传 6–8 章讲了两个人：第一位殉道的司提反，和把福音带到撒马利亚、又在旷野路上给一位非洲官员施洗的腓利。本课读他们的故事。"
   en: "Before he ascended, Jesus said his disciples would be witnesses in Jerusalem, Judea, Samaria, and to the ends of the earth. How did the gospel move beyond Jerusalem? Acts 6–8 tells of two men: Stephen, the first martyr, and Philip, who took the gospel to Samaria and baptized an African official on a desert road. This lesson reads their stories."
-unit: story-end
+unit: church-begins
 order: 4
 minutes: 7
 status: published

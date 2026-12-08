@@ -5,7 +5,7 @@ title:
 summary:
   zh: "约瑟是马利亚的丈夫，一个拿撒勒的木匠。福音书没有记下他说过的一句话，却记下了他做的事：听说马利亚怀孕，“不愿意明明地羞辱她”；在梦中得到指示，就“起来”照着做；夜里带着孩子和母亲逃往埃及。本课读马太福音 1–2 章和路加福音 2 章，看这位安静的义人怎样在困难中顺服神，保护耶稣。"
   en: "Joseph was Mary's husband, a carpenter from Nazareth. The Gospels record not a single word he spoke, yet they record what he did: hearing that Mary was pregnant, he was “not willing to make her a public example”; when guided in a dream, he “arose” and obeyed; by night he took the child and his mother and fled to Egypt. This lesson reads Matthew 1-2 and Luke 2 and sees how this quiet, righteous man obeyed God and protected Jesus in hard circumstances."
-unit: jesus
+unit: jesus-beginning
 order: 4
 minutes: 6
 status: published
