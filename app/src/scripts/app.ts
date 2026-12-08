@@ -3597,7 +3597,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/139-reading-scripture-aloud', reason: { zh: '动手做 · 在聚会中读经：怎样把圣经念给大家听', en: "Try it · Reading Scripture aloud: how to read the Bible to a gathering" } },
     { id: 'deeper/04-leading-a-study', reason: { zh: '动手做 · 怎样带一次尊重经文、也尊重人的查经', en: "Try it · How to lead a Bible study that respects both the text and the people" } },
     { id: 'new/83-joy', reason: { zh: '相关一课 · 喜乐：在难处中也能喜乐吗？', en: "Related lesson · Joy: can we rejoice even in hard times?" } },
-    { id: 'deeper/424-hosea-11', reason: { zh: '接着读 · 读何西阿书 11 章：以法莲哪，我怎能舍弃你？', en: "Next · Reading Hosea 11: how can I give you up, Ephraim?" } },
+    { id: 'deeper/485-hosea-6', reason: { zh: '接着读 · 读何西阿书 6 章：我们务要认识耶和华', en: "Next · Reading Hosea 6: let us press on to know the Lord" } },
   ],
   'deeper/308-water-in-a-dry-land': [
     { id: 'deeper/192-houses-in-the-bible', reason: { zh: '接着读 · 圣经里的房子：房顶、楼房和院子', en: "Next · Houses in the Bible: roofs, upper rooms, and courtyards" } },
@@ -5065,6 +5065,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/222-2-corinthians-4', reason: { zh: '相关一课 · 读哥林多后书 4 章：宝贝放在瓦器里', en: "Related lesson · Reading 2 Corinthians 4: treasure in clay vessels" } },
     { id: 'deeper/422-romans-9', reason: { zh: '读深一点 · 读罗马书 9 章：保罗的忧愁和神的怜悯', en: "Going deeper · Reading Romans 9: Paul's sorrow and God's mercy" } },
     { id: 'deeper/339-trades-in-the-bible', reason: { zh: '背景 · 圣经里的手艺和行业：木匠、制造帐棚的、窑匠和卖紫色布的', en: "Background · Trades in the Bible: carpenters, tentmakers, potters, and a seller of purple" } },
+  ],
+  'deeper/485-hosea-6': [
+    { id: 'deeper/424-hosea-11', reason: { zh: '接着读 · 读何西阿书 11 章：以法莲哪，我怎能舍弃你？', en: "Next · Reading Hosea 11: how can I give you up, Ephraim?" } },
+    { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：不肯放手的爱', en: "Background · Hosea: a love that will not let go" } },
+    { id: 'new/142-when-faith-grows-cold', reason: { zh: '相关一课 · 信心变冷淡的时候：回想、悔改，行起初所行的事', en: "Related lesson · When your faith grows cold: remember, repent, and do the first works" } },
+    { id: 'deeper/77-guide-the-twelve', reason: { zh: '背景 · 逐卷导读：十二小先知书', en: "Background · Book guide: the Twelve Minor Prophets" } },
   ],
 };
 
