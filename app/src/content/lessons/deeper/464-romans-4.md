@@ -6,7 +6,7 @@ summary:
   zh: "罗马书 4 章用亚伯拉罕说明因信称义。经上说：“亚伯拉罕信神，这就算为他的义。”亚伯拉罕称义是在受割礼以前，所以他是一切信的人的父。他“在无可指望的时候，因信仍有指望”，满心相信神所应许的必能做成。保罗说，这句话“也是为我们”写的，就是信神使耶稣从死里复活的人。本课一段一段地读这一章。"
   en: "Romans 4 uses Abraham to explain justification by faith. Scripture says, “Abraham believed God, and it was accounted to him for righteousness.” Abraham was counted righteous before he was circumcised, so he is the father of all who believe. “Besides hope, Abraham in hope believed,” fully assured that God was able to do what he had promised. Paul says these words were written for us too, who believe in him who raised Jesus from the dead. This lesson reads the chapter section by section."
 unit: reading-books
-order: 165
+order: 166
 minutes: 7
 status: published
 review: checked
