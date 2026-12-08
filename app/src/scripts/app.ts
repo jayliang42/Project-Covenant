@@ -2818,10 +2818,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'deeper/264-hebrews-12', reason: { zh: '接着读 · 读希伯来书 12 章：存心忍耐，仰望耶稣', en: "Next · Reading Hebrews 12: running with perseverance, looking to Jesus" } },
   ],
   'deeper/221-1-john-4': [
-    { id: 'deeper/10-reading-revelation', reason: { zh: '接着读 · 怎样读启示录', en: "Next · How to read Revelation" } },
     { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
     { id: 'new/60-love', reason: { zh: '相关一课 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Related lesson · Love is patient: reading 1 Corinthians 13" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
+    { id: 'deeper/462-1-john-5', reason: { zh: '接着读 · 读约翰一书 5 章：胜过世界的信心，叫你们知道自己有永生', en: "Next · Reading 1 John 5: the faith that overcomes the world, that you may know you have eternal life" } },
   ],
   'deeper/222-2-corinthians-4': [
     { id: 'deeper/88-guide-2-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多后书', en: "Background · Book guide: 2 Corinthians" } },
@@ -4883,6 +4883,14 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关问题 · 怎样分辨异端和有害的团体', en: "Related question · How to recognise false teaching and harmful groups" } },
     { id: 'deeper/241-john-15', reason: { zh: '相关一课 · 读约翰福音 15 章：我是葡萄树，你们是枝子', en: "Related lesson · Reading John 15: I am the vine, you are the branches" } },
     { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
+  ],
+  'deeper/462-1-john-5': [
+    { id: 'deeper/10-reading-revelation', reason: { zh: '接着读 · 怎样读启示录', en: "Next · How to read Revelation" } },
+    { id: 'deeper/82-guide-1-john', reason: { zh: '背景 · 逐卷导读：约翰一书', en: "Background · Book guide: 1 John" } },
+    { id: 'new/15-assurance', reason: { zh: '相关问题 · 我怎么知道自己得救了？', en: "Related question · How can I know that I am saved?" } },
+    { id: 'seeking/39-the-unforgivable-sin', reason: { zh: '相关问题 · 什么是“不得赦免的罪”？我会不会犯了？', en: "Related question · What is the “unforgivable sin”? Could I have committed it?" } },
+    { id: 'new/95-unanswered-prayer', reason: { zh: '相关一课 · 祷告好像没有回应的时候', en: "Related lesson · When prayer seems to go unanswered" } },
+    { id: 'new/96-when-guilt-lingers', reason: { zh: '相关一课 · 已经认罪了，心里还是不安的时候', en: "Related lesson · When guilt lingers after confession" } },
   ],
 };
 
