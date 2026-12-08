@@ -5324,10 +5324,10 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/80-courage', reason: { zh: '动手做 · 害怕的时候：“当刚强壮胆”', en: "Try it · When you are afraid: “Be strong and courageous”" } },
   ],
   'deeper/526-acts-17': [
-    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
     { id: 'curious/162-the-unknown-god', reason: { zh: '相关一课 · 亚略巴古的讲论：保罗向雅典人讲“未识之神”', en: "Related lesson · The speech at the Areopagus: Paul tells the Athenians about the “unknown god”" } },
     { id: 'deeper/113-greek-philosophy-and-the-gospel', reason: { zh: '背景 · 保罗在雅典：斯多亚派、伊壁鸠鲁派和福音', en: "Background · Paul in Athens: Stoics, Epicureans, and the gospel" } },
     { id: 'curious/127-thessalonica-and-berea', reason: { zh: '相关一课 · 帖撒罗尼迦和庇哩亚：天天考查圣经', en: "Related lesson · Thessalonica and Berea: examining the Scriptures daily" } },
+    { id: 'deeper/539-acts-27', reason: { zh: '接着读 · 读使徒行传 27 章：风浪中的船，我信神', en: "Next · Reading Acts 27: a ship in the storm; I believe God" } },
   ],
   'deeper/527-galatians-1': [
     { id: 'deeper/366-galatians-2', reason: { zh: '接着读 · 读加拉太书 2 章：当面抵挡彼得，与基督同钉十字架', en: "Next · Reading Galatians 2: opposing Peter to his face, crucified with Christ" } },
@@ -5394,6 +5394,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/12-why-the-cross', reason: { zh: '相关问题 · 耶稣为什么死在十字架上？', en: "Related question · Why did Jesus die on a cross?" } },
     { id: 'curious/168-joseph-and-nicodemus', reason: { zh: '相关一课 · 亚利马太的约瑟和尼哥底母：安葬耶稣的两个人', en: "Related lesson · Joseph of Arimathea and Nicodemus: the two men who buried Jesus" } },
     { id: 'new/114-john-part-4', reason: { zh: '背景 · 约翰福音（四）：成了！我的主，我的神！你跟从我吧！（18–21 章）', en: "Background · John (4): It is finished! My Lord and my God! Follow me! (chapters 18–21)" } },
+  ],
+  'deeper/539-acts-27': [
+    { id: 'deeper/60-reading-the-parables', reason: { zh: '接着读 · 怎样读耶稣的比喻', en: "Next · How to read Jesus' parables" } },
+    { id: 'curious/58-paul-to-rome', reason: { zh: '相关一课 · 保罗到罗马：风暴、船难和一个敞开的结尾', en: "Related lesson · Paul to Rome: storm, shipwreck, and an open ending" } },
+    { id: 'deeper/194-travel-in-the-bible', reason: { zh: '背景 · 圣经时代怎样出门：结伴步行、驴、车和船', en: "Background · Travel in biblical times: walking together, donkeys, chariots, and ships" } },
+    { id: 'new/63-when-you-feel-down', reason: { zh: '相关一课 · 心情低落的时候', en: "Related lesson · When you feel low" } },
   ],
 };
 
