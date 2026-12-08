@@ -2956,7 +2956,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
     { id: 'new/87-treated-unfairly', reason: { zh: '相关一课 · 受了冤屈的时候：交托、不报复，也可以说话', en: "Related lesson · When you are treated unfairly: entrusting, not retaliating, and speaking up" } },
     { id: 'deeper/27-guide-romans', reason: { zh: '背景 · 逐卷导读：罗马书', en: "Background · Book guide: Romans" } },
-    { id: 'deeper/386-1-corinthians-1-2', reason: { zh: '接着读 · 读哥林多前书 1–2 章：十字架的道理，神的愚拙比人智慧', en: "Next · Reading 1 Corinthians 1–2: the message of the cross; God's foolishness is wiser than men" } },
+    { id: 'deeper/491-romans-15', reason: { zh: '接着读 · 读罗马书 15 章：彼此接纳，愿使人有盼望的神', en: "Next · Reading Romans 15: accept one another, and the God of hope" } },
   ],
   'deeper/241-john-15': [
     { id: 'deeper/172-the-vine-thread', reason: { zh: '读深一点 · 葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”', en: "Going deeper · The vine thread: from “the song of the vineyard” to “I am the true vine”" } },
@@ -5103,6 +5103,12 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/413-exodus-14-15', reason: { zh: '背景 · 读出埃及记 14–15 章：过红海和摩西的歌', en: "Background · Reading Exodus 14–15: crossing the sea and the song of Moses" } },
     { id: 'deeper/347-the-love-of-god', reason: { zh: '读深一点 · 神的爱：“神就是爱”是什么意思', en: "Going deeper · The love of God: what “God is love” means" } },
+  ],
+  'deeper/491-romans-15': [
+    { id: 'deeper/386-1-corinthians-1-2', reason: { zh: '接着读 · 读哥林多前书 1–2 章：十字架的道理，神的愚拙比人智慧', en: "Next · Reading 1 Corinthians 1–2: the message of the cross; God's foolishness is wiser than men" } },
+    { id: 'new/56-disagreeing-in-love', reason: { zh: '背景 · 在次要的事上意见不同：罗马书 14 章', en: "Background · Disagreeing on secondary matters: Romans 14" } },
+    { id: 'new/47-hope', reason: { zh: '相关一课 · 盼望：灵魂的锚', en: "Related lesson · Hope: an anchor for the soul" } },
+    { id: 'deeper/429-2-corinthians-8-9', reason: { zh: '相关一课 · 读哥林多后书 8–9 章：捐得乐意的人是神所喜爱的', en: "Related lesson · Reading 2 Corinthians 8–9: God loves a cheerful giver" } },
   ],
 };
 
