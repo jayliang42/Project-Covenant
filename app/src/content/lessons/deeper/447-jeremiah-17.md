@@ -6,7 +6,7 @@ summary:
   zh: "耶利米书 17 章对比两种人：倚靠人血肉膀臂的人，像沙漠里的杜松；倚靠耶和华的人，像栽于水旁的树，干旱之年也结果不止。接着先知说：“人心比万物都诡诈，坏到极处，谁能识透呢？”只有神鉴察人心。耶利米于是祷告：“耶和华啊，求你医治我，我便痊愈。”本课一段一段地读这一章。"
   en: "Jeremiah 17 contrasts two kinds of people: those who trust in human strength are like a bush in the desert; those who trust in Yahweh are like a tree planted by the waters that keeps bearing fruit even in drought. Then the prophet says, “The heart is deceitful above all things ... Who can know it?” Only God searches the heart. So Jeremiah prays, “Heal me, O Yahweh, and I will be healed.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 90
+order: 91
 minutes: 7
 status: published
 review: checked

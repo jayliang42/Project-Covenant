@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚书 61 章里，一位受膏的说：“主耶和华的灵在我身上”，神差他传好信息给谦卑的人，医好伤心的人，报告被掳的得释放，安慰一切悲哀的人，赐“喜乐油代替悲哀；赞美衣代替忧伤之灵”。耶稣在拿撒勒的会堂里念了这段经文，说：“今天这经应验在你们耳中了。”本课一段一段地读这一章。"
   en: "In Isaiah 61 an anointed one says, “The Lord Yahweh’s Spirit is on me”: God has sent him to bring good news to the humble, bind up the brokenhearted, proclaim liberty to captives, comfort all who mourn, and give “a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness.” In the synagogue at Nazareth Jesus read this passage and said, “Today, this Scripture has been fulfilled in your hearing.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 88
+order: 89
 minutes: 7
 status: published
 review: checked

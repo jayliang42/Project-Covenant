@@ -6,7 +6,7 @@ summary:
   zh: "耶利米书 18 章里，神叫耶利米下到窑匠的家里去。他看见器皿做坏了，窑匠就用同一块泥另做一个。神说：“泥在窑匠的手中怎样，你们在我的手中也怎样。”神又说明，一国若转离恶行，他就“后悔”不降灾；若行恶，他也不赐福。可是百姓回答：“这是枉然。我们要照自己的计谋去行。”本课一段一段地读这一章。"
   en: "In Jeremiah 18, God sends Jeremiah down to the potter's house. He watches a pot spoil in the potter's hands, and the potter reshapes the same clay into another vessel. God says, “as the clay in the potter’s hand, so are you in my hand.” God explains that if a nation turns from evil, he will relent from the disaster he planned, and if it does evil, he will withhold the good. Yet the people answer, “It is in vain; for we will walk after our own plans.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 91
+order: 92
 minutes: 6
 status: published
 review: checked

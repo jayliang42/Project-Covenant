@@ -6,7 +6,7 @@ summary:
   zh: "提摩太后书 2 章，保罗对提摩太说：“你要在基督耶稣的恩典上刚强起来。”他用当兵的、比武的、种地的三个比喻说明事奉需要忍耐。他说：“神的道却不被捆绑”，“我们纵然失信，他仍是可信的”。他劝提摩太“作无愧的工人，按着正意分解真理的道”，逃避少年的私欲，并且“主的仆人不可争竞，只要温温和和地待众人”。本课一段一段地读这一章。"
   en: "In 2 Timothy 2 Paul tells Timothy, “be strengthened in the grace that is in Christ Jesus.” He uses three pictures, a soldier, an athlete, and a farmer, to show that serving takes endurance. He says, “God’s word isn’t chained,” and “If we are faithless, he remains faithful.” He urges Timothy to be “a workman who doesn’t need to be ashamed, properly handling the Word of Truth,” to flee youthful lusts, and to be gentle toward all, since the Lord's servant must not quarrel. This lesson reads the chapter section by section."
 unit: reading-books
-order: 202
+order: 203
 minutes: 7
 status: published
 review: checked

@@ -4651,7 +4651,7 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/318-raising-new-leaders', reason: { zh: '相关一课 · 培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太', en: "Related lesson · Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy" } },
     { id: 'new/80-courage', reason: { zh: '相关一课 · 害怕的时候：“当刚强壮胆”', en: "Related lesson · When you are afraid: “Be strong and courageous”" } },
-    { id: 'deeper/511-ruth-1', reason: { zh: '接着读 · 读路得记 1 章：你的神就是我的神', en: "Next · Reading Ruth 1: your God will be my God" } },
+    { id: 'deeper/534-joshua-24', reason: { zh: '接着读 · 读约书亚记 24 章：至于我和我家，我们必定事奉耶和华', en: "Next · Reading Joshua 24: as for me and my house, we will serve the Lord" } },
   ],
   'deeper/433-genesis-50': [
     { id: 'deeper/261-exodus-3', reason: { zh: '接着读 · 读出埃及记 3 章：烧着的荆棘和“我是自有永有的”', en: "Next · Reading Exodus 3: the burning bush and “I AM WHO I AM”" } },
@@ -5366,6 +5366,11 @@ const RELATED_BRIDGES: Record<string, { id: string; reason: Text }[]> = {
     { id: 'curious/95-peter-and-cornelius', reason: { zh: '相关一课 · 彼得和哥尼流：神不偏待人', en: "Related lesson · Peter and Cornelius: God shows no favouritism" } },
     { id: 'deeper/412-god-fearers', reason: { zh: '背景 · 敬畏神的外邦人：哥尼流、吕底亚和会堂里的“敬拜神的人”', en: "Background · God-fearing Gentiles: Cornelius, Lydia, and the “worshipers of God” in the synagogue" } },
     { id: 'deeper/310-prejudice-and-partiality', reason: { zh: '读深一点 · 偏见和偏待人：在基督里合而为一', en: "Going deeper · Prejudice and partiality: made one in Christ" } },
+  ],
+  'deeper/534-joshua-24': [
+    { id: 'deeper/511-ruth-1', reason: { zh: '接着读 · 读路得记 1 章：你的神就是我的神', en: "Next · Reading Ruth 1: your God will be my God" } },
+    { id: 'deeper/506-deuteronomy-30', reason: { zh: '相关一课 · 读申命记 30 章：你要拣选生命', en: "Related lesson · Reading Deuteronomy 30: choose life" } },
+    { id: 'deeper/92-guide-joshua-judges', reason: { zh: '背景 · 逐卷导读：约书亚记和士师记', en: "Background · Book guide: Joshua and Judges" } },
   ],
 };
 

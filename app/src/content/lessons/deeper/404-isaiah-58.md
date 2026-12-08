@@ -6,7 +6,7 @@ summary:
   zh: "以赛亚书 58 章里，百姓抱怨说：“我们禁食，你为何不看见呢？”神回答，他们禁食的日子仍然欺压做工的人，互相争吵。神说，他所拣选的禁食，是松开凶恶的绳，使被欺压的得自由，把饼分给饥饿的人，把飘流的穷人接到家中。这样，“你的光就必发现如早晨的光”。本课一段一段地读这一章。"
   en: "In Isaiah 58 the people complain, “Why have we fasted, and you don’t see?” God answers that on their fast days they still oppress their workers and quarrel with one another. God says the fast he has chosen is to release the bonds of wickedness, let the oppressed go free, share bread with the hungry, and bring the homeless poor into one's house. Then “your light will break out as the morning.” This lesson reads the chapter section by section."
 unit: reading-books
-order: 87
+order: 88
 minutes: 7
 status: published
 review: checked

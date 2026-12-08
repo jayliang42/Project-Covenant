@@ -69,5 +69,5 @@ Joshua reminded the Reubenites, the Gadites, and the half-tribe of Manasseh that
 
 ## 怎样读约书亚记 | How to read Joshua
 
-约书亚记后面讲到进迦南的争战，许多读者会对其中的暴力感到困惑。这是一个需要认真面对的问题，“旧约里的战争和审判：神为什么下这样的命令？”一课介绍了几种理解。“培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太”一课谈了领导的传承，“读路得记 1 章：你的神就是我的神”一课接着读旧约。<br>
-Later chapters of Joshua tell of the battles for Canaan, and many readers are troubled by the violence in them. This question deserves careful attention; the lesson on war and judgment in the Old Testament introduces several ways of understanding it. The lesson on raising new leaders discusses passing on leadership, and the lesson on Ruth 1 reads on in the Old Testament.
+约书亚记后面讲到进迦南的争战，许多读者会对其中的暴力感到困惑。这是一个需要认真面对的问题，“旧约里的战争和审判：神为什么下这样的命令？”一课介绍了几种理解。“培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太”一课谈了领导的传承，“读约书亚记 24 章：至于我和我家，我们必定事奉耶和华”一课读了约书亚最后的劝勉。<br>
+Later chapters of Joshua tell of the battles for Canaan, and many readers are troubled by the violence in them. This question deserves careful attention; the lesson on war and judgment in the Old Testament introduces several ways of understanding it. The lesson on raising new leaders discusses passing on leadership, and the lesson on Joshua 24 reads Joshua's final appeal.
