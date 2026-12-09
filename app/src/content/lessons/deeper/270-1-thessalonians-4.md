@@ -3,8 +3,8 @@ title:
   zh: "读帖撒罗尼迦前书 4 章：不要像没有指望的人一样忧伤"
   en: "Reading 1 Thessalonians 4: do not grieve like those who have no hope"
 summary:
-  zh: "帖撒罗尼迦教会是一个年轻的教会，有些信徒已经去世，活着的人很担心他们会怎样。保罗在 4 章先劝他们过圣洁、彼此相爱、安静做工的生活，然后说：“论到睡了的人……恐怕你们忧伤，像那些没有指望的人一样。”信徒仍会忧伤，但忧伤里有盼望。本课一段一段地读这一章。"
-  en: "The Thessalonian church was young, some of its members had died, and those still living worried about them. In chapter 4 Paul first urges a life of holiness, mutual love, and quiet work, then writes, “concerning those who have fallen asleep, so that you don’t grieve like the rest, who have no hope.” Believers still grieve, but their grief holds hope. This lesson reads the chapter section by section."
+  zh: "保罗劝帖撒罗尼迦人过圣洁的生活，彼此相爱，安静做自己的事。然后他回答一个让他们忧伤的问题：已经死去的信徒怎么样了？主再来的时候，死了的人要先复活。"
+  en: "Paul urges the Thessalonians to live holy lives, love one another, and work quietly. Then he answers a question that grieved them: what of believers who have died? When the Lord comes, the dead in Christ will rise first."
 unit: read-pastoral
 order: 1
 minutes: 6
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "以后我们这活着还存留的人必和他们一同被提到云里，在空中与主相遇。这样，我们就要和主永远同在。所以，你们当用这些话彼此劝慰。"
       en: "then we who are alive, who are left, will be caught up together with them in the clouds, to meet the Lord in the air. So we will be with the Lord forever. Therefore comfort one another with these words."
+before: { zh: "帖撒罗尼迦是马其顿的大城。保罗在那里只待了很短的时间就被迫离开（徒 17:1-10），后来派提摩太回去看望，带回了好消息，也带回了问题。这封信很可能是保罗现存最早的书信之一。第 4 章有三段：1–8 节圣洁，9–12 节相爱和做工，13–18 节已死的信徒和主的再来。读最后一段时留意，保罗写这些话的目的是什么（18 节）。", en: "Thessalonica was a large city in Macedonia. Paul stayed only a short time before being forced out (Acts 17:1-10), then sent Timothy back, who returned with good news and with questions. This is probably among Paul's earliest surviving letters. Chapter 4 has three parts: holiness in verses 1–8, love and work in verses 9–12, and the dead in Christ and the Lord's coming in verses 13–18. In the last part, notice why Paul writes these words (verse 18)." }
+study:
+  observe:
+    - { zh: "3–8 节里，“成为圣洁”具体指哪些事？", en: "In verses 3–8, what does sanctification specifically involve?" }
+    - { zh: "16–17 节描写了主降临时发生的哪几件事？按次序列出。", en: "Which events of the Lord's coming do verses 16–17 describe? List them in order." }
+  interpret:
+    - { zh: "第 13 节说“不要忧伤，像那些没有指望的人一样”。保罗是叫人不要为死去的人难过吗？", en: "Verse 13 says not to grieve like those who have no hope. Is Paul telling people not to grieve for the dead?" }
+    - { zh: "保罗劝他们“立志作安静人，办自己的事，亲手做工”（11 节）。这和盼望主再来有什么关系？", en: "Paul urges them to lead a quiet life, mind their own affairs, and work with their hands (verse 11). How does this relate to expecting the Lord's return?" }
+  apply:
+    - { zh: "你失去过所爱的人吗？“有指望的忧伤”在你身上是什么样子？", en: "Have you lost someone you love? What does grief with hope look like for you?" }
+    - { zh: "第 18 节说“用这些话彼此劝慰”。你可以用这段经文劝慰谁？", en: "Verse 18 says to comfort one another with these words. Whom could you comfort with this passage?" }
+hard:
+  q: { zh: "第 17 节说信徒要“被提到云里，在空中与主相遇”。这是说信徒会在大灾难以前被接走吗？", en: "Verse 17 says believers will be caught up in the clouds to meet the Lord in the air. Does this mean believers will be taken away before a great tribulation?" }
+  a: { zh: "这是一个有争议的问题。有一种看法（时代论）认为，这里讲的是主在大灾难以前秘密地接走教会。许多别的传统认为，这段经文讲的是主公开的再来：“相遇”这个词在当时常指城里的人出城迎接来访的君王，再陪他进城，所以信徒是迎接主回到地上。保罗在这里没有谈灾难的时间，他的重点是安慰：死了的和活着的信徒都要和主永远同在（17 节）。", en: "This is disputed. One view (dispensationalist) holds that the passage describes the Lord secretly taking the church away before a great tribulation. Many other traditions hold that it describes the Lord's public return: the word for “meet” was then used of citizens going out to welcome a visiting ruler and escort him back into the city, so believers go to meet the Lord as he comes to earth. Paul does not discuss the timing of any tribulation here; his point is comfort: believers living and dead will be with the Lord forever (verse 17)." }
 reflect:
   - { zh: "你失去过所爱的人吗？“有指望的忧伤”对你来说是什么样子？", en: "Have you lost someone you love? What does grief with hope look like for you?" }
   - { zh: "保罗说“你们当用这些话彼此劝慰”。这一周，你可以怎样安慰一位正在哀伤的人？", en: "Paul says, “comfort one another with these words.” How could you comfort someone who is grieving this week?" }
 check:
-  - q: { zh: "保罗说信徒不要怎样忧伤？", en: "How does Paul tell believers not to grieve?" }
+  - q: { zh: "保罗说神的旨意是什么？", en: "What does Paul say is the will of God?" }
     options:
-      - { zh: "像那些没有指望的人一样", en: "Like the rest, who have no hope" }
-      - { zh: "一点都不可以忧伤", en: "They must never grieve at all" }
-      - { zh: "只可以在家里忧伤", en: "Only at home" }
+      - { zh: "要你们成为圣洁，远避淫行", en: "Your sanctification, that you abstain from sexual immorality" }
+      - { zh: "要你们离开城市", en: "That you leave the city" }
+      - { zh: "要你们不再做工", en: "That you stop working" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦前书 4:13。保罗没有禁止忧伤，他说的是忧伤里有盼望。", en: "See 1 Thessalonians 4:13. Paul does not forbid grief; he says grief can hold hope." }
-  - q: { zh: "保罗说，主降临的时候，谁先复活？", en: "According to Paul, who rises first when the Lord comes?" }
+    explain: { zh: "见帖撒罗尼迦前书 4:3。", en: "See 1 Thessalonians 4:3." }
+  - q: { zh: "主降临的时候，谁先复活？", en: "When the Lord comes, who rises first?" }
     options:
-      - { zh: "在基督里死了的人", en: "The dead in Christ" }
-      - { zh: "还活着的人", en: "Those still alive" }
-      - { zh: "使徒们", en: "The apostles" }
+      - { zh: "那在基督里死了的人", en: "The dead in Christ" }
+      - { zh: "所有活着的人", en: "All the living" }
+      - { zh: "天使", en: "The angels" }
     answer: 0
     explain: { zh: "见帖撒罗尼迦前书 4:16。", en: "See 1 Thessalonians 4:16." }
+  - q: { zh: "保罗为什么写这段关于主再来的话？", en: "Why does Paul write about the Lord's coming?" }
+    options:
+      - { zh: "叫信徒用这些话彼此劝慰", en: "So believers may comfort one another with these words" }
+      - { zh: "叫信徒计算主来的日子", en: "So believers can calculate the date" }
+      - { zh: "叫信徒停止工作等候", en: "So believers stop working and wait" }
+    answer: 0
+    explain: { zh: "见帖撒罗尼迦前书 4:13, 18。", en: "See 1 Thessalonians 4:13, 18." }
 ---
 
 ## 讨神喜悦的生活 | A life that pleases God
@@ -74,5 +95,5 @@ Paul wrote these words to comfort: “Therefore comfort one another with these w
 如果你正在为失去亲人而哀伤，不必压抑自己的眼泪。可以把哀伤带到神面前，也让身边的人陪伴你。如果哀伤长期压得你无法正常生活，或者有伤害自己的念头，请尽快寻求医生、心理辅导或危机热线的帮助。<br>
 If you are grieving the loss of someone you love, you need not hold back your tears. Bring your grief to God, and let people around you keep you company. If grief weighs on you so long that you cannot carry on daily life, or if you have thoughts of harming yourself, please seek help from a doctor, a counsellor, or a crisis line as soon as you can.
 
-“失去亲人的时候”一课讲怎样走过哀伤，“身体的复活：读哥林多前书 15 章”一课讲复活的盼望，“逐卷导读：帖撒罗尼迦前后书”一课介绍这两封信。<br>
+“失去亲人的时候”一课讲怎样走过哀伤，“身体的复活：读哥林多前书 15 章”一课讲复活的盼望，<br>
 The lesson on grief discusses how to walk through loss, the lesson on the resurrection of the body discusses the hope of resurrection, and the book guide to the Thessalonian letters introduces both letters.
