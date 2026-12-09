@@ -33,17 +33,13 @@ reflect:
   - zh: “我信，但我信不足，求主帮助”这句话，为什么会出现在圣经里？
     en: Why do you think a prayer like "I believe; help my unbelief" was preserved inside the Gospels?
 check:
-  - q:
-      zh: 当拿但业质疑“拿撒勒还能出什么好的吗”时，腓力的回答是什么？
-      en: When Nathanael asked "Can anything good come out of Nazareth?", how did Philip reply?
+  - q: { zh: "当拿但业质疑“拿撒勒还能出什么好的吗”时，腓力的回答是什么？", en: "When Nathanael asked \"Can anything good come out of Nazareth?\", how did Philip reply?" }
     options:
-      - { zh: "批评他不虔诚", en: "Scolded him for being unspiritual" }
-      - { zh: "“你来看！”，请他亲自来看、亲自查考", en: "\"Come and see!\" He invited him to look for himself" }
-      - { zh: "拒绝再和他说话", en: "Refused to speak with him" }
+      - { zh: "“等你想通了再说”", en: "“Wait until you understand”" }
+      - { zh: "“你来看！”", en: "“Come and see!”" }
+      - { zh: "“你不要再问了”", en: "“Stop asking”" }
     answer: 1
-    explain:
-      zh: 《约翰福音》里多次有人被邀请“来看”。这卷书请读者自己来查考。
-      en: In the Gospel of John, people are invited more than once to "come and see." The book asks readers to look into it for themselves.
+    explain: { zh: "《约翰福音》里多次有人被邀请“来看”。这卷书请读者自己来查考。", en: "In the Gospel of John, people are invited more than once to \"come and see.\" The book asks readers to look into it for themselves." }
 further:
   - label: { zh: "《求真寻道：约翰福音研经问答》使用指南", en: "John Study & Inquiry Guide" }
     path: Book_Studies/求真寻道_约翰福音研经问答_使用指南.md

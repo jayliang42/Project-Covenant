@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "雅各说缺少智慧的人应当怎样做？", en: "According to James, what should someone who lacks wisdom do?" }
     options:
-      - { zh: "先自己慢慢摸索", en: "Figure it out alone" }
-      - { zh: "求那厚赐与众人、也不斥责人的神", en: "Ask God, who gives generously without reproach" }
       - { zh: "多读几本哲学书", en: "Read philosophy" }
+      - { zh: "求那厚赐、不斥责人的神", en: "Ask God, who gives generously" }
+      - { zh: "先靠自己慢慢摸索", en: "Figure it out alone" }
     answer: 1
     explain: { zh: "雅各书 1:5 说，你们中间若有缺少智慧的，应当求那厚赐与众人、也不斥责人的神，主就必赐给他。", en: "James 1:5: if any of you lacks wisdom, ask God, who gives generously to all without reproach, and it will be given." }
   - q: { zh: "雅各说信心若没有行为会怎样？", en: "What does James say about faith without works?" }

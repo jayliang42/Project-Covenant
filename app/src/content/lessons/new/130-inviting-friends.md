@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "拿但业怀疑“拿撒勒还能出什么好的吗？”腓力怎样回答？", en: "When Nathanael asked, “Can any good thing come out of Nazareth?” how did Philip answer?" }
     options:
-      - { zh: "你来看！", en: "Come and see." }
-      - { zh: "你不要问了", en: "Stop asking." }
-      - { zh: "等你想通了再说", en: "Come back when you have it figured out." }
-    answer: 0
-    explain: { zh: "见约翰福音 1:46。", en: "See John 1:46." }
+      - { zh: "等你想通了再说", en: "Wait until you understand" }
+      - { zh: "你来看！", en: "Come and see!" }
+      - { zh: "你不要再问了", en: "Stop asking" }
+    answer: 1
+    explain: { zh: "拿但业说：拿撒勒还能出什么好的吗？腓力没有争辩，只说：你来看！（约 1:46）拿但业见了耶稣，就相信了（1:49）。邀请朋友可以这样简单。", en: "Nathanael asked whether anything good could come from Nazareth. Philip did not argue; he said, “Come and see” (John 1:46). Meeting Jesus, Nathanael believed (1:49). Inviting can be that simple." }
   - q: { zh: "保罗说，谁叫信心生长？", en: "According to Paul, who gives the growth?" }
     options:
+      - { zh: "栽种的人", en: "The planter" }
+      - { zh: "浇灌的人", en: "The waterer" }
       - { zh: "神", en: "God" }
-      - { zh: "栽种的人", en: "The one who plants" }
-      - { zh: "浇灌的人", en: "The one who waters" }
-    answer: 0
-    explain: { zh: "见哥林多前书 3:6。", en: "See 1 Corinthians 3:6." }
+    answer: 2
+    explain: { zh: "保罗说：我栽种了，亚波罗浇灌了，惟有神叫他生长（林前 3:6）。我们邀请、分享，结果交给神。", en: "Paul said, I planted, Apollos watered, but God gave the growth (1 Corinthians 3:6). We invite and share; results are God's." }
 ---
 
 ## 领他去见耶稣 | He brought him to Jesus

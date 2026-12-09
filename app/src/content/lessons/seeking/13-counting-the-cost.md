@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "耶稣用盖楼的比喻，是想让听的人做什么？", en: "What did Jesus want his listeners to do with the parable of building a tower?" }
     options:
-      - { zh: "先坐下来计算代价，想清楚再跟从他", en: "Sit down first and count the cost, and think it through before following him" }
-      - { zh: "赶快决定，不用多想", en: "Decide quickly without thinking too much" }
-      - { zh: "多赚钱好盖房子", en: "Earn more money to build a house" }
-    answer: 0
+      - { zh: "赶快决定跟从，不用多想", en: "Decide quickly without thinking" }
+      - { zh: "多赚些钱，好盖自己的楼", en: "Earn money to build a tower" }
+      - { zh: "先坐下来计算代价，想清楚再跟从", en: "Sit down and count the cost first" }
+    answer: 2
     explain: { zh: "耶稣没有用好听的话把人拉进来。他请人先想清楚：跟随他会改变生活的方向（路 14:28-33）。", en: "Jesus did not draw people in with easy promises. He asked them to think it through first, because following him changes the direction of a life (Luke 14:28–33)." }
   - q: { zh: "那个富有的年轻人决定不跟从耶稣时，耶稣怎样对待他？", en: "How did Jesus treat the rich young man when he decided not to follow?" }
     options:
-      - { zh: "派门徒去把他追回来", en: "He sent the disciples to bring him back" }
-      - { zh: "责骂他，不再理他", en: "He scolded him and ignored him" }
-      - { zh: "经上说耶稣“看着他，就爱他”，也让他自己作决定", en: "Scripture says Jesus “looking at him loved him,” and let him make his own choice" }
+      - { zh: "派门徒去追他，劝他回来", en: "Sent disciples to bring him back" }
+      - { zh: "责骂他，以后不再理他", en: "Scolded him and ignored him" }
+      - { zh: "看着他，就爱他，让他自己决定", en: "Looked at him, loved him, let him choose" }
     answer: 2
     explain: { zh: "《马可福音》10:21 说，耶稣“看着他，就爱他”。耶稣说得很清楚，也尊重这个人的选择。", en: "Mark 10:21 says Jesus “looking at him loved him.” Jesus spoke plainly and respected the man's choice." }
 further:

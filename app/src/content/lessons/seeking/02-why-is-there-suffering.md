@@ -28,28 +28,20 @@ reflect:
   - zh: 在拉撒路墓前，耶稣几分钟后就要叫死人复活，却先哭了（“耶稣哭了”）。这一幕怎样影响你对神与苦难的理解？
     en: At Lazarus's tomb Jesus was about to raise him within minutes, yet first "Jesus wept" (John 11:35). What does that tell you about how God meets our grief?
 check:
-  - q:
-      zh: 在《约伯记》结尾，神怎样评价约伯那三个用“因果报应公式”指责他的朋友？
-      en: At the end of the Book of Job, how does God evaluate Job's three friends who blamed Job's suffering on hidden sin?
+  - q: { zh: "在《约伯记》结尾，神怎样评价约伯那三个用“因果报应公式”指责他的朋友？", en: "At the end of the Book of Job, how does God evaluate Job's three friends who blamed Job's suffering on hidden sin?" }
     options:
-      - { zh: "称赞他们替神说了好话", en: "God praises them for defending his reputation" }
-      - { zh: "责备他们“议论我不如我的仆人约伯说的是”，否定了机械报应论", en: "God rebukes them (\"you have not spoken of me what is right, as my servant Job has\"), rejecting mechanical retribution" }
-      - { zh: "对他们不置可否", en: "God says nothing about them" }
-    answer: 1
-    explain:
-      zh: 《约伯记》整卷书都在反驳“受苦一定是遭报应”的说法，也容许受苦的人向神倾吐哀伤。
-      en: The Book of Job argues against the idea that all suffering is payback for personal sin, and it allows sufferers to pour out their grief to God.
-  - q:
-      zh: 基督教信仰面对苦难最独特的地方是什么？
-      en: What is distinctive about how the Christian faith faces human suffering?
+      - { zh: "责备他们说的不如约伯说的是", en: "Rebuked them for not speaking rightly as Job had" }
+      - { zh: "称赞他们替神说了好话", en: "Praised them for defending God" }
+      - { zh: "对他们的话不置可否", en: "Made no comment" }
+    answer: 0
+    explain: { zh: "《约伯记》整卷书都在反驳“受苦一定是遭报应”的说法，也容许受苦的人向神倾吐哀伤。", en: "The Book of Job argues against the idea that all suffering is payback for personal sin, and it allows sufferers to pour out their grief to God." }
+  - q: { zh: "基督教信仰面对苦难最独特的地方是什么？", en: "What is distinctive about how the Christian faith faces human suffering?" }
     options:
-      - { zh: "宣称痛苦只是幻觉，只要不想就不痛了", en: "Claiming that pain is merely an illusion" }
-      - { zh: "神借着耶稣基督亲自进入人间的苦难，背负十字架，并应许最终擦去一切眼泪", en: "In Jesus Christ God himself entered human suffering and bore the cross, and he has promised to wipe away every tear in the end" }
-      - { zh: "保证信主的人这辈子绝不会生病或遭遇意外", en: "Promising that believers will never get sick or face tragedy in this life" }
+      - { zh: "保证信主的人一生不遇灾祸", en: "Believers never meet disaster" }
+      - { zh: "神在基督里亲自进入苦难，并应许擦去眼泪", en: "God entered suffering in Christ and promises to wipe away tears" }
+      - { zh: "宣称痛苦只是幻觉，不想就不痛", en: "Pain is an illusion" }
     answer: 1
-    explain:
-      zh: 圣经给出一个理解苦难的框架（受造界的失落和最终的更新），也告诉我们神亲自与受苦的人同在，耶稣手上有钉痕。
-      en: Scripture gives a framework for understanding suffering (a fallen creation awaiting renewal), and it also tells us that God is with those who suffer. Jesus' hands bear the nail marks.
+    explain: { zh: "圣经给出一个理解苦难的框架（受造界的失落和最终的更新），也告诉我们神亲自与受苦的人同在，耶稣手上有钉痕。", en: "Scripture gives a framework for understanding suffering (a fallen creation awaiting renewal), and it also tells us that God is with those who suffer. Jesus' hands bear the nail marks." }
 further:
   - label: { zh: "在盼望中面对苦难（双语讲道研读笔记）", en: "Suffering with Hope (Bilingual Study)" }
     path: Bilingual_Notes/2026-01-18_Sunday_Suffering_with_Hope.md

@@ -35,10 +35,10 @@ check:
     explain: { zh: "勒梅特是比利时的物理学家，也是天主教神父。他在 1920–30 年代提出了后来被称为“大爆炸”理论的早期构想。", en: "Lemaître was a Belgian physicist and a Catholic priest. In the 1920s and 1930s he set out early ideas of what later became known as the Big Bang theory." }
   - q: { zh: "关于《创世记》1 章和地球的年龄，基督徒的看法是怎样的？", en: "What do Christians think about Genesis 1 and the age of the earth?" }
     options:
-      - { zh: "所有基督徒的看法都一样", en: "All Christians hold the same view" }
-      - { zh: "有几种不同的看法，但都相信神是创造主", en: "There are several views, but all hold that God is the Creator" }
-      - { zh: "基督徒不关心这个问题", en: "Christians do not care about the question" }
-    answer: 1
+      - { zh: "有几种不同的看法，但都相信神是创造主", en: "Several views, all affirming God as Creator" }
+      - { zh: "所有基督徒的看法完全一样", en: "All Christians agree" }
+      - { zh: "基督徒都认为这个问题不重要", en: "Christians think it unimportant" }
+    answer: 0
     explain: { zh: "有人认为地球很年轻，有人接受地球很古老，也有人接受进化是神创造的方式。这些看法都承认神是创造主。", en: "Some believe the earth is young, some accept that it is very old, and some accept evolution as the way God created. All of these views hold that God is the Creator." }
 further:
   - label: { zh: "从三一之爱看创造（一）（双语讲道研读笔记）", en: "Creation from Triune Love, Part 1 (Bilingual Study)" }

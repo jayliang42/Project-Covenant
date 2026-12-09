@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "耶稣怎样对待当时假冒为善的宗教领袖？", en: "How did Jesus treat the hypocritical religious leaders of his day?" }
     options:
-      - { zh: "他替他们辩护", en: "He defended them" }
-      - { zh: "他严厉地责备他们，说他们好像粉饰的坟墓", en: "He rebuked them sharply and called them whitened tombs" }
-      - { zh: "他没有注意到", en: "He did not notice" }
+      - { zh: "从来没有公开批评过他们", en: "Never criticized them publicly" }
+      - { zh: "严厉责备，说他们像粉饰的坟墓", en: "Rebuked them as whitewashed tombs" }
+      - { zh: "替他们在百姓面前辩护", en: "Defended them before the people" }
     answer: 1
     explain: { zh: "马太福音 23 章整章都是这样的责备。圣经对宗教上的虚伪批评得比外人更重。", en: "The whole of Matthew 23 is such a rebuke. The Bible criticises religious hypocrisy more sharply than outsiders do." }
   - q: { zh: "2000 年 3 月 12 日，教宗约翰·保禄二世做了什么？", en: "What did Pope John Paul II do on 12 March 2000?" }
     options:
-      - { zh: "宣布教会历史上没有犯过错", en: "He declared that the church had never done wrong in its history" }
-      - { zh: "在弥撒中为教会成员历史上的罪公开求神赦免", en: "At Mass he publicly asked God's pardon for the historical sins of members of the church" }
-      - { zh: "发起一次新的十字军", en: "He launched a new crusade" }
+      - { zh: "发起一次新的十字军", en: "Launched a new crusade" }
+      - { zh: "为教会成员历史上的罪公开求赦免", en: "Publicly asked forgiveness for members' past sins" }
+      - { zh: "宣布教会在历史上没有犯过错", en: "Declared the church had never erred" }
     answer: 1
     explain: { zh: "这一天被称为“宽恕日”。祷文提到为维护真理而用过的不当手段，以及得罪以色列民、损害妇女尊严、侵犯各民族权利等过错。", en: "The day is known as the Day of Pardon. The prayers named wrongful methods used in the service of truth, and sins against the people of Israel, against the dignity of women, and against the rights of peoples, among others." }
 further:

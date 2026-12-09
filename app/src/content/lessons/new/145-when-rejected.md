@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "夏甲在旷野里怎样称呼对她说话的耶和华？", en: "What did Hagar call Yahweh, who spoke to her in the wilderness?" }
     options:
-      - { zh: "看顾人的神", en: "A God who sees" }
-      - { zh: "审判人的神", en: "A God who judges" }
-      - { zh: "遥远的神", en: "A distant God" }
-    answer: 0
-    explain: { zh: "见创世记 16:13。", en: "See Genesis 16:13." }
+      - { zh: "审判人的神", en: "The God who judges" }
+      - { zh: "遥远的神", en: "The distant God" }
+      - { zh: "看顾人的神", en: "The God who sees" }
+    answer: 2
+    explain: { zh: "夏甲被撒莱苦待，逃到旷野，耶和华的使者在水泉旁遇见她。夏甲就称那对她说话的耶和华为看顾人的神（创 16:13）。被人拒绝的时候，神仍然看见。", en: "Mistreated by Sarai, Hagar fled into the wilderness, where the angel of Yahweh found her by a spring. She called Yahweh who spoke to her “a God who sees” (Genesis 16:13). When rejected, we are still seen by God." }
   - q: { zh: "以赛亚书 53 章怎样描写那受苦的仆人？", en: "How does Isaiah 53 describe the suffering servant?" }
     options:
-      - { zh: "被藐视，被人厌弃", en: "Despised and rejected by men" }
-      - { zh: "人人都欢迎他", en: "Welcomed by everyone" }
+      - { zh: "被藐视，被人厌弃", en: "Despised and rejected" }
+      - { zh: "人人都欢迎他", en: "Welcomed by all" }
       - { zh: "住在王宫里", en: "Living in a palace" }
     answer: 0
-    explain: { zh: "见以赛亚书 53:3。", en: "See Isaiah 53:3." }
+    explain: { zh: "以赛亚书 53:3 说，他被藐视，被人厌弃，多受痛苦，常经忧患。新约把这段经文用在耶稣身上（徒 8:32-35）。耶稣懂得被拒绝的滋味。", en: "Isaiah 53:3: he was despised and rejected by men, a man of suffering acquainted with grief. The New Testament applies this to Jesus (Acts 8:32-35). Jesus knows rejection." }
 ---
 
 ## 被拒绝的痛 | The pain of rejection

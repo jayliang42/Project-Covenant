@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以利亚在罗腾树下求死以后，神先做了什么？", en: "After Elijah asked to die under the broom tree, what did God do first?" }
     options:
-      - { zh: "让他睡觉，派天使给他饼和水", en: "Let him sleep and sent an angel with bread and water" }
-      - { zh: "严厉地责备他", en: "Rebuked him harshly" }
-      - { zh: "叫他立刻回去工作", en: "Sent him straight back to work" }
+      - { zh: "让他睡觉，派天使给他饼和水", en: "Let him sleep and sent an angel with food" }
+      - { zh: "严厉地责备他信心小", en: "Rebuked his small faith" }
+      - { zh: "叫他立刻回去工作", en: "Sent him back to work" }
     answer: 0
-    explain: { zh: "见列王纪上 19:5-7。", en: "See 1 Kings 19:5-7." }
+    explain: { zh: "以利亚在罗腾树下求死，然后睡着了。天使拍醒他，他看见有炭火烧的饼和一瓶水，吃了又睡；天使第二次叫他起来吃（王上 19:5-7）。神先照顾他的身体。若你也累到不想活，请尽快和可信任的人或当地危机热线联系。", en: "Elijah asked to die and slept. An angel woke him to find bread and water; he ate and slept again, and the angel fed him a second time (1 Kings 19:5-7). God cared for his body first. If you are so worn out you do not want to live, please contact someone you trust or a local crisis line soon." }
   - q: { zh: "耶稣对忙得连吃饭都没有工夫的门徒说什么？", en: "What did Jesus say to the disciples who had no time even to eat?" }
     options:
-      - { zh: "你们来，同我暗暗地到旷野地方去歇一歇", en: "Come apart into a deserted place and rest awhile" }
-      - { zh: "再多做一点", en: "Work a little harder" }
-      - { zh: "不要再来找我", en: "Do not come to me again" }
-    answer: 0
-    explain: { zh: "见马可福音 6:31。", en: "See Mark 6:31." }
+      - { zh: "趁着人多再多做一点", en: "Work more while people come" }
+      - { zh: "以后不要再来找我", en: "Do not come to me again" }
+      - { zh: "你们来，同我暗暗地到旷野地方去歇一歇", en: "Come away to a quiet place and rest awhile" }
+    answer: 2
+    explain: { zh: "门徒回来，来往的人多，他们连吃饭也没有工夫。耶稣说：你们来，同我暗暗地到旷野地方去歇一歇（可 6:31）。耶稣看重门徒的休息。", en: "With so many coming and going, the disciples had no time to eat. Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). Jesus valued their rest." }
 ---
 
 ## 大胜利以后的崩溃 | Collapse after a great victory

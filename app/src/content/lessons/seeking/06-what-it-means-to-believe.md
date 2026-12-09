@@ -28,28 +28,20 @@ reflect:
   - zh: 你觉得现在拦着你往前走一步的，主要是理智上的疑问，还是不愿意把人生的主权交出去？
     en: Right now, what holds you back more, intellectual questions or reluctance to hand over control of your life?
 check:
-  - q:
-      zh: 根据《以弗所书》2:8-9，一个人得以与神和好（得救）的根基是什么？
-      en: According to Ephesians 2:8–9, what is the basis on which a person is saved and reconciled to God?
+  - q: { zh: "根据《以弗所书》2:8-9，一个人得以与神和好（得救）的根基是什么？", en: "According to Ephesians 2:8–9, what is the basis on which a person is saved and reconciled to God?" }
     options:
-      - { zh: "靠自己先攒够道德积分、表现完美", en: "Earning enough moral points and becoming perfect first" }
-      - { zh: "本乎神的恩典（白白的礼物），借着信心领受，与自己的功德行为无关", en: "By God's grace (an unearned gift), received through faith and not earned by human merit" }
-      - { zh: "靠背诵足够多的神学名词", en: "Memorizing enough theological vocabulary" }
-    answer: 1
-    explain:
-      zh: 信心好比伸出空手，接受神在基督里白白赐下的恩典。它不是拿去换救恩的代价。
-      en: Faith is like holding out an empty hand to receive the grace God freely gives in Christ. It is not a price paid for salvation.
-  - q:
-      zh: 圣经里的“悔改”（希腊文 metanoia）主要是什么意思？
-      en: What is the main meaning of "repentance" (Greek metanoia) in the New Testament?
+      - { zh: "本乎神的恩典，借着信心领受，不靠功德", en: "By God's grace, received through faith, not by merit" }
+      - { zh: "靠自己先攒够道德积分，表现完美", en: "By earning enough moral credit" }
+      - { zh: "靠背诵足够多的神学名词", en: "By memorizing theological terms" }
+    answer: 0
+    explain: { zh: "信心好比伸出空手，接受神在基督里白白赐下的恩典。它不是拿去换救恩的代价。", en: "Faith is like holding out an empty hand to receive the grace God freely gives in Christ. It is not a price paid for salvation." }
+  - q: { zh: "圣经里的“悔改”（希腊文 metanoia）主要是什么意思？", en: "What is the main meaning of \"repentance\" (Greek metanoia) in the New Testament?" }
     options:
-      - { zh: "陷入无休止的自我厌恶", en: "Endless self-hatred" }
-      - { zh: "心意和方向的转变：从背向神、自己作主，转回来面向神，领受他的赦免和引导", en: "A change of mind and direction: turning from self-rule back toward God to receive his forgiveness and leading" }
-      - { zh: "发誓自己以后再也不会有任何软弱", en: "Promising you will never stumble again" }
+      - { zh: "发誓以后再也不会有任何软弱", en: "Vowing never to be weak again" }
+      - { zh: "心意和方向的转变，从背向神转回面向神", en: "A change of mind and direction, turning back to God" }
+      - { zh: "长期陷在自我厌恶和懊恼里", en: "Endless self-loathing" }
     answer: 1
-    explain:
-      zh: 悔改和信靠是同一个动作的两面：离开原来的方向（悔改），转向基督（信靠）。
-      en: "Repentance and faith are two sides of one step: turning from the old direction and trusting Christ."
+    explain: { zh: "悔改和信靠是同一个动作的两面：离开原来的方向（悔改），转向基督（信靠）。", en: "Repentance and faith are two sides of one step: turning from the old direction and trusting Christ." }
 further:
   - label: { zh: "福音的邀请（双语讲道研读笔记）", en: "The Gospel Invitation" }
     path: Bilingual_Notes/2025-12-21_Sunday_The_Gospel_Invitation.md

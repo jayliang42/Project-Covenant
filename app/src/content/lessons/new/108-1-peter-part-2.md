@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "彼得说基督被骂的时候怎样？", en: "According to Peter, what did Christ do when he was insulted?" }
     options:
-      - { zh: "召天使来惩罚他们", en: "Called angels to punish them" }
-      - { zh: "被骂不还口，只将自己交托公义的审判者", en: "He entrusted himself to the just Judge without reviling back" }
-      - { zh: "用更重的话骂回去", en: "Answered with harsher words" }
+      - { zh: "用更重更狠的话骂回去", en: "Answered with harsher words" }
+      - { zh: "不还口，把自己交托公义的审判者", en: "Entrusted himself to the just Judge" }
+      - { zh: "召天使来惩罚骂他的人", en: "Called angels to punish them" }
     answer: 1
     explain: { zh: "彼得前书 2:23 说，他被骂不还口，受害不说威吓的话，只将自己交托那按公义审判人的主。不报复，把公义交给神。", en: "1 Peter 2:23: when reviled he did not revile back; when suffering he made no threats, but entrusted himself to him who judges justly. No revenge; justice is left to God." }
   - q: { zh: "彼得说什么能遮掩许多的罪？", en: "According to Peter, what covers a multitude of sins?" }

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶和华问该隐“你兄弟亚伯在哪里”，该隐怎样回答？", en: "When Yahweh asked Cain, “Where is Abel, your brother?”, how did Cain answer?" }
     options:
+      - { zh: "他在田里放羊，很好", en: "He is in the field" }
+      - { zh: "我杀了他，求你赦免", en: "I killed him; forgive me" }
       - { zh: "我不知道！我岂是看守我兄弟的吗？", en: "I don't know. Am I my brother's keeper?" }
-      - { zh: "他在田里", en: "He is in the field" }
-      - { zh: "我把他杀了，求你赦免", en: "I killed him; please forgive me" }
-    answer: 0
-    explain: { zh: "见创世记 4:9。", en: "See Genesis 4:9." }
+    answer: 2
+    explain: { zh: "该隐杀了亚伯以后，耶和华问他：你兄弟亚伯在哪里？该隐说：我不知道！我岂是看守我兄弟的吗？（创 4:9）圣经的答案是：我们对兄弟姊妹有责任。", en: "After Cain killed Abel, Yahweh asked where his brother was. Cain said, “I don’t know. Am I my brother’s keeper?” (Genesis 4:9). Scripture's answer is that we are responsible for one another." }
   - q: { zh: "有人请耶稣叫他的兄长和他分家业，耶稣提醒众人什么？", en: "When a man asked Jesus to make his brother divide the inheritance, what did Jesus warn the crowd about?" }
     options:
-      - { zh: "要谨慎自守，免去一切的贪心", en: "Beware of all covetousness" }
-      - { zh: "要先拿到自己的那一份", en: "Get your share first" }
-      - { zh: "不要和兄弟说话", en: "Stop speaking to your brother" }
-    answer: 0
-    explain: { zh: "见路加福音 12:13-15。", en: "See Luke 12:13-15." }
+      - { zh: "要先拿到自己应得的那份", en: "Get your fair share first" }
+      - { zh: "以后不要再和兄弟来往", en: "Cut off your brother" }
+      - { zh: "要谨慎自守，免去一切的贪心", en: "Guard against all covetousness" }
+    answer: 2
+    explain: { zh: "有人请耶稣叫他兄长和他分家业。耶稣说谁立我作你们断事的官呢，又对众人说：你们要谨慎自守，免去一切的贪心，因为人的生命不在乎家道丰富（路 12:13-15）。", en: "Someone asked Jesus to make his brother share the inheritance. Jesus declined to arbitrate and told the crowd, “Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses” (Luke 12:13-15)." }
 ---
 
 ## 我岂是看守我兄弟的吗？ | Am I my brother's keeper?

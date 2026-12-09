@@ -28,28 +28,20 @@ reflect:
   - zh: 科学解释水壶里的水怎样沸腾；“我想泡茶请朋友喝”解释为什么烧水。这两种解释为什么不冲突？
     en: Physics explains how the water in the kettle boils. "I want to make tea for a friend" explains why the kettle is on. Why do these two explanations not conflict?
 check:
-  - q:
-      zh: 关于自然科学与“神是否存在”的关系，下面哪种说法更准确？
-      en: Which statement more accurately describes the relationship between natural science and the question of God's existence?
+  - q: { zh: "关于自然科学与“神是否存在”的关系，下面哪种说法更准确？", en: "Which statement more accurately describes the relationship between natural science and the question of God's existence?" }
     options:
-      - { zh: "既然物理定律能描述行星运转，就证明宇宙一定没有创造者", en: "Because physics describes planetary motion, there cannot be a Creator" }
-      - { zh: "自然科学研究受造世界内部的规律和机制（怎样运作）；宇宙为何存在、为何有可理解的数学秩序、终极意义是什么，属于哲学和神学讨论的问题。两者并不互相排斥", en: "Science studies how processes work within the physical universe. Why the universe exists, why it is intelligible, and what its purpose is are questions for philosophy and theology. The two do not exclude each other" }
-      - { zh: "信仰要求人拒绝一切医学和科学研究", en: "Faith requires rejecting medicine and science" }
+      - { zh: "信仰要求人拒绝一切科学研究和医学治疗", en: "Faith requires rejecting science and medicine" }
+      - { zh: "科学研究宇宙怎样运作，为何存在是哲学神学问题，两者不互相排斥", en: "Science studies how the universe works; why it exists is a philosophical question; they need not conflict" }
+      - { zh: "物理定律能描述行星运转，所以证明宇宙没有创造者", en: "Physical laws prove there is no creator" }
     answer: 1
-    explain:
-      zh: 从开普勒、牛顿到许多现代科学家都认为，研究自然规律和敬畏创造主并不矛盾。同时，也不应把科学理论直接当成神学教义。
-      en: From Kepler and Newton to many modern scientists, people have held that studying nature's laws and revering the Creator do not conflict. At the same time, scientific theories should not be treated as theological doctrine.
-  - q:
-      zh: 根据圣经，神通过哪些途径向人类显明他自己？
-      en: According to Scripture, how does God make himself known to humanity?
+    explain: { zh: "从开普勒、牛顿到许多现代科学家都认为，研究自然规律和敬畏创造主并不矛盾。同时，也不应把科学理论直接当成神学教义。", en: "From Kepler and Newton to many modern scientists, people have held that studying nature's laws and revering the Creator do not conflict. At the same time, scientific theories should not be treated as theological doctrine." }
+  - q: { zh: "根据圣经，神通过哪些途径向人类显明他自己？", en: "According to Scripture, how does God make himself known to humanity?" }
     options:
-      - { zh: "只向少数神秘主义者显明", en: "Only to a handful of mystics" }
-      - { zh: "借着受造之物和人的良知（普遍启示），也在历史中借着先知、圣经和道成肉身的耶稣基督更具体地显明（特殊启示）", en: "Through creation and conscience (general revelation), and more specifically in history through the prophets, Scripture, and Jesus Christ (special revelation)" }
-      - { zh: "完全不让人认识", en: "He hides completely from everyone" }
-    answer: 1
-    explain:
-      zh: 《诗篇》19 篇和《罗马书》1–2 章讲受造界与良心的见证，而《约翰福音》1:18 与《希伯来书》1:1-2 宣告神在耶稣基督里把自己清楚显明出来。
-      en: Psalm 19 and Romans 1–2 speak of the witness of creation and conscience, and John 1:18 and Hebrews 1:1–2 declare that God has made himself clearly known in Jesus Christ.
+      - { zh: "只向少数神秘主义者在梦中显明", en: "Only to a few mystics in dreams" }
+      - { zh: "只借着大自然，从来不借别的途径", en: "Only through nature, never otherwise" }
+      - { zh: "借着受造之物和良知，也借着先知、圣经和基督", en: "Through creation and conscience, and through prophets, Scripture and Christ" }
+    answer: 2
+    explain: { zh: "《诗篇》19 篇和《罗马书》1–2 章讲受造界与良心的见证，而《约翰福音》1:18 与《希伯来书》1:1-2 宣告神在耶稣基督里把自己清楚显明出来。", en: "Psalm 19 and Romans 1–2 speak of the witness of creation and conscience, and John 1:18 and Hebrews 1:1–2 declare that God has made himself clearly known in Jesus Christ." }
 further:
   - label: { zh: "《游子吟：永恒在召唤》全书解读与阅读指南", en: "Song of a Wanderer Reading Guide" }
     path: Book_Studies/游子吟_永恒在召唤_全书解读与阅读指南.md

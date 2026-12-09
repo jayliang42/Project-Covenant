@@ -29,17 +29,17 @@ check:
   - q: { zh: "帖撒罗尼迦人信主的时候离弃了什么？", en: "What did the Thessalonians turn from when they came to faith?" }
     options:
       - { zh: "偶像", en: "Idols" }
-      - { zh: "他们的家人", en: "Their families" }
-      - { zh: "他们的工作", en: "Their work" }
+      - { zh: "家人", en: "Family" }
+      - { zh: "工作", en: "Work" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦前书 1:9。", en: "See 1 Thessalonians 1:9." }
+    explain: { zh: "帖撒罗尼迦前书 1:9 说，他们怎样离弃偶像归向神，要服事那又真又活的神。他们转向神，并没有离开家人或工作。", en: "1 Thessalonians 1:9: they turned to God from idols to serve the living and true God. They turned to God without abandoning family or work." }
   - q: { zh: "保罗为什么写到“睡了的人”？", en: "Why did Paul write about “those who have fallen asleep”?" }
     options:
-      - { zh: "免得信徒像没有指望的人一样忧伤", en: "So that believers would not grieve like those who have no hope" }
-      - { zh: "叫信徒不再记念死去的人", en: "So that believers would stop remembering the dead" }
-      - { zh: "说明人死后会轮回", en: "To explain that people are reincarnated" }
+      - { zh: "免得信徒像没有指望的人一样忧伤", en: "So believers would not grieve without hope" }
+      - { zh: "叫信徒不再记念去世的人", en: "So they would forget the dead" }
+      - { zh: "说明人死后会轮回转世", en: "To teach reincarnation" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦前书 4:13。", en: "See 1 Thessalonians 4:13." }
+    explain: { zh: "帖撒罗尼迦前书 4:13 说，论到睡了的人，不愿意弟兄们不知道，恐怕你们忧伤，像那些没有指望的人一样。保罗接着讲复活的盼望（4:14-17）。", en: "1 Thessalonians 4:13: Paul did not want them ignorant about those who sleep, lest they grieve like those without hope. He then speaks of the resurrection hope (4:14-17)." }
 ---
 
 ## 一个受苦的年轻教会 | A young church under pressure

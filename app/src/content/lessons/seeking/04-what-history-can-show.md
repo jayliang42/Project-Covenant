@@ -28,17 +28,13 @@ reflect:
   - zh: 当有人把某项考古发现吹成“百分百证明了整本圣经”时，你觉得这种说法有什么问题？
     en: When someone claims an archaeological find "100% proves the entire Bible," what is wrong with that claim?
 check:
-  - q:
-      zh: 1993 年出土的“但丘碑文”（Tel Dan Stele）提到“大卫家”，这类考古证据能直接说明什么？
-      en: The Tel Dan Stele (found in 1993) mentions the "House of David." What does a find like this directly establish?
+  - q: { zh: "1993 年出土的“但丘碑文”（Tel Dan Stele）提到“大卫家”，这类考古证据能直接说明什么？", en: "The Tel Dan Stele (found in 1993) mentions the \"House of David.\" What does a find like this directly establish?" }
     options:
-      - { zh: "直接证明大卫做过的每一件事和每一个神迹", en: "It proves every deed and miracle attributed to David" }
-      - { zh: "说明主前 9 世纪的外邦铭文已经把“大卫家”当作一个实际存在的王朝，它不是后人虚构的", en: "It shows that a 9th-century BC inscription from a neighboring kingdom referred to a dynasty of David as a real royal house, so it was not a later invention" }
-      - { zh: "什么都说明不了", en: "Nothing at all" }
+      - { zh: "什么都说明不了，只是传说", en: "It shows nothing; it is legend" }
+      - { zh: "主前 9 世纪的外邦铭文已提到大卫的王朝", en: "A 9th-century BC foreign inscription already named David's dynasty" }
+      - { zh: "直接证明大卫做过的每一件事", en: "It proves everything David did" }
     answer: 1
-    explain:
-      zh: 铭文能说明这个王朝在历史上存在。它的神学意义要从圣经文本去理解。这两件事要分开说。
-      en: The inscription shows that the dynasty existed in history. Its theological meaning has to be drawn from the biblical text. The two should be kept separate.
+    explain: { zh: "铭文能说明这个王朝在历史上存在。它的神学意义要从圣经文本去理解。这两件事要分开说。", en: "The inscription shows that the dynasty existed in history. Its theological meaning has to be drawn from the biblical text. The two should be kept separate." }
 further:
   - label: { zh: "史料与考古旁证索引", en: "Historical & Archaeological Evidence Index" }
     path: Bible_Timeline/史料与考古旁证索引.md

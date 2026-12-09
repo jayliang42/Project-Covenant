@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说，信徒因为是儿子，神差谁进入我们心里呼叫“阿爸！父！”？", en: "According to Paul, whom did God send into our hearts, crying “Abba, Father,” because we are his children?" }
     options:
+      - { zh: "摩西的律法", en: "Moses' law" }
       - { zh: "他儿子的灵", en: "The Spirit of his Son" }
       - { zh: "一位天使", en: "An angel" }
-      - { zh: "摩西的律法", en: "The law of Moses" }
-    answer: 0
-    explain: { zh: "见加拉太书 4:6。", en: "See Galatians 4:6." }
+    answer: 1
+    explain: { zh: "加拉太书 4:6 说，你们既为儿子，神就差他儿子的灵进入你们的心，呼叫：阿爸！父！“阿爸”是亚兰文对父亲的亲切称呼。", en: "Galatians 4:6: because you are sons, God sent the Spirit of his Son into your hearts, crying, “Abba, Father!” Abba is an Aramaic, intimate word for father." }
   - q: { zh: "下面哪一项是圣灵所结的果子？", en: "Which of the following is part of the fruit of the Spirit?" }
     options:
+      - { zh: "名声", en: "Fame" }
       - { zh: "节制", en: "Self-control" }
       - { zh: "财富", en: "Wealth" }
-      - { zh: "名声", en: "Fame" }
-    answer: 0
-    explain: { zh: "见加拉太书 5:22-23。", en: "See Galatians 5:22-23." }
+    answer: 1
+    explain: { zh: "加拉太书 5:22-23 说，圣灵所结的果子，就是仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制。", en: "Galatians 5:22-23: the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness and self-control." }
 ---
 
 ## 不是奴仆，乃是儿子 | No longer a slave, but a son

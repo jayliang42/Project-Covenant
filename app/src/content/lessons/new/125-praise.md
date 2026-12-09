@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "希伯来书 13:15 说，我们应当常常献上什么为祭？", en: "According to Hebrews 13:15, what sacrifice should we continually offer?" }
     options:
+      - { zh: "金银", en: "Gold" }
       - { zh: "颂赞", en: "Praise" }
-      - { zh: "牛羊", en: "Cattle and sheep" }
-      - { zh: "金银", en: "Gold and silver" }
-    answer: 0
-    explain: { zh: "见希伯来书 13:15。", en: "See Hebrews 13:15." }
+      - { zh: "牛羊", en: "Cattle" }
+    answer: 1
+    explain: { zh: "希伯来书 13:15 说，我们应当靠着耶稣常常以颂赞为祭献给神，这就是那承认主名之人嘴唇的果子。旧约的动物祭已经由基督成全，我们献上的是赞美。", en: "Hebrews 13:15: through Jesus let us continually offer a sacrifice of praise to God, the fruit of lips that confess his name. Christ fulfilled the animal sacrifices; we offer praise." }
   - q: { zh: "保罗和西拉在监里半夜做什么？", en: "What were Paul and Silas doing at midnight in prison?" }
     options:
-      - { zh: "祷告，唱诗赞美神", en: "Praying and singing hymns to God" }
-      - { zh: "计划逃跑", en: "Planning an escape" }
-      - { zh: "抱怨", en: "Complaining" }
-    answer: 0
-    explain: { zh: "见使徒行传 16:25。", en: "See Acts 16:25." }
+      - { zh: "计划逃跑", en: "Planned escape" }
+      - { zh: "彼此埋怨", en: "Complained" }
+      - { zh: "祷告，唱诗赞美神", en: "Prayed and sang hymns" }
+    answer: 2
+    explain: { zh: "保罗和西拉被打、上了木狗，约在半夜，他们祷告，唱诗赞美神，众囚犯也侧耳而听（徒 16:25）。", en: "Beaten and in stocks, Paul and Silas prayed and sang hymns to God at midnight, while the other prisoners listened (Acts 16:25)." }
 ---
 
 ## 感谢和赞美 | Thanksgiving and praise

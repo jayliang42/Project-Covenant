@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "摩西警告以色列人，吃得饱足以后可能会在心里说什么？", en: "What did Moses warn Israel they might say in their hearts after they were full?" }
     options:
-      - { zh: "这货财是我力量、我能力得来的", en: "My power and the might of my hand has gotten me this wealth" }
-      - { zh: "我们还缺少很多东西", en: "We still lack many things" }
-      - { zh: "我们要回埃及去", en: "We must go back to Egypt" }
+      - { zh: "这货财是我力量、我能力得来的", en: "My power got me this wealth" }
+      - { zh: "我们还缺少很多东西", en: "We still lack much" }
+      - { zh: "我们要回埃及去", en: "Let us return to Egypt" }
     answer: 0
-    explain: { zh: "见申命记 8:17。", en: "See Deuteronomy 8:17." }
+    explain: { zh: "摩西警告以色列人，吃得饱足、房屋财物加增以后，恐怕心里说：这货财是我力量、我能力得来的。要记念耶和华你的神，因为得货财的力量是他给你的（申 8:12-18）。", en: "Moses warned that when Israel was full and prosperous they might say, “My power and the might of my hand has gotten me this wealth.” Remember Yahweh, for he gives the power to get wealth (Deuteronomy 8:12-18)." }
   - q: { zh: "保罗说他学会了什么秘诀？", en: "What secret did Paul say he had learned?" }
     options:
-      - { zh: "或饱足或饥饿、或有余或缺乏，都知道怎样处", en: "How to live whether filled or hungry, in plenty or in need" }
-      - { zh: "怎样很快致富", en: "How to get rich quickly" }
-      - { zh: "怎样避开一切困难", en: "How to avoid every difficulty" }
+      - { zh: "饱足饥饿、有余缺乏，都知道怎样处", en: "How to live in plenty and in need" }
+      - { zh: "怎样在短时间内致富", en: "How to get rich fast" }
+      - { zh: "怎样避开一切的困难", en: "How to avoid all trouble" }
     answer: 0
-    explain: { zh: "见腓立比书 4:12。", en: "See Philippians 4:12." }
+    explain: { zh: "保罗说，他知道怎样处卑贱，也知道怎样处丰富；或饱足或饥饿，或有余或缺乏，都得了秘诀（腓 4:12）。顺境也需要学习。", en: "Paul said he knew how to be abased and how to abound; in fullness and hunger, plenty and need, he had learned the secret (Philippians 4:12). Prosperity also has to be learned." }
 ---
 
 ## 饱足以后容易忘记 | Easy to forget when full

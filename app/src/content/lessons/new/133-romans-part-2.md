@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说，信徒可以仍在罪中、叫恩典显多吗？", en: "Does Paul say believers may continue in sin so that grace may increase?" }
     options:
-      - { zh: "断乎不可", en: "May it never be" }
-      - { zh: "可以，恩典会更多", en: "Yes, grace will increase" }
-      - { zh: "只在小事上可以", en: "Only in small matters" }
+      - { zh: "断乎不可", en: "By no means" }
+      - { zh: "可以，恩典会更多", en: "Yes, for more grace" }
+      - { zh: "小事上可以", en: "In small things" }
     answer: 0
-    explain: { zh: "见罗马书 6:1-2。", en: "See Romans 6:1-2." }
+    explain: { zh: "罗马书 6:1-2 说，这样，怎么说呢？我们可以仍在罪中，叫恩典显多吗？断乎不可！我们在罪上死了的人岂可仍在罪中活着呢？", en: "Romans 6:1-2: shall we continue in sin that grace may abound? May it never be! How can we who died to sin still live in it?" }
   - q: { zh: "罗马书 8:1 说，在基督耶稣里的人怎样？", en: "According to Romans 8:1, what is true of those in Christ Jesus?" }
     options:
+      - { zh: "不需要圣灵帮助", en: "They need no Spirit" }
       - { zh: "就不定罪了", en: "There is no condemnation" }
-      - { zh: "永远不会再受苦", en: "They will never suffer again" }
-      - { zh: "不需要圣灵帮助", en: "They need no help from the Spirit" }
-    answer: 0
-    explain: { zh: "见罗马书 8:1。", en: "See Romans 8:1." }
+      - { zh: "永远不会再受苦", en: "They never suffer" }
+    answer: 1
+    explain: { zh: "罗马书 8:1 说，如今那些在基督耶稣里的就不定罪了。同一章也说我们与基督一同受苦（8:17），又说圣灵帮助我们的软弱（8:26）。", en: "Romans 8:1: there is now no condemnation for those in Christ Jesus. The same chapter speaks of suffering with Christ (8:17) and the Spirit helping our weakness (8:26)." }
 ---
 
 ## 向罪死，向神活 | Dead to sin, alive to God

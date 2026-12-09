@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "希伯来书说，神在这末世借着谁向我们说话？", en: "According to Hebrews, through whom has God spoken to us in these last days?" }
     options:
-      - { zh: "他的儿子", en: "His Son" }
       - { zh: "天使", en: "Angels" }
       - { zh: "摩西", en: "Moses" }
-    answer: 0
-    explain: { zh: "见希伯来书 1:1-2。", en: "See Hebrews 1:1-2." }
+      - { zh: "他的儿子", en: "His Son" }
+    answer: 2
+    explain: { zh: "希伯来书 1:1-2 说，神既在古时借着众先知多次多方地晓谕列祖，就在这末世借着他儿子晓谕我们。书信接着说儿子比天使更美（1:4），也比摩西更配得荣耀（3:3）。", en: "Hebrews 1:1-2: God spoke long ago through the prophets in many ways, but in these last days he has spoken through his Son. The letter adds that the Son is superior to angels (1:4) and worthy of more glory than Moses (3:3)." }
   - q: { zh: "希伯来书 6:19 把我们的指望比作什么？", en: "What does Hebrews 6:19 compare our hope to?" }
     options:
+      - { zh: "坚固的城", en: "A strong city" }
       - { zh: "灵魂的锚", en: "An anchor of the soul" }
-      - { zh: "一盏灯", en: "A lamp" }
-      - { zh: "一座城", en: "A city" }
-    answer: 0
-    explain: { zh: "见希伯来书 6:19。", en: "See Hebrews 6:19." }
+      - { zh: "脚前的灯", en: "A lamp for the feet" }
+    answer: 1
+    explain: { zh: "希伯来书 6:19 说，我们有这指望，如同灵魂的锚，又坚固又牢靠，且通入幔内。锚让船在风浪中不被冲走。", en: "Hebrews 6:19: we have this hope as an anchor of the soul, sure and steadfast, entering behind the veil. An anchor keeps a ship from drifting in storms." }
 ---
 
 ## 这封信写给谁 | Who the letter was written to

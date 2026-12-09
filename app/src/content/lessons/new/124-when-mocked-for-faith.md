@@ -35,9 +35,9 @@ check:
     explain: { zh: "彼得前书 3:15 说，只要心里尊主基督为圣，有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人。", en: "1 Peter 3:15: honor Christ as Lord in your hearts, always ready to answer anyone who asks the reason for your hope, with gentleness and respect." }
   - q: { zh: "保罗在雅典讲到死人复活，众人有什么反应？", en: "When Paul spoke of the resurrection in Athens, how did people respond?" }
     options:
-      - { zh: "所有的人都信了", en: "Everyone believed" }
-      - { zh: "所有的人都走了", en: "Everyone left" }
-      - { zh: "有人讥诮，也有人说要再听", en: "Some mocked, others wanted to hear more" }
+      - { zh: "所有的人当场都信了", en: "Everyone believed" }
+      - { zh: "所有的人都起身离开", en: "Everyone left" }
+      - { zh: "有人讥诮，也有人说要再听", en: "Some mocked, some wanted more" }
     answer: 2
     explain: { zh: "使徒行传 17:32 说，众人听见死人复活的话，就有讥诮他的；又有人说：我们再听你讲这个吧。接着说有几个人信了（17:34）。被嘲笑和被接受常常同时发生。", en: "Acts 17:32: when they heard of the resurrection, some mocked, while others said, we will hear you again on this. A few believed (17:34). Mockery and acceptance often come together." }
 ---

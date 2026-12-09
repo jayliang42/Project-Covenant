@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "以弗所书 4 章说，基督赐下使徒、先知、传福音的、牧师和教师，是为了什么？", en: "According to Ephesians 4, why did Christ give apostles, prophets, evangelists, shepherds, and teachers?" }
     options:
-      - { zh: "让少数人做所有的事", en: "So a few do everything" }
-      - { zh: "管理教会的钱财", en: "To manage church funds" }
-      - { zh: "成全圣徒，各尽其职，建立基督的身体", en: "Equip the saints for ministry, building up the body" }
+      - { zh: "让少数带领人做所有的事", en: "So a few leaders do everything" }
+      - { zh: "管理好教会的钱财和产业", en: "To manage church property" }
+      - { zh: "成全圣徒，各尽其职，建立基督的身体", en: "Equip the saints to build up the body" }
     answer: 2
     explain: { zh: "以弗所书 4:11-12 说，基督所赐的有使徒、先知、传福音的、牧师和教师，为要成全圣徒，各尽其职，建立基督的身体。带领的人要装备所有人一同服事。", en: "Ephesians 4:11-12: Christ gave apostles, prophets, evangelists, pastors and teachers to equip the saints for the work of ministry, building up the body of Christ. Leaders equip everyone to serve." }
   - q: { zh: "保罗说要穿戴神所赐的全副军装，为的是什么？", en: "Why does Paul say to put on the whole armor of God?" }

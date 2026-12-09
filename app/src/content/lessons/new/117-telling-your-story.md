@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "耶稣叫被医好的人回家去做什么？", en: "What did Jesus tell the healed man to do at home?" }
     options:
-      - { zh: "什么都不要对别人说", en: "Tell no one" }
-      - { zh: "先去跟祭司学习律法", en: "Study the law with priests first" }
-      - { zh: "把主为他做的事和怎样怜悯他告诉亲属", en: "Tell his family what the Lord did and his mercy" }
+      - { zh: "什么都不要对家里人说", en: "Tell his family nothing" }
+      - { zh: "先跟着门徒去各城传道", en: "Travel with the disciples" }
+      - { zh: "把主怎样怜悯他告诉亲属", en: "Tell his family the Lord's mercy" }
     answer: 2
     explain: { zh: "被鬼附的人得医治后想跟耶稣走，耶稣却叫他回家，到亲属那里，将主为他所做的事和怎样怜悯他都告诉他们（可 5:19）。见证可以从自己身边开始。", en: "The healed man wanted to go with Jesus, but Jesus sent him home to tell his family what the Lord had done and how he had mercy (Mark 5:19). Witness can begin close to home." }
   - q: { zh: "生来瞎眼的人被盘问时，说了哪句简单的见证？", en: "When questioned, what simple testimony did the man born blind give?" }

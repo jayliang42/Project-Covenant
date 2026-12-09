@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "谦卑地接待所有来访的人", en: "Welcomed all visitors humbly" }
       - { zh: "为了保护教会而舍命", en: "Died protecting the church" }
-      - { zh: "好为首，妄论使徒，把接待弟兄的人赶出教会", en: "Loved to be first, slandered the apostles, expelled those who welcomed brothers" }
+      - { zh: "好为首，把接待弟兄的人赶出教会", en: "Loved to be first and expelled those who welcomed brothers" }
     answer: 2
     explain: { zh: "约翰三书 9-10 节说，丢特腓好为首，不接待使徒，用恶言妄论他们，自己不接待弟兄，有人愿意接待，他就禁止，并且把那人赶出教会。这是滥用权力的例子。", en: "3 John 9-10: Diotrephes loved to be first, refused the apostles, slandered them, would not welcome the brothers, stopped those who wanted to, and put them out of the church. It is an example of abused authority." }
 ---

@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "主若愿意，我们就可以做这事或那事", en: "If the Lord wills, we will do this or that" }
       - { zh: "明天一定会成功赚钱", en: "We will succeed tomorrow for certain" }
-      - { zh: "一切都靠自己努力", en: "It all depends on us" }
+      - { zh: "一切都靠自己努力，不必问神", en: "It all depends on us, not God" }
     answer: 0
     explain: { zh: "雅各书 4:13-15 说，你们的生命不过是一片云雾，所以只当说：主若愿意，我们就可以活着，也可以做这事，或做那事。", en: "James 4:13-15: your life is a vapor, so you ought to say, if the Lord wills, we will live and do this or that." }
 ---

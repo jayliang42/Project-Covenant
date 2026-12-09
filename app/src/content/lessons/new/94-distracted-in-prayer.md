@@ -35,9 +35,9 @@ check:
     explain: { zh: "耶稣回来看见门徒睡着，就对彼得说：你们不能同我警醒片时吗？总要警醒祷告，免得入了迷惑；你们心灵固然愿意，肉体却软弱了（太 26:40-41）。耶稣明白人的软弱。", en: "Finding the disciples asleep, Jesus said to Peter, could you not watch with me one hour? Watch and pray that you may not enter temptation; the spirit is willing but the flesh is weak (Matthew 26:40-41). Jesus understood human weakness." }
   - q: { zh: "腓立比书 4:6 说，我们可以把什么告诉神？", en: "According to Philippians 4:6, what can we bring to God?" }
     options:
-      - { zh: "只有重要的大事", en: "Only important matters" }
-      - { zh: "只有属灵的事", en: "Only spiritual matters" }
-      - { zh: "凡事，借着祷告、祈求和感谢", en: "Everything, by prayer, petition and thanks" }
+      - { zh: "只有重要的大事才可以", en: "Only important matters" }
+      - { zh: "只有属灵的事，不包括生活", en: "Only spiritual matters" }
+      - { zh: "凡事，借着祷告和感谢", en: "Everything, with prayer and thanks" }
     answer: 2
     explain: { zh: "腓立比书 4:6 说，应当一无挂虑，只要凡事借着祷告、祈求和感谢，将你们所要的告诉神。分心时想到的事，也可以变成祷告的内容。", en: "Philippians 4:6: in everything, by prayer and petition with thanksgiving, make your requests known to God instead of being anxious. Even distracting thoughts can become prayer." }
 ---

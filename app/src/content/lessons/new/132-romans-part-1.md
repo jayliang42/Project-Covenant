@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说，福音是什么？", en: "What does Paul say the gospel is?" }
     options:
-      - { zh: "神的大能，要救一切相信的", en: "The power of God for salvation for everyone who believes" }
-      - { zh: "一套道德规条", en: "A set of moral rules" }
+      - { zh: "神的大能，要救一切相信的", en: "God's power to save everyone who believes" }
+      - { zh: "一套严格的道德规条", en: "A strict moral code" }
       - { zh: "只给犹太人的信息", en: "A message for Jews only" }
     answer: 0
-    explain: { zh: "见罗马书 1:16。", en: "See Romans 1:16." }
+    explain: { zh: "罗马书 1:16 说，我不以福音为耻；这福音本是神的大能，要救一切相信的，先是犹太人，后是希腊人。", en: "Romans 1:16: I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes, to the Jew first and also to the Greek." }
   - q: { zh: "罗马书 5:1 说，我们因信称义以后得到什么？", en: "According to Romans 5:1, what do we have after being justified by faith?" }
     options:
-      - { zh: "借着主耶稣基督得与神相和", en: "Peace with God through our Lord Jesus Christ" }
-      - { zh: "不再有任何难处", en: "No more difficulties" }
-      - { zh: "可以不再读经祷告", en: "No more need to read the Bible or pray" }
+      - { zh: "借着主耶稣基督得与神相和", en: "Peace with God through Jesus Christ" }
+      - { zh: "从此不再有任何难处", en: "No more troubles" }
+      - { zh: "可以不再读经祷告", en: "No more need for prayer" }
     answer: 0
-    explain: { zh: "见罗马书 5:1。", en: "See Romans 5:1." }
+    explain: { zh: "罗马书 5:1 说，我们既因信称义，就借着我们的主耶稣基督得与神相和。接下来保罗说，在患难中也是欢欢喜喜的（5:3），所以称义不等于没有难处。", en: "Romans 5:1: having been justified by faith, we have peace with God through our Lord Jesus Christ. Paul goes on to rejoice in sufferings (5:3), so justification does not mean no troubles." }
 ---
 
 ## 这封信的背景 | Background to the letter

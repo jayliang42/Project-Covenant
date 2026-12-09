@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣的弟兄起初怎样看耶稣？后来呢？", en: "How did Jesus' brothers regard him at first, and later?" }
     options:
-      - { zh: "起初不信他，后来和门徒一同祷告", en: "At first they did not believe in him; later they prayed with the disciples" }
-      - { zh: "一开始就是他最热心的门徒", en: "From the start they were his most devoted disciples" }
-      - { zh: "一直反对他，从来没有改变", en: "They opposed him all along and never changed" }
-    answer: 0
-    explain: { zh: "见约翰福音 7:5；使徒行传 1:14。", en: "See John 7:5; Acts 1:14." }
+      - { zh: "一开始就是最热心的门徒", en: "Were eager disciples from the start" }
+      - { zh: "一直反对他，始终没有改变", en: "Opposed him to the end" }
+      - { zh: "起初不信他，后来和门徒一同祷告", en: "Did not believe at first, later prayed with the disciples" }
+    answer: 2
+    explain: { zh: "约翰福音 7:5 说，连他的弟兄说这话，是因为不信他。耶稣复活以后，使徒行传 1:14 说他的弟兄和门徒同心合意地恒切祷告。家人的转变可能需要时间。", en: "John 7:5 says even his brothers did not believe in him. After the resurrection, Acts 1:14 shows his brothers praying with the disciples. Family change may take time." }
   - q: { zh: "保罗说，信徒的言语要怎样？", en: "According to Paul, what should a believer's speech be like?" }
     options:
-      - { zh: "常常带着和气，好像用盐调和", en: "Always with grace, seasoned with salt" }
-      - { zh: "越大声越好", en: "The louder the better" }
-      - { zh: "尽量不跟家人说话", en: "As little as possible with family" }
-    answer: 0
-    explain: { zh: "见歌罗西书 4:6。", en: "See Colossians 4:6." }
+      - { zh: "尽量不跟家人说话", en: "Say little to family" }
+      - { zh: "常常带着和气，好像用盐调和", en: "Gracious, seasoned with salt" }
+      - { zh: "越大声越能说服人", en: "Louder is more persuasive" }
+    answer: 1
+    explain: { zh: "歌罗西书 4:6 说，你们的言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人。在家里谈信仰，和气比争辩更有帮助。", en: "Colossians 4:6: let your speech always be gracious, seasoned with salt, so you know how to answer each person. At home, kindness helps more than argument." }
 ---
 
 ## 你不是第一个 | You are not the first

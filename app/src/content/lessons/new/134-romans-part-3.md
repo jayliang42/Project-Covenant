@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "罗马书 10:13 说，谁必得救？", en: "According to Romans 10:13, who will be saved?" }
     options:
-      - { zh: "凡求告主名的", en: "Whoever calls on the name of the Lord" }
       - { zh: "只有犹太人", en: "Only Jews" }
-      - { zh: "从来没有犯过错的人", en: "Those who have never done wrong" }
-    answer: 0
-    explain: { zh: "见罗马书 10:13。", en: "See Romans 10:13." }
+      - { zh: "从不犯错的人", en: "The sinless" }
+      - { zh: "凡求告主名的", en: "Everyone who calls on the Lord's name" }
+    answer: 2
+    explain: { zh: "罗马书 10:12-13 说，犹太人和希腊人并没有分别，众人同有一位主，因为凡求告主名的，就必得救。保罗引用的是约珥书 2:32。", en: "Romans 10:12-13: there is no distinction between Jew and Greek; the same Lord is Lord of all, for everyone who calls on the name of the Lord will be saved. Paul quotes Joel 2:32." }
   - q: { zh: "罗马书 12:1 要我们怎样献上自己？", en: "According to Romans 12:1, how are we to offer ourselves?" }
     options:
-      - { zh: "将身体献上，当作活祭", en: "Present our bodies as a living sacrifice" }
-      - { zh: "每年献一次燔祭", en: "Offer a burnt offering once a year" }
-      - { zh: "只在主日献上", en: "Only on Sundays" }
-    answer: 0
-    explain: { zh: "见罗马书 12:1。", en: "See Romans 12:1." }
+      - { zh: "只在主日献上自己", en: "Offer yourself on Sundays" }
+      - { zh: "将身体献上，当作活祭", en: "Present your bodies as a living sacrifice" }
+      - { zh: "每年献上一次燔祭", en: "Offer a burnt offering yearly" }
+    answer: 1
+    explain: { zh: "罗马书 12:1 说，所以弟兄们，我以神的慈悲劝你们，将身体献上，当作活祭，是圣洁的，是神所喜悦的；你们如此事奉乃是理所当然的。整个生活都是敬拜。", en: "Romans 12:1: by the mercies of God, present your bodies a living sacrifice, holy and acceptable to God, which is your reasonable service. All of life becomes worship." }
 ---
 
 ## 为同胞忧愁 | Grief for his own people

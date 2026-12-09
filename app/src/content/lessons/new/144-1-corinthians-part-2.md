@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说，什么能造就人？", en: "According to Paul, what builds up?" }
     options:
+      - { zh: "口才", en: "Eloquence" }
       - { zh: "爱心", en: "Love" }
       - { zh: "知识", en: "Knowledge" }
-      - { zh: "口才", en: "Eloquence" }
-    answer: 0
-    explain: { zh: "见哥林多前书 8:1。", en: "See 1 Corinthians 8:1." }
+    answer: 1
+    explain: { zh: "哥林多前书 8:1 说，知识是叫人自高自大，惟有爱心能造就人。保罗用这句话处理祭偶像之物的争论。", en: "1 Corinthians 8:1: knowledge puffs up, but love builds up. Paul uses this to address the dispute over food offered to idols." }
   - q: { zh: "保罗说，信、望、爱三样之中，最大的是哪一样？", en: "According to Paul, which is the greatest of faith, hope, and love?" }
     options:
       - { zh: "爱", en: "Love" }
       - { zh: "信", en: "Faith" }
       - { zh: "望", en: "Hope" }
     answer: 0
-    explain: { zh: "见哥林多前书 13:13。", en: "See 1 Corinthians 13:13." }
+    explain: { zh: "哥林多前书 13:13 说，如今常存的有信，有望，有爱这三样，其中最大的是爱。", en: "1 Corinthians 13:13: now faith, hope and love remain, these three, and the greatest of these is love." }
 ---
 
 ## 知识和爱心 | Knowledge and love

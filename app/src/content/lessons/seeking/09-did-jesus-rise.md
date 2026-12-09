@@ -28,10 +28,10 @@ reflect:
 check:
   - q: { zh: "《哥林多前书》15:3-7 为什么受到历史学家重视？", en: "Why do historians pay close attention to 1 Corinthians 15:3–7?" }
     options:
-      - { zh: "因为它是福音书里最长的一段", en: "Because it is the longest passage in the Gospels" }
-      - { zh: "因为保罗说这是他“所领受”的传统，许多学者认为它在耶稣死后几年内就已形成", en: "Because Paul says it is tradition he “received,” and many scholars date it to within a few years of Jesus' death" }
-      - { zh: "因为它是罗马官方的记录", en: "Because it is an official Roman record" }
-    answer: 1
+      - { zh: "因为它是四福音书里最长的一段记载", en: "It is the longest Gospel passage" }
+      - { zh: "因为它是罗马官方保存的审判记录", en: "It is an official Roman record" }
+      - { zh: "保罗说这是他领受的传统，可能在耶稣死后几年内形成", en: "Paul calls it received tradition, likely formed within years of Jesus' death" }
+    answer: 2
     explain: { zh: "《哥林多前书》大约写于主后 50 年代中期。保罗在信里引用了一段更早的传统，所以这段内容比信本身还要早。", en: "1 Corinthians was written in the mid-50s AD. Paul quotes an earlier tradition in it, so this passage is older than the letter itself." }
   - q: { zh: "《马太福音》记载，祭司长让看守的兵丁怎样解释坟墓空了？", en: "According to Matthew, how did the chief priests tell the guards to explain the empty tomb?" }
     options:

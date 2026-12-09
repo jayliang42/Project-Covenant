@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "希伯来书 11:1 怎样形容信心？", en: "How does Hebrews 11:1 describe faith?" }
     options:
-      - { zh: "所望之事的实底，未见之事的确据", en: "Assurance of things hoped for, proof of things not seen" }
-      - { zh: "看见了才相信", en: "Believing only after seeing" }
-      - { zh: "一种好心情", en: "A good mood" }
-    answer: 0
-    explain: { zh: "见希伯来书 11:1。", en: "See Hebrews 11:1." }
+      - { zh: "看见了以后才相信", en: "Believing after seeing" }
+      - { zh: "一种积极的好心情", en: "A positive mood" }
+      - { zh: "所望之事的实底，未见之事的确据", en: "Assurance of things hoped for, conviction of things unseen" }
+    answer: 2
+    explain: { zh: "希伯来书 11:1 说，信就是所望之事的实底，是未见之事的确据。接着整章列出亚伯拉罕、摩西等人凭信心行事的例子。", en: "Hebrews 11:1: faith is the assurance of things hoped for, the conviction of things not seen. The chapter then lists Abraham, Moses and others who acted by faith." }
   - q: { zh: "希伯来书 13:5 引用神的应许说什么？", en: "What promise of God does Hebrews 13:5 quote?" }
     options:
-      - { zh: "我总不撇下你，也不丢弃你", en: "I will in no way leave you, neither will I in any way forsake you" }
-      - { zh: "你必大大富足", en: "You will become rich" }
-      - { zh: "你必永远不受苦", en: "You will never suffer" }
+      - { zh: "我总不撇下你，也不丢弃你", en: "I will never leave you nor forsake you" }
+      - { zh: "你必大大富足", en: "You will be rich" }
+      - { zh: "你必永不受苦", en: "You will never suffer" }
     answer: 0
-    explain: { zh: "见希伯来书 13:5。", en: "See Hebrews 13:5." }
+    explain: { zh: "希伯来书 13:5 说，你们存心不可贪爱钱财，要以自己所有的为足，因为主曾说：我总不撇下你，也不丢弃你。知足的根据是神的同在。", en: "Hebrews 13:5: keep free from the love of money and be content with what you have, for he has said, I will never leave you nor forsake you. Contentment rests on God's presence." }
 ---
 
 ## 信就是所望之事的实底 | Faith is assurance

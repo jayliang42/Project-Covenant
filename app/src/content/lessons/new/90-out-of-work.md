@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "保罗说他学会了什么样的秘诀？", en: "What secret did Paul say he had learned?" }
     options:
-      - { zh: "或饱足或饥饿，或有余或缺乏，都能知足", en: "Content whether full or hungry, in plenty or need" }
-      - { zh: "怎样永远不缺钱用", en: "How never to lack money" }
-      - { zh: "怎样找到最好的工作", en: "How to find the best job" }
+      - { zh: "饱足饥饿、有余缺乏，都能知足", en: "Content in plenty and in need" }
+      - { zh: "怎样让自己永远不缺钱", en: "How never to lack money" }
+      - { zh: "怎样很快找到最好的工作", en: "How to find the best job fast" }
     answer: 0
     explain: { zh: "保罗说，他知道怎样处卑贱，也知道怎样处丰富；或饱足，或饥饿，或有余，或缺乏，随事随在都得了秘诀，靠着那加给他力量的，凡事都能做（腓 4:12-13）。", en: "Paul said he knew how to be abased and how to abound; in fullness or hunger, plenty or need, he had learned the secret, and could do all things through him who strengthens him (Philippians 4:12-13)." }
   - q: { zh: "彼得说要把忧虑卸给神，为什么？", en: "Why does Peter say to cast our worries on God?" }

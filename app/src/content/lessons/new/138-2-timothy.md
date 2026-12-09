@@ -32,14 +32,14 @@ check:
       - { zh: "仁爱的心", en: "A spirit of love" }
       - { zh: "刚强的心", en: "A spirit of power" }
     answer: 0
-    explain: { zh: "见提摩太后书 1:7。", en: "See 2 Timothy 1:7." }
+    explain: { zh: "提摩太后书 1:7 说，因为神赐给我们，不是胆怯的心，乃是刚强、仁爱、谨守的心。仁爱和刚强都是神所赐的。", en: "2 Timothy 1:7: God gave us a spirit of power, love and self-control, in place of a spirit of fear. Love and power are both his gifts." }
   - q: { zh: "保罗请提摩太来的时候把谁带来？", en: "Whom did Paul ask Timothy to bring when he came?" }
     options:
+      - { zh: "腓利门", en: "Philemon" }
       - { zh: "马可", en: "Mark" }
       - { zh: "彼得", en: "Peter" }
-      - { zh: "腓利门", en: "Philemon" }
-    answer: 0
-    explain: { zh: "见提摩太后书 4:11。", en: "See 2 Timothy 4:11." }
+    answer: 1
+    explain: { zh: "保罗对提摩太说，独有路加在我这里；你来的时候要把马可带来，因为他在传道的事上于我有益处（提后 4:11）。曾经离队的马可后来成了保罗的帮手。", en: "Paul told Timothy only Luke was with him; bring Mark, for he is useful to me in ministry (2 Timothy 4:11). Mark, who once left, became Paul's helper." }
 ---
 
 ## 一封临别的信 | A farewell letter

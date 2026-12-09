@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "五旬节受洗的人，以后“恒心遵守”哪些事？", en: "After being baptized at Pentecost, what did the believers continue steadfastly in?" }
     options:
-      - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "The apostles' teaching, fellowship, breaking of bread, and prayer" }
-      - { zh: "各自在家里安静读经，不再聚会", en: "Reading quietly at home and no longer meeting" }
-      - { zh: "只在节期上圣殿", en: "Going to the temple only at festivals" }
-    answer: 0
-    explain: { zh: "见使徒行传 2:42。", en: "See Acts 2:42." }
+      - { zh: "只在节期上圣殿去", en: "Only temple feasts" }
+      - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "Teaching, fellowship, breaking bread, prayer" }
+      - { zh: "各自在家读经，不再聚会", en: "Reading alone, no gathering" }
+    answer: 1
+    explain: { zh: "使徒行传 2:41-42 说，那天受洗的约有三千人，都恒心遵守使徒的教训，彼此交接，擘饼，祈祷。受洗以后，他们加入一个群体。", en: "Acts 2:41-42: about three thousand were baptized that day, and they devoted themselves to the apostles' teaching, fellowship, breaking bread and prayer. After baptism they joined a community." }
   - q: { zh: "保罗到耶路撒冷想与门徒结交时，谁接待他？", en: "When Saul tried to join the disciples in Jerusalem, who welcomed him?" }
     options:
+      - { zh: "彼得", en: "Peter" }
+      - { zh: "雅各", en: "James" }
       - { zh: "巴拿巴", en: "Barnabas" }
-      - { zh: "彼拉多", en: "Pilate" }
-      - { zh: "该亚法", en: "Caiaphas" }
-    answer: 0
-    explain: { zh: "见使徒行传 9:26-27。", en: "See Acts 9:26-27." }
+    answer: 2
+    explain: { zh: "扫罗到了耶路撒冷，想与门徒结交，他们都怕他，不信他是门徒。惟有巴拿巴接待他，领他去见使徒（徒 9:26-27）。", en: "When Saul came to Jerusalem and tried to join the disciples, they were afraid of him. But Barnabas took him and brought him to the apostles (Acts 9:26-27)." }
 ---
 
 ## 加添到一个群体里 | Added to a community

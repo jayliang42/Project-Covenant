@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "申命记 6 章说，父母什么时候要和儿女谈论神的话？", en: "According to Deuteronomy 6, when should parents talk about God's words with their children?" }
     options:
-      - { zh: "只在每年的三个节期", en: "Only at the three feasts" }
-      - { zh: "等孩子成年以后再谈", en: "After the children grow up" }
-      - { zh: "坐在家里、行在路上、躺下、起来的时候", en: "At home, on the road, lying down, rising up" }
+      - { zh: "只在每年的三个节期里谈", en: "Only at the yearly feasts" }
+      - { zh: "等孩子长大成年以后再谈", en: "After the children grow up" }
+      - { zh: "坐着、行路、躺下、起来的时候", en: "Sitting, walking, lying down, rising" }
     answer: 2
     explain: { zh: "申命记 6:7 说，要把这些话殷勤教训你的儿女，无论你坐在家里，行在路上，躺下，起来，都要谈论。信仰在日常生活里传下去。", en: "Deuteronomy 6:7: teach these words diligently to your children and talk of them when you sit at home, walk by the way, lie down and rise up. Faith passes on in daily life." }
   - q: { zh: "保罗提醒作父亲的不要做什么？", en: "What does Paul warn fathers not to do?" }

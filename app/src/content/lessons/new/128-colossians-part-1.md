@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "歌罗西书 1 章怎样描写基督？", en: "How does Colossians 1 describe Christ?" }
     options:
-      - { zh: "那不能看见之神的像，万有都是靠他造的", en: "The image of the invisible God, by whom all things were created" }
-      - { zh: "一位普通的老师", en: "An ordinary teacher" }
-      - { zh: "众天使中的一位", en: "One of the angels" }
+      - { zh: "那不能看见之神的像，万有靠他造", en: "The image of the invisible God, creator of all" }
+      - { zh: "一位有智慧的普通老师", en: "A wise ordinary teacher" }
+      - { zh: "众天使中最高的一位", en: "The highest of the angels" }
     answer: 0
-    explain: { zh: "见歌罗西书 1:15-16。", en: "See Colossians 1:15-16." }
+    explain: { zh: "歌罗西书 1:15-16 说，爱子是那不能看见之神的像，是首生的，在一切被造的以先；因为万有都是靠他造的。保罗特别强调基督高过天使和一切权柄。", en: "Colossians 1:15-16: the Son is the image of the invisible God, the firstborn over all creation, for by him all things were created. Paul stresses that Christ is above angels and every power." }
   - q: { zh: "歌罗西人是从谁那里学到福音的？", en: "From whom had the Colossians learned the gospel?" }
     options:
-      - { zh: "以巴弗", en: "Epaphras" }
       - { zh: "彼得", en: "Peter" }
       - { zh: "亚波罗", en: "Apollos" }
-    answer: 0
-    explain: { zh: "见歌罗西书 1:7。", en: "See Colossians 1:7." }
+      - { zh: "以巴弗", en: "Epaphras" }
+    answer: 2
+    explain: { zh: "歌罗西书 1:7 说，他们是从以巴弗学的福音，他是保罗所亲爱、一同作仆人的，为他们作了基督忠心的执事。保罗本人似乎没有去过歌罗西（2:1）。", en: "Colossians 1:7: they learned the gospel from Epaphras, Paul's beloved fellow servant and a faithful minister of Christ for them. Paul himself had apparently not visited Colossae (2:1)." }
 ---
 
 ## 这封信是怎样来的 | How the letter came about

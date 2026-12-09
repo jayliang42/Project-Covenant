@@ -40,9 +40,9 @@ check:
     explain: { zh: "工价是做工挣来的，恩赐是白白送的。保罗用这两个词说明：死是人挣来的，永生是神送的。", en: "Wages are earned by work, and a gift is given freely. Paul uses the two words to show that death is earned, and eternal life is given by God." }
   - q: { zh: "在葡萄园工人的比喻里，最后一个钟头才来的工人得到了什么？", en: "In the parable of the vineyard workers, what did those who came at the last hour receive?" }
     options:
-      - { zh: "一钱银子，和整天做工的人一样", en: "A denarius, the same as those who worked all day" }
-      - { zh: "什么都没有", en: "Nothing" }
-      - { zh: "比别人少很多", en: "Much less than the others" }
+      - { zh: "一钱银子，和整天做工的一样", en: "A denarius, the same as the all-day workers" }
+      - { zh: "比整天做工的人少很多", en: "Much less than the others" }
+      - { zh: "什么工钱都没有得到", en: "Nothing at all" }
     answer: 0
     explain: { zh: "家主说：“我给那后来的和给你一样，这是我愿意的”（太 20:14）。比喻讲的是神的慷慨，他给人的超过人挣得的。", en: "The owner said, “It is my desire to give to this last just as much as to you” (Matthew 20:14). The parable is about God's generosity: he gives more than people earn." }
 further:

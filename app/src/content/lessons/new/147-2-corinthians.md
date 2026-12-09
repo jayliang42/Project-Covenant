@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说，我们把宝贝放在什么里？", en: "According to Paul, in what do we hold our treasure?" }
     options:
-      - { zh: "瓦器", en: "Clay vessels" }
-      - { zh: "金盒", en: "A golden box" }
-      - { zh: "圣殿的库房", en: "The temple treasury" }
+      - { zh: "瓦器", en: "Clay jars" }
+      - { zh: "金盒", en: "Gold boxes" }
+      - { zh: "库房", en: "A treasury" }
     answer: 0
-    explain: { zh: "见哥林多后书 4:7。", en: "See 2 Corinthians 4:7." }
+    explain: { zh: "哥林多后书 4:7 说，我们有这宝贝放在瓦器里，要显明这莫大的能力是出于神，不是出于我们。软弱的器皿显出神的能力。", en: "2 Corinthians 4:7: we have this treasure in clay jars, to show that the surpassing power belongs to God and not to us. Fragile vessels display God's power." }
   - q: { zh: "保罗说，神喜爱怎样捐献的人？", en: "According to Paul, what kind of giver does God love?" }
     options:
+      - { zh: "被人看见的人", en: "A visible giver" }
       - { zh: "捐得乐意的人", en: "A cheerful giver" }
-      - { zh: "捐得最多的人", en: "The one who gives the most" }
-      - { zh: "被人看见的人", en: "The one who is seen giving" }
-    answer: 0
-    explain: { zh: "见哥林多后书 9:7。", en: "See 2 Corinthians 9:7." }
+      - { zh: "捐得最多的人", en: "The largest giver" }
+    answer: 1
+    explain: { zh: "哥林多后书 9:7 说，各人要随本心所酌定的，不要作难，不要勉强，因为捐得乐意的人是神所喜爱的。", en: "2 Corinthians 9:7: each should give as he has decided in his heart, not reluctantly or under compulsion, for God loves a cheerful giver." }
 ---
 
 ## 赐各样安慰的神 | The God of all comfort

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "主责备以弗所教会什么？", en: "What did the Lord hold against the church in Ephesus?" }
     options:
-      - { zh: "把起初的爱心离弃了", en: "They had left their first love" }
-      - { zh: "不肯奉献钱财", en: "They refused to give money" }
-      - { zh: "没有建会堂", en: "They had not built a meeting house" }
-    answer: 0
-    explain: { zh: "见启示录 2:4。", en: "See Revelation 2:4." }
+      - { zh: "不肯奉献钱财", en: "They gave no money" }
+      - { zh: "没有建好会堂", en: "They built no hall" }
+      - { zh: "把起初的爱心离弃了", en: "They left their first love" }
+    answer: 2
+    explain: { zh: "主称赞以弗所教会劳碌、忍耐、分辨假使徒，然后说：然而有一件事我要责备你，就是你把起初的爱心离弃了（启 2:2-4），又叫他们回想是从哪里坠落的，并要悔改（2:5）。", en: "The Lord praised Ephesus for labor, endurance and discernment, then said, but I have this against you, that you left your first love (Revelation 2:2-4), calling them to remember, repent and return (2:5)." }
   - q: { zh: "浪子的比喻里，儿子还在远处的时候，父亲做了什么？", en: "In the parable of the lost son, what did the father do while his son was still far off?" }
     options:
-      - { zh: "跑去抱着他的颈项", en: "Ran and fell on his neck" }
-      - { zh: "关上门等他认错", en: "Shut the door until he apologized" }
-      - { zh: "叫仆人把他赶走", en: "Told the servants to send him away" }
+      - { zh: "跑去抱着他的颈项亲嘴", en: "Ran, embraced and kissed him" }
+      - { zh: "关上门，等他先认错", en: "Shut the door and waited" }
+      - { zh: "叫仆人把他赶走", en: "Had servants drive him off" }
     answer: 0
-    explain: { zh: "见路加福音 15:20。", en: "See Luke 15:20." }
+    explain: { zh: "路加福音 15:20 说，相离还远，他父亲看见，就动了慈心，跑去抱着他的颈项，连连与他亲嘴。父亲没有等儿子说完认错的话。", en: "Luke 15:20: while he was still far off, his father saw him, was moved with compassion, ran, fell on his neck and kissed him. The father did not wait for the son's full confession." }
 ---
 
 ## 起初的爱心 | Your first love

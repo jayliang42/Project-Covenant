@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说，教会已经立好的根基是什么？", en: "According to Paul, what foundation has already been laid?" }
     options:
+      - { zh: "哥林多人的智慧", en: "Corinthian wisdom" }
       - { zh: "耶稣基督", en: "Jesus Christ" }
       - { zh: "保罗的教导", en: "Paul's teaching" }
-      - { zh: "哥林多人的智慧", en: "The wisdom of the Corinthians" }
-    answer: 0
-    explain: { zh: "见哥林多前书 3:11。", en: "See 1 Corinthians 3:11." }
+    answer: 1
+    explain: { zh: "哥林多前书 3:11 说，因为那已经立好的根基就是耶稣基督，此外没有人能立别的根基。哥林多人分党说我是属保罗的、我是属亚波罗的，保罗把他们带回基督。", en: "1 Corinthians 3:11: no one can lay any other foundation than the one already laid, which is Jesus Christ. The Corinthians split into factions; Paul brings them back to Christ." }
   - q: { zh: "保罗说，栽种和浇灌的人之外，谁叫它生长？", en: "Besides the one who plants and the one who waters, who gives the growth?" }
     options:
-      - { zh: "神", en: "God" }
       - { zh: "亚波罗", en: "Apollos" }
-      - { zh: "教会的长老", en: "The church elders" }
-    answer: 0
-    explain: { zh: "见哥林多前书 3:6-7。", en: "See 1 Corinthians 3:6-7." }
+      - { zh: "长老", en: "The elders" }
+      - { zh: "神", en: "God" }
+    answer: 2
+    explain: { zh: "哥林多前书 3:6-7 说，我栽种了，亚波罗浇灌了，惟有神叫他生长。可见栽种的算不得什么，浇灌的也算不得什么；只在那叫他生长的神。", en: "1 Corinthians 3:6-7: I planted, Apollos watered, but God gave the growth. So neither the planter nor the waterer is anything, but only God who gives growth." }
 ---
 
 ## 写给哥林多的信 | A letter to Corinth

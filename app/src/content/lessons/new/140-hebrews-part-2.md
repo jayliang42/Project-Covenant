@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "希伯来书说，耶稣用什么血进入圣所？", en: "According to Hebrews, with what blood did Jesus enter the Holy Place?" }
     options:
-      - { zh: "他自己的血", en: "His own blood" }
-      - { zh: "山羊和牛犊的血", en: "The blood of goats and calves" }
-      - { zh: "羔羊的血，每年一次", en: "A lamb's blood, once a year" }
+      - { zh: "他自己的血，只一次", en: "His own blood, once for all" }
+      - { zh: "山羊和牛犊的血", en: "Blood of goats and calves" }
+      - { zh: "羔羊的血，每年一次", en: "A lamb's blood, yearly" }
     answer: 0
-    explain: { zh: "见希伯来书 9:12。", en: "See Hebrews 9:12." }
+    explain: { zh: "希伯来书 9:12 说，基督并且不用山羊和牛犊的血，乃用自己的血，只一次进入圣所，成了永远赎罪的事。", en: "Hebrews 9:12: Christ entered the holy place once for all by his own blood, in place of the blood of goats and calves, securing eternal redemption." }
   - q: { zh: "新约里，神应许把律法写在哪里？", en: "In the new covenant, where does God promise to write his laws?" }
     options:
       - { zh: "他们心上", en: "On their hearts" }
-      - { zh: "新的石版上", en: "On new stone tablets" }
-      - { zh: "圣殿的墙上", en: "On the temple walls" }
+      - { zh: "新的石版上", en: "On new tablets" }
+      - { zh: "圣殿的墙上", en: "On temple walls" }
     answer: 0
-    explain: { zh: "见希伯来书 8:10。", en: "See Hebrews 8:10." }
+    explain: { zh: "希伯来书 8:10 引用耶利米书 31:33：我要将我的律法放在他们里面，写在他们心上；我要作他们的神，他们要作我的子民。", en: "Hebrews 8:10 quotes Jeremiah 31:33: I will put my laws into their minds and write them on their hearts; I will be their God and they will be my people." }
 ---
 
 ## 照着麦基洗德的等次 | After the order of Melchizedek

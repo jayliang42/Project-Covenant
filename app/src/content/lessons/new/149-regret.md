@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说，依着神的意思忧愁会生出什么？", en: "According to Paul, what does godly sorrow produce?" }
     options:
-      - { zh: "没有后悔的懊悔，以致得救", en: "Repentance to salvation, which brings no regret" }
-      - { zh: "一辈子的自责", en: "Lifelong self-blame" }
       - { zh: "对神的惧怕和逃避", en: "Fear and avoidance of God" }
-    answer: 0
-    explain: { zh: "见哥林多后书 7:10。", en: "See 2 Corinthians 7:10." }
+      - { zh: "没有后悔的懊悔，以致得救", en: "Repentance leading to salvation without regret" }
+      - { zh: "一辈子的自责", en: "Lifelong self-blame" }
+    answer: 1
+    explain: { zh: "哥林多后书 7:10 说，依着神的意思忧愁，就生出没有后悔的懊悔来，以致得救；但世俗的忧愁是叫人死。健康的悔改带人向前，世俗的忧愁让人困在原地。", en: "2 Corinthians 7:10: godly sorrow produces repentance that leads to salvation and leaves no regret, but worldly sorrow produces death. Healthy repentance moves us forward; worldly sorrow keeps us stuck." }
   - q: { zh: "彼得三次不认主以后，复活的耶稣怎样对待他？", en: "After Peter denied Jesus three times, how did the risen Jesus treat him?" }
     options:
-      - { zh: "问他“你爱我吗”，又把羊交给他牧养", en: "He asked him, “Do you love me?” and entrusted his sheep to him" }
-      - { zh: "把他赶出门徒的群体", en: "He drove him out of the group of disciples" }
-      - { zh: "再也不和他说话", en: "He never spoke to him again" }
+      - { zh: "问他“你爱我吗”，把羊交给他牧养", en: "Asked if he loved him and gave him the sheep" }
+      - { zh: "把他赶出门徒的群体", en: "Expelled him" }
+      - { zh: "从此不再和他说话", en: "Stopped speaking to him" }
     answer: 0
-    explain: { zh: "见约翰福音 21:15-17。", en: "See John 21:15-17." }
+    explain: { zh: "彼得三次不认主，复活的耶稣三次问他“你爱我吗”，每次都把羊交给他牧养（约 21:15-17）。失败以后仍有新的开始。", en: "Peter denied Jesus three times; the risen Jesus asked three times, “Do you love me?” and each time gave him the sheep to tend (John 21:15-17). Failure can be followed by a new start." }
 ---
 
 ## 每个人都有后悔的事 | Everyone has regrets
