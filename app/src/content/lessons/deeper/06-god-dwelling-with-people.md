@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "《约翰福音》1:14 说“道成了肉身，住在我们中间”。“住”这个字和旧约的什么有关？", en: "John 1:14 says “The Word became flesh, and lived among us.” What in the Old Testament does the word “lived” connect with?" }
     options:
-      - { zh: "会幕，就是神住在以色列中间的帐幕", en: "The tabernacle, the tent where God lived among Israel" }
-      - { zh: "法老的王宫", en: "Pharaoh's palace" }
-      - { zh: "巴别塔", en: "The tower of Babel" }
-    answer: 0
+      - { zh: "圣殿的至圣所", en: "The temple's Most Holy Place" }
+      - { zh: "西奈山上的云柱", en: "The pillar of cloud on Sinai" }
+      - { zh: "会幕，神住在以色列中间的帐幕", en: "The tabernacle, God's tent among Israel" }
+    answer: 2
     explain: { zh: "这里的希腊文动词原意是“支搭帐幕”。约翰是在说，神当年住在会幕里，现在借着耶稣住在人中间。", en: "The Greek verb here literally means “to pitch a tent.” John is saying that as God once dwelt in the tabernacle, he now lives among people in Jesus." }
   - q: { zh: "《启示录》21 章说新耶路撒冷里没有圣殿。为什么？", en: "Revelation 21 says there is no temple in the New Jerusalem. Why?" }
     options:

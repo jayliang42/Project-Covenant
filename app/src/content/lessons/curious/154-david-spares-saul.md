@@ -36,8 +36,8 @@ check:
   - q: { zh: "扫罗听了大卫的话以后怎样说？", en: "What did Saul say after hearing David?" }
     options:
       - { zh: "你比我公义，你以善待我，我却以恶待你", en: "You are more righteous than I; you repaid me good for evil" }
-      - { zh: "我要立你作我的继承人", en: "I will make you my heir" }
-      - { zh: "你若再来，我必杀你", en: "If you come again, I will kill you" }
+      - { zh: "我必立你作王，你要善待我的后裔", en: "I will make you king; be kind to my descendants" }
+      - { zh: "你若再来，我必叫人追杀你到底", en: "If you come again I will hunt you to the end" }
     answer: 0
     explain: { zh: "大卫在洞外向扫罗举起衣襟，说他本可以杀王却没有。扫罗放声大哭，说：“你比我公义；因为你以善待我，我却以恶待你”（撒上 24:16-17）。", en: "David held up the robe corner outside the cave and said he could have killed the king but did not. Saul wept aloud and said, “You are more righteous than I; for you have done good to me, whereas I have done evil to you” (1 Samuel 24:16-17)." }
 ---

@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "学者常拿古代赫人的宗主条约和哪些经文比较？", en: "Scholars often compare ancient Hittite suzerain treaties with which biblical texts?" }
     options:
-      - { zh: "西奈之约和《申命记》", en: "The Sinai covenant and Deuteronomy" }
-      - { zh: "四福音书", en: "The four Gospels" }
-      - { zh: "保罗书信", en: "Paul's letters" }
-    answer: 0
+      - { zh: "创世记的家谱", en: "Genesis' genealogies" }
+      - { zh: "诗篇的君王诗", en: "The royal psalms" }
+      - { zh: "西奈之约和申命记", en: "The Sinai covenant and Deuteronomy" }
+    answer: 2
     explain: { zh: "这些条约常有序言、历史回顾、条款、见证和祝福咒诅等部分。十诫开头先讲神把以色列领出埃及，再讲诫命，和这种格式有相似之处。学者对比较的细节仍有讨论。", en: "These treaties often have a preamble, a historical prologue, stipulations, witnesses, and blessings and curses. The Ten Commandments begin by recalling how God brought Israel out of Egypt before giving commands, which resembles this pattern. Scholars still debate the details of the comparison." }
   - q: { zh: "比较圣经和古代近东文献时，下面哪一种态度比较合适？", en: "Which attitude is most appropriate when comparing the Bible with ancient Near Eastern texts?" }
     options:

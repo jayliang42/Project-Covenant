@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "耶稣说天国像一粒芥菜种。这个比喻主要想说什么？", en: "Jesus said the kingdom of heaven is like a mustard seed. What is the main point?" }
     options:
-      - { zh: "国度的开始很小，最后会长得很大", en: "The kingdom starts small and grows very large" }
-      - { zh: "国度只属于少数人", en: "The kingdom belongs to only a few" }
-      - { zh: "国度和农业有关", en: "The kingdom is about farming" }
+      - { zh: "国度开始很小，后来长得很大", en: "The Kingdom starts small and grows large" }
+      - { zh: "国度只属于少数蒙召的人", en: "The Kingdom belongs to a chosen few" }
+      - { zh: "国度要等到末日才会出现", en: "The Kingdom appears only at the end" }
     answer: 0
     explain: { zh: "耶稣的国度从加利利的一小群门徒开始，看起来不起眼。比喻说它会像芥菜种一样长大，“天上的飞鸟来宿在它的枝上”（太 13:32）。", en: "Jesus' kingdom began with a small band of disciples in Galilee and looked unimpressive. The parable says it will grow like a mustard seed until “the birds of the air come and lodge in its branches” (Matthew 13:32)." }
   - q: { zh: "学者常用“已经，还没有”来描述神的国。这是什么意思？", en: "Scholars often describe God's kingdom as “already and not yet.” What does that mean?" }

@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "《哥林多前书》7:1 说“论到你们信上所提的事”。这说明了什么？", en: "1 Corinthians 7:1 begins, “Now concerning the things about which you wrote to me.” What does this tell us?" }
     options:
-      - { zh: "哥林多教会先写信问了保罗一些问题", en: "The Corinthian church had first written to Paul with questions" }
-      - { zh: "保罗在写一本系统神学", en: "Paul was writing a systematic theology" }
-      - { zh: "这封信是写给全世界的", en: "The letter was written to the whole world" }
+      - { zh: "哥林多教会先写信问了保罗问题", en: "The Corinthians had written Paul with questions" }
+      - { zh: "保罗在回复罗马官员的询问", en: "Paul was answering Roman officials" }
+      - { zh: "保罗在整理自己的讲道稿", en: "Paul was compiling his sermons" }
     answer: 0
     explain: { zh: "书信常常是在回答具体的问题。我们只看到一半的对话，所以要从信里推想收信人原来问了什么、遇到了什么事。", en: "Letters often answer specific questions. We hear only half of the conversation, so we have to work out from the letter what the readers asked and what they were facing." }
   - q: { zh: "保罗的信是怎样在教会里使用的？", en: "How were Paul's letters used in the churches?" }
     options:
-      - { zh: "只给领袖一个人看", en: "Only the leader read them, privately" }
-      - { zh: "在聚会中念给大家听，还会和别的教会交换", en: "They were read aloud to the gathered church and passed on to other churches" }
-      - { zh: "读完就烧掉", en: "They were burned after reading" }
-    answer: 1
+      - { zh: "只交给长老私下阅读", en: "Given only to elders to read privately" }
+      - { zh: "抄写后存放在圣殿里", en: "Copied and stored in the temple" }
+      - { zh: "在聚会中念给大家听，也和别的教会交换", en: "Read aloud in gatherings and shared with other churches" }
+    answer: 2
     explain: { zh: "保罗吩咐歌罗西教会念了信以后交给老底嘉的教会（西 4:16）。书信是写给群体的。", en: "Paul told the Colossian church to pass his letter on to the church in Laodicea after reading it (Colossians 4:16). The letters were written to communities." }
 further:
   - label: { zh: "使徒行传与保罗书信：旅程年代与城市史料对照", en: "Acts and Paul: Journeys, Chronology, and Urban Evidence" }

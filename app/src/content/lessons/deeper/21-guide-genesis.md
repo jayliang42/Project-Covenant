@@ -40,10 +40,10 @@ check:
     explain: { zh: "神拣选一个家族，是为了借着它赐福给万族。保罗后来说，圣经“早已传福音给亚伯拉罕”（加 3:8）。", en: "God chose one family in order to bless all peoples through it. Paul later says that Scripture “preached the Good News beforehand to Abraham” (Galatians 3:8)." }
   - q: { zh: "关于创世记 1 章的“日”，下面哪一项准确？", en: "Which statement about the “days” of Genesis 1 is accurate?" }
     options:
-      - { zh: "所有基督徒都认为是六个 24 小时的日子", en: "All Christians take them as six 24-hour days" }
-      - { zh: "信徒有几种理解：字面的六日、漫长的时代、文学框架等；各方都承认神是创造主", en: "Believers hold several views: six literal days, long ages, a literary framework, and others; all affirm God as Creator" }
-      - { zh: "教会规定只能有一种理解", en: "The church allows only one view" }
-    answer: 1
+      - { zh: "所有基督徒都认为是六个 24 小时", en: "All Christians hold to six 24-hour days" }
+      - { zh: "教会历史上从没有人讨论过", en: "No one in church history discussed it" }
+      - { zh: "信徒有几种理解，都承认神是创造主", en: "Believers hold several views, all affirming God as Creator" }
+    answer: 2
     explain: { zh: "这些看法在福音派和其他传统里都有人持守。分歧在于经文想回答的是“什么时候、怎样”，还是“谁、为什么”。", en: "These views are each held within evangelical and other traditions. The disagreement is over whether the text means to answer “when and how,” or “who and why.”" }
 further:
   - label: { zh: "逐卷概览", en: "The Bible Book by Book" }

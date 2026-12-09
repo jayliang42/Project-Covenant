@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "谁去见彼拉多，求耶稣的身体？", en: "Who went to Pilate and asked for Jesus' body?" }
     options:
+      - { zh: "百夫长", en: "The centurion" }
       - { zh: "亚利马太的约瑟", en: "Joseph of Arimathea" }
-      - { zh: "彼得", en: "Peter" }
-      - { zh: "大祭司该亚法", en: "The high priest Caiaphas" }
-    answer: 0
-    explain: { zh: "见马可福音 15:43；约翰福音 19:38。", en: "See Mark 15:43; John 19:38." }
+      - { zh: "尼哥底母", en: "Nicodemus" }
+    answer: 1
+    explain: { zh: "亚利马太的约瑟是尊贵的议士，也是暗暗作耶稣门徒的人，他放胆进去见彼拉多，求耶稣的身体（可 15:43；约 19:38）。尼哥底母随后带香料来一同安葬，百夫长则是向彼拉多证实耶稣已死的人（可 15:44-45）。", en: "Joseph of Arimathea, a respected council member and secret disciple, boldly went to Pilate and asked for Jesus' body (Mark 15:43; John 19:38). Nicodemus then brought spices to help bury him; the centurion confirmed to Pilate that Jesus was dead (Mark 15:44-45)." }
   - q: { zh: "尼哥底母为安葬耶稣带来了什么？", en: "What did Nicodemus bring for Jesus' burial?" }
     options:
+      - { zh: "乳香和一瓶真哪哒香膏", en: "Frankincense and a jar of nard" }
       - { zh: "没药和沉香约一百斤", en: "About a hundred pounds of myrrh and aloes" }
-      - { zh: "一口新棺材", en: "A new coffin" }
-      - { zh: "三十块钱", en: "Thirty pieces of silver" }
-    answer: 0
-    explain: { zh: "见约翰福音 19:39。", en: "See John 19:39." }
+      - { zh: "细麻布和一口新的石棺", en: "Linen cloth and a new stone coffin" }
+    answer: 1
+    explain: { zh: "尼哥底母就是从前夜里去见耶稣的人，这时“带着没药和沉香约有一百斤前来”（约 19:39），和约瑟一起用细麻布加上香料把耶稣的身体裹好。这样多的香料，是安葬君王的规格。", en: "Nicodemus, who had first come to Jesus by night, brought about a hundred pounds of myrrh and aloes (John 19:39), and with Joseph wrapped Jesus' body in linen with the spices. Such a quantity was fit for a king's burial." }
 ---
 
 ## 夜里来的人 | The man who came by night

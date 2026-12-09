@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "摩西问可拉，他们还想要求什么职任？", en: "Moses asked Korah what further office they were seeking. What was it?" }
     options:
+      - { zh: "审判官的职任", en: "The office of judge" }
+      - { zh: "百夫长的职任", en: "Command of a hundred" }
       - { zh: "祭司的职任", en: "The priesthood" }
-      - { zh: "更多的吗哪", en: "More manna" }
-      - { zh: "回埃及的路", en: "The way back to Egypt" }
-    answer: 0
-    explain: { zh: "见民数记 16:10。", en: "See Numbers 16:10." }
+    answer: 2
+    explain: { zh: "可拉是利未人，已经蒙选在会幕里事奉。摩西对他说：“你们还要求祭司的职任吗？”（民 16:9-10）。他们不满足神给的位分，攻击摩西和亚伦自高。", en: "Korah was a Levite, already chosen to serve at the tabernacle. Moses asked whether they were seeking the priesthood too (Numbers 16:9-10). Discontent with the place God gave them, they accused Moses and Aaron of exalting themselves." }
   - q: { zh: "可拉一党灭亡以后，经文特别提到谁没有死？", en: "After Korah's company perished, whom does the text say did not die?" }
     options:
-      - { zh: "可拉的众子", en: "The sons of Korah" }
+      - { zh: "可拉的众子", en: "Korah's sons" }
       - { zh: "大坍和亚比兰", en: "Dathan and Abiram" }
       - { zh: "二百五十个首领", en: "The two hundred fifty leaders" }
     answer: 0
-    explain: { zh: "见民数记 26:11。", en: "See Numbers 26:11." }
+    explain: { zh: "民数记 26:11 特别说：“然而可拉的众子没有死亡。”后来诗篇里有十一篇标题写着“可拉后裔的诗”（如诗 42、84 篇）。叛逆者的后代成了圣殿的歌者。", en: "Numbers 26:11 notes, “Notwithstanding, the sons of Korah didn’t die.” Later eleven psalms are titled “of the sons of Korah” (such as Psalms 42 and 84). A rebel's descendants became temple singers." }
 ---
 
 ## 你们擅自专权！ | You take too much on yourselves!

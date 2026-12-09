@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "主后 325 年的尼西亚会议主要回应的是什么主张？", en: "What view was the Council of Nicaea in AD 325 mainly responding to?" }
     options:
-      - { zh: "亚流的主张：子是被造的，“曾有一个时候没有子”", en: "Arius's view that the Son was created and that “there was when he was not”" }
-      - { zh: "罗马皇帝要求基督徒拜他", en: "The emperor's demand that Christians worship him" }
-      - { zh: "旧约应该被废掉", en: "That the Old Testament should be thrown out" }
+      - { zh: "亚流主张子是被造的", en: "Arius' claim that the Son was created" }
+      - { zh: "马吉安主张废掉旧约", en: "Marcion's call to reject the Old Testament" }
+      - { zh: "聂斯脱利主张基督有两个位格", en: "Nestorius' teaching of two persons in Christ" }
     answer: 0
     explain: { zh: "会议承认子与父“同质”（希腊文 homoousios），也就是子和父同样是神。要废掉旧约的是 2 世纪的马吉安，教会更早就拒绝了他的主张。", en: "The council confessed that the Son is “of one substance” (Greek homoousios) with the Father, meaning the Son is God just as the Father is. Throwing out the Old Testament was the view of Marcion in the 2nd century, which the church had already rejected." }
   - q: { zh: "主后 451 年的迦克墩会议怎样描述基督？", en: "How did the Council of Chalcedon in AD 451 describe Christ?" }
     options:
-      - { zh: "一个位格，有神性和人性两个本性，不相混、不改变、不分开、不分离", en: "One person in two natures, divine and human, without confusion, change, division, or separation" }
-      - { zh: "神性取代了人性，所以他只是看起来像人", en: "His divine nature replaced the human one, so he only seemed human" }
-      - { zh: "神和人是两个不同的位格，只是合作", en: "Two separate persons, divine and human, working together" }
-    answer: 0
+      - { zh: "神和人是两个位格，彼此合作", en: "God and man as two persons cooperating" }
+      - { zh: "一个位格，神人二性，不相混也不分离", en: "One person in two natures, unmixed and undivided" }
+      - { zh: "神性取代了人性，只像人", en: "The divine replaced the human; he only seemed human" }
+    answer: 1
     explain: { zh: "迦克墩的说法划出了边界：不能说耶稣只是看起来像人，也不能把他分成两个位格。它没有解释这件事“怎样”成立，只是守住圣经说的两面。", en: "Chalcedon drew two boundaries: Jesus was truly human, with a real human nature, and he cannot be split into two persons. It did not explain how this works. It held together both things the Bible says." }
 further:
   - label: { zh: "使徒信经逐句读", en: "The Apostles’ Creed, Phrase by Phrase" }

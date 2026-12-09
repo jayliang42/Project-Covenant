@@ -33,17 +33,13 @@ reflect:
   - zh: 耶稣在最后的晚餐拿起杯说“这杯是用我血所立的新约”。门徒听到这话，会想到旧约里的哪些内容？
     en: When Jesus lifted the cup at the Last Supper and spoke of "the new covenant in my blood," what in the Old Testament would his disciples have thought of?
 check:
-  - q:
-      zh: 先知耶利米预言“新约”与西奈之约最大的不同之一是什么？
-      en: In Jeremiah 31, what is one key feature of the promised New Covenant compared with Sinai?
+  - q: { zh: "先知耶利米预言“新约”与西奈之约最大的不同之一是什么？", en: "In Jeremiah 31, what is one key feature of the promised New Covenant compared with Sinai?" }
     options:
-      - { zh: "神不再关心公义与圣洁", en: "God stops caring about justice and holiness" }
-      - { zh: "神要赦免人的罪孽，并将律法写在人心上，使人从里面认识他", en: "God forgives iniquity and writes his law on the heart from within" }
-      - { zh: "只对少数精英有效", en: "It applies only to a small elite" }
-    answer: 1
-    explain:
-      zh: 西奈的律法本身是圣洁良善的，但刻在石版上的律法改变不了人刚硬的心。新约借着基督的血和圣灵的内住，带来赦罪和内心的更新。
-      en: The Sinai law is holy and good, but a law written on stone tablets could not change hard hearts. The New Covenant brings forgiveness and inward renewal through Christ's blood and the indwelling Spirit.
+      - { zh: "神把律法刻在新的石版上", en: "God carves the law on new tablets" }
+      - { zh: "神只与以色列的君王立约", en: "God covenants only with Israel's kings" }
+      - { zh: "神赦免罪孽，把律法写在人心上", en: "God forgives sin and writes the law on hearts" }
+    answer: 2
+    explain: { zh: "西奈的律法本身是圣洁良善的，但刻在石版上的律法改变不了人刚硬的心。新约借着基督的血和圣灵的内住，带来赦罪和内心的更新。", en: "The Sinai law is holy and good, but a law written on stone tablets could not change hard hearts. The New Covenant brings forgiveness and inward renewal through Christ's blood and the indwelling Spirit." }
 further:
   - label: { zh: "圣经中的圣约（双语专题）", en: "Covenants of the Bible (Bilingual)" }
     path: Bible_Timeline/Bible_Covenants_Bilingual.md

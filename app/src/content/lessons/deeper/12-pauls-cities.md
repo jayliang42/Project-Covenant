@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "在德尔斐发现的迦流（Gallio）铭文，对研究保罗有什么帮助？", en: "How does the Gallio inscription found at Delphi help in studying Paul?" }
     options:
-      - { zh: "它是保罗亲笔写的信", en: "It is a letter in Paul's own hand" }
-      - { zh: "它帮助学者推定迦流任亚该亚方伯的年代，约在主后 51–52 年，从而推算保罗在哥林多的时间", en: "It helps scholars date Gallio's term as proconsul of Achaia to about AD 51–52, and so to date Paul's stay in Corinth" }
-      - { zh: "它证明了保罗的所有旅程", en: "It proves all of Paul's journeys" }
-    answer: 1
+      - { zh: "证明保罗曾在德尔斐讲道", en: "It proves Paul preached at Delphi" }
+      - { zh: "记载了哥林多教会的名单", en: "It lists members of the Corinthian church" }
+      - { zh: "帮助推定保罗在哥林多的年代", en: "It helps date Paul's time in Corinth" }
+    answer: 2
     explain: { zh: "《使徒行传》18:12 说保罗在迦流作方伯时被告到公堂。这块铭文是推算保罗年代的重要依据之一。", en: "Acts 18:12 says Paul was brought before the judgment seat when Gallio was proconsul. The inscription is one of the main anchors for dating Paul's life." }
   - q: { zh: "第一世纪的基督徒通常在哪里聚会？", en: "Where did first-century Christians usually meet?" }
     options:

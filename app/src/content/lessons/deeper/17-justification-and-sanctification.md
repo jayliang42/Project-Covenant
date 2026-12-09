@@ -40,10 +40,10 @@ check:
     explain: { zh: "称义是法庭的用语。“我们既因信称义，就……得与神相和”（罗 5:1）。成圣才更像慢慢学会一门手艺，是一生的过程。", en: "Justification is a law-court term. “Being therefore justified by faith, we have peace with God” (Romans 5:1). Sanctification is more like slowly learning a craft, a lifelong process." }
   - q: { zh: "《哥林多后书》3:18 怎样描述成圣？", en: "How does 2 Corinthians 3:18 describe sanctification?" }
     options:
-      - { zh: "一次完成，以后不会再改变", en: "Done once, with no further change" }
-      - { zh: "看见主的荣光，就渐渐变成主的形状，“荣上加荣”", en: "Seeing the Lord's glory, we are gradually transformed into his image, “from glory to glory”" }
-      - { zh: "完全靠人自己的毅力", en: "Entirely a matter of willpower" }
-    answer: 1
+      - { zh: "一次完成，以后不会再改变", en: "Done once, never changing after" }
+      - { zh: "完全靠人自己的毅力", en: "Achieved by human willpower alone" }
+      - { zh: "渐渐变成主的形状，荣上加荣", en: "Being transformed into his image, from glory to glory" }
+    answer: 2
     explain: { zh: "“荣上加荣”说明这是一个过程。经文也说这是“从主的灵变成的”，成圣是圣灵的工作，信徒也要配合。", en: "“From glory to glory” shows it is a process. The verse also says it comes “from the Lord, the Spirit.” Sanctification is the Spirit's work, and believers take part in it." }
 further:
   - label: { zh: "在基督自由中生活（双语讲道研读笔记）", en: "Christian Living in Christ's Freedom (Bilingual Study)" }

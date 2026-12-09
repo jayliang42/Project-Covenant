@@ -28,28 +28,20 @@ reflect:
   - zh: 保罗说“及至时候满足，神就差遣他的儿子”（加 4:4）。希腊语言的普及、罗马的道路交通与犹太会堂的分布，怎样在历史中为福音传开预备了条件？
     en: Paul wrote that God sent his Son "when the fullness of the time came" (Galatians 4:4). How did common Greek, Roman roads, and synagogue networks across the Mediterranean help the gospel spread?
 check:
-  - q:
-      zh: 从旧约《玛拉基书》到新约《马太福音》的大约四百年（两约之间），犹太地先后受过哪些帝国或政权的统治？
-      en: During the roughly four centuries between the end of the Old Testament and the birth of Jesus, which sequence of powers ruled Judea?
+  - q: { zh: "从旧约《玛拉基书》到新约《马太福音》的大约四百年（两约之间），犹太地先后受过哪些帝国或政权的统治？", en: "During the roughly four centuries between the end of the Old Testament and the birth of Jesus, which sequence of powers ruled Judea?" }
     options:
-      - { zh: "亚述 → 巴比伦", en: "Assyria → Babylon" }
-      - { zh: "波斯帝国 → 亚历山大与希腊化王朝（托勒密/塞琉古）→ 马加比/哈斯摩尼犹太自治王朝 → 罗马帝国（及分封王希律）", en: "Persia → Alexander & Hellenistic dynasties (Ptolemies/Seleucids) → Maccabean/Hasmonean rule → Rome (with client king Herod)" }
-      - { zh: "一直独立，没有任何外来政权", en: "Uninterrupted independence with no foreign empires" }
-    answer: 1
-    explain:
-      zh: 因为这几次政权更替，新约时代通行希腊文，犹太地既有犹太公会，又有罗马巡抚，百姓也迫切盼望弥赛亚来拯救。
-      en: Because of these changes of rule, first-century Judea used Greek alongside Aramaic, had both a Jewish Sanhedrin and a Roman prefect, and longed for the Messiah to deliver it.
-  - q:
-      zh: 福音书里经常出现的“法利赛人”和“撒都该人”有什么主要差别？
-      en: What was a key difference between the Pharisees and the Sadducees in the Gospels and Acts?
+      - { zh: "亚述、巴比伦、波斯、罗马", en: "Assyria, Babylon, Persia, Rome" }
+      - { zh: "埃及、亚述、希腊、罗马", en: "Egypt, Assyria, Greece, Rome" }
+      - { zh: "波斯、希腊化王朝、哈斯摩尼、罗马", en: "Persia, the Hellenistic kingdoms, the Hasmoneans, Rome" }
+    answer: 2
+    explain: { zh: "因为这几次政权更替，新约时代通行希腊文，犹太地既有犹太公会，又有罗马巡抚，百姓也迫切盼望弥赛亚来拯救。", en: "Because of these changes of rule, first-century Judea used Greek alongside Aramaic, had both a Jewish Sanhedrin and a Roman prefect, and longed for the Messiah to deliver it." }
+  - q: { zh: "福音书里经常出现的“法利赛人”和“撒都该人”有什么主要差别？", en: "What was a key difference between the Pharisees and the Sadducees in the Gospels and Acts?" }
     options:
-      - { zh: "两者完全一样，只是名字不同", en: "They were identical groups under two names" }
-      - { zh: "法利赛人重视摩西律法和口传传统，相信死人复活和天使，在民间会堂影响大；撒都该人主要是掌管圣殿的大祭司贵族，不接受口传传统，也不信复活（徒 23:8）", en: "Pharisees valued the Torah and oral tradition, believed in resurrection and angels, and had strong influence among the people; Sadducees were mainly priestly aristocrats in charge of the Temple who rejected the oral tradition and denied the resurrection (Acts 23:8)" }
-      - { zh: "他们都是罗马派来的外邦军官", en: "Both were Gentile Roman military officers" }
-    answer: 1
-    explain:
-      zh: 《使徒行传》23:8 概括了两派在复活、天使和灵这几点上的分歧。知道这些分歧，就更容易读懂福音书里关于复活的辩论。
-      en: Acts 23:8 sums up where the two groups disagreed about resurrection, angels, and spirits. Knowing this makes the Gospel debates about resurrection easier to follow.
+      - { zh: "撒都该人重视口传传统，法利赛人不重视", en: "Sadducees valued oral tradition; Pharisees did not" }
+      - { zh: "法利赛人掌管圣殿，撒都该人在会堂教导", en: "Pharisees ran the temple; Sadducees taught in synagogues" }
+      - { zh: "法利赛人信复活和天使，撒都该人不信", en: "Pharisees believed in resurrection and angels; Sadducees did not" }
+    answer: 2
+    explain: { zh: "《使徒行传》23:8 概括了两派在复活、天使和灵这几点上的分歧。知道这些分歧，就更容易读懂福音书里关于复活的辩论。", en: "Acts 23:8 sums up where the two groups disagreed about resurrection, angels, and spirits. Knowing this makes the Gospel debates about resurrection easier to follow." }
 further:
   - label: { zh: "两约之间至四福音：第二圣殿与罗马背景", en: "Second Temple & Roman Background Guide" }
     path: Bible_Timeline/两约之间至四福音_第二圣殿与罗马背景.md

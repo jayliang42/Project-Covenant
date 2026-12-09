@@ -40,9 +40,9 @@ check:
     explain: { zh: "“约翰写信给亚细亚的七个教会”（启 1:4）。这些城市在今天土耳其的西部。读这卷书要先问它对当时的读者有什么意思。", en: "“John, to the seven assemblies that are in Asia” (Revelation 1:4). These cities are in what is now western Turkey. The first question to ask is what the book meant to its original readers." }
   - q: { zh: "关于《启示录》的解读，下面哪一种说法比较准确？", en: "Which statement about interpreting Revelation is more accurate?" }
     options:
-      - { zh: "只有一种读法，其他读法都是异端", en: "There is only one way to read it, and all others are heresy" }
-      - { zh: "正统基督徒之间有几种不同的解读方式，但都相信基督最后得胜", en: "Orthodox Christians hold several different approaches, but all believe Christ wins in the end" }
-      - { zh: "这卷书太难，不需要读", en: "The book is too hard and need not be read" }
+      - { zh: "这卷书只讲第一世纪的事", en: "The book speaks only of the first century" }
+      - { zh: "有几种解读，都相信基督最后得胜", en: "There are several approaches; all believe Christ wins" }
+      - { zh: "早期教会只有一种读法", en: "The early church had only one reading" }
     answer: 1
     explain: { zh: "过去派、历史派、未来派、理想派都在教会历史中出现过。它们对细节的看法不同，对神的主权和基督的再来看法一致。", en: "Preterist, historicist, futurist, and idealist approaches have all appeared in church history. They differ on details but agree on God's sovereignty and Christ's return." }
 further:

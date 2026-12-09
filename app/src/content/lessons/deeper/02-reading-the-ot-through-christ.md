@@ -23,17 +23,13 @@ reflect:
   - zh: 选一个旧约职分（先知、祭司或君王）。在以色列历史中，担任这个职分的人有哪些不足？耶稣怎样成全了这个职分？
     en: Pick one Old Testament office (prophet, priest, or king). Where did human holders of that office fall short, and how does Jesus fulfill it?
 check:
-  - q:
-      zh: 正当的“基督中心解经”和随意的“牵强附会”，区别在哪里？
-      en: What separates sound Christ-centered reading from arbitrary allegory?
+  - q: { zh: "正当的“基督中心解经”和随意的“牵强附会”，区别在哪里？", en: "What separates sound Christ-centered reading from arbitrary allegory?" }
     options:
-      - { zh: "只要看见红色的绳子就说代表耶稣的血，不管上下文", en: "Treating every red object as Christ's blood regardless of context" }
-      - { zh: "先尊重旧约经文在原本历史语境中的意思，再顺着救赎历史与圣约主题看它如何指向并成全于基督", en: "Respecting what the Old Testament passage meant in its own historical setting first, then tracing how its covenant themes and patterns lead to Christ" }
-      - { zh: "完全忽略新约对旧约的引用", en: "Ignoring how the New Testament quotes the Old" }
-    answer: 1
-    explain:
-      zh: 预表（Typology）的根据是真实的历史和圣约的结构。它不能绕开经文原来的意思。
-      en: Biblical typology rests on real history and on the structure of the covenants. It cannot bypass what the passage originally meant.
+      - { zh: "先尊重经文原意，再顺着救赎历史看基督", en: "Honor the original meaning first, then trace salvation history to Christ" }
+      - { zh: "只要找到和耶稣相似的细节就可以", en: "Any detail resembling Jesus is enough" }
+      - { zh: "只看新约有没有引用这段经文", en: "Only check whether the New Testament quotes it" }
+    answer: 0
+    explain: { zh: "预表（Typology）的根据是真实的历史和圣约的结构。它不能绕开经文原来的意思。", en: "Biblical typology rests on real history and on the structure of the covenants. It cannot bypass what the passage originally meant." }
 further:
   - label: { zh: "借着基督读圣经（双语讲道研读笔记）", en: "Reading Scripture Through Christ" }
     path: Bilingual_Notes/2026-02-04_Wednesday_Reading_Scripture_Through_Christ.md

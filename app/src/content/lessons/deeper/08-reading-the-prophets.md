@@ -40,10 +40,10 @@ check:
     explain: { zh: "先知的话大部分是对当时的百姓说的：指出他们违背了约，警告审判，也应许恢复。讲将来的部分，也和这个约有关。", en: "Most of what the prophets said was addressed to their own generation: exposing how the people had broken the covenant, warning of judgment, and promising restoration. Even what they said about the future was tied to this covenant." }
   - q: { zh: "《马太福音》2:15 引用何西阿书 11:1“我从埃及召出我的儿子来”。何西阿原来说的是谁？", en: "Matthew 2:15 quotes Hosea 11:1, “Out of Egypt I called my son.” Whom was Hosea originally speaking about?" }
     options:
+      - { zh: "年幼的弥赛亚", en: "The infant Messiah" }
+      - { zh: "先知何西阿自己", en: "Hosea himself" }
       - { zh: "以色列民族", en: "The nation of Israel" }
-      - { zh: "摩西", en: "Moses" }
-      - { zh: "约瑟", en: "Joseph" }
-    answer: 0
+    answer: 2
     explain: { zh: "何西阿说的是出埃及的以色列（何 11:1）。马太看出耶稣重演了以色列的历史，所以用“应验”这个词。新约的“应验”不一定是一句话预言一件事。", en: "Hosea was speaking of Israel coming out of Egypt (Hosea 11:1). Matthew saw Jesus re-living Israel's story and used the word “fulfilled.” In the New Testament, fulfilment is not always one prediction matched with one event." }
 further:
   - label: { zh: "分裂王国至归回：帝国史料与逐事件对照", en: "Divided Kingdom to Return: Imperial Sources and Event Comparison" }

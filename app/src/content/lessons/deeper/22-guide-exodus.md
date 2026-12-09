@@ -41,9 +41,9 @@ check:
   - q: { zh: "关于出埃及的年代，下面哪一项准确？", en: "Which statement about the date of the exodus is accurate?" }
     options:
       - { zh: "学者一致定在主前 1446 年", en: "Scholars agree on 1446 BC" }
-      - { zh: "有“早期说”（约主前 15 世纪）和“晚期说”（约主前 13 世纪），也有学者认为无法定出具体年代", en: "There is an early date (about the 15th century BC) and a late date (about the 13th century BC), and some scholars hold that no specific date can be fixed" }
-      - { zh: "圣经里没有任何线索", en: "The Bible gives no clues at all" }
-    answer: 1
+      - { zh: "学者一致定在主前 1250 年", en: "Scholars agree on 1250 BC" }
+      - { zh: "有早期说和晚期说，也有人认为无法确定", en: "Early and late dates are proposed; some think it cannot be fixed" }
+    answer: 2
     explain: { zh: "早期说根据列王纪上 6:1 推算；晚期说根据出埃及记 1:11 的兰塞城和考古资料。主前 1208 年前后的麦伦普塔石碑已经提到迦南有“以色列”。", en: "The early date is reckoned from 1 Kings 6:1. The late date draws on the city of Rameses in Exodus 1:11 and on archaeology. The Merneptah Stele of about 1208 BC already mentions “Israel” in Canaan." }
 further:
   - label: { zh: "十诫", en: "The Ten Commandments" }

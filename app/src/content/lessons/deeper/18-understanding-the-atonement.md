@@ -40,10 +40,10 @@ check:
     explain: { zh: "经文根据如“既将一切执政的、掌权的掳来……就仗着十字架夸胜”（西 2:15），以及基督“借着死败坏那掌死权的”（来 2:14）。", en: "Its scriptural basis includes Colossians 2:15, where Christ disarmed the powers and triumphed over them, and Hebrews 2:14, where through death he would “bring to nothing him who had the power of death.”" }
   - q: { zh: "下面哪一种说法比较合适？", en: "Which statement is most fitting?" }
     options:
-      - { zh: "只有一种理解是对的，其他都要丢掉", en: "Only one view is right, and the rest should be discarded" }
-      - { zh: "这几种理解各自抓住了新约的一部分画面，可以互相补充；不同传统对哪一种最重要有不同看法", en: "Each view grasps part of the New Testament's pictures, and they can complement one another; traditions differ on which is most central" }
-      - { zh: "十字架的意义无法讲，所以不用讨论", en: "The meaning of the cross cannot be put into words, so there is no point discussing it" }
-    answer: 1
+      - { zh: "各种理解各抓住一部分画面，可以互补", en: "Each view captures part of the picture and they complement" }
+      - { zh: "只有一种理解是对的", en: "Only one view is correct" }
+      - { zh: "这些理解都是后来教会发明的", en: "All of these were invented later by the church" }
+    answer: 0
     explain: { zh: "例如许多新教神学家认为“替代”是中心，同时也承认基督得胜和榜样的意义。东正教传统更强调基督战胜死亡。", en: "For example, many Protestant theologians see substitution as central while also affirming Christ's victory and his example. Orthodox tradition puts more stress on Christ's victory over death." }
 further:
   - label: { zh: "基督是我们的大祭司（双语讲道研读笔记）", en: "Christ Our Great High Priest (Bilingual Study)" }

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "亚干把拿来的东西藏在哪里？", en: "Where did Achan hide what he took?" }
     options:
-      - { zh: "帐棚内的地里", en: "In the ground inside his tent" }
-      - { zh: "耶利哥城墙里", en: "In the walls of Jericho" }
-      - { zh: "约旦河边", en: "By the Jordan River" }
-    answer: 0
-    explain: { zh: "见约书亚记 7:21。", en: "See Joshua 7:21." }
+      - { zh: "约旦河边立的石头下", en: "Under the stones set up by the Jordan" }
+      - { zh: "他帐棚内的地里", en: "In the ground inside his tent" }
+      - { zh: "耶利哥倒塌的城墙下", en: "Under Jericho's fallen wall" }
+    answer: 1
+    explain: { zh: "亚干承认他看见一件美好的示拿衣服、二百舍客勒银子和一条金子，就贪爱拿去了，“现今藏在我帐棚内的地里，银子在衣服底下”（书 7:21）。贪心从“看见”开始，到“藏起来”结束。", en: "Achan confessed he saw a beautiful robe from Shinar, two hundred shekels of silver and a wedge of gold, coveted and took them, and hid them in the ground inside his tent, with the silver under (Joshua 7:21). Greed moved from seeing to coveting to hiding." }
   - q: { zh: "何西阿说，神要把亚割谷变成什么？", en: "According to Hosea, what would God make of the valley of Achor?" }
     options:
+      - { zh: "平安的谷", en: "A valley of peace" }
       - { zh: "指望的门", en: "A door of hope" }
-      - { zh: "一座新城", en: "A new city" }
-      - { zh: "一个战场", en: "A battlefield" }
-    answer: 0
-    explain: { zh: "见何西阿书 2:15。", en: "See Hosea 2:15." }
+      - { zh: "流奶与蜜之地", en: "A land of milk and honey" }
+    answer: 1
+    explain: { zh: "亚干在亚割谷被处死，“亚割”的意思是连累、苦恼。何西阿书 2:15 说神要“使亚割谷作为指望的门”。曾经因罪受审判的地方，神应许要使它成为盼望的开始。", en: "Achan was executed in the Valley of Achor, meaning “trouble.” Hosea 2:15 says God will make the Valley of Achor a door of hope. The place of judgment for sin becomes, by God's promise, a beginning of hope." }
 ---
 
 ## 当灭的物 | The devoted things

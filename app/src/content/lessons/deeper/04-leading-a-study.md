@@ -23,28 +23,20 @@ reflect:
   - zh: 当有人在查经时提出一个尖锐的问题或跑题的观点时，怎样既温柔尊重对方，又把大家的注意力带回经文本身？
     en: When someone raises a sharp question or drifts off topic in a group, how can you respond warmly and still bring the group back to the passage?
 check:
-  - q:
-      zh: 带小组归纳式查经时，如果一上来就问“这段经文对你个人有什么感动”，最容易出现什么问题？
-      en: In a small-group Bible study, what typically goes wrong if the very first question is "What does this verse feel like to you personally?"
+  - q: { zh: "带小组归纳式查经时，如果一上来就问“这段经文对你个人有什么感动”，最容易出现什么问题？", en: "In a small-group Bible study, what typically goes wrong if the first question is \"What does this verse feel like to you personally?\"" }
     options:
-      - { zh: "大家还没看清经文到底写了什么、上下文是什么意思，就各自发挥主观联想，甚至把经文读反了", en: "People skip what the passage actually says in context and trade subjective impressions that may misread the text" }
-      - { zh: "查经会变得太准确", en: "The study becomes too accurate" }
-      - { zh: "没有任何问题", en: "Nothing goes wrong" }
-    answer: 0
-    explain:
-      zh: 先带大家“观察”经文的细节，再“解释”作者的原意，最后才谈“应用”。这样安静的人也有话可说，大家的应用也有经文作根据。
-      en: Start by observing the details of the text together, then interpret what the author meant, and only then turn to application. This way quieter people have something to say, and the application rests on what the passage says.
-  - q:
-      zh: 经文里有些细节，历史资料有限，或者不同的正统神学传统理解不同。遇到这种细节，带领者怎样做最好？
-      en: When a passage touches a historical question with limited evidence or a point where orthodox Christian traditions differ, what should a study leader do?
-    options:
-      - { zh: "不懂装懂，强行编一个绝对答案", en: "Bluff and invent a dogmatic answer" }
-      - { zh: "分清“经文明说的主要信息”和“有不同解释的次要细节”，不把个人猜想当成教义，课后可以继续查考", en: "Distinguish the passage's main message from secondary details, say plainly what the evidence does and does not show, and offer to look into it further afterward" }
-      - { zh: "禁止任何人提问", en: "Forbid anyone from asking questions" }
+      - { zh: "讨论会很快变得太学术", en: "Discussion turns too academic" }
+      - { zh: "还没看清经文写了什么，就各自发挥", en: "People respond before seeing what the text says" }
+      - { zh: "安静的人会因此更愿意分享", en: "Quiet members share more" }
     answer: 1
-    explain:
-      zh: 《提摩太后书》2:15 要求“按着正意分解真理的道”，2:24 要求“温温和和地待众人”。带领者坦白说出自己不知道的地方，大家会更信任他。
-      en: 2 Timothy 2:15 calls for properly handling the word of truth, and 2:24 calls for gentleness toward all. When leaders admit what they do not know, the group trusts them more.
+    explain: { zh: "先带大家“观察”经文的细节，再“解释”作者的原意，最后才谈“应用”。这样安静的人也有话可说，大家的应用也有经文作根据。", en: "Start by observing the details of the text together, then interpret what the author meant, and only then turn to application. This way quieter people have something to say, and the application rests on what the passage says." }
+  - q: { zh: "经文里有些细节，历史资料有限，或者不同的正统神学传统理解不同。遇到这种细节，带领者怎样做最好？", en: "When a passage touches a historical question with limited evidence or a point where orthodox Christian traditions differ, what should a study leader do?" }
+    options:
+      - { zh: "分清主要信息和次要细节，不把猜想当教义", en: "Separate main message from disputed details; don't make guesses doctrine" }
+      - { zh: "选一个最常见的说法，当作标准答案", en: "Pick the most common view as the answer" }
+      - { zh: "跳过这段经文，不作讨论", en: "Skip the passage without discussion" }
+    answer: 0
+    explain: { zh: "《提摩太后书》2:15 要求“按着正意分解真理的道”，2:24 要求“温温和和地待众人”。带领者坦白说出自己不知道的地方，大家会更信任他。", en: "2 Timothy 2:15 calls for properly handling the word of truth, and 2:24 calls for gentleness toward all. When leaders admit what they do not know, the group trusts them more." }
 further:
   - label: { zh: "读经工具箱：归纳法与常见误区", en: "Bible Reading Toolkit: Inductive Method" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md

@@ -40,9 +40,9 @@ check:
     explain: { zh: "赎罪券号称可以减免炼狱中的刑罚，当时为了筹款修建罗马的圣彼得大教堂而大力推销。路德质疑这种做法，后来争论扩大到人怎样在神面前称义。", en: "Indulgences claimed to reduce punishment in purgatory, and they were being heavily promoted to raise money for St Peter's Basilica in Rome. Luther challenged the practice, and the debate grew into a dispute about how a person is justified before God." }
   - q: { zh: "罗马书 3:28 说人称义“是因着信”，雅各书 2:24 说“是因着行为，不是单因着信”。新教传统通常怎样理解这两处？", en: "Romans 3:28 says a person is justified “by faith,” and James 2:24 says “by works, and not only by faith.” How do Protestant traditions usually read these together?" }
     options:
-      - { zh: "认为两卷书互相矛盾，只能选一边", en: "They contradict each other, so you must pick one" }
-      - { zh: "保罗讲人怎样被神接纳，雅各讲真信心会结出行为；没有行为的“信”是死的", en: "Paul speaks of how a person is accepted by God; James speaks of real faith producing works, so “faith” without works is dead" }
-      - { zh: "认为雅各书不属于圣经", en: "James does not belong in the Bible" }
+      - { zh: "雅各书写给犹太人，不适用于外邦人", en: "James was for Jews only, not Gentiles" }
+      - { zh: "保罗讲人怎样被接纳，雅各讲真信心结出行为", en: "Paul speaks of acceptance; James of faith that bears fruit" }
+      - { zh: "两卷书互相矛盾，只能选一边", en: "The books contradict; one must choose" }
     answer: 1
     explain: { zh: "雅各说“信心没有行为也是死的”（雅 2:26），他反对的是只停在嘴上的信。路德本人曾对《雅各书》评价很低，但大多数新教传统都把它当作正典，并用上面的方式理解两处经文。", en: "James says “faith apart from works is dead” (James 2:26). He is opposing a faith that stays in words. Luther himself once rated James poorly, but most Protestant traditions accept it as Scripture and read the two passages in the way above." }
 further:

@@ -40,10 +40,10 @@ check:
     explain: { zh: "1610 年，亚米念的追随者提出五条抗辩。多特会议否定了这些主张，写成《多特信经》。后人常把它的要点概括成五点，这就是“加尔文主义五要点”的来源。", en: "In 1610 the followers of Arminius issued a five-point Remonstrance. The Synod of Dort rejected it and produced the Canons of Dort. Later writers often summed up its main points in five headings, which is the origin of the “five points of Calvinism.”" }
   - q: { zh: "下面哪一项是加尔文派和亚米念派都承认的？", en: "Which of these do both Calvinists and Arminians affirm?" }
     options:
-      - { zh: "人得救完全是靠神的恩典，人不能靠自己的力量回到神面前", en: "Salvation is wholly by God's grace, and people cannot return to God by their own strength" }
-      - { zh: "人的选择毫无意义", en: "Human choices are meaningless" }
-      - { zh: "神不知道将来会发生什么", en: "God does not know what the future holds" }
-    answer: 0
+      - { zh: "人可以随时失去救恩", en: "People can lose salvation at any time" }
+      - { zh: "神预先拣选一部分人灭亡", en: "God chose some in advance for destruction" }
+      - { zh: "人得救全靠神的恩典", en: "Salvation is entirely by God's grace" }
+    answer: 2
     explain: { zh: "双方的分歧主要在于神的恩典怎样作用在人身上，以及人能不能抗拒这份恩典。双方都否定人可以靠自己得救。", en: "The two sides differ mainly on how God's grace works in a person and whether it can be resisted. Both deny that people can save themselves." }
 further:
   - label: { zh: "基督教传统", en: "Christian Traditions" }

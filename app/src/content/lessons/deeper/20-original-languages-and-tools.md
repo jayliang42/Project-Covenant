@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "希伯来文圣经原来的抄本是怎样书写的？", en: "How were the original Hebrew manuscripts written?" }
     options:
-      - { zh: "从右往左写，原来只写辅音，元音符号是后来马所拉学者加上的", en: "Right to left, with consonants only; the vowel marks were added later by the Masoretes" }
-      - { zh: "从左往右写，和英文一样", en: "Left to right, like English" }
-      - { zh: "用汉字书写", en: "In Chinese characters" }
-    answer: 0
+      - { zh: "从右往左写，元音和辅音一起写", en: "Right to left, with vowels and consonants together" }
+      - { zh: "从左往右写，后来加上元音", en: "Left to right, with vowels added later" }
+      - { zh: "从右往左写，原来只写辅音", en: "Written right to left, originally consonants only" }
+    answer: 2
     explain: { zh: "希伯来文有 22 个辅音字母。为了保存读法，马所拉学者大约在主后 7–10 世纪给经文加上了元音和诵读符号。", en: "Hebrew has 22 consonant letters. To preserve the traditional reading, the Masoretes added vowel and reading marks to the text roughly between the 7th and 10th centuries AD." }
   - q: { zh: "有人说希腊文的“能力”（dunamis）就是“炸药”（dynamite）的意思。这种说法有什么问题？", en: "Someone says the Greek word for power, dunamis, means “dynamite.” What is wrong with that?" }
     options:
-      - { zh: "炸药是 19 世纪才发明的，用后来的英文词去解释新约的词，是把意思倒过来套", en: "Dynamite was invented in the 19th century; reading a later English word back into a New Testament word gets the direction backwards" }
-      - { zh: "没有问题，这样讲更生动", en: "Nothing; it makes the point more vivid" }
-      - { zh: "因为希腊文没有“能力”这个词", en: "Because Greek has no word for power" }
-    answer: 0
+      - { zh: "dunamis 只用来指神迹", en: "Dunamis refers only to miracles" }
+      - { zh: "炸药是后来才有的，不能倒过来解释", en: "Dynamite came much later, so it cannot explain the Greek" }
+      - { zh: "这个词在希腊文里意思是“爆炸”", en: "The Greek word means “explosion”" }
+    answer: 1
     explain: { zh: "这叫“时代错置”。一个词的意思要看它在当时、在上下文里怎样用，不能看它后来变成了哪个词。", en: "This is called anachronism. A word's meaning depends on how it was used at the time and in context, not on what later words came from it." }
 further:
   - label: { zh: "圣经译本", en: "Bible Translations" }
