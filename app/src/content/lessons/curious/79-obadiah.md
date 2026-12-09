@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以东人是谁的后代？", en: "From whom were the Edomites descended?" }
     options:
+      - { zh: "以实玛利", en: "Ishmael" }
       - { zh: "以扫", en: "Esau" }
-      - { zh: "约瑟", en: "Joseph" }
-      - { zh: "摩西", en: "Moses" }
-    answer: 0
-    explain: { zh: "见创世记 36:1 和俄巴底亚书 1:10。", en: "See Genesis 36:1 and Obadiah 1:10." }
+      - { zh: "罗得", en: "Lot" }
+    answer: 1
+    explain: { zh: "以扫又叫以东（创 36:1），所以以东人是雅各的哥哥以扫的后代。俄巴底亚书说以东对“兄弟雅各”行强暴（俄 1:10）。罗得的后代是摩押人和亚扪人，以实玛利的后代住在阿拉伯一带。", en: "Esau is also called Edom (Genesis 36:1), so the Edomites descend from Jacob's brother Esau. Obadiah condemns Edom's violence against its “brother Jacob” (Obadiah 1:10). Lot's descendants were Moab and Ammon; Ishmael's lived in Arabia." }
   - q: { zh: "俄巴底亚书说以东的根本问题是什么？", en: "According to Obadiah, what was Edom's root problem?" }
     options:
-      - { zh: "因狂傲自欺", en: "The pride of their heart deceived them" }
-      - { zh: "太穷", en: "Poverty" }
-      - { zh: "人口太少", en: "Too few people" }
-    answer: 0
-    explain: { zh: "见俄巴底亚书 1:3-4。", en: "See Obadiah 1:3-4." }
+      - { zh: "因不肯纳贡给亚述", en: "Refusing to pay tribute to Assyria" }
+      - { zh: "因狂傲自欺", en: "Deceived by its own pride" }
+      - { zh: "因拜偶像离弃神", en: "Abandoning God for idols" }
+    answer: 1
+    explain: { zh: "俄巴底亚说以东住在山穴高处，心里说“谁能将我拉下地去呢？”，他们是“因狂傲自欺”（俄 1:3-4）。以东以为险要的地势能保护自己，看着犹大遭难还幸灾乐祸。", en: "Obadiah says Edom, dwelling high in the rocks, said in its heart, “Who will bring me down to the ground?”; its proud heart had deceived it (Obadiah 1:3-4). Edom trusted its mountain strongholds and gloated over Judah's disaster." }
 ---
 
 ## 兄弟之国 | Brother nations

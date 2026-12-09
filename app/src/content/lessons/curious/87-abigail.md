@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "大卫为什么要去找拿八报仇？", en: "Why did David set out for revenge on Nabal?" }
     options:
-      - { zh: "拿八拒绝给食物，还羞辱大卫的仆人", en: "Nabal refused food and insulted David's servants" }
-      - { zh: "拿八偷了大卫的羊", en: "Nabal stole David's sheep" }
-      - { zh: "拿八要杀大卫", en: "Nabal tried to kill David" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 25:10-13。", en: "See 1 Samuel 25:10-13." }
+      - { zh: "拿八的牧人抢走了大卫的羊", en: "Nabal's shepherds stole David's sheep" }
+      - { zh: "拿八拒绝给食物，还羞辱大卫的仆人", en: "Nabal refused food and insulted David's men" }
+      - { zh: "拿八向扫罗告发了大卫的行踪", en: "Nabal reported David's location to Saul" }
+    answer: 1
+    explain: { zh: "大卫的人曾在旷野保护拿八的牧人（撒上 25:15-16），剪羊毛时大卫派人去要些食物，拿八却说“大卫是谁？”还羞辱他们（25:10-11）。大卫就带四百人去报仇。", en: "David's men had protected Nabal's shepherds in the wilderness (1 Samuel 25:15-16). At shearing time David asked for food, but Nabal said, “Who is David?” and insulted them (25:10-11). David set out with four hundred men for revenge." }
   - q: { zh: "大卫为什么称赞亚比该？", en: "Why did David praise Abigail?" }
     options:
-      - { zh: "她拦阻他亲手报仇、流人的血", en: "She kept him from avenging himself and shedding blood" }
-      - { zh: "她送给他很多金子", en: "She gave him much gold" }
-      - { zh: "她帮他打败了扫罗", en: "She helped him defeat Saul" }
+      - { zh: "她拦阻他亲手报仇流血", en: "She kept him from avenging himself with bloodshed" }
+      - { zh: "她答应劝丈夫向大卫道歉", en: "She promised her husband would apologize" }
+      - { zh: "她送来的食物救了他的军队", en: "Her food saved his starving army" }
     answer: 0
-    explain: { zh: "见撒母耳记上 25:32-33。", en: "See 1 Samuel 25:32-33." }
+    explain: { zh: "大卫对亚比该说：“你和你的见识也当称赞；因为你今日拦阻我亲手报仇、流人的血”（撒上 25:32-33）。她带来的食物固然有用，大卫感谢的却是她使他免于犯罪。", en: "David said to Abigail, “blessed is your discretion, and blessed are you, who have kept me today from blood guiltiness, and from avenging myself with my own hand” (1 Samuel 25:33). Her food helped, but David thanked her above all for keeping him from sin." }
 ---
 
 ## 拿八和亚比该 | Nabal and Abigail

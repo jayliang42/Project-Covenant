@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗在以弗所的什么地方天天辩论，一共两年？", en: "Where in Ephesus did Paul reason daily for two years?" }
     options:
+      - { zh: "犹太人的会堂", en: "The Jewish synagogue" }
+      - { zh: "以弗所的剧场", en: "The theater in Ephesus" }
       - { zh: "推喇奴的学房", en: "The school of Tyrannus" }
-      - { zh: "亚底米神庙", en: "The Temple of Artemis" }
-      - { zh: "罗马兵营", en: "A Roman barracks" }
-    answer: 0
-    explain: { zh: "见使徒行传 19:9-10。", en: "See Acts 19:9-10." }
+    answer: 2
+    explain: { zh: "保罗先在会堂讲了三个月，有人刚硬不信，他就带门徒离开，“在推喇奴的学房天天辩论。这样有两年之久”（徒 19:8-10）。剧场是后来银匠骚乱时众人聚集的地方（徒 19:29）。", en: "Paul spoke in the synagogue for three months; when some hardened their hearts, he withdrew with the disciples and reasoned daily in the school of Tyrannus for two years (Acts 19:8-10). The theater is where the crowd gathered in the later silversmiths' riot (Acts 19:29)." }
   - q: { zh: "银匠底米丢为什么要聚集众人？", en: "Why did the silversmith Demetrius gather a crowd?" }
     options:
-      - { zh: "他担心生意受损，亚底米的庙被人轻忽", en: "He feared for his trade and for the honour of Artemis's temple" }
-      - { zh: "他想请保罗讲道", en: "He wanted Paul to preach" }
-      - { zh: "他要捐钱给教会", en: "He wanted to give money to the church" }
+      - { zh: "怕生意受损，亚底米的庙被人轻忽", en: "He feared lost business and dishonor to Artemis' temple" }
+      - { zh: "保罗在会堂里批评了他", en: "Paul had criticized him in the synagogue" }
+      - { zh: "城里的官长不肯收他的银器", en: "City officials refused his silver goods" }
     answer: 0
-    explain: { zh: "见使徒行传 19:24-27。", en: "See Acts 19:24-27." }
+    explain: { zh: "底米丢制造亚底米神的银龛，他对同行说，保罗劝人说“人手所做的不是神”，他们的生意有危险，大女神亚底米的庙也要被人轻忽（徒 19:24-27）。福音改变了人的信仰，也影响了偶像经济。", en: "Demetrius made silver shrines of Artemis and told fellow craftsmen that Paul was persuading people that gods made with hands are no gods, so their trade was endangered and the great goddess' temple would be despised (Acts 19:24-27). The gospel changed belief and also affected the idol trade." }
 sources:
   - label: { zh: "以弗所的亚底米神庙（维基百科）", en: "Temple of Artemis (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Temple_of_Artemis"

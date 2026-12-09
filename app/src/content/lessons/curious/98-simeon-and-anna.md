@@ -29,17 +29,17 @@ check:
   - q: { zh: "圣灵启示西面什么？", en: "What had the Holy Spirit revealed to Simeon?" }
     options:
       - { zh: "他未死以前必看见主所立的基督", en: "He would not die before seeing the Lord's Christ" }
-      - { zh: "他会成为大祭司", en: "He would become high priest" }
-      - { zh: "圣殿会被拆毁", en: "The temple would be destroyed" }
+      - { zh: "他要亲手为弥赛亚行割礼", en: "He would circumcise the Messiah himself" }
+      - { zh: "他要活着看见圣殿重建", en: "He would live to see the temple rebuilt" }
     answer: 0
-    explain: { zh: "见路加福音 2:25-26。", en: "See Luke 2:25-26." }
+    explain: { zh: "西面又公义又虔诚，素常盼望以色列的安慰者来到。圣灵启示他，他未死以前必看见主所立的基督（路 2:25-26）。他抱着婴孩耶稣说：“如今可以照你的话，释放仆人安然去世”（2:29）。", en: "Simeon was righteous and devout, waiting for the consolation of Israel. The Holy Spirit revealed that he would not die before seeing the Lord's Christ (Luke 2:25-26). Holding the infant Jesus he said, “now you are releasing your servant, Master, according to your word, in peace” (2:29)." }
   - q: { zh: "西面说这孩子是什么？", en: "What did Simeon say this child would be?" }
     options:
-      - { zh: "照亮外邦人的光，又是以色列的荣耀", en: "A light to the nations and the glory of Israel" }
-      - { zh: "只是以色列的王", en: "Only Israel's king" }
-      - { zh: "一位普通的老师", en: "An ordinary teacher" }
-    answer: 0
-    explain: { zh: "见路加福音 2:32。", en: "See Luke 2:32." }
+      - { zh: "将要复兴以色列国的君王", en: "A king who would restore Israel's kingdom" }
+      - { zh: "将要洁净圣殿的大祭司", en: "A high priest who would cleanse the temple" }
+      - { zh: "照亮外邦人的光，以色列的荣耀", en: "A light for the Gentiles and the glory of Israel" }
+    answer: 2
+    explain: { zh: "西面说这孩子是“照亮外邦人的光，又是你民以色列的荣耀”（路 2:32），又对马利亚说他要叫以色列中许多人跌倒、许多人兴起，她的心也要被刀刺透（2:34-35）。", en: "Simeon called the child “a light for revelation to the nations, and the glory of your people Israel” (Luke 2:32), and told Mary he would cause the fall and rising of many in Israel, and a sword would pierce her own soul (2:34-35)." }
 ---
 
 ## 盼望安慰者的西面 | Simeon, waiting for consolation

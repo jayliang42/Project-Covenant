@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "彼得在异象中听见的声音说什么？", en: "What did the voice in Peter's vision say?" }
     options:
-      - { zh: "神所洁净的，你不可当作俗物", en: "What God has cleansed, you must not call unclean" }
-      - { zh: "不要吃任何东西", en: "Do not eat anything" }
-      - { zh: "立刻回耶路撒冷", en: "Return to Jerusalem at once" }
+      - { zh: "神所洁净的，你不可当作俗物", en: "What God has cleansed, do not call unclean" }
+      - { zh: "你要守住摩西的饮食条例", en: "Keep the food laws of Moses" }
+      - { zh: "你要立刻回耶路撒冷", en: "Return at once to Jerusalem" }
     answer: 0
-    explain: { zh: "见使徒行传 10:13-15。", en: "See Acts 10:13-15." }
+    explain: { zh: "彼得看见天上缒下一块布，里面有各样不洁的动物，有声音叫他宰了吃。他说从来没有吃过俗物，那声音说：“神所洁净的，你不可当作俗物。”（徒 10:13-15）。后来他明白这是指外邦人（10:28）。", en: "Peter saw a sheet let down from heaven full of unclean animals, and a voice told him to kill and eat. He said he had never eaten anything unclean, and the voice said, “What God has cleansed, you must not call unclean” (Acts 10:13-15). He later understood it concerned Gentiles (10:28)." }
   - q: { zh: "彼得还在讲道的时候发生了什么？", en: "What happened while Peter was still speaking?" }
     options:
-      - { zh: "圣灵降在一切听道的人身上", en: "The Holy Spirit fell on all who heard the word" }
-      - { zh: "众人都离开了", en: "Everyone left" }
-      - { zh: "兵丁把彼得抓走了", en: "Soldiers arrested Peter" }
-    answer: 0
-    explain: { zh: "见使徒行传 10:44-45。", en: "See Acts 10:44-45." }
+      - { zh: "有人进来要求彼得离开", en: "Someone came in and told Peter to leave" }
+      - { zh: "圣灵降在一切听道的人身上", en: "The Holy Spirit fell on all who heard" }
+      - { zh: "哥尼流全家都跪下拜彼得", en: "Cornelius' household knelt before Peter" }
+    answer: 1
+    explain: { zh: "彼得还在说话，“圣灵降在一切听道的人身上”，跟彼得同来的犹太信徒都很惊奇，因为圣灵的恩赐也浇在外邦人身上（徒 10:44-45）。哥尼流起初确曾俯伏拜彼得，彼得拉他起来（10:25-26），那是在讲道之前。", en: "While Peter was still speaking, the Holy Spirit fell on all who heard, and the Jewish believers with him were amazed that the gift was poured out on Gentiles too (Acts 10:44-45). Cornelius had fallen at Peter's feet earlier, before the sermon, and Peter raised him up (10:25-26)." }
 ---
 
 ## 两个异象 | Two visions

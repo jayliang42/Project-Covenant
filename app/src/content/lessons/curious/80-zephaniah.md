@@ -29,17 +29,17 @@ check:
   - q: { zh: "西番雅在哪位王在位的时候说预言？", en: "Under which king did Zephaniah prophesy?" }
     options:
       - { zh: "约西亚", en: "Josiah" }
-      - { zh: "所罗门", en: "Solomon" }
-      - { zh: "扫罗", en: "Saul" }
+      - { zh: "希西家", en: "Hezekiah" }
+      - { zh: "玛拿西", en: "Manasseh" }
     answer: 0
-    explain: { zh: "见西番雅书 1:1。", en: "See Zephaniah 1:1." }
+    explain: { zh: "西番雅书 1:1 说他在“犹大王亚们的儿子约西亚在位的时候”说预言。他的信息和约西亚的宗教改革大约同时，呼召百姓离开偶像、寻求耶和华。", en: "Zephaniah 1:1 dates his prophecy to the days of Josiah son of Amon, king of Judah. His message came around the time of Josiah's reforms, calling the people from idols to seek Yahweh." }
   - q: { zh: "西番雅书 3:17 说神因他的百姓怎样？", en: "According to Zephaniah 3:17, how does God respond to his people?" }
     options:
-      - { zh: "欢欣喜乐，并且欢呼", en: "He rejoices and sings over them" }
-      - { zh: "不理他们", en: "He ignores them" }
-      - { zh: "一直生气", en: "He stays angry" }
-    answer: 0
-    explain: { zh: "见西番雅书 3:17。", en: "See Zephaniah 3:17." }
+      - { zh: "暂时转脸不看他们", en: "Hides his face from them for a while" }
+      - { zh: "要用火炼净他们", en: "Will refine them with fire" }
+      - { zh: "欢欣喜乐，并且欢呼", en: "Rejoices over them with joy and singing" }
+    answer: 2
+    explain: { zh: "西番雅书前面多讲审判，结尾却说：耶和华在你中间，是施行拯救、大有能力的，必因你欢欣喜乐，默然爱你，且因你喜乐而欢呼（番 3:17）。神喜悦他的百姓。", en: "Zephaniah speaks much of judgment, yet ends by saying Yahweh is in your midst, a mighty one who saves; he will rejoice over you with joy, quiet you in his love, and rejoice over you with singing (Zephaniah 3:17). God delights in his people." }
 ---
 
 ## 约西亚时代的先知 | A prophet in Josiah's day

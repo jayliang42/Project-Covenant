@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣讲寡妇和官的比喻，是要人怎样？", en: "Why did Jesus tell the parable of the widow and the judge?" }
     options:
-      - { zh: "常常祷告，不可灰心", en: "So that people would always pray and not give up" }
-      - { zh: "不要去找官", en: "So that people would avoid judges" }
-      - { zh: "只在困难的时候祷告", en: "So that people would pray only in trouble" }
-    answer: 0
-    explain: { zh: "见路加福音 18:1。", en: "See Luke 18:1." }
+      - { zh: "向神求公道要找见证人", en: "Bring witnesses when seeking justice" }
+      - { zh: "常常祷告，不可灰心", en: "Always pray and not give up" }
+      - { zh: "祷告要用正确的话语", en: "Pray with the right words" }
+    answer: 1
+    explain: { zh: "路加在故事前面就说明：“耶稣设一个比喻，是要人常常祷告，不可灰心”（路 18:1）。连不义的官都会因寡妇常来而给她伸冤，何况爱人的神。", en: "Luke states the point up front: Jesus told this parable “that they must always pray, and not give up” (Luke 18:1). If even an unjust judge gave the persistent widow justice, how much more will the loving God." }
   - q: { zh: "耶稣说，法利赛人和税吏谁回家去算为义了？", en: "According to Jesus, which man went home justified?" }
     options:
-      - { zh: "税吏", en: "The tax collector" }
       - { zh: "法利赛人", en: "The Pharisee" }
-      - { zh: "两个都是", en: "Both" }
-    answer: 0
-    explain: { zh: "见路加福音 18:13-14。", en: "See Luke 18:13-14." }
+      - { zh: "两个都没有", en: "Neither of them" }
+      - { zh: "税吏", en: "The tax collector" }
+    answer: 2
+    explain: { zh: "法利赛人列举自己的善行，税吏却远远站着捶胸说：“神啊，开恩可怜我这个罪人！”耶稣说：“这人回家去比那人倒算为义了”（路 18:13-14）。自高的必降为卑，自卑的必升为高。", en: "The Pharisee listed his good deeds, while the tax collector stood far off, beat his chest and said, “God, be merciful to me, a sinner!” Jesus said this man went home justified rather than the other (Luke 18:13-14). Everyone who exalts himself will be humbled." }
 ---
 
 ## 半夜借饼的朋友 | The friend at midnight

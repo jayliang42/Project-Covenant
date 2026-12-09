@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "无知的财主打算怎样处理丰盛的出产？", en: "What did the rich fool plan to do with his abundant crops?" }
     options:
-      - { zh: "拆了仓房，盖更大的，好收藏起来", en: "Tear down his barns and build bigger ones to store it all" }
-      - { zh: "分给穷人", en: "Give it to the poor" }
-      - { zh: "献给圣殿", en: "Offer it at the temple" }
-    answer: 0
-    explain: { zh: "见路加福音 12:16-19。", en: "See Luke 12:16-19." }
+      - { zh: "借给邻舍，收取利息", en: "Lend it to neighbors at interest" }
+      - { zh: "拆了仓房，盖更大的收藏起来", en: "Tear down his barns and build bigger ones" }
+      - { zh: "把多余的卖掉换成金银", en: "Sell the surplus for gold and silver" }
+    answer: 1
+    explain: { zh: "财主说：“我要把这仓房拆了，另盖更大的，在那里好收藏我一切的粮食和财物”，然后对自己的灵魂说可以安安逸逸地吃喝快乐。神却说：“今夜必要你的灵魂”（路 12:18-20）。", en: "The rich man said he would pull down his barns and build bigger ones to store all his grain and goods, then tell his soul to eat, drink and be merry. God said, “tonight your soul is required of you” (Luke 12:18-20)." }
   - q: { zh: "在财主和拉撒路的比喻里，亚伯拉罕说，如果人不听摩西和先知的话会怎样？", en: "In the parable of the rich man and Lazarus, what did Abraham say about those who do not listen to Moses and the prophets?" }
     options:
-      - { zh: "就是有一个从死里复活的，他们也不听劝", en: "Even if one rises from the dead, they will not be persuaded" }
-      - { zh: "他们会因为看见神迹而相信", en: "They will believe when they see a miracle" }
-      - { zh: "他们以后还有机会", en: "They will have another chance later" }
-    answer: 0
-    explain: { zh: "见路加福音 16:31。", en: "See Luke 16:31." }
+      - { zh: "看见神迹以后，他们就会悔改", en: "After seeing a miracle they would repent" }
+      - { zh: "死后他们还有悔改的机会", en: "They would get another chance after death" }
+      - { zh: "有人从死里复活，他们也不听", en: "Even if someone rose from the dead, they would not listen" }
+    answer: 2
+    explain: { zh: "财主求亚伯拉罕打发拉撒路去警告他的弟兄。亚伯拉罕说他们有摩西和先知的话，“若不听从摩西和先知的话，就是有一个从死里复活的，他们也是不听劝”（路 16:31）。", en: "The rich man asked Abraham to send Lazarus to warn his brothers. Abraham said they had Moses and the prophets: “If they don’t listen to Moses and the prophets, neither will they be persuaded if one rises from the dead” (Luke 16:31)." }
 ---
 
 ## 分家产的请求 | A request about an inheritance

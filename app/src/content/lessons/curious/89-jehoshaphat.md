@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "约沙法听说大军来攻，第一件事做了什么？", en: "When Jehoshaphat heard that a great army was coming, what did he do first?" }
     options:
-      - { zh: "定意寻求耶和华，宣告禁食", en: "He set himself to seek the Lord and proclaimed a fast" }
-      - { zh: "向外邦求救兵", en: "He sought help from foreign allies" }
-      - { zh: "逃离耶路撒冷", en: "He fled Jerusalem" }
+      - { zh: "定意寻求耶和华，宣告禁食", en: "Set himself to seek Yahweh and proclaimed a fast" }
+      - { zh: "派使者到亚兰求救兵", en: "Sent envoys to Aram for help" }
+      - { zh: "加固耶路撒冷的城墙", en: "Strengthened Jerusalem's walls" }
     answer: 0
-    explain: { zh: "见历代志下 20:3。", en: "See 2 Chronicles 20:3." }
+    explain: { zh: "摩押、亚扪的大军来攻，约沙法害怕，“定意寻求耶和华，在犹大全地宣告禁食”（代下 20:3）。他在祷告中说：“我们也不知道怎样行，我们的眼目单仰望你”（代下 20:12）。", en: "When the armies of Moab and Ammon came, Jehoshaphat was afraid and set himself to seek Yahweh, proclaiming a fast throughout Judah (2 Chronicles 20:3). He prayed, “we don’t know what to do, but our eyes are on you” (2 Chronicles 20:12)." }
   - q: { zh: "犹大人在哪里称颂耶和华，那地方因此得名？", en: "Where did the people bless the Lord, giving the place its name?" }
     options:
       - { zh: "比拉迦谷", en: "Beracah Valley" }

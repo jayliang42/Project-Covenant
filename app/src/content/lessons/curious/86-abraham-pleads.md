@@ -29,17 +29,17 @@ check:
   - q: { zh: "亚伯拉罕最后求到城里有几个义人，神就不毁灭那城？", en: "In the end, how many righteous people did Abraham ask about, for whose sake God would not destroy the city?" }
     options:
       - { zh: "十个", en: "Ten" }
-      - { zh: "五十个", en: "Fifty" }
-      - { zh: "一个", en: "One" }
+      - { zh: "二十个", en: "Twenty" }
+      - { zh: "三十个", en: "Thirty" }
     answer: 0
-    explain: { zh: "见创世记 18:32。", en: "See Genesis 18:32." }
+    explain: { zh: "亚伯拉罕从五十个义人求起，五次往下减，四十五、四十、三十、二十，最后求到十个，神每次都答应（创 18:24-32）。", en: "Abraham began at fifty righteous people and came down five times, to forty-five, forty, thirty, twenty and finally ten; God agreed each time (Genesis 18:24-32)." }
   - q: { zh: "神毁灭平原诸城的时候，为什么打发罗得出来？", en: "When God destroyed the cities of the plain, why did he send Lot out?" }
     options:
+      - { zh: "罗得的义行救了全家", en: "Lot's righteous deeds saved his family" }
+      - { zh: "罗得的妻子替全家求情", en: "Lot's wife pleaded for the family" }
       - { zh: "神记念亚伯拉罕", en: "God remembered Abraham" }
-      - { zh: "罗得自己跑得快", en: "Lot ran fast on his own" }
-      - { zh: "城里的人帮助他", en: "The people of the city helped him" }
-    answer: 0
-    explain: { zh: "见创世记 19:29。", en: "See Genesis 19:29." }
+    answer: 2
+    explain: { zh: "经文总结说：神毁灭平原诸城的时候，“他记念亚伯拉罕”，就打发罗得从倾覆之中出来（创 19:29）。罗得得救，和亚伯拉罕的代求有关。", en: "The text sums up: when God destroyed the cities of the plain, he remembered Abraham and sent Lot out of the overthrow (Genesis 19:29). Lot's rescue is tied to Abraham's intercession." }
 ---
 
 ## 帐棚门口的客人 | Visitors at the tent door

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "那五个愚拙的童女缺少什么？", en: "What did the five foolish virgins lack?" }
     options:
+      - { zh: "点灯的火种", en: "Fire to light their lamps" }
+      - { zh: "参加婚宴的礼服", en: "Wedding garments" }
       - { zh: "灯里的油", en: "Oil for their lamps" }
-      - { zh: "灯", en: "Lamps" }
-      - { zh: "新郎的邀请", en: "An invitation from the bridegroom" }
-    answer: 0
-    explain: { zh: "见马太福音 25:3-4。", en: "See Matthew 25:3-4." }
+    answer: 2
+    explain: { zh: "五个愚拙的童女拿着灯，却没有预备油；聪明的“拿着灯，又预备油在器皿里”（太 25:3-4）。新郎来迟，她们的灯要灭了，去买油时门就关了。婚宴礼服是另一个比喻（太 22:11-12）。", en: "The five foolish virgins took their lamps but no oil; the wise took oil in their vessels with their lamps (Matthew 25:3-4). The bridegroom was delayed, their lamps were going out, and while they went to buy oil the door was shut. The wedding garment belongs to another parable (Matthew 22:11-12)." }
   - q: { zh: "在绵羊和山羊的比喻里，王说人怎样对待“我这弟兄中一个最小的”，就是怎样对待谁？", en: "In the parable of the sheep and goats, the King says that how people treat “one of the least of these my brothers” is how they treat whom?" }
     options:
+      - { zh: "城里的长老", en: "The elders of the city" }
       - { zh: "王自己", en: "The King himself" }
-      - { zh: "他们的邻居", en: "Their neighbours" }
-      - { zh: "天使", en: "The angels" }
-    answer: 0
-    explain: { zh: "见马太福音 25:40、45。", en: "See Matthew 25:40, 45." }
+      - { zh: "他们自己的家人", en: "Their own families" }
+    answer: 1
+    explain: { zh: "王说：“这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了”（太 25:40）；不做的，也就是不做在他身上（25:45）。耶稣把自己和饥饿、作客旅、生病、坐监的人连在一起。", en: "The King says that whatever they did for one of the least of these his brothers, they did for him (Matthew 25:40), and whatever they did not do, they did not do for him (25:45). Jesus identifies himself with the hungry, the stranger, the sick and the prisoner." }
 sources:
   - label: { zh: "绵羊和山羊的比喻（维基百科）", en: "The Sheep and the Goats (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/The_Sheep_and_the_Goats"

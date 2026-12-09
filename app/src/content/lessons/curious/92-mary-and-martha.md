@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣对马大说，什么是不可少的？", en: "What did Jesus tell Martha was needed?" }
     options:
-      - { zh: "只有一件，马利亚已经选择了那上好的福分", en: "One thing; Mary had chosen the good part" }
-      - { zh: "把饭预备得更丰盛", en: "A more lavish meal" }
-      - { zh: "请更多的人来帮忙", en: "More people to help" }
-    answer: 0
-    explain: { zh: "见路加福音 10:41-42。", en: "See Luke 10:41-42." }
+      - { zh: "要姊妹同心一起服事", en: "For sisters to serve together" }
+      - { zh: "只有一件，马利亚已经选择了", en: "Only one thing, which Mary has chosen" }
+      - { zh: "先把客人招待周全", en: "First to serve the guests well" }
+    answer: 1
+    explain: { zh: "马大为许多事思虑烦扰，要耶稣叫马利亚来帮忙。耶稣说：“不可少的只有一件；马利亚已经选择那上好的福分”（路 10:41-42），就是坐在他脚前听道。", en: "Martha, anxious about many things, asked Jesus to send Mary to help. Jesus said, “one thing is needed. Mary has chosen the good part” (Luke 10:41-42): sitting at his feet to hear him." }
   - q: { zh: "拉撒路死后，马大对耶稣说了什么？", en: "After Lazarus died, what did Martha say to Jesus?" }
     options:
-      - { zh: "我信你是基督，是神的儿子", en: "I believe that you are the Christ, God's Son" }
-      - { zh: "你不该来这里", en: "You should not have come" }
-      - { zh: "一切都太迟了，不必再说", en: "It is too late; there is nothing more to say" }
-    answer: 0
-    explain: { zh: "见约翰福音 11:27。", en: "See John 11:27." }
+      - { zh: "末日复活的时候我才信", en: "I will believe at the resurrection on the last day" }
+      - { zh: "我信你是基督，是神的儿子", en: "I believe you are the Christ, the Son of God" }
+      - { zh: "主啊，你若早来，我会更信你", en: "Lord, had you come earlier I would believe more" }
+    answer: 1
+    explain: { zh: "耶稣说“复活在我，生命也在我”，问马大信不信。马大说：“主啊，是的，我信你是基督，是神的儿子，就是那要临到世界的”（约 11:27）。在哀伤中她仍说出了信心。", en: "Jesus said, “I am the resurrection and the life,” and asked if she believed. Martha said, “Yes, Lord. I have come to believe that you are the Christ, God’s Son, he who comes into the world” (John 11:27). In grief she still confessed faith." }
 ---
 
 ## 在马大家里 | At Martha's house

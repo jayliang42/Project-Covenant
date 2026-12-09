@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "十二个探子回来以后，迦勒说了什么？", en: "What did Caleb say when the twelve spies returned?" }
     options:
-      - { zh: "我们立刻上去得那地吧！我们足能得胜", en: "Let's go up at once and possess it; we are well able to overcome it" }
-      - { zh: "我们不能上去攻击那民", en: "We aren't able to go up against the people" }
-      - { zh: "我们回埃及去吧", en: "Let's go back to Egypt" }
-    answer: 0
-    explain: { zh: "见民数记 13:30。", en: "See Numbers 13:30." }
+      - { zh: "我们要先派人再探一次", en: "Let us send spies once more" }
+      - { zh: "我们等摩西求问神再说", en: "Let us wait until Moses inquires of God" }
+      - { zh: "我们立刻上去得那地吧", en: "Let us go up at once and possess it" }
+    answer: 2
+    explain: { zh: "十个探子说那地的人高大，迦勒却安抚百姓，说：“我们立刻上去得那地吧！我们足能得胜”（民 13:30）。他相信神的应许，看重神过于看重巨人。", en: "Ten spies spoke of giants, but Caleb quieted the people: “Let’s go up at once, and possess it; for we are well able to overcome it!” (Numbers 13:30). He trusted God's promise more than he feared the giants." }
   - q: { zh: "迦勒八十五岁的时候向约书亚求什么？", en: "What did Caleb ask Joshua for at eighty-five?" }
     options:
       - { zh: "神从前应许他的那山地", en: "The hill country God had promised him" }
-      - { zh: "一个安静的地方养老", en: "A quiet place to retire" }
-      - { zh: "很多金银", en: "Much silver and gold" }
+      - { zh: "平原上肥美的牧场", en: "Rich pastureland on the plain" }
+      - { zh: "约旦河东的城邑", en: "Towns east of the Jordan" }
     answer: 0
-    explain: { zh: "见约书亚记 14:10-12。", en: "See Joshua 14:10-12." }
+    explain: { zh: "迦勒八十五岁时说自己还像摩西打发他窥探那地的时候一样强壮，请约书亚把神那日应许的山地给他，虽然那里有亚衲族人和坚固的城（书 14:10-12）。他没有求安稳的地方养老。", en: "At eighty-five Caleb said he was as strong as when Moses sent him to spy, and asked Joshua for the hill country God had promised, though giants and fortified cities were there (Joshua 14:10-12). He did not ask for an easy place to retire." }
 ---
 
 ## 十二个探子 | Twelve spies

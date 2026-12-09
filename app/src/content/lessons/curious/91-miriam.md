@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "过了红海以后，米利暗做了什么？", en: "What did Miriam do after the crossing of the Red Sea?" }
     options:
-      - { zh: "拿着鼓带领妇女歌颂耶和华", en: "She took a tambourine and led the women in praising the Lord" }
-      - { zh: "回到埃及", en: "She went back to Egypt" }
-      - { zh: "责备摩西", en: "She rebuked Moses" }
-    answer: 0
-    explain: { zh: "见出埃及记 15:20-21。", en: "See Exodus 15:20-21." }
+      - { zh: "在海边为以色列人献祭", en: "Offered sacrifices on the shore" }
+      - { zh: "回到埃及去接留下的人", en: "Went back to Egypt for those left behind" }
+      - { zh: "拿着鼓带领妇女歌颂耶和华", en: "Led the women in praise with a tambourine" }
+    answer: 2
+    explain: { zh: "“亚伦的姐姐女先知米利暗，手里拿着鼓，众妇女也跟她出去拿鼓跳舞”，她应声唱：“你们要歌颂耶和华”（出 15:20-21）。这是圣经里最早的诗歌之一。", en: "“Miriam the prophetess, the sister of Aaron, took a tambourine in her hand; and all the women went out after her with tambourines and with dances,” and she sang, “Sing to Yahweh” (Exodus 15:20-21). It is among the oldest songs in Scripture." }
   - q: { zh: "米利暗受管教的时候，百姓怎样做？", en: "What did the people do while Miriam was being disciplined?" }
     options:
-      - { zh: "没有行路，等她被领进来", en: "They did not travel until she was brought back in" }
-      - { zh: "丢下她继续前进", en: "They left her behind" }
-      - { zh: "回到埃及", en: "They returned to Egypt" }
-    answer: 0
-    explain: { zh: "见民数记 12:15。", en: "See Numbers 12:15." }
+      - { zh: "由亚伦带领先走", en: "Went on ahead under Aaron" }
+      - { zh: "在营外为她献赎罪祭", en: "Offered a sin offering outside the camp" }
+      - { zh: "没有行路，等她被领进来", en: "Did not move on until she was brought back" }
+    answer: 2
+    explain: { zh: "米利暗因毁谤摩西长了大麻风，被关在营外七天，“百姓没有行路，直等到把米利暗领进来”（民 12:15）。全会众一起等她回来。", en: "Miriam, struck with leprosy for speaking against Moses, was shut outside the camp seven days, and the people did not travel until she was brought in again (Numbers 12:15). The whole community waited for her." }
 ---
 
 ## 河边的姊姊 | The sister by the river

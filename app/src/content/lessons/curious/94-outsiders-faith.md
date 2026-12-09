@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "百夫长为什么请耶稣不必到他家里去？", en: "Why did the centurion tell Jesus he need not come to his house?" }
     options:
-      - { zh: "他觉得自己不配，相信耶稣只要说一句话就够了", en: "He felt unworthy and believed a word from Jesus was enough" }
-      - { zh: "他家离得太远", en: "His house was too far away" }
-      - { zh: "他的仆人已经好了", en: "His servant had already recovered" }
-    answer: 0
-    explain: { zh: "见马太福音 8:8-9。", en: "See Matthew 8:8-9." }
+      - { zh: "他想先请长老们来求情", en: "He wanted the elders to plead for him first" }
+      - { zh: "他觉得不配，相信耶稣说一句话就够了", en: "He felt unworthy and trusted Jesus' word alone" }
+      - { zh: "他怕犹太人进外邦人家会不洁", en: "He feared Jesus would be defiled entering a Gentile home" }
+    answer: 1
+    explain: { zh: "百夫长说：“主啊，你到我舍下，我不敢当；只要你说一句话，我的仆人就必好了”，他说自己也是在权柄之下的人（太 8:8-9）。耶稣说在以色列中没有遇见过这样大的信心（8:10）。", en: "The centurion said, “Lord, I’m not worthy for you to come under my roof. Just say the word, and my servant will be healed,” explaining that he too was under authority (Matthew 8:8-9). Jesus said he had not found such great faith in Israel (8:10)." }
   - q: { zh: "迦南妇人怎样回答耶稣关于“儿女的饼”的话？", en: "How did the Canaanite woman answer Jesus' words about “the children's bread”?" }
     options:
-      - { zh: "狗也吃主人桌子上掉下来的碎渣儿", en: "Even the dogs eat the crumbs that fall from their masters' table" }
-      - { zh: "她生气地离开了", en: "She left in anger" }
-      - { zh: "她说自己也是以色列人", en: "She claimed to be an Israelite" }
+      - { zh: "狗也吃主人桌上掉下的碎渣儿", en: "Even dogs eat the crumbs from their masters' table" }
+      - { zh: "我也是亚伯拉罕的后裔", en: "I too am a child of Abraham" }
+      - { zh: "我愿意先作门徒再求", en: "I will become a disciple first, then ask" }
     answer: 0
-    explain: { zh: "见马太福音 15:27。", en: "See Matthew 15:27." }
+    explain: { zh: "耶稣说不好拿儿女的饼丢给狗吃，妇人说：“主啊，不错；但是狗也吃牠主人桌子上掉下来的碎渣儿。”（太 15:27）。耶稣称赞她的信心大，她的女儿就好了（15:28）。", en: "Jesus said it was not right to throw the children's bread to the dogs; she replied, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table” (Matthew 15:27). Jesus praised her great faith and her daughter was healed (15:28)." }
 ---
 
 ## 罗马百夫长 | A Roman centurion

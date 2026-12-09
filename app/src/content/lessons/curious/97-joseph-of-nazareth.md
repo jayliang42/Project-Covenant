@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约瑟听说马利亚怀孕，起初打算怎样做？", en: "When Joseph learned Mary was pregnant, what did he first intend to do?" }
     options:
-      - { zh: "暗暗地把她休了，不愿意明明地羞辱她", en: "Divorce her quietly, not wanting to shame her publicly" }
-      - { zh: "公开指控她", en: "Accuse her publicly" }
-      - { zh: "立刻离开拿撒勒", en: "Leave Nazareth at once" }
-    answer: 0
-    explain: { zh: "见马太福音 1:19。", en: "See Matthew 1:19." }
+      - { zh: "照常娶她，不问原因", en: "Marry her anyway without asking" }
+      - { zh: "暗暗地把她休了", en: "Divorce her quietly" }
+      - { zh: "在会堂里公开指控她", en: "Accuse her publicly in the synagogue" }
+    answer: 1
+    explain: { zh: "约瑟是个义人，“不愿意明明地羞辱她，想要暗暗地把她休了”（太 1:19）。他正思念这事，天使在梦中叫他不要怕，把马利亚娶过来。", en: "Joseph, a righteous man, did not want to shame her publicly and intended to divorce her quietly (Matthew 1:19). As he considered this, an angel in a dream told him not to fear taking Mary as his wife." }
   - q: { zh: "天使在梦中警告约瑟以后，约瑟怎样做？", en: "After the angel warned Joseph in a dream, what did he do?" }
     options:
-      - { zh: "夜间带着孩子和母亲往埃及去", en: "He took the child and his mother by night to Egypt" }
-      - { zh: "等到天亮再商量", en: "He waited until morning to discuss it" }
-      - { zh: "去见希律王", en: "He went to see King Herod" }
-    answer: 0
-    explain: { zh: "见马太福音 2:13-14。", en: "See Matthew 2:13-14." }
+      - { zh: "回到拿撒勒躲起来", en: "Went back to Nazareth to hide" }
+      - { zh: "夜间带着孩子和母亲往埃及去", en: "Took the child and his mother to Egypt by night" }
+      - { zh: "先去耶路撒冷向祭司求助", en: "Went first to the priests in Jerusalem" }
+    answer: 1
+    explain: { zh: "天使说希律要寻找孩子除灭他，约瑟“就起来，夜间带着小孩子和他母亲往埃及去”（太 2:14），直到希律死了。马太说这应验了“我从埃及召出我的儿子”。", en: "The angel warned that Herod would seek to kill the child, and Joseph rose and took the child and his mother by night into Egypt (Matthew 2:14), staying until Herod died. Matthew says this fulfilled “Out of Egypt I called my son.”" }
 ---
 
 ## 一个义人的难题 | A righteous man's dilemma

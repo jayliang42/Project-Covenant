@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "摩押王巴勒请巴兰来做什么？", en: "What did Balak king of Moab hire Balaam to do?" }
     options:
+      - { zh: "和以色列人立和约", en: "Make peace with the Israelites" }
+      - { zh: "为摩押求问雨水", en: "Ask the gods for rain for Moab" }
       - { zh: "咒诅以色列人", en: "Curse the Israelites" }
-      - { zh: "为以色列人祝福", en: "Bless the Israelites" }
-      - { zh: "带领摩押人打仗", en: "Lead Moab into battle" }
-    answer: 0
-    explain: { zh: "见民数记 22:6。", en: "See Numbers 22:6." }
+    answer: 2
+    explain: { zh: "巴勒怕以色列人多，就派人请巴兰来，说：“求你来为我咒诅这民”，因为他听说巴兰祝福谁，谁就得福，咒诅谁，谁就受咒诅（民 22:6）。", en: "Balak feared Israel's numbers and sent for Balaam, asking him to come and curse this people, for he had heard that whom Balaam blessed was blessed and whom he cursed was cursed (Numbers 22:6)." }
   - q: { zh: "巴兰三次张口，结果怎样？", en: "What happened the three times Balaam opened his mouth?" }
     options:
-      - { zh: "他三次都为以色列人祝福", en: "He blessed Israel all three times" }
-      - { zh: "他三次都咒诅了以色列人", en: "He cursed Israel all three times" }
-      - { zh: "他一句话也说不出来", en: "He could not say a word" }
-    answer: 0
-    explain: { zh: "见民数记 24:10。", en: "See Numbers 24:10." }
+      - { zh: "前两次祝福，第三次咒诅", en: "He blessed twice and cursed the third time" }
+      - { zh: "他拒绝开口，转身回家", en: "He refused to speak and went home" }
+      - { zh: "三次都为以色列人祝福", en: "He blessed Israel all three times" }
+    answer: 2
+    explain: { zh: "巴勒带巴兰换了三个地方献祭，巴兰每次只能说神放在他口中的话，结果三次都为以色列人祝福。巴勒生气地说：“你这三次竟为他们祝福”（民 24:10）。", en: "Balak took Balaam to three places to offer sacrifices, but each time Balaam could speak only what God put in his mouth, and all three times he blessed Israel. Balak angrily said that he had blessed them three times (Numbers 24:10)." }
 sources:
   - label: { zh: "代尔阿拉铭文（维基百科）", en: "Deir Alla Inscription (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Deir_Alla_Inscription"
