@@ -60,8 +60,8 @@ check:
 
 ## 神心中忧伤 | God grieved in his heart
 
-“耶和华见人在地上罪恶很大，终日所思想的尽都是恶，耶和华就后悔造人在地上，心中忧伤。”（创 6:5-6）。1 章里神一再说“好”，到这里却后悔、忧伤。经文没有把神写成冷冰冰的审判者，他为所造的人心里痛。“世界在神面前败坏，地上满了强暴。”（创 6:11）。从该隐杀弟弟开始的暴力，现在充满了全地。<br>
-“Yahweh saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of man’s heart was continually only evil. Yahweh was sorry that he had made man on the earth, and it grieved him in his heart.” (Genesis 6:5-6). In chapter 1 God kept saying “good”; here he is sorry and grieved. The text does not paint God as a cold judge; his heart aches over the people he made. “The earth was corrupt before God, and the earth was filled with violence.” (Genesis 6:11). The violence that began with Cain killing his brother now fills the whole earth.
+“耶和华见人在地上罪恶很大，终日所思想的尽都是恶，耶和华就后悔造人在地上，心中忧伤。”（创 6:5-6）。1 章里神一再说“好”，到这里却后悔、忧伤。经文让读者看见，神为所造的人心里痛。“世界在神面前败坏，地上满了强暴。”（创 6:11）。从该隐杀弟弟开始的暴力，现在充满了全地。<br>
+“Yahweh saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of man’s heart was continually only evil. Yahweh was sorry that he had made man on the earth, and it grieved him in his heart.” (Genesis 6:5-6). In chapter 1 God kept saying “good”; here he is sorry and grieved. The text shows God's heart aching over the people he made. “The earth was corrupt before God, and the earth was filled with violence.” (Genesis 6:11). The violence that began with Cain killing his brother now fills the whole earth.
 
 ## 惟有挪亚蒙恩 | But Noah found favor
 
@@ -73,8 +73,8 @@ Building the ark must have taken years, and neighbors probably could not make se
 
 ## 耶和华把他关在里头 | Yahweh shut him in
 
-挪亚一家八口和各样活物进了方舟。“耶和华就把他关在方舟里头。”（创 7:16）。门不是挪亚自己关的，是神亲自关上的。洪水来了，“水势浩大，在地上大大地往上长，方舟在水面上漂来漂去。”（创 7:18）。地上的活物都死了，“只留下挪亚和那些与他同在方舟里的”（创 7:23）。<br>
-Noah's family of eight and every kind of creature went into the ark. “Then Yahweh shut him in.” (Genesis 7:16). Noah did not close the door himself; God did. The flood came: “The waters rose, and increased greatly on the earth; and the ship floated on the surface of the waters.” (Genesis 7:18). Every living thing on land died; “Only Noah was left, and those who were with him in the ship” (Genesis 7:23).
+挪亚一家八口和各样活物进了方舟。“耶和华就把他关在方舟里头。”（创 7:16）。门是神亲自关上的。洪水来了，“水势浩大，在地上大大地往上长，方舟在水面上漂来漂去。”（创 7:18）。地上的活物都死了，“只留下挪亚和那些与他同在方舟里的”（创 7:23）。<br>
+Noah's family of eight and every kind of creature went into the ark. “Then Yahweh shut him in.” (Genesis 7:16). God himself closed the door. The flood came: “The waters rose, and increased greatly on the earth; and the ship floated on the surface of the waters.” (Genesis 7:18). Every living thing on land died; “Only Noah was left, and those who were with him in the ship” (Genesis 7:23).
 
 彼得后来把洪水和洗礼联系起来（彼前 3:20-21），初期教会也常把方舟看作教会的图画：神在审判中预备了一个得救的地方。<br>
 Peter later linked the flood with baptism (1 Peter 3:20-21), and the early church often saw the ark as a picture of the church: in judgment, God provided a place of rescue.
