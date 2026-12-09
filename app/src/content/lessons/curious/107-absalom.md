@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "押沙龙回到耶路撒冷以后，大卫起初怎样对待他？", en: "When Absalom returned to Jerusalem, how did David first treat him?" }
     options:
-      - { zh: "让他回自己家里去，不见他的面", en: "Let him return home but would not see him" }
-      - { zh: "立刻立他作王", en: "Made him king at once" }
-      - { zh: "把他关进监里", en: "Put him in prison" }
-    answer: 0
-    explain: { zh: "见撒母耳记下 14:24。", en: "See 2 Samuel 14:24." }
+      - { zh: "把他软禁在王宫里", en: "Kept him under guard in the palace" }
+      - { zh: "让他回自己家去，不见他的面", en: "Let him return to his house but not see the king" }
+      - { zh: "立刻拥抱他，立他为继承人", en: "Embraced him and made him heir" }
+    answer: 1
+    explain: { zh: "押沙龙杀了暗嫩以后逃走三年，约押设法让大卫召他回来。王却说：“使他回自己家里去，不要见我的面”（撒下 14:24），押沙龙在耶路撒冷住了两年都没有见到王。父子之间的隔阂后来变成了叛乱。", en: "After killing Amnon, Absalom fled for three years until Joab arranged his recall. But the king said, “Let him return to his own house, but let him not see my face” (2 Samuel 14:24), and Absalom lived two years in Jerusalem without seeing the king. The rift later became rebellion." }
   - q: { zh: "诗篇 3 篇的标题说，这首诗是在什么时候写的？", en: "According to its heading in the Chinese Union Version, when was Psalm 3 written?" }
     options:
       - { zh: "大卫逃避他儿子押沙龙的时候", en: "When David fled from his son Absalom" }

@@ -39,7 +39,7 @@ check:
       - { zh: "希西家登基的那年", en: "The year Hezekiah became king" }
       - { zh: "耶路撒冷被毁的那年", en: "The year Jerusalem was destroyed" }
     answer: 0
-    explain: { zh: "见以赛亚书 6:1。", en: "See Isaiah 6:1." }
+    explain: { zh: "以赛亚书 6:1 说：“当乌西雅王崩的那年，我见主坐在高高的宝座上。”一位在位五十二年的王死了，以赛亚看见了那位永远坐在宝座上的王。", en: "Isaiah 6:1: “In the year that King Uzziah died, I saw the Lord sitting on a throne, high and lifted up.” As a king who had reigned fifty-two years died, Isaiah saw the King who reigns forever." }
 ---
 
 ## 寻求神的年轻王 | A young king who sought God

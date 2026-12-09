@@ -35,11 +35,11 @@ check:
     explain: { zh: "见马可福音 5:25。睚鲁的女儿也是十二岁（可 5:42）。", en: "See Mark 5:25. Jairus's daughter was also twelve years old (Mark 5:42)." }
   - q: { zh: "耶稣拉着孩子的手说了什么？", en: "What did Jesus say as he took the girl by the hand?" }
     options:
-      - { zh: "“大利大，古米！”意思是“闺女，我吩咐你起来！”", en: "“Talitha cumi!” meaning “Girl, I tell you, get up!”" }
-      - { zh: "“以法大！”意思是“开了吧！”", en: "“Ephphatha!” meaning “Be opened!”" }
-      - { zh: "“阿爸，父！”", en: "“Abba, Father!”" }
-    answer: 0
-    explain: { zh: "见马可福音 5:41。", en: "See Mark 5:41." }
+      - { zh: "以法大", en: "Ephphatha" }
+      - { zh: "马拉那他", en: "Maranatha" }
+      - { zh: "大利大，古米", en: "Talitha cumi" }
+    answer: 2
+    explain: { zh: "耶稣拉着孩子的手说：“大利大，古米！”翻出来就是“闺女，我吩咐你起来！”（可 5:41）。马可保留了耶稣说的亚兰话。“以法大”是耶稣医治耳聋舌结的人时说的（可 7:34），“马拉那他”意思是“主必要来”（林前 16:22）。", en: "Jesus took the child's hand and said, “Talitha cumi!” meaning “Girl, I tell you, get up!” (Mark 5:41). Mark preserves Jesus' Aramaic words. “Ephphatha” is what Jesus said healing a deaf man (Mark 7:34); “Maranatha” means “Come, Lord” (1 Corinthians 16:22)." }
 ---
 
 ## 一位父亲的请求 | A father's plea

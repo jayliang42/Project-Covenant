@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "腓力斯听保罗讲道以后说了什么？", en: "What did Felix say after hearing Paul?" }
     options:
-      - { zh: "“你暂且去吧，等我得便再叫你来。”", en: "“Go your way for this time, and when it is convenient for me, I will summon you.”" }
-      - { zh: "“我要受洗。”", en: "“I want to be baptized.”" }
-      - { zh: "“你立刻离开这城。”", en: "“Leave this city at once.”" }
-    answer: 0
-    explain: { zh: "见使徒行传 24:25。", en: "See Acts 24:25." }
+      - { zh: "你几乎叫我作基督徒了", en: "You almost persuade me to be a Christian" }
+      - { zh: "你的学问太大，反叫你癫狂了", en: "Your great learning is driving you insane" }
+      - { zh: "你暂且去吧，等我得便再叫你来", en: "Go your way for now; when I have time I will call you" }
+    answer: 2
+    explain: { zh: "保罗对腓力斯讲论公义、节制和将来的审判，腓力斯甚觉恐惧，说：“你暂且去吧，等我得便再叫你来”（徒 24:25），其实他也盼望保罗送他银钱。“你的学问太大”是非斯都说的（26:24），“几乎叫我作基督徒”是亚基帕说的（26:28）。", en: "As Paul spoke of righteousness, self-control and the coming judgment, Felix was terrified and said, “Go your way for this time, and when it is convenient for me, I will summon you” (Acts 24:25); he also hoped for a bribe. “Your great learning” was Festus (26:24); “almost persuaded” was Agrippa (26:28)." }
   - q: { zh: "亚基帕和非斯都私下谈论保罗时怎样说？", en: "What did Agrippa and Festus say privately about Paul?" }
     options:
-      - { zh: "这人并没有犯什么该死该绑的罪", en: "This man had done nothing worthy of death or bonds" }
-      - { zh: "这人应当立刻处死", en: "This man should be put to death at once" }
-      - { zh: "这人是罗马的敌人", en: "This man was an enemy of Rome" }
-    answer: 0
-    explain: { zh: "见使徒行传 26:31-32。", en: "See Acts 26:31-32." }
+      - { zh: "这人应当交给犹太人审判", en: "This man should be handed to the Jews" }
+      - { zh: "这人要立刻被送回大数", en: "This man should be sent back to Tarsus" }
+      - { zh: "这人没有犯什么该死该绑的罪", en: "This man has done nothing worthy of death or chains" }
+    answer: 2
+    explain: { zh: "亚基帕和非斯都退出来商量，说：“这人并没有犯什么该死该绑的罪”，亚基帕又说：“这人若没有上告于凯撒，就可以释放了”（徒 26:31-32）。罗马官员一再承认保罗无罪。", en: "Agrippa and Festus withdrew and agreed that this man had done nothing worthy of death or bonds, and Agrippa said he could have been released had he not appealed to Caesar (Acts 26:31-32). Roman officials repeatedly found Paul innocent." }
 ---
 
 ## 在腓力斯面前 | Before Felix

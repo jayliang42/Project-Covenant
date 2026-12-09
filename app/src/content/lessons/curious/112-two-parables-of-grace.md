@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣对彼得说要饶恕几次？", en: "How many times did Jesus tell Peter to forgive?" }
     options:
+      - { zh: "七十次", en: "Seventy times" }
       - { zh: "七十个七次", en: "Seventy times seven" }
       - { zh: "七次", en: "Seven times" }
-      - { zh: "三次", en: "Three times" }
-    answer: 0
-    explain: { zh: "见马太福音 18:22。", en: "See Matthew 18:22." }
+    answer: 1
+    explain: { zh: "彼得以为饶恕七次已经很多，耶稣说：“不是到七次，乃是到七十个七次”（太 18:22），意思是不计算次数。接着他讲了不饶恕人的恶仆的比喻：被免了大债的人，却不肯免同伴的小债。", en: "Peter thought forgiving seven times was generous; Jesus said, until seventy times seven (Matthew 18:22), meaning without counting. Then he told of the unforgiving servant, forgiven a huge debt yet unwilling to forgive a small one." }
   - q: { zh: "葡萄园的家主给最后一小时来的工人多少工钱？", en: "What did the vineyard owner pay those hired at the last hour?" }
     options:
+      - { zh: "清早来的工人的一半", en: "Half of what the dawn workers got" }
       - { zh: "一钱银子，和清早来的一样", en: "A denarius, the same as those hired at dawn" }
-      - { zh: "什么都没有给", en: "Nothing" }
-      - { zh: "清早来的工人的一半", en: "Half of what the early workers received" }
-    answer: 0
-    explain: { zh: "见马太福音 20:9-10。", en: "See Matthew 20:9-10." }
+      - { zh: "一钱银子的十二分之一", en: "One twelfth of a denarius" }
+    answer: 1
+    explain: { zh: "家主从最后来的开始发工钱，每人一钱银子；清早来的以为会多得，也只得一钱，就埋怨。家主说：“因为我作好人，你就红了眼吗？”（太 20:9-15）。这比喻讲神恩典的慷慨。", en: "The landowner paid from the last to the first, a denarius each; those hired at dawn expected more and grumbled. He asked whether their eye was evil because he was good (Matthew 20:9-15). The parable speaks of the generosity of God's grace." }
 ---
 
 ## 要饶恕几次？ | How many times must I forgive?

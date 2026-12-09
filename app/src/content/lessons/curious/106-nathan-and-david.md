@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "拿单讲的比喻里，富户拿了什么来款待客人？", en: "In Nathan's parable, what did the rich man take to feed his guest?" }
     options:
+      - { zh: "自己羊群中最肥的羊", en: "The fattest sheep from his own flock" }
+      - { zh: "向邻居借来的一只牛犊", en: "A calf borrowed from a neighbor" }
       - { zh: "穷人唯一的一只小母羊羔", en: "The poor man's only little ewe lamb" }
-      - { zh: "自己最好的牛犊", en: "His own best calf" }
-      - { zh: "邻居的一只山羊", en: "A neighbour's goat" }
-    answer: 0
-    explain: { zh: "见撒母耳记下 12:4。", en: "See 2 Samuel 12:4." }
+    answer: 2
+    explain: { zh: "拿单说，富户有许多牛羊，来了客人却舍不得用自己的，取了穷人唯一的、像女儿一样养大的小母羊羔（撒下 12:2-4）。大卫大怒，说那人该死，拿单就说：“你就是那人！”（12:7）。", en: "Nathan told of a rich man with many flocks who, when a guest came, spared his own and took the poor man's only ewe lamb, raised like a daughter (2 Samuel 12:2-4). David burned with anger, and Nathan said, “You are the man!” (12:7)." }
   - q: { zh: "大卫听了拿单的话以后怎样回应？", en: "How did David respond to Nathan's words?" }
     options:
-      - { zh: "“我得罪耶和华了！”", en: "“I have sinned against Yahweh.”" }
-      - { zh: "把拿单赶出王宫", en: "He drove Nathan out of the palace" }
-      - { zh: "说那只是一个故事", en: "He said it was only a story" }
-    answer: 0
-    explain: { zh: "见撒母耳记下 12:13。", en: "See 2 Samuel 12:13." }
+      - { zh: "求你不要告诉百姓", en: "Please do not tell the people" }
+      - { zh: "我得罪耶和华了", en: "I have sinned against Yahweh" }
+      - { zh: "我要把四倍赔给乌利亚家", en: "I will repay Uriah's house fourfold" }
+    answer: 1
+    explain: { zh: "大卫没有辩解，对拿单说：“我得罪耶和华了！”拿单说：“耶和华已经除掉你的罪，你必不至于死”（撒下 12:13）。诗篇 51 篇传统上被认为是他这时的悔罪诗。", en: "David made no excuse and said to Nathan, “I have sinned against Yahweh.” Nathan said Yahweh had put away his sin; he would not die (2 Samuel 12:13). Psalm 51 is traditionally linked to his repentance here." }
 ---
 
 ## 王宫平顶上 | On the palace roof

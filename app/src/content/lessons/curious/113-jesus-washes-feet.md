@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣洗门徒的脚以前，知道什么？", en: "What did Jesus know before he washed the disciples' feet?" }
     options:
-      - { zh: "父已将万有交在他手里，他从神出来，又要归到神那里去", en: "The Father had given all things into his hands, and he had come from God and was going to God" }
-      - { zh: "门徒都会一直忠心", en: "The disciples would always stay faithful" }
-      - { zh: "那天晚上不会有事发生", en: "Nothing would happen that night" }
-    answer: 0
-    explain: { zh: "见约翰福音 13:3。", en: "See John 13:3." }
+      - { zh: "门徒会为谁为大争论", en: "The disciples would argue about who was greatest" }
+      - { zh: "父已将万有交在他手里", en: "The Father had given all things into his hands" }
+      - { zh: "彼得会拒绝让他洗脚", en: "Peter would refuse to let him wash his feet" }
+    answer: 1
+    explain: { zh: "约翰说，耶稣知道父已将万有交在他手里，且知道自己从神出来，又要归到神那里去，就起来束上手巾，洗门徒的脚（约 13:3-5）。他知道自己的身份，所以能够俯身服事。", en: "John says Jesus, knowing the Father had given all things into his hands and that he came from God and was going to God, rose, tied a towel around himself and washed the disciples' feet (John 13:3-5). Secure in who he was, he could stoop to serve." }
   - q: { zh: "耶稣说，众人凭什么认出你们是他的门徒？", en: "By what, Jesus said, will everyone know you are his disciples?" }
     options:
-      - { zh: "彼此相爱", en: "Love for one another" }
-      - { zh: "穿一样的衣服", en: "Wearing the same clothes" }
-      - { zh: "知识丰富", en: "Great knowledge" }
-    answer: 0
-    explain: { zh: "见约翰福音 13:35。", en: "See John 13:35." }
+      - { zh: "对圣经的知识", en: "Their knowledge of Scripture" }
+      - { zh: "彼此相爱", en: "Their love for one another" }
+      - { zh: "行神迹奇事", en: "Their signs and wonders" }
+    answer: 1
+    explain: { zh: "耶稣说：“你们若有彼此相爱的心，众人因此就认出你们是我的门徒了”（约 13:35）。这是他在最后的晚餐上给的“新命令”：要像他爱门徒那样彼此相爱（13:34）。", en: "Jesus said, “By this everyone will know that you are my disciples, if you have love for one another” (John 13:35). It was his “new commandment” at the Last Supper: love one another as he loved them (13:34)." }
 ---
 
 ## 爱他们到底 | He loved them to the end

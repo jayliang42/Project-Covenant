@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "彼得被关在监里的时候，教会做了什么？", en: "While Peter was in prison, what did the church do?" }
     options:
+      - { zh: "托人去向希律求情", en: "Sent people to plead with Herod" }
+      - { zh: "暂停聚会，各自躲藏", en: "Stopped meeting and went into hiding" }
       - { zh: "为他切切地祷告神", en: "Prayed earnestly to God for him" }
-      - { zh: "收拾东西逃走", en: "Packed up and fled" }
-      - { zh: "去攻打监牢", en: "Attacked the prison" }
-    answer: 0
-    explain: { zh: "见使徒行传 12:5。", en: "See Acts 12:5." }
+    answer: 2
+    explain: { zh: "希律杀了雅各，又把彼得下在监里，“教会却为他切切地祷告神”（徒 12:5）。天使救彼得出来时，他们正聚在马可的母亲马利亚家里祷告（12:12）。", en: "Herod killed James and imprisoned Peter, “but constant prayer was made by the assembly to God for him” (Acts 12:5). When the angel freed Peter, they were gathered praying at the house of Mary, Mark's mother (12:12)." }
   - q: { zh: "使女罗大听见彼得的声音，做了什么？", en: "What did the servant girl Rhoda do when she heard Peter's voice?" }
     options:
-      - { zh: "欢喜得顾不得开门，跑进去告诉众人", en: "In her joy she forgot to open the gate and ran in to tell everyone" }
-      - { zh: "马上开门让他进来", en: "Opened the gate at once" }
-      - { zh: "去叫兵丁", en: "Called the soldiers" }
+      - { zh: "欢喜得顾不得开门，跑进去告诉众人", en: "Too overjoyed to open the gate, she ran in to tell them" }
+      - { zh: "立刻开门让他进来", en: "Opened the gate at once" }
+      - { zh: "以为是鬼，吓得大叫", en: "Thought it was a ghost and screamed" }
     answer: 0
-    explain: { zh: "见使徒行传 12:14。", en: "See Acts 12:14." }
+    explain: { zh: "罗大听出是彼得的声音，“欢喜得顾不得开门，跑进去告诉众人”，众人却说她是疯了，又说必是他的天使（徒 12:14-15）。他们正为彼得祷告，祷告蒙应允时却不敢相信。", en: "Rhoda recognized Peter's voice and, in her joy, ran in to tell them without opening the gate; they said she was crazy, then that it must be his angel (Acts 12:14-15). They were praying for Peter yet could not believe the answer." }
 ---
 
 ## 雅各被杀，彼得被抓 | James killed, Peter arrested

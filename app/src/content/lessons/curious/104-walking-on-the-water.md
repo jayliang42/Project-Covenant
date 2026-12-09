@@ -35,11 +35,11 @@ check:
     explain: { zh: "见马太福音 14:25。四更天大约是天亮以前。", en: "See Matthew 14:25. The fourth watch was roughly the hours before dawn." }
   - q: { zh: "彼得为什么开始往下沉？", en: "Why did Peter begin to sink?" }
     options:
-      - { zh: "他看见风甚大，就害怕", en: "He saw that the wind was strong and was afraid" }
-      - { zh: "耶稣叫他回船上去", en: "Jesus told him to go back to the boat" }
-      - { zh: "船上的人拉住了他", en: "The others in the boat held him back" }
+      - { zh: "他看见风甚大，就害怕", en: "He saw the strong wind and was afraid" }
+      - { zh: "耶稣叫他回到船上去", en: "Jesus told him to go back to the boat" }
+      - { zh: "他走到一半就累了", en: "He grew tired halfway" }
     answer: 0
-    explain: { zh: "见马太福音 14:30。", en: "See Matthew 14:30." }
+    explain: { zh: "彼得从船上下去，在水面上走向耶稣，“只因见风甚大，就害怕，将要沉下去”，便喊“主啊，救我！”耶稣立刻伸手拉住他，说：“你这小信的人哪，为什么疑惑呢？”（太 14:29-31）。", en: "Peter stepped out and walked on the water toward Jesus, but seeing the strong wind he was afraid and began to sink, crying, “Lord, save me!” Jesus immediately took hold of him and said, “You of little faith, why did you doubt?” (Matthew 14:29-31)." }
 ---
 
 ## 山上祷告，海上风浪 | Prayer on the mountain, wind on the sea

@@ -32,14 +32,14 @@ check:
       - { zh: "献羊羔", en: "Offering a lamb" }
       - { zh: "读律法书", en: "Reading the law" }
     answer: 0
-    explain: { zh: "见路加福音 1:8-11。", en: "See Luke 1:8-11." }
+    explain: { zh: "撒迦利亚按班次抽签进圣所烧香，众百姓在外面祷告，天使就站在香坛右边向他显现（路 1:8-11）。烧香常被看作祷告上达的象征。", en: "Zechariah was chosen by lot to burn incense in the sanctuary while the people prayed outside, and the angel appeared standing at the right of the altar of incense (Luke 1:8-11). Incense is often seen as a picture of prayer rising." }
   - q: { zh: "撒迦利亚在写字板上写了什么？", en: "What did Zechariah write on the tablet?" }
     options:
       - { zh: "“他的名字是约翰。”", en: "“His name is John.”" }
       - { zh: "“他的名字是撒迦利亚。”", en: "“His name is Zacharias.”" }
       - { zh: "“他的名字是以利亚。”", en: "“His name is Elijah.”" }
     answer: 0
-    explain: { zh: "见路加福音 1:63。", en: "See Luke 1:63." }
+    explain: { zh: "亲友要照父亲的名字叫孩子撒迦利亚，伊利莎白说要叫约翰。撒迦利亚要了写字的板，写上“他的名字是约翰”，口就开了，舌头也舒展了（路 1:59-64）。他终于相信了天使的话。", en: "Relatives wanted to name the baby Zechariah after his father, but Elizabeth said John. Zechariah asked for a tablet and wrote, “His name is John,” and his mouth was opened (Luke 1:59-64). He had come to believe the angel's word." }
 ---
 
 ## 义人，却没有孩子 | Righteous, yet childless

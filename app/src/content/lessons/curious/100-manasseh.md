@@ -35,11 +35,11 @@ check:
     explain: { zh: "见历代志下 33:10-13。列王纪下 21 章没有记他的悔改。", en: "See 2 Chronicles 33:10-13. 2 Kings 21 does not record his repentance." }
   - q: { zh: "玛拿西回到耶路撒冷以后做了什么？", en: "What did Manasseh do after returning to Jerusalem?" }
     options:
-      - { zh: "除掉偶像，重修耶和华的祭坛", en: "He removed the idols and rebuilt the altar of the Lord" }
-      - { zh: "再次攻打亚述", en: "He attacked Assyria again" }
-      - { zh: "把王位让给别人", en: "He gave up the throne" }
+      - { zh: "除掉偶像，重修耶和华的坛", en: "Removed the idols and repaired Yahweh's altar" }
+      - { zh: "把王位让给儿子亚们", en: "Handed the throne to his son Amon" }
+      - { zh: "和亚述王立约纳贡", en: "Made a tribute treaty with Assyria" }
     answer: 0
-    explain: { zh: "见历代志下 33:15-16。", en: "See 2 Chronicles 33:15-16." }
+    explain: { zh: "玛拿西被掳到巴比伦，在急难中恳求耶和华，在神面前自卑，神就使他归回耶路撒冷（代下 33:12-13）。回来以后他除掉外邦的神像，重修耶和华的坛，吩咐犹大人事奉耶和华（33:15-16）。", en: "Taken captive to Babylon, Manasseh in distress sought Yahweh and humbled himself, and God brought him back to Jerusalem (2 Chronicles 33:12-13). He then removed the foreign gods, repaired Yahweh's altar and told Judah to serve Yahweh (33:15-16)." }
 ---
 
 ## 好父亲的坏儿子 | A good father's wicked son

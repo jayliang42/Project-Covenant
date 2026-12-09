@@ -35,11 +35,11 @@ check:
     explain: { zh: "见使徒行传 14:11。他们称巴拿巴为宙斯，称保罗为希耳米。", en: "See Acts 14:11. They called Barnabas Zeus and Paul Hermes (Jupiter and Mercury in the WEB)." }
   - q: { zh: "保罗在路司得向众人讲神的时候，从哪里讲起？", en: "When Paul spoke of God to the crowd at Lystra, where did he begin?" }
     options:
-      - { zh: "神创造天地海，又从天降雨、赏赐丰年", en: "God who made sky, earth, and sea, and gives rain and fruitful seasons" }
-      - { zh: "摩西律法的细节", en: "Details of the law of Moses" }
-      - { zh: "以色列的家谱", en: "Israel's genealogies" }
+      - { zh: "神创造天地，降雨赐丰年", en: "God who made heaven and earth and gives rain and harvests" }
+      - { zh: "摩西律法和先知的预言", en: "The law of Moses and the prophets" }
+      - { zh: "亚伯拉罕和以色列的历史", en: "Abraham and Israel's history" }
     answer: 0
-    explain: { zh: "见使徒行传 14:15-17。", en: "See Acts 14:15-17." }
+    explain: { zh: "路司得人要把保罗和巴拿巴当神来献祭。保罗对这些不熟悉旧约的人，从创造天地海的永生神讲起，说神从天降雨、赏赐丰年，未尝不显出证据来（徒 14:15-17）。他在会堂里则常从旧约讲起。", en: "The people of Lystra wanted to sacrifice to Paul and Barnabas as gods. To these listeners unfamiliar with the Old Testament, Paul began with the living God who made heaven, earth and sea and gives rain and fruitful seasons as a witness (Acts 14:15-17). In synagogues he usually began from the Scriptures." }
 ---
 
 ## 生来瘸腿的人 | A man lame from birth

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "酒用完的时候，耶稣的母亲对用人说什么？", en: "When the wine ran out, what did Jesus' mother tell the servants?" }
     options:
-      - { zh: "“他告诉你们什么，你们就做什么。”", en: "“Whatever he says to you, do it.”" }
-      - { zh: "“快去买酒。”", en: "“Go and buy wine.”" }
-      - { zh: "“让客人回家吧。”", en: "“Send the guests home.”" }
+      - { zh: "他告诉你们什么，你们就做什么", en: "Do whatever he tells you" }
+      - { zh: "快去请管筵席的来", en: "Quickly call the master of the feast" }
+      - { zh: "把缸里倒满水", en: "Fill the jars with water" }
     answer: 0
-    explain: { zh: "见约翰福音 2:5。", en: "See John 2:5." }
+    explain: { zh: "耶稣对母亲说“我的时候还没有到”，马利亚仍对用人说：“他告诉你们什么，你们就做什么”（约 2:4-5）。把缸倒满水是后来耶稣吩咐的（2:7）。", en: "Jesus told his mother his hour had not yet come, yet Mary told the servants, “Whatever he says to you, do it” (John 2:4-5). Filling the jars with water was what Jesus then commanded (2:7)." }
   - q: { zh: "约翰说，这个神迹带来了什么结果？", en: "According to John, what was the result of this sign?" }
     options:
-      - { zh: "显出耶稣的荣耀，他的门徒就信他了", en: "Jesus revealed his glory, and his disciples believed in him" }
-      - { zh: "所有客人都离开了", en: "All the guests left" }
-      - { zh: "耶稣被赶出了那城", en: "Jesus was driven out of the town" }
+      - { zh: "显出他的荣耀，门徒就信了他", en: "He revealed his glory, and his disciples believed" }
+      - { zh: "新郎请耶稣作席上的主人", en: "The bridegroom made Jesus the host" }
+      - { zh: "迦拿全城的人都来跟从他", en: "All of Cana came to follow him" }
     answer: 0
-    explain: { zh: "见约翰福音 2:11。", en: "See John 2:11." }
+    explain: { zh: "约翰说，这是耶稣所行的头一件神迹，“显出他的荣耀来，他的门徒就信他了”（约 2:11）。管筵席的人只知道好酒留到后来，并不知道酒从哪里来（2:9-10）。", en: "John says this was the first of Jesus' signs, revealing his glory, and his disciples believed in him (John 2:11). The master of the feast only noticed the good wine was saved for last, not knowing where it came from (2:9-10)." }
 ---
 
 ## 酒用完了 | The wine ran out

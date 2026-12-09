@@ -29,17 +29,17 @@ check:
   - q: { zh: "池边那个人病了多少年？", en: "How long had the man at the pool been ill?" }
     options:
       - { zh: "三十八年", en: "Thirty-eight years" }
+      - { zh: "十八年", en: "Eighteen years" }
       - { zh: "十二年", en: "Twelve years" }
-      - { zh: "四十年", en: "Forty years" }
     answer: 0
-    explain: { zh: "见约翰福音 5:5。", en: "See John 5:5." }
+    explain: { zh: "约翰福音 5:5 说那人病了三十八年。十八年是被鬼附而弯腰的女人（路 13:11），十二年是患血漏的女人（可 5:25）。", en: "John 5:5 says the man had been ill thirty-eight years. Eighteen years was the woman bent over (Luke 13:11); twelve years, the woman with bleeding (Mark 5:25)." }
   - q: { zh: "为什么有人反对这个人拿着褥子走？", en: "Why did some object to the man carrying his mat?" }
     options:
       - { zh: "因为那天是安息日", en: "Because it was the Sabbath" }
-      - { zh: "因为褥子不是他的", en: "Because the mat was not his" }
-      - { zh: "因为他还没有痊愈", en: "Because he was not yet healed" }
+      - { zh: "因为他是在圣殿里", en: "Because he was in the temple" }
+      - { zh: "因为他没有先见祭司", en: "Because he had not seen a priest first" }
     answer: 0
-    explain: { zh: "见约翰福音 5:9-10。", en: "See John 5:9-10." }
+    explain: { zh: "那人痊愈，拿起褥子走了，“那天是安息日”，犹太人就对他说：“今天是安息日，你拿褥子是不可的”（约 5:9-10）。他们只看到规条被违反，没有为他得医治而欢喜。", en: "The man was healed and carried his mat, and that day was a Sabbath, so the Jewish leaders said it was not lawful for him to carry his mat (John 5:9-10). They saw only a broken rule, not a man made well." }
 ---
 
 ## 池边的病人 | The sick by the pool

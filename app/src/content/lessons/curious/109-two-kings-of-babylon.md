@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "尼布甲尼撒什么时候聪明复归？", en: "When did Nebuchadnezzar's understanding return?" }
     options:
-      - { zh: "他举目望天的时候", en: "When he lifted up his eyes to heaven" }
-      - { zh: "他打完仗回来的时候", en: "When he returned from war" }
-      - { zh: "他的儿子作王的时候", en: "When his son became king" }
-    answer: 0
-    explain: { zh: "见但以理书 4:34。", en: "See Daniel 4:34." }
+      - { zh: "他下令释放犹太人的时候", en: "When he ordered the Jews released" }
+      - { zh: "他举目望天的时候", en: "When he lifted his eyes to heaven" }
+      - { zh: "但以理为他祷告的时候", en: "When Daniel prayed for him" }
+    answer: 1
+    explain: { zh: "尼布甲尼撒夸口巴比伦是他用大能大力建造的，就被赶出离开世人，像牛吃草七期。日子满足以后，“我尼布甲尼撒举目望天，我的聪明复归于我”，他就称颂至高者（但 4:30-34）。", en: "Nebuchadnezzar boasted that he built Babylon by his own power, and was driven from people to eat grass like an ox for seven periods. At the end, he says, he lifted up his eyes to heaven, his understanding returned, and he blessed the Most High (Daniel 4:30-34)." }
   - q: { zh: "“提客勒”是什么意思？", en: "What did “TEKEL” mean?" }
     options:
-      - { zh: "你被称在天平里，显出你的亏欠", en: "You are weighed in the balances and found wanting" }
-      - { zh: "你的国要存到永远", en: "Your kingdom will last forever" }
-      - { zh: "你要得着更多的金子", en: "You will gain more gold" }
-    answer: 0
-    explain: { zh: "见但以理书 5:27。", en: "See Daniel 5:27." }
+      - { zh: "你的国要分给玛代人和波斯人", en: "Your kingdom is divided to the Medes and Persians" }
+      - { zh: "你被称在天平里，显出亏欠", en: "You are weighed in the balances and found wanting" }
+      - { zh: "神已经数算你国的年日", en: "God has numbered the days of your kingdom" }
+    answer: 1
+    explain: { zh: "但以理解释墙上的字：弥尼是神数算你国的年日到此完毕；提客勒是你被称在天平里，显出你的亏欠；毗勒斯是你的国分裂，归给玛代人和波斯人（但 5:26-28）。三个选项分别是三个字的意思。", en: "Daniel explained the writing: Mene, God has numbered your kingdom and ended it; Tekel, you are weighed in the balances and found wanting; Peres, your kingdom is divided and given to the Medes and Persians (Daniel 5:26-28). The three options are the three words." }
 ---
 
 ## 王宫上的夸口 | A boast on the palace roof

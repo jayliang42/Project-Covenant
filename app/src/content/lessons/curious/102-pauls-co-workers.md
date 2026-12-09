@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以巴弗提为什么几乎病死？", en: "Why did Epaphroditus nearly die?" }
     options:
-      - { zh: "为做基督的工夫，补足腓立比人对保罗的供给", en: "For the work of Christ, supplying what was lacking in the Philippians' service to Paul" }
-      - { zh: "因为在海上遇难", en: "Because of a shipwreck" }
-      - { zh: "因为被石头打", en: "Because he was stoned" }
-    answer: 0
-    explain: { zh: "见腓立比书 2:30。", en: "See Philippians 2:30." }
+      - { zh: "在腓立比被众人用石头打", en: "He was stoned by a crowd in Philippi" }
+      - { zh: "为做基督的工夫，冒着性命服事保罗", en: "He risked his life in Christ's work, serving Paul" }
+      - { zh: "在海上遇难，漂流了一昼夜", en: "He was shipwrecked and adrift a night and a day" }
+    answer: 1
+    explain: { zh: "以巴弗提是腓立比教会派去服事坐监的保罗的人。保罗说他“为做基督的工夫，几乎至死，不顾性命，要补足你们供给我的不及之处”（腓 2:30）。海上遇难和被石头打都是保罗自己的经历（林后 11:25）。", en: "Epaphroditus was sent by the Philippian church to serve Paul in prison. Paul says he came close to death for the work of Christ, risking his life to supply what they could not (Philippians 2:30). Shipwreck and stoning were Paul's own experiences (2 Corinthians 11:25)." }
   - q: { zh: "保罗在提摩太后书里为什么要提摩太把马可带来？", en: "In 2 Timothy, why did Paul ask Timothy to bring Mark?" }
     options:
-      - { zh: "因为他在传道的事上于保罗有益处", en: "Because he was useful to Paul for service" }
-      - { zh: "因为马可要接替保罗作使徒", en: "Because Mark would replace Paul as an apostle" }
-      - { zh: "因为马可欠保罗钱", en: "Because Mark owed Paul money" }
-    answer: 0
-    explain: { zh: "见提摩太后书 4:11。", en: "See 2 Timothy 4:11." }
+      - { zh: "马可要把福音书的稿子带来", en: "Mark was to bring his Gospel manuscript" }
+      - { zh: "马可要接替提摩太在以弗所", en: "Mark was to replace Timothy in Ephesus" }
+      - { zh: "他在传道的事上于保罗有益处", en: "He was useful to Paul in ministry" }
+    answer: 2
+    explain: { zh: "保罗当年因马可中途离开，不肯再带他（徒 15:37-39）；多年以后却写信说：“你来的时候要把马可带来，因为他在传道的事上于我有益处”（提后 4:11）。破裂的关系得到了修复。", en: "Paul once refused to take Mark after he left mid-journey (Acts 15:37-39); years later he wrote, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11). The broken relationship had been mended." }
 ---
 
 ## 名单背后的人 | The people behind the lists

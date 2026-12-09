@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "四个人进不去的时候，做了什么？", en: "What did the four men do when they could not get in?" }
     options:
-      - { zh: "拆了房顶，把瘫子缒下来", en: "Opened the roof and let the man down" }
-      - { zh: "放弃回家了", en: "Gave up and went home" }
-      - { zh: "在门外等了好几天", en: "Waited outside for days" }
-    answer: 0
-    explain: { zh: "见马可福音 2:4。", en: "See Mark 2:4." }
+      - { zh: "请众人让出一条路", en: "Asked the crowd to make way" }
+      - { zh: "在门外等耶稣出来", en: "Waited outside for Jesus to come out" }
+      - { zh: "拆了房顶，把他缒下来", en: "Opened the roof and lowered him down" }
+    answer: 2
+    explain: { zh: "因为人多，不得近前，四个人就“把耶稣所在的房子，拆了房顶，既拆通了，就把瘫子连所躺卧的褥子都缒下来”（可 2:4）。耶稣看见他们的信心，先对瘫子说他的罪赦了。", en: "Unable to get near because of the crowd, the four removed the roof over Jesus and lowered the paralyzed man on his mat (Mark 2:4). Seeing their faith, Jesus first told the man his sins were forgiven." }
   - q: { zh: "文士为什么心里议论？", en: "Why did the scribes question in their hearts?" }
     options:
-      - { zh: "因为他们认为只有神能赦罪", en: "Because they believed only God can forgive sins" }
-      - { zh: "因为房顶被拆坏了", en: "Because the roof was damaged" }
-      - { zh: "因为那天是安息日", en: "Because it was the Sabbath" }
-    answer: 0
-    explain: { zh: "见马可福音 2:6-7。", en: "See Mark 2:6-7." }
+      - { zh: "他们认为瘫子是装病", en: "They thought the man was faking" }
+      - { zh: "他们认为只有神能赦罪", en: "They believed only God can forgive sins" }
+      - { zh: "他们认为不该在安息日治病", en: "They thought healing on the Sabbath was wrong" }
+    answer: 1
+    explain: { zh: "耶稣说“你的罪赦了”，文士心里议论：“这个人为什么这样说呢？他说僭妄的话了。除了神以外，谁能赦罪呢？”（可 2:6-7）。耶稣就叫瘫子起来行走，证明人子在地上有赦罪的权柄。这件事并不是在安息日。", en: "When Jesus said, “your sins are forgiven,” the scribes reasoned, “Why does this man speak blasphemies like that? Who can forgive sins but God alone?” (Mark 2:6-7). Jesus then healed the man to show the Son of Man has authority on earth to forgive sins. This was not on a Sabbath." }
 ---
 
 ## 挤满人的房子 | A crowded house

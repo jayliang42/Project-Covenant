@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "以利沙为他的仆人求什么？", en: "What did Elisha pray for his servant?" }
     options:
-      - { zh: "求神开他的眼目，使他能看见", en: "That God would open his eyes so he could see" }
-      - { zh: "求神让敌军离开", en: "That God would make the army leave" }
-      - { zh: "求神给他一把刀", en: "That God would give him a sword" }
+      - { zh: "求神开他的眼目", en: "That God would open his eyes" }
+      - { zh: "求神叫敌军撤退", en: "That God would make the army withdraw" }
+      - { zh: "求神差天使来作战", en: "That God would send angels to fight" }
     answer: 0
-    explain: { zh: "见列王纪下 6:17。", en: "See 2 Kings 6:17." }
+    explain: { zh: "仆人看见亚兰军围城就害怕，以利沙说：“与我们同在的比与他们同在的更多”，又祷告：“耶和华啊，求你开这少年人的眼目，使他能看见”，仆人就看见满山有火车火马（王下 6:16-17）。", en: "Seeing the Aramean army surround the city, the servant was afraid. Elisha said those with us are more than those with them, and prayed, “Yahweh, please open his eyes, that he may see,” and the servant saw the mountain full of horses and chariots of fire (2 Kings 6:16-17)." }
   - q: { zh: "以利沙叫以色列王怎样对待被领到撒马利亚的敌军？", en: "How did Elisha tell the king of Israel to treat the enemy soldiers brought into Samaria?" }
     options:
       - { zh: "在他们面前设摆饮食，让他们回去", en: "Set food and drink before them and let them go home" }

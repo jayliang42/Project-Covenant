@@ -35,11 +35,11 @@ check:
     explain: { zh: "“大卫的子孙”是对弥赛亚的一种称呼。见马可福音 10:47。", en: "“Son of David” was a way of addressing the Messiah. See Mark 10:47." }
   - q: { zh: "巴底买看见以后做了什么？", en: "What did Bartimaeus do after he received his sight?" }
     options:
-      - { zh: "在路上跟随耶稣", en: "Followed Jesus on the way" }
-      - { zh: "回家去了", en: "Went home" }
-      - { zh: "继续坐在路旁讨饭", en: "Went back to begging" }
-    answer: 0
-    explain: { zh: "见马可福音 10:52。", en: "See Mark 10:52." }
+      - { zh: "去圣殿给祭司察看", en: "Went to show himself to the priests" }
+      - { zh: "在路上跟随耶稣", en: "Followed Jesus on the road" }
+      - { zh: "回家去见他的家人", en: "Went home to his family" }
+    answer: 1
+    explain: { zh: "耶稣说“你去吧，你的信救了你”，巴底买立刻看见了，“就在路上跟随耶稣”（可 10:52）。这条路通往耶路撒冷和十字架。", en: "Jesus said, “Go your way. Your faith has made you well,” and immediately Bartimaeus received his sight and followed Jesus on the way (Mark 10:52), the road to Jerusalem and the cross." }
 ---
 
 ## 路旁的呼喊 | A cry by the wayside

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约阿施在耶和华的殿里藏了多少年？", en: "For how many years was Joash hidden in the house of the Lord?" }
     options:
-      - { zh: "六年", en: "Six years" }
       - { zh: "十二年", en: "Twelve years" }
-      - { zh: "四十年", en: "Forty years" }
-    answer: 0
-    explain: { zh: "见列王纪下 11:3。", en: "See 2 Kings 11:3." }
+      - { zh: "六年", en: "Six years" }
+      - { zh: "七年", en: "Seven years" }
+    answer: 1
+    explain: { zh: "亚他利雅剿灭王室，约示巴把婴孩约阿施藏起来，“约阿施和他的乳母藏在耶和华的殿里六年”（王下 11:3）。第七年祭司耶何耶大立他作王，那时他七岁（11:21）。", en: "When Athaliah destroyed the royal family, Jehosheba hid the infant Joash, and he was hidden with his nurse in Yahweh's house six years (2 Kings 11:3). In the seventh year the priest Jehoiada made him king, at age seven (11:21)." }
   - q: { zh: "耶何耶大死后，约阿施做了什么？", en: "What did Joash do after Jehoiada died?" }
     options:
-      - { zh: "听从众首领，离弃了耶和华的殿", en: "He listened to the officials and abandoned the house of the Lord" }
-      - { zh: "继续重修圣殿", en: "He kept repairing the temple" }
-      - { zh: "让位给撒迦利亚", en: "He gave the throne to Zechariah" }
+      - { zh: "听从众首领，离弃耶和华的殿", en: "Listened to the officials and abandoned Yahweh's house" }
+      - { zh: "把圣殿的金银献给亚兰王", en: "Gave the temple gold to the king of Aram" }
+      - { zh: "立耶何耶大的儿子作大祭司", en: "Made Jehoiada's son high priest" }
     answer: 0
-    explain: { zh: "见历代志下 24:17-18。", en: "See 2 Chronicles 24:17-18." }
+    explain: { zh: "耶何耶大在世时，约阿施行耶和华看为正的事，还重修圣殿。耶何耶大死后，他听从犹大的首领，离弃耶和华的殿，事奉偶像（代下 24:17-18），后来竟把劝诫他的耶何耶大之子撒迦利亚用石头打死（24:20-22）。", en: "While Jehoiada lived, Joash did right and repaired the temple. After Jehoiada died, he listened to Judah's officials, abandoned Yahweh's house and served idols (2 Chronicles 24:17-18), and even had Jehoiada's son Zechariah stoned for rebuking him (24:20-22)." }
 ---
 
 ## 藏在殿里的王子 | The prince hidden in the temple

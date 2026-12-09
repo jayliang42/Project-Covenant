@@ -35,11 +35,11 @@ check:
     explain: { zh: "彼得说，田地和价银本来都由他作主（徒 5:4）。问题在于他说谎。", en: "Peter said the land and money were his to decide about (Acts 5:4). The problem was the lie." }
   - q: { zh: "在亚拿尼亚之前，谁卖了田地，把价银放在使徒脚前？", en: "Before Ananias, who sold a field and laid the money at the apostles' feet?" }
     options:
+      - { zh: "亚拿尼亚", en: "Ananias" }
       - { zh: "巴拿巴", en: "Barnabas" }
       - { zh: "司提反", en: "Stephen" }
-      - { zh: "腓利", en: "Philip" }
-    answer: 0
-    explain: { zh: "见使徒行传 4:36-37。", en: "See Acts 4:36-37." }
+    answer: 1
+    explain: { zh: "使徒行传 4:36-37 说，生在塞浦路斯的利未人约瑟，使徒称他为巴拿巴（就是劝慰子），卖了田地，把价银放在使徒脚前。紧接着 5 章，亚拿尼亚和撒非喇也卖田产，却私下留了一部分，又假装全部献上。", en: "Acts 4:36-37 tells of Joseph, a Levite from Cyprus whom the apostles called Barnabas (Son of Encouragement), who sold a field and laid the money at the apostles' feet. Right after, in chapter 5, Ananias and Sapphira sold property, secretly kept part, and pretended to give it all." }
 ---
 
 ## 一心一意的教会 | A church of one heart
