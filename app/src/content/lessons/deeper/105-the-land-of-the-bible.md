@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "为什么圣经说“上”耶路撒冷、“下”耶利哥？", en: "Why does the Bible speak of going “up” to Jerusalem and “down” to Jericho?" }
     options:
-      - { zh: "耶路撒冷在海拔约 750 米的山地上，耶利哥在海平面以下约 250 米", en: "Jerusalem sits in the hills at about 750 metres above sea level, while Jericho lies about 250 metres below it" }
-      - { zh: "耶路撒冷在北边，耶利哥在南边", en: "Jerusalem is to the north and Jericho to the south" }
-      - { zh: "这只是一种客气的说法", en: "It is simply a polite expression" }
-    answer: 0
+      - { zh: "耶路撒冷是首都，耶利哥是乡下", en: "Jerusalem was the capital, Jericho rural" }
+      - { zh: "耶路撒冷在山地，耶利哥低于海平面", en: "Jerusalem is in the hills; Jericho is below sea level" }
+      - { zh: "耶路撒冷在北，耶利哥在南", en: "Jerusalem is north, Jericho south" }
+    answer: 1
     explain: { zh: "两地的高度相差一千米左右，所以好撒马利亚人比喻里的人是“从耶路撒冷下耶利哥去”（路 10:30）。", en: "The two places differ in height by about a thousand metres, which is why the man in the parable of the good Samaritan was “going down from Jerusalem to Jericho” (Luke 10:30)." }
   - q: { zh: "“秋雨春雨”为什么重要？", en: "Why did “the early rain and the latter rain” matter?" }
     options:
-      - { zh: "这片土地没有大河浇灌，庄稼要靠按时的雨水", en: "The land had no great river for irrigation, so crops depended on rain in its season" }
-      - { zh: "因为夏天雨水最多", en: "Because summer was the rainiest season" }
-      - { zh: "它和农业没有关系", en: "It had nothing to do with farming" }
-    answer: 0
+      - { zh: "节期要按下雨的日子来定", en: "Feasts were set by the rains" }
+      - { zh: "没有大河浇灌，庄稼要靠按时的雨水", en: "With no great river, crops depend on timely rain" }
+      - { zh: "雨水能冲走地里的蝗虫", en: "Rain washes away locusts" }
+    answer: 1
     explain: { zh: "见申命记 11:11-14。秋雨在秋天开始耕种的时候下，春雨在收成以前下。", en: "See Deuteronomy 11:11-14. The early rain came in autumn when ploughing began, and the latter rain came before harvest." }
 sources:
   - label: { zh: "死海（维基百科）", en: "Dead Sea (Wikipedia)" }

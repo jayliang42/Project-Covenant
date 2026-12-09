@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "箴言 26:4-5 把两句看似相反的话放在一起，说明什么？", en: "What does Proverbs 26:4-5 show by placing two apparently opposite sayings side by side?" }
     options:
-      - { zh: "箴言讲的是通常的道理，要按具体情况判断哪一句适用", en: "Proverbs describe general patterns, and one must judge which applies in a given situation" }
-      - { zh: "箴言自相矛盾，不可信", en: "Proverbs contradicts itself and cannot be trusted" }
-      - { zh: "永远不要回答愚昧人", en: "Never answer a fool" }
-    answer: 0
+      - { zh: "两句是不同作者的意见", en: "They are two authors' opinions" }
+      - { zh: "要按具体情况判断哪一句适用", en: "One must judge which applies in each case" }
+      - { zh: "后一句取代了前一句", en: "The second replaces the first" }
+    answer: 1
     explain: { zh: "一句说“不要照愚昧人的愚妄话回答他”，另一句说“要照……回答他”。智慧就在于分辨什么时候用哪一句。", en: "One says, “Don't answer a fool according to his folly,” the next, “Answer a fool according to his folly.” Wisdom lies in discerning which fits the moment." }
   - q: { zh: "箴言 25–29 章的标题说这些箴言是谁誊录的？", en: "According to the heading of Proverbs 25–29, who copied these proverbs?" }
     options:
-      - { zh: "犹大王希西家的人", en: "The men of Hezekiah king of Judah" }
-      - { zh: "以斯拉", en: "Ezra" }
-      - { zh: "但以理", en: "Daniel" }
-    answer: 0
+      - { zh: "所罗门的书记", en: "Solomon's scribes" }
+      - { zh: "以斯拉和文士们", en: "Ezra and the scribes" }
+      - { zh: "犹大王希西家的人", en: "The men of Hezekiah, king of Judah" }
+    answer: 2
     explain: { zh: "见箴言 25:1。如果照字面理解，这一部分在主前 8 世纪末整理成集。", en: "See Proverbs 25:1. Taken at face value, this section was compiled in the late eighth century BC." }
 sources:
   - label: { zh: "箴言（维基百科）", en: "Book of Proverbs (Wikipedia)" }

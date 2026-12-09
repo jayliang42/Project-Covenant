@@ -40,10 +40,10 @@ check:
     explain: { zh: "前两个词防止把两性混成一种，后两个词防止把基督分成两个位格。两性的区别不因联合而消失。", en: "The first two words guard against mixing the natures into one; the last two guard against splitting Christ into two persons. The distinction of the natures is not removed by the union." }
   - q: { zh: "希伯来书说，耶稣“凡事该与他的弟兄相同”，为的是什么？", en: "Hebrews says Jesus had to be made like his brothers in all things. For what purpose?" }
     options:
-      - { zh: "为要成为慈悲忠信的大祭司，为百姓的罪献上挽回祭", en: "To become a merciful and faithful high priest and make atonement for the people's sins" }
-      - { zh: "为要证明人可以靠自己成为神", en: "To prove humans can become gods by their own effort" }
-      - { zh: "为要取消旧约", en: "To abolish the Old Testament" }
-    answer: 0
+      - { zh: "证明人可以靠自己的努力胜过罪", en: "To prove people can overcome sin by effort" }
+      - { zh: "向天使显明神的智慧", en: "To display God's wisdom to the angels" }
+      - { zh: "成为慈悲忠信的大祭司，为百姓献挽回祭", en: "To be a merciful and faithful high priest making atonement" }
+    answer: 2
     explain: { zh: "见希伯来书 2:17。4:15 又说，他能体恤我们的软弱，因为他也曾凡事受过试探，只是没有犯罪。", en: "See Hebrews 2:17. Hebrews 4:15 adds that he can sympathize with our weaknesses because he was tempted in every way, yet without sin." }
 sources:
   - label: { zh: "迦克墩会议（大英百科）", en: "Council of Chalcedon (Encyclopaedia Britannica)" }

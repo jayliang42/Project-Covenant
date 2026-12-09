@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "犹大书 14-15 节引用了哪一卷书？", en: "Which book does Jude 14-15 quote?" }
     options:
-      - { zh: "《以诺书》（以诺一书），一部不在旧约里的犹太著作", en: "The Book of Enoch (1 Enoch), a Jewish work not in the Old Testament" }
-      - { zh: "创世记", en: "Genesis" }
-      - { zh: "以赛亚书", en: "Isaiah" }
-    answer: 0
+      - { zh: "所罗门智训", en: "Wisdom of Solomon" }
+      - { zh: "以诺一书", en: "1 Enoch" }
+      - { zh: "禧年书", en: "Jubilees" }
+    answer: 1
     explain: { zh: "犹大书引用以诺一书 1:9，还用了“亚当的七世孙以诺”这个说法。耶柔米说，当时许多人因为这个引用而不接受犹大书。", en: "Jude quotes 1 Enoch 1:9 and uses the phrase “Enoch, the seventh from Adam.” Jerome said many in his day rejected Jude because of this quotation." }
   - q: { zh: "彼得后书 3:16 怎样称呼保罗的书信？", en: "How does 2 Peter 3:16 refer to Paul's letters?" }
     options:
-      - { zh: "把它们和“别的经书”放在一起，算作经书", en: "It places them alongside “the other Scriptures,” counting them as Scripture" }
-      - { zh: "说它们不可信", en: "It says they cannot be trusted" }
-      - { zh: "没有提到保罗", en: "It does not mention Paul" }
-    answer: 0
+      - { zh: "说它们只是私人书信", en: "As private letters only" }
+      - { zh: "说它们比旧约更重要", en: "As more important than the Old Testament" }
+      - { zh: "和别的经书放在一起，算作经书", en: "Alongside “the other Scriptures”" }
+    answer: 2
     explain: { zh: "这是新约里少有的、一卷书把另一部新约著作称为经书的地方。彼得也说，保罗信中“有些难明白的”。", en: "This is one of the rare places where one New Testament book calls another New Testament writing Scripture. Peter also admits that Paul's letters contain “some things that are hard to understand.”" }
 sources:
   - label: { zh: "彼得后书（维基百科）", en: "Second Epistle of Peter (Wikipedia)" }

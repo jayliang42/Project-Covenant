@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "为什么这十二卷书被称为“小”先知书？", en: "Why are these twelve books called the “Minor” Prophets?" }
     options:
-      - { zh: "因为篇幅比以赛亚书、耶利米书等短，和重要性无关", en: "Because they are shorter than Isaiah, Jeremiah, and the others; it has nothing to do with importance" }
-      - { zh: "因为它们没有那么重要", en: "Because they matter less" }
-      - { zh: "因为作者都很年轻", en: "Because their authors were young" }
-    answer: 0
+      - { zh: "作者都是乡下的牧人", en: "Their authors were rural shepherds" }
+      - { zh: "它们写成的时间比较晚", en: "They were written later" }
+      - { zh: "篇幅比较短，和重要性无关", en: "They are shorter, not less important" }
+    answer: 2
     explain: { zh: "奥古斯丁用“小先知”称呼这十二卷较短的书，和以赛亚书、耶利米书、以西结书、但以理书这四卷较长的书对照。", en: "Augustine used “minor prophets” for these twelve shorter books, in contrast to the four longer books of Isaiah, Jeremiah, Ezekiel, and Daniel." }
   - q: { zh: "保罗在罗马书 1:17 引用的“义人必因信得生”出自哪一卷？", en: "Paul's quotation in Romans 1:17, “The righteous shall live by faith,” comes from which book?" }
     options:

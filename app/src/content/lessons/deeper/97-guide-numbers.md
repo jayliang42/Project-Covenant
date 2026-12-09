@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "以色列人为什么在旷野漂流四十年？", en: "Why did Israel wander in the wilderness for forty years?" }
     options:
-      - { zh: "探子回来报恶信，百姓不肯进迦南，那一代人就不能进去", en: "After the spies' bad report the people refused to enter Canaan, so that generation was barred from entering" }
-      - { zh: "因为迷路了", en: "Because they got lost" }
-      - { zh: "因为法老追赶他们", en: "Because Pharaoh was chasing them" }
-    answer: 0
+      - { zh: "百姓在西奈山拜金牛犊", en: "The people worshiped the golden calf at Sinai" }
+      - { zh: "百姓听信恶信，不肯进迦南", en: "The people believed the bad report and refused to enter" }
+      - { zh: "摩西在米利巴击打磐石", en: "Moses struck the rock at Meribah" }
+    answer: 1
     explain: { zh: "见民数记 13–14 章。只有约书亚和迦勒说那地是美地，劝百姓不要害怕。", en: "See Numbers 13–14. Only Joshua and Caleb said the land was good and urged the people not to fear." }
   - q: { zh: "耶稣怎样引用民数记 21 章铜蛇的故事？", en: "How did Jesus use the story of the bronze serpent in Numbers 21?" }
     options:
-      - { zh: "“摩西在旷野怎样举蛇，人子也必照样被举起来”", en: "“As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up”" }
-      - { zh: "他说铜蛇是偶像", en: "He called the serpent an idol" }
-      - { zh: "他没有提到", en: "He never mentioned it" }
+      - { zh: "人子也必照样被举起来", en: "So must the Son of Man be lifted up" }
+      - { zh: "铜蛇后来被希西家打碎", en: "Hezekiah later broke the bronze serpent" }
+      - { zh: "仰望铜蛇就像仰望律法", en: "Looking at the serpent is like looking to the law" }
     answer: 0
     explain: { zh: "见约翰福音 3:14。紧接着就是“神爱世人”（约 3:16）。", en: "See John 3:14. It is followed immediately by “For God so loved the world” (John 3:16)." }
 sources:

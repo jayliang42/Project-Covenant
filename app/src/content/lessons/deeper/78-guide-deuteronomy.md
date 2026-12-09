@@ -40,11 +40,11 @@ check:
     explain: { zh: "马太福音 4:4、7、10 分别引用申命记 8:3、6:16、6:13。耶稣用以色列在旷野学的功课，回答在旷野的试探。", en: "Matthew 4:4, 7, and 10 quote Deuteronomy 8:3, 6:16, and 6:13. Jesus answered temptation in the wilderness with the lessons Israel learned in the wilderness." }
   - q: { zh: "“申命记”这个名字是什么意思？", en: "What does the name “Deuteronomy” mean?" }
     options:
-      - { zh: "希腊文意思是“第二次的律法”，因为摩西再次向新一代讲述律法", en: "Greek for “second law,” because Moses restates the law to a new generation" }
-      - { zh: "“诸王的书”", en: "“Book of the kings”" }
-      - { zh: "“歌中的歌”", en: "“Song of songs”" }
-    answer: 0
-    explain: { zh: "希伯来文书名是“这些话”（Devarim），取自第一节。中文“申命”也有“重申命令”的意思。", en: "The Hebrew title is Devarim, “words,” from the first verse. The Chinese name likewise means “restating the commands.”" }
+      - { zh: "这些是名字", en: "These are the names" }
+      - { zh: "第二次的律法", en: "Second law" }
+      - { zh: "在旷野里", en: "In the wilderness" }
+    answer: 1
+    explain: { zh: "“申命记”来自希腊文书名 Deuteronomion，意思是“第二次的律法”，因为摩西向新一代重述律法。希伯来文书名是“这些话”（Devarim），取自第一节。“在旷野里”是民数记的希伯来文书名，“这些是名字”是出埃及记的。", en: "“Deuteronomy” comes from the Greek Deuteronomion, “second law,” as Moses restates the law to a new generation. The Hebrew title is Devarim, “words,” from the first verse. “In the wilderness” is the Hebrew title of Numbers; “These are the names,” of Exodus." }
 further:
   - label: { zh: "圣经中的约", en: "Covenants of the Bible" }
     path: Bible_Timeline/Bible_Covenants_Bilingual.md

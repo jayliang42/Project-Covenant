@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "奥古斯丁对说谎的看法是什么？", en: "What was Augustine's view of lying?" }
     options:
-      - { zh: "说谎总是错的，即使为了救一个无辜的人", en: "Lying is always wrong, even to save an innocent life" }
-      - { zh: "只要动机好，说谎都可以", en: "Any lie is fine if the motive is good" }
-      - { zh: "他没有讨论过这个问题", en: "He never discussed the question" }
-    answer: 0
+      - { zh: "为了救无辜的人可以说谎", en: "Lying is allowed to save the innocent" }
+      - { zh: "只有对敌人说谎才可以", en: "Lying is permitted only to enemies" }
+      - { zh: "说谎总是错的，即使为了救人", en: "Lying is always wrong, even to save someone" }
+    answer: 2
     explain: { zh: "奥古斯丁认为每一个谎言都是罪，只是罪责轻重不同。阿奎那也认为基督徒不可说谎。朋霍费尔则认为，为了从凶手手中救朋友，可以说谎，但无论怎样选择都带着罪疚。", en: "Augustine held that every lie is a sin, though some are more blameworthy than others. Aquinas also held that Christians may never lie. Bonhoeffer held that one should lie to save a friend from a murderer, though either choice carried guilt." }
   - q: { zh: "箴言 26:20 怎样描写传闲话？", en: "How does Proverbs 26:20 describe gossip?" }
     options:
-      - { zh: "火缺了柴就必熄灭；无人传舌，争竞便止息", en: "For lack of wood a fire goes out; without gossip, a quarrel dies down" }
-      - { zh: "传闲话可以增进感情", en: "Gossip builds friendship" }
-      - { zh: "传闲话没有坏处", en: "Gossip does no harm" }
-    answer: 0
+      - { zh: "传闲话的人要被逐出城门", en: "The gossip shall be driven from the gate" }
+      - { zh: "火缺了柴就熄灭，无人传舌争竞便止息", en: "Without wood the fire goes out; without gossip quarrels cease" }
+      - { zh: "传舌的人终必自己跌倒", en: "The gossip will fall in the end" }
+    answer: 1
     explain: { zh: "箴言 18:8 也说：“传舌人的言语如同美食，深入人的心腹。”闲话好听，所以容易传开。", en: "Proverbs 18:8 adds, “The words of a gossip are like dainty morsels: they go down into a person's innermost parts.” Gossip is tasty, which is why it spreads." }
 sources:
   - label: { zh: "基督教对说谎的看法（维基百科）", en: "Christian views on lying (Wikipedia)" }

@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "保罗三次求神挪去身上的“刺”，神怎样回答？", en: "When Paul asked God three times to remove his “thorn,” how did God answer?" }
     options:
-      - { zh: "“我的恩典够你用的，因为我的能力是在人的软弱上显得完全”", en: "“My grace is sufficient for you, for my power is made perfect in weakness”" }
-      - { zh: "立刻把刺挪去了", en: "He removed it at once" }
-      - { zh: "责备保罗信心不够", en: "He rebuked Paul for weak faith" }
-    answer: 0
+      - { zh: "等你完成使命，我必挪去", en: "I will remove it when your work is done" }
+      - { zh: "我的恩典够你用的", en: "My grace is sufficient for you" }
+      - { zh: "你若有信心，刺就会挪去", en: "With faith, the thorn will be removed" }
+    answer: 1
     explain: { zh: "见哥林多后书 12:8-9。保罗接着说：“我什么时候软弱，什么时候就刚强了”（林后 12:10）。这根“刺”具体是什么，经文没有说，解经家有很多猜测。", en: "See 2 Corinthians 12:8-9. Paul goes on, “When I am weak, then am I strong” (2 Corinthians 12:10). The text does not say what the thorn was, and interpreters have offered many guesses." }
   - q: { zh: "哥林多后书 8–9 章主要讲什么？", en: "What do 2 Corinthians 8–9 mainly concern?" }
     options:

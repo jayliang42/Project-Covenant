@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "以斯帖记的希伯来文本有什么特别的地方？", en: "What is unusual about the Hebrew text of Esther?" }
     options:
-      - { zh: "从头到尾没有明确提到神；希腊文译本加的段落里才有向神的祷告", en: "It never explicitly mentions God; prayers to God appear only in passages added in the Greek version" }
-      - { zh: "它是用希腊文写的", en: "It was written in Greek" }
-      - { zh: "它没有讲任何节期", en: "It mentions no festival" }
-    answer: 0
+      - { zh: "它是用亚兰文写的", en: "It was written in Aramaic" }
+      - { zh: "它只记载了波斯王的法令", en: "It records only Persian decrees" }
+      - { zh: "从头到尾没有明确提到神", en: "It never explicitly mentions God" }
+    answer: 2
     explain: { zh: "希伯来圣经里只有以斯帖记和雅歌没有明确提到神。七十士译本里的以斯帖记有一些增补，包括末底改和以斯帖的祷告；天主教和东正教把这些增补算作次经或第二正典。", en: "Esther and the Song of Songs are the only books of the Hebrew Bible that do not explicitly mention God. The Septuagint version of Esther includes additions, among them prayers of Mordecai and Esther; Catholic and Orthodox churches count these as deuterocanonical." }
   - q: { zh: "犹太人在哪个节期诵读路得记？", en: "At which festival do Jews read the book of Ruth?" }
     options:
-      - { zh: "七七节（五旬节）", en: "Shavuot (the Feast of Weeks)" }
-      - { zh: "逾越节", en: "Passover" }
       - { zh: "普珥节", en: "Purim" }
-    answer: 0
+      - { zh: "七七节（五旬节）", en: "Shavuot (Pentecost)" }
+      - { zh: "住棚节", en: "Sukkot (Booths)" }
+    answer: 1
     explain: { zh: "路得的故事发生在大麦和小麦收割的时候，七七节正是收割的节期。普珥节读的是以斯帖记。", en: "Ruth's story takes place during the barley and wheat harvests, and Shavuot is a harvest festival. Esther is read at Purim." }
 further:
   - label: { zh: "圣经节期", en: "Feasts of the Bible" }

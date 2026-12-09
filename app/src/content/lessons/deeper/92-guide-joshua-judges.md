@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "士师记反复出现的循环是什么？", en: "What cycle recurs in Judges?" }
     options:
-      - { zh: "离开神 → 受欺压 → 呼求 → 神兴起士师拯救 → 又离开神", en: "Turning from God → oppression → crying out → God raises a judge to save → turning away again" }
-      - { zh: "百姓一直忠心", en: "The people stay faithful throughout" }
-      - { zh: "每一位士师都作了王", en: "Every judge became king" }
+      - { zh: "离开神，受欺压，呼求，得救，又离开", en: "Turning away, oppression, crying out, rescue, relapse" }
+      - { zh: "打仗，得胜，分地，立王", en: "War, victory, land allotment, kingship" }
+      - { zh: "被掳，悔改，归回，重建", en: "Exile, repentance, return, rebuilding" }
     answer: 0
     explain: { zh: "士师记 2:18-19 概括了这个循环。书的最后几章越来越黑暗，反复说“那时，以色列中没有王”。", en: "Judges 2:18-19 summarizes the cycle. The book's last chapters grow darker and darker, repeating, “In those days there was no king in Israel.”" }
   - q: { zh: "约书亚记本身怎样描写占领迦南的程度？", en: "How does Joshua itself describe the extent of the conquest?" }
     options:
-      - { zh: "既说神的应许都应验了，也说“还有许多未得之地”", en: "It says God's promises were fulfilled, and also that “there remains yet very much land to be possessed”" }
-      - { zh: "说所有迦南人都离开了", en: "It says all the Canaanites left" }
-      - { zh: "没有提到这个问题", en: "It does not address the question" }
-    answer: 0
+      - { zh: "说迦南人全部被赶出", en: "That all Canaanites were driven out" }
+      - { zh: "说以色列人一块地也没有得到", en: "That Israel gained no land at all" }
+      - { zh: "既说应许都应验了，也说还有许多未得之地", en: "Both that the promises were fulfilled and that much land remained" }
+    answer: 2
     explain: { zh: "见约书亚记 13:1 和 21:45。士师记 1 章也列出许多没有被赶出的迦南城邑。", en: "See Joshua 13:1 and 21:45. Judges 1 also lists many Canaanite towns that were not driven out." }
 sources:
   - label: { zh: "约书亚记（维基百科）", en: "Book of Joshua (Wikipedia)" }

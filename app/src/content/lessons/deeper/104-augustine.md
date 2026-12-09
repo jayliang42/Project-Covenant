@@ -23,17 +23,17 @@ reflect:
 check:
   - q: { zh: "奥古斯丁归信的时候读到的是哪一段经文？", en: "Which passage did Augustine read at his conversion?" }
     options:
-      - { zh: "罗马书 13:13-14，“总要披戴主耶稣基督”", en: "Romans 13:13-14, “put on the Lord Jesus Christ”" }
-      - { zh: "约翰福音 3:16", en: "John 3:16" }
-      - { zh: "诗篇 23 篇", en: "Psalm 23" }
-    answer: 0
+      - { zh: "约翰福音 1:14", en: "John 1:14" }
+      - { zh: "罗马书 13:13-14", en: "Romans 13:13-14" }
+      - { zh: "罗马书 1:17", en: "Romans 1:17" }
+    answer: 1
     explain: { zh: "他说听见一个孩子的声音说“拿起来读”，就打开保罗书信，读到了这一段。", en: "He said he heard a child's voice saying “take up and read,” opened a book of Paul's letters, and read this passage." }
   - q: { zh: "《上帝之城》是在什么背景下写的？", en: "What prompted the City of God?" }
     options:
-      - { zh: "410 年罗马城被西哥特人攻破，有人把这归咎于基督教", en: "The sack of Rome by the Visigoths in 410, which some blamed on Christianity" }
-      - { zh: "宗教改革", en: "The Reformation" }
-      - { zh: "尼西亚会议", en: "The Council of Nicaea" }
-    answer: 0
+      - { zh: "伯拉纠关于恩典的争论", en: "The Pelagian controversy over grace" }
+      - { zh: "410 年罗马城被攻破，有人归咎基督教", en: "Rome's sack in 410, blamed on Christianity" }
+      - { zh: "北非多纳徒派引起的教会分裂", en: "The Donatist schism in North Africa" }
+    answer: 1
     explain: { zh: "奥古斯丁写这本书，是要重建信徒的信心。他区分了“地上之城”和“上帝之城”。", en: "Augustine wrote it to restore the confidence of his fellow Christians. He distinguished the earthly city from the City of God." }
 sources:
   - label: { zh: "奥古斯丁（大英百科）", en: "Saint Augustine (Encyclopaedia Britannica)" }

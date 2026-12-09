@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "以西结书 10 章和 43 章分别讲到神的荣耀怎样？", en: "What do Ezekiel 10 and 43 say about God's glory?" }
     options:
-      - { zh: "10 章荣耀离开了圣殿，43 章荣耀回到新的圣殿", en: "In chapter 10 the glory leaves the temple; in chapter 43 it returns to a new temple" }
-      - { zh: "两章都说荣耀从来没有离开", en: "Both say the glory never left" }
-      - { zh: "两章都没有提到荣耀", en: "Neither mentions the glory" }
-    answer: 0
+      - { zh: "10 章荣耀降临，43 章荣耀离开", en: "Glory comes in 10 and leaves in 43" }
+      - { zh: "两章都讲荣耀降在巴比伦", en: "Both describe glory over Babylon" }
+      - { zh: "10 章荣耀离开，43 章荣耀回来", en: "Glory leaves in 10 and returns in 43" }
+    answer: 2
     explain: { zh: "这是全书的一条主线。全书最后一句说，这城的名字要称为“耶和华的所在”（结 48:35）。", en: "This is one of the book's main threads. Its final sentence says the city's name shall be “Yahweh is there” (Ezekiel 48:35)." }
   - q: { zh: "以西结书 34 章说神要亲自做什么？", en: "What does Ezekiel 34 say God himself will do?" }
     options:
-      - { zh: "亲自寻找他的羊，并立“我的仆人大卫”作牧人", en: "Search for his sheep himself, and set up “my servant David” as shepherd" }
-      - { zh: "亲自建造巴比伦", en: "Build Babylon himself" }
-      - { zh: "废除安息日", en: "Abolish the Sabbath" }
-    answer: 0
+      - { zh: "把羊群交给祭司看管", en: "Give the flock to the priests" }
+      - { zh: "惩罚所有走迷的羊", en: "Punish every straying sheep" }
+      - { zh: "亲自寻找他的羊，立大卫作牧人", en: "Seek his sheep himself and set David as shepherd" }
+    answer: 2
     explain: { zh: "见以西结书 34:11、23。耶稣说“我是好牧人”（约 10:11），常被看作和这段经文有关。", en: "See Ezekiel 34:11, 23. Jesus' words “I am the good shepherd” (John 10:11) are often linked with this passage." }
 further:
   - label: { zh: "分裂王国至归回：帝国史料与逐事件对照", en: "Divided Kingdom to Return: Imperial Sources and Event Comparison" }

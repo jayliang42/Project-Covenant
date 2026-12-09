@@ -33,18 +33,18 @@ reflect:
 check:
   - q: { zh: "在古代近东，“形像”这个词常和什么连在一起？", en: "In the ancient Near East, what was the word “image” often connected with?" }
     options:
-      - { zh: "君王的像，代表君王在某地的权柄；有些君王也被称为神的形像", en: "Statues of kings, representing their authority in a place; some kings were also called the image of a god" }
-      - { zh: "镜子", en: "Mirrors" }
-      - { zh: "农具", en: "Farm tools" }
-    answer: 0
+      - { zh: "家中供奉的祖先牌位", en: "Ancestral tablets at home" }
+      - { zh: "君王的像，代表君王的权柄", en: "A king's statue representing his rule" }
+      - { zh: "祭司穿的圣衣", en: "Priestly garments" }
+    answer: 1
     explain: { zh: "例如主前 9 世纪叙利亚的一座王像上的铭文，就用了和“形像”“样式”同源的亚兰文词。创世记却说每一个人，男人和女人，都是照着神的形像造的。", en: "A 9th-century BC royal statue from Syria, for example, bears an inscription using Aramaic words related to “image” and “likeness.” Genesis says instead that every human being, male and female, is made in God's image." }
   - q: { zh: "新约说谁是“那不能看见之神的像”？", en: "Whom does the New Testament call “the image of the invisible God”?" }
     options:
       - { zh: "基督", en: "Christ" }
+      - { zh: "亚当", en: "Adam" }
       - { zh: "摩西", en: "Moses" }
-      - { zh: "圣殿", en: "The temple" }
     answer: 0
-    explain: { zh: "见歌罗西书 1:15，也参看哥林多后书 4:4 和希伯来书 1:3。", en: "See Colossians 1:15; compare 2 Corinthians 4:4 and Hebrews 1:3." }
+    explain: { zh: "歌罗西书 1:15 说基督“是那不能看见之神的像，是首生的，在一切被造的以先”，哥林多后书 4:4 和希伯来书 1:3 也有相似的话。亚当是照着神的形像被造的（创 1:27），基督本身就是神的像，人借着他看见神。", en: "Colossians 1:15 says Christ “is the image of the invisible God, the firstborn of all creation”; 2 Corinthians 4:4 and Hebrews 1:3 say similar things. Adam was made in God's image (Genesis 1:27); Christ is himself God's image, through whom people see God." }
 sources:
   - label: { zh: "神的形像（维基百科）", en: "Image of God (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Image_of_God"

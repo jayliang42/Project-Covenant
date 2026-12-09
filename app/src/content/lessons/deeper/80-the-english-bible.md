@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "丁道尔的英文新约和威克里夫圣经最大的不同是什么？", en: "What was the main difference between Tyndale's New Testament and the Wycliffe Bible?" }
     options:
-      - { zh: "丁道尔直接从希腊文、希伯来文翻译，而且是印刷的；威克里夫圣经从拉丁文译，是手抄的", en: "Tyndale translated directly from Greek and Hebrew and was printed; the Wycliffe Bible was translated from Latin and copied by hand" }
-      - { zh: "丁道尔只译了旧约", en: "Tyndale translated only the Old Testament" }
-      - { zh: "两者没有不同", en: "There was no difference" }
+      - { zh: "丁道尔从原文翻译并印刷，威克里夫从拉丁文、手抄", en: "Tyndale translated from originals and printed; Wycliffe from Latin, by hand" }
+      - { zh: "丁道尔从拉丁文翻译，威克里夫从希腊文翻译", en: "Tyndale from Latin, Wycliffe from Greek" }
+      - { zh: "两人都从原文翻译，只是年代不同", en: "Both from originals, only at different dates" }
     answer: 0
     explain: { zh: "威克里夫圣经约在 1382–1395 年间从拉丁文武加大译本翻译。丁道尔的新约 1526 年在德国沃尔姆斯印刷，是最早直接从原文翻译的英文圣经之一。", en: "The Wycliffe Bible was translated from the Latin Vulgate around 1382–1395. Tyndale's New Testament was printed at Worms in Germany in 1526 and was among the first English Scriptures translated directly from the original languages." }
   - q: { zh: "中文和合本（1919）和英文圣经有什么关系？", en: "How is the Chinese Union Version (1919) connected with the English Bible?" }
     options:
-      - { zh: "和合本以英文《修订本》（新约 1881，旧约 1885）为基础，再用原文核对", en: "It took the English Revised Version (NT 1881, OT 1885) as its base and checked it against the original languages" }
-      - { zh: "和合本是从钦定本直接翻译的", en: "It was translated directly from the King James Version" }
-      - { zh: "两者没有关系", en: "They are unrelated" }
-    answer: 0
+      - { zh: "直接从钦定本逐字翻译", en: "Translated word for word from the King James" }
+      - { zh: "从拉丁文武加大译本翻译", en: "Translated from the Latin Vulgate" }
+      - { zh: "以英文《修订本》为基础，再用原文核对", en: "Based on the English Revised Version, checked against the originals" }
+    answer: 2
     explain: { zh: "英文《修订本》是钦定本的修订版。“圣经怎样来到中文世界”一课有更多介绍。", en: "The English Revised Version was a revision of the King James Version. The lesson on how the Bible came into Chinese says more." }
 sources:
   - label: { zh: "威克里夫圣经（维基百科）", en: "Wycliffe's Bible (Wikipedia)" }

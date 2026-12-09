@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "腓利门书里，保罗为谁求情？", en: "In Philemon, for whom does Paul plead?" }
     options:
-      - { zh: "阿尼西谋，一个从腓利门家里离开、后来在保罗那里信了主的奴隶", en: "Onesimus, a slave who had left Philemon's household and later came to faith through Paul" }
-      - { zh: "提摩太", en: "Timothy" }
-      - { zh: "腓利门的儿子", en: "Philemon's son" }
+      - { zh: "逃离腓利门、后来信主的奴隶阿尼西谋", en: "Onesimus, a slave who left Philemon and came to faith" }
+      - { zh: "被关在歌罗西的同工以巴弗", en: "Epaphras, imprisoned in Colossae" }
+      - { zh: "腓利门的儿子亚基布", en: "Archippus, Philemon's son" }
     answer: 0
     explain: { zh: "保罗称阿尼西谋为“我在捆锁中所生的儿子”（门 10）。“阿尼西谋”这个名字意思是“有益处”，保罗用这个字说：“他从前与你没有益处，但如今与你我都有益处”（门 11）。", en: "Paul calls Onesimus “my child, whom I have become the father of in my chains” (Philemon 10). The name Onesimus means “useful,” and Paul plays on it: “who once was useless to you, but now is useful to you and to me” (Philemon 11)." }
   - q: { zh: "2011 年英国新约学会对歌罗西书作者的调查结果大致是怎样的？", en: "Roughly what did a 2011 survey at the British New Testament Conference find about the authorship of Colossians?" }
     options:
-      - { zh: "约一半学者认为是保罗所写，约六分之一认为不是，约三分之一不确定", en: "About half considered it Pauline, about a sixth did not, and about a third were unsure" }
-      - { zh: "所有学者都认为不是保罗写的", en: "All scholars rejected Pauline authorship" }
-      - { zh: "没有人讨论这个问题", en: "No one discusses the question" }
+      - { zh: "约一半认为是保罗，约三分之一不确定", en: "About half said Paul; about a third unsure" }
+      - { zh: "绝大多数认为是保罗", en: "A large majority said Paul" }
+      - { zh: "绝大多数认为不是保罗", en: "A large majority said not Paul" }
     answer: 0
     explain: { zh: "在 109 位学者中，56 位认为是保罗所写，17 位认为不是，36 位不确定。", en: "Of 109 scholars, 56 favoured Pauline authorship, 17 rejected it, and 36 were uncertain." }
 sources:

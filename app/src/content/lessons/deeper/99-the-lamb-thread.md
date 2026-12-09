@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "先知们怎样批评以色列的献祭？", en: "How did the prophets criticize Israel's sacrifices?" }
     options:
-      - { zh: "神不要没有怜悯和悔改的献祭：“我喜爱良善，不喜爱祭祀”", en: "God does not want sacrifice without mercy and repentance: “I desire mercy, and not sacrifice”" }
-      - { zh: "献祭本身是坏事", en: "Sacrifice itself is evil" }
-      - { zh: "应该献更多的祭", en: "More sacrifices should be offered" }
+      - { zh: "没有怜悯和悔改的献祭神不喜悦", en: "God does not want sacrifice without mercy and repentance" }
+      - { zh: "献祭只能在耶路撒冷进行", en: "Sacrifice must be only in Jerusalem" }
+      - { zh: "献祭的牲畜不够完美", en: "The animals offered were imperfect" }
     answer: 0
     explain: { zh: "见何西阿书 6:6、诗篇 51:17。耶稣两次引用何西阿书这句话（太 9:13；12:7）。", en: "See Hosea 6:6 and Psalm 51:17. Jesus quoted Hosea's words twice (Matthew 9:13; 12:7)." }
   - q: { zh: "希伯来书怎样看旧约的献祭？", en: "How does Hebrews view the Old Testament sacrifices?" }
     options:
-      - { zh: "公牛和山羊的血不能除罪；基督只一次献上自己的身体，就使人成圣", en: "The blood of bulls and goats cannot take away sins; Christ offered his body once for all, and we are sanctified" }
-      - { zh: "旧约的献祭要永远继续", en: "Old Testament sacrifice must continue forever" }
-      - { zh: "希伯来书没有提到献祭", en: "Hebrews does not mention sacrifice" }
+      - { zh: "牛羊的血不能除罪，基督一次献上自己", en: "Animal blood cannot remove sin; Christ offered himself once" }
+      - { zh: "旧约的献祭仍要每年继续", en: "Old Testament sacrifices continue yearly" }
+      - { zh: "献祭只是犹太人的风俗", en: "Sacrifice was only a Jewish custom" }
     answer: 0
     explain: { zh: "见希伯来书 10:4、10。“逐卷导读：利未记”和“逐卷导读：希伯来书”两课有更多介绍。", en: "See Hebrews 10:4, 10. The book guides to Leviticus and Hebrews say more." }
 sources:

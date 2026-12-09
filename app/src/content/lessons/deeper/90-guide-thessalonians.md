@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "帖撒罗尼迦的信徒为什么忧伤？保罗怎样回答？", en: "Why were the Thessalonian believers grieving, and how did Paul answer?" }
     options:
-      - { zh: "他们担心已经去世的信徒会错过主的再来；保罗说在基督里死了的人必先复活，大家要和主永远同在", en: "They feared believers who had died would miss the Lord's return; Paul said the dead in Christ will rise first and all will be with the Lord forever" }
-      - { zh: "他们没有钱建教堂", en: "They had no money to build a church" }
-      - { zh: "他们找不到圣经", en: "They could not find a Bible" }
-    answer: 0
+      - { zh: "担心受逼迫会失去救恩；保罗说必蒙保守", en: "They feared losing salvation; Paul said they were kept" }
+      - { zh: "担心去世的信徒错过主再来；保罗说死人必先复活", en: "They feared the dead would miss Christ's return; Paul said the dead rise first" }
+      - { zh: "担心主再来的日期已经过了；保罗说还没到", en: "They feared the day had passed; Paul said not yet" }
+    answer: 1
     explain: { zh: "见帖撒罗尼迦前书 4:13-18。保罗的结论是：“你们当用这些话彼此劝慰。”关于主再来的不同理解，“基督再来和‘千禧年’”一课有介绍。", en: "See 1 Thessalonians 4:13-18. Paul concludes, “Therefore comfort one another with these words.” The lesson on the return of Christ and the millennium introduces different understandings." }
   - q: { zh: "帖撒罗尼迦后书 3:10 说：“若有人不肯做工，就不可吃饭。”这句话针对的是什么情况？", en: "2 Thessalonians 3:10 says, “If anyone is not willing to work, don't let him eat.” What situation does it address?" }
     options:
-      - { zh: "教会里有人不肯做工，靠别人生活", en: "Some in the church refused to work and lived off others" }
-      - { zh: "没有能力工作的病人", en: "Sick people unable to work" }
-      - { zh: "寡妇和孤儿", en: "Widows and orphans" }
-    answer: 0
+      - { zh: "有人因为信主失了工作", en: "Some lost jobs for their faith" }
+      - { zh: "有人不肯做工，靠别人生活", en: "Some refused to work and lived off others" }
+      - { zh: "有人生病不能做工", en: "Some were too ill to work" }
+    answer: 1
     explain: { zh: "经文说的是“不肯”做工的人，不是不能做工的人。保罗自己也“昼夜做工”，免得叫人受累（帖前 2:9）。", en: "The verse speaks of those “not willing” to work, not those unable to. Paul himself worked “night and day” so as not to burden anyone (1 Thessalonians 2:9)." }
 sources:
   - label: { zh: "帖撒罗尼迦前书（维基百科）", en: "First Epistle to the Thessalonians (Wikipedia)" }

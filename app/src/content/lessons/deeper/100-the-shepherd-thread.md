@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "以西结书 34 章为什么责备以色列的牧人？", en: "Why does Ezekiel 34 rebuke the shepherds of Israel?" }
     options:
-      - { zh: "他们只知牧养自己，不照顾群羊；神就应许要亲自寻找他的羊", en: "They fed only themselves and did not care for the flock, so God promises to search for his sheep himself" }
-      - { zh: "他们养的羊太少", en: "They kept too few sheep" }
-      - { zh: "他们不肯放羊，要去打仗", en: "They refused to keep sheep and wanted to go to war" }
+      - { zh: "他们只知牧养自己，不照顾群羊", en: "They fed themselves and neglected the flock" }
+      - { zh: "他们让羊群走得太远", en: "They let the flock roam too far" }
+      - { zh: "他们向羊群收取太多的羊毛", en: "They took too much wool from the flock" }
     answer: 0
     explain: { zh: "见以西结书 34:2、11。这里的“牧人”指以色列的君王和领袖。神还应许要立“我的仆人大卫”作他们的牧人（结 34:23）。", en: "See Ezekiel 34:2, 11. The “shepherds” here are Israel's kings and leaders. God also promises to set up “my servant David” as their shepherd (Ezekiel 34:23)." }
   - q: { zh: "耶稣说好牧人和雇工有什么不同？", en: "How does Jesus say the good shepherd differs from a hired hand?" }
     options:
-      - { zh: "好牧人为羊舍命；雇工看见狼来，就撇下羊逃走", en: "The good shepherd lays down his life for the sheep; the hired hand sees the wolf coming and runs away" }
-      - { zh: "好牧人的羊比较多", en: "The good shepherd has more sheep" }
-      - { zh: "没有什么不同", en: "There is no difference" }
-    answer: 0
+      - { zh: "好牧人不让羊离开羊圈", en: "The good shepherd keeps sheep in the fold" }
+      - { zh: "好牧人为羊舍命，雇工见狼就逃", en: "The good shepherd dies for the sheep; the hired hand flees" }
+      - { zh: "好牧人认得每一只羊的数目", en: "The good shepherd counts every sheep" }
+    answer: 1
     explain: { zh: "见约翰福音 10:11-13。耶稣又说：“我认识我的羊，我的羊也认识我”（约 10:14）。", en: "See John 10:11-13. Jesus also says, “I know my own, and I'm known by my own” (John 10:14)." }
 sources:
   - label: { zh: "汉谟拉比法典（约翰斯英译，Online Library of Liberty）", en: "The Code of Hammurabi (Johns translation, Online Library of Liberty)" }

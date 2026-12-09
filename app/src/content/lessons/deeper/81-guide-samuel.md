@@ -40,9 +40,9 @@ check:
     explain: { zh: "见撒母耳记上 15:22。扫罗留下了神吩咐要毁灭的东西，又说是为了献祭。", en: "See 1 Samuel 15:22. Saul kept what God had commanded to be destroyed, then claimed it was for sacrifice." }
   - q: { zh: "撒母耳记下 7 章神给大卫的应许是什么？", en: "What did God promise David in 2 Samuel 7?" }
     options:
-      - { zh: "他的后裔要接续他的位，他的家和国必永远坚立", en: "His offspring would succeed him, and his house and kingdom would be established forever" }
-      - { zh: "他永远不会犯罪", en: "He would never sin" }
+      - { zh: "他的家和国必永远坚立", en: "His house and kingdom would stand forever" }
       - { zh: "他会亲自建造圣殿", en: "He would build the temple himself" }
+      - { zh: "他一生不会再有战争", en: "He would never face war again" }
     answer: 0
     explain: { zh: "神说建殿的是大卫的后裔（撒下 7:12-13）。新约称耶稣为“大卫的子孙”，把这应许和耶稣连在一起。", en: "God said David's offspring would build the house (2 Samuel 7:12-13). The New Testament calls Jesus “the son of David,” linking this promise to him." }
 further:

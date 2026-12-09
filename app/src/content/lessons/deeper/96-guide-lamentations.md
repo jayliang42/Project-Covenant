@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "耶利米哀歌的前四章有什么特别的形式？", en: "What special form do the first four chapters of Lamentations have?" }
     options:
-      - { zh: "按希伯来文二十二个字母的顺序排列；第 3 章每个字母有三节，共 66 节", en: "They follow the 22 letters of the Hebrew alphabet; chapter 3 has three verses per letter, 66 in all" }
-      - { zh: "都是散文", en: "They are all prose" }
-      - { zh: "都是对话", en: "They are all dialogues" }
+      - { zh: "按希伯来字母顺序排列的离合诗", en: "Acrostics following the Hebrew alphabet" }
+      - { zh: "每章都是一问一答的对话", en: "Each chapter a dialogue of question and answer" }
+      - { zh: "每章都以同一句话开头和结尾", en: "Each chapter opens and closes with the same line" }
     answer: 0
     explain: { zh: "第 5 章不是字母诗，但仍然是 22 行。中文和英文译本看不出这个形式，但可以从节数看出来。", en: "Chapter 5 is not an acrostic, though it still has 22 lines. Chinese and English translations cannot show the form, but the verse counts reveal it." }
   - q: { zh: "犹太人在哪一天诵读耶利米哀歌？", en: "On which day do Jews read Lamentations?" }
     options:
-      - { zh: "阿布月初九（Tisha B'Av），纪念两次圣殿被毁的禁食日", en: "Tisha B'Av, the fast day mourning the destruction of both temples" }
-      - { zh: "逾越节", en: "Passover" }
-      - { zh: "住棚节", en: "Tabernacles" }
-    answer: 0
+      - { zh: "赎罪日", en: "Yom Kippur" }
+      - { zh: "普珥节", en: "Purim" }
+      - { zh: "阿布月初九", en: "Tisha B'Av" }
+    answer: 2
     explain: { zh: "耶利米哀歌和路得记、以斯帖记、雅歌、传道书合称“五小卷”，各在不同的日子诵读。", en: "Lamentations, with Ruth, Esther, the Song of Songs, and Ecclesiastes, forms the Five Scrolls, each read on a particular day." }
 sources:
   - label: { zh: "耶利米哀歌（维基百科）", en: "Book of Lamentations (Wikipedia)" }

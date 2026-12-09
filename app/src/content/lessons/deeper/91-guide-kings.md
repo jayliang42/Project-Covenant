@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "列王纪评价犹大王的一个重要标准是什么？", en: "What is one important standard Kings uses to judge the kings of Judah?" }
     options:
-      - { zh: "是否像大卫一样敬拜耶和华，是否除掉“丘坛”上的敬拜", en: "Whether they worshipped Yahweh like David and removed worship at the “high places”" }
-      - { zh: "打了多少胜仗", en: "How many battles they won" }
-      - { zh: "建了多少城", en: "How many cities they built" }
-    answer: 0
+      - { zh: "是否与埃及结盟", en: "Whether he allied with Egypt" }
+      - { zh: "是否像大卫一样敬拜耶和华", en: "Whether he worshiped Yahweh as David did" }
+      - { zh: "是否扩大了国家的疆界", en: "Whether he expanded the borders" }
+    answer: 1
     explain: { zh: "以色列北国的王则看他们是否承认耶路撒冷的圣殿；耶罗波安在伯特利和但设立金牛犊以后，北国的王几乎都被评为“行耶和华眼中看为恶的事”。", en: "The northern kings are judged by whether they recognized the Jerusalem temple; after Jeroboam set up golden calves at Bethel and Dan, almost every northern king is said to have done “evil in Yahweh's sight.”" }
   - q: { zh: "列王纪下最后一段讲了什么？", en: "What does the last section of 2 Kings describe?" }
     options:
-      - { zh: "被掳的犹大王约雅斤被释放出监，终身在巴比伦王面前吃饭", en: "The exiled king Jehoiachin is released from prison and eats at the Babylonian king's table for the rest of his life" }
-      - { zh: "所罗门建殿", en: "Solomon builds the temple" }
-      - { zh: "以利亚升天", en: "Elijah is taken up to heaven" }
-    answer: 0
+      - { zh: "古列下诏让犹太人回国", en: "Cyrus' decree for the Jews to return" }
+      - { zh: "约雅斤被释放，在巴比伦王面前吃饭", en: "Jehoiachin released, eating at Babylon's king's table" }
+      - { zh: "西底家被挖眼，带到巴比伦", en: "Zedekiah blinded and taken to Babylon" }
+    answer: 1
     explain: { zh: "见列王纪下 25:27-30。在亡国之后，大卫的后裔还活着，这给读者留下一线盼望。", en: "See 2 Kings 25:27-30. After the nation's fall, a descendant of David is still alive, leaving readers a glimmer of hope." }
 further:
   - label: { zh: "分裂王国至归回：帝国史料与逐事件对照", en: "Divided Kingdom to Return: Imperial Sources and Event Comparison" }

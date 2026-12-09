@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "旧约里，神的灵通常怎样临到人？", en: "In the Old Testament, how did God's Spirit usually come upon people?" }
     options:
-      - { zh: "降在特定的人身上，为了特定的任务，例如士师、君王和先知", en: "On particular people for particular tasks, such as judges, kings, and prophets" }
-      - { zh: "从一开始就住在每一个以色列人里面", en: "Living in every Israelite from the beginning" }
-      - { zh: "旧约从来没有提到神的灵", en: "The Old Testament never mentions God's Spirit" }
-    answer: 0
+      - { zh: "只住在圣殿的至圣所里", en: "Dwelling only in the Most Holy Place" }
+      - { zh: "降在特定的人身上，为特定的任务", en: "Coming on particular people for particular tasks" }
+      - { zh: "从出生就住在每个以色列人里面", en: "Dwelling in every Israelite from birth" }
+    answer: 1
     explain: { zh: "例如参孙（士 14:6）和大卫（撒上 16:13）。先知盼望将来神要把他的灵放在百姓里面（结 36:27），约珥说要浇灌“凡有血气的”。", en: "For example Samson (Judges 14:6) and David (1 Samuel 16:13). The prophets looked forward to God putting his Spirit within his people (Ezekiel 36:27), and Joel spoke of the Spirit poured out on “all flesh.”" }
   - q: { zh: "东西方教会在“和子”（filioque）问题上的分歧是什么？", en: "What is the East-West disagreement over the filioque?" }
     options:
-      - { zh: "西方教会认为圣灵从父和子而出；东方教会认为圣灵从父藉着子而出", en: "Western churches hold that the Spirit proceeds from the Father and the Son; Eastern churches hold that the Spirit proceeds from the Father through the Son" }
-      - { zh: "东方教会不相信圣灵是神", en: "Eastern churches do not believe the Spirit is God" }
-      - { zh: "西方教会不使用尼西亚信经", en: "Western churches do not use the Nicene Creed" }
-    answer: 0
+      - { zh: "圣灵是不是神", en: "Whether the Spirit is God" }
+      - { zh: "圣灵是否在五旬节第一次出现", en: "Whether the Spirit first appeared at Pentecost" }
+      - { zh: "圣灵是从父和子而出，还是从父藉着子而出", en: "Whether the Spirit proceeds from Father and Son, or from Father through Son" }
+    answer: 2
     explain: { zh: "双方都认信圣灵是神，与父、子同质。“东方和西方”一课介绍了这个分歧在 1054 年分裂中的位置。", en: "Both confess that the Spirit is God, of one substance with the Father and the Son. The lesson on East and West explains this dispute's place in the schism of 1054." }
 sources:
   - label: { zh: "圣灵（大英百科）", en: "Holy Spirit (Encyclopaedia Britannica)" }

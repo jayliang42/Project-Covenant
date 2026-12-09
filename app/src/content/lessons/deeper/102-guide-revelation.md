@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "启示录 2–3 章的七封信写给哪里的教会？", en: "Where were the churches that received the seven letters in Revelation 2–3?" }
     options:
-      - { zh: "亚细亚省（今天土耳其西部）的七个城市", en: "Seven cities in the province of Asia, in what is now western Turkey" }
-      - { zh: "耶路撒冷周围的七个村庄", en: "Seven villages around Jerusalem" }
-      - { zh: "罗马城里的七个家庭教会", en: "Seven house churches in the city of Rome" }
+      - { zh: "亚细亚省的七个城市", en: "Seven cities in the province of Asia" }
+      - { zh: "加拉太省的七个城市", en: "Seven cities in Galatia" }
+      - { zh: "马其顿的七个城市", en: "Seven cities in Macedonia" }
     answer: 0
     explain: { zh: "按启示录 1:11 的次序是以弗所、士每拿、别迦摩、推雅推喇、撒狄、非拉铁非、老底嘉。", en: "In the order of Revelation 1:11: Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea." }
   - q: { zh: "关于老底嘉“如温水”（启 3:16），下面哪种说法比较准确？", en: "Which statement about Laodicea being “lukewarm” (Revelation 3:16) is most accurate?" }

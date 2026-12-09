@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "提摩太前书 6:10 说什么是“万恶之根”？", en: "According to 1 Timothy 6:10, what is “a root of all kinds of evil”?" }
     options:
-      - { zh: "贪财（爱钱）", en: "The love of money" }
-      - { zh: "钱本身", en: "Money itself" }
-      - { zh: "工作", en: "Work" }
-    answer: 0
+      - { zh: "骄傲", en: "Pride" }
+      - { zh: "懒惰", en: "Laziness" }
+      - { zh: "贪财", en: "The love of money" }
+    answer: 2
     explain: { zh: "经文说的是“贪财”，也就是爱钱的心。前面几节说：“敬虔加上知足的心便是大利了”（提前 6:6）。", en: "The text speaks of the love of money. A few verses earlier it says, “Godliness with contentment is great gain” (1 Timothy 6:6)." }
   - q: { zh: "关于教牧书信的作者，学者有哪些看法？", en: "What views do scholars hold on the authorship of the Pastoral Epistles?" }
     options:
-      - { zh: "传统认为是保罗；许多批判学者认为是后人借保罗的名写的；也有学者至今认为是保罗所写", en: "Tradition holds Paul wrote them; many critical scholars think a later writer used his name; some scholars still attribute them to Paul" }
-      - { zh: "所有学者都认为是彼得写的", en: "All scholars think Peter wrote them" }
-      - { zh: "这三封信没有署名", en: "The letters bear no name" }
+      - { zh: "传统认为是保罗，许多学者认为是后人，也有人仍认为是保罗", en: "Tradition says Paul; many scholars say a later writer; some still say Paul" }
+      - { zh: "所有学者都认为是路加代笔", en: "All scholars say Luke wrote them for Paul" }
+      - { zh: "所有学者都认为是提摩太自己写的", en: "All scholars say Timothy wrote them" }
     answer: 0
     explain: { zh: "主张后人所写的理由包括用词、教会组织和保罗生平的差异。主张保罗所写的学者认为，用词不同是因为收信人是保罗亲近的同工。", en: "Arguments for a later author include differences in vocabulary, church structure, and the picture of Paul's life. Scholars who hold to Pauline authorship argue that the differences reflect the recipients, who were Paul's close co-workers." }
 sources:

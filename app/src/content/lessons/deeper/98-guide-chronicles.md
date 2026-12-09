@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "历代志的希腊文书名是什么意思？", en: "What does the Greek title of Chronicles mean?" }
     options:
-      - { zh: "“遗漏的事”，七十士译本的译者把它看作对撒母耳记、列王纪的补充", en: "“Things left out”: the Septuagint translators treated it as a supplement to Samuel and Kings" }
-      - { zh: "“君王的歌”", en: "“Songs of the kings”" }
-      - { zh: "“第二律法”", en: "“Second law”" }
-    answer: 0
+      - { zh: "日子的记录", en: "Records of the days" }
+      - { zh: "遗漏的事", en: "Things left out" }
+      - { zh: "诸王的事", en: "Deeds of the kings" }
+    answer: 1
     explain: { zh: "希腊文书名 Paralipomenon 意思是“遗漏的事”。历代志原来是一卷书，七十士译本把它分成两卷。", en: "The Greek title Paralipomenon means “things left out.” Chronicles was originally a single book, which the Septuagint divided in two." }
   - q: { zh: "历代志下 33 章记载了玛拿西王的什么事，是列王纪没有记的？", en: "What does 2 Chronicles 33 record about King Manasseh that Kings does not?" }
     options:
-      - { zh: "他在急难中自卑悔改，神垂听他，使他归回耶路撒冷", en: "He humbled himself in distress, God heard him and brought him back to Jerusalem" }
-      - { zh: "他建造了圣殿", en: "He built the temple" }
-      - { zh: "他是第一位王", en: "He was the first king" }
+      - { zh: "他在急难中悔改，神使他归回", en: "He repented in distress and God restored him" }
+      - { zh: "他重修了圣殿的城墙", en: "He rebuilt the temple walls" }
+      - { zh: "他打败了亚述军队", en: "He defeated the Assyrian army" }
     answer: 0
     explain: { zh: "列王纪下 21 章只记玛拿西的恶行。历代志多记了他的悔改，这符合全书强调悔改和祷告的重点。", en: "2 Kings 21 records only Manasseh's evil. Chronicles adds his repentance, in keeping with its emphasis on repentance and prayer." }
 sources:

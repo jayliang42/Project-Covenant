@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "约翰二书警告的“迷惑人的”有什么特点？", en: "What marks the “deceivers” that 2 John warns about?" }
     options:
-      - { zh: "他们不认耶稣基督是成了肉身来的", en: "They do not confess that Jesus Christ came in the flesh" }
-      - { zh: "他们不肯接待客旅", en: "They refuse to welcome travellers" }
-      - { zh: "他们写信太长", en: "They write letters that are too long" }
+      - { zh: "不认耶稣基督是成了肉身来的", en: "Denying Jesus Christ came in the flesh" }
+      - { zh: "要求外邦信徒受割礼", en: "Requiring Gentile circumcision" }
+      - { zh: "宣称主已经再来了", en: "Claiming the Lord had already returned" }
     answer: 0
     explain: { zh: "见约翰二书 7 节。约翰一书 4:2-3 也用了几乎一样的说法。", en: "See 2 John 7. 1 John 4:2-3 uses almost the same words." }
   - q: { zh: "约翰三书里，长老为什么批评丢特腓？", en: "Why does the elder criticize Diotrephes in 3 John?" }
     options:
-      - { zh: "他好为首，不接待长老差来的弟兄，还把愿意接待的人赶出教会", en: "He loves to be first, refuses to welcome the brothers the elder sent, and puts out of the church those who would welcome them" }
-      - { zh: "他教导耶稣没有成为肉身", en: "He teaches that Jesus did not come in the flesh" }
-      - { zh: "他不肯奉献", en: "He refuses to give money" }
-    answer: 0
+      - { zh: "教导耶稣没有成为肉身", en: "Teaching Jesus did not come in the flesh" }
+      - { zh: "私下挪用教会的奉献", en: "Secretly using church offerings" }
+      - { zh: "好为首，不接待弟兄，还赶人出教会", en: "Loving preeminence, refusing the brothers, expelling others" }
+    answer: 2
     explain: { zh: "见约翰三书 9-10 节。信里没有说丢特腓教导错误的道理，争执看来是关于接待和领导。", en: "See 3 John 9-10. The letter does not say Diotrephes taught false doctrine; the dispute seems to be about hospitality and leadership." }
 sources:
   - label: { zh: "约翰二书（维基百科）", en: "Second Epistle of John (Wikipedia)" }

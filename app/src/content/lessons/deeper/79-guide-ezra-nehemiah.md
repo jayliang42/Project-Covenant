@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "新殿的根基立定时，为什么有人欢呼、有人大哭？", en: "When the foundation of the new temple was laid, why did some shout for joy and others weep?" }
     options:
-      - { zh: "见过所罗门旧殿的老年人大声哭号，许多人大声欢呼，两种声音混在一起", en: "Older people who had seen Solomon's temple wept aloud, while many shouted for joy, and the sounds mingled" }
-      - { zh: "因为工程失败了", en: "Because the work had failed" }
-      - { zh: "因为外邦人禁止他们欢呼", en: "Because foreigners forbade them to rejoice" }
-    answer: 0
+      - { zh: "撒马利亚人来拦阻，百姓又怕又喜", en: "Samaritans interfered, causing fear and joy" }
+      - { zh: "祭司宣读律法，众人悔改哭泣", en: "Priests read the law and people wept in repentance" }
+      - { zh: "见过旧殿的老人哭号，许多人欢呼", en: "Elders who saw the old temple wept while many shouted for joy" }
+    answer: 2
     explain: { zh: "见以斯拉记 3:11-13。新殿比旧殿简朴，记得过去荣耀的人难过，也有人为重新开始而欢喜。", en: "See Ezra 3:11-13. The new temple was plainer than the old; those who remembered the former glory grieved, while others rejoiced at a new beginning." }
   - q: { zh: "尼希米记 8 章宣读律法时，利未人做了什么？", en: "When the law was read in Nehemiah 8, what did the Levites do?" }
     options:
-      - { zh: "清清楚楚地念，讲明意思，使百姓明白", en: "They read it clearly and explained the meaning so the people understood" }
-      - { zh: "只念给祭司听", en: "They read it only to the priests" }
-      - { zh: "把律法书藏起来", en: "They hid the book of the law" }
+      - { zh: "清楚地念，讲明意思，使百姓明白", en: "Read clearly and explained the sense so people understood" }
+      - { zh: "用亚兰文翻译给外邦人听", en: "Translated into Aramaic for foreigners" }
+      - { zh: "只念给祭司和首领听", en: "Read only to priests and leaders" }
     answer: 0
     explain: { zh: "见尼希米记 8:8。这常被看作讲解圣经的一个早期例子：念出经文，再说明意思。", en: "See Nehemiah 8:8. This is often seen as an early example of explaining Scripture: reading the text, then making its meaning plain." }
 further:

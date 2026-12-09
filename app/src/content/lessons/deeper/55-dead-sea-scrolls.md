@@ -40,9 +40,9 @@ check:
     explain: { zh: "大英百科说，昆兰的古卷几乎都抄写于主前 3 世纪到主前 1 世纪；整个犹大旷野出土的古卷，时间跨度大约从主前 3 世纪到主后 2 世纪。", en: "Britannica says the Qumran scrolls date almost entirely from the third to the first century BC; scrolls from all sites in the Judaean wilderness span roughly the third century BC to the second century AD." }
   - q: { zh: "关于昆兰群体是谁，下面哪一项比较准确？", en: "Which statement about the identity of the Qumran community is more accurate?" }
     options:
-      - { zh: "他们是圣殿里的撒都该祭司", en: "They were Sadducean temple priests" }
-      - { zh: "多数学者认为属于昆兰群体，很多人认为是艾赛尼派", en: "Most link them to a Qumran community, often identified as Essenes" }
-      - { zh: "他们是早期的耶路撒冷基督徒", en: "They were early Jerusalem Christians" }
+      - { zh: "多数学者认为属于耶路撒冷早期的基督徒", en: "Most link them to early Jerusalem Christians" }
+      - { zh: "多数学者认为属于昆兰的群体，可能是艾赛尼派", en: "Most link them to a Qumran group, possibly Essenes" }
+      - { zh: "多数学者认为属于圣殿里的撒都该祭司", en: "Most link them to Sadducean temple priests" }
     answer: 1
     explain: { zh: "古卷里没有提到耶稣或基督徒。它们帮助我们了解耶稣时代以前和同时代的犹太人在想什么。", en: "The scrolls do not mention Jesus or Christians. They help us understand what Jews before and during Jesus' time were thinking." }
 further:
