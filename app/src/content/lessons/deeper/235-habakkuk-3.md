@@ -3,8 +3,8 @@ title:
   zh: "读哈巴谷书 3 章：虽然无花果树不发旺"
   en: "Reading Habakkuk 3: though the fig tree does not flourish"
 summary:
-  zh: "哈巴谷书以抱怨开始：“我呼求你，你不应允，要到几时呢？”以祷告和歌唱结束：“虽然无花果树不发旺……然而，我要因耶和华欢欣。”3 章是先知的祷告，他回想神从前的作为，承认自己害怕得发抖，然后决定在一无所有的时候仍然因神喜乐。本课先简要看这卷书的走向，再一段一段地读 3 章。"
-  en: "The book of Habakkuk begins with a complaint, “how long will I cry, and you will not hear?”, and ends with a prayer and song: “though the fig tree doesn’t flourish ... yet I will rejoice in Yahweh.” Chapter 3 is the prophet's prayer: he recalls God's past deeds, admits that he trembles with fear, and resolves to rejoice in God even when he has nothing. This lesson briefly traces the book's movement, then reads chapter 3 section by section."
+  zh: "哈巴谷书以抱怨开始：“我呼求你，你不应允，要到几时呢？”以祷告和歌唱结束：“虽然无花果树不发旺……然而，我要因耶和华欢欣。”3 章是先知的祷告，他回想神从前的作为，承认自己害怕得发抖，然后决定在一无所有的时候仍然因神喜乐。"
+  en: "The book of Habakkuk begins with a complaint, “how long will I cry, and you will not hear?”, and ends with a prayer and song: “though the fig tree doesn’t flourish ... yet I will rejoice in Yahweh.” Chapter 3 is the prophet's prayer: he recalls God's past deeds, admits that he trembles with fear, and resolves to rejoice in God even when he has nothing."
 unit: read-minor
 order: 10
 minutes: 6
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "惟耶和华在他的圣殿中；全地的人都当在他面前肃敬静默。"
       en: "But Yahweh is in his holy temple. Let all the earth be silent before him!”"
+before: { zh: "小先知书是旧约最后十二卷，篇幅较短，所以称“小”，信息并不小。哈巴谷书第 3 章是先知的祷告诗，有音乐的标记（“细拉”），可能曾在圣殿中唱。全章三段：1–2 节求神复兴他的作为，3–15 节回忆神在出埃及和进迦南时的大能，16–19 节先知的回应：虽然一无所有，仍要因神喜乐。", en: "The Minor Prophets are the last twelve books of the Old Testament, called “minor” for their length, not their message. Habakkuk 3 is the prophet's prayer-song, with musical markings (“Selah”) and perhaps once sung in the temple. There are three parts: a plea for God to renew his work in verses 1–2, a recollection of God's power in the exodus and conquest in verses 3–15, and the prophet's response in verses 16–19: rejoicing in God even with nothing." }
+study:
+  observe:
+    - { zh: "哈巴谷在 2 节求神做什么？", en: "What does Habakkuk ask God in verse 2?" }
+    - { zh: "17 节列出哪些失去？", en: "What losses are listed in verse 17?" }
+  interpret:
+    - { zh: "回忆神过去的作为（3–15 节），怎样帮助先知面对将来的灾难？", en: "How does recalling God's past deeds (verses 3–15) help the prophet face coming disaster?" }
+    - { zh: "16 节先知说他“身体战兢”，18 节却说“我要因耶和华欢欣”。这两者怎样同时存在？", en: "In verse 16 the prophet trembles, yet in verse 18 he rejoices in the Lord. How can both be true?" }
+  apply:
+    - { zh: "如果你的“无花果树不发旺”，你还能因神喜乐吗？", en: "If your fig tree does not flourish, can you still rejoice in God?" }
+    - { zh: "你可以回忆神过去在你身上的哪些作为，来面对今天的困难？", en: "What past works of God in your life can you recall to face today's difficulties?" }
+hard:
+  q: { zh: "“然而我要因耶和华欢欣”是不是要人在苦难中假装快乐？", en: "Does “yet I will rejoice in Yahweh” ask people to fake happiness in suffering?" }
+  a: { zh: "许多解经者指出，哈巴谷没有否认痛苦：他承认自己战兢、腹中颤抖（16 节），也列出具体的失去（17 节）。他的喜乐建立在神自己身上，不是建立在环境上。这和压抑情绪不同，也和诗篇中的哀歌一致：先把痛苦说出来，再选择信靠。若你正处在沉重的困境中，这样的喜乐可能需要时间，也需要别人的陪伴。", en: "Many interpreters note that Habakkuk does not deny pain: he admits trembling and inner turmoil (verse 16) and lists concrete losses (verse 17). His joy rests on God himself, not circumstances. This differs from suppressing emotions and matches the laments of the Psalms: name the pain first, then choose to trust. If you are in a heavy trial, such joy may take time and the company of others." }
 reflect:
   - { zh: "试着照哈巴谷书 3:17-18 的格式，写下你自己的“虽然……然而……”。", en: "Following the pattern of Habakkuk 3:17-18, write your own “though ... yet ...”." }
   - { zh: "哈巴谷先回想神从前的作为，再面对眼前的难处。你可以回想神在你生命中做过的哪些事？", en: "Habakkuk first recalled what God had done before facing his present trouble. What has God done in your life that you can recall?" }
 check:
-  - q: { zh: "哈巴谷书是怎样开始，又怎样结束的？", en: "How does the book of Habakkuk begin and end?" }
+  - q: { zh: "哈巴谷求神在什么时候复兴他的作为？", en: "When does Habakkuk ask God to renew his work?" }
     options:
-      - { zh: "以抱怨和发问开始，以祷告和歌唱结束", en: "It begins with complaint and questions, and ends with prayer and song" }
-      - { zh: "以歌唱开始，以抱怨结束", en: "It begins with song and ends with complaint" }
-      - { zh: "从头到尾都是审判的话", en: "It is judgment from beginning to end" }
+      - { zh: "在这些年间", en: "In the midst of the years" }
+      - { zh: "在末日", en: "At the end of days" }
+      - { zh: "在明天", en: "Tomorrow" }
     answer: 0
-    explain: { zh: "见哈巴谷书 1:2 和 3:17-19。", en: "See Habakkuk 1:2 and 3:17-19." }
-  - q: { zh: "哈巴谷书 2:4 的“义人因信得生”，新约在哪里引用？", en: "Where does the New Testament quote “the righteous will live by faith” from Habakkuk 2:4?" }
+    explain: { zh: "见哈巴谷书 3:2。", en: "See Habakkuk 3:2." }
+  - q: { zh: "即使无花果树不发旺，先知说他要怎样？", en: "Even if the fig tree does not flourish, what will the prophet do?" }
     options:
-      - { zh: "罗马书 1:17 等处", en: "In Romans 1:17 and elsewhere" }
-      - { zh: "启示录 22:21", en: "Revelation 22:21" }
-      - { zh: "约翰福音 3:16", en: "John 3:16" }
+      - { zh: "因耶和华欢欣", en: "Rejoice in the Lord" }
+      - { zh: "离开以色列", en: "Leave Israel" }
+      - { zh: "咒诅神", en: "Curse God" }
     answer: 0
-    explain: { zh: "保罗在罗马书 1:17 引用了这句话。", en: "Paul quotes these words in Romans 1:17." }
+    explain: { zh: "见哈巴谷书 3:17-18。", en: "See Habakkuk 3:17-18." }
+  - q: { zh: "先知说神使他的脚快如什么？", en: "The prophet says God makes his feet like what?" }
+    options:
+      - { zh: "母鹿的蹄", en: "Deer's feet" }
+      - { zh: "马的蹄", en: "Horses' hooves" }
+      - { zh: "鹰的翅膀", en: "Eagles' wings" }
+    answer: 0
+    explain: { zh: "见哈巴谷书 3:19。", en: "See Habakkuk 3:19." }
 ---
 
 ## 这卷书的走向 | The movement of the book
@@ -71,5 +92,5 @@ In a farming society, to lose figs, grapes, olives, grain, flocks, and herds was
 这卷书的最后一句是“这歌交与伶长，用丝弦的乐器”。先知的祷告，成了可以和众人一起唱的诗歌。<br>
 The book's last line is “For the music director, on my stringed instruments.” The prophet's prayer became a song for the people to sing together.
 
-“哈巴谷：一个向神抱怨、最后歌唱的先知”一课介绍哈巴谷，“祷告好像没有回应的时候”一课讲等候中的祷告，“喜乐：在难处中也能喜乐吗？”一课讲难处中的喜乐。<br>
+“哈巴谷：一个向神抱怨、最后歌唱的先知”一课介绍哈巴谷，“祷告好像没有回应的时候”一课讲等候中的祷告，<br>
 The lesson on Habakkuk introduces the prophet, the lesson on unanswered prayer discusses praying while waiting, and the lesson on joy discusses joy in hardship.
