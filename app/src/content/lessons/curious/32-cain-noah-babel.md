@@ -35,11 +35,11 @@ check:
     explain: { zh: "见创世记 9:13-15。神应许“水就再不泛滥、毁坏一切有血肉的物了”。", en: "See Genesis 9:13-15. God promised that “the waters will no more become a flood to destroy all flesh.”" }
   - q: { zh: "巴别塔的故事之后，神接着做了什么？", en: "What does God do right after the story of Babel?" }
     options:
-      - { zh: "呼召亚伯拉罕，应许地上的万族都要因他得福", en: "He calls Abraham and promises that all the families of the earth will be blessed through him" }
-      - { zh: "再发一次洪水", en: "He sends another flood" }
-      - { zh: "毁灭所有的城", en: "He destroys every city" }
-    answer: 0
-    explain: { zh: "见创世记 12:1-3。分散的万族，要借着亚伯拉罕的后裔得福。", en: "See Genesis 12:1-3. The scattered nations are to be blessed through Abraham's family." }
+      - { zh: "与挪亚立约，以虹为记号", en: "Made a covenant with Noah, with the rainbow as sign" }
+      - { zh: "在西奈山把律法赐给以色列", en: "Gave Israel the law at Sinai" }
+      - { zh: "呼召亚伯拉罕，借他赐福万族", en: "Called Abraham to bless all nations through him" }
+    answer: 2
+    explain: { zh: "巴别塔在创世记 11 章，接着 12:1-3 神呼召亚伯拉罕，应许地上的万族都要因他得福。与挪亚立约在巴别塔之前（9 章），西奈山的律法要到出埃及记才出现。", en: "Babel is in Genesis 11; right after, in 12:1-3, God calls Abraham and promises that all the families of the earth will be blessed through him. The covenant with Noah comes earlier (chapter 9), and the law at Sinai not until Exodus." }
 sources:
   - label: { zh: "吉尔伽美什洪水神话（维基百科）", en: "Gilgamesh flood myth (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Gilgamesh_flood_myth"

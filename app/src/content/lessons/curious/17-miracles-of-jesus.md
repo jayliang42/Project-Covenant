@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "《约翰福音》把耶稣的神迹叫作什么？", en: "What does John's Gospel call the miracles of Jesus?" }
     options:
-      - { zh: "奇事", en: "Wonders" }
-      - { zh: "记号（神迹）", en: "Signs" }
-      - { zh: "异能", en: "Mighty works" }
+      - { zh: "奇事（惊人的事）", en: "Wonders (marvels)" }
+      - { zh: "神迹（原意是记号）", en: "Signs (pointers)" }
+      - { zh: "异能（大能的作为）", en: "Mighty works (acts of power)" }
     answer: 1
     explain: { zh: "约翰福音一贯称耶稣的神迹为“神迹”，原文的意思是“记号”，作用是指向耶稣是谁。其他福音书常用“异能”这个词。约翰说他记这些事，是“要叫你们信耶稣是基督，是神的儿子”（约 20:31）。", en: "John consistently calls Jesus' miracles “signs,” pointing to who Jesus is; the other Gospels often use the word “mighty works.” John says he wrote these things “that you may believe that Jesus is the Christ, the Son of God” (John 20:31)." }
   - q: { zh: "施洗约翰派人问耶稣是不是“那将要来的”，耶稣怎样回答？", en: "When John the Baptist sent to ask whether Jesus was “the one who is to come,” how did Jesus answer?" }

@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "但以理听说禁止向王以外的神祷告的命令以后，做了什么？", en: "What did Daniel do after hearing of the decree forbidding prayer to anyone but the king?" }
     options:
-      - { zh: "照常一日三次向神祷告感谢", en: "He went on praying and giving thanks to God three times a day, as before" }
-      - { zh: "停止祷告三十天", en: "He stopped praying for thirty days" }
-      - { zh: "离开了巴比伦", en: "He left Babylon" }
+      - { zh: "照常一日三次向神祷告", en: "Kept praying three times a day as before" }
+      - { zh: "改在夜里秘密祷告", en: "Switched to praying secretly at night" }
+      - { zh: "先求王收回命令", en: "First asked the king to revoke the decree" }
     answer: 0
     explain: { zh: "见但以理书 6:10。他没有张扬，也没有躲藏，只是“与素常一样”。", en: "See Daniel 6:10. He neither made a show of it nor hid it; he did it “as he did before.”" }
   - q: { zh: "耶稣在受审的时候，引用了但以理书哪一个异象？", en: "Which vision from Daniel did Jesus allude to at his trial?" }
     options:
-      - { zh: "“有一位像人子的，驾着天云而来”", en: "“One like a son of man” coming with the clouds of the sky" }
-      - { zh: "墙上的文字", en: "The writing on the wall" }
-      - { zh: "大像的梦", en: "The dream of the great statue" }
+      - { zh: "像人子的驾着天云而来", en: "One like a son of man coming with the clouds" }
+      - { zh: "一块非人手凿出的石头", en: "A stone cut out without hands" }
+      - { zh: "七十个七的预言", en: "The prophecy of the seventy weeks" }
     answer: 0
     explain: { zh: "见但以理书 7:13-14 和马可福音 14:62。“人子”是耶稣最常用来称呼自己的说法。", en: "See Daniel 7:13-14 and Mark 14:62. “Son of Man” was the title Jesus most often used for himself." }
 ---

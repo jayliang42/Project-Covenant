@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "撒母耳听见神呼唤时，以利教他怎样回答？", en: "When Samuel heard God calling, how did Eli teach him to answer?" }
     options:
-      - { zh: "“耶和华啊，请说，仆人敬听！”", en: "“Speak, Yahweh; for your servant hears.”" }
-      - { zh: "“我在这里，请差遣我”", en: "“Here I am. Send me.”" }
-      - { zh: "什么也不要说", en: "Say nothing" }
+      - { zh: "耶和华啊，请说，仆人敬听", en: "Speak, Yahweh; for your servant hears" }
+      - { zh: "我在这里，请差遣我", en: "Here I am. Send me" }
+      - { zh: "主啊，你是谁？", en: "Who are you, Lord?" }
     answer: 0
-    explain: { zh: "见撒母耳记上 3:9-10。", en: "See 1 Samuel 3:9-10." }
+    explain: { zh: "以利教撒母耳说：“耶和华啊，请说，仆人敬听！”（撒上 3:9）。“我在这里，请差遣我”是以赛亚说的（赛 6:8），“主啊，你是谁”是扫罗（保罗）在大马士革路上说的（徒 9:5）。", en: "Eli taught Samuel to say, “Speak, Yahweh; for your servant hears” (1 Samuel 3:9). “Here I am. Send me” is Isaiah's (Isaiah 6:8); “Who are you, Lord?” is Saul (Paul) on the Damascus road (Acts 9:5)." }
   - q: { zh: "以色列人要求立王，神对撒母耳说他们厌弃的是谁？", en: "When Israel demanded a king, whom did God tell Samuel they had rejected?" }
     options:
-      - { zh: "厌弃神，不要神作他们的王", en: "God, refusing to have him as their king" }
-      - { zh: "只是厌弃撒母耳", en: "Only Samuel" }
-      - { zh: "厌弃非利士人", en: "The Philistines" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 8:7。", en: "See 1 Samuel 8:7." }
+      - { zh: "厌弃撒母耳的儿子们", en: "They rejected Samuel's sons" }
+      - { zh: "厌弃神作他们的王", en: "They rejected God as their king" }
+      - { zh: "只是厌弃撒母耳", en: "They rejected only Samuel" }
+    answer: 1
+    explain: { zh: "神对撒母耳说：“他们不是厌弃你，乃是厌弃我，不要我作他们的王”（撒上 8:7）。百姓不满撒母耳的儿子们不行正道（8:3, 5），但神指出问题更深：他们不要神作王。", en: "God told Samuel, “they have not rejected you, but they have rejected me as the king over them” (1 Samuel 8:7). The people objected that Samuel's sons did not walk in his ways (8:3, 5); God pointed to the deeper problem: they did not want God as king." }
 ---
 
 ## 哈拿的祷告 | Hannah's prayer

@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "谁第一个见到复活的耶稣？", en: "Who was the first to see the risen Jesus?" }
     options:
+      - { zh: "耶稣的母亲马利亚", en: "Mary the mother of Jesus" }
+      - { zh: "伯大尼的马大", en: "Martha of Bethany" }
       - { zh: "抹大拉的马利亚", en: "Mary Magdalene" }
-      - { zh: "彼得", en: "Peter" }
-      - { zh: "多马", en: "Thomas" }
-    answer: 0
-    explain: { zh: "见约翰福音 20:14-18。", en: "See John 20:14-18." }
+    answer: 2
+    explain: { zh: "约翰福音 20:14-18 记载复活的耶稣先向抹大拉的马利亚显现，叫她的名字，差她去告诉门徒。马可福音 16:9 也说耶稣“先向抹大拉的马利亚显现”。", en: "John 20:14-18 records the risen Jesus appearing first to Mary Magdalene, calling her by name and sending her to tell the disciples. Mark 16:9 also says he “appeared first to Mary Magdalene.”" }
   - q: { zh: "关于抹大拉的马利亚，下面哪一种说法有圣经根据？", en: "Which statement about Mary Magdalene has a biblical basis?" }
     options:
-      - { zh: "耶稣从她身上赶出了七个鬼，她用自己的财物供给耶稣", en: "Jesus cast seven demons out of her, and she supported him from her own means" }
+      - { zh: "耶稣从她身上赶出七个鬼", en: "Jesus had cast seven demons out of her" }
       - { zh: "她以前是妓女", en: "She had been a prostitute" }
-      - { zh: "她就是伯大尼的马利亚", en: "She was the same person as Mary of Bethany" }
+      - { zh: "她是伯大尼马大的妹妹", en: "She was Martha of Bethany's sister" }
     answer: 0
     explain: { zh: "见路加福音 8:2-3。说她是妓女，或者把她和其他几位女子当成同一个人，是 591 年以后在西方流传的说法，圣经并没有这样说。", en: "See Luke 8:2-3. The idea that she was a prostitute, or the same person as other women in the Gospels, spread in the West after 591; the Bible does not say this." }
 sources:

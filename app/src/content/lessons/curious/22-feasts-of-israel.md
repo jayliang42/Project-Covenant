@@ -40,9 +40,9 @@ check:
     explain: { zh: "神说：“我一见这血，就越过你们去”（出 12:13）。新约称基督为“我们逾越节的羔羊”（林前 5:7）。", en: "God says, “When I see the blood, I will pass over you” (Exodus 12:13). The New Testament calls Christ “our Passover” (1 Corinthians 5:7)." }
   - q: { zh: "《使徒行传》2 章里圣灵降临，是在哪个节期？", en: "During which feast does the Holy Spirit come in Acts 2?" }
     options:
-      - { zh: "住棚节", en: "The Feast of Booths" }
-      - { zh: "五旬节（七七节）", en: "Pentecost (the Feast of Weeks)" }
-      - { zh: "逾越节", en: "Passover" }
+      - { zh: "逾越节（除酵节）", en: "Passover (Unleavened Bread)" }
+      - { zh: "五旬节（七七节）", en: "Pentecost (Feast of Weeks)" }
+      - { zh: "住棚节（收藏节）", en: "Booths (Feast of Ingathering)" }
     answer: 1
     explain: { zh: "“五旬”就是五十天。这个节期在逾越节之后第五十天，原是庆祝收割初熟庄稼的日子。", en: "“Pentecost” means “fiftieth.” The feast falls on the fiftieth day after Passover and originally celebrated the first of the grain harvest." }
 further:

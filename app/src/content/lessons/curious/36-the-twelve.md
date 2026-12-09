@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣设立十二个人，首先是为了什么？", en: "What was the first reason Jesus appointed the twelve?" }
     options:
-      - { zh: "要他们常和自己同在，然后差他们去传道", en: "That they might be with him, and then be sent out to preach" }
-      - { zh: "要他们管理圣殿", en: "To manage the temple" }
-      - { zh: "要他们组织军队", en: "To raise an army" }
-    answer: 0
+      - { zh: "要他们治理以色列十二支派", en: "That they might govern the twelve tribes" }
+      - { zh: "要他们常和自己同在", en: "That they might be with him" }
+      - { zh: "要他们记录他的言行", en: "That they might record his words and deeds" }
+    answer: 1
     explain: { zh: "见马可福音 3:14。先和耶稣同在，然后被差遣。", en: "See Mark 3:14. First being with Jesus, then being sent." }
   - q: { zh: "犹大死后，谁被选出来补上十二使徒的位置？", en: "After Judas died, who was chosen to fill his place among the twelve?" }
     options:
       - { zh: "马提亚", en: "Matthias" }
-      - { zh: "保罗", en: "Paul" }
-      - { zh: "司提反", en: "Stephen" }
+      - { zh: "约瑟（巴撒巴）", en: "Joseph (Barsabbas)" }
+      - { zh: "巴拿巴", en: "Barnabas" }
     answer: 0
-    explain: { zh: "见使徒行传 1:26。", en: "See Acts 1:26." }
+    explain: { zh: "门徒提名两个人：叫巴撒巴的约瑟和马提亚，摇签摇出马提亚（徒 1:23-26）。巴拿巴后来和保罗一起传道，没有被选为十二使徒之一。", en: "The disciples proposed two men, Joseph called Barsabbas and Matthias, and the lot fell on Matthias (Acts 1:23-26). Barnabas later traveled with Paul and was not chosen as one of the Twelve." }
 sources:
   - label: { zh: "十二使徒（维基百科）", en: "Apostles (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Apostles"

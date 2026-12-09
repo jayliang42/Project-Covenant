@@ -35,10 +35,10 @@ check:
     explain: { zh: "路得是摩押女子（得 2:2），后来跟着婆婆来到伯利恒。", en: "Ruth was a Moabite woman (Ruth 2:2) who came to Bethlehem with her mother-in-law." }
   - q: { zh: "按照摩西的律法，收割时忘在田里的禾捆要怎样处理？", en: "Under the law of Moses, what should be done with a sheaf forgotten in the field at harvest?" }
     options:
-      - { zh: "不可回去再取，要留给寄居的与孤儿寡妇", en: "Do not go back for it; leave it for the foreigner, the fatherless, and the widow" }
-      - { zh: "必须带回家", en: "It must be taken home" }
-      - { zh: "要烧掉", en: "It must be burned" }
-    answer: 0
+      - { zh: "留到下一年再收", en: "Leave it to harvest the next year" }
+      - { zh: "留给寄居的与孤儿寡妇", en: "Leave it for the foreigner, the fatherless and the widow" }
+      - { zh: "交给祭司，作为初熟的供物", en: "Give it to the priests as firstfruits" }
+    answer: 1
     explain: { zh: "见申命记 24:19。路得就是这样在波阿斯的田里拾麦穗。", en: "See Deuteronomy 24:19. This is how Ruth came to glean in Boaz's field." }
 sources:
   - label: { zh: "路得记（维基百科）", en: "Book of Ruth (Wikipedia)" }

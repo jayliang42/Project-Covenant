@@ -24,8 +24,8 @@ check:
   - q: { zh: "以斯帖决定去见王以前，请犹太人做什么？", en: "Before deciding to go to the king, what did Esther ask the Jews to do?" }
     options:
       - { zh: "为她禁食三昼三夜", en: "Fast for her three days and nights" }
-      - { zh: "拿起武器", en: "Take up arms" }
-      - { zh: "离开波斯", en: "Leave Persia" }
+      - { zh: "为她向王写请愿书", en: "Write a petition to the king" }
+      - { zh: "准备逃到别的城去", en: "Prepare to flee to another city" }
     answer: 0
     explain: { zh: "见以斯帖记 4:16。她说：“我若死就死吧！”", en: "See Esther 4:16. She said, “If I perish, I perish.”" }
   - q: { zh: "犹太人每年过哪个节日来记念以斯帖记里的拯救？", en: "Which yearly festival do Jews keep to remember the deliverance in Esther?" }

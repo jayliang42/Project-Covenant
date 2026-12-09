@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "司提反被石头打死以后，耶路撒冷的信徒怎样了？", en: "What happened to the believers in Jerusalem after Stephen was stoned?" }
     options:
-      - { zh: "大遭逼迫，分散到各处，并且往各处去传道", en: "They were scattered by persecution and preached wherever they went" }
-      - { zh: "全都放弃了信仰", en: "They all gave up their faith" }
-      - { zh: "搬到罗马去了", en: "They moved to Rome" }
-    answer: 0
+      - { zh: "躲在耶路撒冷，暂停聚会", en: "Hid in Jerusalem and stopped meeting" }
+      - { zh: "使徒带领众人离开犹太地", en: "The apostles led everyone out of Judea" }
+      - { zh: "被逼分散，往各处传道", en: "Scattered by persecution, preaching wherever they went" }
+    answer: 2
     explain: { zh: "见使徒行传 8:1、4。逼迫反而让福音传得更远。", en: "See Acts 8:1, 4. Persecution carried the gospel further." }
   - q: { zh: "腓利在路上遇见的那位官员正在读什么？", en: "What was the official Philip met on the road reading?" }
     options:
-      - { zh: "以赛亚书 53 章，“他像羊被牵到宰杀之地”", en: "Isaiah 53, “He was led as a sheep to the slaughter”" }
-      - { zh: "创世记 1 章", en: "Genesis 1" }
-      - { zh: "诗篇 23 篇", en: "Psalm 23" }
-    answer: 0
+      - { zh: "申命记 18 章", en: "Deuteronomy 18" }
+      - { zh: "以赛亚书 53 章", en: "Isaiah 53" }
+      - { zh: "诗篇 22 篇", en: "Psalm 22" }
+    answer: 1
     explain: { zh: "见使徒行传 8:32-35。腓利“从这经上起，对他传讲耶稣”。", en: "See Acts 8:32-35. Philip, “beginning from this Scripture, preached to him about Jesus.”" }
 sources:
   - label: { zh: "埃提阿伯的太监（维基百科）", en: "Ethiopian eunuch (Wikipedia)" }

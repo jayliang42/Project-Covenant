@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以利亚在旷野求死的时候，神先做了什么？", en: "When Elijah asked to die in the wilderness, what did God do first?" }
     options:
-      - { zh: "差天使拍醒他，叫他起来吃，让他再睡", en: "Sent an angel to wake him, told him to get up and eat, and let him sleep again" }
-      - { zh: "严厉地责备他没有信心", en: "Sternly rebuked him for his lack of faith" }
-      - { zh: "立刻派他回去打仗", en: "Sent him straight back into battle" }
+      - { zh: "差天使叫他起来吃，再让他睡", en: "Sent an angel to feed him and let him sleep" }
+      - { zh: "在烈风中向他说话，责备他", en: "Spoke to him in the wind and rebuked him" }
+      - { zh: "差他立刻回去面对耶洗别", en: "Sent him straight back to face Jezebel" }
     answer: 0
     explain: { zh: "见列王纪上 19:5-8。天使说：“起来吃吧！因为你当走的路甚远。”", en: "See 1 Kings 19:5-8. The angel said, “Arise and eat, because the journey is too great for you.”" }
   - q: { zh: "新约在哪个场合说以利亚出现了？", en: "On what occasion does the New Testament say Elijah appeared?" }
     options:
-      - { zh: "耶稣登山变像的时候，摩西和以利亚同耶稣说话", en: "At the transfiguration, when Moses and Elijah talked with Jesus" }
-      - { zh: "耶稣在迦拿的婚宴上", en: "At the wedding in Cana" }
-      - { zh: "五旬节圣灵降临的时候", en: "At Pentecost" }
-    answer: 0
-    explain: { zh: "见马太福音 17:3。施洗约翰也被说成有“以利亚的心志能力”（路 1:17）。", en: "See Matthew 17:3. John the Baptist is also said to come “in the spirit and power of Elijah” (Luke 1:17)." }
+      - { zh: "耶稣在约旦河受洗的时候", en: "At Jesus' baptism in the Jordan" }
+      - { zh: "耶稣在十字架上的时候", en: "When Jesus was on the cross" }
+      - { zh: "耶稣登山变像的时候", en: "At Jesus' transfiguration" }
+    answer: 2
+    explain: { zh: "马太福音 17:3 说，摩西和以利亚在山上同耶稣说话。耶稣在十字架上呼喊时，旁边的人以为他在呼叫以利亚（太 27:47），以利亚并没有出现。施洗约翰被说成有“以利亚的心志能力”（路 1:17）。", en: "Matthew 17:3 says Moses and Elijah talked with Jesus on the mountain. At the cross bystanders thought Jesus was calling Elijah (Matthew 27:47), but Elijah did not appear. John the Baptist is said to come in “the spirit and power of Elijah” (Luke 1:17)." }
 sources:
   - label: { zh: "库尔克石碑（维基百科）", en: "Kurkh Monoliths (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Kurkh_Monoliths"

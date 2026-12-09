@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "约瑟的哥哥们为什么恨他？", en: "Why did Joseph's brothers hate him?" }
     options:
-      - { zh: "父亲雅各偏爱约瑟，还给他做了一件彩衣", en: "Their father Jacob favoured Joseph and made him a special coat" }
-      - { zh: "约瑟偷了他们的羊", en: "Joseph stole their sheep" }
-      - { zh: "约瑟是埃及人", en: "Joseph was an Egyptian" }
-    answer: 0
+      - { zh: "他把哥哥们的羊群卖给了外人", en: "He sold his brothers' flocks to outsiders" }
+      - { zh: "他娶了埃及祭司的女儿", en: "He married an Egyptian priest's daughter" }
+      - { zh: "父亲偏爱他，给他做了彩衣", en: "Their father favored him and gave him a special coat" }
+    answer: 2
     explain: { zh: "“约瑟的哥哥们见父亲爱约瑟过于爱他们，就恨约瑟，不与他说和睦的话”（创 37:4）。约瑟讲自己的梦，也让他们更恨他。", en: "“His brothers saw that their father loved him more than all his brothers, and they hated him, and couldn't speak peaceably to him” (Genesis 37:4). Joseph's dreams made them hate him even more." }
   - q: { zh: "约瑟的故事怎样连到出埃及？", en: "How does Joseph's story lead into the exodus?" }
     options:
-      - { zh: "雅各全家因为饥荒搬到埃及，后来“有不认识约瑟的新王起来”，以色列人在埃及受苦", en: "Jacob's family moved to Egypt because of famine; later “a new king over Egypt, who didn't know Joseph” arose, and the Israelites suffered there" }
-      - { zh: "约瑟带领以色列人离开埃及", en: "Joseph led the Israelites out of Egypt" }
-      - { zh: "两者没有关系", en: "They are unrelated" }
+      - { zh: "雅各全家因饥荒搬到埃及，后来受奴役", en: "Jacob's family moved to Egypt in a famine and were later enslaved" }
+      - { zh: "约瑟亲自带领以色列人离开埃及", en: "Joseph himself led Israel out of Egypt" }
+      - { zh: "约瑟死后，家人立刻回到迦南", en: "After Joseph died his family went straight back to Canaan" }
     answer: 0
     explain: { zh: "见出埃及记 1:8。约瑟临死前还嘱咐，将来离开埃及时要把他的骸骨带走（创 50:25）。", en: "See Exodus 1:8. Before he died, Joseph asked that his bones be carried up when Israel left Egypt (Genesis 50:25)." }
 ---

@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "耶稣怎样说他和旧约律法的关系？", en: "How did Jesus describe his relationship to the Old Testament law?" }
     options:
-      - { zh: "“我来不是要废掉，乃是要成全”", en: "“I didn't come to destroy, but to fulfill”" }
-      - { zh: "律法已经没有意义了", en: "The law no longer means anything" }
-      - { zh: "他没有提到律法", en: "He did not mention the law" }
-    answer: 0
+      - { zh: "律法的条文都要逐字遵守", en: "Every rule must be kept to the letter" }
+      - { zh: "他来是要成全律法", en: "He came to fulfill the law" }
+      - { zh: "律法只在圣殿时代有效", en: "The law was valid only while the temple stood" }
+    answer: 1
     explain: { zh: "见马太福音 5:17。接着他用“你们听见有话说……只是我告诉你们”的方式，把诫命读进人的心里。", en: "See Matthew 5:17. He then used the pattern “You have heard that it was said ... But I tell you” to take the commandments into the heart." }
   - q: { zh: "登山宝训结尾的比喻，强调的是什么？", en: "What does the parable at the end of the Sermon emphasize?" }
     options:
-      - { zh: "听了耶稣的话还要去行，就像把房子盖在磐石上", en: "Hearing Jesus' words and also doing them, like building a house on rock" }
-      - { zh: "房子要盖得越高越好", en: "A house should be built as tall as possible" }
-      - { zh: "只要听就够了", en: "Hearing alone is enough" }
-    answer: 0
+      - { zh: "要多读经、多听道", en: "Reading and hearing much" }
+      - { zh: "要谨慎选择老师", en: "Choosing teachers carefully" }
+      - { zh: "听了还要去行", en: "Hearing and also doing" }
+    answer: 2
     explain: { zh: "见马太福音 7:24-27。听了不去行的人，好比把房子盖在沙土上。", en: "See Matthew 7:24-27. Someone who hears but does not act is like a man who built on sand." }
 sources:
   - label: { zh: "登山宝训（维基百科）", en: "Sermon on the Mount (Wikipedia)" }

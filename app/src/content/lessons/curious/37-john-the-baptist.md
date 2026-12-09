@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "众人问约翰“我们当做什么呢”，约翰怎样回答？", en: "When the crowds asked John, “What then must we do?” how did he answer?" }
     options:
-      - { zh: "有两件衣裳的，就分给那没有的；有食物的，也当这样行", en: "Whoever has two coats should give to whoever has none, and whoever has food should do the same" }
-      - { zh: "都搬到旷野去住", en: "Everyone should move to the wilderness" }
-      - { zh: "什么也不用做", en: "Nothing needs to be done" }
+      - { zh: "有两件衣裳的，分给没有的", en: "Whoever has two coats should share with whoever has none" }
+      - { zh: "离开城市，到旷野和我同住", en: "Leave the city and live with me in the wilderness" }
+      - { zh: "每天到圣殿献上赎罪祭", en: "Offer a sin offering at the temple every day" }
     answer: 0
     explain: { zh: "见路加福音 3:10-14。约翰也对税吏和兵丁说了具体的话。", en: "See Luke 3:10-14. John also gave specific words to tax collectors and soldiers." }
   - q: { zh: "约翰看见耶稣来，称他为什么？", en: "What did John call Jesus when he saw him coming?" }
     options:
-      - { zh: "神的羔羊，除去世人罪孽的", en: "The Lamb of God, who takes away the sin of the world" }
-      - { zh: "一位新的祭司", en: "A new priest" }
-      - { zh: "约翰自己的门徒", en: "One of John's own disciples" }
+      - { zh: "神的羔羊，除去世人罪孽的", en: "The Lamb of God, who takes away the world's sin" }
+      - { zh: "那位要来的先知以利亚", en: "Elijah, the prophet who was to come" }
+      - { zh: "从天上来的大祭司", en: "The high priest from heaven" }
     answer: 0
-    explain: { zh: "见约翰福音 1:29。", en: "See John 1:29." }
+    explain: { zh: "约翰说：“看哪，神的羔羊，除去世人罪孽的！”（约 1:29）。羔羊让人想起逾越节和献祭。约翰自己被问是不是以利亚时，说“我不是”（约 1:21）。", en: "John said, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29). The lamb recalls Passover and the sacrifices. When asked whether he himself was Elijah, John said, “I am not” (John 1:21)." }
 sources:
   - label: { zh: "施洗约翰（维基百科）", en: "John the Baptist (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/John_the_Baptist"
