@@ -97,5 +97,5 @@ Verse 20 says that doing so will “heap coals of fire on his head,” and inter
 不报复，并不等于要留在危险里。如果你正在受到伤害或虐待，请先保护自己的安全，寻求可信任的人和相关机构的帮助。保罗说“若是能行，总要尽力”，和睦需要双方。<br>
 Not retaliating does not mean staying in danger. If you are being harmed or abused, protect your safety first and seek help from people you trust and from the appropriate services. Paul says “if it is possible, as much as it is up to you”; peace takes two.
 
-“读罗马书 8 章：没有定罪，也没有隔绝”一课读罗马书的另一章，“恩赐和服事：每个人都有用处”一课讲恩赐，<br>
+“读罗马书 8 章：没有定罪，也没有隔绝”一课读罗马书的另一章，“恩赐和服事：每个人都有用处”一课讲恩赐，“受了冤屈的时候：交托、不报复，也可以说话”一课讲受到不公平对待的时候。<br>
 The lesson on Romans 8 reads another chapter of Romans, the lesson on gifts and serving discusses spiritual gifts, and the lesson on being treated unfairly discusses what to do when wronged.

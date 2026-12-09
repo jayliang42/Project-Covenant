@@ -80,7 +80,7 @@ Verse 2 says the earth was “formless and empty.” Over the next six days read
 
 ## 照着神的形像 | In God's image
 
-神说要照着自己的形像造人，使他们管理全地。然后，“神就照着自己的形像造人，乃是照着他的形像造男造女。”（创 1:26-27）。神赐福给他们，叫他们生养众多、治理这地（创 1:28）。男人和女人都有神的形像，都被托付照管受造的世界。“人是什么：神的形象、堕落和原罪”一课和<br>
+神说要照着自己的形像造人，使他们管理全地。然后，“神就照着自己的形像造人，乃是照着他的形像造男造女。”（创 1:26-27）。神赐福给他们，叫他们生养众多、治理这地（创 1:28）。男人和女人都有神的形像，都被托付照管受造的世界。<br>
 God said, “Let’s make man in our image, after our likeness.” Then “God created man in his own image. In God’s image he created him; male and female he created them” (Genesis 1:26-27). God blessed them and told them to be fruitful and to care for the earth (Genesis 1:28). Men and women alike bear God's image and are entrusted with the care of creation.
 
 ## 甚好，和第七日 | Good beyond measure, and the seventh day

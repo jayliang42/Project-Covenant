@@ -85,5 +85,5 @@ God did not give up on his sheep: “Behold, I myself, even I, will search for m
 
 ## 今天的带领者 | Leaders today
 
-这一章的结尾说：“你们作我的羊，我草场上的羊，乃是以色列人，我也是你们的神。”（结 34:31）。群羊属于神，不属于带领的人。今天在教会、家庭或任何地方带领别人的人，都要记得自己只是替主人照顾羊群。“带领者的品格：提摩太前书 3 章和提多书 1 章”一课谈了带领者应有的样式，<br>
+这一章的结尾说：“你们作我的羊，我草场上的羊，乃是以色列人，我也是你们的神。”（结 34:31）。群羊属于神，不属于带领的人。今天在教会、家庭或任何地方带领别人的人，都要记得自己只是替主人照顾羊群。<br>
 The chapter ends, “You my sheep, the sheep of my pasture, are men, and I am your God” (Ezekiel 34:31). The flock belongs to God, not to those who lead it. Anyone who leads others today, in church, family, or anywhere else, should remember that they are only caring for the flock on the owner's behalf.

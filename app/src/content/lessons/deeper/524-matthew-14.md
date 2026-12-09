@@ -65,7 +65,7 @@ check:
 
 ## 约翰之死 | The death of John
 
-分封的王希律囚禁并杀害了施洗约翰（太 14:1-12）。约翰的门徒把他的尸首领去埋葬，就去告诉耶稣。“耶稣听见了，就上船从那里独自退到野地里去。”（太 14:13）。经文没有多描写耶稣的心情，可是他在这时退到僻静的地方。悲伤的时候，退到神面前是合宜的。“施洗约翰：为耶稣预备道路的人”一课讲了约翰的一生，<br>
+分封的王希律囚禁并杀害了施洗约翰（太 14:1-12）。约翰的门徒把他的尸首领去埋葬，就去告诉耶稣。“耶稣听见了，就上船从那里独自退到野地里去。”（太 14:13）。经文没有多描写耶稣的心情，可是他在这时退到僻静的地方。悲伤的时候，退到神面前是合宜的。<br>
 Herod the tetrarch had imprisoned and killed John the Baptist (Matthew 14:1-12). John's disciples buried him and went to tell Jesus. “Now when Jesus heard this, he withdrew from there in a boat, to a deserted place apart” (Matthew 14:13). The text says little about Jesus' feelings, yet at this moment he withdrew to a quiet place. In grief it is fitting to withdraw to God.
 
 ## 就怜悯他们 | He had compassion on them
@@ -85,5 +85,5 @@ After sending the crowds away, Jesus went up the mountain alone to pray. The dis
 
 ## 主啊，救我 | Lord, save me
 
-彼得说：“主，如果是你，请叫我从水面上走到你那里去。”耶稣说：“你来吧。”彼得就在水面上走，只因见风甚大，就害怕，将要沉下去，便喊着说：“主啊，救我！”（太 14:28-30）。“耶稣赶紧伸手拉住他”（太 14:31）。彼得的信心软弱，可是他知道该向谁呼求，耶稣也立刻伸手。船上的人都拜他，说他是神的儿子（太 14:33）。讲耶稣在海面上走的那一课也讲了这个故事，<br>
+彼得说：“主，如果是你，请叫我从水面上走到你那里去。”耶稣说：“你来吧。”彼得就在水面上走，只因见风甚大，就害怕，将要沉下去，便喊着说：“主啊，救我！”（太 14:28-30）。“耶稣赶紧伸手拉住他”（太 14:31）。彼得的信心软弱，可是他知道该向谁呼求，耶稣也立刻伸手。船上的人都拜他，说他是神的儿子（太 14:33）。<br>
 Peter said, “Lord, if it is you, command me to come to you on the waters.” Jesus said, “Come!” Peter walked on the water, but when he saw that the wind was strong, he was afraid, and beginning to sink, he cried out, saying, “Lord, save me!” (Matthew 14:28-30). “Immediately Jesus stretched out his hand, took hold of him” (Matthew 14:31). Peter's faith was weak, yet he knew whom to call on, and Jesus reached out at once. Those in the boat worshiped him and called him the Son of God (Matthew 14:33).

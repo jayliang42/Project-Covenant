@@ -65,7 +65,7 @@ check:
 
 ## 列国到神面前来 | The nations called to court
 
-“众海岛啊，当在我面前静默；众民当重新得力，都要近前来才可以说话，我们可以彼此辩论。”（赛 41:1）。这一章像一场审判：神把列国叫到面前，问是谁在掌管历史。“谁从东方兴起一人”（赛 41:2）？许多解经者认为，这里指的是后来让被掳的人归回的波斯王古列。神说：“就是我─耶和华！我是首先的，也与末后的同在。”（赛 41:4）。“读以赛亚书 40 章：你们要安慰，安慰我的百姓”一课读了前一章，<br>
+“众海岛啊，当在我面前静默；众民当重新得力，都要近前来才可以说话，我们可以彼此辩论。”（赛 41:1）。这一章像一场审判：神把列国叫到面前，问是谁在掌管历史。“谁从东方兴起一人”（赛 41:2）？许多解经者认为，这里指的是后来让被掳的人归回的波斯王古列。神说：“就是我─耶和华！我是首先的，也与末后的同在。”（赛 41:4）。<br>
 “Keep silent before me, islands, and let the peoples renew their strength. Let them come near, then let them speak. Let’s meet together for judgment” (Isaiah 41:1). The chapter reads like a courtroom scene: God summons the nations and asks who is in charge of history. “Who has raised up one from the east?” (Isaiah 41:2). Many interpreters think this refers to Cyrus, the Persian king who later let the exiles return. God says, “I, Yahweh, the first, and with the last, I am he” (Isaiah 41:4).
 
 ## 我拣选你，并不弃绝你 | I have chosen you

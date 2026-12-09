@@ -85,5 +85,5 @@ James says that “nobody can tame the tongue” (James 3:8). “With it we bles
 
 ## 从上头来的智慧 | The wisdom from above
 
-“惟独从上头来的智慧，先是清洁，后是和平，温良柔顺，满有怜悯，多结善果，没有偏见，没有假冒。并且使人和平的，是用和平所栽种的义果。”（雅 3:17-18）。这样的智慧是神赐的，雅各在第 1 章说过，缺少智慧的可以求神（雅 1:5）。从上头来的智慧会表现在说话上：清洁、和平、柔顺，带来和睦。“神的智慧：“深哉，神丰富的智慧和知识！””一课谈了神的智慧，<br>
+“惟独从上头来的智慧，先是清洁，后是和平，温良柔顺，满有怜悯，多结善果，没有偏见，没有假冒。并且使人和平的，是用和平所栽种的义果。”（雅 3:17-18）。这样的智慧是神赐的，雅各在第 1 章说过，缺少智慧的可以求神（雅 1:5）。从上头来的智慧会表现在说话上：清洁、和平、柔顺，带来和睦。<br>
 “But the wisdom that is from above is first pure, then peaceful, gentle, reasonable, full of mercy and good fruits, without partiality, and without hypocrisy. Now the fruit of righteousness is sown in peace by those who make peace” (James 3:17-18). This wisdom is God's gift; in chapter 1 James said that anyone who lacks wisdom may ask God for it (James 1:5). Wisdom from above shows itself in speech that is pure, peaceful, and gentle, and that brings peace.

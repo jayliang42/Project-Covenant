@@ -68,7 +68,7 @@ check:
 “我又看见一个新天新地；因为先前的天地已经过去了，海也不再有了。我又看见圣城新耶路撒冷由神那里从天而降，预备好了，就如新妇妆饰整齐，等候丈夫”（启 21:1-2）。<br>
 “I saw a new heaven and a new earth: for the first heaven and the first earth have passed away, and the sea is no more. I saw the holy city, New Jerusalem, coming down out of heaven from God, prepared like a bride adorned for her husband” (Revelation 21:1-2).
 
-城是从天“而降”的。圣经最后的画面，是神把他的城带到地上，与人同住。启示录有许多象征的语言，各传统对细节有不同的读法，<br>
+城是从天“而降”的。圣经最后的画面，是神把他的城带到地上，与人同住。<br>
 The city comes “down” from heaven. The Bible's final picture is of God bringing his city to earth to live with people. Revelation uses much symbolic language, and traditions read its details differently; the lesson on how to read Revelation introduces several approaches.
 
 ## 神与人同住 | God dwells with people
@@ -95,5 +95,5 @@ The Bible ends with an invitation: “The Spirit and the bride say,” “Come!�
 然后是一个应许和一句祷告：“证明这事的说”：“是了，我必快来！”“阿们！主耶稣啊，我愿你来！”（启 22:20）。<br>
 Then comes a promise and a prayer: “He who testifies these things says,” “Yes, I come quickly.” “Amen! Yes, come, Lord Jesus” (Revelation 22:20).
 
-“故事的结局：新天新地”一课是这段经文的入门，“创造和新创造：从伊甸园到新耶路撒冷”一课把起初和结局放在一起读，<br>
+“故事的结局：新天新地”一课是这段经文的入门，“创造和新创造：从伊甸园到新耶路撒冷”一课把起初和结局放在一起读，“怎样读启示录”一课介绍读启示录的方法。<br>
 The lesson on how the story ends is an introduction to this passage, the lesson on creation and new creation reads the beginning and the end together, and the lesson on how to read Revelation explains how to approach the book.

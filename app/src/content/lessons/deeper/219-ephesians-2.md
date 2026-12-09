@@ -100,5 +100,5 @@ Paul does not say exactly what this wall refers to. In the Jerusalem temple of h
 恩典救了个人，也把不同背景的人放进同一个家。今天教会里有不同的民族、语言和背景，以弗所书 2 章提醒我们，十字架已经拆毁了隔断的墙。<br>
 Grace saves individuals and places people of different backgrounds into one household. Today the church gathers people of many peoples, languages, and backgrounds; Ephesians 2 reminds us that the cross has broken down the dividing wall.
 
-“逐卷导读：以弗所书”一课介绍全书，“恩典：为什么得救不能靠自己挣？”一课讲恩典，<br>
-The book guide to Ephesians introduces the whole letter, the lesson on grace explains why salvation cannot be earned,
+“逐卷导读：以弗所书”一课介绍全书，“恩典：为什么得救不能靠自己挣？”一课讲恩典，“耶路撒冷会议：外邦人要先守律法吗？”一课讲早期教会怎样接纳外邦信徒。<br>
+The book guide to Ephesians introduces the whole letter, the lesson on grace explains why salvation cannot be earned, and the lesson on the Jerusalem council tells how the early church welcomed Gentile believers.

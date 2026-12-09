@@ -100,5 +100,5 @@ Both kinds of people acted “by faith.” Faith does not guarantee an easy life
 下一章接着说：“我们既有这许多的见证人，如同云彩围着我们，就当放下各样的重担，脱去容易缠累我们的罪，存心忍耐，奔那摆在我们前头的路程”（来 12:1）。我们仰望的是耶稣，“他因那摆在前面的喜乐，就轻看羞辱，忍受了十字架的苦难，便坐在神宝座的右边”（来 12:2）。<br>
 The next chapter continues: “Therefore let’s also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let’s run with perseverance the race that is set before us” (Hebrews 12:1). We look to Jesus, “who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God” (Hebrews 12:2).
 
-“逐卷导读：希伯来书”一课介绍全书，“神为什么叫亚伯拉罕献以撒？”一课讨论亚伯拉罕献以撒，<br>
-The book guide to Hebrews introduces the whole letter, the lesson on Abraham and Isaac discusses that difficult story,
+“逐卷导读：希伯来书”一课介绍全书，“神为什么叫亚伯拉罕献以撒？”一课讨论亚伯拉罕献以撒，“成功神学：信心会带来健康和财富吗？”一课讨论信心和今生的祝福。<br>
+The book guide to Hebrews introduces the whole letter, the lesson on Abraham and Isaac discusses that difficult story, and the lesson on the prosperity gospel discusses faith and blessing in this life.

@@ -97,5 +97,5 @@ The earlier section asks whom we want to see us; this one asks where we set our 
 “所以”这个词，把不要忧虑和前面连在一起：既然我们的财宝在天上，天父也看顾我们，就可以放下忧虑。“你们要先求他的国和他的义，这些东西都要加给你们了。所以，不要为明天忧虑，因为明天自有明天的忧虑；一天的难处一天当就够了”（太 6:33-34）。<br>
 The word “therefore” ties this section to what comes before: since our treasure is in heaven and our Father cares for us, we can put down our worry. “But seek first God’s Kingdom, and his righteousness; and all these things will be given to you as well. Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient” (Matthew 6:33-34).
 
-“登山宝训：一段一段读马太福音 5–7 章”一课介绍整篇登山宝训，“禁食：为什么，怎样做”和“忧虑的时候”两课把这一章的教导用在生活里，<br>
+“登山宝训：一段一段读马太福音 5–7 章”一课介绍整篇登山宝训，“禁食：为什么，怎样做”和“忧虑的时候”两课把这一章的教导用在生活里，“表里如一：人前和暗中一样”一课讲人前人后的一致。<br>
 The lesson on the Sermon on the Mount introduces the whole sermon, the lessons on fasting and on anxiety apply this chapter to daily life, and the lesson on being the same inside and out discusses living the same in public and in private.

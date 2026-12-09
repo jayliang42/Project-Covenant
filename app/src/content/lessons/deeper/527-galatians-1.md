@@ -65,8 +65,8 @@ check:
 
 ## 为我们的罪舍己 | He gave himself for our sins
 
-“愿恩惠、平安从父神与我们的主耶稣基督归与你们！基督照我们父神的旨意，为我们的罪舍己，要救我们脱离这罪恶的世代。”（加 1:3-4）。保罗在书信的开头就讲出福音的中心：基督为我们舍己。这封信要讲的，就是这福音不能被更改。“逐卷导读：加拉太书”一课介绍了这封信，<br>
-“Grace to you and peace from God the Father and our Lord Jesus Christ, who gave himself for our sins, that he might deliver us out of this present evil age” (Galatians 1:3-4). From the opening lines Paul states the heart of the gospel: Christ gave himself for us. The whole letter insists that this gospel cannot be altered. The book guide to Galatians introduces the letter,
+“愿恩惠、平安从父神与我们的主耶稣基督归与你们！基督照我们父神的旨意，为我们的罪舍己，要救我们脱离这罪恶的世代。”（加 1:3-4）。保罗在书信的开头就讲出福音的中心：基督为我们舍己。这封信要讲的，就是这福音不能被更改。<br>
+“Grace to you and peace from God the Father and our Lord Jesus Christ, who gave himself for our sins, that he might deliver us out of this present evil age” (Galatians 1:3-4). From the opening lines Paul states the heart of the gospel: Christ gave himself for us. The whole letter insists that this gospel cannot be altered.
 
 ## 那并不是福音 | There is no other gospel
 

@@ -65,7 +65,7 @@ check:
 
 ## 旷野里的怨言 | Grumbling in the wilderness
 
-过红海以后不久，“以色列全会众在旷野向摩西、亚伦发怨言”，说：“巴不得我们早死在埃及地、耶和华的手下；那时我们坐在肉锅旁边，吃得饱足。”（出 16:2-3）。饥饿让他们把为奴的日子想得很美好。神没有先责备他们，先应许供应。“想抱怨的时候：发怨言和向神倾诉有什么分别？”一课谈了怨言和诉说的分别，<br>
+过红海以后不久，“以色列全会众在旷野向摩西、亚伦发怨言”，说：“巴不得我们早死在埃及地、耶和华的手下；那时我们坐在肉锅旁边，吃得饱足。”（出 16:2-3）。饥饿让他们把为奴的日子想得很美好。神没有先责备他们，先应许供应。<br>
 Soon after crossing the sea, “The whole congregation of the children of Israel murmured against Moses and against Aaron in the wilderness,” saying, “We wish that we had died by Yahweh’s hand in the land of Egypt, when we sat by the meat pots, when we ate our fill of bread” (Exodus 16:2-3). Hunger made their years of slavery look good. God did not begin with rebuke; he began with a promise to provide.
 
 ## 每天收每天的分 | A day's portion every day
@@ -85,5 +85,5 @@ On the sixth day they gathered twice as much, and on the seventh they did not go
 
 ## 生命的粮 | The bread of life
 
-“以色列人吃吗哪共四十年，直到进了有人居住之地，就是迦南的境界。”（出 16:35）。申命记说，神这样做，“使你知道，人活着不是单靠食物，乃是靠耶和华口里所出的一切话”（申 8:3）。耶稣说：“我就是生命的粮。到我这里来的，必定不饿”（约 6:35）。讲饼的主线的那一课顺着圣经看饼的主题，<br>
+“以色列人吃吗哪共四十年，直到进了有人居住之地，就是迦南的境界。”（出 16:35）。申命记说，神这样做，“使你知道，人活着不是单靠食物，乃是靠耶和华口里所出的一切话”（申 8:3）。耶稣说：“我就是生命的粮。到我这里来的，必定不饿”（约 6:35）。<br>
 “The children of Israel ate the manna forty years, until they came to an inhabited land” (Exodus 16:35). Deuteronomy says God did this to teach that people live by every word from his mouth, beyond bread alone (Deuteronomy 8:3). Jesus said, “I am the bread of life. Whoever comes to me will not be hungry” (John 6:35).

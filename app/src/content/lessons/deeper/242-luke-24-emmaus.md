@@ -95,5 +95,5 @@ Later Jesus appeared to all the disciples and said that “all things which are 
 “读经”和“擘饼”在这段故事里放在一起。今天，教会仍然在读神的话和领圣餐中遇见复活的主。<br>
 In this story, opening the Scriptures and breaking the bread belong together. Today the church still meets the risen Lord in the reading of God's word and in the Lord's Supper.
 
-“复活以后的相遇：以马忤斯、多马和加利利海边”一课讲复活后的几次显现，“怎样在旧约里读出基督”一课讲耶稣怎样教门徒读旧约，<br>
+“复活以后的相遇：以马忤斯、多马和加利利海边”一课讲复活后的几次显现，“怎样在旧约里读出基督”一课讲耶稣怎样教门徒读旧约，“新约怎样引用旧约：应验、模式和鉴戒”一课讲新约引用旧约的方式。<br>
 The lesson on meetings after the resurrection covers several appearances, the lesson on reading the Old Testament through Christ discusses how Jesus taught his disciples to read it, and the lesson on how the New Testament quotes the Old discusses the ways it does so.

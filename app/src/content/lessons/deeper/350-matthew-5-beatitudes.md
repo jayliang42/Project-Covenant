@@ -90,5 +90,5 @@ The first and eighth sayings both say “theirs is the Kingdom of Heaven,” fra
 
 ## 世上的盐和光 | Salt and light
 
-八福后面紧接着是：“你们是世上的盐……你们是世上的光。”（太 5:13-14）。有八福样子的人，会在世上发出影响。“盐的主线：从“立约的盐”到“你们是世上的盐””一课和<br>
+八福后面紧接着是：“你们是世上的盐……你们是世上的光。”（太 5:13-14）。有八福样子的人，会在世上发出影响。<br>
 Right after the Beatitudes comes, “You are the salt of the earth ... You are the light of the world” (Matthew 5:13-14). People who bear the marks of the Beatitudes will make a difference in the world.

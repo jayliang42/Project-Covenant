@@ -70,7 +70,7 @@ Second Timothy is probably Paul's last letter; he was in prison and knew that th
 
 ## 你看见了我的榜样 | You have seen my example
 
-保罗对提摩太说：“但你已经服从了我的教训、品行、志向、信心、宽容、爱心、忍耐，以及我在安提阿、以哥念、路司得所遭遇的逼迫、苦难。”（提后 3:10-11）。提摩太就是路司得人（徒 16:1），他可能亲眼看见保罗在那里被石头打。保罗说：“凡立志在基督耶稣里敬虔度日的也都要受逼迫。”（提后 3:12）。“路司得：被当作神，又被石头打”一课和<br>
+保罗对提摩太说：“但你已经服从了我的教训、品行、志向、信心、宽容、爱心、忍耐，以及我在安提阿、以哥念、路司得所遭遇的逼迫、苦难。”（提后 3:10-11）。提摩太就是路司得人（徒 16:1），他可能亲眼看见保罗在那里被石头打。保罗说：“凡立志在基督耶稣里敬虔度日的也都要受逼迫。”（提后 3:12）。<br>
 Paul told Timothy, “But you followed my teaching, conduct, purpose, faith, patience, love, steadfastness, persecutions, and sufferings: those things that happened to me at Antioch, Iconium, and Lystra” (2 Timothy 3:10-11). Timothy was from Lystra (Acts 16:1), and may have seen Paul stoned there. Paul says, “all who desire to live godly in Christ Jesus will suffer persecution” (2 Timothy 3:12).
 
 ## 从小明白圣经 | Knowing the Scriptures from childhood

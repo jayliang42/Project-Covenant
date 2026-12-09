@@ -75,7 +75,7 @@ check:
 
 ## 为那城求平安 | Seek the peace of the city
 
-“我所使你们被掳到的那城，你们要为那城求平安，为那城祷告耶和华；因为那城得平安，你们也随着得平安。”（耶 29:7）。巴比伦是掳走他们的城，神却叫他们为它祷告、求它的好处。“城的主线：从巴别城到新耶路撒冷”一课讲了圣经里的城，<br>
+“我所使你们被掳到的那城，你们要为那城求平安，为那城祷告耶和华；因为那城得平安，你们也随着得平安。”（耶 29:7）。巴比伦是掳走他们的城，神却叫他们为它祷告、求它的好处。<br>
 “Seek the peace of the city where I have caused you to be carried away captive, and pray to Yahweh for it; for in its peace you will have peace” (Jeremiah 29:7). Babylon was the city that had carried them off, yet God told them to pray for it and seek its good.
 
 ## 不要听假先知的话 | Do not listen to false prophets

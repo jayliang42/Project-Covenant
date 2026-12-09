@@ -85,5 +85,5 @@ His brothers fell down before him and said, “Behold, we are your servants.” 
 
 ## 把我的骸骨搬上去 | Carry up my bones
 
-约瑟活到一百一十岁。临死前，他对弟兄们说：“我要死了，但神必定看顾你们，领你们从这地上去，到他起誓所应许给亚伯拉罕、以撒、雅各之地。”他叫以色列人起誓，将来“要把我的骸骨从这里搬上去”（创 50:24-25）。他身在埃及，心却望着神的应许。几百年后，摩西出埃及的时候真的带着约瑟的骸骨（出 13:19）。希伯来书说：“约瑟因着信，临终的时候，提到以色列族将来要出埃及，并为自己的骸骨留下遗命。”（来 11:22）。“约瑟：被卖的弟弟和神的安排”一课讲了约瑟的一生，<br>
+约瑟活到一百一十岁。临死前，他对弟兄们说：“我要死了，但神必定看顾你们，领你们从这地上去，到他起誓所应许给亚伯拉罕、以撒、雅各之地。”他叫以色列人起誓，将来“要把我的骸骨从这里搬上去”（创 50:24-25）。他身在埃及，心却望着神的应许。几百年后，摩西出埃及的时候真的带着约瑟的骸骨（出 13:19）。希伯来书说：“约瑟因着信，临终的时候，提到以色列族将来要出埃及，并为自己的骸骨留下遗命。”（来 11:22）。<br>
 Joseph lived to one hundred ten. Before he died, he told his brothers, “I am dying, but God will” come to them and “bring you up out of this land to the land which he swore to Abraham, to Isaac, and to Jacob” (Genesis 50:24). He made the Israelites swear that they would “carry up my bones from here” (Genesis 50:25). He lived in Egypt, but his heart looked toward God's promise. Centuries later, when Moses led Israel out of Egypt, he took Joseph's bones with him (Exodus 13:19). Hebrews says, “By faith, Joseph, when his end was near, made mention of the departure of the children of Israel, and gave instructions concerning his bones” (Hebrews 11:22).

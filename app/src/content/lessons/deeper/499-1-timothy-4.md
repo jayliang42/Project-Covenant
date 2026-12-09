@@ -65,7 +65,7 @@ check:
 
 ## 凡神所造的物都是好的 | Everything God created is good
 
-保罗警告，“在后来的时候，必有人离弃真道”；这些人“禁止嫁娶，又禁戒食物”（提前 4:1-3）。可是保罗说：“凡神所造的物都是好的，若感谢着领受，就没有一样可弃的，都因神的道和人的祈求成为圣洁了。”（提前 4:4-5）。神所造的世界是好的，婚姻和食物都可以感谢着领受。“吃饭以前的感谢：一天三次想起神的供应”一课谈了饭前感谢，<br>
+保罗警告，“在后来的时候，必有人离弃真道”；这些人“禁止嫁娶，又禁戒食物”（提前 4:1-3）。可是保罗说：“凡神所造的物都是好的，若感谢着领受，就没有一样可弃的，都因神的道和人的祈求成为圣洁了。”（提前 4:4-5）。神所造的世界是好的，婚姻和食物都可以感谢着领受。<br>
 Paul warns that “in later times some will fall away from the faith”; such people forbid marriage and command people “to abstain from foods” (1 Timothy 4:1-3). But Paul says, “For every creature of God is good, and nothing is to be rejected, if it is received with thanksgiving. For it is sanctified through the word of God and prayer” (1 Timothy 4:4-5). The world God made is good; marriage and food can both be received with thanks.
 
 ## 在敬虔上操练自己 | Train yourself in godliness

@@ -65,7 +65,7 @@ check:
 
 ## 凭爱心行事 | Walk in love
 
-“所以，你们该效法神，好像蒙慈爱的儿女一样。也要凭爱心行事，正如基督爱我们，为我们舍了自己，当作馨香的供物和祭物，献与神。”（弗 5:1-2）。孩子会学父母的样子，蒙爱的儿女也学天父的样子。爱的标准是基督的舍己。“读以弗所书 4 章：竭力保守合一，脱去旧人，穿上新人”一课读了前一章，<br>
+“所以，你们该效法神，好像蒙慈爱的儿女一样。也要凭爱心行事，正如基督爱我们，为我们舍了自己，当作馨香的供物和祭物，献与神。”（弗 5:1-2）。孩子会学父母的样子，蒙爱的儿女也学天父的样子。爱的标准是基督的舍己。<br>
 “Be therefore imitators of God, as beloved children. Walk in love, even as Christ also loved us and gave himself up for us, an offering and a sacrifice to God for a sweet-smelling fragrance” (Ephesians 5:1-2). Children imitate their parents; beloved children imitate their heavenly Father. The measure of love is Christ's self-giving.
 
 ## 像光明的子女 | Children of light

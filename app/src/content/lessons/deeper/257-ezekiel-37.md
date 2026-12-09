@@ -105,5 +105,5 @@ In the second half of the chapter, God had Ezekiel join two sticks, marked for J
 约翰福音记载，复活的耶稣“就向他们吹一口气，说”：“你们受圣灵！”（约 20:22）。新约也说，神借着圣灵使信的人有新的生命，又应许身体将来复活。基督徒读这一章时，常把它和圣灵赐生命、将来的复活联系起来；同时，这个异象首先是给被掳的以色列人的应许。<br>
 John records that the risen Jesus “breathed on them, and said to them,” “Receive the Holy Spirit!” (John 20:22). The New Testament also says that God gives believers new life by the Spirit, and promises the future resurrection of the body. Christians reading this chapter often connect it with the Spirit giving life and with the coming resurrection; at the same time, the vision was first a promise to the exiles of Israel.
 
-“以西结：被掳之地的异象和枯骨复活”一课介绍以西结这个人，“圣灵：从创造到五旬节”一课讲圣灵在整本圣经里的工作，<br>
+“以西结：被掳之地的异象和枯骨复活”一课介绍以西结这个人，“圣灵：从创造到五旬节”一课讲圣灵在整本圣经里的工作，“身体的复活：读哥林多前书 15 章”一课讲将来的复活。<br>
 The lesson on Ezekiel introduces the prophet, the lesson on the Holy Spirit traces the Spirit's work through Scripture, and the lesson on the resurrection of the body discusses the future resurrection.

@@ -90,5 +90,5 @@ The second half of the chapter speaks of how to treat neighbors: “Don’t with
 
 ## 怎样读箴言的应许 | How to read the promises in Proverbs
 
-箴言 3 章说，智慧会带来长寿、平安，仓房充满有余（箴 3:2, 10）。箴言说的多半是生活的一般规律，并不是每一个人在每一种情况下都会得到的保证；约伯记和传道书也提醒我们，义人有时会受苦。读箴言的时候，可以把这些话看作智慧生活通常带来的果子，同时把结果交托给神。“怎样读诗篇和智慧书”和“成功神学：信心会带来健康和财富吗？”两课讲了这些，<br>
+箴言 3 章说，智慧会带来长寿、平安，仓房充满有余（箴 3:2, 10）。箴言说的多半是生活的一般规律，并不是每一个人在每一种情况下都会得到的保证；约伯记和传道书也提醒我们，义人有时会受苦。读箴言的时候，可以把这些话看作智慧生活通常带来的果子，同时把结果交托给神。<br>
 Proverbs 3 says that wisdom brings long life, peace, and barns filled with plenty (Proverbs 3:2, 10). Proverbs mostly describes general patterns of life, without guaranteeing that every person will receive these things in every situation; Job and Ecclesiastes also remind us that the righteous sometimes suffer. When reading Proverbs, we can take these words as the fruit that wise living usually brings, while entrusting the outcome to God.

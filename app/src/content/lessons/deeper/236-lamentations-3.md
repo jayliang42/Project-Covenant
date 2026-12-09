@@ -100,5 +100,5 @@ Later in the poem he recalls, “I called on your name, Yahweh, out of the lowes
 如果你正处在失去、哀伤或绝望之中，请不要一个人承受。告诉身边可信任的人；如果有伤害自己的念头，请马上联系当地的紧急服务或危机热线。<br>
 If you are in the midst of loss, grief, or despair, please do not carry it alone. Tell someone you trust; if you have thoughts of harming yourself, please contact local emergency services or a crisis line right away.
 
-“逐卷导读：耶利米哀歌”一课介绍全书，“失去亲人的时候”一课讲哀伤，<br>
-The book guide to Lamentations introduces the whole book, the lesson on losing a loved one discusses grief,
+“逐卷导读：耶利米哀歌”一课介绍全书，“失去亲人的时候”一课讲哀伤，“一天开始的时候：早晨的祷告”一课讲怎样开始每一天。<br>
+The book guide to Lamentations introduces the whole book, the lesson on losing a loved one discusses grief, and the lesson on morning prayer discusses how to begin each day.

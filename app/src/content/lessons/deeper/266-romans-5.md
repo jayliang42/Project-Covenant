@@ -98,5 +98,5 @@ Adam's disobedience brought sin and death; Christ's obedience brings righteousne
 “就如罪作王叫人死；照样，恩典也借着义作王，叫人因我们的主耶稣基督得永生”（罗 5:21）。<br>
 The chapter ends, “that as sin reigned in death, even so grace might reign through righteousness to eternal life through Jesus Christ our Lord” (Romans 5:21).
 
-“逐卷导读：罗马书”一课介绍整卷书，“称义和成圣：神的宣告和一生的改变”一课讲称义的教义，<br>
-The book guide to Romans introduces the whole letter, the lesson on justification and sanctification discusses the doctrine of justification,
+“逐卷导读：罗马书”一课介绍整卷书，“称义和成圣：神的宣告和一生的改变”一课讲称义的教义，“读罗马书 8 章：没有定罪，也没有隔绝”一课接着读罗马书。<br>
+The book guide to Romans introduces the whole letter, the lesson on justification and sanctification discusses the doctrine of justification, and the lesson on Romans 8 reads further in the letter.

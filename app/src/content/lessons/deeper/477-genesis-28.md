@@ -65,7 +65,7 @@ check:
 
 ## 离家的路上 | On the road away from home
 
-雅各骗取了哥哥以扫的祝福，以扫怀恨要杀他，母亲就叫他逃到哈兰的舅舅家去（创 27:41-45）。“雅各出了别是巴，向哈兰走去；到了一个地方，因为太阳落了，就在那里住宿，便拾起那地方的一块石头枕在头下”（创 28:10-11）。他孤身一人，前途未卜，问题还是他自己造成的。“雅各：抓住脚跟的人，后来叫以色列”一课讲了他的一生，<br>
+雅各骗取了哥哥以扫的祝福，以扫怀恨要杀他，母亲就叫他逃到哈兰的舅舅家去（创 27:41-45）。“雅各出了别是巴，向哈兰走去；到了一个地方，因为太阳落了，就在那里住宿，便拾起那地方的一块石头枕在头下”（创 28:10-11）。他孤身一人，前途未卜，问题还是他自己造成的。<br>
 Jacob had tricked his brother Esau out of his blessing; Esau wanted to kill him, so his mother sent him to her brother in Haran (Genesis 27:41-45). “Jacob went out from Beersheba, and went toward Haran. He came to a certain place, and stayed there all night, because the sun had set. He took one of the stones of the place, and put it under his head” (Genesis 28:10-11). He was alone, his future uncertain, and the trouble was of his own making.
 
 ## 梯子立在地上 | A stairway set on the earth

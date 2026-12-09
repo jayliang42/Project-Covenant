@@ -65,7 +65,7 @@ check:
 
 ## 若归向耶和华 | If you return to the Lord
 
-申命记是摩西在进迦南以前对百姓的讲论。他预先说，百姓若离弃神，就会被分散到万国；可是“你和你的子孙若尽心尽性归向耶和华─你的神，照着我今日一切所吩咐的听从他的话；那时，耶和华─你的神必怜恤你，救回你这被掳的子民”（申 30:2-3）。即使走到最远的地方，回转的门仍然开着。“读申命记 6 章：以色列啊，你要听”一课读了前面的部分，<br>
+申命记是摩西在进迦南以前对百姓的讲论。他预先说，百姓若离弃神，就会被分散到万国；可是“你和你的子孙若尽心尽性归向耶和华─你的神，照着我今日一切所吩咐的听从他的话；那时，耶和华─你的神必怜恤你，救回你这被掳的子民”（申 30:2-3）。即使走到最远的地方，回转的门仍然开着。<br>
 Deuteronomy records Moses' addresses to the people before they entered Canaan. He foretells that if they abandon God, they will be scattered among the nations; yet if they “return to Yahweh your God and obey his voice according to all that I command you today, you and your children, with all your heart and with all your soul,” then “Yahweh your God will release you from captivity, have compassion on you” (Deuteronomy 30:2-3). Even from the farthest place, the door to return stays open.
 
 ## 神必改变人心 | God will change the heart
@@ -80,5 +80,5 @@ Deuteronomy records Moses' addresses to the people before they entered Canaan. H
 
 ## 你要拣选生命 | Choose life
 
-“看哪，我今日将生与福，死与祸，陈明在你面前。”（申 30:15）。“我今日呼天唤地向你作见证；我将生死祸福陈明在你面前，所以你要拣选生命，使你和你的后裔都得存活；且爱耶和华─你的神，听从他的话，专靠他；因为他是你的生命”（申 30:19-20）。拣选生命，就是爱神、听从神、紧紧跟随神。神自己就是人的生命。“神如果预先知道一切，人还有自由吗？”一课谈了神的主权和人的选择，<br>
+“看哪，我今日将生与福，死与祸，陈明在你面前。”（申 30:15）。“我今日呼天唤地向你作见证；我将生死祸福陈明在你面前，所以你要拣选生命，使你和你的后裔都得存活；且爱耶和华─你的神，听从他的话，专靠他；因为他是你的生命”（申 30:19-20）。拣选生命，就是爱神、听从神、紧紧跟随神。神自己就是人的生命。<br>
 “Behold, I have set before you today life and prosperity, and death and evil” (Deuteronomy 30:15). “I call heaven and earth to witness against you today that I have set before you life and death, the blessing and the curse. Therefore choose life, that you may live, you and your descendants, to love Yahweh your God, to obey his voice, and to cling to him; for he is your life” (Deuteronomy 30:19-20). To choose life is to love God, obey him, and hold fast to him. God himself is our life.

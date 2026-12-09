@@ -106,5 +106,5 @@ Paul speaks of Timothy: “For they all seek their own, not the things of Jesus 
 他也提到以巴弗提。腓立比教会差他把供给送到保罗那里，他却病得“几乎要死”（腓 2:27）。保罗说：“你们要在主里欢欢乐乐地接待他，而且要尊重这样的人；因他为做基督的工夫，几乎至死，不顾性命”（腓 2:29-30）。基督的心，在这两个普通的同工身上看得见。<br>
 He also speaks of Epaphroditus. The Philippian church sent him with gifts for Paul, and he fell sick, “nearly to death” (Philippians 2:27). Paul says, “Receive him therefore in the Lord with all joy, and hold such people in honor, because for the work of Christ he came near to death, risking his life” (Philippians 2:29-30). The mind of Christ could be seen in these two ordinary co-workers.
 
-“逐卷导读：腓立比书”一课介绍全书，“谦卑：看自己合乎中道”一课讲谦卑，<br>
-The book guide to Philippians introduces the whole letter, the lesson on humility discusses humility,
+“逐卷导读：腓立比书”一课介绍全书，“谦卑：看自己合乎中道”一课讲谦卑，“耶稣是神，是后来才有的说法吗？”一课讲最早的信徒怎样敬拜耶稣。<br>
+The book guide to Philippians introduces the whole letter, the lesson on humility discusses humility, and the lesson on whether Jesus' divinity was a later idea discusses how the earliest believers worshipped Jesus.

@@ -95,5 +95,5 @@ Hebrews quotes Psalm 8 and then says, “But now we don’t see all things subje
 如今我们还看不见万物都服人。希伯来书说，耶稣成了人，经过受死的苦，先得了诗篇 8 篇所说的尊贵荣耀。保罗也引用这篇诗讲基督的复活：“神叫万物都服在他的脚下”（林前 15:27）。<br>
 We do not yet see all things subject to humankind. Hebrews says that Jesus became human and, through the suffering of death, was the first to receive the glory and honor Psalm 8 describes. Paul also quotes this psalm in speaking of Christ's resurrection: “He put all things in subjection under his feet” (1 Corinthians 15:27).
 
-“我的价值从哪里来？”一课讲人的价值，“形像主线：从“照着神的形像”到“变成主的形状””一课顺着圣经看神的形像，<br>
+“我的价值从哪里来？”一课讲人的价值，“形像主线：从“照着神的形像”到“变成主的形状””一课顺着圣经看神的形像，“受造的世界：管理、看守和顾惜”一课讲人怎样照管受造之物。<br>
 The lesson on where our worth comes from discusses human value, the lesson on the image thread follows the theme of God's image through the Bible, and the lesson on the created world discusses how people are to care for creation.

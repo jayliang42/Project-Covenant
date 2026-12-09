@@ -100,5 +100,5 @@ James says to be doers of the word, and to avoid deceiving ourselves by only hea
 这一章结尾说，虔诚要看得见：“在神我们的父面前，那清洁没有玷污的虔诚，就是看顾在患难中的孤儿寡妇，并且保守自己不沾染世俗”（雅 1:27）。<br>
 The chapter ends by saying that true religion can be seen: “Pure religion and undefiled before our God and Father is this: to visit the fatherless and widows in their affliction, and to keep oneself unstained by the world” (James 1:27).
 
-“逐卷导读：雅各书”一课介绍全书，“有疑惑、受试探的时候”一课讲面对试探，<br>
-The book guide to James introduces the whole letter, the lesson on doubts and temptations discusses facing temptation,
+“逐卷导读：雅各书”一课介绍全书，“有疑惑、受试探的时候”一课讲面对试探，“说话的伦理：诚实、传闲话和舌头”一课讲说话。<br>
+The book guide to James introduces the whole letter, the lesson on doubts and temptations discusses facing temptation, and the lesson on the ethics of speech discusses how we speak.

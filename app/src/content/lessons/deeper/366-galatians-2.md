@@ -85,5 +85,5 @@ When Paul saw “that they didn’t walk uprightly according to the truth of the
 
 ## 基督在我里面活着 | Christ lives in me
 
-“我因律法，就向律法死了，叫我可以向神活着。我已经与基督同钉十字架，现在活着的不再是我，乃是基督在我里面活着；并且我如今在肉身活着，是因信神的儿子而活；他是爱我，为我舍己。”（加 2:19-20）。保罗说的“我”还在肉身里活着，可是生命的中心已经换了：他靠着那位爱他、为他舍己的神的儿子活着。这一章最后说：“我不废掉神的恩；义若是借着律法得的，基督就是徒然死了。”（加 2:21）。“在基督里：与基督联合”一课讲了这个主题，<br>
+“我因律法，就向律法死了，叫我可以向神活着。我已经与基督同钉十字架，现在活着的不再是我，乃是基督在我里面活着；并且我如今在肉身活着，是因信神的儿子而活；他是爱我，为我舍己。”（加 2:19-20）。保罗说的“我”还在肉身里活着，可是生命的中心已经换了：他靠着那位爱他、为他舍己的神的儿子活着。这一章最后说：“我不废掉神的恩；义若是借着律法得的，基督就是徒然死了。”（加 2:21）。<br>
 “For I, through the law, died to the law, that I might live to God. I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me, and gave himself up for me” (Galatians 2:19-20). The “I” Paul speaks of still lives in the flesh, yet the center of his life has changed: he lives by trusting the Son of God who loved him and gave himself for him. The chapter ends, “I don’t reject the grace of God. For if righteousness is through the law, then Christ died for nothing!” (Galatians 2:21).

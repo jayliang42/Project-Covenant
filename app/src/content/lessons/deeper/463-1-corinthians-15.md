@@ -65,8 +65,8 @@ check:
 
 ## 我所领受又传给你们的 | What I received and passed on
 
-“我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了”（林前 15:3-4）。许多学者认为，这几句是保罗从更早的信徒那里领受、在教会里流传的信仰告白。保罗接着列出复活的见证人：矶法、十二使徒，“后来一时显给五百多弟兄看，其中一大半到如今还在”，然后是雅各、众使徒，“末了也显给我看”（林前 15:5-8）。“逐卷导读：哥林多前书”一课介绍了这封书信，<br>
-“For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures” (1 Corinthians 15:3-4). Many scholars think these lines are an early statement of faith that Paul received from believers before him and that circulated in the churches. Paul then lists the witnesses of the resurrection: Cephas, the twelve, then “over five hundred brothers at once, most of whom remain until now,” then James, all the apostles, and “last of all ... he appeared to me also” (1 Corinthians 15:5-8). The book guide to 1 Corinthians introduces the letter,
+“我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了”（林前 15:3-4）。许多学者认为，这几句是保罗从更早的信徒那里领受、在教会里流传的信仰告白。保罗接着列出复活的见证人：矶法、十二使徒，“后来一时显给五百多弟兄看，其中一大半到如今还在”，然后是雅各、众使徒，“末了也显给我看”（林前 15:5-8）。<br>
+“For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures” (1 Corinthians 15:3-4). Many scholars think these lines are an early statement of faith that Paul received from believers before him and that circulated in the churches. Paul then lists the witnesses of the resurrection: Cephas, the twelve, then “over five hundred brothers at once, most of whom remain until now,” then James, all the apostles, and “last of all ... he appeared to me also” (1 Corinthians 15:5-8).
 
 ## 蒙神的恩才成的 | By the grace of God I am what I am
 
@@ -90,5 +90,5 @@ Someone will ask, “How are the dead raised?” and, “With what kind of body 
 
 ## 死啊，你的毒钩在哪里？ | Death, where is your sting?
 
-保罗说，到那日，“死被得胜吞灭”的话就要应验：“死啊！你得胜的权势在哪里？死啊！你的毒钩在哪里？”（林前 15:54-55）。“感谢神，使我们借着我们的主耶稣基督得胜。”（林前 15:57）。所以，“你们务要坚固，不可摇动，常常竭力多做主工；因为知道，你们的劳苦在主里面不是徒然的”（林前 15:58）。复活的盼望并不叫人不再为离世的亲人伤心；我们仍然哀哭，只是带着盼望。“失去亲人的时候”一课也许能帮助正在哀伤的人，<br>
+保罗说，到那日，“死被得胜吞灭”的话就要应验：“死啊！你得胜的权势在哪里？死啊！你的毒钩在哪里？”（林前 15:54-55）。“感谢神，使我们借着我们的主耶稣基督得胜。”（林前 15:57）。所以，“你们务要坚固，不可摇动，常常竭力多做主工；因为知道，你们的劳苦在主里面不是徒然的”（林前 15:58）。复活的盼望并不叫人不再为离世的亲人伤心；我们仍然哀哭，只是带着盼望。<br>
 Paul says that on that day the saying “Death is swallowed up in victory” will come true: “Death, where is your sting? Hades, where is your victory?” (1 Corinthians 15:54-55). “But thanks be to God, who gives us the victory through our Lord Jesus Christ” (1 Corinthians 15:57). So, “be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord” (1 Corinthians 15:58). The hope of resurrection does not stop us from grieving for loved ones who have died; we still mourn, yet we mourn with hope.

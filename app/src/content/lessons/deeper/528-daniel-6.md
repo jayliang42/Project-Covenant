@@ -85,5 +85,5 @@ At dawn the king hurried to the den and called out, “Daniel, servant of the li
 
 ## 活神 | The living God
 
-大流士王降旨，叫全国的人“要在但以理的神面前，战兢恐惧。因为他是永远长存的活神，他的国永不败坏”（但 6:26）。一个外邦君王承认了以色列的神。但以理没有用力量反抗，只是忠心地祷告，神却借着这件事被高举。新约提到有人因着信“堵了狮子的口”（来 11:33）。“但以理：在异乡忠心的人”一课讲了但以理的一生，<br>
+大流士王降旨，叫全国的人“要在但以理的神面前，战兢恐惧。因为他是永远长存的活神，他的国永不败坏”（但 6:26）。一个外邦君王承认了以色列的神。但以理没有用力量反抗，只是忠心地祷告，神却借着这件事被高举。新约提到有人因着信“堵了狮子的口”（来 11:33）。<br>
 King Darius decreed that all his kingdom should “tremble and fear before the God of Daniel,” for he is the living God, steadfast forever (Daniel 6:26). A foreign king acknowledged the God of Israel. Daniel resisted with no force; he simply prayed faithfully, and God was exalted through it. The New Testament speaks of those who through faith “stopped the mouths of lions” (Hebrews 11:33).

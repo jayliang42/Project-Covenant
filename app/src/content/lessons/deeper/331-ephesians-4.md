@@ -65,7 +65,7 @@ check:
 
 ## 与蒙召的恩相称 | Worthy of the calling
 
-“我为主被囚的劝你们：既然蒙召，行事为人就当与蒙召的恩相称。”（弗 4:1）。前三章讲神在基督里赐下的各样福气，第 4 章开始讲怎样活出来。“读以弗所书 1 章：在基督里，天上各样属灵的福气”一课和<br>
+“我为主被囚的劝你们：既然蒙召，行事为人就当与蒙召的恩相称。”（弗 4:1）。前三章讲神在基督里赐下的各样福气，第 4 章开始讲怎样活出来。<br>
 “I therefore, the prisoner in the Lord, beg you to walk worthily of the calling with which you were called” (Ephesians 4:1). The first three chapters describe the blessings God has given in Christ; chapter 4 begins to show how to live them out.
 
 ## 竭力保守合一 | Keep the unity
@@ -102,5 +102,5 @@ Paul then lists several concrete things:
 - “不要叫神的圣灵担忧”（弗 4:30）。<br>
   “Don’t grieve the Holy Spirit of God” (Ephesians 4:30).
 
-最后一节说：“并要以恩慈相待，存怜悯的心，彼此饶恕，正如神在基督里饶恕了你们一样。”（弗 4:32）。我们饶恕人，是因为先被神饶恕了。“饶恕得罪我的人”一课讲了饶恕，<br>
+最后一节说：“并要以恩慈相待，存怜悯的心，彼此饶恕，正如神在基督里饶恕了你们一样。”（弗 4:32）。我们饶恕人，是因为先被神饶恕了。<br>
 The last verse says, “And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you” (Ephesians 4:32). We forgive because God first forgave us.

@@ -80,7 +80,7 @@ Right after the warning, Paul gives comfort: “No temptation has taken you exce
 
 ## 主的杯和主的饼 | The Lord's cup and bread
 
-“我所亲爱的弟兄啊，你们要逃避拜偶像的事。”（林前 10:14）。历史学者指出，哥林多城里有许多庙宇，庙里的宴席常和献给偶像的祭物连在一起。保罗说：“我们所祝福的杯，岂不是同领基督的血吗？我们所擘开的饼，岂不是同领基督的身体吗？我们虽多，仍是一个饼，一个身体，因为我们都是分受这一个饼。”（林前 10:16-17）。领圣餐的人和基督、也和彼此相连，所以不能一面领主的杯，一面参与拜偶像的宴席（林前 10:21）。各传统对圣餐的理解不同，<br>
+“我所亲爱的弟兄啊，你们要逃避拜偶像的事。”（林前 10:14）。历史学者指出，哥林多城里有许多庙宇，庙里的宴席常和献给偶像的祭物连在一起。保罗说：“我们所祝福的杯，岂不是同领基督的血吗？我们所擘开的饼，岂不是同领基督的身体吗？我们虽多，仍是一个饼，一个身体，因为我们都是分受这一个饼。”（林前 10:16-17）。领圣餐的人和基督、也和彼此相连，所以不能一面领主的杯，一面参与拜偶像的宴席（林前 10:21）。<br>
 “Therefore, my beloved, flee from idolatry” (1 Corinthians 10:14). Historians note that Corinth had many temples, and meals there were often tied to sacrifices offered to idols. Paul says, “The cup of blessing which we bless, isn’t it a sharing of the blood of Christ? The bread which we break, isn’t it a sharing of the body of Christ? Because there is one loaf of bread, we, who are many, are one body; for we all partake of the one loaf of bread” (1 Corinthians 10:16-17). Those who share the Lord's Supper are joined to Christ and to one another, so they cannot drink the Lord's cup and also take part in feasts for idols (1 Corinthians 10:21). Christian traditions understand the Lord's Supper in different ways; the lesson on baptism and the Supper across traditions introduces these views.
 
 ## 凡事都可行，但不都造就人 | Not all things build up

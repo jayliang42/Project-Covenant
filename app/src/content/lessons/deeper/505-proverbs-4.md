@@ -65,7 +65,7 @@ check:
 
 ## 父亲的教训 | A father's instruction
 
-“众子啊，要听父亲的教训，留心得知聪明。”（箴 4:1）。这位父亲说，他自己年轻时，父亲也是这样教导他：“你心要存记我的言语，遵守我的命令，便得存活。”（箴 4:4）。智慧在家里一代一代传下去。并不是每个人都有这样的父母；没有的人，也可以在教会和长辈身上找到这样的教导。“做父母的时候：爱、教导和交托”一课谈了在家里传承信仰，<br>
+“众子啊，要听父亲的教训，留心得知聪明。”（箴 4:1）。这位父亲说，他自己年轻时，父亲也是这样教导他：“你心要存记我的言语，遵守我的命令，便得存活。”（箴 4:4）。智慧在家里一代一代传下去。并不是每个人都有这样的父母；没有的人，也可以在教会和长辈身上找到这样的教导。<br>
 “Listen, sons, to a father’s instruction. Pay attention and know understanding” (Proverbs 4:1). The father says that when he was young, his own father taught him the same way: “Let your heart retain my words. Keep my commandments, and live” (Proverbs 4:4). Wisdom is handed down within families, generation after generation. Not everyone has had such parents; those who have not can still find this kind of guidance in the church and among older believers.
 
 ## 要得智慧 | Get wisdom
@@ -85,5 +85,5 @@ Proverbs contrasts two paths: “But the path of the righteous is like the dawni
 
 ## 不可偏向左右 | Turn neither right nor left
 
-“不可偏向左右；要使你的脚离开邪恶。”（箴 4:27）。智慧的路需要专心走下去。“每天一章箴言：日常生活的智慧”一课提供了一个读箴言的方法，<br>
+“不可偏向左右；要使你的脚离开邪恶。”（箴 4:27）。智慧的路需要专心走下去。<br>
 “Don’t turn to the right hand nor to the left. Remove your foot from evil” (Proverbs 4:27). The way of wisdom calls for steady focus.

@@ -100,5 +100,5 @@ In the WEB, “deeds” is plural, while “fruit” is singular. These nine qua
 “凡属基督耶稣的人，是已经把肉体连肉体的邪情私欲同钉在十字架上了。我们若是靠圣灵得生，就当靠圣灵行事。不要贪图虚名，彼此惹气，互相嫉妒”（加 5:24-26）。顺着圣灵而行，会在我们怎样对待身边的人上显出来。<br>
 “Those who belong to Christ have crucified the flesh with its passions and lusts. If we live by the Spirit, let’s also walk by the Spirit. Let’s not become conceited, provoking one another, and envying one another” (Galatians 5:24-26). Walking by the Spirit shows in how we treat the people around us.
 
-“逐卷导读：加拉太书”一课介绍整卷书，“品格的成长：圣灵所结的果子”一课逐一讲九样果子，<br>
-The book guide to Galatians introduces the whole letter, the lesson on growing in character looks at the nine aspects of the fruit one by one,
+“逐卷导读：加拉太书”一课介绍整卷书，“品格的成长：圣灵所结的果子”一课逐一讲九样果子，“读哥林多后书 4 章：宝贝放在瓦器里”一课读保罗的另一段书信。<br>
+The book guide to Galatians introduces the whole letter, the lesson on growing in character looks at the nine aspects of the fruit one by one, and the lesson on 2 Corinthians 4 reads another passage from Paul.

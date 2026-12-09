@@ -65,7 +65,7 @@ check:
 
 ## 金像和王的命令 | The golden image and the king's command
 
-尼布甲尼撒王在巴比伦立了一个金像，命令各族的人听见乐器的声音就要俯伏敬拜，不拜的人要扔在烈火的窑中（但 3:1-6）。沙得拉、米煞、亚伯尼歌是和但以理一起被掳到巴比伦的犹太青年，在巴比伦省做官（但 1:6-7; 2:49）。有人向王告发，说他们不敬拜金像（但 3:12）。“但以理：在异乡忠心的人”一课讲了他们的背景，“逐卷导读：但以理书”一课介绍了这卷书，<br>
+尼布甲尼撒王在巴比伦立了一个金像，命令各族的人听见乐器的声音就要俯伏敬拜，不拜的人要扔在烈火的窑中（但 3:1-6）。沙得拉、米煞、亚伯尼歌是和但以理一起被掳到巴比伦的犹太青年，在巴比伦省做官（但 1:6-7; 2:49）。有人向王告发，说他们不敬拜金像（但 3:12）。<br>
 King Nebuchadnezzar set up a golden image in Babylon and commanded people of every nation to fall down and worship it when they heard the music; whoever refused would be thrown into a burning furnace (Daniel 3:1-6). Shadrach, Meshach, and Abednego were young Jews taken to Babylon along with Daniel, and they served as officials in the province of Babylon (Daniel 1:6-7; 2:49). Some men reported to the king that they would not worship the image (Daniel 3:12).
 
 ## 有何神能救你们？ | Who is that god that will deliver you?
@@ -85,5 +85,5 @@ The king ordered the furnace heated seven times hotter than usual, and had them 
 
 ## 连火燎的气味也没有 | Not even the smell of fire
 
-他们出来的时候，“头发也没有烧焦，衣裳也没有变色，并没有火燎的气味”（但 3:27）。王称颂他们的神，说“没有别神能这样施行拯救”（但 3:29）。这个故事给受压力的信徒盼望。同时也要记得，圣经并不要求人主动寻求受苦；在可以的时候，寻求安全、保护自己和家人也是对的。“因为信仰被人取笑的时候”一课谈了在压力下持守信仰，<br>
+他们出来的时候，“头发也没有烧焦，衣裳也没有变色，并没有火燎的气味”（但 3:27）。王称颂他们的神，说“没有别神能这样施行拯救”（但 3:29）。这个故事给受压力的信徒盼望。同时也要记得，圣经并不要求人主动寻求受苦；在可以的时候，寻求安全、保护自己和家人也是对的。<br>
 When they came out, “The hair of their head wasn’t singed. Their pants weren’t changed, the smell of fire wasn’t even on them” (Daniel 3:27). The king praised their God, saying “there is no other god who is able to deliver like this” (Daniel 3:29). The story gives hope to believers under pressure. At the same time, Scripture does not ask anyone to seek out suffering; when possible, seeking safety and protecting oneself and one's family is right.

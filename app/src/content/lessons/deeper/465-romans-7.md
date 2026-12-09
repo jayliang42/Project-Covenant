@@ -85,5 +85,5 @@ Interpreters hold different views on the “I” in this passage. Some think Pau
 
 ## 谁能救我？ | Who will deliver me?
 
-“我真是苦啊！谁能救我脱离这取死的身体呢？感谢神，靠着我们的主耶稣基督就能脱离了。”（罗 7:24-25）。保罗的呼喊转成了感谢。如果你一再在同一件事上跌倒，不要因此认定神已经放弃你；可以继续向神认罪、求帮助，也让可信任的信徒陪你同行。如果是难以摆脱的习惯或成瘾，寻求专业的帮助也是对的。“信主以后又犯错了，怎么办？”一课谈了这一点，<br>
+“我真是苦啊！谁能救我脱离这取死的身体呢？感谢神，靠着我们的主耶稣基督就能脱离了。”（罗 7:24-25）。保罗的呼喊转成了感谢。如果你一再在同一件事上跌倒，不要因此认定神已经放弃你；可以继续向神认罪、求帮助，也让可信任的信徒陪你同行。如果是难以摆脱的习惯或成瘾，寻求专业的帮助也是对的。<br>
 “What a wretched man I am! Who will deliver me out of the body of this death? I thank God through Jesus Christ, our Lord!” (Romans 7:24-25). Paul's cry turns into thanksgiving. If you keep falling in the same area, do not conclude that God has given up on you; keep confessing to God and asking for help, and let a believer you trust walk with you. If it is a habit or an addiction that is hard to break, seeking professional help is also right.

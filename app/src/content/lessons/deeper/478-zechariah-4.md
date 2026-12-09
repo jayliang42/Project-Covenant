@@ -65,7 +65,7 @@ check:
 
 ## 归回以后的工作 | Work after the return
 
-以斯拉记记载，被掳的人归回以后，“先知哈该和易多的孙子撒迦利亚奉以色列神的名向犹大和耶路撒冷的犹大人说劝勉的话。于是撒拉铁的儿子所罗巴伯和约萨达的儿子耶书亚都起来动手建造耶路撒冷神的殿”（拉 5:1-2）。重建的工作曾经停下来，百姓灰心。撒迦利亚书 4 章就是在这样的背景下说的。“哈该、撒迦利亚和玛拉基：归回以后的三位先知”和“回到耶路撒冷：重建圣殿、城墙和信仰”两课介绍了这段历史，<br>
+以斯拉记记载，被掳的人归回以后，“先知哈该和易多的孙子撒迦利亚奉以色列神的名向犹大和耶路撒冷的犹大人说劝勉的话。于是撒拉铁的儿子所罗巴伯和约萨达的儿子耶书亚都起来动手建造耶路撒冷神的殿”（拉 5:1-2）。重建的工作曾经停下来，百姓灰心。撒迦利亚书 4 章就是在这样的背景下说的。<br>
 The book of Ezra records that after the exiles returned, “the prophets, Haggai the prophet and Zechariah the son of Iddo, prophesied to the Jews who were in Judah and Jerusalem,” and “Then Zerubbabel the son of Shealtiel, and Jeshua the son of Jozadak rose up and began to build God’s house which is at Jerusalem” (Ezra 5:1-2). The rebuilding had stalled, and the people were discouraged. Zechariah 4 speaks into that situation.
 
 ## 纯金的灯台和两棵橄榄树 | A golden lampstand and two olive trees

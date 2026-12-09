@@ -70,7 +70,7 @@ check:
 
 ## 衰老的图画 | Pictures of growing old
 
-接下来是一连串的图画：日头、月亮变暗，看守房屋的发颤，推磨的稀少，从窗户往外看的都昏暗，杏树开花，蚱蜢成为重担（传 12:2-5）。许多解经者认为，这些是描写身体衰老的比喻，例如手脚发抖、牙齿脱落、眼睛昏花、头发变白；也有人认为它描写的是一场暴风雨或一个家庭的衰败。无论怎样理解，经文都诚实地面对衰老和死亡，最后说：“尘土仍归于地，灵仍归于赐灵的神。”（传 12:7）。年老并不使人失去价值，<br>
+接下来是一连串的图画：日头、月亮变暗，看守房屋的发颤，推磨的稀少，从窗户往外看的都昏暗，杏树开花，蚱蜢成为重担（传 12:2-5）。许多解经者认为，这些是描写身体衰老的比喻，例如手脚发抖、牙齿脱落、眼睛昏花、头发变白；也有人认为它描写的是一场暴风雨或一个家庭的衰败。无论怎样理解，经文都诚实地面对衰老和死亡，最后说：“尘土仍归于地，灵仍归于赐灵的神。”（传 12:7）。<br>
 Then comes a series of pictures: the sun and moon grow dark, the keepers of the house tremble, the grinders cease because they are few, those who look out of the windows are darkened, the almond tree blossoms, the grasshopper becomes a burden (Ecclesiastes 12:2-5). Many interpreters read these as images of the aging body: trembling hands and legs, lost teeth, failing eyes, whitening hair; others think they describe a storm or a household in decline. However they are read, the verses face aging and death squarely, and end, “the dust returns to the earth as it was, and the spirit returns to God who gave it” (Ecclesiastes 12:7). Growing old does not make a person less valuable; the lesson on growing old discusses this.
 
 ## 虚空的虚空 | Vanity of vanities
@@ -85,5 +85,5 @@ Then comes a series of pictures: the sun and moon grow dark, the keepers of the 
 
 ## 总意就是：敬畏神 | The end of the matter
 
-“这些事都已听见了，总意就是：敬畏神，谨守他的诫命，这是人所当尽的本分”（传 12:13）。全书最后说：“因为人所做的事，连一切隐藏的事，无论是善是恶，神都必审问。”（传 12:14）。在一切看起来短暂、抓不住的事情中间，敬畏神是站得住的根基。“人活着是为了什么？”一课谈了人生意义的问题，<br>
+“这些事都已听见了，总意就是：敬畏神，谨守他的诫命，这是人所当尽的本分”（传 12:13）。全书最后说：“因为人所做的事，连一切隐藏的事，无论是善是恶，神都必审问。”（传 12:14）。在一切看起来短暂、抓不住的事情中间，敬畏神是站得住的根基。<br>
 “This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man” (Ecclesiastes 12:13). The book closes, “For God will bring every work into judgment, with every hidden thing, whether it is good, or whether it is evil” (Ecclesiastes 12:14). Amid all that seems brief and beyond our grasp, the fear of God is solid ground.

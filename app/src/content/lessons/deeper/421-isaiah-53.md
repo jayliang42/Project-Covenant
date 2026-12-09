@@ -90,5 +90,5 @@ People assumed he suffered for his own sin, “struck by God, and afflicted” (
 
 ## 先知说这话是指着谁？ | Who is the prophet talking about?
 
-埃塞俄比亚的太监读这段经，问腓利：“请问，先知说这话是指着谁？是指着自己呢？是指着别人呢？”（徒 8:34）。“腓利就开口从这经上起，对他传讲耶稣。”（徒 8:35）。新约多处把这段经文用在耶稣身上。许多犹太解经者则把这位仆人理解为以色列民族，因为以赛亚书别处也说：“你是我的仆人以色列”（赛 49:3）；也有人认为是指先知自己或另一个历史人物。基督徒的回应是：这位仆人“未行强暴，口中也没有诡诈”，又为别人的罪受苦，最符合耶稣的一生。“司提反和腓利：福音走出耶路撒冷”和“怎样在旧约里读出基督”两课谈了这些，<br>
+埃塞俄比亚的太监读这段经，问腓利：“请问，先知说这话是指着谁？是指着自己呢？是指着别人呢？”（徒 8:34）。“腓利就开口从这经上起，对他传讲耶稣。”（徒 8:35）。新约多处把这段经文用在耶稣身上。许多犹太解经者则把这位仆人理解为以色列民族，因为以赛亚书别处也说：“你是我的仆人以色列”（赛 49:3）；也有人认为是指先知自己或另一个历史人物。基督徒的回应是：这位仆人“未行强暴，口中也没有诡诈”，又为别人的罪受苦，最符合耶稣的一生。<br>
 Reading this passage, the Ethiopian eunuch asked Philip, “Who is the prophet talking about? About himself, or about someone else?” (Acts 8:34). “Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus” (Acts 8:35). The New Testament applies this passage to Jesus in several places. Many Jewish interpreters understand the servant as the people of Israel, since elsewhere Isaiah says, “You are my servant, Israel” (Isaiah 49:3); others have suggested the prophet himself or another historical figure. Christians respond that this servant, who “had done no violence, nor was any deceit in his mouth” and suffered for the sins of others, best fits the life of Jesus.

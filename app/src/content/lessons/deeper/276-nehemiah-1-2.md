@@ -95,5 +95,5 @@ In Jerusalem, Nehemiah first inspected the walls by night, then said to the peop
 有人嗤笑他们，尼希米回答：“天上的神必使我们亨通。我们作他仆人的，要起来建造”（尼 2:20）。祷告和行动在尼希米身上是连在一起的。<br>
 When some mocked them, Nehemiah answered, “The God of heaven will prosper us. Therefore we, his servants, will arise and build” (Nehemiah 2:20). In Nehemiah, prayer and action go together.
 
-“回到耶路撒冷：重建圣殿、城墙和信仰”一课讲归回以后的故事，“逐卷导读：以斯拉记和尼希米记”一课介绍这两卷书，“波斯王塞鲁士：被掳的人得以回家”一课讲归回的背景，<br>
+“回到耶路撒冷：重建圣殿、城墙和信仰”一课讲归回以后的故事，“逐卷导读：以斯拉记和尼希米记”一课介绍这两卷书，“波斯王塞鲁士：被掳的人得以回家”一课讲归回的背景，“读尼希米记 4 章：一手做工，一手拿兵器”一课接着读尼希米记。<br>
 The lesson on returning to Jerusalem tells the story after the return, the book guide to Ezra and Nehemiah introduces both books, the lesson on Cyrus gives the background of the return, and the lesson on Nehemiah 4 reads on in Nehemiah.

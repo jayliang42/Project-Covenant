@@ -80,5 +80,5 @@ James says that friendship with the world is hostility toward God (James 4:4). Y
 
 ## 主若愿意 | If the Lord wills
 
-有人说：“今天明天我们要往某城里去，在那里住一年，做买卖得利。”雅各回应：“其实明天如何，你们还不知道。你们的生命是什么呢？你们原来是一片云雾，出现少时就不见了。”（雅 4:13-14）。他们只当说：“主若愿意，我们就可以活着，也可以做这事，或做那事。”（雅 4:15）。雅各并不反对做计划和做生意，他提醒的是：计划要在神面前谦卑地做。“人若知道行善，却不去行，这就是他的罪了。”（雅 4:17）。“怎样做决定：寻求神的带领”一课谈了怎样做计划，<br>
+有人说：“今天明天我们要往某城里去，在那里住一年，做买卖得利。”雅各回应：“其实明天如何，你们还不知道。你们的生命是什么呢？你们原来是一片云雾，出现少时就不见了。”（雅 4:13-14）。他们只当说：“主若愿意，我们就可以活着，也可以做这事，或做那事。”（雅 4:15）。雅各并不反对做计划和做生意，他提醒的是：计划要在神面前谦卑地做。“人若知道行善，却不去行，这就是他的罪了。”（雅 4:17）。<br>
 Some say, “Today or tomorrow let’s go into this city, and spend a year there, trade, and make a profit.” James responds, “Whereas you don’t know what your life will be like tomorrow. For what is your life? For you are a vapor that appears for a little time, and then vanishes away” (James 4:13-14). Instead they ought to say, “If the Lord wills, we will both live, and do this or that” (James 4:15). James does not oppose planning or doing business; his point is that plans are to be made humbly before God. “To him therefore who knows to do good, and doesn’t do it, to him it is sin” (James 4:17).

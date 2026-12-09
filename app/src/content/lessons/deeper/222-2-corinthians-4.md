@@ -97,5 +97,5 @@ If you feel you cannot go on, please tell someone you trust, and consider seekin
 “所以，我们不丧胆。外体虽然毁坏，内心却一天新似一天”（林后 4:16）。保罗把眼前的苦楚称为“至暂至轻的苦楚”，因为它要成就“永远的荣耀”（林后 4:17）。“原来我们不是顾念所见的，乃是顾念所不见的；因为所见的是暂时的，所不见的是永远的”（林后 4:18）。<br>
 “Therefore we don’t faint, but though our outward man is decaying, yet our inward man is renewed day by day” (2 Corinthians 4:16). Paul calls present troubles “our light affliction, which is for the moment,” because they bring about an eternal weight of glory (2 Corinthians 4:17). “For the things which are seen are temporal, but the things which are not seen are eternal” (2 Corinthians 4:18).
 
-“逐卷导读：哥林多后书”一课介绍全书，“受苦的时候”一课讲在苦难中怎样走下去，<br>
-The book guide to 2 Corinthians introduces the whole letter, the lesson on suffering discusses how to keep going through hardship,
+“逐卷导读：哥林多后书”一课介绍全书，“受苦的时候”一课讲在苦难中怎样走下去，“心情低落的时候”一课讲怎样面对低落。<br>
+The book guide to 2 Corinthians introduces the whole letter, the lesson on suffering discusses how to keep going through hardship, and the lesson on feeling low discusses how to face low mood.

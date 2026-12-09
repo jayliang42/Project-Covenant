@@ -65,7 +65,7 @@ check:
 
 ## 担代软弱人的软弱 | Bearing with the weak
 
-“我们坚固的人应该担代不坚固人的软弱，不求自己的喜悦。我们各人务要叫邻舍喜悦，使他得益处，建立德行。因为基督也不求自己的喜悦”（罗 15:1-3）。这接续了罗马书 14 章关于饮食和日子的讨论：在次要的事上，信心坚固的人要体谅别人，不要只顾自己。“在次要的事上意见不同：罗马书 14 章”一课读了前一章，<br>
+“我们坚固的人应该担代不坚固人的软弱，不求自己的喜悦。我们各人务要叫邻舍喜悦，使他得益处，建立德行。因为基督也不求自己的喜悦”（罗 15:1-3）。这接续了罗马书 14 章关于饮食和日子的讨论：在次要的事上，信心坚固的人要体谅别人，不要只顾自己。<br>
 “Now we who are strong ought to bear the weaknesses of the weak, and not to please ourselves. Let each one of us please his neighbor for that which is good, to be building him up. For even Christ didn’t please himself” (Romans 15:1-3). This continues the discussion in Romans 14 about food and special days: on secondary matters, those whose faith is strong should bear with others and not think only of themselves.
 
 ## 为教训我们写的 | Written for our learning
@@ -85,5 +85,5 @@ check:
 
 ## 保罗的计划和请求 | Paul's plans and request
 
-保罗说，他立志“不在基督的名被称过的地方传福音，免得建造在别人的根基上”（罗 15:20）。他打算先把马其顿和亚该亚信徒的捐项送到耶路撒冷，然后经过罗马往西班牙去（罗 15:24-28）。他请罗马的信徒“与我一同竭力，为我祈求神”（罗 15:30）。伟大的使徒也需要别人的代祷。“读哥林多后书 8–9 章：捐得乐意的人是神所喜爱的”一课谈了这笔捐项，<br>
+保罗说，他立志“不在基督的名被称过的地方传福音，免得建造在别人的根基上”（罗 15:20）。他打算先把马其顿和亚该亚信徒的捐项送到耶路撒冷，然后经过罗马往西班牙去（罗 15:24-28）。他请罗马的信徒“与我一同竭力，为我祈求神”（罗 15:30）。伟大的使徒也需要别人的代祷。<br>
 Paul says he has made it his aim “to preach the Good News, not where Christ was already named, that I might not build on another’s foundation” (Romans 15:20). He planned to take the offering from the believers of Macedonia and Achaia to Jerusalem, and then to travel through Rome to Spain (Romans 15:24-28). He asks the believers in Rome to “strive together with me in your prayers to God for me” (Romans 15:30). Even the great apostle needed others to pray for him.

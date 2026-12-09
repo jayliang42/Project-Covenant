@@ -106,5 +106,5 @@ When a son later asks what the testimonies, statutes, and ordinances mean, “th
 回答孩子“为什么要守这些”的时候，先讲的是神的拯救，然后才是命令。神吩咐这些，是“使我们常得好处，蒙他保全我们的生命”（申 6:24）。<br>
 When children ask why we keep these commands, the answer begins with God's rescue, and only then the commands. God gave them “for our good always, that he might preserve us alive” (Deuteronomy 6:24).
 
-“怎样读旧约的叙事和律法”一课讲怎样读律法，“十诫：神给蒙救之民的十句话”一课讲十诫，“在家里一起读经祷告”一课讲怎样在家里谈论神的话，<br>
+“怎样读旧约的叙事和律法”一课讲怎样读律法，“十诫：神给蒙救之民的十句话”一课讲十诫，“在家里一起读经祷告”一课讲怎样在家里谈论神的话，“读申命记 30 章：你要拣选生命”一课接着读申命记。<br>
 The lesson on reading Old Testament narrative and law explains how to read the law, the lesson on the Ten Commandments discusses the ten words, and the lesson on reading and praying together at home discusses talking about God's words at home, and the lesson on Deuteronomy 30 reads on in Deuteronomy.

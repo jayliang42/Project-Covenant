@@ -65,7 +65,7 @@ check:
 
 ## 年年重复的祭物 | Sacrifices repeated year after year
 
-“律法既是将来美事的影儿，不是本物的真像”（来 10:1）。旧约的祭物每年献上，反而“叫人每年想起罪来；因为公牛和山羊的血，断不能除罪”（来 10:3-4）。作者引用诗篇 40 篇，说基督来是“为要照你的旨意行”（来 10:7-9）。“读利未记 16 章：赎罪日和两只山羊”一课读了每年的赎罪日，<br>
+“律法既是将来美事的影儿，不是本物的真像”（来 10:1）。旧约的祭物每年献上，反而“叫人每年想起罪来；因为公牛和山羊的血，断不能除罪”（来 10:3-4）。作者引用诗篇 40 篇，说基督来是“为要照你的旨意行”（来 10:7-9）。<br>
 The law has “a shadow of the good to come” (Hebrews 10:1). The yearly sacrifices served as “a yearly reminder of sins. For it is impossible that the blood of bulls and goats should take away sins” (Hebrews 10:3-4). Quoting Psalm 40, the writer says Christ came “to do your will” (Hebrews 10:7-9).
 
 ## 一次永远的献祭 | One sacrifice for all time

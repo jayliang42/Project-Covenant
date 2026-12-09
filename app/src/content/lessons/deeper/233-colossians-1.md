@@ -95,5 +95,5 @@ Paul names in particular “thrones or dominions or principalities or powers” 
 这一章最后，保罗说，从前隐藏的奥秘现在显明了，“就是基督在你们心里成了有荣耀的盼望”（西 1:27）。这奥秘是给“各人”的：“我们传扬他，是用诸般的智慧，劝戒各人，教导各人，要把各人在基督里完完全全地引到神面前”（西 1:28）。<br>
 At the end of the chapter Paul says that the mystery once hidden has now been revealed: “Christ in you, the hope of glory” (Colossians 1:27). This mystery is for everyone: “We proclaim him, admonishing every man and teaching every man in all wisdom, that we may present every man perfect in Christ Jesus” (Colossians 1:28).
 
-“逐卷导读：歌罗西书和腓利门书”一课介绍全书，“耶稣是谁：真神，也是真人”一课讲基督的位格，<br>
-The book guide to Colossians and Philemon introduces the whole letter, the lesson on the person of Christ discusses who Jesus is,
+“逐卷导读：歌罗西书和腓利门书”一课介绍全书，“耶稣是谁：真神，也是真人”一课讲基督的位格，“读腓立比书 2 章：以基督耶稣的心为心”一课读保罗另一段讲基督的话。<br>
+The book guide to Colossians and Philemon introduces the whole letter, the lesson on the person of Christ discusses who Jesus is, and the lesson on Philippians 2 reads another passage in which Paul writes about Christ.

@@ -102,5 +102,5 @@ Jesus rebuked the scribes and Pharisees for tithing even mint and dill while lea
 弥迦书的结尾说：“神啊，有何神像你，赦免罪孽……不永远怀怒，喜爱施恩？……又将我们的一切罪投于深海”（弥 7:18-19）。神要人好怜悯，因为他自己先喜爱施恩。<br>
 The book of Micah ends, “Who is a God like you, who pardons iniquity ... He doesn’t retain his anger forever, because he delights in loving kindness ... you will cast all their sins into the depths of the sea” (Micah 7:18-19). God asks us to love mercy because he himself delights in it first.
 
-“阿摩司和弥迦：神向你所要的是什么”一课介绍这两位先知，“工作和生意中的诚实：公道的天平”一课讲诚实的买卖，“巴兰和他的驴：想咒诅，却说出了祝福”一课讲弥迦书 6:5 提到的巴兰，<br>
+“阿摩司和弥迦：神向你所要的是什么”一课介绍这两位先知，“工作和生意中的诚实：公道的天平”一课讲诚实的买卖，“巴兰和他的驴：想咒诅，却说出了祝福”一课讲弥迦书 6:5 提到的巴兰，“读弥迦书 7 章：我虽跌倒，却要起来；有何神像你”一课接着读弥迦书。<br>
 The lesson on Amos and Micah introduces these two prophets, the lesson on honesty in work and business discusses fair dealing, the lesson on Balaam tells the story Micah 6:5 recalls, and the lesson on Micah 7 reads on in Micah.

@@ -85,5 +85,5 @@ God says, “Isn’t this the fast that I have chosen: to release the bonds of w
 
 ## 补破口的 | Repairer of the breach
 
-“那些出于你的人必修造久已荒废之处；你要建立拆毁累代的根基。你必称为补破口的，和重修路径与人居住的。”（赛 58:12）。这一章最后讲到安息日：不办自己的私事，“称安息日为可喜乐的”（赛 58:13）。敬拜包括与神亲近的时间，也包括对别人的公义和怜悯。耶稣也教导，禁食不是为了叫人看见（太 6:16-18）。“安息日和主日：基督徒怎样守第四条诫命”一课谈了安息日，<br>
+“那些出于你的人必修造久已荒废之处；你要建立拆毁累代的根基。你必称为补破口的，和重修路径与人居住的。”（赛 58:12）。这一章最后讲到安息日：不办自己的私事，“称安息日为可喜乐的”（赛 58:13）。敬拜包括与神亲近的时间，也包括对别人的公义和怜悯。耶稣也教导，禁食不是为了叫人看见（太 6:16-18）。<br>
 “Those who will be of you will build the old waste places. You will raise up the foundations of many generations. You will be called Repairer of the Breach, Restorer of Paths with Dwellings” (Isaiah 58:12). The chapter ends with the Sabbath: not doing one's own business, and calling “the Sabbath a delight” (Isaiah 58:13). Worship includes time drawing near to God and also justice and mercy toward others. Jesus also taught that fasting is not for being seen by others (Matthew 6:16-18).

@@ -85,5 +85,5 @@ Paul warns Timothy that some teach a different doctrine and are “obsessed with
 
 ## 嘱咐富足的人 | A charge to the rich
 
-保罗没有说富人一定不能得救，他教导他们怎样使用钱财：“你要嘱咐那些今世富足的人，不要自高，也不要倚靠无定的钱财；只要倚靠那厚赐百物给我们享受的神。”（提前 6:17）。“又要嘱咐他们行善，在好事上富足，甘心施舍，乐意供给人”（提前 6:18）。神“厚赐百物给我们享受”，钱财可以享用，也可以用来行善、帮助别人。最后，保罗嘱咐提摩太：“你要保守所托付你的”（提前 6:20）。“金钱和奉献”一课谈了怎样使用钱财，<br>
+保罗没有说富人一定不能得救，他教导他们怎样使用钱财：“你要嘱咐那些今世富足的人，不要自高，也不要倚靠无定的钱财；只要倚靠那厚赐百物给我们享受的神。”（提前 6:17）。“又要嘱咐他们行善，在好事上富足，甘心施舍，乐意供给人”（提前 6:18）。神“厚赐百物给我们享受”，钱财可以享用，也可以用来行善、帮助别人。最后，保罗嘱咐提摩太：“你要保守所托付你的”（提前 6:20）。<br>
 Paul does not say that the rich cannot be saved; he teaches them how to use their wealth: “Charge those who are rich in this present world that they not be arrogant, nor have their hope set on the uncertainty of riches” (1 Timothy 6:17), and he points them to “the living God, who richly provides us with everything to enjoy.” He continues, “that they do good, that they be rich in good works, that they be ready to distribute, willing to share” (1 Timothy 6:18). God “richly provides us with everything to enjoy”; money can be enjoyed and can also be used to do good and help others. Finally Paul charges Timothy, “guard that which is committed to you” (1 Timothy 6:20).

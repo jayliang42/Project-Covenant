@@ -65,7 +65,7 @@ check:
 
 ## 下到窑匠的家里去 | Down to the potter's house
 
-“你起来，下到窑匠的家里去，我在那里要使你听我的话。”（耶 18:2）。神用一个日常的场景教导耶利米。“我就下到窑匠的家里去，正遇他转轮做器皿。窑匠用泥做的器皿，在他手中做坏了，他又用这泥另做别的器皿；窑匠看怎样好，就怎样做。”（耶 18:3-4）。“圣经里的手艺和行业：木匠、制造帐棚的、窑匠和卖紫色布的”一课谈了古代的窑匠，<br>
+“你起来，下到窑匠的家里去，我在那里要使你听我的话。”（耶 18:2）。神用一个日常的场景教导耶利米。“我就下到窑匠的家里去，正遇他转轮做器皿。窑匠用泥做的器皿，在他手中做坏了，他又用这泥另做别的器皿；窑匠看怎样好，就怎样做。”（耶 18:3-4）。<br>
 “Arise, and go down to the potter’s house, and there I will cause you to hear my words” (Jeremiah 18:2). God teaches Jeremiah through an everyday scene. “Then I went down to the potter’s house, and behold, he was making something on the wheels. When the vessel that he made of the clay was marred in the hand of the potter, he made it again another vessel, as seemed good to the potter to make it” (Jeremiah 18:3-4).
 
 ## 泥在窑匠的手中 | Clay in the potter's hand
@@ -85,5 +85,5 @@ God told Jeremiah to say to the people of Judah, “Everyone return from his evi
 
 ## 窑匠的比喻在新约 | The potter in the New Testament
 
-保罗在罗马书 9 章也用窑匠和泥的比喻谈神的主权和怜悯（罗 9:20-21）；在哥林多后书 4 章，他说我们是“瓦器”，装着神的宝贝（林后 4:7）。“读罗马书 9 章：保罗的忧愁和神的怜悯”和“读哥林多后书 4 章：宝贝放在瓦器里”两课读了这些经文，<br>
+保罗在罗马书 9 章也用窑匠和泥的比喻谈神的主权和怜悯（罗 9:20-21）；在哥林多后书 4 章，他说我们是“瓦器”，装着神的宝贝（林后 4:7）。<br>
 In Romans 9 Paul also uses the picture of potter and clay to speak of God's sovereignty and mercy (Romans 9:20-21); in 2 Corinthians 4 he says we are “clay vessels” holding God's treasure (2 Corinthians 4:7).

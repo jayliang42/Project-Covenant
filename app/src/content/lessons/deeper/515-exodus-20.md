@@ -65,7 +65,7 @@ check:
 
 ## 先拯救，后吩咐 | Rescue first, then commands
 
-神吩咐这一切的话说：“我是耶和华─你的神，曾将你从埃及地为奴之家领出来。”（出 20:1-2）。十诫的第一句话是神做过的事，然后才是人要做的事。以色列人守诫命，是为了回应救他们的神，并不是为了换取拯救。“十诫：神给蒙救之民的十句话”一课介绍了十诫，<br>
+神吩咐这一切的话说：“我是耶和华─你的神，曾将你从埃及地为奴之家领出来。”（出 20:1-2）。十诫的第一句话是神做过的事，然后才是人要做的事。以色列人守诫命，是为了回应救他们的神，并不是为了换取拯救。<br>
 God spoke all these words, saying, “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage.” (Exodus 20:1-2). The first words of the Ten Commandments describe what God has done; only after that come the things people are to do. Israel kept the commandments in response to the God who had rescued them, and not in order to earn rescue.
 
 ## 人和神的关系 | Our relationship with God
@@ -80,5 +80,5 @@ The later commandments concern our relationships with one another: “Honor your
 
 ## 挨近幽暗之中 | Into the thick darkness
 
-“众百姓见雷轰、闪电、角声、山上冒烟，就都发颤，远远地站立”，他们求摩西替他们和神说话（出 20:18-19）。摩西说：“不要惧怕；因为神降临是要试验你们，叫你们时常敬畏他，不致犯罪。”（出 20:20）。“于是百姓远远地站立；摩西就挨近神所在的幽暗之中。”（出 20:21）。新约说，信徒今天可以借着耶稣坦然来到神面前（来 4:16）。“基督徒和旧约的律法：成全、不在律法以下，也要善用律法”一课谈了基督徒怎样看律法，<br>
+“众百姓见雷轰、闪电、角声、山上冒烟，就都发颤，远远地站立”，他们求摩西替他们和神说话（出 20:18-19）。摩西说：“不要惧怕；因为神降临是要试验你们，叫你们时常敬畏他，不致犯罪。”（出 20:20）。“于是百姓远远地站立；摩西就挨近神所在的幽暗之中。”（出 20:21）。新约说，信徒今天可以借着耶稣坦然来到神面前（来 4:16）。<br>
 “All the people perceived the thunderings, the lightnings, the sound of the trumpet, and the mountain smoking. When the people saw it, they trembled, and stayed at a distance,” and they asked Moses to speak to them in God's place (Exodus 20:18-19). Moses said, “Don’t be afraid, for God has come to test you, and that his fear may be before you, that you won’t sin” (Exodus 20:20). “The people stayed at a distance, and Moses came near to the thick darkness where God was” (Exodus 20:21). The New Testament says that believers today may come boldly before God through Jesus (Hebrews 4:16).

@@ -65,7 +65,7 @@ check:
 
 ## 记念你的眼泪 | Remembering your tears
 
-“作基督耶稣使徒的保罗写信给我亲爱的儿子提摩太。”（提后 1:1-2）。许多学者认为，这是保罗最后一封信，写信时他在罗马被囚。保罗说，他祈祷的时候不住地想念提摩太，“记念你的眼泪，昼夜切切地想要见你”（提后 1:3-4）。信仰里的情谊是真实的，分离也是真实的痛。“提摩太：年轻的同工”一课讲了提摩太的故事，<br>
+“作基督耶稣使徒的保罗写信给我亲爱的儿子提摩太。”（提后 1:1-2）。许多学者认为，这是保罗最后一封信，写信时他在罗马被囚。保罗说，他祈祷的时候不住地想念提摩太，“记念你的眼泪，昼夜切切地想要见你”（提后 1:3-4）。信仰里的情谊是真实的，分离也是真实的痛。<br>
 Paul writes “to Timothy, my beloved child” (2 Timothy 1:2). Many scholars think this is Paul's last letter, written while he was imprisoned in Rome. Paul says he remembers Timothy constantly in his prayers, “remembering your tears,” longing night and day to see him (2 Timothy 1:3-4). Friendship in faith is real, and so is the pain of separation.
 
 ## 外祖母和母亲的信心 | The faith of a grandmother and a mother
@@ -90,5 +90,5 @@ Paul recalls “the sincere faith that is in you, which lived first in your gran
 
 ## 被离弃，也被找着 | Deserted, and also sought out
 
-“凡在亚细亚的人都离弃我”（提后 1:15）。可是阿尼色弗“屡次使我畅快，不以我的锁链为耻”，在罗马的时候“殷勤地找我，并且找着了”（提后 1:16-17）。在别人离开的时候，一个愿意来探望的朋友十分宝贵。“保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马”一课讲了阿尼色弗，<br>
+“凡在亚细亚的人都离弃我”（提后 1:15）。可是阿尼色弗“屡次使我畅快，不以我的锁链为耻”，在罗马的时候“殷勤地找我，并且找着了”（提后 1:16-17）。在别人离开的时候，一个愿意来探望的朋友十分宝贵。<br>
 “All who are in Asia turned away from me” (2 Timothy 1:15). Yet Onesiphorus “often refreshed me,” and when he was in Rome, “he sought me diligently and found me” (2 Timothy 1:16-17). When others walk away, a friend who comes to visit is precious.

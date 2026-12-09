@@ -65,7 +65,7 @@ check:
 
 ## 十个童女 | Ten virgins
 
-“那时，天国好比十个童女拿着灯出去迎接新郎。其中有五个是愚拙的，五个是聪明的。”（太 25:1-2）。愚拙的没有预备油，新郎来迟了，她们去买油的时候，“新郎到了。那预备好了的，同他进去坐席，门就关了”（太 25:10）。耶稣的结论是：“所以，你们要警醒；因为那日子，那时辰，你们不知道。”（太 25:13）。警醒的意思是随时预备好，不在于计算日子。“等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊”一课讲了这三个比喻，<br>
+“那时，天国好比十个童女拿着灯出去迎接新郎。其中有五个是愚拙的，五个是聪明的。”（太 25:1-2）。愚拙的没有预备油，新郎来迟了，她们去买油的时候，“新郎到了。那预备好了的，同他进去坐席，门就关了”（太 25:10）。耶稣的结论是：“所以，你们要警醒；因为那日子，那时辰，你们不知道。”（太 25:13）。警醒的意思是随时预备好，不在于计算日子。<br>
 “Then the Kingdom of Heaven will be like ten virgins, who took their lamps, and went out to meet the bridegroom. Five of them were foolish, and five were wise” (Matthew 25:1-2). The foolish ones brought no oil; the bridegroom was delayed, and while they went to buy oil, “the bridegroom came, and those who were ready went in with him to the wedding feast, and the door was shut” (Matthew 25:10). Jesus concludes: “Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming” (Matthew 25:13). To watch is to be ready at any time; it has nothing to do with calculating dates.
 
 ## 按才受托 | The talents
@@ -85,5 +85,5 @@ The servant with one talent said, “Lord, I knew you that you are a hard man ..
 
 ## 最小的弟兄是谁？ | Who are the least of these?
 
-解经者对“我这弟兄中一个最小的”有不同的理解。许多人认为它指一切有需要的人；也有许多人认为它主要指耶稣的门徒，特别是为福音受苦缺乏的信徒（参太 10:42；12:49-50）。无论哪一种理解，这段经文都告诉我们，耶稣把自己和软弱缺乏的人连在一起。比喻最后说，“这些人要往永刑里去；那些义人要往永生里去”（太 25:46），提醒我们这些事关系重大。讲基督再来和几种末世观的那一课介绍了不同的看法，“孤儿、寡妇和寄居的：圣经怎样关心穷人”一课谈了圣经怎样关心穷人，<br>
+解经者对“我这弟兄中一个最小的”有不同的理解。许多人认为它指一切有需要的人；也有许多人认为它主要指耶稣的门徒，特别是为福音受苦缺乏的信徒（参太 10:42；12:49-50）。无论哪一种理解，这段经文都告诉我们，耶稣把自己和软弱缺乏的人连在一起。比喻最后说，“这些人要往永刑里去；那些义人要往永生里去”（太 25:46），提醒我们这些事关系重大。<br>
 Interpreters understand “the least of these my brothers” in different ways. Many take it to mean all people in need; many others take it to mean mainly Jesus' disciples, especially believers suffering want for the gospel (compare Matthew 10:42; 12:49-50). Either way, the passage shows that Jesus identifies himself with the weak and needy. The parable closes, “These will go away into eternal punishment, but the righteous into eternal life” (Matthew 25:46), a reminder that these things carry great weight.

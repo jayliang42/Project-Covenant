@@ -95,5 +95,5 @@ Paul wrote these words to comfort: “Therefore comfort one another with these w
 如果你正在为失去亲人而哀伤，不必压抑自己的眼泪。可以把哀伤带到神面前，也让身边的人陪伴你。如果哀伤长期压得你无法正常生活，或者有伤害自己的念头，请尽快寻求医生、心理辅导或危机热线的帮助。<br>
 If you are grieving the loss of someone you love, you need not hold back your tears. Bring your grief to God, and let people around you keep you company. If grief weighs on you so long that you cannot carry on daily life, or if you have thoughts of harming yourself, please seek help from a doctor, a counsellor, or a crisis line as soon as you can.
 
-“失去亲人的时候”一课讲怎样走过哀伤，“身体的复活：读哥林多前书 15 章”一课讲复活的盼望，<br>
+“失去亲人的时候”一课讲怎样走过哀伤，“身体的复活：读哥林多前书 15 章”一课讲复活的盼望，“逐卷导读：帖撒罗尼迦前后书”一课介绍这两封信。<br>
 The lesson on grief discusses how to walk through loss, the lesson on the resurrection of the body discusses the hope of resurrection, and the book guide to the Thessalonian letters introduces both letters.

@@ -85,5 +85,5 @@ Paul says, “For we know that if the earthly house of our tent is dissolved, we
 
 ## 劝人与神和好 | The ministry of reconciliation
 
-“一切都是出于神；他借着基督使我们与他和好，又将劝人与他和好的职分赐给我们。这就是神在基督里，叫世人与自己和好，不将他们的过犯归到他们身上”（林后 5:18-19）。所以，“我们作基督的使者，就好像神借我们劝你们一般。我们替基督求你们与神和好。”（林后 5:20）。和好的根据是：“神使那无罪……的，替我们成为罪，好叫我们在他里面成为神的义。”（林后 5:21）。基督徒对这节经文怎样说明十字架有不同的侧重，<br>
+“一切都是出于神；他借着基督使我们与他和好，又将劝人与他和好的职分赐给我们。这就是神在基督里，叫世人与自己和好，不将他们的过犯归到他们身上”（林后 5:18-19）。所以，“我们作基督的使者，就好像神借我们劝你们一般。我们替基督求你们与神和好。”（林后 5:20）。和好的根据是：“神使那无罪……的，替我们成为罪，好叫我们在他里面成为神的义。”（林后 5:21）。<br>
 “But all things are of God, who reconciled us to himself through Jesus Christ, and gave to us the ministry of reconciliation; namely, that God was in Christ reconciling the world to himself, not reckoning to them their trespasses” (2 Corinthians 5:18-19). So “We are therefore ambassadors on behalf of Christ, as though God were entreating by us: we beg you on behalf of Christ, be reconciled to God” (2 Corinthians 5:20). The basis of reconciliation is this: “For him who knew no sin he made to be sin on our behalf; so that in him we might become the righteousness of God” (2 Corinthians 5:21). Christians place different emphases on how this verse explains the cross; the lesson on what the cross accomplished introduces them.

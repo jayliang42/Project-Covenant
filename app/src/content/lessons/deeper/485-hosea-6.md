@@ -65,7 +65,7 @@ check:
 
 ## 来吧，我们归向耶和华 | Come, let us return
 
-“来吧，我们归向耶和华！他撕裂我们，也必医治；他打伤我们，也必缠裹。”（何 6:1）。“过两天他必使我们苏醒，第三天他必使我们兴起，我们就在他面前得以存活。”（何 6:2）。这里的“撕裂”和“打伤”，是指神因百姓的罪而管教他们（何 5:14）。“何西阿：不肯放手的爱”一课介绍了这位先知，<br>
+“来吧，我们归向耶和华！他撕裂我们，也必医治；他打伤我们，也必缠裹。”（何 6:1）。“过两天他必使我们苏醒，第三天他必使我们兴起，我们就在他面前得以存活。”（何 6:2）。这里的“撕裂”和“打伤”，是指神因百姓的罪而管教他们（何 5:14）。<br>
 “Come! Let’s return to Yahweh; for he has torn us to pieces, and he will heal us; he has injured us, and he will bind up our wounds” (Hosea 6:1). “After two days he will revive us. On the third day he will raise us up, and we will live before him” (Hosea 6:2). The “tearing” and “injuring” refer to God's discipline of his people because of their sin (Hosea 5:14).
 
 ## 竭力追求认识他 | Press on to know him

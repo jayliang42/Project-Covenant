@@ -85,5 +85,5 @@ Quoting Deuteronomy, Paul says no one needs to go up to heaven or down to the ab
 
 ## 神整天伸手 | God stretches out his hands all day
 
-这一章最后引用以赛亚书：“我整天伸手招呼那悖逆顶嘴的百姓。”（罗 10:21）。人不听从，神却一直伸手招呼。保罗在 11 章接着讲，神并没有弃绝他的百姓。“读罗马书 8 章：没有定罪，也没有隔绝”一课读了前面的经文，<br>
+这一章最后引用以赛亚书：“我整天伸手招呼那悖逆顶嘴的百姓。”（罗 10:21）。人不听从，神却一直伸手招呼。保罗在 11 章接着讲，神并没有弃绝他的百姓。<br>
 The chapter ends by quoting Isaiah: “All day long I stretched out my hands to a disobedient and contrary people” (Romans 10:21). Though people do not listen, God keeps stretching out his hands to them. In chapter 11 Paul goes on to say that God has not rejected his people.

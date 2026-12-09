@@ -65,7 +65,7 @@ check:
 
 ## 你们就是我们的荐信 | You are our letter
 
-当时有些人带着推荐信到哥林多，质疑保罗的资格。保罗说：“你们就是我们的荐信，写在我们的心里，被众人所知道所念诵的。”（林后 3:2）。他们是“基督的信”，“不是用墨写的，乃是用永生神的灵写的；不是写在石版上，乃是写在心版上。”（林后 3:3）。这呼应了耶利米和以西结所应许的新约：神要把律法写在人心上（耶 31:33；结 36:26）。“读哥林多后书 1 章：赐各样安慰的神”一课读了前面的部分，<br>
+当时有些人带着推荐信到哥林多，质疑保罗的资格。保罗说：“你们就是我们的荐信，写在我们的心里，被众人所知道所念诵的。”（林后 3:2）。他们是“基督的信”，“不是用墨写的，乃是用永生神的灵写的；不是写在石版上，乃是写在心版上。”（林后 3:3）。这呼应了耶利米和以西结所应许的新约：神要把律法写在人心上（耶 31:33；结 36:26）。<br>
 Some had come to Corinth with letters of recommendation and questioned Paul's credentials. Paul replies, “You are our letter, written in our hearts, known and read by all men” (2 Corinthians 3:2). They are a letter of Christ, written by the Spirit of the living God on tablets that are hearts of flesh (2 Corinthians 3:3). This echoes the new covenant promised by Jeremiah and Ezekiel: God will write his law on people's hearts (Jeremiah 31:33; Ezekiel 36:26).
 
 ## 我们所能承担的，乃是出于神 | Our sufficiency is from God
@@ -85,5 +85,5 @@ Paul speaks of a veil that keeps people from understanding: “But whenever some
 
 ## 荣上加荣 | From glory to glory
 
-“我们众人既然敞着脸得以看见主的荣光，好像从镜子里返照，就变成主的形状，荣上加荣，如同从主的灵变成的。”（林后 3:18）。摩西蒙着脸，信徒却“敞着脸”来到主面前。改变是一个过程，是圣灵在我们注视主的时候一点一点成就的。“品格的成长：圣灵所结的果子”一课谈了这样的成长，<br>
+“我们众人既然敞着脸得以看见主的荣光，好像从镜子里返照，就变成主的形状，荣上加荣，如同从主的灵变成的。”（林后 3:18）。摩西蒙着脸，信徒却“敞着脸”来到主面前。改变是一个过程，是圣灵在我们注视主的时候一点一点成就的。<br>
 “But we all, with unveiled face seeing the glory of the Lord as in a mirror, are transformed into the same image from glory to glory, even as from the Lord, the Spirit” (2 Corinthians 3:18). Moses veiled his face; believers come before the Lord with unveiled faces. Change is a process, worked little by little by the Spirit as we behold the Lord.

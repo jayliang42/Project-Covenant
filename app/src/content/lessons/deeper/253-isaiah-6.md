@@ -113,5 +113,5 @@ The chapter still ends with hope: “as a terebinth, and as an oak, whose stump 
 约翰福音引用了以赛亚书 6:10 以后说：“以赛亚因为看见他的荣耀，就指着他说这话”（约 12:41）。约翰的意思是，以赛亚在宝座上看见的荣耀，就是耶稣的荣耀。<br>
 After quoting Isaiah 6:10, John's Gospel says, “Isaiah said these things when he saw his glory, and spoke of him” (John 12:41). John means that the glory Isaiah saw on the throne was the glory of Jesus.
 
-“以赛亚：圣者的异象和受苦的仆人”一课介绍以赛亚这个人，“读以赛亚书 40 章：你们要安慰，安慰我的百姓”一课接着读以赛亚书，<br>
+“以赛亚：圣者的异象和受苦的仆人”一课介绍以赛亚这个人，“读以赛亚书 40 章：你们要安慰，安慰我的百姓”一课接着读以赛亚书，“火的主线：从烧着的荆棘到“舌头如火焰””一课讲圣经里的火。<br>
 The lesson on Isaiah introduces the prophet, the lesson on Isaiah 40 reads further in the book, and the lesson on the fire thread follows fire through Scripture.

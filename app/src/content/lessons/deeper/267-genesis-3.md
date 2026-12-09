@@ -103,5 +103,5 @@ The man and woman covered themselves with fig leaves, but “Yahweh God made gar
 神把人赶出伊甸园，在东边安设基路伯，“要把守生命树的道路”（创 3:24）。整本圣经接下来的故事，就是神怎样把人带回到他面前。启示录的结尾，生命树重新出现（启 22:2）。<br>
 God sent them out of Eden and placed cherubim at its east “to guard the way to the tree of life” (Genesis 3:24). The rest of Scripture tells how God brings people back to himself. At the end of Revelation the tree of life appears again (Revelation 22:2).
 
-“世界为什么又美又痛”一课讲这段故事的大概，“人是什么：神的形象、堕落和原罪”一课讲相关的教义，<br>
+“世界为什么又美又痛”一课讲这段故事的大概，“人是什么：神的形象、堕落和原罪”一课讲相关的教义，“衣服的主线：从无花果树叶到洁白的细麻衣”一课沿着衣服的画面读整本圣经。<br>
 The lesson on creation and the fall gives the outline of the story, the lesson on humanity and original sin discusses the related doctrine, and the lesson on the garment thread follows the picture of clothing through Scripture.

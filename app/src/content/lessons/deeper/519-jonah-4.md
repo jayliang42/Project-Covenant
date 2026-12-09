@@ -65,7 +65,7 @@ check:
 
 ## 约拿大大不悦 | Jonah was displeased
 
-尼尼微人悔改以后，“神察看他们的行为，见他们离开恶道，他就后悔，不把所说的灾祸降与他们了”（拿 3:10）。约拿的反应却是：“这事约拿大大不悦，且甚发怒”（拿 4:1）。他说出了当初逃跑的原因：“我知道你是有恩典、有怜悯的神，不轻易发怒，有丰盛的慈爱，并且后悔不降所说的灾”（拿 4:2）。约拿最清楚神的慈爱，也正因为这样，他不愿意神向敌人施恩。“约拿：一个不愿意去的先知”一课讲了前面的故事，<br>
+尼尼微人悔改以后，“神察看他们的行为，见他们离开恶道，他就后悔，不把所说的灾祸降与他们了”（拿 3:10）。约拿的反应却是：“这事约拿大大不悦，且甚发怒”（拿 4:1）。他说出了当初逃跑的原因：“我知道你是有恩典、有怜悯的神，不轻易发怒，有丰盛的慈爱，并且后悔不降所说的灾”（拿 4:2）。约拿最清楚神的慈爱，也正因为这样，他不愿意神向敌人施恩。<br>
 After the Ninevites repented, “God saw their works, that they turned from their evil way. God relented of the disaster which he said he would do to them, and he didn’t do it” (Jonah 3:10). Jonah's response was displeasure and anger (Jonah 4:1). He revealed why he had run away: “for I knew that you are a gracious God, and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm” (Jonah 4:2). Jonah knew God's mercy well, and that was exactly why he did not want God to show it to his enemies.
 
 ## 你这样发怒合乎理吗？ | Is it right to be angry?
@@ -80,5 +80,5 @@ Jonah went out and sat on the east side of the city, “until he might see what 
 
 ## 我岂能不爱惜呢？ | Should I not be concerned?
 
-神对约拿说：“这蓖麻不是你栽种的，也不是你培养的；一夜发生，一夜干死，你尚且爱惜；何况这尼尼微大城，其中不能分辨左手右手的有十二万多人，并有许多牲畜，我岂能不爱惜呢？”（拿 4:10-11）。约拿为一棵植物难过，神却为一座城里的人难过。全书在这个问题上结束，没有记下约拿的回答。读者也被邀请回答这个问题。“神的怜悯：有怜悯有恩典，不轻易发怒”一课谈了神的怜悯，<br>
+神对约拿说：“这蓖麻不是你栽种的，也不是你培养的；一夜发生，一夜干死，你尚且爱惜；何况这尼尼微大城，其中不能分辨左手右手的有十二万多人，并有许多牲畜，我岂能不爱惜呢？”（拿 4:10-11）。约拿为一棵植物难过，神却为一座城里的人难过。全书在这个问题上结束，没有记下约拿的回答。读者也被邀请回答这个问题。<br>
 God said, “You have been concerned for the vine, for which you have not labored, neither made it grow; which came up in a night, and perished in a night. Shouldn’t I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can’t discern between their right hand and their left hand; and also much livestock?” (Jonah 4:10-11). Jonah grieved over a plant; God grieved over the people of a city. The book ends on this question, with no record of Jonah's answer. Readers are invited to answer it too.

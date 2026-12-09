@@ -92,5 +92,5 @@ In a farming society, to lose figs, grapes, olives, grain, flocks, and herds was
 这卷书的最后一句是“这歌交与伶长，用丝弦的乐器”。先知的祷告，成了可以和众人一起唱的诗歌。<br>
 The book's last line is “For the music director, on my stringed instruments.” The prophet's prayer became a song for the people to sing together.
 
-“哈巴谷：一个向神抱怨、最后歌唱的先知”一课介绍哈巴谷，“祷告好像没有回应的时候”一课讲等候中的祷告，<br>
+“哈巴谷：一个向神抱怨、最后歌唱的先知”一课介绍哈巴谷，“祷告好像没有回应的时候”一课讲等候中的祷告，“喜乐：在难处中也能喜乐吗？”一课讲难处中的喜乐。<br>
 The lesson on Habakkuk introduces the prophet, the lesson on unanswered prayer discusses praying while waiting, and the lesson on joy discusses joy in hardship.

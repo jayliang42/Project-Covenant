@@ -90,5 +90,5 @@ Abram asked again, “Lord Yahweh, how will I know that I will inherit it?” (G
 
 ## 保罗怎样引用这一章 | How Paul quotes this chapter
 
-保罗在罗马书引用这句话：“亚伯拉罕信神，这就算为他的义。”（罗 4:3）。他指出，亚伯拉罕得称为义是在受割礼以前（罗 4:10），所以人得称为义是因着信。他又说，亚伯拉罕“满心相信神所应许的必能做成”（罗 4:21）。在加拉太书他说：“那以信为本的人，就是亚伯拉罕的子孙。”（加 3:7）。“称义和成圣：神的宣告和一生的改变”一课谈了因信称义，<br>
+保罗在罗马书引用这句话：“亚伯拉罕信神，这就算为他的义。”（罗 4:3）。他指出，亚伯拉罕得称为义是在受割礼以前（罗 4:10），所以人得称为义是因着信。他又说，亚伯拉罕“满心相信神所应许的必能做成”（罗 4:21）。在加拉太书他说：“那以信为本的人，就是亚伯拉罕的子孙。”（加 3:7）。<br>
 In Romans Paul quotes this verse: “Abraham believed God, and it was accounted to him for righteousness” (Romans 4:3). He points out that Abraham was counted righteous before he was circumcised (Romans 4:10), so people are counted righteous through faith. He also says Abraham was “fully assured that what he had promised, he was also able to perform” (Romans 4:21). In Galatians he says, “Know therefore that those who are of faith are children of Abraham” (Galatians 3:7).

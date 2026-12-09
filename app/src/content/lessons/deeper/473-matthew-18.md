@@ -65,8 +65,8 @@ check:
 
 ## 天国里谁是最大的？ | Who is greatest?
 
-门徒问：“天国里谁是最大的？”耶稣叫一个小孩子站在他们当中，说：“你们若不回转，变成小孩子的样式，断不得进天国。”（太 18:1-3）。在当时，小孩子没有地位，也不能为自己争什么。耶稣说，“凡自己谦卑像这小孩子的，他在天国里就是最大的”（太 18:4）。“逐卷导读：马太福音”一课介绍了这卷书，<br>
-The disciples asked, “Who then is greatest in the Kingdom of Heaven?” Jesus set a little child among them and said, “unless you turn, and become as little children, you will in no way enter into the Kingdom of Heaven” (Matthew 18:1-3). In that world children had no status and could claim nothing for themselves. Jesus said, “Whoever therefore humbles himself as this little child is the greatest in the Kingdom of Heaven” (Matthew 18:4). The book guide to Matthew introduces the book,
+门徒问：“天国里谁是最大的？”耶稣叫一个小孩子站在他们当中，说：“你们若不回转，变成小孩子的样式，断不得进天国。”（太 18:1-3）。在当时，小孩子没有地位，也不能为自己争什么。耶稣说，“凡自己谦卑像这小孩子的，他在天国里就是最大的”（太 18:4）。<br>
+The disciples asked, “Who then is greatest in the Kingdom of Heaven?” Jesus set a little child among them and said, “unless you turn, and become as little children, you will in no way enter into the Kingdom of Heaven” (Matthew 18:1-3). In that world children had no status and could claim nothing for themselves. Jesus said, “Whoever therefore humbles himself as this little child is the greatest in the Kingdom of Heaven” (Matthew 18:4).
 
 ## 不可使小子跌倒 | Do not cause little ones to stumble
 
@@ -90,5 +90,5 @@ The disciples asked, “Who then is greatest in the Kingdom of Heaven?” Jesus 
 
 ## 七十个七次 | Seventy times seven
 
-彼得问：“主啊，我弟兄得罪我，我当饶恕他几次呢？到七次可以吗？”耶稣说：“我对你说，不是到七次，乃是到七十个七次。”（太 18:21-22）。接着耶稣讲了一个比喻：一个仆人欠王一千万银子，王免了他的债；他出去却掐住一个欠他十两银子的同伴，不肯宽容（太 18:23-30）。被免了大债的人，也当怜恤别人。饶恕并不表示要假装伤害没有发生，也不表示要立刻恢复信任；饶恕常常需要时间。“饶恕得罪我的人”一课谈了这一点，“葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻”一课也讲了这个比喻，<br>
+彼得问：“主啊，我弟兄得罪我，我当饶恕他几次呢？到七次可以吗？”耶稣说：“我对你说，不是到七次，乃是到七十个七次。”（太 18:21-22）。接着耶稣讲了一个比喻：一个仆人欠王一千万银子，王免了他的债；他出去却掐住一个欠他十两银子的同伴，不肯宽容（太 18:23-30）。被免了大债的人，也当怜恤别人。饶恕并不表示要假装伤害没有发生，也不表示要立刻恢复信任；饶恕常常需要时间。<br>
 Peter asked, “Lord, how often shall my brother sin against me, and I forgive him? Until seven times?” Jesus said to him, “I don’t tell you until seven times, but, until seventy times seven” (Matthew 18:21-22). Then Jesus told a parable: a servant owed the king ten thousand talents, and the king forgave the debt; yet that servant went out, seized a fellow servant who owed him a hundred denarii, and showed no patience (Matthew 18:23-30). Those forgiven a great debt are to show mercy to others. Forgiveness does not mean pretending the harm never happened, nor does it mean trust is restored at once; forgiveness often takes time.

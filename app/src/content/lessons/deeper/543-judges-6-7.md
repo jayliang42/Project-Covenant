@@ -65,7 +65,7 @@ check:
 
 ## 酒醡里的勇士 | A warrior in a winepress
 
-以色列人又行耶和华眼中看为恶的事，耶和华就把他们交在米甸人手里七年（士 6:1）。基甸“正在酒醡那里打麦子，为要防备米甸人”（士 6:11）。他是躲着做工的。耶和华的使者向他显现，说：“大能的勇士啊，耶和华与你同在！”（士 6:12）。神称呼他的，是他还没有成为的样子。“士师：底波拉、基甸和参孙”一课介绍了士师时代，<br>
+以色列人又行耶和华眼中看为恶的事，耶和华就把他们交在米甸人手里七年（士 6:1）。基甸“正在酒醡那里打麦子，为要防备米甸人”（士 6:11）。他是躲着做工的。耶和华的使者向他显现，说：“大能的勇士啊，耶和华与你同在！”（士 6:12）。神称呼他的，是他还没有成为的样子。<br>
 The Israelites again did evil in Yahweh's sight, and he gave them into the hand of Midian for seven years (Judges 6:1). Gideon “was beating out wheat in the wine press, to hide it from the Midianites” (Judges 6:11). He was working in hiding. The angel of Yahweh appeared to him and said, “Yahweh is with you, you mighty man of valor!” (Judges 6:12). God called him what he had not yet become.
 
 ## 耶和华若与我们同在 | If the Lord is with us

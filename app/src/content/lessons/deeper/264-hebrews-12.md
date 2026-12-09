@@ -102,5 +102,5 @@ The writer contrasts the terror of Sinai with the joy of Zion: “But you have c
 “所以我们既得了不能震动的国，就当感恩，照神所喜悦的，用虔诚、敬畏的心事奉神。因为我们的神乃是烈火”（来 12:28-29）。世上的许多东西都会被震动，神的国却站立得住。<br>
 “Therefore, receiving a Kingdom that can’t be shaken, let’s have grace, through which we serve God acceptably, with reverence and awe, for our God is a consuming fire” (Hebrews 12:28-29). Much in this world will be shaken, yet God's kingdom will stand.
 
-“读希伯来书 11 章：信就是所望之事的实底”一课读前一章，“逐卷导读：希伯来书”一课介绍整卷书，<br>
+“读希伯来书 11 章：信就是所望之事的实底”一课读前一章，“逐卷导读：希伯来书”一课介绍整卷书，“受苦的时候”一课讲怎样面对苦难。<br>
 The lesson on Hebrews 11 reads the previous chapter, the book guide to Hebrews introduces the whole letter, and the lesson on suffering discusses how to face hardship.

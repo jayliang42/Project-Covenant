@@ -65,8 +65,8 @@ check:
 
 ## 亚拿突的祭司之子 | A priest's son from Anathoth
 
-耶利米是“便雅悯地亚拿突城的祭司中，希勒家的儿子”（耶 1:1）。他从约西亚王十三年开始说预言，一直到耶路撒冷人被掳（耶 1:2-3），经历了犹大亡国前后最艰难的几十年。“逐卷导读：耶利米书”一课介绍了这卷书，<br>
-Jeremiah was “the son of Hilkiah, one of the priests who were in Anathoth in the land of Benjamin” (Jeremiah 1:1). He prophesied from the thirteenth year of King Josiah until Jerusalem was carried into exile (Jeremiah 1:2-3), living through the hardest decades before and after the fall of Judah. The book guide to Jeremiah introduces the book,
+耶利米是“便雅悯地亚拿突城的祭司中，希勒家的儿子”（耶 1:1）。他从约西亚王十三年开始说预言，一直到耶路撒冷人被掳（耶 1:2-3），经历了犹大亡国前后最艰难的几十年。<br>
+Jeremiah was “the son of Hilkiah, one of the priests who were in Anathoth in the land of Benjamin” (Jeremiah 1:1). He prophesied from the thirteenth year of King Josiah until Jerusalem was carried into exile (Jeremiah 1:2-3), living through the hardest decades before and after the fall of Judah.
 
 ## 我未将你造在腹中，我已晓得你 | Before I formed you, I knew you
 

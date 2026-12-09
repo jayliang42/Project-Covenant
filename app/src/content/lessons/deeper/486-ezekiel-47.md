@@ -65,8 +65,8 @@ check:
 
 ## 水从殿的门槛下流出 | Water from under the threshold
 
-以西结书 40–48 章记载了先知在异象中看见的新圣殿。到了 47 章，“他带我回到殿门，见殿的门槛下有水往东流出”（结 47:1）。在被掳的年代，圣殿已经被毁，这个异象给百姓带来盼望：神要再次住在他们中间，生命要从他的同在里流出来。“逐卷导读：以西结书”一课介绍了这卷书，<br>
-Ezekiel 40–48 records the new temple the prophet saw in a vision. In chapter 47, “He brought me back to the door of the house; and behold, waters flowed out from under the threshold of the house eastward” (Ezekiel 47:1). In the years of exile, when the temple lay in ruins, this vision brought hope: God would dwell among his people again, and life would flow from his presence. The book guide to Ezekiel introduces the book,
+以西结书 40–48 章记载了先知在异象中看见的新圣殿。到了 47 章，“他带我回到殿门，见殿的门槛下有水往东流出”（结 47:1）。在被掳的年代，圣殿已经被毁，这个异象给百姓带来盼望：神要再次住在他们中间，生命要从他的同在里流出来。<br>
+Ezekiel 40–48 records the new temple the prophet saw in a vision. In chapter 47, “He brought me back to the door of the house; and behold, waters flowed out from under the threshold of the house eastward” (Ezekiel 47:1). In the years of exile, when the temple lay in ruins, this vision brought hope: God would dwell among his people again, and life would flow from his presence.
 
 ## 越来越深的水 | Deeper and deeper
 
@@ -85,5 +85,5 @@ The man measured a thousand cubits eastward, and the water was ankle-deep; anoth
 
 ## 活水的江河 | Rivers of living water
 
-耶稣在住棚节说：“信我的人就如经上所说：‘从他腹中要流出活水的江河来。’”（约 7:38）。启示录的最后也看见“一道生命水的河，明亮如水晶，从神和羔羊的宝座流出来”，河边的生命树，“树上的叶子乃为医治万民”（启 22:1-2）。“水的主线：从“神的灵运行在水面上”到“生命水的河””一课顺着这个主题读了全本圣经，<br>
+耶稣在住棚节说：“信我的人就如经上所说：‘从他腹中要流出活水的江河来。’”（约 7:38）。启示录的最后也看见“一道生命水的河，明亮如水晶，从神和羔羊的宝座流出来”，河边的生命树，“树上的叶子乃为医治万民”（启 22:1-2）。<br>
 At the Feast of Tabernacles Jesus said, “He who believes in me, as the Scripture has said, from within him will flow rivers of living water” (John 7:38). At the end of Revelation, John sees “a river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb,” with the tree of life beside it, and “The leaves of the tree were for the healing of the nations” (Revelation 22:1-2).

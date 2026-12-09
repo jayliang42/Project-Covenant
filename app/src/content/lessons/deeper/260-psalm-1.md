@@ -108,5 +108,5 @@ Psalm 1 begins with “Blessed”; Psalm 2 speaks of the king God has set in pla
 耶稣在登山宝训的结尾也讲了两条路：听了他的话去行的，“好比一个聪明人，把房子盖在磐石上”（太 7:24）。<br>
 At the end of the Sermon on the Mount, Jesus too sets out two ways; of whoever hears his words and does them, he says, “I will liken him to a wise man, who built his house on a rock” (Matthew 7:24).
 
-“怎样读诗篇和智慧书”一课介绍怎样读诗篇，“默想和背诵经文”一课讲怎样“昼夜思想”，<br>
+“怎样读诗篇和智慧书”一课介绍怎样读诗篇，“默想和背诵经文”一课讲怎样“昼夜思想”，“树的主线：从伊甸园的生命树到新耶路撒冷的生命树”一课沿着树的画面读整本圣经。<br>
 The lesson on reading the Psalms and wisdom books explains how to read the Psalms, the lesson on meditating and memorising shows how to meditate day and night, and the lesson on the tree thread follows the picture of the tree through Scripture.

@@ -85,5 +85,5 @@ God's promise has several layers: a great nation, blessing, a great name, and �
 
 ## 在埃及的谎言 | A lie in Egypt
 
-同一章的后半，那地遭遇饥荒，亚伯兰下到埃及。他怕埃及人因为撒莱美貌而杀他，就对她说：“求你说，你是我的妹子，使我因你得平安”（创 12:13）。结果撒莱被带进法老的宫，神降灾给法老的家，法老只好把亚伯兰夫妇送走（创 12:14-20）。刚刚凭信心出发的人，很快又因为害怕而说谎；可是神仍然保护他和他的应许。“圣经里的“英雄”为什么都有那么多毛病？”一课和<br>
+同一章的后半，那地遭遇饥荒，亚伯兰下到埃及。他怕埃及人因为撒莱美貌而杀他，就对她说：“求你说，你是我的妹子，使我因你得平安”（创 12:13）。结果撒莱被带进法老的宫，神降灾给法老的家，法老只好把亚伯兰夫妇送走（创 12:14-20）。刚刚凭信心出发的人，很快又因为害怕而说谎；可是神仍然保护他和他的应许。<br>
 In the second half of the chapter a famine struck, and Abram went down to Egypt. Afraid that the Egyptians would kill him because of Sarai's beauty, he told her, “Please say that you are my sister, that it may be well with me for your sake” (Genesis 12:13). Sarai was taken into Pharaoh's house, God struck Pharaoh's household with plagues, and Pharaoh sent Abram and his wife away (Genesis 12:14-20). The man who had just set out in faith soon lied out of fear; yet God still protected him and his promise.

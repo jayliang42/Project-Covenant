@@ -103,5 +103,5 @@ The chapter ends in joy: “For you shall go out with joy, and be led out with p
 耶稣在节期的末日高声说：“人若渴了，可以到我这里来喝”（约 7:37）。圣经的最后一章也说：“口渴的人也当来；愿意的，都可以白白取生命的水喝”（启 22:17）。以赛亚书 55 章的邀请，一直延续到圣经的结尾。<br>
 On the last day of the feast Jesus cried out, “If anyone is thirsty, let him come to me and drink!” (John 7:37). The last chapter of the Bible also says, “He who is thirsty, let him come. He who desires, let him take the water of life freely” (Revelation 22:17). The invitation of Isaiah 55 runs all the way to the end of Scripture.
 
-“读以赛亚书 40 章：你们要安慰，安慰我的百姓”一课读以赛亚书的另一章，“水的主线：从“神的灵运行在水面上”到“生命水的河””一课顺着圣经看活水的主题，<br>
+“读以赛亚书 40 章：你们要安慰，安慰我的百姓”一课读以赛亚书的另一章，“水的主线：从“神的灵运行在水面上”到“生命水的河””一课顺着圣经看活水的主题，“恩典：为什么得救不能靠自己挣？”一课讲白白的恩典。<br>
 The lesson on Isaiah 40 reads another chapter of Isaiah, the lesson on the water thread follows the theme of living water through Scripture, and the lesson on grace discusses God's free gift.

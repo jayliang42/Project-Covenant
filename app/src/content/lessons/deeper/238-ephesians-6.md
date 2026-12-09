@@ -103,5 +103,5 @@ Right after the armor, Paul says, “with all prayer and requests, praying at al
 圣经说有属灵的争战，但不是每一种难处都要看成邪灵作祟。身体和心理的疾病需要医治；如果你或身边的人有持续的情绪低落、焦虑或其他困扰，请寻求医生或专业辅导的帮助，同时也请教会一同祷告。<br>
 Scripture speaks of a spiritual struggle, yet not every difficulty should be read as the work of evil spirits. Physical and mental illnesses need treatment; if you or someone near you faces ongoing low mood, anxiety, or other struggles, please seek help from a doctor or a professional counsellor, and ask the church to pray as well.
 
-“天使、魔鬼和属灵的争战：圣经说了什么”一课讲属灵的争战，“逐卷导读：以弗所书”一课介绍全书，<br>
+“天使、魔鬼和属灵的争战：圣经说了什么”一课讲属灵的争战，“逐卷导读：以弗所书”一课介绍全书，“读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙”一课读以弗所书的另一章。<br>
 The lesson on angels, the devil, and spiritual warfare discusses the spiritual struggle, the book guide to Ephesians introduces the whole letter, and the lesson on Ephesians 2 reads another chapter of the letter.

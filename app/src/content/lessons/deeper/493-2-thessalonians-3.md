@@ -65,8 +65,8 @@ check:
 
 ## 请你们为我们祷告 | Pray for us
 
-“弟兄们，我还有话说：请你们为我们祷告，好叫主的道理快快行开，得着荣耀，正如在你们中间一样”（帖后 3:1）。保罗也请他们为他祷告，叫他“脱离无理之恶人的手”（帖后 3:2）。接着他说：“但主是信实的，要坚固你们，保护你们脱离那恶者。”（帖后 3:3）。“愿主引导你们的心，叫你们爱神，并学基督的忍耐！”（帖后 3:5）。“逐卷导读：帖撒罗尼迦前后书”一课介绍了这两封信，<br>
-“Finally, brothers, pray for us, that the word of the Lord may spread rapidly and be glorified, even as also with you” (2 Thessalonians 3:1). Paul also asks them to pray “that we may be delivered from unreasonable and evil men” (2 Thessalonians 3:2). Then he says, “But the Lord is faithful, who will establish you and guard you from the evil one” (2 Thessalonians 3:3). “May the Lord direct your hearts into God’s love, and into the perseverance of Christ” (2 Thessalonians 3:5). The book guide to 1 and 2 Thessalonians introduces both letters,
+“弟兄们，我还有话说：请你们为我们祷告，好叫主的道理快快行开，得着荣耀，正如在你们中间一样”（帖后 3:1）。保罗也请他们为他祷告，叫他“脱离无理之恶人的手”（帖后 3:2）。接着他说：“但主是信实的，要坚固你们，保护你们脱离那恶者。”（帖后 3:3）。“愿主引导你们的心，叫你们爱神，并学基督的忍耐！”（帖后 3:5）。<br>
+“Finally, brothers, pray for us, that the word of the Lord may spread rapidly and be glorified, even as also with you” (2 Thessalonians 3:1). Paul also asks them to pray “that we may be delivered from unreasonable and evil men” (2 Thessalonians 3:2). Then he says, “But the Lord is faithful, who will establish you and guard you from the evil one” (2 Thessalonians 3:3). “May the Lord direct your hearts into God’s love, and into the perseverance of Christ” (2 Thessalonians 3:5).
 
 ## 给你们作榜样 | An example to follow
 
@@ -85,5 +85,5 @@ Paul urges such people “that they work with quietness and eat their own bread�
 
 ## 要劝他如弟兄 | Admonish him as a brother
 
-对不听从的人，保罗说要“记下他，不和他交往，叫他自觉羞愧。但不要以他为仇人，要劝他如弟兄。”（帖后 3:14-15）。目的是挽回，并不是排斥。信的最后是祝福：“愿赐平安的主随时随事亲自给你们平安！”（帖后 3:16）。保罗还亲笔问安（帖后 3:17）。“保罗怎样写信：代笔、亲笔、送信和读信”一课谈了保罗写信的方式，<br>
+对不听从的人，保罗说要“记下他，不和他交往，叫他自觉羞愧。但不要以他为仇人，要劝他如弟兄。”（帖后 3:14-15）。目的是挽回，并不是排斥。信的最后是祝福：“愿赐平安的主随时随事亲自给你们平安！”（帖后 3:16）。保罗还亲笔问安（帖后 3:17）。<br>
 For those who will not obey, Paul says, “note that man, that you have no company with him, to the end that he may be ashamed. Don’t count him as an enemy, but admonish him as a brother” (2 Thessalonians 3:14-15). The aim is restoration, never rejection. The letter ends with a blessing: “Now may the Lord of peace himself give you peace at all times in all ways” (2 Thessalonians 3:16). Paul adds a greeting in his own hand (2 Thessalonians 3:17).

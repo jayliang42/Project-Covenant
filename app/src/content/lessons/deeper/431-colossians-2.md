@@ -90,5 +90,5 @@ Paul labored for the believers in Colossae and Laodicea, wanting them to be “k
 
 ## 不可拿、不可尝、不可摸 | Don't handle, don't taste, don't touch
 
-保罗问，信徒既然与基督同死，为什么还要服从那“不可拿、不可尝、不可摸”等类的规条（西 2:20-21）？这些规条“使人徒有智慧之名，用私意崇拜，自表谦卑，苦待己身，其实在克制肉体的情欲上是毫无功效。”（西 2:23）。人定的规条看起来很属灵，却不能改变人心。改变人心的是与基督同死同活。如果你发现自己因为信仰或别的原因，过度限制饮食或苦待身体，可以和可信任的人以及专业人士谈谈。“身体是圣灵的殿：照顾身体，也不被外貌捆绑”一课谈了怎样照顾身体，<br>
+保罗问，信徒既然与基督同死，为什么还要服从那“不可拿、不可尝、不可摸”等类的规条（西 2:20-21）？这些规条“使人徒有智慧之名，用私意崇拜，自表谦卑，苦待己身，其实在克制肉体的情欲上是毫无功效。”（西 2:23）。人定的规条看起来很属灵，却不能改变人心。改变人心的是与基督同死同活。如果你发现自己因为信仰或别的原因，过度限制饮食或苦待身体，可以和可信任的人以及专业人士谈谈。<br>
 Paul asks why those who died with Christ still submit to rules like “Don’t handle, nor taste, nor touch” (Colossians 2:20-21), rules made “according to the precepts and doctrines of men” (Colossians 2:22). They have the appearance of wisdom, with self-imposed worship, humility, and severity to the body, but they are of no value against the indulgence of the flesh (Colossians 2:23). Man-made rules may look spiritual, yet they cannot change the heart. What changes the heart is dying and rising with Christ. If you find yourself restricting food too much or treating your body harshly, for religious or other reasons, you can talk with people you trust and with professionals.

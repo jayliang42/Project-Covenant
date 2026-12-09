@@ -65,7 +65,7 @@ check:
 
 ## 弟兄相爱，接待客旅 | Brotherly love and hospitality
 
-“你们务要常存弟兄相爱的心。不可忘记用爱心接待客旅；因为曾有接待客旅的，不知不觉就接待了天使。”（来 13:1-2）。许多解经者认为，这里想到的是亚伯拉罕在帐棚前接待三位客人的故事（创 18）。“你们要记念被捆绑的人，好像与他们同受捆绑；也要记念遭苦害的人，想到自己也在肉身之内。”（来 13:3）。爱心要落实在具体的接待和探望上。“读希伯来书 12 章：存心忍耐，仰望耶稣”一课读了前一章，<br>
+“你们务要常存弟兄相爱的心。不可忘记用爱心接待客旅；因为曾有接待客旅的，不知不觉就接待了天使。”（来 13:1-2）。许多解经者认为，这里想到的是亚伯拉罕在帐棚前接待三位客人的故事（创 18）。“你们要记念被捆绑的人，好像与他们同受捆绑；也要记念遭苦害的人，想到自己也在肉身之内。”（来 13:3）。爱心要落实在具体的接待和探望上。<br>
 “Let brotherly love continue. Don’t forget to show hospitality to strangers, for in doing so, some have entertained angels without knowing it” (Hebrews 13:1-2). Many interpreters think this recalls Abraham welcoming three visitors at his tent (Genesis 18). “Remember those who are in bonds, as bound with them, and those who are ill-treated, since you are also in the body” (Hebrews 13:3). Love takes concrete form in welcoming and visiting.
 
 ## 尊重婚姻，不贪爱钱财 | Honoring marriage, free from love of money

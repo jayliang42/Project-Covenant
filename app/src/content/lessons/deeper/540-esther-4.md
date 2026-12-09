@@ -65,7 +65,7 @@ check:
 
 ## 痛哭哀号 | Mourning and wailing
 
-亚哈随鲁王听了哈曼的话，降旨要在一天之内灭绝国中所有的犹大人（斯 3:13）。“末底改知道所做的这一切事，就撕裂衣服，穿麻衣，蒙灰尘，在城中行走，痛哭哀号。”（斯 4:1）。各省的犹大人也都禁食哭泣（斯 4:3）。面对灭族的威胁，他们先是哀哭。“以斯帖：没有提到神名字的书”一课介绍了这个故事，<br>
+亚哈随鲁王听了哈曼的话，降旨要在一天之内灭绝国中所有的犹大人（斯 3:13）。“末底改知道所做的这一切事，就撕裂衣服，穿麻衣，蒙灰尘，在城中行走，痛哭哀号。”（斯 4:1）。各省的犹大人也都禁食哭泣（斯 4:3）。面对灭族的威胁，他们先是哀哭。<br>
 At Haman's urging, King Ahasuerus decreed that all the Jews in the kingdom be destroyed in a single day (Esther 3:13). “When Mordecai found out all that was done, Mordecai tore his clothes, and put on sackcloth with ashes, and went out into the middle of the city, and wailed loudly and bitterly” (Esther 4:1). The Jews in every province fasted and wept (Esther 4:3). Facing the threat of annihilation, they first mourned.
 
 ## 以斯帖的难处 | Esther's dilemma
@@ -80,5 +80,5 @@ Mordecai answered, “Don’t think to yourself that you will escape in the king
 
 ## 我若死就死吧 | If I perish, I perish
 
-以斯帖说：“你当去招聚书珊城所有的犹大人，为我禁食三昼三夜，不吃不喝；我和我的宫女也要这样禁食。然后我违例进去见王，我若死就死吧！”（斯 4:16）。她先和众人一同禁食，然后冒着生命危险去做该做的事。勇气不等于不害怕，是带着害怕仍然往前走。禁食要注意身体，有健康问题或正在服药的人，请先和医生商量。“禁食：为什么，怎样做”一课谈了禁食，<br>
+以斯帖说：“你当去招聚书珊城所有的犹大人，为我禁食三昼三夜，不吃不喝；我和我的宫女也要这样禁食。然后我违例进去见王，我若死就死吧！”（斯 4:16）。她先和众人一同禁食，然后冒着生命危险去做该做的事。勇气不等于不害怕，是带着害怕仍然往前走。禁食要注意身体，有健康问题或正在服药的人，请先和医生商量。<br>
 Esther said, “Go, gather together all the Jews who are present in Susa, and fast for me, and neither eat nor drink three days, night or day. I and my maidens will also fast the same way. Then I will go in to the king, which is against the law; and if I perish, I perish” (Esther 4:16). She fasted together with her people first, then risked her life to do what had to be done. Courage is not the absence of fear; it is going forward while afraid. Fasting calls for care for the body; anyone with health conditions or on medication should talk with a doctor first.

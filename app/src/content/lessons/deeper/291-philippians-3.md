@@ -100,5 +100,5 @@ Paul does not claim to have arrived: “Not that I have already obtained, or am 
 保罗流着泪提到那些“专以地上的事为念”的人（腓 3:18-19），然后说：“我们却是天上的国民，并且等候救主，就是主耶稣基督从天上降临。他要……将我们这卑贱的身体改变形状，和他自己荣耀的身体相似”（腓 3:20-21）。<br>
 With tears Paul mentions those “who think about earthly things” (Philippians 3:18-19), and then says, “For our citizenship is in heaven, from where we also wait for a Savior, the Lord Jesus Christ, who will change the body of our humiliation to be conformed to the body of his glory” (Philippians 3:20-21).
 
-“读腓立比书 2 章：以基督耶稣的心为心”一课读前一章，<br>
+“读腓立比书 2 章：以基督耶稣的心为心”一课读前一章，“读腓立比书 4 章：靠主常常喜乐，一无挂虑”一课接着读下去。<br>
 The lesson on Philippians 2 reads the chapter before, and the lesson on Philippians 4 reads on.

@@ -80,5 +80,5 @@ The prophet says the people will go through hardship “until the time that she 
 
 ## 伯利恒的应验 | Fulfilled in Bethlehem
 
-几百年后，东方的博士来问新生的犹太人之王在哪里，希律召齐祭司长和文士，他们回答：“在犹太的伯利恒。因为有先知记着”，接着引用了弥迦的话（太 2:4-6）。马太的引文说伯利恒“并不是最小的”，和弥迦书的“为小”字面不同；许多解经者认为马太在强调：因为这位君王从那里出来，小地方就变得不再渺小。“读路加福音 2 章：马槽、牧羊人、西面和殿里的少年耶稣”一课也读到耶稣在伯利恒降生，<br>
+几百年后，东方的博士来问新生的犹太人之王在哪里，希律召齐祭司长和文士，他们回答：“在犹太的伯利恒。因为有先知记着”，接着引用了弥迦的话（太 2:4-6）。马太的引文说伯利恒“并不是最小的”，和弥迦书的“为小”字面不同；许多解经者认为马太在强调：因为这位君王从那里出来，小地方就变得不再渺小。<br>
 Centuries later, when wise men came asking where the newborn king of the Jews was, Herod gathered the chief priests and scribes, who answered, “In Bethlehem of Judea, for this is written through the prophet,” and quoted Micah (Matthew 2:4-6). Matthew's quotation says Bethlehem is “in no way least,” differing in wording from Micah's “small”; many interpreters think Matthew is stressing that because this king came from there, the small town was no longer insignificant.

@@ -65,7 +65,7 @@ check:
 
 ## 命令的总归就是爱 | The goal is love
 
-保罗留提摩太在以弗所，要他嘱咐那几个人不可传别的教训，也不可听从无穷的家谱和荒渺的话（提前 1:3-4）。他说：“但命令的总归就是爱；这爱是从清洁的心和无亏的良心，无伪的信心生出来的。”（提前 1:5）。纯正的教导，最终是要生出爱来。“提摩太：年轻的同工”一课讲了提摩太，<br>
+保罗留提摩太在以弗所，要他嘱咐那几个人不可传别的教训，也不可听从无穷的家谱和荒渺的话（提前 1:3-4）。他说：“但命令的总归就是爱；这爱是从清洁的心和无亏的良心，无伪的信心生出来的。”（提前 1:5）。纯正的教导，最终是要生出爱来。<br>
 Paul had left Timothy in Ephesus to tell certain people not to teach a different doctrine or devote themselves to myths and endless genealogies (1 Timothy 1:3-4). He says, “but the goal of this command is love, out of a pure heart and a good conscience and sincere faith” (1 Timothy 1:5). Sound teaching aims in the end at producing love.
 
 ## 我从前是亵渎神的 | I was once a blasphemer

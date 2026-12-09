@@ -85,5 +85,5 @@ When God made a promise to Abraham, “since he could swear by no one greater, h
 
 ## 灵魂的锚 | An anchor of the soul
 
-“我们有这指望，如同灵魂的锚，又坚固又牢靠，且通入幔内。作先锋的耶稣，既照着麦基洗德的等次成了永远的大祭司，就为我们进入幔内。”（来 6:19-20）。锚抛在看不见的地方，船却因此稳住。信徒的盼望系在耶稣身上，他已经先进入神面前。“盼望：灵魂的锚”一课谈了盼望，“麦基洗德：从创世记到希伯来书的王和祭司”一课介绍了麦基洗德，<br>
+“我们有这指望，如同灵魂的锚，又坚固又牢靠，且通入幔内。作先锋的耶稣，既照着麦基洗德的等次成了永远的大祭司，就为我们进入幔内。”（来 6:19-20）。锚抛在看不见的地方，船却因此稳住。信徒的盼望系在耶稣身上，他已经先进入神面前。<br>
 “This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil; where as a forerunner Jesus entered for us, having become a high priest forever after the order of Melchizedek” (Hebrews 6:19-20). An anchor is cast where it cannot be seen, yet it holds the ship steady. Believers' hope is fastened to Jesus, who has already gone before us into God's presence.

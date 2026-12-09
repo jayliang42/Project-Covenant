@@ -65,7 +65,7 @@ check:
 
 ## 基督是分开的吗？ | Is Christ divided?
 
-保罗听说哥林多教会有纷争：有人说自己是“属保罗的”，有人说是“属亚波罗的”，也有人说是“属矶法的”“属基督的”（林前 1:12）。他问：“基督是分开的吗？保罗为你们钉了十字架吗？你们是奉保罗的名受了洗吗？”（林前 1:13）。信徒把自己归到不同的领袖名下，彼此比较。保罗把他们带回十字架：为他们钉十字架的，只有基督。“亚波罗：有口才、也肯受教的传道人”一课讲了亚波罗，<br>
+保罗听说哥林多教会有纷争：有人说自己是“属保罗的”，有人说是“属亚波罗的”，也有人说是“属矶法的”“属基督的”（林前 1:12）。他问：“基督是分开的吗？保罗为你们钉了十字架吗？你们是奉保罗的名受了洗吗？”（林前 1:13）。信徒把自己归到不同的领袖名下，彼此比较。保罗把他们带回十字架：为他们钉十字架的，只有基督。<br>
 Paul had heard of quarrels in Corinth: some said “I follow Paul,” others “I follow Apollos,” and others “I follow Cephas” or “I follow Christ” (1 Corinthians 1:12). He asks, “Is Christ divided? Was Paul crucified for you? Or were you baptized into the name of Paul?” (1 Corinthians 1:13). Believers were lining up behind different leaders and comparing themselves. Paul brings them back to the cross: only Christ was crucified for them.
 
 ## 十字架的道理 | The message of the cross
@@ -85,5 +85,5 @@ Paul recalls his first arrival in Corinth: “For I determined not to know anyth
 
 ## 圣灵显明的智慧 | Wisdom revealed by the Spirit
 
-保罗说，福音里有神的智慧，世上有权有位的人不明白，否则“就不把荣耀的主钉在十字架上了”（林前 2:8）。“如经上所记：神为爱他的人所预备的是眼睛未曾看见，耳朵未曾听见，人心也未曾想到的。只有神借着圣灵向我们显明了”（林前 2:9-10）。“然而，属血气的人不领会神圣灵的事，反倒以为愚拙”（林前 2:14）。认识神的智慧，需要圣灵的光照。“我信圣灵”一课讲了圣灵，<br>
+保罗说，福音里有神的智慧，世上有权有位的人不明白，否则“就不把荣耀的主钉在十字架上了”（林前 2:8）。“如经上所记：神为爱他的人所预备的是眼睛未曾看见，耳朵未曾听见，人心也未曾想到的。只有神借着圣灵向我们显明了”（林前 2:9-10）。“然而，属血气的人不领会神圣灵的事，反倒以为愚拙”（林前 2:14）。认识神的智慧，需要圣灵的光照。<br>
 Paul says the gospel contains God's wisdom, which the rulers of this world did not understand, or “they wouldn’t have crucified the Lord of glory” (1 Corinthians 2:8). As it is written, “Things which an eye didn’t see, and an ear didn’t hear, which didn’t enter into the heart of man, these God has prepared for those who love him” (1 Corinthians 2:9), and “to us, God revealed them through the Spirit” (1 Corinthians 2:10). “Now the natural man doesn’t receive the things of God’s Spirit, for they are foolishness to him” (1 Corinthians 2:14). Knowing God's wisdom requires the Spirit's light.

@@ -65,7 +65,7 @@ check:
 
 ## 亏欠的工钱在呼叫 | Withheld wages cry out
 
-“嗐！你们这些富足人哪，应当哭泣、号咷，因为将有苦难临到你们身上。”（雅 5:1）。雅各责备的，是那些靠欺压致富的人：“工人给你们收割庄稼，你们亏欠他们的工钱，这工钱有声音呼叫，并且那收割之人的冤声已经入了万军之主的耳了。”（雅 5:4）。神听得见被亏欠之人的声音。“雇主和员工：按时给工价，从心里做工”一课谈了这一点，<br>
+“嗐！你们这些富足人哪，应当哭泣、号咷，因为将有苦难临到你们身上。”（雅 5:1）。雅各责备的，是那些靠欺压致富的人：“工人给你们收割庄稼，你们亏欠他们的工钱，这工钱有声音呼叫，并且那收割之人的冤声已经入了万军之主的耳了。”（雅 5:4）。神听得见被亏欠之人的声音。<br>
 “Come now, you rich, weep and howl for your miseries that are coming on you” (James 5:1). James rebukes those who grew rich by oppression: “Behold, the wages of the laborers who mowed your fields, which you have kept back by fraud, cry out, and the cries of those who reaped have entered into the ears of the Lord of Armies” (James 5:4). God hears the cries of those who are cheated.
 
 ## 像农夫一样忍耐 | Patient like a farmer
@@ -85,5 +85,5 @@ James says, “But above all things, my brothers, don’t swear” (James 5:12);
 
 ## 与我们是一样性情的人 | A man like us
 
-“以利亚与我们是一样性情的人，他恳切祷告，求不要下雨，雨就三年零六个月不下在地上。他又祷告，天就降下雨来，地也生出土产。”（雅 5:17-18）。以利亚并不是超人，他也会害怕、会灰心，可是他向神祷告。书信最后说，使迷失的人回转，“便是救一个灵魂不死”（雅 5:20）。“以利亚：迦密山上的火和微小的声音”一课讲了以利亚，<br>
+“以利亚与我们是一样性情的人，他恳切祷告，求不要下雨，雨就三年零六个月不下在地上。他又祷告，天就降下雨来，地也生出土产。”（雅 5:17-18）。以利亚并不是超人，他也会害怕、会灰心，可是他向神祷告。书信最后说，使迷失的人回转，“便是救一个灵魂不死”（雅 5:20）。<br>
 “Elijah was a man with a nature like ours, and he prayed earnestly that it might not rain, and it didn’t rain on the earth for three years and six months. He prayed again, and the sky gave rain, and the earth produced its fruit” (James 5:17-18). Elijah was no superhuman; he too knew fear and discouragement, yet he prayed to God. The letter ends by saying that whoever turns a sinner back “will save a soul from death” (James 5:20).

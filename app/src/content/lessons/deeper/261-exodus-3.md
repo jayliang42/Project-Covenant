@@ -106,5 +106,5 @@ Interpreters understand this name in different ways: some stress that God exists
 英文 WEB 译本在约翰福音 8:58 也译作 I AM：“还没有亚伯拉罕就有了我”。许多读者认为，耶稣在这里是用神在荆棘中启示的名称来说自己。<br>
 In John 8:58 the WEB also renders Jesus' words with “I AM”: “before Abraham came into existence, I AM.” Many readers take Jesus to be speaking of himself with the name God revealed at the bush.
 
-“摩西：从尼罗河里的篮子到尼波山顶”一课讲摩西的一生，“出埃及：贯穿全本圣经的救赎图画”一课沿着出埃及的线读整本圣经，<br>
+“摩西：从尼罗河里的篮子到尼波山顶”一课讲摩西的一生，“出埃及：贯穿全本圣经的救赎图画”一课沿着出埃及的线读整本圣经，“逐卷导读：出埃及记”一课介绍整卷书。<br>
 The lesson on Moses tells his life, the lesson on the exodus theme follows the exodus through Scripture, and the book guide to Exodus introduces the whole book.

@@ -85,5 +85,5 @@ Abraham believed in “God, who gives life to the dead, and calls the things tha
 
 ## 也是为我们写的 | Written for us too
 
-“算为他义”的这句话“不是单为他写的，也是为我们将来得算为义之人写的，就是我们这信神使我们的主耶稣从死里复活的人”（罗 4:23-24）。“耶稣被交给人，是为我们的过犯；复活，是为叫我们称义”（罗 4:25）。各传统对“称义”有不同的强调，“称义和成圣：神的宣告和一生的改变”一课介绍了这些看法，<br>
-Paul says the words “credited to him for righteousness” were written for us also, “to whom it will be accounted, who believe in him who raised Jesus, our Lord, from the dead, who was delivered up for our trespasses, and was raised for our justification” (Romans 4:23-25). Christian traditions place different emphases in their teaching on justification; the lesson on justification and sanctification introduces these views,
+“算为他义”的这句话“不是单为他写的，也是为我们将来得算为义之人写的，就是我们这信神使我们的主耶稣从死里复活的人”（罗 4:23-24）。“耶稣被交给人，是为我们的过犯；复活，是为叫我们称义”（罗 4:25）。<br>
+Paul says the words “credited to him for righteousness” were written for us also, “to whom it will be accounted, who believe in him who raised Jesus, our Lord, from the dead, who was delivered up for our trespasses, and was raised for our justification” (Romans 4:23-25).

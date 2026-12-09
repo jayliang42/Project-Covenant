@@ -85,7 +85,7 @@ Next Paul writes some personal words. “Demas left me, having loved this presen
 
 ## 外衣和皮卷 | The cloak and the parchments
 
-“我在特罗亚留于加布的那件外衣，你来的时候可以带来，那些书也要带来，更要紧的是那些皮卷。”（提后 4:13）。后来他又说：“你要赶紧在冬天以前到我这里来。”（提后 4:21）。伟大的使徒在牢里也会冷，也需要朋友，也想读书。保罗没有因为属灵就不承认身体和心里的需要。如果你也感到孤单，<br>
+“我在特罗亚留于加布的那件外衣，你来的时候可以带来，那些书也要带来，更要紧的是那些皮卷。”（提后 4:13）。后来他又说：“你要赶紧在冬天以前到我这里来。”（提后 4:21）。伟大的使徒在牢里也会冷，也需要朋友，也想读书。保罗没有因为属灵就不承认身体和心里的需要。<br>
 “Bring the cloak that I left at Troas with Carpus when you come, and the books, especially the parchments” (2 Timothy 4:13). Later he adds, “Be diligent to come before winter” (2 Timothy 4:21). Even the great apostle felt the cold in prison, needed friends, and wanted to read. Paul did not deny his bodily and emotional needs for the sake of seeming spiritual. If you feel lonely too, the lesson on loneliness may keep you company.
 
 ## 惟有主站在我旁边 | The Lord stood by me

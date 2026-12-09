@@ -65,7 +65,7 @@ check:
 
 ## 无知的加拉太人哪 | Foolish Galatians
 
-“无知的加拉太人哪，耶稣基督钉十字架，已经活画在你们眼前，谁又迷惑了你们呢？”（加 3:1）。当时有人教导外邦信徒要受割礼、守律法才算完全。保罗问：“你们受了圣灵，是因行律法呢？是因听信福音呢？你们既靠圣灵入门，如今还靠肉身成全吗？”（加 3:2-3）。“读加拉太书 2 章：当面抵挡彼得，与基督同钉十字架”一课读了前一章，<br>
+“无知的加拉太人哪，耶稣基督钉十字架，已经活画在你们眼前，谁又迷惑了你们呢？”（加 3:1）。当时有人教导外邦信徒要受割礼、守律法才算完全。保罗问：“你们受了圣灵，是因行律法呢？是因听信福音呢？你们既靠圣灵入门，如今还靠肉身成全吗？”（加 3:2-3）。<br>
 “Foolish Galatians, who has bewitched you not to obey the truth, before whose eyes Jesus Christ was openly portrayed among you as crucified?” (Galatians 3:1). Some were teaching Gentile believers that they had to be circumcised and keep the law to be complete. Paul asks, “Did you receive the Spirit by the works of the law, or by hearing of faith? Are you so foolish? Having begun in the Spirit, are you now completed in the flesh?” (Galatians 3:2-3).
 
 ## 亚伯拉罕的子孙 | Children of Abraham

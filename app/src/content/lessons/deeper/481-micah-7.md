@@ -65,7 +65,7 @@ check:
 
 ## 地上虔诚人灭尽 | The godly have perished
 
-“哀哉！……地上虔诚人灭尽；世间没有正直人”（弥 7:1-2）。先知看见周围的人互相埋伏，审判的人要贿赂，有权势的人随心所欲（弥 7:2-3）。连最亲近的关系也靠不住：“人的仇敌就是自己家里的人。”（弥 7:6）。耶稣后来也引用了这句话，说跟从他的人可能会在家里遇到反对（太 10:35-36）。“读弥迦书 6 章：神向你所要的是什么”一课读了前一章，<br>
+“哀哉！……地上虔诚人灭尽；世间没有正直人”（弥 7:1-2）。先知看见周围的人互相埋伏，审判的人要贿赂，有权势的人随心所欲（弥 7:2-3）。连最亲近的关系也靠不住：“人的仇敌就是自己家里的人。”（弥 7:6）。耶稣后来也引用了这句话，说跟从他的人可能会在家里遇到反对（太 10:35-36）。<br>
 “The godly man has perished out of the earth, and there is no one upright among men” (Micah 7:2). The prophet sees people lying in wait for one another, judges asking for bribes, and the mighty doing as they please (Micah 7:2-3). Even the closest relationships cannot be relied on: “a man’s enemies are the men of his own house” (Micah 7:6). Jesus later quoted this line, saying that those who follow him may meet opposition at home (Matthew 10:35-36).
 
 ## 至于我，我要仰望耶和华 | But as for me, I will look to Yahweh
@@ -85,5 +85,5 @@ The prophet prays, “Shepherd your people with your staff, the flock of your he
 
 ## 有何神像你 | Who is a God like you?
 
-“神啊，有何神像你，赦免罪孽，饶恕你产业之余民的罪过，不永远怀怒，喜爱施恩？”（弥 7:18）。许多学者指出，“弥迦”这个名字的意思就是“谁像耶和华”，全书最后一段正好回应了这个名字。“必再怜悯我们，将我们的罪孽踏在脚下，又将我们的一切罪投于深海。”（弥 7:19）。被投进深海的东西，再也找不回来。如果你已经认了罪，心里仍然一再自责，“已经认罪了，心里还是不安的时候”一课也许能帮助你，<br>
-“Who is a God like you, who pardons iniquity, and passes over the disobedience of the remnant of his heritage? He doesn’t retain his anger forever, because he delights in loving kindness” (Micah 7:18). Many scholars point out that the name Micah means “Who is like Yahweh?”, so the book's closing words echo the prophet's own name. “He will again have compassion on us. He will tread our iniquities under foot; and you will cast all their sins into the depths of the sea” (Micah 7:19). What is thrown into the depths of the sea cannot be retrieved. If you have confessed your sin and still keep blaming yourself, the lesson on when guilt lingers after confession may help you,
+“神啊，有何神像你，赦免罪孽，饶恕你产业之余民的罪过，不永远怀怒，喜爱施恩？”（弥 7:18）。许多学者指出，“弥迦”这个名字的意思就是“谁像耶和华”，全书最后一段正好回应了这个名字。“必再怜悯我们，将我们的罪孽踏在脚下，又将我们的一切罪投于深海。”（弥 7:19）。被投进深海的东西，再也找不回来。<br>
+“Who is a God like you, who pardons iniquity, and passes over the disobedience of the remnant of his heritage? He doesn’t retain his anger forever, because he delights in loving kindness” (Micah 7:18). Many scholars point out that the name Micah means “Who is like Yahweh?”, so the book's closing words echo the prophet's own name. “He will again have compassion on us. He will tread our iniquities under foot; and you will cast all their sins into the depths of the sea” (Micah 7:19). What is thrown into the depths of the sea cannot be retrieved.

@@ -65,7 +65,7 @@ check:
 
 ## 可以仍在罪中吗？ | Shall we continue in sin?
 
-罗马书 5 章快结束的时候说：“罪在哪里显多，恩典就更显多了”（罗 5:20）。有人会推出这样的结论：那就多犯罪，让恩典更多吧。保罗问：“我们可以仍在罪中、叫恩典显多吗？断乎不可！我们在罪上死了的人岂可仍在罪中活着呢？”（罗 6:1-2）。“读罗马书 5 章：因信称义，就得与神相和”一课读了前一章，<br>
+罗马书 5 章快结束的时候说：“罪在哪里显多，恩典就更显多了”（罗 5:20）。有人会推出这样的结论：那就多犯罪，让恩典更多吧。保罗问：“我们可以仍在罪中、叫恩典显多吗？断乎不可！我们在罪上死了的人岂可仍在罪中活着呢？”（罗 6:1-2）。<br>
 Near the end of Romans 5, Paul says that where sin abounded, grace abounded all the more (Romans 5:20). Someone might conclude: then let us sin more so that grace increases. Paul asks, “Shall we continue in sin, that grace may abound? May it never be! We who died to sin, how could we live in it any longer?” (Romans 6:1-2).
 
 ## 与基督同死，同复活 | Died and raised with Christ

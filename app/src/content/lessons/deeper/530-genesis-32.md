@@ -85,5 +85,5 @@ Jacob called the name of the place Peniel, for he said, “I have seen God face 
 
 ## 以扫跑来迎接他 | Esau ran to meet him
 
-第二天，雅各向哥哥七次俯伏。“以扫跑来迎接他，将他抱住，又搂着他的颈项，与他亲嘴，两个人就哭了。”（创 33:4）。雅各害怕了二十年的相见，结果是拥抱和眼泪。雅各对以扫说：“我见了你的面，如同见了神的面”（创 33:10）。和好并不总是这样顺利，有时也需要时间和界限；但这个故事让我们看见，神能改变多年的隔阂。“饶恕得罪我的人”一课谈了饶恕与和好，<br>
+第二天，雅各向哥哥七次俯伏。“以扫跑来迎接他，将他抱住，又搂着他的颈项，与他亲嘴，两个人就哭了。”（创 33:4）。雅各害怕了二十年的相见，结果是拥抱和眼泪。雅各对以扫说：“我见了你的面，如同见了神的面”（创 33:10）。和好并不总是这样顺利，有时也需要时间和界限；但这个故事让我们看见，神能改变多年的隔阂。<br>
 The next day Jacob bowed to the ground seven times before his brother. “Esau ran to meet him, embraced him, fell on his neck, kissed him, and they wept” (Genesis 33:4). The meeting Jacob had dreaded for twenty years ended in embrace and tears. Jacob said to Esau, “I have seen your face, as one sees the face of God” (Genesis 33:10). Reconciliation is not always so smooth; sometimes it takes time and boundaries. Still, this story shows that God can heal long years of estrangement.

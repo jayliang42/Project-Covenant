@@ -105,5 +105,5 @@ This verse can bring great comfort, yet quoting it too quickly to someone in fre
 保罗的回答是：“然而，靠着爱我们的主，在这一切的事上已经得胜有余了”（罗 8:37）。这一章从“不定罪”开始，以“都不能叫我们与神的爱隔绝”结束（罗 8:39）。<br>
 Paul's answer is, “No, in all these things, we are more than conquerors through him who loved us” (Romans 8:37). The chapter begins with “no condemnation” and ends with nothing that “will be able to separate us from God’s love” (Romans 8:39).
 
-“得儿子的名分：成为神的儿女”一课讲神儿女的身份，“受苦的时候”一课讲在苦难中怎样走下去，<br>
+“得儿子的名分：成为神的儿女”一课讲神儿女的身份，“受苦的时候”一课讲在苦难中怎样走下去，“我怎么知道自己得救了？”一课讲得救的确据。<br>
 The lesson on adoption discusses our identity as God's children, the lesson on suffering discusses how to keep going through hardship, and the lesson on assurance discusses how we can know we are saved.

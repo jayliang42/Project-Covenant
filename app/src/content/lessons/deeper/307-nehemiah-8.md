@@ -78,7 +78,7 @@ Ezra “read from it before the wide place that was in front of the water gate f
 
 ## 讲明意思 | Giving the sense
 
-利未人帮助百姓：“他们清清楚楚地念神的律法书，讲明意思，使百姓明白所念的”（尼 8:8）。只念出来还不够，还要讲明，让人明白。今天的讲道、查经、圣经翻译，都在做同样的事。“在聚会中读经：怎样把圣经念给大家听”一课和<br>
+利未人帮助百姓：“他们清清楚楚地念神的律法书，讲明意思，使百姓明白所念的”（尼 8:8）。只念出来还不够，还要讲明，让人明白。今天的讲道、查经、圣经翻译，都在做同样的事。<br>
 The Levites helped the people: “They read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading” (Nehemiah 8:8). Reading aloud was the first step; explaining so that people understood came next. Preaching, Bible study, and Bible translation today all do the same work.
 
 ## 从哭泣到喜乐 | From weeping to joy
@@ -91,5 +91,5 @@ In this celebration, those with nothing prepared were to receive portions too. �
 
 ## 照着读到的去行 | Doing what they read
 
-第二天，他们读到律法里关于住棚节的吩咐，就去搭棚，住在棚里。“从嫩的儿子约书亚的时候直到这日，以色列人没有这样行。于是众人大大喜乐”（尼 8:17）。以斯拉每天都念律法书，一连七天（尼 8:18）。“圣经里的节期：以色列人一年怎样过”一课介绍了住棚节，<br>
+第二天，他们读到律法里关于住棚节的吩咐，就去搭棚，住在棚里。“从嫩的儿子约书亚的时候直到这日，以色列人没有这样行。于是众人大大喜乐”（尼 8:17）。以斯拉每天都念律法书，一连七天（尼 8:18）。<br>
 The next day they read in the law about the Feast of Booths, and they made booths and lived in them. “For since the days of Jeshua the son of Nun to that day the children of Israel had not done so” (Nehemiah 8:17), and they celebrated with great gladness. Ezra read from the book of the law every day for seven days (Nehemiah 8:18).

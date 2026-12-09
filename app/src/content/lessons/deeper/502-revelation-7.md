@@ -65,12 +65,12 @@ check:
 
 ## 在审判中间停下来 | A pause in the judgments
 
-启示录 6 章揭开了前六个印，地上有战争、饥荒、死亡，人们问：“谁能站得住呢？”（启 6:17）。7 章像是对这个问题的回答。四位天使执掌地上四方的风，另有一位天使喊着说：“地与海并树木，你们不可伤害，等我们印了我们神众仆人的额。”（启 7:3）。在审判临到以前，神先保守属他的人。“怎样读启示录”一课谈了怎样读这卷满有象征的书，<br>
+启示录 6 章揭开了前六个印，地上有战争、饥荒、死亡，人们问：“谁能站得住呢？”（启 6:17）。7 章像是对这个问题的回答。四位天使执掌地上四方的风，另有一位天使喊着说：“地与海并树木，你们不可伤害，等我们印了我们神众仆人的额。”（启 7:3）。在审判临到以前，神先保守属他的人。<br>
 In Revelation 6 the first six seals are opened, bringing war, famine, and death, and people ask, “who is able to stand?” (Revelation 6:17). Chapter 7 reads like an answer. Four angels hold back the four winds of the earth, and another angel cries, “Don’t harm the earth, neither the sea, nor the trees, until we have sealed the bondservants of our God on their foreheads!” (Revelation 7:3). Before judgment falls, God first protects those who belong to him.
 
 ## 十四万四千 | The 144,000
 
-约翰听见受印的数目是十四万四千，从以色列各支派而来，每支派一万二千（启 7:4-8）。解经者对这个数字有不同的理解：许多人认为它是象征的数字，用十二乘十二再乘一千，代表神完整的子民；有人认为指以色列人中信主的人；也有人认为它和接下来的“许多的人”是同一群人，只是从不同角度描述。这卷书里的数字大多带有象征意义，<br>
+约翰听见受印的数目是十四万四千，从以色列各支派而来，每支派一万二千（启 7:4-8）。解经者对这个数字有不同的理解：许多人认为它是象征的数字，用十二乘十二再乘一千，代表神完整的子民；有人认为指以色列人中信主的人；也有人认为它和接下来的“许多的人”是同一群人，只是从不同角度描述。<br>
 John hears that the number of those sealed is 144,000, twelve thousand from each tribe of Israel (Revelation 7:4-8). Interpreters understand the number in different ways: many see it as symbolic, twelve times twelve times a thousand, representing the complete people of God; some think it refers to believers from Israel; others think it describes the same group as the great multitude that follows, seen from another angle. Numbers in this book mostly carry symbolic meaning; the lesson on numbers in the Bible discusses this.
 
 ## 没有人能数过来的许多人 | A multitude no one could count

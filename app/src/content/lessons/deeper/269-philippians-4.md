@@ -94,5 +94,5 @@ Paul says, “for I have learned in whatever state I am, to be content in it” 
 保罗紧接着说：“然而，你们和我同受患难原是美事”（腓 4:14）。他靠主知足，也感谢弟兄姊妹实际的帮助。腓立比教会多次供给他，他说这些餽送是“为神所收纳、所喜悦的祭物”。最后他说：“我的神必照他荣耀的丰富，在基督耶稣里，使你们一切所需用的都充足”（腓 4:18-19）。<br>
 Paul goes straight on: “However you did well that you shared in my affliction” (Philippians 4:14). Content in the Lord, he was also grateful for his brothers' and sisters' practical help. The Philippian church had supported him more than once, and he calls their gifts “an acceptable and well-pleasing sacrifice to God.” He concludes, “My God will supply every need of yours according to his riches in glory in Christ Jesus” (Philippians 4:18-19).
 
-“逐卷导读：腓立比书”一课介绍整卷书，“忧虑的时候”和“知足：不再和别人比”两课把这一章的教导用在生活里，<br>
-The book guide to Philippians introduces the whole letter, the lessons on anxiety and on contentment apply this chapter's teaching to daily life,
+“逐卷导读：腓立比书”一课介绍整卷书，“忧虑的时候”和“知足：不再和别人比”两课把这一章的教导用在生活里，“读腓立比书 2 章：以基督耶稣的心为心”一课读前面的经文。<br>
+The book guide to Philippians introduces the whole letter, the lessons on anxiety and on contentment apply this chapter's teaching to daily life, and the lesson on Philippians 2 reads an earlier passage.
