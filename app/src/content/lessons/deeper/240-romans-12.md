@@ -3,8 +3,8 @@ title:
   zh: "读罗马书 12 章：献上活祭，以善胜恶"
   en: "Reading Romans 12: a living sacrifice, and overcoming evil with good"
 summary:
-  zh: "罗马书前 11 章讲神的怜悯，12 章以“所以”开始：“我以神的慈悲劝你们，将身体献上，当作活祭。”接着保罗讲心意更新、按恩赐彼此服事、爱人不可虚假，一直讲到怎样对待逼迫我们的人：“你不可为恶所胜，反要以善胜恶。”本课一段一段地读这一章，看恩典怎样落实为日常的样子。"
-  en: "The first eleven chapters of Romans speak of God's mercy; chapter 12 begins with “therefore”: “I urge you, brothers, by the mercies of God, to present your bodies a living sacrifice.” Paul goes on to the renewing of the mind, serving one another with our gifts, and sincere love, all the way to how we treat those who persecute us: “Don’t be overcome by evil, but overcome evil with good.” This lesson reads the chapter section by section and sees how grace takes everyday shape."
+  zh: "保罗劝信徒因着神的慈悲，将身体献上当作活祭，不要效法这个世界，只要心意更新而变化。信徒像一个身体上的肢体，各有不同的恩赐。爱人不可虚假，要彼此亲热，与喜乐的人同乐，与哀哭的人同哭；不要以恶报恶，要以善胜恶。"
+  en: "Paul urges believers, by God's mercies, to present their bodies as a living sacrifice and to be transformed by the renewing of their minds instead of conforming to this world. Believers are members of one body with different gifts. Let love be without hypocrisy; rejoice with those who rejoice and weep with those who weep; overcome evil with good, and repay no one evil for evil."
 unit: read-romans
 order: 10
 minutes: 7
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "你不可为恶所胜，反要以善胜恶。"
       en: "Don’t be overcome by evil, but overcome evil with good."
+before: { zh: "罗马书前 11 章讲神的恩典，第 12 章开头的“所以”转向生活。保罗先讲福音，再讲伦理：信徒的生活是对神慈悲的回应。全章有三段：1–2 节活祭和心意更新，3–8 节一个身体许多肢体，9–21 节爱的样子。9–21 节几乎每一句都是一个短短的命令，读的时候挑出三句你最难做到的。", en: "Romans 1–11 set out God's grace; the “therefore” of chapter 12 turns to life. Paul first preaches the gospel, then its ethics: the believer's life answers God's mercy. There are three parts: a living sacrifice and a renewed mind in verses 1–2, one body with many members in verses 3–8, and what love looks like in verses 9–21. Nearly every line of verses 9–21 is a short command; pick three you find hardest." }
+study:
+  observe:
+    - { zh: "6–8 节列出了哪些恩赐？", en: "Which gifts are listed in verses 6–8?" }
+    - { zh: "14–21 节里，对待逼迫和伤害你的人，保罗说要怎样？", en: "In verses 14–21, how does Paul say to treat those who persecute or harm you?" }
+  interpret:
+    - { zh: "“活祭”（1 节）这个说法为什么特别？旧约的祭物通常是怎样的？", en: "Why is “living sacrifice” (verse 1) a striking phrase? What were Old Testament sacrifices usually like?" }
+    - { zh: "第 20 节说要给仇敌吃喝，“就是把炭火堆在他的头上”。这是什么意思？", en: "Verse 20 says feeding your enemy heaps coals of fire on his head. What does that mean?" }
+  apply:
+    - { zh: "这一周，你在什么事上容易“效法这个世界”？", en: "Where are you most apt to be conformed to this world this week?" }
+    - { zh: "有谁正在喜乐或哀哭，你可以与他同乐或同哭？", en: "Who is rejoicing or weeping, with whom you could rejoice or weep?" }
+hard:
+  q: { zh: "第 19 节说“不要自己伸冤……主说：伸冤在我，我必报应”。这是说受害的人不该寻求公道吗？", en: "Verse 19 says do not avenge yourselves; vengeance belongs to the Lord. Does this mean victims should not seek justice?" }
+  a: { zh: "保罗禁止的是个人报复，他把审判交给神。下一章他说执政掌权的是“神的用人，是伸冤的，刑罚那作恶的”（13:4）；保罗自己也曾诉诸罗马的法律保护自己（徒 22:25；25:11）。所以这段话并不叫人放弃通过正当途径寻求公道，也不要求受害者沉默或留在危险中。它要人放下报复的心，不以恶报恶，把最后的审判交给神。", en: "Paul forbids personal revenge and leaves judgment to God. In the next chapter he calls rulers God's servants who punish wrongdoers (13:4), and Paul himself appealed to Roman law for protection (Acts 22:25; 25:11). So the passage does not tell people to give up seeking justice through proper means, nor require victims to stay silent or remain in danger. It asks them to let go of revenge, not repay evil for evil, and leave final judgment to God." }
 reflect:
   - { zh: "“不要效法这个世界，只要心意更新而变化。”你的想法在哪一方面最需要更新？", en: "“Don’t be conformed to this world, but be transformed by the renewing of your mind.” In what area does your thinking most need renewing?" }
   - { zh: "这一章列出很多具体的劝勉。挑一句，这一周试着去做。", en: "This chapter lists many concrete exhortations. Choose one and try to practise it this week." }
 check:
-  - q: { zh: "保罗劝信徒献上身体当作活祭，是凭着什么？", en: "On what basis does Paul urge believers to present their bodies as a living sacrifice?" }
+  - q: { zh: "保罗劝信徒将身体献上当作什么？", en: "As what does Paul urge believers to present their bodies?" }
     options:
-      - { zh: "神的慈悲", en: "The mercies of God" }
-      - { zh: "人的功劳", en: "Human merit" }
-      - { zh: "对惩罚的害怕", en: "Fear of punishment" }
+      - { zh: "活祭", en: "A living sacrifice" }
+      - { zh: "赎罪祭", en: "A sin offering" }
+      - { zh: "燔祭", en: "A burnt offering" }
     answer: 0
     explain: { zh: "见罗马书 12:1。", en: "See Romans 12:1." }
-  - q: { zh: "罗马书 12 章说，对仇敌要怎样？", en: "According to Romans 12, how should we treat an enemy?" }
+  - q: { zh: "保罗说不要效法这个世界，要怎样？", en: "Instead of conforming to this world, what does Paul say to do?" }
     options:
-      - { zh: "饿了给他吃，渴了给他喝，以善胜恶", en: "Feed him if hungry, give him drink if thirsty, and overcome evil with good" }
-      - { zh: "以恶报恶", en: "Repay evil for evil" }
-      - { zh: "自己伸冤", en: "Take revenge yourself" }
+      - { zh: "心意更新而变化", en: "Be transformed by the renewing of your mind" }
+      - { zh: "离开城市", en: "Leave the cities" }
+      - { zh: "不和外人说话", en: "Not speak to outsiders" }
     answer: 0
-    explain: { zh: "见罗马书 12:20-21。", en: "See Romans 12:20-21." }
+    explain: { zh: "见罗马书 12:2。", en: "See Romans 12:2." }
+  - q: { zh: "按 12:21，怎样对待恶？", en: "According to 12:21, how should evil be met?" }
+    options:
+      - { zh: "以善胜恶", en: "Overcome evil with good" }
+      - { zh: "以恶报恶", en: "Repay evil with evil" }
+      - { zh: "假装没看见", en: "Pretend not to see" }
+    answer: 0
+    explain: { zh: "见罗马书 12:21。", en: "See Romans 12:21." }
 ---
 
 ## “所以” | “Therefore”
@@ -76,5 +97,5 @@ Verse 20 says that doing so will “heap coals of fire on his head,” and inter
 不报复，并不等于要留在危险里。如果你正在受到伤害或虐待，请先保护自己的安全，寻求可信任的人和相关机构的帮助。保罗说“若是能行，总要尽力”，和睦需要双方。<br>
 Not retaliating does not mean staying in danger. If you are being harmed or abused, protect your safety first and seek help from people you trust and from the appropriate services. Paul says “if it is possible, as much as it is up to you”; peace takes two.
 
-“读罗马书 8 章：没有定罪，也没有隔绝”一课读罗马书的另一章，“恩赐和服事：每个人都有用处”一课讲恩赐，“受了冤屈的时候：交托、不报复，也可以说话”一课讲受到不公平对待的时候。<br>
+“读罗马书 8 章：没有定罪，也没有隔绝”一课读罗马书的另一章，“恩赐和服事：每个人都有用处”一课讲恩赐，<br>
 The lesson on Romans 8 reads another chapter of Romans, the lesson on gifts and serving discusses spiritual gifts, and the lesson on being treated unfairly discusses what to do when wronged.

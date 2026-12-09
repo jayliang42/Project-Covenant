@@ -3,8 +3,8 @@ title:
   zh: "读罗马书 5 章：因信称义，就得与神相和"
   en: "Reading Romans 5: justified by faith, we have peace with God"
 summary:
-  zh: "罗马书 1 至 4 章讲人怎样因信称义；5 章接着说称义带来什么：与神相和，站在恩典中，盼望神的荣耀，甚至在患难中也能喜乐。保罗说，基督在我们还作罪人、作仇敌的时候为我们死。这一章后半把亚当和基督对比：罪从一人入了世界，恩典也借着一人临到众人。本课一段一段地读这一章。"
-  en: "Romans 1 to 4 explain how people are justified by faith; chapter 5 goes on to say what justification brings: peace with God, standing in grace, hope of God's glory, and rejoicing even in suffering. Paul says Christ died for us while we were still sinners and enemies. The second half of the chapter compares Adam and Christ: sin entered the world through one man, and grace came to many through one man. This lesson reads the chapter section by section."
+  zh: "保罗说我们既因信称义，就借着主耶稣基督得与神相和；在患难中也是欢欢喜喜的，因为患难生忍耐，忍耐生老练，老练生盼望。基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明。接着他对比亚当和基督：罪借着一人入了世界，恩典也借着一人更加丰盛。"
+  en: "Since we are justified by faith, Paul says, we have peace with God through our Lord Jesus Christ, and rejoice even in suffering, because suffering produces perseverance, perseverance character, and character hope. God shows his love in that while we were still sinners Christ died for us. Then he contrasts Adam and Christ: sin entered the world through one man, and grace abounded all the more through one man."
 unit: read-romans
 order: 4
 minutes: 7
@@ -22,22 +22,43 @@ scripture:
     text:
       zh: "惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了。"
       en: "But God commends his own love toward us, in that while we were yet sinners, Christ died for us."
+before: { zh: "第 3–4 章讲人怎样称义。第 5 章讲称义以后得着了什么：和平、盼望、神的爱。后半章把眼光拉到全人类的历史：从亚当到基督。全章有两段：1–11 节称义的果效，12–21 节亚当和基督。读 12–21 节时，把讲亚当的句子和讲基督的句子分成两列。", en: "Chapters 3–4 explained how people are justified. Chapter 5 tells what justification brings: peace, hope, God's love. The second half widens the view to all human history, from Adam to Christ. There are two parts: the fruits of justification in verses 1–11, and Adam and Christ in verses 12–21. In verses 12–21, sort the statements about Adam and about Christ into two columns." }
+study:
+  observe:
+    - { zh: "1–5 节称义的人得着了哪些东西？", en: "What do the justified receive, according to verses 1–5?" }
+    - { zh: "第 6–10 节用哪几个词形容基督为之而死的人？", en: "With what words do verses 6–10 describe those for whom Christ died?" }
+  interpret:
+    - { zh: "第 3–4 节说患难生忍耐，忍耐生老练，老练生盼望。这个过程在生活中是什么样的？", en: "Verses 3–4 say suffering produces perseverance, character, and hope. What does that process look like in life?" }
+    - { zh: "12–21 节一再说“何况”“更加”。保罗为什么说恩典比罪“更加”丰盛？", en: "Verses 12–21 keep saying “much more.” Why does Paul say grace abounds much more than sin?" }
+  apply:
+    - { zh: "你最近经历的一件难处，有没有在你身上生出忍耐或盼望？", en: "Has a recent hardship produced perseverance or hope in you?" }
+    - { zh: "“基督在我们还作罪人的时候为我们死”：这句话怎样改变你对自己价值的看法？", en: "“While we were yet sinners, Christ died for us”: how does this change the way you see your worth?" }
+hard:
+  q: { zh: "第 12 节说“罪是从一人入了世界……于是死就临到众人”。这是说我们因为亚当的罪而被定罪吗？", en: "Verse 12 says sin entered the world through one man and death spread to all. Are we condemned for Adam's sin?" }
+  a: { zh: "这是“原罪”教义的主要经文，各传统的理解不同。西方传统（天主教、路德宗、改革宗）多认为，全人类在亚当里一同堕落，承受了罪的败坏，有的也认为承受了罪责。东正教多强调人承受的是死亡和败坏的倾向，个人的罪责来自自己的犯罪。各传统都同意：所有人都在罪和死的权势下，都需要基督；而保罗写这段的目的，是说明基督一人的顺服带来的恩典和生命，比亚当一人的过犯带来的后果“更加”大。", en: "This is the chief text for the doctrine of original sin, and traditions differ. Western traditions (Catholic, Lutheran, Reformed) mostly hold that all humanity fell in Adam and inherited corruption, and some add inherited guilt. The Orthodox mostly stress that humans inherit death and a tendency to corruption, while personal guilt comes from one's own sins. All agree that everyone is under the power of sin and death and needs Christ; Paul's purpose is to show that the grace and life brought by Christ's obedience far exceed the consequences of Adam's trespass." }
 reflect:
   - { zh: "“与神相和”对你意味着什么？你现在和神的关系是怎样的？", en: "What does “peace with God” mean to you? How would you describe your relationship with God now?" }
   - { zh: "保罗说“患难生忍耐”。回头看，有哪一次难处，后来在你身上结出了忍耐或盼望？", en: "Paul says that suffering produces perseverance. Looking back, has some hardship later produced perseverance or hope in you?" }
 check:
-  - q: { zh: "按罗马书 5:8，神怎样向我们显明他的爱？", en: "According to Romans 5:8, how does God show his love for us?" }
+  - q: { zh: "按 5:1，我们因信称义以后得着什么？", en: "According to 5:1, what do we have, being justified by faith?" }
+    options:
+      - { zh: "与神相和", en: "Peace with God" }
+      - { zh: "免去一切难处", en: "Freedom from all hardship" }
+      - { zh: "更多的财富", en: "More wealth" }
+    answer: 0
+    explain: { zh: "见罗马书 5:1。", en: "See Romans 5:1." }
+  - q: { zh: "神的爱在哪里向我们显明？", en: "Where is God's love shown to us?" }
     options:
       - { zh: "基督在我们还作罪人的时候为我们死", en: "Christ died for us while we were still sinners" }
-      - { zh: "等我们变好以后才爱我们", en: "By loving us once we became good" }
-      - { zh: "只爱义人", en: "By loving only the righteous" }
+      - { zh: "在我们成为好人以后", en: "After we became good" }
+      - { zh: "在我们献祭的时候", en: "When we offered sacrifices" }
     answer: 0
     explain: { zh: "见罗马书 5:8。", en: "See Romans 5:8." }
-  - q: { zh: "罗马书 5 章后半把哪两个人作对比？", en: "Which two figures does the second half of Romans 5 compare?" }
+  - q: { zh: "保罗把基督和谁对比？", en: "With whom does Paul contrast Christ?" }
     options:
-      - { zh: "亚当和基督", en: "Adam and Christ" }
-      - { zh: "摩西和以利亚", en: "Moses and Elijah" }
-      - { zh: "彼得和保罗", en: "Peter and Paul" }
+      - { zh: "亚当", en: "Adam" }
+      - { zh: "摩西", en: "Moses" }
+      - { zh: "大卫", en: "David" }
     answer: 0
     explain: { zh: "见罗马书 5:12-21。", en: "See Romans 5:12-21." }
 ---
@@ -77,5 +98,5 @@ Adam's disobedience brought sin and death; Christ's obedience brings righteousne
 “就如罪作王叫人死；照样，恩典也借着义作王，叫人因我们的主耶稣基督得永生”（罗 5:21）。<br>
 The chapter ends, “that as sin reigned in death, even so grace might reign through righteousness to eternal life through Jesus Christ our Lord” (Romans 5:21).
 
-“逐卷导读：罗马书”一课介绍整卷书，“称义和成圣：神的宣告和一生的改变”一课讲称义的教义，“读罗马书 8 章：没有定罪，也没有隔绝”一课接着读罗马书。<br>
-The book guide to Romans introduces the whole letter, the lesson on justification and sanctification discusses the doctrine of justification, and the lesson on Romans 8 reads further in the letter.
+“逐卷导读：罗马书”一课介绍整卷书，“称义和成圣：神的宣告和一生的改变”一课讲称义的教义，<br>
+The book guide to Romans introduces the whole letter, the lesson on justification and sanctification discusses the doctrine of justification,
