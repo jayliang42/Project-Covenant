@@ -152,11 +152,10 @@ function renderMyNotes(s: State) {
   const allLessons = data.tracks.flatMap((t) => t.lessons.map((l) => ({ track: t, lesson: l })));
   const entries = Object.entries(s.notes || {})
     .filter(([, text]) => text && text.trim())
-    .map(([id, text]) => ({
-      id,
-      text: text.trim(),
-      found: allLessons.find((x) => x.lesson.id === id),
-    }));
+    .map(([id, text]) => {
+      const [lessonId, q] = id.split('#q');
+      return { id, q, text: text.trim(), found: allLessons.find((x) => x.lesson.id === lessonId) };
+    });
   if (!entries.length) {
     box.innerHTML = `<div class="notes-empty">
       <p>${ui('还没有保存的思考笔记。', 'No reflection notes saved yet.')}</p>
@@ -165,8 +164,8 @@ function renderMyNotes(s: State) {
     return;
   }
   box.innerHTML = `<ul class="notes-list">${entries
-    .map(({ id, text, found }) => {
-      const title = found ? bi(found.lesson.title) : esc(id);
+    .map(({ id, q, text, found }) => {
+      const title = (found ? bi(found.lesson.title) : esc(id)) + (q ? ` · ${ui(`第 ${esc(q)} 题`, `Question ${esc(q)}`)}` : '');
       const href = found ? found.lesson.url : '#';
       const trackBadge = found ? `<span class="note-track" style="--accent:${esc(found.track.color)}">${bi(found.track.title)}</span>` : '';
       return `<li class="note-card">
@@ -302,6 +301,17 @@ function setupLesson() {
       }, 250);
     });
   }
+  document.querySelectorAll<HTMLTextAreaElement>('[data-q-note]').forEach((ta) => {
+    const key = ta.dataset.qNote!;
+    const saved = store.get().notes?.[key] || '';
+    ta.value = saved;
+    if (saved.trim()) ta.closest('details')?.setAttribute('open', '');
+    let t: number | undefined;
+    ta.addEventListener('input', () => {
+      clearTimeout(t);
+      t = window.setTimeout(() => store.setNote(key, ta.value), 250);
+    });
+  });
   const paint = (s: State) => {
     const done = Boolean(s.completed[id]);
     btn?.classList.toggle('is-done', done);
@@ -677,7 +687,7 @@ function setupPlans() {
 function setupMe() {
   document.querySelector('[data-export-notes]')?.addEventListener('click', () => {
     const all = data.tracks.flatMap((t) => t.lessons);
-    const text = store.notesAsText((id) => all.find((l) => l.id === id)?.title.zh || id);
+    const text = store.notesAsText((id) => { const [lid, q] = id.split('#q'); const title = all.find((l) => l.id === lid)?.title.zh || lid; return q ? `${title} · 第 ${q} 题` : title; });
     const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([text || ''], { type: 'text/plain;charset=utf-8' })), download: `covenant-notes-${store.today()}.txt` });
     a.click();
     URL.revokeObjectURL(a.href);

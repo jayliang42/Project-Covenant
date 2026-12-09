@@ -68,9 +68,14 @@ const questionGroups = d.study
       { zh: '观察：经文说了什么', en: 'Observe: what does the text say?', items: d.study.observe },
       { zh: '解释：这是什么意思', en: 'Interpret: what does it mean?', items: d.study.interpret },
       { zh: '应用：我怎样回应', en: 'Apply: how do I respond?', items: d.study.apply },
-    ].filter((g) => g.items.length))
+    ]
+      .filter((g) => g.items.length)
+      .map((g, i, all) => ({ ...g, offset: all.slice(0, i).reduce((n, x) => n + x.items.length, 0) })))
   : [];
 const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
+import { lessonDates } from '../../lib/updated.mjs';
+const updated = lessonDates().get(lesson.id)?.slice(0, 7);
+import QNote from '../../components/QNote.astro';
 ---
 <AppLayout title={d.title.zh} description={d.summary.zh} accent={track.data.color} back={{ href: trackUrl(track.id), label: track.data.title }}>
   <div class="read-progress" aria-hidden="true"></div>
@@ -88,6 +93,7 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
         <span><Icon name="clock" size={16} /><T zh={`约 ${d.minutes} 分钟`} en={`${d.minutes} min read`} /></span>
         <span><T zh={`本单元第 ${unitIndex + 1} / ${unitDone.length} 课`} en={`Lesson ${unitIndex + 1} of ${unitDone.length} in this unit`} /></span>
         {books.map((b) => <a class="book-chip" href={url(`books/${b.slug}/`)}><T zh={b.zh} en={b.en} /></a>)}
+        {updated && <span class="lesson-updated"><T zh={`更新于 ${updated}`} en={`Updated ${updated}`} /></span>}
         {d.review === 'draft'
           ? <span class="badge draft" title="AI draft; not human reviewed"><T zh="草稿 · 待人工审阅" en="Draft · not yet reviewed" /></span>
           : d.review === 'checked'
@@ -158,10 +164,10 @@ const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
           ? questionGroups.map((g) => (
               <div class="question-group">
                 <h3><T zh={g.zh} en={g.en} /></h3>
-                <ol>{g.items.map((r) => <li><Bi text={r} /></li>)}</ol>
+                <ol>{g.items.map((r, i) => <li><Bi text={r} /><QNote id={`${lesson.id}#q${g.offset + i + 1}`} /></li>)}</ol>
               </div>
             ))
-          : <ol>{d.reflect.map((r) => <li><Bi text={r} /></li>)}</ol>}
+          : <ol>{d.reflect.map((r, i) => <li><Bi text={r} /><QNote id={`${lesson.id}#q${i + 1}`} /></li>)}</ol>}
         <div class="reflect-note">
           <div class="reflect-note-head">
             <label for="lesson-note-input" class="reflect-note-label">

@@ -1,0 +1,10 @@
+---
+/** A small private note under one study question. Saved in this browser only. */
+interface Props { id: string }
+const { id } = Astro.props;
+---
+<details class="q-note" data-q-note-wrap>
+  <summary><span data-ui="zh">写笔记</span><span data-ui="en" lang="en">Note</span></summary>
+  <textarea class="reflect-textarea" rows="2" data-q-note={id} aria-label="Note for this question / 这道题的笔记"
+    placeholder="只保存在本机浏览器" data-placeholder-zh="只保存在本机浏览器" data-placeholder-en="Stored only in this browser"></textarea>
+</details>

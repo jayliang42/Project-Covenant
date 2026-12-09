@@ -764,3 +764,9 @@ a.term:hover { text-decoration-style: solid; }
 .topic-list a { text-decoration: none; }
 .topic-list a:hover { text-decoration: underline; }
 @media print { a.term { text-decoration: none; } }
+.lesson-updated { color: var(--muted, inherit); font-size: 0.85rem; }
+.q-note { margin: 4px 0 10px; }
+.q-note > summary { cursor: pointer; font-size: 0.85rem; color: var(--muted, inherit); min-height: 32px; display: inline-flex; align-items: center; }
+.q-note[open] > summary { margin-bottom: 4px; }
+.q-note textarea { width: 100%; }
+@media print { .q-note:not([open]) { display: none; } }
