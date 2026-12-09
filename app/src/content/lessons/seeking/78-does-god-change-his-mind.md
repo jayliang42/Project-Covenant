@@ -3,8 +3,8 @@ title:
   zh: "圣经说神“后悔”，神会改变心意吗？"
   en: "The Bible says God “relented.” Does God change his mind?"
 summary:
-  zh: "圣经有时说神“后悔”：摩西代求以后，“耶和华后悔，不把所说的祸降与他的百姓”；尼尼微人悔改以后，神也后悔，不降灾祸。可是圣经又说：“神非人……也非人子，必不致后悔”，“我─耶和华是不改变的”。这两种说法怎样一起理解？本课介绍几种看法，也看这对我们的祷告有什么意义。"
-  en: "The Bible sometimes says that God “relented”: after Moses interceded, “Yahweh turned away from the evil which he said he would do to his people”; after Nineveh repented, God relented of the disaster. Yet the Bible also says, “God is not a man ... nor a son of man, that he should repent,” and, “I, Yahweh, don’t change.” How do these fit together? This lesson presents several views and considers what this means for our prayers."
+  zh: "圣经有时说神后悔，不降所说的灾祸，又说神必不致后悔，耶和华是不改变的。这两种说法怎样一起理解，以及几种解释。"
+  en: "Scripture sometimes says God relented from disaster, yet also that God does not repent and does not change. How to read these together, and several explanations."
 unit: big-questions
 order: 22
 minutes: 7

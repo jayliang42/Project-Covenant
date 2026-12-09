@@ -3,8 +3,8 @@ title:
   zh: "基督教是保罗发明的吗？"
   en: "Did Paul invent Christianity?"
 summary:
-  zh: "有人说，耶稣只是一位犹太教师，是保罗把他变成了神，创立了基督教。尼采、罗素等人都表达过类似的看法。可是保罗自己说，他把“所领受的”传给别人；他去见过彼得和主的兄弟雅各，耶路撒冷的“柱石”也向他行相交之礼。本课介绍这个说法和它受到的回应，也看保罗书信里比他更早的传统。"
-  en: "Some say Jesus was only a Jewish teacher, and that Paul turned him into a god and founded Christianity. Nietzsche and Bertrand Russell, among others, voiced similar ideas. Yet Paul himself says he handed on what he had “received”; he visited Peter and James the Lord's brother, and the “pillars” in Jerusalem gave him the right hand of fellowship. This lesson introduces the claim and the responses to it, and looks at traditions in Paul's letters that are older than Paul."
+  zh: "有人说是保罗把耶稣变成神、创立了基督教。保罗却说他传的是所领受的，也见过彼得和雅各。这个说法的来历，以及学者的讨论。"
+  en: "Some say Paul turned Jesus into a god and founded Christianity. Yet Paul says he passed on what he received and met Peter and James. Where the claim came from, and the scholarly debate."
 unit: history
 order: 16
 minutes: 7

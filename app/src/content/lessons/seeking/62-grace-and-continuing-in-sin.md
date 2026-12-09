@@ -3,8 +3,8 @@ title:
   zh: "恩典既然白白赐下，那我可以继续犯罪吗？"
   en: "If grace is free, can I just keep on sinning?"
 summary:
-  zh: "如果得救是靠恩典，不靠行为，那么一个人是不是可以随便犯罪，反正会被赦免？保罗在罗马书 6 章自己提出这个问题，回答是“断乎不可！”本课看保罗为什么这样回答，也看一个真心想改、却一再跌倒的人，可以从圣经里得到什么安慰。"
-  en: "If salvation is by grace and not by works, can a person sin freely, knowing they will be forgiven anyway? Paul raises this question himself in Romans 6, and his answer is “May it never be!” This lesson looks at why Paul answers this way, and at what comfort Scripture offers someone who sincerely wants to change yet keeps falling."
+  zh: "得救靠恩典，那可以随便犯罪吗？保罗在罗马书 6 章自己问，回答是断乎不可。保罗为什么这样答，以及想改却一再跌倒的人从圣经得的安慰。"
+  en: "If salvation is by grace, may we sin freely? Paul asks this in Romans 6 and says no. Why he answers so, and what comfort Scripture gives those who want to change yet keep falling."
 unit: invitation
 order: 4
 minutes: 6

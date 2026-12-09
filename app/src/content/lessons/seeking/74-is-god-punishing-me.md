@@ -3,8 +3,8 @@ title:
   zh: "遇到不好的事，是不是神在惩罚我？"
   en: "When bad things happen, is God punishing me?"
 summary:
-  zh: "生病、失业、出意外的时候，很多人心里会问：“是不是我做错了什么，神在惩罚我？”耶稣的门徒也问过：“这人生来是瞎眼的，是谁犯了罪？”耶稣说：“也不是这人犯了罪，也不是他父母犯了罪。”圣经说，罪确实会带来后果，神也会管教他的儿女；可是并不是每一件苦事都是对某个罪的报应。对信靠基督的人，刑罚已经落在耶稣身上。本课从几段经文谈这个问题。"
-  en: "When illness, job loss, or an accident comes, many people wonder, “Did I do something wrong? Is God punishing me?” Jesus' disciples asked something similar: “Who sinned, this man or his parents, that he was born blind?” Jesus said, “This man didn’t sin, nor did his parents.” Scripture says that sin does have consequences and that God disciplines his children; yet not every hardship is payback for a particular sin. For those who trust in Christ, the punishment has fallen on Jesus. This lesson looks at this question through several passages."
+  zh: "生病、失业、出意外时，很多人问是不是神在惩罚我。耶稣说生来瞎眼的人不是因为谁犯了罪。罪确实有后果，可是不能把每件苦难都看成惩罚。"
+  en: "When illness, job loss or accidents come, many ask whether God is punishing them. Jesus said the man born blind was not suffering for anyone's sin. Sin has consequences, yet not every hardship is punishment."
 unit: big-questions
 order: 18
 minutes: 7

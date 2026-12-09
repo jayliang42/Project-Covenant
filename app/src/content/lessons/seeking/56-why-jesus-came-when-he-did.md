@@ -3,8 +3,8 @@ title:
   zh: "神为什么等了那么久，才差耶稣来？"
   en: "Why did God wait so long to send Jesus?"
 summary:
-  zh: "人类历史很长，耶稣却在大约两千年前才来。那以前的人怎么办？神为什么不早一点？圣经没有回答所有的细节，却给了几个方向：保罗说“及至时候满足，神就差遣他的儿子”；神在耶稣以前“多次多方地”借着先知说话；神“未尝不显出证据来”，也一直“宽容人先时所犯的罪”；在神看来，“一日如千年，千年如一日”。本课整理这些经文，也坦白承认我们知道的有限。"
-  en: "Human history is long, yet Jesus came only about two thousand years ago. What about those who lived before? Why didn't God act sooner? Scripture leaves some details unanswered, yet it points in several directions: Paul says, “when the fullness of the time came, God sent out his Son”; before Jesus, God spoke “at many times and in various ways” through the prophets; God “didn't leave himself without witness,” and in his forbearance passed over former sins; and with the Lord “one day is ... as a thousand years.” This lesson gathers these passages and admits the limits of what we know."
+  zh: "人类历史很长，耶稣为什么两千年前才来？以前的人怎么办？圣经没有回答所有细节，却指出几个方向：时候满足，神多次多方说话。"
+  en: "History is long; why did Jesus come only two thousand years ago, and what of those before? Scripture leaves details open but points to the fullness of time and God speaking in many ways."
 unit: hard-questions
 order: 22
 minutes: 7

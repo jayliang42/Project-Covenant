@@ -3,8 +3,8 @@ title:
   zh: "神为什么叫亚伯拉罕献以撒？"
   en: "Why did God tell Abraham to offer Isaac?"
 summary:
-  zh: "创世记 22 章是圣经里最让人不安的故事之一：神叫亚伯拉罕把他所爱的独生子以撒献为燔祭，在最后一刻又阻止了他。犹太人称这个故事为“捆绑”。本课正面看这段经文本身说了什么，介绍犹太和基督教传统里的几种理解，也看圣经怎样明确禁止献儿女为祭。"
-  en: "Genesis 22 is one of the most unsettling stories in the Bible: God told Abraham to offer his beloved only son Isaac as a burnt offering, and stopped him at the last moment. Jewish tradition calls it “the Binding.” This lesson looks squarely at what the passage itself says, introduces several readings from Jewish and Christian tradition, and sees how Scripture expressly forbids child sacrifice."
+  zh: "神叫亚伯拉罕献以撒，最后一刻又阻止，这是圣经里最让人不安的故事之一。正面看经文本身，犹太和基督教传统的几种理解，以及圣经怎样禁止献人祭。"
+  en: "God told Abraham to offer Isaac, then stopped him: one of Scripture's most unsettling stories. The text itself, Jewish and Christian readings, and how the Bible forbids human sacrifice."
 unit: hard-questions
 order: 7
 minutes: 8

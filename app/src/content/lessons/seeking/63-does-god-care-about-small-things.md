@@ -3,8 +3,8 @@ title:
   zh: "神这么大，会在乎我生活里的小事吗？"
   en: "God is so great. Does he care about the small things in my life?"
 summary:
-  zh: "宇宙这么大，人这么小，神会注意到一个普通人的担心、眼泪和日常小事吗？诗人也问过：“人算什么，你竟顾念他？”耶稣说，一个麻雀掉在地上，父都知道；连人的头发都被数过了。本课看圣经怎样回答这个问题，也看“神在乎”和“事事顺利”有什么不同。"
-  en: "The universe is so vast and a person so small. Does God notice one ordinary person's worries, tears, and daily concerns? The psalmist asked too: “what is man, that you think of him?” Jesus said that not one sparrow falls to the ground apart from the Father, and that even the hairs of our heads are numbered. This lesson looks at how the Bible answers this question, and at how God's care differs from everything going smoothly."
+  zh: "宇宙这么大，神会注意一个普通人的担心和眼泪吗？耶稣说麻雀掉在地上父都知道，头发也被数过。圣经怎样回答，以及神在乎不等于事事顺心。"
+  en: "The universe is vast; does God notice one person's worries and tears? Jesus said the Father knows each falling sparrow and numbers our hairs. Scripture's answer, and why God's care does not mean everything goes our way."
 unit: big-questions
 order: 5
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "佛教和基督教怎样看人生的苦？"
   en: "How do Buddhism and Christianity see the suffering of life?"
 summary:
-  zh: "许多中国人熟悉佛教，知道“人生是苦”。根据大英百科全书的介绍，佛教的“四圣谛”讲苦、苦的来源、苦的止息和通往止息的道路。圣经也很认真地面对苦难：一切受造之物“一同叹息，劳苦”，耶稣自己也受苦。两者都承认人生有苦，对苦从哪里来、怎样得到解脱，却有不同的回答。本课尊重地比较这两种看法。"
-  en: "Many Chinese people are familiar with Buddhism and the idea that life is suffering. According to Encyclopaedia Britannica, Buddhism's Four Noble Truths speak of suffering, its origin, its cessation, and the path to that cessation. The Bible also takes suffering seriously: the whole creation “groans and travails in pain together,” and Jesus himself suffered. Both acknowledge that life involves suffering, yet they answer differently where suffering comes from and how one is freed from it. This lesson compares the two views respectfully."
+  zh: "佛教的四圣谛讲苦和苦的止息，圣经也认真面对苦难，受造之物一同叹息，耶稣自己也受苦。两者都承认人生有苦，对苦的来源和出路看法不同。"
+  en: "Buddhism's Four Noble Truths address suffering and its end; the Bible also takes suffering seriously, and Jesus himself suffered. Both see suffering, yet differ on its source and the way out."
 unit: big-questions
 order: 17
 minutes: 8

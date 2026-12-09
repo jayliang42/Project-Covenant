@@ -3,8 +3,8 @@ title:
   zh: "神为什么拣选以色列？这对别的民族公平吗？"
   en: "Why did God choose Israel? Is that fair to other peoples?"
 summary:
-  zh: "读旧约的人常会问：如果神爱全世界，为什么他只拣选了亚伯拉罕的后代？这是不是偏心？圣经自己的回答是：神拣选以色列，并非因为他们人多或者好；拣选的目的，是要借着他们使“地上的万族”得福。本课看圣经怎样讲这次拣选，看旧约里神怎样关心外族人，也看新约怎样说这个应许临到万国。"
-  en: "Readers of the Old Testament often ask: if God loves the whole world, why did he choose only Abraham's descendants? Is that favouritism? Scripture's own answer is that God did not choose Israel because they were many or good, and that the purpose of the choosing was to bless “all the families of the earth” through them. This lesson looks at how Scripture speaks of this choosing, at God's concern for other peoples in the Old Testament, and at how the New Testament says the promise reaches all nations."
+  zh: "神爱全世界，为什么只拣选亚伯拉罕的后代？圣经说拣选并非因为他们人多或好，目的是要借他们使万族得福。圣经怎样讲这次拣选。"
+  en: "If God loves the world, why choose only Abraham's descendants? Scripture says it was not for their size or goodness, and the aim was to bless all families of the earth. How the Bible speaks of this choice."
 unit: hard-questions
 order: 10
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "福音书是谁写的？什么时候写的？"
   en: "Who wrote the Gospels, and when?"
 summary:
-  zh: "四本福音书的正文里都没有写作者的名字。早期教会的传统说，作者是马太、马可、路加和约翰；今天的学者对作者和写作年代有不同的看法。许多学者认为马可福音写于主后 70 年前后，马太和路加稍后，约翰福音最晚。本课介绍传统的说法和学者的讨论，也看福音书自己怎样说明它们的来源。"
-  en: "None of the four Gospels names its author in the text itself. Early church tradition says the authors were Matthew, Mark, Luke, and John; scholars today hold different views on authorship and dates. Many scholars think Mark was written around AD 70, Matthew and Luke somewhat later, and John last. This lesson presents the traditional view and the scholarly discussion, and looks at what the Gospels themselves say about their sources."
+  zh: "四福音正文都没写作者名字。早期教会传统说是马太、马可、路加和约翰；许多学者认为马可约写于主后 70 年前后，约翰最晚。传统说法和学者观点。"
+  en: "None of the Gospels names its author in the text. Early tradition names Matthew, Mark, Luke and John; many scholars date Mark around AD 70 and John last. Tradition and scholarship compared."
 unit: history
 order: 7
 minutes: 7

@@ -3,8 +3,8 @@ title:
   zh: "诗篇里求神报应的祷告，怎么读？"
   en: "How should we read the psalms that call down judgment?"
 summary:
-  zh: "诗篇里有一些很“不客气”的祷告：“求你将你的恼恨倒在他们身上”“神啊，求你敲碎他们口中的牙”。耶稣却教人“要爱你们的仇敌”。这些咒诅诗为什么在圣经里？基督徒今天还能这样祷告吗？本课介绍这些诗篇、教会历史上的几种看法，以及我们可以从中学到什么。"
-  en: "The Psalms contain some fierce prayers: “Pour out your indignation on them,” “Break their teeth, God, in their mouth.” Yet Jesus taught, “love your enemies.” Why are these imprecatory psalms in the Bible, and can Christians pray like this today? This lesson introduces these psalms, several views from church history, and what we can learn from them."
+  zh: "诗篇里有求神敲碎仇敌牙齿的祷告，耶稣却教人爱仇敌。这些咒诅诗为什么在圣经里，教会历史上的几种看法，基督徒今天能这样祷告吗？"
+  en: "Some psalms ask God to break the enemy's teeth, yet Jesus taught love for enemies. Why these psalms are in the Bible, views from church history, and whether Christians can pray them today."
 unit: hard-questions
 order: 21
 minutes: 7

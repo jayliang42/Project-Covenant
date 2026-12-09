@@ -3,8 +3,8 @@ title:
   zh: "婴孩或年幼的孩子死了，会去哪里？"
   en: "When a baby or young child dies, where do they go?"
 summary:
-  zh: "失去孩子是人生中最深的痛之一，许多父母会问：我的孩子现在在哪里？圣经没有用一段经文直接、详细地回答这个问题，但它告诉我们神是怎样的神：他怜恤孩子，耶稣抱起小孩子祝福，审判全地的主必行公义。基督徒对这个问题有几种不同的说法，许多人都怀着盼望。本课把相关的经文和看法摆出来，也想陪伴正在哀伤的人。"
-  en: "Losing a child is one of the deepest sorrows in life, and many parents ask: where is my child now? Scripture does not answer this directly and in detail in any single passage, yet it tells us what God is like: he has compassion on children, Jesus took little children in his arms and blessed them, and the Judge of all the earth will do right. Christians express this in several ways, and many hold a firm hope. This lesson sets out the relevant passages and views, and seeks to walk with those who are grieving."
+  zh: "失去孩子的父母会问：孩子现在在哪里？圣经没有一段经文详细回答，却说神怜恤孩子，耶稣抱小孩子祝福。基督徒的几种看法，以及怎样陪伴哀伤的父母。"
+  en: "Bereaved parents ask where their child is now. No passage answers in detail, but God has compassion on children and Jesus blessed them. Several Christian views, and how to stand with grieving parents."
 unit: hard-questions
 order: 24
 minutes: 7

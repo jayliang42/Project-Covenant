@@ -3,8 +3,8 @@ title:
   zh: "耶稣在历史上真的存在过吗？"
   en: "Did Jesus exist in history?"
 summary:
-  zh: "有人说，耶稣可能只是一个传说人物。研究古代历史的学者怎样看？绝大多数学者认为，第一世纪的罗马犹太地确实有一位拿撒勒人耶稣；他受约翰的洗、在本丢·彼拉多手下被钉十字架，这两件事几乎得到所有学者的认同。本课介绍最早的资料：保罗的书信、犹太史家约瑟夫和罗马史家塔西佗的记载，也说明历史研究能说明什么、不能说明什么。"
-  en: "Some say Jesus may have been only a legend. What do historians of the ancient world think? Most scholars hold that there was a historical Jesus of Nazareth in first-century Roman Judea, and two events, his baptism by John and his crucifixion under Pontius Pilate, have almost universal assent. This lesson introduces the earliest sources: Paul's letters and the Jewish historian Josephus and Roman historian Tacitus, and explains what historical study can and cannot show."
+  zh: "耶稣只是传说吗？绝大多数研究古代史的学者认为拿撒勒人耶稣确有其人，受约翰的洗和被钉十字架几乎得到公认。最早的资料和学者的看法。"
+  en: "Was Jesus a legend? Most historians of antiquity hold that Jesus of Nazareth existed, and nearly all accept his baptism by John and his crucifixion. The earliest sources and scholarly views."
 unit: history
 order: 4
 minutes: 7

@@ -3,8 +3,8 @@ title:
   zh: "童女怀孕：圣经怎样说，学者怎样争论？"
   en: "The virgin birth: what Scripture says and what scholars debate"
 summary:
-  zh: "基督教的信经说耶稣“因圣灵感孕，由童贞女马利亚所生”。这件事只记在马太和路加两卷福音书里；马太引用以赛亚书 7:14，而那节经文的希伯来文和希腊文用词不同。本课看圣经的记载，介绍关于以赛亚书 7:14 的讨论，以及今天学者在历史问题上的不同看法。"
-  en: "The Christian creeds say Jesus was “conceived by the Holy Spirit, born of the Virgin Mary.” This is recorded only in Matthew and Luke; Matthew quotes Isaiah 7:14, where the Hebrew and Greek words differ. This lesson looks at the biblical accounts, introduces the discussion around Isaiah 7:14, and sets out the different views of scholars today on the historical question."
+  zh: "耶稣由童贞女所生只记在马太和路加，马太引的以赛亚书 7:14 希伯来文和希腊文用词不同。圣经的记载、相关讨论，以及学者在历史问题上的看法。"
+  en: "The virgin birth appears only in Matthew and Luke, and Isaiah 7:14 differs in Hebrew and Greek. The accounts, the debate over that verse, and scholars' views on the history."
 unit: history
 order: 8
 minutes: 7

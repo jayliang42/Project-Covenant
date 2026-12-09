@@ -3,8 +3,8 @@ title:
   zh: "为什么恶人亨通，好人受苦？"
   en: "Why do the wicked prosper while good people suffer?"
 summary:
-  zh: "欺骗人的发了财，老实人吃了亏；有权的人作恶好像没有后果。这个问题由来已久，圣经里的诗人、先知和约伯都问过：“恶人的道路为何亨通呢？”诗篇 73 篇的作者差一点因此跌倒，直到他“进了神的圣所”。本课看圣经怎样面对这个问题，没有简单的答案，却有盼望。"
-  en: "Cheats get rich while upright people lose out; those in power escape the results of their wrongdoing. This is an old question. Psalmists, prophets, and Job all asked, “Why does the way of the wicked prosper?” The writer of Psalm 73 nearly stumbled over it, until he “entered God's sanctuary.” This lesson looks at how Scripture faces this question, without easy answers but with hope."
+  zh: "骗人的发财，老实人吃亏，诗人、先知和约伯都问过恶人为何亨通。诗篇 73 篇的作者进了圣所才明白。圣经怎样面对这个问题。"
+  en: "Cheats prosper while upright people lose; psalmists, prophets and Job all asked why. The writer of Psalm 73 understood only in God's sanctuary. How Scripture faces the question."
 unit: hard-questions
 order: 11
 minutes: 7

@@ -3,8 +3,8 @@ title:
   zh: "神既然有能力，为什么不直接饶恕？耶稣为什么一定要死？"
   en: "If God is all-powerful, why does forgiveness need the cross? Why did Jesus have to die?"
 summary:
-  zh: "很多人会问：我们饶恕别人，不需要谁去死；神那么大，为什么不能说一句“算了”？圣经的回答和神的公义、神的爱、罪的代价都有关。本课用简单的话介绍圣经怎样讲十字架，也说明教会历史上有几种互相补充的理解。"
-  en: "Many people ask: when we forgive others, no one has to die; God is so great, so why would he need anything more than a word of pardon? The Bible's answer has to do with God's justice, God's love, and the cost of sin. This lesson explains in simple terms what the Bible says about the cross, and notes several complementary ways the church has understood it."
+  zh: "我们饶恕人不需要谁去死，神为什么不能一句话就赦免？圣经的回答和神的公义、神的爱、罪的代价有关。简单介绍十字架，以及几种互补的理解。"
+  en: "We forgive without anyone dying; why can't God just pardon? Scripture's answer involves God's justice, love and the cost of sin. A simple account of the cross, and several complementary understandings."
 unit: invitation
 order: 3
 minutes: 7

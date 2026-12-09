@@ -3,8 +3,8 @@ title:
   zh: "圣经里的“英雄”为什么都有那么多毛病？"
   en: "Why do the Bible's “heroes” have so many flaws?"
 summary:
-  zh: "挪亚喝醉了，亚伯拉罕说谎，雅各骗了父亲，摩西杀过人，大卫犯了奸淫，彼得三次不认主。很多人读圣经会奇怪：这些人怎么会是信心的榜样？圣经为什么把他们的丑事都写出来？本课看圣经记载这些缺点的原因：它记下的事不等于它赞成的事；故事的主角是神；神使用软弱有罪的人，这对我们是好消息。"
-  en: "Noah got drunk, Abraham lied, Jacob deceived his father, Moses killed a man, David committed adultery, and Peter denied Jesus three times. Many readers wonder: how can these people be examples of faith? Why does the Bible record their failures? This lesson looks at why Scripture records these flaws: what it records it does not necessarily approve; the main character of the story is God; and God uses weak and sinful people, which is good news for us."
+  zh: "挪亚醉酒，亚伯拉罕说谎，大卫犯奸淫，彼得不认主。这些人怎么是信心的榜样？圣经记载的不等于赞成的，以及圣经为什么把丑事写出来。"
+  en: "Noah got drunk, Abraham lied, David committed adultery, Peter denied Jesus. How are they examples of faith? What Scripture records it does not necessarily approve, and why it records failures."
 unit: hard-questions
 order: 25
 minutes: 6

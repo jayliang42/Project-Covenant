@@ -3,8 +3,8 @@ title:
   zh: "信了耶稣，日子就会顺利吗？"
   en: "If I believe in Jesus, will life go smoothly?"
 summary:
-  zh: "有人说信了耶稣，病会好、生意会顺、家里会平安。也有人看见基督徒一样生病、失业、遭遇不幸，就觉得信仰没有用。耶稣自己说：“在世上，你们有苦难；但你们可以放心，我已经胜了世界。”本课看圣经应许了什么、没有应许什么，以及信耶稣的人在难处中有什么不一样。"
-  en: "Some say that if you believe in Jesus, your illness will be healed, your business will prosper, and your family will be at peace. Others see Christians fall ill, lose jobs, and meet misfortune like anyone else, and conclude that faith is useless. Jesus himself said, “In the world you have trouble; but cheer up! I have overcome the world.” This lesson looks at what Scripture promises and what it does not, and at what is different for those who trust Jesus in hard times."
+  zh: "有人说信耶稣病会好、生意会顺，也有人看见基督徒一样受苦就说信仰没用。耶稣说在世上有苦难，但他已经胜了世界。圣经应许了什么，没有应许什么。"
+  en: "Some say faith brings health and prosperity; others see Christians suffer and call it useless. Jesus said we will have trouble, but he has overcome the world. What Scripture promises and what it does not."
 unit: invitation
 order: 10
 minutes: 6

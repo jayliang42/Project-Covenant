@@ -3,8 +3,8 @@ title:
   zh: "轮回和因果报应：圣经怎样看？"
   en: "Reincarnation and karma: what does the Bible say?"
 summary:
-  zh: "很多中国人从小听过“善有善报，恶有恶报”，也听过前世今生、六道轮回的说法。圣经也说“人种的是什么，收的也是什么”，可是它讲的是人只活一次、死后有审判、将来身体复活；它还讲到恩典：神没有按我们的罪过待我们。本课先尊重地介绍轮回和业报的观念，再看圣经在哪里相近、在哪里不同。"
-  en: "Many Chinese people grow up hearing that good deeds bring good returns and evil deeds bring evil returns, and hear talk of past lives and the wheel of rebirth. The Bible also says “whatever a man sows, that he will also reap,” yet it speaks of one life, judgment after death, and a future bodily resurrection; it also speaks of grace: God has not dealt with us according to our sins. This lesson first introduces the ideas of rebirth and karma respectfully, then looks at where the Bible is close to them and where it differs."
+  zh: "很多中国人听过善有善报和六道轮回。圣经也说种什么收什么，却讲人只活一次、死后有审判、身体复活，还讲到恩典。尊重地比较两种看法。"
+  en: "Many Chinese grow up with karma and rebirth. The Bible also says we reap what we sow, yet speaks of one life, judgment, bodily resurrection, and grace. A respectful comparison."
 unit: big-questions
 order: 16
 minutes: 7

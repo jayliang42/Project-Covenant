@@ -3,8 +3,8 @@ title:
   zh: "以赛亚书 53 章说的是谁？"
   en: "Who is Isaiah 53 about?"
 summary:
-  zh: "以赛亚书 53 章讲一位受苦的仆人：“他被藐视，被人厌弃”“他为我们的过犯受害”“他像羊羔被牵到宰杀之地”。新约一致认为这位仆人就是耶稣。中世纪以来，多数犹太解经家认为仆人指以色列民族；现代学者也有几种不同的看法。本课介绍这段经文、新约怎样用它，以及几种不同的理解。"
-  en: "Isaiah 53 speaks of a suffering servant: “He was despised and rejected by men,” “he was pierced for our transgressions,” “As a lamb that is led to the slaughter.” The New Testament consistently identifies this servant as Jesus. Since the Middle Ages most Jewish interpreters have taken the servant to be the people of Israel, and modern scholars hold several views. This lesson introduces the passage, how the New Testament uses it, and several interpretations."
+  zh: "以赛亚书 53 章讲一位受苦的仆人，新约认为就是耶稣，中世纪以来多数犹太解经家认为指以色列，现代学者也有不同看法。几种读法的介绍。"
+  en: "Isaiah 53 describes a suffering servant; the New Testament sees Jesus, most Jewish interpreters since the Middle Ages see Israel, and modern scholars vary. An introduction to the readings."
 unit: history
 order: 14
 minutes: 8

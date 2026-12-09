@@ -3,8 +3,8 @@ title:
   zh: "如果万物都是神造的，那神是谁造的？"
   en: "If God made everything, who made God?"
 summary:
-  zh: "很多人第一次听说“神创造了万物”，就会问：那神是谁造的？这是一个好问题。圣经说神“从亘古到永远”，没有开始，也不是被造的；被造的是万物。本课说明圣经怎样讲神的永在，介绍思考这个问题时常见的几种说法，也承认人的理解有限。"
-  en: "When people first hear that God created everything, many ask: then who made God? It is a good question. The Bible says God is “from everlasting to everlasting,” without beginning and uncreated; it is everything else that was made. This lesson explains how the Bible speaks of God's eternity, introduces some common ways people think about the question, and acknowledges the limits of human understanding."
+  zh: "神创造万物，那神是谁造的？圣经说神从亘古到永远，没有开始，不是被造的。圣经怎样讲神的永在，几种常见的思考方式，也承认人的理解有限。"
+  en: "If God made everything, who made God? The Bible says God is from everlasting to everlasting, uncreated. How Scripture speaks of God's eternity, common approaches to the question, and the limits of our understanding."
 unit: big-questions
 order: 3
 minutes: 6

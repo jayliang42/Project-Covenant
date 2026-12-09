@@ -3,8 +3,8 @@ title:
   zh: "我认识的基督徒并不好，为什么还要考虑信耶稣？"
   en: "The Christians I know are not good people. Why should I still consider Jesus?"
 summary:
-  zh: "许多人对基督教的印象，来自身边的基督徒：有的言行不一，有的骄傲论断，有的甚至伤害过人。这种失望是真实的。本课看耶稣自己怎样严厉责备假冒为善的人，圣经怎样坦白承认信徒仍然有罪，耶稣为什么说“有病的人才用得着”医生，也邀请你越过身边的人，直接去看耶稣。"
-  en: "Many people form their picture of Christianity from the Christians around them: some say one thing and do another, some are proud and judgmental, and some have even hurt others. This disappointment is real. This lesson looks at how Jesus himself sharply rebuked hypocrisy, how the Bible openly admits that believers still sin, and why Jesus said it is the sick who need a physician, and it invites you to look past the people around you to Jesus himself."
+  zh: "许多人对基督教的印象来自身边言行不一、骄傲论断甚至伤害过人的基督徒，这种失望是真实的。耶稣怎样责备假冒为善，圣经怎样承认信徒仍有罪。"
+  en: "Many judge Christianity by Christians who are inconsistent, proud or even harmful, and the disappointment is real. How Jesus rebuked hypocrisy, and how Scripture admits believers still sin."
 unit: hard-questions
 order: 14
 minutes: 6

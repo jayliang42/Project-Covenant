@@ -3,8 +3,8 @@ title:
   zh: "圣经轻看女性吗？"
   en: "Does the Bible look down on women?"
 summary:
-  zh: "有人读圣经，看到一些写给古代父权社会的律法和故事，就觉得圣经轻看女性。也有人注意到，圣经一开头就说男女都是照着神的形像造的，耶稣也打破了当时的许多成见。本课看圣经里关于女性的几方面经文，也说明哪些地方基督徒之间有不同的理解。"
-  en: "Some readers meet laws and stories addressed to an ancient patriarchal society and conclude that the Bible looks down on women. Others notice that the Bible opens by saying both male and female were made in God's image, and that Jesus broke through many prejudices of his day. This lesson looks at several kinds of passages about women, and notes where Christians understand them differently."
+  zh: "有人觉得圣经轻看女性，也有人注意到男女都照神的形像被造，耶稣打破许多成见。看圣经里关于女性的几方面经文，以及基督徒之间的不同看法。"
+  en: "Some think the Bible belittles women; others note both sexes bear God's image and Jesus broke many prejudices. Several kinds of passages about women, and where Christians disagree."
 unit: hard-questions
 order: 5
 minutes: 8

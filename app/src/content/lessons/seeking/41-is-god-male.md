@@ -3,8 +3,8 @@ title:
   zh: "神是男性吗？"
   en: "Is God male?"
 summary:
-  zh: "圣经常常称神为“父”，用“他”来指神。这是不是说神是男性？本课看圣经怎样说神是灵、神非人，男人和女人都是照着神的形像造的，圣经里也有母亲的画面；同时介绍基督教传统怎样理解“父”这个称呼。"
-  en: "Scripture often calls God “Father” and refers to God as “he.” Does that mean God is male? This lesson looks at how the Bible says God is spirit and not human, that both men and women are made in God's image, and that Scripture also uses images of a mother; it also introduces how Christian tradition understands the name “Father.”"
+  zh: "圣经称神为父，用他指神，神是男性吗？圣经说神是灵，男女都照神的形像被造，也有母亲的画面；以及传统怎样理解父这个称呼。"
+  en: "Scripture calls God Father and he; is God male? The Bible says God is spirit, male and female bear his image, and it uses mother imagery too; how tradition understands the name Father."
 unit: big-questions
 order: 13
 minutes: 6

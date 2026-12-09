@@ -3,8 +3,8 @@ title:
   zh: "圣经翻译了那么多次，意思会不会走样？"
   en: "The Bible has been translated so many times. Hasn't the meaning drifted?"
 summary:
-  zh: "有人说，圣经像传话游戏，从一种语言翻到另一种，再翻到另一种，最后早就走样了。其实现代主要译本多数直接从希伯来文、亚兰文和希腊文翻译，没有经过一连串转译；读者也可以把几个译本对照着读，看分别在哪里。本课说明翻译是怎样做的、译本之间的差别通常是什么，以及圣经本身怎样看待用人听得懂的语言传讲神的话。"
-  en: "Some say the Bible is like a game of telephone: translated from one language into another and then another, until the meaning has long since drifted. In fact most major modern translations are made directly from the Hebrew, Aramaic, and Greek, without a chain of translations in between, and readers can compare several translations side by side to see where they differ. This lesson explains how translation is done, what the differences between translations usually are, and how the Bible itself views speaking God's word in a language people understand."
+  zh: "圣经像传话游戏，早就走样了吗？现代主要译本多数直接从希伯来文、亚兰文和希腊文翻译，读者也可以对照几个译本。翻译是怎样进行的。"
+  en: "Is the Bible like a game of telephone? Most major modern translations work directly from Hebrew, Aramaic and Greek, and readers can compare versions. How translation is done."
 unit: history
 order: 3
 minutes: 7

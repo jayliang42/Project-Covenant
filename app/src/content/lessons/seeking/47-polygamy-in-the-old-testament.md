@@ -3,8 +3,8 @@ title:
   zh: "旧约里的一夫多妻：圣经赞成吗？"
   en: "Polygamy in the Old Testament: does the Bible approve?"
 summary:
-  zh: "亚伯拉罕、雅各、大卫和所罗门都有不止一个妻子。有人读到这里会问：圣经是不是赞成一夫多妻？本课区分圣经“记载”的事和圣经“教导”的事，看创造时的设计，看这些家庭里发生了什么，也看耶稣怎样回到“起初”的设计。"
-  en: "Abraham, Jacob, David, and Solomon each had more than one wife. Readers often ask: does the Bible approve of polygamy? This lesson distinguishes what Scripture records from what it teaches, looks at the design given at creation, considers what happened in these households, and sees how Jesus pointed back to the design “from the beginning.”"
+  zh: "亚伯拉罕、雅各、大卫、所罗门都有多个妻子，圣经赞成一夫多妻吗？区分圣经记载的和教导的，看创造的设计和这些家庭的遭遇。"
+  en: "Abraham, Jacob, David and Solomon had several wives; does the Bible approve? Telling apart what Scripture records from what it teaches, the creation design, and what happened in those households."
 unit: hard-questions
 order: 4
 minutes: 7

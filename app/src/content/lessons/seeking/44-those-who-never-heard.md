@@ -3,8 +3,8 @@ title:
   zh: "从来没有听过福音的人会怎样？"
   en: "What about people who never heard the gospel?"
 summary:
-  zh: "很多人第一次听福音，就会问：我的祖先没有听过耶稣，他们会怎样？那些生活在偏远地方、一辈子没有机会听的人呢？圣经说“除他以外，别无拯救”，也说“审判全地的主岂不行公义吗？”本课看圣经说了什么，介绍基督徒历史上的几种看法，也说明哪些地方圣经没有讲清楚。"
-  en: "Many people who first hear the gospel ask: my ancestors never heard of Jesus, so what happens to them? And what about people in remote places who never had a chance to hear? Scripture says, “There is salvation in no one else,” and also asks, “Shouldn't the Judge of all the earth do right?” This lesson looks at what the Bible says, introduces several views Christians have held, and notes where Scripture is not explicit."
+  zh: "我的祖先没听过耶稣，他们会怎样？圣经说除他以外别无拯救，也说审判全地的主必行公义。圣经说了什么，以及历史上基督徒的几种看法。"
+  en: "My ancestors never heard of Jesus; what about them? Scripture says salvation is in no one else, and that the Judge of all the earth will do right. What it says, and several Christian views."
 unit: hard-questions
 order: 9
 minutes: 8

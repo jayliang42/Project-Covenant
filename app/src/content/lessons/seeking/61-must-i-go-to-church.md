@@ -3,8 +3,8 @@ title:
   zh: "信耶稣一定要去教会吗？我自己信不行吗？"
   en: "Do I have to go to church to follow Jesus? Can't I believe on my own?"
 summary:
-  zh: "很多人对耶稣有好感，却对教会有顾虑：人多复杂，有人在教会里受过伤，也有人觉得信仰是私人的事。圣经确实说，人是凭着信靠耶稣得救的；但它也说，信的人是“基督的身子”，彼此需要。本课看圣经怎样讲信徒的群体，也坦诚面对教会的不完美。"
-  en: "Many people are drawn to Jesus but wary of the church: people are complicated, some have been hurt in church, and some feel faith is a private matter. Scripture does say people are saved by trusting Jesus; it also says believers are “the body of Christ” and need one another. This lesson looks at how Scripture speaks of the community of believers, and is candid about the church's imperfections."
+  zh: "很多人喜欢耶稣，却对教会有顾虑。人凭信靠耶稣得救，信的人也是基督的身子，彼此需要。圣经怎样讲信徒的群体，也坦诚面对教会的问题。"
+  en: "Many are drawn to Jesus but wary of church. We are saved by trusting Jesus, and believers are also the body of Christ, needing one another. Scripture on Christian community, facing the church's failings openly."
 unit: invitation
 order: 13
 minutes: 6

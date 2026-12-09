@@ -3,8 +3,8 @@ title:
   zh: "孔子和耶稣：儒家传统和福音有什么相通、有什么不同？"
   en: "Confucius and Jesus: where do the Confucian tradition and the gospel meet, and where do they differ?"
 summary:
-  zh: "许多中国人从小读《论语》，熟悉“己所不欲，勿施于人”。耶稣也说：“你们愿意人怎样待你们，你们也要怎样待人。”儒家重视孝道，圣经也说“要孝敬父母”。可是两者也有不同：孔子说“未知生，焉知死？”，耶稣却说“复活在我，生命也在我”。本课尊重地看儒家传统和福音相通的地方，也看它们不同的地方。"
-  en: "Many Chinese people grow up reading the Analects and know the saying, “What you do not want done to yourself, do not do to others.” Jesus also said, “whatever you desire for men to do to you, you shall also do to them.” The Confucian tradition values filial piety, and the Bible also says, “Honor your father and mother.” Yet there are differences: Confucius said, “While you do not know life, how can you know about death?” while Jesus said, “I am the resurrection and the life.” This lesson looks respectfully at where the Confucian tradition and the gospel meet, and where they differ."
+  zh: "己所不欲勿施于人，耶稣也说你们愿意人怎样待你们，也要怎样待人；儒家重孝道，圣经也说孝敬父母。两者的相似之处和不同之处。"
+  en: "Confucius taught not to do to others what you would not want; Jesus taught to do to others as you would have them do. Both value honouring parents. Similarities and differences."
 unit: hard-questions
 order: 17
 minutes: 8
