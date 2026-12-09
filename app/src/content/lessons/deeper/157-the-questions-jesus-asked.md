@@ -3,8 +3,8 @@ title:
   zh: "向耶稣学问问题"
   en: "Learning to ask questions from Jesus"
 summary:
-  zh: "耶稣常常用问题和人谈话：“你们说我是谁？”“你念的是怎样呢？”“要我为你做什么？”他的问题帮助人说出心里的话，也带人看见真理。本课读福音书里耶稣问过的几个问题，看看带查经、陪伴人和日常谈话的时候，可以怎样向他学习。"
-  en: "Jesus often talked with people through questions: “Who do you say that I am?” “How do you read it?” “What do you want me to do for you?” His questions helped people voice what was in their hearts and led them to see the truth. This lesson reads several questions Jesus asked in the Gospels and considers how to learn from him when leading studies, walking with people, and in everyday conversation."
+  zh: "耶稣常用问题和人谈话，帮助人说出心里的话、看见真理。带查经、陪伴人和日常谈话时可以怎样向他学习问问题。"
+  en: "Jesus often used questions to draw people out and lead them to truth. Learning from his questions for Bible study, mentoring and everyday conversation."
 unit: leading
 order: 2
 minutes: 7

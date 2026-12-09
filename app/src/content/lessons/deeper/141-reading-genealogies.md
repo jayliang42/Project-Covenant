@@ -3,8 +3,8 @@ title:
   zh: "怎样读圣经里的家谱"
   en: "How to read the genealogies in the Bible"
 summary:
-  zh: "很多人读到一长串“某某生某某”，就想跳过去。可是创世记、路得记、历代志、以斯拉记、马太福音和路加福音都花了篇幅记家谱。本课看家谱在古代有什么用处，马太和路加两份耶稣家谱的结构和不同，学者对两者差异的几种解释，以及家谱里藏着的一些故事。"
-  en: "Many readers want to skip long lists of “so-and-so became the father of so-and-so.” Yet Genesis, Ruth, Chronicles, Ezra, Matthew, and Luke all devote space to genealogies. This lesson looks at what genealogies were for in the ancient world, the structure and differences of Matthew's and Luke's genealogies of Jesus, several explanations scholars give for the differences, and some stories hidden inside the lists."
+  zh: "家谱在古代有什么用处，马太和路加两份耶稣家谱的结构和差异，学者的几种解释，以及家谱里藏着的故事。"
+  en: "What genealogies did in the ancient world, the structure and differences of Matthew's and Luke's genealogies of Jesus, scholarly explanations, and stories hidden in the lists."
 unit: how-to-read
 order: 3
 minutes: 8

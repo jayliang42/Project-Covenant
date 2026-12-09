@@ -3,8 +3,8 @@ title:
   zh: "教会是什么？“独一、神圣、大公、使徒的教会”"
   en: "What is the church? “One, holy, catholic, and apostolic”"
 summary:
-  zh: "381 年的尼西亚-君士坦丁堡信经说：“我信独一、神圣、大公、使徒的教会。”这四个词从哪里来？各传统怎样理解？本课从新约看教会的几个画面，逐一读这四个特征，也介绍天主教、东正教和新教对它们的不同理解。"
-  en: "The Nicene-Constantinopolitan Creed of 381 says, “I believe in one, holy, catholic, and apostolic Church.” Where do these four words come from, and how do different traditions understand them? This lesson looks at several New Testament pictures of the church, reads the four marks one by one, and introduces Catholic, Orthodox, and Protestant understandings of them."
+  zh: "“独一、神圣、大公、使徒的教会”这四个词从哪里来？新约里教会的画面，以及天主教、东正教和新教的不同理解。"
+  en: "Where do “one, holy, catholic and apostolic” come from? New Testament pictures of the church, and how Catholic, Orthodox and Protestant traditions understand these marks."
 unit: doctrine-salvation
 order: 14
 minutes: 8

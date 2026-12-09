@@ -3,8 +3,8 @@ title:
   zh: "得儿子的名分：成为神的儿女"
   en: "Adoption: becoming children of God"
 summary:
-  zh: "新约说信徒“得着儿子的名分”，可以呼叫神“阿爸，父”。保罗用的是当时罗马社会熟悉的收养制度。本课看旧约里神和以色列的父子关系，罗马的收养背景，保罗怎样讲得儿子的名分，以及这对信徒的身份、祷告、苦难和盼望有什么意义。"
-  en: "The New Testament says believers “receive the adoption of children” and may call God “Abba, Father.” Paul drew on adoption, a practice familiar in Roman society. This lesson looks at God as Israel's father in the Old Testament, the Roman background of adoption, how Paul speaks of adoption, and what it means for believers' identity, prayer, suffering, and hope."
+  zh: "信徒得着儿子的名分，可以呼叫神“阿爸，父”。罗马收养制度的背景，以及这对信徒的身份、祷告、苦难和盼望的意义。"
+  en: "Believers receive adoption and may call God “Abba, Father.” The Roman background of adoption, and what it means for identity, prayer, suffering and hope."
 unit: doctrine-salvation
 order: 9
 minutes: 8

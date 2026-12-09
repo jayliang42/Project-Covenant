@@ -3,8 +3,8 @@ title:
   zh: "城的主线：从巴别城到新耶路撒冷"
   en: "The city thread: from Babel to the New Jerusalem"
 summary:
-  zh: "圣经从一个园子开始，以一座城结束。中间有很多城：该隐建造的城，人要“传扬我们的名”的巴别城，“大君王的城”锡安，被掳之民要为它求平安的巴比伦，耶稣为它哀哭的耶路撒冷，最后是从天而降的新耶路撒冷。本课沿着这条线读，看人建造的城和神建造的城。"
-  en: "The Bible begins in a garden and ends in a city. In between are many cities: the city Cain built, Babel where people wanted to “make a name for ourselves,” Zion “the city of the great King,” Babylon whose peace the exiles were to seek, Jerusalem over which Jesus wept, and finally the New Jerusalem coming down from heaven. This lesson follows the thread and contrasts the cities people build with the city God builds."
+  zh: "从该隐的城、巴别城、锡安、巴比伦到耶稣为它哀哭的耶路撒冷，最后是从天而降的新耶路撒冷。人建的城和神建的城。"
+  en: "From Cain's city and Babel to Zion, Babylon and the Jerusalem Jesus wept over, ending with the new Jerusalem from heaven. Cities built by humans and the city God builds."
 unit: images-1
 order: 13
 minutes: 8

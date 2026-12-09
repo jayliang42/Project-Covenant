@@ -3,8 +3,8 @@ title:
   zh: "受膏者的主线：祭司、君王、先知和“基督”"
   en: "The anointed thread: priest, king, prophet, and “Christ”"
 summary:
-  zh: "“基督”不是耶稣的姓。它是希腊文，和希伯来文的“弥赛亚”一样，意思是“受膏者”。旧约里，祭司、君王和先知被膏油膏抹，分别出来事奉神；先知应许将来有一位被圣灵膏抹的人。耶稣在拿撒勒的会堂里读以赛亚书，说“今天这经应验了”。本课沿着“膏抹”这条线读整本圣经。"
-  en: "“Christ” is not Jesus' surname. It is a Greek word that, like the Hebrew “Messiah,” means “anointed one.” In the Old Testament, priests, kings, and prophets were anointed with oil and set apart to serve God; the prophets promised one who would be anointed by the Spirit. In the synagogue at Nazareth Jesus read from Isaiah and said, “Today, this Scripture has been fulfilled.” This lesson follows the thread of anointing through the whole Bible."
+  zh: "“基督”的意思是受膏者。旧约的祭司、君王和先知被膏抹，先知应许一位被圣灵膏抹的人。沿着膏抹的主线读整本圣经。"
+  en: "“Christ” means anointed one. Priests, kings and prophets were anointed in the Old Testament, and the prophets promised one anointed by the Spirit. Tracing anointing through Scripture."
 unit: images-1
 order: 9
 minutes: 7

@@ -3,8 +3,8 @@ title:
   zh: "耶稣的埋葬：第一世纪的殡葬背景"
   en: "The burial of Jesus: first-century burial background"
 summary:
-  zh: "保罗说福音的内容包括基督“为我们的罪死了，而且埋葬了”。四卷福音书都记载了耶稣的埋葬：亚利马太的约瑟向彼拉多求身体，尼哥底母带来香料，身体放在磐石中凿出的新坟墓里，一块大石头挡住墓门。本课介绍当时犹太人和罗马人对被钉死者的处理，以及福音书记载的细节。"
-  en: "Paul says the gospel includes that Christ “died for our sins ... that he was buried.” All four Gospels record Jesus' burial: Joseph of Arimathea asked Pilate for the body, Nicodemus brought spices, the body was laid in a new rock-cut tomb, and a large stone was rolled across the entrance. This lesson introduces how Jews and Romans of the time treated the bodies of the crucified, and the details the Gospels record."
+  zh: "四卷福音书都记载耶稣的埋葬。第一世纪犹太人和罗马人怎样处理被钉死的人，以及福音书记载的细节。"
+  en: "All four Gospels record Jesus' burial. How Jews and Romans in the first century handled the bodies of the crucified, and the details the Gospels give."
 unit: background-people
 order: 8
 minutes: 7

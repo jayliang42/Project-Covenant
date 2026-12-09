@@ -3,8 +3,8 @@ title:
   zh: "衣服的主线：从无花果树叶到洁白的细麻衣"
   en: "The garment thread: from fig leaves to fine white linen"
 summary:
-  zh: "圣经从头到尾常常讲到衣服。亚当夏娃用无花果树叶遮盖自己，神为他们做皮衣；约瑟的彩衣被剥下；大祭司穿上圣衣；浪子回家，父亲给他穿上上好的袍子；兵丁为耶稣的里衣拈阄；保罗说受洗的人“披戴基督”；启示录里，圣徒穿着洁白的衣裳。本课顺着这条线读圣经。"
-  en: "From beginning to end Scripture often speaks of clothing. Adam and Eve covered themselves with fig leaves, and God made them garments of skin. Joseph's coat was stripped from him. The high priest put on holy garments. When the lost son came home, his father put the best robe on him. Soldiers cast lots for Jesus' tunic. Paul says those baptized “have put on Christ,” and in Revelation the saints wear white. This lesson follows this thread through the Bible."
+  zh: "从无花果树叶、皮衣、约瑟的彩衣、大祭司的圣衣、浪子的袍子到洁白的细麻衣。衣服的主线。"
+  en: "From fig leaves and garments of skin to Joseph's coat, the priest's robes, the prodigal's robe and white linen. The garment thread through Scripture."
 unit: images-2
 order: 2
 minutes: 8

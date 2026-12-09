@@ -3,8 +3,8 @@ title:
   zh: "安息的主线：从第七日到神的子民的安息"
   en: "The rest thread: from the seventh day to the rest of God's people"
 summary:
-  zh: "圣经第一章结束在神的安息：“神歇了他一切创造的工，就安息了。”后来有安息日、安息年、应许之地的平安。诗篇说那不信的世代“断不可进入我的安息”。耶稣说：“我就使你们得安息。”希伯来书说：“必另有一安息日的安息为神的子民存留。”本课顺着“安息”这条线读圣经。"
-  en: "The Bible's opening account ends with God's rest: “he rested in it from all his work of creation.” Later come the Sabbath, the Sabbath year, and rest in the promised land. A psalm says that an unbelieving generation “won't enter into my rest.” Jesus says, “I will give you rest.” Hebrews says, “There remains therefore a Sabbath rest for the people of God.” This lesson follows the thread of rest through the Bible."
+  zh: "从神第七日的安息、安息日和安息年，到耶稣说“我就使你们得安息”，希伯来书说另有安息为神的子民存留。安息的主线。"
+  en: "From God's seventh-day rest, Sabbath and sabbatical year, to Jesus' offer of rest and Hebrews' promised Sabbath rest for God's people. The rest thread."
 unit: images-2
 order: 3
 minutes: 8

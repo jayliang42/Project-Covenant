@@ -3,8 +3,8 @@ title:
   zh: "水的主线：从“神的灵运行在水面上”到“生命水的河”"
   en: "The water thread: from “the Spirit hovering over the waters” to “a river of water of life”"
 summary:
-  zh: "圣经开头，“神的灵运行在水面上”；伊甸园有河流出来。最后一章，有“一道生命水的河”从神和羔羊的宝座流出来。中间有洪水和红海、旷野磐石里流出的水、诗人的口渴、先知看见的圣殿之河，还有耶稣说“人若渴了，可以到我这里来喝”。本课沿着水这条线读整本圣经。"
-  en: "At the Bible's beginning, “God's Spirit was hovering over the surface of the waters,” and a river flows out of Eden. In its last chapter, “a river of water of life” flows from the throne of God and of the Lamb. In between come the flood and the Red Sea, water from the rock in the wilderness, the psalmist's thirst, the prophet's vision of a river from the temple, and Jesus saying, “If anyone is thirsty, let him come to me and drink.” This lesson follows the thread of water through the whole Bible."
+  zh: "从“神的灵运行在水面上”到“生命水的河”，中间有洪水、红海、磐石出水和耶稣说“人若渴了”。沿着水这条线读整本圣经。"
+  en: "From the Spirit over the waters to the river of the water of life, with the flood, the sea, water from the rock and Jesus' invitation to the thirsty. Tracing water through Scripture."
 unit: images-1
 order: 6
 minutes: 8

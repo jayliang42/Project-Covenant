@@ -3,8 +3,8 @@ title:
   zh: "金口约翰：讲道的人和穷人的朋友"
   en: "John Chrysostom: preacher and friend of the poor"
 summary:
-  zh: "约翰生于大约公元 347 年的安提阿，后来被称为“金口”（Chrysostom），因为他很会讲道。他一卷一卷地讲解圣经，常常讲到怎样对待穷人。他做了君士坦丁堡的主教，后来两次被流放，死在流放的路上。据说他最后的话是：“为一切的事，荣耀归给神。”本课介绍他的一生、他的讲道，也提到后人对他的一些批评。"
-  en: "John was born around AD 347 in Antioch and was later called “Chrysostom,” meaning “golden-mouthed,” because of his preaching. He preached through books of the Bible and often spoke about how to treat the poor. He became bishop of Constantinople, was exiled twice, and died on the road into exile. His last words are reported as, “Glory be to God for all things.” This lesson introduces his life and preaching and notes some criticisms later raised about him."
+  zh: "安提阿的约翰因善于讲道被称为“金口”，常讲怎样对待穷人，作君士坦丁堡主教后两次被流放。他的一生、讲道和后人的批评。"
+  en: "John of Antioch, called Chrysostom for his preaching, often spoke on care for the poor and was twice exiled as bishop of Constantinople. His life, preaching and later critiques."
 unit: church-history
 order: 10
 minutes: 8

@@ -3,8 +3,8 @@ title:
   zh: "天使、魔鬼和属灵的争战：圣经说了什么"
   en: "Angels, the devil, and spiritual warfare: what the Bible says"
 summary:
-  zh: "电影和传说里的天使和魔鬼，常常和圣经说的不一样。圣经里的天使是神差遣的仆人，不可以被敬拜；魔鬼是真实的仇敌，却已经被基督在十字架上胜过。本课整理圣经关于天使、撒但和属灵争战的教导，介绍几个有不同理解的问题，也提醒两种常见的偏差。"
-  en: "Angels and devils in films and folklore often differ from what the Bible says. In Scripture, angels are servants sent by God and must not be worshipped; the devil is a real enemy, yet already defeated by Christ on the cross. This lesson gathers what the Bible teaches about angels, Satan, and spiritual warfare, notes questions on which Christians differ, and warns against two common errors."
+  zh: "圣经里的天使是神的仆人，不可敬拜；魔鬼是真实的仇敌，却已被基督胜过。圣经关于属灵争战的教导和两种常见的偏差。"
+  en: "In Scripture angels are God's servants, not to be worshiped, and the devil is a real enemy already defeated by Christ. Biblical teaching on spiritual warfare and two common errors."
 unit: doctrine-salvation
 order: 13
 minutes: 8

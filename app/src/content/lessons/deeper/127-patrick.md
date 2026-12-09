@@ -3,8 +3,8 @@ title:
   zh: "帕特里克：被掳的奴隶，回去向掳他的人传福音"
   en: "Patrick: the captive slave who returned to preach to his captors"
 summary:
-  zh: "5 世纪，一个罗马不列颠的少年被爱尔兰海盗掳去，在爱尔兰作了六年牧人。他逃回家乡，多年后却又回到爱尔兰传福音。他就是帕特里克。他留下了两篇可信是他本人写的文字：《忏悔录》和《致科罗提库斯士兵书》。本课介绍他的生平，区分历史和后来的传说。"
-  en: "In the fifth century, a boy from Roman Britain was seized by Irish pirates and spent six years in Ireland as a herdsman. He escaped home, yet years later went back to Ireland to preach the gospel. This was Patrick. Two writings are accepted as his own: the Confession and the Letter to the Soldiers of Coroticus. This lesson introduces his life and distinguishes history from later legend."
+  zh: "罗马不列颠少年帕特里克被爱尔兰海盗掳去作奴隶，逃回家后又回到爱尔兰传福音。他的生平和他本人的文字，以及历史和传说的区分。"
+  en: "Patrick, a Romano-British youth, was enslaved by Irish raiders, escaped, then returned to Ireland with the gospel. His life and own writings, and history versus legend."
 unit: church-history
 order: 14
 minutes: 7

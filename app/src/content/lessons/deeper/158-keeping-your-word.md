@@ -3,8 +3,8 @@ title:
   zh: "说话算话：誓言、承诺和守信"
   en: "Keeping your word: oaths, promises, and faithfulness"
 summary:
-  zh: "耶稣说：“什么誓都不可起……你们的话，是，就说是；不是，就说不是。”这是不是说基督徒不可以在法庭上宣誓？圣经怎样看许愿和承诺？本课看旧约和新约怎样讲誓言，介绍基督徒对起誓的不同做法，也谈在日常生活里怎样做一个说话算话的人。"
-  en: "Jesus said, “don't swear at all ... But let your ‘Yes’ be ‘Yes’ and your ‘No’ be ‘No.’” Does this mean Christians may not take an oath in court? How does Scripture view vows and promises? This lesson looks at what the Old and New Testaments say about oaths, introduces different Christian practices regarding oaths, and considers how to be people who keep our word in daily life."
+  zh: "耶稣说“是就说是，不是就说不是”。圣经怎样看誓言和许愿，基督徒对起誓的不同做法，以及怎样做一个守信的人。"
+  en: "Jesus said to let your yes be yes. What Scripture says about oaths and vows, how Christians differ on swearing oaths, and how to be people who keep their word."
 unit: ethics
 order: 13
 minutes: 7

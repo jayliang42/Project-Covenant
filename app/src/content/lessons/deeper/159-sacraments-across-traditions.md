@@ -3,8 +3,8 @@ title:
   zh: "圣礼有几件？各传统的理解"
   en: "How many sacraments? Understandings across the traditions"
 summary:
-  zh: "天主教有七件圣事，东正教称为“奥秘”，大多数新教教会只守洗礼和圣餐两件，贵格会和救世军不举行正式的圣礼。为什么会有这样的不同？本课介绍“圣礼”这个词的意思，各传统列出的圣礼，以及它们在圣经里的根据，帮助你理解不同教会的做法。"
-  en: "The Catholic Church has seven sacraments, the Orthodox call them “mysteries,” most Protestant churches keep two, baptism and the Lord's Supper, and Quakers and the Salvation Army hold no formal sacraments. Why the differences? This lesson introduces what “sacrament” means, the sacraments each tradition lists, and their basis in Scripture, to help you understand the practices of different churches."
+  zh: "天主教有七件圣事，多数新教教会守洗礼和圣餐两件，也有教会不举行正式圣礼。圣礼的意思和各传统的根据。"
+  en: "Catholics have seven sacraments, most Protestants two, and some groups none. What a sacrament is and the biblical grounds each tradition gives."
 unit: church-teaching
 order: 5
 minutes: 8

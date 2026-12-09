@@ -3,8 +3,8 @@ title:
   zh: "神的忿怒：慈爱的神为什么会发怒？"
   en: "The wrath of God: why would a loving God be angry?"
 summary:
-  zh: "很多人喜欢听神是爱，却不容易接受神会发怒。圣经两样都说：神“不轻易发怒，并有丰盛的慈爱”，同时“万不以有罪的为无罪”。本课看圣经怎样讲神的忿怒，它和人的怒气有什么不同，它和神的爱有什么关系，以及耶稣怎样救人“脱离将来忿怒”。"
-  en: "Many people like to hear that God is love but find it hard to accept that God can be angry. Scripture says both: God is “slow to anger, and abundant in loving kindness,” and also “will by no means clear the guilty.” This lesson looks at how the Bible speaks of God's wrath, how it differs from human anger, how it relates to God's love, and how Jesus “delivers us from the wrath to come.”"
+  zh: "圣经说神不轻易发怒、有丰盛的慈爱，也说他万不以有罪的为无罪。神的忿怒和人的怒气有什么不同，和他的爱有什么关系。"
+  en: "Scripture says God is slow to anger and abounding in love, yet will not leave the guilty unpunished. How God's wrath differs from human anger, and how it relates to his love."
 unit: doctrine
 order: 6
 minutes: 8

@@ -3,8 +3,8 @@ title:
   zh: "磐石主线：从“他是磐石”到“活石”"
   en: "The rock thread: from “the Rock” to “living stones”"
 summary:
-  zh: "石头和磐石是圣经里常见的画面。神被称为“磐石”；旷野里的磐石流出水来；以色列人立石头作纪念；诗篇和以赛亚书讲到被弃的石头成了房角石；但以理看见一块非人手凿出来的石头。新约把这些画面用在基督身上，也用在教会身上。本课沿着这条线读。"
-  en: "Stone and rock are common pictures in the Bible. God is called “the Rock”; water flows from a rock in the wilderness; Israel sets up stones as memorials; the Psalms and Isaiah speak of a rejected stone that becomes the cornerstone; Daniel sees a stone cut out without hands. The New Testament applies these pictures to Christ and to the church. This lesson follows the thread."
+  zh: "神被称为磐石，磐石出水，立石纪念，被弃的石头成了房角石，新约把这些画面用在基督和教会身上。磐石的主线。"
+  en: "God is called the Rock; water flows from a rock, stones mark memorials, the rejected stone becomes the cornerstone, and the New Testament applies these to Christ and the church."
 unit: images-1
 order: 11
 minutes: 9

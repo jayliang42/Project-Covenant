@@ -3,8 +3,8 @@ title:
   zh: "树的主线：从伊甸园的生命树到新耶路撒冷的生命树"
   en: "The tree thread: from the tree of life in Eden to the tree of life in the new Jerusalem"
 summary:
-  zh: "伊甸园当中有生命树和分别善恶的树。人吃了禁果，被赶出园子，通往生命树的路被拦住了。后来，诗篇说义人像溪水旁的树，先知应许从耶西的树墩上要发出一条嫩枝。新约说基督“被挂在木头上”担当我们的罪。圣经最后，生命树又出现在新耶路撒冷，“树上的叶子乃为医治万民”。本课沿着树这条线读整本圣经。"
-  en: "In the middle of Eden stood the tree of life and the tree of the knowledge of good and evil. After eating the forbidden fruit, humanity was driven out and the way to the tree of life was barred. Later the psalm likens the righteous to a tree by streams of water, and the prophet promises a shoot from the stump of Jesse. The New Testament says Christ “bore our sins in his body on the tree.” At the Bible's end the tree of life appears again in the new Jerusalem, its leaves “for the healing of the nations.” This lesson follows the thread of trees through the whole Bible."
+  zh: "从伊甸园的生命树、溪水旁的树、耶西的树墩到挂在木头上的基督，生命树最后又出现在新耶路撒冷。树的主线。"
+  en: "From the tree of life in Eden, the tree by streams and the stump of Jesse, to Christ hung on a tree, and the tree of life again in the new Jerusalem. The tree thread."
 unit: images-1
 order: 10
 minutes: 7

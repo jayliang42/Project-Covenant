@@ -3,8 +3,8 @@ title:
   zh: "新约里的几个希律"
   en: "The Herods of the New Testament"
 summary:
-  zh: "新约里有好几个人都叫“希律”。杀伯利恒男孩的是一个，杀施洗约翰的是另一个，杀使徒雅各的又是另一个，听保罗申辩的亚基帕王也属于这个家族。本课按时间顺序介绍希律家族里出现在新约中的几个人，帮助读者分清他们，也看他们和耶稣、使徒的相遇。"
-  en: "Several people in the New Testament are called “Herod.” One killed the boys of Bethlehem, another killed John the Baptist, another killed the apostle James, and King Agrippa, who heard Paul's defence, belonged to the same family. This lesson introduces, in order, the members of the Herodian family who appear in the New Testament, helping readers tell them apart and seeing their encounters with Jesus and the apostles."
+  zh: "新约里有好几个希律：杀伯利恒男孩的、杀施洗约翰的、杀使徒雅各的，还有听保罗申辩的亚基帕。按时间顺序分清他们。"
+  en: "Several Herods appear in the New Testament: the one who killed Bethlehem's boys, the one who killed John the Baptist, the one who killed James, and Agrippa who heard Paul. Telling them apart."
 unit: background-people
 order: 5
 minutes: 8

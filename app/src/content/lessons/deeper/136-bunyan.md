@@ -3,8 +3,8 @@ title:
   zh: "班扬和《天路历程》"
   en: "John Bunyan and The Pilgrim's Progress"
 summary:
-  zh: "约翰·班扬是 17 世纪英格兰的一个补锅匠。他因为坚持讲道，在贝德福德的监狱里关了十二年。他后来写成的《天路历程》用一个梦讲述信徒走向天城的旅程，被译成两百多种语言。本课介绍班扬的生平，读这本书里的几个画面，也看它和圣经的关系。"
-  en: "John Bunyan was a seventeenth-century English tinker. Because he would not stop preaching, he spent twelve years in prison in Bedford. His later book The Pilgrim's Progress tells, through a dream, the journey of a believer toward the Celestial City, and it has been translated into more than two hundred languages. This lesson introduces Bunyan's life, reads several scenes from the book, and looks at its relation to Scripture."
+  zh: "补锅匠班扬因坚持讲道坐了十二年监，写成《天路历程》，用一个梦讲信徒走向天城的旅程。他的生平、书中的画面和圣经的关系。"
+  en: "John Bunyan, a tinker jailed twelve years for preaching, wrote The Pilgrim's Progress, a dream of the believer's journey to the Celestial City. His life, the book's images and its biblical roots."
 unit: history-reformation
 order: 14
 minutes: 8

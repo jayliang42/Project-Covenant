@@ -3,8 +3,8 @@ title:
   zh: "带孩子认识圣经：在家里和在教会"
   en: "Helping children know the Bible: at home and at church"
 summary:
-  zh: "圣经多次吩咐父母和信仰群体，把神的作为讲给下一代听。耶稣说：“让小孩子到我这里来。”本课看圣经怎样讲教导孩子，介绍按年龄带孩子读圣经故事、提问、祷告的一些做法，也讲到教会儿童事工必须有的安全规定。"
-  en: "Scripture repeatedly tells parents and the community of faith to tell the next generation what God has done. Jesus said, “Allow the little children to come to me.” This lesson looks at what the Bible says about teaching children, introduces age-appropriate ways to read Bible stories, ask questions, and pray with children, and covers the safety rules every church children's ministry needs."
+  zh: "圣经吩咐把神的作为讲给下一代听。按年龄带孩子读经、提问、祷告的做法，以及教会儿童事工必须有的安全规定。"
+  en: "Scripture calls us to tell the next generation of God's works. Age-appropriate ways to read, ask and pray with children, and the safety rules every children's ministry needs."
 unit: leading
 order: 10
 minutes: 8

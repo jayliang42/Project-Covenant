@@ -3,8 +3,8 @@ title:
   zh: "后裔主线：从“女人的后裔”到“一粒麦子”"
   en: "The offspring thread: from “her offspring” to “a grain of wheat”"
 summary:
-  zh: "人刚刚犯罪，神就应许“女人的后裔要伤你的头”。后来神应许亚伯拉罕“地上万国都必因你的后裔得福”，又应许大卫“我必使你的后裔接续你的位”。保罗说这个后裔“就是基督”。耶稣自己也用种子的画面讲神的国和他的死。本课沿着这条线读，并介绍对创世记 3:15 的不同理解。"
-  en: "Right after humanity's first sin, God promised that the woman's offspring “will bruise your head.” Later God promised Abraham that “all the nations of the earth will be blessed by your offspring,” and promised David, “I will set up your offspring after you.” Paul says this offspring “is Christ.” Jesus himself used the picture of seed to speak of God's kingdom and of his death. This lesson follows the thread and introduces different readings of Genesis 3:15."
+  zh: "从“女人的后裔”到对亚伯拉罕和大卫的应许，保罗说这后裔就是基督。后裔的主线，以及对创世记 3:15 的不同理解。"
+  en: "From the offspring of the woman to the promises to Abraham and David, Paul says the offspring is Christ. The seed thread, and different readings of Genesis 3:15."
 unit: images-1
 order: 12
 minutes: 8

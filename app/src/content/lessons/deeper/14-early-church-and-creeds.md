@@ -3,8 +3,8 @@ title:
   zh: "早期教会和信经：教会怎样说清楚“耶稣是谁”"
   en: "The early church and the creeds: how the church put “who Jesus is” into words"
 summary:
-  zh: "从使徒以后到主后 5 世纪，教会经历了逼迫，也面对各种对耶稣的不同说法。本课介绍尼西亚、君士坦丁堡、迦克墩几次会议讨论了什么，以及信经和圣经的关系。"
-  en: "From the apostles to the 5th century, the church endured persecution and faced many competing ideas about Jesus. This lesson introduces what the councils of Nicaea, Constantinople, and Chalcedon discussed, and how the creeds relate to Scripture."
+  zh: "从使徒以后到五世纪，教会面对对耶稣的不同说法，召开尼西亚、君士坦丁堡、迦克墩会议。信经怎样形成，和圣经有什么关系。"
+  en: "From the apostles to the fifth century the church faced competing views of Jesus and met at Nicaea, Constantinople and Chalcedon. How the creeds formed and relate to Scripture."
 unit: church-history
 order: 1
 minutes: 9
