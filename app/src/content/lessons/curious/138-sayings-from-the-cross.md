@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣对同钉的一个犯人说了什么？", en: "What did Jesus say to one of the criminals crucified with him?" }
     options:
+      - { zh: "父啊，赦免他们", en: "Father, forgive them" }
       - { zh: "今日你要同我在乐园里了", en: "Today you will be with me in Paradise" }
-      - { zh: "你要先悔改三年", en: "You must repent for three years first" }
-      - { zh: "我不认识你", en: "I do not know you" }
-    answer: 0
-    explain: { zh: "见路加福音 23:43。", en: "See Luke 23:43." }
+      - { zh: "你的信救了你，平平安安地去吧", en: "Your faith has saved you; go in peace" }
+    answer: 1
+    explain: { zh: "一个犯人讥诮耶稣，另一个责备他，说：“耶稣啊，你得国降临的时候，求你记念我！”耶稣对他说：“我实在告诉你，今日你要同我在乐园里了”（路 23:42-43）。“父啊，赦免他们”是耶稣为钉他的人祷告（23:34）。", en: "One criminal mocked Jesus; the other rebuked him and said, “Jesus, remember me when you come into your Kingdom.” Jesus said, “Assuredly I tell you, today you will be with me in Paradise” (Luke 23:42-43). “Father, forgive them” was his prayer for those crucifying him (23:34)." }
   - q: { zh: "“我的神！我的神！为什么离弃我？”这句话出自旧约哪一处？", en: "Where in the Old Testament do the words “My God, my God, why have you forsaken me?” come from?" }
     options:
+      - { zh: "以赛亚书 53 章", en: "Isaiah 53" }
       - { zh: "诗篇 22 篇", en: "Psalm 22" }
-      - { zh: "创世记 1 章", en: "Genesis 1" }
-      - { zh: "箴言 3 章", en: "Proverbs 3" }
-    answer: 0
-    explain: { zh: "见马太福音 27:46 和诗篇 22:1。", en: "See Matthew 27:46 and Psalm 22:1." }
+      - { zh: "诗篇 23 篇", en: "Psalm 23" }
+    answer: 1
+    explain: { zh: "耶稣用亚兰话呼喊“以利！以利！拉马撒巴各大尼？”（太 27:46），这是诗篇 22:1 的话。这篇诗从被离弃的呼喊开始，后半却转向赞美和万国归向神。以赛亚书 53 章讲受苦的仆人，但这句话出自诗篇 22。", en: "Jesus cried in Aramaic, “Eli, Eli, lima sabachthani?” (Matthew 27:46), the words of Psalm 22:1. The psalm begins with a cry of abandonment but turns to praise and the nations turning to God. Isaiah 53 speaks of the suffering servant, but this line is from Psalm 22." }
 ---
 
 ## 七句话从哪里来 | Where the seven sayings come from

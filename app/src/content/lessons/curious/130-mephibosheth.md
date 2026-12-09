@@ -35,11 +35,11 @@ check:
     explain: { zh: "见撒母耳记下 9:1、7。大卫和约拿单曾经立约，约拿单求大卫永不向他家绝了恩惠（撒上 20:14-15）。", en: "See 2 Samuel 9:1, 7. David and Jonathan had made a covenant, and Jonathan had asked David never to cut off his kindness from his house (1 Samuel 20:14-15)." }
   - q: { zh: "大卫给了米非波设什么？", en: "What did David give Mephibosheth?" }
     options:
-      - { zh: "归还扫罗的田地，并常与王同席吃饭", en: "Saul's land restored, and a place at the king's table" }
-      - { zh: "一支军队", en: "An army" }
-      - { zh: "王位", en: "The throne" }
+      - { zh: "归还扫罗的田地，常与王同席吃饭", en: "Saul's land restored and a place at the king's table" }
+      - { zh: "一座在耶路撒冷的新王宫", en: "A new palace in Jerusalem" }
+      - { zh: "基比亚城的统治权", en: "Rule over the city of Gibeah" }
     answer: 0
-    explain: { zh: "见撒母耳记下 9:7。", en: "See 2 Samuel 9:7." }
+    explain: { zh: "大卫说：“我必因你父亲约拿单的缘故施恩与你，将你祖父扫罗的一切田地都归还你，你也可以常与我同席吃饭”（撒下 9:7）。米非波设两脚都瘸，自称“死狗”，却被当作王的儿子一样对待。", en: "David said he would show kindness for Jonathan's sake, restore all the land of Saul, and that Mephibosheth would always eat at his table (2 Samuel 9:7). Lame in both feet and calling himself a dead dog, he was treated like one of the king's sons." }
 ---
 
 ## 摔瘸的孩子 | The boy who was lamed

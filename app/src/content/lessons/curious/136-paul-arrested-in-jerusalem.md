@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "当夜主对保罗说了什么？", en: "What did the Lord say to Paul that night?" }
     options:
-      - { zh: "放心吧！你也必在罗马为我作见证", en: "Cheer up! You must testify about me at Rome too" }
-      - { zh: "快逃离耶路撒冷", en: "Flee Jerusalem at once" }
-      - { zh: "不要再讲道了", en: "Stop preaching" }
-    answer: 0
-    explain: { zh: "见使徒行传 23:11。", en: "See Acts 23:11." }
+      - { zh: "你要在公会面前为我殉道", en: "You will die for me before the council" }
+      - { zh: "放心吧！你也必在罗马为我作见证", en: "Take courage; you must also testify in Rome" }
+      - { zh: "你要立刻离开耶路撒冷", en: "Leave Jerusalem at once" }
+    answer: 1
+    explain: { zh: "保罗在公会前受审后被带回营楼。“当夜，主站在保罗旁边，说：‘放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证’”（徒 23:11）。后来的一切危险都没有拦阻这个应许。", en: "After Paul's hearing before the council, he was taken back to the barracks. That night the Lord stood by him and said, “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome” (Acts 23:11). No later danger stopped that promise." }
   - q: { zh: "谁把四十多人埋伏的消息告诉了保罗？", en: "Who told Paul about the ambush of more than forty men?" }
     options:
       - { zh: "保罗的外甥", en: "Paul's nephew" }
-      - { zh: "巴拿巴", en: "Barnabas" }
-      - { zh: "大祭司", en: "The high priest" }
+      - { zh: "千夫长吕西亚", en: "The commander Lysias" }
+      - { zh: "一位同情保罗的法利赛人", en: "A Pharisee sympathetic to Paul" }
     answer: 0
-    explain: { zh: "见使徒行传 23:16。", en: "See Acts 23:16." }
+    explain: { zh: "四十多个犹太人起誓不吃不喝，要埋伏杀保罗。“保罗的外甥听见他们设下埋伏，就来到营楼里告诉保罗”（徒 23:16），又被带去告诉千夫长，千夫长当夜派兵护送保罗到该撒利亚。", en: "More than forty men vowed not to eat or drink until they killed Paul. Paul's sister's son heard of the ambush and came into the barracks to tell Paul (Acts 23:16), then told the commander, who sent Paul under guard to Caesarea that night." }
 ---
 
 ## 亚迦布的腰带 | Agabus and the belt

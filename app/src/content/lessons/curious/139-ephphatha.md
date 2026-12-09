@@ -35,11 +35,11 @@ check:
     explain: { zh: "见马可福音 7:34。马可把这句话翻译给读者。", en: "See Mark 7:34. Mark translates the word for his readers." }
   - q: { zh: "耶稣在医治以前，先做了什么？", en: "What did Jesus do before healing the man?" }
     options:
-      - { zh: "领他离开众人，到一边去", en: "Took him aside, away from the crowd" }
-      - { zh: "叫众人围过来看", en: "Called the crowd to watch" }
-      - { zh: "叫他先去见祭司", en: "Sent him first to the priest" }
-    answer: 0
-    explain: { zh: "见马可福音 7:33。", en: "See Mark 7:33." }
+      - { zh: "先问他信不信", en: "First asked if he believed" }
+      - { zh: "领他离开众人，到一边去", en: "Took him aside from the crowd" }
+      - { zh: "叫众人围过来作见证", en: "Called the crowd to witness" }
+    answer: 1
+    explain: { zh: "耶稣领他离开众人，到一边去，用指头探他的耳朵，吐唾沫抹他的舌头，望天叹息，说“以法大”，就是开了吧（可 7:33-34）。他用这个耳聋的人能明白的方式，一步一步对待他。", en: "Jesus took him aside from the crowd, put his fingers in his ears, touched his tongue with spittle, looked up to heaven, sighed, and said, “Ephphatha,” that is, “Be opened” (Mark 7:33-34). He dealt with the deaf man in ways he could understand." }
 ---
 
 ## 低加坡里 | The Decapolis

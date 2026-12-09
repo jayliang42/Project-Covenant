@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣在客西马尼求父叫什么离开他？", en: "In Gethsemane, what did Jesus ask the Father to take away?" }
     options:
+      - { zh: "这夜的黑暗", en: "The darkness of this night" }
+      - { zh: "门徒的软弱", en: "The disciples' weakness" }
       - { zh: "这杯", en: "This cup" }
-      - { zh: "他的门徒", en: "His disciples" }
-      - { zh: "圣殿", en: "The temple" }
-    answer: 0
-    explain: { zh: "见马太福音 26:39、42。", en: "See Matthew 26:39, 42." }
+    answer: 2
+    explain: { zh: "耶稣俯伏祷告：“我父啊，倘若可行，求你叫这杯离开我；然而，不要照我的意思，只要照你的意思”（太 26:39）。“杯”在旧约常指神的忿怒和审判，耶稣要承受的就是这杯。", en: "Jesus fell on his face and prayed, “My Father, if it is possible, let this cup pass away from me; nevertheless, not what I desire, but what you desire” (Matthew 26:39). In the Old Testament the cup often stands for God's wrath and judgment, which Jesus was to bear." }
   - q: { zh: "彼得砍掉大祭司仆人的耳朵以后，耶稣做了什么？", en: "After Peter cut off the high priest's servant's ear, what did Jesus do?" }
     options:
-      - { zh: "摸那人的耳朵，把他治好了", en: "He touched the man's ear and healed him" }
-      - { zh: "叫门徒一起拔刀", en: "He told the disciples to draw their swords" }
-      - { zh: "转身逃走", en: "He turned and fled" }
-    answer: 0
-    explain: { zh: "见路加福音 22:51。", en: "See Luke 22:51." }
+      - { zh: "叫兵丁先放走门徒", en: "Told the soldiers to free the disciples first" }
+      - { zh: "摸那人的耳朵，把他治好了", en: "Touched his ear and healed him" }
+      - { zh: "责备彼得，叫他离开", en: "Rebuked Peter and sent him away" }
+    answer: 1
+    explain: { zh: "有一个门徒砍掉大祭司仆人的右耳，耶稣说：“到了这个地步，由他们吧！”就摸那人的耳朵，把他治好了（路 22:50-51）。约翰福音说动刀的是彼得，仆人名叫马勒古（约 18:10）。这是耶稣被捕前最后一次医治。", en: "One disciple cut off the high priest's servant's right ear. Jesus said, “Permit them to seize me,” touched the ear and healed him (Luke 22:50-51). John names Peter and the servant Malchus (John 18:10). It was Jesus' last healing before his arrest." }
 ---
 
 ## 照常往橄榄山去 | As his custom was

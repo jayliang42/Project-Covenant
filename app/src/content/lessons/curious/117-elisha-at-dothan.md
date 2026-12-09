@@ -35,11 +35,11 @@ check:
     explain: { zh: "仆人看见亚兰军围城就害怕，以利沙说：“与我们同在的比与他们同在的更多”，又祷告：“耶和华啊，求你开这少年人的眼目，使他能看见”，仆人就看见满山有火车火马（王下 6:16-17）。", en: "Seeing the Aramean army surround the city, the servant was afraid. Elisha said those with us are more than those with them, and prayed, “Yahweh, please open his eyes, that he may see,” and the servant saw the mountain full of horses and chariots of fire (2 Kings 6:16-17)." }
   - q: { zh: "以利沙叫以色列王怎样对待被领到撒马利亚的敌军？", en: "How did Elisha tell the king of Israel to treat the enemy soldiers brought into Samaria?" }
     options:
-      - { zh: "在他们面前设摆饮食，让他们回去", en: "Set food and drink before them and let them go home" }
-      - { zh: "全部击杀", en: "Kill them all" }
-      - { zh: "把他们关进监牢", en: "Put them in prison" }
-    answer: 0
-    explain: { zh: "见列王纪下 6:22-23。从此，亚兰军不再犯以色列境了。", en: "See 2 Kings 6:22-23. After that the Syrian raiders stopped coming into Israel." }
+      - { zh: "留下作奴仆，修筑城墙", en: "Keep them as slaves to build walls" }
+      - { zh: "设摆饮食，然后放他们回去", en: "Feed them and send them home" }
+      - { zh: "全部击杀，免留后患", en: "Kill them all to prevent trouble" }
+    answer: 1
+    explain: { zh: "以色列王问：“我可以击杀他们不可？”以利沙说不可，要在他们面前设摆饮食，然后放他们回到主人那里。王就大设筵席，“从此，亚兰军不再犯以色列境了”（王下 6:21-23）。", en: "The king of Israel asked whether to strike them down. Elisha said no: set bread and water before them and let them return to their master. The king prepared a great feast, and Aramean raiders no longer came into Israel (2 Kings 6:21-23)." }
 ---
 
 ## 王的计划被说破了 | The king's plans revealed

@@ -35,11 +35,11 @@ check:
     explain: { zh: "按律法，长大麻风的人得洁净以后要去见祭司（利 14:2）。见路加福音 17:14。", en: "Under the law, a person cleansed of leprosy was brought to the priest (Leviticus 14:2). See Luke 17:14." }
   - q: { zh: "回来感谢耶稣的那个人是哪里人？", en: "Who was the man who came back to thank Jesus?" }
     options:
+      - { zh: "加利利的犹太人", en: "A Galilean Jew" }
+      - { zh: "耶路撒冷的祭司", en: "A priest from Jerusalem" }
       - { zh: "撒马利亚人", en: "A Samaritan" }
-      - { zh: "法利赛人", en: "A Pharisee" }
-      - { zh: "罗马兵丁", en: "A Roman soldier" }
-    answer: 0
-    explain: { zh: "见路加福音 17:16。", en: "See Luke 17:16." }
+    answer: 2
+    explain: { zh: "十个人都得了洁净，只有一个回来大声归荣耀给神，俯伏在耶稣脚前感谢他，“这人是撒马利亚人”（路 17:15-16）。耶稣说：“除了这外族人，再没有别人回来归荣耀与神吗？”", en: "All ten were cleansed, but only one returned, glorifying God and falling at Jesus' feet in thanks, “and he was a Samaritan” (Luke 17:15-16). Jesus asked whether none but this foreigner returned to give glory to God." }
 ---
 
 ## 远远地站着 | Standing at a distance

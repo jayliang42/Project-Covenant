@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "死的人是谁？", en: "Who was the man who had died?" }
     options:
-      - { zh: "一个寡妇独生的儿子", en: "The only son of a widow" }
-      - { zh: "城里的官长", en: "A city official" }
-      - { zh: "耶稣的一个门徒", en: "One of Jesus' disciples" }
-    answer: 0
-    explain: { zh: "见路加福音 7:12。", en: "See Luke 7:12." }
+      - { zh: "马大和马利亚的兄弟", en: "Martha and Mary's brother" }
+      - { zh: "一个寡妇独生的儿子", en: "A widow's only son" }
+      - { zh: "管会堂之人的女儿", en: "The synagogue ruler's daughter" }
+    answer: 1
+    explain: { zh: "耶稣走近拿因城门，有人抬着一个死人出来，“这人是他母亲独生的儿子，他母亲又是寡妇”（路 7:12）。主看见她就怜悯她，说“不要哭”。管会堂之人的女儿是睚鲁的女儿（路 8:41-42），马大的兄弟是拉撒路。", en: "As Jesus neared the gate of Nain, a dead man was carried out, the only son of his mother, who was a widow (Luke 7:12). The Lord had compassion and said, “Don’t cry.” The synagogue ruler's daughter was Jairus' (Luke 8:41-42); Martha's brother was Lazarus." }
   - q: { zh: "耶稣叫少年人起来以后，做了什么？", en: "After raising the young man, what did Jesus do?" }
     options:
-      - { zh: "把他交给他母亲", en: "Gave him to his mother" }
-      - { zh: "叫他跟随自己", en: "Told him to follow him" }
-      - { zh: "带他去见祭司", en: "Took him to the priest" }
-    answer: 0
-    explain: { zh: "见路加福音 7:15。", en: "See Luke 7:15." }
+      - { zh: "叫他跟随自己", en: "Called him to follow him" }
+      - { zh: "吩咐他去见祭司", en: "Told him to show himself to the priest" }
+      - { zh: "把他交给他母亲", en: "Gave him back to his mother" }
+    answer: 2
+    explain: { zh: "死人坐起，并且说话，“耶稣便把他交给他母亲”（路 7:15）。对一个寡妇来说，独子是她的依靠，耶稣把儿子和生活的保障一起还给她。众人都惊奇，说有大先知在他们中间兴起来了。", en: "The dead man sat up and spoke, and Jesus gave him to his mother (Luke 7:15). For a widow, an only son was her support; Jesus gave back both her son and her security. The people said a great prophet had arisen among them." }
 ---
 
 ## 城门口的两队人 | Two crowds at the gate

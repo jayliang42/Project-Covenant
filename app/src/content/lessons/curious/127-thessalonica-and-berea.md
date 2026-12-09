@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "庇哩亚人为什么被称为“贤于”帖撒罗尼迦的人？", en: "Why were the Bereans called “more noble” than those in Thessalonica?" }
     options:
-      - { zh: "他们甘心领受这道，天天考查圣经", en: "They received the word readily and examined the Scriptures daily" }
-      - { zh: "他们的城比较大", en: "Their city was larger" }
-      - { zh: "他们给了保罗很多钱", en: "They gave Paul a lot of money" }
+      - { zh: "甘心领受，又天天考查圣经", en: "They received the word eagerly and examined the Scriptures daily" }
+      - { zh: "他们没有逼迫保罗", en: "They did not persecute Paul" }
+      - { zh: "他们都是有学问的希腊人", en: "They were all learned Greeks" }
     answer: 0
-    explain: { zh: "见使徒行传 17:11。", en: "See Acts 17:11." }
+    explain: { zh: "庇哩亚人“甘心领受这道，天天考查圣经，要晓得这道是与不是”（徒 17:11）。他们愿意听，也自己去查证。帖撒罗尼迦有人嫉妒，聚集匪类闹事（17:5）。", en: "The Bereans received the word with all readiness and examined the Scriptures daily to see whether these things were so (Acts 17:11): willing to listen, and checking for themselves. In Thessalonica some, out of jealousy, gathered a mob (17:5)." }
   - q: { zh: "保罗在帖撒罗尼迦的会堂里讲解什么？", en: "What did Paul explain in the synagogue at Thessalonica?" }
     options:
-      - { zh: "基督必须受害，从死里复活", en: "That the Christ had to suffer and rise from the dead" }
-      - { zh: "怎样遵守饮食的条例", en: "How to keep the food laws" }
-      - { zh: "希腊哲学的历史", en: "The history of Greek philosophy" }
+      - { zh: "基督必须受害，从死里复活", en: "The Christ had to suffer and rise from the dead" }
+      - { zh: "外邦人也要守割礼", en: "Gentiles must also be circumcised" }
+      - { zh: "圣殿将要被拆毁", en: "The temple would be destroyed" }
     answer: 0
-    explain: { zh: "见使徒行传 17:3。", en: "See Acts 17:3." }
+    explain: { zh: "保罗一连三个安息日在会堂里，本着圣经讲解，说明基督必须受害，从死里复活，又说“我所传与你们的这位耶稣就是基督”（徒 17:2-3）。", en: "For three Sabbaths Paul reasoned from the Scriptures in the synagogue, explaining that the Christ had to suffer and rise from the dead, and that “This Jesus, whom I proclaim to you, is the Christ” (Acts 17:2-3)." }
 ---
 
 ## 帖撒罗尼迦：本着圣经辩论 | Thessalonica: reasoning from the Scriptures

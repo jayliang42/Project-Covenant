@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "犹推古为什么从楼上掉下去？", en: "Why did Eutychus fall from the window?" }
     options:
-      - { zh: "保罗讲得很久，他坐在窗台上睡熟了", en: "Paul spoke for a long time, and he fell asleep sitting in the window" }
-      - { zh: "有人推了他", en: "Someone pushed him" }
-      - { zh: "楼房塌了", en: "The building collapsed" }
-    answer: 0
-    explain: { zh: "见使徒行传 20:9。", en: "See Acts 20:9." }
+      - { zh: "楼上的人太多，把他挤下去了", en: "The crowded room pushed him out" }
+      - { zh: "他想下楼时踩空了", en: "He missed a step going downstairs" }
+      - { zh: "保罗讲得很久，他在窗台上睡熟了", en: "Paul talked long and he fell asleep in the window" }
+    answer: 2
+    explain: { zh: "保罗第二天要走，就讲论直到半夜。有个少年人叫犹推古，坐在窗台上，因为保罗讲了许久，他就睡熟了，从三层楼上掉下去（徒 20:7-9）。保罗下去抱着他，他就活了过来。", en: "Paul, leaving the next day, talked until midnight. A young man named Eutychus sat in the window and, as Paul talked on, sank into deep sleep and fell from the third story (Acts 20:7-9). Paul went down and embraced him, and he was alive." }
   - q: { zh: "保罗把以弗所的长老交托给谁？", en: "To whom did Paul entrust the Ephesian elders?" }
     options:
-      - { zh: "神和他恩惠的道", en: "To God and the word of his grace" }
-      - { zh: "罗马的官长", en: "To the Roman officials" }
-      - { zh: "耶路撒冷的使徒", en: "To the apostles in Jerusalem" }
-    answer: 0
-    explain: { zh: "见使徒行传 20:32。", en: "See Acts 20:32." }
+      - { zh: "提摩太和提多", en: "Timothy and Titus" }
+      - { zh: "神和他恩惠的道", en: "God and the word of his grace" }
+      - { zh: "耶路撒冷的使徒", en: "The apostles in Jerusalem" }
+    answer: 1
+    explain: { zh: "保罗在米利都对以弗所的长老告别，说以后他们不能再见他的面，“如今我把你们交托神和他恩惠的道”（徒 20:32），又提醒他们要牧养神的教会，防备凶暴的豺狼。", en: "At Miletus Paul said farewell to the Ephesian elders, who would not see his face again: “Now... I entrust you to God, and to the word of his grace” (Acts 20:32), urging them to shepherd God's church and beware of savage wolves." }
 ---
 
 ## 特罗亚：讲到半夜 | Troas: talking until midnight

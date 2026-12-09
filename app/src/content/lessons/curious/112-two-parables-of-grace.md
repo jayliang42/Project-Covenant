@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "耶稣对彼得说要饶恕几次？", en: "How many times did Jesus tell Peter to forgive?" }
     options:
-      - { zh: "七十次", en: "Seventy times" }
+      - { zh: "一生七次", en: "Seven times in a lifetime" }
       - { zh: "七十个七次", en: "Seventy times seven" }
-      - { zh: "七次", en: "Seven times" }
+      - { zh: "一天七次", en: "Seven times a day" }
     answer: 1
     explain: { zh: "彼得以为饶恕七次已经很多，耶稣说：“不是到七次，乃是到七十个七次”（太 18:22），意思是不计算次数。接着他讲了不饶恕人的恶仆的比喻：被免了大债的人，却不肯免同伴的小债。", en: "Peter thought forgiving seven times was generous; Jesus said, until seventy times seven (Matthew 18:22), meaning without counting. Then he told of the unforgiving servant, forgiven a huge debt yet unwilling to forgive a small one." }
   - q: { zh: "葡萄园的家主给最后一小时来的工人多少工钱？", en: "What did the vineyard owner pay those hired at the last hour?" }

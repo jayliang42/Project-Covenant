@@ -35,11 +35,11 @@ check:
     explain: { zh: "她只动嘴唇，不出声音。见撒母耳记上 1:13。", en: "Her lips moved but no sound came out. See 1 Samuel 1:13." }
   - q: { zh: "哈拿给儿子起名叫撒母耳，她说的理由是什么？", en: "What reason did Hannah give for naming her son Samuel?" }
     options:
-      - { zh: "这是我从耶和华那里求来的", en: "Because I have asked him of Yahweh" }
-      - { zh: "他生在示罗", en: "He was born in Shiloh" }
-      - { zh: "他像他的父亲", en: "He looked like his father" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 1:20。", en: "See 1 Samuel 1:20." }
+      - { zh: "祭司以利为他起了这个名", en: "Eli the priest gave him the name" }
+      - { zh: "这是我从耶和华那里求来的", en: "I asked Yahweh for him" }
+      - { zh: "他是在示罗圣殿里出生的", en: "He was born at the Shiloh sanctuary" }
+    answer: 1
+    explain: { zh: "哈拿在示罗哭着祷告，许愿若得儿子就把他献给耶和华。后来她生了儿子，起名叫撒母耳，说：“这是我从耶和华那里求来的”（撒上 1:20）。孩子断奶以后，她就把他带到示罗交给以利。", en: "Hannah prayed in tears at Shiloh, vowing to give a son to Yahweh. She bore a son and named him Samuel, saying, “Because I have asked him of Yahweh” (1 Samuel 1:20). After he was weaned she brought him to Eli at Shiloh." }
 ---
 
 ## 年年的愁苦 | Sorrow year after year

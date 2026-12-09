@@ -30,16 +30,16 @@ check:
     options:
       - { zh: "五个大麦饼、两条鱼", en: "Five barley loaves and two fish" }
       - { zh: "七个饼、几条小鱼", en: "Seven loaves and a few small fish" }
-      - { zh: "二十两银子", en: "Two hundred denarii" }
+      - { zh: "三个麦饼、一皮袋水", en: "Three loaves and a skin of water" }
     answer: 0
-    explain: { zh: "见约翰福音 6:9。", en: "See John 6:9." }
+    explain: { zh: "安得烈说：“在这里有一个孩童，带着五个大麦饼、两条鱼，只是分给这许多人还算什么呢？”（约 6:9）。七个饼和几条小鱼是后来喂饱四千人的神迹（可 8:5-7）。", en: "Andrew said, “There is a boy here who has five barley loaves and two fish, but what are these among so many?” (John 6:9). Seven loaves and a few fish belong to the later feeding of the four thousand (Mark 8:5-7)." }
   - q: { zh: "众人吃饱以后，剩下的零碎装满了几个篮子？", en: "After everyone had eaten, how many baskets did the leftover pieces fill?" }
     options:
-      - { zh: "十二个", en: "Twelve" }
       - { zh: "七个", en: "Seven" }
-      - { zh: "一个都没有剩", en: "Nothing was left" }
-    answer: 0
-    explain: { zh: "见约翰福音 6:13。", en: "See John 6:13." }
+      - { zh: "五个", en: "Five" }
+      - { zh: "十二个", en: "Twelve" }
+    answer: 2
+    explain: { zh: "耶稣吩咐把剩下的零碎收拾起来，免得有糟蹋的，门徒就装满了十二个篮子（约 6:12-13）。喂饱四千人那次剩下七筐（可 8:8）。", en: "Jesus told them to gather the leftover pieces so nothing would be lost, and they filled twelve baskets (John 6:12-13). At the feeding of the four thousand, seven baskets were left (Mark 8:8)." }
 ---
 
 ## 山上的人群 | The crowd on the hillside

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "大臣求耶稣做什么？耶稣怎样回应？", en: "What did the official ask, and how did Jesus respond?" }
     options:
-      - { zh: "求耶稣下去医治儿子；耶稣说“回去吧，你的儿子活了”", en: "He asked Jesus to come and heal his son; Jesus said, “Go your way. Your son lives”" }
-      - { zh: "求耶稣给他钱；耶稣拒绝了", en: "He asked for money; Jesus refused" }
-      - { zh: "求耶稣跟他回家；耶稣就跟他去了", en: "He asked Jesus to come home with him; Jesus went" }
-    answer: 0
-    explain: { zh: "见约翰福音 4:47-50。", en: "See John 4:47-50." }
+      - { zh: "求耶稣下去；耶稣就跟他去了", en: "Asked him to come down; Jesus went with him" }
+      - { zh: "求耶稣祷告；耶稣说要先看他的信心", en: "Asked for prayer; Jesus said he must first see faith" }
+      - { zh: "求耶稣下去；耶稣说你的儿子活了", en: "Asked him to come down; Jesus said, “Your son lives”" }
+    answer: 2
+    explain: { zh: "大臣求耶稣下去医治他快要死的儿子。耶稣说：“回去吧，你的儿子活了。”那人信耶稣所说的话，就回去了（约 4:47-50）。耶稣没有跟他去，只说了一句话。", en: "The official begged Jesus to come down and heal his dying son. Jesus said, “Go your way. Your son lives.” The man believed the word Jesus spoke and went (John 4:47-50). Jesus did not go with him; he only spoke." }
   - q: { zh: "孩子热退的时间是什么时候？", en: "When did the boy's fever leave?" }
     options:
-      - { zh: "正是耶稣对大臣说“你儿子活了”的时候", en: "At the very hour Jesus told the official, “Your son lives”" }
-      - { zh: "大臣回到家以后", en: "After the official reached home" }
-      - { zh: "第二个星期", en: "The following week" }
-    answer: 0
-    explain: { zh: "见约翰福音 4:52-53。", en: "See John 4:52-53." }
+      - { zh: "第二天早晨大臣祷告的时候", en: "The next morning when he prayed" }
+      - { zh: "正是耶稣说“你儿子活了”的时候", en: "The very hour Jesus said, “Your son lives”" }
+      - { zh: "大臣回到家的那一刻", en: "The moment the official reached home" }
+    answer: 1
+    explain: { zh: "仆人迎接他说孩子活了。他问热是什么时候退的，仆人说昨日未时，“他便知道正是耶稣对他说‘你儿子活了’的时候”，他和全家就都信了（约 4:51-53）。", en: "His servants met him with the news his son lived. He asked when the fever left; they said at the seventh hour the day before, and he knew it was the hour Jesus had spoken, and he and his whole household believed (John 4:51-53)." }
 ---
 
 ## 又到了迦拿 | Back in Cana

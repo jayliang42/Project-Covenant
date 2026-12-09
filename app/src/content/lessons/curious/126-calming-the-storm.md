@@ -29,17 +29,17 @@ check:
   - q: { zh: "暴风起来的时候，耶稣在做什么？", en: "What was Jesus doing when the storm arose?" }
     options:
       - { zh: "在船尾枕着枕头睡觉", en: "Asleep on a cushion in the stern" }
-      - { zh: "在岸上祷告", en: "Praying on the shore" }
-      - { zh: "帮门徒把水舀出去", en: "Helping bail out the water" }
+      - { zh: "在船头向天祷告", en: "Praying at the bow" }
+      - { zh: "帮门徒把水舀出去", en: "Helping bail out water" }
     answer: 0
-    explain: { zh: "见马可福音 4:38。", en: "See Mark 4:38." }
+    explain: { zh: "马可记下一个细节：耶稣“在船尾上，枕着枕头睡觉”（可 4:38）。门徒叫醒他说：“夫子！我们丧命，你不顾吗？”", en: "Mark records a detail: Jesus was in the stern, asleep on the cushion (Mark 4:38). The disciples woke him: “Teacher, don’t you care that we are dying?”" }
   - q: { zh: "风浪平静以后，门徒彼此问什么？", en: "After the calm, what did the disciples ask one another?" }
     options:
-      - { zh: "这到底是谁，连风和海也听从他了", en: "Who then is this, that even the wind and the sea obey him?" }
-      - { zh: "我们什么时候能到岸", en: "When will we reach the shore?" }
-      - { zh: "谁把船弄漏了", en: "Who made the boat leak?" }
+      - { zh: "这到底是谁，连风和海也听从他", en: "Who is this, that even wind and sea obey him?" }
+      - { zh: "为什么他刚才不早一点叫风停", en: "Why did he not stop the wind sooner?" }
+      - { zh: "我们是不是应该回到岸上", en: "Should we turn back to shore?" }
     answer: 0
-    explain: { zh: "见马可福音 4:41。", en: "See Mark 4:41." }
+    explain: { zh: "风浪平静以后，门徒反而“大大地惧怕”，彼此说：“这到底是谁，连风和海也听从他了？”（可 4:41）。旧约说只有神能平静海浪（诗 107:29），门徒开始问耶稣的身份。", en: "After the calm the disciples were even more afraid and said to one another, “Who then is this, that even the wind and the sea obey him?” (Mark 4:41). The Old Testament says God stills the sea (Psalm 107:29); the disciples began asking who Jesus is." }
 ---
 
 ## “我们渡到那边去吧” | “Let’s go over to the other side”

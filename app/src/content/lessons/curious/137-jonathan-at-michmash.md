@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约拿单说耶和华使人得胜，在乎什么？", en: "According to Jonathan, what does Yahweh's saving depend on?" }
     options:
+      - { zh: "在乎王有没有先献祭", en: "It depends on the king offering sacrifice first" }
       - { zh: "不在乎人多人少", en: "It does not depend on many or few" }
-      - { zh: "在乎兵器多少", en: "On how many weapons there are" }
-      - { zh: "在乎人数最多的一方", en: "On whichever side has more people" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 14:6。", en: "See 1 Samuel 14:6." }
+      - { zh: "在乎有没有铁制的兵器", en: "It depends on having iron weapons" }
+    answer: 1
+    explain: { zh: "约拿单对拿兵器的人说：“或者耶和华为我们施展能力，因为耶和华使人得胜，不在乎人多人少”（撒上 14:6）。两个人爬上山岩，神使非利士人营中大大战兢。", en: "Jonathan told his armor-bearer that perhaps Yahweh would work for them, “for there is no restraint on Yahweh to save by many or by few” (1 Samuel 14:6). The two climbed the crag, and God sent panic through the Philistine camp." }
   - q: { zh: "当时以色列人为什么几乎没有刀枪？", en: "Why did the Israelites have almost no swords or spears at the time?" }
     options:
-      - { zh: "以色列全地没有铁匠，非利士人不让他们制造刀枪", en: "There was no blacksmith in Israel; the Philistines prevented them from making weapons" }
-      - { zh: "他们把刀枪都卖了", en: "They had sold their weapons" }
-      - { zh: "神不准他们用刀枪", en: "God had forbidden weapons" }
+      - { zh: "以色列没有铁匠，非利士人不让他们造刀枪", en: "Israel had no smiths; the Philistines forbade weapon-making" }
+      - { zh: "扫罗把兵器都收进了王宫", en: "Saul stored all weapons in his palace" }
+      - { zh: "刀枪都在之前的战役中损坏了", en: "Their weapons had broken in earlier battles" }
     answer: 0
-    explain: { zh: "见撒母耳记上 13:19-22。", en: "See 1 Samuel 13:19-22." }
+    explain: { zh: "撒母耳记上 13:19-22 说，以色列全地没有一个铁匠，因为非利士人怕希伯来人制造刀枪；以色列人磨农具都要下到非利士人那里。打仗的时候，只有扫罗和约拿单有刀有枪。", en: "1 Samuel 13:19-22 says no smith was found in Israel, because the Philistines feared the Hebrews would make swords or spears; Israelites had to go to the Philistines to sharpen tools. In battle only Saul and Jonathan had sword and spear." }
 ---
 
 ## 躲在山洞里的百姓 | People hiding in caves

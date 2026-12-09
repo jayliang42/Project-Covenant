@@ -35,9 +35,9 @@ check:
     explain: { zh: "希律杀了雅各，又把彼得下在监里，“教会却为他切切地祷告神”（徒 12:5）。天使救彼得出来时，他们正聚在马可的母亲马利亚家里祷告（12:12）。", en: "Herod killed James and imprisoned Peter, “but constant prayer was made by the assembly to God for him” (Acts 12:5). When the angel freed Peter, they were gathered praying at the house of Mary, Mark's mother (12:12)." }
   - q: { zh: "使女罗大听见彼得的声音，做了什么？", en: "What did the servant girl Rhoda do when she heard Peter's voice?" }
     options:
-      - { zh: "欢喜得顾不得开门，跑进去告诉众人", en: "Too overjoyed to open the gate, she ran in to tell them" }
-      - { zh: "立刻开门让他进来", en: "Opened the gate at once" }
-      - { zh: "以为是鬼，吓得大叫", en: "Thought it was a ghost and screamed" }
+      - { zh: "顾不得开门，跑进去告诉众人", en: "Ran in to tell them without opening the gate" }
+      - { zh: "立刻开门把他迎进屋里", en: "Opened the gate at once and let him in" }
+      - { zh: "以为是兵丁，不敢出声", en: "Thought it was soldiers and kept silent" }
     answer: 0
     explain: { zh: "罗大听出是彼得的声音，“欢喜得顾不得开门，跑进去告诉众人”，众人却说她是疯了，又说必是他的天使（徒 12:14-15）。他们正为彼得祷告，祷告蒙应允时却不敢相信。", en: "Rhoda recognized Peter's voice and, in her joy, ran in to tell them without opening the gate; they said she was crazy, then that it must be his angel (Acts 12:14-15). They were praying for Peter yet could not believe the answer." }
 ---

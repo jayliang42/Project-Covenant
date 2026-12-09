@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以利亚到撒勒法的时候，那寡妇家里还有什么？", en: "When Elijah came to Zarephath, what did the widow have left?" }
     options:
-      - { zh: "坛内一把面，瓶里一点油", en: "A handful of meal in a jar and a little oil in a jar" }
-      - { zh: "满仓的粮食", en: "A full storehouse of grain" }
-      - { zh: "几只羊", en: "A few sheep" }
-    answer: 0
-    explain: { zh: "见列王纪上 17:12。", en: "See 1 Kings 17:12." }
+      - { zh: "一袋大麦和几条鱼", en: "A sack of barley and some fish" }
+      - { zh: "几只羊和一些干草", en: "A few sheep and some hay" }
+      - { zh: "坛内一把面，瓶里一点油", en: "A handful of flour and a little oil" }
+    answer: 2
+    explain: { zh: "寡妇说她只有“坛内一把面，瓶里一点油”，正要做了和儿子吃了等死（王上 17:12）。以利亚请她先为他做一个小饼，并应许坛内的面必不减少，瓶里的油必不缺短，直到耶和华降雨。", en: "The widow said she had only a handful of flour in a jar and a little oil in a jug, and was about to make a last meal for herself and her son (1 Kings 17:12). Elijah asked her first to make him a small cake, promising the flour and oil would not run out until Yahweh sent rain." }
   - q: { zh: "耶稣在拿撒勒的会堂里提到这个寡妇，是要说明什么？", en: "When Jesus mentioned this widow in the synagogue at Nazareth, what was he pointing out?" }
     options:
-      - { zh: "以色列中有许多寡妇，以利亚却奉差往西顿的一个寡妇那里去", en: "There were many widows in Israel, yet Elijah was sent to a widow in Sidon" }
-      - { zh: "寡妇不应该给先知饼吃", en: "Widows should not feed prophets" }
-      - { zh: "以利亚从来没有离开以色列", en: "Elijah never left Israel" }
+      - { zh: "神差以利亚去帮助一个外邦寡妇", en: "God sent Elijah to a foreign widow" }
+      - { zh: "先知只该帮助以色列人", en: "Prophets should help only Israelites" }
+      - { zh: "寡妇应当先供养先知", en: "Widows should feed prophets first" }
     answer: 0
-    explain: { zh: "见路加福音 4:25-26。", en: "See Luke 4:25-26." }
+    explain: { zh: "耶稣在拿撒勒说：以利亚的时候，以色列中有许多寡妇，以利亚却没有奉差往她们一个人那里去，只奉差往西顿的撒勒法一个寡妇那里去（路 4:25-26）。会堂里的人听了就怒气满胸，因为耶稣说神的恩也临到外邦人。", en: "In Nazareth Jesus said there were many widows in Israel in Elijah's time, yet Elijah was sent to none of them but to a widow of Zarephath in Sidon (Luke 4:25-26). The synagogue was filled with rage, because Jesus said God's grace reached Gentiles too." }
 ---
 
 ## 溪边的乌鸦 | Ravens by the brook

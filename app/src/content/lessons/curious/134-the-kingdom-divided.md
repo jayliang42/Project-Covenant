@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "老年人劝罗波安怎样做？", en: "What did the older men advise Rehoboam to do?" }
     options:
-      - { zh: "服事百姓如仆人，用好话回答他们", en: "Serve the people as a servant and answer them with good words" }
-      - { zh: "加重百姓的轭", en: "Make the people's yoke heavier" }
-      - { zh: "立刻出兵", en: "Go to war at once" }
+      - { zh: "服事百姓，用好话回答他们", en: "Serve the people and speak kindly to them" }
+      - { zh: "加重百姓的轭，显出王的威严", en: "Make their yoke heavier to show royal authority" }
+      - { zh: "先出兵平定北方各支派", en: "First send troops to subdue the north" }
     answer: 0
-    explain: { zh: "见列王纪上 12:7。", en: "See 1 Kings 12:7." }
+    explain: { zh: "老年人劝罗波安：“现在王若服事这民如仆人，用好话回答他们，他们就永远作王的仆人”（王上 12:7）。罗波安却听了少年人的话，说要使百姓的轭更重，北方十个支派就离开了他。", en: "The elders advised Rehoboam that if he would be a servant to the people and speak good words to them, they would serve him forever (1 Kings 12:7). He followed the young men instead, promising a heavier yoke, and the ten northern tribes broke away." }
   - q: { zh: "耶罗波安为什么铸造金牛犊？", en: "Why did Jeroboam make the golden calves?" }
     options:
-      - { zh: "怕百姓上耶路撒冷献祭以后，心归向罗波安", en: "He feared the people would turn back to Rehoboam if they went to sacrifice in Jerusalem" }
-      - { zh: "因为神吩咐他这样做", en: "Because God commanded it" }
-      - { zh: "为了装饰圣殿", en: "To decorate the temple" }
-    answer: 0
-    explain: { zh: "见列王纪上 12:26-28。", en: "See 1 Kings 12:26-28." }
+      - { zh: "先知亚希雅吩咐他这样做", en: "The prophet Ahijah told him to" }
+      - { zh: "百姓要求有一个看得见的神", en: "The people demanded a visible god" }
+      - { zh: "怕百姓去耶路撒冷献祭，心归向罗波安", en: "He feared worship in Jerusalem would turn hearts back to Rehoboam" }
+    answer: 2
+    explain: { zh: "耶罗波安心里说，这百姓若上耶路撒冷献祭，他们的心必归向罗波安，就铸造了两个金牛犊，放在伯特利和但（王上 12:26-29）。出于政治考虑的宗教改变，成了北国长期的罪。", en: "Jeroboam reasoned that if the people went to sacrifice in Jerusalem their hearts would return to Rehoboam, so he made two golden calves and set them in Bethel and Dan (1 Kings 12:26-29). A religious change driven by politics became the northern kingdom's lasting sin." }
 ---
 
 ## 分裂的种子 | The seeds of division

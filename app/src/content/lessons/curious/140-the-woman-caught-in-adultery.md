@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣对那些要用石头打妇人的人说了什么？", en: "What did Jesus say to those who wanted to stone the woman?" }
     options:
-      - { zh: "你们中间谁是没有罪的，谁就可以先拿石头打她", en: "He who is without sin among you, let him throw the first stone" }
-      - { zh: "照律法打死她", en: "Stone her according to the law" }
-      - { zh: "这件事和我无关", en: "This is none of my business" }
-    answer: 0
-    explain: { zh: "见约翰福音 8:7。", en: "See John 8:7." }
+      - { zh: "这事该交给罗马巡抚审判", en: "This should go to the Roman governor" }
+      - { zh: "你们中间谁没有罪，谁就先拿石头打她", en: "Let whoever is without sin throw the first stone" }
+      - { zh: "照摩西的律法处理吧", en: "Deal with her by Moses' law" }
+    answer: 1
+    explain: { zh: "文士和法利赛人想试探耶稣。他起初弯腰用指头在地上画字，后来说：“你们中间谁是没有罪的，谁就可以先拿石头打她”（约 8:7）。他们从老到少一个一个地出去了。耶稣对妇人说：“我也不定你的罪。去吧，从此不要再犯罪了。”", en: "The scribes and Pharisees were testing Jesus. He stooped and wrote on the ground, then said, “He who is without sin among you, let him throw the first stone at her” (John 8:7). They left one by one, from the oldest. Jesus told her, “Neither do I condemn you. Go your way. From now on, sin no more.”" }
   - q: { zh: "关于这段经文，古抄本的情况怎样？", en: "What is the situation of this passage in the ancient manuscripts?" }
     options:
-      - { zh: "最早的希腊文抄本没有这一段，现代圣经常用括号或脚注标明", en: "The earliest Greek manuscripts lack it, and modern Bibles often mark it with brackets or notes" }
-      - { zh: "所有抄本都有，没有任何讨论", en: "All manuscripts have it, with no discussion" }
-      - { zh: "这是现代人加上去的", en: "It was added in modern times" }
-    answer: 0
-    explain: { zh: "“新旧约抄本是怎么保存下来的”一课介绍了这一点。", en: "The lesson on how the manuscripts were preserved explains this." }
+      - { zh: "所有古抄本都有，位置也相同", en: "All ancient manuscripts have it in the same place" }
+      - { zh: "它只出现在拉丁文译本里", en: "It appears only in Latin translations" }
+      - { zh: "最早的希腊文抄本没有这一段", en: "The earliest Greek manuscripts lack this passage" }
+    answer: 2
+    explain: { zh: "约翰福音 7:53–8:11 不见于最早的几份希腊文抄本，有的抄本把它放在别处，所以现代圣经常加括号或脚注。许多学者认为这是一个流传很早、可信的耶稣故事，后来被抄进约翰福音；教会历来在崇拜中诵读它。", en: "John 7:53–8:11 is absent from the earliest Greek manuscripts and appears elsewhere in some, so modern Bibles often bracket or footnote it. Many scholars think it is an early, credible story about Jesus later copied into John; the church has long read it in worship." }
 ---
 
 ## 一个圈套 | A trap

@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "这个人得了医治以后，众人看见他是什么样子？", en: "After he was healed, how did people find the man?" }
     options:
-      - { zh: "坐着，穿上衣服，心里明白过来", en: "Sitting, clothed, and in his right mind" }
-      - { zh: "仍然在坟茔里喊叫", en: "Still crying out among the tombs" }
-      - { zh: "已经离开了那地方", en: "Gone from the area" }
-    answer: 0
-    explain: { zh: "见马可福音 5:15。", en: "See Mark 5:15." }
+      - { zh: "跪在耶稣脚前大声哭泣", en: "Kneeling at Jesus' feet and weeping" }
+      - { zh: "跟着猪群一同跑到海边", en: "Running to the sea with the pigs" }
+      - { zh: "坐着，穿上衣服，心里明白过来", en: "Sitting, clothed and in his right mind" }
+    answer: 2
+    explain: { zh: "众人来看，“看见那被鬼附着的人，就是从前被群鬼所附的，坐着，穿上衣服，心里明白过来，他们就害怕”（可 5:15）。他们怕的不是那人，是能做这事的耶稣，于是央求耶稣离开。", en: "The people came and saw the man who had been possessed sitting, clothed and in his right mind, and they were afraid (Mark 5:15). They feared the one who could do this and begged Jesus to leave." }
   - q: { zh: "那人求跟随耶稣，耶稣叫他做什么？", en: "When the man asked to go with Jesus, what did Jesus tell him to do?" }
     options:
-      - { zh: "回家，把主为他所做的事告诉亲属", en: "Go home and tell his family what the Lord had done for him" }
-      - { zh: "立刻去耶路撒冷", en: "Go to Jerusalem at once" }
-      - { zh: "什么都不要说", en: "Tell no one anything" }
+      - { zh: "回家，把主为他做的事告诉亲属", en: "Go home and tell his people what the Lord had done" }
+      - { zh: "跟他上船，作他的门徒", en: "Get in the boat and be his disciple" }
+      - { zh: "去给祭司察看，献上礼物", en: "Show himself to the priest and offer a gift" }
     answer: 0
     explain: { zh: "见马可福音 5:19。他就在低加坡里传扬耶稣为他做的事。", en: "See Mark 5:19. He went and proclaimed in the Decapolis what Jesus had done for him." }
 ---

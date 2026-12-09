@@ -29,8 +29,8 @@ check:
   - q: { zh: "酒用完的时候，耶稣的母亲对用人说什么？", en: "When the wine ran out, what did Jesus' mother tell the servants?" }
     options:
       - { zh: "他告诉你们什么，你们就做什么", en: "Do whatever he tells you" }
-      - { zh: "快去请管筵席的来", en: "Quickly call the master of the feast" }
-      - { zh: "把缸里倒满水", en: "Fill the jars with water" }
+      - { zh: "你们去问管筵席的该怎么办", en: "Ask the master of the feast what to do" }
+      - { zh: "你们先把六口石缸倒满水", en: "First fill the six stone jars with water" }
     answer: 0
     explain: { zh: "耶稣对母亲说“我的时候还没有到”，马利亚仍对用人说：“他告诉你们什么，你们就做什么”（约 2:4-5）。把缸倒满水是后来耶稣吩咐的（2:7）。", en: "Jesus told his mother his hour had not yet come, yet Mary told the servants, “Whatever he says to you, do it” (John 2:4-5). Filling the jars with water was what Jesus then commanded (2:7)." }
   - q: { zh: "约翰说，这个神迹带来了什么结果？", en: "According to John, what was the result of this sign?" }

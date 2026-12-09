@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗在哥林多和亚居拉、百基拉一起做什么工作？", en: "What work did Paul do with Aquila and Priscilla in Corinth?" }
     options:
-      - { zh: "制造帐棚", en: "Making tents" }
-      - { zh: "打鱼", en: "Fishing" }
-      - { zh: "收税", en: "Collecting taxes" }
-    answer: 0
-    explain: { zh: "见使徒行传 18:3。", en: "See Acts 18:3." }
+      - { zh: "硝皮做鞋", en: "Tanning and shoemaking" }
+      - { zh: "织布染布", en: "Weaving and dyeing" }
+      - { zh: "制造帐棚", en: "Tentmaking" }
+    answer: 2
+    explain: { zh: "保罗在哥林多遇见从罗马来的亚居拉和百基拉，“他们本是制造帐棚为业。保罗因与他们同业，就和他们同住做工”（徒 18:3）。保罗常自己做工养活自己，免得加重教会的负担。", en: "In Corinth Paul met Aquila and Priscilla from Rome; they were tentmakers by trade, and Paul, of the same trade, stayed and worked with them (Acts 18:3). Paul often supported himself to avoid burdening the churches." }
   - q: { zh: "主在异象中对保罗说了什么？", en: "What did the Lord say to Paul in the vision?" }
     options:
-      - { zh: "不要怕，只管讲，不要闭口", en: "Don't be afraid; speak and don't be silent" }
-      - { zh: "立刻离开这座城", en: "Leave this city at once" }
-      - { zh: "回耶路撒冷去", en: "Go back to Jerusalem" }
-    answer: 0
-    explain: { zh: "见使徒行传 18:9-10。", en: "See Acts 18:9-10." }
+      - { zh: "你要先回安提阿去", en: "Go back to Antioch first" }
+      - { zh: "不要怕，只管讲，不要闭口", en: "Don't be afraid, but speak and don't be silent" }
+      - { zh: "这城的人不肯听，你要离开", en: "This city will not listen; leave it" }
+    answer: 1
+    explain: { zh: "主在夜间异象中对保罗说：“不要怕，只管讲，不要闭口！有我与你同在，必没有人下手害你，因为在这城里我有许多的百姓”（徒 18:9-10）。保罗就在那里住了一年零六个月。", en: "At night in a vision the Lord told Paul to speak and not be silent or afraid, for he was with him, no one would harm him, and he had many people in that city (Acts 18:9-10). Paul stayed a year and six months." }
 ---
 
 ## 做帐棚的人 | Tentmakers
