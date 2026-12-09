@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "868 年，教宗哈德良二世正式认可了斯拉夫语的礼仪。", en: "In 868 Pope Adrian II formally approved the Slavonic liturgy." }
 sources:
+  - label: { zh: "若望保禄二世通谕《斯拉夫人的使徒》（1985，梵蒂冈）", en: "John Paul II, encyclical Slavorum Apostoli (1985, Vatican)" }
+    url: "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_19850602_slavorum-apostoli.html"
+    kind: reference
+    supports: { zh: "第 5 节：应罗斯季斯拉夫的请求，两兄弟约 863 年到大摩拉维亚；教宗哈德良二世认可了斯拉夫语的礼仪书", en: "Section 5: at Rastislav's request the brothers reached Great Moravia about 863, and Pope Hadrian II approved the Slavonic liturgical books" }
   - label: { zh: "西里尔和美多德（大英百科）", en: "Saints Cyril and Methodius (Encyclopaedia Britannica)" }
     url: "https://britannica.com/biography/Saints-Cyril-and-Methodius"
 ---

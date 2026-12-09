@@ -12,6 +12,14 @@ status: published
 review: checked
 art: royal-scepter
 sources:
+  - label: { zh: "亚他那修《向君士坦提乌申辩》（New Advent）", en: "Athanasius, Defence before Constantius (New Advent)" }
+    url: "https://www.newadvent.org/fathers/2813.htm"
+    kind: primary
+    supports: { zh: "第 31 节：君士坦提乌写信给阿克苏姆的君王，要他们把弗鲁门修送到埃及受审", en: "Section 31: Constantius wrote to the rulers of Axum to send Frumentius to Egypt for examination" }
+  - label: { zh: "苏格拉底《教会史》1.19：弗鲁门修的故事（《尼西亚及后尼西亚教父》第二辑第 2 卷，CCEL）", en: "Socrates, Church History 1.19: the story of Frumentius (Nicene and Post-Nicene Fathers, series 2, vol. 2, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/npnf202.ii.iv.xix.html"
+    kind: primary
+    supports: { zh: "弗鲁门修和埃德修斯流落到这个王国，后来弗鲁门修在亚历山大受亚他那修委任作主教", en: "Frumentius and Edesius were brought to the kingdom, and Frumentius was later made bishop by Athanasius in Alexandria" }
   - label: { zh: "维基百科：Frumentius（英文）", en: "Wikipedia: Frumentius" }
     url: "https://en.wikipedia.org/wiki/Frumentius"
   - label: { zh: "维基百科：Ethiopian eunuch（英文）", en: "Wikipedia: Ethiopian eunuch" }

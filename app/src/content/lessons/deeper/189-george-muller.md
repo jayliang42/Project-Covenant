@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "他不领薪水，也不向人开口要钱，经费都来自别人主动的奉献。", en: "He took no salary and made no requests for money; the funds came from unsolicited gifts." }
 sources:
+  - label: { zh: "慕勒《主待慕勒的一些作为》第一部（古腾堡计划）", en: "Müller, A Narrative of Some of the Lord's Dealings with George Müller, Part 1 (Project Gutenberg)" }
+    url: "https://gutenberg.org/ebooks/20379"
+    kind: primary
+    supports: { zh: "慕勒自己记述的早年经历，包括在哈勒参加家庭祷告会", en: "Müller's own account of his early years, including the prayer meeting in a home at Halle" }
   - label: { zh: "慕勒（维基百科）", en: "George Müller (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/George_M%C3%BCller"
 ---

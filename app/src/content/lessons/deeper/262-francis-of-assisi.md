@@ -12,6 +12,10 @@ status: published
 review: checked
 art: open-hands
 sources:
+  - label: { zh: "切拉诺的托马斯《方济各传》选段（福特汉姆大学网络史料集）", en: "Thomas of Celano, Lives of St Francis, selections (Fordham Internet History Sourcebooks)" }
+    url: "https://sourcebooks.web.fordham.edu/source/stfran-lives.asp"
+    kind: primary
+    supports: { zh: "方济各在弥撒中听到耶稣差遣门徒的经文，就照着去做", en: "Francis heard the Gospel of Jesus sending out his disciples at Mass and set out to live it" }
   - label: { zh: "大英百科全书：Saint Francis of Assisi（英文）", en: "Encyclopaedia Britannica: Saint Francis of Assisi" }
     url: "https://www.britannica.com/biography/Saint-Francis-of-Assisi"
 scripture:

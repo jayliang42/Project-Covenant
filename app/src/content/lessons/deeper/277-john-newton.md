@@ -12,6 +12,10 @@ status: published
 review: checked
 art: anchor-hope
 sources:
+  - label: { zh: "牛顿与柯珀《奥尔尼诗集》（1779，CCEL）", en: "Newton and Cowper, Olney Hymns (1779, CCEL)" }
+    url: "https://ccel.org/ccel/newton/olneyhymns.html"
+    kind: primary
+    supports: { zh: "1779 年牛顿和柯珀一同出版《奥尔尼诗集》，其中有《奇异恩典》", en: "Newton and Cowper published Olney Hymns in 1779, including “Amazing Grace”" }
   - label: { zh: "维基百科：John Newton（英文）", en: "Wikipedia: John Newton" }
     url: "https://en.wikipedia.org/wiki/John_Newton"
 scripture:

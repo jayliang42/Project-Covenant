@@ -12,6 +12,10 @@ status: published
 review: checked
 art: voices-together
 sources:
+  - label: { zh: "《芬妮·克罗斯比生平自述》（1903，互联网档案馆）", en: "Fanny Crosby's Life-Story (1903, Internet Archive)" }
+    url: "https://archive.org/details/fannycrosbyslife00cros"
+    kind: primary
+    supports: { zh: "根据她的自传，她出生大约六个星期时失明", en: "Her own account that she lost her sight at about six weeks old" }
   - label: { zh: "芬妮·克罗斯比（大英百科全书）", en: "Fanny Crosby (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/print/article/144009"
 scripture:
