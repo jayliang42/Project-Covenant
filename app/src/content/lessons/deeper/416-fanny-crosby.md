@@ -3,8 +3,8 @@ title:
   zh: "芬妮·克罗斯比：看不见的诗人和几千首诗歌"
   en: "Fanny Crosby: the blind poet and her thousands of hymns"
 summary:
-  zh: "芬妮·克罗斯比（1820–1915）是美国的诗歌作者。根据她的自传，她出生几个星期就失明了。她在纽约盲人学院读书，后来在那里教书。她一生写了大约五千五百到九千首诗歌，其中包括《有福的确据》（Blessed Assurance）、《安稳在耶稣怀中》（Safe in the Arms of Jesus）等。和她合作最多的作曲家之一，是布道家慕迪的同工桑基。"
-  en: "Fanny Crosby (1820–1915) was an American hymn writer. According to her autobiography, she lost her sight a few weeks after birth. She studied at the New York Institution for the Blind and later taught there. Over her life she wrote an estimated 5,500 to 9,000 hymns, including “Blessed Assurance” and “Safe in the Arms of Jesus.” One of her most prominent collaborators was Ira Sankey, the evangelist D. L. Moody's co-worker."
+  zh: "芬妮·克罗斯比出生几个星期就失明，一生写了几千首诗歌，许多至今仍在教会传唱。她的生平和信仰。"
+  en: "Fanny Crosby lost her sight as an infant and wrote thousands of hymns, many still sung today. Her life and faith."
 unit: history-mission
 order: 6
 minutes: 6

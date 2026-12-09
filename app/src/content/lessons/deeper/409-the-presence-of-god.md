@@ -3,8 +3,8 @@ title:
   zh: "神的同在：“我往哪里逃、躲避你的面？”和“以马内利”"
   en: "The presence of God: “Where could I flee from your presence?” and “Immanuel”"
 summary:
-  zh: "诗人问：“我往哪里逃、躲避你的面？”神充满天地，没有一个地方在他以外，神学家称为神的“无所不在”。圣经也讲神特别地与他的百姓同在：在会幕里，在耶稣身上，借着圣灵住在信徒里面，最后在新天新地里“神要亲自与他们同在”。本课看圣经怎样讲神的同在，以及感觉不到神的时候怎样面对。"
-  en: "The psalmist asks, “Where could I flee from your presence?” God fills heaven and earth, and there is no place outside him; theologians call this God's omnipresence. Scripture also speaks of God being present with his people in a special way: in the tabernacle, in Jesus, by the Spirit dwelling in believers, and finally in the new creation, where “God himself will be with them.” This lesson looks at what the Bible says about God's presence and how to respond when we cannot feel him near."
+  zh: "神无所不在，没有地方在他以外；圣经也讲神特别与他的百姓同在：在会幕里，在耶稣身上，在信徒心里。神的同在。"
+  en: "God is everywhere, with no place beyond him; Scripture also speaks of his special presence with his people: in the tabernacle, in Jesus, in believers. The presence of God."
 unit: doctrine
 order: 9
 minutes: 8

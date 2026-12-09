@@ -3,8 +3,8 @@ title:
   zh: "教会怎样治理：主教制、长老制和会众制"
   en: "How churches are governed: episcopal, presbyterian, and congregational"
 summary:
-  zh: "教会由谁来做决定？各宗派的治理方式大致分三种：由主教带领的主教制，由选出来的长老共同治理的长老制，以及由每个地方教会自己决定的会众制。本课介绍三种制度、各自引用的经文，以及哪些教会采用哪一种。"
-  en: "Who makes decisions in a church? Church government falls broadly into three forms: episcopal, led by bishops; presbyterian, governed jointly by elected elders; and congregational, in which each local church decides for itself. This lesson introduces the three, the passages each cites, and which churches use which."
+  zh: "主教制、长老制和会众制：教会由谁来做决定。三种制度的特点、各自引用的经文，以及优点和需要注意的地方。"
+  en: "Episcopal, presbyterian and congregational: who makes decisions in the church. The features of each system, the texts they cite, and their strengths and cautions."
 unit: church-teaching
 order: 8
 minutes: 8

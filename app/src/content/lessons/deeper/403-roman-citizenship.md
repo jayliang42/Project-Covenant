@@ -3,8 +3,8 @@ title:
   zh: "罗马公民：保罗说“我生来就是”"
   en: "Roman citizenship: Paul said, “I was born a Roman”"
 summary:
-  zh: "保罗是犹太人，也是罗马公民。在腓立比，他和西拉没有定罪就被公开鞭打；在耶路撒冷，兵丁要鞭打拷问他，他问：“人是罗马人，又没有定罪，你们就鞭打他，有这个例吗？”后来他上告于凯撒，被送到罗马。本课介绍罗马公民的身份和权利，看保罗怎样使用这个身份，也看他说的“我们却是天上的国民”。"
-  en: "Paul was a Jew and also a Roman citizen. In Philippi he and Silas were publicly beaten without a trial; in Jerusalem, when soldiers were about to flog and question him, he asked, “Is it lawful for you to scourge a man who is a Roman, and not found guilty?” Later he appealed to Caesar and was sent to Rome. This lesson introduces Roman citizenship and its rights, looks at how Paul used his status, and considers his words, “For our citizenship is in heaven.”"
+  zh: "保罗是犹太人，也生来是罗马公民。在腓立比和耶路撒冷，他怎样运用公民的权利，这对他的宣教有什么影响。"
+  en: "Paul was a Jew and a Roman citizen by birth. How he used his rights in Philippi and Jerusalem, and how it shaped his mission."
 unit: background
 order: 6
 minutes: 7

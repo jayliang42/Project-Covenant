@@ -3,8 +3,8 @@ title:
   zh: "神的智慧：“深哉，神丰富的智慧和知识！”"
   en: "The wisdom of God: “Oh the depth of the riches both of the wisdom and the knowledge of God!”"
 summary:
-  zh: "圣经说，耶和华“以智慧立地”，他所造的“都是你用智慧造成的”。约伯问：“智慧有何处可寻？”保罗说，被钉十字架的基督“总为神的能力，神的智慧”。神的智慧在于他知道什么是最好的目的，也知道怎样达到它。本课看圣经怎样讲神的智慧，人不明白神的作为时怎样面对，以及怎样向神求智慧。"
-  en: "Scripture says that Yahweh “founded the earth” by wisdom, and that he made all his works “in wisdom.” Job asks, “where will wisdom be found?” Paul says that Christ crucified is “the power of God and the wisdom of God.” God's wisdom means that he knows the best ends and the best way to reach them. This lesson looks at what the Bible says about God's wisdom, how to respond when we do not understand his ways, and how to ask God for wisdom."
+  zh: "耶和华以智慧立地，约伯问智慧在哪里，保罗说被钉十字架的基督是神的智慧。神的智慧和人的智慧有什么不同。"
+  en: "The Lord founded the earth by wisdom, Job asked where wisdom is found, and Paul calls the crucified Christ God's wisdom. How God's wisdom differs from ours."
 unit: doctrine
 order: 8
 minutes: 8

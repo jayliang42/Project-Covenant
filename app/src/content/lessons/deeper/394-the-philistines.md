@@ -3,8 +3,8 @@ title:
   zh: "非利士人：海边的五座城、铁匠和大衮"
   en: "The Philistines: five cities on the coast, blacksmiths, and Dagon"
 summary:
-  zh: "参孙、约柜被掳、大卫和歌利亚，这些故事里都有非利士人。他们大约在主前 12 世纪从爱琴海一带来到迦南南部的沿海平原，住在迦萨、亚实基伦、亚实突、迦特和以革伦五座城。本课介绍历史学者对非利士人的认识，看圣经怎样讲他们的铁匠、他们的神大衮，也看先知怎样说到神对他们的计划。"
-  en: "The Philistines appear in the stories of Samson, the capture of the ark, and David and Goliath. Around the 12th century BC they came from the Aegean region to the southern coastal plain of Canaan and lived in five cities: Gaza, Ashkelon, Ashdod, Gath, and Ekron. This lesson introduces what historians know about the Philistines, looks at what the Bible says about their blacksmiths and their god Dagon, and sees what the prophets said about God's plans for them."
+  zh: "参孙、约柜被掳、大卫和歌利亚的故事里都有非利士人。他们从哪里来，海边的五座城、铁器和大衮神，以及考古发现。"
+  en: "The Philistines appear in the stories of Samson, the captured ark and Goliath. Where they came from, their five coastal cities, iron and the god Dagon, and archaeological finds."
 unit: background
 order: 2
 minutes: 7

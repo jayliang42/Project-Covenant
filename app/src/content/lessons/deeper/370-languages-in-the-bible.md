@@ -3,8 +3,8 @@ title:
   zh: "圣经时代的语言：希伯来文、亚兰文、希腊文和拉丁文"
   en: "Languages in Bible times: Hebrew, Aramaic, Greek, and Latin"
 summary:
-  zh: "耶稣的十字架上方，名号是用希伯来、罗马、希腊三样文字写的。圣经时代的人常常生活在几种语言之间：旧约主要用希伯来文写成，有几段用亚兰文；新约用希腊文写成，却保留了几句耶稣说的亚兰话，比如“大利大，古米”。本课介绍这几种语言，说明新约里的“希伯来话”有几种理解，也看看这对我们读圣经有什么帮助。"
-  en: "Above Jesus' cross, the title was written in Hebrew, Latin, and Greek. People in Bible times often lived among several languages: the Old Testament was written mainly in Hebrew, with some passages in Aramaic; the New Testament was written in Greek, yet it keeps a few of Jesus' Aramaic words, such as “Talitha cumi.” This lesson introduces these languages, explains several ways of understanding the “Hebrew language” in the New Testament, and looks at how this helps us read the Bible."
+  zh: "十字架上的名号用希伯来、罗马、希腊三种文字写成。旧约主要用希伯来文，有几段亚兰文，新约用希腊文。圣经时代的语言。"
+  en: "The sign on the cross was written in Hebrew, Latin and Greek. The Old Testament is mainly Hebrew with some Aramaic, and the New Testament is Greek. Languages of the Bible world."
 unit: background
 order: 9
 minutes: 7

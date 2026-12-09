@@ -3,8 +3,8 @@ title:
   zh: "炼狱：各传统怎样看死后的洁净"
   en: "Purgatory: how the traditions view purification after death"
 summary:
-  zh: "信徒死后到身体复活之前，会经历什么？天主教会教导“炼狱”：在神恩典中去世、却还没有完全洁净的人，死后要经过洁净，才能进入天国。东正教为去世的人祷告，但不用“炼狱”这个说法。新教改革家拒绝炼狱的教导，强调基督一次献祭已经足够。本课介绍三种看法和各自引用的经文，也看各方共同相信的事。"
-  en: "What do believers experience between death and the resurrection of the body? The Catholic Church teaches “purgatory”: those who die in God's grace but are not yet fully purified undergo purification after death before entering heaven. The Orthodox pray for the departed but do not use the term “purgatory.” The Protestant Reformers rejected the teaching of purgatory, stressing that Christ's one sacrifice is sufficient. This lesson presents the three views and the scriptures each cites, and looks at what they hold in common."
+  zh: "天主教教导炼狱，东正教为去世的人祷告却不用这个词，新教多数不接受。死后的洁净，各传统的看法和根据。"
+  en: "Catholics teach purgatory, the Orthodox pray for the departed without using the term, and most Protestants reject it. Purification after death: views and grounds across traditions."
 unit: church-teaching
 order: 15
 minutes: 8

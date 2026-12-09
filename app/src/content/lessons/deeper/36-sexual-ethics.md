@@ -3,8 +3,8 @@ title:
   zh: "性伦理：教会共同的教导和今天的分歧"
   en: "Sexual ethics: common teaching and today's disagreements"
 summary:
-  zh: "圣经把性看作神的好创造，并把它放在婚姻里。本课先介绍各教会历来共同的教导，再分别介绍在避孕和同性关系这两个问题上，各教会今天的不同立场和理由。"
-  en: "The Bible treats sex as part of God's good creation and places it within marriage. This lesson first introduces the teaching the churches have historically shared, and then sets out the differing positions and reasons of churches today on contraception and on same-sex relationships."
+  zh: "圣经把性看作神的好创造，放在婚姻里。各教会历来共同的教导，以及在避孕和同性关系上今天的不同立场和理由。"
+  en: "Scripture treats sex as God's good creation, set within marriage. The churches' shared historic teaching, and today's differing positions and reasons on contraception and same-sex relationships."
 unit: ethics
 order: 3
 minutes: 11

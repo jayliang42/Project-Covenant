@@ -3,8 +3,8 @@ title:
   zh: "怎样读旧约的叙事和律法"
   en: "How to read Old Testament narrative and law"
 summary:
-  zh: "旧约大约一半是叙事，另有不少是律法。叙事常常只记事、不评论；律法写给古代以色列，今天的基督徒怎样用，各传统看法不同。本课介绍读这两种文体的方法，并把几种关于律法的主要看法并排介绍。"
-  en: "About half the Old Testament is narrative, and much of the rest is law. Narrative often reports without commenting, and the law was given to ancient Israel, so traditions differ on how Christians today should use it. This lesson introduces ways to read both kinds of writing and sets the main views on the law side by side."
+  zh: "旧约约一半是叙事，另有许多律法。叙事常常只记事不评论，律法写给古代以色列。读这两种文体的方法，以及各传统的看法。"
+  en: "About half the Old Testament is narrative, with much law besides. Narrative often reports without comment, and the law was given to ancient Israel. How to read both, and how traditions differ."
 unit: how-to-read
 order: 2
 minutes: 10

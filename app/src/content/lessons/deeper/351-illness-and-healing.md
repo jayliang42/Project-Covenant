@@ -3,8 +3,8 @@ title:
   zh: "圣经时代的疾病和医治：医生、膏油和“大麻风”"
   en: "Illness and healing in Bible times: physicians, oil, and “leprosy”"
 summary:
-  zh: "圣经时代的人也会生病。他们有医生，也用一些简单的方法治病：无花果饼贴疮，用油和酒倒在伤处。圣经里译作“大麻风”的病，和今天医学上的麻风病不完全一样。生病的人常常被隔离，也承受羞辱。耶稣却伸手摸长大麻风的人。本课介绍圣经时代的疾病和医治，也看圣经怎样看待医生和祷告。"
-  en: "People in Bible times fell ill too. They had physicians and used simple remedies: a cake of figs laid on a boil, oil and wine poured on wounds. The disease translated “leprosy” in many Bibles is not the same as what medicine calls leprosy today. The sick were often isolated and bore shame, yet Jesus reached out and touched a man with leprosy. This lesson introduces illness and healing in Bible times and how Scripture views both physicians and prayer."
+  zh: "圣经时代的人也看医生，用无花果饼贴疮、用油和酒处理伤口；“大麻风”也不完全等于今天的麻风病。疾病和医治的背景。"
+  en: "People in Bible times saw physicians, used fig poultices and treated wounds with oil and wine, and biblical “leprosy” is not identical to the modern disease. Background on illness and healing."
 unit: background-daily
 order: 10
 minutes: 6

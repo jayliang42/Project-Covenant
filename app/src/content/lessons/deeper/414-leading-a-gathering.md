@@ -3,8 +3,8 @@ title:
   zh: "怎样主持一次聚会：预备、次序和祝福"
   en: "How to lead a gathering: preparation, order, and blessing"
 summary:
-  zh: "小组、团契或主日聚会，常常需要有人主持：开始时欢迎大家，带领唱诗、读经、祷告，介绍讲员，最后祝福散会。保罗说：“凡事都当造就人”，“凡事都要规规矩矩地按着次序行”。本课介绍主持聚会的一些实际做法：会前怎样预备，聚会的次序怎样安排，怎样让新朋友也跟得上，以及怎样用祝福结束。"
-  en: "Small groups, fellowships, and Sunday services often need someone to lead: welcoming everyone at the start, guiding singing, Scripture reading, and prayer, introducing the speaker, and closing with a blessing. Paul says, “Let all things be done to build each other up,” and, “Let all things be done decently and in order.” This lesson offers practical guidance for leading a gathering: how to prepare beforehand, how to order the meeting, how to help newcomers follow along, and how to close with a blessing."
+  zh: "欢迎、唱诗、读经、祷告、介绍讲员、祝福散会：怎样主持一次聚会，使凡事造就人、规规矩矩地按次序。"
+  en: "Welcome, songs, Scripture, prayer, introducing the speaker, benediction: how to lead a gathering so that everything builds up and is done in order."
 unit: leading
 order: 8
 minutes: 7

@@ -3,8 +3,8 @@ title:
   zh: "婚姻、离婚和再婚：各传统的教导"
   en: "Marriage, divorce, and remarriage: what the traditions teach"
 summary:
-  zh: "耶稣对婚姻和离婚说过很重的话。各教会都看重婚姻的终身盟约，但在“什么情况下可以离婚、离婚后能否再婚”上，天主教、东正教和新教的教导差别很大。本课逐一介绍。"
-  en: "Jesus spoke weighty words about marriage and divorce. Every church values marriage as a lifelong covenant, yet Catholic, Orthodox, and Protestant teaching differ widely on when divorce is permitted and whether remarriage is possible. This lesson sets out each."
+  zh: "各教会都看重婚姻的终身盟约，但对什么情况下可以离婚、离婚后能否再婚，天主教、东正教和新教的教导差别很大。"
+  en: "All churches value marriage as a lifelong covenant, but Catholic, Orthodox and Protestant teaching differs widely on when divorce is allowed and whether remarriage is possible."
 unit: ethics
 order: 2
 minutes: 10

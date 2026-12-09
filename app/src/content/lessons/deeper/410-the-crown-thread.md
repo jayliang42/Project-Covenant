@@ -3,8 +3,8 @@ title:
   zh: "冠冕的主线：从“荣耀尊贵为冠冕”到荆棘冠冕和生命的冠冕"
   en: "The crown thread: from “crowned with glory and honor” to the crown of thorns and the crown of life"
 summary:
-  zh: "诗篇说，神赐人“荣耀尊贵为冠冕”；人犯罪以后，地长出荆棘和蒺藜。耶稣受审时，兵丁用荆棘编做冠冕戴在他头上。希伯来书说，耶稣“因为受死的苦，就得了尊贵荣耀为冠冕”。新约应许忠心的人要得“生命的冠冕”，启示录里的长老却把冠冕放在宝座前。本课顺着冠冕这条主线，看荣耀怎样经过十字架。"
-  en: "A psalm says that God “crowned him with glory and honor”; after humanity sinned, the ground brought forth thorns and thistles. At Jesus' trial, soldiers braided a crown of thorns and put it on his head. Hebrews says that Jesus, “because of the suffering of death,” was “crowned with glory and honor.” The New Testament promises the faithful “the crown of life,” yet in Revelation the elders throw their crowns before the throne. This lesson follows the thread of the crown to see how glory comes through the cross."
+  zh: "神赐人荣耀尊贵为冠冕，兵丁给耶稣戴上荆棘冠冕，他因受死的苦得了尊贵荣耀，又应许忠心的人得生命的冠冕。冠冕的主线。"
+  en: "God crowned humanity with glory and honor, soldiers crowned Jesus with thorns, he was crowned through suffering, and he promises faithful ones the crown of life. The crown thread."
 unit: images-4
 order: 12
 minutes: 7

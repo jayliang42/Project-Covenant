@@ -3,8 +3,8 @@ title:
   zh: "神的怜悯：有怜悯有恩典，不轻易发怒"
   en: "The mercy of God: merciful and gracious, slow to anger"
 summary:
-  zh: "神在西奈山向摩西宣告自己的名：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实。”这句话在旧约里一再被引用，连不愿意尼尼微人得救的约拿也引用它。神的怜悯和他的公义并不冲突；他不以有罪的为无罪，却在基督里赦免悔改的人。本课从几段经文看神的怜悯，也看神怎样要他的子民同样怜悯人。"
-  en: "At Mount Sinai God proclaimed his name to Moses: “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth.” These words are quoted again and again in the Old Testament, even by Jonah, who did not want Nineveh to be spared. God's mercy does not conflict with his justice; he does not clear the guilty, yet in Christ he forgives those who repent. This lesson looks at God's mercy through several passages, and at how God calls his people to be merciful in the same way."
+  zh: "神在西奈山宣告自己是有怜悯有恩典的神，这句话在旧约里一再被引用，连约拿也引用它。神的怜悯和我们的回应。"
+  en: "At Sinai God proclaimed himself merciful and gracious, words echoed throughout the Old Testament, even by Jonah. God's mercy and our response."
 unit: doctrine
 order: 7
 minutes: 8

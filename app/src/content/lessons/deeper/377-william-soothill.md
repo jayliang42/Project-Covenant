@@ -3,8 +3,8 @@ title:
   zh: "苏慧廉：在温州学方言、译圣经的宣教士"
   en: "William Soothill: the missionary who learned the Wenzhou dialect and translated the Bible"
 summary:
-  zh: "苏慧廉（William Edward Soothill，1861–1935）生在英格兰的哈利法克斯，1882 年作为循道宗的宣教士来到浙江温州。他接手的教会只有大约三十个会友。他学会了难懂的温州话，为温州方言设计了一套罗马字拼音，1902 年把新约译成温州话。他在温州办医院、学校，帮助人戒鸦片，前后在中国服事了二十多年；回英国以后在牛津大学教中文。"
-  en: "William Edward Soothill (1861–1935) was born in Halifax, England, and came to Wenzhou in Zhejiang in 1882 as a Methodist missionary. The church he took over had about thirty members. He learned the difficult Wenzhou dialect, devised a romanized script for it, and in 1902 translated the New Testament into the Wenzhou dialect. He founded hospitals and schools in Wenzhou and helped people break free from opium, serving in China for well over twenty years; after returning to England he taught Chinese at Oxford."
+  zh: "苏慧廉 1882 年来到温州，学会了难懂的温州话，用温州话翻译圣经，又办学校和医院。一位扎根地方的宣教士。"
+  en: "William Soothill came to Wenzhou in 1882, mastered its difficult dialect, translated Scripture into it, and founded schools and a hospital. A missionary rooted in one place."
 unit: history-china
 order: 11
 minutes: 7

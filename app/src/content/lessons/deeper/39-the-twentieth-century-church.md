@@ -3,8 +3,8 @@ title:
   zh: "20 世纪的教会：五旬节运动、合一运动和南方的增长"
   en: "The church in the twentieth century: Pentecostalism, ecumenism, and growth in the South"
 summary:
-  zh: "20 世纪的教会有几件大事：五旬节运动从洛杉矶传遍世界；普世教会协会成立；天主教召开第二次梵蒂冈大公会议；福音派在洛桑聚会。到 2010 年，世界上大多数基督徒已经住在欧洲和北美以外。"
-  en: "Several major developments shaped the twentieth-century church: Pentecostalism spread from Los Angeles across the world; the World Council of Churches was founded; the Catholic Church held the Second Vatican Council; and evangelicals met at Lausanne. By 2010 most of the world's Christians lived outside Europe and North America."
+  zh: "五旬节运动、普世教会协会、第二次梵蒂冈大公会议、洛桑大会，以及基督徒人口重心移到南方。二十世纪教会的几件大事。"
+  en: "Pentecostalism, the World Council of Churches, the Second Vatican Council, Lausanne, and Christianity's shift to the global South. Major developments in the twentieth-century church."
 unit: history-mission
 order: 9
 minutes: 9

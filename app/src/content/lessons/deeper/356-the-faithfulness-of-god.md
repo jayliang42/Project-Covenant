@@ -3,8 +3,8 @@ title:
   zh: "神的信实：他应许的，一句也没有落空"
   en: "The faithfulness of God: not one of his promises has failed"
 summary:
-  zh: "圣经一再说神是“信实的神”。他向爱他的人守约直到千代；他说话必定成就，“神非人，必不致说谎”；约书亚回头看说，耶和华应许的话“一句也没有落空”。新约说，即使我们失信，他仍是可信的；我们认罪，他是信实的，必要赦免。本课看圣经怎样讲神的信实，以及这对我们的祷告、试探和盼望有什么意义。"
-  en: "Scripture repeatedly calls God “the faithful God.” He keeps covenant with those who love him to a thousand generations; what he says, he does, for “God is not a man, that he should lie”; and looking back, Joshua said that nothing of Yahweh's good promises had failed. The New Testament says that even if we are faithless, he remains faithful, and that if we confess our sins, he is faithful to forgive. This lesson looks at how Scripture speaks of God's faithfulness and what it means for our prayers, temptations, and hope."
+  zh: "神向爱他的人守约直到千代，他说话必定成就，约书亚说神应许的一句也没有落空。神的信实，和我们怎样倚靠它。"
+  en: "God keeps covenant to a thousand generations, his word always comes true, and Joshua said not one promise failed. God's faithfulness, and how we rely on it."
 unit: doctrine
 order: 4
 minutes: 6

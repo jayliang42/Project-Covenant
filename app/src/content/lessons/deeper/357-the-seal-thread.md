@@ -3,8 +3,8 @@ title:
   zh: "印的主线：从法老的戒指到“受了所应许的圣灵为印记”"
   en: "The seal thread: from Pharaoh's ring to “sealed with the promised Holy Spirit”"
 summary:
-  zh: "古时的人用刻了名字的印章或戒指在文件上盖印，表示权柄、归属和不可更改。法老把打印的戒指戴在约瑟手上；王用戒指盖印的谕旨，人不能废除；耶利米买地时把地契封缄。新约说，信徒“受了所应许的圣灵为印记”；启示录里，神的仆人额上有印，只有被杀的羔羊配揭开书卷的七印。本课顺着“印”这条主线读圣经。"
-  en: "In ancient times people used seals or signet rings engraved with names to stamp documents, signifying authority, ownership, and permanence. Pharaoh put his signet ring on Joseph's hand; a decree sealed with the king's ring could not be reversed; Jeremiah sealed the deed when he bought a field. The New Testament says believers “were sealed with the promised Holy Spirit”; in Revelation God's servants are sealed on their foreheads, and only the Lamb who was slain is worthy to open the scroll's seven seals. This lesson follows the thread of the seal through Scripture."
+  zh: "印表示权柄、归属和不可更改：法老给约瑟的戒指、王的谕旨、耶利米的地契，到信徒受了圣灵为印记。印的主线。"
+  en: "Seals marked authority, ownership and permanence: Pharaoh's ring for Joseph, a king's decree, Jeremiah's deed, and believers sealed with the Spirit. The seal thread."
 unit: images-4
 order: 7
 minutes: 7

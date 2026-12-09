@@ -3,8 +3,8 @@ title:
   zh: "蛇的主线：从伊甸园的古蛇到“人子也必照样被举起来”"
   en: "The serpent thread: from the ancient serpent in Eden to “even so must the Son of Man be lifted up”"
 summary:
-  zh: "圣经第一次说到蛇，是在伊甸园里：蛇引诱女人怀疑神的话，神就说，女人的后裔要伤蛇的头。后来，摩西在旷野挂起铜蛇，被咬的人一望就活了；耶稣说：“摩西在旷野怎样举蛇，人子也必照样被举起来。”启示录说，那古蛇就是魔鬼，最后要被捆绑。本课顺着这条主线，看神怎样胜过那欺骗人的。"
-  en: "The Bible first mentions the serpent in the garden of Eden: the serpent led the woman to doubt God's word, and God said that the woman's offspring would bruise the serpent's head. Later Moses lifted up a bronze serpent in the wilderness, and whoever was bitten looked at it and lived. Jesus said, “As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up.” Revelation says that the ancient serpent is the devil, who will finally be bound. This lesson follows this thread to see how God overcomes the deceiver."
+  zh: "伊甸园的蛇、女人的后裔伤蛇的头、旷野的铜蛇，到“人子也必照样被举起来”和启示录的古蛇。蛇的主线。"
+  en: "The serpent in Eden, the promise that the woman's offspring would crush it, the bronze serpent, “so must the Son of Man be lifted up,” and the ancient serpent of Revelation. The serpent thread."
 unit: images-4
 order: 10
 minutes: 8

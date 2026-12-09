@@ -3,8 +3,8 @@ title:
   zh: "神的公义：审判全地的主岂不行公义吗？"
   en: "The justice of God: shall not the Judge of all the earth do right?"
 summary:
-  zh: "亚伯拉罕为所多玛求情时问：“审判全地的主岂不行公义吗？”圣经说，神“所行的无不公平”，“公义和公平是你宝座的根基”。神的公义包括他自己行事正直，也包括他看顾受欺压的人、审判恶，并且要他的子民行公义。十字架同时显明了神的公义和恩典。本课从几段经文看神的公义，也谈恶人亨通、受冤屈的时候我们可以怎样面对。"
-  en: "When Abraham interceded for Sodom he asked, “Shouldn’t the Judge of all the earth do right?” Scripture says that “all his ways are just” and that “Righteousness and justice are the foundation of your throne.” God's justice includes his own upright dealing, his care for the oppressed, his judgment of evil, and his call for his people to act justly. The cross shows God's justice and his grace together. This lesson looks at several passages on God's justice, and at how we can respond when the wicked prosper or when we are wronged."
+  zh: "“审判全地的主岂不行公义吗？”神自己行事正直，也为受欺压的人伸冤，在十字架上同时显出公义和怜悯。神的公义。"
+  en: "“Shall not the Judge of all the earth do right?” God acts justly himself, defends the oppressed, and at the cross shows both justice and mercy. The justice of God."
 unit: doctrine
 order: 5
 minutes: 8

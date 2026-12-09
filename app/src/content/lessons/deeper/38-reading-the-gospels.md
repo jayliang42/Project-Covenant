@@ -3,8 +3,8 @@ title:
   zh: "怎样读四福音"
   en: "How to read the four Gospels"
 summary:
-  zh: "福音书是讲耶稣的古代传记。四卷书讲同一位耶稣，内容有重合，也各有侧重。本课介绍福音书属于什么文体，前三卷书为什么那么相似，以及读福音书的几个方法。"
-  en: "The Gospels are ancient biographies of Jesus. All four tell of the same Jesus, overlapping in content and differing in emphasis. This lesson explains what kind of writing the Gospels are, why the first three are so alike, and some ways to read them."
+  zh: "福音书是讲耶稣的古代传记，四卷各有侧重。福音书的文体，前三卷为什么那么相似，以及读福音书的几个方法。"
+  en: "The Gospels are ancient biographies of Jesus, each with its own emphasis. Their genre, why the first three are so alike, and several ways to read them."
 unit: how-to-read
 order: 7
 minutes: 9

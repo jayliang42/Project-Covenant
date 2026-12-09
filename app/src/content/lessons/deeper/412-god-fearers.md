@@ -3,8 +3,8 @@ title:
   zh: "敬畏神的外邦人：哥尼流、吕底亚和会堂里的“敬拜神的人”"
   en: "God-fearing Gentiles: Cornelius, Lydia, and the “worshipers of God” in the synagogue"
 summary:
-  zh: "使徒行传里常常提到一群“敬畏神的人”或“敬拜神的人”：百夫长哥尼流、卖紫色布的吕底亚、住在会堂隔壁的提多犹士都。他们不是犹太人，却相信以色列的神，常到会堂听经。学者一般称他们为“敬畏神者”。本课介绍这群人，看他们在福音传到外邦人的过程中扮演了什么角色。"
-  en: "Acts often mentions people who “feared God” or “worshiped God”: the centurion Cornelius, Lydia the seller of purple, and Titius Justus, whose house was next to the synagogue. They were not Jews, yet they believed in the God of Israel and often went to the synagogue to hear the Scriptures. Scholars usually call them “God-fearers.” This lesson introduces these people and looks at the part they played as the gospel spread to the Gentiles."
+  zh: "哥尼流、吕底亚和会堂里“敬拜神的人”不是犹太人，却相信以色列的神。他们在福音传给外邦人时的角色。"
+  en: "Cornelius, Lydia and the synagogue's “God-fearers” were Gentiles who believed in Israel's God. Their role as the gospel reached the Gentiles."
 unit: background-worship
 order: 4
 minutes: 7

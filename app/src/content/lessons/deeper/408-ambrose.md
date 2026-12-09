@@ -3,8 +3,8 @@ title:
   zh: "安波罗修：米兰的主教、诗歌和一位悔罪的皇帝"
   en: "Ambrose: bishop of Milan, hymns, and an emperor who did penance"
 summary:
-  zh: "安波罗修（约 339–397）原本是罗马帝国在米兰一带的地方长官。374 年，米兰的百姓拥立他作主教，那时他还没有受洗，八天之内从平信徒成了主教。他讲道、写诗歌，拒绝把教堂交给阿里乌派；年轻的奥古斯丁在米兰听他讲道，后来由他施洗。390 年，皇帝狄奥多西在帖撒罗尼迦屠杀百姓，安波罗修要求皇帝公开悔罪。"
-  en: "Ambrose (c. 339–397) was originally a Roman governor based in Milan. In 374 the people of Milan acclaimed him as their bishop; he was not yet baptized, and within eight days he went from layman to bishop. He preached, wrote hymns, and refused to hand over a church to the Arians; the young Augustine heard him preach in Milan and was later baptized by him. In 390, after Emperor Theodosius carried out a massacre in Thessalonica, Ambrose required the emperor to do public penance."
+  zh: "米兰长官安波罗修还没受洗就被百姓拥立为主教，讲道、写诗歌，要求屠城的皇帝公开悔罪，奥古斯丁在他那里受洗。"
+  en: "Ambrose, governor at Milan, was acclaimed bishop before he was baptized; he preached, wrote hymns, required a penitent emperor to repent publicly after a massacre, and baptized Augustine."
 unit: church-history
 order: 12
 minutes: 7
