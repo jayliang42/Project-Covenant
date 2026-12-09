@@ -3,8 +3,8 @@ title:
   zh: "读诗篇 8 篇：人算什么，你竟顾念他？"
   en: "Reading Psalm 8: what is man, that you think of him?"
 summary:
-  zh: "“我观看你指头所造的天，并你所陈设的月亮星宿，便说：人算什么，你竟顾念他？”诗篇 8 篇的诗人仰望夜空，觉得人很渺小；可是他又说，神赐人荣耀尊贵为冠冕，派人管理神手所造的。这篇诗开头和结尾是同一句赞美。希伯来书引用它来讲耶稣。本课一段一段地读这篇诗，看人在宇宙中的位置。"
-  en: "“When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained; what is man, that you think of him?” The psalmist of Psalm 8 looks up at the night sky and feels how small human beings are; yet he also says that God has crowned them with glory and honor and made them rulers over the works of his hands. The psalm begins and ends with the same words of praise. Hebrews quotes it to speak of Jesus. This lesson reads the psalm section by section and considers the place of human beings in the universe."
+  zh: "“我观看你指头所造的天，并你所陈设的月亮星宿，便说：人算什么，你竟顾念他？”诗篇 8 篇的诗人仰望夜空，觉得人很渺小；可是他又说，神赐人荣耀尊贵为冠冕，派人管理神手所造的。这篇诗开头和结尾是同一句赞美。希伯来书引用它来讲耶稣。"
+  en: "“When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained; what is man, that you think of him?” The psalmist of Psalm 8 looks up at the night sky and feels how small human beings are; yet he also says that God has crowned them with glory and honor and made them rulers over the works of his hands. The psalm begins and ends with the same words of praise. Hebrews quotes it to speak of Jesus."
 unit: read-psalms-3
 order: 8
 minutes: 6
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "耶和华─我们的主啊，你的名在全地何其美！"
       en: "Yahweh, our Lord, how majestic is your name in all the earth!"
+before: { zh: "第 8 篇是大卫的诗，一首赞美创造的诗，开头和结尾用同一句话包住全篇：“耶和华我们的主啊，你的名在全地何其美！”中间三段：2 节婴孩的口，3–4 节星空和人的渺小，5–8 节人被赐予的尊荣。", en: "Psalm 8, a psalm of David, praises creation. The same line frames the whole: “Yahweh, our Lord, how majestic is your name in all the earth!” In between are three parts: the mouths of infants in verse 2, the night sky and human smallness in verses 3–4, and the honor given to humans in verses 5–8." }
+study:
+  observe:
+    - { zh: "诗人看见什么，就问“人算什么”（3–4 节）？", en: "What did the psalmist see that made him ask, “What is man?” (verses 3–4)" }
+    - { zh: "神给了人怎样的地位和职责（5–8 节）？", en: "What position and task did God give people (verses 5–8)?" }
+  interpret:
+    - { zh: "人既渺小又尊贵，这两点怎样同时成立？", en: "How can humans be both small and honored?" }
+    - { zh: "希伯来书 2:6-9 用这篇讲耶稣。为什么？", en: "Why does Hebrews 2:6-9 apply this psalm to Jesus?" }
+  apply:
+    - { zh: "你最近一次仰望星空、想到神，是什么时候？", en: "When did you last look at the night sky and think of God?" }
+    - { zh: "神让人“管理”他手所造的。你怎样对待受造的世界？", en: "God made people rulers over his works. How do you treat the created world?" }
+hard:
+  q: { zh: "“管理”（6 节）是否给人随意使用自然的权力？", en: "Does “ruler over the works of your hands” (verse 6) give people license to use nature as they please?" }
+  a: { zh: "许多解经者认为，这里的“管理”是代表神看守，像创世记 2:15 说“修理看守”那园子，是带着责任的托付。诗篇 8 篇开头和结尾都是赞美神的名，提醒人管理是为了荣耀神。基督徒对环境议题的具体看法不同，但大多同意：受造界属于神（诗 24:1），人要按神的心意照顾它。", en: "Many interpreters understand this rule as stewardship on God's behalf, like Genesis 2:15, where the man is put in the garden “to cultivate and keep it,” a trust with responsibility. Psalm 8 begins and ends in praise of God's name, a reminder that ruling is for God's glory. Christians differ on specific environmental questions, but most agree that creation belongs to God (Psalm 24:1) and that people are to care for it according to his will." }
 reflect:
   - { zh: "找一个晚上看看星空，或者看一张星空的照片。读诗篇 8:3-4，你有什么感受？", en: "Look at the night sky one evening, or at a photograph of the stars. As you read Psalm 8:3-4, what do you feel?" }
   - { zh: "神派人“管理你手所造的”。你可以怎样照顾身边的受造之物？", en: "God made people “ruler over the works of your hands.” How could you care for the created things around you?" }
 check:
-  - q: { zh: "诗篇 8 篇的开头和结尾是哪一句？", en: "What words open and close Psalm 8?" }
+  - q: { zh: "诗篇 8 篇开头和结尾的一句是什么？", en: "What line opens and closes Psalm 8?" }
     options:
-      - { zh: "耶和华─我们的主啊，你的名在全地何其美！", en: "Yahweh, our Lord, how majestic is your name in all the earth!" }
-      - { zh: "神啊，求你鉴察我", en: "Search me, God" }
-      - { zh: "耶和华是我的牧者", en: "Yahweh is my shepherd" }
+      - { zh: "你的名在全地何其美", en: "How majestic is your name in all the earth" }
+      - { zh: "耶和华是我的牧者", en: "The Lord is my shepherd" }
+      - { zh: "你们要赞美耶和华", en: "Praise the Lord" }
     answer: 0
     explain: { zh: "见诗篇 8:1, 9。", en: "See Psalm 8:1, 9." }
-  - q: { zh: "希伯来书 2 章引用诗篇 8 篇，说我们现在看见谁“得了尊贵荣耀为冠冕”？", en: "Quoting Psalm 8, whom does Hebrews 2 say we now see “crowned with glory and honor”?" }
+  - q: { zh: "诗人看见什么，问“人算什么”？", en: "What did the psalmist see before asking, “What is man?”" }
     options:
-      - { zh: "耶稣", en: "Jesus" }
-      - { zh: "天使", en: "The angels" }
-      - { zh: "君王", en: "Kings" }
+      - { zh: "天、月亮和星宿", en: "The heavens, moon and stars" }
+      - { zh: "大海", en: "The sea" }
+      - { zh: "圣殿", en: "The temple" }
     answer: 0
-    explain: { zh: "见希伯来书 2:9。", en: "See Hebrews 2:9." }
+    explain: { zh: "见诗篇 8:3-4。", en: "See Psalm 8:3-4." }
+  - q: { zh: "神叫人管理什么？", en: "Over what did God make people rulers?" }
+    options:
+      - { zh: "他手所造的", en: "The works of his hands" }
+      - { zh: "其他民族", en: "Other nations" }
+      - { zh: "天使", en: "Angels" }
+    answer: 0
+    explain: { zh: "见诗篇 8:6。", en: "See Psalm 8:6." }
 ---
 
 ## 你的名在全地何其美 | How majestic is your name
@@ -74,5 +95,5 @@ Hebrews quotes Psalm 8 and then says, “But now we don’t see all things subje
 如今我们还看不见万物都服人。希伯来书说，耶稣成了人，经过受死的苦，先得了诗篇 8 篇所说的尊贵荣耀。保罗也引用这篇诗讲基督的复活：“神叫万物都服在他的脚下”（林前 15:27）。<br>
 We do not yet see all things subject to humankind. Hebrews says that Jesus became human and, through the suffering of death, was the first to receive the glory and honor Psalm 8 describes. Paul also quotes this psalm in speaking of Christ's resurrection: “He put all things in subjection under his feet” (1 Corinthians 15:27).
 
-“我的价值从哪里来？”一课讲人的价值，“形像主线：从“照着神的形像”到“变成主的形状””一课顺着圣经看神的形像，“受造的世界：管理、看守和顾惜”一课讲人怎样照管受造之物。<br>
+“我的价值从哪里来？”一课讲人的价值，“形像主线：从“照着神的形像”到“变成主的形状””一课顺着圣经看神的形像，<br>
 The lesson on where our worth comes from discusses human value, the lesson on the image thread follows the theme of God's image through the Bible, and the lesson on the created world discusses how people are to care for creation.
