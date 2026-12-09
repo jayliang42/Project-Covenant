@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗为什么说初入教的人不可作监督？", en: "Why does Paul say a new convert should not be an overseer?" }
     options:
-      - { zh: "恐怕他自高自大", en: "Lest he become puffed up" }
-      - { zh: "因为他读的书不够多", en: "Because he has not read enough books" }
-      - { zh: "因为他年纪太小", en: "Because he is too young" }
-    answer: 0
-    explain: { zh: "见提摩太前书 3:6。", en: "See 1 Timothy 3:6." }
+      - { zh: "恐怕他不懂律法", en: "Lest he not know the law" }
+      - { zh: "恐怕他年纪太轻", en: "Lest he be too young" }
+      - { zh: "恐怕他自高自大", en: "Lest he become proud" }
+    answer: 2
+    explain: { zh: "提摩太前书 3:6 说：“初入教的不可作监督，恐怕他自高自大，就落在魔鬼所受的刑罚里。”太快给新信徒权柄，容易使人骄傲。", en: "1 Timothy 3:6: an overseer must not be a new convert, lest being puffed up he fall into the devil's condemnation. Giving authority too soon can feed pride." }
   - q: { zh: "保罗对选立执事有什么吩咐？", en: "What did Paul say about appointing deacons?" }
     options:
-      - { zh: "要先受试验，没有可责之处再叫他们作执事", en: "Let them first be tested, and serve if they are blameless" }
-      - { zh: "谁愿意就可以马上作", en: "Anyone willing may serve at once" }
-      - { zh: "只看他们有没有钱", en: "Look only at whether they have money" }
-    answer: 0
-    explain: { zh: "见提摩太前书 3:10。", en: "See 1 Timothy 3:10." }
+      - { zh: "由最富有的家庭推荐人选", en: "Let wealthy families nominate them" }
+      - { zh: "先受试验，没有可责之处再作执事", en: "Test them first; let them serve if blameless" }
+      - { zh: "谁愿意服事就可以马上上任", en: "Anyone willing may start at once" }
+    answer: 1
+    explain: { zh: "提摩太前书 3:10 说：“这等人也要先受试验，若没有可责之处，然后叫他们作执事。”品格要先在生活里被看见，然后才委任。", en: "1 Timothy 3:10: “Let them also first be tested; then let them serve if they are blameless.” Character should be seen in life before appointment." }
 ---
 
 ## 一份以品格为主的清单 | A list mostly about character

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "“以马内利”是什么意思？", en: "What does “Immanuel” mean?" }
     options:
+      - { zh: "神必看顾", en: "God will provide" }
       - { zh: "神与我们同在", en: "God with us" }
-      - { zh: "神是牧者", en: "God is shepherd" }
-      - { zh: "神是磐石", en: "God is a rock" }
-    answer: 0
-    explain: { zh: "见马太福音 1:23。", en: "See Matthew 1:23." }
+      - { zh: "神是我的帮助", en: "God is my help" }
+    answer: 1
+    explain: { zh: "马太福音 1:23 引用以赛亚书 7:14，说人要称他的名为以马内利，“以马内利翻出来就是‘神与我们同在’”。马太福音结尾耶稣说：“我就常与你们同在，直到世界的末了”（28:20）。", en: "Matthew 1:23 quotes Isaiah 7:14: they will call his name Immanuel, “which is, being interpreted, ‘God with us.’” Matthew ends with Jesus saying, “I am with you always, even to the end of the age” (28:20)." }
   - q: { zh: "摩西对神说，若神不亲自同去，他就怎样？", en: "What did Moses say if God's presence would not go with them?" }
     options:
-      - { zh: "不要把我们从这里领上去", en: "Don't carry us up from here" }
-      - { zh: "我们自己走", en: "We will go by ourselves" }
-      - { zh: "我们回埃及", en: "We will go back to Egypt" }
+      - { zh: "就不要把我们从这里领上去", en: "Then do not lead us up from here" }
+      - { zh: "那我们就自己去迦南", en: "Then we will go on alone" }
+      - { zh: "那就让天使带领我们", en: "Then let an angel lead us" }
     answer: 0
-    explain: { zh: "见出埃及记 33:15。", en: "See Exodus 33:15." }
+    explain: { zh: "神说要差使者领路，自己却不同去（出 33:2-3）。摩西说：“你若不亲自和我同去，就不要把我们从这里领上去”（33:15）。他宁可留在旷野，也不愿没有神同在的应许之地。", en: "God offered to send an angel but not go himself (Exodus 33:2-3). Moses said, “If your presence doesn’t go with me, don’t carry us up from here” (33:15). He would rather stay than enter the land without God." }
 ---
 
 ## 神充满天地 | God fills heaven and earth

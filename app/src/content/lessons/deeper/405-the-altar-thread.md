@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "洪水以后，挪亚做了什么？", en: "What did Noah do after the flood?" }
     options:
-      - { zh: "为耶和华筑了一座坛", en: "He built an altar to Yahweh" }
-      - { zh: "建了一座城", en: "He built a city" }
-      - { zh: "造了一条新船", en: "He built a new boat" }
-    answer: 0
-    explain: { zh: "见创世记 8:20。", en: "See Genesis 8:20." }
+      - { zh: "在地上种了葡萄园", en: "Planted a vineyard" }
+      - { zh: "为耶和华筑了一座坛", en: "Built an altar to Yahweh" }
+      - { zh: "在山下建了一座城", en: "Built a city below the mountain" }
+    answer: 1
+    explain: { zh: "出方舟以后，“挪亚为耶和华筑了一座坛”，拿洁净的牲畜飞鸟献为燔祭（创 8:20）。耶和华就说，他不再因人的缘故咒诅地（8:21）。种葡萄园是后来的事（9:20）。", en: "After leaving the ark, Noah built an altar to Yahweh and offered clean animals and birds (Genesis 8:20), and Yahweh said he would not curse the ground again because of man (8:21). The vineyard came later (9:20)." }
   - q: { zh: "以赛亚看见撒拉弗用什么沾他的嘴？", en: "What did the seraph touch Isaiah's lips with?" }
     options:
       - { zh: "从坛上取下来的红炭", en: "A live coal from the altar" }
-      - { zh: "一滴膏油", en: "A drop of oil" }
-      - { zh: "一块饼", en: "A piece of bread" }
+      - { zh: "圣殿里的一滴膏油", en: "A drop of anointing oil" }
+      - { zh: "约柜上的一点血", en: "Blood from the ark" }
     answer: 0
-    explain: { zh: "见以赛亚书 6:6-7。", en: "See Isaiah 6:6-7." }
+    explain: { zh: "一个撒拉弗手里拿着从坛上取下来的红炭，沾以赛亚的口，说：“看哪，这炭沾了你的嘴，你的罪孽便除掉，你的罪恶就赦免了”（赛 6:6-7）。然后以赛亚说：“我在这里，请差遣我！”（6:8）", en: "A seraph took a live coal from the altar, touched Isaiah's mouth and said, “Behold, this has touched your lips; and your iniquity is taken away, and your sin forgiven” (Isaiah 6:6-7). Then Isaiah said, “Here I am. Send me!” (6:8)" }
 ---
 
 ## 挪亚和亚伯拉罕的坛 | The altars of Noah and Abraham

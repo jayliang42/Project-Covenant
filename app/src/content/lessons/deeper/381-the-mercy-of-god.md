@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神在西奈山向摩西宣告，他是怎样的神？", en: "At Sinai, how did God describe himself to Moses?" }
     options:
-      - { zh: "有怜悯有恩典，不轻易发怒，有丰盛的慈爱和诚实", en: "Merciful and gracious, slow to anger, abundant in loving kindness and truth" }
-      - { zh: "容易发怒，难以亲近", en: "Quick to anger and hard to approach" }
-      - { zh: "不在乎人的罪", en: "Indifferent to human sin" }
-    answer: 0
-    explain: { zh: "见出埃及记 34:6-7。", en: "See Exodus 34:6-7." }
+      - { zh: "高高在上，不过问人间的事", en: "Far above, uninvolved in human affairs" }
+      - { zh: "有怜悯有恩典，不轻易发怒，有丰盛的慈爱", en: "Merciful, gracious, slow to anger, abounding in love" }
+      - { zh: "严厉公正，一点过犯都不放过", en: "Severe, letting no offense pass" }
+    answer: 1
+    explain: { zh: "耶和华在摩西面前宣告：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实”（出 34:6）。这段话在旧约里多次被引用，例如诗篇 103:8 和约拿书 4:2。", en: "Yahweh proclaimed before Moses, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth” (Exodus 34:6). The words echo through the Old Testament, for example Psalm 103:8 and Jonah 4:2." }
   - q: { zh: "耶稣说，我们要怎样慈悲？", en: "According to Jesus, how should we be merciful?" }
     options:
+      - { zh: "只对待自己好的人慈悲", en: "Only to those who treat us well" }
+      - { zh: "等别人先向我们慈悲", en: "After others show mercy first" }
       - { zh: "像我们的天父慈悲一样", en: "As our Father is merciful" }
-      - { zh: "只对朋友慈悲", en: "Only to our friends" }
-      - { zh: "等别人先慈悲", en: "Only after others are merciful first" }
-    answer: 0
-    explain: { zh: "见路加福音 6:36。", en: "See Luke 6:36." }
+    answer: 2
+    explain: { zh: "耶稣说：“你们要慈悲，像你们的父慈悲一样”（路 6:36）。前面几节他说要爱仇敌，善待恨你们的人，因为天父恩待那忘恩的和作恶的（6:35）。", en: "Jesus said, “Therefore be merciful, even as your Father is also merciful” (Luke 6:36), right after telling them to love enemies, because the Father is kind to the ungrateful and evil (6:35)." }
 ---
 
 ## 神宣告自己的名 | God proclaims his name

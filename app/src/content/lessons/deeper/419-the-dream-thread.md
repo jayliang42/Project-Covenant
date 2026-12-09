@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约瑟对法老说，解梦的能力在于谁？", en: "According to Joseph, whose power was it to interpret dreams?" }
     options:
-      - { zh: "神", en: "God's" }
-      - { zh: "约瑟自己", en: "Joseph's own" }
-      - { zh: "埃及的术士", en: "The Egyptian magicians'" }
+      - { zh: "在于神", en: "God" }
+      - { zh: "在于约瑟", en: "Joseph himself" }
+      - { zh: "在于术士", en: "The magicians" }
     answer: 0
-    explain: { zh: "见创世记 41:16。", en: "See Genesis 41:16." }
+    explain: { zh: "法老说听见约瑟能解梦。约瑟回答：“这不在乎我，神必将平安的话回答法老”（创 41:16）。他把功劳归给神。", en: "Pharaoh had heard Joseph could interpret dreams. Joseph answered, “It isn’t in me. God will give Pharaoh an answer of peace” (Genesis 41:16), giving the credit to God." }
   - q: { zh: "申命记 13 章说，若做梦的人叫人随从别神，该怎样？", en: "According to Deuteronomy 13, what should be done if a dreamer urges people to follow other gods?" }
     options:
+      - { zh: "先请他再做一个梦", en: "Ask him to dream again" }
       - { zh: "不可听他的话", en: "Do not listen to him" }
-      - { zh: "只要神迹应验了就可以听", en: "Listen if his sign comes true" }
-      - { zh: "请他再做一个梦", en: "Ask him to dream again" }
-    answer: 0
-    explain: { zh: "见申命记 13:1-3。", en: "See Deuteronomy 13:1-3." }
+      - { zh: "神迹应验了就可以听", en: "Listen if his sign comes true" }
+    answer: 1
+    explain: { zh: "申命记 13:1-3 说，就算先知或做梦的人所显的神迹奇事应验了，如果他叫人随从别神，“你也不可听那先知或是那做梦之人的话”，因为这是神在试验你们是否尽心爱他。", en: "Deuteronomy 13:1-3: even if a prophet's or dreamer's sign comes true, if he says to follow other gods, “you shall not listen to the words of that prophet, or to that dreamer of dreams,” for God is testing whether you love him wholeheartedly." }
 ---
 
 ## 雅各的梯子 | Jacob's stairway

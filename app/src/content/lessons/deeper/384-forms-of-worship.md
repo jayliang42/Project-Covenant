@@ -35,11 +35,11 @@ reflect:
 check:
   - q: { zh: "保罗在哥林多前书 14 章说，聚会时凡事都应当怎样？", en: "In 1 Corinthians 14, what does Paul say everything in worship should do?" }
     options:
-      - { zh: "造就人，并且规规矩矩按着次序行", en: "Build others up, and be done decently and in order" }
-      - { zh: "越热闹越好", en: "Be as loud as possible" }
-      - { zh: "只由一个人主持，其他人不可开口", en: "Be led by one person while everyone else stays silent" }
+      - { zh: "造就人，规规矩矩按着次序行", en: "Build up, decently and in order" }
+      - { zh: "越热闹、越自由越好", en: "The livelier and freer the better" }
+      - { zh: "只由一人主持，别人不开口", en: "One leads; others stay silent" }
     answer: 0
-    explain: { zh: "见哥林多前书 14:26, 40。", en: "See 1 Corinthians 14:26, 40." }
+    explain: { zh: "保罗说，聚会时各人或有诗歌，或有教训，或有启示，“凡事都当造就人”（林前 14:26），又说“凡事都要规规矩矩地按着次序行”（14:40）。各种敬拜形式可以按这两点衡量。", en: "Paul says that when they gather, each has a psalm, a teaching, a revelation; “Let all things be done to build each other up” (1 Corinthians 14:26), and “Let all things be done decently and in order” (14:40). Forms of worship can be weighed by both." }
   - q: { zh: "《公祷书》第一版是在哪一年为英格兰教会批准使用的？", en: "In what year was the first Book of Common Prayer authorized for the Church of England?" }
     options:
       - { zh: "1549 年", en: "1549" }

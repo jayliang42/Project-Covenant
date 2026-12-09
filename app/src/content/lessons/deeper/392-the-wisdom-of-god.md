@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说，对蒙召的人来说，基督是什么？", en: "According to Paul, what is Christ to those who are called?" }
     options:
-      - { zh: "神的能力，神的智慧", en: "The power of God and the wisdom of God" }
-      - { zh: "一位好老师而已", en: "Only a good teacher" }
-      - { zh: "愚拙的话", en: "Foolishness" }
+      - { zh: "神的能力，神的智慧", en: "The power and wisdom of God" }
+      - { zh: "令人跌倒的绊脚石", en: "A stumbling block" }
+      - { zh: "外邦人看为愚拙的", en: "Foolishness to Gentiles" }
     answer: 0
-    explain: { zh: "见哥林多前书 1:24。", en: "See 1 Corinthians 1:24." }
+    explain: { zh: "保罗说，钉十字架的基督在犹太人为绊脚石，在外邦人为愚拙，“但在那蒙召的……基督总为神的能力，神的智慧”（林前 1:23-24）。", en: "Paul says Christ crucified is a stumbling block to Jews and foolishness to Gentiles, “but to those who are called... Christ is the power of God and the wisdom of God” (1 Corinthians 1:23-24)." }
   - q: { zh: "雅各书说，缺少智慧的人应当怎样做？", en: "According to James, what should someone who lacks wisdom do?" }
     options:
-      - { zh: "求那厚赐与众人、也不斥责人的神", en: "Ask God, who gives to all liberally and without reproach" }
-      - { zh: "自己慢慢想，不必告诉神", en: "Work it out alone without telling God" }
-      - { zh: "等别人替他决定", en: "Wait for others to decide for him" }
-    answer: 0
-    explain: { zh: "见雅各书 1:5。", en: "See James 1:5." }
+      - { zh: "自己慢慢想，不必告诉神", en: "Think it through alone" }
+      - { zh: "等有经验的人替他决定", en: "Let someone experienced decide" }
+      - { zh: "求那厚赐与众人、也不斥责人的神", en: "Ask God, who gives generously without reproach" }
+    answer: 2
+    explain: { zh: "雅各书 1:5 说：“你们中间若有缺少智慧的，应当求那厚赐与众人、也不斥责人的神，主就必赐给他。”神不会因为人来求智慧就责备他。", en: "James 1:5: if any of you lacks wisdom, ask God, who gives to all generously and without reproach, and it will be given. God does not scold those who ask." }
 ---
 
 ## 深哉，神的智慧 | The depth of God's wisdom

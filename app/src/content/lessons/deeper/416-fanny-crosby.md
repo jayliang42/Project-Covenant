@@ -31,11 +31,11 @@ reflect:
 check:
   - q: { zh: "克罗斯比一生大约写了多少首诗歌？", en: "About how many hymns did Crosby write in her lifetime?" }
     options:
-      - { zh: "大约五千五百到九千首", en: "An estimated 5,500 to 9,000" }
-      - { zh: "大约五十首", en: "About fifty" }
-      - { zh: "大约五百首", en: "About five hundred" }
-    answer: 0
-    explain: { zh: "根据大英百科全书的估计。", en: "According to Britannica's estimate." }
+      - { zh: "大约五万到九万首", en: "About 50,000 to 90,000" }
+      - { zh: "大约五千五百到九千首", en: "About 5,500 to 9,000" }
+      - { zh: "大约五百到九百首", en: "About 500 to 900" }
+    answer: 1
+    explain: { zh: "本课的资料估计，克罗斯比一生写了大约五千五百到九千首诗歌，据说用过多达两百个笔名。各处的数字不完全一样，所以只能说大约。", en: "The lesson's sources estimate Crosby wrote some 5,500 to 9,000 hymns and may have used up to two hundred pen names. Figures vary, so the number is approximate." }
   - q: { zh: "下面哪一首是克罗斯比写的诗歌？", en: "Which of these hymns did Crosby write?" }
     options:
       - { zh: "《有福的确据》（Blessed Assurance）", en: "“Blessed Assurance”" }

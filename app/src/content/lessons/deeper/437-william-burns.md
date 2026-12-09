@@ -31,18 +31,18 @@ reflect:
 check:
   - q: { zh: "宾惠廉把哪一本书译成厦门话和官话？", en: "Which book did Burns translate into the Amoy dialect and into Mandarin?" }
     options:
+      - { zh: "《效法基督》", en: "The Imitation of Christ" }
+      - { zh: "《圣徒永恒的安息》", en: "The Saints' Everlasting Rest" }
       - { zh: "《天路历程》", en: "The Pilgrim's Progress" }
-      - { zh: "《论语》", en: "The Analects" }
-      - { zh: "《失乐园》", en: "Paradise Lost" }
-    answer: 0
-    explain: { zh: "根据华人基督教史人物辞典。", en: "According to the Biographical Dictionary of Chinese Christianity." }
+    answer: 2
+    explain: { zh: "宾惠廉在厦门把班扬的《天路历程》译成厦门话，据华人基督教史人物辞典，这是这本书第一次被完整译成中文。后来他在北京又译了官话版本。", en: "In Xiamen Burns translated Bunyan's The Pilgrim's Progress into the Amoy dialect, according to the Biographical Dictionary of Chinese Christianity the first complete Chinese rendering. Later in Beijing he made a Mandarin version." }
   - q: { zh: "宾惠廉和哪一位年轻的宣教士一起去汕头？", en: "With which young missionary did Burns travel to Shantou?" }
     options:
-      - { zh: "戴德生", en: "Hudson Taylor" }
       - { zh: "马礼逊", en: "Robert Morrison" }
       - { zh: "李提摩太", en: "Timothy Richard" }
-    answer: 0
-    explain: { zh: "根据华人基督教史人物辞典。", en: "According to the Biographical Dictionary of Chinese Christianity." }
+      - { zh: "戴德生", en: "Hudson Taylor" }
+    answer: 2
+    explain: { zh: "1855 年，宾惠廉在上海认识了比他年轻十七岁的戴德生，两人一同去汕头。戴德生后来说宾惠廉是少见的圣洁的人。马礼逊 1834 年已经去世，李提摩太 1870 年才到中国。", en: "In 1855 Burns met Hudson Taylor, seventeen years younger, in Shanghai, and they went to Shantou together. Taylor later called him a rare holy man. Morrison had died in 1834, and Richard arrived in China only in 1870." }
 ---
 
 ## 基尔赛斯的复兴 | Revival at Kilsyth

@@ -35,9 +35,9 @@ check:
     explain: { zh: "夏甲逃到旷野，耶和华的使者在水泉旁遇见她。她就称那对她说话的耶和华为“看顾人的神”（创 16:13）。一个被赶走的使女在旷野被神看见。", en: "Hagar fled into the wilderness, and the angel of Yahweh found her by a spring. She called Yahweh who spoke to her “a God who sees” (Genesis 16:13). A slave woman driven away was seen by God in the wilderness." }
   - q: { zh: "申命记 8 章说，神在旷野引导以色列四十年，是为了什么？", en: "According to Deuteronomy 8, why did God lead Israel forty years in the wilderness?" }
     options:
-      - { zh: "等埃及人不再追赶他们", en: "To wait until Egypt stopped pursuing" }
+      - { zh: "因为摩西找不到去迦南的路", en: "Because Moses could not find the way" }
       - { zh: "苦炼他们，试验他们，知道他们心内如何", en: "To humble and test them, to know their heart" }
-      - { zh: "因为找不到去迦南的路", en: "Because they could not find the way" }
+      - { zh: "等候埃及的军队不再追赶他们", en: "To wait until Egypt's army stopped pursuing" }
     answer: 1
     explain: { zh: "申命记 8:2 说，神在旷野引导他们这四十年，“是要苦炼你，试验你，要知道你心内如何，肯守他的诫命不肯”。8:3 说神也用吗哪叫他们知道，人活着要靠神口里所出的一切话。", en: "Deuteronomy 8:2: God led them forty years in the wilderness to humble and test them, to know what was in their heart, whether they would keep his commands. 8:3 adds that the manna taught them people live by every word from God's mouth." }
 ---

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "雅各说鬼魔也信神只有一位，结果怎样？", en: "James says the demons also believe God is one. What is their response?" }
     options:
+      - { zh: "就悔改了", en: "They repent" }
       - { zh: "却是战惊", en: "They shudder" }
       - { zh: "就得救了", en: "They are saved" }
-      - { zh: "开始敬拜神", en: "They begin to worship God" }
-    answer: 0
-    explain: { zh: "见雅各书 2:19。", en: "See James 2:19." }
+    answer: 1
+    explain: { zh: "雅各说：“你信神只有一位，你信的不错；鬼魔也信，却是战惊”（雅 2:19）。只同意一句正确的话，还不是得救的信心；信心会在行为上显出来。", en: "James wrote, “You believe that God is one. You do well. The demons also believe, and shudder” (James 2:19). Agreeing with a true statement is not yet saving faith; faith shows itself in deeds." }
   - q: { zh: "保罗说，信道是从哪里来的？", en: "According to Paul, where does faith come from?" }
     options:
-      - { zh: "从听道来的，听道是从基督的话来的", en: "From hearing, and hearing by the word of God" }
-      - { zh: "从做好事来的", en: "From doing good works" }
-      - { zh: "从看见神迹来的", en: "From seeing miracles" }
+      - { zh: "从听道来，听道从基督的话来", en: "From hearing, and hearing by the word" }
+      - { zh: "从多做善事慢慢积累来", en: "From good works over time" }
+      - { zh: "从亲眼看见神迹来", en: "From seeing miracles" }
     answer: 0
-    explain: { zh: "见罗马书 10:17。", en: "See Romans 10:17." }
+    explain: { zh: "罗马书 10:17 说：“可见，信道是从听道来的，听道是从基督的话来的。”前面几节说，没有传道的，人怎能听见（10:14）。", en: "Romans 10:17: “So faith comes by hearing, and hearing by the word of God.” Just before, Paul asks how they will hear without someone preaching (10:14)." }
 ---
 
 ## 所望之事的实底 | Assurance of things hoped for

@@ -31,18 +31,18 @@ reflect:
 check:
   - q: { zh: "诚静怡在 1910 年爱丁堡世界宣教大会上盼望的是什么？", en: "What did Cheng Jingyi hope for at the 1910 Edinburgh conference?" }
     options:
-      - { zh: "中国有一个没有宗派之分的合一教会", en: "A united church in China without denominational distinctions" }
-      - { zh: "外国差会永远管理中国教会", en: "Foreign missions governing the Chinese church forever" }
-      - { zh: "每个省有自己的宗派", en: "A separate denomination in every province" }
-    answer: 0
-    explain: { zh: "他在发言中表达了这个盼望。", en: "He expressed this hope in his address." }
+      - { zh: "外国差会长期管理中国各地的教会", en: "Foreign missions governing China's churches" }
+      - { zh: "每个省份成立一个自己的宗派", en: "A separate denomination in each province" }
+      - { zh: "中国有一个没有宗派之分的合一教会", en: "A united church in China without denominations" }
+    answer: 2
+    explain: { zh: "1910 年爱丁堡世界宣教大会的代表多数是西方宣教士，诚静怡是三位中国代表之一。他作了七分钟发言，盼望中国有一个“没有宗派之分”的合一的基督教会。", en: "Most delegates at the 1910 Edinburgh conference were Western missionaries; Cheng Jingyi was one of three Chinese delegates. In a seven-minute address he hoped for a united church in China without denominational divisions." }
   - q: { zh: "1927 年诚静怡被选为哪个教会联合组织的第一任会长？", en: "In 1927 Cheng Jingyi was elected the first moderator of which united church body?" }
     options:
-      - { zh: "中华基督教会", en: "The Church of Christ in China" }
-      - { zh: "伦敦会", en: "The London Missionary Society" }
+      - { zh: "中华全国基督教协进会", en: "The National Christian Council" }
       - { zh: "中国内地会", en: "The China Inland Mission" }
-    answer: 0
-    explain: { zh: "中华基督教会由十几个宗派联合组成。", en: "The Church of Christ in China united more than a dozen denominations." }
+      - { zh: "中华基督教会", en: "The Church of Christ in China" }
+    answer: 2
+    explain: { zh: "1927 年，由十几个宗派联合组成的中华基督教会成立，诚静怡被选为第一任会长。他在 1922 年成立的中华全国基督教协进会担任的是总干事。", en: "In 1927 the Church of Christ in China, uniting more than a dozen denominations, was founded, and Cheng Jingyi was elected its first moderator. At the National Christian Council, founded in 1922, he was general secretary." }
 ---
 
 ## 牧师的儿子 | A pastor's son

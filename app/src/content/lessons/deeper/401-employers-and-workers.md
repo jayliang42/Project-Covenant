@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "律法说，雇工的工价应当什么时候给？", en: "According to the law, when should a hired worker be paid?" }
     options:
-      - { zh: "当日，不可等到日落", en: "The same day, before sunset" }
-      - { zh: "一年以后", en: "After a year" }
-      - { zh: "雇主方便的时候", en: "Whenever the employer finds it convenient" }
-    answer: 0
-    explain: { zh: "见申命记 24:15；利未记 19:13。", en: "See Deuteronomy 24:15; Leviticus 19:13." }
+      - { zh: "一个月结算一次", en: "Once a month" }
+      - { zh: "收成以后再给", en: "After the harvest" }
+      - { zh: "当日给，不可等到日落", en: "The same day, before sunset" }
+    answer: 2
+    explain: { zh: "申命记 24:15 说：“要当日给他工价，不可等到日落”，因为他穷苦，把心放在工价上。利未记 19:13 也说，雇工人的工价不可在你那里过夜。拖欠工钱会伤害靠工钱度日的人。", en: "Deuteronomy 24:15: pay him his wages the same day, before sunset, for he is poor and sets his heart on it. Leviticus 19:13 also forbids holding wages overnight. Delayed pay harms those who live on it." }
   - q: { zh: "保罗提醒作主人的要记得什么？", en: "What did Paul remind masters to remember?" }
     options:
-      - { zh: "他们也有一位主在天上", en: "They also have a Master in heaven" }
-      - { zh: "仆人永远不能有自由", en: "Servants can never be free" }
-      - { zh: "工钱越少越好", en: "The lower the wages the better" }
+      - { zh: "他们也有一位主在天上", en: "They too have a Master in heaven" }
+      - { zh: "仆人要比主人更勤劳", en: "Servants must work harder than masters" }
+      - { zh: "主人可以自定工价", en: "Masters may set any wage" }
     answer: 0
-    explain: { zh: "见歌罗西书 4:1；以弗所书 6:9。", en: "See Colossians 4:1; Ephesians 6:9." }
+    explain: { zh: "保罗说：“你们作主人的，要公公平平地待仆人，因为知道你们也有一位主在天上”（西 4:1；参弗 6:9）。雇主自己也要向神交账。", en: "Paul wrote, “Masters, give to your servants that which is just and equal, knowing that you also have a Master in heaven” (Colossians 4:1; see Ephesians 6:9). Employers also answer to God." }
 ---
 
 ## 当日给工价 | Pay wages the same day

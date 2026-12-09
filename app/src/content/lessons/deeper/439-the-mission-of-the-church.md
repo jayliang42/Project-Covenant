@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣复活以后吩咐门徒做什么？", en: "What did the risen Jesus command his disciples to do?" }
     options:
-      - { zh: "使万民作他的门徒，施洗，教训他们遵守", en: "Make disciples of all nations, baptizing and teaching them" }
-      - { zh: "留在耶路撒冷建一座大殿", en: "Stay in Jerusalem and build a great temple" }
-      - { zh: "等候世界末日，不必做什么", en: "Wait for the end of the world and do nothing" }
-    answer: 0
-    explain: { zh: "见马太福音 28:18-20。", en: "See Matthew 28:18-20." }
+      - { zh: "留在耶路撒冷，修建新的圣殿", en: "Stay in Jerusalem and build a temple" }
+      - { zh: "回到加利利，继续打鱼度日", en: "Return to Galilee to fish" }
+      - { zh: "使万民作门徒，施洗，教训他们遵守", en: "Make disciples of all nations, baptize and teach" }
+    answer: 2
+    explain: { zh: "耶稣说：“你们要去，使万民作我的门徒，奉父、子、圣灵的名给他们施洗……凡我所吩咐你们的，都教训他们遵守”，并应许常与他们同在（太 28:19-20）。", en: "Jesus said, “Go and make disciples of all nations, baptizing them... teaching them to observe all things that I commanded you,” promising to be with them always (Matthew 28:19-20)." }
   - q: { zh: "使徒行传 1:8 说，门徒要从哪里开始作见证，直到哪里？", en: "According to Acts 1:8, where were the disciples to begin bearing witness, and how far were they to go?" }
     options:
-      - { zh: "从耶路撒冷，直到地极", en: "From Jerusalem to the uttermost parts of the earth" }
-      - { zh: "只在加利利", en: "Only in Galilee" }
-      - { zh: "只在罗马", en: "Only in Rome" }
-    answer: 0
-    explain: { zh: "见使徒行传 1:8。", en: "See Acts 1:8." }
+      - { zh: "从加利利，直到罗马", en: "From Galilee to Rome" }
+      - { zh: "从犹太，直到埃及", en: "From Judea to Egypt" }
+      - { zh: "从耶路撒冷，直到地极", en: "From Jerusalem to the ends of the earth" }
+    answer: 2
+    explain: { zh: "耶稣说，圣灵降临在你们身上，你们就必得着能力，“并要在耶路撒冷、犹太全地，和撒马利亚，直到地极，作我的见证”（徒 1:8）。使徒行传大致就按这个次序记载福音的传开。", en: "Jesus said they would receive power when the Spirit came and be his witnesses “in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth” (Acts 1:8). Acts roughly follows that order." }
 ---
 
 ## 敬拜：为了神的荣耀 | Worship: for God's glory

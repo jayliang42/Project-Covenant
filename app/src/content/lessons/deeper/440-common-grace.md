@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣说，天父叫日头照谁？", en: "According to Jesus, on whom does the Father make his sun rise?" }
     options:
-      - { zh: "好人，也照歹人", en: "On the evil and the good" }
-      - { zh: "只照信他的人", en: "Only on those who believe in him" }
-      - { zh: "只照以色列人", en: "Only on Israel" }
-    answer: 0
-    explain: { zh: "见马太福音 5:45。", en: "See Matthew 5:45." }
+      - { zh: "只照敬畏他的人", en: "Only those who fear him" }
+      - { zh: "只照以色列地", en: "Only the land of Israel" }
+      - { zh: "好人，也照歹人", en: "The evil and the good" }
+    answer: 2
+    explain: { zh: "耶稣说，天父“叫日头照好人，也照歹人；降雨给义人，也给不义的人”（太 5:45），所以我们也要爱仇敌。神的恩惠临到所有人，神学上称为普遍恩典。", en: "Jesus said the Father makes his sun rise on the evil and the good and sends rain on the just and unjust (Matthew 5:45), so we too should love enemies. God's kindness to all is called common grace." }
   - q: { zh: "保罗在路司得说，神怎样为自己“显出证据”？", en: "At Lystra, how did Paul say God had not left himself without witness?" }
     options:
-      - { zh: "常施恩惠，从天降雨，赏赐丰年", en: "By doing good, giving rain from the sky and fruitful seasons" }
-      - { zh: "在天上写字", en: "By writing in the sky" }
-      - { zh: "只借着圣殿", en: "Only through the temple" }
-    answer: 0
-    explain: { zh: "见使徒行传 14:17。", en: "See Acts 14:17." }
+      - { zh: "借着先知写下的律法", en: "The law written by prophets" }
+      - { zh: "常施恩惠，从天降雨，赏赐丰年", en: "Doing good: rain and fruitful seasons" }
+      - { zh: "在天上显出大光和异象", en: "Great lights and visions in the sky" }
+    answer: 1
+    explain: { zh: "保罗在路司得说，神为自己未尝不显出证据来，“就如常施恩惠，从天降雨，赏赐丰年，叫你们饮食饱足，满心喜乐”（徒 14:17）。他对没有圣经的外邦人，从日常的恩惠讲起。", en: "At Lystra Paul said God did not leave himself without witness: he did good, gave rain and fruitful seasons, “filling our hearts with food and gladness” (Acts 14:17). To Gentiles without Scripture he began with everyday kindness." }
 ---
 
 ## 日头照好人，也照歹人 | Sun on the evil and the good

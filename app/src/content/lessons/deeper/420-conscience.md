@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说，没有律法的外邦人心里有什么同作见证？", en: "According to Paul, what testifies within Gentiles who do not have the law?" }
     options:
+      - { zh: "祭司的教训", en: "The priests' teaching" }
+      - { zh: "天上的星象", en: "The signs in the stars" }
       - { zh: "是非之心（良心）", en: "Their conscience" }
-      - { zh: "祭司的话", en: "A priest's words" }
-      - { zh: "星象", en: "The stars" }
-    answer: 0
-    explain: { zh: "见罗马书 2:14-15。", en: "See Romans 2:14-15." }
+    answer: 2
+    explain: { zh: "保罗说，没有律法的外邦人，显出律法的功用刻在他们心里，“他们是非之心同作见证”，思念互相较量，或以为是，或以为非（罗 2:14-15）。“是非之心”就是良心。", en: "Paul says Gentiles without the law show the work of the law written on their hearts, “their conscience testifying with them,” their thoughts accusing or excusing them (Romans 2:14-15)." }
   - q: { zh: "希伯来书说，什么能洗净我们的良心？", en: "According to Hebrews, what cleanses our conscience?" }
     options:
+      - { zh: "时间的流逝", en: "The passing of time" }
       - { zh: "基督的血", en: "The blood of Christ" }
-      - { zh: "多做好事", en: "Doing more good deeds" }
-      - { zh: "忘记过去", en: "Forgetting the past" }
-    answer: 0
-    explain: { zh: "见希伯来书 9:14。", en: "See Hebrews 9:14." }
+      - { zh: "更多的善行", en: "More good works" }
+    answer: 1
+    explain: { zh: "希伯来书 9:14 说，基督借着永远的灵将自己无瑕无疵献给神，“他的血岂不更能洗净你们的心（原文是良心）”，使我们事奉永生神。", en: "Hebrews 9:14: Christ offered himself without defect to God; how much more will his blood “cleanse your conscience from dead works to serve the living God?”" }
 ---
 
 ## 刻在心里的律法 | The law written on the heart

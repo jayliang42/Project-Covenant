@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约柜里放的是什么？", en: "What was kept inside the ark?" }
     options:
-      - { zh: "神所赐的法版", en: "The tablets of the covenant God gave" }
-      - { zh: "金银财宝", en: "Gold and treasure" }
-      - { zh: "以色列各支派的名册", en: "A register of Israel's tribes" }
-    answer: 0
-    explain: { zh: "见出埃及记 25:21；列王纪上 8:9。", en: "See Exodus 25:21; 1 Kings 8:9." }
+      - { zh: "各支派的家谱", en: "The tribal genealogies" }
+      - { zh: "神所赐的两块法版", en: "The two tablets of the covenant" }
+      - { zh: "亚伦的金香炉", en: "Aaron's golden censer" }
+    answer: 1
+    explain: { zh: "神吩咐摩西把法版放在柜里（出 25:16, 21）。列王纪上 8:9 说，所罗门的时候，约柜里惟有两块石版，除此以外，并无别物。希伯来书 9:4 另外提到盛吗哪的金罐和亚伦发过芽的杖。", en: "God told Moses to put the testimony tablets in the ark (Exodus 25:16, 21). 1 Kings 8:9 says that by Solomon's day there was nothing in the ark except the two stone tablets. Hebrews 9:4 also mentions the jar of manna and Aaron's rod." }
   - q: { zh: "约柜被非利士人掳去以后，在亚实突的大衮庙里发生了什么事？", en: "After the Philistines captured the ark, what happened in Dagon's temple at Ashdod?" }
     options:
-      - { zh: "大衮仆倒在耶和华的约柜前", en: "Dagon fell on his face before Yahweh's ark" }
-      - { zh: "约柜被烧毁了", en: "The ark was burned" }
-      - { zh: "非利士人开始敬拜耶和华", en: "The Philistines began to worship Yahweh" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 5:3。", en: "See 1 Samuel 5:3." }
+      - { zh: "祭司把约柜偷偷运回示罗", en: "Priests smuggled it back to Shiloh" }
+      - { zh: "大衮仆倒在约柜前，脸伏于地", en: "Dagon fell on its face before the ark" }
+      - { zh: "约柜被非利士人烧毁了", en: "The Philistines burned the ark" }
+    answer: 1
+    explain: { zh: "次日清早，亚实突人起来，“见大衮仆倒在耶和华的约柜前，脸伏于地”（撒上 5:3）。他们把大衮立回原处，第二天大衮又仆倒，头和两手都在门槛上折断了（5:4）。", en: "Early next morning the people of Ashdod found Dagon fallen on its face before Yahweh's ark (1 Samuel 5:3). They set it up again; the next day it had fallen again, its head and hands broken off on the threshold (5:4)." }
 ---
 
 ## 我要在那里与你相会 | There I will meet with you

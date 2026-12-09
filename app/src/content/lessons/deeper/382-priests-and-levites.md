@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "利未人为什么在以色列地没有产业？", en: "Why did the Levites have no inheritance in the land of Israel?" }
     options:
-      - { zh: "因为耶和华就是他们的分，以色列人的十分之一归给他们", en: "Because Yahweh was their portion, and Israel's tithes were given to them" }
-      - { zh: "因为他们犯了罪被赶走", en: "Because they were driven out for sin" }
-      - { zh: "因为他们是外族人", en: "Because they were foreigners" }
-    answer: 0
-    explain: { zh: "见民数记 18:20-21。", en: "See Numbers 18:20-21." }
+      - { zh: "他们犯了罪，产业被收回", en: "Their land was taken for sin" }
+      - { zh: "他们自愿把地分给别的支派", en: "They gave their land to other tribes" }
+      - { zh: "耶和华是他们的分，十分之一归给他们", en: "Yahweh was their portion and the tithe was theirs" }
+    answer: 2
+    explain: { zh: "神对亚伦说：“你在以色列人的境内不可有产业……我就是你的分，是你的产业”（民 18:20），又把以色列中出产的十分之一赐给利未人，酬他们在会幕的劳（18:21）。他们散住在各支派的城里服事。", en: "God told Aaron, “You shall have no inheritance in their land... I am your portion and your inheritance” (Numbers 18:20), and gave the Levites Israel's tithe in return for their service at the tent (18:21). They lived in towns among the tribes." }
   - q: { zh: "希伯来书说，耶稣作大祭司和旧约的祭司有什么不同？", en: "According to Hebrews, how is Jesus' priesthood different from that of the Old Testament priests?" }
     options:
-      - { zh: "他永远常存，长远活着替人祈求", en: "He lives forever and always intercedes for people" }
-      - { zh: "他属于利未支派", en: "He belonged to the tribe of Levi" }
-      - { zh: "他每天献动物为祭", en: "He offers animal sacrifices every day" }
-    answer: 0
-    explain: { zh: "见希伯来书 7:23-25。", en: "See Hebrews 7:23-25." }
+      - { zh: "他每年进入至圣所献牛羊", en: "He offers animals yearly in the holy place" }
+      - { zh: "他永远常存，长远活着替人祈求", en: "He lives forever and always intercedes" }
+      - { zh: "他出于利未支派亚伦的家", en: "He came from Aaron's line in Levi" }
+    answer: 1
+    explain: { zh: "希伯来书 7:23-25 说，从前的祭司因为死亡不能长久，人数就多；耶稣永远常存，祭司职任不更换，“因为他是长远活着，替他们祈求”。他出于犹大支派（7:14），只一次献上自己（7:27）。", en: "Hebrews 7:23-25: earlier priests were many because death stopped them; Jesus lives forever, his priesthood unchanging, and “he lives forever to make intercession for them.” He came from Judah (7:14) and offered himself once (7:27)." }
 ---
 
 ## 亚伦的子孙和利未支派 | Aaron's sons and the tribe of Levi

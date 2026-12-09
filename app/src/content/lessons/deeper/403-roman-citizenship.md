@@ -31,18 +31,18 @@ reflect:
 check:
   - q: { zh: "千夫长说他怎样得到罗马民籍？保罗呢？", en: "How did the commanding officer say he got his citizenship? And Paul?" }
     options:
-      - { zh: "千夫长用许多银子买来，保罗生来就是", en: "The officer bought it at a great price; Paul was born a citizen" }
-      - { zh: "两人都是生来就是", en: "Both were born citizens" }
-      - { zh: "两人都是当兵得来的", en: "Both earned it through military service" }
+      - { zh: "千夫长用许多银子买来，保罗生来就是", en: "The commander bought it; Paul was born a citizen" }
+      - { zh: "两人都是生来就有罗马民籍", en: "Both were born Roman citizens" }
+      - { zh: "两人都是在军中服役换来的", en: "Both earned it by army service" }
     answer: 0
-    explain: { zh: "见使徒行传 22:28。", en: "See Acts 22:28." }
+    explain: { zh: "千夫长说：“我用许多银子才入了罗马的民籍。”保罗说：“我生来就是”（徒 22:28）。那些要拷问保罗的人听了就退去，千夫长也害怕，因为他捆绑了罗马人（22:29）。", en: "The commander said, “I bought my citizenship for a great price.” Paul said, “But I was born a Roman” (Acts 22:28). Those about to examine him withdrew, and the commander was afraid for having bound a Roman (22:29)." }
   - q: { zh: "保罗在非斯都面前说了什么，后来被送到罗马？", en: "What did Paul say before Festus that led to his being sent to Rome?" }
     options:
+      - { zh: "我愿在耶路撒冷受审", en: "I will be tried in Jerusalem" }
       - { zh: "我要上告于凯撒", en: "I appeal to Caesar" }
-      - { zh: "我要回大数去", en: "I want to go back to Tarsus" }
-      - { zh: "我不再传道了", en: "I will stop preaching" }
-    answer: 0
-    explain: { zh: "见使徒行传 25:11-12。", en: "See Acts 25:11-12." }
+      - { zh: "我要回大数去", en: "I will return to Tarsus" }
+    answer: 1
+    explain: { zh: "保罗对非斯都说：“我要上告于凯撒”（徒 25:11）。非斯都和议会商量后说：“你既上告于凯撒，可以往凯撒那里去”（25:12）。他用罗马公民的权利，避开了耶路撒冷的阴谋。", en: "Paul told Festus, “I appeal to Caesar!” (Acts 25:11). After conferring, Festus said, “To Caesar you shall go” (25:12). Paul used his rights as a citizen to escape the Jerusalem plot." }
 ---
 
 ## 什么是罗马公民 | What was a Roman citizen?

@@ -39,10 +39,10 @@ check:
   - q: { zh: "扫罗作王的时候，以色列人要磨农具，得到哪里去？", en: "In Saul's time, where did the Israelites have to go to sharpen their farm tools?" }
     options:
       - { zh: "下到非利士人那里", en: "Down to the Philistines" }
-      - { zh: "到埃及", en: "To Egypt" }
-      - { zh: "到圣殿", en: "To the temple" }
+      - { zh: "到推罗的铁匠铺", en: "To the smiths of Tyre" }
+      - { zh: "到埃及的市场", en: "To the markets of Egypt" }
     answer: 0
-    explain: { zh: "见撒母耳记上 13:19-20。", en: "See 1 Samuel 13:19-20." }
+    explain: { zh: "撒母耳记上 13:19-20 说，那时以色列全地没有一个铁匠，因为非利士人怕希伯来人制造刀枪；以色列人要磨锄、犁、斧、铲，就下到非利士人那里去磨。非利士人用控制铁器来压制以色列。", en: "1 Samuel 13:19-20: there was no smith in all Israel, for the Philistines feared the Hebrews would make swords or spears, so the Israelites went down to the Philistines to sharpen their tools. Control of iron kept Israel weak." }
 ---
 
 ## 从迦斐托来的人 | People from Caphtor

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说，聚会中的一切都应当怎样？", en: "According to Paul, what should everything in a gathering do?" }
     options:
-      - { zh: "造就人", en: "Build each other up" }
-      - { zh: "让主持人显得能干", en: "Make the leader look capable" }
-      - { zh: "越长越好", en: "Last as long as possible" }
-    answer: 0
-    explain: { zh: "见哥林多前书 14:26。", en: "See 1 Corinthians 14:26." }
+      - { zh: "显出带领人的能力", en: "Show the leader's skill" }
+      - { zh: "按时开始，按时结束", en: "Start and end on time" }
+      - { zh: "造就人", en: "Build others up" }
+    answer: 2
+    explain: { zh: "保罗说，聚会时各人或有诗歌，或有教训，或有启示，“凡事都当造就人”（林前 14:26）。带领聚会的人可以问：这个环节能不能帮助大家得着造就？", en: "Paul says that in gatherings each has a psalm, teaching or revelation: “Let all things be done to build each other up” (1 Corinthians 14:26). A leader can ask whether each part helps people be built up." }
   - q: { zh: "以斯拉在众民面前展开律法书时，百姓怎样回应？", en: "When Ezra opened the book of the law before the people, how did they respond?" }
     options:
-      - { zh: "站起来，举手说“阿们！阿们！”", en: "They stood up, lifted their hands, and said, “Amen, Amen”" }
-      - { zh: "转身离开", en: "They turned and left" }
-      - { zh: "彼此争论", en: "They argued with one another" }
+      - { zh: "举手说“阿们！阿们！”，低头敬拜", en: "Lifted hands, said Amen, and bowed in worship" }
+      - { zh: "转身离开，回到各人家里", en: "Turned and went home" }
+      - { zh: "分成几派，互相争论", en: "Split into groups and argued" }
     answer: 0
-    explain: { zh: "见尼希米记 8:5-6。", en: "See Nehemiah 8:5-6." }
+    explain: { zh: "以斯拉展开律法书，众民都站起来。以斯拉称颂耶和华，“众民都举手应声说：‘阿们！阿们！’就低头，面伏于地，敬拜耶和华”（尼 8:5-6）。利未人接着把律法讲明，使百姓明白（8:7-8）。", en: "When Ezra opened the book, the people stood. He blessed Yahweh, and “All the people answered, ‘Amen, Amen,’ with the lifting up of their hands,” and bowed to worship (Nehemiah 8:5-6). Levites then explained the law so people understood (8:7-8)." }
 ---
 
 ## 主持的人是服事的人 | The leader is a servant

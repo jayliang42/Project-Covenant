@@ -29,17 +29,17 @@ check:
   - q: { zh: "以色列人在旷野被蛇咬以后，神叫摩西做什么？", en: "After the Israelites were bitten by snakes in the wilderness, what did God tell Moses to do?" }
     options:
       - { zh: "制造一条蛇，挂在杆子上", en: "Make a serpent and set it on a pole" }
-      - { zh: "把所有的蛇赶走", en: "Drive all the snakes away" }
-      - { zh: "带百姓回埃及", en: "Lead the people back to Egypt" }
+      - { zh: "把营中的蛇都赶到旷野", en: "Drive the snakes into the desert" }
+      - { zh: "用祭坛上的火烧死蛇", en: "Burn the snakes with altar fire" }
     answer: 0
-    explain: { zh: "见民数记 21:8-9。", en: "See Numbers 21:8-9." }
+    explain: { zh: "神吩咐摩西制造一条火蛇，挂在杆子上，“凡被咬的，一望这蛇，就必得活”。摩西就制造了一条铜蛇（民 21:8-9）。耶稣说人子也必照样被举起来（约 3:14-15）。", en: "God told Moses to make a serpent and set it on a pole; everyone bitten who looked at it would live. Moses made a bronze serpent (Numbers 21:8-9). Jesus said the Son of Man must be lifted up in the same way (John 3:14-15)." }
   - q: { zh: "启示录说，那“古蛇”是谁？", en: "According to Revelation, who is “the old serpent”?" }
     options:
+      - { zh: "巴比伦的王", en: "The king of Babylon" }
       - { zh: "魔鬼，又叫撒但", en: "The devil, also called Satan" }
-      - { zh: "埃及的法老", en: "Pharaoh of Egypt" }
-      - { zh: "一只普通的动物", en: "An ordinary animal" }
-    answer: 0
-    explain: { zh: "见启示录 12:9。", en: "See Revelation 12:9." }
+      - { zh: "埃及王法老", en: "Pharaoh of Egypt" }
+    answer: 1
+    explain: { zh: "启示录 12:9 说：“大龙就是那古蛇，名叫魔鬼，又叫撒但，是迷惑普天下的。”“古蛇”让人想起创世记 3 章在园子里引诱人的蛇。", en: "Revelation 12:9: the great dragon, “the old serpent, he who is called the devil and Satan, the deceiver of the whole world.” “The old serpent” recalls the tempter in the garden of Genesis 3." }
 ---
 
 ## 伊甸园里的蛇 | The serpent in Eden

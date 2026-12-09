@@ -37,11 +37,11 @@ reflect:
 check:
   - q: { zh: "天主教会说，炼狱是为哪些人预备的？", en: "According to the Catholic Church, who undergoes purgatory?" }
     options:
-      - { zh: "在神恩典中去世、却还没有完全洁净的人", en: "Those who die in God's grace but are not yet fully purified" }
-      - { zh: "所有不信神的人", en: "All who do not believe in God" }
-      - { zh: "还活在世上的人", en: "People still living on earth" }
+      - { zh: "在神恩典中去世、还没完全炼净的人", en: "Those who die in grace but not fully purified" }
+      - { zh: "所有不信神、被定罪的人", en: "All who reject God and are condemned" }
+      - { zh: "还活着、正在受苦的信徒", en: "Living believers who suffer" }
     answer: 0
-    explain: { zh: "见《天主教教理》1030 条。", en: "See Catechism of the Catholic Church 1030." }
+    explain: { zh: "《天主教教理》1030 条说，在神的恩宠和友谊中去世、却还没有完全炼净的人，虽然已经确定得救，死后还要经过炼净。教理说这和被定罪之人的刑罚完全不同。东正教和新教对此看法不同，本课有介绍。", en: "Catechism 1030 says those who die in God's grace and friendship but still imperfectly purified, though assured of salvation, undergo purification after death. It distinguishes this from the punishment of the damned. Orthodox and Protestant views differ, as the lesson explains." }
   - q: { zh: "新教改革家拒绝炼狱教导的一个主要理由是什么？", en: "What was one main reason the Protestant Reformers rejected the teaching of purgatory?" }
     options:
       - { zh: "基督一次献祭已经足够", en: "Christ's one sacrifice is sufficient" }

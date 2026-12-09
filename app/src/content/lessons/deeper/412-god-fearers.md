@@ -32,17 +32,17 @@ check:
   - q: { zh: "哥尼流是什么人？", en: "Who was Cornelius?" }
     options:
       - { zh: "一位敬畏神的罗马百夫长", en: "A God-fearing Roman centurion" }
-      - { zh: "耶路撒冷的大祭司", en: "The high priest in Jerusalem" }
-      - { zh: "一位犹太法利赛人", en: "A Jewish Pharisee" }
+      - { zh: "一位改信犹太教的祭司", en: "A priest converted to Judaism" }
+      - { zh: "一位希腊的哲学教师", en: "A Greek philosophy teacher" }
     answer: 0
-    explain: { zh: "见使徒行传 10:1-2。", en: "See Acts 10:1-2." }
+    explain: { zh: "哥尼流是该撒利亚意大利营的百夫长，“他是个虔诚人，他和全家都敬畏神，多多赒济百姓，常常祷告神”（徒 10:1-2）。他没有受割礼，是外邦人，所以彼得进他的家是件大事。", en: "Cornelius was a centurion of the Italian cohort in Caesarea, “a devout man, and one who feared God with all his house,” giving generously and praying always (Acts 10:1-2). He was an uncircumcised Gentile, so Peter entering his house was a turning point." }
   - q: { zh: "保罗在彼西底的安提阿讲道时，称呼哪两群听众？", en: "When Paul preached in Pisidian Antioch, which two groups did he address?" }
     options:
       - { zh: "以色列人和一切敬畏神的人", en: "Israelites and all who fear God" }
       - { zh: "罗马人和希腊人", en: "Romans and Greeks" }
       - { zh: "祭司和利未人", en: "Priests and Levites" }
     answer: 0
-    explain: { zh: "见使徒行传 13:16。", en: "See Acts 13:16." }
+    explain: { zh: "保罗在彼西底安提阿的会堂里站起来说：“以色列人和一切敬畏神的人，请听”（徒 13:16）。会堂里除了犹太人，也有敬畏神的外邦人，他们常是最先接受福音的人（13:43, 48）。", en: "In the synagogue at Pisidian Antioch Paul stood and said, “Men of Israel, and you who fear God, listen” (Acts 13:16). Besides Jews there were God-fearing Gentiles, who were often among the first to receive the gospel (13:43, 48)." }
 ---
 
 ## 会堂里的外邦人 | Gentiles in the synagogue

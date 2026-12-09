@@ -29,17 +29,17 @@ check:
   - q: { zh: "耶稣受审时，兵丁用什么编冠冕戴在他头上？", en: "At Jesus' trial, what did the soldiers braid into a crown for his head?" }
     options:
       - { zh: "荆棘", en: "Thorns" }
+      - { zh: "苇子", en: "Reeds" }
       - { zh: "橄榄枝", en: "Olive branches" }
-      - { zh: "金子", en: "Gold" }
     answer: 0
-    explain: { zh: "见马太福音 27:29。", en: "See Matthew 27:29." }
+    explain: { zh: "兵丁“用荆棘编做冠冕，戴在他头上，拿一根苇子放在他右手里”，跪下戏弄他说：“恭喜，犹太人的王啊！”（太 27:29）。他们用荆棘冠冕嘲笑他，他却是真的王。", en: "The soldiers braided a crown of thorns, put it on his head and a reed in his right hand, and knelt mocking, “Hail, King of the Jews!” (Matthew 27:29). They meant the crown of thorns as mockery, but he is King." }
   - q: { zh: "启示录 4 章里，二十四位长老把冠冕怎样？", en: "In Revelation 4, what did the twenty-four elders do with their crowns?" }
     options:
-      - { zh: "放在宝座前", en: "Laid them before the throne" }
-      - { zh: "戴在头上炫耀", en: "Wore them proudly" }
-      - { zh: "送给天使", en: "Gave them to the angels" }
+      - { zh: "放在宝座前", en: "Cast them before the throne" }
+      - { zh: "一直戴在头上", en: "Kept them on their heads" }
+      - { zh: "交给天使收存", en: "Gave them to angels to keep" }
     answer: 0
-    explain: { zh: "见启示录 4:10。", en: "See Revelation 4:10." }
+    explain: { zh: "二十四位长老俯伏在坐宝座的面前敬拜，“又把他们的冠冕放在宝座前”，说主配得荣耀、尊贵、权柄（启 4:10-11）。他们承认冠冕和荣耀都属于神。", en: "The twenty-four elders fall down in worship and cast their crowns before the throne, saying the Lord is worthy of glory, honor and power (Revelation 4:10-11). They confess that crowns and glory belong to God." }
 ---
 
 ## 荣耀尊贵为冠冕 | Crowned with glory and honor

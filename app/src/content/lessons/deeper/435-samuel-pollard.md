@@ -36,17 +36,17 @@ check:
   - q: { zh: "柏格理为哪一个群体创制了文字？", en: "For which people did Pollard devise a script?" }
     options:
       - { zh: "说 A-Hmao 语的苗族同胞", en: "The A-Hmao people" }
-      - { zh: "北京的官员", en: "Officials in Beijing" }
-      - { zh: "英国的工人", en: "Workers in England" }
+      - { zh: "云南的彝族同胞", en: "The Yi people of Yunnan" }
+      - { zh: "贵州的布依族同胞", en: "The Bouyei of Guizhou" }
     answer: 0
-    explain: { zh: "根据大英百科全书和 Omniglot 的介绍。", en: "According to Britannica and Omniglot." }
+    explain: { zh: "1905 年，柏格理和两位助手一同为云南东北和贵州西北说 A-Hmao 语的苗族同胞创制了一种文字，后来称为“柏格理文字”。在这以前，这种语言要写下来只能借用汉字。", en: "In 1905 Pollard and two helpers devised a script for the A-Hmao people of northeastern Yunnan and northwestern Guizhou, later called the Pollard script. Before that, the language could only borrow Chinese characters." }
   - q: { zh: "用柏格理文字翻译的新约在哪一年出版？", en: "In what year was the New Testament in the Pollard script published?" }
     options:
+      - { zh: "1915 年", en: "1915" }
+      - { zh: "1905 年", en: "1905" }
       - { zh: "1936 年", en: "1936" }
-      - { zh: "1807 年", en: "1807" }
-      - { zh: "1611 年", en: "1611" }
-    answer: 0
-    explain: { zh: "根据 Omniglot 的介绍。", en: "According to Omniglot." }
+    answer: 2
+    explain: { zh: "柏格理 1915 年去世，没有看见新约出版。根据 Omniglot 的介绍，用柏格理文字翻译的新约在 1936 年出版。1905 年是这种文字创制的年份。", en: "Pollard died in 1915 before the New Testament appeared. According to Omniglot it was published in his script in 1936. 1905 is when the script was devised." }
 ---
 
 ## 从康沃尔到云南 | From Cornwall to Yunnan

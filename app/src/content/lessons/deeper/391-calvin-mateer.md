@@ -36,17 +36,17 @@ check:
   - q: { zh: "狄考文夫妇在登州办的学校，开始时有几个学生？", en: "How many pupils did the Mateers' school in Dengzhou have at the start?" }
     options:
       - { zh: "六个", en: "Six" }
+      - { zh: "十六个", en: "Sixteen" }
       - { zh: "六十个", en: "Sixty" }
-      - { zh: "六百个", en: "Six hundred" }
     answer: 0
-    explain: { zh: "1864 年学校开学，有六个男孩。", en: "The school opened in 1864 with six boys." }
+    explain: { zh: "1864 年秋天，狄考文夫妇的男童学校开学，有六个穷人家的男孩。三个月后只剩三个，过了十三年才有第一届三名毕业生。", en: "In autumn 1864 the Mateers' boys' school opened with six boys from poor families. Three months later only three remained, and the first three graduates came thirteen years later." }
   - q: { zh: "狄考文晚年主持的是哪一项工作？", en: "What work did Mateer lead in his later years?" }
     options:
-      - { zh: "修订官话圣经译本", en: "Revising the Mandarin Bible translation" }
-      - { zh: "修建一座大教堂", en: "Building a large cathedral" }
-      - { zh: "开办一家报馆", en: "Running a newspaper" }
+      - { zh: "修订官话圣经译本", en: "Revising the Mandarin Bible" }
+      - { zh: "编写中文算学课本", en: "Writing math textbooks" }
+      - { zh: "开办山东的医院", en: "Founding a Shandong hospital" }
     answer: 0
-    explain: { zh: "他担任官话圣经修订委员会的主席。", en: "He chaired the committee revising the Mandarin Bible." }
+    explain: { zh: "官话新约修订委员会从 1891 年开始工作，狄考文是委员，后来担任主席，一直做到 1906 年底。他也自己编过算学课本，但晚年主持的是圣经修订。", en: "The Mandarin New Testament committee began in 1891; Mateer was a member and later chairman, working until the end of 1906. He also wrote math textbooks, but late in life he led the Bible revision." }
 ---
 
 ## 一百六十五天的航程 | A voyage of 165 days
