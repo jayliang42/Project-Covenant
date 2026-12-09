@@ -3,8 +3,8 @@ title:
   zh: "圣经时代怎样出门：结伴步行、驴、车和船"
   en: "Travel in biblical times: walking together, donkeys, chariots, and ships"
 summary:
-  zh: "约瑟和马利亚回家走了一天，才发现十二岁的耶稣不在“同行的人中间”；有人“从耶路撒冷下耶利哥去”，路上遇到强盗；埃提阿伯的太监坐在车上读以赛亚书；保罗屡次行远路，遭遇江河、盗贼和海上的危险。本课从经文的线索，看圣经时代的人怎样出门、走多远、会遇到什么，也看出门的人怎样把行程交托给神。"
-  en: "Joseph and Mary travelled a day before realizing that twelve-year-old Jesus was not “in the company”; a man “was going down from Jerusalem to Jericho” and fell among robbers; an Ethiopian official read Isaiah in his chariot; Paul travelled often and faced perils of rivers, robbers, and the sea. This lesson follows clues in the texts to see how people travelled in biblical times, how far they went, what they faced, and how travellers entrusted their journeys to God."
+  zh: "结伴步行、骑驴、坐车和乘船：圣经时代的人怎样出门、走多远、会遇到什么危险，又怎样把行程交托给神。"
+  en: "Walking in groups, donkeys, carriages and ships: how people traveled in Bible times, how far, what dangers they met, and how they entrusted journeys to God."
 unit: background-daily
 order: 12
 minutes: 6

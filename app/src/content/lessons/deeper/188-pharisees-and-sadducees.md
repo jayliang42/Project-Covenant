@@ -3,8 +3,8 @@ title:
   zh: "法利赛人和撒都该人：福音书里的几群人"
   en: "Pharisees and Sadducees: groups we meet in the Gospels"
 summary:
-  zh: "读福音书，常常会遇到法利赛人、撒都该人和文士，有时还有奋锐党。他们是谁？各自相信什么？犹太史家约瑟夫介绍过法利赛人、撒都该人和艾赛尼人三个派别。新约也记下了他们的分别：撒都该人说没有复活，法利赛人却相信。本课介绍这几群人，也提醒读者：“法利赛人”在新约里并不都是反面人物，保罗、尼哥底母和迦玛列都是法利赛人。"
-  en: "Reading the Gospels, we often meet Pharisees, Sadducees, and scribes, and sometimes Zealots. Who were they, and what did each believe? The Jewish historian Josephus described three schools: the Pharisees, the Sadducees, and the Essenes. The New Testament also records their differences: the Sadducees denied the resurrection, while the Pharisees affirmed it. This lesson introduces these groups and reminds readers that Pharisees are not all villains in the New Testament; Paul, Nicodemus, and Gamaliel were all Pharisees."
+  zh: "法利赛人、撒都该人、文士和奋锐党各是谁，相信什么。也提醒法利赛人在新约里并不都是反面人物。"
+  en: "Who the Pharisees, Sadducees, scribes and Zealots were, and what they believed. Also a reminder that not every Pharisee in the New Testament is a villain."
 unit: background-people
 order: 3
 minutes: 7

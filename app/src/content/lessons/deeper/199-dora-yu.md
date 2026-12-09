@@ -3,8 +3,8 @@ title:
   zh: "余慈度：从医生到奋兴布道家"
   en: "Dora Yu: from doctor to revival preacher"
 summary:
-  zh: "余慈度（1873–1931）生在一个基督徒家庭，父亲是长老会牧师。她在苏州学医，1896 年毕业，1897 年去朝鲜半岛的汉城（今首尔）作宣教士，开办女子学校。1903 年回国以后，她放下医学，专心在江浙各地布道，1909 年在上海创办查经祷告处，后来发展成江湾圣经学校。1927 年，她应邀在英国的开西大会上讲道。本课介绍这位早期的中国女布道家。"
-  en: "Dora Yu (Yu Cidu, 1873-1931) was born into a Christian family; her father was a Presbyterian pastor. She studied medicine in Suzhou, graduating in 1896, and in 1897 went to Korea as a missionary, where she founded a girls' school in Seoul. After returning in 1903, she gave up medicine to preach full-time in Jiangsu and Zhejiang. In 1909 she founded a Bible study and prayer house in Shanghai, which grew into the Jiangwan Bible School. In 1927 she was invited to speak at the Keswick Convention in England. This lesson introduces this early Chinese woman evangelist."
+  zh: "余慈度学医毕业后去朝鲜宣教，回国后放下医学专心布道，在上海创办查经祷告处，后来应邀在开西大会讲道。早期的中国女布道家。"
+  en: "Dora Yu trained as a doctor, served as a missionary in Korea, then gave up medicine to preach, founded a Bible and prayer house in Shanghai, and spoke at the Keswick Convention. An early Chinese woman evangelist."
 unit: history-china
 order: 16
 minutes: 7

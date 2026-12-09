@@ -3,8 +3,8 @@ title:
   zh: "葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”"
   en: "The vine thread: from “the song of the vineyard” to “I am the true vine”"
 summary:
-  zh: "以赛亚为神的葡萄园唱歌：园主精心栽种，“指望结好葡萄，反倒结了野葡萄”。诗篇说神“从埃及挪出一棵葡萄树”。先知盼望将来“人人都要坐在自己葡萄树下”。耶稣讲葡萄园的比喻，在迦拿把水变成好酒，又说：“我是真葡萄树，你们是枝子。”本课沿着这条线读，看神怎样栽种他的子民，又怎样在基督里使他们结果子。"
-  en: "Isaiah sang a song for God's vineyard: the owner planted it with care and “looked for it to yield grapes, but it yielded wild grapes.” A psalm says God “brought a vine out of Egypt.” The prophets hoped for a day when people would “sit every man under his vine.” Jesus told vineyard parables, turned water into good wine at Cana, and said, “I am the vine. You are the branches.” This lesson follows this thread and sees how God planted his people and how he makes them fruitful in Christ."
+  zh: "从以赛亚的葡萄园之歌、从埃及挪出的葡萄树，到“我是真葡萄树”。神怎样栽种他的子民，又在基督里使他们结果子。"
+  en: "From Isaiah's song of the vineyard and the vine brought out of Egypt to “I am the true vine.” How God plants his people and makes them fruitful in Christ."
 unit: images-2
 order: 6
 minutes: 8

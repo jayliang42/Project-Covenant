@@ -3,8 +3,8 @@ title:
   zh: "西里尔和美多德：为斯拉夫人造字译经"
   en: "Cyril and Methodius: an alphabet and a Bible for the Slavs"
 summary:
-  zh: "9 世纪，来自帖撒罗尼迦的两兄弟西里尔和美多德，应大摩拉维亚君王的请求，到斯拉夫人中间传福音。他们创制了格拉哥里字母，把圣经和礼仪译成古教会斯拉夫语。德意志的神职人员反对，坚持只能用拉丁文；他们到罗马去，得到教宗的认可。他们被称为“斯拉夫人的使徒”。本课介绍他们的工作和其中的艰难。"
-  en: "In the ninth century two brothers from Thessalonica, Cyril and Methodius, went at the request of the ruler of Great Moravia to bring the gospel to the Slavs. They created the Glagolitic alphabet and translated the Bible and the liturgy into Old Church Slavonic. German clergy opposed them and insisted on Latin; the brothers went to Rome and won the pope's approval. They are called “the Apostles of the Slavs.” This lesson introduces their work and its hardships."
+  zh: "九世纪的西里尔和美多德两兄弟为斯拉夫人造字，把圣经和礼仪译成斯拉夫语，被称为“斯拉夫人的使徒”。他们的工作和艰难。"
+  en: "In the ninth century the brothers Cyril and Methodius created an alphabet for the Slavs and translated Scripture and liturgy into Slavonic, becoming “apostles to the Slavs.” Their work and struggles."
 unit: church-history
 order: 17
 minutes: 7

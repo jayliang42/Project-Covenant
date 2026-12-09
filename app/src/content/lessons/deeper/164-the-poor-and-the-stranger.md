@@ -3,8 +3,8 @@ title:
   zh: "孤儿、寡妇和寄居的：圣经怎样关心穷人"
   en: "The fatherless, the widow, and the foreigner: how Scripture cares for the poor"
 summary:
-  zh: "旧约的律法吩咐以色列人收割时不可割尽田角，要按时给雇工工价，忘在田里的一捆麦子要留给寄居的与孤儿寡妇。神“为孤儿寡妇伸冤，又怜爱寄居的”。耶稣开始传道时说，他来是要“传福音给贫穷的人”。本课看圣经怎样关心穷人和弱势的人，以及信徒今天可以怎样回应。"
-  en: "Old Testament law told Israel not to reap the corners of their fields, to pay hired workers on time, and to leave a forgotten sheaf for the foreigner, the fatherless, and the widow. God “executes justice for the fatherless and widow and loves the foreigner.” When Jesus began his ministry he said he came “to preach good news to the poor.” This lesson looks at how Scripture cares for the poor and vulnerable and how believers can respond today."
+  zh: "律法吩咐留下田角、按时给工钱，神为孤儿寡妇伸冤，耶稣说他来传福音给贫穷的人。圣经怎样关心弱势的人，今天怎样回应。"
+  en: "The law left field edges for the poor and required prompt wages; God defends orphans and widows; Jesus came with good news for the poor. Scripture's care for the vulnerable, and our response today."
 unit: ethics
 order: 14
 minutes: 7

@@ -3,8 +3,8 @@ title:
   zh: "借钱、欠债和利息：圣经怎样说"
   en: "Borrowing, debt, and interest: what Scripture says"
 summary:
-  zh: "现代生活离不开借贷：房贷、车贷、信用卡、向亲友借钱。圣经里也有很多关于借贷的话：律法吩咐不可向穷苦的弟兄取利，每七年要豁免债务；诗篇说“恶人借贷而不偿还”；箴言说“欠债的是债主的仆人”；耶稣说“借给人不指望偿还”。教会历史上对收利息有过长期的争论。本课看圣经的教导和几种理解，也提出一些实际的原则。"
-  en: "Modern life is full of borrowing: mortgages, car loans, credit cards, and loans from family and friends. Scripture also has much to say about lending: the law forbids charging interest to a poor brother and calls for debts to be released every seven years; a psalm says, “The wicked borrow, and don't pay back”; Proverbs says, “The borrower is servant to the lender”; Jesus says to “lend, expecting nothing back.” Church history saw a long debate over charging interest. This lesson looks at Scripture's teaching and several interpretations, and offers some practical principles."
+  zh: "不可向穷苦弟兄取利、七年豁免债务、欠债的是债主的仆人：圣经怎样讲借贷和利息，教会历史上的争论和实际原则。"
+  en: "No interest from the poor, debts released every seven years, the borrower as servant of the lender: Scripture on borrowing and interest, historical debates and practical principles."
 unit: ethics
 order: 11
 minutes: 8

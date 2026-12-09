@@ -3,8 +3,8 @@ title:
   zh: "戴德生：穿中国衣服的宣教士和中国内地会"
   en: "Hudson Taylor: the missionary in Chinese dress and the China Inland Mission"
 summary:
-  zh: "戴德生（1832–1905）是英国约克郡人，十七岁信主，不久就觉得神呼召他去中国。他 1854 年到上海，后来改穿中国衣服、留辫子，被外国人讥笑。1865 年他创立中国内地会，不保证薪金，要把福音带到中国内地各省。他在中国失去了妻子和几个孩子，最后在长沙去世，葬在镇江。本课介绍他的生平、内地会的做法，以及当时人对他的批评。"
-  en: "Hudson Taylor (1832-1905), from Yorkshire, England, came to faith at seventeen and soon sensed God calling him to China. He reached Shanghai in 1854 and later adopted Chinese dress and a queue, to the ridicule of other foreigners. In 1865 he founded the China Inland Mission, with no guaranteed salary, to take the gospel to the inland provinces. He lost his wife and several children in China, and died in Changsha and was buried in Zhenjiang. This lesson introduces his life, the mission's practices, and the criticism he faced in his day."
+  zh: "戴德生 1854 年来华，改穿中国衣服，1865 年创立中国内地会，把福音带到内地各省，在中国失去妻儿。他的生平、做法和当时的批评。"
+  en: "Hudson Taylor came to China in 1854, adopted Chinese dress, founded the China Inland Mission in 1865 to reach the interior, and lost his wife and children there. His life, methods and contemporary critiques."
 unit: history-china
 order: 7
 minutes: 7

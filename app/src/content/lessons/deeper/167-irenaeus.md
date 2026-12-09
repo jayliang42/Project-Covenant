@@ -3,8 +3,8 @@ title:
   zh: "里昂的爱任纽：《驳异端》、四福音和“同归于一”"
   en: "Irenaeus of Lyon: Against Heresies, the four Gospels, and “summing up all things”"
 summary:
-  zh: "爱任纽年轻时在士每拿跟随坡旅甲，后来在高卢的里昂作主教。大约公元 180 年，他写了《驳异端》，反驳当时流行的诺斯底派。他是现存文献里最早把四本福音书都看作不可缺少的人。他还讲基督作“新亚当”，把人类的历史在自己身上重新走一遍。本课介绍他的一生和思想，也提到学者对他的一些争论。"
-  en: "As a young man Irenaeus followed Polycarp in Smyrna, and later he became bishop of Lyon in Gaul. Around AD 180 he wrote Against Heresies, a reply to the Gnostic teachers of his day. He is the earliest surviving witness to treat all four Gospels as essential. He also taught that Christ, as the “new Adam,” lived out human life afresh in himself. This lesson introduces his life and thought and notes some scholarly debates about him."
+  zh: "里昂主教爱任纽写《驳异端》反驳诺斯底派，最早把四福音都看作不可缺少，又讲基督作新亚当。他的一生、思想和学者的讨论。"
+  en: "Irenaeus, bishop of Lyons, wrote Against Heresies against the Gnostics, was among the first to hold all four Gospels essential, and taught Christ as the new Adam. His life, thought and scholarly debates."
 unit: church-history
 order: 3
 minutes: 8

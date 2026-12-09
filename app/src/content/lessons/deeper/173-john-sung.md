@@ -3,8 +3,8 @@ title:
   zh: "宋尚节：一位布道家的十七年"
   en: "John Sung: an evangelist's seventeen years"
 summary:
-  zh: "宋尚节 1901 年生于福建兴化（今莆田），在美国读完化学博士，却在神学院经历了一场信仰的危机和转变。1927 年回国以后，他在中国和东南亚举行布道会，强调认罪悔改、读经和祷告，1944 年因病去世，年仅 42 岁。本课介绍他的一生、他的讲道，也提到当时和后来对他的一些批评。"
-  en: "John Sung was born in 1901 in Hinghwa (now Putian), Fujian. He earned a doctorate in chemistry in the United States, yet at seminary he went through a crisis and turning point of faith. After returning to China in 1927, he held evangelistic meetings across China and Southeast Asia, stressing confession, repentance, Bible reading, and prayer. He died of illness in 1944, aged 42. This lesson introduces his life and preaching and notes some criticisms raised at the time and since."
+  zh: "福建人宋尚节在美国读完化学博士，经历信仰的转变，回国后在中国和东南亚布道十七年。他的一生、讲道和别人的批评。"
+  en: "John Sung of Fujian earned a chemistry doctorate in America, underwent a spiritual crisis, and preached across China and Southeast Asia for seventeen years. His life, preaching and critiques."
 unit: history-china
 order: 19
 minutes: 8

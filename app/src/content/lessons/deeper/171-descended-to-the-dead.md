@@ -3,8 +3,8 @@ title:
   zh: "“降在阴间”：使徒信经里一句有争议的话"
   en: "“He descended to the dead”: a disputed line in the Apostles' Creed"
 summary:
-  zh: "许多教会念使徒信经时会说，耶稣“受死，埋葬，降在阴间，第三天从死人中复活”。“降在阴间”是什么意思？耶稣死后去了哪里？彼得前书说基督“曾去传道给那些在监狱里的灵听”，耶稣对十字架上的犯人说“今日你要同我在乐园里了”。各传统对这句话的理解不同，也有人主张把它省去。本课介绍这句话的来历、相关经文和几种看法。"
-  en: "Many churches say in the Apostles' Creed that Jesus “suffered, died, and was buried; he descended to the dead; on the third day he rose again.” What does “descended to the dead” mean? Where did Jesus go after he died? First Peter says Christ “went and preached to the spirits in prison,” and Jesus told the man on the cross, “today you will be with me in Paradise.” Traditions understand the line differently, and some would leave it out. This lesson introduces the line's history, the related passages, and several views."
+  zh: "使徒信经说耶稣“降在阴间”，这是什么意思？相关经文、这句话的来历，以及各传统的几种看法。"
+  en: "The Apostles' Creed says Jesus “descended into hell.” What does it mean? The relevant texts, the phrase's history, and several views across traditions."
 unit: church-teaching
 order: 14
 minutes: 8

@@ -3,8 +3,8 @@ title:
   zh: "轭的主线：从“折断你们所负的轭”到“我的轭是容易的”"
   en: "The yoke thread: from “I have broken the bars of your yoke” to “my yoke is easy”"
 summary:
-  zh: "轭是套在牛颈上、让它拉犁拉车的横木。在圣经里，轭常常代表压迫和重担：埃及的奴役、所罗门之后的重税、巴比伦的铁轭。神应许要“折断”这些轭。耶稣却邀请人说：“你们当负我的轭……因为我的轭是容易的，我的担子是轻省的。”本课沿着这条线读，看人从哪一种轭里得释放，又负起哪一种轭。"
-  en: "A yoke is the wooden beam laid across an ox's neck so it can pull a plough or cart. In Scripture the yoke often stands for oppression and burden: slavery in Egypt, heavy labour after Solomon, the iron yoke of Babylon. God promises to break these yokes. Yet Jesus invites people, “Take my yoke upon you ... For my yoke is easy, and my burden is light.” This lesson follows this thread and asks which yoke we are freed from and which yoke we take up."
+  zh: "轭在圣经里常代表压迫和重担，神应许折断它；耶稣却邀请人负他的轭，因为他的轭是容易的。轭的主线。"
+  en: "In Scripture the yoke often means oppression and burden, which God promises to break; yet Jesus invites us to take his easy yoke. The yoke thread."
 unit: images-2
 order: 9
 minutes: 7

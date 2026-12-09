@@ -3,8 +3,8 @@ title:
   zh: "石美玉和康成：九江的两位女医生"
   en: "Mary Stone and Ida Kahn: two women doctors from Jiujiang"
 summary:
-  zh: "石美玉和康成都生于 1873 年的江西九江。石美玉出生在一个基督徒家庭，父母不给她缠脚；康成出身贫寒，被美国宣教士格特鲁德·豪收养。1896 年，两人一起从美国密歇根大学医学院毕业，回到九江行医。后来石美玉在九江主持医院、训练护士，又在上海创办伯特利；康成到南昌开设医院。本课介绍这两位女医生怎样用医术服事人。"
-  en: "Mary Stone (Shi Meiyu) and Ida Kahn (Kang Cheng) were both born in 1873 in Jiujiang, Jiangxi. Stone was born into a Christian family whose parents refused to bind her feet; Kahn came from a poor family and was adopted by the American missionary Gertrude Howe. In 1896 the two graduated together from the University of Michigan medical school and returned to practise in Jiujiang. Stone later led a hospital and trained nurses in Jiujiang and founded the Bethel Mission in Shanghai, while Kahn founded a hospital in Nanchang. This lesson shows how these two women served people through medicine."
+  zh: "九江的石美玉和康成 1896 年从美国医学院毕业，回国行医、训练护士、开办医院。两位女医生怎样用医术服事人。"
+  en: "Mary Stone and Ida Kahn of Jiujiang graduated from medical school in America in 1896 and returned to practice medicine, train nurses and found hospitals. Two women doctors who served through healing."
 unit: history-china
 order: 14
 minutes: 7

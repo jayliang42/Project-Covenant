@@ -3,8 +3,8 @@ title:
   zh: "司布真：伦敦的讲道人和他的忧郁"
   en: "Charles Spurgeon: London's preacher and his darkness"
 summary:
-  zh: "司布真（1834–1892）十五岁那年在一场大雪里走进一间礼拜堂，听到“地极的人都当仰望我，就必得救”，归信了基督。他十九岁到伦敦牧会，讲道吸引了成千上万的人，后来建立了大会幕、牧师学院和孤儿院。可是他一生也受疾病、批评和深深的忧郁困扰。本课介绍他的生平，也看他怎样在黑暗中继续仰望神。"
-  en: "Charles Spurgeon (1834-1892) came to faith at fifteen when a snowstorm drove him into a chapel and he heard, “Look to me, and be saved, all the ends of the earth.” He became a pastor in London at nineteen, and his preaching drew thousands; he later founded the Metropolitan Tabernacle, a pastors' college, and an orphanage. Yet all his life he also struggled with illness, criticism, and depression. This lesson introduces his life and how he kept looking to God in the dark."
+  zh: "司布真十五岁在雪天归信，十九岁到伦敦牧会，讲道吸引成千上万的人，一生却受疾病和忧郁困扰。他怎样在黑暗中仰望神。"
+  en: "Spurgeon came to faith at fifteen on a snowy day, pastored in London at nineteen and drew thousands, yet battled illness and depression all his life. How he kept looking to God in darkness."
 unit: history-mission
 order: 4
 minutes: 7

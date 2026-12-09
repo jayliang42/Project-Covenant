@@ -3,8 +3,8 @@ title:
   zh: "海的主线：从“渊面黑暗”到“海也不再有了”"
   en: "The sea thread: from “darkness on the surface of the deep” to “the sea is no more”"
 summary:
-  zh: "在圣经里，海常常是危险、混乱和难以掌控的地方：创造之初“渊面黑暗”，约拿被扔进深海，但以理看见大兽从海中上来。可是神“管辖海的狂傲”，他为以色列人分开红海，耶稣斥责风浪，在海面上行走。启示录说，新天新地里“海也不再有了”。本课沿着这条线读，看神怎样胜过一切令人害怕的力量。"
-  en: "In Scripture the sea is often a place of danger, chaos, and things beyond control: at creation “Darkness was on the surface of the deep,” Jonah was thrown into the depths, and Daniel saw great beasts rise from the sea. Yet God “rules the pride of the sea”: he parted the Red Sea for Israel, and Jesus rebuked the wind and waves and walked on the water. Revelation says that in the new heaven and new earth “the sea is no more.” This lesson follows this thread and sees how God prevails over every frightening power."
+  zh: "海在圣经里常代表混乱和危险，神却分开红海、平静风浪，新天新地里“海也不再有了”。神怎样胜过令人害怕的力量。"
+  en: "In Scripture the sea often stands for chaos and danger, yet God parts the sea, calms storms, and in the new creation there is no more sea. How God overcomes what we fear."
 unit: images-2
 order: 8
 minutes: 8

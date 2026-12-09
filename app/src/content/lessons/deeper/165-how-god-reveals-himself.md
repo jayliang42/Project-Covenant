@@ -3,8 +3,8 @@ title:
   zh: "神怎样让人认识他：受造之物、良心、圣经和基督"
   en: "How God makes himself known: creation, conscience, Scripture, and Christ"
 summary:
-  zh: "“从来没有人看见神”，那我们怎么能认识他？诗篇说“诸天述说神的荣耀”，保罗说人心里有“是非之心”，希伯来书说神“在古时借着众先知……就在这末世借着他儿子晓谕我们”。神学上常把这些分成“普遍启示”和“特殊启示”。本课看神怎样让人认识他，以及这对读经和传福音有什么意义。"
-  en: "“No one has seen God at any time,” so how can we know him? A psalm says, “The heavens declare the glory of God”; Paul speaks of the conscience within people; Hebrews says God “spoken to the fathers through the prophets ... has at the end of these days spoken to us by his Son.” Theology often groups these as “general revelation” and “special revelation.” This lesson looks at how God makes himself known and what this means for reading Scripture and sharing the gospel."
+  zh: "受造之物、良心、圣经和基督：神怎样让人认识他。普遍启示和特殊启示，以及对读经和传福音的意义。"
+  en: "Creation, conscience, Scripture and Christ: how God makes himself known. General and special revelation, and what they mean for Bible reading and evangelism."
 unit: doctrine-salvation
 order: 17
 minutes: 8

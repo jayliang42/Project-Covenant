@@ -3,8 +3,8 @@ title:
   zh: "分担服事：叶忒罗给摩西的建议"
   en: "Sharing the load: Jethro's advice to Moses"
 summary:
-  zh: "摩西从早到晚坐着为百姓断事，他的岳父叶忒罗看了说：“你这做的不好……这事太重，你独自一人办理不了。”在教会和小组里，常常是几个人做了大部分的事，时间久了，人就累垮了。本课读叶忒罗的建议、摩西和七十位长老、使徒选立七个人的故事，看圣经怎样讲分担服事、培养别人，也照顾好自己。"
-  en: "Moses sat from morning to evening judging the people, and his father-in-law Jethro said, “The thing that you do is not good ... the thing is too heavy for you. You are not able to perform it yourself alone.” In churches and small groups a few people often do most of the work until they wear out. This lesson reads Jethro's advice, the story of Moses and the seventy elders, and the apostles choosing the seven, and looks at what Scripture says about sharing ministry, training others, and caring for yourself."
+  zh: "叶忒罗劝摩西不要独自担当，摩西选立七十位长老，使徒选立七个人。分担服事、培养别人，也照顾好自己。"
+  en: "Jethro told Moses not to carry everything alone; Moses appointed seventy elders, and the apostles chose seven helpers. Sharing ministry, developing others and caring for yourself."
 unit: leading
 order: 16
 minutes: 7

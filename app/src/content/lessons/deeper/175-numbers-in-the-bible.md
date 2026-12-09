@@ -3,8 +3,8 @@ title:
   zh: "圣经里的数字：七、十二、四十和六百六十六"
   en: "Numbers in the Bible: seven, twelve, forty, and six hundred sixty-six"
 summary:
-  zh: "创造有七日，以色列有十二支派，耶稣禁食四十昼夜，启示录说兽的数目是六百六十六。圣经里的一些数字除了记数，似乎也带着象征的意思。可是，读得太过，也会把经文变成猜谜。本课介绍几个常见数字的用法，以及读这些数字时要注意的地方。"
-  en: "Creation has seven days, Israel has twelve tribes, Jesus fasted forty days and forty nights, and Revelation says the number of the beast is six hundred sixty-six. Some numbers in Scripture seem to carry symbolic meaning as well as counting. Yet reading too much into them can turn Scripture into a puzzle. This lesson introduces how several common numbers are used and what to keep in mind when reading them."
+  zh: "七、十二、四十、六百六十六：圣经里一些数字带着象征的意思。常见数字的用法，以及不要把经文读成猜谜。"
+  en: "Seven, twelve, forty, six hundred sixty-six: some biblical numbers carry symbolic meaning. How common numbers are used, and how to avoid turning Scripture into a puzzle."
 unit: how-to-read
 order: 4
 minutes: 8

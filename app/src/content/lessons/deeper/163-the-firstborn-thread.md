@@ -3,8 +3,8 @@ title:
   zh: "长子的主线：从“以色列是我的长子”到“诸长子之会”"
   en: "The firstborn thread: from “Israel is my firstborn” to “the assembly of the firstborn”"
 summary:
-  zh: "在古代以色列，长子有特别的地位和责任。圣经里，神称以色列为“我的长子”；逾越节那夜，埃及的长子被击杀，以色列的长子因羔羊的血得蒙保守，从此“凡头生的是我的”。可是圣经里神又常常拣选次子。新约称耶稣是“首生的”“从死里首先复生的”“在许多弟兄中作长子”。本课顺着“长子”这条线读圣经。"
-  en: "In ancient Israel the firstborn had a special place and responsibility. In Scripture God calls Israel “my firstborn.” On the night of the Passover, Egypt's firstborn were struck while Israel's were spared by the lamb's blood, and from then on “all the firstborn are mine.” Yet in Scripture God often chose younger sons. The New Testament calls Jesus “the firstborn of all creation,” “the firstborn from the dead,” and “the firstborn among many brothers.” This lesson follows the firstborn thread through the Bible."
+  zh: "长子在以色列有特别的地位，神称以色列为长子，却常拣选次子；新约称耶稣为首生的、从死里首先复生的。长子的主线。"
+  en: "The firstborn held special status in Israel; God called Israel his firstborn yet often chose younger sons, and the New Testament calls Jesus the firstborn from the dead. The firstborn thread."
 unit: images-2
 order: 4
 minutes: 8

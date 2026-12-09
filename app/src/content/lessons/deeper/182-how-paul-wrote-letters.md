@@ -3,8 +3,8 @@ title:
   zh: "保罗怎样写信：代笔、亲笔、送信和读信"
   en: "How Paul wrote letters: scribes, signatures, couriers, and public reading"
 summary:
-  zh: "新约有一半以上的书卷是书信。这些信是怎样写成、送到、读给人听的？罗马书末了，代笔的德提也写了一句问安；保罗常在信末“亲笔问安”，说“我亲手写给你们的字是何等的大”；推基古、非比等人带着信和口信远行；信送到以后，要在教会里念给众人听，还要转给别的教会。本课从书信自己留下的线索，看保罗怎样写信，以及这对我们读书信有什么帮助。"
-  en: "More than half the books of the New Testament are letters. How were they written, delivered, and read? At the end of Romans, Tertius the scribe adds his own greeting; Paul often closes with a greeting “with my own hand” and says, “See with what large letters I write to you”; people such as Tychicus and Phoebe travelled with letters and news; once delivered, the letters were read aloud in church and passed on to other churches. This lesson follows the clues in the letters themselves to see how Paul wrote, and how this helps us read the letters."
+  zh: "代笔、亲笔问安、送信的人、在教会里念信：从书信本身的线索看保罗怎样写信，对读书信有什么帮助。"
+  en: "Scribes, greetings in his own hand, couriers, letters read aloud in church: clues from the letters on how Paul wrote, and how this helps us read them."
 unit: background
 order: 7
 minutes: 7

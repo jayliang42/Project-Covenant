@@ -3,8 +3,8 @@ title:
   zh: "耶柔米：把圣经译成拉丁文的人"
   en: "Jerome: the man who translated the Bible into Latin"
 summary:
-  zh: "耶柔米生于 4 世纪中叶，在罗马受教育，后来到叙利亚的旷野修道，开始学习希伯来文。罗马主教达马苏请他修订拉丁文的福音书，后来他在伯利恒住了多年，从希伯来文翻译旧约，就是后来所说的“武加大译本”的主要部分。本课介绍他的一生和翻译工作，也提到他对次经的看法和后人对他的一些批评。"
-  en: "Jerome was born in the mid-fourth century, educated in Rome, and later lived as an ascetic in the Syrian desert, where he began learning Hebrew. Damasus, bishop of Rome, asked him to revise the Latin Gospels, and later Jerome spent many years in Bethlehem translating the Old Testament from Hebrew, forming the core of what came to be called the Vulgate. This lesson introduces his life and translation work, his view of the apocryphal books, and some criticisms raised about him."
+  zh: "耶柔米在旷野学希伯来文，后来在伯利恒从原文翻译旧约，成了武加大译本的主要部分。他的翻译工作、对次经的看法和后人的批评。"
+  en: "Jerome learned Hebrew in the desert and later in Bethlehem translated the Old Testament from the original, the core of the Vulgate. His translation work, view of the Apocrypha and later critiques."
 unit: church-history
 order: 11
 minutes: 7

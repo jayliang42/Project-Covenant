@@ -3,8 +3,8 @@ title:
   zh: "七罪宗：教会传统里的一份品格清单"
   en: "The seven deadly sins: a list of character from church tradition"
 summary:
-  zh: "骄傲、贪婪、愤怒、嫉妒、色欲、贪食、懒惰，常被称为“七罪宗”。这份清单不在圣经里，是教会从圣经的教导中慢慢整理出来的：四世纪的修士埃瓦格里乌斯列出八种“恶念”，后来教宗格列高利一世在 590 年修订，阿奎那称它们为“首罪”，因为别的罪常从它们生出来。本课介绍这份清单的来历、圣经里相近的经文，以及它怎样帮助我们省察内心。"
-  en: "Pride, greed, wrath, envy, lust, gluttony, and sloth are often called the seven deadly sins. The list is not found in the Bible; the church drew it gradually from biblical teaching. The fourth-century monk Evagrius Ponticus listed eight evil thoughts; Pope Gregory I revised the list in 590; and Thomas Aquinas called them capital sins because other sins spring from them. This lesson introduces the list's history, related passages in Scripture, and how it can help us examine our hearts."
+  zh: "骄傲、贪婪、愤怒、嫉妒、色欲、贪食、懒惰这份清单不在圣经里，是教会从圣经整理出来的。它的来历和怎样帮助省察内心。"
+  en: "Pride, greed, wrath, envy, lust, gluttony and sloth: the church drew this list from Scripture, though the Bible itself has no such list. Its history, and how it helps examine the heart."
 unit: church-teaching
 order: 12
 minutes: 7

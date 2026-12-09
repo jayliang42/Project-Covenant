@@ -3,8 +3,8 @@ title:
   zh: "杯的主线：从“福杯满溢”到“新约的杯”"
   en: "The cup thread: from “my cup runs over” to “the cup of the new covenant”"
 summary:
-  zh: "圣经里的“杯”常常代表人从神手里领受的那一份：有“福杯满溢”和“救恩的杯”，也有先知说的“忿怒之杯”。耶稣在客西马尼园求父将“这杯”撤去，被捉拿的时候又说：“我父所给我的那杯，我岂可不喝呢？”在最后的晚餐，他拿起杯来，说这是“用我血所立的新约”。本课沿着这条线读，看审判的杯怎样变成恩典的杯。"
-  en: "In Scripture the “cup” often stands for the portion a person receives from God's hand: “my cup runs over” and “the cup of salvation,” and also the prophets' “cup of his wrath.” In Gethsemane Jesus asked the Father to remove “this cup,” and at his arrest he said, “The cup which the Father has given me, shall I not surely drink it?” At the Last Supper he took the cup and called it “the new covenant in my blood.” This lesson follows this thread and sees how the cup of judgment becomes a cup of grace."
+  zh: "福杯、救恩的杯、忿怒的杯，到耶稣在客西马尼园求父撤去的杯和最后晚餐的新约之杯。审判的杯怎样变成恩典的杯。"
+  en: "The overflowing cup, the cup of salvation, the cup of wrath, the cup Jesus prayed would pass in Gethsemane, and the new covenant cup. How the cup of judgment became a cup of grace."
 unit: images-2
 order: 5
 minutes: 8

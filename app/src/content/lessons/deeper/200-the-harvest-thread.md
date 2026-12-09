@@ -3,8 +3,8 @@ title:
   zh: "收割的主线：从“稼穑不停息”到“地上的庄稼已经熟透”"
   en: "The harvest thread: from “seed time and harvest” to “the harvest of the earth is ripe”"
 summary:
-  zh: "洪水以后，神应许：“地还存留的时候，稼穑、寒暑、冬夏、昼夜就永不停息了。”以色列人收割的时候，要把初熟的一捆献给神，也要留下田角给穷人和寄居的。诗人说：“流泪撒种的，必欢呼收割！”耶稣说：“要收的庄稼多，做工的人少。”保罗称复活的基督为“初熟的果子”。启示录说：“地上的庄稼已经熟透了。”本课顺着收割这条线，看神的信实、慷慨、宣教和最后的审判。"
-  en: "After the flood God promised, “While the earth remains, seed time and harvest ... will not cease.” At harvest Israel brought the first sheaf to God and left the field's edges for the poor and the foreigner. A psalmist sang, “Those who sow in tears will reap in joy.” Jesus said, “The harvest indeed is plentiful, but the laborers are few.” Paul called the risen Christ “the first fruits.” Revelation says, “the harvest of the earth is ripe!” This lesson follows the harvest through Scripture to see God's faithfulness, generosity, mission, and final judgment."
+  zh: "从“稼穑不停息”、初熟的一捆和留给穷人的田角，到“庄稼多，工人少”和最后的收割。收割的主线讲神的信实、慷慨、宣教和审判。"
+  en: "From the promise of seedtime and harvest, firstfruits and gleanings for the poor, to a plentiful harvest with few workers and the final reaping. The harvest thread: God's faithfulness, generosity, mission and judgment."
 unit: images-2
 order: 12
 minutes: 7
