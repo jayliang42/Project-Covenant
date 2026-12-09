@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约拿单把什么给了大卫？", en: "What did Jonathan give David?" }
     options:
-      - { zh: "外袍、战衣、刀、弓和腰带", en: "His robe, clothing, sword, bow, and sash" }
-      - { zh: "一块田地", en: "A field" }
-      - { zh: "王冠", en: "A crown" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 18:4。", en: "See 1 Samuel 18:4." }
+      - { zh: "一块在基比亚的田地", en: "A field in Gibeah" }
+      - { zh: "扫罗王的王冠和印", en: "King Saul's crown and seal" }
+      - { zh: "外袍、战衣、刀、弓和腰带", en: "His robe, armor, sword, bow and belt" }
+    answer: 2
+    explain: { zh: "约拿单爱大卫如同爱自己的性命，就与他结盟，“从身上脱下外袍，给了大卫，又将战衣、刀、弓、腰带都给了他”（撒上 18:3-4）。作为王子，他好像把自己的继承权也让给了大卫。", en: "Jonathan loved David as his own soul and made a covenant with him, giving him his robe, armor, sword, bow and belt (1 Samuel 18:3-4). As crown prince he seems to have yielded his own claim to David." }
   - q: { zh: "大卫作王以后，为什么恩待米非波设？", en: "After becoming king, why did David show kindness to Mephibosheth?" }
     options:
+      - { zh: "因为扫罗临终嘱咐他", en: "Because Saul asked him before dying" }
       - { zh: "因为约拿单的缘故", en: "For Jonathan's sake" }
-      - { zh: "因为米非波设很富有", en: "Because Mephibosheth was rich" }
-      - { zh: "因为扫罗吩咐他", en: "Because Saul told him to" }
-    answer: 0
-    explain: { zh: "见撒母耳记下 9:1-7。", en: "See 2 Samuel 9:1-7." }
+      - { zh: "因为米非波设立了战功", en: "Because Mephibosheth won a battle" }
+    answer: 1
+    explain: { zh: "大卫问：“扫罗家还有剩下的人没有？我要因约拿单的缘故向他施恩”（撒下 9:1），就把扫罗的田地都归还瘸腿的米非波设，让他常与王同席吃饭（撒下 9:7）。大卫遵守了与约拿单的盟约。", en: "David asked whether anyone was left of Saul's house to whom he could show kindness for Jonathan's sake (2 Samuel 9:1), then restored Saul's land to lame Mephibosheth and had him eat at the king's table always (2 Samuel 9:7). David kept his covenant with Jonathan." }
 ---
 
 ## 两个人的心契合 | Two hearts knit together

@@ -29,17 +29,17 @@ check:
   - q: { zh: "五旬节那天，彼得引用约珥书哪一段？", en: "On Pentecost, which passage of Joel did Peter quote?" }
     options:
       - { zh: "神要将他的灵浇灌凡有血气的", en: "God will pour out his Spirit on all flesh" }
-      - { zh: "蝗灾的描写", en: "The description of the locusts" }
-      - { zh: "约珥的家谱", en: "Joel's genealogy" }
+      - { zh: "蝗虫吃尽田地的出产", en: "Locusts devouring the land's produce" }
+      - { zh: "要撕裂心肠，不撕裂衣服", en: "Tear your heart and not your garments" }
     answer: 0
-    explain: { zh: "见使徒行传 2:16-21 和约珥书 2:28-32。", en: "See Acts 2:16-21 and Joel 2:28-32." }
+    explain: { zh: "五旬节门徒被圣灵充满，众人以为他们醉了。彼得说这正是约珥所说的：“在末后的日子，我要将我的灵浇灌凡有血气的”（徒 2:16-17；珥 2:28）。蝗灾和撕裂心肠也都在约珥书里，但彼得那天引用的是浇灌圣灵这一段。", en: "At Pentecost the disciples were filled with the Spirit and some thought them drunk. Peter said this was what Joel spoke of: “in the last days... I will pour out my Spirit on all flesh” (Acts 2:16-17; Joel 2:28). The locusts and the call to tear one's heart are also in Joel, but Peter quoted the outpouring of the Spirit." }
   - q: { zh: "约珥书 2:13 说神有怎样的性情？", en: "According to Joel 2:13, what is God like?" }
     options:
-      - { zh: "有恩典，有怜悯，不轻易发怒，有丰盛的慈爱", en: "Gracious and merciful, slow to anger, abundant in loving kindness" }
-      - { zh: "冷漠，不在乎", en: "Cold and indifferent" }
-      - { zh: "容易发怒", en: "Quick to anger" }
+      - { zh: "有恩典有怜悯，不轻易发怒", en: "Gracious and merciful, slow to anger" }
+      - { zh: "公义严厉，必不以有罪为无罪", en: "Just and stern, never clearing the guilty" }
+      - { zh: "遥远隐藏，不容易寻见", en: "Distant and hidden, hard to find" }
     answer: 0
-    explain: { zh: "见约珥书 2:13，这和出埃及记 34:6 的话相近。", en: "See Joel 2:13, which echoes Exodus 34:6." }
+    explain: { zh: "约珥呼召百姓“撕裂心肠，不撕裂衣服，归向耶和华”，因为他“有恩典，有怜悯，不轻易发怒，有丰盛的慈爱”（珥 2:13）。这几乎是出埃及记 34:6 神向摩西宣告自己名字时的原话。", en: "Joel called the people to tear their hearts and not their garments and return to Yahweh, for he is “gracious and merciful, slow to anger, and abundant in loving kindness” (Joel 2:13), almost the same words God used in proclaiming his name to Moses in Exodus 34:6." }
 ---
 
 ## 一场蝗灾 | A locust plague

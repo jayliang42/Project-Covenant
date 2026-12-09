@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说提摩太的信心先在谁的心里？", en: "In whom did Paul say Timothy's faith lived first?" }
     options:
-      - { zh: "外祖母罗以和母亲友妮基", en: "His grandmother Lois and his mother Eunice" }
-      - { zh: "他的父亲", en: "His father" }
-      - { zh: "巴拿巴", en: "Barnabas" }
+      - { zh: "外祖母罗以和母亲友妮基", en: "His grandmother Lois and mother Eunice" }
+      - { zh: "他的父亲和外祖父", en: "His father and grandfather" }
+      - { zh: "百基拉和亚居拉", en: "Priscilla and Aquila" }
     answer: 0
-    explain: { zh: "见提摩太后书 1:5。", en: "See 2 Timothy 1:5." }
+    explain: { zh: "保罗说提摩太无伪的信心，“是先在你外祖母罗以和你母亲友妮基心里的”（提后 1:5），又说他从小明白圣经（提后 3:15）。使徒行传 16:1 说他父亲是希腊人。", en: "Paul says Timothy's sincere faith first lived in his grandmother Lois and his mother Eunice (2 Timothy 1:5), and that he had known the Scriptures from childhood (2 Timothy 3:15). Acts 16:1 says his father was Greek." }
   - q: { zh: "保罗劝提摩太在哪些方面作信徒的榜样？", en: "In what areas did Paul urge Timothy to be an example?" }
     options:
-      - { zh: "言语、行为、爱心、信心、清洁", en: "Word, way of life, love, faith, and purity" }
-      - { zh: "财富和地位", en: "Wealth and status" }
-      - { zh: "年龄和经验", en: "Age and experience" }
-    answer: 0
-    explain: { zh: "见提摩太前书 4:12。", en: "See 1 Timothy 4:12." }
+      - { zh: "讲道、教导、带领、管理、施舍", en: "Preaching, teaching, leading, managing and giving" }
+      - { zh: "禁食、祷告、读经、守节、奉献", en: "Fasting, prayer, reading, feasts and offerings" }
+      - { zh: "言语、行为、爱心、信心、清洁", en: "Speech, conduct, love, faith and purity" }
+    answer: 2
+    explain: { zh: "保罗说：“不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样”（提前 4:12）。年轻人可以用生活赢得别人的尊重。", en: "Paul wrote, “Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity” (1 Timothy 4:12). A young person can earn respect through how they live." }
 ---
 
 ## 外祖母和母亲的信心 | The faith of a grandmother and mother

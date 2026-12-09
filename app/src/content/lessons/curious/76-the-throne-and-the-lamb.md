@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "四活物昼夜不住地说什么？", en: "What do the four living creatures say day and night?" }
     options:
-      - { zh: "圣哉！圣哉！圣哉！", en: "Holy, holy, holy" }
-      - { zh: "哈利路亚", en: "Hallelujah" }
-      - { zh: "阿们", en: "Amen" }
-    answer: 0
-    explain: { zh: "见启示录 4:8，也比较以赛亚书 6:3。", en: "See Revelation 4:8, and compare Isaiah 6:3." }
+      - { zh: "哈利路亚！", en: "Hallelujah!" }
+      - { zh: "曾被杀的羔羊是配得的！", en: "Worthy is the Lamb who was killed!" }
+      - { zh: "圣哉！圣哉！圣哉！", en: "Holy, holy, holy!" }
+    answer: 2
+    explain: { zh: "四活物“昼夜不住地说：圣哉！圣哉！圣哉！主神是昔在、今在、以后永在的全能者”（启 4:8），和以赛亚看见撒拉弗呼喊的话相似（赛 6:3）。“羔羊是配得的”是 5 章众天使唱的，“哈利路亚”在 19 章。", en: "The four living creatures never rest day and night, saying, “Holy, holy, holy is the Lord God, the Almighty, who was and who is and who is to come!” (Revelation 4:8), echoing the seraphim in Isaiah 6:3. “Worthy is the Lamb” is sung by angels in chapter 5; “Hallelujah” comes in chapter 19." }
   - q: { zh: "为什么羔羊配展开书卷？", en: "Why is the Lamb worthy to open the scroll?" }
     options:
-      - { zh: "因为他曾被杀，用自己的血从各族各国中买了人来归于神", en: "Because he was slain and by his blood bought people for God from every tribe and nation" }
-      - { zh: "因为他最强壮", en: "Because he is the strongest" }
-      - { zh: "因为他年纪最大", en: "Because he is the oldest" }
+      - { zh: "因为他曾被杀，用血买了人归于神", en: "Because he was killed and bought people for God with his blood" }
+      - { zh: "因为他是天上最有能力的天使", en: "Because he is the mightiest angel in heaven" }
+      - { zh: "因为他是大卫家族的长子", en: "Because he is the firstborn of David's family" }
     answer: 0
-    explain: { zh: "见启示录 5:9。", en: "See Revelation 5:9." }
+    explain: { zh: "长老说犹大支派中的狮子得胜了，约翰转身却看见一只像是被杀过的羔羊。众人唱新歌：“你配拿书卷……因为你曾被杀，用自己的血从各族、各方、各民、各国中买了人来，叫他们归于神”（启 5:9）。", en: "An elder announced that the Lion of Judah had overcome, yet John turned and saw a Lamb looking as if it had been slain. They sang a new song: “You are worthy to take the book... for you were killed, and bought us for God with your blood out of every tribe, language, people, and nation” (Revelation 5:9)." }
 ---
 
 ## 天上有门开了 | A door opened in heaven

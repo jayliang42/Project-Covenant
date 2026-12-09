@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "芥菜种的比喻说明天国有什么特点？", en: "What does the parable of the mustard seed show about the kingdom?" }
     options:
-      - { zh: "开始很小，后来长得很大", en: "It starts very small and grows very large" }
-      - { zh: "一开始就很大", en: "It is large from the start" }
-      - { zh: "永远不会长大", en: "It never grows" }
-    answer: 0
-    explain: { zh: "见马太福音 13:31-32。", en: "See Matthew 13:31-32." }
+      - { zh: "要撒在好土里才会结实", en: "It bears fruit only in good soil" }
+      - { zh: "开始很小，后来长得很大", en: "It starts small and grows large" }
+      - { zh: "要先除去稗子，才能生长", en: "Weeds must be removed before it can grow" }
+    answer: 1
+    explain: { zh: "芥菜种是百种里最小的，长起来却比各样的菜都大，成了树，飞鸟来宿在枝上（太 13:31-32）。耶稣用它说明天国开始时不起眼，后来却扩展得很广。好土和稗子是另外两个比喻。", en: "The mustard seed is the smallest of seeds, yet grows larger than the garden plants and becomes a tree where birds nest (Matthew 13:31-32). Jesus used it to show the Kingdom starts unnoticed but spreads widely. Good soil and the weeds belong to other parables." }
   - q: { zh: "在马可福音 4 章，撒种的人睡觉起来，种子怎样了？", en: "In Mark 4, what happened to the seed while the sower slept and rose?" }
     options:
       - { zh: "发芽渐长，那人却不晓得如何这样", en: "It sprouted and grew, though he did not know how" }
-      - { zh: "被鸟吃了", en: "Birds ate it" }
-      - { zh: "一直没有发芽", en: "It never sprouted" }
+      - { zh: "被飞鸟吃掉了一半", en: "Half of it was eaten by birds" }
+      - { zh: "要等他浇水施肥才发芽", en: "It sprouted only after he watered it" }
     answer: 0
-    explain: { zh: "见马可福音 4:26-29。", en: "See Mark 4:26-29." }
+    explain: { zh: "这个比喻只记在马可福音：人把种撒在地上，黑夜睡觉，白日起来，种子就发芽渐长，“那人却不晓得如何这样”（可 4:26-29）。神国的生长靠神的能力，人看不见过程。", en: "This parable appears only in Mark: a man scatters seed, sleeps and rises night and day, and the seed sprouts and grows, though he does not know how (Mark 4:26-29). The Kingdom grows by God's power, in ways people cannot see." }
 ---
 
 ## 神的国近了 | God's kingdom is at hand

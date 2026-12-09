@@ -29,17 +29,17 @@ check:
   - q: { zh: "喇合怎样说到以色列的神？", en: "What did Rahab say about Israel's God?" }
     options:
       - { zh: "他本是上天下地的神", en: "He is God in heaven above and on earth beneath" }
-      - { zh: "他只是以色列的一个地方神", en: "He is only a local god of Israel" }
-      - { zh: "她不认识他", en: "She did not know him" }
+      - { zh: "他是以色列人的战神", en: "He is Israel's god of war" }
+      - { zh: "他和耶利哥的神一样大", en: "He is as great as Jericho's gods" }
     answer: 0
-    explain: { zh: "见约书亚记 2:11。", en: "See Joshua 2:11." }
+    explain: { zh: "喇合对探子说，她听见神使红海干了，人心就消化了，因为“耶和华─你们的神本是上天下地的神”（书 2:11）。一个迦南妇女，在以色列人进城之前就承认了耶和华。", en: "Rahab told the spies that hearing how God dried up the Red Sea, their hearts melted, “for Yahweh your God, he is God in heaven above, and on earth beneath” (Joshua 2:11). A Canaanite woman confessed Yahweh before Israel even entered the city." }
   - q: { zh: "新约在哪里提到喇合？", en: "Where does the New Testament mention Rahab?" }
     options:
-      - { zh: "马太福音的家谱、希伯来书 11 章和雅各书 2 章", en: "Matthew's genealogy, Hebrews 11, and James 2" }
-      - { zh: "只有启示录", en: "Only in Revelation" }
-      - { zh: "新约没有提到她", en: "The New Testament does not mention her" }
-    answer: 0
-    explain: { zh: "见马太福音 1:5、希伯来书 11:31 和雅各书 2:25。", en: "See Matthew 1:5, Hebrews 11:31, and James 2:25." }
+      - { zh: "使徒行传和启示录", en: "Acts and Revelation" }
+      - { zh: "马太福音的家谱、希伯来书和雅各书", en: "Matthew's genealogy, Hebrews and James" }
+      - { zh: "路加福音的家谱和罗马书", en: "Luke's genealogy and Romans" }
+    answer: 1
+    explain: { zh: "新约三次提到喇合：她是耶稣家谱中的一位（太 1:5），希伯来书说她“因着信”没有和不顺从的人一同灭亡（来 11:31），雅各书说她接待使者，是因行为称义的例子（雅 2:25）。", en: "The New Testament mentions Rahab three times: in Jesus' genealogy (Matthew 1:5), in Hebrews as one who by faith did not perish with the disobedient (Hebrews 11:31), and in James as an example of being justified by works when she received the messengers (James 2:25)." }
 ---
 
 ## 耶利哥城里的一个女人 | A woman in Jericho

@@ -28,10 +28,10 @@ reflect:
 check:
   - q: { zh: "约拿书 4:2 和那鸿书 1:3 都引用了哪一段经文的话？", en: "Jonah 4:2 and Nahum 1:3 both echo which passage?" }
     options:
-      - { zh: "出埃及记 34:6-7，神向摩西宣告的名", en: "Exodus 34:6-7, the name God proclaimed to Moses" }
-      - { zh: "创世记 1:1", en: "Genesis 1:1" }
-      - { zh: "诗篇 23 篇", en: "Psalm 23" }
-    answer: 0
+      - { zh: "申命记 6:4-5", en: "Deuteronomy 6:4-5" }
+      - { zh: "诗篇 103:8-10", en: "Psalm 103:8-10" }
+      - { zh: "出埃及记 34:6-7", en: "Exodus 34:6-7" }
+    answer: 2
     explain: { zh: "比较约拿书 4:2、那鸿书 1:3 和出埃及记 34:6-7。", en: "Compare Jonah 4:2, Nahum 1:3, and Exodus 34:6-7." }
   - q: { zh: "那鸿书 1:15 说有报好信传平安之人的脚登山。哪一处经文有相似的话？", en: "Nahum 1:15 speaks of the feet of one who brings good news on the mountains. Which passage has similar words?" }
     options:

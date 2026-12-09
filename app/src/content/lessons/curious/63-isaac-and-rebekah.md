@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "亚伯拉罕的仆人在井旁祷告时，求神给他什么记号？", en: "What sign did Abraham's servant ask for at the well?" }
     options:
-      - { zh: "那个女子愿意给他水喝，也给骆驼喝", en: "The young woman would give him a drink and water his camels too" }
-      - { zh: "天上有火降下来", en: "Fire falling from heaven" }
-      - { zh: "井水变成酒", en: "The well water turning into wine" }
-    answer: 0
-    explain: { zh: "见创世记 24:12-14。", en: "See Genesis 24:12-14." }
+      - { zh: "井旁站着拿鹤家的人", en: "Someone from Nahor's family at the well" }
+      - { zh: "女子给他水喝，也为骆驼打水", en: "A woman would give him water and water his camels" }
+      - { zh: "女子说出亚伯拉罕的名字", en: "A woman would speak Abraham's name" }
+    answer: 1
+    explain: { zh: "仆人求神：他向哪个女子要水喝，她若说“请喝，我也给你的骆驼喝”，就是神给以撒预定的妻子（创 24:12-14）。这个记号考验的是品格：十匹骆驼走了远路，要喝很多水。", en: "The servant asked that the woman who answered his request for a drink with an offer to water his camels too would be the one God chose for Isaac (Genesis 24:12-14). The sign tested character: ten camels after a long journey drink a great deal." }
   - q: { zh: "利百加不生育的时候，以撒做了什么？", en: "What did Isaac do when Rebekah could not have children?" }
     options:
+      - { zh: "娶了她的使女为妾", en: "He took her servant as a concubine" }
+      - { zh: "带她去埃及求医", en: "He took her to Egypt for a cure" }
       - { zh: "为她祈求耶和华", en: "He prayed to Yahweh for her" }
-      - { zh: "另娶一个妻子", en: "He took another wife" }
-      - { zh: "什么也没做", en: "Nothing" }
-    answer: 0
-    explain: { zh: "见创世记 25:21。", en: "See Genesis 25:21." }
+    answer: 2
+    explain: { zh: "“以撒因他妻子不生育，就为她祈求耶和华；耶和华应允他的祈求”（创 25:21）。以撒没有像父亲那样另找使女。利百加怀孕时，以撒已经六十岁，他们等了二十年（创 25:20, 26）。", en: "“Isaac entreated Yahweh for his wife, because she was barren. Yahweh was entreated by him” (Genesis 25:21). Unlike his father, Isaac did not take a servant woman. Isaac was sixty when the twins were born; they had waited twenty years (Genesis 25:20, 26)." }
 ---
 
 ## 为以撒找妻子 | Finding a wife for Isaac

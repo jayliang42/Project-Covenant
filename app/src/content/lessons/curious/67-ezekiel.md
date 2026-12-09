@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以西结在哪里看见神的异象？", en: "Where did Ezekiel see visions of God?" }
     options:
-      - { zh: "在迦勒底人之地的迦巴鲁河边", en: "By the river Chebar in the land of the Chaldeans" }
-      - { zh: "在耶路撒冷的圣殿里", en: "In the temple in Jerusalem" }
-      - { zh: "在西奈山上", en: "On Mount Sinai" }
-    answer: 0
-    explain: { zh: "见以西结书 1:1-3。", en: "See Ezekiel 1:1-3." }
+      - { zh: "约旦河旁的旷野", en: "In the wilderness by the Jordan" }
+      - { zh: "迦勒底人之地的迦巴鲁河边", en: "By the river Chebar in the land of the Chaldeans" }
+      - { zh: "耶路撒冷圣殿的内院", en: "In the inner court of the Jerusalem temple" }
+    answer: 1
+    explain: { zh: "以西结是被掳到巴比伦的祭司，在迦勒底人之地的迦巴鲁河边看见神的异象（结 1:1-3）。神的荣耀在被掳之地向他显现，说明神不局限在耶路撒冷。", en: "Ezekiel was a priest exiled to Babylon and saw visions of God by the river Chebar in the land of the Chaldeans (Ezekiel 1:1-3). God's glory appeared to him in exile, showing that God was not confined to Jerusalem." }
   - q: { zh: "以西结书最后说，那城的名字要叫什么？", en: "At the end of Ezekiel, what is the city's name to be?" }
     options:
+      - { zh: "耶和华我们的义", en: "Yahweh our righteousness" }
+      - { zh: "平安的城", en: "The city of peace" }
       - { zh: "耶和华的所在", en: "Yahweh is there" }
-      - { zh: "新巴比伦", en: "New Babylon" }
-      - { zh: "大卫的城", en: "The city of David" }
-    answer: 0
-    explain: { zh: "见以西结书 48:35。", en: "See Ezekiel 48:35." }
+    answer: 2
+    explain: { zh: "以西结书最后一句说：“从此以后，这城的名字必称为‘耶和华的所在’”（结 48:35）。全书从神的荣耀离开圣殿（10 章）开始，到神重新住在他百姓中间结束。“耶和华我们的义”出自耶利米书 23:6。", en: "The last line of Ezekiel: “The name of the city from that day shall be, ‘Yahweh is there’” (Ezekiel 48:35). The book moves from God's glory leaving the temple (chapter 10) to God dwelling among his people again. “Yahweh our righteousness” comes from Jeremiah 23:6." }
 ---
 
 ## 河边的祭司 | A priest by the river

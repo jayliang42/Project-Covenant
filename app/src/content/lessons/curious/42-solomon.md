@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "神在梦中问所罗门要什么，他求了什么？", en: "When God asked Solomon in a dream what he wanted, what did he ask for?" }
     options:
-      - { zh: "仇敌的性命", en: "The lives of his enemies" }
+      - { zh: "灭绝仇敌的性命", en: "The death of his enemies" }
       - { zh: "智慧，好判断神的百姓", en: "Wisdom to judge God's people" }
-      - { zh: "长寿和财富", en: "Long life and riches" }
+      - { zh: "长寿和许多财富", en: "Long life and great riches" }
     answer: 1
     explain: { zh: "见列王纪上 3:9-12。神说他没有为自己求寿、求富，也不求灭绝仇敌。", en: "See 1 Kings 3:9-12. God noted that he had not asked for long life, riches, or the death of his enemies." }
   - q: { zh: "所罗门晚年的问题是什么？", en: "What went wrong for Solomon in old age?" }

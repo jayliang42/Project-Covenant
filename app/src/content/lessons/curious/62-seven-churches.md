@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "耶稣责备以弗所教会什么？", en: "What did Jesus rebuke the church in Ephesus for?" }
     options:
-      - { zh: "把起初的爱心离弃了", en: "Leaving their first love" }
-      - { zh: "太穷了", en: "Being too poor" }
-      - { zh: "人太少", en: "Having too few members" }
-    answer: 0
-    explain: { zh: "见启示录 2:4-5。", en: "See Revelation 2:4-5." }
+      - { zh: "不冷不热，像温水", en: "They were lukewarm" }
+      - { zh: "离弃了起初的爱心", en: "They had left their first love" }
+      - { zh: "容让假先知耶洗别", en: "They tolerated the false prophet Jezebel" }
+    answer: 1
+    explain: { zh: "耶稣称赞以弗所教会劳碌忍耐、不容恶人，却责备他们“把起初的爱心离弃了”，要他们回想、悔改，行起初所行的事（启 2:2-5）。容让耶洗别的是推雅推喇教会（2:20），不冷不热的是老底嘉（3:16）。", en: "Jesus praised Ephesus for toil, endurance and intolerance of evil, but rebuked them for leaving their first love, calling them to remember, repent and do the first works (Revelation 2:2-5). Thyatira tolerated Jezebel (2:20); Laodicea was lukewarm (3:16)." }
   - q: { zh: "耶稣说老底嘉教会是什么样子？", en: "How did Jesus describe the church in Laodicea?" }
     options:
-      - { zh: "不冷也不热，如温水", en: "Neither cold nor hot, lukewarm" }
-      - { zh: "火热", en: "On fire" }
-      - { zh: "冰冷", en: "Ice cold" }
-    answer: 0
+      - { zh: "为主的名受苦，却没有退后", en: "Suffering for his name without falling back" }
+      - { zh: "有一点力量，也遵守了主的道", en: "Having a little power and keeping his word" }
+      - { zh: "不冷也不热，如温水", en: "Neither cold nor hot, but lukewarm" }
+    answer: 2
     explain: { zh: "见启示录 3:15-16。接着耶稣说：“我站在门外叩门”（启 3:20）。", en: "See Revelation 3:15-16. Then Jesus says, “I stand at the door and knock” (Revelation 3:20)." }
 sources:
   - label: { zh: "亚细亚的七个教会（维基百科）", en: "Seven churches of Asia (Wikipedia)" }

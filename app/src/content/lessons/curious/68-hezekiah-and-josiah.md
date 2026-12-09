@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "希西家收到亚述王的恐吓信以后做了什么？", en: "What did Hezekiah do after receiving the Assyrian king's threatening letter?" }
     options:
-      - { zh: "上耶和华的殿，把信展开在耶和华面前祷告", en: "Went up to Yahweh's house, spread the letter before Yahweh, and prayed" }
-      - { zh: "马上投降", en: "Surrendered at once" }
-      - { zh: "向埃及求救", en: "Asked Egypt for help" }
+      - { zh: "把信展开在耶和华面前祷告", en: "Spread the letter before Yahweh and prayed" }
+      - { zh: "派使者到埃及求救兵", en: "Sent envoys to Egypt for help" }
+      - { zh: "把殿里的金银送给亚述王", en: "Sent the temple's gold to Assyria" }
     answer: 0
-    explain: { zh: "见列王纪下 19:14-19。", en: "See 2 Kings 19:14-19." }
+    explain: { zh: "希西家接过亚述王的恐吓信，“就上耶和华的殿，将书信在耶和华面前展开”，求神拯救，好叫天下万国都知道惟有耶和华是神（王下 19:14-19）。他早先确实曾把金银送给亚述王（王下 18:15-16），这次却转向祷告。", en: "Hezekiah received the threatening letter, “went up to Yahweh’s house, and spread it before Yahweh,” praying for deliverance so all kingdoms would know Yahweh alone is God (2 Kings 19:14-19). Earlier he had sent silver and gold to Assyria (2 Kings 18:15-16); this time he turned to prayer." }
   - q: { zh: "约西亚听见殿里找到的律法书上的话，有什么反应？", en: "How did Josiah respond when he heard the book of the law found in the temple?" }
     options:
-      - { zh: "撕裂衣服，在神面前自卑哭泣，然后带领百姓立约", en: "He tore his clothes, humbled himself and wept before God, then led the people in a covenant" }
-      - { zh: "把书收起来", en: "He put the book away" }
-      - { zh: "叫人把书烧了", en: "He had the book burned" }
-    answer: 0
-    explain: { zh: "见列王纪下 22:11、22:19 和 23:2-3。", en: "See 2 Kings 22:11, 22:19, and 23:2-3." }
+      - { zh: "把书送去给先知以赛亚查验", en: "Sent it to the prophet Isaiah to verify" }
+      - { zh: "撕裂衣服，自卑哭泣，带领百姓立约", en: "Tore his clothes, wept humbly, and led the people in covenant" }
+      - { zh: "命令祭司把书抄写一份存档", en: "Ordered the priests to copy and file it" }
+    answer: 1
+    explain: { zh: "约西亚听见律法书上的话，就撕裂衣服（王下 22:11）。他派人去问女先知户勒大，神说因为他心里敬服、自卑哭泣，必蒙垂听（22:19）。随后他召集百姓，在耶和华面前立约遵行（23:2-3）。以赛亚在约西亚之前的时代就已经去世。", en: "On hearing the words of the law, Josiah tore his clothes (2 Kings 22:11). He sent to inquire of the prophetess Huldah, and God said that because his heart was tender and he humbled himself and wept, he was heard (22:19). Then he gathered the people to make a covenant before Yahweh (23:2-3). Isaiah had lived in an earlier generation." }
 sources:
   - label: { zh: "西拿基立年鉴（维基百科）", en: "Sennacherib's Annals (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sennacherib%27s_Annals"

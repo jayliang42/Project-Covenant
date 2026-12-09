@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "律法师问耶稣的问题是什么？", en: "What did the lawyer ask Jesus?" }
     options:
+      - { zh: "哪一条诫命是最大的？", en: "Which commandment is the greatest?" }
+      - { zh: "我当怎样爱我的仇敌？", en: "How should I love my enemy?" }
       - { zh: "谁是我的邻舍呢？", en: "Who is my neighbor?" }
-      - { zh: "我该向谁纳税？", en: "To whom should I pay taxes?" }
-      - { zh: "哪一条诫命最小？", en: "Which commandment is least?" }
-    answer: 0
-    explain: { zh: "见路加福音 10:29。", en: "See Luke 10:29." }
+    answer: 2
+    explain: { zh: "律法师先问怎样承受永生，耶稣问他律法怎样写，他答爱神、爱人如己。他“要显明自己有理”，就问：“谁是我的邻舍呢？”（路 10:29）。耶稣用好撒马利亚人的故事回答。", en: "The lawyer first asked how to inherit eternal life; Jesus asked what the law said, and he answered with love for God and neighbor. “Desiring to justify himself,” he asked, “Who is my neighbor?” (Luke 10:29). Jesus answered with the story of the good Samaritan." }
   - q: { zh: "故事最后，耶稣对律法师说什么？", en: "At the end of the story, what did Jesus say to the lawyer?" }
     options:
+      - { zh: "你要先去和撒马利亚人和好", en: "First go and make peace with the Samaritans" }
+      - { zh: "你要变卖所有的分给穷人", en: "Sell all you have and give to the poor" }
       - { zh: "你去照样行吧", en: "Go and do likewise" }
-      - { zh: "你已经做得很好了", en: "You have already done well" }
-      - { zh: "撒马利亚人不算邻舍", en: "Samaritans do not count as neighbours" }
-    answer: 0
-    explain: { zh: "见路加福音 10:37。", en: "See Luke 10:37." }
+    answer: 2
+    explain: { zh: "耶稣问三个人中哪一个是落在强盗手中那人的邻舍，律法师答“是怜悯他的”，耶稣说：“你去照样行吧”（路 10:36-37）。问题从“谁是我的邻舍”变成“我要作谁的邻舍”。", en: "Jesus asked which of the three proved a neighbor to the man attacked by robbers; the lawyer said, “He who showed mercy,” and Jesus said, “Go and do likewise” (Luke 10:36-37). The question shifted from “who is my neighbor” to “whose neighbor will I be.”" }
 sources:
   - label: { zh: "好撒马利亚人的比喻（维基百科）", en: "Parable of the Good Samaritan (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Parable_of_the_Good_Samaritan"

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "十二个探子里，哪两个人劝百姓不要怕？", en: "Which two of the twelve spies urged the people not to fear?" }
     options:
+      - { zh: "迦勒和户珥", en: "Caleb and Hur" }
       - { zh: "约书亚和迦勒", en: "Joshua and Caleb" }
-      - { zh: "摩西和亚伦", en: "Moses and Aaron" }
-      - { zh: "大卫和约拿单", en: "David and Jonathan" }
-    answer: 0
-    explain: { zh: "见民数记 14:6-9。", en: "See Numbers 14:6-9." }
+      - { zh: "约书亚和非尼哈", en: "Joshua and Phinehas" }
+    answer: 1
+    explain: { zh: "十个探子说那地的人高大，城又坚固；只有约书亚和迦勒撕裂衣服，说：“耶和华与我们同在，不要怕他们”（民 14:6-9）。后来出埃及的那一代人中，只有这两人进了迦南。", en: "Ten spies said the people were giants and the cities fortified; only Joshua and Caleb tore their clothes and said Yahweh was with them, so do not fear (Numbers 14:6-9). Of the generation that left Egypt, only these two entered Canaan." }
   - q: { zh: "耶稣用铜蛇的故事说明什么？", en: "What did Jesus use the bronze serpent story to explain?" }
     options:
-      - { zh: "人子也要被举起来，叫信他的得永生", en: "The Son of Man must be lifted up, so that whoever believes in him has eternal life" }
-      - { zh: "怎样医治蛇咬", en: "How to treat snakebites" }
-      - { zh: "旷野的危险", en: "The dangers of the wilderness" }
+      - { zh: "人子也要被举起来，叫信他的得永生", en: "The Son of Man must be lifted up, that believers may have eternal life" }
+      - { zh: "人在旷野要靠神的供应", en: "People in the wilderness must rely on God" }
+      - { zh: "拜偶像会招来毒蛇的刑罚", en: "Idolatry brings the punishment of serpents" }
     answer: 0
-    explain: { zh: "见约翰福音 3:14-15。", en: "See John 3:14-15." }
+    explain: { zh: "耶稣对尼哥底母说：“摩西在旷野怎样举蛇，人子也必照样被举起来，叫一切信他的都得永生”（约 3:14-15）。被蛇咬的以色列人仰望铜蛇就活了（民 21:8-9），人仰望被举在十字架上的耶稣，也得生命。", en: "Jesus told Nicodemus that as Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may have eternal life (John 3:14-15). Bitten Israelites who looked at the bronze serpent lived (Numbers 21:8-9); those who look to Jesus lifted on the cross receive life." }
 ---
 
 ## 流奶与蜜之地 | A land flowing with milk and honey

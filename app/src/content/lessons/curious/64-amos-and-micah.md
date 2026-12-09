@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "阿摩司被神呼召以前是做什么的？", en: "What did Amos do before God called him?" }
     options:
-      - { zh: "牧人，又是修理桑树的", en: "A herdsman and a farmer of sycamore figs" }
-      - { zh: "祭司", en: "A priest" }
-      - { zh: "王的谋士", en: "A royal adviser" }
+      - { zh: "牧人，又是修理桑树的", en: "A herdsman and a tender of sycamore figs" }
+      - { zh: "伯特利圣所的祭司", en: "A priest at the Bethel sanctuary" }
+      - { zh: "耶路撒冷王宫的书记", en: "A scribe in the Jerusalem palace" }
     answer: 0
-    explain: { zh: "见阿摩司书 7:14-15。", en: "See Amos 7:14-15." }
+    explain: { zh: "阿摩司对伯特利的祭司亚玛谢说：“我原不是先知，也不是先知的门徒。我是牧人，又是修理桑树的”，是耶和华叫他去说预言（摩 7:14-15）。他来自南国的提哥亚，却被差到北国传讲。", en: "Amos told Amaziah, the priest of Bethel, that he was neither a prophet nor a prophet's son, but a herdsman and a tender of sycamore figs whom Yahweh sent to prophesy (Amos 7:14-15). He came from Tekoa in the south but was sent to the northern kingdom." }
   - q: { zh: "弥迦书 5:2 说将来的掌权者要从哪里出来？马太福音怎样引用这节？", en: "Where does Micah 5:2 say the future ruler will come from? How does Matthew use this verse?" }
     options:
-      - { zh: "伯利恒；马太用它说明耶稣生在伯利恒", en: "Bethlehem; Matthew uses it for Jesus' birth in Bethlehem" }
-      - { zh: "耶路撒冷；马太没有引用", en: "Jerusalem; Matthew does not quote it" }
-      - { zh: "撒马利亚；马太用它说明耶稣在撒马利亚长大", en: "Samaria; Matthew uses it for Jesus growing up in Samaria" }
-    answer: 0
-    explain: { zh: "见弥迦书 5:2 和马太福音 2:5-6。", en: "See Micah 5:2 and Matthew 2:5-6." }
+      - { zh: "拿撒勒；马太用它说明耶稣在拿撒勒长大", en: "Nazareth; Matthew uses it of Jesus' hometown" }
+      - { zh: "耶路撒冷；马太用它说明耶稣在那里受死", en: "Jerusalem; Matthew uses it of Jesus' death" }
+      - { zh: "伯利恒；马太用它说明耶稣生在伯利恒", en: "Bethlehem; Matthew uses it of Jesus' birthplace" }
+    answer: 2
+    explain: { zh: "弥迦书 5:2 说，伯利恒以法他虽然在犹大诸城中为小，将来却有一位掌权的从那里出来。马太福音 2:5-6 记载，希律问基督当生在哪里，祭司长和文士就引用这节，回答在伯利恒。", en: "Micah 5:2 says that though Bethlehem Ephrathah is small among Judah's clans, a ruler will come from it. In Matthew 2:5-6, when Herod asked where the Christ would be born, the chief priests and scribes quoted this verse: in Bethlehem." }
 ---
 
 ## 两个普通人 | Two ordinary men

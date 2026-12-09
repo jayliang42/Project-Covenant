@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "彼得在会议上说，我们得救是因为什么？", en: "At the council, what did Peter say we are saved through?" }
     options:
+      - { zh: "圣灵赐下的恩赐", en: "The gifts of the Holy Spirit" }
       - { zh: "主耶稣的恩", en: "The grace of the Lord Jesus" }
-      - { zh: "受割礼", en: "Circumcision" }
-      - { zh: "守全部的律法", en: "Keeping the whole law" }
-    answer: 0
-    explain: { zh: "见使徒行传 15:11。", en: "See Acts 15:11." }
+      - { zh: "受割礼守摩西律法", en: "Circumcision and keeping Moses' law" }
+    answer: 1
+    explain: { zh: "彼得说，神赐圣灵给外邦人，和给我们一样，借着信洁净了他们的心；“我们得救乃是因主耶稣的恩，和他们一样”（徒 15:8-11）。有人主张外邦信徒必须受割礼，会议没有采纳。", en: "Peter said God gave the Holy Spirit to Gentiles as to us, cleansing their hearts by faith, and “we believe that we are saved through the grace of the Lord Jesus, just as they are” (Acts 15:8-11). Some had insisted Gentile believers be circumcised; the council did not adopt that." }
   - q: { zh: "安提阿的外邦信徒读了会议的信以后有什么反应？", en: "How did the Gentile believers in Antioch respond when they read the council's letter?" }
     options:
       - { zh: "因为信上安慰的话就欢喜了", en: "They rejoiced over its encouragement" }
-      - { zh: "很失望", en: "They were disappointed" }
-      - { zh: "离开了教会", en: "They left the church" }
+      - { zh: "要求再开一次会议", en: "They asked for another council" }
+      - { zh: "决定按犹太人的方式受割礼", en: "They decided to be circumcised" }
     answer: 0
-    explain: { zh: "见使徒行传 15:30-31。", en: "See Acts 15:30-31." }
+    explain: { zh: "信由犹大和西拉带到安提阿，众人念了，“因为信上安慰的话就欢喜了”（徒 15:31）。会议只要求外邦信徒禁戒几件事，没有加给他们割礼的重担（徒 15:28-29）。", en: "Judas and Silas brought the letter to Antioch; when it was read, the people rejoiced over its encouragement (Acts 15:31). The council asked Gentile believers to abstain from a few things, without laying circumcision on them (Acts 15:28-29)." }
 ---
 
 ## 一个大问题 | A big question

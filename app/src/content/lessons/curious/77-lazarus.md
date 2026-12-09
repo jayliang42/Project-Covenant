@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣来到的时候，拉撒路死了几天？", en: "When Jesus arrived, how long had Lazarus been dead?" }
     options:
+      - { zh: "三天", en: "Three days" }
       - { zh: "四天", en: "Four days" }
-      - { zh: "一天", en: "One day" }
-      - { zh: "一个月", en: "A month" }
-    answer: 0
-    explain: { zh: "见约翰福音 11:17、11:39。", en: "See John 11:17, 39." }
+      - { zh: "两天", en: "Two days" }
+    answer: 1
+    explain: { zh: "耶稣到了，“就知道拉撒路在坟墓里已经四天了”（约 11:17）。马大说“他现在必是臭了，因为他死了已经四天了”（11:39）。耶稣听说他病了，故意又住了两天才动身（11:6）。", en: "When Jesus came, he found that Lazarus had been in the tomb four days already (John 11:17). Martha said, “by this time there is a stench, for he has been dead four days” (11:39). On hearing he was sick, Jesus had deliberately stayed two more days (11:6)." }
   - q: { zh: "拉撒路复活以后，宗教领袖的反应是什么？", en: "How did the religious leaders respond after Lazarus was raised?" }
     options:
-      - { zh: "商议要杀耶稣，后来连拉撒路也要杀", en: "They plotted to kill Jesus, and later Lazarus too" }
-      - { zh: "全都信了耶稣", en: "All of them believed in Jesus" }
-      - { zh: "没有任何反应", en: "They did nothing" }
-    answer: 0
-    explain: { zh: "见约翰福音 11:53 和 12:10-11。", en: "See John 11:53 and 12:10-11." }
+      - { zh: "要求耶稣在圣殿再行一次神迹", en: "They demanded another miracle in the temple" }
+      - { zh: "商议要杀耶稣，连拉撒路也要杀", en: "They plotted to kill Jesus, and Lazarus too" }
+      - { zh: "派人去查看坟墓是否真的空了", en: "They sent people to check the tomb" }
+    answer: 1
+    explain: { zh: "许多犹太人因此信了耶稣，“从那日起，他们就商议要杀耶稣”（约 11:53）；祭司长又商议连拉撒路也要杀，因为有好些人为他的缘故信了耶稣（约 12:10-11）。", en: "Many believed in Jesus because of this, and “from that day forward they took counsel that they might put him to death” (John 11:53); the chief priests also plotted to kill Lazarus, because many believed in Jesus on his account (John 12:10-11)." }
 ---
 
 ## 耶稣所爱的人病了 | The one Jesus loves is ill
