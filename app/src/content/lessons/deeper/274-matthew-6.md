@@ -3,8 +3,8 @@ title:
   zh: "读马太福音 6 章：在暗中察看的父"
   en: "Reading Matthew 6: the Father who sees in secret"
 summary:
-  zh: "马太福音 6 章是登山宝训的中段。耶稣先讲施舍、祷告和禁食，三次说“你父在暗中察看，必然报答你”；然后讲财宝要积攒在天上，一个人不能事奉两个主；最后讲不要忧虑，要先求神的国和神的义。本课一段一段地读这一章，看这几段怎样连在一起：都关乎我们为谁而活。"
-  en: "Matthew 6 is the middle of the Sermon on the Mount. Jesus first speaks of giving, prayer, and fasting, saying three times, “your Father who sees in secret will reward you”; then he speaks of storing treasure in heaven and of being unable to serve two masters; finally he speaks of not worrying, and of seeking first God's kingdom and righteousness. This lesson reads the chapter section by section and sees how the parts hold together: they all concern whom we live for."
+  zh: "耶稣教导施舍、祷告、禁食不要叫人看见，要在暗中做，在暗中察看的父必报答。他教门徒主祷文。又说不要为自己积攒财宝在地上，一个人不能事奉两个主；不要为生命忧虑吃什么喝什么，天父知道你们需要这一切，要先求他的国和他的义。"
+  en: "Jesus teaches that giving, prayer, and fasting should be done in secret, not to be seen, and the Father who sees in secret will reward. He teaches the Lord's Prayer. He says do not store up treasures on earth; no one can serve two masters; do not worry about what to eat or drink, for the Father knows your needs; seek first his Kingdom and his righteousness."
 unit: read-matthew-mark
 order: 2
 minutes: 7
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "你们要先求他的国和他的义，这些东西都要加给你们了。"
       en: "But seek first God’s Kingdom, and his righteousness; and all these things will be given to you as well."
+before: { zh: "第 6 章是登山宝训的中段。前半讲三种宗教生活（施舍、祷告、禁食），每一种都对比“假冒为善的人”和“你”；后半讲钱财和忧虑。全章有两段：1–18 节在暗中，19–34 节财宝和忧虑。读 1–18 节时，留意“在暗中察看的父”出现了几次。", en: "Chapter 6 is the middle of the Sermon on the Mount. The first half treats three religious practices (giving, prayer, fasting), each contrasting “the hypocrites” with “you”; the second half treats money and worry. There are two parts: in secret in verses 1–18, and treasure and worry in verses 19–34. In verses 1–18, count how often “your Father who sees in secret” appears." }
+study:
+  observe:
+    - { zh: "9–13 节主祷文里有哪几个祈求？哪些是关于神的，哪些是关于我们的？", en: "What petitions does the Lord's Prayer contain (verses 9–13)? Which concern God and which us?" }
+    - { zh: "26–30 节耶稣用了哪些自然界的例子？", en: "Which examples from nature does Jesus use in verses 26–30?" }
+  interpret:
+    - { zh: "第 14–15 节说你们若不饶恕人，父也必不饶恕你们。这是说神的赦免有条件吗？", en: "Verses 14–15 say if you do not forgive others, the Father will not forgive you. Is God's forgiveness conditional?" }
+    - { zh: "“你的财宝在哪里，你的心也在那里”（21 节）是什么意思？", en: "What does “where your treasure is, there your heart will be also” (verse 21) mean?" }
+  apply:
+    - { zh: "你做的好事里，有哪些其实是做给人看的？", en: "Of the good things you do, which are really done to be seen?" }
+    - { zh: "你现在最忧虑的是什么？“先求他的国”在这件事上是什么样子？", en: "What worries you most now? What would seeking first his Kingdom look like here?" }
+hard:
+  q: { zh: "耶稣说“不要为明天忧虑”。那么为将来储蓄、买保险、做计划是错的吗？", en: "Jesus says do not worry about tomorrow. Is saving, buying insurance, or planning wrong?" }
+  a: { zh: "耶稣禁止的是“忧虑”，就是被将来的需要辖制、好像没有天父一样；他没有禁止预备。圣经在别处称赞蚂蚁预备粮食（箴 6:6-8），保罗也劝人做工养家（提前 5:8）。耶稣的话针对的是心的方向：财宝在哪里，心就在哪里。有计划和储蓄，同时信靠天父、不被钱财掌控、乐意分享，两者可以并存。", en: "Jesus forbids worry, being ruled by future needs as if there were no Father; he does not forbid preparation. Scripture elsewhere praises the ant for storing food (Proverbs 6:6-8), and Paul urges people to work and provide for their families (1 Timothy 5:8). Jesus addresses the direction of the heart: where your treasure is, there your heart is. One can plan and save while trusting the Father, not being ruled by money, and sharing gladly." }
 reflect:
   - { zh: "你做的好事里，有没有哪一件，其实很在意别人看见？", en: "Among the good things you do, is there one where you care a lot about being seen?" }
   - { zh: "“你的财宝在哪里，你的心也在那里。”从你的时间和金钱的去向看，你的心在哪里？", en: "“Where your treasure is, there your heart will be also.” Judging by where your time and money go, where is your heart?" }
 check:
-  - q: { zh: "耶稣在马太福音 6 章前半讲了哪三件敬虔的事？", en: "Which three acts of devotion does Jesus address in the first half of Matthew 6?" }
+  - q: { zh: "耶稣说施舍时要怎样？", en: "How does Jesus say to give to the needy?" }
     options:
-      - { zh: "施舍、祷告、禁食", en: "Giving, prayer, and fasting" }
-      - { zh: "唱诗、讲道、建殿", en: "Singing, preaching, and temple building" }
-      - { zh: "洗礼、圣餐、按手", en: "Baptism, communion, and laying on of hands" }
+      - { zh: "不要叫左手知道右手所做的", en: "Do not let your left hand know what your right hand does" }
+      - { zh: "在会堂里吹号", en: "Sound a trumpet in the synagogue" }
+      - { zh: "记在账上给人看", en: "Keep a public record" }
     answer: 0
-    explain: { zh: "见马太福音 6:1-18。", en: "See Matthew 6:1-18." }
-  - q: { zh: "耶稣说，一个人不能同时事奉哪两个主？", en: "Which two masters does Jesus say no one can serve at once?" }
+    explain: { zh: "见马太福音 6:3。", en: "See Matthew 6:3." }
+  - q: { zh: "耶稣说一个人不能事奉哪两个主？", en: "Which two masters does Jesus say one cannot serve?" }
     options:
-      - { zh: "神和玛门（钱财）", en: "God and Mammon (wealth)" }
-      - { zh: "父母和朋友", en: "Parents and friends" }
-      - { zh: "君王和祭司", en: "King and priest" }
+      - { zh: "神和玛门", en: "God and mammon" }
+      - { zh: "父亲和母亲", en: "Father and mother" }
+      - { zh: "罗马和以色列", en: "Rome and Israel" }
     answer: 0
-    explain: { zh: "见马太福音 6:24。", en: "See Matthew 6:24." }
+    explain: { zh: "“玛门”指钱财。见马太福音 6:24。", en: "Mammon means wealth. See Matthew 6:24." }
+  - q: { zh: "耶稣说要先求什么？", en: "What does Jesus say to seek first?" }
+    options:
+      - { zh: "他的国和他的义", en: "His Kingdom and his righteousness" }
+      - { zh: "衣食", en: "Food and clothing" }
+      - { zh: "名声", en: "Reputation" }
+    answer: 0
+    explain: { zh: "见马太福音 6:33。", en: "See Matthew 6:33." }
 ---
 
 ## 不要在人面前行善 | Not doing good to be seen
@@ -76,5 +97,5 @@ The earlier section asks whom we want to see us; this one asks where we set our 
 “所以”这个词，把不要忧虑和前面连在一起：既然我们的财宝在天上，天父也看顾我们，就可以放下忧虑。“你们要先求他的国和他的义，这些东西都要加给你们了。所以，不要为明天忧虑，因为明天自有明天的忧虑；一天的难处一天当就够了”（太 6:33-34）。<br>
 The word “therefore” ties this section to what comes before: since our treasure is in heaven and our Father cares for us, we can put down our worry. “But seek first God’s Kingdom, and his righteousness; and all these things will be given to you as well. Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient” (Matthew 6:33-34).
 
-“登山宝训：一段一段读马太福音 5–7 章”一课介绍整篇登山宝训，“禁食：为什么，怎样做”和“忧虑的时候”两课把这一章的教导用在生活里，“表里如一：人前和暗中一样”一课讲人前人后的一致。<br>
+“登山宝训：一段一段读马太福音 5–7 章”一课介绍整篇登山宝训，“禁食：为什么，怎样做”和“忧虑的时候”两课把这一章的教导用在生活里，<br>
 The lesson on the Sermon on the Mount introduces the whole sermon, the lessons on fasting and on anxiety apply this chapter to daily life, and the lesson on being the same inside and out discusses living the same in public and in private.

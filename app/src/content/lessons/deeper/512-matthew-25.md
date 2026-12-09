@@ -3,8 +3,8 @@ title:
   zh: "读马太福音 25 章：警醒、忠心，做在最小的一个身上"
   en: "Reading Matthew 25: watchful, faithful, done to the least of these"
 summary:
-  zh: "马太福音 25 章有三段关于主再来的教导。十个童女的比喻叫人“要警醒”；按才受托的比喻称赞“又良善又忠心的仆人”，也说到那个因害怕而把银子埋在地里的仆人；最后，人子坐在宝座上，像牧羊人分别绵羊山羊，说：“这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了。”本课一段一段地读这一章。"
-  en: "Matthew 25 holds three teachings about the Lord's return. The parable of the ten virgins says, “Watch therefore.” The parable of the talents praises the “good and faithful servant” and tells of the servant who hid his talent in the ground out of fear. Finally the Son of Man sits on his throne and separates people as a shepherd separates the sheep from the goats, saying, “because you did it to one of the least of these my brothers, you did it to me.” This lesson reads the chapter section by section."
+  zh: "耶稣讲了三个关于他再来的比喻：十个童女，五个聪明的预备了油，五个愚拙的没有；按才干受银子的仆人，两个去做生意赚了，一个把银子埋在地里；人子在荣耀里审判万民，把人分开像牧人分开绵羊山羊，说：“这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了。”"
+  en: "Jesus tells three parables about his return: ten virgins, five wise who brought oil and five foolish who did not; servants entrusted with talents, two who traded and gained and one who buried his in the ground; and the Son of Man judging the nations, separating them as a shepherd separates sheep from goats, saying, “Inasmuch as you did it to one of the least of these my brothers, you did it to me.”"
 unit: read-matthew-mark
 order: 8
 minutes: 7
@@ -22,30 +22,51 @@ scripture:
     text:
       zh: "王要回答说：‘我实在告诉你们，这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了。’"
       en: "“The King will answer them, ‘Most certainly I tell you, because you did it to one of the least of these my brothers, you did it to me.’"
+before: { zh: "第 24–25 章是马太福音最后一段长的教训，讲圣殿被毁和人子再来。第 25 章用三幅图回答一个问题：主来以前，我们应当怎样等候？全章有三段：1–13 节十个童女（儆醒），14–30 节按才干受托（忠心），31–46 节绵羊和山羊（爱最小的弟兄）。读第三段时，留意两组人都问了“我们什么时候……”。", en: "Chapters 24–25 are Matthew's last discourse, on the temple's destruction and the Son of Man's coming. Chapter 25 answers one question with three pictures: how should we wait until the Lord comes? There are three parts: the ten virgins (watchfulness) in verses 1–13, the talents (faithfulness) in verses 14–30, and the sheep and goats (love for the least) in verses 31–46. In the third, notice that both groups ask, “When did we …?”" }
+study:
+  observe:
+    - { zh: "第三个仆人为什么把银子埋起来（24–25 节）？", en: "Why did the third servant bury the money (verses 24–25)?" }
+    - { zh: "35–36 节列出了哪六种需要？", en: "What six needs are listed in verses 35–36?" }
+  interpret:
+    - { zh: "聪明的童女为什么不把油分给愚拙的（9 节）？这个细节说明什么？", en: "Why did the wise virgins not share their oil (verse 9)? What does this detail show?" }
+    - { zh: "“我这弟兄中一个最小的”（40 节）指谁？", en: "Who are “the least of these my brothers” (verse 40)?" }
+  apply:
+    - { zh: "神交给你的“才干”是什么？你有没有把某样埋起来了？", en: "What “talents” has God entrusted to you? Have you buried any?" }
+    - { zh: "这一周，你可以向哪一个“最小的”人表示爱？", en: "This week, to which “least” person could you show love?" }
+hard:
+  q: { zh: "绵羊和山羊的比喻是说人凭着帮助穷人就能得救吗？", en: "Does the sheep and goats parable mean people are saved by helping the poor?" }
+  a: { zh: "各传统都同意，圣经整体教导人因恩典、借着信得救。这个比喻显明的是，真实的信心会在对最小者的爱里表现出来；而且绵羊们并不知道自己做了什么（37–39 节），他们不是为了得救去行善。“最小的弟兄”指谁，有不同理解：有的认为指一切贫穷受苦的人，有的认为特指受苦的门徒和传道人（参太 10:40-42）。两种理解都提醒：怎样对待软弱的人，就是怎样对待基督。", en: "All traditions agree that Scripture as a whole teaches salvation by grace through faith. The parable shows that real faith shows itself in love for the least; and the sheep did not know what they had done (verses 37–39), so they were not doing good to earn salvation. Who “the least of these my brothers” are is understood differently: some think of all who are poor and suffering, others specifically of suffering disciples and messengers (compare Matthew 10:40-42). Both readings remind us that how we treat the weak is how we treat Christ." }
 reflect:
   - { zh: "神交给你的“银子”是什么？时间、能力、机会、关系？你怎样在不多的事上忠心？", en: "What “talents” has God entrusted to you: time, abilities, opportunities, relationships? How can you be faithful in small things?" }
   - { zh: "饥饿的、作客旅的、生病的、坐监的，你身边有这样的人吗？这一周你可以为其中一位做什么？", en: "The hungry, the stranger, the sick, the prisoner: are there such people around you? What could you do this week for one of them?" }
 check:
-  - q: { zh: "十个童女的比喻最后劝人做什么？", en: "What does the parable of the ten virgins finally urge?" }
+  - q: { zh: "聪明的童女和愚拙的童女有什么不同？", en: "How did the wise and foolish virgins differ?" }
     options:
-      - { zh: "要警醒", en: "Watch" }
-      - { zh: "多买灯油出售", en: "Buy extra oil to sell" }
-      - { zh: "算出主来的日子", en: "Calculate the day of the Lord's coming" }
+      - { zh: "聪明的预备了油", en: "The wise brought oil" }
+      - { zh: "聪明的穿了白衣", en: "The wise wore white" }
+      - { zh: "聪明的没有睡觉", en: "The wise did not sleep" }
     answer: 0
-    explain: { zh: "见马太福音 25:13。", en: "See Matthew 25:13." }
-  - q: { zh: "领一千银子的仆人为什么把银子埋在地里？", en: "Why did the servant with one talent bury it in the ground?" }
+    explain: { zh: "十个童女都睡着了。见马太福音 25:4-5。", en: "All ten slept. See Matthew 25:4-5." }
+  - q: { zh: "主人对两个赚了钱的仆人说什么？", en: "What did the master say to the two servants who gained more?" }
     options:
-      - { zh: "因为他害怕", en: "Because he was afraid" }
-      - { zh: "因为主人吩咐他这样做", en: "Because his master told him to" }
-      - { zh: "因为银子太少，不值得用", en: "Because it was too little to use" }
+      - { zh: "好，你这又良善又忠心的仆人", en: "Well done, good and faithful servant" }
+      - { zh: "你赚得太少", en: "You gained too little" }
+      - { zh: "把钱还给我", en: "Give the money back" }
     answer: 0
-    explain: { zh: "见马太福音 25:24-25。", en: "See Matthew 25:24-25." }
+    explain: { zh: "见马太福音 25:21, 23。", en: "See Matthew 25:21, 23." }
+  - q: { zh: "王说做在最小的弟兄身上，就是做在谁身上？", en: "To whom does the King say deeds done to the least were done?" }
+    options:
+      - { zh: "做在他身上", en: "To him" }
+      - { zh: "做在天使身上", en: "To angels" }
+      - { zh: "做在自己身上", en: "To oneself" }
+    answer: 0
+    explain: { zh: "见马太福音 25:40。", en: "See Matthew 25:40." }
 ---
 
 ## 十个童女 | Ten virgins
 
-“那时，天国好比十个童女拿着灯出去迎接新郎。其中有五个是愚拙的，五个是聪明的。”（太 25:1-2）。愚拙的没有预备油，新郎来迟了，她们去买油的时候，“新郎到了。那预备好了的，同他进去坐席，门就关了”（太 25:10）。耶稣的结论是：“所以，你们要警醒；因为那日子，那时辰，你们不知道。”（太 25:13）。警醒的意思是随时预备好，不在于计算日子。“等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊”一课讲了这三个比喻，“读马太福音 18 章：像小孩子，找迷羊，饶恕七十个七次”一课读了前面的部分。<br>
-“Then the Kingdom of Heaven will be like ten virgins, who took their lamps, and went out to meet the bridegroom. Five of them were foolish, and five were wise” (Matthew 25:1-2). The foolish ones brought no oil; the bridegroom was delayed, and while they went to buy oil, “the bridegroom came, and those who were ready went in with him to the wedding feast, and the door was shut” (Matthew 25:10). Jesus concludes: “Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming” (Matthew 25:13). To watch is to be ready at any time; it has nothing to do with calculating dates. The lesson on three parables of waiting for the Lord's return tells these parables, and the lesson on Matthew 18 reads an earlier part.
+“那时，天国好比十个童女拿着灯出去迎接新郎。其中有五个是愚拙的，五个是聪明的。”（太 25:1-2）。愚拙的没有预备油，新郎来迟了，她们去买油的时候，“新郎到了。那预备好了的，同他进去坐席，门就关了”（太 25:10）。耶稣的结论是：“所以，你们要警醒；因为那日子，那时辰，你们不知道。”（太 25:13）。警醒的意思是随时预备好，不在于计算日子。“等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊”一课讲了这三个比喻，<br>
+“Then the Kingdom of Heaven will be like ten virgins, who took their lamps, and went out to meet the bridegroom. Five of them were foolish, and five were wise” (Matthew 25:1-2). The foolish ones brought no oil; the bridegroom was delayed, and while they went to buy oil, “the bridegroom came, and those who were ready went in with him to the wedding feast, and the door was shut” (Matthew 25:10). Jesus concludes: “Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming” (Matthew 25:13). To watch is to be ready at any time; it has nothing to do with calculating dates.
 
 ## 按才受托 | The talents
 
@@ -54,8 +75,8 @@ check:
 
 ## 我就害怕 | I was afraid
 
-领一千的仆人说：“主啊，我知道你是忍心的人……我就害怕，去把你的一千银子埋藏在地里。”（太 25:24-25）。他眼中的主人是严厉的，这个看法让他什么也不敢做。主人称他为“又恶又懒的仆人”（太 25:26）。对神的错误认识会叫人退缩。认识神是怎样的主，才能放胆为他摆上。“我的价值从哪里来？”一课谈了怎样在神面前看自己。<br>
-The servant with one talent said, “Lord, I knew you that you are a hard man ... I was afraid, and went away and hid your talent in the earth” (Matthew 25:24-25). He saw his master as harsh, and that view kept him from doing anything. The master called him a “wicked and slothful servant” (Matthew 25:26). A wrong picture of God can make us shrink back. Knowing what kind of Lord he is frees us to give ourselves to his work. The lesson on where our worth comes from discusses how to see ourselves before God.
+领一千的仆人说：“主啊，我知道你是忍心的人……我就害怕，去把你的一千银子埋藏在地里。”（太 25:24-25）。他眼中的主人是严厉的，这个看法让他什么也不敢做。主人称他为“又恶又懒的仆人”（太 25:26）。对神的错误认识会叫人退缩。认识神是怎样的主，才能放胆为他摆上。<br>
+The servant with one talent said, “Lord, I knew you that you are a hard man ... I was afraid, and went away and hid your talent in the earth” (Matthew 25:24-25). He saw his master as harsh, and that view kept him from doing anything. The master called him a “wicked and slothful servant” (Matthew 25:26). A wrong picture of God can make us shrink back. Knowing what kind of Lord he is frees us to give ourselves to his work.
 
 ## 绵羊和山羊 | The sheep and the goats
 
@@ -64,5 +85,5 @@ The servant with one talent said, “Lord, I knew you that you are a hard man ..
 
 ## 最小的弟兄是谁？ | Who are the least of these?
 
-解经者对“我这弟兄中一个最小的”有不同的理解。许多人认为它指一切有需要的人；也有许多人认为它主要指耶稣的门徒，特别是为福音受苦缺乏的信徒（参太 10:42；12:49-50）。无论哪一种理解，这段经文都告诉我们，耶稣把自己和软弱缺乏的人连在一起。比喻最后说，“这些人要往永刑里去；那些义人要往永生里去”（太 25:46），提醒我们这些事关系重大。讲基督再来和几种末世观的那一课介绍了不同的看法，“孤儿、寡妇和寄居的：圣经怎样关心穷人”一课谈了圣经怎样关心穷人，“读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒”一课接着读马太福音。<br>
-Interpreters understand “the least of these my brothers” in different ways. Many take it to mean all people in need; many others take it to mean mainly Jesus' disciples, especially believers suffering want for the gospel (compare Matthew 10:42; 12:49-50). Either way, the passage shows that Jesus identifies himself with the weak and needy. The parable closes, “These will go away into eternal punishment, but the righteous into eternal life” (Matthew 25:46), a reminder that these things carry great weight. The lesson on the return of Christ introduces different views of the end times, the lesson on the poor and the stranger discusses how the Bible cares for the poor, and the lesson on Matthew 28 reads on in Matthew.
+解经者对“我这弟兄中一个最小的”有不同的理解。许多人认为它指一切有需要的人；也有许多人认为它主要指耶稣的门徒，特别是为福音受苦缺乏的信徒（参太 10:42；12:49-50）。无论哪一种理解，这段经文都告诉我们，耶稣把自己和软弱缺乏的人连在一起。比喻最后说，“这些人要往永刑里去；那些义人要往永生里去”（太 25:46），提醒我们这些事关系重大。讲基督再来和几种末世观的那一课介绍了不同的看法，“孤儿、寡妇和寄居的：圣经怎样关心穷人”一课谈了圣经怎样关心穷人，<br>
+Interpreters understand “the least of these my brothers” in different ways. Many take it to mean all people in need; many others take it to mean mainly Jesus' disciples, especially believers suffering want for the gospel (compare Matthew 10:42; 12:49-50). Either way, the passage shows that Jesus identifies himself with the weak and needy. The parable closes, “These will go away into eternal punishment, but the righteous into eternal life” (Matthew 25:46), a reminder that these things carry great weight.
