@@ -29,17 +29,17 @@ check:
   - q: { zh: "保罗为什么作为囚犯被送到罗马？", en: "Why was Paul sent to Rome as a prisoner?" }
     options:
       - { zh: "他上告于凯撒", en: "He appealed to Caesar" }
-      - { zh: "他想逃跑", en: "He tried to escape" }
-      - { zh: "他被卖为奴", en: "He was sold as a slave" }
+      - { zh: "他在耶路撒冷被判了死罪", en: "He was sentenced to death in Jerusalem" }
+      - { zh: "罗马皇帝下令传他去受审", en: "The emperor summoned him for trial" }
     answer: 0
-    explain: { zh: "见使徒行传 25:11-12。", en: "See Acts 25:11-12." }
+    explain: { zh: "保罗在非斯都面前说：“我要上告于凯撒”，非斯都回答：“你既上告于凯撒，可以往凯撒那里去”（徒 25:11-12）。罗马公民有权上诉皇帝。他在耶路撒冷没有被定罪，后来亚基帕王也说他若没有上告就可以释放（徒 26:32）。", en: "Before Festus Paul said, “I appeal to Caesar,” and Festus replied, “To Caesar you shall go” (Acts 25:11-12). Roman citizens could appeal to the emperor. He had not been condemned in Jerusalem, and King Agrippa later said he could have been freed had he not appealed (Acts 26:32)." }
   - q: { zh: "船在米利大岛破了以后，船上的人怎样？", en: "After the ship broke apart off Malta, what happened to those on board?" }
     options:
-      - { zh: "众人都得了救，上了岸", en: "Everyone escaped safely to land" }
-      - { zh: "只有保罗活下来", en: "Only Paul survived" }
-      - { zh: "所有人都留在船上", en: "Everyone stayed on the ship" }
-    answer: 0
-    explain: { zh: "见使徒行传 27:44。", en: "See Acts 27:44." }
+      - { zh: "一半的人被浪冲走了", en: "Half were swept away by the waves" }
+      - { zh: "兵丁杀了所有的囚犯", en: "The soldiers killed all the prisoners" }
+      - { zh: "众人都得了救，上了岸", en: "Everyone reached land safely" }
+    answer: 2
+    explain: { zh: "兵丁本想杀囚犯，免得他们逃走，百夫长要救保罗，拦阻了他们；会游水的跳下水，其余的用板子或船上的碎木，“这样，众人都得了救，上了岸”（徒 27:42-44），正像保罗先前转达的神的应许（徒 27:22-24）。", en: "The soldiers planned to kill the prisoners lest they escape, but the centurion, wanting to save Paul, stopped them; swimmers jumped in and the rest used planks, “so they all escaped safely to the land” (Acts 27:42-44), as Paul had relayed God's promise (Acts 27:22-24)." }
 ---
 
 ## 想去罗马 | Wanting to go to Rome

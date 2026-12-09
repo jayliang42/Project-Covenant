@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "百基拉和亚居拉以什么为业？", en: "What was Priscilla and Aquila's trade?" }
     options:
-      - { zh: "制造帐棚", en: "Making tents" }
-      - { zh: "打鱼", en: "Fishing" }
-      - { zh: "收税", en: "Collecting taxes" }
-    answer: 0
-    explain: { zh: "见使徒行传 18:3。保罗也和他们同住、一起做工。", en: "See Acts 18:3. Paul lived and worked with them." }
+      - { zh: "卖紫色布", en: "Selling purple cloth" }
+      - { zh: "做皮匠", en: "Tanning leather" }
+      - { zh: "制造帐棚", en: "Tentmaking" }
+    answer: 2
+    explain: { zh: "亚居拉和百基拉“以制造帐棚为业”，保罗因为同业，就和他们同住做工（徒 18:3）。卖紫色布的是推雅推喇城的吕底亚（徒 16:14），作皮匠的是约帕的西门（徒 9:43）。", en: "Aquila and Priscilla were tentmakers by trade, and Paul, of the same trade, stayed and worked with them (Acts 18:3). Lydia of Thyatira sold purple cloth (Acts 16:14); Simon of Joppa was a tanner (Acts 9:43)." }
   - q: { zh: "保罗请腓利门怎样接待逃走的奴仆阿尼西母？", en: "How did Paul ask Philemon to receive Onesimus, his runaway slave?" }
     options:
-      - { zh: "不再是奴仆，乃是高过奴仆，是亲爱的兄弟", en: "No longer as a slave, but more than a slave, a beloved brother" }
-      - { zh: "重重地惩罚他", en: "Punish him severely" }
-      - { zh: "把他卖掉", en: "Sell him" }
-    answer: 0
-    explain: { zh: "见腓利门书 15-16 节。", en: "See Philemon 15-16." }
+      - { zh: "让他赔偿以后再收留他", en: "Take him back once he repays" }
+      - { zh: "按罗马法律从轻处罚他", en: "Punish him lightly under Roman law" }
+      - { zh: "当作亲爱的兄弟接待他", en: "Receive him as a beloved brother" }
+    answer: 2
+    explain: { zh: "保罗请腓利门收留阿尼西母，“不再是奴仆，乃是高过奴仆，是亲爱的兄弟”（门 16），还说阿尼西母若欠了什么，都归在保罗的账上（门 18）。", en: "Paul asked Philemon to receive Onesimus “no longer as a slave, but more than a slave, a beloved brother” (Philemon 16), and said any debt Onesimus owed should be charged to Paul (Philemon 18)." }
 ---
 
 ## 多加：为寡妇做衣服的人 | Dorcas: who made clothes for widows

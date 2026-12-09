@@ -35,11 +35,11 @@ check:
     explain: { zh: "见何西阿书 1:9。后来神应许要对他们说“你是我的民”（何 2:23）。", en: "See Hosea 1:9. Later God promised to say to them, “You are my people” (Hosea 2:23)." }
   - q: { zh: "耶稣引用何西阿书的哪一句话？", en: "Which line of Hosea did Jesus quote?" }
     options:
-      - { zh: "“我喜爱怜恤，不喜爱祭祀”", en: "“I desire mercy, and not sacrifice”" }
-      - { zh: "“要有光”", en: "“Let there be light”" }
-      - { zh: "“耶和华是我的牧者”", en: "“Yahweh is my shepherd”" }
-    answer: 0
-    explain: { zh: "见马太福音 9:13 和 12:7，引自何西阿书 6:6。", en: "See Matthew 9:13 and 12:7, quoting Hosea 6:6." }
+      - { zh: "我从埃及召出我的儿子", en: "Out of Egypt I called my son" }
+      - { zh: "我要像甘露降在以色列", en: "I will be like the dew to Israel" }
+      - { zh: "我喜爱怜恤，不喜爱祭祀", en: "I desire mercy, and not sacrifice" }
+    answer: 2
+    explain: { zh: "耶稣两次引用何西阿书 6:6“我喜爱怜恤，不喜爱祭祀”（太 9:13; 12:7），回应批评他与罪人吃饭、门徒掐麦穗的人。何西阿书 11:1 说神从埃及召出他的儿子，这句是马太自己引用的（太 2:15），不是耶稣说的。", en: "Jesus twice quoted Hosea 6:6, “I desire mercy, and not sacrifice” (Matthew 9:13; 12:7), answering critics of his eating with sinners and of his disciples plucking grain. Hosea 11:1, about God calling his son out of Egypt, is quoted by Matthew himself (Matthew 2:15), not by Jesus." }
 sources:
   - label: { zh: "何西阿书（维基百科）", en: "Book of Hosea (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Hosea"

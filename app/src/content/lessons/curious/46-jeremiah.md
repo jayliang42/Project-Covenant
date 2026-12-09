@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "耶利米在窑匠家里学到了什么？", en: "What did Jeremiah learn at the potter's house?" }
     options:
-      - { zh: "泥在窑匠的手中怎样，以色列在神的手中也怎样", en: "As clay is in the potter's hand, so Israel is in God's hand" }
-      - { zh: "怎样做陶器赚钱", en: "How to make pottery for profit" }
-      - { zh: "神不管以色列了", en: "God had abandoned Israel" }
+      - { zh: "以色列在神手中，好像泥在窑匠手中", en: "Israel is in God's hand like clay in the potter's" }
+      - { zh: "坏了的器皿只能丢弃", en: "A spoiled vessel can only be thrown away" }
+      - { zh: "器皿做成以后就不能再改", en: "Once made, a vessel cannot be changed" }
     answer: 0
-    explain: { zh: "见耶利米书 18:6。", en: "See Jeremiah 18:6." }
+    explain: { zh: "窑匠做坏了一个器皿，就用同一块泥另做一个。神说：“泥在窑匠的手中怎样，你们在我的手中也怎样”（耶 18:6）。神有权柄，也愿意重新塑造悔改的人（耶 18:7-8）。", en: "When a vessel was spoiled, the potter reworked the same clay into another. God said, “as the clay in the potter’s hand, so are you in my hand” (Jeremiah 18:6). God has authority, and is willing to reshape those who repent (Jeremiah 18:7-8)." }
   - q: { zh: "耶利米书 31 章应许的“新约”有什么特点？", en: "What marks the “new covenant” promised in Jeremiah 31?" }
     options:
-      - { zh: "神要把律法写在人的心上", en: "God will write his law on people's hearts" }
-      - { zh: "律法会被取消", en: "The law will be abolished" }
-      - { zh: "只给祭司", en: "It is only for priests" }
+      - { zh: "神要把律法写在人的心上", en: "God will write the law on people's hearts" }
+      - { zh: "律法要刻在新的石版上", en: "The law will be carved on new tablets" }
+      - { zh: "新约只给祭司和利未人", en: "The new covenant is only for priests and Levites" }
     answer: 0
     explain: { zh: "见耶利米书 31:33。希伯来书 8 章引用了这段话，说它在耶稣身上实现了。", en: "See Jeremiah 31:33. Hebrews 8 quotes this passage as fulfilled in Jesus." }
 ---

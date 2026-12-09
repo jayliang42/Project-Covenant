@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "是谁告诉乃缦可以去找以色列的先知？", en: "Who told Naaman he could go to the prophet in Israel?" }
     options:
-      - { zh: "一个从以色列被掳来、服事乃缦妻子的小女孩", en: "A young girl captured from Israel who served Naaman's wife" }
-      - { zh: "亚兰王", en: "The king of Aram" }
-      - { zh: "以色列王", en: "The king of Israel" }
-    answer: 0
-    explain: { zh: "见列王纪下 5:2-3。", en: "See 2 Kings 5:2-3." }
+      - { zh: "亚兰王的一位谋士", en: "An adviser to the king of Aram" }
+      - { zh: "以色列王派来的使者", en: "A messenger from the king of Israel" }
+      - { zh: "被掳来服事乃缦妻子的小女孩", en: "A captive girl serving Naaman's wife" }
+    answer: 2
+    explain: { zh: "一个从以色列被掳去的小女孩对主母说，乃缦若去见撒玛利亚的先知，必能治好他的大麻风（王下 5:2-3）。以色列王收到信反而撕裂衣服，以为亚兰王找借口挑衅（王下 5:7）。", en: "A little girl taken captive from Israel told her mistress that if Naaman saw the prophet in Samaria, he would be healed of leprosy (2 Kings 5:2-3). The king of Israel, on receiving the letter, tore his clothes, thinking Aram was seeking a quarrel (2 Kings 5:7)." }
   - q: { zh: "以利沙的仆人看见围城的敌军害怕，以利沙为他祷告以后，他看见了什么？", en: "When Elisha's servant was afraid of the enemy army, what did he see after Elisha prayed?" }
     options:
-      - { zh: "满山有火车火马围绕以利沙", en: "The mountain full of horses and chariots of fire around Elisha" }
-      - { zh: "敌军已经逃走", en: "The enemy army had fled" }
-      - { zh: "什么也没有看见", en: "Nothing at all" }
-    answer: 0
+      - { zh: "天使拿着刀站在城门口", en: "An angel with a sword at the city gate" }
+      - { zh: "敌军的眼睛都昏迷了", en: "The enemy army struck blind" }
+      - { zh: "满山有火车火马围绕以利沙", en: "Horses and chariots of fire all around Elisha" }
+    answer: 2
     explain: { zh: "见列王纪下 6:16-17。以利沙说：“与我们同在的比与他们同在的更多。”", en: "See 2 Kings 6:16-17. Elisha said, “Those who are with us are more than those who are with them.”" }
 ---
 

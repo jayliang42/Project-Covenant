@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "第二圣殿立根基的时候，见过旧殿的老年人怎样？", en: "When the foundation of the second temple was laid, what did the old men who had seen the first temple do?" }
     options:
-      - { zh: "大声哭号，同时也有许多人大声欢呼", en: "They wept aloud, while many others shouted for joy" }
-      - { zh: "都离开了", en: "They all left" }
-      - { zh: "反对建殿", en: "They opposed the building" }
-    answer: 0
-    explain: { zh: "见以斯拉记 3:12。", en: "See Ezra 3:12." }
+      - { zh: "老年人都不愿意参加", en: "The old people refused to take part" }
+      - { zh: "老年人反对在旧址上重建", en: "The old people opposed rebuilding on the old site" }
+      - { zh: "有人大声哭号，也有许多人欢呼", en: "Some wept aloud while many shouted for joy" }
+    answer: 2
+    explain: { zh: "见过旧殿的老年人“大声哭号”，也有许多人大声欢呼，人分不清哪是欢呼、哪是哭号的声音（拉 3:12-13）。新殿的规模比不上所罗门的殿，可是神的工作重新开始了。", en: "The old men who had seen the first temple “wept with a loud voice,” while many shouted for joy, so no one could tell the joy from the weeping (Ezra 3:12-13). The new temple could not match Solomon's, yet God's work had begun again." }
   - q: { zh: "尼希米带领百姓修城墙，用了多少天？", en: "How many days did it take Nehemiah and the people to rebuild the walls?" }
     options:
       - { zh: "五十二天", en: "Fifty-two days" }
-      - { zh: "七年", en: "Seven years" }
-      - { zh: "四十年", en: "Forty years" }
+      - { zh: "七十天", en: "Seventy days" }
+      - { zh: "一百二十天", en: "One hundred twenty days" }
     answer: 0
-    explain: { zh: "见尼希米记 6:15。", en: "See Nehemiah 6:15." }
+    explain: { zh: "“城墙修完了，共修了五十二天”（尼 6:15）。尼希米面对讥笑和威胁，叫百姓一手做工、一手拿兵器（尼 4:17）。连仇敌也知道“这工作完成是出乎我们的神”（尼 6:16）。", en: "“So the wall was finished... in fifty-two days” (Nehemiah 6:15). Facing mockery and threats, Nehemiah had the people work with one hand and hold a weapon with the other (Nehemiah 4:17). Even their enemies saw that the work was done by God (Nehemiah 6:16)." }
 ---
 
 ## 塞鲁士的诏书 | Cyrus's decree

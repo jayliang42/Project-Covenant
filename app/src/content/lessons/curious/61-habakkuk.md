@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "哈巴谷一开始向神发出什么样的问题？", en: "What kind of questions does Habakkuk first put to God?" }
     options:
-      - { zh: "为什么神看着强暴和奸恶好像不理", en: "Why God seems to tolerate violence and wickedness" }
-      - { zh: "怎样建造圣殿", en: "How to build the temple" }
-      - { zh: "什么时候收割", en: "When to harvest" }
+      - { zh: "神为什么看着强暴好像不理", en: "Why God seemed to ignore violence" }
+      - { zh: "神为什么不让他作祭司", en: "Why God would not let him be a priest" }
+      - { zh: "圣殿什么时候可以重建", en: "When the temple could be rebuilt" }
     answer: 0
-    explain: { zh: "见哈巴谷书 1:2-4 和 1:13。", en: "See Habakkuk 1:2-4 and 1:13." }
+    explain: { zh: "哈巴谷问：“耶和华啊，我呼求你，你不应允……我因强暴哀求你，你还不拯救”（哈 1:2）。神的回答是要兴起迦勒底人，这让他更困惑（哈 1:13）。书的结尾他说：“我要因耶和华欢欣”（哈 3:18）。", en: "Habakkuk asked, “Yahweh, how long will I cry, and you will not hear? I cry out to you ‘Violence!’ and will you not save?” (Habakkuk 1:2). God's answer, raising up the Chaldeans, troubled him more (1:13). He ends, “yet I will rejoice in Yahweh” (3:18)." }
   - q: { zh: "“义人因信得生”这句话在新约里被谁引用？", en: "Who quotes “the righteous will live by faith” in the New Testament?" }
     options:
-      - { zh: "保罗在罗马书和加拉太书，还有希伯来书", en: "Paul in Romans and Galatians, and Hebrews" }
-      - { zh: "只有雅各书", en: "Only James" }
-      - { zh: "新约没有引用", en: "The New Testament does not quote it" }
+      - { zh: "保罗和希伯来书的作者", en: "Paul and the writer of Hebrews" }
+      - { zh: "彼得和约翰", en: "Peter and John" }
+      - { zh: "耶稣在登山宝训中", en: "Jesus in the Sermon on the Mount" }
     answer: 0
-    explain: { zh: "见罗马书 1:17、加拉太书 3:11、希伯来书 10:38。", en: "See Romans 1:17, Galatians 3:11, and Hebrews 10:38." }
+    explain: { zh: "哈巴谷书 2:4 的这句话在新约被引用三次：罗马书 1:17、加拉太书 3:11 和希伯来书 10:38。宗教改革时期，马丁·路德特别看重罗马书 1:17 这句。", en: "Habakkuk 2:4 is quoted three times in the New Testament: Romans 1:17, Galatians 3:11 and Hebrews 10:38. During the Reformation Martin Luther gave Romans 1:17 special weight." }
 sources:
   - label: { zh: "哈巴谷书（维基百科）", en: "Book of Habakkuk (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Habakkuk"

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神在梦中问所罗门要什么，他求了什么？", en: "When God asked Solomon in a dream what he wanted, what did he ask for?" }
     options:
-      - { zh: "智慧，可以判断神的民、辨别是非", en: "Wisdom to judge God's people and discern between good and evil" }
+      - { zh: "仇敌的性命", en: "The lives of his enemies" }
+      - { zh: "智慧，好判断神的百姓", en: "Wisdom to judge God's people" }
       - { zh: "长寿和财富", en: "Long life and riches" }
-      - { zh: "消灭仇敌", en: "The destruction of his enemies" }
-    answer: 0
+    answer: 1
     explain: { zh: "见列王纪上 3:9-12。神说他没有为自己求寿、求富，也不求灭绝仇敌。", en: "See 1 Kings 3:9-12. God noted that he had not asked for long life, riches, or the death of his enemies." }
   - q: { zh: "所罗门晚年的问题是什么？", en: "What went wrong for Solomon in old age?" }
     options:
-      - { zh: "他的妃嫔诱惑他的心去随从别神", en: "His wives turned his heart after other gods" }
-      - { zh: "他失去了所有的智慧", en: "He lost all his wisdom" }
-      - { zh: "他被外国俘虏", en: "He was taken captive by a foreign power" }
+      - { zh: "妃嫔诱惑他的心去随从别神", en: "His wives turned his heart after other gods" }
+      - { zh: "他晚年把王位让给了儿子", en: "He gave up the throne to his son in old age" }
+      - { zh: "他被埃及法老打败", en: "He was defeated by Pharaoh of Egypt" }
     answer: 0
-    explain: { zh: "见列王纪上 11:3-4。", en: "See 1 Kings 11:3-4." }
+    explain: { zh: "所罗门有许多外邦妃嫔，“所罗门年老的时候，他的妃嫔诱惑他的心去随从别神”（王上 11:4）。神因此说国要从他儿子手中分裂出去（王上 11:11-13）。", en: "Solomon had many foreign wives, and “when Solomon was old, his wives turned away his heart after other gods” (1 Kings 11:4). So God said the kingdom would be torn from his son (1 Kings 11:11-13)." }
 ---
 
 ## 求智慧的王 | The king who asked for wisdom

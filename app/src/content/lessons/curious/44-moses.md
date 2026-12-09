@@ -35,10 +35,10 @@ check:
     explain: { zh: "见出埃及记 3:11-12。神的回答讲的是神自己会怎样做。", en: "See Exodus 3:11-12. God's answer speaks about what God himself will do." }
   - q: { zh: "摩西为什么没有进入应许之地？", en: "Why did Moses not enter the promised land?" }
     options:
-      - { zh: "他在米利巴没有在百姓眼前尊神为圣", en: "At Meribah he did not honour God as holy before the people" }
-      - { zh: "他太老了，走不动", en: "He was too old to walk" }
-      - { zh: "他自己不想去", en: "He did not want to go" }
-    answer: 0
+      - { zh: "他把领导的位分让给了约书亚", en: "He handed leadership to Joshua" }
+      - { zh: "在米利巴没有尊神为圣", en: "At Meribah he did not honor God as holy" }
+      - { zh: "他晚年体力衰退，走不动了", en: "His strength failed in old age" }
+    answer: 1
     explain: { zh: "见民数记 20:12。申命记 34:7 说他死的时候“眼目没有昏花，精神没有衰败”。", en: "See Numbers 20:12. Deuteronomy 34:7 says that when he died “his eye was not dim, nor his strength gone.”" }
 ---
 

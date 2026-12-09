@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "夏甲给对她说话的耶和华起了什么名字？", en: "What name did Hagar give to Yahweh who spoke to her?" }
     options:
-      - { zh: "看顾人的神", en: "A God who sees" }
       - { zh: "全能的神", en: "God Almighty" }
       - { zh: "耶和华以勒", en: "Yahweh Will Provide" }
-    answer: 0
-    explain: { zh: "见创世记 16:13。", en: "See Genesis 16:13." }
+      - { zh: "看顾人的神", en: "A God who sees" }
+    answer: 2
+    explain: { zh: "夏甲逃到旷野，耶和华的使者在泉水旁找到她。她称那对她说话的耶和华为“看顾人的神”（创 16:13）。“全能的神”是神向亚伯拉罕的自称（创 17:1），“耶和华以勒”是亚伯拉罕在摩利亚山起的名（创 22:14）。", en: "Hagar fled to the wilderness, and the angel of Yahweh found her by a spring. She called Yahweh who spoke to her “a God who sees” (Genesis 16:13). “God Almighty” is how God named himself to Abraham (Genesis 17:1); “Yahweh Will Provide” is Abraham's name for Mount Moriah (Genesis 22:14)." }
   - q: { zh: "“以实玛利”这个名字是什么意思？", en: "What does the name “Ishmael” mean?" }
     options:
       - { zh: "神听见", en: "God hears" }

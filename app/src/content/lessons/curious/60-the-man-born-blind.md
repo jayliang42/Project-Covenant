@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "门徒问这人生来瞎眼是谁犯了罪，耶稣怎样回答？", en: "When the disciples asked who sinned, how did Jesus answer?" }
     options:
-      - { zh: "不是这人或他父母犯了罪，是要在他身上显出神的作为来", en: "Neither the man nor his parents sinned; it was so that God's works might be revealed in him" }
+      - { zh: "是他自己在出生前犯了罪", en: "He himself sinned before birth" }
+      - { zh: "是要在他身上显出神的作为来", en: "So that God's works might be revealed in him" }
       - { zh: "是他父母犯了罪", en: "His parents sinned" }
-      - { zh: "是他自己犯了罪", en: "He himself sinned" }
-    answer: 0
-    explain: { zh: "见约翰福音 9:1-3。", en: "See John 9:1-3." }
+    answer: 1
+    explain: { zh: "耶稣回答：“也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来”（约 9:3）。当时很多人认为病痛一定是某个罪的直接惩罚，耶稣拒绝了这种推论。", en: "Jesus answered, “This man didn’t sin, nor did his parents; but, that the works of God might be revealed in him” (John 9:3). Many then assumed illness was a direct punishment for some sin; Jesus rejected that inference." }
   - q: { zh: "这个人对耶稣的认识最后到了哪一步？", en: "Where did the man's understanding of Jesus finally arrive?" }
     options:
-      - { zh: "说“主啊，我信！”就拜耶稣", en: "He said, “Lord, I believe!” and worshipped him" }
-      - { zh: "只认为耶稣是一个普通人", en: "He thought Jesus was just an ordinary man" }
-      - { zh: "不愿意再见耶稣", en: "He refused to see Jesus again" }
-    answer: 0
-    explain: { zh: "见约翰福音 9:35-38。", en: "See John 9:35-38." }
+      - { zh: "回到法利赛人那里，不再见耶稣", en: "He went back to the Pharisees and avoided Jesus" }
+      - { zh: "说“主啊，我信！”就拜耶稣", en: "He said “Lord, I believe!” and worshiped him" }
+      - { zh: "称耶稣为先知，但不肯相信", en: "He called Jesus a prophet but would not believe" }
+    answer: 1
+    explain: { zh: "这人先称耶稣为“那个人”（约 9:11），又说“他是个先知”（9:17），被赶出会堂以后，耶稣找到他，他说：“主啊，我信！”就拜耶稣（9:38）。他的眼睛和他的信心都一步步被打开。", en: "The man first called Jesus “a man called Jesus” (John 9:11), then “He is a prophet” (9:17); after he was thrown out, Jesus found him, and he said, “Lord, I believe!” and worshiped him (9:38). His sight and his faith opened step by step." }
 ---
 
 ## 是谁犯了罪？ | Who sinned?

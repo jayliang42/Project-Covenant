@@ -35,11 +35,11 @@ check:
     explain: { zh: "例如以利法说：“无辜的人有谁灭亡？”（伯 4:7）。最后神说他们议论他“不如我的仆人约伯说的是”（伯 42:7）。", en: "For example, Eliphaz said, “whoever perished, being innocent?” (Job 4:7). In the end God said they had not spoken of him rightly, “as my servant Job has” (Job 42:7)." }
   - q: { zh: "神从旋风中回答约伯的时候，主要做了什么？", en: "When God answered Job from the whirlwind, what did he mainly do?" }
     options:
-      - { zh: "问约伯很多关于创造的问题，显明自己的智慧和能力", en: "He asked Job many questions about creation, showing his own wisdom and power" }
-      - { zh: "详细解释约伯受苦的原因", en: "He explained in detail why Job suffered" }
-      - { zh: "责备约伯犯了很多罪", en: "He accused Job of many sins" }
+      - { zh: "问约伯许多关于创造的问题", en: "Asked Job many questions about creation" }
+      - { zh: "解释约伯受苦的原因", en: "Explained the reason for Job's suffering" }
+      - { zh: "称赞约伯的朋友说得对", en: "Said Job's friends had spoken rightly" }
     answer: 0
-    explain: { zh: "见约伯记 38-41 章。神没有提到第一、二章天上的对话。", en: "See Job 38-41. God did not mention the heavenly conversation of chapters 1 and 2." }
+    explain: { zh: "神从旋风中问约伯：“我立大地根基的时候，你在哪里呢？”（伯 38:4），接着讲星辰、海洋和动物，却没有提到第一、二章天上的对话。最后神说约伯的朋友议论神“不如我的仆人约伯说的是”（伯 42:7）。", en: "From the whirlwind God asked Job, “Where were you when I laid the foundations of the earth?” (Job 38:4), and spoke of stars, sea and animals, without mentioning the heavenly scenes of chapters 1–2. In the end God said Job's friends had not spoken of him what is right, as Job had (Job 42:7)." }
 ---
 
 ## 一个完全正直的人 | A blameless and upright man

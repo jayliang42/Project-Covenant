@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "门徒拦阻人带小孩子来，耶稣有什么反应？", en: "How did Jesus react when the disciples tried to stop people bringing children?" }
     options:
-      - { zh: "他恼怒，说让小孩子到他这里来，并抱着他们祝福", en: "He was indignant, told them to let the children come, and took them in his arms and blessed them" }
-      - { zh: "他同意门徒的做法", en: "He agreed with the disciples" }
-      - { zh: "他让小孩子在外面等", en: "He had the children wait outside" }
+      - { zh: "他恼怒，让小孩子到他这里来", en: "He was indignant and welcomed the children" }
+      - { zh: "他说等教导完了再见孩子", en: "He said he would see them after teaching" }
+      - { zh: "他请父母先把孩子带回家", en: "He asked the parents to take them home first" }
     answer: 0
-    explain: { zh: "见马可福音 10:13-16。", en: "See Mark 10:13-16." }
+    explain: { zh: "“耶稣看见就恼怒”，说：“让小孩子到我这里来，不要禁止他们”，然后抱着他们，为他们按手祝福（可 10:14-16）。门徒以为孩子不重要，耶稣却说神的国正是这样的人的。", en: "“When Jesus saw it, he was moved with indignation,” and said, “Allow the little children to come to me! Don’t forbid them,” then took them in his arms and blessed them (Mark 10:14-16). The disciples thought children unimportant; Jesus said the Kingdom belongs to such as these." }
   - q: { zh: "那个有钱人听了耶稣的话以后怎样？", en: "What did the rich man do after hearing Jesus' words?" }
     options:
-      - { zh: "脸上变了色，忧忧愁愁地走了，因为他的产业很多", en: "His face fell, and he went away sorrowful, for he had great possessions" }
-      - { zh: "马上卖了一切跟从耶稣", en: "He sold everything at once and followed Jesus" }
-      - { zh: "和耶稣争论", en: "He argued with Jesus" }
+      - { zh: "忧忧愁愁地走了", en: "He went away sorrowful" }
+      - { zh: "卖了一半产业跟从耶稣", en: "He sold half and followed Jesus" }
+      - { zh: "和耶稣争论律法的意思", en: "He argued with Jesus about the law" }
     answer: 0
-    explain: { zh: "见马可福音 10:22。", en: "See Mark 10:22." }
+    explain: { zh: "耶稣叫他变卖所有的分给穷人，“他听见这话，脸上就变了色，忧忧愁愁地走了，因为他的产业很多”（可 10:22）。经文说耶稣是“爱他”才这样说的（可 10:21）。", en: "Jesus told him to sell everything and give to the poor; “his face fell at that saying, and he went away sorrowful, for he was one who had great possessions” (Mark 10:22). The text says Jesus said this because he loved him (Mark 10:21)." }
 ---
 
 ## 让小孩子到我这里来 | Let the little children come

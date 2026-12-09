@@ -29,16 +29,16 @@ check:
   - q: { zh: "扫罗到耶路撒冷，门徒都怕他。谁接待了他？", en: "When Saul came to Jerusalem and the disciples feared him, who welcomed him?" }
     options:
       - { zh: "巴拿巴", en: "Barnabas" }
-      - { zh: "彼得", en: "Peter" }
-      - { zh: "雅各", en: "James" }
+      - { zh: "亚拿尼亚", en: "Ananias" }
+      - { zh: "司提反", en: "Stephen" }
     answer: 0
-    explain: { zh: "见使徒行传 9:26-27。", en: "See Acts 9:26-27." }
+    explain: { zh: "门徒都怕扫罗，不信他是门徒，“惟有巴拿巴接待他，领去见使徒”（徒 9:27）。亚拿尼亚是在大马士革为他按手的人（徒 9:17）；司提反此前已经殉道，扫罗当时在场（徒 7:58）。", en: "The disciples feared Saul and doubted he was a disciple, “But Barnabas took him, and brought him to the apostles” (Acts 9:27). Ananias was the one who laid hands on him in Damascus (Acts 9:17); Stephen had already been martyred, with Saul present (Acts 7:58)." }
   - q: { zh: "保罗和巴拿巴为什么分开？", en: "Why did Paul and Barnabas part ways?" }
     options:
-      - { zh: "他们为要不要带马可同去起了争论", en: "They disagreed sharply over whether to take Mark along" }
-      - { zh: "巴拿巴不再信主", en: "Barnabas abandoned the faith" }
-      - { zh: "教会命令他们分开", en: "The church ordered them to separate" }
-    answer: 0
+      - { zh: "为外邦人要不要受割礼争论", en: "They disagreed over circumcising Gentiles" }
+      - { zh: "耶路撒冷教会派他们去不同地方", en: "The Jerusalem church sent them to different places" }
+      - { zh: "为要不要带马可同去起了争论", en: "They disagreed over taking Mark along" }
+    answer: 2
     explain: { zh: "见使徒行传 15:36-40。后来保罗也说马可“于我有益处”（提后 4:11）。", en: "See Acts 15:36-40. Later Paul himself said Mark was “useful to me” (2 Timothy 4:11)." }
 ---
 

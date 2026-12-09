@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以马忤斯路上的两个门徒是在什么时候认出耶稣的？", en: "When did the two disciples on the Emmaus road recognise Jesus?" }
     options:
-      - { zh: "耶稣拿起饼来，祝谢了，擘开递给他们的时候", en: "When Jesus took the bread, gave thanks, broke it, and gave it to them" }
-      - { zh: "刚见面的时候", en: "As soon as they met" }
-      - { zh: "回到耶路撒冷以后", en: "After returning to Jerusalem" }
-    answer: 0
-    explain: { zh: "见路加福音 24:30-31。", en: "See Luke 24:30-31." }
+      - { zh: "耶稣讲解摩西和先知书的时候", en: "When Jesus explained Moses and the prophets" }
+      - { zh: "耶稣在路上叫他们名字的时候", en: "When Jesus called their names on the road" }
+      - { zh: "耶稣擘饼递给他们的时候", en: "When Jesus broke the bread and gave it to them" }
+    answer: 2
+    explain: { zh: "耶稣一路给他们讲解经上指着自己的话，他们心里火热，却还没认出他。到了吃饭的时候，“耶稣拿起饼来，祝谢了，擘开，递给他们。他们的眼睛明亮了，这才认出他来”（路 24:30-31）。", en: "Jesus explained the Scriptures about himself on the road, and their hearts burned, yet they still did not recognize him. At the meal, “he took the bread and gave thanks. Breaking it, he gave it to them. Their eyes were opened and they recognized him” (Luke 24:30-31)." }
   - q: { zh: "多马见到复活的耶稣时说了什么？", en: "What did Thomas say when he saw the risen Jesus?" }
     options:
-      - { zh: "“我的主！我的神！”", en: "“My Lord and my God!”" }
-      - { zh: "“我还是不信”", en: "“I still don't believe”" }
-      - { zh: "什么也没说", en: "Nothing" }
-    answer: 0
-    explain: { zh: "见约翰福音 20:28。", en: "See John 20:28." }
+      - { zh: "你是基督，永生神的儿子", en: "You are the Christ, the Son of the living God" }
+      - { zh: "我的主！我的神！", en: "My Lord and my God!" }
+      - { zh: "夫子，你真的复活了", en: "Teacher, it is really you" }
+    answer: 1
+    explain: { zh: "多马说过不摸到钉痕就不信。八天以后耶稣请他来摸，多马说：“我的主！我的神！”（约 20:28）。“你是基督，永生神的儿子”是彼得在该撒利亚腓立比说的（太 16:16）。", en: "Thomas had said he would not believe without touching the nail marks. Eight days later Jesus invited him to touch, and Thomas said, “My Lord and my God!” (John 20:28). “You are the Christ, the Son of the living God” was Peter's confession at Caesarea Philippi (Matthew 16:16)." }
 ---
 
 ## 以马忤斯路上 | On the road to Emmaus

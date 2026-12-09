@@ -35,11 +35,11 @@ check:
     explain: { zh: "见马太福音 17:3。路加说他们谈论耶稣“在耶路撒冷将要成的事”（路 9:31）。", en: "See Matthew 17:3. Luke says they spoke of what Jesus was “about to accomplish at Jerusalem” (Luke 9:31)." }
   - q: { zh: "后来彼得怎样提到这件事？", en: "How did Peter later refer to this event?" }
     options:
-      - { zh: "说他们“亲眼见过他的威荣”，在圣山上亲自听见从天上来的声音", en: "He said they were “eyewitnesses of his majesty” and heard the voice from heaven on the holy mountain" }
-      - { zh: "说那是一个梦", en: "He said it was a dream" }
-      - { zh: "他从来没有提过", en: "He never mentioned it" }
-    answer: 0
-    explain: { zh: "见彼得后书 1:16-18。", en: "See 2 Peter 1:16-18." }
+      - { zh: "那是门徒们一起做的异梦", en: "It was a dream the disciples shared" }
+      - { zh: "那是旧约先知早已见过的异象", en: "It was a vision the prophets had already seen" }
+      - { zh: "他们亲眼见过他的威荣", en: "They had been eyewitnesses of his majesty" }
+    answer: 2
+    explain: { zh: "彼得写道：“我们……乃是亲眼见过他的威荣”，并说他们同耶稣在圣山的时候，亲自听见从天上来的声音（彼后 1:16-18）。他强调这不是编造的故事。", en: "Peter wrote that they “were eyewitnesses of his majesty,” and that on the holy mountain they heard the voice from heaven themselves (2 Peter 1:16-18). He stressed that this was no invented tale." }
 ---
 
 ## 你们说我是谁？ | Who do you say I am?

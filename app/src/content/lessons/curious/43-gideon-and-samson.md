@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "神为什么叫基甸减少跟随他的人？", en: "Why did God tell Gideon to reduce his army?" }
     options:
-      - { zh: "免得以色列人夸口说是自己的手救了自己", en: "So that Israel would not boast that their own hand had saved them" }
-      - { zh: "因为粮食不够", en: "Because there was not enough food" }
-      - { zh: "因为米甸人很少", en: "Because the Midianites were few" }
-    answer: 0
-    explain: { zh: "见士师记 7:2。最后只剩下三百人。", en: "See Judges 7:2. In the end only three hundred remained." }
+      - { zh: "因为米甸人的军队很少", en: "Because the Midianite army was small" }
+      - { zh: "免得以色列人夸口是自己救了自己", en: "So Israel could not boast that they saved themselves" }
+      - { zh: "因为军中的粮食不够", en: "Because there was not enough food for the army" }
+    answer: 1
+    explain: { zh: "耶和华说跟随基甸的人过多，“免得以色列人向我夸大，说‘是我们自己的手救了我们’”（士 7:2）。三万二千人最后只剩三百人，米甸人却“如同蝗虫那样多”（士 7:12）。", en: "Yahweh said Gideon had too many men, “lest Israel brag against me, saying, ‘My own hand has saved me’” (Judges 7:2). Thirty-two thousand were reduced to three hundred, while the Midianites were as many as locusts (Judges 7:12)." }
   - q: { zh: "士师记最后一句话是什么？", en: "What is the last sentence of Judges?" }
     options:
       - { zh: "“那时，以色列中没有王，各人任意而行”", en: "“In those days there was no king in Israel. Everyone did that which was right in his own eyes.”" }
