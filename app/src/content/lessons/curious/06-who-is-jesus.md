@@ -28,28 +28,20 @@ reflect:
   - zh: 为什么耶稣在福音书里既行大能、赦免人的罪，却又主动走上十字架服事人？
     en: Why does the Jesus of the Gospels both claim authority to forgive sins and yet kneel to serve and go to the cross?
 check:
-  - q:
-      zh: 关于“拿撒勒人耶稣是否在历史上真实存在过”，当代历史学界的主流共识是什么？
-      en: What is the consensus of mainstream ancient historians regarding whether Jesus of Nazareth existed in history?
+  - q: { zh: "关于“拿撒勒人耶稣是否在历史上真实存在过”，当代历史学界的主流共识是什么？", en: "What is the consensus of mainstream ancient historians regarding whether Jesus of Nazareth existed in history?" }
     options:
-      - { zh: "只是中世纪编造的神话，没有第一世纪记载", en: "A medieval myth with no first-century sources" }
-      - { zh: "耶稣是真实生活在第一世纪巴勒斯坦的犹太拉比/先知，在罗马巡抚本丢·彼拉多任内被钉十字架；基督教文献之外，塔西佗与约瑟夫斯也有提及", en: "Jesus was a real first-century Jewish figure in Galilee and Judea crucified under Pontius Pilate, attested in New Testament writings as well as Josephus and Tacitus" }
-      - { zh: "他是一位罗马皇帝", en: "He was a Roman emperor" }
-    answer: 1
-    explain:
-      zh: 无论学者本人信不信，耶稣在第一世纪存在、在加利利传道、在彼拉多手下被钉十字架，在古代史研究中都被广泛接受。
-      en: Among historians, believers or not, Jesus' existence, his ministry in Galilee, and his crucifixion under Pilate are widely accepted.
-  - q:
-      zh: “基督”（希腊文 Christos）或“弥赛亚”（希伯来文 Mashiach）原本是什么意思？
-      en: What do the titles "Christ" (Greek) and "Messiah" (Hebrew) literally mean?
+      - { zh: "他确实存在，在彼拉多手下被钉十字架", en: "He existed and was crucified under Pilate" }
+      - { zh: "他存在过，但死在耶路撒冷以外的罗马", en: "He existed, but died in Rome, not Jerusalem" }
+      - { zh: "学界普遍认为他只是后来编出的人物", en: "Scholars generally think he was invented later" }
+    answer: 0
+    explain: { zh: "无论学者本人信不信，耶稣在第一世纪存在、在加利利传道、在彼拉多手下被钉十字架，在古代史研究中都被广泛接受。", en: "Among historians, believers or not, Jesus' existence, his ministry in Galilee, and his crucifixion under Pilate are widely accepted." }
+  - q: { zh: "“基督”（希腊文 Christos）或“弥赛亚”（希伯来文 Mashiach）原本是什么意思？", en: "What do the titles \"Christ\" (Greek) and \"Messiah\" (Hebrew) literally mean?" }
     options:
-      - { zh: "耶稣的姓氏", en: "Jesus' family surname" }
-      - { zh: "“受膏者”，指旧约应许的那位被神膏立、带来拯救和公义国度的君王", en: "\"The Anointed One\": the King promised in the Old Testament to bring God’s deliverance and reign" }
-      - { zh: "哲学教师", en: "A philosophy teacher" }
-    answer: 1
-    explain:
-      zh: “基督”是一个头衔。彼得认出耶稣就是以色列世代等候的那位受膏君王。
-      en: '"Christ" is a title. Peter recognized Jesus as the promised Anointed King.'
+      - { zh: "受膏者", en: "The Anointed One" }
+      - { zh: "救主的姓氏", en: "The Savior's family name" }
+      - { zh: "拉比、老师", en: "Rabbi, teacher" }
+    answer: 0
+    explain: { zh: "“基督”和“弥赛亚”都是“受膏者”的意思，是一个头衔，不是姓氏。旧约里君王、祭司受膏，先知们应许一位要来的受膏君王。", en: "Both “Christ” and “Messiah” mean “the Anointed One”; it is a title, not a surname. In the Old Testament kings and priests were anointed, and the prophets promised a coming anointed king." }
 further:
   - label: { zh: "新约时间线双语导览", en: "New Testament Timeline (Bilingual)" }
     path: Bible_Timeline/New_Testament_Timeline_Bilingual.md

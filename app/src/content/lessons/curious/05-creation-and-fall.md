@@ -23,28 +23,20 @@ reflect:
   - zh: 当人犯罪躲藏之后，神说的第一句话是“你在哪里？”（创 3:9）。这显明神怎样的心意？
     en: After humanity hid in shame, God's first question was "Where are you?" (Genesis 3:9). What does that question reveal about God's heart?
 check:
-  - q:
-      zh: 在《创世记》第 1 章里，“人按着神的形像被造”最重要的含义是什么？
-      en: In Genesis 1, what is a central meaning of humans being made "in the image of God"?
+  - q: { zh: "在《创世记》第 1 章里，“人按着神的形像被造”最重要的含义是什么？", en: "In Genesis 1, what is a central meaning of humans being made \"in the image of God\"?" }
     options:
-      - { zh: "只有君王和贵族才有尊严", en: "Only kings and nobles have dignity" }
-      - { zh: "每一个人都有受造的尊严与价值，并受托代表神照管受造世界", en: "Every human being bears inherent dignity and is entrusted to care for creation as God's representative" }
-      - { zh: "人类拥有和神一样的无限能力", en: "Humans possess infinite power equal to God's" }
-    answer: 1
-    explain:
-      zh: 在古代近东，通常只有君王被称为神明的“形像”。《创世记》却说每一个人，无论男女和出身，都有神的形像。
-      en: In the ancient Near East, usually only the king was called a god's "image." Genesis says that every human being, male and female, bears God's image.
-  - q:
-      zh: 《创世记》第 3 章里，人背离神之后，哪几重关系同时出现了裂痕？
-      en: According to Genesis 3, which relationships fractured when humanity turned away from God?
+      - { zh: "每个人都有尊严，受托照管受造的世界", en: "Every person has dignity and is entrusted with caring for creation" }
+      - { zh: "只有君王才代表神治理世界", en: "Only kings represent God in ruling the world" }
+      - { zh: "人的外貌和神的样子相像", en: "Humans look physically like God" }
+    answer: 0
+    explain: { zh: "在古代近东，通常只有君王被称为神明的“形像”。《创世记》却说每一个人，无论男女和出身，都有神的形像。", en: "In the ancient Near East, usually only the king was called a god's \"image.\" Genesis says that every human being, male and female, bears God's image." }
+  - q: { zh: "《创世记》第 3 章里，人背离神之后，哪几重关系同时出现了裂痕？", en: "According to Genesis 3, which relationships fractured when humanity turned away from God?" }
     options:
-      - { zh: "只有人与自然环境的关系", en: "Only the relationship between humans and nature" }
-      - { zh: "人与神（躲藏）、人与自己（羞耻害怕）、人与人（彼此推诿指责）、人与大地（劳苦荆棘）四重关系", en: "All four: with God (hiding), within oneself (shame), between people (blame), and with the earth (thorns and toil)" }
-      - { zh: "没有任何关系受损", en: "No relationships were damaged" }
-    answer: 1
-    explain:
-      zh: 圣经里的“罪”包括违反规矩，但根本上是人与神之间信任的破裂，由此带来人生和世界的失序。
-      en: In Scripture, sin includes breaking rules, but at root it is a break of trust with God, and from it disorder spreads into ourselves, our relationships, and creation.
+      - { zh: "人与神、与自己、与别人、与大地", en: "With God, with oneself, with others, and with the land" }
+      - { zh: "只有人与神的关系", en: "Only the relationship with God" }
+      - { zh: "只有亚当和夏娃之间的关系", en: "Only the relationship between Adam and Eve" }
+    answer: 0
+    explain: { zh: "圣经里的“罪”包括违反规矩，但根本上是人与神之间信任的破裂，由此带来人生和世界的失序。", en: "In Scripture, sin includes breaking rules, but at root it is a break of trust with God, and from it disorder spreads into ourselves, our relationships, and creation." }
 further:
   - label: { zh: "三一之爱中的创造（双语研读笔记 Part 1）", en: "Creation from Triune Love (Part 1)" }
     path: Bilingual_Notes/2026-01-28_Wednesday_Creation_from_Triune_Love_Part_1.md

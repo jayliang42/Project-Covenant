@@ -35,10 +35,10 @@ check:
     explain: { zh: "冒号前面是章，后面是节。“罗”是《罗马书》的缩写。《路得记》的缩写是“得”，而且只有 4 章。", en: "The number before the colon is the chapter and the one after it is the verse. “Rom” stands for Romans. Ruth is abbreviated “Ruth” and has only 4 chapters." }
   - q: { zh: "圣经里的章节编号是从哪里来的？", en: "Where do the chapter and verse numbers in the Bible come from?" }
     options:
-      - { zh: "原来的作者写书时就编好了", en: "The original authors added them as they wrote" }
-      - { zh: "后来的学者为了方便查找加上的，章大约在 13 世纪，新约的节在 16 世纪", en: "Later scholars added them to make passages easier to find: chapters around the 13th century, and New Testament verses in the 16th century" }
-      - { zh: "是 20 世纪的出版社加上的", en: "Twentieth-century publishers added them" }
-    answer: 1
+      - { zh: "原作者写作时就分好了", en: "Divided by the original authors as they wrote" }
+      - { zh: "由早期教会会议统一规定", en: "Set by an early church council" }
+      - { zh: "后人为方便查找加上的", en: "Added later to make passages easy to find" }
+    answer: 2
     explain: { zh: "原稿没有章节号。读经时可以留意：一章的结尾不一定是一段意思的结尾。", en: "The original manuscripts had no chapter or verse numbers. When you read, keep in mind that the end of a chapter is not always the end of a thought." }
 further:
   - label: { zh: "读经工具箱", en: "Bible Reading Toolkit" }

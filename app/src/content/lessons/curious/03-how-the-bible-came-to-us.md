@@ -28,28 +28,20 @@ reflect:
   - zh: 为什么同时参考两种译本（或中英对照阅读）能帮助我们更准确地把握经文的意思？
     en: Why does reading two translations side by side (or Chinese and English together) help clarify the meaning of a passage?
 check:
-  - q:
-      zh: 旧约与新约最初主要是用哪两种语言写成的？
-      en: In which languages were the Old and New Testaments originally written?
+  - q: { zh: "旧约与新约最初主要是用哪两种语言写成的？", en: "In which languages were the Old and New Testaments originally written?" }
     options:
-      - { zh: "英文与拉丁文", en: "English and Latin" }
-      - { zh: "旧约主要用希伯来文（含少量亚兰文），新约用通用希腊文", en: "Old Testament mostly in Hebrew (with some Aramaic); New Testament in Koine Greek" }
-      - { zh: "古希腊文与现代德文", en: "Classical Greek and modern German" }
-    answer: 1
-    explain:
-      zh: 旧约用希伯来文和亚兰文写成，新约用第一世纪地中海世界通行的希腊文写成。
-      en: The Old Testament was written in Hebrew and Aramaic, and the New Testament in the common Greek of the first-century Mediterranean world.
-  - q:
-      zh: 为什么每一代人都把圣经翻译成日常能听懂的语言？
-      en: Why do Christians translate the Bible into everyday languages in every generation?
+      - { zh: "希伯来文（少量亚兰文）和希腊文", en: "Hebrew (with some Aramaic) and Greek" }
+      - { zh: "亚兰文和拉丁文", en: "Aramaic and Latin" }
+      - { zh: "希伯来文和拉丁文", en: "Hebrew and Latin" }
+    answer: 0
+    explain: { zh: "旧约主要用希伯来文写成，有几段用亚兰文（如但以理书 2–7 章）；新约用当时地中海世界通行的希腊文写成。拉丁文译本是后来的事。", en: "The Old Testament was written mainly in Hebrew, with some passages in Aramaic (such as Daniel 2–7); the New Testament in the common Greek of the Mediterranean world. Latin translations came later." }
+  - q: { zh: "为什么每一代人都把圣经翻译成日常能听懂的语言？", en: "Why do Christians translate the Bible into everyday languages in every generation?" }
     options:
-      - { zh: "为了取代原文抄本的研究", en: "To replace the study of ancient manuscripts" }
-      - { zh: "因为从以斯拉宣读律法（尼希米记 8 章）到早期教会把圣经译成各地语言，目的都是让百姓明白所念的", en: "Because from Ezra in Nehemiah 8 to the early church, the goal has been that ordinary people understand what is read" }
-      - { zh: "因为原文已经全部遗失", en: "Because all ancient manuscripts were lost" }
-    answer: 1
-    explain:
-      zh: 基督教从一开始就把圣经译成各种语言，让各族的人用母语读经。
-      en: From its earliest days Christianity has translated the Scriptures, so that people of every language can read them in their own tongue.
+      - { zh: "为了让百姓明白所念的经文", en: "So that ordinary people understand what is read" }
+      - { zh: "因为教会规定只能读最新的译本", en: "Because churches allow only the newest translation" }
+      - { zh: "因为古代的原文抄本都已经遗失", en: "Because all the ancient manuscripts have been lost" }
+    answer: 0
+    explain: { zh: "基督教从一开始就把圣经译成各种语言，让各族的人用母语读经。", en: "From its earliest days Christianity has translated the Scriptures, so that people of every language can read them in their own tongue." }
 further:
   - label: { zh: "圣经是怎样传到我们手中的（双语导读）", en: "How the Bible Came to Us (Bilingual)" }
     path: Bible_Timeline/How_the_Bible_Came_to_Us_Bilingual.md

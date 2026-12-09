@@ -28,28 +28,20 @@ reflect:
   - zh: 在“浪子回头”的比喻里，你觉得自己更像挥霍离家的小儿子，还是在家算功劳却心里苦毒的大儿子？
     en: In the parable of the two sons (Luke 15), do you relate more to the younger son who wandered away, or the older son who stayed home keeping score?
 check:
-  - q:
-      zh: 耶稣在《登山宝训》（马太福音 5–7 章）中如何看待律法与内心的关系？
-      en: In the Sermon on the Mount (Matthew 5–7), how does Jesus connect outward rules with the human heart?
+  - q: { zh: "耶稣在《登山宝训》（马太福音 5–7 章）中如何看待律法与内心的关系？", en: "In the Sermon on the Mount (Matthew 5–7), how does Jesus connect outward rules with the human heart?" }
     options:
-      - { zh: "只要表面不犯法，心里怎么恨人都没关系", en: "As long as you obey outward rules, inward hatred does not matter" }
-      - { zh: "神看重外表的行为，也看重内心的动机；恨人、轻蔑人和虚假的敬虔同样需要被医治", en: "God cares about outward actions and also about the heart; anger, contempt, and showy religion all need to be changed from within" }
-      - { zh: "废除一切道德标准", en: "He abolishes all moral standards" }
-    answer: 1
-    explain:
-      zh: 耶稣把诫命追溯到人的内心，让人看见自己需要天父的恩典和更新。
-      en: Jesus traces the commandments back to the heart, so that we see our need of the Father's grace and renewal.
-  - q:
-      zh: 在《路加福音》15 章“浪子与两个儿子”的比喻里，父亲怎样对待远方归来的小儿子？
-      en: In the parable of Luke 15, how did the father respond when the younger son was still a long way off?
+      - { zh: "只要心里虔诚，行为如何都无所谓", en: "If the heart is devout, actions do not matter" }
+      - { zh: "律法已经过时，不必再遵守", en: "The law is outdated and need not be kept" }
+      - { zh: "神看外在的行为，也看内心的动机", en: "God looks at outward actions and at the heart's motives" }
+    answer: 2
+    explain: { zh: "耶稣把诫命追溯到人的内心，让人看见自己需要天父的恩典和更新。", en: "Jesus traces the commandments back to the heart, so that we see our need of the Father's grace and renewal." }
+  - q: { zh: "在《路加福音》15 章“浪子与两个儿子”的比喻里，父亲怎样对待远方归来的小儿子？", en: "In the parable of Luke 15, how did the father respond when the younger son was still a long way off?" }
     options:
-      - { zh: "先让他做苦工还清债务再进门", en: "Made him work off his debt before entering the house" }
-      - { zh: "相离还远就动了慈心，主动跑过去抱住他、恢复他儿子的身份，然后又出来劝大儿子一同欢喜", en: "Ran out to embrace him while he was still far off, restored him as a son, and pleaded with the older brother to join the feast" }
-      - { zh: "关门不见", en: "Locked the door against him" }
+      - { zh: "等他进门认错以后才原谅他", en: "Forgave him only after he came in and confessed" }
+      - { zh: "远远看见就跑去抱住他", en: "Saw him far off, ran and embraced him" }
+      - { zh: "让他先作雇工，再看他的表现", en: "Made him a hired servant first, to test him" }
     answer: 1
-    explain:
-      zh: 比喻里的父亲不顾体面跑去迎接儿子，描绘神主动向罪人施恩。
-      en: The father who runs to meet his son pictures God taking the first step in grace toward sinners.
+    explain: { zh: "比喻里的父亲不顾体面跑去迎接儿子，描绘神主动向罪人施恩。", en: "The father who runs to meet his son pictures God taking the first step in grace toward sinners." }
 further:
   - label: { zh: "登山宝训双语导读", en: "Sermon on the Mount (Bilingual Guide)" }
     path: Bible_Timeline/Sermon_on_the_Mount_Bilingual.md

@@ -28,17 +28,13 @@ reflect:
   - zh: 按这六幕看，我们今天生活在第四幕之后、第六幕之前。这带给你什么感受？
     en: In this drama we live after Act 4 and before Act 6. What does that feel like to you?
 check:
-  - q:
-      zh: 圣经大故事的起点和终点分别是什么？
-      en: What are the opening and closing scenes of the Bible's big story?
+  - q: { zh: "圣经大故事的起点和终点分别是什么？", en: "What are the opening and closing scenes of the Bible's big story?" }
     options:
-      - { zh: "从人类定规矩开始，到人类自我毁灭结束", en: "Human rules to human self-destruction" }
-      - { zh: "从神美好的创造开始，到万物被更新、神与人同住（新创造）结束", en: "From God's good creation to all things renewed with God dwelling among people" }
-      - { zh: "只讲古代以色列一国的历史", en: "Only the national history of ancient Israel" }
+      - { zh: "从出埃及开始，到以色列复国结束", en: "From the Exodus to Israel's restoration" }
+      - { zh: "从神的创造开始，到新天新地结束", en: "From God's creation to the new heaven and earth" }
+      - { zh: "从亚伯拉罕蒙召开始，到耶稣复活结束", en: "From Abraham's call to Jesus' resurrection" }
     answer: 1
-    explain:
-      zh: 《创世记》第 1–2 章和《启示录》第 21–22 章首尾呼应，中间讲的是从创造走到新创造的过程。
-      en: Genesis 1–2 and Revelation 21–22 open and close the story, and everything between follows the path from one to the other.
+    explain: { zh: "《创世记》第 1–2 章和《启示录》第 21–22 章首尾呼应，中间讲的是从创造走到新创造的过程。", en: "Genesis 1–2 and Revelation 21–22 open and close the story, and everything between follows the path from one to the other." }
 further:
   - label: { zh: "圣经时间线一页速览", en: "Bible Timeline Cheat Sheet" }
     path: Bible_Timeline/Bible_Timeline_Cheat_Sheet.md

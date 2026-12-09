@@ -40,9 +40,9 @@ check:
     explain: { zh: "约翰看见“圣城新耶路撒冷由神那里从天而降”（启 21:2），接着听见“神的帐幕在人间。他要与人同住”。圣经的结局是神来与人同住。", en: "John saw “the holy city, New Jerusalem, coming down out of heaven from God” (Revelation 21:2), and then heard that “God’s dwelling is with people, and he will dwell with them.” The Bible ends with God coming to live with people." }
   - q: { zh: "关于耶稣再来的日子，耶稣自己怎么说？", en: "What did Jesus say about the day of his return?" }
     options:
-      - { zh: "他告诉了门徒确切的年份", en: "He told his disciples the exact year" }
-      - { zh: "那日子、那时辰没有人知道，只有父知道", en: "No one knows that day and hour except the Father" }
-      - { zh: "他说他不会再来", en: "He said he would not return" }
+      - { zh: "要等福音传遍以后，日期可以推算", en: "Once the gospel reaches all, the date can be calculated" }
+      - { zh: "那日子、那时辰只有父知道", en: "Only the Father knows that day and hour" }
+      - { zh: "门徒在世时就一定会看到", en: "The disciples would surely see it in their lifetime" }
     answer: 1
     explain: { zh: "耶稣说：“但那日子，那时辰，没有人知道……惟独父知道”（太 24:36）。所以基督徒对任何推算末日日期的说法都要谨慎。", en: "Jesus said, “No one knows of that day and hour ... but my Father only” (Matthew 24:36). That is why Christians should be wary of anyone who claims to calculate the date of the end." }
 further:

@@ -28,28 +28,20 @@ reflect:
   - zh: 在历史故事、诗歌、人生格言和个人书信中，你平时最喜欢读哪一种文体？
     en: Among historical stories, poetry, proverbs, and personal letters, which genre do you naturally enjoy reading most?
 check:
-  - q:
-      zh: 读《箴言》这类智慧格言时，下面哪种理解更准确？
-      en: When reading wisdom sayings in Proverbs, which approach is more accurate?
+  - q: { zh: "读《箴言》这类智慧格言时，下面哪种理解更准确？", en: "When reading wisdom sayings in Proverbs, which approach is more accurate?" }
     options:
-      - { zh: "每一句都是绝对不许有例外的机械担保", en: "Every proverb is a mechanical guarantee with zero exceptions" }
-      - { zh: "它们总结敬畏神的生活通常具有的智慧规律，同时还要与《约伯记》《传道书》配合一起读", en: "They teach general patterns of wise living under God, read alongside Job and Ecclesiastes" }
-      - { zh: "它们与日常生活无关", en: "They have nothing to do with everyday life" }
+      - { zh: "只适用于古代以色列的王室", en: "Advice meant only for Israel's royal court" }
+      - { zh: "讲敬畏神的人通常会经历的规律", en: "General patterns in a life that fears God" }
+      - { zh: "每一句都是没有例外的应许", en: "Promises that hold without any exception" }
     answer: 1
-    explain:
-      zh: 《箴言》讲生活的一般规律，《约伯记》提醒我们义人也可能无故受苦。两类智慧书要放在一起读。
-      en: Proverbs teaches the usual patterns of life, and Job reminds us that the righteous can suffer without cause. The wisdom books are meant to be read together.
-  - q:
-      zh: 旧约诗歌（如《诗篇》）最主要的文学特征是什么？
-      en: What is the main literary feature of Hebrew poetry (such as the Psalms)?
+    explain: { zh: "《箴言》讲生活的一般规律，《约伯记》提醒我们义人也可能无故受苦。两类智慧书要放在一起读。", en: "Proverbs teaches the usual patterns of life, and Job reminds us that the righteous can suffer without cause. The wisdom books are meant to be read together." }
+  - q: { zh: "旧约诗歌（如《诗篇》）最主要的文学特征是什么？", en: "What is the main literary feature of Hebrew poetry (such as the Psalms)?" }
     options:
-      - { zh: "句尾押韵", en: "End-of-line rhyming sounds" }
-      - { zh: "平行句法（用两行相近、递进或对比的意思彼此呼应）", en: "Parallelism: two or more lines that echo, build on, or contrast with each other" }
-      - { zh: "按字母表排列章节", en: "Alphabetical chapter ordering" }
+      - { zh: "固定的音节和重音格律", en: "A fixed pattern of syllables and stresses" }
+      - { zh: "平行句法：两行意思彼此呼应", en: "Parallelism: lines that echo each other in meaning" }
+      - { zh: "句尾押韵，每行字数相同", en: "Rhyme at line ends, with equal line lengths" }
     answer: 1
-    explain:
-      zh: 希伯来诗歌靠意思上的呼应（平行句法），不靠句尾押韵，所以译成中文或英文后仍然看得出来。
-      en: Hebrew poetry pairs meanings (parallelism) and does not depend on rhyming line endings, so the pattern still shows in Chinese and English translation.
+    explain: { zh: "希伯来诗歌靠意思上的呼应（平行句法），不靠句尾押韵，所以译成中文或英文后仍然看得出来。", en: "Hebrew poetry pairs meanings (parallelism) and does not depend on rhyming line endings, so the pattern still shows in Chinese and English translation." }
 further:
   - label: { zh: "读经工具箱：文体与方法", en: "Bible Reading Toolkit: Genres & Method" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md

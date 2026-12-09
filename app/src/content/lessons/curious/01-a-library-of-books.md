@@ -28,29 +28,20 @@ reflect:
   - zh: 知道圣经里有历史、诗歌、书信等不同文体，会改变你读它的方式吗？
     en: Does knowing the Bible contains history, poetry, and letters change how you might read it?
 check:
-  - q:
-      zh: 新教圣经一共包含多少卷书？
-      en: How many books are in the Protestant Bible?
+  - q: { zh: "新教圣经一共包含多少卷书？", en: "How many books are in the Protestant Bible?" }
     options:
-      - { zh: "1 卷", en: "1" }
+      - { zh: "66 卷", en: "66" }
+      - { zh: "73 卷", en: "73" }
       - { zh: "39 卷", en: "39" }
-      - { zh: "66 卷（旧约 39 + 新约 27）", en: "66 (39 Old Testament + 27 New Testament)" }
-      - { zh: "100 卷", en: "100" }
-    answer: 2
-    explain:
-      zh: 旧约 39 卷写于耶稣降生之前，新约 27 卷写于第一世纪。
-      en: Thirty-nine Old Testament books were written before Jesus, and twenty-seven New Testament books in the first century.
-  - q:
-      zh: 如果想第一次读圣经，下面哪种做法更合适？
-      en: Which is a sensible way to read the Bible for the first time?
+    answer: 0
+    explain: { zh: "新教圣经有旧约 39 卷、新约 27 卷，共 66 卷。天主教圣经另有几卷次经，共 73 卷；39 卷只是旧约的数目。", en: "The Protestant Bible has 39 Old Testament and 27 New Testament books, 66 in all. Catholic Bibles include several deuterocanonical books, 73 in all; 39 is the Old Testament alone." }
+  - q: { zh: "如果想第一次读圣经，下面哪种做法更合适？", en: "Which is a sensible way to read the Bible for the first time?" }
     options:
-      - { zh: "必须从第一页硬啃到最后一页", en: "Force yourself from page one to the end" }
-      - { zh: "先从一卷福音书（如马可或路加）或创世记的故事开始", en: "Start with a Gospel (such as Mark or Luke) or the stories of Genesis" }
-      - { zh: "随机翻开一页当算命用", en: "Flip to a random page like a fortune" }
-    answer: 1
-    explain:
-      zh: 先读最好懂的几卷，再慢慢读其他的。
-      en: Start with the books that are easiest to follow, then move on to the rest.
+      - { zh: "先从利未记的献祭条例开始读", en: "Start with the sacrificial laws of Leviticus" }
+      - { zh: "先读启示录，了解将来的事", en: "Start with Revelation to learn about the future" }
+      - { zh: "先从一卷福音书或创世记的故事开始", en: "Start with a Gospel or the stories of Genesis" }
+    answer: 2
+    explain: { zh: "福音书讲耶稣的生平，创世记讲故事的开头，都比较好懂。利未记的条例和启示录的异象需要更多背景，可以稍后再读。", en: "The Gospels tell Jesus' life and Genesis tells how the story begins, and both are easier to follow. The laws of Leviticus and the visions of Revelation need more background and can come later." }
 further:
   - label: { zh: "第一步：怎样开始读圣经", en: "First Steps: How to Start Reading" }
     path: Bible_Timeline/First_Steps_Bilingual.md

@@ -33,18 +33,18 @@ reflect:
 check:
   - q: { zh: "所罗门死后，以色列发生了什么？", en: "What happened to Israel after Solomon died?" }
     options:
-      - { zh: "国家分成北方的以色列和南方的犹大两个国", en: "The nation split into Israel in the north and Judah in the south" }
-      - { zh: "全国立刻被罗马占领", en: "Rome conquered the whole country at once" }
-      - { zh: "所有支派一起回到了埃及", en: "All the tribes went back to Egypt" }
-    answer: 0
-    explain: { zh: "这件事记在《列王纪上》12 章。北国在主前 722 年被亚述灭亡，南国在主前 586 年被巴比伦攻陷。", en: "This is told in 1 Kings 12. The northern kingdom fell to Assyria in 722 BC, and the southern kingdom fell to Babylon in 586 BC." }
+      - { zh: "以色列人回到埃及", en: "The Israelites returned to Egypt" }
+      - { zh: "国家分裂成以色列和犹大", en: "The kingdom split into Israel and Judah" }
+      - { zh: "以色列被巴比伦灭亡", en: "Israel was destroyed by Babylon" }
+    answer: 1
+    explain: { zh: "所罗门的儿子罗波安即位后，北方十个支派另立耶罗波安为王，国家分为北国以色列和南国犹大（王上 12 章）。北国在主前 722 年被亚述所灭，南国在主前 586 年被巴比伦攻陷。", en: "After Solomon's son Rehoboam took the throne, the ten northern tribes made Jeroboam king, splitting the nation into Israel in the north and Judah in the south (1 Kings 12). Assyria destroyed the north in 722 BC; Babylon took the south in 586 BC." }
   - q: { zh: "神借先知拿单对大卫应许了什么？", en: "What did God promise David through the prophet Nathan?" }
     options:
-      - { zh: "大卫一生不会再犯罪", en: "David would never sin again" }
-      - { zh: "大卫的后裔中会有一位，神要坚定他的国位直到永远", en: "God would establish the throne of one of David's descendants forever" }
-      - { zh: "以色列永远不会被外国打败", en: "Israel would never lose a war" }
-    answer: 1
-    explain: { zh: "这个应许记在《撒母耳记下》7 章。后来的先知一再提起它，新约说耶稣就是这位“大卫的子孙”。", en: "This promise is in 2 Samuel 7. Later prophets kept returning to it, and the New Testament presents Jesus as this “son of David.”" }
+      - { zh: "要坚定他后裔的国位直到永远", en: "To establish his descendant's throne forever" }
+      - { zh: "让大卫亲自建造圣殿", en: "That David himself would build the temple" }
+      - { zh: "以色列永远不会被外国打败", en: "That Israel would never be defeated" }
+    answer: 0
+    explain: { zh: "拿单转达神的话：建造圣殿的会是大卫的儿子，神要坚定他后裔的国位直到永远（撒下 7:12-16）。大卫自己没有建圣殿；以色列后来也被外国打败。新约说耶稣就是这位“大卫的子孙”。", en: "Nathan relayed God's word: David's son would build the temple, and God would establish his descendant's throne forever (2 Samuel 7:12-16). David did not build the temple himself, and Israel was later defeated by foreign powers. The New Testament presents Jesus as this “Son of David.”" }
 further:
   - label: { zh: "旧约时间线", en: "Old Testament Timeline" }
     path: Bible_Timeline/Old_Testament_Timeline_Bilingual.md

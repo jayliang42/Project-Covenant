@@ -33,11 +33,11 @@ reflect:
 check:
   - q: { zh: "圣经有没有说耶稣生在 12 月 25 日？", en: "Does the Bible say Jesus was born on December 25?" }
     options:
+      - { zh: "没有，圣经没有记载日期", en: "No, the Bible gives no date" }
       - { zh: "有，路加福音写明了日期", en: "Yes, Luke gives the date" }
-      - { zh: "没有。圣经没有记载日期，12 月 25 日最早见于主后 336 年罗马的记录", en: "No. The Bible gives no date, and December 25 first appears in a Roman record from AD 336" }
       - { zh: "有，马太福音写明了日期", en: "Yes, Matthew gives the date" }
-    answer: 1
-    explain: { zh: "福音书只说耶稣生在希律王的时候。教会后来选定一天来纪念这件事，重点是纪念他降生，日期本身不是信仰的内容。", en: "The Gospels say only that Jesus was born in the days of King Herod. The church later chose a day to remember the event. The point is the birth, and the date itself is not an article of faith." }
+    answer: 0
+    explain: { zh: "福音书只说耶稣生在希律王的时候，没有日期。12 月 25 日最早见于主后 336 年罗马的记录；东方一些教会在 1 月 6 日或 7 日纪念。重点是纪念他降生，日期本身不是信仰的内容。", en: "The Gospels say only that Jesus was born in the days of King Herod, with no date. December 25 first appears in a Roman record from AD 336; some Eastern churches celebrate on January 6 or 7. The point is to remember his birth; the date itself is not an article of faith." }
   - q: { zh: "天使说要给孩子起名叫“耶稣”，原因是什么？", en: "Why does the angel say the child is to be named “Jesus”?" }
     options:
       - { zh: "因为这是当时最少见的名字", en: "Because it was the rarest name of the time" }
