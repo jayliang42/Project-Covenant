@@ -35,9 +35,9 @@ check:
     explain: { zh: "见提摩太后书 2:2。这里有好几代人：保罗、提摩太、忠心的人、别人。", en: "See 2 Timothy 2:2. Several generations appear here: Paul, Timothy, faithful people, and others." }
   - q: { zh: "下面哪一项是陪伴初信者时应当避免的？", en: "Which of the following should be avoided when walking with a new believer?" }
     options:
-      - { zh: "鼓励对方参加教会", en: "Encouraging them to join a church" }
+      - { zh: "和对方一起读经和祷告", en: "Reading and praying together" }
       - { zh: "替对方做重大决定，要求凡事听从", en: "Making major decisions for them and demanding obedience" }
-      - { zh: "一起读经和祷告", en: "Reading and praying together" }
+      - { zh: "鼓励对方参加教会和小组", en: "Encouraging church and small group" }
     answer: 1
     explain: { zh: "陪伴的目的是帮助对方跟随基督。保罗说：“你们该效法我，像我效法基督一样”（林前 11:1）。", en: "The aim is to help them follow Christ. Paul says, “Be imitators of me, even as I also am of Christ” (1 Corinthians 11:1)." }
 ---

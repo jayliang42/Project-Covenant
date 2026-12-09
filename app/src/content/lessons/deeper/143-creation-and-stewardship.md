@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神把那人安置在伊甸园，是要他做什么？", en: "Why did God put the man in the garden of Eden?" }
     options:
+      - { zh: "统管其中的走兽", en: "To rule its animals" }
+      - { zh: "采集果子，享受安息", en: "To gather fruit and rest" }
       - { zh: "修理，看守", en: "To cultivate and keep it" }
-      - { zh: "随意使用，不必照顾", en: "To use it freely without care" }
-      - { zh: "什么也不做", en: "To do nothing" }
-    answer: 0
-    explain: { zh: "见创世记 2:15。", en: "See Genesis 2:15." }
+    answer: 2
+    explain: { zh: "“耶和华神将那人安置在伊甸园，使他修理，看守”（创 2:15）。治理全地（创 1:28）的意思，从这里可以看出：像园丁一样耕种和保护。", en: "“Yahweh God took the man, and put him into the garden of Eden to cultivate and keep it” (Genesis 2:15). Dominion (Genesis 1:28) means tending and guarding like a gardener." }
   - q: { zh: "出埃及记 23:12 说第七日安息，是为了谁？", en: "According to Exodus 23:12, who was the seventh-day rest for?" }
     options:
-      - { zh: "也为了牛、驴、婢女的儿子和寄居的", en: "Also for the ox and donkey, the servant's son, and the foreigner" }
-      - { zh: "只为了主人", en: "Only for the master" }
-      - { zh: "只为了祭司", en: "Only for the priests" }
+      - { zh: "也为了牛、驴、婢女的儿子和寄居的", en: "Also for the ox, donkey, servant's son and foreigner" }
+      - { zh: "为了让地休耕", en: "So the land could lie fallow" }
+      - { zh: "为了祭司能专心献祭", en: "So priests could focus on sacrifices" }
     answer: 0
-    explain: { zh: "见出埃及记 23:12。", en: "See Exodus 23:12." }
+    explain: { zh: "出埃及记 23:12 说，第七日要安息，“使牛、驴可以歇息，并使你婢女的儿子和寄居的都可以舒畅”。安息日照顾的是最容易被忽略的劳动者和动物。", en: "Exodus 23:12: rest on the seventh day, so that your ox and donkey may have rest, and the son of your servant woman and the foreigner may be refreshed. The Sabbath protected the most easily overlooked workers and animals." }
 sources:
   - label: { zh: "基督教对环境保护的看法（维基百科）", en: "Christian views on environmentalism (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Christian_views_on_environmentalism"

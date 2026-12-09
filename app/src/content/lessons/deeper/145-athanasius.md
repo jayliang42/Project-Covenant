@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "亚他那修一生被流放了几次？", en: "How many times was Athanasius exiled?" }
     options:
-      - { zh: "五次，前后约十七年", en: "Five times, for about seventeen years in all" }
-      - { zh: "一次", en: "Once" }
-      - { zh: "从来没有", en: "Never" }
+      - { zh: "五次，前后约十七年", en: "Five times, about seventeen years" }
+      - { zh: "两次，约三年", en: "Twice, about three years" }
+      - { zh: "一次，约十年", en: "Once, about ten years" }
     answer: 0
-    explain: { zh: "流放他的命令来自四位罗马皇帝。", en: "The orders came from four Roman emperors." }
+    explain: { zh: "亚他那修坚持尼西亚信经，反对亚流派，先后被四位罗马皇帝下令流放五次，前后约十七年。后来有句话说“亚他那修对抗全世界”，形容他的坚持。", en: "Athanasius held to the Nicene Creed against the Arians and was exiled five times by four emperors, about seventeen years in all. The phrase “Athanasius against the world” came to describe his perseverance." }
   - q: { zh: "亚他那修写的哪一本书流传最广？", en: "Which of Athanasius's works was most widely read?" }
     options:
       - { zh: "《安东尼传》", en: "The Life of Antony" }

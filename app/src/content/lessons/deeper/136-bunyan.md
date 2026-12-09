@@ -35,11 +35,11 @@ check:
     explain: { zh: "班扬在 1660 年讲道时被捕，因为不肯答应停止讲道，被关到 1672 年。", en: "Bunyan was arrested while preaching in 1660 and, refusing to agree to stop preaching, was held until 1672." }
   - q: { zh: "在《天路历程》里，基督徒的重担在哪里脱落？", en: "In The Pilgrim's Progress, where does Christian's burden fall away?" }
     options:
-      - { zh: "十字架前，滚进敞开的坟墓里", en: "At the cross, rolling into the open tomb" }
-      - { zh: "在名利场", en: "At Vanity Fair" }
-      - { zh: "在灰心沼里", en: "In the Slough of Despond" }
-    answer: 0
-    explain: { zh: "捆住重担的带子断了，重担滚进敞开的坟墓里。", en: "The straps binding the burden break, and it rolls into the open sepulchre." }
+      - { zh: "名利场", en: "Vanity Fair" }
+      - { zh: "灰心沼", en: "The Slough of Despond" }
+      - { zh: "十字架前", en: "At the cross" }
+    answer: 2
+    explain: { zh: "基督徒来到十字架前，捆住重担的带子断了，重担滚进一个敞开的坟墓里，再也看不见了。名利场是他后来经过的城，灰心沼是他刚出发不久陷进去的泥沼。", en: "When Christian came to the cross, the straps of his burden broke and it rolled into an open tomb, never seen again. Vanity Fair is a town he passes later; the Slough of Despond is a bog he falls into soon after setting out." }
 sources:
   - label: { zh: "约翰·班扬（维基百科）", en: "John Bunyan (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/John_Bunyan"

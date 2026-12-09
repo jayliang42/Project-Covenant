@@ -35,9 +35,9 @@ check:
     explain: { zh: "包括罗马的革利免、伊格纳修、坡旅甲、帕皮亚，以及《十二使徒遗训》等作者不详的作品。", en: "They include Clement of Rome, Ignatius, Polycarp, Papias, and anonymous works such as the Didache." }
   - q: { zh: "游斯丁在《第一护教书》里怎样描写主日聚会？", en: "How does Justin describe Sunday worship in his First Apology?" }
     options:
-      - { zh: "只有长时间的禁食和唱诗", en: "Only long fasting and singing" }
-      - { zh: "只有洗礼，没有圣餐", en: "Only baptism, no Eucharist" }
-      - { zh: "读经、讲解、祷告、分饼和杯、帮助孤寡", en: "Reading, exhortation, prayer, bread and cup, giving for widows and orphans" }
+      - { zh: "只读旧约，不读使徒的著作", en: "Only Old Testament reading, no apostolic writings" }
+      - { zh: "只在晚上举行，不对外公开", en: "Only at night and closed to outsiders" }
+      - { zh: "读经、讲解、祷告、分饼和杯、帮助孤寡", en: "Reading, teaching, prayer, bread and cup, aid for widows and orphans" }
     answer: 2
     explain: { zh: "这是现存最早的完整描写主日崇拜的文字之一，大约写于主后 155 年。", en: "This is one of the earliest surviving full descriptions of Sunday worship, written around AD 155." }
 sources:

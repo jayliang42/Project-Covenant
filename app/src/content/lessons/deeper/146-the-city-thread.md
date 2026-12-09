@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "巴别城的人建城建塔的目的是什么？", en: "Why did the people of Babel build their city and tower?" }
     options:
-      - { zh: "为要传扬自己的名，免得分散在全地上", en: "To make a name for themselves and avoid being scattered" }
-      - { zh: "为了敬拜神", en: "To worship God" }
-      - { zh: "为了躲避洪水", en: "To escape a flood" }
+      - { zh: "为要传扬自己的名，免得分散", en: "To make a name for themselves and avoid scattering" }
+      - { zh: "为要更接近神，向他献祭", en: "To draw near to God and sacrifice" }
+      - { zh: "为要躲避将来的洪水", en: "To escape a future flood" }
     answer: 0
-    explain: { zh: "见创世记 11:4。", en: "See Genesis 11:4." }
+    explain: { zh: "他们说：“来吧！我们要建造一座城和一座塔，塔顶通天，为要传扬我们的名，免得我们分散在全地上”（创 11:4）。躲避洪水是后来的传说，经文没有这样说。", en: "They said, “Come, let’s build ourselves a city, and a tower whose top reaches to the sky, and let’s make a name for ourselves, lest we be scattered” (Genesis 11:4). Escaping a flood is a later legend, not in the text." }
   - q: { zh: "耶利米吩咐被掳到巴比伦的人怎样对待那城？", en: "What did Jeremiah tell the exiles in Babylon to do for that city?" }
     options:
-      - { zh: "为那城求平安，为那城祷告耶和华", en: "Seek its peace and pray to Yahweh for it" }
-      - { zh: "尽快逃离", en: "Flee as soon as possible" }
-      - { zh: "不要和那城有任何关系", en: "Have nothing to do with it" }
-    answer: 0
-    explain: { zh: "见耶利米书 29:7。", en: "See Jeremiah 29:7." }
+      - { zh: "忍耐等候，不要在那里置产", en: "Wait patiently and buy nothing there" }
+      - { zh: "和那城的人保持距离", en: "Keep apart from its people" }
+      - { zh: "为那城求平安，为那城祷告", en: "Seek its peace and pray for it" }
+    answer: 2
+    explain: { zh: "耶利米写信给被掳的人，叫他们在巴比伦盖房、栽种、娶妻生子，“要为那城求平安，为那城祷告耶和华；因为那城得平安，你们也随着得平安”（耶 29:5-7）。", en: "Jeremiah wrote to the exiles to build houses, plant gardens and raise families in Babylon, and to “seek the peace of the city... and pray to Yahweh for it; for in its peace you will have peace” (Jeremiah 29:5-7)." }
 ---
 
 ## 人建造的城 | Cities people build

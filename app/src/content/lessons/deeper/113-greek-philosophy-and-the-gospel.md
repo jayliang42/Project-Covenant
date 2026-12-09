@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "伊壁鸠鲁派怎样看神和死亡？", en: "How did the Epicureans view the gods and death?" }
     options:
-      - { zh: "灵魂会轮回再生", en: "Souls are reincarnated" }
-      - { zh: "神不干预人间，人死了就什么都没有", en: "The gods do not intervene; death ends everything" }
-      - { zh: "神每天管理人的命运", en: "The gods direct human fate daily" }
+      - { zh: "神主宰一切，人要顺服命运", en: "The gods rule all; accept your fate" }
+      - { zh: "神不干预人间，人死了就什么都没有", en: "The gods stay aloof; death ends everything" }
+      - { zh: "灵魂会轮回，在别的身体里再生", en: "Souls are reborn in other bodies" }
     answer: 1
     explain: { zh: "伊壁鸠鲁说：“死亡对我们来说什么也不是。”所以保罗讲复活的时候，有人讥诮。", en: "Epicurus said, “Death is nothing to us.” So when Paul spoke of resurrection, some mocked." }
   - q: { zh: "保罗在亚略巴古引用的“我们也是他所生的”，出自哪里？", en: "Where does the line “we are also his offspring,” quoted by Paul on the Areopagus, come from?" }

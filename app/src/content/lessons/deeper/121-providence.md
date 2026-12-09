@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "约瑟对哥哥们说的哪句话，常被用来说明神的护理？", en: "Which words of Joseph to his brothers are often used to illustrate providence?" }
     options:
-      - { zh: "你们不要在路上相争", en: "Don't quarrel on the way" }
-      - { zh: "你们的意思是要害我，但神的意思原是好的", en: "You meant evil, but God meant it for good" }
-      - { zh: "我是你们的兄弟约瑟", en: "I am Joseph your brother" }
+      - { zh: "你们要把我的骸骨从这里搬上去", en: "Carry my bones up from here" }
+      - { zh: "你们的意思是要害我，但神的意思原是好的", en: "You meant evil; God meant it for good" }
+      - { zh: "你们不要因为把我卖到这里自忧自恨", en: "Don't be grieved that you sold me here" }
     answer: 1
     explain: { zh: "见创世记 50:20。哥哥们的恶意是真实的，神却借着这件事保全了许多人的性命。", en: "See Genesis 50:20. The brothers' evil intent was real, yet God used it to save many lives." }
   - q: { zh: "关于神的护理和人的自由，下面哪一种说法比较准确？", en: "Which statement about providence and human freedom is most accurate?" }

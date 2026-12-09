@@ -35,9 +35,9 @@ check:
     explain: { zh: "见历代志下 3:1。亚伯拉罕当年就是往“摩利亚地”去献以撒（创 22:2）。", en: "See 2 Chronicles 3:1. Abraham had gone to “the land of Moriah” to offer Isaac (Genesis 22:2)." }
   - q: { zh: "耶稣对撒马利亚妇人说，将来拜父会在哪里？", en: "What did Jesus tell the Samaritan woman about where the Father would be worshipped?" }
     options:
-      - { zh: "只能在耶路撒冷的圣殿", en: "Only in the Jerusalem temple" }
-      - { zh: "在基利心山上重建的殿", en: "In a rebuilt temple on Gerizim" }
-      - { zh: "用心灵和诚实拜他，不局限在哪座山", en: "In spirit and truth, not limited to a mountain" }
+      - { zh: "只能在耶路撒冷重建的圣殿里", en: "Only in a rebuilt Jerusalem temple" }
+      - { zh: "可以在基利心山，也可以在耶路撒冷", en: "Either on Gerizim or in Jerusalem" }
+      - { zh: "用心灵和诚实拜他，不局限在哪座山", en: "In spirit and truth, not tied to a mountain" }
     answer: 2
     explain: { zh: "撒马利亚妇人问该在基利心山还是耶路撒冷礼拜。耶稣说时候将到，拜父也不在这山，也不在耶路撒冷；“神是个灵，所以拜他的必须用心灵和诚实拜他”（约 4:21-24）。", en: "The Samaritan woman asked whether to worship on Gerizim or in Jerusalem. Jesus said the hour was coming when people would worship the Father neither on this mountain nor in Jerusalem; “God is spirit, and those who worship him must worship in spirit and truth” (John 4:21-24)." }
 ---

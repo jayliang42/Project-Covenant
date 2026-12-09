@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "“大公”这个词原来的意思是什么？", en: "What is the original meaning of the word “catholic”?" }
     options:
-      - { zh: "普遍的、普世的", en: "General or universal" }
-      - { zh: "古老的", en: "Ancient" }
-      - { zh: "罗马的", en: "Roman" }
-    answer: 0
+      - { zh: "罗马的、拉丁的", en: "Roman, Latin" }
+      - { zh: "普遍的、普世的", en: "Universal" }
+      - { zh: "古老的、传统的", en: "Ancient, traditional" }
+    answer: 1
     explain: { zh: "这个词来自希腊文，意思是“普遍的、普世的”。", en: "The word comes from Greek and means “general” or “universal.”" }
   - q: { zh: "早期信徒恒心遵守的四件事是什么？", en: "What four things did the early believers continue in steadfastly?" }
     options:
-      - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "The apostles' teaching, fellowship, breaking bread, and prayer" }
-      - { zh: "节期、禁食、献祭、朝圣", en: "Festivals, fasting, sacrifice, and pilgrimage" }
-      - { zh: "唱歌、跳舞、讲道、奉献", en: "Singing, dancing, preaching, and giving" }
-    answer: 0
-    explain: { zh: "见使徒行传 2:42。", en: "See Acts 2:42." }
+      - { zh: "禁食、施舍、守节、朝圣", en: "Fasting, almsgiving, feasts, pilgrimage" }
+      - { zh: "唱诗、讲道、奉献、探访", en: "Singing, preaching, giving, visiting" }
+      - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "The apostles' teaching, fellowship, breaking bread, prayer" }
+    answer: 2
+    explain: { zh: "使徒行传 2:42 说五旬节受洗的人“都恒心遵守使徒的教训，彼此交接，擘饼，祈祷”。这四件事常被看作教会生活的基本样式。", en: "Acts 2:42 says those baptized at Pentecost continued steadfastly in the apostles' teaching and fellowship, in the breaking of bread, and prayer. These four are often seen as the basic shape of church life." }
 sources:
   - label: { zh: "教会的四个特征（维基百科）", en: "Four Marks of the Church (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Four_Marks_of_the_Church"

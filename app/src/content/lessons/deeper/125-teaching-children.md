@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "提摩太的信心最先在谁的心里？", en: "In whom did Timothy's faith first live?" }
     options:
-      - { zh: "他的父亲", en: "His father" }
+      - { zh: "保罗和巴拿巴", en: "Paul and Barnabas" }
       - { zh: "外祖母罗以和母亲友妮基", en: "His grandmother Lois and mother Eunice" }
-      - { zh: "使徒保罗", en: "The apostle Paul" }
+      - { zh: "父亲和叔叔", en: "His father and uncle" }
     answer: 1
     explain: { zh: "见提摩太后书 1:5。保罗也说提摩太“从小明白圣经”（提后 3:15）。", en: "See 2 Timothy 1:5. Paul also says Timothy had known the Scriptures “from infancy” (2 Timothy 3:15)." }
   - q: { zh: "教会的儿童活动，安全上最基本的一条做法是什么？", en: "What is one of the most basic safety practices for church children's activities?" }

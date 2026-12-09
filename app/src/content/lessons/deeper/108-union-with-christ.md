@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "罗马书 6 章怎样把洗礼和与基督联合连在一起？", en: "How does Romans 6 connect baptism with union with Christ?" }
     options:
-      - { zh: "洗礼是加入教会的手续", en: "Baptism is a membership formality" }
-      - { zh: "和基督一同埋葬，也要过新生的样式", en: "Buried with Christ and raised to walk in new life" }
-      - { zh: "洗礼洗去了人的原罪", en: "Baptism washes away original sin" }
+      - { zh: "洗礼使人从此不再犯罪", en: "Baptism makes one sinless from then on" }
+      - { zh: "和基督一同埋葬，也要过新生的样式", en: "Buried with Christ to walk in newness of life" }
+      - { zh: "洗礼是外在仪式，和得救无关", en: "Baptism is an outward rite unrelated to salvation" }
     answer: 1
     explain: { zh: "见罗马书 6:4-5：“我们若在他死的形状上与他联合，也要在他复活的形状上与他联合。”", en: "See Romans 6:4-5: “If we have become united with him in the likeness of his death, we will also be part of his resurrection.”" }
   - q: { zh: "东正教讲的“成神”（theosis）是什么意思？", en: "What does the Orthodox teaching on theosis mean?" }

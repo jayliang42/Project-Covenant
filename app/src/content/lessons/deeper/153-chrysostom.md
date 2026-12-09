@@ -35,10 +35,10 @@ check:
     explain: { zh: "Chrysostom 的意思是“金口”，和他的讲道有关。", en: "Chrysostom means “golden-mouthed,” a title tied to his preaching." }
   - q: { zh: "约翰在君士坦丁堡做主教以后怎样了？", en: "What happened to John after he became bishop of Constantinople?" }
     options:
-      - { zh: "两次被流放，死在流放的路上", en: "He was exiled twice and died on the road into exile" }
-      - { zh: "一直平安做到年老", en: "He served peacefully into old age" }
-      - { zh: "做了皇帝", en: "He became emperor" }
-    answer: 0
+      - { zh: "辞去主教回到安提阿教书", en: "Resigned and returned to teach in Antioch" }
+      - { zh: "两次被流放，死在流放的路上", en: "Exiled twice, dying on the road" }
+      - { zh: "被皇帝请去作宫廷顾问", en: "Made a court adviser by the emperor" }
+    answer: 1
     explain: { zh: "他在 403 年被罢免和放逐，很快被召回，后来又被流放，407 年死在路上。", en: "He was deposed and banished in 403, quickly recalled, then exiled again, and died on the road in 407." }
 sources:
   - label: { zh: "金口约翰（维基百科）", en: "John Chrysostom (Wikipedia)" }

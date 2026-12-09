@@ -28,10 +28,10 @@ reflect:
 check:
   - q: { zh: "路加福音 3:1 里作“加利利分封的王”的希律是谁？", en: "Who is the Herod who was “tetrarch of Galilee” in Luke 3:1?" }
     options:
-      - { zh: "希律安提帕，大希律的儿子", en: "Herod Antipas, son of Herod the Great" }
-      - { zh: "大希律本人", en: "Herod the Great himself" }
-      - { zh: "亚基帕二世", en: "Agrippa II" }
-    answer: 0
+      - { zh: "大希律", en: "Herod the Great" }
+      - { zh: "希律亚基帕一世", en: "Herod Agrippa I" }
+      - { zh: "希律安提帕", en: "Herod Antipas" }
+    answer: 2
     explain: { zh: "大希律在主前 4 年死后，安提帕作加利利和比利亚的分封王，直到主后 39 年。", en: "After Herod the Great died in 4 BC, Antipas ruled Galilee and Perea as tetrarch until AD 39." }
   - q: { zh: "保罗在凯撒利亚向谁申辩，对方说“你想少微一劝，便叫我作基督徒啊”？", en: "Before whom did Paul make his defence in Caesarea, who said, “With a little persuasion are you trying to make me a Christian?”" }
     options:

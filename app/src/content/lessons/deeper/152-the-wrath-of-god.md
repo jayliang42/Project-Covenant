@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "出埃及记 34:6-7 怎样同时讲神的慈爱和公义？", en: "How does Exodus 34:6-7 speak of both God's love and justice?" }
     options:
-      - { zh: "神不轻易发怒、有丰盛的慈爱，同时万不以有罪的为无罪", en: "God is slow to anger and abundant in love, and also will not clear the guilty" }
-      - { zh: "神只有慈爱", en: "God is only loving" }
-      - { zh: "神只有忿怒", en: "God is only wrathful" }
-    answer: 0
-    explain: { zh: "见出埃及记 34:6-7。", en: "See Exodus 34:6-7." }
+      - { zh: "只讲慈爱，没有提到审判", en: "Only love, no judgment mentioned" }
+      - { zh: "只讲审判，没有提到慈爱", en: "Only judgment, no love mentioned" }
+      - { zh: "不轻易发怒、有丰盛慈爱，又不以有罪为无罪", en: "Slow to anger and abounding in love, yet not clearing the guilty" }
+    answer: 2
+    explain: { zh: "神宣告自己“有怜悯有恩典，不轻易发怒，并有丰盛的慈爱和诚实”，又说“万不以有罪的为无罪”（出 34:6-7）。圣经里神的忿怒和慈爱都出于同一位圣洁的神：他回应罪，也爱人。", en: "God proclaimed himself merciful and gracious, slow to anger, abundant in loving kindness, yet one who will by no means clear the guilty (Exodus 34:6-7). In Scripture God's wrath and love belong to one holy God, responding to sin and loving people." }
   - q: { zh: "以西结书 33:11 说神喜悦什么？", en: "According to Ezekiel 33:11, what does God take pleasure in?" }
     options:
-      - { zh: "恶人转离所行的道而活", en: "The wicked turning from his way and living" }
-      - { zh: "恶人死亡", en: "The death of the wicked" }
-      - { zh: "人受苦", en: "People suffering" }
-    answer: 0
-    explain: { zh: "见以西结书 33:11。", en: "See Ezekiel 33:11." }
+      - { zh: "恶人受到应得的刑罚", en: "That the wicked receive their due" }
+      - { zh: "义人得着丰厚的赏赐", en: "That the righteous are rewarded" }
+      - { zh: "恶人转离所行的道而活", en: "That the wicked turn and live" }
+    answer: 2
+    explain: { zh: "神说：“我断不喜悦恶人死亡，惟喜悦恶人转离所行的道而活”（结 33:11）。神审判罪，但他心里盼望的是人回转。", en: "God said, “I have no pleasure in the death of the wicked, but that the wicked turn from his way and live” (Ezekiel 33:11). God judges sin, yet his heart's desire is that people turn back." }
 ---
 
 ## 圣经两样都说 | Scripture says both

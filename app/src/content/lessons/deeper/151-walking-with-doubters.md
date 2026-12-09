@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "施洗约翰派人问耶稣时，耶稣怎样回答？", en: "How did Jesus answer when John the Baptist sent to ask him?" }
     options:
-      - { zh: "叫他们把所听见、所看见的事告诉约翰", en: "He told them to report to John what they heard and saw" }
-      - { zh: "责备约翰不该怀疑", en: "He rebuked John for doubting" }
-      - { zh: "没有回答", en: "He did not answer" }
+      - { zh: "叫他们把所看见所听见的告诉约翰", en: "Tell John what you see and hear" }
+      - { zh: "叫他们转告约翰要坚定信心", en: "Tell John to stand firm in faith" }
+      - { zh: "叫他们请约翰亲自来见他", en: "Tell John to come in person" }
     answer: 0
     explain: { zh: "见马太福音 11:2-6。耶稣接着还称赞了约翰（太 11:11）。", en: "See Matthew 11:2-6. Jesus then went on to praise John (Matthew 11:11)." }
   - q: { zh: "彼得说回答别人的问题时要怎样？", en: "How does Peter say we should answer people's questions?" }
     options:
-      - { zh: "以温柔、敬畏的心回答", en: "With gentleness and reverence" }
-      - { zh: "越大声越好", en: "As loudly as possible" }
-      - { zh: "不要回答", en: "Do not answer" }
-    answer: 0
-    explain: { zh: "见彼得前书 3:15。", en: "See 1 Peter 3:15." }
+      - { zh: "请教会长老代为回答", en: "By referring them to the elders" }
+      - { zh: "以温柔、敬畏的心回答", en: "With gentleness and respect" }
+      - { zh: "先问清楚对方的动机", en: "After questioning their motives" }
+    answer: 1
+    explain: { zh: "彼得说：“有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人”（彼前 3:15）。回答疑问的态度和内容一样重要。", en: "Peter wrote to always be ready to give an answer to anyone who asks a reason for the hope in you, with humility and fear (1 Peter 3:15). How we answer matters as much as what we say." }
 ---
 
 ## 耶稣怎样对待疑问 | How Jesus treated doubt

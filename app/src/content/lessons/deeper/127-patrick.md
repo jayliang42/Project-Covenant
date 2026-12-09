@@ -35,9 +35,9 @@ check:
     explain: { zh: "他十六岁被爱尔兰海盗掳去，在那里作了六年牧人，后来逃回不列颠。", en: "At sixteen he was seized by Irish pirates and spent six years as a herdsman before escaping to Britain." }
   - q: { zh: "可以确定是帕特里克本人写的文字有哪些？", en: "Which writings are accepted as Patrick's own?" }
     options:
-      - { zh: "《圣帕特里克的胸甲》", en: "St Patrick's Breastplate" }
+      - { zh: "《爱尔兰教会法规》和《修道院规章》", en: "Irish church canons and a monastic rule" }
       - { zh: "《忏悔录》和《致科罗提库斯士兵书》", en: "His Confession and Letter to Coroticus" }
-      - { zh: "《爱尔兰教会法规》", en: "The Irish church canons" }
+      - { zh: "《圣帕特里克的胸甲》和《三叶草讲道》", en: "The Breastplate and the Shamrock Sermon" }
     answer: 1
     explain: { zh: "很多关于他的故事，例如用三叶草讲三位一体、把蛇赶出爱尔兰，都是后来的传说。", en: "Many stories about him, such as explaining the Trinity with a shamrock or driving the snakes out of Ireland, are later legends." }
 sources:

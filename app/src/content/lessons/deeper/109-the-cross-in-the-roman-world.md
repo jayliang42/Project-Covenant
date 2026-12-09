@@ -35,9 +35,9 @@ check:
     explain: { zh: "十字架刑罚原本是给奴隶的，后来扩大到下层的人。西塞罗称它是最残酷、最可憎的刑罚。", en: "Crucifixion was originally reserved for slaves and was later extended to the lower classes. Cicero called it a most cruel and disgusting punishment." }
   - q: { zh: "1968 年在耶路撒冷附近发现了什么？", en: "What was found near Jerusalem in 1968?" }
     options:
-      - { zh: "一具被钉十字架者的遗骨，脚跟里还有钉子", en: "Remains of a crucified man with a nail in his heel" }
-      - { zh: "刻有彼拉多名字的石碑", en: "A stone bearing Pilate's name" }
-      - { zh: "该亚法家族的骨灰盒", en: "The ossuary of Caiaphas' family" }
+      - { zh: "被钉十字架者的遗骨，脚跟里有钉子", en: "Remains of a crucified man with a nail in his heel" }
+      - { zh: "刻有本丢·彼拉多名字的石碑", en: "A stone inscribed with Pontius Pilate's name" }
+      - { zh: "刻有大祭司该亚法名字的骨灰盒", en: "An ossuary inscribed with Caiaphas' name" }
     answer: 0
     explain: { zh: "这个人名叫约哈难（Jehohanan），钉子长约 11.5 厘米，尖端弯曲，可能因此拔不出来。", en: "The man was named Jehohanan. The nail was about 11.5 cm long, and its bent tip may have prevented its removal." }
 sources:

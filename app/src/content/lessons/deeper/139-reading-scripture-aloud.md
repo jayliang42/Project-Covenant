@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "尼希米记 8:8 说他们怎样念律法书？", en: "How does Nehemiah 8:8 say they read the law?" }
     options:
-      - { zh: "清清楚楚地念，讲明意思，使百姓明白", en: "Distinctly, giving the sense, so the people understood" }
-      - { zh: "很快地念完", en: "As quickly as possible" }
-      - { zh: "只念给祭司听", en: "Only to the priests" }
-    answer: 0
-    explain: { zh: "见尼希米记 8:8。", en: "See Nehemiah 8:8." }
+      - { zh: "用希伯来文和亚兰文对照念", en: "Read in Hebrew and Aramaic side by side" }
+      - { zh: "清清楚楚地念，讲明意思", en: "Read clearly and gave the sense" }
+      - { zh: "一天之内念完全部律法", en: "Read the whole law in one day" }
+    answer: 1
+    explain: { zh: "尼希米记 8:8 说利未人“清清楚楚地念神的律法书，讲明意思，使百姓明白所念的”。从早晨到晌午，百姓侧耳而听。念经和讲解一起，帮助人明白。", en: "Nehemiah 8:8: they read in the book of the law of God distinctly and gave the sense, so the people understood the reading. From morning to midday the people listened. Reading and explanation went together." }
   - q: { zh: "保罗对歌罗西教会读完他的信以后，有什么吩咐？", en: "What did Paul ask the Colossians to do after his letter was read among them?" }
     options:
-      - { zh: "交给老底嘉的教会，叫他们也念", en: "Have it read in the church of the Laodiceans too" }
-      - { zh: "把信烧掉", en: "Burn the letter" }
-      - { zh: "只给长老看", en: "Show it only to the elders" }
+      - { zh: "交给老底嘉的教会，叫他们也念", en: "Send it to Laodicea to be read there too" }
+      - { zh: "抄一份存档，原件寄回给他", en: "Copy it and return the original to him" }
+      - { zh: "先给长老看，再决定要不要念", en: "Show the elders first, then decide" }
     answer: 0
-    explain: { zh: "见歌罗西书 4:16。", en: "See Colossians 4:16." }
+    explain: { zh: "保罗说：“你们念了这书信，便交给老底嘉的教会，叫他们也念；你们也要念从老底嘉来的书信”（西 4:16）。书信在聚会中公开诵读，并在教会之间传阅。", en: "Paul wrote that when this letter had been read among them, it should be read in the church of the Laodiceans too, and they should read the letter from Laodicea (Colossians 4:16). Letters were read aloud and shared among churches." }
 ---
 
 ## 圣经里的公开读经 | Public reading in Scripture

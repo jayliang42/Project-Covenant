@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "申命记 24:15 怎样吩咐给雇工工钱？", en: "What does Deuteronomy 24:15 say about paying hired workers?" }
     options:
-      - { zh: "要当日给他工价，不可等到日落", en: "Pay him his wages the same day, before sunset" }
-      - { zh: "等到年底一起给", en: "Pay it all at the end of the year" }
-      - { zh: "看心情给", en: "Pay whenever you feel like it" }
-    answer: 0
+      - { zh: "每月月底一起结算", en: "Settle at month's end" }
+      - { zh: "工作完成以后再给", en: "Pay after the work is done" }
+      - { zh: "当日给工价，不可等到日落", en: "Pay the same day, before sunset" }
+    answer: 2
     explain: { zh: "见申命记 24:14-15。雅各书 5:4 也说亏欠工人的工钱“有声音呼叫”。", en: "See Deuteronomy 24:14-15. James 5:4 also says withheld wages “cry out.”" }
   - q: { zh: "税吏问施洗约翰该做什么，约翰怎样回答？", en: "When tax collectors asked John the Baptist what to do, how did he answer?" }
     options:
+      - { zh: "辞去收税的工作", en: "Quit tax collecting" }
+      - { zh: "把所得的一半分给穷人", en: "Give half your income to the poor" }
       - { zh: "除了例定的数目，不要多取", en: "Collect no more than what is appointed" }
-      - { zh: "马上辞职", en: "Quit at once" }
-      - { zh: "把所有钱都捐出来", en: "Give away all your money" }
-    answer: 0
-    explain: { zh: "见路加福音 3:12-13。", en: "See Luke 3:12-13." }
+    answer: 2
+    explain: { zh: "税吏问约翰该做什么，约翰没有叫他们辞职，只说：“除了例定的数目，不要多取”（路 3:12-13）。在原来的工作里诚实，就是悔改的果子。", en: "When tax collectors asked what to do, John did not tell them to quit; he said, “Collect no more than that which is appointed to you” (Luke 3:12-13). Integrity within one's own work is fruit of repentance." }
 ---
 
 ## 公道的天平 | Just balances

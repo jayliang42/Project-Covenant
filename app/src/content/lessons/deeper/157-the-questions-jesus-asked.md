@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣问律法师“律法上写的是什么？你念的是怎样呢？”这个问题有什么作用？", en: "Jesus asked the lawyer, “What is written in the law? How do you read it?” What did this question do?" }
     options:
-      - { zh: "让对方自己回到经文，说出自己的理解", en: "It sent him back to Scripture to state his own understanding" }
-      - { zh: "让对方难堪", en: "It embarrassed him" }
-      - { zh: "结束谈话", en: "It ended the conversation" }
-    answer: 0
+      - { zh: "让对方在众人面前难堪", en: "To embarrass him publicly" }
+      - { zh: "考他能不能背诵律法", en: "To test whether he could recite the law" }
+      - { zh: "让对方回到经文，说出自己的理解", en: "To send him back to Scripture to state his own understanding" }
+    answer: 2
     explain: { zh: "见路加福音 10:25-28。律法师自己回答了，耶稣说：“你回答的是。”", en: "See Luke 10:25-28. The lawyer answered himself, and Jesus said, “You have answered correctly.”" }
   - q: { zh: "腓利遇见埃提阿伯的太监时先问了什么？", en: "What did Philip ask first when he met the Ethiopian official?" }
     options:
+      - { zh: "你相信这经上说的是谁吗？", en: "Do you believe whom this speaks of?" }
+      - { zh: "你愿意受洗吗？", en: "Do you want to be baptized?" }
       - { zh: "你所念的，你明白吗？", en: "Do you understand what you are reading?" }
-      - { zh: "你从哪里来？", en: "Where are you from?" }
-      - { zh: "你信神吗？", en: "Do you believe in God?" }
-    answer: 0
-    explain: { zh: "见使徒行传 8:30-31。", en: "See Acts 8:30-31." }
+    answer: 2
+    explain: { zh: "腓利听见太监念以赛亚书，就问：“你所念的，你明白吗？”太监说：“没有人指教我，怎能明白呢？”就请腓利上车同坐（徒 8:30-31）。一个好问题开启了整段对话。", en: "Philip heard the eunuch reading Isaiah and asked, “Do you understand what you are reading?” He said, “How can I, unless someone explains it to me?” and invited Philip up (Acts 8:30-31). A good question opened the whole conversation." }
 ---
 
 ## 十二岁的时候就在问 | Asking questions at twelve

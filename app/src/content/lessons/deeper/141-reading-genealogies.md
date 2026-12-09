@@ -35,9 +35,9 @@ check:
     explain: { zh: "从亚伯拉罕到大卫、从大卫到被掳、从被掳到基督，各十四代。", en: "Abraham to David, David to the exile, and the exile to Christ, fourteen generations each." }
   - q: { zh: "路加的家谱一直追溯到谁？", en: "How far back does Luke's genealogy go?" }
     options:
-      - { zh: "亚当，“亚当是神的儿子”", en: "To Adam, “the son of God”" }
-      - { zh: "只到大卫", en: "Only to David" }
-      - { zh: "只到亚伯拉罕", en: "Only to Abraham" }
+      - { zh: "亚当", en: "Adam" }
+      - { zh: "亚伯拉罕", en: "Abraham" }
+      - { zh: "挪亚", en: "Noah" }
     answer: 0
     explain: { zh: "见路加福音 3:38。马太从亚伯拉罕往下写，路加从耶稣往上一直写到亚当。", en: "See Luke 3:38. Matthew works forward from Abraham, while Luke works back from Jesus to Adam." }
 sources:

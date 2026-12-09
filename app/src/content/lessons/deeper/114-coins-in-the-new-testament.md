@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "马太福音 20 章里，工人一天的工钱是多少？", en: "In Matthew 20, what was a worker's daily wage?" }
     options:
-      - { zh: "两个小钱", en: "Two small coins" }
+      - { zh: "一个他连得（六千得拿利）", en: "One talent (six thousand denarii)" }
       - { zh: "一个得拿利（一钱银子）", en: "One denarius" }
-      - { zh: "一个他连得", en: "One talent" }
+      - { zh: "两个小钱（一个大钱）", en: "Two lepta (a quadrans)" }
     answer: 1
     explain: { zh: "见马太福音 20:2。这让人对其他数目有个比较：一个得拿利大约是一天的工钱。", en: "See Matthew 20:2. This gives a yardstick for other amounts: a denarius was about a day's wage." }
   - q: { zh: "在不饶恕人的仆人的比喻里，两笔债相差多少？", en: "In the parable of the unforgiving servant, how far apart were the two debts?" }

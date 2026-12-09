@@ -35,9 +35,9 @@ check:
     explain: { zh: "第一次来的人常常紧张。让人慢慢认识大家，比一次给太多信息更好。", en: "First-time visitors are often nervous. Letting them get to know people gradually works better than giving too much at once." }
   - q: { zh: "雅各书 2 章提醒教会在接待人时要避免什么？", en: "What does James 2 warn the church to avoid when welcoming people?" }
     options:
-      - { zh: "对新人提问太多", en: "Asking newcomers too many questions" }
+      - { zh: "要新人先通过教义考试", en: "Testing newcomers on doctrine first" }
       - { zh: "偏心：重看富人，冷落穷人", en: "Favoritism: honoring the rich, slighting the poor" }
-      - { zh: "聚会时间太长", en: "Meetings that run too long" }
+      - { zh: "急着要新人马上受洗", en: "Rushing newcomers into baptism" }
     answer: 1
     explain: { zh: "见雅各书 2:2-4。接待人不看外表、身份和能给教会带来什么。", en: "See James 2:2-4. Welcome does not depend on appearance, status, or what someone can bring to the church." }
 ---

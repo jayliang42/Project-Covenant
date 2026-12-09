@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "1961 年在该撒利亚发现的石碑上写着什么？", en: "What does the stone found at Caesarea in 1961 record?" }
     options:
-      - { zh: "彼拉多的名字和他犹太巡抚的身份", en: "Pilate's name and his title as prefect of Judaea" }
-      - { zh: "耶稣的审判记录", en: "The record of Jesus' trial" }
-      - { zh: "十字架上的牌子", en: "The sign from the cross" }
+      - { zh: "彼拉多的名字和犹太巡抚的身份", en: "Pilate's name and title as prefect of Judea" }
+      - { zh: "耶稣受审的判决书", en: "The verdict of Jesus' trial" }
+      - { zh: "十字架上写着罪状的牌子", en: "The placard from the cross" }
     answer: 0
-    explain: { zh: "这块“彼拉多石碑”提到他是犹太的巡抚。", en: "This “Pilate Stone” names him as prefect of Judaea." }
+    explain: { zh: "1961 年在该撒利亚的古剧场发现一块石碑，拉丁文铭文提到“本丢·彼拉多”和他作“犹太巡抚”的职位。这是新约以外第一件提到彼拉多名字的考古文物。", en: "In 1961 a stone found at the theater in Caesarea bore a Latin inscription naming Pontius Pilate as prefect of Judea. It was the first archaeological object outside the New Testament to name him." }
   - q: { zh: "耶稣对彼拉多说，他的权柄是从哪里来的？", en: "According to Jesus, where did Pilate's power come from?" }
     options:
-      - { zh: "从上头赐给他的", en: "It was given to him from above" }
-      - { zh: "从犹太人来的", en: "From the Jewish leaders" }
-      - { zh: "他自己挣来的", en: "He earned it himself" }
-    answer: 0
-    explain: { zh: "见约翰福音 19:11。", en: "See John 19:11." }
+      - { zh: "从犹太公会那里得来的", en: "Received from the Sanhedrin" }
+      - { zh: "从上头赐给他的", en: "Given from above" }
+      - { zh: "从罗马皇帝那里得来的", en: "Received from the emperor" }
+    answer: 1
+    explain: { zh: "彼拉多说他有权柄释放耶稣，也有权柄钉他十字架。耶稣说：“若不是从上头赐给你的，你就毫无权柄办我”（约 19:11）。连罗马巡抚的权柄也在神的掌管之下。", en: "Pilate claimed power to release or crucify Jesus. Jesus said, “You would have no power at all against me, unless it were given to you from above” (John 19:11). Even Rome's governor was under God's rule." }
 sources:
   - label: { zh: "本丢·彼拉多（维基百科）", en: "Pontius Pilate (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Pontius_Pilate"

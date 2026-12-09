@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "诗篇 15 篇说，能住在神圣山的人发了誓会怎样？", en: "According to Psalm 15, what does the person who may dwell on God's holy hill do after swearing an oath?" }
     options:
-      - { zh: "虽然自己吃亏也不更改", en: "Keeps it even when it hurts, and does not change" }
-      - { zh: "看情况再决定", en: "Decides later depending on circumstances" }
-      - { zh: "找理由取消", en: "Looks for a reason to cancel it" }
-    answer: 0
-    explain: { zh: "见诗篇 15:4。", en: "See Psalm 15:4." }
+      - { zh: "要请祭司作证才算数", en: "Counting it only with a priest as witness" }
+      - { zh: "虽然自己吃亏也不更改", en: "Keeping it even when it hurts" }
+      - { zh: "可以按情况调整", en: "Adjusting it as circumstances change" }
+    answer: 1
+    explain: { zh: "诗篇 15 篇问谁能住在神的圣山，答案之一是“发了誓，虽然自己吃亏也不更改”（诗 15:4）。代价出现的时候，最能看出一个人是否守信。", en: "Psalm 15 asks who may dwell on God's holy hill; one answer is the one who keeps an oath even when it hurts (Psalm 15:4). Faithfulness shows when keeping one's word costs something." }
   - q: { zh: "传道书 5:5 怎样说许愿？", en: "What does Ecclesiastes 5:5 say about vows?" }
     options:
-      - { zh: "许愿不还，不如不许", en: "It is better not to vow than to vow and not pay" }
-      - { zh: "越多越好", en: "The more the better" }
-      - { zh: "许愿不重要", en: "Vows do not matter" }
-    answer: 0
-    explain: { zh: "见传道书 5:4-5。", en: "See Ecclesiastes 5:4-5." }
+      - { zh: "许了愿可以改成献钱", en: "A vow may be exchanged for money" }
+      - { zh: "许愿不还，不如不许", en: "Better not to vow than to vow and not pay" }
+      - { zh: "许愿要越大越好", en: "The bigger the vow the better" }
+    answer: 1
+    explain: { zh: "传道书说：“你向神许愿，偿还不可迟延……你许愿不还，不如不许”（传 5:4-5）。在神面前说话要谨慎。", en: "Ecclesiastes says when you vow a vow to God, don't delay to pay it; it is better not to vow than to vow and not pay (Ecclesiastes 5:4-5). Words before God call for care." }
 sources:
   - label: { zh: "誓言（维基百科）", en: "Oath (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Oath"

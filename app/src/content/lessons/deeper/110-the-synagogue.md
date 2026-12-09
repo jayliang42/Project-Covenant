@@ -35,9 +35,9 @@ check:
     explain: { zh: "希伯来文的说法是 bet knesset，意思是“聚会的房子”。会堂里不献祭，献祭只在耶路撒冷的圣殿。", en: "The Hebrew term is bet knesset, “house of assembly.” Sacrifices were not offered in synagogues; sacrifice belonged to the temple in Jerusalem." }
   - q: { zh: "1913 年在耶路撒冷发现的提奥多图铭文说，那座会堂是为什么建的？", en: "According to the Theodotos inscription found in Jerusalem in 1913, what was that synagogue built for?" }
     options:
-      - { zh: "审判地方上的案件", en: "Judging local legal cases" }
-      - { zh: "诵读律法、教导诫命，并接待外地客人", en: "Reading the law, teaching the commandments and hosting travelers" }
-      - { zh: "向罗马皇帝献祭", en: "Offering sacrifice for the emperor" }
+      - { zh: "为罗马皇帝的健康献祭", en: "Sacrificing for the emperor's health" }
+      - { zh: "诵读律法、教导诫命，并接待客人", en: "Reading the law, teaching, and hosting guests" }
+      - { zh: "审判地方上的民事案件", en: "Judging local civil cases" }
     answer: 1
     explain: { zh: "这块希腊文铭文大约属于主后 70 年以前，现藏耶路撒冷的洛克菲勒博物馆。", en: "This Greek inscription dates to before AD 70 and is kept at the Rockefeller Museum in Jerusalem." }
 sources:

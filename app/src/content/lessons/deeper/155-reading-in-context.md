@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "腓立比书 4:13“我靠着那加给我力量的，凡事都能做”的上下文在讲什么？", en: "What is the context of Philippians 4:13, “I can do all things through Christ, who strengthens me”?" }
     options:
-      - { zh: "在饱足或饥饿、有余或缺乏中都学会知足", en: "Learning contentment whether full or hungry, in plenty or in need" }
-      - { zh: "怎样在比赛中获胜", en: "How to win a competition" }
-      - { zh: "怎样赚更多的钱", en: "How to earn more money" }
-    answer: 0
-    explain: { zh: "见腓立比书 4:11-13。", en: "See Philippians 4:11-13." }
+      - { zh: "勇敢面对逼迫和死亡", en: "Facing persecution and death bravely" }
+      - { zh: "在饱足或饥饿中都学会知足", en: "Learning contentment in plenty or hunger" }
+      - { zh: "在比赛和考试中得胜", en: "Winning contests and exams" }
+    answer: 1
+    explain: { zh: "保罗前面说：“我无论在什么景况都可以知足，这是我已经学会了”，饱足、饥饿、有余、缺乏都经历过，接着才说“我靠着那加给我力量的，凡事都能做”（腓 4:11-13）。这节经文讲的是在各种处境中知足的力量。", en: "Paul first says he has learned to be content in whatever state he is in, having known plenty and hunger, abundance and need, and then says, “I can do all things through Christ who strengthens me” (Philippians 4:11-13). The verse is about strength to be content in any circumstance." }
   - q: { zh: "耶利米书 29:11 首先是对谁说的？", en: "To whom was Jeremiah 29:11 first spoken?" }
     options:
       - { zh: "被掳到巴比伦的人", en: "The exiles in Babylon" }
-      - { zh: "摩西时代的以色列人", en: "The Israelites in Moses' time" }
-      - { zh: "哥林多教会", en: "The church in Corinth" }
+      - { zh: "刚出埃及的以色列人", en: "Israelites just out of Egypt" }
+      - { zh: "从巴比伦归回的人", en: "Those returning from Babylon" }
     answer: 0
-    explain: { zh: "见耶利米书 29:4 和 29:10。", en: "See Jeremiah 29:4 and 29:10." }
+    explain: { zh: "耶利米书 29 章是写给被掳到巴比伦的人的信（29:4），前一节说七十年满了以后神才使他们回来（29:10）。这个“赐平安的意念”是对要在外邦住很久的人说的，不是说困难马上过去。", en: "Jeremiah 29 is a letter to the exiles in Babylon (29:4), and the verse before says God would bring them back after seventy years (29:10). These “thoughts of peace” were spoken to people facing a long stay, not a promise that trouble would end at once." }
 ---
 
 ## 一个极端的例子 | An extreme example
