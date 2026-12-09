@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "后人称之为“巴西尔城”（Basiliad）。", en: "It came to be called the Basiliad." }
 sources:
+  - label: { zh: "巴西尔《论圣灵》（《尼西亚及后尼西亚教父》第二辑第 8 卷，CCEL）", en: "Basil, On the Holy Spirit (Nicene and Post-Nicene Fathers, series 2, vol. 8, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/npnf208.vii.i.html"
+    kind: primary
+    supports: { zh: "巴西尔写了《论圣灵》，说明圣灵是神", en: "Basil's treatise On the Holy Spirit, arguing that the Spirit is God" }
   - label: { zh: "卡帕多西亚教父（维基百科）", en: "Cappadocian Fathers (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Cappadocian_Fathers"
   - label: { zh: "凯撒利亚的巴西尔（维基百科）", en: "Basil of Caesarea (Wikipedia)" }

@@ -41,6 +41,14 @@ check:
     answer: 1
     explain: { zh: "彼拉多说他有权柄释放耶稣，也有权柄钉他十字架。耶稣说：“若不是从上头赐给你的，你就毫无权柄办我”（约 19:11）。连罗马巡抚的权柄也在神的掌管之下。", en: "Pilate claimed power to release or crucify Jesus. Jesus said, “You would have no power at all against me, unless it were given to you from above” (John 19:11). Even Rome's governor was under God's rule." }
 sources:
+  - label: { zh: "提到本丢·彼拉多的拉丁文碑铭（以色列博物馆，Google Arts & Culture）", en: "Latin dedicatory inscription naming Pontius Pilate (Israel Museum, Google Arts & Culture)" }
+    url: "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ"
+    kind: primary
+    supports: { zh: "该撒利亚出土的石碑刻着彼拉多的名字和“犹太长官”的头衔", en: "The stone from Caesarea bearing Pilate's name and the title prefect of Judea" }
+  - label: { zh: "塔西佗《编年史》15.44 英译（Livius.org）", en: "Tacitus, Annals 15.44 in English (Livius.org)" }
+    url: "https://livius.org/sources/content/tacitus/tacitus-on-the-christians"
+    kind: primary
+    supports: { zh: "塔西佗记载基督被巡抚本丢·彼拉多处死", en: "Tacitus records Christus' execution by the procurator Pontius Pilate" }
   - label: { zh: "本丢·彼拉多（维基百科）", en: "Pontius Pilate (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Pontius_Pilate"
 ---

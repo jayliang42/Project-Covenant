@@ -41,6 +41,14 @@ check:
     answer: 2
     explain: { zh: "这是现存最早的完整描写主日崇拜的文字之一，大约写于主后 155 年。", en: "This is one of the earliest surviving full descriptions of Sunday worship, written around AD 155." }
 sources:
+  - label: { zh: "《十二使徒遗训》全文（Riddle 英译，New Advent）", en: "The Didache, full text (Riddle translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0714.htm"
+    kind: primary
+    supports: { zh: "《十二使徒遗训》讲洗礼、禁食、祷告和圣餐的做法", en: "The Didache's instructions on baptism, fasting, prayer and the Eucharist" }
+  - label: { zh: "《革利免一书》全文（New Advent）", en: "First Clement, full text (New Advent)" }
+    url: "https://www.newadvent.org/fathers/1010.htm"
+    kind: primary
+    supports: { zh: "罗马教会写给哥林多教会的信，传统上认为是革利免写的", en: "The letter from the church at Rome to the church at Corinth, traditionally ascribed to Clement" }
   - label: { zh: "使徒后教父（维基百科）", en: "Apostolic Fathers (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Apostolic_Fathers"
   - label: { zh: "伊格纳修（维基百科）", en: "Ignatius of Antioch (Wikipedia)" }

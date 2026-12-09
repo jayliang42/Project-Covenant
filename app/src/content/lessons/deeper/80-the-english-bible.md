@@ -46,6 +46,10 @@ check:
     answer: 2
     explain: { zh: "英文《修订本》是钦定本的修订版。“圣经怎样来到中文世界”一课有更多介绍。", en: "The English Revised Version was a revision of the King James Version. The lesson on how the Bible came into Chinese says more." }
 sources:
+  - label: { zh: "1611 年钦定本序言《译者致读者》（CCEL）", en: "“The Translators to the Reader,” preface to the 1611 King James Bible (CCEL)" }
+    url: "https://www.ccel.org/bible/kjv/preface/pref1.htm"
+    kind: primary
+    supports: { zh: "1611 年钦定本出版时译者写的序言", en: "The preface the translators wrote when the King James Bible appeared in 1611" }
   - label: { zh: "威克里夫圣经（维基百科）", en: "Wycliffe's Bible (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Wycliffe%27s_Bible"
   - label: { zh: "丁道尔（维基百科）", en: "William Tyndale (Wikipedia)" }

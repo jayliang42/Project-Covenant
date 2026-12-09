@@ -12,6 +12,10 @@ status: published
 review: checked
 art: voices-together
 sources:
+  - label: { zh: "奥古斯丁《忏悔录》（Pusey 英译，古腾堡计划）", en: "Augustine, Confessions (Pusey translation, Project Gutenberg)" }
+    url: "https://www.gutenberg.org/cache/epub/3296/pg3296.html"
+    kind: primary
+    supports: { zh: "奥古斯丁在《忏悔录》第 5–6 卷讲他在米兰听安波罗修讲道", en: "Augustine's account in Confessions 5–6 of hearing Ambrose preach in Milan" }
   - label: { zh: "安波罗修（大英百科全书）", en: "St. Ambrose (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/biography/Saint-Ambrose"
 scripture:

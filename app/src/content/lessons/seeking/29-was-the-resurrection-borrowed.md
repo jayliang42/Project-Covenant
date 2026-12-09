@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "马大说：“我知道在末日复活的时候，他必复活”（约 11:24）。但以理书 12:2 也讲到末日的复活。", en: "Martha said, “I know that he will rise again in the resurrection at the last day” (John 11:24). Daniel 12:2 also speaks of resurrection at the end." }
 sources:
+  - label: { zh: "弗雷泽《金枝》1922 年节本（古腾堡计划）", en: "Frazer, The Golden Bough, 1922 abridged edition (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/ebooks/3623"
+    kind: primary
+    supports: { zh: "弗雷泽《金枝》的原文，“死而复活之神”的说法由此流行", en: "Frazer's own text, which popularized the “dying-and-rising god” idea" }
   - label: { zh: "死而复活之神（维基百科）", en: "Dying-and-rising god (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Dying-and-rising_god"
 ---

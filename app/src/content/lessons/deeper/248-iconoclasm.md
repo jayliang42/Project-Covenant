@@ -12,6 +12,10 @@ status: published
 review: checked
 art: split-crown
 sources:
+  - label: { zh: "第二次尼西亚会议关于圣像的决议（787，Percival 英译，福特汉姆大学网络史料集）", en: "Decree of the Second Council of Nicaea on images (787, Percival translation, Fordham Internet History Sourcebooks)" }
+    url: "https://sourcebooks.web.fordham.edu/source/nicea2-dec.asp"
+    kind: primary
+    supports: { zh: "787 年会议恢复圣像：向圣像的敬礼归于圣像所代表的那一位，敬拜只归给神", en: "The 787 council restored images: honour paid to an image passes to the one it represents, and worship belongs to God alone" }
   - label: { zh: "维基百科：Byzantine Iconoclasm（英文）", en: "Wikipedia: Byzantine Iconoclasm" }
     url: "https://en.wikipedia.org/wiki/Byzantine_Iconoclasm"
 scripture:

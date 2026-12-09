@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "亚他那修的书信在尼西亚会议之后四十多年，也不是皇帝的命令。", en: "Athanasius's letter came more than forty years after Nicaea, and it was not an imperial decree." }
 sources:
+  - label: { zh: "亚他那修第 39 封复活节书信（367，New Advent）", en: "Athanasius, Festal Letter 39 (367, New Advent)" }
+    url: "https://www.newadvent.org/fathers/2806039.htm"
+    kind: primary
+    supports: { zh: "367 年这封信列出的新约书卷，合计正是今天的 27 卷", en: "The New Testament books this 367 letter lists, which add up to today's 27" }
   - label: { zh: "第一次尼西亚会议（维基百科）", en: "First Council of Nicaea (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
   - label: { zh: "新约正典的发展（维基百科）", en: "Development of the New Testament canon (Wikipedia)" }

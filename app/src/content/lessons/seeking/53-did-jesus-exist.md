@@ -41,6 +41,14 @@ check:
     answer: 0
     explain: { zh: "见《犹太古史》20.9.1。现代学者几乎都承认这一段是原文。", en: "See Antiquities 20.9.1. Modern scholarship almost universally accepts it as authentic." }
 sources:
+  - label: { zh: "约瑟夫《犹太古史》20.200（Whiston 英译）", en: "Josephus, Antiquities 20.200 (Whiston translation)" }
+    url: "https://lexundria.com/j_aj/20.200-20.203/wst"
+    kind: primary
+    supports: { zh: "约瑟夫提到“那称为基督的耶稣的兄弟，名叫雅各”", en: "Josephus mentions “the brother of Jesus, who was called Christ, whose name was James”" }
+  - label: { zh: "塔西佗《编年史》15.44 英译（Livius.org）", en: "Tacitus, Annals 15.44 in English (Livius.org)" }
+    url: "https://livius.org/sources/content/tacitus/tacitus-on-the-christians"
+    kind: primary
+    supports: { zh: "塔西佗说基督在提比略在位时被巡抚彼拉多处死", en: "Tacitus says Christus was executed under Tiberius by Pontius Pilate" }
   - label: { zh: "耶稣历史性的资料（维基百科）", en: "Sources for the historicity of Jesus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sources_for_the_historicity_of_Jesus"
 ---

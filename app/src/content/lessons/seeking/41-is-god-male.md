@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "教理问答也说，神的爱可以用父亲和母亲两种画面来描述。", en: "The Catechism also says God's love can be described with images of both fatherhood and motherhood." }
 sources:
+  - label: { zh: "《天主教教理》第 238–248 条：父（梵蒂冈）", en: "Catechism of the Catholic Church 238–248: The Father (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html"
+    kind: primary
+    supports: { zh: "第 239 条：神的爱也可以用母亲的爱来描述；神既不是男人也不是女人，他是神", en: "Paragraph 239: God's love can be pictured as a mother's; he is neither man nor woman, he is God" }
   - label: { zh: "神的性别（维基百科）", en: "Gender of God (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Gender_of_God"
 ---

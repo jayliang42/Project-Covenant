@@ -50,6 +50,10 @@ further:
     path: Bilingual_Notes/2026-01-21_to_02-25_Delighting_in_the_Trinity_Discipleship_Guide.md
     why: { zh: "用浅显的话解释：要理解天父的慈爱和救恩计划，为什么要先认识圣父、圣子、圣灵之间的爱。", en: "Explains in plain terms why knowing the love of Father, Son, and Spirit comes first in understanding God's fatherly love and his plan of salvation." }
 sources:
+  - label: { zh: "使徒信经的逐步形成：各时期文本对照（沙夫《基督教信经》，CCEL）", en: "The gradual formation of the Apostles' Creed, texts compared (Schaff, Creeds of Christendom, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/creeds2.iv.i.i.v.html"
+    kind: primary
+    supports: { zh: "使徒信经按父、子、圣灵分成三段，以及它在各个时期的不同文本", en: "The creed's threefold shape, Father, Son and Spirit, and its wording in different periods" }
   - label: { zh: "使徒信经（大英百科）", en: "Apostles' Creed (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/topic/Apostles-Creed"
 ---

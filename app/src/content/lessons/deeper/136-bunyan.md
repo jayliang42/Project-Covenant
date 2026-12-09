@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "基督徒来到十字架前，捆住重担的带子断了，重担滚进一个敞开的坟墓里，再也看不见了。名利场是他后来经过的城，灰心沼是他刚出发不久陷进去的泥沼。", en: "When Christian came to the cross, the straps of his burden broke and it rolled into an open tomb, never seen again. Vanity Fair is a town he passes later; the Slough of Despond is a bog he falls into soon after setting out." }
 sources:
+  - label: { zh: "班扬《天路历程》（古腾堡计划）", en: "Bunyan, The Pilgrim's Progress (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/ebooks/131"
+    kind: primary
+    supports: { zh: "《天路历程》的原文", en: "The text of The Pilgrim's Progress" }
   - label: { zh: "约翰·班扬（维基百科）", en: "John Bunyan (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/John_Bunyan"
   - label: { zh: "天路历程（维基百科）", en: "The Pilgrim's Progress (Wikipedia)" }
