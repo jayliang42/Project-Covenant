@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "希伯来书 10:4 说，公牛和山羊的血断不能除罪；10:12 说基督献了一次永远的赎罪祭，就在神的右边坐下了。旧约献祭指向基督，也在基督里完成。", en: "Hebrews 10:4: the blood of bulls and goats cannot take away sins; 10:12: Christ offered one sacrifice for sins forever and sat down at God's right hand. The old sacrifices pointed to Christ and are fulfilled in him." }
 sources:
+  - label: { zh: "迈蒙尼德《迷途指津》第三部第 32 章（Friedländer 英译，sacred-texts）", en: "Maimonides, Guide for the Perplexed III.32 (Friedländer translation, sacred-texts)" }
+    url: "https://sacred-texts.com/jud/gfp/gfp168.htm"
+    kind: primary
+    supports: { zh: "献祭是当时人人都有的习俗，神没有废掉，而是把它转为敬拜祂自己", en: "Sacrifice was the general custom of the age; God did not abolish it but transferred it to his own service" }
   - label: { zh: "献祭（Korban）（维基百科）", en: "Korban (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Korban"
 ---

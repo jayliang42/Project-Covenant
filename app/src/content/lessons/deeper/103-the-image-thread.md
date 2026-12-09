@@ -46,6 +46,10 @@ check:
     answer: 0
     explain: { zh: "歌罗西书 1:15 说基督“是那不能看见之神的像，是首生的，在一切被造的以先”，哥林多后书 4:4 和希伯来书 1:3 也有相似的话。亚当是照着神的形像被造的（创 1:27），基督本身就是神的像，人借着他看见神。", en: "Colossians 1:15 says Christ “is the image of the invisible God, the firstborn of all creation”; 2 Corinthians 4:4 and Hebrews 1:3 say similar things. Adam was made in God's image (Genesis 1:27); Christ is himself God's image, through whom people see God." }
 sources:
+  - label: { zh: "爱任纽《驳异端》卷 5 第 6 章（英译，New Advent）", en: "Irenaeus, Against Heresies 5.6 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103506.htm"
+    kind: primary
+    supports: { zh: "人在受造时有神的形像，但要藉着圣灵才领受“样式”", en: "Humans have the image in their formation, but receive the likeness through the Spirit" }
   - label: { zh: "神的形像（维基百科）", en: "Image of God (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Image_of_God"
 ---

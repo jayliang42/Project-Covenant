@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "早期的亚兰文意译本（他尔根）有弥赛亚的解读，后期拉比犹太教一般不这样读。", en: "The early Aramaic Targums read it messianically; later rabbinic Judaism generally did not." }
 sources:
+  - label: { zh: "爱任纽《驳异端》卷 5 第 21 章（英译，New Advent）", en: "Irenaeus, Against Heresies 5.21 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103521.htm"
+    kind: primary
+    supports: { zh: "引用创世记 3:15，说那由童女所生的要对付蛇的头", en: "Quotes Genesis 3:15 and applies it to the one born of the Virgin who would contend with the serpent's head" }
   - label: { zh: "原始福音（维基百科）", en: "Protevangelium (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Protevangelium"
 ---

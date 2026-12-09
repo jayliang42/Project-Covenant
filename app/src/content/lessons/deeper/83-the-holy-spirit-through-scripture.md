@@ -46,6 +46,10 @@ check:
     answer: 2
     explain: { zh: "双方都认信圣灵是神，与父、子同质。“东方和西方”一课介绍了这个分歧在 1054 年分裂中的位置。", en: "Both confess that the Spirit is God, of one substance with the Father and the Son. The lesson on East and West explains this dispute's place in the schism of 1054." }
 sources:
+  - label: { zh: "沙夫《基督教信经》：尼西亚-君士坦丁堡信经（CCEL）", en: "Schaff, Creeds of Christendom: the Niceno-Constantinopolitan Creed (CCEL)" }
+    url: "https://ccel.org/ccel/schaff/creeds1.iv.iii.html"
+    kind: primary
+    supports: { zh: "381 年信经关于圣灵的条文", en: "The article on the Holy Spirit in the creed of 381" }
   - label: { zh: "圣灵（大英百科）", en: "Holy Spirit (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/topic/Holy-Spirit"
 ---

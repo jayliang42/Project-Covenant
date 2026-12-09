@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "利未记 18:21 也禁止把儿女献给摩洛。", en: "Leviticus 18:21 also forbids giving children to Molech." }
 sources:
+  - label: { zh: "迈蒙尼德《迷途指津》第三部第 24 章（Friedländer 英译，sacred-texts）", en: "Maimonides, Guide for the Perplexed III.24 (Friedländer translation, sacred-texts)" }
+    url: "https://sacred-texts.com/jud/gfp/gfp160.htm"
+    kind: primary
+    supports: { zh: "亚伯拉罕献以撒的记载显明敬畏神的程度和极限", en: "The account of Abraham and Isaac shows the extent and limit of the fear of God" }
   - label: { zh: "捆绑以撒（维基百科）", en: "Binding of Isaac (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Binding_of_Isaac"
 ---

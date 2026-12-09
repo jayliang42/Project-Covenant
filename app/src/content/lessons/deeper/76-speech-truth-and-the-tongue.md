@@ -46,6 +46,14 @@ check:
     answer: 1
     explain: { zh: "箴言 18:8 也说：“传舌人的言语如同美食，深入人的心腹。”闲话好听，所以容易传开。", en: "Proverbs 18:8 adds, “The words of a gossip are like dainty morsels: they go down into a person's innermost parts.” Gossip is tasty, which is why it spreads." }
 sources:
+  - label: { zh: "阿奎那《神学大全》第二集第二部第 110 题（英译，New Advent）", en: "Aquinas, Summa Theologiae II-II, Question 110 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/summa/3110.htm"
+    kind: primary
+    supports: { zh: "第 3 节：每一个谎言都是罪，即使为了救人脱离危险也不可以说谎", en: "Article 3: every lie is a sin, and it is not lawful to lie even to deliver another from danger" }
+  - label: { zh: "奥古斯丁《信望爱手册》（英译，New Advent）", en: "Augustine, Enchiridion (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/1302.htm"
+    kind: primary
+    supports: { zh: "第 18、22 章：每一个谎言都是罪，但出于什么动机、在什么事上说谎，罪的轻重不同", en: "Chapters 18 and 22: every lie is a sin, though intention and subject make a great difference" }
   - label: { zh: "基督教对说谎的看法（维基百科）", en: "Christian views on lying (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Christian_views_on_lying"
 ---
