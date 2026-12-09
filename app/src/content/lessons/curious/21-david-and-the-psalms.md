@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "神拣选大卫的时候，对撒母耳说了什么？", en: "What did God say to Samuel when he chose David?" }
     options:
-      - { zh: "要选最高大的那个", en: "Choose the tallest one" }
-      - { zh: "人是看外貌，耶和华是看内心", en: "Man looks at the outward appearance, but Yahweh looks at the heart" }
-      - { zh: "要选长子", en: "Choose the eldest" }
-    answer: 1
+      - { zh: "要选一个能打仗的勇士", en: "Choose a warrior who can fight" }
+      - { zh: "要选耶西的长子以利押", en: "Choose Jesse's firstborn, Eliab" }
+      - { zh: "人是看外貌，耶和华是看内心", en: "Man looks at appearance; Yahweh looks at the heart" }
+    answer: 2
     explain: { zh: "大卫是耶西最小的儿子，当时在放羊，连被叫来见撒母耳的资格都没有。", en: "David was the youngest of Jesse's sons and was out with the sheep. He had not even been called in to meet Samuel." }
   - q: { zh: "神在撒母耳记下 7 章应许大卫什么？", en: "What did God promise David in 2 Samuel 7?" }
     options:
-      - { zh: "他会长生不死", en: "That he would never die" }
-      - { zh: "他的后裔要接续他作王，国位要坚定直到永远", en: "That his offspring would reign after him and the throne of his kingdom would be established forever" }
-      - { zh: "他一生不会再有争战", en: "That he would never again have to fight" }
-    answer: 1
+      - { zh: "他的国位要坚定直到永远", en: "His throne would be established forever" }
+      - { zh: "他要亲手建造圣殿", en: "He would build the temple himself" }
+      - { zh: "他一生不会再有争战", en: "He would never fight again" }
+    answer: 0
     explain: { zh: "这个应许后来成为以色列人盼望“弥赛亚”的根据。新约开头第一句就称耶稣为“大卫的子孙”（太 1:1）。", en: "This promise became the ground of Israel's hope for a Messiah. The first sentence of the New Testament calls Jesus “the son of David” (Matthew 1:1)." }
 further:
   - label: { zh: "不同时候读的诗篇", en: "Psalms for Different Times" }

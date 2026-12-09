@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "耶稣复活以后，在提比哩亚海边三次问彼得什么？", en: "After the resurrection, what did Jesus ask Peter three times by the Sea of Tiberias?" }
     options:
-      - { zh: "“你爱我吗？”，并吩咐他喂养他的羊", en: "“Do you love me?”, and told him to feed his sheep" }
-      - { zh: "“你为什么不认我？”", en: "“Why did you deny me?”" }
-      - { zh: "“你还要打鱼吗？”", en: "“Will you go on fishing?”" }
+      - { zh: "你爱我吗？", en: "Do you love me?" }
+      - { zh: "你为什么不认我？", en: "Why did you deny me?" }
+      - { zh: "你愿意跟从我吗？", en: "Will you follow me?" }
     answer: 0
-    explain: { zh: "彼得三次不认主，耶稣三次问他、三次托付他。这是挽回，不是责罚。", en: "Peter denied the Lord three times; Jesus asked him three times and entrusted him three times. It was restoration, not punishment." }
+    explain: { zh: "耶稣三次问彼得“你爱我吗”，三次托付他喂养他的羊（约 21:15-17），正对应彼得三次不认主。这是挽回，没有责罚。", en: "Jesus asked Peter three times, “Do you love me?” and three times entrusted his sheep to him (John 21:15-17), matching Peter's three denials. It was restoration, without punishment." }
   - q: { zh: "关于马太福音 16:18“我要把我的教会建造在这磐石上”，下面哪一项准确？", en: "Which statement about Matthew 16:18, “on this rock I will build my assembly,” is accurate?" }
     options:
-      - { zh: "天主教把它看作彼得和历代教宗职分的根据；其他传统对“磐石”和这句话的含义有不同理解", en: "Catholics see it as grounding the office of Peter and the popes; other traditions understand the “rock” and its meaning differently" }
-      - { zh: "所有传统的理解完全一样", en: "All traditions understand it the same way" }
-      - { zh: "这句话不在圣经里", en: "This saying is not in the Bible" }
+      - { zh: "天主教以此为教宗职分的根据，其他传统理解不同", en: "Catholics ground the papacy in it; other traditions read it differently" }
+      - { zh: "各传统都认为“磐石”只指彼得的信心", en: "All traditions take the “rock” as Peter's faith only" }
+      - { zh: "各传统都认为它确立了罗马主教的权柄", en: "All traditions see it as establishing the bishop of Rome's authority" }
     answer: 0
     explain: { zh: "大英百科说，今天多数学者认为“磐石”指彼得本人；早期也有人理解为基督或彼得的信心。是否由此推出历代罗马主教的权柄，各传统看法不同。", en: "Britannica says most scholars today take the “rock” to mean Peter himself; some earlier interpreters took it as Christ or Peter's faith. Whether it implies authority for later bishops of Rome is where the traditions differ." }
 sources:

@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "士师记里反复出现的循环是什么？", en: "What cycle repeats throughout Judges?" }
     options:
-      - { zh: "百姓离开神 → 受欺压 → 呼求 → 神兴起士师拯救 → 士师死后又离开神", en: "The people turn from God → they are oppressed → they cry out → God raises a judge to save them → after the judge dies they turn away again" }
-      - { zh: "百姓一直忠心，从不犯罪", en: "The people stay faithful and never sin" }
-      - { zh: "每一位士师都是国王", en: "Every judge was a king" }
-    answer: 0
+      - { zh: "被掳，悔改，回归，重建城墙", en: "Exile, repentance, return, rebuilding the walls" }
+      - { zh: "离开神，受欺压，呼求，神兴起士师", en: "Turning away, oppression, crying out, a judge raised up" }
+      - { zh: "打仗，得胜，立王，建造圣殿", en: "Battle, victory, crowning a king, building the temple" }
+    answer: 1
     explain: { zh: "士师记 2:18-19 概括了这个循环。全书最后说：“那时，以色列中没有王，各人任意而行”（士 21:25）。", en: "Judges 2:18-19 summarises the cycle. The book ends, “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25)." }
   - q: { zh: "路得记结尾说，路得的儿子俄备得是谁的祖父？", en: "At the end of Ruth, whose grandfather is Ruth's son Obed said to be?" }
     options:

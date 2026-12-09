@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "《约翰福音》把耶稣的神迹叫作什么？", en: "What does John's Gospel call the miracles of Jesus?" }
     options:
-      - { zh: "魔术", en: "Magic" }
-      - { zh: "“神迹”，原文的意思是“记号”", en: "“Signs”" }
-      - { zh: "传说", en: "Legends" }
+      - { zh: "奇事", en: "Wonders" }
+      - { zh: "记号（神迹）", en: "Signs" }
+      - { zh: "异能", en: "Mighty works" }
     answer: 1
-    explain: { zh: "记号的作用是指向别的东西。约翰说，他记这些事，是“要叫你们信耶稣是基督，是神的儿子”（约 20:31）。", en: "A sign points beyond itself. John says these are written “that you may believe that Jesus is the Christ, the Son of God” (John 20:31)." }
+    explain: { zh: "约翰福音一贯称耶稣的神迹为“神迹”，原文的意思是“记号”，作用是指向耶稣是谁。其他福音书常用“异能”这个词。约翰说他记这些事，是“要叫你们信耶稣是基督，是神的儿子”（约 20:31）。", en: "John consistently calls Jesus' miracles “signs,” pointing to who Jesus is; the other Gospels often use the word “mighty works.” John says he wrote these things “that you may believe that Jesus is the Christ, the Son of God” (John 20:31)." }
   - q: { zh: "施洗约翰派人问耶稣是不是“那将要来的”，耶稣怎样回答？", en: "When John the Baptist sent to ask whether Jesus was “the one who is to come,” how did Jesus answer?" }
     options:
-      - { zh: "他直接说“我是”", en: "He said directly, “I am”" }
-      - { zh: "他叫他们把所看见所听见的告诉约翰：瞎子看见，瘸子行走，穷人有福音传给他们", en: "He told them to report what they had seen and heard: the blind see, the lame walk, and the poor have good news preached to them" }
-      - { zh: "他拒绝回答", en: "He refused to answer" }
-    answer: 1
+      - { zh: "你们回去，等我亲自见约翰", en: "Go back; I will see John myself" }
+      - { zh: "你们看圣经，就知道我是谁", en: "Search the Scriptures and you will know" }
+      - { zh: "把所看见所听见的告诉约翰", en: "Go and tell John what you see and hear" }
+    answer: 2
     explain: { zh: "耶稣列举的这些事，正是先知以赛亚说神来拯救的时候会发生的事（赛 35:5-6；61:1）。他用神迹回答了“你是谁”的问题。", en: "The things Jesus lists are what the prophet Isaiah said would happen when God came to save (Isaiah 35:5-6; 61:1). He answers the question “who are you?” with his miracles." }
 further:
   - label: { zh: "耶稣的神迹", en: "Miracles of Jesus" }

@@ -40,10 +40,10 @@ check:
     explain: { zh: "逾越节纪念神救以色列人出埃及。耶稣在这顿饭上拿起饼和杯，说这是他的身体和他的血，为门徒舍的。", en: "Passover remembers God rescuing Israel from Egypt. At this meal Jesus took bread and a cup and said they were his body and his blood, given for the disciples." }
   - q: { zh: "东方教会和西方教会的复活节日期常常不同，主要原因是什么？", en: "Why do Eastern and Western churches often keep Easter on different dates?" }
     options:
-      - { zh: "他们纪念的是不同的事", en: "They remember different events" }
-      - { zh: "推算的规则相同，但东方教会按儒略历计算，西方教会按格里高利历计算", en: "They use the same rule, but Eastern churches reckon by the Julian calendar and Western churches by the Gregorian" }
-      - { zh: "东方教会不过复活节", en: "Eastern churches do not keep Easter" }
-    answer: 1
+      - { zh: "东方教会按犹太逾越节的日期", en: "Eastern churches follow the Jewish Passover date" }
+      - { zh: "西方教会固定在三月最后一个主日", en: "Western churches fix it on March's last Sunday" }
+      - { zh: "规则相同，但用的历法不同", en: "Same rule, different calendars" }
+    answer: 2
     explain: { zh: "两边都沿用主后 325 年尼西亚会议以来的规则：春分后第一次月圆之后的第一个主日。1582 年西方改用格里高利历以后，两种历法推算出的日期常常不同。", en: "Both follow the rule in use since the Council of Nicaea in AD 325: the first Sunday after the first full moon following the spring equinox. After the West adopted the Gregorian calendar in 1582, the two calendars often give different dates." }
 further:
   - label: { zh: "新约时间线", en: "New Testament Timeline" }

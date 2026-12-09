@@ -33,18 +33,18 @@ reflect:
 check:
   - q: { zh: "约拿为什么逃往他施？", en: "Why did Jonah flee to Tarshish?" }
     options:
-      - { zh: "他知道神有恩典、有怜悯，会饶恕尼尼微人", en: "He knew God was gracious and merciful and would spare Nineveh" }
-      - { zh: "他怕在海上遇到风浪", en: "He was afraid of storms at sea" }
-      - { zh: "他不知道尼尼微在哪里", en: "He did not know where Nineveh was" }
-    answer: 0
+      - { zh: "他认为神不会真的毁灭那城", en: "He thought God would never really destroy it" }
+      - { zh: "他知道神有怜悯，会饶恕尼尼微", en: "He knew God was merciful and would spare Nineveh" }
+      - { zh: "他怕尼尼微人会杀害他", en: "He feared the Ninevites would kill him" }
+    answer: 1
     explain: { zh: "约拿自己说：“我知道你是有恩典、有怜悯的神……所以我急速逃往他施去”（拿 4:2）。他不愿意敌人得到怜悯。", en: "Jonah says so himself: “I knew that you are a gracious God, and merciful ... Therefore I hurried to flee to Tarshish” (Jonah 4:2). He did not want his enemies to receive mercy." }
   - q: { zh: "耶稣怎样提到约拿？", en: "How did Jesus refer to Jonah?" }
     options:
-      - { zh: "他说约拿三日三夜在大鱼肚腹中，人子也要三日三夜在地里头", en: "He said that as Jonah was three days and nights in the fish, the Son of Man would be three days and nights in the earth" }
-      - { zh: "他说约拿的故事不重要", en: "He said Jonah's story did not matter" }
-      - { zh: "他从没有提到约拿", en: "He never mentioned Jonah" }
-    answer: 0
-    explain: { zh: "见马太福音 12:40-41。耶稣还说，尼尼微人听了约拿所传的就悔改了，“在这里有一人比约拿更大”。", en: "See Matthew 12:40-41. Jesus also said that the people of Nineveh repented at Jonah's preaching, and “someone greater than Jonah is here.”" }
+      - { zh: "人子要像约拿一样被丢进海里", en: "The Son of Man will be thrown into the sea like Jonah" }
+      - { zh: "人子要去尼尼微传道", en: "The Son of Man will preach in Nineveh" }
+      - { zh: "人子要三日三夜在地里头", en: "The Son of Man will be three days and nights in the earth" }
+    answer: 2
+    explain: { zh: "耶稣说：“约拿三日三夜在大鱼肚腹中，人子也要这样三日三夜在地里头”（太 12:40），又说尼尼微人听了约拿所传的就悔改了，“在这里有一人比约拿更大”（太 12:41）。", en: "Jesus said, as Jonah was three days and three nights in the belly of the huge fish, so the Son of Man will be three days and three nights in the heart of the earth (Matthew 12:40), and that the Ninevites repented at Jonah's preaching while “someone greater than Jonah is here” (Matthew 12:41)." }
 further:
   - label: { zh: "旧约时间线", en: "Old Testament Timeline" }
     path: Bible_Timeline/Old_Testament_Timeline_Bilingual.md

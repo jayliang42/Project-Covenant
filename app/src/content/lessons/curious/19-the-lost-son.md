@@ -33,11 +33,11 @@ reflect:
 check:
   - q: { zh: "耶稣讲这个比喻，是因为谁在议论他？", en: "Whose complaint led Jesus to tell this parable?" }
     options:
-      - { zh: "法利赛人和文士议论他接待罪人，又同他们吃饭", en: "The Pharisees and scribes, who complained that he welcomed sinners and ate with them" }
-      - { zh: "门徒议论谁为大", en: "The disciples, who argued about who was greatest" }
-      - { zh: "罗马官员议论税收", en: "Roman officials, who discussed taxes" }
-    answer: 0
-    explain: { zh: "路加福音 15 章开头交代了场合。所以故事里的大儿子，说的就是这些自以为一直守规矩的人。", en: "The opening of Luke 15 gives the setting. The older son in the story therefore stands for these people who considered themselves always obedient." }
+      - { zh: "门徒中的雅各和约翰", en: "James and John among the disciples" }
+      - { zh: "税吏和罪人", en: "The tax collectors and sinners" }
+      - { zh: "法利赛人和文士", en: "The Pharisees and scribes" }
+    answer: 2
+    explain: { zh: "路加福音 15:1-2 交代了场合：税吏和罪人都挨近耶稣要听他讲道，法利赛人和文士私下议论说“这个人接待罪人，又同他们吃饭”。故事里的大儿子，说的就是这些自以为一直守规矩的人。", en: "Luke 15:1-2 sets the scene: tax collectors and sinners came near to hear Jesus, and the Pharisees and scribes grumbled that “This man welcomes sinners, and eats with them.” The older son in the story stands for those who thought they had always kept the rules." }
   - q: { zh: "小儿子还在远处，父亲做了什么？", en: "What did the father do while the younger son was still far off?" }
     options:
       - { zh: "等他走到门口认错", en: "He waited for him to reach the door and apologise" }

@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "逾越节纪念什么？", en: "What does Passover remember?" }
     options:
-      - { zh: "神在埃及击杀头生的那一夜，越过门上有羔羊血的人家，救以色列人出埃及", en: "The night God struck the firstborn of Egypt, passed over the houses marked with a lamb's blood, and brought Israel out" }
-      - { zh: "所罗门建成圣殿", en: "Solomon completing the temple" }
-      - { zh: "每年庄稼收完", en: "The end of each year's harvest" }
-    answer: 0
+      - { zh: "以色列人在旷野住帐棚的日子", en: "Israel living in tents in the wilderness" }
+      - { zh: "神救以色列人出埃及的那一夜", en: "The night God brought Israel out of Egypt" }
+      - { zh: "以色列人在西奈山领受律法", en: "Israel receiving the law at Sinai" }
+    answer: 1
     explain: { zh: "神说：“我一见这血，就越过你们去”（出 12:13）。新约称基督为“我们逾越节的羔羊”（林前 5:7）。", en: "God says, “When I see the blood, I will pass over you” (Exodus 12:13). The New Testament calls Christ “our Passover” (1 Corinthians 5:7)." }
   - q: { zh: "《使徒行传》2 章里圣灵降临，是在哪个节期？", en: "During which feast does the Holy Spirit come in Acts 2?" }
     options:
-      - { zh: "赎罪日", en: "The Day of Atonement" }
-      - { zh: "五旬节，也就是旧约的七七节", en: "Pentecost, the Old Testament Feast of Weeks" }
       - { zh: "住棚节", en: "The Feast of Booths" }
+      - { zh: "五旬节（七七节）", en: "Pentecost (the Feast of Weeks)" }
+      - { zh: "逾越节", en: "Passover" }
     answer: 1
     explain: { zh: "“五旬”就是五十天。这个节期在逾越节之后第五十天，原是庆祝收割初熟庄稼的日子。", en: "“Pentecost” means “fiftieth.” The feast falls on the fiftieth day after Passover and originally celebrated the first of the grain harvest." }
 further:

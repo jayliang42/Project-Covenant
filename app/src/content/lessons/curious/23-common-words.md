@@ -40,9 +40,9 @@ check:
     explain: { zh: "希腊文 euangelion 的意思是“好消息”。它首先是一个消息，讲神借着耶稣做成了什么。", en: "The Greek euangelion means “good news.” It is first of all an announcement of what God has done through Jesus." }
   - q: { zh: "按以弗所书 2:8-9，人得救是靠什么？", en: "According to Ephesians 2:8-9, how is a person saved?" }
     options:
-      - { zh: "靠自己的好行为", en: "By their own good works" }
-      - { zh: "本乎恩，也因着信，是神所赐的", en: "By grace, through faith, as the gift of God" }
-      - { zh: "靠出身和家庭", en: "By birth and family" }
+      - { zh: "靠受洗和参加教会", en: "By baptism and church membership" }
+      - { zh: "本乎恩，也因着信", en: "By grace, through faith" }
+      - { zh: "靠守律法和行善", en: "By keeping the law and doing good" }
     answer: 1
     explain: { zh: "保罗特别加了一句：“也不是出于行为，免得有人自夸。”", en: "Paul adds pointedly, “not of works, that no one would boast.”" }
 further:

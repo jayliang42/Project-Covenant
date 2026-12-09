@@ -31,8 +31,8 @@ check:
   - q: { zh: "旧约与新约最初主要是用哪两种语言写成的？", en: "In which languages were the Old and New Testaments originally written?" }
     options:
       - { zh: "希伯来文（少量亚兰文）和希腊文", en: "Hebrew (with some Aramaic) and Greek" }
-      - { zh: "亚兰文和拉丁文", en: "Aramaic and Latin" }
-      - { zh: "希伯来文和拉丁文", en: "Hebrew and Latin" }
+      - { zh: "亚兰文（少量希伯来文）和拉丁文", en: "Aramaic (with some Hebrew) and Latin" }
+      - { zh: "希伯来文（少量希腊文）和拉丁文", en: "Hebrew (with some Greek) and Latin" }
     answer: 0
     explain: { zh: "旧约主要用希伯来文写成，有几段用亚兰文（如但以理书 2–7 章）；新约用当时地中海世界通行的希腊文写成。拉丁文译本是后来的事。", en: "The Old Testament was written mainly in Hebrew, with some passages in Aramaic (such as Daniel 2–7); the New Testament in the common Greek of the Mediterranean world. Latin translations came later." }
   - q: { zh: "为什么每一代人都把圣经翻译成日常能听懂的语言？", en: "Why do Christians translate the Bible into everyday languages in every generation?" }

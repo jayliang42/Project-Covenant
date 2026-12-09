@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "第一次从头读一卷书，本课建议从哪里开始？", en: "For a first book to read straight through, where does this lesson suggest starting?" }
     options:
-      - { zh: "利未记", en: "Leviticus" }
       - { zh: "马可福音或路加福音", en: "Mark or Luke" }
-      - { zh: "启示录", en: "Revelation" }
-    answer: 1
+      - { zh: "创世记或出埃及记", en: "Genesis or Exodus" }
+      - { zh: "罗马书或希伯来书", en: "Romans or Hebrews" }
+    answer: 0
     explain: { zh: "福音书讲耶稣的一生，是圣经的中心。马可福音最短，路加福音写得最有次序。读完一卷福音书以后，可以接着读使徒行传。", en: "The Gospels tell the life of Jesus, who is at the centre of the Bible. Mark is the shortest, and Luke is the most orderly. After a Gospel, Acts is a good next book." }
   - q: { zh: "庇哩亚人读经有什么值得学的地方？", en: "What is worth imitating in how the Bereans read Scripture?" }
     options:
-      - { zh: "他们只听别人讲，从不自己读", en: "They only listened to others and never read for themselves" }
-      - { zh: "他们甘心领受，又天天考查圣经，看所听的是不是这样", en: "They received the word readily and examined the Scriptures daily to see whether what they heard was so" }
-      - { zh: "他们一次读完整本圣经", en: "They read the whole Bible at one sitting" }
-    answer: 1
-    explain: { zh: "愿意听，也自己去查证，这两样可以一起做（徒 17:11）。", en: "Being willing to listen and checking for yourself can go together (Acts 17:11)." }
+      - { zh: "天天考查圣经，看所听的是不是这样", en: "Examined the Scriptures daily to check what they heard" }
+      - { zh: "只信使徒亲口讲的，不必读经", en: "Trusted only the apostles' words, without reading" }
+      - { zh: "先把旧约背熟，再听福音", en: "Memorized the Old Testament before hearing the gospel" }
+    answer: 0
+    explain: { zh: "庇哩亚人“甘心领受这道，天天考查圣经，要晓得这道是与不是”（徒 17:11）。他们愿意听，也自己去查证。", en: "The Bereans “received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so” (Acts 17:11). They were willing to listen and also checked for themselves." }
 further:
   - label: { zh: "读经工具箱", en: "Bible Reading Toolkit" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md
