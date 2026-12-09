@@ -3,8 +3,8 @@ title:
   zh: "喜乐：在难处中也能喜乐吗？"
   en: "Joy: can we rejoice even in hard times?"
 summary:
-  zh: "保罗在监狱里写信说：“你们要靠主常常喜乐。”保罗和西拉半夜在牢里唱诗。哈巴谷在田地不出粮食的时候说：“我要因耶和华欢欣。”圣经说的喜乐，跟顺利的时候的快乐不完全一样，也不要求人假装没有忧伤。本课看圣经怎样讲喜乐、喜乐从哪里来，以及怎样在生活中操练喜乐。"
-  en: "Writing from prison, Paul said, “Rejoice in the Lord always!” Paul and Silas sang hymns in jail at midnight. When the fields yielded no food, Habakkuk said, “yet I will rejoice in Yahweh.” The joy Scripture speaks of is different from happiness when things go well, and it does not ask us to pretend we feel no sorrow. This lesson looks at what Scripture says about joy, where joy comes from, and how to practise it in daily life."
+  zh: "保罗在监里写信叫人常常喜乐，哈巴谷在田地无粮时仍要欢欣。圣经说的喜乐不同于顺境的快乐，也不要求假装没有忧伤。喜乐从哪里来，怎样操练。"
+  en: "Paul wrote from prison urging constant joy, and Habakkuk rejoiced when the fields failed. Biblical joy differs from good-times happiness and does not require hiding sorrow. Where joy comes from and how to practise it."
 unit: living-suffering
 order: 6
 minutes: 6

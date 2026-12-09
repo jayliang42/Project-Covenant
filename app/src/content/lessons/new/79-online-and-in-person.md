@@ -3,8 +3,8 @@ title:
   zh: "网上聚会和面对面：线上崇拜可以代替去教会吗？"
   en: "Online and in person: can online worship replace going to church?"
 summary:
-  zh: "今天很多教会在网上直播崇拜，也有网上的查经和祷告会。生病、出远门、住得很远的时候，这些很有帮助。可是，在家看直播和到教会和大家一起聚会，是一样的吗？保罗和约翰也常常“隔空”写信，却又说盼望“当面谈论”。本课看圣经怎样讲聚会和面对面的交通，以及怎样善用网上的聚会。"
-  en: "Many churches today livestream their services and hold online Bible studies and prayer meetings. These are a real help when we are ill, travelling, or living far away. Yet is watching a stream at home the same as gathering with others at church? Paul and John often ministered at a distance by letter, yet they longed to “speak face to face.” This lesson looks at what Scripture says about gathering and face-to-face fellowship, and how to make good use of online meetings."
+  zh: "网上直播崇拜在生病、出远门时很有帮助，可是和大家一起聚会一样吗？保罗和约翰写信，也盼望当面谈论。圣经怎样讲聚会，以及怎样善用网上聚会。"
+  en: "Livestreamed services help when we are ill or away, but are they the same as gathering? Paul and John wrote letters yet longed to meet face to face. Scripture on gathering, and using online meetings well."
 unit: church
 order: 7
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "简短的祷告：“主啊，救我！”"
   en: "Short prayers: “Lord, save me!”"
 summary:
-  zh: "祷告不一定要很长。彼得快要沉下去的时候喊：“主啊，救我！”税吏只说了一句：“神啊，开恩可怜我这个罪人！”尼希米站在王面前，先“默祷天上的神”，再开口回答。忙碌、害怕、不知道说什么的时候，一句短短的祷告也能把心转向神。本课看圣经里的简短祷告，以及怎样在一天当中随时向神说话。"
-  en: "Prayer need not be long. As Peter began to sink he cried, “Lord, save me!” The tax collector said only, “God, be merciful to me, a sinner!” Standing before the king, Nehemiah “prayed to the God of heaven” before he answered. When we are busy, afraid, or at a loss for words, a short prayer can still turn our hearts to God. This lesson looks at short prayers in Scripture and how to speak with God at any moment of the day."
+  zh: "祷告不一定要长。彼得快沉下去时喊救命，税吏只说一句，尼希米在王面前先默祷。圣经里的简短祷告，以及怎样在一天当中随时向神说话。"
+  en: "Prayer need not be long. Sinking Peter cried for help, the tax collector said one sentence, and Nehemiah prayed silently before the king. Short prayers in Scripture, and speaking to God through the day."
 unit: daily-practice
 order: 5
 minutes: 6

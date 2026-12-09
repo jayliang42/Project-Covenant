@@ -3,8 +3,8 @@ title:
   zh: "受了冤屈的时候：交托、不报复，也可以说话"
   en: "When you are treated unfairly: entrusting, not retaliating, and speaking up"
 summary:
-  zh: "在工作、学校、家里或教会，我们都可能被冤枉、受委屈。圣经怎样教我们面对？彼得说，基督“被骂不还口……只将自己交托那按公义审判人的主”。保罗说：“不要以恶报恶。”可是耶稣被打的时候也问：“我若说的是，你为什么打我呢？”保罗被不公平对待时，也说明了自己的权利。本课看圣经怎样帮助我们在冤屈中交托神、不报复，也在合适的时候说话。"
-  en: "At work, at school, at home, or in church, we may be wrongly accused or treated unfairly. How does Scripture teach us to respond? Peter says that Christ, “When he was cursed, he didn't curse back ... but committed himself to him who judges righteously.” Paul says, “Repay no one evil for evil.” Yet when Jesus was struck, he asked, “if well, why do you beat me?” And when Paul was treated unjustly, he stated his rights. This lesson looks at how Scripture helps us entrust ourselves to God in injustice, refuse revenge, and speak up when it is right to do so."
+  zh: "在工作、学校、家里或教会都可能受委屈。基督被骂不还口，保罗说不要以恶报恶；耶稣被打时也发问，保罗也说明自己的权利。怎样面对不公平。"
+  en: "We may be treated unfairly at work, school, home or church. Christ did not curse back and Paul said not to repay evil, yet Jesus questioned the blow and Paul claimed his rights. Responding to injustice."
 unit: living-people
 order: 10
 minutes: 7

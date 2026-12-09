@@ -3,8 +3,8 @@ title:
   zh: "害怕的时候：“当刚强壮胆”"
   en: "When you are afraid: “Be strong and courageous”"
 summary:
-  zh: "要在众人面前说出自己的信仰，要做一件对的事却可能得罪人，要面对手术、考试或一个未知的将来，人都会害怕。圣经里的约书亚、以斯帖、彼得也害怕过。神对约书亚说：“你当刚强壮胆！不要惧怕……因为你无论往哪里去，耶和华─你的神必与你同在。”本课看圣经怎样讲惧怕和勇气，以及害怕的时候可以怎样倚靠神往前走。"
-  en: "Speaking about our faith in front of others, doing the right thing when it may cost us, facing surgery, an exam, or an unknown future: everyone feels afraid. Joshua, Esther, and Peter were afraid too. God told Joshua, “Be strong and courageous. Don't be afraid ... for Yahweh your God is with you wherever you go.” This lesson looks at what Scripture says about fear and courage and how to keep going with God when we are afraid."
+  zh: "说出信仰、做对的事、面对手术或未知的将来，人都会害怕，约书亚、以斯帖和彼得也怕过。圣经怎样讲惧怕和勇气，害怕时怎样与神同行。"
+  en: "Speaking of our faith, doing right, facing surgery or an unknown future: everyone feels afraid, as Joshua, Esther and Peter did. Scripture on fear and courage, and going on with God when afraid."
 unit: living-heart
 order: 8
 minutes: 6

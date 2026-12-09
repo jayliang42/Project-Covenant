@@ -3,8 +3,8 @@ title:
   zh: "什么是“不得赦免的罪”？我会不会犯了？"
   en: "What is the “unforgivable sin”? Could I have committed it?"
 summary:
-  zh: "耶稣说“凡亵渎圣灵的，却永不得赦免”。有些人读到这句话非常害怕，担心自己已经犯了。本课看耶稣是在什么情况下说这句话的，介绍教会历史上几种主要的理解，也看圣经怎样一再应许赦免那些来到神面前的人。"
-  en: "Jesus said that “whoever may blaspheme against the Holy Spirit never has forgiveness.” Some people are terrified by this and fear they have already done it. This lesson looks at the setting in which Jesus said it, introduces the main understandings in church history, and sees how Scripture repeatedly promises forgiveness to those who come to God."
+  zh: "有人读到亵渎圣灵永不得赦免就很害怕，担心自己已经犯了。耶稣说这话的背景，教会历史上几种主要理解，以及圣经一再应许的赦免。"
+  en: "Some fear they have committed the sin against the Holy Spirit. The setting of Jesus' words, the main historical interpretations, and Scripture's repeated promise of forgiveness."
 unit: hard-questions
 order: 12
 minutes: 7

@@ -3,8 +3,8 @@ title:
   zh: "想抱怨的时候：发怨言和向神倾诉有什么分别？"
   en: "When you want to complain: grumbling and pouring out your heart to God"
 summary:
-  zh: "圣经一方面说“凡所行的，都不要发怨言”，另一方面诗篇里又有很多人向神哭诉：“耶和华啊，你忘记我要到几时呢？”这两件事不矛盾吗？本课看以色列人在旷野发怨言是什么样子，看诗篇里的哀告是什么样子，再看我们遇到不如意的事时，可以怎样把心里的话带到神面前。"
-  en: "Scripture says, “Do all things without complaining,” yet the Psalms are full of people crying out to God: “How long, Yahweh? Will you forget me forever?” Do these contradict each other? This lesson looks at what Israel's grumbling in the wilderness was like, what lament in the Psalms is like, and how we can bring what is in our hearts to God when things go wrong."
+  zh: "圣经说凡事不要发怨言，诗篇里却有很多人向神哭诉。旷野里的怨言和诗篇里的哀告有什么不同，以及不如意时怎样把心里的话带到神面前。"
+  en: "Scripture says do everything without complaining, yet the Psalms are full of cries to God. How Israel's grumbling differs from lament, and how to bring what is in our hearts to God when things go wrong."
 unit: living-heart
 order: 13
 minutes: 6

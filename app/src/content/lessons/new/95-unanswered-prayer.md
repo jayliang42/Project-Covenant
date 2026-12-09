@@ -3,8 +3,8 @@ title:
   zh: "祷告好像没有回应的时候"
   en: "When prayer seems to go unanswered"
 summary:
-  zh: "你为一件事祷告了很久，情况却没有改变。圣经里的人也有这样的经历：大卫问“要到几时呢？”，哈巴谷说“我呼求你，你不应允”，保罗三次求主挪去身上的刺，耶稣在客西马尼园求父把杯撤去。本课看圣经怎样陪伴等候中的人：可以诚实地发问，可以继续求，也可以把结果交给那位知道怎样把好东西给儿女的父。"
-  en: "You have prayed about something for a long time, and nothing has changed. People in Scripture knew this too: David asked “How long?”, Habakkuk said “how long will I cry, and you will not hear?”, Paul begged the Lord three times to remove a thorn, and Jesus in Gethsemane asked the Father to take the cup away. This lesson looks at how Scripture walks with those who wait: we may bring our questions openly, keep asking, and entrust the outcome to the Father who knows how to give good gifts to his children."
+  zh: "为一件事祷告很久，情况却没有改变。大卫、哈巴谷、保罗和耶稣都经历过。可以诚实地发问，继续求，也把结果交给知道怎样赐好东西的天父。"
+  en: "You have prayed long and nothing has changed. David, Habakkuk, Paul and Jesus knew this too. We may ask openly, keep asking, and leave the outcome with the Father who gives good gifts."
 unit: daily-practice
 order: 6
 minutes: 6

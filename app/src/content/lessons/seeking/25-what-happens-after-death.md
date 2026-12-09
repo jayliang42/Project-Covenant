@@ -3,8 +3,8 @@ title:
   zh: "人死了以后会怎样？"
   en: "What happens after we die?"
 summary:
-  zh: "很多中国人不愿意谈死，但每个人都要面对。圣经怎样讲死亡？人死后到复活之前在哪里？各传统的看法有什么不同？本课介绍基督徒对死亡的盼望，以及几种不同的理解。"
-  en: "Many Chinese people would rather not talk about death, yet everyone must face it. What does the Bible say about death? Where are people between death and the resurrection? How do the traditions differ? This lesson introduces the Christian hope in the face of death and several ways of understanding it."
+  zh: "圣经怎样讲死亡？人死后到复活之前在哪里？各传统看法有什么不同？基督徒面对死亡的盼望，以及几种不同的理解。"
+  en: "What does the Bible say about death, and where are people between death and resurrection? How traditions differ, the Christian hope in the face of death, and several understandings."
 unit: big-questions
 order: 15
 minutes: 8

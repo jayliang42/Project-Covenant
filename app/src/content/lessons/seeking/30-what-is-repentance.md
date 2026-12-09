@@ -3,8 +3,8 @@ title:
   zh: "“悔改”是什么意思？"
   en: "What does “repent” mean?"
 summary:
-  zh: "耶稣开始传道时说：“你们当悔改，信福音！”很多人以为悔改就是难过、哭泣，或者下决心以后做好人。圣经讲的悔改是什么？本课介绍“悔改”在希伯来文和希腊文里的意思，浪子和撒该的例子，“依着神的意思忧愁”和“世俗的忧愁”的分别，以及悔改和信心的关系。"
-  en: "When Jesus began to preach, he said, “Repent, and believe in the Good News.” Many think repentance means feeling sorry, crying, or resolving to be good from now on. What does the Bible mean by repentance? This lesson introduces the meaning of the word in Hebrew and Greek, the examples of the lost son and Zacchaeus, the difference between godly sorrow and worldly sorrow, and how repentance relates to faith."
+  zh: "很多人以为悔改就是难过或下决心做好人。悔改在希伯来文和希腊文里的意思，浪子和撒该的例子，以及两种忧愁的分别。"
+  en: "Many think repentance means feeling sorry or resolving to be good. Its meaning in Hebrew and Greek, the lost son and Zacchaeus, and the difference between two kinds of sorrow."
 unit: invitation
 order: 5
 minutes: 7

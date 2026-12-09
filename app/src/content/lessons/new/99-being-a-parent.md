@@ -3,8 +3,8 @@ title:
   zh: "做父母的时候：爱、教导和交托"
   en: "When you are a parent: love, teaching, and entrusting"
 summary:
-  zh: "圣经说：“儿女是耶和华所赐的产业。”做父母是喜乐，也是重担。圣经吩咐父母“不要惹儿女的气”，要在日常生活里把神的话教给他们；也提醒我们，父母自己也需要天父的怜恤。本课看圣经怎样讲做父母，也谈到孩子长大后离开信仰时父母的心情。"
-  en: "Scripture says, “children are a heritage of Yahweh.” Being a parent is a joy and a weight. Scripture tells parents, “don’t provoke your children,” and to pass on God's words in everyday life; it also reminds us that parents themselves need the heavenly Father's compassion. This lesson looks at what Scripture says about parenting, including the grief of parents whose grown children turn away from faith."
+  zh: "做父母是喜乐也是重担。圣经吩咐父母不要惹儿女的气，在日常生活里教导神的话，父母自己也需要天父的怜恤。也谈孩子长大后离开信仰时的心情。"
+  en: "Parenting is a joy and a weight. Scripture tells parents not to provoke their children and to teach God's words in daily life, and parents need the Father's compassion too. Also, the grief when grown children leave the faith."
 unit: living-people
 order: 3
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "耶稣复活的故事，是不是从古代神话借来的？"
   en: "Was the resurrection story borrowed from ancient myths?"
 summary:
-  zh: "网上常有人说，古代有很多“死而复活的神”，例如奥西里斯、塔木兹、阿多尼斯，耶稣复活的故事只是照这些神话改编的。这个说法从哪里来？今天的学者怎样看？本课介绍弗雷泽的《金枝》、后来学者对“死而复活之神”这个类别的批评和讨论，以及耶稣复活的说法和这些神话有哪些不同。"
-  en: "It is often said online that the ancient world had many “dying and rising gods,” such as Osiris, Tammuz, and Adonis, and that the story of Jesus' resurrection was simply adapted from these myths. Where does this claim come from, and how do scholars see it today? This lesson introduces Frazer's The Golden Bough, later scholarly criticism and debate about the category of “dying and rising gods,” and how the claim about Jesus' resurrection differs from these myths."
+  zh: "网上说耶稣复活是照奥西里斯等死而复活之神的神话改编的。这个说法的来源，弗雷泽的《金枝》，以及后来学者的批评和讨论。"
+  en: "The online claim that Jesus' resurrection copied dying-and-rising gods like Osiris. Where it came from, Frazer's The Golden Bough, and later scholars' criticism and debate."
 unit: history
 order: 18
 minutes: 8

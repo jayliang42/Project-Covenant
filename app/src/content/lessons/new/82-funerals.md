@@ -3,8 +3,8 @@ title:
   zh: "参加丧礼：陪伴哀哭的人，也带着盼望"
   en: "At a funeral: staying with those who mourn, and holding on to hope"
 summary:
-  zh: "朋友或亲戚的家人去世了，我们该不该去？去了说什么？基督徒的丧礼和别的丧礼有什么不同？传道书说：“往遭丧的家去，强如往宴乐的家去。”圣经里，亚伯拉罕、约瑟、大卫都为亲人痛哭，耶稣也在拉撒路的坟前哭了。本课看圣经怎样讲哀哭和盼望，以及在丧礼上怎样陪伴别人。"
-  en: "When a friend or relative loses a family member, should we go to the funeral? What do we say? How is a Christian funeral different? Ecclesiastes says, “It is better to go to the house of mourning than to go to the house of feasting.” In Scripture Abraham, Joseph, and David all wept for their loved ones, and Jesus wept at Lazarus's tomb. This lesson looks at what Scripture says about mourning and hope and how to stay with others at a funeral."
+  zh: "朋友家里有人去世，该不该去丧礼，去了说什么？基督徒丧礼有什么不同？圣经怎样讲哀哭和盼望，以及在丧礼上怎样陪伴别人。"
+  en: "When a friend's family member dies, should we go to the funeral and what should we say? How Christian funerals differ, what Scripture says about mourning and hope, and how to stand with others."
 unit: living-suffering
 order: 9
 minutes: 6

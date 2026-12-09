@@ -3,8 +3,8 @@ title:
   zh: "基督教为什么有那么多宗派？"
   en: "Why are there so many Christian denominations?"
 summary:
-  zh: "天主教、东正教、浸信会、长老会、循道宗、五旬节派、独立教会……很多人问：如果大家信的是同一位神，为什么分成这么多宗派？本课讲宗派是怎样形成的，各宗派共同相信什么，以及一个慕道朋友可以怎样看待这件事。"
-  en: "Catholic, Orthodox, Baptist, Presbyterian, Methodist, Pentecostal, independent... Many people ask: if they all believe in the same God, why so many denominations? This lesson explains how denominations formed, what they share, and how a seeker might think about it."
+  zh: "如果大家信同一位神，为什么分成这么多宗派？宗派是怎样形成的，各宗派共同相信什么，以及慕道朋友可以怎样看这件事。"
+  en: "If all believe in one God, why so many denominations? How they formed, what they hold in common, and how a seeker might think about it."
 unit: hard-questions
 order: 18
 minutes: 7

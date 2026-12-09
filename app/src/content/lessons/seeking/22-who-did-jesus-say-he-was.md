@@ -3,8 +3,8 @@ title:
   zh: "耶稣自己说他是谁？"
   en: "Who did Jesus say he was?"
 summary:
-  zh: "很多人愿意承认耶稣是一位好老师，却不接受他是神。本课看福音书里耶稣自己的言行：他赦免罪、接受敬拜、说“我与父原为一”，以及当时的人怎样理解这些话。"
-  en: "Many people will grant that Jesus was a good teacher yet reject the claim that he is God. This lesson looks at Jesus' own words and actions in the Gospels: forgiving sins, accepting worship, saying “I and the Father are one,” and how people at the time understood these things."
+  zh: "很多人承认耶稣是好老师，却不接受他是神。福音书里耶稣赦罪、接受敬拜、说我与父原为一，以及当时的人怎样理解这些话。"
+  en: "Many grant Jesus was a good teacher but not God. In the Gospels he forgives sins, accepts worship and says he and the Father are one; how people then understood this."
 unit: history
 order: 13
 minutes: 8

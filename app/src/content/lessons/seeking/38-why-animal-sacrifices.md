@@ -3,8 +3,8 @@ title:
   zh: "旧约为什么要杀动物献祭？"
   en: "Why did the Old Testament require animal sacrifices?"
 summary:
-  zh: "第一次读利未记的人，常常被一页一页的献祭条例吓到：牛、羊、鸽子、血和祭坛。神为什么要这些？本课看旧约自己怎样解释献祭，先知们怎样批评只有形式的献祭，犹太教在圣殿被毁以后怎样理解，以及新约怎样把献祭和耶稣连在一起。"
-  en: "First-time readers of Leviticus are often startled by page after page of sacrificial laws: bulls, sheep, doves, blood, and altars. Why would God want these? This lesson looks at how the Old Testament itself explains sacrifice, how the prophets criticised sacrifice that was mere form, how Judaism understood it after the temple was destroyed, and how the New Testament connects sacrifice with Jesus."
+  zh: "利未记满是献祭条例，神为什么要这些？旧约怎样解释献祭，先知怎样批评形式化的献祭，圣殿被毁后的犹太教，以及新约怎样连到耶稣。"
+  en: "Leviticus is full of sacrificial laws. Why? How the Old Testament explains sacrifice, the prophets' critique of empty ritual, Judaism after the temple, and how the New Testament links it to Jesus."
 unit: hard-questions
 order: 6
 minutes: 8

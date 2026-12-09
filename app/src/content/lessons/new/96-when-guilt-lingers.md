@@ -3,8 +3,8 @@ title:
   zh: "已经认罪了，心里还是不安的时候"
   en: "When guilt lingers after confession"
 summary:
-  zh: "有时候我们已经向神认了罪，甚至也向人道了歉，心里却还是一遍又一遍地责备自己。圣经说：“我们的心若责备我们，神比我们的心大。”本课分辨两种忧愁，看神怎样说他对待已经认了的罪，也看耶稣怎样三次问彼得“你爱我吗”，让跌倒的门徒重新起来。"
-  en: "Sometimes we have confessed a sin to God, and even apologised to the person we hurt, yet we keep accusing ourselves again and again. Scripture says, “If our heart condemns us, God is greater than our heart.” This lesson distinguishes two kinds of sorrow, looks at what God says he does with confessed sin, and sees how Jesus asked Peter three times, “Do you have affection for me?” to restore a disciple who had fallen."
+  zh: "已经认罪道歉，心里却一遍遍责备自己。分辨两种忧愁，看神怎样对待已经认了的罪，以及耶稣怎样三次问彼得，让跌倒的门徒重新起来。"
+  en: "We have confessed and apologised, yet keep accusing ourselves. Two kinds of sorrow, what God does with confessed sin, and how Jesus questioned Peter three times to restore a fallen disciple."
 unit: daily
 order: 5
 minutes: 6

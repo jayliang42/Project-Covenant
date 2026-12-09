@@ -3,8 +3,8 @@ title:
   zh: "一天开始的时候：早晨的祷告"
   en: "At the start of the day: morning prayer"
 summary:
-  zh: "耶稣“次日早晨，天未亮的时候”起来，到旷野去祷告。诗人说：“早晨我必向你陈明我的心意。”耶利米哀歌说神的慈爱“每早晨，这都是新的”。很多信徒喜欢在一天开始的时候，先花几分钟和神在一起。本课看圣经里早晨的祷告，也提供一个简单的方法，帮助你把新的一天交给神。"
-  en: "“Early in the morning, while it was still dark,” Jesus rose and went to a deserted place to pray. A psalmist says, “In the morning I will lay my requests before you.” Lamentations says God's mercies “are new every morning.” Many believers like to spend a few minutes with God at the start of the day. This lesson looks at morning prayer in Scripture and offers a simple way to entrust each new day to God."
+  zh: "耶稣天未亮就起来到旷野祷告，诗人早晨向神陈明心意。圣经里早晨的祷告，以及一个把新的一天交给神的简单方法。"
+  en: "Jesus rose before dawn to pray in a deserted place, and the psalmist lays his requests before God in the morning. Morning prayer in Scripture, and a simple way to give each day to God."
 unit: daily-practice
 order: 10
 minutes: 5

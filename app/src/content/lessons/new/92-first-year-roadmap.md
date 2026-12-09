@@ -3,8 +3,8 @@ title:
   zh: "信主第一年：一份简单的路线图"
   en: "Your first year of faith: a simple roadmap"
 summary:
-  zh: "刚信主的时候，可能不知道先学什么。初代教会的信徒“都恒心遵守使徒的教训，彼此交接，擘饼，祈祷”。保罗说：“你们既然接受了主基督耶稣，就当遵他而行，在他里面生根建造。”本课提供一份第一年的路线图：先建立每天读经祷告的习惯，再找到教会、预备受洗，接着认识基本信仰，最后学习服事和分享。每一步都附上本站相关的课程，你可以按自己的速度来。"
-  en: "When you first come to faith, you may not know what to learn first. The first believers “continued steadfastly in the apostles' teaching and fellowship, in the breaking of bread, and prayer.” Paul says, “As therefore you received Christ Jesus, the Lord, walk in him, rooted and built up in him.” This lesson offers a roadmap for the first year: build daily habits of reading and prayer, find a church and prepare for baptism, learn the basics of the faith, and then begin to serve and share. Each step lists related lessons on this site, and you can go at your own pace."
+  zh: "刚信主时不知道先学什么。第一年的路线图：建立每天读经祷告的习惯，找到教会、预备受洗，认识基本信仰，再学习服事和分享信仰。"
+  en: "New believers may not know where to start. A first-year roadmap: daily reading and prayer, finding a church and preparing for baptism, learning the basics, then serving and sharing faith."
 unit: daily
 order: 1
 minutes: 5

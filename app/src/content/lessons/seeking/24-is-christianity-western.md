@@ -3,8 +3,8 @@ title:
   zh: "基督教是西方的宗教吗？"
   en: "Is Christianity a Western religion?"
 summary:
-  zh: "很多中国人觉得基督教是“洋教”。其实耶稣生在亚洲西部，福音最早传到中东、北非、埃塞俄比亚和印度；唐朝就有基督徒来到长安。今天大多数基督徒住在欧洲和北美以外。本课看看这段历史。"
-  en: "Many Chinese people think of Christianity as a “foreign religion.” In fact Jesus was born in western Asia, and the gospel first spread to the Middle East, North Africa, Ethiopia, and India; Christians reached Chang'an in the Tang dynasty. Today most Christians live outside Europe and North America. This lesson looks at that history."
+  zh: "耶稣生在亚洲西部，福音最早传到中东、北非、埃塞俄比亚和印度，唐朝就有基督徒到长安，今天大多数基督徒住在欧美以外。"
+  en: "Jesus was born in western Asia; the gospel first reached the Middle East, North Africa, Ethiopia and India; Christians reached Chang'an under the Tang; most Christians today live outside Europe and North America."
 unit: hard-questions
 order: 16
 minutes: 7

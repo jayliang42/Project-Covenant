@@ -3,8 +3,8 @@ title:
   zh: "神为什么要人敬拜他？"
   en: "Why does God want to be worshipped?"
 summary:
-  zh: "有人觉得，一个要求别人不停赞美自己的神，听起来很自我。这是一个合理的疑问。本课看圣经怎样回答：神并不缺少什么，敬拜对人有益处；人总会把心交给某样东西；耶稣自己来服事人；圣经里的敬拜也包括公义和怜悯。"
-  en: "Some feel that a God who demands constant praise sounds self-centred. It is a fair question. This lesson looks at how the Bible answers it: God lacks nothing, and worship does people good; everyone gives their heart to something; Jesus himself came to serve; and worship in Scripture includes justice and mercy."
+  zh: "要求人不停赞美的神听起来很自我，这是合理的疑问。圣经的回答：神不缺什么，敬拜对人有益，人总会把心交给某样东西，耶稣来服事人。"
+  en: "A God who demands praise sounds self-centred; it is a fair question. Scripture's answer: God lacks nothing, worship does us good, everyone gives their heart to something, and Jesus came to serve."
 unit: big-questions
 order: 12
 minutes: 6

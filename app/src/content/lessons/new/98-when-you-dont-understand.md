@@ -3,8 +3,8 @@ title:
   zh: "读经遇到看不懂的地方，怎么办？"
   en: "What to do when you don't understand a passage"
 summary:
-  zh: "读圣经的时候，总会遇到看不懂的地方：陌生的名字和习俗，难解的句子，好像互相冲突的经文。连彼得也说保罗的信里“有些难明白的”。本课提供几个实际的做法：祷告求神开眼，看上下文，先抓住明白的部分，请教别人，也学会把一些问题暂时放下。"
-  en: "When you read the Bible, you will meet passages you don't understand: unfamiliar names and customs, hard sentences, verses that seem to clash. Even Peter said there are “some things that are hard to understand” in Paul's letters. This lesson offers practical steps: pray for God to open your eyes, look at the context, hold on to what is clear, ask others, and learn to set some questions aside for now."
+  zh: "读经总会遇到看不懂的地方，连彼得也说保罗的信有难明白的。几个实际做法：祷告，看上下文，抓住明白的部分，请教别人，把一些问题暂时放下。"
+  en: "Every reader meets passages they don't understand; even Peter found Paul hard in places. Practical steps: pray, read the context, hold to what is clear, ask others, and set some questions aside for now."
 unit: daily-practice
 order: 15
 minutes: 6

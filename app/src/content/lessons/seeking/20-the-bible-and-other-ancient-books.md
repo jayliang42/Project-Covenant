@@ -3,8 +3,8 @@ title:
   zh: "圣经和别的古书有什么不同？"
   en: "How is the Bible different from other ancient books?"
 summary:
-  zh: "《论语》、佛经、《古兰经》都是影响很大的古代经典。本课比较它们是怎样成书的，说明圣经在写作方式上的几个特点，也说明这些比较能证明什么、不能证明什么。"
-  en: "The Analects, the Buddhist scriptures, and the Qur'an are all ancient classics of great influence. This lesson compares how they came to be written, describes some features of how the Bible was written, and is clear about what such comparisons can and cannot show."
+  zh: "比较《论语》、佛经、《古兰经》和圣经是怎样成书的，说明圣经写作方式的几个特点，以及这类比较能证明什么、不能证明什么。"
+  en: "Comparing how the Analects, Buddhist scriptures, the Qur'an and the Bible were written, some features of the Bible's writing, and what such comparisons can and cannot show."
 unit: history
 order: 5
 minutes: 8

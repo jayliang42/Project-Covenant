@@ -3,8 +3,8 @@ title:
   zh: "旧约的神和新约的神是同一位吗？"
   en: "Is the God of the Old Testament the same as the God of the New?"
 summary:
-  zh: "很多人读圣经有这样的印象：旧约的神严厉、发怒，新约的神温柔、慈爱，好像是两位不同的神。早在 2 世纪，就有一个叫马吉安的人这样主张，教会拒绝了他的看法。本课看旧约里神的怜悯，新约里神的审判，以及耶稣怎样把两约连在一起。"
-  en: "Many readers come away thinking the God of the Old Testament is stern and angry while the God of the New is gentle and loving, as though they were two different gods. As early as the second century a man named Marcion argued this, and the church rejected his view. This lesson looks at God's mercy in the Old Testament, his judgment in the New, and how Jesus connects the two."
+  zh: "旧约的神严厉、新约的神慈爱，像两位神？2 世纪的马吉安这样主张，教会拒绝了。旧约里神的怜悯，新约里神的审判，耶稣怎样连起两约。"
+  en: "Stern Old Testament God, loving New Testament God: two gods? Marcion said so in the second century and the church rejected it. Mercy in the Old, judgment in the New, and how Jesus joins them."
 unit: hard-questions
 order: 2
 minutes: 8

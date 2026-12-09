@@ -3,8 +3,8 @@ title:
   zh: "不信神也能做好人吗？"
   en: "Can people be good without God?"
 summary:
-  zh: "很多不信神的人诚实、善良、乐于助人，有时比一些基督徒做得还好。那么，人为什么还需要神？本课分开讨论三个问题：不信神的人能不能行善？“善”的标准从哪里来？做一个好人够不够？每个问题都介绍圣经怎样说，也介绍哲学上的不同看法。"
-  en: "Many people who do not believe in God are truthful, kind, and generous, sometimes more so than some Christians. Why, then, would anyone need God? This lesson separates three questions: Can unbelievers do good? Where does the standard of “good” come from? Is being a good person enough? For each, it presents what the Bible says and differing philosophical views."
+  zh: "很多不信神的人善良助人。分开讨论三个问题：不信神的人能否行善，善的标准从哪里来，做好人够不够，介绍圣经和哲学上的不同看法。"
+  en: "Many unbelievers are kind and generous. Three separate questions: can unbelievers do good, where does the standard of good come from, and is being good enough? Biblical and philosophical views."
 unit: hard-questions
 order: 20
 minutes: 8

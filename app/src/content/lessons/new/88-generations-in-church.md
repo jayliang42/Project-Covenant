@@ -3,8 +3,8 @@ title:
   zh: "教会是一个大家庭：老年人和年轻人一起"
   en: "The church as a family: old and young together"
 summary:
-  zh: "耶稣指着跟随他的人说：“凡遵行神旨意的人就是我的弟兄姊妹和母亲了。”保罗教提摩太，劝老年人“如同父亲”，劝老年妇女“如同母亲”，劝少年人“如同弟兄”。诗篇说：“这代要对那代颂赞你的作为。”在教会里，不同年龄的人可以彼此尊重、彼此学习。本课看圣经怎样描述教会里的老年人和年轻人，也提供几个具体的做法。"
-  en: "Pointing to those who followed him, Jesus said, “whoever does the will of God is my brother, my sister, and mother.” Paul told Timothy to exhort an older man “as a father,” older women “as mothers,” and younger men “as brothers.” A psalm says, “One generation will commend your works to another.” In the church, people of different ages can respect and learn from one another. This lesson looks at how Scripture describes old and young in the church, and offers some practical steps."
+  zh: "耶稣说遵行神旨意的就是他的家人，保罗劝提摩太待老年人如父母、少年人如弟兄。圣经怎样描述教会里不同年龄的人彼此尊重、彼此学习。"
+  en: "Jesus called those who do God's will his family, and Paul told Timothy to treat older people as parents and younger ones as siblings. How Scripture pictures generations respecting and learning from one another."
 unit: church
 order: 15
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "其他的“福音书”呢？多马福音、犹大福音和新约正典"
   en: "What about the other “gospels”? Thomas, Judas, and the New Testament canon"
 summary:
-  zh: "常听人说：教会把一些“福音书”藏起来了，例如多马福音、犹大福音。这些书是什么？它们是什么时候写的？为什么没有收进新约？本课介绍这两卷书的发现和学者对它们的看法，也介绍早期教会怎样认定新约的二十七卷书。"
-  en: "People often say the church hid some “gospels,” such as the Gospel of Thomas or the Gospel of Judas. What are these books? When were they written? Why are they not in the New Testament? This lesson introduces how these two texts were found and what scholars think of them, and explains how the early church came to recognize the twenty-seven books of the New Testament."
+  zh: "教会藏起了多马福音、犹大福音吗？这两卷书的发现和学者的看法，以及早期教会怎样认定新约的二十七卷书。"
+  en: "Did the church hide the Gospels of Thomas and Judas? How these texts were found, what scholars think of them, and how the early church recognised the 27 New Testament books."
 unit: history
 order: 10
 minutes: 8

@@ -3,8 +3,8 @@ title:
   zh: "现代人还能相信神迹吗？"
   en: "Can a modern person believe in miracles?"
 summary:
-  zh: "圣经里有很多神迹，最重要的是耶稣的复活。很多人觉得，在科学时代相信神迹太难了。本课介绍休谟反对神迹的著名论证，以及哲学家对它的几种回应；也看看圣经里的人怎样怀疑神迹，以及基督徒为什么不会相信所有神迹的说法。"
-  en: "The Bible contains many miracles, the most important being the resurrection of Jesus. Many people feel that believing in miracles is too hard in a scientific age. This lesson introduces David Hume's famous argument against miracles and several ways philosophers have responded to it. It also looks at how people in the Bible doubted miracles, and why Christians do not believe every miracle claim."
+  zh: "在科学时代相信神迹难吗？休谟反对神迹的论证和哲学家的几种回应，圣经里的人怎样怀疑神迹，以及基督徒为什么不信所有神迹说法。"
+  en: "Are miracles believable in a scientific age? Hume's argument and philosophers' responses, doubt about miracles within the Bible, and why Christians need not accept every miracle claim."
 unit: big-questions
 order: 10
 minutes: 9

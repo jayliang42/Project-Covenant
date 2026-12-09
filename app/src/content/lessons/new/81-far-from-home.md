@@ -3,8 +3,8 @@ title:
   zh: "离家在外：在异乡跟随耶稣"
   en: "Far from home: following Jesus in a new place"
 summary:
-  zh: "很多人为了读书或工作离开家乡，到另一个城市或国家生活。语言、饮食、人际关系都要重新适应，也常常想家、孤单。圣经里有很多离家在外的人：约瑟在埃及，但以理在巴比伦，路得来到伯利恒。神对被掳的人说：“你们要为那城求平安。”本课看圣经怎样陪伴离家在外的人，以及在新的地方怎样持守信仰、找到属灵的家。"
-  en: "Many people leave home to study or work in another city or country. Language, food, and relationships all need adjusting to, and homesickness and loneliness are common. Scripture is full of people far from home: Joseph in Egypt, Daniel in Babylon, Ruth arriving in Bethlehem. God told the exiles, “Seek the peace of the city.” This lesson looks at how Scripture accompanies people far from home and how to keep faith and find a spiritual family in a new place."
+  zh: "离开家乡读书工作，要重新适应语言、饮食和人际关系，也常想家。约瑟、但以理、路得都离家在外。圣经怎样陪伴他们，以及在新地方怎样持守信仰。"
+  en: "Leaving home to study or work means adjusting to new language, food and people, and homesickness. Joseph, Daniel and Ruth lived far from home. How Scripture accompanies them, and keeping faith in a new place."
 unit: living-people
 order: 14
 minutes: 6

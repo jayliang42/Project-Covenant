@@ -3,8 +3,8 @@ title:
   zh: "圣经支持奴隶制吗？"
   en: "Does the Bible support slavery?"
 summary:
-  zh: "旧约律法里有关于奴仆的规定，新约也吩咐作仆人的要顺服主人。历史上，有人用圣经为奴隶制辩护，也有人用圣经反对奴隶制。本课正面看这些经文，介绍几种理解，也看教会历史上两方面的事实。"
-  en: "Old Testament law contains regulations about servants, and the New Testament tells slaves to obey their masters. In history some used the Bible to defend slavery, while others used it to oppose slavery. This lesson looks squarely at these passages, introduces several ways of understanding them, and considers the facts of church history on both sides."
+  zh: "旧约律法有关于奴仆的规定，新约吩咐仆人顺服。历史上有人用圣经为奴隶制辩护，也有人用圣经反对它。正面看这些经文和几种理解。"
+  en: "Old Testament law regulates servants, and the New Testament tells slaves to obey. In history some used the Bible to defend slavery and others to oppose it. Facing these passages and several readings."
 unit: hard-questions
 order: 3
 minutes: 9
