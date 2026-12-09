@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "维基百科引阿奎那说，它们是其他罪的“头和形式”。", en: "Wikipedia cites Aquinas calling them “the head and form of all the other sins.”" }
 sources:
+  - label: { zh: "阿奎那《神学大全》第二集上部第 84 题（New Advent）", en: "Aquinas, Summa Theologiae I-II, question 84 (New Advent)" }
+    url: "https://www.newadvent.org/summa/2084.htm"
+    kind: primary
+    supports: { zh: "阿奎那采用格列高利的清单，说首罪是生出其他罪的头", en: "Aquinas follows Gregory's list and calls the capital vices the sources and leaders of other sins" }
   - label: { zh: "七罪宗（维基百科）", en: "Seven deadly sins (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Seven_deadly_sins"
 ---

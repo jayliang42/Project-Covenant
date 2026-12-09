@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "这是柏拉图的对话录《游叙弗伦》里苏格拉底提出的问题。", en: "Socrates poses this question in Plato's dialogue Euthyphro." }
 sources:
+  - label: { zh: "柏拉图《游叙弗伦》（Jowett 英译，古腾堡计划）", en: "Plato, Euthyphro (Jowett translation, Project Gutenberg)" }
+    url: "https://www.gutenberg.org/ebooks/1642"
+    kind: primary
+    supports: { zh: "苏格拉底问：虔诚的事是因为虔诚才被神喜爱，还是因为被神喜爱才算虔诚", en: "Socrates' question whether the pious is loved by the gods because it is pious, or pious because it is loved" }
   - label: { zh: "游叙弗伦难题（维基百科）", en: "Euthyphro dilemma (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Euthyphro_dilemma"
   - label: { zh: "普遍恩典（维基百科）", en: "Common grace (Wikipedia)" }

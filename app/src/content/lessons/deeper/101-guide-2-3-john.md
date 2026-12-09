@@ -46,6 +46,10 @@ check:
     answer: 2
     explain: { zh: "见约翰三书 9-10 节。信里没有说丢特腓教导错误的道理，争执看来是关于接待和领导。", en: "See 3 John 9-10. The letter does not say Diotrephes taught false doctrine; the dispute seems to be about hospitality and leadership." }
 sources:
+  - label: { zh: "优西比乌《教会史》第 3 卷（New Advent）", en: "Eusebius, Church History, Book 3 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250103.htm"
+    kind: primary
+    supports: { zh: "第 3 卷第 39 章引帕皮亚，提到一位“长老约翰”", en: "Book 3, chapter 39 quotes Papias on “the presbyter John”" }
   - label: { zh: "优西比乌《教会史》3.25：公认的和有争议的书卷（CCEL）", en: "Eusebius, Church History 3.25: accepted and disputed books (CCEL)" }
     url: "https://ccel.org/ccel/schaff/npnf201.iii.viii.xxv.html"
     kind: primary

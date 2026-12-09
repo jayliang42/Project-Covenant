@@ -46,6 +46,10 @@ check:
     answer: 0
     explain: { zh: "大英百科说，今天多数学者认为“磐石”指彼得本人；早期也有人理解为基督或彼得的信心。是否由此推出历代罗马主教的权柄，各传统看法不同。", en: "Britannica says most scholars today take the “rock” to mean Peter himself; some earlier interpreters took it as Christ or Peter's faith. Whether it implies authority for later bishops of Rome is where the traditions differ." }
 sources:
+  - label: { zh: "优西比乌《教会史》第 3 卷（New Advent）", en: "Eusebius, Church History, Book 3 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250103.htm"
+    kind: primary
+    supports: { zh: "第 3 卷第 1 章：彼得在罗马被钉十字架", en: "Book 3, chapter 1: Peter was crucified at Rome" }
   - label: { zh: "使徒彼得（大英百科）", en: "St. Peter the Apostle (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/biography/Saint-Peter-the-Apostle"
 ---

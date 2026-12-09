@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "他大约在 144 年被罗马的教会开除，教父们写书反驳他，例如特土良的《驳马吉安》。", en: "He was excommunicated by the church in Rome around 144, and church fathers wrote against him, for example Tertullian's Against Marcion." }
 sources:
+  - label: { zh: "特土良《驳马吉安》五卷（CCEL）", en: "Tertullian, Five Books Against Marcion (CCEL)" }
+    url: "https://ccel.org/ccel/tertullian/against_marcion"
+    kind: primary
+    supports: { zh: "特土良写的五卷《驳马吉安》", en: "Tertullian's five books against Marcion" }
   - label: { zh: "马吉安主义（维基百科）", en: "Marcionism (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Marcionism"
 ---

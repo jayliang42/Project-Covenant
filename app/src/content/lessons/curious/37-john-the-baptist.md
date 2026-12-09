@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "约翰说：“看哪，神的羔羊，除去世人罪孽的！”（约 1:29）。羔羊让人想起逾越节和献祭。约翰自己被问是不是以利亚时，说“我不是”（约 1:21）。", en: "John said, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29). The lamb recalls Passover and the sacrifices. When asked whether he himself was Elijah, John said, “I am not” (John 1:21)." }
 sources:
+  - label: { zh: "约瑟夫论施洗约翰（《犹太古史》18.116–119，Livius.org）", en: "Josephus on John the Baptist (Antiquities 18.116–119, Livius.org)" }
+    url: "https://livius.org/sources/content/josephus/jewish-antiquities/josephus-on-john-the-baptist"
+    kind: primary
+    supports: { zh: "约瑟夫说约翰是好人，劝犹太人行义、受洗，后来被押到 Machaerus 处死", en: "Josephus calls John a good man who urged the Jews to virtue and baptism, and says he was taken to Machaerus and put to death" }
   - label: { zh: "施洗约翰（维基百科）", en: "John the Baptist (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/John_the_Baptist"
 ---

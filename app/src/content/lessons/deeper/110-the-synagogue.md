@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "这块希腊文铭文大约属于主后 70 年以前，现藏耶路撒冷的洛克菲勒博物馆。", en: "This Greek inscription dates to before AD 70 and is kept at the Rockefeller Museum in Jerusalem." }
 sources:
+  - label: { zh: "提奥多图会堂的希腊文奉献铭文（以色列博物馆，Google Arts & Culture）", en: "Greek dedicatory inscription from the synagogue of Theodotus (Israel Museum, Google Arts & Culture)" }
+    url: "https://artsandculture.google.com/asset/greek-dedicatory-inscription-from-the-synagogue-of-theodotus/pQFOJqa5mPHa_w"
+    kind: primary
+    supports: { zh: "铭文说提奥多图建会堂是为了诵读律法、教导诫命，还附设客房和用水设施", en: "The inscription says Theodotus built the synagogue for reading the Law and teaching the commandments, with guest rooms and water facilities" }
   - label: { zh: "会堂（维基百科）", en: "Synagogue (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Synagogue"
   - label: { zh: "提奥多图铭文（维基百科）", en: "Theodotos inscription (Wikipedia)" }

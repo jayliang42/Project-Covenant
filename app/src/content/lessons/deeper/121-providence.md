@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "改革宗、阿民念派和莫利纳主义对此有不同的解释，开放神论则是一个争议很大的少数看法。", en: "Reformed, Arminian, and Molinist theologians explain it differently, and open theism is a much-disputed minority view." }
 sources:
+  - label: { zh: "《海德堡要理问答》全文（CCEL）", en: "Heidelberg Catechism, full text (CCEL)" }
+    url: "https://ccel.org/creeds/heidelberg-cat.html"
+    kind: primary
+    supports: { zh: "第一问：若不是天父的旨意，连一根头发也不能从头上掉下来", en: "Question 1: without the will of the heavenly Father not a hair can fall from my head" }
   - label: { zh: "神的护理（维基百科）", en: "Divine providence (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Divine_providence"
   - label: { zh: "海德堡要理问答（维基百科）", en: "Heidelberg Catechism (Wikipedia)" }

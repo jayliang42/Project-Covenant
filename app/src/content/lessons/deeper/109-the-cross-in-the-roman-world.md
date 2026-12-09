@@ -41,6 +41,14 @@ check:
     answer: 0
     explain: { zh: "这个人名叫约哈难（Jehohanan），钉子长约 11.5 厘米，尖端弯曲，可能因此拔不出来。", en: "The man was named Jehohanan. The nail was about 11.5 cm long, and its bent tip may have prevented its removal." }
 sources:
+  - label: { zh: "帕拉丁山的嘲讽十字架涂鸦（罗马斗兽场考古公园）", en: "The scratched graffito with a mocking crucifix, Palatine (Colosseum Archaeological Park)" }
+    url: "https://colosseo.it/en/opere/scratched-graffito-with-blasphemous-crucifix/"
+    kind: primary
+    supports: { zh: "涂鸦画着向驴头钉十字架像敬拜的人，旁边写着“亚历山梅诺斯敬拜他的神”", en: "The graffito shows a man before a donkey-headed crucified figure, captioned “Alexamenos worships his god”" }
+  - label: { zh: "西塞罗《控威勒斯》2.5.163–171（Yonge 英译，Perseids）", en: "Cicero, Against Verres 2.5.163–171 (Yonge translation, Perseids)" }
+    url: "https://cts.perseids.org/read/latinLit/phi0474/phi005/perseus-eng2/2.5.163-2.5.171"
+    kind: primary
+    supports: { zh: "西塞罗对钉十字架这种刑罚的评语（Yonge 译作 a most cruel and ignominious punishment）", en: "Cicero's verdict on crucifixion, which Yonge renders “a most cruel and ignominious punishment”" }
   - label: { zh: "钉十字架（维基百科）", en: "Crucifixion (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Crucifixion"
   - label: { zh: "耶稣被钉十字架（维基百科）", en: "Crucifixion of Jesus (Wikipedia)" }

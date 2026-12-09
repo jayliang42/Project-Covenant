@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "耶稣说，祷告不可像外邦人用许多重复话，他们以为话多了必蒙垂听；父在你们祈求以前，早已知道你们需要什么（太 6:7-8）。短祷告完全可以。", en: "Jesus said not to babble like the Gentiles, who think many words get heard; the Father knows what you need before you ask (Matthew 6:7-8). Short prayers are fine." }
 sources:
+  - label: { zh: "《天主教教理》：祈祷的道路（梵蒂冈）", en: "Catechism of the Catholic Church: the way of prayer (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_two/article_2.html"
+    kind: primary
+    supports: { zh: "第 2667 条提到耶稣祷文：“主耶稣基督，神的儿子，求你怜悯我们罪人”", en: "Paragraph 2667 on the Jesus Prayer: “Lord Jesus Christ, Son of God, have mercy on us sinners”" }
   - label: { zh: "耶稣祷文（维基百科）", en: "Jesus Prayer (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Jesus_Prayer"
 ---

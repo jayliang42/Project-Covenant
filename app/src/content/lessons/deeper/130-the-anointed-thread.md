@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "见路加福音 4:17-21。他读了以赛亚书 61 章的话，然后说：“今天这经应验在你们耳中了。”", en: "See Luke 4:17-21. He read from Isaiah 61 and said, “Today, this Scripture has been fulfilled in your hearing.”" }
 sources:
+  - label: { zh: "《海德堡要理问答》全文（CCEL）", en: "Heidelberg Catechism, full text (CCEL)" }
+    url: "https://ccel.org/creeds/heidelberg-cat.html"
+    kind: primary
+    supports: { zh: "第 31 问：基督受膏作先知、祭司和君王，这是许多传统共有的说法之一", en: "Question 31: Christ anointed as prophet, priest and king, one of many traditions that teach this" }
   - label: { zh: "基督的三重职分（维基百科）", en: "Threefold office (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Threefold_office"
 ---
