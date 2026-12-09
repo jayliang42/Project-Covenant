@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "希伯来书说，神在这末世借着谁向我们说话？", en: "According to Hebrews, through whom has God spoken to us in these last days?" }
     options:
-      - { zh: "天使", en: "Angels" }
+      - { zh: "众天使", en: "Angels" }
       - { zh: "摩西", en: "Moses" }
       - { zh: "他的儿子", en: "His Son" }
     answer: 2

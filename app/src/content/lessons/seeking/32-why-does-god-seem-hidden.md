@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "哲学家 Schellenberg 的“隐藏论证”大意是什么？", en: "What is the gist of Schellenberg's hiddenness argument?" }
     options:
-      - { zh: "如果有一位完全慈爱的神，就不会有真诚却不信的人；可是这样的人存在，所以这样的神不存在", en: "If a perfectly loving God existed, there would be no sincere nonbelief; such nonbelief exists, so no such God exists" }
-      - { zh: "神一定存在，因为大多数人相信", en: "God must exist because most people believe" }
-      - { zh: "神存在，但从来没有说过话", en: "God exists but has never spoken" }
+      - { zh: "完全慈爱的神不会让真诚寻求的人找不到他", en: "A perfectly loving God would not let sincere seekers miss him" }
+      - { zh: "多数人相信，所以神一定存在", en: "Most believe, so God exists" }
+      - { zh: "神存在，但从来没有说过话", en: "God exists but never speaks" }
     answer: 0
     explain: { zh: "这个论证见于他 1993 年的书《神的隐藏和人的理性》。很多基督教哲学家对它作了回应。", en: "The argument appears in his 1993 book Divine Hiddenness and Human Reason. Many Christian philosophers have responded to it." }
   - q: { zh: "约翰福音说谁把看不见的神“表明出来”？", en: "According to John's Gospel, who has made the unseen God known?" }
     options:
-      - { zh: "在父怀里的独生子", en: "The one and only Son, who is in the bosom of the Father" }
-      - { zh: "摩西", en: "Moses" }
-      - { zh: "天使", en: "An angel" }
+      - { zh: "在父怀里的独生子", en: "The only Son at the Father's side" }
+      - { zh: "领受律法的摩西", en: "Moses, who received the law" }
+      - { zh: "在宝座前的天使", en: "An angel before the throne" }
     answer: 0
     explain: { zh: "见约翰福音 1:18。耶稣也说：“人看见了我，就是看见了父”（约 14:9）。", en: "See John 1:18. Jesus also said, “He who has seen me has seen the Father” (John 14:9)." }
 sources:

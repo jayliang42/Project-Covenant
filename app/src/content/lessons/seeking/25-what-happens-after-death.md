@@ -40,10 +40,10 @@ check:
     explain: { zh: "保罗说：“我活着就是基督，我死了就有益处……情愿离世与基督同在，因为这是好得无比的”（腓 1:21-23）。", en: "Paul says, “to me to live is Christ, and to die is gain... having the desire to depart and be with Christ, which is far better” (Philippians 1:21-23)." }
   - q: { zh: "关于人死后到复活之前的状态，下面哪一项准确？", en: "Which statement about the state between death and resurrection is accurate?" }
     options:
-      - { zh: "各传统看法不同：多数认为信徒的灵魂与主同在；天主教还教导炼狱；复临安息日会认为死亡是没有知觉的状态", en: "The traditions differ: most hold that believers' souls are with the Lord; Catholics also teach purgatory; Adventists hold that death is an unconscious state" }
-      - { zh: "所有基督徒的看法完全一样", en: "All Christians hold exactly the same view" }
-      - { zh: "圣经说人死后就转世", en: "The Bible teaches reincarnation" }
-    answer: 0
+      - { zh: "圣经教导人死后会立刻转世，再活一次", en: "The Bible teaches reincarnation" }
+      - { zh: "看法不同：多数说灵魂与主同在，也有炼狱和无知觉的看法", en: "Views differ: most say with the Lord; others hold purgatory or soul sleep" }
+      - { zh: "所有基督徒对此的看法完全一样，没有分歧", en: "All Christians agree" }
+    answer: 1
     explain: { zh: "各传统都同意：最终的盼望是身体复活和新天新地。", en: "All traditions agree that the final hope is the resurrection of the body and a new heaven and earth." }
 sources:
   - label: { zh: "《天主教教理》1030–1032：最后的炼净（梵蒂冈）", en: "Catechism of the Catholic Church 1030–1032: The Final Purification, or Purgatory (Vatican)" }

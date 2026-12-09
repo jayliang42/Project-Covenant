@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "耶稣对瘫子说“你的罪赦了”，文士为什么说他说了僭妄的话？", en: "When Jesus told the paralysed man, “your sins are forgiven,” why did the scribes call it blasphemy?" }
     options:
-      - { zh: "因为他们认为除了神以外，没有人能赦罪", en: "Because they held that no one can forgive sins but God alone" }
-      - { zh: "因为瘫子不配被赦免", en: "Because the man did not deserve forgiveness" }
-      - { zh: "因为那天是安息日", en: "Because it was the Sabbath" }
-    answer: 0
+      - { zh: "因为那天是安息日，不可医病", en: "It was the Sabbath" }
+      - { zh: "他们认为除了神以外，没有人能赦罪", en: "Only God can forgive sins" }
+      - { zh: "因为他们认为瘫子不配被赦免", en: "The man did not deserve it" }
+    answer: 1
     explain: { zh: "人可以饶恕得罪自己的人，但耶稣赦免的是这个人所有的罪，包括得罪神的罪。文士正确地看出，这是只有神才能做的事。", en: "A person can forgive wrongs done to himself, but Jesus forgave this man's sins in general, including sins against God. The scribes rightly saw that only God can do this." }
   - q: { zh: "大祭司问耶稣是不是“那当称颂者的儿子基督”，耶稣怎样回答？结果怎样？", en: "When the high priest asked whether Jesus was “the Christ, the Son of the Blessed,” how did Jesus answer, and with what result?" }
     options:
-      - { zh: "他说“我是”，大祭司撕开衣服，公会定他该死", en: "He said “I am,” the high priest tore his clothes, and the council condemned him to death" }
-      - { zh: "他否认了，被释放", en: "He denied it and was released" }
-      - { zh: "他没有回答，被判鞭打", en: "He gave no answer and was sentenced to flogging" }
+      - { zh: "他说“我是”，公会定他该死", en: "He said “I am” and was condemned" }
+      - { zh: "他否认了，被当场释放", en: "He denied it and was freed" }
+      - { zh: "他不回答，被鞭打后释放", en: "He was silent, flogged and freed" }
     answer: 0
     explain: { zh: "耶稣还引用了但以理书 7 章“人子驾云而来”的话。在公会看来，这是僭妄的话。", en: "Jesus also drew on Daniel 7, the Son of Man coming with the clouds. To the council this was blasphemy." }
 further:

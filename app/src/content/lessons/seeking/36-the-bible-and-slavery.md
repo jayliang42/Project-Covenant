@@ -35,10 +35,10 @@ check:
     explain: { zh: "见出埃及记 21:16 和申命记 24:7。提摩太前书 1:10 也把“抢人口的”列为违背正道的人。", en: "See Exodus 21:16 and Deuteronomy 24:7. 1 Timothy 1:10 also lists “slave-traders” among those opposed to sound doctrine." }
   - q: { zh: "历史上基督徒怎样用圣经看待奴隶制？", en: "Historically, how did Christians use the Bible regarding slavery?" }
     options:
-      - { zh: "有人引用圣经为奴隶制辩护，也有人根据圣经反对奴隶制", en: "Some cited it to defend slavery, while others drew on it to oppose slavery" }
-      - { zh: "所有基督徒都反对奴隶制", en: "All Christians opposed slavery" }
-      - { zh: "所有基督徒都支持奴隶制", en: "All Christians supported slavery" }
-    answer: 0
+      - { zh: "所有基督徒都一致支持奴隶制", en: "All Christians supported it" }
+      - { zh: "有人引用圣经辩护，也有人根据圣经反对", en: "Some used the Bible to defend it, others to oppose it" }
+      - { zh: "所有基督徒都一致反对奴隶制", en: "All Christians opposed it" }
+    answer: 1
     explain: { zh: "例如贵格会、卫斯理、威伯福斯根据圣经反对奴隶制；美国南方也有人引用以弗所书 6:5 等经文为奴隶制辩护。", en: "For example, the Quakers, Wesley, and Wilberforce opposed slavery from Scripture, while some in the American South cited passages such as Ephesians 6:5 to defend it." }
 sources:
   - label: { zh: "基督教对奴隶制的看法（维基百科）", en: "Christian views on slavery (Wikipedia)" }

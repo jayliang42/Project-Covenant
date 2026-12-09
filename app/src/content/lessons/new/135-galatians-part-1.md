@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "保罗为什么写信责备加拉太人？", en: "Why did Paul write to rebuke the Galatians?" }
     options:
-      - { zh: "他们聚会时不肯唱诗", en: "They would not sing" }
-      - { zh: "这么快离开恩典的福音，去从别的福音", en: "They were quickly turning to another gospel" }
-      - { zh: "他们不肯向政府纳税", en: "They would not pay taxes" }
+      - { zh: "他们不肯向政府交税", en: "They would not pay taxes" }
+      - { zh: "这么快离开恩典，去从别的福音", en: "They turned quickly to another gospel" }
+      - { zh: "他们聚会的时候不肯唱诗", en: "They would not sing" }
     answer: 1
     explain: { zh: "保罗说，我希奇你们这么快离开那借着基督之恩召你们的，去从别的福音；那并不是福音（加 1:6-7）。有人要外邦信徒受割礼、守律法才能得救。", en: "Paul marveled that they were so quickly deserting the one who called them in grace for a different gospel, which is no gospel (Galatians 1:6-7). Some taught that Gentile believers must be circumcised and keep the law." }
   - q: { zh: "保罗说，律法像什么，引我们到基督那里？", en: "What does Paul compare the law to, as it brings us to Christ?" }

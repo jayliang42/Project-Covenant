@@ -35,10 +35,10 @@ check:
     explain: { zh: "见创世记 22:1。读者从一开始就知道这是一次试验。", en: "See Genesis 22:1. The reader knows from the start that this is a test." }
   - q: { zh: "耶利米书 7:31 怎样说焚烧儿女的事？", en: "What does Jeremiah 7:31 say about burning children?" }
     options:
-      - { zh: "“这并不是我所吩咐的，也不是我心所起的意”", en: "“which I didn't command, nor did it come into my mind”" }
-      - { zh: "神吩咐这样做", en: "God commanded it" }
-      - { zh: "没有提到", en: "It is not mentioned" }
-    answer: 0
+      - { zh: "神说这是他所吩咐的", en: "God says he commanded it" }
+      - { zh: "神没有提到这件事", en: "God does not mention it" }
+      - { zh: "神说这不是他所吩咐的", en: "God says he never commanded it" }
+    answer: 2
     explain: { zh: "利未记 18:21 也禁止把儿女献给摩洛。", en: "Leviticus 18:21 also forbids giving children to Molech." }
 sources:
   - label: { zh: "捆绑以撒（维基百科）", en: "Binding of Isaac (Wikipedia)" }

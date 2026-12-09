@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "十诫里有没有讲到父母？", en: "Do the Ten Commandments say anything about parents?" }
     options:
-      - { zh: "没有", en: "No" }
-      - { zh: "有，第五条诫命是“当孝敬父母”", en: "Yes, the fifth commandment is “Honor your father and your mother”" }
-      - { zh: "有，叫人离开父母", en: "Yes, they tell people to leave their parents" }
-    answer: 1
+      - { zh: "没有，十诫只讲人和神的关系", en: "No, only duties to God" }
+      - { zh: "有，但它叫人离开父母", en: "Yes, it says to leave parents" }
+      - { zh: "有，“当孝敬父母”是其中一条", en: "Yes, “Honor your father and mother”" }
+    answer: 2
     explain: { zh: "保罗称它为“第一条带应许的诫命”（弗 6:2）。圣经还说，不看顾自己家里的人，“比不信的人还不好”（提前 5:8）。", en: "Paul calls it “the first commandment with a promise” (Ephesians 6:2). The Bible also says that anyone who does not provide for his own household “is worse than an unbeliever” (1 Timothy 5:8)." }
   - q: { zh: "关于祭祖，下面哪一项准确描述了各教会的做法？", en: "Which statement accurately describes how churches treat ancestor rites?" }
     options:
-      - { zh: "所有教会的做法都一样", en: "All churches do the same" }
-      - { zh: "天主教自 1939 年起准许信徒参加敬祖的礼仪；多数华人新教教会不上香、不献供，改用别的方式纪念先人", en: "The Catholic Church has permitted the faithful to take part in rites honouring ancestors since 1939; most Chinese Protestant churches do not offer incense or food and remember the dead in other ways" }
-      - { zh: "所有教会都禁止纪念去世的亲人", en: "All churches forbid remembering dead relatives" }
-    answer: 1
+      - { zh: "所有教会都一律准许上香和献供", en: "All churches allow incense and offerings" }
+      - { zh: "所有教会都禁止纪念去世的亲人", en: "All churches forbid remembering the dead" }
+      - { zh: "天主教准许敬祖礼，多数新教改用别的方式纪念", en: "Catholics permit ancestral rites; most Protestants remember in other ways" }
+    answer: 2
     explain: { zh: "各教会都同意两点：要孝敬父母、纪念先人；敬拜只归给神。分歧在于某个具体动作算是表达敬意，还是算敬拜。", en: "All churches agree on two points: parents are to be honoured and the dead remembered, and worship belongs to God alone. They differ on whether a particular act expresses respect or amounts to worship." }
 further:
   - label: { zh: "十诫", en: "The Ten Commandments" }

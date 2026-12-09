@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "箴言 26:4 说“不要照愚昧人的愚妄话回答他”，26:5 又说“要照愚昧人的愚妄话回答他”。这两句最好怎样理解？", en: "Proverbs 26:4 says, “Don't answer a fool according to his folly,” and 26:5 says, “Answer a fool according to his folly.” How are these best understood?" }
     options:
-      - { zh: "故意并排放在一起的智慧：不同的处境要用不同的方式回应", en: "Deliberately placed side by side as wisdom: different situations call for different responses" }
-      - { zh: "编者没有发现自己写错了", en: "The editor did not notice his mistake" }
-      - { zh: "只有一句是真的", en: "Only one of them is true" }
-    answer: 0
+      - { zh: "两句里只有一句是对的", en: "Only one is true" }
+      - { zh: "有意并列：不同处境用不同方式回应", en: "Placed together on purpose: different situations, different responses" }
+      - { zh: "编者没有发现前后写错了", en: "The editor missed an error" }
+    answer: 1
     explain: { zh: "两句各自说明了理由：一句是“恐怕你与他一样”，一句是“免得他自以为有智慧”。智慧文学常用这种方式让读者思考。", en: "Each gives its own reason: “lest you also be like him,” and “lest he be wise in his own eyes.” Wisdom literature often uses this to make readers think." }
   - q: { zh: "撒母耳记和历代志记载大卫数点百姓的数字不同。常见的解释有哪些？", en: "Samuel and Chronicles give different numbers for David's census. What explanations are commonly offered?" }
     options:
-      - { zh: "两书的统计范围可能不同，或者数字在抄写中出了差错；学者的看法不一致", en: "The two books may count different groups, or the numbers may have been miscopied; scholars do not agree" }
-      - { zh: "这证明整本圣经都不可信", en: "It proves the whole Bible is unreliable" }
-      - { zh: "这两段经文其实数字一样", en: "The two passages actually give the same numbers" }
-    answer: 0
+      - { zh: "这两段经文的数字其实完全一样", en: "The numbers are the same" }
+      - { zh: "统计范围可能不同，或抄写出错，学者看法不一", en: "Different scope or copying errors; scholars differ" }
+      - { zh: "这证明整本圣经的数字都不可信", en: "All Bible numbers are unreliable" }
+    answer: 1
     explain: { zh: "古代抄本里，数字是比较容易抄错的地方。持守“无误”的人通常认为无误是指原稿。", en: "Numbers are among the places most easily miscopied in ancient manuscripts. Those who hold to inerrancy usually apply it to the original manuscripts." }
 sources:
   - label: { zh: "《芝加哥圣经无误声明》（Carolina University）", en: "The Chicago Statement on Biblical Inerrancy (Carolina University)" }

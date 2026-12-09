@@ -32,12 +32,12 @@ check:
       - { zh: "神是一个男人", en: "God is a man" }
       - { zh: "神住在山上", en: "God lives on a mountain" }
     answer: 0
-    explain: { zh: "见约翰福音 4:24。", en: "See John 4:24." }
+    explain: { zh: "耶稣对撒马利亚妇人说：神是个灵，所以拜他的，必须用心灵和诚实拜他（约 4:24）。敬拜不限于某座山或某个地方（4:21）。", en: "Jesus told the Samaritan woman, “God is spirit, and those who worship him must worship in spirit and truth” (John 4:24). Worship is not bound to a mountain or place (4:21)." }
   - q: { zh: "天主教教理问答怎样说神的性别？", en: "What does the Catechism of the Catholic Church say about God and sex?" }
     options:
-      - { zh: "神超越人的性别，神既不是男人也不是女人，他是神", en: "God transcends human sex; he is neither man nor woman, he is God" }
-      - { zh: "神是男人", en: "God is a man" }
-      - { zh: "神是女人", en: "God is a woman" }
+      - { zh: "神超越人的性别，既不是男人也不是女人", en: "God transcends gender, neither man nor woman" }
+      - { zh: "神有男人的身体和性别", en: "God has a male body" }
+      - { zh: "神其实是女性，只是被称为父", en: "God is female but called Father" }
     answer: 0
     explain: { zh: "教理问答也说，神的爱可以用父亲和母亲两种画面来描述。", en: "The Catechism also says God's love can be described with images of both fatherhood and motherhood." }
 sources:

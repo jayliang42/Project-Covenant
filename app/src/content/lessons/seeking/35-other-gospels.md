@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "多马福音的内容主要是什么？", en: "What does the Gospel of Thomas mainly contain?" }
     options:
-      - { zh: "114 条据说是耶稣说的话，没有记载他的受难和复活", en: "114 sayings attributed to Jesus, with no account of his death and resurrection" }
-      - { zh: "耶稣一生的完整传记", en: "A full biography of Jesus" }
-      - { zh: "使徒们的书信", en: "Letters of the apostles" }
+      - { zh: "114 条据说是耶稣的话，没有受难复活的记载", en: "114 sayings attributed to Jesus, without his death or resurrection" }
+      - { zh: "耶稣一生从出生到复活的完整传记", en: "A full life of Jesus" }
+      - { zh: "使徒们写给各地教会的书信", en: "Letters of the apostles" }
     answer: 0
     explain: { zh: "多马福音是一部语录集，大约三分之二的话和四福音里的话相似。", en: "Thomas is a collection of sayings; about two-thirds resemble sayings in the canonical Gospels." }
   - q: { zh: "现存最早完整列出新约二十七卷书的是什么？", en: "What is the earliest known list naming exactly the twenty-seven New Testament books?" }

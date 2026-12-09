@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "哥林多教会的信徒说“我是属保罗的”“我是属亚波罗的”，保罗怎样回应？", en: "When the Corinthians said, “I follow Paul,” “I follow Apollos,” how did Paul respond?" }
     options:
-      - { zh: "劝他们不可分党，要一心一意，彼此相合", en: "He urged them to avoid divisions and be united in mind and judgment" }
-      - { zh: "叫他们各自成立新的教会", en: "He told them each to form a new church" }
-      - { zh: "说只有跟随他的人才得救", en: "He said only his followers would be saved" }
+      - { zh: "劝他们不可分党，要一心一意", en: "Urged them to be united, with no divisions" }
+      - { zh: "叫他们各自去成立新的教会", en: "Told them to start new churches" }
+      - { zh: "说只有跟随他的人才能得救", en: "Said only his followers are saved" }
     answer: 0
     explain: { zh: "保罗问：“基督是分开的吗？”（林前 1:13）分裂从一开始就是教会要面对的问题。", en: "Paul asks, “Is Christ divided?” (1 Corinthians 1:13). Division has been a problem for the church from the start." }
   - q: { zh: "大多数宗派共同相信的是什么？", en: "What core do most denominations share?" }
     options:
-      - { zh: "三位一体的神；耶稣是神也是人，为人死，第三天复活；圣经是神的话", en: "The triune God; Jesus as God and man, who died and rose on the third day; Scripture as God's word" }
-      - { zh: "同样的崇拜形式", en: "The same form of worship" }
-      - { zh: "同样的教会治理", en: "The same church government" }
-    answer: 0
+      - { zh: "完全相同的教会治理和组织", en: "Identical church government" }
+      - { zh: "三一神，基督的神人二性和复活，圣经的权威", en: "The Trinity, Christ divine and human and risen, Scripture's authority" }
+      - { zh: "完全相同的崇拜形式和礼仪", en: "Identical worship forms" }
+    answer: 1
     explain: { zh: "这些是早期信经表达的信仰。宗派之间的分别，多数在这些基本信仰以外的地方。", en: "This is the faith expressed in the early creeds. Most differences between denominations lie outside this core." }
 sources:
   - label: { zh: "全球基督教（皮尤研究中心，2011）", en: "Global Christianity (Pew Research Center, 2011)" }

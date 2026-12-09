@@ -35,7 +35,7 @@ check:
     explain: { zh: "哥林多后书 7:10 说，依着神的意思忧愁，就生出没有后悔的懊悔来，以致得救；但世俗的忧愁是叫人死。健康的悔改带人向前，世俗的忧愁让人困在原地。", en: "2 Corinthians 7:10: godly sorrow produces repentance that leads to salvation and leaves no regret, but worldly sorrow produces death. Healthy repentance moves us forward; worldly sorrow keeps us stuck." }
   - q: { zh: "彼得三次不认主以后，复活的耶稣怎样对待他？", en: "After Peter denied Jesus three times, how did the risen Jesus treat him?" }
     options:
-      - { zh: "问他“你爱我吗”，把羊交给他牧养", en: "Asked if he loved him and gave him the sheep" }
+      - { zh: "问他“你爱我吗”，把羊交给他", en: "Asked if he loved him and gave him the sheep" }
       - { zh: "把他赶出门徒的群体", en: "Expelled him" }
       - { zh: "从此不再和他说话", en: "Stopped speaking to him" }
     answer: 0

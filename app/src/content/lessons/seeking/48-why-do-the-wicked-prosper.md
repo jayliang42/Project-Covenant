@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "诗篇 73 篇的作者什么时候才明白过来？", en: "When did the writer of Psalm 73 begin to understand?" }
     options:
-      - { zh: "等他进了神的圣所，思想他们的结局", en: "When he entered God's sanctuary and considered their end" }
-      - { zh: "等他自己也发了财", en: "When he became rich himself" }
-      - { zh: "他一直没有明白", en: "He never understood" }
-    answer: 0
-    explain: { zh: "见诗篇 73:16-17。", en: "See Psalm 73:16-17." }
+      - { zh: "他到最后也没有明白", en: "He never understood" }
+      - { zh: "等他进了神的圣所，思想他们的结局", en: "When he entered God's sanctuary and saw their end" }
+      - { zh: "等他自己也发了大财以后", en: "When he became rich too" }
+    answer: 1
+    explain: { zh: "诗篇 73 篇的诗人看见恶人亨通，几乎失脚。他说：我思索怎能明白这事，眼看实系为难，等我进了神的圣所，思想他们的结局，我才明白（诗 73:16-17）。", en: "The psalmist nearly slipped when he saw the wicked prosper. He tried to understand and it was troublesome, until he entered God's sanctuary and considered their end (Psalm 73:16-17)." }
   - q: { zh: "彼得说主还没有成就应许，原因是什么？", en: "According to Peter, why has the Lord not yet fulfilled his promise?" }
     options:
-      - { zh: "他宽容人，愿人人都悔改", en: "He is patient, wanting all to come to repentance" }
-      - { zh: "他忘记了", en: "He forgot" }
-      - { zh: "他不在乎", en: "He does not care" }
-    answer: 0
-    explain: { zh: "见彼得后书 3:9。", en: "See 2 Peter 3:9." }
+      - { zh: "他不在乎人间的事", en: "He does not care" }
+      - { zh: "他宽容人，愿人人都悔改", en: "He is patient, wanting all to repent" }
+      - { zh: "他已经忘记了应许", en: "He forgot his promise" }
+    answer: 1
+    explain: { zh: "彼得后书 3:9 说，主所应许的尚未成就，是因为他宽容你们，不愿有一人沉沦，愿人人都悔改。", en: "2 Peter 3:9: what looks like delay in the Lord's promise is his patience toward you, for he wants everyone to come to repentance and none to perish." }
 ---
 
 ## 圣经里的人也问过 | People in Scripture asked too

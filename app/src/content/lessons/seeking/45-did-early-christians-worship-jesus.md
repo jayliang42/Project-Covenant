@@ -29,15 +29,15 @@ check:
   - q: { zh: "罗马官员小普林尼在写给皇帝的信里，说基督徒在聚会时做什么？", en: "In his letter to the emperor, what did the Roman official Pliny the Younger say Christians did at their gatherings?" }
     options:
       - { zh: "向基督唱诗，好像向神一样", en: "Sang hymns to Christ as to a god" }
-      - { zh: "向罗马皇帝献祭", en: "Offered sacrifices to the emperor" }
-      - { zh: "只讨论道德问题", en: "Only discussed moral questions" }
+      - { zh: "向罗马皇帝的像献祭", en: "Sacrificed to the emperor" }
+      - { zh: "只讨论道德和哲学问题", en: "Discussed ethics only" }
     answer: 0
     explain: { zh: "普林尼大约在 110 年左右写信给图拉真皇帝，提到基督徒天亮以前聚会，向基督唱诗，“好像向神一样”。", en: "Around AD 110, Pliny wrote to Emperor Trajan that Christians met before dawn and sang hymns to Christ “as to a god.”" }
   - q: { zh: "腓立比书 2:10-11 说万膝要向谁跪拜？以赛亚书 45:23 说的又是谁？", en: "In Philippians 2:10-11, to whom does every knee bow? And in Isaiah 45:23?" }
     options:
-      - { zh: "腓立比书说是耶稣；以赛亚书说是耶和华", en: "Philippians says Jesus; Isaiah says Yahweh" }
-      - { zh: "两处都是指摩西", en: "Both refer to Moses" }
-      - { zh: "两处都是指罗马皇帝", en: "Both refer to the Roman emperor" }
+      - { zh: "腓立比书指耶稣，以赛亚书指耶和华", en: "Philippians: Jesus; Isaiah: Yahweh" }
+      - { zh: "两处说的都是领袖摩西本人", en: "Both refer to Moses" }
+      - { zh: "两处说的都是当时的罗马皇帝", en: "Both refer to the emperor" }
     answer: 0
     explain: { zh: "比较腓立比书 2:10-11 和以赛亚书 45:22-23。", en: "Compare Philippians 2:10-11 with Isaiah 45:22-23." }
 sources:

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗在罗马书 1 章说，人可以借着什么晓得神的永能和神性？", en: "In Romans 1, through what does Paul say people can perceive God's power and divinity?" }
     options:
-      - { zh: "借着神所造之物", en: "Through the things God has made" }
       - { zh: "只能借着读圣经", en: "Only by reading the Bible" }
       - { zh: "人完全无法知道", en: "People cannot know at all" }
-    answer: 0
-    explain: { zh: "见罗马书 1:20。", en: "See Romans 1:20." }
+      - { zh: "借着神所造之物", en: "Through what God made" }
+    answer: 2
+    explain: { zh: "罗马书 1:20 说，自从造天地以来，神的永能和神性是明明可知的，虽是眼不能见，但借着所造之物就可以晓得。各传统对没有听过福音的人会怎样，看法不同，本课有介绍。", en: "Romans 1:20: since creation God's eternal power and divine nature have been clearly seen, understood through what has been made. Traditions differ on what happens to those who never heard, as the lesson explains." }
   - q: { zh: "保罗说“没有传道的，怎能听见呢？”他接着讲的是什么？", en: "Paul asks, “How will they hear without a preacher?” What is he talking about?" }
     options:
-      - { zh: "传福音的必要", en: "The need for the gospel to be preached" }
-      - { zh: "人不需要听福音", en: "That people do not need to hear the gospel" }
-      - { zh: "只有犹太人可以听", en: "That only Jews may hear" }
-    answer: 0
-    explain: { zh: "见罗马书 10:14-15。", en: "See Romans 10:14-15." }
+      - { zh: "人不需要听福音", en: "People need not hear" }
+      - { zh: "只有犹太人可以听", en: "Only Jews may hear" }
+      - { zh: "传福音的必要", en: "The need to preach the gospel" }
+    answer: 2
+    explain: { zh: "保罗说，人未曾信他，怎能求他呢？未曾听见他，怎能信他呢？没有传道的，怎能听见呢？若没有奉差遣，怎能传道呢？（罗 10:14-15）所以他看重差派人去传福音。", en: "Paul asks how people can call on one they have not believed, believe one they have not heard, or hear without a preacher, and how preachers go unless sent (Romans 10:14-15). So he stresses sending people with the gospel." }
 sources:
   - label: { zh: "没有听过福音之人的命运（维基百科）", en: "Fate of the unlearned (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Fate_of_the_unlearned"

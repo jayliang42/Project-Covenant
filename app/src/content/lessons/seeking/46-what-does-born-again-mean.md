@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "尼哥底母听到“重生”，最初怎样理解？", en: "How did Nicodemus first understand “born anew”?" }
     options:
-      - { zh: "以为是再进母腹生出来", en: "As entering a second time into his mother's womb" }
-      - { zh: "以为是搬到另一个城市", en: "As moving to another city" }
-      - { zh: "以为是换一个名字", en: "As changing his name" }
+      - { zh: "以为是再进母腹生出来", en: "Entering the womb a second time" }
+      - { zh: "以为是搬到另一个城市", en: "Moving to another city" }
+      - { zh: "以为是改一个新名字", en: "Taking a new name" }
     answer: 0
-    explain: { zh: "见约翰福音 3:4。", en: "See John 3:4." }
+    explain: { zh: "尼哥底母说：人已经老了，如何能重生呢？岂能再进母腹生出来吗？（约 3:4）耶稣解释说，人若不是从水和圣灵生的，就不能进神的国（3:5）。", en: "Nicodemus asked how someone old can be born again: can he enter his mother's womb a second time? (John 3:4). Jesus explained that one must be born of water and the Spirit to enter God's kingdom (3:5)." }
   - q: { zh: "耶稣用什么来比喻从圣灵生的人？", en: "What image did Jesus use for those born of the Spirit?" }
     options:
       - { zh: "风", en: "The wind" }
-      - { zh: "石头", en: "A stone" }
+      - { zh: "水", en: "Water" }
       - { zh: "火", en: "Fire" }
     answer: 0
-    explain: { zh: "见约翰福音 3:8。", en: "See John 3:8." }
+    explain: { zh: "耶稣说：风随着意思吹，你听见风的响声，却不晓得从哪里来，往哪里去；凡从圣灵生的，也是如此（约 3:8）。圣灵的工作看不见，却能看见果效。", en: "Jesus said the wind blows where it wishes; you hear it but do not know where it comes from or goes; so is everyone born of the Spirit (John 3:8). The Spirit's work is unseen, but its effects are visible." }
 sources:
   - label: { zh: "重生（维基百科）", en: "Born again (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Born_again"

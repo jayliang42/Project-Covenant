@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "利未记为穷人预备了什么样的献祭？", en: "What provision did Leviticus make for the poor?" }
     options:
-      - { zh: "献不起羊羔的，可以献两只斑鸠或两只雏鸽", en: "Those who could not afford a lamb could bring two turtledoves or two young pigeons" }
-      - { zh: "穷人不用献祭", en: "The poor did not need to sacrifice" }
-      - { zh: "穷人必须借钱买牛", en: "The poor had to borrow money to buy a bull" }
-    answer: 0
+      - { zh: "穷人必须先借钱买一头牛", en: "The poor must borrow for a bull" }
+      - { zh: "献不起羊羔的，可献斑鸠或雏鸽", en: "Those who cannot afford a lamb may bring doves" }
+      - { zh: "穷人可以免去所有的献祭", en: "The poor are exempt" }
+    answer: 1
     explain: { zh: "见利未记 5:7。利未记 5:11 还为更穷的人预备了细面。", en: "See Leviticus 5:7. Leviticus 5:11 also allowed fine flour for those even poorer." }
   - q: { zh: "希伯来书怎样看旧约的动物献祭？", en: "How does Hebrews regard Old Testament animal sacrifice?" }
     options:
-      - { zh: "公牛和山羊的血断不能除罪，基督献了一次永远的赎罪祭", en: "The blood of bulls and goats cannot take away sins; Christ offered one sacrifice for sins forever" }
-      - { zh: "动物献祭要永远继续", en: "Animal sacrifice must continue forever" }
-      - { zh: "动物献祭从来没有意义", en: "Animal sacrifice never had any meaning" }
-    answer: 0
-    explain: { zh: "见希伯来书 10:4、10:11-12。", en: "See Hebrews 10:4 and 10:11-12." }
+      - { zh: "动物献祭要在圣殿里永远继续", en: "Animal sacrifice must continue forever" }
+      - { zh: "旧约的献祭从来就没有任何意义", en: "Old Testament sacrifice was meaningless" }
+      - { zh: "动物的血不能除罪，基督献了一次永远的祭", en: "Animal blood cannot remove sin; Christ offered one sacrifice forever" }
+    answer: 2
+    explain: { zh: "希伯来书 10:4 说，公牛和山羊的血断不能除罪；10:12 说基督献了一次永远的赎罪祭，就在神的右边坐下了。旧约献祭指向基督，也在基督里完成。", en: "Hebrews 10:4: the blood of bulls and goats cannot take away sins; 10:12: Christ offered one sacrifice for sins forever and sat down at God's right hand. The old sacrifices pointed to Christ and are fulfilled in him." }
 sources:
   - label: { zh: "献祭（Korban）（维基百科）", en: "Korban (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Korban"

@@ -28,10 +28,10 @@ reflect:
 check:
   - q: { zh: "把奥西里斯、阿多尼斯等神归为“死而复活之神”的说法，是谁使它流行起来的？", en: "Who popularized grouping gods such as Osiris and Adonis as “dying and rising gods”?" }
     options:
-      - { zh: "弗雷泽，在 1890 年出版的《金枝》里", en: "James Frazer, in The Golden Bough (1890)" }
-      - { zh: "使徒保罗", en: "The apostle Paul" }
-      - { zh: "罗马皇帝", en: "A Roman emperor" }
-    answer: 0
+      - { zh: "使徒保罗在雅典的讲道", en: "Paul's sermon in Athens" }
+      - { zh: "罗马皇帝君士坦丁的诏令", en: "An edict of Constantine" }
+      - { zh: "弗雷泽 1890 年的《金枝》", en: "James Frazer's The Golden Bough, 1890" }
+    answer: 2
     explain: { zh: "弗雷泽把这些神和植物一年一度的枯荣连在一起。后来很多学者批评这个类别，也有学者认为它在某些例子上仍然适用。", en: "Frazer linked these gods with the yearly cycle of vegetation. Many later scholars criticized the category, while some still think it applies in certain cases." }
   - q: { zh: "第一世纪的犹太人一般怎样理解“复活”？", en: "How did first-century Jews generally understand “resurrection”?" }
     options:

@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "罗马书 10:9 说怎样就必得救？", en: "According to Romans 10:9, what leads to salvation?" }
     options:
-      - { zh: "口里认耶稣为主，心里信神叫他从死里复活", en: "Confessing with the mouth that Jesus is Lord and believing in the heart that God raised him from the dead" }
-      - { zh: "背下整本圣经", en: "Memorising the whole Bible" }
-      - { zh: "做满一定数量的善事", en: "Doing a set number of good deeds" }
-    answer: 0
+      - { zh: "把整本圣经从头到尾背下来", en: "Memorize the whole Bible" }
+      - { zh: "做满一定数量的善事和功德", en: "Do enough good deeds" }
+      - { zh: "口里认耶稣为主，心里信他复活", en: "Confess Jesus as Lord and believe he rose" }
+    answer: 2
     explain: { zh: "这里讲的“信”包括相信一件事是真的（神叫他复活），也包括认他为主，就是把自己的生命交给他。", en: "Belief here includes holding something to be true (that God raised him) and confessing him as Lord, which means entrusting one's life to him." }
   - q: { zh: "关于洗礼和得救的关系，下面哪一项准确描述了各教会的看法？", en: "Which statement accurately describes how churches relate baptism to salvation?" }
     options:
-      - { zh: "所有教会的看法都一样", en: "All churches hold the same view" }
-      - { zh: "天主教、东正教、信义宗认为神借洗礼施恩；浸信会等认为洗礼是信的人顺服的公开见证；各方都把洗礼看作信主的人应当领受的", en: "Catholic, Orthodox, and Lutheran churches hold that God gives grace through baptism; Baptists and others see baptism as a believer's public act of obedience; all regard baptism as something those who come to faith should receive" }
-      - { zh: "所有教会都认为洗礼不重要", en: "All churches think baptism unimportant" }
+      - { zh: "所有教会都认为洗礼可有可无", en: "All think baptism optional" }
+      - { zh: "有的说借洗礼施恩，有的说是顺服的见证", en: "Some see grace given through it, others an act of obedience" }
+      - { zh: "所有教会对洗礼的看法都完全一样", en: "All churches agree on baptism" }
     answer: 1
     explain: { zh: "新约里信主的人通常很快就受洗（徒 2:41；8:36-38）。各教会的分歧在于洗礼本身成就了什么。", en: "In the New Testament those who came to faith were usually baptized soon afterwards (Acts 2:41; 8:36-38). Churches differ on what baptism itself accomplishes." }
 further:

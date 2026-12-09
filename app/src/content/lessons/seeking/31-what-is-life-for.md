@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "传道书里常译作“虚空”的希伯来词 hevel，字面意思是什么？", en: "What does the Hebrew word hevel, often translated “vanity” in Ecclesiastes, literally mean?" }
     options:
-      - { zh: "气、雾气", en: "Vapour or breath" }
-      - { zh: "黑暗", en: "Darkness" }
-      - { zh: "罪", en: "Sin" }
+      - { zh: "气、雾气", en: "Breath, vapor" }
+      - { zh: "黑暗、阴影", en: "Darkness, shadow" }
+      - { zh: "罪、过犯", en: "Sin, transgression" }
     answer: 0
     explain: { zh: "hevel 的字面意思是“气”“雾气”，引申为短暂、抓不住、没有实质。", en: "Hevel literally means “vapour” or “breath,” and by extension something fleeting, ungraspable, or insubstantial." }
   - q: { zh: "耶稣说哪两条是最大的诫命？", en: "Which two commandments did Jesus call the greatest?" }
     options:
-      - { zh: "尽心、尽性、尽意爱主你的神；爱人如己", en: "Love the Lord your God with all your heart, soul, and mind; love your neighbour as yourself" }
-      - { zh: "努力工作；孝敬父母", en: "Work hard; honour your parents" }
-      - { zh: "守安息日；不可偷盗", en: "Keep the Sabbath; do not steal" }
+      - { zh: "尽心尽性尽意爱神；爱人如己", en: "Love God fully; love your neighbor as yourself" }
+      - { zh: "守安息日为圣；不可偷盗", en: "Keep the Sabbath; do not steal" }
+      - { zh: "孝敬父母；不可杀人", en: "Honor parents; do not kill" }
     answer: 0
-    explain: { zh: "见马太福音 22:37-39。", en: "See Matthew 22:37-39." }
+    explain: { zh: "耶稣说，你要尽心、尽性、尽意爱主你的神，这是诫命中的第一，且是最大的；其次也相仿，就是要爱人如己。这两条诫命是律法和先知一切道理的总纲（太 22:37-40）。", en: "Jesus said the first and greatest commandment is to love the Lord your God with all your heart, soul and mind, and the second is like it: love your neighbor as yourself. On these two hang the whole law and the prophets (Matthew 22:37-40)." }
 sources:
   - label: { zh: "传道书（维基百科）", en: "Ecclesiastes (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Ecclesiastes"

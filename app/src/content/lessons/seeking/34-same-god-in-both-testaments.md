@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "神在西奈山向摩西宣告自己是怎样的神？", en: "How did God describe himself to Moses at Sinai?" }
     options:
-      - { zh: "有怜悯有恩典，不轻易发怒，有丰盛的慈爱和诚实，也不以有罪的为无罪", en: "Merciful and gracious, slow to anger, abundant in loving kindness and truth, yet not clearing the guilty" }
-      - { zh: "只会发怒", en: "Only angry" }
-      - { zh: "只有慈爱，不管公义", en: "Only loving, with no concern for justice" }
+      - { zh: "有怜悯恩典，不轻易发怒，也不以有罪为无罪", en: "Merciful, gracious, slow to anger, yet not clearing the guilty" }
+      - { zh: "只会发怒审判，从来不怜悯任何人", en: "Only angry, never merciful" }
+      - { zh: "只有慈爱宽容，从来不管公义", en: "Only kind, never just" }
     answer: 0
     explain: { zh: "见出埃及记 34:6-7。旧约里很多地方都引用这几句话，例如诗篇 103:8 和约拿书 4:2。", en: "See Exodus 34:6-7. Many Old Testament passages echo these words, such as Psalm 103:8 and Jonah 4:2." }
   - q: { zh: "马吉安主张什么？", en: "What did Marcion teach?" }
     options:
-      - { zh: "耶稣的父和旧约的创造主是两位不同的神，所以要丢弃旧约", en: "The Father of Jesus and the Creator of the Old Testament were different gods, so the Old Testament should be discarded" }
-      - { zh: "旧约和新约都很重要", en: "Both Testaments matter" }
-      - { zh: "只要读旧约就够了", en: "Reading the Old Testament alone is enough" }
-    answer: 0
+      - { zh: "只要读旧约就够了，新约不必读", en: "Only the Old Testament is needed" }
+      - { zh: "耶稣的父和旧约的神是两位，所以丢弃旧约", en: "Jesus' Father and the Old Testament God are different, so drop the Old Testament" }
+      - { zh: "旧约和新约同样重要，不可分开", en: "Both testaments matter equally" }
+    answer: 1
     explain: { zh: "他大约在 144 年被罗马的教会开除，教父们写书反驳他，例如特土良的《驳马吉安》。", en: "He was excommunicated by the church in Rome around 144, and church fathers wrote against him, for example Tertullian's Against Marcion." }
 sources:
   - label: { zh: "马吉安主义（维基百科）", en: "Marcionism (Wikipedia)" }

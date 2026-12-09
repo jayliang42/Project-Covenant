@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "哥尼流在听到彼得讲耶稣以前，有什么样的习惯？", en: "Before Cornelius heard Peter speak about Jesus, what was his habit?" }
     options:
-      - { zh: "常常祷告神，多多赒济百姓", en: "He prayed to God regularly and gave generously to the needy" }
-      - { zh: "从来不想神的事", en: "He never thought about God" }
-      - { zh: "反对所有的宗教", en: "He opposed all religion" }
+      - { zh: "常常祷告神，多多赒济百姓", en: "Prayed often and gave generously" }
+      - { zh: "从来不去想神的事情", en: "Never thought about God" }
+      - { zh: "公开反对所有的宗教", en: "Opposed all religion" }
     answer: 0
-    explain: { zh: "见使徒行传 10:1-2。", en: "See Acts 10:1-2." }
+    explain: { zh: "使徒行传 10:2 说，哥尼流是个虔诚人，他和全家都敬畏神，多多赒济百姓，常常祷告神。他还没听到福音，就已经在祷告，神也回应了他（10:4）。", en: "Acts 10:2: Cornelius was devout, feared God with his household, gave generously and prayed continually. Before hearing the gospel he was already praying, and God answered (10:4)." }
   - q: { zh: "耶稣说，到他那里去的人，他会怎样？", en: "What did Jesus say he would do with those who come to him?" }
     options:
-      - { zh: "总不丢弃他", en: "He will never throw them out" }
-      - { zh: "先考验他们够不够好", en: "First test whether they are good enough" }
-      - { zh: "只接受从小就信的人", en: "Accept only those who believed from childhood" }
+      - { zh: "总不丢弃他", en: "Will never cast him out" }
+      - { zh: "先考验他够不够好", en: "Tests if he is good enough" }
+      - { zh: "只接受从小就信的人", en: "Accepts only lifelong believers" }
     answer: 0
-    explain: { zh: "见约翰福音 6:37。", en: "See John 6:37." }
+    explain: { zh: "耶稣说：凡父所赐给我的人必到我这里来；到我这里来的，我总不丢弃他（约 6:37）。来的时候不必先变得够好。", en: "Jesus said all the Father gives him will come to him, and whoever comes to him he will never cast out (John 6:37). No one has to become good enough first." }
 ---
 
 ## 哥尼流：还没听过福音的祷告 | Cornelius: praying before he heard the gospel

@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "尼西亚会议主要讨论了什么？", en: "What did the Council of Nicaea mainly discuss?" }
     options:
-      - { zh: "基督的神性，以及统一复活节的日期", en: "The deity of Christ, and a uniform date for Easter" }
-      - { zh: "决定新约有哪些书卷", en: "Deciding which books belong in the New Testament" }
-      - { zh: "翻译圣经", en: "Translating the Bible" }
-    answer: 0
-    explain: { zh: "现存的资料没有会议讨论正典的记录。", en: "The surviving sources contain no record of any discussion of the canon at the council." }
+      - { zh: "决定新约里应该有哪些书卷", en: "Which books belong in the New Testament" }
+      - { zh: "把全本圣经翻译成拉丁文", en: "Translating the Bible into Latin" }
+      - { zh: "基督的神性，以及复活节的日期", en: "Christ's divinity and the date of Easter" }
+    answer: 2
+    explain: { zh: "主后 325 年的尼西亚会议主要回应亚流关于基督不是永恒的神的说法，也讨论了统一复活节日期等事。会议没有讨论新约正典有哪些书卷；正典是在几个世纪里逐渐被教会公认的。", en: "The Council of Nicaea in 325 mainly answered Arius' teaching that Christ was not eternally God, and also dealt with a common date for Easter. It did not decide the New Testament canon, which churches recognized gradually over centuries." }
   - q: { zh: "最早列出现在这 27 卷新约书卷的是谁？", en: "Who first listed the 27 books of today's New Testament?" }
     options:
       - { zh: "亚他那修，在 367 年的复活节书信里", en: "Athanasius, in his Easter letter of 367" }

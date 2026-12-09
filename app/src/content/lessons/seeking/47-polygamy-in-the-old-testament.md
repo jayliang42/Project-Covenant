@@ -35,11 +35,11 @@ check:
     explain: { zh: "见创世记 4:19。拉麦也是一个夸耀报复的人（创 4:23-24）。", en: "See Genesis 4:19. Lamech also boasted of revenge (Genesis 4:23-24)." }
   - q: { zh: "耶稣讲婚姻的时候，引用了哪里的经文？", en: "When Jesus spoke about marriage, which passage did he quote?" }
     options:
-      - { zh: "创世记 2:24，起初的设计", en: "Genesis 2:24, the design from the beginning" }
-      - { zh: "所罗门的故事", en: "The story of Solomon" }
-      - { zh: "雅各的故事", en: "The story of Jacob" }
+      - { zh: "创世记 2:24，起初的设计", en: "Genesis 2:24, the original design" }
+      - { zh: "所罗门的婚姻故事", en: "Solomon's marriages" }
+      - { zh: "雅各娶两个妻子的故事", en: "Jacob's two wives" }
     answer: 0
-    explain: { zh: "见马太福音 19:4-6。", en: "See Matthew 19:4-6." }
+    explain: { zh: "耶稣回答离婚的问题时说，起初造人的是造男造女，并且说人要离开父母，与妻子连合，二人成为一体（太 19:4-6，引用创 1:27；2:24）。他回到起初的设计，没有拿后来多妻的例子作标准。", en: "Answering on divorce, Jesus said the Creator made them male and female, and a man shall leave his parents and be joined to his wife, the two becoming one flesh (Matthew 19:4-6, citing Genesis 1:27; 2:24). He went back to the original design, not later polygamous examples." }
 ---
 
 ## 记载和教导 | Recording and teaching

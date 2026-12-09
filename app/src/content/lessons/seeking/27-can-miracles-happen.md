@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "休谟反对神迹的论证，主要是什么？", en: "What is the main point of Hume's argument against miracles?" }
     options:
-      - { zh: "自然律有一贯的经验支持，所以见证神迹的话，几乎永远不足以让人相信", en: "Laws of nature are backed by uniform experience, so testimony to a miracle is almost never enough to justify belief" }
-      - { zh: "神迹在逻辑上不可能", en: "Miracles are logically impossible" }
-      - { zh: "古代没有人见过神迹", en: "No one in the ancient world ever claimed to see a miracle" }
+      - { zh: "自然律有一贯经验支持，见证神迹的话几乎永远不够", en: "Uniform experience supports natural law, so testimony to miracles almost never suffices" }
+      - { zh: "神迹在逻辑上根本不可能发生，是自相矛盾", en: "Miracles are logically impossible" }
+      - { zh: "古代从来没有任何人声称见过神迹", en: "No ancient person claimed to see one" }
     answer: 0
     explain: { zh: "休谟说，除非见证是假的这件事比神迹本身更不可思议，否则没有见证足以证实神迹。批评者讨论了他怎样定义神迹，以及怎样衡量见证。", en: "Hume said that no testimony is sufficient to establish a miracle unless its falsehood would be more miraculous than the event itself. Critics have questioned how he defines a miracle and how he weighs testimony." }
   - q: { zh: "圣经怎样看神迹的说法？", en: "How does the Bible treat claims of miracles?" }
     options:
-      - { zh: "要分辨：耶稣说假基督、假先知也会显大神迹、大奇事", en: "With discernment: Jesus said false christs and false prophets would show great signs and wonders" }
-      - { zh: "凡是神迹都是从神来的", en: "Every miracle comes from God" }
-      - { zh: "圣经没有提到神迹", en: "The Bible never mentions miracles" }
+      - { zh: "要分辨，假先知也会显神迹奇事", en: "Discern: false prophets also do signs" }
+      - { zh: "凡是神迹都一定是从神来的", en: "Every miracle is from God" }
+      - { zh: "圣经从来没有提到过神迹", en: "The Bible never mentions miracles" }
     answer: 0
     explain: { zh: "见马太福音 24:24。约翰福音说，记下神迹的目的，是叫人信耶稣是基督（约 20:31）。", en: "See Matthew 24:24. John's Gospel says the signs were written down so that people would believe that Jesus is the Christ (John 20:31)." }
 sources:

@@ -35,9 +35,9 @@ check:
     explain: { zh: "以利亚在罗腾树下求死，然后睡着了。天使拍醒他，他看见有炭火烧的饼和一瓶水，吃了又睡；天使第二次叫他起来吃（王上 19:5-7）。神先照顾他的身体。若你也累到不想活，请尽快和可信任的人或当地危机热线联系。", en: "Elijah asked to die and slept. An angel woke him to find bread and water; he ate and slept again, and the angel fed him a second time (1 Kings 19:5-7). God cared for his body first. If you are so worn out you do not want to live, please contact someone you trust or a local crisis line soon." }
   - q: { zh: "耶稣对忙得连吃饭都没有工夫的门徒说什么？", en: "What did Jesus say to the disciples who had no time even to eat?" }
     options:
-      - { zh: "趁着人多再多做一点", en: "Work more while people come" }
-      - { zh: "以后不要再来找我", en: "Do not come to me again" }
-      - { zh: "你们来，同我暗暗地到旷野地方去歇一歇", en: "Come away to a quiet place and rest awhile" }
+      - { zh: "趁着人多，再多做一点", en: "Work more while crowds come" }
+      - { zh: "以后不要再来找我", en: "Don't come to me again" }
+      - { zh: "你们来，同我到旷野去歇一歇", en: "Come away and rest awhile" }
     answer: 2
     explain: { zh: "门徒回来，来往的人多，他们连吃饭也没有工夫。耶稣说：你们来，同我暗暗地到旷野地方去歇一歇（可 6:31）。耶稣看重门徒的休息。", en: "With so many coming and going, the disciples had no time to eat. Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). Jesus valued their rest." }
 ---

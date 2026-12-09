@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "“一个信念的来源不能决定它的真假”，这个提醒针对的是哪一种推理错误？", en: "The reminder that a belief's origin does not settle its truth addresses which error in reasoning?" }
     options:
-      - { zh: "起源谬误：因为一个信念的来源，就断定它是假的", en: "The genetic fallacy: judging a belief false because of where it came from" }
-      - { zh: "以偏概全", en: "Hasty generalization" }
-      - { zh: "诉诸权威", en: "Appeal to authority" }
-    answer: 0
+      - { zh: "以偏概全：用少数例子推出全部", en: "Hasty generalization" }
+      - { zh: "诉诸权威：因名人说过就相信", en: "Appeal to authority" }
+      - { zh: "起源谬误：因来源而断定信念为假", en: "Genetic fallacy: judging a belief false by its origin" }
+    answer: 2
     explain: { zh: "现代学者常指出，弗洛伊德的论证有起源谬误的问题。弗洛伊德自己也说，幻觉不一定是假的。", en: "Modern scholars often point out that Freud's argument commits the genetic fallacy. Freud himself said that illusions need not be false." }
   - q: { zh: "下面哪一句最符合圣经对跟随耶稣的描写？", en: "Which statement best fits the Bible's description of following Jesus?" }
     options:
-      - { zh: "要舍己，天天背起十字架；同时也有安息和盼望", en: "It means denying oneself and taking up the cross daily, together with rest and hope" }
-      - { zh: "信了就不会再有难处", en: "Once you believe you will have no more trouble" }
-      - { zh: "只要感觉好就可以", en: "All that matters is feeling good" }
+      - { zh: "要舍己背十字架，也有安息和盼望", en: "Deny yourself and take up the cross, with rest and hope" }
+      - { zh: "信了以后就不会再有任何难处", en: "No more troubles after believing" }
+      - { zh: "只要自己感觉好就可以了", en: "Whatever feels good" }
     answer: 0
     explain: { zh: "见路加福音 9:23 和马太福音 11:28。圣经两方面都讲。", en: "See Luke 9:23 and Matthew 11:28. The Bible speaks of both." }
 sources:

@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "保罗在雅典说神“不用人手服事”的原因是什么？", en: "Why did Paul say in Athens that God is not “served by men's hands”?" }
     options:
-      - { zh: "神不缺少什么，他自己将生命、气息、万物赐给万人", en: "God lacks nothing; he himself gives to all life and breath and all things" }
-      - { zh: "神不在乎人", en: "God does not care about people" }
-      - { zh: "神只要人献祭", en: "God only wants sacrifices" }
-    answer: 0
-    explain: { zh: "见使徒行传 17:24-25。", en: "See Acts 17:24-25." }
+      - { zh: "神只要人献祭，不要别的", en: "God wants only sacrifices" }
+      - { zh: "神不缺什么，他将生命气息万物赐给人", en: "God lacks nothing; he gives life and breath to all" }
+      - { zh: "神不在乎人，也不关心人间", en: "God does not care about people" }
+    answer: 1
+    explain: { zh: "保罗在雅典说，创造宇宙的神不住人手所造的殿，也不用人手服事，好像缺少什么，自己倒将生命、气息、万物赐给万人（徒 17:24-25）。敬拜是人对神恩典的回应。", en: "In Athens Paul said the God who made the world does not live in temples made by hands, nor is he served by human hands as though he needed anything, since he gives everyone life, breath and all things (Acts 17:24-25). Worship meets no need in God; it is our response to his grace." }
   - q: { zh: "以赛亚书第 1 章里，神为什么不喜悦以色列人的聚会和献祭？", en: "In Isaiah 1, why was God displeased with Israel's assemblies and offerings?" }
     options:
-      - { zh: "他们一边守节期，一边作恶，不行公平", en: "They kept the festivals while doing evil and neglecting justice" }
-      - { zh: "他们献的祭太少", en: "Their offerings were too small" }
-      - { zh: "他们唱歌唱得不好", en: "Their singing was poor" }
-    answer: 0
+      - { zh: "他们聚会唱诗唱得不好听", en: "Their singing was poor" }
+      - { zh: "一边守节期，一边作恶，不行公平", en: "They kept feasts while doing evil and injustice" }
+      - { zh: "他们献上的祭物太少太差", en: "Their offerings were too few" }
+    answer: 1
     explain: { zh: "见以赛亚书 1:13-17。神说：“学习行善，寻求公平，解救受欺压的。”", en: "See Isaiah 1:13-17. God says, “Learn to do well. Seek justice. Relieve the oppressed.”" }
 ---
 

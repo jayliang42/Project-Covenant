@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "下面哪一项是圣经成书方式的特点？", en: "Which of these is a feature of how the Bible was written?" }
     options:
-      - { zh: "由一个人在一个地方一次写成", en: "One person wrote it in one place at one time" }
-      - { zh: "由许多作者在大约一千五百年里写成，常把事件放在具体的时间、地点和人物当中", en: "Many writers produced it over about fifteen centuries, often placing events among named times, places, and people" }
-      - { zh: "完全没有历史记载，只有格言", en: "It contains no history, only sayings" }
-    answer: 1
+      - { zh: "由一位先知在一个地方一次写成", en: "One prophet in one place at once" }
+      - { zh: "只有格言和诗歌，没有历史记载", en: "Only sayings and poems, no history" }
+      - { zh: "许多作者历时约一千五百年写成，常有具体时地人", en: "Many authors over about 1,500 years, with concrete times, places and people" }
+    answer: 2
     explain: { zh: "例如路加福音 3:1-2 用当时的皇帝、巡抚、分封的王和大祭司来标明约翰开始传道的时间。这样写，读者就可以去查证。", en: "Luke 3:1-2, for example, dates the start of John's preaching by the emperor, governor, tetrarchs, and high priests then in office. Writing this way lets readers check." }
   - q: { zh: "这类比较能证明什么？", en: "What can comparisons of this kind establish?" }
     options:
-      - { zh: "能证明圣经说的一切都是真的", en: "That everything the Bible says is true" }
-      - { zh: "能说明圣经的写作方式和历史根据的特点，但不能代替每个人自己去判断它的内容", en: "They can show features of the Bible's writing and historical grounding, but they cannot replace each person's own judgment of its content" }
-      - { zh: "能证明其他经典都是假的", en: "That all other scriptures are false" }
-    answer: 1
+      - { zh: "能证明圣经里的每一句话都是真的", en: "Proves every sentence true" }
+      - { zh: "能证明其他所有古代经典都是假的", en: "Proves other classics false" }
+      - { zh: "能说明写作特点，不能代替个人的判断", en: "Shows its features but cannot replace your judgment" }
+    answer: 2
     explain: { zh: "抄本多、写得早，说明今天的文本接近原来写下的；内容是否真实，要另外查证和判断。", en: "Many early copies show that today's text is close to what was first written. Whether the content is true has to be checked and judged separately." }
 further:
   - label: { zh: "圣经是怎样传到我们手中的", en: "How the Bible Came to Us" }

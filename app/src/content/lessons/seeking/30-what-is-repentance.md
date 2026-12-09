@@ -35,10 +35,10 @@ check:
     explain: { zh: "希腊文 metanoia 的字面意思是“改变心意”。希伯来文常用“回转”来讲同样的事。", en: "The Greek metanoia literally means “a change of mind.” Hebrew often speaks of the same thing as “turning” or “returning.”" }
   - q: { zh: "保罗说，“依着神的意思忧愁”会带来什么？", en: "According to Paul, what does godly sorrow produce?" }
     options:
-      - { zh: "生出没有后悔的懊悔来，以致得救", en: "Repentance leading to salvation, which brings no regret" }
-      - { zh: "让人一直活在自责里", en: "A life of constant self-blame" }
-      - { zh: "什么也不会带来", en: "Nothing at all" }
-    answer: 0
+      - { zh: "让人一辈子活在自责和懊恼里", en: "Lifelong self-blame" }
+      - { zh: "什么改变也不会带来", en: "No change at all" }
+      - { zh: "没有后悔的懊悔，以致得救", en: "Repentance leading to salvation" }
+    answer: 2
     explain: { zh: "见哥林多后书 7:10。“世俗的忧愁是叫人死”。", en: "See 2 Corinthians 7:10. “The sorrow of the world produces death.”" }
 sources:
   - label: { zh: "悔改（神学）（维基百科）", en: "Metanoia (theology) (Wikipedia)" }
