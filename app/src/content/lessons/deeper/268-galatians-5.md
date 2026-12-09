@@ -3,8 +3,8 @@ title:
   zh: "读加拉太书 5 章：在自由中顺着圣灵而行"
   en: "Reading Galatians 5: walking by the Spirit in freedom"
 summary:
-  zh: "加拉太的信徒受到压力，要他们受割礼、守律法才算完全属神。保罗在 5 章说：“基督释放了我们，叫我们得以自由。”可是这自由并非放纵；保罗说要“用爱心互相服事”。他把“情欲的事”和“圣灵所结的果子”放在一起对比，劝信徒顺着圣灵而行。本课一段一段地读这一章。"
-  en: "The Galatian believers were under pressure to be circumcised and keep the law in order to belong fully to God. In chapter 5 Paul writes, “Stand firm therefore in the liberty by which Christ has made us free.” Yet this freedom is no licence; it is for serving one another in love. He sets “the deeds of the flesh” beside “the fruit of the Spirit” and urges believers to walk by the Spirit. This lesson reads the chapter section by section."
+  zh: "保罗说基督释放了我们，叫我们得以自由；但不可把自由当作放纵情欲的机会，要用爱心互相服事。他对比情欲的事和圣灵的果子，劝人顺着圣灵而行。"
+  en: "Paul says Christ has set us free, and freedom is not an opening for the flesh: serve one another in love. He contrasts the works of the flesh with the fruit of the Spirit and urges walking by the Spirit."
 unit: read-prison
 order: 4
 minutes: 7
@@ -22,22 +22,43 @@ scripture:
     text:
       zh: "圣灵所结的果子，就是仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制。这样的事没有律法禁止。"
       en: "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. Against such things there is no law."
+before: { zh: "第 3–4 章说人是因信称义。第 5 章问：那么信徒该怎样生活？既不能回到律法的轭下，也不能随心所欲。全章有三段：1–12 节站稳在自由里，13–15 节用爱心服事，16–26 节圣灵和情欲。读的时候，把第 19–21 节和第 22–23 节并排比较。", en: "Chapters 3–4 argued that people are justified by faith. Chapter 5 asks how believers should then live: neither back under the yoke of law nor following every desire. There are three parts: standing firm in freedom in verses 1–12, serving in love in verses 13–15, and Spirit and flesh in verses 16–26. Set verses 19–21 beside verses 22–23 and compare." }
+study:
+  observe:
+    - { zh: "第 1 节和第 13 节都提到自由。各自警告了什么危险？", en: "Verses 1 and 13 both mention freedom. What danger does each warn against?" }
+    - { zh: "第 22–23 节的圣灵果子有哪几样？哪几样和人际关系有关？", en: "What does the fruit of the Spirit in verses 22–23 include? Which have to do with relationships?" }
+  interpret:
+    - { zh: "保罗说“果子”，不说“果子们”。这对理解圣灵的工作有什么帮助？", en: "Paul says “fruit,” singular. How does that help in understanding the Spirit's work?" }
+    - { zh: "“全律法都包在‘爱人如己’这一句话之内了”（14 节）。既然不在律法以下，为什么还说成全律法？", en: "“The whole law is fulfilled in one word: love your neighbor as yourself” (verse 14). If believers are not under the law, why speak of fulfilling it?" }
+  apply:
+    - { zh: "19–21 节的清单里，哪一样你最熟悉？", en: "Which item in the list of verses 19–21 do you know best?" }
+    - { zh: "第 15 节说“相咬相吞”。你所在的群体里有这样的事吗？你可以怎样用爱心服事？", en: "Verse 15 speaks of biting and devouring one another. Does that happen in your community? How could you serve in love?" }
+hard:
+  q: { zh: "“你们若被圣灵引导，就不在律法以下”（18 节）。那么基督徒可以不管道德规范了吗？", en: "“If you are led by the Spirit, you are not under the law” (verse 18). May Christians then disregard moral standards?" }
+  a: { zh: "保罗在同一章说，行情欲之事的人“必不能承受神的国”（21 节），又说圣灵的果子“没有律法禁止”（23 节）。他的意思是：被圣灵引导的人，生活会结出比律法要求更多的果子；律法禁止的事，圣灵也不会引人去做。不在律法以下，意思是不靠守律法得救，也不被律法定罪；道德的分量并没有因此减轻。各传统对律法在信徒生活中的“用处”有不同说明，但都同意这一点。", en: "In the same chapter Paul says that those who practise the works of the flesh will not inherit the Kingdom of God (verse 21), and that against the fruit of the Spirit “there is no law” (verse 23). His meaning is that people led by the Spirit bear fruit beyond what the law requires, and the Spirit does not lead anyone into what the law forbids. Not being under the law means not being saved by keeping it and not being condemned by it; it leaves morality as weighty as ever. The traditions explain the law's role in the believer's life differently, and all agree on this." }
 reflect:
   - { zh: "你有没有觉得，要多做一些事、守一些规矩，神才会接纳你？加拉太书 5:1 对你说什么？", en: "Have you ever felt that you must do more or keep certain rules before God will accept you? What does Galatians 5:1 say to you?" }
   - { zh: "圣灵所结的九样果子里，你最希望哪一样在你身上长出来？", en: "Of the nine aspects of the fruit of the Spirit, which do you most long to see grow in you?" }
 check:
-  - q: { zh: "保罗说，在基督耶稣里，什么才有功效？", en: "According to Paul, what counts in Christ Jesus?" }
+  - q: { zh: "保罗说不可把自由当作什么？", en: "What does Paul say freedom must not become?" }
     options:
-      - { zh: "使人生发仁爱的信心", en: "Faith working through love" }
-      - { zh: "受割礼", en: "Circumcision" }
-      - { zh: "不受割礼", en: "Uncircumcision" }
+      - { zh: "放纵情欲的机会", en: "An opportunity for the flesh" }
+      - { zh: "传福音的机会", en: "An opportunity to preach" }
+      - { zh: "休息的机会", en: "A chance to rest" }
     answer: 0
-    explain: { zh: "见加拉太书 5:6。", en: "See Galatians 5:6." }
-  - q: { zh: "保罗说，全律法都包在哪一句话之内？", en: "According to Paul, in which single word is the whole law fulfilled?" }
+    explain: { zh: "见加拉太书 5:13。", en: "See Galatians 5:13." }
+  - q: { zh: "下列哪一项属于圣灵所结的果子？", en: "Which of these belongs to the fruit of the Spirit?" }
     options:
-      - { zh: "爱人如己", en: "You shall love your neighbor as yourself" }
-      - { zh: "不可吃猪肉", en: "Do not eat pork" }
-      - { zh: "要守安息日", en: "Keep the Sabbath" }
+      - { zh: "忍耐", en: "Patience" }
+      - { zh: "纷争", en: "Strife" }
+      - { zh: "嫉妒", en: "Envy" }
+    answer: 0
+    explain: { zh: "见加拉太书 5:22-23。", en: "See Galatians 5:22-23." }
+  - q: { zh: "保罗说全律法都包在哪一句话之内？", en: "In which one saying does Paul say the whole law is fulfilled?" }
+    options:
+      - { zh: "爱人如己", en: "Love your neighbor as yourself" }
+      - { zh: "当守安息日", en: "Keep the Sabbath" }
+      - { zh: "不可起假誓", en: "Do not swear falsely" }
     answer: 0
     explain: { zh: "见加拉太书 5:14。", en: "See Galatians 5:14." }
 ---
@@ -79,5 +100,5 @@ In the WEB, “deeds” is plural, while “fruit” is singular. These nine qua
 “凡属基督耶稣的人，是已经把肉体连肉体的邪情私欲同钉在十字架上了。我们若是靠圣灵得生，就当靠圣灵行事。不要贪图虚名，彼此惹气，互相嫉妒”（加 5:24-26）。顺着圣灵而行，会在我们怎样对待身边的人上显出来。<br>
 “Those who belong to Christ have crucified the flesh with its passions and lusts. If we live by the Spirit, let’s also walk by the Spirit. Let’s not become conceited, provoking one another, and envying one another” (Galatians 5:24-26). Walking by the Spirit shows in how we treat the people around us.
 
-“逐卷导读：加拉太书”一课介绍整卷书，“品格的成长：圣灵所结的果子”一课逐一讲九样果子，“读哥林多后书 4 章：宝贝放在瓦器里”一课读保罗的另一段书信。<br>
-The book guide to Galatians introduces the whole letter, the lesson on growing in character looks at the nine aspects of the fruit one by one, and the lesson on 2 Corinthians 4 reads another passage from Paul.
+“逐卷导读：加拉太书”一课介绍整卷书，“品格的成长：圣灵所结的果子”一课逐一讲九样果子，<br>
+The book guide to Galatians introduces the whole letter, the lesson on growing in character looks at the nine aspects of the fruit one by one,

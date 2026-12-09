@@ -3,8 +3,8 @@ title:
   zh: "读腓立比书 3 章：忘记背后，努力面前，向着标竿直跑"
   en: "Reading Philippians 3: forgetting what is behind, I press on toward the goal"
 summary:
-  zh: "腓立比书 3 章里，保罗列出他从前引以为傲的一切：第八天受割礼、便雅悯支派、法利赛人、律法上的义无可指摘。然后他说，这些他都当作有损的，“因我以认识我主基督耶稣为至宝”。他承认自己还没有完全，只是“忘记背后，努力面前的，向着标竿直跑”。本课一段一段地读这一章。"
-  en: "In Philippians 3 Paul lists everything he once took pride in: circumcised on the eighth day, of the tribe of Benjamin, a Pharisee, blameless in the righteousness of the law. Then he says he counts all of it as loss “for the excellency of the knowledge of Christ Jesus, my Lord.” He admits he is not yet perfect, but “forgetting the things which are behind, and stretching forward to the things which are before, I press on toward the goal.” This lesson reads the chapter section by section."
+  zh: "保罗警告那些靠肉体夸口的人，列出自己从前可夸的一切，然后说为了得着基督，他把这些都当作有损的。他说自己还没有得着，只是忘记背后，努力面前，向着标竿直跑。"
+  en: "Paul warns against those who boast in the flesh, lists all he once could boast of, and says he now counts it loss for the sake of gaining Christ. He has not yet arrived; forgetting what lies behind, he presses on toward the goal."
 unit: read-prison
 order: 14
 minutes: 7
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "弟兄们，我不是以为自己已经得着了；我只有一件事，就是忘记背后，努力面前的，向着标竿直跑，要得神在基督耶稣里从上面召我来得的奖赏。"
       en: "Brothers, I don’t regard myself as yet having taken hold, but one thing I do: forgetting the things which are behind, and stretching forward to the things which are before, I press on toward the goal for the prize of the high calling of God in Christ Jesus."
+before: { zh: "第 3 章的语气突然变了，保罗警告有人要求外邦信徒受割礼。他用自己的经历回答：他有一切可以靠的资格。全章有三段：1–11 节从前的“益处”和现在的“有损”，12–16 节向着标竿直跑，17–21 节我们是天上的国民。读的时候留意“得着”这个词。", en: "The tone of chapter 3 changes suddenly as Paul warns against those requiring Gentile believers to be circumcised. He answers from his own story: he had every credential to rely on. There are three parts: former gain and present loss in verses 1–11, pressing toward the goal in verses 12–16, and citizenship in heaven in verses 17–21. Watch the words “gain” and “lay hold.”" }
+study:
+  observe:
+    - { zh: "5–6 节保罗列出哪些可以夸口的资格？哪些是生来就有的，哪些是自己做到的？", en: "Which credentials does Paul list in verses 5–6? Which were his by birth, and which by his own effort?" }
+    - { zh: "12–14 节里，保罗用了赛跑的哪些说法？", en: "Which racing images does Paul use in verses 12–14?" }
+  interpret:
+    - { zh: "第 9 节对比了两种义。各是从哪里来的？", en: "Verse 9 contrasts two kinds of righteousness. Where does each come from?" }
+    - { zh: "保罗说“我不是以为已经得着了”（12 节），又说“我们到了什么地步，就当照着什么地步行”（16 节）。这两句怎样平衡？", en: "Paul says he has not yet laid hold (verse 12), and also “whereunto we have already attained, let us walk by the same rule” (verse 16). How do the two balance?" }
+  apply:
+    - { zh: "你心里有哪些“资格”，是你暗暗靠着在神面前站立的？", en: "What credentials do you quietly rely on to stand before God?" }
+    - { zh: "“忘记背后”：有没有一件过去的事，失败或成功，还在拉住你？", en: "“Forgetting the things which are behind”: is there something in your past, failure or success, still holding you back?" }
+hard:
+  q: { zh: "保罗说要“效法我”（17 节），这不是太骄傲吗？", en: "Paul says, “be imitators together of me” (verse 17). Isn't that proud?" }
+  a: { zh: "在古代，学生跟着老师学，看老师怎样生活，这是常见的教导方式。保罗在同一章说自己“还没有得着”，“不是已经完全了”（12 节），所以他请人效法的是一个还在奔跑的人；他请他们留意“照我们榜样行的人”（17 节），把别的信徒也包括进来。他在别处说得更清楚：“你们该效法我，像我效法基督一样”（林前 11:1）。", en: "In the ancient world students learned by following a teacher and watching how he lived, and this was an ordinary way of teaching. In this chapter Paul says he has not yet obtained and is not yet perfect (verse 12), so what he asks them to imitate is someone still running; he also points to others who walk by the same example (verse 17). Elsewhere he puts it more plainly: imitate me as I imitate Christ (1 Corinthians 11:1)." }
 reflect:
   - { zh: "保罗列出了他从前引以为傲的东西。你从前（或现在）最看重、最想靠着的是什么？", en: "Paul listed what he once took pride in. What have you most valued and relied on, then or now?" }
   - { zh: "“忘记背后”：有什么过去的失败或成就，正在拦阻你向前走？", en: "“Forgetting the things which are behind”: what past failure or success is holding you back from moving forward?" }
 check:
-  - q: { zh: "保罗说他把先前以为有益的都当作什么？", en: "What does Paul say he now counts the things that were gain to him?" }
+  - q: { zh: "保罗说他为了什么把从前的益处当作有损？", en: "For what did Paul count his former gains as loss?" }
     options:
-      - { zh: "有损的", en: "Loss" }
-      - { zh: "最宝贵的", en: "His greatest treasure" }
-      - { zh: "可以夸口的", en: "Something to boast of" }
+      - { zh: "以认识基督耶稣为至宝", en: "The surpassing worth of knowing Christ Jesus" }
+      - { zh: "为了得到更高的职位", en: "To gain a higher office" }
+      - { zh: "为了避免逼迫", en: "To avoid persecution" }
     answer: 0
     explain: { zh: "见腓立比书 3:7-8。", en: "See Philippians 3:7-8." }
-  - q: { zh: "保罗说我们是哪里的国民？", en: "According to Paul, where is our citizenship?" }
+  - q: { zh: "保罗说他“只有一件事”，是什么？", en: "What is the “one thing” Paul does?" }
     options:
-      - { zh: "天上", en: "In heaven" }
-      - { zh: "罗马", en: "In Rome" }
-      - { zh: "耶路撒冷", en: "In Jerusalem" }
+      - { zh: "忘记背后，努力面前，向着标竿直跑", en: "Forgetting what is behind, stretching forward, pressing toward the goal" }
+      - { zh: "守好律法的每一条", en: "Keeping every point of the law" }
+      - { zh: "回到大马士革", en: "Returning to Damascus" }
     answer: 0
-    explain: { zh: "见腓立比书 3:20。", en: "See Philippians 3:20." }
+    explain: { zh: "见腓立比书 3:13-14。", en: "See Philippians 3:13-14." }
+  - q: { zh: "保罗说信徒是哪里的国民？", en: "Of where does Paul say believers are citizens?" }
+    options:
+      - { zh: "天上", en: "Heaven" }
+      - { zh: "罗马", en: "Rome" }
+      - { zh: "耶路撒冷", en: "Jerusalem" }
+    answer: 0
+    explain: { zh: "腓立比人以作罗马公民为荣，保罗提醒他们另有一个国籍。见腓立比书 3:20。", en: "The Philippians prized Roman citizenship; Paul reminds them of another. See Philippians 3:20." }
 ---
 
 ## 保罗的履历 | Paul's credentials
@@ -60,8 +81,8 @@ He uses the language of accounts: what was once written in the “gain” column
 
 ## 信基督的义 | The righteousness through faith
 
-保罗说，他要“在他里面，不是有自己因律法而得的义，乃是有信基督的义，就是因信神而来的义”（腓 3:9）。他从前靠的是自己守律法的义；现在他靠的是神因着信赐下的义。“称义和成圣：神的宣告和一生的改变”一课讲了这个题目。<br>
-Paul wants to be found in Christ with “the righteousness which is from God by faith” (Philippians 3:9), in place of a righteousness of his own from the law. He once relied on his own law-keeping; now he relies on the righteousness God gives through faith. The lesson on justification and sanctification discusses this topic.
+保罗说，他要“在他里面，不是有自己因律法而得的义，乃是有信基督的义，就是因信神而来的义”（腓 3:9）。他从前靠的是自己守律法的义；现在他靠的是神因着信赐下的义。<br>
+Paul wants to be found in Christ with “the righteousness which is from God by faith” (Philippians 3:9), in place of a righteousness of his own from the law. He once relied on his own law-keeping; now he relies on the righteousness God gives through faith.
 
 他最想要的是：“使我认识基督，晓得他复活的大能，并且晓得和他一同受苦，效法他的死”（腓 3:10）。认识基督，包括他复活的大能，也包括和他一同受苦。<br>
 What he wants most is this: “that I may know him, and the power of his resurrection, and the fellowship of his sufferings, becoming conformed to his death” (Philippians 3:10). Knowing Christ includes the power of his resurrection, and also sharing in his sufferings.
@@ -76,8 +97,8 @@ Paul does not claim to have arrived: “Not that I have already obtained, or am 
 
 ## 天上的国民 | Citizens of heaven
 
-保罗流着泪提到那些“专以地上的事为念”的人（腓 3:18-19），然后说：“我们却是天上的国民，并且等候救主，就是主耶稣基督从天上降临。他要……将我们这卑贱的身体改变形状，和他自己荣耀的身体相似”（腓 3:20-21）。“身体的复活：读哥林多前书 15 章”一课讲到将来复活的身体。<br>
-With tears Paul mentions those “who think about earthly things” (Philippians 3:18-19), and then says, “For our citizenship is in heaven, from where we also wait for a Savior, the Lord Jesus Christ, who will change the body of our humiliation to be conformed to the body of his glory” (Philippians 3:20-21). The lesson on the resurrection of the body discusses the body to come.
+保罗流着泪提到那些“专以地上的事为念”的人（腓 3:18-19），然后说：“我们却是天上的国民，并且等候救主，就是主耶稣基督从天上降临。他要……将我们这卑贱的身体改变形状，和他自己荣耀的身体相似”（腓 3:20-21）。<br>
+With tears Paul mentions those “who think about earthly things” (Philippians 3:18-19), and then says, “For our citizenship is in heaven, from where we also wait for a Savior, the Lord Jesus Christ, who will change the body of our humiliation to be conformed to the body of his glory” (Philippians 3:20-21).
 
-“读腓立比书 2 章：以基督耶稣的心为心”一课读前一章，“读腓立比书 4 章：靠主常常喜乐，一无挂虑”一课接着读下去。<br>
+“读腓立比书 2 章：以基督耶稣的心为心”一课读前一章，<br>
 The lesson on Philippians 2 reads the chapter before, and the lesson on Philippians 4 reads on.

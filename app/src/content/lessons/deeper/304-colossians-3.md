@@ -3,8 +3,8 @@ title:
   zh: "读歌罗西书 3 章：思念上面的事，脱去旧人，穿上新人"
   en: "Reading Colossians 3: set your mind on things above; put off the old, put on the new"
 summary:
-  zh: "歌罗西书 3 章说，信徒既与基督一同复活，就要思念上面的事；生命与基督一同藏在神里面。接着保罗用脱衣服、穿衣服的图画：脱去恼恨、毁谤和说谎，穿上怜悯、恩慈、谦虚、温柔、忍耐，最后加上爱心。基督的平安要在心里作主，基督的道理要丰丰富富地存在心里。本课一段一段地读这一章的前半部分（3:1-17）。"
-  en: "Colossians 3 says that believers, raised with Christ, are to set their minds on things above; their life is hidden with Christ in God. Paul then uses the picture of changing clothes: put off anger, slander, and lying; put on compassion, kindness, humility, gentleness, and patience, and over all these, love. Let the peace of Christ rule in your hearts, and let the word of Christ dwell in you richly. This lesson reads the first part of the chapter (3:1-17) section by section."
+  zh: "保罗说信徒既与基督一同复活，就要思念上面的事；要脱去旧人的行为，穿上新人，穿上怜悯、恩慈、谦虚、温柔、忍耐和爱心。章末他讲到家庭里的各种关系。"
+  en: "Since believers have been raised with Christ, Paul says, they are to set their minds on things above, put off the practices of the old self, and put on the new, clothed with compassion, kindness, humility, gentleness, patience, and love. The chapter ends with household relationships."
 unit: read-prison
 order: 18
 minutes: 7
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "又要叫基督的平安在你们心里作主；你们也为此蒙召，归为一体；且要存感谢的心。"
       en: "And let the peace of God rule in your hearts, to which also you were called in one body, and be thankful."
+before: { zh: "第 1–2 章讲基督是谁、信徒在他里面有什么。第 3 章开始讲怎样生活，开头的“所以”把前后连在一起。全章有四段：1–4 节思念上面的事，5–11 节脱去，12–17 节穿上，18–25 节家庭关系。读的时候留意“脱去”和“穿上”这一对图画。", en: "Chapters 1–2 told who Christ is and what believers have in him. Chapter 3 turns to how to live, and its opening “If then” ties the two together. There are four parts: setting the mind above in verses 1–4, putting off in verses 5–11, putting on in verses 12–17, and household relationships in verses 18–25. Notice the paired images of taking off and putting on clothing." }
+study:
+  observe:
+    - { zh: "5–9 节列出了哪些要“治死”或“脱去”的事？", en: "Which things in verses 5–9 are to be put to death or put away?" }
+    - { zh: "12–14 节列出了哪些要“穿上”的？最外面的一件是什么？", en: "Which things in verses 12–14 are to be put on? What is the outermost garment?" }
+  interpret:
+    - { zh: "“思念上面的事”（2 节）是不是说不要关心地上的事？从这一章后面的内容找答案。", en: "Does setting the mind on things above (verse 2) mean ignoring earthly matters? Look at the rest of the chapter for the answer." }
+    - { zh: "第 11 节说“并不分希利尼人、犹太人……惟有基督是包括一切，又住在各人之内”。这和脱去旧人有什么关系？", en: "Verse 11 says there is no Greek or Jew … but Christ is all and in all. How does that relate to putting off the old self?" }
+  apply:
+    - { zh: "12 节列出的品格里，哪一样你最需要穿上？", en: "Of the qualities in verse 12, which do you most need to put on?" }
+    - { zh: "“彼此包容，彼此饶恕”（13 节）：有没有一个人，你需要饶恕他？", en: "“Bearing with one another and forgiving each other” (verse 13): is there someone you need to forgive?" }
+hard:
+  q: { zh: "18–25 节讲妻子、丈夫、儿女、父亲、仆人、主人。今天应当怎样读这段家庭规范？", en: "Verses 18–25 address wives, husbands, children, fathers, servants, and masters. How should this household code be read today?" }
+  a: { zh: "当时的社会也有类似的“家庭规范”，通常只要求妻子、儿女、奴仆服从。保罗的写法有几处不同：他直接对妻子、儿女、仆人说话，把他们当作有道德责任的人；他也对有权的一方提出要求：丈夫要爱妻子，不可苦待她，父亲不要惹儿女的气，主人要公平待仆人（4:1）；每一句都放在“在主里”的关系下。关于夫妻关系的具体次序，各传统有不同的理解。今天的教会普遍拒绝奴隶制；读这段经文时，许多解经者着重它对有权者的约束。任何人都不能用这段经文为伤害或虐待辩护。", en: "The society of the time had similar household codes, usually demanding obedience from wives, children, and slaves. Paul's version differs in several ways: he speaks directly to wives, children, and servants, treating them as morally responsible people; he lays duties on those with power as well: husbands are to love their wives and not be harsh, fathers are not to provoke their children, masters are to treat servants justly (4:1); and every line is set within the relationship “in the Lord.” The traditions understand the order of husband and wife differently. Churches today reject slavery, and many interpreters stress the passage's limits on the powerful. No one may use this passage to justify harm or abuse." }
 reflect:
   - { zh: "保罗列出要“脱去”的东西：恼恨、忿怒、毁谤、说谎。哪一样是你最需要请神帮助你脱去的？", en: "Paul lists what to “put off”: anger, wrath, slander, lying. Which do you most need God's help to put off?" }
   - { zh: "保罗说“在这一切之外，要存着爱心”。在你的家庭或教会里，“穿上爱心”具体是什么样子？", en: "Paul says, “Above all these things, walk in love.” In your family or church, what would putting on love look like in practice?" }
 check:
-  - q: { zh: "保罗说信徒的生命藏在哪里？", en: "Where does Paul say the believer's life is hidden?" }
+  - q: { zh: "保罗说信徒的生命现在在哪里？", en: "Where does Paul say believers' life is now?" }
     options:
-      - { zh: "与基督一同藏在神里面", en: "With Christ in God" }
-      - { zh: "藏在律法里", en: "In the law" }
-      - { zh: "藏在自己的努力里", en: "In one's own efforts" }
+      - { zh: "与基督一同藏在神里面", en: "Hidden with Christ in God" }
+      - { zh: "在律法的保护下", en: "Under the protection of the law" }
+      - { zh: "在天使手中", en: "In the hands of angels" }
     answer: 0
     explain: { zh: "见歌罗西书 3:3。", en: "See Colossians 3:3." }
-  - q: { zh: "保罗说在怜悯、恩慈、谦虚、温柔、忍耐“这一切之外”，还要存着什么？", en: "Above compassion, kindness, humility, gentleness, and patience, what does Paul say to put on?" }
+  - q: { zh: "在所有要穿上的品格之外，还要加上什么？", en: "Above all the qualities to be put on, what is to be added?" }
     options:
-      - { zh: "爱心", en: "Love" }
+      - { zh: "爱心，这是联络全德的", en: "Love, which is the bond of perfection" }
+      - { zh: "知识", en: "Knowledge" }
       - { zh: "财富", en: "Wealth" }
-      - { zh: "名声", en: "Reputation" }
     answer: 0
     explain: { zh: "见歌罗西书 3:14。", en: "See Colossians 3:14." }
+  - q: { zh: "按第 17 节，信徒无论做什么，都要怎样？", en: "According to verse 17, how should believers do whatever they do?" }
+    options:
+      - { zh: "奉主耶稣的名，借着他感谢父神", en: "In the name of the Lord Jesus, giving thanks to God the Father through him" }
+      - { zh: "只在聚会的时候认真", en: "Seriously only at church" }
+      - { zh: "先看对自己有没有好处", en: "According to their own advantage" }
+    answer: 0
+    explain: { zh: "见歌罗西书 3:17。", en: "See Colossians 3:17." }
 ---
 
 ## 与基督一同复活 | Raised with Christ
@@ -68,16 +89,16 @@ Then Paul lists what to put on: “Put on therefore, as God’s chosen ones, hol
 
 ## 彼此饶恕，存着爱心 | Forgiving, and above all, love
 
-“倘若这人与那人有嫌隙，总要彼此包容，彼此饶恕；主怎样饶恕了你们，你们也要怎样饶恕人”（西 3:13）。饶恕的标准和动力，都来自主怎样饶恕了我们。“饶恕得罪我的人”一课讲饶恕。<br>
-“bearing with one another, and forgiving each other, if any man has a complaint against any; even as Christ forgave you, so you also do” (Colossians 3:13). Both the measure and the motive of forgiveness come from how the Lord forgave us. The lesson on forgiving those who wrong us discusses forgiveness.
+“倘若这人与那人有嫌隙，总要彼此包容，彼此饶恕；主怎样饶恕了你们，你们也要怎样饶恕人”（西 3:13）。饶恕的标准和动力，都来自主怎样饶恕了我们。<br>
+“bearing with one another, and forgiving each other, if any man has a complaint against any; even as Christ forgave you, so you also do” (Colossians 3:13). Both the measure and the motive of forgiveness come from how the Lord forgave us.
 
 “在这一切之外，要存着爱心，爱心就是联络全德的”（西 3:14）。爱像最外面的一件衣服，把其他的品格连在一起。<br>
 “Above all these things, walk in love, which is the bond of perfection” (Colossians 3:14). Love is like the outermost garment, binding all the other qualities together.
 
 ## 基督的平安和基督的道 | Christ's peace and Christ's word
 
-“又要叫基督的平安在你们心里作主……且要存感谢的心”（西 3:15）；英文 WEB 译本这里作“神的平安”。“当用各样的智慧，把基督的道理丰丰富富地存在心里”，用诗章、颂词、灵歌彼此教导（西 3:16）。“为什么唱诗：一起歌唱的信仰”一课讲到唱诗。<br>
-“And let the peace of God rule in your hearts ... and be thankful” (Colossians 3:15); the Chinese Union Version reads “the peace of Christ” here. “Let the word of Christ dwell in you richly,” teaching one another with psalms, hymns, and spiritual songs (Colossians 3:16). The lesson on why we sing discusses singing.
+“又要叫基督的平安在你们心里作主……且要存感谢的心”（西 3:15）；英文 WEB 译本这里作“神的平安”。“当用各样的智慧，把基督的道理丰丰富富地存在心里”，用诗章、颂词、灵歌彼此教导（西 3:16）。<br>
+“And let the peace of God rule in your hearts ... and be thankful” (Colossians 3:15); the Chinese Union Version reads “the peace of Christ” here. “Let the word of Christ dwell in you richly,” teaching one another with psalms, hymns, and spiritual songs (Colossians 3:16).
 
 最后，保罗用一句话总括：“无论做什么，或说话或行事，都要奉主耶稣的名，借着他感谢父神”（西 3:17）。<br>
 Finally, Paul sums it up: “Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father, through him” (Colossians 3:17).
