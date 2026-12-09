@@ -44,7 +44,7 @@ sources:
   - label: { zh: "加尔文《基督教要义》卷 3 第 3 章（英译，sacred-texts）", en: "Calvin, Institutes of the Christian Religion 3.3 (English translation, sacred-texts)" }
     url: "https://sacred-texts.com/chr/calvin/inst/inst056.htm"
     kind: primary
-    supports: { zh: "第 22 节：明知是神的真理，却故意抗拒，只为抗拒而抗拒", en: "Section 22: knowingly and deliberately resisting divine truth, merely for the sake of resisting" }
+    supports: { zh: "第 22 节：明知是神的真理，却故意抗拒，只为抗拒而抗拒", en: "Section 22: knowingly and deliberately resisting divine truth, only for the sake of resisting" }
   - label: { zh: "永远的罪（维基百科）", en: "Eternal sin (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Eternal_sin"
 ---

@@ -44,7 +44,7 @@ sources:
   - label: { zh: "迈蒙尼德《迷途指津》第三部第 32 章（Friedländer 英译，sacred-texts）", en: "Maimonides, Guide for the Perplexed III.32 (Friedländer translation, sacred-texts)" }
     url: "https://sacred-texts.com/jud/gfp/gfp168.htm"
     kind: primary
-    supports: { zh: "献祭是当时人人都有的习俗，神没有废掉，而是把它转为敬拜祂自己", en: "Sacrifice was the general custom of the age; God did not abolish it but transferred it to his own service" }
+    supports: { zh: "献祭是当时人人都有的习俗，神没有废掉它，把它转为敬拜祂自己", en: "Sacrifice was the general custom of the age; God did not abolish it but transferred it to his own service" }
   - label: { zh: "献祭（Korban）（维基百科）", en: "Korban (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Korban"
 ---
