@@ -12,6 +12,10 @@ status: published
 review: checked
 art: ruined-city
 sources:
+  - label: { zh: "“迦斐托”条目（《国际标准圣经百科》1915，BibleTools）", en: "“Caphtor; Caphtorim” (International Standard Bible Encyclopedia, 1915, BibleTools)" }
+    url: "https://www.bibletools.org/index.cfm/fuseaction/Def.show/RTD/ISBE/ID/1846"
+    kind: reference
+    supports: { zh: "迦斐托可能是克里特岛，但无法确定", en: "Caphtor may be Crete, though this cannot be settled" }
   - label: { zh: "非利士人（大英百科全书）", en: "Philistine people (Encyclopaedia Britannica)" }
     url: "https://britannica.com/topic/Philistine-people"
 scripture:

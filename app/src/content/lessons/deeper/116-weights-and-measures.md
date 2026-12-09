@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "一个斯塔迪大约一百八十多米，六十斯塔迪大约十一公里。", en: "A stadion was roughly 185 metres, so sixty stadia was about eleven kilometres." }
 sources:
+  - label: { zh: "“肘”条目（《国际标准圣经百科》1915，Bible Study Tools）", en: "“Cubit” (International Standard Bible Encyclopedia, 1915, Bible Study Tools)" }
+    url: "https://www.biblestudytools.com/encyclopedias/isbe/cubit.html"
+    kind: reference
+    supports: { zh: "古代的肘有普通的和较长的（王室的）两种，长短不一", en: "Ancient cubits varied, with an ordinary cubit and a longer royal one" }
   - label: { zh: "肘（维基百科）", en: "Cubit (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Cubit"
   - label: { zh: "斯塔迪（维基百科）", en: "Stadion (unit) (Wikipedia)" }

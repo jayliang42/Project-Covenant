@@ -12,6 +12,10 @@ status: published
 review: checked
 art: table-fellowship
 sources:
+  - label: { zh: "“税”条目（《国际标准圣经百科》1915，Bible Study Tools）", en: "“Tax; Taxing” (International Standard Bible Encyclopedia, 1915, Bible Study Tools)" }
+    url: "https://www.biblestudytools.com/dictionary/tax-taxing/"
+    kind: reference
+    supports: { zh: "关税和通行税承包给出价最高的人；新约里的税吏多在上司之下，被同胞看不起", en: "Customs and tolls were farmed out to the highest bidders; New Testament tax collectors were mostly subordinates, despised by their countrymen" }
   - label: { zh: "维基百科：Publican（英文）", en: "Wikipedia: Publican" }
     url: "https://en.wikipedia.org/wiki/Publican"
 scripture:
