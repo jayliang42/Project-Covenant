@@ -3,8 +3,8 @@ title:
   zh: "希西家和约西亚：两位归向神的王"
   en: "Hezekiah and Josiah: two kings who turned to God"
 summary:
-  zh: "犹大的列王里，大多数“行耶和华眼中看为恶的事”。希西家和约西亚是少数的例外。亚述大军围城的时候，希西家把恐吓的信展开在耶和华面前祷告。约西亚八岁登基，听见殿里找到的律法书，就撕裂衣服，带领全国悔改。本课读这两位王的故事，也看他们的软弱和局限。"
-  en: "Among the kings of Judah, many “did that which was evil in Yahweh's sight.” Hezekiah and Josiah were among the exceptions. When the Assyrian army threatened Jerusalem, Hezekiah spread the threatening letter before Yahweh and prayed. Josiah became king at eight, and when he heard the book of the law found in the temple, he tore his clothes and led the nation in repentance. This lesson reads the stories of these two kings and also notes their weaknesses and limits."
+  zh: "犹大列王中少有的好王：希西家在亚述围城时祷告，约西亚听见律法书就带领全国悔改。也看他们的软弱和局限。"
+  en: "Two rare good kings of Judah: Hezekiah prays when Assyria besieges Jerusalem, and Josiah leads a national return to God on hearing the law. Also their weaknesses and limits."
 unit: story-divided
 order: 13
 minutes: 7

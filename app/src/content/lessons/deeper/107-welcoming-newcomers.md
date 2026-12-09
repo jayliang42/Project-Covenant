@@ -3,8 +3,8 @@ title:
   zh: "接待新朋友：让第一次来的人觉得被欢迎"
   en: "Welcoming newcomers: helping first-time visitors feel at home"
 summary:
-  zh: "第一次走进教会或小组的人，常常紧张、不认识人、听不懂一些教会用语。圣经一再吩咐信徒“彼此接纳”“用爱心接待客旅”。本课讲接待新朋友的几个具体做法：怎样打招呼、怎样不让人有压力、怎样解释教会用语、怎样跟进，以及哪些做法容易让人不舒服。"
-  en: "People who walk into a church or small group for the first time are often nervous, know no one, and do not understand some church language. Scripture repeatedly tells believers to “accept one another” and to “show hospitality to strangers.” This lesson covers practical ways to welcome newcomers: how to greet them, how to avoid pressure, how to explain church language, how to follow up, and what tends to make people uncomfortable."
+  zh: "第一次来教会的人常常紧张、不认识人、听不懂教会用语。接待新朋友的具体做法，以及容易让人不舒服的做法。"
+  en: "First-time visitors are often nervous, know no one and miss church jargon. Practical ways to welcome newcomers, and habits that make people uneasy."
 unit: leading
 order: 9
 minutes: 7

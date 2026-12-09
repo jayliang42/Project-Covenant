@@ -3,8 +3,8 @@ title:
   zh: "天国的比喻：种子、面酵、宝贝和珠子"
   en: "Parables of the kingdom: seeds, yeast, treasure, and a pearl"
 summary:
-  zh: "耶稣开始传道时说：“神的国近了。”神的国是什么样子？耶稣用农夫、妇人和商人的日常生活来讲：一粒最小的芥菜种长成了树，一点面酵发起了整团面，一个人发现地里的宝贝，欢欢喜喜地变卖一切。本课读马太福音 13 章和马可福音 4 章里几个短短的天国比喻。"
-  en: "When Jesus began preaching, he said, “God's Kingdom is at hand!” What is God's kingdom like? Jesus spoke of it through the everyday life of farmers, women, and merchants: a tiny mustard seed grows into a tree, a little yeast leavens the whole batch, a man finds treasure in a field and joyfully sells everything. This lesson reads several short kingdom parables in Matthew 13 and Mark 4."
+  zh: "芥菜种、面酵、藏在地里的宝贝和珠子：耶稣用日常生活讲神的国。几个短短的天国比喻。"
+  en: "Mustard seed, yeast, hidden treasure and a pearl: Jesus describes God's kingdom through everyday life. Several short parables."
 unit: jesus-parables
 order: 2
 minutes: 6

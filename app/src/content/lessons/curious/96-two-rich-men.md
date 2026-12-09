@@ -3,8 +3,8 @@ title:
   zh: "耶稣讲的两个财主：无知的财主、财主和拉撒路"
   en: "Two rich men in Jesus' parables: the rich fool, and the rich man and Lazarus"
 summary:
-  zh: "有人请耶稣帮他分家产，耶稣说：“你们要谨慎自守，免去一切的贪心。”接着讲了一个财主要拆了仓房盖更大的，神却对他说：“无知的人哪，今夜必要你的灵魂。”另一个比喻里，财主天天奢华宴乐，门口躺着浑身生疮的拉撒路。本课读路加福音 12 章和 16 章，看耶稣怎样讲财富、贪心和对穷人的冷漠。"
-  en: "When someone asked Jesus to settle an inheritance dispute, Jesus said, “Beware! Keep yourselves from covetousness.” Then he told of a rich man who planned to tear down his barns and build bigger ones, but God said to him, “You foolish one, tonight your soul is required of you.” In another parable, a rich man feasted every day while Lazarus, covered in sores, lay at his gate. This lesson reads Luke 12 and 16 and sees what Jesus taught about wealth, greed, and indifference to the poor."
+  zh: "无知的财主要盖更大的仓房，另一个财主天天宴乐却不理门口的拉撒路。耶稣怎样讲财富、贪心和对穷人的冷漠。"
+  en: "One rich fool plans bigger barns; another feasts daily while ignoring Lazarus at his gate. What Jesus says about wealth, greed and indifference to the poor."
 unit: jesus-parables
 order: 7
 minutes: 7

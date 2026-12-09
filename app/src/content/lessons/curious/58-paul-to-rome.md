@@ -3,8 +3,8 @@ title:
   zh: "保罗到罗马：风暴、船难和一个敞开的结尾"
   en: "Paul to Rome: storm, shipwreck, and an open ending"
 summary:
-  zh: "保罗一直想去罗马。他最后是作为囚犯去的：在耶路撒冷被捕，受审多次，上告凯撒，坐船时遇上风暴，在米利大岛船破，最后到了罗马。使徒行传结束的时候，保罗在租来的房子里“放胆传讲神国的道……并没有人禁止”。本课读使徒行传最后几章的故事。"
-  en: "Paul had long wanted to go to Rome. In the end he went as a prisoner: arrested in Jerusalem, tried several times, appealing to Caesar, caught in a storm at sea, shipwrecked on Malta, and finally arriving in Rome. Acts ends with Paul in a rented house “preaching God's Kingdom ... without hindrance.” This lesson reads the story of the last chapters of Acts."
+  zh: "保罗以囚犯的身份去罗马，经过风暴和船难，最后在罗马放胆传讲神国的道。使徒行传敞开的结尾。"
+  en: "Paul travels to Rome as a prisoner, through storm and shipwreck, and ends up preaching God's kingdom boldly there. The open ending of Acts."
 unit: story-end
 order: 13
 minutes: 7

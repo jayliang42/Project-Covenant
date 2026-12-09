@@ -3,8 +3,8 @@ title:
   zh: "约珥：蝗灾、撕裂心肠和圣灵浇灌"
   en: "Joel: locusts, torn hearts, and the Spirit poured out"
 summary:
-  zh: "约珥书开头是一场可怕的蝗灾，田里的庄稼被吃光。先知呼召百姓：“你们要撕裂心肠，不撕裂衣服。”神应许把“那些年所吃的”补还给他们，还要“将我的灵浇灌凡有血气的”。五旬节那天，彼得说：“这正是先知约珥所说的。”本课读这卷短短的先知书。"
-  en: "Joel opens with a terrible locust plague that strips the fields bare. The prophet calls the people: “Tear your heart, and not your garments.” God promises to restore “the years that the swarming locust has eaten,” and to “pour out my Spirit on all flesh.” On the day of Pentecost Peter said, “this is what has been spoken through the prophet Joel.” This lesson reads this short prophetic book."
+  zh: "一场可怕的蝗灾后，约珥呼召百姓撕裂心肠归向神，神应许补还失去的年日，又要把灵浇灌凡有血气的。"
+  en: "After a terrible locust plague, Joel calls the people to rend their hearts; God promises to restore lost years and pour out his Spirit on all flesh."
 unit: story-exile
 order: 6
 minutes: 6

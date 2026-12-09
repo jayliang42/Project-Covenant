@@ -3,8 +3,8 @@ title:
   zh: "拿撒勒的约瑟：一个安静顺服的义人"
   en: "Joseph of Nazareth: a quiet, obedient, righteous man"
 summary:
-  zh: "约瑟是马利亚的丈夫，一个拿撒勒的木匠。福音书没有记下他说过的一句话，却记下了他做的事：听说马利亚怀孕，“不愿意明明地羞辱她”；在梦中得到指示，就“起来”照着做；夜里带着孩子和母亲逃往埃及。本课读马太福音 1–2 章和路加福音 2 章，看这位安静的义人怎样在困难中顺服神，保护耶稣。"
-  en: "Joseph was Mary's husband, a carpenter from Nazareth. The Gospels record not a single word he spoke, yet they record what he did: hearing that Mary was pregnant, he was “not willing to make her a public example”; when guided in a dream, he “arose” and obeyed; by night he took the child and his mother and fled to Egypt. This lesson reads Matthew 1-2 and Luke 2 and sees how this quiet, righteous man obeyed God and protected Jesus in hard circumstances."
+  zh: "马利亚的丈夫约瑟没有留下一句话，却在困难中一次次照着神的指示去做，保护耶稣。一个安静顺服的义人。"
+  en: "Mary's husband Joseph left no recorded words, yet again and again obeyed God's guidance in hardship to protect Jesus. A quiet, obedient righteous man."
 unit: jesus-beginning
 order: 4
 minutes: 6

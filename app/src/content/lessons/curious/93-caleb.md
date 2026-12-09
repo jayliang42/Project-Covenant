@@ -3,8 +3,8 @@ title:
   zh: "迦勒：八十五岁还说“求你将这山地给我”"
   en: "Caleb: at eighty-five, still saying “give me this hill country”"
 summary:
-  zh: "十二个探子窥探迦南回来，十个说“我们不能上去”，只有迦勒和约书亚说“我们足能得胜”。神说迦勒“另有一个心志，专一跟从我”。四十五年后，八十五岁的迦勒对约书亚说：“求你将耶和华那日应许我的这山地给我。”本课读民数记 13–14 章和约书亚记 14 章，看一个人怎样一生专心跟从神。"
-  en: "When the twelve spies returned from Canaan, ten said, “We aren't able to go up,” and only Caleb and Joshua said, “we are well able to overcome it!” God said Caleb “had another spirit with him, and has followed me fully.” Forty-five years later, at eighty-five, Caleb told Joshua, “give me this hill country.” This lesson reads Numbers 13-14 and Joshua 14 and sees how one man followed God wholeheartedly all his life."
+  zh: "十二个探子中，迦勒相信神能使他们得胜，四十五年后八十五岁的他还向约书亚要那片山地。一生专心跟从神的人。"
+  en: "Of the twelve spies, Caleb trusted God for victory; forty-five years later, at eighty-five, he asked Joshua for the hill country. A lifetime of wholehearted following."
 unit: story-land
 order: 4
 minutes: 6

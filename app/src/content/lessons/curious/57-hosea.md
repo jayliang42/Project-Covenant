@@ -3,8 +3,8 @@ title:
   zh: "何西阿：不肯放手的爱"
   en: "Hosea: a love that will not let go"
 summary:
-  zh: "何西阿是主前 8 世纪北国以色列的先知。神吩咐他娶歌篾为妻，用他的婚姻来表明以色列怎样离弃神，神又怎样不肯放弃他们。他的孩子起名叫“非我民”，后来神应许要对他们说“你是我的民”。本课读何西阿书里几段动人的话，看神忠实的爱。"
-  en: "Hosea was a prophet to the northern kingdom of Israel in the eighth century BC. God told him to marry Gomer, and his marriage became a picture of how Israel left God and how God would not give them up. One of his children was named “Not my people,” yet God promised one day to say, “You are my people.” This lesson reads some moving passages in Hosea and sees God's faithful love."
+  zh: "先知何西阿娶了不忠的歌篾，用自己的婚姻表明以色列怎样离弃神，神又怎样不肯放手。神忠实的爱。"
+  en: "The prophet Hosea marries the unfaithful Gomer, and his marriage shows how Israel left God and how God would not let go. God's faithful love."
 unit: story-exile
 order: 4
 minutes: 6

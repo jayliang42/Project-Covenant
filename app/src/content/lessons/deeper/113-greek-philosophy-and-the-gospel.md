@@ -3,8 +3,8 @@ title:
   zh: "保罗在雅典：斯多亚派、伊壁鸠鲁派和福音"
   en: "Paul in Athens: Stoics, Epicureans, and the gospel"
 summary:
-  zh: "使徒行传 17 章说，保罗在雅典和“伊壁鸠鲁和斯多亚两门的学士”争论。这两派是什么样的哲学？保罗在亚略巴古的讲论怎样引用希腊诗人的话，又在哪里和他们分道扬镳？本课介绍新约时代两个主要的哲学学派，以及早期基督徒怎样和希腊思想对话。"
-  en: "Acts 17 says that in Athens Paul debated with “Epicurean and Stoic philosophers.” What were these schools? How did Paul's speech on the Areopagus quote Greek poets, and where did it part ways with them? This lesson introduces the two main philosophical schools of the New Testament era and how early Christians engaged with Greek thought."
+  zh: "保罗在雅典遇见斯多亚派和伊壁鸠鲁派的学士。这两派哲学是什么，保罗怎样引用希腊诗人，又在哪里和他们分道扬镳。"
+  en: "In Athens Paul debated Stoic and Epicurean philosophers. What these schools taught, how Paul quoted Greek poets, and where he parted ways with them."
 unit: background-worship
 order: 8
 minutes: 8

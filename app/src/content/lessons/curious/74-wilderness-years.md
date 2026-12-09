@@ -3,8 +3,8 @@ title:
   zh: "旷野四十年：十二个探子和铜蛇"
   en: "Forty years in the wilderness: twelve spies and a bronze serpent"
 summary:
-  zh: "以色列人出了埃及，来到应许之地的边上。摩西派十二个人去窥探，十个人说“我们就如蚱蜢一样”，只有约书亚和迦勒说“有耶和华与我们同在，不要怕他们！”百姓不信，结果在旷野飘流了四十年。后来又发生了火蛇的事，神叫摩西挂起一条铜蛇。本课读民数记里这几段故事，也看耶稣怎样提到那条铜蛇。"
-  en: "After leaving Egypt, Israel reached the edge of the promised land. Moses sent twelve men to spy it out. Ten said, “We were in our own sight as grasshoppers,” while only Joshua and Caleb said, “Yahweh is with us. Don't fear them.” The people did not believe and wandered in the wilderness for forty years. Later came the venomous snakes, and God told Moses to lift up a bronze serpent. This lesson reads these stories in Numbers and how Jesus referred to the bronze serpent."
+  zh: "十个探子说“我们如蚱蜢”，百姓不信，在旷野飘流四十年；后来神叫摩西挂起铜蛇。耶稣也提到那条铜蛇。"
+  en: "Ten spies say they felt like grasshoppers, the people disbelieve and wander forty years; later God has Moses lift up a bronze serpent, which Jesus also mentions."
 unit: story-exodus
 order: 6
 minutes: 7

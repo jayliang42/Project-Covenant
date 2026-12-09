@@ -3,8 +3,8 @@ title:
   zh: "圣经的地理：山地、谷地、湖和沙漠"
   en: "The geography of the Bible: hills, valleys, a lake, and the wilderness"
 summary:
-  zh: "圣经里常说“上耶路撒冷”“下耶利哥”，耶稣在加利利海边教导，以色列人盼望“秋雨春雨”。这些说法都和这片土地的地形、气候有关。本课从西到东、从北到南走一遍圣经的土地，看地理怎样帮助我们读懂经文。"
-  en: "The Bible often speaks of going “up to Jerusalem” and “down to Jericho”; Jesus taught by the Sea of Galilee; Israel longed for “the early rain and the latter rain.” These expressions all reflect the land's terrain and climate. This lesson walks through the land of the Bible from west to east and north to south, to see how geography helps us read the text."
+  zh: "“上耶路撒冷”“下耶利哥”“秋雨春雨”都和这片土地的地形气候有关。走一遍圣经的土地，看地理怎样帮助读经。"
+  en: "Going “up to Jerusalem,” “down to Jericho,” the early and latter rains: these reflect the land's terrain and climate. A tour of Bible lands to help read Scripture."
 unit: background-worship
 order: 1
 minutes: 8

@@ -3,8 +3,8 @@ title:
   zh: "哈巴谷：一个向神抱怨、最后歌唱的先知"
   en: "Habakkuk: a prophet who complained to God and ended up singing"
 summary:
-  zh: "哈巴谷书很特别：书中大部分是先知向神发问。他问：“要到几时呢？”“你为何看着奸恶而不理呢？”神的回答让他更困惑。他站在望楼上等候，听见“义人因信得生”。最后他唱出：“虽然无花果树不发旺……然而，我要因耶和华欢欣。”本课读这卷短短三章的书。"
-  en: "The book of Habakkuk is unusual: much of it is the prophet questioning God. He asks, “How long?” and “Why do you tolerate those who deal treacherously?” God's answer puzzles him even more. He stands at his watchpost and waits, and hears that “the righteous will live by his faith.” At the end he sings, “Though the fig tree doesn't flourish ... yet I will rejoice in Yahweh.” This lesson reads this short three-chapter book."
+  zh: "先知哈巴谷向神发问“要到几时”，在望楼上等候，听见义人因信得生，最后唱出：虽然一无所有，仍要因神喜乐。"
+  en: "Habakkuk asks God how long, waits at his watchpost, hears that the righteous live by faith, and ends singing that he will rejoice in God even with nothing."
 unit: story-exile
 order: 10
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "耶路撒冷会议：外邦人要先守律法吗？"
   en: "The Jerusalem council: must Gentiles keep the law first?"
 summary:
-  zh: "越来越多外邦人信了耶稣。有人说：“你们若不按摩西的规条受割礼，不能得救。”这个问题关系到福音的根本，早期教会为此在耶路撒冷开会。彼得、巴拿巴、保罗和雅各都发了言，最后写了一封让外邦信徒“欢喜”的信。本课读使徒行传 15 章，看早期教会怎样一起处理一个大分歧。"
-  en: "More and more Gentiles were coming to faith in Jesus. Some said, “Unless you are circumcised after the custom of Moses, you can't be saved.” The question went to the heart of the gospel, and the early church met in Jerusalem to address it. Peter, Barnabas, Paul, and James all spoke, and in the end they wrote a letter that made the Gentile believers “rejoice.” This lesson reads Acts 15 and sees how the early church worked through a major disagreement together."
+  zh: "外邦信徒要先守摩西的律法吗？早期教会在耶路撒冷开会，经过讨论作出决定。教会怎样一起处理一个大分歧。"
+  en: "Must Gentile believers keep the law of Moses? The early church met in Jerusalem, debated and decided. How the church handled a major disagreement together."
 unit: church-begins
 order: 12
 minutes: 7

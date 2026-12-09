@@ -3,8 +3,8 @@ title:
   zh: "那鸿：尼尼微的第二个故事"
   en: "Nahum: the second story of Nineveh"
 summary:
-  zh: "约拿书里，尼尼微人悔改，神后悔不降灾。那鸿书却宣告这座“流人血的城”要倾覆。同一座城，为什么有两个不同的结局？两卷书都引用了神向摩西宣告的名：约拿说神“有恩典、有怜悯……不轻易发怒”，那鸿说神“不轻易发怒……万不以有罪的为无罪”。本课把这两卷书放在一起读。"
-  en: "In Jonah, Nineveh repents and God relents from disaster. Nahum, however, announces that this “bloody city” will fall. Why two different outcomes for the same city? Both books echo the name God proclaimed to Moses: Jonah says God is “gracious ... merciful, slow to anger,” while Nahum says God is “slow to anger ... and will by no means leave the guilty unpunished.” This lesson reads the two books together."
+  zh: "约拿书里尼尼微悔改得救，那鸿书却宣告这城要倾覆。同一座城为什么有两个结局？把两卷书放在一起读。"
+  en: "In Jonah, Nineveh repents and is spared; in Nahum, the city is doomed. Why two endings for one city? Reading the books together."
 unit: story-exile
 order: 3
 minutes: 6

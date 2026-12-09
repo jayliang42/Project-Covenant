@@ -3,8 +3,8 @@ title:
   zh: "好撒马利亚人的比喻：谁是我的邻舍？"
   en: "The parable of the Good Samaritan: who is my neighbour?"
 summary:
-  zh: "一个律法师问耶稣：“谁是我的邻舍呢？”耶稣讲了一个故事：一个人在路上被强盗打个半死，祭司和利未人都从旁边过去了，一个撒马利亚人却停下来照顾他。故事讲完，耶稣把问题换了一个方向。本课一段一段地读这个比喻，也介绍历史上的两种读法。"
-  en: "A lawyer asked Jesus, “Who is my neighbor?” Jesus told a story: a man was beaten half dead by robbers on the road, a priest and a Levite passed by on the other side, and a Samaritan stopped to care for him. At the end Jesus turned the question around. This lesson reads the parable step by step and introduces two ways it has been read in history."
+  zh: "一个人被强盗打个半死，祭司和利未人走过去，撒马利亚人停下来照顾他。耶稣怎样把“谁是我的邻舍”的问题翻转过来。"
+  en: "A man is left half dead; a priest and a Levite pass by, and a Samaritan stops to help. How Jesus turns around the question of who my neighbor is."
 unit: jesus-parables
 order: 1
 minutes: 6

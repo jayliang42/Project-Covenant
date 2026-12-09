@@ -3,8 +3,8 @@ title:
   zh: "约伯：一个向神发问的义人"
   en: "Job: a righteous man who questioned God"
 summary:
-  zh: "约伯是一个完全正直、敬畏神的人，却在很短的时间里失去了财产、儿女和健康。他的三个朋友说，一定是他犯了罪。约伯坚持自己无辜，向神发出很多问题。最后神从旋风中对他说话。本课读这卷书的故事，看它怎样面对“好人为什么受苦”。"
-  en: "Job was blameless and upright, a man who feared God, yet in a short time he lost his wealth, his children, and his health. His three friends said he must have sinned. Job insisted he was innocent and poured out questions to God. In the end God spoke to him out of the whirlwind. This lesson reads the book's story and sees how it faces the question of why good people suffer."
+  zh: "义人约伯失去财产、儿女和健康，朋友说他一定犯了罪，他向神发问，最后神从旋风中说话。这卷书怎样面对好人受苦的问题。"
+  en: "Righteous Job loses wealth, children and health; his friends blame his sin, he questions God, and God finally speaks from the whirlwind. How the book faces the suffering of the innocent."
 unit: story-kings
 order: 14
 minutes: 7

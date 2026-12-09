@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：约翰二书和约翰三书"
   en: "Book guide: 2 John and 3 John"
 summary:
-  zh: "约翰二书和约翰三书是新约里最短的两卷书。写信的人自称“长老”。二书提醒“蒙拣选的太太”彼此相爱，也要防备不认耶稣“成了肉身来”的人；三书称赞该犹接待出外传道的弟兄，也批评“好为首”的丢特腓。本课介绍这两封短信的内容、作者和正典的讨论，以及它们对今天教会生活的提醒。"
-  en: "2 John and 3 John are the two shortest books in the New Testament. The writer calls himself “the elder.” 2 John urges “the chosen lady” to love one another and to beware of those who deny that Jesus “came in the flesh”; 3 John commends Gaius for welcoming travelling brothers and criticizes Diotrephes, “who loves to be first.” This lesson introduces the contents of these two short letters, the discussion of authorship and canon, and what they say to church life today."
+  zh: "约翰二书提醒彼此相爱、防备否认道成肉身的人，三书称赞接待传道人的该犹、批评好为首的丢特腓。作者、正典和对今天教会的提醒。"
+  en: "Second John urges love and warns against those who deny the incarnation; Third John praises Gaius' hospitality and rebukes Diotrephes. Authorship, canon and lessons for the church today."
 unit: guides-nt
 order: 20
 minutes: 7

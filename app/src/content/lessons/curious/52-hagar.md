@@ -3,8 +3,8 @@ title:
   zh: "夏甲：看顾人的神"
   en: "Hagar: the God who sees"
 summary:
-  zh: "夏甲是撒拉的埃及使女。撒拉不能生育，就把夏甲给了亚伯拉罕，后来又苦待她，她两次被赶到旷野。在旷野里，神的使者找到她，神听见她和孩子的哭声。她给神起了一个名字：“看顾人的神”。本课读这个常被忽略的故事，看神怎样看见被边缘化的人。"
-  en: "Hagar was Sarah's Egyptian servant. Because Sarah could not have children, she gave Hagar to Abraham, then mistreated her; twice Hagar ended up in the wilderness. There the angel of the Lord found her, and God heard her and her child's cries. She gave God a name: “a God who sees.” This lesson reads this often-overlooked story and sees how God notices those pushed to the margins."
+  zh: "埃及使女夏甲两次被赶到旷野，神的使者找到她，神听见孩子的哭声，她称神为“看顾人的神”。神怎样看见被边缘化的人。"
+  en: "The Egyptian slave Hagar is twice driven into the wilderness; an angel finds her, God hears her child, and she names him the God who sees. How God sees the marginalized."
 unit: story-beginnings
 order: 6
 minutes: 6

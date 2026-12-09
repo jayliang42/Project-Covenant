@@ -3,8 +3,8 @@ title:
   zh: "以西结：被掳之地的异象和枯骨复活"
   en: "Ezekiel: visions in exile and dry bones that live"
 summary:
-  zh: "以西结是一位祭司，和一批犹太人一起被掳到巴比伦。在迦巴鲁河边，他看见了耶和华的荣耀。他说耶和华的荣耀离开了耶路撒冷的圣殿，也说神要亲自寻找他的羊，赐人新心，使枯干的骸骨复活。本课读这卷书里几个有名的异象。"
-  en: "Ezekiel was a priest carried off to Babylon with a group of Judeans. By the river Chebar he saw the glory of Yahweh. He spoke of Yahweh's glory leaving the temple in Jerusalem, and also of God himself seeking his sheep, giving people a new heart, and bringing dry bones to life. This lesson reads several well-known visions in this book."
+  zh: "祭司以西结在被掳之地看见神的荣耀，宣告神要亲自寻找他的羊，赐人新心，使枯骨复活。这卷书里几个有名的异象。"
+  en: "The priest Ezekiel sees God's glory in exile and announces that God will seek his sheep, give new hearts and raise dry bones. Famous visions from the book."
 unit: story-exile
 order: 9
 minutes: 7

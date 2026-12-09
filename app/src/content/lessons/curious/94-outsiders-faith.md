@@ -3,8 +3,8 @@ title:
   zh: "两个外族人的信心：百夫长和迦南妇人"
   en: "The faith of two outsiders: the centurion and the Canaanite woman"
 summary:
-  zh: "一个罗马百夫长对耶稣说：“只要你说一句话，我的仆人就必好了。”耶稣说：“这么大的信心，就是在以色列中，我也没有遇见过。”一个迦南妇人为被鬼附的女儿一再求耶稣，连门徒都想打发她走，耶稣最后说：“妇人，你的信心是大的！”本课读马太福音 8 章和 15 章，看两个不属于以色列的人，怎样用信心来到耶稣面前。"
-  en: "A Roman centurion said to Jesus, “Just say the word, and my servant will be healed.” Jesus said, “I haven't found so great a faith, not even in Israel.” A Canaanite woman pleaded again and again for her demon-possessed daughter, even when the disciples wanted to send her away, and Jesus finally said, “Woman, great is your faith!” This lesson reads Matthew 8 and 15 and sees how two people outside Israel came to Jesus in faith."
+  zh: "罗马百夫长相信耶稣说一句话就够，迦南妇人为女儿一再求耶稣。两个不属于以色列的人，怎样用信心来到耶稣面前。"
+  en: "A Roman centurion trusts that Jesus' word is enough; a Canaanite woman keeps pleading for her daughter. Two outsiders who came to Jesus in faith."
 unit: jesus-works
 order: 14
 minutes: 6

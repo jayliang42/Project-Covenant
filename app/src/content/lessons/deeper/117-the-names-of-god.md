@@ -3,8 +3,8 @@ title:
   zh: "神的名字：神、耶和华、全能者和阿爸父"
   en: "The names of God: Elohim, Yahweh, the Almighty, and Abba"
 summary:
-  zh: "和合本里读到的“神”“耶和华”“主”“全能的神”，在希伯来文里是不同的名字和称呼。神向摩西启示自己的名字，说“我是自有永有的”；犹太人因为敬畏，不念这个名字；耶稣却教门徒称神为“阿爸，父”。本课介绍圣经里神的几个主要名字，以及中英文译本怎样翻译它们。"
-  en: "The words God, Yahweh, Lord, and God Almighty in our Bibles render different names and titles in Hebrew. God revealed his name to Moses as “I AM WHO I AM”; Jews out of reverence do not pronounce it; yet Jesus taught his disciples to call God “Abba, Father.” This lesson introduces the main names of God in the Bible and how Chinese and English translations render them."
+  zh: "神、耶和华、主、全能的神、阿爸父，在原文里是不同的名字和称呼。圣经里神的几个主要名字，以及中英文译本怎样翻译。"
+  en: "God, Yahweh, Lord, God Almighty, Abba Father: different names and titles in the original languages. The main names of God in Scripture and how translations render them."
 unit: doctrine
 order: 10
 minutes: 8

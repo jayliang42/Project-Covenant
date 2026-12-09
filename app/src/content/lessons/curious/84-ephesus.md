@@ -3,8 +3,8 @@ title:
   zh: "以弗所：焚烧邪术书和一场骚乱"
   en: "Ephesus: burning magic books and a riot"
 summary:
-  zh: "以弗所是罗马亚细亚省的大城，城里有古代七大奇迹之一的亚底米神庙。保罗在这里住了两三年，福音传遍了亚细亚。行邪术的人把价值五万块钱的书堆起来烧掉；做亚底米银龛的银匠却担心生意受损，掀起一场骚乱，众人喊了两个小时：“大哉，以弗所人的亚底米啊！”本课读使徒行传 19–20 章，看福音怎样改变一个城市里的人。"
-  en: "Ephesus was a great city in the Roman province of Asia, home to the Temple of Artemis, one of the Seven Wonders of the ancient world. Paul stayed there two to three years, and the gospel spread through all of Asia. People who practised magic piled up books worth fifty thousand pieces of silver and burned them, while silversmiths who made shrines of Artemis feared for their trade and stirred up a riot in which the crowd shouted for two hours, “Great is Artemis of the Ephesians!” This lesson reads Acts 19-20 and sees how the gospel changed people in a city."
+  zh: "福音在以弗所传开，行邪术的人烧掉昂贵的书，银匠却因生意受损掀起骚乱。福音怎样改变一个城市。"
+  en: "In Ephesus the gospel spreads, sorcerers burn costly books, and silversmiths start a riot over lost trade. How the gospel changes a city."
 unit: story-end
 order: 7
 minutes: 7

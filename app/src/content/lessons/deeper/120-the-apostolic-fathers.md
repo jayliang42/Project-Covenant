@@ -3,8 +3,8 @@ title:
   zh: "使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁"
   en: "The generation after the apostles: Clement, Ignatius, Polycarp, and Justin"
 summary:
-  zh: "使徒去世以后，教会怎样继续下去？主后 1 世纪末到 2 世纪中叶，有一批被称为“使徒后教父”的人留下了书信和记录：罗马的革利免、被押往罗马途中写信的伊格纳修、士每拿的坡旅甲，还有护教士游斯丁。本课介绍他们，以及从他们的文字里看到的早期教会生活。"
-  en: "How did the church carry on after the apostles died? From the late first century to the mid-second, a group known as the Apostolic Fathers left letters and records: Clement of Rome, Ignatius who wrote letters while being taken to Rome, Polycarp of Smyrna, and the apologist Justin. This lesson introduces them and what their writings show about early church life."
+  zh: "使徒去世以后，罗马的革利免、伊格纳修、坡旅甲和游斯丁留下了书信和记录。从他们的文字看早期教会的生活。"
+  en: "After the apostles, Clement of Rome, Ignatius, Polycarp and Justin left letters and writings. What they reveal about early church life."
 unit: church-history
 order: 2
 minutes: 8

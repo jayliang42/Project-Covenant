@@ -3,8 +3,8 @@ title:
   zh: "奥古斯丁：《忏悔录》和《上帝之城》"
   en: "Augustine: the Confessions and the City of God"
 summary:
-  zh: "奥古斯丁是北非人，年轻时追求名利，信过摩尼教，后来在米兰读到罗马书 13 章而归信基督，成了希波的主教。他的《忏悔录》是一本写给神的自传，《上帝之城》是在罗马城被攻破以后写的。天主教和新教都把他看作重要的教父。本课介绍他的一生、这两本书，以及他对后世的影响。"
-  en: "Augustine was a North African who chased success as a young man and followed the Manichaeans, then turned to Christ in Milan after reading Romans 13 and became bishop of Hippo. His Confessions is an autobiography addressed to God, and the City of God was written after Rome was sacked. Catholics and Protestants both regard him as a major church father. This lesson introduces his life, these two books, and his influence."
+  zh: "北非人奥古斯丁年轻时追求名利，读到罗马书 13 章归信基督，写了《忏悔录》和《上帝之城》。他的一生和影响。"
+  en: "Augustine of North Africa chased success in youth, came to faith reading Romans 13, and wrote the Confessions and The City of God. His life and influence."
 unit: church-history
 order: 13
 minutes: 8

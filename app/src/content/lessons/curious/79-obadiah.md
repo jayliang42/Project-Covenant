@@ -3,8 +3,8 @@ title:
   zh: "俄巴底亚：兄弟遭难的日子"
   en: "Obadiah: the day of a brother's disaster"
 summary:
-  zh: "俄巴底亚书是旧约最短的一卷书，只有一章，讲的是以东。以东人是以扫的后代，以色列人是雅各的后代，两国本是兄弟。可是耶路撒冷遭难的时候，以东人站在一旁看热闹，甚至趁火打劫。先知说：“你兄弟遭难的日子，你不当瞪眼看着。”本课读这卷短书，看骄傲、旁观和幸灾乐祸。"
-  en: "Obadiah is the shortest book in the Old Testament, a single chapter about Edom. The Edomites descended from Esau and the Israelites from Jacob, so the two nations were brothers. Yet when Jerusalem fell, Edom stood by and watched, even joining in the plunder. The prophet says, “don't look down on your brother in the day of his disaster.” This lesson reads this short book on pride, standing by, and gloating."
+  zh: "兄弟之国以色列遭难时，以东站在一旁看热闹，甚至趁火打劫。旧约最短的一卷书谈骄傲、旁观和幸灾乐祸。"
+  en: "When its brother nation Israel suffered, Edom stood by watching and even looted. The Old Testament's shortest book on pride, indifference and gloating."
 unit: story-exile
 order: 8
 minutes: 5

@@ -3,8 +3,8 @@ title:
   zh: "形像主线：从“照着神的形像”到“变成主的形状”"
   en: "The image thread: from “in God's image” to “transformed into the same image”"
 summary:
-  zh: "创世记说神照着自己的形像造人。后来以色列被禁止为神造任何形像，新约却说基督“是那不能看见之神的像”，又说信徒正在“变成主的形状”。本课沿着“形像”这条线读整本圣经，也介绍古代近东的背景和神学家的几种理解。"
-  en: "Genesis says God made humankind in his own image. Later Israel was forbidden to make any image of God, yet the New Testament says Christ “is the image of the invisible God” and that believers are being “transformed into the same image.” This lesson follows the thread of the “image” through the whole Bible, with its ancient Near Eastern background and several ways theologians have understood it."
+  zh: "神照着自己的形像造人，又禁止为他造像；新约说基督是神的像，信徒正在变成主的形状。沿着“形像”读整本圣经。"
+  en: "God made humans in his image yet forbade images of himself; the New Testament calls Christ the image of God, into which believers are being transformed. Tracing the image theme through Scripture."
 unit: images-1
 order: 1
 minutes: 8

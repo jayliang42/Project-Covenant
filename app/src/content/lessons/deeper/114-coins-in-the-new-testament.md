@@ -3,8 +3,8 @@ title:
   zh: "新约里的钱：一钱银子、他连得和寡妇的两个小钱"
   en: "Money in the New Testament: the denarius, the talent, and the widow's two coins"
 summary:
-  zh: "耶稣的比喻和故事里常提到钱：葡萄园工人一天“一钱银子”，欠债的仆人欠了“一千万银子”，穷寡妇投了“两个小钱”。和合本把原文的钱币换成了中国人熟悉的“钱”“两”，读起来顺口，却容易看不出原来的数目。本课介绍新约里常见的几种钱币，以及知道它们的价值以后，几个比喻会读出什么新的意思。"
-  en: "Jesus' parables and stories often mention money: vineyard workers paid “a denarius a day,” a servant who owed “ten thousand talents,” a poor widow who gave “two small coins.” The Chinese Union Version renders these coins in traditional Chinese units, which reads smoothly but can hide the original amounts. This lesson introduces the common coins of the New Testament and shows what several parables gain once we know their value."
+  zh: "一钱银子、一千万银子、两个小钱：和合本换成了中文的钱币说法。认识新约常见的钱币，几个比喻会读出新的意思。"
+  en: "A denarius, ten thousand talents, two small coins: the Chinese Union Version renders them in Chinese terms. Knowing the actual coins brings out new meaning in several parables."
 unit: background-worship
 order: 9
 minutes: 7

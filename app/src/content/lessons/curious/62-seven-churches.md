@@ -3,8 +3,8 @@ title:
   zh: "启示录里的七封信：写给七个教会"
   en: "The seven letters of Revelation: to seven churches"
 summary:
-  zh: "启示录开头，复活的耶稣让约翰写信给七个教会：以弗所、士每拿、别迦摩、推雅推喇、撒狄、非拉铁非和老底嘉。这些教会在当时说希腊话的安纳托利亚，也就是今天的土耳其境内。有的教会被称赞，有的被责备，每封信都说“圣灵向众教会所说的话，凡有耳的，就应当听”。本课一封一封地读这七封信。"
-  en: "At the start of Revelation the risen Jesus tells John to write to seven churches: Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea. They were in Greek-speaking Anatolia, within today's Turkey. Some are praised and some rebuked, and every letter says, “He who has an ear, let him hear what the Spirit says to the assemblies.” This lesson reads the seven letters one by one."
+  zh: "启示录开头，复活的耶稣写信给小亚细亚的七个教会，有称赞也有责备。一封一封地读。"
+  en: "At the start of Revelation the risen Jesus writes to seven churches in Asia Minor, with praise and rebuke. A letter-by-letter reading."
 unit: story-end
 order: 15
 minutes: 7

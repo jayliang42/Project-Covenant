@@ -3,8 +3,8 @@ title:
   zh: "约沙法：“我们的眼目单仰望你”"
   en: "Jehoshaphat: “our eyes are on you”"
 summary:
-  zh: "约沙法是犹大的王，和以利亚同一个时代。他派人带着律法书走遍各城教导百姓，也设立审判官，吩咐他们敬畏神。大军来攻打的时候，他害怕了，却带领全国禁食祷告：“我们也不知道怎样行，我们的眼目单仰望你。”他还派歌唱的人走在军前赞美神。本课读历代志下 17–20 章，看一位不完美的王怎样在危难中倚靠神。"
-  en: "Jehoshaphat was king of Judah in the time of Elijah. He sent men with the book of the law to teach the people in every town, and he appointed judges and charged them to fear God. When a great army came against him, he was afraid, yet he led the nation in fasting and prayer: “We don't know what to do, but our eyes are on you.” He even sent singers ahead of the army to praise God. This lesson reads 2 Chronicles 17-20 and sees how an imperfect king relied on God in a crisis."
+  zh: "约沙法王派人教导律法，大军来攻时带领全国禁食祷告，说眼目单仰望神，又派歌唱的人走在军前。一位不完美的王怎样在危难中倚靠神。"
+  en: "King Jehoshaphat sent teachers of the law, and when armies came he led a national fast, looking to God alone, with singers at the front. How an imperfect king trusted God in crisis."
 unit: story-divided
 order: 4
 minutes: 6

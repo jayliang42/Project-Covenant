@@ -3,8 +3,8 @@ title:
   zh: "西番雅：耶和华的大日和因你欢呼的神"
   en: "Zephaniah: the great day of Yahweh and the God who sings over you"
 summary:
-  zh: "西番雅在约西亚王的时候说预言。他警告那些心里说“耶和华必不降福，也不降祸”的人，宣告“耶和华的大日临近”。他呼召谦卑人“寻求公义谦卑”。书的最后却是一首喜乐的歌：神在你中间，“必因你欢欣喜乐……且因你喜乐而欢呼”。本课读这卷三章的小先知书。"
-  en: "Zephaniah prophesied in the days of King Josiah. He warned those who said in their hearts, “Yahweh will not do good, neither will he do evil,” and announced that “The great day of Yahweh is near.” He called the humble to “Seek righteousness. Seek humility.” Yet the book ends with a song of joy: God is among you, and “He will rejoice over you with singing.” This lesson reads this three-chapter minor prophet."
+  zh: "西番雅警告以为神不会做什么的人，宣告耶和华的大日临近，书的最后却是神因他的百姓欢呼的喜乐之歌。"
+  en: "Zephaniah warns those who think God will do nothing and announces the great day of the Lord, yet ends with a song of God rejoicing over his people."
 unit: story-exile
 order: 1
 minutes: 6

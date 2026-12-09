@@ -3,8 +3,8 @@ title:
   zh: "亚比该：拦阻大卫报仇的聪明妇人"
   en: "Abigail: the wise woman who stopped David's revenge"
 summary:
-  zh: "大卫还在逃避扫罗的时候，派人向富户拿八要一点食物，拿八却羞辱他们。大卫大怒，带着四百人要去报仇。拿八的妻子亚比该急忙带着饼、酒和羊去迎接大卫，俯伏在他脚前求情。大卫说：“你今日拦阻我亲手报仇、流人的血。”本课读撒母耳记上 25 章，看怒气、智慧和使人和睦的勇气。"
-  en: "While David was still fleeing from Saul, he sent men to ask a wealthy man named Nabal for some food, but Nabal insulted them. David was furious and set out with four hundred men for revenge. Nabal's wife Abigail hurried to meet David with bread, wine, and sheep, and fell at his feet to plead. David said, “you have kept me today from blood guiltiness, and from avenging myself with my own hand.” This lesson reads 1 Samuel 25 and looks at anger, wisdom, and the courage to make peace."
+  zh: "拿八羞辱大卫的人，大卫要去报仇，拿八的妻子亚比该带着礼物迎上去求情，拦住了他。怒气、智慧和使人和睦的勇气。"
+  en: "Nabal insults David's men and David sets out for revenge, but Nabal's wife Abigail meets him with gifts and pleads, stopping him. Anger, wisdom and the courage to make peace."
 unit: story-kings
 order: 6
 minutes: 6

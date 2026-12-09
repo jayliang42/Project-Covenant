@@ -3,8 +3,8 @@ title:
   zh: "牧人主线：从“耶和华是我的牧者”到“好牧人”"
   en: "The shepherd thread: from “Yahweh is my shepherd” to “the good shepherd”"
 summary:
-  zh: "牧人和羊群的图画贯穿整本圣经：雅各说神“一生牧养我”，大卫从放羊的少年成为以色列的王，诗篇 23 篇说“耶和华是我的牧者”，以西结书责备只牧养自己的牧人，耶稣说“我是好牧人”，启示录说宝座中的羔羊要牧养他的百姓。本课沿着这条线读整本圣经，也谈它对今天教会里“牧养”的意义。"
-  en: "The picture of a shepherd and his flock runs through the whole Bible: Jacob speaks of the God “who has fed me all my life long,” David goes from shepherd boy to king of Israel, Psalm 23 says “Yahweh is my shepherd,” Ezekiel rebukes shepherds who feed only themselves, Jesus says “I am the good shepherd,” and Revelation says the Lamb on the throne will shepherd his people. This lesson follows the thread through the whole Bible and asks what it means for pastoral care in the church today."
+  zh: "从雅各、大卫、诗篇 23 篇到以西结书和“我是好牧人”，牧人的图画贯穿整本圣经。这条线对今天教会的牧养有什么意义。"
+  en: "From Jacob and David to Psalm 23, Ezekiel and “I am the good shepherd,” the image of the shepherd runs through Scripture. What it means for pastoral care today."
 unit: whole-bible
 order: 8
 minutes: 8

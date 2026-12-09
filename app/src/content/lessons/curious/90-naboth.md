@@ -3,8 +3,8 @@ title:
   zh: "拿伯的葡萄园：贪心、假见证和神的公义"
   en: "Naboth's vineyard: greed, false witness, and God's justice"
 summary:
-  zh: "亚哈王想要邻居拿伯的葡萄园，拿伯却说：“我敬畏耶和华，万不敢将我先人留下的产业给你。”亚哈闷闷不乐，王后耶洗别就找人作假见证，害死了拿伯。神差以利亚去对亚哈说：“你杀了人，又得他的产业吗？”本课读列王纪上 21 章，看贪心怎样一步步变成罪，以及神怎样为无力自辩的人伸冤，又怎样回应人的悔改。"
-  en: "King Ahab wanted his neighbour Naboth's vineyard, but Naboth said, “May Yahweh forbid me, that I should give the inheritance of my fathers to you!” Ahab sulked, and Queen Jezebel arranged false witnesses to have Naboth killed. God sent Elijah to tell Ahab, “Have you killed and also taken possession?” This lesson reads 1 Kings 21 and sees how covetousness grows step by step into sin, how God defends those who cannot defend themselves, and how he responds to repentance."
+  zh: "亚哈王想要拿伯的葡萄园，耶洗别用假见证害死了拿伯，神差以利亚去责备亚哈。贪心怎样变成罪，神怎样为无力自辩的人伸冤。"
+  en: "King Ahab covets Naboth's vineyard; Jezebel has Naboth killed by false witnesses, and God sends Elijah to confront Ahab. How greed turns into crime, and how God defends the defenseless."
 unit: story-divided
 order: 3
 minutes: 6

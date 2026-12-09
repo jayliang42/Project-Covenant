@@ -3,8 +3,8 @@ title:
   zh: "圣经里的长度和容量：肘、里和伊法"
   en: "Measures in the Bible: cubits, stadia, and ephahs"
 summary:
-  zh: "方舟“长三百肘”，歌利亚“身高六肘零一虎口”，以马忤斯“离耶路撒冷约有二十五里”。圣经里的度量单位和今天的不一样，和合本有时保留原来的单位，有时换成中国的“里”。本课介绍肘、斯塔迪（和合本译作“里”）、伊法等常见单位，以及知道它们的大小以后，读经时会注意到什么。"
-  en: "Noah's ark was “three hundred cubits” long, Goliath was “six cubits and a span” tall, and Emmaus was “sixty stadia” from Jerusalem. Biblical units differ from today's, and the Chinese Union Version sometimes keeps the original unit and sometimes converts it into the Chinese li. This lesson introduces the cubit, the stadion, the ephah, and other common units, and what we notice once we know their size."
+  zh: "肘、斯塔迪、伊法等圣经里的度量单位，和合本有时保留，有时换成“里”。知道它们的大小，读经时会注意到什么。"
+  en: "Cubits, stadia, ephahs: the Chinese Union Version sometimes keeps biblical units and sometimes converts them. What knowing their size helps you notice."
 unit: background-worship
 order: 11
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "彼得和哥尼流：神不偏待人"
   en: "Peter and Cornelius: God shows no favouritism"
 summary:
-  zh: "彼得在房顶上祷告，看见天上降下一块大布，里面有各样不洁净的动物，有声音说：“神所洁净的，你不可当作俗物。”同时，罗马百夫长哥尼流在异象中被吩咐去请彼得。彼得进了外邦人的家，讲耶稣，圣灵就降在听道的人身上。彼得说：“我真看出神是不偏待人。”本课读使徒行传 10–11 章，看福音怎样跨过一道很深的墙。"
-  en: "Praying on a rooftop, Peter saw a great sheet let down from heaven, full of unclean animals, and a voice said, “What God has cleansed, you must not call unclean.” Meanwhile the Roman centurion Cornelius was told in a vision to send for Peter. Peter entered a Gentile's home and spoke about Jesus, and the Holy Spirit fell on those who listened. Peter said, “God doesn't show favoritism.” This lesson reads Acts 10-11 and sees how the gospel crossed a deep dividing wall."
+  zh: "彼得在异象中学到神所洁净的不可当作俗物，就进了罗马百夫长哥尼流的家，圣灵降在外邦人身上。福音跨过一道很深的墙。"
+  en: "Through a vision Peter learns not to call unclean what God has cleansed; he enters the house of the centurion Cornelius, and the Spirit falls on Gentiles. The gospel crosses a deep divide."
 unit: church-begins
 order: 6
 minutes: 7
