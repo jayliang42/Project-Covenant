@@ -3,8 +3,8 @@ title:
   zh: "读但以理书 3 章：即或不然"
   en: "Reading Daniel 3: but if not"
 summary:
-  zh: "但以理书 3 章讲尼布甲尼撒王立了一个金像，命令众人下拜。沙得拉、米煞、亚伯尼歌不肯拜，王要把他们扔进烈火的窑中。他们回答：“我们所事奉的神能将我们从烈火的窑中救出来……即或不然，王啊，你当知道我们决不事奉你的神。”王看见火中有四个人在行走，三人毫发无伤地出来了。本课一段一段地读这一章。"
-  en: "Daniel 3 tells how King Nebuchadnezzar set up a golden image and commanded everyone to bow down. Shadrach, Meshach, and Abednego refused, and the king threatened to throw them into a burning furnace. They answered, “our God whom we serve is able to deliver us from the burning fiery furnace ... But if not, let it be known to you, O king, that we will not serve your gods.” The king saw four men walking in the fire, and the three came out unharmed. This lesson reads the chapter section by section."
+  zh: "但以理书 3 章讲尼布甲尼撒王立了一个金像，命令众人下拜。沙得拉、米煞、亚伯尼歌不肯拜，王要把他们扔进烈火的窑中。他们回答：“我们所事奉的神能将我们从烈火的窑中救出来……即或不然，王啊，你当知道我们决不事奉你的神。”王看见火中有四个人在行走，三人毫发无伤地出来了。"
+  en: "Daniel 3 tells how King Nebuchadnezzar set up a golden image and commanded everyone to bow down. Shadrach, Meshach, and Abednego refused, and the king threatened to throw them into a burning furnace. They answered, “our God whom we serve is able to deliver us from the burning fiery furnace ... But if not, let it be known to you, O king, that we will not serve your gods.” The king saw four men walking in the fire, and the three came out unharmed."
 unit: read-prophets
 order: 12
 minutes: 7
@@ -22,30 +22,51 @@ scripture:
     text:
       zh: "王说：“看哪，我见有四个人，并没有捆绑，在火中游行，也没有受伤；那第四个的相貌好像神子。”"
       en: "He answered, “Look, I see four men loose, walking in the middle of the fire, and they are unharmed. The appearance of the fourth is like a son of the gods.”"
+before: { zh: "但以理书 1–6 章是但以理和三个朋友在巴比伦和波斯宫廷里的故事，7–12 章是异象。这些故事显出：在外邦的权势下，神的百姓怎样保持忠心，神又怎样掌管列国。第 3 章是沙得拉、米煞、亚伯尼歌的故事。全章四段：1–7 节立金像，8–18 节被控告和回答，19–27 节火窑，28–30 节王的反应。读的时候留意三个人回答王的话（16–18 节）：他们相信神能救，也准备好神不救。", en: "Daniel 1–6 tells stories of Daniel and his three friends in the Babylonian and Persian courts, and chapters 7–12 record visions. The stories show how God's people stay faithful under foreign powers, and how God rules over the nations. Chapter 3 tells the story of Shadrach, Meshach and Abednego. There are four parts: the golden image in verses 1–7, accusation and answer in verses 8–18, the furnace in verses 19–27, and the king's response in verses 28–30. Notice the three men's answer (verses 16–18): they believe God can save them, and they are ready if he does not." }
+study:
+  observe:
+    - { zh: "三个人对王说了什么（16–18 节）？", en: "What did the three men say to the king (verses 16–18)?" }
+    - { zh: "王往火窑里看，看见了什么（25 节）？", en: "What did the king see when he looked into the furnace (verse 25)?" }
+  interpret:
+    - { zh: "“即或不然”（18 节）显出怎样的信心？", en: "What kind of faith does “But if not” (verse 18) show?" }
+    - { zh: "火窑中的第四个人是谁？经文怎样描写他？", en: "Who is the fourth man in the furnace? How does the text describe him?" }
+  apply:
+    - { zh: "你在什么事上会被要求“随大流”而违背信仰？", en: "Where might you be pressured to go along with the crowd against your faith?" }
+    - { zh: "如果神没有照你期待的方式拯救你，你还会信靠他吗？", en: "If God does not rescue you the way you hope, will you still trust him?" }
+hard:
+  q: { zh: "神救了这三个人，可是历史上许多忠心的人殉道了，神没有救他们。这怎样理解？", en: "God rescued these three, yet many faithful people in history were martyred without rescue. How is this understood?" }
+  a: { zh: "三个人自己的话已经预备了这个可能：“即或不然”。他们的忠心不建立在必然得救上。希伯来书 11:33-38 同时记下“灭了烈火的猛势”的人和“被锯锯死”的人，两者都因信得了美好的证据。许多基督徒从这里得到安慰：神与受苦的人同在（像火中的第四个人），最终的拯救是复活（但 12:2）。这仍然是一个需要带着信心和疑问来思考的问题。", en: "The three men's own words anticipate this: “But if not.” Their loyalty did not rest on certain rescue. Hebrews 11:33-38 lists both those who “quenched the power of fire” and those who “were sawn apart,” all commended for their faith. Many Christians take comfort that God is with those who suffer (like the fourth man in the fire), and that the final deliverance is resurrection (Daniel 12:2). The question still calls for reflection with both faith and questions." }
 reflect:
   - { zh: "“即或不然”的信心，是相信神能救，也愿意在他不照我们所想的去做时仍然信靠他。你在哪件事上需要这样的信心？", en: "“But if not” faith trusts that God is able to save, and keeps trusting him when he does not act as we hoped. Where do you need that kind of faith?" }
   - { zh: "三个朋友一起站立。在信仰路上，有谁和你站在一起？你可以怎样陪伴别人？", en: "The three friends stood together. Who stands with you in your faith? How could you stand with someone else?" }
 check:
-  - q: { zh: "沙得拉、米煞、亚伯尼歌为什么被扔进火窑？", en: "Why were Shadrach, Meshach, and Abednego thrown into the furnace?" }
+  - q: { zh: "尼布甲尼撒王立了什么？", en: "What did King Nebuchadnezzar set up?" }
     options:
-      - { zh: "他们不肯敬拜王所立的金像", en: "They refused to worship the king's golden image" }
-      - { zh: "他们偷了王的东西", en: "They stole from the king" }
-      - { zh: "他们想推翻王", en: "They tried to overthrow the king" }
+      - { zh: "一个金像", en: "A golden image" }
+      - { zh: "一座城", en: "A city" }
+      - { zh: "一座坛", en: "An altar" }
     answer: 0
-    explain: { zh: "见但以理书 3:12-18。", en: "See Daniel 3:12-18." }
-  - q: { zh: "王往火窑里看，看见了什么？", en: "What did the king see when he looked into the furnace?" }
+    explain: { zh: "见但以理书 3:1。", en: "See Daniel 3:1." }
+  - q: { zh: "王在火窑里看见几个人？", en: "How many men did the king see in the furnace?" }
     options:
-      - { zh: "四个人在火中行走，没有受伤", en: "Four men walking in the fire, unharmed" }
-      - { zh: "窑里空无一人", en: "No one in the furnace" }
-      - { zh: "三个人都被烧伤了", en: "All three men badly burned" }
+      - { zh: "四个", en: "Four" }
+      - { zh: "三个", en: "Three" }
+      - { zh: "七个", en: "Seven" }
     answer: 0
-    explain: { zh: "见但以理书 3:24-25。", en: "See Daniel 3:24-25." }
+    explain: { zh: "见但以理书 3:25。", en: "See Daniel 3:25." }
+  - q: { zh: "三个人出火窑时，他们的头发怎样？", en: "What about the men's hair when they came out of the furnace?" }
+    options:
+      - { zh: "没有烧焦", en: "Not singed" }
+      - { zh: "全烧光了", en: "Completely burned" }
+      - { zh: "变白了", en: "Turned white" }
+    answer: 0
+    explain: { zh: "见但以理书 3:27。", en: "See Daniel 3:27." }
 ---
 
 ## 金像和王的命令 | The golden image and the king's command
 
-尼布甲尼撒王在巴比伦立了一个金像，命令各族的人听见乐器的声音就要俯伏敬拜，不拜的人要扔在烈火的窑中（但 3:1-6）。沙得拉、米煞、亚伯尼歌是和但以理一起被掳到巴比伦的犹太青年，在巴比伦省做官（但 1:6-7; 2:49）。有人向王告发，说他们不敬拜金像（但 3:12）。“但以理：在异乡忠心的人”一课讲了他们的背景，“逐卷导读：但以理书”一课介绍了这卷书，“读以西结书 37 章：这些骸骨能复活吗？”一课读了同一时期的另一位先知。<br>
-King Nebuchadnezzar set up a golden image in Babylon and commanded people of every nation to fall down and worship it when they heard the music; whoever refused would be thrown into a burning furnace (Daniel 3:1-6). Shadrach, Meshach, and Abednego were young Jews taken to Babylon along with Daniel, and they served as officials in the province of Babylon (Daniel 1:6-7; 2:49). Some men reported to the king that they would not worship the image (Daniel 3:12). The lesson on Daniel gives their background, the book guide to Daniel introduces the book, and the lesson on Ezekiel 37 reads another prophet of the same period.
+尼布甲尼撒王在巴比伦立了一个金像，命令各族的人听见乐器的声音就要俯伏敬拜，不拜的人要扔在烈火的窑中（但 3:1-6）。沙得拉、米煞、亚伯尼歌是和但以理一起被掳到巴比伦的犹太青年，在巴比伦省做官（但 1:6-7; 2:49）。有人向王告发，说他们不敬拜金像（但 3:12）。“但以理：在异乡忠心的人”一课讲了他们的背景，“逐卷导读：但以理书”一课介绍了这卷书，<br>
+King Nebuchadnezzar set up a golden image in Babylon and commanded people of every nation to fall down and worship it when they heard the music; whoever refused would be thrown into a burning furnace (Daniel 3:1-6). Shadrach, Meshach, and Abednego were young Jews taken to Babylon along with Daniel, and they served as officials in the province of Babylon (Daniel 1:6-7; 2:49). Some men reported to the king that they would not worship the image (Daniel 3:12).
 
 ## 有何神能救你们？ | Who is that god that will deliver you?
 
@@ -64,5 +85,5 @@ The king ordered the furnace heated seven times hotter than usual, and had them 
 
 ## 连火燎的气味也没有 | Not even the smell of fire
 
-他们出来的时候，“头发也没有烧焦，衣裳也没有变色，并没有火燎的气味”（但 3:27）。王称颂他们的神，说“没有别神能这样施行拯救”（但 3:29）。这个故事给受压力的信徒盼望。同时也要记得，圣经并不要求人主动寻求受苦；在可以的时候，寻求安全、保护自己和家人也是对的。“因为信仰被人取笑的时候”一课谈了在压力下持守信仰，“读但以理书 6 章：狮子坑里的但以理”一课接着读下去。<br>
-When they came out, “The hair of their head wasn’t singed. Their pants weren’t changed, the smell of fire wasn’t even on them” (Daniel 3:27). The king praised their God, saying “there is no other god who is able to deliver like this” (Daniel 3:29). The story gives hope to believers under pressure. At the same time, Scripture does not ask anyone to seek out suffering; when possible, seeking safety and protecting oneself and one's family is right. The lesson on being mocked for your faith discusses holding on to faith under pressure, and the lesson on Daniel 6 reads on.
+他们出来的时候，“头发也没有烧焦，衣裳也没有变色，并没有火燎的气味”（但 3:27）。王称颂他们的神，说“没有别神能这样施行拯救”（但 3:29）。这个故事给受压力的信徒盼望。同时也要记得，圣经并不要求人主动寻求受苦；在可以的时候，寻求安全、保护自己和家人也是对的。“因为信仰被人取笑的时候”一课谈了在压力下持守信仰，<br>
+When they came out, “The hair of their head wasn’t singed. Their pants weren’t changed, the smell of fire wasn’t even on them” (Daniel 3:27). The king praised their God, saying “there is no other god who is able to deliver like this” (Daniel 3:29). The story gives hope to believers under pressure. At the same time, Scripture does not ask anyone to seek out suffering; when possible, seeking safety and protecting oneself and one's family is right.

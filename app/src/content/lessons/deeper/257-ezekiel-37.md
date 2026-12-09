@@ -3,8 +3,8 @@ title:
   zh: "读以西结书 37 章：这些骸骨能复活吗？"
   en: "Reading Ezekiel 37: can these bones live?"
 summary:
-  zh: "以西结在被掳之地看见一个异象：一个满了枯干骸骨的平原。神问他：“人子啊，这些骸骨能复活吗？”他照神的吩咐说预言，骸骨就联络起来，气息进入，便活了。神说，这些骸骨就是失去指望的以色列全家，他要开他们的坟墓，将他的灵放在他们里面。本课一段一段地读这一章，也看它和新约的关系。"
-  en: "In exile Ezekiel saw a vision: a valley full of dry bones. God asked him, “Son of man, can these bones live?” He prophesied as God commanded, the bones came together, breath entered them, and they lived. God said these bones were the whole house of Israel, who had lost hope, and that he would open their graves and put his Spirit within them. This lesson reads the chapter section by section and looks at its links to the New Testament."
+  zh: "以西结在被掳之地看见一个异象：一个满了枯干骸骨的平原。神问他：“人子啊，这些骸骨能复活吗？”他照神的吩咐说预言，骸骨就联络起来，气息进入，便活了。神说，这些骸骨就是失去指望的以色列全家，他要开他们的坟墓，将他的灵放在他们里面。"
+  en: "In exile Ezekiel saw a vision: a valley full of dry bones. God asked him, “Son of man, can these bones live?” He prophesied as God commanded, the bones came together, breath entered them, and they lived. God said these bones were the whole house of Israel, who had lost hope, and that he would open their graves and put his Spirit within them."
 unit: read-prophets
 order: 10
 minutes: 7
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "我也要赐给你们一个新心，将新灵放在你们里面，又从你们的肉体中除掉石心，赐给你们肉心。我必将我的灵放在你们里面，使你们顺从我的律例，谨守遵行我的典章。"
       en: "I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh. I will put my Spirit within you, and cause you to walk in my statutes. You will keep my ordinances and do them."
+before: { zh: "以西结是祭司，主前 597 年和约雅斤王一同被掳到巴比伦，在被掳的人中作先知。耶路撒冷陷落（主前 586 年，33 章）以前，他多讲审判；陷落以后，多讲复兴的盼望。第 37 章紧接着 36 章“新灵”的应许。全章两段：1–14 节枯骨的异象，15–28 节两根杖合而为一，象征南北国重新合一。希伯来文的“灵”“风”“气息”是同一个字，读 1–14 节时留意这个字出现了多少次。", en: "Ezekiel was a priest taken to Babylon with King Jehoiachin in 597 BC, and he prophesied among the exiles. Before Jerusalem fell (586 BC, chapter 33) he mostly spoke of judgment; afterward, mostly of hope and restoration. Chapter 37 follows the promise of a new spirit in chapter 36. There are two parts: the vision of dry bones in verses 1–14, and two sticks joined into one in verses 15–28, symbolizing the reunion of the northern and southern kingdoms. In Hebrew, “spirit,” “wind” and “breath” are one word; count how often it appears in verses 1–14." }
+study:
+  observe:
+    - { zh: "骸骨复活经过了哪两个阶段（7–10 节）？", en: "In what two stages did the bones come to life (verses 7–10)?" }
+    - { zh: "神说这些骸骨代表谁？他们说了什么（11 节）？", en: "Whom do the bones represent, and what were they saying (verse 11)?" }
+  interpret:
+    - { zh: "以西结回答“主耶和华啊，你是知道的”（3 节），这个回答显出什么态度？", en: "What attitude does Ezekiel's answer, “Lord Yahweh, you know” (verse 3), show?" }
+    - { zh: "第一次讲道后骸骨有了筋肉却没有气息（8 节），为什么还需要第二次？", en: "After the first prophecy the bones had flesh but no breath (verse 8). Why was a second needed?" }
+  apply:
+    - { zh: "你生活里有没有一个看起来“绝了指望”的地方？", en: "Is there an area of your life where hope seems cut off?" }
+    - { zh: "你认识的人中，有谁好像“枯骨”？你可以怎样为他们祷告？", en: "Is someone you know like dry bones? How could you pray for them?" }
+hard:
+  q: { zh: "这个异象是讲以色列民族的复兴，还是讲个人的复活？", en: "Is this vision about Israel's national restoration or personal resurrection?" }
+  a: { zh: "经文自己解释说，骸骨是“以色列全家”，开坟墓是带他们回到以色列地（12 节），所以首先是民族复兴的比喻。同时，许多犹太和基督徒解经者认为，这个图画也指向将来身体的复活（参 但 12:2），神有能力使死人复活。基督徒常把这段和圣灵赐生命（约 6:63；罗 8:11）连在一起读。不同层面的读法可以一起成立。", en: "The text explains itself: the bones are “the whole house of Israel,” and opening the graves means bringing them back to the land (verse 12), so it is first a picture of national restoration. Many Jewish and Christian interpreters also see it pointing to future bodily resurrection (compare Daniel 12:2), since God has power to raise the dead. Christians often read it alongside the Spirit giving life (John 6:63; Romans 8:11). These layers of reading can hold together." }
 reflect:
   - { zh: "以色列人说：“我们的指望失去了。”你生活里有没有一处，让你觉得已经没有指望？把它带到神面前。", en: "The Israelites said, “our hope is lost.” Is there a place in your life that feels beyond hope? Bring it to God." }
   - { zh: "骸骨先联络起来、长了肉，却“还没有气息”。你的信仰生活里，有没有只有外形、缺少生命的地方？", en: "The bones came together and grew flesh, but “there was no breath in them.” Is there any part of your life of faith that has form but lacks life?" }
 check:
-  - q: { zh: "神问以西结“这些骸骨能复活吗”，他怎样回答？", en: "When God asked, “Can these bones live?” how did Ezekiel answer?" }
+  - q: { zh: "以西结在异象中看见平原遍满什么？", en: "What filled the valley in Ezekiel's vision?" }
     options:
-      - { zh: "“主耶和华啊，你是知道的。”", en: "“Lord Yahweh, you know.”" }
-      - { zh: "“绝对不能。”", en: "“Certainly not.”" }
-      - { zh: "“我可以让它们复活。”", en: "“I can make them live.”" }
+      - { zh: "骸骨", en: "Bones" }
+      - { zh: "羊群", en: "Sheep" }
+      - { zh: "帐棚", en: "Tents" }
+    answer: 0
+    explain: { zh: "见以西结书 37:1-2。", en: "See Ezekiel 37:1-2." }
+  - q: { zh: "神问以西结什么？", en: "What did God ask Ezekiel?" }
+    options:
+      - { zh: "这些骸骨能复活吗？", en: "Can these bones live?" }
+      - { zh: "你要去哪里？", en: "Where will you go?" }
+      - { zh: "你看见什么？", en: "What do you see?" }
     answer: 0
     explain: { zh: "见以西结书 37:3。", en: "See Ezekiel 37:3." }
-  - q: { zh: "按以西结书 37:11，这些骸骨代表谁？", en: "According to Ezekiel 37:11, whom do the bones represent?" }
+  - q: { zh: "两根杖合而为一代表什么？", en: "What do the two sticks joined into one represent?" }
     options:
-      - { zh: "以色列全家", en: "The whole house of Israel" }
-      - { zh: "埃及人", en: "The Egyptians" }
-      - { zh: "已经去世的先知", en: "Prophets who had died" }
+      - { zh: "以色列和犹大合一", en: "Israel and Judah united" }
+      - { zh: "两位君王打仗", en: "Two kings at war" }
+      - { zh: "两个祭司", en: "Two priests" }
     answer: 0
-    explain: { zh: "“人子啊，这些骸骨就是以色列全家。”", en: "“Son of man, these bones are the whole house of Israel.”" }
+    explain: { zh: "见以西结书 37:16-22。", en: "See Ezekiel 37:16-22." }
 ---
 
 ## 背景：被掳之地的绝望 | Background: despair in exile
@@ -84,5 +105,5 @@ In the second half of the chapter, God had Ezekiel join two sticks, marked for J
 约翰福音记载，复活的耶稣“就向他们吹一口气，说”：“你们受圣灵！”（约 20:22）。新约也说，神借着圣灵使信的人有新的生命，又应许身体将来复活。基督徒读这一章时，常把它和圣灵赐生命、将来的复活联系起来；同时，这个异象首先是给被掳的以色列人的应许。<br>
 John records that the risen Jesus “breathed on them, and said to them,” “Receive the Holy Spirit!” (John 20:22). The New Testament also says that God gives believers new life by the Spirit, and promises the future resurrection of the body. Christians reading this chapter often connect it with the Spirit giving life and with the coming resurrection; at the same time, the vision was first a promise to the exiles of Israel.
 
-“以西结：被掳之地的异象和枯骨复活”一课介绍以西结这个人，“圣灵：从创造到五旬节”一课讲圣灵在整本圣经里的工作，“身体的复活：读哥林多前书 15 章”一课讲将来的复活。<br>
+“以西结：被掳之地的异象和枯骨复活”一课介绍以西结这个人，“圣灵：从创造到五旬节”一课讲圣灵在整本圣经里的工作，<br>
 The lesson on Ezekiel introduces the prophet, the lesson on the Holy Spirit traces the Spirit's work through Scripture, and the lesson on the resurrection of the body discusses the future resurrection.
