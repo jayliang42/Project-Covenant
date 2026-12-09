@@ -3,8 +3,8 @@ title:
   zh: "读希伯来书 11 章：信就是所望之事的实底"
   en: "Reading Hebrews 11: faith is assurance of things hoped for"
 summary:
-  zh: "希伯来书 11 章一开始说：“信就是所望之事的实底，是未见之事的确据。”接着一个一个地列出“因着信”的人：亚伯拉罕离开本地，摩西宁可和神的百姓同受苦害，妓女喇合接待探子。有人因信得胜，也有人因信受苦，至死没有得着所应许的。这一章的结尾把目光引向耶稣。本课一段一段地读这一章，看信心在不同的人生里是什么样子。"
-  en: "Hebrews 11 opens, “Now faith is assurance of things hoped for, proof of things not seen.” It then lists, one by one, those who acted “by faith”: Abraham left his homeland, Moses chose to share ill treatment with God's people, and Rahab received the spies. Some by faith won victories; others by faith suffered, and died without receiving what was promised. The chapter ends by turning our eyes to Jesus. This lesson reads the chapter section by section and sees what faith looked like in very different lives."
+  zh: "“信就是所望之事的实底，是未见之事的确据。”作者列出旧约里一长串凭信心生活的人：亚伯、以诺、挪亚、亚伯拉罕、撒拉、摩西、喇合……他们有些人看见了应许的成就，有些人至死没有得着，却从远处望见，欢喜迎接。"
+  en: "“Faith is assurance of things hoped for, proof of things not seen.” The writer lists Old Testament people who lived by faith: Abel, Enoch, Noah, Abraham, Sarah, Moses, Rahab, and more. Some saw promises fulfilled; others died without receiving them, having seen and greeted them from afar."
 unit: read-hebrews-james
 order: 5
 minutes: 7
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "人非有信，就不能得神的喜悦；因为到神面前来的人必须信有神，且信他赏赐那寻求他的人。"
       en: "Without faith it is impossible to be well pleasing to him, for he who comes to God must believe that he exists, and that he is a rewarder of those who seek him."
+before: { zh: "第 10 章结尾说“义人必因信得生”，又说“我们不是退后入沉沦的那等人”。第 11 章用旧约的例子说明什么是信。全章大致按时间排列：1–7 节从创造到挪亚，8–22 节亚伯拉罕和他的子孙，23–31 节摩西到进迦南，32–40 节更多的人。读的时候留意，有多少人在生前并没有得着所应许的（13、39 节）。", en: "Chapter 10 ended with “my righteous one will live by faith” and “we are not of those who shrink back.” Chapter 11 illustrates faith from the Old Testament. It runs roughly in order: creation to Noah in verses 1–7, Abraham and his descendants in verses 8–22, Moses to the entry into Canaan in verses 23–31, and many more in verses 32–40. Notice how many did not receive what was promised in their lifetime (verses 13, 39)." }
+study:
+  observe:
+    - { zh: "第 1 节和第 6 节各说了关于信心的什么？", en: "What do verses 1 and 6 each say about faith?" }
+    - { zh: "35–38 节描写了哪些凭信心受苦的人？", en: "Which sufferings of the faithful do verses 35–38 describe?" }
+  interpret:
+    - { zh: "第 13 节说他们“从远处望见，且欢喜迎接”。没有得着，怎么能欢喜？", en: "Verse 13 says they saw and greeted the promises from afar. How could they rejoice without receiving them?" }
+    - { zh: "第 39–40 节说他们“仍未得着所应许的，因为神给我们预备了更美的事”。这是什么意思？", en: "Verses 39–40 say they did not receive the promise, since God provided something better for us. What does this mean?" }
+  apply:
+    - { zh: "这一串名字里，你最认同谁？为什么？", en: "Of the people in this list, with whom do you most identify, and why?" }
+    - { zh: "你有没有一个还没看见成就的盼望？这一章对你怎样说？", en: "Do you have a hope not yet fulfilled? What does this chapter say to you?" }
+hard:
+  q: { zh: "这一章把喇合、参孙、耶弗他这些人列为信心的榜样。他们的生活并不完美，为什么也在名单上？", en: "The chapter lists Rahab, Samson, and Jephthah as examples of faith, though their lives were far from blameless. Why are they included?" }
+  a: { zh: "作者称赞的是他们在某个时刻凭信心的行动，没有说他们全部的生活都值得效法。士师记对参孙和耶弗他的失败记得很清楚（士 11；16）。喇合原是妓女，她因为相信以色列的神，接待了探子（书 2:9-11）。这张名单说明，神用的是不完全的人；人被列在这里，是因为他们信靠了神。", en: "The writer commends particular acts of faith, without holding up their whole lives as models. Judges records the failures of Samson and Jephthah plainly (Judges 11; 16). Rahab had been a prostitute, and she received the spies because she believed in Israel's God (Joshua 2:9-11). The list shows that God works through imperfect people; they are listed because they trusted God." }
 reflect:
   - { zh: "这一章里，哪一个人的信心最让你有共鸣？为什么？", en: "Of the people in this chapter, whose faith resonates most with you? Why?" }
   - { zh: "有些人“存着信心死的，并没有得着所应许的”。这对你在等候中的信心有什么帮助？", en: "Some “died in faith” without receiving the promises. How does that help your faith while you wait?" }
 check:
-  - q: { zh: "希伯来书 11:1 说，信是什么？", en: "According to Hebrews 11:1, what is faith?" }
+  - q: { zh: "按 11:6，人非有信，就不能怎样？", en: "According to 11:6, without faith it is impossible to do what?" }
     options:
-      - { zh: "所望之事的实底，未见之事的确据", en: "Assurance of things hoped for, proof of things not seen" }
-      - { zh: "一种好的感觉", en: "A good feeling" }
-      - { zh: "对神讨价还价", en: "Bargaining with God" }
+      - { zh: "得神的喜悦", en: "Please God" }
+      - { zh: "读经", en: "Read Scripture" }
+      - { zh: "做工", en: "Work" }
     answer: 0
-    explain: { zh: "见希伯来书 11:1。", en: "See Hebrews 11:1." }
-  - q: { zh: "希伯来书 11 章说，所有因信受苦的人都在今生得着了所应许的吗？", en: "Does Hebrews 11 say that everyone who suffered by faith received the promise in this life?" }
+    explain: { zh: "见希伯来书 11:6。", en: "See Hebrews 11:6." }
+  - q: { zh: "亚伯拉罕蒙召的时候，知道要往哪里去吗？", en: "When Abraham was called, did he know where he was going?" }
     options:
-      - { zh: "没有，他们“却仍未得着所应许的”", en: "No; they “didn’t receive the promise”" }
-      - { zh: "是，每个人都得着了", en: "Yes, everyone did" }
-      - { zh: "经文没有提到", en: "The text does not say" }
+      - { zh: "不知往哪里去，就出去了", en: "He went out not knowing where he was going" }
+      - { zh: "知道，是去埃及", en: "Yes, to Egypt" }
+      - { zh: "知道，是去耶路撒冷", en: "Yes, to Jerusalem" }
     answer: 0
-    explain: { zh: "见希伯来书 11:39-40。", en: "See Hebrews 11:39-40." }
+    explain: { zh: "见希伯来书 11:8。", en: "See Hebrews 11:8." }
+  - q: { zh: "摩西宁可和神的百姓同受苦害，也不愿什么？", en: "Moses chose to suffer with God's people rather than what?" }
+    options:
+      - { zh: "暂时享受罪中之乐", en: "Enjoy the passing pleasures of sin" }
+      - { zh: "住在旷野", en: "Live in the wilderness" }
+      - { zh: "作牧人", en: "Be a shepherd" }
+    answer: 0
+    explain: { zh: "见希伯来书 11:25。", en: "See Hebrews 11:25." }
 ---
 
 ## 信是什么 | What faith is
@@ -79,5 +100,5 @@ Both kinds of people acted “by faith.” Faith does not guarantee an easy life
 下一章接着说：“我们既有这许多的见证人，如同云彩围着我们，就当放下各样的重担，脱去容易缠累我们的罪，存心忍耐，奔那摆在我们前头的路程”（来 12:1）。我们仰望的是耶稣，“他因那摆在前面的喜乐，就轻看羞辱，忍受了十字架的苦难，便坐在神宝座的右边”（来 12:2）。<br>
 The next chapter continues: “Therefore let’s also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let’s run with perseverance the race that is set before us” (Hebrews 12:1). We look to Jesus, “who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God” (Hebrews 12:2).
 
-“逐卷导读：希伯来书”一课介绍全书，“神为什么叫亚伯拉罕献以撒？”一课讨论亚伯拉罕献以撒，“成功神学：信心会带来健康和财富吗？”一课讨论信心和今生的祝福。<br>
-The book guide to Hebrews introduces the whole letter, the lesson on Abraham and Isaac discusses that difficult story, and the lesson on the prosperity gospel discusses faith and blessing in this life.
+“逐卷导读：希伯来书”一课介绍全书，“神为什么叫亚伯拉罕献以撒？”一课讨论亚伯拉罕献以撒，<br>
+The book guide to Hebrews introduces the whole letter, the lesson on Abraham and Isaac discusses that difficult story,
