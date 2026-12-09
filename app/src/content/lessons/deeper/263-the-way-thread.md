@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "伊甸园东边的基路伯和发火焰的剑，把守的是什么？", en: "What did the cherubim and the flaming sword east of Eden guard?" }
     options:
+      - { zh: "伊甸园流出的河", en: "The river flowing from Eden" }
       - { zh: "生命树的道路", en: "The way to the tree of life" }
-      - { zh: "知识树的果子", en: "The fruit of the tree of knowledge" }
-      - { zh: "伊甸园的河", en: "The river of Eden" }
-    answer: 0
-    explain: { zh: "见创世记 3:24。", en: "See Genesis 3:24." }
+      - { zh: "分别善恶树", en: "The tree of knowledge of good and evil" }
+    answer: 1
+    explain: { zh: "神把人赶出伊甸园，在园子东边安设基路伯和四面转动发火焰的剑，“要把守生命树的道路”（创 3:24）。启示录结尾，生命树又出现在新耶路撒冷（启 22:2）。", en: "God drove the man out and placed cherubim and a flaming sword east of the garden “to guard the way to the tree of life” (Genesis 3:24). At Revelation's close the tree of life reappears in the New Jerusalem (Revelation 22:2)." }
   - q: { zh: "在使徒行传里，最早的信徒常被称为什么？", en: "In Acts, what were the first believers often called?" }
     options:
+      - { zh: "拿撒勒教派", en: "The Nazarene sect" }
+      - { zh: "门徒", en: "Disciples" }
       - { zh: "信奉这道的人", en: "Those of the Way" }
-      - { zh: "法利赛人", en: "Pharisees" }
-      - { zh: "撒都该人", en: "Sadducees" }
-    answer: 0
-    explain: { zh: "见使徒行传 9:2；19:23；24:14。", en: "See Acts 9:2; 19:23; 24:14." }
+    answer: 2
+    explain: { zh: "在使徒行传里，早期信徒被称为“信奉这道的人”（徒 9:2; 19:23; 24:14）。保罗在腓力斯面前说，他是按着人所称为异端的道事奉神。“基督徒”这个称呼是后来在安提阿开始的（11:26）。", en: "In Acts the early believers are called people of “the Way” (Acts 9:2; 19:23; 24:14); Paul told Felix he served God according to the Way. The name “Christians” began later in Antioch (11:26)." }
 ---
 
 ## 被把守的道路 | A guarded way

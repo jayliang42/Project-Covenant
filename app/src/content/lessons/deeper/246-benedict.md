@@ -38,11 +38,11 @@ check:
     explain: { zh: "一般认为本笃在 530 年左右写成这份会规。", en: "Benedict is generally thought to have written the Rule around 530." }
   - q: { zh: "常被用来概括本笃会规精神的“祷告和工作”一语，是会规里的原话吗？", en: "Is the motto “pray and work,” often used to sum up the Rule, found in the Rule itself?" }
     options:
-      - { zh: "不是，会规里没有这句话，但它常被认为抓住了会规的精神", en: "No; the motto is not in the Rule, though it is often seen as capturing its spirit" }
-      - { zh: "是，这是第一章的标题", en: "Yes, it is the title of chapter one" }
-      - { zh: "是，这是最后一句话", en: "Yes, it is the last sentence" }
-    answer: 0
-    explain: { zh: "这句拉丁文格言并没有明写在会规里。", en: "The Latin motto is not stated explicitly in the Rule." }
+      - { zh: "是会规的最后一句话", en: "It is the Rule's last line" }
+      - { zh: "不是原话，但常被认为抓住了会规的精神", en: "Not in the Rule, though often seen as its spirit" }
+      - { zh: "是第一章的标题", en: "It is the title of chapter one" }
+    answer: 1
+    explain: { zh: "拉丁文 ora et labora（祷告和工作）没有明写在本笃会规里，是后人对会规精神的概括。会规本身安排了每天的祷告时辰和劳动，第 48 章说“懒惰是灵魂的仇敌”。", en: "The Latin ora et labora (pray and work) is not written in the Rule of Benedict; it is a later summary of its spirit. The Rule itself sets hours for prayer and labor, and chapter 48 says idleness is the enemy of the soul." }
 ---
 
 ## 一份修道院的规章 | A rule for a monastery

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗送捐款到耶路撒冷时，请谁同去？", en: "Whom did Paul send with the gift to Jerusalem?" }
     options:
-      - { zh: "教会写信举荐的人", en: "People the church approved with letters" }
-      - { zh: "只有他自己", en: "Only himself" }
-      - { zh: "罗马的官员", en: "Roman officials" }
-    answer: 0
-    explain: { zh: "见哥林多前书 16:3。", en: "See 1 Corinthians 16:3." }
+      - { zh: "耶路撒冷派来的使者", en: "Messengers sent from Jerusalem" }
+      - { zh: "教会写信举荐的人", en: "People the church approved by letter" }
+      - { zh: "保罗自己的家人", en: "Paul's own relatives" }
+    answer: 1
+    explain: { zh: "保罗说，到了以后，“你们写信举荐谁，我就打发他们，把你们的捐资送到耶路撒冷去”（林前 16:3）。哥林多后书 8:20-21 也说，他要在主和人面前都行光明的事，免得有人挑剔。", en: "Paul said that when he came he would send whomever they approved by letter to carry their gift to Jerusalem (1 Corinthians 16:3). In 2 Corinthians 8:20-21 he adds that he takes care to do what is honorable before the Lord and people, so no one can blame him." }
   - q: { zh: "初代教会选出管理饭食的人，要有什么条件？", en: "What qualities did the early church look for in those who managed food distribution?" }
     options:
-      - { zh: "有好名声、被圣灵充满、智慧充足", en: "Good reputation, full of the Holy Spirit and of wisdom" }
-      - { zh: "家里最有钱", en: "Being the wealthiest" }
-      - { zh: "年纪最大", en: "Being the oldest" }
-    answer: 0
-    explain: { zh: "见使徒行传 6:3。", en: "See Acts 6:3." }
+      - { zh: "是使徒亲自带领信主的人", en: "Personally converted by the apostles" }
+      - { zh: "有好名声、被圣灵充满、智慧充足", en: "Good reputation, full of the Spirit and wisdom" }
+      - { zh: "懂得记账，在会堂有职分", en: "Able to keep accounts, holding synagogue office" }
+    answer: 1
+    explain: { zh: "使徒说：“当从你们中间选出七个有好名声、被圣灵充满、智慧充足的人，我们就派他们管理这事”（徒 6:3）。管理钱和饭食的人，品格和属灵的光景比技能更先被看重。", en: "The apostles told them to select seven men “of good report, full of the Holy Spirit and of wisdom, whom we may appoint over this business” (Acts 6:3). For those handling money and food, character and spiritual life came before skills." }
 ---
 
 ## 保罗怎样处理捐款 | How Paul handled the collection

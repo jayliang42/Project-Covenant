@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "人犯罪以后，神对亚当说了什么？", en: "After the fall, what did God say to Adam?" }
     options:
-      - { zh: "“你本是尘土，仍要归于尘土。”", en: "“You are dust, and you shall return to dust.”" }
-      - { zh: "“你要永远活着。”", en: "“You will live forever.”" }
-      - { zh: "“你要成为天上的星。”", en: "“You will become a star in heaven.”" }
+      - { zh: "你本是尘土，仍要归于尘土", en: "You are dust, and to dust you shall return" }
+      - { zh: "你必在地上流离飘荡", en: "You will be a wanderer on the earth" }
+      - { zh: "你必终身劳苦，地必长荆棘", en: "You will toil all your life among thorns" }
     answer: 0
-    explain: { zh: "见创世记 3:19。", en: "See Genesis 3:19." }
+    explain: { zh: "神对亚当说，你必汗流满面才得糊口，“直到你归了土，因为你是从土而出的。你本是尘土，仍要归于尘土”（创 3:19）。流离飘荡是神对该隐说的（4:12）。", en: "God told Adam he would eat bread by the sweat of his face until he returned to the ground, “For you are dust, and you shall return to dust” (Genesis 3:19). Being a wanderer was said to Cain (4:12)." }
   - q: { zh: "但以理书 12:2 说，睡在尘埃中的人会怎样？", en: "According to Daniel 12:2, what will happen to those who sleep in the dust?" }
     options:
+      - { zh: "必像星星一样永远发光", en: "They will shine like stars forever" }
+      - { zh: "必在审判中被遗忘", en: "They will be forgotten in judgment" }
       - { zh: "必有多人复醒", en: "Many will awake" }
-      - { zh: "永远沉睡", en: "They will sleep forever" }
-      - { zh: "变成尘土消失", en: "They will vanish as dust" }
-    answer: 0
-    explain: { zh: "见但以理书 12:2。", en: "See Daniel 12:2." }
+    answer: 2
+    explain: { zh: "但以理书 12:2 说：“睡在尘埃中的，必有多人复醒；其中有得永生的，有受羞辱永远被憎恶的。”这是旧约里最清楚讲到身体复活的经文之一。下一节才说智慧人要发光如同星星。", en: "Daniel 12:2: many who sleep in the dust will awake, some to everlasting life and some to shame and everlasting contempt. It is one of the Old Testament's clearest statements of bodily resurrection. The next verse speaks of the wise shining like stars." }
 ---
 
 ## 从尘土造成 | Formed from dust

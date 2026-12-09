@@ -35,11 +35,11 @@ check:
     explain: { zh: "经文列出：小麦、大麦、葡萄树、无花果树、石榴树、橄榄树和蜜。", en: "The verse lists wheat, barley, vines, fig trees, pomegranates, olive trees, and honey." }
   - q: { zh: "复活的耶稣在门徒面前吃了什么？", en: "What did the risen Jesus eat in front of his disciples?" }
     options:
+      - { zh: "一块逾越节的羔羊肉", en: "A piece of Passover lamb" }
+      - { zh: "一些饼和葡萄酒", en: "Some bread and wine" }
       - { zh: "一片烧鱼", en: "A piece of broiled fish" }
-      - { zh: "一块羊羔肉", en: "A piece of lamb" }
-      - { zh: "一个无花果", en: "A fig" }
-    answer: 0
-    explain: { zh: "见路加福音 24:42-43。", en: "See Luke 24:42-43." }
+    answer: 2
+    explain: { zh: "门徒以为看见了鬼，耶稣叫他们看他的手脚，又问“你们这里有什么吃的没有？”他们就给他一片烧鱼，他在他们面前吃了（路 24:41-43）。复活的耶稣有真实的身体。", en: "The disciples thought they saw a spirit; Jesus showed his hands and feet and asked, “Do you have anything here to eat?” They gave him a piece of broiled fish, and he ate it in front of them (Luke 24:41-43). The risen Jesus had a real body." }
 ---
 
 ## 应许之地的出产 | The produce of the promised land

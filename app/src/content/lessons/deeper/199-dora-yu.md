@@ -28,10 +28,10 @@ reflect:
 check:
   - q: { zh: "余慈度 1897 年去了哪里宣教？", en: "Where did Dora Yu go as a missionary in 1897?" }
     options:
+      - { zh: "南洋（新加坡）", en: "Southeast Asia (Singapore)" }
       - { zh: "朝鲜（汉城）", en: "Korea (Seoul)" }
-      - { zh: "印度", en: "India" }
-      - { zh: "美国", en: "The United States" }
-    answer: 0
+      - { zh: "日本（东京）", en: "Japan (Tokyo)" }
+    answer: 1
     explain: { zh: "她和美国监理会的女宣教士一同去了汉城，开办了一所女子学校。", en: "She went to Seoul with a woman missionary of the Southern Methodist Episcopal Church and founded a girls' school." }
   - q: { zh: "余慈度在上海创办的查经祷告处，后来发展成什么？", en: "What did the Bible study and prayer house she founded in Shanghai become?" }
     options:

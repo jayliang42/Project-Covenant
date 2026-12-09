@@ -29,17 +29,17 @@ check:
   - q: { zh: "以利亚在罗腾树下求死以后，神先让他做什么？", en: "After Elijah asked to die under the juniper tree, what did God first have him do?" }
     options:
       - { zh: "睡觉，吃东西", en: "Sleep and eat" }
-      - { zh: "马上去讲道", en: "Preach at once" }
-      - { zh: "为自己的软弱认罪", en: "Confess his weakness as sin" }
+      - { zh: "回去面对耶洗别", en: "Go back to face Jezebel" }
+      - { zh: "先承认自己的软弱", en: "First confess his weakness" }
     answer: 0
-    explain: { zh: "见列王纪上 19:5-8。", en: "See 1 Kings 19:5-8." }
+    explain: { zh: "以利亚在罗腾树下求死，睡着了。天使拍醒他说“起来吃吧”，他吃了又睡；天使第二次来，说“因为你当走的路甚远”（王上 19:5-7）。神先照顾他的身体，然后才对他说话。", en: "Elijah lay under the broom tree, asked to die and slept. An angel touched him, saying, “Arise and eat”; he ate and slept again; the angel came a second time, “because the journey is too great for you” (1 Kings 19:5-7). God cared for his body before speaking to him." }
   - q: { zh: "门徒忙得连吃饭也没有工夫的时候，耶稣对他们说什么？", en: "When the disciples had no time even to eat, what did Jesus tell them?" }
     options:
-      - { zh: "你们来，同我到旷野地方去歇一歇", en: "Come apart into a deserted place, and rest awhile" }
-      - { zh: "再加把劲", en: "Work harder" }
-      - { zh: "不要再服事了", en: "Stop serving altogether" }
+      - { zh: "你们来，同我到旷野地方去歇一歇", en: "Come away to a deserted place and rest a while" }
+      - { zh: "庄稼多，作工的人少", en: "The harvest is plentiful, the workers few" }
+      - { zh: "你们给他们吃吧", en: "You give them something to eat" }
     answer: 0
-    explain: { zh: "见马可福音 6:31。", en: "See Mark 6:31." }
+    explain: { zh: "门徒回来报告所做的事，来往的人多，他们连吃饭也没有工夫。耶稣说：“你们来，同我暗暗地到旷野地方去歇一歇”（可 6:31）。“你们给他们吃吧”是紧接着在喂饱五千人时说的。", en: "The apostles returned to report, and so many came and went that they had no time to eat. Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). “You give them something to eat” came right after, at the feeding of the five thousand." }
 ---
 
 ## 以利亚：先睡觉，再吃饭 | Elijah: first sleep, then food

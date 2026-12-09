@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "利未记 17:11 说，活物的生命在哪里？", en: "According to Leviticus 17:11, where is the life of a creature?" }
     options:
+      - { zh: "在心中", en: "In the heart" }
       - { zh: "在血中", en: "In the blood" }
-      - { zh: "在骨头里", en: "In the bones" }
-      - { zh: "在呼吸里", en: "In the breath" }
-    answer: 0
-    explain: { zh: "见利未记 17:11。", en: "See Leviticus 17:11." }
+      - { zh: "在气息中", en: "In the breath" }
+    answer: 1
+    explain: { zh: "利未记 17:11 说：“因为活物的生命是在血中，我把这血赐给你们，可以在坛上为你们的生命赎罪。”所以律法禁止吃血，也说明为什么献祭要流血。", en: "Leviticus 17:11: “For the life of the flesh is in the blood. I have given it to you on the altar to make atonement for your souls.” So the law forbade eating blood and explained why sacrifice involved blood." }
   - q: { zh: "希伯来书说，耶稣所洒的血比谁的血“所说的更美”？", en: "According to Hebrews, Jesus' sprinkled blood speaks better than whose blood?" }
     options:
-      - { zh: "亚伯的血", en: "Abel's" }
-      - { zh: "羔羊的血", en: "The lamb's" }
-      - { zh: "公牛的血", en: "A bull's" }
-    answer: 0
-    explain: { zh: "见希伯来书 12:24。", en: "See Hebrews 12:24." }
+      - { zh: "逾越节羔羊的血", en: "The Passover lamb's blood" }
+      - { zh: "赎罪日公山羊的血", en: "The goat's blood on the Day of Atonement" }
+      - { zh: "亚伯的血", en: "Abel's blood" }
+    answer: 2
+    explain: { zh: "希伯来书 12:24 说，信徒来到新约的中保耶稣这里，并“所洒的血，这血所说的比亚伯的血所说的更美”。亚伯的血从地里呼求伸冤（创 4:10），耶稣的血带来赦免与和好。", en: "Hebrews 12:24 says believers have come to Jesus, mediator of a new covenant, and to the blood of sprinkling that speaks better than that of Abel. Abel's blood cried out for justice (Genesis 4:10); Jesus' blood brings forgiveness and peace." }
 ---
 
 ## 从地里哀告的血 | Blood crying from the ground

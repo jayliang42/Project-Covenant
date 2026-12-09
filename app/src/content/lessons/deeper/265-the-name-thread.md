@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神把亚伯兰改名为亚伯拉罕的时候，说明了什么原因？", en: "When God renamed Abram as Abraham, what reason did he give?" }
     options:
-      - { zh: "因为神已立他作多国的父", en: "Because God had made him the father of a multitude of nations" }
-      - { zh: "因为他的旧名太难念", en: "Because his old name was hard to say" }
-      - { zh: "因为他搬了家", en: "Because he had moved house" }
+      - { zh: "因为神已立他作多国的父", en: "Because God made him father of many nations" }
+      - { zh: "因为他离开了本族本家", en: "Because he left his family and country" }
+      - { zh: "因为他献上了以撒", en: "Because he offered Isaac" }
     answer: 0
-    explain: { zh: "见创世记 17:5。", en: "See Genesis 17:5." }
+    explain: { zh: "神说：“从此以后，你的名不再叫亚伯兰，要叫亚伯拉罕，因为我已立你作多国的父”（创 17:5）。那时他九十九岁，还没有从撒拉得儿子。献以撒是后来的事（22 章）。", en: "God said, “Your name will no more be called Abram, but your name will be Abraham; for I have made you the father of a multitude of nations” (Genesis 17:5). He was ninety-nine and still had no son by Sarah. Isaac's offering came later (chapter 22)." }
   - q: { zh: "“巴拿巴”这个名字翻出来是什么意思？", en: "What does the name “Barnabas” mean, according to Acts?" }
     options:
-      - { zh: "劝慰子", en: "Son of Encouragement" }
-      - { zh: "雷子", en: "Son of Thunder" }
+      - { zh: "雷子", en: "Sons of Thunder" }
       - { zh: "磐石", en: "Rock" }
-    answer: 0
-    explain: { zh: "见使徒行传 4:36。", en: "See Acts 4:36." }
+      - { zh: "劝慰子", en: "Son of Encouragement" }
+    answer: 2
+    explain: { zh: "使徒行传 4:36 说，使徒称约瑟为巴拿巴，“巴拿巴翻出来就是劝慰子”。他接待扫罗、鼓励马可，人如其名。“雷子”是耶稣给雅各和约翰起的名（可 3:17），“磐石”是彼得。", en: "Acts 4:36 says the apostles called Joseph Barnabas, “Son of Encouragement.” He welcomed Saul and encouraged Mark, living up to his name. “Sons of Thunder” was Jesus' name for James and John (Mark 3:17); “Rock” was Peter." }
 ---
 
 ## 起名字 | Giving names

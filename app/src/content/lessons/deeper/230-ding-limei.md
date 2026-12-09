@@ -31,16 +31,16 @@ reflect:
 check:
   - q: { zh: "1900 年，丁立美经历了什么？", en: "What did Ding Limei go through in 1900?" }
     options:
-      - { zh: "被关押四十天，受了重刑", en: "He was imprisoned for forty days and severely beaten" }
-      - { zh: "出国留学", en: "He went abroad to study" }
-      - { zh: "当选为校长", en: "He was elected principal" }
+      - { zh: "被关押四十天，受了重刑", en: "Imprisoned forty days and beaten" }
+      - { zh: "被差到美国学习神学", en: "Sent to study theology in America" }
+      - { zh: "被选为山东省议员", en: "Elected to the provincial assembly" }
     answer: 0
     explain: { zh: "据《中国基督教人物传记辞典》记载，他被关押四十天，挨了将近两百下棍打。", en: "According to the Biographical Dictionary of Chinese Christianity, he was imprisoned for forty days and beaten nearly two hundred blows with a rod." }
   - q: { zh: "丁立美晚年主要做什么？", en: "What was Ding Limei's main work in his later years?" }
     options:
-      - { zh: "在神学院和圣经学院培养传道人", en: "Training preachers at a seminary and a Bible college" }
-      - { zh: "经商", en: "Running a business" }
-      - { zh: "离开了教会", en: "He left the church" }
+      - { zh: "在神学院和圣经学院培养传道人", en: "Training preachers in seminaries" }
+      - { zh: "在各大学巡回布道", en: "Itinerant preaching at universities" }
+      - { zh: "在乡村开办学校和医院", en: "Running village schools and clinics" }
     answer: 0
     explain: { zh: "1923 年起他在华北神学院教书，1932 年到天津的一所圣经学院任副院长。", en: "From 1923 he taught at North China Theological Seminary, and in 1932 became assistant dean of a Bible college in Tianjin." }
 ---

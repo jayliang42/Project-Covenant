@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "利未记要以色列人收割时为谁留下田角？", en: "For whom did Leviticus tell Israel to leave the corners of the field?" }
     options:
+      - { zh: "利未人和祭司", en: "Levites and priests" }
+      - { zh: "孤儿和年老的父母", en: "Orphans and aged parents" }
       - { zh: "穷人和寄居的", en: "The poor and the foreigner" }
-      - { zh: "祭司", en: "The priests" }
-      - { zh: "君王", en: "The king" }
-    answer: 0
-    explain: { zh: "见利未记 19:9-10。", en: "See Leviticus 19:9-10." }
+    answer: 2
+    explain: { zh: "利未记 19:9-10 吩咐，收割时不可割尽田角，也不可拾取所遗落的，要留给穷人和寄居的。路得就是这样在波阿斯的田里拾麦穗。", en: "Leviticus 19:9-10 says not to reap the corners of the field or gather the gleanings, but leave them for the poor and the foreigner. This is how Ruth gleaned in Boaz's field." }
   - q: { zh: "保罗称复活的基督为什么？", en: "What did Paul call the risen Christ?" }
     options:
-      - { zh: "睡了之人初熟的果子", en: "The first fruits of those who are asleep" }
-      - { zh: "最后的收割", en: "The last harvest" }
-      - { zh: "撒种的人", en: "The sower" }
-    answer: 0
-    explain: { zh: "见哥林多前书 15:20。", en: "See 1 Corinthians 15:20." }
+      - { zh: "将来收割的主", en: "The Lord of the harvest" }
+      - { zh: "睡了之人初熟的果子", en: "The firstfruits of those who sleep" }
+      - { zh: "撒在地里的那粒麦子", en: "The grain sown in the ground" }
+    answer: 1
+    explain: { zh: "保罗说：“但基督已经从死里复活，成为睡了之人初熟的果子”（林前 15:20）。初熟的果子是整个收成的开始和保证，基督复活保证了信徒将来的复活。", en: "Paul wrote, “But now Christ has been raised from the dead. He became the first fruits of those who are asleep” (1 Corinthians 15:20). Firstfruits begin and guarantee the whole harvest; Christ's resurrection guarantees believers' resurrection." }
 ---
 
 ## 神的应许：稼穑不停息 | God's promise: seed time and harvest

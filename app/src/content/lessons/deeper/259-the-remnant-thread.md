@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以利亚说只剩下他一个人的时候，神怎样回答他？", en: "When Elijah said he alone was left, how did God answer?" }
     options:
-      - { zh: "神说他在以色列人中留下了七千人，未曾向巴力屈膝", en: "God said he had reserved seven thousand in Israel who had not bowed to Baal" }
-      - { zh: "神说他的确是最后一个", en: "God said he was indeed the last one" }
-      - { zh: "神责备他不该祷告", en: "God rebuked him for praying" }
+      - { zh: "他留下了七千人，未曾向巴力屈膝", en: "He had kept seven thousand who had not bowed to Baal" }
+      - { zh: "他的确是最后一个忠心的先知", en: "He was the last faithful prophet left" }
+      - { zh: "他要先休息，再去膏以利沙", en: "He should rest before anointing Elisha" }
     answer: 0
-    explain: { zh: "见列王纪上 19:18。", en: "See 1 Kings 19:18." }
+    explain: { zh: "以利亚两次说“只剩下我一个人”，神回答：“我在以色列人中为自己留下七千人，是未曾向巴力屈膝的”（王上 19:18）。保罗在罗马书 11:4 引用这句话讲余民。", en: "Elijah twice said he alone was left; God answered, “Yet I reserved seven thousand in Israel, all the knees of which have not bowed to Baal” (1 Kings 19:18). Paul cites this in Romans 11:4 about the remnant." }
   - q: { zh: "保罗说，现在的余数是照着什么存留的？", en: "According to Paul, by what is the present remnant kept?" }
     options:
+      - { zh: "照着守律法的程度", en: "By how well they kept the law" }
+      - { zh: "照着出身的支派", en: "By their tribe of birth" }
       - { zh: "照着拣选的恩典", en: "By the election of grace" }
-      - { zh: "照着各人的功劳", en: "By each person's merit" }
-      - { zh: "照着出身的家族", en: "By family descent alone" }
-    answer: 0
-    explain: { zh: "见罗马书 11:5。", en: "See Romans 11:5." }
+    answer: 2
+    explain: { zh: "保罗说：“如今也是这样，照着拣选的恩典，还有所留的余数”，又说“既是出于恩典，就不在乎行为”（罗 11:5-6）。余民的存在是神的恩典，不是人的功劳。", en: "Paul wrote, “Even so then at this present time also there is a remnant according to the election of grace,” and “if by grace, then it is no longer of works” (Romans 11:5-6). The remnant exists by God's grace, not by human merit." }
 ---
 
 ## 洪水以后剩下的 | Those left after the flood

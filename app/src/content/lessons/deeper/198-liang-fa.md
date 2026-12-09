@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "梁发原来是做什么工作的？", en: "What was Liang Fa's original trade?" }
     options:
-      - { zh: "在印刷木版上刻字", en: "Carving characters on printing blocks" }
-      - { zh: "在海上打鱼", en: "Fishing at sea" }
-      - { zh: "在衙门作官", en: "Serving as a government official" }
-    answer: 0
+      - { zh: "在私塾里教书", en: "Teaching in a village school" }
+      - { zh: "在印刷木版上刻字", en: "Carving printing blocks" }
+      - { zh: "在码头上搬运货物", en: "Loading cargo on the docks" }
+    answer: 1
     explain: { zh: "他十五岁到广州，先学做毛笔，后来学刻印刷木版。", en: "At fifteen he went to Guangzhou, first to make brushes and then to train as a woodblock carver." }
   - q: { zh: "谁是第一位受洗的中国新教信徒？", en: "Who was the first Chinese Protestant to be baptized?" }
     options:
-      - { zh: "蔡高（1814 年）", en: "Cai Gao (1814)" }
       - { zh: "梁发（1816 年）", en: "Liang Fa (1816)" }
-      - { zh: "宋尚节（1920 年代）", en: "John Sung (1920s)" }
-    answer: 0
-    explain: { zh: "蔡高 1814 年受洗，梁发是第二位。", en: "Cai Gao was baptized in 1814; Liang Fa was the second." }
+      - { zh: "何福堂（1840 年代）", en: "Ho Fuk-tong (1840s)" }
+      - { zh: "蔡高（1814 年）", en: "Cai Gao (1814)" }
+    answer: 2
+    explain: { zh: "蔡高在马礼逊身边做印刷工作，1814 年 7 月 16 日在澳门受洗，是第一位受洗的中国新教信徒。梁发 1816 年由米怜施洗，后来成为第一位中国籍新教传道人。", en: "Cai Gao, who worked as a printer with Morrison, was baptized in Macau on July 16, 1814, the first Chinese Protestant baptized. Liang Fa was baptized by Milne in 1816 and became the first Chinese Protestant evangelist." }
 sources:
   - label: { zh: "梁发（维基百科）", en: "Liang Fa (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Liang_Fa"

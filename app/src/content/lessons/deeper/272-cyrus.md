@@ -38,11 +38,11 @@ check:
     explain: { zh: "据大都会艺术博物馆的介绍，塞鲁士圆柱记载了这件事。", en: "According to the Met, the Cyrus Cylinder records this." }
   - q: { zh: "以斯拉记说，是谁“激动”了塞鲁士的心？", en: "According to Ezra, who “stirred up” Cyrus's spirit?" }
     options:
+      - { zh: "先知但以理", en: "The prophet Daniel" }
+      - { zh: "被掳的犹太长老", en: "The exiled Jewish elders" }
       - { zh: "耶和华", en: "Yahweh" }
-      - { zh: "巴比伦的祭司", en: "The priests of Babylon" }
-      - { zh: "他的谋士", en: "His counsellors" }
-    answer: 0
-    explain: { zh: "见以斯拉记 1:1。", en: "See Ezra 1:1." }
+    answer: 2
+    explain: { zh: "以斯拉记 1:1 说：“波斯王古列元年，耶和华为要应验借耶利米口所说的话，就激动波斯王古列的心”，下诏让犹太人回去建殿。神可以感动不认识他的君王。", en: "Ezra 1:1: in the first year of Cyrus king of Persia, that Yahweh's word by Jeremiah might be fulfilled, Yahweh stirred up the spirit of Cyrus, who decreed the Jews' return to build the temple. God can move rulers who do not know him." }
 ---
 
 ## 巴比伦陷落 | The fall of Babylon

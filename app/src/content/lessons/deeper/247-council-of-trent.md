@@ -41,8 +41,8 @@ check:
   - q: { zh: "1999 年关于称义的联合声明，是谁签署的？", en: "Who signed the 1999 joint declaration on justification?" }
     options:
       - { zh: "天主教会和信义宗世界联合会", en: "The Catholic Church and the Lutheran World Federation" }
-      - { zh: "东正教和天主教会", en: "The Orthodox and Catholic churches" }
-      - { zh: "所有新教教会", en: "All Protestant churches" }
+      - { zh: "东正教会和天主教会", en: "The Orthodox and Catholic churches" }
+      - { zh: "世界基督教协进会的所有成员", en: "All members of the World Council of Churches" }
     answer: 0
     explain: { zh: "后来循道宗、圣公会和改革宗的世界性组织也先后表示认同或加入。", en: "Later the world bodies of Methodists, Anglicans, and Reformed churches also affirmed or associated with it." }
 ---

@@ -32,10 +32,10 @@ check:
   - q: { zh: "按世界历史百科的介绍，一个百人队通常有多少人？", en: "According to the World History Encyclopedia, how many men were in a century?" }
     options:
       - { zh: "八十人", en: "Eighty" }
-      - { zh: "整整一千人", en: "A full thousand" }
-      - { zh: "十二人", en: "Twelve" }
+      - { zh: "一百人", en: "One hundred" }
+      - { zh: "六十人", en: "Sixty" }
     answer: 0
-    explain: { zh: "名字叫“百人队”，实际通常是八十人。", en: "Despite the name, a century usually had eighty men." }
+    explain: { zh: "名字叫“百人队”，实际上罗马军团里的一个百人队通常是八十人，由一位百夫长带领。新约里有好几位百夫长被正面描写，例如迦百农的百夫长和哥尼流。", en: "Despite the name, a Roman century usually had eighty men under a centurion. The New Testament portrays several centurions favorably, such as the one at Capernaum and Cornelius." }
   - q: { zh: "哪一位百夫长是使徒行传里第一位领受福音、受洗的外邦人？", en: "Which centurion in Acts was the first Gentile to receive the gospel and be baptised?" }
     options:
       - { zh: "哥尼流", en: "Cornelius" }

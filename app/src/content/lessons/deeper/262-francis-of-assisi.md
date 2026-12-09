@@ -38,9 +38,9 @@ check:
     explain: { zh: "他的父亲名叫彼得罗·伯纳多内，是一位布商。", en: "His father, Pietro di Bernardone, was a cloth merchant." }
   - q: { zh: "据大英百科全书，1208 年方济各听到了哪一段经文，开始传讲悔改？", en: "According to Britannica, which Gospel passage did Francis hear in 1208 before he began preaching repentance?" }
     options:
-      - { zh: "马太福音 10 章耶稣差遣门徒的话", en: "Jesus' sending of the disciples in Matthew 10" }
-      - { zh: "创世记 1 章", en: "Genesis 1" }
-      - { zh: "启示录 22 章", en: "Revelation 22" }
+      - { zh: "马太福音 10 章耶稣差遣门徒的话", en: "Jesus sending out the disciples in Matthew 10" }
+      - { zh: "马太福音 19 章富有的少年人", en: "The rich young man in Matthew 19" }
+      - { zh: "路加福音 15 章浪子的比喻", en: "The prodigal son in Luke 15" }
     answer: 0
     explain: { zh: "这段经文讲耶稣差门徒出去传道，不带金银、口袋和两件褂子。", en: "In this passage Jesus sends the disciples out to preach without gold, bag, or two coats." }
 ---

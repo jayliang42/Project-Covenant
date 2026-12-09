@@ -30,16 +30,16 @@ check:
     options:
       - { zh: "耶和华", en: "Yahweh" }
       - { zh: "挪亚自己", en: "Noah himself" }
-      - { zh: "他的儿子们", en: "His sons" }
+      - { zh: "挪亚的儿子们", en: "Noah's sons" }
     answer: 0
-    explain: { zh: "见创世记 7:16。", en: "See Genesis 7:16." }
+    explain: { zh: "创世记 7:16 说：“耶和华就把他关在方舟里头。”方舟的门由神亲自关上。门内的人得保全，门外的人在洪水中灭亡。", en: "Genesis 7:16: “then Yahweh shut him in.” God himself closed the ark's door; those inside were kept safe, those outside perished in the flood." }
   - q: { zh: "耶稣说“我就是门”，从他进来的会怎样？", en: "Jesus said, “I am the door.” What happens to those who enter through him?" }
     options:
-      - { zh: "必然得救，并且出入得草吃", en: "They will be saved, go in and out, and find pasture" }
-      - { zh: "永远不能出来", en: "They can never come out" }
-      - { zh: "要先付钱", en: "They must first pay" }
-    answer: 0
-    explain: { zh: "见约翰福音 10:9。", en: "See John 10:9." }
+      - { zh: "要先被牧人数点才能进来", en: "Must be counted by the shepherd first" }
+      - { zh: "必然得救，并且出入得草吃", en: "Will be saved and go in and out to find pasture" }
+      - { zh: "要住在羊圈里，不再出去", en: "Will stay in the fold and never go out" }
+    answer: 1
+    explain: { zh: "耶稣说：“我就是门；凡从我进来的，必然得救，并且出入得草吃”（约 10:9）。这扇门带来安全，也带来自由和供应。", en: "Jesus said, “I am the door. If anyone enters in by me, he will be saved, and will go in and go out, and will find pasture” (John 10:9). This door brings safety, freedom and provision." }
 ---
 
 ## 伏在门前的罪 | Sin crouching at the door

@@ -36,10 +36,10 @@ check:
   - q: { zh: "十个童女的比喻里，新郎什么时候来？", en: "In the parable of the ten virgins, when did the bridegroom come?" }
     options:
       - { zh: "半夜", en: "At midnight" }
-      - { zh: "清早", en: "In the early morning" }
-      - { zh: "中午", en: "At noon" }
+      - { zh: "黎明", en: "At dawn" }
+      - { zh: "黄昏", en: "At dusk" }
     answer: 0
-    explain: { zh: "见马太福音 25:6。", en: "See Matthew 25:6." }
+    explain: { zh: "新郎迟延的时候，童女都打盹睡着了。“半夜有人喊着说：‘新郎来了，你们出来迎接他！’”（太 25:5-6）。比喻提醒人随时预备，因为那日子和时辰没有人知道。", en: "While the bridegroom delayed, the virgins slept. “But at midnight there was a cry, ‘Behold! The bridegroom is coming! Come out to meet him!’” (Matthew 25:5-6). The parable urges readiness, since no one knows the day or hour." }
 ---
 
 ## 许配 | Betrothal

@@ -34,10 +34,10 @@ check:
   - q: { zh: "克劳瑟主持把圣经译成哪一种语言？", en: "Into which language did Crowther lead the translation of the Bible?" }
     options:
       - { zh: "约鲁巴语", en: "Yoruba" }
-      - { zh: "斯瓦希里语", en: "Swahili" }
-      - { zh: "阿拉伯语", en: "Arabic" }
+      - { zh: "豪萨语", en: "Hausa" }
+      - { zh: "伊博语", en: "Igbo" }
     answer: 0
-    explain: { zh: "他主持了约鲁巴语圣经的翻译。", en: "He led the work of producing the Yoruba Bible." }
+    explain: { zh: "克劳瑟本人是约鲁巴人，少年时被卖为奴，后被英国海军解救。他主持了约鲁巴语圣经的翻译，也为其他尼日尔河流域的语言编写了语法和词汇。1864 年他成为第一位非洲籍的圣公会主教。", en: "Crowther was himself Yoruba, enslaved as a boy and freed by the British navy. He led the Yoruba Bible translation and prepared grammars and vocabularies for other Niger languages. In 1864 he became the first African Anglican bishop." }
   - q: { zh: "克劳瑟在哪一年被祝圣为主教？", en: "In what year was Crowther consecrated bishop?" }
     options:
       - { zh: "1864 年", en: "1864" }

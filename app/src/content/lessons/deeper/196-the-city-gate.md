@@ -29,17 +29,17 @@ check:
   - q: { zh: "波阿斯在城门口请了多少位长老作见证？", en: "How many elders did Boaz call as witnesses at the gate?" }
     options:
       - { zh: "十位", en: "Ten" }
-      - { zh: "三位", en: "Three" }
-      - { zh: "七十位", en: "Seventy" }
+      - { zh: "七位", en: "Seven" }
+      - { zh: "十二位", en: "Twelve" }
     answer: 0
-    explain: { zh: "见路得记 4:2。", en: "See Ruth 4:2." }
+    explain: { zh: "波阿斯坐在城门口，等那至近的亲属经过，又请了城中的十个长老坐下作见证（得 4:1-2），当众处理赎回产业和娶路得的事。城门是古代处理法律事务的地方。", en: "Boaz sat at the city gate, waited for the closer relative, and called ten elders of the city to sit as witnesses (Ruth 4:1-2), settling the land redemption and marriage publicly. The gate was where legal business was done." }
   - q: { zh: "以斯拉在哪里向百姓宣读律法？", en: "Where did Ezra read the law to the people?" }
     options:
-      - { zh: "水门前的宽阔处", en: "In the square before the Water Gate" }
-      - { zh: "圣殿的至圣所", en: "In the Most Holy Place" }
-      - { zh: "约旦河边", en: "By the Jordan River" }
-    answer: 0
-    explain: { zh: "见尼希米记 8:1-3。", en: "See Nehemiah 8:1-3." }
+      - { zh: "王宫的大殿", en: "The royal palace hall" }
+      - { zh: "水门前的宽阔处", en: "The square before the Water Gate" }
+      - { zh: "圣殿的外院", en: "The temple's outer court" }
+    answer: 1
+    explain: { zh: "“众百姓如同一人聚集在水门前的宽阔处”，以斯拉站在木台上，从清早到晌午宣读律法，男女和一切听了能明白的人都侧耳听（尼 8:1-3）。", en: "All the people gathered as one in the square before the Water Gate, and Ezra stood on a wooden platform reading the law from early morning until midday to all who could understand (Nehemiah 8:1-3)." }
 ---
 
 ## 审判的地方 | A place of judgment

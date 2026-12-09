@@ -35,18 +35,18 @@ reflect:
 check:
   - q: { zh: "是谁按立弗鲁门修为主教？", en: "Who consecrated Frumentius as bishop?" }
     options:
+      - { zh: "罗马主教西尔维斯特", en: "Bishop Sylvester of Rome" }
+      - { zh: "耶路撒冷主教马加略", en: "Bishop Macarius of Jerusalem" }
       - { zh: "亚历山大的亚他那修", en: "Athanasius of Alexandria" }
-      - { zh: "罗马的教宗", en: "The bishop of Rome" }
-      - { zh: "以扎纳王", en: "King Ezana" }
-    answer: 0
+    answer: 2
     explain: { zh: "弗鲁门修到亚历山大请求差派主教，亚他那修认为他自己最合适，就按立了他。", en: "Frumentius went to Alexandria to ask for a bishop, and Athanasius judged him the most suitable and consecrated him." }
   - q: { zh: "使徒行传 8 章的“衣索匹亚人”，学者多认为来自哪里？", en: "Where do scholars generally think the “Ethiopian” of Acts 8 came from?" }
     options:
-      - { zh: "古实王国（首都在麦罗埃，今天苏丹一带）", en: "The kingdom of Kush (capital Meroë, in today's Sudan region)" }
-      - { zh: "今天的埃及", en: "Today's Egypt" }
-      - { zh: "阿拉伯半岛", en: "The Arabian peninsula" }
-    answer: 0
-    explain: { zh: "和合本在这里也注明“就是古实”。", en: "The Chinese Union Version also notes here that this is Kush." }
+      - { zh: "阿拉伯半岛南部的示巴", en: "Sheba in southern Arabia" }
+      - { zh: "古实王国，首都在麦罗埃", en: "The kingdom of Kush, capital Meroë" }
+      - { zh: "今天的埃塞俄比亚高原", en: "Today's Ethiopian highlands" }
+    answer: 1
+    explain: { zh: "使徒行传 8:27 说他是“埃提阿伯女王干大基的银库总管”。古代说的“埃提阿伯”多指埃及以南的古实王国，首都在麦罗埃，在今天苏丹一带；“干大基”是那里王太后的称号。和合本也注明“就是古实”。", en: "Acts 8:27 calls him treasurer of Candace, queen of the Ethiopians. Ancient “Ethiopia” usually meant the kingdom of Kush south of Egypt, with its capital at Meroë in today's Sudan; “Candace” was a title of its queen mother." }
 ---
 
 ## 使徒行传里的太监 | The official in Acts

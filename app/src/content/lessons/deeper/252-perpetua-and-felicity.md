@@ -35,18 +35,18 @@ reflect:
 check:
   - q: { zh: "佩蓓图阿和菲丽西塔斯大约在哪一年、在哪里殉道？", en: "When and where were Perpetua and Felicity martyred?" }
     options:
-      - { zh: "公元 203 年左右，北非的迦太基", en: "Around AD 203, in Carthage, North Africa" }
-      - { zh: "公元 64 年，罗马", en: "AD 64, in Rome" }
-      - { zh: "公元 1415 年，康斯坦茨", en: "AD 1415, in Constance" }
-    answer: 0
-    explain: { zh: "当时迦太基属于罗马的阿非利加行省。", en: "Carthage was then in the Roman province of Africa." }
+      - { zh: "约公元 64 年，罗马城", en: "About AD 64, Rome" }
+      - { zh: "约公元 156 年，士每拿", en: "About AD 156, Smyrna" }
+      - { zh: "约公元 203 年，北非的迦太基", en: "About AD 203, Carthage in North Africa" }
+    answer: 2
+    explain: { zh: "佩蓓图阿和菲丽西塔斯约在 203 年在迦太基的竞技场殉道，当时迦太基属于罗马的阿非利加行省。64 年罗马是尼禄逼迫的时候，156 年左右士每拿是坡旅甲殉道的地方。", en: "Perpetua and Felicity died in the arena at Carthage around 203, then in Rome's province of Africa. Rome in 64 was Nero's persecution; Smyrna around 156 was where Polycarp was martyred." }
   - q: { zh: "被捕的时候，佩蓓图阿和她的同伴处在信仰的什么阶段？", en: "At the time of their arrest, what stage of faith were Perpetua and her companions at?" }
     options:
-      - { zh: "是还没有受洗的慕道者，佩蓓图阿在被关进监牢前不久受了洗", en: "They were catechumens not yet baptised; Perpetua was baptised shortly before being moved to prison" }
-      - { zh: "都是教会的长老", en: "They were all church elders" }
-      - { zh: "都已经信主几十年", en: "They had all been believers for decades" }
+      - { zh: "还没有受洗的慕道者", en: "Catechumens not yet baptized" }
+      - { zh: "刚被按立的执事", en: "Newly ordained deacons" }
+      - { zh: "信主多年的长老", en: "Long-time elders" }
     answer: 0
-    explain: { zh: "慕道者是正在接受教导、准备受洗的人。", en: "Catechumens were people receiving instruction in preparation for baptism." }
+    explain: { zh: "佩蓓图阿和同伴被捕时是慕道者，就是正在学道、准备受洗的人。她在被关进监牢前不久受了洗。她自己写下的狱中记录，是现存最早由基督徒女性写的文字之一。", en: "Perpetua and her companions were catechumens, people under instruction preparing for baptism, when arrested; she was baptized shortly before being imprisoned. Her own prison diary is among the earliest surviving writings by a Christian woman." }
 ---
 
 ## 迦太基的几位慕道者 | Catechumens in Carthage

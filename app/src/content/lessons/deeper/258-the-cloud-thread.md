@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以色列人在旷野什么时候起行？", en: "When did the Israelites set out in the wilderness?" }
     options:
-      - { zh: "云彩从帐幕收上去的时候", en: "When the cloud was taken up from over the Tent" }
-      - { zh: "每个月的第一天", en: "On the first day of every month" }
-      - { zh: "摩西自己决定的时候", en: "Whenever Moses decided on his own" }
+      - { zh: "云彩从帐幕收上去的时候", en: "When the cloud lifted from the tabernacle" }
+      - { zh: "摩西吹响银号的时候", en: "When Moses blew the silver trumpets" }
+      - { zh: "每个安息日过后", en: "After each Sabbath" }
     answer: 0
-    explain: { zh: "见民数记 9:17。", en: "See Numbers 9:17." }
+    explain: { zh: "民数记 9:17 说：“云彩几时从帐幕收上去，以色列人就几时起行；云彩在哪里停住，以色列人就在哪里安营。”有时停一夜，有时停很久，百姓按神的带领行止。银号是召集会众和拔营的信号，跟着云彩的指示吹。", en: "Numbers 9:17: whenever the cloud lifted from the tent, Israel set out; where it settled, they camped. Sometimes overnight, sometimes long. The silver trumpets signaled assembly and departure, following the cloud." }
   - q: { zh: "耶稣升天的时候发生了什么？", en: "What happened when Jesus ascended?" }
     options:
-      - { zh: "有一朵云彩把他接去", en: "A cloud received him" }
-      - { zh: "有地震", en: "There was an earthquake" }
-      - { zh: "有火从天降下", en: "Fire fell from heaven" }
-    answer: 0
-    explain: { zh: "见使徒行传 1:9。", en: "See Acts 1:9." }
+      - { zh: "有火车火马把他接去", en: "Chariots of fire took him up" }
+      - { zh: "有天使托着他升上去", en: "Angels carried him up" }
+      - { zh: "有一朵云彩把他接去", en: "A cloud took him from their sight" }
+    answer: 2
+    explain: { zh: "耶稣说完话，“他们正看的时候，他就被取上升，有一朵云彩把他接去，便看不见他了”（徒 1:9）。云在旧约常表示神的同在。火车火马接去的是以利亚（王下 2:11）。", en: "As they watched, he was taken up, and a cloud received him out of their sight (Acts 1:9). In the Old Testament the cloud often signals God's presence. Chariots of fire took Elijah (2 Kings 2:11)." }
 ---
 
 ## 旷野里的云柱 | The pillar of cloud in the wilderness

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "大卫为扫罗弹琴以后，发生了什么？", en: "What happened when David played the harp for Saul?" }
     options:
-      - { zh: "扫罗便舒畅爽快，恶魔离了他", en: "Saul was refreshed, and the evil spirit departed" }
-      - { zh: "扫罗立刻立大卫作王", en: "Saul made David king at once" }
-      - { zh: "琴弦断了", en: "The strings broke" }
+      - { zh: "扫罗舒畅爽快，恶魔离开了他", en: "Saul was refreshed and the evil spirit left" }
+      - { zh: "扫罗拿枪要刺死大卫", en: "Saul tried to spear David" }
+      - { zh: "扫罗赏赐大卫许多金银", en: "Saul gave David silver and gold" }
     answer: 0
-    explain: { zh: "见撒母耳记上 16:23。", en: "See 1 Samuel 16:23." }
+    explain: { zh: "从神那里来的恶魔临到扫罗身上，大卫就拿琴用手而弹，“扫罗便舒畅爽快，恶魔离了他”（撒上 16:23）。后来扫罗嫉妒大卫，在大卫弹琴时拿枪刺他（18:10-11），那是另一次。", en: "When the evil spirit came on Saul, David played the harp, and Saul was refreshed and the evil spirit departed (1 Samuel 16:23). Later, jealous, Saul hurled a spear at David while he played (18:10-11), on another occasion." }
   - q: { zh: "所罗门献殿时，歌唱和奏乐的人“声合为一”以后，发生了什么？", en: "At the temple dedication, what happened when the musicians and singers made “one sound”?" }
     options:
-      - { zh: "耶和华的殿有云充满", en: "A cloud filled the house of the Lord" }
-      - { zh: "城墙塌陷", en: "The walls fell down" }
-      - { zh: "地震了", en: "There was an earthquake" }
+      - { zh: "耶和华的殿有云充满", en: "The cloud filled Yahweh's house" }
+      - { zh: "天上降下火来烧尽祭物", en: "Fire fell from heaven on the sacrifice" }
+      - { zh: "百姓都俯伏认罪", en: "The people fell down confessing sin" }
     answer: 0
-    explain: { zh: "见历代志下 5:13。", en: "See 2 Chronicles 5:13." }
+    explain: { zh: "歌唱的和吹号的“声合为一”赞美耶和华，那时“耶和华的殿有云充满”，祭司因云不能站立供职（代下 5:13-14）。火从天降烧尽祭物是所罗门祷告完以后的事（7:1）。", en: "When singers and trumpeters made one sound to praise Yahweh, the house was filled with a cloud, and the priests could not stand to minister (2 Chronicles 5:13-14). Fire from heaven came after Solomon's prayer (7:1)." }
 ---
 
 ## 鼓和舞蹈 | Tambourine and dance

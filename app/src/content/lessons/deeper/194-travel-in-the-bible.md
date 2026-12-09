@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约瑟和马利亚走了多远，才发现耶稣不在同行的人中间？", en: "How far did Joseph and Mary travel before they found Jesus was not in the company?" }
     options:
+      - { zh: "半天的路程", en: "Half a day's journey" }
       - { zh: "一天的路程", en: "A day's journey" }
-      - { zh: "一个星期", en: "A week" }
-      - { zh: "三里路", en: "Three miles" }
-    answer: 0
-    explain: { zh: "见路加福音 2:44。", en: "See Luke 2:44." }
+      - { zh: "三天的路程", en: "Three days' journey" }
+    answer: 1
+    explain: { zh: "约瑟和马利亚以为耶稣在同行的人中间，“走了一天的路程”才发现他不在，就回耶路撒冷去找，过了三天才在殿里找到他（路 2:44-46）。节期的朝圣者成群结队同行，这种情况并不奇怪。", en: "Thinking Jesus was in the traveling group, Joseph and Mary went a day's journey before missing him, returned to Jerusalem, and after three days found him in the temple (Luke 2:44-46). Pilgrims traveled in large groups, so this is understandable." }
   - q: { zh: "埃提阿伯的太监在车上做什么？", en: "What was the Ethiopian official doing in his chariot?" }
     options:
+      - { zh: "和车夫谈论耶路撒冷的见闻", en: "Talking with the driver about Jerusalem" }
       - { zh: "念先知以赛亚的书", en: "Reading the prophet Isaiah" }
-      - { zh: "数银子", en: "Counting money" }
-      - { zh: "睡觉", en: "Sleeping" }
-    answer: 0
-    explain: { zh: "见使徒行传 8:28。", en: "See Acts 8:28." }
+      - { zh: "向神祷告求指引", en: "Praying for guidance" }
+    answer: 1
+    explain: { zh: "这位埃提阿伯女王的银库总管上耶路撒冷礼拜，回来的路上坐在车上“念先知以赛亚的书”（徒 8:27-28）。他念的是以赛亚书 53 章，腓利就从这经上给他讲耶稣。", en: "This treasurer of the Ethiopian queen had worshiped in Jerusalem and, on the way home, sat in his chariot reading the prophet Isaiah (Acts 8:27-28). He was reading Isaiah 53, and Philip began from that passage to tell him about Jesus." }
 ---
 
 ## 结伴同行 | Travelling together

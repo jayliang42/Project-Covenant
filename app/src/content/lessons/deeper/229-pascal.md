@@ -31,18 +31,18 @@ reflect:
 check:
   - q: { zh: "帕斯卡把 1654 年 11 月 23 日夜里的经历记在哪里？", en: "Where did Pascal keep his record of the night of 23 November 1654?" }
     options:
-      - { zh: "写在一张纸上，缝进衣服里，一直随身带着", en: "On a sheet of paper sewn into his coat, which he carried with him" }
-      - { zh: "刻在教堂的墙上", en: "Carved on a church wall" }
-      - { zh: "寄给了费马", en: "In a letter to Fermat" }
-    answer: 0
+      - { zh: "写在《思想录》的第一页", en: "On the first page of the Pensées" }
+      - { zh: "写在纸上，缝进衣服里随身带着", en: "On paper sewn into his coat" }
+      - { zh: "写在给姐姐的信里", en: "In a letter to his sister" }
+    answer: 1
     explain: { zh: "这份文字后来被称为《追思》（Memorial）。", en: "This text later became known as the Memorial." }
   - q: { zh: "《思想录》是什么？", en: "What are the Pensées?" }
     options:
-      - { zh: "帕斯卡为基督教辩护而写的未完成笔记，在他死后出版", en: "Pascal's unfinished notes for a defence of Christianity, published after his death" }
-      - { zh: "一本数学教科书", en: "A mathematics textbook" }
-      - { zh: "一部小说", en: "A novel" }
-    answer: 0
-    explain: { zh: "《思想录》在 1670 年出版。", en: "The Pensées were published in 1670." }
+      - { zh: "批评耶稣会的书信集", en: "Letters criticizing the Jesuits" }
+      - { zh: "为基督教辩护的未完成笔记", en: "Unfinished notes defending Christianity" }
+      - { zh: "关于概率的数学论文", en: "A mathematical treatise on probability" }
+    answer: 1
+    explain: { zh: "《思想录》是帕斯卡计划写的一部基督教护教著作的笔记，他 1662 年去世时还没有完成，1670 年整理出版。批评耶稣会的是他另一部作品《致外省人信札》。", en: "The Pensées are notes for a planned defense of Christianity, unfinished at his death in 1662 and published in 1670. His criticism of the Jesuits was a different work, the Provincial Letters." }
 ---
 
 ## 年轻的数学家和科学家 | A young mathematician and scientist

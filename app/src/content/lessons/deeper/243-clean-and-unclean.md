@@ -31,18 +31,18 @@ reflect:
 check:
   - q: { zh: "按摩西律法，长大痲疯的人要怎样？", en: "Under the law of Moses, what was a person with leprosy to do?" }
     options:
-      - { zh: "喊叫“不洁净了”，独居营外", en: "Cry “Unclean!” and live alone outside the camp" }
-      - { zh: "照常进圣所", en: "Enter the sanctuary as usual" }
-      - { zh: "什么都不用做", en: "Nothing at all" }
+      - { zh: "喊叫“不洁净了”，独居营外", en: "Cry “Unclean!” and live outside the camp" }
+      - { zh: "每天到圣所献赎罪祭", en: "Offer a sin offering daily" }
+      - { zh: "在家里隔离七天就可以", en: "Isolate at home for seven days" }
     answer: 0
-    explain: { zh: "见利未记 13:45-46。", en: "See Leviticus 13:45-46." }
+    explain: { zh: "利未记 13:45-46 说，长大痲疯的人衣服要撕裂，蒙住上唇，喊叫说“不洁净了！不洁净了！”，要独居营外。所以耶稣伸手摸痲疯病人（可 1:41），是让人震惊的举动。", en: "Leviticus 13:45-46: the leper must tear his clothes, cover his upper lip, cry “Unclean! Unclean!” and live alone outside the camp. So Jesus touching a leper (Mark 1:41) was startling." }
   - q: { zh: "彼得在异象中听见什么？", en: "What did Peter hear in his vision?" }
     options:
-      - { zh: "神所洁净的，你不可当作俗物", en: "What God has cleansed, you must not call unclean" }
-      - { zh: "你要远离外邦人", en: "Stay away from Gentiles" }
-      - { zh: "律法已经没有意义", en: "The law means nothing" }
-    answer: 0
-    explain: { zh: "见使徒行传 10:15。", en: "See Acts 10:15." }
+      - { zh: "只有在外邦地才可以吃", en: "Eat only in Gentile lands" }
+      - { zh: "神所洁净的，你不可当作俗物", en: "What God has cleansed, do not call common" }
+      - { zh: "你可以吃，但不可告诉别人", en: "You may eat, but tell no one" }
+    answer: 1
+    explain: { zh: "彼得在异象中看见各样动物，说凡俗物和不洁净的物从来没有吃过。有声音说：“神所洁净的，你不可当作俗物”（徒 10:15）。他后来明白这是叫他不要把外邦人看为不洁（10:28）。", en: "In the vision Peter said he had never eaten anything common or unclean. A voice said, “What God has cleansed, you must not call unclean” (Acts 10:15). He later understood he should not call any person unclean (10:28)." }
 ---
 
 ## 旧约的洁净条例 | The purity laws of the Old Testament

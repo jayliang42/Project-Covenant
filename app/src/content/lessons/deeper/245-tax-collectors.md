@@ -31,18 +31,18 @@ reflect:
 check:
   - q: { zh: "施洗约翰对来受洗的税吏说什么？", en: "What did John the Baptist tell the tax collectors who came to be baptized?" }
     options:
-      - { zh: "除了例定的数目，不要多取", en: "Collect no more than what is appointed to you" }
-      - { zh: "辞掉工作", en: "Quit your job" }
-      - { zh: "不用改变什么", en: "Change nothing" }
+      - { zh: "除了例定的数目，不要多取", en: "Collect no more than appointed" }
+      - { zh: "辞去税吏的工作", en: "Quit tax collecting" }
+      - { zh: "把多取的还四倍", en: "Repay fourfold what was overcharged" }
     answer: 0
-    explain: { zh: "见路加福音 3:12-13。", en: "See Luke 3:12-13." }
+    explain: { zh: "税吏问约翰该做什么，约翰说：“除了例定的数目，不要多取”（路 3:12-13）。他没有要他们辞职。“还四倍”是撒该自己见了耶稣以后说的（路 19:8）。", en: "Tax collectors asked John what to do; he said, “Collect no more than that which is appointed to you” (Luke 3:12-13), without telling them to quit. Repaying fourfold was Zacchaeus' own pledge after meeting Jesus (Luke 19:8)." }
   - q: { zh: "人们怎样批评耶稣和税吏来往？", en: "How did people criticise Jesus for associating with tax collectors?" }
     options:
-      - { zh: "说他是“税吏和罪人的朋友”", en: "They called him “a friend of tax collectors and sinners”" }
-      - { zh: "说他是税吏长", en: "They called him a chief tax collector" }
-      - { zh: "没有人批评", en: "No one criticised him" }
+      - { zh: "说他是税吏和罪人的朋友", en: "They called him a friend of tax collectors and sinners" }
+      - { zh: "说他自己也私下收税", en: "They said he collected taxes himself" }
+      - { zh: "说他是罗马派来的人", en: "They said Rome had sent him" }
     answer: 0
-    explain: { zh: "见马太福音 11:19。", en: "See Matthew 11:19." }
+    explain: { zh: "耶稣说，人子来了也吃也喝，人又说他是贪食好酒的人，是税吏和罪人的朋友（太 11:19）。批评者用这句话嘲笑他，福音书却把它当作对耶稣的真实描写。", en: "Jesus said the Son of Man came eating and drinking, and they called him a glutton and a drunkard, a friend of tax collectors and sinners (Matthew 11:19). Critics meant it as mockery; the Gospels present it as a true portrait." }
 ---
 
 ## 罗马时代的包税 | Tax farming in Roman times

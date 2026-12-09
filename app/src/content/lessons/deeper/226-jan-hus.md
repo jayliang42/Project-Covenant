@@ -33,18 +33,18 @@ reflect:
 check:
   - q: { zh: "胡斯去康斯坦茨会议的时候，得到了什么保证？", en: "What guarantee did Hus have when he went to the Council of Constance?" }
     options:
-      - { zh: "西吉斯蒙德王的安全通行保证", en: "A safe-conduct from King Sigismund" }
-      - { zh: "教宗的赦免", en: "A papal pardon" }
-      - { zh: "什么保证都没有", en: "No guarantee at all" }
-    answer: 0
+      - { zh: "波希米亚贵族的武装护送", en: "An armed escort of Bohemian nobles" }
+      - { zh: "西吉斯蒙德王的安全通行保证", en: "King Sigismund's safe-conduct" }
+      - { zh: "教宗亲笔写的赦免令", en: "A papal pardon" }
+    answer: 1
     explain: { zh: "他得到了安全通行保证，却在到达后不久被关押。", en: "He had a safe-conduct, yet was imprisoned soon after arriving." }
   - q: { zh: "胡斯在受审时怎样回应？", en: "How did Hus respond at his trial?" }
     options:
-      - { zh: "愿意在有人用圣经指出错误时收回，但拒绝收回他说自己从未主张过的观点", en: "He would recant if shown errors from Scripture, but refused to recant views he said he never held" }
-      - { zh: "立刻收回了所有观点", en: "He recanted everything at once" }
-      - { zh: "拒绝说话", en: "He refused to speak" }
+      - { zh: "愿意被圣经证明有错时收回，拒绝收回没说过的话", en: "Willing to recant if shown wrong from Scripture, refusing to recant what he never taught" }
+      - { zh: "当场收回了所有被指控的观点", en: "Recanted everything charged at once" }
+      - { zh: "拒绝回答任何问题", en: "Refused to answer any question" }
     answer: 0
-    explain: { zh: "见本课“康斯坦茨会议”一段。", en: "See the section on the Council of Constance." }
+    explain: { zh: "胡斯表示，若有人用圣经指出他的错，他愿意收回；但会议要他收回一些他说自己从没主张过的观点，他拒绝了，因为那等于承认说谎。1415 年 7 月 6 日他被定为异端，处以火刑。", en: "Hus said he would recant if shown from Scripture that he was wrong, but refused to recant views he said he had never held, since that would be confessing a lie. On July 6, 1415 he was condemned and burned." }
 ---
 
 ## 布拉格的讲道人 | The preacher of Prague

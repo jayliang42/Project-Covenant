@@ -28,10 +28,10 @@ reflect:
 check:
   - q: { zh: "七罪宗这份清单是怎样来的？", en: "Where does the list of seven deadly sins come from?" }
     options:
-      - { zh: "教会从圣经教导中整理出来的，不是圣经原有的清单", en: "The church drew it from biblical teaching; it is not a list found in the Bible" }
-      - { zh: "摩西在西奈山上领受的", en: "Moses received it at Sinai" }
-      - { zh: "宗教改革时才第一次提出", en: "It was first proposed at the Reformation" }
-    answer: 0
+      - { zh: "耶稣在登山宝训中列出的", en: "Listed by Jesus in the Sermon on the Mount" }
+      - { zh: "从圣经教导中整理出来，不是圣经原有的清单", en: "Compiled from biblical teaching, not a list in Scripture" }
+      - { zh: "箴言 6 章列出的七样神所恨恶的", en: "The seven things God hates in Proverbs 6" }
+    answer: 1
     explain: { zh: "维基百科说，这些罪“没有在圣经中明确列出”，是从多处经文发展出来的。", en: "Wikipedia says the sins are not explicitly listed in the Bible. They developed from various passages." }
   - q: { zh: "阿奎那为什么称它们为“首罪”？", en: "Why did Aquinas call them capital sins?" }
     options:

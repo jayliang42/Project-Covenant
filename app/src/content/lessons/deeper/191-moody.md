@@ -35,9 +35,9 @@ check:
     explain: { zh: "1870 年他认识了桑基，两人一起推动了“福音诗歌”的发展。", en: "In 1870 he met Ira Sankey, and together they helped the growth of the gospel hymn." }
   - q: { zh: "1886 年北田的一次大学生聚会，促成了什么运动？", en: "What movement grew out of an 1886 student conference at Northfield?" }
     options:
-      - { zh: "主日学运动", en: "The Sunday School movement" }
+      - { zh: "基督徒青年会的成立", en: "The founding of the YMCA" }
       - { zh: "学生志愿海外宣教运动", en: "The Student Volunteer Movement" }
-      - { zh: "基督徒青年会", en: "The YMCA" }
+      - { zh: "美国主日学联合会", en: "The American Sunday School Union" }
     answer: 1
     explain: { zh: "这个运动的口号是“在这一代把福音传遍世界”。", en: "Its watchword was “the evangelization of the world in this generation.”" }
 sources:
