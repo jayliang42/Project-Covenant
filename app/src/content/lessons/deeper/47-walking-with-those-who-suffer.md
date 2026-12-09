@@ -40,9 +40,9 @@ check:
     explain: { zh: "后来他们开口，坚持说约伯受苦一定是因为犯罪，神最后责备了他们（伯 42:7）。陪伴常常比解释更有帮助。", en: "Later they spoke and insisted Job must be suffering for his sin, and in the end God rebuked them (Job 42:7). Being present often helps more than explaining." }
   - q: { zh: "下面哪一种情况，应当尽快请教会负责的同工和专业人士一同帮助？", en: "In which situation should you quickly involve responsible church leaders and professionals?" }
     options:
-      - { zh: "对方说和家人有些小摩擦", en: "They mention minor family friction" }
-      - { zh: "对方说起想伤害自己或别人，或正在受虐待", en: "They speak of harming themselves or others, or are being abused" }
-      - { zh: "对方说最近工作压力很大", en: "They mention stress at work" }
+      - { zh: "工作压力大，最近睡得不好", en: "Work stress and poor sleep lately" }
+      - { zh: "想伤害自己或别人，或正在受虐待", en: "Thoughts of harming self or others, or ongoing abuse" }
+      - { zh: "和家人有些小摩擦，想找人倾诉", en: "Minor family friction and wanting to talk" }
     answer: 1
     explain: { zh: "这时先顾安全，及时联系当地的紧急服务。“小组里遇到难处时怎么办”一课讲得更详细。", en: "Put safety first and contact local emergency services promptly. The lesson on hard moments in a group covers this in more detail." }
 sources:

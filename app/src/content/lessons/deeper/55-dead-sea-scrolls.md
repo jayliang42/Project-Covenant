@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "昆兰附近 11 个山洞出土的古卷，大部分是什么时候抄写的？", en: "When were most of the scrolls from the eleven caves near Qumran copied?" }
     options:
-      - { zh: "主前 3 世纪到主前 1 世纪", en: "From the third to the first century BC" }
-      - { zh: "主后 10 世纪", en: "In the tenth century AD" }
-      - { zh: "宗教改革时期", en: "During the Reformation" }
+      - { zh: "主前 3 世纪到主前 1 世纪", en: "3rd to 1st century BC" }
+      - { zh: "主后 2 世纪到主后 4 世纪", en: "2nd to 4th century AD" }
+      - { zh: "主前 6 世纪到主前 4 世纪", en: "6th to 4th century BC" }
     answer: 0
     explain: { zh: "大英百科说，昆兰的古卷几乎都抄写于主前 3 世纪到主前 1 世纪；整个犹大旷野出土的古卷，时间跨度大约从主前 3 世纪到主后 2 世纪。", en: "Britannica says the Qumran scrolls date almost entirely from the third to the first century BC; scrolls from all sites in the Judaean wilderness span roughly the third century BC to the second century AD." }
   - q: { zh: "关于昆兰群体是谁，下面哪一项比较准确？", en: "Which statement about the identity of the Qumran community is more accurate?" }
     options:
-      - { zh: "多数学者认为古卷属于住在昆兰的群体，很多人认为是艾赛尼派，但这一点仍有争论", en: "Most scholars think the scrolls belonged to a community living at Qumran, and many think it was Essene, but this is still debated" }
-      - { zh: "他们是最早的基督徒", en: "They were the first Christians" }
-      - { zh: "他们是罗马士兵", en: "They were Roman soldiers" }
-    answer: 0
+      - { zh: "他们是圣殿里的撒都该祭司", en: "They were Sadducean temple priests" }
+      - { zh: "多数学者认为属于昆兰群体，很多人认为是艾赛尼派", en: "Most link them to a Qumran community, often identified as Essenes" }
+      - { zh: "他们是早期的耶路撒冷基督徒", en: "They were early Jerusalem Christians" }
+    answer: 1
     explain: { zh: "古卷里没有提到耶稣或基督徒。它们帮助我们了解耶稣时代以前和同时代的犹太人在想什么。", en: "The scrolls do not mention Jesus or Christians. They help us understand what Jews before and during Jesus' time were thinking." }
 further:
   - label: { zh: "两约之间至四福音：第二圣殿与罗马背景", en: "Between the Testaments and the Gospels: Second Temple and Roman background" }

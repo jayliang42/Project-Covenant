@@ -40,9 +40,9 @@ check:
     explain: { zh: "信条说要停下自己的工作、言语和关于工作和娱乐的思想，把整日用在公开和私下的敬拜上，以及必需和怜悯的事上。", en: "The Confession says to rest from one's own work, words, and thoughts about employment and recreation, and to give the whole day to public and private worship and to duties of necessity and mercy." }
   - q: { zh: "路德在《大教理问答》里怎样讲第三条诫命（即十诫的安息日诫命）？", en: "How does Luther treat the Sabbath commandment (his third commandment) in the Large Catechism?" }
     options:
-      - { zh: "守某一天的规定是给犹太人的，但仍需要休息和聚会听道", en: "The rule of a set day was for Jews, but rest and hearing God's word remain" }
-      - { zh: "基督徒必须在星期六完全停工", en: "Christians must stop all work on Saturday" }
-      - { zh: "休息和敬拜都不再需要固定的时间", en: "Rest and worship no longer need set times" }
+      - { zh: "守某一天是给犹太人的，但仍要休息、聚会听道", en: "A set day was for Jews, but rest and hearing the word remain" }
+      - { zh: "基督徒必须在星期六完全停工休息", en: "Christians must fully rest on Saturday" }
+      - { zh: "主日必须像旧约安息日一样严格遵守", en: "Sunday must be kept as strictly as the old Sabbath" }
     answer: 0
     explain: { zh: "路德说，使一天成为圣日的是神的话，而不是外在的停工。", en: "Luther says that what makes a day holy is God's word, not outward rest." }
 sources:

@@ -40,9 +40,9 @@ check:
     explain: { zh: "这卷书比之前已知最早的完整希伯来文以赛亚书抄本早了约一千年，内容和后来的抄本基本一致。", en: "It is about a thousand years older than the earliest complete Hebrew copies of Isaiah known before, and its content largely agrees with the later copies." }
   - q: { zh: "关于以赛亚书的作者，下面哪一项准确？", en: "Which statement about the authorship of Isaiah is accurate?" }
     options:
-      - { zh: "所有学者都认为全书由三个人合写", en: "All scholars hold that three people wrote it" }
-      - { zh: "许多学者认为 40–66 章出于后来的作者，也有人主张全书出于以赛亚", en: "Many scholars assign 40–66 to later authors; others hold to Isaiah throughout" }
-      - { zh: "所有学者都认为全书出于以赛亚一人", en: "All scholars hold that Isaiah wrote it all" }
+      - { zh: "所有学者都认为全书由三个人合写", en: "All scholars hold three authors wrote it" }
+      - { zh: "学者对 40–66 章的作者看法不一", en: "Scholars differ on who wrote chapters 40–66" }
+      - { zh: "所有学者都认为全书出于以赛亚一人", en: "All scholars hold Isaiah wrote it all" }
     answer: 1
     explain: { zh: "两种看法都承认这卷书是一个整体，有共同的主题，例如“以色列的圣者”这个称呼贯穿全书。", en: "Both views recognise the book as a unity with shared themes. The title “the Holy One of Israel,” for example, runs through the whole book." }
 further:

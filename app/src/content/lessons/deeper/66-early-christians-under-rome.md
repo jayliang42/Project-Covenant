@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "按罗马总督普林尼（约主后 112 年）给皇帝图拉真的信，基督徒聚会时做什么？", en: "According to the Roman governor Pliny's letter to Emperor Trajan (about AD 112), what did Christians do when they met?" }
     options:
-      - { zh: "在固定的日子天亮以前聚会，唱诗赞美基督如同赞美神，并且立誓不偷盗、不奸淫、不欺诈", en: "They met on a fixed day before dawn, sang a hymn to Christ as to a god, and bound themselves not to commit theft, adultery, or fraud" }
-      - { zh: "密谋推翻罗马政府", en: "They plotted to overthrow the Roman government" }
-      - { zh: "向罗马的神明献祭", en: "They sacrificed to the Roman gods" }
-    answer: 0
+      - { zh: "夜间聚会讨论罗马的政局", en: "Met at night to discuss politics" }
+      - { zh: "每天在神庙外公开讲道", en: "Preached daily outside temples" }
+      - { zh: "天亮前聚会唱诗赞美基督，立誓不行恶", en: "Met before dawn to sing to Christ and vowed to do no wrong" }
+    answer: 2
     explain: { zh: "普林尼处死了坚持不放弃信仰的人。图拉真回信说，不要主动搜捕基督徒，也不要接受匿名的指控。", en: "Pliny executed those who refused to give up their faith. Trajan replied that Christians were not to be sought out, and anonymous accusations were not to be accepted." }
   - q: { zh: "主后 362 年前后，罗马皇帝尤利安（反对基督教）在信中承认了什么？", en: "Around AD 362, what did the emperor Julian, an opponent of Christianity, admit in a letter?" }
     options:
-      - { zh: "“不敬的加利利人”不但养活他们自己的穷人，也养活我们的穷人", en: "That “the impious Galileans” fed their own poor and “ours as well”" }
-      - { zh: "基督徒都很富有", en: "That Christians were all wealthy" }
-      - { zh: "基督徒从不帮助别人", en: "That Christians never helped anyone" }
-    answer: 0
+      - { zh: "他们从不纳税", en: "They never pay taxes" }
+      - { zh: "他们也养活我们的穷人", en: "They feed our poor as well as theirs" }
+      - { zh: "他们比我们更富有", en: "They are richer than we are" }
+    answer: 1
     explain: { zh: "尤利安认为，基督徒对陌生人的善待和对死者的照顾，是基督教传开的原因之一。", en: "Julian believed that the Christians' kindness to strangers and care for the dead were among the reasons Christianity spread." }
 further:
   - label: { zh: "史料与考古旁证索引", en: "Index of Historical and Archaeological Evidence" }

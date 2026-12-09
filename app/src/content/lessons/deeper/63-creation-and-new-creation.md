@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "罗马书 8 章说受造之物在盼望什么？", en: "According to Romans 8, what does creation hope for?" }
     options:
-      - { zh: "脱离败坏的辖制，得享神儿女自由的荣耀", en: "To be delivered from the bondage of decay into the liberty of the glory of the children of God" }
-      - { zh: "永远消失", en: "To disappear forever" }
-      - { zh: "保持现在的样子", en: "To stay as it is" }
+      - { zh: "脱离败坏，得享神儿女自由的荣耀", en: "Freedom from decay into the glory of God's children" }
+      - { zh: "被毁灭，好让新世界取代", en: "Destruction to make way for a new world" }
+      - { zh: "回到伊甸园原来的样子", en: "A return to Eden as it was" }
     answer: 0
     explain: { zh: "保罗说一切受造之物“一同叹息，劳苦”，等候得赎。这说明神的救赎也关乎整个受造界。", en: "Paul says the whole creation “groans and travails” as it waits for redemption. God's redemption concerns the whole creation as well." }
   - q: { zh: "彼得后书 3:10 有一处抄本差异，涉及什么？", en: "What does the textual variant in 2 Peter 3:10 concern?" }
     options:
-      - { zh: "较晚的抄本说地和其上的物“都要烧尽”，较早的西乃抄本和梵蒂冈抄本作“要被显露（被发现）”", en: "Later manuscripts say the earth and its works “will be burned up,” while the earlier Sinaiticus and Vaticanus read “will be found” (exposed)" }
-      - { zh: "这节经文在所有抄本里完全一样", en: "The verse is identical in all manuscripts" }
-      - { zh: "这节经文讲的是创造", en: "The verse is about creation" }
-    answer: 0
+      - { zh: "“天”还是“地”", en: "Whether it says “heaven” or “earth”" }
+      - { zh: "“主的日子”还是“审判的日子”", en: "Whether it says “day of the Lord” or “day of judgment”" }
+      - { zh: "“烧尽”还是“被显露”", en: "Whether it says “burned up” or “laid bare”" }
+    answer: 2
     explain: { zh: "和合本照前一种读法。学者沃尔特斯认为后一种读法指世界像金属被火炼净一样，经过审判而被更新。", en: "The Chinese Union Version follows the first reading. The scholar Al Wolters argues that the second pictures the world purified like metal in a furnace, renewed through judgment." }
 further:
   - label: { zh: "圣经的圣约", en: "Covenants of the Bible" }

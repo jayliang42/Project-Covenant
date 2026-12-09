@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "主后 787 年第二次尼西亚会议怎样看圣像？", en: "How did the Second Council of Nicaea in 787 regard icons?" }
     options:
-      - { zh: "圣像应当受到尊敬，但敬拜只归给神", en: "Icons merit reverence and veneration, but adoration belongs to God alone" }
-      - { zh: "圣像应当全部毁掉", en: "All icons should be destroyed" }
-      - { zh: "圣像本身就是神", en: "Icons are themselves divine" }
+      - { zh: "圣像应受尊敬，敬拜只归给神", en: "Icons may be venerated; worship belongs to God alone" }
+      - { zh: "圣像应当从教堂里全部移除", en: "Icons should be removed from churches" }
+      - { zh: "圣像只能用在私人家里", en: "Icons may be used only at home" }
     answer: 0
     explain: { zh: "这次会议是为了结束 726 年开始的“圣像破坏之争”。东正教和天主教都接受它的结论。", en: "The council sought to end the Iconoclastic Controversy that began in 726. Orthodox and Catholics both accept its conclusion." }
   - q: { zh: "《奥格斯堡信条》第 21 条怎样看圣徒？", en: "How does Article 21 of the Augsburg Confession view the saints?" }
     options:
-      - { zh: "可以纪念圣徒，效法他们的信心和善行；但圣经没有教导人向圣徒祈求，基督是唯一的中保", en: "Saints may be remembered so that we follow their faith and good works, but Scripture does not teach invoking them; Christ is the one Mediator" }
-      - { zh: "应当忘记所有圣徒", en: "All saints should be forgotten" }
-      - { zh: "每天要向圣徒祈祷", en: "One should pray to the saints daily" }
-    answer: 0
+      - { zh: "应当完全不提圣徒的名字", en: "Saints' names should not be mentioned" }
+      - { zh: "可以纪念和效法圣徒，但不向他们祈求", en: "Saints may be remembered and imitated, not invoked" }
+      - { zh: "应当每天向圣徒祈求代祷", en: "Saints should be invoked daily" }
+    answer: 1
     explain: { zh: "这是信义宗的立场，大多数新教教会也持类似的看法。", en: "This is the Lutheran position, and most Protestant churches hold a similar view." }
 sources:
   - label: { zh: "第二次尼西亚会议（大英百科）", en: "Second Council of Nicaea (Encyclopaedia Britannica)" }

@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "但以理书是用哪两种语言写的？", en: "In which two languages is Daniel written?" }
     options:
-      - { zh: "希伯来文和亚兰文（2:4 下半到 7:28 是亚兰文）", en: "Hebrew and Aramaic (2:4b–7:28 is Aramaic)" }
-      - { zh: "希腊文和拉丁文", en: "Greek and Latin" }
-      - { zh: "只有希伯来文", en: "Hebrew only" }
-    answer: 0
+      - { zh: "希伯来文和希腊文", en: "Hebrew and Greek" }
+      - { zh: "亚兰文和波斯文", en: "Aramaic and Persian" }
+      - { zh: "希伯来文和亚兰文", en: "Hebrew and Aramaic" }
+    answer: 2
     explain: { zh: "语言的分界和故事、异象的分界并不一致，这是这卷书的一个特点。", en: "The language division does not match the division between stories and visions, which is one of the book's distinctive features." }
   - q: { zh: "耶稣在大祭司面前说“你们必看见人子……驾着天上的云降临”，是引用哪里？", en: "When Jesus told the high priest, “You will see the Son of Man... coming with the clouds of the sky,” what was he drawing on?" }
     options:
-      - { zh: "但以理书 7:13-14 的异象", en: "The vision of Daniel 7:13-14" }
-      - { zh: "创世记 1 章", en: "Genesis 1" }
-      - { zh: "诗篇 23 篇", en: "Psalm 23" }
-    answer: 0
+      - { zh: "以西结书 1:26-28", en: "Ezekiel 1:26-28" }
+      - { zh: "诗篇 2:7-9", en: "Psalm 2:7-9" }
+      - { zh: "但以理书 7:13-14", en: "Daniel 7:13-14" }
+    answer: 2
     explain: { zh: "但以理看见“一位像人子的，驾着天云而来”，得了永远的权柄和国度。“人子”是耶稣最常用的自称。", en: "Daniel saw “one like a son of man” coming with the clouds and receiving an everlasting dominion and kingdom. “Son of Man” was Jesus' most frequent way of referring to himself." }
 sources:
   - label: { zh: "圣经文学：但以理书（大英百科）", en: "Biblical literature: Daniel (Encyclopaedia Britannica)" }

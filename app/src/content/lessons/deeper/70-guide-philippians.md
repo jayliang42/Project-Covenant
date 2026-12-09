@@ -40,9 +40,9 @@ check:
     explain: { zh: "前面两节说：“我知道怎样处卑贱，也知道怎样处丰富……或饱足，或饥饿，或有余，或缺乏，随事随在，我都得了秘诀”（腓 4:12）。4:13 是这段话的结论。", en: "The verses before it say Paul knows how to live humbly and how to abound, how to be filled and to be hungry (Philippians 4:12). Verse 13 is the conclusion of that passage." }
   - q: { zh: "保罗在腓立比书 2:5-11 用基督的什么榜样劝勉信徒？", en: "What example of Christ does Paul use in Philippians 2:5-11 to exhort believers?" }
     options:
-      - { zh: "基督虚己、取了奴仆的形像，顺服以至于死，后来被神升为至高", en: "Christ emptied himself, took the form of a servant, was obedient to death, and was then highly exalted by God" }
-      - { zh: "基督在旷野禁食四十天", en: "Christ fasted forty days in the wilderness" }
-      - { zh: "基督洁净圣殿", en: "Christ cleansed the temple" }
+      - { zh: "基督虚己顺服以至于死", en: "Christ emptied himself and obeyed to death" }
+      - { zh: "基督在旷野胜过试探", en: "Christ overcame temptation in the wilderness" }
+      - { zh: "基督为门徒洗脚", en: "Christ washed the disciples' feet" }
     answer: 0
     explain: { zh: "保罗先劝他们“看别人比自己强”（腓 2:3），再用基督的谦卑作榜样。他引用这段话，是为了说明信徒彼此应当怎样相待。", en: "Paul first urges them to count others better than themselves (Philippians 2:3), then gives Christ's humility as the example. He uses the passage to show how believers should treat one another." }
 further:

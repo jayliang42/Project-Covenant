@@ -40,10 +40,10 @@ check:
     explain: { zh: "“巴比伦”是早期教会对罗马的代称。传统认为彼得晚年在罗马，并在尼禄逼迫时殉道。", en: "“Babylon” was an early Christian code name for Rome. Tradition holds that Peter spent his last years in Rome and was martyred under Nero." }
   - q: { zh: "关于信徒受苦，彼得前书怎样教导？", en: "What does 1 Peter teach about believers' suffering?" }
     options:
-      - { zh: "不要以为奇怪；基督也受过苦，给我们留下榜样；为作基督徒受苦，不要羞耻", en: "Don't be surprised; Christ also suffered and left an example; if you suffer as a Christian, don't be ashamed" }
-      - { zh: "信徒如果受苦，一定是因为信心不够", en: "If believers suffer, it must be because their faith is weak" }
-      - { zh: "信徒应当用武力反击", en: "Believers should fight back by force" }
-    answer: 0
+      - { zh: "受苦表示信心不够，要多祷告", en: "Suffering shows weak faith; pray more" }
+      - { zh: "要设法离开受苦的地方", en: "Try to escape the place of suffering" }
+      - { zh: "不要奇怪，基督也受过苦，不要羞耻", en: "Don't be surprised; Christ suffered too; don't be ashamed" }
+    answer: 2
     explain: { zh: "见彼得前书 2:21、4:12、4:16。信里也提醒，不要因为作恶受苦（彼前 4:15），要存着无亏的良心（彼前 3:16）。", en: "See 1 Peter 2:21; 4:12; 4:16. The letter also warns against suffering for doing wrong (1 Peter 4:15) and calls for a good conscience (1 Peter 3:16)." }
 further:
   - label: { zh: "圣经地点", en: "Bible Places" }

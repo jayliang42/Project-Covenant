@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "学者 Richard Burridge 认为福音书属于哪一种古代文体？", en: "To which ancient genre does the scholar Richard Burridge assign the Gospels?" }
     options:
-      - { zh: "希腊罗马的传记（bios）", en: "Greco-Roman biography (bios)" }
-      - { zh: "犹太的启示文学", en: "Jewish apocalyptic literature" }
-      - { zh: "希腊的悲剧剧本", en: "Greek tragic drama" }
+      - { zh: "希腊罗马的传记", en: "Greco-Roman biography" }
+      - { zh: "犹太的启示文学", en: "Jewish apocalyptic" }
+      - { zh: "希腊的历史编年", en: "Greek historical chronicle" }
     answer: 0
     explain: { zh: "古代传记是一种灵活的文体，常常集中写人物的言行和死亡，不一定按时间写完一生。Burridge 也提醒，不要用现代传记的标准衡量福音书。", en: "Ancient biography was a flexible genre that often focused on a person's words, deeds, and death, without covering a whole life in order. Burridge also warns against judging the Gospels by the standards of modern biography." }
   - q: { zh: "关于马太、马可、路加三卷福音书的关系，现在多数学者持什么看法？", en: "What do most scholars now hold about the relationship among Matthew, Mark, and Luke?" }

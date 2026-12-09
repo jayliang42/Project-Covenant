@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "约伯的三个朋友主要坚持什么看法？", en: "What view do Job's three friends mainly insist on?" }
     options:
-      - { zh: "受苦一定是因为犯了罪，约伯应当认罪", en: "Suffering must come from sin, so Job should confess" }
-      - { zh: "神不关心人", en: "God does not care about people" }
-      - { zh: "受苦是没有意义的偶然", en: "Suffering is meaningless chance" }
-    answer: 0
+      - { zh: "约伯受苦是为了将来得更多祝福", en: "Job suffers to gain greater blessing later" }
+      - { zh: "受苦一定是因为犯罪，约伯该认罪", en: "Suffering must come from sin; Job should repent" }
+      - { zh: "受苦是撒但的作为，与神无关", en: "Suffering is Satan's work, unrelated to God" }
+    answer: 1
     explain: { zh: "读者从第 1–2 章已经知道约伯受苦并不是因为犯罪。最后神说，他们议论神“不如我的仆人约伯说的是”（伯 42:7）。", en: "Readers know from chapters 1–2 that Job's suffering is not because of sin. At the end God says they have not spoken of him what is right, “as my servant Job has” (Job 42:7)." }
   - q: { zh: "神从旋风中回答约伯时，主要做了什么？", en: "When God answers Job from the whirlwind, what does he mainly do?" }
     options:
-      - { zh: "用一连串关于创造的问题，让约伯看见神的智慧和权能，但没有解释约伯受苦的原因", en: "Asks a series of questions about creation, showing Job God's wisdom and power, without explaining why Job suffered" }
-      - { zh: "详细说明天上发生的事", en: "Explains in detail what happened in heaven" }
-      - { zh: "责备约伯犯了很多罪", en: "Rebukes Job for many sins" }
-    answer: 0
+      - { zh: "把天上的对话告诉了约伯", en: "Told Job about the heavenly conversation" }
+      - { zh: "同意朋友们的看法，责备约伯", en: "Agreed with the friends and rebuked Job" }
+      - { zh: "问了许多创造的事，却没有解释受苦的原因", en: "Asked about creation without explaining the suffering" }
+    answer: 2
     explain: { zh: "约伯回答：“我从前风闻有你，现在亲眼看见你”（伯 42:5）。", en: "Job answers, “I had heard of you by the hearing of the ear, but now my eye sees you” (Job 42:5)." }
 further:
   - label: { zh: "不同时候读的诗篇", en: "Psalms for Different Times" }

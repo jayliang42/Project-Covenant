@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "使徒行传的“我们”段落（例如 16:10-17）常被用来说明什么？", en: "What are the “we” passages of Acts (for example 16:10-17) often taken to show?" }
     options:
-      - { zh: "作者是保罗的同伴，亲身经历了部分旅程；也有学者认为这只是一种文学写法", en: "That the author was Paul's companion on parts of the journeys; some scholars think it is only a literary device" }
-      - { zh: "作者是彼得", en: "That Peter was the author" }
-      - { zh: "全书是用第一人称写的", en: "That the whole book is written in the first person" }
-    answer: 0
+      - { zh: "这些段落是后来的抄写者加上的", en: "These passages were added by later copyists" }
+      - { zh: "作者可能亲身参与了部分旅程", en: "The author may have taken part in the journeys" }
+      - { zh: "作者是彼得，记的是自己的旅程", en: "The author was Peter recording his own travels" }
+    answer: 1
     explain: { zh: "2 世纪中期起，教会一致认为作者是医生路加。大英百科介绍的批判学者认为“我们”段落不一定表示作者是保罗的同伴。", en: "From the mid-second century the church held unanimously that the author was Luke the physician. Critical scholars summarised by Britannica argue that the “we” passages do not necessarily mean the author travelled with Paul." }
   - q: { zh: "读使徒行传时，为什么要分辨“描述”和“规定”？", en: "Why distinguish between describing and prescribing when reading Acts?" }
     options:
-      - { zh: "书中记下的事不一定都是要每个时代照做的模式，例如抽签选使徒、凡物公用", en: "Not everything recorded is a pattern for every age, such as casting lots to choose an apostle or holding all things in common" }
-      - { zh: "因为使徒行传里的事都没有发生过", en: "Because nothing in Acts really happened" }
-      - { zh: "因为使徒行传只讲规定，不讲故事", en: "Because Acts gives only rules, no stories" }
-    answer: 0
+      - { zh: "书中的事件大多没有历史根据", en: "Most events lack historical basis" }
+      - { zh: "书中只有命令，没有叙事", en: "The book contains only commands" }
+      - { zh: "记下的事不一定都是每个时代要照做的", en: "Not everything recorded is a pattern for every age" }
+    answer: 2
     explain: { zh: "例如受圣灵的经历在书中有几种不同的次序，各传统对哪些是常态有不同的理解。", en: "For example, the order of receiving the Spirit differs in several episodes, and the traditions understand differently which pattern is the norm." }
 further:
   - label: { zh: "使徒行传与保罗书信：旅程年代与城市史料对照", en: "Acts and Paul: Journeys, Chronology, and Urban Evidence" }

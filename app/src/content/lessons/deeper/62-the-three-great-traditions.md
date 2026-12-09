@@ -40,9 +40,9 @@ check:
     explain: { zh: "其余约 1% 属于其他群体。皮尤把五旬节派和灵恩派分别计算，他们分布在各传统中。", en: "The remaining 1% belong to other groups. Pew counts Pentecostals and charismatics separately; they are found across the traditions." }
   - q: { zh: "下面哪一项是三大传统共同承认的？", en: "Which of these do all three traditions affirm?" }
     options:
-      - { zh: "三位一体、耶稣是完全的神也是完全的人、尼西亚信经", en: "The Trinity, Jesus as fully God and fully human, and the Nicene Creed" }
-      - { zh: "圣礼的数目", en: "The number of sacraments" }
-      - { zh: "教宗的权柄", en: "The authority of the pope" }
+      - { zh: "三位一体和尼西亚信经", en: "The Trinity and the Nicene Creed" }
+      - { zh: "七件圣礼", en: "Seven sacraments" }
+      - { zh: "教宗的首要地位", en: "Papal primacy" }
     answer: 0
     explain: { zh: "这些是早期大公会议确定的信仰，三大传统都接受。圣礼的数目和教宗的权柄正是分歧所在。", en: "These are the faith defined by the early ecumenical councils, accepted by all three. The number of sacraments and the pope's authority are among the points of difference." }
 further:

@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "哥林多前书 15:3-5 为什么特别重要？", en: "Why is 1 Corinthians 15:3-5 especially important?" }
     options:
-      - { zh: "它记录了保罗“领受又传给”哥林多人的福音要点：基督死了、埋葬了、第三天复活、显给矶法和十二使徒看", en: "It records the gospel Paul “received” and “delivered”: Christ died, was buried, was raised on the third day, and appeared to Cephas and the Twelve" }
-      - { zh: "它讲的是圣餐的做法", en: "It describes how to hold the Lord's Supper" }
-      - { zh: "它是一首关于爱的诗", en: "It is a poem about love" }
-    answer: 0
+      - { zh: "它规定了主日聚会的程序", en: "It sets the order of Sunday worship" }
+      - { zh: "它说明了属灵恩赐的次序", en: "It ranks spiritual gifts" }
+      - { zh: "它记下了保罗领受又传下的福音要点", en: "It records the gospel Paul received and passed on" }
+    answer: 2
     explain: { zh: "这封信约写于主后 53 或 54 年，所以这段话说明，复活的见证在耶稣死后二十多年以内已经被当作早已传下来的内容。", en: "The letter was written around AD 53 or 54, so this passage shows that the resurrection testimony was already being handed on as received tradition within about twenty-odd years of Jesus' death." }
   - q: { zh: "关于祭偶像之物，保罗的原则是什么？", en: "What is Paul's principle on food offered to idols?" }
     options:
-      - { zh: "偶像算不得什么，但要谨慎，免得自己的自由成了软弱人的绊脚石", en: "An idol is nothing, but be careful that your liberty does not become a stumbling block to the weak" }
-      - { zh: "什么都可以吃，不必考虑别人", en: "Eat anything without considering others" }
-      - { zh: "基督徒什么肉都不能吃", en: "Christians may eat no meat at all" }
-    answer: 0
+      - { zh: "基督徒一律不可吃任何市场的肉", en: "Christians must never eat market meat" }
+      - { zh: "偶像算不得什么，但不要绊倒软弱的人", en: "Idols are nothing, but don't trip up the weak" }
+      - { zh: "什么都可以吃，不必考虑别人", en: "Eat anything without regard for others" }
+    answer: 1
     explain: { zh: "这个原则后来常被用在其他“可行可不行”的事上，例如喝酒、过节的习俗。", en: "This principle has often been applied to other matters of conscience, such as drinking or festival customs." }
 further:
   - label: { zh: "使徒行传与保罗书信：旅程年代与城市史料对照", en: "Acts and Paul: Journeys, Chronology, and Urban Evidence" }

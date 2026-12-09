@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "耶利米书 29:11“我知道我向你们所怀的意念是赐平安的意念”最初是对谁说的？", en: "To whom was Jeremiah 29:11, “I know the thoughts that I think toward you ... thoughts of peace,” first addressed?" }
     options:
-      - { zh: "被掳到巴比伦的犹太人，神说七十年满了以后才使他们回来", en: "The Jews exiled in Babylon, to whom God said he would bring them back after seventy years" }
-      - { zh: "刚刚打了胜仗的以色列军队", en: "An Israelite army that had just won a battle" }
-      - { zh: "耶利米自己的家人", en: "Jeremiah's own family" }
-    answer: 0
+      - { zh: "刚刚打了胜仗的以色列军队", en: "Israel's army after a victory" }
+      - { zh: "留在耶路撒冷的西底家王", en: "King Zedekiah in Jerusalem" }
+      - { zh: "被掳到巴比伦、要住七十年的人", en: "Exiles in Babylon facing seventy years" }
+    answer: 2
     explain: { zh: "前一节说：“为巴比伦所定的七十年满了以后，我要眷顾你们……使你们仍回此地”（耶 29:10）。这个应许是给要在外邦住很久的人，叫他们在那里盖房、栽种、为那城祷告。", en: "The verse before says, “After seventy years are accomplished for Babylon, I will visit you ... in causing you to return to this place” (Jeremiah 29:10). The promise was for people who would live abroad a long time, and who were told to build houses, plant, and pray for that city." }
   - q: { zh: "新约哪一卷书完整引用了耶利米书 31 章“新约”的应许？", en: "Which New Testament book quotes the “new covenant” promise of Jeremiah 31 in full?" }
     options:

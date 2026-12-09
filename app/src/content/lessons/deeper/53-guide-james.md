@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "路德说雅各书是“稻草的书信”，是在什么意义上说的？", en: "In what sense did Luther call James an “epistle of straw”?" }
     options:
-      - { zh: "和约翰福音、罗马书、彼得前书等书相比，他认为雅各书较少直接讲福音；他仍把它保留在德文圣经里", en: "Compared with John, Romans, 1 Peter, and others, he felt James said less directly about the gospel; he still kept it in his German Bible" }
-      - { zh: "他把雅各书从圣经里删掉了", en: "He removed James from the Bible" }
-      - { zh: "他认为雅各书是最重要的一卷书", en: "He thought James was the most important book" }
-    answer: 0
+      - { zh: "他认为雅各书是新约最重要的一卷", en: "He thought James the most important book" }
+      - { zh: "他认为雅各书较少直接讲福音，仍保留在圣经里", en: "He thought James said little of the gospel, yet kept it in his Bible" }
+      - { zh: "他把雅各书从德文圣经里删掉了", en: "He removed James from his German Bible" }
+    answer: 1
     explain: { zh: "这句话出自 1522 年德文新约的总序言，1537 年以后的版本删去了这句话。路德把雅各书和希伯来书、犹大书、启示录排在新约的最后。", en: "The remark comes from the general preface to the 1522 German New Testament and was dropped from editions after 1537. Luther placed James with Hebrews, Jude, and Revelation at the end of the New Testament." }
   - q: { zh: "改革宗常怎样解释保罗说“人称义是因着信”和雅各说“人称义是因着行为，不是单因着信”？", en: "How do Reformed interpreters often reconcile Paul's “a man is justified by faith” with James's “by works, a man is justified, and not only by faith”?" }
     options:
-      - { zh: "两人用“称义”的意思不同：保罗讲神宣告人为义，雅各讲行为证明信心是真的", en: "They use “justify” differently: Paul means God declares a person righteous; James means works show that faith is real" }
-      - { zh: "雅各书是错的", en: "James is wrong" }
-      - { zh: "保罗书信是错的", en: "Paul is wrong" }
-    answer: 0
+      - { zh: "雅各书后来被教会改写过", en: "James was later rewritten by the church" }
+      - { zh: "保罗晚年改变了看法", en: "Paul changed his mind late in life" }
+      - { zh: "两人讲的“称义”意思不同", en: "They use “justify” in different senses" }
+    answer: 2
     explain: { zh: "两人反对的对象也不同：保罗反对靠守律法得救，雅各反对没有行为的空口的信。保罗自己也说“使人生发仁爱的信心才有功效”（加 5:6）。", en: "They also oppose different things: Paul opposes salvation by keeping the law, and James opposes an empty faith without works. Paul himself speaks of “faith working through love” (Galatians 5:6)." }
 sources:
   - label: { zh: "稻草的书信？路德和雅各书（Themelios，The Gospel Coalition）", en: "The Epistle of Straw: Reflections on Luther and the Epistle of James (Themelios, The Gospel Coalition)" }

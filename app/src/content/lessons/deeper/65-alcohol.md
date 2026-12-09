@@ -40,9 +40,9 @@ check:
     explain: { zh: "“不要醉酒，酒能使人放荡；乃要被圣灵充满”（弗 5:18）。分歧在于是否可以适量饮酒。", en: "“Don't be drunken with wine, in which is dissipation, but be filled with the Spirit” (Ephesians 5:18). The disagreement is over moderate drinking." }
   - q: { zh: "2006 年美南浸信会的决议说了什么？", en: "What did the Southern Baptist Convention's 2006 resolution say?" }
     options:
-      - { zh: "完全反对制造、广告、销售和饮用含酒精的饮料，并且引起了会内的辩论", en: "It expressed total opposition to manufacturing, advertising, distributing, and consuming alcoholic beverages, and it was debated within the convention" }
-      - { zh: "鼓励信徒适量饮酒", en: "It encouraged moderate drinking" }
-      - { zh: "允许在圣餐中使用葡萄酒", en: "It approved wine for communion" }
+      - { zh: "完全反对饮用含酒精的饮料，引起会内辩论", en: "Total opposition to alcohol, sparking internal debate" }
+      - { zh: "鼓励信徒在家适量饮酒", en: "Moderate drinking at home is encouraged" }
+      - { zh: "圣餐必须使用发酵的葡萄酒", en: "Communion must use fermented wine" }
     answer: 0
     explain: { zh: "反对这项决议的人认为，圣经禁止的是醉酒，不一定是喝酒本身；他们也提到耶稣把水变成酒。", en: "Those who opposed it argued that Scripture forbids drunkenness, not necessarily drinking itself, and pointed out that Jesus turned water into wine." }
 sources:

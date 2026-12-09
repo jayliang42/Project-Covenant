@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "预备分享时，本课建议第一步做什么？", en: "What does this lesson suggest as the first step in preparing a talk?" }
     options:
-      - { zh: "先自己反复读经文，弄明白它在原来的上下文里说什么", en: "Read the passage repeatedly yourself and understand what it says in its original context" }
-      - { zh: "先找几个有趣的故事", en: "First find some interesting stories" }
-      - { zh: "先决定要讲多长时间的笑话", en: "First decide how long the jokes should be" }
+      - { zh: "反复读经文，弄明白它原来的意思", en: "Read the passage until you understand its meaning" }
+      - { zh: "先找几个能吸引人的故事", en: "Find some engaging stories first" }
+      - { zh: "先查别人讲过的讲章", en: "Look up others' sermons first" }
     answer: 0
     explain: { zh: "尼希米记 8:8 说，利未人“清清楚楚地念神的律法书，讲明意思，使百姓明白所念的”。先明白，才能讲明。", en: "Nehemiah 8:8 says they “read in the book... distinctly; and they gave the sense, so that they understood the reading.” You need to understand before you can explain." }
   - q: { zh: "下面哪一种是本课提到的常见毛病？", en: "Which of these is a common fault mentioned in this lesson?" }
     options:
-      - { zh: "只拿经文当引子，讲的其实是自己想讲的话", en: "Using the passage only as a springboard and actually talking about whatever one wanted to say" }
-      - { zh: "把经文读出来", en: "Reading the passage aloud" }
-      - { zh: "最后一起祷告", en: "Praying together at the end" }
-    answer: 0
+      - { zh: "分享结束时一起简短祷告", en: "Closing with a short prayer together" }
+      - { zh: "把经文当引子，讲的是自己想讲的", en: "Using the text as a springboard for one's own ideas" }
+      - { zh: "讲之前把经文完整读出来", en: "Reading the passage aloud first" }
+    answer: 1
     explain: { zh: "分享的内容应当从经文本身出来。也要避免内容太多、时间太长。", en: "What you say should come from the passage itself. Also avoid including too much and running too long." }
 further:
   - label: { zh: "读经工具箱", en: "Bible Reading Toolkit" }

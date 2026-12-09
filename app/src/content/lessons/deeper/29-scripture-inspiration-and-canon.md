@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "天主教的旧约比新教的多出哪些书？", en: "Which books does the Catholic Old Testament have beyond the Protestant one?" }
     options:
-      - { zh: "以诺书、禧年书和十二族长遗训", en: "Enoch, Jubilees and the Testaments of the Twelve Patriarchs" }
-      - { zh: "多马福音、彼得福音和黑马牧人书", en: "The Gospel of Thomas, Gospel of Peter and Shepherd of Hermas" }
-      - { zh: "多俾亚传、友弟德传、智慧篇、德训篇、玛加伯上下等", en: "Tobit, Judith, Wisdom, Sirach, 1–2 Maccabees and others" }
+      - { zh: "以诺书、禧年书、十二族长遗训", en: "Enoch, Jubilees, Testaments of the Patriarchs" }
+      - { zh: "多马福音、彼得福音、黑马牧人书", en: "Gospel of Thomas, Gospel of Peter, Shepherd of Hermas" }
+      - { zh: "多俾亚传、友弟德传、玛加伯上下等", en: "Tobit, Judith, 1–2 Maccabees and others" }
     answer: 2
     explain: { zh: "这些书天主教称为“次经”或“第二正典”，1546 年特兰托会议确认为正典。新教多称为“旁经”，认为可读但不作教义的根据。东正教的旧约还多几卷，例如玛加伯三书和以斯得拉一书。", en: "Catholics call these the deuterocanonical books, and the Council of Trent confirmed them as canonical in 1546. Protestants usually call them the Apocrypha, useful to read but not a basis for doctrine. The Orthodox Old Testament includes a few more, such as 3 Maccabees and 1 Esdras." }
   - q: { zh: "1978 年的《芝加哥圣经无误声明》主张什么？", en: "What does the 1978 Chicago Statement on Biblical Inerrancy affirm?" }

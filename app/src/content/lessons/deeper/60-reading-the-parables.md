@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "路加福音 15 章的三个比喻（失羊、失钱、浪子）是对谁讲的？", en: "To whom were the three parables of Luke 15 (lost sheep, lost coin, lost son) addressed?" }
     options:
-      - { zh: "对抱怨耶稣“接待罪人，又同他们吃饭”的法利赛人和文士", en: "To the Pharisees and scribes who complained that Jesus “welcomes sinners, and eats with them”" }
-      - { zh: "只对十二个门徒", en: "Only to the twelve disciples" }
-      - { zh: "对罗马士兵", en: "To Roman soldiers" }
-    answer: 0
+      - { zh: "刚被呼召的十二个门徒", en: "The newly called Twelve" }
+      - { zh: "从各城来听道的税吏", en: "Tax collectors from the towns" }
+      - { zh: "抱怨耶稣接待罪人的法利赛人和文士", en: "Pharisees and scribes grumbling that he welcomed sinners" }
+    answer: 2
     explain: { zh: "所以浪子比喻的结尾落在大儿子身上：他代表的正是在外面不肯进来的法利赛人。", en: "That is why the parable of the lost son ends with the elder brother: he stands for the Pharisees who refuse to come in." }
   - q: { zh: "关于比喻的寓意解释，下面哪一项比较准确？", en: "Which statement about allegorical readings of the parables is more accurate?" }
     options:
-      - { zh: "古代教父常把细节逐一解为寓意；近代学者曾强调只有一个要点；今天很多学者认为一个比喻可以有几个要点，但要从上下文出发", en: "Ancient fathers often gave each detail a symbolic meaning; modern scholars once stressed a single point; many scholars today allow several points but start from the context" }
-      - { zh: "比喻的每个细节都必须有象征意义", en: "Every detail of a parable must carry symbolic meaning" }
-      - { zh: "比喻没有任何意思", en: "Parables mean nothing" }
-    answer: 0
+      - { zh: "每个比喻只能有一个要点", en: "Each parable has exactly one point" }
+      - { zh: "比喻可以有几个要点，但要从上下文出发", en: "Parables may have several points, read in context" }
+      - { zh: "每个细节都必须有象征意义", en: "Every detail must be symbolic" }
+    answer: 1
     explain: { zh: "耶稣自己也解释过撒种的比喻里几样东西代表什么（可 4:13-20），所以比喻里可以有象征，但不必给每个细节都找意思。", en: "Jesus himself explained what several things in the parable of the sower stand for (Mark 4:13-20), so parables can contain symbols, but not every detail needs a meaning." }
 further:
   - label: { zh: "耶稣的比喻", en: "The Parables of Jesus" }

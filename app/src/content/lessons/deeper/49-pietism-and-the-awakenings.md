@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "1675 年施本尔在《敬虔的愿望》里提出了什么？", en: "What did Spener propose in Pia Desideria (1675)?" }
     options:
-      - { zh: "让信徒更多读整本圣经、在小组中一起查经，恢复“信徒皆祭司”，信仰要在爱人上表现出来", en: "That believers read the whole Bible more, study it together in groups, recover the priesthood of believers, and show faith in love of neighbour" }
-      - { zh: "废除所有教义", en: "Abolishing all doctrine" }
-      - { zh: "只让神职人员读圣经", en: "Letting only clergy read the Bible" }
-    answer: 0
+      - { zh: "把讲道改为用拉丁文以示庄重", en: "Preach in Latin for reverence" }
+      - { zh: "多读圣经、小组查经、信徒皆祭司、爱心实践", en: "More Bible reading, small groups, the priesthood of believers, love in action" }
+      - { zh: "废除信条，只保留主祷文", en: "Abolish creeds, keep only the Lord's Prayer" }
+    answer: 1
     explain: { zh: "他还提出要改革神学教育，讲道要造就人的内心。他在法兰克福家中办的查经小组，参加的人后来被称为“敬虔派”。", en: "He also called for reforming theological education and for preaching aimed at edifying the inner life. Those who joined the Bible study groups in his home in Frankfurt came to be called Pietists." }
   - q: { zh: "大觉醒的影响包括什么？", en: "What were some effects of the Great Awakening?" }
     options:
-      - { zh: "推动了普林斯顿、布朗等学校的建立，也使很多宗派内部发生分裂", en: "It spurred the founding of schools such as Princeton and Brown, and it also divided many denominations" }
-      - { zh: "结束了所有宗派的分别", en: "It ended all denominational differences" }
-      - { zh: "只影响了欧洲", en: "It affected only Europe" }
-    answer: 0
+      - { zh: "只影响了城市里的富人", en: "It affected only wealthy city dwellers" }
+      - { zh: "推动建立学校，也使宗派内部分裂", en: "It spurred new colleges and also split denominations" }
+      - { zh: "使各宗派合并为一个美国教会", en: "It merged denominations into one church" }
+    answer: 1
     explain: { zh: "有人支持复兴，有人反对，同一个宗派里常常因此分成两派。", en: "Some supported the revival and others rejected it, so denominations often split into two camps." }
 further:
   - label: { zh: "基督教传统", en: "Christian Traditions" }

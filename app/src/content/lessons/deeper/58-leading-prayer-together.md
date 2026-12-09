@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "使徒行传 4 章信徒一起祷告时，是从哪里开始的？", en: "When the believers prayed together in Acts 4, where did they begin?" }
     options:
-      - { zh: "先称颂神是创造天地海和其中万物的主，再引用诗篇，然后才求神赐胆量", en: "They first praised God as maker of heaven, earth, and sea, quoted a psalm, and only then asked for boldness" }
-      - { zh: "先长篇讨论各人的问题", en: "With a long discussion of everyone's problems" }
-      - { zh: "只是安静不说话", en: "Simply in silence" }
-    answer: 0
+      - { zh: "先为逼迫他们的人祷告", en: "Praying for persecutors first" }
+      - { zh: "先称颂神是创造天地的主", en: "Praising God as Creator first" }
+      - { zh: "先认罪，求神赦免", en: "Confessing sin first" }
+    answer: 1
     explain: { zh: "从神是谁开始祷告，能帮助人把眼光从问题转向神。", en: "Starting from who God is helps people turn their eyes from their problems to God." }
   - q: { zh: "本课建议怎样让新来的人自在地参与？", en: "How does this lesson suggest helping newcomers take part comfortably?" }
     options:
-      - { zh: "说明可以只说一句话，也可以默祷，不点名要人开口", en: "Explain that a single sentence or silent prayer is fine, and don't call on people by name" }
-      - { zh: "要求每个人轮流大声祷告五分钟", en: "Require everyone to pray aloud in turn for five minutes" }
-      - { zh: "只让带领者祷告", en: "Let only the leader pray" }
-    answer: 0
+      - { zh: "请他们先听几次，再轮流开口", en: "Have them listen several times, then take turns" }
+      - { zh: "给他们一份写好的祷告词照着念", en: "Give them a written prayer to read" }
+      - { zh: "说明可以只说一句或默祷，不点名", en: "Explain they can say one line or pray silently; no naming" }
+    answer: 2
     explain: { zh: "保罗提醒，祷告要让在座的人听得懂，能一同说“阿们”（林前 14:16）。简单、清楚的祷告帮助所有人参与。", en: "Paul notes that prayer should be understandable so that others can say “Amen” (1 Corinthians 14:16). Simple, clear prayers help everyone join in." }
 further:
   - label: { zh: "圣经中的祷告", en: "Prayers in the Bible" }

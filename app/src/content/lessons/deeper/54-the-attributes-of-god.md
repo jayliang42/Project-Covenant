@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "神学上常把神的属性分为哪两类？", en: "Into what two groups does theology often divide God's attributes?" }
     options:
-      - { zh: "只属于神的（如永恒、无所不在）和人可以在有限程度上有份的（如爱、圣洁、智慧）", en: "Those belonging to God alone (such as eternity and omnipresence) and those people can share in a limited way (such as love, holiness, and wisdom)" }
-      - { zh: "好的和坏的", en: "Good ones and bad ones" }
-      - { zh: "旧约的和新约的", en: "Old Testament ones and New Testament ones" }
+      - { zh: "只属于神的，和人可以有份的", en: "Those unique to God and those humans can share" }
+      - { zh: "旧约显明的，和新约显明的", en: "Those shown in the Old and in the New Testament" }
+      - { zh: "圣父的，和圣子的", en: "Those of the Father and those of the Son" }
     answer: 0
     explain: { zh: "改革宗常称为“不可传递的”和“可传递的”属性。", en: "Reformed theology often calls them “incommunicable” and “communicable” attributes." }
   - q: { zh: "“开放神论”主张什么？", en: "What does open theism hold?" }
     options:
-      - { zh: "神知道将来一切可能的情况，但不是完全预先知道受造物会作出的每一个自由选择", en: "God knows every possible future but does not exhaustively foreknow which free choices his creatures will make" }
-      - { zh: "神不存在", en: "God does not exist" }
-      - { zh: "神预定了每一件事，人没有选择", en: "God has predetermined everything and people have no choice" }
-    answer: 0
+      - { zh: "神预定了每一件事，人没有选择", en: "God determines everything; humans have no choice" }
+      - { zh: "神创造世界以后就不再介入", en: "God does not intervene after creation" }
+      - { zh: "神不完全预先知道人的每一个自由选择", en: "God does not exhaustively foreknow every free choice" }
+    answer: 2
     explain: { zh: "2003 年，福音派神学会投票时，没有达到开除两位开放神论学者所需的三分之二多数，但很多福音派神学家批评这个看法。", en: "In 2003 the Evangelical Theological Society's vote fell short of the two-thirds majority needed to expel two open theist scholars, though many evangelical theologians criticise the view." }
 sources:
   - label: { zh: "《威斯敏斯德信条》第 2 章", en: "Westminster Confession of Faith, Chapter 2" }

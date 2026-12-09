@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "以弗所书的结构大致怎样？", en: "What is the rough structure of Ephesians?" }
     options:
-      - { zh: "1–3 章讲神在基督里所做的，4–6 章讲信徒因此要怎样生活", en: "Chapters 1–3 tell what God has done in Christ; chapters 4–6 tell how believers should live in response" }
-      - { zh: "全书都是旅行记录", en: "The whole book is a travel record" }
-      - { zh: "全书都是诗歌", en: "The whole book is poetry" }
-    answer: 0
+      - { zh: "1–3 章讲教会制度，4–6 章讲末世", en: "1–3 on church order, 4–6 on the end times" }
+      - { zh: "1–3 章讲保罗的旅程，4–6 章讲问候", en: "1–3 on Paul's travels, 4–6 on greetings" }
+      - { zh: "1–3 章讲神的作为，4–6 章讲信徒的生活", en: "Chapters 1–3 on God's work, 4–6 on believers' life" }
+    answer: 2
     explain: { zh: "第 4 章开头的“所以”是转折点：“我……劝你们：既然蒙召，行事为人就当与蒙召的恩相称”（弗 4:1）。", en: "The “therefore” at the start of chapter 4 is the turning point: “I... beg you to walk worthily of the calling with which you were called” (Ephesians 4:1)." }
   - q: { zh: "关于以弗所书 1:1 的“在以弗所”，下面哪一项准确？", en: "Which statement about “in Ephesus” in Ephesians 1:1 is accurate?" }
     options:
-      - { zh: "最早的一些抄本和引文没有这几个字，所以有人认为这封信原本是写给几间教会传阅的", en: "Some of the earliest manuscripts and citations lack these words, so some think the letter was originally circulated among several churches" }
-      - { zh: "所有抄本都有这几个字", en: "Every manuscript has these words" }
-      - { zh: "这封信是写给罗马的", en: "The letter was written to Rome" }
-    answer: 0
+      - { zh: "所有古抄本都有这几个字", en: "All ancient manuscripts include them" }
+      - { zh: "这几个字原来写的是“在老底嘉”", en: "The words originally read “in Laodicea”" }
+      - { zh: "最早的一些抄本没有这几个字", en: "Some of the earliest manuscripts lack these words" }
+    answer: 2
     explain: { zh: "保罗在以弗所住了大约三年（徒 20:31），信里却没有问候任何人，这也使一些人认为它是一封传阅的信。", en: "Paul lived in Ephesus for about three years (Acts 20:31), yet the letter greets no one by name, which also leads some to think it was a circular letter." }
 sources:
   - label: { zh: "保罗致以弗所人书（大英百科）", en: "Letter of Paul to the Ephesians (Encyclopaedia Britannica)" }
