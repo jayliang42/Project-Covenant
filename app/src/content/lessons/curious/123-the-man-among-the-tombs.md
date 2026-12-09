@@ -3,8 +3,8 @@ title:
   zh: "住在坟茔里的人：将主为你所做的告诉他们"
   en: "The man among the tombs: tell them what the Lord has done for you"
 summary:
-  zh: "耶稣渡过加利利海，一个被污鬼附着的人从坟茔里出来迎着他。没有人能捆住他，他昼夜喊叫，伤害自己。耶稣把污鬼赶出去，那人就坐着，穿上衣服，心里明白过来。他想跟随耶稣，耶稣却叫他回家，把主为他所做的事告诉亲人。本课读马可福音 5:1-20。"
-  en: "When Jesus crossed the Sea of Galilee, a man with an unclean spirit came out of the tombs to meet him. No one could bind him; night and day he cried out and harmed himself. Jesus drove the unclean spirit out, and the man was found sitting, clothed, and in his right mind. He wanted to go with Jesus, but Jesus sent him home to tell his family what the Lord had done for him. This lesson reads Mark 5:1-20."
+  zh: "耶稣从一个住在坟茔里的人身上赶出污鬼，那人心里明白过来，被差回家去讲主为他做的事。从被捆绑到被差遣。"
+  en: "Jesus frees a man living among the tombs, who is then sent home to tell what the Lord has done. From bondage to being sent."
 unit: jesus-works
 order: 13
 minutes: 6

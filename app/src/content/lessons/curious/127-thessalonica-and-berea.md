@@ -3,8 +3,8 @@ title:
   zh: "帖撒罗尼迦和庇哩亚：天天考查圣经"
   en: "Thessalonica and Berea: examining the Scriptures daily"
 summary:
-  zh: "保罗和西拉离开腓立比，来到帖撒罗尼迦，一连三个安息日本着圣经讲解基督必须受害、从死里复活。有人相信了，也有人招聚匪类闹事，弟兄们只好连夜把他们送走。到了庇哩亚，那里的人“甘心领受这道，天天考查圣经，要晓得这道是与不是”。本课读使徒行传 17:1-15。"
-  en: "After leaving Philippi, Paul and Silas came to Thessalonica, where for three Sabbaths Paul reasoned from the Scriptures that the Christ had to suffer and rise from the dead. Some believed; others gathered a mob, and the believers sent the two away by night. In Berea the people “received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so.” This lesson reads Acts 17:1-15."
+  zh: "保罗在帖撒罗尼迦讲道引起骚动，在庇哩亚遇见天天考查圣经的人。两座城，两种回应福音的方式。"
+  en: "Paul's preaching stirs a riot in Thessalonica, while the Bereans examine the Scriptures daily. Two cities, two ways of receiving the gospel."
 unit: story-end
 order: 3
 minutes: 6

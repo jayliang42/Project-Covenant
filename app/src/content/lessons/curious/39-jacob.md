@@ -3,8 +3,8 @@ title:
   zh: "雅各：抓住脚跟的人，后来叫以色列"
   en: "Jacob: the heel-grabber who became Israel"
 summary:
-  zh: "以色列这个民族的名字，来自一个人：雅各。他一出生就抓住哥哥的脚跟，后来骗了哥哥的长子名分和父亲的祝福，逃到远方，自己也被舅舅欺骗。神却在他逃亡的路上向他显现，又在他回乡前和他摔跤，给他改名叫以色列。本课读雅各的故事。"
-  en: "The nation of Israel takes its name from one man: Jacob. He was born grabbing his brother's heel, later took his brother's birthright and his father's blessing by trickery, fled far away, and was himself deceived by his uncle. Yet God appeared to him as he fled, and wrestled with him before he returned home, renaming him Israel. This lesson reads Jacob's story."
+  zh: "雅各骗了哥哥和父亲，逃亡时却遇见神，回乡前和神摔跤，被改名叫以色列。一个有缺点的人怎样被神改变。"
+  en: "Jacob deceives his brother and father, meets God while fleeing, and wrestles with him before returning home, renamed Israel. How God changes a flawed man."
 unit: story-beginnings
 order: 10
 minutes: 7

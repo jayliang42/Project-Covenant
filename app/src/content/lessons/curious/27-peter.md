@@ -3,8 +3,8 @@ title:
   zh: "彼得：跌倒又被挽回的门徒"
   en: "Peter: the disciple who fell and was restored"
 summary:
-  zh: "彼得是渔夫，性子急，常常第一个开口。他认出耶稣是基督，也在耶稣受审的晚上三次不认他。复活的耶稣没有放弃他，后来他成了教会的领袖。本课讲彼得的故事，以及各传统对“在这磐石上”这句话的不同理解。"
-  en: "Peter was a fisherman, impulsive, often the first to speak. He recognised Jesus as the Christ, and on the night of Jesus' trial he denied him three times. The risen Jesus did not give up on him, and he became a leader of the church. This lesson tells Peter's story and notes how traditions understand “on this rock” differently."
+  zh: "渔夫彼得认出耶稣是基督，也三次不认主，复活的耶稣挽回了他，后来他成了教会的领袖。也介绍对“在这磐石上”的不同理解。"
+  en: "The fisherman Peter confessed Jesus as Christ, then denied him three times; the risen Jesus restored him to lead the church. Also explains different readings of “on this rock.”"
 unit: church-begins
 order: 5
 minutes: 7

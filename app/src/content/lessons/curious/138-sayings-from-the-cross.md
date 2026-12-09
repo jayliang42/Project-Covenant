@@ -3,8 +3,8 @@ title:
   zh: "十字架上的七句话：从“父啊，赦免他们”到“成了”"
   en: "Seven sayings from the cross: from “Father, forgive them” to “It is finished”"
 summary:
-  zh: "四本福音书一共记下了耶稣在十字架上说的七句话。没有一本福音书把七句全部记下；后来的教会把它们收集在一起，常在受难节默想。这七句话里有赦免、应许、照顾、呼求、口渴、完成和交托。本课按常见的顺序一句一句地读。"
-  en: "Together the four Gospels record seven sayings of Jesus from the cross. No single Gospel records all seven; the later church gathered them together and often meditates on them on Good Friday. They speak of forgiveness, promise, care, anguish, thirst, completion, and trust. This lesson reads them one by one in their traditional order."
+  zh: "四卷福音书记下耶稣在十字架上的七句话，包括赦免、应许、照顾、呼求和交托。一句一句地默想。"
+  en: "The four Gospels record seven sayings of Jesus from the cross: forgiveness, promise, care, a cry, thirst, completion and trust. A meditation on each."
 unit: jesus-cross
 order: 9
 minutes: 8

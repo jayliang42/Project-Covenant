@@ -3,8 +3,8 @@ title:
   zh: "客西马尼园：“愿你的意旨成全”"
   en: "Gethsemane: “your desire be done”"
 summary:
-  zh: "被捕前的那个晚上，耶稣带门徒到客西马尼祷告。他心里忧伤，俯伏在地，求父叫这杯离开他，又说要照父的意思。门徒却睡着了。犹大带人来拿他，彼得拔刀砍人，耶稣却医好了那人的耳朵，门徒都逃走了。本课读福音书里客西马尼的这一段。"
-  en: "On the night before his arrest, Jesus took his disciples to Gethsemane to pray. Filled with sorrow, he fell on his face and asked the Father to let the cup pass from him, and he also asked that the Father's will be done. The disciples fell asleep. Judas came with a crowd to seize him, Peter drew a sword, Jesus healed the injured man's ear, and all the disciples fled. This lesson reads the Gethsemane account in the Gospels."
+  zh: "被捕前一夜，耶稣在客西马尼园忧伤祷告，求父的旨意成全，门徒却睡着了。随后犹大带人来捉拿他。"
+  en: "On the night before his arrest Jesus prays in anguish in Gethsemane, yielding to the Father's will while the disciples sleep. Then Judas arrives with the arresting party."
 unit: jesus-cross
 order: 7
 minutes: 6

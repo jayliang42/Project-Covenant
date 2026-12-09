@@ -3,8 +3,8 @@ title:
   zh: "亚干：藏在帐棚里的东西和“指望的门”"
   en: "Achan: what was hidden in the tent, and “a door of hope”"
 summary:
-  zh: "耶利哥城倒塌以后，神吩咐以色列人不可取那当灭的物。亚干却看见一件美好的衣服和金银，“就贪爱这些物件，便拿去了”，藏在帐棚的地里。以色列人随后在小小的艾城打了败仗。约书亚劝亚干认罪，亚干说出了一切，结局却很沉重。几百年后，先知何西阿说，神要把那个叫“连累”的亚割谷变成“指望的门”。本课读约书亚记 7 章。"
-  en: "After Jericho fell, God told Israel not to take any of the things devoted to destruction. But Achan saw a beautiful robe and silver and gold, “then I coveted them and took them,” and hid them in the ground in his tent. Soon afterward Israel was defeated at the small town of Ai. Joshua urged Achan to confess, and Achan told everything, yet the ending was grim. Centuries later the prophet Hosea said God would make the valley of Achor, whose name means trouble, into “a door of hope.” This lesson reads Joshua 7."
+  zh: "亚干私取了当灭的物，以色列在艾城打了败仗。隐藏的罪怎样连累群体，神后来又应许把亚割谷变成指望的门。"
+  en: "Achan secretly takes forbidden plunder, and Israel is defeated at Ai. How hidden sin harms a community, and how God later promised hope in the Valley of Achor."
 unit: story-land
 order: 3
 minutes: 7

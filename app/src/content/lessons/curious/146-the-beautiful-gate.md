@@ -3,8 +3,8 @@ title:
   zh: "美门口的瘸腿人：“只把我所有的给你”"
   en: "The lame man at the Beautiful Gate: “what I have, that I give you”"
 summary:
-  zh: "五旬节以后不久，彼得和约翰上圣殿祷告，遇见一个生来瘸腿、天天在殿门口求钱的人。彼得说：“金银我都没有，只把我所有的给你：我奉拿撒勒人耶稣基督的名，叫你起来行走！”那人就跳起来赞美神。彼得、约翰因此被带到公会，却放胆说：“我们所看见所听见的，不能不说。”本课读使徒行传 3–4 章。"
-  en: "Not long after Pentecost, Peter and John went up to the temple to pray and met a man, lame from birth, who begged at the temple gate every day. Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!” The man leapt up praising God. Peter and John were brought before the council because of it, yet they boldly said, “we can't help telling the things which we saw and heard.” This lesson reads Acts 3–4."
+  zh: "彼得和约翰在美门口奉耶稣的名叫一个生来瘸腿的人起来走路，被带到公会时仍放胆作见证。没有金银，却有耶稣的名。"
+  en: "At the Beautiful Gate Peter and John heal a man lame from birth in Jesus' name, then testify boldly before the council. No silver or gold, but Jesus' name."
 unit: church-begins
 order: 2
 minutes: 6

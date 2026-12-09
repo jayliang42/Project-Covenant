@@ -3,8 +3,8 @@ title:
   zh: "亚略巴古的讲论：保罗向雅典人讲“未识之神”"
   en: "The speech at the Areopagus: Paul tells the Athenians about the “unknown god”"
 summary:
-  zh: "保罗来到雅典，看见满城都是偶像，心里着急。他在会堂里讲，也在市场上和遇见的人讨论。哲学家把他带到亚略巴古，他就从城里一座写着“未识之神”的坛讲起，讲到创造万物的神，讲到人当悔改，讲到耶稣从死里复活。有人讥笑，有人想再听，也有几个人信了。本课读使徒行传 17 章的这段故事。"
-  en: "When Paul came to Athens, he was troubled to see the city full of idols. He spoke in the synagogue and discussed with people he met in the marketplace. Philosophers brought him to the Areopagus, and he began from an altar in the city inscribed “TO AN UNKNOWN GOD,” and went on to speak of the God who made all things, of the call to repent, and of Jesus' resurrection from the dead. Some mocked, some wanted to hear more, and a few believed. This lesson reads this story from Acts 17."
+  zh: "保罗在雅典的亚略巴古，从“未识之神”的坛讲到创造主、悔改和耶稣复活。怎样向不同背景的人讲福音。"
+  en: "At the Areopagus in Athens Paul moves from an altar to an unknown god to the Creator, repentance and the resurrection. How to share the gospel with people of a different background."
 unit: story-end
 order: 4
 minutes: 6

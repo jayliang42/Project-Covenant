@@ -3,8 +3,8 @@ title:
   zh: "路司得：被当作神，又被石头打"
   en: "Lystra: hailed as gods, then stoned"
 summary:
-  zh: "保罗和巴拿巴在路司得医好了一个生来瘸腿的人。众人以为神降临了，要向他们献祭。两位使徒撕开衣裳，喊着说：“我们也是人。”没过多久，众人又被挑唆，用石头打保罗，把他拖到城外。本课读使徒行传 14 章，看使徒怎样面对称赞和逼迫，也看他们怎样向不认识圣经的人讲神。"
-  en: "At Lystra, Paul and Barnabas healed a man lame from birth. The crowd thought the gods had come down and wanted to offer sacrifices to them. The apostles tore their clothes and cried out, “We also are men.” Soon afterward the crowd was stirred up, stoned Paul, and dragged him out of the city. This lesson reads Acts 14, seeing how the apostles faced both praise and persecution, and how they spoke of God to people who did not know the Scriptures."
+  zh: "在路司得，保罗和巴拿巴先被当作神，接着保罗被石头打。使徒怎样面对称赞和逼迫，又怎样向不认识圣经的人讲神。"
+  en: "At Lystra Paul and Barnabas are hailed as gods, then Paul is stoned. How the apostles faced praise and persecution, and spoke of God to people without the Scriptures."
 unit: church-begins
 order: 11
 minutes: 6

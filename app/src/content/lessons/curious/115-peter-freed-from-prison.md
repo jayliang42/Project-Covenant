@@ -3,8 +3,8 @@ title:
   zh: "彼得出监：教会为他切切地祷告"
   en: "Peter freed from prison: the church prayed earnestly for him"
 summary:
-  zh: "希律王杀了使徒雅各，又把彼得关进监牢，打算过了逾越节就当众处置他。“教会却为他切切地祷告神。”就在行刑前一夜，天使把彼得领出了监牢。彼得去敲一个信徒家的门，开门的使女高兴得忘了开门，里面祷告的人还以为她疯了。本课读使徒行传 12 章。"
-  en: "King Herod killed the apostle James and put Peter in prison, intending to bring him before the people after Passover. “But constant prayer was made by the assembly to God for him.” On the night before, an angel led Peter out of prison. Peter knocked at a believer's door; the servant girl was so glad she forgot to open it, and the people praying inside thought she was out of her mind. This lesson reads Acts 12."
+  zh: "希律把彼得下在监里，教会切切地为他祷告，天使在行刑前夜把他领出来。一个关于祷告和意外答应的故事。"
+  en: "Herod imprisons Peter, the church prays earnestly, and an angel leads him out the night before his trial. A story about prayer and surprising answers."
 unit: church-begins
 order: 7
 minutes: 6

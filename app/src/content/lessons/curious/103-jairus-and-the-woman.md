@@ -3,8 +3,8 @@ title:
   zh: "睚鲁的女儿和患血漏的女人：路上被打断的神迹"
   en: "Jairus's daughter and the woman who touched his cloak: an interrupted miracle"
 summary:
-  zh: "管会堂的睚鲁俯伏在耶稣脚前，求他去救快要死的小女儿。耶稣跟他同去，路上却停了下来：一个患了十二年血漏的女人，从后头摸了他的衣裳。耶稣转过身来找她，称她为“女儿”。就在这时，有人来报信：“你的女儿死了。”耶稣说：“不要怕，只要信！”本课读马可福音 5 章，看耶稣怎样对待一个有地位的父亲和一个被人忽略的女人。"
-  en: "Jairus, a synagogue ruler, fell at Jesus' feet and begged him to save his dying little daughter. Jesus went with him, but stopped on the way: a woman who had suffered from bleeding for twelve years touched his clothes from behind. Jesus turned to find her and called her “Daughter.” Just then word came: “Your daughter is dead.” Jesus said, “Don't be afraid, only believe.” This lesson reads Mark 5 and sees how Jesus treated a father of standing and a woman others overlooked."
+  zh: "耶稣去救睚鲁快死的女儿，路上停下来照顾一个患血漏十二年的女人。他怎样对待一个有地位的父亲和一个被忽略的女人。"
+  en: "On his way to save Jairus' dying daughter, Jesus stops for a woman bleeding for twelve years. See how he treats a man of standing and a woman others overlooked."
 unit: jesus-works
 order: 7
 minutes: 6

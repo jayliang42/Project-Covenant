@@ -3,8 +3,8 @@ title:
   zh: "跟随耶稣的妇女：从加利利到空坟墓"
   en: "The women who followed Jesus: from Galilee to the empty tomb"
 summary:
-  zh: "福音书说，除了十二个门徒，还有许多妇女跟随耶稣，用自己的财物供给他。马大和马利亚接待他，一位妇女用香膏膏他，几位妇女站在十字架旁边，又第一个看见空坟墓。抹大拉的马利亚是第一个见到复活耶稣的人。本课读这些妇女的故事，也澄清一个流传很久的误会。"
-  en: "The Gospels say that besides the twelve, many women followed Jesus and supported him from their own means. Martha and Mary welcomed him, a woman anointed him with perfume, and several women stood near the cross and were the first to find the empty tomb. Mary Magdalene was the first to see the risen Jesus. This lesson reads these women's stories and clears up a long-standing misunderstanding."
+  zh: "许多妇女跟随耶稣，供给他，站在十字架旁，又最先看见空坟墓。也澄清一个关于抹大拉的马利亚流传很久的误会。"
+  en: "Many women followed and supported Jesus, stood by the cross and were first to find the empty tomb. Also corrects a long-standing misunderstanding about Mary Magdalene."
 unit: jesus-people
 order: 15
 minutes: 7

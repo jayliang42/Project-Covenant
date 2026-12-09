@@ -3,8 +3,8 @@ title:
   zh: "旷野四十天：耶稣受试探"
   en: "Forty days in the wilderness: the temptation of Jesus"
 summary:
-  zh: "耶稣受洗以后，被圣灵引到旷野，禁食四十天，受魔鬼的试探。魔鬼三次试探他，耶稣三次都用“经上记着说”回答，引的都是申命记里以色列人在旷野四十年的经文。本课读这段故事，看耶稣怎样在以色列失败的地方得胜，以及这对受试探的人有什么帮助。"
-  en: "After his baptism, Jesus was led by the Spirit into the wilderness, fasted forty days, and was tempted by the devil. Three times the devil tempted him, and three times Jesus answered, “It is written,” each time quoting Deuteronomy's words about Israel's forty years in the wilderness. This lesson reads the story, sees how Jesus succeeded where Israel failed, and asks how this helps those who are tempted."
+  zh: "耶稣在旷野禁食四十天，三次用申命记的话回答魔鬼的试探。他在以色列失败的地方得胜，也帮助受试探的人。"
+  en: "Jesus fasts forty days in the wilderness and answers the devil's three temptations from Deuteronomy. He succeeds where Israel failed, and helps those who are tempted."
 unit: jesus-beginning
 order: 7
 minutes: 7

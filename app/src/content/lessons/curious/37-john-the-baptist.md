@@ -3,8 +3,8 @@ title:
   zh: "施洗约翰：为耶稣预备道路的人"
   en: "John the Baptist: the one who prepared the way for Jesus"
 summary:
-  zh: "四卷福音书讲耶稣公开出来工作，都先讲到一个人：施洗约翰。他在旷野呼召人悔改，在约旦河为人施洗，也为耶稣施洗。他说：“他必兴旺，我必衰微。”本课读约翰的故事：他是谁，他传了什么，他怎样指向耶稣，以及他在监里的疑问。"
-  en: "All four Gospels introduce Jesus' public ministry by first telling of one man: John the Baptist. He called people to repent in the wilderness, baptized them in the Jordan, and baptized Jesus too. He said, “He must increase, but I must decrease.” This lesson reads John's story: who he was, what he preached, how he pointed to Jesus, and the question he asked from prison."
+  zh: "施洗约翰在旷野呼召人悔改，为耶稣施洗，说“他必兴旺，我必衰微”，后来在监里也有疑问。他怎样指向耶稣。"
+  en: "John the Baptist called people to repent, baptized Jesus, said he must decrease, and later had doubts in prison. How he pointed to Jesus."
 unit: jesus-beginning
 order: 6
 minutes: 7

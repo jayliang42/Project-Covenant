@@ -3,8 +3,8 @@ title:
   zh: "五个饼两条鱼：分给这许多人还算什么呢？"
   en: "Five loaves and two fish: what are these among so many?"
 summary:
-  zh: "许多人跟着耶稣来到加利利海对岸的山上。耶稣问腓力：“我们从哪里买饼叫这些人吃呢？”腓力算了算，钱不够。安得烈找到一个孩童，带着五个大麦饼、两条鱼，却说：“分给这许多人还算什么呢？”耶稣祝谢了，把饼和鱼分给众人，大家都吃饱了，剩下的零碎装满了十二个篮子。本课读约翰福音 6:1-15。"
-  en: "A great crowd followed Jesus to a hillside across the Sea of Galilee. Jesus asked Philip, “Where are we to buy bread, that these may eat?” Philip worked out that the money would not be enough. Andrew found a boy with five barley loaves and two fish, but asked, “What are these among so many?” Jesus gave thanks and distributed the bread and fish, everyone ate their fill, and the leftover pieces filled twelve baskets. This lesson reads John 6:1-15."
+  zh: "一个孩童的五饼二鱼，耶稣祝谢后分给五千人，剩下的装满十二个篮子。看起来微小的东西，在耶稣手里足够有余。"
+  en: "A boy's five loaves and two fish feed five thousand, with twelve baskets left over. In Jesus' hands what looks too small becomes more than enough."
 unit: jesus-works
 order: 10
 minutes: 6

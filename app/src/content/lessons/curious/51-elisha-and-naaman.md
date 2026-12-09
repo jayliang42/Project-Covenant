@@ -3,8 +3,8 @@ title:
   zh: "以利沙和乃缦：在约旦河里沐浴七回"
   en: "Elisha and Naaman: washing seven times in the Jordan"
 summary:
-  zh: "以利亚升天以后，他的门徒以利沙接续作先知。他帮助欠债的寡妇，开仆人的眼睛看见神的军队。最有名的故事是亚兰的元帅乃缦：他长了大麻风，听了一个被掳小女孩的话来找以利沙，却因为治法太简单而发怒。本课读以利沙的故事，看神怎样恩待一个外族人，耶稣后来也提到这件事。"
-  en: "After Elijah was taken up, his disciple Elisha took up the prophetic task. He helped a widow in debt and opened his servant's eyes to see God's armies. The best-known story is of Naaman, the Aramean commander: struck with leprosy, he came to Elisha on the word of a captive Israelite girl, and then grew angry because the cure was so simple. This lesson reads Elisha's story and sees how God showed grace to a foreigner, an event Jesus later recalled."
+  zh: "以利沙接续以利亚作先知，最有名的是医治亚兰元帅乃缦的大麻风。神怎样恩待一个外族人，耶稣后来也提到这件事。"
+  en: "Elisha succeeds Elijah, and his best-known miracle is healing the Syrian general Naaman of leprosy. How God showed grace to a foreigner, as Jesus later recalled."
 unit: story-divided
 order: 6
 minutes: 7

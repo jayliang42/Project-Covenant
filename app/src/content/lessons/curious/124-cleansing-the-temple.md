@@ -3,8 +3,8 @@ title:
   zh: "耶稣洁净圣殿：不要将我父的殿当作买卖的地方"
   en: "Jesus clears the temple: don't make my Father's house a marketplace"
 summary:
-  zh: "逾越节近了，耶稣上耶路撒冷去，看见殿里有卖牛、羊、鸽子的，也有兑换银钱的人。他拿绳子做成鞭子，把牛羊赶出去，推翻兑换银钱之人的桌子。犹太人问他凭什么这样做，他说：“你们拆毁这殿，我三日内要再建立起来。”门徒后来才明白，他说的是自己的身体。本课读约翰福音 2:13-22。"
-  en: "As the Passover drew near, Jesus went up to Jerusalem and found people in the temple selling oxen, sheep, and doves, and money changers sitting at their tables. He made a whip of cords, drove the animals out, and overturned the tables. When asked for a sign, he said, “Destroy this temple, and in three days I will raise it up.” Only later did his disciples understand that he meant his body. This lesson reads John 2:13-22."
+  zh: "逾越节前，耶稣把做买卖的赶出圣殿，又说拆毁这殿，三日内要再建立。门徒后来才明白，他说的是自己的身体。"
+  en: "Before Passover Jesus drives traders out of the temple and speaks of raising it in three days. Later the disciples understood he meant his body."
 unit: jesus-works
 order: 5
 minutes: 6

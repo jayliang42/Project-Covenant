@@ -3,8 +3,8 @@ title:
   zh: "读完这条路径以后：怎样自己读下去"
   en: "After this path: how to keep reading on your own"
 summary:
-  zh: "你已经大致知道圣经是一本什么书，它讲的故事，以及故事的中心人物。本课给你几个具体的建议：从哪一卷开始读，怎样读，读不懂怎么办，以及接下来可以走哪条路径。"
-  en: "You now have a sense of what kind of book the Bible is, the story it tells, and the person at its centre. This lesson gives practical suggestions: which book to start with, how to read, what to do when you don't understand, and which path to take next."
+  zh: "读完这条路径以后，从哪一卷开始读、怎样读、读不懂怎么办，以及下一步可以走哪条路径。"
+  en: "After this path: which book to read first, how to read it, what to do when it is hard, and where to go next."
 unit: story-end
 order: 18
 minutes: 6

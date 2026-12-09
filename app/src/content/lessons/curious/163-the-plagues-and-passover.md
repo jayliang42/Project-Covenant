@@ -3,8 +3,8 @@ title:
   zh: "十样灾和逾越节：“容我的百姓去”"
   en: "The ten plagues and the Passover: “Let my people go”"
 summary:
-  zh: "摩西和亚伦对法老说：“耶和华─以色列的神这样说：容我的百姓去。”法老回答：“耶和华是谁？”接着，埃及经历了一场又一场的灾：河水变血、青蛙、虱子、苍蝇、瘟疫、疮、冰雹、蝗虫、黑暗，最后是头生的被击杀。以色列人把羔羊的血涂在门框上，灭命的就越过他们的家。本课读出埃及记 5–12 章，看神怎样拯救他的百姓，也看逾越节怎样指向基督。"
-  en: "Moses and Aaron told Pharaoh, “This is what Yahweh, the God of Israel, says, ‘Let my people go.’” Pharaoh answered, “Who is Yahweh?” Then Egypt suffered one plague after another: water turned to blood, frogs, lice, flies, livestock disease, boils, hail, locusts, darkness, and finally the death of the firstborn. The Israelites put the blood of a lamb on their doorframes, and the destroyer passed over their houses. This lesson reads Exodus 5–12 to see how God rescued his people and how the Passover points to Christ."
+  zh: "十样灾临到埃及，以色列人把羔羊的血涂在门框上，灭命的越过他们。神怎样拯救他的百姓，逾越节又怎样指向基督。"
+  en: "Ten plagues strike Egypt, and Israel marks its doorposts with lamb's blood so death passes over. How God saved his people, and how Passover points to Christ."
 unit: story-exodus
 order: 3
 minutes: 7

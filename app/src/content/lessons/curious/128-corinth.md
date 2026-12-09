@@ -3,8 +3,8 @@ title:
   zh: "哥林多：不要怕，只管讲，在这城里我有许多的百姓"
   en: "Corinth: don't be afraid, speak, for I have many people in this city"
 summary:
-  zh: "保罗离开雅典，来到哥林多。他和亚居拉、百基拉一起做帐棚，每逢安息日在会堂里讲道。遭到抗拒以后，他转向外邦人，管会堂的基利司布全家信了主。夜里，主在异象中对他说：“不要怕，只管讲，不要闭口。”保罗在那里住了一年零六个月。后来有人把他拉到方伯迦流面前，迦流却不肯审问。本课读使徒行传 18:1-17。"
-  en: "Paul left Athens and came to Corinth. He made tents with Aquila and Priscilla and reasoned in the synagogue every Sabbath. When he met opposition he turned to the Gentiles, and Crispus, the ruler of the synagogue, believed with all his household. At night the Lord said to him in a vision, “Don’t be afraid, but speak and don’t be silent.” Paul stayed a year and six months. Later he was brought before the proconsul Gallio, who refused to judge the case. This lesson reads Acts 18:1-17."
+  zh: "保罗在哥林多和亚居拉、百基拉一起做帐棚、讲道。遇到反对时，主在异象中对他说：不要怕，只管讲。"
+  en: "In Corinth Paul makes tents with Aquila and Priscilla and preaches. Facing opposition, he hears the Lord say in a vision not to be afraid."
 unit: story-end
 order: 5
 minutes: 6

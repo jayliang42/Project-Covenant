@@ -3,8 +3,8 @@ title:
   zh: "平静风和海：夫子，我们丧命，你不顾吗？"
   en: "Jesus calms the storm: Teacher, don't you care that we are dying?"
 summary:
-  zh: "傍晚，耶稣和门徒坐船渡加利利海。忽然起了暴风，船快要满了水，耶稣却在船尾枕着枕头睡觉。门徒叫醒他：“夫子！我们丧命，你不顾吗？”耶稣斥责风，向海说：“住了吧！静了吧！”风就止住了。门徒害怕地问：“这到底是谁，连风和海也听从他了？”本课读马可福音 4:35-41。"
-  en: "One evening Jesus and his disciples set out across the Sea of Galilee. A storm arose and the boat was filling with water, yet Jesus was asleep on a cushion in the stern. The disciples woke him: “Teacher, don’t you care that we are dying?” Jesus rebuked the wind and said to the sea, “Peace! Be still!” and the wind ceased. The disciples asked in fear, “Who then is this, that even the wind and the sea obey him?” This lesson reads Mark 4:35-41."
+  zh: "门徒在暴风中叫醒睡着的耶稣，耶稣斥责风和海，风就止住了。门徒害怕地问：这到底是谁？"
+  en: "In a storm the disciples wake the sleeping Jesus, who rebukes the wind and sea. Afraid, they ask who this is."
 unit: jesus-works
 order: 12
 minutes: 5

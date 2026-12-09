@@ -3,8 +3,8 @@ title:
   zh: "约瑟：被卖的弟弟和神的安排"
   en: "Joseph: the brother who was sold, and God's purpose"
 summary:
-  zh: "约瑟被哥哥们卖到埃及，做过奴隶，坐过监，后来成了埃及的宰相。饥荒时哥哥们来买粮，站在他面前。这个故事连起了亚伯拉罕的家族和出埃及，也讲到家庭的伤害、神的同在和饶恕。"
-  en: "Joseph was sold into Egypt by his brothers, became a slave and a prisoner, and later rose to govern Egypt. When famine came, his brothers came to buy grain and stood before him. The story links Abraham's family to the exodus, and it speaks of family wounds, God's presence, and forgiveness."
+  zh: "约瑟被哥哥卖到埃及，做过奴隶、坐过监，后来作宰相，在饥荒中拯救了家人。家庭的伤害、神的同在和饶恕。"
+  en: "Sold by his brothers, Joseph is enslaved and imprisoned, then rises to rule Egypt and saves his family in famine. Family wounds, God's presence and forgiveness."
 unit: story-beginnings
 order: 12
 minutes: 6

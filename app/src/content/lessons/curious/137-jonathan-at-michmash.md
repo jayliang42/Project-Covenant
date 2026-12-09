@@ -3,8 +3,8 @@ title:
   zh: "约拿单在密抹：耶和华使人得胜，不在乎人多人少"
   en: "Jonathan at Michmash: Yahweh can save by many or by few"
 summary:
-  zh: "非利士大军安营在密抹，以色列百姓吓得躲进山洞，全军只有扫罗和约拿单手里有刀有枪。约拿单对拿兵器的少年人说：“耶和华使人得胜，不在乎人多人少。”少年人回答：“我必跟随你，与你同心。”两个人爬上山崖，神使非利士营中大大战兢。本课读撒母耳记上 13–14 章。"
-  en: "A great Philistine army camped at Michmash, and the Israelites hid in caves in fear; only Saul and Jonathan had swords or spears. Jonathan said to his young armour bearer, “there is no restraint on Yahweh to save by many or by few.” The young man replied, “I am with you according to your heart.” The two climbed the cliff, and God sent trembling through the Philistine camp. This lesson reads 1 Samuel 13–14."
+  zh: "以色列人吓得躲藏时，约拿单和拿兵器的少年人爬上山崖攻打非利士营，相信神使人得胜不在乎人多人少。勇气和信靠。"
+  en: "While Israel hides in fear, Jonathan and his armor-bearer climb a cliff to attack the Philistines, trusting that God can save by many or by few. Courage and trust."
 unit: story-kings
 order: 2
 minutes: 6

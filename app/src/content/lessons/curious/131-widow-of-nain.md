@@ -3,8 +3,8 @@ title:
   zh: "拿因城的寡妇：主看见她，就怜悯她"
   en: "The widow of Nain: when the Lord saw her, he had compassion"
 summary:
-  zh: "耶稣走近拿因城的城门，正遇见一队送殡的人：死的是一个寡妇独生的儿子。没有人求耶稣，他却“看见那寡妇，就怜悯她”，对她说：“不要哭！”然后按着杠，叫那少年人起来，把他交给他母亲。众人说：“神眷顾了他的百姓！”本课读路加福音 7:11-17。"
-  en: "As Jesus approached the gate of Nain, he met a funeral procession: the dead man was the only son of a widow. No one asked Jesus for help, yet “when the Lord saw her, he had compassion on her,” and said, “Don’t cry.” He touched the coffin, told the young man to rise, and gave him back to his mother. The people said, “God has visited his people!” This lesson reads Luke 7:11-17."
+  zh: "在拿因城门口，耶稣遇见一个寡妇为独生子送殡。没有人求他，他看见就怜悯她，叫少年人起来。"
+  en: "At the gate of Nain Jesus meets a widow burying her only son. Unasked, he has compassion and raises the young man."
 unit: jesus-works
 order: 16
 minutes: 5

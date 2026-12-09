@@ -3,8 +3,8 @@ title:
   zh: "士师：底波拉、基甸和参孙"
   en: "The judges: Deborah, Gideon, and Samson"
 summary:
-  zh: "以色列人进入迦南以后，一次次离开神，被外族欺压，呼求神，神就兴起“士师”来拯救他们。这些士师并不完美：基甸胆小又要记号，参孙力大却管不住自己。本课读士师记里三个人的故事，看神怎样使用软弱的人，也看这本书为什么越读越黑暗。"
-  en: "After entering Canaan, Israel repeatedly turned from God, was oppressed by other peoples, cried out to God, and God raised up “judges” to rescue them. These judges were far from perfect: Gideon was fearful and asked for signs, and Samson was strong but could not control himself. This lesson reads the stories of three judges, sees how God used weak people, and asks why the book grows darker as it goes."
+  zh: "底波拉、基甸和参孙：神兴起不完美的士师拯救以色列。神怎样使用软弱的人，士师记又为什么越读越黑暗。"
+  en: "Deborah, Gideon and Samson: God raises imperfect judges to rescue Israel. How God uses weak people, and why Judges grows darker as it goes."
 unit: story-land
 order: 6
 minutes: 8

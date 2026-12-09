@@ -3,8 +3,8 @@ title:
   zh: "迦拿的婚宴：耶稣行的头一件神迹"
   en: "The wedding at Cana: the first of Jesus' signs"
 summary:
-  zh: "加利利的迦拿有一场婚宴，酒用完了。耶稣的母亲告诉他：“他们没有酒了。”她又对用人说：“他告诉你们什么，你们就做什么。”耶稣叫人把六口石缸倒满水，舀出来送去，水已经变成了好酒。约翰说，这是耶稣所行的头一件神迹，“显出他的荣耀来；他的门徒就信他了”。本课读约翰福音 2:1-11。"
-  en: "At a wedding in Cana of Galilee the wine ran out. Jesus' mother told him, “They have no wine,” and said to the servants, “Whatever he says to you, do it.” Jesus had six stone water jars filled with water, then had some drawn out and taken to the master of the feast: the water had become fine wine. John says this was the beginning of Jesus' signs, and that he “revealed his glory; and his disciples believed in him.” This lesson reads John 2:1-11."
+  zh: "迦拿的婚宴上酒用完了，耶稣把水变成好酒，这是他行的头一件神迹。约翰说这显出了他的荣耀。"
+  en: "At a wedding in Cana the wine runs out, and Jesus turns water into fine wine, his first sign. John says it revealed his glory."
 unit: jesus-works
 order: 4
 minutes: 6

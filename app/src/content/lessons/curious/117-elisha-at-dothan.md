@@ -3,8 +3,8 @@ title:
   zh: "以利沙在多坍：求你开他的眼目"
   en: "Elisha at Dothan: open his eyes"
 summary:
-  zh: "亚兰王派大军在夜里围住了以利沙住的多坍城。以利沙的仆人早上出门，看见满城都是敌军，吓坏了。以利沙说：“不要惧怕！与我们同在的比与他们同在的更多。”他求神开仆人的眼目，仆人就看见满山都是火车火马。后来以利沙还叫以色列王摆设饮食款待被俘的敌军。本课读列王纪下 6 章。"
-  en: "The king of Syria sent a great army by night to surround Dothan, where Elisha was staying. In the morning Elisha's servant went out, saw the city surrounded, and was terrified. Elisha said, “Don't be afraid; for those who are with us are more than those who are with them.” He prayed that God would open the servant's eyes, and the servant saw the mountain full of horses and chariots of fire. Afterward Elisha even had the king of Israel set a feast for the captured enemy soldiers. This lesson reads 2 Kings 6."
+  zh: "敌军包围多坍城，以利沙求神开仆人的眼目，仆人看见满山的火车火马。这个故事讲害怕时怎样看见神的同在。"
+  en: "Surrounded at Dothan, Elisha prays and his servant sees the hills full of chariots of fire. A story about seeing God's presence when afraid."
 unit: story-divided
 order: 8
 minutes: 6

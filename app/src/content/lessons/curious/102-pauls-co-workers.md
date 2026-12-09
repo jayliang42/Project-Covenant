@@ -3,8 +3,8 @@ title:
   zh: "保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马"
   en: "Paul's co-workers: Epaphroditus, Epaphras, Onesiphorus, Mark, and Demas"
 summary:
-  zh: "保罗的书信末尾，常常提到一串名字。这些人很少有整章的故事，却在保罗的事工里很重要。以巴弗提为送供给几乎病死；以巴弗“常为你们竭力地祈求”；阿尼色弗在罗马殷勤地找到坐监的保罗；马可曾经半路离开，后来却“于我有益处”；底马则“贪爱现今的世界”，离开了。本课读这些名字背后的故事。"
-  en: "Paul's letters often end with a list of names. These people rarely get a full chapter, yet they mattered to Paul's work. Epaphroditus nearly died bringing a gift; Epaphras was “always striving for you in his prayers”; Onesiphorus searched Rome until he found Paul in chains; Mark once turned back, but later became “useful to me for service”; and Demas, “having loved this present world,” left. This lesson reads the stories behind these names."
+  zh: "保罗书信末尾的一串名字：以巴弗提、以巴弗、阿尼色弗、马可和底马。这些很少被讲的人，显出福音事工是许多人一起做成的。"
+  en: "The names at the end of Paul's letters: Epaphroditus, Epaphras, Onesiphorus, Mark and Demas. These rarely told stories show the gospel work was carried by many hands."
 unit: story-end
 order: 10
 minutes: 6

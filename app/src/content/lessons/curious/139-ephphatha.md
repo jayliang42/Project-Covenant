@@ -3,8 +3,8 @@ title:
   zh: "耳聋舌结的人：“以法大！”就是“开了吧！”"
   en: "The deaf man: “Ephphatha!” that is, “Be opened!”"
 summary:
-  zh: "耶稣经过低加坡里，有人带来一个耳聋舌结的人。耶稣领他离开众人，到一边去，用指头探他的耳朵，摸他的舌头，望天叹息，说：“以法大！”他的耳朵就开了，说话也清楚了。众人说：“他所做的事都好。”本课读马可福音 7:31-37。"
-  en: "As Jesus passed through the Decapolis, people brought him a man who was deaf and had difficulty speaking. Jesus took him aside from the crowd, put his fingers into his ears, touched his tongue, looked up to heaven, sighed, and said, “Ephphatha!” The man's ears were opened and he spoke clearly. The people said, “He has done all things well.” This lesson reads Mark 7:31-37."
+  zh: "耶稣把一个耳聋舌结的人带到一边，用他能感觉到的方式医治他，说“开了吧”。众人说他所做的事都好。"
+  en: "Jesus takes a deaf man aside, heals him in ways he can feel, and says, “Be opened.” The crowd says he has done all things well."
 unit: jesus-works
 order: 15
 minutes: 5

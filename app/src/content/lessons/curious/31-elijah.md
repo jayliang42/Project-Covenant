@@ -3,8 +3,8 @@ title:
   zh: "以利亚：迦密山上的火和微小的声音"
   en: "Elijah: fire on Mount Carmel and a still small voice"
 summary:
-  zh: "以利亚是旧约里最有名的先知之一。他在亚哈王的时代站出来，在迦密山上和巴力的先知对决；可是得胜以后，他却逃到旷野求死。神没有责备他，先让他吃饱睡足，再在“微小的声音”里对他说话。本课读以利亚的故事，也看新约怎样一再提到他。"
-  en: "Elijah is one of the best-known prophets of the Old Testament. He stood up in the days of King Ahab and faced the prophets of Baal on Mount Carmel; yet after that victory he fled into the wilderness and asked to die. God did not scold him. He first let him eat and sleep, then spoke to him in a “still small voice.” This lesson reads Elijah's story and looks at how often the New Testament mentions him."
+  zh: "以利亚在迦密山上对抗巴力的先知，得胜后却逃到旷野求死，神先让他吃饱睡足，再在微小的声音里对他说话。"
+  en: "Elijah defeats the prophets of Baal on Mount Carmel, then flees and asks to die; God first gives him food and sleep, then speaks in a still small voice."
 unit: story-divided
 order: 1
 minutes: 7

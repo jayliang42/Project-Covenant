@@ -3,8 +3,8 @@ title:
   zh: "塞浦路斯和彼西底的安提阿：第一次出去传福音"
   en: "Cyprus and Pisidian Antioch: the first journey out"
 summary:
-  zh: "圣灵差遣巴拿巴和扫罗从叙利亚的安提阿出去。在塞浦路斯，罗马方伯士求·保罗要听神的道，行法术的以吕马却敌挡他们；从这里起，扫罗被称为保罗。在彼西底的安提阿，保罗在会堂里讲赦罪的道，许多人跟从他们，也有人反对，他们就转向外邦人。本课读使徒行传 13 章。"
-  en: "The Holy Spirit sent Barnabas and Saul out from Antioch in Syria. On Cyprus the Roman proconsul Sergius Paulus wanted to hear God's word, but the sorcerer Elymas opposed them; from here on, Saul is called Paul. In Pisidian Antioch Paul preached forgiveness of sins in the synagogue; many followed them, others opposed them, and they turned to the Gentiles. This lesson reads Acts 13."
+  zh: "圣灵差遣巴拿巴和保罗第一次出去传福音，在塞浦路斯和彼西底的安提阿遇见接受和反对。教会宣教的开始。"
+  en: "The Spirit sends Barnabas and Paul on their first mission; in Cyprus and Pisidian Antioch they meet both welcome and resistance. The beginning of the church's mission."
 unit: church-begins
 order: 10
 minutes: 6

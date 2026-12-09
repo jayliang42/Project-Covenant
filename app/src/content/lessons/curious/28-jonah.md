@@ -3,8 +3,8 @@ title:
   zh: "约拿：一个不愿意去的先知"
   en: "Jonah: the prophet who did not want to go"
 summary:
-  zh: "神叫约拿去敌国的大城尼尼微传警告，约拿却坐船往反方向逃。这卷只有四章的书里有一条大鱼，但它的重点是神的怜悯有多宽，以及人心里有多不愿意别人蒙怜悯。"
-  en: "God sent Jonah to warn Nineveh, a great city of an enemy nation, but Jonah took a ship in the opposite direction. This four-chapter book has a great fish in it, but its focus is how wide God's mercy is, and how unwilling the human heart can be for others to receive it."
+  zh: "约拿不愿去敌国尼尼微传警告，坐船逃跑。这卷书的重点在神的怜悯有多宽，以及人多不愿意别人蒙怜悯。"
+  en: "Jonah runs from God's call to warn the enemy city of Nineveh. The book is about how wide God's mercy is, and how reluctant people are to see others receive it."
 unit: story-exile
 order: 2
 minutes: 6

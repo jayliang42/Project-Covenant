@@ -3,8 +3,8 @@ title:
   zh: "司提反和腓利：福音走出耶路撒冷"
   en: "Stephen and Philip: the gospel moves beyond Jerusalem"
 summary:
-  zh: "耶稣升天前说，门徒要在耶路撒冷、犹太、撒马利亚，直到地极作见证。福音怎样走出耶路撒冷？使徒行传 6–8 章讲了两个人：第一位殉道的司提反，和把福音带到撒马利亚、又在旷野路上给一位非洲官员施洗的腓利。本课读他们的故事。"
-  en: "Before he ascended, Jesus said his disciples would be witnesses in Jerusalem, Judea, Samaria, and to the ends of the earth. How did the gospel move beyond Jerusalem? Acts 6–8 tells of two men: Stephen, the first martyr, and Philip, who took the gospel to Samaria and baptized an African official on a desert road. This lesson reads their stories."
+  zh: "第一位殉道者司提反和把福音带到撒马利亚、又为埃提阿伯太监施洗的腓利。福音怎样走出耶路撒冷。"
+  en: "Stephen, the first martyr, and Philip, who brought the gospel to Samaria and baptized an Ethiopian official. How the gospel moved beyond Jerusalem."
 unit: church-begins
 order: 4
 minutes: 7

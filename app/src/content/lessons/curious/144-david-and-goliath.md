@@ -3,8 +3,8 @@ title:
   zh: "大卫和歌利亚：“争战的胜败全在乎耶和华”"
   en: "David and Goliath: “the battle is Yahweh’s”"
 summary:
-  zh: "非利士的巨人歌利亚每天向以色列的军队骂阵，扫罗和众人都害怕。年轻的牧童大卫来给哥哥送饭，听见了就说：这未受割礼的非利士人是谁，竟敢向永生神的军队骂阵？他不穿扫罗的盔甲，只带着杖、机弦和五块石子，说：“我来攻击你，是靠着万军之耶和华的名。”本课读撒母耳记上 17 章。"
-  en: "Every day the Philistine giant Goliath defied the army of Israel, and Saul and all the people were afraid. The young shepherd David came to bring food to his brothers, heard it, and asked who this uncircumcised Philistine was to defy the armies of the living God. He refused Saul's armour and went with his staff, his sling, and five stones, saying, “I come to you in the name of Yahweh of Armies.” This lesson reads 1 Samuel 17."
+  zh: "少年大卫拿着机弦和石子迎战巨人歌利亚，靠的是万军之耶和华的名。这个故事讲的是神使人得胜。"
+  en: "Young David faces the giant Goliath with a sling and stones, in the name of the Lord of Armies. A story about God giving the victory."
 unit: story-kings
 order: 3
 minutes: 6

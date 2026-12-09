@@ -3,8 +3,8 @@ title:
   zh: "迦百农的一天：打鱼的人、会堂、彼得的岳母和清早的祷告"
   en: "A day in Capernaum: fishermen, the synagogue, Peter's mother-in-law, and prayer before dawn"
 summary:
-  zh: "马可福音第 1 章记下耶稣开始传道时的一天：他在加利利海边呼召西门、安得烈、雅各、约翰；安息日在迦百农的会堂里教训人，赶出污鬼；回到西门家里，拉着发热的岳母的手扶她起来；晚上合城的人聚在门前；第二天天未亮，他到旷野去祷告。本课读马可福音 1:16-39，看耶稣怎样过这一天。"
-  en: "Mark 1 records a day at the start of Jesus' ministry: by the Sea of Galilee he called Simon, Andrew, James, and John; on the Sabbath he taught in the synagogue at Capernaum and cast out an unclean spirit; in Simon's house he took Simon's feverish mother-in-law by the hand and raised her up; in the evening the whole town gathered at the door; and the next morning, before dawn, he went to a deserted place to pray. This lesson reads Mark 1:16-39 to see how Jesus spent this day."
+  zh: "耶稣在迦百农的一天：呼召门徒、会堂教训、医治彼得的岳母、晚上医病赶鬼，天未亮去祷告。看耶稣怎样过一天。"
+  en: "A day with Jesus in Capernaum: calling disciples, teaching, healing Peter's mother-in-law, ministering at night, and praying before dawn. How Jesus spent a day."
 unit: jesus-beginning
 order: 9
 minutes: 6

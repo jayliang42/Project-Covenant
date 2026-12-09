@@ -3,8 +3,8 @@ title:
   zh: "耶稣在海面上走：彼得的一步和“主啊，救我！”"
   en: "Jesus walks on the sea: Peter's step and “Lord, save me!”"
 summary:
-  zh: "耶稣喂饱五千人以后，催门徒先上船过海，自己上山祷告。夜里风浪很大，门徒摇橹很辛苦。四更天，耶稣在海面上走过来，说：“你们放心，是我，不要怕！”彼得请求也在水面上走过去，走了几步，看见风大就害怕，往下沉，喊着说：“主啊，救我！”耶稣立刻伸手拉住他。本课读马太福音 14 章，看信心、害怕和耶稣伸出的手。"
-  en: "After feeding the five thousand, Jesus sent the disciples ahead by boat and went up the mountain to pray. That night the wind was against them and they strained at the oars. In the fourth watch Jesus came to them, walking on the sea, and said, “Cheer up! It is I! Don't be afraid.” Peter asked to come to him on the water. He took a few steps, saw the wind, grew afraid, began to sink, and cried out, “Lord, save me!” At once Jesus reached out and caught him. This lesson reads Matthew 14 and looks at faith, fear, and the hand Jesus stretched out."
+  zh: "夜里耶稣在海面上走到门徒那里，彼得走了几步就往下沉，喊“主啊，救我”。这个故事讲信心、害怕和耶稣伸出的手。"
+  en: "At night Jesus walks on the sea to his disciples; Peter takes a few steps, sinks and cries out for help. A story of faith, fear and the hand Jesus holds out."
 unit: jesus-works
 order: 11
 minutes: 5

@@ -3,8 +3,8 @@ title:
   zh: "瞎子巴底买：大卫的子孙啊，可怜我吧！"
   en: "Blind Bartimaeus: Son of David, have mercy on me!"
 summary:
-  zh: "耶稣快要上耶路撒冷了，经过耶利哥的时候，一个讨饭的瞎子巴底买坐在路旁大声呼喊：“大卫的子孙耶稣啊！可怜我吧！”许多人叫他不要作声，他却喊得更大声。耶稣站住，问他：“要我为你做什么？”他说：“我要能看见。”他立刻看见了，就跟随耶稣上路。本课读马可福音 10:46-52。"
-  en: "As Jesus was heading toward Jerusalem and leaving Jericho, a blind beggar named Bartimaeus cried out, “Jesus, you son of David, have mercy on me!” Many told him to be quiet, but he cried out all the more. Jesus stopped and asked, “What do you want me to do for you?” He said, “that I may see again.” At once he could see, and he followed Jesus on the way. This lesson reads Mark 10:46-52."
+  zh: "瞎子巴底买在耶利哥路旁呼求，众人叫他不要作声，他喊得更大声。耶稣停下来问他要什么，他看见了，就跟随耶稣。"
+  en: "Blind Bartimaeus cries out by the road at Jericho and will not be silenced. Jesus stops, asks what he wants, and he receives sight and follows."
 unit: jesus-people
 order: 10
 minutes: 5

@@ -3,8 +3,8 @@ title:
   zh: "进入应许之地：约书亚、士师和路得"
   en: "Into the promised land: Joshua, the judges, and Ruth"
 summary:
-  zh: "出埃及以后，以色列人在旷野漂流四十年，然后在约书亚带领下进入迦南。接下来的士师时代，百姓一次次离开神又被拯救。在这段混乱的日子里，一个外邦女子路得的故事，却成了大卫王家族的开端。"
-  en: "After the exodus, Israel wandered forty years in the wilderness and then entered Canaan under Joshua. In the period of the judges that followed, the people turned from God again and again and were rescued again and again. In those troubled days, the story of a foreign woman, Ruth, became the beginning of King David's family."
+  zh: "以色列人在约书亚带领下进入迦南，士师时代一再离开神又蒙拯救，外邦女子路得成了大卫家族的开端。"
+  en: "Under Joshua Israel enters Canaan; in the time of the judges they fall away and are rescued again and again; and Ruth, a foreigner, begins David's family line."
 unit: story-land
 order: 1
 minutes: 6

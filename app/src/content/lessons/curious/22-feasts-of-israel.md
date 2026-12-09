@@ -3,8 +3,8 @@ title:
   zh: "圣经里的节期：以色列人一年怎样过"
   en: "The feasts of the Bible: Israel's year"
 summary:
-  zh: "逾越节、五旬节、赎罪日、住棚节，这些名字在新旧约里常常出现。本课介绍主要的节期各纪念什么，新约怎样把它们和耶稣连起来，以及基督徒今天怎样看待这些节期。"
-  en: "Passover, Pentecost, the Day of Atonement, and the Feast of Booths appear often in both Testaments. This lesson introduces what the main feasts remember, how the New Testament connects them with Jesus, and how Christians regard them today."
+  zh: "逾越节、五旬节、赎罪日、住棚节各纪念什么，新约怎样把它们和耶稣连起来，基督徒今天怎样看待。"
+  en: "What Passover, Pentecost, the Day of Atonement and Booths commemorate, how the New Testament links them to Jesus, and how Christians regard them today."
 unit: story-exodus
 order: 9
 minutes: 7

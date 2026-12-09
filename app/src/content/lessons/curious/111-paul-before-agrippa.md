@@ -3,8 +3,8 @@ title:
   zh: "保罗在亚基帕王面前：讲自己遇见基督的经过"
   en: "Paul before King Agrippa: telling how he met Christ"
 summary:
-  zh: "保罗被关在凯撒利亚两年，先后站在巡抚腓力斯、非斯都和亚基帕王面前。腓力斯听他讲公义、节制和将来的审判，害怕了，说“等我得便再叫你来”。在亚基帕面前，保罗讲了自己从前怎样逼迫信徒，怎样在大马士革路上遇见复活的耶稣，又怎样领受差遣。非斯都说他癫狂了，亚基帕说：“你想少微一劝，便叫我作基督徒啊。”本课读使徒行传 24–26 章，看保罗怎样讲自己的见证。"
-  en: "Held in Caesarea for two years, Paul stood before the governors Felix and Festus and King Agrippa. Felix heard him speak of righteousness, self-control, and the judgment to come, grew afraid, and said, “when it is convenient for me, I will summon you.” Before Agrippa, Paul told how he had once persecuted believers, how he met the risen Jesus on the road to Damascus, and how he was sent out. Festus said he was mad; Agrippa said, “With a little persuasion are you trying to make me a Christian?” This lesson reads Acts 24-26 to see how Paul told his testimony."
+  zh: "保罗被囚在凯撒利亚，在巡抚和亚基帕王面前讲自己遇见基督的经过。可以从中学习怎样讲自己的见证。"
+  en: "Imprisoned in Caesarea, Paul tells governors and King Agrippa how he met the risen Christ. A model for telling your own story of faith."
 unit: story-end
 order: 12
 minutes: 6

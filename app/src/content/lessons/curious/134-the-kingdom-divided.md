@@ -3,8 +3,8 @@ title:
   zh: "国分为二：罗波安的严厉回答和耶罗波安的金牛犊"
   en: "The kingdom divided: Rehoboam's harsh answer and Jeroboam's golden calves"
 summary:
-  zh: "所罗门死后，百姓求他的儿子罗波安减轻他们的重轭。老年人劝他“用好话回答他们”，他却听了少年人的主意，说：“我父亲使你们负重轭，我必使你们负更重的轭！”十个支派就离开了大卫家，立耶罗波安作王。耶罗波安怕百姓上耶路撒冷敬拜以后回心归向罗波安，就铸了两个金牛犊。本课读列王纪上 11–12 章。"
-  en: "After Solomon died, the people asked his son Rehoboam to lighten their heavy yoke. The older men advised him to “answer them with good words,” but he followed the young men's advice and said, “My father made your yoke heavy, but I will add to your yoke.” Ten tribes broke away from the house of David and made Jeroboam king. Afraid that the people would turn back to Rehoboam if they went to worship in Jerusalem, Jeroboam made two golden calves. This lesson reads 1 Kings 11–12."
+  zh: "所罗门死后，罗波安拒绝减轻百姓的重担，十个支派离开大卫家，耶罗波安又铸了金牛犊。国家分裂的原因和代价。"
+  en: "After Solomon's death Rehoboam refuses to lighten the people's burden, ten tribes break away, and Jeroboam sets up golden calves. The causes and cost of a divided kingdom."
 unit: story-kings
 order: 12
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "但以理：在异乡忠心的人"
   en: "Daniel: faithful in a foreign land"
 summary:
-  zh: "耶路撒冷被巴比伦攻陷以后，一批年轻人被带到巴比伦王宫里受训。但以理和他的三个朋友要学外国的语言，吃王的饭，事奉外国的王。他们怎样在异乡生活，又不失去自己的信仰？本课读但以理书里几个有名的故事：王的膳、火窑、狮子坑，以及“人子”的异象。"
-  en: "After Babylon conquered Jerusalem, a group of young men were taken to the Babylonian court to be trained. Daniel and his three friends had to learn a foreign language, eat the king's food, and serve a foreign king. How could they live in a foreign land without losing their faith? This lesson reads some famous stories from the book of Daniel: the king's food, the fiery furnace, the lions' den, and the vision of “one like a son of man.”"
+  zh: "但以理和三个朋友被掳到巴比伦王宫，怎样在异乡保持信仰：王的膳、火窑、狮子坑和人子的异象。"
+  en: "Daniel and his three friends, taken to Babylon's court, keep their faith in a foreign land: the king's food, the furnace, the lions' den and the vision of the Son of Man."
 unit: story-exile
 order: 11
 minutes: 7

@@ -3,8 +3,8 @@ title:
   zh: "约书亚：从摩西的帮手到“我和我家必定事奉耶和华”"
   en: "Joshua: from Moses' assistant to “as for me and my house”"
 summary:
-  zh: "约书亚年轻时是摩西的帮手，常常留在会幕里；他和迦勒是十二个探子里仅有的两个说“不要怕”的人。摩西死后，神对他说：“我怎样与摩西同在，也必照样与你同在”，“你当刚强壮胆！”他带领以色列人过约旦河、进入迦南地。晚年他召集百姓，说：“至于我和我家，我们必定事奉耶和华。”本课讲约书亚的一生。"
-  en: "As a young man Joshua was Moses' assistant and often stayed at the Tent of Meeting; he and Caleb were the only two of the twelve spies who said, “Don’t fear them.” After Moses died, God told him, “As I was with Moses, so I will be with you,” and, “Be strong and courageous.” He led Israel across the Jordan into Canaan. In old age he gathered the people and said, “As for me and my house, we will serve Yahweh.” This lesson tells the story of Joshua's life."
+  zh: "约书亚从摩西的帮手成为带领以色列进迦南的人，晚年说他和他家必定事奉耶和华。他一生的忠心。"
+  en: "Joshua grows from Moses' assistant to the leader who brings Israel into Canaan, and in old age resolves that his house will serve the Lord. A life of faithfulness."
 unit: story-land
 order: 5
 minutes: 7

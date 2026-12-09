@@ -3,8 +3,8 @@ title:
   zh: "大筵席的比喻：“请来吧！样样都齐备了”"
   en: "The parable of the great banquet: “Come, for everything is ready now”"
 summary:
-  zh: "耶稣在一个法利赛人首领的家里吃饭时，讲了一个比喻：有人摆设大筵席，请了许多客，被请的人却一个个找借口推辞。主人就打发仆人到城里的大街小巷，把贫穷的、残废的、瞎眼的、瘸腿的都领来，还有空座，又叫仆人到路上和篱笆那里去请人。本课读这个比喻，看神怎样邀请人进他的国，以及人怎样回应。"
-  en: "While eating at the house of a leading Pharisee, Jesus told a parable: a man prepared a great supper and invited many guests, but one by one they made excuses. So the master sent his servant into the streets and lanes of the city to bring in the poor, the maimed, the blind, and the lame, and when there was still room, he sent him out to the highways and hedges. This lesson reads the parable to see how God invites people into his kingdom and how people respond."
+  zh: "大筵席的比喻：被请的人都推辞，主人就请来贫穷、残废、瞎眼和瘸腿的人。神怎样邀请人进他的国，人怎样回应。"
+  en: "The parable of the great banquet: invited guests make excuses, so the host brings in the poor, crippled, blind and lame. How God invites people into his kingdom, and how they respond."
 unit: jesus-parables
 order: 3
 minutes: 6

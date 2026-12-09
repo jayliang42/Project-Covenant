@@ -3,8 +3,8 @@ title:
   zh: "十二使徒：耶稣选了什么样的人"
   en: "The twelve apostles: the kind of people Jesus chose"
 summary:
-  zh: "耶稣选了十二个人，“要他们常和自己同在，也要差他们去传道”。他们有打鱼的、收税的、奋锐党人，常常争论谁为大，最后有一个出卖了他。本课认识这十二个人，看耶稣为什么选他们，以及他们后来怎样把福音传开。"
-  en: "Jesus chose twelve men “that they might be with him, and that he might send them out to preach.” They included fishermen, a tax collector, and a Zealot; they often argued about who was greatest; and one betrayed him. This lesson introduces the twelve, asks why Jesus chose them, and looks at how they went on to spread the gospel."
+  zh: "耶稣选了打鱼的、收税的和奋锐党人作十二使徒，他们常争谁为大，其中一个出卖了他。耶稣为什么选他们，他们后来怎样传福音。"
+  en: "Jesus chose fishermen, a tax collector and a Zealot as the Twelve; they argued over rank and one betrayed him. Why he chose them, and how they spread the gospel."
 unit: jesus-people
 order: 12
 minutes: 7

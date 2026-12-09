@@ -3,8 +3,8 @@ title:
   zh: "回到耶路撒冷：重建圣殿、城墙和信仰"
   en: "Returning to Jerusalem: rebuilding the temple, the walls, and faith"
 summary:
-  zh: "被掳七十年以后，波斯王塞鲁士让犹太人回乡。他们重建圣殿，有人欢呼，有人哭泣；以斯拉教导神的律法；尼希米先祷告，再带领百姓在五十二天里修好城墙。旧约的故事在等候中结束，等候一位更大的王。本课读归回的故事。"
-  en: "After seventy years of exile, the Persian king Cyrus let the Jews go home. They rebuilt the temple, some shouting for joy and some weeping; Ezra taught God's law; Nehemiah prayed, then led the people in rebuilding the walls in fifty-two days. The Old Testament story ends in waiting, for a greater king. This lesson reads the story of the return."
+  zh: "被掳的人回到耶路撒冷，重建圣殿和城墙，以斯拉教导律法。旧约在等候一位更大的王中结束。"
+  en: "The exiles return to Jerusalem, rebuild the temple and walls, and Ezra teaches the law. The Old Testament ends waiting for a greater king."
 unit: story-exile
 order: 15
 minutes: 7

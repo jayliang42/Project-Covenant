@@ -3,8 +3,8 @@ title:
   zh: "葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻"
   en: "The vineyard workers and the unforgiving servant: two parables of grace"
 summary:
-  zh: "彼得问耶稣：“我弟兄得罪我，我当饶恕他几次呢？到七次可以吗？”耶稣说：“到七十个七次。”接着讲了一个仆人被免了巨额的债，却不肯免同伴一点小债的比喻。后来，耶稣又讲了葡萄园的家主：最后一小时来的工人，和清早就来的人拿到一样的工钱。本课读马太福音 18 章和 20 章的这两个比喻，看神的恩典怎样超过我们的算计，也怎样改变我们待人的方式。"
-  en: "Peter asked Jesus, “how often shall my brother sin against me, and I forgive him? Until seven times?” Jesus said, “until seventy times seven,” and told of a servant forgiven a huge debt who would not forgive a fellow servant a small one. Later Jesus told of a vineyard owner who paid the workers hired in the last hour the same as those who came at dawn. This lesson reads these two parables in Matthew 18 and 20 to see how God's grace goes beyond our reckoning and changes the way we treat others."
+  zh: "不饶恕人的仆人和葡萄园的工人，两个讲恩典的比喻。神的恩典超过人的算计，也改变我们待人的方式。"
+  en: "The unforgiving servant and the vineyard workers: two parables about grace. God's grace goes beyond our reckoning and changes how we treat others."
 unit: jesus-parables
 order: 5
 minutes: 7

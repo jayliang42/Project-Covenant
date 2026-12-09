@@ -3,8 +3,8 @@ title:
   zh: "特罗亚和米利都：讲到半夜的聚会和一场告别"
   en: "Troas and Miletus: a meeting that ran past midnight, and a farewell"
 summary:
-  zh: "保罗在特罗亚和信徒擘饼，一直讲到半夜，一个叫犹推古的少年人坐在窗台上睡着了，从三层楼上掉下去。保罗下去抱着他，说“他的灵魂还在身上”。几天以后，保罗在米利都请以弗所的长老来，向他们告别：他提醒他们牧养神的教会，把他们交托神和他恩惠的道，又跪下和他们一同祷告。本课读使徒行传 20:7-38。"
-  en: "At Troas Paul broke bread with the believers and talked until midnight; a young man named Eutychus, sitting in a window, fell asleep and dropped from the third floor. Paul went down, embraced him, and said, “his life is in him.” A few days later, at Miletus, Paul called the elders of Ephesus to say goodbye: he urged them to shepherd God's church, entrusted them to God and the word of his grace, and knelt to pray with them. This lesson reads Acts 20:7-38."
+  zh: "保罗在特罗亚讲道到半夜，掉下楼的犹推古被救活；在米利都，他和以弗所的长老流泪告别。一场聚会和一次托付。"
+  en: "At Troas Paul preaches past midnight and Eutychus, fallen from a window, is restored; at Miletus he bids the Ephesian elders a tearful farewell. A gathering and a charge."
 unit: story-end
 order: 8
 minutes: 7

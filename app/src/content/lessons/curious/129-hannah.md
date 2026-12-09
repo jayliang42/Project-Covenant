@@ -3,8 +3,8 @@ title:
   zh: "哈拿：在耶和华面前倾心吐意"
   en: "Hannah: pouring out her soul before Yahweh"
 summary:
-  zh: "哈拿多年没有孩子，另一位妻子毘尼拿年年激动她，她哭泣、吃不下饭。在示罗的殿里，她心里愁苦，默默地祷告，祭司以利还以为她喝醉了。她说：“我……在耶和华面前倾心吐意。”后来她生了撒母耳，又照着所许的愿，把孩子带到殿里，归给耶和华。本课读撒母耳记上 1:1–2:10。"
-  en: "Hannah had no children for many years, and her rival Peninnah provoked her year after year until she wept and could not eat. In the house of Yahweh at Shiloh she prayed silently in bitterness of soul, and the priest Eli thought she was drunk. She said, “I poured out my soul before Yahweh.” Later she bore Samuel and, keeping her vow, brought him to the house of Yahweh and gave him to the Lord. This lesson reads 1 Samuel 1:1–2:10."
+  zh: "哈拿多年没有孩子，在示罗的殿里向神倾心吐意，后来生了撒母耳，又把他献给耶和华。一个关于痛苦中祷告的故事。"
+  en: "Childless for years, Hannah pours out her soul to God at Shiloh, later bears Samuel and gives him to the Lord. A story about praying in anguish."
 unit: story-land
 order: 9
 minutes: 6

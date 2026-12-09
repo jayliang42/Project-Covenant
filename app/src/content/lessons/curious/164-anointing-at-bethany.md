@@ -3,8 +3,8 @@ title:
   zh: "伯大尼的香膏：“她在我身上做的是一件美事”"
   en: "The anointing at Bethany: “She has done a good work for me”"
 summary:
-  zh: "逾越节前六日，耶稣在伯大尼坐席。马利亚拿来一斤真哪哒香膏，抹耶稣的脚，又用头发去擦，屋里满了香气。有人生气说，这香膏可以卖钱赒济穷人。耶稣说：“由她吧！”“她在我身上做的是一件美事”，她是为我安葬的事预先浇的。本课读这个故事，看一个人怎样把最宝贵的献给耶稣。"
-  en: "Six days before the Passover, Jesus was at a dinner in Bethany. Mary took a pound of pure nard, anointed Jesus' feet, and wiped them with her hair, and the house was filled with the fragrance. Some were angry, saying the ointment could have been sold and the money given to the poor. Jesus said, “Leave her alone,” and, “She has done a good work for me”; she had anointed his body beforehand for burial. This lesson reads this story to see how one person gave her most precious possession to Jesus."
+  zh: "马利亚把一斤极贵的香膏抹在耶稣脚上，有人说浪费，耶稣说这是美事。把最宝贵的献给耶稣。"
+  en: "Mary pours costly perfume on Jesus' feet; some call it waste, but Jesus calls it a beautiful act. Giving Jesus what is most precious."
 unit: jesus-cross
 order: 2
 minutes: 6
