@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "在这以前，四福音和保罗书信等主要书卷，到 2 世纪中叶已经被几乎所有基督徒作者接受。", en: "Before that, the major writings such as the four Gospels and Paul's letters had been accepted by almost all Christian authorities by the mid-second century." }
 sources:
+  - label: { zh: "爱任纽《驳异端》第 1 卷第 31 章（New Advent）", en: "Irenaeus, Against Heresies 1.31 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103131.htm"
+    kind: primary
+    supports: { zh: "爱任纽说有人造出一部虚构的历史，称为“犹大福音”", en: "Irenaeus says some produce a fictitious history they call the Gospel of Judas" }
   - label: { zh: "多马福音（维基百科）", en: "Gospel of Thomas (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Gospel_of_Thomas"
   - label: { zh: "犹大福音（维基百科）", en: "Gospel of Judas (Wikipedia)" }

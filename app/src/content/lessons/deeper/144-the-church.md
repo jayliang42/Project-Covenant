@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "使徒行传 2:42 说五旬节受洗的人“都恒心遵守使徒的教训，彼此交接，擘饼，祈祷”。这四件事常被看作教会生活的基本样式。", en: "Acts 2:42 says those baptized at Pentecost continued steadfastly in the apostles' teaching and fellowship, in the breaking of bread, and prayer. These four are often seen as the basic shape of church life." }
 sources:
+  - label: { zh: "尼西亚信经与 381 年的增订本对照（沙夫《基督教信经》，CCEL）", en: "The Nicene Creed and its enlarged form of 381 compared (Schaff, Creeds of Christendom, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/creeds1.iv.iii.html"
+    kind: primary
+    supports: { zh: "381 年的信经说：“我信独一、神圣、大公、使徒的教会”", en: "The creed of 381: “one holy catholic and apostolic Church”" }
   - label: { zh: "教会的四个特征（维基百科）", en: "Four Marks of the Church (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Four_Marks_of_the_Church"
 ---

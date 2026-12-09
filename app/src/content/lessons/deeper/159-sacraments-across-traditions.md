@@ -41,6 +41,14 @@ check:
     answer: 1
     explain: { zh: "改革宗跟随加尔文和《威斯敏斯特信条》，只承认洗礼和圣餐。", en: "Following Calvin and the Westminster Confession, Reformed churches recognise only baptism and the Lord's Supper." }
 sources:
+  - label: { zh: "《天主教教理》：教会的圣事（梵蒂冈）", en: "Catechism of the Catholic Church: The Sacraments of the Church (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_one/article_2/ii_the_sacraments_of_the_church.html"
+    kind: primary
+    supports: { zh: "天主教承认七件圣事（第 1117 条）", en: "The Catholic Church recognizes seven sacraments (paragraph 1117)" }
+  - label: { zh: "《三十九条信纲》（加拿大圣公会）", en: "The Articles of Religion (Anglican Church of Canada)" }
+    url: "https://www.anglican.ca/resources/articles-of-religion/"
+    kind: primary
+    supports: { zh: "第 25 条：洗礼和主的晚餐是福音里基督所设立的两件圣礼，另外五件是“通常称为圣礼”的", en: "Article 25: baptism and the Lord's Supper are the two sacraments ordained by Christ in the Gospel; five others are “commonly called Sacraments”" }
   - label: { zh: "圣礼（维基百科）", en: "Sacrament (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sacrament"
 ---
