@@ -1,0 +1,28 @@
+---
+import AppLayout from '../../layouts/AppLayout.astro';
+import T from '../../components/T.astro';
+import { loadGlossary } from '../../lib/glossary.mjs';
+const { groups } = loadGlossary();
+---
+<AppLayout title="词汇表" description="常见圣经词语的白话解释" wide>
+  <header class="page-head">
+    <h1><T zh="词汇表" en="Glossary" /></h1>
+    <p class="muted"><T zh="常见词语的白话解释。这些解释只是起点；同一个词在不同书卷里，侧重点可能不同。课文里第一次出现这些词时，点一下就会回到这里。" en="Plain explanations of common words. They are a starting point; a word may carry a different emphasis in another book. The first time a lesson uses one of these words, it links back here." /></p>
+  </header>
+  <nav class="glossary-jump" aria-label="Groups / 分组">
+    {groups.map((g, i) => <a href={`#g${i}`}><T zh={g.zh} en={g.en} /></a>)}
+  </nav>
+  {groups.map((g, i) => (
+    <section class="glossary-group" id={`g${i}`}>
+      <h2><T zh={g.zh} en={g.en} /></h2>
+      <dl class="glossary-list">
+        {g.terms.map((t) => (
+          <div class="glossary-term" id={t.id}>
+            <dt><span lang="zh-Hans">{t.zh}</span> <span class="muted" lang="en">{t.en}</span></dt>
+            <dd><T zh={t.defZh} en={t.defEn} /></dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  ))}
+</AppLayout>

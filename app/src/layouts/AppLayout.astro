@@ -76,6 +76,8 @@ const tabs = [
         <a href={url('plans/')} aria-current={here.startsWith(url('plans/')) ? 'page' : undefined}><Icon name="clock" /><T zh="读经计划" en="Plans" /></a>
         <a href={url('search/')} aria-current={here.startsWith(url('search/')) ? 'page' : undefined}><Icon name="search" /><T zh="搜索" en="Search" /></a>
         <a href={url('books/')} aria-current={here.startsWith(url('books/')) ? 'page' : undefined}><Icon name="book" /><T zh="按书卷找课" en="By book" /></a>
+        <a href={url('topics/')} aria-current={here.startsWith(url('topics/')) ? 'page' : undefined}><Icon name="sparkle" /><T zh="主题和人物" en="Topics" /></a>
+        <a href={url('glossary/')} aria-current={here.startsWith(url('glossary/')) ? 'page' : undefined}><Icon name="pen" /><T zh="词汇表" en="Glossary" /></a>
         {hasBibleText && <a href={url('bible/')} aria-current={here.startsWith(url('bible/')) ? 'page' : undefined}><Icon name="library" /><T zh="读圣经" en="Bible" /></a>}
       </nav>
       <div class="side-tracks">

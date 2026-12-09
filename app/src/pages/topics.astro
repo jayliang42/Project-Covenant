@@ -1,0 +1,37 @@
+---
+import AppLayout from '../layouts/AppLayout.astro';
+import T from '../components/T.astro';
+import { loadTracks, url } from '../lib/content';
+import { PEOPLE, TOPICS } from '../data/topics';
+const tracks = await loadTracks();
+const all = tracks.flatMap((t) => t.path.map((l) => ({ l, track: t })));
+const pick = (words: string[], inSummary: boolean, cap: number) => {
+  const inTitle = all.filter(({ l }) => words.some((w) => l.data.title.zh.includes(w)));
+  const rest = inSummary ? all.filter(({ l }) => !inTitle.some((x) => x.l.id === l.id) && words.some((w) => l.data.summary.zh.includes(w))) : [];
+  return { list: [...inTitle, ...rest].slice(0, cap), total: inTitle.length + rest.length };
+};
+const people = PEOPLE.map((p) => ({ ...p, ...pick(p.match ?? [p.zh], false, 40) })).filter((p) => p.list.length);
+const topics = TOPICS.map((p) => ({ ...p, ...pick(p.match, true, 40) })).filter((p) => p.list.length);
+const slug = (en: string) => en.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
+---
+<AppLayout title="按主题和人物找课" description="按主题和圣经人物找课" wide>
+  <header class="page-head">
+    <h1><T zh="按主题和人物找课" en="Find lessons by topic and person" /></h1>
+    <p class="muted"><T zh="点开一个主题或人物，看有哪些课讲到。每组最多列 40 课，标题里提到的排在前面。" en="Open a topic or a person to see the lessons that deal with it. Each group lists at most 40 lessons, those naming it in the title first." /></p>
+  </header>
+  {[{ zh: '主题', en: 'Topics', items: topics }, { zh: '人物', en: 'People', items: people }].map((sec) => (
+    <section class="topic-section">
+      <h2><T zh={sec.zh} en={sec.en} /></h2>
+      {sec.items.map((p) => (
+        <details class="topic" id={slug(p.en)}>
+          <summary><strong><T zh={p.zh} en={p.en} /></strong> <small class="muted"><T zh={`${p.total} 课`} en={`${p.total} lessons`} /></small></summary>
+          <ul class="topic-list">
+            {p.list.map(({ l, track }) => (
+              <li><a href={url(`learn/${l.id}/`)} style={`--track:${track.data.color}`}><T zh={l.data.title.zh} en={l.data.title.en} /></a></li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </section>
+  ))}
+</AppLayout>

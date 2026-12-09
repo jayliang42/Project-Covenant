@@ -745,3 +745,22 @@ html[data-lang-mode="both"] .verse-text .bi-en { color: var(--muted); font-size:
 .offline-row { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
 .print-row { display: flex; flex-wrap: wrap; gap: 4px; }
 @media print { [data-read-aloud], .offline-row { display: none !important; } }
+
+/* Glossary, topic index, term links */
+.glossary-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.glossary-jump a { padding: 6px 12px; min-height: 32px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; font-size: 0.9rem; background: var(--surface); }
+.glossary-list { margin: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.glossary-term { padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); scroll-margin-top: 80px; }
+.glossary-term:target { border-color: var(--accent-text); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-text) 25%, transparent); }
+.glossary-term dt { font-family: var(--font-serif); font-weight: 700; }
+.glossary-term dt .muted { font-weight: 400; font-size: 0.85rem; margin-left: 4px; }
+.glossary-term dd { margin: 4px 0 0; font-size: 0.93rem; }
+a.term { color: inherit; text-decoration: underline dotted; text-decoration-color: var(--muted, currentColor); text-underline-offset: 3px; cursor: help; }
+a.term:hover { text-decoration-style: solid; }
+.topic-section { margin-bottom: 28px; }
+.topic { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); margin-bottom: 8px; }
+.topic > summary { padding: 12px 14px; min-height: 44px; cursor: pointer; display: flex; gap: 8px; align-items: baseline; }
+.topic-list { margin: 0; padding: 0 14px 12px 32px; display: grid; gap: 4px; }
+.topic-list a { text-decoration: none; }
+.topic-list a:hover { text-decoration: underline; }
+@media print { a.term { text-decoration: none; } }
