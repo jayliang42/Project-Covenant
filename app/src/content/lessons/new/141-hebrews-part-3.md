@@ -36,7 +36,7 @@ check:
   - q: { zh: "希伯来书 13:5 引用神的应许说什么？", en: "What promise of God does Hebrews 13:5 quote?" }
     options:
       - { zh: "我总不撇下你，也不丢弃你", en: "I will never leave you" }
-      - { zh: "你必大大地富足", en: "You will be rich" }
+      - { zh: "你必在地上大大地富足", en: "You will be rich on earth" }
       - { zh: "你必永远不受苦", en: "You will never suffer" }
     answer: 0
     explain: { zh: "希伯来书 13:5 说，你们存心不可贪爱钱财，要以自己所有的为足，因为主曾说：我总不撇下你，也不丢弃你。知足的根据是神的同在。", en: "Hebrews 13:5: keep free from the love of money and be content with what you have, for he has said, I will never leave you nor forsake you. Contentment rests on God's presence." }

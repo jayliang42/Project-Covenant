@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "门徒问生来瞎眼的人是谁犯了罪，耶稣怎样回答？", en: "When the disciples asked who sinned so that a man was born blind, how did Jesus answer?" }
     options:
-      - { zh: "也不是这人犯了罪，也不是他父母犯了罪", en: "Neither this man nor his parents sinned" }
-      - { zh: "是他父母犯了罪", en: "His parents sinned" }
-      - { zh: "是他前世犯了罪", en: "He sinned in a past life" }
-    answer: 0
-    explain: { zh: "见约翰福音 9:3。", en: "See John 9:3." }
+      - { zh: "是他父母犯了罪的报应", en: "Punishment for his parents' sin" }
+      - { zh: "是他前世犯了罪的报应", en: "Punishment for a past life" }
+      - { zh: "要在他身上显出神的作为", en: "So God's works might be shown in him" }
+    answer: 2
+    explain: { zh: "耶稣说，也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来（约 9:3）。苦难不一定是神在惩罚你。若你常被“神在惩罚我”的想法压着，可以找牧者或辅导人员谈谈。", en: "Jesus said neither this man nor his parents sinned, but that God's works might be shown in him (John 9:3). Suffering is not necessarily God punishing you. If the thought that God is punishing you weighs on you, consider talking with a pastor or counselor." }
   - q: { zh: "罗马书 8:1 说，在基督耶稣里的人怎样？", en: "According to Romans 8:1, what is true of those who are in Christ Jesus?" }
     options:
-      - { zh: "就不定罪了", en: "There is no condemnation for them" }
-      - { zh: "要先受够了苦", en: "They must first suffer enough" }
-      - { zh: "永远不会遇到难处", en: "They will never face hardship" }
-    answer: 0
-    explain: { zh: "见罗马书 8:1。", en: "See Romans 8:1." }
+      - { zh: "永远不会遇到难处", en: "Never face trouble" }
+      - { zh: "就不定罪了", en: "No condemnation" }
+      - { zh: "要先受够了苦", en: "Must suffer enough first" }
+    answer: 1
+    explain: { zh: "罗马书 8:1 说，如今那些在基督耶稣里的就不定罪了。同一章也说我们与基督一同受苦（8:17），所以受苦不等于被定罪。", en: "Romans 8:1: there is now no condemnation for those in Christ Jesus. The same chapter speaks of suffering with Christ (8:17), so suffering does not mean condemnation." }
 ---
 
 ## 一个很常见的问题 | A common question

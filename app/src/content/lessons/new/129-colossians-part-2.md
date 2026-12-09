@@ -35,9 +35,9 @@ check:
     explain: { zh: "歌罗西书 3:1-2 说，你们既然与基督一同复活，就当求在上面的事，要思念上面的事，不要思念地上的事。", en: "Colossians 3:1-2: since you have been raised with Christ, seek the things above and set your minds on things above, not on earthly things." }
   - q: { zh: "保罗说，我们的言语应当怎样？", en: "According to Paul, what should our speech be like?" }
     options:
-      - { zh: "越尖锐越能说服人", en: "Sharp words persuade" }
-      - { zh: "常常带着和气，好像用盐调和", en: "Gracious, seasoned with salt" }
       - { zh: "尽量少和外人说话", en: "Avoid outsiders" }
+      - { zh: "常常带着和气，好像用盐调和", en: "Gracious, seasoned with salt" }
+      - { zh: "说话越尖锐越能说服人", en: "Sharp words persuade best" }
     answer: 1
     explain: { zh: "歌罗西书 4:6 说，你们的言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人。和气又有味道的话，对外人也有吸引力。", en: "Colossians 4:6: let your speech always be gracious, seasoned with salt, so you know how to answer each person. Kind and thoughtful words draw outsiders in." }
 ---

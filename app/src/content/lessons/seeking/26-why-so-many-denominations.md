@@ -40,9 +40,9 @@ check:
     explain: { zh: "保罗问：“基督是分开的吗？”（林前 1:13）分裂从一开始就是教会要面对的问题。", en: "Paul asks, “Is Christ divided?” (1 Corinthians 1:13). Division has been a problem for the church from the start." }
   - q: { zh: "大多数宗派共同相信的是什么？", en: "What core do most denominations share?" }
     options:
-      - { zh: "完全相同的教会治理和组织", en: "Identical church government" }
+      - { zh: "各宗派完全相同的崇拜形式和礼仪", en: "Identical worship forms" }
       - { zh: "三一神，基督的神人二性和复活，圣经的权威", en: "The Trinity, Christ divine and human and risen, Scripture's authority" }
-      - { zh: "完全相同的崇拜形式和礼仪", en: "Identical worship forms" }
+      - { zh: "各宗派完全相同的教会治理和组织", en: "Identical church government" }
     answer: 1
     explain: { zh: "这些是早期信经表达的信仰。宗派之间的分别，多数在这些基本信仰以外的地方。", en: "This is the faith expressed in the early creeds. Most differences between denominations lie outside this core." }
 sources:

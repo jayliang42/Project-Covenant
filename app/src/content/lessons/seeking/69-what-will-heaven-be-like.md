@@ -30,16 +30,16 @@ check:
     options:
       - { zh: "与人同住", en: "With people" }
       - { zh: "只与天使同住", en: "Only with angels" }
-      - { zh: "神会离开", en: "God will go away" }
+      - { zh: "神会离开", en: "God will leave" }
     answer: 0
-    explain: { zh: "见启示录 21:3。", en: "See Revelation 21:3." }
+    explain: { zh: "启示录 21:3 说，看哪，神的帐幕在人间，他要与人同住，他们要作他的子民，神要亲自与他们同在。将来的盼望是神和人同住在更新的世界里。", en: "Revelation 21:3: behold, God's dwelling is with people; he will live with them, they will be his people, and God himself will be with them. The hope is God and people together in a renewed world." }
   - q: { zh: "以赛亚书 65 章描写新天新地里的人做什么？", en: "In Isaiah 65, what do people do in the new heavens and new earth?" }
     options:
-      - { zh: "建造房屋，栽种葡萄园，享用自己劳碌所得的", en: "Build houses, plant vineyards, and enjoy the work of their hands" }
-      - { zh: "什么都不做", en: "Nothing at all" }
-      - { zh: "永远睡觉", en: "Sleep forever" }
+      - { zh: "建造房屋，栽种葡萄园，享用所得", en: "Building houses, planting vineyards, enjoying the fruit" }
+      - { zh: "什么事都不做，整天休息", en: "Doing nothing all day" }
+      - { zh: "一直坐在云上弹琴唱歌", en: "Sitting on clouds playing harps" }
     answer: 0
-    explain: { zh: "见以赛亚书 65:21-22。", en: "See Isaiah 65:21-22." }
+    explain: { zh: "以赛亚书 65:21-22 说，他们要建造房屋，自己居住；栽种葡萄园，吃其中的果子；我选民亲手劳碌得来的必长久享用。新天新地里有工作，也有享受。", en: "Isaiah 65:21-22: they will build houses and live in them, plant vineyards and eat their fruit; my chosen will long enjoy the work of their hands. The new creation includes work and enjoyment." }
 ---
 
 ## 死后与基督同在 | Being with Christ after death

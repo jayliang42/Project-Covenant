@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "在路加福音 22 章，耶稣说以赛亚书 53 章的哪一句必应验在他身上？", en: "In Luke 22, which line from Isaiah 53 did Jesus say must be fulfilled in him?" }
     options:
-      - { zh: "“他被列在罪犯之中”", en: "“He was counted with transgressors”" }
-      - { zh: "“必被高举上升”", en: "“He will be exalted and lifted up”" }
-      - { zh: "“与强盛的均分掳物”", en: "“He will divide the plunder with the strong”" }
+      - { zh: "他被列在罪犯之中", en: "He was counted with transgressors" }
+      - { zh: "他必被高举上升", en: "He will be lifted up" }
+      - { zh: "他与强盛的均分掳物", en: "He divides spoil with the strong" }
     answer: 0
-    explain: { zh: "见路加福音 22:37 和以赛亚书 53:12。", en: "See Luke 22:37 and Isaiah 53:12." }
+    explain: { zh: "耶稣在最后的晚餐后说：经上写着说，“他被列在罪犯之中”，这话必应验在我身上（路 22:37）。他引用的是以赛亚书 53:12。不久他就和两个犯人一同被钉十字架。", en: "After the Last Supper Jesus said that the Scripture, “He was counted with transgressors,” must be fulfilled in him (Luke 22:37), quoting Isaiah 53:12. Soon he was crucified between two criminals." }
   - q: { zh: "中世纪以来，多数犹太解经家认为以赛亚书 53 章的仆人是谁？", en: "Since the Middle Ages, whom have most Jewish interpreters taken the servant of Isaiah 53 to be?" }
     options:
       - { zh: "以色列民族", en: "The people of Israel" }

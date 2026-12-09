@@ -34,17 +34,17 @@ check:
   - q: { zh: "希伯来书 9:27 说，人死后有什么？", en: "According to Hebrews 9:27, what comes after death?" }
     options:
       - { zh: "审判", en: "Judgment" }
-      - { zh: "再投胎", en: "Another birth" }
-      - { zh: "什么都没有", en: "Nothing at all" }
+      - { zh: "投胎", en: "Rebirth" }
+      - { zh: "虚无", en: "Nothing" }
     answer: 0
-    explain: { zh: "见希伯来书 9:27。", en: "See Hebrews 9:27." }
+    explain: { zh: "希伯来书 9:27 说，按着定命，人人都有一死，死后且有审判。接着 9:28 说基督一次被献，担当了多人的罪。圣经讲一次的人生和一次的审判，没有轮回。", en: "Hebrews 9:27: it is appointed for people to die once, and after this, judgment. 9:28 adds that Christ was offered once to bear many sins. Scripture speaks of one life and one judgment, not cycles of rebirth." }
   - q: { zh: "门徒问那个生来瞎眼的人是谁犯了罪，耶稣怎样回答？", en: "When the disciples asked who had sinned so that a man was born blind, how did Jesus answer?" }
     options:
-      - { zh: "也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来", en: "Neither this man nor his parents sinned; it was so that the works of God might be revealed in him" }
-      - { zh: "是他前世犯了罪", en: "He sinned in a former life" }
-      - { zh: "是他父母犯了罪", en: "His parents sinned" }
-    answer: 0
-    explain: { zh: "见约翰福音 9:2-3。", en: "See John 9:2-3." }
+      - { zh: "是他的父母犯了罪，报在他身上", en: "His parents' sin" }
+      - { zh: "要在他身上显出神的作为来", en: "So God's works might be shown in him" }
+      - { zh: "是他前世犯了罪，今生受报", en: "Sin in a past life" }
+    answer: 1
+    explain: { zh: "门徒问这人生来瞎眼是谁犯了罪，是这人还是他父母。耶稣说，也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来（约 9:2-3）。耶稣拒绝了用因果报应解释苦难。", en: "The disciples asked whether this man or his parents sinned, causing his blindness. Jesus said neither, but that God's works might be shown in him (John 9:2-3). Jesus rejected explaining suffering as karmic payback." }
 ---
 
 ## 轮回和业报说的是什么 | What rebirth and karma teach

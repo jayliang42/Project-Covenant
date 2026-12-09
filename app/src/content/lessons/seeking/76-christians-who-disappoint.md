@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣怎样对待假冒为善的文士和法利赛人？", en: "How did Jesus treat the hypocritical scribes and Pharisees?" }
     options:
-      - { zh: "严厉责备他们，说他们像粉饰的坟墓", en: "He sharply rebuked them, saying they were like whitewashed tombs" }
-      - { zh: "称赞他们是好榜样", en: "He praised them as good examples" }
-      - { zh: "从来没有提到他们", en: "He never mentioned them" }
-    answer: 0
-    explain: { zh: "见马太福音 23:27-28。", en: "See Matthew 23:27-28." }
+      - { zh: "称赞他们是百姓的好榜样", en: "Praised them as examples" }
+      - { zh: "从来没有公开提到他们", en: "Never mentioned them" }
+      - { zh: "严厉责备，说他们像粉饰的坟墓", en: "Rebuked them as whitewashed tombs" }
+    answer: 2
+    explain: { zh: "耶稣说，你们这假冒为善的文士和法利赛人有祸了，因为你们好像粉饰的坟墓，外面好看，里面却装满了死人的骨头（太 23:27）。耶稣自己也严厉批评宗教上的虚伪。", en: "Jesus said woe to you, scribes and Pharisees, hypocrites, for you are like whitewashed tombs, beautiful outside but full of dead men's bones (Matthew 23:27). Jesus himself sharply criticized religious hypocrisy." }
   - q: { zh: "约翰一书怎样说“自己无罪”的人？", en: "What does 1 John say about those who claim to have no sin?" }
     options:
-      - { zh: "他们是在自欺", en: "They deceive themselves" }
-      - { zh: "他们已经完全了", en: "They have become perfect" }
+      - { zh: "他们已经完全了", en: "They are perfect" }
       - { zh: "他们是最好的信徒", en: "They are the best believers" }
-    answer: 0
-    explain: { zh: "见约翰一书 1:8。", en: "See 1 John 1:8." }
+      - { zh: "他们是在自欺", en: "They deceive themselves" }
+    answer: 2
+    explain: { zh: "约翰一书 1:8 说，我们若说自己无罪，便是自欺，真理不在我们心里了。基督徒也是罪人，失望是可以理解的。", en: "1 John 1:8: if we say we have no sin, we deceive ourselves and the truth is not in us. Christians are sinners too, so disappointment is understandable." }
 ---
 
 ## 失望是真实的 | The disappointment is real

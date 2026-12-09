@@ -33,18 +33,18 @@ reflect:
 check:
   - q: { zh: "孔子说“己所不欲，勿施于人”，耶稣说的意思相近的话是什么？", en: "Confucius said, “What you do not want done to yourself, do not do to others.” What similar saying did Jesus give?" }
     options:
-      - { zh: "你们愿意人怎样待你们，你们也要怎样待人", en: "Whatever you desire for men to do to you, you shall also do to them" }
-      - { zh: "以眼还眼，以牙还牙", en: "An eye for an eye, a tooth for a tooth" }
-      - { zh: "各人顾自己就好", en: "Let each person look after himself" }
-    answer: 0
-    explain: { zh: "见马太福音 7:12。", en: "See Matthew 7:12." }
+      - { zh: "各人先顾好自己，再管别人", en: "Look after yourself first" }
+      - { zh: "你们愿意人怎样待你们，也要怎样待人", en: "Do to others as you would have them do to you" }
+      - { zh: "以眼还眼，以牙还牙，不必多让", en: "An eye for an eye, no more" }
+    answer: 1
+    explain: { zh: "耶稣说，无论何事，你们愿意人怎样待你们，你们也要怎样待人（太 7:12；路 6:31）。孔子说“己所不欲，勿施于人”（《论语·卫灵公》）。一个从不要做什么说起，一个从主动去做说起。", en: "Jesus said, whatever you want others to do to you, do also to them (Matthew 7:12; Luke 6:31). Confucius said, what you do not want done to yourself, do not do to others (Analects 15). One is phrased as restraint, the other as action." }
   - q: { zh: "关于死亡，耶稣说了什么？", en: "What did Jesus say about death?" }
     options:
       - { zh: "复活在我，生命也在我", en: "I am the resurrection and the life" }
-      - { zh: "死后的事不必多问", en: "There is no need to ask about what follows death" }
-      - { zh: "人死如灯灭", en: "Death is like a lamp going out" }
+      - { zh: "死后的事不必多问", en: "Do not ask about death" }
+      - { zh: "人死了就像灯灭了一样", en: "Death is like a lamp going out" }
     answer: 0
-    explain: { zh: "见约翰福音 11:25-26。", en: "See John 11:25-26." }
+    explain: { zh: "耶稣对马大说：复活在我，生命也在我；信我的人虽然死了，也必复活（约 11:25）。孔子则说“未知生，焉知死”（《论语·先进》），较少谈死后的事。", en: "Jesus told Martha, I am the resurrection and the life; whoever believes in me, though he die, will live (John 11:25). Confucius said, not yet knowing life, how can one know death? (Analects 11), speaking little of the afterlife." }
 ---
 
 ## 己所不欲，勿施于人 | What you do not want done to yourself

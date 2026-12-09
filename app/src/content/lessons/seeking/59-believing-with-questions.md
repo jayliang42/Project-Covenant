@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "那位父亲对耶稣说了什么？", en: "What did the father say to Jesus?" }
     options:
-      - { zh: "我信！但我信不足，求主帮助", en: "I believe. Help my unbelief!" }
-      - { zh: "等我想清楚再信", en: "I will believe once I have figured it out" }
-      - { zh: "我不信", en: "I do not believe" }
-    answer: 0
-    explain: { zh: "见马可福音 9:24。", en: "See Mark 9:24." }
+      - { zh: "我不信，除非你先医好他", en: "I won't believe unless you heal him" }
+      - { zh: "我信！但我信不足，求主帮助", en: "I believe; help my unbelief" }
+      - { zh: "等我全部想清楚了再信", en: "I will believe when I understand" }
+    answer: 1
+    explain: { zh: "孩子的父亲求耶稣帮助，耶稣说在信的人凡事都能。父亲立时喊着说：我信！但我信不足，求主帮助（可 9:23-24）。耶稣接着医好了孩子。带着疑问的信心也可以带到耶稣面前。", en: "The boy's father asked for help; Jesus said all things are possible to one who believes. The father cried out, I believe; help my unbelief (Mark 9:23-24). Jesus healed the boy. Faith with doubts can be brought to Jesus." }
   - q: { zh: "马太福音 28 章说，门徒见了复活的耶稣，是不是每个人都没有疑惑了？", en: "According to Matthew 28, when the disciples saw the risen Jesus, did all their doubts disappear?" }
     options:
-      - { zh: "没有，他们拜他，“然而还有人疑惑”", en: "No; they worshipped him, “but some doubted”" }
-      - { zh: "是，所有人都完全确定了", en: "Yes, everyone was completely certain" }
-      - { zh: "他们都走了", en: "They all left" }
-    answer: 0
-    explain: { zh: "见马太福音 28:17。", en: "See Matthew 28:17." }
+      - { zh: "他们都离开回加利利了", en: "They all went home" }
+      - { zh: "没有，他们拜他，然而还有人疑惑", en: "No; they worshiped, but some doubted" }
+      - { zh: "是，所有人都完全确定了", en: "Yes, all were certain" }
+    answer: 1
+    explain: { zh: "马太福音 28:17 说，他们见了耶稣就拜他，然而还有人疑惑。耶稣接着把大使命交给所有的人（28:18-20），没有先排除疑惑的人。", en: "Matthew 28:17: when they saw him they worshiped, but some doubted. Jesus then gave the Great Commission to them all (28:18-20) without first excluding the doubters." }
 ---
 
 ## 信不足的父亲 | A father with little faith

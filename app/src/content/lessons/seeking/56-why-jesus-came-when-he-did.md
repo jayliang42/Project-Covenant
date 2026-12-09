@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "加拉太书 4:4 说，神在什么时候差遣他的儿子？", en: "According to Galatians 4:4, when did God send his Son?" }
     options:
-      - { zh: "及至时候满足", en: "When the fullness of the time came" }
-      - { zh: "在人类历史的一开始", en: "At the very beginning of human history" }
-      - { zh: "在世界末日", en: "At the end of the world" }
-    answer: 0
-    explain: { zh: "见加拉太书 4:4。", en: "See Galatians 4:4." }
+      - { zh: "在人类历史的一开始", en: "At the start of history" }
+      - { zh: "在世界末日的时候", en: "At the end of the world" }
+      - { zh: "及至时候满足", en: "When the fullness of time came" }
+    answer: 2
+    explain: { zh: "加拉太书 4:4 说，及至时候满足，神就差遣他的儿子，为女子所生，且生在律法以下。保罗认为耶稣来的时间是神所定的。", en: "Galatians 4:4: when the fullness of time came, God sent his Son, born of a woman, born under the law. Paul saw the timing of Jesus' coming as set by God." }
   - q: { zh: "保罗在路司得说，神在从前的世代怎样？", en: "In Lystra, what did Paul say about God in former generations?" }
     options:
-      - { zh: "未尝不显出证据来，常施恩惠", en: "He left himself a witness by doing good" }
-      - { zh: "完全不理会万国", en: "He ignored the nations entirely" }
-      - { zh: "只向以色列显现", en: "He appeared only to Israel" }
-    answer: 0
-    explain: { zh: "见使徒行传 14:16-17。", en: "See Acts 14:16-17." }
+      - { zh: "完全不理会万国的事", en: "Ignored the nations" }
+      - { zh: "只向以色列一国显现", en: "Showed himself only to Israel" }
+      - { zh: "未尝不显出证据，常施恩惠", en: "Did not leave himself without witness, doing good" }
+    answer: 2
+    explain: { zh: "保罗在路司得说，神在从前的世代任凭万国各行其道，然而为自己未尝不显出证据来，就如常施恩惠，从天降雨，赏赐丰年（徒 14:16-17）。", en: "At Lystra Paul said that in past generations God let the nations go their own ways, yet he did not leave himself without witness, doing good, giving rain and fruitful seasons (Acts 14:16-17)." }
 ---
 
 ## 时候满足 | The fullness of the time

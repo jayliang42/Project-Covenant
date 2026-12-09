@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "创世记 1:27 说神照着自己的形像造了谁？", en: "According to Genesis 1:27, whom did God create in his image?" }
     options:
+      - { zh: "只有男人", en: "Only men" }
+      - { zh: "只有君王", en: "Only kings" }
       - { zh: "男和女", en: "Male and female" }
-      - { zh: "只有男人", en: "Men only" }
-      - { zh: "只有君王", en: "Kings only" }
-    answer: 0
-    explain: { zh: "见创世记 1:27。", en: "See Genesis 1:27." }
+    answer: 2
+    explain: { zh: "创世记 1:27 说，神就照着自己的形像造人，乃是照着他的形像造男造女。男女同样带着神的形像。", en: "Genesis 1:27: God created man in his own image; male and female he created them. Men and women equally bear God's image." }
   - q: { zh: "耶稣复活以后，最先被差去告诉门徒的是谁？", en: "After the resurrection, who was first sent to tell the disciples?" }
     options:
       - { zh: "抹大拉的马利亚", en: "Mary Magdalene" }
-      - { zh: "彼得", en: "Peter" }
-      - { zh: "大祭司", en: "The high priest" }
+      - { zh: "彼得和约翰", en: "Peter and John" }
+      - { zh: "耶稣的母亲", en: "Jesus' mother" }
     answer: 0
-    explain: { zh: "见约翰福音 20:17-18。", en: "See John 20:17-18." }
+    explain: { zh: "复活的耶稣先向抹大拉的马利亚显现，差她去告诉门徒；她就去告诉门徒说：我已经看见了主（约 20:17-18）。当时女人的见证常不被看重，福音书却记下她是第一位见证人。", en: "The risen Jesus appeared first to Mary Magdalene and sent her to tell the disciples; she went and said, I have seen the Lord (John 20:17-18). Women's testimony was often discounted then, yet the Gospels record her as the first witness." }
 ---
 
 ## 这个问题从哪里来 | Where the question comes from

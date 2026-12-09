@@ -38,11 +38,11 @@ check:
     explain: { zh: "一般认为没有争议的七封是：罗马书、哥林多前后书、加拉太书、腓立比书、帖撒罗尼迦前书和腓利门书。", en: "The seven generally regarded as undisputed are Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians, and Philemon." }
   - q: { zh: "罗马书 16:22 的德提是谁？", en: "Who was Tertius in Romans 16:22?" }
     options:
-      - { zh: "替保罗代笔写信的人", en: "The one who wrote the letter down for Paul" }
-      - { zh: "罗马的皇帝", en: "The Roman emperor" }
-      - { zh: "一位先知", en: "A prophet" }
-    answer: 0
-    explain: { zh: "见罗马书 16:22。", en: "See Romans 16:22." }
+      - { zh: "替保罗送信的人", en: "The letter's courier" }
+      - { zh: "替保罗代笔写信的人", en: "Paul's scribe for the letter" }
+      - { zh: "罗马教会的一位长老", en: "An elder in Rome" }
+    answer: 1
+    explain: { zh: "罗马书 16:22 说，我这代笔写信的德丢，在主里面问你们安。保罗常请人代笔，自己在信尾亲笔问安（林前 16:21；加 6:11）。", en: "Romans 16:22: I Tertius, who wrote this letter, greet you in the Lord. Paul often used a scribe and added a greeting in his own hand at the end (1 Corinthians 16:21; Galatians 6:11)." }
 ---
 
 ## 信是怎样写成的 | How the letters were written

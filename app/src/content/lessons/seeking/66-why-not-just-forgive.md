@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "罗马书 3 章说，神设立耶稣作挽回祭，是要显明什么？", en: "According to Romans 3, God set forth Jesus as an atoning sacrifice to demonstrate what?" }
     options:
-      - { zh: "神的义：他自己为义，也称信耶稣的人为义", en: "His righteousness: that he is just, and the justifier of the one who has faith in Jesus" }
-      - { zh: "神不在乎罪", en: "That God does not care about sin" }
-      - { zh: "人可以靠自己得救", en: "That people can save themselves" }
-    answer: 0
-    explain: { zh: "见罗马书 3:25-26。", en: "See Romans 3:25-26." }
+      - { zh: "人可以靠自己的努力得救", en: "That people save themselves" }
+      - { zh: "他自己为义，也称信耶稣的人为义", en: "That he is just and justifies believers" }
+      - { zh: "神其实并不在乎人的罪", en: "That God ignores sin" }
+    answer: 1
+    explain: { zh: "罗马书 3:25-26 说，神设立耶稣作挽回祭，是要显明神的义，使人知道他自己为义，也称信耶稣的人为义。赦免没有取消公义，十字架同时显出两者。", en: "Romans 3:25-26: God set forth Jesus as an atoning sacrifice to show his righteousness, that he might be just and the justifier of those who believe in Jesus. Forgiveness does not cancel justice; the cross shows both." }
   - q: { zh: "耶稣说他的命是怎样舍的？", en: "How did Jesus say his life would be laid down?" }
     options:
-      - { zh: "没有人夺他的命，是他自己舍的", en: "No one takes it from him; he lays it down himself" }
-      - { zh: "他是被迫的，没有选择", en: "He was forced, with no choice" }
-      - { zh: "他其实没有死", en: "He did not really die" }
+      - { zh: "没有人夺他的命，是他自己舍的", en: "No one takes it; he lays it down" }
+      - { zh: "他是被迫的，没有选择", en: "He was forced" }
+      - { zh: "他其实没有真的死", en: "He did not die" }
     answer: 0
-    explain: { zh: "见约翰福音 10:18。", en: "See John 10:18." }
+    explain: { zh: "耶稣说：我将命舍去，好再取回来。没有人夺我的命去，是我自己舍的；我有权柄舍了，也有权柄取回来（约 10:17-18）。", en: "Jesus said he lays down his life to take it up again; no one takes it from him, he lays it down of his own accord, with authority to lay it down and take it up (John 10:17-18)." }
 ---
 
 ## 一个合理的问题 | A fair question

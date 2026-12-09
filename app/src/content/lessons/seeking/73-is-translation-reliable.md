@@ -33,18 +33,18 @@ reflect:
 check:
   - q: { zh: "现代主要的圣经译本，多数是从什么翻译的？", en: "Most major modern Bible translations are made from what?" }
     options:
-      - { zh: "希伯来文、亚兰文和希腊文的原文校勘本", en: "Critical editions of the Hebrew, Aramaic, and Greek texts" }
-      - { zh: "前一个译本的译本，一层一层转译", en: "Translations of earlier translations, one after another" }
-      - { zh: "现代人的口头传说", en: "Modern oral traditions" }
+      - { zh: "希伯来文、亚兰文和希腊文的原文校勘本", en: "Critical editions of the Hebrew, Aramaic and Greek" }
+      - { zh: "前一个译本的译本，一层一层转译", en: "A chain of translations of translations" }
+      - { zh: "现代人收集的口头传说", en: "Modern oral traditions" }
     answer: 0
-    explain: { zh: "见“不是传话游戏”一段。", en: "See the section “Not a game of telephone.”" }
+    explain: { zh: "现代主要译本多半直接从原文校勘本翻译：旧约用希伯来文和亚兰文的校勘本，新约用希腊文的校勘本。所以通常没有层层转译的问题。", en: "Most major modern translations work directly from critical editions of the original texts: Hebrew and Aramaic for the Old Testament, Greek for the New. They are not usually chains of translations like a game of telephone." }
   - q: { zh: "尼希米记 8 章，以斯拉等人念律法书的时候还做了什么？", en: "In Nehemiah 8, what else did Ezra and the others do as they read the law?" }
     options:
-      - { zh: "讲明意思，使百姓明白", en: "Gave the sense so the people understood" }
-      - { zh: "只念不讲", en: "Read without explaining" }
-      - { zh: "只让祭司听", en: "Let only the priests listen" }
+      - { zh: "讲明意思，使百姓明白", en: "Explained the meaning so people understood" }
+      - { zh: "只念，不作任何解释", en: "Read without explaining" }
+      - { zh: "只让祭司在场听", en: "Let only priests listen" }
     answer: 0
-    explain: { zh: "见尼希米记 8:8。", en: "See Nehemiah 8:8." }
+    explain: { zh: "尼希米记 8:8 说，他们清清楚楚地念神的律法书，讲明意思，使百姓明白所念的。当时百姓多说亚兰语，也许需要翻译和解释。翻译和讲解从很早就有。", en: "Nehemiah 8:8: they read from the law of God clearly, explained the meaning, and helped the people understand. Many then spoke Aramaic and may have needed translation and explanation. Translating and explaining began early." }
 ---
 
 ## 不是传话游戏 | Not a game of telephone

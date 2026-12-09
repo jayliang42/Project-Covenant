@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗用什么比喻来说信徒的群体？", en: "What picture does Paul use for the community of believers?" }
     options:
+      - { zh: "一座各自独立的孤岛", en: "Separate islands" }
+      - { zh: "一群互不相识的旅客", en: "Strangers traveling" }
       - { zh: "一个身体，有许多肢体", en: "One body with many members" }
-      - { zh: "一座孤岛", en: "An island" }
-      - { zh: "一群互不相识的旅客", en: "A crowd of strangers" }
-    answer: 0
-    explain: { zh: "见哥林多前书 12 章。", en: "See 1 Corinthians 12." }
+    answer: 2
+    explain: { zh: "保罗在哥林多前书 12:12-27 说，身子是一个，却有许多肢体；眼不能对手说我用不着你。你们就是基督的身子，并且各自作肢体。信徒彼此需要。", en: "In 1 Corinthians 12:12-27 Paul says the body is one with many members; the eye cannot say to the hand, I have no need of you. You are Christ's body and individually members. Believers need one another." }
   - q: { zh: "使徒行传 2:42 说，最早的信徒恒心遵守哪几件事？", en: "According to Acts 2:42, what did the first believers continue in?" }
     options:
-      - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "The apostles' teaching, fellowship, the breaking of bread, and prayer" }
-      - { zh: "各自在家，不来往", en: "Staying at home, apart from one another" }
-      - { zh: "只在节期见面", en: "Meeting only at festivals" }
-    answer: 0
-    explain: { zh: "见使徒行传 2:42。", en: "See Acts 2:42." }
+      - { zh: "各自在家读经，彼此不来往", en: "Reading alone at home" }
+      - { zh: "只在节期的时候见面", en: "Meeting only at feasts" }
+      - { zh: "使徒的教训、交接、擘饼、祈祷", en: "Teaching, fellowship, breaking bread, prayer" }
+    answer: 2
+    explain: { zh: "使徒行传 2:42 说，最早的信徒都恒心遵守使徒的教训，彼此交接，擘饼，祈祷。这四件事都是和别人一起做的。", en: "Acts 2:42: the earliest believers devoted themselves to the apostles' teaching, fellowship, breaking bread and prayer, all done together." }
 ---
 
 ## 一个常见的想法 | A common thought

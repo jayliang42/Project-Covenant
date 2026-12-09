@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗问“我们可以仍在罪中、叫恩典显多吗？”他怎样回答？", en: "Paul asks, “Shall we continue in sin, that grace may abound?” How does he answer?" }
     options:
-      - { zh: "断乎不可！", en: "May it never be!" }
-      - { zh: "可以，反正会被赦免", en: "Yes, we will be forgiven anyway" }
-      - { zh: "这个问题不重要", en: "The question does not matter" }
-    answer: 0
-    explain: { zh: "见罗马书 6:1-2。", en: "See Romans 6:1-2." }
+      - { zh: "这个问题不重要", en: "It doesn't matter" }
+      - { zh: "断乎不可！", en: "By no means!" }
+      - { zh: "可以，反正会被赦免", en: "Yes, we will be forgiven" }
+    answer: 1
+    explain: { zh: "罗马书 6:1-2 说，我们可以仍在罪中，叫恩典显多吗？断乎不可！我们在罪上死了的人岂可仍在罪中活着呢？恩典带来新的生命，也不容许人继续犯罪。", en: "Romans 6:1-2: shall we continue in sin that grace may abound? May it never be! How can we who died to sin still live in it? Grace brings new life; it is no license to sin." }
   - q: { zh: "约翰一书说，我们若认自己的罪，神会怎样？", en: "According to 1 John, what does God do if we confess our sins?" }
     options:
-      - { zh: "必要赦免我们的罪，洗净我们一切的不义", en: "He forgives our sins and cleanses us from all unrighteousness" }
-      - { zh: "要我们先补偿才赦免", en: "He forgives only after we make up for them" }
-      - { zh: "只赦免第一次", en: "He forgives only the first time" }
+      - { zh: "必要赦免，洗净一切不义", en: "Forgive and cleanse us" }
+      - { zh: "要我们先补偿才赦免", en: "Forgive after we repay" }
+      - { zh: "只赦免第一次犯的罪", en: "Forgive only first offenses" }
     answer: 0
-    explain: { zh: "见约翰一书 1:9。", en: "See 1 John 1:9." }
+    explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。", en: "1 John 1:9: if we confess our sins, he is faithful and just to forgive us and cleanse us from all unrighteousness." }
 ---
 
 ## 保罗自己提出的问题 | A question Paul raised himself

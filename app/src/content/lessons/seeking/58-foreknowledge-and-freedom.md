@@ -31,17 +31,17 @@ reflect:
 check:
   - q: { zh: "使徒行传 2:23 怎样讲耶稣被钉十字架？", en: "How does Acts 2:23 speak of Jesus' crucifixion?" }
     options:
-      - { zh: "既是按着神的定旨先见，也是人借着无法之人的手做的", en: "Both by God's determined counsel and foreknowledge, and done by human hands" }
-      - { zh: "只是人的错，和神无关", en: "Only human wrongdoing, unrelated to God" }
-      - { zh: "只是神做的，人没有责任", en: "Only God's doing, with no human responsibility" }
+      - { zh: "按神的定旨先见，也借无法之人的手", en: "By God's plan and foreknowledge, and by lawless hands" }
+      - { zh: "只是人的错，和神完全无关", en: "Only human fault, unrelated to God" }
+      - { zh: "只是神做的，人没有责任", en: "Only God's act, with no human guilt" }
     answer: 0
-    explain: { zh: "见使徒行传 2:23。", en: "See Acts 2:23." }
+    explain: { zh: "彼得在五旬节说，耶稣按着神的定旨先见被交与人，你们就借着无法之人的手，把他钉在十字架上杀了（徒 2:23）。经文同时讲神的计划和人的责任。", en: "At Pentecost Peter said Jesus was delivered up by God's set plan and foreknowledge, and they crucified him by the hands of lawless men (Acts 2:23). The text holds God's plan and human responsibility together." }
   - q: { zh: "奥古斯丁怎样回答这个问题？", en: "How did Augustine answer this question?" }
     options:
-      - { zh: "神预先知道，并不等于神使人去做", en: "God's foreknowing does not cause the act" }
-      - { zh: "神其实不知道将来", en: "God does not know the future" }
-      - { zh: "人没有任何选择", en: "People have no choice at all" }
-    answer: 0
+      - { zh: "神其实不知道将来的事", en: "God does not know the future" }
+      - { zh: "人其实没有任何选择的自由", en: "People have no choice" }
+      - { zh: "神预先知道，不等于神使人去做", en: "God foreknowing does not mean God causing" }
+    answer: 2
     explain: { zh: "斯坦福哲学百科介绍奥古斯丁的看法：神的预知不是所预知之事的原因。", en: "The Stanford Encyclopedia of Philosophy presents Augustine's view that God's foreknowledge does not cause the foreknown act." }
 ---
 

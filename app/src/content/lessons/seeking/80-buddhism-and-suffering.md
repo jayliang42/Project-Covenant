@@ -31,18 +31,18 @@ reflect:
 check:
   - q: { zh: "根据大英百科全书，四圣谛的第一谛讲什么？", en: "According to Britannica, what does the first of the Four Noble Truths concern?" }
     options:
-      - { zh: "苦", en: "Suffering" }
-      - { zh: "财富", en: "Wealth" }
-      - { zh: "战争", en: "War" }
+      - { zh: "苦：人生有苦", en: "Dukkha: life involves suffering" }
+      - { zh: "集：苦的原因", en: "Samudaya: the origin of suffering" }
+      - { zh: "灭：苦的止息", en: "Nirodha: the cessation of suffering" }
     answer: 0
-    explain: { zh: "根据大英百科全书对四圣谛的介绍。", en: "According to Britannica's entry on the Four Noble Truths." }
+    explain: { zh: "根据大英百科全书，四圣谛依次是苦、集、灭、道：人生有苦，苦有原因，苦可以止息，有止息苦的道路。第一谛讲的是苦。", en: "According to Britannica, the Four Noble Truths are, in order, suffering, its origin, its cessation and the path to cessation. The first is suffering." }
   - q: { zh: "启示录说，将来神要怎样？", en: "According to Revelation, what will God do in the future?" }
     options:
-      - { zh: "擦去一切的眼泪，不再有死亡和疼痛", en: "Wipe away every tear; death and pain will be no more" }
-      - { zh: "让人不断轮回", en: "Make people go through endless rebirth" }
-      - { zh: "让人忘记自己是谁", en: "Make people forget who they are" }
-    answer: 0
-    explain: { zh: "见启示录 21:4。", en: "See Revelation 21:4." }
+      - { zh: "让人忘记从前的一切", en: "Forgetting everything" }
+      - { zh: "擦去眼泪，不再有死亡和疼痛", en: "Wipe away tears; no more death or pain" }
+      - { zh: "让人在六道中不断轮回", en: "Endless cycles of rebirth" }
+    answer: 1
+    explain: { zh: "启示录 21:4 说，神要擦去他们一切的眼泪，不再有死亡，也不再有悲哀、哭号、疼痛，因为以前的事都过去了。基督教对苦的盼望是神亲手医治和更新。", en: "Revelation 21:4: he will wipe away every tear; death will be no more, nor mourning, crying or pain, for the former things have passed away. The Christian hope for suffering is God's own healing and renewal." }
 ---
 
 ## 佛教怎样讲苦 | How Buddhism speaks of suffering

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "诗篇 90:2 怎样描写神？", en: "How does Psalm 90:2 describe God?" }
     options:
-      - { zh: "从亘古到永远，你是神", en: "From everlasting to everlasting, you are God" }
-      - { zh: "神是在世界之后出现的", en: "God appeared after the world" }
+      - { zh: "神是在世界之后才出现的", en: "God appeared after the world" }
       - { zh: "神是由别的神生的", en: "God was born of another god" }
-    answer: 0
-    explain: { zh: "见诗篇 90:2。", en: "See Psalm 90:2." }
+      - { zh: "从亘古到永远，你是神", en: "From everlasting to everlasting, you are God" }
+    answer: 2
+    explain: { zh: "诗篇 90:2 说，诸山未曾生出，地与世界你未曾造成，从亘古到永远，你是神。圣经说神没有开始，所以不需要一位造神者。", en: "Psalm 90:2: before the mountains were born or the earth formed, from everlasting to everlasting you are God. Scripture presents God as without beginning, needing no maker." }
   - q: { zh: "圣经说“被造的”是什么？", en: "According to the Bible, what is it that was made?" }
     options:
-      - { zh: "万物，天上地上能看见和不能看见的", en: "All things, visible and invisible, in heaven and on earth" }
-      - { zh: "神自己", en: "God himself" }
-      - { zh: "什么都不是被造的", en: "Nothing was made" }
-    answer: 0
-    explain: { zh: "见约翰福音 1:3 和歌罗西书 1:16。", en: "See John 1:3 and Colossians 1:16." }
+      - { zh: "神自己也是被更高的神造的", en: "God himself, made by a higher god" }
+      - { zh: "什么都不是被造的，都是永恒的", en: "Nothing; everything is eternal" }
+      - { zh: "天上地上能看见和不能看见的万物", en: "All things in heaven and earth, visible and invisible" }
+    answer: 2
+    explain: { zh: "歌罗西书 1:16 说，万有都是靠他造的，无论是天上的、地上的、能看见的、不能看见的。被造的是万物，造物主自己不在被造之列。", en: "Colossians 1:16: by him all things were created, in heaven and on earth, visible and invisible. All things are created; the Creator himself is not among them." }
 ---
 
 ## 一个好问题 | A good question

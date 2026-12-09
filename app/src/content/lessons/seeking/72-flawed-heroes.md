@@ -29,17 +29,17 @@ check:
   - q: { zh: "保罗说，主的能力在什么上显得完全？", en: "According to Paul, in what is the Lord's power made perfect?" }
     options:
       - { zh: "在人的软弱上", en: "In weakness" }
-      - { zh: "在人的成就上", en: "In human achievement" }
+      - { zh: "在人的成就上", en: "In achievement" }
       - { zh: "在人的财富上", en: "In wealth" }
     answer: 0
-    explain: { zh: "见哥林多后书 12:9。", en: "See 2 Corinthians 12:9." }
+    explain: { zh: "主对保罗说，我的恩典够你用的，因为我的能力是在人的软弱上显得完全。所以保罗说，他更喜欢夸自己的软弱（林后 12:9）。圣经里的英雄都有软弱，神仍然使用他们。", en: "The Lord told Paul his grace was sufficient, for his power is made perfect in weakness, so Paul would boast in his weaknesses (2 Corinthians 12:9). Bible heroes had weaknesses, and God still used them." }
   - q: { zh: "雅各书说以利亚是怎样的人？", en: "How does James describe Elijah?" }
     options:
       - { zh: "与我们是一样性情的人", en: "A man with a nature like ours" }
-      - { zh: "从来不灰心的超人", en: "A superman who was never discouraged" }
-      - { zh: "天使", en: "An angel" }
+      - { zh: "从来不灰心的超人", en: "A superhero who never despaired" }
+      - { zh: "一位降世的天使", en: "An angel in human form" }
     answer: 0
-    explain: { zh: "见雅各书 5:17。", en: "See James 5:17." }
+    explain: { zh: "雅各书 5:17 说，以利亚与我们是一样性情的人，他恳切祷告，求不要下雨，雨就三年零六个月不下在地上。以利亚也曾灰心求死（王上 19:4）。", en: "James 5:17: Elijah was a man with a nature like ours; he prayed earnestly that it might not rain, and it did not rain for three and a half years. Elijah also despaired and asked to die (1 Kings 19:4)." }
 ---
 
 ## 一张不好看的名单 | An unflattering list

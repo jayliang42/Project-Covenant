@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "尼尼微人离开恶道以后，神怎样做？", en: "What did God do after the people of Nineveh turned from their evil ways?" }
     options:
-      - { zh: "不把所说的灾祸降与他们", en: "He did not bring the disaster he had spoken of" }
-      - { zh: "仍然按原计划毁灭他们", en: "He destroyed them as planned" }
-      - { zh: "叫约拿再去宣告审判", en: "He sent Jonah to announce judgment again" }
-    answer: 0
-    explain: { zh: "见约拿书 3:10。", en: "See Jonah 3:10." }
+      - { zh: "仍然按原计划毁灭他们", en: "Destroyed them as planned" }
+      - { zh: "叫约拿再去宣告审判", en: "Sent Jonah again" }
+      - { zh: "不把所说的灾祸降与他们", en: "Did not bring the disaster" }
+    answer: 2
+    explain: { zh: "约拿书 3:10 说，神察看他们的行为，见他们离开恶道，他就后悔，不把所说的灾祸降与他们了。", en: "Jonah 3:10: God saw their works, that they turned from their evil way, and he relented of the disaster he had said he would do to them." }
   - q: { zh: "耶利米书 18 章说，一国若转离恶，神会怎样？", en: "According to Jeremiah 18, what will God do if a nation turns from its evil?" }
     options:
-      - { zh: "后悔，不将想要施行的灾祸降与他们", en: "Relent of the disaster he intended" }
-      - { zh: "加倍惩罚他们", en: "Punish them twice as much" }
-      - { zh: "不理会他们", en: "Ignore them" }
-    answer: 0
-    explain: { zh: "见耶利米书 18:7-8。", en: "See Jeremiah 18:7-8." }
+      - { zh: "不理会他们的改变", en: "Ignore their change" }
+      - { zh: "后悔，不把灾祸降与他们", en: "Relent of the disaster" }
+      - { zh: "加倍惩罚他们的罪", en: "Punish them double" }
+    answer: 1
+    explain: { zh: "耶利米书 18:7-8 说，我何时论到一邦或一国说要拔出、拆毁、毁坏，我所说的那一国若是转离他们的恶，我就必后悔，不将我想要施行的灾祸降与他们。神的警告常带着悔改的邀请。", en: "Jeremiah 18:7-8: if I announce that a nation will be uprooted and that nation turns from its evil, I will relent of the disaster I intended. God's warnings often carry an invitation to repent." }
 ---
 
 ## 圣经里的两种说法 | Two kinds of statements

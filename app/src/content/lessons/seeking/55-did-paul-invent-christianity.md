@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "哥林多前书 15:3-5 常被学者看作什么？", en: "How do scholars often regard 1 Corinthians 15:3-5?" }
     options:
-      - { zh: "一段比保罗更早、可能来自耶路撒冷使徒群体的信条", en: "An early creed older than Paul, probably from the Jerusalem apostolic community" }
-      - { zh: "二世纪才加进去的经文", en: "A second-century addition" }
-      - { zh: "保罗晚年写的诗歌", en: "A poem Paul wrote late in life" }
+      - { zh: "比保罗更早、可能来自耶路撒冷的信条", en: "A creed older than Paul's letter, likely from Jerusalem" }
+      - { zh: "二世纪才被人加进去的经文", en: "A second-century insertion" }
+      - { zh: "保罗晚年自己写的一首诗歌", en: "A hymn Paul wrote late in life" }
     answer: 0
     explain: { zh: "维基百科说，这段信条很可能来自耶路撒冷的使徒群体，许多学者注意到它很古老。", en: "Wikipedia says the creed probably originated from the Jerusalem apostolic community, and many scholars have noted its antiquity." }
   - q: { zh: "加拉太书 2:9 里，哪几位“柱石”向保罗行相交之礼？", en: "In Galatians 2:9, which “pillars” gave Paul the right hand of fellowship?" }
     options:
-      - { zh: "雅各、矶法、约翰", en: "James, Cephas, and John" }
-      - { zh: "提摩太、提多、路加", en: "Timothy, Titus, and Luke" }
-      - { zh: "迦玛列、尼哥底母、亚波罗", en: "Gamaliel, Nicodemus, and Apollos" }
-    answer: 0
-    explain: { zh: "见加拉太书 2:9。", en: "See Galatians 2:9." }
+      - { zh: "迦玛列、尼哥底母、亚波罗", en: "Gamaliel, Nicodemus and Apollos" }
+      - { zh: "雅各、矶法、约翰", en: "James, Cephas and John" }
+      - { zh: "提摩太、提多、路加", en: "Timothy, Titus and Luke" }
+    answer: 1
+    explain: { zh: "加拉太书 2:9 说，那称为教会柱石的雅各、矶法、约翰，知道所赐给保罗的恩典，就向他和巴拿巴用右手行相交之礼。耶路撒冷的使徒承认了保罗传的福音。", en: "Galatians 2:9: James, Cephas and John, reputed to be pillars, recognized the grace given to Paul and gave him and Barnabas the right hand of fellowship. The Jerusalem apostles affirmed Paul's gospel." }
 sources:
   - label: { zh: "保罗派基督教（维基百科）", en: "Pauline Christianity (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Paulanism"

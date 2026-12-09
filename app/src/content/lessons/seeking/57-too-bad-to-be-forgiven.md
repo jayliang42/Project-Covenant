@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说自己在罪人中是什么？", en: "What does Paul call himself among sinners?" }
     options:
-      - { zh: "罪魁", en: "The chief" }
-      - { zh: "最好的一个", en: "The best of them" }
-      - { zh: "不是罪人", en: "Not a sinner at all" }
+      - { zh: "罪人中的罪魁", en: "The worst of sinners" }
+      - { zh: "罪人中最好的", en: "The best of sinners" }
+      - { zh: "已经不是罪人", en: "No longer a sinner" }
     answer: 0
-    explain: { zh: "见提摩太前书 1:15。", en: "See 1 Timothy 1:15." }
+    explain: { zh: "保罗说：“基督耶稣降世，为要拯救罪人。”这话是可信的，十分可佩服的，在罪人中我是个罪魁（提前 1:15）。他曾经逼迫教会（1:13），却蒙了怜悯，作为后来信主之人的榜样（1:16）。", en: "Paul wrote that Christ Jesus came into the world to save sinners, of whom he was the chief (1 Timothy 1:15). He had persecuted the church (1:13), yet received mercy as an example to later believers (1:16)." }
   - q: { zh: "撒该得救以后，对他讹诈过的人怎样做？", en: "After salvation came to Zacchaeus, what did he do for those he had cheated?" }
     options:
-      - { zh: "还他们四倍", en: "He repaid them four times over" }
-      - { zh: "什么都不做，因为已经蒙赦免了", en: "Nothing, since he was already forgiven" }
-      - { zh: "叫他们原谅他就好", en: "He only asked them to forgive him" }
+      - { zh: "还他们四倍", en: "Repaid them fourfold" }
+      - { zh: "什么都不做，因为已经蒙赦免", en: "Did nothing, being forgiven" }
+      - { zh: "请他们原谅他就好", en: "Asked them to forgive him" }
     answer: 0
-    explain: { zh: "见路加福音 19:8。", en: "See Luke 19:8." }
+    explain: { zh: "撒该对耶稣说，他要把所有的一半给穷人，若讹诈了谁，就还他四倍（路 19:8）。蒙赦免以后，他主动去弥补过去的伤害。", en: "Zacchaeus told Jesus he would give half his goods to the poor and repay fourfold anyone he had defrauded (Luke 19:8). Forgiven, he set out to repair past harm." }
 ---
 
 ## 圣经里做过很坏的事的人 | People in Scripture who did terrible things

@@ -35,11 +35,11 @@ check:
     explain: { zh: "一般被看作咒诅诗的有诗篇 55、59、69、79、109 和 137 篇。", en: "Psalms 55, 59, 69, 79, 109, and 137 are generally considered imprecatory." }
   - q: { zh: "罗马书 12:19 说，伸冤是谁的事？", en: "According to Romans 12:19, whose is vengeance?" }
     options:
-      - { zh: "主的", en: "The Lord's" }
-      - { zh: "受害者自己的", en: "The victim's own" }
-      - { zh: "官府的", en: "The government's" }
-    answer: 0
-    explain: { zh: "见罗马书 12:19。", en: "See Romans 12:19." }
+      - { zh: "受害者的家族", en: "The victim's family" }
+      - { zh: "主", en: "The Lord" }
+      - { zh: "受害者自己", en: "The victim" }
+    answer: 1
+    explain: { zh: "罗马书 12:19 说，亲爱的弟兄，不要自己伸冤，宁可让步，听凭主怒，因为经上记着：主说，伸冤在我，我必报应。咒诅诗把愤怒交给神，没有自己动手报复。", en: "Romans 12:19: leave room for God's wrath instead of avenging yourselves, for it is written, vengeance is mine, I will repay, says the Lord. The imprecatory psalms hand anger to God instead of taking revenge." }
 sources:
   - label: { zh: "咒诅诗（维基百科）", en: "Imprecatory Psalms (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Imprecatory_Psalms"

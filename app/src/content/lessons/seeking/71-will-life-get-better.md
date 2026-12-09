@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣说，在世上信他的人会有什么？", en: "What did Jesus say his followers would have in the world?" }
     options:
-      - { zh: "苦难，但在他里面有平安", en: "Trouble, yet peace in him" }
-      - { zh: "永远不会有难处", en: "No difficulties ever" }
+      - { zh: "苦难，但在他里面有平安", en: "Trouble, but peace in him" }
+      - { zh: "永远不会有难处", en: "No trouble ever" }
       - { zh: "一定会发财", en: "Certain wealth" }
     answer: 0
-    explain: { zh: "见约翰福音 16:33。", en: "See John 16:33." }
+    explain: { zh: "耶稣说，我将这些事告诉你们，是要叫你们在我里面有平安；在世上你们有苦难，但你们可以放心，我已经胜了世界（约 16:33）。他没有应许没有苦难，应许的是同在和得胜。", en: "Jesus said he told them these things so that in him they may have peace; in the world they will have trouble, but take heart, he has overcome the world (John 16:33). He promised presence and victory, not a trouble-free life." }
   - q: { zh: "在耶稣的比喻里，盖在磐石上的房子遇到风雨会怎样？", en: "In Jesus' parable, what happens to the house built on rock when the storm comes?" }
     options:
-      - { zh: "风雨照样来，房子却不倒塌", en: "The storm still comes, but the house stands" }
-      - { zh: "风雨不会来", en: "The storm never comes" }
-      - { zh: "房子倒塌了", en: "The house falls" }
-    answer: 0
-    explain: { zh: "见马太福音 7:24-25。", en: "See Matthew 7:24-25." }
+      - { zh: "房子还是被风雨冲倒了", en: "The house fell" }
+      - { zh: "风雨照样来，房子却不倒塌", en: "The storm came; the house stood" }
+      - { zh: "风雨根本不会临到那房子", en: "No storm came" }
+    answer: 1
+    explain: { zh: "耶稣说，听了他的话就去行的，好比聪明人把房子盖在磐石上；雨淋、水冲、风吹，撞着那房子，房子总不倒塌（太 7:24-25）。两座房子都遇到风雨，差别在根基。", en: "Jesus said whoever hears and does his words is like a wise man who built on rock; rain, floods and wind beat on the house, and it did not fall (Matthew 7:24-25). Both houses faced storms; the difference was the foundation." }
 ---
 
 ## 一个常见的期待 | A common expectation

@@ -35,9 +35,9 @@ check:
     explain: { zh: "约翰福音 7:5 说，连他的弟兄说这话，是因为不信他。耶稣复活以后，使徒行传 1:14 说他的弟兄和门徒同心合意地恒切祷告。家人的转变可能需要时间。", en: "John 7:5 says even his brothers did not believe in him. After the resurrection, Acts 1:14 shows his brothers praying with the disciples. Family change may take time." }
   - q: { zh: "保罗说，信徒的言语要怎样？", en: "According to Paul, what should a believer's speech be like?" }
     options:
-      - { zh: "越大声越能说服人", en: "Louder persuades" }
-      - { zh: "常常带着和气，好像用盐调和", en: "Gracious, seasoned with salt" }
       - { zh: "尽量不跟家人说话", en: "Say little to family" }
+      - { zh: "常常带着和气，好像用盐调和", en: "Gracious, seasoned with salt" }
+      - { zh: "说话越大声越能说服人", en: "Louder persuades best" }
     answer: 1
     explain: { zh: "歌罗西书 4:6 说，你们的言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人。在家里谈信仰，和气比争辩更有帮助。", en: "Colossians 4:6: let your speech always be gracious, seasoned with salt, so you know how to answer each person. At home, kindness helps more than argument." }
 ---

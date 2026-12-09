@@ -29,17 +29,17 @@ check:
   - q: { zh: "保罗三次求主挪去身上的刺，主怎样回答？", en: "When Paul asked three times for the thorn to be removed, how did the Lord answer?" }
     options:
       - { zh: "我的恩典够你用的", en: "My grace is sufficient for you" }
-      - { zh: "你的信心不够", en: "Your faith is not enough" }
-      - { zh: "这是你犯罪的结果", en: "This is the result of your sin" }
+      - { zh: "你的信心还不够", en: "Your faith is too small" }
+      - { zh: "这是你犯罪的结果", en: "This is your sin's result" }
     answer: 0
-    explain: { zh: "见哥林多后书 12:8-9。", en: "See 2 Corinthians 12:8-9." }
+    explain: { zh: "保罗三次求主挪去那根刺，主说：我的恩典够你用的，因为我的能力是在人的软弱上显得完全（林后 12:8-9）。连保罗这样的使徒，也没有得到他求的医治。", en: "Paul asked three times for the thorn to go. The Lord said his grace was sufficient, his power made perfect in weakness (2 Corinthians 12:8-9). Even an apostle did not receive the healing he asked for." }
   - q: { zh: "门徒问生来瞎眼的人是谁犯了罪，耶稣怎样回答？", en: "When the disciples asked who sinned that a man was born blind, how did Jesus answer?" }
     options:
-      - { zh: "不是这人，也不是他父母犯了罪，是要在他身上显出神的作为来", en: "Neither this man nor his parents sinned; it was so that the works of God might be revealed in him" }
-      - { zh: "是他父母犯了罪", en: "His parents sinned" }
-      - { zh: "是他自己犯了罪", en: "He himself sinned" }
+      - { zh: "要在他身上显出神的作为", en: "So God's works might be shown in him" }
+      - { zh: "是他父母犯了罪，报应在他身上", en: "His parents' sin was punished in him" }
+      - { zh: "是他自己在母腹中犯了罪", en: "He sinned in the womb" }
     answer: 0
-    explain: { zh: "见约翰福音 9:2-3。", en: "See John 9:2-3." }
+    explain: { zh: "门徒问这人生来瞎眼是谁犯了罪。耶稣说，也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来（约 9:2-3）。疾病不一定是某个人犯罪的结果。", en: "The disciples asked whose sin caused the man's blindness. Jesus said neither his nor his parents', but that God's works might be revealed in him (John 9:2-3). Illness is not necessarily the result of someone's sin." }
 ---
 
 ## 耶稣医好了许多人 | Jesus healed many

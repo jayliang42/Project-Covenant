@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "按申命记 7 章，神为什么拣选以色列？", en: "According to Deuteronomy 7, why did God choose Israel?" }
     options:
-      - { zh: "因为神爱他们，又要守他向他们列祖所起的誓", en: "Because he loved them and would keep his oath to their fathers" }
-      - { zh: "因为他们人数最多", en: "Because they were the most numerous" }
-      - { zh: "因为他们比别的民族更公义", en: "Because they were more righteous than other peoples" }
-    answer: 0
-    explain: { zh: "见申命记 7:7-8；申命记 9:6 还说，并不是因他们的义。", en: "See Deuteronomy 7:7-8; Deuteronomy 9:6 adds that it was not for their righteousness." }
+      - { zh: "因为他们的人数在万民中最多", en: "Because they were the most numerous" }
+      - { zh: "因为他们比别的民族更加公义", en: "Because they were more righteous" }
+      - { zh: "因为神爱他们，又要守向列祖起的誓", en: "Because God loved them and kept his oath" }
+    answer: 2
+    explain: { zh: "申命记 7:7-8 说，耶和华拣选以色列，并非因他们人数多，他们在万民中是最少的；只因耶和华爱他们，又因要守他向列祖所起的誓。9:4-6 也说不是因为他们的义。", en: "Deuteronomy 7:7-8: Yahweh did not choose Israel for their numbers, for they were the fewest, but because he loved them and kept his oath to their fathers. 9:4-6 adds it was not for their righteousness." }
   - q: { zh: "神拣选亚伯拉罕的时候，说要借着他让谁得福？", en: "When God chose Abraham, whom did he say would be blessed through him?" }
     options:
-      - { zh: "地上的万族", en: "All the families of the earth" }
       - { zh: "只有他自己的家族", en: "Only his own family" }
-      - { zh: "只有住在迦南的人", en: "Only those living in Canaan" }
-    answer: 0
-    explain: { zh: "见创世记 12:3；保罗在加拉太书 3:8 引用了这句话。", en: "See Genesis 12:3; Paul quotes it in Galatians 3:8." }
+      - { zh: "只有住在迦南的人", en: "Only Canaan's people" }
+      - { zh: "地上的万族", en: "All the families of the earth" }
+    answer: 2
+    explain: { zh: "神对亚伯兰说，地上的万族都要因你得福（创 12:3）。拣选一个民族，是为了把祝福带给所有民族。", en: "God told Abram that all the families of the earth would be blessed through him (Genesis 12:3). Choosing one people was for blessing all peoples." }
 ---
 
 ## 一个合理的问题 | A fair question

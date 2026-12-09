@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣用什么例子说明父神的看顾？", en: "What example did Jesus use to show the Father's care?" }
     options:
-      - { zh: "麻雀和人的头发", en: "Sparrows and the hairs of our heads" }
+      - { zh: "麻雀和人的头发", en: "Sparrows and hairs on our heads" }
       - { zh: "高山和大海", en: "Mountains and seas" }
       - { zh: "君王和军队", en: "Kings and armies" }
     answer: 0
-    explain: { zh: "见马太福音 10:29-31、路加福音 12:6-7。", en: "See Matthew 10:29-31 and Luke 12:6-7." }
+    explain: { zh: "耶稣说，两个麻雀不是卖一分银子吗？若是你们的父不许，一个也不能掉在地上；就是你们的头发也都被数过了。所以不要惧怕，你们比许多麻雀还贵重（太 10:29-31）。", en: "Jesus said two sparrows sell for a penny, yet not one falls without the Father; even the hairs of your head are numbered. So do not fear; you are worth more than many sparrows (Matthew 10:29-31)." }
   - q: { zh: "诗篇 147 篇把哪两件事放在一起说？", en: "Which two things does Psalm 147 put side by side?" }
     options:
-      - { zh: "神医好伤心的人，也数点星宿", en: "God heals the broken-hearted, and counts the stars" }
-      - { zh: "神只管大事，不管小事", en: "God attends only to great matters" }
-      - { zh: "星宿决定人的命运", en: "The stars decide human fate" }
-    answer: 0
-    explain: { zh: "见诗篇 147:3-4。", en: "See Psalm 147:3-4." }
+      - { zh: "神只管大事，不管小事", en: "God handles only big things" }
+      - { zh: "星宿决定人的命运", en: "The stars decide fate" }
+      - { zh: "医好伤心的人，也数点星宿", en: "He heals the brokenhearted and counts the stars" }
+    answer: 2
+    explain: { zh: "诗篇 147:3-4 说，他医好伤心的人，裹好他们的伤处；他数点星宿的数目，一一称它的名。数算星辰的神，也俯就伤心的人。", en: "Psalm 147:3-4: he heals the brokenhearted and binds their wounds; he counts the stars and calls them all by name. The God who numbers stars stoops to the brokenhearted." }
 ---
 
 ## 人算什么？ | What is man?
