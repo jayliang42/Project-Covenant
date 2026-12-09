@@ -3,8 +3,8 @@ title:
   zh: "朋友：圣经怎样讲友谊"
   en: "Friends: what the Bible says about friendship"
 summary:
-  zh: "信主以后，有的旧朋友疏远了，新的朋友还没有建立起来。圣经很看重友谊：箴言讲什么样的朋友可贵，大卫和约拿单的友谊在危难中坚固，耶稣称门徒为“朋友”。本课读圣经里的友谊，也想一想怎样做别人的好朋友，以及孤单的时候可以怎样做。"
-  en: "After coming to faith, some old friends may drift away before new friendships have formed. Scripture values friendship: Proverbs describes the friends worth having, David and Jonathan's friendship held firm in danger, and Jesus called his disciples “friends.” This lesson reads about friendship in the Bible, and considers how to be a good friend and what to do when you are lonely."
+  zh: "信主后旧朋友可能疏远，新朋友还没建立。箴言里可贵的朋友，大卫和约拿单的友谊，耶稣称门徒为朋友，以及怎样做别人的好朋友。"
+  en: "After coming to faith old friends may drift before new ones form. Proverbs on good friends, David and Jonathan, Jesus calling his disciples friends, and how to be a good friend."
 unit: living-people
 order: 7
 minutes: 7

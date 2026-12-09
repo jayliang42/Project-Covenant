@@ -3,8 +3,8 @@ title:
   zh: "手机和网络：在屏幕前跟随耶稣"
   en: "Phones and the internet: following Jesus in front of a screen"
 summary:
-  zh: "很多人每天花很长时间在手机和电脑上。圣经没有讲到手机，却讲了很多相关的原则：怎样使用时间，眼睛看什么，心里想什么，嘴里说什么，什么东西会辖制人。本课用这些原则来看上网、刷视频、社交媒体和网上的言语，也给一些实际的建议。"
-  en: "Many people spend long hours each day on phones and computers. The Bible does not mention phones, yet it says a great deal that applies: how we use time, what we look at, what we dwell on, what we say, and what can come to control us. This lesson applies these principles to browsing, watching videos, social media, and online speech, and offers practical suggestions."
+  zh: "圣经没有讲手机，却讲了怎样用时间、看什么、想什么、说什么，什么会辖制人。用这些原则看上网、视频、社交媒体和网上的言语。"
+  en: "The Bible never mentions phones, yet speaks to how we use time, what we look at, think and say, and what controls us. Applying these principles to browsing, video, social media and online speech."
 unit: living
 order: 15
 minutes: 7

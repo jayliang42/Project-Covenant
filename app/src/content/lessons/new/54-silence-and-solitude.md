@@ -3,8 +3,8 @@ title:
   zh: "安静和独处：在神面前静下来"
   en: "Silence and solitude: becoming still before God"
 summary:
-  zh: "耶稣常常离开人群，独自到旷野去祷告。诗人说：“我的心哪，你当默默无声，专等候神。”在一个到处都有声音和信息的时代，安静和独处变得很难。本课看圣经怎样讲在神面前安静，耶稣怎样独处，也给初学者一些简单的做法。"
-  en: "Jesus often left the crowds to pray alone in deserted places. The psalmist says, “My soul, wait in silence for God alone.” In an age full of noise and messages, silence and solitude have become hard. This lesson looks at what Scripture says about being still before God and how Jesus withdrew to be alone, and offers simple ways for beginners to start."
+  zh: "耶稣常离开人群独自祷告。在到处是声音和信息的时代，安静和独处变得很难。圣经怎样讲在神面前安静，以及初学者的简单做法。"
+  en: "Jesus often withdrew to pray alone. In an age of noise and messages, silence and solitude are hard. What Scripture says about being still before God, and simple ways for beginners to start."
 unit: daily-practice
 order: 7
 minutes: 6

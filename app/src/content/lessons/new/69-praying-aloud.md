@@ -3,8 +3,8 @@ title:
   zh: "第一次在别人面前开口祷告"
   en: "Praying aloud with others for the first time"
 summary:
-  zh: "在小组或聚会里，大家轮流祷告，很多刚信主的人会紧张：不知道说什么，怕说错，怕说得不好听。圣经说神看重的是心，不在乎话多。税吏只说了一句话，神就垂听了。本课谈怎样开始在别人面前祷告，几个简单的方法，以及不想开口的时候怎么办。"
-  en: "When people take turns praying in a group or gathering, many new believers feel nervous: they don't know what to say, fear saying it wrong, or worry it won't sound good. Scripture says God looks at the heart and is not impressed by many words. The tax collector prayed one sentence, and God heard him. This lesson discusses how to begin praying aloud with others, some simple ways to do it, and what to do when you'd rather not speak."
+  zh: "小组里轮流祷告，刚信主的人常会紧张。神看重的是心，税吏只说了一句话神就垂听。怎样开始在别人面前祷告，不想开口时怎么办。"
+  en: "Taking turns to pray in a group makes many new believers nervous. God looks at the heart; the tax collector prayed one sentence and was heard. How to start praying aloud, and what if you'd rather not."
 unit: daily-practice
 order: 4
 minutes: 5

@@ -3,8 +3,8 @@ title:
   zh: "升天、坐在父的右边、将来再来：信经里耶稣的后半段"
   en: "Ascended, seated at the Father's right hand, coming again: the rest of the Creed's lines on Jesus"
 summary:
-  zh: "使徒信经讲耶稣的一段，在“第三天从死人中复活”以后，还有几句：“升天，坐在全能父上帝的右边；将来必从那里降临，审判活人死人。”有的版本前面还有“降在阴间”。这几句是什么意思？对今天的信徒有什么关系？本课一句一句来看。"
-  en: "After “on the third day he rose again from the dead,” the Apostles' Creed continues: “he ascended into heaven, and sits at the right hand of God the Father Almighty; from there he will come to judge the living and the dead.” Some versions also include “he descended into hell.” What do these lines mean, and why do they matter for believers today? This lesson looks at them one by one."
+  zh: "使徒信经说耶稣升天，坐在父的右边，将来必降临审判活人死人，有的版本还有降在阴间。这几句的意思和对信徒的意义。"
+  en: "The Apostles' Creed says Jesus ascended, sits at the Father's right hand and will come to judge the living and the dead; some versions add he descended into hell. What these lines mean for believers."
 unit: core
 order: 3
 minutes: 8

@@ -3,8 +3,8 @@ title:
   zh: "受洗以前：可以怎样预备"
   en: "Before baptism: how to prepare"
 summary:
-  zh: "信了耶稣以后，很多人会问：我什么时候可以受洗？要准备什么？在使徒行传里，听了福音的人常常很快就受洗。今天各教会对洗礼的做法有些不同，有的会安排学道班、和牧者谈话、分享见证。本课看圣经怎样讲洗礼的意义，以及受洗前可以怎样预备自己。"
-  en: "After coming to faith in Jesus, many people ask: When can I be baptised? What do I need to prepare? In Acts, those who heard the gospel were often baptised soon after. Churches today practise baptism somewhat differently; some include a preparation class, a conversation with a pastor, and a shared testimony. This lesson looks at what Scripture says baptism means and how to prepare yourself beforehand."
+  zh: "在使徒行传里，听了福音的人常很快受洗；今天各教会做法不同，有的有学道班和谈话。圣经怎样讲洗礼的意义，以及受洗前怎样预备。"
+  en: "In Acts, hearers were often baptised soon after; churches today differ, some with classes and a talk with a pastor. What Scripture says baptism means, and how to prepare."
 unit: church
 order: 2
 minutes: 6

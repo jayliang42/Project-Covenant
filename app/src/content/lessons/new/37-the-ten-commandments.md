@@ -3,8 +3,8 @@ title:
   zh: "十诫：神给蒙救之民的十句话"
   en: "The Ten Commandments: ten words for a rescued people"
 summary:
-  zh: "十诫是旧约里最有名的一段律法，许多教会的教导把它和使徒信经、主祷文放在一起学。本课介绍十诫的开头为什么先讲救恩，两块法版怎样分成爱神和爱人，不同传统怎样给十诫编号，以及耶稣和保罗怎样把十诫总结为爱。"
-  en: "The Ten Commandments are the best-known passage of law in the Old Testament, and many churches teach them alongside the Apostles' Creed and the Lord's Prayer. This lesson looks at why they begin with rescue, how the two tablets divide into love for God and love for neighbour, how different traditions number them, and how Jesus and Paul sum them up as love."
+  zh: "十诫为什么先讲救恩，两块法版怎样分成爱神和爱人，各传统怎样编号，以及耶稣和保罗怎样把十诫总结为爱。"
+  en: "Why the Ten Commandments begin with rescue, how the two tablets divide into love for God and neighbour, how traditions number them, and how Jesus and Paul sum them up as love."
 unit: living
 order: 1
 minutes: 8

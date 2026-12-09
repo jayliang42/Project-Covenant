@@ -3,8 +3,8 @@ title:
   zh: "读完整本圣经：几种读经计划"
   en: "Reading the whole Bible: several reading plans"
 summary:
-  zh: "每天读一点圣经是好习惯。读了一段时间以后，很多人想把整本圣经从头到尾读一遍。本课看圣经怎样鼓励人“天天考查圣经”，介绍几种常见的读经方式：按书卷顺序、新旧约交替、大致按时间顺序、按主题，也给一些读到难处时的建议。"
-  en: "Reading a little Scripture each day is a good habit. After a while many people want to read the whole Bible from beginning to end. This lesson looks at how Scripture encourages “examining the Scriptures daily,” introduces several common approaches: in book order, alternating Old and New Testaments, roughly in time order, and by theme, and offers suggestions for the hard parts."
+  zh: "读经一段时间以后，很多人想把整本圣经读一遍。几种读经方式：按书卷、新旧约交替、按时间顺序、按主题，以及读到难处时的建议。"
+  en: "After a while many want to read the whole Bible. Several approaches: book order, alternating Testaments, roughly chronological, by theme, plus suggestions for the hard parts."
 unit: daily-practice
 order: 12
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "我得罪了别人：认错、道歉和弥补"
   en: "When I have wronged someone: admitting it, apologising, and making amends"
 summary:
-  zh: "我们常常想到别人怎样得罪了自己，可是我们也会得罪人：说了伤人的话，失了约，占了别人的便宜。耶稣说，献礼物的时候若想起弟兄向你怀怨，要“先去同弟兄和好”。撒该见了耶稣以后，说自己讹诈了谁，就还他四倍。本课看圣经怎样讲认错、道歉和弥补，也提醒有些情况要先顾到对方的安全和意愿。"
-  en: "We often think about how others have wronged us, yet we also wrong others: hurtful words, broken promises, taking advantage of someone. Jesus said that if you remember at the altar that your brother has something against you, “First be reconciled to your brother.” After meeting Jesus, Zacchaeus said he would repay four times over anyone he had cheated. This lesson looks at what Scripture says about admitting wrong, apologising, and making amends, and notes that some situations call for putting the other person's safety and wishes first."
+  zh: "我们也会得罪人。耶稣说要先同弟兄和好，撒该见了耶稣愿意还四倍。圣经怎样讲认错、道歉和弥补，也提醒有些情况要先顾对方的安全和意愿。"
+  en: "We wrong others too. Jesus said first be reconciled, and Zacchaeus offered to repay fourfold. Scripture on admitting wrong, apologising and making amends, with a caution to respect the other person's safety and wishes."
 unit: living
 order: 3
 minutes: 7

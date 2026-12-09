@@ -3,8 +3,8 @@ title:
   zh: "爱惜光阴：勤劳，也不被忙碌吞没"
   en: "Making the most of time: diligent, without being swallowed by busyness"
 summary:
-  zh: "有时候我们拖延，该做的事一直推到最后；有时候又忙得停不下来，连祷告和吃饭的时间都没有。圣经既称赞勤劳，叫懒惰人去看蚂蚁，也提醒忙乱的马大“不可少的只有一件”。本课看圣经怎样讲时间，以及怎样安排每天的生活。"
-  en: "Sometimes we procrastinate and push what we should do to the last minute; at other times we are so busy we can't stop, with no time even to pray or eat. Scripture praises diligence and sends the sluggard to the ant, yet it also reminds busy Martha that “one thing is needed.” This lesson looks at what the Bible says about time and how to arrange daily life."
+  zh: "有时拖延，有时又忙得连祷告吃饭都顾不上。圣经称赞勤劳，叫懒惰人去看蚂蚁，也提醒忙乱的马大。圣经怎样讲时间，怎样安排每天的生活。"
+  en: "Sometimes we procrastinate; sometimes we are too busy to pray or eat. Scripture praises diligence and points the sluggard to the ant, yet reminds busy Martha of the one thing needed. Scripture on time and ordering daily life."
 unit: living
 order: 12
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "接待：打开家门和饭桌"
   en: "Hospitality: opening your door and your table"
 summary:
-  zh: "圣经多次吩咐信徒“要一味地款待”“不可忘记用爱心接待客旅”。亚伯拉罕在帐棚门口跑去迎接陌生人，撒该欢欢喜喜地接耶稣到家里，吕底亚请保罗一行人住在她家。本课看圣经怎样讲接待，耶稣怎样请我们接待那些无法回报的人，也给一些简单、实际的建议。"
-  en: "Scripture repeatedly tells believers to be “given to hospitality” and not to “forget to show hospitality to strangers.” Abraham ran from his tent door to welcome strangers, Zacchaeus joyfully received Jesus into his home, and Lydia urged Paul's team to stay with her. This lesson looks at what the Bible says about hospitality, how Jesus calls us to welcome those who cannot repay, and offers simple, practical suggestions."
+  zh: "亚伯拉罕迎接陌生人，撒该接耶稣到家里，吕底亚请保罗住下。圣经怎样讲接待，耶稣请我们接待无法回报的人，以及一些实际的建议。"
+  en: "Abraham welcomed strangers, Zacchaeus received Jesus, and Lydia hosted Paul. What Scripture says about hospitality, Jesus' call to welcome those who cannot repay, and practical suggestions."
 unit: living-people
 order: 15
 minutes: 6

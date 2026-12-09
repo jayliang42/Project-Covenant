@@ -3,8 +3,8 @@ title:
   zh: "领圣餐以前：怎样预备自己"
   en: "Before communion: how to prepare yourself"
 summary:
-  zh: "保罗说：“人应当自己省察，然后吃这饼、喝这杯。”这句话让有些人很紧张：我够不够好？可以领吗？本课读哥林多前书 11 章的上下文，看保罗当时针对的是什么问题，怎样省察自己，怎样与人和好，也谈第一次领圣餐前可以问什么。"
-  en: "Paul says, “let a man examine himself, and so let him eat of the bread, and drink of the cup.” Some people find this worrying: Am I good enough? May I take it? This lesson reads the context of 1 Corinthians 11, looks at the problem Paul was addressing, how to examine ourselves, how to be reconciled with others, and what to ask before taking communion for the first time."
+  zh: "保罗说人应当省察自己再吃这饼喝这杯，有人因此紧张。读哥林多前书 11 章的上下文，看怎样省察、与人和好，以及第一次领圣餐前可以问什么。"
+  en: "Paul says to examine yourself before eating and drinking, and some find this worrying. Reading 1 Corinthians 11 in context: self-examination, reconciliation, and questions to ask before a first communion."
 unit: church
 order: 3
 minutes: 6

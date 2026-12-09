@@ -3,8 +3,8 @@ title:
   zh: "孝敬父母：成年以后怎样尊敬和照顾父母"
   en: "Honouring parents: respecting and caring for them as an adult"
 summary:
-  zh: "“当孝敬父母”是十诫中第一条带应许的诫命。长大以后，孝敬父母包括尊重、关心和照顾年老的父母。耶稣在十字架上还安排人照顾母亲，也责备用宗教借口不奉养父母的人。本课看圣经怎样讲成年人孝敬父母，也谈父母不理解信仰、相隔很远或者关系受过伤时怎么办。"
-  en: "“Honor your father and your mother” is the first commandment with a promise. As adults, honouring parents involves respect, concern, and care for them in old age. On the cross Jesus arranged for his mother's care, and he rebuked those who used religion as an excuse to neglect their parents. This lesson looks at what Scripture says about adults honouring parents, and what to do when parents do not understand the faith, live far away, or when the relationship has been wounded."
+  zh: "当孝敬父母是第一条带应许的诫命。成年以后怎样尊重、关心和照顾年老的父母，以及父母不理解信仰、相隔很远或关系受伤时怎么办。"
+  en: "Honouring parents is the first commandment with a promise. How adults respect and care for ageing parents, and what to do when parents don't understand our faith, live far away or the relationship is wounded."
 unit: living-people
 order: 4
 minutes: 7

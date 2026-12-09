@@ -3,8 +3,8 @@ title:
   zh: "等候神：还没有答案的时候"
   en: "Waiting on God: when the answer has not come"
 summary:
-  zh: "我们为工作、学业、家人、健康或者一个决定祷告，答案却迟迟没有来。圣经里很多人都等候过：亚伯拉罕等儿子，约瑟在监里等，诗人问“要到几时呢”，门徒在耶路撒冷等候圣灵。本课看圣经怎样讲等候，等候的时候可以做什么。"
-  en: "We pray about work, studies, family, health, or a decision, and the answer is slow to come. Many in Scripture waited: Abraham for a son, Joseph in prison, the psalmist asking “How long?”, and the disciples in Jerusalem waiting for the Spirit. This lesson looks at what the Bible says about waiting and what we can do while we wait."
+  zh: "为工作、家人、健康或决定祷告，答案迟迟没有来。亚伯拉罕、约瑟、诗人和门徒都等候过。圣经怎样讲等候，等候时可以做什么。"
+  en: "We pray about work, family, health or a decision, and the answer is slow. Abraham, Joseph, the psalmists and the disciples all waited. What Scripture says about waiting and what to do meanwhile."
 unit: living-suffering
 order: 7
 minutes: 6

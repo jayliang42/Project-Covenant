@@ -3,8 +3,8 @@ title:
   zh: "盼望：灵魂的锚"
   en: "Hope: an anchor for the soul"
 summary:
-  zh: "日常说的“希望”，常常只是“但愿会这样”。圣经说的盼望有更稳的根基：它建立在耶稣复活这件已经发生的事上，指向神应许的将来。本课看圣经怎样讲盼望，盼望和苦难、忍耐的关系，以及在失望的时候怎样重新仰望神。"
-  en: "In everyday speech “hope” often means little more than “I wish it would be so.” The hope Scripture speaks of has a firmer foundation: it rests on something that has already happened, the resurrection of Jesus, and looks toward the future God has promised. This lesson looks at what the Bible says about hope, how hope relates to suffering and patience, and how to look to God again when we are discouraged."
+  zh: "日常说的希望常常只是但愿如此，圣经说的盼望建立在耶稣复活上，指向神应许的将来。盼望和苦难、忍耐的关系，以及失望时怎样再仰望神。"
+  en: "Everyday hope often means only “I wish.” Biblical hope rests on the resurrection and looks to God's promised future. How hope relates to suffering and patience, and how to look to God again after disappointment."
 unit: living-suffering
 order: 5
 minutes: 7

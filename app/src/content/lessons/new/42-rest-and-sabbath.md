@@ -3,8 +3,8 @@ title:
   zh: "停下来：安息、休息和睡觉"
   en: "Stopping: Sabbath, rest, and sleep"
 summary:
-  zh: "很多人一直很忙，休息的时候也觉得内疚。圣经从创造开始就讲到安息：神在第七日歇了工，又吩咐他的百姓每周停下来。本课读圣经怎样讲安息日、休息和睡觉，介绍基督徒对守安息日的几种看法，也想一想怎样在忙碌中有规律地停下来。"
-  en: "Many people are always busy and feel guilty when they rest. Scripture speaks of rest from creation onward: God rested on the seventh day and told his people to stop every week. This lesson reads what the Bible says about the Sabbath, rest, and sleep, introduces several Christian views on keeping the Sabbath, and considers how to stop regularly in a busy life."
+  zh: "神在第七日歇了工，又吩咐百姓每周停下来。圣经怎样讲安息日、休息和睡觉，基督徒守安息日的几种看法，以及怎样在忙碌中停下来。"
+  en: "God rested on the seventh day and told his people to stop each week. Scripture on the Sabbath, rest and sleep, Christian views on keeping it, and how to stop in a busy life."
 unit: living
 order: 13
 minutes: 7

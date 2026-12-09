@@ -3,8 +3,8 @@ title:
   zh: "写灵修笔记：记下神的作为"
   en: "Keeping a journal: recording what God has done"
 summary:
-  zh: "圣经一再提醒人“要记念”“不可忘记”。诗篇里很多诗就是诗人把自己的经历和祷告写下来。写灵修笔记，可以帮助我们慢下来读经，诚实地祷告，也记住神在生活里的作为。本课看圣经里“记下来”的传统，也给初学者几种简单的写法。"
-  en: "Scripture repeatedly tells people to “remember” and “not forget.” Many psalms are a writer's experiences and prayers set down in words. Keeping a journal can help us slow down as we read Scripture, pray plainly, and remember what God has done in our lives. This lesson looks at the biblical practice of writing things down and offers a few simple ways for beginners to start."
+  zh: "圣经一再提醒人要记念、不可忘记，许多诗篇就是写下来的经历和祷告。写灵修笔记帮助人慢下来读经和祷告，以及几种简单的写法。"
+  en: "Scripture keeps telling us to remember and not forget, and many psalms are experiences and prayers written down. How a journal helps us slow down to read and pray, and simple ways to start."
 unit: daily-practice
 order: 9
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "孤单的时候"
   en: "When you feel lonely"
 summary:
-  zh: "搬到一个新城市、在外地读书工作、家人不理解自己的信仰，都可能让人觉得很孤单。圣经里的人也经历过孤单：诗人说“没有人眷顾我”，以利亚说“只剩下我一个人”，耶稣在客西马尼园里门徒睡着了，保罗在受审时“竟都离弃我”。本课看神怎样在孤单中同在，也看信徒怎样一步一步走出孤单。"
-  en: "Moving to a new city, studying or working far from home, or having family who do not understand your faith can all leave you feeling lonely. People in the Bible knew loneliness too: a psalmist said “No one cares for my soul,” Elijah said “I, even I only, am left,” the disciples slept while Jesus prayed in Gethsemane, and at Paul's trial “all left me.” This lesson looks at how God is present in loneliness and how believers can take steps out of it."
+  zh: "搬到新城市、在外地读书工作、家人不理解信仰，都会让人孤单。诗人、以利亚、耶稣和保罗都经历过孤单。神怎样同在，怎样走出孤单。"
+  en: "A new city, studying or working far away, or family who don't understand your faith can leave you lonely. The psalmists, Elijah, Jesus and Paul knew loneliness too. God's presence, and steps out of it."
 unit: living-people
 order: 12
 minutes: 6

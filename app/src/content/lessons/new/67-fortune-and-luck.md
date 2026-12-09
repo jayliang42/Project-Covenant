@@ -3,8 +3,8 @@ title:
   zh: "算命、风水和运气：信徒怎样看"
   en: "Fortune-telling, feng shui, and luck: how believers see them"
 summary:
-  zh: "考试、找工作、结婚、搬家的时候，身边常有人建议看看日子、算一算、看看风水。信了耶稣以后，该怎样看这些？圣经怎样讲未来和命运？本课看圣经对占卜的教导，看神怎样掌管我们的日子，也谈怎样温和地面对家人的安排。"
-  en: "Before exams, job hunting, weddings, or moving house, people around us often suggest choosing an auspicious date, having one's fortune told, or checking feng shui. After coming to faith in Jesus, how should we view these things? What does Scripture say about the future and fate? This lesson looks at what the Bible teaches about divination, how God holds our days, and how to respond gently to family customs."
+  zh: "考试、找工作、结婚、搬家时，常有人建议看日子、算命、看风水。圣经怎样讲占卜和命运，神怎样掌管我们的日子，以及怎样温和地面对家人的安排。"
+  en: "At exams, job hunts, weddings and moves, people suggest lucky dates, fortune-telling or feng shui. Scripture on divination and fate, God holding our days, and responding gently to family."
 unit: living-people
 order: 18
 minutes: 7

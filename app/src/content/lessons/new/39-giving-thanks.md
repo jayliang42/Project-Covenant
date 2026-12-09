@@ -3,8 +3,8 @@ title:
   zh: "感恩：不可忘记他的一切恩惠"
   en: "Giving thanks: do not forget all his benefits"
 summary:
-  zh: "圣经一再吩咐信徒感谢神：“凡事谢恩”“不可忘记他的一切恩惠”。感恩并不要求假装一切都好，在难处中也可以感谢。本课看十个麻风病人里那一个回来道谢的人、哈巴谷在缺乏中的喜乐，以及几种在日常生活里练习感恩的简单方法。"
-  en: "Scripture repeatedly tells believers to thank God: “In everything give thanks,” “Don't forget all his benefits.” Giving thanks does not mean pretending all is well; we can give thanks even in hard times. This lesson looks at the one leper out of ten who came back to say thank you, Habakkuk's joy in a time of want, and a few simple ways to practise thankfulness in daily life."
+  zh: "感恩并不要求假装一切都好，难处中也可以感谢。回来道谢的那个麻风病人，哈巴谷在缺乏中的喜乐，以及日常练习感恩的方法。"
+  en: "Giving thanks does not mean pretending all is well; we can give thanks in hard times too. The one leper who returned, Habakkuk's joy in want, and simple ways to practise thankfulness."
 unit: daily
 order: 11
 minutes: 6

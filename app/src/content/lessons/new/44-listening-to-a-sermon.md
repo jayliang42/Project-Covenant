@@ -3,8 +3,8 @@ title:
   zh: "怎样听讲道"
   en: "How to listen to a sermon"
 summary:
-  zh: "每周聚会都有讲道，可是听完常常很快就忘了。耶稣说：“你们应当小心怎样听。”本课看圣经怎样讲“听道”，介绍聚会前、聚会中和聚会后可以做的几件事，也讲到怎样像庇哩亚人那样拿圣经来查考所听见的。"
-  en: "Every Sunday gathering has a sermon, yet we often forget it soon afterwards. Jesus said, “Be careful therefore how you hear.” This lesson looks at what Scripture says about hearing the word, suggests a few things to do before, during, and after the service, and explains how to check what you hear against Scripture as the Bereans did."
+  zh: "每周听讲道，听完却很快忘了。圣经怎样讲听道，聚会前、中、后可以做的几件事，以及怎样像庇哩亚人那样查考圣经。"
+  en: "We hear a sermon each week and soon forget it. What Scripture says about hearing the word, things to do before, during and after the service, and checking it against Scripture like the Bereans."
 unit: church
 order: 8
 minutes: 6

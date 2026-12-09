@@ -3,8 +3,8 @@ title:
   zh: "表里如一：人前和暗中一样"
   en: "The same inside and out: in public and in secret"
 summary:
-  zh: "在教会里说属灵的话，在家里却发脾气；在朋友圈里分享经文，私下却做另一套。耶稣常常责备“假冒为善”：做善事是为了让人看见，洗净杯盘的外面，里面却不干净。神看的是内心，也愿意更新内心。本课看耶稣怎样讲表里如一，以及我们可以怎样在暗中和人前过一样的生活。"
-  en: "Speaking spiritual words at church but losing our temper at home; sharing verses online but living differently in private. Jesus often rebuked “hypocrites” who did good deeds to be seen and cleaned the outside of the cup while the inside stayed dirty. God looks at the heart and is willing to renew it. This lesson looks at what Jesus said about integrity and how we can live the same way in secret and in public."
+  zh: "在教会说属灵的话，在家却发脾气。耶稣常责备假冒为善的人，神看内心，也愿意更新内心。怎样在暗中和人前过一样的生活。"
+  en: "Spiritual words at church, temper at home. Jesus often rebuked hypocrisy; God sees the heart and is willing to renew it. How to live the same way in private and in public."
 unit: living-heart
 order: 5
 minutes: 6

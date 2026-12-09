@@ -3,8 +3,8 @@ title:
   zh: "在家里一起读经祷告"
   en: "Reading the Bible and praying together at home"
 summary:
-  zh: "信仰在主日的教会里，也在每天的饭桌旁。本课讲圣经怎样鼓励在家中传承信仰，历史上的信徒怎样在家里一起敬拜，以及怎样开始一个简短、可以坚持的家庭读经和祷告时间。"
-  en: "Faith lives at the dinner table every day as well as in church on Sunday. This lesson covers how the Bible encourages passing on faith at home, how believers in history worshipped together at home, and how to start a short family time of Bible reading and prayer that you can keep up."
+  zh: "信仰在主日的教会里，也在每天的饭桌旁。圣经怎样鼓励在家中传承信仰，以及怎样开始一个简短、能坚持的家庭读经祷告时间。"
+  en: "Faith lives at the dinner table as well as in church on Sunday. How Scripture encourages passing on faith at home, and how to start a short family time of reading and prayer you can keep up."
 unit: daily
 order: 10
 minutes: 6

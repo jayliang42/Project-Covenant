@@ -3,8 +3,8 @@ title:
   zh: "生气的时候"
   en: "When you are angry"
 summary:
-  zh: "每个人都会生气。有的人把怒气发出来，伤害身边的人；有的人把怒气压在心里，慢慢变成苦毒。圣经说“生气却不要犯罪”。耶稣也曾经发怒，神是“不轻易发怒”的神。本课看圣经怎样分辨怒气，怎样处理怒气，以及怎样在怒气里不犯罪。"
-  en: "Everyone gets angry. Some let their anger out and hurt those around them; others push it down until it turns into bitterness. Scripture says, “Be angry, and don't sin.” Jesus himself was angry at times, and God is “slow to anger.” This lesson looks at how the Bible tells kinds of anger apart, how to deal with anger, and how to be angry without sinning."
+  zh: "有人把怒气发出来伤人，有人压在心里变成苦毒。圣经说生气却不要犯罪，耶稣也曾发怒。怎样分辨和处理怒气。"
+  en: "Some vent anger and hurt others; some bury it until it turns bitter. Scripture says be angry and do not sin, and Jesus was angry at times. How to tell kinds of anger apart and deal with them."
 unit: living-heart
 order: 11
 minutes: 6
