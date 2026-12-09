@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "箴言 6 章叫懒惰人去察看什么？", en: "In Proverbs 6, what does the sluggard go to observe?" }
     options:
-      - { zh: "蚂蚁", en: "The ant" }
-      - { zh: "狮子", en: "The lion" }
+      - { zh: "蜜蜂", en: "The bee" }
       - { zh: "飞鸟", en: "The birds" }
-    answer: 0
-    explain: { zh: "见箴言 6:6-8。", en: "See Proverbs 6:6-8." }
+      - { zh: "蚂蚁", en: "The ant" }
+    answer: 2
+    explain: { zh: "箴言 6:6-8 说，懒惰人哪，你去察看蚂蚁的动作，就可得智慧；蚂蚁没有元帅、官长、君王，尚且在夏天预备食物，在收割时聚敛粮食。", en: "Proverbs 6:6-8: go to the ant, you sluggard, consider her ways and be wise; with no chief or ruler she stores food in summer and gathers at harvest." }
   - q: { zh: "耶稣在人多忙碌的时候，对门徒说什么？", en: "When the crowds kept them busy, what did Jesus say to the disciples?" }
     options:
-      - { zh: "你们来，同我暗暗地到旷野地方去歇一歇", en: "Come apart into a deserted place, and rest awhile" }
-      - { zh: "再忙一点", en: "Work harder" }
-      - { zh: "不要吃饭", en: "Don't eat" }
-    answer: 0
-    explain: { zh: "见马可福音 6:31。", en: "See Mark 6:31." }
+      - { zh: "先把晚饭吃完再说", en: "Eat dinner first" }
+      - { zh: "你们来，同我暗暗地到旷野去歇一歇", en: "Come away to a deserted place and rest awhile" }
+      - { zh: "趁着人多，再多做一点", en: "Do more while crowds are here" }
+    answer: 1
+    explain: { zh: "门徒回来报告所做的事，来往的人多，他们连吃饭也没有工夫。耶稣说：“你们来，同我暗暗地到旷野地方去歇一歇”（可 6:31）。善用时间也包括休息。", en: "The disciples returned with reports, and so many came and went that they had no time to eat. Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). Using time well includes rest." }
 ---
 
 ## 数算自己的日子 | Counting our days

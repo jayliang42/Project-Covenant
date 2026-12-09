@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "1907 年在上海召开的新教宣教百年大会，在这个问题上表达了什么看法？", en: "What view did the 1907 Protestant Centenary Missionary Conference in Shanghai express on this question?" }
     options:
-      - { zh: "大会没有讨论这个问题", en: "The conference did not discuss it" }
-      - { zh: "认为祭拜祖先与信仰不相容，又看重孝道，鼓励有益活人的纪念", en: "Ancestor worship incompatible, filial piety vital, honor the dead in ways that help the living" }
-      - { zh: "认为基督徒不必理会父母和祖先", en: "Christians need not care for parents or ancestors" }
+      - { zh: "认为祭祖和信仰完全可以相容", en: "Ancestor worship fits well with the faith" }
+      - { zh: "不能祭拜祖先，但要尽孝，用有益活人的方式纪念", en: "No ancestor worship, but filial piety and remembrance that helps the living" }
+      - { zh: "认为基督徒不必再理会祖先和孝道", en: "Christians need not care about ancestors or filial piety" }
     answer: 1
     explain: { zh: "大会的决议还建议，例如修整坟墓，或用先人的名义建学校、医院、教堂。", en: "Its resolutions also suggested, for example, tending graves, or building schools, hospitals, or churches in memory of the departed." }
   - q: { zh: "天主教对中国祭祖礼仪的立场，在 1939 年有什么变化？", en: "How did the Catholic position on Chinese ancestral rites change in 1939?" }

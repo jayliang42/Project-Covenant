@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "出埃及记和申命记给守安息日的理由，分别是什么？", en: "What reasons do Exodus and Deuteronomy give for keeping the Sabbath?" }
     options:
-      - { zh: "出埃及记讲创造后安息；申命记讲出埃及", en: "Exodus: God rested after creation; Deuteronomy: the exodus" }
-      - { zh: "两卷书都说是为了多做工", en: "Both say it is for more work" }
-      - { zh: "两卷书都没有说任何理由", en: "Neither gives a reason" }
+      - { zh: "出埃及记讲创造后安息；申命记讲出埃及", en: "Exodus: rest after creation; Deuteronomy: the exodus" }
+      - { zh: "两卷书都说是为了让人多做工", en: "Both say it is for more work" }
+      - { zh: "两卷书都讲神在西奈山颁布律法", en: "Both cite the giving of the law" }
     answer: 0
     explain: { zh: "出埃及记 20:11 说，六日之内耶和华造天地，第七日便安息，所以赐福与安息日。申命记 5:15 说，要记念你在埃及作过奴仆，耶和华领你出来，因此吩咐你守安息日。一个讲创造，一个讲救赎。", en: "Exodus 20:11: Yahweh made heaven and earth in six days and rested the seventh, so he blessed the Sabbath. Deuteronomy 5:15: remember you were a slave in Egypt and Yahweh brought you out, therefore keep the Sabbath. One ties it to creation, the other to redemption." }
   - q: { zh: "耶稣说安息日是为谁设立的？", en: "According to Jesus, for whom was the Sabbath made?" }

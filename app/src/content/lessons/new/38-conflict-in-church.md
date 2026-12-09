@@ -35,9 +35,9 @@ check:
     explain: { zh: "见马太福音 18:15。如果对方不听，再带一两个人同去（太 18:16）。", en: "See Matthew 18:15. If they will not listen, take one or two others along (Matthew 18:16)." }
   - q: { zh: "如果有人在教会里受到虐待或人身威胁，应该怎样做？", en: "If someone in the church is being abused or physically threatened, what should be done?" }
     options:
-      - { zh: "先顾安全，联系紧急服务和有关部门，并告诉负责的人", en: "Seek safety, contact emergency services and authorities, tell leaders" }
+      - { zh: "先顾安全，联系紧急服务，告诉负责的人", en: "Get safe, call emergency services, tell leaders" }
       - { zh: "只要求受害的人私下和对方和好", en: "Ask the victim to reconcile privately" }
-      - { zh: "不告诉任何人，自己忍下去", en: "Tell no one and endure it" }
+      - { zh: "不告诉任何人，自己默默忍下去", en: "Tell no one and endure it" }
     answer: 0
     explain: { zh: "马太福音 18 章的步骤是为一般的得罪和误会准备的。遇到虐待和危险，先保护人的安全。", en: "The steps in Matthew 18 are meant for ordinary offences and misunderstandings. Where there is abuse or danger, protecting people comes first." }
 ---

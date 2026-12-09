@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神吩咐约书亚刚强壮胆，理由是什么？", en: "Why did God tell Joshua to be strong and courageous?" }
     options:
-      - { zh: "因为神无论往哪里去都与他同在", en: "Because God would be with him wherever he went" }
-      - { zh: "因为约书亚的军队最强", en: "Because Joshua's army was the strongest" }
-      - { zh: "因为前面没有任何困难", en: "Because there would be no difficulties ahead" }
-    answer: 0
-    explain: { zh: "见约书亚记 1:9。", en: "See Joshua 1:9." }
+      - { zh: "前面没有任何困难", en: "No difficulties lay ahead" }
+      - { zh: "神无论往哪里去都与他同在", en: "God would be with him wherever he went" }
+      - { zh: "约书亚的军队人数最多", en: "Joshua's army was largest" }
+    answer: 1
+    explain: { zh: "神对约书亚说，你当刚强壮胆，不要惧怕，也不要惊惶，因为你无论往哪里去，耶和华你的神必与你同在（书 1:9）。勇气的根据是神同在，不是没有困难。", en: "God told Joshua to be strong and courageous, not afraid or dismayed, for Yahweh his God would be with him wherever he went (Joshua 1:9). Courage rests on God's presence, not the absence of danger." }
   - q: { zh: "公会的人看见彼得和约翰的胆量，认出了什么？", en: "When the council saw the boldness of Peter and John, what did they recognise?" }
     options:
-      - { zh: "他们是跟过耶稣的", en: "That they had been with Jesus" }
-      - { zh: "他们受过很高的教育", en: "That they were highly educated" }
-      - { zh: "他们有很多钱", en: "That they were wealthy" }
+      - { zh: "他们是跟过耶稣的", en: "They had been with Jesus" }
+      - { zh: "他们受过拉比的训练", en: "They had rabbinic training" }
+      - { zh: "他们背后有罗马官长支持", en: "Roman officials backed them" }
     answer: 0
-    explain: { zh: "见使徒行传 4:13。", en: "See Acts 4:13." }
+    explain: { zh: "公会的人见彼得、约翰的胆量，又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的（徒 4:13）。他们的勇气来自和耶稣在一起。", en: "The council saw the boldness of Peter and John, realized they were unschooled ordinary men, marveled, and recognized that they had been with Jesus (Acts 4:13). Their courage came from time with Jesus." }
 ---
 
 ## 害怕的人 | People who were afraid

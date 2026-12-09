@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "腓立比书 4:6-7 教导人怎样面对挂虑？", en: "How does Philippians 4:6-7 teach us to face worry?" }
     options:
-      - { zh: "凡事借着祷告和感谢告诉神，神的平安保守人心", en: "Bring everything to God with thanks; his peace guards hearts" }
-      - { zh: "装作没有问题，不去想它", en: "Pretend there is no problem" }
-      - { zh: "信心够大就不会有任何感觉", en: "With enough faith you feel nothing" }
+      - { zh: "凡事祷告、感谢，神的平安保守人心", en: "Pray with thanks; God's peace guards the heart" }
+      - { zh: "装作没有问题，尽量不去想它", en: "Pretend nothing is wrong" }
+      - { zh: "只要信心够大，就不会有感觉", en: "Enough faith means feeling nothing" }
     answer: 0
     explain: { zh: "保罗写这封信的时候正在坐监。他没有说问题会马上消失。他说的是：神的平安会保守人的心。", en: "Paul wrote this letter from prison. He does not say problems will vanish at once; he says God's peace will guard the heart." }
   - q: { zh: "下面哪种情况，除了祷告，也应当尽快寻求医生或专业人士的帮助？", en: "In which situation should you, besides praying, quickly seek help from a doctor or professional?" }
     options:
-      - { zh: "等候面试结果时有点着急", en: "Some worry awaiting interview results" }
-      - { zh: "焦虑长期影响睡眠、饮食、工作，或有伤害自己的念头", en: "Anxiety disrupts sleep, eating, work, or brings thoughts of self-harm" }
-      - { zh: "考试前一天晚上有点紧张", en: "Some nerves the night before an exam" }
+      - { zh: "等候面试结果时有点着急", en: "Some worry before interview results" }
+      - { zh: "焦虑长期影响生活，或有伤害自己的念头", en: "Anxiety disrupts life long-term or brings thoughts of self-harm" }
+      - { zh: "考试前一天晚上有点紧张睡不着", en: "Trouble sleeping before an exam" }
     answer: 1
     explain: { zh: "寻求专业帮助并不表示信心不够。如果有伤害自己的念头，要马上联系当地的紧急服务或危机热线，并告诉一个信得过的人。", en: "Seeking professional help is not a sign of weak faith. If you have thoughts of harming yourself, contact local emergency services or a crisis line right away, and tell someone you trust." }
 ---

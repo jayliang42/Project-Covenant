@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "申命记 6 章说，什么时候谈论神的话？", en: "According to Deuteronomy 6, when should God's words be talked about?" }
     options:
-      - { zh: "坐在家里、行在路上、躺下、起来的时候", en: "Sitting at home, walking, lying down, rising up" }
-      - { zh: "只在圣殿里献祭的时候", en: "Only at the temple" }
-      - { zh: "只在每年的节期里", en: "Only at the yearly feasts" }
+      - { zh: "坐在家里、行在路上、躺下、起来的时候", en: "At home, on the road, lying down, rising up" }
+      - { zh: "只在圣殿里献祭的时候谈论", en: "Only at temple sacrifices" }
+      - { zh: "只在每年的三个节期里谈论", en: "Only at the three yearly feasts" }
     answer: 0
     explain: { zh: "也就是在日常生活的各种时候。信仰的传承主要发生在家里，在平常的日子里。", en: "That is, in all the ordinary moments of life. Faith is passed on mainly at home, on ordinary days." }
   - q: { zh: "提摩太的信心最早是从谁那里来的？", en: "From whom did Timothy's faith first come?" }

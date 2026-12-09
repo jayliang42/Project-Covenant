@@ -33,7 +33,7 @@ reflect:
 check:
   - q: { zh: "耶稣在马太福音 6 章对禁食的主要提醒是什么？", en: "What is Jesus' main warning about fasting in Matthew 6?" }
     options:
-      - { zh: "不要为了让人看见而禁食，要在暗中向父禁食", en: "Don't fast to be seen; fast to the Father in secret" }
+      - { zh: "不要做给人看，要在暗中向父禁食", en: "Not for show; fast to the Father in secret" }
       - { zh: "禁食是得救必须满足的条件", en: "Fasting is required for salvation" }
       - { zh: "门徒以后永远不需要再禁食", en: "Disciples will never need to fast" }
     answer: 0

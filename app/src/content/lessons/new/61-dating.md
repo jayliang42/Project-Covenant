@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说寡妇再嫁时有什么条件？", en: "What condition did Paul give for a widow's remarriage?" }
     options:
-      - { zh: "只是要嫁这在主里面的人", en: "Only in the Lord" }
-      - { zh: "必须嫁给有钱的人", en: "She must marry someone wealthy" }
-      - { zh: "不可以再嫁", en: "She may not remarry" }
-    answer: 0
-    explain: { zh: "见哥林多前书 7:39。", en: "See 1 Corinthians 7:39." }
+      - { zh: "必须嫁给同一个支派的人", en: "Only within her tribe" }
+      - { zh: "要先得到长老的同意", en: "Only with elders' approval" }
+      - { zh: "只是要嫁这在主里面的人", en: "Only to someone in the Lord" }
+    answer: 2
+    explain: { zh: "保罗说，丈夫活着的时候，妻子是被约束的；丈夫若死了，她就可以自由，随意再嫁，只是要嫁这在主里面的人（林前 7:39）。很多教会从这节引申出，信徒的婚姻对象最好也是信徒。", en: "Paul says a wife is bound while her husband lives; if he dies she is free to marry whom she wishes, only in the Lord (1 Corinthians 7:39). Many churches draw from this that believers should marry believers." }
   - q: { zh: "耶和华对撒母耳说，人看外貌，耶和华看什么？", en: "God told Samuel that people look at appearance. What does Yahweh look at?" }
     options:
+      - { zh: "家世", en: "Family background" }
       - { zh: "内心", en: "The heart" }
       - { zh: "身高", en: "Height" }
-      - { zh: "财富", en: "Wealth" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 16:7。", en: "See 1 Samuel 16:7." }
+    answer: 1
+    explain: { zh: "撒母耳看见高大的以利押，以为就是神要膏的人。耶和华说不要看他的外貌和身材，因为人是看外貌，耶和华是看内心（撒上 16:7）。", en: "Samuel saw tall Eliab and assumed he was the one. Yahweh said not to look at his appearance or height: man looks at the outward appearance, but Yahweh looks at the heart (1 Samuel 16:7)." }
 ---
 
 ## 先想清楚婚姻是什么 | First, what marriage is

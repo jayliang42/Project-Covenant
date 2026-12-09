@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣说祷告的时候不要怎样？", en: "What did Jesus say not to do when praying?" }
     options:
-      - { zh: "用许多重复话，以为话多了必蒙垂听", en: "Use vain repetitions, thinking many words will be heard" }
-      - { zh: "说得太短", en: "Pray too briefly" }
-      - { zh: "用自己的话", en: "Use your own words" }
-    answer: 0
-    explain: { zh: "见马太福音 6:7-8。", en: "See Matthew 6:7-8." }
+      - { zh: "说得太短太简单", en: "Pray too briefly" }
+      - { zh: "用自己平常的话", en: "Use ordinary words" }
+      - { zh: "用许多重复话，以为话多必蒙垂听", en: "Babble, thinking many words are heard" }
+    answer: 2
+    explain: { zh: "耶稣说，祷告不可像外邦人用许多重复话，他们以为话多了必蒙垂听；因为你们没有祈求以先，你们所需用的，你们的父早已知道了（太 6:7-8）。简单的话就可以。", en: "Jesus said not to babble like the Gentiles, who think they will be heard for their many words, for the Father knows what you need before you ask (Matthew 6:7-8). Simple words are enough." }
   - q: { zh: "罗马书 8:26 说，我们不晓得怎样祷告的时候，谁帮助我们？", en: "According to Romans 8:26, who helps us when we don't know how to pray?" }
     options:
-      - { zh: "圣灵", en: "The Spirit" }
-      - { zh: "没有人", en: "No one" }
-      - { zh: "只有牧师", en: "Only the pastor" }
+      - { zh: "圣灵", en: "The Holy Spirit" }
+      - { zh: "教会的牧师", en: "The pastor" }
+      - { zh: "天上的天使", en: "The angels" }
     answer: 0
-    explain: { zh: "见罗马书 8:26。", en: "See Romans 8:26." }
+    explain: { zh: "罗马书 8:26 说，我们的软弱有圣灵帮助，我们本不晓得当怎样祷告，只是圣灵亲自用说不出来的叹息替我们祷告。不会说也可以祷告。", en: "Romans 8:26: the Spirit helps our weakness; when we do not know how to pray as we should, the Spirit himself intercedes for us with groans too deep for words. You can pray even without words." }
 ---
 
 ## 紧张是很正常的 | Feeling nervous is normal

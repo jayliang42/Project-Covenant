@@ -40,9 +40,9 @@ check:
     explain: { zh: "关于耶稣是谁的教导，是分辨的基本标准。耶稣也说要“凭着他们的果子”认出假先知（太 7:16）。", en: "Teaching about who Jesus is provides the basic test. Jesus also said false prophets are known “by their fruits” (Matthew 7:16)." }
   - q: { zh: "下面哪一项是有害团体常见的警告信号？", en: "Which of these is a common warning sign of a harmful group?" }
     options:
-      - { zh: "鼓励成员自己读圣经", en: "Encourages members to read the Bible" }
-      - { zh: "欢迎成员提出问题", en: "Welcomes questions" }
-      - { zh: "要求断绝和家人朋友的联系，不许向外人求证", en: "Demands cutting off family and forbids outside checking" }
+      - { zh: "鼓励成员在家里自己读圣经", en: "Encourages reading the Bible at home" }
+      - { zh: "欢迎成员随时提出问题和质疑", en: "Welcomes questions and doubts" }
+      - { zh: "要求断绝家人朋友，不许向外求证", en: "Demands cutting off family and forbids outside checking" }
     answer: 2
     explain: { zh: "健康的教会欢迎人查证，像庇哩亚人一样“天天考查圣经”（徒 17:11）。", en: "Healthy churches welcome checking, like the Bereans who examined “the Scriptures daily” (Acts 17:11)." }
 further:

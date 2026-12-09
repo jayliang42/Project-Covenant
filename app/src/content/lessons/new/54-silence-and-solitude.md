@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣的名声传开、人越来越多的时候，他做了什么？", en: "What did Jesus do as his fame spread and the crowds grew?" }
     options:
-      - { zh: "退到旷野去祷告", en: "He withdrew to the desert to pray" }
-      - { zh: "一直留在人群中，从不休息", en: "He stayed with the crowds and never rested" }
-      - { zh: "回到拿撒勒做木匠", en: "He went back to Nazareth to work as a carpenter" }
-    answer: 0
-    explain: { zh: "见路加福音 5:15-16。", en: "See Luke 5:15-16." }
+      - { zh: "一直留在人群中，从不休息", en: "Stayed with the crowds without rest" }
+      - { zh: "回到拿撒勒做木匠", en: "Went back to carpentry in Nazareth" }
+      - { zh: "退到旷野去祷告", en: "Withdrew to the wilderness to pray" }
+    answer: 2
+    explain: { zh: "路加福音 5:15-16 说，耶稣的名声越发传扬，有极多的人来听道、求医，耶稣却退到旷野去祷告。越忙的时候，他越要和父独处。", en: "Luke 5:15-16: as the news spread and crowds came to hear and be healed, Jesus withdrew to the wilderness and prayed. The busier he was, the more he sought time alone with the Father." }
   - q: { zh: "以利亚在何烈山上，耶和华在哪里向他说话？", en: "On Mount Horeb, how did Yahweh speak to Elijah?" }
     options:
-      - { zh: "烈风、地震和火以后，有微小的声音", en: "After the wind, earthquake, and fire, in a still small voice" }
-      - { zh: "在烈风中", en: "In the wind" }
-      - { zh: "在地震中", en: "In the earthquake" }
+      - { zh: "烈风、地震、火以后，微小的声音", en: "After wind, quake and fire, a quiet voice" }
+      - { zh: "在山崩石碎的烈风之中", en: "In the rock-shattering wind" }
+      - { zh: "在地震和火焰之中", en: "In the earthquake and fire" }
     answer: 0
-    explain: { zh: "见列王纪上 19:11-12。", en: "See 1 Kings 19:11-12." }
+    explain: { zh: "列王纪上 19:11-12 说，耶和华从那里经过，有烈风大作、崩山碎石，耶和华却不在风中；风后地震，也不在其中；地震后有火，也不在火中；火后有微小的声音。神常在安静中说话。", en: "1 Kings 19:11-12: a great wind tore the mountains, but Yahweh was not in the wind; then an earthquake and a fire, but he was not in them; after the fire came a still small voice. God often speaks in quiet." }
 ---
 
 ## 耶稣怎样独处 | How Jesus withdrew

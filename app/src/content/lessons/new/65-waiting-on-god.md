@@ -35,11 +35,11 @@ check:
     explain: { zh: "见诗篇 13:1。诗的最后说：“但我倚靠你的慈爱”（诗 13:5）。", en: "See Psalm 13:1. The psalm ends, “But I trust in your loving kindness” (Psalm 13:5)." }
   - q: { zh: "雅各书用什么人来比喻忍耐等候？", en: "What image does James use for patient waiting?" }
     options:
-      - { zh: "等候秋雨春雨的农夫", en: "A farmer waiting for the early and late rain" }
-      - { zh: "等候开船的水手", en: "A sailor waiting to set sail" }
-      - { zh: "等候放学的孩子", en: "A child waiting for school to end" }
+      - { zh: "等候秋雨春雨的农夫", en: "A farmer waiting for the rains" }
+      - { zh: "等候顺风开船的水手", en: "A sailor waiting for wind" }
+      - { zh: "等候主人回来的仆人", en: "A servant awaiting his master" }
     answer: 0
-    explain: { zh: "见雅各书 5:7-8。", en: "See James 5:7-8." }
+    explain: { zh: "雅各书 5:7-8 说，看哪，农夫忍耐等候地里宝贵的出产，直到得了秋雨春雨；你们也当忍耐，坚固你们的心，因为主来的日子近了。", en: "James 5:7-8: the farmer waits patiently for the precious fruit of the earth until it receives the early and late rain; you also be patient and strengthen your hearts, for the Lord's coming is near." }
 ---
 
 ## 圣经里等候的人 | People in Scripture who waited

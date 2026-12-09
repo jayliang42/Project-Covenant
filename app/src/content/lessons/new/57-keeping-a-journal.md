@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "马利亚听了牧羊人的话以后怎样？", en: "What did Mary do after hearing the shepherds?" }
     options:
-      - { zh: "把这一切的事存在心里，反复思想", en: "She kept all these sayings, pondering them in her heart" }
-      - { zh: "马上忘记了", en: "She forgot them at once" }
-      - { zh: "告诉所有的人", en: "She told everyone" }
-    answer: 0
-    explain: { zh: "见路加福音 2:19。", en: "See Luke 2:19." }
+      - { zh: "马上去告诉所有的人", en: "Told everyone at once" }
+      - { zh: "把这一切存在心里，反复思想", en: "Treasured it all, pondering in her heart" }
+      - { zh: "很快就忘记了这件事", en: "Quickly forgot it" }
+    answer: 1
+    explain: { zh: "牧羊人把天使的话传开以后，马利亚却把这一切的事存在心里，反复思想（路 2:19）。把发生的事记下来、反复思想，是写日记的一个好理由。", en: "After the shepherds spread the angel's message, Mary treasured all these things and pondered them in her heart (Luke 2:19). Recording and reflecting on events is a good reason to keep a journal." }
   - q: { zh: "神吩咐哈巴谷怎样处理他看见的默示？", en: "What did God tell Habakkuk to do with the vision?" }
     options:
       - { zh: "明明地写在版上", en: "Write it plainly on tablets" }
       - { zh: "不要告诉任何人", en: "Tell no one" }
-      - { zh: "只在心里记住", en: "Only remember it in his heart" }
+      - { zh: "只在心里记住", en: "Keep it in his heart" }
     answer: 0
-    explain: { zh: "见哈巴谷书 2:2。", en: "See Habakkuk 2:2." }
+    explain: { zh: "耶和华对哈巴谷说，要将这默示明明地写在版上，使读的人容易读（哈 2:2），因为这默示有一定的日期，虽然迟延，还要等候（2:3）。写下来可以帮助人等候和记念。", en: "Yahweh told Habakkuk to write the vision plainly on tablets so it could be read easily (Habakkuk 2:2), for it awaits its appointed time; though it tarries, wait for it (2:3). Writing helps us wait and remember." }
 ---
 
 ## 要记念，不可忘记 | Remember, do not forget

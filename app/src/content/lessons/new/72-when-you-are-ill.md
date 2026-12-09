@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "雅各书 5 章说，生病的人可以怎样做？", en: "According to James 5, what can a sick person do?" }
     options:
-      - { zh: "请教会的长老来为他祷告", en: "Call the church elders to pray over him" }
-      - { zh: "不告诉任何人", en: "Tell no one" }
-      - { zh: "认为生病一定是因为犯罪", en: "Assume the illness must be because of sin" }
+      - { zh: "请教会的长老来为他祷告", en: "Call the elders to pray" }
+      - { zh: "不告诉任何人，独自忍受", en: "Tell no one and endure" }
+      - { zh: "认定生病是因为自己犯罪", en: "Assume sickness comes from sin" }
     answer: 0
-    explain: { zh: "见雅各书 5:14-15。", en: "See James 5:14-15." }
+    explain: { zh: "雅各书 5:14-15 说，有病了的，就该请教会的长老来，他们可以奉主的名用油抹他，为他祷告。请人祷告和看医生并不冲突；保罗也劝提摩太为胃病稍微用点酒（提前 5:23）。", en: "James 5:14-15: anyone sick should call the elders, who may anoint him with oil in the Lord's name and pray. Asking for prayer does not conflict with seeing a doctor; Paul advised Timothy to take a little wine for his stomach (1 Timothy 5:23)." }
   - q: { zh: "保罗三次求主叫他身上的刺离开，主怎样回答？", en: "When Paul prayed three times for his thorn to be removed, how did the Lord answer?" }
     options:
+      - { zh: "你要再多求几次", en: "Ask a few more times" }
       - { zh: "我的恩典够你用的", en: "My grace is sufficient for you" }
-      - { zh: "你的信心不够", en: "Your faith is too small" }
-      - { zh: "没有回答", en: "He did not answer" }
-    answer: 0
-    explain: { zh: "见哥林多后书 12:7-9。", en: "See 2 Corinthians 12:7-9." }
+      - { zh: "你的信心还不够", en: "Your faith is too small" }
+    answer: 1
+    explain: { zh: "保罗三次求主叫那根刺离开他。主说：“我的恩典够你用的，因为我的能力是在人的软弱上显得完全”（林后 12:8-9）。神不一定除去病痛，但应许在其中加给恩典。", en: "Paul asked three times for the thorn to be removed. The Lord said, “My grace is sufficient for you, for my power is made perfect in weakness” (2 Corinthians 12:8-9). God may leave an illness in place, and he promises grace within it." }
 ---
 
 ## 为医治祷告 | Praying for healing

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "诗篇 1 篇说，昼夜思想神律法的人像什么？", en: "According to Psalm 1, what is the person who meditates on God's law like?" }
     options:
-      - { zh: "一棵栽在溪水旁、按时候结果子的树", en: "A tree planted by streams of water that bears fruit in season" }
-      - { zh: "一阵风", en: "A gust of wind" }
-      - { zh: "一块石头", en: "A stone" }
-    answer: 0
-    explain: { zh: "见诗篇 1:2-3。", en: "See Psalm 1:2-3." }
+      - { zh: "一阵被风吹散的糠", en: "Chaff the wind drives away" }
+      - { zh: "一块立在路旁的石头", en: "A stone by the road" }
+      - { zh: "一棵栽在溪水旁、按时结果子的树", en: "A tree by streams, fruitful in season" }
+    answer: 2
+    explain: { zh: "诗篇 1:2-3 说，惟喜爱耶和华的律法、昼夜思想的人，要像一棵树栽在溪水旁，按时候结果子，叶子也不枯干。被风吹散的糠是恶人的样子（1:4）。树长大需要时间，读经也是。", en: "Psalm 1:2-3: the one who delights in Yahweh's law and meditates on it day and night is like a tree planted by streams, bearing fruit in season. Chaff blown away describes the wicked (1:4). Trees take time to grow; so does Bible reading." }
   - q: { zh: "以赛亚书 55 章把神的话比作什么？", en: "In Isaiah 55, what is God's word compared to?" }
     options:
-      - { zh: "从天降下滋润地土的雨雪", en: "Rain and snow coming down to water the earth" }
-      - { zh: "一把剑", en: "A sword" }
-      - { zh: "一盏灯", en: "A lamp" }
-    answer: 0
-    explain: { zh: "见以赛亚书 55:10-11。", en: "See Isaiah 55:10-11." }
+      - { zh: "脚前的一盏灯", en: "A lamp for the feet" }
+      - { zh: "从天降下、滋润地土的雨雪", en: "Rain and snow that water the earth" }
+      - { zh: "两刃的利剑", en: "A two-edged sword" }
+    answer: 1
+    explain: { zh: "以赛亚书 55:10-11 说，雨雪从天降下，滋润地土，使地发芽结实；神口所出的话也必不徒然返回，要成就他所喜悦的。读的时候不觉得什么，神的话仍在工作。“剑”和“灯”是别处的比喻（来 4:12；诗 119:105）。", en: "Isaiah 55:10-11: as rain and snow water the earth and make it sprout, so God's word will accomplish his purpose and not return empty. Even when reading feels dry, the word is at work. Sword and lamp are images from elsewhere (Hebrews 4:12; Psalm 119:105)." }
 ---
 
 ## 这很常见 | This is common

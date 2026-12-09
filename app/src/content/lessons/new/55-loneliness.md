@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以利亚说“只剩下我一个人”，神怎样回答他？", en: "When Elijah said “I, even I only, am left,” how did God answer?" }
     options:
-      - { zh: "神说他在以色列中留下了七千人", en: "God said he had kept seven thousand in Israel" }
-      - { zh: "神说他确实是一个人", en: "God agreed he was alone" }
-      - { zh: "神没有回答", en: "God did not answer" }
+      - { zh: "他在以色列中留下了七千人", en: "He had kept seven thousand in Israel" }
+      - { zh: "他确实只剩下一个人了", en: "He was the only one left" }
+      - { zh: "要他自己回去找同伴", en: "Go find companions himself" }
     answer: 0
-    explain: { zh: "见列王纪上 19:18。", en: "See 1 Kings 19:18." }
+    explain: { zh: "以利亚觉得只剩下他一个人。神告诉他，在以色列中留下七千人，是未曾向巴力屈膝的（王上 19:18），又给他以利沙作同伴（19:19-21）。孤单的感觉是真的，但不一定是全部的事实。", en: "Elijah felt he alone was left. God told him seven thousand in Israel had not bowed to Baal (1 Kings 19:18) and gave him Elisha as a companion (19:19-21). Loneliness is real but may not be the whole picture." }
   - q: { zh: "保罗初次申诉时没有人帮助他，他说谁站在他旁边？", en: "When no one stood with Paul at his first defence, who did he say stood by him?" }
     options:
+      - { zh: "路加和提摩太", en: "Luke and Timothy" }
       - { zh: "主", en: "The Lord" }
       - { zh: "罗马的官员", en: "A Roman official" }
-      - { zh: "没有人", en: "No one" }
-    answer: 0
-    explain: { zh: "见提摩太后书 4:16-17。", en: "See 2 Timothy 4:16-17." }
+    answer: 1
+    explain: { zh: "保罗说，他初次申诉的时候，没有人前来帮助，竟都离弃他，惟有主站在他旁边，加给他力量（提后 4:16-17）。人离开的时候，主仍然同在。", en: "Paul wrote that at his first defense no one came to support him and all deserted him, but the Lord stood by him and strengthened him (2 Timothy 4:16-17). When people leave, the Lord remains." }
 ---
 
 ## 孤单不是罪 | Loneliness is not sin

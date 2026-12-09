@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣说，献礼物的时候若想起弟兄向你怀怨，应当怎样？", en: "What did Jesus say to do if you remember at the altar that your brother has something against you?" }
     options:
-      - { zh: "把礼物留在坛前，先去同弟兄和好", en: "Leave your gift at the altar and first be reconciled to your brother" }
-      - { zh: "献完礼物再说", en: "Finish offering the gift first" }
-      - { zh: "等对方先来找你", en: "Wait for the other person to come to you" }
-    answer: 0
-    explain: { zh: "见马太福音 5:23-24。", en: "See Matthew 5:23-24." }
+      - { zh: "等对方先来找你道歉", en: "Wait for him to apologize" }
+      - { zh: "把礼物留在坛前，先去同弟兄和好", en: "Leave the gift and first be reconciled" }
+      - { zh: "献完礼物以后再去处理", en: "Offer it, then deal with it" }
+    answer: 1
+    explain: { zh: "耶稣说，在祭坛上献礼物时，若想起弟兄向你怀怨，就把礼物留在坛前，先去同弟兄和好，然后来献礼物（太 5:23-24）。是你得罪了别人，就由你先去。", en: "Jesus said if at the altar you remember your brother has something against you, leave your gift, go first and be reconciled, then offer it (Matthew 5:23-24). If you caused the hurt, you go first." }
   - q: { zh: "撒该说，他若讹诈了谁，要怎样？", en: "What did Zacchaeus say he would do if he had cheated anyone?" }
     options:
-      - { zh: "还他四倍", en: "Repay four times as much" }
-      - { zh: "只说一声对不起", en: "Just say sorry" }
-      - { zh: "什么也不做", en: "Do nothing" }
-    answer: 0
-    explain: { zh: "见路加福音 19:8。", en: "See Luke 19:8." }
+      - { zh: "把钱还他就够了", en: "Repay the amount" }
+      - { zh: "就还他四倍", en: "Repay him fourfold" }
+      - { zh: "只说一声对不起", en: "Just apologize" }
+    answer: 1
+    explain: { zh: "撒该对耶稣说，他要把所有的一半给穷人，若讹诈了谁，就还他四倍（路 19:8）。悔改会带出具体的弥补。", en: "Zacchaeus told Jesus he would give half his goods to the poor, and if he had defrauded anyone he would repay fourfold (Luke 19:8). Repentance leads to concrete restitution." }
 ---
 
 ## 先去和好 | First be reconciled

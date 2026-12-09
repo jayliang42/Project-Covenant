@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "传道书说，往哪里去强如往宴乐的家去？", en: "According to Ecclesiastes, where is it better to go than to the house of feasting?" }
     options:
-      - { zh: "遭丧的家", en: "The house of mourning" }
-      - { zh: "圣殿", en: "The temple" }
-      - { zh: "市场", en: "The market" }
+      - { zh: "遭丧的家", en: "A house of mourning" }
+      - { zh: "圣殿的院子", en: "The temple courts" }
+      - { zh: "城门口的市场", en: "The city gate market" }
     answer: 0
-    explain: { zh: "见传道书 7:2。", en: "See Ecclesiastes 7:2." }
+    explain: { zh: "传道书 7:2 说，往遭丧的家去，强如往宴乐的家去，因为死是众人的结局，活人也必将这事放在心上。参加丧礼提醒我们生命有限。", en: "Ecclesiastes 7:2: it is better to go to the house of mourning than the house of feasting, for death is everyone's end and the living should take it to heart. Funerals remind us life is short." }
   - q: { zh: "保罗说，信徒为离世的人忧伤，和别人有什么不同？", en: "According to Paul, how is believers' grief different?" }
     options:
-      - { zh: "不像那些没有指望的人一样", en: "It is not like those who have no hope" }
-      - { zh: "信徒不应该忧伤", en: "Believers should not grieve at all" }
-      - { zh: "信徒要很快忘记", en: "Believers should forget quickly" }
+      - { zh: "不像那些没有指望的人一样", en: "Not like those without hope" }
+      - { zh: "信徒根本不应该忧伤", en: "Believers should not grieve" }
+      - { zh: "信徒要尽快忘记悲伤", en: "Believers should forget quickly" }
     answer: 0
     explain: { zh: "见帖撒罗尼迦前书 4:13-14。保罗没有说不可忧伤，他说不要像没有指望的人那样忧伤。", en: "See 1 Thessalonians 4:13-14. Paul does not forbid grief; he says not to grieve like those who have no hope." }
 ---

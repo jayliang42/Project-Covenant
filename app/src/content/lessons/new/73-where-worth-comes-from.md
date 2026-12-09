@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "撒母耳记上 16:7 说耶和华看什么？", en: "According to 1 Samuel 16:7, what does Yahweh look at?" }
     options:
+      - { zh: "外貌", en: "Appearance" }
+      - { zh: "才干", en: "Ability" }
       - { zh: "内心", en: "The heart" }
-      - { zh: "外貌", en: "Outward appearance" }
-      - { zh: "身材", en: "Height" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 16:7。", en: "See 1 Samuel 16:7." }
+    answer: 2
+    explain: { zh: "撒母耳记上 16:7 说，人是看外貌，耶和华是看内心。人的价值不由外表、身材或成绩决定。", en: "1 Samuel 16:7: people look at the outward appearance, but Yahweh looks at the heart. Our worth is not set by looks, stature or achievement." }
   - q: { zh: "雅各说，用舌头咒诅人有什么问题？", en: "According to James, what is wrong with cursing people?" }
     options:
-      - { zh: "人是照着神形像被造的", en: "People are made in the image of God" }
-      - { zh: "会让自己累", en: "It makes us tired" }
-      - { zh: "没有问题", en: "Nothing is wrong" }
-    answer: 0
-    explain: { zh: "见雅各书 3:9。", en: "See James 3:9." }
+      - { zh: "这样会让自己更累", en: "It tires us out" }
+      - { zh: "这样会得罪有权势的人", en: "It angers officials" }
+      - { zh: "人是照着神形像被造的", en: "People are made in God's likeness" }
+    answer: 2
+    explain: { zh: "雅各书 3:9 说，我们用舌头颂赞那为主为父的，又用舌头咒诅那照着神形像被造的人。每个人都带着神的形像，所以不可轻贱任何人，也不必轻贱自己。", en: "James 3:9: with the tongue we bless our Lord and Father, and with it we curse people made in God's likeness. Everyone bears God's image, so no one, including ourselves, should be despised." }
 ---
 
 ## 我们常用的尺子 | The rulers we use

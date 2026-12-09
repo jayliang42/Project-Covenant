@@ -40,9 +40,9 @@ check:
     explain: { zh: "律法师问“谁是我的邻舍”，想划一条界线。耶稣讲完故事，反过来问谁作了邻舍，然后说：“你去照样行吧”（路 10:37）。", en: "The lawyer asked “Who is my neighbor?” hoping to draw a line. After the story Jesus turned it around, asking who acted as a neighbor, and said, “Go and do likewise” (Luke 10:37)." }
   - q: { zh: "雅各书 2:15-16 用什么例子说明空口的爱没有用？", en: "What example does James 2:15-16 use to show that love in words alone is useless?" }
     options:
-      - { zh: "对缺衣少食的人说“愿你们吃饱”，却不给需用的", en: "Saying “be fed” to the hungry but giving nothing" }
-      - { zh: "在聚会的时候不唱诗", en: "Not singing in meetings" }
-      - { zh: "平时不读旧约圣经", en: "Not reading the Old Testament" }
+      - { zh: "只说“愿你们吃饱”，却不给需用的", en: "Saying “be fed” but giving nothing" }
+      - { zh: "在聚会的时候不肯开口唱诗", en: "Not singing in meetings" }
+      - { zh: "平时只读新约，不读旧约", en: "Reading only the New Testament" }
     answer: 0
     explain: { zh: "约翰也说：“我们相爱，不要只在言语和舌头上，总要在行为和诚实上”（约壹 3:18）。", en: "John says likewise: “Let's not love in word only, or with the tongue only, but in deed and truth” (1 John 3:18)." }
 sources:

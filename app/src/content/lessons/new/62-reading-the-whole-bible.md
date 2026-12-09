@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "庇哩亚人怎样对待保罗传的道？", en: "How did the Bereans respond to Paul's message?" }
     options:
-      - { zh: "甘心领受，天天考查圣经", en: "They received it eagerly and examined the Scriptures daily" }
-      - { zh: "完全不理", en: "They ignored it" }
-      - { zh: "只听不查", en: "They listened but never checked" }
-    answer: 0
-    explain: { zh: "见使徒行传 17:11。", en: "See Acts 17:11." }
+      - { zh: "完全不理，也不去查", en: "Ignored it entirely" }
+      - { zh: "只听不查，全部接受", en: "Accepted it without checking" }
+      - { zh: "甘心领受，天天考查圣经", en: "Received it eagerly and searched Scripture daily" }
+    answer: 2
+    explain: { zh: "使徒行传 17:11 说，庇哩亚人甘心领受这道，天天考查圣经，要晓得这道是与不是。路加称赞他们比帖撒罗尼迦人更开明。", en: "Acts 17:11: the Bereans received the word eagerly and examined the Scriptures daily to see whether these things were so. Luke commends them as more noble than those in Thessalonica." }
   - q: { zh: "保罗说圣经有什么用处？", en: "What does Paul say Scripture is useful for?" }
     options:
-      - { zh: "教训、督责、使人归正、教导人学义", en: "Teaching, reproof, correction, and instruction in righteousness" }
-      - { zh: "只用来算命", en: "Only for fortune-telling" }
-      - { zh: "只是文学欣赏", en: "Only literary enjoyment" }
+      - { zh: "教训、督责、使人归正、教导人学义", en: "Teaching, reproof, correction, training in righteousness" }
+      - { zh: "预测将来，帮助人趋吉避凶", en: "Predicting the future for good luck" }
+      - { zh: "只作为古代文学来欣赏", en: "Only to be enjoyed as literature" }
     answer: 0
-    explain: { zh: "见提摩太后书 3:16-17。", en: "See 2 Timothy 3:16-17." }
+    explain: { zh: "提摩太后书 3:16-17 说，圣经都是神所默示的，于教训、督责、使人归正、教导人学义都是有益的，叫属神的人得以完全，预备行各样的善事。", en: "2 Timothy 3:16-17: all Scripture is God-breathed and profitable for teaching, reproof, correction and training in righteousness, so that God's people may be equipped for every good work." }
 ---
 
 ## 为什么要读整本圣经 | Why read the whole Bible

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说如果有各种恩赐却没有爱，会怎样？", en: "What does Paul say about having every gift but no love?" }
     options:
-      - { zh: "就成了鸣的锣、响的钹，算不得什么", en: "It is like a noisy gong or clanging cymbal; it amounts to nothing" }
-      - { zh: "恩赐比爱更重要", en: "Gifts matter more than love" }
-      - { zh: "没有关系", en: "It makes no difference" }
+      - { zh: "成了鸣的锣、响的钹，算不得什么", en: "A noisy gong or clanging cymbal, nothing" }
+      - { zh: "恩赐比爱更加重要", en: "Gifts matter more than love" }
+      - { zh: "恩赐本身就是爱", en: "Gifts are themselves love" }
     answer: 0
-    explain: { zh: "见哥林多前书 13:1-3。", en: "See 1 Corinthians 13:1-3." }
+    explain: { zh: "保罗说，即使能说万人的方言和天使的话语，能明白各样奥秘，有全备的信，甚至舍己身叫人焚烧，却没有爱，仍然成了鸣的锣、响的钹，算不得什么，与他无益（林前 13:1-3）。", en: "Paul says that even with tongues of men and angels, all knowledge, all faith, even giving his body to be burned, without love he is a noisy gong or clanging cymbal, nothing, and gains nothing (1 Corinthians 13:1-3)." }
   - q: { zh: "约翰说我们为什么能爱？", en: "According to John, why can we love?" }
     options:
-      - { zh: "因为神先爱我们", en: "Because God first loved us" }
-      - { zh: "因为我们天生善良", en: "Because we are naturally good" }
       - { zh: "因为别人先爱我们", en: "Because others loved us first" }
-    answer: 0
-    explain: { zh: "见约翰一书 4:19。", en: "See 1 John 4:19." }
+      - { zh: "因为神先爱我们", en: "Because God first loved us" }
+      - { zh: "因为我们天生善良", en: "Because we are good by nature" }
+    answer: 1
+    explain: { zh: "约翰一书 4:19 说，我们爱，因为神先爱我们。爱的源头在神，我们是回应他的爱。", en: "1 John 4:19: we love because he first loved us. Love begins with God; ours is a response." }
 ---
 
 ## 写给一个争吵的教会 | Written to a quarrelling church

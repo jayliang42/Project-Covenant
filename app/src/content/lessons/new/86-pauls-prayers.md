@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "在以弗所书 3 章，保罗求神使基督怎样？", en: "In Ephesians 3, what did Paul ask concerning Christ?" }
     options:
-      - { zh: "因信住在他们心里", en: "That Christ would dwell in their hearts through faith" }
-      - { zh: "立刻再来", en: "That Christ would return at once" }
-      - { zh: "让他们发财", en: "That Christ would make them rich" }
+      - { zh: "因信住在他们心里", en: "Dwell in their hearts through faith" }
+      - { zh: "立刻在他们中间显现", en: "Appear among them at once" }
+      - { zh: "使他们的生意兴旺", en: "Prosper their business" }
     answer: 0
-    explain: { zh: "见以弗所书 3:17。", en: "See Ephesians 3:17." }
+    explain: { zh: "保罗在以弗所书 3:16-17 求父使他们心里的力量刚强起来，使基督因他们的信住在他们心里，叫他们的爱心有根有基。", en: "In Ephesians 3:16-17 Paul prays that the Father strengthen them inwardly so that Christ may dwell in their hearts through faith, rooted and grounded in love." }
   - q: { zh: "腓立比书 1:9 说，保罗求他们的爱心在什么上多而又多？", en: "In Philippians 1:9, Paul prays that their love would abound in what?" }
     options:
-      - { zh: "知识和各样见识", en: "Knowledge and all discernment" }
-      - { zh: "金钱和财物", en: "Money and possessions" }
-      - { zh: "名声和地位", en: "Reputation and status" }
-    answer: 0
-    explain: { zh: "见腓立比书 1:9。", en: "See Philippians 1:9." }
+      - { zh: "财物和各样供应", en: "Goods and provision" }
+      - { zh: "名声和各样地位", en: "Reputation and status" }
+      - { zh: "知识和各样见识", en: "Knowledge and discernment" }
+    answer: 2
+    explain: { zh: "保罗在腓立比书 1:9 说，他所祷告的，就是要他们的爱心在知识和各样见识上多而又多，使他们能分别是非（1:10）。爱需要明白和判断力。", en: "In Philippians 1:9 Paul prays that their love may abound more and more in knowledge and discernment, so they can approve what is excellent (1:10). Love needs understanding and judgment." }
 ---
 
 ## 保罗求的是什么 | What Paul asked for

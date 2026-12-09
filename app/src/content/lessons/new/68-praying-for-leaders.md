@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗请帖撒罗尼迦的信徒为他们祷告什么？", en: "What did Paul ask the Thessalonians to pray for?" }
     options:
-      - { zh: "好叫主的道理快快行开，得着荣耀", en: "That the word of the Lord may spread rapidly and be glorified" }
-      - { zh: "让他们发财", en: "That they would become rich" }
-      - { zh: "让他们出名", en: "That they would become famous" }
-    answer: 0
-    explain: { zh: "见帖撒罗尼迦后书 3:1。", en: "See 2 Thessalonians 3:1." }
+      - { zh: "好叫他们的生活宽裕", en: "That they would prosper" }
+      - { zh: "好叫他们在各城出名", en: "That they would be famous" }
+      - { zh: "好叫主的道理快快行开，得着荣耀", en: "That the word of the Lord may spread and be honored" }
+    answer: 2
+    explain: { zh: "保罗请帖撒罗尼迦的信徒为他们祷告，好叫主的道理快快行开，得着荣耀，也叫他们脱离无理之恶人的手（帖后 3:1-2）。为带领的人祷告，重点在福音和保护。", en: "Paul asked the Thessalonians to pray that the word of the Lord might spread rapidly and be glorified, and that they be delivered from wicked people (2 Thessalonians 3:1-2). Prayer for leaders centers on the gospel and protection." }
   - q: { zh: "彼得前书 5 章说长老应当怎样牧养？", en: "According to 1 Peter 5, how should elders shepherd?" }
     options:
-      - { zh: "出于甘心乐意，作群羊的榜样，不辖制人", en: "Willingly and eagerly, as examples to the flock, without lording it over them" }
-      - { zh: "用命令控制所有人", en: "By controlling everyone with orders" }
-      - { zh: "为了得到报酬", en: "For the sake of pay" }
-    answer: 0
-    explain: { zh: "见彼得前书 5:2-3。", en: "See 1 Peter 5:2-3." }
+      - { zh: "用命令管住所有的人", en: "By commanding everyone" }
+      - { zh: "为了得到更多报酬", en: "For greater pay" }
+      - { zh: "甘心乐意，作群羊的榜样，不辖制人", en: "Willingly, as examples, not domineering" }
+    answer: 2
+    explain: { zh: "彼得前书 5:2-3 说，长老要牧养群羊，按着神旨意照管他们，不是出于勉强，乃是出于甘心；不是为贪财，乃是出于乐意；不是辖制所托付的，乃是作群羊的榜样。", en: "1 Peter 5:2-3: elders are to shepherd the flock willingly and eagerly, as God wants, without greed for gain, setting an example for those entrusted to them instead of lording it over them." }
 ---
 
 ## 保罗请人为他祷告 | Paul asked for prayer

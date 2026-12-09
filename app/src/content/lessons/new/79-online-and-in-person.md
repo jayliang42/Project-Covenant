@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约翰在约翰二书结尾说，他盼望怎样？", en: "At the end of 2 John, what does John say he hopes to do?" }
     options:
-      - { zh: "到他们那里，当面谈论", en: "Come to them and speak face to face" }
-      - { zh: "以后只写信", en: "Only write letters from now on" }
-      - { zh: "不再联系", en: "Stop keeping in touch" }
+      - { zh: "到他们那里，当面谈论", en: "To come and speak face to face" }
+      - { zh: "以后只用书信联系", en: "To write letters only" }
+      - { zh: "请别人替他去探望", en: "To send someone else" }
     answer: 0
-    explain: { zh: "见约翰二书 1:12。", en: "See 2 John 1:12." }
+    explain: { zh: "约翰在约翰二书 12 节说，他还有许多事要写给他们，却不愿意用纸墨写出来，但盼望到他们那里，当面谈论，使他们的喜乐满足。书信有用，见面更好。", en: "In 2 John 12, John says he has much to write but would rather not use paper and ink; he hopes to come and speak face to face so their joy may be full. Letters help; meeting is better." }
   - q: { zh: "保罗不在歌罗西人那里的时候，他说自己怎样？", en: "When Paul was away from the Colossians, what did he say?" }
     options:
-      - { zh: "身子虽与他们相离，心却与他们同在", en: "Though absent in body, he was with them in spirit" }
-      - { zh: "已经忘了他们", en: "He had forgotten them" }
-      - { zh: "不再为他们祷告", en: "He no longer prayed for them" }
-    answer: 0
-    explain: { zh: "见歌罗西书 2:5。", en: "See Colossians 2:5." }
+      - { zh: "不再为他们祷告", en: "He stopped praying for them" }
+      - { zh: "身子虽离开，心却与他们同在", en: "Absent in body but present in spirit" }
+      - { zh: "已经渐渐忘了他们", en: "He was forgetting them" }
+    answer: 1
+    explain: { zh: "保罗对歌罗西人说，他身子虽与他们相离，心却与他们同在，见他们循规蹈矩，信基督的心也坚固，就欢喜了（西 2:5）。不在身边时，仍可以用关心和祷告同在。", en: "Paul told the Colossians that though absent in body he was with them in spirit, rejoicing at their order and firm faith (Colossians 2:5). When apart, we can still be present through care and prayer." }
 ---
 
 ## 隔着距离的服事 | Ministry at a distance

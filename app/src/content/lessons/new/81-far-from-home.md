@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神对被掳到巴比伦的人说，要为那城做什么？", en: "What did God tell the exiles in Babylon to do for the city?" }
     options:
-      - { zh: "为那城求平安，为那城祷告", en: "Seek its peace and pray for it" }
-      - { zh: "尽快离开那城", en: "Leave the city as soon as possible" }
-      - { zh: "不要和城里的人来往", en: "Avoid the people of the city" }
-    answer: 0
-    explain: { zh: "见耶利米书 29:7。", en: "See Jeremiah 29:7." }
+      - { zh: "尽快想办法离开那城", en: "Leave the city as soon as possible" }
+      - { zh: "不要和城里的人来往", en: "Avoid the people there" }
+      - { zh: "为那城求平安，为那城祷告", en: "Seek the city's peace and pray for it" }
+    answer: 2
+    explain: { zh: "耶利米写信给被掳到巴比伦的人，说要盖房、栽种、成家，又说：要为那城求平安，为那城祷告耶和华，因为那城得平安，你们也随着得平安（耶 29:5-7）。", en: "Jeremiah wrote to the exiles in Babylon to build houses, plant gardens and raise families, and to seek the peace of the city and pray for it, for in its peace they would have peace (Jeremiah 29:5-7)." }
   - q: { zh: "但以理在巴比伦，每天怎样祷告？", en: "How did Daniel pray each day in Babylon?" }
     options:
-      - { zh: "一日三次，双膝跪在神面前祷告感谢", en: "Three times a day, kneeling to pray and give thanks" }
-      - { zh: "只在过节的时候", en: "Only at festivals" }
-      - { zh: "回到耶路撒冷以后才祷告", en: "Only after returning to Jerusalem" }
+      - { zh: "一日三次双膝跪下，祷告感谢", en: "Knelt three times a day, praying and giving thanks" }
+      - { zh: "只在过节的时候祷告", en: "Only on feast days" }
+      - { zh: "回耶路撒冷以后才祷告", en: "Only after returning home" }
     answer: 0
-    explain: { zh: "见但以理书 6:10。", en: "See Daniel 6:10." }
+    explain: { zh: "但以理知道禁令已经盖印，还是回到家里，窗户开向耶路撒冷，一日三次，双膝跪在神面前，祷告感谢，与素常一样（但 6:10）。在异乡，他保持着自己的信仰习惯。", en: "Knowing the decree was signed, Daniel went home, windows open toward Jerusalem, and knelt three times a day, praying and giving thanks as before (Daniel 6:10). Far from home he kept his habits of faith." }
 ---
 
 ## 离家的人 | People far from home

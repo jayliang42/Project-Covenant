@@ -29,17 +29,17 @@ check:
   - q: { zh: "诗篇 139:23-24 的诗人求神做什么？", en: "In Psalm 139:23-24, what does the psalmist ask God to do?" }
     options:
       - { zh: "鉴察他的心，引导他走永生的道路", en: "Search his heart and lead him in the everlasting way" }
-      - { zh: "让他忘记一切", en: "Let him forget everything" }
-      - { zh: "惩罚他的仇敌", en: "Punish his enemies" }
+      - { zh: "让他忘记今天所有的事", en: "Make him forget the day" }
+      - { zh: "惩罚今天得罪他的人", en: "Punish those who wronged him" }
     answer: 0
-    explain: { zh: "见诗篇 139:23-24。", en: "See Psalm 139:23-24." }
+    explain: { zh: "诗篇 139:23-24 说，神啊，求你鉴察我，知道我的心思，看在我里面有什么恶行没有，引导我走永生的道路。晚上回顾一天时，可以用这几句祷告。", en: "Psalm 139:23-24: search me, God, know my heart, see if there is any wicked way in me, and lead me in the everlasting way. These lines make a good evening prayer." }
   - q: { zh: "约翰一书 1:9 说，我们若认自己的罪，神会怎样？", en: "According to 1 John 1:9, what does God do if we confess our sins?" }
     options:
-      - { zh: "必要赦免我们的罪，洗净我们一切的不义", en: "He forgives our sins and cleanses us from all unrighteousness" }
-      - { zh: "要我们先做好事补偿", en: "He requires good deeds first to make up for them" }
-      - { zh: "要看我们的心情", en: "It depends on our feelings" }
-    answer: 0
-    explain: { zh: "见约翰一书 1:9。", en: "See 1 John 1:9." }
+      - { zh: "要我们先做好事来补偿", en: "Require good deeds first" }
+      - { zh: "要看神当天的心情", en: "Depend on God's mood" }
+      - { zh: "必要赦免我们，洗净我们一切的不义", en: "Forgive and cleanse us from all unrighteousness" }
+    answer: 2
+    explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。认罪以后可以安心睡觉。", en: "1 John 1:9: if we confess our sins, he is faithful and just to forgive us and cleanse us from all unrighteousness. After confession we can sleep in peace." }
 ---
 
 ## 在床上的时候 | On your bed

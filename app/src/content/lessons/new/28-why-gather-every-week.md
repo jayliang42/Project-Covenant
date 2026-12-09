@@ -40,8 +40,8 @@ check:
     explain: { zh: "使徒行传 20:7 和哥林多前书 16:2 都提到“七日的第一日”。启示录 1:10 称为“主日”。这一天是耶稣复活的日子。", en: "Acts 20:7 and 1 Corinthians 16:2 both mention “the first day of the week.” Revelation 1:10 calls it “the Lord's day.” It is the day Jesus rose." }
   - q: { zh: "按殉道者游斯丁（约主后 155 年）的记载，当时主日的聚会包括什么？", en: "According to Justin Martyr (about AD 155), what did the Sunday gathering include?" }
     options:
-      - { zh: "读经、讲道、祷告、领饼和杯、为有需要的人捐献", en: "Reading, preaching, prayer, bread and cup, and a collection" }
-      - { zh: "唱诗和见证，不读经也不讲道", en: "Singing and testimonies only" }
+      - { zh: "读经、讲道、祷告、领饼和杯、捐献", en: "Reading, preaching, prayer, bread and cup, giving" }
+      - { zh: "唱诗和见证，不读经也不讲道", en: "Singing and testimony only" }
       - { zh: "吃饭聊天，各人自由分享", en: "A meal and open conversation" }
     answer: 0
     explain: { zh: "今天各教会崇拜的形式不同，但很多都保留了这几个部分。", en: "Churches today worship in different forms, but many keep these same parts." }

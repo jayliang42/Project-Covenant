@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "诗篇 55 篇说，伤害诗人的是谁？", en: "In Psalm 55, who hurt the psalmist?" }
     options:
-      - { zh: "他知己的朋友", en: "His familiar friend" }
       - { zh: "一个陌生人", en: "A stranger" }
       - { zh: "外邦的军队", en: "A foreign army" }
-    answer: 0
-    explain: { zh: "见诗篇 55:12-14。", en: "See Psalm 55:12-14." }
+      - { zh: "他知己的朋友", en: "His close friend" }
+    answer: 2
+    explain: { zh: "诗篇 55:12-14 说，原来不是仇敌辱骂我，若是仇敌，还可忍耐；不料是你，我的同伴，我知己的朋友，我们素常彼此谈论，以为甘甜。被亲近的人伤害特别痛，诗人把这痛苦带到神面前。", en: "Psalm 55:12-14: an enemy's insults the psalmist could bear; this came from you, my companion and close friend, with whom I shared sweet fellowship. Betrayal by someone close hurts most, and the psalmist brings it to God." }
   - q: { zh: "保罗初次申诉没有人帮助的时候，谁站在他旁边？", en: "When no one helped Paul at his first defense, who stood by him?" }
     options:
-      - { zh: "主", en: "The Lord" }
       - { zh: "罗马的官员", en: "A Roman official" }
-      - { zh: "他的家人", en: "His family" }
-    answer: 0
-    explain: { zh: "见提摩太后书 4:16-17。", en: "See 2 Timothy 4:16-17." }
+      - { zh: "他的同工路加", en: "His coworker Luke" }
+      - { zh: "主", en: "The Lord" }
+    answer: 2
+    explain: { zh: "保罗说，他初次申诉时没有人前来帮助，竟都离弃了他；惟有主站在他旁边，加给他力量（提后 4:16-17）。他也求神不要把这罪归给离弃他的人。", en: "Paul said that at his first defense no one stood with him and all deserted him, but the Lord stood by him and strengthened him (2 Timothy 4:16-17). He asked that it not be counted against them." }
 ---
 
 ## 知己的朋友 | A familiar friend

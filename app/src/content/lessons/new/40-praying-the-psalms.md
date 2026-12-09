@@ -35,9 +35,9 @@ check:
     explain: { zh: "见马太福音 27:46。路加福音 23:46 记载他又用诗篇 31:5 的话祷告：“我将我的灵魂交在你手里。”", en: "See Matthew 27:46. Luke 23:46 records that he also prayed in the words of Psalm 31:5: “Into your hands I commit my spirit.”" }
   - q: { zh: "诗篇 13 篇从“要到几时呢”开始，结尾是什么？", en: "Psalm 13 begins with “How long?” How does it end?" }
     options:
-      - { zh: "诗人说神已经忘记了他", en: "The psalmist says God has forgotten him" }
+      - { zh: "诗人说神已经永远忘记了他", en: "God has forgotten him forever" }
       - { zh: "我倚靠你的慈爱，我的心因你的救恩快乐", en: "I trust in your love; my heart rejoices in your salvation" }
-      - { zh: "诗人放弃祷告，不再求神", en: "The psalmist gives up praying" }
+      - { zh: "诗人放弃祷告，再也不求神了", en: "The psalmist gives up praying" }
     answer: 1
     explain: { zh: "见诗篇 13:5。哀歌常常从诉苦开始，转向信靠。", en: "See Psalm 13:5. Laments often begin with complaint and turn toward trust." }
 sources:

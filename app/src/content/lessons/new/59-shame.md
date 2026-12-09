@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "亚当和夏娃犯罪以后，神为他们做了什么？", en: "After Adam and Eve sinned, what did God do for them?" }
     options:
-      - { zh: "用皮子做衣服给他们穿", en: "He made garments of skins and clothed them" }
-      - { zh: "让他们自己想办法", en: "Left them to manage on their own" }
-      - { zh: "什么也没做", en: "Nothing" }
-    answer: 0
-    explain: { zh: "见创世记 3:21。", en: "See Genesis 3:21." }
+      - { zh: "让他们自己想办法遮盖", en: "Left them to cover themselves" }
+      - { zh: "立刻把他们赶走，什么也不给", en: "Drove them out with nothing" }
+      - { zh: "用皮子做衣服给他们穿", en: "Made garments of skin for them" }
+    answer: 2
+    explain: { zh: "亚当和夏娃犯罪后用无花果树叶为自己编裙子。耶和华神却为他们用皮子做衣服给他们穿（创 3:21）。神在审判中仍然遮盖他们的羞耻。", en: "After sinning, Adam and Eve sewed fig leaves together. But Yahweh God made garments of skin for them and clothed them (Genesis 3:21). Even in judgment God covered their shame." }
   - q: { zh: "耶稣怎样对待那个用眼泪湿他脚的女人？", en: "How did Jesus treat the woman who wet his feet with her tears?" }
     options:
-      - { zh: "说她的罪赦免了，叫她平平安安回去", en: "He said her sins were forgiven and told her to go in peace" }
-      - { zh: "把她赶出去", en: "He sent her away" }
-      - { zh: "没有理会她", en: "He ignored her" }
+      - { zh: "说她的罪赦免了，叫她平平安安回去", en: "Said her sins were forgiven and sent her in peace" }
+      - { zh: "叫人把她带出法利赛人的家", en: "Had her removed from the house" }
+      - { zh: "要她先去圣殿献赎罪祭", en: "Told her to offer a sin offering first" }
     answer: 0
-    explain: { zh: "见路加福音 7:36-50。", en: "See Luke 7:36-50." }
+    explain: { zh: "那女人在法利赛人西门家里用眼泪湿耶稣的脚。西门心里轻看她，耶稣却对她说：“你的罪赦免了”，又说她的信救了她，叫她平平安安地回去（路 7:48, 50）。", en: "A woman wet Jesus' feet with her tears at Simon the Pharisee's house. Simon looked down on her, but Jesus said, “Your sins are forgiven,” and “Your faith has saved you. Go in peace” (Luke 7:48, 50)." }
 ---
 
 ## 罪疚和羞耻 | Guilt and shame

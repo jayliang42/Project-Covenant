@@ -34,15 +34,15 @@ check:
   - q: { zh: "东方教会和西方教会的复活节日期为什么常常不同？", en: "Why do Eastern and Western churches often celebrate Easter on different dates?" }
     options:
       - { zh: "东方教会根本不庆祝复活节", en: "The East does not celebrate Easter" }
-      - { zh: "两者对复活的意义理解完全不同", en: "They understand the resurrection differently" }
-      - { zh: "同样的计算原则，西方用格里高利历，东方用儒略历", en: "Same rule, but the West uses the Gregorian and the East the Julian calendar" }
+      - { zh: "两者对复活的意义理解不同", en: "They understand the resurrection differently" }
+      - { zh: "西方用格里高利历，东方用儒略历", en: "The West uses the Gregorian, the East the Julian calendar" }
     answer: 2
     explain: { zh: "原则是：春分以后第一个满月以后的第一个主日。2025 年两边的复活节恰好在同一天，正值尼西亚会议 1700 周年。", en: "The rule is the first Sunday after the first full moon following the spring equinox. In 2025 both fell on the same day, the 1,700th anniversary of Nicaea." }
   - q: { zh: "1640 年代的《威斯敏斯德公共崇拜指南》怎样看节期？", en: "How did the Westminster Directory for Public Worship (1640s) view holy days?" }
     options:
-      - { zh: "只有主日是圣经吩咐的圣日，其他节日没有根据", en: "Only the Lord's Day is commanded; other feasts lack warrant" }
-      - { zh: "要求信徒每年守所有教会节期", en: "All church feasts must be kept every year" }
-      - { zh: "只守圣诞节和复活节两个节日", en: "Only Christmas and Easter should be kept" }
+      - { zh: "只有主日是圣日，其他节日没有圣经根据", en: "Only the Lord's Day is holy; other feasts lack warrant" }
+      - { zh: "要求信徒每年守所有教会节期", en: "All feasts must be kept yearly" }
+      - { zh: "只守圣诞节和复活节两个节日", en: "Keep only Christmas and Easter" }
     answer: 0
     explain: { zh: "这是部分改革宗和清教徒传统的立场。今天许多长老会和改革宗教会也庆祝圣诞节和复活节。", en: "This is the position of part of the Reformed and Puritan tradition. Many Presbyterian and Reformed churches today do celebrate Christmas and Easter." }
 further:

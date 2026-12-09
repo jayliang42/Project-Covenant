@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "哥林多教会在吃主的晚餐时出了什么问题？", en: "What problem arose in the Corinthian church at the Lord's Supper?" }
     options:
-      - { zh: "各人先吃自己的饭，有人饥饿，有人酒醉，叫没有的人羞愧", en: "Each ate his own meal first; some went hungry, some got drunk, and the poor were shamed" }
-      - { zh: "他们从来不聚会", en: "They never gathered" }
-      - { zh: "他们用错了饼", en: "They used the wrong bread" }
-    answer: 0
-    explain: { zh: "见哥林多前书 11:20-22。", en: "See 1 Corinthians 11:20-22." }
+      - { zh: "他们很久都没有聚会", en: "They had stopped meeting" }
+      - { zh: "他们用错了饼和杯", en: "They used the wrong bread" }
+      - { zh: "各人先吃自己的饭，有人饥饿，有人酒醉", en: "Each ate first; some went hungry, others got drunk" }
+    answer: 2
+    explain: { zh: "保罗说，哥林多人聚会吃主的晚餐时，各人先吃自己的饭，甚至这个饥饿，那个酒醉，叫那没有的羞愧（林前 11:20-22）。轻看穷弟兄，就是轻看神的教会。", en: "Paul said that at the Lord's Supper each Corinthian went ahead with his own meal, so one was hungry and another drunk, shaming those who had nothing (1 Corinthians 11:20-22). Despising poor members despises God's church." }
   - q: { zh: "耶稣说，在祭坛上献礼物时想起弟兄向你怀怨，要怎样做？", en: "According to Jesus, what should you do if, while offering a gift, you remember a brother has something against you?" }
     options:
-      - { zh: "先去同弟兄和好，然后来献礼物", en: "First be reconciled to your brother, then come and offer your gift" }
-      - { zh: "献得更多", en: "Offer more" }
-      - { zh: "不必理会", en: "Ignore it" }
-    answer: 0
-    explain: { zh: "见马太福音 5:23-24。", en: "See Matthew 5:23-24." }
+      - { zh: "献完礼物以后再说", en: "Deal with it afterward" }
+      - { zh: "先去同弟兄和好，然后来献礼物", en: "First be reconciled, then offer the gift" }
+      - { zh: "献上更多的礼物来补偿", en: "Offer a bigger gift" }
+    answer: 1
+    explain: { zh: "耶稣说，你在祭坛上献礼物的时候，若想起弟兄向你怀怨，就把礼物留在坛前，先去同弟兄和好，然后来献礼物（太 5:23-24）。和好比礼仪更要紧。", en: "Jesus said if you remember at the altar that your brother has something against you, leave your gift, first be reconciled, then come and offer it (Matthew 5:23-24). Reconciliation comes before ritual." }
 ---
 
 ## 保罗针对的问题 | The problem Paul was addressing

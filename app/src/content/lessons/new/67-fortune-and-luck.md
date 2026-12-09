@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以弗所的人信主以后，怎样处理行邪术的书？", en: "After believing, what did people in Ephesus do with their books of magic?" }
     options:
-      - { zh: "拿来在众人面前烧了", en: "Brought them together and burned them publicly" }
-      - { zh: "卖给别人", en: "Sold them to others" }
-      - { zh: "藏起来以后再用", en: "Hid them for later use" }
-    answer: 0
-    explain: { zh: "见使徒行传 19:18-19。", en: "See Acts 19:18-19." }
+      - { zh: "藏起来以后再用", en: "Hid them for later" }
+      - { zh: "拿来在众人面前烧了", en: "Burned them publicly" }
+      - { zh: "卖掉换钱捐给教会", en: "Sold them for the church" }
+    answer: 1
+    explain: { zh: "以弗所许多信主的人来承认自己所行的，平素行邪术的也把书拿来，堆积在众人面前焚烧，算计书价，共合五万块钱（徒 19:18-19）。他们宁可损失，也要和过去一刀两断。", en: "Many Ephesian believers confessed their practices, and those who had practiced magic burned their books publicly; the value came to fifty thousand pieces of silver (Acts 19:18-19). They accepted the loss to make a clean break." }
   - q: { zh: "雅各书 4 章教我们计划未来时怎样说？", en: "According to James 4, how should we speak when planning for the future?" }
     options:
-      - { zh: "主若愿意，我们就可以活着，也可以做这事，或做那事", en: "If the Lord wills, we will both live, and do this or that" }
-      - { zh: "我们一定会成功", en: "We will surely succeed" }
-      - { zh: "一切都由运气决定", en: "Everything depends on luck" }
-    answer: 0
-    explain: { zh: "见雅各书 4:13-15。", en: "See James 4:13-15." }
+      - { zh: "一切都由运气来决定", en: "Everything is up to luck" }
+      - { zh: "主若愿意，我们就可以活着，做这事或那事", en: "If the Lord wills, we will live and do this or that" }
+      - { zh: "明年我们一定会赚到钱", en: "We will profit next year for certain" }
+    answer: 1
+    explain: { zh: "雅各书 4:13-15 说，不要说今天明天要往某城去做买卖得利，你们的生命不过是一片云雾；只当说：“主若愿意，我们就可以活着，也可以做这事，或做那事。”", en: "James 4:13-15: do not say you will go to a city and trade and profit, for your life is a vapor; instead say, “If the Lord wills, we will both live, and do this or that.”" }
 ---
 
 ## 想知道明天 | Wanting to know tomorrow

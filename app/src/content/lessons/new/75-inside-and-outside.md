@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣说施舍的时候要怎样？", en: "What did Jesus say about giving to the needy?" }
     options:
-      - { zh: "不要叫左手知道右手所做的", en: "Don't let your left hand know what your right hand does" }
-      - { zh: "在前面吹号", en: "Sound a trumpet before you" }
-      - { zh: "告诉所有人", en: "Tell everyone" }
+      - { zh: "不要叫左手知道右手所做的", en: "Don't let the left hand know what the right does" }
+      - { zh: "先在会堂里吹号宣告", en: "Sound a trumpet in the synagogue" }
+      - { zh: "让大家知道好作榜样", en: "Let everyone see as an example" }
     answer: 0
-    explain: { zh: "见马太福音 6:2-4。", en: "See Matthew 6:2-4." }
+    explain: { zh: "耶稣说，施舍的时候不可在前面吹号，像假冒为善的人那样；要行得隐密，不要叫左手知道右手所做的，你父在暗中察看，必然报答你（太 6:2-4）。", en: "Jesus said to give in secret instead of sounding a trumpet as hypocrites do, not letting the left hand know what the right does, and the Father who sees in secret will reward you (Matthew 6:2-4)." }
   - q: { zh: "耶稣对法利赛人说，应当先洗净杯盘的哪里？", en: "According to Jesus, which part of the cup should be cleaned first?" }
     options:
+      - { zh: "杯底", en: "The bottom" }
       - { zh: "里面", en: "The inside" }
       - { zh: "外面", en: "The outside" }
-      - { zh: "都不用洗", en: "Neither" }
-    answer: 0
-    explain: { zh: "见马太福音 23:25-26。", en: "See Matthew 23:25-26." }
+    answer: 1
+    explain: { zh: "耶稣责备法利赛人洗净杯盘的外面，里面却盛满了勒索和放荡，说要先洗净杯盘的里面，好叫外面也干净了（太 23:25-26）。", en: "Jesus rebuked the Pharisees for cleaning the outside of the cup while the inside was full of greed, telling them to clean the inside first so the outside may also be clean (Matthew 23:25-26)." }
 ---
 
 ## 为了让人看见 | To be seen by others

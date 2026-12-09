@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣被差役打的时候说了什么？", en: "What did Jesus say when an officer struck him?" }
     options:
-      - { zh: "“我若说的是，你为什么打我呢？”", en: "“If well, why do you beat me?”" }
-      - { zh: "他一句话也没说", en: "He said nothing at all" }
-      - { zh: "他叫天使来惩罚那人", en: "He called angels to punish the man" }
-    answer: 0
-    explain: { zh: "见约翰福音 18:23。", en: "See John 18:23." }
+      - { zh: "他一句话也没有说", en: "He said nothing" }
+      - { zh: "他叫天使来惩罚那人", en: "He called angels to punish him" }
+      - { zh: "我若说的是，你为什么打我呢？", en: "If I spoke well, why do you strike me?" }
+    answer: 2
+    explain: { zh: "大祭司的一个差役用手掌打耶稣。耶稣说：我若说的不是，你可以指证那不是；我若说的是，你为什么打我呢？（约 18:22-23）。他没有报复，也没有假装这是对的。", en: "An officer struck Jesus. Jesus said that if he had spoken wrongly, testify to the wrong; but if rightly, why strike him? (John 18:22-23). He did not retaliate, nor did he pretend it was right." }
   - q: { zh: "罗马书 12 章说，我们该怎样胜过恶？", en: "According to Romans 12, how are we to overcome evil?" }
     options:
+      - { zh: "远远躲开所有人", en: "Avoid everyone" }
       - { zh: "以善胜恶", en: "Overcome evil with good" }
       - { zh: "以恶报恶", en: "Repay evil with evil" }
-      - { zh: "躲开所有的人", en: "Avoid everyone" }
-    answer: 0
-    explain: { zh: "见罗马书 12:21。", en: "See Romans 12:21." }
+    answer: 1
+    explain: { zh: "罗马书 12:21 说，你不可为恶所胜，反要以善胜恶。前面保罗说不要自己伸冤，宁可让步，听凭主怒（12:19）。这不等于要人留在危险中；遇到伤害仍要寻求安全和帮助。", en: "Romans 12:21 tells us to overcome evil with good instead of being overcome by it. Before this Paul says to leave vengeance to God (12:19). This does not mean staying in danger; seek safety and help when harmed." }
 ---
 
 ## 圣经里受冤屈的人 | People in Scripture who were wronged

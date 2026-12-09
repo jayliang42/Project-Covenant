@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "尼希米在王问他“你要求什么”以后，先做了什么？", en: "When the king asked Nehemiah, “What is your request?”, what did he do first?" }
     options:
-      - { zh: "默祷天上的神", en: "He prayed to the God of heaven" }
-      - { zh: "立刻离开王宫", en: "He left the palace at once" }
-      - { zh: "请王给他三天时间", en: "He asked the king for three days" }
-    answer: 0
-    explain: { zh: "见尼希米记 2:4。", en: "See Nehemiah 2:4." }
+      - { zh: "请王给他三天时间", en: "Asked for three days" }
+      - { zh: "默祷天上的神", en: "Prayed silently to the God of heaven" }
+      - { zh: "立刻离开王宫", en: "Left the palace at once" }
+    answer: 1
+    explain: { zh: "王问尼希米要求什么，尼希米就默祷天上的神，然后回答王（尼 2:4-5）。一句短短的祷告，就可以在关键时刻把事情交托给神。", en: "When the king asked what he wanted, Nehemiah prayed to the God of heaven and then answered (Nehemiah 2:4-5). A brief prayer can entrust a key moment to God." }
   - q: { zh: "耶稣说祷告不可像外邦人那样怎样？", en: "What did Jesus say not to do in prayer, as the Gentiles do?" }
     options:
-      - { zh: "用许多重复话，以为话多了必蒙垂听", en: "Use vain repetitions, thinking many words will be heard" }
-      - { zh: "用简短的话", en: "Use few words" }
-      - { zh: "在心里默祷", en: "Pray silently" }
+      - { zh: "用许多重复话，以为话多必蒙垂听", en: "Babble, thinking many words are heard" }
+      - { zh: "用简短平常的话", en: "Use short, plain words" }
+      - { zh: "在心里默默祷告", en: "Pray silently" }
     answer: 0
-    explain: { zh: "见马太福音 6:7-8。", en: "See Matthew 6:7-8." }
+    explain: { zh: "耶稣说，祷告不可像外邦人用许多重复话，他们以为话多了必蒙垂听；父在你们祈求以前，早已知道你们需要什么（太 6:7-8）。短祷告完全可以。", en: "Jesus said not to babble like the Gentiles, who think many words get heard; the Father knows what you need before you ask (Matthew 6:7-8). Short prayers are fine." }
 sources:
   - label: { zh: "耶稣祷文（维基百科）", en: "Jesus Prayer (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Jesus_Prayer"

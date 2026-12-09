@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "在耶稣讲的比喻里，哪个人回家去算为义了？", en: "In Jesus' parable, which man went home justified?" }
     options:
-      - { zh: "捶着胸求神可怜他的税吏", en: "The tax collector who beat his breast and asked for mercy" }
-      - { zh: "说自己禁食、捐十分之一的法利赛人", en: "The Pharisee who spoke of his fasting and tithing" }
-      - { zh: "两个人都没有", en: "Neither" }
-    answer: 0
-    explain: { zh: "见路加福音 18:10-14。", en: "See Luke 18:10-14." }
+      - { zh: "两个人都算为义了", en: "Both of them" }
+      - { zh: "捶着胸求神可怜他的税吏", en: "The tax collector who beat his breast" }
+      - { zh: "禁食又捐十分之一的法利赛人", en: "The Pharisee who fasted and tithed" }
+    answer: 1
+    explain: { zh: "法利赛人站着祷告，数算自己的好行为；税吏远远站着，捶着胸说：“神啊，开恩可怜我这个罪人！”耶稣说，这人回家去比那人倒算为义了（路 18:10-14）。", en: "The Pharisee prayed listing his good deeds; the tax collector stood far off, beat his breast and said, “God, be merciful to me, a sinner!” Jesus said this man went home justified rather than the other (Luke 18:10-14)." }
   - q: { zh: "罗马书 12:3 说要怎样看自己？", en: "According to Romans 12:3, how should we think of ourselves?" }
     options:
-      - { zh: "看得合乎中道", en: "Reasonably, with sober judgment" }
-      - { zh: "越低越好", en: "As low as possible" }
-      - { zh: "比别人都高", en: "Higher than everyone else" }
+      - { zh: "看得合乎中道", en: "With sober judgment" }
+      - { zh: "看得越低越好", en: "As low as possible" }
+      - { zh: "看得比别人都高", en: "Above others" }
     answer: 0
-    explain: { zh: "见罗马书 12:3。", en: "See Romans 12:3." }
+    explain: { zh: "罗马书 12:3 说，不要看自己过于所当看的，要照着神所分给各人信心的大小，看得合乎中道。谦卑是准确地看自己，不高看，也不贬低。", en: "Romans 12:3 warns against thinking of yourself more highly than you ought and calls for sober judgment, according to the measure of faith God has given. Humility sees oneself accurately, neither inflated nor crushed." }
 ---
 
 ## 谦卑是什么 | What humility is

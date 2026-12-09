@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗和西拉半夜在监狱里做什么？", en: "What were Paul and Silas doing in prison at midnight?" }
     options:
-      - { zh: "祷告，唱诗赞美神", en: "Praying and singing hymns to God" }
-      - { zh: "计划逃跑", en: "Planning an escape" }
-      - { zh: "抱怨神", en: "Complaining against God" }
+      - { zh: "祷告，唱诗赞美神", en: "Prayed and sang hymns" }
+      - { zh: "计划怎样逃走", en: "Planned an escape" }
+      - { zh: "埋怨神让他们受苦", en: "Complained to God" }
     answer: 0
-    explain: { zh: "见使徒行传 16:25。", en: "See Acts 16:25." }
+    explain: { zh: "保罗和西拉被打、下在监里，两脚上了木狗。约在半夜，他们祷告，唱诗赞美神，众囚犯也侧耳而听（徒 16:25）。喜乐不一定等处境变好才有。", en: "Beaten and in stocks, Paul and Silas prayed and sang hymns to God at midnight while the prisoners listened (Acts 16:25). Joy need not wait for better circumstances." }
   - q: { zh: "尼希米记说，什么是百姓的力量？", en: "According to Nehemiah, what is the people's strength?" }
     options:
-      - { zh: "靠耶和华而得的喜乐", en: "The joy of the Lord" }
-      - { zh: "城墙", en: "The walls" }
-      - { zh: "军队", en: "The army" }
+      - { zh: "靠耶和华而得的喜乐", en: "The joy of Yahweh" }
+      - { zh: "新修好的城墙", en: "The rebuilt walls" }
+      - { zh: "强大的军队", en: "A strong army" }
     answer: 0
-    explain: { zh: "见尼希米记 8:10。", en: "See Nehemiah 8:10." }
+    explain: { zh: "百姓听了律法的话都哭了。尼希米说，今日是耶和华的圣日，不要忧愁，因靠耶和华而得的喜乐是你们的力量（尼 8:9-10）。", en: "When the people wept at hearing the law, Nehemiah said this day was holy to Yahweh: do not grieve, for the joy of Yahweh is your strength (Nehemiah 8:9-10)." }
 ---
 
 ## 监狱里的喜乐 | Joy in prison
