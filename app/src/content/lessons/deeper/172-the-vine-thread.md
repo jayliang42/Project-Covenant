@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以赛亚书 5 章的葡萄园结了什么？", en: "What did the vineyard in Isaiah 5 produce?" }
     options:
+      - { zh: "一粒果子也没有", en: "No fruit at all" }
       - { zh: "野葡萄", en: "Wild grapes" }
-      - { zh: "好葡萄", en: "Good grapes" }
-      - { zh: "无花果", en: "Figs" }
-    answer: 0
-    explain: { zh: "见以赛亚书 5:2。", en: "See Isaiah 5:2." }
+      - { zh: "苦涩的无花果", en: "Bitter figs" }
+    answer: 1
+    explain: { zh: "以赛亚书 5 章的诗说，神的葡萄园在肥美的山冈上，他刨挖、栽种、盖楼、凿压酒池，“指望结好葡萄，反倒结了野葡萄”（赛 5:2）。神指望公平和公义，却只看见暴虐和冤声（5:7）。", en: "Isaiah 5's song tells of God's vineyard on a fertile hill: he dug, planted, built a tower and a winepress, and looked for good grapes, but it yielded wild grapes (Isaiah 5:2). He looked for justice and righteousness and found oppression and a cry of distress (5:7)." }
   - q: { zh: "约翰福音 15 章里，谁是“栽培的人”？", en: "In John 15, who is the farmer?" }
     options:
+      - { zh: "圣灵", en: "The Holy Spirit" }
       - { zh: "父", en: "The Father" }
-      - { zh: "门徒", en: "The disciples" }
-      - { zh: "彼得", en: "Peter" }
-    answer: 0
-    explain: { zh: "见约翰福音 15:1。", en: "See John 15:1." }
+      - { zh: "耶稣自己", en: "Jesus himself" }
+    answer: 1
+    explain: { zh: "耶稣说：“我是真葡萄树，我父是栽培的人”（约 15:1）。父修剪结果子的枝子，叫它结果子更多；门徒是枝子，常在他里面才能结果子。", en: "Jesus said, “I am the true vine, and my Father is the farmer” (John 15:1). The Father prunes fruitful branches to bear more; the disciples are branches who bear fruit by remaining in him." }
 ---
 
 ## 葡萄园之歌 | The song of the vineyard

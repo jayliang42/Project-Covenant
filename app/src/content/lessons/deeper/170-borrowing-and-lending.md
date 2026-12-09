@@ -35,11 +35,11 @@ check:
     explain: { zh: "见出埃及记 22:25 和利未记 25:35-37。申命记 24:10-11 还说不可进他家拿当头。", en: "See Exodus 22:25 and Leviticus 25:35-37. Deuteronomy 24:10-11 also forbids entering his house to take a pledge." }
   - q: { zh: "诗篇 37 篇怎样对比恶人和义人？", en: "How does Psalm 37 contrast the wicked and the righteous?" }
     options:
-      - { zh: "恶人借贷而不偿还；义人却恩待人，并且施舍", en: "The wicked borrow and don't pay back, but the righteous give generously" }
-      - { zh: "恶人从不借钱，义人常常借钱", en: "The wicked never borrow, while the righteous often do" }
-      - { zh: "两者没有分别", en: "There is no difference" }
+      - { zh: "恶人借贷不还，义人恩待人又施舍", en: "The wicked borrow and don't repay; the righteous give generously" }
+      - { zh: "恶人放债收利，义人从不借钱", en: "The wicked lend at interest; the righteous never borrow" }
+      - { zh: "恶人借给穷人，义人借给弟兄", en: "The wicked lend to the poor; the righteous to brothers" }
     answer: 0
-    explain: { zh: "见诗篇 37:21。", en: "See Psalm 37:21." }
+    explain: { zh: "诗篇 37:21 说：“恶人借贷而不偿还；义人却恩待人，并且施舍。”借了要还，有余要乐意给，这是诗篇对金钱关系的简单教导。", en: "Psalm 37:21: “The wicked borrow, and don’t pay back, but the righteous give generously.” Repay what you borrow and give freely from what you have: the psalm's simple teaching on money between people." }
 sources:
   - label: { zh: "高利贷与利息的历史（维基百科）", en: "Usury (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Usury"

@@ -35,10 +35,10 @@ check:
     explain: { zh: "爱任纽是士每拿的坡旅甲的学生。坡旅甲据说受教于使徒约翰。", en: "Irenaeus was a student of Polycarp of Smyrna, who was said to have been taught by the apostle John." }
   - q: { zh: "爱任纽讲基督“同归于一”（recapitulation），主要意思是什么？", en: "What is the main idea of Irenaeus's teaching on recapitulation?" }
     options:
-      - { zh: "基督作新亚当，在亚当失败的地方得胜", en: "Christ, as the new Adam, succeeds where Adam failed" }
-      - { zh: "人要靠秘密的知识得救", en: "People are saved by secret knowledge" }
-      - { zh: "物质世界是邪恶的", en: "The material world is evil" }
-    answer: 0
+      - { zh: "基督重新创造了一个新的世界", en: "Christ created a new world from nothing" }
+      - { zh: "基督把一切宗教合而为一", en: "Christ unites all religions" }
+      - { zh: "基督作新亚当，在亚当失败的地方得胜", en: "Christ as new Adam, winning where Adam failed" }
+    answer: 2
     explain: { zh: "这个看法以以弗所书 1:10 为根据，也和保罗讲亚当与基督的经文相合（林前 15:22）。", en: "The view draws on Ephesians 1:10 and fits Paul's comparison of Adam and Christ (1 Corinthians 15:22)." }
 sources:
   - label: { zh: "里昂的爱任纽（维基百科）", en: "Irenaeus (Wikipedia)" }

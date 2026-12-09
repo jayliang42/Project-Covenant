@@ -35,9 +35,9 @@ check:
     explain: { zh: "他 1836 年在布里斯托开始收养孤儿，后来在阿什利丘建了五座孤儿院。", en: "He began caring for orphans in Bristol in 1836 and later built five homes at Ashley Down." }
   - q: { zh: "慕勒的孤儿院经费从哪里来？", en: "Where did the money for Müller's orphan houses come from?" }
     options:
-      - { zh: "别人主动的奉献，他自己不向人募款", en: "Unsolicited gifts; he made no requests for money" }
-      - { zh: "政府拨款", en: "Government grants" }
-      - { zh: "向孤儿收费", en: "Fees charged to the orphans" }
+      - { zh: "别人主动的奉献，他不向人募款", en: "Unsolicited gifts; he never asked anyone" }
+      - { zh: "英国政府的慈善拨款", en: "Government charity grants" }
+      - { zh: "他自己办的出版社收入", en: "Income from his own press" }
     answer: 0
     explain: { zh: "他不领薪水，也不向人开口要钱，经费都来自别人主动的奉献。", en: "He took no salary and made no requests for money; the funds came from unsolicited gifts." }
 sources:

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "在何烈山上，摩西看见的荆棘有什么奇特的地方？", en: "What was unusual about the bush Moses saw at Horeb?" }
     options:
-      - { zh: "被火烧着，却没有烧毁", en: "It burned with fire yet was not consumed" }
-      - { zh: "开满了花", en: "It was full of flowers" }
-      - { zh: "会说人话", en: "It spoke in a human voice" }
-    answer: 0
-    explain: { zh: "见出埃及记 3:2。", en: "See Exodus 3:2." }
+      - { zh: "火从荆棘里发出声音", en: "A voice came from the fire" }
+      - { zh: "火在夜里照亮整座山", en: "The fire lit the whole mountain" }
+      - { zh: "被火烧着，却没有烧毁", en: "Burning but not consumed" }
+    answer: 2
+    explain: { zh: "出埃及记 3:2 说，耶和华的使者从荆棘里火焰中向摩西显现，“荆棘被火烧着，却没有烧毁”。摩西过去观看，神就从荆棘里呼叫他，吩咐他脱鞋，因为那是圣地。", en: "Exodus 3:2: the angel of Yahweh appeared to Moses in a flame from a bush, and the bush burned yet was not consumed. When Moses turned to look, God called from the bush and told him to remove his sandals, for it was holy ground." }
   - q: { zh: "五旬节那天，门徒头上出现了什么？", en: "What appeared over the disciples at Pentecost?" }
     options:
+      - { zh: "一道从天而降的亮光", en: "A bright light from heaven" }
+      - { zh: "一朵发光的云彩", en: "A glowing cloud" }
       - { zh: "如火焰的舌头", en: "Tongues like fire" }
-      - { zh: "一朵云", en: "A cloud" }
-      - { zh: "一只鸽子", en: "A dove" }
-    answer: 0
-    explain: { zh: "见使徒行传 2:3。", en: "See Acts 2:3." }
+    answer: 2
+    explain: { zh: "五旬节那天，“又有舌头如火焰显现出来，分开落在他们各人头上”，他们都被圣灵充满，用别国的话说起来（徒 2:3-4）。从天而降的亮光是扫罗在大马士革路上遇见的（徒 9:3）。", en: "At Pentecost tongues like fire appeared and rested on each of them; they were filled with the Holy Spirit and spoke in other languages (Acts 2:3-4). The light from heaven is what Saul met on the Damascus road (Acts 9:3)." }
 ---
 
 ## 神在火中同在 | God present in fire

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "诗篇 19 篇说，诸天在做什么？", en: "According to Psalm 19, what do the heavens do?" }
     options:
-      - { zh: "述说神的荣耀", en: "Declare the glory of God" }
-      - { zh: "隐藏神", en: "Hide God" }
-      - { zh: "什么也不说", en: "Say nothing" }
-    answer: 0
-    explain: { zh: "见诗篇 19:1-4。", en: "See Psalm 19:1-4." }
+      - { zh: "显明人的渺小", en: "Showing human smallness" }
+      - { zh: "述说神的荣耀", en: "Declaring God's glory" }
+      - { zh: "记录时间的变化", en: "Marking the passing of time" }
+    answer: 1
+    explain: { zh: "诗篇 19:1 说：“诸天述说神的荣耀；穹苍传扬他的手段。”没有言语，声音却通遍天下（19:3-4）。诗篇后半转向神的律法（19:7），神借着创造和话语两种方式显明自己。", en: "Psalm 19:1: “The heavens declare the glory of God. The expanse shows his handiwork.” Without words, their voice goes through all the earth (19:3-4). The psalm then turns to God's law (19:7): God reveals himself through creation and through his word." }
   - q: { zh: "希伯来书说，神在末世借着谁晓谕我们？", en: "According to Hebrews, through whom has God spoken in these last days?" }
     options:
-      - { zh: "他的儿子", en: "His Son" }
       - { zh: "天使", en: "Angels" }
-      - { zh: "梦", en: "Dreams" }
-    answer: 0
-    explain: { zh: "见希伯来书 1:1-2。", en: "See Hebrews 1:1-2." }
+      - { zh: "他的儿子", en: "His Son" }
+      - { zh: "众先知", en: "The prophets" }
+    answer: 1
+    explain: { zh: "希伯来书 1:1-2 说：“神既在古时借着众先知多次多方地晓谕列祖，就在这末世借着他儿子晓谕我们。”接着说儿子是神荣耀所发的光辉，比天使更尊贵。", en: "Hebrews 1:1-2: God, having spoken in the past to the fathers through the prophets at many times and in various ways, has at the end of these days spoken to us by his Son. The Son is the radiance of God's glory, greater than the angels." }
 ---
 
 ## 看不见的神 | The unseen God

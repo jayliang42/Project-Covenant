@@ -30,16 +30,16 @@ check:
     options:
       - { zh: "德提", en: "Tertius" }
       - { zh: "提摩太", en: "Timothy" }
-      - { zh: "路加", en: "Luke" }
+      - { zh: "非比", en: "Phoebe" }
     answer: 0
-    explain: { zh: "见罗马书 16:22。", en: "See Romans 16:22." }
+    explain: { zh: "罗马书 16:22 说：“我这代笔写信的德提，在主里问你们安。”保罗常口述，由别人执笔，最后亲笔问安（林前 16:21；加 6:11）。非比是带这封信去罗马的人（罗 16:1）。", en: "Romans 16:22: “I, Tertius, who write the letter, greet you in the Lord.” Paul often dictated, adding a greeting in his own hand at the end (1 Corinthians 16:21; Galatians 6:11). Phoebe likely carried the letter to Rome (Romans 16:1)." }
   - q: { zh: "保罗吩咐歌罗西人念完书信以后怎样做？", en: "What did Paul tell the Colossians to do after reading his letter?" }
     options:
-      - { zh: "交给老底嘉的教会，叫他们也念", en: "Pass it to the church in Laodicea to be read there too" }
-      - { zh: "把信烧掉", en: "Burn the letter" }
-      - { zh: "只给长老看", en: "Show it only to the elders" }
+      - { zh: "交给老底嘉的教会，叫他们也念", en: "Pass it to Laodicea to be read there" }
+      - { zh: "抄写后寄还给保罗", en: "Copy it and return it to Paul" }
+      - { zh: "在长老会议上讨论后再公开", en: "Discuss it in an elders' meeting first" }
     answer: 0
-    explain: { zh: "见歌罗西书 4:16。", en: "See Colossians 4:16." }
+    explain: { zh: "保罗说：“你们念了这书信，便交给老底嘉的教会，叫他们也念；你们也要念从老底嘉来的书信”（西 4:16）。书信在聚会中念出来，并在教会之间传阅。", en: "Paul wrote that when this letter had been read among them, it should be read in the Laodicean church too, and they should read the letter from Laodicea (Colossians 4:16). Letters were read aloud and passed between churches." }
 ---
 
 ## 信的开头 | How a letter begins

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "逾越节以后，神说以色列中一切头生的怎样？", en: "After the Passover, what did God say about all Israel's firstborn?" }
     options:
-      - { zh: "都归神，头生的儿子要赎出来", en: "They belong to God, and firstborn sons are to be redeemed" }
-      - { zh: "都要离开以色列", en: "They must leave Israel" }
-      - { zh: "不必做什么", en: "Nothing needed to be done" }
+      - { zh: "都归神，头生的儿子要赎出来", en: "All belong to God; firstborn sons are redeemed" }
+      - { zh: "都要在圣殿里终身服事", en: "All must serve in the temple for life" }
+      - { zh: "都可以多得一份产业", en: "All receive a double inheritance" }
     answer: 0
-    explain: { zh: "见出埃及记 13:14-15 和民数记 3:12-13。", en: "See Exodus 13:14-15 and Numbers 3:12-13." }
+    explain: { zh: "神在埃及击杀头生的那夜，越过了以色列人的家，所以说以色列中一切头生的都归他，头生的儿子要用赎价赎出来（出 13:14-15）。后来神拣选利未人代替以色列一切头生的（民 3:12-13）。", en: "Because God spared Israel's firstborn the night he struck Egypt's, all Israel's firstborn belonged to him, and firstborn sons were to be redeemed (Exodus 13:14-15). Later God took the Levites in place of Israel's firstborn (Numbers 3:12-13)." }
   - q: { zh: "歌罗西书 1:18 称耶稣是什么？", en: "What does Colossians 1:18 call Jesus?" }
     options:
+      - { zh: "天使中最早被造的", en: "The first created angel" }
+      - { zh: "大卫的长子", en: "David's eldest son" }
       - { zh: "从死里首先复生的", en: "The firstborn from the dead" }
-      - { zh: "最后被造的", en: "The last created" }
-      - { zh: "众先知中的一位", en: "One of the prophets" }
-    answer: 0
-    explain: { zh: "见歌罗西书 1:18。", en: "See Colossians 1:18." }
+    answer: 2
+    explain: { zh: "歌罗西书 1:18 说基督“是元始，是从死里首先复生的，使他可以在凡事上居首位”。“首生”在这里指地位和次序：他是复活的开始，后来的人都要跟着复活。", en: "Colossians 1:18 calls Christ “the beginning, the firstborn from the dead, that in all things he might have the preeminence.” “Firstborn” here speaks of rank and order: he begins the resurrection that others will share." }
 ---
 
 ## 长子的名分 | The birthright

@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "律法为什么吩咐以色列人要怜爱寄居的？", en: "Why did the law tell Israel to love the foreigner?" }
     options:
-      - { zh: "因为他们在埃及地也作过寄居的", en: "Because they had been foreigners in Egypt" }
-      - { zh: "因为寄居的很富有", en: "Because foreigners were rich" }
-      - { zh: "因为寄居的人数最多", en: "Because foreigners were the majority" }
-    answer: 0
-    explain: { zh: "见申命记 10:19。", en: "See Deuteronomy 10:19." }
+      - { zh: "因为寄居的人以后会归化", en: "Because foreigners would later convert" }
+      - { zh: "因为他们在埃及也作过寄居的", en: "Because they too were foreigners in Egypt" }
+      - { zh: "因为寄居的人会带来财富", en: "Because foreigners bring wealth" }
+    answer: 1
+    explain: { zh: "申命记 10:19 说：“所以你们要怜爱寄居的，因为你们在埃及地也作过寄居的。”以色列人自己的经历，成了他们善待外人的理由。神自己也是“爱护寄居的”（10:18）。", en: "Deuteronomy 10:19: “Therefore love the foreigner, for you were foreigners in the land of Egypt.” Israel's own history became their reason to treat outsiders well. God himself loves the foreigner (10:18)." }
   - q: { zh: "路得在谁的田里拾取麦穗？", en: "In whose field did Ruth glean?" }
     options:
       - { zh: "波阿斯的田", en: "Boaz's field" }

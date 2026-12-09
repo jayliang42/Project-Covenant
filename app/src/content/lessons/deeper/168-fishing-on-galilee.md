@@ -29,16 +29,16 @@ check:
   - q: { zh: "耶稣呼召雅各和约翰的时候，他们在做什么？", en: "What were James and John doing when Jesus called them?" }
     options:
       - { zh: "在船上补网", en: "Mending nets in the boat" }
-      - { zh: "在税关上收税", en: "Collecting taxes" }
-      - { zh: "在会堂里读经", en: "Reading Scripture in the synagogue" }
+      - { zh: "在海边撒网", en: "Casting nets by the shore" }
+      - { zh: "在岸上卖鱼", en: "Selling fish on shore" }
     answer: 0
-    explain: { zh: "见马可福音 1:19-20。", en: "See Mark 1:19-20." }
+    explain: { zh: "马可福音 1:19-20 说，耶稣看见西庇太的儿子雅各和约翰在船上补网，就招呼他们，他们把父亲和雇工留在船上，跟从了耶稣。经文提到雇工，说明这家人的生意有一定规模。", en: "Mark 1:19-20 says Jesus saw James and John, sons of Zebedee, mending nets in the boat; he called them, and they left their father with the hired servants and followed him. The hired servants suggest a business of some size." }
   - q: { zh: "1986 年在加利利海边发现的古船，和耶稣有什么关系？", en: "What is the connection between the ancient boat found by the Sea of Galilee in 1986 and Jesus?" }
     options:
-      - { zh: "除了年代相近，没有证据把它和耶稣或门徒连在一起", en: "Apart from its date, no evidence links it to Jesus or the disciples" }
-      - { zh: "船上刻着彼得的名字", en: "Peter's name is carved on it" }
-      - { zh: "福音书描写过这只船", en: "The Gospels describe this very boat" }
-    answer: 0
+      - { zh: "船里找到了耶稣时代的钱币和渔网", en: "Coins and nets from Jesus' time were found inside" }
+      - { zh: "年代相近，没有证据连到耶稣", en: "Similar date, no evidence linking it to Jesus" }
+      - { zh: "船上刻有彼得的名字", en: "Peter's name was carved on it" }
+    answer: 1
     explain: { zh: "这只船的重要在于，它让人看到那个时代、那个地区的船是什么样子。", en: "Its importance lies in showing the kind of boat used in that region and period." }
 sources:
   - label: { zh: "加利利海古船（维基百科）", en: "Sea of Galilee Boat (Wikipedia)" }

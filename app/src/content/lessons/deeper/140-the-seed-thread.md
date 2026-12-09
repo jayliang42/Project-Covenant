@@ -35,9 +35,9 @@ check:
     explain: { zh: "见加拉太书 3:16。保罗又说：“你们既属乎基督，就是亚伯拉罕的后裔”（加 3:29）。", en: "See Galatians 3:16. Paul adds, “If you are Christ's, then you are Abraham's offspring” (Galatians 3:29)." }
   - q: { zh: "关于创世记 3:15，后期拉比犹太教一般怎样理解“女人的后裔”和“蛇的后裔”？", en: "How did later rabbinic Judaism generally understand “the woman's offspring” and “the serpent's offspring” in Genesis 3:15?" }
     options:
-      - { zh: "当作指将来的弥赛亚", en: "As the coming Messiah" }
-      - { zh: "当作指摩西和法老", en: "As Moses and Pharaoh" }
-      - { zh: "当作复数的群体，没有弥赛亚含义", en: "As groups, without messianic meaning" }
+      - { zh: "当作将来的弥赛亚和撒但", en: "As the Messiah and Satan" }
+      - { zh: "当作以色列和埃及两个民族", en: "As Israel and Egypt" }
+      - { zh: "当作两群人，没有弥赛亚含义", en: "As two groups, without messianic meaning" }
     answer: 2
     explain: { zh: "早期的亚兰文意译本（他尔根）有弥赛亚的解读，后期拉比犹太教一般不这样读。", en: "The early Aramaic Targums read it messianically; later rabbinic Judaism generally did not." }
 sources:

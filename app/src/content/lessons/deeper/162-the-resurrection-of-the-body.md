@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说基督若没有复活会怎样？", en: "What does Paul say follows if Christ has not been raised?" }
     options:
+      - { zh: "他的教训仍然值得遵行", en: "His teaching would still be worth following" }
       - { zh: "我们所传的和你们所信的都是枉然", en: "Our preaching and your faith are in vain" }
-      - { zh: "没有什么关系", en: "It makes no difference" }
-      - { zh: "信仰会更容易", en: "Faith becomes easier" }
-    answer: 0
-    explain: { zh: "见哥林多前书 15:14、15:17。", en: "See 1 Corinthians 15:14, 17." }
+      - { zh: "信徒仍然可以在灵里与他相交", en: "Believers could still commune with him in spirit" }
+    answer: 1
+    explain: { zh: "保罗说：“基督若没有复活，我们所传的便是枉然，你们所信的也是枉然”，又说“你们仍在罪里”（林前 15:14, 17）。对保罗来说，复活是福音的根基。", en: "Paul said, “If Christ has not been raised, then our preaching is in vain, and your faith also is in vain,” and “you are still in your sins” (1 Corinthians 15:14, 17). For Paul the resurrection is the foundation of the gospel." }
   - q: { zh: "保罗用什么比喻来说明复活的身体？", en: "What image does Paul use to explain the resurrection body?" }
     options:
+      - { zh: "从茧里出来的蝴蝶", en: "A butterfly from a cocoon" }
+      - { zh: "拆了又重建的帐棚", en: "A tent taken down and rebuilt" }
       - { zh: "种在地里的子粒", en: "A seed sown in the ground" }
-      - { zh: "一座房子", en: "A house" }
-      - { zh: "一条河", en: "A river" }
-    answer: 0
-    explain: { zh: "见哥林多前书 15:36-38、15:42-44。", en: "See 1 Corinthians 15:36-38, 42-44." }
+    answer: 2
+    explain: { zh: "保罗说所种的若不死，就不能生；种下去的是子粒，神照自己的意思给它一个形体（林前 15:36-38）。复活的身体和现在的身体有连续，也有改变：“所种的是必朽坏的，复活的是不朽坏的”（15:42）。", en: "Paul says what you sow does not come to life unless it dies; you sow a bare grain, and God gives it a body as he pleases (1 Corinthians 15:36-38). The resurrection body is continuous with this one yet transformed: sown perishable, raised imperishable (15:42)." }
 ---
 
 ## 福音的第一件事 | The gospel's first matter

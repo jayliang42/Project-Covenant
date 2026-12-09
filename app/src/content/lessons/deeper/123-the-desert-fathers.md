@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "安东尼听到哪一句经文以后，变卖家产分给穷人？", en: "Which words of Scripture led Antony to sell his property and give to the poor?" }
     options:
-      - { zh: "不要为明天忧虑", en: "Don't be anxious for tomorrow" }
-      - { zh: "你若愿意作完全人，可去变卖你所有的", en: "If you want to be perfect, sell what you have" }
-      - { zh: "你们要进窄门", en: "Enter by the narrow gate" }
+      - { zh: "凡劳苦担重担的可以到我这里来", en: "Come to me, all who labor" }
+      - { zh: "你若愿意作完全人，去变卖你所有的", en: "If you want to be perfect, sell what you have" }
+      - { zh: "你们要先求他的国和他的义", en: "Seek first his Kingdom and righteousness" }
     answer: 1
     explain: { zh: "见马太福音 19:21。亚他那修写的《安东尼传》记载了这件事。", en: "See Matthew 19:21. Athanasius's Life of Antony records this." }
   - q: { zh: "帕科米乌在修道生活上有什么贡献？", en: "What was Pachomius's contribution to monastic life?" }

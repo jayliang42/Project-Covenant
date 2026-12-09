@@ -35,9 +35,9 @@ check:
     explain: { zh: "“耶和华神将那人安置在伊甸园，使他修理，看守”（创 2:15）。治理全地（创 1:28）的意思，从这里可以看出：像园丁一样耕种和保护。", en: "“Yahweh God took the man, and put him into the garden of Eden to cultivate and keep it” (Genesis 2:15). Dominion (Genesis 1:28) means tending and guarding like a gardener." }
   - q: { zh: "出埃及记 23:12 说第七日安息，是为了谁？", en: "According to Exodus 23:12, who was the seventh-day rest for?" }
     options:
-      - { zh: "也为了牛、驴、婢女的儿子和寄居的", en: "Also for the ox, donkey, servant's son and foreigner" }
-      - { zh: "为了让地休耕", en: "So the land could lie fallow" }
-      - { zh: "为了祭司能专心献祭", en: "So priests could focus on sacrifices" }
+      - { zh: "也为了牛驴、婢女的儿子和寄居的", en: "Also for animals, servants' sons and foreigners" }
+      - { zh: "为了让田地休耕一年", en: "So the land could rest a year" }
+      - { zh: "为了让祭司专心献祭", en: "So priests could focus on sacrifice" }
     answer: 0
     explain: { zh: "出埃及记 23:12 说，第七日要安息，“使牛、驴可以歇息，并使你婢女的儿子和寄居的都可以舒畅”。安息日照顾的是最容易被忽略的劳动者和动物。", en: "Exodus 23:12: rest on the seventh day, so that your ox and donkey may have rest, and the son of your servant woman and the foreigner may be refreshed. The Sabbath protected the most easily overlooked workers and animals." }
 sources:

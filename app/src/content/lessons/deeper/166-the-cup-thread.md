@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以赛亚书 51 章说，神要从他百姓手中接过什么？", en: "According to Isaiah 51, what does God take out of his people's hand?" }
     options:
+      - { zh: "那献祭用的杯", en: "The sacrificial cup" }
       - { zh: "那使人东倒西歪的杯", en: "The cup of staggering" }
-      - { zh: "他们的房屋", en: "Their houses" }
-      - { zh: "他们的律法书", en: "Their book of the law" }
-    answer: 0
-    explain: { zh: "见以赛亚书 51:17-22。", en: "See Isaiah 51:17-22." }
+      - { zh: "那盛满祝福的杯", en: "The cup of blessing" }
+    answer: 1
+    explain: { zh: "以赛亚书 51 章说耶路撒冷喝了耶和华忿怒的杯，东倒西歪；神应许：“我已将那使人东倒西歪的杯，就是我忿怒的爵，从你手中接过来；你必不致再喝”（赛 51:17, 22）。耶稣在客西马尼求父挪去的，就是这样的杯。", en: "Isaiah 51 says Jerusalem drank the cup of Yahweh's wrath and staggered; God promises to take the cup of staggering out of her hand, so she will drink it no more (Isaiah 51:17, 22). In Gethsemane Jesus prayed about such a cup." }
   - q: { zh: "在最后的晚餐，耶稣说这杯是什么？", en: "At the Last Supper, what did Jesus say the cup was?" }
     options:
       - { zh: "用他的血所立的新约", en: "The new covenant in his blood" }
-      - { zh: "一杯普通的酒", en: "An ordinary cup of wine" }
-      - { zh: "忿怒的杯", en: "The cup of wrath" }
+      - { zh: "逾越节的第三杯", en: "The third Passover cup" }
+      - { zh: "纪念出埃及的杯", en: "A cup remembering the Exodus" }
     answer: 0
-    explain: { zh: "见路加福音 22:20 和哥林多前书 11:25。", en: "See Luke 22:20 and 1 Corinthians 11:25." }
+    explain: { zh: "耶稣说：“这杯是用我血所立的新约，是为你们流出来的”（路 22:20；林前 11:25）。耶利米应许的新约（耶 31:31）借着他的死成立。", en: "Jesus said, “This cup is the new covenant in my blood, which is poured out for you” (Luke 22:20; 1 Corinthians 11:25). The new covenant promised by Jeremiah (Jeremiah 31:31) is established through his death." }
 ---
 
 ## 杯中的分 | The cup as a portion

@@ -35,11 +35,11 @@ check:
     explain: { zh: "见启示录 21:12。根基上写着十二使徒的名字（启 21:14）。", en: "See Revelation 21:12. The foundations bear the names of the twelve apostles (Revelation 21:14)." }
   - q: { zh: "耶稣说，那日子、那时辰谁知道？", en: "According to Jesus, who knows the day and hour?" }
     options:
+      - { zh: "读懂但以理书的人", en: "Those who decode Daniel" }
       - { zh: "惟独父知道", en: "Only the Father" }
-      - { zh: "会算数字的人", en: "Those skilled with numbers" }
-      - { zh: "天上的使者", en: "The angels in heaven" }
-    answer: 0
-    explain: { zh: "见马太福音 24:36。", en: "See Matthew 24:36." }
+      - { zh: "子和天使都知道", en: "The Son and the angels" }
+    answer: 1
+    explain: { zh: "耶稣说：“但那日子，那时辰，没有人知道，连天上的使者也不知道，子也不知道，惟独父知道”（太 24:36；可 13:32）。所以用数字推算末日日期的做法，在教会历史中一再落空。", en: "Jesus said only the Father knows that day and hour; neither the angels of heaven nor the Son know it (Matthew 24:36; Mark 13:32). Attempts to calculate the end from numbers have repeatedly failed in church history." }
 sources:
   - label: { zh: "圣经中的数字（维基百科）", en: "Biblical numerology (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Biblical_numerology"

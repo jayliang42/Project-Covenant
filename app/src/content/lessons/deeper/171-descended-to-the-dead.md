@@ -29,8 +29,8 @@ check:
   - q: { zh: "“降在阴间”这句话最早出现在哪里？", en: "Where does the phrase “descended into hell” first appear?" }
     options:
       - { zh: "鲁菲努记载的阿奎莱亚信经", en: "The Creed of Aquileia recorded by Rufinus" }
-      - { zh: "尼西亚信经", en: "The Nicene Creed" }
-      - { zh: "马可福音", en: "The Gospel of Mark" }
+      - { zh: "主后 325 年的尼西亚信经", en: "The Nicene Creed of 325" }
+      - { zh: "主后 451 年的迦克墩信经", en: "The Chalcedonian Definition of 451" }
     answer: 0
     explain: { zh: "这句话最早出现在鲁菲努（死于 411 年）记载的阿奎莱亚信经里，尼西亚信经没有这句话。", en: "It first appears in the Creed of Aquileia recorded by Rufinus (d. 411); the Nicene Creed does not contain it." }
   - q: { zh: "加尔文怎样理解“降在阴间”？", en: "How did Calvin understand “descended into hell”?" }

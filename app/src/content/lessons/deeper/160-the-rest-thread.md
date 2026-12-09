@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "申命记 5:15 给守安息日的理由是什么？", en: "What reason does Deuteronomy 5:15 give for keeping the Sabbath?" }
     options:
-      - { zh: "记念在埃及作过奴仆，神把他们领出来", en: "To remember they were slaves in Egypt and God brought them out" }
-      - { zh: "为了多赚钱", en: "To earn more money" }
-      - { zh: "因为工作是坏事", en: "Because work is bad" }
+      - { zh: "记念在埃及作奴仆，神领他们出来", en: "Remember slavery in Egypt and God's rescue" }
+      - { zh: "记念神六日创造，第七日安息", en: "Remember God's six days and seventh-day rest" }
+      - { zh: "记念在西奈山领受律法", en: "Remember receiving the law at Sinai" }
     answer: 0
     explain: { zh: "见申命记 5:15。出埃及记 20:11 则把安息日和创造连在一起。", en: "See Deuteronomy 5:15. Exodus 20:11 links the Sabbath with creation." }
   - q: { zh: "希伯来书 4 章说，为神的子民还存留着什么？", en: "According to Hebrews 4, what remains for the people of God?" }
     options:
+      - { zh: "一块新的应许之地", en: "A new promised land" }
+      - { zh: "一座更大的圣殿", en: "A greater temple" }
       - { zh: "一安息日的安息", en: "A Sabbath rest" }
-      - { zh: "更多的律法", en: "More laws" }
-      - { zh: "另一次出埃及", en: "Another exodus from Egypt" }
-    answer: 0
-    explain: { zh: "见希伯来书 4:9-11。", en: "See Hebrews 4:9-11." }
+    answer: 2
+    explain: { zh: "希伯来书 4:9-11 说：“必另有一安息日的安息为神的子民存留”，要我们竭力进入那安息。约书亚带百姓进迦南，并没有带来最终的安息，最终的安息在基督里。", en: "Hebrews 4:9-11 says there remains a Sabbath rest for God's people, and urges us to strive to enter it. Joshua's entry into Canaan was not the final rest; the final rest is in Christ." }
 ---
 
 ## 第七日 | The seventh day

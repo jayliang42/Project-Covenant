@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "司布真归信那天听到的是哪一节经文？", en: "Which verse did Spurgeon hear on the day he came to faith?" }
     options:
+      - { zh: "罗马书 10:9", en: "Romans 10:9" }
       - { zh: "以赛亚书 45:22", en: "Isaiah 45:22" }
       - { zh: "约翰福音 3:16", en: "John 3:16" }
-      - { zh: "罗马书 1:17", en: "Romans 1:17" }
-    answer: 0
-    explain: { zh: "“地极的人都当仰望我，就必得救。”", en: "“Look to me, and be saved, all the ends of the earth.”" }
+    answer: 1
+    explain: { zh: "1850 年一个下雪的主日，十五岁的司布真走进一间小循道会礼拜堂，一位平信徒讲的经文是以赛亚书 45:22：“地极的人都当仰望我，就必得救。”他说就在那天仰望了基督。", en: "On a snowy Sunday in 1850, fifteen-year-old Spurgeon entered a small Methodist chapel where a lay preacher took Isaiah 45:22: “Look to me, and be saved, all the ends of the earth.” He said he looked to Christ that day." }
   - q: { zh: "1856 年萨里花园音乐厅发生了什么事？", en: "What happened at the Surrey Gardens Music Hall in 1856?" }
     options:
-      - { zh: "有人喊“失火”，引起踩踏，有人死亡", en: "Someone cried “Fire,” causing a stampede in which people died" }
-      - { zh: "司布真第一次讲道", en: "Spurgeon preached his first sermon" }
-      - { zh: "司布真在那里结婚", en: "Spurgeon was married there" }
+      - { zh: "有人喊“失火”，引起踩踏，有人死亡", en: "A false fire alarm caused a crush and deaths" }
+      - { zh: "司布真在那里第一次讲道", en: "Spurgeon preached his first sermon there" }
+      - { zh: "大都会会幕堂在那里落成", en: "The Metropolitan Tabernacle opened there" }
     answer: 0
-    explain: { zh: "这次惨剧给他留下了长久的伤痛。", en: "The tragedy left him with lasting grief." }
+    explain: { zh: "1856 年 10 月，司布真在萨里花园音乐厅讲道，约有上万人聚集。有人喊“失火”，人群拥挤踩踏，七人死亡。这件事给二十二岁的他留下长久的伤痛，也让他更体会神在软弱中的安慰。", en: "In October 1856 Spurgeon preached at the Surrey Gardens Music Hall to a crowd of about ten thousand. Someone shouted “Fire!” and in the crush seven people died. The disaster left the twenty-two-year-old with lasting grief." }
 sources:
   - label: { zh: "司布真（维基百科）", en: "Charles Spurgeon (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Charles_Spurgeon"

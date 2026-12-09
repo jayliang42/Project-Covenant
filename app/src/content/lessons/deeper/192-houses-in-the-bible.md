@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "申命记 22:8 为什么要人在房顶四围安栏杆？", en: "Why does Deuteronomy 22:8 require a railing around the roof?" }
     options:
-      - { zh: "免得有人从房上掉下来", en: "So that no one falls from it" }
-      - { zh: "为了好看", en: "To make it look nicer" }
-      - { zh: "为了防贼", en: "To keep out thieves" }
-    answer: 0
+      - { zh: "免得盗贼从房顶进来", en: "So thieves can't enter from the roof" }
+      - { zh: "为了在房顶上晒粮食", en: "For drying grain on the roof" }
+      - { zh: "免得有人从房上掉下来", en: "So no one falls from the roof" }
+    answer: 2
     explain: { zh: "这节经文说明房顶是人会上去、会走动的地方。", en: "The verse shows that the roof was a place where people went up and walked about." }
   - q: { zh: "彼得在约帕的房顶上做什么？", en: "What was Peter doing on the housetop in Joppa?" }
     options:
-      - { zh: "祷告", en: "Praying" }
       - { zh: "晒麻", en: "Drying flax" }
-      - { zh: "睡觉", en: "Sleeping" }
-    answer: 0
-    explain: { zh: "见使徒行传 10:9。", en: "See Acts 10:9." }
+      - { zh: "祷告", en: "Praying" }
+      - { zh: "吃饭", en: "Eating" }
+    answer: 1
+    explain: { zh: "彼得在约帕硝皮匠西门家里，约在午正上房顶去祷告，觉得饿了，魂游象外，看见天上缒下一块布（徒 10:9-11）。平顶房的屋顶是安静祷告的地方；晒麻是喇合在耶利哥的房顶上做的（书 2:6）。", en: "In Joppa at Simon the tanner's house, Peter went up on the roof about noon to pray, grew hungry, fell into a trance and saw a sheet let down from heaven (Acts 10:9-11). Flat roofs were quiet places for prayer; drying flax was what Rahab did on her roof in Jericho (Joshua 2:6)." }
 ---
 
 ## 平平的房顶 | Flat roofs

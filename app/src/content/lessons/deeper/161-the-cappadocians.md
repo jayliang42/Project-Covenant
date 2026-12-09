@@ -35,9 +35,9 @@ check:
     explain: { zh: "他们的工作帮助了 381 年君士坦丁堡会议对三位一体的表述。", en: "Their work contributed to the Trinitarian definition at the Council of Constantinople in 381." }
   - q: { zh: "巴西尔在凯撒利亚城外建了什么？", en: "What did Basil build outside Caesarea?" }
     options:
-      - { zh: "收容穷人、旅客和病人的地方", en: "A poorhouse, hospice, and hospital" }
-      - { zh: "一座宫殿", en: "A palace" }
-      - { zh: "一座剧场", en: "A theatre" }
+      - { zh: "收容穷人、旅客和病人的地方", en: "A place for the poor, travelers and the sick" }
+      - { zh: "一所培养神父的学校", en: "A school for training priests" }
+      - { zh: "一座给修士隐居的山洞", en: "A cave retreat for monks" }
     answer: 0
     explain: { zh: "后人称之为“巴西尔城”（Basiliad）。", en: "It came to be called the Basiliad." }
 sources:

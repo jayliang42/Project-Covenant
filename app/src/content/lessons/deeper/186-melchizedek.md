@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "麦基洗德出来迎接亚伯兰时带了什么？", en: "What did Melchizedek bring out when he met Abram?" }
     options:
+      - { zh: "羊羔和油", en: "A lamb and oil" }
       - { zh: "饼和酒", en: "Bread and wine" }
       - { zh: "金子和银子", en: "Gold and silver" }
-      - { zh: "羊羔和公牛", en: "A lamb and a bull" }
-    answer: 0
-    explain: { zh: "见创世记 14:18。", en: "See Genesis 14:18." }
+    answer: 1
+    explain: { zh: "“撒冷王麦基洗德带着饼和酒出来迎接；他是至高神的祭司”（创 14:18）。他为亚伯兰祝福，亚伯兰把所得的十分之一给他。许多基督徒读者从饼和酒想到圣餐。", en: "“Melchizedek king of Salem brought out bread and wine. He was priest of God Most High” (Genesis 14:18). He blessed Abram, who gave him a tenth. Many Christian readers see in the bread and wine a hint of the Lord's Supper." }
   - q: { zh: "希伯来书说，“麦基洗德”这个名字翻出来是什么意思？", en: "According to Hebrews, what does the name Melchizedek mean?" }
     options:
       - { zh: "仁义王", en: "King of righteousness" }

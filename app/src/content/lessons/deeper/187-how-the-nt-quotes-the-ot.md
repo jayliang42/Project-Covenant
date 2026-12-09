@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "马太福音 2:15 引用的“我从埃及召出我的儿子来”，原来在何西阿书里讲的是谁？", en: "In Hosea, who was first meant by “Out of Egypt I called my son,” the words Matthew quotes in 2:15?" }
     options:
+      - { zh: "将来的弥赛亚", en: "The future Messiah" }
+      - { zh: "先知何西阿的儿子", en: "Hosea's son" }
       - { zh: "以色列民", en: "The people of Israel" }
-      - { zh: "摩西", en: "Moses" }
-      - { zh: "约瑟", en: "Joseph" }
-    answer: 0
+    answer: 2
     explain: { zh: "见何西阿书 11:1：“以色列年幼的时候，我爱他。”", en: "See Hosea 11:1: “When Israel was a child, then I loved him.”" }
   - q: { zh: "彼得在五旬节说“这正是”哪一位先知所说的？", en: "At Pentecost, which prophet did Peter say “this is what” had spoken of?" }
     options:
+      - { zh: "撒迦利亚", en: "Zechariah" }
       - { zh: "约珥", en: "Joel" }
-      - { zh: "以西结", en: "Ezekiel" }
-      - { zh: "玛拉基", en: "Malachi" }
-    answer: 0
-    explain: { zh: "见使徒行传 2:16-17。", en: "See Acts 2:16-17." }
+      - { zh: "以赛亚", en: "Isaiah" }
+    answer: 1
+    explain: { zh: "五旬节有人讥诮门徒醉了，彼得说：“这正是先知约珥所说的”，接着引用约珥书 2:28-32，神要将他的灵浇灌凡有血气的（徒 2:15-21）。", en: "When some mocked the disciples as drunk at Pentecost, Peter said, “this is what has been spoken through the prophet Joel,” and quoted Joel 2:28-32 about God pouring out his Spirit on all flesh (Acts 2:15-21)." }
 ---
 
 ## 新约作者读的圣经 | The Bible the New Testament writers read

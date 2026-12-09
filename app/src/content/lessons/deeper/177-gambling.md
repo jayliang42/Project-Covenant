@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "箴言说，想要急速发财的人会怎样？", en: "According to Proverbs, what happens to one who is eager to be rich?" }
     options:
-      - { zh: "不免受罚", en: "He will not go unpunished" }
-      - { zh: "必多得福", en: "He will be rich with blessings" }
-      - { zh: "必得长寿", en: "He will live long" }
+      - { zh: "不免受罚", en: "Will not go unpunished" }
+      - { zh: "必定会失去朋友", en: "Will lose friends in the end" }
+      - { zh: "最后会变得贫穷", en: "Will end in poverty" }
     answer: 0
-    explain: { zh: "见箴言 28:20。", en: "See Proverbs 28:20." }
+    explain: { zh: "箴言 28:20 说：“诚实人必多得福；想要急速发财的，不免受罚。”箴言 13:11 也说，不劳而得之财必然消耗，勤劳积蓄的必见加增。", en: "Proverbs 28:20: “A faithful man is rich with blessings; but one who is eager to be rich will not go unpunished.” Proverbs 13:11 adds that wealth gained hastily dwindles, but one who gathers by hand increases it." }
   - q: { zh: "圣经里的“拈阄”或“摇签”通常是用来做什么的？", en: "What was casting lots usually used for in Scripture?" }
     options:
-      - { zh: "做决定或分配东西", en: "To make decisions or divide things" }
-      - { zh: "赢钱", en: "To win money" }
-      - { zh: "娱乐消遣", en: "For entertainment" }
-    answer: 0
+      - { zh: "在节期中娱乐", en: "Entertainment during feasts" }
+      - { zh: "做决定或分配东西", en: "Making decisions or allotting things" }
+      - { zh: "为祭司挑选献祭的牲畜", en: "Choosing sacrificial animals" }
+    answer: 1
     explain: { zh: "例如使徒行传 1:26 摇签选马提亚，箴言 16:33 说“定事由耶和华”。", en: "For example, Acts 1:26 casting lots for Matthias, and Proverbs 16:33 says its decision is from the Lord." }
 sources:
   - label: { zh: "基督教对赌博的看法（维基百科）", en: "Christian views on gambling (Wikipedia)" }

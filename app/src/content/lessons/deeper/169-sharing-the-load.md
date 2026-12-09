@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "叶忒罗建议摩西怎样做？", en: "What did Jethro advise Moses to do?" }
     options:
-      - { zh: "拣选敬畏神、诚实的人，和他一同管理百姓", en: "Choose God-fearing, trustworthy people to share the work of leading" }
-      - { zh: "更早起床，做得更多", en: "Get up earlier and do more" }
-      - { zh: "不再理会百姓的事", en: "Stop dealing with the people's matters" }
-    answer: 0
-    explain: { zh: "见出埃及记 18:21-22。", en: "See Exodus 18:21-22." }
+      - { zh: "只处理最重要的案件", en: "Handle only the most important cases" }
+      - { zh: "拣选敬畏神、诚实的人一同管理", en: "Choose God-fearing, trustworthy men to share the work" }
+      - { zh: "每天更早起来处理案件", en: "Start earlier each day" }
+    answer: 1
+    explain: { zh: "叶忒罗看见摩西从早到晚审判百姓，说：“你这做的不好……这事太重，你独自一人办理不了”，建议他拣选有才能、敬畏神、诚实无妄、恨不义之财的人作千夫长、百夫长，小事由他们审判（出 18:17-22）。", en: "Jethro saw Moses judging from morning to evening and said this was not good; it was too heavy for one person. He advised choosing able, God-fearing, trustworthy men who hate unjust gain as leaders of thousands and hundreds to judge small matters (Exodus 18:17-22)." }
   - q: { zh: "使徒选立七个人管理饭食以后，结果怎样？", en: "What happened after the apostles appointed seven men to oversee the food distribution?" }
     options:
-      - { zh: "神的道兴旺起来，门徒数目加增", en: "The word of God increased and the disciples multiplied" }
-      - { zh: "教会分裂了", en: "The church split" }
-      - { zh: "使徒不再祷告", en: "The apostles stopped praying" }
+      - { zh: "神的道兴旺，门徒数目加增", en: "God's word grew and disciples multiplied" }
+      - { zh: "希腊人和希伯来人从此分开聚会", en: "Greeks and Hebrews met separately" }
+      - { zh: "使徒们改为专门管理饭食", en: "The apostles took over the food" }
     answer: 0
-    explain: { zh: "见使徒行传 6:7。", en: "See Acts 6:7." }
+    explain: { zh: "选立七个人管理饭食以后，使徒可以专心祈祷传道，“神的道兴旺起来，在耶路撒冷门徒数目加增的甚多”，连许多祭司也信从了（徒 6:7）。分担责任让事工更健康。", en: "With seven men appointed to serve tables, the apostles could devote themselves to prayer and the word, and the word of God increased and disciples multiplied in Jerusalem, even many priests (Acts 6:7). Sharing the load made the ministry healthier." }
 ---
 
 ## 从早到晚 | From morning to evening

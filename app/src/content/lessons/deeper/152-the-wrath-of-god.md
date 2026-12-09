@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "出埃及记 34:6-7 怎样同时讲神的慈爱和公义？", en: "How does Exodus 34:6-7 speak of both God's love and justice?" }
     options:
-      - { zh: "只讲慈爱，没有提到审判", en: "Only love, no judgment mentioned" }
-      - { zh: "只讲审判，没有提到慈爱", en: "Only judgment, no love mentioned" }
-      - { zh: "不轻易发怒、有丰盛慈爱，又不以有罪为无罪", en: "Slow to anger and abounding in love, yet not clearing the guilty" }
+      - { zh: "先审判有罪的人，再向悔改的人施恩", en: "Judging the guilty first, then showing grace" }
+      - { zh: "向以色列施恩，向外邦人发怒", en: "Grace to Israel, wrath to the nations" }
+      - { zh: "不轻易发怒、有丰盛慈爱，又不以有罪为无罪", en: "Slow to anger, rich in love, yet not clearing the guilty" }
     answer: 2
     explain: { zh: "神宣告自己“有怜悯有恩典，不轻易发怒，并有丰盛的慈爱和诚实”，又说“万不以有罪的为无罪”（出 34:6-7）。圣经里神的忿怒和慈爱都出于同一位圣洁的神：他回应罪，也爱人。", en: "God proclaimed himself merciful and gracious, slow to anger, abundant in loving kindness, yet one who will by no means clear the guilty (Exodus 34:6-7). In Scripture God's wrath and love belong to one holy God, responding to sin and loving people." }
   - q: { zh: "以西结书 33:11 说神喜悦什么？", en: "According to Ezekiel 33:11, what does God take pleasure in?" }

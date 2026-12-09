@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "奥古斯丁怎样描述圣礼？", en: "How did Augustine describe a sacrament?" }
     options:
-      - { zh: "内在恩典的外在记号", en: "An outward sign of an inward grace" }
-      - { zh: "教会的法律", en: "A law of the church" }
-      - { zh: "一种功德", en: "A meritorious work" }
+      - { zh: "内在恩典的外在记号", en: "An outward sign of inward grace" }
+      - { zh: "教会颁布的法规", en: "A rule issued by the church" }
+      - { zh: "信徒积累的功德", en: "Merit earned by believers" }
     answer: 0
-    explain: { zh: "很多传统都沿用奥古斯丁的这个描述。", en: "Many traditions use Augustine's description." }
+    explain: { zh: "奥古斯丁把圣礼描述为看不见的恩典的可见记号，后来常被概括为“内在恩典的外在记号”。各传统虽然对圣礼的数目和作用看法不同，大多沿用这个基本描述。", en: "Augustine described sacraments as visible signs of invisible grace, later summarized as “an outward sign of inward grace.” Traditions differ on the number and effect of sacraments, yet most keep this basic description." }
   - q: { zh: "改革宗和长老会承认几件圣礼？", en: "How many sacraments do Reformed and Presbyterian churches recognise?" }
     options:
+      - { zh: "三件：洗礼、圣餐和按立", en: "Three: baptism, communion and ordination" }
       - { zh: "两件：洗礼和圣餐", en: "Two: baptism and the Lord's Supper" }
-      - { zh: "七件", en: "Seven" }
-      - { zh: "一件也没有", en: "None" }
-    answer: 0
+      - { zh: "七件，和天主教相同", en: "Seven, as in Catholicism" }
+    answer: 1
     explain: { zh: "改革宗跟随加尔文和《威斯敏斯特信条》，只承认洗礼和圣餐。", en: "Following Calvin and the Westminster Confession, Reformed churches recognise only baptism and the Lord's Supper." }
 sources:
   - label: { zh: "圣礼（维基百科）", en: "Sacrament (Wikipedia)" }

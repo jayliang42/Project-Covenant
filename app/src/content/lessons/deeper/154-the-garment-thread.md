@@ -35,9 +35,9 @@ check:
     explain: { zh: "亚当夏娃先用无花果树的叶子为自己编作裙子（创 3:7），后来“耶和华神为亚当和他妻子用皮子做衣服给他们穿”（创 3:21）。神自己遮盖了他们的羞耻。", en: "Adam and Eve first sewed fig leaves together for themselves (Genesis 3:7); then “Yahweh God made garments of animal skins for Adam and for his wife, and clothed them” (Genesis 3:21). God himself covered their shame." }
   - q: { zh: "撒迦利亚书 3 章里，使者叫人脱去大祭司约书亚的什么？", en: "In Zechariah 3, what did the angel tell them to take off the high priest Joshua?" }
     options:
-      - { zh: "大祭司的冠冕", en: "His high priestly turban" }
-      - { zh: "祭司的胸牌", en: "His priestly breastplate" }
-      - { zh: "污秽的衣服，再给他穿上华美的衣服", en: "His filthy clothes, replaced with rich garments" }
+      - { zh: "大祭司的冠冕，因为他不配戴", en: "His turban, as unworthy" }
+      - { zh: "祭司的胸牌，交给另一个人", en: "His breastplate, given to another" }
+      - { zh: "污秽的衣服，再给他穿上华美的衣服", en: "His filthy garments, replaced with fine ones" }
     answer: 2
     explain: { zh: "约书亚穿着污秽的衣服站在使者面前，撒但在旁边控告他。使者吩咐脱去他污秽的衣服，说：“我使你脱离罪孽，要给你穿上华美的衣服”（亚 3:3-4），又给他戴上洁净的冠冕。", en: "Joshua stood before the angel in filthy clothes, with Satan accusing him. The angel ordered the filthy clothes removed and said, “I have caused your iniquity to pass from you, and I will clothe you with rich clothing” (Zechariah 3:3-4), then a clean turban was set on his head." }
 ---

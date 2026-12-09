@@ -35,10 +35,10 @@ check:
     explain: { zh: "他在俄亥俄卫斯理大学和俄亥俄州立大学读书，获得化学博士学位。", en: "He studied at Ohio Wesleyan and Ohio State and earned a doctorate in chemistry." }
   - q: { zh: "宋尚节回国途中怎样处理他在美国得到的奖章和证书？", en: "On his way home, what did John Sung do with the awards he had received in America?" }
     options:
-      - { zh: "把奖章扔进海里，只留下博士文凭给父亲", en: "He threw his awards into the sea and kept only his doctoral diploma for his father" }
-      - { zh: "全部挂在家里", en: "He hung them all at home" }
-      - { zh: "送给了神学院", en: "He gave them to the seminary" }
-    answer: 0
+      - { zh: "带回家挂在客厅里", en: "Brought them home to display" }
+      - { zh: "把奖章扔进海里，只留下博士文凭给父亲", en: "Threw the medals into the sea, keeping only the doctorate for his father" }
+      - { zh: "全部捐给了母校作纪念", en: "Donated them all to his alma mater" }
+    answer: 1
     explain: { zh: "他把学术奖项扔进海里，只把博士文凭留给父亲。", en: "He threw his academic awards into the sea but kept his doctoral diploma for his father." }
 sources:
   - label: { zh: "宋尚节（维基百科）", en: "John Sung (Wikipedia)" }

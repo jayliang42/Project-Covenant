@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "根据使徒行传 23 章，撒都该人不相信什么？", en: "According to Acts 23, what did the Sadducees deny?" }
     options:
-      - { zh: "复活，也没有天使和鬼魂", en: "The resurrection, angels, and spirits" }
-      - { zh: "摩西的律法", en: "The law of Moses" }
-      - { zh: "圣殿的献祭", en: "Temple sacrifices" }
-    answer: 0
-    explain: { zh: "见使徒行传 23:8。", en: "See Acts 23:8." }
+      - { zh: "摩西五经的权威", en: "The authority of the five books of Moses" }
+      - { zh: "圣殿的献祭制度", en: "The temple sacrifices" }
+      - { zh: "复活，也没有天使和鬼魂", en: "The resurrection, angels and spirits" }
+    answer: 2
+    explain: { zh: "使徒行传 23:8 说：“撒都该人说没有复活，也没有天使和鬼魂；法利赛人却说两样都有。”保罗在公会前说自己因盼望死人复活受审，两派就争吵起来。撒都该人很看重摩西五经和圣殿。", en: "Acts 23:8: “For the Sadducees say that there is no resurrection, nor angel, nor spirit; but the Pharisees confess all of these.” When Paul said he was on trial for the hope of resurrection, the two parties quarreled. Sadducees valued the Torah and the temple." }
   - q: { zh: "下面哪一位不是法利赛人？", en: "Which of these was not a Pharisee?" }
     options:
-      - { zh: "奋锐党的西门", en: "Simon the Zealot" }
-      - { zh: "保罗", en: "Paul" }
+      - { zh: "尼哥底母", en: "Nicodemus" }
       - { zh: "迦玛列", en: "Gamaliel" }
-    answer: 0
+      - { zh: "奋锐党的西门", en: "Simon the Zealot" }
+    answer: 2
     explain: { zh: "保罗（腓 3:5）和迦玛列（徒 5:34）都是法利赛人；西门被称为“奋锐党的”（路 6:15）。", en: "Paul (Philippians 3:5) and Gamaliel (Acts 5:34) were Pharisees; Simon was called “the Zealot” (Luke 6:15)." }
 sources:
   - label: { zh: "犹太教的派别（My Jewish Learning）", en: "Let's Talk About Sects (My Jewish Learning)" }

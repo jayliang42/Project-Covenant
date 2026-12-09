@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神对海说了什么，为它定了界限？", en: "What did God say to the sea when he set its limits?" }
     options:
-      - { zh: "你只可到这里，不可越过", en: "You may come here, but no further" }
-      - { zh: "你可以淹没全地", en: "You may cover the whole earth" }
-      - { zh: "你要永远平静", en: "You must always be calm" }
-    answer: 0
-    explain: { zh: "见约伯记 38:8-11。", en: "See Job 38:8-11." }
+      - { zh: "你要退去，让旱地露出", en: "Withdraw, and let dry land appear" }
+      - { zh: "你要平静，不可再翻腾", en: "Be still, and rage no more" }
+      - { zh: "你只可到这里，不可越过", en: "Here you may come, but no further" }
+    answer: 2
+    explain: { zh: "神从旋风中对约伯说，他为海定界限，安门和闩，说：“你只可到这里，不可越过；你狂傲的浪要到此止住”（伯 38:8-11）。在古代近东，海常象征混乱，经文说神掌管它。", en: "From the whirlwind God told Job he set bounds for the sea with doors and bars, saying, “You may come here, but no further. Your proud waves shall be stopped here” (Job 38:8-11). In the ancient Near East the sea often symbolized chaos; Scripture says God rules it." }
   - q: { zh: "启示录 21 章说，新天新地里什么不再有了？", en: "According to Revelation 21, what is no more in the new heaven and new earth?" }
     options:
+      - { zh: "圣殿", en: "The temple" }
       - { zh: "海", en: "The sea" }
-      - { zh: "山", en: "The mountains" }
-      - { zh: "河", en: "The river" }
-    answer: 0
-    explain: { zh: "见启示录 21:1。", en: "See Revelation 21:1." }
+      - { zh: "夜", en: "The night" }
+    answer: 1
+    explain: { zh: "启示录 21:1 说：“我又看见一个新天新地；因为先前的天地已经过去了，海也不再有了。”后面又说那城不用日月光照（21:23），城内没有殿（21:22）。不再有海，象征混乱和分隔不再存在。", en: "Revelation 21:1: “I saw a new heaven and a new earth: for the first heaven and the first earth have passed away, and the sea is no more.” Later the city needs no sun (21:23) and has no temple (21:22). No more sea pictures the end of chaos and separation." }
 ---
 
 ## 起初的深渊 | The first deep

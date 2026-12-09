@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "利未记 26:13 说，神折断以色列人的轭以后，叫他们怎样？", en: "According to Leviticus 26:13, after God broke Israel's yoke, how did he make them walk?" }
     options:
-      - { zh: "挺身而走", en: "Upright" }
-      - { zh: "弯腰而行", en: "Bent over" }
-      - { zh: "原地不动", en: "Standing still" }
-    answer: 0
-    explain: { zh: "见利未记 26:13。", en: "See Leviticus 26:13." }
+      - { zh: "向神献感恩祭", en: "Offer thanksgiving" }
+      - { zh: "挺身而走", en: "Walk upright" }
+      - { zh: "在新地安居", en: "Settle in a new land" }
+    answer: 1
+    explain: { zh: "利未记 26:13 说：“我是耶和华你们的神，曾将你们从埃及地领出来，使你们不作埃及人的奴仆；我也折断你们所负的轭，叫你们挺身而走。”轭象征奴役，挺身而走象征自由。", en: "Leviticus 26:13: “I am Yahweh your God, who brought you out of the land of Egypt, that you should not be their slaves. I have broken the bars of your yoke, and made you walk upright.” The yoke pictures slavery; walking upright, freedom." }
   - q: { zh: "耶稣说他的轭怎样？", en: "What did Jesus say about his yoke?" }
     options:
-      - { zh: "是容易的，担子是轻省的", en: "It is easy, and his burden is light" }
-      - { zh: "比律法更重", en: "It is heavier than the law" }
-      - { zh: "只给有能力的人", en: "It is only for the strong" }
-    answer: 0
-    explain: { zh: "见马太福音 11:28-30。", en: "See Matthew 11:28-30." }
+      - { zh: "要和律法一同负", en: "To be carried with the law" }
+      - { zh: "只给能干的门徒负", en: "Only for capable disciples" }
+      - { zh: "是容易的，担子是轻省的", en: "Easy, and his burden light" }
+    answer: 2
+    explain: { zh: "耶稣说：“凡劳苦担重担的人可以到我这里来……你们当负我的轭，学我的样式……因为我的轭是容易的，我的担子是轻省的”（太 11:28-30）。跟随他仍要负轭，却是和他一同负。", en: "Jesus said, “Come to me, all you who labor and are heavily burdened... Take my yoke upon you and learn from me... For my yoke is easy, and my burden is light” (Matthew 11:28-30). Following him still means a yoke, but one shared with him." }
 ---
 
 ## 埃及的轭 | The yoke of Egypt
