@@ -33,18 +33,18 @@ reflect:
 check:
   - q: { zh: "彼拉多对众人说他查到耶稣有什么罪？", en: "What did Pilate tell the crowd he had found against Jesus?" }
     options:
-      - { zh: "查不出他有什么罪来", en: "He found no basis for a charge against him" }
-      - { zh: "他煽动人造反", en: "That he had led a revolt" }
-      - { zh: "他偷了圣殿的钱", en: "That he had stolen temple money" }
+      - { zh: "查不出他有什么罪来", en: "I find no basis for a charge against him" }
+      - { zh: "他说自己是犹太人的王，该死", en: "He claimed to be king and deserves death" }
+      - { zh: "他煽动百姓不纳税", en: "He stirred people not to pay taxes" }
     answer: 0
-    explain: { zh: "见路加福音 23:4；约翰福音 18:38。", en: "See Luke 23:4; John 18:38." }
+    explain: { zh: "彼拉多审问耶稣以后，对祭司长和众人说：“我查不出这人有什么罪来”（路 23:4），以后又说了两次（23:14, 22）。控告耶稣不纳税的是公会的人（23:2），彼拉多没有认同。", en: "After questioning Jesus, Pilate told the chief priests and crowds, “I find no basis for a charge against this man” (Luke 23:4), and said so twice more (23:14, 22). It was the council who accused him of forbidding taxes (23:2); Pilate did not agree." }
   - q: { zh: "希律见到耶稣的时候，指望看见什么？", en: "What did Herod hope to see when he met Jesus?" }
     options:
+      - { zh: "耶稣为自己辩护", en: "Jesus defend himself" }
+      - { zh: "耶稣向他下拜", en: "Jesus bow to him" }
       - { zh: "耶稣行一件神迹", en: "Jesus perform a miracle" }
-      - { zh: "耶稣带兵打仗", en: "Jesus lead an army" }
-      - { zh: "耶稣向他下拜", en: "Jesus bow down to him" }
-    answer: 0
-    explain: { zh: "见路加福音 23:8。", en: "See Luke 23:8." }
+    answer: 2
+    explain: { zh: "希律看见耶稣就很欢喜，因为听见过他的事，想看他行一件神迹（路 23:8）。他问了许多话，耶稣却一言不答。希律和他的兵丁就藐视戏弄耶稣，给他穿上华丽的衣服送回彼拉多那里。", en: "Herod was glad to see Jesus, having heard about him, and hoped to see him do a miracle (Luke 23:8). He questioned him at length, but Jesus answered nothing. Herod and his soldiers mocked him, dressed him in fine clothing and sent him back to Pilate." }
 ---
 
 ## 在大祭司和公会面前 | Before the high priest and the council

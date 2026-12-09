@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "彼得对瘸腿的人说了什么？", en: "What did Peter say to the lame man?" }
     options:
-      - { zh: "金银我都没有，只把我所有的给你", en: "I have no silver or gold, but what I have, that I give you" }
-      - { zh: "你明天再来吧", en: "Come back tomorrow" }
-      - { zh: "你去求祭司吧", en: "Go ask the priests" }
+      - { zh: "金银我都没有，只把我所有的给你", en: "Silver and gold I have none, but what I have I give you" }
+      - { zh: "我们为你祷告，明天再来", en: "We will pray for you; come back tomorrow" }
+      - { zh: "你去会堂找管会堂的人帮你", en: "Go to the synagogue ruler for help" }
     answer: 0
-    explain: { zh: "见使徒行传 3:6。", en: "See Acts 3:6." }
+    explain: { zh: "瘸腿的人求周济，彼得说：“金银我都没有，只把我所有的给你：我奉拿撒勒人耶稣基督的名，叫你起来行走！”（徒 3:6）。那人就跳起来，走着跳着赞美神。", en: "The lame man asked for alms; Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!” (Acts 3:6). He leaped up, walking and praising God." }
   - q: { zh: "公会禁止彼得、约翰奉耶稣的名讲论，他们怎样回答？", en: "When the council forbade Peter and John to speak in Jesus' name, how did they answer?" }
     options:
-      - { zh: "我们所看见所听见的，不能不说", en: "We can't help telling the things which we saw and heard" }
-      - { zh: "好的，我们以后不说了", en: "All right, we will stop" }
-      - { zh: "我们要离开耶路撒冷", en: "We will leave Jerusalem" }
+      - { zh: "我们所看见所听见的，不能不说", en: "We cannot help speaking what we have seen and heard" }
+      - { zh: "我们暂时离开耶路撒冷", en: "We will leave Jerusalem for now" }
+      - { zh: "我们只在家里私下讲", en: "We will speak only privately at home" }
     answer: 0
-    explain: { zh: "见使徒行传 4:19-20。", en: "See Acts 4:19-20." }
+    explain: { zh: "公会恐吓他们不可再奉耶稣的名讲论。彼得、约翰说：“听从你们，不听从神，这在神面前合理不合理，你们自己酌量吧！我们所看见所听见的，不能不说”（徒 4:19-20）。", en: "The council threatened them not to speak in Jesus' name. Peter and John said, “Whether it is right in the sight of God to listen to you rather than to God, judge for yourselves, for we can’t help telling the things which we saw and heard” (Acts 4:19-20)." }
 ---
 
 ## 殿门口的人 | The man at the gate

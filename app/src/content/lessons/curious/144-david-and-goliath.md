@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "大卫去迎战歌利亚的时候带了什么？", en: "What did David take when he went to meet Goliath?" }
     options:
-      - { zh: "杖、机弦和五块光滑石子", en: "His staff, his sling, and five smooth stones" }
-      - { zh: "扫罗的盔甲和刀", en: "Saul's armour and sword" }
-      - { zh: "一队士兵", en: "A company of soldiers" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 17:40。", en: "See 1 Samuel 17:40." }
+      - { zh: "约拿单借给他的弓", en: "A bow lent by Jonathan" }
+      - { zh: "杖、机弦和五块光滑石子", en: "His staff, a sling and five smooth stones" }
+      - { zh: "扫罗的盔甲和刀", en: "Saul's armor and sword" }
+    answer: 1
+    explain: { zh: "扫罗把自己的战衣、铜盔、铠甲给大卫穿上，大卫说没有试过，就脱下了。他手拿杖，在溪中挑了五块光滑石子，手中拿着甩石的机弦去迎战（撒上 17:38-40）。", en: "Saul dressed David in his armor and helmet, but David said he had not tested them and took them off. He took his staff, chose five smooth stones from the brook, and went out with his sling (1 Samuel 17:38-40)." }
   - q: { zh: "大卫说争战的胜败在乎什么？", en: "According to David, whose is the battle?" }
     options:
-      - { zh: "全在乎耶和华", en: "It is Yahweh's" }
-      - { zh: "在乎刀枪", en: "It depends on swords and spears" }
-      - { zh: "在乎人多", en: "It depends on numbers" }
+      - { zh: "全在乎耶和华", en: "It belongs to Yahweh" }
+      - { zh: "在乎谁的兵器精良", en: "It depends on better weapons" }
+      - { zh: "在乎谁先出手", en: "It depends on who strikes first" }
     answer: 0
-    explain: { zh: "见撒母耳记上 17:47。", en: "See 1 Samuel 17:47." }
+    explain: { zh: "大卫对歌利亚说：“你来攻击我，是靠着刀枪和铜戟；我来攻击你，是靠着万军之耶和华的名”，又说“争战的胜败全在乎耶和华”（撒上 17:45-47）。", en: "David told Goliath that he came with sword and spear, but David came in the name of Yahweh of Armies, “for the battle is Yahweh’s” (1 Samuel 17:45-47)." }
 ---
 
 ## 人看外貌，神看内心 | People look at appearance; God looks at the heart

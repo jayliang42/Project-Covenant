@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "被请的客人推辞以后，主人叫仆人去请谁？", en: "After the invited guests made excuses, whom did the master send his servant to bring?" }
     options:
-      - { zh: "贫穷的、残废的、瞎眼的、瘸腿的", en: "The poor, maimed, blind, and lame" }
-      - { zh: "城里有钱的人", en: "The rich people of the city" }
-      - { zh: "原来那些客人的朋友", en: "The friends of the original guests" }
-    answer: 0
-    explain: { zh: "见路加福音 14:21。", en: "See Luke 14:21." }
+      - { zh: "原来客人的家人和朋友", en: "The original guests' families and friends" }
+      - { zh: "贫穷的、残废的、瞎眼的、瘸腿的", en: "The poor, the maimed, the blind and the lame" }
+      - { zh: "城里的官长和富户", en: "The city's officials and wealthy" }
+    answer: 1
+    explain: { zh: "被请的人都推辞，主人就动怒，对仆人说：“快出去，到城里大街小巷，领那贫穷的、残废的、瞎眼的、瘸腿的来”，后来又叫人到路上篱笆那里去请（路 14:21-23）。", en: "All the invited guests made excuses, so the master angrily told his servant to go quickly into the streets and lanes and bring in the poor, maimed, blind and lame, then out to the highways and hedges (Luke 14:21-23)." }
   - q: { zh: "下面哪一个是比喻里客人推辞的理由？", en: "Which of these was one of the guests' excuses in the parable?" }
     options:
-      - { zh: "我买了一块地，必须去看看", en: "I have bought a field, and I must go and see it" }
-      - { zh: "我生病了", en: "I am sick" }
-      - { zh: "路太远了", en: "The road is too far" }
-    answer: 0
-    explain: { zh: "见路加福音 14:18。", en: "See Luke 14:18." }
+      - { zh: "我身体有病，不能赴席", en: "I am sick and cannot come" }
+      - { zh: "我要守安息日，不能出门", en: "I must keep the Sabbath and cannot go out" }
+      - { zh: "我买了一块地，必须去看看", en: "I have bought a field and must go see it" }
+    answer: 2
+    explain: { zh: "比喻里的三个推辞都是平常的事：买了一块地要去看，买了五对牛要去试，刚娶了妻（路 14:18-20）。这些本身不是坏事，却让人错过了主人的筵席。", en: "The three excuses are ordinary: a field to see, five yoke of oxen to try out, a new wife (Luke 14:18-20). None is bad in itself, yet each made the guest miss the master's feast." }
 ---
 
 ## 在法利赛人家里吃饭 | Dinner at a Pharisee's house

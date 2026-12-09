@@ -29,17 +29,17 @@ check:
   - q: { zh: "彼得怎样回答“你们说我是谁？”", en: "How did Peter answer, “Who do you say that I am?”" }
     options:
       - { zh: "你是基督，是永生神的儿子", en: "You are the Christ, the Son of the living God" }
-      - { zh: "你是施洗约翰", en: "You are John the Baptist" }
-      - { zh: "你是以利亚", en: "You are Elijah" }
+      - { zh: "你是施洗约翰复活了", en: "You are John the Baptist risen" }
+      - { zh: "你是那位要来的先知以利亚", en: "You are Elijah, the prophet to come" }
     answer: 0
-    explain: { zh: "见马太福音 16:16。", en: "See Matthew 16:16." }
+    explain: { zh: "耶稣先问人说他是谁，门徒说有人说是施洗约翰，有人说是以利亚。耶稣再问“你们说我是谁？”彼得说：“你是基督，是永生神的儿子”（太 16:13-16）。", en: "Jesus first asked who people said he was; some said John the Baptist, others Elijah. Then he asked, “Who do you say that I am?” Peter said, “You are the Christ, the Son of the living God” (Matthew 16:13-16)." }
   - q: { zh: "耶稣说要跟从他的人当怎样？", en: "What did Jesus say those who want to follow him must do?" }
     options:
-      - { zh: "舍己，背起自己的十字架来跟从他", en: "Deny themselves, take up their cross, and follow him" }
-      - { zh: "先赚得全世界", en: "First gain the whole world" }
-      - { zh: "避开一切苦难", en: "Avoid all suffering" }
-    answer: 0
-    explain: { zh: "见马太福音 16:24。", en: "See Matthew 16:24." }
+      - { zh: "先变卖产业再来跟从他", en: "Sell their property first, then follow" }
+      - { zh: "留在耶路撒冷等候他", en: "Wait for him in Jerusalem" }
+      - { zh: "舍己，背起十字架来跟从他", en: "Deny themselves, take up their cross and follow" }
+    answer: 2
+    explain: { zh: "耶稣刚说自己要受苦被杀，彼得劝他不可，被耶稣责备。接着耶稣说：“若有人要跟从我，就当舍己，背起他的十字架来跟从我”（太 16:24）。跟从他就是走他所走的路。", en: "Jesus had just said he would suffer and be killed, and Peter rebuked him and was rebuked in turn. Then Jesus said, “If anyone desires to come after me, let him deny himself, and take up his cross, and follow me” (Matthew 16:24): to follow him is to walk his road." }
 ---
 
 ## 人说我是谁？ | Who do people say I am?

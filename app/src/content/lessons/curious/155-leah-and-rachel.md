@@ -30,16 +30,16 @@ check:
     options:
       - { zh: "这回我要赞美耶和华", en: "This time I will praise Yahweh" }
       - { zh: "如今我的丈夫必爱我", en: "Now my husband will love me" }
-      - { zh: "神除去了我的羞耻", en: "God has taken away my reproach" }
+      - { zh: "我丈夫必与我联合", en: "My husband will be joined to me" }
     answer: 0
-    explain: { zh: "见创世记 29:35。", en: "See Genesis 29:35." }
+    explain: { zh: "利亚给头三个儿子起名时，都盼望丈夫爱她（创 29:32-34）。到第四个，她说：“这回我要赞美耶和华”，给他起名叫犹大（29:35），不再把盼望放在丈夫的回应上。大卫和耶稣都出自犹大支派。", en: "Naming her first three sons, Leah kept hoping her husband would love her (Genesis 29:32-34). With the fourth she said, “This time I will praise Yahweh,” and named him Judah (29:35), no longer resting her hope on her husband. David and Jesus came from Judah." }
   - q: { zh: "拉结是在什么时候死的？", en: "When did Rachel die?" }
     options:
-      - { zh: "在往以法他的路上生便雅悯的时候", en: "While giving birth to Benjamin on the way to Ephrath" }
-      - { zh: "在拉班家里", en: "In Laban's house" }
-      - { zh: "在埃及见到约瑟以后", en: "After seeing Joseph in Egypt" }
+      - { zh: "在往以法他的路上生便雅悯时", en: "On the road to Ephrath, giving birth to Benjamin" }
+      - { zh: "在拉班家里生约瑟的时候", en: "In Laban's house, giving birth to Joseph" }
+      - { zh: "在伯特利筑坛以前", en: "Before the altar was built at Bethel" }
     answer: 0
-    explain: { zh: "见创世记 35:16-19。", en: "See Genesis 35:16-19." }
+    explain: { zh: "从伯特利起行，离以法他还有一段路程，拉结临产甚是艰难，生下便雅悯就死了，葬在以法他的路旁，以法他就是伯利恒（创 35:16-19）。", en: "Traveling from Bethel, still some distance from Ephrath, Rachel had hard labor, bore Benjamin and died, and was buried on the way to Ephrath, that is, Bethlehem (Genesis 35:16-19)." }
 ---
 
 ## 姐姐和妹妹 | The elder and the younger

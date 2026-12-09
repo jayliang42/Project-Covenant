@@ -30,16 +30,16 @@ check:
     options:
       - { zh: "为人设立的", en: "For people" }
       - { zh: "为祭司设立的", en: "For the priests" }
-      - { zh: "为法利赛人设立的", en: "For the Pharisees" }
+      - { zh: "为圣殿设立的", en: "For the temple" }
     answer: 0
-    explain: { zh: "见马可福音 2:27。", en: "See Mark 2:27." }
+    explain: { zh: "门徒在安息日掐麦穗，法利赛人指责。耶稣说：“安息日是为人设立的，人不是为安息日设立的。所以，人子也是安息日的主”（可 2:27-28）。安息是神给人的礼物，不是压在人身上的重担。", en: "When the disciples plucked grain on the Sabbath, the Pharisees objected. Jesus said, “The Sabbath was made for man, not man for the Sabbath. Therefore the Son of Man is lord even of the Sabbath” (Mark 2:27-28). Rest is God's gift to people, not a burden laid on them." }
   - q: { zh: "耶稣在会堂里问众人，安息日做什么是可以的？", en: "In the synagogue, what did Jesus ask was lawful on the Sabbath?" }
     options:
-      - { zh: "行善行恶，救命害命，哪样是可以的", en: "To do good or to do harm, to save a life or to kill" }
-      - { zh: "可以走多远的路", en: "How far one may walk" }
-      - { zh: "可以吃什么食物", en: "What food may be eaten" }
+      - { zh: "行善行恶，救命害命，哪样可以", en: "To do good or harm, to save life or kill" }
+      - { zh: "医病可不可以等到明天", en: "Whether healing could wait until tomorrow" }
+      - { zh: "会堂里可不可以讨论律法", en: "Whether the law could be debated in synagogue" }
     answer: 0
-    explain: { zh: "见马可福音 3:4。", en: "See Mark 3:4." }
+    explain: { zh: "会堂里有一个枯干一只手的人，众人窥探耶稣会不会在安息日医治他。耶稣问：“在安息日行善行恶，救命害命，哪样是可以的呢？”他们都不作声（可 3:4）。", en: "A man with a withered hand was in the synagogue, and people watched whether Jesus would heal on the Sabbath. He asked, “Is it lawful on the Sabbath day to do good, or to do harm? To save a life, or to kill?” They were silent (Mark 3:4)." }
 ---
 
 ## 安息日原来的意思 | What the Sabbath was for

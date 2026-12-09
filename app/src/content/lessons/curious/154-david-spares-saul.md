@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "大卫在洞里对扫罗做了什么？", en: "What did David do to Saul in the cave?" }
     options:
+      - { zh: "叫扫罗的卫兵把他围住", en: "Had Saul's guards surround him" }
       - { zh: "悄悄割下扫罗外袍的衣襟", en: "Secretly cut off a corner of Saul's robe" }
-      - { zh: "杀了扫罗", en: "Killed Saul" }
-      - { zh: "把扫罗绑起来", en: "Tied Saul up" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 24:4。", en: "See 1 Samuel 24:4." }
+      - { zh: "拿走扫罗的枪和水瓶", en: "Took Saul's spear and water jug" }
+    answer: 1
+    explain: { zh: "扫罗进洞里大解，大卫的人劝他趁机杀扫罗。大卫只悄悄割下扫罗外袍的衣襟，事后还心中自责，说他“在耶和华面前万不敢伸手害他，因他是耶和华的受膏者”（撒上 24:4-6）。拿走枪和水瓶是另一次（26 章）。", en: "Saul entered a cave, and David's men urged him to kill him. David only secretly cut off the corner of Saul's robe, and afterward his heart struck him; he would not lift his hand against Yahweh's anointed (1 Samuel 24:4-6). Taking the spear and jug happened another time (chapter 26)." }
   - q: { zh: "扫罗听了大卫的话以后怎样说？", en: "What did Saul say after hearing David?" }
     options:
-      - { zh: "你比我公义；因为你以善待我，我却以恶待你", en: "You are more righteous than I; you have done good to me, whereas I have done evil to you" }
-      - { zh: "我还要继续追杀你", en: "I will keep hunting you" }
-      - { zh: "你是我的仇敌", en: "You are my enemy" }
+      - { zh: "你比我公义，你以善待我，我却以恶待你", en: "You are more righteous than I; you repaid me good for evil" }
+      - { zh: "我要立你作我的继承人", en: "I will make you my heir" }
+      - { zh: "你若再来，我必杀你", en: "If you come again, I will kill you" }
     answer: 0
-    explain: { zh: "见撒母耳记上 24:17。", en: "See 1 Samuel 24:17." }
+    explain: { zh: "大卫在洞外向扫罗举起衣襟，说他本可以杀王却没有。扫罗放声大哭，说：“你比我公义；因为你以善待我，我却以恶待你”（撒上 24:16-17）。", en: "David held up the robe corner outside the cave and said he could have killed the king but did not. Saul wept aloud and said, “You are more righteous than I; for you have done good to me, whereas I have done evil to you” (1 Samuel 24:16-17)." }
 ---
 
 ## 被追杀的人 | A hunted man

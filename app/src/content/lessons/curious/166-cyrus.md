@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以赛亚书怎样称呼古列？", en: "What does Isaiah call Cyrus?" }
     options:
-      - { zh: "耶和华的牧人和所膏的", en: "Yahweh's shepherd and anointed" }
-      - { zh: "以色列的先知", en: "Israel's prophet" }
-      - { zh: "大卫的儿子", en: "David's son" }
-    answer: 0
-    explain: { zh: "见以赛亚书 44:28；45:1。", en: "See Isaiah 44:28; 45:1." }
+      - { zh: "耶和华的仆人和先知", en: "Yahweh's servant and prophet" }
+      - { zh: "以色列的救赎主", en: "Israel's Redeemer" }
+      - { zh: "耶和华的牧人和受膏者", en: "Yahweh's shepherd and anointed one" }
+    answer: 2
+    explain: { zh: "以赛亚书称这位波斯王为耶和华的“牧人”（赛 44:28），又称他为“受膏的”（赛 45:1），说神要借他使圣殿重建，虽然古列并不认识神（45:4）。神可以使用不认识他的君王成就他的旨意。", en: "Isaiah calls this Persian king Yahweh's “shepherd” (Isaiah 44:28) and “his anointed” (45:1), through whom the temple would be rebuilt, though Cyrus did not know God (45:4). God can use rulers who do not know him to accomplish his purpose." }
   - q: { zh: "古列下诏让犹太人做什么？", en: "What did Cyrus's decree allow the Jews to do?" }
     options:
-      - { zh: "回耶路撒冷重建耶和华的殿", en: "Return to Jerusalem and rebuild Yahweh's house" }
-      - { zh: "在巴比伦建一座新城", en: "Build a new city in Babylon" }
-      - { zh: "去埃及做生意", en: "Go to Egypt to trade" }
-    answer: 0
-    explain: { zh: "见以斯拉记 1:2-3。", en: "See Ezra 1:2-3." }
+      - { zh: "把圣殿器皿留在波斯", en: "Leave the temple vessels in Persia" }
+      - { zh: "回耶路撒冷重建耶和华的殿", en: "Return to Jerusalem and rebuild Yahweh's temple" }
+      - { zh: "在巴比伦为神建一座殿", en: "Build a temple to God in Babylon" }
+    answer: 1
+    explain: { zh: "古列元年，他下诏说，耶和华天上的神吩咐他在耶路撒冷建造殿宇，凡神的子民都可以上去重建（拉 1:1-3），还把尼布甲尼撒掠去的圣殿器皿交还他们（1:7-8）。", en: "In his first year Cyrus decreed that the God of heaven had charged him to build a house in Jerusalem, and any of God's people could go up and build it (Ezra 1:1-3); he also returned the temple vessels Nebuchadnezzar had taken (1:7-8)." }
 ---
 
 ## 七十年满了 | When seventy years are complete

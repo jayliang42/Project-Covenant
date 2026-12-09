@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣对西门和安得烈说了什么？", en: "What did Jesus say to Simon and Andrew?" }
     options:
-      - { zh: "来跟从我，我要叫你们得人如得鱼一样", en: "Come after me, and I will make you into fishers for men" }
-      - { zh: "你们要多打一些鱼", en: "Catch more fish" }
-      - { zh: "回家去吧", en: "Go home" }
-    answer: 0
-    explain: { zh: "见马可福音 1:17。", en: "See Mark 1:17." }
+      - { zh: "你们回去补网，明天再来", en: "Go mend your nets and come tomorrow" }
+      - { zh: "来跟从我，我要叫你们得人如得鱼", en: "Come after me, and I will make you fishers of men" }
+      - { zh: "你们把网撒在船的右边", en: "Cast your net on the right side of the boat" }
+    answer: 1
+    explain: { zh: "耶稣在加利利海边看见西门和安得烈撒网，说：“来跟从我，我要叫你们得人如得鱼一样”，他们就立刻舍了网跟从他（可 1:17-18）。“撒在船的右边”是复活后在提比哩亚海边的事（约 21:6）。", en: "By the Sea of Galilee Jesus saw Simon and Andrew casting a net and said, “Come after me, and I will make you into fishers for men,” and immediately they left their nets and followed (Mark 1:17-18). “Cast on the right side” is after the resurrection (John 21:6)." }
   - q: { zh: "众人都找耶稣的时候，耶稣说要做什么？", en: "When everyone was looking for Jesus, what did he say he would do?" }
     options:
+      - { zh: "回拿撒勒探望家人", en: "Go back to Nazareth to see his family" }
       - { zh: "往邻近的乡村去传道", en: "Go to the nearby towns to preach" }
-      - { zh: "留在迦百农，让众人来找他", en: "Stay in Capernaum and let the crowds come" }
-      - { zh: "回拿撒勒休息", en: "Return to Nazareth to rest" }
-    answer: 0
-    explain: { zh: "见马可福音 1:38。", en: "See Mark 1:38." }
+      - { zh: "留在迦百农继续医病", en: "Stay in Capernaum to keep healing" }
+    answer: 1
+    explain: { zh: "天未亮，耶稣到旷野去祷告。门徒找到他说“众人都找你”，耶稣说：“我们可以往别处去，到邻近的乡村，我也好在那里传道，因为我是为这事出来的”（可 1:35-38）。他没有被众人的需要牵着走。", en: "Before dawn Jesus went to a deserted place to pray. When the disciples said everyone was looking for him, he said, “Let’s go elsewhere into the next towns, that I may preach there also, because I came out for this reason” (Mark 1:35-38). The crowd's demands did not set his course." }
 ---
 
 ## 海边的呼召 | A call by the sea

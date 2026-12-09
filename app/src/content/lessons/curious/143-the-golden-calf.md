@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "百姓给金牛犊起了什么称呼？", en: "What did the people call the golden calf?" }
     options:
+      - { zh: "摩西在山上见到的神", en: "The god Moses met on the mountain" }
+      - { zh: "埃及人拜的神", en: "The god of the Egyptians" }
       - { zh: "领他们出埃及地的神", en: "The god who brought them out of Egypt" }
-      - { zh: "摩西的像", en: "An image of Moses" }
-      - { zh: "西奈山的守护者", en: "The guardian of Sinai" }
-    answer: 0
-    explain: { zh: "见出埃及记 32:4。", en: "See Exodus 32:4." }
+    answer: 2
+    explain: { zh: "亚伦用金耳环铸了牛犊，百姓说：“以色列啊，这是领你出埃及地的神”（出 32:4）。他们没有说要换一个神，却想用看得见的形像来代表耶和华，这正违背了第二条诫命。", en: "Aaron cast a calf from gold earrings, and the people said, “These are your gods, Israel, which brought you up out of the land of Egypt” (Exodus 32:4). They did not claim a new god; they wanted a visible image to represent Yahweh, breaking the second commandment." }
   - q: { zh: "神在摩西面前宣告自己是怎样的神？", en: "How did God describe himself before Moses?" }
     options:
-      - { zh: "有怜悯有恩典，不轻易发怒，有丰盛的慈爱和诚实", en: "Merciful and gracious, slow to anger, abundant in loving kindness and truth" }
-      - { zh: "只会发怒，不会赦免", en: "Only angry, never forgiving" }
-      - { zh: "不在乎人做什么", en: "Indifferent to what people do" }
-    answer: 0
-    explain: { zh: "见出埃及记 34:6-7。", en: "See Exodus 34:6-7." }
+      - { zh: "吞灭的火，必不放过罪人", en: "A consuming fire who spares no sinner" }
+      - { zh: "有怜悯有恩典，不轻易发怒", en: "Merciful and gracious, slow to anger" }
+      - { zh: "忌邪的神，必追讨罪到四代", en: "A jealous God visiting sin to the fourth generation" }
+    answer: 1
+    explain: { zh: "金牛犊事件以后，神在摩西面前宣告：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实”（出 34:6）。他也说必不以有罪的为无罪，可是恩典放在最前面。", en: "After the golden calf, God proclaimed before Moses, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth” (Exodus 34:6). He also said he would not clear the guilty; mercy comes first." }
 ---
 
 ## 等不及的百姓 | A people who could not wait

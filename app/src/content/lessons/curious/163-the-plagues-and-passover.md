@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "第一次听到摩西的要求时，法老怎样回答？", en: "How did Pharaoh first answer Moses' request?" }
     options:
-      - { zh: "“耶和华是谁，使我听他的话？”", en: "“Who is Yahweh, that I should listen to his voice?”" }
-      - { zh: "“你们马上可以走。”", en: "“You may go at once.”" }
-      - { zh: "“我也要敬拜耶和华。”", en: "“I will also worship Yahweh.”" }
-    answer: 0
-    explain: { zh: "见出埃及记 5:2。", en: "See Exodus 5:2." }
+      - { zh: "你们可以去，但要留下牲畜", en: "You may go, but leave your livestock" }
+      - { zh: "你们可以在埃及地献祭", en: "You may sacrifice here in Egypt" }
+      - { zh: "耶和华是谁，使我听他的话？", en: "Who is Yahweh, that I should listen to him?" }
+    answer: 2
+    explain: { zh: "摩西和亚伦第一次见法老，法老说：“耶和华是谁，使我听他的话，容以色列人去呢？我不认识耶和华，也不容以色列人去”（出 5:2），反而加重了百姓的劳役。“留下牲畜”和“在埃及献祭”是后来灾殃中法老的讨价还价（8:25; 10:24）。", en: "At their first meeting Pharaoh said, “Who is Yahweh, that I should listen to his voice to let Israel go? I don’t know Yahweh” (Exodus 5:2), and made their labor harder. Sacrificing in Egypt and leaving the livestock were his later bargains during the plagues (8:25; 10:24)." }
   - q: { zh: "逾越节那夜，以色列人把什么涂在门框上？", en: "On the night of the Passover, what did the Israelites put on their doorframes?" }
     options:
-      - { zh: "羔羊的血", en: "The blood of a lamb" }
       - { zh: "橄榄油", en: "Olive oil" }
-      - { zh: "清水", en: "Clean water" }
-    answer: 0
-    explain: { zh: "见出埃及记 12:7, 13。", en: "See Exodus 12:7, 13." }
+      - { zh: "羔羊的血", en: "The lamb's blood" }
+      - { zh: "牛犊的血", en: "A calf's blood" }
+    answer: 1
+    explain: { zh: "各家要宰一只无残疾的羊羔，把血涂在门框和门楣上。神说：“我一见这血，就越过你们去”（出 12:7, 13）。新约称基督是“我们逾越节的羔羊”（林前 5:7）。", en: "Each household killed an unblemished lamb and put its blood on the doorposts and lintel. God said, “When I see the blood, I will pass over you” (Exodus 12:7, 13). The New Testament calls Christ “our Passover” lamb (1 Corinthians 5:7)." }
 ---
 
 ## “耶和华是谁？” | “Who is Yahweh?”

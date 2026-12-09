@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "十二个探子回来以后，哪两个人劝百姓不要怕？", en: "After the twelve spies returned, which two urged the people not to be afraid?" }
     options:
+      - { zh: "迦勒和非尼哈", en: "Caleb and Phinehas" }
+      - { zh: "约书亚和户珥", en: "Joshua and Hur" }
       - { zh: "约书亚和迦勒", en: "Joshua and Caleb" }
-      - { zh: "摩西和亚伦", en: "Moses and Aaron" }
-      - { zh: "基甸和参孙", en: "Gideon and Samson" }
-    answer: 0
-    explain: { zh: "见民数记 14:6-9。", en: "See Numbers 14:6-9." }
+    answer: 2
+    explain: { zh: "十个探子散布那地的恶信，只有约书亚和迦勒撕裂衣服，说那地极美，“但你们不可背叛耶和华，也不要怕那地的居民”（民 14:6-9）。他们是出埃及那一代人中仅有的两个进了迦南的人。", en: "Ten spies spread a bad report; only Joshua and Caleb tore their clothes and said the land was good, and urged the people not to rebel against Yahweh or fear its inhabitants (Numbers 14:6-9). They were the only two of that generation to enter Canaan." }
   - q: { zh: "约书亚晚年对百姓说了什么？", en: "What did Joshua say to the people in his old age?" }
     options:
       - { zh: "至于我和我家，我们必定事奉耶和华", en: "As for me and my house, we will serve Yahweh" }
-      - { zh: "你们可以随意拜别的神", en: "You may worship any god you like" }
-      - { zh: "我们回埃及去吧", en: "Let us go back to Egypt" }
+      - { zh: "你们要刚强壮胆，不要惧怕", en: "Be strong and courageous; don't be afraid" }
+      - { zh: "耶和华已将这地赐给你们", en: "Yahweh has given you this land" }
     answer: 0
-    explain: { zh: "见约书亚记 24:15。", en: "See Joshua 24:15." }
+    explain: { zh: "约书亚晚年召集各支派，叫他们选择要事奉的神，说：“至于我和我家，我们必定事奉耶和华”（书 24:15）。“刚强壮胆”是神在约书亚刚接任时对他说的话（书 1:6-9）。", en: "In old age Joshua gathered the tribes and told them to choose whom they would serve: “but as for me and my house, we will serve Yahweh” (Joshua 24:15). “Be strong and courageous” is what God told Joshua when he first took leadership (Joshua 1:6-9)." }
 ---
 
 ## 摩西的帮手 | Moses' assistant

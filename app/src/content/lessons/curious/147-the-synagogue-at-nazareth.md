@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣在拿撒勒的会堂里念了哪一卷先知书？", en: "Which prophet's book did Jesus read in the synagogue at Nazareth?" }
     options:
-      - { zh: "以赛亚书", en: "Isaiah" }
       - { zh: "耶利米书", en: "Jeremiah" }
-      - { zh: "约拿书", en: "Jonah" }
-    answer: 0
-    explain: { zh: "见路加福音 4:17。", en: "See Luke 4:17." }
+      - { zh: "撒迦利亚书", en: "Zechariah" }
+      - { zh: "以赛亚书", en: "Isaiah" }
+    answer: 2
+    explain: { zh: "有人把以赛亚书交给耶稣，他打开找到一处写着：“主的灵在我身上，因为他用膏膏我，叫我传福音给贫穷的人”（路 4:17-18），出自以赛亚书 61 章。", en: "The scroll of Isaiah was handed to Jesus, and he found the place where it was written, “The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor” (Luke 4:17-18), from Isaiah 61." }
   - q: { zh: "耶稣念完以后说了什么？", en: "What did Jesus say after reading?" }
     options:
-      - { zh: "今天这经应验在你们耳中了", en: "Today, this Scripture has been fulfilled in your hearing" }
-      - { zh: "这段经文很难懂", en: "This passage is hard to understand" }
-      - { zh: "这是很久以后的事", en: "This will happen long in the future" }
-    answer: 0
-    explain: { zh: "见路加福音 4:21。", en: "See Luke 4:21." }
+      - { zh: "这经要在末日才应验", en: "This will be fulfilled at the end of days" }
+      - { zh: "这是先知对被掳的人说的", en: "This was said to the exiles" }
+      - { zh: "今天这经应验在你们耳中了", en: "Today this Scripture is fulfilled in your hearing" }
+    answer: 2
+    explain: { zh: "耶稣把书卷起来坐下，众人都定睛看他，他说：“今天这经应验在你们耳中了”（路 4:21）。他宣告以赛亚所说受膏者的工作，就从他开始。", en: "Jesus rolled up the scroll and sat down, with all eyes on him, and said, “Today, this Scripture has been fulfilled in your hearing” (Luke 4:21). He announced that the anointed one's work in Isaiah begins with him." }
 ---
 
 ## 回到长大的地方 | Back to the town where he grew up

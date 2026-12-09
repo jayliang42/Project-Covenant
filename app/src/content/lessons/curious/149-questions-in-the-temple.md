@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣看了银钱以后问了什么？", en: "What did Jesus ask after looking at the coin?" }
     options:
-      - { zh: "这像和这号是谁的？", en: "Whose is this image and inscription?" }
-      - { zh: "这钱值多少？", en: "How much is this worth?" }
-      - { zh: "这钱是谁铸的？", en: "Who minted this coin?" }
-    answer: 0
-    explain: { zh: "见马可福音 12:16。", en: "See Mark 12:16." }
+      - { zh: "这钱是在哪里铸的？", en: "Where was this coin minted?" }
+      - { zh: "你们每年纳多少税？", en: "How much tax do you pay each year?" }
+      - { zh: "这像和这号是谁的？", en: "Whose image and inscription is this?" }
+    answer: 2
+    explain: { zh: "法利赛人和希律党人问该不该纳税给凯撒，想抓住他的把柄。耶稣叫他们拿一个银钱来，问：“这像和这号是谁的？”他们说是凯撒的，耶稣说：“凯撒的物当归给凯撒，神的物当归给神”（可 12:15-17）。", en: "Pharisees and Herodians asked whether to pay taxes to Caesar, hoping to trap him. Jesus asked for a denarius and said, “Whose is this image and inscription?” They said Caesar's, and he said, “Render to Caesar the things that are Caesar’s, and to God the things that are God’s” (Mark 12:15-17)." }
   - q: { zh: "耶稣对那个文士说了什么？", en: "What did Jesus say to the scribe?" }
     options:
+      - { zh: "你已经进了神的国", en: "You are already in God's Kingdom" }
+      - { zh: "你要先去变卖产业", en: "First go and sell your possessions" }
       - { zh: "你离神的国不远了", en: "You are not far from God's Kingdom" }
-      - { zh: "你已经在神的国里了", en: "You are already in God's Kingdom" }
-      - { zh: "你离神的国很远", en: "You are far from God's Kingdom" }
-    answer: 0
-    explain: { zh: "见马可福音 12:34。", en: "See Mark 12:34." }
+    answer: 2
+    explain: { zh: "一个文士问哪一条诫命是第一，耶稣答爱神、爱人。文士说这比一切燔祭和各样祭祀好得多，耶稣见他答得有智慧，就说：“你离神的国不远了”（可 12:32-34）。", en: "A scribe asked which commandment is first; Jesus answered love of God and neighbor. The scribe said this is more than all burnt offerings and sacrifices, and Jesus, seeing he answered wisely, said, “You are not far from God’s Kingdom” (Mark 12:32-34)." }
 ---
 
 ## 在圣殿里的那几天 | Those days in the temple

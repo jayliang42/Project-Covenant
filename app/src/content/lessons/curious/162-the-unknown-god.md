@@ -29,17 +29,17 @@ check:
   - q: { zh: "保罗在雅典看见的那座坛上写着什么？", en: "What was written on the altar Paul saw in Athens?" }
     options:
       - { zh: "未识之神", en: "To an unknown god" }
-      - { zh: "宙斯之坛", en: "Altar of Zeus" }
-      - { zh: "雅典的守护神", en: "Guardian of Athens" }
+      - { zh: "给万神之父", en: "To the father of all gods" }
+      - { zh: "给雅典的守护者", en: "To Athens' guardian" }
     answer: 0
-    explain: { zh: "见使徒行传 17:23。", en: "See Acts 17:23." }
+    explain: { zh: "保罗在雅典的亚略巴古说，他游行观看时，遇见一座坛，上面写着“未识之神”，“你们所不认识而敬拜的，我现在告诉你们”（徒 17:23）。他从雅典人自己的文化出发，讲创造天地的神。", en: "At the Areopagus Paul said that walking around he found an altar inscribed “to an unknown god,” and “What therefore you worship in ignorance, I announce to you” (Acts 17:23). He began from Athenian culture to speak of the God who made the world." }
   - q: { zh: "众人听到哪一件事的时候，有人开始讥诮保罗？", en: "When the crowd heard about what, did some begin to mock Paul?" }
     options:
+      - { zh: "神造了世界和万物", en: "God made the world and everything" }
+      - { zh: "神不住人手所造的殿", en: "God does not live in temples made by hands" }
       - { zh: "从死里复活", en: "The resurrection of the dead" }
-      - { zh: "神创造万物", en: "God creating all things" }
-      - { zh: "神不住人手所造的殿", en: "God not living in temples made by hands" }
-    answer: 0
-    explain: { zh: "见使徒行传 17:32。", en: "See Acts 17:32." }
+    answer: 2
+    explain: { zh: "保罗讲到神借着他从死里复活的人审判天下，“众人听见从死里复活的话，就有讥诮他的”，也有人说要再听，有几个人信了（徒 17:31-34）。希腊哲学多半看轻身体，复活的观念让他们难以接受。", en: "Paul spoke of God judging the world by the man he raised from the dead; when they heard of the resurrection, some mocked, others wanted to hear more, and a few believed (Acts 17:31-34). Greek philosophy often disdained the body, so resurrection was hard for them to accept." }
 ---
 
 ## 满城都是偶像 | A city full of idols

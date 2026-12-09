@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶弗他为什么被兄弟赶出家门？", en: "Why did Jephthah's brothers drive him out?" }
     options:
+      - { zh: "因为他杀了自己的兄弟", en: "Because he had killed a brother" }
+      - { zh: "因为他投靠了亚扪人", en: "Because he had sided with Ammon" }
       - { zh: "因为他是妓女的儿子", en: "Because he was the son of a prostitute" }
-      - { zh: "因为他偷了家里的钱", en: "Because he stole the family's money" }
-      - { zh: "因为他拜了别的神", en: "Because he worshiped other gods" }
-    answer: 0
-    explain: { zh: "见士师记 11:1-2。", en: "See Judges 11:1-2." }
+    answer: 2
+    explain: { zh: "耶弗他是基列人，是妓女的儿子。他父亲的妻子也生了几个儿子，他们长大了，就赶出耶弗他，说他不可在他们父家承受产业（士 11:1-2）。后来基列的长老打仗时又来求他回去。", en: "Jephthah of Gilead was the son of a prostitute. His father's wife's sons drove him out, saying he would not inherit in their father's house (Judges 11:1-2). Later Gilead's elders begged him to return when war came." }
   - q: { zh: "士师记怎样描写那个时代？", en: "How does Judges describe that era?" }
     options:
-      - { zh: "以色列中没有王，各人任意而行", en: "There was no king in Israel; everyone did what was right in his own eyes" }
-      - { zh: "人人都敬畏神，遵守律法", en: "Everyone feared God and kept the law" }
-      - { zh: "以色列在所罗门治下太平", en: "Israel was at peace under Solomon" }
-    answer: 0
-    explain: { zh: "见士师记 21:25。", en: "See Judges 21:25." }
+      - { zh: "百姓敬畏神，太平四十年", en: "The people feared God and had peace forty years" }
+      - { zh: "先知天天在城门口教导", en: "Prophets taught daily at the city gates" }
+      - { zh: "没有王，各人任意而行", en: "No king, and everyone did what was right in his own eyes" }
+    answer: 2
+    explain: { zh: "士师记的结尾说：“那时，以色列中没有王，各人任意而行”（士 21:25）。全书一再出现百姓离开神、受欺压、呼求、得拯救、又离开的循环，后来的士师像耶弗他、参孙，本身也带着很多问题。", en: "Judges ends: “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25). The book repeats the cycle of turning away, oppression, crying out, rescue and relapse, and later judges such as Jephthah and Samson were themselves seriously flawed." }
 ---
 
 ## 被赶出家门的人 | The one driven from home

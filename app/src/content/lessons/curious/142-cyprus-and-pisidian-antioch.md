@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "在塞浦路斯，谁请巴拿巴和扫罗去，要听神的道？", en: "On Cyprus, who summoned Barnabas and Saul to hear God's word?" }
     options:
+      - { zh: "巴拿巴的亲戚马可", en: "Barnabas' cousin Mark" }
       - { zh: "方伯士求·保罗", en: "The proconsul Sergius Paulus" }
       - { zh: "行法术的以吕马", en: "Elymas the sorcerer" }
-      - { zh: "管会堂的人", en: "The synagogue rulers" }
-    answer: 0
-    explain: { zh: "见使徒行传 13:7。", en: "See Acts 13:7." }
+    answer: 1
+    explain: { zh: "在塞浦路斯的帕弗，方伯士求·保罗是个通达人，请巴拿巴和扫罗来要听神的道；行法术的以吕马却敌挡他们（徒 13:7-8）。方伯看见以吕马瞎了眼，就信了主。", en: "At Paphos on Cyprus the proconsul Sergius Paulus, an intelligent man, summoned Barnabas and Saul to hear God's word, while Elymas the sorcerer opposed them (Acts 13:7-8). When Elymas was struck blind, the proconsul believed." }
   - q: { zh: "保罗在彼西底的安提阿传讲什么？", en: "What did Paul proclaim in Pisidian Antioch?" }
     options:
-      - { zh: "赦罪的道，信靠耶稣的人都得称义", en: "Forgiveness of sins, and that everyone who believes is justified" }
-      - { zh: "人要先守全律法才能得救", en: "People must keep the whole law first to be saved" }
-      - { zh: "罗马皇帝是神", en: "The Roman emperor is a god" }
-    answer: 0
-    explain: { zh: "见使徒行传 13:38-39。", en: "See Acts 13:38-39." }
+      - { zh: "弥赛亚要在安提阿作王", en: "The Messiah would reign in Antioch" }
+      - { zh: "赦罪的道，信靠耶稣的都得称义", en: "Forgiveness of sins; all who believe are justified" }
+      - { zh: "外邦人要先受割礼才能得救", en: "Gentiles must be circumcised to be saved" }
+    answer: 1
+    explain: { zh: "保罗从以色列的历史讲到大卫的后裔耶稣，说：“赦罪的道是由这人传给你们的”，信靠他的人在一切不能靠摩西律法称义的事上都得称义了（徒 13:38-39）。", en: "Paul traced Israel's history to Jesus, David's descendant, and said forgiveness of sins is proclaimed through him, and everyone who believes is justified from all things from which the law of Moses could not justify (Acts 13:38-39)." }
 ---
 
 ## 被圣灵差遣 | Sent by the Holy Spirit

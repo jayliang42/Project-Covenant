@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗请腓利门怎样接待阿尼西谋？", en: "How did Paul ask Philemon to receive Onesimus?" }
     options:
-      - { zh: "不再是奴仆，乃是亲爱的兄弟", en: "No longer as a slave, but as a beloved brother" }
-      - { zh: "加倍处罚他", en: "Punish him twice as hard" }
-      - { zh: "把他卖给别人", en: "Sell him to someone else" }
-    answer: 0
-    explain: { zh: "见腓利门书 1:16。", en: "See Philemon 1:16." }
+      - { zh: "当作需要管教的仆人", en: "As a servant needing discipline" }
+      - { zh: "当作保罗的私人助手", en: "As Paul's personal assistant" }
+      - { zh: "当作亲爱的兄弟", en: "As a beloved brother" }
+    answer: 2
+    explain: { zh: "保罗请腓利门收留阿尼西谋，“不再是奴仆，乃是高过奴仆，是亲爱的兄弟”（门 16），又说他若欠了什么，都归在保罗的账上（门 18）。福音改变了主人和仆人之间的关系。", en: "Paul asked Philemon to receive Onesimus “no longer as a slave, but more than a slave, a beloved brother” (Philemon 16), and said any debt should be charged to Paul (Philemon 18). The gospel reshaped the relationship of master and slave." }
   - q: { zh: "“阿尼西谋”这个名字是什么意思？", en: "What does the name “Onesimus” mean?" }
     options:
+      - { zh: "被释放的人", en: "Freed one" }
+      - { zh: "受欢迎的人", en: "Welcome one" }
       - { zh: "有益处", en: "Useful" }
-      - { zh: "逃跑的人", en: "Runaway" }
-      - { zh: "有力量", en: "Strong" }
-    answer: 0
-    explain: { zh: "见腓利门书 1:10-11 和合本的小注。", en: "See Philemon 1:10-11 and the note in the Chinese Union Version." }
+    answer: 2
+    explain: { zh: "阿尼西谋的名字意思是“有益处”。保罗用这个名字说双关语：“他从前与你没有益处，但如今与你我都有益处”（门 11）。和合本在这里加了小注说明这个意思。", en: "Onesimus means “useful.” Paul plays on the name: “who once was useless to you, but now is useful to you and to me” (Philemon 11). The Chinese Union Version adds a note explaining it." }
 ---
 
 ## 一封写给家庭教会的信 | A letter to a house church

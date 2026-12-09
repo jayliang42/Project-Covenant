@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "犹大为多少钱把耶稣交给祭司长？", en: "For how much did Judas hand Jesus over to the chief priests?" }
     options:
+      - { zh: "二十块钱", en: "Twenty pieces of silver" }
+      - { zh: "三百块钱", en: "Three hundred pieces" }
       - { zh: "三十块钱", en: "Thirty pieces of silver" }
-      - { zh: "三百两银子", en: "Three hundred denarii" }
-      - { zh: "一钱银子", en: "One denarius" }
-    answer: 0
-    explain: { zh: "见马太福音 26:15。", en: "See Matthew 26:15." }
+    answer: 2
+    explain: { zh: "犹大问祭司长：“我把他交给你们，你们愿意给我多少钱？”他们就给了他三十块钱（太 26:15）。马太说这应验了撒迦利亚书 11:12-13 的话。二十块钱是约瑟被卖的价钱，三百钱是那瓶香膏的价值。", en: "Judas asked the chief priests what they would give him, and they weighed out thirty pieces of silver (Matthew 26:15), which Matthew connects with Zechariah 11:12-13. Twenty pieces was Joseph's price; three hundred denarii the value of the perfume." }
   - q: { zh: "彼得三次不认主以后做了什么？", en: "What did Peter do after denying Jesus three times?" }
     options:
-      - { zh: "出去痛哭", en: "He went out and wept bitterly" }
-      - { zh: "去见祭司长要钱", en: "He went to the chief priests for money" }
-      - { zh: "离开耶路撒冷再也不回来", en: "He left Jerusalem for good" }
+      - { zh: "出去痛哭", en: "Went out and wept bitterly" }
+      - { zh: "去找祭司长退回银钱", en: "Went to return money to the priests" }
+      - { zh: "跑到坟墓去等", en: "Ran to wait at the tomb" }
     answer: 0
-    explain: { zh: "见路加福音 22:62。", en: "See Luke 22:62." }
+    explain: { zh: "鸡叫以后，主转过身来看彼得，彼得想起主的话，“就出去痛哭”（路 22:61-62）。犹大后悔以后把钱丢在殿里（太 27:3-5），两人都失败了，结局却不同：彼得后来被挽回。", en: "After the rooster crowed, the Lord turned and looked at Peter, and Peter remembered and “went out, and wept bitterly” (Luke 22:61-62). Judas, in remorse, threw the money into the temple (Matthew 27:3-5). Both failed, but Peter was later restored." }
 ---
 
 ## 十二个人中的一个 | One of the Twelve

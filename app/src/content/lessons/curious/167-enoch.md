@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "创世记 5 章说以诺怎样了？", en: "What does Genesis 5 say happened to Enoch?" }
     options:
+      - { zh: "他造了一座城，叫以诺城", en: "He built a city named Enoch" }
       - { zh: "他与神同行，神将他取去", en: "He walked with God, and God took him" }
-      - { zh: "他活了九百多岁才死", en: "He lived more than nine hundred years and died" }
-      - { zh: "他建了一座城", en: "He built a city" }
-    answer: 0
-    explain: { zh: "见创世记 5:24。", en: "See Genesis 5:24." }
+      - { zh: "他活到九百六十九岁才死", en: "He lived to nine hundred sixty-nine" }
+    answer: 1
+    explain: { zh: "创世记 5 章的家谱一再说“就死了”，只有以诺例外：“以诺与神同行，神将他取去，他就不在世了”（创 5:24）。活到九百六十九岁的是他儿子玛土撒拉；以诺城是该隐为儿子以诺建的（4:17），那是另一个以诺。", en: "The genealogy of Genesis 5 keeps saying “then he died,” except for Enoch: “Enoch walked with God, and he was not found, for God took him” (Genesis 5:24). His son Methuselah lived 969 years; the city of Enoch was built by Cain for a different Enoch, his son (4:17)." }
   - q: { zh: "希伯来书说，人没有什么就不能得神的喜悦？", en: "According to Hebrews, without what is it impossible to please God?" }
     options:
       - { zh: "信", en: "Faith" }
-      - { zh: "钱", en: "Money" }
-      - { zh: "长寿", en: "Long life" }
+      - { zh: "义行", en: "Righteous deeds" }
+      - { zh: "献祭", en: "Sacrifice" }
     answer: 0
-    explain: { zh: "见希伯来书 11:6。", en: "See Hebrews 11:6." }
+    explain: { zh: "希伯来书 11:5-6 讲到以诺被接去以前已经得了神喜悦他的明证，接着说：“人非有信，就不能得神的喜悦”，因为到神面前来的人必须信有神，且信他赏赐那寻求他的人。", en: "Hebrews 11:5-6 says Enoch was commended as pleasing God, then: “Without faith it is impossible to be well pleasing to him,” for whoever comes to God must believe that he exists and rewards those who seek him." }
 ---
 
 ## 一长串“就死了” | A long list of “then he died”
