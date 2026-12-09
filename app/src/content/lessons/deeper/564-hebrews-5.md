@@ -79,7 +79,7 @@ check:
 ## 流泪祷告 | Prayers with tears
 
 “基督在肉体的时候，既大声哀哭，流泪祷告，恳求那能救他免死的主，就因他的虔诚蒙了应允”（来 5:7）。这很可能指客西马尼园，福音书记着他在那里忧伤得几乎要死（可 14:34），汗珠如大血点（路 22:44）。<br>
-“He, in the days of his flesh, having offered up prayers and petitions with strong crying and tears to him who was able to save him from death, and having been heard for his godly fear” (Hebrews 5:7). This very likely refers to Gethsemane, where the Gospels record his deep anguish (Mark 14:34) and sweat like drops of blood (Luke 22:44).
+“He, in the days of his flesh, having offered up prayers and petitions with strong crying and tears to him who was able to save him from death, and having been heard for his godly fear” (Hebrews 5:7). This probably refers to Gethsemane, where the Gospels record his deep anguish (Mark 14:34) and sweat like drops of blood (Luke 22:44).
 
 他求免死，却死了。作者仍说他“蒙了应允”。许多解经者认为，应允在复活里：神没有让他免去死，却救他脱离死的权势。也有人认为，他在客西马尼最后求的是“只要从你的意思”，这个祷告得到了应允。两种读法都显出一位和人一样经历恐惧和痛苦的大祭司。<br>
 He prayed to be spared death, and died. The writer still says he “was heard.” Many interpreters see the answer in the resurrection: God did not spare him from dying; he delivered him out of death's power. Others note that his final prayer in Gethsemane was “not what I desire, but what you desire,” and that prayer was granted. Either way, we see a high priest who knew fear and pain as people do.

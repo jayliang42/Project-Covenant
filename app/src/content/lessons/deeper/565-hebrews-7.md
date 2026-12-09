@@ -92,7 +92,7 @@ Jesus came from Judah, “about which tribe Moses spoke nothing concerning pries
 ## 拯救到底 | To the uttermost
 
 “那些成为祭司的，数目本来多，是因为有死阻隔，不能长久”（来 7:23）。大祭司一个接一个地死去。“这位既是永远常存的，他祭司的职任就长久不更换。凡靠着他进到神面前的人，他都能拯救到底；因为他是长远活着，替他们祈求”（来 7:24-25）。“到底”可以指时间上直到最后，也可以指程度上完完全全，两层意思都在。<br>
-“Many, indeed, have been made priests, because they are hindered from continuing by death” (Hebrews 7:23). High priest followed high priest to the grave. “But he, because he lives forever, has his priesthood unchangeable. Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them” (Hebrews 7:24-25). “To the uttermost” can mean to the very end in time or completely in extent; both senses are present.
+“Many, indeed, have been made priests, because they are hindered from continuing by death” (Hebrews 7:23). High priest followed high priest to the grave. “But he, because he lives forever, has his priesthood unchangeable. Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them” (Hebrews 7:24-25). “To the uttermost” can mean to the end in time or completely in extent; both senses are present.
 
 最后作者说出最大的分别：旧的大祭司“每日必须先为自己的罪，后为百姓的罪献祭；因为他只一次将自己献上，就把这事成全了”（来 7:27）。他是祭司，也是祭物。下一课接着读希伯来书。<br>
 Finally the writer states the greatest difference: the old high priests had “to offer up sacrifices daily, first for his own sins, and then for the sins of the people. For he did this once for all, when he offered up himself” (Hebrews 7:27). He is both the priest and the sacrifice. The next lesson reads on in Hebrews.
