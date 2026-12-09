@@ -46,6 +46,10 @@ check:
     answer: 2
     explain: { zh: "伊拉斯谟从 1522 年起把它加进他编的希腊文新约，所以钦定本有这段话。三位一体的教导不依赖这一处经文。", en: "Erasmus added it to his Greek New Testament from 1522, which is why the King James Version has it. The doctrine of the Trinity does not depend on this verse." }
 sources:
+  - label: { zh: "Lincoln H. Blumell，“新约的经文”，载《钦定本圣经与复兴》（杨百翰大学宗教研究中心，2011）", en: "Lincoln H. Blumell, “The Text of the New Testament,” in The King James Bible and the Restoration (BYU Religious Studies Center, 2011)" }
+    url: "https://rsc.byu.edu/king-james-bible-restoration/text-new-testament"
+    kind: reference
+    supports: { zh: "伊拉斯谟头两版没有这段话，1522 年第三版才加入", en: "Erasmus left the words out of his first two editions and added them in his third edition of 1522" }
   - label: { zh: "约翰一书（维基百科）", en: "First Epistle of John (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/First_Epistle_of_John"
 ---

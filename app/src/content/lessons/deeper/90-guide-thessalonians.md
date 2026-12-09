@@ -46,6 +46,10 @@ check:
     answer: 1
     explain: { zh: "经文说的是“不肯”做工的人，不是不能做工的人。保罗自己也“昼夜做工”，免得叫人受累（帖前 2:9）。", en: "The verse speaks of those “not willing” to work, not those unable to. Paul himself worked “night and day” so as not to burden anyone (1 Thessalonians 2:9)." }
 sources:
+  - label: { zh: "Paul Foster，《谁写了帖撒罗尼迦后书？》，《新约研究期刊》2012", en: "Paul Foster, “Who Wrote 2 Thessalonians? A Fresh Look at an Old Problem,” Journal for the Study of the New Testament, 2012" }
+    url: "https://core.ac.uk/download/28969348.pdf"
+    kind: reference
+    supports: { zh: "附录：2011 年英国新约学会调查，111 人中 63 人认为是保罗写的，13 人反对，35 人不确定", en: "Appendix: the 2011 British New Testament Conference survey, 63 of 111 for Pauline authorship, 13 against, 35 uncertain" }
   - label: { zh: "帖撒罗尼迦前书（维基百科）", en: "First Epistle to the Thessalonians (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians"
   - label: { zh: "帖撒罗尼迦后书（维基百科）", en: "Second Epistle to the Thessalonians (Wikipedia)" }

@@ -50,6 +50,10 @@ further:
     path: Bible_Timeline/分裂王国至归回_帝国史料与逐事件对照.md
     why: { zh: "把每位先知放回亚述、巴比伦、波斯的历史里。", en: "Places each prophet in the history of Assyria, Babylon, and Persia." }
 sources:
+  - label: { zh: "便西拉智训 49 章（World English Bible，YouVersion）", en: "Sirach 49 (World English Bible, YouVersion)" }
+    url: "https://www.bible.com/bible/206/sir.49.web"
+    kind: primary
+    supports: { zh: "第 10 节把“十二先知”当作一组来提", en: "Verse 10 refers to “the twelve prophets” as a group" }
   - label: { zh: "小先知书（维基百科）", en: "Minor prophets (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Minor_prophets"
 ---

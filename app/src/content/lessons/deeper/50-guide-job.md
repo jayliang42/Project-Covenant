@@ -50,6 +50,10 @@ further:
     path: Bible_Timeline/Psalms_for_Different_Times_Bilingual.md
     why: { zh: "约伯记和哀歌诗篇一样，让受苦的人把真实的感受带到神面前。", en: "Like the psalms of lament, Job lets sufferers bring their real feelings to God." }
 sources:
+  - label: { zh: "巴比伦塔木德《末门》15a（Soncino 英译）", en: "Babylonian Talmud, Baba Bathra 15a (Soncino translation)" }
+    url: "https://halakhah.com/bababathra/bababathra_15.html"
+    kind: primary
+    supports: { zh: "“摩西写了他的书，以及巴兰的段落和约伯记”", en: "“Moses wrote his book and the section of Balaam and Job”" }
   - label: { zh: "圣经文学：约伯记（大英百科）", en: "Biblical literature: Job (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/topic/biblical-literature/Job"
 ---

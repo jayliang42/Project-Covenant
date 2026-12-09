@@ -46,6 +46,10 @@ check:
     answer: 0
     explain: { zh: "主张后人所写的理由包括用词、教会组织和保罗生平的差异。主张保罗所写的学者认为，用词不同是因为收信人是保罗亲近的同工。", en: "Arguments for a later author include differences in vocabulary, church structure, and the picture of Paul's life. Scholars who hold to Pauline authorship argue that the differences reflect the recipients, who were Paul's close co-workers." }
 sources:
+  - label: { zh: "爱任纽《驳异端》卷一序言（英译，New Advent）", en: "Irenaeus, Against Heresies, Book 1, Preface (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103100.htm"
+    kind: primary
+    supports: { zh: "开头就引用提摩太前书 1:4，称“如使徒所说”", en: "It opens by quoting 1 Timothy 1:4 as words “the apostle says”" }
   - label: { zh: "教牧书信（维基百科）", en: "Pastoral epistles (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Pastoral_epistles"
 ---

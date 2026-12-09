@@ -46,6 +46,10 @@ check:
     answer: 0
     explain: { zh: "见传道书 2:24；另见 3:13、5:18、9:7。在“日光之下”留不住的世界里，传道者仍然把日常的喜乐看作神的恩赐。", en: "See Ecclesiastes 2:24; also 3:13, 5:18, and 9:7. In a world “under the sun” where nothing lasts, the Preacher still sees everyday joy as God's gift." }
 sources:
+  - label: { zh: "巴比伦塔木德《安息日》30b（Soncino 英译）", en: "Babylonian Talmud, Shabbath 30b (Soncino translation)" }
+    url: "https://halakhah.com/shabbath/shabbath_30.html"
+    kind: primary
+    supports: { zh: "拉比们曾想把传道书收藏起来，因为书中的话彼此矛盾", en: "The sages wished to hide Ecclesiastes because its words are self-contradictory" }
   - label: { zh: "传道书（维基百科）", en: "Ecclesiastes (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Ecclesiastes"
 ---
