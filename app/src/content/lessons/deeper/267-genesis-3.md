@@ -3,8 +3,8 @@ title:
   zh: "读创世记 3 章：蛇、果子和“你在哪里？”"
   en: "Reading Genesis 3: the serpent, the fruit, and “Where are you?”"
 summary:
-  zh: "创世记 3 章讲人怎样第一次背离神：蛇问“神岂是真说……”，女人和她丈夫吃了神不许吃的果子，然后躲起来。神在园中呼唤：“你在哪里？”这一章讲到罪带来的破裂，也在审判中留下了第一线盼望：女人的后裔要伤蛇的头。神还亲手用皮子给他们做衣服。本课一段一段地读这一章。"
-  en: "Genesis 3 tells how humanity first turned from God: the serpent asks, “Has God really said ...?”, the woman and her husband eat the fruit God had forbidden, and then they hide. God calls in the garden, “Where are you?” The chapter shows the brokenness sin brings, yet within the judgment it leaves a first ray of hope: the woman's offspring will bruise the serpent's head. And God himself makes garments of skin for them. This lesson reads the chapter section by section."
+  zh: "蛇引诱女人说：“神岂是真说……？”女人和亚当吃了神吩咐不可吃的果子，眼睛就明亮了，知道自己是赤身露体，就躲避神。神呼唤亚当：“你在哪里？”男人推给女人，女人推给蛇。神宣告了咒诅和后果，也应许女人的后裔要伤蛇的头，又亲自用皮子做衣服给他们穿，然后把他们赶出伊甸园。"
+  en: "The serpent tempts the woman: “Has God really said …?” She and Adam eat what God forbade; their eyes are opened, they know they are naked, and they hide from God. God calls, “Where are you?” The man blames the woman, the woman blames the serpent. God pronounces curses and consequences, yet promises that the woman's offspring will crush the serpent's head, makes garments of skin to clothe them himself, and sends them out of Eden."
 unit: read-law
 order: 2
 minutes: 7
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "我又要叫你和女人彼此为仇；你的后裔和女人的后裔也彼此为仇。女人的后裔要伤你的头；你要伤他的脚跟。"
       en: "I will put hostility between you and the woman, and between your offspring and her offspring. He will bruise your head, and you will bruise his heel.”"
+before: { zh: "创世记 1–2 章讲神创造了一个“甚好”的世界，人与神、与彼此、与受造之物都和谐。第 3 章讲这和谐怎样破裂。全章有四段：1–7 节试探和吃果子，8–13 节神寻找人，14–19 节后果，20–24 节衣服和离开伊甸。读的时候留意蛇怎样改变神的话（比较 2:16-17 和 3:1-5），也留意神在审判中仍然做了哪些恩慈的事。", en: "Genesis 1–2 tells of a “very good” world where humans live in harmony with God, each other, and creation. Chapter 3 tells how the harmony broke. There are four parts: temptation and eating in verses 1–7, God seeking the humans in verses 8–13, consequences in verses 14–19, and clothing and leaving Eden in verses 20–24. Notice how the serpent twists God's words (compare 2:16-17 with 3:1-5), and what acts of kindness God still does amid judgment." }
+study:
+  observe:
+    - { zh: "蛇说的话和神原来的吩咐（2:16-17）有哪些不同？", en: "How do the serpent's words differ from God's original command (2:16-17)?" }
+    - { zh: "吃了果子以后，人和神、人和人的关系各出现了什么变化（7–13 节）？", en: "After eating, what changed between the humans and God, and between the man and the woman (verses 7–13)?" }
+  interpret:
+    - { zh: "神问“你在哪里”（9 节）。全知的神为什么要这样问？", en: "God asks, “Where are you?” (verse 9). Why would an all-knowing God ask this?" }
+    - { zh: "第 15 节说女人的后裔要伤蛇的头，蛇要伤他的脚跟。基督徒为什么把这节称为“第一个福音”？", en: "Verse 15 says the woman's offspring will bruise the serpent's head, and the serpent his heel. Why do Christians call this the “first gospel”?" }
+  apply:
+    - { zh: "当你做错了事，你更常躲起来，还是推给别人？", en: "When you do wrong, do you more often hide or blame others?" }
+    - { zh: "神在审判之后还为人做衣服（21 节）。你从神那里经历过这样的恩慈吗？", en: "After judgment God made clothes for them (verse 21). Have you experienced such kindness from God?" }
+hard:
+  q: { zh: "创世记 3 章是历史，还是比喻？", en: "Is Genesis 3 history or allegory?" }
+  a: { zh: "基督徒的看法不同。有的传统按字面理解，认为亚当和夏娃是历史上的第一对人，伊甸园和蛇都是实际的；有的传统认为这段经文用象征的语言讲述真实的事：人类在历史的起头离弃了神，罪和死由此进入世界；也有人认为它主要是神学性的叙事，讲每个人身上都在发生的事。各传统都同意这段经文的教导：神造的世界本是好的，人的悖逆带来了罪和死，神没有放弃人，并且应许了拯救（罗 5:12-21 也以此为前提）。", en: "Christians differ. Some traditions read it literally, holding Adam and Eve to be the first historical couple and Eden and the serpent actual; some take it as symbolic language for a real event: at the dawn of history humanity turned from God, and sin and death entered the world; others read it mainly as theological narrative describing what happens in every human life. All agree on its teaching: God's world was good, human rebellion brought sin and death, God did not abandon humanity, and he promised rescue (Romans 5:12-21 assumes this)." }
 reflect:
   - { zh: "蛇的第一句话是：“神岂是真说……”今天，有哪些声音让你怀疑神的话和神的良善？", en: "The serpent's first words were, “Has God really said ...?” What voices today make you doubt God's word and his goodness?" }
   - { zh: "神问：“你在哪里？”如果神今天这样问你，你会怎样回答？", en: "God asked, “Where are you?” If God asked you this today, how would you answer?" }
 check:
-  - q: { zh: "人吃了果子以后，听见神的声音，做了什么？", en: "After eating the fruit, what did the man and woman do when they heard God's voice?" }
+  - q: { zh: "蛇对女人说的第一句话是什么？", en: "What were the serpent's first words to the woman?" }
     options:
-      - { zh: "藏在园里的树木中", en: "Hid among the trees of the garden" }
-      - { zh: "跑去迎接神", en: "Ran to meet God" }
-      - { zh: "离开了伊甸园", en: "Left the garden on their own" }
+      - { zh: "神岂是真说不许你们吃园中所有树上的果子吗", en: "Has God really said you shall not eat of any tree of the garden?" }
+      - { zh: "你吃了就会死", en: "If you eat you will die" }
+      - { zh: "神爱你们", en: "God loves you" }
     answer: 0
-    explain: { zh: "见创世记 3:8。", en: "See Genesis 3:8." }
-  - q: { zh: "神在把人赶出伊甸园以前，为他们做了什么？", en: "Before sending them out of Eden, what did God do for them?" }
+    explain: { zh: "见创世记 3:1。", en: "See Genesis 3:1." }
+  - q: { zh: "神呼唤亚当说什么？", en: "What did God call to Adam?" }
     options:
-      - { zh: "用皮子做衣服给他们穿", en: "Made garments of skin and clothed them" }
-      - { zh: "给他们盖了一座房子", en: "Built them a house" }
-      - { zh: "什么也没做", en: "Nothing at all" }
+      - { zh: "你在哪里", en: "Where are you?" }
+      - { zh: "你做了什么", en: "What have you done?" }
+      - { zh: "出来吧", en: "Come out" }
     answer: 0
-    explain: { zh: "见创世记 3:21。", en: "See Genesis 3:21." }
+    explain: { zh: "见创世记 3:9。", en: "See Genesis 3:9." }
+  - q: { zh: "神给亚当和夏娃做了什么穿？", en: "What did God make for Adam and Eve to wear?" }
+    options:
+      - { zh: "皮衣", en: "Garments of skin" }
+      - { zh: "无花果树叶", en: "Fig leaves" }
+      - { zh: "麻布衣服", en: "Linen clothes" }
+    answer: 0
+    explain: { zh: "他们自己编的是无花果树叶。见创世记 3:7, 21。", en: "They had sewn fig leaves themselves. See Genesis 3:7, 21." }
 ---
 
 ## 蛇的问题 | The serpent's question
@@ -82,5 +103,5 @@ The man and woman covered themselves with fig leaves, but “Yahweh God made gar
 神把人赶出伊甸园，在东边安设基路伯，“要把守生命树的道路”（创 3:24）。整本圣经接下来的故事，就是神怎样把人带回到他面前。启示录的结尾，生命树重新出现（启 22:2）。<br>
 God sent them out of Eden and placed cherubim at its east “to guard the way to the tree of life” (Genesis 3:24). The rest of Scripture tells how God brings people back to himself. At the end of Revelation the tree of life appears again (Revelation 22:2).
 
-“世界为什么又美又痛”一课讲这段故事的大概，“人是什么：神的形象、堕落和原罪”一课讲相关的教义，“衣服的主线：从无花果树叶到洁白的细麻衣”一课沿着衣服的画面读整本圣经。<br>
+“世界为什么又美又痛”一课讲这段故事的大概，“人是什么：神的形象、堕落和原罪”一课讲相关的教义，<br>
 The lesson on creation and the fall gives the outline of the story, the lesson on humanity and original sin discusses the related doctrine, and the lesson on the garment thread follows the picture of clothing through Scripture.
