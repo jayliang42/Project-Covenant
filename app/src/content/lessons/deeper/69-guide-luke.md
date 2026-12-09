@@ -53,6 +53,10 @@ further:
     path: Bible_Timeline/Miracles_of_Jesus_Bilingual.md
     why: { zh: "对照路加和其他福音书记载的神迹。", en: "Compare the miracles recorded in Luke and the other Gospels." }
 sources:
+  - label: { zh: "爱任纽《驳异端》第 3 卷第 1 章（New Advent）", en: "Irenaeus, Against Heresies 3.1 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103301.htm"
+    kind: primary
+    supports: { zh: "2 世纪末的爱任纽说，保罗的同伴路加把保罗所传的福音写成书", en: "Irenaeus, late in the second century, says Luke, Paul's companion, wrote down the gospel Paul preached" }
   - label: { zh: "圣路加：路加的著作（大英百科）", en: "Saint Luke: Luke's writings (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/biography/Saint-Luke/Lukes-writings"
 ---

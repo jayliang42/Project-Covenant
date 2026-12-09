@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "见使徒行传 25:13-26:32。亚基帕二世是希律家族最后一位统治者。", en: "See Acts 25:13-26:32. Agrippa II was the last ruler of the Herodian dynasty." }
 sources:
+  - label: { zh: "约瑟夫《犹太古史》19.343–351（Whiston 英译）", en: "Josephus, Antiquities 19.343–351 (Whiston translation)" }
+    url: "https://lexundria.com/j_aj/19.343-19.351/wst"
+    kind: primary
+    supports: { zh: "亚基帕一世在凯撒利亚为凯撒举行赛会时发病而死", en: "Agrippa I was struck down during the shows he held at Caesarea in honour of Caesar" }
   - label: { zh: "希律王朝（维基百科）", en: "Herodian dynasty (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Herodian_dynasty"
   - label: { zh: "希律亚基帕一世（维基百科）", en: "Herod Agrippa (Wikipedia)" }

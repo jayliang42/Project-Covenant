@@ -46,6 +46,10 @@ check:
     answer: 2
     explain: { zh: "这是新约里少有的、一卷书把另一部新约著作称为经书的地方。彼得也说，保罗信中“有些难明白的”。", en: "This is one of the rare places where one New Testament book calls another New Testament writing Scripture. Peter also admits that Paul's letters contain “some things that are hard to understand.”" }
 sources:
+  - label: { zh: "优西比乌《教会史》3.25：公认的和有争议的书卷（CCEL）", en: "Eusebius, Church History 3.25: accepted and disputed books (CCEL)" }
+    url: "https://ccel.org/ccel/schaff/npnf201.iii.viii.xxv.html"
+    kind: primary
+    supports: { zh: "优西比乌把彼得后书和犹大书列在有争议、但许多人接受的书卷里", en: "Eusebius lists 2 Peter and Jude among the disputed books recognized by many" }
   - label: { zh: "彼得后书（维基百科）", en: "Second Epistle of Peter (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter"
   - label: { zh: "犹大书（维基百科）", en: "Epistle of Jude (Wikipedia)" }

@@ -12,6 +12,10 @@ status: published
 review: checked
 art: stone-tablets
 sources:
+  - label: { zh: "《密西拿·祝福》1:1–4：诵读示玛的规定（网上犹太研究中心）", en: "Mishnah Berakhot 1:1–4 on reciting the Shema (Center for Online Judaic Studies)" }
+    url: "https://cojs.org/Mishnah_Berakhot_1-1-4-_Laws_Regarding_recitation_of_the_Shema/"
+    kind: primary
+    supports: { zh: "《密西拿》规定早晚诵读示玛的时间", en: "The Mishnah sets the times for reciting the Shema in the evening and the morning" }
   - label: { zh: "维基百科：Shema Yisrael（英文）", en: "Wikipedia: Shema Yisrael" }
     url: "https://en.wikipedia.org/wiki/Shema_Yisrael"
 scripture:

@@ -50,6 +50,10 @@ further:
     path: Bible_Timeline/Bible_People_Bilingual.md
     why: { zh: "查撒母耳、扫罗、大卫、拿单等人物的介绍。", en: "Look up Samuel, Saul, David, Nathan, and others." }
 sources:
+  - label: { zh: "《巴比伦塔木德·末门》14b–15a：圣经各卷的作者（网上犹太研究中心）", en: "Babylonian Talmud, Bava Batra 14b–15a: who wrote the books (Center for Online Judaic Studies)" }
+    url: "https://cojs.org/?p=4832"
+    kind: primary
+    supports: { zh: "犹太传统记载撒母耳写了他自己的书", en: "The Jewish tradition that Samuel wrote his own book" }
   - label: { zh: "撒母耳记（维基百科）", en: "Books of Samuel (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Books_of_Samuel"
 ---

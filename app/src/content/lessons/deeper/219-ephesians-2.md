@@ -12,6 +12,10 @@ status: published
 review: checked
 art: bridge-reconcile
 sources:
+  - label: { zh: "圣殿警告碑：希腊文原文和英译（A. vander Nat，芝加哥洛约拉大学）", en: "The Temple Warning Inscription: Greek text and translation (A. vander Nat, Loyola University Chicago)" }
+    url: "https://avande1.sites.luc.edu/jerusalem/sources/temple-warning.htm"
+    kind: primary
+    supports: { zh: "1871 年发现的警告碑：外人不可进入栏杆以内，违者自负死罪", en: "The stone found in 1871 warning foreigners not to enter the barrier, on pain of death" }
   - label: { zh: "维基百科：圣殿警告碑文（英文）", en: "Wikipedia: Temple Warning inscription" }
     url: "https://en.wikipedia.org/wiki/Temple_Warning_inscription"
 scripture:

@@ -50,6 +50,10 @@ further:
     path: Bible_Timeline/Feasts_of_the_Bible_Bilingual.md
     why: { zh: "七七节和普珥节的来历和习俗。", en: "The origin and customs of Shavuot and Purim." }
 sources:
+  - label: { zh: "《巴比伦塔木德·末门》14b–15a：圣经各卷的作者（网上犹太研究中心）", en: "Babylonian Talmud, Bava Batra 14b–15a: who wrote the books (Center for Online Judaic Studies)" }
+    url: "https://cojs.org/?p=4832"
+    kind: primary
+    supports: { zh: "传统认为撒母耳写了路得记", en: "The tradition that Samuel wrote Ruth" }
   - label: { zh: "路得记（维基百科）", en: "Book of Ruth (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Ruth"
   - label: { zh: "以斯帖记（维基百科）", en: "Book of Esther (Wikipedia)" }

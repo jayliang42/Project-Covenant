@@ -46,6 +46,10 @@ check:
     answer: 2
     explain: { zh: "见约翰三书 9-10 节。信里没有说丢特腓教导错误的道理，争执看来是关于接待和领导。", en: "See 3 John 9-10. The letter does not say Diotrephes taught false doctrine; the dispute seems to be about hospitality and leadership." }
 sources:
+  - label: { zh: "优西比乌《教会史》3.25：公认的和有争议的书卷（CCEL）", en: "Eusebius, Church History 3.25: accepted and disputed books (CCEL)" }
+    url: "https://ccel.org/ccel/schaff/npnf201.iii.viii.xxv.html"
+    kind: primary
+    supports: { zh: "优西比乌把二书和三书列在有争议、但许多人接受的书卷里", en: "Eusebius lists 2 and 3 John among the disputed books recognized by many" }
   - label: { zh: "约翰二书（维基百科）", en: "Second Epistle of John (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Second_Epistle_of_John"
   - label: { zh: "约翰三书（维基百科）", en: "Third Epistle of John (Wikipedia)" }

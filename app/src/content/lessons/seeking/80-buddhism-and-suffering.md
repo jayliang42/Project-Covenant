@@ -12,6 +12,10 @@ status: published
 review: checked
 art: weighing-evidence
 sources:
+  - label: { zh: "《转法轮经》（相应部 56.11，Thanissaro Bhikkhu 英译，Access to Insight）", en: "Dhammacakkappavattana Sutta (SN 56.11, Thanissaro Bhikkhu translation, Access to Insight)" }
+    url: "https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html"
+    kind: primary
+    supports: { zh: "相传释迦牟尼第一次讲道时讲的四圣谛，第一谛讲苦", en: "The Four Noble Truths of the traditional first sermon, the first being suffering" }
   - label: { zh: "四圣谛（大英百科全书）", en: "Four Noble Truths (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/topic/Four-Noble-Truths"
 scripture:

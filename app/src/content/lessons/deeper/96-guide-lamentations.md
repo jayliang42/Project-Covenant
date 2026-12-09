@@ -46,6 +46,14 @@ check:
     answer: 2
     explain: { zh: "耶利米哀歌和路得记、以斯帖记、雅歌、传道书合称“五小卷”，各在不同的日子诵读。", en: "Lamentations, with Ruth, Esther, the Song of Songs, and Ecclesiastes, forms the Five Scrolls, each read on a particular day." }
 sources:
+  - label: { zh: "七十士译本耶利米哀歌（Brenton 英译，CCEL）", en: "Septuagint Lamentations (Brenton translation, CCEL)" }
+    url: "https://ccel.org/b/brenton/lxx/htm/14.htm"
+    kind: primary
+    supports: { zh: "七十士译本开头说耶利米坐着哭泣，为耶路撒冷作这哀歌", en: "The Septuagint's opening line: Jeremiah sat weeping and lamented over Jerusalem" }
+  - label: { zh: "《巴比伦塔木德·末门》14b–15a：圣经各卷的作者（网上犹太研究中心）", en: "Babylonian Talmud, Bava Batra 14b–15a: who wrote the books (Center for Online Judaic Studies)" }
+    url: "https://cojs.org/?p=4832"
+    kind: primary
+    supports: { zh: "犹太传统认为耶利米写了耶利米哀歌", en: "The Jewish tradition that Jeremiah wrote Lamentations" }
   - label: { zh: "耶利米哀歌（维基百科）", en: "Book of Lamentations (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Lamentations"
 ---

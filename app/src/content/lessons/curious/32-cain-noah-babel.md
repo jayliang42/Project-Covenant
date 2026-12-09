@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "巴别塔在创世记 11 章，接着 12:1-3 神呼召亚伯拉罕，应许地上的万族都要因他得福。与挪亚立约在巴别塔之前（9 章），西奈山的律法要到出埃及记才出现。", en: "Babel is in Genesis 11; right after, in 12:1-3, God calls Abraham and promises that all the families of the earth will be blessed through him. The covenant with Noah comes earlier (chapter 9), and the law at Sinai not until Exodus." }
 sources:
+  - label: { zh: "洪水泥板，《吉尔伽美什史诗》第十一块（大英博物馆 K.3375）", en: "The Flood Tablet, Gilgamesh tablet 11 (British Museum K.3375)" }
+    url: "https://www.britishmuseum.org/collection/object/W_K-3375"
+    kind: primary
+    supports: { zh: "第十一块泥板讲众神发洪水，乌特纳皮什蒂姆受警告造船得救，并放出鸟去探看", en: "Tablet 11 tells of the gods' flood, Utnapishtim warned to build a boat, and the birds he sent out" }
   - label: { zh: "吉尔伽美什洪水神话（维基百科）", en: "Gilgamesh flood myth (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Gilgamesh_flood_myth"
   - label: { zh: "巴别塔（维基百科）", en: "Tower of Babel (Wikipedia)" }

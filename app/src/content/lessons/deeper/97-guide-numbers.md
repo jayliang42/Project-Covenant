@@ -46,6 +46,10 @@ check:
     answer: 0
     explain: { zh: "见约翰福音 3:14。紧接着就是“神爱世人”（约 3:16）。", en: "See John 3:14. It is followed immediately by “For God so loved the world” (John 3:16)." }
 sources:
+  - label: { zh: "刻有祭司祝福的银卷护身符（以色列博物馆，Google Arts & Culture）", en: "Priestly Benediction on amulets (Israel Museum, Google Arts & Culture)" }
+    url: "https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"
+    kind: primary
+    supports: { zh: "基提欣嫩墓室出土的银卷上刻着民数记 6:24–26 祝福的一种写法", en: "The silver scrolls from a Ketef Hinnom burial cave bear a form of the blessing in Numbers 6:24–26" }
   - label: { zh: "民数记（维基百科）", en: "Book of Numbers (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Numbers"
   - label: { zh: "基提欣嫩银卷（维基百科）", en: "Ketef Hinnom scrolls (Wikipedia)" }

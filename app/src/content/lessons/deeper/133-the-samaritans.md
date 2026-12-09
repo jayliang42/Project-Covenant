@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "见路加福音 17:15-18。耶稣称他为“这外族人”。", en: "See Luke 17:15-18. Jesus called him “this foreigner.”" }
 sources:
+  - label: { zh: "约瑟夫《犹太古史》18.85–89（Whiston 英译）", en: "Josephus, Antiquities 18.85–89 (Whiston translation)" }
+    url: "https://lexundria.com/j_aj/18.85-18.89/wst"
+    kind: primary
+    supports: { zh: "约瑟夫说撒马利亚人把基利心山看作最神圣的山", en: "Josephus says the Samaritans held Mount Gerizim the most holy of mountains" }
   - label: { zh: "撒马利亚人（维基百科）", en: "Samaritans (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Samaritans"
 ---

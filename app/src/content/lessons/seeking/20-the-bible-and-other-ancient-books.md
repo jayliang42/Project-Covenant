@@ -53,6 +53,10 @@ further:
     path: Bible_Timeline/史料与考古旁证索引.md
     why: { zh: "列出和圣经记载有关的圣经以外的史料和考古发现。", en: "Lists sources and finds outside the Bible that bear on its accounts." }
 sources:
+  - label: { zh: "《论语》（理雅各英译，古腾堡计划）", en: "Confucian Analects (James Legge translation, Project Gutenberg)" }
+    url: "https://www.gutenberg.org/ebooks/4094"
+    kind: primary
+    supports: { zh: "《论语》记录孔子和弟子的言行", en: "The Analects record the sayings and doings of Confucius and his disciples" }
   - label: { zh: "巴利三藏（大英百科）", en: "Pali canon (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/topic/Tipitaka"
   - label: { zh: "《论语》（大英百科）", en: "Lunyu (Encyclopaedia Britannica)" }

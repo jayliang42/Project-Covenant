@@ -46,6 +46,10 @@ check:
     answer: 0
     explain: { zh: "许多犹太人在逾越节期间诵读雅歌。雅歌和路得记、耶利米哀歌、传道书、以斯帖记一起，称为“五小卷”。", en: "Many Jews read the Song during Passover. With Ruth, Lamentations, Ecclesiastes, and Esther it forms the Five Scrolls." }
 sources:
+  - label: { zh: "《密西拿·手》3:5：正典的争论（网上犹太研究中心）", en: "Mishnah Yadayim 3:5: the debate over the canon (Center for Online Judaic Studies)" }
+    url: "https://cojs.org/Mishnah_Yadayim_3-5-_The_Debate_Over_the_Biblical_Canon/"
+    kind: primary
+    supports: { zh: "拉比阿基巴说所有圣卷都是圣的，雅歌是至圣的", en: "Rabbi Akiva: all the Writings are holy, but the Song of Songs is the holy of holies" }
   - label: { zh: "雅歌（维基百科）", en: "Song of Songs (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Song_of_Songs"
 ---

@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "见以西结书 47:1。这河所到之处，百物都必生活（结 47:9）。", en: "See Ezekiel 47:1. Wherever the river goes, everything will live (Ezekiel 47:9)." }
 sources:
+  - label: { zh: "《密西拿·住棚节》4:9（Sefaria）", en: "Mishnah Sukkah 4:9 (Sefaria)" }
+    url: "https://www.sefaria.org/api/texts/Mishnah_Sukkah.4.9?lang=bi"
+    kind: primary
+    supports: { zh: "住棚节浇水礼的水，是用金瓶从西罗亚池取来的", en: "The water for the Sukkot libation was drawn from the Pool of Siloam in a golden jug" }
   - label: { zh: "住棚节取水的喜乐（维基百科）", en: "Simchat Beit HaShoeivah (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Simchat_Beit_HaShoeivah"
 ---
