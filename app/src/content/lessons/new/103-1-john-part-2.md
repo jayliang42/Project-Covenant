@@ -3,8 +3,8 @@ title:
   zh: "约翰一书（二）：神就是爱（2:28–5:21）"
   en: "1 John (2): God is love (2:28–5:21)"
 summary:
-  zh: "《约翰一书》的后半说到：我们现在是神的儿女；主为我们舍命，我们从此知道何为爱；神就是爱，爱里没有惧怕；人有了神的儿子就有生命。约翰写这封信，是要叫信的人知道自己有永生。本课带你读完这封信。"
-  en: "The second half of 1 John says that we are now children of God; that we know love because Christ laid down his life for us; that God is love and there is no fear in love; and that whoever has the Son has life. John wrote so that believers would know they have eternal life. This lesson guides you to the end of the letter."
+  zh: "约翰一书后半：我们现在是神的儿女，神就是爱，爱里没有惧怕，人有了神的儿子就有生命。"
+  en: "The second half of 1 John: we are God's children now, God is love, perfect love casts out fear, and whoever has the Son has life."
 unit: letter
 order: 2
 minutes: 8

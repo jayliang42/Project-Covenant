@@ -3,8 +3,8 @@ title:
   zh: "学习忍耐：对人、对事，也对自己"
   en: "Learning patience: with people, with circumstances, and with ourselves"
 summary:
-  zh: "忍耐是圣灵所结的果子之一。圣经说，神自己“不轻易发怒”，对人有极大的忍耐；信徒也要“用爱心互相宽容”“向众人忍耐”，像农夫等候秋雨春雨一样等候主。本课看圣经怎样讲忍耐，也谈在日常生活里怎样操练，以及忍耐不等于什么。"
-  en: "Patience is part of the fruit of the Spirit. The Bible says that God himself is “slow to anger” and shows great patience toward people; believers are to bear “with one another in love,” be “patient toward all,” and wait for the Lord as a farmer waits for the rain. This lesson looks at what Scripture says about patience, how to practise it in daily life, and what patience does not mean."
+  zh: "忍耐是圣灵的果子，神自己不轻易发怒。对人、对事、也对自己学习忍耐，像农夫等候秋雨春雨。"
+  en: "Patience is a fruit of the Spirit, and God himself is slow to anger. Learning patience with people, circumstances and yourself, like a farmer waiting for rain."
 unit: living-heart
 order: 12
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "彼此劝勉：怎样坚固别人"
   en: "Encouraging one another: how to strengthen others"
 summary:
-  zh: "新约多次吩咐信徒“彼此劝慰，互相建立”“天天彼此相劝”。圣经里有不少会劝勉人的人：约拿单在树林里坚固大卫，巴拿巴接待别人都怕的扫罗，阿尼色弗在罗马找到坐监的保罗。本课看劝勉是什么、为什么重要，以及在日常生活里可以怎样做。"
-  en: "The New Testament often tells believers to “exhort one another, and build each other up” and to “exhort one another day by day.” Scripture gives us people who did this: Jonathan strengthened David in the woods, Barnabas welcomed Saul when everyone feared him, and Onesiphorus sought out Paul in prison in Rome. This lesson looks at what encouragement is, why it matters, and how to practise it in daily life."
+  zh: "新约多次吩咐信徒彼此劝勉、互相建立，约拿单和巴拿巴都是会劝勉人的人。怎样用话语和行动坚固别人。"
+  en: "The New Testament often calls believers to encourage and build one another up, as Jonathan and Barnabas did. How to strengthen others in word and deed."
 unit: living-people
 order: 8
 minutes: 6

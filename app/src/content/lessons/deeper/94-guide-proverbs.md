@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：箴言"
   en: "Book guide: Proverbs"
 summary:
-  zh: "箴言是“几个集子合成的集子”：有所罗门的箴言，有“智慧人的言语”，有希西家的人誊录的部分，还有亚古珥和利慕伊勒王的话。它讲说话、工作、金钱、交友和家庭，全书的起点是“敬畏耶和华是知识的开端”。本课介绍箴言的结构、人格化的“智慧”，以及读箴言的方法。"
-  en: "Proverbs is a “collection of collections”: proverbs of Solomon, “words of the wise,” sayings copied by Hezekiah's men, and the words of Agur and King Lemuel. It speaks about speech, work, money, friendship, and family, starting from “the fear of Yahweh is the beginning of knowledge.” This lesson introduces the book's structure, the personified figure of Wisdom, and how to read proverbs."
+  zh: "箴言由几个集子合成，讲说话、工作、金钱和家庭，多半描写一般的规律。它的结构，以及读箴言要注意的地方。"
+  en: "Proverbs combines several collections on speech, work, money and family, mostly describing general patterns. Its structure, and what to keep in mind when reading it."
 unit: guides-ot
 order: 14
 minutes: 8

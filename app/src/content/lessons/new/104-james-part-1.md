@@ -3,8 +3,8 @@ title:
   zh: "雅各书（一）：在试炼中喜乐，行道的人（1–2 章）"
   en: "James (1): Joy in trials, doers of the word (chapters 1–2)"
 summary:
-  zh: "《雅各书》很实际，像一连串给信徒的劝勉：在试炼中要以为大喜乐；缺少智慧就向神求；要快快地听，慢慢地说；要行道，不要单单听道；不可按外貌待人；信心没有行为是死的。本课介绍这封信，并带你读前两章。"
-  en: "James is a practical letter, like a series of exhortations to believers: count trials as joy; ask God for wisdom; be quick to hear and slow to speak; be doers of the word; show no partiality; faith without works is dead. This lesson introduces the letter and guides you through its first two chapters."
+  zh: "雅各书前两章：在试炼中喜乐，缺少智慧向神求，快快地听、慢慢地说，要行道，不可按外貌待人。"
+  en: "James 1–2: joy in trials, asking God for wisdom, quick to listen and slow to speak, doing the word, and not showing favoritism."
 unit: letter
 order: 3
 minutes: 8

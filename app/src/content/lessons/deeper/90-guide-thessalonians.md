@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：帖撒罗尼迦前后书"
   en: "Book guide: 1 and 2 Thessalonians"
 summary:
-  zh: "帖撒罗尼迦前书很可能是新约里最早写成的一卷书。保罗在帖撒罗尼迦只待了很短的时间，就被迫离开；他写信鼓励这些新信徒，也回答他们的一个问题：已经去世的信徒会怎样？后书则纠正“主的日子已经到了”的说法。本课介绍这两封信的背景和主要内容。"
-  en: "1 Thessalonians is very likely the earliest New Testament book to be written. Paul stayed only a short time in Thessalonica before being forced to leave; he wrote to encourage these new believers and to answer their question about believers who had died. 2 Thessalonians corrects the claim that “the day of the Lord has already come.” This lesson introduces both letters' setting and main contents."
+  zh: "帖撒罗尼迦前书可能是新约最早写成的一卷。保罗鼓励被迫分开的新信徒，回答他们对主再来和已死信徒的疑问。"
+  en: "First Thessalonians may be the earliest New Testament book. Paul encourages new believers he had to leave abruptly and answers their questions about Christ's return and believers who had died."
 unit: guides-nt
 order: 13
 minutes: 8

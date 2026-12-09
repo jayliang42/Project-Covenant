@@ -3,8 +3,8 @@ title:
   zh: "考试没考好、计划失败的时候"
   en: "When an exam goes badly or a plan falls through"
 summary:
-  zh: "考试没考好、面试没通过、生意失败、努力了很久的事没有成，这样的失败常常让人觉得自己没用。本课讲的是这一类失败，和犯罪不一样。圣经里有许多人经历过失败，神没有因此放弃他们。我们可以把失望告诉神，从失败中学习，也再一次起来。"
-  en: "An exam that went badly, an interview you did not pass, a business that failed, something you worked on for a long time that did not work out: failures like these can make us feel worthless. This lesson is about this kind of failure, which differs from sin. Many people in the Bible experienced failure, and God did not give up on them. We can tell God our disappointment, learn from failure, and get up again."
+  zh: "考试、面试、生意或计划失败，常让人觉得自己没用。这一类失败和犯罪不同。圣经里的例子，以及失败以后怎样往前走。"
+  en: "Failing an exam, an interview, a business or a plan can leave you feeling worthless. This kind of failure is different from sin. Biblical examples, and how to move forward."
 unit: living
 order: 11
 minutes: 6

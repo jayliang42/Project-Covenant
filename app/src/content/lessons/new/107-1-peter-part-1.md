@@ -3,8 +3,8 @@ title:
   zh: "彼得前书（一）：活泼的盼望，被拣选的子民（1:1–2:10）"
   en: "1 Peter (1): A living hope, a chosen people (1:1–2:10)"
 summary:
-  zh: "《彼得前书》是写给分散各地“寄居”的信徒的。他们在百般的试炼中暂时忧愁，彼得提醒他们：神借着耶稣复活，叫他们有活泼的盼望；他们是用基督的宝血赎回来的，要圣洁，要彼此切实相爱；他们是活石，被建造成为灵宫，是属神的子民。本课介绍这封信，并带你读前半部分。"
-  en: "1 Peter was written to believers scattered as foreigners in many places. They were grieved by various trials, and Peter reminded them that through Jesus' resurrection God had given them a living hope; that they had been redeemed by Christ's precious blood and were to be holy and love one another from the heart; and that they were living stones built into a spiritual house, God's own people. This lesson introduces the letter and guides you through its first part."
+  zh: "彼得前书前半：神借耶稣复活叫信徒有活泼的盼望，他们是用基督的宝血赎回的，是被拣选的族类。"
+  en: "First Peter's first part: through Jesus' resurrection God gives a living hope; believers are redeemed by Christ's precious blood and are a chosen people."
 unit: letter
 order: 5
 minutes: 8

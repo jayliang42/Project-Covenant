@@ -3,8 +3,8 @@ title:
   zh: "论断人的时候：先去掉自己眼中的梁木"
   en: "When we judge others: first remove the beam from your own eye"
 summary:
-  zh: "我们很容易看见别人的毛病：他怎么这样说话，她怎么这样生活，那个人信主这么久还这样。耶稣说：“为什么看见你弟兄眼中有刺，却不想自己眼中有梁木呢？”可是耶稣也说“总要按公平断定是非”。本课看圣经说的“论断”是什么，怎样分辨是非又不定人的罪，以及怎样用温柔的心帮助跌倒的人。"
-  en: "It is easy to see other people's faults: why does he talk like that, why does she live like that, why is that person still like this after years of faith? Jesus said, “Why do you see the speck that is in your brother’s eye, but don’t consider the beam that is in your own eye?” Yet Jesus also said, “judge righteous judgment.” This lesson looks at what Scripture means by judging, how to discern right and wrong without condemning people, and how to restore those who stumble with gentleness."
+  zh: "我们很容易看见别人的毛病。耶稣说先去掉自己眼中的梁木。论断和分辨有什么不同，怎样对待别人的软弱。"
+  en: "We easily see others' faults; Jesus says to remove the log from our own eye first. The difference between judging and discernment, and how to treat others' weaknesses."
 unit: living-heart
 order: 3
 minutes: 6

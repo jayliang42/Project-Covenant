@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：耶利米哀歌"
   en: "Book guide: Lamentations"
 summary:
-  zh: "耶利米哀歌是五首为耶路撒冷陷落而写的哀歌。前四首按希伯来字母顺序排列，好像要把痛苦从头到尾说尽。在全书正中间，有一句许多人熟悉的话：“每早晨，这都是新的；你的诚实极其广大！”本课介绍这卷书的形式、背景，以及它怎样教人在悲伤中祷告。"
-  en: "Lamentations is five poems of grief over the fall of Jerusalem. The first four follow the order of the Hebrew alphabet, as if to say everything about the pain from A to Z. At the very centre of the book is a well-known line: “They are new every morning. Great is your faithfulness.” This lesson introduces the book's form, its setting, and how it teaches people to pray in grief."
+  zh: "耶利米哀歌是五首为耶路撒冷陷落写的哀歌，前四首按希伯来字母排列，全书正中有“他的怜悯不致断绝”。怎样读哀歌。"
+  en: "Lamentations holds five laments over Jerusalem's fall, the first four acrostic, with “his compassion does not fail” at its center. How to read the book."
 unit: guides-ot
 order: 19
 minutes: 7

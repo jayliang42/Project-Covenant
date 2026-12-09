@@ -3,8 +3,8 @@ title:
   zh: "被批评的时候：受教的心，也不被话压垮"
   en: "When you are criticized: a teachable heart that is not crushed"
 summary:
-  zh: "被人指出错处，心里常常不舒服：有时想辩解，有时想反击，有时整个人被一句话压垮。箴言说：“喜爱管教的，就是喜爱知识。”大卫被拿单责备，承认说：“我得罪耶和华了！”保罗也说，判断他的乃是主。本课看圣经怎样帮助我们听进有益的批评，分辨不公平的话，也不让别人的评价决定自己的价值。"
-  en: "Being told we are wrong is rarely comfortable: sometimes we want to defend ourselves, sometimes to strike back, and sometimes one sentence leaves us crushed. Proverbs says, “Whoever loves correction loves knowledge.” When Nathan confronted David, David admitted, “I have sinned against Yahweh.” Paul also said that the one who judges him is the Lord. This lesson looks at how Scripture helps us take in helpful criticism, sort out unfair words, and keep other people's opinions from deciding our worth."
+  zh: "被指出错处时，常想辩解、反击，或被一句话压垮。大卫怎样回应拿单的责备，怎样有受教的心又不被话压垮。"
+  en: "When corrected we may defend, retaliate or be crushed. How David responded to Nathan's rebuke, and how to stay teachable without being crushed."
 unit: living
 order: 4
 minutes: 6

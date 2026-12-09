@@ -3,8 +3,8 @@ title:
   zh: "约翰福音（二）：生命的粮，世界的光，好牧人（5–10 章）"
   en: "John (2): The bread of life, the light of the world, the good shepherd (chapters 5–10)"
 summary:
-  zh: "这一段里，耶稣在毕士大池边医好病了三十八年的人，用五个饼两条鱼喂饱五千人，说“我就是生命的粮”；在住棚节说“我是世界的光”，又说“还没有亚伯拉罕就有了我”；他医好生来瞎眼的人；最后说“我是好牧人，好牧人为羊舍命”。信他的人越来越清楚，反对他的人也越来越多。本课带你读第 5 到 10 章。"
-  en: "In this section Jesus heals a man who had been ill for thirty-eight years at the pool of Bethesda, feeds five thousand with five loaves and two fish and says, “I am the bread of life”; at the Feast of Booths he says, “I am the light of the world,” and “before Abraham came into existence, I AM”; he heals a man born blind; and finally he says, “I am the good shepherd. The good shepherd lays down his life for the sheep.” Those who believe see more clearly, and opposition grows. This lesson guides you through chapters 5 to 10."
+  zh: "约翰福音 5–10 章：毕士大池边的医治、五饼二鱼和生命的粮、世界的光、生来瞎眼的人和好牧人。"
+  en: "John 5–10: healing at Bethesda, the loaves and the bread of life, the light of the world, the man born blind, and the good shepherd."
 unit: john
 order: 2
 minutes: 9

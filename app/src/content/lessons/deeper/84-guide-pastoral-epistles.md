@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：提摩太前后书和提多书"
   en: "Book guide: 1 and 2 Timothy and Titus"
 summary:
-  zh: "这三封信写给两位年轻的同工，讲教会的带领、纯正的教导和敬虔的生活，常合称“教牧书信”。提摩太后书像是保罗临终前的嘱咐。本课介绍三封信的内容、作者问题的讨论，以及几处常被引用的经文。"
-  en: "These three letters, addressed to two younger co-workers, deal with church leadership, sound teaching, and godly living, and are often called the Pastoral Epistles. 2 Timothy reads like Paul's last charge before his death. This lesson introduces their contents, the discussion about their authorship, and several often-quoted passages."
+  zh: "提摩太前后书和提多书写给两位年轻同工，讲教会的带领、纯正的教导和敬虔的生活。三封信的背景、作者问题和主题。"
+  en: "First and Second Timothy and Titus, written to two young coworkers, address church leadership, sound teaching and godly living. Background, authorship and themes."
 unit: guides-nt
 order: 14
 minutes: 9

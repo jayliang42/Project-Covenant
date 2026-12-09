@@ -3,8 +3,8 @@ title:
   zh: "嫉妒的时候：看见别人比我好"
   en: "When envy rises: seeing others doing better than me"
 summary:
-  zh: "同学考得比我好，同事先升职，朋友的生活看起来样样顺利，心里就不是滋味。圣经里有许多嫉妒的例子：该隐、约瑟的哥哥们、扫罗。嫉妒会把人带到很远的地方。本课看圣经怎样讲嫉妒，以及怎样学会与喜乐的人同乐、专心跟从耶稣。"
-  en: "A classmate does better on an exam, a colleague is promoted first, a friend's life seems to go well in every way, and something inside us sours. The Bible has many examples of envy: Cain, Joseph's brothers, Saul. Envy can lead people a long way. This lesson looks at what Scripture says about envy, and how to learn to rejoice with those who rejoice and keep our eyes on following Jesus."
+  zh: "别人考得好、先升职、生活顺利，心里就不是滋味。该隐、约瑟的哥哥们和扫罗的例子，嫉妒会把人带到哪里，以及怎样走出来。"
+  en: "When others do better, get promoted or seem to have it easy, envy stirs. Cain, Joseph's brothers and Saul show where envy leads, and how to find a way out."
 unit: living
 order: 8
 minutes: 6

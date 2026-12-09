@@ -3,8 +3,8 @@ title:
   zh: "彼得前书（二）：在苦难中行善（2:11–5:14）"
   en: "1 Peter (2): Doing good in suffering (2:11–5:14)"
 summary:
-  zh: "《彼得前书》后半部分讲信徒在不信的人中间怎样生活：品行端正，尊敬众人；跟随基督受苦的脚踪，被骂不还口；常作准备，回答别人问你心中盼望的缘由；彼此切实相爱，用恩赐彼此服事；把一切的忧虑卸给神。本课带你读这封信的后半部分，也说明其中几段需要小心理解的地方。"
-  en: "The second half of 1 Peter is about how believers live among people who do not share their faith: live honourably and honour everyone; follow Christ's steps in suffering, not insulting in return; be ready to explain the hope that is in you; love one another fervently and use your gifts to serve; cast all your worries on God. This lesson guides you through the second half of the letter and explains some passages that need careful reading."
+  zh: "彼得前书后半：在不信的人中间品行端正，跟随基督受苦的脚踪，常作准备回答别人心中盼望的缘由。"
+  en: "First Peter's second part: living honorably among unbelievers, following Christ's steps in suffering, and always ready to explain the hope within."
 unit: letter
 order: 6
 minutes: 9

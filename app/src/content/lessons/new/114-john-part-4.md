@@ -3,8 +3,8 @@ title:
   zh: "约翰福音（四）：成了！我的主，我的神！你跟从我吧！（18–21 章）"
   en: "John (4): It is finished! My Lord and my God! Follow me! (chapters 18–21)"
 summary:
-  zh: "最后几章讲耶稣被捕、受审、钉十字架和复活。彼得三次不认主；彼拉多问“真理是什么呢”；耶稣在十字架上说“成了”。复活的早晨，耶稣叫“马利亚”；多马看见主，说“我的主！我的神！”；最后耶稣在加利利海边问彼得三次“你爱我吗”，又说“你跟从我吧”。本课带你读完《约翰福音》。"
-  en: "The last chapters tell of Jesus' arrest, trial, crucifixion, and resurrection. Peter denies him three times; Pilate asks, “What is truth?”; on the cross Jesus says, “It is finished.” On resurrection morning Jesus calls, “Mary”; Thomas sees the Lord and says, “My Lord and my God!”; and finally, by the Sea of Galilee, Jesus asks Peter three times, “Do you love me?” and says, “Follow me.” This lesson takes you to the end of John's Gospel."
+  zh: "约翰福音 18–21 章：耶稣被捕受审、钉十字架说“成了”，复活后叫马利亚的名字，多马说“我的主，我的神”，彼得被挽回。"
+  en: "John 18–21: Jesus arrested, tried and crucified, saying “It is finished”; the risen Lord calls Mary by name, Thomas confesses “My Lord and my God,” and Peter is restored."
 unit: john
 order: 4
 minutes: 9

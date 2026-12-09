@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：以斯拉记和尼希米记"
   en: "Book guide: Ezra and Nehemiah"
 summary:
-  zh: "以斯拉记和尼希米记讲被掳的人回到耶路撒冷，重建圣殿、城墙和百姓的生活。在希伯来圣经里，这两卷原来是一卷书。本课介绍它们的时代、三次归回的经过、以斯拉宣读律法的那一天，以及读这两卷书时要注意的地方。"
-  en: "Ezra and Nehemiah tell how exiles returned to Jerusalem and rebuilt the temple, the walls, and the life of the people. In the Hebrew Bible they were originally one book. This lesson introduces their times, the three stages of return, the day Ezra read the law, and points to notice when reading them."
+  zh: "以斯拉记和尼希米记讲被掳的人回耶路撒冷，重建圣殿、城墙和百姓的生活，原来是一卷书。时代背景、三次归回和主题。"
+  en: "Ezra and Nehemiah, originally one book, tell how the exiles returned to rebuild the temple, the walls and the people's life. The historical setting, three returns and themes."
 unit: guides-ot
 order: 11
 minutes: 8

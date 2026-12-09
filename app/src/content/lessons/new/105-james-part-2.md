@@ -3,8 +3,8 @@ title:
   zh: "雅各书（二）：舌头、从上头来的智慧和忍耐（3–5 章）"
   en: "James (2): The tongue, wisdom from above, and patience (chapters 3–5)"
 summary:
-  zh: "《雅各书》后半讲到：舌头虽小，却能点着整片树林；从上头来的智慧是清洁、和平、温良的；要亲近神，在主面前自卑；不要说“明天我们要做什么”，要说“主若愿意”；要忍耐等候主来；有病的要请长老来祷告，彼此认罪，互相代求。本课带你读完这封信。"
-  en: "The second half of James says that the tongue, though small, can set a whole forest ablaze; that wisdom from above is pure, peaceable, and gentle; that we should draw near to God and humble ourselves; that instead of saying what we will do tomorrow we should say, “If the Lord wills”; that we should wait patiently for the Lord's coming; and that the sick should call the elders to pray, and believers should confess to one another and pray for one another. This lesson guides you to the end of the letter."
+  zh: "雅各书后三章：舌头能点着树林，从上头来的智慧，亲近神、在主面前自卑，不要夸口明天，在苦难中忍耐祷告。"
+  en: "James 3–5: the tongue as a spark, wisdom from above, drawing near to God in humility, not boasting about tomorrow, and patient prayer in suffering."
 unit: letter
 order: 4
 minutes: 8

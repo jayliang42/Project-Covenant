@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：约翰一书"
   en: "Book guide: 1 John"
 summary:
-  zh: "约翰一书用很简单的字说很深的事：“神就是光”“神就是爱”。它写给一个刚经历分裂的教会，有人离开了，还否认耶稣是成了肉身来的。本课介绍这封信的背景、几个反复出现的检验，以及“约翰短句”这个经文问题。"
-  en: "1 John uses very simple words to say weighty things: “God is light,” “God is love.” It was written to a church that had just been through a split; some had left and denied that Jesus came in the flesh. This lesson introduces the letter's setting, the tests it repeats, and the textual question of the “Johannine Comma.”"
+  zh: "约翰一书用简单的字讲“神就是光”“神就是爱”，写给一个刚经历分裂、有人否认耶稣成了肉身的教会。背景、结构和主题。"
+  en: "First John uses simple words to say God is light and God is love, writing to a church recently split by those who denied Jesus came in the flesh. Background, structure and themes."
 unit: guides-nt
 order: 19
 minutes: 8

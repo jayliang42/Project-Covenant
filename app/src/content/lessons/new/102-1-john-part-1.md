@@ -3,8 +3,8 @@ title:
   zh: "约翰一书（一）：在光明中行（1:1–2:27）"
   en: "1 John (1): Walking in the light (1:1–2:27)"
 summary:
-  zh: "《约翰一书》只有五章，语言简单，却讲到信仰最根本的事：神就是光，我们若认罪，神必赦免；认识神的人会遵守他的命令、彼此相爱；不要爱世界；要提防离开真道的人。本课介绍这封信，并带你读前半部分。"
-  en: "1 John has only five chapters and uses simple language, yet it deals with the foundations of faith: God is light; if we confess our sins, God forgives; those who know God keep his commandments and love one another; do not love the world; beware of those who have left the truth. This lesson introduces the letter and guides you through its first half."
+  zh: "约翰一书前半：神就是光，我们若认罪神必赦免，认识神的人遵守他的命令、彼此相爱，不要爱世界。"
+  en: "The first half of 1 John: God is light, he forgives when we confess, those who know him keep his commands and love one another, and we are not to love the world."
 unit: letter
 order: 1
 minutes: 8

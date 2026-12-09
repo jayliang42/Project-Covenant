@@ -3,8 +3,8 @@ title:
   zh: "圣灵：从创造到五旬节"
   en: "The Holy Spirit: from creation to Pentecost"
 summary:
-  zh: "旧约里，神的灵运行在水面上，降在士师、君王和先知身上；先知盼望有一天神要把他的灵放在百姓里面。新约里，圣灵在五旬节降下，住在每一个信徒里面。本课沿着圣经的故事看圣灵的工作，也介绍教会怎样在信经里认信圣灵。"
-  en: "In the Old Testament, God's Spirit hovered over the waters and came upon judges, kings, and prophets, and the prophets hoped for a day when God would put his Spirit within his people. In the New Testament the Spirit came at Pentecost to live in every believer. This lesson follows the Spirit's work through the biblical story and introduces how the church confesses the Spirit in its creeds."
+  zh: "神的灵运行在水面上，降在士师、君王和先知身上，先知盼望神把灵放在百姓里面，五旬节圣灵降下。从创造到五旬节的圣灵。"
+  en: "The Spirit hovered over the waters, came upon judges, kings and prophets, was promised within God's people, and was poured out at Pentecost. The Spirit from creation to Pentecost."
 unit: doctrine-salvation
 order: 3
 minutes: 9

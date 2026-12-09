@@ -3,8 +3,8 @@ title:
   zh: "约翰福音（一）：道成了肉身，你们来看（1–4 章）"
   en: "John (1): The Word became flesh; come and see (chapters 1–4)"
 summary:
-  zh: "《约翰福音》一开头就说：“太初有道……道成了肉身，住在我们中间。”接着，施洗约翰指着耶稣说“看哪，神的羔羊”；门徒跟随耶稣，彼此说“你来看”；耶稣在迦拿变水为酒，对尼哥底母讲重生，在井旁对撒马利亚妇人讲活水。本课介绍这卷书，并带你读前四章。"
-  en: "John's Gospel opens: “In the beginning was the Word ... The Word became flesh, and lived among us.” Then John the Baptist points to Jesus and says, “Behold, the Lamb of God”; the first disciples follow Jesus and tell one another, “Come and see”; Jesus turns water into wine at Cana, speaks to Nicodemus about being born anew, and speaks to a Samaritan woman at a well about living water. This lesson introduces the book and guides you through its first four chapters."
+  zh: "约翰福音 1–4 章：道成了肉身，施洗约翰指着神的羔羊，门徒彼此说“你来看”，迦拿变水为酒，尼哥底母和撒马利亚妇人。"
+  en: "John 1–4: the Word made flesh, John pointing to the Lamb of God, disciples saying “come and see,” water into wine at Cana, Nicodemus and the Samaritan woman."
 unit: john
 order: 1
 minutes: 9

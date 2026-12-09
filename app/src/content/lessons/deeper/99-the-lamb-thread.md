@@ -3,8 +3,8 @@ title:
   zh: "羔羊主线：从亚伯的献祭到启示录的羔羊"
   en: "The lamb thread: from Abel's offering to the Lamb of Revelation"
 summary:
-  zh: "从创世记到启示录，献祭和羔羊的图像一再出现：亚伯献上头生的羊，亚伯拉罕说“神必自己预备作燔祭的羊羔”，逾越节的羔羊，利未记的献祭，以赛亚书 53 章被牵到宰杀之地的羊羔，施洗约翰说“看哪，神的羔羊”，启示录里站在宝座中间“像是被杀过的”羔羊。本课沿着这条线读整本圣经。"
-  en: "From Genesis to Revelation, images of sacrifice and the lamb keep appearing: Abel offering the firstborn of his flock, Abraham saying “God will provide himself the lamb,” the Passover lamb, the sacrifices of Leviticus, the lamb led to the slaughter in Isaiah 53, John the Baptist's “Behold, the Lamb of God,” and the Lamb in Revelation standing at the centre of the throne “as though it had been slain.” This lesson follows this thread through the whole Bible."
+  zh: "亚伯的献祭、“神必自己预备羊羔”、逾越节的羔羊、以赛亚的受苦仆人，到启示录宝座中的羔羊。羔羊的主线。"
+  en: "Abel's offering, “God will provide the lamb,” the Passover lamb, Isaiah's suffering servant, and the Lamb on Revelation's throne. The lamb thread."
 unit: whole-bible
 order: 7
 minutes: 8

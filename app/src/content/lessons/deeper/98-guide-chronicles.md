@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：历代志"
   en: "Book guide: Chronicles"
 summary:
-  zh: "历代志从亚当的家谱讲起，一直讲到波斯王塞鲁士下诏让被掳的人回去建殿。它和撒母耳记、列王纪讲的是同一段历史，却有不同的选择和重点：集中在大卫、圣殿和犹大，并且强调悔改和祷告。本课介绍历代志的写作目的、和列王纪的比较，以及它作为希伯来圣经最后一卷书的意义。"
-  en: "Chronicles begins with a genealogy from Adam and ends with the Persian king Cyrus decreeing that the exiles may return to build the temple. It covers the same history as Samuel and Kings but with different choices and emphases: it centres on David, the temple, and Judah, and it highlights repentance and prayer. This lesson introduces its purpose, how it compares with Kings, and its significance as the last book of the Hebrew Bible."
+  zh: "历代志从亚当的家谱讲到塞鲁士下诏，和撒母耳记、列王纪讲同一段历史，却集中在大卫家和圣殿。它写给归回的人。"
+  en: "Chronicles runs from Adam's genealogy to Cyrus' decree, covering the history of Samuel and Kings with a focus on David's house and the temple. It was written for the returned exiles."
 unit: guides-ot
 order: 10
 minutes: 8

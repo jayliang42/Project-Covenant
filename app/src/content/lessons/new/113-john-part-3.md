@@ -3,8 +3,8 @@ title:
   zh: "约翰福音（三）：复活在我，彼此相爱，我留下平安（11–17 章）"
   en: "John (3): I am the resurrection; love one another; my peace I give you (chapters 11–17)"
 summary:
-  zh: "这一段从拉撒路复活开始：耶稣说“复活在我，生命也在我”，也在坟前哭了。接着马利亚用香膏抹主，众人拿着棕树枝迎接他进耶路撒冷。最后一晚，耶稣为门徒洗脚，赐下彼此相爱的新命令，安慰他们“你们心里不要忧愁”，说“我是葡萄树，你们是枝子”，并为他们祷告。本课带你读第 11 到 17 章。"
-  en: "This section begins with the raising of Lazarus: Jesus says, “I am the resurrection and the life,” and weeps at the tomb. Then Mary anoints him with perfume, and crowds with palm branches welcome him into Jerusalem. On the last night, Jesus washes his disciples' feet, gives the new commandment to love one another, comforts them, “Don't let your heart be troubled,” says, “I am the vine. You are the branches,” and prays for them. This lesson guides you through chapters 11 to 17."
+  zh: "约翰福音 11–17 章：拉撒路复活、香膏、进耶路撒冷、洗脚、彼此相爱、葡萄树，以及耶稣临别的祷告。"
+  en: "John 11–17: Lazarus raised, the anointing, entry into Jerusalem, footwashing, the command to love, the vine, and Jesus' farewell prayer."
 unit: john
 order: 3
 minutes: 9

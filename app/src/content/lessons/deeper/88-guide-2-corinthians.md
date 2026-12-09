@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：哥林多后书"
   en: "Book guide: 2 Corinthians"
 summary:
-  zh: "哥林多后书是保罗最个人化的一封信。他在里面讲自己的眼泪、软弱、身上的“刺”，也为自己作使徒的身份辩护。在这些软弱中间，他写下“我的恩典够你用的”和“若有人在基督里，他就是新造的人”。本课介绍这封信的背景、内容和几处重要的经文。"
-  en: "2 Corinthians is Paul's most personal letter. He speaks of his tears, his weakness, and the “thorn” in his flesh, and he defends his calling as an apostle. In the middle of this weakness he writes, “My grace is sufficient for you,” and “If anyone is in Christ, he is a new creation.” This lesson introduces the letter's setting, contents, and several key passages."
+  zh: "哥林多后书是保罗最个人化的书信，讲他的眼泪、软弱和身上的刺，也为使徒的身份辩护，写下“我的恩典够你用的”。"
+  en: "Second Corinthians is Paul's most personal letter, speaking of his tears, weakness and thorn, defending his apostleship, and recording “My grace is sufficient for you.”"
 unit: guides-nt
 order: 8
 minutes: 9

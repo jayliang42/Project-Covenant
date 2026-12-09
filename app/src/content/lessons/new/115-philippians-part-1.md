@@ -3,8 +3,8 @@ title:
   zh: "腓立比书（一）：活着就是基督，以基督的心为心（1–2 章）"
   en: "Philippians (1): To live is Christ; have the mind of Christ (chapters 1–2)"
 summary:
-  zh: "《腓立比书》是保罗在捆锁中写给腓立比教会的感谢信，全书常常讲到喜乐。前两章里，保罗为他们感谢神，说“我活着就是基督，我死了就有益处”；劝他们行事为人与福音相称，存心谦卑，看别人比自己强；又用一首讲基督虚己的诗，叫他们“以基督耶稣的心为心”。本课介绍这封信，并带你读前两章。"
-  en: "Philippians is a letter of thanks Paul wrote in chains to the church in Philippi, and joy runs all through it. In the first two chapters Paul thanks God for them and says, “For to me to live is Christ, and to die is gain”; he urges them to live worthy of the gospel, in humility counting others better than themselves; and he uses a hymn about Christ emptying himself to call them to have the mind of Christ Jesus. This lesson introduces the letter and guides you through its first two chapters."
+  zh: "腓立比书 1–2 章：保罗在捆锁中感谢神，说“我活着就是基督”，劝信徒以基督的心为心，同心合意。"
+  en: "Philippians 1–2: in chains Paul gives thanks, says “to live is Christ,” and urges believers to have the mind of Christ and be united."
 unit: letter
 order: 7
 minutes: 8

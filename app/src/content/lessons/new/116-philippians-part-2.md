@@ -3,8 +3,8 @@ title:
   zh: "腓立比书（二）：向着标竿直跑，靠主常常喜乐（3–4 章）"
   en: "Philippians (2): Press on toward the goal; rejoice in the Lord always (chapters 3–4)"
 summary:
-  zh: "后两章里，保罗说他把从前看为有益的都当作有损的，“因我以认识我主基督耶稣为至宝”；他还没有完全，却“忘记背后，努力面前的，向着标竿直跑”。最后他劝两位同工和好，叫信徒“靠主常常喜乐”“应当一无挂虑”，又说他学会了知足：“我靠着那加给我力量的，凡事都能做。”本课带你读完这封信。"
-  en: "In the last two chapters Paul says he counts as loss everything he once valued, because of the surpassing worth of knowing Christ Jesus his Lord; he is not yet perfect, yet, “forgetting the things which are behind,” he presses on toward the goal. Finally he urges two co-workers to agree, tells believers to “Rejoice in the Lord always” and “In nothing be anxious,” and says he has learned contentment: “I can do all things through Christ, who strengthens me.” This lesson takes you through the end of the letter."
+  zh: "腓立比书 3–4 章：保罗以认识基督为至宝，向着标竿直跑，劝信徒靠主常常喜乐、一无挂虑。"
+  en: "Philippians 3–4: Paul counts knowing Christ as supreme, presses toward the goal, and urges believers to rejoice always and not be anxious."
 unit: letter
 order: 8
 minutes: 8
