@@ -30,7 +30,7 @@ const tabs = [
 ] as const;
 ---
 <!doctype html>
-<html lang="zh-Hans" data-lang-mode="zh" data-theme="system" data-size="m" data-has-track="no" style={accent ? `--accent:${accent}` : undefined} data-base={url('')}>
+<html lang="zh-Hans" data-lang-mode="zh" data-theme="system" data-size="m" data-pair="sentence" data-has-track="no" style={accent ? `--accent:${accent}` : undefined} data-base={url('')}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -51,6 +51,7 @@ const tabs = [
         if (o.lang) d.dataset.langMode = o.lang;
         if (o.theme) d.dataset.theme = o.theme;
         if (o.size) d.dataset.size = o.size;
+        if (o.pair) d.dataset.pair = o.pair;
         if (s.track) { d.dataset.hasTrack = 'yes'; d.dataset.track = s.track; }
         if (o.lang === 'en') d.lang = 'en';
       } catch (e) {}

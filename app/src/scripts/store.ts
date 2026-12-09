@@ -15,7 +15,7 @@ export interface State {
   last?: string;
   /** distinct local dates (YYYY-MM-DD) with any completed lesson */
   days: string[];
-  settings: { lang: LangMode; theme: 'system' | 'light' | 'dark'; size: 'm' | 'l' | 'xl' };
+  settings: { lang: LangMode; theme: 'system' | 'light' | 'dark'; size: 'm' | 'l' | 'xl'; pair?: 'sentence' | 'paragraph' };
   /** Spaced review of quiz questions: "lessonId#index" -> next due date and how many times in a row it was right. */
   review?: Record<string, { due: string; step: number }>;
   /** Verses the reader saved, keyed by English reference. Reviewed the same way. */

@@ -69,6 +69,7 @@ function applySettings(s: State) {
   d.dataset.langMode = s.settings.lang;
   d.dataset.theme = s.settings.theme;
   d.dataset.size = s.settings.size;
+  d.dataset.pair = s.settings.pair || 'sentence';
   d.dataset.hasTrack = s.track ? 'yes' : 'no';
   if (s.track) d.dataset.track = s.track;
   else delete d.dataset.track;
@@ -78,6 +79,7 @@ function applySettings(s: State) {
   $$('[data-set-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setLang === s.settings.lang)));
   $$('[data-set-theme]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setTheme === s.settings.theme)));
   $$('[data-set-size]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setSize === s.settings.size)));
+  $$('[data-set-pair]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setPair === (s.settings.pair || 'sentence'))));
 }
 
 document.addEventListener('click', (e) => {
@@ -92,6 +94,8 @@ document.addEventListener('click', (e) => {
   if (theme) store.update((s) => (s.settings.theme = theme.dataset.setTheme as State['settings']['theme']));
   const size = target.closest<HTMLElement>('[data-set-size]');
   if (size) store.update((s) => (s.settings.size = size.dataset.setSize as State['settings']['size']));
+  const pair = target.closest<HTMLElement>('[data-set-pair]');
+  if (pair) store.update((s) => (s.settings.pair = pair.dataset.setPair as 'sentence' | 'paragraph'));
 
   const choose = target.closest<HTMLElement>('[data-choose-track], [data-set-track]');
   if (choose) {

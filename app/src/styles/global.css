@@ -91,6 +91,16 @@ html[data-lang-mode="both"] .prose :is(th, td) .lang-seg[data-lang="en"] { font-
 html[data-lang-mode="both"] .prose p[data-lang="zh"] + p[data-lang="en"] { margin-top: -0.55em; }
 html[data-lang-mode="both"] :is(.crumbs, .side-tracks, .node-text small, .track-tagline, .question-tag) .bi-en { display: none; }
 
+/* Sentence-by-sentence 中英: rehypeSentencePairs adds span.sent-pairs to a paragraph whose
+   Chinese and English split into the same number of sentences. */
+.sent-pairs { display: none; }
+html[data-lang-mode="both"][data-pair="sentence"] .has-pairs > .lang-seg { display: none; }
+html[data-lang-mode="both"][data-pair="sentence"] .has-pairs > .sent-pairs { display: block; }
+.sent-pair { display: block; }
+.sent-pair + .sent-pair { margin-top: 0.55em; }
+.sent-pair > .sp-zh, .sent-pair > .sp-en { display: block; }
+.sent-pair > .sp-en { color: var(--muted); font-size: 0.94em; margin-top: 0.15em; }
+
 /* ---------- onboarding vs dashboard ---------- */
 html[data-has-track="no"] [data-show-when="has-track"],
 html[data-has-track="yes"] [data-show-when="no-track"] { display: none; }
