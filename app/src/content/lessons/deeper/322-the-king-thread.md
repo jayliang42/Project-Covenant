@@ -35,11 +35,11 @@ check:
     explain: { zh: "神对撒母耳说：“他们不是厌弃你，乃是厌弃我，不要我作他们的王”（撒上 8:7）。百姓不满撒母耳的儿子们，但神指出更深的问题：他们不要神作王。", en: "God told Samuel, “they have not rejected you, but they have rejected me as the king over them” (1 Samuel 8:7). The people objected to Samuel's sons, but God named the deeper problem: they did not want God as king." }
   - q: { zh: "启示录说骑白马的那一位衣服上写着什么名字？", en: "In Revelation, what name is written on the garment of the rider?" }
     options:
-      - { zh: "神的道", en: "The Word of God" }
+      - { zh: "犹大的狮子，大卫的根", en: "Lion of Judah, Root of David" }
       - { zh: "万王之王，万主之主", en: "King of kings and Lord of lords" }
-      - { zh: "诚信真实", en: "Faithful and True" }
+      - { zh: "以色列的王，大卫的子孙", en: "King of Israel, Son of David" }
     answer: 1
-    explain: { zh: "启示录 19:16 说，在他衣服和大腿上写着名字，说：“万王之王，万主之主。”同一段里他也被称为“诚信真实”（19:11）和“神的道”（19:13），但写在衣服上的是这个名字。", en: "Revelation 19:16: on his garment and thigh is written, “KING OF KINGS, AND LORD OF LORDS.” In the same passage he is called Faithful and True (19:11) and the Word of God (19:13), but this is the name on his garment." }
+    explain: { zh: "启示录 19:16 说，在他衣服和大腿上写着名字，说：“万王之王，万主之主。”“犹大支派中的狮子，大卫的根”是启示录 5:5 对他的称呼，写在衣服上的是“万王之王，万主之主”。", en: "Revelation 19:16: on his garment and thigh is written, “KING OF KINGS, AND LORD OF LORDS.” “The Lion of the tribe of Judah, the Root of David” is his title in Revelation 5:5; the name on the garment is King of kings and Lord of lords." }
 ---
 
 ## 耶和华必作王 | Yahweh will reign

@@ -31,18 +31,18 @@ reflect:
 check:
   - q: { zh: "好撒马利亚人怎样照顾受伤的人？", en: "How did the good Samaritan care for the wounded man?" }
     options:
-      - { zh: "用油和酒倒在伤处，包裹好，带到店里照应", en: "He poured oil and wine on the wounds, bandaged them, and took him to an inn" }
-      - { zh: "只为他祷告就走了", en: "He prayed for him and left" }
-      - { zh: "叫祭司来", en: "He called a priest" }
-    answer: 0
-    explain: { zh: "见路加福音 10:34。", en: "See Luke 10:34." }
+      - { zh: "为他祷告以后，请路过的人照顾", en: "Prayed for him and asked passersby to help" }
+      - { zh: "赶到耶路撒冷，请祭司来医治", en: "Hurried to Jerusalem to bring a priest" }
+      - { zh: "用油和酒倒在伤处，包好，带到店里照应", en: "Poured on oil and wine, bandaged him, took him to an inn" }
+    answer: 2
+    explain: { zh: "撒马利亚人“上前用油和酒倒在他的伤处，包裹好了，扶他骑上自己的牲口，带到店里去照应他”（路 10:34），第二天还留下钱给店主。照顾病人包括具体的医治和花费。", en: "The Samaritan bound up his wounds, pouring on oil and wine, set him on his own animal, brought him to an inn and took care of him (Luke 10:34), leaving money with the innkeeper. Care for the sick includes practical treatment and cost." }
   - q: { zh: "按利未记，身上有长大麻风灾病的人要住在哪里？", en: "According to Leviticus, where did a person with the skin disease have to live?" }
     options:
+      - { zh: "在会幕门口", en: "At the tent of meeting's door" }
+      - { zh: "在祭司家里", en: "In the priest's house" }
       - { zh: "独居营外", en: "Alone, outside the camp" }
-      - { zh: "住在圣殿里", en: "In the temple" }
-      - { zh: "和家人一起住", en: "With the family" }
-    answer: 0
-    explain: { zh: "见利未记 13:45-46。", en: "See Leviticus 13:45-46." }
+    answer: 2
+    explain: { zh: "利未记 13:46 说，灾病在他身上的日子，他便是不洁净，“就要独居营外”。所以福音书里耶稣伸手摸长大麻风的人，格外引人注意（可 1:41）。", en: "Leviticus 13:46: while the disease lasts he is unclean and “shall dwell alone,” outside the camp. That is why Jesus touching a man with leprosy stands out in the Gospels (Mark 1:41)." }
 ---
 
 ## 医生和简单的药方 | Physicians and simple remedies

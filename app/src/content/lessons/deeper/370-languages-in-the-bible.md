@@ -31,11 +31,11 @@ reflect:
 check:
   - q: { zh: "约翰福音说，十字架上的名号是用哪几种文字写的？", en: "According to John, in which languages was the title on the cross written?" }
     options:
-      - { zh: "希伯来、罗马（拉丁）、希腊", en: "Hebrew, Latin, and Greek" }
-      - { zh: "埃及文、波斯文、希腊文", en: "Egyptian, Persian, and Greek" }
-      - { zh: "只有希腊文", en: "Greek only" }
-    answer: 0
-    explain: { zh: "见约翰福音 19:20。", en: "See John 19:20." }
+      - { zh: "希伯来、波斯、拉丁", en: "Hebrew, Persian and Latin" }
+      - { zh: "希伯来、罗马（拉丁）、希腊", en: "Hebrew, Latin and Greek" }
+      - { zh: "亚兰、埃及、希腊", en: "Aramaic, Egyptian and Greek" }
+    answer: 1
+    explain: { zh: "约翰福音 19:20 说，名号“是用希伯来、罗马、希腊三样文字写的”，因为钉十字架的地方离城近，许多人念这名号。希伯来文给本地人，拉丁文是罗马官方，希腊文是当时通行的语言。", en: "John 19:20 says the title was written in Hebrew, Latin and Greek, and many read it because the place was near the city. Hebrew for locals, Latin for Roman officialdom, Greek as the common language." }
   - q: { zh: "旧约哪两卷书里有用亚兰文写的部分？", en: "Which two Old Testament books contain portions written in Aramaic?" }
     options:
       - { zh: "但以理书和以斯拉记", en: "Daniel and Ezra" }

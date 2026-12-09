@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "会幕里，亚伦什么时候在香坛上烧香？", en: "When did Aaron burn incense on the altar in the tabernacle?" }
     options:
-      - { zh: "每天早晨收拾灯和黄昏点灯的时候", en: "Every morning when he tended the lamps and every evening when he lit them" }
-      - { zh: "一年只有一次", en: "Only once a year" }
-      - { zh: "只在打仗以前", en: "Only before battles" }
+      - { zh: "每天早晨收拾灯和黄昏点灯的时候", en: "Every morning and evening when tending the lamps" }
+      - { zh: "每年赎罪日进入至圣所的时候", en: "Once a year on the Day of Atonement" }
+      - { zh: "每个安息日献祭以后", en: "After each Sabbath sacrifice" }
     answer: 0
-    explain: { zh: "见出埃及记 30:7-8。", en: "See Exodus 30:7-8." }
+    explain: { zh: "出埃及记 30:7-8 说，亚伦每早晨收拾灯的时候要烧香，黄昏点灯的时候也要在耶和华面前烧香，“作为世世代代常烧的香”。赎罪日带香进至圣所是另外一条规定（利 16:12-13）。", en: "Exodus 30:7-8: Aaron burns incense every morning when he tends the lamps and every evening when he lights them, a perpetual incense. Bringing incense into the Most Holy Place on the Day of Atonement is a separate rule (Leviticus 16:12-13)." }
   - q: { zh: "启示录 5 章说，金炉里盛满的香是什么？", en: "According to Revelation 5, what is the incense in the golden bowls?" }
     options:
+      - { zh: "列国的财宝", en: "The wealth of the nations" }
       - { zh: "众圣徒的祈祷", en: "The prayers of the saints" }
-      - { zh: "天使的赞美", en: "The praises of angels" }
-      - { zh: "列国的财宝", en: "The treasures of the nations" }
-    answer: 0
-    explain: { zh: "见启示录 5:8。", en: "See Revelation 5:8." }
+      - { zh: "天使的赞美", en: "The angels' praise" }
+    answer: 1
+    explain: { zh: "启示录 5:8 说，长老们各拿着琴和盛满了香的金炉，“这香就是众圣徒的祈祷”。诗篇 141:2 也说：“愿我的祷告如香陈列在你面前。”", en: "Revelation 5:8: the elders held harps and golden bowls full of incense, “which are the prayers of the saints.” Psalm 141:2 also asks that prayer be set before God like incense." }
 ---
 
 ## 会幕里的香坛 | The altar of incense in the tabernacle

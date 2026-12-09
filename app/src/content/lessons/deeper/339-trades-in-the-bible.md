@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗和百基拉、亚居拉做的是什么行业？", en: "What trade did Paul share with Priscilla and Aquila?" }
     options:
+      - { zh: "染紫色布", en: "Dyeing purple cloth" }
+      - { zh: "硝皮革", en: "Tanning leather" }
       - { zh: "制造帐棚", en: "Tentmaking" }
-      - { zh: "打鱼", en: "Fishing" }
-      - { zh: "收税", en: "Tax collecting" }
-    answer: 0
-    explain: { zh: "见使徒行传 18:3。", en: "See Acts 18:3." }
+    answer: 2
+    explain: { zh: "使徒行传 18:3 说，百基拉和亚居拉“本是制造帐棚为业”，保罗与他们同业，就和他们同住做工。保罗常靠这手艺供应自己，免得加重教会的负担。", en: "Acts 18:3 says Priscilla and Aquila were tentmakers by trade, and Paul, of the same trade, lived and worked with them. Paul often supported himself this way so as not to burden the churches." }
   - q: { zh: "神用什么充满比撒列，让他做会幕里的巧工？", en: "With what did God fill Bezalel for the skilled work of the tabernacle?" }
     options:
+      - { zh: "祭司的膏油", en: "The priests' anointing oil" }
+      - { zh: "法老的智慧", en: "Pharaoh's wisdom" }
       - { zh: "神的灵", en: "The Spirit of God" }
-      - { zh: "金银财宝", en: "Gold and treasure" }
-      - { zh: "君王的权柄", en: "Royal authority" }
-    answer: 0
-    explain: { zh: "见出埃及记 31:2-5。", en: "See Exodus 31:2-5." }
+    answer: 2
+    explain: { zh: "神说：“我也以我的灵充满了他，使他有智慧，有聪明，有知识，能做各样的工”（出 31:3），去做金、银、铜、宝石和木头的工艺。圣经里头一个被说成被神的灵充满的人，是一位工匠。", en: "God said, “I have filled him with the Spirit of God, in wisdom, and in understanding, and in knowledge, and in all kinds of workmanship” (Exodus 31:3), for work in gold, silver, bronze, stone and wood. Among the first people Scripture says were filled with God's Spirit is a craftsman." }
 ---
 
 ## 木匠的儿子 | The carpenter's son

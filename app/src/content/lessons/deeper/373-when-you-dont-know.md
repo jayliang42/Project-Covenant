@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "庇哩亚人听了保罗的道以后做了什么？", en: "What did the Bereans do after hearing Paul's message?" }
     options:
-      - { zh: "天天考查圣经，要晓得这道是与不是", en: "Examined the Scriptures daily to see whether these things were so" }
-      - { zh: "立刻把保罗赶出去", en: "Drove Paul out at once" }
-      - { zh: "只听不查", en: "Listened without checking" }
-    answer: 0
-    explain: { zh: "见使徒行传 17:11。", en: "See Acts 17:11." }
+      - { zh: "请耶路撒冷的使徒来裁决", en: "Asked the Jerusalem apostles to decide" }
+      - { zh: "天天考查圣经，要晓得这道是与不是", en: "Searched the Scriptures daily to check it" }
+      - { zh: "立刻把保罗赶出城去", en: "Drove Paul out of town at once" }
+    answer: 1
+    explain: { zh: "使徒行传 17:11 说，庇哩亚人甘心领受这道，“天天考查圣经，要晓得这道是与不是”。路加称赞他们比帖撒罗尼迦的人更开明。有疑问的时候，可以带着问题去查考圣经。", en: "Acts 17:11: the Bereans received the word readily, examining the Scriptures daily to see whether these things were so, and Luke commends them. When unsure, we can take our questions to Scripture." }
   - q: { zh: "百基拉和亚居拉听见亚波罗讲道以后怎样做？", en: "What did Priscilla and Aquila do after hearing Apollos preach?" }
     options:
-      - { zh: "接他来，将神的道给他讲解更加详细", en: "Took him aside and explained the way of God to him more accurately" }
-      - { zh: "当众批评他", en: "Criticized him publicly" }
-      - { zh: "不理他", en: "Ignored him" }
-    answer: 0
-    explain: { zh: "见使徒行传 18:26。", en: "See Acts 18:26." }
+      - { zh: "写信叫各教会不要接待他", en: "Wrote to churches not to receive him" }
+      - { zh: "接他来，将神的道给他讲解更加详细", en: "Took him aside and explained the way more accurately" }
+      - { zh: "在会堂里当众纠正他", en: "Corrected him publicly in the synagogue" }
+    answer: 1
+    explain: { zh: "亚波罗只晓得约翰的洗礼。百基拉、亚居拉听见他讲道，“就接他来，将神的道给他讲解更加详细”（徒 18:26）。后来亚波罗去亚该亚，大大帮助了信徒（18:27-28）。", en: "Apollos knew only John's baptism. Priscilla and Aquila heard him, took him aside and explained the way of God more accurately (Acts 18:26). He then went to Achaia and was a great help to the believers (18:27-28)." }
 ---
 
 ## 带领的人也有限 | Leaders know in part too

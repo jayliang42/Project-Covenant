@@ -35,9 +35,9 @@ check:
     explain: { zh: "利未记 25:9-10 说，第五十年的七月初十日，就是赎罪日，要在遍地发出角声，宣告自由，各人要归自己的产业。赎罪以后宣告自由，次序值得留意。", en: "Leviticus 25:9-10: in the fiftieth year, on the tenth day of the seventh month, the Day of Atonement, the trumpet sounds throughout the land proclaiming liberty, and each returns to his property. Liberty is proclaimed after atonement." }
   - q: { zh: "保罗说，号筒末次吹响的时候会发生什么？", en: "According to Paul, what happens at the last trumpet?" }
     options:
-      - { zh: "耶路撒冷的城墙要倒塌", en: "Jerusalem's walls fall" }
-      - { zh: "圣殿要重新建造", en: "The temple is rebuilt" }
-      - { zh: "死人复活成为不朽坏的，我们也要改变", en: "The dead are raised imperishable, and we are changed" }
+      - { zh: "耶路撒冷的城墙倒塌，列国上来朝拜", en: "Jerusalem's walls fall and the nations come up" }
+      - { zh: "圣殿重新建造，祭司重新献祭", en: "The temple is rebuilt and priests sacrifice again" }
+      - { zh: "死人复活成为不朽坏的，我们也要改变", en: "The dead are raised incorruptible, and we are changed" }
     answer: 2
     explain: { zh: "保罗说：“就在一霎时，眨眼之间，号筒末次吹响的时候……死人要复活成为不朽坏的，我们也要改变”（林前 15:52）。帖撒罗尼迦前书 4:16 也说主必从天降临，有神的号吹响。", en: "Paul wrote, in a moment, in the twinkling of an eye, at the last trumpet, the dead will be raised incorruptible, and we will be changed (1 Corinthians 15:52). 1 Thessalonians 4:16 also says the Lord will descend with the trumpet of God." }
 ---

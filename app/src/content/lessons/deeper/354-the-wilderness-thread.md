@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "夏甲在旷野怎样称呼那对她说话的耶和华？", en: "What did Hagar call Yahweh who spoke to her in the wilderness?" }
     options:
-      - { zh: "看顾人的神", en: "A God who sees" }
+      - { zh: "看顾人的神", en: "The God who sees" }
       - { zh: "万军之耶和华", en: "Yahweh of Armies" }
       - { zh: "全能的神", en: "God Almighty" }
     answer: 0
-    explain: { zh: "见创世记 16:13。", en: "See Genesis 16:13." }
+    explain: { zh: "夏甲逃到旷野，耶和华的使者在水泉旁遇见她。她就称那对她说话的耶和华为“看顾人的神”（创 16:13）。一个被赶走的使女在旷野被神看见。", en: "Hagar fled into the wilderness, and the angel of Yahweh found her by a spring. She called Yahweh who spoke to her “a God who sees” (Genesis 16:13). A slave woman driven away was seen by God in the wilderness." }
   - q: { zh: "申命记 8 章说，神在旷野引导以色列四十年，是为了什么？", en: "According to Deuteronomy 8, why did God lead Israel forty years in the wilderness?" }
     options:
-      - { zh: "苦炼他们，试验他们，要知道他们心内如何", en: "To humble and test them, to know what was in their hearts" }
-      - { zh: "因为找不到路", en: "Because they were lost" }
-      - { zh: "为了让他们发财", en: "To make them rich" }
-    answer: 0
-    explain: { zh: "见申命记 8:2。", en: "See Deuteronomy 8:2." }
+      - { zh: "等埃及人不再追赶他们", en: "To wait until Egypt stopped pursuing" }
+      - { zh: "苦炼他们，试验他们，知道他们心内如何", en: "To humble and test them, to know their heart" }
+      - { zh: "因为找不到去迦南的路", en: "Because they could not find the way" }
+    answer: 1
+    explain: { zh: "申命记 8:2 说，神在旷野引导他们这四十年，“是要苦炼你，试验你，要知道你心内如何，肯守他的诫命不肯”。8:3 说神也用吗哪叫他们知道，人活着要靠神口里所出的一切话。", en: "Deuteronomy 8:2: God led them forty years in the wilderness to humble and test them, to know what was in their heart, whether they would keep his commands. 8:3 adds that the manna taught them people live by every word from God's mouth." }
 ---
 
 ## 旷野里的水泉 | A spring in the wilderness

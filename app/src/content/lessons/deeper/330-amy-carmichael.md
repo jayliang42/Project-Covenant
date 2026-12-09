@@ -40,9 +40,9 @@ check:
     explain: { zh: "艾米·卡迈克尔在印度南部的杜纳威建立团契，收容和照顾处境危险的孩子，许多是被献给庙宇的女孩。她在那里服事了五十多年，一直没有回英国。", en: "Amy Carmichael founded the Dohnavur Fellowship in south India to rescue and care for children at risk, many of them girls dedicated to temples. She served there more than fifty years without returning to Britain." }
   - q: { zh: "孩子们怎样称呼她？", en: "What did the children call her?" }
     options:
-      - { zh: "姐姐", en: "Big sister" }
+      - { zh: "古鲁（老师）", en: "Guru (teacher)" }
       - { zh: "阿妈（母亲）", en: "Amma (mother)" }
-      - { zh: "老师", en: "Teacher" }
+      - { zh: "阿卡（姐姐）", en: "Akka (elder sister)" }
     answer: 1
     explain: { zh: "杜纳威的孩子们叫她“阿妈”，在泰米尔语里是母亲的意思。她像母亲一样和孩子们同住。", en: "The children at Dohnavur called her “Amma,” Tamil for mother. She lived among them as a mother." }
 ---

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "亚伯拉罕为所多玛求情时，问了神什么问题？", en: "What question did Abraham ask God as he interceded for Sodom?" }
     options:
-      - { zh: "审判全地的主岂不行公义吗？", en: "Shouldn’t the Judge of all the earth do right?" }
-      - { zh: "你为什么离弃我？", en: "Why have you forsaken me?" }
-      - { zh: "你的名叫什么？", en: "What is your name?" }
+      - { zh: "审判全地的主岂不行公义吗？", en: "Shall not the Judge of all the earth do right?" }
+      - { zh: "你为什么不早一点告诉我？", en: "Why did you not tell me sooner?" }
+      - { zh: "所多玛的罪真有那么重吗？", en: "Is Sodom's sin really so great?" }
     answer: 0
-    explain: { zh: "见创世记 18:25。", en: "See Genesis 18:25." }
+    explain: { zh: "亚伯拉罕说，将义人与恶人同杀，这断不是你所行的，“审判全地的主岂不行公义吗？”（创 18:25）。他是根据神的公义来求情。", en: "Abraham said it was far from God to kill the righteous with the wicked: “Shouldn’t the Judge of all the earth do right?” (Genesis 18:25). He pleaded on the basis of God's justice." }
   - q: { zh: "保罗说，神设立耶稣作挽回祭，是要显明什么？", en: "According to Paul, what did God show by setting forth Jesus as an atoning sacrifice?" }
     options:
-      - { zh: "神自己为义，也称信耶稣的人为义", en: "That he himself is just and the justifier of the one who has faith in Jesus" }
-      - { zh: "神不在乎罪", en: "That God does not care about sin" }
-      - { zh: "人可以靠自己称义", en: "That people can justify themselves" }
+      - { zh: "神自己为义，也称信耶稣的人为义", en: "He is just and justifies those who believe in Jesus" }
+      - { zh: "神从前不计较罪，以后也不会计较", en: "God has overlooked sin and always will" }
+      - { zh: "人只要尽力行善，就可以称义", en: "People are justified by trying their best" }
     answer: 0
-    explain: { zh: "见罗马书 3:25-26。", en: "See Romans 3:25-26." }
+    explain: { zh: "罗马书 3:25-26 说，神设立耶稣作挽回祭，是要显明他的义，“使人知道他自己为义，也称信耶稣的人为义”。神赦免罪人，同时也没有放弃公义。", en: "Romans 3:25-26: God set forth Jesus as an atoning sacrifice to show his righteousness, “that he might himself be just, and the justifier of him who has faith in Jesus.” God forgives sinners without giving up justice." }
 ---
 
 ## 审判全地的主 | The Judge of all the earth

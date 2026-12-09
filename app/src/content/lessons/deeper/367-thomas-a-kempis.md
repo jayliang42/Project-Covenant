@@ -35,18 +35,18 @@ reflect:
 check:
   - q: { zh: "托马斯在修道院里主要做什么工作？", en: "What was Thomas's main work in the monastery?" }
     options:
+      - { zh: "管理修道院的田地和收成", en: "Managing the monastery's farms" }
+      - { zh: "在附近的城里讲道和施洗", en: "Preaching and baptizing in nearby towns" }
       - { zh: "抄写书卷，教导初入修道院的人", en: "Copying manuscripts and guiding novices" }
-      - { zh: "带领军队", en: "Leading armies" }
-      - { zh: "在大学里教天文学", en: "Teaching astronomy at a university" }
-    answer: 0
+    answer: 2
     explain: { zh: "根据大英百科全书，他一生致力于抄写书卷和指导初学修士。", en: "According to Britannica, he devoted his life to copying manuscripts and directing novices." }
   - q: { zh: "关于《效法基督》的作者，下面哪种说法比较准确？", en: "Which statement about the authorship of The Imitation of Christ is most accurate?" }
     options:
-      - { zh: "一般认为是托马斯写的，但仍有争论", en: "It is generally attributed to Thomas, though this is debated" }
-      - { zh: "毫无疑问是马丁·路德写的", en: "It was certainly written by Martin Luther" }
-      - { zh: "是新约的一卷书", en: "It is a book of the New Testament" }
+      - { zh: "一般认为是托马斯写的，但仍有争论", en: "Usually credited to Thomas, though disputed" }
+      - { zh: "确定是神学家热尔松写的", en: "Certainly by the theologian Jean Gerson" }
+      - { zh: "是许多修士共同编成的会规", en: "A rule compiled by many monks" }
     answer: 0
-    explain: { zh: "见“《效法基督》”一段。", en: "See the section “The Imitation of Christ.”" }
+    explain: { zh: "《效法基督》由 1418 到 1427 年间写成的四本小书合成。大英百科全书说作者是谁“仍有争论”，但很可能是托马斯写的。", en: "The Imitation of Christ gathers four small books written between 1418 and 1427. Britannica says the authorship is “in dispute,” but Thomas probably wrote it." }
 ---
 
 ## 肯彭来的少年 | A youth from Kempen

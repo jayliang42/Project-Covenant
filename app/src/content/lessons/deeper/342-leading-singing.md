@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "歌罗西书 3:16 说，诗章、颂词、灵歌可以用来做什么？", en: "According to Colossians 3:16, what can psalms, hymns, and spiritual songs be used for?" }
     options:
+      - { zh: "表现个人的才华", en: "Displaying personal talent" }
+      - { zh: "填满聚会的时间", en: "Filling time in the meeting" }
       - { zh: "彼此教导，互相劝戒", en: "Teaching and admonishing one another" }
-      - { zh: "表现个人的才华", en: "Showing off personal talent" }
-      - { zh: "填满聚会的时间", en: "Filling up meeting time" }
-    answer: 0
-    explain: { zh: "见歌罗西书 3:16。", en: "See Colossians 3:16." }
+    answer: 2
+    explain: { zh: "歌罗西书 3:16 说，要用诗章、颂词、灵歌，彼此教导，互相劝戒，心被恩感，歌颂神。唱诗是向神歌颂，也是彼此教导。", en: "Colossians 3:16 says to teach and admonish one another with psalms, hymns and spiritual songs, singing with grace in the heart to the Lord. Singing is praise to God and also teaching one another." }
   - q: { zh: "保罗说他要怎样歌唱？", en: "How did Paul say he would sing?" }
     options:
       - { zh: "用灵歌唱，也用悟性歌唱", en: "With the spirit and with the understanding" }
-      - { zh: "只用灵歌唱", en: "With the spirit only" }
-      - { zh: "只在私下歌唱", en: "Only in private" }
+      - { zh: "只用灵歌唱，不必明白", en: "With the spirit only, without understanding" }
+      - { zh: "只在私下歌唱，不在会中", en: "Only in private, never in the meeting" }
     answer: 0
-    explain: { zh: "见哥林多前书 14:15。", en: "See 1 Corinthians 14:15." }
+    explain: { zh: "保罗说：“我要用灵歌唱，也要用悟性歌唱”（林前 14:15）。在会中唱的、说的，要让别人也能明白，大家才能说“阿们”，得着造就（14:16-17）。", en: "Paul wrote, “I will sing with the spirit, and I will sing with the understanding also” (1 Corinthians 14:15). What is sung in the meeting should be understood by others, so they can say “Amen” and be built up (14:16-17)." }
 ---
 
 ## 唱诗也是教导 | Singing is also teaching

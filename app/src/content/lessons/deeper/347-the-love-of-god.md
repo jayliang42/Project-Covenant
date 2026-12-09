@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "申命记 7 章说，耶和华拣选以色列，是因为什么？", en: "According to Deuteronomy 7, why did Yahweh choose Israel?" }
     options:
-      - { zh: "因为耶和华爱他们，又要守向列祖所起的誓", en: "Because Yahweh loved them and kept the oath he swore to their fathers" }
-      - { zh: "因为他们人数最多", en: "Because they were the most numerous" }
-      - { zh: "因为他们比别的民族更好", en: "Because they were better than other peoples" }
+      - { zh: "因为耶和华爱他们，又要守向列祖起的誓", en: "Because Yahweh loved them and kept his oath" }
+      - { zh: "因为他们的人数在万民中最多", en: "Because they were the most numerous" }
+      - { zh: "因为他们比别的民族更公义", en: "Because they were more righteous than others" }
     answer: 0
-    explain: { zh: "见申命记 7:7-8。", en: "See Deuteronomy 7:7-8." }
+    explain: { zh: "申命记 7:7-8 说，耶和华拣选以色列，并非因他们人数多，他们在万民中是最少的；“只因耶和华爱你们，又因要守他向你们列祖所起的誓”。9:4-6 也说，这不是因为他们的义。", en: "Deuteronomy 7:7-8: Yahweh did not choose Israel for their numbers, for they were the fewest; it was because Yahweh loved them and kept the oath he swore to their fathers. 9:4-6 adds it was not for their righteousness either." }
   - q: { zh: "希伯来书说，主怎样对待他所爱的人？", en: "According to Hebrews, how does the Lord treat those he loves?" }
     options:
+      - { zh: "由他们任意而行", en: "He leaves them alone" }
+      - { zh: "给他们想要的一切", en: "He gives them all they want" }
       - { zh: "管教他们", en: "He disciplines them" }
-      - { zh: "从来不管他们", en: "He leaves them to themselves" }
-      - { zh: "只给他们想要的", en: "He gives them only what they want" }
-    answer: 0
-    explain: { zh: "见希伯来书 12:6。", en: "See Hebrews 12:6." }
+    answer: 2
+    explain: { zh: "希伯来书 12:6 说：“因为主所爱的，他必管教。”作者引用箴言 3:11-12，说管教表明我们是他的儿女，为要我们在他的圣洁上有分（来 12:10）。", en: "Hebrews 12:6: “for whom the Lord loves, he disciplines.” Quoting Proverbs 3:11-12, the writer says discipline shows we are his children and is for our good, that we may share his holiness (Hebrews 12:10)." }
 ---
 
 ## 神就是爱 | God is love

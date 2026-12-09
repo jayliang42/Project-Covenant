@@ -44,11 +44,11 @@ check:
     explain: { zh: "见威斯敏斯特信条第 17 章第 1 节。", en: "See Westminster Confession 17.1." }
   - q: { zh: "循道宗的信条怎样说受了圣灵以后的人？", en: "What do the Methodist Articles say about those who have received the Holy Spirit?" }
     options:
-      - { zh: "可能离开恩典，也可能靠神的恩典再起来、改过", en: "They may fall away from grace and, by God's grace, rise again and amend their lives" }
-      - { zh: "在今生不会再犯罪", en: "They can no longer sin in this life" }
-      - { zh: "犯了罪就不能再悔改", en: "If they sin they can never repent" }
+      - { zh: "可能离开恩典，也可能靠神的恩典再起来、改过", en: "They may fall from grace, and by God's grace rise again" }
+      - { zh: "在今生不会再犯任何罪，已经完全成圣", en: "They can no longer sin in this life" }
+      - { zh: "犯了罪就不能再悔改，也不能再蒙赦免", en: "If they sin they can never repent again" }
     answer: 0
-    explain: { zh: "见循道宗二十五条信条第 12 条“论称义以后的罪”。", en: "See Article XII of the Methodist Articles, “Of Sin After Justification.”" }
+    explain: { zh: "循道宗二十五条信条第 12 条“论称义以后的罪”说，受了圣灵以后，人可能离开所得的恩典，陷在罪里，也可能靠神的恩典再起来、改过。所以它不接受“信了就不会再犯罪”，也不接受“犯了罪就不能悔改”。", en: "Article XII of the Methodist Articles, “Of Sin After Justification,” says that after receiving the Holy Ghost we may depart from grace and fall into sin, and by God's grace rise again and amend our lives. It rejects both “believers can no longer sin” and “those who fall cannot repent.”" }
 ---
 
 ## 两组经文 | Two sets of passages

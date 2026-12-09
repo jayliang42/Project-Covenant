@@ -35,11 +35,11 @@ check:
     explain: { zh: "以赛亚看见撒拉弗彼此呼喊：“圣哉！圣哉！圣哉！万军之耶和华；他的荣光充满全地”（赛 6:3）。以赛亚就说：“祸哉！我灭亡了，因为我是嘴唇不洁的人”（6:5）。神的圣洁让人看见自己的不洁。", en: "Isaiah saw seraphim calling, “Holy, holy, holy, is Yahweh of Armies! The whole earth is full of his glory!” (Isaiah 6:3). Isaiah cried, “Woe is me! For I am undone, because I am a man of unclean lips” (6:5). God's holiness exposes human uncleanness." }
   - q: { zh: "彼得前书 1:16 引用了哪一句经文？", en: "Which words does 1 Peter 1:16 quote?" }
     options:
-      - { zh: "你们要敬畏耶和华", en: "Fear Yahweh" }
+      - { zh: "你们要爱人如己，我是耶和华", en: "Love your neighbor as yourself; I am Yahweh" }
       - { zh: "你们要圣洁，因为我是圣洁的", en: "Be holy, for I am holy" }
-      - { zh: "你们要爱人如己", en: "Love your neighbor as yourself" }
+      - { zh: "你们要敬畏耶和华，事奉他", en: "Fear Yahweh and serve him" }
     answer: 1
-    explain: { zh: "这句话出自利未记，例如利未记 19:2。", en: "These words come from Leviticus, for example Leviticus 19:2." }
+    explain: { zh: "彼得前书 1:15-16 说，那召你们的既是圣洁，你们在一切所行的事上也要圣洁，因为经上记着说：“你们要圣洁，因为我是圣洁的。”他引的是利未记，例如利未记 11:44 和 19:2。", en: "1 Peter 1:15-16 says that as he who called you is holy, you also be holy in all your behavior, “because it is written, ‘You shall be holy; for I am holy.’” Peter is quoting Leviticus, for example 11:44 and 19:2." }
 ---
 
 ## “圣”是什么意思 | What “holy” means

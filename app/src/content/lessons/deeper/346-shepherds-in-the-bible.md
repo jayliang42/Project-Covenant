@@ -29,17 +29,17 @@ check:
   - q: { zh: "大卫告诉扫罗，他放羊的时候做过什么？", en: "What did David tell Saul he had done while keeping sheep?" }
     options:
       - { zh: "从狮子和熊口中救回羊羔", en: "Rescued lambs from lions and bears" }
-      - { zh: "把羊卖了换兵器", en: "Sold the sheep to buy weapons" }
-      - { zh: "在羊圈里睡大觉", en: "Slept soundly in the sheepfold" }
+      - { zh: "把羊群赶到远方的草场", en: "Drove the flock to distant pastures" }
+      - { zh: "为父亲的羊群剪毛", en: "Sheared his father's flock" }
     answer: 0
-    explain: { zh: "见撒母耳记上 17:34-35。", en: "See 1 Samuel 17:34-35." }
+    explain: { zh: "大卫对扫罗说，他为父亲放羊时，有狮子或熊来叼走羊羔，他就追赶、击打，把羊羔从牠口中救出来（撒上 17:34-35）。他说救他脱离狮子和熊的耶和华，也必救他脱离那非利士人（17:37）。", en: "David told Saul that when a lion or bear took a lamb from his father's flock, he went after it, struck it and rescued the lamb (1 Samuel 17:34-35). The Lord who saved him from lion and bear would save him from the Philistine (17:37)." }
   - q: { zh: "约翰福音 10 章说，羊为什么跟着牧人？", en: "According to John 10, why do the sheep follow the shepherd?" }
     options:
-      - { zh: "因为认得他的声音", en: "Because they know his voice" }
-      - { zh: "因为他手里有很多草", en: "Because he carries a lot of grass" }
-      - { zh: "因为有狗赶着它们", en: "Because dogs drive them" }
-    answer: 0
-    explain: { zh: "见约翰福音 10:4。", en: "See John 10:4." }
+      - { zh: "因为有狗在后面赶", en: "Dogs drive them from behind" }
+      - { zh: "因为认得他的声音", en: "They know his voice" }
+      - { zh: "因为他手里拿着草", en: "He carries grass in his hand" }
+    answer: 1
+    explain: { zh: "耶稣说，牧人放出自己的羊来，就在前头走，“羊也跟着他，因为认得他的声音”（约 10:4）。生人，羊不跟随，因为不认得他的声音（10:5）。", en: "Jesus said the shepherd goes before his sheep, “and the sheep follow him, for they know his voice” (John 10:4). They will not follow a stranger, whose voice they do not know (10:5)." }
 ---
 
 ## 谁在放羊 | Who kept sheep

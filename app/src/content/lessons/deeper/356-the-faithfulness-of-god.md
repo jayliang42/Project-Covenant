@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约书亚记 21:45 怎样总结耶和华的应许？", en: "How does Joshua 21:45 sum up Yahweh's promises?" }
     options:
-      - { zh: "一句也没有落空，都应验了", en: "Nothing failed; all came to pass" }
-      - { zh: "大部分都忘记了", en: "Most were forgotten" }
-      - { zh: "还要再等很久", en: "They would take much longer" }
-    answer: 0
-    explain: { zh: "见约书亚记 21:45。", en: "See Joshua 21:45." }
+      - { zh: "大部分应验了，有几句落空", en: "Most came true; a few failed" }
+      - { zh: "还要等很多世代才应验", en: "They await many generations" }
+      - { zh: "一句也没有落空，都应验了", en: "Not one failed; all came to pass" }
+    answer: 2
+    explain: { zh: "约书亚记 21:45 说：“耶和华应许赐福给以色列家的话一句也没有落空，都应验了。”这是以色列进入应许之地以后，对神信实的总结。", en: "Joshua 21:45: nothing failed of any good thing Yahweh had spoken to Israel; all came to pass. It sums up God's faithfulness after Israel entered the land." }
   - q: { zh: "约翰一书 1:9 说，我们若认罪，神会怎样？", en: "According to 1 John 1:9, what does God do if we confess our sins?" }
     options:
-      - { zh: "因他是信实的、公义的，必要赦免我们的罪", en: "Being faithful and righteous, he forgives our sins" }
-      - { zh: "要我们先弥补够了才赦免", en: "He forgives only after we make up for them" }
-      - { zh: "不一定赦免", en: "He may or may not forgive" }
-    answer: 0
-    explain: { zh: "见约翰一书 1:9。", en: "See 1 John 1:9." }
+      - { zh: "看我们的表现再决定赦免不赦免", en: "He decides based on our performance" }
+      - { zh: "因他是信实的、公义的，必要赦免", en: "Being faithful and righteous, he forgives" }
+      - { zh: "要我们先补偿够了才赦免", en: "He forgives once we have made amends" }
+    answer: 1
+    explain: { zh: "约翰一书 1:9 说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。”赦免的根据是神的信实和公义。", en: "1 John 1:9: “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness.” Forgiveness rests on God's faithfulness and righteousness." }
 ---
 
 ## 信实的神 | The faithful God

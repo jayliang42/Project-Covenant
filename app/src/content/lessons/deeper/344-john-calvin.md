@@ -36,17 +36,17 @@ check:
   - q: { zh: "加尔文的《基督教要义》第一版在哪一年、在哪里写成？", en: "When and where was the first edition of Calvin's Institutes written?" }
     options:
       - { zh: "1536 年，在瑞士巴塞尔", en: "1536, in Basel, Switzerland" }
-      - { zh: "1517 年，在维登堡", en: "1517, in Wittenberg" }
-      - { zh: "1611 年，在伦敦", en: "1611, in London" }
+      - { zh: "1517 年，在德国维登堡", en: "1517, in Wittenberg, Germany" }
+      - { zh: "1559 年，在法国巴黎", en: "1559, in Paris, France" }
     answer: 0
-    explain: { zh: "见本课的资料来源。", en: "See this lesson's sources." }
+    explain: { zh: "加尔文 1536 年在瑞士巴塞尔写成《基督教要义》第一版，后来一生多次修订扩充。1517 年维登堡是路德张贴九十五条论纲的时间和地点。", en: "Calvin wrote the first edition of the Institutes in Basel, Switzerland, in 1536 and revised and expanded it throughout his life. Wittenberg in 1517 is where Luther posted his Ninety-five Theses." }
   - q: { zh: "1553 年塞尔维特在日内瓦发生了什么事？", en: "What happened to Michael Servetus in Geneva in 1553?" }
     options:
-      - { zh: "被定为异端，烧死了；加尔文是推动定罪的人之一", en: "He was condemned as a heretic and burned; Calvin was among those who pressed for his condemnation" }
-      - { zh: "成了加尔文的同工", en: "He became Calvin's co-worker" }
-      - { zh: "被释放回国", en: "He was released and went home" }
-    answer: 0
-    explain: { zh: "见本课的资料来源。", en: "See this lesson's sources." }
+      - { zh: "与加尔文和好，成了日内瓦的同工", en: "Reconciled with Calvin and joined his work" }
+      - { zh: "经过辩论被宣告无罪，释放回国", en: "Acquitted after debate and sent home" }
+      - { zh: "被定为异端烧死，加尔文推动了定罪", en: "Condemned and burned; Calvin pressed for it" }
+    answer: 2
+    explain: { zh: "1553 年塞尔维特在日内瓦被捕。加尔文认定他是异端，推动对他定罪，塞尔维特和他的书一同被烧死。本课认为这是加尔文和当时日内瓦的严重过错，用刑罚和死亡对付不同的信仰，与耶稣的教导相违背。", en: "In 1553 Servetus was arrested in Geneva. Calvin judged him a heretic and pressed for his condemnation, and he was burned with his books. The lesson calls this a grave wrong by Calvin and the Geneva of his day: using death against differing beliefs contradicts Jesus' teaching." }
 ---
 
 ## 学法律的年轻人 | A young student of law

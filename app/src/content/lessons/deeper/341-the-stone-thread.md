@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说，以色列人在旷野所喝的灵水出于什么？", en: "According to Paul, what was the source of the spiritual drink Israel drank in the wilderness?" }
     options:
-      - { zh: "随着他们的灵磐石，那磐石就是基督", en: "A spiritual rock that followed them, and the rock was Christ" }
-      - { zh: "约旦河", en: "The Jordan River" }
-      - { zh: "雅各的井", en: "Jacob's well" }
-    answer: 0
-    explain: { zh: "见哥林多前书 10:4。", en: "See 1 Corinthians 10:4." }
+      - { zh: "从约旦河的源头流下来的活水", en: "Living water from the Jordan's source" }
+      - { zh: "雅各在示剑为子孙挖的井", en: "The well Jacob dug at Shechem" }
+      - { zh: "随着他们的灵磐石，那磐石就是基督", en: "The spiritual rock that followed them, which was Christ" }
+    answer: 2
+    explain: { zh: "保罗说，以色列人“所喝的，是出于随着他们的灵磐石；那磐石就是基督”（林前 10:4）。他想到的是旷野里磐石出水的事（出 17:6；民 20:11）。", en: "Paul says Israel “drank of a spiritual rock that followed them, and the rock was Christ” (1 Corinthians 10:4), recalling the water from the rock in the wilderness (Exodus 17:6; Numbers 20:11)." }
   - q: { zh: "诗篇 118 篇说，匠人所弃的石头成了什么？", en: "According to Psalm 118, what did the stone the builders rejected become?" }
     options:
-      - { zh: "房角的头块石头", en: "The cornerstone" }
-      - { zh: "墙脚下的碎石", en: "Rubble at the foot of the wall" }
       - { zh: "祭坛上的石头", en: "A stone of the altar" }
-    answer: 0
-    explain: { zh: "见诗篇 118:22，彼得在使徒行传 4:11 引用这句话讲耶稣。", en: "See Psalm 118:22; Peter quotes it about Jesus in Acts 4:11." }
+      - { zh: "房角的头块石头", en: "The cornerstone" }
+      - { zh: "墙脚下的碎石", en: "Rubble at the wall's foot" }
+    answer: 1
+    explain: { zh: "诗篇 118:22 说：“匠人所弃的石头已成了房角的头块石头。”彼得在公会面前引用这句话，说被他们钉十字架的耶稣就是这块石头（徒 4:10-11）。", en: "Psalm 118:22: “The stone which the builders rejected has become the cornerstone.” Before the council Peter applied it to Jesus, whom they had crucified (Acts 4:10-11)." }
 ---
 
 ## 纪念的石头 | Memorial stones

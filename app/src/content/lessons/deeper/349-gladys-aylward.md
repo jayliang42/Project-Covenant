@@ -33,18 +33,18 @@ reflect:
 check:
   - q: { zh: "艾伟德去中国以前做什么工作？", en: "What work did Gladys Aylward do before going to China?" }
     options:
+      - { zh: "护士", en: "Nurse" }
+      - { zh: "小学教师", en: "Schoolteacher" }
       - { zh: "女佣", en: "Housemaid" }
-      - { zh: "医生", en: "Doctor" }
-      - { zh: "大学教授", en: "University professor" }
-    answer: 0
-    explain: { zh: "见本课的资料来源。", en: "See this lesson's sources." }
+    answer: 2
+    explain: { zh: "艾伟德十四岁起在伦敦做女佣。她想去中国，没有通过中国内地会的考试，就自己存钱，1930 年乘西伯利亚铁路的火车去了中国。", en: "Gladys Aylward worked as a housemaid in London from age fourteen. Turned down by the China Inland Mission, she saved her own money and went to China by the Trans-Siberian railway in 1930." }
   - q: { zh: "艾伟德在阳城协助地方官执行了什么命令？", en: "What order did Gladys Aylward help the magistrate in Yangcheng enforce?" }
     options:
+      - { zh: "征收赋税", en: "Collecting taxes" }
+      - { zh: "登记户口", en: "Registering households" }
       - { zh: "禁止缠足", en: "The ban on foot-binding" }
-      - { zh: "征收赋税", en: "Tax collection" }
-      - { zh: "修筑城墙", en: "Building the city wall" }
-    answer: 0
-    explain: { zh: "见本课的资料来源。", en: "See this lesson's sources." }
+    answer: 2
+    explain: { zh: "当地有禁止给女孩缠足的命令，地方官请艾伟德做“放脚”的检查员，解开女孩脚上的裹布。她也常给地方官出主意。", en: "A local edict banned binding girls' feet, and the magistrate asked Gladys to serve as foot inspector, removing the bindings. She also often advised the magistrate." }
 ---
 
 ## 被拒绝的女佣 | The housemaid who was turned down

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以斯帖记说，用王戒指盖印的谕旨怎样？", en: "According to Esther, what was true of a decree sealed with the king's ring?" }
     options:
-      - { zh: "人都不能废除", en: "No one could reverse it" }
-      - { zh: "随时可以改", en: "It could be changed anytime" }
-      - { zh: "只在王宫里有效", en: "It applied only in the palace" }
+      - { zh: "人都不能废除", en: "No one may reverse it" }
+      - { zh: "王可以随时更改", en: "The king may change it" }
+      - { zh: "只在书珊城有效", en: "It holds only in Susa" }
     answer: 0
-    explain: { zh: "见以斯帖记 8:8。", en: "See Esther 8:8." }
+    explain: { zh: "以斯帖记 8:8 说，奉王名所写、用王戒指盖印的谕旨，“人都不能废除”。所以哈曼的谕旨不能撤回，王只能另发谕旨，准许犹太人自卫（8:11）。", en: "Esther 8:8: a decree written in the king's name and sealed with his ring may not be reversed by anyone. So Haman's decree could not be withdrawn; the king issued another letting the Jews defend themselves (8:11)." }
   - q: { zh: "启示录 5 章说，谁能揭开书卷的七印？", en: "According to Revelation 5, who could open the seven seals of the scroll?" }
     options:
-      - { zh: "犹大支派中的狮子，大卫的根", en: "The Lion of the tribe of Judah, the Root of David" }
-      - { zh: "天上的任何一位天使", en: "Any angel in heaven" }
-      - { zh: "约翰自己", en: "John himself" }
+      - { zh: "犹大支派中的狮子，大卫的根", en: "The Lion of Judah, the Root of David" }
+      - { zh: "天上的天使长米迦勒", en: "The archangel Michael" }
+      - { zh: "二十四位长老中的一位", en: "One of the twenty-four elders" }
     answer: 0
-    explain: { zh: "见启示录 5:5。", en: "See Revelation 5:5." }
+    explain: { zh: "约翰因没有人配展开书卷而大哭。一位长老对他说：“不要哭！看哪，犹大支派中的狮子，大卫的根，他已得胜，能以展开那书卷，揭开那七印”（启 5:5）。约翰转过来，看见的却是像被杀过的羔羊（5:6）。", en: "John wept because no one was worthy to open the scroll. An elder said, “Don’t weep. Behold, the Lion who is of the tribe of Judah, the Root of David, has overcome” (Revelation 5:5). John turned and saw a Lamb, looking as if it had been slain (5:6)." }
 ---
 
 ## 王的戒指 | The king's ring
