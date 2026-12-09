@@ -3,8 +3,8 @@ title:
   zh: "读申命记 6 章：以色列啊，你要听"
   en: "Reading Deuteronomy 6: hear, Israel"
 summary:
-  zh: "“以色列啊，你要听！耶和华─我们神是独一的主。你要尽心、尽性、尽力爱耶和华─你的神。”这几句话，犹太人称为“示玛”，至今早晚诵读。耶稣说，这是诫命中第一要紧的。申命记 6 章还说，要把神的话记在心上，在家里、在路上和儿女谈论；进了美地吃饱以后，要谨慎，不可忘记神。本课一段一段地读这一章。"
-  en: "“Hear, Israel: Yahweh is our God. Yahweh is one. You shall love Yahweh your God with all your heart, with all your soul, and with all your might.” Jews call these words the Shema and still recite them morning and evening. Jesus called this the greatest commandment. Deuteronomy 6 also says to keep God's words on the heart and talk of them with our children at home and on the road, and to beware of forgetting God once we are full in a good land. This lesson reads the chapter section by section."
+  zh: "摩西对将要进迦南的以色列人说：“以色列啊，你要听！耶和华我们神是独一的主。你要尽心、尽性、尽力爱耶和华你的神。”这些话要记在心上，殷勤教训儿女，无论坐在家里、行在路上、躺下、起来，都要谈论。他警告他们进了丰富的地以后，不要忘记领他们出埃及的神；将来儿子问起这些律例，要告诉他们神怎样拯救了他们。"
+  en: "Moses tells Israel, about to enter Canaan, “Hear, Israel: Yahweh is our God. Yahweh is one. You shall love Yahweh your God with all your heart, with all your soul, and with all your might.” These words are to be on their hearts, taught diligently to their children, talked of at home, on the road, lying down and rising up. He warns them not to forget the God who brought them out of Egypt once they enjoy the good land; when their children ask about these laws, they are to tell how God rescued them."
 unit: read-law
 order: 18
 minutes: 6
@@ -25,24 +25,45 @@ scripture:
     text:
       zh: "我今日所吩咐你的话都要记在心上，也要殷勤教训你的儿女。无论你坐在家里，行在路上，躺下，起来，都要谈论。"
       en: "These words, which I command you today, shall be on your heart; and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up."
+before: { zh: "申命记是摩西临终前在约旦河东对新一代以色列人的讲论，重述律法，劝他们进地以后忠于神。第 6 章 4–9 节被称为“示玛”（Shema，就是“你要听”），犹太人至今每天早晚诵读。耶稣说这是“诫命中的第一，且是最大的”（太 22:37-38）。全章有三段：1–9 节示玛，10–19 节不可忘记，20–25 节回答儿女。读 7–9 节时，数一数要在哪些场合谈论神的话。", en: "Deuteronomy records Moses' speeches east of the Jordan before his death, restating the law to a new generation and urging faithfulness in the land. Deuteronomy 6:4-9 is called the Shema (“Hear”), recited by Jews morning and evening to this day. Jesus called it the first and greatest commandment (Matthew 22:37-38). There are three parts: the Shema in verses 1–9, do not forget in verses 10–19, and answering the children in verses 20–25. In verses 7–9, count the settings in which God's words are to be spoken of." }
+study:
+  observe:
+    - { zh: "7–9 节说要在什么时候、什么地方谈论这些话？", en: "When and where, according to verses 7–9, are these words to be talked about?" }
+    - { zh: "10–12 节说进了迦南以后会得到哪些自己没有建造、没有种植的东西？", en: "What will they receive in Canaan that they did not build or plant (verses 10–12)?" }
+  interpret:
+    - { zh: "为什么在富足的时候最容易忘记神（10–12 节）？", en: "Why is forgetting God most likely in times of plenty (verses 10–12)?" }
+    - { zh: "儿子问“这些律例是什么意思”，父亲的回答从“我们在埃及作过法老的奴仆”开始（20–21 节）。为什么解释律法要从拯救的故事说起？", en: "When the son asks what the laws mean, the father begins, “We were Pharaoh’s slaves in Egypt” (verses 20–21). Why explain the law by starting with the story of rescue?" }
+  apply:
+    - { zh: "“尽心、尽性、尽力”：你生活中哪一部分还没有用来爱神？", en: "“With all your heart, soul, and might”: what part of your life is not yet given to loving God?" }
+    - { zh: "你在家里、路上、睡前醒后，会谈论神的话吗？可以从哪一样开始？", en: "Do you speak of God's words at home, on the road, at bedtime and on waking? Where could you begin?" }
+hard:
+  q: { zh: "“耶和华我们神是独一的主”和基督教的三位一体矛盾吗？", en: "Does “Yahweh is one” contradict the Christian doctrine of the Trinity?" }
+  a: { zh: "基督教承认示玛：只有一位神，这是三位一体教义的出发点。三位一体说的是一位神有父、子、圣灵三个位格，并没有说有三个神。有学者指出，示玛里“独一”的希伯来文（echad）也可用于复合的“一”，像创世记 2:24 夫妻“成为一体”；但这个论证本身不能决定什么。基督徒相信三位一体，是因为新约同时说只有一位神（林前 8:4-6），又把神的名和工作归给父、子、圣灵（太 28:19）。犹太教不接受这个理解，这是两个信仰之间真实的分歧。", en: "Christianity affirms the Shema: there is one God, and this is the starting point of Trinitarian doctrine. The Trinity speaks of one God in three persons, Father, Son, and Holy Spirit, without three gods. Some scholars note that the Hebrew word for “one” (echad) can denote a compound unity, as in husband and wife becoming one flesh (Genesis 2:24), though this argument by itself settles nothing. Christians confess the Trinity because the New Testament both says there is one God (1 Corinthians 8:4-6) and ascribes God's name and work to Father, Son, and Spirit (Matthew 28:19). Judaism does not accept this understanding; it is a real difference between the two faiths." }
 reflect:
   - { zh: "“坐在家里，行在路上，躺下，起来”，你一天中有哪些时候可以想一想、谈一谈神的话？", en: "“When you sit in your house, and when you walk by the way, and when you lie down, and when you rise up”: at what times in your day could you think or talk about God's words?" }
   - { zh: "生活顺利、“吃了而且饱足”的时候，你会不会更容易忘记神？可以怎样提醒自己？", en: "When life goes well and you “eat and are full,” are you more likely to forget God? How could you remind yourself?" }
 check:
-  - q: { zh: "耶稣说哪一条是诫命中第一要紧的？", en: "Which commandment did Jesus call the greatest?" }
+  - q: { zh: "示玛的第一句是什么？", en: "What is the first line of the Shema?" }
     options:
-      - { zh: "以色列啊，你要听，主─我们神是独一的主；你要尽心、尽性、尽意、尽力爱主─你的神", en: "Hear, Israel, the Lord our God, the Lord is one: you shall love the Lord your God with all your heart, soul, mind, and strength" }
-      - { zh: "当守安息日", en: "Keep the Sabbath" }
-      - { zh: "不可偷盗", en: "Do not steal" }
+      - { zh: "以色列啊，你要听！耶和华我们神是独一的主", en: "Hear, Israel: the Lord our God, the Lord is one" }
+      - { zh: "你们要圣洁", en: "You shall be holy" }
+      - { zh: "起初神创造天地", en: "In the beginning God created" }
     answer: 0
-    explain: { zh: "见马可福音 12:28-30。", en: "See Mark 12:28-30." }
-  - q: { zh: "申命记 6 章说，儿女问起这些律例的意思时，父母要先讲什么？", en: "According to Deuteronomy 6, when children ask what the commandments mean, what are parents to tell them first?" }
+    explain: { zh: "见申命记 6:4。", en: "See Deuteronomy 6:4." }
+  - q: { zh: "耶稣怎样称呼申命记 6:5 这条诫命？", en: "How did Jesus describe the command of Deuteronomy 6:5?" }
     options:
-      - { zh: "神怎样把他们从埃及为奴之家领出来", en: "How God brought them out of slavery in Egypt" }
-      - { zh: "不守就要受罚", en: "That they will be punished if they disobey" }
-      - { zh: "别人都这样做", en: "That everyone else does it" }
+      - { zh: "诫命中的第一，且是最大的", en: "The first and greatest commandment" }
+      - { zh: "最小的诫命", en: "The least commandment" }
+      - { zh: "已经过时的诫命", en: "An outdated commandment" }
     answer: 0
-    explain: { zh: "见申命记 6:20-21。", en: "See Deuteronomy 6:20-21." }
+    explain: { zh: "见马太福音 22:37-38。", en: "See Matthew 22:37-38." }
+  - q: { zh: "耶稣在旷野受试探时引用了这一章的哪句话？", en: "Which line of this chapter did Jesus quote in his temptation?" }
+    options:
+      - { zh: "当敬畏耶和华你的神，事奉他", en: "You shall fear the Lord your God and serve him" }
+      - { zh: "要建造房屋", en: "Build houses" }
+      - { zh: "要种葡萄园", en: "Plant vineyards" }
+    answer: 0
+    explain: { zh: "见申命记 6:13, 16；马太福音 4:7, 10。", en: "See Deuteronomy 6:13, 16; Matthew 4:7, 10." }
 ---
 
 ## 独一的主 | The one Lord
@@ -85,5 +106,5 @@ When a son later asks what the testimonies, statutes, and ordinances mean, “th
 回答孩子“为什么要守这些”的时候，先讲的是神的拯救，然后才是命令。神吩咐这些，是“使我们常得好处，蒙他保全我们的生命”（申 6:24）。<br>
 When children ask why we keep these commands, the answer begins with God's rescue, and only then the commands. God gave them “for our good always, that he might preserve us alive” (Deuteronomy 6:24).
 
-“怎样读旧约的叙事和律法”一课讲怎样读律法，“十诫：神给蒙救之民的十句话”一课讲十诫，“在家里一起读经祷告”一课讲怎样在家里谈论神的话，“读申命记 30 章：你要拣选生命”一课接着读申命记。<br>
+“怎样读旧约的叙事和律法”一课讲怎样读律法，“十诫：神给蒙救之民的十句话”一课讲十诫，“在家里一起读经祷告”一课讲怎样在家里谈论神的话，<br>
 The lesson on reading Old Testament narrative and law explains how to read the law, the lesson on the Ten Commandments discusses the ten words, and the lesson on reading and praying together at home discusses talking about God's words at home, and the lesson on Deuteronomy 30 reads on in Deuteronomy.
