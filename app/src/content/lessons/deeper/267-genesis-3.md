@@ -5,8 +5,8 @@ title:
 summary:
   zh: "蛇引诱女人说：“神岂是真说……？”女人和亚当吃了神吩咐不可吃的果子，眼睛就明亮了，知道自己是赤身露体，就躲避神。神呼唤亚当：“你在哪里？”男人推给女人，女人推给蛇。神宣告了咒诅和后果，也应许女人的后裔要伤蛇的头，又亲自用皮子做衣服给他们穿，然后把他们赶出伊甸园。"
   en: "The serpent tempts the woman: “Has God really said …?” She and Adam eat what God forbade; their eyes are opened, they know they are naked, and they hide from God. God calls, “Where are you?” The man blames the woman, the woman blames the serpent. God pronounces curses and consequences, yet promises that the woman's offspring will crush the serpent's head, makes garments of skin to clothe them himself, and sends them out of Eden."
-unit: read-law
-order: 2
+unit: read-genesis
+order: 3
 minutes: 7
 status: published
 review: checked

@@ -5,8 +5,8 @@ title:
 summary:
   zh: "二十年后，雅各要回家，听说以扫带着四百人来迎他，就非常害怕。他分开人群，向神祷告，承认“你向仆人所施的一切慈爱和诚实，我一点也不配得”，又送礼物给以扫。夜里他独自留下，有一个人来和他摔跤，直到黎明。那人摸了他的大腿窝，雅各说“你不给我祝福，我就不容你去”。那人给他改名叫以色列。雅各说：“我面对面见了神，我的性命仍得保全。”"
   en: "After twenty years Jacob is going home and hears that Esau is coming with four hundred men; he is terrified. He divides his company, prays, confessing, “I am not worthy of the least of all the loving kindnesses,” and sends gifts to Esau. At night, alone, a man wrestles with him until dawn, touches his hip, and Jacob says, “I won’t let you go unless you bless me.” The man renames him Israel. Jacob says, “I have seen God face to face, and my life is preserved.”"
-unit: read-law
-order: 7
+unit: read-genesis
+order: 32
 minutes: 7
 status: published
 review: checked

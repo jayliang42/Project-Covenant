@@ -5,7 +5,7 @@ title:
 summary:
   zh: "圣经的第一章讲神用话语创造天地，把混沌分开、装满，照着自己的形像造人，并且说一切所造的都甚好。"
   en: "The Bible's first chapter tells of God creating by his word, dividing and filling what was formless, making humankind in his image, and calling all he made very good."
-unit: read-law
+unit: read-genesis
 order: 1
 minutes: 8
 status: published

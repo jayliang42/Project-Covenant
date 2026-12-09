@@ -5,8 +5,8 @@ title:
 summary:
   zh: "神试验亚伯拉罕，叫他把独生的儿子以撒献为燔祭。亚伯拉罕清早起来，带以撒上摩利亚山。以撒问：“燔祭的羊羔在哪里呢？”亚伯拉罕说：“神必自己预备。”他正要下手，耶和华的使者从天上呼叫他，他看见一只公羊，就献上代替儿子。他给那地方起名叫“耶和华以勒”。"
   en: "God tests Abraham, telling him to offer his only son Isaac as a burnt offering. Abraham rises early and takes Isaac to Mount Moriah. Isaac asks, “Where is the lamb for a burnt offering?” Abraham answers, “God will provide himself the lamb.” As he raises the knife, the angel of the Lord calls from heaven; he sees a ram and offers it in his son's place. He names the place “The Lord Will Provide.”"
-unit: read-law
-order: 5
+unit: read-genesis
+order: 22
 minutes: 8
 status: published
 review: checked

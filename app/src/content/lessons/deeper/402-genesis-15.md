@@ -5,8 +5,8 @@ title:
 summary:
   zh: "亚伯兰对神说：“你还赐我什么呢？我无子。”神领他到外边，叫他数天上的星：“你的后裔将要如此。”“亚伯兰信耶和华，耶和华就以此为他的义。”神又吩咐他把牲畜劈开，夜里有冒烟的炉、烧着的火把从肉块中经过，神与亚伯兰立约，应许把这地赐给他的后裔。"
   en: "Abram says to God, “What will you give me, since I go childless?” God brings him outside to count the stars: “So will your offspring be.” “He believed in Yahweh, who credited it to him for righteousness.” God tells him to cut animals in two; at night a smoking furnace and a flaming torch pass between the pieces, and God makes a covenant with Abram, promising the land to his descendants."
-unit: read-law
-order: 4
+unit: read-genesis
+order: 15
 minutes: 7
 status: published
 review: checked

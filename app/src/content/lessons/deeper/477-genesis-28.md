@@ -5,8 +5,8 @@ title:
 summary:
   zh: "雅各骗了哥哥以扫的祝福，逃往哈兰。在路上，他枕着石头睡觉，梦见一个梯子立在地上，梯子的头顶着天，神的使者在梯子上上去下来。耶和华站在梯子以上，向他重申给亚伯拉罕的应许，又说：“我也与你同在，你无论往哪里去，我必保佑你。”雅各醒来说：“耶和华真在这里，我竟不知道！”他给那地方起名叫伯特利，就是神的殿。"
   en: "Having deceived his brother Esau out of the blessing, Jacob flees toward Haran. On the way he sleeps with a stone for a pillow and dreams of a ladder set on the earth reaching to heaven, with God's angels ascending and descending. The Lord stands above it, renews the promise to Abraham, and says, “Behold, I am with you, and will keep you, wherever you go.” Jacob wakes and says, “Surely Yahweh is in this place, and I didn’t know it.” He names the place Bethel, the house of God."
-unit: read-law
-order: 6
+unit: read-genesis
+order: 28
 minutes: 6
 status: published
 review: checked

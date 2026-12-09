@@ -5,8 +5,8 @@ title:
 summary:
   zh: "耶和华对亚伯兰说：“你要离开本地、本族、父家，往我所要指示你的地去。我必叫你成为大国……地上的万族都要因你得福。”七十五岁的亚伯兰就照着去了，到了迦南地，在那里筑坛。后来遇到饥荒，他下埃及，因为怕被杀，说撒莱是他的妹子，法老把撒莱带进宫里，神降灾，法老把他们送走。"
   en: "The Lord says to Abram, “Leave your country, your relatives, and your father’s house, and go to the land that I will show you. I will make of you a great nation … All of the families of the earth will be blessed in you.” At seventy-five Abram goes, reaches Canaan, and builds an altar. Later, in a famine, he goes down to Egypt and, afraid for his life, says Sarai is his sister; Pharaoh takes her into his house, God sends plagues, and Pharaoh sends them away."
-unit: read-law
-order: 3
+unit: read-genesis
+order: 12
 minutes: 7
 status: published
 review: checked

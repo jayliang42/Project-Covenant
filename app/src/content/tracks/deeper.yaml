@@ -26,9 +26,12 @@ units:
   - id: images-4
     title: { zh: "圣经里的意象（四）", en: "Images in the Bible 4" }
     summary: { zh: "歌、君王、星、园子、石头、印、香、约柜、蛇、祭坛、冠冕、梦。", en: "Song, king, star, garden, stone, seal, incense, ark, serpent, altar, crown, dream." }
+  - id: read-genesis
+    title: { zh: "逐章读：创世记", en: "Chapter by chapter: Genesis" }
+    summary: { zh: "从创造、洪水到亚伯拉罕、以撒、雅各和约瑟，一章一章读完创世记。", en: "From creation and the flood to Abraham, Isaac, Jacob and Joseph, reading all of Genesis chapter by chapter." }
   - id: read-law
-    title: { zh: "逐章读：摩西五经", en: "Chapter by chapter: the Law" }
-    summary: { zh: "创世记到申命记里的名章。", en: "Well-known chapters from Genesis to Deuteronomy." }
+    title: { zh: "逐章读：出埃及记到申命记", en: "Chapter by chapter: Exodus to Deuteronomy" }
+    summary: { zh: "出埃及记到申命记里的名章。", en: "Well-known chapters from Exodus to Deuteronomy." }
   - id: read-history
     title: { zh: "逐章读：历史书", en: "Chapter by chapter: History" }
     summary: { zh: "约书亚记到以斯帖记里的名章。", en: "Well-known chapters from Joshua to Esther." }

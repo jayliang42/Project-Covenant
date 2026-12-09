@@ -5,8 +5,8 @@ title:
 summary:
   zh: "雅各死了，约瑟和弟兄们把他葬在迦南。弟兄们怕约瑟报复，打发人说父亲曾吩咐要饶恕他们，又俯伏在他面前。约瑟哭了，说：“不要害怕，我岂能代替神呢？从前你们的意思是要害我，但神的意思原是好的。”他安慰他们，说要养活他们和他们的孩子。约瑟临死前说神必领他们回应许之地，嘱咐把他的骸骨带上去。"
   en: "Jacob dies, and Joseph and his brothers bury him in Canaan. The brothers fear Joseph's revenge, send word that their father asked him to forgive them, and fall down before him. Joseph weeps and says, “Don’t be afraid, for am I in the place of God? As for you, you meant evil against me, but God meant it for good.” He comforts them and promises to provide for them and their children. Before he dies, Joseph says God will bring them to the promised land and asks that his bones be carried up."
-unit: read-law
-order: 8
+unit: read-genesis
+order: 50
 minutes: 7
 status: published
 review: checked
