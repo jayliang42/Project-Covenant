@@ -3,8 +3,8 @@ title:
   zh: "帖撒罗尼迦前书：信心的工夫，爱心的劳苦，盼望的忍耐（1–5 章）"
   en: "1 Thessalonians: work of faith, labor of love, perseverance of hope (chapters 1–5)"
 summary:
-  zh: "《帖撒罗尼迦前书》是保罗写给一个刚建立不久、正在受苦的教会的信，共 5 章，一般认为是新约里最早写成的书信之一。保罗记念他们“因信心所做的工夫，因爱心所受的劳苦，因盼望……所存的忍耐”；回想自己怎样像母亲乳养孩子那样待他们；劝他们过圣洁、安静、亲手做工的生活；安慰为死去的亲人忧伤的信徒；最后说：“要常常喜乐，不住地祷告，凡事谢恩。”本课带你读完这封信。"
-  en: "1 Thessalonians is Paul's letter to a young church that was suffering; it has five chapters and is generally thought to be among the earliest New Testament letters. Paul remembers their “work of faith and labor of love and perseverance of hope”; recalls how he cared for them like a nursing mother; urges them to live holy, quiet lives and work with their own hands; comforts believers grieving for those who had died; and ends, “Always rejoice. Pray without ceasing. In everything give thanks.” This lesson guides you through the whole letter."
+  zh: "帖撒罗尼迦前书：保罗记念一个正在受苦的年轻教会信心的工夫、爱心的劳苦、盼望的忍耐，又回答已死信徒的问题。"
+  en: "First Thessalonians: Paul remembers a young, suffering church's work of faith, labor of love and endurance of hope, and answers their question about believers who have died."
 unit: letter
 order: 21
 minutes: 8

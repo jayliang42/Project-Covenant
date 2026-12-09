@@ -3,8 +3,8 @@ title:
   zh: "歌罗西书（二）：思念上面的事，无论做什么都为主做（3–4 章）"
   en: "Colossians (2): Set your mind on things above; whatever you do, do it for the Lord (chapters 3–4)"
 summary:
-  zh: "《歌罗西书》后两章讲在基督里的新生活：信徒已经与基督一同复活，就要思念上面的事，脱去旧人，穿上新人，存怜悯、恩慈、谦虚、温柔、忍耐的心，彼此包容饶恕；在家里和工作里，“无论做什么，都要从心里做，像是给主做的”；也要恒切祷告，言语带着和气。最后保罗问候一群同工。本课带你读这两章。"
-  en: "The last two chapters of Colossians describe the new life in Christ: believers have been raised with Christ, so they set their minds on things above, put off the old self and put on the new, clothe themselves with compassion, kindness, humility, gentleness, and patience, and bear with and forgive one another. At home and at work, “whatever you do, work heartily, as for the Lord.” They are also to keep praying, and to let their speech be gracious. Paul closes by greeting a group of co-workers. This lesson guides you through these two chapters."
+  zh: "歌罗西书 3–4 章：与基督一同复活的人要思念上面的事，脱去旧人、穿上新人，家里各人彼此相待，无论做什么都为主做。"
+  en: "Colossians 3–4: those raised with Christ set their minds on things above, put off the old self and put on the new, treat one another well at home, and do everything for the Lord."
 unit: letter
 order: 12
 minutes: 8

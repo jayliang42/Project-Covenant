@@ -3,8 +3,8 @@ title:
   zh: "罗马书（三）：以色列和外邦人，献上活祭（9–16 章）"
   en: "Romans (3): Israel and the Gentiles; a living sacrifice (chapters 9–16)"
 summary:
-  zh: "罗马书 9–11 章讲神对以色列的计划：保罗为自己的同胞忧愁，又说“凡求告主名的就必得救”，最后发出赞叹：“深哉，神丰富的智慧和知识！”12–16 章讲蒙恩的人怎样生活：“将身体献上，当作活祭”；彼此相爱，不以恶报恶；在次要的事上彼此接纳。信的最后，保罗问候了一长串名字。本课带你读这几章，读完整封罗马书。"
-  en: "Romans 9–11 deals with God's plan for Israel: Paul grieves for his own people, declares that “Whoever will call on the name of the Lord will be saved,” and ends in praise: “Oh the depth of the riches both of the wisdom and the knowledge of God!” Chapters 12–16 describe how those who have received grace live: “present your bodies a living sacrifice”; love one another, and do not repay evil for evil; accept one another on secondary matters. At the end of the letter Paul greets a long list of names. This lesson guides you through these chapters and completes the letter."
+  zh: "罗马书 9–16 章：神对以色列的计划、凡求告主名的必得救，然后劝信徒献上活祭、彼此相爱、接纳软弱的人。"
+  en: "Romans 9–16: God's plan for Israel, salvation for all who call on the Lord, then the call to present our bodies as living sacrifices, love one another and welcome the weak."
 unit: letter
 order: 15
 minutes: 9

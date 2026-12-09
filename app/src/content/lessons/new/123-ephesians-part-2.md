@@ -3,8 +3,8 @@ title:
   zh: "以弗所书（二）：行事为人与蒙召的恩相称（4–6 章）"
   en: "Ephesians (2): Walk worthily of your calling (chapters 4–6)"
 summary:
-  zh: "《以弗所书》后三章讲蒙恩的人怎样生活。保罗劝信徒竭力保守合一，各尽其职建立基督的身体；脱去旧人，穿上新人；说话造就人，彼此饶恕；凭爱心行事，像光明的子女；在家里彼此顺服、彼此相爱；最后要穿戴神所赐的全副军装，随时祷告。本课带你读 4–6 章。"
-  en: "The last three chapters of Ephesians show how those who have received grace should live. Paul urges believers to keep the unity of the Spirit and build up the body of Christ, each doing their part; to put off the old self and put on the new; to speak words that build up and to forgive one another; to walk in love as children of light; to submit to and love one another at home; and finally to put on the whole armor of God and pray at all times. This lesson guides you through chapters 4–6."
+  zh: "以弗所书 4–6 章：保守合一，各尽其职，脱去旧人、穿上新人，说造就人的话，彼此饶恕，穿戴神所赐的全副军装。"
+  en: "Ephesians 4–6: keeping unity, each part doing its work, putting off the old self and putting on the new, building others up, forgiving, and the armor of God."
 unit: letter
 order: 10
 minutes: 8

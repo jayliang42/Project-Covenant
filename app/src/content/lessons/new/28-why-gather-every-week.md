@@ -3,8 +3,8 @@ title:
   zh: "为什么每周聚会：主日崇拜里有什么"
   en: "Why gather every week: what happens in Sunday worship"
 summary:
-  zh: "基督徒从一开始就在“七日的第一日”聚会。本课讲为什么要每周聚会，2 世纪的基督徒聚会时做些什么，以及今天主日崇拜里常见的几个部分各有什么意思。"
-  en: "From the beginning Christians met on “the first day of the week.” This lesson explains why we gather weekly, what Christians did when they met in the second century, and what the common parts of Sunday worship today are for."
+  zh: "基督徒从一开始就在七日的第一日聚会。为什么每周聚会，早期基督徒聚会做什么，今天主日崇拜有哪几个部分。"
+  en: "Christians have gathered on the first day of the week from the start. Why meet weekly, what early Christians did when they met, and the parts of Sunday worship today."
 unit: church
 order: 6
 minutes: 7

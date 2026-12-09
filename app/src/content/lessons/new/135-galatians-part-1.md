@@ -3,8 +3,8 @@ title:
   zh: "加拉太书（一）：别的福音，因信称义，在基督里都成为一（1–3 章）"
   en: "Galatians (1): A different gospel, justified by faith, all one in Christ (chapters 1–3)"
 summary:
-  zh: "《加拉太书》共 6 章，是保罗写给加拉太各教会的一封急切的信。有人教导外邦信徒必须受割礼、守律法才算完全，保罗说：“我希奇你们这么快离开……去从别的福音。”前三章里，保罗讲自己怎样蒙召，讲他在安提阿当面抵挡彼得，说明人称义是因着信，以亚伯拉罕为例，最后说：“你们在基督耶稣里都成为一了。”本课介绍这封信，并带你读前三章。"
-  en: "Galatians has six chapters and is an urgent letter from Paul to the churches of Galatia. Some were teaching that Gentile believers had to be circumcised and keep the law to be complete; Paul writes, “I marvel that you are so quickly deserting him who called you in the grace of Christ.” In the first three chapters Paul tells how he was called, recounts opposing Peter to his face in Antioch, explains that people are justified by faith, uses Abraham as an example, and concludes, “you are all one in Christ Jesus.” This lesson introduces the letter and guides you through its first three chapters."
+  zh: "加拉太书 1–3 章：有人传别的福音，保罗急切地说人称义是因信基督，在基督里不分犹太人、希腊人，都成为一。"
+  en: "Galatians 1–3: against another gospel, Paul urgently insists we are justified by faith in Christ, in whom Jew and Greek are one."
 unit: letter
 order: 19
 minutes: 8

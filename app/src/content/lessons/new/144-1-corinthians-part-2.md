@@ -3,8 +3,8 @@ title:
   zh: "哥林多前书（二）：爱心造就人，基督已经复活（8–16 章）"
   en: "1 Corinthians (2): love builds up; Christ has been raised (chapters 8–16)"
 summary:
-  zh: "《哥林多前书》后半部分回答了更多问题：可不可以吃祭过偶像的食物，怎样守主的晚餐，属灵的恩赐怎样使用，死人怎样复活。保罗说：“知识是叫人自高自大，惟有爱心能造就人”；他把主的晚餐传给他们，说教会是“基督的身子”；写下“爱是恒久忍耐”；又说：“基督已经从死里复活”。本课带你读完这封信。"
-  en: "The second half of 1 Corinthians answers more questions: whether to eat food sacrificed to idols, how to observe the Lord's Supper, how to use spiritual gifts, and how the dead are raised. Paul says, “Knowledge puffs up, but love builds up”; he passes on the Lord's Supper to them and calls the church “the body of Christ”; he writes, “Love is patient and is kind”; and he declares, “But now Christ has been raised from the dead.” This lesson guides you through the rest of the letter."
+  zh: "哥林多前书 8–16 章：祭偶像之物、主的晚餐、属灵恩赐和复活，保罗说知识叫人自高自大，惟有爱心能造就人。"
+  en: "1 Corinthians 8–16: idol food, the Lord's Supper, spiritual gifts and the resurrection; Paul says knowledge puffs up, but love builds up."
 unit: letter
 order: 17
 minutes: 8

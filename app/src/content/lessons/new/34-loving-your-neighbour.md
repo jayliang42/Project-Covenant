@@ -3,8 +3,8 @@ title:
   zh: "爱邻舍：关心身边有需要的人"
   en: "Loving your neighbour: caring for people in need around you"
 summary:
-  zh: "耶稣说，第二条最大的诫命是“爱人如己”。有人问他“谁是我的邻舍”，他讲了好撒玛利亚人的故事。本课讲圣经怎样教导信徒关心穷人、病人、寄居的人，早期教会怎样做，以及今天可以从哪些小事开始。"
-  en: "Jesus said the second greatest commandment is “love your neighbor as yourself.” When someone asked him, “Who is my neighbor?”, he told the story of the good Samaritan. This lesson covers how the Bible teaches believers to care for the poor, the sick, and the stranger, what the early church did, and small ways to start today."
+  zh: "耶稣说要爱人如己，又用好撒马利亚人的故事回答谁是邻舍。怎样关心身边的穷人、病人和孤单的人。"
+  en: "Jesus said to love your neighbor as yourself and told of the good Samaritan. How to care for the poor, the sick and the lonely around you."
 unit: living-people
 order: 16
 minutes: 7

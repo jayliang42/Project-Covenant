@@ -3,8 +3,8 @@ title:
   zh: "小组和团契：在几个人中间成长"
   en: "Small groups and fellowship: growing among a few"
 summary:
-  zh: "主日聚会人多，很难彼此深入认识。很多教会有小组或团契，几个人定期一起读经、祷告、彼此关心。本课讲小组为什么有帮助，一次小组聚会通常做什么，以及怎样做一个好组员。"
-  en: "Sunday gatherings are large, and it is hard to know one another well. Many churches have small groups or fellowships where a few people regularly read the Bible, pray, and care for one another. This lesson explains why small groups help, what usually happens at a meeting, and how to be a good group member."
+  zh: "主日人多，难以彼此深入认识。小组为什么有帮助，一次小组聚会通常做什么，以及怎样投入。"
+  en: "Sunday crowds make deep friendship hard. Why small groups help, what a typical meeting involves, and how to take part."
 unit: church
 order: 14
 minutes: 6

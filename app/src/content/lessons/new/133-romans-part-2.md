@@ -3,8 +3,8 @@ title:
   zh: "罗马书（二）：在基督里的新生命，没有定罪，也没有隔绝（6–8 章）"
   en: "Romans (2): New life in Christ; no condemnation, no separation (chapters 6–8)"
 summary:
-  zh: "罗马书 6–8 章讲蒙恩的人怎样活出新生命。第 6 章问：“我们可以仍在罪中、叫恩典显多吗？”保罗说：“断乎不可！”信徒已经与基督同死同活。第 7 章写出与罪挣扎的痛苦：“我真是苦啊！谁能救我脱离这取死的身体呢？”第 8 章说：“如今，那些在基督耶稣里的就不定罪了”；圣灵帮助我们，使我们呼叫“阿爸！父！”；最后说，没有什么能叫我们与神的爱隔绝。本课带你读这三章。"
-  en: "Romans 6–8 describes how those who have received grace live a new life. Chapter 6 asks, “Shall we continue in sin, that grace may abound?” Paul answers, “May it never be!” Believers have died and risen with Christ. Chapter 7 voices the pain of struggling with sin: “What a wretched man I am! Who will deliver me out of the body of this death?” Chapter 8 says, “There is therefore now no condemnation to those who are in Christ Jesus”; the Spirit helps us and leads us to cry “Abba! Father!”; and nothing can separate us from God's love. This lesson guides you through these three chapters."
+  zh: "罗马书 6–8 章：信徒与基督同死同复活，不再作罪的奴仆；在基督里的没有定罪，什么也不能叫我们与神的爱隔绝。"
+  en: "Romans 6–8: believers have died and risen with Christ and are no longer slaves to sin; there is no condemnation in Christ, and nothing can separate us from God's love."
 unit: letter
 order: 14
 minutes: 9

@@ -3,8 +3,8 @@ title:
   zh: "品格的成长：圣灵所结的果子"
   en: "Growing in character: the fruit of the Spirit"
 summary:
-  zh: "信耶稣以后，人会慢慢改变。圣经说这是圣灵在人里面结果子，也要人自己操练。本课介绍加拉太书 5 章的九种果子，讲成长为什么慢，以及各传统对“今生能成长到什么地步”的不同看法。"
-  en: "After coming to faith, a person changes slowly. The Bible calls this the Spirit bearing fruit in a person, and it also calls people to train themselves. This lesson introduces the nine fruits in Galatians 5, explains why growth is slow, and notes how traditions differ on how far a person can grow in this life."
+  zh: "信耶稣以后人会慢慢改变，这是圣灵结果子，也要自己操练。加拉太书 5 章的九种果子，以及成长为什么慢。"
+  en: "After coming to faith people change slowly: the Spirit bears fruit, and we also train. The nine fruits of Galatians 5, and why growth is slow."
 unit: living-heart
 order: 1
 minutes: 7

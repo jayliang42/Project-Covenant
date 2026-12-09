@@ -3,8 +3,8 @@ title:
   zh: "哥林多后书：瓦器里的宝贝，软弱中的能力（1–13 章）"
   en: "2 Corinthians: treasure in clay jars, power in weakness (chapters 1–13)"
 summary:
-  zh: "《哥林多后书》是保罗写给哥林多教会的另一封信，也是他最流露个人感情的一封信。他称神是“赐各样安慰的神”；说“我们有这宝贝放在瓦器里”；宣告“若有人在基督里，他就是新造的人”；劝信徒乐意捐献，因为“捐得乐意的人是神所喜爱的”；最后讲到主对他说：“我的恩典够你用的”。本课带你读完这封信。"
-  en: "2 Corinthians is another of Paul's letters to the church in Corinth, and the one where he shows his feelings most openly. He calls God “the God of all comfort”; says, “we have this treasure in clay vessels”; declares, “if anyone is in Christ, he is a new creation”; urges believers to give gladly, since “God loves a cheerful giver”; and finally tells how the Lord said to him, “My grace is sufficient for you.” This lesson guides you through the whole letter."
+  zh: "哥林多后书是保罗最流露个人感情的信：赐各样安慰的神，瓦器里的宝贝，身上的刺，以及软弱中显出的能力。"
+  en: "Second Corinthians is Paul's most personal letter: the God of all comfort, treasure in jars of clay, the thorn in the flesh, and power made perfect in weakness."
 unit: letter
 order: 18
 minutes: 8

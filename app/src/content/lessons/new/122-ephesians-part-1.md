@@ -3,8 +3,8 @@ title:
   zh: "以弗所书（一）：在基督里的福气，本乎恩也因着信（1–3 章）"
   en: "Ephesians (1): Blessings in Christ, saved by grace through faith (chapters 1–3)"
 summary:
-  zh: "《以弗所书》共 6 章，前三章讲神在基督里为我们做了什么，后三章讲蒙恩的人怎样生活。前三章里，保罗先称颂神在基督里赐下各样属灵的福气；再说我们本来死在过犯中，神却叫我们活过来，“你们得救是本乎恩，也因着信”；又说基督拆毁了中间隔断的墙，使犹太人和外邦人成为一个新人；最后为信徒祷告，愿他们明白基督的爱是何等长阔高深。本课介绍这封信，并带你读前三章。"
-  en: "Ephesians has six chapters: the first three tell what God has done for us in Christ, and the last three tell how those who have received grace should live. In chapters 1–3 Paul first praises God for every spiritual blessing in Christ; then says that we were dead in trespasses, yet God made us alive, “for by grace you have been saved through faith”; then explains that Christ broke down the dividing wall, making Jews and Gentiles into one new people; and finally prays that believers may grasp the width and length and height and depth of Christ's love. This lesson introduces the letter and guides you through its first three chapters."
+  zh: "以弗所书 1–3 章：神在基督里赐下各样属灵的福气，人得救是本乎恩也因着信，犹太人和外邦人在基督里合而为一。"
+  en: "Ephesians 1–3: every spiritual blessing in Christ, salvation by grace through faith, and Jews and Gentiles made one in him."
 unit: letter
 order: 9
 minutes: 8

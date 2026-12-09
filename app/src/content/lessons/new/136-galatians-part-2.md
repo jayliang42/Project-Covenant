@@ -3,8 +3,8 @@ title:
   zh: "加拉太书（二）：儿子的名分，在自由中顺着圣灵而行（4–6 章）"
   en: "Galatians (2): Adopted as children; walking by the Spirit in freedom (chapters 4–6)"
 summary:
-  zh: "加拉太书后三章讲在基督里的自由：神差他的儿子，“叫我们得着儿子的名分”，所以我们“不是奴仆，乃是儿子”；“基督释放了我们，叫我们得以自由”，可是不可把自由当作放纵情欲的机会，总要用爱心互相服事；要顺着圣灵而行，结出仁爱、喜乐、和平等果子；要彼此担当重担，行善不可丧志。本课带你读这三章，读完整封加拉太书。"
-  en: "The last three chapters of Galatians speak of freedom in Christ: God sent his Son so “that we might receive the adoption of children,” so that we are “no longer a bondservant, but a son”; “Stand firm therefore in the liberty by which Christ has made us free,” yet freedom is no opportunity for the flesh, so serve one another in love; walk by the Spirit and bear the fruit of love, joy, peace, and more; bear one another's burdens, and do not grow weary in doing good. This lesson guides you through these three chapters and completes the letter."
+  zh: "加拉太书 4–6 章：我们得着儿子的名分，基督释放了我们，要在自由中顺着圣灵而行，结出圣灵的果子。"
+  en: "Galatians 4–6: we receive adoption as children, Christ has set us free, and we are to walk by the Spirit in freedom and bear the Spirit's fruit."
 unit: letter
 order: 20
 minutes: 8

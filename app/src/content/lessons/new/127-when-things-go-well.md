@@ -3,8 +3,8 @@ title:
   zh: "日子顺利的时候：吃得饱足，不要忘记神"
   en: "When life goes well: full, and still remembering God"
 summary:
-  zh: "许多人在困难的时候会祷告，日子顺利了，就慢慢把神放在一边。摩西提醒以色列人：“你吃得饱足，就要称颂耶和华你的神。”他也警告他们，富足的时候容易心高气傲，说“这货财是我力量、我能力得来的”。本课讲顺利的时候怎样感恩、谦卑、慷慨，继续亲近神。"
-  en: "Many people pray in hard times, and when life goes well they slowly set God aside. Moses reminded Israel, “You shall eat and be full, and you shall bless Yahweh your God.” He also warned that in plenty the heart is easily lifted up, saying, “My power and the might of my hand has gotten me this wealth.” This lesson looks at how to give thanks, stay humble, be generous, and keep close to God when life goes well."
+  zh: "许多人困难时祷告，顺利时就把神放在一边。摩西提醒以色列人吃饱以后要称颂神，不要忘记他。顺境中的信仰。"
+  en: "Many pray in hard times and set God aside when life goes well. Moses told Israel to bless God when full and not forget him. Faith in good times."
 unit: living
 order: 7
 minutes: 6

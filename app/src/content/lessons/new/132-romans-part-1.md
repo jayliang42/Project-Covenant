@@ -3,8 +3,8 @@ title:
   zh: "罗马书（一）：我不以福音为耻，因信称义（1–5 章）"
   en: "Romans (1): Not ashamed of the gospel; justified by faith (chapters 1–5)"
 summary:
-  zh: "《罗马书》是保罗写给罗马教会的信，共 16 章，常被看作保罗对福音最完整的说明。前五章先说：“我不以福音为耻”；接着说明世人都犯了罪，无论犹太人或外邦人都需要神的义；然后说，如今人“蒙神的恩典，因基督耶稣的救赎，就白白地称义”；亚伯拉罕就是因信称义的例子；最后说，“我们既因信称义，就借着我们的主耶稣基督得与神相和”。本课介绍这封信，并带你读前五章。"
-  en: "Romans is Paul's letter to the church in Rome, sixteen chapters long, and often regarded as Paul's fullest explanation of the gospel. The first five chapters begin, “I am not ashamed of the Good News”; then show that all have sinned, so that Jews and Gentiles alike need God's righteousness; then say that people are now “justified freely by his grace through the redemption that is in Christ Jesus”; give Abraham as an example of being justified by faith; and finally say, “Being therefore justified by faith, we have peace with God through our Lord Jesus Christ.” This lesson introduces the letter and guides you through its first five chapters."
+  zh: "罗马书 1–5 章：保罗不以福音为耻，世人都犯了罪，人因信称义，亚伯拉罕是信心的榜样，我们得与神相和。"
+  en: "Romans 1–5: Paul is not ashamed of the gospel, all have sinned, people are justified by faith, Abraham is the model of faith, and we have peace with God."
 unit: letter
 order: 13
 minutes: 9

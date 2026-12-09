@@ -3,8 +3,8 @@ title:
   zh: "加入一间教会：成为会友是什么意思？"
   en: "Joining a church: what does it mean to become a member?"
 summary:
-  zh: "五旬节那天，三千人受洗，“门徒约添了三千人”，他们恒心遵守使徒的教训，彼此交接。保罗说，信徒“在基督里成为一身，互相联络作肢体”。不同的教会对“会友”有不同的做法：有的要上课、立约，有的以受洗和固定参加聚会为准。本课看圣经怎样讲信徒属于一个具体的群体，加入教会意味着什么，也提醒怎样分辨健康的教会。"
-  en: "On the day of Pentecost three thousand were baptized and “added that day,” and they continued steadfastly in the apostles' teaching and fellowship. Paul says believers “are one body in Christ, and individually members of one another.” Churches handle “membership” in different ways: some have classes and a covenant, others count those who are baptized and attend regularly. This lesson looks at what the Bible says about belonging to a particular community of believers, what joining a church means, and how to recognize a healthy church."
+  zh: "五旬节受洗的人恒心遵守使徒的教训、彼此交接，保罗说信徒互相联络作肢体。成为一间教会的会友是什么意思。"
+  en: "Those baptized at Pentecost devoted themselves to the apostles' teaching and fellowship, and Paul says believers are members of one body. What it means to join a church."
 unit: church
 order: 5
 minutes: 6

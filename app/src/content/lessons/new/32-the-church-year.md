@@ -3,8 +3,8 @@ title:
   zh: "教会年历：降临期、大斋期、复活节和五旬节"
   en: "The church year: Advent, Lent, Easter, and Pentecost"
 summary:
-  zh: "很多教会按一年的节期来安排崇拜：等候基督降生的降临期，记念他受苦的大斋期，庆祝复活的复活节，记念圣灵降临的五旬节。也有教会只守主日，不守其他节期。本课介绍教会年历，以及各传统对节期的不同看法。"
-  en: "Many churches shape their worship around a yearly cycle: Advent awaiting Christ's birth, Lent remembering his suffering, Easter celebrating the resurrection, Pentecost remembering the coming of the Spirit. Other churches keep only the Lord's Day. This lesson introduces the church year and the traditions' differing views on holy days."
+  zh: "降临期、大斋期、复活节和五旬节：很多教会按一年的节期安排崇拜，也有教会只守几个节日。教会年历的意义。"
+  en: "Advent, Lent, Easter and Pentecost: many churches order worship by the church year, while others keep only a few feasts. The meaning of the church calendar."
 unit: church
 order: 16
 minutes: 7

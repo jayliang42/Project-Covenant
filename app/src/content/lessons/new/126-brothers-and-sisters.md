@@ -3,8 +3,8 @@ title:
   zh: "兄弟姊妹之间：从该隐和亚伯到“弟兄和睦同居”"
   en: "Between brothers and sisters: from Cain and Abel to “brothers living together in unity”"
 summary:
-  zh: "圣经里有很多兄弟姊妹的故事，很多是不和：该隐杀了亚伯，雅各骗了以扫，约瑟被哥哥们卖掉，有人为分家产来找耶稣。可是圣经里也有和好的时刻：以扫跑来抱住雅各，约瑟对哥哥们说“不要害怕，我必养活你们”。本课看圣经怎样帮助我们面对兄弟姊妹之间的比较、嫉妒、家产和多年的心结。"
-  en: "Scripture has many stories of brothers and sisters, and many are stories of conflict: Cain killed Abel, Jacob deceived Esau, Joseph was sold by his brothers, and a man came to Jesus about dividing an inheritance. Yet Scripture also has moments of reconciliation: Esau ran to embrace Jacob, and Joseph told his brothers, “Don’t be afraid. I will provide for you.” This lesson looks at how Scripture helps us face comparison, envy, inheritance disputes, and long-standing grudges between siblings."
+  zh: "该隐和亚伯、雅各和以扫、约瑟和哥哥们：圣经里兄弟姊妹常常不和，也有和好的故事。家里的手足关系怎样走向和睦。"
+  en: "Cain and Abel, Jacob and Esau, Joseph and his brothers: siblings in Scripture often clash, yet some reconcile. How sibling relationships can move toward peace."
 unit: living-people
 order: 5
 minutes: 6

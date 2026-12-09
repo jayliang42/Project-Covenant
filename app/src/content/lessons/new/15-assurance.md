@@ -3,8 +3,8 @@ title:
   zh: "我怎么知道自己得救了？"
   en: "How can I know that I am saved?"
 summary:
-  zh: "很多初信的人会担心：我信得够不够？我会不会失去救恩？本课看圣经给人的确据建立在什么上面，并介绍各传统对“得救的确据”和“会不会失落”的不同看法。"
-  en: "Many new believers worry: is my faith enough, and could I lose my salvation? This lesson looks at what the Bible's assurance rests on and describes how the traditions differ on assurance and on whether a believer can fall away."
+  zh: "我信得够不够？会不会失去救恩？圣经给人的确据建立在什么上面，以及各传统对得救确据的不同看法。"
+  en: "Is my faith enough? Could I lose salvation? What Scripture grounds assurance on, and how traditions differ on assurance."
 unit: daily
 order: 7
 minutes: 8

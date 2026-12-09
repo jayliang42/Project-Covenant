@@ -3,8 +3,8 @@ title:
   zh: "歌罗西书（一）：基督在万有之先，在他里面生根建造（1–2 章）"
   en: "Colossians (1): Christ before all things; rooted and built up in him (chapters 1–2)"
 summary:
-  zh: "《歌罗西书》共 4 章，是保罗在捆锁中写给歌罗西教会的信。前两章先为信徒感恩祷告，接着高举基督：他是“那不能看见之神的像”，万有都是靠他造的，也靠他而立；然后提醒信徒，既然接受了基督，就要在他里面生根建造，不要被虚空的妄言和人的规条掳去。本课介绍这封信，并带你读前两章。"
-  en: "Colossians has four chapters and is a letter Paul wrote in chains to the church at Colossae. The first two chapters begin with thanksgiving and prayer for the believers, then exalt Christ: he is “the image of the invisible God,” all things were created by him and are held together in him. Paul then reminds believers that, having received Christ, they are to be rooted and built up in him, and not be carried off by empty deceit and human rules. This lesson introduces the letter and guides you through its first two chapters."
+  zh: "歌罗西书 1–2 章：保罗为信徒祷告，高举基督是不能看见之神的像、万有都靠他而立，劝他们在基督里生根建造。"
+  en: "Colossians 1–2: Paul prays for the believers and exalts Christ as the image of the invisible God in whom all things hold together, urging them to be rooted and built up in him."
 unit: letter
 order: 11
 minutes: 8

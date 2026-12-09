@@ -3,8 +3,8 @@ title:
   zh: "马可福音（一）：这到底是谁？（1:1–8:26）"
   en: "Mark (1): Who then is this? (1:1–8:26)"
 summary:
-  zh: "《马可福音》是四福音里最短的一卷，适合第一次从头读到尾。本课介绍这卷书的背景，并带你读前半部分：耶稣在加利利的教导和作为，让人不断追问他是谁。"
-  en: "Mark is the shortest of the four Gospels and a good one to read straight through for the first time. This lesson introduces the book and guides you through its first half, where Jesus' teaching and actions in Galilee keep people asking who he is."
+  zh: "马可福音是最短的福音书，适合第一次从头读到尾。这卷书的背景，以及前半部分耶稣在加利利的教导和作为。"
+  en: "Mark, the shortest Gospel, is a good one to read straight through first. Its background, and the first half: Jesus' teaching and deeds in Galilee."
 unit: gospel
 order: 1
 minutes: 8

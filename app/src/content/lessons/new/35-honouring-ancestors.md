@@ -3,8 +3,8 @@ title:
   zh: "清明、春节和祭祖：信徒怎样尊敬祖先"
   en: "Qingming, New Year, and ancestral rites: how believers honour their ancestors"
 summary:
-  zh: "很多华人信徒都会遇到这个问题：家里要上香、烧纸、在牌位前跪拜，我该怎么做？本课讲圣经怎样教导孝敬父母和纪念先人，历史上天主教和新教怎样讨论这个问题，以及一些信徒在家庭里尊敬祖先的做法。"
-  en: "Many Chinese believers face this question: when the family burns incense and paper offerings and bows before ancestral tablets, what should I do? This lesson covers what the Bible teaches about honouring parents and remembering the dead, how Catholics and Protestants have discussed the question historically, and some ways believers honour their ancestors within the family."
+  zh: "家里要上香、烧纸、在牌位前跪拜，信徒该怎么做？圣经怎样教导孝敬父母和纪念先人，历史上的争论和今天的做法。"
+  en: "When family burn incense and bow before ancestral tablets, what should believers do? Scripture on honoring parents and remembering the dead, historic debates and practices today."
 unit: living-people
 order: 17
 minutes: 8

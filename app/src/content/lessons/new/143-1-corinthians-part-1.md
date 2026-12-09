@@ -3,8 +3,8 @@ title:
   zh: "哥林多前书（一）：十字架的道理，你们是神的殿（1–7 章）"
   en: "1 Corinthians (1): the message of the cross; you are God's temple (chapters 1–7)"
 summary:
-  zh: "《哥林多前书》是保罗写给哥林多教会的信。这个教会有许多恩赐，也有许多问题：分党、骄傲、纵容罪、弟兄告状、对婚姻的困惑。保罗在前 7 章把他们带回十字架，说：“那已经立好的根基就是耶稣基督”；提醒他们“你们是神的殿”，“你们是重价买来的”；也回答他们关于婚姻和单身的问题。本课带你读这封信的前半部分。"
-  en: "1 Corinthians is Paul's letter to the church in Corinth. This church had many gifts and many problems: factions, pride, tolerated sin, believers suing one another, and confusion about marriage. In the first seven chapters Paul brings them back to the cross, saying that the foundation already laid is Jesus Christ; reminds them, “you are a temple of God,” and, “you were bought with a price”; and answers their questions about marriage and singleness. This lesson guides you through the first half of the letter."
+  zh: "哥林多前书 1–7 章：分党、骄傲、纵容罪、告状和婚姻的困惑，保罗把它们带回十字架的道理，说信徒是神的殿。"
+  en: "1 Corinthians 1–7: factions, pride, tolerated sin, lawsuits and questions about marriage, all brought back to the message of the cross and the church as God's temple."
 unit: letter
 order: 16
 minutes: 8

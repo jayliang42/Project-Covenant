@@ -3,8 +3,8 @@ title:
   zh: "赞美：为神是谁而称颂他"
   en: "Praise: honoring God for who he is"
 summary:
-  zh: "感谢常常是为神所做的事，赞美常常是为神是怎样的神。诗篇里满了赞美：“我要时时称颂耶和华；赞美他的话必常在我口中。”难处中也可以赞美：保罗和西拉在监里半夜唱诗赞美神，哈巴谷在缺乏中说“我要因耶和华欢欣”。本课看什么是赞美，也给出几个在祷告里加上赞美的简单方法。"
-  en: "Thanksgiving is often for what God has done; praise is often for who God is. The Psalms are full of praise: “I will bless Yahweh at all times. His praise will always be in my mouth.” Praise is for hard times too: Paul and Silas sang hymns to God at midnight in prison, and Habakkuk in want said, “yet I will rejoice in Yahweh.” This lesson looks at what praise is and gives some simple ways to add praise to your prayers."
+  zh: "感谢常为神所做的事，赞美常为神是怎样的神。诗篇里满了赞美，难处中也可以赞美。怎样在生活里操练赞美。"
+  en: "Thanks is often for what God has done; praise is for who God is. The Psalms overflow with praise, even in hardship. Practicing praise in daily life."
 unit: daily
 order: 12
 minutes: 5
