@@ -38,6 +38,10 @@ further:
     path: Bible_Timeline/Prayers_in_the_Bible_Bilingual.md
     why: { zh: "收集摩西、哈拿、大卫、但以理、耶稣和保罗的祷告，可以作为日常祷告的范本。", en: "Collects prayers of Moses, Hannah, David, Daniel, Jesus, and Paul as models for daily prayer." }
 sources:
+  - label: { zh: "《十二使徒遗训》全文（Riddle 英译，New Advent）", en: "The Didache, full text (Riddle translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0714.htm"
+    kind: primary
+    supports: { zh: "第 8 章：一天三次这样祷告，随后是主祷文", en: "Chapter 8: pray thus three times a day, followed by the Lord's Prayer" }
   - label: { zh: "十二使徒遗训（维基百科）", en: "Didache (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Didache"
   - label: { zh: "路德《简明祷告法》（维基百科）", en: "A Simple Way to Pray (Wikipedia)" }

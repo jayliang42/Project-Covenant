@@ -12,6 +12,14 @@ status: published
 review: checked
 art: split-crown
 sources:
+  - label: { zh: "特兰托会议第六次会议《论称义的教令》（1547，Waterworth 英译，汉诺威学院）", en: "Council of Trent, Session 6, Decree on Justification (1547, Waterworth translation, Hanover College)" }
+    url: "https://history.hanover.edu/texts/trent/ct06.html"
+    kind: primary
+    supports: { zh: "会议说称义靠神的恩典、人要与恩典合作，并否定“唯独信心”", en: "The council's teaching that justification comes by God's grace with human cooperation, rejecting “faith alone”" }
+  - label: { zh: "《关于称义教义的联合声明》全文（信义宗世界联会）", en: "Joint Declaration on the Doctrine of Justification, full text (Lutheran World Federation)" }
+    url: "https://lutheranworld.org/sites/default/files/2022-02/original_jddj_english.pdf"
+    kind: primary
+    supports: { zh: "1999 年的联合声明说双方在称义的基本真理上有共识，仍有分歧", en: "The 1999 declaration's consensus on basic truths of justification, with differences remaining" }
   - label: { zh: "维基百科：Council of Trent（英文）", en: "Wikipedia: Council of Trent" }
     url: "https://en.wikipedia.org/wiki/Council_of_Trent"
   - label: { zh: "维基百科：Joint Declaration on the Doctrine of Justification（英文）", en: "Wikipedia: Joint Declaration on the Doctrine of Justification" }

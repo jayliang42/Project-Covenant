@@ -50,6 +50,14 @@ further:
     path: Bible_Timeline/66卷接收史深度审计_CAT_USE_COM_LEC_VER.md
     why: { zh: "逐卷核查 66 卷书在早期教父书目、礼仪诵读、注释和古代译本中的记录。", en: "Checks all 66 books against patristic lists, liturgical readings, commentaries, and ancient translations." }
 sources:
+  - label: { zh: "约翰福音残片 P52（曼彻斯特大学约翰·赖兰兹图书馆）", en: "The St John Fragment, P52 (John Rylands Library, University of Manchester)" }
+    url: "https://www.library.manchester.ac.uk/rylands/visit/visitor-information/explore/st-john-fragment"
+    kind: reference
+    supports: { zh: "P52 正反面抄着约翰福音 18 章的几节；常定在 2 世纪，也有学者认为接近主后 200 年", en: "P52 holds a few verses of John 18 on each side; usually dated to the second century, with some placing it nearer AD 200" }
+  - label: { zh: "西奈抄本项目：抄本的意义（含全部照片）", en: "Codex Sinaiticus Project: significance of the codex (with full images)" }
+    url: "https://codexsinaiticus.org/en/codex/significance.aspx"
+    kind: primary
+    supports: { zh: "西奈抄本是 4 世纪的抄本，网上可以看到全部照片", en: "Codex Sinaiticus is a fourth-century manuscript, and all its pages can be viewed online" }
   - label: { zh: "赖兰兹图书馆纸草 P52（维基百科）", en: "Rylands Library Papyrus P52 (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52"
   - label: { zh: "西奈抄本（维基百科）", en: "Codex Sinaiticus (Wikipedia)" }

@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "他把学术奖项扔进海里，只把博士文凭留给父亲。", en: "He threw his academic awards into the sea but kept his doctoral diploma for his father." }
 sources:
+  - label: { zh: "宋尚节（华人基督教史人物辞典）", en: "John Sung (Biographical Dictionary of Chinese Christianity)" }
+    url: "https://bdcconline.net/en/stories/john-sung"
+    kind: reference
+    supports: { zh: "1901 年生于莆田，在俄亥俄州立大学读完化学博士，到东南亚各地布道，1944 年去世", en: "Born 1901 in Putian, PhD in chemistry at Ohio State, preaching tours in Southeast Asia, died 1944" }
   - label: { zh: "宋尚节（维基百科）", en: "John Sung (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/John_Sung"
 ---

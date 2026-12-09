@@ -53,6 +53,10 @@ further:
     path: Bilingual_Notes/Supplemental_Delighting_in_the_Trinity_Chapter_4_The_Spirit_Beautifies.md
     why: { zh: "讲圣灵怎样一步步改变信徒的生命。", en: "Explains how the Spirit changes believers' lives step by step." }
 sources:
+  - label: { zh: "《关于称义教义的联合声明》全文（信义宗世界联会）", en: "Joint Declaration on the Doctrine of Justification, full text (Lutheran World Federation)" }
+    url: "https://lutheranworld.org/sites/default/files/2022-02/original_jddj_english.pdf"
+    kind: primary
+    supports: { zh: "1999 年签署；双方在称义的基本真理上有共识，特兰托的绝罚不适用于声明所述的信义宗教导", en: "Signed in 1999; consensus on basic truths of justification, and Trent's condemnations do not apply to the Lutheran teaching it presents" }
   - label: { zh: "关于称义教义的联合声明（维基百科）", en: "Joint Declaration on the Doctrine of Justification (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Joint_Declaration_on_the_Doctrine_of_Justification"
 ---

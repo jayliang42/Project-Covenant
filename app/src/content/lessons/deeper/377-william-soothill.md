@@ -14,6 +14,7 @@ art: voices-together
 sources:
   - label: { zh: "苏慧廉（华人基督教史人物辞典）", en: "William Soothill (Biographical Dictionary of Chinese Christianity)" }
     url: "https://bdcconline.net/en/stories/soothill-william"
+    kind: reference
   - label: { zh: "苏慧廉（维基百科）", en: "William Edward Soothill (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/William_Edward_Soothill"
 scripture:

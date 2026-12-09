@@ -42,6 +42,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/Augustine_of_Hippo"
   - label: { zh: "《忏悔录》（Pusey 英译，古腾堡计划）", en: "The Confessions (Pusey translation, Project Gutenberg)" }
     url: "https://www.gutenberg.org/cache/epub/3296/pg3296.html"
+    kind: primary
+    supports: { zh: "《忏悔录》第一章那句“我们的心……便不会安宁”", en: "The line in the first chapter of the Confessions that our heart is restless" }
 ---
 
 ## 北非的年轻人 | A young man from North Africa

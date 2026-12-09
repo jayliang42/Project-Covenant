@@ -14,6 +14,7 @@ art: voices-together
 sources:
   - label: { zh: "宾惠廉（华人基督教史人物辞典）", en: "William Burns (Biographical Dictionary of Chinese Christianity)" }
     url: "https://bdcconline.net/en/stories/william-burns"
+    kind: reference
 scripture:
   - ref: 使徒行传 16:25
     refEn: Acts 16:25

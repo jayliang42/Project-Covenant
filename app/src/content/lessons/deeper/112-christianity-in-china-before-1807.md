@@ -36,6 +36,10 @@ check:
     answer: 0
     explain: { zh: "《几何原本》前六卷的中译本于 1607 年出版。徐光启是受洗的天主教徒。", en: "The Chinese translation of the first six books of the Elements was published in 1607. Xu Guangqi was a baptized Catholic." }
 sources:
+  - label: { zh: "利玛窦（华人基督教史人物辞典）", en: "Matteo Ricci (Biographical Dictionary of Chinese Christianity)" }
+    url: "https://www.bdcconline.net/en/stories/ricci-matteo/"
+    kind: reference
+    supports: { zh: "利玛窦 1582 年到澳门，1601 年到北京，1610 年在北京去世", en: "Ricci reached Macau in 1582 and Beijing in 1601, and died in Beijing in 1610" }
   - label: { zh: "中国基督教（维基百科）", en: "Christianity in China (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Christianity_in_China"
   - label: { zh: "孟高维诺（维基百科）", en: "John of Montecorvino (Wikipedia)" }

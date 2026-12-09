@@ -41,6 +41,14 @@ check:
     answer: 0
     explain: { zh: "耶稣说，你要尽心、尽性、尽意爱主你的神，这是诫命中的第一，且是最大的；其次也相仿，就是要爱人如己。这两条诫命是律法和先知一切道理的总纲（太 22:37-40）。", en: "Jesus said the first and greatest commandment is to love the Lord your God with all your heart, soul and mind, and the second is like it: love your neighbor as yourself. On these two hang the whole law and the prophets (Matthew 22:37-40)." }
 sources:
+  - label: { zh: "《威斯敏斯德小要理问答》全文（CCEL）", en: "Westminster Shorter Catechism, full text (CCEL)" }
+    url: "https://ccel.org/creeds/westminster-shorter-cat.html"
+    kind: primary
+    supports: { zh: "第一问：人生的首要目的是荣耀神，永远以他为乐", en: "Question 1: man's chief end is to glorify God and enjoy him forever" }
+  - label: { zh: "奥古斯丁《忏悔录》（Pusey 英译，古腾堡计划）", en: "Augustine, Confessions (Pusey translation, Project Gutenberg)" }
+    url: "https://www.gutenberg.org/cache/epub/3296/pg3296.html"
+    kind: primary
+    supports: { zh: "奥古斯丁说人的心若不在神里面安息就不得安宁（第 1 卷第 1 章）", en: "Augustine's line that the heart is restless until it rests in God (Book 1, chapter 1)" }
   - label: { zh: "传道书（维基百科）", en: "Ecclesiastes (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Ecclesiastes"
   - label: { zh: "威斯敏斯特小要理问答（维基百科）", en: "Westminster Shorter Catechism (Wikipedia)" }

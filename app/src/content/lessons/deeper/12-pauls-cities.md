@@ -53,6 +53,10 @@ further:
     path: Maps/Bible_Places_Bilingual.md
     why: { zh: "查这些城市的位置和相关经文。", en: "Find the location of these cities and the passages that mention them." }
 sources:
+  - label: { zh: "苏埃托尼乌斯《克劳狄传》25（Thomson 英译，Perseids）", en: "Suetonius, Life of Claudius 25 (Thomson translation, Perseids)" }
+    url: "https://cts.perseids.org/read/latinLit/phi1348/abo015/perseus-eng2/25"
+    kind: primary
+    supports: { zh: "革老丢因犹太人在 Chrestus 煽动下不断滋事，把他们赶出罗马", en: "Claudius expelled the Jews from Rome for disturbances “at the instigation of Chrestus”" }
   - label: { zh: "迦流铭文（Holy Land Photos）", en: "Gallio Inscription (Holy Land Photos)" }
     url: "https://holylandphotos.org/photos/GCTCDLAR14"
   - label: { zh: "地方官（politarch，维基百科）", en: "Politarch (Wikipedia)" }

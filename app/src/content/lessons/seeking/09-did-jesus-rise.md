@@ -48,6 +48,10 @@ further:
     path: Book_Studies/铁证待判_版本辨析与全书研读指南.md
     why: { zh: "一本常见的护教书的研读指南，有“主题二：历史耶稣与复活”和“常见推理误区”两节。", en: "A study guide to a well-known apologetics book, with sections on the historical Jesus and resurrection and on common reasoning mistakes." }
 sources:
+  - label: { zh: "塔西佗《编年史》15.44 英译（Livius.org）", en: "Tacitus, Annals 15.44 in English (Livius.org)" }
+    url: "https://livius.org/sources/content/tacitus/tacitus-on-the-christians"
+    kind: primary
+    supports: { zh: "塔西佗提到基督在彼拉多任内被处死", en: "Tacitus' mention that Christus was executed under Pilate" }
   - label: { zh: "耶稣复活的历史性和起源（维基百科）", en: "Historicity and origin of the resurrection of Jesus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Historicity_and_origin_of_the_resurrection_of_Jesus"
   - label: { zh: "塔西佗论耶稣（维基百科）", en: "Tacitus on Jesus (Wikipedia)" }

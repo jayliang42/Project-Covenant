@@ -12,6 +12,10 @@ status: published
 review: checked
 art: voices-together
 sources:
+  - label: { zh: "柏格理（华人基督教史人物辞典）", en: "Samuel Pollard (Biographical Dictionary of Chinese Christianity)" }
+    url: "https://bdcconline.net/en/stories/samuel-pollard"
+    kind: reference
+    supports: { zh: "柏格理 1864–1915，在云南昭通一带工作，用“柏格理文字”翻译新约", en: "Pollard, 1864–1915, worked around Zhaotong in Yunnan and translated the New Testament in the Pollard script" }
   - label: { zh: "柏格理（维基百科）", en: "Sam Pollard (missionary) (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sam_Pollard_(missionary)"
   - label: { zh: "柏格理文字（Omniglot）", en: "Pollard script (Omniglot)" }

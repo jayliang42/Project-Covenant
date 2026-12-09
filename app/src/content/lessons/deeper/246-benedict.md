@@ -12,6 +12,10 @@ status: published
 review: checked
 art: four-clocks
 sources:
+  - label: { zh: "《本笃会规》全文（Doyle 英译，古腾堡计划）", en: "The Rule of St Benedict, full text (Doyle translation, Project Gutenberg)" }
+    url: "https://gutenberg.org/cache/epub/50040/pg50040-images.html"
+    kind: primary
+    supports: { zh: "会规安排每日的祷告、体力劳动和读书（第 48 章）", en: "The Rule's daily order of prayer, manual labour and reading (chapter 48)" }
   - label: { zh: "维基百科：Rule of Saint Benedict（英文）", en: "Wikipedia: Rule of Saint Benedict" }
     url: "https://en.wikipedia.org/wiki/Rule_of_Saint_Benedict"
 scripture:

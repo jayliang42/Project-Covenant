@@ -16,6 +16,7 @@ sources:
     url: "https://www.britannica.com/biography/Eric-Liddell"
   - label: { zh: "中国基督教人物传记辞典：Liddell, Eric Henry（英文）", en: "Biographical Dictionary of Chinese Christianity: Liddell, Eric Henry" }
     url: "https://www.bdcconline.net/en/stories/liddell-eric-henry/"
+    kind: reference
 scripture:
   - ref: 哥林多前书 9:24-25
     refEn: 1 Corinthians 9:24-25

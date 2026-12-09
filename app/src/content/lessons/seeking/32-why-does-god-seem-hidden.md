@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "见约翰福音 1:18。耶稣也说：“人看见了我，就是看见了父”（约 14:9）。", en: "See John 1:18. Jesus also said, “He who has seen me has seen the Father” (John 14:9)." }
 sources:
+  - label: { zh: "帕斯卡《思想录》（Trotter 英译，古腾堡计划）", en: "Pascal, Pensées (Trotter translation, Project Gutenberg)" }
+    url: "https://gutenberg.org/files/18269/18269-h/18269-h.htm"
+    kind: primary
+    supports: { zh: "第 194、242 条：圣经称神为“隐藏的神”", en: "Fragments 194 and 242: Scripture calls God a hidden God" }
   - label: { zh: "不信论证（维基百科）", en: "Argument from nonbelief (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Argument_from_nonbelief"
   - label: { zh: "帕斯卡《思想录》（维基百科）", en: "Pensées (Wikipedia)" }

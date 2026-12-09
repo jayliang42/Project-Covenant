@@ -53,6 +53,10 @@ further:
     path: Bible_Timeline/Names_of_God_Bilingual.md
     why: { zh: "从神的名字看圣经怎样描述神的主权和信实。", en: "Shows from God's names how the Bible describes his sovereignty and faithfulness." }
 sources:
+  - label: { zh: "《多特信经》拉丁文与英译（沙夫《基督教信经》，CCEL）", en: "Canons of Dort in Latin and English (Schaff, Creeds of Christendom, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/creeds3.iv.xvi.html"
+    kind: primary
+    supports: { zh: "多特会议（1618–1619）论拣选：拣选是出于神的恩典，不是因为预见人的信心或功德", en: "The Synod of Dort (1618–1619) on election: God chose out of grace, not because of foreseen faith or merit" }
   - label: { zh: "多特会议（维基百科）", en: "Synod of Dort (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Synod_of_Dort"
   - label: { zh: "亚米念（维基百科）", en: "Jacobus Arminius (Wikipedia)" }

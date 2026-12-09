@@ -80,7 +80,11 @@ const lessons = defineCollection({
       .array(z.object({ label: text, path: z.string(), why: text.optional() }))
       .default([]),
     // Public sources used when the lesson's facts were checked. Shown at the end of the lesson.
-    sources: z.array(z.object({ label: text, url: z.url() })).default([]),
+    // `kind` marks a primary text or standard reference work (shown first);
+    // `supports` says which statement in the lesson the source backs up.
+    sources: z
+      .array(z.object({ label: text, url: z.url(), kind: z.enum(['primary', 'reference']).optional(), supports: text.optional() }))
+      .default([]),
   }),
 });
 

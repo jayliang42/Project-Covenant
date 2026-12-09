@@ -14,6 +14,7 @@ art: voices-together
 sources:
   - label: { zh: "中国基督教人物传记辞典：丁立美（李亚丁著，英文）", en: "Biographical Dictionary of Chinese Christianity: Ding Limei (Yading Li)" }
     url: "https://www.bdcconline.net/en/stories/ding-limei-1/"
+    kind: reference
 scripture:
   - ref: 以赛亚书 6:8
     refEn: Isaiah 6:8

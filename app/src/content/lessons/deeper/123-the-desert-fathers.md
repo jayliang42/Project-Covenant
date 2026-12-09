@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "他大约在 318 到 323 年间在埃及的塔本尼西建立了第一座修道院，一般被看作群居修道生活的创始人。", en: "Between about 318 and 323 he founded his first monastery at Tabennisi in Egypt, and is generally recognized as the founder of communal monasticism." }
 sources:
+  - label: { zh: "亚他那修《安东尼传》（《尼西亚及后尼西亚教父》第二辑第 4 卷，CCEL）", en: "Athanasius, Life of Antony (Nicene and Post-Nicene Fathers, series 2, vol. 4, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/npnf204.xvi.ii.i.html"
+    kind: primary
+    supports: { zh: "亚他那修写的《安东尼传》", en: "The Life of Antony written by Athanasius" }
   - label: { zh: "安东尼（维基百科）", en: "Anthony the Great (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Anthony_the_Great"
   - label: { zh: "帕科米乌（维基百科）", en: "Pachomius the Great (Wikipedia)" }

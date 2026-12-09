@@ -14,6 +14,7 @@ art: open-hands
 sources:
   - label: { zh: "中国基督教人物传记辞典：Moon, Charlotte (Lottie) Diggs（英文）", en: "Biographical Dictionary of Chinese Christianity: Moon, Charlotte (Lottie) Diggs" }
     url: "https://bdcconline.net/en/stories/moon-charlotte-lottie-diggs"
+    kind: reference
   - label: { zh: "维基百科：Lottie Moon（英文）", en: "Wikipedia: Lottie Moon" }
     url: "https://en.wikipedia.org/wiki/Lottie_Moon"
 scripture:

@@ -178,6 +178,11 @@ def check_pairing(fm: dict, body: str) -> list[str]:
     for src in fm.get("sources", []) or []:
         if not src.get("label", {}).get("en") or not str(src.get("url", "")).startswith("https://"):
             probs.append(f"source needs label.en and an https url: {src}")
+        if src.get("kind") not in (None, "primary", "reference"):
+            probs.append(f"source kind must be primary or reference: {src.get('url')}")
+        sup = src.get("supports")
+        if sup is not None and (not sup.get("zh") or not sup.get("en")):
+            probs.append(f"source supports needs zh and en: {src.get('url')}")
     return probs
 
 

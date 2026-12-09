@@ -46,6 +46,10 @@ check:
     answer: 2
     explain: { zh: "见希伯来书 2:17。4:15 又说，他能体恤我们的软弱，因为他也曾凡事受过试探，只是没有犯罪。", en: "See Hebrews 2:17. Hebrews 4:15 adds that he can sympathize with our weaknesses because he was tempted in every way, yet without sin." }
 sources:
+  - label: { zh: "迦克墩信经，希腊文与英译（沙夫《基督教信经》，CCEL）", en: "Symbol of Chalcedon, Greek with English translation (Schaff, Creeds of Christendom, CCEL)" }
+    url: "https://www.ccel.org/ccel/schaff/creeds2.iv.i.iii.html"
+    kind: primary
+    supports: { zh: "基督两性“不相混合、不相改变、不能分开、不能离散”", en: "Christ's two natures united “inconfusedly, unchangeably, indivisibly, inseparably”" }
   - label: { zh: "迦克墩会议（大英百科）", en: "Council of Chalcedon (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/event/Council-of-Chalcedon"
   - label: { zh: "迦克墩定义（维基百科）", en: "Chalcedonian Definition (Wikipedia)" }

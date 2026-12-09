@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "加尔文反对基督去释放被囚之人的看法，改革宗把这句话理解为基督受死以前的痛苦和羞辱。", en: "Calvin opposed the idea that Christ freed prisoners; the Reformed read the line as Christ's pain and humiliation before death." }
 sources:
+  - label: { zh: "使徒信经的逐步形成：各时期文本对照（沙夫《基督教信经》，CCEL）", en: "The gradual formation of the Apostles' Creed, texts compared (Schaff, Creeds of Christendom, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/creeds2.iv.i.i.v.html"
+    kind: primary
+    supports: { zh: "“降在阴间”一句先见于鲁菲努记载的阿奎莱亚信经，后来又见于约 650 年的高卢圣事书", en: "The clause “descended into hell” first appears in the Aquileian form recorded by Rufinus, and again in the Gallican Sacramentary of about 650" }
   - label: { zh: "基督降入阴间（维基百科）", en: "Harrowing of Hell (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Harrowing_of_Hell"
   - label: { zh: "使徒信经（维基百科）", en: "Apostles' Creed (Wikipedia)" }

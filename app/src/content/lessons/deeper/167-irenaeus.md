@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "这个看法以以弗所书 1:10 为根据，也和保罗讲亚当与基督的经文相合（林前 15:22）。", en: "The view draws on Ephesians 1:10 and fits Paul's comparison of Adam and Christ (1 Corinthians 15:22)." }
 sources:
+  - label: { zh: "爱任纽《驳异端》（《前尼西亚教父》第 1 卷，CCEL）", en: "Irenaeus, Against Heresies (Ante-Nicene Fathers, vol. 1, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/anf01.ix.i.html"
+    kind: primary
+    supports: { zh: "《驳异端》的原书名意思是驳斥并推翻冒名的知识", en: "The full title, a refutation and overthrow of knowledge falsely so called" }
   - label: { zh: "里昂的爱任纽（维基百科）", en: "Irenaeus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Irenaeus"
   - label: { zh: "同归于一的救赎观（维基百科）", en: "Recapitulation theory of atonement (Wikipedia)" }

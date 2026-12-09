@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "比较腓立比书 2:10-11 和以赛亚书 45:22-23。", en: "Compare Philippians 2:10-11 with Isaiah 45:22-23." }
 sources:
+  - label: { zh: "小普林尼书信 10.96–97（福特汉姆大学网络史料集）", en: "Pliny, Letters 10.96–97 (Fordham Internet History Sourcebooks)" }
+    url: "https://sourcebooks.web.fordham.edu/source/pliny1.asp"
+    kind: primary
+    supports: { zh: "基督徒在固定的日子天亮前聚会，向基督唱诗，好像向神一样", en: "Christians met before dawn on a fixed day and sang a hymn to Christ as to a god" }
   - label: { zh: "小普林尼论基督徒（维基百科）", en: "Pliny the Younger on Christians (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians"
   - label: { zh: "赫塔多：最早期基督教对耶稣的敬拜", en: "Larry Hurtado, Devotion to Jesus in Earliest Christianity" }

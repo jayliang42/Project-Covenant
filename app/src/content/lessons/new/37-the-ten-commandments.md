@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "例如天主教和路德宗把“不可有别的神”和“不可做偶像”合成第一条，把“不可贪恋”分成两条；改革宗和东正教把前两句分开。内容是一样的。", en: "For example, Catholics and Lutherans combine “no other gods” and “no idols” into the first commandment and split the coveting command into two, while the Reformed and Orthodox keep the first two separate. The content is the same." }
 sources:
+  - label: { zh: "路德《小问答》：十诫（Book of Concord）", en: "Luther's Small Catechism: the Ten Commandments (Book of Concord)" }
+    url: "https://bookofconcord.org/small-catechism/part-i/"
+    kind: primary
+    supports: { zh: "路德宗的编号：“不可有别的神”是第一条，“不可贪恋”分成第九、第十条", en: "The Lutheran numbering: “no other gods” is the first, and coveting is split into the ninth and tenth" }
   - label: { zh: "十诫（维基百科）", en: "Ten Commandments (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Ten_Commandments"
   - label: { zh: "路德小问答（维基百科）", en: "Luther's Small Catechism (Wikipedia)" }

@@ -14,6 +14,7 @@ art: weighing-evidence
 sources:
   - label: { zh: "李提摩太（华人基督教史人物辞典）", en: "Timothy Richard (Biographical Dictionary of Chinese Christianity)" }
     url: "https://bdcconline.net/en/stories/richard-timothy"
+    kind: reference
 scripture:
   - ref: 马太福音 25:35
     refEn: Matthew 25:35

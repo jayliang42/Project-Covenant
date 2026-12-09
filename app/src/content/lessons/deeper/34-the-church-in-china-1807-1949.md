@@ -50,8 +50,10 @@ further:
 sources:
   - label: { zh: "蔡高小传（华人基督教史人物辞典）", en: "Cai Gao (Biographical Dictionary of Chinese Christianity)" }
     url: "https://www.bdcconline.net/en/stories/cai-gao-cai-age-tsae-a-ko"
+    kind: reference
   - label: { zh: "梁发小传（华人基督教史人物辞典）", en: "Liang Fa (Biographical Dictionary of Chinese Christianity)" }
     url: "https://www.bdcconline.net/en/stories/liang-fa"
+    kind: reference
   - label: { zh: "中国教会历史年表（China Online Study Centre）", en: "Churches in China timeline (China Online Study Centre)" }
     url: "https://www.chinaonlinecentre.org/china_churches_timeline.html"
   - label: { zh: "20 世纪中国教会大事年表（Christian History Institute）", en: "Timeline: China in the 20th Century (Christian History Institute)" }

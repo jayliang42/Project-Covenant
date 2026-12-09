@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "《忏悔录》是奥古斯丁写的，《天路历程》是班扬写的。", en: "The Confessions is by Augustine, and The Pilgrim's Progress by Bunyan." }
 sources:
+  - label: { zh: "亚他那修《论道成肉身》全文（CCEL）", en: "Athanasius, On the Incarnation of the Word, full text (CCEL)" }
+    url: "https://www.ccel.org/ccel/athanasius/incarnation.html"
+    kind: primary
+    supports: { zh: "亚他那修写了《论道成肉身》，讲永恒的道成为人，使人得以恢复", en: "Athanasius' On the Incarnation, on the eternal Word becoming human to restore humanity" }
   - label: { zh: "亚历山大的亚他那修（维基百科）", en: "Athanasius of Alexandria (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Athanasius_of_Alexandria"
 ---

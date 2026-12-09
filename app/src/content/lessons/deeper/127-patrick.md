@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "很多关于他的故事，例如用三叶草讲三位一体、把蛇赶出爱尔兰，都是后来的传说。", en: "Many stories about him, such as explaining the Trinity with a shamrock or driving the snakes out of Ireland, are later legends." }
 sources:
+  - label: { zh: "帕特里克《忏悔录》英译（爱尔兰皇家学院 confessio.ie）", en: "St Patrick's Confessio in English (Royal Irish Academy, confessio.ie)" }
+    url: "https://confessio.ie/etexts/confessio_english"
+    kind: primary
+    supports: { zh: "第 1 节：被掳时大约十六岁；第 50 节：给成千上万的人施洗", en: "Section 1: he was about sixteen when taken captive; section 50: he baptized many thousands" }
   - label: { zh: "圣帕特里克（维基百科）", en: "Saint Patrick (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Saint_Patrick"
 ---

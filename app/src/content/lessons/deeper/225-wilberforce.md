@@ -12,6 +12,10 @@ status: published
 review: checked
 art: open-cage
 sources:
+  - label: { zh: "威伯福斯《对自称基督徒之流行宗教体系的实际看法》（古腾堡计划）", en: "Wilberforce, A Practical View of the Prevailing Religious System of Professed Christians (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/ebooks/25709"
+    kind: primary
+    supports: { zh: "他 1797 年出版的那本呼吁信仰复兴的书", en: "The 1797 book in which he called for a renewal of faith" }
   - label: { zh: "大英百科：William Wilberforce 概要（英文）", en: "Encyclopaedia Britannica: William Wilberforce summary" }
     url: "https://www.britannica.com/summary/William-Wilberforce"
   - label: { zh: "维基百科：William Wilberforce（英文）", en: "Wikipedia: William Wilberforce" }

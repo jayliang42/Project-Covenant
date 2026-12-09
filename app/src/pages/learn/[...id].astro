@@ -231,8 +231,12 @@ import QNote from '../../components/QNote.astro';
       <section class="sources">
         <h2 class="block-title"><Icon name="external" size={18} /><T zh="核对时用的资料" en="Sources checked" /></h2>
         <ul>
-          {d.sources.map((src) => (
-            <li><a href={src.url} target="_blank" rel="noopener"><Bi text={src.label} /></a></li>
+          {[...d.sources].sort((a, b) => (a.kind ? 0 : 1) - (b.kind ? 0 : 1)).map((src) => (
+            <li>
+              <a href={src.url} target="_blank" rel="noopener"><Bi text={src.label} /></a>
+              {src.kind && <span class="source-kind">{src.kind === 'primary' ? <T zh="原始文献" en="Primary text" /> : <T zh="工具书" en="Reference work" />}</span>}
+              {src.supports && <small class="source-supports muted"><T zh="支持：" en="Supports: " /><Bi text={src.supports} /></small>}
+            </li>
           ))}
         </ul>
       </section>

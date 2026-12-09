@@ -16,6 +16,7 @@ sources:
     url: "https://www.bu.edu/missiology/missionary-biography/l-m/morrison-robert-1782-1834"
   - label: { zh: "蔡高小传（华人基督教史人物辞典）", en: "Cai Gao (Biographical Dictionary of Chinese Christianity)" }
     url: "https://www.bdcconline.net/en/stories/cai-gao-cai-age-tsae-a-ko"
+    kind: reference
 scripture:
   - ref: 约翰福音 12:24
     refEn: John 12:24

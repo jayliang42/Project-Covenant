@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "蔡高在马礼逊身边做印刷工作，1814 年 7 月 16 日在澳门受洗，是第一位受洗的中国新教信徒。梁发 1816 年由米怜施洗，后来成为第一位中国籍新教传道人。", en: "Cai Gao, who worked as a printer with Morrison, was baptized in Macau on July 16, 1814, the first Chinese Protestant baptized. Liang Fa was baptized by Milne in 1816 and became the first Chinese Protestant evangelist." }
 sources:
+  - label: { zh: "梁发（华人基督教史人物辞典）", en: "Liang Fa (Biographical Dictionary of Chinese Christianity)" }
+    url: "https://bdcconline.net/en/stories/liang-fa"
+    kind: reference
+    supports: { zh: "米怜为他施洗，《劝世良言》约在 1830 年代初印行，他 1855 年去世", en: "Baptized by Milne; Good Words to Admonish the Age printed in the early 1830s; died 1855" }
   - label: { zh: "梁发（维基百科）", en: "Liang Fa (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Liang_Fa"
 ---

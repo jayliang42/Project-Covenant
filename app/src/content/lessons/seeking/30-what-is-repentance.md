@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "见哥林多后书 7:10。“世俗的忧愁是叫人死”。", en: "See 2 Corinthians 7:10. “The sorrow of the world produces death.”" }
 sources:
+  - label: { zh: "路德《九十五条论纲》英译全文（古腾堡计划）", en: "Luther, the Ninety-five Theses in English (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/ebooks/274"
+    kind: primary
+    supports: { zh: "第一条：主说“你们要悔改”，是要信徒一生都悔改", en: "Thesis 1: when the Lord said “Repent,” he willed the whole life of believers to be repentance" }
   - label: { zh: "悔改（神学）（维基百科）", en: "Metanoia (theology) (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Metanoia_(theology)"
   - label: { zh: "九十五条论纲（维基百科）", en: "Ninety-five Theses (Wikipedia)" }

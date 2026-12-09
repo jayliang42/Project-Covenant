@@ -787,3 +787,7 @@ a.term:hover { text-decoration-style: solid; }
 .library-outside { margin-top: 34px; }
 .ref-doc .prose img { max-width: 100%; height: auto; }
 .ref-doc .prose table { display: block; overflow-x: auto; }
+
+/* Sources: primary texts and reference works, with the statement each supports. */
+.source-kind { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 4px; font-size: 0.72rem; background: var(--line-soft); color: var(--muted); vertical-align: 1px; }
+.source-supports { display: block; font-size: 0.8rem; margin-top: 2px; }

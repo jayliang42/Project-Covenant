@@ -14,6 +14,8 @@ art: wilderness-camp
 sources:
   - label: { zh: "波士顿大学宣教学人物传记：French, Evangeline and Francesca（英文）", en: "Boston University missionary biography: French, Evangeline (Eva) and Francesca" }
     url: "https://www.bu.edu/missiology/missionary-biography/e-f/french-evangeline-eva-1869-1961-and-francesca-1871-1961/"
+    kind: reference
+    supports: { zh: "冯氏姐妹的生平；1936 年最后一次回英国；两人 1961 年先后去世", en: "The French sisters' lives; their last journey home in 1936; both died in 1961" }
   - label: { zh: "维基百科：Mildred Cable（英文）", en: "Wikipedia: Mildred Cable" }
     url: "https://en.wikipedia.org/wiki/Mildred_Cable"
 scripture:

@@ -14,6 +14,7 @@ art: lamp-light
 sources:
   - label: { zh: "狄考文（华人基督教史人物辞典）", en: "Calvin Wilson Mateer (Biographical Dictionary of Chinese Christianity)" }
     url: "https://bdcconline.net/en/stories/calvin-wilson-mateer"
+    kind: reference
   - label: { zh: "狄考文（维基百科）", en: "Calvin Wilson Mateer (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Calvin_Wilson_Mateer"
   - label: { zh: "费舍尔《狄考文：在山东四十五年》（1911 年，古腾堡计划）", en: "Daniel W. Fisher, Calvin Wilson Mateer: Forty-Five Years a Missionary in Shantung (1911, Project Gutenberg)" }

@@ -12,6 +12,10 @@ status: published
 review: checked
 art: secret-room
 sources:
+  - label: { zh: "托马斯·厄·肯培《效法基督》（Benham 英译，古腾堡计划）", en: "Thomas à Kempis, The Imitation of Christ (Benham translation, Project Gutenberg)" }
+    url: "https://www.gutenberg.org/ebooks/1653"
+    kind: primary
+    supports: { zh: "《效法基督》四卷书的内容", en: "The text of the four books of The Imitation of Christ" }
   - label: { zh: "托马斯·厄·肯培（大英百科全书）", en: "Thomas à Kempis (Britannica)" }
     url: "https://www.britannica.com/biography/Thomas-a-Kempis"
   - label: { zh: "托马斯·厄·肯培（维基百科）", en: "Thomas à Kempis (Wikipedia)" }

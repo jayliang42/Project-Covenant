@@ -12,6 +12,10 @@ status: published
 review: checked
 art: refining-fire
 sources:
+  - label: { zh: "《珀佩图阿和费利西塔斯殉道记》全文（Wallis 英译，New Advent）", en: "The Passion of Perpetua and Felicity, full text (Wallis translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0324.htm"
+    kind: primary
+    supports: { zh: "珀佩图阿指着水罐说，自己只能称为本来的样子：一个基督徒", en: "Perpetua's words by the water pitcher: she can only be called what she is, a Christian" }
   - label: { zh: "维基百科：Perpetua and Felicity（英文）", en: "Wikipedia: Perpetua and Felicity" }
     url: "https://en.wikipedia.org/wiki/Perpetua_and_Felicity"
   - label: { zh: "维基百科：Passion of Saints Perpetua and Felicity（英文）", en: "Wikipedia: Passion of Saints Perpetua and Felicity" }

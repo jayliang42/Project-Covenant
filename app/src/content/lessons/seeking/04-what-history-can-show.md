@@ -46,6 +46,14 @@ further:
     path: Book_Studies/铁证待判_版本辨析与全书研读指南.md
     why: { zh: "整理这本护教书的主要论据，并核查哪些数据今天仍然站得住、哪些旧数字应当停用。", en: "Reviews the book's main arguments and checks which figures still hold up in current scholarship and which older numbers should be dropped." }
 sources:
+  - label: { zh: "约瑟夫《犹太古史》20.200（Whiston 英译）", en: "Josephus, Antiquities 20.200 (Whiston translation)" }
+    url: "https://lexundria.com/j_aj/20.200-20.203/wst"
+    kind: primary
+    supports: { zh: "约瑟夫提到“那称为基督的耶稣的兄弟，名叫雅各”", en: "Josephus mentions “the brother of Jesus, who was called Christ, whose name was James”" }
+  - label: { zh: "塔西佗《编年史》15.44 英译（Livius.org）", en: "Tacitus, Annals 15.44 in English (Livius.org)" }
+    url: "https://livius.org/sources/content/tacitus/tacitus-on-the-christians"
+    kind: primary
+    supports: { zh: "塔西佗说基督在提比略在位时，被巡抚本丢·彼拉多处死", en: "Tacitus says Christus was executed under Tiberius by the procurator Pontius Pilate" }
   - label: { zh: "塔西佗论耶稣（维基百科）", en: "Tacitus on Jesus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
   - label: { zh: "约瑟夫论耶稣（维基百科）", en: "Josephus on Jesus (Wikipedia)" }

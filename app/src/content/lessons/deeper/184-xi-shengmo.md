@@ -45,6 +45,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/Xi_Shengmo"
   - label: { zh: "席胜魔传略（Pray for China）", en: "Xi Shengmo biography (Pray for China)" }
     url: "https://prayforchina.com/bios/eng/bio-28"
+    kind: reference
+    supports: { zh: "饥荒后的征文；到 1906 年四个省共有 45 处戒烟所；1896 年 2 月 19 日去世", en: "The essay contest after the famine; 45 opium refuges in four provinces by 1906; died 19 February 1896" }
 ---
 
 ## 读书人和鸦片 | A scholar and opium

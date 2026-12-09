@@ -12,6 +12,10 @@ status: published
 review: checked
 art: weighing-evidence
 sources:
+  - label: { zh: "《我们的时代》宣言全文（梵蒂冈，1965）", en: "Nostra Aetate, full text (Vatican, 1965)" }
+    url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html"
+    kind: primary
+    supports: { zh: "第 4 节：耶稣受难时所发生的事不能归咎于当时所有的犹太人，也不能归咎于今天的犹太人", en: "Section 4: what happened in the passion cannot be charged against all Jews then alive, nor against Jews today" }
   - label: { zh: "《我们的时代》第 4 节（宗座促进基督徒合一委员会）", en: "Nostra Aetate §4 (Dicastery for Promoting Christian Unity)" }
     url: "https://www.christianunity.va/content/unitacristiani/en/commissione-per-i-rapporti-religiosi-con-l-ebraismo/nostra-aetate-n--4/en.html"
   - label: { zh: "《我们的时代》（维基百科）", en: "Nostra aetate (Wikipedia)" }

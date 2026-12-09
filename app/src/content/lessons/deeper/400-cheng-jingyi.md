@@ -14,6 +14,7 @@ art: voices-together
 sources:
   - label: { zh: "诚静怡（华人基督教史人物辞典）", en: "Cheng Jingyi (Biographical Dictionary of Chinese Christianity)" }
     url: "https://bdcconline.net/en/stories/cheng-jingyi"
+    kind: reference
 scripture:
   - ref: 约翰福音 17:21
     refEn: John 17:21

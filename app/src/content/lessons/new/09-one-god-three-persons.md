@@ -53,6 +53,10 @@ further:
     path: Bilingual_Notes/2026-01-21_to_02-25_Delighting_in_the_Trinity_Discipleship_Guide.md
     why: { zh: "一套分几周读完的三一神学习材料，适合小组使用。", en: "A study guide on the Trinity spread over several weeks, suitable for small groups." }
 sources:
+  - label: { zh: "尼西亚信经原文（希腊文、拉丁文，沙夫《基督教信经》，CCEL）", en: "Nicene Creed of 325 in Greek and Latin (Schaff, Creeds of Christendom, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/creeds2.iv.i.ii.iii.html"
+    kind: primary
+    supports: { zh: "主后 325 年的信经说子和父“同质”（homoousios）", en: "The creed of 325 says the Son is of one substance (homoousios) with the Father" }
   - label: { zh: "三位一体（维基百科）", en: "Trinity (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Trinity"
   - label: { zh: "尼西亚信经（维基百科）", en: "Nicene Creed (Wikipedia)" }

@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "内地会不保证薪金，不分宗派，鼓励宣教士进入内地，和中国人一起生活。", en: "The mission guaranteed no salary, was nondenominational, and encouraged missionaries to go inland and live closely with the Chinese." }
 sources:
+  - label: { zh: "戴德生（华人基督教史人物辞典）", en: "J. Hudson Taylor (Biographical Dictionary of Chinese Christianity)" }
+    url: "https://www.bdcconline.net/en/stories/taylor-james-hudson/"
+    kind: reference
+    supports: { zh: "1865 年成立中国内地会，1905 年 6 月 3 日在长沙去世", en: "Founded the China Inland Mission in 1865; died in Changsha on 3 June 1905" }
   - label: { zh: "戴德生（维基百科）", en: "Hudson Taylor (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Hudson_Taylor"
   - label: { zh: "戴德生（波士顿大学宣教士传记）", en: "Taylor, James Hudson (Boston University, missionary biography)" }
