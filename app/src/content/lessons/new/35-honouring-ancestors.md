@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "1907 年在上海召开的新教宣教百年大会，在这个问题上表达了什么看法？", en: "What view did the 1907 Protestant Centenary Missionary Conference in Shanghai express on this question?" }
     options:
-      - { zh: "认为祭拜祖先和基督信仰不相容，同时说孝道是基督徒最重要的本分之一，并鼓励用有益于活人的方式纪念先人", en: "It held that ancestor worship was incompatible with the Christian faith, while calling filial piety one of the highest Christian duties and encouraging memorials of the dead that help the living" }
-      - { zh: "认为基督徒不必理会父母和祖先", en: "It held that Christians need not care about parents or ancestors" }
-      - { zh: "没有讨论这个问题", en: "It did not discuss the question" }
-    answer: 0
+      - { zh: "大会没有讨论这个问题", en: "The conference did not discuss it" }
+      - { zh: "认为祭拜祖先与信仰不相容，又看重孝道，鼓励有益活人的纪念", en: "Ancestor worship incompatible, filial piety vital, honor the dead in ways that help the living" }
+      - { zh: "认为基督徒不必理会父母和祖先", en: "Christians need not care for parents or ancestors" }
+    answer: 1
     explain: { zh: "大会的决议还建议，例如修整坟墓，或用先人的名义建学校、医院、教堂。", en: "Its resolutions also suggested, for example, tending graves, or building schools, hospitals, or churches in memory of the departed." }
   - q: { zh: "天主教对中国祭祖礼仪的立场，在 1939 年有什么变化？", en: "How did the Catholic position on Chinese ancestral rites change in 1939?" }
     options:
-      - { zh: "教廷发布法令，准许信徒参加祭孔的仪式，也准许行祭祖的礼", en: "The Holy See issued a decree permitting Catholics to take part in ceremonies honouring Confucius and to observe ancestral rites" }
-      - { zh: "教廷第一次禁止这些礼仪", en: "The Holy See banned the rites for the first time" }
-      - { zh: "没有变化", en: "Nothing changed" }
-    answer: 0
+      - { zh: "教廷重申禁令，没有任何改变", en: "Rome repeated the ban unchanged" }
+      - { zh: "教廷发布法令，准许参加祭孔和祭祖的礼", en: "A decree permitted honoring Confucius and ancestors" }
+      - { zh: "教廷第一次下令禁止这些礼仪", en: "Rome banned the rites for the first time" }
+    answer: 1
     explain: { zh: "在这之前，1704 年、1715 年和 1742 年的教廷决定都禁止这些礼仪。这段争论称为“中国礼仪之争”。", en: "Before this, papal decisions in 1704, 1715, and 1742 had banned the rites. The dispute is known as the Chinese Rites controversy." }
 sources:
   - label: { zh: "中国礼仪之争（大英百科）", en: "Chinese Rites Controversy (Encyclopaedia Britannica)" }

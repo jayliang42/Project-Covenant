@@ -28,10 +28,10 @@ reflect:
 check:
   - q: { zh: "保罗说知足是怎样得来的？", en: "How does Paul say he came to be content?" }
     options:
-      - { zh: "是学会的，靠着那加给他力量的", en: "He learned it, through the one who strengthens him" }
-      - { zh: "生来就会", en: "He was born that way" }
-      - { zh: "因为他很有钱", en: "Because he was wealthy" }
-    answer: 0
+      - { zh: "是因为生活宽裕", en: "Comfortable circumstances" }
+      - { zh: "是学会的，靠着那加给他力量的", en: "Learned, through the one who strengthens him" }
+      - { zh: "是天生的性格", en: "Natural temperament" }
+    answer: 1
     explain: { zh: "见腓立比书 4:11-13。保罗写这封信的时候正在监里。", en: "See Philippians 4:11-13. Paul wrote this letter while in prison." }
   - q: { zh: "诗篇 73 篇的作者什么时候不再嫉妒恶人？", en: "When did the writer of Psalm 73 stop envying the wicked?" }
     options:

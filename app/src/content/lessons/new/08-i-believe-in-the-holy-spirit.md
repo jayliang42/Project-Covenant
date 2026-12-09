@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "下面哪一项说明圣灵有位格？", en: "Which of these shows that the Holy Spirit is a person?" }
     options:
-      - { zh: "圣经说圣灵会教导人，会担忧，会为人祷告", en: "The Bible says the Spirit teaches, can be grieved, and prays for people" }
-      - { zh: "圣灵有时像风", en: "The Spirit is sometimes compared to wind" }
-      - { zh: "圣灵在五旬节像火焰", en: "At Pentecost the Spirit appeared like fire" }
+      - { zh: "圣灵会教导人，会担忧，会替人祷告", en: "The Spirit teaches, grieves and prays for us" }
+      - { zh: "圣灵有时被比作吹来吹去的风", en: "The Spirit is compared to wind" }
+      - { zh: "圣灵在五旬节像火焰一样显现", en: "The Spirit appeared like flames at Pentecost" }
     answer: 0
     explain: { zh: "风和火是比喻。教导（约 14:26）、担忧（弗 4:30）、替人祷告（罗 8:26）都是一位有位格者才会做的事。", en: "Wind and fire are images. Teaching (John 14:26), being grieved (Ephesians 4:30), and praying for people (Romans 8:26) are things only a person does." }
   - q: { zh: "《罗马书》8:16 说圣灵在信徒心里作什么见证？", en: "According to Romans 8:16, what does the Spirit testify in believers' hearts?" }

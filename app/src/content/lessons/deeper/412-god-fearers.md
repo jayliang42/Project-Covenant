@@ -39,8 +39,8 @@ check:
   - q: { zh: "保罗在彼西底的安提阿讲道时，称呼哪两群听众？", en: "When Paul preached in Pisidian Antioch, which two groups did he address?" }
     options:
       - { zh: "以色列人和一切敬畏神的人", en: "Israelites and all who fear God" }
-      - { zh: "罗马人和希腊人", en: "Romans and Greeks" }
-      - { zh: "祭司和利未人", en: "Priests and Levites" }
+      - { zh: "犹太的长老和法利赛人", en: "Judean elders and Pharisees" }
+      - { zh: "罗马的官长和希腊人", en: "Roman officials and Greeks" }
     answer: 0
     explain: { zh: "保罗在彼西底安提阿的会堂里站起来说：“以色列人和一切敬畏神的人，请听”（徒 13:16）。会堂里除了犹太人，也有敬畏神的外邦人，他们常是最先接受福音的人（13:43, 48）。", en: "In the synagogue at Pisidian Antioch Paul stood and said, “Men of Israel, and you who fear God, listen” (Acts 13:16). Besides Jews there were God-fearing Gentiles, who were often among the first to receive the gospel (13:43, 48)." }
 ---

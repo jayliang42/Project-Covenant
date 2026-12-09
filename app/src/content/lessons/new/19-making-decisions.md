@@ -40,10 +40,10 @@ check:
     explain: { zh: "圣经直接应许神会把智慧赐给求的人。神给智慧，常常是借着他的话、别人的建议和对情况的了解。", en: "Scripture directly promises that God gives wisdom to those who ask. God often gives it through his word, the advice of others, and a clear view of the situation." }
   - q: { zh: "箴言 15:22 对做计划的人说了什么？", en: "What does Proverbs 15:22 say to people making plans?" }
     options:
-      - { zh: "计划越保密越好", en: "The more secret a plan, the better" }
-      - { zh: "不先商议，所谋无效；谋士众多，所谋乃成", en: "Without counsel plans fail, and with many counsellors they are established" }
-      - { zh: "做计划是没有信心的表现", en: "Planning shows a lack of faith" }
-    answer: 1
+      - { zh: "不先商议，所谋无效；谋士众多，所谋乃成", en: "Plans fail without counsel; with many advisers they succeed" }
+      - { zh: "计划越保密越好，不必告诉别人", en: "Keep plans secret from others" }
+      - { zh: "做计划表明人缺少信心", en: "Planning shows a lack of faith" }
+    answer: 0
     explain: { zh: "圣经鼓励人向别人请教。成熟的信徒、了解你的家人和有经验的人，都可能看到你没有看到的地方。", en: "Scripture encourages people to seek advice. Mature believers, family who know you, and people with experience may see what you have missed." }
 further:
   - label: { zh: "读经工具箱", en: "Bible Reading Toolkit" }

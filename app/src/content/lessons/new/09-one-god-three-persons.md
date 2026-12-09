@@ -40,9 +40,9 @@ check:
     explain: { zh: "《马太福音》3:16-17 里三位同时出现。这一点和“一位神轮流换三个身份”的说法对不上。", en: "In Matthew 3:16–17 all three appear at the same time. This does not fit the idea of one God switching between three roles." }
   - q: { zh: "下面哪一种说法符合三位一体的教义？", en: "Which statement fits the doctrine of the Trinity?" }
     options:
-      - { zh: "有三位神，他们合作得很好", en: "There are three gods who work well together" }
-      - { zh: "只有一位神，父、子、圣灵都是这位神，三者又彼此有别", en: "There is one God; the Father, the Son, and the Spirit are each this God, and they are also distinct from one another" }
-      - { zh: "父是神，子和圣灵是神造的", en: "The Father is God, and the Son and the Spirit were created by him" }
+      - { zh: "父是神，子和圣灵是父所造的", en: "The Father is God; Son and Spirit are created" }
+      - { zh: "只有一位神，父、子、圣灵又彼此有别", en: "One God; Father, Son and Spirit distinct" }
+      - { zh: "有三位神，他们一直合作得很好", en: "Three gods who cooperate well" }
     answer: 1
     explain: { zh: "第一种是三神论，第三种是主后 4 世纪被尼西亚会议否定的亚流派观点。正统信仰坚持神只有一位，又承认父、子、圣灵三个位格。", en: "The first is tritheism, and the third is the Arian view rejected at the Council of Nicaea in the 4th century. Historic Christian faith holds that God is one and confesses three persons: Father, Son, and Spirit." }
 further:

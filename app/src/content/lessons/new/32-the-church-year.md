@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "东方教会和西方教会的复活节日期为什么常常不同？", en: "Why do Eastern and Western churches often celebrate Easter on different dates?" }
     options:
-      - { zh: "两者都用尼西亚会议的计算原则，但西方用格里高利历，东方的节期仍用儒略历", en: "Both use the Nicaea rule, but the West uses the Gregorian calendar while the East keeps the Julian calendar for feasts" }
-      - { zh: "东方教会不庆祝复活节", en: "The Eastern churches do not celebrate Easter" }
-      - { zh: "两者对复活的意义理解完全不同", en: "They understand the meaning of the resurrection completely differently" }
-    answer: 0
+      - { zh: "东方教会根本不庆祝复活节", en: "The East does not celebrate Easter" }
+      - { zh: "两者对复活的意义理解完全不同", en: "They understand the resurrection differently" }
+      - { zh: "同样的计算原则，西方用格里高利历，东方用儒略历", en: "Same rule, but the West uses the Gregorian and the East the Julian calendar" }
+    answer: 2
     explain: { zh: "原则是：春分以后第一个满月以后的第一个主日。2025 年两边的复活节恰好在同一天，正值尼西亚会议 1700 周年。", en: "The rule is the first Sunday after the first full moon following the spring equinox. In 2025 both fell on the same day, the 1,700th anniversary of Nicaea." }
   - q: { zh: "1640 年代的《威斯敏斯德公共崇拜指南》怎样看节期？", en: "How did the Westminster Directory for Public Worship (1640s) view holy days?" }
     options:
-      - { zh: "认为福音时代只有主日是圣经吩咐当守的圣日，其他节日“在神的话中没有根据”，不应继续", en: "It held that the Lord's Day is the only holy day commanded under the gospel, and that other festival days “having no warrant in the word of God, are not to be continued”" }
-      - { zh: "要求每年守所有节期", en: "It required keeping all holy days every year" }
-      - { zh: "只守圣诞节", en: "It kept only Christmas" }
+      - { zh: "只有主日是圣经吩咐的圣日，其他节日没有根据", en: "Only the Lord's Day is commanded; other feasts lack warrant" }
+      - { zh: "要求信徒每年守所有教会节期", en: "All church feasts must be kept every year" }
+      - { zh: "只守圣诞节和复活节两个节日", en: "Only Christmas and Easter should be kept" }
     answer: 0
     explain: { zh: "这是部分改革宗和清教徒传统的立场。今天许多长老会和改革宗教会也庆祝圣诞节和复活节。", en: "This is the position of part of the Reformed and Puritan tradition. Many Presbyterian and Reformed churches today do celebrate Christmas and Easter." }
 further:

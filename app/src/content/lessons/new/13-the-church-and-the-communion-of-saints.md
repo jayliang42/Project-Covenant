@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "信经里“圣而公之教会”的“公”是什么意思？", en: "What does “catholic” mean in the creed's phrase “holy catholic church”?" }
     options:
-      - { zh: "专指罗马天主教会", en: "It refers only to the Roman Catholic Church" }
-      - { zh: "普世的：包括各地、各时代所有属基督的人", en: "Universal: including all who belong to Christ in every place and age" }
-      - { zh: "由政府公办的教会", en: "A church run by the state" }
-    answer: 1
+      - { zh: "普世的：各地、各时代属基督的人", en: "Universal: Christ's people in every place and age" }
+      - { zh: "专指罗马天主教会这一个宗派", en: "Only the Roman Catholic Church" }
+      - { zh: "由政府出钱公办的教会", en: "A church funded by the state" }
+    answer: 0
     explain: { zh: "“公”译自希腊文 katholikos，意思是“普世的”“遍及各处的”。信经成形的时候，后来的宗派名称还没有出现。", en: "“Catholic” comes from the Greek katholikos, meaning “universal” or “throughout the whole.” When the creed took shape, the later denominational names did not yet exist." }
   - q: { zh: "关于“圣徒相通”，下面哪一项说得准确？", en: "Which statement about “the communion of saints” is accurate?" }
     options:
-      - { zh: "各传统都同意信徒在基督里彼此相连；对能不能请已经离世的圣徒代祷，看法不同", en: "All traditions agree that believers are joined to one another in Christ; they differ on whether to ask departed saints to pray for us" }
-      - { zh: "各传统的理解完全一样", en: "All traditions understand it in exactly the same way" }
-      - { zh: "它只是指主日一起吃饭", en: "It only means eating together on Sundays" }
+      - { zh: "都同意信徒在基督里相连，对请圣徒代祷看法不同", en: "All agree believers are joined in Christ but differ on asking saints' prayers" }
+      - { zh: "各传统对这句话的理解完全一样，没有分歧", en: "Every tradition understands it identically" }
+      - { zh: "这句话只是指主日聚会后一起吃饭", en: "It only means eating together after church" }
     answer: 0
     explain: { zh: "天主教和东正教会请在天上的圣徒代祷，也为离世的人祷告。新教纪念圣徒、效法他们的信心，但祷告只向神，因为“在神和人中间，只有一位中保”（提前 2:5）。", en: "Catholic and Orthodox Christians ask the saints in heaven to pray for them and also pray for the departed. Protestants remember the saints and follow their faith, but direct prayer to God alone, since there is “one mediator between God and men” (1 Timothy 2:5)." }
 further:

@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "按马太福音 18 章，弟兄得罪你的时候，第一步是什么？", en: "According to Matthew 18, what is the first step when a brother sins against you?" }
     options:
-      - { zh: "趁着只有你们两个人的时候，去跟他说", en: "Go and talk with them while it is just the two of you" }
-      - { zh: "先告诉其他弟兄姊妹", en: "Tell other church members first" }
+      - { zh: "趁只有两个人的时候，去跟他说", en: "Go and tell him privately" }
+      - { zh: "先告诉其他弟兄姊妹", en: "Tell other members first" }
       - { zh: "在网上公开说出来", en: "Post about it publicly online" }
     answer: 0
     explain: { zh: "见马太福音 18:15。如果对方不听，再带一两个人同去（太 18:16）。", en: "See Matthew 18:15. If they will not listen, take one or two others along (Matthew 18:16)." }
   - q: { zh: "如果有人在教会里受到虐待或人身威胁，应该怎样做？", en: "If someone in the church is being abused or physically threatened, what should be done?" }
     options:
-      - { zh: "先顾安全，联系当地的紧急服务和有关部门，并告诉教会负责的人", en: "Put safety first, contact local emergency services and the relevant authorities, and tell responsible church leaders" }
-      - { zh: "只要求受害的人私下和对方和好", en: "Simply ask the victim to reconcile privately with the other person" }
-      - { zh: "不告诉任何人", en: "Tell no one" }
+      - { zh: "先顾安全，联系紧急服务和有关部门，并告诉负责的人", en: "Seek safety, contact emergency services and authorities, tell leaders" }
+      - { zh: "只要求受害的人私下和对方和好", en: "Ask the victim to reconcile privately" }
+      - { zh: "不告诉任何人，自己忍下去", en: "Tell no one and endure it" }
     answer: 0
     explain: { zh: "马太福音 18 章的步骤是为一般的得罪和误会准备的。遇到虐待和危险，先保护人的安全。", en: "The steps in Matthew 18 are meant for ordinary offences and misunderstandings. Where there is abuse or danger, protecting people comes first." }
 ---

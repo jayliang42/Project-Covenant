@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "彼得前书说，信徒“活泼的盼望”是借着什么得来的？", en: "According to 1 Peter, through what do believers have a “living hope”?" }
     options:
-      - { zh: "耶稣基督从死里复活", en: "The resurrection of Jesus Christ from the dead" }
-      - { zh: "自己的努力", en: "Their own efforts" }
-      - { zh: "好运气", en: "Good luck" }
+      - { zh: "耶稣基督从死里复活", en: "Jesus Christ's resurrection" }
+      - { zh: "自己不断的努力", en: "Their own effort" }
+      - { zh: "今生的顺利平安", en: "A smooth life" }
     answer: 0
-    explain: { zh: "见彼得前书 1:3。", en: "See 1 Peter 1:3." }
+    explain: { zh: "彼得前书 1:3 说，神照自己的大怜悯，“借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望”。盼望的根据在基督已经成就的事。", en: "1 Peter 1:3: God in his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead. Hope rests on what Christ has done." }
   - q: { zh: "罗马书 5 章说，患难怎样一步一步生出盼望？", en: "According to Romans 5, how does suffering lead step by step to hope?" }
     options:
-      - { zh: "患难生忍耐，忍耐生老练，老练生盼望", en: "Suffering produces perseverance; perseverance, proven character; and proven character, hope" }
-      - { zh: "患难直接让人绝望", en: "Suffering leads straight to despair" }
-      - { zh: "患难和盼望没有关系", en: "Suffering has nothing to do with hope" }
-    answer: 0
-    explain: { zh: "见罗马书 5:3-5。", en: "See Romans 5:3-5." }
+      - { zh: "患难生苦毒，苦毒生绝望", en: "Suffering, bitterness, despair" }
+      - { zh: "患难生信心，信心生平安", en: "Suffering, faith, peace" }
+      - { zh: "患难生忍耐，忍耐生老练，老练生盼望", en: "Suffering, perseverance, character, hope" }
+    answer: 2
+    explain: { zh: "保罗说，在患难中也欢欢喜喜，“因为知道患难生忍耐，忍耐生老练，老练生盼望”（罗 5:3-4），而且盼望不至于羞耻，因为神的爱浇灌在我们心里（5:5）。", en: "Paul says we rejoice in sufferings, knowing that suffering produces perseverance, perseverance proven character, and character hope (Romans 5:3-4), a hope that does not disappoint because God's love has been poured into our hearts (5:5)." }
 ---
 
 ## 有根基的盼望 | A hope with a foundation

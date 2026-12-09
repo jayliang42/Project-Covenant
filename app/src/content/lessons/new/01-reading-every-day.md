@@ -28,17 +28,13 @@ reflect:
   - zh: 回想一次你自己或别人断章取义的经历。为什么先弄清“这话原本是对谁说的”很重要？
     en: Think of a time you, or someone else, took a verse out of context. Why does it matter to ask first whom the words were originally spoken to?
 check:
-  - q:
-      zh: “归纳式读经”的三个基本步骤按顺序是？
-      en: What are the three basic steps of inductive Bible reading, in order?
+  - q: { zh: "“归纳式读经”的三个基本步骤按顺序是？", en: "What are the three basic steps of inductive Bible reading, in order?" }
     options:
-      - { zh: "应用 → 解释 → 观察", en: "Apply → Interpret → Observe" }
-      - { zh: "观察（写了什么）→ 解释（原本是什么意思）→ 应用（今天对我意味着什么）", en: "Observe (what it says) → Interpret (what it meant) → Apply (what it means for today)" }
-      - { zh: "只挑自己喜欢的一句话背下来", en: "Pick one favorite line and ignore the rest" }
-    answer: 1
-    explain:
-      zh: 先看清经文说了什么、对当时的听众是什么意思，再谈今天的应用，才不会把自己的想法硬塞进圣经。
-      en: Seeing what the text says and meant in context first keeps us from reading our own wishes into it.
+      - { zh: "应用 → 观察 → 解释", en: "Apply → Observe → Interpret" }
+      - { zh: "解释 → 应用 → 观察", en: "Interpret → Apply → Observe" }
+      - { zh: "观察 → 解释 → 应用", en: "Observe → Interpret → Apply" }
+    answer: 2
+    explain: { zh: "先看清经文说了什么、对当时的听众是什么意思，再谈今天的应用，才不会把自己的想法硬塞进圣经。", en: "Seeing what the text says and meant in context first keeps us from reading our own wishes into it." }
 further:
   - label: { zh: "读经工具箱：归纳法、文体与常见误区", en: "Bible Reading Toolkit: Method, Genres & Pitfalls" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md

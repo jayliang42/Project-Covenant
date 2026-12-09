@@ -35,10 +35,10 @@ check:
     explain: { zh: "见歌罗西书 3:16。唱诗也是把基督的道理存在心里的方式。", en: "See Colossians 3:16. Singing is also a way to let the word of Christ dwell in us." }
   - q: { zh: "保罗和西拉在监里半夜做了什么？", en: "What did Paul and Silas do at midnight in prison?" }
     options:
-      - { zh: "祷告，唱诗赞美神", en: "They prayed and sang hymns to God" }
-      - { zh: "睡觉", en: "They slept" }
-      - { zh: "计划逃跑", en: "They planned an escape" }
-    answer: 0
+      - { zh: "计划怎样逃走", en: "Planned an escape" }
+      - { zh: "祷告，唱诗赞美神", en: "Prayed and sang hymns to God" }
+      - { zh: "向狱卒讲道", en: "Preached to the jailer" }
+    answer: 1
     explain: { zh: "见使徒行传 16:25。“众囚犯也侧耳而听。”", en: "See Acts 16:25. “The prisoners were listening to them.”" }
 sources:
   - label: { zh: "以撒·华兹（维基百科）", en: "Isaac Watts (Wikipedia)" }

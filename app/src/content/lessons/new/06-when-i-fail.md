@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "《约翰一书》1:9 说，我们若认自己的罪，神会怎样？", en: "According to 1 John 1:9, what does God do if we confess our sins?" }
     options:
-      - { zh: "先看我们表现好不好，再决定", en: "He waits to see how well we do before deciding" }
-      - { zh: "他是信实的，是公义的，必要赦免我们的罪", en: "He is faithful and righteous to forgive us our sins" }
-      - { zh: "只赦免小的罪", en: "He forgives only small sins" }
+      - { zh: "只赦免小的罪，大罪不赦免", en: "He forgives small sins, not great ones" }
+      - { zh: "他是信实的、公义的，必要赦免", en: "Being faithful and just, he forgives" }
+      - { zh: "先看我们以后的表现再决定", en: "He waits to see our later conduct" }
     answer: 1
-    explain: { zh: "赦免的根据是神的信实和基督成就的工作。", en: "Forgiveness rests on God's faithfulness and on what Christ has done." }
+    explain: { zh: "约翰一书 1:9 说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。”赦免的根据是神的信实和基督成就的工作，不看罪的大小。", en: "1 John 1:9: “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness.” Forgiveness rests on God's faithfulness and Christ's work, whatever the size of the sin." }
   - q: { zh: "彼得三次不认耶稣以后，复活的耶稣对他说了什么？", en: "After Peter denied Jesus three times, what did the risen Jesus say to him?" }
     options:
-      - { zh: "“你不配再作我的门徒。”", en: "“You are no longer fit to be my disciple.”" }
-      - { zh: "三次问他“你爱我吗”，然后说“你喂养我的羊”", en: "He asked him three times, “Do you love me?” and then said, “Feed my sheep”" }
-      - { zh: "什么都没说", en: "Nothing at all" }
-    answer: 1
+      - { zh: "对他说“你不配再作我的门徒”", en: "Told him he was no longer fit to be a disciple" }
+      - { zh: "叫他先回加利利禁食四十天", en: "Sent him to Galilee to fast forty days" }
+      - { zh: "三次问“你爱我吗”，又说“你喂养我的羊”", en: "Asked three times “Do you love me?” and said “Feed my sheep”" }
+    answer: 2
     explain: { zh: "耶稣没有回避彼得的失败，也重新把责任交给他（约 21:15-17）。", en: "Jesus did not ignore Peter's failure, and he gave him a task again (John 21:15–17)." }
 further:
   - label: { zh: "在基督里的安息与平安（双语讲道研读笔记）", en: "Rest and Peace in Christ (Bilingual Study)" }

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "出埃及记和申命记给守安息日的理由，分别是什么？", en: "What reasons do Exodus and Deuteronomy give for keeping the Sabbath?" }
     options:
-      - { zh: "出埃及记讲神创造以后安息；申命记讲神把以色列从为奴之地领出来", en: "Exodus: God rested after creation. Deuteronomy: God brought Israel out of slavery" }
-      - { zh: "两卷书都说是为了多做工", en: "Both say it is to get more work done" }
-      - { zh: "两卷书都没有说理由", en: "Neither gives a reason" }
+      - { zh: "出埃及记讲创造后安息；申命记讲出埃及", en: "Exodus: God rested after creation; Deuteronomy: the exodus" }
+      - { zh: "两卷书都说是为了多做工", en: "Both say it is for more work" }
+      - { zh: "两卷书都没有说任何理由", en: "Neither gives a reason" }
     answer: 0
-    explain: { zh: "见出埃及记 20:11 和申命记 5:15。", en: "See Exodus 20:11 and Deuteronomy 5:15." }
+    explain: { zh: "出埃及记 20:11 说，六日之内耶和华造天地，第七日便安息，所以赐福与安息日。申命记 5:15 说，要记念你在埃及作过奴仆，耶和华领你出来，因此吩咐你守安息日。一个讲创造，一个讲救赎。", en: "Exodus 20:11: Yahweh made heaven and earth in six days and rested the seventh, so he blessed the Sabbath. Deuteronomy 5:15: remember you were a slave in Egypt and Yahweh brought you out, therefore keep the Sabbath. One ties it to creation, the other to redemption." }
   - q: { zh: "耶稣说安息日是为谁设立的？", en: "According to Jesus, for whom was the Sabbath made?" }
     options:
       - { zh: "为人设立的", en: "For people" }
       - { zh: "为祭司设立的", en: "For priests" }
-      - { zh: "人是为安息日设立的", en: "People were made for the Sabbath" }
+      - { zh: "为圣殿设立的", en: "For the temple" }
     answer: 0
-    explain: { zh: "见马可福音 2:27。", en: "See Mark 2:27." }
+    explain: { zh: "门徒在安息日掐麦穗，法利赛人指责他们。耶稣说：“安息日是为人设立的，人不是为安息日设立的”（可 2:27）。安息是神给人的礼物。", en: "When the disciples picked grain on the Sabbath and the Pharisees objected, Jesus said, “The Sabbath was made for man, not man for the Sabbath” (Mark 2:27). Rest is God's gift to people." }
 sources:
   - label: { zh: "基督教中的安息日（维基百科）", en: "Sabbath in Christianity (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sabbath_in_Christianity"

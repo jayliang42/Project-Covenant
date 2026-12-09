@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "申命记 6 章说，什么时候谈论神的话？", en: "According to Deuteronomy 6, when should God's words be talked about?" }
     options:
-      - { zh: "坐在家里、行在路上、躺下、起来的时候", en: "When sitting at home, walking along the road, lying down, and getting up" }
-      - { zh: "只在圣殿里", en: "Only in the temple" }
-      - { zh: "只在节期的时候", en: "Only at festivals" }
+      - { zh: "坐在家里、行在路上、躺下、起来的时候", en: "Sitting at home, walking, lying down, rising up" }
+      - { zh: "只在圣殿里献祭的时候", en: "Only at the temple" }
+      - { zh: "只在每年的节期里", en: "Only at the yearly feasts" }
     answer: 0
     explain: { zh: "也就是在日常生活的各种时候。信仰的传承主要发生在家里，在平常的日子里。", en: "That is, in all the ordinary moments of life. Faith is passed on mainly at home, on ordinary days." }
   - q: { zh: "提摩太的信心最早是从谁那里来的？", en: "From whom did Timothy's faith first come?" }
     options:
-      - { zh: "他的外祖母罗以和母亲友妮基", en: "His grandmother Lois and his mother Eunice" }
-      - { zh: "他的父亲", en: "His father" }
-      - { zh: "耶路撒冷的祭司", en: "The priests in Jerusalem" }
-    answer: 0
+      - { zh: "他的父亲和祖父", en: "His father and grandfather" }
+      - { zh: "耶路撒冷的祭司", en: "A priest in Jerusalem" }
+      - { zh: "外祖母罗以和母亲友妮基", en: "His grandmother Lois and mother Eunice" }
+    answer: 2
     explain: { zh: "见提摩太后书 1:5。保罗还说，提摩太“是从小明白圣经”（提后 3:15）。", en: "See 2 Timothy 1:5. Paul also says that Timothy had known the holy Scriptures “from infancy” (2 Timothy 3:15)." }
 sources:
   - label: { zh: "家庭敬拜（维基百科）", en: "Family worship (Wikipedia)" }

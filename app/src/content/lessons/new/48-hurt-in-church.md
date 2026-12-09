@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "以西结书 34 章怎样描写失职的牧人？", en: "How does Ezekiel 34 describe failing shepherds?" }
     options:
-      - { zh: "只知牧养自己，不照顾受伤的，用强暴严严地辖制群羊", en: "They feed themselves, neglect the injured, and rule the flock with force and harshness" }
-      - { zh: "他们都很好，没有问题", en: "They were all good, with no problems" }
-      - { zh: "他们太关心群羊", en: "They cared too much for the flock" }
-    answer: 0
+      - { zh: "他们尽心照顾每一只羊", en: "They cared for every sheep" }
+      - { zh: "他们太在乎群羊，忘了自己", en: "They cared too much for the flock" }
+      - { zh: "只牧养自己，不照顾受伤的，严严地辖制群羊", en: "Fed themselves, ignored the wounded, ruled harshly" }
+    answer: 2
     explain: { zh: "见以西结书 34:2-4。神责备这样的牧人。彼得也嘱咐长老“不是辖制所托付你们的，乃是作群羊的榜样”（彼前 5:3）。", en: "See Ezekiel 34:2-4. God rebukes such shepherds. Peter likewise tells elders to serve “not as lording it over those entrusted to you, but making yourselves examples to the flock” (1 Peter 5:3)." }
   - q: { zh: "遇到虐待或者违法的事，下面哪一种做法比较合适？", en: "When abuse or something illegal has happened, which response is most appropriate?" }
     options:
-      - { zh: "先确保安全，向教会以外可信任的人和有关部门求助", en: "Make sure of safety first, and seek help from trusted people and the relevant authorities outside the church" }
-      - { zh: "为了教会的名声保持沉默", en: "Keep silent for the sake of the church's reputation" }
-      - { zh: "只靠自己私下解决", en: "Handle it privately on your own" }
+      - { zh: "先确保安全，向教会以外可信的人和有关部门求助", en: "Get safe and seek help from trusted outsiders and authorities" }
+      - { zh: "为了教会的名声保持沉默", en: "Stay silent for the church's reputation" }
+      - { zh: "只靠自己私下解决", en: "Handle it alone in private" }
     answer: 0
     explain: { zh: "保护受害的人比保护教会的名声更重要。耶稣对伤害小子的人发出最严厉的警告（太 18:6）。", en: "Protecting those who are harmed matters more than protecting a church's reputation. Jesus gave his sternest warning to those who harm the little ones (Matthew 18:6)." }
 ---

@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "耶稣在十字架上引用了哪一篇诗篇的话？", en: "Which psalm did Jesus quote on the cross?" }
     options:
-      - { zh: "诗篇 22 篇：“我的神，我的神！为什么离弃我？”", en: "Psalm 22: “My God, my God, why have you forsaken me?”" }
-      - { zh: "诗篇 1 篇", en: "Psalm 1" }
-      - { zh: "诗篇 150 篇", en: "Psalm 150" }
+      - { zh: "诗篇 22 篇", en: "Psalm 22" }
+      - { zh: "诗篇 23 篇", en: "Psalm 23" }
+      - { zh: "诗篇 51 篇", en: "Psalm 51" }
     answer: 0
     explain: { zh: "见马太福音 27:46。路加福音 23:46 记载他又用诗篇 31:5 的话祷告：“我将我的灵魂交在你手里。”", en: "See Matthew 27:46. Luke 23:46 records that he also prayed in the words of Psalm 31:5: “Into your hands I commit my spirit.”" }
   - q: { zh: "诗篇 13 篇从“要到几时呢”开始，结尾是什么？", en: "Psalm 13 begins with “How long?” How does it end?" }
     options:
-      - { zh: "“但我倚靠你的慈爱；我的心因你的救恩快乐”", en: "“But I trust in your loving kindness. My heart rejoices in your salvation”" }
-      - { zh: "诗人放弃了祷告", en: "The psalmist gives up praying" }
-      - { zh: "诗人说神不存在", en: "The psalmist says God does not exist" }
-    answer: 0
+      - { zh: "诗人说神已经忘记了他", en: "The psalmist says God has forgotten him" }
+      - { zh: "我倚靠你的慈爱，我的心因你的救恩快乐", en: "I trust in your love; my heart rejoices in your salvation" }
+      - { zh: "诗人放弃祷告，不再求神", en: "The psalmist gives up praying" }
+    answer: 1
     explain: { zh: "见诗篇 13:5。哀歌常常从诉苦开始，转向信靠。", en: "See Psalm 13:5. Laments often begin with complaint and turn toward trust." }
 sources:
   - label: { zh: "朋霍费尔（维基百科）", en: "Dietrich Bonhoeffer (Wikipedia)" }

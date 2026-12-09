@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "《希伯来书》10:24-25 说基督徒聚会的目的是什么？", en: "According to Hebrews 10:24–25, what is the purpose of Christians meeting together?" }
     options:
-      - { zh: "彼此相顾，激发爱心，勉励行善，彼此劝勉", en: "To consider one another, provoke one another to love and good works, and encourage one another" }
-      - { zh: "证明自己比别人更属灵", en: "To prove we are more spiritual than others" }
-      - { zh: "完成每周的任务", en: "To complete a weekly duty" }
-    answer: 0
+      - { zh: "完成每个星期该尽的义务", en: "Fulfill a weekly obligation" }
+      - { zh: "彼此相顾，激发爱心，勉励行善", en: "Consider one another, stir up love and good works" }
+      - { zh: "证明自己比别人更加属灵", en: "Prove we are more spiritual than others" }
+    answer: 1
     explain: { zh: "聚会是为了彼此帮助。所以经文接着说：“你们不可停止聚会，好像那些停止惯了的人。”", en: "Meeting together is for helping one another. That is why the passage goes on: “not forsaking our own assembling together, as the custom of some is.”" }
   - q: { zh: "找教会时，下面哪一项最需要看重？", en: "When looking for a church, which of these matters most?" }
     options:
-      - { zh: "建筑漂不漂亮", en: "Whether the building is attractive" }
-      - { zh: "是否忠实地讲解圣经，宣讲耶稣基督的福音", en: "Whether it faithfully teaches the Bible and preaches the gospel of Jesus Christ" }
-      - { zh: "人数多不多", en: "How big it is" }
+      - { zh: "人数是否多，活动是否热闹", en: "Large numbers and lively events" }
+      - { zh: "是否忠实讲解圣经，宣讲基督的福音", en: "Faithful Bible teaching and the gospel of Christ" }
+      - { zh: "建筑是否漂亮，设备是否齐全", en: "An attractive, well-equipped building" }
     answer: 1
     explain: { zh: "建筑、人数、音乐风格都可以不同。教会的根基是神的话和耶稣基督的福音。", en: "Buildings, size, and music styles can all vary. A church's foundation is God's word and the gospel of Jesus Christ." }
 further:

@@ -23,17 +23,13 @@ reflect:
   - zh: 今天你可以用自己的话，照着主祷文的六个方向做一次两分钟的祷告吗？
     en: Can you take two minutes today to pray through the six lines of the Lord's Prayer in your own words?
 check:
-  - q:
-      zh: 耶稣在《马太福音》第 6 章教导门徒祷告时，提醒他们不要做什么？
-      en: In Matthew 6, what did Jesus warn his disciples not to do when praying?
+  - q: { zh: "耶稣在《马太福音》第 6 章教导门徒祷告时，提醒他们不要做什么？", en: "In Matthew 6, what did Jesus warn his disciples not to do when praying?" }
     options:
-      - { zh: "不要在屋里一个人祷告", en: "Never pray alone in a room" }
-      - { zh: "不要故意做给别人看，也不要以为话多了才蒙垂听", en: "Do not pray to be seen by others, or think that many words will make God listen" }
-      - { zh: "不要为日常生活需要祷告", en: "Never pray about daily needs" }
+      - { zh: "不要为每天的饮食需要向神祈求", en: "Don't ask God for daily food" }
+      - { zh: "不要做给人看，也不要以为话多才蒙垂听", en: "Don't pray for show or think many words win a hearing" }
+      - { zh: "不要关上门，一个人在屋里祷告", en: "Don't shut the door and pray alone" }
     answer: 1
-    explain:
-      zh: 天父看重真实的信心和关系，不看重表演和重复的话。
-      en: The Father values real trust and relationship, and does not value performance or empty repetition.
+    explain: { zh: "天父看重真实的信心和关系，不看重表演和重复的话。", en: "The Father values real trust and relationship, and does not value performance or empty repetition." }
 further:
   - label: { zh: "主祷文双语细读", en: "The Lord's Prayer (Bilingual Study)" }
     path: Bible_Timeline/Lords_Prayer_Bilingual.md

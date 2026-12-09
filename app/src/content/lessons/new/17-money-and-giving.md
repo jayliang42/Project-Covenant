@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "提摩太前书 6:10 说什么是“万恶之根”？", en: "According to 1 Timothy 6:10, what is “a root of all kinds of evil”?" }
     options:
-      - { zh: "钱本身", en: "Money itself" }
-      - { zh: "贪财，也就是爱钱", en: "The love of money" }
-      - { zh: "有钱的人", en: "Rich people" }
+      - { zh: "富足的人", en: "Rich people" }
+      - { zh: "贪财（爱钱）", en: "The love of money" }
+      - { zh: "钱财本身", en: "Money itself" }
     answer: 1
     explain: { zh: "圣经没有说钱是恶的。保罗接着嘱咐富足的人不要倚靠钱财，要倚靠神，并且乐意供给人（提前 6:17-18）。", en: "The Bible does not say money is evil. Paul goes on to tell the rich to set their hope on God and not on riches, and to be ready to share (1 Timothy 6:17-18)." }
   - q: { zh: "关于基督徒是否必须奉献收入的十分之一，下面哪一项准确？", en: "Which statement about whether Christians must give a tenth of their income is accurate?" }
     options:
-      - { zh: "圣经在新约里明确规定了这个比例", en: "The New Testament clearly fixes this percentage" }
-      - { zh: "教会之间看法不同：有的把十分之一当作标准，有的认为新约只要求甘心、慷慨、按能力地给", en: "Churches differ: some treat a tenth as the standard, others hold that the New Testament asks for willing, generous, proportionate giving" }
-      - { zh: "所有教会都认为奉献完全不重要", en: "All churches think giving does not matter" }
-    answer: 1
+      - { zh: "看法不同：有的以十一为标准，有的强调甘心按能力给", en: "Views differ: some hold the tithe as standard, others stress willing giving" }
+      - { zh: "新约明确规定每人必须奉献十分之一", en: "The New Testament explicitly requires a tithe" }
+      - { zh: "所有教会都认为奉献完全不重要", en: "All churches think giving unimportant" }
+    answer: 0
     explain: { zh: "两种看法都同意哥林多后书 9:7 的原则：各人随本心所酌定的给，不要勉强。", en: "Both views accept the principle of 2 Corinthians 9:7: each should give as he has decided in his heart, without compulsion." }
 further:
   - label: { zh: "登山宝训", en: "The Sermon on the Mount" }

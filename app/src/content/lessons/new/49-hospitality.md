@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣说摆设筵席的时候，要请哪些人？", en: "Whom did Jesus say to invite when you hold a feast?" }
     options:
-      - { zh: "贫穷的、残废的、瘸腿的、瞎眼的，就是没有什么可报答你的人", en: "The poor, the maimed, the lame, and the blind, who cannot repay you" }
-      - { zh: "只请有钱的邻舍", en: "Only rich neighbours" }
-      - { zh: "只请会回请你的朋友", en: "Only friends who will invite you back" }
-    answer: 0
-    explain: { zh: "见路加福音 14:12-14。", en: "See Luke 14:12-14." }
+      - { zh: "有钱的邻舍和城里的官长", en: "Rich neighbors and officials" }
+      - { zh: "贫穷的、残废的、瘸腿的、瞎眼的", en: "The poor, maimed, lame and blind" }
+      - { zh: "会回请你的朋友和亲戚", en: "Friends and relatives who invite you back" }
+    answer: 1
+    explain: { zh: "耶稣说，摆设筵席的时候不要只请会回请你的朋友、亲属和富足的邻舍，“倒要请那贫穷的、残废的、瘸腿的、瞎眼的，你就有福了”，因为他们没有什么可报答你（路 14:12-14）。", en: "Jesus said not to invite only friends, relatives and rich neighbors who can repay, “But when you make a feast, ask the poor, the maimed, the lame, or the blind,” and you will be blessed because they cannot repay (Luke 14:12-14)." }
   - q: { zh: "彼得说接待别人的时候要怎样？", en: "How does Peter say we should show hospitality?" }
     options:
-      - { zh: "互相款待，不发怨言", en: "To one another, without grumbling" }
-      - { zh: "只在节日的时候", en: "Only on holidays" }
-      - { zh: "一定要很丰盛", en: "It must always be lavish" }
-    answer: 0
-    explain: { zh: "见彼得前书 4:9。", en: "See 1 Peter 4:9." }
+      - { zh: "款待一定要丰盛", en: "Always lavishly" }
+      - { zh: "互相款待，不发怨言", en: "Be hospitable without grumbling" }
+      - { zh: "只在节日款待别人", en: "Only on holidays" }
+    answer: 1
+    explain: { zh: "彼得前书 4:9 说：“你们要互相款待，不发怨言。”接待别人的关键在甘心，不在排场。", en: "1 Peter 4:9: “Be hospitable to one another without grumbling.” Hospitality depends on a willing heart, not on display." }
 ---
 
 ## 圣经里的接待 | Hospitality in the Bible

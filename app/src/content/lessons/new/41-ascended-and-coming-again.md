@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "希伯来书说，升天的耶稣现在在做什么？", en: "According to Hebrews, what is the ascended Jesus doing now?" }
     options:
-      - { zh: "长远活着，替信徒祈求", en: "Living forever to intercede for believers" }
-      - { zh: "已经离开，不再关心世界", en: "He has left and no longer cares about the world" }
-      - { zh: "在休息", en: "Resting" }
-    answer: 0
-    explain: { zh: "见希伯来书 7:25 和罗马书 8:34。", en: "See Hebrews 7:25 and Romans 8:34." }
+      - { zh: "已经离开，不再过问世界", en: "He has left the world alone" }
+      - { zh: "在天上安息，等候末日", en: "He rests until the end" }
+      - { zh: "长远活着，替信徒祈求", en: "He lives to intercede for believers" }
+    answer: 2
+    explain: { zh: "希伯来书 7:25 说，凡靠着他进到神面前的人，他都能拯救到底，“因为他是长远活着，替他们祈求”。罗马书 8:34 也说基督现今在神的右边，替我们祈求。", en: "Hebrews 7:25: he can save completely those who come to God through him, “seeing that he lives forever to make intercession for them.” Romans 8:34 also says Christ is at God's right hand interceding for us." }
   - q: { zh: "关于信经里“降在阴间”这一句，下面哪一种说法比较准确？", en: "Which statement about the Creed's line “he descended into hell” is most accurate?" }
     options:
-      - { zh: "各传统的理解不同，有的版本把这一句改写或略去", en: "Traditions understand it differently, and some versions reword or omit it" }
-      - { zh: "所有教会的理解完全一样", en: "All churches understand it exactly the same way" }
-      - { zh: "它说耶稣下到地狱受刑罚", en: "It says Jesus went to hell to be punished" }
-    answer: 0
+      - { zh: "所有教会的理解完全一样", en: "Every church understands it the same way" }
+      - { zh: "它是说耶稣在地狱里受刑罚", en: "It means Jesus was punished in hell" }
+      - { zh: "各传统理解不同，有的版本改写或略去", en: "Traditions differ; some versions reword or omit it" }
+    answer: 2
     explain: { zh: "天主教和东正教认为基督释放了在他以前的义人；加尔文把它理解为基督在十字架上所受的痛苦；美国圣公会 1979 年的公祷书改作“降到死人那里”。", en: "Catholics and Orthodox hold that Christ freed the righteous who had died before him; Calvin understood it as Christ's suffering on the cross; the Episcopal Church's 1979 Book of Common Prayer says “descended to the dead.”" }
 sources:
   - label: { zh: "基督下到阴间（维基百科）", en: "Harrowing of Hell (Wikipedia)" }

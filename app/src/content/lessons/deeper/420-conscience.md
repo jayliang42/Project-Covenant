@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "保罗说，没有律法的外邦人心里有什么同作见证？", en: "According to Paul, what testifies within Gentiles who do not have the law?" }
     options:
-      - { zh: "祭司的教训", en: "The priests' teaching" }
-      - { zh: "天上的星象", en: "The signs in the stars" }
+      - { zh: "祭司口传的教训", en: "The priests' oral teaching" }
+      - { zh: "祖先传下的规矩", en: "Ancestral customs" }
       - { zh: "是非之心（良心）", en: "Their conscience" }
     answer: 2
     explain: { zh: "保罗说，没有律法的外邦人，显出律法的功用刻在他们心里，“他们是非之心同作见证”，思念互相较量，或以为是，或以为非（罗 2:14-15）。“是非之心”就是良心。", en: "Paul says Gentiles without the law show the work of the law written on their hearts, “their conscience testifying with them,” their thoughts accusing or excusing them (Romans 2:14-15)." }

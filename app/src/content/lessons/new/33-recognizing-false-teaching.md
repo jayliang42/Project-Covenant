@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "约翰一书 4 章给的一个分辨标准是什么？", en: "What is one test given in 1 John 4?" }
     options:
-      - { zh: "是否承认耶稣基督是成了肉身来的", en: "Whether it confesses that Jesus Christ has come in the flesh" }
-      - { zh: "是否有很多人参加", en: "Whether many people attend" }
-      - { zh: "是否有神迹", en: "Whether there are miracles" }
-    answer: 0
+      - { zh: "参加的人数是不是很多", en: "Whether many people attend" }
+      - { zh: "有没有行出神迹奇事", en: "Whether miracles happen" }
+      - { zh: "是否承认耶稣基督是成了肉身来的", en: "Whether it confesses Jesus Christ came in the flesh" }
+    answer: 2
     explain: { zh: "关于耶稣是谁的教导，是分辨的基本标准。耶稣也说要“凭着他们的果子”认出假先知（太 7:16）。", en: "Teaching about who Jesus is provides the basic test. Jesus also said false prophets are known “by their fruits” (Matthew 7:16)." }
   - q: { zh: "下面哪一项是有害团体常见的警告信号？", en: "Which of these is a common warning sign of a harmful group?" }
     options:
-      - { zh: "要求成员断绝和家人、朋友的联系，不许他们向外人求证", en: "Requiring members to cut off family and friends and forbidding them to check things with outsiders" }
-      - { zh: "鼓励成员自己读圣经", en: "Encouraging members to read the Bible for themselves" }
-      - { zh: "欢迎成员提问", en: "Welcoming members' questions" }
-    answer: 0
+      - { zh: "鼓励成员自己读圣经", en: "Encourages members to read the Bible" }
+      - { zh: "欢迎成员提出问题", en: "Welcomes questions" }
+      - { zh: "要求断绝和家人朋友的联系，不许向外人求证", en: "Demands cutting off family and forbids outside checking" }
+    answer: 2
     explain: { zh: "健康的教会欢迎人查证，像庇哩亚人一样“天天考查圣经”（徒 17:11）。", en: "Healthy churches welcome checking, like the Bereans who examined “the Scriptures daily” (Acts 17:11)." }
 further:
   - label: { zh: "使徒信经", en: "The Apostles' Creed" }

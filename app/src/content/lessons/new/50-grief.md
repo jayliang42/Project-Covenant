@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣在拉撒路的坟前做了什么？", en: "What did Jesus do at Lazarus's tomb?" }
     options:
-      - { zh: "他哭了，然后叫拉撒路从死里出来", en: "He wept, and then called Lazarus out of death" }
-      - { zh: "他责备大家不该哭", en: "He scolded everyone for weeping" }
-      - { zh: "他没有任何情绪", en: "He showed no emotion" }
-    answer: 0
+      - { zh: "他责备众人不该哭", en: "He rebuked them for weeping" }
+      - { zh: "他一句话也没说就走了", en: "He left without a word" }
+      - { zh: "他哭了，然后叫拉撒路出来", en: "He wept, then called Lazarus out" }
+    answer: 2
     explain: { zh: "见约翰福音 11:33-44。耶稣知道自己要叫拉撒路复活，却仍然和哀哭的人一同哭。", en: "See John 11:33-44. Jesus knew he would raise Lazarus, yet he still wept with those who wept." }
   - q: { zh: "保罗说信徒为去世的人忧伤，和别人有什么不同？", en: "According to Paul, how is believers' grief for the dead different?" }
     options:
-      - { zh: "不像那些没有指望的人一样", en: "It is not like the grief of those who have no hope" }
-      - { zh: "信徒不应该忧伤", en: "Believers should not grieve" }
-      - { zh: "没有不同", en: "There is no difference" }
-    answer: 0
-    explain: { zh: "见帖撒罗尼迦前书 4:13-14。", en: "See 1 Thessalonians 4:13-14." }
+      - { zh: "信徒根本不应该忧伤", en: "Believers should not grieve" }
+      - { zh: "和别人没有任何不同", en: "No different from others" }
+      - { zh: "不像那些没有指望的人", en: "Not like those without hope" }
+    answer: 2
+    explain: { zh: "保罗说：“论到睡了的人，我们不愿意弟兄们不知道，恐怕你们忧伤，像那些没有指望的人一样”（帖前 4:13）。信徒仍然会忧伤，只是带着复活的盼望（4:14）。", en: "Paul wrote that he did not want them ignorant about those who have fallen asleep, “so that you don’t grieve like the rest, who have no hope” (1 Thessalonians 4:13). Believers still grieve, with the hope of resurrection (4:14)." }
 ---
 
 ## 哀伤不是缺乏信心 | Grief is not a lack of faith

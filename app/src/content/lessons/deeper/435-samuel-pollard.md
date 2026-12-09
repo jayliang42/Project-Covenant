@@ -35,8 +35,8 @@ reflect:
 check:
   - q: { zh: "柏格理为哪一个群体创制了文字？", en: "For which people did Pollard devise a script?" }
     options:
-      - { zh: "说 A-Hmao 语的苗族同胞", en: "The A-Hmao people" }
-      - { zh: "云南的彝族同胞", en: "The Yi people of Yunnan" }
+      - { zh: "A-Hmao 苗族同胞", en: "The A-Hmao people" }
+      - { zh: "云南的彝族同胞", en: "The Yi of Yunnan" }
       - { zh: "贵州的布依族同胞", en: "The Bouyei of Guizhou" }
     answer: 0
     explain: { zh: "1905 年，柏格理和两位助手一同为云南东北和贵州西北说 A-Hmao 语的苗族同胞创制了一种文字，后来称为“柏格理文字”。在这以前，这种语言要写下来只能借用汉字。", en: "In 1905 Pollard and two helpers devised a script for the A-Hmao people of northeastern Yunnan and northwestern Guizhou, later called the Pollard script. Before that, the language could only borrow Chinese characters." }

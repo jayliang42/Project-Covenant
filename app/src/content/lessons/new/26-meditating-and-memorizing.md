@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "圣经里的“默想”主要是什么意思？", en: "What does “meditate” mainly mean in the Bible?" }
     options:
-      - { zh: "反复思想、低声念诵神的话，让它进到心里，影响生活", en: "Turning God's word over, repeating it quietly, letting it sink in and shape life" }
-      - { zh: "把头脑完全放空", en: "Emptying the mind completely" }
-      - { zh: "只在教会里才能做的仪式", en: "A ritual that can only be done in church" }
-    answer: 0
+      - { zh: "把头脑完全放空，什么都不想", en: "Emptying the mind of all thought" }
+      - { zh: "只能在教会里由牧师带领的仪式", en: "A ritual only done in church" }
+      - { zh: "反复思想、低声念诵神的话，让它进到心里", en: "Pondering and murmuring God's word until it takes root" }
+    answer: 2
     explain: { zh: "诗篇 1 篇说有福的人“昼夜思想”神的律法。约书亚记 1:8 把“不离开你的口”和“昼夜思想”放在一起，又说目的是“谨守遵行”。", en: "Psalm 1 says the blessed person meditates on God's law “day and night.” Joshua 1:8 puts “shall not depart from your mouth” together with “meditate on it day and night,” and says the aim is “to observe to do” what is written." }
   - q: { zh: "背经文时，本课建议怎样做？", en: "What does this lesson suggest when memorising Scripture?" }
     options:

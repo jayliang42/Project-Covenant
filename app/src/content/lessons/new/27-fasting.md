@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "耶稣在马太福音 6 章对禁食的主要提醒是什么？", en: "What is Jesus' main warning about fasting in Matthew 6?" }
     options:
-      - { zh: "不要为了让人看见而禁食，要在暗中向父禁食", en: "Do not fast to be seen by others; fast to your Father in secret" }
-      - { zh: "禁食是得救的条件", en: "Fasting is a condition of salvation" }
-      - { zh: "门徒永远不需要禁食", en: "Disciples never need to fast" }
+      - { zh: "不要为了让人看见而禁食，要在暗中向父禁食", en: "Don't fast to be seen; fast to the Father in secret" }
+      - { zh: "禁食是得救必须满足的条件", en: "Fasting is required for salvation" }
+      - { zh: "门徒以后永远不需要再禁食", en: "Disciples will never need to fast" }
     answer: 0
     explain: { zh: "耶稣说禁食的时候“要梳头洗脸”，不叫人看出来。他也说，新郎离开以后，门徒“就要禁食”（太 9:15）。", en: "Jesus says that when fasting one should “anoint your head, and wash your face” so as not to be seen. He also says that after the bridegroom is taken away, his disciples “will fast” (Matthew 9:15)." }
   - q: { zh: "按美国天主教主教团的说明，拉丁礼天主教徒在哪两天必须禁食？", en: "According to the US Catholic bishops, on which two days must Latin Catholics fast?" }

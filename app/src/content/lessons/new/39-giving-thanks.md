@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "耶稣医好十个麻风病人以后，有几个回来感谢他？", en: "After Jesus healed ten lepers, how many came back to thank him?" }
     options:
-      - { zh: "一个，而且是撒马利亚人", en: "One, and he was a Samaritan" }
+      - { zh: "一个，而且是撒马利亚人", en: "One, a Samaritan" }
       - { zh: "十个都回来了", en: "All ten" }
-      - { zh: "一个也没有", en: "None" }
+      - { zh: "九个回来了", en: "Nine" }
     answer: 0
     explain: { zh: "见路加福音 17:15-18。耶稣问：“那九个在哪里呢？”", en: "See Luke 17:15-18. Jesus asked, “Where are the nine?”" }
   - q: { zh: "保罗说“凡事谢恩”，是什么意思？", en: "What does Paul mean by “in everything give thanks”?" }
     options:
-      - { zh: "在各样处境中都可以感谢神，即使处境本身不好", en: "We can thank God in every situation, even when the situation itself is hard" }
-      - { zh: "要为坏事本身高兴", en: "We should be glad about bad things themselves" }
-      - { zh: "只有顺利的时候才需要感谢", en: "We only need to give thanks when things go well" }
-    answer: 0
+      - { zh: "要为坏事本身感到高兴", en: "Be glad about bad things themselves" }
+      - { zh: "只在顺利的时候需要感谢", en: "Thank God only when things go well" }
+      - { zh: "在各样处境中都可以感谢神，即使处境不好", en: "Thank God in every situation, even hard ones" }
+    answer: 2
     explain: { zh: "保罗说的是“凡事谢恩”，在各样的事上感谢。哈巴谷在田地不出粮食的时候，仍然“因救我的神喜乐”（哈 3:18）。", en: "Paul speaks of giving thanks in everything. When the fields yielded no food, Habakkuk could still say, “I will be joyful in the God of my salvation” (Habakkuk 3:18)." }
 ---
 

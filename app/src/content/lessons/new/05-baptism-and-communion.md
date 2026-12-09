@@ -28,28 +28,20 @@ reflect:
   - zh: 洗礼和圣餐被称为“看得见的话语”（Visible Words）。水、饼和杯怎样让人看见、摸到神的应许？
     en: Baptism and the Lord's Supper have been called "visible words." How do water, bread, and cup make God's promise something we can see and touch?
 check:
-  - q:
-      zh: 洗礼（Baptism）和圣餐（The Lord's Supper / Communion）在基督教信仰里共同指向什么？
-      en: What do Baptism and the Lord's Supper both point to?
+  - q: { zh: "洗礼（Baptism）和圣餐（The Lord's Supper / Communion）在基督教信仰里共同指向什么？", en: "What do Baptism and the Lord's Supper both point to?" }
     options:
-      - { zh: "靠仪式本身自动赚取功德", en: "Automatically earning merit through a mechanical ritual" }
-      - { zh: "都是主耶稣亲自设立的圣礼（礼仪），用看得见的水、饼和杯印证基督的死与复活，并把信徒与基督和他的身体（教会）连在一起", en: "Both were instituted by Jesus himself as visible signs and seals of his death and resurrection, uniting believers to Christ and his body" }
-      - { zh: "只是普通的社交聚餐", en: "Merely a social club dinner" }
-    answer: 1
-    explain:
-      zh: 洗礼是归入基督、进入圣约群体的起点记号。圣餐是此后反复举行的立约筵席：记念主的死，领受喂养，盼望主再来。
-      en: Baptism is the sign that marks the start, being joined to Christ and entering his covenant people. The Lord's Supper is the covenant meal repeated afterward, in which believers remember his death, are fed, and look for his return.
-  - q:
-      zh: 新约里的“教会”（希腊文 ekklesia）首先指的是什么？
-      en: In the New Testament, what does the word "church" (Greek ekklesia) primarily refer to?
+      - { zh: "都是靠仪式本身自动赚取功德的方法", en: "Ways to earn merit automatically by ritual" }
+      - { zh: "都是教会为了联谊而安排的聚餐活动", en: "Social meals arranged for fellowship" }
+      - { zh: "都是主设立的圣礼，印证基督的死与复活", en: "Rites Christ instituted, sealing his death and resurrection" }
+    answer: 2
+    explain: { zh: "洗礼是归入基督、进入圣约群体的起点记号。圣餐是此后反复举行的立约筵席：记念主的死，领受喂养，盼望主再来。", en: "Baptism is the sign that marks the start, being joined to Christ and entering his covenant people. The Lord's Supper is the covenant meal repeated afterward, in which believers remember his death, are fed, and look for his return." }
+  - q: { zh: "新约里的“教会”（希腊文 ekklesia）首先指的是什么？", en: "In the New Testament, what does the word \"church\" (Greek ekklesia) primarily refer to?" }
     options:
-      - { zh: "一栋有尖顶和彩绘玻璃的建筑物", en: "A building with a steeple and stained glass" }
-      - { zh: "一群信徒：神把他们从世界里呼召出来，他们奉主耶稣的名聚集，一同敬拜、相爱、服事（基督的身体、神的家）", en: "The assembly of people God has called together in Christ, who are Christ's body and God's household" }
-      - { zh: "少数神职人员的行政机构", en: "A bureaucracy of clergy only" }
+      - { zh: "由少数神职人员组成的管理机构", en: "An administrative body of a few clergy" }
+      - { zh: "神从世界呼召出来、奉主名聚集的一群人", en: "People called out by God, gathered in Christ's name" }
+      - { zh: "一栋有尖顶和彩色玻璃窗的建筑物", en: "A building with a steeple and stained glass" }
     answer: 1
-    explain:
-      zh: 教堂是建筑，教会是人。教会是一群蒙恩的罪人，他们聚在基督的话语和圣礼周围，彼此建造。
-      en: A church building is a building, and the church is people. It is a company of forgiven sinners who gather around Christ's word and sacraments and build one another up.
+    explain: { zh: "教堂是建筑，教会是人。教会是一群蒙恩的罪人，他们聚在基督的话语和圣礼周围，彼此建造。", en: "A church building is a building, and the church is people. It is a company of forgiven sinners who gather around Christ's word and sacraments and build one another up." }
 further:
   - label: { zh: "教会作为神的家与使命（双语讲道研读笔记）", en: "Church as Family and Mission" }
     path: Bilingual_Notes/2026-01-04_Sunday_Church_as_Family_and_Mission.md

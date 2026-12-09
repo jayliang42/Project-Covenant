@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以弗所书 4:26 怎样讲生气？", en: "What does Ephesians 4:26 say about anger?" }
     options:
-      - { zh: "生气却不要犯罪；不可含怒到日落", en: "Be angry, and don't sin; don't let the sun go down on your wrath" }
       - { zh: "信徒永远不可以生气", en: "Believers must never be angry" }
-      - { zh: "生气了就一定要发出来", en: "Anger must always be let out" }
-    answer: 0
-    explain: { zh: "见以弗所书 4:26-27。", en: "See Ephesians 4:26-27." }
+      - { zh: "生了气就一定要发出来", en: "Anger must always be vented" }
+      - { zh: "生气却不要犯罪，不可含怒到日落", en: "Be angry and do not sin; not past sunset" }
+    answer: 2
+    explain: { zh: "以弗所书 4:26-27 说：“生气却不要犯罪；不可含怒到日落”，也不可给魔鬼留地步。生气本身不一定是罪，要紧的是不让它停留、变成伤害。", en: "Ephesians 4:26-27: “Be angry, and don’t sin.” Don’t let the sun go down on your wrath, and give no place to the devil. Anger is not always sin; what matters is not letting it linger and turn to harm." }
   - q: { zh: "雅各说人的怒气怎样？", en: "What does James say about human anger?" }
     options:
-      - { zh: "人的怒气并不成就神的义", en: "The anger of man doesn't produce the righteousness of God" }
-      - { zh: "人的怒气总是公义的", en: "Human anger is always righteous" }
-      - { zh: "人的怒气和神没有关系", en: "Human anger has nothing to do with God" }
-    answer: 0
-    explain: { zh: "见雅各书 1:19-20。", en: "See James 1:19-20." }
+      - { zh: "总是出于公义的", en: "Is always righteous" }
+      - { zh: "和神没有关系", en: "Has nothing to do with God" }
+      - { zh: "并不成就神的义", en: "Does not produce God's righteousness" }
+    answer: 2
+    explain: { zh: "雅各书 1:19-20 说，要快快地听，慢慢地说，慢慢地动怒，“因为人的怒气并不成就神的义”。", en: "James 1:19-20: be quick to hear, slow to speak, slow to anger, “for the anger of man doesn’t produce the righteousness of God.”" }
 ---
 
 ## 怒气本身不一定是罪 | Anger itself is not always sin

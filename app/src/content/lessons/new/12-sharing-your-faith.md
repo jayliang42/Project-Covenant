@@ -35,9 +35,9 @@ check:
     explain: { zh: "彼得要信徒有准备，也要有好的态度。说什么和怎样说都重要。", en: "Peter asks believers to be prepared and also to have the right attitude. What we say and how we say it both matter." }
   - q: { zh: "耶稣医好被鬼附的人以后，叫他做什么？", en: "After Jesus healed the man possessed by demons, what did he tell him to do?" }
     options:
-      - { zh: "立刻去外地传道", en: "Go at once to preach in other lands" }
-      - { zh: "回家去，把主为他做的事告诉亲属", en: "Go home and tell his family what the Lord had done for him" }
-      - { zh: "什么都不要说", en: "Tell no one anything" }
+      - { zh: "什么都不要说，先去见祭司", en: "Say nothing and show himself to the priest" }
+      - { zh: "回家去，把主为他做的事告诉亲属", en: "Go home and tell his family what the Lord did" }
+      - { zh: "跟着耶稣上船，一起去传道", en: "Get in the boat and travel with Jesus" }
     answer: 1
     explain: { zh: "耶稣说：“你回家去，到你的亲属那里，将主为你所做的是何等大的事……都告诉他们”（可 5:19）。讲自己经历过的事，是很自然的开始。", en: "Jesus said, “Go to your house, to your friends, and tell them what great things the Lord has done for you” (Mark 5:19). Telling what you have experienced is a natural place to start." }
 further:

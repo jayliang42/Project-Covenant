@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗劝提摩太要为哪些人祷告？", en: "For whom did Paul urge Timothy to pray?" }
     options:
+      - { zh: "只为教会里的人", en: "Only church members" }
+      - { zh: "只为自己的家人", en: "Only their own family" }
       - { zh: "为万人", en: "For all people" }
-      - { zh: "只为教会里的人", en: "Only for people in the church" }
-      - { zh: "只为自己的家人", en: "Only for one's own family" }
-    answer: 0
-    explain: { zh: "见提摩太前书 2:1：“第一要为万人恳求、祷告、代求、祝谢”。", en: "See 1 Timothy 2:1: “petitions, prayers, intercessions, and givings of thanks be made for all men.”" }
+    answer: 2
+    explain: { zh: "保罗说：“我劝你，第一要为万人恳求、祷告、代求、祝谢”，也为一切在位的人祷告（提前 2:1-2），因为神愿意万人得救（2:4）。", en: "Paul wrote, “I exhort therefore, first of all, that petitions, prayers, intercessions, and givings of thanks be made for all men,” including those in authority (1 Timothy 2:1-2), for God desires all to be saved (2:4)." }
   - q: { zh: "耶稣对彼得说他已经为彼得祈求什么？", en: "What did Jesus tell Peter he had prayed for him?" }
     options:
+      - { zh: "叫他永不跌倒", en: "That he would never fall" }
       - { zh: "叫他不至于失了信心", en: "That his faith would not fail" }
-      - { zh: "叫他不会受苦", en: "That he would never suffer" }
-      - { zh: "叫他发财", en: "That he would become rich" }
-    answer: 0
-    explain: { zh: "见路加福音 22:31-32。", en: "See Luke 22:31-32." }
+      - { zh: "叫他不必受苦", en: "That he would not suffer" }
+    answer: 1
+    explain: { zh: "耶稣对彼得说：“但我已经为你祈求，叫你不至于失了信心。你回头以后，要坚固你的弟兄”（路 22:32）。耶稣知道彼得会跌倒，为他祈求的是跌倒以后还能回头。", en: "Jesus told Peter, “but I prayed for you, that your faith wouldn’t fail. You, when once you have turned again, establish your brothers” (Luke 22:32). Jesus knew Peter would fall and prayed that he would return." }
 ---
 
 ## 圣经里为别人祷告的人 | People in Scripture who prayed for others

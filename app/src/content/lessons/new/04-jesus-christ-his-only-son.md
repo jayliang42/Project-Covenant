@@ -34,17 +34,13 @@ check:
     explain:
       zh: 正统的基督教信仰承认，耶稣基督有完全的神性，也有完全的人性。他真的会饥饿、疲乏、流泪，同时又是生命的主。
       en: Historic Christian faith confesses that Jesus Christ is fully God and fully human. He knew real hunger, tiredness, and tears, and he is also the Lord of life.
-  - q:
-      zh: 新约里的“称义”（Justification）是什么意思？
-      en: What does "justification" mean in the New Testament?
+  - q: { zh: "新约里的“称义”（Justification）是什么意思？", en: "What does \"justification\" mean in the New Testament?" }
     options:
-      - { zh: "自己找理由替自己的错误辩护", en: "Making excuses for our own mistakes" }
-      - { zh: "神因着耶稣基督的代赎，赦免信徒的罪，并在基督里算他们为义、接纳他们与自己和好", en: "God pardoning sinners and declaring them righteous in Christ on the basis of Christ's saving work" }
-      - { zh: "等到完全不犯任何错之后才被神接纳", en: "Waiting until we never sin again before God accepts us" }
+      - { zh: "人先做到完全不犯错，然后被神接纳", en: "Being accepted only after becoming sinless" }
+      - { zh: "神因基督的代赎赦免信徒，算他们为义", en: "God pardons believers and counts them righteous through Christ" }
+      - { zh: "人为自己的错找理由，证明自己对", en: "Making excuses to prove oneself right" }
     answer: 1
-    explain:
-      zh: 称义是神出于恩典、像法官一样作出的宣告：因着基督所成就的工，信靠他的人不再被定罪（罗 8:1）。
-      en: Justification is a verdict God gives by grace, as a judge would. Because of what Christ has done, those who trust him are no longer condemned (Romans 8:1).
+    explain: { zh: "称义是神出于恩典、像法官一样作出的宣告：因着基督所成就的工，信靠他的人不再被定罪（罗 8:1）。", en: "Justification is a verdict God gives by grace, as a judge would. Because of what Christ has done, those who trust him are no longer condemned (Romans 8:1)." }
 further:
   - label: { zh: "使徒信经双语导读", en: "Apostles' Creed (Bilingual Guide)" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md

@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "约拿单去树林里见被追杀的大卫，做了什么？", en: "When Jonathan went to the woods to find David, who was being hunted, what did he do?" }
     options:
-      - { zh: "使他倚靠神得以坚固", en: "He strengthened his hand in God" }
-      - { zh: "劝他向扫罗投降", en: "He urged him to surrender to Saul" }
-      - { zh: "把他的行踪告诉扫罗", en: "He reported his location to Saul" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 23:16。", en: "See 1 Samuel 23:16." }
+      - { zh: "给他送去刀和粮食", en: "Brought him a sword and food" }
+      - { zh: "使他倚靠神得以坚固", en: "Strengthened his hand in God" }
+      - { zh: "劝他回去向扫罗认错", en: "Urged him to apologize to Saul" }
+    answer: 1
+    explain: { zh: "扫罗天天寻索大卫的时候，约拿单起身往树林里去见大卫，“使他倚靠神得以坚固”（撒上 23:16），又说：“你不要惧怕”（23:17）。好朋友帮助人转向神。", en: "While Saul hunted David daily, Jonathan went to him in the woods and “strengthened his hand in God” (1 Samuel 23:16), saying, “Don’t be afraid” (23:17). A good friend turns us toward God." }
   - q: { zh: "箴言 27:6 说朋友加的伤痕怎样？", en: "What does Proverbs 27:6 say about the wounds of a friend?" }
     options:
       - { zh: "出于忠诚", en: "They are faithful" }

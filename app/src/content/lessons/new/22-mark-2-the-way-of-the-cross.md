@@ -40,9 +40,9 @@ check:
     explain: { zh: "这是马可福音 8:31。彼得不能接受，就劝耶稣，耶稣责备了他。当时的人期待的基督是得胜的君王，耶稣说的基督要先受苦。", en: "This is Mark 8:31. Peter cannot accept it and rebukes Jesus, and Jesus rebukes him. People then expected a conquering king as the Christ, and the Christ Jesus describes must first suffer." }
   - q: { zh: "马可福音 10:45 说人子来是为了什么？", en: "According to Mark 10:45, why did the Son of Man come?" }
     options:
-      - { zh: "要受人的服事", en: "To be served" }
-      - { zh: "要服事人，并且舍命作多人的赎价", en: "To serve, and to give his life as a ransom for many" }
-      - { zh: "要设立新的政府", en: "To set up a new government" }
+      - { zh: "赶走罗马人，恢复以色列国", en: "To drive out Rome and restore Israel" }
+      - { zh: "服事人，并且舍命作多人的赎价", en: "To serve and give his life as a ransom" }
+      - { zh: "受人服事，在耶路撒冷作王", en: "To be served and reign in Jerusalem" }
     answer: 1
     explain: { zh: "这一节常被看作全书的钥节。“赎价”是为了使人得释放而付的代价。", en: "This verse is often called the key verse of the book. A “ransom” is the price paid to set someone free." }
 further:

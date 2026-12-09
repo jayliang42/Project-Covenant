@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "最早的信徒除了在殿里聚会以外，还在哪里聚会？", en: "Besides meeting in the temple, where else did the first believers gather?" }
     options:
-      - { zh: "在家中擘饼，存着欢喜、诚实的心用饭", en: "In homes, breaking bread and eating with gladness and sincerity" }
-      - { zh: "只在会堂里", en: "Only in synagogues" }
-      - { zh: "他们从不在家里聚会", en: "They never met in homes" }
-    answer: 0
+      - { zh: "只在各城的会堂里聚会", en: "Only in synagogues" }
+      - { zh: "在城外的河边聚会", en: "By a river outside the city" }
+      - { zh: "在家中擘饼，存着欢喜诚实的心用饭", en: "Breaking bread in homes with glad hearts" }
+    answer: 2
     explain: { zh: "使徒行传 2:46 说他们“天天同心合意恒切地在殿里，且在家中擘饼”。大聚会和家中的小聚会两样都有。", en: "Acts 2:46 says, “Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home.” They had both large gatherings and small ones in homes." }
   - q: { zh: "小组里有人分享了很私人的事，你应该怎样做？", en: "If someone in the group shares something very personal, what should you do?" }
     options:
-      - { zh: "保密，不在别处转述；如果涉及有人会受伤害，请带领者和教会负责的同工一起处理", en: "Keep it confidential and don't repeat it elsewhere; if someone may be harmed, involve the leader and responsible church leaders" }
-      - { zh: "告诉别的朋友，让大家一起为他祷告", en: "Tell other friends so everyone can pray for him" }
-      - { zh: "当作没听见", en: "Pretend you didn't hear" }
-    answer: 0
+      - { zh: "告诉别的朋友，让大家一起为他祷告", en: "Tell other friends so they can pray" }
+      - { zh: "当作没听见，以后不再提", en: "Pretend not to have heard" }
+      - { zh: "保密；若有人会受伤害，请带领者和负责同工一起处理", en: "Keep it confidential; if someone may be harmed, involve leaders" }
+    answer: 2
     explain: { zh: "保密能让人放心说真话。但保密有限度，遇到安全问题要先顾安全。", en: "Confidentiality lets people speak truthfully. But it has limits: where safety is at stake, safety comes first." }
 ---
 

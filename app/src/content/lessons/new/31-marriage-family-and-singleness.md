@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "保罗在以弗所书 5 章讲夫妻关系以前，先说了什么？", en: "Before Paul speaks about husbands and wives in Ephesians 5, what does he say first?" }
     options:
-      - { zh: "“又当存敬畏基督的心，彼此顺服”", en: "“subjecting yourselves to one another in the fear of Christ”" }
-      - { zh: "丈夫可以随意对待妻子", en: "Husbands may treat their wives however they like" }
-      - { zh: "婚姻不重要", en: "Marriage is unimportant" }
+      - { zh: "当存敬畏基督的心，彼此顺服", en: "Submit to one another in reverence for Christ" }
+      - { zh: "丈夫可以随意对待妻子", en: "Husbands may treat wives as they please" }
+      - { zh: "婚姻是次要的，不必看重", en: "Marriage is secondary and unimportant" }
     answer: 0
     explain: { zh: "接着保罗要丈夫爱妻子，“正如基督爱教会，为教会舍己”（弗 5:25）。各传统对这一段怎样应用有不同的理解。", en: "Paul then tells husbands to love their wives “even as Christ also loved the assembly, and gave himself up for it” (Ephesians 5:25). The traditions apply this passage differently." }
   - q: { zh: "按哥林多前书 7 章，配偶不信主而愿意继续同住，信主的一方应当怎样？", en: "According to 1 Corinthians 7, if an unbelieving spouse is willing to stay, what should the believing partner do?" }

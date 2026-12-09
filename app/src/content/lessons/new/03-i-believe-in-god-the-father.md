@@ -28,28 +28,20 @@ reflect:
   - zh: 神是全能的创造主，也是在基督里接纳你的天父。同时知道这两点，对我们的惧怕和轻慢各有什么帮助？
     en: God is the Almighty Creator and also the Father who accepts you in Christ. How does knowing both help with our fear and with our carelessness toward God?
 check:
-  - q:
-      zh: 历代基督教会共同承认的“三位一体”（Trinity）是什么意思？
-      en: What does the historic Christian doctrine of the Trinity affirm?
+  - q: { zh: "历代基督教会共同承认的“三位一体”（Trinity）是什么意思？", en: "What does the historic Christian doctrine of the Trinity affirm?" }
     options:
-      - { zh: "有三个彼此独立、互相竞争的神", en: "Three separate gods competing with one another" }
-      - { zh: "独一的真神永恒地以父、子、圣灵三个位格存在，三位彼此相爱，同尊同荣", en: "The one true God exists eternally as three persons, Father, Son, and Holy Spirit, who are one in essence, power, and glory" }
-      - { zh: "同一位神在不同时代换戴三顶不同的面具", en: "One person wearing three temporary masks in different eras" }
-    answer: 1
-    explain:
-      zh: 圣经坚持只有一位真神（申 6:4），也见证父差遣子、子顺服父、圣灵把神的爱浇灌在我们心里（太 28:19；林后 13:14）。
-      en: Scripture insists there is one God (Deuteronomy 6:4), and also bears witness that the Father sends the Son, the Son obeys the Father, and the Spirit pours God's love into our hearts (Matthew 28:19; 2 Corinthians 13:14).
-  - q:
-      zh: 早期教会为什么编写《使徒信经》（Apostles' Creed）这样的信仰告白？
-      en: Why did the early church summarize the faith in creeds like the Apostles' Creed?
+      - { zh: "独一的神永远以父、子、圣灵三个位格存在", en: "One God eternally in three persons: Father, Son, Spirit" }
+      - { zh: "有三个彼此独立、各管一方的神", en: "Three separate gods, each ruling a domain" }
+      - { zh: "一位神在不同时代换上三种不同的面貌", en: "One God wearing three masks in different eras" }
+    answer: 0
+    explain: { zh: "圣经坚持只有一位真神（申 6:4），也见证父差遣子、子顺服父、圣灵把神的爱浇灌在我们心里（太 28:19；林后 13:14）。", en: "Scripture insists there is one God (Deuteronomy 6:4), and also bears witness that the Father sends the Son, the Son obeys the Father, and the Spirit pours God's love into our hearts (Matthew 28:19; 2 Corinthians 13:14)." }
+  - q: { zh: "早期教会为什么编写《使徒信经》（Apostles' Creed）这样的信仰告白？", en: "Why did the early church summarize the faith in creeds like the Apostles' Creed?" }
     options:
-      - { zh: "为了取代圣经，不让人读圣经", en: "To replace the Bible so people would not read Scripture" }
-      - { zh: "作为受洗和敬拜时用的简明信仰纲要，帮助初信者记住圣经最主要的信仰内容", en: "As a short summary for baptism and worship, helping believers remember the main content of the Bible's teaching" }
-      - { zh: "作为学术考试题", en: "As an academic entrance exam" }
-    answer: 1
-    explain:
-      zh: 信经的权威在圣经之下。它是对圣经主要内容的忠实概括，按父、子、圣灵分成三段。
-      en: A creed stands under the authority of Scripture. It is a faithful summary of Scripture's main teaching, in three parts on the Father, the Son, and the Spirit.
+      - { zh: "为了代替圣经，让信徒不必读经", en: "To replace Scripture so believers need not read it" }
+      - { zh: "作为神学院入学考试的题目", en: "As an entrance exam for seminaries" }
+      - { zh: "作为受洗和敬拜用的简明信仰纲要", en: "A short summary of faith for baptism and worship" }
+    answer: 2
+    explain: { zh: "信经的权威在圣经之下。它是对圣经主要内容的忠实概括，按父、子、圣灵分成三段。", en: "A creed stands under the authority of Scripture. It is a faithful summary of Scripture's main teaching, in three parts on the Father, the Son, and the Spirit." }
 further:
   - label: { zh: "使徒信经双语导读", en: "Apostles' Creed (Bilingual Guide)" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md

@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "耶稣在约翰福音 16:33 对门徒说了什么？", en: "What does Jesus tell his disciples in John 16:33?" }
     options:
-      - { zh: "信他的人在世上不会有苦难", en: "Those who believe in him will have no trouble in the world" }
-      - { zh: "在世上你们有苦难，但你们可以放心，我已经胜了世界", en: "In the world you have trouble, but take heart, I have overcome the world" }
-      - { zh: "苦难都是因为信心不够", en: "Trouble always comes from too little faith" }
-    answer: 1
+      - { zh: "信我的人在世上不会遇到苦难", en: "Those who believe will not suffer" }
+      - { zh: "苦难临到是因为信心还不够", en: "Suffering comes from weak faith" }
+      - { zh: "在世上有苦难，但可以放心，我已胜了世界", en: "You will have trouble, but take heart: I have overcome" }
+    answer: 2
     explain: { zh: "耶稣事先告诉门徒会有苦难。他给的应许是在他里面有平安，并且他已经得胜。", en: "Jesus tells the disciples beforehand that trouble will come. What he promises is peace in him, and that he has already overcome." }
   - q: { zh: "罗马书 8:28 的意思最接近下面哪一项？", en: "Which of these is closest to the meaning of Romans 8:28?" }
     options:

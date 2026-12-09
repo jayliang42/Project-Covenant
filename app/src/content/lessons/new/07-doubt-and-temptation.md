@@ -35,9 +35,9 @@ check:
     explain: { zh: "三次试探，耶稣都用“经上记着说”来回答（太 4:1-11）。他引的都是《申命记》的经文。", en: "All three times Jesus answered with “It is written” (Matthew 4:1–11). Each time he quoted from Deuteronomy." }
   - q: { zh: "《哥林多前书》10:13 关于试探说了什么？", en: "What does 1 Corinthians 10:13 say about temptation?" }
     options:
-      - { zh: "基督徒不会再受试探", en: "Christians are no longer tempted" }
-      - { zh: "神必不叫你们受试探过于所能受的，总要开一条出路", en: "God will not let you be tempted beyond what you can bear, and will provide a way out" }
-      - { zh: "受试探本身就是犯罪", en: "Being tempted is itself a sin" }
+      - { zh: "受了试探本身就已经是犯罪", en: "Being tempted is already sin" }
+      - { zh: "神必不叫人受试探过于所能受的", en: "God won't let you be tempted beyond what you can bear" }
+      - { zh: "信主以后就不会再受任何试探", en: "Believers are no longer tempted" }
     answer: 1
     explain: { zh: "受试探不等于犯罪，耶稣自己也受过试探（来 4:15）。圣经应许在试探中有出路。", en: "Being tempted is not the same as sinning. Jesus himself was tempted (Hebrews 4:15). The Bible promises a way out in every temptation." }
 further:

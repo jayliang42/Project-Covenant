@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "腓立比书 2:12-13 怎样描述人的努力和神的工作？", en: "How does Philippians 2:12-13 describe human effort and God's work?" }
     options:
-      - { zh: "人要做成得救的工夫，因为是神在人心里运行，使人立志行事", en: "People are to work out their salvation, because it is God who works in them to will and to act" }
-      - { zh: "人什么也不用做，神会全部替人做", en: "People need do nothing, and God does it all for them" }
-      - { zh: "人靠自己的努力赚得救恩", en: "People earn salvation by their own effort" }
+      - { zh: "人要做成得救的工夫，因为是神在人心里运行", en: "Work out salvation, for God works in you" }
+      - { zh: "人什么都不用做，神会全部替人做好", en: "People do nothing; God does everything" }
+      - { zh: "人靠自己的努力，可以赚得救恩", en: "People earn salvation by effort" }
     answer: 0
     explain: { zh: "保罗把两样放在一起：人要认真操练，而这份愿意和能力是神给的。", en: "Paul puts the two together: people are to train in earnest, and the will and power to do so come from God." }
   - q: { zh: "加拉太书 5 章说“果子”，没有说“果子们”。这提醒我们什么？", en: "Galatians 5 says “fruit,” not “fruits.” What does this remind us of?" }
     options:
-      - { zh: "九样品格是一个整体，都是从同一个圣灵来的", en: "The nine qualities belong together as one, all coming from the same Spirit" }
-      - { zh: "每个人只需要有其中一种", en: "Each person needs only one of them" }
-      - { zh: "这些品格只有传道人才需要", en: "Only pastors need these qualities" }
+      - { zh: "九样品格是一个整体，都从同一位圣灵来", en: "The nine form one whole from one Spirit" }
+      - { zh: "每个人只需要有其中一样就够了", en: "Each person needs only one of them" }
+      - { zh: "这些品格只有传道人才需要", en: "Only preachers need these traits" }
     answer: 0
     explain: { zh: "原文“果子”是单数。这和林前 12 章的“恩赐”不同：恩赐各人不同，果子是每个信徒都要结的。", en: "The original word for “fruit” is singular. This differs from the “gifts” of 1 Corinthians 12: gifts vary from person to person, while every believer is to bear the fruit." }
 sources:

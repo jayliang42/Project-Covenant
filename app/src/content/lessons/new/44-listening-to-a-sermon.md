@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "庇哩亚人听了保罗传道以后做了什么？", en: "What did the Bereans do after hearing Paul preach?" }
     options:
-      - { zh: "甘心领受这道，天天考查圣经，要晓得这道是与不是", en: "They received the word eagerly and examined the Scriptures daily to see whether these things were so" }
-      - { zh: "什么也不查，全部接受", en: "They accepted everything without checking" }
-      - { zh: "拒绝听", en: "They refused to listen" }
+      - { zh: "甘心领受，天天考查圣经，看是不是这样", en: "Received it eagerly and checked the Scriptures daily" }
+      - { zh: "什么也不查，全部照单接受", en: "Accepted everything without checking" }
+      - { zh: "把保罗赶出会堂，拒绝听", en: "Drove Paul out and refused to listen" }
     answer: 0
     explain: { zh: "见使徒行传 17:11。他们既乐意领受，又认真查考。", en: "See Acts 17:11. They were both eager to receive and careful to check." }
   - q: { zh: "雅各书怎样提醒听道的人？", en: "What does James remind those who hear the word?" }
     options:
-      - { zh: "要行道，不要单单听道", en: "Put the word into practice instead of merely listening" }
-      - { zh: "听得越多越好，不必去做", en: "The more you hear the better, with no need to act" }
-      - { zh: "只要记笔记就够了", en: "Taking notes is enough" }
+      - { zh: "要行道，不要单单听道", en: "Be doers of the word, not hearers only" }
+      - { zh: "听得越多越好，不必去做", en: "Hear as much as possible; doing can wait" }
+      - { zh: "把讲道记在笔记里就够了", en: "Taking notes is enough" }
     answer: 0
-    explain: { zh: "见雅各书 1:22。", en: "See James 1:22." }
+    explain: { zh: "雅各书 1:22 说：“只是你们要行道，不要单单听道，自己欺哄自己。”他接着说，听道不行道的人，像对着镜子看了自己的脸，走后就忘了（1:23-24）。", en: "James 1:22 says to be doers of the word, since those who only listen deceive themselves. Hearing without doing is like seeing your face in a mirror and forgetting it (1:23-24)." }
 ---
 
 ## 听道很重要 | Hearing matters
