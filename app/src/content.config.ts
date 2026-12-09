@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { REFERENCE_DOCS } from './data/reference.mjs';
 
 /** Bilingual text. Chinese is required; English is optional while drafting. */
 const text = z.strictObject({
@@ -83,4 +84,13 @@ const lessons = defineCollection({
   }),
 });
 
-export const collections = { tracks, lessons };
+/**
+ * Library documents read inside the app (see src/data/reference.mjs). They are
+ * loaded straight from the repository, so the library and the app share one text.
+ */
+const reference = defineCollection({
+  loader: glob({ pattern: REFERENCE_DOCS.map((d) => d.path), base: '..' }),
+  schema: z.looseObject({}),
+});
+
+export const collections = { tracks, lessons, reference };

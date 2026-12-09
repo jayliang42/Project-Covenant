@@ -1,0 +1,48 @@
+---
+import { getCollection, render } from 'astro:content';
+import AppLayout from '../../layouts/AppLayout.astro';
+import Bi from '../../components/Bi.astro';
+import T from '../../components/T.astro';
+import Icon from '../../components/Icon.astro';
+import { REFERENCE_DOCS, REFERENCE_GROUPS } from '../../data/reference.mjs';
+import { url, libraryUrl } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('reference');
+  return REFERENCE_DOCS.map((doc) => {
+    const entry = entries.find((e) => (e.filePath || '').replace(/\\/g, '/').endsWith(doc.path));
+    if (!entry) throw new Error(`Reference document not found: ${doc.path}`);
+    return { params: { slug: doc.slug }, props: { doc, entry } };
+  });
+}
+
+const { doc, entry } = Astro.props;
+const { Content } = await render(entry);
+const group = REFERENCE_GROUPS.find((g) => g.docs.some((d) => d.slug === doc.slug))!;
+const i = group.docs.findIndex((d) => d.slug === doc.slug);
+const prev = group.docs[i - 1];
+const next = group.docs[i + 1];
+---
+<AppLayout title={doc.zh} description={`${doc.zh} · ${doc.en}`} back={{ href: url('library/'), label: { zh: '资料库', en: 'Library' } }}>
+  <article class="lesson ref-doc">
+    <header class="lesson-head">
+      <p class="crumbs">
+        <a href={url('library/')}><T zh="资料库" en="Library" /></a>
+        <span aria-hidden="true">›</span>
+        <Bi text={group} />
+      </p>
+      <h1><Bi text={doc} /></h1>
+      <p class="ref-status muted">
+        <T zh="资料库草稿：由 AI 撰写，还没有经过人工审阅。经文请以圣经原文和译本为准。" en="Library draft: written with AI and not yet reviewed by people. Check the Bible text itself for anything that matters." />
+        <a href={libraryUrl(doc.path)} target="_blank" rel="noopener"><T zh="在资料库网站打开" en="Open on the library site" /><Icon name="external" size={13} /></a>
+      </p>
+    </header>
+    <div class="prose">
+      <Content />
+    </div>
+    <nav class="pager" aria-label="Library / 资料库">
+      {prev ? <a href={url(`ref/${prev.slug}/`)}>‹ <Bi text={prev} /></a> : <span></span>}
+      {next ? <a href={url(`ref/${next.slug}/`)}><Bi text={next} /> ›</a> : <span></span>}
+    </nav>
+  </article>
+</AppLayout>

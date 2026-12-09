@@ -4,7 +4,7 @@ import AppLayout from '../../layouts/AppLayout.astro';
 import Bi from '../../components/Bi.astro';
 import T from '../../components/T.astro';
 import Icon from '../../components/Icon.astro';
-import { loadTracks, artUrl, lessonUrl, trackUrl, reviewUrl, passageUrl, libraryUrl, url, type LessonEntry, type TrackNode } from '../../lib/content';
+import { loadTracks, artUrl, lessonUrl, trackUrl, reviewUrl, passageUrl, libraryLink, url, type LessonEntry, type TrackNode } from '../../lib/content';
 import { booksOfLesson, bookText, buildBookIndex, hasBibleText, quoteForExplain, readingScope, refPath } from '../../lib/bible';
 import Verses from '../../components/Verses.astro';
 import { RELATED_BRIDGES } from '../../data/related';
@@ -212,17 +212,17 @@ import QNote from '../../components/QNote.astro';
       <section class="further">
         <h2 class="block-title"><Icon name="library" size={18} /><T zh="想读得更深" en="Go deeper" /></h2>
         <ul>
-          {d.further.map((f) => (
+          {d.further.map((f) => { const link = libraryLink(f.path); return (
             <li>
-              <a href={libraryUrl(f.path)} target="_blank" rel="noopener">
+              <a href={link.href} target={link.external ? '_blank' : undefined} rel={link.external ? 'noopener' : undefined}>
                 <span class="further-copy">
                   <strong class="further-label"><Bi text={f.label} /></strong>
                   {f.why && <small class="further-why muted"><Bi text={f.why} /></small>}
                 </span>
-                <Icon name="external" size={14} />
+                <Icon name={link.external ? 'external' : 'library'} size={14} />
               </a>
             </li>
-          ))}
+          ); })}
         </ul>
       </section>
     )}

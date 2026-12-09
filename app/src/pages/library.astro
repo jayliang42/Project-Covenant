@@ -4,16 +4,43 @@ import Bi from '../components/Bi.astro';
 import T from '../components/T.astro';
 import Icon from '../components/Icon.astro';
 import { LIBRARY_SECTIONS } from '../data/library';
-import { libraryUrl } from '../lib/content';
+import { REFERENCE_GROUPS, REFERENCE_BY_PATH } from '../data/reference.mjs';
+import { libraryUrl, url } from '../lib/content';
 import { LIBRARY_BASE_URL } from '../config';
+
+// Shortcuts to the library site, minus the documents that are now read in the app.
+const outside = LIBRARY_SECTIONS.map((sec) => ({ ...sec, items: sec.items.filter((it) => !REFERENCE_BY_PATH.has(it.path) && it.path !== 'Glossary/README.md') })).filter((sec) => sec.items.length);
 ---
 <AppLayout title="资料库" wide>
   <header class="page-head">
     <h1><T zh="资料库" en="Library" /></h1>
-    <p class="muted"><T zh="课程之外，这里是完整的双语研读资料。可以按需查阅。" en="Beyond the lessons: the full bilingual study library, to look things up as you need." /></p>
+    <p class="muted"><T zh="课程之外的双语查阅资料。下面这些在学堂里直接读，和课程一样可以切换中文、中英、English，词语和经文出处可以点开。" en="Bilingual reference beyond the lessons. These open right here, with the same language switch, glossary words and scripture links as the lessons." /></p>
   </header>
   <div class="library-grid">
-    {LIBRARY_SECTIONS.map((sec) => (
+    {REFERENCE_GROUPS.map((g) => (
+      <section class="card library-section">
+        <h2><Bi text={g} /></h2>
+        <ul>
+          {g.docs.map((d) => (
+            <li><a href={url(`ref/${d.slug}/`)}><span><Bi text={d} /></span></a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <section class="card library-section">
+      <h2><T zh="查阅工具" en="Look-up" /></h2>
+      <ul>
+        <li><a href={url('glossary/')}><span><T zh="词汇表" en="Glossary" /></span></a></li>
+        <li><a href={url('topics/')}><span><T zh="主题与人物索引" en="Topics and people" /></span></a></li>
+        <li><a href={url('books/')}><span><T zh="按书卷找课" en="Lessons by book" /></span></a></li>
+      </ul>
+    </section>
+  </div>
+
+  <h2 class="block-title library-outside"><T zh="资料库网站上的其他资料" en="More on the library site" /></h2>
+  <p class="muted"><T zh="研究文档、讲道与团契笔记、书籍研读和译本说明留在资料库网站，会在新标签页打开。" en="Research documents, sermon and fellowship notes, book studies and translation notes stay on the library site and open in a new tab." /></p>
+  <div class="library-grid">
+    {outside.map((sec) => (
       <section class="card library-section">
         <h2><Bi text={sec.title} /></h2>
         <ul>

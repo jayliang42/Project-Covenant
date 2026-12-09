@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import siteContentRaw from '../../../publication/site-content.txt?raw';
 import { LIBRARY_BASE_URL, PASSAGE_URL, TRACK_ORDER } from '../config';
+import { REFERENCE_BY_PATH } from '../data/reference.mjs';
 
 export type TrackEntry = CollectionEntry<'tracks'>;
 export type LessonEntry = CollectionEntry<'lessons'>;
@@ -107,4 +108,18 @@ export function libraryUrl(mdPath: string) {
       ? LIBRARY_BASE_URL
       : `${LIBRARY_BASE_URL}/`;
   return base + encodeURI(html) + (hash ? `#${hash}` : '');
+}
+
+/**
+ * Where a library reference should open: the app's own page when the document
+ * is read inside the app (src/data/reference.mjs) or is the glossary, otherwise
+ * the library site. `external` says whether to open a new tab.
+ */
+export function libraryLink(mdPath: string): { href: string; external: boolean } {
+  const [file, hash] = mdPath.split('#');
+  const h = hash ? `#${hash}` : '';
+  const slug = REFERENCE_BY_PATH.get(file);
+  if (slug) return { href: url(`ref/${slug}/`) + h, external: false };
+  if (file === 'Glossary/README.md') return { href: url('glossary/') + h, external: false };
+  return { href: libraryUrl(mdPath), external: true };
 }

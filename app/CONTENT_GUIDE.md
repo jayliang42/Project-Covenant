@@ -99,6 +99,14 @@ The reader can switch between 中文, EN and 中英. The app works out each para
 English is optional while drafting; untranslated text is shown in every mode. Tables are always shown in full.<br>
 草稿阶段英文可以先不写，没有翻译的内容在所有模式下都会显示。表格总是完整显示。
 
+In 中英 mode, a paragraph whose two halves split into the same number of sentences is shown one Chinese sentence, then its English sentence. Keep the sentences in the same order in both languages and this happens on its own; otherwise the paragraph is shown half by half. Readers can switch to the paragraph layout on the 我的 page.<br>
+中英模式下，如果一段的中英文能分成同样多的句子，就一句中文接一句英文显示。两种语言的句子顺序一致，就会自动这样排；对不上的段落按半段显示。读者可以在“我的”页面改回逐段显示。
+
+## Library Documents in the App | 学堂里的资料库文档
+
+About twenty library documents (timelines, people, places, covenants, parables, miracles and others) are read inside the app at `/ref/<slug>/`. The list is in `src/data/reference.mjs`; the text is loaded straight from the repository file, so edit the library file, not a copy. Links between these documents, to the glossary and to shared art are pointed at the app's own pages when it builds; links to other library pages open the library site.<br>
+资料库里约二十篇常用文档（时间线、人物、地名、约、比喻、神迹等）在学堂里直接读，网址是 `/ref/<slug>/`。名单在 `src/data/reference.mjs`；正文直接读仓库里的原文件，所以要改就改资料库的文件，不要复制一份。构建时，这些文档之间、到词汇表和插画的链接会改指学堂自己的页面；指向其他资料库页面的链接仍然打开资料库网站。
+
 <a id="plain-writing"></a>
 ## Plain Writing | 平实的写法
 

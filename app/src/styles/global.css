@@ -490,7 +490,7 @@ html[data-theme="dark"] :is(.track-art, .track-hero-art, .lesson-art) { filter: 
 
 .prose { font-size: 1.06rem; line-height: 1.88; }
 .prose h2 { font-family: var(--font-serif); font-size: 1.38rem; line-height: 1.4; margin: 2.1em 0 0.6em; letter-spacing: -0.005em; }
-.prose h2 .lang-seg[data-lang="en"] { font-size: 0.74em; color: var(--muted); font-weight: 500; font-family: var(--font); }
+html[data-lang-mode="both"] .prose h2 .lang-seg[data-lang="en"] { font-size: 0.74em; color: var(--muted); font-weight: 500; font-family: var(--font); }
 html:not([data-lang-mode="both"]) .prose h2 .lang-seg { display: inline; }
 .prose ul, .prose ol { padding-left: 1.35em; }
 .prose li { margin-bottom: 0.65em; }
@@ -780,3 +780,10 @@ a.term:hover { text-decoration-style: solid; }
 .q-note[open] > summary { margin-bottom: 4px; }
 .q-note textarea { width: 100%; }
 @media print { .q-note:not([open]) { display: none; } }
+
+/* Library documents read in the app (/ref/<slug>/). */
+.ref-status { font-size: 0.86rem; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+.ref-status a { display: inline-flex; align-items: center; gap: 4px; }
+.library-outside { margin-top: 34px; }
+.ref-doc .prose img { max-width: 100%; height: auto; }
+.ref-doc .prose table { display: block; overflow-x: auto; }
