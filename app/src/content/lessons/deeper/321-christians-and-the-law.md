@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣说他来是要对律法做什么？", en: "What did Jesus say he came to do with the law?" }
     options:
-      - { zh: "成全", en: "Fulfill it" }
-      - { zh: "废掉", en: "Destroy it" }
-      - { zh: "增加更多条文", en: "Add more rules" }
-    answer: 0
-    explain: { zh: "见马太福音 5:17。", en: "See Matthew 5:17." }
+      - { zh: "废掉", en: "Abolish" }
+      - { zh: "修改", en: "Revise" }
+      - { zh: "成全", en: "Fulfill" }
+    answer: 2
+    explain: { zh: "耶稣说：“莫想我来要废掉律法和先知；我来不是要废掉，乃是要成全”（太 5:17）。接下来他用“你们听见有话说……只是我告诉你们”的方式，把诫命读到人心里。", en: "Jesus said, “Don’t think that I came to destroy the law or the prophets. I didn’t come to destroy, but to fulfill” (Matthew 5:17). Then, with “You have heard... but I tell you,” he read the commandments into the heart." }
   - q: { zh: "保罗说律法像什么，引我们到基督那里？", en: "What does Paul compare the law to, which brings us to Christ?" }
     options:
-      - { zh: "训蒙的师傅", en: "A tutor" }
-      - { zh: "一座监狱", en: "A prison" }
-      - { zh: "一份合同", en: "A contract" }
-    answer: 0
-    explain: { zh: "见加拉太书 3:24。", en: "See Galatians 3:24." }
+      - { zh: "一面镜子", en: "A mirror" }
+      - { zh: "训蒙的师傅", en: "A tutor (guardian)" }
+      - { zh: "天上的阶梯", en: "A ladder to heaven" }
+    answer: 1
+    explain: { zh: "保罗说：“这样，律法是我们训蒙的师傅，引我们到基督那里，使我们因信称义”（加 3:24）。“训蒙的师傅”原文指照管孩子上学的家奴，孩子长大后就不再需要他。", en: "Paul wrote that the law was our tutor to bring us to Christ, that we might be justified by faith (Galatians 3:24). The word meant a household slave who escorted children to school, no longer needed once they grew up." }
 ---
 
 ## 一个常见的问题 | A common question

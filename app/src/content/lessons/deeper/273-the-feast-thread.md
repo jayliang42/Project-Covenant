@@ -29,17 +29,17 @@ check:
   - q: { zh: "以赛亚说，神要在山上为谁设摆筵席？", en: "According to Isaiah, for whom will God make a feast on the mountain?" }
     options:
       - { zh: "万民", en: "All peoples" }
-      - { zh: "只有祭司", en: "Only the priests" }
-      - { zh: "只有君王", en: "Only kings" }
+      - { zh: "以色列的十二支派", en: "Israel's twelve tribes" }
+      - { zh: "从巴比伦归回的人", en: "Those returning from Babylon" }
     answer: 0
-    explain: { zh: "见以赛亚书 25:6。", en: "See Isaiah 25:6." }
+    explain: { zh: "以赛亚书 25:6 说：“在这山上，万军之耶和华必为万民用肥甘设摆筵席”，接着说他要吞灭死亡，擦去各人脸上的眼泪（25:8）。这筵席是给万民的。", en: "Isaiah 25:6: on this mountain Yahweh of Armies will make a feast of choice meat for all peoples; then he will swallow up death and wipe away tears from all faces (25:8). The feast is for all peoples." }
   - q: { zh: "法利赛人和文士私下议论耶稣什么？", en: "What did the Pharisees and scribes grumble about Jesus?" }
     options:
-      - { zh: "“这个人接待罪人，又同他们吃饭。”", en: "“This man welcomes sinners, and eats with them.”" }
-      - { zh: "“这个人从来不吃饭。”", en: "“This man never eats.”" }
-      - { zh: "“这个人只和富人吃饭。”", en: "“This man eats only with the rich.”" }
-    answer: 0
-    explain: { zh: "见路加福音 15:2。", en: "See Luke 15:2." }
+      - { zh: "这个人在安息日吃饭不洗手", en: "This man eats on the Sabbath without washing" }
+      - { zh: "这个人的门徒不禁食", en: "This man's disciples do not fast" }
+      - { zh: "这个人接待罪人，又同他们吃饭", en: "This man welcomes sinners and eats with them" }
+    answer: 2
+    explain: { zh: "税吏和罪人都挨近耶稣听他讲道，法利赛人和文士私下议论说：“这个人接待罪人，又同他们吃饭”（路 15:1-2）。耶稣就讲了失羊、失钱和浪子三个比喻。", en: "Tax collectors and sinners drew near to hear Jesus, and the Pharisees and scribes murmured, “This man welcomes sinners, and eats with them” (Luke 15:1-2). Jesus answered with the parables of the lost sheep, coin and son." }
 ---
 
 ## 在西奈山上吃喝 | Eating and drinking on Sinai

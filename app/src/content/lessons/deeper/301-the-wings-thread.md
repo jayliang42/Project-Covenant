@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神说他怎样把以色列人从埃及带出来？", en: "How did God say he brought Israel out of Egypt?" }
     options:
-      - { zh: "如鹰将他们背在翅膀上", en: "He bore them on eagles' wings" }
-      - { zh: "用车辆载他们", en: "He carried them in chariots" }
-      - { zh: "让他们自己找路", en: "He let them find their own way" }
-    answer: 0
-    explain: { zh: "见出埃及记 19:4。", en: "See Exodus 19:4." }
+      - { zh: "如父亲抱着孩子", en: "As a father carries a child" }
+      - { zh: "如鹰将他们背在翅膀上", en: "As on eagles' wings" }
+      - { zh: "如牧人背着小羊", en: "As a shepherd carries a lamb" }
+    answer: 1
+    explain: { zh: "神在西奈山对以色列说：“我向埃及人所行的事，你们都看见了，且看见我如鹰将你们背在翅膀上，带来归我”（出 19:4）。申命记 32:11 也用鹰搅动巢窝、展开翅膀接取雏鹰来比喻神的看顾。", en: "At Sinai God said, “You have seen what I did to the Egyptians, and how I bore you on eagles’ wings, and brought you to myself” (Exodus 19:4). Deuteronomy 32:11 also pictures God like an eagle spreading its wings to catch its young." }
   - q: { zh: "波阿斯说路得来投靠在谁的翅膀下？", en: "Under whose wings did Boaz say Ruth had come to take refuge?" }
     options:
+      - { zh: "伯利恒的长老", en: "Bethlehem's elders" }
       - { zh: "耶和华以色列的神", en: "Yahweh, the God of Israel" }
-      - { zh: "拿俄米", en: "Naomi" }
-      - { zh: "摩押的神", en: "The god of Moab" }
-    answer: 0
-    explain: { zh: "见路得记 2:12。", en: "See Ruth 2:12." }
+      - { zh: "拿俄米的家族", en: "Naomi's family" }
+    answer: 1
+    explain: { zh: "波阿斯对路得说：“愿耶和华照你所行的赏赐你。你来投靠耶和华以色列神的翅膀下，愿你满得他的赏赐”（得 2:12）。后来路得请波阿斯用衣襟遮盖她，“衣襟”和“翅膀”在希伯来文是同一个字（3:9）。", en: "Boaz said to Ruth, may Yahweh repay her work, “under whose wings you have come to take refuge” (Ruth 2:12). Later Ruth asked Boaz to spread his garment over her; “garment corner” and “wings” are the same Hebrew word (3:9)." }
 ---
 
 ## 鹰的翅膀 | Eagles' wings

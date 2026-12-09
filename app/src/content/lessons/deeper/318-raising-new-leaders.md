@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗吩咐提摩太把所听见的交托给怎样的人？", en: "To whom did Paul tell Timothy to entrust what he had heard?" }
     options:
-      - { zh: "忠心能教导别人的人", en: "Faithful people who will be able to teach others also" }
-      - { zh: "最有钱的人", en: "The richest people" }
-      - { zh: "只交给自己的家人", en: "Only his own family" }
-    answer: 0
-    explain: { zh: "见提摩太后书 2:2。", en: "See 2 Timothy 2:2." }
+      - { zh: "已经受过神学训练的人", en: "Those already trained in theology" }
+      - { zh: "忠心能教导别人的人", en: "Faithful people able to teach others" }
+      - { zh: "在教会里最年长的人", en: "The oldest members" }
+    answer: 1
+    explain: { zh: "保罗对提摩太说：“你在许多见证人面前听见我所教训的，也要交托那忠心能教导别人的人”（提后 2:2）。这里有四代人：保罗、提摩太、忠心的人、别人。", en: "Paul told Timothy, “The things which you have heard from me among many witnesses, commit the same things to faithful men who will be able to teach others also” (2 Timothy 2:2): four generations, Paul, Timothy, faithful people, others." }
   - q: { zh: "耶稣设立十二个门徒，第一个目的是什么？", en: "When Jesus appointed the Twelve, what was the first purpose?" }
     options:
+      - { zh: "要他们管理门徒的钱财", en: "That they might manage the money" }
       - { zh: "要他们常和自己同在", en: "That they might be with him" }
-      - { zh: "要他们管理钱财", en: "That they might manage money" }
-      - { zh: "要他们建造圣殿", en: "That they might build a temple" }
-    answer: 0
-    explain: { zh: "见马可福音 3:14。", en: "See Mark 3:14." }
+      - { zh: "要他们记下他的教训", en: "That they might record his teaching" }
+    answer: 1
+    explain: { zh: "马可福音 3:14 说，耶稣设立十二个人，“要他们常和自己同在，也要差他们去传道”。先和他同在，然后被差遣；带领人从相处开始。", en: "Mark 3:14: Jesus appointed twelve “that they might be with him, and that he might send them out to preach.” First with him, then sent: training leaders begins with time together." }
 ---
 
 ## 先在身边 | First, being with

@@ -40,9 +40,9 @@ check:
     explain: { zh: "他得到了安全通行保证，却在到达后不久被关押。", en: "He had a safe-conduct, yet was imprisoned soon after arriving." }
   - q: { zh: "胡斯在受审时怎样回应？", en: "How did Hus respond at his trial?" }
     options:
-      - { zh: "愿意被圣经证明有错时收回，拒绝收回没说过的话", en: "Willing to recant if shown wrong from Scripture, refusing to recant what he never taught" }
-      - { zh: "当场收回了所有被指控的观点", en: "Recanted everything charged at once" }
-      - { zh: "拒绝回答任何问题", en: "Refused to answer any question" }
+      - { zh: "被圣经证明有错就收回，没说过的不收回", en: "Recant if shown wrong by Scripture; not what he never said" }
+      - { zh: "为了保全性命，当场收回了全部观点", en: "Recanted everything to save his life" }
+      - { zh: "请求把案件转交教宗亲自审理", en: "Asked for the case to go to the pope" }
     answer: 0
     explain: { zh: "胡斯表示，若有人用圣经指出他的错，他愿意收回；但会议要他收回一些他说自己从没主张过的观点，他拒绝了，因为那等于承认说谎。1415 年 7 月 6 日他被定为异端，处以火刑。", en: "Hus said he would recant if shown from Scripture that he was wrong, but refused to recant views he said he had never held, since that would be confessing a lie. On July 6, 1415 he was condemned and burned." }
 ---

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "申命记说，以色列地和埃及地有什么不同？", en: "According to Deuteronomy, how did the land of Israel differ from Egypt?" }
     options:
-      - { zh: "以色列地是有山有谷、雨水滋润之地", en: "Israel was a land of hills and valleys watered by rain" }
-      - { zh: "以色列地有一条大河", en: "Israel had a great river" }
-      - { zh: "以色列地从来不下雨", en: "It never rained in Israel" }
-    answer: 0
-    explain: { zh: "见申命记 11:10-11。", en: "See Deuteronomy 11:10-11." }
+      - { zh: "有一条大河灌溉的平原", en: "A plain irrigated by a great river" }
+      - { zh: "地下有许多泉源的绿洲", en: "An oasis with many springs" }
+      - { zh: "有山有谷、靠雨水滋润的地", en: "A land of hills and valleys watered by rain" }
+    answer: 2
+    explain: { zh: "申命记 11:10-11 说，迦南地不像埃及地要用脚浇灌（靠尼罗河），乃是“有山有谷、雨水滋润之地”。这样的地需要人仰望神按时降雨，信靠就成了日常生活的一部分。", en: "Deuteronomy 11:10-11 contrasts Egypt, watered by foot from the Nile, with Canaan, a land of hills and valleys that drinks rain from heaven. Such land required looking to God for rain, making trust part of daily life." }
   - q: { zh: "耶利米说百姓做了哪两件恶事？", en: "What two evils does Jeremiah say the people committed?" }
     options:
-      - { zh: "离弃活水的泉源，凿出破裂不能存水的池子", en: "Forsaking the spring of living water, and digging broken cisterns" }
-      - { zh: "不挖井，也不打水", en: "Digging no wells and drawing no water" }
-      - { zh: "把水卖给外邦人", en: "Selling water to foreigners" }
+      - { zh: "离弃活水的泉源，凿出破裂的池子", en: "Forsaking living water for broken cisterns" }
+      - { zh: "不纳十分之一，又不守安息日", en: "Withholding tithes and breaking Sabbath" }
+      - { zh: "拜巴力，又杀害先知", en: "Worshiping Baal and killing prophets" }
     answer: 0
-    explain: { zh: "见耶利米书 2:13。", en: "See Jeremiah 2:13." }
+    explain: { zh: "耶利米书 2:13 说：“我的百姓做了两件恶事：就是离弃我这活水的泉源，为自己凿出池子，是破裂不能存水的池子。”离开神，转向偶像，就像丢下泉水去用漏水的池子。", en: "Jeremiah 2:13: “My people have committed two evils: they have forsaken me, the spring of living waters, and cut out cisterns for themselves: broken cisterns that can’t hold water.” Leaving God for idols is like abandoning a spring for a leaking tank." }
 ---
 
 ## 靠雨水的地 | A land that drinks the rain

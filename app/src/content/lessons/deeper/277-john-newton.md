@@ -31,10 +31,10 @@ reflect:
 check:
   - q: { zh: "1748 年发生了什么事，使牛顿开始归向神？", en: "What happened in 1748 that turned Newton toward God?" }
     options:
-      - { zh: "他乘的船在海上遇到大风暴，几乎沉没", en: "His ship nearly sank in a violent storm at sea" }
-      - { zh: "他被按立为牧师", en: "He was ordained" }
-      - { zh: "他读了柯珀的诗", en: "He read Cowper's poems" }
-    answer: 0
+      - { zh: "他在非洲被人卖为奴隶", en: "He was sold as a slave in Africa" }
+      - { zh: "他听了怀特腓的讲道", en: "He heard Whitefield preach" }
+      - { zh: "他的船在大风暴中几乎沉没", en: "His ship nearly sank in a great storm" }
+    answer: 2
     explain: { zh: "据维基百科介绍，他把 1748 年 3 月 21 日看作自己接受基督教信仰的日子。", en: "According to Wikipedia, he marked 21 March 1748 as the day he accepted the Christian faith." }
   - q: { zh: "牛顿在哪一年出版了反对奴隶贸易的小册子？", en: "In what year did Newton publish his pamphlet against the slave trade?" }
     options:

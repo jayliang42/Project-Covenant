@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "埃及王吩咐杀男婴，收生婆怎样做？", en: "When the king of Egypt ordered the baby boys killed, what did the midwives do?" }
     options:
-      - { zh: "敬畏神，存留男孩的性命", en: "They feared God and let the boys live" }
-      - { zh: "照着王的吩咐做了", en: "They did as the king ordered" }
-      - { zh: "逃到别的国家去了", en: "They fled to another country" }
-    answer: 0
-    explain: { zh: "见出埃及记 1:17。", en: "See Exodus 1:17." }
+      - { zh: "照着王的吩咐做了", en: "Obeyed the king's order" }
+      - { zh: "把男婴藏在芦荻中", en: "Hid the boys in the reeds" }
+      - { zh: "敬畏神，存留男孩的性命", en: "Feared God and let the boys live" }
+    answer: 2
+    explain: { zh: "收生婆施弗拉和普阿“敬畏神，不照埃及王的吩咐行，竟存留男孩的性命”（出 1:17）。法老问她们，她们说希伯来妇人健壮，收生婆还没到就生了（1:19）。神厚待她们（1:20）。她们的回答是否算说谎，解经家看法不一。", en: "The midwives Shiphrah and Puah feared God, disobeyed Pharaoh and let the boys live (Exodus 1:17). Questioned, they said Hebrew women gave birth before the midwife arrived (1:19), and God dealt well with them (1:20). Interpreters differ on whether their answer counts as a lie." }
   - q: { zh: "希伯来书 11 章为什么提到喇合？", en: "Why does Hebrews 11 mention Rahab?" }
     options:
-      - { zh: "她因着信，和和平平地接待探子", en: "By faith she received the spies in peace" }
-      - { zh: "她是一位先知", en: "She was a prophet" }
-      - { zh: "她建造了耶利哥城墙", en: "She built the walls of Jericho" }
-    answer: 0
-    explain: { zh: "见希伯来书 11:31。", en: "See Hebrews 11:31." }
+      - { zh: "她是先知，预言了耶利哥倒塌", en: "She was a prophet who foretold Jericho's fall" }
+      - { zh: "她后来作了以色列的士师", en: "She later became a judge in Israel" }
+      - { zh: "她因着信，和平地接待探子", en: "By faith she received the spies in peace" }
+    answer: 2
+    explain: { zh: "希伯来书 11:31 说：“妓女喇合因着信，曾和和平平地接待探子，就不与那些不顺从的人一同灭亡。”经文称赞她的信心和接待，没有专门评价她对王的使者说的话。", en: "Hebrews 11:31: by faith Rahab the prostitute did not perish with the disobedient, having received the spies in peace. The text praises her faith and hospitality without directly assessing what she told the king's men." }
 ---
 
 ## 圣经看重诚实 | Scripture values truthfulness

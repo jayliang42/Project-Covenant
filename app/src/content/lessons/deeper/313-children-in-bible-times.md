@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "十二岁的耶稣在殿里做什么？", en: "What was twelve-year-old Jesus doing in the temple?" }
     options:
-      - { zh: "坐在教师中间，一面听，一面问", en: "Sitting among the teachers, listening and asking questions" }
-      - { zh: "在殿里做买卖", en: "Selling in the temple" }
-      - { zh: "在殿里睡觉", en: "Sleeping in the temple" }
+      - { zh: "坐在教师中间，一面听一面问", en: "Sitting among the teachers, listening and asking" }
+      - { zh: "在殿里帮助祭司献祭", en: "Helping the priests with sacrifices" }
+      - { zh: "在外院向众人讲道", en: "Preaching to crowds in the outer court" }
     answer: 0
-    explain: { zh: "见路加福音 2:46。", en: "See Luke 2:46." }
+    explain: { zh: "约瑟和马利亚过了三天才在殿里找到耶稣，“他正坐在教师中间，一面听，一面问”，凡听见他的都希奇他的聪明和应对（路 2:46-47）。", en: "After three days Joseph and Mary found Jesus in the temple, sitting among the teachers, listening and asking questions, and all who heard him were amazed at his understanding (Luke 2:46-47)." }
   - q: { zh: "提摩太的信心先是在谁的心里？", en: "In whom did Timothy's faith first live?" }
     options:
-      - { zh: "他的外祖母罗以和母亲友妮基", en: "His grandmother Lois and his mother Eunice" }
-      - { zh: "他的父亲", en: "His father" }
-      - { zh: "罗马皇帝", en: "The Roman emperor" }
+      - { zh: "外祖母罗以和母亲友妮基", en: "His grandmother Lois and mother Eunice" }
+      - { zh: "他的父亲和祖父", en: "His father and grandfather" }
+      - { zh: "路司得会堂的拉比", en: "The rabbi of Lystra's synagogue" }
     answer: 0
-    explain: { zh: "见提摩太后书 1:5。", en: "See 2 Timothy 1:5." }
+    explain: { zh: "保罗说提摩太无伪的信心，是先在他外祖母罗以和母亲友妮基心里的（提后 1:5），他从小就明白圣经（3:15）。使徒行传 16:1 说他父亲是希腊人。", en: "Paul says Timothy's sincere faith first lived in his grandmother Lois and mother Eunice (2 Timothy 1:5), and he knew the Scriptures from childhood (3:15). Acts 16:1 says his father was Greek." }
 ---
 
 ## 儿女是神所赐的 | Children are a gift from God

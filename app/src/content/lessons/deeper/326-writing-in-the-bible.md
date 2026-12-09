@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约雅敬王把耶利米的书卷怎样了？", en: "What did King Jehoiakim do with Jeremiah's scroll?" }
     options:
-      - { zh: "用刀割破，扔在火盆里烧了", en: "Cut it with a knife and burned it in the brazier" }
-      - { zh: "放在圣殿里保存", en: "Kept it safe in the temple" }
-      - { zh: "抄了很多份发给百姓", en: "Made many copies for the people" }
+      - { zh: "用刀割破，扔在火盆里烧了", en: "Cut it with a knife and burned it" }
+      - { zh: "锁在王宫的库房里", en: "Locked it in the palace storehouse" }
+      - { zh: "交给祭司放在圣殿里", en: "Gave it to the priests in the temple" }
     answer: 0
-    explain: { zh: "见耶利米书 36:23。", en: "See Jeremiah 36:23." }
+    explain: { zh: "约雅敬王坐在火盆旁，每念三四篇，就用刀割下来，扔在火盆里，直到全卷烧尽（耶 36:23）。神吩咐耶利米另取书卷，把前面的话都写上，又加了许多相仿的话（36:28, 32）。", en: "King Jehoiakim sat by a fire, and after every three or four columns were read, cut them off with a knife and threw them in until the whole scroll burned (Jeremiah 36:23). God told Jeremiah to write it all again, with many similar words added (36:28, 32)." }
   - q: { zh: "保罗请提摩太带来什么？", en: "What did Paul ask Timothy to bring?" }
     options:
-      - { zh: "外衣、书，特别是皮卷", en: "His cloak, the books, and especially the parchments" }
-      - { zh: "金银", en: "Silver and gold" }
-      - { zh: "一把刀", en: "A knife" }
+      - { zh: "外衣、书，特别是皮卷", en: "His cloak, the books, especially the parchments" }
+      - { zh: "写字的笔和墨", en: "Pens and ink" }
+      - { zh: "他在哥林多的工具", en: "His tools from Corinth" }
     answer: 0
-    explain: { zh: "见提摩太后书 4:13。", en: "See 2 Timothy 4:13." }
+    explain: { zh: "保罗在监里写信给提摩太说：“我在特罗亚留于加布的那件外衣，你来的时候可以带来；那些书也要带来，更要紧的是那些皮卷”（提后 4:13）。在生命最后的日子，他仍然想要读书。", en: "From prison Paul wrote, “Bring the cloak that I left at Troas with Carpus when you come, and the books, especially the parchments” (2 Timothy 4:13). In his last days he still wanted to read." }
 ---
 
 ## 刻在石版上 | Engraved on stone

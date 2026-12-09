@@ -45,8 +45,8 @@ check:
   - q: { zh: "1812 年塞兰坡发生了什么事？", en: "What happened at Serampore in 1812?" }
     options:
       - { zh: "一场大火烧毁了多年的翻译工作", en: "A fire destroyed years of translation work" }
-      - { zh: "克理回到了英国", en: "Carey returned to England" }
-      - { zh: "浸信会差会成立", en: "The Baptist Missionary Society was founded" }
+      - { zh: "东印度公司下令关闭差会", en: "The East India Company closed the mission" }
+      - { zh: "克理的妻子多萝西去世", en: "Carey's wife Dorothy died" }
     answer: 0
     explain: { zh: "浸信会差会是 1792 年成立的；克理到印度以后没有回过英国。", en: "The Baptist Missionary Society was founded in 1792; Carey never returned to England after reaching India." }
 ---

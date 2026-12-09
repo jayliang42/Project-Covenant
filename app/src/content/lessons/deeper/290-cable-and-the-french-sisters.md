@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "盖群英和冯氏姐妹离开霍州以后，以哪里为基地？", en: "After leaving Huozhou, where did Mildred Cable and the French sisters make their base?" }
     options:
-      - { zh: "甘肃酒泉", en: "Jiuquan in Gansu" }
-      - { zh: "上海", en: "Shanghai" }
-      - { zh: "广州", en: "Guangzhou" }
-    answer: 0
+      - { zh: "新疆迪化", en: "Urumqi, Xinjiang" }
+      - { zh: "宁夏银川", en: "Yinchuan, Ningxia" }
+      - { zh: "甘肃酒泉", en: "Jiuquan, Gansu" }
+    answer: 2
     explain: { zh: "她们 1923 年离开山西霍州，往西北去，后来以酒泉为基地。", en: "They left Huozhou in Shanxi in 1923, went northwest, and later based themselves at Jiuquan." }
   - q: { zh: "她们在戈壁一带主要怎样工作？", en: "How did they mainly work in the Gobi region?" }
     options:
-      - { zh: "带着圣经和书册，沿着商路来回奔走", en: "They travelled the trade routes with Bibles and Christian books" }
-      - { zh: "在大城市里办大型聚会", en: "They held large meetings in big cities" }
-      - { zh: "只在家里写书", en: "They only wrote books at home" }
-    answer: 0
+      - { zh: "在绿洲城镇开办医院", en: "Running hospitals in oasis towns" }
+      - { zh: "在大城市举办布道大会", en: "Holding large city rallies" }
+      - { zh: "带着圣经书册，沿商路来回奔走", en: "Traveling trade routes with Scriptures and tracts" }
+    answer: 2
     explain: { zh: "她们把书册装在车上，常常只和几位中国同工一起走。", en: "They loaded their books on a cart and often travelled with only a few Chinese co-workers." }
 ---
 

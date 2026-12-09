@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "彼得在哥尼流家里明白了什么？", en: "What did Peter come to understand in Cornelius's house?" }
     options:
-      - { zh: "神是不偏待人的", en: "God shows no favouritism" }
-      - { zh: "只有犹太人能得救", en: "Only Jews can be saved" }
-      - { zh: "外邦人要先成为犹太人", en: "Gentiles must first become Jews" }
-    answer: 0
-    explain: { zh: "见使徒行传 10:34-35。", en: "See Acts 10:34-35." }
+      - { zh: "哥尼流的家是特别的例外", en: "Cornelius' house was a special exception" }
+      - { zh: "神是不偏待人的", en: "God shows no favoritism" }
+      - { zh: "外邦人要先受割礼", en: "Gentiles must first be circumcised" }
+    answer: 1
+    explain: { zh: "彼得在哥尼流家里说：“我真看出神是不偏待人。原来，各国中那敬畏主、行义的人都为主所悦纳”（徒 10:34-35）。他还在讲道，圣灵就降在外邦听众身上。", en: "In Cornelius' house Peter said, “Truly I perceive that God doesn’t show favoritism; but in every nation he who fears him and works righteousness is acceptable to him” (Acts 10:34-35). While he spoke, the Spirit fell on the Gentile listeners." }
   - q: { zh: "雅各说按外貌待人是什么？", en: "What does James call showing partiality?" }
     options:
-      - { zh: "是犯罪", en: "Sin" }
-      - { zh: "是智慧", en: "Wisdom" }
-      - { zh: "无所谓", en: "Unimportant" }
-    answer: 0
-    explain: { zh: "见雅各书 2:9。", en: "See James 2:9." }
+      - { zh: "是没有智慧", en: "It is foolishness" }
+      - { zh: "是小事", en: "It is a small matter" }
+      - { zh: "是犯罪", en: "It is sin" }
+    answer: 2
+    explain: { zh: "雅各书 2:9 说：“但你们若按外貌待人，便是犯罪，被律法定为犯法的。”前面他举例说，教会里重看穿华美衣服的人，冷落穿肮脏衣服的穷人（2:2-4）。", en: "James 2:9: “But if you show partiality, you commit sin, being convicted by the law as transgressors.” He had described churches honoring the well-dressed and slighting the poor (2:2-4)." }
 ---
 
 ## 同一个起源，同样的形像 | One origin, one image

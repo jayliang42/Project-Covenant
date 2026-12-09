@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "利未记说，素祭上不可缺了什么？", en: "According to Leviticus, what must not be lacking from the grain offering?" }
     options:
-      - { zh: "神立约的盐", en: "The salt of the covenant of God" }
-      - { zh: "蜂蜜", en: "Honey" }
-      - { zh: "酵", en: "Yeast" }
+      - { zh: "神立约的盐", en: "The salt of God's covenant" }
+      - { zh: "新榨的橄榄油", en: "Fresh olive oil" }
+      - { zh: "初熟的乳香", en: "Firstfruits of frankincense" }
     answer: 0
     explain: { zh: "见利未记 2:13。同一章说素祭不可有酵，也不可有蜜（利 2:11）。", en: "See Leviticus 2:13. The same chapter says grain offerings were to contain no yeast or honey (Leviticus 2:11)." }
   - q: { zh: "以利沙怎样治好耶利哥的水？", en: "How did Elisha heal the water of Jericho?" }
     options:
-      - { zh: "把盐倒在水源中", en: "He threw salt into the spring" }
-      - { zh: "叫人挖一口新井", en: "He had a new well dug" }
-      - { zh: "用杖击打水面", en: "He struck the water with a staff" }
-    answer: 0
-    explain: { zh: "见列王纪下 2:19-22。", en: "See 2 Kings 2:19-22." }
+      - { zh: "用外衣击打水面", en: "Struck the water with his cloak" }
+      - { zh: "把盐倒在水源中", en: "Threw salt into the spring" }
+      - { zh: "叫人在城外另挖新井", en: "Had a new well dug outside the city" }
+    answer: 1
+    explain: { zh: "耶利哥人说城的地势美好，只是水恶劣，土产不熟而落。以利沙要了一个新瓶装盐，出到水源，把盐倒在水中，说耶和华使这水治好了（王下 2:19-22）。用外衣击打水面是他过约旦河时做的（2:14）。", en: "The men of Jericho said the city was pleasant but the water bad and the land unfruitful. Elisha took salt in a new bowl, threw it into the spring and said Yahweh had healed the water (2 Kings 2:19-22). Striking water with the cloak was at the Jordan (2:14)." }
 ---
 
 ## 祭物要配盐 | Offerings seasoned with salt

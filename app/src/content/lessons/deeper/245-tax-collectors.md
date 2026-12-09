@@ -32,8 +32,8 @@ check:
   - q: { zh: "施洗约翰对来受洗的税吏说什么？", en: "What did John the Baptist tell the tax collectors who came to be baptized?" }
     options:
       - { zh: "除了例定的数目，不要多取", en: "Collect no more than appointed" }
-      - { zh: "辞去税吏的工作", en: "Quit tax collecting" }
-      - { zh: "把多取的还四倍", en: "Repay fourfold what was overcharged" }
+      - { zh: "辞去税吏的工作，跟从我", en: "Quit and follow me" }
+      - { zh: "把多取的还给人四倍", en: "Repay fourfold what was overcharged" }
     answer: 0
     explain: { zh: "税吏问约翰该做什么，约翰说：“除了例定的数目，不要多取”（路 3:12-13）。他没有要他们辞职。“还四倍”是撒该自己见了耶稣以后说的（路 19:8）。", en: "Tax collectors asked John what to do; he said, “Collect no more than that which is appointed to you” (Luke 3:12-13), without telling them to quit. Repaying fourfold was Zacchaeus' own pledge after meeting Jesus (Luke 19:8)." }
   - q: { zh: "人们怎样批评耶稣和税吏来往？", en: "How did people criticise Jesus for associating with tax collectors?" }

@@ -29,17 +29,17 @@ check:
   - q: { zh: "律法说牛在场上踹谷的时候应该怎样？", en: "What did the law say about an ox treading out grain?" }
     options:
       - { zh: "不可笼住牠的嘴", en: "Do not muzzle it" }
-      - { zh: "不可给牠吃东西", en: "Do not feed it" }
-      - { zh: "要让牠一直工作", en: "Keep it working without rest" }
+      - { zh: "一天只可工作六小时", en: "Work it only six hours a day" }
+      - { zh: "要先给牠喝水", en: "Water it first" }
     answer: 0
-    explain: { zh: "见申命记 25:4。", en: "See Deuteronomy 25:4." }
+    explain: { zh: "申命记 25:4 说：“牛在场上踹谷的时候，不可笼住牠的嘴。”牛工作时可以吃一口。保罗两次引用这节，说作工的人得工价是应当的（林前 9:9；提前 5:18）。", en: "Deuteronomy 25:4: “You shall not muzzle the ox when he treads out the grain.” A working ox could eat. Paul cites it twice to say workers deserve their wages (1 Corinthians 9:9; 1 Timothy 5:18)." }
   - q: { zh: "神对约拿说，他爱惜尼尼微城，城里除了人还有什么？", en: "God told Jonah he cared for Nineveh. Besides people, what else was in the city?" }
     options:
-      - { zh: "许多牲畜", en: "Much livestock" }
-      - { zh: "许多金银", en: "Much gold and silver" }
-      - { zh: "许多偶像", en: "Many idols" }
+      - { zh: "许多牲畜", en: "Many animals" }
+      - { zh: "许多孩童", en: "Many children" }
+      - { zh: "许多祭坛", en: "Many altars" }
     answer: 0
-    explain: { zh: "见约拿书 4:11。", en: "See Jonah 4:11." }
+    explain: { zh: "约拿书最后一句是神的问话：尼尼微城中有十二万多不能分辨左手右手的人，“并有许多牲畜，我岂能不爱惜呢？”（拿 4:11）。神的怜悯也包括动物。", en: "Jonah ends with God's question: Nineveh has more than 120,000 people who cannot tell their right hand from their left, “and also much livestock”; should he not be concerned for that great city? (Jonah 4:11). God's compassion reaches animals too." }
 ---
 
 ## 神造了活物，看着是好的 | God made the creatures and saw that it was good

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神拣选大卫的时候，对撒母耳说了什么？", en: "When God chose David, what did he tell Samuel?" }
     options:
-      - { zh: "人是看外貌，耶和华是看内心", en: "People look at the outward appearance, but Yahweh looks at the heart" }
-      - { zh: "要选身材最高大的", en: "Choose the tallest one" }
-      - { zh: "要选年纪最大的", en: "Choose the eldest" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 16:7。", en: "See 1 Samuel 16:7." }
+      - { zh: "要等耶西的儿子都来齐", en: "Wait until all Jesse's sons arrive" }
+      - { zh: "人是看外貌，耶和华是看内心", en: "Man looks at appearance; Yahweh at the heart" }
+      - { zh: "要选一个能带兵打仗的", en: "Choose one who can lead in war" }
+    answer: 1
+    explain: { zh: "撒母耳看见以利押高大，以为他就是受膏者。耶和华说：“不要看他的外貌和他身材高大”，又说：“人是看外貌；耶和华是看内心”（撒上 16:7）。最后膏立的是在放羊的小儿子大卫。", en: "Seeing tall Eliab, Samuel assumed he was the one. Yahweh said not to look at his appearance or height, “for man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:7). The one anointed was David, the youngest, out with the sheep." }
   - q: { zh: "以西结书 36:26 应许神要做什么？", en: "What does Ezekiel 36:26 promise God will do?" }
     options:
-      - { zh: "除掉石心，赐给肉心", en: "Take away the stony heart and give a heart of flesh" }
-      - { zh: "重新颁布十条诫命", en: "Give the Ten Commandments again" }
-      - { zh: "立刻重建圣殿", en: "Rebuild the temple at once" }
-    answer: 0
-    explain: { zh: "见以西结书 36:26，也参耶利米书 31:33。", en: "See Ezekiel 36:26, and compare Jeremiah 31:33." }
+      - { zh: "使百姓都成为先知", en: "Make all the people prophets" }
+      - { zh: "除掉石心，赐给肉心", en: "Remove the heart of stone and give a heart of flesh" }
+      - { zh: "把律法刻在新的石版上", en: "Carve the law on new tablets" }
+    answer: 1
+    explain: { zh: "神说：“我也要赐给你们一个新心，将新灵放在你们里面，又从你们的肉体中除掉石心，赐给你们肉心”（结 36:26），接着说要把他的灵放在他们里面（36:27）。耶利米书 31:33 说神要把律法写在他们心上。", en: "God said, “I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh” (Ezekiel 36:26), and would put his Spirit within them (36:27). Jeremiah 31:33 speaks of the law written on hearts." }
 ---
 
 ## 圣经里的“心” | The “heart” in the Bible

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "会幕里的灯要用什么油？", en: "What oil was used for the lamp in the tabernacle?" }
     options:
-      - { zh: "捣成的清橄榄油", en: "Pure olive oil, beaten" }
-      - { zh: "动物的脂油", en: "Animal fat" }
-      - { zh: "不需要油", en: "No oil was needed" }
-    answer: 0
-    explain: { zh: "见出埃及记 27:20。", en: "See Exodus 27:20." }
+      - { zh: "新酿的葡萄酒", en: "New wine" }
+      - { zh: "烧过的乳香", en: "Burnt frankincense" }
+      - { zh: "捣成的清橄榄油", en: "Pure beaten olive oil" }
+    answer: 2
+    explain: { zh: "出埃及记 27:20 说，要吩咐以色列人把那为点灯捣成的清橄榄油拿来，使灯常常点着。会幕里的灯从晚上到早晨不熄。", en: "Exodus 27:20: command the Israelites to bring pure olive oil beaten for the light, to keep the lamp burning continually. The tabernacle lamp burned from evening to morning." }
   - q: { zh: "耶稣说人点了灯，要放在哪里？", en: "Where did Jesus say a lit lamp is put?" }
     options:
-      - { zh: "灯台上", en: "On a stand" }
-      - { zh: "斗底下", en: "Under a basket" }
-      - { zh: "床底下", en: "Under a bed" }
+      - { zh: "灯台上", en: "On a lampstand" }
+      - { zh: "窗台上", en: "On a windowsill" }
+      - { zh: "门口", en: "By the door" }
     answer: 0
-    explain: { zh: "见马太福音 5:15 和马可福音 4:21。", en: "See Matthew 5:15 and Mark 4:21." }
+    explain: { zh: "耶稣说：“人点灯，不放在斗底下，是放在灯台上，就照亮一家的人”，接着说：“你们的光也当这样照在人前”（太 5:15-16）。", en: "Jesus said a lit lamp goes on a stand, where it shines to all in the house, and not under a measuring basket; “Even so, let your light shine before men” (Matthew 5:15-16)." }
 ---
 
 ## 会幕里的灯 | The lamp in the tabernacle

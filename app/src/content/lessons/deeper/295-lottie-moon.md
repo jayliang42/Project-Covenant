@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "1885 年，洛蒂·穆恩搬到了哪里？", en: "Where did Lottie Moon move in 1885?" }
     options:
-      - { zh: "山东平度的乡间", en: "Rural Pingdu in Shandong" }
-      - { zh: "上海", en: "Shanghai" }
-      - { zh: "回到美国", en: "Back to the United States" }
+      - { zh: "山东平度的乡间", en: "Rural Pingdu, Shandong" }
+      - { zh: "山东烟台的港口", en: "The port of Yantai, Shandong" }
+      - { zh: "江苏南京的城里", en: "The city of Nanjing" }
     answer: 0
     explain: { zh: "她离开登州，独自到平度乡间生活和传福音。", en: "She left Dengzhou and went alone to live and share the gospel in rural Pingdu." }
   - q: { zh: "1888 年，她的呼吁推动了什么？", en: "What did her appeals help bring about in 1888?" }

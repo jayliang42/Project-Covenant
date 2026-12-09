@@ -37,18 +37,18 @@ reflect:
 check:
   - q: { zh: "1738 年 5 月 24 日，卫斯理在聚会上听人读什么的时候“心里异样地温暖”？", en: "On 24 May 1738, what was being read when Wesley felt his heart “strangely warmed”?" }
     options:
-      - { zh: "路德为罗马书写的序言", en: "Luther's preface to the Epistle to the Romans" }
-      - { zh: "《天路历程》", en: "The Pilgrim's Progress" }
-      - { zh: "一封宣教士的来信", en: "A missionary's letter" }
+      - { zh: "路德为罗马书写的序言", en: "Luther's preface to Romans" }
+      - { zh: "加尔文《基督教要义》的一章", en: "A chapter of Calvin's Institutes" }
+      - { zh: "班扬《天路历程》的开头", en: "The opening of Bunyan's Pilgrim's Progress" }
     answer: 0
-    explain: { zh: "见本课“奥德斯门街”一段。", en: "See the section on Aldersgate Street." }
+    explain: { zh: "1738 年 5 月 24 日晚上，卫斯理勉强去了伦敦奥德斯门街的一个聚会，有人在读路德为罗马书写的序言。他在日记里说，大约八点三刻，他觉得“心里异样地温暖”，确信基督已经除去了他的罪。", en: "On the evening of May 24, 1738, Wesley went reluctantly to a meeting in Aldersgate Street, London, where someone was reading Luther's preface to Romans. About a quarter before nine, he wrote, he felt his heart “strangely warmed” and trusted Christ alone for salvation." }
   - q: { zh: "卫斯理一生有没有离开英国圣公会？", en: "Did Wesley ever leave the Church of England?" }
     options:
-      - { zh: "没有，他到去世都是圣公会的牧师", en: "No, he remained an Anglican until his death" }
-      - { zh: "有，他很早就离开了", en: "Yes, he left early in life" }
-      - { zh: "他后来成了天主教的神父", en: "He later became a Catholic priest" }
-    answer: 0
-    explain: { zh: "见本课“没有离开圣公会”一段。", en: "See the section on not leaving the Church of England." }
+      - { zh: "有，他晚年加入了摩拉维亚弟兄会", en: "Yes, he joined the Moravians late in life" }
+      - { zh: "没有，他到去世都是圣公会牧师", en: "No, he died an Anglican clergyman" }
+      - { zh: "有，1784 年正式离开", en: "Yes, he left formally in 1784" }
+    answer: 1
+    explain: { zh: "卫斯理一生都是英国圣公会的牧师，他希望循道运动在圣公会里面推动更新。1784 年他为美国按立传道人，这一步让分离更难避免，但循道会正式成为独立宗派是在他 1791 年去世以后。", en: "Wesley remained an Anglican priest all his life, hoping Methodism would renew the Church of England. His 1784 ordinations for America made separation hard to avoid, but Methodism became a separate denomination only after his death in 1791." }
 ---
 
 ## 牧师家里的孩子 | A child of the rectory

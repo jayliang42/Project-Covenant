@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "禧年在哪一天吹角，宣告自由？", en: "On which day was the trumpet sounded to proclaim the jubilee?" }
     options:
-      - { zh: "七月初十日，赎罪日", en: "The tenth day of the seventh month, the Day of Atonement" }
-      - { zh: "逾越节", en: "Passover" }
-      - { zh: "每个安息日", en: "Every Sabbath" }
-    answer: 0
-    explain: { zh: "见利未记 25:9-10。", en: "See Leviticus 25:9-10." }
+      - { zh: "正月十四日，逾越节", en: "The fourteenth of the first month, Passover" }
+      - { zh: "七月十五日，住棚节", en: "The fifteenth of the seventh month, Booths" }
+      - { zh: "七月初十日，赎罪日", en: "The tenth of the seventh month, the Day of Atonement" }
+    answer: 2
+    explain: { zh: "利未记 25:9-10 说，第五十年的七月初十日，就是赎罪日，要在遍地发出角声，宣告自由，各人要归自己的产业。赎罪以后宣告自由，次序值得留意。", en: "Leviticus 25:9-10: in the fiftieth year, on the tenth day of the seventh month, the Day of Atonement, the trumpet sounds throughout the land proclaiming liberty, and each returns to his property. Liberty is proclaimed after atonement." }
   - q: { zh: "保罗说，号筒末次吹响的时候会发生什么？", en: "According to Paul, what happens at the last trumpet?" }
     options:
-      - { zh: "死人要复活成为不朽坏的，我们也要改变", en: "The dead will be raised incorruptible, and we will be changed" }
-      - { zh: "城墙要倒塌", en: "City walls will fall" }
-      - { zh: "百姓要出去打仗", en: "The people will go to war" }
-    answer: 0
-    explain: { zh: "见哥林多前书 15:52，也参帖撒罗尼迦前书 4:16。", en: "See 1 Corinthians 15:52, and compare 1 Thessalonians 4:16." }
+      - { zh: "耶路撒冷的城墙要倒塌", en: "Jerusalem's walls fall" }
+      - { zh: "圣殿要重新建造", en: "The temple is rebuilt" }
+      - { zh: "死人复活成为不朽坏的，我们也要改变", en: "The dead are raised imperishable, and we are changed" }
+    answer: 2
+    explain: { zh: "保罗说：“就在一霎时，眨眼之间，号筒末次吹响的时候……死人要复活成为不朽坏的，我们也要改变”（林前 15:52）。帖撒罗尼迦前书 4:16 也说主必从天降临，有神的号吹响。", en: "Paul wrote, in a moment, in the twinkling of an eye, at the last trumpet, the dead will be raised incorruptible, and we will be changed (1 Corinthians 15:52). 1 Thessalonians 4:16 also says the Lord will descend with the trumpet of God." }
 ---
 
 ## 角和号 | Horn and trumpet

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神怎样使亚当成为有灵的活人？", en: "How did God make Adam a living soul?" }
     options:
-      - { zh: "将生气吹在他鼻孔里", en: "He breathed the breath of life into his nostrils" }
-      - { zh: "用水洗他", en: "He washed him with water" }
-      - { zh: "给他吃生命树的果子", en: "He fed him from the tree of life" }
-    answer: 0
-    explain: { zh: "见创世记 2:7。", en: "See Genesis 2:7." }
+      - { zh: "让他吃生命树的果子", en: "Let him eat from the tree of life" }
+      - { zh: "将生气吹在他鼻孔里", en: "Breathed the breath of life into his nostrils" }
+      - { zh: "用河水为他洗净", en: "Washed him in the river" }
+    answer: 1
+    explain: { zh: "创世记 2:7 说：“耶和华神用地上的尘土造人，将生气吹在他鼻孔里，他就成了有灵的活人。”人是尘土，也带着神的气息。", en: "Genesis 2:7: Yahweh God formed man from the dust of the ground and breathed into his nostrils the breath of life, and man became a living soul. We are dust, and carry God's breath." }
   - q: { zh: "复活的耶稣向门徒吹一口气，说了什么？", en: "What did the risen Jesus say when he breathed on his disciples?" }
     options:
+      - { zh: "你们要往普天下去", en: "Go into all the world" }
       - { zh: "你们受圣灵", en: "Receive the Holy Spirit" }
-      - { zh: "你们回家去吧", en: "Go home" }
-      - { zh: "你们要守安息日", en: "Keep the Sabbath" }
-    answer: 0
-    explain: { zh: "见约翰福音 20:22。", en: "See John 20:22." }
+      - { zh: "愿你们平安", en: "Peace be to you" }
+    answer: 1
+    explain: { zh: "复活的耶稣向门徒吹一口气，说：“你们受圣灵”（约 20:22）。这和创世记 2:7 神把生气吹进亚当鼻孔里相呼应，新的创造开始了。“愿你们平安”是他稍早对门徒的问安（20:19, 21）。", en: "The risen Jesus breathed on the disciples and said, “Receive the Holy Spirit!” (John 20:22), echoing God breathing life into Adam in Genesis 2:7: a new creation begins. “Peace be to you” was his greeting just before (20:19, 21)." }
 ---
 
 ## 生气吹进鼻孔 | The breath of life

@@ -41,9 +41,9 @@ reflect:
 check:
   - q: { zh: "路德从哪一节经文明白了因信称义？", en: "From which verse did Luther come to understand justification by faith?" }
     options:
-      - { zh: "罗马书 1:17，“义人必因信得生”", en: "Romans 1:17, “the righteous shall live by faith”" }
-      - { zh: "创世记 1:1", en: "Genesis 1:1" }
-      - { zh: "约翰福音 11:35", en: "John 11:35" }
+      - { zh: "罗马书 1:17", en: "Romans 1:17" }
+      - { zh: "加拉太书 2:16", en: "Galatians 2:16" }
+      - { zh: "以弗所书 2:8", en: "Ephesians 2:8" }
     answer: 0
     explain: { zh: "路德晚年自述，他默想罗马书 1 章“义人必因信得生”时明白过来。", en: "In a late account Luther said understanding came as he meditated on “the righteous shall live by faith” in Romans 1." }
   - q: { zh: "1994 年美国福音信义会怎样回应路德攻击犹太人的文字？", en: "How did the Evangelical Lutheran Church in America respond in 1994 to Luther's writings against Jews?" }

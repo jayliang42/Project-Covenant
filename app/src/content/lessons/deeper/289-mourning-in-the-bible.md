@@ -35,11 +35,11 @@ check:
     explain: { zh: "见申命记 34:8。约瑟为父亲雅各哀哭了七天（创 50:10）。", en: "See Deuteronomy 34:8. Joseph mourned seven days for his father Jacob (Genesis 50:10)." }
   - q: { zh: "耶稣到了睚鲁家里，看见了什么？", en: "What did Jesus find when he came to Jairus's house?" }
     options:
-      - { zh: "吹手和许多乱嚷哀哭的人", en: "Flute players and a crowd wailing loudly" }
-      - { zh: "空无一人", en: "No one at all" }
-      - { zh: "一场婚宴", en: "A wedding feast" }
+      - { zh: "吹手和许多乱嚷哀哭的人", en: "Flute players and a noisy, wailing crowd" }
+      - { zh: "睚鲁一个人安静地坐着", en: "Jairus sitting quietly alone" }
+      - { zh: "祭司在为孩子献祭", en: "Priests offering sacrifice for the child" }
     answer: 0
-    explain: { zh: "见马太福音 9:23、马可福音 5:38。", en: "See Matthew 9:23 and Mark 5:38." }
+    explain: { zh: "耶稣到了管会堂的家里，看见有吹手，又有许多人乱嚷（太 9:23；可 5:38）。当时的丧事常雇吹手和哭丧的人。耶稣说孩子不是死了，是睡着了，众人就嗤笑他。", en: "At the synagogue ruler's house Jesus saw flute players and a crowd making a commotion (Matthew 9:23; Mark 5:38). Funerals then often hired musicians and mourners. When Jesus said the girl was asleep, they laughed at him." }
 ---
 
 ## 撕裂衣服 | Tearing clothes

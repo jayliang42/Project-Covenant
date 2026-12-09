@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "耶稣看见门徒拦阻人带小孩子来，有什么反应？", en: "How did Jesus react when the disciples tried to stop people bringing children to him?" }
     options:
-      - { zh: "他恼怒，说让小孩子到他这里来", en: "He was indignant and said to let the children come to him" }
-      - { zh: "他同意门徒的做法", en: "He agreed with the disciples" }
-      - { zh: "他什么也没说", en: "He said nothing" }
-    answer: 0
-    explain: { zh: "见马可福音 10:14。", en: "See Mark 10:14." }
+      - { zh: "他叫父母先回家去", en: "He sent the parents home" }
+      - { zh: "他恼怒，说让小孩子到他这里来", en: "He was indignant and said, let the children come" }
+      - { zh: "他说等讲完道再见孩子", en: "He said he would see them later" }
+    answer: 1
+    explain: { zh: "耶稣看见门徒拦阻，就恼怒，说：“让小孩子到我这里来，不要禁止他们，因为在神国的，正是这样的人”（可 10:14），然后抱着他们，为他们祝福。", en: "Seeing the disciples hinder them, Jesus was indignant and said, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these” (Mark 10:14), then took them in his arms and blessed them." }
   - q: { zh: "如果怀疑有孩子受到伤害，教会应当怎样做？", en: "If a church suspects a child is being harmed, what should it do?" }
     options:
-      - { zh: "按照当地法律，向有关部门报告，并保护孩子", en: "Report it to the proper authorities under local law, and protect the child" }
-      - { zh: "为了教会的名声，私下处理", en: "Handle it privately to protect the church's reputation" }
-      - { zh: "等到确定以后再说", en: "Wait until it is certain before doing anything" }
-    answer: 0
+      - { zh: "先找嫌疑人谈话，再决定", en: "Talk to the suspect first, then decide" }
+      - { zh: "按当地法律向有关部门报告，保护孩子", en: "Report to authorities as the law requires and protect the child" }
+      - { zh: "为了教会的名声，私下处理", en: "Handle it privately for the church's reputation" }
+    answer: 1
     explain: { zh: "保护受害的人比保护名声更重要。圣经说“当保护贫寒和穷乏的人，救他们脱离恶人的手”（诗 82:4）。", en: "Protecting those who are harmed matters more than protecting a reputation. Scripture says, “Rescue the weak and needy. Deliver them out of the hand of the wicked” (Psalm 82:4)." }
 ---
 

@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "劳伦斯弟兄在修道院里主要做什么工作？", en: "What work did Brother Lawrence mainly do in the monastery?" }
     options:
-      - { zh: "厨房的工作，后来修补鞋子", en: "Kitchen work, and later mending sandals" }
-      - { zh: "当院长", en: "Serving as prior" }
-      - { zh: "翻译圣经", en: "Translating the Bible" }
-    answer: 0
+      - { zh: "修道院花园的园丁", en: "Gardening for the monastery" }
+      - { zh: "厨房的工作，后来修补鞋子", en: "Kitchen work, later mending sandals" }
+      - { zh: "修道院的图书管理", en: "Running the monastery library" }
+    answer: 1
     explain: { zh: "他是一位平信徒修士，主要在厨房工作；后来腿疾加重，改做修鞋的活。", en: "He was a lay brother who worked mainly in the kitchen; when his leg grew worse, he was given sandal repair." }
   - q: { zh: "《与神同在》这本书是怎样来的？", en: "How did The Practice of the Presence of God come about?" }
     options:
-      - { zh: "他去世后，别人把他的谈话和书信整理出版", en: "After his death, others gathered and published his conversations and letters" }
-      - { zh: "他年轻时写的自传", en: "It was an autobiography he wrote as a young man" }
-      - { zh: "修道院的规章", en: "It was the monastery's rule" }
-    answer: 0
+      - { zh: "他为初入会的修士写的手册", en: "A manual he wrote for novices" }
+      - { zh: "他去世后，别人整理他的谈话和书信", en: "Others compiled his conversations and letters after his death" }
+      - { zh: "他晚年口述给院长的自传", en: "An autobiography dictated in old age" }
+    answer: 1
     explain: { zh: "据记载，神父约瑟夫·德博福尔把他的谈话记录下来并整理成书。", en: "According to the records, Abbé Joseph de Beaufort recorded and compiled his conversations." }
 ---
 

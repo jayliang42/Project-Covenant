@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "该亚法在公会里说了什么？", en: "What did Caiaphas say in the council?" }
     options:
-      - { zh: "一个人替百姓死，免得通国灭亡，就是你们的益处", en: "It is advantageous that one man should die for the people and the whole nation not perish" }
-      - { zh: "我们应当先听耶稣的口供", en: "We should first hear Jesus' own account" }
-      - { zh: "我们不要管这些人", en: "Leave these men alone" }
-    answer: 0
-    explain: { zh: "见约翰福音 11:49-50。", en: "See John 11:49-50." }
+      - { zh: "我们应当先听他自己的话", en: "We should hear him first" }
+      - { zh: "我们要请罗马人来处理", en: "We should let Rome handle it" }
+      - { zh: "一个人替百姓死，免得通国灭亡", en: "Better one man die than the whole nation perish" }
+    answer: 2
+    explain: { zh: "大祭司该亚法说：“一个人替百姓死，免得通国灭亡，就是你们的益处。”约翰说他这话不是出于自己，是预言耶稣将要替这一国死（约 11:49-52）。他出于政治算计，却说出了福音的真理。", en: "High priest Caiaphas said it was better that one man die for the people than the whole nation perish. John adds that he spoke this as high priest, prophesying that Jesus would die for the nation (John 11:49-52). Speaking from political calculation, he voiced a gospel truth." }
   - q: { zh: "迦玛列劝公会怎样对待使徒？", en: "What did Gamaliel advise the council to do with the apostles?" }
     options:
-      - { zh: "不要管他们，若是出于神，就不能败坏", en: "Leave them alone; if their work is of God, it cannot be overthrown" }
-      - { zh: "马上把他们处死", en: "Put them to death at once" }
-      - { zh: "把他们赶出耶路撒冷", en: "Drive them out of Jerusalem" }
-    answer: 0
-    explain: { zh: "见使徒行传 5:34-39。", en: "See Acts 5:34-39." }
+      - { zh: "把他们交给罗马巡抚审判", en: "Hand them to the Roman governor" }
+      - { zh: "先鞭打他们，再放走", en: "Flog them, then release them" }
+      - { zh: "不要管他们，若出于神就不能败坏", en: "Leave them alone; if from God, it cannot be overthrown" }
+    answer: 2
+    explain: { zh: "法利赛人迦玛列劝公会：这些人所谋所行的，若是出于人，必要败坏；若是出于神，你们不能败坏他们，恐怕倒是攻击神了（徒 5:38-39）。公会听了，但仍然打了使徒才放走他们（5:40）。", en: "The Pharisee Gamaliel advised that if this work was of men it would fail, but if of God they could not overthrow it, and might be found fighting God (Acts 5:38-39). The council agreed, though they still beat the apostles before releasing them (5:40)." }
 ---
 
 ## 公会是什么 | What the council was

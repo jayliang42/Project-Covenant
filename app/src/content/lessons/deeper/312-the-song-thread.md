@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以色列人过了红海以后，摩西和米利暗做了什么？", en: "What did Moses and Miriam do after Israel crossed the Red Sea?" }
     options:
-      - { zh: "向耶和华唱歌", en: "They sang to Yahweh" }
-      - { zh: "立刻回埃及", en: "They went back to Egypt at once" }
-      - { zh: "建了一座城", en: "They built a city" }
-    answer: 0
-    explain: { zh: "见出埃及记 15:1、20-21。", en: "See Exodus 15:1, 20-21." }
+      - { zh: "分配埃及人的财物", en: "Divided Egypt's spoils" }
+      - { zh: "向耶和华唱歌", en: "Sang to Yahweh" }
+      - { zh: "在海边筑坛献祭", en: "Built an altar and sacrificed" }
+    answer: 1
+    explain: { zh: "过了红海，“摩西和以色列人向耶和华唱歌”（出 15:1），米利暗拿着鼓带领妇女应声唱和（15:20-21）。这是圣经里最早的诗歌之一。", en: "After the crossing, “Moses and the children of Israel sang this song to Yahweh” (Exodus 15:1), and Miriam led the women with tambourines (15:20-21). It is among the oldest songs in Scripture." }
   - q: { zh: "启示录 15 章里，得胜的人唱什么歌？", en: "In Revelation 15, what song do the victors sing?" }
     options:
+      - { zh: "大卫的歌和锡安的歌", en: "The song of David and the song of Zion" }
+      - { zh: "天使的歌和长老的歌", en: "The song of angels and of elders" }
       - { zh: "摩西的歌和羔羊的歌", en: "The song of Moses and the song of the Lamb" }
-      - { zh: "巴比伦的歌", en: "The song of Babylon" }
-      - { zh: "他们没有唱歌", en: "They do not sing" }
-    answer: 0
-    explain: { zh: "见启示录 15:3。", en: "See Revelation 15:3." }
+    answer: 2
+    explain: { zh: "启示录 15:3 说，胜了兽的人站在玻璃海上，“唱神仆人摩西的歌和羔羊的歌”。出埃及的拯救和羔羊的救赎放在一起，同一位神施行两次拯救。", en: "Revelation 15:3: those victorious over the beast stand by the sea of glass singing the song of Moses and the song of the Lamb. The Exodus and the Lamb's redemption are joined as the work of one saving God." }
 ---
 
 ## 海边的歌 | The song by the sea

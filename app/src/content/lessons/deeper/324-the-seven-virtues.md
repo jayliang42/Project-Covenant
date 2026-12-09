@@ -31,18 +31,18 @@ reflect:
 check:
   - q: { zh: "“枢德”的“枢”是什么意思？", en: "What does “cardinal” in “cardinal virtues” mean?" }
     options:
-      - { zh: "门轴，别的品格都依靠它们转动", en: "A hinge, on which other qualities turn" }
-      - { zh: "红色", en: "The colour red" }
-      - { zh: "教会的官职", en: "A church office" }
-    answer: 0
-    explain: { zh: "见本课“清单的来历”一段。", en: "See the section on where the list came from." }
+      - { zh: "钥匙，打开天国的门", en: "A key to the Kingdom" }
+      - { zh: "门轴，别的品格靠它们转动", en: "A hinge on which other virtues turn" }
+      - { zh: "基石，教会建在其上", en: "A cornerstone of the church" }
+    answer: 1
+    explain: { zh: "“枢德”的“枢”是门轴的意思，拉丁文 cardo 也是“门轴”。智慧、公义、勇敢、节制被称为四枢德，意思是其他品格都靠它们转动。这个说法来自希腊哲学，后来被安波罗修、奥古斯丁等教父吸收。", en: "“Cardinal” comes from the Latin cardo, “hinge.” Prudence, justice, courage and temperance are called cardinal virtues because others turn on them. The idea came from Greek philosophy and was taken up by Ambrose, Augustine and others." }
   - q: { zh: "信、望、爱三样里，保罗说哪一样最大？", en: "Of faith, hope, and love, which did Paul call the greatest?" }
     options:
-      - { zh: "爱", en: "Love" }
       - { zh: "信", en: "Faith" }
       - { zh: "望", en: "Hope" }
-    answer: 0
-    explain: { zh: "见哥林多前书 13:13。", en: "See 1 Corinthians 13:13." }
+      - { zh: "爱", en: "Love" }
+    answer: 2
+    explain: { zh: "保罗说：“如今常存的有信，有望，有爱这三样，其中最大的是爱”（林前 13:13）。信和望将来会被看见所取代，爱却永远长存。", en: "Paul wrote that faith, hope and love remain, and “The greatest of these is love” (1 Corinthians 13:13). Faith and hope will one day give way to sight; love lasts forever." }
 ---
 
 ## 清单的来历 | Where the list came from

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神把人安置在伊甸园里做什么？", en: "Why did God put the man in the garden of Eden?" }
     options:
-      - { zh: "修理，看守", en: "To cultivate and keep it" }
-      - { zh: "什么都不用做", en: "To do nothing at all" }
-      - { zh: "建造城市", en: "To build a city" }
+      - { zh: "修理，看守", en: "Cultivate and keep it" }
+      - { zh: "给动物起名字", en: "Name the animals" }
+      - { zh: "采摘果子献给神", en: "Gather fruit to offer God" }
     answer: 0
-    explain: { zh: "见创世记 2:15。", en: "See Genesis 2:15." }
+    explain: { zh: "“耶和华神将那人安置在伊甸园，使他修理，看守”（创 2:15）。工作在人犯罪以前就是人生命的一部分。给动物起名是后来的事（2:19-20）。", en: "“Yahweh God took the man, and put him into the garden of Eden to cultivate and keep it” (Genesis 2:15). Work was part of human life before sin. Naming the animals came next (2:19-20)." }
   - q: { zh: "耶稣复活的早晨，马利亚起初以为他是谁？", en: "On resurrection morning, whom did Mary at first think Jesus was?" }
     options:
+      - { zh: "看守的兵丁", en: "A guard" }
       - { zh: "看园的", en: "The gardener" }
-      - { zh: "罗马兵丁", en: "A Roman soldier" }
-      - { zh: "一位天使", en: "An angel" }
-    answer: 0
-    explain: { zh: "见约翰福音 20:15。", en: "See John 20:15." }
+      - { zh: "约瑟的仆人", en: "Joseph's servant" }
+    answer: 1
+    explain: { zh: "马利亚转身看见耶稣，却不知道是耶稣，“以为是看园的”（约 20:15）。直到耶稣叫她的名字“马利亚”，她才认出来。从伊甸园到复活的园子，新的创造开始了。", en: "Mary turned and saw Jesus but did not know him, “supposing him to be the gardener” (John 20:15), until he called her name. From Eden's garden to the resurrection garden, new creation begins." }
 ---
 
 ## 伊甸园 | The garden of Eden

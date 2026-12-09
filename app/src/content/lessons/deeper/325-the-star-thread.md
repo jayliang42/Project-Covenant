@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "神叫亚伯拉罕数算众星，是要应许什么？", en: "When God told Abraham to count the stars, what was he promising?" }
     options:
-      - { zh: "他的后裔要这样多", en: "That his offspring would be that many" }
-      - { zh: "他会成为天文学家", en: "That he would become an astronomer" }
-      - { zh: "他会很快离开迦南", en: "That he would soon leave Canaan" }
+      - { zh: "他的后裔要这样多", en: "His descendants would be as many" }
+      - { zh: "他要在迦南得着土地", en: "He would gain land in Canaan" }
+      - { zh: "他要活到很大的年纪", en: "He would live to a great age" }
     answer: 0
-    explain: { zh: "见创世记 15:5。", en: "See Genesis 15:5." }
+    explain: { zh: "神领亚伯兰到外边，说：“你向天观看，数算众星，能数得过来吗？……你的后裔将要如此”（创 15:5）。亚伯兰信耶和华，耶和华就以此为他的义。", en: "God brought Abram outside and said, “Look now toward the sky, and count the stars,” and then, “So your offspring will be” (Genesis 15:5). Abram believed Yahweh, who counted it to him as righteousness." }
   - q: { zh: "启示录 22:16 里，耶稣称自己是什么星？", en: "In Revelation 22:16, what star does Jesus call himself?" }
     options:
-      - { zh: "明亮的晨星", en: "The Bright and Morning Star" }
-      - { zh: "北极星", en: "The North Star" }
-      - { zh: "流星", en: "A shooting star" }
+      - { zh: "明亮的晨星", en: "The bright morning star" }
+      - { zh: "雅各的星", en: "The star of Jacob" }
+      - { zh: "东方的星", en: "The star in the east" }
     answer: 0
-    explain: { zh: "见启示录 22:16。", en: "See Revelation 22:16." }
+    explain: { zh: "耶稣说：“我是大卫的根，又是他的后裔；我是明亮的晨星”（启 22:16）。晨星在黑夜将尽时出现，预告白天来临。民数记 24:17 说“有星要出于雅各”，常被看作指向弥赛亚。", en: "Jesus said, “I am the root and the offspring of David, the bright and morning star” (Revelation 22:16). The morning star appears as night ends, announcing day. Numbers 24:17's “star out of Jacob” is often read messianically." }
 ---
 
 ## 神造了众星 | God made the stars
