@@ -3,8 +3,8 @@ title:
   zh: "李提摩太：赈灾、办报和一场关于宣教方法的争论"
   en: "Timothy Richard: famine relief, publishing, and a debate over mission methods"
 summary:
-  zh: "李提摩太（Timothy Richard，1845–1919）是威尔士浸信会宣教士，1870 年来到山东。1876–1879 年华北大饥荒期间，他在山东、山西赈灾，后来在上海主持广学会，出版书刊，结交士大夫，也和维新人士往来。他重视寻找各宗教中“寻求真理的人”，并且主张教育和科学，这些做法在当时也受到其他宣教士的质疑。本课介绍他的一生，也介绍这场争论的不同看法。"
-  en: "Timothy Richard (1845–1919) was a Welsh Baptist missionary who arrived in Shandong in 1870. During the North China famine of 1876–1879 he did relief work in Shandong and Shanxi; later, in Shanghai, he led the Christian Literature Society, publishing books and periodicals, building ties with scholar-officials, and meeting with reformers. He emphasized seeking out sincere seekers in other religions and promoted education and science, approaches that other missionaries of his day questioned. This lesson introduces his life and the different views in that debate."
+  zh: "李提摩太在华北大饥荒中赈灾，后来在上海主持广学会、办报，他的宣教方法引起了争论。"
+  en: "Timothy Richard led famine relief in North China, later directed the Christian Literature Society and periodicals in Shanghai, and his mission methods sparked debate."
 unit: history-china
 order: 8
 minutes: 7

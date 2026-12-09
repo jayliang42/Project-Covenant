@@ -3,8 +3,8 @@ title:
   zh: "天主教、东正教和新教：三大传统概览"
   en: "Catholic, Orthodox, and Protestant: an overview of the three great traditions"
 summary:
-  zh: "这个单元介绍各传统在很多问题上的分歧。开始以前，先看全局：基督教有哪几大传统？它们怎样分开的？共同相信什么？主要在哪些地方不同？本课是本单元其他各课的导言。"
-  en: "This unit introduces where the traditions differ on many questions. Before starting, look at the whole picture: What are the main Christian traditions? How did they separate? What do they hold in common? Where do they mainly differ? This lesson introduces the rest of the unit."
+  zh: "天主教、东正教和新教怎样分开，共同相信什么，主要在哪里不同。三大传统的概览。"
+  en: "How Catholicism, Orthodoxy and Protestantism separated, what they share, and where they mainly differ. An overview of the three great traditions."
 unit: church-teaching
 order: 1
 minutes: 9

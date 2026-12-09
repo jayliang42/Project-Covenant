@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：雅各书"
   en: "Book guide: James"
 summary:
-  zh: "《雅各书》很像旧约的箴言：短句多，讲试炼、说话、贫富和行道。它说“信心若没有行为就是死的”，路德因此称它为“稻草的书信”。本课介绍作者的不同看法、书的主题，以及雅各和保罗讲“称义”是否冲突。"
-  en: "James reads much like Proverbs: short sayings on trials, speech, wealth and poverty, and doing the word. It says “faith, if it has no works, is dead,” and Luther therefore called it an “epistle of straw.” This lesson introduces differing views on its author, its themes, and whether James and Paul conflict on justification."
+  zh: "雅各书像箴言，讲试炼、说话、贫富和行道，说没有行为的信心是死的。作者、和保罗的关系，以及路德的评价。"
+  en: "James reads like Proverbs, on trials, speech, wealth and doing the word, and says faith without works is dead. Authorship, its relation to Paul, and Luther's verdict."
 unit: guides-nt
 order: 16
 minutes: 8

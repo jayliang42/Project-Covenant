@@ -3,8 +3,8 @@ title:
   zh: "安息日和主日：基督徒怎样守第四条诫命"
   en: "The Sabbath and the Lord's Day: how Christians keep the fourth commandment"
 summary:
-  zh: "十诫说“当记念安息日，守为圣日”。安息日是星期六，多数基督徒却在星期日聚会。基督徒还要守安息日吗？主日要不要停工休息？本课介绍改革宗、信义宗、天主教、基督复临安息日会等几种看法。"
-  en: "The Ten Commandments say, “Remember the Sabbath day, to keep it holy.” The Sabbath is Saturday, yet most Christians meet on Sunday. Must Christians still keep the Sabbath? Should Sunday be a day of rest? This lesson introduces Reformed, Lutheran, Catholic, Seventh-day Adventist, and other views."
+  zh: "安息日是星期六，多数基督徒却在星期日聚会。基督徒还要守安息日吗？各传统对第四条诫命的理解。"
+  en: "The Sabbath is Saturday, yet most Christians gather on Sunday. Do Christians keep the Sabbath? How traditions understand the fourth commandment."
 unit: ethics
 order: 4
 minutes: 9

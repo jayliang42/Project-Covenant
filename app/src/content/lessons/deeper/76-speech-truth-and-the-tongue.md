@@ -3,8 +3,8 @@ title:
   zh: "说话的伦理：诚实、传闲话和舌头"
   en: "The ethics of speech: truthfulness, gossip, and the tongue"
 summary:
-  zh: "十诫里有一条专讲说话：“不可作假见证陷害人。”雅各说舌头像一点火能点着整片树林。本课讲圣经对诚实、传闲话、恶言的教导，基督教历史上关于“能不能为救人说谎”的争论，以及在网上和群聊里怎样说话。"
-  en: "One of the Ten Commandments is about speech: “You shall not give false testimony against your neighbor.” James says the tongue is like a small fire that can set a whole forest ablaze. This lesson covers what the Bible teaches about truthfulness, gossip, and harsh words, the Christian debate over whether one may lie to save a life, and how to speak online and in group chats."
+  zh: "“不可作假见证”，雅各说舌头像一点火。圣经对诚实、传闲话、恶言的教导，以及日常说话的操练。"
+  en: "“You shall not bear false witness,” and James likens the tongue to a spark. Scripture on truthfulness, gossip and harsh words, and the daily discipline of speech."
 unit: ethics
 order: 8
 minutes: 8

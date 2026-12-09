@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：腓立比书"
   en: "Book guide: Philippians"
 summary:
-  zh: "《腓立比书》是保罗在坐监时写的，却常被称为“喜乐的书信”。本课介绍腓立比城和教会的来历、保罗在哪里坐监的几种看法、2 章的基督颂，以及“我靠着那加给我力量的，凡事都能做”这句话的上下文。"
-  en: "Paul wrote Philippians from prison, yet it is often called “the letter of joy.” This lesson introduces the city and church of Philippi, the views on where Paul was imprisoned, the hymn to Christ in chapter 2, and the context of “I can do all things through Christ, who strengthens me.”"
+  zh: "保罗在监里写的“喜乐的书信”。腓立比教会的来历、保罗在哪里坐监的几种看法、第 2 章的基督颂。"
+  en: "Paul's “letter of joy,” written from prison. The founding of the Philippian church, views on where Paul was imprisoned, and the Christ hymn of chapter 2."
 unit: guides-nt
 order: 11
 minutes: 9

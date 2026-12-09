@@ -3,8 +3,8 @@ title:
   zh: "怎样读耶稣的比喻"
   en: "How to read Jesus' parables"
 summary:
-  zh: "耶稣常用比喻讲道。教会历史上，比喻曾被读成层层寓意，后来又有学者说每个比喻只有一个要点。本课介绍这段读法的历史，以及几个实用的问题：耶稣对谁讲的？听的人会怎样反应？故事的转折在哪里？"
-  en: "Jesus often taught in parables. In church history, parables were once read as layered allegories; later some scholars said each parable makes only one point. This lesson introduces that history and some practical questions: To whom was Jesus speaking? How would the hearers react? Where is the twist in the story?"
+  zh: "比喻曾被读成层层寓意，后来有人说每个比喻只有一个要点。读比喻的历史和几个实用的问题。"
+  en: "Parables were once read as layered allegories, later as having a single point. The history of interpretation and some practical questions for reading them."
 unit: how-to-read
 order: 8
 minutes: 8

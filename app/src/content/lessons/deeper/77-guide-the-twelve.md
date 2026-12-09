@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：十二小先知书"
   en: "Book guide: the Twelve Minor Prophets"
 summary:
-  zh: "从何西阿书到玛拉基书的十二卷书，在希伯来圣经里合成一卷，称为“十二先知书”。它们篇幅短，跨越亚述、巴比伦、波斯三个时代。本课介绍这十二卷书的时代背景、每卷书的重点，以及新约怎样引用它们。"
-  en: "The twelve books from Hosea to Malachi form a single book in the Hebrew Bible, called “The Twelve.” They are short, and they span the Assyrian, Babylonian, and Persian eras. This lesson introduces their historical settings, the main point of each book, and how the New Testament uses them."
+  zh: "从何西阿书到玛拉基书的十二卷书，在希伯来圣经里合成一卷，跨越亚述、巴比伦、波斯三个时代。它们的顺序和主题。"
+  en: "The twelve books from Hosea to Malachi form one book in the Hebrew Bible, spanning the Assyrian, Babylonian and Persian eras. Their order and themes."
 unit: guides-ot
 order: 22
 minutes: 10

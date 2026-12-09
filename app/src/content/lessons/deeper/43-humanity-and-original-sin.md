@@ -3,8 +3,8 @@ title:
   zh: "人是什么：神的形象、堕落和原罪"
   en: "What is a human being? God's image, the fall, and original sin"
 summary:
-  zh: "圣经说人是照神的形象造的，又说罪从亚当进入世界。亚当的罪怎样影响他的后代？奥古斯丁和伯拉纠曾为此激烈争论；今天天主教、东正教和改革宗的说法仍有分别。本课把这些看法并排介绍。"
-  en: "The Bible says humans are made in God's image, and that sin entered the world through Adam. How does Adam's sin affect his descendants? Augustine and Pelagius fought hard over this, and Catholic, Orthodox, and Reformed teaching still differ today. This lesson sets these views side by side."
+  zh: "人照神的形象被造，罪从亚当进入世界。亚当的罪怎样影响后代？奥古斯丁和伯拉纠的争论，以及今天各传统的看法。"
+  en: "Humans bear God's image, and sin entered through Adam. How does Adam's sin affect his descendants? The debate between Augustine and Pelagius, and today's traditions."
 unit: doctrine-salvation
 order: 1
 minutes: 9

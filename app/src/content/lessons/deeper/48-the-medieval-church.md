@@ -3,8 +3,8 @@ title:
   zh: "中世纪的教会：修道院、托钵修会和经院神学"
   en: "The medieval church: monasteries, friars, and scholastic theology"
 summary:
-  zh: "从罗马帝国西部衰落到宗教改革，大约一千年。这段时间里，修道院保存了圣经抄本和学问，方济各提倡甘心贫穷，阿奎那把信仰和理性连在一起，胡斯等人已经开始呼吁改革。本课介绍这段常被忽略的历史，也不回避其中的问题。"
-  en: "About a thousand years lie between the decline of the Western Roman Empire and the Reformation. In this period monasteries preserved biblical manuscripts and learning, Francis of Assisi embraced voluntary poverty, Aquinas joined faith and reason, and figures such as Hus were already calling for reform. This lesson introduces this often-neglected history without passing over its problems."
+  zh: "从罗马帝国西部衰落到宗教改革的一千年：修道院保存抄本和学问，方济各提倡甘心贫穷，阿奎那连起信仰和理性。"
+  en: "A thousand years from Rome's western decline to the Reformation: monasteries preserved texts and learning, Francis embraced poverty, and Aquinas joined faith and reason."
 unit: history-reformation
 order: 2
 minutes: 9

@@ -3,8 +3,8 @@ title:
   zh: "柏格理：为苗族同胞创制文字的宣教士"
   en: "Samuel Pollard: the missionary who devised a script for the A-Hmao"
 summary:
-  zh: "柏格理（Samuel Pollard，1864–1915）是英国宣教士，1888 年来到云南，后来在昭通一带工作。1905 年起，他在说 A-Hmao 语的苗族同胞中传福音，并和当地助手一起创制了一种拼音文字，后来人们称它为“柏格理文字”。1915 年他在贵州威宁因伤寒去世。1936 年，用这种文字翻译的新约出版。"
-  en: "Samuel Pollard (1864–1915) was a British missionary who came to Yunnan in 1888 and later worked around Zhaotong. From 1905 he shared the gospel among the A-Hmao people and, with local helpers, devised a script that came to be known as the Pollard script. He died of typhoid in Weining, Guizhou, in 1915. In 1936 a New Testament translated into this script was published."
+  zh: "英国宣教士柏格理在云南昭通一带服事，和当地助手一起为苗族同胞创制文字，翻译圣经，办学校。"
+  en: "The British missionary Samuel Pollard served around Zhaotong in Yunnan and, with local helpers, created a script for the A-Hmao people, translated Scripture and opened schools."
 unit: history-china
 order: 12
 minutes: 6

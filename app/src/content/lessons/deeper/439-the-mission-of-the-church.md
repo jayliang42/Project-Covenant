@@ -3,8 +3,8 @@ title:
   zh: "教会的使命：敬拜、作门徒、作见证和服事"
   en: "The mission of the church: worship, discipleship, witness, and service"
 summary:
-  zh: "教会为什么存在？耶稣复活以后吩咐门徒：“你们要去，使万民作我的门徒。”他升天以前又说：“你们……要在耶路撒冷……直到地极，作我的见证。”彼得说，信徒是“有君尊的祭司”，要“宣扬那召你们出黑暗入奇妙光明者的美德”。本课看圣经怎样讲教会的使命，以及基督徒对传福音和社会关怀怎样配合的不同强调。"
-  en: "Why does the church exist? After his resurrection Jesus told his disciples, “Go and make disciples of all nations.” Before his ascension he said, “You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.” Peter says believers are “a royal priesthood” who are to “proclaim the excellence of him who called you out of darkness into his marvelous light.” This lesson looks at how Scripture describes the church's mission, and at the different emphases Christians place on how evangelism and social care fit together."
+  zh: "教会为什么存在？敬拜神、使人作门徒、作见证、服事邻舍。大使命和各传统对教会使命的不同侧重。"
+  en: "Why does the church exist? To worship, make disciples, bear witness and serve neighbors. The Great Commission and how traditions weight the church's mission."
 unit: doctrine-salvation
 order: 15
 minutes: 8

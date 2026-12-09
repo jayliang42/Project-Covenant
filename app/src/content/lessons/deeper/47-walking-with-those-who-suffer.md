@@ -3,8 +3,8 @@ title:
   zh: "陪伴受苦的人：探访、倾听和关怀"
   en: "Walking with those who suffer: visiting, listening, and care"
 summary:
-  zh: "教会里总有人生病、失去亲人、失业或经历别的难处。约伯的朋友开始做得很好，后来说错了话。本课讲怎样探访和陪伴受苦的人，哪些话最好不说，以及什么时候需要请专业的人帮助。"
-  en: "In every church someone is ill, bereaved, out of work, or going through some other hardship. Job's friends began well and then said the wrong things. This lesson covers how to visit and stay with people who suffer, what is better left unsaid, and when to bring in professional help."
+  zh: "约伯的朋友开始做得好，后来说错了话。怎样探访和陪伴生病、失去亲人或遇到难处的人，哪些话最好不说。"
+  en: "Job's friends began well, then spoke wrongly. How to visit and walk with people who are ill, grieving or struggling, and what is better left unsaid."
 unit: leading
 order: 4
 minutes: 8

@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：马太福音"
   en: "Book guide: Matthew"
 summary:
-  zh: "《马太福音》是新约的第一卷书，也是和旧约连接最紧密的一卷福音书。它用家谱开头，多次说某件事“是要应验”先知的话，又把耶稣的教训编成五大段讲论。本课介绍作者和年代的看法、全书的结构和主题，以及读这卷书的方法。"
-  en: "Matthew is the first book of the New Testament and the Gospel most closely tied to the Old Testament. It opens with a genealogy, repeatedly says events happened “that it might be fulfilled” what the prophets said, and gathers Jesus' teaching into five great discourses. This lesson introduces views on its author and date, its structure and themes, and ways to read it."
+  zh: "马太福音和旧约连接最紧，用家谱开头，常说“是要应验”，又把耶稣的教训编成五大段。作者、结构和读法。"
+  en: "Matthew is the Gospel most tied to the Old Testament: it opens with a genealogy, keeps noting fulfillment, and gathers Jesus' teaching into five discourses. Authorship, structure and reading."
 unit: guides-nt
 order: 1
 minutes: 9

@@ -3,8 +3,8 @@ title:
   zh: "战争、暴力与和平：正义战争论和和平主义"
   en: "War, violence, and peace: just war and pacifism"
 summary:
-  zh: "耶稣说“要爱你们的仇敌”，保罗又说执政的“不是空空地佩剑”。基督徒可以当兵、参战吗？教会历史上主要有两种回答：正义战争论和和平主义。本课介绍两种立场的经文根据、主要条件和代表教会。"
-  en: "Jesus says, “love your enemies,” and Paul says the ruler “doesn't bear the sword in vain.” May Christians serve as soldiers and fight in war? Church history gives two main answers: just war and pacifism. This lesson introduces the biblical grounds, main conditions, and representative churches of each."
+  zh: "耶稣说要爱仇敌，保罗说执政的不是空空佩剑。基督徒可以参战吗？正义战争论和和平主义两种回答。"
+  en: "Jesus says to love enemies, and Paul says rulers do not bear the sword in vain. May Christians fight in war? Just war theory and pacifism."
 unit: ethics
 order: 5
 minutes: 9

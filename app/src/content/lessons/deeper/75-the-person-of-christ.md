@@ -3,8 +3,8 @@ title:
   zh: "耶稣是谁：真神，也是真人"
   en: "Who is Jesus? Truly God and truly human"
 summary:
-  zh: "新约既说耶稣会累、会哭，也说“道就是神”。早期教会为了说清楚这两方面，争论了几百年，在主后 451 年的迦克墩会议上写下了一段定义。本课介绍新约的根据、几种被拒绝的说法、迦克墩定义说了什么，以及这对信徒有什么意义。"
-  en: "The New Testament says Jesus grew tired and wept, and it also says “the Word was God.” To express both, the early church debated for centuries and set down a definition at the Council of Chalcedon in AD 451. This lesson covers the New Testament basis, several views the church rejected, what the Chalcedonian Definition says, and why it matters to believers."
+  zh: "新约说耶稣会累会哭，也说“道就是神”。早期教会争论几百年，在迦克墩会议写下定义。耶稣是真神，也是真人。"
+  en: "The New Testament says Jesus grew tired and wept, and also that the Word was God. After centuries of debate the church defined this at Chalcedon: fully God and fully human."
 unit: doctrine-salvation
 order: 2
 minutes: 9

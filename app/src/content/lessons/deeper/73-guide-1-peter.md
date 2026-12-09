@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：彼得前书"
   en: "Book guide: 1 Peter"
 summary:
-  zh: "《彼得前书》写给小亚细亚五个省份里的信徒，称他们是“客旅”和“寄居的”。他们因为信仰被邻居误解、毁谤。这封信讲活泼的盼望、受苦的意义，以及怎样在不友善的环境里过好的生活。本课介绍作者和年代的看法、信的主题和结构。"
-  en: "1 Peter is written to believers in five provinces of Asia Minor, calling them “foreigners and pilgrims.” Their neighbours misunderstood and slandered them because of their faith. The letter speaks of a living hope, the meaning of suffering, and how to live well in an unfriendly setting. This lesson introduces views on its author and date, its themes, and its structure."
+  zh: "彼得前书写给因信仰被误解、毁谤的“客旅”和“寄居的”，讲活泼的盼望、受苦的意义和在社会中的见证。"
+  en: "First Peter is written to “strangers and foreigners” maligned for their faith, on living hope, the meaning of suffering and witness in society."
 unit: guides-nt
 order: 17
 minutes: 9

@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：约伯记"
   en: "Book guide: Job"
 summary:
-  zh: "约伯是一个“完全正直”的人，却失去了儿女、财产和健康。他的朋友坚持说受苦一定是因为犯罪，约伯不接受，最后神从旋风中对他说话。本课介绍约伯记的结构、成书年代的不同看法，以及这卷书怎样帮助受苦的人。"
-  en: "Job is a “blameless and upright” man who loses his children, property, and health. His friends insist suffering must come from sin; Job refuses to accept it; and at last God speaks to him from the whirlwind. This lesson introduces the book's structure, differing views on its date, and how it helps those who suffer."
+  zh: "义人约伯失去儿女、财产和健康，朋友坚持受苦是因为犯罪，最后神从旋风中说话。约伯记的结构和对苦难的思考。"
+  en: "Righteous Job loses children, wealth and health; his friends insist suffering comes from sin; finally God speaks from the whirlwind. The book's structure and its reflection on suffering."
 unit: guides-ot
 order: 12
 minutes: 9

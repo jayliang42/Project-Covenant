@@ -3,8 +3,8 @@ title:
   zh: "宾惠廉：苏格兰的奋兴布道家和戴德生的老师"
   en: "William Chalmers Burns: the Scottish revival preacher who taught Hudson Taylor"
 summary:
-  zh: "宾惠廉（William Chalmers Burns，1815–1868）是苏格兰长老会牧师的儿子。1839 年，他在父亲的教会讲道时，当地发生了一场复兴。后来他作为英国长老会的宣教士来到中国，在香港、广州、厦门、汕头、福州、北京和牛庄等地传道，把《天路历程》译成厦门话和官话，也写了许多诗歌。他和年轻的戴德生同工，影响了戴德生穿中国衣服的做法。1868 年他在牛庄去世。"
-  en: "William Chalmers Burns (1815–1868) was the son of a Scottish Presbyterian minister. In 1839, while he was preaching in his father's church, a revival broke out there. Later he came to China as a missionary of the English Presbyterian Church, preaching in Hong Kong, Guangzhou, Xiamen, Shantou, Fuzhou, Beijing, and Niuzhuang. He translated The Pilgrim's Progress into the Amoy dialect and into Mandarin, and wrote many hymns. He worked alongside the young Hudson Taylor and adopted Chinese dress after their time together. He died in Niuzhuang in 1868."
+  zh: "苏格兰的宾惠廉在家乡带来一场复兴，后来到中国宣教，穿中国衣服，与戴德生同工并影响了他。"
+  en: "William Burns of Scotland saw revival at home, then went to China as a missionary, adopted Chinese dress, worked with Hudson Taylor and influenced him."
 unit: history-china
 order: 6
 minutes: 7

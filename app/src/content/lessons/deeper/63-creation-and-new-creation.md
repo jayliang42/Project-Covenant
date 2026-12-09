@@ -3,8 +3,8 @@ title:
   zh: "创造和新创造：从伊甸园到新耶路撒冷"
   en: "Creation and new creation: from Eden to the New Jerusalem"
 summary:
-  zh: "圣经从“起初神创造天地”开始，以“新天新地”结束。最后一幕里又出现了生命树和河流，好像回到了伊甸园，但比伊甸园更大。本课沿着创造与新创造这条线读整本圣经，也介绍对“这个世界最后会怎样”的两种理解。"
-  en: "The Bible begins with “In the beginning, God created the heavens and the earth” and ends with “a new heaven and a new earth.” The last scene brings back the tree of life and a river, as though returning to Eden, yet on a greater scale. This lesson follows the theme of creation and new creation through the Bible and introduces two views on what will finally become of this world."
+  zh: "圣经从“起初神创造天地”开始，以新天新地结束，最后又出现生命树和河流。沿着创造和新创造读整本圣经。"
+  en: "Scripture opens with the creation of heaven and earth and ends with a new heaven and earth, where the tree of life and the river reappear. Reading the Bible from creation to new creation."
 unit: whole-bible
 order: 6
 minutes: 8

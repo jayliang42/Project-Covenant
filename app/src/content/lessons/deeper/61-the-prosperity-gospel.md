@@ -3,8 +3,8 @@ title:
   zh: "成功神学：信心会带来健康和财富吗？"
   en: "The prosperity gospel: does faith bring health and wealth?"
 summary:
-  zh: "“只要信心够大、奉献够多，神就一定让你健康富足。”这种教导称为成功神学或“健康财富福音”，在世界各地传播很广。本课介绍它的来历和常用的经文，以及福音派、天主教等各方的批评，和圣经对金钱与受苦的整体教导。"
-  en: "“If your faith is strong enough and you give enough, God will surely make you healthy and rich.” This teaching, called the prosperity gospel or “health and wealth gospel,” has spread widely around the world. This lesson introduces its origins and favourite verses, the criticisms made by evangelicals, Catholics, and others, and the Bible's wider teaching on money and suffering."
+  zh: "“信心够大、奉献够多，神就一定让你健康富足。”成功神学的来历、常用的经文，以及圣经怎样看苦难和财富。"
+  en: "“Enough faith and giving guarantee health and wealth.” Where the prosperity gospel came from, the verses it cites, and what Scripture says about suffering and wealth."
 unit: ethics
 order: 6
 minutes: 9

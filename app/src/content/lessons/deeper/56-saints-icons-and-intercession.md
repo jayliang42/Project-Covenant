@@ -3,8 +3,8 @@ title:
   zh: "圣徒、圣像和代求：各传统的看法"
   en: "Saints, icons, and intercession: how the traditions see them"
 summary:
-  zh: "天主教和东正教的信徒会请已经离世的圣徒为自己代求，东正教的教堂里满是圣像；很多新教教堂却只有一个十字架，甚至什么都没有。本课介绍这些做法的来历、各传统的理由，以及大家都同意的地方。"
-  en: "Catholic and Orthodox believers ask departed saints to pray for them, and Orthodox churches are filled with icons; many Protestant churches have only a cross, or nothing at all. This lesson introduces where these practices come from, each tradition's reasons, and what all agree on."
+  zh: "天主教和东正教请圣徒代求、使用圣像，许多新教教堂只有一个十字架。各传统对圣徒、圣像和代求的看法和理由。"
+  en: "Catholics and Orthodox ask saints to intercede and use icons, while many Protestant churches have only a cross. Each tradition's views and reasons."
 unit: church-teaching
 order: 10
 minutes: 9

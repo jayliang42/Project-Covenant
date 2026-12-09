@@ -3,8 +3,8 @@ title:
   zh: "良心：心里的是非之心，可以信靠到什么程度？"
   en: "Conscience: the inner sense of right and wrong, and how far to trust it"
 summary:
-  zh: "保罗说，没有律法的外邦人，“他们是非之心同作见证”，律法的功用刻在他们心里。圣经很看重良心：保罗说要“常存无亏的良心”，也说有人的良心“如同被热铁烙惯了一般”。良心可能软弱，可能被扭曲，也需要基督的血洗净。本课看圣经怎样讲良心，以及怎样照着良心生活，又让良心受神的话教导。"
-  en: "Paul says that Gentiles without the law show “the work of the law written in their hearts, their conscience testifying with them.” Scripture takes conscience seriously: Paul speaks of “always having a conscience void of offense,” and also of people “branded in their own conscience as with a hot iron.” A conscience can be weak or distorted, and it needs cleansing by the blood of Christ. This lesson looks at what the Bible says about conscience, how to live by it, and how to let it be taught by God's word."
+  zh: "保罗说外邦人有是非之心同作见证，也说要常存无亏的良心，又提醒有人的良心软弱或被烙惯了。良心可以信靠到什么程度。"
+  en: "Paul says Gentiles have consciences that bear witness, urges a clear conscience, and warns of weak or seared consciences. How far conscience can be trusted."
 unit: ethics
 order: 1
 minutes: 7

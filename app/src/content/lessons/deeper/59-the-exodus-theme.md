@@ -3,8 +3,8 @@ title:
   zh: "出埃及：贯穿全本圣经的救赎图画"
   en: "The exodus: a picture of redemption across the whole Bible"
 summary:
-  zh: "出埃及是旧约里最重要的救赎事件。后来的先知用“新的出埃及”来描写神将来的拯救，新约又用逾越节、过红海、旷野的吗哪来讲耶稣和教会。本课沿着这条主线读整本圣经。"
-  en: "The exodus is the central act of redemption in the Old Testament. Later prophets describe God's future salvation as a “new exodus,” and the New Testament uses the Passover, the Red Sea crossing, and the manna in the wilderness to speak of Jesus and the church. This lesson follows that thread through the whole Bible."
+  zh: "出埃及是旧约最重要的救赎事件，先知用新的出埃及描写将来的拯救，新约又用它来讲耶稣和教会。"
+  en: "The exodus is the Old Testament's great rescue; the prophets spoke of a new exodus, and the New Testament uses it to describe Jesus and the church."
 unit: whole-bible
 order: 5
 minutes: 8

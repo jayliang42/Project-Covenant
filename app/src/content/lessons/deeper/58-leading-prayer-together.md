@@ -3,8 +3,8 @@ title:
   zh: "怎样带领大家一起祷告"
   en: "How to lead a group in prayer"
 summary:
-  zh: "很多小组的祷告时间不是冷场，就是变成很长的分享。本课介绍带领集体祷告的几种方法：用经文引导、按主题分段、短句祷告，以及怎样让新来的人也能自在地参与。"
-  en: "In many groups prayer time either falls silent or turns into long sharing. This lesson introduces several ways to lead prayer together: guiding it with Scripture, dividing it by theme, praying in short sentences, and helping newcomers feel at ease taking part."
+  zh: "小组祷告常常冷场或变成长篇分享。用经文引导、按主题分段、短句祷告，以及怎样让新来的人自在。"
+  en: "Group prayer often stalls or turns into long sharing. Guiding by Scripture, praying by topic, short sentence prayers, and helping newcomers feel at ease."
 unit: leading
 order: 6
 minutes: 7

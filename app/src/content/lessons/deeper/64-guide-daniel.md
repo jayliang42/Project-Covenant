@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：但以理书"
   en: "Book guide: Daniel"
 summary:
-  zh: "《但以理书》前半是被掳到巴比伦的但以理和三个朋友在外邦朝廷里忠于神的故事，后半是关于列国和神的国的异象。本课介绍它的结构和两种语言，学者对成书年代的两种主要看法，以及“人子驾云而来”的异象怎样被耶稣引用。"
-  en: "The first half of Daniel tells how Daniel and his three friends, exiled to Babylon, stayed faithful to God at a foreign court; the second half records visions about the nations and the kingdom of God. This lesson introduces its structure and two languages, the two main scholarly views on its date, and how Jesus took up the vision of the Son of Man coming with the clouds."
+  zh: "但以理书前半是在外邦朝廷忠于神的故事，后半是关于列国和神国的异象。它的结构、两种语言，以及对写作年代的不同看法。"
+  en: "Daniel's first half tells of faithfulness in a foreign court, the second of visions about empires and God's kingdom. Its structure, two languages, and views on its date."
 unit: guides-ot
 order: 21
 minutes: 9

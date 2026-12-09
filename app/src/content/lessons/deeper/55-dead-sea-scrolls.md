@@ -3,8 +3,8 @@ title:
   zh: "死海古卷和昆兰：耶稣时代以前的一个犹太群体"
   en: "The Dead Sea Scrolls and Qumran: a Jewish community before Jesus"
 summary:
-  zh: "1947 年在死海边的山洞里发现的古卷，除了圣经抄本，还有一个犹太群体自己的规章、注释和祷文。本课介绍这些古卷是什么，那个群体可能是谁，以及它们怎样帮助我们读懂新约的背景。"
-  en: "The scrolls found in caves by the Dead Sea from 1947 include biblical manuscripts, along with the rules, commentaries, and prayers of a Jewish community. This lesson introduces what the scrolls are, who that community may have been, and how they help us understand the background of the New Testament."
+  zh: "1947 年在死海边山洞里发现的古卷，有圣经抄本，也有一个犹太群体的规章和祷文。它们是什么，对读圣经有什么帮助。"
+  en: "Scrolls found in Dead Sea caves from 1947 include biblical manuscripts and a Jewish community's rules and prayers. What they are, and how they help us read Scripture."
 unit: background
 order: 10
 minutes: 8

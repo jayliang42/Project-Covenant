@@ -3,8 +3,8 @@ title:
   zh: "罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍"
   en: "Early Christians in the Roman Empire: persecution, martyrdom, and love of neighbour"
 summary:
-  zh: "头三百年里，基督徒是少数，常常被怀疑，有时被处死。可是他们照顾穷人和病人，连反对他们的罗马皇帝也承认这一点。本课用当时的文献，看看早期基督徒怎样聚会、怎样受苦、怎样生活。"
-  en: "For three centuries Christians were a minority, often suspected and sometimes executed. Yet they cared for the poor and sick, something even an emperor who opposed them admitted. Using documents from the time, this lesson looks at how the early Christians met, suffered, and lived."
+  zh: "头三百年基督徒是少数，常被怀疑，有时被处死，却照顾穷人和病人，连反对他们的皇帝也承认。从当时的文献看早期基督徒。"
+  en: "For three centuries Christians were a suspected minority, sometimes executed, yet they cared for the poor and sick, as even a hostile emperor admitted. Early Christians in their own sources."
 unit: church-history
 order: 4
 minutes: 9
