@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "诗篇 37:21 说：“恶人借贷而不偿还；义人却恩待人，并且施舍。”借了要还，有余要乐意给，这是诗篇对金钱关系的简单教导。", en: "Psalm 37:21: “The wicked borrow, and don’t pay back, but the righteous give generously.” Repay what you borrow and give freely from what you have: the psalm's simple teaching on money between people." }
 sources:
+  - label: { zh: "阿奎那《神学大全》第二集下部第 78 题：论高利贷（New Advent）", en: "Aquinas, Summa Theologiae II-II, question 78: on usury (New Advent)" }
+    url: "https://www.newadvent.org/summa/3078.htm"
+    kind: primary
+    supports: { zh: "阿奎那认为收利息等于把同一样东西卖两次，本身就不公平", en: "Aquinas argues that charging interest sells the same thing twice and is unjust in itself" }
   - label: { zh: "高利贷与利息的历史（维基百科）", en: "Usury (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Usury"
 ---

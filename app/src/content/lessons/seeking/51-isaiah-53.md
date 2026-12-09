@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "这是中世纪以后犹太解经的主流看法，拉什的注释就是一个例子。", en: "This became the majority Jewish view from the medieval period on; Rashi's commentary is one example." }
 sources:
+  - label: { zh: "游斯丁《与特来弗的对话》第 10–30 章（New Advent）", en: "Justin Martyr, Dialogue with Trypho, chapters 10–30 (New Advent)" }
+    url: "https://newadvent.org/fathers/01282.htm"
+    kind: primary
+    supports: { zh: "第 13 章大段引用以赛亚书 52–54 章，包括“他为我们的过犯受害”", en: "Chapter 13 quotes Isaiah 52–54 at length, including “He was wounded for our transgressions”" }
   - label: { zh: "以赛亚书 53 章（维基百科）", en: "Isaiah 53 (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Isaiah_53"
 ---

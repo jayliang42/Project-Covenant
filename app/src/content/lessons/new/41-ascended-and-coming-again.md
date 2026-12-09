@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "天主教和东正教认为基督释放了在他以前的义人；加尔文把它理解为基督在十字架上所受的痛苦；美国圣公会 1979 年的公祷书改作“降到死人那里”。", en: "Catholics and Orthodox hold that Christ freed the righteous who had died before him; Calvin understood it as Christ's suffering on the cross; the Episcopal Church's 1979 Book of Common Prayer says “descended to the dead.”" }
 sources:
+  - label: { zh: "《天主教教理》：基督降在阴间（梵蒂冈）", en: "Catechism of the Catholic Church: Christ descended into hell (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_5/paragraph_1_christ_descended_into_hell.html"
+    kind: primary
+    supports: { zh: "第 633 条：基督下到死人那里，是要释放在他以前去世的义人", en: "Paragraph 633: Christ descended to free the just who had gone before him" }
   - label: { zh: "基督下到阴间（维基百科）", en: "Harrowing of Hell (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Harrowing_of_Hell"
 ---

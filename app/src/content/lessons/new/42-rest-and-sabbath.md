@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "门徒在安息日掐麦穗，法利赛人指责他们。耶稣说：“安息日是为人设立的，人不是为安息日设立的”（可 2:27）。安息是神给人的礼物。", en: "When the disciples picked grain on the Sabbath and the Pharisees objected, Jesus said, “The Sabbath was made for man, not man for the Sabbath” (Mark 2:27). Rest is God's gift to people." }
 sources:
+  - label: { zh: "《威斯敏斯德信条》论敬拜与安息日（CCEL）", en: "Westminster Confession, of religious worship and the Sabbath day (CCEL)" }
+    url: "https://ccel.org/ccel/anonymous/westminster3.i.xxiii.html"
+    kind: primary
+    supports: { zh: "信条说七日的第一日称为主日，作为基督徒的安息日", en: "The Confession calls the first day of the week the Lord's Day, to be kept as the Christian Sabbath" }
   - label: { zh: "基督教中的安息日（维基百科）", en: "Sabbath in Christianity (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sabbath_in_Christianity"
 ---

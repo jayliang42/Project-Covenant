@@ -53,6 +53,10 @@ further:
     path: Bible_Timeline/Old_Testament_Timeline_Bilingual.md
     why: { zh: "查看出埃及和西奈山立约在时间线上的位置。", en: "See where the exodus and the covenant at Sinai fall on the timeline." }
 sources:
+  - label: { zh: "《马加比一书》第 4 章（WEB 英译，YouVersion）", en: "1 Maccabees 4 (World English Bible, YouVersion)" }
+    url: "https://www.bible.com/bible/206/1MA.4.WEBUS"
+    kind: primary
+    supports: { zh: "4:59：犹大和众人定下每年守八天，纪念重新献坛", en: "4:59: Judas and the people decreed eight days each year to keep the rededication of the altar" }
   - label: { zh: "七七节（维基百科）", en: "Shavuot (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Shavuot"
   - label: { zh: "犹太新年（维基百科）", en: "Rosh Hashanah (Wikipedia)" }

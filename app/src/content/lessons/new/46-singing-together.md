@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "见使徒行传 16:25。“众囚犯也侧耳而听。”", en: "See Acts 16:25. “The prisoners were listening to them.”" }
 sources:
+  - label: { zh: "《奇妙十架》（When I Survey the Wondrous Cross，Hymnary.org）", en: "When I Survey the Wondrous Cross (Hymnary.org)" }
+    url: "https://www.hymnary.org/text/when_i_survey_the_wondrous_cross_watts"
+    kind: reference
+    supports: { zh: "华兹写了 When I Survey the Wondrous Cross，1707 年收在他的《圣诗与灵歌》里", en: "Watts wrote When I Survey the Wondrous Cross, published in his Hymns and Spiritual Songs of 1707" }
   - label: { zh: "以撒·华兹（维基百科）", en: "Isaac Watts (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Isaac_Watts"
   - label: { zh: "查理·卫斯理（维基百科）", en: "Charles Wesley (Wikipedia)" }

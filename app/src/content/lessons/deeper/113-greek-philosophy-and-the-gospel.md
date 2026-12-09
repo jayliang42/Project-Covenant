@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "保罗说“就如你们作诗的，有人说”。学者认为出自亚拉图，也可能和斯多亚派的克里安提斯有关。", en: "Paul says, “As some of your own poets have said.” Scholars trace it to Aratus, possibly also to the Stoic Cleanthes." }
 sources:
+  - label: { zh: "伊壁鸠鲁《致美诺寇的信》（Hicks 英译，MIT 网上古典文献）", en: "Epicurus, Letter to Menoeceus (Hicks translation, MIT Internet Classics Archive)" }
+    url: "https://classics.mit.edu/Epicurus/menoec.html"
+    kind: primary
+    supports: { zh: "伊壁鸠鲁说：死亡对我们来说什么也不是", en: "Epicurus: death is nothing to us" }
   - label: { zh: "亚略巴古讲道（维基百科）", en: "Areopagus sermon (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Areopagus_sermon"
   - label: { zh: "斯多亚主义（维基百科）", en: "Stoicism (Wikipedia)" }

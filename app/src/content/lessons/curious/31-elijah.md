@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "马太福音 17:3 说，摩西和以利亚在山上同耶稣说话。耶稣在十字架上呼喊时，旁边的人以为他在呼叫以利亚（太 27:47），以利亚并没有出现。施洗约翰被说成有“以利亚的心志能力”（路 1:17）。", en: "Matthew 17:3 says Moses and Elijah talked with Jesus on the mountain. At the cross bystanders thought Jesus was calling Elijah (Matthew 27:47), but Elijah did not appear. John the Baptist is said to come in “the spirit and power of Elijah” (Luke 1:17)." }
 sources:
+  - label: { zh: "库尔赫石碑（主前 853 年，网上犹太研究中心）", en: "The Kurkh Stele, 853 BCE (Center for Online Judaic Studies)" }
+    url: "https://cojs.org/?p=6525"
+    kind: primary
+    supports: { zh: "撒缦以色三世的石碑说，联军里有以色列人亚哈的两千辆战车", en: "Shalmaneser III's stele lists 2,000 chariots of Ahab of Israel among the allied forces" }
   - label: { zh: "库尔克石碑（维基百科）", en: "Kurkh Monoliths (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Kurkh_Monoliths"
 ---

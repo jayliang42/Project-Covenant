@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "他在 403 年被罢免和放逐，很快被召回，后来又被流放，407 年死在路上。", en: "He was deposed and banished in 403, quickly recalled, then exiled again, and died on the road in 407." }
 sources:
+  - label: { zh: "帕拉狄乌《金口约翰传对话录》（Moore 英译，tertullian.org）", en: "Palladius, Dialogue on the Life of St John Chrysostom (Moore translation, tertullian.org)" }
+    url: "https://tertullian.org/fathers/palladius_dialogus_02_text.htm"
+    kind: primary
+    supports: { zh: "第 5 章：约翰到山里隐居，在山洞里住了两年，大部分时间不睡觉，研读圣经", en: "Chapter 5: John withdrew to the mountains and lived two years in a cave, mostly without sleep, studying the Scriptures" }
   - label: { zh: "金口约翰（维基百科）", en: "John Chrysostom (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/John_Chrysostom"
 ---

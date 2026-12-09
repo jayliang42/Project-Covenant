@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "他住在伯利恒圣诞教堂附近的修道院，420 年在那里去世。", en: "He lived in a monastery near the Church of the Nativity in Bethlehem and died there in 420." }
 sources:
+  - label: { zh: "耶柔米《四福音书序言》，致教宗达马苏（383，CCEL）", en: "Jerome, Preface to the Four Gospels, addressed to Pope Damasus (383, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/npnf206.vii.ii.viii.html"
+    kind: primary
+    supports: { zh: "耶柔米应达马苏的要求修订旧拉丁文的福音书", en: "Jerome revised the Old Latin Gospels at Damasus' request" }
   - label: { zh: "耶柔米（维基百科）", en: "Jerome (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Jerome"
 ---

@@ -46,6 +46,10 @@ check:
     answer: 2
     explain: { zh: "见提摩太后书 1:5。保罗还说，提摩太“是从小明白圣经”（提后 3:15）。", en: "See 2 Timothy 1:5. Paul also says that Timothy had known the holy Scriptures “from infancy” (2 Timothy 3:15)." }
 sources:
+  - label: { zh: "《家庭敬拜指南》（苏格兰教会，1647，现代文版）", en: "The Directory for Family Worship (Church of Scotland, 1647, modernized)" }
+    url: "https://www.semperreformanda.com/creeds/the-directory-for-family-worship/"
+    kind: primary
+    supports: { zh: "指南要家长带领全家读经、祷告和赞美", en: "The Directory has the head of the household lead the family in Scripture reading, prayer and praise" }
   - label: { zh: "家庭敬拜（维基百科）", en: "Family worship (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Family_worship"
 ---
