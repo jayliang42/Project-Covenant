@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗三次求主挪去身上的刺，主怎样回答？", en: "When Paul begged three times for the thorn to be removed, how did the Lord answer?" }
     options:
+      - { zh: "再求几次就会挪去", en: "Ask more and it will go" }
       - { zh: "我的恩典够你用的", en: "My grace is sufficient for you" }
-      - { zh: "你的信心不够", en: "Your faith is too small" }
-      - { zh: "没有回答", en: "He gave no answer" }
-    answer: 0
-    explain: { zh: "见哥林多后书 12:8-9。", en: "See 2 Corinthians 12:8-9." }
+      - { zh: "你的信心还不够", en: "Your faith is too small" }
+    answer: 1
+    explain: { zh: "保罗三次求主叫那刺离开他。主说，我的恩典够你用的，因为我的能力是在人的软弱上显得完全（林后 12:8-9）。神的回答不一定是我们求的那样。", en: "Paul asked three times for the thorn to leave him. The Lord said his grace was sufficient, for his power is made perfect in weakness (2 Corinthians 12:8-9). God's answer may differ from our request." }
   - q: { zh: "耶稣讲寡妇和官的比喻，是要人怎样？", en: "Why did Jesus tell the parable of the widow and the judge?" }
     options:
-      - { zh: "常常祷告，不可灰心", en: "That they must always pray, and not give up" }
-      - { zh: "祷告一次就够了", en: "That praying once is enough" }
-      - { zh: "不要麻烦神", en: "That they should not bother God" }
+      - { zh: "常常祷告，不可灰心", en: "Always pray and not lose heart" }
+      - { zh: "祷告一次就够了", en: "Praying once is enough" }
+      - { zh: "不要一直麻烦神", en: "Don't bother God" }
     answer: 0
-    explain: { zh: "见路加福音 18:1。", en: "See Luke 18:1." }
+    explain: { zh: "路加福音 18:1 说，耶稣设一个比喻，是要人常常祷告，不可灰心。不义的官尚且因寡妇常来求而为她伸冤，何况爱我们的神（18:6-7）。", en: "Luke 18:1: Jesus told a parable so they would always pray and not lose heart. If an unjust judge granted a persistent widow justice, how much more will the God who loves us (18:6-7)." }
 ---
 
 ## 圣经里也有人问“要到几时” | People in Scripture asked “How long?”

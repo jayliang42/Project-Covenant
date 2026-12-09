@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣在十字架上把母亲托付给谁？", en: "To whom did Jesus entrust his mother from the cross?" }
     options:
-      - { zh: "他所爱的那门徒", en: "The disciple whom he loved" }
-      - { zh: "彼得", en: "Peter" }
       - { zh: "他的弟弟雅各", en: "His brother James" }
-    answer: 0
-    explain: { zh: "见约翰福音 19:26-27。", en: "See John 19:26-27." }
+      - { zh: "他所爱的那门徒", en: "The disciple he loved" }
+      - { zh: "门徒彼得", en: "Peter" }
+    answer: 1
+    explain: { zh: "耶稣在十字架上对母亲说：“看你的儿子”，又对他所爱的门徒说：“看你的母亲”。从此那门徒接她到自己家里（约 19:26-27）。", en: "From the cross Jesus said to his mother, “Woman, behold your son!” and to the beloved disciple, “Behold, your mother!” From then on the disciple took her into his home (John 19:26-27)." }
   - q: { zh: "叶忒罗对摩西说了什么？", en: "What did Jethro say to Moses?" }
     options:
-      - { zh: "这事太重，你独自一人办理不了", en: "The task is too heavy; you cannot do it alone" }
-      - { zh: "你应该做得更多", en: "You should do more" }
-      - { zh: "你可以放弃百姓", en: "You may abandon the people" }
+      - { zh: "这事太重，你独自一人办理不了", en: "This is too heavy for you to do alone" }
+      - { zh: "你应该再多做一些", en: "You should do even more" }
+      - { zh: "你可以把百姓交给别人", en: "You may give up the people" }
     answer: 0
-    explain: { zh: "见出埃及记 18:17-18。", en: "See Exodus 18:17-18." }
+    explain: { zh: "叶忒罗看见摩西从早到晚独自审判百姓，就说：你和这些百姓必都疲惫，因为这事太重，你独自一人办理不了（出 18:17-18），并建议他分担给别人。照顾人的人也需要帮手。", en: "Seeing Moses judging the people alone from morning to evening, Jethro said he and the people would wear out, for the work was too heavy to do alone (Exodus 18:17-18), and advised sharing it. Caregivers need help too." }
 ---
 
 ## 照顾是一份爱 | Caregiving is love

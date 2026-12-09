@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "门徒在客西马尼园睡着的时候，耶稣怎样说？", en: "When the disciples fell asleep in Gethsemane, what did Jesus say?" }
     options:
-      - { zh: "总要警醒祷告，免得入了迷惑", en: "Watch and pray, that you don’t enter into temptation" }
-      - { zh: "你们不配做我的门徒", en: "You are not worthy to be my disciples" }
-      - { zh: "不用再祷告了", en: "There is no need to pray any more" }
-    answer: 0
-    explain: { zh: "见马太福音 26:40-41。", en: "See Matthew 26:40-41." }
+      - { zh: "你们不配再作我的门徒", en: "You are no longer fit to be my disciples" }
+      - { zh: "你们不用再祷告了", en: "You need not pray any more" }
+      - { zh: "总要警醒祷告，免得入了迷惑", en: "Watch and pray, lest you enter temptation" }
+    answer: 2
+    explain: { zh: "耶稣回来看见门徒睡着，就对彼得说：你们不能同我警醒片时吗？总要警醒祷告，免得入了迷惑；你们心灵固然愿意，肉体却软弱了（太 26:40-41）。耶稣明白人的软弱。", en: "Finding the disciples asleep, Jesus said to Peter, could you not watch with me one hour? Watch and pray that you may not enter temptation; the spirit is willing but the flesh is weak (Matthew 26:40-41). Jesus understood human weakness." }
   - q: { zh: "腓立比书 4:6 说，我们可以把什么告诉神？", en: "According to Philippians 4:6, what can we bring to God?" }
     options:
-      - { zh: "凡事，借着祷告、祈求和感谢", en: "Everything, by prayer and petition with thanksgiving" }
       - { zh: "只有重要的大事", en: "Only important matters" }
       - { zh: "只有属灵的事", en: "Only spiritual matters" }
-    answer: 0
-    explain: { zh: "见腓立比书 4:6。", en: "See Philippians 4:6." }
+      - { zh: "凡事，借着祷告、祈求和感谢", en: "Everything, by prayer, petition and thanks" }
+    answer: 2
+    explain: { zh: "腓立比书 4:6 说，应当一无挂虑，只要凡事借着祷告、祈求和感谢，将你们所要的告诉神。分心时想到的事，也可以变成祷告的内容。", en: "Philippians 4:6: in everything, by prayer and petition with thanksgiving, make your requests known to God instead of being anxious. Even distracting thoughts can become prayer." }
 ---
 
 ## 你不是唯一的一个 | You are not the only one

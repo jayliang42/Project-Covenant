@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "哥林多前书 6:19 说，信徒的身子是什么？", en: "According to 1 Corinthians 6:19, what is a believer's body?" }
     options:
-      - { zh: "圣灵的殿", en: "A temple of the Holy Spirit" }
       - { zh: "灵魂的监牢", en: "A prison for the soul" }
-      - { zh: "不重要的东西", en: "Something unimportant" }
-    answer: 0
-    explain: { zh: "见哥林多前书 6:19。", en: "See 1 Corinthians 6:19." }
+      - { zh: "暂时的外壳", en: "A temporary shell" }
+      - { zh: "圣灵的殿", en: "A temple of the Holy Spirit" }
+    answer: 2
+    explain: { zh: "哥林多前书 6:19 说，岂不知你们的身子就是圣灵的殿吗？这圣灵是从神而来，住在你们里头的；并且你们不是自己的人。身体也值得好好照顾。", en: "1 Corinthians 6:19: do you not know your body is a temple of the Holy Spirit within you, whom you have from God? You are not your own. The body deserves care." }
   - q: { zh: "以利亚疲倦到想死的时候，天使先让他做什么？", en: "When Elijah was so exhausted he wanted to die, what did the angel first have him do?" }
     options:
-      - { zh: "起来吃，又再躺下睡", en: "Get up and eat, then lie down and sleep again" }
-      - { zh: "马上去打仗", en: "Go straight into battle" }
-      - { zh: "禁食四十天", en: "Fast for forty days" }
-    answer: 0
-    explain: { zh: "见列王纪上 19:5-7。", en: "See 1 Kings 19:5-7." }
+      - { zh: "禁食祷告四十天", en: "Fast and pray forty days" }
+      - { zh: "起来吃，吃了再躺下睡", en: "Get up and eat, then sleep again" }
+      - { zh: "马上上山去打仗", en: "Go to battle at once" }
+    answer: 1
+    explain: { zh: "以利亚在罗腾树下求死后睡着了。天使拍醒他说起来吃吧，他吃了又躺下睡；天使第二次叫他起来吃（王上 19:5-7）。疲倦到极点时，先吃饭睡觉也是神的照顾。", en: "Elijah asked to die and fell asleep. An angel woke him to eat; he ate and slept again, and the angel fed him a second time (1 Kings 19:5-7). When exhausted, food and sleep are part of God's care." }
 ---
 
 ## 身体是好的 | The body is good

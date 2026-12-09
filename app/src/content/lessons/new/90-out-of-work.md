@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说他学会了什么样的秘诀？", en: "What secret did Paul say he had learned?" }
     options:
-      - { zh: "或饱足，或饥饿；或有余，或缺乏，随事随在都得了秘诀", en: "Being filled or hungry, abounding or in need, he had learned the secret in every situation" }
-      - { zh: "永远不缺钱的方法", en: "How never to lack money" }
+      - { zh: "或饱足或饥饿，或有余或缺乏，都能知足", en: "Content whether full or hungry, in plenty or need" }
+      - { zh: "怎样永远不缺钱用", en: "How never to lack money" }
       - { zh: "怎样找到最好的工作", en: "How to find the best job" }
     answer: 0
-    explain: { zh: "见腓立比书 4:12-13。", en: "See Philippians 4:12-13." }
+    explain: { zh: "保罗说，他知道怎样处卑贱，也知道怎样处丰富；或饱足，或饥饿，或有余，或缺乏，随事随在都得了秘诀，靠着那加给他力量的，凡事都能做（腓 4:12-13）。", en: "Paul said he knew how to be abased and how to abound; in fullness or hunger, plenty or need, he had learned the secret, and could do all things through him who strengthens him (Philippians 4:12-13)." }
   - q: { zh: "彼得说要把忧虑卸给神，为什么？", en: "Why does Peter say to cast our worries on God?" }
     options:
+      - { zh: "因为忧虑本身就是罪", en: "Because worry is sin" }
+      - { zh: "因为工作并不重要", en: "Because work does not matter" }
       - { zh: "因为他顾念你们", en: "Because he cares for you" }
-      - { zh: "因为忧虑是罪", en: "Because worry is a sin" }
-      - { zh: "因为工作不重要", en: "Because work does not matter" }
-    answer: 0
-    explain: { zh: "见彼得前书 5:7。", en: "See 1 Peter 5:7." }
+    answer: 2
+    explain: { zh: "彼得前书 5:7 说，你们要将一切的忧虑卸给神，因为他顾念你们。失业时的焦虑是真实的，可以向神说，也可以找人帮忙。", en: "1 Peter 5:7: cast all your anxiety on him, because he cares for you. Worry during unemployment is real; we can tell God and also ask people for help." }
 ---
 
 ## 失业带来的压力 | The pressure of being out of work

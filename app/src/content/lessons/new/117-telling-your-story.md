@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣叫被医好的人回家去做什么？", en: "What did Jesus tell the healed man to do at home?" }
     options:
-      - { zh: "把主为他所做的事和主怎样怜悯他告诉亲属", en: "Tell his family what the Lord had done for him and how he had mercy on him" }
-      - { zh: "什么都不要说", en: "Say nothing at all" }
-      - { zh: "先去读神学院", en: "Go to seminary first" }
-    answer: 0
-    explain: { zh: "见马可福音 5:19。", en: "See Mark 5:19." }
+      - { zh: "什么都不要对别人说", en: "Tell no one" }
+      - { zh: "先去跟祭司学习律法", en: "Study the law with priests first" }
+      - { zh: "把主为他做的事和怎样怜悯他告诉亲属", en: "Tell his family what the Lord did and his mercy" }
+    answer: 2
+    explain: { zh: "被鬼附的人得医治后想跟耶稣走，耶稣却叫他回家，到亲属那里，将主为他所做的事和怎样怜悯他都告诉他们（可 5:19）。见证可以从自己身边开始。", en: "The healed man wanted to go with Jesus, but Jesus sent him home to tell his family what the Lord had done and how he had mercy (Mark 5:19). Witness can begin close to home." }
   - q: { zh: "生来瞎眼的人被盘问时，说了哪句简单的见证？", en: "When questioned, what simple testimony did the man born blind give?" }
     options:
-      - { zh: "从前我是眼瞎的，如今能看见了", en: "Though I was blind, now I see" }
-      - { zh: "我知道所有神学问题的答案", en: "I know the answers to every theological question" }
-      - { zh: "我比法利赛人更懂律法", en: "I know the law better than the Pharisees" }
+      - { zh: "从前我是眼瞎的，如今能看见了", en: "I was blind, now I see" }
+      - { zh: "我知道所有神学问题的答案", en: "I can answer every theological question" }
+      - { zh: "我比法利赛人更懂律法", en: "I know the law better than you" }
     answer: 0
-    explain: { zh: "见约翰福音 9:25。", en: "See John 9:25." }
+    explain: { zh: "法利赛人追问那被医好的瞎子，他说：他是个罪人不是，我不知道；有一件事我知道，从前我是眼瞎的，如今能看见了（约 9:25）。说自己经历的事就够了。", en: "Questioned by the Pharisees, the man said he did not know whether Jesus was a sinner; one thing he knew: he was blind and now he sees (John 9:25). Telling what happened to you is enough." }
 ---
 
 ## 回家去告诉他们 | Go home and tell them

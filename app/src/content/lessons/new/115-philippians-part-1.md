@@ -29,17 +29,17 @@ check:
   - q: { zh: "保罗写这封信的时候在什么处境中？", en: "What was Paul's situation when he wrote this letter?" }
     options:
       - { zh: "在捆锁中", en: "In chains" }
-      - { zh: "在旅行度假", en: "On holiday" }
-      - { zh: "在罗马做生意", en: "Doing business in Rome" }
+      - { zh: "在旅途中", en: "On a journey" }
+      - { zh: "在家乡大数", en: "At home in Tarsus" }
     answer: 0
-    explain: { zh: "见腓立比书 1:13。", en: "See Philippians 1:13." }
+    explain: { zh: "保罗在腓立比书 1:13 说，他受的捆锁在御营全军和其余的人中已经显明是为基督的缘故。他在监里写下一封充满喜乐的信。", en: "In Philippians 1:13 Paul says it had become known throughout the palace guard that his chains were for Christ. From prison he wrote a letter full of joy." }
   - q: { zh: "保罗说基督“虚己”，取了什么形像？", en: "Paul says Christ emptied himself, taking the form of what?" }
     options:
-      - { zh: "奴仆的形像", en: "A servant" }
-      - { zh: "君王的形像", en: "A king" }
-      - { zh: "天使的形像", en: "An angel" }
-    answer: 0
-    explain: { zh: "见腓立比书 2:7。", en: "See Philippians 2:7." }
+      - { zh: "天使的形像", en: "The form of an angel" }
+      - { zh: "奴仆的形像", en: "The form of a servant" }
+      - { zh: "君王的形像", en: "The form of a king" }
+    answer: 1
+    explain: { zh: "腓立比书 2:7 说，基督反倒虚己，取了奴仆的形像，成为人的样式。保罗用这段话劝信徒彼此谦让（2:3-5）。", en: "Philippians 2:7: Christ emptied himself, taking the form of a servant, being made in human likeness. Paul uses this to urge humility toward one another (2:3-5)." }
 ---
 
 ## 这封信的背景 | About this letter

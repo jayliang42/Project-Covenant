@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣用五个饼两条鱼喂饱众人以前做了什么？", en: "What did Jesus do before feeding the crowd with five loaves and two fish?" }
     options:
-      - { zh: "望着天祝福", en: "He looked up to heaven and blessed" }
-      - { zh: "先问门徒要钱", en: "He asked the disciples for money" }
-      - { zh: "什么也没做", en: "Nothing at all" }
+      - { zh: "望着天祝福", en: "Looked up to heaven and blessed" }
+      - { zh: "先问门徒要钱", en: "Asked for money" }
+      - { zh: "先打发众人散去", en: "Sent the crowds away" }
     answer: 0
-    explain: { zh: "见马太福音 14:19。", en: "See Matthew 14:19." }
+    explain: { zh: "耶稣拿着五个饼两条鱼，望着天祝福，擘开饼，递给门徒，门徒又递给众人（太 14:19）。饭前感谢是耶稣自己的习惯。", en: "Jesus took the five loaves and two fish, looked up to heaven, blessed, broke and gave to the disciples, who gave to the crowds (Matthew 14:19). Giving thanks before meals was Jesus' own practice." }
   - q: { zh: "提摩太前书说食物若怎样领受，就没有一样可弃的？", en: "According to 1 Timothy, if food is received how, nothing is to be rejected?" }
     options:
-      - { zh: "感谢着领受", en: "With thanksgiving" }
-      - { zh: "在饭店里领受", en: "In a restaurant" }
-      - { zh: "很快地领受", en: "Quickly" }
+      - { zh: "感谢着领受", en: "Received with thanksgiving" }
+      - { zh: "在节期里领受", en: "Received at feasts" }
+      - { zh: "按律法领受", en: "Received by the law" }
     answer: 0
-    explain: { zh: "见提摩太前书 4:4-5。", en: "See 1 Timothy 4:4-5." }
+    explain: { zh: "提摩太前书 4:4-5 说，凡神所造的物都是好的，若感谢着领受，就没有一样可弃的，都因神的道和人的祈求成为圣洁了。", en: "1 Timothy 4:4-5: everything God created is good, and nothing is to be rejected if received with thanksgiving, for it is sanctified by the word of God and prayer." }
 ---
 
 ## 耶稣吃饭以前祝谢 | Jesus gave thanks before eating

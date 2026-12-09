@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "雅各说从上头来的智慧首先是怎样的？", en: "According to James, what is wisdom from above first of all?" }
     options:
-      - { zh: "清洁", en: "Pure" }
       - { zh: "精明", en: "Shrewd" }
-      - { zh: "复杂", en: "Complicated" }
-    answer: 0
-    explain: { zh: "见雅各书 3:17。", en: "See James 3:17." }
+      - { zh: "高深", en: "Esoteric" }
+      - { zh: "清洁", en: "Pure" }
+    answer: 2
+    explain: { zh: "雅各书 3:17 说，从上头来的智慧，先是清洁，后是和平，温良柔顺，满有怜悯，多结善果，没有偏见，没有假冒。", en: "James 3:17: the wisdom from above is first pure, then peaceable, gentle, reasonable, full of mercy and good fruit, impartial and sincere." }
   - q: { zh: "雅各说做计划的时候应当怎样说？", en: "What does James say we should say when making plans?" }
     options:
-      - { zh: "主若愿意，我们就可以活着，也可以做这事，或做那事", en: "If the Lord wills, we will both live, and do this or that" }
-      - { zh: "明天一定会成功", en: "Tomorrow will surely succeed" }
-      - { zh: "一切都靠自己", en: "Everything depends on me" }
+      - { zh: "主若愿意，我们就可以做这事或那事", en: "If the Lord wills, we will do this or that" }
+      - { zh: "明天一定会成功赚钱", en: "We will succeed tomorrow for certain" }
+      - { zh: "一切都靠自己努力", en: "It all depends on us" }
     answer: 0
-    explain: { zh: "见雅各书 4:13-15。", en: "See James 4:13-15." }
+    explain: { zh: "雅各书 4:13-15 说，你们的生命不过是一片云雾，所以只当说：主若愿意，我们就可以活着，也可以做这事，或做那事。", en: "James 4:13-15: your life is a vapor, so you ought to say, if the Lord wills, we will live and do this or that." }
 ---
 
 ## 舌头 | The tongue

@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "箴言说，知识的开端是什么？", en: "According to Proverbs, what is the beginning of knowledge?" }
     options:
+      - { zh: "年纪大", en: "Old age" }
       - { zh: "敬畏耶和华", en: "The fear of Yahweh" }
-      - { zh: "多读书", en: "Reading many books" }
-      - { zh: "有钱", en: "Having money" }
-    answer: 0
-    explain: { zh: "见箴言 1:7。", en: "See Proverbs 1:7." }
+      - { zh: "多读书", en: "Much study" }
+    answer: 1
+    explain: { zh: "箴言 1:7 说，敬畏耶和华是知识的开端，愚妄人藐视智慧和训诲。箴言的智慧从和神的关系开始。", en: "Proverbs 1:7: the fear of Yahweh is the beginning of knowledge; fools despise wisdom and instruction. Proverbs' wisdom begins with a relationship to God." }
   - q: { zh: "箴言 26:4-5 两句话看起来相反，说明什么？", en: "Proverbs 26:4-5 seem to say opposite things. What does this show?" }
     options:
-      - { zh: "箴言要人按处境运用智慧，不是机械的规则", en: "Proverbs call for wisdom fitted to the situation rather than mechanical rules" }
-      - { zh: "圣经抄错了", en: "The Bible was copied wrongly" }
-      - { zh: "两句都不用理会", en: "Both can be ignored" }
-    answer: 0
+      - { zh: "圣经在这里抄错了", en: "The text was miscopied" }
+      - { zh: "两句话都可以不理会", en: "Both can be ignored" }
+      - { zh: "要按处境运用智慧，箴言不是机械规则", en: "Wisdom applies to situations; proverbs are not rigid rules" }
+    answer: 2
     explain: { zh: "什么时候该回答，什么时候不该回答，需要分辨。", en: "Knowing when to answer and when not to requires discernment." }
 ---
 

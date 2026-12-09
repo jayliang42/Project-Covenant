@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "雅各说缺少智慧的人应当怎样做？", en: "According to James, what should someone who lacks wisdom do?" }
     options:
-      - { zh: "求那厚赐与众人、也不斥责人的神", en: "Ask God, who gives to all generously and without reproach" }
-      - { zh: "多读哲学书", en: "Read more philosophy" }
-      - { zh: "什么都不做", en: "Do nothing" }
-    answer: 0
-    explain: { zh: "见雅各书 1:5。", en: "See James 1:5." }
+      - { zh: "先自己慢慢摸索", en: "Figure it out alone" }
+      - { zh: "求那厚赐与众人、也不斥责人的神", en: "Ask God, who gives generously without reproach" }
+      - { zh: "多读几本哲学书", en: "Read philosophy" }
+    answer: 1
+    explain: { zh: "雅各书 1:5 说，你们中间若有缺少智慧的，应当求那厚赐与众人、也不斥责人的神，主就必赐给他。", en: "James 1:5: if any of you lacks wisdom, ask God, who gives generously to all without reproach, and it will be given." }
   - q: { zh: "雅各说信心若没有行为会怎样？", en: "What does James say about faith without works?" }
     options:
-      - { zh: "就是死的", en: "It is dead" }
       - { zh: "更加纯粹", en: "It is purer" }
-      - { zh: "没有关系", en: "It does not matter" }
-    answer: 0
-    explain: { zh: "见雅各书 2:17、26。", en: "See James 2:17, 26." }
+      - { zh: "没有关系", en: "It is fine" }
+      - { zh: "就是死的", en: "It is dead" }
+    answer: 2
+    explain: { zh: "雅各书 2:17 说，信心若没有行为就是死的；2:26 又说，身体没有灵魂是死的，信心没有行为也是死的。活的信心会生出行动。", en: "James 2:17: faith without works is dead; 2:26 adds that as the body without the spirit is dead, so faith without works is dead. Living faith acts." }
 ---
 
 ## 这封信的背景 | About this letter

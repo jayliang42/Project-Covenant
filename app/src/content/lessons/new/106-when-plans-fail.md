@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "弥迦说跌倒以后会怎样？", en: "What does Micah say about falling?" }
     options:
-      - { zh: "我虽跌倒，却要起来", en: "When I fall, I will arise" }
+      - { zh: "义人从来不会跌倒", en: "The righteous never fall" }
+      - { zh: "我虽跌倒，却要起来", en: "Though I fall, I will rise" }
       - { zh: "跌倒就永远起不来", en: "Once fallen, never rising" }
-      - { zh: "义人从来不跌倒", en: "The righteous never fall" }
-    answer: 0
-    explain: { zh: "见弥迦书 7:8。", en: "See Micah 7:8." }
+    answer: 1
+    explain: { zh: "弥迦书 7:8 说，我的仇敌啊，不要向我夸耀；我虽跌倒，却要起来；我虽坐在黑暗里，耶和华却作我的光。跌倒不是结局。", en: "Micah 7:8: do not rejoice over me, my enemy; when I fall, I will arise; when I sit in darkness, Yahweh will be my light. Falling is not the end." }
   - q: { zh: "马可在第一次旅程中途离开，后来保罗怎样说他？", en: "Mark left partway through the first journey. What did Paul later say about him?" }
     options:
-      - { zh: "他在传道的事上于我有益处", en: "He is useful to me for service" }
-      - { zh: "永远不要再用他", en: "Never use him again" }
-      - { zh: "保罗再也没有提到他", en: "Paul never mentioned him again" }
+      - { zh: "他在传道的事上于我有益处", en: "He is useful to me for ministry" }
+      - { zh: "永远不要再用这个人", en: "Never use him again" }
+      - { zh: "保罗以后没有再提到他", en: "Paul never mentioned him again" }
     answer: 0
-    explain: { zh: "见提摩太后书 4:11。", en: "See 2 Timothy 4:11." }
+    explain: { zh: "马可在第一次旅程中途离开，保罗后来不肯带他（徒 13:13；15:37-38）。多年以后，保罗却对提摩太说，你来的时候要把马可带来，因为他在传道的事上于我有益处（提后 4:11）。", en: "Mark left during the first journey, and Paul later refused to take him (Acts 13:13; 15:37-38). Years later Paul told Timothy to bring Mark, for he was useful to him in ministry (2 Timothy 4:11)." }
 ---
 
 ## 失败和犯罪不一样 | Failure is different from sin

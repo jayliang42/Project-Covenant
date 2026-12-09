@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗说他以什么为至宝？", en: "What does Paul count as surpassing worth?" }
     options:
-      - { zh: "认识主基督耶稣", en: "Knowing Christ Jesus his Lord" }
-      - { zh: "自己的家世和成就", en: "His own background and achievements" }
+      - { zh: "自己的家世和成就", en: "His pedigree and achievements" }
       - { zh: "罗马公民的身份", en: "His Roman citizenship" }
-    answer: 0
-    explain: { zh: "见腓立比书 3:8。", en: "See Philippians 3:8." }
+      - { zh: "认识主基督耶稣", en: "Knowing Christ Jesus the Lord" }
+    answer: 2
+    explain: { zh: "保罗列出自己的家世和成就，然后说，他以认识主基督耶稣为至宝，把万事都当作有损的（腓 3:4-8）。", en: "Paul listed his pedigree and achievements, then said he counted everything loss compared to the surpassing worth of knowing Christ Jesus his Lord (Philippians 3:4-8)." }
   - q: { zh: "保罗说不要挂虑，要怎样做？", en: "Instead of being anxious, what does Paul say to do?" }
     options:
-      - { zh: "凡事借着祷告、祈求和感谢，将所要的告诉神", en: "In everything, by prayer and petition with thanksgiving, make your requests known to God" }
-      - { zh: "什么都不想", en: "Stop thinking about anything" }
-      - { zh: "自己想办法解决", en: "Solve everything yourself" }
-    answer: 0
-    explain: { zh: "见腓立比书 4:6。", en: "See Philippians 4:6." }
+      - { zh: "什么都不去想", en: "Think about nothing" }
+      - { zh: "自己想办法解决", en: "Solve it alone" }
+      - { zh: "凡事借着祷告和感谢，将所要的告诉神", en: "In everything, with prayer and thanks, tell God" }
+    answer: 2
+    explain: { zh: "腓立比书 4:6 说，应当一无挂虑，只要凡事借着祷告、祈求和感谢，将你们所要的告诉神，神所赐出人意外的平安必保守你们的心怀意念（4:7）。", en: "Philippians 4:6: in everything, by prayer and thanksgiving, make your requests known to God instead of being anxious, and his peace will guard your hearts (4:7)." }
 ---
 
 ## 以认识基督为至宝 | The surpassing worth of knowing Christ

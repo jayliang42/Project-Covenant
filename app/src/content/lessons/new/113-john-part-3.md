@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣在拉撒路的事上对马大说了什么？", en: "What did Jesus say to Martha about Lazarus?" }
     options:
+      - { zh: "人死了就什么都没有了", en: "Death ends everything" }
+      - { zh: "你应该早一点找我", en: "You should have come sooner" }
       - { zh: "复活在我，生命也在我", en: "I am the resurrection and the life" }
-      - { zh: "人死了就什么都没有了", en: "When people die, nothing remains" }
-      - { zh: "你应该早点找我", en: "You should have come to me sooner" }
-    answer: 0
-    explain: { zh: "见约翰福音 11:25。", en: "See John 11:25." }
+    answer: 2
+    explain: { zh: "耶稣对马大说：复活在我，生命也在我；信我的人，虽然死了，也必复活（约 11:25）。说完这话，他在坟前哭了，又叫拉撒路出来。", en: "Jesus told Martha, I am the resurrection and the life; whoever believes in me will live, even though he dies (John 11:25). Then he wept at the tomb and called Lazarus out." }
   - q: { zh: "耶稣说他是葡萄树，门徒是什么？", en: "Jesus said he is the vine. What are the disciples?" }
     options:
       - { zh: "枝子", en: "The branches" }
-      - { zh: "园丁", en: "The gardeners" }
-      - { zh: "篱笆", en: "The fence" }
+      - { zh: "园丁", en: "The gardener" }
+      - { zh: "果子", en: "The fruit" }
     answer: 0
-    explain: { zh: "见约翰福音 15:5。", en: "See John 15:5." }
+    explain: { zh: "耶稣说：我是葡萄树，你们是枝子；常在我里面的，我也常在他里面，这人就多结果子，因为离了我，你们就不能做什么（约 15:5）。父是栽培的人（15:1）。", en: "Jesus said, I am the vine, you are the branches; whoever remains in me bears much fruit, for apart from me you can do nothing (John 15:5). The Father is the gardener (15:1)." }
 ---
 
 ## 拉撒路：复活在我 | Lazarus: I am the resurrection

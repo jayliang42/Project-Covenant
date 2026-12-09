@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约翰说，我们若认自己的罪，神会怎样？", en: "According to John, what does God do if we confess our sins?" }
     options:
-      - { zh: "必要赦免我们的罪，洗净我们一切的不义", en: "He forgives our sins and cleanses us from all unrighteousness" }
-      - { zh: "要我们先补偿才赦免", en: "He forgives only after we make up for them" }
-      - { zh: "只赦免小的罪", en: "He forgives only small sins" }
-    answer: 0
-    explain: { zh: "见约翰一书 1:9。", en: "See 1 John 1:9." }
+      - { zh: "只赦免小的罪", en: "Forgive only small sins" }
+      - { zh: "必要赦免，洗净我们一切的不义", en: "Forgive and cleanse us from all unrighteousness" }
+      - { zh: "要我们先补偿才赦免", en: "Forgive after we make up for it" }
+    answer: 1
+    explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。", en: "1 John 1:9: if we confess our sins, he is faithful and righteous to forgive us and cleanse us from all unrighteousness." }
   - q: { zh: "约翰说，我们怎样晓得自己认识神？", en: "How does John say we know that we know God?" }
     options:
-      - { zh: "若遵守他的诫命", en: "If we keep his commandments" }
-      - { zh: "若有特别的感觉", en: "If we have special feelings" }
-      - { zh: "若知道很多神学知识", en: "If we know a great deal of theology" }
-    answer: 0
-    explain: { zh: "见约翰一书 2:3。", en: "See 1 John 2:3." }
+      - { zh: "若有特别的感觉", en: "If we feel something special" }
+      - { zh: "若懂很多神学", en: "If we know much theology" }
+      - { zh: "若遵守他的诫命", en: "If we keep his commands" }
+    answer: 2
+    explain: { zh: "约翰一书 2:3 说，我们若遵守他的诫命，就晓得是认识他。认识神会在生活中显出来，他的命令里头一条就是彼此相爱（2:7-10）。", en: "1 John 2:3: we know that we know him if we keep his commands. Knowing God shows in life, and his chief command is to love one another (2:7-10)." }
 ---
 
 ## 这封信的背景 | About this letter

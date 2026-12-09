@@ -35,10 +35,10 @@ check:
     explain: { zh: "见使徒行传 8:31。他请腓利上车，与他同坐。", en: "See Acts 8:31. He invited Philip to sit with him." }
   - q: { zh: "申命记 29:29 说，哪一类的事是属我们的？", en: "According to Deuteronomy 29:29, which things belong to us?" }
     options:
-      - { zh: "明显的事，好叫我们遵行", en: "The things that are revealed, so that we may do them" }
-      - { zh: "隐秘的事", en: "The secret things" }
-      - { zh: "所有的事", en: "Everything" }
-    answer: 0
+      - { zh: "所有的事，没有分别", en: "Everything alike" }
+      - { zh: "明显的事，好叫我们遵行", en: "Revealed things, so we may obey" }
+      - { zh: "隐秘的事，好叫我们明白", en: "Secret things, so we may understand" }
+    answer: 1
     explain: { zh: "“隐秘的事是属耶和华─我们神的；惟有明显的事是永远属我们和我们子孙的。”", en: "“The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever.”" }
 ---
 

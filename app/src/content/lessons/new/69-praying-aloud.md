@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "耶稣说祷告的时候不要怎样？", en: "What did Jesus say not to do when praying?" }
     options:
-      - { zh: "说得太短太简单", en: "Pray too briefly" }
-      - { zh: "用自己平常的话", en: "Use ordinary words" }
+      - { zh: "说得太短，像在敷衍神", en: "Pray too briefly" }
+      - { zh: "用自己平常说话的口气", en: "Use your ordinary voice" }
       - { zh: "用许多重复话，以为话多必蒙垂听", en: "Babble, thinking many words are heard" }
     answer: 2
     explain: { zh: "耶稣说，祷告不可像外邦人用许多重复话，他们以为话多了必蒙垂听；因为你们没有祈求以先，你们所需用的，你们的父早已知道了（太 6:7-8）。简单的话就可以。", en: "Jesus said not to babble like the Gentiles, who think they will be heard for their many words, for the Father knows what you need before you ask (Matthew 6:7-8). Simple words are enough." }

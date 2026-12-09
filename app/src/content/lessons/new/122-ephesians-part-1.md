@@ -30,16 +30,16 @@ check:
     options:
       - { zh: "本乎恩，也因着信", en: "By grace through faith" }
       - { zh: "本乎自己的行为", en: "By our own works" }
-      - { zh: "本乎出身", en: "By our birth" }
+      - { zh: "本乎家族的出身", en: "By our family line" }
     answer: 0
-    explain: { zh: "见以弗所书 2:8-9。", en: "See Ephesians 2:8-9." }
+    explain: { zh: "以弗所书 2:8-9 说，你们得救是本乎恩，也因着信；这并不是出于自己，乃是神所赐的；也不是出于行为，免得有人自夸。", en: "Ephesians 2:8-9: by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, so that no one may boast." }
   - q: { zh: "以弗所书 2 章说，基督拆毁了什么？", en: "According to Ephesians 2, what did Christ break down?" }
     options:
-      - { zh: "中间隔断的墙", en: "The middle wall of separation" }
-      - { zh: "耶路撒冷的城墙", en: "The walls of Jerusalem" }
+      - { zh: "耶路撒冷的城墙", en: "Jerusalem's walls" }
       - { zh: "罗马的监狱", en: "A Roman prison" }
-    answer: 0
-    explain: { zh: "见以弗所书 2:14。", en: "See Ephesians 2:14." }
+      - { zh: "中间隔断的墙", en: "The dividing wall" }
+    answer: 2
+    explain: { zh: "以弗所书 2:14 说，基督是我们的和睦，将两下合而为一，拆毁了中间隔断的墙。犹太人和外邦人在基督里成为一个新人（2:15）。", en: "Ephesians 2:14: Christ is our peace, who made the two one and broke down the dividing wall of hostility. Jews and Gentiles become one new humanity in him (2:15)." }
 ---
 
 ## 这封信的结构 | How the letter is arranged

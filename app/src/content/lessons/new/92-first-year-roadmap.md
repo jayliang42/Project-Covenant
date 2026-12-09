@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "使徒行传 2:42 说，初代信徒恒心遵守哪几件事？", en: "According to Acts 2:42, what did the first believers continue in?" }
     options:
-      - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "The apostles' teaching, fellowship, the breaking of bread, and prayer" }
-      - { zh: "禁食、守节、献祭、朝圣", en: "Fasting, feasts, sacrifices, and pilgrimage" }
-      - { zh: "读书、工作、休息、娱乐", en: "Study, work, rest, and leisure" }
-    answer: 0
-    explain: { zh: "见使徒行传 2:42。", en: "See Acts 2:42." }
+      - { zh: "读书、工作、休息、娱乐", en: "Study, work, rest, leisure" }
+      - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "Apostles' teaching, fellowship, breaking bread, prayer" }
+      - { zh: "禁食、守节、献祭、朝圣", en: "Fasting, feasts, sacrifice, pilgrimage" }
+    answer: 1
+    explain: { zh: "使徒行传 2:42 说，初代信徒都恒心遵守使徒的教训，彼此交接，擘饼，祈祷。这四件事可以作为初信第一年的基本习惯。", en: "Acts 2:42: the early believers devoted themselves to the apostles' teaching, fellowship, the breaking of bread and prayer. These four can be basic habits for a first year of faith." }
   - q: { zh: "腓立比书 1:6 说，谁会成全在你心里动了的善工？", en: "According to Philippians 1:6, who will complete the good work begun in you?" }
     options:
+      - { zh: "你的牧师和小组", en: "Your pastor and group" }
       - { zh: "那在你心里动了善工的神", en: "God, who began the good work in you" }
-      - { zh: "你自己", en: "You yourself" }
-      - { zh: "你的牧师", en: "Your pastor" }
-    answer: 0
-    explain: { zh: "见腓立比书 1:6。", en: "See Philippians 1:6." }
+      - { zh: "你自己的努力", en: "Your own effort" }
+    answer: 1
+    explain: { zh: "保罗说，他深信那在你们心里动了善工的，必成全这工，直到耶稣基督的日子（腓 1:6）。成长的主要推动者是神。", en: "Paul was confident that he who began a good work in them would carry it on to completion until the day of Christ Jesus (Philippians 1:6). God is the one who brings growth to completion." }
 ---
 
 ## 像婴孩一样渐长 | Growing like a newborn

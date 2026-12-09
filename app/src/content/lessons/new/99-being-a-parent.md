@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "申命记 6 章说，父母什么时候要和儿女谈论神的话？", en: "According to Deuteronomy 6, when should parents talk about God's words with their children?" }
     options:
-      - { zh: "坐在家里、行在路上、躺下、起来的时候", en: "When sitting at home, walking by the way, lying down, and rising up" }
-      - { zh: "只在每年的节期", en: "Only at the yearly festivals" }
-      - { zh: "等孩子成年以后", en: "Only after the children are grown" }
-    answer: 0
-    explain: { zh: "见申命记 6:7。", en: "See Deuteronomy 6:7." }
+      - { zh: "只在每年的三个节期", en: "Only at the three feasts" }
+      - { zh: "等孩子成年以后再谈", en: "After the children grow up" }
+      - { zh: "坐在家里、行在路上、躺下、起来的时候", en: "At home, on the road, lying down, rising up" }
+    answer: 2
+    explain: { zh: "申命记 6:7 说，要把这些话殷勤教训你的儿女，无论你坐在家里，行在路上，躺下，起来，都要谈论。信仰在日常生活里传下去。", en: "Deuteronomy 6:7: teach these words diligently to your children and talk of them when you sit at home, walk by the way, lie down and rise up. Faith passes on in daily life." }
   - q: { zh: "保罗提醒作父亲的不要做什么？", en: "What does Paul warn fathers not to do?" }
     options:
-      - { zh: "不要惹儿女的气", en: "Provoke their children" }
-      - { zh: "不要和儿女说话", en: "Speak with their children" }
-      - { zh: "不要为儿女祷告", en: "Pray for their children" }
-    answer: 0
-    explain: { zh: "见以弗所书 6:4；歌罗西书 3:21 还说“恐怕他们失了志气”。", en: "See Ephesians 6:4; Colossians 3:21 adds, “so that they won’t be discouraged.”" }
+      - { zh: "不要为儿女的事祷告", en: "Do not pray about them" }
+      - { zh: "不要惹儿女的气", en: "Do not provoke your children" }
+      - { zh: "不要和儿女多说话", en: "Do not talk much with them" }
+    answer: 1
+    explain: { zh: "以弗所书 6:4 说，你们作父亲的，不要惹儿女的气，只要照着主的教训和警戒养育他们。歌罗西书 3:21 还说，恐怕他们失了志气。", en: "Ephesians 6:4 tells fathers to raise their children in the discipline and instruction of the Lord without provoking them to anger. Colossians 3:21 adds, lest they become discouraged." }
 ---
 
 ## 儿女是神所赐的 | Children are God's gift

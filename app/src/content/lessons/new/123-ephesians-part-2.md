@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以弗所书 4 章说，基督赐下使徒、先知、传福音的、牧师和教师，是为了什么？", en: "According to Ephesians 4, why did Christ give apostles, prophets, evangelists, shepherds, and teachers?" }
     options:
-      - { zh: "成全圣徒，各尽其职，建立基督的身体", en: "To equip the saints for the work of serving and build up the body of Christ" }
-      - { zh: "让少数人做所有的事", en: "So a few people do all the work" }
-      - { zh: "管理教会的钱", en: "To manage church finances" }
-    answer: 0
-    explain: { zh: "见以弗所书 4:11-12。", en: "See Ephesians 4:11-12." }
+      - { zh: "让少数人做所有的事", en: "So a few do everything" }
+      - { zh: "管理教会的钱财", en: "To manage church funds" }
+      - { zh: "成全圣徒，各尽其职，建立基督的身体", en: "Equip the saints for ministry, building up the body" }
+    answer: 2
+    explain: { zh: "以弗所书 4:11-12 说，基督所赐的有使徒、先知、传福音的、牧师和教师，为要成全圣徒，各尽其职，建立基督的身体。带领的人要装备所有人一同服事。", en: "Ephesians 4:11-12: Christ gave apostles, prophets, evangelists, pastors and teachers to equip the saints for the work of ministry, building up the body of Christ. Leaders equip everyone to serve." }
   - q: { zh: "保罗说要穿戴神所赐的全副军装，为的是什么？", en: "Why does Paul say to put on the whole armor of God?" }
     options:
-      - { zh: "抵挡魔鬼的诡计", en: "To stand against the wiles of the devil" }
-      - { zh: "打败罗马军队", en: "To defeat the Roman army" }
-      - { zh: "在人面前显得强大", en: "To look strong before others" }
-    answer: 0
-    explain: { zh: "见以弗所书 6:11。", en: "See Ephesians 6:11." }
+      - { zh: "打败罗马的军队", en: "To defeat Rome's army" }
+      - { zh: "在人面前显得强大", en: "To look strong before people" }
+      - { zh: "抵挡魔鬼的诡计", en: "To stand against the devil's schemes" }
+    answer: 2
+    explain: { zh: "以弗所书 6:11-12 说，要穿戴神所赐的全副军装，就能抵挡魔鬼的诡计，因为我们并不是与属血气的争战。这场争战不是对人。", en: "Ephesians 6:11-12: put on the full armor of God to stand against the devil's schemes, for our struggle is not against flesh and blood. The fight is not against people." }
 ---
 
 ## 合一和长大 | Unity and growth

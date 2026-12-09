@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "扫罗听见妇女们唱“扫罗杀死千千，大卫杀死万万”以后怎样？", en: "What did Saul do after hearing the women sing, “Saul has slain his thousands, and David his ten thousands”?" }
     options:
-      - { zh: "从这日起就怒视大卫", en: "From that day on he watched David with suspicion" }
-      - { zh: "为大卫高兴", en: "He was glad for David" }
-      - { zh: "把王位让给大卫", en: "He gave the throne to David" }
-    answer: 0
-    explain: { zh: "见撒母耳记上 18:7-9。", en: "See 1 Samuel 18:7-9." }
+      - { zh: "立刻把王位让给大卫", en: "Gave David the throne" }
+      - { zh: "从这日起就怒视大卫", en: "Eyed David with suspicion from that day" }
+      - { zh: "为大卫的胜利高兴", en: "Rejoiced at David's success" }
+    answer: 1
+    explain: { zh: "妇女们唱“扫罗杀死千千，大卫杀死万万”，扫罗甚发怒，说：只剩下王位没有给他了。从这日起扫罗就怒视大卫（撒上 18:7-9）。嫉妒从比较开始。", en: "When women sang that Saul had slain thousands and David tens of thousands, Saul was angry and said only the kingdom was left for David. From that day Saul eyed David (1 Samuel 18:7-9). Envy begins with comparison." }
   - q: { zh: "彼得问“这人将来如何”，耶稣怎样回答？", en: "When Peter asked, “What about this man?” how did Jesus answer?" }
     options:
-      - { zh: "与你何干？你跟从我吧！", en: "What is that to you? You follow me." }
-      - { zh: "他会比你更好", en: "He will do better than you" }
-      - { zh: "你要和他比一比", en: "You should compare yourself with him" }
+      - { zh: "与你何干？你跟从我吧！", en: "What is that to you? Follow me!" }
+      - { zh: "他将来会比你更好", en: "He will do better than you" }
+      - { zh: "你要和他比一比", en: "Compare yourself to him" }
     answer: 0
-    explain: { zh: "见约翰福音 21:21-22。", en: "See John 21:21-22." }
+    explain: { zh: "耶稣告诉彼得他将来怎样死，彼得看见约翰，就问：主啊，这人将来如何？耶稣说：我若要他等到我来的时候，与你何干？你跟从我吧（约 21:21-22）。", en: "After Jesus told Peter how he would die, Peter saw John and asked, “Lord, what about this man?” Jesus said, “If I desire that he stay until I come, what is that to you? You follow me” (John 21:21-22)." }
 ---
 
 ## 嫉妒从比较开始 | Envy begins with comparison

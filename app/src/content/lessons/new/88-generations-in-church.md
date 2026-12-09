@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "保罗教提摩太怎样对待老年人？", en: "How did Paul tell Timothy to treat an older man?" }
     options:
-      - { zh: "劝他如同父亲", en: "Exhort him as a father" }
-      - { zh: "严厉地责备他", en: "Rebuke him sharply" }
-      - { zh: "不要理会他", en: "Ignore him" }
-    answer: 0
-    explain: { zh: "见提摩太前书 5:1。", en: "See 1 Timothy 5:1." }
+      - { zh: "当众严厉地责备他", en: "Rebuke him harshly in public" }
+      - { zh: "让他退下，不再服事", en: "Have him step aside" }
+      - { zh: "劝他如同劝父亲", en: "Appeal to him as a father" }
+    answer: 2
+    explain: { zh: "保罗对提摩太说，不可严厉地责备老年人，只要劝他如同父亲；劝少年人如同弟兄，劝老年妇女如同母亲，劝少年妇女如同姊妹（提前 5:1-2）。教会像一个家。", en: "Paul told Timothy to appeal to an older man as a father instead of rebuking him harshly, and to treat younger men as brothers, older women as mothers, younger women as sisters (1 Timothy 5:1-2). The church is like a family." }
   - q: { zh: "保罗对年轻的提摩太说什么？", en: "What did Paul tell the young Timothy?" }
     options:
-      - { zh: "“不可叫人小看你年轻，总要……作信徒的榜样”", en: "“Let no man despise your youth; but be an example to those who believe”" }
-      - { zh: "“等你年纪大了再服事”", en: "“Wait until you are older to serve”" }
-      - { zh: "“年轻人不用参加聚会”", en: "“Young people need not attend meetings”" }
-    answer: 0
-    explain: { zh: "见提摩太前书 4:12。", en: "See 1 Timothy 4:12." }
+      - { zh: "等你年纪大了再开始服事", en: "Wait until you are older to serve" }
+      - { zh: "年轻人只需要听，不必开口", en: "Young people should only listen" }
+      - { zh: "不可叫人小看你年轻，要作信徒的榜样", en: "Let no one despise your youth; be an example" }
+    answer: 2
+    explain: { zh: "保罗对提摩太说，不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样（提前 4:12）。年轻人也可以带领和服事。", en: "Paul told Timothy to let no one look down on his youth and to be an example to believers in word, conduct, love, faith and purity (1 Timothy 4:12). The young can lead and serve too." }
 ---
 
 ## 神的家 | God's household

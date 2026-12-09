@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约翰说，我们从哪里知道何为爱？", en: "How does John say we know what love is?" }
     options:
-      - { zh: "主为我们舍命", en: "Christ laid down his life for us" }
-      - { zh: "从别人对我们好", en: "From others being kind to us" }
-      - { zh: "从我们自己的感觉", en: "From our own feelings" }
-    answer: 0
-    explain: { zh: "见约翰一书 3:16。", en: "See 1 John 3:16." }
+      - { zh: "别人对我们好", en: "Others' kindness to us" }
+      - { zh: "我们自己的感觉", en: "Our own feelings" }
+      - { zh: "主为我们舍命", en: "He laid down his life for us" }
+    answer: 2
+    explain: { zh: "约翰一书 3:16 说，主为我们舍命，我们从此就知道何为爱；我们也当为弟兄舍命。爱的定义来自十字架。", en: "1 John 3:16: by this we know love, that he laid down his life for us, and we ought to lay down our lives for one another. The cross defines love." }
   - q: { zh: "约翰写这封信的目的是什么？", en: "Why did John write this letter?" }
     options:
-      - { zh: "要叫信的人知道自己有永生", en: "So that believers may know they have eternal life" }
-      - { zh: "要教人怎样做生意", en: "To teach people how to do business" }
-      - { zh: "要记录教会的历史", en: "To record the church's history" }
+      - { zh: "叫信的人知道自己有永生", en: "So believers may know they have eternal life" }
+      - { zh: "教人怎样经营生意", en: "To teach business" }
+      - { zh: "记录教会的历史", en: "To record church history" }
     answer: 0
-    explain: { zh: "见约翰一书 5:13。", en: "See 1 John 5:13." }
+    explain: { zh: "约翰一书 5:13 说，我将这些话写给你们信奉神儿子之名的人，要叫你们知道自己有永生。这封信要给信徒确据。", en: "1 John 5:13: I write these things to you who believe in the name of the Son of God, so that you may know you have eternal life. The letter aims to give assurance." }
 ---
 
 ## 我们现在是神的儿女 | We are now God's children

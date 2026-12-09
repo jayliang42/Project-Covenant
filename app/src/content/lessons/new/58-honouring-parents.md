@@ -35,9 +35,9 @@ check:
     explain: { zh: "耶稣在十字架上看见母亲和他所爱的门徒站在旁边，就对母亲说：“母亲，看你的儿子！”又对那门徒说：“看你的母亲！”从此那门徒接她到自己家里去了（约 19:26-27）。在极大的痛苦中，耶稣仍然照顾母亲。", en: "From the cross Jesus saw his mother and the disciple he loved, and said to her, “Woman, behold your son!” and to the disciple, “Behold, your mother!” From then on the disciple took her into his home (John 19:26-27). In agony Jesus still provided for his mother." }
   - q: { zh: "耶稣为什么责备“各耳板”的做法？", en: "Why did Jesus rebuke the “Corban” practice?" }
     options:
-      - { zh: "人用“已献给神”做借口，不奉养父母", en: "People used “dedicated to God” to avoid supporting parents" }
-      - { zh: "因为人献给圣殿的太少", en: "People gave too little to the temple" }
-      - { zh: "因为那些父母都很富有", en: "Those parents were wealthy" }
+      - { zh: "人用“已献给神”做借口，不奉养父母", en: "People used “given to God” to avoid supporting parents" }
+      - { zh: "因为他们献给圣殿的礼物太少", en: "They gave too little to the temple" }
+      - { zh: "因为那些父母自己已经很富有", en: "Those parents were already rich" }
     answer: 0
     explain: { zh: "耶稣说，摩西吩咐要孝敬父母，你们倒说，人若对父母说“我所当奉给你的已经作了各耳板（就是供献的意思）”，以后就不用奉养父母了。这样就是用传统废了神的道（可 7:10-13）。", en: "Jesus said Moses commanded honoring parents, but they taught that if someone declared his support for his parents “Corban,” a gift to God, he need not help them. This voided God's word by tradition (Mark 7:10-13)." }
 ---

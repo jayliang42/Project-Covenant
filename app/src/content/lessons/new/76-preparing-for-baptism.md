@@ -35,9 +35,9 @@ check:
     explain: { zh: "腓利从以赛亚书讲耶稣。两人往前走，到了有水的地方，太监说：“看哪，这里有水”，问有什么能拦阻他受洗。于是两个人下到水里，腓利就给他施洗（徒 8:35-38）。", en: "Philip explained Jesus from Isaiah. They came to water and the eunuch said, “Behold, here is water. What is keeping me from being baptized?” They went down into the water and Philip baptized him (Acts 8:35-38)." }
   - q: { zh: "罗马书 6:4 说洗礼表明什么？", en: "According to Romans 6:4, what does baptism show?" }
     options:
-      - { zh: "把身体洗干净", en: "Washing the body" }
-      - { zh: "和基督一同埋葬，一同活出新生命", en: "Buried with Christ and raised to new life" }
-      - { zh: "成为某个团体的会员", en: "Joining an organization" }
+      - { zh: "正式成为某个团体的会员", en: "Joining an organization" }
+      - { zh: "和基督一同埋葬，一同活出新生命", en: "Buried with Christ, raised to new life" }
+      - { zh: "把身体和衣服洗干净", en: "Washing body and clothes" }
     answer: 1
     explain: { zh: "罗马书 6:3-4 说，我们受洗归入基督耶稣的人，是受洗归入他的死；所以藉着洗礼归入死，和他一同埋葬，叫我们一举一动有新生的样式。", en: "Romans 6:3-4: those baptized into Christ Jesus were baptized into his death, buried with him through baptism, so that we too might walk in newness of life." }
 ---

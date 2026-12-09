@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "彼得说神借着什么叫信徒有活泼的盼望？", en: "According to Peter, through what has God given believers a living hope?" }
     options:
-      - { zh: "耶稣基督从死里复活", en: "The resurrection of Jesus Christ from the dead" }
-      - { zh: "信徒自己的努力", en: "Believers' own efforts" }
-      - { zh: "罗马帝国的和平", en: "The peace of the Roman Empire" }
+      - { zh: "耶稣基督从死里复活", en: "Jesus Christ's resurrection" }
+      - { zh: "信徒自己的努力", en: "Believers' own effort" }
+      - { zh: "罗马帝国的太平", en: "The Roman peace" }
     answer: 0
-    explain: { zh: "见彼得前书 1:3。", en: "See 1 Peter 1:3." }
+    explain: { zh: "彼得前书 1:3 说，神照自己的大怜悯，借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望。", en: "1 Peter 1:3: God in his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead." }
   - q: { zh: "彼得说信徒是用什么赎回来的？", en: "According to Peter, with what were believers redeemed?" }
     options:
-      - { zh: "基督的宝血", en: "The precious blood of Christ" }
-      - { zh: "金银", en: "Silver and gold" }
-      - { zh: "守律法的功劳", en: "The merit of keeping the law" }
-    answer: 0
-    explain: { zh: "见彼得前书 1:18-19。", en: "See 1 Peter 1:18-19." }
+      - { zh: "守律法的功劳", en: "Keeping the law" }
+      - { zh: "基督的宝血", en: "Christ's precious blood" }
+      - { zh: "金银财物", en: "Silver and gold" }
+    answer: 1
+    explain: { zh: "彼得前书 1:18-19 说，你们得赎，不是凭着能坏的金银等物，乃是凭着基督的宝血，如同无瑕疵、无玷污的羔羊之血。", en: "1 Peter 1:18-19: you were redeemed with the precious blood of Christ, a price beyond perishable silver or gold, like that of a lamb without blemish." }
 ---
 
 ## 这封信的背景 | About this letter

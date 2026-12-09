@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "以弗所书 4:2-3 劝信徒竭力保守什么？", en: "According to Ephesians 4:2-3, what should believers be eager to keep?" }
     options:
-      - { zh: "圣灵所赐合而为一的心", en: "The unity of the Spirit" }
-      - { zh: "自己喜欢的聚会方式", en: "Their preferred style of meeting" }
-      - { zh: "自己的面子", en: "Their own reputation" }
+      - { zh: "圣灵所赐合而为一的心", en: "The unity the Spirit gives" }
+      - { zh: "自己喜欢的聚会方式", en: "One's preferred style" }
+      - { zh: "自己在会中的面子", en: "One's own reputation" }
     answer: 0
-    explain: { zh: "见以弗所书 4:3。", en: "See Ephesians 4:3." }
+    explain: { zh: "以弗所书 4:2-3 说，凡事谦虚、温柔、忍耐，用爱心互相宽容，用和平彼此联络，竭力保守圣灵所赐合而为一的心。就算换教会，也要尽量和平地离开。", en: "Ephesians 4:2-3: with humility, gentleness and patience, bearing with one another in love, make every effort to keep the unity of the Spirit in the bond of peace. Even when changing churches, leave in peace if possible." }
   - q: { zh: "约翰三书里的丢特腓做了什么？", en: "What did Diotrephes do in 3 John?" }
     options:
-      - { zh: "好为首，用恶言妄论使徒，还把接待弟兄的人赶出教会", en: "He loved to be first, spoke wickedly against the apostle, and threw out of the assembly those who welcomed the brothers" }
-      - { zh: "谦卑地接待所有的人", en: "He humbly welcomed everyone" }
-      - { zh: "为教会舍命", en: "He gave his life for the church" }
-    answer: 0
-    explain: { zh: "见约翰三书 9-10 节。", en: "See 3 John 9-10." }
+      - { zh: "谦卑地接待所有来访的人", en: "Welcomed all visitors humbly" }
+      - { zh: "为了保护教会而舍命", en: "Died protecting the church" }
+      - { zh: "好为首，妄论使徒，把接待弟兄的人赶出教会", en: "Loved to be first, slandered the apostles, expelled those who welcomed brothers" }
+    answer: 2
+    explain: { zh: "约翰三书 9-10 节说，丢特腓好为首，不接待使徒，用恶言妄论他们，自己不接待弟兄，有人愿意接待，他就禁止，并且把那人赶出教会。这是滥用权力的例子。", en: "3 John 9-10: Diotrephes loved to be first, refused the apostles, slandered them, would not welcome the brothers, stopped those who wanted to, and put them out of the church. It is an example of abused authority." }
 ---
 
 ## 先停一停 | Pause first

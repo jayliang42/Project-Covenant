@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约翰一书说，我们的心若责备我们，怎么样？", en: "According to 1 John, what is true if our heart condemns us?" }
     options:
-      - { zh: "神比我们的心大，一切事没有不知道的", en: "God is greater than our heart, and knows all things" }
-      - { zh: "我们就不能再到神面前", en: "We can no longer come before God" }
-      - { zh: "我们要先惩罚自己", en: "We must first punish ourselves" }
-    answer: 0
-    explain: { zh: "见约翰一书 3:20。", en: "See 1 John 3:20." }
+      - { zh: "我们要先惩罚自己才行", en: "We must punish ourselves first" }
+      - { zh: "神比我们的心大，一切事没有不知道的", en: "God is greater than our heart and knows everything" }
+      - { zh: "我们就不能再到神面前", en: "We can no longer come to God" }
+    answer: 1
+    explain: { zh: "约翰一书 3:20 说，我们的心若责备我们，神比我们的心大，一切事没有不知道的。罪疚感不是最后的判决，神的判断比我们的感觉大。若罪疚感长期压着你，也可以找牧者或辅导人员谈谈。", en: "1 John 3:20: if our heart condemns us, God is greater than our heart and knows all things. Guilt feelings are not the final verdict. If guilt weighs on you for a long time, consider talking with a pastor or counselor." }
   - q: { zh: "彼得三次不认主以后，复活的耶稣怎样对待他？", en: "After Peter denied him three times, how did the risen Jesus treat him?" }
     options:
-      - { zh: "三次问他“你爱我吗”，并且托付他喂养主的羊", en: "He asked him three times, “Do you have affection for me?” and entrusted him to feed his sheep" }
-      - { zh: "不再理他", en: "He ignored him" }
-      - { zh: "让他离开门徒的群体", en: "He sent him away from the disciples" }
-    answer: 0
-    explain: { zh: "见约翰福音 21:15-17。", en: "See John 21:15-17." }
+      - { zh: "从此不再理会他", en: "Ignored him from then on" }
+      - { zh: "叫他离开门徒的群体", en: "Sent him away from the disciples" }
+      - { zh: "三次问“你爱我吗”，托付他喂养主的羊", en: "Asked three times “Do you love me?” and entrusted his sheep" }
+    answer: 2
+    explain: { zh: "彼得三次不认主。复活的耶稣三次问他“你爱我吗”，每次都托付他喂养主的羊（约 21:15-17）。耶稣没有回避失败，也把使命重新交给他。", en: "Peter denied Jesus three times. The risen Jesus asked him three times, “Do you love me?” and each time entrusted him with his sheep (John 21:15-17). Jesus faced the failure and restored his calling." }
 ---
 
 ## 两种忧愁 | Two kinds of sorrow

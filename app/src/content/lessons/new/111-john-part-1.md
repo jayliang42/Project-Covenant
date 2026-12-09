@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约翰说他写这本书的目的是什么？", en: "What does John say is the purpose of his book?" }
     options:
-      - { zh: "叫人信耶稣是基督，是神的儿子，因他的名得生命", en: "That people may believe Jesus is the Christ, the Son of God, and have life in his name" }
-      - { zh: "记录犹太人的全部历史", en: "To record the whole history of the Jews" }
-      - { zh: "教人怎样做生意", en: "To teach people how to do business" }
-    answer: 0
-    explain: { zh: "见约翰福音 20:31。", en: "See John 20:31." }
+      - { zh: "教人遵守全部的律法", en: "To teach the whole law" }
+      - { zh: "叫人信耶稣是基督，因他的名得生命", en: "That people believe Jesus is the Christ and have life" }
+      - { zh: "记录犹太人的全部历史", en: "To record all Jewish history" }
+    answer: 1
+    explain: { zh: "约翰福音 20:31 说，记这些事要叫你们信耶稣是基督，是神的儿子，并且叫你们信了他，就可以因他的名得生命。", en: "John 20:31: these are written that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name." }
   - q: { zh: "施洗约翰看见耶稣的时候说什么？", en: "What did John the Baptist say when he saw Jesus?" }
     options:
       - { zh: "看哪，神的羔羊", en: "Behold, the Lamb of God" }
-      - { zh: "看哪，以色列的王来了", en: "Behold, the king of Israel has come" }
-      - { zh: "我不认识这个人", en: "I do not know this man" }
+      - { zh: "看哪，以色列的王", en: "Behold, the King of Israel" }
+      - { zh: "看哪，那位先知", en: "Behold, the Prophet" }
     answer: 0
-    explain: { zh: "见约翰福音 1:29。", en: "See John 1:29." }
+    explain: { zh: "约翰福音 1:29 说，次日，约翰看见耶稣来到他那里，就说：看哪，神的羔羊，除去世人罪孽的。", en: "John 1:29: the next day John saw Jesus coming and said, behold, the Lamb of God, who takes away the sin of the world." }
 ---
 
 ## 这卷书的背景 | About this book

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣在十字架上最后说了什么？", en: "What did Jesus say last on the cross?" }
     options:
+      - { zh: "我交在你手里", en: "Into your hands" }
       - { zh: "成了", en: "It is finished" }
-      - { zh: "我还会回来", en: "I will come back" }
-      - { zh: "我失败了", en: "I have failed" }
-    answer: 0
-    explain: { zh: "见约翰福音 19:30。", en: "See John 19:30." }
+      - { zh: "我渴了", en: "I am thirsty" }
+    answer: 1
+    explain: { zh: "约翰福音 19:30 说，耶稣尝了那醋，就说：“成了！”便低下头，将灵魂交付神了。“我渴了”是稍前的话（19:28），“交在你手里”记在路加福音 23:46。", en: "John 19:30: when Jesus had received the sour wine, he said, “It is finished,” bowed his head and gave up his spirit. “I am thirsty” came just before (19:28); “into your hands” is in Luke 23:46." }
   - q: { zh: "多马看见复活的耶稣，说了什么？", en: "What did Thomas say when he saw the risen Jesus?" }
     options:
+      - { zh: "这是不可能的", en: "This is impossible" }
+      - { zh: "老师，你是谁？", en: "Teacher, who are you?" }
       - { zh: "我的主！我的神！", en: "My Lord and my God!" }
-      - { zh: "这不可能", en: "This is impossible" }
-      - { zh: "你是谁？", en: "Who are you?" }
-    answer: 0
-    explain: { zh: "见约翰福音 20:28。", en: "See John 20:28." }
+    answer: 2
+    explain: { zh: "多马说除非看见钉痕，他总不信。八天以后耶稣让他摸伤痕，多马说：“我的主！我的神！”（约 20:28）耶稣说，那没有看见就信的有福了（20:29）。", en: "Thomas said he would not believe without seeing the nail marks. Eight days later Jesus invited him to touch, and Thomas said, “My Lord and my God!” (John 20:28). Jesus said, blessed are those who have not seen and believed (20:29)." }
 ---
 
 ## 被捕和受审 | Arrest and trial

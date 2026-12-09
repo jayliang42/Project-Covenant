@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "耶稣喂饱五千人以后，说自己是什么？", en: "After feeding the five thousand, what did Jesus call himself?" }
     options:
+      - { zh: "羊的门", en: "The gate for the sheep" }
       - { zh: "生命的粮", en: "The bread of life" }
-      - { zh: "葡萄园的主人", en: "The owner of the vineyard" }
-      - { zh: "圣殿的祭司", en: "A temple priest" }
-    answer: 0
-    explain: { zh: "见约翰福音 6:35。", en: "See John 6:35." }
+      - { zh: "世界的光", en: "The light of the world" }
+    answer: 1
+    explain: { zh: "喂饱五千人以后，耶稣说：我就是生命的粮，到我这里来的，必定不饿；信我的，永远不渴（约 6:35）。“世界的光”和“羊的门”是他在第 8 章和第 10 章说的。", en: "After feeding the five thousand, Jesus said, I am the bread of life; whoever comes to me will not hunger (John 6:35). “Light of the world” and “the gate” come in chapters 8 and 10." }
   - q: { zh: "耶稣说好牧人为羊做什么？", en: "What does Jesus say the good shepherd does for the sheep?" }
     options:
-      - { zh: "为羊舍命", en: "Lays down his life for the sheep" }
-      - { zh: "把羊卖掉", en: "Sells the sheep" }
-      - { zh: "遇见狼就逃走", en: "Runs away when the wolf comes" }
-    answer: 0
-    explain: { zh: "见约翰福音 10:11。", en: "See John 10:11." }
+      - { zh: "遇见狼就逃走", en: "Flees from wolves" }
+      - { zh: "为羊舍命", en: "Lays down his life for them" }
+      - { zh: "把羊卖掉", en: "Sells them" }
+    answer: 1
+    explain: { zh: "耶稣说：我是好牧人，好牧人为羊舍命（约 10:11）。雇工看见狼来就逃走，因为羊不是他自己的（10:12-13）。", en: "Jesus said, I am the good shepherd; the good shepherd lays down his life for the sheep (John 10:11). The hired hand flees from wolves because the sheep are not his (10:12-13)." }
 ---
 
 ## 毕士大池边 | At the pool of Bethesda

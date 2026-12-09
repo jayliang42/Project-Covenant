@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "迦勒八十五岁的时候说了什么？", en: "What did Caleb say at eighty-five?" }
     options:
-      - { zh: "他还是强壮，求约书亚把那山地给他", en: "He was still strong, and asked Joshua for the hill country" }
-      - { zh: "他要退休回家休息", en: "He wanted to retire and rest" }
-      - { zh: "他什么都做不了了", en: "He could no longer do anything" }
-    answer: 0
-    explain: { zh: "见约书亚记 14:10-12。", en: "See Joshua 14:10-12." }
+      - { zh: "他把产业让给年轻的人", en: "He gave his share to the young" }
+      - { zh: "他还和从前一样强壮，求那山地", en: "Still strong as before, he asked for the hill country" }
+      - { zh: "他年纪大了，要回家休息", en: "He was old and would retire" }
+    answer: 1
+    explain: { zh: "迦勒说，他八十五岁了，还是强壮，像摩西打发他去窥探的那天一样；他求约书亚把亚衲人所住的山地给他（书 14:10-12）。年老不一定意味着停止。", en: "Caleb said that at eighty-five he was as strong as when Moses sent him out, and asked Joshua for the hill country where the Anakim lived (Joshua 14:10-12). Old age need not mean stopping." }
   - q: { zh: "哥林多后书 4:16 说，外体虽然毁坏，内心怎样？", en: "According to 2 Corinthians 4:16, though the outward self decays, what happens to the inward self?" }
     options:
-      - { zh: "一天新似一天", en: "It is renewed day by day" }
-      - { zh: "也一起衰败", en: "It decays as well" }
-      - { zh: "停在原地", en: "It stays the same" }
+      - { zh: "一天新似一天", en: "Renewed day by day" }
+      - { zh: "也跟着一起衰败", en: "Wasting away as well" }
+      - { zh: "停在原来的样子", en: "Staying the same" }
     answer: 0
-    explain: { zh: "见哥林多后书 4:16。", en: "See 2 Corinthians 4:16." }
+    explain: { zh: "保罗说，我们不丧胆；外体虽然毁坏，内心却一天新似一天（林后 4:16）。身体衰老的时候，内在的生命仍可以成长。", en: "Paul wrote that we do not lose heart: though our outer self is wasting away, our inner self is renewed day by day (2 Corinthians 4:16). As the body ages, the inner life can still grow." }
 ---
 
 ## 诚实地面对年老 | Facing old age plainly

@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "雅各用什么比喻来讲忍耐？", en: "What picture does James use to describe patience?" }
     options:
-      - { zh: "农夫等候秋雨春雨", en: "A farmer waiting for the early and late rain" }
-      - { zh: "士兵打仗", en: "A soldier in battle" }
-      - { zh: "商人做买卖", en: "A merchant trading" }
-    answer: 0
-    explain: { zh: "见雅各书 5:7。", en: "See James 5:7." }
+      - { zh: "商人等候船到", en: "A merchant awaiting ships" }
+      - { zh: "农夫等候秋雨春雨", en: "A farmer waiting for the rains" }
+      - { zh: "士兵等候出征", en: "A soldier awaiting battle" }
+    answer: 1
+    explain: { zh: "雅各书 5:7 说，看哪，农夫忍耐等候地里宝贵的出产，直到得了秋雨春雨。庄稼要按季节生长，不能催。", en: "James 5:7: the farmer waits patiently for the precious fruit of the earth until it receives the early and late rains. Crops grow by seasons and cannot be hurried." }
   - q: { zh: "箴言说，不轻易发怒的人胜过什么？", en: "According to Proverbs, one who is slow to anger is better than whom?" }
     options:
       - { zh: "勇士", en: "The mighty" }
       - { zh: "富人", en: "The rich" }
-      - { zh: "君王", en: "Kings" }
+      - { zh: "智者", en: "The wise" }
     answer: 0
-    explain: { zh: "见箴言 16:32。", en: "See Proverbs 16:32." }
+    explain: { zh: "箴言 16:32 说，不轻易发怒的，胜过勇士；治服己心的，强如取城。控制自己比征服别人更难。", en: "Proverbs 16:32: one slow to anger is better than the mighty, and one who rules his spirit than one who takes a city. Self-control is harder than conquest." }
 ---
 
 ## 神的忍耐 | God's patience
