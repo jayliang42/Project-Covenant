@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "“使徒后教父”指的是什么人？", en: "Who are the Apostolic Fathers?" }
     options:
-      - { zh: "1–2 世纪的基督徒作者，据信认识使徒或深受使徒影响，他们的著作没有收入新约", en: "Christian writers of the first and second centuries believed to have known the apostles or been strongly influenced by them, whose works are not in the New Testament" }
-      - { zh: "十二使徒本人", en: "The twelve apostles themselves" }
-      - { zh: "宗教改革时期的神学家", en: "Theologians of the Reformation" }
-    answer: 0
+      - { zh: "4 世纪大公会议的主教", en: "4th-century council bishops" }
+      - { zh: "中世纪修道院的院长", en: "Medieval abbots" }
+      - { zh: "1–2 世纪受使徒影响的作者", en: "1st–2nd century writers influenced by the apostles" }
+    answer: 2
     explain: { zh: "包括罗马的革利免、伊格纳修、坡旅甲、帕皮亚，以及《十二使徒遗训》等作者不详的作品。", en: "They include Clement of Rome, Ignatius, Polycarp, Papias, and anonymous works such as the Didache." }
   - q: { zh: "游斯丁在《第一护教书》里怎样描写主日聚会？", en: "How does Justin describe Sunday worship in his First Apology?" }
     options:
-      - { zh: "诵读使徒的回忆录或先知的书，然后有人讲解劝勉，一起祷告，分享饼和酒，收集捐献帮助孤儿寡妇", en: "Reading the memoirs of the apostles or the prophets, then exhortation, prayers, sharing bread and wine, and a collection for orphans and widows" }
-      - { zh: "只有唱歌", en: "Only singing" }
-      - { zh: "他没有写到聚会", en: "He did not describe worship" }
-    answer: 0
+      - { zh: "只有长时间的禁食和唱诗", en: "Only long fasting and singing" }
+      - { zh: "只有洗礼，没有圣餐", en: "Only baptism, no Eucharist" }
+      - { zh: "读经、讲解、祷告、分饼和杯、帮助孤寡", en: "Reading, exhortation, prayer, bread and cup, giving for widows and orphans" }
+    answer: 2
     explain: { zh: "这是现存最早的完整描写主日崇拜的文字之一，大约写于主后 155 年。", en: "This is one of the earliest surviving full descriptions of Sunday worship, written around AD 155." }
 sources:
   - label: { zh: "使徒后教父（维基百科）", en: "Apostolic Fathers (Wikipedia)" }

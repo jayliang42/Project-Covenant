@@ -28,10 +28,10 @@ reflect:
 check:
   - q: { zh: "新约哪几处引用“匠人所弃的石头”这句诗篇？", en: "Where does the New Testament quote the psalm about “the stone which the builders rejected”?" }
     options:
-      - { zh: "耶稣在马太福音 21:42 引用，彼得前书 2:7 也引用", en: "Jesus quotes it in Matthew 21:42, and 1 Peter 2:7 quotes it too" }
-      - { zh: "只有创世记引用", en: "Only Genesis quotes it" }
-      - { zh: "新约没有引用", en: "The New Testament never quotes it" }
-    answer: 0
+      - { zh: "约翰福音 1:14 和希伯来书 1:3", en: "John 1:14 and Hebrews 1:3" }
+      - { zh: "罗马书 8:28 和雅各书 1:17", en: "Romans 8:28 and James 1:17" }
+      - { zh: "马太福音 21:42 和彼得前书 2:7", en: "Matthew 21:42 and 1 Peter 2:7" }
+    answer: 2
     explain: { zh: "诗篇 118:22 在新约里多次出现，例如马太福音 21:42、使徒行传 4:11 和彼得前书 2:7。", en: "Psalm 118:22 appears several times in the New Testament, for example Matthew 21:42, Acts 4:11, and 1 Peter 2:7." }
   - q: { zh: "保罗说以色列人在旷野所喝的“灵磐石”是谁？", en: "Whom does Paul say was the “spiritual rock” Israel drank from in the wilderness?" }
     options:

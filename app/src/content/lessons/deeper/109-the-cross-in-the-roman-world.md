@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "罗马人主要用十字架处死哪些人？", en: "Whom did the Romans mainly crucify?" }
     options:
-      - { zh: "奴隶、海盗、叛乱者等，后来也包括下层的平民", en: "Slaves, pirates, rebels, and the like, later also lower-class citizens" }
-      - { zh: "元老院的议员", en: "Members of the Senate" }
-      - { zh: "只处死外国的国王", en: "Only foreign kings" }
+      - { zh: "奴隶、海盗、叛乱者", en: "Slaves, pirates and rebels" }
+      - { zh: "犯罪的罗马公民", en: "Roman citizens who committed crimes" }
+      - { zh: "战败的外国君王", en: "Defeated foreign kings" }
     answer: 0
     explain: { zh: "十字架刑罚原本是给奴隶的，后来扩大到下层的人。西塞罗称它是最残酷、最可憎的刑罚。", en: "Crucifixion was originally reserved for slaves and was later extended to the lower classes. Cicero called it a most cruel and disgusting punishment." }
   - q: { zh: "1968 年在耶路撒冷附近发现了什么？", en: "What was found near Jerusalem in 1968?" }
     options:
-      - { zh: "一个被钉十字架的人的遗骨，脚跟骨里还有一根钉子", en: "The remains of a crucified man, with a nail still through his heel bone" }
-      - { zh: "耶稣的十字架", en: "The cross of Jesus" }
-      - { zh: "彼拉多的宫殿", en: "Pilate's palace" }
+      - { zh: "一具被钉十字架者的遗骨，脚跟里还有钉子", en: "Remains of a crucified man with a nail in his heel" }
+      - { zh: "刻有彼拉多名字的石碑", en: "A stone bearing Pilate's name" }
+      - { zh: "该亚法家族的骨灰盒", en: "The ossuary of Caiaphas' family" }
     answer: 0
     explain: { zh: "这个人名叫约哈难（Jehohanan），钉子长约 11.5 厘米，尖端弯曲，可能因此拔不出来。", en: "The man was named Jehohanan. The nail was about 11.5 cm long, and its bent tip may have prevented its removal." }
 sources:

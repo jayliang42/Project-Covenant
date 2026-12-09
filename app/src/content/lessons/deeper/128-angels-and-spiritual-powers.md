@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "约翰在天使脚前俯伏要拜他，天使怎样回答？", en: "When John fell down to worship the angel, how did the angel respond?" }
     options:
-      - { zh: "“千万不可！……你要敬拜神”", en: "“See you don't do it! ... Worship God.”" }
-      - { zh: "接受了他的敬拜", en: "He accepted the worship" }
-      - { zh: "什么也没有说", en: "He said nothing" }
-    answer: 0
+      - { zh: "你可以敬拜我，因为我是神差来的", en: "You may worship me, for God sent me" }
+      - { zh: "你要先向天上的长老下拜", en: "Bow first to the heavenly elders" }
+      - { zh: "千万不可！你要敬拜神", en: "Don't do it! Worship God" }
+    answer: 2
     explain: { zh: "见启示录 22:8-9。歌罗西书 2:18 也警告不可敬拜天使。", en: "See Revelation 22:8-9. Colossians 2:18 also warns against worshipping angels." }
   - q: { zh: "约翰一书说神的儿子显现出来是为了什么？", en: "According to 1 John, why was the Son of God revealed?" }
     options:
+      - { zh: "为要审判堕落的天使", en: "To judge fallen angels" }
+      - { zh: "为要建立地上的王国", en: "To establish an earthly kingdom" }
       - { zh: "为要除灭魔鬼的作为", en: "To destroy the works of the devil" }
-      - { zh: "为要和魔鬼和平共处", en: "To make peace with the devil" }
-      - { zh: "为要把权柄交给天使", en: "To hand authority to the angels" }
-    answer: 0
-    explain: { zh: "见约翰一书 3:8。", en: "See 1 John 3:8." }
+    answer: 2
+    explain: { zh: "约翰一书 3:8 说：“神的儿子显现出来，为要除灭魔鬼的作为。”新约一面严肃对待灵界的恶势力，一面宣告基督已经得胜（西 2:15）。", en: "1 John 3:8: “To this end the Son of God was revealed: that he might destroy the works of the devil.” The New Testament takes evil spiritual powers seriously while declaring Christ's victory over them (Colossians 2:15)." }
 sources:
   - label: { zh: "护守天使（维基百科）", en: "Guardian angel (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Guardian_angel"

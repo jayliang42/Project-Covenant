@@ -40,9 +40,9 @@ check:
     explain: { zh: "经文说的是“贪财”，也就是爱钱的心。前面几节说：“敬虔加上知足的心便是大利了”（提前 6:6）。", en: "The text speaks of the love of money. A few verses earlier it says, “Godliness with contentment is great gain” (1 Timothy 6:6)." }
   - q: { zh: "关于教牧书信的作者，学者有哪些看法？", en: "What views do scholars hold on the authorship of the Pastoral Epistles?" }
     options:
-      - { zh: "传统认为是保罗，许多学者认为是后人，也有人仍认为是保罗", en: "Tradition says Paul; many scholars say a later writer; some still say Paul" }
-      - { zh: "所有学者都认为是路加代笔", en: "All scholars say Luke wrote them for Paul" }
-      - { zh: "所有学者都认为是提摩太自己写的", en: "All scholars say Timothy wrote them" }
+      - { zh: "传统认为是保罗，学者看法不一", en: "Tradition says Paul; scholars are divided" }
+      - { zh: "所有学者都认为是路加代笔", en: "All scholars say Luke wrote them" }
+      - { zh: "所有学者都认为是提摩太写的", en: "All scholars say Timothy wrote them" }
     answer: 0
     explain: { zh: "主张后人所写的理由包括用词、教会组织和保罗生平的差异。主张保罗所写的学者认为，用词不同是因为收信人是保罗亲近的同工。", en: "Arguments for a later author include differences in vocabulary, church structure, and the picture of Paul's life. Scholars who hold to Pauline authorship argue that the differences reflect the recipients, who were Paul's close co-workers." }
 sources:

@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "传道书里常译作“虚空”的希伯来文 *hevel*，字面意思是什么？", en: "What does the Hebrew word *hevel*, often translated “vanity,” literally mean?" }
     options:
-      - { zh: "一片空地", en: "An empty field" }
-      - { zh: "一个影子", en: "A shadow" }
+      - { zh: "一片荒地、一堆土", en: "A wasteland, a heap of dust" }
+      - { zh: "一个影子、一场梦", en: "A shadow, a dream" }
       - { zh: "一口气、一阵雾", en: "A breath, a vapor" }
     answer: 2
     explain: { zh: "引申的意思是短暂、抓不住、没有实质。传道者说的“虚空”，多半是说事物像一口气一样留不住。", en: "Figuratively it means fleeting, ungraspable, insubstantial. When the Preacher says “vanity,” he usually means things that, like a breath, cannot be held on to." }
   - q: { zh: "传道书一再说什么是“出于神的手”？", en: "What does Ecclesiastes repeatedly say comes “from the hand of God”?" }
     options:
-      - { zh: "吃喝，在劳碌中享福", en: "Eating, drinking and enjoying one's work" }
-      - { zh: "财富和名声", en: "Wealth and fame" }
-      - { zh: "长寿和子孙", en: "Long life and descendants" }
+      - { zh: "吃喝，在劳碌中享福", en: "Eating, drinking and enjoying one's toil" }
+      - { zh: "财富、名声和权力", en: "Wealth, fame and power" }
+      - { zh: "长寿、子孙和产业", en: "Long life, children and land" }
     answer: 0
     explain: { zh: "见传道书 2:24；另见 3:13、5:18、9:7。在“日光之下”留不住的世界里，传道者仍然把日常的喜乐看作神的恩赐。", en: "See Ecclesiastes 2:24; also 3:13, 5:18, and 9:7. In a world “under the sun” where nothing lasts, the Preacher still sees everyday joy as God's gift." }
 sources:

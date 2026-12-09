@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "和合本的“申初”，原文是什么时候？", en: "What original time does the Chinese Union Version's shen chu render?" }
     options:
-      - { zh: "“第九时”，大约是下午三点", en: "“The ninth hour,” about three in the afternoon" }
-      - { zh: "半夜", en: "Midnight" }
-      - { zh: "清早六点", en: "Six in the morning" }
-    answer: 0
+      - { zh: "第六时，大约中午十二点", en: "The sixth hour, about noon" }
+      - { zh: "第三时，大约上午九点", en: "The third hour, about 9 a.m." }
+      - { zh: "第九时，大约下午三点", en: "The ninth hour, about 3 p.m." }
+    answer: 2
     explain: { zh: "白天从日出算起，第九时大约是下午三点，正是中国时辰里申时开始的时候。", en: "Daytime hours were counted from sunrise, so the ninth hour was about 3 p.m., the start of the Chinese shen period." }
   - q: { zh: "耶稣在海面上走向门徒是“四更天”。这大约是什么时候？", en: "Jesus walked on the sea toward the disciples in the fourth watch. About when was that?" }
     options:
-      - { zh: "天亮以前，大约凌晨三点到六点", en: "Before dawn, roughly 3 to 6 a.m." }
-      - { zh: "中午", en: "Noon" }
-      - { zh: "傍晚", en: "Early evening" }
-    answer: 0
+      - { zh: "黄昏，大约下午六点以后", en: "Evening, after about 6 p.m." }
+      - { zh: "天亮以前，大约凌晨三点到六点", en: "Before dawn, about 3–6 a.m." }
+      - { zh: "半夜，大约晚上九点到十二点", en: "Late night, about 9 p.m. to midnight" }
+    answer: 1
     explain: { zh: "罗马人把夜里分成四段，第四段是天亮以前的最后一段时间。", en: "The Romans divided the night into four watches; the fourth was the last stretch before dawn." }
 sources:
   - label: { zh: "耶稣在第几时被钉十字架？（The Gospel Coalition）", en: "What Hour Was Jesus Crucified? (The Gospel Coalition)" }

@@ -29,16 +29,16 @@ check:
   - q: { zh: "“会堂”（synagogue）这个希腊词的意思是什么？", en: "What does the Greek word “synagogue” mean?" }
     options:
       - { zh: "聚集、集会", en: "Gathering, assembly" }
-      - { zh: "祭坛", en: "Altar" }
-      - { zh: "王宫", en: "Palace" }
+      - { zh: "学习、教导", en: "Study, teaching" }
+      - { zh: "祷告、敬拜", en: "Prayer, worship" }
     answer: 0
     explain: { zh: "希伯来文的说法是 bet knesset，意思是“聚会的房子”。会堂里不献祭，献祭只在耶路撒冷的圣殿。", en: "The Hebrew term is bet knesset, “house of assembly.” Sacrifices were not offered in synagogues; sacrifice belonged to the temple in Jerusalem." }
   - q: { zh: "1913 年在耶路撒冷发现的提奥多图铭文说，那座会堂是为什么建的？", en: "According to the Theodotos inscription found in Jerusalem in 1913, what was that synagogue built for?" }
     options:
-      - { zh: "为了诵读律法、教导诫命，还附有接待外地来客的客房", en: "For the reading of the Law and teaching the commandments, with guest rooms for visitors from abroad" }
-      - { zh: "为了献祭", en: "For offering sacrifices" }
-      - { zh: "为了存放王的财宝", en: "For storing the king's treasure" }
-    answer: 0
+      - { zh: "审判地方上的案件", en: "Judging local legal cases" }
+      - { zh: "诵读律法、教导诫命，并接待外地客人", en: "Reading the law, teaching the commandments and hosting travelers" }
+      - { zh: "向罗马皇帝献祭", en: "Offering sacrifice for the emperor" }
+    answer: 1
     explain: { zh: "这块希腊文铭文大约属于主后 70 年以前，现藏耶路撒冷的洛克菲勒博物馆。", en: "This Greek inscription dates to before AD 70 and is kept at the Rockefeller Museum in Jerusalem." }
 sources:
   - label: { zh: "会堂（维基百科）", en: "Synagogue (Wikipedia)" }

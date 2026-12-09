@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "和合本里的“耶和华”，在英文译本里常怎样表示？", en: "How do English Bibles commonly render the name that the Chinese Union Version transliterates as Yehehua?" }
     options:
-      - { zh: "用小号大写的 LORD，有的译本（如 WEB）用 Yahweh", en: "As LORD in small capitals; some versions, such as the WEB, use Yahweh" }
-      - { zh: "用 God", en: "As God" }
-      - { zh: "不翻译", en: "It is left out" }
-    answer: 0
+      - { zh: "Master 或 Ruler", en: "Master or Ruler" }
+      - { zh: "小号大写的 LORD，或 Yahweh", en: "Small-capital LORD, or Yahweh" }
+      - { zh: "首字母大写的 God", en: "Capitalized God" }
+    answer: 1
     explain: { zh: "这个名字在希伯来圣经里出现大约六千八百次。", en: "The name appears about 6,800 times in the Hebrew Bible." }
   - q: { zh: "耶稣用哪个亚兰文的称呼称神？", en: "Which Aramaic word did Jesus use to address God?" }
     options:
-      - { zh: "“阿爸”，就是父亲", en: "“Abba,” meaning father" }
-      - { zh: "“以利”", en: "“Eli”" }
-      - { zh: "“沙代”", en: "“Shaddai”" }
-    answer: 0
+      - { zh: "沙代", en: "Shaddai" }
+      - { zh: "阿爸", en: "Abba" }
+      - { zh: "以利", en: "Eli" }
+    answer: 1
     explain: { zh: "见马可福音 14:36。保罗说，信徒因圣灵也呼叫“阿爸！父！”（罗 8:15）。", en: "See Mark 14:36. Paul says believers, by the Spirit, also cry “Abba! Father!” (Romans 8:15)." }
 sources:
   - label: { zh: "四字神名（维基百科）", en: "Tetragrammaton (Wikipedia)" }

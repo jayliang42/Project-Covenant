@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "“肘”这个单位是怎样来的？", en: "Where does the cubit come from?" }
     options:
-      - { zh: "从手肘到中指尖的长度，大约四十多到五十多厘米", en: "The length from the elbow to the tip of the middle finger, roughly 44 to 53 cm" }
-      - { zh: "一个人一步的距离", en: "The length of one step" }
-      - { zh: "一天能走的路", en: "The distance walked in a day" }
-    answer: 0
+      - { zh: "一个人一步的距离", en: "One step's length" }
+      - { zh: "脚跟到脚尖的长度", en: "Heel to toe" }
+      - { zh: "手肘到中指尖的长度", en: "Elbow to fingertip" }
+    answer: 2
     explain: { zh: "古代的肘长短不一，大约在 44 到 53 厘米之间。和合本在约翰福音 21:8 加了小字：“一肘约有今时尺半”。", en: "Ancient cubits varied, roughly 44 to 53 cm. The Chinese Union Version adds a note at John 21:8: one cubit is about a foot and a half in the Chinese measure of the time." }
   - q: { zh: "以马忤斯离耶路撒冷“约有二十五里”，原文是多少？", en: "Emmaus was “sixty stadia” from Jerusalem. How does the Chinese Union Version express this?" }
     options:
-      - { zh: "原文是六十斯塔迪，和合本换算成了中国的“二十五里”", en: "As twenty-five Chinese li, converting from sixty stadia" }
-      - { zh: "原文就是二十五里", en: "The original says twenty-five li" }
-      - { zh: "原文是六十肘", en: "The original says sixty cubits" }
+      - { zh: "六十斯塔迪，和合本换算成二十五里", en: "Sixty stadia, converted to twenty-five li" }
+      - { zh: "二十五罗马里", en: "Twenty-five Roman miles" }
+      - { zh: "六十肘", en: "Sixty cubits" }
     answer: 0
     explain: { zh: "一个斯塔迪大约一百八十多米，六十斯塔迪大约十一公里。", en: "A stadion was roughly 185 metres, so sixty stadia was about eleven kilometres." }
 sources:

@@ -29,17 +29,17 @@ check:
   - q: { zh: "保罗说“二人成为一体”是指着什么说的极大的奥秘？", en: "According to Paul, what great mystery does “the two will become one flesh” point to?" }
     options:
       - { zh: "基督和教会", en: "Christ and the church" }
-      - { zh: "律法和先知", en: "The law and the prophets" }
-      - { zh: "天和地", en: "Heaven and earth" }
+      - { zh: "神和以色列", en: "God and Israel" }
+      - { zh: "亚当和夏娃", en: "Adam and Eve" }
     answer: 0
-    explain: { zh: "见以弗所书 5:31-32。", en: "See Ephesians 5:31-32." }
+    explain: { zh: "保罗引用创世记 2:24“二人成为一体”，接着说：“这是极大的奥秘，但我是指着基督和教会说的”（弗 5:31-32）。旧约常用婚姻比喻神和以色列，保罗把它用在基督和教会身上。", en: "Paul quotes Genesis 2:24, “the two will become one flesh,” and adds, “This mystery is great, but I speak concerning Christ and of the assembly” (Ephesians 5:31-32). The Old Testament pictures God and Israel as married; Paul applies it to Christ and the church." }
   - q: { zh: "耶稣在哪里行了第一个神迹？", en: "Where did Jesus perform his first sign?" }
     options:
       - { zh: "加利利迦拿的婚宴上", en: "At a wedding in Cana of Galilee" }
-      - { zh: "耶路撒冷的圣殿里", en: "In the temple in Jerusalem" }
-      - { zh: "加利利海上", en: "On the Sea of Galilee" }
+      - { zh: "迦百农的会堂里", en: "In the synagogue at Capernaum" }
+      - { zh: "约旦河边受洗以后", en: "At the Jordan after his baptism" }
     answer: 0
-    explain: { zh: "见约翰福音 2:1-11。", en: "See John 2:1-11." }
+    explain: { zh: "约翰福音 2:1-11 记载耶稣在迦拿的婚宴上把水变成酒，说这是“头一件神迹”。耶稣的事工从一场婚宴开始，启示录则以羔羊的婚筵作结（启 19:7-9）。", en: "John 2:1-11 records Jesus turning water into wine at the wedding in Cana, calling it his first sign. Jesus' ministry begins at a wedding feast, and Revelation ends with the marriage supper of the Lamb (Revelation 19:7-9)." }
 ---
 
 ## 起初的婚姻 | The first marriage

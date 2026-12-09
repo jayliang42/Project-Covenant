@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "重洗派最主要的特点是什么？", en: "What was the Anabaptists' most distinctive conviction?" }
     options:
-      - { zh: "洗礼只给自己认信基督的人", en: "Baptism is only for those who themselves confess faith in Christ" }
-      - { zh: "不需要洗礼", en: "Baptism is unnecessary" }
-      - { zh: "每年都要受洗", en: "Baptism should be repeated every year" }
+      - { zh: "洗礼只给自己认信的人", en: "Baptism only for those who confess faith" }
+      - { zh: "洗礼要用浸水的方式", en: "Baptism must be by immersion" }
+      - { zh: "洗礼要在复活节举行", en: "Baptism must be at Easter" }
     answer: 0
     explain: { zh: "他们不承认婴儿洗礼，所以给已经在婴儿时受过洗的人再施洗，别人因此称他们为“重洗派”。", en: "They did not recognize infant baptism, so they baptized people already baptized as infants; others therefore called them “re-baptizers.”" }
   - q: { zh: "门诺会的名字来自谁？", en: "From whom do the Mennonites take their name?" }
     options:
-      - { zh: "门诺·西门斯，一位原来的天主教神父", en: "Menno Simons, a former Catholic priest" }
-      - { zh: "马丁·路德", en: "Martin Luther" }
-      - { zh: "约翰·加尔文", en: "John Calvin" }
-    answer: 0
+      - { zh: "康拉德·格列伯", en: "Conrad Grebel" }
+      - { zh: "巴尔塔撒·胡伯迈尔", en: "Balthasar Hubmaier" }
+      - { zh: "门诺·西门斯", en: "Menno Simons" }
+    answer: 2
     explain: { zh: "他在 1536 年离开天主教会，加入重洗派。", en: "He left the Catholic Church and joined the Anabaptists in 1536." }
 sources:
   - label: { zh: "重洗派（维基百科）", en: "Anabaptism (Wikipedia)" }

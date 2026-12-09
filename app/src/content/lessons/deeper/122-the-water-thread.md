@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "耶稣说“从他腹中要流出活水的江河来”，约翰福音解释这话是指什么？", en: "When Jesus spoke of “rivers of living water,” what does John's Gospel say he meant?" }
     options:
-      - { zh: "指着信他之人要受圣灵说的", en: "The Spirit, whom those believing in him were to receive" }
-      - { zh: "指约旦河", en: "The Jordan River" }
-      - { zh: "指圣殿里的洗濯盆", en: "The basin in the temple" }
-    answer: 0
-    explain: { zh: "见约翰福音 7:39。", en: "See John 7:39." }
+      - { zh: "耶稣受洗的约旦河", en: "The Jordan where Jesus was baptized" }
+      - { zh: "圣殿里献祭用的水", en: "Water used in temple sacrifices" }
+      - { zh: "信他之人要受的圣灵", en: "The Spirit whom believers would receive" }
+    answer: 2
+    explain: { zh: "耶稣在住棚节最后一天说，信他的人“从他腹中要流出活水的江河来”。约翰解释：“耶稣这话是指着信他之人要受圣灵说的”（约 7:38-39）。住棚节期间有从西罗亚池取水浇在祭坛上的习俗。", en: "On the last day of the Feast of Booths Jesus said rivers of living water would flow from those who believe. John explains: “he said this about the Spirit, which those believing in him were to receive” (John 7:38-39). During the feast water was drawn from Siloam and poured at the altar." }
   - q: { zh: "以西结在异象里看见的河从哪里流出来？", en: "In Ezekiel's vision, where does the river flow from?" }
     options:
-      - { zh: "从圣殿的门槛下", en: "From under the threshold of the temple" }
-      - { zh: "从伊甸园", en: "From the garden of Eden" }
-      - { zh: "从西奈山", en: "From Mount Sinai" }
+      - { zh: "从圣殿的门槛下", en: "From under the temple threshold" }
+      - { zh: "从伊甸园的河源", en: "From Eden's river source" }
+      - { zh: "从耶路撒冷的城门", en: "From Jerusalem's gate" }
     answer: 0
     explain: { zh: "见以西结书 47:1。这河所到之处，百物都必生活（结 47:9）。", en: "See Ezekiel 47:1. Wherever the river goes, everything will live (Ezekiel 47:9)." }
 sources:

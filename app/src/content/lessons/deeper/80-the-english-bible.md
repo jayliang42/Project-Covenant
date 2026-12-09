@@ -40,8 +40,8 @@ check:
     explain: { zh: "威克里夫圣经约在 1382–1395 年间从拉丁文武加大译本翻译。丁道尔的新约 1526 年在德国沃尔姆斯印刷，是最早直接从原文翻译的英文圣经之一。", en: "The Wycliffe Bible was translated from the Latin Vulgate around 1382–1395. Tyndale's New Testament was printed at Worms in Germany in 1526 and was among the first English Scriptures translated directly from the original languages." }
   - q: { zh: "中文和合本（1919）和英文圣经有什么关系？", en: "How is the Chinese Union Version (1919) connected with the English Bible?" }
     options:
-      - { zh: "直接从钦定本逐字翻译", en: "Translated word for word from the King James" }
-      - { zh: "从拉丁文武加大译本翻译", en: "Translated from the Latin Vulgate" }
+      - { zh: "直接从钦定本一句一句翻译过来", en: "Translated sentence by sentence from the King James" }
+      - { zh: "从拉丁文武加大译本翻译过来", en: "Translated from the Latin Vulgate" }
       - { zh: "以英文《修订本》为基础，再用原文核对", en: "Based on the English Revised Version, checked against the originals" }
     answer: 2
     explain: { zh: "英文《修订本》是钦定本的修订版。“圣经怎样来到中文世界”一课有更多介绍。", en: "The English Revised Version was a revision of the King James Version. The lesson on how the Bible came into Chinese says more." }

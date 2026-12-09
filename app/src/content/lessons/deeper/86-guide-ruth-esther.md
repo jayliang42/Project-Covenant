@@ -40,9 +40,9 @@ check:
     explain: { zh: "希伯来圣经里只有以斯帖记和雅歌没有明确提到神。七十士译本里的以斯帖记有一些增补，包括末底改和以斯帖的祷告；天主教和东正教把这些增补算作次经或第二正典。", en: "Esther and the Song of Songs are the only books of the Hebrew Bible that do not explicitly mention God. The Septuagint version of Esther includes additions, among them prayers of Mordecai and Esther; Catholic and Orthodox churches count these as deuterocanonical." }
   - q: { zh: "犹太人在哪个节期诵读路得记？", en: "At which festival do Jews read the book of Ruth?" }
     options:
-      - { zh: "普珥节", en: "Purim" }
-      - { zh: "七七节（五旬节）", en: "Shavuot (Pentecost)" }
-      - { zh: "住棚节", en: "Sukkot (Booths)" }
+      - { zh: "住棚节（收藏节）", en: "Sukkot (Booths)" }
+      - { zh: "七七节（五旬节）", en: "Shavuot (Weeks)" }
+      - { zh: "普珥节（掣签节）", en: "Purim (Lots)" }
     answer: 1
     explain: { zh: "路得的故事发生在大麦和小麦收割的时候，七七节正是收割的节期。普珥节读的是以斯帖记。", en: "Ruth's story takes place during the barley and wheat harvests, and Shavuot is a harvest festival. Esther is read at Purim." }
 further:

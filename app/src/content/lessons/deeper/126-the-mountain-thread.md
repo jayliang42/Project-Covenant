@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "所罗门把圣殿建在哪里？", en: "Where did Solomon build the temple?" }
     options:
-      - { zh: "摩利亚山上，耶布斯人阿珥楠的禾场", en: "On Mount Moriah, at the threshing floor of Ornan the Jebusite" }
-      - { zh: "西奈山上", en: "On Mount Sinai" }
-      - { zh: "迦密山上", en: "On Mount Carmel" }
-    answer: 0
+      - { zh: "橄榄山，城东的山坡", en: "The Mount of Olives, east of the city" }
+      - { zh: "摩利亚山，阿珥楠的禾场", en: "Mount Moriah, Ornan's threshing floor" }
+      - { zh: "锡安山，大卫的王宫旁", en: "Mount Zion, beside David's palace" }
+    answer: 1
     explain: { zh: "见历代志下 3:1。亚伯拉罕当年就是往“摩利亚地”去献以撒（创 22:2）。", en: "See 2 Chronicles 3:1. Abraham had gone to “the land of Moriah” to offer Isaac (Genesis 22:2)." }
   - q: { zh: "耶稣对撒马利亚妇人说，将来拜父会在哪里？", en: "What did Jesus tell the Samaritan woman about where the Father would be worshipped?" }
     options:
-      - { zh: "用心灵和诚实拜他，不局限在这山或耶路撒冷", en: "In spirit and truth, no longer tied to this mountain or to Jerusalem" }
-      - { zh: "只在耶路撒冷", en: "Only in Jerusalem" }
-      - { zh: "只在基利心山", en: "Only on Mount Gerizim" }
-    answer: 0
-    explain: { zh: "见约翰福音 4:21-24。", en: "See John 4:21-24." }
+      - { zh: "只能在耶路撒冷的圣殿", en: "Only in the Jerusalem temple" }
+      - { zh: "在基利心山上重建的殿", en: "In a rebuilt temple on Gerizim" }
+      - { zh: "用心灵和诚实拜他，不局限在哪座山", en: "In spirit and truth, not limited to a mountain" }
+    answer: 2
+    explain: { zh: "撒马利亚妇人问该在基利心山还是耶路撒冷礼拜。耶稣说时候将到，拜父也不在这山，也不在耶路撒冷；“神是个灵，所以拜他的必须用心灵和诚实拜他”（约 4:21-24）。", en: "The Samaritan woman asked whether to worship on Gerizim or in Jerusalem. Jesus said the hour was coming when people would worship the Father neither on this mountain nor in Jerusalem; “God is spirit, and those who worship him must worship in spirit and truth” (John 4:21-24)." }
 ---
 
 ## 摩利亚山：耶和华必预备 | Mount Moriah: Yahweh will provide

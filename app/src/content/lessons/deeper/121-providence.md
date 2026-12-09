@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "约瑟对哥哥们说的哪句话，常被用来说明神的护理？", en: "Which words of Joseph to his brothers are often used to illustrate providence?" }
     options:
-      - { zh: "“从前你们的意思是要害我，但神的意思原是好的”", en: "“You meant evil against me, but God meant it for good”" }
-      - { zh: "“我不再认你们是兄弟”", en: "“I no longer count you as brothers”" }
-      - { zh: "“这一切都是偶然的”", en: "“All this happened by chance”" }
-    answer: 0
+      - { zh: "你们不要在路上相争", en: "Don't quarrel on the way" }
+      - { zh: "你们的意思是要害我，但神的意思原是好的", en: "You meant evil, but God meant it for good" }
+      - { zh: "我是你们的兄弟约瑟", en: "I am Joseph your brother" }
+    answer: 1
     explain: { zh: "见创世记 50:20。哥哥们的恶意是真实的，神却借着这件事保全了许多人的性命。", en: "See Genesis 50:20. The brothers' evil intent was real, yet God used it to save many lives." }
   - q: { zh: "关于神的护理和人的自由，下面哪一种说法比较准确？", en: "Which statement about providence and human freedom is most accurate?" }
     options:
-      - { zh: "各传统都相信神掌管万事、人要为自己的行为负责，但怎样解释两者的关系看法不同", en: "Traditions agree that God rules all things and that people are responsible for their actions, but explain how these fit together differently" }
-      - { zh: "所有教会的解释完全一样", en: "All churches explain it in exactly the same way" }
-      - { zh: "护理的意思是人做什么都无所谓", en: "Providence means it does not matter what people do" }
-    answer: 0
+      - { zh: "护理表示人的选择没有意义", en: "Providence makes human choice meaningless" }
+      - { zh: "都信神掌管万事、人要负责，解释不同", en: "All affirm God's rule and human responsibility, explained differently" }
+      - { zh: "所有教会的解释完全一样", en: "All churches explain it identically" }
+    answer: 1
     explain: { zh: "改革宗、阿民念派和莫利纳主义对此有不同的解释，开放神论则是一个争议很大的少数看法。", en: "Reformed, Arminian, and Molinist theologians explain it differently, and open theism is a much-disputed minority view." }
 sources:
   - label: { zh: "神的护理（维基百科）", en: "Divine providence (Wikipedia)" }

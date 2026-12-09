@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "“吗哪”这个名字的来历是什么？", en: "Where does the name “manna” come from?" }
     options:
-      - { zh: "以色列人看见时彼此问“这是什么呢？”", en: "From the Israelites asking one another, “What is it?”" }
-      - { zh: "一位埃及法老的名字", en: "The name of an Egyptian pharaoh" }
-      - { zh: "一种麦子的名字", en: "The name of a kind of wheat" }
-    answer: 0
+      - { zh: "意思是“天上来的饼”", en: "It means “bread from heaven”" }
+      - { zh: "意思是“像芫荽子的”", en: "It means “like coriander seed”" }
+      - { zh: "以色列人问“这是什么呢？”", en: "The Israelites asked, “What is it?”" }
+    answer: 2
     explain: { zh: "见出埃及记 16:15。希伯来文“这是什么”（man hu）和“吗哪”发音相近。", en: "See Exodus 16:15. The Hebrew question man hu, “what is it?”, sounds like “manna.”" }
   - q: { zh: "耶稣受试探时，用哪一节经文回答魔鬼要他把石头变成食物？", en: "When tempted to turn stones into bread, which verse did Jesus quote?" }
     options:
-      - { zh: "申命记 8:3：“人活着，不是单靠食物”", en: "Deuteronomy 8:3: “Man shall not live by bread alone”" }
-      - { zh: "诗篇 23:1", en: "Psalm 23:1" }
-      - { zh: "创世记 1:1", en: "Genesis 1:1" }
-    answer: 0
+      - { zh: "不可试探主你的神", en: "You shall not test the Lord your God" }
+      - { zh: "当拜主你的神，单要事奉他", en: "Worship the Lord your God and serve him only" }
+      - { zh: "人活着，不是单靠食物", en: "Man shall not live by bread alone" }
+    answer: 2
     explain: { zh: "见马太福音 4:4。耶稣引用的正是摩西讲吗哪时说的话。", en: "See Matthew 4:4. Jesus quoted the very words Moses spoke about the manna." }
 sources:
   - label: { zh: "吗哪（维基百科）", en: "Manna (Wikipedia)" }

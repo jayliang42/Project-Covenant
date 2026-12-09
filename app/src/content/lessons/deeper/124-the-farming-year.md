@@ -28,18 +28,18 @@ reflect:
 check:
   - q: { zh: "基色历是什么？", en: "What is the Gezer Calendar?" }
     options:
-      - { zh: "一块小石灰石板，列出一年里各个月份的农活", en: "A small limestone tablet listing the farm work of each part of the year" }
-      - { zh: "一卷死海古卷", en: "One of the Dead Sea Scrolls" }
-      - { zh: "罗马人的历法", en: "The Roman calendar" }
-    answer: 0
+      - { zh: "一卷记载节期的死海古卷", en: "A Dead Sea scroll listing feasts" }
+      - { zh: "一份罗马人的税收记录", en: "A Roman tax record" }
+      - { zh: "一块列出各月农活的小石板", en: "A small stone tablet listing each month's farm work" }
+    answer: 2
     explain: { zh: "1908 年在基色出土，一般认为是主前 10 世纪的，不过年代并不确定。", en: "It was found at Gezer in 1908 and is commonly dated to the tenth century BC, though the dating is uncertain." }
   - q: { zh: "申命记说神要按时降下哪两种雨？", en: "According to Deuteronomy, which two rains would God send in their season?" }
     options:
-      - { zh: "秋雨和春雨", en: "The early rain and the latter rain" }
-      - { zh: "冰雹和雪", en: "Hail and snow" }
-      - { zh: "只有夏天的暴雨", en: "Only summer storms" }
-    answer: 0
-    explain: { zh: "见申命记 11:14。", en: "See Deuteronomy 11:14." }
+      - { zh: "晨露和夜雾", en: "Morning dew and night mist" }
+      - { zh: "秋雨和春雨", en: "The early and latter rains" }
+      - { zh: "夏雨和冬雪", en: "Summer rain and winter snow" }
+    answer: 1
+    explain: { zh: "申命记 11:14 说，神必按时降秋雨春雨在你们的地上，使你们可以收藏五谷、新酒和油。秋雨在秋天开始耕种时下，春雨在收成前下。这片土地没有大河灌溉，完全靠按时的雨水。", en: "Deuteronomy 11:14 says God will give the rain of your land in its season, the early rain and the latter rain, so you may gather grain, new wine and oil. The early rain comes at autumn sowing, the latter before harvest. With no great river, the land depends on timely rain." }
 sources:
   - label: { zh: "基色历（维基百科）", en: "Gezer calendar (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Gezer_calendar"

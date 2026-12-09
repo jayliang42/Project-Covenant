@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "被掳的人在巴比伦的河边做什么？", en: "What did the exiles do by the rivers of Babylon?" }
     options:
-      - { zh: "坐下，一想起锡安就哭了", en: "They sat down and wept when they remembered Zion" }
-      - { zh: "建造新的圣殿", en: "They built a new temple" }
-      - { zh: "庆祝丰收", en: "They celebrated the harvest" }
-    answer: 0
+      - { zh: "按时向耶路撒冷祷告", en: "Prayed toward Jerusalem at set times" }
+      - { zh: "坐下，一想起锡安就哭了", en: "Sat and wept when they remembered Zion" }
+      - { zh: "唱锡安的歌给巴比伦人听", en: "Sang Zion's songs for the Babylonians" }
+    answer: 1
     explain: { zh: "见诗篇 137:1。耶利米也写信叫他们在那里为那城求平安（耶 29:7），并应许七十年后要回来（耶 29:10）。", en: "See Psalm 137:1. Jeremiah also wrote telling them to seek the peace of that city (Jeremiah 29:7), and promised a return after seventy years (Jeremiah 29:10)." }
   - q: { zh: "希伯来书 11 章说，那些存着信心死的人在羡慕什么？", en: "According to Hebrews 11, what did those who died in faith long for?" }
     options:
-      - { zh: "一个更美的家乡，就是在天上的", en: "A better country, a heavenly one" }
-      - { zh: "回到埃及", en: "A return to Egypt" }
-      - { zh: "更多的财产", en: "More possessions" }
+      - { zh: "一个更美的家乡，就是天上的", en: "A better country, a heavenly one" }
+      - { zh: "回到他们出来的那地", en: "The land they had left" }
+      - { zh: "在迦南得着更多产业", en: "More property in Canaan" }
     answer: 0
     explain: { zh: "见希伯来书 11:16。经文接着说，神“已经给他们预备了一座城”。", en: "See Hebrews 11:16. It goes on to say God “has prepared a city for them.”" }
 ---

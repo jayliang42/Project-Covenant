@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "帕特里克年轻时在爱尔兰做什么？", en: "What did Patrick do in Ireland as a young man?" }
     options:
-      - { zh: "被海盗掳去，作了六年牧人", en: "He was captured by pirates and spent six years as a herdsman" }
-      - { zh: "在修道院读书", en: "He studied at a monastery" }
       - { zh: "在罗马军队服役", en: "He served in the Roman army" }
-    answer: 0
+      - { zh: "被海盗掳去，作了六年牧人", en: "Captured by raiders, he herded sheep six years" }
+      - { zh: "在修道院学习拉丁文", en: "He studied Latin in a monastery" }
+    answer: 1
     explain: { zh: "他十六岁被爱尔兰海盗掳去，在那里作了六年牧人，后来逃回不列颠。", en: "At sixteen he was seized by Irish pirates and spent six years as a herdsman before escaping to Britain." }
   - q: { zh: "可以确定是帕特里克本人写的文字有哪些？", en: "Which writings are accepted as Patrick's own?" }
     options:
-      - { zh: "《忏悔录》和《致科罗提库斯士兵书》", en: "The Confession and the Letter to the Soldiers of Coroticus" }
-      - { zh: "《上帝之城》", en: "The City of God" }
-      - { zh: "《安东尼传》", en: "The Life of Antony" }
-    answer: 0
+      - { zh: "《圣帕特里克的胸甲》", en: "St Patrick's Breastplate" }
+      - { zh: "《忏悔录》和《致科罗提库斯士兵书》", en: "His Confession and Letter to Coroticus" }
+      - { zh: "《爱尔兰教会法规》", en: "The Irish church canons" }
+    answer: 1
     explain: { zh: "很多关于他的故事，例如用三叶草讲三位一体、把蛇赶出爱尔兰，都是后来的传说。", en: "Many stories about him, such as explaining the Trinity with a shamrock or driving the snakes out of Ireland, are later legends." }
 sources:
   - label: { zh: "圣帕特里克（维基百科）", en: "Saint Patrick (Wikipedia)" }

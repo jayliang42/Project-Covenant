@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "罗马书 6 章怎样把洗礼和与基督联合连在一起？", en: "How does Romans 6 connect baptism with union with Christ?" }
     options:
-      - { zh: "信徒借着洗礼和基督一同埋葬，也要像他一样过新生的样式", en: "Through baptism believers are buried with Christ, so that they too may walk in newness of life" }
-      - { zh: "洗礼和基督没有关系", en: "Baptism has nothing to do with Christ" }
-      - { zh: "洗礼只是加入教会的手续", en: "Baptism is only a formality for joining a church" }
-    answer: 0
+      - { zh: "洗礼是加入教会的手续", en: "Baptism is a membership formality" }
+      - { zh: "和基督一同埋葬，也要过新生的样式", en: "Buried with Christ and raised to walk in new life" }
+      - { zh: "洗礼洗去了人的原罪", en: "Baptism washes away original sin" }
+    answer: 1
     explain: { zh: "见罗马书 6:4-5：“我们若在他死的形状上与他联合，也要在他复活的形状上与他联合。”", en: "See Romans 6:4-5: “If we have become united with him in the likeness of his death, we will also be part of his resurrection.”" }
   - q: { zh: "东正教讲的“成神”（theosis）是什么意思？", en: "What does the Orthodox teaching on theosis mean?" }
     options:
-      - { zh: "人借着恩典与神联合、越来越像神，但人不会变成神的本质", en: "By grace people are united with God and become more like him, without becoming God in essence" }
-      - { zh: "人会变成另一位神", en: "People turn into another god" }
-      - { zh: "人靠自己的修行变成神", en: "People become God through their own discipline" }
-    answer: 0
+      - { zh: "人最终会变成神的本质", en: "Becoming divine in essence" }
+      - { zh: "人靠自己的修行成神", en: "Becoming divine by one's own effort" }
+      - { zh: "借着恩典与神联合，越来越像神", en: "Union with God by grace, becoming more like him" }
+    answer: 2
     explain: { zh: "东正教神学区分神的本质和神的作为（能量）；人分享神的生命，却不会变成神的本质。", en: "Orthodox theology distinguishes God's essence from his energies; people share in God's life without becoming God in essence." }
 sources:
   - label: { zh: "Lee Gatiss：《一切美善的不竭源泉：加尔文论与基督联合》（Themelios）", en: "Lee Gatiss, “The Inexhaustible Fountain of All Good Things: Union with Christ in Calvin” (Themelios)" }

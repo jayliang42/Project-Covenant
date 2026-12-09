@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "安东尼听到哪一句经文以后，变卖家产分给穷人？", en: "Which words of Scripture led Antony to sell his property and give to the poor?" }
     options:
-      - { zh: "“你若愿意作完全人，可去变卖你所有的，分给穷人”", en: "“If you want to be perfect, go, sell what you have, and give to the poor”" }
-      - { zh: "“要有光”", en: "“Let there be light”" }
-      - { zh: "“你们要彼此相爱”", en: "“Love one another”" }
-    answer: 0
+      - { zh: "你们要进窄门", en: "Enter by the narrow gate" }
+      - { zh: "你若愿意作完全人，可去变卖你所有的", en: "If you want to be perfect, go sell what you have" }
+      - { zh: "不要为明天忧虑", en: "Don't be anxious for tomorrow" }
+    answer: 1
     explain: { zh: "见马太福音 19:21。亚他那修写的《安东尼传》记载了这件事。", en: "See Matthew 19:21. Athanasius's Life of Antony records this." }
   - q: { zh: "帕科米乌在修道生活上有什么贡献？", en: "What was Pachomius's contribution to monastic life?" }
     options:
-      - { zh: "建立有规章的修道团体，修士一起生活、劳动和祷告", en: "He founded organized monastic communities in which monks lived, worked, and prayed together" }
-      - { zh: "翻译了拉丁文圣经", en: "He translated the Latin Bible" }
-      - { zh: "召开了尼西亚会议", en: "He convened the Council of Nicaea" }
+      - { zh: "建立有规章的群居修道团体", en: "Founding organized communal monasteries" }
+      - { zh: "隐居在旷野的洞穴里独自修行", en: "Living alone in a desert cave" }
+      - { zh: "把希腊文圣经译成科普特文", en: "Translating the Bible into Coptic" }
     answer: 0
     explain: { zh: "他大约在 318 到 323 年间在埃及的塔本尼西建立了第一座修道院，一般被看作群居修道生活的创始人。", en: "Between about 318 and 323 he founded his first monastery at Tabennisi in Egypt, and is generally recognized as the founder of communal monasticism." }
 sources:

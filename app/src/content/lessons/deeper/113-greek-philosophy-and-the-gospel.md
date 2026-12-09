@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "伊壁鸠鲁派怎样看神和死亡？", en: "How did the Epicureans view the gods and death?" }
     options:
-      - { zh: "神存在，但不干预人间的事；人死了就什么都没有了", en: "The gods exist but do not intervene in human affairs; death is the end of everything" }
-      - { zh: "神每天管理人的生活", en: "The gods direct human life every day" }
-      - { zh: "人死后会复活", en: "People will rise after death" }
-    answer: 0
+      - { zh: "灵魂会轮回再生", en: "Souls are reincarnated" }
+      - { zh: "神不干预人间，人死了就什么都没有", en: "The gods do not intervene; death ends everything" }
+      - { zh: "神每天管理人的命运", en: "The gods direct human fate daily" }
+    answer: 1
     explain: { zh: "伊壁鸠鲁说：“死亡对我们来说什么也不是。”所以保罗讲复活的时候，有人讥诮。", en: "Epicurus said, “Death is nothing to us.” So when Paul spoke of resurrection, some mocked." }
   - q: { zh: "保罗在亚略巴古引用的“我们也是他所生的”，出自哪里？", en: "Where does the line “we are also his offspring,” quoted by Paul on the Areopagus, come from?" }
     options:
-      - { zh: "希腊诗人亚拉图的诗《物象》", en: "The Greek poet Aratus's poem Phaenomena" }
-      - { zh: "旧约诗篇", en: "The Old Testament Psalms" }
-      - { zh: "罗马法律", en: "Roman law" }
+      - { zh: "希腊诗人亚拉图的诗", en: "The poem of the Greek poet Aratus" }
+      - { zh: "柏拉图的对话录", en: "Plato's dialogues" }
+      - { zh: "荷马的《奥德赛》", en: "Homer's Odyssey" }
     answer: 0
     explain: { zh: "保罗说“就如你们作诗的，有人说”。学者认为出自亚拉图，也可能和斯多亚派的克里安提斯有关。", en: "Paul says, “As some of your own poets have said.” Scholars trace it to Aratus, possibly also to the Stoic Cleanthes." }
 sources:

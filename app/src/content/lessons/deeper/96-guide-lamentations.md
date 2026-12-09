@@ -40,9 +40,9 @@ check:
     explain: { zh: "第 5 章不是字母诗，但仍然是 22 行。中文和英文译本看不出这个形式，但可以从节数看出来。", en: "Chapter 5 is not an acrostic, though it still has 22 lines. Chinese and English translations cannot show the form, but the verse counts reveal it." }
   - q: { zh: "犹太人在哪一天诵读耶利米哀歌？", en: "On which day do Jews read Lamentations?" }
     options:
-      - { zh: "赎罪日", en: "Yom Kippur" }
-      - { zh: "普珥节", en: "Purim" }
-      - { zh: "阿布月初九", en: "Tisha B'Av" }
+      - { zh: "提斯利月初十（赎罪日）", en: "Tishri 10 (Day of Atonement)" }
+      - { zh: "亚达月十四（普珥节）", en: "Adar 14 (Purim)" }
+      - { zh: "阿布月初九（圣殿被毁纪念日）", en: "Tisha B'Av (temple destruction)" }
     answer: 2
     explain: { zh: "耶利米哀歌和路得记、以斯帖记、雅歌、传道书合称“五小卷”，各在不同的日子诵读。", en: "Lamentations, with Ruth, Esther, the Song of Songs, and Ecclesiastes, forms the Five Scrolls, each read on a particular day." }
 sources:

@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "马太福音 20 章里，工人一天的工钱是多少？", en: "In Matthew 20, what was a worker's daily wage?" }
     options:
-      - { zh: "一个“得拿利”（denarius），和合本译作“一钱银子”", en: "One denarius, rendered as one qian of silver in the Chinese Union Version" }
-      - { zh: "一个他连得", en: "One talent" }
       - { zh: "两个小钱", en: "Two small coins" }
-    answer: 0
+      - { zh: "一个得拿利（一钱银子）", en: "One denarius" }
+      - { zh: "一个他连得", en: "One talent" }
+    answer: 1
     explain: { zh: "见马太福音 20:2。这让人对其他数目有个比较：一个得拿利大约是一天的工钱。", en: "See Matthew 20:2. This gives a yardstick for other amounts: a denarius was about a day's wage." }
   - q: { zh: "在不饶恕人的仆人的比喻里，两笔债相差多少？", en: "In the parable of the unforgiving servant, how far apart were the two debts?" }
     options:
-      - { zh: "一万他连得对一百得拿利，相差大约六十万倍", en: "Ten thousand talents against one hundred denarii, a difference of about six hundred thousand times" }
-      - { zh: "差不多一样多", en: "About the same" }
-      - { zh: "相差两倍", en: "Twice as much" }
-    answer: 0
+      - { zh: "相差大约一百倍", en: "About a hundred times" }
+      - { zh: "相差大约六千倍", en: "About six thousand times" }
+      - { zh: "相差大约六十万倍", en: "About six hundred thousand times" }
+    answer: 2
     explain: { zh: "一他连得大约是六千得拿利，一万他连得就是大约六千万得拿利，是一百得拿利的六十万倍。", en: "A talent was about six thousand denarii, so ten thousand talents was about sixty million denarii, six hundred thousand times one hundred denarii." }
 sources:
   - label: { zh: "他连得（重量单位，维基百科）", en: "Talent (measurement) (Wikipedia)" }

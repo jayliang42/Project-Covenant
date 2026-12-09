@@ -33,18 +33,18 @@ reflect:
 check:
   - q: { zh: "箴言、约伯记、诗篇和传道书都怎样讲智慧的根本？", en: "How do Proverbs, Job, Psalms, and Ecclesiastes describe the root of wisdom?" }
     options:
+      - { zh: "勤奋学习", en: "Diligent study" }
+      - { zh: "年长的经验", en: "The experience of age" }
       - { zh: "敬畏耶和华", en: "The fear of Yahweh" }
-      - { zh: "读很多书", en: "Reading many books" }
-      - { zh: "年纪大", en: "Old age" }
-    answer: 0
-    explain: { zh: "见箴言 1:7、约伯记 28:28、诗篇 111:10、传道书 12:13。", en: "See Proverbs 1:7, Job 28:28, Psalm 111:10, and Ecclesiastes 12:13." }
+    answer: 2
+    explain: { zh: "箴言说“敬畏耶和华是知识的开端”（箴 1:7），约伯记说“敬畏主就是智慧”（伯 28:28），诗篇 111:10 和传道书 12:13 也说同样的事。智慧书把智慧的根基放在和神的关系上。", en: "Proverbs says the fear of Yahweh is the beginning of knowledge (Proverbs 1:7); Job says the fear of the Lord is wisdom (Job 28:28); Psalm 111:10 and Ecclesiastes 12:13 agree. Wisdom literature grounds wisdom in relationship with God." }
   - q: { zh: "保罗怎样把智慧和基督连在一起？", en: "How does Paul connect wisdom with Christ?" }
     options:
-      - { zh: "他说神使基督“成为我们的智慧”，一切智慧知识都在基督里面藏着", en: "He says God made Christ “wisdom from God” for us, and all the treasures of wisdom are hidden in him" }
-      - { zh: "他说基督反对智慧", en: "He says Christ opposes wisdom" }
-      - { zh: "他没有提到智慧", en: "He never mentions wisdom" }
-    answer: 0
-    explain: { zh: "见哥林多前书 1:24、30 和歌罗西书 2:3。", en: "See 1 Corinthians 1:24, 30 and Colossians 2:3." }
+      - { zh: "基督的智慧要靠修行才能得着", en: "Christ's wisdom comes through ascetic practice" }
+      - { zh: "神使基督成为我们的智慧", en: "God made Christ our wisdom" }
+      - { zh: "基督比希腊哲学家更有学问", en: "Christ was more learned than the philosophers" }
+    answer: 1
+    explain: { zh: "保罗说基督“总是神的能力，神的智慧”，神使他“成为我们的智慧、公义、圣洁、救赎”（林前 1:24, 30），又说“所积蓄的一切智慧知识都在他里面藏着”（西 2:3）。智慧书里的智慧在基督身上有了位格。", en: "Paul calls Christ the power of God and the wisdom of God, made to us wisdom, righteousness, sanctification and redemption (1 Corinthians 1:24, 30), and says all the treasures of wisdom and knowledge are hidden in him (Colossians 2:3). The wisdom of the wisdom books takes personal form in Christ." }
 sources:
   - label: { zh: "智慧（索菲亚）（维基百科）", en: "Sophia (wisdom) (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sophia_(wisdom)"
