@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "耶稣说：“但那日子，那时辰，没有人知道，连天上的使者也不知道，子也不知道，惟独父知道”（太 24:36；可 13:32）。所以用数字推算末日日期的做法，在教会历史中一再落空。", en: "Jesus said only the Father knows that day and hour; neither the angels of heaven nor the Son know it (Matthew 24:36; Mark 13:32). Attempts to calculate the end from numbers have repeatedly failed in church history." }
 sources:
+  - label: { zh: "爱任纽《驳异端》卷 5 第 30 章（英译，New Advent）", en: "Irenaeus, Against Heresies 5.30 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103530.htm"
+    kind: primary
+    supports: { zh: "试算几个希腊字母数值合起来是 666 的名字，但不肯断定是谁", en: "Tries several names whose Greek letters total 666, but declines to name anyone with certainty" }
   - label: { zh: "圣经中的数字（维基百科）", en: "Biblical numerology (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Biblical_numerology"
 ---

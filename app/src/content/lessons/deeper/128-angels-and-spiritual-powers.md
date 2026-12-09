@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "约翰一书 3:8 说：“神的儿子显现出来，为要除灭魔鬼的作为。”新约一面严肃对待灵界的恶势力，一面宣告基督已经得胜（西 2:15）。", en: "1 John 3:8: “To this end the Son of God was revealed: that he might destroy the works of the devil.” The New Testament takes evil spiritual powers seriously while declaring Christ's victory over them (Colossians 2:15)." }
 sources:
+  - label: { zh: "路德《小要理问答》：每日祷告（英译，Book of Concord）", en: "Luther's Small Catechism: Daily Prayers (English translation, Book of Concord)" }
+    url: "https://bookofconcord.org/small-catechism/appendix-i/"
+    kind: primary
+    supports: { zh: "早祷：“愿你的圣天使与我同在”", en: "Morning prayer: “Let Thy holy angel be with me”" }
   - label: { zh: "护守天使（维基百科）", en: "Guardian angel (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Guardian_angel"
   - label: { zh: "天使（维基百科）", en: "Angel (Wikipedia)" }

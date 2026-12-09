@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "巴勒带巴兰换了三个地方献祭，巴兰每次只能说神放在他口中的话，结果三次都为以色列人祝福。巴勒生气地说：“你这三次竟为他们祝福”（民 24:10）。", en: "Balak took Balaam to three places to offer sacrifices, but each time Balaam could speak only what God put in his mouth, and all three times he blessed Israel. Balak angrily said that he had blessed them three times (Numbers 24:10)." }
 sources:
+  - label: { zh: "代尔阿拉铭文（英译，Livius.org）", en: "Deir Alla inscription (English translation, Livius.org)" }
+    url: "https://livius.org/sources/content/deir-alla-inscription"
+    kind: primary
+    supports: { zh: "开头称比珥的儿子巴兰是“神的先见”；约主前 800 年，1967 年在约旦出土", en: "Opens by calling Balaam son of Beor a divine seer; about 800 BC, found in Jordan in 1967" }
   - label: { zh: "代尔阿拉铭文（维基百科）", en: "Deir Alla Inscription (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Deir_Alla_Inscription"
 ---

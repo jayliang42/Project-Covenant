@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "约西亚听见律法书上的话，就撕裂衣服（王下 22:11）。他派人去问女先知户勒大，神说因为他心里敬服、自卑哭泣，必蒙垂听（22:19）。随后他召集百姓，在耶和华面前立约遵行（23:2-3）。以赛亚在约西亚之前的时代就已经去世。", en: "On hearing the words of the law, Josiah tore his clothes (2 Kings 22:11). He sent to inquire of the prophetess Huldah, and God said that because his heart was tender and he humbled himself and wept, he was heard (22:19). Then he gathered the people to make a covenant before Yahweh (23:2-3). Isaiah had lived in an earlier generation." }
 sources:
+  - label: { zh: "“希西家的失败：西拿基立年鉴”（Center for Online Judaic Studies）", en: "“Hezekiah's Defeat: The Annals of Sennacherib” (Center for Online Judaic Studies)" }
+    url: "https://cojs.org/hezekiah-s_defeat-_the_annals_of_sennacherib_on_the_taylor-_jerusalem-_and_oriental_institute_prisms-_700_bce/"
+    kind: primary
+    supports: { zh: "年鉴说他围攻了希西家 46 座坚固城；三个棱柱分别藏于大英博物馆、以色列博物馆和芝加哥", en: "The annals say he besieged 46 of Hezekiah's fortified cities; the three prisms are in the British Museum, the Israel Museum and Chicago" }
   - label: { zh: "西拿基立年鉴（维基百科）", en: "Sennacherib's Annals (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sennacherib%27s_Annals"
 ---

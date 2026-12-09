@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "见路加福音 8:2-3。说她是妓女，或者把她和其他几位女子当成同一个人，是 591 年以后在西方流传的说法，圣经并没有这样说。", en: "See Luke 8:2-3. The idea that she was a prostitute, or the same person as other women in the Gospels, spread in the West after 591; the Bible does not say this." }
 sources:
+  - label: { zh: "格列高利一世《福音书讲道》第 33 篇（英译，Roger Pearse 网志）", en: "Gregory the Great, Homily 33 on the Gospels (English translation, Roger Pearse's weblog)" }
+    url: "https://www.roger-pearse.com/weblog/2020/10/12/a-homily-of-gregory-the-great-and-mary-magdalene/"
+    kind: primary
+    supports: { zh: "把路加福音 7 章的罪妇认作约翰所说的马利亚，也就是主赶出七个鬼的那位", en: "Identifies the sinful woman of Luke 7 with the Mary named by John and with the Mary from whom seven demons were cast out" }
   - label: { zh: "抹大拉的马利亚（维基百科）", en: "Mary Magdalene (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Mary_Magdalene"
 ---
