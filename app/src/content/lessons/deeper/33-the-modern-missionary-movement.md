@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "克理威廉 1792 年的小册子主要主张什么？", en: "What was the main argument of William Carey's 1792 pamphlet?" }
     options:
-      - { zh: "耶稣“使万民作我的门徒”的吩咐今天仍然约束基督徒", en: "That Jesus' command to “make disciples of all nations” still binds Christians today" }
-      - { zh: "只有使徒才需要传福音", en: "That only the apostles needed to preach the gospel" }
-      - { zh: "应该先改革英国的教会", en: "That the English church should be reformed first" }
-    answer: 0
+      - { zh: "差会应当由国家资助", en: "Mission agencies should be state-funded" }
+      - { zh: "传福音以前先要改革英国教会", en: "Reform England's church before mission" }
+      - { zh: "使万民作门徒的吩咐今天仍然有效", en: "The command to make disciples of all nations still binds" }
+    answer: 2
     explain: { zh: "当时一些人认为，大使命只是给使徒的。克理反驳这种看法，同年就成立了浸信会差会，第二年他自己去了印度。", en: "Some at the time thought the Great Commission was given only to the apostles. Carey rebutted this, the Baptist Missionary Society was founded that same year, and the next year he went to India himself." }
   - q: { zh: "按皮尤研究中心的统计，1910 年和 2010 年相比，欧洲和美洲的基督徒占全世界基督徒的比例有什么变化？", en: "According to the Pew Research Center, how did the share of the world's Christians living in Europe and the Americas change between 1910 and 2010?" }
     options:

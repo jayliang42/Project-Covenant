@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "下面哪一项是各传统都共同相信的？", en: "Which of these do all the traditions hold in common?" }
     options:
-      - { zh: "千禧年一定是字面上的一千年", en: "That the millennium is a literal thousand years" }
-      - { zh: "基督要亲自、可见地再来，死人要复活，神要审判活人死人", en: "That Christ will return personally and visibly, the dead will rise, and God will judge the living and the dead" }
-      - { zh: "信徒会在大灾难以前秘密被提", en: "That believers will be secretly raptured before a great tribulation" }
+      - { zh: "信徒会在大灾难以前被提", en: "Believers will be raptured before the tribulation" }
+      - { zh: "基督要可见地再来，死人复活，神审判", en: "Christ's visible return, resurrection and judgment" }
+      - { zh: "千禧年是字面上的一千年", en: "The millennium is a literal thousand years" }
     answer: 1
     explain: { zh: "《尼西亚信经》说：“他将来必有荣耀再来，审判活人死人，他的国度永无穷尽。”其余的问题，各传统看法不同。", en: "The Nicene Creed says, “He will come again in glory to judge the living and the dead, and his kingdom will have no end.” On the other questions the traditions differ." }
   - q: { zh: "“时代论”和“大灾难前被提”的看法主要是从什么时候开始流行的？", en: "When did dispensationalism and the pre-tribulation rapture mainly begin to spread?" }
     options:
-      - { zh: "使徒时代", en: "In the apostolic age" }
-      - { zh: "19 世纪，由英国的达秘提出，20 世纪初借着《司可福串珠圣经》在美国广为流传", en: "In the 19th century, proposed by J. N. Darby in Britain and spread widely in America in the early 20th century through the Scofield Reference Bible" }
-      - { zh: "宗教改革时期", en: "In the Reformation period" }
-    answer: 1
+      - { zh: "宗教改革时期，由加尔文提出", en: "The Reformation, through Calvin" }
+      - { zh: "4 世纪，由奥古斯丁提出", en: "The 4th century, through Augustine" }
+      - { zh: "19 世纪，由达秘提出", en: "The 19th century, through J. N. Darby" }
+    answer: 2
     explain: { zh: "《司可福串珠圣经》1909 年由牛津大学出版社出版，销量估计超过一千万册。时代论在华人教会里的影响也很大。", en: "The Scofield Reference Bible was published by Oxford University Press in 1909, and its sales are estimated at more than ten million. Dispensationalism has also been very influential in Chinese churches." }
 further:
   - label: { zh: "使徒信经逐句读", en: "The Apostles’ Creed, Phrase by Phrase" }

@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "“停止论”主张什么？", en: "What does cessationism hold?" }
     options:
-      - { zh: "神迹性的恩赐在使徒时代以后已经停止，因为它们的作用是为使徒的信息作证、为教会立根基", en: "Miraculous gifts ceased after the apostolic age, because their purpose was to confirm the apostles' message and lay the church's foundation" }
-      - { zh: "神今天不再做任何事", en: "God no longer does anything today" }
-      - { zh: "所有恩赐都停止了，包括教导和帮助人", en: "All gifts have ceased, including teaching and helping" }
-    answer: 0
+      - { zh: "神今天不再医治人或回应祷告", en: "God no longer heals or answers prayer" }
+      - { zh: "神迹性的恩赐在使徒时代以后停止了", en: "Miraculous gifts ceased after the apostolic age" }
+      - { zh: "所有属灵恩赐今天都已停止", en: "All spiritual gifts have ceased today" }
+    answer: 1
     explain: { zh: "停止论者并不否认神今天会医治人、回应祷告。他们说的是，像使徒那样行神迹、说方言、说预言的恩赐已经停止。", en: "Cessationists do not deny that God heals people or answers prayer today. Their claim is that gifts like the apostles' miracles, tongues, and prophecy have ceased." }
   - q: { zh: "神召会的《基本真理》怎样讲说方言？", en: "What do the Assemblies of God Fundamental Truths say about speaking in tongues?" }
     options:
-      - { zh: "说方言是受圣灵的洗最初的外在记号；圣灵的洗和重生是两回事，在重生以后", en: "Speaking in tongues is the initial physical sign of baptism in the Holy Spirit, which is distinct from and subsequent to the new birth" }
-      - { zh: "说方言今天已经停止", en: "Speaking in tongues has ceased today" }
-      - { zh: "说方言是得救的条件", en: "Speaking in tongues is a condition of salvation" }
+      - { zh: "说方言是受圣灵的洗最初的外在记号", en: "Tongues are the initial physical sign of Spirit baptism" }
+      - { zh: "说方言是得救的必要条件", en: "Tongues are required for salvation" }
+      - { zh: "说方言只在使徒时代出现", en: "Tongues occurred only in the apostolic age" }
     answer: 0
     explain: { zh: "这是古典五旬节派的立场。很多灵恩派和延续论者相信恩赐今天继续，但不认为每个受圣灵的洗的人都必定说方言。", en: "This is the classical Pentecostal position. Many charismatics and continuationists believe the gifts continue today without holding that everyone baptised in the Spirit must speak in tongues." }
 further:

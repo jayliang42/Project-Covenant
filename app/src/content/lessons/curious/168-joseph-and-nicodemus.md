@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "谁去见彼拉多，求耶稣的身体？", en: "Who went to Pilate and asked for Jesus' body?" }
     options:
-      - { zh: "百夫长", en: "The centurion" }
+      - { zh: "法利赛人尼哥底母", en: "Nicodemus the Pharisee" }
       - { zh: "亚利马太的约瑟", en: "Joseph of Arimathea" }
-      - { zh: "尼哥底母", en: "Nicodemus" }
+      - { zh: "负责行刑的百夫长", en: "The centurion in charge" }
     answer: 1
     explain: { zh: "亚利马太的约瑟是尊贵的议士，也是暗暗作耶稣门徒的人，他放胆进去见彼拉多，求耶稣的身体（可 15:43；约 19:38）。尼哥底母随后带香料来一同安葬，百夫长则是向彼拉多证实耶稣已死的人（可 15:44-45）。", en: "Joseph of Arimathea, a respected council member and secret disciple, boldly went to Pilate and asked for Jesus' body (Mark 15:43; John 19:38). Nicodemus then brought spices to help bury him; the centurion confirmed to Pilate that Jesus was dead (Mark 15:44-45)." }
   - q: { zh: "尼哥底母为安葬耶稣带来了什么？", en: "What did Nicodemus bring for Jesus' burial?" }

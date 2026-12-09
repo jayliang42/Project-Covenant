@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "诗篇分成几卷？", en: "Into how many books are the Psalms divided?" }
     options:
-      - { zh: "三卷", en: "Three" }
-      - { zh: "五卷，每卷末尾都有一句颂赞", en: "Five, each ending with a doxology" }
-      - { zh: "没有分卷", en: "They are not divided" }
-    answer: 1
+      - { zh: "五卷，每卷末尾有一句颂赞", en: "Five books, each ending with a doxology" }
+      - { zh: "三卷，按作者分为大卫、亚萨、可拉", en: "Three books, by David, Asaph and Korah" }
+      - { zh: "七卷，按节期在圣殿里使用", en: "Seven books, used for temple feasts" }
+    answer: 0
     explain: { zh: "五卷的分界在第 41、72、89、106 篇末尾。很多人认为，这是有意和摩西五经对应。", en: "The divisions fall at the end of Psalms 41, 72, 89, and 106. Many think this is meant to echo the five books of Moses." }
   - q: { zh: "新约引用最多的诗篇之一是 110 篇。它被用来说明什么？", en: "Psalm 110 is among the psalms most quoted in the New Testament. What is it used to show?" }
     options:
-      - { zh: "耶稣是大卫的子孙，也是大卫的主，坐在神的右边", en: "That Jesus is David's son and also David's Lord, seated at God's right hand" }
-      - { zh: "圣殿要重建", en: "That the temple will be rebuilt" }
-      - { zh: "以色列要打败罗马", en: "That Israel will defeat Rome" }
+      - { zh: "耶稣是大卫的主，坐在神的右边", en: "Jesus is David's Lord, seated at God's right hand" }
+      - { zh: "弥赛亚要在锡安重建圣殿", en: "The Messiah will rebuild the temple in Zion" }
+      - { zh: "大卫的后裔要打败外邦列国", en: "David's heir will defeat the nations" }
     answer: 0
     explain: { zh: "耶稣自己引用过这篇诗（可 12:35-37），使徒行传 2 章和希伯来书也多次用它讲耶稣的升天和作王。", en: "Jesus himself quoted this psalm (Mark 12:35-37), and Acts 2 and Hebrews use it repeatedly for Jesus' ascension and reign." }
 further:

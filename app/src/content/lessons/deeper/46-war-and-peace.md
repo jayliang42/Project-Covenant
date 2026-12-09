@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "下面哪一项是正义战争论常列的条件之一？", en: "Which of these is commonly listed as a condition of just war?" }
     options:
-      - { zh: "其他制止侵害的方法都已经不可行或无效（最后手段）", en: "All other means of stopping the harm have proved impractical or ineffective (last resort)" }
-      - { zh: "只要能扩大领土就可以开战", en: "War is permitted whenever it can expand territory" }
-      - { zh: "可以故意以平民为攻击目标", en: "Civilians may be deliberately targeted" }
-    answer: 0
+      - { zh: "战争能为国家带来经济利益", en: "War brings economic benefit" }
+      - { zh: "敌国的宗教与自己的不同", en: "The enemy holds a different religion" }
+      - { zh: "其他制止侵害的方法都已无效（最后手段）", en: "Other means to stop aggression have failed (last resort)" }
+    answer: 2
     explain: { zh: "《天主教教理》第 2309 条列出的条件还包括：侵害是持久、严重和确定的；有成功的合理希望；使用武力不会带来比要消除的恶更大的恶。作战中也要区分军人和平民。", en: "The conditions in paragraph 2309 of the Catholic Catechism also include: the damage is lasting, grave, and certain; there are serious prospects of success; and the use of arms must not produce evils graver than the evil to be eliminated. In the conduct of war, combatants must be distinguished from civilians." }
   - q: { zh: "1527 年的《施莱泰姆信条》怎样看“刀剑”？", en: "How did the Schleitheim Confession of 1527 regard “the sword”?" }
     options:
-      - { zh: "刀剑是神在“基督的完全之外”设立的，执政的可以用；但信徒不用刀剑，也不宜作官", en: "The sword is ordained by God “outside the perfection of Christ” for rulers to use; but believers do not use it and should not serve as magistrates" }
-      - { zh: "信徒应当带头参战", en: "Believers should lead the way in war" }
-      - { zh: "执政者没有权柄", en: "Rulers have no authority" }
-    answer: 0
+      - { zh: "信徒可以参加正义的战争", en: "Believers may fight in just wars" }
+      - { zh: "信徒应当推翻用刀剑的执政者", en: "Believers should overthrow rulers who use the sword" }
+      - { zh: "执政者可以用刀剑，但信徒不用，也不宜作官", en: "Rulers may use the sword, but believers should not, nor hold office" }
+    answer: 2
     explain: { zh: "这是重洗派的立场，后来的门诺会、弟兄会继承了它。1530 年的《奥格斯堡信条》第 16 条则明确说基督徒可以“参与正义的战争”“当兵”，并批评禁止这些的重洗派。", en: "This is the Anabaptist position, later carried on by Mennonites and Brethren. Article 16 of the Augsburg Confession (1530), by contrast, says Christians may “engage in just wars” and “serve as soldiers,” and rejects the Anabaptists who forbid these." }
 sources:
   - label: { zh: "正义战争论（大英百科摘要）", en: "Just war (Encyclopaedia Britannica summary)" }

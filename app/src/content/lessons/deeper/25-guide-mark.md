@@ -40,9 +40,9 @@ check:
     explain: { zh: "这三卷书的结构、内容和用词常常非常接近，可以并排对照着读，所以叫“对观”。约翰福音的写法和它们不同。", en: "These three share so much structure, content, and wording that they can be read side by side, hence “synoptic,” seen together. John is written differently." }
   - q: { zh: "目前学界最广泛接受的看法是什么？", en: "Which view is most widely accepted in scholarship today?" }
     options:
-      - { zh: "马可最早写成，马太和路加都用了马可，也用了另一份失传的耶稣语录（Q）", en: "Mark was written first, and Matthew and Luke used Mark and also a lost collection of Jesus' sayings (Q)" }
-      - { zh: "路加最早，马太和马可抄了路加", en: "Luke was first, and Matthew and Mark copied Luke" }
-      - { zh: "三卷书彼此毫无关系", en: "The three are unrelated" }
+      - { zh: "马可最早，马太和路加用了马可和 Q", en: "Mark was first; Matthew and Luke used Mark and Q" }
+      - { zh: "马太最早，马可是马太的缩写", en: "Matthew was first; Mark abridged Matthew" }
+      - { zh: "路加最早，马太和马可都抄了路加", en: "Luke was first; Matthew and Mark copied Luke" }
     answer: 0
     explain: { zh: "这叫“两源说”。也有学者主张马太最早（格里斯巴赫假说，接近奥古斯丁的看法），或者主张马可最早但没有 Q（法勒假说）。", en: "This is the two-source hypothesis. Some scholars argue that Matthew came first (the Griesbach hypothesis, close to Augustine's view), or that Mark was first and there was no Q (the Farrer hypothesis)." }
 further:

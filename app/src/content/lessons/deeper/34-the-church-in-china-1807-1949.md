@@ -28,17 +28,17 @@ reflect:
 check:
   - q: { zh: "第一位受洗的中国新教信徒是谁？", en: "Who was the first Chinese Protestant to be baptized?" }
     options:
-      - { zh: "梁发", en: "Liang Fa" }
-      - { zh: "蔡高，1814 年在澳门受洗", en: "Cai Gao, baptized in Macao in 1814" }
-      - { zh: "宋尚节", en: "John Sung" }
+      - { zh: "席胜魔，1879 年在山西归主", en: "Xi Shengmo, converted in Shanxi in 1879" }
+      - { zh: "蔡高，1814 年在澳门受洗", en: "Cai Gao, baptized in Macau in 1814" }
+      - { zh: "梁发，1816 年在马六甲受洗", en: "Liang Fa, baptized in Malacca in 1816" }
     answer: 1
     explain: { zh: "蔡高在马礼逊身边做印刷工作，1814 年 7 月 16 日受洗。梁发 1816 年由米怜施洗，后来成为第一位中国籍的新教传道人。", en: "Cai Gao worked on printing alongside Morrison and was baptized on 16 July 1814. Liang Fa was baptized by William Milne in 1816 and later became the first Chinese Protestant evangelist." }
   - q: { zh: "20 世纪初中国信徒建立的本色教会有哪些？", en: "Which indigenous churches did Chinese believers found in the early 20th century?" }
     options:
-      - { zh: "真耶稣教会、耶稣家庭、“小群”（地方教会）等", en: "The True Jesus Church, the Jesus Family, the “Little Flock” (local churches), and others" }
-      - { zh: "只有外国差会建立的教会", en: "Only churches founded by foreign missions" }
-      - { zh: "没有", en: "None" }
-    answer: 0
+      - { zh: "中华圣公会、中华基督教会、循道会", en: "The Anglican Church in China, Church of Christ in China, Methodists" }
+      - { zh: "内地会、伦敦会、美以美会", en: "The China Inland Mission, London Missionary Society, Methodist Episcopal" }
+      - { zh: "真耶稣教会、耶稣家庭、“小群”等", en: "The True Jesus Church, the Jesus Family, the “Little Flock”" }
+    answer: 2
     explain: { zh: "真耶稣教会 1917 年由魏保罗在北京创立；倪柝声 1928 年在上海建立聚会；敬奠瀛 1926 年在山东开始了后来称为耶稣家庭的群体。王明道 1937 年在北京建成基督徒会堂。", en: "Paul Wei founded the True Jesus Church in Beijing in 1917; Watchman Nee started a congregation in Shanghai in 1928; Jing Dianying began in 1926 the community later known as the Jesus Family in Shandong. Wang Mingdao completed the Christian Tabernacle in Beijing in 1937." }
 further:
   - label: { zh: "圣经译本", en: "Bible Translations" }

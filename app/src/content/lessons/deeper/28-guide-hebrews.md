@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "关于希伯来书的作者，下面哪一项准确？", en: "Which statement about the authorship of Hebrews is accurate?" }
     options:
-      - { zh: "书中写明是保罗", en: "The letter names Paul" }
-      - { zh: "书中没有写作者的名字；3 世纪的俄利根说“究竟是谁写的，只有神知道”", en: "The letter does not name its author; in the 3rd century Origen said, “who wrote the epistle, truly only God knows”" }
-      - { zh: "作者是摩西", en: "The author is Moses" }
-    answer: 1
+      - { zh: "书中写明是保罗，各教会一向接受", en: "It names Paul, as churches always accepted" }
+      - { zh: "书中写明是亚波罗，路德也这样主张", en: "It names Apollos, as Luther held" }
+      - { zh: "书中没有署名，俄利根说只有神知道", en: "It is unsigned; Origen said only God knows" }
+    answer: 2
     explain: { zh: "东方教会较早接受它出于保罗，西方教会到耶柔米和奥古斯丁以后才普遍接受。今天多数学者认为作者不是保罗，历来提出的人选有巴拿巴、亚波罗、路加等。", en: "The Eastern church accepted Pauline authorship earlier; in the West it became general only after Jerome and Augustine. Most scholars today think the author was not Paul, and candidates proposed over the centuries include Barnabas, Apollos, and Luke." }
   - q: { zh: "希伯来书反复说耶稣的献祭有什么特点？", en: "What does Hebrews repeatedly say about Jesus' sacrifice?" }
     options:

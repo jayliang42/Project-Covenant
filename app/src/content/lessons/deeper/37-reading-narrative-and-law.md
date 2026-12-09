@@ -40,9 +40,9 @@ check:
     explain: { zh: "作者常常不直接评论。他们用这样的总结句、事情的结果和前后的对比，让读者自己看出对错。", en: "Writers often do not comment directly. They use summary lines like this, the outcome of events, and contrasts to let readers see what was right and wrong." }
   - q: { zh: "《威斯敏斯德信条》第 19 章怎样看旧约的礼仪律和民事律？", en: "How does chapter 19 of the Westminster Confession treat the ceremonial and judicial laws?" }
     options:
-      - { zh: "礼仪律已经废止，民事律随以色列国家一同终止，只有其中的“普遍公义”原则仍有约束力", en: "The ceremonial laws are abrogated, and the judicial laws expired with the nation of Israel, except for their “general equity”" }
-      - { zh: "所有条文今天都要照样遵守", en: "Every provision must still be kept as written" }
-      - { zh: "旧约律法全部和基督徒无关", en: "None of the Old Testament law applies to Christians" }
+      - { zh: "礼仪律已废，民事律随以色列国终止，道德律仍有效", en: "Ceremonial law ended, civil law expired with Israel, moral law remains" }
+      - { zh: "所有条文今天都要照样遵守", en: "All provisions must still be kept as written" }
+      - { zh: "旧约律法全部和基督徒无关", en: "The Old Testament law has no bearing on Christians" }
     answer: 0
     explain: { zh: "信条同时说道德律永远约束所有人。这就是常说的律法“三分法”。", en: "The Confession also says the moral law binds everyone forever. This is the familiar threefold division of the law." }
 further:

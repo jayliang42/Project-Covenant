@@ -40,8 +40,8 @@ check:
     explain: { zh: "“与哀哭的人要同哭”（罗 12:15）。查经的进度可以放慢，人比进度要紧。", en: "“Weep with those who weep” (Romans 12:15). The study can wait. People matter more than finishing the material." }
   - q: { zh: "如果组员透露自己或别人有受伤害的危险，带领者应该怎样做？", en: "If a member reveals that they or someone else is in danger of harm, what should the leader do?" }
     options:
-      - { zh: "答应完全保密，等他自己决定", en: "Promise full secrecy and wait for him to decide" }
-      - { zh: "请全组一起为这件事祷告讨论", en: "Have the whole group pray and discuss it" }
+      - { zh: "答应完全保密，等他自己决定要不要求助", en: "Promise full secrecy and wait for him to seek help" }
+      - { zh: "请全组在下次聚会时一起为这件事祷告讨论", en: "Have the whole group pray and discuss it next time" }
       - { zh: "认真对待，先顾安全，请负责同工和专业人士帮助", en: "Take it seriously, put safety first, involve leaders and professionals" }
     answer: 2
     explain: { zh: "保密有限度。遇到有人可能伤害自己、伤害别人，或者正在受虐待，要先顾安全，及时联系当地的紧急服务和专业人士。", en: "Confidentiality has limits. When someone may harm themselves or others, or is being abused, safety comes first: contact local emergency services and professionals promptly." }

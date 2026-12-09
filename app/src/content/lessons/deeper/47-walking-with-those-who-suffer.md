@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "约伯的三个朋友刚来的时候做了什么？", en: "What did Job's three friends do when they first came?" }
     options:
-      - { zh: "陪他坐在地上七天七夜，一言不发，因为看出他非常痛苦", en: "They sat with him on the ground seven days and nights without a word, because they saw his suffering was very great" }
-      - { zh: "立刻告诉他受苦是因为犯了罪", en: "They immediately told him he was suffering because of sin" }
-      - { zh: "没有来看他", en: "They did not come to see him" }
+      - { zh: "陪他坐了七天七夜，一言不发", en: "Sat with him seven days and nights in silence" }
+      - { zh: "先为他献祭，求神赦免他", en: "Offered sacrifice for his forgiveness" }
+      - { zh: "劝他赶快向神认罪", en: "Urged him to confess his sins at once" }
     answer: 0
     explain: { zh: "后来他们开口，坚持说约伯受苦一定是因为犯罪，神最后责备了他们（伯 42:7）。陪伴常常比解释更有帮助。", en: "Later they spoke and insisted Job must be suffering for his sin, and in the end God rebuked them (Job 42:7). Being present often helps more than explaining." }
   - q: { zh: "下面哪一种情况，应当尽快请教会负责的同工和专业人士一同帮助？", en: "In which situation should you quickly involve responsible church leaders and professionals?" }
     options:
-      - { zh: "对方说起想伤害自己或别人，或者正在受虐待", en: "The person speaks of wanting to harm themselves or others, or is being abused" }
-      - { zh: "对方想找人一起喝杯咖啡", en: "The person wants someone to have coffee with" }
-      - { zh: "对方请你帮忙接孩子", en: "The person asks you to help pick up their children" }
-    answer: 0
+      - { zh: "对方说和家人有些小摩擦", en: "They mention minor family friction" }
+      - { zh: "对方说起想伤害自己或别人，或正在受虐待", en: "They speak of harming themselves or others, or are being abused" }
+      - { zh: "对方说最近工作压力很大", en: "They mention stress at work" }
+    answer: 1
     explain: { zh: "这时先顾安全，及时联系当地的紧急服务。“小组里遇到难处时怎么办”一课讲得更详细。", en: "Put safety first and contact local emergency services promptly. The lesson on hard moments in a group covers this in more detail." }
 sources:
   - label: { zh: "圈子理论（维基百科）", en: "Ring theory (Wikipedia)" }

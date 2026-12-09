@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "保罗写罗马书的时候，罗马教会是谁建立的？", en: "When Paul wrote Romans, who had founded the church in Rome?" }
     options:
-      - { zh: "保罗自己", en: "Paul himself" }
-      - { zh: "不是保罗；他写信时还没有去过罗马", en: "Not Paul; he had not yet visited Rome when he wrote" }
-      - { zh: "罗马皇帝", en: "The Roman emperor" }
+      - { zh: "是彼得和保罗一起建立的", en: "Peter and Paul founded it together" }
+      - { zh: "不是保罗，他还没去过罗马", en: "Not Paul; he had not yet been to Rome" }
+      - { zh: "是保罗第二次旅行时建立的", en: "Paul founded it on his second journey" }
     answer: 1
     explain: { zh: "保罗在信里说，他多次想去罗马都被阻挡，希望路过罗马再往西班牙去（罗 15:22-24）。这封信也是在为这次访问做准备。", en: "Paul says in the letter that he had often been prevented from coming to Rome, and that he hoped to visit on his way to Spain (Romans 15:22-24). The letter partly prepares for that visit." }
   - q: { zh: "“保罗新观”和传统的读法分歧主要在哪里？", en: "Where do the New Perspective on Paul and the traditional reading chiefly differ?" }
     options:
-      - { zh: "保罗反对的“律法的行为”主要指什么，以及“称义”主要回答什么问题", en: "What Paul meant by “works of the law,” and what question justification chiefly answers" }
-      - { zh: "保罗是否写了罗马书", en: "Whether Paul wrote Romans" }
-      - { zh: "耶稣是否复活", en: "Whether Jesus rose from the dead" }
-    answer: 0
+      - { zh: "保罗是否认为人要靠恩典得救", en: "Whether Paul held salvation is by grace" }
+      - { zh: "罗马书是否真是保罗写的", en: "Whether Paul actually wrote Romans" }
+      - { zh: "“律法的行为”指什么，称义回答什么问题", en: "What “works of the law” means and what justification answers" }
+    answer: 2
     explain: { zh: "两方都相信人得救是出于神的恩典。分歧在于保罗当时针对的是靠功德得救的想法，还是以割礼、饮食律法划分谁属于神百姓的做法。", en: "Both sides believe salvation is by God's grace. They differ on whether Paul was opposing the idea of earning salvation by merit, or the use of circumcision and food laws to mark out who belongs to God's people." }
 further:
   - label: { zh: "关键经文", en: "Key Passages" }

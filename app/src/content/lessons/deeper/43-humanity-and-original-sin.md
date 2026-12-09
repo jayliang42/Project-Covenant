@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "主后 418 年迦太基会议定罪的是谁的教导？", en: "Whose teaching did the Council of Carthage condemn in 418?" }
     options:
-      - { zh: "伯拉纠派：认为人本性良善，可以靠自己的意志不犯罪", en: "The Pelagians, who held that human nature is good and that people can avoid sin by their own will" }
-      - { zh: "奥古斯丁", en: "Augustine" }
-      - { zh: "宗教改革家", en: "The Reformers" }
-    answer: 0
+      - { zh: "奥古斯丁派", en: "The Augustinians" }
+      - { zh: "多纳徒派", en: "The Donatists" }
+      - { zh: "伯拉纠派", en: "The Pelagians" }
+    answer: 2
     explain: { zh: "奥古斯丁反对伯拉纠，强调人完全需要神的恩典。529 年的奥朗日会议又定罪了“半伯拉纠主义”。", en: "Augustine opposed Pelagius and stressed that humans depend wholly on God's grace. The Council of Orange in 529 later condemned semi-Pelagianism." }
   - q: { zh: "按美国正教会的解答，东正教认为亚当的后代继承了什么？", en: "According to the Orthodox Church in America, what do Adam's descendants inherit in Orthodox teaching?" }
     options:
-      - { zh: "罪的后果，最主要的是死亡；亚当的罪责并不归给后人", en: "The consequences of sin, above all death; Adam's guilt is not passed on" }
-      - { zh: "亚当的罪责和后果", en: "Both Adam's guilt and its consequences" }
-      - { zh: "什么也没有继承", en: "Nothing at all" }
+      - { zh: "罪的后果，主要是死亡，不包括亚当的罪责", en: "Sin's consequences, chiefly death, not Adam's guilt" }
+      - { zh: "亚当的罪责和后果都归给后人", en: "Both Adam's guilt and its consequences" }
+      - { zh: "什么也没有继承，人生来完全无罪", en: "Nothing; people are born entirely free of sin's effects" }
     answer: 0
     explain: { zh: "东正教常把这称为“祖先的罪”。《威斯敏斯德信条》则说，亚当的罪责“归算”给他所有的后代。", en: "Orthodox often call this “ancestral sin.” The Westminster Confession, by contrast, says the guilt of Adam's sin was “imputed” to all his descendants." }
 sources:

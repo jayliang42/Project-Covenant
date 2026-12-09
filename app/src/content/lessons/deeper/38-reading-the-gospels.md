@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "学者 Richard Burridge 认为福音书属于哪一种古代文体？", en: "To which ancient genre does the scholar Richard Burridge assign the Gospels?" }
     options:
-      - { zh: "希腊罗马的传记（bios，“生平”）", en: "Graeco-Roman biography (bios, “lives”)" }
-      - { zh: "神话", en: "Myth" }
-      - { zh: "现代意义上的历史教科书", en: "A history textbook in the modern sense" }
+      - { zh: "希腊罗马的传记（bios）", en: "Greco-Roman biography (bios)" }
+      - { zh: "犹太的启示文学", en: "Jewish apocalyptic literature" }
+      - { zh: "希腊的悲剧剧本", en: "Greek tragic drama" }
     answer: 0
     explain: { zh: "古代传记是一种灵活的文体，常常集中写人物的言行和死亡，不一定按时间写完一生。Burridge 也提醒，不要用现代传记的标准衡量福音书。", en: "Ancient biography was a flexible genre that often focused on a person's words, deeds, and death, without covering a whole life in order. Burridge also warns against judging the Gospels by the standards of modern biography." }
   - q: { zh: "关于马太、马可、路加三卷福音书的关系，现在多数学者持什么看法？", en: "What do most scholars now hold about the relationship among Matthew, Mark, and Luke?" }
     options:
-      - { zh: "马可福音最早，马太和路加都用了马可福音，还用了一份共同的语录来源（Q）", en: "Mark came first; Matthew and Luke both used Mark and also a shared source of sayings (Q)" }
-      - { zh: "三卷书彼此完全没有关系", en: "The three books are entirely unrelated" }
-      - { zh: "约翰福音是其他三卷的来源", en: "John is the source of the other three" }
-    answer: 0
+      - { zh: "三卷书各自独立写成，彼此没有关系", en: "Each written independently, unrelated" }
+      - { zh: "马可最早，马太和路加用了马可和 Q", en: "Mark first; Matthew and Luke used Mark and Q" }
+      - { zh: "马太最早，马可和路加都用了马太", en: "Matthew first; Mark and Luke used Matthew" }
+    answer: 1
     explain: { zh: "这叫“两源说”。也有学者持别的看法，例如奥古斯丁认为马太最早、马可是马太的缩写，近代也有人主张马太最早。", en: "This is called the two-source hypothesis. Other views exist: Augustine thought Matthew came first and Mark abridged it, and some modern scholars also argue that Matthew came first." }
 further:
   - label: { zh: "耶稣的比喻", en: "The Parables of Jesus" }

@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "《威斯敏斯德信条》第 21 章怎样看主日？", en: "How does chapter 21 of the Westminster Confession view the Lord's Day?" }
     options:
-      - { zh: "基督复活以后，基督徒的安息日改为七日的第一日，称为主日，要整日用来敬拜和行怜悯的事", en: "After Christ's resurrection the Christian Sabbath became the first day of the week, the Lord's Day, to be given wholly to worship and works of mercy" }
-      - { zh: "安息日已经完全废除，没有任何特别的日子", en: "The Sabbath is entirely abolished and no day is special" }
-      - { zh: "基督徒仍要在星期六守安息日", en: "Christians must still keep the Sabbath on Saturday" }
-    answer: 0
+      - { zh: "基督徒仍应在第七日守安息", en: "Christians should still keep the seventh day" }
+      - { zh: "安息日改为第一日，整日用来敬拜和行怜悯", en: "The Sabbath moved to the first day, kept wholly for worship and mercy" }
+      - { zh: "安息日已经废除，没有特别的日子", en: "The Sabbath is abolished; no day is special" }
+    answer: 1
     explain: { zh: "信条说要停下自己的工作、言语和关于工作和娱乐的思想，把整日用在公开和私下的敬拜上，以及必需和怜悯的事上。", en: "The Confession says to rest from one's own work, words, and thoughts about employment and recreation, and to give the whole day to public and private worship and to duties of necessity and mercy." }
   - q: { zh: "路德在《大教理问答》里怎样讲第三条诫命（即十诫的安息日诫命）？", en: "How does Luther treat the Sabbath commandment (his third commandment) in the Large Catechism?" }
     options:
-      - { zh: "守某一天的外在规定是给犹太人的，基督徒在基督里得了自由；但仍需要有一天休息，并聚集听神的话", en: "The outward rule of a particular day was given to the Jews and Christians are free of it in Christ; but a day is still needed for rest and for gathering to hear God's word" }
-      - { zh: "基督徒必须在星期六休息", en: "Christians must rest on Saturday" }
-      - { zh: "休息和敬拜都不需要", en: "Neither rest nor worship is needed" }
+      - { zh: "守某一天的规定是给犹太人的，但仍需要休息和聚会听道", en: "The rule of a set day was for Jews, but rest and hearing God's word remain" }
+      - { zh: "基督徒必须在星期六完全停工", en: "Christians must stop all work on Saturday" }
+      - { zh: "休息和敬拜都不再需要固定的时间", en: "Rest and worship no longer need set times" }
     answer: 0
     explain: { zh: "路德说，使一天成为圣日的是神的话，而不是外在的停工。", en: "Luther says that what makes a day holy is God's word, not outward rest." }
 sources:

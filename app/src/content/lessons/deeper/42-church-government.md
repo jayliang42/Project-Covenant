@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "保罗从米利都请以弗所教会的“长老”来，又对他们说圣灵立他们作“监督”。长老制和会众制常用这件事说明什么？", en: "Paul called the “elders” of the Ephesian church to Miletus and told them the Spirit had made them “overseers.” What do presbyterian and congregational churches often take this to show?" }
     options:
-      - { zh: "在新约里，“长老”和“监督”指同一群人", en: "In the New Testament, “elder” and “overseer” refer to the same people" }
-      - { zh: "监督的地位比长老高", en: "Overseers rank above elders" }
-      - { zh: "以弗所教会没有领袖", en: "The Ephesian church had no leaders" }
-    answer: 0
+      - { zh: "长老由使徒直接任命", en: "Elders were appointed directly by apostles" }
+      - { zh: "长老和监督指同一群人", en: "Elders and overseers are the same people" }
+      - { zh: "监督的地位比长老高", en: "Overseers outrank elders" }
+    answer: 1
     explain: { zh: "主教制的教会则指出，到 2 世纪初，例如安提阿的伊格纳丢的书信里，已经有一位主教带领长老和执事的做法，认为这是从使徒时代延续下来的。", en: "Episcopal churches point out that by the early second century, for example in the letters of Ignatius of Antioch, a single bishop led the presbyters and deacons, and they hold that this continued from the apostolic age." }
   - q: { zh: "下面哪一组教会通常采用主教制？", en: "Which group of churches usually has episcopal government?" }
     options:

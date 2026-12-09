@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "本笃会规大约写于什么时候？它有什么特点？", en: "When was the Rule of Benedict written, and what marks it?" }
     options:
-      - { zh: "约 535–540 年；把祷告和劳动结合，强调共同生活，比当时很多会规温和", en: "Around 535–540; it combines prayer and manual work, stresses common life, and is gentler than many rules of its time" }
-      - { zh: "1517 年；反对修道院", en: "In 1517; it opposed monasteries" }
-      - { zh: "主后 100 年；只讲禁食", en: "In AD 100; it deals only with fasting" }
+      - { zh: "约 535–540 年，把祷告和劳动结合", en: "About 535–540, joining prayer and work" }
+      - { zh: "约 1209 年，强调守贫和讲道", en: "About 1209, stressing poverty and preaching" }
+      - { zh: "约 380 年，强调独居苦修", en: "About 380, stressing solitary asceticism" }
     answer: 0
     explain: { zh: "到 9 世纪，本笃会规已成为西方教会修道院的标准会规，后来克吕尼和熙笃会的改革也以它为基础。", en: "By the ninth century the Rule had become the standard monastic rule in the Western church, and it later formed the basis of the Cluniac and Cistercian reforms." }
   - q: { zh: "1415 年在康斯坦茨会议上被定为异端、处以火刑的是谁？", en: "Who was condemned as a heretic at the Council of Constance and burned in 1415?" }

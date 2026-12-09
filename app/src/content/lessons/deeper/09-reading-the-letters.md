@@ -35,9 +35,9 @@ check:
     explain: { zh: "书信常常是在回答具体的问题。我们只看到一半的对话，所以要从信里推想收信人原来问了什么、遇到了什么事。", en: "Letters often answer specific questions. We hear only half of the conversation, so we have to work out from the letter what the readers asked and what they were facing." }
   - q: { zh: "保罗的信是怎样在教会里使用的？", en: "How were Paul's letters used in the churches?" }
     options:
-      - { zh: "只交给长老私下阅读", en: "Given only to elders to read privately" }
-      - { zh: "抄写后存放在圣殿里", en: "Copied and stored in the temple" }
-      - { zh: "在聚会中念给大家听，也和别的教会交换", en: "Read aloud in gatherings and shared with other churches" }
+      - { zh: "先交给长老审阅，再决定要不要公开", en: "Given to elders first to decide whether to share" }
+      - { zh: "由送信的人背下来，再口头传讲", en: "Memorized by the courier and retold orally" }
+      - { zh: "在聚会中念给大家听，也和别的教会交换", en: "Read aloud in gatherings and exchanged with other churches" }
     answer: 2
     explain: { zh: "保罗吩咐歌罗西教会念了信以后交给老底嘉的教会（西 4:16）。书信是写给群体的。", en: "Paul told the Colossian church to pass his letter on to the church in Laodicea after reading it (Colossians 4:16). The letters were written to communities." }
 further:

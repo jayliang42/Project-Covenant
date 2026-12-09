@@ -33,11 +33,11 @@ reflect:
 check:
   - q: { zh: "常被看作现代五旬节运动起点的复兴，1906 年发生在哪里？", en: "The revival often seen as the starting point of modern Pentecostalism took place in 1906 where?" }
     options:
-      - { zh: "洛杉矶的阿苏萨街（Azusa Street）", en: "Azusa Street in Los Angeles" }
-      - { zh: "伦敦的奥德斯门街", en: "Aldersgate Street in London" }
-      - { zh: "瑞士的洛桑", en: "Lausanne in Switzerland" }
-    answer: 0
-    explain: { zh: "1906 年 4 月起，黑人传道人西摩（William J. Seymour）在阿苏萨街聚会，复兴持续了几年，影响传到世界各地。", en: "From April 1906 the Black preacher William J. Seymour led meetings on Azusa Street. The revival lasted several years and its influence spread worldwide." }
+      - { zh: "堪萨斯州托皮卡的圣经学校", en: "The Bible school in Topeka, Kansas" }
+      - { zh: "洛杉矶的阿苏萨街", en: "Azusa Street, Los Angeles" }
+      - { zh: "威尔士的莫里亚教堂", en: "Moriah Chapel, Wales" }
+    answer: 1
+    explain: { zh: "1906 年 4 月起，黑人传道人西摩（William J. Seymour）在洛杉矶阿苏萨街聚会，复兴持续了几年，影响传到世界各地。1901 年托皮卡的圣经学校和 1904–1905 年的威尔士复兴也常被提到，是这次复兴的前奏。", en: "From April 1906 the African American preacher William J. Seymour led meetings on Azusa Street in Los Angeles; the revival lasted several years and spread worldwide. The 1901 Topeka Bible school and the 1904–1905 Welsh Revival are often mentioned as forerunners." }
   - q: { zh: "按皮尤研究中心 2011 年的报告，1910 年和 2010 年住在欧洲的基督徒各占全世界基督徒的多少？", en: "According to the Pew Research Center's 2011 report, what share of the world's Christians lived in Europe in 1910 and in 2010?" }
     options:
       - { zh: "1910 年约三分之二，2010 年约四分之一", en: "About two-thirds in 1910, about a quarter in 2010" }

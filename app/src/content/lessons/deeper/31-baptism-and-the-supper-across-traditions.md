@@ -33,10 +33,10 @@ reflect:
 check:
   - q: { zh: "下面哪一项准确描述了路德和慈运理的分歧？", en: "Which statement accurately describes the disagreement between Luther and Zwingli?" }
     options:
-      - { zh: "路德认为基督的身体和血真实地同在饼和杯里；慈运理认为饼和杯是记念的象征", en: "Luther held that Christ's body and blood are present in, with, and under the bread and wine; Zwingli held that the bread and cup are symbols of remembrance" }
-      - { zh: "两人都接受变质说", en: "Both accepted transubstantiation" }
-      - { zh: "两人都认为不需要守圣餐", en: "Both held the Supper to be unnecessary" }
-    answer: 0
+      - { zh: "路德认为是记念，慈运理认为饼变成了身体", en: "Luther held a memorial; Zwingli transubstantiation" }
+      - { zh: "两人都接受变质说，只在次数上有分歧", en: "Both held transubstantiation, differing only on frequency" }
+      - { zh: "路德认为基督真实同在，慈运理认为是记念的象征", en: "Luther held Christ's real presence; Zwingli a memorial sign" }
+    answer: 2
     explain: { zh: "1529 年的马尔堡会谈上，两人在其他十四条上大体一致，唯独在圣餐上没有达成共识。加尔文后来提出了第三种看法：基督借着圣灵属灵地临在。", en: "At the Marburg Colloquy of 1529 the two broadly agreed on fourteen other articles and failed to agree only on the Supper. Calvin later set out a third view: Christ is spiritually present by the Holy Spirit." }
   - q: { zh: "为什么有的教会给婴孩施洗，有的只给信的人施洗？", en: "Why do some churches baptize infants and others baptize only believers?" }
     options:

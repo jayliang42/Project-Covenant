@@ -33,17 +33,17 @@ reflect:
 check:
   - q: { zh: "天主教的旧约比新教的多出哪些书？", en: "Which books does the Catholic Old Testament have beyond the Protestant one?" }
     options:
-      - { zh: "多俾亚传、友弟德传、智慧篇、德训篇、巴路克、玛加伯上下，以及以斯帖记和但以理书的增补", en: "Tobit, Judith, Wisdom, Sirach, Baruch, 1–2 Maccabees, and additions to Esther and Daniel" }
-      - { zh: "多马福音和犹大福音", en: "The Gospels of Thomas and Judas" }
-      - { zh: "没有区别", en: "There is no difference" }
-    answer: 0
+      - { zh: "以诺书、禧年书和十二族长遗训", en: "Enoch, Jubilees and the Testaments of the Twelve Patriarchs" }
+      - { zh: "多马福音、彼得福音和黑马牧人书", en: "The Gospel of Thomas, Gospel of Peter and Shepherd of Hermas" }
+      - { zh: "多俾亚传、友弟德传、智慧篇、德训篇、玛加伯上下等", en: "Tobit, Judith, Wisdom, Sirach, 1–2 Maccabees and others" }
+    answer: 2
     explain: { zh: "这些书天主教称为“次经”或“第二正典”，1546 年特兰托会议确认为正典。新教多称为“旁经”，认为可读但不作教义的根据。东正教的旧约还多几卷，例如玛加伯三书和以斯得拉一书。", en: "Catholics call these the deuterocanonical books, and the Council of Trent confirmed them as canonical in 1546. Protestants usually call them the Apocrypha, useful to read but not a basis for doctrine. The Orthodox Old Testament includes a few more, such as 3 Maccabees and 1 Esdras." }
   - q: { zh: "1978 年的《芝加哥圣经无误声明》主张什么？", en: "What does the 1978 Chicago Statement on Biblical Inerrancy affirm?" }
     options:
-      - { zh: "圣经只在灵性的事上无误", en: "That Scripture is without error only in spiritual matters" }
-      - { zh: "圣经原稿在它所肯定的一切事上无误，包括历史和科学方面的陈述", en: "That Scripture in its original manuscripts is without error in all it affirms, including statements on history and science" }
-      - { zh: "今天的每一个译本都无误", en: "That every translation today is without error" }
-    answer: 1
+      - { zh: "只在信仰和道德的事上无误", en: "Without error only in faith and morals" }
+      - { zh: "今天通行的每个译本都无误", en: "Every current translation is without error" }
+      - { zh: "原稿在它所肯定的一切事上无误", en: "The original manuscripts are without error in all they affirm" }
+    answer: 2
     explain: { zh: "声明第 12 条明确拒绝把无误限定在属灵或救赎的主题上。第 10 条说，默示只针对原稿，抄本和译本在准确反映原稿的程度上是神的话。", en: "Article XII expressly rejects limiting inerrancy to spiritual or redemptive themes. Article X says inspiration applies strictly to the autographs, and copies and translations are God's word to the extent that they faithfully represent the original." }
 further:
   - label: { zh: "圣经是怎样传到我们手中的", en: "How the Bible Came to Us" }

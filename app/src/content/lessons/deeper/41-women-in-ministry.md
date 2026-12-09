@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "《但弗斯宣言》（1988）代表哪一种看法？", en: "Which view does the Danvers Statement (1988) represent?" }
     options:
-      - { zh: "互补派：男女同样尊贵，但教会里有些治理和教导的职分只属于男性", en: "Complementarian: men and women are equal in dignity, but some governing and teaching roles in the church are restricted to men" }
-      - { zh: "平等派：所有职分都向男女开放", en: "Egalitarian: all offices are open to men and women" }
-      - { zh: "天主教的官方教导", en: "Official Catholic teaching" }
-    answer: 0
+      - { zh: "天主教官方立场", en: "Official Catholic teaching" }
+      - { zh: "互补派", en: "Complementarian" }
+      - { zh: "平等派", en: "Egalitarian" }
+    answer: 1
     explain: { zh: "宣言由“圣经男女议会”（CBMW）在 1987 年 12 月起草、1988 年 11 月发表。同年 1 月成立的“基督徒圣经平等协会”（CBE）代表平等派。", en: "The statement was drafted in December 1987 and published in November 1988 by the Council on Biblical Manhood and Womanhood (CBMW). Christians for Biblical Equality (CBE), founded in January that year, represents the egalitarian view." }
   - q: { zh: "1994 年教宗若望保禄二世在《司铎圣秩》里说了什么？", en: "What did Pope John Paul II say in Ordinatio sacerdotalis in 1994?" }
     options:
-      - { zh: "教会完全没有权柄授予女性司铎圣职，所有信徒都要确定地持守这个判断", en: "The Church has no authority whatsoever to confer priestly ordination on women, and this judgment is to be definitively held by all the faithful" }
-      - { zh: "女性以后可以作神父", en: "Women may become priests in future" }
-      - { zh: "这个问题交给各地主教决定", en: "Local bishops are to decide the question" }
+      - { zh: "教会没有权柄授予女性司铎圣职", en: "The church has no authority to ordain women priests" }
+      - { zh: "女性可以在特殊情况下作神父", en: "Women may be priests in special cases" }
+      - { zh: "这个问题交给各地主教决定", en: "The question is left to local bishops" }
     answer: 0
     explain: { zh: "信函的主要理由是：基督只拣选了男性作使徒。信函也说，这并不表示女性的尊严比较低。", en: "The letter's main reason is that Christ chose only men as apostles. It also says this does not mean women have lesser dignity." }
 sources:
