@@ -3,8 +3,8 @@ title:
   zh: "星的主线：从“数算众星”到“明亮的晨星”"
   en: "The star thread: from “count the stars” to “the Bright and Morning Star”"
 summary:
-  zh: "圣经里的星星常常指向神：神造了众星，一一称它们的名；神叫亚伯拉罕数算众星，应许他的后裔也要这样多；巴兰预言“有星要出于雅各”；东方的博士跟着星找到了耶稣；最后耶稣说：“我是明亮的晨星。”圣经也提醒人不要敬拜星辰。本课沿着整本圣经看这条线。"
-  en: "In the Bible the stars often point to God: God made the stars and calls them each by name; he told Abraham to count the stars and promised that his offspring would be as many; Balaam foretold that “A star will come out of Jacob”; the wise men from the east followed a star to Jesus; and at the end Jesus says, “I am ... the Bright and Morning Star.” Scripture also warns people against worshipping the stars. This lesson follows this thread through the whole Bible."
+  zh: "神称众星的名，叫亚伯拉罕数算众星，巴兰说有星出于雅各，博士跟着星找到耶稣，耶稣称自己为明亮的晨星。星的主线。"
+  en: "God names the stars, Abraham is told to count them, Balaam foresees a star from Jacob, the Magi follow a star, and Jesus calls himself the bright morning star. The star thread."
 unit: images-4
 order: 3
 minutes: 7

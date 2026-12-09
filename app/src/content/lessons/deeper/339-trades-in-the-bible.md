@@ -3,8 +3,8 @@ title:
   zh: "圣经里的手艺和行业：木匠、制造帐棚的、窑匠和卖紫色布的"
   en: "Trades in the Bible: carpenters, tentmakers, potters, and a seller of purple"
 summary:
-  zh: "圣经里的人大多靠手艺和劳力生活。拿撒勒人称耶稣为“木匠”；保罗和百基拉、亚居拉一同制造帐棚；耶利米在窑匠的家里领受信息；吕底亚卖紫色布，西门是硝皮匠，路加是医生；比撒列被神的灵充满，做会幕里的各样巧工。本课看圣经里的各种行业，也看圣经怎样看待人手的工作。"
-  en: "Most people in the Bible lived by their skills and their labor. The people of Nazareth called Jesus “the carpenter”; Paul made tents alongside Priscilla and Aquila; Jeremiah received a message at a potter's house; Lydia sold purple cloth, Simon was a tanner, and Luke a physician; Bezalel was filled with the Spirit of God to make the skilled work of the tabernacle. This lesson looks at the trades of the Bible and at how Scripture views the work of human hands."
+  zh: "木匠耶稣、制造帐棚的保罗、窑匠、卖紫色布的吕底亚、硝皮匠西门：圣经里的手艺和行业，以及工作的意义。"
+  en: "Jesus the carpenter, Paul the tentmaker, potters, Lydia the cloth merchant, Simon the tanner: crafts and trades in Scripture, and the meaning of work."
 unit: background-daily
 order: 16
 minutes: 6

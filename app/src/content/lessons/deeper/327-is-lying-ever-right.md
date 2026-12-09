@@ -3,8 +3,8 @@ title:
   zh: "说谎有时候是对的吗？收生婆、喇合和诚实的难题"
   en: "Is lying ever right? The midwives, Rahab, and a hard question about truthfulness"
 summary:
-  zh: "圣经清楚地说神恨恶说谎的舌头，信徒要彼此说实话。可是圣经里也有几个难解的例子：希伯来收生婆用不实的话保护了男婴，神却厚待她们；喇合藏了探子，对追兵说他们已经走了，新约称赞她的信心。基督徒对这些例子有不同的理解。本课把经文摆出来，也介绍几种看法。"
-  en: "Scripture plainly says God hates a lying tongue and that believers should speak truth to one another. Yet the Bible also contains some hard cases: the Hebrew midwives protected baby boys with an untrue explanation, and God dealt well with them; Rahab hid the spies and told their pursuers the men had gone, and the New Testament commends her faith. Christians understand these cases differently. This lesson sets out the texts and introduces several views."
+  zh: "神恨恶说谎，可是希伯来收生婆和喇合用不实的话保护了人。圣经里这些难解的例子，以及基督徒对此的几种看法。"
+  en: "God hates lying, yet the Hebrew midwives and Rahab protected lives with untruths. These difficult cases, and several Christian views on them."
 unit: ethics
 order: 18
 minutes: 7

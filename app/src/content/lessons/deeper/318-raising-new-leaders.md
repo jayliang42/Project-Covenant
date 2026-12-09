@@ -3,8 +3,8 @@ title:
   zh: "培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太"
   en: "Raising up new leaders: Moses and Joshua, Elijah and Elisha, Paul and Timothy"
 summary:
-  zh: "带领的人不会一直在。圣经里有几对师徒：约书亚跟着摩西多年，以利沙跟随以利亚，提摩太和保罗一同做工。保罗吩咐提摩太把所听见的“交托那忠心能教导别人的人”。本课从这些例子看怎样培养接班的人，以及在教会小组里可以怎样开始。"
-  en: "Leaders do not stay forever. Scripture shows several pairs: Joshua followed Moses for years, Elisha followed Elijah, and Timothy worked alongside Paul. Paul told Timothy to entrust what he had heard “to faithful men, who will be able to teach others also.” This lesson looks at these examples of raising up new leaders, and how to begin in a church or small group."
+  zh: "摩西和约书亚、以利亚和以利沙、保罗和提摩太：圣经里的几对师徒。怎样培养接班的人，把所听见的交托给忠心的人。"
+  en: "Moses and Joshua, Elijah and Elisha, Paul and Timothy: mentoring pairs in Scripture. How to raise up successors and entrust what you have learned to faithful people."
 unit: leading
 order: 20
 minutes: 7

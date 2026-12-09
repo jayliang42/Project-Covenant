@@ -3,8 +3,8 @@ title:
   zh: "歌的主线：从“我要向耶和华歌唱”到“唱新歌”"
   en: "The song thread: from “I will sing to Yahweh” to “a new song”"
 summary:
-  zh: "圣经里的人常在神拯救以后唱歌：摩西和米利暗在海边唱，底波拉、哈拿唱，马利亚唱，天使在伯利恒的夜里赞美。被掳的人问“怎能在外邦唱耶和华的歌”，保罗和西拉却在监牢里唱诗。诗篇一再说“唱新歌”，启示录里众人在宝座前唱新歌。先知还说，神自己也因他的百姓欢呼。本课沿着整本圣经看这条线。"
-  en: "People in the Bible often sang after God saved them: Moses and Miriam by the sea, Deborah, Hannah, Mary, and the angels in the night at Bethlehem. The exiles asked, “How can we sing Yahweh’s song in a foreign land?” yet Paul and Silas sang hymns in prison. The Psalms call again and again for “a new song,” and in Revelation a multitude sings a new song before the throne. A prophet even says that God himself rejoices over his people with singing. This lesson follows this thread through the whole Bible."
+  zh: "摩西和米利暗在海边唱歌，底波拉、哈拿、马利亚都唱过，保罗和西拉在监里唱诗，启示录里有新歌。歌的主线。"
+  en: "Moses and Miriam sang by the sea; Deborah, Hannah and Mary sang; Paul and Silas sang in prison; Revelation has a new song. The song thread."
 unit: images-4
 order: 1
 minutes: 7

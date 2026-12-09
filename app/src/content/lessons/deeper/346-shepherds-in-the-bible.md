@@ -3,8 +3,8 @@ title:
   zh: "圣经里的牧羊人：日晒夜寒、狮子和熊、按名叫羊"
   en: "Shepherds in the Bible: heat and frost, lions and bears, calling sheep by name"
 summary:
-  zh: "圣经里许多人放过羊：拉结、雅各、摩西、大卫、阿摩司，还有伯利恒野地里的牧羊人。放羊的日子很辛苦：白天受热，夜里受寒，还要从狮子和熊口中救回羊羔。牧人认得自己的羊，羊也认得牧人的声音。了解这些日常的背景，能帮助我们读懂“耶和华是我的牧者”和“我是好牧人”这些话。"
-  en: "Many people in the Bible kept sheep: Rachel, Jacob, Moses, David, Amos, and the shepherds in the fields near Bethlehem. Shepherding was hard work: heat by day, frost by night, and lambs to rescue from lions and bears. Shepherds knew their own sheep, and the sheep knew their shepherd's voice. Understanding this everyday background helps us read words like “Yahweh is my shepherd” and “I am the good shepherd.”"
+  zh: "拉结、雅各、摩西、大卫、阿摩司都放过羊。牧羊人日晒夜寒，要从狮子和熊口中救回羊，按名叫自己的羊。"
+  en: "Rachel, Jacob, Moses, David and Amos all kept sheep. Shepherds endured heat and cold, rescued lambs from lions and bears, and called their sheep by name."
 unit: background-daily
 order: 2
 minutes: 6

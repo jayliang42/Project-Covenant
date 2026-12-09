@@ -3,8 +3,8 @@ title:
   zh: "马丁·路德：雷雨中的誓言、“义人必因信得生”和德文圣经"
   en: "Martin Luther: a vow in a thunderstorm, “the righteous shall live by faith,” and the German Bible"
 summary:
-  zh: "马丁·路德是德国的修士和圣经教授。他长年为“神的义”挣扎，后来从罗马书 1:17 明白了因信称义；1517 年他就赎罪券发表《九十五条论纲》，1521 年在沃尔姆斯会议上拒绝收回自己的著作；躲藏期间他把新约译成德文。他也有严重的过失，晚年写过激烈攻击犹太人的文字，后来的信义宗教会公开拒绝了这些话。本课介绍他的一生，也看他留给教会的功与过。"
-  en: "Martin Luther was a German monk and professor of the Bible. After years of struggle over “the righteousness of God,” he came to understand justification by faith from Romans 1:17. In 1517 he issued the Ninety-five Theses on indulgences; in 1521 at the Diet of Worms he refused to recant his writings; while in hiding he translated the New Testament into German. He also had grave faults: late in life he wrote violent attacks on Jews, which Lutheran churches have since publicly rejected. This lesson introduces his life and looks at both what he gave the church and where he failed."
+  zh: "路德长年为神的义挣扎，从罗马书明白了因信称义，1517 年发表《九十五条论纲》，在沃尔姆斯拒绝收回，又把圣经译成德文。"
+  en: "Luther wrestled for years over God's righteousness, found justification by faith in Romans, posted the Ninety-five Theses in 1517, refused to recant at Worms, and translated the Bible into German."
 unit: history-reformation
 order: 7
 minutes: 8

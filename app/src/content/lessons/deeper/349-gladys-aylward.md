@@ -3,8 +3,8 @@ title:
   zh: "艾伟德：伦敦的女佣、阳城的客栈和带孩子们翻山越岭"
   en: "Gladys Aylward: a London housemaid, an inn in Yangcheng, and children led over the mountains"
 summary:
-  zh: "艾伟德是伦敦的一个女佣，没有通过宣教机构的考试，就自己乘火车经西伯利亚去了中国。她在山西阳城和一位宣教士开了一间客栈，向住店的旅客传讲福音；后来帮助地方官执行禁止缠足的命令，入了中国籍，收养了许多孤儿。抗日战争期间，她带着孩子们翻山越岭，走到安全的地方。本课介绍她的故事。"
-  en: "Gladys Aylward was a London housemaid who, after failing a mission agency's examinations, went to China on her own by train across Siberia. In Yangcheng, Shanxi, she and another missionary ran an inn, preaching to the travellers who stayed there; later she helped the local magistrate enforce a ban on foot-binding, became a Chinese citizen, and cared for many orphans. During the war with Japan she led the children over the mountains to safety. This lesson tells her story."
+  zh: "伦敦女佣艾伟德自己乘火车经西伯利亚到中国，在山西阳城开客栈传福音，后来在战乱中带着孤儿们翻山越岭逃难。"
+  en: "Gladys Aylward, a London maid, made her own way to China by train across Siberia, ran an inn in Yangcheng to share the gospel, and in wartime led orphans over the mountains to safety."
 unit: history-china
 order: 21
 minutes: 7

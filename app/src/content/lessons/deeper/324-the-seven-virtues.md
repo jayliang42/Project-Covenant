@@ -3,8 +3,8 @@ title:
   zh: "七德：四种枢德和信、望、爱"
   en: "The seven virtues: four cardinal virtues and faith, hope, and love"
 summary:
-  zh: "教会传统除了有“七罪宗”的清单，也有一份“七德”的清单：明智、公义、勇敢、节制四种“枢德”，加上信、望、爱三种“神学美德”。前四种来自古希腊哲学，后来被教父们吸收；后三种来自保罗的书信。本课介绍这份清单的来历，也看圣经怎样讲这些品格。"
-  en: "Alongside the list of seven deadly sins, church tradition also has a list of seven virtues: the four “cardinal” virtues of prudence, justice, fortitude, and temperance, plus the three “theological” virtues of faith, hope, and love. The first four come from ancient Greek philosophy and were taken up by Christian teachers; the last three come from Paul's letters. This lesson introduces where the list came from and what Scripture says about these qualities."
+  zh: "明智、公义、勇敢、节制四种枢德，加上信、望、爱。这份清单的来历，以及它和圣经教导的关系。"
+  en: "Prudence, justice, fortitude and temperance, plus faith, hope and love. Where this list came from and how it relates to Scripture."
 unit: church-teaching
 order: 13
 minutes: 7

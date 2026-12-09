@@ -3,8 +3,8 @@ title:
   zh: "圣经里的书写：石版、书卷、笔墨和皮卷"
   en: "Writing in the Bible: stone tablets, scrolls, pen and ink, and parchments"
 summary:
-  zh: "圣经本身就是写下来的书，经文里也常常讲到书写：神用指头写在石版上；耶利米口述、巴录写在书卷上，被王割破烧掉，又重新写了一卷；耶稣在会堂里打开以赛亚的书卷；保罗在监里请提摩太带来那些皮卷。本课从经文看圣经时代人们怎样书写和保存神的话。"
-  en: "The Bible is itself a written book, and its pages often mention writing: God wrote on stone tablets with his finger; Jeremiah dictated a scroll that a king cut up and burned, and it was written again; Jesus opened the scroll of Isaiah in the synagogue; Paul in prison asked Timothy to bring the parchments. This lesson looks at how people in Bible times wrote and kept God's words, from the texts themselves."
+  zh: "神写在石版上，耶利米口述、巴录写的书卷被烧又重写，耶稣在会堂打开书卷：圣经时代怎样书写和保存文字。"
+  en: "God writing on stone tablets, Jeremiah's scroll burned and rewritten by Baruch, Jesus unrolling a scroll in the synagogue: writing and preserving texts in Bible times."
 unit: background
 order: 8
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "公会：审问耶稣和使徒的议会"
   en: "The council: the assembly that questioned Jesus and the apostles"
 summary:
-  zh: "福音书和使徒行传常常提到“公会”：大祭司、长老、文士聚在一起商议，审问耶稣，后来又审问彼得、约翰、司提反和保罗。公会里有该亚法这样主张除掉耶稣的人，也有尼哥底母、亚利马太的约瑟和迦玛列这样主张公道的人。本课从经文看公会是怎样的。"
-  en: "The Gospels and Acts often mention “the council”: the high priest, elders, and scribes gathered to deliberate, questioned Jesus, and later questioned Peter, John, Stephen, and Paul. The council included men like Caiaphas, who urged that Jesus be put to death, and also men like Nicodemus, Joseph of Arimathea, and Gamaliel, who spoke for fairness. This lesson looks at the council from the texts themselves."
+  zh: "大祭司、长老和文士组成的公会审问耶稣，又审问彼得、约翰、司提反和保罗。公会里有该亚法，也有尼哥底母和迦玛列。"
+  en: "The council of high priests, elders and scribes tried Jesus, then Peter, John, Stephen and Paul. It included Caiaphas, and also Nicodemus and Gamaliel."
 unit: background-people
 order: 4
 minutes: 6

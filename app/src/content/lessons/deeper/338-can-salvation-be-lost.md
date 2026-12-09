@@ -3,8 +3,8 @@ title:
   zh: "得救以后还会失去救恩吗？各传统的看法"
   en: "Can salvation be lost? How the traditions see it"
 summary:
-  zh: "耶稣说：“谁也不能从我手里把他们夺去。”希伯来书却警告那些“离弃道理”的人。基督徒得救以后，会不会再失去救恩？改革宗传统说真信徒必蒙保守到底；1610 年的抗辩派把这个问题留待按圣经再研究；循道宗的信条说人受了圣灵以后可能离开恩典，也可能靠神的恩典再起来；天主教会说大罪使人失去成圣的恩宠，但可以借悔改和神的赦免恢复。本课把经文和各方看法并排列出来。"
-  en: "Jesus said, “no one will snatch them out of my hand.” Yet Hebrews warns about those who “fell away.” Once saved, can a Christian lose salvation? The Reformed tradition teaches that true believers will be kept to the end; the Remonstrants of 1610 left the question to be settled further from Scripture; the Methodist Articles say that after receiving the Holy Spirit a person may depart from grace and, by God's grace, rise again; the Catholic Church teaches that mortal sin removes sanctifying grace, which can be restored through repentance and God's forgiveness. This lesson sets the passages and the views side by side."
+  zh: "耶稣说没有人能从他手里夺去他的羊，希伯来书却警告离弃道理的人。得救以后会不会失去救恩，各传统的看法。"
+  en: "Jesus says no one can snatch his sheep from his hand, yet Hebrews warns those who fall away. Can salvation be lost? How traditions answer."
 unit: church-teaching
 order: 16
 minutes: 8

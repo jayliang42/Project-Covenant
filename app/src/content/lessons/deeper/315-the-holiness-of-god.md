@@ -3,8 +3,8 @@ title:
   zh: "神的圣洁：“圣哉！圣哉！圣哉！”和“你们要圣洁”"
   en: "The holiness of God: “Holy, holy, holy” and “You shall be holy”"
 summary:
-  zh: "圣经说神是圣洁的。“圣”有分别出来的意思：神和他所造的一切不同，也和一切罪恶隔绝。以赛亚看见神的圣洁，就说“我灭亡了”，神却洁净了他。神又呼召他的百姓：“你们要圣洁，因为我是圣洁的。”本课看圣经怎样讲神的圣洁，以及这对信徒的生活意味着什么。"
-  en: "The Bible says God is holy. To be holy carries the idea of being set apart: God is distinct from everything he has made, and wholly separate from evil. When Isaiah saw God's holiness he cried, “I am undone,” yet God cleansed him. God also calls his people: “You shall be holy; for I am holy.” This lesson looks at what Scripture says about God's holiness and what it means for a believer's life."
+  zh: "“圣”有分别出来的意思，神和一切受造物与罪恶都不同。以赛亚看见神的圣洁说“我灭亡了”，神却洁净他，又呼召他的百姓圣洁。"
+  en: "Holy means set apart: God is distinct from all creation and from all sin. Seeing his holiness, Isaiah said he was undone, yet God cleansed him and calls his people to be holy."
 unit: doctrine
 order: 2
 minutes: 7

@@ -3,8 +3,8 @@ title:
   zh: "中国教会的一段历史：1807–1949"
   en: "A chapter in the history of the church in China: 1807–1949"
 summary:
-  zh: "从马礼逊到广州，到 1949 年中国有约一百万新教徒和三百万天主教徒。本课介绍这段时间里的几位重要人物、几次大事，以及中国信徒建立本色教会的努力。本课只讲到 1949 年。"
-  en: "From Morrison's arrival in Guangzhou to 1949, when China had about a million Protestants and three million Catholics. This lesson introduces some key people and events of the period and Chinese believers' efforts to build indigenous churches. It covers the years up to 1949 only."
+  zh: "从 1807 年马礼逊到广州，到 1949 年中国有约一百万新教徒。这段时期的重要人物、大事，以及建立本色教会的努力。"
+  en: "From Morrison's arrival in Canton in 1807 to about a million Protestants by 1949: key figures, major events and efforts to build an indigenous church."
 unit: history-china
 order: 3
 minutes: 10

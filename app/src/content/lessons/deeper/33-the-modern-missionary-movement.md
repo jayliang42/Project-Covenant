@@ -3,8 +3,8 @@ title:
   zh: "近代宣教运动：福音怎样传到世界各地"
   en: "The modern missionary movement: how the gospel reached the world"
 summary:
-  zh: "1792 年，英国鞋匠出身的克理威廉发表小册子，呼吁教会向万民传福音。以后两百年，基督教从一个主要在欧美的宗教变成遍布全球的信仰。本课介绍这段历史，也说明它复杂的一面。"
-  en: "In 1792 William Carey, a former shoemaker in England, published a pamphlet urging the church to take the gospel to all nations. Over the next two centuries Christianity went from a faith centred in Europe and the Americas to one spread across the globe. This lesson introduces this history, including its complicated side."
+  zh: "1792 年克理威廉呼吁教会向万民传福音，以后两百年基督教遍布全球。近代宣教的历史，以及它复杂的一面。"
+  en: "In 1792 William Carey urged the church toward world mission, and over two centuries Christianity spread worldwide. The history of modern missions, including its complexities."
 unit: history-mission
 order: 1
 minutes: 9

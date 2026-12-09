@@ -3,8 +3,8 @@ title:
   zh: "圣经里的衣着：里衣、外衣、腰带和鞋"
   en: "Clothing in the Bible: tunic, cloak, belt, and sandals"
 summary:
-  zh: "圣经里常提到衣服：穷人的外衣当了当头，日落以前要还给他；耶稣的里衣没有缝儿，兵丁为它拈阄；“腰里要束上带”是预备行动的意思；以利亚把外衣搭在以利沙身上；以色列人要在衣服边上做䍁子。本课从经文看圣经时代的衣着，也看这些细节怎样帮助我们读懂经文。"
-  en: "Clothing comes up often in the Bible: a poor man's cloak taken in pledge had to be returned before sunset; Jesus' seamless tunic was gambled for by soldiers; “let your waist be dressed” meant being ready for action; Elijah threw his mantle over Elisha; Israelites wore fringes on their garments. This lesson looks at clothing in Bible times from the texts themselves, and at how these details help us read Scripture."
+  zh: "当头的外衣日落前要还，耶稣无缝的里衣，“腰里束上带”，以利亚的外衣：圣经时代的衣着，帮助读懂这些经文。"
+  en: "A pledged cloak returned by sunset, Jesus' seamless tunic, “girding the loins,” Elijah's mantle: clothing in Bible times, to help read these passages."
 unit: background-daily
 order: 7
 minutes: 7

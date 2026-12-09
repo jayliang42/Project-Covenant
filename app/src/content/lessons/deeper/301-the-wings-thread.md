@@ -3,8 +3,8 @@ title:
   zh: "翅膀的主线：从“如鹰将你们背在翅膀上”到“好像母鸡把小鸡聚集在翅膀底下”"
   en: "The wings thread: from “I bore you on eagles’ wings” to “as a hen gathers her chicks under her wings”"
 summary:
-  zh: "圣经常用翅膀来描写神的保护和带领：神如鹰把以色列人背在翅膀上带出埃及；路得投靠在耶和华的翅膀下；诗人求神把他隐藏在翅膀的荫下；等候耶和华的人必如鹰展翅上腾；耶稣说他多次愿意像母鸡一样把耶路撒冷的儿女聚集在翅膀底下。本课沿着整本圣经看这条线。"
-  en: "The Bible often uses wings to picture God's protection and guidance: God bore Israel out of Egypt on eagles' wings; Ruth took refuge under the wings of Yahweh; the psalmists asked God to hide them in the shadow of his wings; those who wait for Yahweh mount up with wings like eagles; and Jesus longed to gather Jerusalem's children as a hen gathers her chicks under her wings. This lesson follows this thread through the whole Bible."
+  zh: "神如鹰把以色列背在翅膀上，路得投靠神的翅膀，诗人藏在翅膀的荫下，耶稣愿像母鸡聚集小鸡。翅膀的主线讲神的保护。"
+  en: "God carried Israel on eagles' wings, Ruth took refuge under his wings, the psalmist hid in their shadow, and Jesus longed to gather Jerusalem like a hen. The wings thread of God's protection."
 unit: images-3
 order: 11
 minutes: 6

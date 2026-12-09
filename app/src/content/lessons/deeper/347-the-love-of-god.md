@@ -3,8 +3,8 @@ title:
   zh: "神的爱：“神就是爱”是什么意思"
   en: "The love of God: what “God is love” means"
 summary:
-  zh: "约翰说：“神就是爱。”可是“爱”这个字常常被说得很轻。圣经里的神的爱是怎样的？它是先主动的：神拣选以色列，并非因为他们人多；它是不放手的：何西阿书里神说“我怎能舍弃你”；它在十字架上显明：“基督在我们还作罪人的时候为我们死”。神的爱也和他的圣洁、公义连在一起，所以他也管教所爱的人。本课看圣经怎样讲神的爱。"
-  en: "John says, “God is love.” Yet the word “love” is often used lightly. What is God's love like in Scripture? It takes the initiative: God chose Israel, though they were few. It does not let go: in Hosea God says, “How can I give you up?” It is shown at the cross: “while we were yet sinners, Christ died for us.” God's love is also bound up with his holiness and justice, so he disciplines those he loves. This lesson looks at how Scripture speaks of God's love."
+  zh: "“神就是爱”常被说得很轻。圣经里神的爱是主动的、不放手的、付代价的，在十字架上显明。神的爱是什么样子。"
+  en: "“God is love” is often said lightly. In Scripture God's love takes the initiative, will not let go, pays a cost, and is shown at the cross. What God's love is like."
 unit: doctrine
 order: 3
 minutes: 7

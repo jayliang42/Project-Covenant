@@ -3,8 +3,8 @@ title:
   zh: "带大家一起唱诗：怎样选歌，怎样带领"
   en: "Leading people in song: choosing songs and leading them"
 summary:
-  zh: "小组、团契或主日聚会，常常需要有人带大家唱诗。保罗说要“用诗章、颂词、灵歌，彼此教导，互相劝戒”，所以唱诗也是在教导。带领的人不必是专业的音乐人，但需要用心预备：选的歌词合乎圣经，大家唱得出来，新歌旧歌都有，也有让人诉说难处的诗歌。本课从圣经里找一些原则，也给出几个实际的建议。"
-  en: "Small groups, fellowships, and Sunday services often need someone to lead singing. Paul speaks of “teaching and admonishing one another with psalms, hymns, and spiritual songs,” so singing is also a form of teaching. Leaders can be ordinary church members; what they need is careful preparation: lyrics true to Scripture, songs people can sing, a mix of old and new, and songs that let people voice their troubles. This lesson draws principles from Scripture and offers some practical suggestions."
+  zh: "保罗说要用诗章、颂词、灵歌彼此教导，所以唱诗也是在教导。怎样为小组和聚会选歌，怎样带大家一起唱。"
+  en: "Paul says to teach one another with psalms, hymns and spiritual songs, so singing teaches too. How to choose songs and lead singing in groups and gatherings."
 unit: leading
 order: 7
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "约翰·卫斯理：“心里异样地温暖”和马背上的传道人"
   en: "John Wesley: a heart “strangely warmed” and a preacher on horseback"
 summary:
-  zh: "约翰·卫斯理（1703–1791）是英国圣公会的牧师。他在牛津参加过被人讥笑为“圣洁会”的小团体，去过北美的佐治亚宣教，却觉得自己需要被拯救。1738 年，他在伦敦的一次聚会上“心里异样地温暖”。此后五十多年，他到处骑马讲道，把信徒组织成小组，晚年也写文章反对奴隶贸易。本课介绍他的一生，也说明他留下的问题和影响。"
-  en: "John Wesley (1703–1791) was a clergyman of the Church of England. At Oxford he belonged to a small group mocked as the “holy club,” and he went as a missionary to Georgia in North America, yet felt he himself needed saving. In 1738, at a meeting in London, he felt his heart “strangely warmed.” For more than fifty years after that he travelled and preached, organized believers into small groups, and late in life wrote against the slave trade. This lesson introduces his life, along with the questions and influence he left behind."
+  zh: "卫斯理在 1738 年一次聚会中“心里异样地温暖”，此后骑马走遍英国向矿工和农民传道。他的一生和循道运动的影响。"
+  en: "In 1738 John Wesley felt his heart “strangely warmed,” then rode across Britain preaching to miners and farmers. His life and the influence of the Methodist movement."
 unit: history-reformation
 order: 16
 minutes: 7

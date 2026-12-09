@@ -3,8 +3,8 @@ title:
   zh: "圣经时代的孩子：断奶、提问和长大"
   en: "Children in Bible times: weaning, questions, and growing up"
 summary:
-  zh: "圣经里有许多孩子：以撒断奶时父亲摆筵席，撒母耳小时候就在殿里侍立，十二岁的耶稣在殿里一面听一面问，提摩太从小明白圣经。律法吩咐父母在家里、路上把神的话讲给儿女听，也预备好回答孩子的问题。本课从经文看圣经时代孩子的成长。"
-  en: "The Bible has many children in it: Abraham held a feast when Isaac was weaned, the boy Samuel served at the house of God, twelve-year-old Jesus listened and asked questions in the temple, and Timothy knew the Scriptures from childhood. The law told parents to talk about God's words at home and on the road, and to be ready to answer their children's questions. This lesson looks at growing up in Bible times from the texts themselves."
+  zh: "以撒断奶的筵席、在殿里侍立的撒母耳、十二岁在殿里提问的耶稣、从小明白圣经的提摩太：圣经时代的孩子。"
+  en: "Isaac's weaning feast, Samuel serving in the temple, Jesus at twelve asking questions, Timothy knowing Scripture from childhood: children in Bible times."
 unit: background-daily
 order: 9
 minutes: 7

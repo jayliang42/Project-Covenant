@@ -3,8 +3,8 @@ title:
   zh: "气息的主线：从“将生气吹在他鼻孔里”到“你们受圣灵”"
   en: "The breath thread: from “breathed into his nostrils the breath of life” to “Receive the Holy Spirit”"
 summary:
-  zh: "圣经常用气息和风来讲神赐的生命：神把生气吹进亚当的鼻孔；神的气使万物得生，收回气息就归于尘土；以西结看见气息进入骸骨，骸骨就活了；耶稣说圣灵像风；复活的耶稣向门徒吹一口气，说“你们受圣灵”；五旬节有响声像一阵大风。本课沿着整本圣经看这条线。"
-  en: "The Bible often uses breath and wind to speak of the life God gives: God breathed the breath of life into Adam; God's breath gives life to all things, and when he takes it away they return to dust; Ezekiel saw breath enter dry bones so that they lived; Jesus compared the Spirit to the wind; the risen Jesus breathed on his disciples and said, “Receive the Holy Spirit”; and at Pentecost there came a sound like a rushing wind. This lesson follows this thread through the whole Bible."
+  zh: "神把生气吹进亚当的鼻孔，气息进入枯骨，耶稣说圣灵像风，复活后向门徒吹气说“你们受圣灵”。气息的主线。"
+  en: "God breathed life into Adam, breath entered the dry bones, Jesus likened the Spirit to wind, and the risen Lord breathed on his disciples to receive the Spirit. The breath thread."
 unit: images-3
 order: 13
 minutes: 7

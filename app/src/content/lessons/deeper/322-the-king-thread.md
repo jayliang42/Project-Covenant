@@ -3,8 +3,8 @@ title:
   zh: "君王的主线：从“耶和华必作王”到“万王之王”"
   en: "The king thread: from “Yahweh will reign” to “King of kings”"
 summary:
-  zh: "圣经从头到尾都在讲谁是王。以色列人过了红海，唱“耶和华必作王”；后来他们要一个像列国那样的王；神应许大卫的后裔要坐在他的位上直到永远；先知说有一位和平的君要来；耶稣骑着驴进耶路撒冷，戴着荆棘冠冕，十字架上的牌子写着“犹太人的王”；启示录说他是“万王之王，万主之主”。本课沿着整本圣经看这条线。"
-  en: "From beginning to end the Bible asks who is king. After crossing the Red Sea, Israel sang, “Yahweh will reign forever and ever”; later they asked for a king like the nations; God promised that David's descendant would sit on his throne forever; the prophets spoke of a coming Prince of Peace; Jesus rode into Jerusalem on a donkey, wore a crown of thorns, and the sign on the cross read “the King of the Jews”; Revelation calls him “King of kings, and Lord of lords.” This lesson follows this thread through the whole Bible."
+  zh: "“耶和华必作王”、以色列要一个王、大卫之约、和平的君，到“万王之王”。君王的主线讲谁才是王。"
+  en: "“The Lord will reign,” Israel's demand for a king, the covenant with David, the Prince of Peace, and the King of kings. The king thread: who rightfully rules."
 unit: images-4
 order: 2
 minutes: 7

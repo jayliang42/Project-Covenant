@@ -3,8 +3,8 @@ title:
   zh: "保护孩子和弱势的人：让教会成为安全的地方"
   en: "Keeping children and vulnerable people safe: making church a safe place"
 summary:
-  zh: "耶稣说“让小孩子到我这里来”，也严厉警告使小子跌倒的人。教会接待孩子、老人和其他容易受伤害的人，就有责任保护他们。本课从圣经看神怎样看重弱小的人，也介绍许多教会采用的一些基本做法，以及发现问题时应当怎样做。"
-  en: "Jesus said, “Allow the little children to come to me,” and gave a stern warning to anyone who causes a little one to stumble. A church that welcomes children, older people, and others who are easily harmed has a duty to protect them. This lesson looks at how God values the vulnerable, introduces some basic practices many churches follow, and explains what to do when there is a concern."
+  zh: "耶稣欢迎小孩子，也严厉警告使小子跌倒的人。教会怎样保护孩子和弱势的人，以及必须有的安全规定。"
+  en: "Jesus welcomed children and sternly warned against causing little ones to stumble. How churches protect children and vulnerable people, and the safety rules they need."
 unit: leading
 order: 11
 minutes: 7

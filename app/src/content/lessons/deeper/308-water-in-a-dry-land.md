@@ -3,8 +3,8 @@ title:
   zh: "干旱之地的水：井、池子和秋雨春雨"
   en: "Water in a dry land: wells, cisterns, and the early and latter rain"
 summary:
-  zh: "以色列地不像埃及有尼罗河可以引水灌溉，它是“有山有谷、雨水滋润之地”。人靠秋雨春雨耕种，挖井、凿池子存水，为水井争执，也在井边相遇。了解这些，读到“活水的泉源”“破裂不能存水的池子”“人若渴了，可以到我这里来喝”的时候，会更明白其中的意思。本课从经文看圣经时代的水。"
-  en: "Unlike Egypt with its Nile, the land of Israel was “a land of hills and valleys which drinks water from the rain of the sky.” People depended on the early and latter rains to farm, dug wells and cut cisterns to store water, quarrelled over wells, and met beside them. Knowing this helps us understand phrases like “the spring of living waters,” “broken cisterns that can’t hold water,” and “If anyone is thirsty, let him come to me and drink.” This lesson looks at water in Bible times from the texts themselves."
+  zh: "以色列地靠秋雨春雨耕种，人挖井、凿池存水，也在井边相遇。认识干旱之地的水，读到“活水”会有新的体会。"
+  en: "The land of Israel depended on seasonal rains; people dug wells and cisterns and met at wells. Knowing water in a dry land deepens passages about living water."
 unit: background-daily
 order: 3
 minutes: 7

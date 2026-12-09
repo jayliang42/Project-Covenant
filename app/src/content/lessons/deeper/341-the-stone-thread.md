@@ -3,8 +3,8 @@ title:
   zh: "石头和磐石的主线：从伯特利的柱子到“活石”"
   en: "The stone thread: from the pillar at Bethel to “living stones”"
 summary:
-  zh: "圣经从头到尾常常提到石头和磐石：雅各把枕头的石头立作柱子；摩西击打磐石，水就流出来；摩西的歌称神为“磐石”；诗篇说“匠人所弃的石头已成了房角的头块石头”；但以理看见一块非人手凿出来的石头变成大山；保罗说“那磐石就是基督”；彼得说信徒“像活石”被建造成为灵宫。本课顺着这条主线读圣经。"
-  en: "From beginning to end the Bible often speaks of stones and rock: Jacob set up the stone from under his head as a pillar; Moses struck the rock and water flowed; the song of Moses calls God “The Rock”; the psalm says “The stone which the builders rejected has become the cornerstone”; Daniel saw a stone cut out without hands become a great mountain; Paul says “the rock was Christ”; and Peter says believers are “living stones” built into a spiritual house. This lesson follows this thread through Scripture."
+  zh: "雅各在伯特利立的石柱，摩西击打的磐石，被弃的房角石，到彼得说信徒是活石。石头和磐石的主线。"
+  en: "Jacob's pillar at Bethel, the rock Moses struck, the rejected cornerstone, and Peter's living stones. The stone and rock thread."
 unit: images-4
 order: 5
 minutes: 8

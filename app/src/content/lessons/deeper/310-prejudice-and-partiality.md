@@ -3,8 +3,8 @@ title:
   zh: "偏见和偏待人：在基督里合而为一"
   en: "Prejudice and partiality: made one in Christ"
 summary:
-  zh: "人很容易因为民族、出身、口音或贫富，看高一些人、看低另一些人。圣经说，神从一本造出万族的人，人都有神的形像；神不偏待人；基督拆毁了中间隔断的墙；将来站在宝座前的，是从各国、各族、各民、各方来的人。本课看圣经怎样讲偏见，也看教会可以怎样活出“在基督里合而为一”。"
-  en: "People easily look up to some and down on others because of ethnicity, background, accent, or wealth. Scripture says God made every nation from one, that all bear God's image, that God shows no favouritism, that Christ broke down the dividing wall, and that before the throne will stand people from every nation, tribe, people, and language. This lesson looks at what Scripture says about prejudice, and how the church can live out being one in Christ."
+  zh: "人容易因民族、出身或贫富看高看低别人。神从一本造出万族，不偏待人，基督拆毁了隔断的墙。偏见和在基督里合一。"
+  en: "People easily rank others by ethnicity, background or wealth. God made all nations from one, shows no partiality, and Christ broke down the dividing wall. Prejudice and unity in Christ."
 unit: ethics
 order: 16
 minutes: 7

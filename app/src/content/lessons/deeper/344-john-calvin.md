@@ -3,8 +3,8 @@ title:
   zh: "加尔文：《基督教要义》、日内瓦和一段不能回避的历史"
   en: "John Calvin: the Institutes, Geneva, and a history that cannot be ignored"
 summary:
-  zh: "加尔文是法国人，学过法律，年轻时归信了强调“靠恩典得救”的改革运动。他二十多岁就写成《基督教要义》第一版，后来在日内瓦讲道、教学、写圣经注释，一度被驱逐，又被请回来。他的著作影响了后来的许多教会传统。他也有严重的过错：日内瓦以异端罪烧死塞尔维特，他是推动定罪的人之一。本课介绍他的一生，也看他的功与过。"
-  en: "John Calvin was a Frenchman who studied law and as a young man joined the reform movement that stressed salvation by grace. In his twenties he wrote the first edition of the Institutes of the Christian Religion; later in Geneva he preached, taught, and wrote biblical commentaries, was once expelled, and was invited back. His writings shaped many later church traditions. He also bears grave fault: Geneva burned Michael Servetus as a heretic, and Calvin was among those who pressed for his condemnation. This lesson introduces his life and weighs both what he gave and where he failed."
+  zh: "法国人加尔文写成《基督教要义》，在日内瓦讲道、教学、写注释，也有塞尔维特被处死这段不能回避的历史。他的影响和争议。"
+  en: "Calvin of France wrote the Institutes and preached, taught and wrote commentaries in Geneva, with the unavoidable history of Servetus' execution. His influence and controversies."
 unit: history-reformation
 order: 8
 minutes: 7

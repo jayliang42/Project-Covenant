@@ -3,8 +3,8 @@ title:
   zh: "东方和西方：1054 年的大分裂"
   en: "East and West: the great schism of 1054"
 summary:
-  zh: "1054 年，罗马和君士坦丁堡的教会互相开除教籍，以后东正教和天主教分成两支，至今没有重新合一。本课介绍分裂的原因、过程，以及 20 世纪以来双方关系的变化。"
-  en: "In 1054 the churches of Rome and Constantinople excommunicated each other, and Orthodoxy and Catholicism have been separate ever since. This lesson introduces the causes and course of the split and how relations between the two have changed since the 20th century."
+  zh: "1054 年罗马和君士坦丁堡的教会互相开除教籍，东正教和天主教分成两支。分裂的原因、过程，以及二十世纪以来的变化。"
+  en: "In 1054 the churches of Rome and Constantinople excommunicated each other, and Orthodoxy and Catholicism separated. Causes, course and changes since the twentieth century."
 unit: history-reformation
 order: 1
 minutes: 9

@@ -3,8 +3,8 @@ title:
   zh: "眼泪的主线：从夏甲的哭声到“神要擦去他们一切的眼泪”"
   en: "The tears thread: from Hagar's weeping to “he will wipe away every tear”"
 summary:
-  zh: "圣经里有许多眼泪：旷野里夏甲放声大哭，神听见了；希西家病重痛哭，神说“我看见了你的眼泪”；诗人每夜流泪，求神把眼泪装在皮袋里；耶稣在拉撒路坟前哭了，也为耶路撒冷哀哭；在新天新地，神要擦去一切的眼泪。本课沿着整本圣经看这条线。"
-  en: "The Bible is full of tears: Hagar wept aloud in the wilderness, and God heard; Hezekiah wept in his illness, and God said, “I have seen your tears”; the psalmist wept every night and asked God to keep his tears in a bottle; Jesus wept at Lazarus's tomb and over Jerusalem; and in the new creation God will wipe away every tear. This lesson follows this thread through the whole Bible."
+  zh: "夏甲的哭声、希西家的眼泪、诗人的皮袋、耶稣在拉撒路坟前哭，到神要擦去一切眼泪。眼泪的主线。"
+  en: "Hagar's cry, Hezekiah's tears, the psalmist's bottle of tears, Jesus weeping at Lazarus' tomb, and God wiping away every tear. The tears thread."
 unit: images-3
 order: 12
 minutes: 7

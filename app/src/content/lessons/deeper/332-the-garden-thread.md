@@ -3,8 +3,8 @@ title:
   zh: "园子的主线：从伊甸园到客西马尼园和空坟墓的园子"
   en: "The garden thread: from Eden to Gethsemane and the garden of the empty tomb"
 summary:
-  zh: "圣经从一个园子开始：神在伊甸立了园子，把人安置在那里修理看守，又在园中行走。人犯罪以后被赶出园子。先知应许神要使旷野像伊甸，使人的心像浇灌的园子。到了福音书，耶稣在一个园子里被捕，在一个园子里的新坟墓被安葬，复活的早晨，马利亚以为他是看园的。启示录最后的城里，又有生命水的河和生命树。本课沿着整本圣经看这条线。"
-  en: "The Bible begins in a garden: God planted a garden in Eden, placed the man there to cultivate and keep it, and walked in it. After sin, humanity was driven out. The prophets promised that God would make the wilderness like Eden and his people like a watered garden. In the Gospels, Jesus was arrested in a garden, buried in a new tomb in a garden, and on resurrection morning Mary thought he was the gardener. The city at the end of Revelation again has the river of life and the tree of life. This lesson follows this thread through the whole Bible."
+  zh: "伊甸园、先知应许的浇灌的园子、客西马尼园、空坟墓所在的园子，到新耶路撒冷。园子的主线。"
+  en: "Eden, the watered garden the prophets promised, Gethsemane, the garden of the empty tomb, and the new Jerusalem. The garden thread."
 unit: images-4
 order: 4
 minutes: 7
