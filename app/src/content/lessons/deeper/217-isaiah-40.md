@@ -3,8 +3,8 @@ title:
   zh: "读以赛亚书 40 章：你们要安慰，安慰我的百姓"
   en: "Reading Isaiah 40: comfort, comfort my people"
 summary:
-  zh: "以赛亚书 40 章以“你们要安慰，安慰我的百姓”开始，语气从前面的审判转向安慰。这一章有旷野里预备道路的声音，有“草必枯干，花必凋残，惟有我们神的话必永远立定”，有“看哪，你们的神！”，最后是“那等候耶和华的必重新得力”。新约用这一章介绍施洗约翰。本课一段一段地读这一章，看神怎样安慰疲乏的人。"
-  en: "Isaiah 40 opens with “Comfort, comfort my people,” and its tone turns from the judgment of earlier chapters to comfort. The chapter holds the voice preparing the way in the wilderness; “The grass withers, the flower fades; but the word of our God stands forever”; “Behold, your God!”; and finally, “those who wait for Yahweh will renew their strength.” The New Testament uses this chapter to introduce John the Baptist. This lesson reads the chapter section by section and sees how God comforts the weary."
+  zh: "以赛亚书 40 章以“你们要安慰，安慰我的百姓”开始，语气从前面的审判转向安慰。这一章有旷野里预备道路的声音，有“草必枯干，花必凋残，惟有我们神的话必永远立定”，有“看哪，你们的神！”，最后是“那等候耶和华的必重新得力”。新约用这一章介绍施洗约翰。"
+  en: "Isaiah 40 opens with “Comfort, comfort my people,” and its tone turns from the judgment of earlier chapters to comfort. The chapter holds the voice preparing the way in the wilderness; “The grass withers, the flower fades; but the word of our God stands forever”; “Behold, your God!”; and finally, “those who wait for Yahweh will renew their strength.” The New Testament uses this chapter to introduce John the Baptist."
 unit: read-isaiah
 order: 6
 minutes: 7
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "疲乏的，他赐能力；软弱的，他加力量。就是少年人也要疲乏困倦；强壮的也必全然跌倒。但那等候耶和华的必重新得力。他们必如鹰展翅上腾；他们奔跑却不困倦，行走却不疲乏。"
       en: "He gives power to the weak. He increases the strength of him who has no might. Even the youths faint and get weary, and the young men utterly fall; but those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint."
+before: { zh: "以赛亚书大致可以分成三部分：1–39 章多是对犹大和列国的审判与盼望，背景是主前 8 世纪亚述的威胁；40–55 章对被掳到巴比伦的百姓说安慰的话；56–66 章讲回归之后的群体和将来的新天新地。第 40 章开始第二部分，语气从审判转为安慰。全章有几段：1–11 节安慰和预备道路，12–26 节神无可比拟的伟大，27–31 节对疲乏的人说话。四福音都用 40:3 来介绍施洗约翰。", en: "Isaiah falls roughly into three parts: chapters 1–39 bring judgment and hope for Judah and the nations against the background of the Assyrian threat in the eighth century BC; chapters 40–55 speak comfort to the people exiled in Babylon; chapters 56–66 address the community after the return and look to new heavens and a new earth. Chapter 40 opens the second part, and the tone turns from judgment to comfort. There are several sections: comfort and preparing the way in verses 1–11, God's incomparable greatness in verses 12–26, and words to the weary in verses 27–31. All four Gospels use 40:3 to introduce John the Baptist." }
+study:
+  observe:
+    - { zh: "第 1–2 节神要先知对耶路撒冷说什么？", en: "What does God tell the prophet to say to Jerusalem (verses 1–2)?" }
+    - { zh: "12–26 节用哪些问题显出神的伟大？", en: "What questions in verses 12–26 display God's greatness?" }
+  interpret:
+    - { zh: "草会枯干，神的话却永远立定（8 节）。这对被掳的百姓有什么安慰？", en: "Grass withers, but God's word stands forever (verse 8). What comfort is this to exiles?" }
+    - { zh: "27 节百姓抱怨“我的道路向耶和华隐藏”。神怎样回应这种感受？", en: "In verse 27 the people complain that their way is hidden from the Lord. How does God answer this feeling?" }
+  apply:
+    - { zh: "你最近疲乏的时候，会怎样“等候耶和华”？", en: "When weary lately, how have you waited on the Lord?" }
+    - { zh: "想到神的伟大（12 节），你的忧虑会有什么变化？", en: "How do your worries change when you consider God's greatness (verse 12)?" }
+hard:
+  q: { zh: "学者常说 40–66 章出自以赛亚以后的作者（“第二以赛亚”）。这会影响我们怎样读这一章吗？", en: "Scholars often attribute chapters 40–66 to authors after Isaiah (“Second Isaiah”). Does this affect how we read the chapter?" }
+  a: { zh: "这是学术上长期讨论的问题。主张多位作者的学者指出，40 章以后的背景是巴比伦被掳，还提到古列的名字（44:28；45:1），文风也有变化。持传统看法的人认为，以赛亚可以借着预言对将来的百姓说话，新约也把 40 章以后的经文归于“先知以赛亚”（太 3:3；约 12:38-41）。无论采取哪种看法，这一章对被掳和疲乏的人说的安慰都是一样的，教会历代都从中得着盼望。", en: "This is a long-running scholarly debate. Scholars who hold to multiple authors note that the setting after chapter 40 is the Babylonian exile, that Cyrus is named (44:28; 45:1), and that the style shifts. Those holding the traditional view think Isaiah could speak prophetically to future generations, and the New Testament attributes passages after chapter 40 to “Isaiah the prophet” (Matthew 3:3; John 12:38-41). Whichever view one takes, the chapter's comfort to the exiled and weary stays the same, and the church through the ages has drawn hope from it." }
 reflect:
   - { zh: "你有没有像以色列人一样想过：“我的道路向耶和华隐藏”？读以赛亚书 40:28，把这个想法告诉神。", en: "Have you ever thought, as Israel did, “My way is hidden from Yahweh”? Read Isaiah 40:28 and bring that thought to God." }
   - { zh: "“等候耶和华”对你今天意味着什么？", en: "What does “wait for Yahweh” mean for you today?" }
 check:
-  - q: { zh: "新约用以赛亚书 40 章“旷野里的声音”介绍谁？", en: "Whom does the New Testament introduce with the “voice in the wilderness” from Isaiah 40?" }
+  - q: { zh: "以赛亚书 40 章开头说什么？", en: "How does Isaiah 40 open?" }
     options:
-      - { zh: "施洗约翰", en: "John the Baptist" }
-      - { zh: "彼得", en: "Peter" }
-      - { zh: "摩西", en: "Moses" }
+      - { zh: "你们要安慰我的百姓", en: "Comfort my people" }
+      - { zh: "你们要逃跑", en: "Flee" }
+      - { zh: "你们要打仗", en: "Go to war" }
     answer: 0
-    explain: { zh: "见马太福音 3:3。", en: "See Matthew 3:3." }
-  - q: { zh: "以赛亚书 40 章说，什么是永远立定的？", en: "According to Isaiah 40, what stands forever?" }
+    explain: { zh: "见以赛亚书 40:1。", en: "See Isaiah 40:1." }
+  - q: { zh: "什么必永远立定？", en: "What stands forever?" }
     options:
       - { zh: "我们神的话", en: "The word of our God" }
-      - { zh: "野地的花", en: "The flower of the field" }
-      - { zh: "列国的势力", en: "The power of the nations" }
+      - { zh: "青草", en: "The grass" }
+      - { zh: "耶路撒冷的城墙", en: "Jerusalem's walls" }
     answer: 0
     explain: { zh: "见以赛亚书 40:8。", en: "See Isaiah 40:8." }
+  - q: { zh: "等候耶和华的人必怎样？", en: "What will happen to those who wait for the Lord?" }
+    options:
+      - { zh: "重新得力", en: "They will renew their strength" }
+      - { zh: "得着财富", en: "They will gain wealth" }
+      - { zh: "永不受苦", en: "They will never suffer" }
+    answer: 0
+    explain: { zh: "见以赛亚书 40:31。", en: "See Isaiah 40:31." }
 ---
 
 ## 安慰的话 | Words of comfort
@@ -81,5 +102,5 @@ Yet the people complain, “My way is hidden from Yahweh, and the justice due me
 “疲乏的，他赐能力；软弱的，他加力量。就是少年人也要疲乏困倦；强壮的也必全然跌倒。但那等候耶和华的必重新得力。他们必如鹰展翅上腾；他们奔跑却不困倦，行走却不疲乏”（赛 40:29-31）。这一章开头安慰的话，到这里落在每一个疲乏的人身上。<br>
 “He gives power to the weak. He increases the strength of him who has no might. Even the youths faint and get weary, and the young men utterly fall; but those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint” (Isaiah 40:29-31). The comfort that opened the chapter comes to rest here on everyone who is weary.
 
-“逐卷导读：以赛亚书”一课介绍全书，“施洗约翰：为耶稣预备道路的人”一课讲旷野里的那个声音，“等候神：还没有答案的时候”一课讲等候，“读以赛亚书 41 章：你不要害怕，因为我与你同在”一课接着读以赛亚书。<br>
-The book guide to Isaiah introduces the whole book, the lesson on John the Baptist tells of the voice in the wilderness, the lesson on waiting on God discusses waiting, and the lesson on Isaiah 41 reads on in Isaiah.
+“逐卷导读：以赛亚书”一课介绍全书，“施洗约翰：为耶稣预备道路的人”一课讲旷野里的那个声音，“等候神：还没有答案的时候”一课讲等候，<br>
+The book guide to Isaiah introduces the whole book, the lesson on John the Baptist tells of the voice in the wilderness, the lesson on waiting on God discusses waiting,
