@@ -50,6 +50,10 @@ further:
     path: Bible_Timeline/两约之间至四福音_第二圣殿与罗马背景.md
     why: { zh: "把死海古卷放回第二圣殿时期的历史里。", en: "Places the Dead Sea Scrolls in the history of the Second Temple period." }
 sources:
+  - label: { zh: "“发现与出版”（以色列文物局 Leon Levy 死海古卷数字图书馆）", en: "“Discovery and Publication” (Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library)" }
+    url: "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication"
+    kind: reference
+    supports: { zh: "1947 年一个年轻的贝都因牧人发现古卷，此后九年在附近另外十个山洞也有发现", en: "A young Bedouin shepherd found the scrolls in 1947, and ten other nearby caves yielded finds over the next nine years" }
   - label: { zh: "死海古卷（大英百科）", en: "Dead Sea Scrolls (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/topic/Dead-Sea-Scrolls"
 ---

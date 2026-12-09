@@ -46,6 +46,10 @@ check:
     answer: 0
     explain: { zh: "循道宗的一部分和一些信义宗教会也设主教。", en: "Some Methodist and some Lutheran churches also have bishops." }
 sources:
+  - label: { zh: "安提阿的伊格纳丢《致士每拿人书》（英译，New Advent）", en: "Ignatius of Antioch, Epistle to the Smyrnaeans (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0109.htm"
+    kind: primary
+    supports: { zh: "第 8 章：要跟从主教，敬重长老团和执事", en: "Chapter 8: follow the bishop, and respect the presbytery and the deacons" }
   - label: { zh: "基督教：教会体制（大英百科）", en: "Christianity: Church polity (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/topic/Christianity/Church-polity"
 ---

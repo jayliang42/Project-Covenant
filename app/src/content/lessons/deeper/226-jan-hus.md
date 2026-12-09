@@ -12,6 +12,10 @@ status: published
 review: checked
 art: refining-fire
 sources:
+  - label: { zh: "康斯坦茨会议文献（英译，EWTN）", en: "Council of Constance, decrees (English translation, EWTN)" }
+    url: "https://www.ewtn.com/catholicism/library/council-of-constance-1459"
+    kind: primary
+    supports: { zh: "1415 年 7 月 6 日的判决把胡斯交给世俗当局；第 19 次会议称有安全通行证也可以审查异端", en: "The sentence of 6 July 1415 handed Hus to the secular authority; session 19 held that safe-conducts did not prevent a heresy trial" }
   - label: { zh: "大英百科：Jan Hus 概要（英文）", en: "Encyclopaedia Britannica: Jan Hus summary" }
     url: "https://www.britannica.com/summary/Jan-Hus"
   - label: { zh: "维基百科：Jan Hus（英文）", en: "Wikipedia: Jan Hus" }

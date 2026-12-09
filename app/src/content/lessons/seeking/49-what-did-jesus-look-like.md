@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "罗马地下墓穴里早期的画像，大多把耶稣画成没有胡子的年轻人；到了 6 世纪，有胡子的样子才成为通常的画法。", en: "Early images in the Roman catacombs mostly show Jesus as a young man without a beard; the bearded image became standard by the sixth century." }
 sources:
+  - label: { zh: "德尔图良《论基督的肉身》（英译，New Advent）", en: "Tertullian, On the Flesh of Christ (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0315.htm"
+    kind: primary
+    supports: { zh: "第 15 章把以赛亚书 53 章“无佳形美容”用在基督身上", en: "Chapter 15 applies Isaiah 53, “no form nor comeliness,” to Christ" }
   - label: { zh: "耶稣的种族和外貌（维基百科）", en: "Race and appearance of Jesus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Race_and_appearance_of_Jesus"
   - label: { zh: "耶稣的形象（维基百科）", en: "Depiction of Jesus (Wikipedia)" }

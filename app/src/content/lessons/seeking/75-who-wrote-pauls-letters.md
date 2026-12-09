@@ -12,6 +12,10 @@ status: published
 review: checked
 art: weighing-evidence
 sources:
+  - label: { zh: "优西比乌《教会史》卷 6 第 25 章（英译，弗里堡大学 BKV）", en: "Eusebius, Church History 6.25 (English translation, University of Fribourg BKV)" }
+    url: "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/170/"
+    kind: primary
+    supports: { zh: "俄利根说希伯来书的文风不像保罗，“到底是谁写的，只有神知道”", en: "Origen says the style of Hebrews is not Paul's: “who wrote the epistle, in truth, God knows”" }
   - label: { zh: "保罗书信的作者问题（维基百科）", en: "Authorship of the Pauline epistles (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Authorship_of_the_Pauline_epistles"
 scripture:

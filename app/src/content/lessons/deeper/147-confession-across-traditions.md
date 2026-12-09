@@ -41,6 +41,14 @@ check:
     answer: 0
     explain: { zh: "改革宗也引用雅各书 5:16 鼓励彼此认罪。", en: "Reformed churches also cite James 5:16 to encourage confessing to one another." }
 sources:
+  - label: { zh: "“路德宗的认罪保密”（维基百科）", en: "“Seal of the Confessional (Lutheran Church)” (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Seal_of_the_Confessional_(Lutheran_Church)"
+    kind: reference
+    supports: { zh: "牧师不泄露私人认罪内容的说法出自密苏里会使用的《小要理问答》解释本", en: "The pledge of secrecy comes from an explanation of the Small Catechism used in the Missouri Synod" }
+  - label: { zh: "路德《小要理问答》第五部分：怎样教导人认罪（英译，Book of Concord）", en: "Luther's Small Catechism, Part V: how Christians should be taught to confess (English translation, Book of Concord)" }
+    url: "https://bookofconcord.org/small-catechism/part-v/"
+    kind: primary
+    supports: { zh: "向牧师认罪，牧师奉父、子、圣灵的名宣告赦罪", en: "Confession to the pastor, who pronounces forgiveness in the name of the Father, Son and Holy Spirit" }
   - label: { zh: "认罪（宗教）（维基百科）", en: "Confession (religion) (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Confession_(religion)"
 ---
@@ -59,8 +67,8 @@ The New Testament says, “If we confess our sins, he is faithful and righteous 
   **Catholic**: the sacrament of penance (or reconciliation) is how believers confess sins committed after baptism. These sins are absolved by God through the ministry of a priest. Priests have a duty never to reveal what they learn in confession.
 - **东正教**：神父只是见证人，是神所使用的器皿。认罪常常在耶稣基督的圣像前进行。<br>
   **Eastern Orthodox**: the priest stands only as a witness and vessel used by God. Confession often takes place before an icon of Jesus Christ.
-- **路德宗**：信徒可以私下向牧师认罪，牧师宣告赦罪：“我奉父、子、圣灵的名赦免你一切的罪。”路德的《小要理问答》说，牧师承诺不把私人认罪的内容告诉别人。<br>
-  **Lutheran**: believers may confess privately to a pastor, who pronounces absolution: “I forgive you all your sins in the name of the Father and of the Son and of the Holy Spirit.” Luther's Small Catechism says the pastor is pledged not to tell anyone what is confessed privately.
+- **路德宗**：信徒可以私下向牧师认罪，牧师宣告赦罪：“我奉父、子、圣灵的名赦免你一切的罪。”路德宗密苏里会使用的《小要理问答》解释本说，牧师承诺不把私人认罪的内容告诉别人。<br>
+  **Lutheran**: believers may confess privately to a pastor, who pronounces absolution: “I forgive you all your sins in the name of the Father and of the Son and of the Holy Spirit.” An explanation of Luther's Small Catechism used in the Lutheran Church–Missouri Synod says the pastor is pledged not to tell anyone what is confessed privately.
 - **圣公会**：私人认罪是可选的，常被概括为“人人可以，无人必须，有人应当”。<br>
   **Anglican**: private confession is optional, often summed up as “All may; none must; some should.”
 - **改革宗和其他新教**：改革宗教会以崇拜中的集体认罪为常规；第二瑞士信条也引用雅各书 5:16，鼓励彼此认罪。重洗派的群体鼓励信徒向彼此或向长老认罪。<br>

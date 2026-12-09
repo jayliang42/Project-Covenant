@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "例如贵格会、卫斯理、威伯福斯根据圣经反对奴隶制；美国南方也有人引用以弗所书 6:5 等经文为奴隶制辩护。", en: "For example, the Quakers, Wesley, and Wilberforce opposed slavery from Scripture, while some in the American South cited passages such as Ephesians 6:5 to defend it." }
 sources:
+  - label: { zh: "约翰·卫斯理《关于奴隶制的思考》（古登堡计划）", en: "John Wesley, Thoughts upon Slavery (Project Gutenberg)" }
+    url: "https://gutenberg.org/ebooks/68144"
+    kind: primary
+    supports: { zh: "卫斯理反对奴隶制的文章", en: "Wesley's tract against slavery" }
   - label: { zh: "基督教对奴隶制的看法（维基百科）", en: "Christian views on slavery (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Christian_views_on_slavery"
 ---
