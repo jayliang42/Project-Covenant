@@ -3,8 +3,8 @@ title:
   zh: "读雅各书 1 章：在试炼中喜乐，要行道"
   en: "Reading James 1: joy in trials, and doing the word"
 summary:
-  zh: "雅各书 1 章一开头就说：“你们落在百般试炼中，都要以为大喜乐。”这一章讲试炼怎样生出忍耐，缺少智慧的时候怎样向神求，试探从哪里来；也讲“快快地听，慢慢地说，慢慢地动怒”，以及“要行道，不要单单听道”。本课一段一段地读这一章，看信心怎样落实在每天的生活里。"
-  en: "James 1 opens, “Count it all joy, my brothers, when you fall into various temptations.” The chapter shows how testing produces endurance, how to ask God for wisdom, and where temptation comes from. It also calls us to be “swift to hear, slow to speak, and slow to anger,” and to be “doers of the word.” This lesson reads the chapter section by section and sees how faith takes shape in everyday life."
+  zh: "雅各说，落在百般试炼中要以为大喜乐，因为试炼生忍耐。缺少智慧的可以求神。人被试探是被自己的私欲牵引。要快快地听，慢慢地说，慢慢地动怒；要行道，不要单单听道。"
+  en: "James says to count it joy when trials come, because testing produces endurance. Whoever lacks wisdom may ask God. People are tempted when drawn by their own desire. Be quick to hear, slow to speak, slow to anger; be doers of the word, not hearers only."
 unit: read-hebrews-james
 order: 8
 minutes: 7
@@ -22,24 +22,45 @@ scripture:
     text:
       zh: "我亲爱的弟兄们，这是你们所知道的。但你们各人要快快地听，慢慢地说，慢慢地动怒，因为人的怒气并不成就神的义。"
       en: "So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger; for the anger of man doesn’t produce the righteousness of God."
+before: { zh: "雅各书写给“散住十二个支派之人”，很可能是分散各地的犹太信徒。传统认为作者是耶稣的兄弟雅各，耶路撒冷教会的带领者。这封信很像旧约的箴言，一段接一段，讲的多是实际的生活。第 1 章有四段：1–8 节试炼和智慧，9–18 节贫富、试探和神的恩赐，19–25 节听道和行道，26–27 节清洁的虔诚。读的时候留意“完全”这个词。", en: "James writes to “the twelve tribes which are in the Dispersion,” probably Jewish believers scattered abroad. Tradition holds that the author was James the brother of Jesus, leader of the Jerusalem church. The letter resembles Proverbs, moving from topic to topic and dealing mostly with practical life. Chapter 1 has four parts: trials and wisdom in verses 1–8, rich and poor, temptation, and God's gifts in verses 9–18, hearing and doing in verses 19–25, and pure religion in verses 26–27. Watch the word “perfect” or “complete.”" }
+study:
+  observe:
+    - { zh: "2–4 节说试炼会带来什么？结果是什么？", en: "What do verses 2–4 say trials produce, and to what end?" }
+    - { zh: "23–24 节用了什么比喻形容只听道不行道的人？", en: "What image do verses 23–24 use for one who hears and does not do?" }
+  interpret:
+    - { zh: "第 13 节说“神不能被恶试探，他也不试探人”。这和第 2 节说的“试炼”是什么关系？", en: "Verse 13 says God is not tempted by evil and tempts no one. How does that relate to the trials of verse 2?" }
+    - { zh: "第 27 节说“清洁没有玷污的虔诚”是什么？这个定义有什么特别？", en: "What is “pure and undefiled religion” according to verse 27? What is notable about the definition?" }
+  apply:
+    - { zh: "你现在正经历什么试炼？求神赐智慧时，你最想问什么？", en: "What trial are you in now? When you ask God for wisdom, what do you most want to ask?" }
+    - { zh: "“快快地听，慢慢地说，慢慢地动怒”：这三样里，你最需要练习哪一样？", en: "“Quick to hear, slow to speak, slow to anger”: which of the three do you most need to practise?" }
+hard:
+  q: { zh: "“要以为大喜乐”（2 节）是说遇到苦难要假装高兴吗？", en: "Does “count it all joy” (verse 2) mean pretending to be happy in suffering?" }
+  a: { zh: "雅各说“以为”，指的是一种看法和判断，比感觉更深一层。他的理由在后面：试炼生忍耐，忍耐使人成全（3–4 节）。他没有说苦难本身是好的，也没有叫人压住痛苦；同一封信里他说“有受苦的呢，他就该祷告”（5:13）。喜乐在于知道神在试炼中做工。", en: "James says to “count” or consider it joy: a judgment that goes beyond a feeling. His reason follows: testing produces endurance, and endurance makes one complete (verses 3–4). He does not call suffering good in itself or tell people to suppress pain; later in the letter he says, “Is any among you suffering? Let him pray” (5:13). The joy lies in knowing God is at work in the trial." }
 reflect:
   - { zh: "你现在正经历什么试炼？试着求神让它“生忍耐”。", en: "What trial are you going through now? Try asking God to let it produce endurance in you." }
   - { zh: "“快快地听，慢慢地说，慢慢地动怒。”这三句里，你最需要练习哪一句？", en: "“Swift to hear, slow to speak, and slow to anger.” Which of the three do you most need to practise?" }
 check:
-  - q: { zh: "雅各书 1 章说，人被试探是从哪里来的？", en: "According to James 1, where does temptation come from?" }
+  - q: { zh: "雅各说试炼会生出什么？", en: "What does James say testing produces?" }
     options:
-      - { zh: "被自己的私欲牵引诱惑", en: "From being drawn away by one's own lust" }
-      - { zh: "从神来", en: "From God" }
-      - { zh: "只从别人来", en: "Only from other people" }
+      - { zh: "忍耐", en: "Endurance" }
+      - { zh: "骄傲", en: "Pride" }
+      - { zh: "财富", en: "Wealth" }
     answer: 0
-    explain: { zh: "见雅各书 1:13-14。", en: "See James 1:13-14." }
-  - q: { zh: "雅各说，听道而不行道的人像什么？", en: "According to James, what is someone who hears the word but does not do it like?" }
+    explain: { zh: "见雅各书 1:3。", en: "See James 1:3." }
+  - q: { zh: "缺少智慧的人应当怎样？", en: "What should someone lacking wisdom do?" }
     options:
-      - { zh: "对着镜子看自己，走后随即忘了自己的相貌", en: "Someone who looks in a mirror, goes away, and immediately forgets what he looks like" }
-      - { zh: "在磐石上盖房子的人", en: "Someone building a house on rock" }
-      - { zh: "撒种的人", en: "A sower" }
+      - { zh: "求那厚赐与众人、也不斥责人的神", en: "Ask God, who gives to all generously without reproach" }
+      - { zh: "去问占卜的人", en: "Consult a fortune-teller" }
+      - { zh: "多读哲学书", en: "Read more philosophy" }
     answer: 0
-    explain: { zh: "见雅各书 1:23-24。", en: "See James 1:23-24." }
+    explain: { zh: "见雅各书 1:5。", en: "See James 1:5." }
+  - q: { zh: "按第 27 节，清洁没有玷污的虔诚包括什么？", en: "According to verse 27, what does pure religion include?" }
+    options:
+      - { zh: "看顾在患难中的孤儿寡妇，保守自己不沾染世俗", en: "Visiting orphans and widows in affliction and keeping oneself unstained by the world" }
+      - { zh: "每天献祭", en: "Daily sacrifice" }
+      - { zh: "守很多节期", en: "Keeping many festivals" }
+    answer: 0
+    explain: { zh: "见雅各书 1:27。", en: "See James 1:27." }
 ---
 
 ## 在试炼中喜乐 | Joy in trials
@@ -79,5 +100,5 @@ James says to be doers of the word, and to avoid deceiving ourselves by only hea
 这一章结尾说，虔诚要看得见：“在神我们的父面前，那清洁没有玷污的虔诚，就是看顾在患难中的孤儿寡妇，并且保守自己不沾染世俗”（雅 1:27）。<br>
 The chapter ends by saying that true religion can be seen: “Pure religion and undefiled before our God and Father is this: to visit the fatherless and widows in their affliction, and to keep oneself unstained by the world” (James 1:27).
 
-“逐卷导读：雅各书”一课介绍全书，“有疑惑、受试探的时候”一课讲面对试探，“说话的伦理：诚实、传闲话和舌头”一课讲说话。<br>
-The book guide to James introduces the whole letter, the lesson on doubts and temptations discusses facing temptation, and the lesson on the ethics of speech discusses how we speak.
+“逐卷导读：雅各书”一课介绍全书，“有疑惑、受试探的时候”一课讲面对试探，<br>
+The book guide to James introduces the whole letter, the lesson on doubts and temptations discusses facing temptation,
