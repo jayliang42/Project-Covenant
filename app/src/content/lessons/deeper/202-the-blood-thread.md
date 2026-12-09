@@ -3,8 +3,8 @@ title:
   zh: "血的主线：从亚伯的血到“说的比亚伯的血更美”"
   en: "The blood thread: from Abel's blood to blood that “speaks better than that of Abel”"
 summary:
-  zh: "该隐杀了亚伯，神说：“你兄弟的血有声音从地里向我哀告。”在埃及，羔羊的血涂在门框上，神“一见这血，就越过你们去”。在西奈山，摩西把血洒在百姓身上，说：“这是立约的血。”律法说：“活物的生命是在血中。”耶稣在最后的晚餐说：“这是我立约的血，为多人流出来，使罪得赦。”希伯来书说，耶稣所洒的血，“所说的比亚伯的血所说的更美”。本课顺着血这条线，看生命、立约和赦免。"
-  en: "When Cain killed Abel, God said, “The voice of your brother's blood cries to me from the ground.” In Egypt the lamb's blood was put on the doorposts, and God said, “When I see the blood, I will pass over you.” At Sinai Moses sprinkled blood on the people and said, “this is the blood of the covenant.” The law says, “the life of the flesh is in the blood.” At the Last Supper Jesus said, “this is my blood of the new covenant, which is poured out for many for the remission of sins.” Hebrews says Jesus' sprinkled blood “speaks better than that of Abel.” This lesson follows the blood thread to see life, covenant, and forgiveness."
+  zh: "亚伯的血、逾越节羔羊的血、立约的血，到耶稣“说的比亚伯的血更美”的血。血的主线讲罪、救赎和新约。"
+  en: "Abel's blood, the Passover lamb's blood, the blood of the covenant, and Jesus' blood that speaks better than Abel's. The blood thread: sin, redemption and the new covenant."
 unit: images-3
 order: 1
 minutes: 7

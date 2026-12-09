@@ -3,8 +3,8 @@ title:
   zh: "道路的主线：从生命树的道路到“我就是道路”"
   en: "The way thread: from the way to the tree of life to “I am the way”"
 summary:
-  zh: "圣经常用“道路”来说人的一生：伊甸园东边有基路伯把守通往生命树的道路；诗篇说有义人的道路，也有恶人的道路；先知呼喊“在旷野预备耶和华的路”；耶稣说“我就是道路”；最早的信徒甚至被称为“信奉这道的人”。本课沿着这条线读一遍。"
-  en: "Scripture often speaks of life as a way: east of Eden cherubim guarded the way to the tree of life; the Psalms speak of the way of the righteous and the way of the wicked; the prophet cried, “Prepare the way of Yahweh in the wilderness”; Jesus said, “I am the way”; and the first believers were even called those “of the Way.” This lesson follows that thread."
+  zh: "通往生命树的道路、义人的道路和恶人的道路、在旷野预备的路，到“我就是道路”和早期信徒被称为“这道”。道路的主线。"
+  en: "The way to the tree of life, the paths of the righteous and the wicked, the way prepared in the wilderness, “I am the way,” and early believers called “the Way.” The way thread."
 unit: images-3
 order: 5
 minutes: 6

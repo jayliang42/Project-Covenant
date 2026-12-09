@@ -3,8 +3,8 @@ title:
   zh: "洁净和不洁净：耶稣摸了谁"
   en: "Clean and unclean: whom Jesus touched"
 summary:
-  zh: "读福音书时，常会读到“长大痲疯的”“患血漏的女人”“摸了死尸”。在摩西律法里，这些都和“不洁净”有关。不洁净的人不能进圣所，有的还要独居营外。可是耶稣伸手摸了长大痲疯的人，让患血漏的女人摸他的衣裳，又拉着死去女孩的手。本课介绍旧约的洁净条例，看耶稣怎样面对它们，也看早期教会怎样明白“神所洁净的”。"
-  en: "Reading the Gospels, we often meet “a leper,” “a woman who had a discharge of blood,” or someone who “touches the dead.” In the law of Moses these are tied to being “unclean.” An unclean person could not enter the sanctuary, and some had to live outside the camp. Yet Jesus reached out and touched a leper, let a bleeding woman touch his clothes, and took a dead girl by the hand. This lesson introduces the Old Testament purity laws, how Jesus met them, and how the early church came to understand “what God has cleansed.”"
+  zh: "长大麻风的、患血漏的、摸了死尸的，在律法里都和不洁净有关。耶稣却伸手摸了他们。洁净和不洁净的背景。"
+  en: "People with leprosy, a woman with bleeding, anyone who touched a corpse: all were unclean under the law. Yet Jesus reached out and touched them. The background of clean and unclean."
 unit: background-worship
 order: 7
 minutes: 7

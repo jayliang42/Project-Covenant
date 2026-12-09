@@ -3,8 +3,8 @@ title:
   zh: "本笃和他的会规：祷告、工作、读书和接待"
   en: "Benedict and his Rule: prayer, work, reading, and hospitality"
 summary:
-  zh: "本笃（Benedict of Nursia）大约在公元 530 年写了一份修道院的规章，共 73 章，后人称为《本笃会规》。它把一天安排成祷告、工作、读书和休息，强调顺服、谦卑和稳定，又说接待客人要像接待基督一样。这份会规走的是中道，既不放纵，也不过分严苛，影响了整个西方的修道生活。本课介绍这份会规，也看普通信徒可以从中学到什么。"
-  en: "Around AD 530 Benedict of Nursia wrote a rule for monastic life in 73 chapters, later known as the Rule of Saint Benedict. It ordered the day around prayer, work, reading, and rest; it stressed obedience, humility, and stability; and it said guests were to be received as Christ himself. Taking a moderate path between excess and harshness, it shaped monastic life across the Western church. This lesson introduces the Rule and asks what ordinary believers can learn from it."
+  zh: "本笃约在 530 年写成修道会规，把一天安排成祷告、工作、读书和休息，强调谦卑和接待客人如同接待基督。"
+  en: "Around 530 Benedict wrote a rule ordering the day around prayer, work, reading and rest, stressing humility and welcoming guests as Christ."
 unit: church-history
 order: 15
 minutes: 6

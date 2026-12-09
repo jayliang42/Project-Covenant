@@ -3,8 +3,8 @@ title:
   zh: "亚西西的方济各：布商的儿子选择贫穷"
   en: "Francis of Assisi: the cloth merchant's son who chose poverty"
 summary:
-  zh: "方济各（约 1181–1226）是意大利亚西西一位富裕布商的儿子。年轻时他上过战场、做过俘虏，后来却放下家业，过贫穷的生活，四处劝人悔改。他创立了小兄弟会（方济各会），又和亚西西的佳兰一起创立了圣佳兰修会。本课根据大英百科全书介绍他的一生，也看他从福音书里读到了什么。"
-  en: "Francis (about 1181–1226) was the son of a wealthy cloth merchant in Assisi, Italy. As a young man he went to war and was taken prisoner, but later he gave up his inheritance, lived in poverty, and travelled preaching repentance. He founded the Friars Minor (the Franciscans), and with Clare of Assisi founded an order for women. Drawing on the Encyclopaedia Britannica, this lesson introduces his life and what he read in the Gospels."
+  zh: "富裕布商的儿子方济各放下家业，过贫穷的生活，四处劝人悔改，创立了小兄弟会。他的一生和影响。"
+  en: "Francis, son of a wealthy cloth merchant, gave up his inheritance for poverty, called people to repentance and founded the Friars Minor. His life and influence."
 unit: history-reformation
 order: 3
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "心的主线：从“石心”到“写在心上”"
   en: "The heart thread: from “the stony heart” to “written in their heart”"
 summary:
-  zh: "圣经常常说到“心”。洪水以前，人心里所思想的尽都是恶；神拣选大卫时说，人看外貌，耶和华看内心；先知应许神要除掉石心、赐下肉心，把律法写在人心上；耶稣说，恶念从心里发出来，清心的人必得见神。本课沿着整本圣经看“心”这条线，看神怎样一步步更新人的心。"
-  en: "The Bible speaks often of the heart. Before the flood, every thought of the human heart was evil; when God chose David, he said that people look at the outward appearance but Yahweh looks at the heart; the prophets promised that God would take away the stony heart, give a heart of flesh, and write his law on human hearts; Jesus said that evil thoughts come out of the heart and that the pure in heart will see God. This lesson follows the heart through the whole Bible and sees how God renews it step by step."
+  zh: "人心所思想的尽都是恶，神看内心，应许除掉石心、把律法写在心上，耶稣说恶念从心里发出。心的主线。"
+  en: "The heart bent on evil, God looking at the heart, the promise of a new heart with the law written on it, and Jesus on evil flowing from the heart. The heart thread."
 unit: images-3
 order: 8
 minutes: 8

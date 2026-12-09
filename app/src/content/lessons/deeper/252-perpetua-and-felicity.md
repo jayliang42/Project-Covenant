@@ -3,8 +3,8 @@ title:
   zh: "佩蓓图阿和菲丽西塔斯：迦太基的两位女殉道者"
   en: "Perpetua and Felicity: two women martyrs of Carthage"
 summary:
-  zh: "公元 203 年左右，在北非的迦太基，一位年轻的贵族妇女佩蓓图阿和一位女奴菲丽西塔斯，因为承认自己是基督徒，和几位同伴一起被处死。佩蓓图阿在监里用第一人称写下了自己的经历，后来被编进《佩蓓图阿和菲丽西塔斯殉道记》。学者一般认为这部分出自她本人，是现存最早出自基督徒女性之手的作品之一。本课介绍她们的故事。"
-  en: "Around AD 203 in Carthage, North Africa, a young noblewoman named Perpetua and an enslaved woman named Felicity were put to death with several companions for confessing that they were Christians. Perpetua wrote a first-person account of her imprisonment, later included in the Passion of Saints Perpetua and Felicity. Scholars generally think this part was written by Perpetua herself, making it one of the earliest surviving works by a Christian woman. This lesson tells their story."
+  zh: "约主后 203 年，迦太基的贵族妇女佩蓓图阿和女奴菲丽西塔斯因承认是基督徒被处死，佩蓓图阿在狱中写下了自己的经历。"
+  en: "Around AD 203 in Carthage the noblewoman Perpetua and the slave Felicity were executed for confessing Christ; Perpetua wrote of her imprisonment in her own words."
 unit: church-history
 order: 5
 minutes: 7

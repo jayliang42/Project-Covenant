@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：诗篇"
   en: "Book guide: Psalms"
 summary:
-  zh: "“怎样读诗篇和智慧书”一课讲了读诗歌的方法，这一课看《诗篇》整卷书的安排：五卷的结构、开头两篇的作用、新约怎样引用诗篇，以及信徒怎样理解那些求神报应仇敌的诗。"
-  en: "The lesson on reading the Psalms and wisdom books covered how to read poetry. This one looks at how the book of Psalms as a whole is arranged: its five books, the role of the first two psalms, how the New Testament quotes the Psalms, and how believers understand the psalms that ask God to repay enemies."
+  zh: "诗篇五卷的结构、开头两篇的作用、新约怎样引用诗篇，以及信徒怎样理解求神报应仇敌的诗。"
+  en: "The five-book structure of the Psalms, the role of the first two psalms, how the New Testament quotes them, and how believers read the psalms that ask God to repay enemies."
 unit: guides-ot
 order: 13
 minutes: 8

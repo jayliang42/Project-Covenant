@@ -3,8 +3,8 @@ title:
   zh: "百夫长：新约里的罗马军官"
   en: "Centurions: Roman officers in the New Testament"
 summary:
-  zh: "新约里出现了好几位百夫长：在迦百农为仆人求耶稣的，在十字架下说“这人真是神的儿子”的，第一位领受福音的外邦人哥尼流，还有押送保罗去罗马的犹流。百夫长是罗马军队里的基层军官。本课先介绍百夫长在罗马军队中的位置，再看新约里的这几个人。"
-  en: "Several centurions appear in the New Testament: the one in Capernaum who asked Jesus to heal his servant, the one at the cross who said, “Truly this man was the Son of God!”, Cornelius, the first Gentile to receive the gospel, and Julius, who escorted Paul to Rome. A centurion was a junior officer in the Roman army. This lesson first explains where centurions stood in the army, then looks at these men in the New Testament."
+  zh: "为仆人求耶稣的、在十字架下认信的、第一位领受福音的外邦人哥尼流，以及押送保罗的犹流：新约里的罗马百夫长。"
+  en: "The centurion who asked Jesus to heal his servant, the one at the cross, Cornelius the first Gentile convert, and Julius who escorted Paul: Roman centurions in the New Testament."
 unit: background-people
 order: 7
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：希伯来书"
   en: "Book guide: Hebrews"
 summary:
-  zh: "《希伯来书》用旧约的祭司、献祭和会幕来说明耶稣是谁、做了什么。本课介绍它的主题和结构，作者是谁这个古老的问题，以及信徒对书中几段严厉警告的不同理解。"
-  en: "Hebrews uses the Old Testament priesthood, sacrifices, and tabernacle to explain who Jesus is and what he has done. This lesson introduces its theme and structure, the ancient question of its authorship, and the different ways believers understand its severe warnings."
+  zh: "希伯来书用旧约的祭司、献祭和会幕说明耶稣是谁。它的主题和结构，作者是谁的问题，以及对书中严厉警告的不同理解。"
+  en: "Hebrews uses the Old Testament priesthood, sacrifices and tabernacle to show who Jesus is. Its themes and structure, the question of authorship, and readings of its stern warnings."
 unit: guides-nt
 order: 15
 minutes: 9

@@ -3,8 +3,8 @@ title:
   zh: "拉玛拜：为寡妇和孤儿开学校、把圣经译成马拉地语的人"
   en: "Pandita Ramabai: schools for widows and orphans, and a Marathi Bible"
 summary:
-  zh: "拉玛拜（Pandita Ramabai，1858–1922）是印度的一位女学者。她跟父亲学梵文，年纪轻轻就因学问得到“班迪达”（Pandita，意思是学者）的称号。她丈夫去世后，她成了带着女儿的年轻寡妇。后来她在英国信了基督，回到印度为年轻寡妇开办学校，在饥荒中收容了数以千计的妇女和孩子，又从希伯来文和希腊文把圣经译成马拉地语。本课介绍她的一生。"
-  en: "Pandita Ramabai (1858–1922) was an Indian woman scholar. She learned Sanskrit from her father and, while still young, was given the title “Pandita” (scholar) for her learning. After her husband died she was a young widow with a daughter. She later came to faith in Christ in England, returned to India to open schools for young widows, took in thousands of women and children during famine, and translated the Bible into Marathi from Hebrew and Greek. This lesson introduces her life."
+  zh: "印度女学者拉玛拜年轻守寡，后来归信基督，为寡妇和孤儿开办学校，又把圣经译成马拉地语。"
+  en: "Pandita Ramabai, an Indian scholar widowed young, came to faith, opened schools for widows and orphans, and translated the Bible into Marathi."
 unit: history-mission
 order: 7
 minutes: 7

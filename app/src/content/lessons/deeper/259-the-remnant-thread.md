@@ -3,8 +3,8 @@ title:
   zh: "余民的主线：神总为自己留下一些人"
   en: "The remnant thread: God always keeps some for himself"
 summary:
-  zh: "圣经里多次出现“剩下的人”：洪水以后只留下挪亚一家；以利亚以为只剩他一个，神却说“我在以色列人中为自己留下七千人”；先知说审判以后“惟有剩下的归回”。保罗说：“如今也是这样，照着拣选的恩典，还有所留的余数。”本课沿着“余民”这条线读，看神在审判和失败中怎样保存他的百姓，又怎样借着他们把应许带给万国。"
-  en: "Scripture often speaks of those who are left: after the flood only Noah's household remained; Elijah thought he alone was left, but God said, “I reserved seven thousand in Israel”; the prophets said that after judgment “only a remnant of them will return.” Paul writes, “at this present time also there is a remnant according to the election of grace.” This lesson follows the remnant thread, seeing how God preserves his people through judgment and failure, and how through them he carries his promise to the nations."
+  zh: "洪水后的挪亚一家、以利亚时代的七千人、先知说的“剩下的归回”，保罗说如今也有余数。神总为自己留下一些人。"
+  en: "Noah's family after the flood, the seven thousand in Elijah's day, the prophets' returning remnant, and Paul's remnant now. God always keeps a people for himself."
 unit: images-3
 order: 4
 minutes: 6

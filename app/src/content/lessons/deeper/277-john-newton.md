@@ -3,8 +3,8 @@ title:
   zh: "约翰·牛顿：贩奴船长、牧师和《奇异恩典》"
   en: "John Newton: slave-ship captain, pastor, and “Amazing Grace”"
 summary:
-  zh: "约翰·牛顿（1725–1807）年轻时做过水手，后来成为贩卖奴隶的船长。1748 年，他在海上遇到大风暴，开始归向神；可是他后来几年仍然从事奴隶贸易，自己也说那时还不算完全的信徒。离开航海以后，他成了英国奥尔尼的牧师，和诗人柯珀一起出版了诗集，其中一首后来称为《奇异恩典》。晚年他公开为过去的罪道歉，并支持废除奴隶贸易。本课介绍他的一生。"
-  en: "John Newton (1725–1807) went to sea young and later became captain of slave ships. In 1748 a violent storm at sea turned him toward God, yet for several years afterward he continued in the slave trade, and he himself said he was not then a believer in the full sense. After leaving the sea he became a pastor at Olney in England and, with the poet William Cowper, published a hymnbook containing the hymn later known as “Amazing Grace.” In later life he publicly apologised for his past and supported the abolition of the slave trade. This lesson introduces his life."
+  zh: "约翰·牛顿做过贩奴船长，在风暴中开始归向神，后来作牧师，写了《奇异恩典》，晚年公开反对奴隶贸易。"
+  en: "John Newton, once a slave-ship captain, turned toward God in a storm, became a pastor, wrote “Amazing Grace,” and later publicly opposed the slave trade."
 unit: history-reformation
 order: 17
 minutes: 7

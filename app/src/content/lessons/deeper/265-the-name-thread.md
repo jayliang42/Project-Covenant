@@ -3,8 +3,8 @@ title:
   zh: "名字的主线：神给人起新名"
   en: "The name thread: God gives new names"
 summary:
-  zh: "圣经里的名字常常带着意思。神把亚伯兰改名为亚伯拉罕，把雅各改名为以色列；耶稣给西门起名叫彼得；使徒称约瑟为“巴拿巴”，就是劝慰子。拿俄米在苦难中说“要叫我玛拉”。先知应许神的百姓“必得新名的称呼”，启示录说得胜的人要得一块写着新名的白石。本课沿着这条线读，看神怎样借着名字说出他对人的心意。"
-  en: "Names in Scripture often carry meaning. God renamed Abram as Abraham and Jacob as Israel; Jesus named Simon Peter; the apostles called Joseph “Barnabas,” Son of Encouragement. In her grief Naomi said, “Call me Mara.” The prophet promised God's people “a new name,” and Revelation says the one who overcomes will receive a white stone with a new name written on it. This lesson follows the thread and sees how God speaks his purposes for people through names."
+  zh: "亚伯兰改名亚伯拉罕，雅各改名以色列，西门被称为彼得，先知应许神要给他的百姓起新名。名字的主线。"
+  en: "Abram renamed Abraham, Jacob renamed Israel, Simon called Peter, and the prophets' promise of a new name for God's people. The name thread."
 unit: images-3
 order: 6
 minutes: 6

@@ -3,8 +3,8 @@ title:
   zh: "埃塞俄比亚的古老教会：弗鲁门修和阿克苏姆王国"
   en: "The ancient church of Ethiopia: Frumentius and the kingdom of Aksum"
 summary:
-  zh: "基督教很早就在非洲生根。4 世纪，两个从推罗来的年轻人在红海一带被掳，被带到阿克苏姆王国（在今天的埃塞俄比亚）的王宫。其中的弗鲁门修后来被亚历山大的亚他那修按立为主教，回到阿克苏姆，据记载为以扎纳王施洗。埃塞俄比亚教会至今仍有自己的圣经正典和古老的传统。本课介绍这段历史，也说明哪些是可靠的记载，哪些是传统说法。"
-  en: "Christianity took root in Africa very early. In the fourth century, two young men from Tyre were captured near the Red Sea and brought to the royal court of Aksum (in today's Ethiopia). One of them, Frumentius, was later consecrated bishop by Athanasius of Alexandria, returned to Aksum, and is recorded as having baptized King Ezana. The Ethiopian church still keeps its own biblical canon and ancient traditions. This lesson introduces this history and notes which parts are well attested and which are tradition."
+  zh: "四世纪，被掳的弗鲁门修在阿克苏姆王宫传福音，后来被亚他那修按立为主教。埃塞俄比亚古老教会的开始。"
+  en: "In the fourth century Frumentius, a captive in the Aksumite court, spread the gospel and was later consecrated bishop by Athanasius. The beginnings of Ethiopia's ancient church."
 unit: church-history
 order: 7
 minutes: 7

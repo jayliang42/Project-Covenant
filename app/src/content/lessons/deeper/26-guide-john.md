@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：约翰福音"
   en: "Book guide: John"
 summary:
-  zh: "《约翰福音》和另外三卷福音书写法很不一样。本课介绍它的结构、七个“神迹”和七个“我是”，作者自己说明的写作目的，以及学者对作者身份的几种看法。"
-  en: "John is written very differently from the other three Gospels. This lesson introduces its structure, its seven signs and seven “I am” sayings, the purpose the author states, and the views scholars hold on who wrote it."
+  zh: "约翰福音的写法和另外三卷很不一样：它的结构、七个神迹、七个“我是”、作者说明的写作目的，以及学者对作者身份的看法。"
+  en: "John's Gospel differs from the other three: its structure, seven signs and seven “I am” sayings, its stated purpose, and scholarly views on its author."
 unit: guides-nt
 order: 4
 minutes: 8

@@ -3,8 +3,8 @@ title:
   zh: "克理威廉：鞋匠、塞兰坡和一场烧毁译稿的大火"
   en: "William Carey: a shoemaker, Serampore, and the fire that burned the translations"
 summary:
-  zh: "克理威廉（William Carey，1761–1834）是英格兰的一个鞋匠学徒，自学语言，后来成了浸信会的牧师。1792 年，他写书、讲道，劝教会向万民传福音，同年浸信会差会成立；第二年他到了印度，此后再没有回国。他和同工在塞兰坡翻译、印刷圣经，1812 年一场大火烧毁了多年的译稿。本课讲他的一生，也看他怎样在失去以后重新开始。"
-  en: "William Carey (1761–1834) was an apprentice shoemaker in England who taught himself languages and became a Baptist pastor. In 1792 he wrote and preached urging the church to take the gospel to all nations, and the Baptist Missionary Society was founded that year; the next year he reached India and never returned home. With his colleagues at Serampore he translated and printed the Bible, and in 1812 a fire destroyed years of translation work. This lesson tells his life and how he began again after loss."
+  zh: "英格兰鞋匠克理威廉自学语言，劝教会向万民传福音，到印度后在塞兰坡翻译圣经，经历了一场烧毁译稿的大火。"
+  en: "William Carey, an English shoemaker who taught himself languages, urged the church to world mission, went to India, and translated Scripture at Serampore, surviving a fire that destroyed his work."
 unit: history-reformation
 order: 19
 minutes: 7

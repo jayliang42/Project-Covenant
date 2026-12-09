@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：罗马书"
   en: "Book guide: Romans"
 summary:
-  zh: "《罗马书》是保罗最长、最有系统的一封信，奥古斯丁、路德、卫斯理都在读这封信时有了转折。本课介绍它的写作背景和结构，并介绍近几十年关于“怎样读保罗”的一场大讨论。"
-  en: "Romans is Paul's longest and most systematic letter, and Augustine, Luther, and Wesley each reached a turning point while reading it. This lesson introduces its setting and structure and a major recent debate on how to read Paul."
+  zh: "罗马书是保罗最长、最有系统的书信，改变了许多人的一生。它的背景和结构，以及近几十年关于怎样读保罗的讨论。"
+  en: "Romans, Paul's longest and most systematic letter, has changed many lives. Its background and structure, and recent debates on how to read Paul."
 unit: guides-nt
 order: 6
 minutes: 9

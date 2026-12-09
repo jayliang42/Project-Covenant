@@ -3,8 +3,8 @@ title:
   zh: "丁立美：山东的牧师和学生中的奋兴布道"
   en: "Ding Limei: a Shandong pastor and revival among students"
 summary:
-  zh: "丁立美（1871–1936）生在山东的一个基督徒家庭，父亲是山东最早的信徒之一。他在登州文会馆读书，1898 年被按立为牧师。1900 年他被关押四十天，受了重刑。后来他在学校里讲道，许多青年学生决定献身传道；他也是青年会的第一位巡回干事，晚年在神学院教书。本课根据《中国基督教人物传记辞典》介绍他的一生。"
-  en: "Ding Limei (1871–1936) was born into a Christian family in Shandong; his father was one of the first Christians in the province. He studied at the Dengzhou school and was ordained in 1898. In 1900 he was imprisoned for forty days and severely beaten. Later his preaching in schools led many young students to commit themselves to ministry; he was also the YMCA's first travelling secretary, and in his later years taught at a seminary. This lesson introduces his life, drawing on the Biographical Dictionary of Chinese Christianity."
+  zh: "山东牧师丁立美出身基督徒家庭，1900 年被关押受刑，后来在学校里讲道，带动许多青年学生投身服事。"
+  en: "Ding Limei, a Shandong pastor from a Christian family, was imprisoned and tortured in 1900, then preached in schools and inspired many students to serve."
 unit: history-china
 order: 15
 minutes: 7

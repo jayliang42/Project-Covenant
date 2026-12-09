@@ -3,8 +3,8 @@ title:
   zh: "圣像之争：教会里可以有图像吗？"
   en: "The iconoclast controversy: may the church use images?"
 summary:
-  zh: "8 到 9 世纪，东罗马帝国的教会为圣像争论了一百多年。反对圣像的一方引用十诫“不可为自己雕刻偶像”，支持的一方说，神既然在基督里成了肉身、让人看见，描绘基督就是可以的。787 年的第二次尼西亚会议恢复了圣像，并区分“尊敬”和只归给神的“敬拜”。本课介绍这场争论，以及历史学家对它起因的不同看法。"
-  en: "In the eighth and ninth centuries the church of the Eastern Roman Empire argued over icons for more than a century. Opponents cited the commandment, “You shall not make for yourselves an idol”; supporters argued that since God became flesh and visible in Christ, depicting Christ is permissible. In 787 the Second Council of Nicaea restored icons and distinguished veneration from the worship due to God alone. This lesson introduces the controversy and historians' differing views on its causes."
+  zh: "八、九世纪东方教会为圣像争论了一百多年：一方引用“不可雕刻偶像”，一方说神既成了肉身就可以描绘基督。各方的理由和结果。"
+  en: "For over a century in the eighth and ninth centuries the Eastern church argued over icons: one side cited the ban on images, the other the incarnation. The arguments and the outcome."
 unit: church-history
 order: 16
 minutes: 7

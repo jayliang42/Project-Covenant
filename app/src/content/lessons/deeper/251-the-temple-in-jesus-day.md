@@ -3,8 +3,8 @@ title:
   zh: "耶稣时代的圣殿：外院、栏杆和所罗门的廊下"
   en: "The temple in Jesus' day: the outer court, the barrier, and Solomon's porch"
 summary:
-  zh: "福音书里常常说耶稣“在殿里”。那时的圣殿是希律王从主前 20 至 19 年左右开始重建的，外面的工程前后做了八十多年，主后 70 年被罗马军队焚毁。殿外有一个任何人都可以进的外院，里面有一道石栏杆，上面刻着禁止外族人进入的警告，这样的石碑后来真被找到了。本课介绍这座圣殿，以及新约里发生在那里的事。"
-  en: "The Gospels often say Jesus was “in the temple.” The temple of that time had been rebuilt by King Herod from about 20 or 19 BC; work on the outer buildings went on for more than eighty years, and the Roman army burned it in AD 70. Around it lay an outer court anyone could enter, and further in stood a stone barrier with inscriptions forbidding foreigners to pass, one of which has since been found. This lesson describes the temple and the New Testament events that took place there."
+  zh: "希律重建的圣殿有外邦人院、栏杆和所罗门的廊下，主后 70 年被焚毁。认识耶稣时代的圣殿，读福音书会更清楚。"
+  en: "Herod's rebuilt temple had a Court of the Gentiles, a barrier and Solomon's Porch, and was burned in AD 70. Knowing the temple of Jesus' day clarifies the Gospels."
 unit: background-worship
 order: 5
 minutes: 7

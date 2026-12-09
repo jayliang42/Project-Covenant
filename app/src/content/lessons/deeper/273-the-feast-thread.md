@@ -3,8 +3,8 @@ title:
   zh: "筵席的主线：从西奈山上的吃喝到羔羊的婚筵"
   en: "The feast thread: from eating on Sinai to the wedding supper of the Lamb"
 summary:
-  zh: "圣经常用一顿饭、一场筵席来描绘人和神的相交。以色列的长老在西奈山上“观看神，又吃又喝”；以赛亚预言神要在山上“为万民”设摆筵席；耶稣常和税吏罪人一起吃饭，讲大筵席的比喻；他在最后的晚餐说要在父的国里同门徒喝新的；启示录说“凡被请赴羔羊之婚筵的有福了”。本课沿着这条线读一遍。"
-  en: "Scripture often pictures fellowship with God as a meal or a feast. Israel's elders on Sinai “saw God, and ate and drank”; Isaiah foretold that God would make a feast “for all peoples” on his mountain; Jesus often ate with tax collectors and sinners and told the parable of the great supper; at the Last Supper he spoke of drinking it new with his disciples in his Father's kingdom; and Revelation says, “Blessed are those who are invited to the wedding supper of the Lamb.” This lesson follows the thread."
+  zh: "长老在西奈山上观看神又吃又喝，以赛亚预言为万民设摆的筵席，耶稣和罪人吃饭，最后是羔羊的婚筵。筵席的主线。"
+  en: "Elders eating and drinking before God at Sinai, Isaiah's feast for all peoples, Jesus dining with sinners, and finally the Lamb's wedding feast. The feast thread."
 unit: images-3
 order: 7
 minutes: 6

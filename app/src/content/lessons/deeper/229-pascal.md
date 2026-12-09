@@ -3,8 +3,8 @@ title:
   zh: "帕斯卡：数学家、科学家和《思想录》"
   en: "Blaise Pascal: mathematician, scientist, and the Pensées"
 summary:
-  zh: "帕斯卡（Blaise Pascal，1623–1662）是法国的数学家和科学家，年轻时就设计了计算机器，做过有名的大气压实验，又和费马通信，奠定了概率论的基础。1654 年 11 月 23 日夜里，他经历了一次强烈的宗教经验，把它写在一张纸上，缝进衣服里，一直带到去世。他留下的未完成笔记，后来出版为《思想录》。本课介绍他的一生，也介绍他有名的“赌注”论证和不同的解读。"
-  en: "Blaise Pascal (1623–1662) was a French mathematician and scientist. As a young man he designed a calculating machine, took part in a famous experiment on air pressure, and corresponded with Fermat in work that laid foundations for probability theory. On the night of 23 November 1654 he had an intense religious experience; he wrote it on a sheet of paper, sewed it into his coat, and carried it until his death. His unfinished notes were later published as the Pensées. This lesson introduces his life, his famous wager, and different readings of it."
+  zh: "法国数学家和科学家帕斯卡在 1654 年一个夜里经历了强烈的宗教经验，留下了未完成的《思想录》。科学和信仰。"
+  en: "The French mathematician and scientist Pascal had an intense religious experience one night in 1654 and left the unfinished Pensées. Science and faith."
 unit: history-reformation
 order: 12
 minutes: 7

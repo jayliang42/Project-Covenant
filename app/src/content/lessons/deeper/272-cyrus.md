@@ -3,8 +3,8 @@ title:
   zh: "波斯王塞鲁士：被掳的人得以回家"
   en: "Cyrus king of Persia: the exiles go home"
 summary:
-  zh: "公元前 539 年，波斯王塞鲁士（又译居鲁士、古列）攻下巴比伦。以斯拉记说，他下诏让被掳的犹太人回耶路撒冷重建圣殿。1879 年在巴比伦出土的“塞鲁士圆柱”，也记载他允许各地的神庙重建、被掳的人回家。以赛亚书甚至称塞鲁士为神的“牧人”和“受膏者”。本课介绍这段背景，也看圣经怎样说神掌管列国的君王。"
-  en: "In 539 BC Cyrus king of Persia conquered Babylon. Ezra records that he issued a decree allowing the exiled Jews to return to Jerusalem and rebuild the temple. The Cyrus Cylinder, excavated at Babylon in 1879, also records his proclamation that temples should be restored and their people allowed to return home. Isaiah even calls Cyrus God's “shepherd” and “anointed.” This lesson introduces this background and how Scripture speaks of God's rule over the kings of the nations."
+  zh: "主前 539 年波斯王塞鲁士攻下巴比伦，下诏让被掳的犹太人回乡重建圣殿；出土的塞鲁士圆柱也记载了类似的政策。"
+  en: "In 539 BC Cyrus of Persia took Babylon and let the Jewish exiles return to rebuild the temple; the excavated Cyrus Cylinder records similar policies."
 unit: background
 order: 3
 minutes: 6

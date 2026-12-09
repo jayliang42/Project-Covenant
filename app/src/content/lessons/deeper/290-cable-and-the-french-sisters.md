@@ -3,8 +3,8 @@ title:
   zh: "盖群英和冯氏姐妹：赶着马车带圣经穿越戈壁的三位女宣教士"
   en: "Mildred Cable and the French sisters: three women who carried the Bible across the Gobi"
 summary:
-  zh: "盖群英（Mildred Cable）和冯氏姐妹伊娃（Evangeline French）、弗朗西丝卡（Francesca French）是内地会的三位英国女宣教士。她们先在山西霍州服事了约二十年，1923 年离开霍州，往西北去，以甘肃酒泉为基地，赶着装满圣经和书册的马车，沿着商路在戈壁一带来回奔走，直到 1936 年最后一次离开中国。本课讲她们的故事。"
-  en: "Mildred Cable and the sisters Evangeline and Francesca French were three British women missionaries with the China Inland Mission. After about twenty years in Huozhou, Shanxi, they left in 1923 for the northwest. Based at Jiuquan in Gansu, they travelled the trade routes of the Gobi with a cart loaded with Bibles and Christian books, until they left China for the last time in 1936. This lesson tells their story."
+  zh: "内地会的盖群英和冯氏姐妹在山西服事约二十年后，赶着马车带圣经穿越河西走廊和戈壁，在西北传福音多年。"
+  en: "Mildred Cable and the French sisters of the China Inland Mission served in Shanxi for about twenty years, then drove carts of Bibles across the Gobi and the northwest."
 unit: history-china
 order: 18
 minutes: 7

@@ -3,8 +3,8 @@ title:
   zh: "管理教会的钱：忠心、透明和可信"
   en: "Handling the church's money: faithful, transparent, and trustworthy"
 summary:
-  zh: "保罗为耶路撒冷的穷人收捐款时，特别小心，“免得有人因我们收的捐银很多，就挑我们的不是”，还请教会自己选人和他一同送钱。初代教会管理饭食的人，要“有好名声、被圣灵充满、智慧充足”。约阿施修殿时，放钱的柜子、点算银子的人都有清楚的安排。本课看圣经怎样教导管理奉献的钱，也提供几个具体的做法，帮助小组和教会把钱管得忠心、透明。"
-  en: "When Paul collected money for the poor in Jerusalem, he took care “that any man should blame us concerning this abundance which is administered by us,” and asked the churches to choose their own people to travel with the gift. Those who managed food distribution in the early church were to be “of good report, full of the Holy Spirit and of wisdom.” When Joash repaired the temple, there were clear arrangements for the chest and for counting the silver. This lesson looks at what Scripture teaches about handling gifts and offers practical steps for groups and churches to manage money faithfully and transparently."
+  zh: "保罗收捐款时请教会自己选人同行，免得被人挑错。管理教会的钱要忠心、透明、可信，以及一些实际的做法。"
+  en: "When collecting gifts Paul had churches choose their own delegates so no one could fault him. Handling church money faithfully, transparently and credibly, with practical steps."
 unit: leading
 order: 18
 minutes: 6
