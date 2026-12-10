@@ -3,8 +3,8 @@ title:
   zh: "读启示录 1 章：我是首先的，我是末后的，又是那存活的"
   en: "Reading Revelation 1: I am the first and the last, and the Living one"
 summary:
-  zh: "约翰在拔摩岛上，主日被圣灵感动，听见声音叫他把所看见的写下来，寄给亚细亚的七个教会。他转身看见七个金灯台中间有一位好像人子，眼目如同火焰，面貌如同烈日放光。约翰仆倒在他脚前，他说：“不要惧怕，我是首先的，我是末后的，又是那存活的。”"
-  en: "On the island of Patmos, in the Spirit on the Lord's day, John hears a voice telling him to write what he sees and send it to seven churches in Asia. He turns and sees among seven golden lampstands one like a son of man, eyes like fire, face like the sun shining. John falls at his feet, and he says, “Don’t be afraid. I am the first and the last, and the Living one.”"
+  zh: "约翰在拔摩岛上受命把所看见的写给七个教会。他看见七个金灯台中间有一位好像人子。那一位说：不要惧怕，我是首先的，末后的，曾死过，又活了。"
+  en: "On the island of Patmos John is told to write what he sees to the seven churches. He sees one like a son of man among seven golden lamp stands, who says: do not be afraid; I am the first and the last; I was dead, and I am alive."
 unit: read-general
 order: 14
 minutes: 8
@@ -36,59 +36,48 @@ study:
 hard:
   q: { zh: "启示录应该怎样读？是预言未来事件的时间表吗？", en: "How should Revelation be read? Is it a timetable of future events?" }
   a: { zh: "历代有几种主要的读法：一种认为主要讲一世纪罗马帝国下的事（过去派）；一种认为是教会历史的预告（历史派）；一种认为主要讲末日前的事（未来派）；一种认为是用象征讲善恶之争和神最终的得胜，适用于每个时代（理想派）。许多读者把几种结合起来。历史上有许多人用启示录推算末日的日期，都落空了。各种读法都同意它的中心信息：被杀的羔羊已经得胜，神必擦去一切眼泪，信徒要忠心到底。", en: "There have been several main approaches: as chiefly about the Roman Empire in the first century (preterist); as a forecast of church history (historicist); as chiefly about events before the end (futurist); or as symbolic portrayal of the conflict of good and evil and God's final victory, applying to every age (idealist). Many readers combine them. In history many have used Revelation to calculate the date of the end, and all have been wrong. All approaches agree on its central message: the slain Lamb has conquered, God will wipe away every tear, and believers are to be faithful to the end." }
-reflect:
-  - { zh: "约翰在患难中看见复活的耶稣，听见“不要惧怕”。你现在有什么惧怕，可以带到这位“首先的、末后的”面前？", en: "In the midst of hardship John saw the risen Jesus and heard, “Don’t be afraid.” What fears do you have now that you could bring to the one who is “the first and the last”?" }
-  - { zh: "启示录一开头说，念、听、又遵守这书上预言的人有福。读启示录的时候，你可以怎样留意“遵守”这一部分？", en: "Revelation begins by blessing those who read, hear, and keep its prophecy. When you read Revelation, how can you pay attention to the part about keeping it?" }
 check:
-  - q: { zh: "约翰在哪里看见这异象？", en: "Where did John see this vision?" }
+  - q: { zh: "第 3 节说谁是有福的？", en: "Whom does verse 3 call blessed?" }
     options:
-      - { zh: "拔摩岛", en: "The island of Patmos" }
-      - { zh: "耶路撒冷", en: "Jerusalem" }
-      - { zh: "罗马", en: "Rome" }
+      - { zh: "念这预言的，和听见又遵守的", en: "The one who reads, and those who hear and keep it" }
+      - { zh: "算出日期，知道哪一天的人", en: "Those who work out the exact date" }
+      - { zh: "把这书封起来不给人看的", en: "Those who seal the book from others" }
     answer: 0
-    explain: { zh: "见启示录 1:9。", en: "See Revelation 1:9." }
-  - q: { zh: "七个金灯台代表什么？", en: "What do the seven golden lampstands represent?" }
+    explain: { zh: "念这书上预言的和那些听见又遵守其中所记载的，都是有福的，因为日期近了。", en: "Blessed is he who reads and those who hear the words of the prophecy and keep the things written in it, for the time is at hand." }
+  - q: { zh: "约翰为什么在拔摩海岛上（9 节）？", en: "Why was John on the island of Patmos (verse 9)?" }
     options:
-      - { zh: "七个教会", en: "The seven churches" }
-      - { zh: "七位天使", en: "Seven angels" }
-      - { zh: "七天", en: "Seven days" }
+      - { zh: "为神的道，并为给耶稣作的见证", en: "For God's word and the testimony of Jesus" }
+      - { zh: "为了到七个教会去作买卖得利", en: "To trade for profit among the seven churches" }
+      - { zh: "为了躲开亚细亚教会里的弟兄", en: "To avoid the brothers in Asia" }
     answer: 0
-    explain: { zh: "见启示录 1:20。", en: "See Revelation 1:20." }
-  - q: { zh: "人子对约翰说的第一句话是什么？", en: "What were the Son of Man's first words to John?" }
+    explain: { zh: "约翰为神的道，并为给耶稣作的见证，曾在那名叫拔摩的海岛上。他和读者在患难里一同有分。", en: "John was on the isle called Patmos because of God's word and the testimony of Jesus Christ. He shares in tribulation with his readers." }
+  - q: { zh: "约翰转过身来，先看见什么（12 节）？", en: "What did John see first when he turned (verse 12)?" }
     options:
-      - { zh: "不要惧怕", en: "Don't be afraid" }
-      - { zh: "你为什么来", en: "Why have you come" }
-      - { zh: "回去吧", en: "Go back" }
+      - { zh: "七个金灯台", en: "Seven golden lamp stands" }
+      - { zh: "七个金碗", en: "Seven golden bowls" }
+      - { zh: "十二个城门", en: "Twelve gates" }
     answer: 0
-    explain: { zh: "见启示录 1:17。", en: "See Revelation 1:17." }
+    explain: { zh: "他转过来，就看见七个金灯台，灯台中间有一位好像人子。七灯台就是七个教会。", en: "Having turned, he saw seven golden lamp stands, and among them one like a son of man. The seven lamp stands are seven assemblies." }
+  - q: { zh: "那一位叫约翰不要惧怕，理由是什么（17–18 节）？", en: "Why does that one tell John not to be afraid (verses 17–18)?" }
+    options:
+      - { zh: "他曾死过又活了，拿着死亡的钥匙", en: "He was dead and is alive, holding the keys of death" }
+      - { zh: "约翰很快就可以离开拔摩海岛了", en: "John would soon leave Patmos" }
+      - { zh: "七个教会从此不会再有患难了", en: "The seven churches would suffer no more" }
+    answer: 0
+    explain: { zh: "我是首先的，我是末后的，又是那存活的；我曾死过，现在又活了，并且拿着死亡和阴间的钥匙。", en: "I am the first and the last, and the Living one; I was dead, and I am alive forever, and I have the keys of Death and of Hades." }
 ---
 
-## 耶稣基督的启示 | The Revelation of Jesus Christ
+## 序言和问安（1–8 节） | Prologue and greeting (verses 1–8)
 
-启示录的第一句话是：“耶稣基督的启示，就是神赐给他，叫他将必要快成的事指示他的众仆人。”（启 1:1）。“启示”的原文意思是揭开、显明。这卷书的中心人物是耶稣基督。接着有一个祝福：“念这书上预言的和那些听见又遵守其中所记载的，都是有福的，因为日期近了。”（启 1:3）。这卷书原本是要在教会里念出来、让大家一起听的。<br>
-The first sentence of Revelation is: “This is the Revelation of Jesus Christ, which God gave him to show to his servants the things which must happen soon” (Revelation 1:1). The original word for “revelation” means an unveiling, a making known. The central figure of the book is Jesus Christ. Then comes a blessing: “Blessed is he who reads and those who hear the words of the prophecy, and keep the things that are written in it, for the time is at hand” (Revelation 1:3). The book was meant to be read aloud in the churches for everyone to hear together.
+书的头一句说明这是什么：耶稣基督的启示（1 节）。启示的来路是一层一层的，神赐给耶稣基督，他差遣使者晓谕约翰，约翰写给众仆人。第 3 节是书中七个“有福”的头一个：念这书上预言的，和那些听见又遵守的，都是有福的。这卷书是要在聚会里念出来的，并且是要人遵守的，所以它首先是给教会生活用的，其次才是给人研究的。约翰写信给亚细亚的七个教会（4 节）。问安从三方面来：那昔在、今在、以后永在的神，他宝座前的七灵，和耶稣基督。耶稣有三个称呼：诚实作见证的，从死里首先复活的，世上君王的元首（5 节）。对受压的教会，每一个称呼都有分量。他作过见证以至于死，他已经胜过死，他在地上一切掌权的之上。接着是颂赞：他爱我们，用自己的血使我们脱离罪恶，又使我们成为国民，作他父神的祭司（5–6 节）。第 7 节合用了但以理书 7:13 和撒迦利亚书 12:10：他驾云降临，众目要看见他，连刺他的人也要看见。第 8 节主神自己说话：我是阿拉法，我是俄梅戛，是全能者。<br>
+The first sentence of the book says what it is: the Revelation of Jesus Christ (verse 1). The revelation comes down by stages: God gave it to Jesus Christ, he sent his angel to make it known to John, and John writes it for the servants. Verse 3 is the first of seven blessings in the book: blessed is he who reads and those who hear the words of the prophecy and keep the things written in it. The book is to be read aloud in the assembly and to be kept, and so it is first of all for the life of the church, and for study after that. John writes to the seven assemblies that are in Asia (verse 4). The greeting comes from three: God who is and who was and who is to come, the seven Spirits before his throne, and Jesus Christ. Jesus has three titles: the faithful witness, the firstborn of the dead, and the ruler of the kings of the earth (verse 5). For churches under pressure each title carries weight. He bore witness to the point of death, he has overcome death, and he stands above every ruler on earth. Praise follows: to him who loves us, and washed us from our sins by his blood, and made us to be a Kingdom, priests to his God and Father (verses 5–6). Verse 7 combines Daniel 7:13 and Zechariah 12:10: he is coming with the clouds, and every eye will see him, including those who pierced him. In verse 8 the Lord God himself speaks: I am the Alpha and the Omega, the Almighty.
 
-## 写给七个教会 | To the seven churches
+## 约翰在拔摩岛（9–11 节） | John on Patmos (verses 9–11)
 
-“约翰写信给亚细亚的七个教会。”（启 1:4）。亚细亚指的是今天土耳其西部的罗马行省。问安来自“那昔在、今在、以后永在的神，和他宝座前的七灵，并那诚实作见证的、从死里首先复活、为世上君王元首的耶稣基督”（启 1:4-5）。“七灵”有几种理解：许多解经者认为指圣灵，七代表完全；也有人认为指七位天使。约翰接着称颂：“他爱我们，用自己的血使我们脱离（有古卷：洗去）罪恶，又使我们成为国民，作他父神的祭司。”（启 1:5-6）。<br>
-“John, to the seven assemblies that are in Asia” (Revelation 1:4). Asia here means the Roman province in what is now western Turkey. The greeting comes “from God, who is and who was and who is to come; and from the seven Spirits who are before his throne; and from Jesus Christ, the faithful witness, the firstborn of the dead, and the ruler of the kings of the earth” (Revelation 1:4-5). “The seven Spirits” is understood in several ways: many interpreters take it to mean the Holy Spirit, with seven standing for completeness; others think it refers to seven angels. John then praises the one who loves us and freed us from our sins by his blood, and made us a kingdom and priests to his God and Father (Revelation 1:5-6).
+约翰介绍自己的时候没有用头衔。他是你们的弟兄，和你们在耶稣的患难、国度、忍耐里一同有分（9 节）。患难和国度并排放着，中间靠忍耐连起来。他在拔摩海岛上，是为神的道，并为给耶稣作的见证。写这卷书的人自己就在患难里。当主日，他被圣灵感动，听见在他后面有大声音如吹号，吩咐他把所看见的写在书上，达与七个教会（10–11 节）。七个教会按地名一一列出，是当时实有的教会。<br>
+John introduces himself without a title. He is your brother and partner with you in the oppression, Kingdom and perseverance in Christ Jesus (verse 9). Oppression and Kingdom stand side by side, joined by perseverance. He was on the isle called Patmos because of God's word and the testimony of Jesus Christ. The writer of this book is himself in tribulation. On the Lord's day he was in the Spirit and heard behind him a loud voice like a trumpet, telling him to write what he sees in a book and send it to the seven assemblies (verses 10–11). The seven are listed by place name, churches that existed at the time.
 
-## 他驾云降临 | He is coming with the clouds
+## 人子的异象（12–20 节） | The vision of the son of man (verses 12–20)
 
-“看哪，他驾云降临！众目要看见他，连刺他的人也要看见他”（启 1:7）。这句话把但以理书 7 章“驾着天云而来”的“人子”和撒迦利亚书 12 章“仰望我，就是他们所扎的”连在一起。主神说：“我是阿拉法，我是俄梅戛……是昔在、今在、以后永在的全能者。”（启 1:8）。阿拉法和俄梅戛是希腊字母的第一个和最后一个，意思是神在万事的开头，也在万事的结局。<br>
-“Behold, he is coming with the clouds, and every eye will see him, including those who pierced him” (Revelation 1:7). This sentence joins the “son of man” coming “with the clouds of the sky” in Daniel 7 with Zechariah 12, “they will look to me whom they have pierced.” The Lord God says, “I am the Alpha and the Omega,” the one “who is and who was and who is to come, the Almighty” (Revelation 1:8). Alpha and Omega are the first and last letters of the Greek alphabet, meaning that God stands at the beginning of all things and at their end.
-
-## 在拔摩海岛上 | On the island of Patmos
-
-“我─约翰就是你们的弟兄，和你们在耶稣的患难、国度、忍耐里一同有分，为神的道，并为给耶稣作的见证，曾在那名叫拔摩的海岛上。”（启 1:9）。拔摩是爱琴海上的一个小岛。约翰在那里的原因，许多人根据早期教会的传统，理解为他因信仰被放逐。他称自己是读者的“弟兄”，和他们一同在患难和忍耐里。“当主日，我被圣灵感动”（启 1:10），一般理解为一周的第一日，就是耶稣复活的日子。<br>
-“I John, your brother and partner with you in the oppression, Kingdom, and perseverance in Christ Jesus, was on the isle that is called Patmos because of God’s Word and the testimony of Jesus Christ” (Revelation 1:9). Patmos is a small island in the Aegean Sea. Many, following early church tradition, understand that John was there in exile for his faith. He calls himself his readers' “brother,” sharing with them in hardship and endurance. “I was in the Spirit on the Lord’s day” (Revelation 1:10), usually understood as the first day of the week, the day of Jesus' resurrection.
-
-## 灯台中间的那一位 | The one among the lampstands
-
-约翰转过身来，“看见七个金灯台。灯台中间有一位好像人子，身穿长衣，直垂到脚，胸间束着金带。”（启 1:12-13）。“他的头与发皆白，如白羊毛，如雪；眼目如同火焰”，“声音如同众水的声音”，“面貌如同烈日放光”（启 1:14-16）。这些描写多处出自旧约，比如但以理书 7 章亘古常在者的白发，以西结书 43 章“如同多水的声音”。启示录的描写是象征性的，用意是让读者看见他的圣洁、荣耀和权柄，读者不必把它画成一幅照片。耶稣在“灯台中间”，意思是他与他的教会同在。<br>
-John turned and “saw seven golden lamp stands. And among the lamp stands was one like a son of man, clothed with a robe reaching down to his feet, and with a golden sash around his chest” (Revelation 1:12-13). “His head and his hair were white as white wool, like snow. His eyes were like a flame of fire”; “His voice was like the voice of many waters”; “His face was like the sun shining at its brightest” (Revelation 1:14-16). Many of these details come from the Old Testament, such as the white hair of the Ancient of Days in Daniel 7 and the sound “like the sound of many waters” in Ezekiel 43. Revelation's descriptions are symbolic. They are meant to show his holiness, glory, and authority, and they are no picture to be drawn. Jesus stands “among the lamp stands,” meaning he is present with his churches.
-
-## 不要惧怕 | Don't be afraid
-
-“我一看见，就仆倒在他脚前，像死了一样。”他用右手按着我，说：“不要惧怕！我是首先的，我是末后的，又是那存活的；我曾死过，现在又活了，直活到永永远远；并且拿着死亡和阴间的钥匙。”（启 1:17-18）。约翰在荣耀的主面前倒下，主却用手按着他。这位曾死过又活了的，拿着死亡的钥匙，所以跟随他的人不必惧怕死亡。这一章最后解释：“那七星就是七个教会的使者，七灯台就是七个教会。”（启 1:20）。<br>
-“When I saw him, I fell at his feet like a dead man.” He laid his right hand on John and said, “Don’t be afraid. I am the first and the last, and the Living one. I was dead, and behold, I am alive forever and ever. Amen. I have the keys of Death and of Hades” (Revelation 1:17-18). John fell down before the glorious Lord, and the Lord laid his hand on him. The one who died and lives again holds the keys of death, so those who follow him need not fear death. The chapter ends with an explanation: “The seven stars are the angels of the seven assemblies. The seven lamp stands are seven assemblies” (Revelation 1:20).
+约翰转过身来，先看见七个金灯台，灯台中间有一位好像人子（12–13 节）。“好像人子”出自但以理书 7:13。接下来的描写，许多细节也取自但以理书 7 章和 10 章。他身穿长衣，胸间束着金带。头与发皆白，如白羊毛，如雪。眼目如同火焰。脚像在炉中锻炼光明的铜。声音如同众水的声音。右手拿着七星，口中出来一把两刃的利剑，面貌如同烈日放光（13–16 节）。这些图画不必一样一样拼成一幅画像，它们合起来讲的是他的威严、圣洁和审判的权柄。约翰曾在最后的晚餐上靠着耶稣的胸膛，这时一看见，就仆倒在他脚前，像死了一样（17 节）。那一位用右手按着他，说：不要惧怕。他的理由就是他自己是谁：我是首先的，我是末后的，又是那存活的，我曾死过，现在又活了，直活到永永远远，并且拿着死亡和阴间的钥匙（17–18 节）。教会最怕的是死，钥匙却在他手里。最后一节解释了两样象征：七星是七个教会的使者，七灯台就是七个教会（20 节）。这样，第 13 节的画面就明白了，那位人子是站在众教会中间的，教会的使者在他右手里。启示录怎样读，本课的“难点”介绍了几种读法。<br>
+John turns and sees first seven golden lamp stands, and among the lamp stands one like a son of man (verses 12–13). “Like a son of man” comes from Daniel 7:13. Many details of the description that follows are also drawn from Daniel 7 and 10. He is clothed with a robe reaching down to his feet, with a golden sash around his chest. His head and hair are white as white wool, like snow. His eyes are like a flame of fire. His feet are like burnished brass refined in a furnace. His voice is like the voice of many waters. He has seven stars in his right hand, out of his mouth proceeds a sharp two-edged sword, and his face is like the sun shining at its brightest (verses 13–16). These pictures need not be assembled piece by piece into a portrait; together they speak of his majesty, holiness and authority to judge. John once leaned on Jesus' breast at the last supper, and now when he sees him he falls at his feet like a dead man (verse 17). That one lays his right hand on him and says: do not be afraid. His reason is who he himself is: I am the first and the last, and the Living one; I was dead, and behold, I am alive forever and ever, and I have the keys of Death and of Hades (verses 17–18). What the churches fear most is death, and the keys are in his hand. The last verse explains two symbols: the seven stars are the angels of the seven assemblies, and the seven lamp stands are seven assemblies (verse 20). With this the scene of verse 13 becomes clear: the son of man stands among the churches, and their angels are in his right hand. The hard spot in this lesson introduces several ways of reading Revelation.

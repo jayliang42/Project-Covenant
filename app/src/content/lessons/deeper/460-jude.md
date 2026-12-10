@@ -3,8 +3,8 @@ title:
   zh: "读犹大书：为真道竭力争辩，在神的爱中保守自己"
   en: "Reading Jude: contend for the faith, keep yourselves in God's love"
 summary:
-  zh: "犹大本想写信讲共同的救恩，却不得不劝读者为一次交付圣徒的真道竭力争辩，因为有些人偷着进来，把神的恩变作放纵情欲的机会。他用旧约的例子警告这些人，又劝信徒在至圣的真道上造就自己，保守自己常在神的爱中，怜悯那些疑惑的人。"
-  en: "Jude meant to write about their common salvation but had to urge readers to contend for the faith once delivered to the saints, because some had slipped in, turning God's grace into licence. He warns them with Old Testament examples and urges believers to build themselves up in their most holy faith, keep themselves in God's love, and have mercy on those who doubt."
+  zh: "犹大劝读者为一次交付圣徒的真道竭力争辩，因为有人偷着进来，把神的恩变作放纵的机会。信徒要保守自己在神的爱中，神能保守他们不失脚。"
+  en: "Jude urges the readers to contend for the faith once for all delivered to the saints, because some have crept in who turn God's grace into license. Believers are to keep themselves in God's love, and God is able to keep them from stumbling."
 unit: read-general
 order: 13
 minutes: 7
@@ -36,59 +36,61 @@ study:
 hard:
   q: { zh: "犹大引用了《以诺书》（14–15 节）和天使长米迦勒与魔鬼争辩的事（9 节），这些不在旧约里。犹大书引用了不在圣经里的书吗？", en: "Jude quotes 1 Enoch (verses 14–15) and mentions Michael disputing with the devil (verse 9), neither of which is in the Old Testament. Does Jude quote books outside the Bible?" }
   a: { zh: "是的。《以诺书》是一部当时在犹太人中流传很广的书，米迦勒的故事可能出自《摩西升天记》。犹大引用它们，就像保罗引用希腊诗人的话（徒 17:28；多 1:12），不等于把整本书当作圣经。只有埃塞俄比亚正教会把《以诺书》列入正典，其他传统都没有。早期有人因为这些引用怀疑犹大书，但它最后被各教会接受。", en: "Yes. 1 Enoch was widely read among Jews at the time, and the story of Michael may come from the Assumption of Moses. Jude cites them as Paul cites Greek poets (Acts 17:28; Titus 1:12), without treating the whole work as Scripture. Only the Ethiopian Orthodox Church includes 1 Enoch in its canon; other traditions do not. Some in the early church doubted Jude because of these citations, and it was eventually accepted by the churches." }
-reflect:
-  - { zh: "犹大劝信徒“保守自己常在神的爱中”。这个星期，你可以用什么具体的方式这样做？", en: "Jude urges believers, “Keep yourselves in God’s love.” What is one concrete way you could do this this week?" }
-  - { zh: "你身边有没有心里存疑惑的人？你可以怎样怜悯他、陪伴他？", en: "Is there someone near you who is struggling with doubt? How could you show them mercy and walk with them?" }
 check:
-  - q: { zh: "犹大劝读者为什么竭力争辩？", en: "For what does Jude urge readers to contend?" }
+  - q: { zh: "犹大劝读者为什么竭力争辩（3 节）？", en: "For what does Jude urge the readers to contend (verse 3)?" }
     options:
-      - { zh: "从前一次交付圣徒的真道", en: "The faith once for all delivered to the saints" }
-      - { zh: "自己的财产", en: "Their property" }
-      - { zh: "教会的领导权", en: "Leadership of the church" }
+      - { zh: "一次交付圣徒的真道", en: "The faith once for all delivered to the saints" }
+      - { zh: "自己在教会里的地位", en: "Their own standing in the church" }
+      - { zh: "爱席上的坐位和食物", en: "Seats and food at the love feasts" }
     answer: 0
-    explain: { zh: "见犹大书 3。", en: "See Jude 3." }
-  - q: { zh: "那些偷着进来的人把神的恩变作什么？", en: "Into what did the intruders turn God's grace?" }
+    explain: { zh: "他不得不写信劝他们，要为从前一次交付圣徒的真道竭力地争辩。", en: "He was constrained to write, exhorting them to contend earnestly for the faith which was once for all delivered to the saints." }
+  - q: { zh: "那些偷着进来的人把神的恩变作什么（4 节）？", en: "Into what do those who crept in turn God's grace (verse 4)?" }
     options:
-      - { zh: "放纵情欲的机会", en: "An excuse for immorality" }
-      - { zh: "严格的规条", en: "Strict rules" }
-      - { zh: "赚钱的生意", en: "A business" }
+      - { zh: "放纵情欲的机会", en: "An occasion for license" }
+      - { zh: "严格死板的规条", en: "A set of rigid rules" }
+      - { zh: "造就自己的根基", en: "A foundation for building up" }
     answer: 0
-    explain: { zh: "见犹大书 4。", en: "See Jude 4." }
-  - q: { zh: "犹大劝信徒保守自己常在哪里？", en: "Where does Jude urge believers to keep themselves?" }
+    explain: { zh: "他们将神的恩变作放纵情欲的机会，并且不认独一的主宰我们主耶稣基督。", en: "They turn the grace of our God into indecency and deny our only Master and Lord, Jesus Christ." }
+  - q: { zh: "把第 11 节的三个人和各自的事配起来。", en: "Match the three men of verse 11 with what is said of each." }
+    type: match
+    pairs:
+      - left: { zh: "该隐", en: "Cain" }
+        right: { zh: "他的道路", en: "His way" }
+      - left: { zh: "巴兰", en: "Balaam" }
+        right: { zh: "为利的错谬", en: "Error for hire" }
+      - left: { zh: "可拉", en: "Korah" }
+        right: { zh: "背叛", en: "Rebellion" }
+    explain: { zh: "他们走了该隐的道路，又为利往巴兰的错谬里直奔，并在可拉的背叛中灭亡了。", en: "They went in the way of Cain, ran riotously in the error of Balaam for hire, and perished in Korah's rebellion." }
+  - q: { zh: "犹大叫信徒保守自己常在哪里（21 节）？", en: "Where does Jude tell believers to keep themselves (verse 21)?" }
     options:
-      - { zh: "神的爱中", en: "In the love of God" }
-      - { zh: "圣殿里", en: "In the temple" }
-      - { zh: "自己家里", en: "In their own homes" }
+      - { zh: "神的爱中", en: "In God's love" }
+      - { zh: "爱席上", en: "At the love feasts" }
+      - { zh: "黑暗里", en: "In darkness" }
     answer: 0
-    explain: { zh: "见犹大书 21。", en: "See Jude 21." }
+    explain: { zh: "要在至圣的真道上造就自己，在圣灵里祷告，保守自己常在神的爱中，仰望主耶稣基督的怜悯。", en: "Build yourselves up on your most holy faith, pray in the Holy Spirit, keep yourselves in God's love, and look for the mercy of our Lord Jesus Christ." }
 ---
 
-## 被召、蒙爱、蒙保守的人 | Called, loved, and kept
+## 写信的原因（1–4 节） | Why he writes (verses 1–4)
 
-“耶稣基督的仆人，雅各的弟兄犹大，写信给那被召、在父神里蒙爱、为耶稣基督保守的人。”（犹 1）。信一开始，犹大就提醒读者：他们是神呼召的人，是神所爱的人，也是神保守的人。信的结尾又回到“保守”这个主题。<br>
-Jude writes “to those who are called, sanctified by God the Father, and kept for Jesus Christ” (Jude 1). From the start Jude reminds his readers that God has called them and set them apart, and that God keeps them. The end of the letter returns to this theme of being kept. The book guide to 2 Peter and Jude introduces the letter's background, its relationship to 2 Peter, and the discussion of its authorship.
+犹大自称是耶稣基督的仆人，雅各的弟兄。他用三个词称呼读者：被召的，在父神里蒙爱的，为耶稣基督保守的（1 节）。“保守”这个词在信的开头和结尾都出现。他本想写信讲同得的救恩，却不得不改写一封劝勉的信，劝他们为从前一次交付圣徒的真道竭力地争辩（3 节）。真道是“一次交付”的，已经完整地交给了教会，后来的人不能增减。原因在第 4 节：有些人偷着进来，将神的恩变作放纵情欲的机会，并且不认独一的主宰我们主耶稣基督。他们的错处有两样，生活上放纵，道理上不认主。恩典本是叫人离开罪的，他们拿来当作犯罪的许可。<br>
+Jude calls himself a servant of Jesus Christ and brother of James. He addresses the readers with three words: called, loved in God the Father, and kept for Jesus Christ (verse 1). The word “kept” appears at the beginning and the end of the letter. He had meant to write about the salvation they share and was constrained to write a letter of exhortation, urging them to contend earnestly for the faith which was once for all delivered to the saints (verse 3). The faith was delivered “once for all”; it has been handed to the church complete, and later generations may not add to it or take from it. The reason is in verse 4: certain men have crept in secretly, turning the grace of our God into indecency and denying our only Master, God, and Lord, Jesus Christ. Their fault is twofold, a loose life and a denial of the Lord in doctrine. Grace is meant to lead people away from sin, and they take it as permission to sin.
 
-## 为真道竭力地争辩 | Contend for the faith
+## 旧约的鉴戒（5–11 节） | Warnings from the Old Testament (verses 5–11)
 
-“亲爱的弟兄啊，我想尽心写信给你们，论我们同得救恩的时候，就不得不写信劝你们，要为从前一次交付圣徒的真道竭力地争辩。”（犹 3）。原因是：“有些人偷着进来……将我们神的恩变作放纵情欲的机会”（犹 4）。这些人把神的恩典当作可以随便犯罪的理由。犹大说的“争辩”，指的是持守使徒传下来的信仰，并不表示要用恶言对待人；后面他也劝信徒要怜悯人。<br>
-Jude says that he “was constrained to write to you exhorting you to contend earnestly for the faith which was once for all delivered to the saints” (Jude 3). The reason: “there are certain men who crept in secretly” and were “turning the grace of our God into indecency” (Jude 4). These people treated God's grace as an excuse to sin freely. By “contend” Jude means holding fast to the faith the apostles handed down; it does not mean attacking people with harsh words, and later he urges believers to show mercy.
+犹大提醒读者三件他们已经知道的事。主救了他的百姓出埃及地，后来把那些不信的灭绝了（5 节）。不守本位的天使被拘留在黑暗里，等候大日的审判（6 节）。所多玛、蛾摩拉受了刑罚，作为鉴戒（7 节）。三个例子说的都是有过特别地位或恩待的，后来离开了。那些偷着进来的人也是这样污秽身体，轻慢主治的，毁谤在尊位的（8 节）。犹大举天使长米迦勒为对照，他与魔鬼争辩的时候尚且不敢用毁谤的话，只说主责备你吧（9 节）。这一节和 14 到 15 节引的话不在旧约里，本课的“难点”有说明。第 11 节再举三个人：他们走了该隐的道路，为利往巴兰的错谬里直奔，在可拉的背叛中灭亡了。创世记 4 章的该隐恨弟兄，民数记 22 章的巴兰贪财，民数记 16 章的可拉背叛神所立的带领者。<br>
+Jude reminds the readers of three things they already know. The Lord saved a people out of the land of Egypt and afterward destroyed those who did not believe (verse 5). Angels who did not keep their first domain are kept in darkness for the judgment of the great day (verse 6). Sodom and Gomorrah suffered punishment and are shown as an example (verse 7). All three examples concern those who once had special standing or favor and later turned away. Those who have crept in likewise defile the flesh, despise authority and slander celestial beings (verse 8). As a contrast Jude cites Michael the archangel, who when contending with the devil dared not bring an abusive condemnation and said, may the Lord rebuke you (verse 9). This verse and the words quoted in verses 14 and 15 are not in the Old Testament, and the hard spot in this lesson explains. Verse 11 names three more men: they went in the way of Cain, ran riotously in the error of Balaam for hire, and perished in Korah's rebellion. Cain in Genesis 4 hated his brother, Balaam in Numbers 22 was greedy, and Korah in Numbers 16 rebelled against the leaders God appointed.
 
-## 旧约的鉴戒 | Warnings from the Old Testament
+## 这些人的样子（12–19 节） | What these people are like (verses 12–19)
 
-犹大提醒读者，主救百姓出埃及以后，又灭绝了那些不信的；他也提到不守本位的天使，以及所多玛、蛾摩拉（犹 5-7）。他说这些人“走了该隐的道路，又为利往巴兰的错谬里直奔，并在可拉的背叛中灭亡了”（犹 11）。他用一连串图画形容他们：“是没有雨的云彩，被风飘荡；是秋天没有果子的树”（犹 12）。犹大还引用了以诺的预言（犹 14-15），这段话见于旧约以外的《以诺一书》，导读课谈了这一点。<br>
-Jude reminds his readers that the Lord saved a people out of Egypt and afterward destroyed those who did not believe; he also mentions the angels who did not keep their first domain, and Sodom and Gomorrah (Jude 5-7). He says these people “went in the way of Cain, and ran riotously in the error of Balaam for hire, and perished in Korah’s rebellion” (Jude 11). He describes them with a string of pictures: “clouds without water, carried along by winds; autumn trees without fruit” (Jude 12). Jude also quotes a prophecy of Enoch (Jude 14-15), found in 1 Enoch, a work outside the Old Testament; the book guide discusses this.
+犹大用一连串图画形容他们。他们在爱席上与信徒同吃，只知喂养自己。他们是没有雨的云彩，被风飘荡；是秋天没有果子的树；是海里的狂浪；是流荡的星（12–13 节）。云该带来雨，树该结果子，这几样都是看着有指望而什么也给不出来的东西。他们私下议论，常发怨言，随从自己的情欲而行，口中说夸大的话，为得便宜谄媚人（16 节）。犹大叫读者记念使徒从前说过的话：末世必有好讥诮的人（17–18 节）。使徒早就说过，所以不必惊慌。这些人引人结党，属乎血气，没有圣灵（19 节）。<br>
+Jude describes them in a chain of pictures. They feast with believers at the love feasts and shepherd only themselves. They are clouds without water, carried along by winds; autumn trees without fruit; wild waves of the sea; wandering stars (verses 12–13). A cloud should bring rain and a tree should bear fruit; each of these looks promising and delivers nothing. They are murmurers and complainers, walking after their lusts, their mouths speaking proud things, flattering people to gain advantage (verse 16). Jude tells the readers to remember the words spoken before by the apostles: in the last time there will be mockers (verses 17–18). The apostles said so long ago, and there is no cause for alarm. These people cause divisions, are sensual, and do not have the Spirit (verse 19).
 
-## 保守自己常在神的爱中 | Keep yourselves in God's love
+## 保守自己，怜悯别人（20–23 节） | Keep yourselves; show mercy (verses 20–23)
 
-“亲爱的弟兄啊，你们却要在至圣的真道上造就自己，在圣灵里祷告，保守自己常在神的爱中，仰望我们主耶稣基督的怜悯，直到永生。”（犹 20-21）。面对错误的教导，犹大给的方法很朴素：读神的话，祷告，留在神的爱里，盼望主的怜悯。<br>
-“But you, beloved, keep building up yourselves on your most holy faith, praying in the Holy Spirit. Keep yourselves in God’s love, looking for the mercy of our Lord Jesus Christ to eternal life” (Jude 20-21). Facing false teaching, Jude's counsel is simple: build on God's word, pray, stay in God's love, and look for the Lord's mercy.
+“你们却要”，犹大转向信徒该做的事，有四样：在至圣的真道上造就自己，在圣灵里祷告，保守自己常在神的爱中，仰望主耶稣基督的怜悯（20–21 节）。面对错误的教导，他给的办法很平常。然后是怎样对待受了影响的人。有些人存疑心，要怜悯他们。有些人要从火中抢出来。有些人要存惧怕的心怜悯他们，连那被情欲沾染的衣服也当厌恶（22–23 节）。第 22 节各译本的译法不同，和合本作“存疑心”，本站使用的英文 World English Bible 作 making a distinction。犹大对歪曲恩典的人严厉，对摇动的人是怜悯。“竭力争辩”和“怜悯”都在这封信里。<br>
+“But you”: Jude turns to what believers are to do, four things: build yourselves up on your most holy faith, pray in the Holy Spirit, keep yourselves in God's love, and look for the mercy of our Lord Jesus Christ (verses 20–21). Faced with false teaching, the means he gives are ordinary ones. Then comes how to treat those who have been affected. On some have compassion. Some save, snatching them out of the fire. On some have mercy with fear, hating even the clothing stained by the flesh (verses 22–23). Translations render verse 22 differently: the Chinese Union Version speaks of those who doubt, and the World English Bible used on this site has “making a distinction.” Jude is stern toward those who twist grace and merciful toward those who waver. “Contend earnestly” and “have compassion” both belong to this letter.
 
-## 有些人存疑心，你们要怜悯他们 | Have mercy on those who doubt
+## 颂赞（24–25 节） | Doxology (verses 24–25)
 
-“有些人存疑心，你们要怜悯他们；有些人你们要从火中抢出来，搭救他们”（犹 22-23）。这一节各译本的译法不同：和合本译作“存疑心”，本站使用的英文 World English Bible 译作 making a distinction。犹大严厉地警告那些故意歪曲恩典的人，可是对心里有疑惑的人，他要信徒用怜悯对待。有疑惑并不等于离弃信仰；如果你正在疑惑中，可以把问题带到神面前，也找一位可信任的信徒谈谈。<br>
-“On some have compassion, making a distinction, and some save, snatching them out of the fire with fear” (Jude 22-23). Translations render this verse differently: the World English Bible used on this site has “making a distinction,” while the Chinese Union Version speaks of those who doubt. Jude warns sternly against those who deliberately twist grace, yet he tells believers to treat people who are struggling with doubt with mercy. Having doubts is not the same as abandoning the faith; if you are in a season of doubt, you can bring your questions to God and talk with a believer you trust.
-
-## 那能保守你们不失脚的 | To him who is able to keep you from stumbling
-
-“那能保守你们不失脚、叫你们无瑕无疵、欢欢喜喜站在他荣耀之前的我们的救主─独一的神，愿荣耀、威严、能力、权柄，因我们的主耶稣基督归与他，从万古以前并现今，直到永永远远。阿们！”（犹 24-25）。信徒要保守自己在神的爱中，可是最终保守他们的是神自己。<br>
-“Now to him who is able to keep them from stumbling, and to present you faultless before the presence of his glory in great joy, to God our Savior, who alone is wise, be glory and majesty, dominion and power, both now and forever. Amen” (Jude 24-25). Believers are to keep themselves in God's love, yet in the end it is God himself who keeps them.
+信的结尾回到“保守”。那能保守你们不失脚，叫你们无瑕无疵、欢欢喜喜站在他荣耀之前的，是我们的救主独一的神（24 节）。第 21 节叫信徒保守自己，这里说神能保守他们。全信讲了许多跌倒的人，末了一句讲的是那位能叫人不跌倒的。愿荣耀、威严、能力、权柄归与他，从万古以前并现今，直到永永远远（25 节）。<br>
+The letter ends by returning to “keeping.” He who is able to keep them from stumbling and to present them faultless before the presence of his glory in great joy is God our Savior (verse 24). Verse 21 tells believers to keep themselves, and here God is said to be able to keep them. The letter has spoken of many who fell, and its last sentence speaks of the one who can keep a person from falling. To him be glory and majesty, dominion and power, both now and forever (verse 25).
