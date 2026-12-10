@@ -651,6 +651,11 @@ html:not([data-lang-mode="both"]) .prose h2 .lang-seg { display: inline; }
 .course-list li { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--bg); }
 .course-list a { color: inherit; text-decoration: none; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
 .course-note { margin: 12px 0 0; }
+.home-hint { margin-bottom: 18px; border-color: var(--gold); }
+.home-hint h2 { font-size: 1.05rem; margin: 0 0 6px; }
+.home-hint p { margin: 6px 0; }
+.notes-filter { margin: 0 0 10px; }
+.notes-filter input { width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); font: inherit; }
 .course-end { margin-bottom: 24px; border-color: var(--accent-text); }
 .course-end h2 { font-family: var(--font-serif); margin: 0 0 4px; }
 .course-end h3 { font-size: 1rem; margin: 18px 0 8px; }
@@ -834,3 +839,11 @@ a.term:hover { text-decoration-style: solid; }
 /* Sources: primary texts and reference works, with the statement each supports. */
 .source-kind { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 4px; font-size: 0.72rem; background: var(--line-soft); color: var(--muted); vertical-align: 1px; }
 .source-supports { display: block; font-size: 0.8rem; margin-top: 2px; }
+
+/* Printed group handout: a short column for whoever leads the discussion (chapter-reading lessons only). */
+.print-only { display: none; }
+@media print {
+  .print-only { display: block; }
+  .leader-notes { border: 1px solid #999; border-radius: 6px; padding: 10px 14px; margin: 14px 0; break-inside: avoid; }
+  .leader-notes ol { margin: 6px 0 0; padding-left: 1.3em; }
+}

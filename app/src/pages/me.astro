@@ -25,7 +25,10 @@ const tracks = await loadTracks();
     <p class="muted small course-note"><T zh="一道题连续答对三次算记住了，这时它已经隔一天、隔三天各回来过一次。" en="A question counts as remembered after three right answers in a row; by then it has come back after one day and after three days." /></p>
   </section>
 
+  <section class="card home-hint" data-home-hint-card hidden></section>
+
   <h2 class="section-title left"><T zh="我的思考笔记" en="My reflection notes" /></h2>
+  <p class="notes-filter"><input type="search" data-notes-filter placeholder="按笔记内容或课程标题筛选" data-placeholder-zh="按笔记内容或课程标题筛选" data-placeholder-en="Filter by note text or lesson title" aria-label="筛选笔记 / Filter notes" /></p>
   <section class="card notes-panel" data-my-notes>
     <p class="muted"><T zh="正在载入笔记…" en="Loading notes…" /></p>
   </section>

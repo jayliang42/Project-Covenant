@@ -25,6 +25,8 @@ export interface State {
   quiz?: Record<string, string>;
   /** Verses the reader saved, keyed by English reference. Reviewed the same way. */
   verses?: Record<string, SavedVerse>;
+  /** The add-to-home-screen hint (iPhone and iPad Safari only): when it was shown after a lesson, and whether the reader closed it. */
+  homeHint?: { shown?: string; closed?: string };
   /** Reading plans the reader started: plan id -> start date and finished day numbers. */
   plans?: Record<string, { start: string; done: number[] }>;
 }

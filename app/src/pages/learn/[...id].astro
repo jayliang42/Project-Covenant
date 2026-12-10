@@ -189,6 +189,20 @@ import QNote from '../../components/QNote.astro';
       </section>
     )}
 
+    {questionGroups.length > 0 && (
+      <section class="leader-notes print-only">
+        <h2 class="block-title"><T zh="给带领者" en="For the leader" /></h2>
+        <ol>
+          {d.before && <li><T zh="开场：先念上面“读之前”一段，让大家知道这一章从哪里读起。" en="Opening: read the “Before you read” paragraph aloud so everyone knows where the chapter starts." /></li>}
+          <li><T
+            zh={`讨论：按观察、解释、应用的顺序走（${questionGroups.map((g) => `${g.zh.split('：')[0]} ${g.items.length} 题`).join('，')}）。`}
+            en={`Discussion: go in the order observe, interpret, apply (${questionGroups.map((g) => `${g.items.length} ${g.en.split(':')[0].toLowerCase()}`).join(', ')}).`}
+          /></li>
+          {d.hard && <li><T zh="可能卡住的地方：" en="Where the group may get stuck: " /><Bi text={d.hard.q} /><T zh="（本课“难点”一段有说明。）" en=" (The lesson's “hard spot” section discusses it.)" /></li>}
+        </ol>
+      </section>
+    )}
+
     {d.check.length > 0 && (
       <section class="checks">
         <h2 class="block-title"><Icon name="quiz" size={18} /><T zh="小测验" en="Quick check" /></h2>

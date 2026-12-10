@@ -203,12 +203,20 @@ function renderMyNotes(s: State) {
   const box = document.querySelector<HTMLElement>('[data-my-notes]');
   if (!box) return;
   const allLessons = data.tracks.flatMap((t) => t.lessons.map((l) => ({ track: t, lesson: l })));
-  const entries = Object.entries(s.notes || {})
+  const all = Object.entries(s.notes || {})
     .filter(([, text]) => text && text.trim())
     .map(([id, text]) => {
       const [lessonId, q] = id.split('#q');
       return { id, q, text: text.trim(), found: allLessons.find((x) => x.lesson.id === lessonId) };
     });
+  const query = (document.querySelector<HTMLInputElement>('[data-notes-filter]')?.value || '').trim().toLowerCase();
+  const entries = query
+    ? all.filter(({ text, found }) => [text, found?.lesson.title.zh, found?.lesson.title.en].some((x) => (x || '').toLowerCase().includes(query)))
+    : all;
+  if (all.length && !entries.length) {
+    box.innerHTML = `<p class="muted">${ui('没有符合的笔记。', 'No notes match.')}</p>`;
+    return;
+  }
   if (!entries.length) {
     box.innerHTML = `<div class="notes-empty">
       <p>${ui('还没有保存的思考笔记。', 'No reflection notes saved yet.')}</p>
@@ -384,6 +392,7 @@ function setupLesson() {
       if (n > 0 && n % 10 === 0) toast(`已经完成 ${n} 课。建议到“我的”页面导出一次备份。`, `${n} lessons done. Consider exporting a backup from the Me page.`);
       else if (queued) toast(`完成了。这一课的 ${queued} 道题明天会出现在复习里。`, `Lesson complete. ${queued === 1 ? 'Its 1 question' : `Its ${queued} questions`} will come up in tomorrow's review.`);
       else toast('完成了！做得好', 'Lesson complete. Well done.');
+      maybeShowHomeHint();
       after?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
   });
@@ -827,8 +836,49 @@ function setupPlans() {
   (mine || plans[0]).open = true;
 }
 
+// ---------- add to home screen (iPhone and iPad Safari) ----------
+const WEBKIT_NOTE = 'https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/';
+/** True only in Safari on iPhone or iPad, and not when the site was opened from the home screen. */
+function homeHintApplies() {
+  const ua = navigator.userAgent;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const safari = /Safari\//.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|GSA\/|MicroMessenger|DuckDuckGo|Line\//.test(ua);
+  const standalone = (navigator as Navigator & { standalone?: boolean }).standalone === true || matchMedia('(display-mode: standalone)').matches;
+  return ios && safari && !standalone;
+}
+const homeHintHtml = (closeLabel: [string, string]) => `
+  <h2>${ui('把圣约学堂添加到主屏幕', 'Add Covenant Learn to your Home Screen')}</h2>
+  <p>${ui('如果你连续七天用 Safari 却没有打开本站，Safari 会删掉本站存在这台设备上的数据，学习记录也在其中。添加到主屏幕的网页应用单独计算天数，每次使用都重新计数。', 'If you use Safari for seven days without opening this site, Safari deletes the data this site keeps on this device, including your progress. A web app added to the Home Screen keeps its own count of days, which starts over each time you use it.')}
+  <a href="${WEBKIT_NOTE}" target="_blank" rel="noopener">${ui('WebKit 的说明', 'WebKit’s explanation')}</a></p>
+  <p>${ui('做法：点 Safari 底部的分享按钮，选“添加到主屏幕”。另外也请不时在“我的”页面导出一份备份。', 'How: tap the Share button in Safari, then choose “Add to Home Screen”. Also export a backup from the Me page from time to time.')}</p>
+  <p><button type="button" class="btn" data-home-hint-close>${ui(...closeLabel)}</button></p>`;
+/** After the third completed lesson, once. */
+function maybeShowHomeHint() {
+  const s = store.get();
+  if (!homeHintApplies() || s.homeHint?.shown || s.homeHint?.closed || Object.keys(s.completed).length < 3) return;
+  const after = document.querySelector<HTMLElement>('[data-after-complete]');
+  if (!after) return;
+  const card = Object.assign(document.createElement('div'), { className: 'card home-hint', innerHTML: homeHintHtml(['知道了', 'Got it']) });
+  after.prepend(card);
+  store.update((x) => (x.homeHint = { ...(x.homeHint || {}), shown: store.today() }));
+  card.querySelector('[data-home-hint-close]')?.addEventListener('click', () => card.remove());
+}
+/** Me page: stays until the reader closes it. */
+function setupHomeHintCard() {
+  const card = document.querySelector<HTMLElement>('[data-home-hint-card]');
+  if (!card || !homeHintApplies() || store.get().homeHint?.closed) return;
+  card.innerHTML = homeHintHtml(['关掉这条提示', 'Close this hint']);
+  card.hidden = false;
+  card.querySelector('[data-home-hint-close]')?.addEventListener('click', () => {
+    store.update((x) => (x.homeHint = { ...(x.homeHint || {}), closed: store.today() }));
+    card.hidden = true;
+  });
+}
+
 // ---------- me page ----------
 function setupMe() {
+  document.querySelector('[data-notes-filter]')?.addEventListener('input', () => renderMyNotes(store.get()));
+  setupHomeHintCard();
   document.querySelector('[data-export-notes]')?.addEventListener('click', () => {
     const all = data.tracks.flatMap((t) => t.lessons);
     const text = store.notesAsText((id) => { const [lid, q] = id.split('#q'); const title = all.find((l) => l.id === lid)?.title.zh || lid; return q ? `${title} · 第 ${q} 题` : title; });
