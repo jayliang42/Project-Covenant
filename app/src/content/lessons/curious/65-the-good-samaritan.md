@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "耶稣问三个人中哪一个是落在强盗手中那人的邻舍，律法师答“是怜悯他的”，耶稣说：“你去照样行吧”（路 10:36-37）。问题从“谁是我的邻舍”变成“我要作谁的邻舍”。", en: "Jesus asked which of the three proved a neighbor to the man attacked by robbers; the lawyer said, “He who showed mercy,” and Jesus said, “Go and do likewise” (Luke 10:36-37). The question shifted from “who is my neighbor” to “whose neighbor will I be.”" }
 sources:
+  - label: { zh: "俄利根《路加福音讲道》第 34 篇（英译节选，Verbum）", en: "Origen, Homilies on Luke 34 (English excerpt, Verbum)" }
+    url: "https://blog.verbum.com/2021/08/origen-on-the-parable-of-the-good-samaritan/"
+    kind: primary
+    supports: { zh: "俄利根转述一位长老的解释：下去的人是亚当，耶路撒冷是乐园，撒玛利亚人是基督，客店是教会", en: "Origen reports an elder's reading: the man is Adam, Jerusalem paradise, the Samaritan Christ, the inn the church" }
   - label: { zh: "好撒马利亚人的比喻（维基百科）", en: "Parable of the Good Samaritan (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Parable_of_the_Good_Samaritan"
 ---

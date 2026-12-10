@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "见马太福音 7:24-27。听了不去行的人，好比把房子盖在沙土上。", en: "See Matthew 7:24-27. Someone who hears but does not act is like a man who built on sand." }
 sources:
+  - label: { zh: "《施莱特海姆信条》1527（英译，anabaptists.org）", en: "Schleitheim Confession, 1527 (English translation, anabaptists.org)" }
+    url: "https://anabaptists.org/history/schleith.html"
+    kind: primary
+    supports: { zh: "第 7 条按马太福音 5 章禁止起誓，是照字面遵行登山宝训的一例", en: "Article 7 forbids oaths on the basis of Matthew 5, an example of following the sermon literally" }
   - label: { zh: "登山宝训（维基百科）", en: "Sermon on the Mount (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sermon_on_the_Mount"
 ---

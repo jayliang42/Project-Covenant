@@ -50,6 +50,14 @@ further:
     path: Bible_Translations/README.md
     why: { zh: "比较和合本、新译本、ESV、NIV 等常用中英译本的翻译取向，帮你选适合对照阅读的版本。", en: "Compares common Chinese and English translations (CUV, CNV, ESV, NIV) to help you choose a pair for side-by-side reading." }
 sources:
+  - label: { zh: "Michael Siev，“30a：妥拉里的特别字母”（Torat Har Etzion）", en: "Michael Siev, “30a: Odd Letters in the Torah” (Torat Har Etzion)" }
+    url: "https://etzion.org.il/en/talmud/seder-nashim/massekhet-kiddushin/30a-odd-letters-torah"
+    kind: primary
+    supports: { zh: "塔木德《圣化》30a：早期文士称为“计数者”，因为他们数过妥拉的所有字母", en: "Talmud, Kiddushin 30a: the early scribes were called soferim because they counted all the letters of the Torah" }
+  - label: { zh: "“Parashat Shemini”（Academy for Jewish Religion）", en: "“Parashat Shemini” (Academy for Jewish Religion)" }
+    url: "https://ajr.edu/parashat-shemini-2/"
+    kind: reference
+    supports: { zh: "马所拉学者以利未记 8:8 为摩西五经的中间一节；塔木德记载更早的文士以 13:33 为中点", en: "The Masoretes put the middle verse at Leviticus 8:8; the Talmud records an earlier count placing it at 13:33" }
   - label: { zh: "圣经正典（维基百科）", en: "Biblical canon (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Biblical_canon"
   - label: { zh: "马所拉文本（维基百科）", en: "Masoretic Text (Wikipedia)" }
@@ -70,8 +78,8 @@ The books of the Bible were first written on papyrus and parchment. The Old Test
 
 ## 手抄与核对 | Copying and checking
 
-印刷术出现之前，圣经靠手抄流传。犹太传统中的<strong>马所拉文士（Masoretes）</strong>抄写希伯来旧约时非常严谨，会统计一卷书的字母、词和经节的数目，还记下中间的一节在哪里（例如摩西五经的中间一节是利未记 8:23），以便核对有没有漏抄。新约由早期基督徒在罗马帝国各地传抄，留下了数千份希腊文抄本和早期译本。<br>
-Before printing, Scripture was passed on by hand. Jewish **Masoretic scribes** copied the Hebrew Bible with great care, counting the letters, words, and verses of each book and noting where the middle verse falls (the middle verse of the Pentateuch, for example, is Leviticus 8:23), so that omissions could be caught. Early Christians copied the New Testament across the Roman Empire and left thousands of Greek manuscripts and early translations.
+印刷术出现之前，圣经靠手抄流传。犹太传统中的<strong>马所拉文士（Masoretes）</strong>抄写希伯来旧约时非常严谨，会统计一卷书的字母、词和经节的数目，还记下中间的一节在哪里（例如马所拉的注记把摩西五经的中间一节定在利未记第 8 章，各家算法略有不同），以便核对有没有漏抄。新约由早期基督徒在罗马帝国各地传抄，留下了数千份希腊文抄本和早期译本。<br>
+Before printing, Scripture was passed on by hand. Jewish **Masoretic scribes** copied the Hebrew Bible with great care, counting the letters, words, and verses of each book and noting where the middle verse falls (Masoretic notes, for example, place the middle verse of the Pentateuch in Leviticus 8, though counts differ slightly), so that omissions could be caught. Early Christians copied the New Testament across the Roman Empire and left thousands of Greek manuscripts and early translations.
 
 1947 年，在死海边的昆兰洞穴发现了**死海古卷（Dead Sea Scrolls）**。它把现存希伯来圣经抄本的年代往前推了一千多年，到主前 3 世纪至主后 1 世纪。学者因此可以直接比较相隔千年的抄本，看文本有多稳定、有哪些差异。<br>
 In 1947 the **Dead Sea Scrolls** were found in caves at Qumran, by the Dead Sea. They pushed the age of surviving Hebrew biblical manuscripts back by more than a thousand years, to the 3rd century BC through the 1st century AD. Scholars can now compare copies made a thousand years apart and see how stable the text is and where it differs.
