@@ -3,8 +3,8 @@ title:
   zh: "读创世记 31 章：离开拉班，石堆作证"
   en: "Reading Genesis 31: leaving Laban, and the heap of witness"
 summary:
-  zh: "神吩咐雅各回本地去，应许与他同在。雅各带着妻儿和牲畜悄悄离开，拉结偷了父亲的神像。拉班追上来，神在梦中警告他。雅各说出二十年的委屈，两人立石堆为证，各自回去。"
-  en: "God tells Jacob to return home and promises to be with him. Jacob slips away with his family and flocks, and Rachel steals her father's household gods. Laban pursues, but God warns him in a dream. Jacob pours out twenty years of grievances, and the two set up a heap of stones as witness and part ways."
+  zh: "耶和华吩咐雅各回祖父之地，应许与他同在。雅各带着妻儿和牲畜背着拉班走了。拉班追上他，神在梦中警戒拉班。二人在基列山立约，各自分开。"
+  en: "Yahweh told Jacob to return to the land of his fathers and promised to be with him. Jacob left with his wives, children and livestock without telling Laban. Laban overtook him, and God warned Laban in a dream. The two made a covenant in the mountain of Gilead and parted."
 unit: read-genesis
 order: 31
 minutes: 7
@@ -31,50 +31,55 @@ study:
 hard:
   q: { zh: "拉结偷的“神像”是什么？她为什么要偷？", en: "What were the “teraphim” Rachel stole, and why did she take them?" }
   a: { zh: "“神像”（希伯来文 teraphim）大概是家中供奉的小型神像，旧约其他地方也提到（如撒上 19:13）。学者有几种推测：有人引用古代近东的文献（如努济文书），认为持有家神像可能和继承权有关，拉结想为丈夫争取拉班的产业；但这种解释近年受到一些学者质疑。也有人认为她仍然相信这些神像能保护她或带来生育；还有人认为她是要报复父亲，或防止父亲借神像占卜追踪他们。经文没有说明原因。值得注意的是，后来雅各在伯特利之前吩咐全家“除掉你们中间的外邦神”（35:2），说明这个家庭的信仰还要经过洁净。", en: "Teraphim were probably small household idols, mentioned elsewhere in the Old Testament (for example 1 Samuel 19:13). Scholars offer several guesses. Some cite ancient Near Eastern texts (such as the Nuzi tablets) to suggest that holding the household gods was tied to inheritance rights, so Rachel was claiming Laban's estate for her husband; recent scholars have questioned this. Others think she still trusted the idols for protection or fertility; others that she wanted to spite her father, or keep him from using them for divination to track the family. The text gives no reason. Notably, before going to Bethel Jacob later tells his household to “put away the foreign gods that are among you” (35:2), showing the family's faith still needed cleansing." }
-reflect:
-  - { zh: "神提醒雅各“我是伯特利的神”，把他带回到二十年前的应许。你有没有一个和神相遇的“伯特利”，值得常常回想？", en: "God reminded Jacob, “I am the God of Bethel,” taking him back to a promise twenty years old. Do you have a Bethel, a meeting with God worth returning to in memory?" }
-  - { zh: "“然而神不容他害我。”回头看你经历过的不公，你在哪里看到神的保守？", en: "“But God didn't allow him to hurt me.” Looking back on injustices you have faced, where do you see God's protection?" }
 check:
-  - q: { zh: "神对雅各说“我是伯特利的神”，提醒他什么？", en: "When God said, “I am the God of Bethel,” what was he reminding Jacob of?" }
+  - q: { zh: "耶和华对雅各说了什么，叫他起身回去（3 节）？", en: "What did Yahweh say that sent Jacob home (verse 3)?" }
     options:
-      - { zh: "雅各在那里用油浇柱子，向神许愿", en: "Jacob anointed a pillar and made a vow there" }
-      - { zh: "雅各在那里和天使摔跤", en: "Jacob wrestled an angel there" }
-      - { zh: "亚伯拉罕在那里献以撒", en: "Abraham offered Isaac there" }
+      - { zh: "回你祖你父之地，我必与你同在", en: "Return to the land of your fathers; I will be with you" }
+      - { zh: "留在拉班家里，再服事他七年", en: "Stay with Laban and serve seven more years" }
+      - { zh: "往埃及地去，在那里寄居度日", en: "Go to Egypt and live there as a foreigner" }
     answer: 0
-    explain: { zh: "见创世记 31:13，参 28:18-22。摔跤是在毗努伊勒（32:30），献以撒是在摩利亚地（22:2）。", en: "See Genesis 31:13; compare 28:18-22. The wrestling was at Peniel (32:30); Isaac's offering was in the land of Moriah (22:2)." }
-  - q: { zh: "拉结把偷来的神像藏在哪里？", en: "Where did Rachel hide the stolen household gods?" }
+    explain: { zh: "耶和华对雅各说：你要回你祖、你父之地，到你亲族那里去，我必与你同在。", en: "Yahweh said to Jacob: return to the land of your fathers and to your relatives, and I will be with you." }
+  - q: { zh: "拉班追上雅各以前，神在梦中对拉班说了什么（24 节）？", en: "Before Laban overtook Jacob, what did God say to Laban in a dream (verse 24)?" }
     options:
-      - { zh: "骆驼的驮篓里，自己坐在上面", en: "In the camel's saddle, and she sat on them" }
-      - { zh: "埋在帐棚底下", en: "Buried under the tent" }
-      - { zh: "利亚的帐棚里", en: "In Leah's tent" }
+      - { zh: "不可与雅各说好说歹", en: "Speak to Jacob neither good nor bad" }
+      - { zh: "把雅各的羊群都夺回", en: "Take back all of Jacob's flocks" }
+      - { zh: "把两个女儿带回哈兰", en: "Take the two daughters back to Haran" }
     answer: 0
-    explain: { zh: "见创世记 31:34-35。", en: "See Genesis 31:34-35." }
-  - q: { zh: "雅各说他在拉班家里服事了多少年？", en: "How many years did Jacob say he had served in Laban's house?" }
+    explain: { zh: "夜间，神到亚兰人拉班那里，在梦中对他说：你要小心，不可与雅各说好说歹。", en: "God came to Laban the Aramean in a dream of the night and said: be careful that you do not speak to Jacob either good or bad." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "耶和华吩咐雅各回去", en: "Yahweh tells Jacob to return" }
+      - { zh: "雅各趁拉班剪羊毛时带家人走了", en: "Jacob leaves with his family while Laban shears" }
+      - { zh: "拉班在基列山追上雅各", en: "Laban overtakes Jacob in Gilead" }
+      - { zh: "拉班搜帐棚，找不着神像", en: "Laban searches the tents and finds no teraphim" }
+      - { zh: "二人堆石立约", en: "The two heap stones and make a covenant" }
+    explain: { zh: "吩咐在第 3 节，离开在 17–20 节，追上在第 23 节，搜帐棚在 33–35 节，立约在 44–52 节。", en: "The command is in verse 3, the departure in 17–20, the overtaking in 23, the search in 33–35, and the covenant in 44–52." }
+  - q: { zh: "雅各说他没有空手而去，是因为什么（42 节）？", en: "Why, according to Jacob, was he not sent away empty (verse 42)?" }
     options:
-      - { zh: "二十年", en: "Twenty years" }
-      - { zh: "七年", en: "Seven years" }
-      - { zh: "四十年", en: "Forty years" }
+      - { zh: "亚伯拉罕的神与他同在", en: "The God of Abraham was with him" }
+      - { zh: "拉班向来待他十分宽厚", en: "Laban had always treated him generously" }
+      - { zh: "他用枝子的办法高明", en: "His method with the rods was clever" }
     answer: 0
-    explain: { zh: "见创世记 31:41：为两个女儿十四年，为羊群六年。", en: "See Genesis 31:41: fourteen years for the two daughters and six for the flock." }
+    explain: { zh: "若不是我父亲以撒所敬畏的神，就是亚伯拉罕的神与我同在，你如今必定打发我空手而去。", en: "Unless the God of my father, the God of Abraham and the fear of Isaac, had been with me, surely now you would have sent me away empty." }
 ---
 
-## 回你祖、你父之地 | Return to the land of your fathers
+## 神叫雅各回去（1–16 节） | God tells Jacob to return (verses 1–16)
 
-拉班的儿子们说雅各夺了他们父亲的财物，“雅各见拉班的气色向他不如从前了”（创 31:2）。这时“耶和华对雅各说：‘你要回你祖、你父之地，到你亲族那里去，我必与你同在。’”（创 31:3）。雅各把拉结和利亚叫到田野，说：“你们的父亲欺哄我，十次改了我的工价；然而神不容他害我。”（创 31:7）。神在梦中对他说：“我是伯特利的神；你在那里用油浇过柱子，向我许过愿。”（创 31:13）。二十年前逃难时的应许，神没有忘记。<br>
-Laban's sons said Jacob had taken their father's wealth, and “Jacob saw the expression on Laban’s face, and, behold, it was not toward him as before.” (Genesis 31:2). Then “Yahweh said to Jacob, ‘Return to the land of your fathers, and to your relatives, and I will be with you.’” (Genesis 31:3). Jacob called Rachel and Leah to the field: “Your father has deceived me, and changed my wages ten times, but God didn’t allow him to hurt me.” (Genesis 31:7). God had said in a dream, “I am the God of Bethel, where you anointed a pillar, where you vowed a vow to me.” (Genesis 31:13). God had not forgotten the promise made when Jacob fled twenty years earlier.
+雅各该走的迹象有三样。拉班的儿子们说，雅各把我们父亲所有的都夺了去（1 节）。拉班的气色向他不如从前了（2 节）。最要紧的是耶和华对他说，你要回你祖你父之地，到你亲族那里去，我必与你同在（3 节）。这是 28:15 的应许再说一遍。雅各把拉结和利亚叫到田野里，对她们讲这些年的事：你们的父亲欺哄我，十次改了我的工价，然而神不容他害我（7 节）。上一章只讲了剥皮的枝子，这里雅各自己说明，是神把拉班的牲畜夺来赐给他（9 节）。神的使者在梦中对他说，拉班向你所做的，我都看见了，我是伯特利的神，现今你起来，离开这地（12–13 节）。二十年前在伯特利许的愿，神没有忘记。两个妻子的回答是一致的：父亲卖了我们，吞了我们的价值，把我们当作外人，现今凡神所吩咐你的，你只管去行吧（14–16 节）。<br>
+Three things showed Jacob it was time to go. Laban's sons were saying that Jacob had taken away all that was their father's (verse 1). Laban's expression toward him was no longer what it had been (verse 2). Most important, Yahweh said to him: return to the land of your fathers and to your relatives, and I will be with you (verse 3). This repeats the promise of 28:15. Jacob called Rachel and Leah to the field and told them about these years: your father has deceived me and changed my wages ten times, and God did not allow him to hurt me (verse 7). The last chapter spoke only of peeled rods, and here Jacob himself explains that God took away Laban's livestock and gave it to him (verse 9). The angel of God said to him in a dream: I have seen all that Laban does to you; I am the God of Bethel; now arise, get out from this land (verses 12–13). The vow made at Bethel twenty years earlier God has not forgotten. The two wives answer with one voice: our father has sold us and used up our money and counts us as foreigners; now whatever God has said to you, do (verses 14–16).
 
-两姊妹这次意见一致：“我们不是被他当作外人吗？因为他卖了我们，吞了我们的价值。”（创 31:15）。她们也受过拉班的亏待。<br>
-For once the sisters agreed: “Aren’t we considered as foreigners by him? For he has sold us, and has also used up our money.” (Genesis 31:15). They too had been wronged by Laban.
+## 偷着走（17–24 节） | A secret departure (verses 17–24)
 
-## 偷走的神像 | The stolen gods
+雅各使儿子和妻子都骑上骆驼，带着一切牲畜和财物往迦南地去（17–18 节）。他趁拉班剪羊毛的时候走，并不告诉他（20 节）。神已经叫他走，又应许同在，他仍旧用偷偷摸摸的老办法。拉结还偷了她父亲家中的神像（19 节）。那神像是什么，她为什么偷，本课的“难点”有说明。第三日拉班得了消息，带领众弟兄追了七日，在基列山追上了（22–23 节）。夜间神到拉班那里，在梦中对他说，你要小心，不可与雅各说好说歹（24 节）。雅各自己并不知道这件事。他能平安，是因为神先拦住了拉班。<br>
+Jacob set his sons and wives on the camels and took all his livestock and possessions toward the land of Canaan (verses 17–18). He left while Laban was shearing his sheep and did not tell him (verse 20). God had told him to go and promised to be with him, and still he used his old furtive ways. Rachel also stole the teraphim that were her father's (verse 19). The hard spot in this lesson explains what they were and why she took them. On the third day Laban got word, took his relatives and pursued for seven days, and overtook him in the mountain of Gilead (verses 22–23). God came to Laban in a dream of the night and said: be careful that you do not speak to Jacob either good or bad (verse 24). Jacob himself knew nothing of this. He came through safely because God had first restrained Laban.
 
-雅各趁拉班去剪羊毛，带着全家悄悄离开，“拉结偷了他父亲家中的神像”（创 31:19）。拉班追了七天才追上，可是神在夜间梦中警告他，不可对雅各说好说歹（创 31:24）。拉班责问：“为什么又偷了我的神像呢？”（创 31:30）。雅各不知情，说在谁那里搜出来就不容谁存活。拉结把神像藏在骆驼的驮篓里，坐在上面，推说身上不便，不能起来（创 31:34-35）。神像要靠人藏起来、压在身子底下，这本身就是对偶像的讽刺。<br>
-While Laban was away shearing sheep, Jacob slipped off with his household, and “Rachel stole the teraphim that were her father’s” (Genesis 31:19). Laban pursued for seven days, but God warned him in a dream not to harm Jacob (Genesis 31:24). Laban demanded, “Why have you stolen my gods?” (Genesis 31:30). Not knowing, Jacob said whoever had them should not live. Rachel had hidden them in the camel's saddle and sat on them, excusing herself from rising (Genesis 31:34-35). Gods that must be hidden and sat on are a quiet mockery of idols.
+## 当面对质（25–42 节） | Face to face (verses 25–42)
 
-## 二十年和一堆石头 | Twenty years and a heap of stones
+拉班责问雅各为什么偷着走，又问为什么偷了他的神（26–30 节）。雅各不知道是拉结偷的，说，在谁那里搜出来，就不容谁存活（32 节）。拉班搜遍了各人的帐棚。拉结把神像藏在骆驼的驮篓里，自己坐在上头，推说身上不便，不能起来（34–35 节）。拉班的“神”要人偷，要人藏，被人坐在底下，这和那位在梦中警戒他的神恰成对比。搜不出来，雅各就发怒，把二十年的委屈都说了出来。母羊没有掉过胎，公羊他没有吃过，被野兽撕裂的是他自己赔上，白日受尽干热，黑夜受尽寒霜，为两个女儿服事十四年，为羊群服事六年，工价又被改了十次（38–41 节）。最后他说，若不是我父亲以撒所敬畏的神，就是亚伯拉罕的神与我同在，你如今必定打发我空手而去，神看见我的苦情和我的劳碌，就在昨夜责备你（42 节）。雅各在这些年里学会了一件事，他的保障在神身上。<br>
+Laban demanded to know why Jacob had fled secretly, and why he had stolen his gods (verses 26–30). Jacob did not know Rachel had taken them and said: anyone you find your gods with shall not live (verse 32). Laban searched every tent. Rachel had put the teraphim in the camel's saddle and sat on them, excusing herself from rising because the manner of women was on her (verses 34–35). Laban's “gods” can be stolen, hidden and sat upon, a sharp contrast with the God who warned him in the dream. When nothing was found, Jacob grew angry and poured out twenty years of grievance. The ewes had not cast their young, he had not eaten the rams, what was torn by animals he bore the loss of himself, drought consumed him by day and frost by night, he served fourteen years for the two daughters and six for the flock, and his wages were changed ten times (verses 38–41). At the end he says: unless the God of my father, the God of Abraham and the fear of Isaac, had been with me, surely now you would have sent me away empty; God has seen my affliction and the labor of my hands, and rebuked you last night (verse 42). One thing Jacob has learned in these years is that his security lies in God.
 
-雅各终于发作，说出二十年的辛苦：“我白日受尽干热，黑夜受尽寒霜，不得合眼睡着”（创 31:40），“你又十次改了我的工价”（创 31:41）。他总结说：“若不是我父亲以撒所敬畏的神，就是亚伯拉罕的神与我同在，你如今必定打发我空手而去。神看见我的苦情和我的劳碌，就在昨夜责备你。”（创 31:42）。<br>
-Jacob finally burst out with twenty years of toil: “in the day the drought consumed me, and the frost by night; and my sleep fled from my eyes” (Genesis 31:40), “and you have changed my wages ten times” (Genesis 31:41). He concluded, “Unless the God of my father, the God of Abraham, and the fear of Isaac, had been with me, surely now you would have sent me away empty. God has seen my affliction and the labor of my hands, and rebuked you last night.” (Genesis 31:42).
+## 立约分开（43–55 节） | A covenant and a parting (verses 43–55)
 
-两人立约，堆起石堆作证据，拉班说：“我们彼此离别以后，愿耶和华在你我中间鉴察。”（创 31:49）。这句话今天常被刻在饰物上表达思念，原意却是两个互不信任的人请神监督对方。第二天清早，拉班亲了外孙和女儿，回去了。雅各前面还有一位更让他害怕的人：哥哥以扫。<br>
-The two made a covenant and piled stones as a witness. Laban said, “Yahweh watch between me and you, when we are absent one from another.” (Genesis 31:49). Today this “Mizpah” line is often engraved on keepsakes as a token of affection; originally it was two men who did not trust each other asking God to keep watch on the other. Next morning Laban kissed his grandchildren and daughters and went home. Ahead of Jacob lay someone he feared even more: his brother Esau.
+拉班嘴上还说，这女儿是我的女儿，这羊群也是我的羊群，却无可奈何，提议立约（43–44 节）。雅各立石为柱，众人堆聚石头，在旁边吃喝。那石堆有两个名字，拉班用亚兰话叫它，雅各用希伯来话叫它，意思都是作证据的石堆（47 节）。又叫米斯巴，意思是我们彼此离别以后，愿耶和华在你我中间鉴察（49 节）。这句话说的是两个互不信任的人请神来看守对方。约的内容是雅各不可苦待拉班的女儿，双方都不过这石堆去害对方（50–52 节）。雅各指着他父亲以撒所敬畏的神起誓，又在山上献祭（53–54 节）。拉班清早起来，与外孙和女儿亲嘴，给他们祝福，回往自己的地方去了（55 节）。雅各在哈兰的二十年到此结束。他去的时候只有一根杖，回来的时候带着一大家人。前面还有一个人要见，就是以扫。<br>
+Laban still claimed that the daughters were his daughters and the flocks his flocks, yet he could do nothing and proposed a covenant (verses 43–44). Jacob set up a stone as a pillar, the others gathered stones into a heap, and they ate there by it. The heap has two names; Laban named it in Aramaic and Jacob in Hebrew, both meaning a heap of witness (verse 47). It was also called Mizpah, for he said: Yahweh watch between me and you when we are absent one from another (verse 49). The sentence shows two men who do not trust each other asking God to guard the other. The terms are that Jacob will not afflict Laban's daughters and that neither will pass the heap to harm the other (verses 50–52). Jacob swore by the fear of his father Isaac and offered a sacrifice in the mountain (verses 53–54). Early in the morning Laban rose, kissed his grandchildren and daughters, blessed them and returned to his place (verse 55). Jacob's twenty years in Haran end here. He went with only a staff and returns with a large household. One person still lies ahead to be faced, and that is Esau.

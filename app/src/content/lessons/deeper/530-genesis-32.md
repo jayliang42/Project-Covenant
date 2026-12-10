@@ -3,8 +3,8 @@ title:
   zh: "读创世记 32 章：雅各在毗努伊勒摔跤"
   en: "Reading Genesis 32: Jacob wrestles at Peniel"
 summary:
-  zh: "二十年后，雅各要回家，听说以扫带着四百人来迎他，就非常害怕。他分开人群，向神祷告，承认“你向仆人所施的一切慈爱和诚实，我一点也不配得”，又送礼物给以扫。夜里他独自留下，有一个人来和他摔跤，直到黎明。那人摸了他的大腿窝，雅各说“你不给我祝福，我就不容你去”。那人给他改名叫以色列。雅各说：“我面对面见了神，我的性命仍得保全。”"
-  en: "After twenty years Jacob is going home and hears that Esau is coming with four hundred men; he is terrified. He divides his company, prays, confessing, “I am not worthy of the least of all the loving kindnesses,” and sends gifts to Esau. At night, alone, a man wrestles with him until dawn, touches his hip, and Jacob says, “I won’t let you go unless you bless me.” The man renames him Israel. Jacob says, “I have seen God face to face, and my life is preserved.”"
+  zh: "雅各听说以扫带四百人迎着他来，就甚惧怕，向神祷告，又送礼物在前头。夜里有一个人来和他摔跤直到黎明，给他改名叫以色列。雅各瘸着腿过了河。"
+  en: "Jacob heard that Esau was coming to meet him with four hundred men, was greatly afraid, prayed to God, and sent gifts ahead. At night a man wrestled with him until daybreak and renamed him Israel. Jacob crossed over limping."
 unit: read-genesis
 order: 32
 minutes: 7
@@ -36,54 +36,55 @@ study:
 hard:
   q: { zh: "和雅各摔跤的“那人”是谁？人怎么能和神摔跤还“得胜”？", en: "Who was the “man” who wrestled with Jacob? How could a man wrestle with God and prevail?" }
   a: { zh: "经文称他为“一个人”（24 节），雅各后来说“我面对面见了神”（30 节），何西阿书 12:3-4 说雅各“与天使较力”。所以多数解经者认为这是神（或代表神的使者）以人的样式显现。那人只摸一下就让雅各瘸了，可见“得胜”与力气无关；雅各得胜，是因为他抓住神不放，求神祝福。许多基督徒从这里学到：神有时允许人和他“摔跤”，在挣扎中改变人。", en: "The text calls him “a man” (verse 24); Jacob later says he saw God face to face (verse 30); Hosea 12:3-4 says Jacob struggled with the angel. So most interpreters see God, or an angel representing God, appearing in human form. With one touch the man lamed Jacob, so prevailing was no matter of strength; Jacob prevailed by clinging to God and asking for blessing. Many Christians learn here that God sometimes lets people wrestle with him and changes them through the struggle." }
-reflect:
-  - { zh: "雅各在害怕中祷告，承认自己“一点也不配得”。你害怕的时候，会怎样向神祷告？", en: "In his fear Jacob prayed and admitted he was not worthy. When you are afraid, how do you pray?" }
-  - { zh: "雅各和以扫多年不和，最后相抱而哭。你有没有一段需要和好的关系？可以先为它祷告。", en: "Jacob and Esau were estranged for years, then embraced and wept. Is there a relationship in your life that needs reconciliation? You could begin by praying for it." }
 check:
-  - q: { zh: "以扫带了多少人来迎接雅各？", en: "How many men did Esau bring to meet Jacob?" }
+  - q: { zh: "雅各在祷告中怎样说到自己（10 节）？", en: "How did Jacob speak of himself in his prayer (verse 10)?" }
     options:
-      - { zh: "四百人", en: "Four hundred" }
-      - { zh: "四十人", en: "Forty" }
-      - { zh: "一千人", en: "A thousand" }
+      - { zh: "神的慈爱和诚实，他一点也不配得", en: "He was unworthy of God's kindness and truth" }
+      - { zh: "这二十年的家业都是他凭本事挣的", en: "He earned everything in twenty years by his own skill" }
+      - { zh: "以扫的长子名分本来就应当归他", en: "Esau's birthright was rightfully his" }
     answer: 0
-    explain: { zh: "见创世记 32:6。", en: "See Genesis 32:6." }
-  - q: { zh: "那人给雅各改了什么名字？", en: "What new name did the man give Jacob?" }
+    explain: { zh: "你向仆人所施的一切慈爱和诚实，我一点也不配得。我先前只拿着我的杖过这约旦河，如今我却成了两队了。", en: "I am not worthy of the least of all the loving kindnesses and truth you have shown your servant. With just my staff I crossed this Jordan, and now I have become two companies." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "雅各听说以扫带四百人来", en: "Jacob hears Esau is coming with four hundred men" }
+      - { zh: "雅各向神祷告", en: "Jacob prays to God" }
+      - { zh: "雅各打发礼物在前头走", en: "Jacob sends gifts ahead" }
+      - { zh: "有一个人和他摔跤到黎明", en: "A man wrestles with him until daybreak" }
+      - { zh: "那人给他改名叫以色列", en: "The man renames him Israel" }
+    explain: { zh: "消息在第 6 节，祷告在 9–12 节，送礼物在 13–21 节，摔跤在第 24 节，改名在第 28 节。", en: "The news is in verse 6, the prayer in 9–12, the gifts in 13–21, the wrestling in 24, and the new name in 28." }
+  - q: { zh: "那人要走的时候，雅各说什么（26 节）？", en: "What did Jacob say when the man asked to go (verse 26)?" }
     options:
-      - { zh: "以色列", en: "Israel" }
-      - { zh: "亚伯拉罕", en: "Abraham" }
-      - { zh: "约瑟", en: "Joseph" }
+      - { zh: "你不给我祝福，我就不容你去", en: "I will not let you go unless you bless me" }
+      - { zh: "你若肯帮我打败以扫，就可以去", en: "Go, if you will help me defeat Esau" }
+      - { zh: "你把我的大腿医好，就可以去", en: "Go, once you heal my thigh" }
     answer: 0
-    explain: { zh: "见创世记 32:28。", en: "See Genesis 32:28." }
-  - q: { zh: "雅各给摔跤的地方起名叫什么？", en: "What did Jacob name the place of wrestling?" }
+    explain: { zh: "那人说：天黎明了，容我去吧！雅各说：你不给我祝福，我就不容你去。", en: "The man said: let me go, for the day breaks. Jacob said: I will not let you go unless you bless me." }
+  - q: { zh: "雅各离开毘努伊勒的时候身上带着什么（31 节）？", en: "What did Jacob carry with him as he left Peniel (verse 31)?" }
     options:
-      - { zh: "毗努伊勒", en: "Peniel" }
-      - { zh: "伯特利", en: "Bethel" }
-      - { zh: "吉甲", en: "Gilgal" }
+      - { zh: "一条瘸了的腿", en: "A lame leg" }
+      - { zh: "以扫的礼物", en: "A gift from Esau" }
+      - { zh: "拉班的神像", en: "Laban's teraphim" }
     answer: 0
-    explain: { zh: "意思是“神的面”。见创世记 32:30。", en: "Meaning “face of God.” See Genesis 32:30." }
+    explain: { zh: "日头刚出来的时候，雅各经过毘努伊勒，他的大腿就瘸了。", en: "The sun rose on him as he passed over Peniel, and he limped because of his thigh." }
 ---
 
-## 我一点也不配得 | I am not worthy
+## 以扫带着四百人来（1–8 节） | Esau comes with four hundred men (verses 1–8)
 
-雅各当年骗取了哥哥以扫的祝福，逃离家乡（创 27）。二十年后他要回去，听说以扫带着四百人来迎他，“就甚惧怕，而且愁烦”（创 32:7）。他祷告说：“你向仆人所施的一切慈爱和诚实，我一点也不配得；我先前只拿着我的杖过这约旦河，如今我却成了两队了。求你救我脱离我哥哥以扫的手”（创 32:10-11）。他承认一路上都是神的恩待，也诚实地说出自己的害怕。<br>
-Jacob had taken his brother Esau's blessing by deceit and fled home (Genesis 27). Twenty years later, as he returned, he heard that Esau was coming with four hundred men, and he was afraid and distressed (Genesis 32:7). He prayed, “I am not worthy of the least of all the loving kindnesses, and of all the truth, which you have shown to your servant; for with just my staff I crossed over this Jordan; and now I have become two companies. Please deliver me from the hand of my brother, from the hand of Esau” (Genesis 32:10-11). He acknowledged that God had been kind to him all along, and he spoke his fear plainly.
+离开了拉班，雅各仍旧行路，神的使者遇见他。他说，这是神的军兵，就给那地方起名叫玛哈念（1–2 节）。二十年前他离开迦南的时候，在伯特利看见神的使者，如今回来，又看见了。前面是以扫。雅各打发人先去见他，口信里称以扫为“我主”，自称“你的仆人”（3–5 节）。打发去的人回来说，他带着四百人，正迎着你来（6 节）。雅各就甚惧怕，而且愁烦，把人口和牲畜分作两队，说，以扫若来击杀这一队，剩下的那一队还可以逃避（7–8 节）。<br>
+Having left Laban, Jacob went on his way, and the angels of God met him. He said: this is God's army, and he called the name of that place Mahanaim (verses 1–2). Twenty years earlier, leaving Canaan, he saw God's angels at Bethel, and now on his return he sees them again. Ahead lies Esau. Jacob sent messengers to him, and in the message he calls Esau “my lord” and himself “your servant” (verses 3–5). The messengers returned saying: he is coming to meet you, and four hundred men are with him (verse 6). Jacob was greatly afraid and distressed and divided the people and animals into two companies, saying: if Esau comes to the one company and strikes it, then the company which is left will escape (verses 7–8).
 
-## 摔跤直到黎明 | Wrestling until daybreak
+## 雅各的祷告（9–12 节） | Jacob's prayer (verses 9–12)
 
-“只剩下雅各一人。有一个人来和他摔跤，直到黎明。”（创 32:24）。那人摸了雅各的大腿窝，他的腿就扭了。雅各却说：“你不给我祝福，我就不容你去。”（创 32:26）。这个人是谁，经文没有直接说明。雅各自己说他“面对面见了神”（创 32:30），先知何西阿说雅各“与天使较力，并且得胜，哭泣恳求”（何 12:4）。解经者有不同的理解，许多人认为这是神以人的样式向雅各显现。<br>
-“Jacob was left alone, and wrestled with a man there until the breaking of the day” (Genesis 32:24). The man touched Jacob's hip, and it was strained. Yet Jacob said, “I won’t let you go unless you bless me” (Genesis 32:26). The text does not say directly who this man was. Jacob himself said he had seen God face to face (Genesis 32:30), and the prophet Hosea says Jacob “struggled with the angel, and prevailed; he wept, and made supplication to him” (Hosea 12:4). Interpreters understand it in different ways; many think God appeared to Jacob in human form.
+然后他祷告。他先称呼神是他祖亚伯拉罕的神，他父亲以撒的神，又提起神的吩咐：你曾对我说，回你本地本族去，我要厚待你（9 节）。他是照着神的话回来的，所以敢求。接着他承认自己不配：你向仆人所施的一切慈爱和诚实，我一点也不配得，我先前只拿着我的杖过这约旦河，如今我却成了两队了（10 节）。这样的话从前的雅各说不出来，从前他凭的是自己的手段。然后他直说所求的和所怕的：求你救我脱离我哥哥以扫的手，因为我怕他来杀我，连妻子带儿女一同杀了（11 节）。最后他抓住应许：你曾说，我必定厚待你，使你的后裔如同海边的沙（12 节）。祷告以神的话开头，又以神的话结束，中间是认罪和恳求。<br>
+Then he prays. He first addresses God as the God of his father Abraham and of his father Isaac, and recalls God's command: you said to me, return to your country and to your relatives, and I will do you good (verse 9). He has come back at God's word, and so he dares to ask. Next he admits he is unworthy: I am not worthy of the least of all the loving kindnesses and of all the truth which you have shown to your servant, for with just my staff I crossed over this Jordan, and now I have become two companies (verse 10). The earlier Jacob could not have said this; he relied on his own devices. Then he says plainly what he asks and what he fears: please deliver me from the hand of my brother, from the hand of Esau, for I fear him, lest he come and strike me and the mothers with the children (verse 11). Last he takes hold of the promise: you said, I will surely do you good and make your offspring as the sand of the sea (verse 12). The prayer begins with God's word and ends with it, and between come confession and plea.
 
-## 你的名要叫以色列 | Your name will be Israel
+## 礼物在前头（13–23 节） | Gifts sent ahead (verses 13–23)
 
-那人问：“你名叫什么？”他说：“我名叫雅各。”（创 32:27）。“雅各”这个名字和出生时抓住哥哥的脚跟有关（创 25:26），也让人想起他过去的欺骗（创 27:36）。说出自己的名字，也是承认自己是怎样的人。那人说：“你的名不要再叫雅各，要叫以色列；因为你与神与人较力，都得了胜。”（创 32:28）。神给了他一个新的名字和新的开始。<br>
-The man asked, “What is your name?” He said, “Jacob” (Genesis 32:27). The name Jacob is linked to grasping the heel (Genesis 25:26), and recalls his past deceit (Genesis 27:36). To say his name was to admit who he had been. The man said, “Your name will no longer be called Jacob, but Israel; for you have fought with God and with men, and have prevailed” (Genesis 32:28). God gave him a new name and a new beginning.
+祷告完了，雅各仍旧作了安排。他从所有的物中拿出礼物来，共有五百多头牲畜，每样各分一群，叫仆人赶着，群群相离，一群一群地去见以扫，都说这是仆人雅各送给我主以扫的（13–20 节）。他心里说，我借着在我前头去的礼物解他的恨，然后再见他的面（20 节）。夜间他起来，打发妻子、使女和十一个儿子过了雅博渡口，又打发所有的都过去（22–23 节）。<br>
+After praying, Jacob still made arrangements. From what he had he took a present of more than five hundred animals, each kind in a drove by itself, driven by servants with a space between drove and drove, going one after another to meet Esau, each to say: they are your servant Jacob's, a present sent to my lord Esau (verses 13–20). He said to himself: I will appease him with the present that goes before me, and afterward I will see his face (verse 20). In the night he rose and sent his wives, his servants and his eleven sons over the ford of the Jabbok, and sent over all that he had (verses 22–23).
 
-## 我面对面见了神 | I have seen God face to face
+## 摔跤到黎明（24–32 节） | Wrestling until daybreak (verses 24–32)
 
-雅各便给那地方起名叫毘努伊勒，意思说：“我面对面见了神，我的性命仍得保全。”（创 32:30）。日头出来的时候，他的大腿瘸了（创 32:31）。雅各带着祝福离开，也带着一生的记号。遇见神的人，常常带着软弱继续走路。<br>
-Jacob called the name of the place Peniel, for he said, “I have seen God face to face, and my life is preserved.” (Genesis 32:30). As the sun rose, he was limping because of his hip (Genesis 32:31). Jacob left with a blessing and also with a lifelong mark. Those who meet God often walk on with a limp.
-
-## 以扫跑来迎接他 | Esau ran to meet him
-
-第二天，雅各向哥哥七次俯伏。“以扫跑来迎接他，将他抱住，又搂着他的颈项，与他亲嘴，两个人就哭了。”（创 33:4）。雅各害怕了二十年的相见，结果是拥抱和眼泪。雅各对以扫说：“我见了你的面，如同见了神的面”（创 33:10）。和好并不总是这样顺利，有时也需要时间和界限；但这个故事让我们看见，神能改变多年的隔阂。<br>
-The next day Jacob bowed to the ground seven times before his brother. “Esau ran to meet him, embraced him, fell on his neck, kissed him, and they wept” (Genesis 33:4). The meeting Jacob had dreaded for twenty years ended in embrace and tears. Jacob said to Esau, “I have seen your face, as one sees the face of God” (Genesis 33:10). Reconciliation is not always so smooth; sometimes it takes time and boundaries. Still, this story shows that God can heal long years of estrangement.
+只剩下雅各一人。有一个人来和他摔跤，直到黎明（24 节）。雅各预备的是对付以扫，那夜遇见的却是另一位。那人是谁，本课的“难点”有说明，雅各自己在第 30 节说，我面对面见了神。那人见自己胜不过他，就将他的大腿窝摸了一把，雅各的大腿窝就扭了（25 节）。那人说，天黎明了，容我去吧。雅各说，你不给我祝福，我就不容你去（26 节）。从前他抓哥哥的脚跟，用红豆汤和山羊皮去夺福分，这一次他抓住神自己，求的是祝福。那人问，你名叫什么？他说，我名叫雅各（27 节）。上一次有人问他是谁，他回答说我是以扫（27:19）。这一次他说了实话，说出这个名字就是承认自己是怎样的人。那人说，你的名不要再叫雅各，要叫以色列，因为你与神与人较力，都得了胜（28 节）。于是在那里给他祝福。雅各给那地方起名叫毘努伊勒，说，我面对面见了神，我的性命仍得保全（30 节）。日头刚出来的时候，他经过那里，他的大腿就瘸了（31 节）。他得了新名字和祝福，也带着一条瘸腿，往后走路都要记得这一夜。<br>
+Jacob was left alone. A man wrestled with him there until the breaking of the day (verse 24). Jacob had been preparing to deal with Esau, and the one he met that night was someone else. The hard spot in this lesson explains who the man was; Jacob himself says in verse 30: I have seen God face to face. When the man saw that he did not prevail against him, he touched the hollow of his thigh, and Jacob's thigh was strained (verse 25). The man said: let me go, for the day breaks. Jacob said: I will not let you go unless you bless me (verse 26). He once grasped his brother's heel and went after blessing with lentil stew and goatskins, and this time he holds on to God himself and asks for a blessing. The man asked: what is your name? He said: Jacob (verse 27). The last time someone asked who he was, he answered: I am Esau (27:19). This time he tells the truth, and to speak this name is to admit what kind of man he is. The man said: your name will no longer be called Jacob, but Israel, for you have fought with God and with men and have prevailed (verse 28). And he blessed him there. Jacob called the name of the place Peniel, saying: I have seen God face to face, and my life is preserved (verse 30). The sun rose on him as he passed over, and he limped because of his thigh (verse 31). He has a new name and a blessing, and a lame leg as well, so that every step afterward recalls this night.

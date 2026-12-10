@@ -3,8 +3,8 @@ title:
   zh: "读创世记 39 章：耶和华与约瑟同在"
   en: "Reading Genesis 39: Yahweh was with Joseph"
 summary:
-  zh: "约瑟被卖到波提乏家里作奴仆，耶和华与他同在，他就百事顺利，被派管理全家。主人的妻子天天引诱他，他说“我怎能作这大恶，得罪神呢？”她诬告他，他被下在监里。在监里，耶和华仍与约瑟同在。"
-  en: "Sold as a slave into Potiphar's household, Joseph prospers because Yahweh is with him, and is put in charge of everything. His master's wife pursues him day after day; he says, “How can I do this great wickedness, and sin against God?” She accuses him falsely, and he is thrown into prison. There too, Yahweh is with Joseph."
+  zh: "约瑟在波提乏家作奴仆，耶和华与他同在，使他所办的尽都顺利。主人的妻子引诱他，他不肯得罪神，反被诬告下在监里。在监里耶和华仍与他同在。"
+  en: "Joseph was a slave in Potiphar's house, and Yahweh was with him and made all he did prosper. His master's wife tempted him; he would not sin against God, and was falsely accused and put in prison. In prison Yahweh was still with him."
 unit: read-genesis
 order: 39
 minutes: 6
@@ -31,50 +31,55 @@ study:
 hard:
   q: { zh: "如果耶和华与约瑟同在，为什么他还会被诬告、被关进监狱？", en: "If Yahweh was with Joseph, why was he still falsely accused and imprisoned?" }
   a: { zh: "这是信徒常问的问题。这一章的写法本身就是一个回答：“耶和华与约瑟同在”出现在他当奴隶时（2–3 节），也出现在他坐监时（21, 23 节），所以经文没有把神的同在等同于顺境。不同的传统对此有不同的强调。有人着重神的护理：神借着监狱把约瑟带到法老的酒政面前，为后来救全家铺路（41 章；参 50:20）。有人着重神在苦难中的陪伴：即使处境没有改变，神也在那里，使约瑟在监里也蒙恩。诗篇 105:17-19 说人用脚镣伤约瑟的脚，“耶和华的话试炼他”，把这段经历看作试炼。新约也说信徒“为义受逼迫”是有福的（太 5:10），彼得说为行善受苦是“可喜爱的”（彼前 2:20）。这些经文都没有说苦难本身是好的；它们说神在其中，并且能使用它。", en: "Believers often ask this. The chapter's structure is itself an answer: “Yahweh was with Joseph” appears when he is a slave (verses 2–3) and when he is in prison (verses 21, 23), so the text does not equate God's presence with good circumstances. Traditions emphasize different things. Some stress providence: through prison God brought Joseph to Pharaoh's cupbearer, preparing the way to save the whole family (chapter 41; compare 50:20). Others stress God's companionship in suffering: even when circumstances did not change, God was there, giving Joseph favor in prison. Psalm 105:17-19 says Joseph's feet were hurt with fetters and “Yahweh’s word proved him true,” treating it as a time of testing. The New Testament calls those persecuted for righteousness blessed (Matthew 5:10), and Peter says suffering for doing good is commendable before God (1 Peter 2:20). None of these passages calls suffering itself good; they say God is present in it and can use it." }
-reflect:
-  - { zh: "约瑟在奴隶和囚犯的身份里，仍然忠心做好手上的事。你现在的处境里，有什么事可以忠心去做？", en: "As slave and as prisoner, Joseph kept doing faithful work. In your present situation, what can you do faithfully?" }
-  - { zh: "约瑟宁可丢下衣裳逃跑，也不愿得罪神。在你生活中，有什么是值得为它放下其他东西的？", en: "Joseph would rather lose his garment and run than sin against God. What in your life is worth giving up other things for?" }
 check:
-  - q: { zh: "波提乏是什么人？", en: "Who was Potiphar?" }
+  - q: { zh: "这一章反复出现的一句话是什么（2、21 节）？", en: "What sentence keeps recurring in this chapter (verses 2, 21)?" }
     options:
-      - { zh: "法老的内臣、护卫长", en: "An officer of Pharaoh, captain of the guard" }
-      - { zh: "法老的酒政", en: "Pharaoh's cupbearer" }
-      - { zh: "监狱的司狱", en: "The keeper of the prison" }
+      - { zh: "耶和华与约瑟同在", en: "Yahweh was with Joseph" }
+      - { zh: "约瑟想念他的父亲", en: "Joseph missed his father" }
+      - { zh: "约瑟的梦都应验了", en: "Joseph's dreams came true" }
     answer: 0
-    explain: { zh: "见创世记 39:1。酒政在 40 章出场。", en: "See Genesis 39:1. The cupbearer appears in chapter 40." }
-  - q: { zh: "约瑟拒绝主人的妻子时说了什么？", en: "What did Joseph say when he refused his master's wife?" }
+    explain: { zh: "约瑟住在他主人的家中，耶和华与他同在。下在监里以后，经文又说耶和华与约瑟同在。", en: "Yahweh was with Joseph in his master's house. After he was put in prison, the text says again that Yahweh was with Joseph." }
+  - q: { zh: "约瑟拒绝主人的妻子，根本的理由是什么（9 节）？", en: "What was Joseph's root reason for refusing his master's wife (verse 9)?" }
     options:
-      - { zh: "我怎能作这大恶，得罪神呢？", en: "How can I do this great wickedness, and sin against God?" }
-      - { zh: "我是希伯来人，不能这样做", en: "I am a Hebrew and cannot do this" }
-      - { zh: "我要告诉我的主人", en: "I will tell my master" }
+      - { zh: "不能做这大恶，得罪神", en: "He could not do this evil and sin against God" }
+      - { zh: "怕被家里别的仆人看见", en: "He feared other servants would see" }
+      - { zh: "怕主人不再派他管家务", en: "He feared losing his post as overseer" }
     answer: 0
-    explain: { zh: "见创世记 39:9。", en: "See Genesis 39:9." }
-  - q: { zh: "约瑟在监里怎样？", en: "What happened to Joseph in prison?" }
+    explain: { zh: "约瑟说：我怎能做这大恶，得罪神呢？他不从，是因为他活在神面前。", en: "Joseph said: how then can I do this great wickedness and sin against God? He refused because he lived before God." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "波提乏买了约瑟", en: "Potiphar buys Joseph" }
+      - { zh: "主人派约瑟管理家务", en: "The master makes Joseph overseer" }
+      - { zh: "约瑟丢下衣裳跑出去", en: "Joseph leaves his garment and runs out" }
+      - { zh: "主人把约瑟下在监里", en: "The master puts Joseph in prison" }
+      - { zh: "司狱把囚犯交在约瑟手下", en: "The keeper puts the prisoners under Joseph" }
+    explain: { zh: "被买在第 1 节，管理家务在第 4 节，跑出去在第 12 节，下监在第 20 节，囚犯交在他手下在第 22 节。", en: "The purchase is in verse 1, the oversight in 4, the flight in 12, the prison in 20, and the prisoners under his hand in 22." }
+  - q: { zh: "主人听了妻子的话，怎样处置约瑟（20 节）？", en: "What did the master do with Joseph after hearing his wife (verse 20)?" }
     options:
-      - { zh: "耶和华与他同在，司狱把所有囚犯都交在他手下", en: "Yahweh was with him, and the keeper put all the prisoners in his care" }
-      - { zh: "他被戴上铁链，单独关押", en: "He was chained and kept alone" }
-      - { zh: "他第二天就被释放", en: "He was released the next day" }
+      - { zh: "把他下在王的囚犯被囚的监里", en: "Put him in the prison for the king's prisoners" }
+      - { zh: "把他卖给往米甸去的商人", en: "Sold him to traders going to Midian" }
+      - { zh: "查明冤屈，叫他官复原职", en: "Cleared him and restored his post" }
     answer: 0
-    explain: { zh: "见创世记 39:21-22。", en: "See Genesis 39:21-22." }
+    explain: { zh: "约瑟的主人就生气，把约瑟下在监里，就是王的囚犯被囚的地方。", en: "Joseph's master was angry and put him into the prison, the place where the king's prisoners were bound." }
 ---
 
-## 奴隶，也是管家 | Slave and steward
+## 在波提乏家（1–6 节） | In Potiphar's house (verses 1–6)
 
-约瑟被以实玛利人卖给波提乏，“约瑟住在他主人埃及人的家中，耶和华与他同在，他就百事顺利。”（创 39:2）。一个十七岁的奴隶，在陌生的国家、陌生的语言里，被主人一步步信任。“他主人见耶和华与他同在”（创 39:3），把一切都交在他手里。神因约瑟的缘故赐福给这个埃及人的家，正应验了神对亚伯拉罕说的“地上的万族都要因你得福”（创 12:3）。<br>
-Sold by the Ishmaelites to Potiphar, “Yahweh was with Joseph, and he was a prosperous man. He was in the house of his master the Egyptian.” (Genesis 39:2). A seventeen-year-old slave in a strange country with a strange language gradually won his master's trust. “His master saw that Yahweh was with him” (Genesis 39:3) and put everything in his hands. God blessed this Egyptian household for Joseph's sake, echoing God's word to Abraham that “All the families of the earth will be blessed through you” (Genesis 12:3).
+约瑟被带下埃及去，法老的内臣、护卫长波提乏从以实玛利人手下买了他（1 节）。他年纪还轻，被亲哥哥卖了，在外邦作奴仆。接下来的一句是全章的钥匙：约瑟住在他主人埃及人的家中，耶和华与他同在，他就百事顺利（2 节）。“耶和华与他同在”在这一章出现四次（2、3、21、23 节），两次在波提乏家，两次在监里。37 章没有提到神的名，这一章一再提。神的同在并没有使约瑟免于为奴，却在为奴的地方与他同在。他主人也看得出来，见耶和华使他手里所办的尽都顺利（3 节）。约瑟蒙恩，主人派他管理家务，把一切所有的都交在他手里（4 节）。耶和华就因约瑟的缘故赐福与那埃及人的家（5 节）。12:3 说万族要因亚伯拉罕的后裔得福，这里是一个小小的应验。<br>
+Joseph was brought down to Egypt, and Potiphar, an officer of Pharaoh's, the captain of the guard, bought him from the hand of the Ishmaelites (verse 1). He is young, sold by his own brothers, a slave in a foreign land. The next sentence is the key to the chapter: Yahweh was with Joseph, and he was a prosperous man, and he was in the house of his master the Egyptian (verse 2). “Yahweh was with him” appears four times in this chapter (verses 2, 3, 21, 23), twice in Potiphar's house and twice in prison. Chapter 37 did not mention God's name, and this chapter mentions it again and again. God's presence did not spare Joseph slavery; God was with him in the place of slavery. His master could see it, that Yahweh made all that he did prosper in his hand (verse 3). Joseph found favor; his master made him overseer of his house and put all that he had into his hand (verse 4). Yahweh blessed the Egyptian's house for Joseph's sake (verse 5). 12:3 said all families would be blessed through Abraham's offspring, and here is a small fulfillment.
 
-## 我怎能作这大恶 | How can I do this great wickedness?
+## 试探（7–12 节） | The temptation (verses 7–12)
 
-“约瑟原来秀雅俊美。”（创 39:6）。主人的妻子对他说：“你与我同寝吧！”（创 39:7）。约瑟拒绝了，说主人信任他，什么都交给他，只留下她，“我怎能作这大恶，得罪神呢？”（创 39:9）。她天天来纠缠，约瑟“不与她同寝，也不和她在一处”（创 39:10）。<br>
-“Joseph was well-built and handsome.” (Genesis 39:6). His master's wife said, “Lie with me.” (Genesis 39:7). Joseph refused: his master trusted him with everything except her; “How then can I do this great wickedness, and sin against God?” (Genesis 39:9). She pressed him day after day, but he would not lie with her “or to be with her” (Genesis 39:10).
+约瑟原来秀雅俊美（6 节）。主人的妻以目送情给他，说，你与我同寝吧（7 节）。约瑟不从。他的回答有两层。头一层是对主人的忠信：我主人把一切所有的都交在我手里，没有留下一样不交给我，只留下了你，因为你是他的妻子（8–9 节）。第二层是根本的：我怎能做这大恶，得罪神呢（9 节）？他在埃及没有家人看着。他不从，是因为他活在神面前。上一章犹大在迦南随意而行，这一章约瑟在更难的处境里持守。妇人天天和他说，他不听从，不与她同寝，也不和她在一处（10 节）。他拒绝，并且远离。有一天屋里没有别人，妇人拉住他的衣裳，约瑟把衣裳丢在她手里，跑到外边去了（11–12 节）。<br>
+Joseph was well-built and handsome (verse 6). His master's wife set her eyes on him and said: lie with me (verse 7). Joseph refused. His answer has two parts. The first is loyalty to his master: my master has put all that he has into my hand and has kept back nothing from me except you, because you are his wife (verses 8–9). The second goes to the root: how then can I do this great wickedness and sin against God (verse 9)? In Egypt he has no family watching. He refuses because he lives before God. In the last chapter Judah did as he pleased in Canaan, and in this one Joseph holds fast in harder circumstances. She spoke to him day by day, and he did not listen to her, to lie by her or to be with her (verse 10). He refuses, and he keeps away. One day when no one else was in the house she caught him by his garment, and he left his garment in her hand and ran outside (verses 11–12).
 
-有一天家里没有别人，她拉住他的衣裳，约瑟“把衣裳丢在妇人手里，跑到外边去了”（创 39:12）。她就用这件衣裳诬告他。约瑟第二次因为一件衣服失去一切：第一次是彩衣，这次是作管家穿的衣裳。<br>
-One day, with no one else in the house, she grabbed his garment, and Joseph “left his garment in her hand, and ran outside” (Genesis 39:12). She used the garment to accuse him falsely. For the second time Joseph lost everything over a piece of clothing: first the special tunic, now the garment of a steward.
+## 诬告（13–20 节） | The false accusation (verses 13–20)
 
-## 在监里也同在 | With him in prison too
+妇人拿着那件衣裳作证据，先对家里的人说，后对丈夫说，那希伯来仆人进来要戏弄我（14–18 节）。约瑟的衣裳第二次被人拿去作假证据。头一次是哥哥们拿彩衣骗父亲说他死了，这一次是主母拿衣裳诬告他。主人听了就生气，把约瑟下在监里，就是王的囚犯被囚的地方（19–20 节）。经文没有记约瑟为自己辩白。他因为不肯犯罪，落到比作奴仆更低的地步。行得对的人未必立刻得好结果。耶和华既与他同在，他为什么还受这样的冤屈，本课的“难点”有说明。<br>
+The woman kept the garment as evidence and told first the men of her house and then her husband that the Hebrew servant came in to mock her (verses 14–18). For the second time Joseph's garment is taken and used as false evidence. The first time his brothers used the tunic to make their father believe he was dead, and this time his mistress uses a garment to accuse him. His master's anger burned, and he put Joseph into the prison, the place where the king's prisoners were bound (verses 19–20). The text records no defense from Joseph. Because he refused to sin, he sank lower than slavery. A person who does right may not see a good outcome at once. The hard spot in this lesson explains why he suffered such injustice if Yahweh was with him.
 
-波提乏生气，“把约瑟下在监里，就是王的囚犯被囚的地方”（创 39:20）。约瑟做了对的事，结果比以前更糟。可是经文接着说：“但耶和华与约瑟同在，向他施恩，使他在司狱的眼前蒙恩。”（创 39:21）。司狱把所有囚犯都交给他管理，“因为耶和华与约瑟同在；耶和华使他所做的尽都顺利”（创 39:23）。<br>
-Potiphar, angry, “put him into the prison, the place where the king’s prisoners were bound” (Genesis 39:20). Joseph did right and ended up worse off. Yet the text goes on: “But Yahweh was with Joseph, and showed kindness to him, and gave him favor in the sight of the keeper of the prison.” (Genesis 39:21). The keeper put all the prisoners in his charge, “because Yahweh was with him; and that which he did, Yahweh made it prosper” (Genesis 39:23).
+## 在监里（21–23 节） | In prison (verses 21–23)
 
-这一章开头和结尾都说耶和华与约瑟同在，一次在主人的家里，一次在监牢里。神的同在没有使约瑟免去苦难；在每个地方，神都使他忠心、蒙恩。<br>
-The chapter opens and closes with Yahweh being with Joseph, once in his master's house and once in prison. God's presence did not spare Joseph suffering. It kept him faithful and favored wherever he was.
+但耶和华与约瑟同在，向他施恩，使他在司狱的眼前蒙恩（21 节）。开头在波提乏家的那几句话，到了监里又说一遍。司狱把监里所有的囚犯都交在约瑟手下，凡在他手下的事，司狱一概不察，因为耶和华与约瑟同在，耶和华使他所做的尽都顺利（22–23 节）。处境从家宰变成了囚犯，同在却没有变。这监是“王的囚犯”被囚的地方，下一章法老的酒政和膳长就下在这里。约瑟被诬告下监，在人看是往下走，却正是通往法老面前的路。诗篇 105:17–19 回想这段日子，说他被卖为奴仆，脚被脚镣伤了，耶和华的话试炼他，直等到他所说的应验了。<br>
+But Yahweh was with Joseph and showed kindness to him, and gave him favor in the sight of the keeper of the prison (verse 21). What was said at the start in Potiphar's house is said again in the prison. The keeper committed to Joseph's hand all the prisoners, and did not look after anything that was under his hand, because Yahweh was with him, and that which he did, Yahweh made it prosper (verses 22–23). His situation has changed from steward to prisoner, and the presence has not changed. This prison is where “the king's prisoners” were kept, and in the next chapter Pharaoh's cup bearer and baker are put here. Joseph's imprisonment on a false charge looks like a descent, and it is the very road that leads to Pharaoh. Psalm 105:17–19 looks back on these days: he was sold for a slave, they bruised his feet with shackles, and Yahweh's word tested him until the time that his word happened.

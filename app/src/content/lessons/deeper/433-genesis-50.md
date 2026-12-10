@@ -3,8 +3,8 @@ title:
   zh: "读创世记 50 章：你们的意思是要害我，但神的意思原是好的"
   en: "Reading Genesis 50: you meant evil against me, but God meant it for good"
 summary:
-  zh: "雅各死了，约瑟和弟兄们把他葬在迦南。弟兄们怕约瑟报复，打发人说父亲曾吩咐要饶恕他们，又俯伏在他面前。约瑟哭了，说：“不要害怕，我岂能代替神呢？从前你们的意思是要害我，但神的意思原是好的。”他安慰他们，说要养活他们和他们的孩子。约瑟临死前说神必领他们回应许之地，嘱咐把他的骸骨带上去。"
-  en: "Jacob dies, and Joseph and his brothers bury him in Canaan. The brothers fear Joseph's revenge, send word that their father asked him to forgive them, and fall down before him. Joseph weeps and says, “Don’t be afraid, for am I in the place of God? As for you, you meant evil against me, but God meant it for good.” He comforts them and promises to provide for them and their children. Before he dies, Joseph says God will bring them to the promised land and asks that his bones be carried up."
+  zh: "约瑟把父亲葬在迦南。哥哥们怕他报仇，他说他们的意思是要害他，神的意思原是好的。约瑟临终叫以色列人将来把他的骸骨带上去。"
+  en: "Joseph buried his father in Canaan. His brothers feared revenge, and he said: you meant evil against me, and God meant it for good. Dying, Joseph had the children of Israel swear to carry up his bones."
 unit: read-genesis
 order: 50
 minutes: 7
@@ -36,54 +36,55 @@ study:
 hard:
   q: { zh: "“神的意思原是好的”是不是说，神安排了弟兄们卖约瑟的恶，所以恶也是好的？", en: "Does “God meant it for good” mean God arranged the brothers' evil, so the evil was good?" }
   a: { zh: "约瑟没有说弟兄们的恶是好的，他清楚地说“你们的意思是要害我”。经文同时说两件事：人要为自己的恶负责，神在人的恶中仍然掌权，能够从中成就他的美意。这在新约里最清楚地显在十字架上：人用恶手钉死了耶稣，这同时是按着神预定的旨意（徒 2:23）。这不叫人轻看恶，也不要求受害的人马上说出约瑟的话；约瑟说这话，是在二十多年的苦难和重新和好以后。", en: "Joseph does not call his brothers' evil good; he says plainly, “You meant evil against me.” The text holds two things together: people are responsible for their evil, and God remains sovereign within it and can bring good from it. The New Testament shows this most clearly at the cross: wicked hands crucified Jesus, and this was also God's set purpose (Acts 2:23). This does not make light of evil, nor require those who are wronged to say Joseph's words at once; Joseph said them after more than twenty years of suffering and reconciliation." }
-reflect:
-  - { zh: "约瑟说“我岂能代替神呢？”在你受过的伤害里，有哪些需要交给神来审判，不必自己去报复？", en: "Joseph said, “Am I in the place of God?” In the hurts you have experienced, what do you need to leave for God to judge, instead of taking revenge yourself?" }
-  - { zh: "回头看，你有没有一段艰难的经历，后来看见神在其中的带领？", en: "Looking back, is there a hard experience in which you later saw God's guidance?" }
 check:
-  - q: { zh: "约瑟对弟兄们说“不要害怕”，接着问什么？", en: "After saying “Don't be afraid,” what did Joseph ask his brothers?" }
+  - q: { zh: "雅各葬在哪里（13 节）？", en: "Where was Jacob buried (verse 13)?" }
     options:
-      - { zh: "我岂能代替神呢", en: "Am I in the place of God?" }
-      - { zh: "你们为什么来", en: "Why have you come?" }
-      - { zh: "父亲在哪里", en: "Where is our father?" }
+      - { zh: "迦南地麦比拉田间的洞里", en: "The cave of Machpelah in Canaan" }
+      - { zh: "埃及歌珊地的一块田里", en: "A field in Goshen in Egypt" }
+      - { zh: "约旦河外亚达的禾场上", en: "The threshing floor of Atad beyond the Jordan" }
     answer: 0
-    explain: { zh: "见创世记 50:19。", en: "See Genesis 50:19." }
-  - q: { zh: "约瑟说神的意思是要做什么？", en: "What did Joseph say God intended?" }
+    explain: { zh: "他的儿子们把他搬到迦南地，葬在幔利前、麦比拉田间的洞里，就是亚伯拉罕向赫人买的。", en: "His sons carried him into the land of Canaan and buried him in the cave of the field of Machpelah, which Abraham bought from the Hittites." }
+  - q: { zh: "父亲死后，哥哥们怕什么（15 节）？", en: "What did the brothers fear after their father's death (verse 15)?" }
     options:
-      - { zh: "保全许多人的性命", en: "To save many people alive" }
-      - { zh: "惩罚弟兄们", en: "To punish the brothers" }
-      - { zh: "使约瑟富有", en: "To make Joseph rich" }
+      - { zh: "约瑟怀恨，报复他们从前的恶", en: "Joseph would hate them and repay their old evil" }
+      - { zh: "法老把他们全家赶出歌珊", en: "Pharaoh would drive them from Goshen" }
+      - { zh: "迦南的居民来夺麦比拉洞", en: "The Canaanites would seize the cave" }
     answer: 0
-    explain: { zh: "见创世记 50:20。", en: "See Genesis 50:20." }
-  - q: { zh: "约瑟临死前嘱咐什么？", en: "What did Joseph instruct before he died?" }
+    explain: { zh: "约瑟的哥哥们见父亲死了，就说：或者约瑟怀恨我们，照着我们从前待他一切的恶足足地报复我们。", en: "When Joseph's brothers saw that their father was dead, they said: it may be that Joseph will hate us and will fully pay us back for all the evil we did to him." }
+  - q: { zh: "约瑟怎样说到哥哥们从前害他的事（20 节）？", en: "How did Joseph speak of his brothers' old wrong against him (verse 20)?" }
     options:
-      - { zh: "神必领你们回应许之地，那时要把我的骸骨带上去", en: "God will bring you to the promised land; carry up my bones then" }
-      - { zh: "要永远住在埃及", en: "Stay in Egypt forever" }
-      - { zh: "要建一座金字塔", en: "Build a pyramid" }
+      - { zh: "你们的意思是要害我，神的意思原是好的", en: "You meant evil against me; God meant it for good" }
+      - { zh: "那件事算不得恶，你们不必放在心上", en: "It was no evil; think no more of it" }
+      - { zh: "我要照你们所行的，一样一样报应", en: "I will repay you deed for deed" }
     answer: 0
-    explain: { zh: "见创世记 50:24-25；参出埃及记 13:19。", en: "See Genesis 50:24-25; compare Exodus 13:19." }
+    explain: { zh: "从前你们的意思是要害我，但神的意思原是好的，要保全许多人的性命，成就今日的光景。", en: "As for you, you meant evil against me, and God meant it for good, to save many people alive, as is happening today." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "约瑟伏在父亲面上哀哭", en: "Joseph weeps over his father" }
+      - { zh: "众人把雅各葬在麦比拉洞", en: "They bury Jacob in the cave of Machpelah" }
+      - { zh: "哥哥们打发人求约瑟饶恕", en: "The brothers send to ask Joseph's forgiveness" }
+      - { zh: "约瑟用亲爱的话安慰他们", en: "Joseph comforts them with kind words" }
+      - { zh: "约瑟叫以色列人为骸骨起誓", en: "Joseph has Israel swear about his bones" }
+    explain: { zh: "哀哭在第 1 节，安葬在第 13 节，求饶恕在 16–17 节，安慰在第 21 节，起誓在第 25 节。", en: "The weeping is in verse 1, the burial in 13, the plea in 16–17, the comfort in 21, and the oath in 25." }
 ---
 
-## 雅各的丧事 | Jacob's burial
+## 安葬雅各（1–14 节） | Burying Jacob (verses 1–14)
 
-雅各死了，“约瑟伏在他父亲的面上哀哭，与他亲嘴。”（创 50:1）。约瑟照父亲的遗愿，带着全家和埃及的臣仆，把雅各葬在迦南地麦比拉洞，就是亚伯拉罕买来葬撒拉的地方（创 50:12-13）。雅各虽然死在埃及，却葬在应许之地。<br>
-When Jacob died, “Joseph fell on his father’s face, wept on him, and kissed him” (Genesis 50:1). As his father had asked, Joseph, with his whole family and Egyptian officials, buried Jacob in the cave of Machpelah in Canaan, the field Abraham had bought to bury Sarah (Genesis 50:12-13). Though Jacob died in Egypt, he was buried in the promised land.
+约瑟伏在父亲的面上哀哭，与他亲嘴（1 节）。他吩咐医生用香料薰父亲，埃及人为雅各哀哭了七十天（2–3 节）。然后约瑟求法老准他上去，照父亲叫他起的誓，把父亲葬在迦南（4–5 节）。法老准了。同去的有法老的臣仆和埃及国的长老，有约瑟的全家和弟兄们，又有车辆马兵，那一帮人甚多（7–9 节）。他们在约旦河外大大地号咷痛哭，迦南的居民看见，说这是埃及人一场大的哀哭（10–11 节）。雅各的儿子们把他葬在麦比拉田间的洞里，就是亚伯拉罕向赫人买的那块地（13 节）。这是一次预演。这家人从埃及上到迦南，葬了人，又回埃及去了（14 节）。他们的孩子和牛羊都留在歌珊（8 节）。将来整个民族要从埃及出来，那一次不再回去。<br>
+Joseph fell on his father's face, wept on him and kissed him (verse 1). He commanded the physicians to embalm his father, and the Egyptians wept for Jacob seventy days (verses 2–3). Then Joseph asked Pharaoh's leave to go up and, according to the oath his father had made him swear, bury him in Canaan (verses 4–5). Pharaoh granted it. With him went Pharaoh's servants and the elders of the land of Egypt, all the house of Joseph and his brothers, and chariots and horsemen, a very great company (verses 7–9). Beyond the Jordan they lamented with a very great and severe lamentation, and the inhabitants of Canaan saw it and said: this is a grievous mourning by the Egyptians (verses 10–11). Jacob's sons buried him in the cave of the field of Machpelah, the land Abraham bought from the Hittites (verse 13). This is a rehearsal. The family goes up from Egypt to Canaan, buries a man, and returns to Egypt (verse 14). Their little ones and their flocks and herds stayed behind in Goshen (verse 8). One day the whole nation will come out of Egypt, and that time there will be no going back.
 
-## 哥哥们的害怕 | The brothers' fear
+## 哥哥们的惧怕（15–18 节） | The brothers' fear (verses 15–18)
 
-约瑟的哥哥们见父亲死了，就说：“或者约瑟怀恨我们，照着我们从前待他一切的恶足足地报复我们。”（创 50:15）。他们打发人对约瑟说，父亲临死前吩咐要约瑟饶恕他们（创 50:15-17）。几十年前他们把约瑟卖到埃及；约瑟早已原谅了他们（创 45:5），他们心里却还不踏实。约瑟听了这话，“就哭了”（创 50:17）。<br>
-When Joseph’s brothers saw that their father was dead, they said, “It may be that Joseph will hate us, and will fully pay us back for all the evil which we did to him” (Genesis 50:15). They sent word to Joseph that their father had asked before he died for Joseph to forgive them (Genesis 50:15-17). Decades earlier they had sold Joseph into Egypt; Joseph had long since forgiven them (Genesis 45:5), yet they still did not feel secure. When Joseph heard this, he “wept when they spoke to him” (Genesis 50:17).
+父亲死了，哥哥们说，或者约瑟怀恨我们，照着我们从前待他一切的恶足足地报复我们（15 节）。约瑟与他们相认、奉养他们，已经十七年了，他们心里的罪疚还没有放下，以为约瑟只是看在父亲的面上。他们打发人去传话，说父亲未死以先吩咐过，求你饶恕你哥哥们的过犯和罪恶（16–17 节）。雅各是否真说过这话，经文没有交代。传话里有一句是他们自己的：如今求你饶恕你父亲神之仆人的过犯。这是他们头一次直接向约瑟求饶恕。约瑟听了就哭了（17 节）。哥哥们又来俯伏在他面前，说，我们是你的仆人（18 节）。<br>
+With their father dead the brothers said: it may be that Joseph will hate us and will fully pay us back for all the evil which we did to him (verse 15). Seventeen years have passed since Joseph made himself known and began providing for them, and the guilt in their hearts has not been laid down; they suppose Joseph held back only for their father's sake. They sent a message saying that their father had commanded before he died: please forgive the disobedience of your brothers and their sin (verses 16–17). The text does not say whether Jacob really said this. One sentence in the message is their own: now, please forgive the disobedience of the servants of the God of your father. This is the first time they ask Joseph directly for forgiveness. Joseph wept when they spoke to him (verse 17). His brothers also came and fell down before his face and said: behold, we are your servants (verse 18).
 
-## 我岂能代替神呢？ | Am I in the place of God?
+## 神的意思原是好的（19–21 节） | God meant it for good (verses 19–21)
 
-哥哥们俯伏在他面前，说：“我们是你的仆人。”约瑟却说：“不要害怕，我岂能代替神呢？”（创 50:18-19）。约瑟有权力报复，却不肯坐在审判的位置上。罗马书也说：“亲爱的弟兄，不要自己伸冤，宁可让步，听凭主怒”（罗 12:19）。饶恕的人把审判交给神。<br>
-His brothers fell down before him and said, “Behold, we are your servants.” But Joseph said, “Don’t be afraid, for am I in the place of God?” (Genesis 50:18-19). Joseph had the power to take revenge, yet he would not take the judge's seat. Romans also says, “Don’t seek revenge yourselves, beloved, but give place to God’s wrath” (Romans 12:19). One who forgives leaves judgment to God.
+约瑟的回答有三句。头一句：不要害怕，我岂能代替神呢（19 节）？报应是神的事，他不坐那个位子。30:2 雅各对拉结说过同一句话。第二句是创世记后半部的总结：从前你们的意思是要害我，但神的意思原是好的，要保全许多人的性命，成就今日的光景（20 节）。他没有说哥哥们的事不算恶，他明说“你们的意思是要害我”。他也没有说神只是事后补救。同一件事里，人有人的意思，神有神的意思，神的意思胜过了人的恶，并且借着它成了救人的事。这句话是否表示苦难都是神安排的，本课的“难点”有说明。新约讲到十字架用的是同样的说法，使徒行传 2:23 说耶稣是按着神的定旨先见被交与人，人借着无法之人的手把他钉死了。第三句：现在你们不要害怕，我必养活你们和你们的妇人孩子。于是约瑟用亲爱的话安慰他们（21 节）。饶恕落实在供养和温和的话上。<br>
+Joseph's answer has three sentences. The first: do not be afraid, for am I in the place of God (verse 19)? Repayment is God's affair, and he will not sit in that seat. Jacob said the same words to Rachel in 30:2. The second sums up the latter half of Genesis: as for you, you meant evil against me, and God meant it for good, to save many people alive, as is happening today (verse 20). He does not say the brothers' deed was no evil; he says plainly “you meant evil against me.” Nor does he say God merely repaired things afterward. In one and the same event people had their intent and God had his, and God's intent overcame human evil and through it brought about rescue. The hard spot in this lesson explains whether this means all suffering is arranged by God. The New Testament speaks of the cross in the same terms: Acts 2:23 says Jesus was delivered up by the determined counsel and foreknowledge of God, and people killed him by the hand of lawless men. The third: now therefore do not be afraid; I will provide for you and your little ones. He comforted them and spoke kindly to them (verse 21). Forgiveness takes the concrete form of provision and gentle words.
 
-## 神的意思原是好的 | God meant it for good
+## 约瑟的骸骨（22–26 节） | Joseph's bones (verses 22–26)
 
-“从前你们的意思是要害我，但神的意思原是好的，要保全许多人的性命，成就今日的光景。”（创 50:20）。哥哥们的恶是真的，约瑟受的苦也是真的；但神在这些事之上，借着它们保全了许多人的性命。约瑟接着说：“现在你们不要害怕，我必养活你们和你们的妇人孩子。”于是他“用亲爱的话安慰他们”（创 50:21）。这句话常被拿来和罗马书 8:28 对照：“万事都互相效力，叫爱神的人得益处”。这不等于说恶事本身是好的，也不能拿来要求受害的人轻看自己的伤痛。饶恕也不等于必须回到危险的关系里。<br>
-“As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today” (Genesis 50:20). The brothers' evil was real, and so was Joseph's suffering; yet God was over these events and used them to keep many people alive. Joseph went on, “Now therefore don’t be afraid. I will provide for you and your little ones,” and “He comforted them, and spoke kindly to them” (Genesis 50:21). This verse is often set beside Romans 8:28: “all things work together for good for those who love God.” That does not mean evil itself is good, and it must not be used to press those who have been harmed to make light of their pain. Forgiveness also does not mean one must go back into a dangerous relationship.
-
-## 把我的骸骨搬上去 | Carry up my bones
-
-约瑟活到一百一十岁。临死前，他对弟兄们说：“我要死了，但神必定看顾你们，领你们从这地上去，到他起誓所应许给亚伯拉罕、以撒、雅各之地。”他叫以色列人起誓，将来“要把我的骸骨从这里搬上去”（创 50:24-25）。他身在埃及，心却望着神的应许。几百年后，摩西出埃及的时候真的带着约瑟的骸骨（出 13:19）。希伯来书说：“约瑟因着信，临终的时候，提到以色列族将来要出埃及，并为自己的骸骨留下遗命。”（来 11:22）。<br>
-Joseph lived to one hundred ten. Before he died, he told his brothers, “I am dying, but God will” come to them and “bring you up out of this land to the land which he swore to Abraham, to Isaac, and to Jacob” (Genesis 50:24). He made the Israelites swear that they would “carry up my bones from here” (Genesis 50:25). He lived in Egypt, but his heart looked toward God's promise. Centuries later, when Moses led Israel out of Egypt, he took Joseph's bones with him (Exodus 13:19). Hebrews says, “By faith, Joseph, when his end was near, made mention of the departure of the children of Israel, and gave instructions concerning his bones” (Hebrews 11:22).
+约瑟活了一百一十岁，得见以法莲第三代的子孙（22–23 节）。临终他对弟兄们说，我要死了，但神必定看顾你们，领你们从这地上去，到他起誓所应许给亚伯拉罕、以撒、雅各之地（24 节）。他在埃及住了九十多年，位极人臣，心里认定的家仍是神应许的那地。他叫以色列的子孙起誓：神必定看顾你们，你们要把我的骸骨从这里搬上去（25 节）。希伯来书 11:22 在约瑟一生许多事里单提这一件，说他因着信，临终的时候提到以色列族将来要出埃及，并为自己的骸骨留下遗命。约瑟死了，人用香料将他薰了，把他收殓在棺材里，停在埃及（26 节）。创世记以“起初神创造天地”开头，以“停在埃及的一口棺材”结束。从园子到棺材，是人犯罪以后的路。可是那口棺材没有下葬，是在等候。出埃及记 13:19 记着摩西把约瑟的骸骨一同带去，约书亚记 24:32 记着这骸骨葬在示剑。<br>
+Joseph lived one hundred ten years and saw Ephraim's children to the third generation (verses 22–23). Dying, he said to his brothers: I am dying, and God will surely visit you and bring you up out of this land to the land which he swore to Abraham, to Isaac and to Jacob (verse 24). He had lived in Egypt more than ninety years and held the highest office under the king, and the home fixed in his heart was still the land God promised. He took an oath from the children of Israel: God will surely visit you, and you shall carry up my bones from here (verse 25). Of all the events in Joseph's life Hebrews 11:22 singles out this one, saying that by faith, when his end was near, he made mention of the departure of the children of Israel and gave instructions concerning his bones. Joseph died, and they embalmed him, and he was put in a coffin in Egypt (verse 26). Genesis opens with “In the beginning, God created the heavens and the earth” and closes with “a coffin in Egypt.” From the garden to a coffin is the road humanity has traveled since the fall. Yet that coffin was not buried; it was waiting. Exodus 13:19 records Moses taking the bones of Joseph with him, and Joshua 24:32 records their burial at Shechem.

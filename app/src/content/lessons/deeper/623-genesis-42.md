@@ -3,8 +3,8 @@ title:
   zh: "读创世记 42 章：哥哥们向约瑟下拜"
   en: "Reading Genesis 42: the brothers bow before Joseph"
 summary:
-  zh: "饥荒蔓延到迦南，约瑟的十个哥哥下埃及籴粮，脸伏于地向他下拜，却认不出他。约瑟说他们是奸细，把西缅留下，要他们带便雅悯来。哥哥们彼此说“我们在兄弟身上实在有罪”。约瑟转身哭了。"
-  en: "Famine reaches Canaan, and Joseph's ten brothers come to Egypt for grain, bowing to the ground before him without recognizing him. Joseph accuses them of spying, keeps Simeon, and demands they bring Benjamin. The brothers say to one another, “We are certainly guilty concerning our brother.” Joseph turns away and weeps."
+  zh: "约瑟的十个哥哥下埃及籴粮，向他下拜，却不认得他。约瑟扣下西缅，要他们带便雅悯来。哥哥们想起从前害约瑟的事，知道自己有罪。"
+  en: "Joseph's ten brothers went down to Egypt to buy grain and bowed before him without knowing him. Joseph kept Simeon and required them to bring Benjamin. The brothers remembered what they had done to Joseph and knew they were guilty."
 unit: read-genesis
 order: 42
 minutes: 7
@@ -31,53 +31,55 @@ study:
 hard:
   q: { zh: "约瑟为什么不马上和哥哥们相认，反而说他们是奸细、把西缅关起来？这是报复吗？", en: "Why didn't Joseph reveal himself at once, instead calling his brothers spies and jailing Simeon? Was it revenge?" }
   a: { zh: "解经家的看法不一。有人认为约瑟在试验哥哥们是否改变：他要看他们会不会像当年对待他一样，抛下另一个受父亲偏爱的弟弟便雅悯；44 章的银杯事件正是这个试验的高潮。也有人认为约瑟心里也在挣扎，受过的伤还没有完全过去，所以一面严厉，一面躲开去哭（42:24; 43:30）。还有人认为这是神借着约瑟让哥哥们面对自己的罪，因为他们自己说“这是神向我们做什么呢”。这几种看法可以同时成立。经文没有直接评论约瑟的动机，却记下他一次次流泪，说明他的心里没有冷酷的报复。", en: "Interpreters differ. Some see Joseph testing whether his brothers had changed: would they abandon another favored younger brother, Benjamin, as they had abandoned him? The silver cup episode in chapter 44 is the climax of that test. Others think Joseph himself was struggling, his old wounds not fully healed, so he was harsh on the surface while slipping away to weep (42:24; 43:30). Others see God using Joseph to make the brothers face their sin, since they themselves said, “What is this that God has done to us?” These views can all hold together. The text does not comment directly on Joseph's motives, yet it records his repeated tears, which shows this was no cold revenge." }
-reflect:
-  - { zh: "哥哥们说“我们在兄弟身上实在有罪”。认罪常常是改变的开始。你今天需要向神承认什么？", en: "The brothers said, “We are certainly guilty concerning our brother.” Admitting guilt is often where change begins. What do you need to confess to God today?" }
-  - { zh: "雅各说“这些事都归到我身上了”，其实神正在为他预备最好的消息。你有没有在看不清的时候，以为一切都在跟你作对？", en: "Jacob said, “All these things are against me,” while God was preparing his best news. Have you ever assumed everything was against you when you could not see clearly?" }
 check:
-  - q: { zh: "雅各为什么没有让便雅悯一起去埃及？", en: "Why did Jacob not send Benjamin to Egypt?" }
+  - q: { zh: "哥哥们到了约瑟面前，怎样做（6 节）？", en: "What did the brothers do when they came before Joseph (verse 6)?" }
     options:
-      - { zh: "他说恐怕便雅悯遭害", en: "He feared harm might come to him" }
-      - { zh: "便雅悯还是婴儿", en: "Benjamin was still a baby" }
-      - { zh: "便雅悯在牧羊", en: "Benjamin was out with the flocks" }
+      - { zh: "脸伏于地，向他下拜", en: "Bowed to him with faces to the earth" }
+      - { zh: "认出他来，放声大哭", en: "Recognized him and wept aloud" }
+      - { zh: "转身逃回迦南地去", en: "Turned and fled back to Canaan" }
     answer: 0
-    explain: { zh: "见创世记 42:4。他已经失去约瑟，不愿再失去拉结的另一个儿子。", en: "See Genesis 42:4. Having lost Joseph, he would not risk Rachel's other son." }
-  - q: { zh: "约瑟把哪一个哥哥留在埃及作人质？", en: "Which brother did Joseph keep in Egypt as a hostage?" }
+    explain: { zh: "约瑟的哥哥们来了，脸伏于地，向他下拜。约瑟认得他们，他们却不认得他。", en: "Joseph's brothers came and bowed themselves down to him with their faces to the earth. Joseph recognized them, and they did not recognize him." }
+  - q: { zh: "遇见难处的时候，哥哥们彼此说什么（21 节）？", en: "When trouble came, what did the brothers say to one another (verse 21)?" }
     options:
-      - { zh: "西缅", en: "Simeon" }
-      - { zh: "流便", en: "Reuben" }
-      - { zh: "犹大", en: "Judah" }
+      - { zh: "我们在兄弟身上实在有罪", en: "We are certainly guilty concerning our brother" }
+      - { zh: "这都是便雅悯惹出来的祸", en: "Benjamin has brought all this on us" }
+      - { zh: "我们向来都是诚实无过的", en: "We have always been upright and blameless" }
     answer: 0
-    explain: { zh: "见创世记 42:24。", en: "See Genesis 42:24." }
-  - q: { zh: "哥哥们回程打开口袋时发现了什么？", en: "What did the brothers find when they opened their sacks on the way home?" }
+    explain: { zh: "我们在兄弟身上实在有罪。他哀求我们的时候，我们见他心里的愁苦，却不肯听，所以这场苦难临到我们身上。", en: "We are certainly guilty concerning our brother. We saw the distress of his soul when he begged us and would not listen; therefore this distress has come upon us." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "十个哥哥向约瑟下拜", en: "The ten brothers bow before Joseph" }
+      - { zh: "约瑟把他们下在监里三天", en: "Joseph puts them in custody three days" }
+      - { zh: "约瑟转身退去，哭了一场", en: "Joseph turns away and weeps" }
+      - { zh: "西缅在他们眼前被捆绑", en: "Simeon is bound before their eyes" }
+      - { zh: "雅各不许便雅悯下埃及", en: "Jacob refuses to let Benjamin go down" }
+    explain: { zh: "下拜在第 6 节，下监三天在第 17 节，哭泣在第 24 节，捆绑西缅也在第 24 节，雅各拒绝在第 38 节。", en: "The bowing is in verse 6, the three days in 17, the weeping in 24, Simeon bound also in 24, and Jacob's refusal in 38." }
+  - q: { zh: "看见口袋里的银子，哥哥们说什么（28 节）？", en: "On seeing the money in the sack, what did the brothers say (verse 28)?" }
     options:
-      - { zh: "他们付的银子仍在口袋里", en: "The silver they had paid was still in their sacks" }
-      - { zh: "约瑟的银杯", en: "Joseph's silver cup" }
-      - { zh: "一封埃及官员的信", en: "A letter from the Egyptian official" }
+      - { zh: "这是神向我们做什么呢", en: "What is this that God has done to us" }
+      - { zh: "这是那地的主赏给我们的", en: "The lord of the land has rewarded us" }
+      - { zh: "这银子正好拿去赎回西缅", en: "This money will ransom Simeon" }
     answer: 0
-    explain: { zh: "见创世记 42:27-28, 35。银杯是第二次回程时的事（44:12）。", en: "See Genesis 42:27-28, 35. The silver cup belongs to the second journey (44:12)." }
+    explain: { zh: "他们就提心吊胆，战战兢兢地彼此说：这是神向我们做什么呢？", en: "Their hearts failed them, and they turned trembling to one another, saying: what is this that God has done to us?" }
 ---
 
-## 梦应验了 | The dreams come true
+## 十个哥哥下埃及（1–8 节） | Ten brothers go down to Egypt (verses 1–8)
 
-饥荒遍及各地，雅各听说埃及有粮，打发十个儿子去籴粮，却不让便雅悯去，“恐怕他遭害”（创 42:4）。“当时治理埃及地的是约瑟……约瑟的哥哥们来了，脸伏于地，向他下拜。”（创 42:6）。二十多年前的梦应验了。“约瑟认得他哥哥们，他们却不认得他。”（创 42:8）。<br>
-Famine spread everywhere. Hearing there was grain in Egypt, Jacob sent ten sons to buy some but kept Benjamin back, lest harm come to him (Genesis 42:4). “Joseph was the governor over the land. It was he who sold to all the people of the land. Joseph’s brothers came, and bowed themselves down to him with their faces to the earth.” (Genesis 42:6). The dream of over twenty years earlier came true. “Joseph recognized his brothers, but they didn’t recognize him.” (Genesis 42:8).
+饥荒到了迦南。雅各对儿子们说，你们为什么彼此观望呢？埃及有粮，你们可以下去籴些来，使我们可以存活（1–2 节）。约瑟的十个哥哥都去了，便雅悯雅各没有打发，怕他遭害（3–4 节）。约瑟没了以后，拉结所生的只剩这一个，父亲的偏爱转到了他身上。当时治理埃及地的是约瑟，粜粮给众民的就是他。哥哥们来了，脸伏于地，向他下拜（6 节）。二十多年前他们说，我们且看他的梦将来怎么样。这时梦就在他们自己身上应验了，他们一点不知道。约瑟认得他们，他们却不认得他（8 节）。<br>
+The famine reached Canaan. Jacob said to his sons: why do you look at one another? There is grain in Egypt; go down and buy for us from there, so that we may live (verses 1–2). Joseph's ten brothers went, and Jacob did not send Benjamin, fearing harm might come to him (verses 3–4). With Joseph gone, this was Rachel's one remaining son, and the father's favoritism had shifted to him. Joseph was the governor over the land, and he it was who sold to all the people. His brothers came and bowed themselves down to him with their faces to the earth (verse 6). More than twenty years earlier they said: we will see what will become of his dreams. Now the dream is fulfilled in their own persons, and they have no idea. Joseph recognized his brothers, and they did not recognize him (verse 8).
 
-“约瑟想起从前所做的那两个梦”（创 42:9），却没有得意，也没有马上相认。他说他们是奸细，把他们关了三天，然后留下一个人，要其余的人带最小的弟弟来证明他们说的是真话。<br>
-“Joseph remembered the dreams which he dreamed about them” (Genesis 42:9), yet he neither gloated nor revealed himself. He accused them of spying, held them for three days, then kept one brother and required the rest to bring their youngest brother to prove their words true.
+## 你们是奸细（9–20 节） | You are spies (verses 9–20)
 
-## 我们实在有罪 | We are certainly guilty
+约瑟想起从前所做的那两个梦，就对他们说，你们是奸细（9 节）。他向他们说些严厉话。他们辩白说，我们都是一个人的儿子，是诚实人，本是弟兄十二人，顶小的现今在父亲那里，有一个没有了（11–13 节）。“有一个没有了”，他们当着约瑟的面这样说。约瑟为什么不马上相认，本课的“难点”有说明。从后面的事看，他是要知道这些哥哥如今是怎样的人，他们怎样待父亲，怎样待拉结所生的另一个儿子。他先说要留下九个，叫一个回去带小兄弟来，把他们都下在监里三天（15–17 节）。到第三天他改了主意，说，我是敬畏神的，你们照我的话行就可以存活，留你们中间的一个人囚在监里，其余的带着粮食回去，救你们家里的饥荒，再把小兄弟带来（18–20 节）。他让他们尝了三天监牢的滋味，那是他自己尝了多年的，又顾念迦南的家人等着粮食。<br>
+Joseph remembered the dreams which he had dreamed about them and said to them: you are spies (verse 9). He spoke roughly with them. They protested: we are all one man's sons; we are true men; we are twelve brothers; the youngest is today with our father, and one is no more (verses 11–13). “One is no more,” they say to Joseph's face. The hard spot in this lesson explains why Joseph did not reveal himself at once. From what follows, he wanted to know what kind of men these brothers now were, how they treated their father, and how they treated the other son Rachel bore. He first said nine would stay while one fetched the youngest, and put them all in custody for three days (verses 15–17). On the third day he changed the terms: I fear God; do this and live; let one of your brothers be bound in your prison, and the rest carry grain for the famine of your houses and bring your youngest brother to me (verses 18–20). He let them taste three days of prison, as he himself had for years, and he also kept in mind the family in Canaan waiting for grain.
 
-哥哥们以为约瑟听不懂希伯来话，就彼此说：“我们在兄弟身上实在有罪。他哀求我们的时候，我们见他心里的愁苦，却不肯听，所以这场苦难临到我们身上。”（创 42:21）。流便说：“我岂不是对你们说过，不可伤害那孩子吗？”（创 42:22）。二十多年来，他们没有忘记坑里那个弟弟的声音。<br>
-Thinking Joseph could not understand Hebrew, the brothers said to one another, “We are certainly guilty concerning our brother, in that we saw the distress of his soul, when he begged us, and we wouldn’t listen. Therefore this distress has come upon us.” (Genesis 42:21). Reuben said, “Didn’t I tell you, saying, ‘Don’t sin against the child,’ and you wouldn’t listen?” (Genesis 42:22). For over twenty years they had not forgotten the voice of their brother in the pit.
+## 我们在兄弟身上实在有罪（21–28 节） | We are guilty concerning our brother (verses 21–28)
 
-约瑟听得懂。他“转身退去，哭了一场，又回来对他们说话，就从他们中间挑出西缅来，在他们眼前把他捆绑”（创 42:24）。他严厉的外表下面，藏着眼泪。<br>
-Joseph understood every word. “He turned himself away from them, and wept. Then he returned to them, and spoke to them, and took Simeon from among them, and bound him before their eyes.” (Genesis 42:24). Behind his stern exterior were tears.
+这时哥哥们彼此说，我们在兄弟身上实在有罪，他哀求我们的时候，我们见他心里的愁苦，却不肯听，所以这场苦难临到我们身上（21 节）。37 章没有记约瑟在坑里说了什么，这里才知道他哀求过。二十多年过去，没有人提起约瑟，他们遇见难处，头一个想到的却是那件事。罪过压在良心上，并没有随着日子过去。流便说，我岂不是对你们说过，不可伤害那孩子吗？只是你们不肯听，所以流他血的罪向我们追讨（22 节）。他们以为约瑟死了。他们用自己的话说，不知道约瑟听得出来，因为中间有传话的（23 节）。约瑟转身退去，哭了一场（24 节）。这是经文头一次记他哭，可见严厉话后面的心。他回来，把西缅从他们中间挑出来，在他们眼前捆绑。又吩咐人把粮食装满他们的器具，把各人的银子归还在各人的口袋里，又给他们路上用的食物（25 节）。路上有一个人打开口袋，看见银子，他们就提心吊胆，战战兢兢地彼此说，这是神向我们做什么呢（28 节）？他们开始在所遇见的事里看见神的手。<br>
+At this the brothers said to one another: we are certainly guilty concerning our brother, in that we saw the distress of his soul when he begged us, and we would not listen; therefore this distress has come upon us (verse 21). Chapter 37 did not record what Joseph said in the pit, and only here do we learn that he pleaded. More than twenty years have passed without anyone mentioning Joseph, and when trouble comes that deed is the first thing they think of. Guilt lies on the conscience and has not faded with time. Reuben said: did I not tell you, do not sin against the child, and you would not listen? Therefore his blood is required (verse 22). They suppose Joseph is dead. They speak in their own tongue, not knowing that Joseph understood, for there was an interpreter between them (verse 23). Joseph turned away from them and wept (verse 24). This is the first time the text records him weeping, and it shows the heart behind the rough words. He came back, took Simeon from among them and bound him before their eyes. He then gave orders to fill their bags with grain, to restore each man's money into his sack, and to give them food for the way (verse 25). On the road one of them opened his sack and saw his money; their hearts failed them and they turned trembling to one another, saying: what is this that God has done to us (verse 28)? They are beginning to see God's hand in what happens to them.
 
-## 这是神向我们做什么呢 | What has God done to us?
+## 雅各的话（29–38 节） | Jacob's words (verses 29–38)
 
-约瑟叫人把他们的银子放回口袋。路上一个人打开口袋看见银子，他们“提心吊胆，战战兢兢地彼此说：‘这是神向我们做什么呢？’”（创 42:28）。他们开始在发生的事里看见神。<br>
-Joseph had their silver returned to their sacks. On the way one of them opened his sack and saw it; “Their hearts failed them, and they turned trembling to one another, saying, ‘What is this that God has done to us?’” (Genesis 42:28). They were beginning to see God in what was happening.
-
-回到家，雅各听说西缅被扣、埃及官员要见便雅悯，说：“你们使我丧失我的儿子：约瑟没有了，西缅也没有了，你们又要将便雅悯带去；这些事都归到我身上了。”（创 42:36）。他以为一切都在跟他作对，其实神正在为全家预备一条活路。<br>
-At home, hearing that Simeon was held and the Egyptian official demanded Benjamin, Jacob said, “You have bereaved me of my children! Joseph is no more, Simeon is no more, and you want to take Benjamin away. All these things are against me.” (Genesis 42:36). He thought everything was against him, while God was preparing a way of life for the whole family.
+他们回到迦南，把经过告诉父亲。倒口袋的时候，各人的银包都在口袋里，他们和父亲看见就都害怕（35 节）。雅各说，你们使我丧失我的儿子，约瑟没有了，西缅也没有了，你们又要将便雅悯带去，这些事都归到我身上了（36 节）。他不知道，他以为失去的儿子正活着，并且正在预备救全家的命。流便拿自己两个儿子的命作保，雅各仍不答应，说，我的儿子不可与你们一同下去，他哥哥死了，只剩下他，他若在路上遭害，那便是你们使我白发苍苍、悲悲惨惨地下阴间去了（37–38 节）。他说“我的儿子”，好像别的都不算。西缅还在埃及的监里。事情僵在这里，要等粮食再吃尽。<br>
+They returned to Canaan and told their father what had happened. As they emptied their sacks, each man's bundle of money was in his sack, and when they and their father saw it they were afraid (verse 35). Jacob said: you have bereaved me of my children; Joseph is no more, Simeon is no more, and you want to take Benjamin away; all these things are against me (verse 36). He does not know that the son he counts as lost is alive and is preparing to save the whole family. Reuben offered the lives of his own two sons as surety, and Jacob still refused: my son shall not go down with you, for his brother is dead and he only is left; if harm happens to him along the way, you will bring down my gray hairs with sorrow to Sheol (verses 37–38). He says “my son,” as though the others did not count. Simeon is still in prison in Egypt. Matters are stuck here until the grain runs out again.
