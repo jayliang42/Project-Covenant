@@ -168,6 +168,40 @@ hard:                         # 难点：读者真会卡住的一处，写出主
 - Do not write sentences whose only job is to point at another lesson. The page lists the earlier and next chapter, the book guide and related lessons by itself. Mention another lesson only when it adds something, using its exact title in “ ” so that it becomes a link.<br>不要写只为了指向另一课的句子。上一章、下一章、导读和相关课程由页面自动列出。只有确实有帮助的时候才提另一课，用“ ”括住它的准确标题，页面会自动变成链接。
 - Quiz: three or four questions, at least one that tests understanding. Wrong options come from the same chapter or from common misreadings. The explanation says why. The page shuffles the options, so the order in the file does not matter.<br>测验三到四题，至少一题考理解。错误选项取自同一章或常见的误读。解释要说明为什么。页面会打乱选项，文件里的顺序无所谓。
 
+<a id="question-types"></a>
+## Question Types | 题型
+
+A quiz question is multiple choice unless it has a `type`. The three other types are answered by tapping, are marked on the device, and come back in the daily review like any other question.<br>
+测验题不写 `type` 就是选择题。另外三种题型都用点选作答，在本机判分，也和别的题一样进入每日复习。
+
+```yaml
+check:
+  - type: order               # 排序：items 按正确的先后写，3 到 5 项；页面会打乱
+    q: { zh: "把这几件事按经文的先后排好。", en: "Put these events in the order the passage gives." }
+    items:
+      - { zh: "……", en: "..." }
+      - { zh: "……", en: "..." }
+      - { zh: "……", en: "..." }
+    explain: { zh: "……", en: "..." }
+  - type: match               # 配对：3 到 4 对；读者给左边每一项选右边的一项
+    q: { zh: "谁说了哪句话？", en: "Who said what?" }
+    pairs:
+      - { left: { zh: "……", en: "..." }, right: { zh: "……", en: "..." } }
+    explain: { zh: "……", en: "..." }
+  - type: cloze               # 填空：从本课的一处经文块里挖掉几个字
+    verse: Mark 10:14         # 那处经文块的 refEn
+    blank: { zh: "小孩子", en: "little children" }   # 挖掉的字，必须是经文块原文里的字
+    options:                  # 两个错误选项
+      - { zh: "……", en: "..." }
+      - { zh: "……", en: "..." }
+    explain: { zh: "……", en: "..." }
+```
+
+- Order: use only an order the passage itself states. Do not ask for an order the reader would have to infer. The reader is right only when every item is in place.<br>排序题只取经文里写明的先后，不考要靠推测的顺序。每一项都排对才算对。
+- Match: keep each right-hand item short, because it is shown in a drop-down list.<br>配对题右边的每一项要短，因为它显示在下拉列表里。
+- Cloze: the scripture block must have its `text`. Take out a word or phrase that carries the point of the verse.<br>填空题指向的经文块必须有 `text`。挖掉的应当是这节经文里要紧的词。
+- `q` may be left out for these three types; the page then shows a standard instruction.<br>这三种题可以不写 `q`，页面会显示一句通用的说明。
+
 <a id="unit-size"></a>
 ## Course Size | 课程的大小
 

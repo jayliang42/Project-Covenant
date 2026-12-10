@@ -4,6 +4,7 @@ import Bi from '../../../components/Bi.astro';
 import T from '../../../components/T.astro';
 import Icon from '../../../components/Icon.astro';
 import { loadTracks, lessonUrl, trackUrl, type TrackNode, type UnitNode } from '../../../lib/content';
+import { prepare, quizHtml } from '../../../lib/quiz';
 
 // One review page per unit that has at least two published lessons. The page is built
 // from the lessons themselves: their summaries, and one quiz question from each.
@@ -46,18 +47,11 @@ const title = `单元回顾：${unit.title.zh}`;
       <section class="checks" data-review-sample="10">
         <h2 class="block-title"><Icon name="quiz" size={18} /><T zh="复习题" en="Review questions" /></h2>
         {questions.map(({ lesson, q }, qi) => (
-          <div class="quiz" data-quiz data-answer={q.answer} data-lesson={lesson.id}>
-            <p class="quiz-q"><span class="quiz-n">{qi + 1}</span><span><Bi text={q.q} /></span></p>
-            <div class="quiz-options">
-              {q.options.map((o, oi) => <button type="button" data-option={oi}><Bi text={o} /></button>)}
-            </div>
-            <p class="quiz-result" data-quiz-result hidden>
-              <strong class="right-msg"><T zh="答对了。" en="Correct." /></strong>
-              <strong class="wrong-msg"><T zh="再想想，正确答案已标出。" en="Not quite. The right answer is marked." /></strong>
-              {q.explain && <> <Bi text={q.explain} /></>}
-              <a class="review-back" href={lessonUrl(lesson)}><T zh="回到这一课" en="Back to this lesson" /></a>
-            </p>
-          </div>
+          <Fragment set:html={quizHtml(prepare(q, lesson.data.scripture), {
+            n: qi + 1,
+            lessonId: lesson.id,
+            after: ` <a class="review-back" href="${lessonUrl(lesson)}"><span data-ui="zh">回到这一课</span><span data-ui="en" lang="en">Back to this lesson</span></a>`,
+          })} />
         ))}
         {questions.length > 10 && <p><button type="button" class="btn" data-review-again><T zh="换一组题" en="Another set" /></button></p>}
       </section>

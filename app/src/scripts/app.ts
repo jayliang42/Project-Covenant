@@ -2,6 +2,7 @@
 // this adds language switching, local progress, quizzes and settings.
 import * as store from './store';
 import type { LangMode, State } from './store';
+import { gradeChoice, gradeMatch, gradeOrder, quizHtml, shuffled, type Question } from '../lib/quiz';
 
 type Text = { zh: string; en?: string };
 interface LessonInfo { id: string; title: Text; summary?: Text; unit: string; minutes: number; url: string }
@@ -342,35 +343,122 @@ function setupLesson() {
 // ---------- quick check ----------
 function setupQuizzes(root: ParentNode = document) {
   $$('[data-quiz]', root).forEach((quiz) => {
-    const answer = Number(quiz.dataset.answer);
-    const options = $$<HTMLButtonElement>('[data-option]', quiz);
-    // Shuffle the display order so the position of the right answer carries no hint.
-    const holder = options[0]?.parentElement;
-    if (holder && options.every((o) => o.parentElement === holder)) {
-      const order = options.slice();
-      for (let i = order.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [order[i], order[j]] = [order[j], order[i]];
+    if (quiz.dataset.ready) return;
+    quiz.dataset.ready = '1';
+    const finish = (right: boolean) => {
+      quiz.classList.add(right ? 'answered-right' : 'answered-wrong');
+      quiz.querySelector('[data-quiz-result]')?.removeAttribute('hidden');
+      // Remember the answer so the question can come back in the daily review.
+      if (quiz.dataset.lesson && quiz.dataset.qi !== undefined && !quiz.dataset.recorded) {
+        quiz.dataset.recorded = '1';
+        store.recordQuiz(quiz.dataset.lesson, Number(quiz.dataset.qi), right);
       }
-      order.forEach((o) => holder.appendChild(o));
-    }
-    options.forEach((opt) =>
-      opt.addEventListener('click', () => {
-        const right = Number(opt.dataset.option) === answer;
-        options.forEach((o) => {
-          o.disabled = true;
-          if (Number(o.dataset.option) === answer) o.classList.add('correct');
-        });
-        if (!right) opt.classList.add('wrong');
-        quiz.classList.add(right ? 'answered-right' : 'answered-wrong');
-        quiz.querySelector('[data-quiz-result]')?.removeAttribute('hidden');
-        // Remember the answer so the question can come back in the daily review.
-        if (quiz.dataset.lesson && quiz.dataset.qi !== undefined && !quiz.dataset.recorded) {
-          quiz.dataset.recorded = '1';
-          store.recordQuiz(quiz.dataset.lesson, Number(quiz.dataset.qi), right);
-        }
-      }),
+    };
+    const type = quiz.dataset.type || 'choice';
+    if (type === 'order') setupOrder(quiz, finish);
+    else if (type === 'match') setupMatch(quiz, finish);
+    else setupChoice(quiz, finish);
+  });
+}
+
+function setupChoice(quiz: HTMLElement, finish: (right: boolean) => void) {
+  const answer = Number(quiz.dataset.answer);
+  const options = $$<HTMLButtonElement>('[data-option]', quiz);
+  // Shuffle the display order so the position of the right answer carries no hint.
+  const holder = options[0]?.parentElement;
+  if (holder && options.every((o) => o.parentElement === holder)) shuffled(options.length).forEach((i) => holder.appendChild(options[i]));
+  options.forEach((opt) =>
+    opt.addEventListener('click', () => {
+      const right = gradeChoice(Number(opt.dataset.option), answer);
+      options.forEach((o) => {
+        o.disabled = true;
+        if (Number(o.dataset.option) === answer) o.classList.add('correct');
+      });
+      if (!right) opt.classList.add('wrong');
+      finish(right);
+    }),
+  );
+}
+
+// Order: the reader taps the items one by one; each tap takes the next number.
+function setupOrder(quiz: HTMLElement, finish: (right: boolean) => void) {
+  const list = quiz.querySelector<HTMLElement>('.quiz-order');
+  if (!list) return;
+  const rows = $$<HTMLLIElement>('li', list);
+  const buttons = rows.map((li) => li.querySelector<HTMLButtonElement>('[data-item]')!);
+  const undo = quiz.querySelector<HTMLButtonElement>('[data-quiz-undo]');
+  shuffled(rows.length).forEach((i) => list.appendChild(rows[i]));
+  const picked: number[] = [];
+  const paint = () => {
+    buttons.forEach((b) => {
+      const at = picked.indexOf(Number(b.dataset.item));
+      b.querySelector('.quiz-pick')!.textContent = at < 0 ? '' : String(at + 1);
+      b.classList.toggle('picked', at >= 0);
+      b.setAttribute('aria-pressed', String(at >= 0));
+    });
+    if (undo) undo.hidden = picked.length === 0;
+  };
+  buttons.forEach((b) =>
+    b.addEventListener('click', () => {
+      const i = Number(b.dataset.item);
+      if (picked.includes(i)) return;
+      picked.push(i);
+      paint();
+      if (picked.length < rows.length) return;
+      const right = gradeOrder(picked, rows.length);
+      buttons.forEach((x) => {
+        const item = Number(x.dataset.item);
+        x.disabled = true;
+        x.classList.add(picked[item] === item ? 'correct' : 'wrong');
+        x.querySelector('.quiz-pick')!.textContent = String(item + 1);
+      });
+      rows.forEach((li) => list.appendChild(li)); // show the right order
+      if (undo) undo.hidden = true;
+      finish(right);
+    }),
+  );
+  undo?.addEventListener('click', () => {
+    picked.pop();
+    paint();
+  });
+  paint();
+}
+
+// Match: one drop-down list for each item on the left.
+function setupMatch(quiz: HTMLElement, finish: (right: boolean) => void) {
+  const selects = $$<HTMLSelectElement>('select[data-left]', quiz);
+  const check = quiz.querySelector<HTMLButtonElement>('[data-quiz-check]');
+  if (!selects.length || !check) return;
+  const lang = () => document.documentElement.dataset.langMode || 'zh';
+  selects.forEach((sel) => {
+    const opts = Array.from(sel.options).slice(1);
+    // Each option carries both languages as "中文 / English"; show the one the reader is using.
+    opts.forEach((o) => {
+      const [zh, en] = (o.textContent || '').split(' / ');
+      o.dataset.zh = zh;
+      o.dataset.en = en || zh;
+    });
+    shuffled(opts.length).forEach((i) => sel.appendChild(opts[i]));
+    sel.addEventListener('change', () => (check.disabled = selects.some((x) => x.value === '')));
+  });
+  const label = () =>
+    selects.forEach((sel) =>
+      Array.from(sel.options)
+        .slice(1)
+        .forEach((o) => (o.textContent = lang() === 'en' ? o.dataset.en! : lang() === 'both' ? `${o.dataset.zh} / ${o.dataset.en}` : o.dataset.zh!)),
     );
+  label();
+  store.subscribe(label);
+  check.addEventListener('click', () => {
+    const chosen = selects.map((x) => Number(x.value));
+    const right = gradeMatch(chosen, selects.length);
+    selects.forEach((sel, i) => {
+      sel.closest('.quiz-pair')?.classList.add(chosen[i] === i ? 'correct' : 'wrong');
+      sel.value = String(i);
+      sel.disabled = true;
+    });
+    check.hidden = true;
+    finish(right);
   });
 }
 
@@ -453,9 +541,12 @@ function setupReviewSample() {
     let n = 0;
     all.forEach((q) => {
       q.hidden = !pick.has(q);
-      q.classList.remove('answered-right', 'answered-wrong');
-      $$<HTMLButtonElement>('[data-option]', q).forEach((o) => { o.disabled = false; o.classList.remove('correct', 'wrong'); });
-      q.querySelector('[data-quiz-result]')?.setAttribute('hidden', '');
+      // Multiple-choice questions start again; an order or match question keeps the answer already given.
+      if (!['order', 'match'].includes(q.dataset.type || '')) {
+        q.classList.remove('answered-right', 'answered-wrong');
+        $$<HTMLButtonElement>('[data-option]', q).forEach((o) => { o.disabled = false; o.classList.remove('correct', 'wrong'); });
+        q.querySelector('[data-quiz-result]')?.setAttribute('hidden', '');
+      }
       if (pick.has(q)) { const num = q.querySelector('.quiz-n'); if (num) num.textContent = String(++n); }
     });
   };
@@ -531,9 +622,8 @@ async function setupDailyReview() {
     card.querySelector('[data-verse-wrong]')?.addEventListener('click', () => grade(false));
   });
 
-  type Q = { q: Text; options: Text[]; answer: number; explain?: Text };
   const tracks = [...new Set(pick.map((k) => trackOf(k)))];
-  const sets = Object.assign({}, ...(await Promise.all(tracks.map((t) => getJson<Record<string, Q[]>>(`data/quiz/${t}.json`))))) as Record<string, Q[]>;
+  const sets = Object.assign({}, ...(await Promise.all(tracks.map((t) => getJson<Record<string, Question[]>>(`data/quiz/${t}.json`))))) as Record<string, Question[]>;
   const all = data.tracks.flatMap((t) => t.lessons);
   const qBox = box.querySelector<HTMLElement>('[data-review-questions]')!;
   let n = 0;
@@ -544,13 +634,12 @@ async function setupDailyReview() {
       const lesson = all.find((l) => l.id === lessonId);
       if (!q || !lesson) return '';
       n += 1;
-      return `<div class="quiz" data-quiz data-answer="${q.answer}" data-lesson="${esc(lessonId)}" data-qi="${esc(idx)}">
-        <p class="quiz-q"><span class="quiz-n">${n}</span><span>${bi(q.q)}</span></p>
-        <div class="quiz-options">${q.options.map((o, i) => `<button type="button" data-option="${i}">${bi(o)}</button>`).join('')}</div>
-        <p class="quiz-result" data-quiz-result hidden>
-          <strong class="right-msg">${ui('答对了。', 'Correct.')}</strong><strong class="wrong-msg">${ui('再想想，正确答案已标出。', 'Not quite. The right answer is marked.')}</strong>
-          ${q.explain ? bi(q.explain) : ''} <a class="review-back" href="${lesson.url}">${ui('回到这一课', 'Back to this lesson')}：${bi(lesson.title)}</a>
-        </p></div>`;
+      return quizHtml(q, {
+        n,
+        lessonId,
+        qi: Number(idx),
+        after: ` <a class="review-back" href="${lesson.url}">${ui('回到这一课', 'Back to this lesson')}：${bi(lesson.title)}</a>`,
+      });
     })
     .join('');
   setupQuizzes(qBox);

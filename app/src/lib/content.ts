@@ -2,6 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import siteContentRaw from '../../../publication/site-content.txt?raw';
 import { LIBRARY_BASE_URL, PASSAGE_URL, TRACK_ORDER } from '../config';
 import { REFERENCE_BY_PATH } from '../data/reference.mjs';
+import { problems as questionProblems } from './quiz';
 
 export type TrackEntry = CollectionEntry<'tracks'>;
 export type LessonEntry = CollectionEntry<'lessons'>;
@@ -54,7 +55,7 @@ export function loadTracks(): Promise<TrackNode[]> {
       else if (!track.data.units.some((u) => u.id === l.data.unit))
         problems.push(`lessons/${l.id}.md has unit "${l.data.unit}", but tracks/${track.id}.yaml has no such unit`);
       for (const [i, q] of l.data.check.entries()) {
-        if (q.answer >= q.options.length) problems.push(`lessons/${l.id}.md check #${i + 1}: answer ${q.answer} is out of range (options start at 0)`);
+        for (const msg of questionProblems(q, l.data.scripture)) problems.push(`lessons/${l.id}.md check #${i + 1}: ${msg}`);
       }
       for (const f of l.data.further) {
         const [file] = f.path.split('#');
