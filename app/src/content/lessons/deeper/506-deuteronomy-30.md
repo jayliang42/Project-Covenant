@@ -3,8 +3,8 @@ title:
   zh: "读申命记 30 章：你要拣选生命"
   en: "Reading Deuteronomy 30: choose life"
 summary:
-  zh: "摩西说，以色列人将来若在被赶散的地方归向神，神必招聚他们回来，并且“将你心里和你后裔心里的污秽除掉，好叫你尽心尽性爱耶和华你的神”。他说这命令不是难行的，不是在天上，也不是在海外，“这话却离你甚近，就在你口中，在你心里”。最后他说：“我今日将生与死、祸与福陈明在你面前，所以你要拣选生命。”"
-  en: "Moses says that if Israel, scattered among the nations, returns to God, God will gather them back and “circumcise your heart, and the heart of your offspring, to love Yahweh your God with all your heart.” This command is not too hard, not in heaven or across the sea: “the word is very near to you, in your mouth and in your heart.” Finally he says, “I have set before you life and death, the blessing and the curse. Therefore choose life.”"
+  zh: "摩西说，百姓被赶散以后若尽心归向耶和华，神必领他们回来，又除掉他们心里的污秽。他把生死祸福摆在面前，叫他们拣选生命。"
+  en: "Moses said that when the people, once scattered, return to Yahweh with all their heart, God will bring them back and circumcise their hearts. He set life and death, blessing and curse before them and told them to choose life."
 unit: read-law
 order: 19
 minutes: 6
@@ -36,49 +36,53 @@ study:
 hard:
   q: { zh: "“拣选生命”是说人得救要靠自己的选择吗？", en: "Does “choose life” mean salvation depends on one's own choice?" }
   a: { zh: "这一章同时说了两件事：人被呼召去拣选、归回（2、19 节）；神应许亲自改变人的心，使他们能爱他（6 节）。耶利米和以西结后来把第 6 节发展为“新约”的应许（耶 31:33；结 36:26）。各神学传统在神的恩典和人的选择之间的关系上看法不同，但都同意：神真实地呼召人回应，人的回应是要紧的，而人能够回应，本身也出于神的恩典。", en: "The chapter says two things together: people are called to choose and return (verses 2, 19), and God promises to change their hearts himself so they can love him (verse 6). Jeremiah and Ezekiel later developed verse 6 into the promise of a new covenant (Jeremiah 31:33; Ezekiel 36:26). Theological traditions differ on how God's grace and human choice relate, and all agree that God really calls people to respond, that the response matters, and that the ability to respond is itself God's gift." }
-reflect:
-  - { zh: "“你要拣选生命。”今天在你面前，有哪一个需要你选择跟随神的决定？", en: "“Choose life.” What choice to follow God is before you today?" }
-  - { zh: "摩西说神的话“离你甚近，就在你口中，在你心里”。你可以怎样让神的话更贴近你的日常生活？", en: "Moses says God's word is in your mouth and in your heart. How could you bring God's word closer to your daily life?" }
 check:
-  - q: { zh: "神应许给以色列人的心做什么？", en: "What did God promise to do to Israel's heart?" }
+  - q: { zh: "百姓被赶散以后若尽心归向耶和华，神必怎样（3 节）？", en: "If the scattered people return to Yahweh with all their heart, what will God do (verse 3)?" }
     options:
-      - { zh: "行割礼，好叫他们尽心尽性爱他", en: "Circumcise it, so they love him with all their heart" }
-      - { zh: "换成石心", en: "Replace it with stone" }
-      - { zh: "什么都不做", en: "Nothing" }
+      - { zh: "怜恤他们，将他们招聚回来", en: "Have compassion and gather them back" }
+      - { zh: "叫他们永远住在万民之中", en: "Leave them among the nations forever" }
+      - { zh: "另选一族人来代替他们", en: "Choose another people in their place" }
     answer: 0
-    explain: { zh: "见申命记 30:6。", en: "See Deuteronomy 30:6." }
-  - q: { zh: "摩西说这命令在哪里？", en: "Where does Moses say the command is?" }
+    explain: { zh: "耶和华你的神必怜恤你，救回你这被掳的子民，从分散你到的万民中将你招聚回来。", en: "Yahweh your God will release you from captivity, have compassion on you, and gather you from all the peoples where he has scattered you." }
+  - q: { zh: "第 6 节应许神要对百姓的心做什么？", en: "What does verse 6 promise God will do to the people's heart?" }
     options:
-      - { zh: "离你甚近，就在你口中，在你心里", en: "Very near you, in your mouth and in your heart" }
-      - { zh: "在天上", en: "In heaven" }
-      - { zh: "在海外", en: "Beyond the sea" }
+      - { zh: "除掉污秽，使他们尽心爱神", en: "Circumcise it, so that they love God with all their heart" }
+      - { zh: "使心刚硬，不能再归向神", en: "Harden it, so that they cannot return" }
+      - { zh: "任凭他们的心随从别神", en: "Leave it to follow other gods" }
     answer: 0
-    explain: { zh: "见申命记 30:14；罗马书 10:8。", en: "See Deuteronomy 30:14; Romans 10:8." }
-  - q: { zh: "摩西最后劝百姓拣选什么？", en: "What did Moses finally urge the people to choose?" }
+    explain: { zh: "耶和华你神必将你心里和你后裔心里的污秽除掉，好叫你尽心尽性爱耶和华你的神，使你可以存活。", en: "Yahweh your God will circumcise your heart and the heart of your offspring, to love Yahweh your God with all your heart and soul, that you may live." }
+  - q: { zh: "摩西说神的话在哪里（14 节）？", en: "Where does Moses say God's word is (verse 14)?" }
     options:
-      - { zh: "生命", en: "Life" }
-      - { zh: "财富", en: "Wealth" }
-      - { zh: "自由", en: "Freedom" }
+      - { zh: "离你甚近，在你口中，在你心里", en: "Very near, in your mouth and in your heart" }
+      - { zh: "在天上，要人上去取下来", en: "In heaven, to be fetched down" }
+      - { zh: "在海外，要人过海取了来", en: "Beyond the sea, to be brought across" }
     answer: 0
-    explain: { zh: "见申命记 30:19。", en: "See Deuteronomy 30:19." }
+    explain: { zh: "这话却离你甚近，就在你口中，在你心里，使你可以遵行。", en: "The word is very near to you, in your mouth and in your heart, that you may do it." }
+  - q: { zh: "摩西把生死祸福摆在百姓面前，劝他们怎样（19 节）？", en: "Having set life and death before the people, what did Moses urge (verse 19)?" }
+    options:
+      - { zh: "拣选生命", en: "Choose life" }
+      - { zh: "随意拣选", en: "Choose as they please" }
+      - { zh: "不必拣选", en: "Make no choice" }
+    answer: 0
+    explain: { zh: "我将生死祸福陈明在你面前，所以你要拣选生命，使你和你的后裔都得存活。", en: "I have set before you life and death, the blessing and the curse; therefore choose life, that you may live, you and your descendants." }
 ---
 
-## 若归向耶和华 | If you return to the Lord
+## 被赶散以后（1–5 节） | After the scattering (verses 1–5)
 
-申命记是摩西在进迦南以前对百姓的讲论。他预先说，百姓若离弃神，就会被分散到万国；可是“你和你的子孙若尽心尽性归向耶和华─你的神，照着我今日一切所吩咐的听从他的话；那时，耶和华─你的神必怜恤你，救回你这被掳的子民”（申 30:2-3）。即使走到最远的地方，回转的门仍然开着。<br>
-Deuteronomy records Moses' addresses to the people before they entered Canaan. He foretells that if they abandon God, they will be scattered among the nations; yet if they “return to Yahweh your God and obey his voice according to all that I command you today, you and your children, with all your heart and with all your soul,” then “Yahweh your God will release you from captivity, have compassion on you” (Deuteronomy 30:2-3). Even from the farthest place, the door to return stays open.
+28 章列出了守约的福和背约的咒诅，咒诅的末了是被赶散到万民中。摩西接着就说，这一切咒诅和祝福都临到你身上，你在耶和华你神追赶你到的万国中必心里追念（1 节）。他说的是“必”。百姓还没有过约旦河，摩西已经讲到他们将来失败、被掳以后的事。这一章是对已经失败的人说的话。那时，你和你的子孙若尽心尽性归向耶和华你的神，听从他的话（2 节），耶和华你的神必怜恤你，救回你这被掳的子民，从分散你到的万民中将你招聚回来（3 节）。就是被赶散到天涯的，耶和华也必从那里将你招聚回来（4 节）。被掳并不是结局。尼希米在被掳之地祷告的时候，引的就是这几节（尼 1:8–9）。<br>
+Chapter 28 set out the blessings for keeping the covenant and the curses for breaking it, and the curses end with being scattered among the nations. Moses goes straight on: when all these things have come on you, the blessing and the curse, and you call them to mind among all the nations where Yahweh your God has driven you (verse 1). He speaks of what will happen. The people have not yet crossed the Jordan, and Moses is already speaking of the time after their failure and exile. This chapter is addressed to people who have already failed. When you return to Yahweh your God and obey his voice, you and your children, with all your heart and with all your soul (verse 2), then Yahweh your God will release you from captivity, have compassion on you, and gather you from all the peoples where he has scattered you (verse 3). Even if your outcasts are in the uttermost parts of the heavens, from there Yahweh your God will gather you (verse 4). Exile is not the end. When Nehemiah prayed in the land of exile, these were the verses he cited (Nehemiah 1:8–9).
 
-## 神必改变人心 | God will change the heart
+## 给心行割礼（6–10 节） | Circumcision of the heart (verses 6–10)
 
-“耶和华─你神必将你心里和你后裔心里的污秽除掉，好叫你尽心尽性爱耶和华─你的神，使你可以存活。”（申 30:6）。这一节的原文直译是神要给你的心“行割礼”，英文 World English Bible 就是这样译的；和合本译作除掉心里的污秽。爱神的心，最终也是神亲自赐下的。先知耶利米和以西结后来也说到神要赐新心（耶 31:33；结 36:26）。<br>
-“Yahweh your God will circumcise your heart, and the heart of your offspring, to love Yahweh your God with all your heart and with all your soul, that you may live” (Deuteronomy 30:6). The World English Bible renders it literally, “circumcise your heart”; the Chinese Union Version translates it as removing the filth from the heart. In the end, the heart that loves God is God's own gift. The prophets Jeremiah and Ezekiel later also speak of God giving a new heart (Jeremiah 31:33; Ezekiel 36:26).
+第 6 节是这一章里最要紧的应许：耶和华你神必将你心里和你后裔心里的污秽除掉，好叫你尽心尽性爱耶和华你的神，使你可以存活。和合本译作“将心里的污秽除掉”，本站所用的英文译本译作给心行割礼。10:16 摩西吩咐百姓说，你们要将心里的污秽除掉，那是命令。这里说神必亲自这样做，这是应许。6:5 的诫命是尽心尽性爱神，百姓做不到，所以有了后来的被掳。这里神应许改变人的心，使人能够爱他。律法所要求的，神自己要在人里面作成。耶利米书 31:33 说神要把律法写在心上，以西结书 36:26 说神要赐一个新心，都是这同一个应许。保罗在罗马书 2:29 说，真割礼是心里的，在乎灵。心改变了，就有听从：你必归回，听从耶和华的话，遵行他的一切诫命（8 节）。耶和华必再喜悦你，降福与你，像从前喜悦你列祖一样（9 节）。<br>
+Verse 6 holds the weightiest promise in the chapter: Yahweh your God will circumcise your heart and the heart of your offspring, to love Yahweh your God with all your heart and with all your soul, that you may live. The Chinese Union Version renders it as removing the defilement of the heart, and the English translation used on this site as circumcising the heart. In 10:16 Moses commanded the people to circumcise the foreskin of their heart, and that was a command. Here it is said that God himself will do it, and this is a promise. The commandment of 6:5 is to love God with all the heart and soul; the people could not do it, and so came the exile. Here God promises to change the heart so that a person is able to love him. What the law requires, God himself will bring about within people. Jeremiah 31:33 says God will write the law on the heart, and Ezekiel 36:26 says God will give a new heart; both are this same promise. Paul says in Romans 2:29 that true circumcision is that of the heart, in the spirit. Where the heart is changed, obedience follows: you shall return and obey Yahweh's voice, and do all his commandments (verse 8). Yahweh will again rejoice over you for good, as he rejoiced over your fathers (verse 9).
 
-## 这话离你甚近 | The word is near you
+## 这话离你甚近（11–14 节） | The word is very near you (verses 11–14)
 
-“我今日所吩咐你的诫命不是你难行的，也不是离你远的；不是在天上……也不是在海外”（申 30:11-13）。“这话却离你甚近，就在你口中，在你心里，使你可以遵行。”（申 30:14）。神的话不是遥不可及的秘密。保罗在罗马书 10 章引用了这段话，说这就是“我们所传信主的道”（罗 10:8）。<br>
-“For this commandment which I command you today is not too hard for you or too distant. It is not in heaven ... Neither is it beyond the sea” (Deuteronomy 30:11-13). The word is near, in your mouth and in your heart, so that you can do it (Deuteronomy 30:14). God's word is no unreachable secret. Paul quotes this passage in Romans 10, saying it is “the word of faith which we preach” (Romans 10:8).
+摩西回到眼前。我今日所吩咐你的诫命不是你难行的，也不是离你远的（11 节）。不是在天上，要人替我们上天取下来。也不是在海外，要人替我们过海取了来（12–13 节）。这话却离你甚近，就在你口中，在你心里，使你可以遵行（14 节）。神的旨意不是藏起来的秘密，不需要特别的人到远处去寻找，他已经清楚地说了，交在百姓手里。问题不在于不知道。保罗在罗马书 10:6–8 引这一段，用在基督身上：不必升到天上去领下基督来，也不必下到阴间去领基督上来，这道离你不远，就是我们所传信主的道。神已经差基督来到人这里。<br>
+Moses returns to the present. This commandment which I command you today is not too hard for you, neither is it far off (verse 11). It is not in heaven, that someone must go up for us and bring it down. Neither is it beyond the sea, that someone must cross the sea for us and bring it (verses 12–13). The word is very near to you, in your mouth and in your heart, that you may do it (verse 14). God's will is no hidden secret that needs a special person to fetch it from afar; he has spoken it plainly and put it in the people's hands. The problem is not ignorance. Paul cites this passage in Romans 10:6–8 and applies it to Christ: there is no need to ascend into heaven to bring Christ down, nor to descend into the abyss to bring Christ up; the word is near you, the word of faith which we preach. God has already sent Christ to where people are.
 
-## 你要拣选生命 | Choose life
+## 拣选生命（15–20 节） | Choose life (verses 15–20)
 
-“看哪，我今日将生与福，死与祸，陈明在你面前。”（申 30:15）。“我今日呼天唤地向你作见证；我将生死祸福陈明在你面前，所以你要拣选生命，使你和你的后裔都得存活；且爱耶和华─你的神，听从他的话，专靠他；因为他是你的生命”（申 30:19-20）。拣选生命，就是爱神、听从神、紧紧跟随神。神自己就是人的生命。<br>
-“Behold, I have set before you today life and prosperity, and death and evil” (Deuteronomy 30:15). “I call heaven and earth to witness against you today that I have set before you life and death, the blessing and the curse. Therefore choose life, that you may live, you and your descendants, to love Yahweh your God, to obey his voice, and to cling to him; for he is your life” (Deuteronomy 30:19-20). To choose life is to love God, obey him, and hold fast to him. God himself is our life.
+全书的讲话到这里收束成一个抉择。看哪，我今日将生与福，死与祸，陈明在你面前（15 节）。若爱耶和华，遵行他的道，就可以存活，人数增多（16 节）。倘若心里偏离，不肯听从，被勾引去敬拜事奉别神，就必要灭亡（17–18 节）。摩西呼天唤地作见证：我将生死祸福陈明在你面前，所以你要拣选生命，使你和你的后裔都得存活（19 节）。他没有装作中立，他劝他们选生命。拣选生命的内容在最后一节：爱耶和华你的神，听从他的话，专靠他，因为他是你的生命（20 节）。生命在于和这位神的关系，守规条而得的报酬算不得这里所说的生命。“拣选生命”是否表示得救靠人自己的选择，本课的“难点”有说明。从本章自己的次序看，第 6 节神应许改变人的心在先，第 19 节的呼召在后，两样都是真的。<br>
+The addresses of the whole book narrow here to a decision. Behold, I have set before you today life and prosperity, and death and evil (verse 15). If you love Yahweh and walk in his ways, you will live and multiply (verse 16). If your heart turns away and you will not hear, and are drawn away to worship other gods and serve them, you will surely perish (verses 17–18). Moses calls heaven and earth to witness: I have set before you life and death, the blessing and the curse; therefore choose life, that you may live, you and your descendants (verse 19). He does not pretend to be neutral; he urges them to choose life. What choosing life consists of is in the last verse: to love Yahweh your God, to obey his voice and to cling to him, for he is your life (verse 20). Life lies in relationship with this God, and a wage earned by keeping rules is not what is meant by life here. The hard spot in this lesson explains whether “choose life” means salvation depends on a person's own choice. By the order of this chapter itself, God's promise to change the heart in verse 6 comes first and the call of verse 19 comes after, and both are true.

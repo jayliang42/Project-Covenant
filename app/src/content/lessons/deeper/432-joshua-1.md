@@ -3,8 +3,8 @@ title:
   zh: "读约书亚记 1 章：你当刚强壮胆，耶和华必与你同在"
   en: "Reading Joshua 1: be strong and courageous, for Yahweh is with you"
 summary:
-  zh: "摩西死了，耶和华对约书亚说：“现在你要起来，和众百姓过这约旦河。”他应许：“我怎样与摩西同在，也必照样与你同在；我必不撇下你，也不丢弃你。”他三次说“你当刚强壮胆”，又吩咐约书亚昼夜思想律法书，谨守遵行。约书亚吩咐百姓预备过河，河东的两个半支派答应一同出征。"
-  en: "Moses is dead, and the Lord tells Joshua, “Now therefore arise, go across this Jordan.” He promises, “As I was with Moses, so I will be with you. I will not fail you nor forsake you.” Three times he says, “Be strong and courageous,” and tells Joshua to meditate on the book of the law day and night and obey it. Joshua orders the people to prepare to cross, and the two and a half tribes east of the Jordan pledge to fight alongside the others."
+  zh: "摩西死了，耶和华叫约书亚起来，领百姓过约旦河。神应许与他同在，三次叫他刚强壮胆，吩咐他昼夜思想律法书。百姓答应听从他。"
+  en: "Moses was dead, and Yahweh told Joshua to arise and lead the people over the Jordan. God promised to be with him, told him three times to be strong and courageous, and commanded him to meditate on the book of the law day and night. The people agreed to obey him."
 unit: read-history
 order: 1
 minutes: 7
@@ -36,59 +36,55 @@ study:
 hard:
   q: { zh: "约书亚记讲以色列人攻取迦南、灭绝当地的居民。这和耶稣“要爱你们的仇敌”怎样协调？", en: "Joshua tells of Israel conquering Canaan and destroying its inhabitants. How does this square with Jesus' command to love enemies?" }
   a: { zh: "这是圣经里最难的问题之一，基督徒有几种回应。一是从神的审判看：创世记 15:16 说神等了四百年，因为“亚摩利人的罪孽还没有满盈”，迦南的宗教包括献孩子（申 12:31）。二是从古代战争文学的写法看：“全然灭绝”可能是当时常用的夸张说法，约书亚记和士师记也记载许多迦南人仍然留在地上。三是从救恩历史看：这是一次特定的事件，没有成为以色列对待外族的常规，新约更明确禁止以暴力推行信仰。喇合一家被救（书 6）也显示，归向神的外族人被接纳。这个问题仍然困难，值得诚实地面对。", en: "This is among the hardest questions in Scripture, and Christians respond in several ways. One looks at divine judgment: Genesis 15:16 says God waited four hundred years because the Amorites' iniquity was not yet complete, and Canaanite religion included child sacrifice (Deuteronomy 12:31). Another looks at ancient war writing: “utterly destroy” may be a common hyperbolic expression of the time, and Joshua and Judges record many Canaanites remaining in the land. A third looks at salvation history: this was a specific event, not a pattern for Israel's treatment of other peoples, and the New Testament plainly forbids spreading faith by violence. Rahab's household being spared (Joshua 6) shows that outsiders who turned to God were received. The question remains hard and deserves to be faced openly." }
-reflect:
-  - { zh: "你现在面对的哪一件事，需要你“刚强壮胆”？知道神与你同在，会怎样改变你面对它的方式？", en: "What are you facing now that calls for you to be strong and courageous? How would knowing God is with you change the way you face it?" }
-  - { zh: "“总要昼夜思想。”你可以在一天当中的什么时候，花几分钟思想一节经文？", en: "“Meditate on it day and night.” At what point in your day could you spend a few minutes thinking over a verse?" }
 check:
-  - q: { zh: "神对约书亚说他会怎样与他同在？", en: "How did God say he would be with Joshua?" }
+  - q: { zh: "摩西死了以后，神对约书亚应许什么（5 节）？", en: "After Moses' death, what did God promise Joshua (verse 5)?" }
     options:
-      - { zh: "我怎样与摩西同在，也必照样与你同在", en: "As I was with Moses, so I will be with you" }
-      - { zh: "只在战争时", en: "Only in battle" }
-      - { zh: "只在圣殿里", en: "Only in the temple" }
+      - { zh: "怎样与摩西同在，也照样与他同在", en: "To be with him as he was with Moses" }
+      - { zh: "叫摩西从死里复活来帮助他", en: "To raise Moses from the dead to help him" }
+      - { zh: "使他不必过河就得着那地", en: "To give him the land without crossing the river" }
     answer: 0
-    explain: { zh: "见约书亚记 1:5。", en: "See Joshua 1:5." }
-  - q: { zh: "神几次对约书亚说“刚强壮胆”？", en: "How many times did God tell Joshua to be strong and courageous?" }
+    explain: { zh: "我怎样与摩西同在，也必照样与你同在；我必不撇下你，也不丢弃你。", en: "As I was with Moses, so I will be with you. I will not fail you nor forsake you." }
+  - q: { zh: "神对约书亚说了几次“你当刚强壮胆”（6、7、9 节）？", en: "How many times did God tell Joshua to be strong and courageous (verses 6, 7, 9)?" }
     options:
       - { zh: "三次", en: "Three times" }
       - { zh: "一次", en: "Once" }
       - { zh: "七次", en: "Seven times" }
     answer: 0
-    explain: { zh: "见约书亚记 1:6, 7, 9。", en: "See Joshua 1:6, 7, 9." }
-  - q: { zh: "百姓对约书亚说什么？", en: "What did the people say to Joshua?" }
+    explain: { zh: "第 6、7、9 节各说一次。一次连着任务，一次连着律法，一次连着神的同在。", en: "Once each in verses 6, 7 and 9: once tied to the task, once to the law, and once to God's presence." }
+  - q: { zh: "神吩咐约书亚怎样对待律法书（8 节）？", en: "What did God command Joshua to do with the book of the law (verse 8)?" }
     options:
-      - { zh: "你所吩咐我们的，我们都必遵行", en: "All that you have commanded us we will do" }
-      - { zh: "我们要回埃及", en: "We will return to Egypt" }
-      - { zh: "我们要另立首领", en: "We will choose another leader" }
+      - { zh: "不离开口，昼夜思想，谨守遵行", en: "Keep it in his mouth, meditate day and night, and do it" }
+      - { zh: "存放在约柜里，打完仗再打开", en: "Store it in the ark until the war was over" }
+      - { zh: "交给祭司去读，自己专心打仗", en: "Leave it to the priests and concentrate on war" }
     answer: 0
-    explain: { zh: "见约书亚记 1:16。", en: "See Joshua 1:16." }
+    explain: { zh: "这律法书不可离开你的口，总要昼夜思想，好使你谨守遵行这书上所写的一切话。", en: "This book of the law shall not depart from your mouth; you shall meditate on it day and night, that you may observe to do all that is written in it." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "耶和华叫约书亚起来过约旦河", en: "Yahweh tells Joshua to arise and cross the Jordan" }
+      - { zh: "耶和华叫他昼夜思想律法书", en: "Yahweh tells him to meditate on the law day and night" }
+      - { zh: "约书亚吩咐官长叫百姓预备食物", en: "Joshua has the officers tell the people to prepare food" }
+      - { zh: "约书亚对河东的两个半支派说话", en: "Joshua speaks to the two and a half tribes east of the river" }
+      - { zh: "百姓答应听从约书亚", en: "The people agree to obey Joshua" }
+    explain: { zh: "叫他起来在第 2 节，律法书在第 8 节，预备食物在 10–11 节，对两个半支派说话在 12–15 节，百姓回答在 16–18 节。", en: "The call to arise is in verse 2, the book of the law in 8, the food in 10–11, the word to the two and a half tribes in 12–15, and the people's answer in 16–18." }
 ---
 
-## 摩西死了 | Moses is dead
+## 摩西死了，你要起来（1–5 节） | Moses is dead; arise (verses 1–5)
 
-摩西死了以后，耶和华对约书亚说：“我的仆人摩西死了。现在你要起来，和众百姓过这约旦河，往我所要赐给以色列人的地去。”（书 1:2）。带领以色列人四十年的摩西不在了。约书亚多年来是摩西的帮手，现在要自己站到前面。领袖会离开，神的应许却继续。<br>
-God spoke to Joshua: “Moses my servant is dead. Now therefore arise, go across this Jordan, you and all these people, to the land which I am giving to them, even to the children of Israel” (Joshua 1:2). Moses, who had led Israel for forty years, was gone. Joshua had served as Moses' assistant for many years; now he had to step forward himself. Leaders pass away, but God's promises continue.
+这卷书的头一句是：耶和华的仆人摩西死了以后（1 节）。四十年来百姓只跟过摩西一个首领，他领他们出埃及，过红海，在西奈山领受律法。如今他死了，百姓还在约旦河东，应许之地一步也没有踏进去。耶和华对摩西的帮手、嫩的儿子约书亚说，我的仆人摩西死了，现在你要起来，和众百姓过这约旦河，往我所要赐给以色列人的地去（2 节）。神的仆人死了，神的应许还在。工作换了人接着做。凡你们脚掌所踏之地，我都照着我所应许摩西的话赐给你们了（3 节）。地是“赐给”的，他们仍要用脚去踏。然后是给约书亚本人的话：你平生的日子，必无一人能在你面前站立得住，我怎样与摩西同在，也必照样与你同在，我必不撇下你，也不丢弃你（5 节）。约书亚接的是摩西的担子，神给他的是曾给摩西的同在。希伯来书 13:5 把“我必不撇下你，也不丢弃你”用在每一个信徒身上。<br>
+The first words of this book are: now after the death of Moses the servant of Yahweh (verse 1). For forty years the people have followed one leader, Moses, who brought them out of Egypt, through the Red Sea, and received the law at Sinai. Now he is dead, the people are still east of the Jordan, and no one has set foot in the promised land. Yahweh spoke to Joshua the son of Nun, Moses' servant: Moses my servant is dead; now therefore arise, go across this Jordan, you and all this people, to the land which I am giving to the children of Israel (verse 2). God's servant has died, and God's promise remains. The work goes on with another man. I have given you every place that the sole of your foot will tread on, as I told Moses (verse 3). The land is “given,” and they must still set their feet on it. Then come words for Joshua himself: no man will be able to stand before you all the days of your life; as I was with Moses, so I will be with you; I will not fail you nor forsake you (verse 5). Joshua takes up Moses' burden, and God gives him the presence he gave Moses. Hebrews 13:5 applies “I will in no way leave you, neither will I in any way forsake you” to every believer.
 
-## 我必不撇下你 | I will not forsake you
+## 刚强壮胆（6–9 节） | Be strong and courageous (verses 6–9)
 
-神对约书亚说：“我怎样与摩西同在，也必照样与你同在；我必不撇下你，也不丢弃你。”（书 1:5）。约书亚接下来的任务很重，神在给他任何计划以前，先应许了自己的同在。这句应许在圣经里一再出现：摩西对约书亚说过（申 31:6），希伯来书也把它应用在所有信徒身上：“我总不撇下你，也不丢弃你。”（来 13:5）。<br>
-God tells Joshua, “As I was with Moses, so I will be with you. I will not fail you nor forsake you” (Joshua 1:5). Joshua's task ahead was heavy, yet before giving him any plan, God promised his presence. This promise comes up again and again in Scripture: Moses spoke it to Joshua (Deuteronomy 31:6), and Hebrews applies it to all believers: “I will in no way leave you, neither will I in any way forsake you” (Hebrews 13:5).
+神对约书亚说了三次“你当刚强壮胆”（6、7、9 节）。一个人要被反复这样吩咐，是因为他有惧怕的理由。前面有约旦河，有坚固的城，身后是一群在旷野里一再埋怨的百姓。三次吩咐各有侧重。头一次连着任务：因为你必使这百姓承受那地为业（6 节）。第二次连着律法：只要刚强，大大壮胆，谨守遵行我仆人摩西所吩咐你的一切律法，不可偏离左右（7 节）。这里说“大大壮胆”，比头一次更重，顺从神的话比打仗更需要胆量。这律法书不可离开你的口，总要昼夜思想，好使你谨守遵行这书上所写的一切话，如此，你的道路就可以亨通，凡事顺利（8 节）。约书亚是军事首领，神给他的头一条吩咐却是读书、思想、遵行，仗怎样打这里没有说。诗篇 1:2 说到昼夜思想耶和华律法的人，用的是同样的话。第三次连着神的同在：你当刚强壮胆，不要惧怕，也不要惊惶，因为你无论往哪里去，耶和华你的神必与你同在（9 节）。刚强的根据在神的应许、神的话和神的同在，约书亚自己的才干这里一句没有提。<br>
+Three times God tells Joshua to be strong and courageous (verses 6, 7, 9). A man needs to be told this repeatedly because he has reasons to be afraid. Ahead lie the Jordan and fortified cities, and behind him is a people who complained again and again in the wilderness. Each of the three has its own stress. The first is tied to the task: for you shall cause this people to inherit the land (verse 6). The second is tied to the law: only be strong and very courageous, to observe to do according to all the law which Moses my servant commanded you; do not turn from it to the right hand or to the left (verse 7). Here it is “very courageous,” heavier than the first time; obeying God's word takes more courage than fighting. This book of the law shall not depart from your mouth, and you shall meditate on it day and night, that you may observe to do according to all that is written in it; for then you shall make your way prosperous and have good success (verse 8). Joshua is a military leader, and the first instruction God gives him is to read, meditate and obey; nothing is said here about how to fight. Psalm 1:2 uses the same language of the one who meditates on Yahweh's law day and night. The third is tied to God's presence: be strong and courageous; do not be afraid, neither be dismayed, for Yahweh your God is with you wherever you go (verse 9). The grounds for strength are God's promise, God's word and God's presence, and nothing here mentions Joshua's own abilities.
 
-## 昼夜思想 | Meditate day and night
+## 约书亚吩咐百姓（10–15 节） | Joshua commands the people (verses 10–15)
 
-神吩咐约书亚：“只要刚强，大大壮胆，谨守遵行我仆人摩西所吩咐你的一切律法，不可偏离左右”（书 1:7），又说：“这律法书不可离开你的口，总要昼夜思想，好使你谨守遵行这书上所写的一切话。如此，你的道路就可以亨通，凡事顺利。”（书 1:8）。约书亚的勇气，要建立在神的话上。这里说的“亨通”，是在遵行神的话中蒙神带领，并不是保证发财或一帆风顺。诗篇第一篇也说，有福的人“昼夜思想”耶和华的律法（诗 1:2）。<br>
-God commands Joshua to be strong and to keep the whole law Moses commanded, without turning “to the right hand or to the left” (Joshua 1:7). He tells him to keep the book of the law on his lips and to meditate on it day and night, so that he may carefully do all that is written in it, “for then you shall make your way prosperous, and then you shall have good success” (Joshua 1:8). Joshua's courage was to rest on God's word. The “success” here means being led by God while obeying his word; it is no promise of wealth or a trouble-free life. Psalm 1 also says the blessed person meditates on Yahweh's law “day and night” (Psalm 1:2).
+“于是”，约书亚听了就行动。他吩咐官长走遍营中，叫百姓预备食物，因为三日之内要过这约旦河，进去得耶和华所赐为业之地（10–11 节）。他对流便人、迦得人和玛拿西半支派的人另有话说。这两个半支派已经在约旦河东得了地（民数记 32 章）。约书亚叫他们追念摩西的吩咐：妻子、孩子和牲畜可以留在河东，一切大能的勇士都要带着兵器在弟兄前面过去，帮助他们，等到弟兄也得了安息，才可以回来（13–15 节）。自己已经得了产业的人，要去为还没有得着的弟兄争战。<br>
+“Then”: Joshua hears and acts. He commanded the officers to pass through the camp and tell the people to prepare food, for within three days they were to pass over this Jordan to go in and possess the land Yahweh was giving them (verses 10–11). To the Reubenites, the Gadites and the half-tribe of Manasseh he had a separate word. These two and a half tribes had already received land east of the Jordan (Numbers 32). Joshua told them to remember what Moses commanded: their wives, little ones and livestock could stay east of the river, and all the mighty men of valor were to cross armed before their brothers and help them, and return only when their brothers too had been given rest (verses 13–15). Those who already have their inheritance are to fight for brothers who do not yet have theirs.
 
-## 不要惧怕 | Do not be afraid
+## 百姓的回答（16–18 节） | The people's answer (verses 16–18)
 
-“我岂没有吩咐你吗？你当刚强壮胆！不要惧怕，也不要惊惶；因为你无论往哪里去，耶和华─你的神必与你同在。”（书 1:9）。神没有说约书亚不会遇到可怕的事；他说的是，无论往哪里去，神都在。勇气的根据，是神的同在，不是自己的能力。<br>
-“Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for Yahweh your God is with you wherever you go” (Joshua 1:9). God did not tell Joshua he would face nothing frightening; he told him that wherever he went, God would be there. Courage rests on God's presence, not on one's own strength.
-
-## 一同过河 | Crossing together
-
-约书亚提醒流便人、迦得人和玛拿西半支派：他们虽然已经在约旦河东得了地，仍要带着兵器“在你们的弟兄前面过去，帮助他们”，直到弟兄们也得着安息（书 1:12-15）。神的百姓是一家，不能只顾自己。他们回答：“你所吩咐我们行的，我们都必行；你所差遣我们去的，我们都必去。”最后还鼓励约书亚：“你只要刚强壮胆！”（书 1:16-18）。领袖需要神的话，也需要百姓的扶持。<br>
-Joshua reminded the Reubenites, the Gadites, and the half-tribe of Manasseh that, although they had already received land east of the Jordan, they must still cross over armed before their brothers and help them until their brothers also had rest (Joshua 1:12-15). God's people are one family and cannot look after themselves alone. They answered, “All that you have commanded us we will do, and wherever you send us we will go,” and they encouraged Joshua in turn: “Only be strong and courageous” (Joshua 1:16-18). A leader needs God's word, and he also needs the support of the people.
-
-## 怎样读约书亚记 | How to read Joshua
-
-约书亚记后面讲到进迦南的争战，许多读者会对其中的暴力感到困惑。<br>
-Later chapters of Joshua tell of the battles for Canaan, and many readers are troubled by the violence in them. This question deserves careful attention; the lesson on war and judgment in the Old Testament introduces several ways of understanding it.
+他们回答约书亚说，你所吩咐我们行的，我们都必行，你所差遣我们去的，我们都必去，我们从前在一切事上怎样听从摩西，现在也必照样听从你（16–17 节）。这话说得好听。他们从前听从摩西其实并不彻底，民数记里记着许多次。他们接着说的一句更要紧：惟愿耶和华你的神与你同在，像与摩西同在一样（17 节）。他们指望首领身上有的，就是神的同在。末了他们把神对约书亚说的话又对他说了一遍：你只要刚强壮胆（18 节）。这一章里约书亚四次听见这句话，三次从神，一次从百姓。这卷书讲攻取迦南的事，其中有令今天读者为难的地方，本课的“难点”有说明。<br>
+They answered Joshua: all that you have commanded us we will do, and wherever you send us we will go; just as we listened to Moses in all things, so will we listen to you (verses 16–17). It sounds well. Their earlier obedience to Moses was in fact far from thorough, as Numbers records many times. What they say next matters more: only may Yahweh your God be with you, as he was with Moses (verse 17). What they look for in a leader is God's presence. At the end they say to Joshua what God said to him: only be strong and courageous (verse 18). In this chapter Joshua hears these words four times, three from God and once from the people. This book tells of the conquest of Canaan, parts of which trouble readers today, and the hard spot in this lesson addresses that.

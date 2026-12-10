@@ -3,8 +3,8 @@ title:
   zh: "读申命记 6 章：以色列啊，你要听"
   en: "Reading Deuteronomy 6: hear, Israel"
 summary:
-  zh: "摩西对将要进迦南的以色列人说：“以色列啊，你要听！耶和华我们神是独一的主。你要尽心、尽性、尽力爱耶和华你的神。”这些话要记在心上，殷勤教训儿女，无论坐在家里、行在路上、躺下、起来，都要谈论。他警告他们进了丰富的地以后，不要忘记领他们出埃及的神；将来儿子问起这些律例，要告诉他们神怎样拯救了他们。"
-  en: "Moses tells Israel, about to enter Canaan, “Hear, Israel: Yahweh is our God. Yahweh is one. You shall love Yahweh your God with all your heart, with all your soul, and with all your might.” These words are to be on their hearts, taught diligently to their children, talked of at home, on the road, lying down and rising up. He warns them not to forget the God who brought them out of Egypt once they enjoy the good land; when their children ask about these laws, they are to tell how God rescued them."
+  zh: "摩西说：以色列啊，你要听，耶和华我们神是独一的主，你要尽心、尽性、尽力爱他。这话要记在心上，教训儿女。进了美地不可忘记耶和华。"
+  en: "Moses said: hear, Israel, Yahweh is our God, Yahweh is one; love him with all your heart, soul and might. These words are to be on the heart and taught to children. In the good land they must not forget Yahweh."
 unit: read-law
 order: 18
 minutes: 6
@@ -43,72 +43,53 @@ study:
 hard:
   q: { zh: "“耶和华我们神是独一的主”和基督教的三位一体矛盾吗？", en: "Does “Yahweh is one” contradict the Christian doctrine of the Trinity?" }
   a: { zh: "基督教承认示玛：只有一位神，这是三位一体教义的出发点。三位一体说的是一位神有父、子、圣灵三个位格，并没有说有三个神。有学者指出，示玛里“独一”的希伯来文（echad）也可用于复合的“一”，像创世记 2:24 夫妻“成为一体”；但这个论证本身不能决定什么。基督徒相信三位一体，是因为新约同时说只有一位神（林前 8:4-6），又把神的名和工作归给父、子、圣灵（太 28:19）。犹太教不接受这个理解，这是两个信仰之间真实的分歧。", en: "Christianity affirms the Shema: there is one God, and this is the starting point of Trinitarian doctrine. The Trinity speaks of one God in three persons, Father, Son, and Holy Spirit, without three gods. Some scholars note that the Hebrew word for “one” (echad) can denote a compound unity, as in husband and wife becoming one flesh (Genesis 2:24), though this argument by itself settles nothing. Christians confess the Trinity because the New Testament both says there is one God (1 Corinthians 8:4-6) and ascribes God's name and work to Father, Son, and Spirit (Matthew 28:19). Judaism does not accept this understanding; it is a real difference between the two faiths." }
-reflect:
-  - { zh: "“坐在家里，行在路上，躺下，起来”，你一天中有哪些时候可以想一想、谈一谈神的话？", en: "“When you sit in your house, and when you walk by the way, and when you lie down, and when you rise up”: at what times in your day could you think or talk about God's words?" }
-  - { zh: "生活顺利、“吃了而且饱足”的时候，你会不会更容易忘记神？可以怎样提醒自己？", en: "When life goes well and you “eat and are full,” are you more likely to forget God? How could you remind yourself?" }
 check:
-  - q: { zh: "示玛的第一句是什么？", en: "What is the first line of the Shema?" }
+  - q: { zh: "摩西说要怎样爱耶和华（5 节）？", en: "How did Moses say Yahweh is to be loved (verse 5)?" }
     options:
-      - { zh: "以色列啊，你要听！耶和华我们神是独一的主", en: "Hear, Israel: the Lord our God, the Lord is one" }
-      - { zh: "你们要圣洁", en: "You shall be holy" }
-      - { zh: "起初神创造天地", en: "In the beginning God created" }
+      - { zh: "尽心、尽性、尽力", en: "With all the heart, soul and might" }
+      - { zh: "在节期的日子里", en: "On the days of the feasts" }
+      - { zh: "在富足的时候", en: "In times of plenty" }
     answer: 0
-    explain: { zh: "见申命记 6:4。", en: "See Deuteronomy 6:4." }
-  - q: { zh: "耶稣怎样称呼申命记 6:5 这条诫命？", en: "How did Jesus describe the command of Deuteronomy 6:5?" }
+    explain: { zh: "你要尽心、尽性、尽力爱耶和华你的神。神只有一位，他要的是整个人。", en: "You shall love Yahweh your God with all your heart, with all your soul and with all your might. There is one God, and he asks for the whole person." }
+  - q: { zh: "父母要在什么时候向儿女谈论神的话（7 节）？", en: "When are parents to talk of God's words with their children (verse 7)?" }
     options:
-      - { zh: "诫命中的第一，且是最大的", en: "The first and greatest commandment" }
-      - { zh: "最小的诫命", en: "The least commandment" }
-      - { zh: "已经过时的诫命", en: "An outdated commandment" }
+      - { zh: "坐在家里、行在路上、躺下、起来", en: "Sitting at home, walking, lying down, rising" }
+      - { zh: "只在每年三次上去守节期的时候", en: "Only at the three yearly feasts" }
+      - { zh: "等儿女长大成人，自己来问以后", en: "Only after the children are grown and ask" }
     answer: 0
-    explain: { zh: "见马太福音 22:37-38。", en: "See Matthew 22:37-38." }
-  - q: { zh: "耶稣在旷野受试探时引用了这一章的哪句话？", en: "Which line of this chapter did Jesus quote in his temptation?" }
+    explain: { zh: "也要殷勤教训你的儿女。无论你坐在家里，行在路上，躺下，起来，都要谈论。", en: "You shall teach them diligently to your children, and talk of them when you sit in your house, walk by the way, lie down and rise up." }
+  - q: { zh: "摩西警告百姓，在什么时候容易忘记耶和华（11–12 节）？", en: "When does Moses warn that the people may forget Yahweh (verses 11–12)?" }
     options:
-      - { zh: "当敬畏耶和华你的神，事奉他", en: "You shall fear the Lord your God and serve him" }
-      - { zh: "要建造房屋", en: "Build houses" }
-      - { zh: "要种葡萄园", en: "Plant vineyards" }
+      - { zh: "吃了而且饱足的时候", en: "When they have eaten and are full" }
+      - { zh: "在旷野等候吗哪的时候", en: "When waiting for manna in the wilderness" }
+      - { zh: "被仇敌围困的时候", en: "When besieged by enemies" }
     answer: 0
-    explain: { zh: "见申命记 6:13, 16；马太福音 4:7, 10。", en: "See Deuteronomy 6:13, 16; Matthew 4:7, 10." }
+    explain: { zh: "你吃了而且饱足，那时你要谨慎，免得你忘记将你从埃及地为奴之家领出来的耶和华。", en: "When you eat and are full, beware lest you forget Yahweh, who brought you out of the land of Egypt, out of the house of bondage." }
+  - q: { zh: "儿子问律例是什么意思，父亲先讲什么（21 节）？", en: "When a son asks what the statutes mean, what does the father tell first (verse 21)?" }
+    options:
+      - { zh: "耶和华怎样领他们出埃及", en: "How Yahweh brought them out of Egypt" }
+      - { zh: "律例一共有多少条", en: "How many statutes there are" }
+      - { zh: "不守律例要受什么刑罚", en: "The penalties for breaking the statutes" }
+    answer: 0
+    explain: { zh: "你就告诉你的儿子说：我们在埃及作过法老的奴仆，耶和华用大能的手将我们从埃及领出来。先有拯救，后有诫命。", en: "You shall tell your son: we were Pharaoh's slaves in Egypt, and Yahweh brought us out of Egypt with a mighty hand. Rescue comes first, and then the commands." }
 ---
 
-## 独一的主 | The one Lord
+## 你要听（1–5 节） | Hear (verses 1–5)
 
-“以色列啊，你要听！耶和华─我们神是独一的主。你要尽心、尽性、尽力爱耶和华─你的神”（申 6:4-5）。<br>
-“Hear, Israel: Yahweh is our God. Yahweh is one. You shall love Yahweh your God with all your heart, with all your soul, and with all your might” (Deuteronomy 6:4-5).
+申命记是摩西在约旦河东对新一代人的讲话。上一代人倒在旷野，这一代将要过河得地。摩西说，这是耶和华吩咐教训你们的诫命、律例、典章，使你们在所要过去得为业的地上遵行，好叫你和你子子孙孙一生敬畏耶和华（1–2 节）。然后是这一句：以色列啊，你要听，耶和华我们神是独一的主（4 节）。这一句与基督教三位一体的信仰是什么关系，本课的“难点”有说明。四围的民各有许多神，以色列只有一位。因为只有一位，下一句才说得通：你要尽心、尽性、尽力爱耶和华你的神（5 节）。神若有许多，人的心就要分给许多。神只有一位，他要的是整个人。这里用的是“爱”字。前面几章讲了十诫，律法要求的遵行，根底上是爱。有人问耶稣诫命中哪一条是第一要紧的，他回答的就是这两节（可 12:29–30）。<br>
+Deuteronomy is Moses' address to a new generation east of the Jordan. The former generation fell in the wilderness, and this one is about to cross over and possess the land. Moses says: these are the commandments, the statutes and the ordinances which Yahweh commanded to teach you, that you might do them in the land that you go over to possess, that you might fear Yahweh your God all the days of your life, you and your son and your son's son (verses 1–2). Then comes this sentence: hear, Israel: Yahweh is our God; Yahweh is one (verse 4). The hard spot in this lesson explains how this sentence relates to the Christian faith in the Trinity. The surrounding peoples each had many gods, and Israel has one. Because there is one, the next sentence follows: you shall love Yahweh your God with all your heart, with all your soul and with all your might (verse 5). If there were many gods, the heart would be divided among many. There is one God, and he asks for the whole person. The word used here is “love.” The preceding chapters set out the Ten Commandments, and at its root the obedience the law requires is love. When Jesus was asked which commandment is the greatest of all, these two verses were his answer (Mark 12:29–30).
 
-犹太人称这段话为“示玛”（Shema），就是“听”的意思。直到今天，守教规的犹太人每天早晚都诵读它。在一个敬拜许多神明的世界里，这句话宣告：只有一位神。<br>
-Jews call this passage the Shema, meaning “hear.” To this day observant Jews recite it every morning and evening. In a world that worshipped many gods, it declares that there is only one God.
+## 记在心上，教训儿女（6–9 节） | On the heart and taught to children (verses 6–9)
 
-耶稣被问到哪一条诫命第一要紧，他就引用了这段话（可 12:28-30）。保罗也说：“我们只有一位神，就是父……并有一位主，就是耶稣基督”（林前 8:6）。<br>
-When Jesus was asked which commandment is the greatest, he quoted these words (Mark 12:28-30). Paul also writes, “to us there is one God, the Father ... and one Lord, Jesus Christ” (1 Corinthians 8:6).
+这话先要到父母自己心里：我今日所吩咐你的话都要记在心上（6 节）。然后才到儿女那里：也要殷勤教训你的儿女，无论你坐在家里，行在路上，躺下，起来，都要谈论（7 节）。四个场合合起来就是一整天的日常。信仰的传递发生在家里，发生在平常的时候，并不限于专门的聚会。又要系在手上为记号，戴在额上为经文，写在房屋的门框上和城门上（8–9 节）。手是做事的，额是思想的，门框是出入的。神的话要管着人所做的、所想的、所出入的。<br>
+These words must first reach the parents' own hearts: these words, which I command you today, shall be on your heart (verse 6). Only then do they reach the children: you shall teach them diligently to your children, and shall talk of them when you sit in your house, when you walk by the way, when you lie down and when you rise up (verse 7). The four settings together make up the whole of an ordinary day. Faith is handed on at home and in ordinary moments, and is not confined to special meetings. They are also to be bound for a sign on the hand, to be as frontlets between the eyes, and to be written on the door posts of the house and on the gates (verses 8–9). The hand acts, the forehead thinks, and the doorway is where one goes out and comes in. God's word is to govern what a person does, thinks and passes through.
 
-## 尽心、尽性、尽力 | With all your heart, soul, and might
+## 吃得饱足的时候（10–19 节） | When you have eaten and are full (verses 10–19)
 
-神要的是整个人的爱，包括心思、生命和力量。这份爱要进入生活的每一部分，不限于聚会的时候。<br>
-God asks for the love of the whole person: mind, life, and strength. This love is meant to reach every part of life, well beyond the hour of worship.
+摩西预先看到一种危险。神要领他们进应许之地，那里有城邑，非你所建造的，有房屋装满美物，非你所装满的，有凿成的水井，非你所凿成的，有葡萄园、橄榄园，非你所栽种的（10–11 节）。四次说“非你所”。那地的一切都是白得的。然后是警告：你吃了而且饱足，那时你要谨慎，免得你忘记将你从埃及地为奴之家领出来的耶和华（11–12 节）。在旷野里他们天天等吗哪，忘不了神。危险在富足的时候，那时人容易以为一切本该如此。摩西吩咐三件事：敬畏耶和华，事奉他，指着他的名起誓（13 节）。又说不可随从四围国民的神（14 节），不可试探耶和华，像在玛撒那样（16 节）。耶稣在旷野受试探，三次回答魔鬼，其中两次引的是这一章的第 13 节和第 16 节，另一次引的是 8:3（太 4:4、7、10）。以色列在旷野失败的地方，耶稣用申命记的话站住了。<br>
+Moses foresees a danger. God will bring them into the promised land, with cities which you did not build, houses full of all good things which you did not fill, cisterns dug out which you did not dig, vineyards and olive trees which you did not plant (verses 10–11). Four times comes “which you did not.” Everything in that land is received as a gift. Then the warning: when you eat and are full, beware lest you forget Yahweh, who brought you out of the land of Egypt, out of the house of bondage (verses 11–12). In the wilderness they waited daily for manna and could not forget God. The danger comes with plenty, when people easily suppose that everything is as it ought to be. Moses commands three things: fear Yahweh, serve him, and swear by his name (verse 13). He adds that they are not to go after the gods of the peoples around them (verse 14), nor to test Yahweh as they did at Massah (verse 16). When Jesus was tempted in the wilderness he answered the devil three times, twice citing verses 13 and 16 of this chapter and once citing 8:3 (Matthew 4:4, 7, 10). Where Israel failed in the wilderness, Jesus stood firm with the words of Deuteronomy.
 
-## 在家里，在路上 | At home and on the road
+## 你的儿子问你（20–25 节） | When your son asks you (verses 20–25)
 
-“我今日所吩咐你的话都要记在心上，也要殷勤教训你的儿女。无论你坐在家里，行在路上，躺下，起来，都要谈论”（申 6:6-7）。神的话先要在父母自己的心里，然后才在日常的生活中传给儿女。<br>
-“These words, which I command you today, shall be on your heart; and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up” (Deuteronomy 6:6-7). God's words are first to be on the parents' own hearts, and then passed to their children in the ordinary course of life.
-
-经文接着说：“也要系在手上为记号，戴在额上为经文；又要写在你房屋的门框上，并你的城门上”（申 6:8-9）。犹太传统按字面实行这些话，就是佩戴经文匣，并在门框上安放经文盒。<br>
-The text goes on: “You shall bind them for a sign on your hand, and they shall be for frontlets between your eyes. You shall write them on the door posts of your house and on your gates” (Deuteronomy 6:8-9). Jewish tradition practises these words literally, with tefillin and the mezuzah on the doorpost.
-
-## 吃饱了，不可忘记 | When you are full, do not forget
-
-摩西提醒百姓，进了应许之地，会住进“非你所建造的”城邑和房屋，吃到“非你所栽种的”葡萄园的果子。“你吃了而且饱足。那时你要谨慎，免得你忘记将你从埃及地、为奴之家领出来的耶和华”（申 6:10-12）。<br>
-Moses warns the people that in the promised land they will live in cities and houses “which you didn’t build,” and eat from vineyards “which you didn’t plant.” “you shall eat and be full; then beware lest you forget Yahweh, who brought you out of the land of Egypt, out of the house of bondage” (Deuteronomy 6:10-12).
-
-缺乏的时候，人容易向神呼求；顺利的时候，人反而容易忘记神。耶稣在旷野受试探时，三次引用申命记，其中一次就是：“当拜主－你的神，单要事奉他”（太 4:10；申 6:13）。<br>
-In want, people easily cry out to God; in plenty, they easily forget him. When Jesus was tempted in the wilderness he quoted Deuteronomy three times, including, “You shall worship the Lord your God, and you shall serve him only” (Matthew 4:10; Deuteronomy 6:13).
-
-## 孩子问起的时候 | When your children ask
-
-日后儿子问起这些法度、律例、典章是什么意思，父母要告诉他：“我们在埃及作过法老的奴仆；耶和华用大能的手将我们从埃及领出来”（申 6:20-21）。<br>
-When a son later asks what the testimonies, statutes, and ordinances mean, “then you shall tell your son,” “We were Pharaoh’s slaves in Egypt. Yahweh brought us out of Egypt with a mighty hand” (Deuteronomy 6:20-21).
-
-回答孩子“为什么要守这些”的时候，先讲的是神的拯救，然后才是命令。神吩咐这些，是“使我们常得好处，蒙他保全我们的生命”（申 6:24）。<br>
-When children ask why we keep these commands, the answer begins with God's rescue, and only then the commands. God gave them “for our good always, that he might preserve us alive” (Deuteronomy 6:24).
-
-“怎样读旧约的叙事和律法”一课讲怎样读律法，“十诫：神给蒙救之民的十句话”一课讲十诫，“在家里一起读经祷告”一课讲怎样在家里谈论神的话，“读申命记 30 章：你要拣选生命”一课接着读申命记。<br>
-The lesson on reading Old Testament narrative and law explains how to read the law, the lesson on the Ten Commandments discusses the ten words, and the lesson on reading and praying together at home discusses talking about God's words at home, and the lesson on Deuteronomy 30 reads on in Deuteronomy.
+摩西设想日后的一个场面。儿子问，耶和华吩咐你们的这些法度、律例、典章是什么意思呢（20 节）？孩子问的是规矩。父亲的回答却是讲一段经历：我们在埃及作过法老的奴仆，耶和华用大能的手将我们从埃及领出来，在我们眼前施行神迹奇事，要领我们进入他向我们列祖起誓应许之地（21–23 节）。先讲神做了什么，然后才讲律例：耶和华又吩咐我们遵行这一切律例，要敬畏他，使我们常得好处（24 节）。这和十诫开头的次序一样，先有拯救，后有诫命。孩子若只学到规矩，没有听过拯救的事，就不明白规矩从何而来。律例是那位救了他们的神赐下的，为的是他们得好处。<br>
+Moses imagines a scene in days to come. A son asks: what do the testimonies, the statutes and the ordinances mean, which Yahweh our God has commanded you (verse 20)? The child asks about rules. The father's answer is an account of what happened: we were Pharaoh's slaves in Egypt, and Yahweh brought us out of Egypt with a mighty hand, showed great and awesome signs and wonders before our eyes, and brought us out to give us the land which he swore to our fathers (verses 21–23). First what God did, and only then the statutes: Yahweh commanded us to do all these statutes, to fear Yahweh our God, for our good always (verse 24). The order is that of the opening of the Ten Commandments: rescue first, and then the commands. A child who learns only the rules and never hears of the rescue will not understand where the rules come from. The statutes were given by the God who saved them, and they were given for their good.

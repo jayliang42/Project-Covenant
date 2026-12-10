@@ -3,8 +3,8 @@ title:
   zh: "读利未记 16 章：赎罪日和两只山羊"
   en: "Reading Leviticus 16: the Day of Atonement and the two goats"
 summary:
-  zh: "亚伦的两个儿子擅自献火死了以后，神吩咐大祭司一年只能一次进入至圣所，就是在赎罪日。大祭司先为自己献赎罪祭，再取两只公山羊：一只献为赎罪祭，把血带进至圣所洒在施恩座上；另一只由大祭司按手承认百姓一切的罪孽，送到旷野去。那一天全民要刻苦己心，什么工都不可做。"
-  en: "After the death of Aaron's two sons who offered unauthorized fire, God tells the high priest he may enter the Most Holy Place only once a year, on the Day of Atonement. He first offers a sin offering for himself, then takes two goats: one is offered as a sin offering, its blood sprinkled on the mercy seat; on the other he lays his hands, confesses all the people's sins, and sends it into the wilderness. On that day all the people humble themselves and do no work."
+  zh: "赎罪日一年一次，大祭司带着血进至圣所，为自己和百姓赎罪。一只公山羊献为赎罪祭，另一只担当百姓的罪孽，被放到旷野去。"
+  en: "Once a year on the Day of Atonement the high priest entered the Most Holy Place with blood to make atonement for himself and the people. One goat was offered as a sin offering, and the other bore all the people's iniquities and was sent into the wilderness."
 unit: read-law
 order: 14
 minutes: 8
@@ -36,54 +36,55 @@ study:
 hard:
   q: { zh: "“归与阿撒泻勒”（8、10 节）是什么意思？", en: "What does “for Azazel” (verses 8, 10) mean?" }
   a: { zh: "“阿撒泻勒”的意思不确定，主要有几种解释：一是“替罪的羊”（离开的山羊），英文 scapegoat 就由此而来；二是旷野里一个地名，指“完全隔绝之地”；三是犹太传统中一个旷野的恶灵的名字，表示罪被送回到它的来处，并不是向它献祭。无论哪种理解，这个仪式的意思都清楚：百姓的罪被完全带走，不再回来。基督徒从中看见基督担当人的罪（赛 53:6；来 13:12）。", en: "The meaning of Azazel is uncertain, with several main explanations: “the goat that departs” (the source of the English “scapegoat”); a place name in the wilderness meaning “utterly cut off”; or, in Jewish tradition, the name of a wilderness demon, signifying sin sent back to its source, without any offering made to it. On any reading the ritual's meaning is clear: the people's sins were carried away completely, never to return. Christians see in it Christ bearing sin (Isaiah 53:6; Hebrews 13:12)." }
-reflect:
-  - { zh: "那只活羊把以色列人的罪“带到无人之地”。想到你的罪已经被基督担当、带走，你有什么感受？", en: "The live goat carried Israel's sins “to a solitary land.” How do you feel knowing that Christ has carried your sins away?" }
-  - { zh: "从前只有大祭司一年一次能进至圣所，现在我们可以“坦然进入”。这会怎样改变你的祷告？", en: "Once only the high priest could enter the Most Holy Place, once a year; now we may enter with “boldness.” How might this change the way you pray?" }
 check:
-  - q: { zh: "大祭司一年可以进至圣所几次？", en: "How often could the high priest enter the Most Holy Place?" }
+  - q: { zh: "亚伦为什么不可随时进幔子内（2 节）？", en: "Why could Aaron not go within the veil at just any time (verse 2)?" }
     options:
-      - { zh: "一次", en: "Once a year" }
-      - { zh: "每天", en: "Daily" }
-      - { zh: "每个安息日", en: "Every Sabbath" }
+      - { zh: "免得他死亡，因神在施恩座上显现", en: "Lest he die, for God appears on the mercy seat" }
+      - { zh: "幔子内地方窄小，容不下人", en: "The space within the veil was too small" }
+      - { zh: "那里是他两个儿子的坟地", en: "His two sons were buried there" }
     answer: 0
-    explain: { zh: "见利未记 16:2, 34。", en: "See Leviticus 16:2, 34." }
-  - q: { zh: "第一只山羊的血洒在哪里？", en: "Where was the blood of the first goat sprinkled?" }
+    explain: { zh: "不可随时进圣所的幔子内，到柜上的施恩座前，免得他死亡，因为我要从云中显现在施恩座上。", en: "Do not come at just any time within the veil before the mercy seat, lest you die, for I will appear in the cloud on the mercy seat." }
+  - q: { zh: "亚伦先为谁献赎罪祭（6 节）？", en: "For whom did Aaron first offer a sin offering (verse 6)?" }
     options:
-      - { zh: "施恩座上", en: "On the mercy seat" }
-      - { zh: "城门上", en: "On the city gate" }
-      - { zh: "百姓身上", en: "On the people" }
+      - { zh: "自己和本家", en: "Himself and his house" }
+      - { zh: "全会众", en: "The whole congregation" }
+      - { zh: "寄居的外人", en: "The strangers among them" }
     answer: 0
-    explain: { zh: "见利未记 16:15。", en: "See Leviticus 16:15." }
-  - q: { zh: "第二只山羊怎样处理？", en: "What was done with the second goat?" }
+    explain: { zh: "亚伦要把赎罪祭的公牛奉上，为自己和本家赎罪。替百姓进去的人自己也是罪人。", en: "Aaron shall offer the bull of the sin offering and make atonement for himself and for his house. The one who goes in for the people is himself a sinner." }
+  - type: order
+    q: { zh: "把赎罪日的事按先后排好。", en: "Put the acts of the Day of Atonement in order." }
+    items:
+      - { zh: "亚伦洗身，穿上细麻布衣服", en: "Aaron bathes and puts on linen garments" }
+      - { zh: "为两只公山羊拈阄", en: "Lots are cast for the two goats" }
+      - { zh: "把公牛的血弹在施恩座前", en: "The bull's blood is sprinkled before the mercy seat" }
+      - { zh: "把公山羊的血带入幔子内", en: "The goat's blood is brought within the veil" }
+      - { zh: "按手在活羊头上，送到旷野", en: "Hands are laid on the live goat and it is sent to the wilderness" }
+    explain: { zh: "穿细麻布衣服在第 4 节，拈阄在第 8 节，公牛的血在第 14 节，公山羊的血在第 15 节，活羊在 21–22 节。", en: "The linen garments are in verse 4, the lots in 8, the bull's blood in 14, the goat's blood in 15, and the live goat in 21–22." }
+  - q: { zh: "那只活着的公山羊担当什么（22 节）？", en: "What did the live goat carry (verse 22)?" }
     options:
-      - { zh: "大祭司按手承认百姓的罪，把它送到旷野去", en: "The high priest confessed the people's sins over it and sent it into the wilderness" }
-      - { zh: "杀了献为燔祭", en: "It was killed as a burnt offering" }
-      - { zh: "留在圣殿里", en: "It was kept in the temple" }
+      - { zh: "百姓一切的罪孽，带到无人之地", en: "All the people's iniquities, to a solitary land" }
+      - { zh: "百姓献给祭司的各样礼物", en: "The people's gifts for the priests" }
+      - { zh: "亚伦脱下来的细麻布衣服", en: "The linen garments Aaron took off" }
     answer: 0
-    explain: { zh: "见利未记 16:21-22。", en: "See Leviticus 16:21-22." }
+    explain: { zh: "要把这羊放在旷野，这羊要担当他们一切的罪孽，带到无人之地。", en: "The goat shall carry all their iniquities on itself to a solitary land, and he shall release the goat in the wilderness." }
 ---
 
-## 不可随时进去 | Not at any time
+## 不可随时进去（1–5 节） | Not at any time (verses 1–5)
 
-利未记 16 章开头说，亚伦的两个儿子因为擅自献凡火而死（利 16:1；10:1-2）。耶和华对摩西说：“要告诉你哥哥亚伦，不可随时进圣所的幔子内、到柜上的施恩座前，免得他死亡，因为我要从云中显现在施恩座上。”（利 16:2）。神住在百姓中间，可是罪人不能随便来到圣洁的神面前。赎罪日就是神所定、让大祭司进入至圣所的那一天。<br>
-Leviticus 16 begins by recalling that two of Aaron's sons died after offering unauthorized fire (Leviticus 16:1; 10:1-2). Yahweh said to Moses, “Tell Aaron your brother not to come at just any time into the Most Holy Place within the veil, before the mercy seat which is on the ark; lest he die; for I will appear in the cloud on the mercy seat” (Leviticus 16:2). God dwelt among his people, yet sinners could not come carelessly before the holy God. The Day of Atonement was the day God appointed for the high priest to enter the Most Holy Place. The book guide to Leviticus introduces the book.
+这一章的背景是一件丧事。亚伦的两个儿子近到耶和华面前死了（1 节），那是 10 章的事，他们献上凡火。耶和华借摩西告诉亚伦，不可随时进圣所的幔子内，到柜上的施恩座前，免得他死亡，因为我要从云中显现在施恩座上（2 节）。神住在百姓中间，这是恩典，也有危险，圣洁的神和有罪的人不能随便相近。这一章规定的就是怎样进去。亚伦进圣所要带一只公牛犊为赎罪祭，一只公绵羊为燔祭（3 节）。他平时穿的是华美的圣衣，这一天要用水洗身，穿上细麻布的内袍、裤子、腰带、冠冕（4 节）。大祭司在这一天穿得朴素。他又要从会众取两只公山羊为赎罪祭，一只公绵羊为燔祭（5 节）。<br>
+The background of this chapter is a death in the family. Aaron's two sons drew near before Yahweh and died (verse 1), the event of chapter 10, when they offered strange fire. Yahweh told Aaron through Moses not to come at just any time into the Most Holy Place within the veil, before the mercy seat which is on the ark, lest he die, for I will appear in the cloud on the mercy seat (verse 2). That God lives among the people is grace, and it carries danger; a holy God and sinful people cannot come near each other casually. This chapter lays down how one may enter. Aaron is to come into the sanctuary with a young bull for a sin offering and a ram for a burnt offering (verse 3). Ordinarily he wore splendid holy garments, and on this day he is to bathe and put on the linen tunic, linen trousers, linen sash and linen turban (verse 4). On this day the high priest is plainly dressed. He is also to take from the congregation two male goats for a sin offering and one ram for a burnt offering (verse 5).
 
-## 先为自己赎罪 | First, atonement for himself
+## 先为自己，再为百姓（6–19 节） | First for himself, then for the people (verses 6–19)
 
-“亚伦要把赎罪祭的公牛奉上，为自己和本家赎罪”（利 16:6）。大祭司自己也是罪人，要先为自己献祭。接着，他“要宰那为百姓作赎罪祭的公山羊，把羊的血带入幔子内，弹在施恩座的上面和前面”（利 16:15）。希伯来书指出，耶稣这位大祭司不同，他“没有犯罪”（来 4:15），不需要先为自己献祭（来 7:27）。<br>
-“Aaron shall offer the bull of the sin offering, which is for himself, and make atonement for himself and for his house” (Leviticus 16:6). The high priest was a sinner too and had to offer sacrifice for himself first. Then he would “kill the goat of the sin offering that is for the people, and bring his blood within the veil, and do with his blood as he did with the blood of the bull, and sprinkle it on the mercy seat and before the mercy seat” (Leviticus 16:15). Hebrews points out that Jesus as high priest is different: he is “without sin” (Hebrews 4:15) and has no need to offer sacrifice first for himself (Hebrews 7:27).
+亚伦要先把赎罪祭的公牛奉上，为自己和本家赎罪（6 节）。替百姓进去的人自己也是罪人。希伯来书 7:27 说，这是地上的大祭司与基督不同的地方。两只公山羊安置在会幕门口，为它们拈阄，一阄归与耶和华，一阄归与阿撒泻勒（7–8 节）。“阿撒泻勒”是什么意思，本课的“难点”有说明。亚伦宰了公牛，拿香炉盛满火炭，带着香进入幔子内，使香的烟云遮掩施恩座，免得他死亡（12–13 节）。然后取公牛的血，用指头弹在施恩座的东面和前面七次（14 节）。随后宰那为百姓作赎罪祭的公山羊，把羊的血带入幔子内，照样弹在施恩座的上面和前面（15 节）。这样，他因以色列人诸般的污秽、过犯，就是他们一切的罪愆，在圣所行赎罪之礼（16 节）。他进去的时候，会幕里不可有人（17 节）。赎罪的事由一个人独自去办。出来以后，他把血抹在坛上四角，又弹血七次，洁净了坛（18–19 节）。百姓的罪玷污了神住的地方，要用血洁净。<br>
+Aaron is first to offer the bull of the sin offering and make atonement for himself and for his house (verse 6). The one who goes in for the people is himself a sinner. Hebrews 7:27 says this is where earthly high priests differ from Christ. The two goats are set at the door of the Tent of Meeting and lots are cast for them, one lot for Yahweh and the other for the scapegoat (verses 7–8). The hard spot in this lesson explains what the word behind “scapegoat” means. Aaron kills the bull, takes a censer full of coals of fire, and brings incense within the veil, so that the cloud of the incense covers the mercy seat and he does not die (verses 12–13). Then he takes some of the bull's blood and sprinkles it with his finger on the mercy seat on the east, and before the mercy seat seven times (verse 14). Next he kills the goat of the sin offering that is for the people, brings its blood within the veil, and sprinkles it in the same way on the mercy seat and before it (verse 15). In this way he makes atonement for the Holy Place because of the uncleanness of the children of Israel and because of their transgressions, even all their sins (verse 16). No one is to be in the Tent of Meeting when he goes in (verse 17). The work of atonement is carried out by one man alone. When he comes out he puts blood on the horns of the altar and sprinkles blood seven times, cleansing the altar (verses 18–19). The people's sin has defiled the place where God dwells, and blood must cleanse it.
 
-## 两只山羊 | The two goats
+## 放到旷野的羊（20–28 节） | The goat sent into the wilderness (verses 20–28)
 
-亚伦要“为那两只羊拈阄，一阄归与耶和华，一阄归与阿撒泻勒”（利 16:8）。一只被宰作赎罪祭，它的血带进至圣所；另一只活着，大祭司“两手按在羊头上，承认以色列人诸般的罪孽过犯……把这罪都归在羊的头上”，然后把它送到旷野，“这羊要担当他们一切的罪孽，带到无人之地”（利 16:21-22）。“阿撒泻勒”这个词的意思，学者有不同看法：有人认为是“被送走的羊”，也有人认为是旷野的一个地名或一个邪灵的名字。两只羊合在一起，表达了赎罪的两面：罪的代价被付上，罪也被带走。诗篇说：“东离西有多远，他叫我们的过犯离我们也有多远！”（诗 103:12）。<br>
-Aaron was to “cast lots for the two goats: one lot for Yahweh, and the other lot for the scapegoat” (Leviticus 16:8). One goat was killed as a sin offering, and its blood was brought into the Most Holy Place; the other was kept alive, and the high priest would “lay both his hands on the head of the live goat, and confess over him all the iniquities of the children of Israel,” then send it into the wilderness: “The goat shall carry all their iniquities on himself to a solitary land” (Leviticus 16:21-22). Scholars differ on the meaning of the Hebrew word Azazel, rendered “scapegoat” here: some take it to mean “the goat that goes away,” others a place in the wilderness or the name of an evil spirit. Together the two goats express two sides of atonement: the price of sin is paid, and sin is carried away. A psalm says, “As far as the east is from the west, so far has he removed our transgressions from us” (Psalm 103:12).
+献完了赎罪祭，亚伦把那只活着的公山羊奉上。他两手按在羊头上，承认以色列人诸般的罪孽、过犯，就是他们一切的罪愆，把这罪都归在羊的头上，借着所派之人的手，送到旷野去（21 节）。这羊要担当他们一切的罪孽，带到无人之地（22 节）。两只羊合起来讲一件事的两面。头一只流血，罪的代价付了。第二只把罪带走，罪离开了百姓。诗篇 103:12 说，东离西有多远，他叫我们的过犯离我们也有多远。此后亚伦脱下细麻布衣服，洗身，穿上平时的衣服，献上燔祭（23–24 节）。作赎罪祭的公牛和公山羊要搬到营外焚烧（27 节）。希伯来书 13:11–12 提到这一节，说耶稣也在城门外受苦。<br>
+When the sin offerings are finished, Aaron presents the live goat. He lays both his hands on its head and confesses over it all the iniquities of the children of Israel and all their transgressions, even all their sins, putting them on the head of the goat, and sends it away into the wilderness by the hand of a man who is ready (verse 21). The goat carries all their iniquities on itself to a solitary land (verse 22). The two goats together present two sides of one thing. The first sheds its blood, and the price of sin is paid. The second carries sin off, and sin is removed from the people. Psalm 103:12 says that as far as the east is from the west, so far has he removed our transgressions from us. Afterward Aaron takes off the linen garments, bathes, puts on his usual garments and offers the burnt offerings (verses 23–24). The bull and the goat of the sin offering are carried outside the camp and burned (verse 27). Hebrews 13:11–12 refers to this verse and says Jesus also suffered outside the gate.
 
-## 使你们洁净 | To make you clean
+## 永远的定例（29–34 节） | A statute forever (verses 29–34)
 
-“每逢七月初十日，你们要刻苦己心……因在这日要为你们赎罪，使你们洁净。你们要在耶和华面前得以洁净，脱尽一切的罪愆。”（利 16:29-30）。这一天，所有人都要停下工作，刻苦己心，连寄居的外人也一样。可是赎罪日每年都要重复：“要一年一次为他们赎罪”（利 16:34）。<br>
-“in the seventh month, on the tenth day of the month, you shall afflict your souls ... for on this day shall atonement be made for you, to cleanse you. You shall be clean from all your sins before Yahweh” (Leviticus 16:29-30). On this day everyone was to stop work and humble themselves, including foreigners living among them. Yet the Day of Atonement had to be repeated every year: “to make atonement for the children of Israel once in the year because of all their sins” (Leviticus 16:34).
-
-## 一次永远的赎罪 | Atonement once for all
-
-希伯来书说，基督“作了将来美事的大祭司……并且不用山羊和牛犊的血，乃用自己的血，只一次进入圣所，成了永远赎罪的事。”（来 9:11-12）。他所进的，“乃是进了天堂，如今为我们显在神面前”（来 9:24）。所以，“弟兄们，我们既因耶稣的血得以坦然进入至圣所，是借着他给我们开了一条又新又活的路，从幔子经过，这幔子就是他的身体。”（来 10:19-20）。施洗约翰看见耶稣，说：“看哪，神的羔羊，除去（或译：背负）世人罪孽的！”（约 1:29）。<br>
-Hebrews says that Christ came “as a high priest of the coming good things” and, through his own blood, “entered in once for all into the Holy Place, having obtained eternal redemption” (Hebrews 9:11-12). He entered “into heaven itself, now to appear in the presence of God for us” (Hebrews 9:24). So, “Having therefore, brothers, boldness to enter into the holy place by the blood of Jesus, by the way which he dedicated for us, a new and living way, through the veil, that is to say, his flesh” (Hebrews 10:19-20). John the Baptist saw Jesus and said, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29).
+每逢七月初十日，百姓要刻苦己心，无论是本地人还是寄居的外人，什么工都不可做，因在这日要为你们赎罪，使你们洁净，你们要在耶和华面前得以洁净，脱尽一切的罪愆（29–30 节）。赎罪的事全是祭司做的，百姓所做的是停工和刻苦己心。他们得洁净不靠自己出力。这日要守为圣安息日（31 节）。这礼一年一次，年年都要行（34 节）。希伯来书 9 到 10 章就从这“一年一次”讲起，说年年重复，可见罪并没有除尽，那祭物是叫人每年想起罪来。基督用自己的血只一次进入圣所，成了永远赎罪的事（来 9:12）。旧约的赎罪日是影儿，指着后来真实的那一次。<br>
+On the tenth day of the seventh month the people are to afflict their souls and do no kind of work, whether native-born or a stranger living among them, for on this day atonement is made for you, to cleanse you; you shall be clean from all your sins before Yahweh (verses 29–30). The work of atonement is done entirely by the priest, and what the people do is stop work and afflict their souls. Their cleansing does not come by their own effort. The day is to be a Sabbath of solemn rest (verse 31). The rite takes place once in the year, every year (verse 34). Hebrews 9 and 10 start from this “once in the year” and say that the yearly repetition shows sin was not finally removed, and that those sacrifices brought a yearly reminder of sins. Christ entered once for all into the Holy Place through his own blood, having obtained eternal redemption (Hebrews 9:12). The Old Testament Day of Atonement is a shadow pointing to the real one that came later.

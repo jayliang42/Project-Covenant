@@ -3,8 +3,8 @@ title:
   zh: "读出埃及记 20 章：西奈山上的十诫"
   en: "Reading Exodus 20: the Ten Commandments at Sinai"
 summary:
-  zh: "在西奈山，神说：“我是耶和华你的神，曾将你从埃及地为奴之家领出来。”然后颁布十诫：除我以外不可有别的神，不可为自己雕刻偶像，不可妄称耶和华的名，当记念安息日，当孝敬父母，不可杀人，不可奸淫，不可偷盗，不可作假见证，不可贪恋。百姓看见雷轰闪电，就远远站着，求摩西替他们和神说话。"
-  en: "At Sinai God says, “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage.” Then he gives the Ten Commandments: no other gods, no carved idols, not misusing the Lord's name, remembering the Sabbath, honouring father and mother, no murder, no adultery, no stealing, no false witness, no coveting. Seeing the thunder and lightning, the people stand far off and ask Moses to speak to them in God's place."
+  zh: "神在西奈山颁布十诫。他先说自己是领百姓出埃及为奴之家的神，然后吩咐。前面的诫命关乎神，后面的关乎人。百姓惧怕，求摩西替他们听神的话。"
+  en: "At Mount Sinai God gave the Ten Commandments. He first said that he is the God who brought the people out of the house of bondage in Egypt, and then he commanded. The first commandments concern God and the later ones concern people. The people were afraid and asked Moses to hear God's words for them."
 unit: read-law
 order: 12
 minutes: 7
@@ -36,49 +36,58 @@ study:
 hard:
   q: { zh: "基督徒还要守十诫吗？安息日应当是星期六还是星期日？", en: "Should Christians keep the Ten Commandments? Is the Sabbath Saturday or Sunday?" }
   a: { zh: "各传统都认为十诫的道德教导对基督徒仍然有效，耶稣和保罗都引用过（太 19:18-19；罗 13:9）。安息日的问题看法不同：多数教会在星期日聚会，纪念基督的复活，认为“主日”承接了安息的原则；安息日会等群体坚持在第七日守安息；也有人认为在基督里每一天都属主，安息的原则在于在基督里得安息（来 4:9-10）。保罗劝信徒在这样的事上不要彼此论断（罗 14:5-6；西 2:16）。", en: "All traditions hold that the moral teaching of the Ten Commandments still applies to Christians; Jesus and Paul both cite them (Matthew 19:18-19; Romans 13:9). The Sabbath is viewed differently: most churches gather on Sunday to mark Christ's resurrection, seeing the Lord's Day as carrying forward the principle of rest; Seventh-day Adventists and others keep the seventh day; some hold that in Christ every day belongs to the Lord and the principle of rest is fulfilled in rest in Christ (Hebrews 4:9-10). Paul urges believers not to judge one another in such matters (Romans 14:5-6; Colossians 2:16)." }
-reflect:
-  - { zh: "十诫以“我曾将你从为奴之家领出来”开头。想到神先救了你，你怎样看待他的诫命？", en: "The Ten Commandments begin with “I brought you out of the house of bondage.” Knowing God rescued you first, how do you see his commands?" }
-  - { zh: "十条诫命中，哪一条是你现在最需要神帮助你遵守的？", en: "Which of the ten commandments do you most need God's help to keep right now?" }
 check:
-  - q: { zh: "十诫之前，神先说了什么？", en: "What did God say before giving the commandments?" }
+  - q: { zh: "神颁布十诫，头一句话说的是什么（2 节）？", en: "What does God say first when giving the Ten Commandments (verse 2)?" }
     options:
-      - { zh: "我是耶和华你的神，曾将你从埃及地为奴之家领出来", en: "I am the Lord your God, who brought you out of Egypt, out of slavery" }
-      - { zh: "你们要守这些诫命才能得救", en: "Keep these to be saved" }
-      - { zh: "我要审判你们", en: "I will judge you" }
+      - { zh: "他是领他们出埃及为奴之家的神", en: "He is the God who brought them out of the house of bondage" }
+      - { zh: "他们若守诫命，他就拯救他们", en: "If they keep the commandments he will save them" }
+      - { zh: "他们比别的民族更圣洁更良善", en: "They are holier and better than other peoples" }
     answer: 0
-    explain: { zh: "见出埃及记 20:2。", en: "See Exodus 20:2." }
-  - q: { zh: "哪一条诫命附有“使你的日子在地上得以长久”的应许？", en: "Which commandment carries the promise that your days may be long in the land?" }
+    explain: { zh: "我是耶和华你的神，曾将你从埃及地为奴之家领出来。先有拯救，后有诫命。", en: "I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage. Rescue comes first, and then the commands." }
+  - q: { zh: "把四条诫命和所护卫的东西配起来（13–16 节）。", en: "Match four commandments with what each protects (verses 13–16)." }
+    type: match
+    pairs:
+      - left: { zh: "不可杀人", en: "You shall not murder" }
+        right: { zh: "性命", en: "Life" }
+      - left: { zh: "不可奸淫", en: "You shall not commit adultery" }
+        right: { zh: "婚姻", en: "Marriage" }
+      - left: { zh: "不可偷盗", en: "You shall not steal" }
+        right: { zh: "财物", en: "Property" }
+      - left: { zh: "不可作假见证", en: "You shall not give false testimony" }
+        right: { zh: "名誉", en: "Reputation" }
+    explain: { zh: "这四条分别护卫人的性命、婚姻、财物和名誉。耶稣在马太福音 5 章讲解其中两条，一直讲到人的心里。", en: "These four guard a person's life, marriage, property and reputation. In Matthew 5 Jesus expounds two of them and carries them into the heart." }
+  - q: { zh: "第十条诫命和前面几条有什么不同（17 节）？", en: "How does the tenth commandment differ from those before it (verse 17)?" }
     options:
-      - { zh: "当孝敬父母", en: "Honour your father and mother" }
-      - { zh: "不可杀人", en: "You shall not murder" }
-      - { zh: "不可偷盗", en: "You shall not steal" }
+      - { zh: "它管的是心里的贪恋", en: "It governs coveting in the heart" }
+      - { zh: "它只对作祭司的人说", en: "It is addressed only to priests" }
+      - { zh: "它带着长寿的应许", en: "It carries a promise of long life" }
     answer: 0
-    explain: { zh: "保罗称它为“第一条带应许的诫命”。见出埃及记 20:12；以弗所书 6:2。", en: "Paul calls it the first commandment with a promise. See Exodus 20:12; Ephesians 6:2." }
-  - q: { zh: "百姓看见雷轰闪电以后，对摩西说什么？", en: "What did the people say to Moses after the thunder and lightning?" }
+    explain: { zh: "不可贪恋人的房屋，也不可贪恋人的妻子并他一切所有的。贪恋是心里的事，神要的顺从一直到人的心里。", en: "You shall not covet your neighbor's house, nor his wife, nor anything that is his. Coveting is a matter of the heart, and the obedience God wants reaches that far." }
+  - q: { zh: "百姓听见神的声音以后，向摩西求什么（19 节）？", en: "After hearing God's voice, what did the people ask of Moses (verse 19)?" }
     options:
-      - { zh: "求你和我们说话……不要神和我们说话，恐怕我们死亡", en: "You speak with us … don't let God speak with us, lest we die" }
-      - { zh: "我们要上山", en: "We will go up the mountain" }
-      - { zh: "我们不怕", en: "We are not afraid" }
+      - { zh: "由摩西和他们说话，不要神说", en: "That Moses speak to them, and not God" }
+      - { zh: "带他们一同上山去到神面前", en: "To take them up the mountain to God" }
+      - { zh: "把十条诫命减去其中的几条", en: "To reduce the number of commandments" }
     answer: 0
-    explain: { zh: "见出埃及记 20:19。", en: "See Exodus 20:19." }
+    explain: { zh: "求你和我们说话，我们必听；不要神和我们说话，恐怕我们死亡。他们需要一位站在中间的人。", en: "Speak with us yourself, and we will listen; do not let God speak with us, lest we die. They need someone to stand between." }
 ---
 
-## 先拯救，后吩咐 | Rescue first, then commands
+## 先有拯救，后有诫命（1–2 节） | Rescue first, then commands (verses 1–2)
 
-神吩咐这一切的话说：“我是耶和华─你的神，曾将你从埃及地为奴之家领出来。”（出 20:1-2）。十诫的第一句话是神做过的事，然后才是人要做的事。以色列人守诫命，是为了回应救他们的神，并不是为了换取拯救。<br>
-God spoke all these words, saying, “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage.” (Exodus 20:1-2). The first words of the Ten Commandments describe what God has done; only after that come the things people are to do. Israel kept the commandments in response to the God who had rescued them, and not in order to earn rescue.
+神吩咐这一切的话，头一句不是命令：我是耶和华你的神，曾将你从埃及地为奴之家领出来（2 节）。十诫是对已经得救的人说的。神没有在埃及对为奴的百姓说，你们守了这些我就救你们。他先救了他们，领他们过了红海，在旷野养活他们，到了西奈山才说，你们是我的百姓，当这样生活。诫命是得救之人的生活样式，守诫命是对拯救的回应。基督徒与十诫的关系，本课的“难点”有说明。<br>
+God spoke all these words, and the first sentence gives no command: I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage (verse 2). The Ten Commandments are spoken to people already rescued. God did not say to the enslaved people in Egypt: keep these and I will save you. He saved them first, brought them through the Red Sea, fed them in the wilderness, and only at Sinai said: you are my people, and this is how you are to live. The commandments describe the life of the rescued, and keeping them is a response to rescue. The hard spot in this lesson explains how Christians relate to the Ten Commandments.
 
-## 人和神的关系 | Our relationship with God
+## 关乎神的诫命（3–11 节） | Commandments concerning God (verses 3–11)
 
-前面几条诫命说到人和神的关系：“除了我以外，你不可有别的神。”（出 20:3）；不可为自己雕刻偶像跪拜（出 20:4-5）；“不可妄称耶和华─你神的名”（出 20:7）；“当记念安息日，守为圣日。”（出 20:8）。第 5 节说神“追讨他的罪，自父及子，直到三四代”，同时说“爱我、守我诫命的，我必向他们发慈爱，直到千代”（出 20:5-6）。这句话不容易理解，许多解经者认为它描写罪的影响会在家族中延续，并且指的是继续“恨我的”人；以西结书也说：“儿子必不担当父亲的罪孽”（结 18:20）。慈爱的“千代”远远多过“三四代”。<br>
-The first commandments concern our relationship with God: “You shall have no other gods before me” (Exodus 20:3); do not make idols and bow to them (Exodus 20:4-5); “You shall not misuse the name of Yahweh your God” (Exodus 20:7); “Remember the Sabbath day, to keep it holy” (Exodus 20:8). Verse 5 speaks of “visiting the iniquity of the fathers on the children, on the third and on the fourth generation of those who hate me,” and verse 6 of “showing loving kindness to thousands of those who love me and keep my commandments” (Exodus 20:5-6). This is not an easy saying; many interpreters see it as describing how sin's effects carry on in families, among those who go on hating God. Ezekiel also says, “The son shall not bear the iniquity of the father” (Ezekiel 18:20). Steadfast love to thousands far outweighs three or four generations.
+除了我以外，你不可有别的神（3 节）。这一条管的是人敬拜谁。不可为自己雕刻偶像，不可跪拜那些像，因为耶和华是忌邪的神（4–5 节）。这一条管的是怎样敬拜，神不让人照自己的想象给他造形像。这里说到恨他的，罪要追讨到三四代，爱他、守他诫命的，他必向他们发慈爱直到千代（5–6 节）。千代和三四代相比，慈爱远过于追讨。不可妄称耶和华你神的名（7 节）。神把自己的名告诉了百姓，他们就不可轻慢地用它，拿它起假誓，或挂着他的名行恶。当记念安息日，守为圣日，六日要劳碌做你一切的工，第七日是向耶和华当守的安息日，你和你的儿女、仆婢、牲畜，并寄居的客旅，无论何工都不可做（8–10 节）。歇息的人里包括仆婢和寄居的，连牲畜也在内。理由是神六日造天地海和其中的万物，第七日便安息（11 节）。申命记 5:15 重述这条诫命的时候加了另一个理由：你也要记念你在埃及地作过奴仆。<br>
+You shall have no other gods before me (verse 3). This one governs whom people worship. You shall not make for yourselves an idol, nor bow down to them, for Yahweh is a jealous God (verses 4–5). This one governs how to worship; God does not let people make an image of him after their own imagining. Here it is said that for those who hate him iniquity is visited to the third and fourth generation, and that he shows loving kindness to thousands of those who love him and keep his commandments (verses 5–6). Set beside three or four generations, thousands shows mercy far exceeding the visiting of sin. You shall not misuse the name of Yahweh your God (verse 7). God has told the people his name, and they must not use it lightly, swear falsely by it, or do evil under it. Remember the Sabbath day, to keep it holy; you shall labor six days and do all your work, and the seventh day is a Sabbath to Yahweh your God, in which no work is to be done by you, your son, your daughter, your male or female servant, your livestock or the stranger within your gates (verses 8–10). Those who rest include servants and foreigners, and even the livestock. The reason is that in six days Yahweh made heaven and earth, the sea and all that is in them, and rested the seventh day (verse 11). When Deuteronomy 5:15 restates this commandment it adds another reason: remember that you were a servant in the land of Egypt.
 
-## 人和人的关系 | Our relationships with one another
+## 关乎人的诫命（12–17 节） | Commandments concerning people (verses 12–17)
 
-后面几条说到人和人的关系：“当孝敬父母”（出 20:12），“不可杀人。”“不可奸淫。”“不可偷盗。”“不可作假见证陷害人。”（出 20:13-16），最后是“不可贪恋人的房屋”以及他一切所有的（出 20:17）。前九条大多关乎行为，第十条却关乎人心里的欲望。耶稣把律法总结为爱神和爱人如己（太 22:37-40）。<br>
-The later commandments concern our relationships with one another: “Honor your father and your mother” (Exodus 20:12); “You shall not murder,” “You shall not commit adultery,” “You shall not steal,” “You shall not give false testimony against your neighbor” (Exodus 20:13-16); and finally, “You shall not covet your neighbor’s house,” nor anything that belongs to your neighbor (Exodus 20:17). Most of the commandments concern actions, while the last concerns desires within the heart. Jesus summed up the law as loving God and loving your neighbor as yourself (Matthew 22:37-40).
+当孝敬父母，使你的日子在耶和华你神所赐你的地上得以长久（12 节）。这是头一条带应许的诫命，以弗所书 6:2 这样说。它排在关乎人的诫命之首，人最先学习敬重权柄、领受恩情的地方是家。接着四条都很短：不可杀人，不可奸淫，不可偷盗，不可作假见证陷害人（13–16 节）。它们分别护卫人的性命、婚姻、财物和名誉。耶稣在马太福音 5 章讲解其中两条，说向弟兄动怒、心里动淫念也在其内。最后一条与前面不同：不可贪恋人的房屋，也不可贪恋人的妻子、仆婢、牛驴，并他一切所有的（17 节）。贪恋是心里的事，没有法庭能查。十诫以这一条结束，可见神要的顺从一直到人的心里。保罗在罗马书 7:7 说，非因律法说不可起贪心，我就不知何为贪心。耶稣把全部诫命归为两条，爱神和爱人如己（太 22:37–40）。<br>
+Honor your father and your mother, that your days may be long in the land which Yahweh your God gives you (verse 12). This is the first commandment with a promise, as Ephesians 6:2 says. It stands first among the commandments concerning people; the home is where a person first learns to respect authority and to receive kindness. The next four are very short: you shall not murder, you shall not commit adultery, you shall not steal, you shall not give false testimony against your neighbor (verses 13–16). They guard a person's life, marriage, property and reputation. In Matthew 5 Jesus expounds two of them and says that anger at a brother and lust in the heart fall within them. The last differs from those before: you shall not covet your neighbor's house, nor his wife, his servants, his ox, his donkey, or anything that is your neighbor's (verse 17). Coveting is a matter of the heart, and no court can examine it. The Ten Commandments end with this one, which shows that the obedience God wants reaches into the heart. Paul says in Romans 7:7 that he would not have known coveting unless the law had said, you shall not covet. Jesus sums up all the commandments in two, love for God and love for one's neighbor as oneself (Matthew 22:37–40).
 
-## 挨近幽暗之中 | Into the thick darkness
+## 百姓远远地站立（18–26 节） | The people stand far off (verses 18–26)
 
-“众百姓见雷轰、闪电、角声、山上冒烟，就都发颤，远远地站立”，他们求摩西替他们和神说话（出 20:18-19）。摩西说：“不要惧怕；因为神降临是要试验你们，叫你们时常敬畏他，不致犯罪。”（出 20:20）。“于是百姓远远地站立；摩西就挨近神所在的幽暗之中。”（出 20:21）。新约说，信徒今天可以借着耶稣坦然来到神面前（来 4:16）。<br>
-“All the people perceived the thunderings, the lightnings, the sound of the trumpet, and the mountain smoking. When the people saw it, they trembled, and stayed at a distance,” and they asked Moses to speak to them in God's place (Exodus 20:18-19). Moses said, “Don’t be afraid, for God has come to test you, and that his fear may be before you, that you won’t sin” (Exodus 20:20). “The people stayed at a distance, and Moses came near to the thick darkness where God was” (Exodus 20:21). The New Testament says that believers today may come boldly before God through Jesus (Hebrews 4:16).
+众百姓见雷轰、闪电、角声、山上冒烟，就都发颤，远远地站立，对摩西说，求你和我们说话，我们必听，不要神和我们说话，恐怕我们死亡（18–19 节）。他们亲耳听见神的声音，头一个反应是受不了。摩西说，不要惧怕，因为神降临是要试验你们，叫你们时常敬畏他，不致犯罪（20 节）。他叫他们不要惧怕，又叫他们敬畏，前一种怕叫人逃开，后一种叫人不敢犯罪。百姓远远地站立，摩西就挨近神所在的幽暗之中（21 节）。他们需要一位站在中间的人。希伯来书 12:18–24 拿这一幕和新约对比，说信徒来到的是锡安山，那里有新约的中保耶稣。章末神吩咐为他筑土坛，在上面献祭，又说，凡记下我名的地方，我必到那里赐福给你（24 节）。律法颁布以后紧接着讲祭坛。神知道百姓守不全诫命，预先设了赎罪的路。<br>
+All the people perceived the thunderings, the lightnings, the sound of the trumpet and the mountain smoking; they trembled and stayed at a distance, and said to Moses: speak with us yourself, and we will listen; do not let God speak with us, lest we die (verses 18–19). They have heard God's voice with their own ears, and their first reaction is that they cannot bear it. Moses said: do not be afraid, for God has come to test you, and that his fear may be before you, that you will not sin (verse 20). He tells them not to be afraid and also to fear: the first kind of fear makes people run away, and the second keeps them from sinning. The people stayed at a distance, and Moses came near to the thick darkness where God was (verse 21). They need someone to stand between. Hebrews 12:18–24 contrasts this scene with the new covenant and says believers have come to Mount Zion, where Jesus is the mediator of a new covenant. At the end of the chapter God commands an altar of earth to be made for him and sacrifices offered on it, and says: in every place where I record my name I will come to you and I will bless you (verse 24). Right after the law is given comes the altar. God knows the people will not keep the commandments fully and has provided beforehand a way of atonement.

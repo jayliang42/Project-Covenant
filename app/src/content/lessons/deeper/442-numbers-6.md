@@ -3,8 +3,8 @@ title:
   zh: "读民数记 6 章：拿细耳人的愿和亚伦的祝福"
   en: "Reading Numbers 6: the Nazirite vow and Aaron's blessing"
 summary:
-  zh: "民数记 6 章讲拿细耳人的愿：一个人可以自愿在一段时间里分别出来归给耶和华，期间不喝酒、不剃头、不挨近死尸。章末是神吩咐亚伦为以色列人祝福的话：“愿耶和华赐福给你，保护你。愿耶和华使他的脸光照你，赐恩给你。愿耶和华向你仰脸，赐你平安。”"
-  en: "Numbers 6 describes the Nazirite vow: anyone could voluntarily set themselves apart to the Lord for a time, abstaining from wine, leaving their hair uncut, and avoiding contact with the dead. The chapter ends with the blessing God gives Aaron for Israel: “Yahweh bless you, and keep you. Yahweh make his face to shine on you, and be gracious to you. Yahweh lift up his face toward you, and give you peace.”"
+  zh: "无论男女都可以许拿细耳人的愿，在离俗的日子不喝酒，不剃头，不挨近死尸，归耶和华为圣。章末是祭司的祝福：愿耶和华赐福给你，保护你，赐你平安。"
+  en: "Any man or woman could make the vow of a Nazirite, and during the days of separation drink no wine, cut no hair, go near no dead body, and be holy to Yahweh. The chapter ends with the priestly blessing: Yahweh bless you and keep you and give you peace."
 unit: read-law
 order: 16
 minutes: 7
@@ -36,54 +36,53 @@ study:
 hard:
   q: { zh: "参孙、撒母耳、施洗约翰都被认为是拿细耳人。他们和这里的规定有什么不同？", en: "Samson, Samuel, and John the Baptist are thought of as Nazirites. How do they differ from the rules here?" }
   a: { zh: "民数记 6 章讲的是自愿、有期限的愿。参孙（士 13:5）和撒母耳（撒上 1:11）是从出生就被分别出来的终身拿细耳人，是父母或神的安排。施洗约翰“淡酒浓酒都不喝”（路 1:15），常被认为属于同类。参孙的故事尤其显出反差：他是拿细耳人，却挨近死狮、参加酒宴，最后被剃了头。保罗在新约里也许过类似的愿（徒 18:18；21:23-26）。", en: "Numbers 6 describes a voluntary vow for a set time. Samson (Judges 13:5) and Samuel (1 Samuel 1:11) were lifelong Nazirites set apart from birth by God or their parents. John the Baptist, who drank no wine or strong drink (Luke 1:15), is often seen as similar. Samson's story shows a sharp contrast: a Nazirite who touched a dead lion, held a drinking feast, and finally had his hair cut. Paul too made a similar vow in the New Testament (Acts 18:18; 21:23-26)." }
-reflect:
-  - { zh: "试着用民数记 6:24-26 为一位家人或朋友祷告，把他的名字放进去。", en: "Try praying Numbers 6:24-26 for a family member or friend, putting their name into it." }
-  - { zh: "拿细耳人用看得见的方式表明自己“归耶和华”。你的生活里，有哪些方式可以表明你属于神？", en: "Nazirites showed in visible ways that they were set apart to Yahweh. In your life, what are some ways you can show that you belong to God?" }
 check:
-  - q: { zh: "拿细耳人许愿期间不可做什么？", en: "What must a Nazirite avoid during the vow?" }
+  - q: { zh: "谁可以许拿细耳人的愿（2 节）？", en: "Who could make the vow of a Nazirite (verse 2)?" }
     options:
-      - { zh: "喝酒、剃头、挨近死尸", en: "Drinking wine, cutting hair, touching the dead" }
-      - { zh: "吃肉、说话、工作", en: "Eating meat, speaking, working" }
-      - { zh: "结婚、旅行、经商", en: "Marrying, travelling, trading" }
+      - { zh: "无论男女", en: "Either man or woman" }
+      - { zh: "只有祭司", en: "Priests only" }
+      - { zh: "只有长子", en: "Firstborn sons only" }
     answer: 0
-    explain: { zh: "见民数记 6:3-6。", en: "See Numbers 6:3-6." }
-  - q: { zh: "谁受命用这段话为以色列人祝福？", en: "Who was commanded to bless Israel with these words?" }
+    explain: { zh: "无论男女许了特别的愿，就是拿细耳人的愿，要离俗归耶和华。这是自愿的。", en: "When either man or woman makes a special vow, the vow of a Nazirite, to separate himself to Yahweh. It was voluntary." }
+  - q: { zh: "下面哪一样不在拿细耳人离俗的规矩里（3–7 节）？", en: "Which of these is not among the Nazirite rules of separation (verses 3–7)?" }
     options:
-      - { zh: "亚伦和他的儿子", en: "Aaron and his sons" }
-      - { zh: "摩西", en: "Moses" }
-      - { zh: "约书亚", en: "Joshua" }
+      - { zh: "不可与人说话", en: "Not speaking with anyone" }
+      - { zh: "不可喝清酒浓酒", en: "No wine or strong drink" }
+      - { zh: "不可挨近死尸", en: "Not going near a dead body" }
     answer: 0
-    explain: { zh: "见民数记 6:23。", en: "See Numbers 6:23." }
-  - q: { zh: "祝福的最后一句是什么？", en: "What is the last line of the blessing?" }
+    explain: { zh: "离俗的记号有三样：远离酒和葡萄树上结的，不剃头，不挨近死尸。经文没有禁止他与人说话。", en: "The separation had three marks: no wine or anything from the grapevine, no razor on the head, and no going near a dead body. The text does not forbid speaking with people." }
+  - q: { zh: "拿细耳人满了离俗的日子，仍要献什么（14、16 节）？", en: "When the days of separation were fulfilled, what did the Nazirite still offer (verses 14, 16)?" }
     options:
-      - { zh: "愿耶和华向你仰脸，赐你平安", en: "The Lord lift up his face toward you and give you peace" }
-      - { zh: "愿你富足", en: "May you be rich" }
-      - { zh: "愿你长寿", en: "May you live long" }
+      - { zh: "赎罪祭", en: "A sin offering" }
+      - { zh: "十分之一", en: "A tithe" }
+      - { zh: "初熟的果子", en: "First fruits" }
     answer: 0
-    explain: { zh: "见民数记 6:26。", en: "See Numbers 6:26." }
+    explain: { zh: "他要奉上燔祭、赎罪祭和平安祭。守了严格的愿，他仍是需要赎罪的人。", en: "He offers a burnt offering, a sin offering and peace offerings. After keeping a strict vow he is still a person who needs atonement." }
+  - q: { zh: "祭司祝福的时候，赐福的是谁（27 节）？", en: "When the priests pronounce the blessing, who is it that blesses (verse 27)?" }
+    options:
+      - { zh: "耶和华自己", en: "Yahweh himself" }
+      - { zh: "亚伦和他儿子", en: "Aaron and his sons" }
+      - { zh: "拿细耳人", en: "The Nazirites" }
+    answer: 0
+    explain: { zh: "他们要如此奉我的名为以色列人祝福，我也要赐福给他们。祭司开口，赐福的是耶和华。", en: "So they shall put my name on the children of Israel, and I will bless them. The priests speak, and Yahweh is the one who blesses." }
 ---
 
-## 离俗归耶和华 | Separated to Yahweh
+## 许愿离俗（1–8 节） | The vow of separation (verses 1–8)
 
-“你晓谕以色列人说：无论男女许了特别的愿，就是拿细耳人的愿（拿细耳就是归主的意思；下同），要离俗归耶和华。”（民 6:2）。这个愿通常是一段时间的，并不限于祭司或利未人，普通的男人和女人都可以许。许愿的人要“远离清酒浓酒”，“不可用剃头刀剃头”，也不可挨近死尸（民 6:3-7）。这些外在的记号，表明这个人在这段日子里特别属于神。<br>
-“When either man or woman shall make a special vow, the vow of a Nazirite, to separate himself to Yahweh” (Numbers 6:2). This vow was usually for a set period and was open to ordinary men and women, not limited to priests or Levites. The one making it was to “separate himself from wine and strong drink,” and “no razor shall come on his head,” and he was to avoid contact with the dead (Numbers 6:3-7). These outward signs showed that during this time the person belonged to God in a special way. The book guide to Numbers introduces the book.
+以色列人里，祭司是世袭的，只有亚伦的子孙可以作。这一章开了另一条路：无论男女，许了特别的愿，就是拿细耳人的愿，要离俗归耶和华（2 节）。“无论男女”，任何支派的人，只要愿意，都可以在一段日子里把自己分别出来归给神。这是自愿的，没有人被要求这样做。离俗的记号有三样。第一，远离清酒浓酒，连醋、葡萄汁、鲜葡萄、干葡萄都不吃，凡葡萄树上结的，自核至皮所做的物，都不可吃（3–4 节）。第二，不可用剃头刀剃头，要由发绺长长了（5 节）。第三，不可挨近死尸，就是父母或弟兄姊妹死了，也不可因他们使自己不洁净，因为那离俗归神的凭据是在他头上（6–7 节）。这三样本身并不是罪，喝酒和为亲人料理丧事在平时都是正当的。许愿的人为着归神，把正当的东西也放下一段日子。大祭司有相近的规矩，他不可为父母沾染自己（利 21:11），祭司进会幕以前不可喝酒（利 10:9）。普通人许了这愿，在离俗的日子里就照着这样的标准生活。第 8 节作了总结：在他一切离俗的日子是归耶和华为圣。<br>
+In Israel the priesthood was hereditary and open only to the sons of Aaron. This chapter opens another way: when either man or woman makes a special vow, the vow of a Nazirite, to separate himself to Yahweh (verse 2). “Either man or woman”: a person of any tribe who was willing could for a period set himself apart to God. This was voluntary, and no one was required to do it. The separation had three marks. First, he separates himself from wine and strong drink, takes no vinegar, grape juice, fresh grapes or dried, and eats nothing made of the grapevine, from the seeds even to the skins (verses 3–4). Second, no razor comes on his head, and he lets the locks of his hair grow long (verse 5). Third, he does not go near a dead body, and does not make himself unclean even for his father, mother, brother or sister when they die, because his separation to God is on his head (verses 6–7). None of the three is sinful in itself; drinking wine and attending to a relative's burial are ordinarily proper. The one who vows lays aside even proper things for a time for the sake of belonging to God. The high priest had similar rules: he was not to defile himself for his father or mother (Leviticus 21:11), and priests were not to drink wine before entering the Tent of Meeting (Leviticus 10:9). An ordinary person who made this vow lived by such a standard during the days of separation. Verse 8 sums up: all the days of his separation he is holy to Yahweh.
 
-## 圣经里的拿细耳人 | Nazirites in the Bible
+## 意外沾染了（9–12 节） | Accidental defilement (verses 9–12)
 
-参孙的母亲得到应许：“这孩子一出胎就归神作拿细耳人”（士 13:5）。撒母耳的母亲哈拿也许愿，不用剃头刀剃他的头（撒上 1:11）。施洗约翰“淡酒浓酒都不喝”（路 1:15）。新约里，保罗“因为许过愿，就在坚革哩剪了头发”（徒 18:18），许多解经者认为这和拿细耳人的愿有关。参孙虽然是拿细耳人，生活却常常违背这个愿，提醒我们外在的记号要配上内心的忠心。<br>
-Samson's mother was promised, “the child shall be a Nazirite to God from the womb” (Judges 13:5). Hannah, Samuel's mother, vowed that no razor would touch his head (1 Samuel 1:11). John the Baptist “will drink no wine nor strong drink” (Luke 1:15). In the New Testament, Paul “shaved his head in Cenchreae, for he had a vow” (Acts 18:18), which many interpreters connect with the Nazirite vow. Though Samson was a Nazirite, his life often broke that vow, a reminder that outward signs must go with inward faithfulness.
+律法想到了意外。若在他旁边忽然有人死了，以致沾染了他离俗的头，他要在第七日剃头，第八日带两只斑鸠或两只雏鸽到祭司那里，献为赎罪祭和燔祭，又要牵一只一岁的公羊羔来作赎愆祭，然后另选离俗的日子，先前的日子要归徒然（9–12 节）。这不是他的过错，可是沾染了就是沾染了，要重新开始。圣洁的事不看人的用意怎样好，这一条叫人知道归神是郑重的。同时律法也给了重新开始的路。<br>
+The law anticipates accidents. If anyone dies very suddenly beside him and he defiles the head of his separation, he is to shave his head on the seventh day, on the eighth day bring two turtledoves or two young pigeons to the priest as a sin offering and a burnt offering, bring a male lamb a year old for a trespass offering, and then separate to Yahweh the days of his separation anew; the former days are void (verses 9–12). It was no fault of his, and yet defilement is defilement, and he must begin again. Holiness does not turn on how good a person's intentions were, and this rule teaches that belonging to God is a serious matter. At the same time the law provides a way to start over.
 
-## 你们要这样为以色列人祝福 | This is how you shall bless
+## 满了日子（13–21 节） | When the days are fulfilled (verses 13–21)
 
-神对摩西说：“你告诉亚伦和他儿子说：你们要这样为以色列人祝福，说：”（民 6:23）。祝福的话是神亲自给的，祭司只是传达。“愿耶和华赐福给你，保护你。愿耶和华使他的脸光照你，赐恩给你。愿耶和华向你仰脸，赐你平安。”（民 6:24-26）。许多学者指出，在希伯来文里，这三句一句比一句长，好像祝福一层一层地加增。<br>
-God told Moses, “Speak to Aaron and to his sons, saying, ‘This is how you shall bless the children of Israel.’” (Numbers 6:23). The words of blessing came from God himself; the priests only passed them on. “Yahweh bless you, and keep you. Yahweh make his face to shine on you, and be gracious to you. Yahweh lift up his face toward you, and give you peace” (Numbers 6:24-26). Many scholars note that in Hebrew each of the three lines is longer than the one before, as if the blessing grows layer by layer.
+拿细耳人满了离俗的日子，要到会幕门口，奉上燔祭、赎罪祭、平安祭，又有无酵饼和同献的素祭、奠祭（13–15 节）。守了这样严格的愿，末了仍要献赎罪祭。他并不因为守了愿就成了不需要赎罪的人。他要在会幕门口剃离俗的头，把头发放在平安祭下的火上（18 节）。那头发是他归神的记号，最后也献给神。此后他可以喝酒（20 节）。这愿有起头，有结束。参孙、撒母耳和施洗约翰是不是拿细耳人，本课的“难点”有说明。<br>
+When the days of his separation are fulfilled, the Nazirite comes to the door of the Tent of Meeting and offers a burnt offering, a sin offering and peace offerings, with unleavened bread and their meal and drink offerings (verses 13–15). After keeping so strict a vow he must still offer a sin offering at the end. Keeping the vow does not make him a person who needs no atonement. He shaves the head of his separation at the door of the Tent of Meeting and puts the hair on the fire under the sacrifice of peace offerings (verse 18). The hair was the sign of his belonging to God, and in the end it too is given to God. After that he may drink wine (verse 20). The vow has a beginning and an end. The hard spot in this lesson explains whether Samson, Samuel and John the Baptizer were Nazirites.
 
-## 神的脸光照你 | God's face shining on you
+## 祭司的祝福（22–27 节） | The priestly blessing (verses 22–27)
 
-在圣经里，神“转脸”或“掩面”常常表示他的不悦，神“使脸光照”表示他的恩待和同在。诗篇常常回响这个祝福：“愿神怜悯我们，赐福与我们，用脸光照我们”（诗 67:1）。祝福的最后是“平安”，希伯来文是 shalom，意思包括身心、关系和生活各方面的完整和美好。<br>
-In Scripture, God hiding his face often signals displeasure, while God making his face shine signals his favor and presence. The Psalms often echo this blessing: “May God be merciful to us, bless us, and cause his face to shine on us” (Psalm 67:1). The blessing ends with “peace,” the Hebrew word shalom, which includes wholeness and well-being in body and mind, relationships, and every part of life.
-
-## 我也要赐福给他们 | I will bless them
-
-“他们要如此奉我的名为以色列人祝福；我也要赐福给他们。”（民 6:27）。祝福的源头是神。今天许多教会在聚会结束时用这段话或保罗的祝福祝福会众：“愿主耶稣基督的恩惠、神的慈爱、圣灵的感动常与你们众人同在！”（林后 13:14）。<br>
-“So they shall put my name on the children of Israel; and I will bless them” (Numbers 6:27). God is the source of blessing. Many churches today end their gatherings with these words or with Paul's blessing: “The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all” (2 Corinthians 13:14).
+章末是一段不同的话。耶和华叫亚伦和他儿子这样为以色列人祝福：愿耶和华赐福给你，保护你。愿耶和华使他的脸光照你，赐恩给你。愿耶和华向你仰脸，赐你平安（24–26 节）。三句话每一句都以“耶和华”开头。赐福和保护，光照和恩典，仰脸和平安。“脸光照你”“向你仰脸”说的是神悦纳人，转过脸来看顾人，与掩面不顾相反。上文讲少数人自愿许的特别的愿，这里的福是给全体百姓的，并不限于拿细耳人。最后一节说明这福从哪里来：他们要如此奉我的名为以色列人祝福，我也要赐福给他们（27 节）。祭司开口祝福，赐福的是耶和华自己。诗篇 67:1 把这祝福化成了祷告，愿神怜悯我们，赐福与我们，用脸光照我们。<br>
+The chapter closes with something different. Yahweh told Aaron and his sons to bless the children of Israel in this way: Yahweh bless you and keep you. Yahweh make his face to shine on you and be gracious to you. Yahweh lift up his face toward you and give you peace (verses 24–26). Each of the three sentences begins with “Yahweh.” Blessing and keeping; shining and grace; the lifted face and peace. “Make his face to shine on you” and “lift up his face toward you” speak of God's favor, of God turning his face to look after a person, the opposite of hiding his face. The earlier verses concerned a special vow taken voluntarily by a few, and this blessing is for all the people and is not limited to Nazirites. The last verse says where the blessing comes from: so they shall put my name on the children of Israel, and I will bless them (verse 27). The priests speak the blessing, and the one who blesses is Yahweh himself. Psalm 67:1 turns this blessing into a prayer: may God be merciful to us, bless us, and cause his face to shine on us.

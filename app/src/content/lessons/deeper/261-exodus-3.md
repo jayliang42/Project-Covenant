@@ -3,8 +3,8 @@ title:
   zh: "读出埃及记 3 章：烧着的荆棘和“我是自有永有的”"
   en: "Reading Exodus 3: the burning bush and “I AM WHO I AM”"
 summary:
-  zh: "摩西在米甸放羊四十年，到了何烈山，看见荆棘被火烧着却没有烧毁。神从荆棘里呼叫他，说：“我的百姓在埃及所受的困苦，我实在看见了……我下来是要救他们。”神差摩西去见法老，摩西一再推辞：“我是什么人？”神说：“我必与你同在。”摩西问神的名字，神说：“我是自有永有的。”"
-  en: "Moses has kept sheep in Midian for forty years when, at Horeb, he sees a bush burning yet not consumed. God calls to him from it: “I have surely seen the affliction of my people who are in Egypt … I have come down to deliver them.” God sends Moses to Pharaoh; Moses protests, “Who am I?” God says, “Certainly I will be with you.” Moses asks God's name, and God says, “I AM WHO I AM.”"
+  zh: "摩西在何烈山看见荆棘烧着却没有烧毁。神说他看见了百姓的困苦，要打发摩西去见法老。摩西问神的名，神说我是自有永有的。"
+  en: "At Horeb Moses saw a bush burning with fire and not consumed. God said he had seen his people's affliction and would send Moses to Pharaoh. Moses asked God's name, and God said I AM WHO I AM."
 unit: read-law
 order: 9
 minutes: 7
@@ -36,75 +36,55 @@ study:
 hard:
   q: { zh: "“耶和华”这个名字是怎么来的？为什么有的译本作“主”？", en: "Where does the name “Yahweh” come from, and why do some translations write “the LORD”?" }
   a: { zh: "第 14–15 节神的名字由希伯来文四个字母构成（YHWH），和“我是”这个动词有关。犹太人出于敬畏，后来读经时不念这个名字，改读“主”（Adonai），许多英文译本因此作“the LORD”，和合本作“耶和华”，这是后来把“主”的元音配到四个字母上形成的读法。学者一般认为原来的读音接近“雅威”（Yahweh），本站所用的英文译本 WEB 也这样写。各种写法指的都是同一位向摩西启示自己的神。", en: "God's name in verses 14–15 is made of four Hebrew letters (YHWH), related to the verb “to be.” Out of reverence Jews later stopped pronouncing it when reading Scripture, saying “Lord” (Adonai) instead, so many English versions write “the LORD”; the Chinese Union Version's “Jehovah” (耶和华) arose from combining the vowels of “Adonai” with the four letters. Scholars generally think the original pronunciation was close to “Yahweh,” as in the WEB translation used on this site. All these forms refer to the one God who revealed himself to Moses." }
-reflect:
-  - { zh: "神说：“我的百姓……所受的困苦，我实在看见了。”你现在的难处，神看见了吗？这句话对你有什么安慰？", en: "God said, “I have surely seen the affliction of my people.” Does God see your trouble now? What comfort do these words give you?" }
-  - { zh: "摩西问“我是什么人”，神回答“我必与你同在”。你在哪件事上觉得自己不够？", en: "Moses asked, “Who am I?” and God answered, “I will be with you.” Where do you feel inadequate?" }
 check:
-  - q: { zh: "摩西看见的荆棘有什么奇怪？", en: "What was strange about the bush Moses saw?" }
+  - q: { zh: "神为什么叫摩西把鞋脱下来（5 节）？", en: "Why did God tell Moses to take off his sandals (verse 5)?" }
     options:
-      - { zh: "被火烧着，却没有烧毁", en: "It burned but was not consumed" }
-      - { zh: "在冬天开花", en: "It bloomed in winter" }
-      - { zh: "会说话", en: "It could talk" }
+      - { zh: "他所站之地是圣地", en: "The place where he stood was holy ground" }
+      - { zh: "荆棘的火要烧着他", en: "The fire of the bush would burn him" }
+      - { zh: "羊群正在那里吃草", en: "The flock was grazing there" }
     answer: 0
-    explain: { zh: "见出埃及记 3:2。", en: "See Exodus 3:2." }
-  - q: { zh: "神为什么叫摩西脱鞋？", en: "Why did God tell Moses to take off his sandals?" }
+    explain: { zh: "不要近前来。当把你脚上的鞋脱下来，因为你所站之地是圣地。", en: "Do not come close. Take off your sandals, for the place you are standing on is holy ground." }
+  - q: { zh: "神说到百姓在埃及的困苦，用了哪些动词（7–8 节）？", en: "What verbs does God use about his people's affliction in Egypt (verses 7–8)?" }
     options:
-      - { zh: "因为他所站之地是圣地", en: "Because the place where he stood was holy ground" }
-      - { zh: "因为地很热", en: "Because the ground was hot" }
-      - { zh: "因为要走很远", en: "Because the journey was long" }
+      - { zh: "看见，听见，知道，下来", en: "Seen, heard, known, come down" }
+      - { zh: "忘记，离开，转脸，掩面", en: "Forgotten, left, turned away, hidden" }
+      - { zh: "等候，观望，考察，试验", en: "Waited, watched, examined, tested" }
     answer: 0
-    explain: { zh: "见出埃及记 3:5。", en: "See Exodus 3:5." }
-  - q: { zh: "神告诉摩西他的名字是什么？", en: "What name did God tell Moses?" }
+    explain: { zh: "我的百姓所受的困苦，我实在看见了；他们的哀声，我也听见了；我原知道他们的痛苦；我下来是要救他们。", en: "I have surely seen the affliction of my people, and have heard their cry, for I know their sorrows; I have come down to deliver them." }
+  - q: { zh: "摩西说我是什么人，神怎样回答（12 节）？", en: "When Moses said “Who am I,” how did God answer (verse 12)?" }
     options:
-      - { zh: "我是自有永有的", en: "I AM WHO I AM" }
-      - { zh: "万军之耶和华", en: "Lord of hosts" }
-      - { zh: "以色列的牧者", en: "Shepherd of Israel" }
+      - { zh: "我必与你同在", en: "Certainly I will be with you" }
+      - { zh: "你是王宫里长大的", en: "You were raised in the palace" }
+      - { zh: "那就另打发别人去", en: "Then I will send someone else" }
     answer: 0
-    explain: { zh: "见出埃及记 3:14。", en: "See Exodus 3:14." }
+    explain: { zh: "神说：我必与你同在。摩西问的是自己，神回答的是神自己。", en: "God said: certainly I will be with you. Moses asked about himself, and God answered about God." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "摩西领羊群到了何烈山", en: "Moses leads the flock to Horeb" }
+      - { zh: "摩西看见荆棘烧着却没有烧毁", en: "Moses sees the bush burning and not consumed" }
+      - { zh: "神说要打发摩西去见法老", en: "God says he will send Moses to Pharaoh" }
+      - { zh: "摩西问神的名", en: "Moses asks God's name" }
+      - { zh: "神预先说埃及王不容他们去", en: "God foretells that the king of Egypt will refuse" }
+    explain: { zh: "到何烈山在第 1 节，荆棘在第 2 节，打发摩西在第 10 节，问名在第 13 节，预告法老拒绝在第 19 节。", en: "Horeb is in verse 1, the bush in 2, the sending in 10, the question about the name in 13, and the foretold refusal in 19." }
 ---
 
-## 旷野里的牧羊人 | A shepherd in the wilderness
+## 烧着的荆棘（1–6 节） | The burning bush (verses 1–6)
 
-“摩西牧养他岳父米甸祭司叶忒罗的羊群；一日领羊群往野外去，到了神的山，就是何烈山”（出 3:1）。摩西在埃及宫中长大，杀了人以后逃到米甸。司提反说，这时已经“过了四十年”（徒 7:30）。<br>
-“Now Moses was keeping the flock of Jethro, his father-in-law, the priest of Midian, and he led the flock to the back of the wilderness, and came to God’s mountain, to Horeb” (Exodus 3:1). Moses had grown up in Pharaoh's household and fled to Midian after killing a man. Stephen says that by now “forty years were fulfilled” (Acts 7:30).
+摩西牧养他岳父叶忒罗的羊群，领羊群往野外去，到了神的山，就是何烈山（1 节）。他生在埃及，长在法老的宫里，四十岁时逃到米甸，又过了四十年，这是司提反在使徒行传 7:23、30 说的。7:7 说他对法老说话的时候八十岁。耶和华的使者从荆棘里火焰中向他显现，荆棘被火烧着，却没有烧毁（2 节）。摩西过去要看。神从荆棘里呼叫说，摩西，摩西。他说，我在这里（4 节）。神说，不要近前来，当把你脚上的鞋脱下来，因为你所站之地是圣地（5 节）。那地方本是放羊的野地，因神在那里才成了圣地。神又说，我是你父亲的神，是亚伯拉罕的神，以撒的神，雅各的神。摩西蒙上脸，因为怕看神（6 节）。四百多年过去，神仍旧用列祖的名字介绍自己，创世记里的应许并没有作废。耶稣在马可福音 12:26–27 引这句话，说神是活人的神。<br>
+Moses was keeping the flock of Jethro his father-in-law, and he led the flock to the back of the wilderness and came to God's mountain, to Horeb (verse 1). He was born in Egypt and brought up in Pharaoh's house, fled to Midian at forty, and forty more years have passed, as Stephen says in Acts 7:23, 30. 7:7 says he was eighty when he spoke to Pharaoh. Yahweh's angel appeared to him in a flame of fire out of the middle of a bush; the bush burned with fire, and the bush was not consumed (verse 2). Moses went over to look. God called to him out of the middle of the bush: Moses, Moses. He said: here I am (verse 4). God said: do not come close; take off your sandals, for the place you are standing on is holy ground (verse 5). The place was ordinary grazing land, and it became holy ground because God was there. God also said: I am the God of your father, the God of Abraham, the God of Isaac and the God of Jacob. Moses hid his face, for he was afraid to look at God (verse 6). More than four hundred years have passed, and God still introduces himself by the names of the fathers; the promises of Genesis have not lapsed. Jesus cites this sentence in Mark 12:26–27 to say that God is the God of the living.
 
-## 烧不毁的荆棘 | The bush that did not burn up
+## 我下来是要救他们（7–10 节） | I have come down to deliver them (verses 7–10)
 
-“耶和华的使者从荆棘里火焰中向摩西显现。摩西观看，不料，荆棘被火烧着，却没有烧毁”（出 3:2）。摩西走过去要看，神就从荆棘里呼叫：“摩西！摩西！”他说：“我在这里。”（出 3:4）。<br>
-“Yahweh’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed” (Exodus 3:2). When Moses went to look, God called to him from the bush, “Moses! Moses!” He said, “Here I am” (Exodus 3:4).
+神对摩西说的头一段话里，有一连串的动词：我的百姓在埃及所受的困苦，我实在看见了；他们因受督工的辖制所发的哀声，我也听见了；我原知道他们的痛苦；我下来是要救他们（7–8 节）。看见，听见，知道，下来。以色列人在埃及为奴多年，可能以为神不管了。神说他都看见了。神要领他们出那地，到美好宽阔流奶与蜜之地（8 节）。然后话转到摩西身上：故此，我要打发你去见法老，使你可以将我的百姓以色列人从埃及领出来（10 节）。神说“我下来救”，又说“我打发你”。神亲自作事，所用的是人。<br>
+In God's first speech to Moses there is a chain of verbs: I have surely seen the affliction of my people who are in Egypt, and have heard their cry because of their taskmasters, for I know their sorrows; I have come down to deliver them (verses 7–8). Seen, heard, known, come down. After long years of slavery in Egypt the Israelites may have thought God no longer cared. God says he has seen it all. He will bring them up out of that land to a good and large land, a land flowing with milk and honey (verse 8). Then the speech turns to Moses: come now therefore, and I will send you to Pharaoh, that you may bring my people, the children of Israel, out of Egypt (verse 10). God says “I have come down to deliver,” and also “I will send you.” God acts himself, and he acts through a person.
 
-神说：“不要近前来。当把你脚上的鞋脱下来，因为你所站之地是圣地”（出 3:5）。神又说：“我是你父亲的神，是亚伯拉罕的神，以撒的神，雅各的神。”“摩西蒙上脸，因为怕看神”（出 3:6）。<br>
-God said, “Don’t come close. Take off your sandals, for the place you are standing on is holy ground” (Exodus 3:5). He went on, “I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.” “Moses hid his face because he was afraid to look at God” (Exodus 3:6).
+## 我是什么人（11–12 节） | Who am I (verses 11–12)
 
-后来耶稣和撒都该人辩论复活的时候，就引用了这句“我是亚伯拉罕的神，以撒的神，雅各的神”（可 12:26）。<br>
-Later, when Jesus debated the resurrection with the Sadducees, he quoted these words: “I am the God of Abraham, the God of Isaac, and the God of Jacob” (Mark 12:26).
+摩西说，我是什么人，竟能去见法老，将以色列人从埃及领出来呢（11 节）？四十年前他凭自己的血气出手，打死了一个埃及人，结果逃亡。如今他知道自己不行。神的回答没有说到摩西是什么人，说的是另一件事：我必与你同在（12 节）。摩西问的是自己，神回答的是神自己。神还给了一个证据：你将百姓从埃及领出来之后，你们必在这山上事奉我。这证据在将来，要先顺从才看得见。<br>
+Moses said: who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt (verse 11)? Forty years earlier he acted in his own strength, killed an Egyptian, and ended as a fugitive. Now he knows he is not adequate. God's answer says nothing about who Moses is and speaks of something else: certainly I will be with you (verse 12). Moses asked about himself, and God answered about God. God also gave a token: when you have brought the people out of Egypt, you shall serve God on this mountain. The token lies in the future and can be seen only after obeying.
 
-## 神看见，听见，下来 | God sees, hears, and comes down
+## 神的名（13–22 节） | The name of God (verses 13–22)
 
-“我的百姓在埃及所受的困苦，我实在看见了；他们因受督工的辖制所发的哀声，我也听见了。我原知道他们的痛苦，我下来是要救他们”（出 3:7-8）。<br>
-“I have surely seen the affliction of my people who are in Egypt, and have heard their cry because of their taskmasters, for I know their sorrows. I have come down to deliver them” (Exodus 3:7-8).
-
-这几个动词很值得留意：看见、听见、知道、下来。百姓在埃及受苦了许多年，神并没有忘记他们。<br>
-The verbs are worth noticing: seen, heard, know, come down. The people had suffered in Egypt for many years, and God had not forgotten them.
-
-## “我是什么人？” | “Who am I?”
-
-神说：“我要打发你去见法老”（出 3:10）。摩西的第一个反应是：“我是什么人，竟能去见法老，将以色列人从埃及领出来呢？”神的回答没有讲摩西有什么能力，只说：“我必与你同在”（出 3:11-12）。<br>
-God said, “I will send you to Pharaoh” (Exodus 3:10). Moses' first response was, “Who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt?” God's answer said nothing about Moses' abilities; he said, “Certainly I will be with you” (Exodus 3:11-12).
-
-摩西后来还推辞了几次，说自己“拙口笨舌”。神回答：“谁造人的口呢？……现在去吧，我必赐你口才，指教你所当说的话”（出 4:10-12）。<br>
-Moses made further excuses, saying he was “slow of speech, and of a slow tongue.” God answered, “Who made man’s mouth? ... Now therefore go, and I will be with your mouth, and teach you what you shall speak” (Exodus 4:10-12).
-
-## “我是自有永有的” | “I AM WHO I AM”
-
-摩西问，如果百姓问神叫什么名字，他要怎么回答。“神对摩西说”：“我是自有永有的”；“又说”：“你要对以色列人这样说：‘那自有的打发我到你们这里来。’”（出 3:14）。接着神说出了“耶和华”这个名字：“耶和华是我的名，直到永远；这也是我的纪念，直到万代”（出 3:15）。<br>
-Moses asked what he should say if the people asked God's name. “God said to Moses,” “I AM WHO I AM,” “and he said,” “You shall tell the children of Israel this: ‘I AM has sent me to you.’” (Exodus 3:14). Then God gave the name Yahweh: “This is my name forever, and this is my memorial to all generations” (Exodus 3:15).
-
-“自有永有”这个名字，解经者有不同的理解：有人强调神是自己存在、不依靠任何别的；有人强调神会在将来的作为中显明自己是谁。<br>
-Interpreters understand this name in different ways: some stress that God exists in himself and depends on nothing else; others stress that God will show who he is through what he does.
-
-英文 WEB 译本在约翰福音 8:58 也译作 I AM：“还没有亚伯拉罕就有了我”。许多读者认为，耶稣在这里是用神在荆棘中启示的名称来说自己。<br>
-In John 8:58 the WEB also renders Jesus' words with “I AM”: “before Abraham came into existence, I AM.” Many readers take Jesus to be speaking of himself with the name God revealed at the bush.
-
-“摩西：从尼罗河里的篮子到尼波山顶”一课讲摩西的一生，“出埃及：贯穿全本圣经的救赎图画”一课沿着出埃及的线读整本圣经，“逐卷导读：出埃及记”一课介绍整卷书。<br>
-The lesson on Moses tells his life, the lesson on the exodus theme follows the exodus through Scripture, and the book guide to Exodus introduces the whole book.
+摩西又问，以色列人若问我，打发你来的那位叫什么名字，我要对他们说什么呢（13 节）？神对摩西说，我是自有永有的，又说，你要对以色列人这样说，那自有的打发我到你们这里来（14 节）。这名字的来历，本课的“难点”有说明。就这一段来看，神的存在不靠别的，他是怎样就是怎样，并且与他的百姓同在。神又说，耶和华你们祖宗的神，就是亚伯拉罕的神，以撒的神，雅各的神，这是我的名，直到永远（15 节）。新的名字和列祖的神连在一起。然后神把要发生的事预先告诉摩西。长老们必听他的话（18 节）。埃及王不容他们去，神必伸手施行奇事，然后他才容他们去（19–20 节）。他们去的时候不至于空手（21 节），这是创世记 15:14 神对亚伯兰说过的。摩西去以前就知道法老要拒绝。这样，遇见拦阻的时候，他知道那也在神所说的之内。<br>
+Moses asked further: when the children of Israel ask me the name of the one who sent you, what should I tell them (verse 13)? God said to Moses: I AM WHO I AM, and he said: you shall tell the children of Israel this: I AM has sent me to you (verse 14). The hard spot in this lesson explains the background of this name. From this passage itself: God's being depends on nothing else, he is what he is, and he is present with his people. God also said: Yahweh, the God of your fathers, the God of Abraham, the God of Isaac and the God of Jacob; this is my name forever (verse 15). The new name is joined to the God of the fathers. Then God tells Moses in advance what will happen. The elders will listen to his voice (verse 18). The king of Egypt will not give them permission to go, God will reach out his hand and strike Egypt with wonders, and after that he will let them go (verses 19–20). They will not go empty-handed (verse 21), as God told Abram in Genesis 15:14. Before he goes, Moses knows that Pharaoh will refuse. So when he meets resistance he will know that this too was within what God said.
