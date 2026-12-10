@@ -50,6 +50,10 @@ further:
     path: Bible_Timeline/Feasts_of_the_Bible_Bilingual.md
     why: { zh: "了解逾越节和除酵节的来历和意义。", en: "Learn the origin and meaning of Passover and the Feast of Unleavened Bread." }
 sources:
+  - label: { zh: "《密西拿·逾越节》10:5（英译，维基文库）", en: "Mishnah Pesachim 10:5 (English translation, Wikisource)" }
+    url: "https://en.wikisource.org/wiki/Translation:Mishnah/Seder_Moed/Tractate_Pesachim/Chapter_10/5"
+    kind: primary
+    supports: { zh: "“每一代的人都当看自己如同亲身出了埃及”", en: "“In every generation a person must regard himself as though he personally had gone out of Egypt”" }
   - label: { zh: "讲述出埃及的故事（维基百科）", en: "Telling the Story of the Exodus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Telling_the_Story_of_the_Exodus"
   - label: { zh: "密西拿（维基百科）", en: "Mishnah (Wikipedia)" }
