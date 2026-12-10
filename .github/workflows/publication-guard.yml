@@ -48,11 +48,20 @@ jobs:
           python3 -c "import yaml" || python3 -m pip install --break-system-packages pyyaml
           python3 app/tools/check_lessons.py
 
+      # Restored only after the lesson check, which must read the lock file with no source texts present.
+      # The download is pinned to fixed commits inside fetch_sources.py, so its hash is a safe cache key.
+      - name: Restore public-domain Bible text
+        if: ${{ !cancelled() }}
+        uses: actions/cache@v4
+        with:
+          path: app/tools/.sources
+          key: bible-sources-${{ hashFiles('app/tools/fetch_sources.py') }}
+
       - name: Prepare public-domain Bible text for chapter pages
         if: ${{ !cancelled() }}
         run: |
           python3 -m pip install --break-system-packages 'opencc-python-reimplemented==0.1.7'
-          python3 app/tools/fetch_sources.py
+          test -f app/tools/.sources/ChiUn.json && test -d app/tools/.sources/web/json || python3 app/tools/fetch_sources.py
           python3 app/tools/build_bible.py
 
       - name: Set up Node.js for learning app
@@ -90,6 +99,14 @@ jobs:
           python3 scripts/build_static_site.py verify --snapshot "$output_dir" --expected-content-set-sha256 "$digest" --input "$site_dir"
           python3 scripts/package_offline_site.py create --snapshot "$output_dir" --expected-content-set-sha256 "$digest" --output "$offline_zip"
           python3 scripts/package_offline_site.py verify --snapshot "$output_dir" --expected-content-set-sha256 "$digest" --input "$offline_zip"
+
+      - name: Restore browser test dependencies
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/ms-playwright
+          key: browser-${{ runner.os }}-playwright-1.57.0
 
       - name: Install browser test dependencies
         shell: bash
