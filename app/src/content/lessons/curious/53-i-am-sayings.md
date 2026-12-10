@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "见约翰福音 20:30-31。约翰也说耶稣行的神迹很多，“没有记在这书上”。", en: "See John 20:30-31. John also says Jesus did many other signs “which are not written in this book.”" }
 sources:
+  - label: { zh: "IVP 新约注释：约翰福音 8:31–59（Bible Gateway）", en: "IVP New Testament Commentary, John 8:31–59 (Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/ivp-nt/Jesus-Clearly-Reveals-Both"
+    kind: reference
+    supports: { zh: "8:58 的“我是”是明确用了神的名号，呼应以赛亚书的用法；对方要拿石头打他，罪名大概是僭妄", en: "In 8:58 Jesus uses the divine “I am” unambiguously, echoing Isaiah; his hearers try to stone him, likely for blasphemy" }
   - label: { zh: "“我是”（圣经用语）（维基百科）", en: "I am (biblical term) (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/I_am_(biblical_term)"
 ---

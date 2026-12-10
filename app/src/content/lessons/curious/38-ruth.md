@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "见申命记 24:19。路得就是这样在波阿斯的田里拾麦穗。", en: "See Deuteronomy 24:19. This is how Ruth came to glean in Boaz's field." }
 sources:
+  - label: { zh: "“路得记”（《天主教百科全书》1912，New Advent）", en: "“Book of Ruth” (Catholic Encyclopedia, 1912, New Advent)" }
+    url: "https://www.newadvent.org/cathen/13276a.htm"
+    kind: reference
+    supports: { zh: "摩押女子路得在波阿斯的田里拾麦穗，后来嫁给他，生了大卫的祖父俄备得", en: "Ruth the Moabitess gleaned in Boaz's field, married him, and bore Obed, David's grandfather" }
   - label: { zh: "路得记（维基百科）", en: "Book of Ruth (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Ruth"
 ---

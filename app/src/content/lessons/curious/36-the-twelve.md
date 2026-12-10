@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "门徒提名两个人：叫巴撒巴的约瑟和马提亚，摇签摇出马提亚（徒 1:23-26）。巴拿巴后来和保罗一起传道，没有被选为十二使徒之一。", en: "The disciples proposed two men, Joseph called Barsabbas and Matthias, and the lot fell on Matthias (Acts 1:23-26). Barnabas later traveled with Paul and was not chosen as one of the Twelve." }
 sources:
+  - label: { zh: "IVP 新约注释：马太福音 10:2–4“最早的宣教士”（Bible Gateway）", en: "IVP New Testament Commentary, Matthew 10:2–4, “The First Missionaries” (Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/ivp-nt/First-Missionaries"
+    kind: reference
+    supports: { zh: "同一群门徒里有税吏，也可能有革命分子，这一点很特别", en: "That one group included a tax collector and possibly a revolutionary was noteworthy" }
   - label: { zh: "十二使徒（维基百科）", en: "Apostles (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Apostles"
   - label: { zh: "奋锐党（维基百科）", en: "Zealots (Wikipedia)" }

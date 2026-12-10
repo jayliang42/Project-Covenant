@@ -46,6 +46,10 @@ check:
     answer: 0
     explain: { zh: "见希伯来书 10:4、10。“逐卷导读：利未记”和“逐卷导读：希伯来书”两课有更多介绍。", en: "See Hebrews 10:4, 10. The book guides to Leviticus and Hebrews say more." }
 sources:
+  - label: { zh: "IVP 新约注释：约翰福音 1:19–34（Bible Gateway）", en: "IVP New Testament Commentary, John 1:19–34 (Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/ivp-nt/John-Baptist-Witnesses-About-Himself"
+    kind: reference
+    supports: { zh: "“神的羔羊”可能主要指逾越节的羔羊，也可能联想到以赛亚书 53 章、赎罪祭和创世记 22:8 神预备的羊羔", en: "“Lamb of God” may chiefly recall the Passover lamb, with possible echoes of Isaiah 53, the sin offering, and the lamb God provides in Genesis 22:8" }
   - label: { zh: "神的羔羊（维基百科）", en: "Lamb of God (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Lamb_of_God"
 ---

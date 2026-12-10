@@ -12,6 +12,10 @@ status: published
 review: checked
 art: weighing-evidence
 sources:
+  - label: { zh: "“轮回转世”（《天主教百科全书》1911，New Advent）", en: "“Metempsychosis” (Catholic Encyclopedia, 1911, New Advent)" }
+    url: "https://www.newadvent.org/cathen/10234d.htm"
+    kind: reference
+    supports: { zh: "婆罗门教认为每个行为都在来世得报应；佛教认为传到来世的是业，不是个人的灵魂；这种思想和基督教的救赎教义相冲突", en: "Brahmanism holds every act is repaid in a future life; Buddhism holds that karma, not a personal soul, passes on; the idea conflicts with the Christian doctrine of redemption" }
   - label: { zh: "轮回（samsara）（大英百科全书）", en: "Samsara (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/topic/samsara"
   - label: { zh: "业（karma）简介（大英百科全书）", en: "Karma summary (Encyclopaedia Britannica)" }

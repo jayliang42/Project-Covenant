@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "耶稣两次引用何西阿书 6:6“我喜爱怜恤，不喜爱祭祀”（太 9:13; 12:7），回应批评他与罪人吃饭、门徒掐麦穗的人。何西阿书 11:1 说神从埃及召出他的儿子，这句是马太自己引用的（太 2:15），不是耶稣说的。", en: "Jesus twice quoted Hosea 6:6, “I desire mercy, and not sacrifice” (Matthew 9:13; 12:7), answering critics of his eating with sinners and of his disciples plucking grain. Hosea 11:1, about God calling his son out of Egypt, is quoted by Matthew himself (Matthew 2:15), not by Jesus." }
 sources:
+  - label: { zh: "“何西阿（Osee）”（《天主教百科全书》1911，New Advent）", en: "“Osee (Hosea)” (Catholic Encyclopedia, 1911, New Advent)" }
+    url: "https://www.newadvent.org/cathen/11337a.htm"
+    kind: reference
+    supports: { zh: "何西阿娶歌篾，代表不忠的以色列；孩子的名字耶斯列、罗路哈玛、罗阿米都是对以色列的信息；学者对这婚姻是史实还是寓言看法不一", en: "Hosea's marriage to Gomer pictures unfaithful Israel, and the children's names carry messages to Israel; scholars differ on whether the marriage is historical or allegorical" }
   - label: { zh: "何西阿书（维基百科）", en: "Book of Hosea (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Hosea"
 ---
