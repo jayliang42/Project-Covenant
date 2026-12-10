@@ -5,7 +5,7 @@ title:
 summary:
   zh: "雅各的女儿底拿被示剑玷污。示剑父子来求亲，雅各的儿子们用诡诈的话叫全城男丁受割礼，西缅和利未趁他们疼痛时把他们都杀了。"
   en: "Jacob's daughter Dinah was violated by Shechem. Shechem and his father came to ask for her, and Jacob's sons deceitfully had every male in the city circumcised; Simeon and Levi killed all the males while they were in pain."
-unit: read-genesis
+unit: read-genesis-jacob
 order: 34
 minutes: 7
 status: published

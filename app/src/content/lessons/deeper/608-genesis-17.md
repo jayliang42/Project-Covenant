@@ -5,7 +5,7 @@ title:
 summary:
   zh: "亚伯兰九十九岁时，全能的神向他显现，给他改名叫亚伯拉罕，立约作他和他后裔的神，以割礼为记号。撒拉明年要生以撒。"
   en: "When Abram was ninety-nine, God Almighty appeared to him, renamed him Abraham, and covenanted to be God to him and his offspring, with circumcision as the sign. Sarah would bear Isaac the next year."
-unit: read-genesis
+unit: read-genesis-abraham
 order: 17
 minutes: 6
 status: published

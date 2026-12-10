@@ -27,8 +27,17 @@ units:
     title: { zh: "圣经里的意象（四）", en: "Images in the Bible 4" }
     summary: { zh: "歌、君王、星、园子、石头、印、香、约柜、蛇、祭坛、冠冕、梦。", en: "Song, king, star, garden, stone, seal, incense, ark, serpent, altar, crown, dream." }
   - id: read-genesis
-    title: { zh: "逐章读：创世记", en: "Chapter by chapter: Genesis" }
-    summary: { zh: "从创造、洪水到亚伯拉罕、以撒、雅各和约瑟，一章一章读完创世记。", en: "From creation and the flood to Abraham, Isaac, Jacob and Joseph, reading all of Genesis chapter by chapter." }
+    title: { zh: "逐章读：创世记 1–11 章", en: "Chapter by chapter: Genesis 1–11" }
+    summary: { zh: "创造、人的堕落、该隐和亚伯、洪水和巴别塔。", en: "Creation, the fall, Cain and Abel, the flood and Babel." }
+  - id: read-genesis-abraham
+    title: { zh: "逐章读：创世记 12–24 章", en: "Chapter by chapter: Genesis 12–24" }
+    summary: { zh: "神呼召亚伯拉罕，应许他后裔和地土，到以撒娶利百加。", en: "God calls Abraham and promises him offspring and land, through to Isaac's marriage to Rebekah." }
+  - id: read-genesis-jacob
+    title: { zh: "逐章读：创世记 25–36 章", en: "Chapter by chapter: Genesis 25–36" }
+    summary: { zh: "以扫和雅各，雅各逃往哈兰，在雅博渡口与神摔跤，又回到迦南。", en: "Esau and Jacob, Jacob's flight to Haran, his wrestling with God at the Jabbok, and his return to Canaan." }
+  - id: read-genesis-joseph
+    title: { zh: "逐章读：创世记 37–50 章", en: "Chapter by chapter: Genesis 37–50" }
+    summary: { zh: "约瑟被卖到埃及，从监牢到宰相，与哥哥们和好，雅各全家下埃及。", en: "Joseph is sold into Egypt, rises from prison to ruler, is reconciled with his brothers, and Jacob's family goes down to Egypt." }
   - id: read-law
     title: { zh: "逐章读：出埃及记到申命记", en: "Chapter by chapter: Exodus to Deuteronomy" }
     summary: { zh: "出埃及记到申命记里的名章。", en: "Well-known chapters from Exodus to Deuteronomy." }

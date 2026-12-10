@@ -5,7 +5,7 @@ title:
 summary:
   zh: "雅各偏爱约瑟。约瑟做了两个梦，哥哥们越发恨他，把他丢在坑里，又卖给往埃及去的商人。他们拿染血的彩衣给父亲看，雅各悲哀不肯受安慰。"
   en: "Jacob favored Joseph. Joseph had two dreams, and his brothers hated him all the more, threw him into a pit and sold him to traders bound for Egypt. They showed their father the bloodstained tunic, and Jacob mourned and refused comfort."
-unit: read-genesis
+unit: read-genesis-joseph
 order: 37
 minutes: 7
 status: published

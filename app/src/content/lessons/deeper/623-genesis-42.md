@@ -5,7 +5,7 @@ title:
 summary:
   zh: "约瑟的十个哥哥下埃及籴粮，向他下拜，却不认得他。约瑟扣下西缅，要他们带便雅悯来。哥哥们想起从前害约瑟的事，知道自己有罪。"
   en: "Joseph's ten brothers went down to Egypt to buy grain and bowed before him without knowing him. Joseph kept Simeon and required them to bring Benjamin. The brothers remembered what they had done to Joseph and knew they were guilty."
-unit: read-genesis
+unit: read-genesis-joseph
 order: 42
 minutes: 7
 status: published

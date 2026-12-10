@@ -5,7 +5,7 @@ title:
 summary:
   zh: "神试验亚伯拉罕，叫他把独生的儿子以撒献为燔祭。亚伯拉罕清早起来就去了，说神必自己预备羊羔。耶和华的使者拦住他，有一只公羊代替了以撒。"
   en: "God tested Abraham, telling him to offer his only son Isaac as a burnt offering. Abraham rose early and went, saying that God would provide the lamb himself. Yahweh's angel stopped him, and a ram took Isaac's place."
-unit: read-genesis
+unit: read-genesis-abraham
 order: 22
 minutes: 8
 status: published

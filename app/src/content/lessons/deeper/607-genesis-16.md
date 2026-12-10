@@ -5,7 +5,7 @@ title:
 summary:
   zh: "撒莱不生育，把使女夏甲给亚伯兰为妾。夏甲有孕就小看主母，被苦待而逃走。耶和华的使者在旷野的水泉旁遇见她，她称耶和华为看顾人的神。"
   en: "Sarai was barren and gave her servant Hagar to Abram as a wife. Hagar conceived and despised her mistress, was treated harshly and fled. Yahweh's angel found her by a spring in the wilderness, and she called Yahweh the God who sees."
-unit: read-genesis
+unit: read-genesis-abraham
 order: 16
 minutes: 6
 status: published

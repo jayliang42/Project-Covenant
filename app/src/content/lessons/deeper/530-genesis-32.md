@@ -5,7 +5,7 @@ title:
 summary:
   zh: "雅各听说以扫带四百人迎着他来，就甚惧怕，向神祷告，又送礼物在前头。夜里有一个人来和他摔跤直到黎明，给他改名叫以色列。雅各瘸着腿过了河。"
   en: "Jacob heard that Esau was coming to meet him with four hundred men, was greatly afraid, prayed to God, and sent gifts ahead. At night a man wrestled with him until daybreak and renamed him Israel. Jacob crossed over limping."
-unit: read-genesis
+unit: read-genesis-jacob
 order: 32
 minutes: 7
 status: published

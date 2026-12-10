@@ -5,7 +5,7 @@ title:
 summary:
   zh: "约瑟放声大哭，对弟兄们说我是约瑟。他说是神差他先来，为要保全生命。他与众弟兄亲嘴，叫他们接父亲下来。雅各听见约瑟还在，心里就苏醒了。"
   en: "Joseph wept aloud and told his brothers: I am Joseph. He said God sent him ahead to preserve life. He kissed all his brothers and told them to bring their father down. When Jacob heard that Joseph was alive, his spirit revived."
-unit: read-genesis
+unit: read-genesis-joseph
 order: 45
 minutes: 6
 status: published

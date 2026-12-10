@@ -5,7 +5,7 @@ title:
 summary:
   zh: "耶和华吩咐雅各回祖父之地，应许与他同在。雅各带着妻儿和牲畜背着拉班走了。拉班追上他，神在梦中警戒拉班。二人在基列山立约，各自分开。"
   en: "Yahweh told Jacob to return to the land of his fathers and promised to be with him. Jacob left with his wives, children and livestock without telling Laban. Laban overtook him, and God warned Laban in a dream. The two made a covenant in the mountain of Gilead and parted."
-unit: read-genesis
+unit: read-genesis-jacob
 order: 31
 minutes: 7
 status: published

@@ -5,7 +5,7 @@ title:
 summary:
   zh: "犹大的两个儿子死后，他不肯把小儿子给儿妇她玛。她玛蒙着帕子从他怀了孕。事情显明以后，犹大承认她比自己更有义。她生了法勒斯和谢拉。"
   en: "After two of Judah's sons died he withheld his youngest from his daughter-in-law Tamar. Veiled, Tamar conceived by him, and when the matter came out Judah admitted that she was more righteous than he. She bore Perez and Zerah."
-unit: read-genesis
+unit: read-genesis-joseph
 order: 38
 minutes: 7
 status: published

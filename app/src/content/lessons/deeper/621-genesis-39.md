@@ -5,7 +5,7 @@ title:
 summary:
   zh: "约瑟在波提乏家作奴仆，耶和华与他同在，使他所办的尽都顺利。主人的妻子引诱他，他不肯得罪神，反被诬告下在监里。在监里耶和华仍与他同在。"
   en: "Joseph was a slave in Potiphar's house, and Yahweh was with him and made all he did prosper. His master's wife tempted him; he would not sin against God, and was falsely accused and put in prison. In prison Yahweh was still with him."
-unit: read-genesis
+unit: read-genesis-joseph
 order: 39
 minutes: 6
 status: published

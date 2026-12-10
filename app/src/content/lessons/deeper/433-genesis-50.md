@@ -5,7 +5,7 @@ title:
 summary:
   zh: "约瑟把父亲葬在迦南。哥哥们怕他报仇，他说他们的意思是要害他，神的意思原是好的。约瑟临终叫以色列人将来把他的骸骨带上去。"
   en: "Joseph buried his father in Canaan. His brothers feared revenge, and he said: you meant evil against me, and God meant it for good. Dying, Joseph had the children of Israel swear to carry up his bones."
-unit: read-genesis
+unit: read-genesis-joseph
 order: 50
 minutes: 7
 status: published

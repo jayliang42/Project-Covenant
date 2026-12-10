@@ -5,7 +5,7 @@ title:
 summary:
   zh: "亚伯兰说自己无子，神领他看众星，应许他的后裔要如此。亚伯兰信耶和华，耶和华就以此为他的义。神又与他立约，把地赐给他的后裔。"
   en: "Abram said he was childless, and God had him look at the stars and promised that his offspring would be like them. Abram believed Yahweh, who credited it to him as righteousness. God then made a covenant with him, giving the land to his offspring."
-unit: read-genesis
+unit: read-genesis-abraham
 order: 15
 minutes: 7
 status: published

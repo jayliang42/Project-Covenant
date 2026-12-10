@@ -5,7 +5,7 @@ title:
 summary:
   zh: "雅各离家往哈兰去，路上梦见一个梯子顶着天。耶和华把应许亚伯拉罕的话赐给他，说必与他同在，领他归回。雅各称那地方为伯特利。"
   en: "Jacob left home for Haran and on the way dreamed of a stairway reaching to heaven. Yahweh gave him the promise made to Abraham and said he would be with him and bring him back. Jacob named the place Bethel."
-unit: read-genesis
+unit: read-genesis-jacob
 order: 28
 minutes: 6
 status: published

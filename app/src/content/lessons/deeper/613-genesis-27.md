@@ -5,7 +5,7 @@ title:
 summary:
   zh: "以撒年老眼花，要给以扫祝福。利百加叫雅各假扮以扫，骗得了父亲的祝福。以扫回来放声痛哭，怨恨雅各，要杀他，利百加就叫雅各逃往哈兰。"
   en: "Isaac, old and nearly blind, meant to bless Esau. Rebekah had Jacob pose as Esau, and he obtained his father's blessing by deceit. Esau returned and wept bitterly, hated Jacob and planned to kill him, and Rebekah sent Jacob to flee to Haran."
-unit: read-genesis
+unit: read-genesis-jacob
 order: 27
 minutes: 7
 status: published

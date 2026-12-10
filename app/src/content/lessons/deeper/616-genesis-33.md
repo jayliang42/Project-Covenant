@@ -5,7 +5,7 @@ title:
 summary:
   zh: "雅各一连七次俯伏在地，走向以扫。以扫跑来抱住他，二人都哭了。以扫收下礼物，先回西珥。雅各平平安安到了迦南的示剑，买地支搭帐棚，筑了一座坛。"
   en: "Jacob bowed to the ground seven times as he approached Esau. Esau ran and embraced him, and both wept. Esau accepted the gift and went back to Seir. Jacob came in peace to Shechem in Canaan, bought land, pitched his tent and built an altar."
-unit: read-genesis
+unit: read-genesis-jacob
 order: 33
 minutes: 6
 status: published

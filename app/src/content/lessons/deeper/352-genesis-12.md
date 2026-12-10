@@ -5,7 +5,7 @@ title:
 summary:
   zh: "耶和华叫亚伯兰离开本地、本族、父家，应许赐福给他，地上的万族都要因他得福。亚伯兰就去了，在迦南筑坛。后来他因饥荒下埃及，称妻子为妹子。"
   en: "Yahweh told Abram to leave his country, relatives and father's house, promising to bless him and to bless all the families of the earth through him. Abram went, and built altars in Canaan. Later he went down to Egypt because of famine and called his wife his sister."
-unit: read-genesis
+unit: read-genesis-abraham
 order: 12
 minutes: 7
 status: published
