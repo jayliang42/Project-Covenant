@@ -3,8 +3,8 @@ title:
   zh: "读罗马书 6 章：向罪死，向神活"
   en: "Reading Romans 6: dead to sin, alive to God"
 summary:
-  zh: "有人问：既然罪在哪里显多，恩典就更显多，我们可以仍在罪中吗？保罗说断乎不可。我们受洗归入基督，就是归入他的死，与他同埋葬，也要与他一样复活。所以要看自己向罪是死的，向神是活的；从前作罪的奴仆，如今作义的奴仆。罪的工价乃是死，神的恩赐是永生。"
-  en: "Someone asks: if grace abounds where sin increased, shall we continue in sin? Paul says, May it never be! We were baptized into Christ's death, buried with him, to be raised like him. So reckon yourselves dead to sin and alive to God; once slaves of sin, now slaves of righteousness. The wages of sin is death, but the free gift of God is eternal life."
+  zh: "恩典不是继续犯罪的理由。信徒已经与基督同死同活，要看自己向罪是死的，把自己献给神。从罪里得了释放，就作义的奴仆，结局是永生。"
+  en: "Grace is no reason to go on sinning. Believers have died and been raised with Christ, and are to count themselves dead to sin and present themselves to God. Set free from sin, they become servants of righteousness, and the end is eternal life."
 unit: read-romans
 order: 5
 minutes: 7
@@ -36,66 +36,53 @@ study:
 hard:
   q: { zh: "3–4 节说“受洗归入基督耶稣的人，是受洗归入他的死”。是洗礼本身使人与基督联合吗？", en: "Verses 3–4 say those baptized into Christ were baptized into his death. Does baptism itself unite a person with Christ?" }
   a: { zh: "各传统的看法不同。天主教、东正教、路德宗等传统认为洗礼是神施恩的方式，在洗礼中人真实地与基督联合。浸信会和许多福音派传统认为，与基督联合是借着信心，洗礼是公开见证这个联合的记号。各传统都同意：洗礼和信心不能分开看，洗礼指向与基督同死同复活，信徒要活出新生命的样式（4 节）。", en: "Traditions differ. Catholic, Orthodox, Lutheran, and other traditions hold baptism to be a means of grace in which a person is really united with Christ. Baptists and many evangelical traditions hold that union with Christ comes through faith and baptism publicly signifies it. All agree that baptism and faith belong together, that baptism points to dying and rising with Christ, and that believers are to walk in newness of life (verse 4)." }
-reflect:
-  - { zh: "保罗叫信徒“看自己是死的……看自己是活的”。在你最容易跌倒的地方，这样看自己会带来什么不同？", en: "Paul tells believers to “consider” themselves dead to sin and alive to God. Where you most easily stumble, what difference could it make to see yourself this way?" }
-  - { zh: "保罗说人顺从谁，就作谁的奴仆。在你的生活里，有什么东西在争着要你顺从它？", en: "Paul says we are servants of whatever we obey. What in your life is competing for your obedience?" }
 check:
-  - q: { zh: "对“可以仍在罪中，叫恩典显多吗”，保罗怎样回答？", en: "How does Paul answer “Shall we continue in sin, that grace may abound?”" }
+  - q: { zh: "保罗为什么说信徒不可仍在罪中（2 节）？", en: "Why does Paul say believers cannot continue in sin (verse 2)?" }
     options:
-      - { zh: "断乎不可", en: "May it never be!" }
-      - { zh: "可以", en: "Yes" }
-      - { zh: "看情况", en: "It depends" }
+      - { zh: "他们在罪上已经死了", en: "They have died to sin" }
+      - { zh: "恩典的数量是有限的", en: "The amount of grace is limited" }
+      - { zh: "律法仍旧管辖着他们", en: "The law still rules over them" }
     answer: 0
-    explain: { zh: "见罗马书 6:1-2。", en: "See Romans 6:1-2." }
-  - q: { zh: "保罗说信徒要看自己怎样？", en: "How does Paul tell believers to regard themselves?" }
+    explain: { zh: "保罗给的理由是一个事实：信的人已经与基督同死，在罪上死了的人不能仍在罪中活着。", en: "The reason Paul gives is a fact: those who believe have died with Christ, and people who died to sin cannot go on living in it." }
+  - q: { zh: "第 11 节吩咐信徒怎样看自己？", en: "How does verse 11 tell believers to regard themselves?" }
     options:
       - { zh: "向罪是死的，向神是活的", en: "Dead to sin and alive to God" }
-      - { zh: "仍是罪的奴仆", en: "Still slaves of sin" }
-      - { zh: "不需要再顺服", en: "No longer needing obedience" }
+      - { zh: "向罪是活的，向神是死的", en: "Alive to sin and dead to God" }
+      - { zh: "已经不会再受到任何试探", en: "Beyond the reach of any temptation" }
     answer: 0
-    explain: { zh: "见罗马书 6:11。", en: "See Romans 6:11." }
-  - q: { zh: "按 6:23，神的恩赐是什么？", en: "According to 6:23, what is the free gift of God?" }
+    explain: { zh: "这是照着神已经成就的事来看自己：在基督耶稣里，向罪看自己是死的，向神看自己是活的。", en: "This is regarding oneself in line with what God has done: in Christ Jesus, dead to sin and alive to God." }
+  - q: { zh: "第 13 节叫信徒把肢体献给谁？", en: "To whom does verse 13 tell believers to present their members?" }
     options:
-      - { zh: "在我们的主基督耶稣里的永生", en: "Eternal life in Christ Jesus our Lord" }
-      - { zh: "长寿", en: "Long life" }
-      - { zh: "财富", en: "Riches" }
+      - { zh: "献给神，作义的器具", en: "To God, as instruments of righteousness" }
+      - { zh: "献给罪，作不义的器具", en: "To sin, as instruments of unrighteousness" }
+      - { zh: "献给律法，作它的奴仆", en: "To the law, as its servants" }
     answer: 0
-    explain: { zh: "罪的工价乃是死。见罗马书 6:23。", en: "The wages of sin is death. See Romans 6:23." }
+    explain: { zh: "不要把肢体献给罪，倒要把自己献给神，并把肢体作义的器具献给神。罪已经不是主人了。", en: "Do not present your members to sin; present yourselves to God and your members as instruments of righteousness. Sin is no longer the master." }
+  - q: { zh: "第 23 节怎样对比罪和神所给的？", en: "How does verse 23 contrast what sin gives with what God gives?" }
+    options:
+      - { zh: "罪的工价是死，神的恩赐是永生", en: "The wages of sin is death; God's free gift is eternal life" }
+      - { zh: "罪的恩赐是死，神的工价是永生", en: "The gift of sin is death; God's wages is eternal life" }
+      - { zh: "两样都是人自己做工挣来的结果", en: "Both are earned by one's own work" }
+    answer: 0
+    explain: { zh: "死是罪付的工价，是挣来的。永生是神的恩赐，是在主基督耶稣里白白得的。", en: "Death is the wage sin pays, something earned. Eternal life is God's free gift, received in Christ Jesus our Lord." }
 ---
 
-## 可以仍在罪中吗？ | Shall we continue in sin?
+## 可以仍在罪中吗（1–4 节） | Shall we continue in sin (verses 1–4)
 
-罗马书 5 章快结束的时候说：“罪在哪里显多，恩典就更显多了”（罗 5:20）。有人会推出这样的结论：那就多犯罪，让恩典更多吧。保罗问：“我们可以仍在罪中、叫恩典显多吗？断乎不可！我们在罪上死了的人岂可仍在罪中活着呢？”（罗 6:1-2）。<br>
-Near the end of Romans 5, Paul says that where sin abounded, grace abounded all the more (Romans 5:20). Someone might conclude: then let us sin more so that grace increases. Paul asks, “Shall we continue in sin, that grace may abound? May it never be! We who died to sin, how could we live in it any longer?” (Romans 6:1-2).
+上一章末了说，罪在哪里显多，恩典就更显多。有人会接着推：那么多犯罪，恩典不是更多吗？保罗说，断乎不可。他给的理由不是一条规定，是一个事实：我们在罪上死了的人，岂可仍在罪中活着呢（2 节）？他用洗礼来说明这事实。受洗归入基督耶稣的人，是受洗归入他的死，和他一同埋葬，为的是像基督从死里复活一样，一举一动有新生的样式（3–4 节）。信的人已经和基督联合，他身上发生的事算在他们身上。继续活在罪里，和他们现在的身份合不上。洗礼和这联合的关系，本课的“难点”有说明。<br>
+The previous chapter ended by saying that where sin abounded, grace abounded more. Someone will reason on from there: then if we sin more, is there not more grace? Paul says: may it never be. The reason he gives is a fact and not a rule: we who died to sin, how could we live in it any longer (verse 2)? He explains the fact by baptism. Those baptized into Christ Jesus were baptized into his death and buried with him, so that just as Christ was raised from the dead, they also might walk in newness of life (verses 3–4). Those who believe have been united with Christ, and what happened to him is reckoned to them. To go on living in sin does not fit who they now are. The hard spot in this lesson explains how baptism relates to this union.
 
-## 与基督同死，同复活 | Died and raised with Christ
+## 与基督同死同活（5–11 节） | Dead and alive with Christ (verses 5–11)
 
-保罗用洗礼来说明：“岂不知我们这受洗归入基督耶稣的人是受洗归入他的死吗？”（罗 6:3）。“所以，我们借着洗礼归入死，和他一同埋葬，原是叫我们一举一动有新生的样式，像基督借着父的荣耀从死里复活一样”（罗 6:4）。<br>
-Paul explains using baptism: “Or don’t you know that all we who were baptized into Christ Jesus were baptized into his death?” (Romans 6:3). “We were buried therefore with him through baptism into death, that just as Christ was raised from the dead through the glory of the Father, so we also might walk in newness of life” (Romans 6:4).
+保罗把这联合展开来说。我们的旧人和他同钉十字架，使罪身灭绝，叫我们不再作罪的奴仆（6 节）。“旧人”是指从前在亚当里的那个人，上一章讲过亚当和基督。我们若与基督同死，就信必与他同活（8 节）。基督从死里复活，就不再死，死也不再作他的主；他死是向罪死了，只有一次，他活是向神活着（9–10 节）。然后是这一章的头一个命令：这样，你们向罪也当看自己是死的，向神在基督耶稣里却当看自己是活的（11 节）。“看”是算定、认定的意思。这里并没有叫人假装感觉不到试探。它叫人照着神已经成就的事来看自己。<br>
+Paul spells this union out. Our old man was crucified with him, that the body of sin might be done away with, so that we would no longer be in bondage to sin (verse 6). The “old man” is the person one formerly was in Adam, and the previous chapter spoke of Adam and Christ. If we died with Christ, we believe that we will also live with him (verse 8). Christ, raised from the dead, dies no more, and death no longer has dominion over him; the death he died he died to sin once, and the life he lives he lives to God (verses 9–10). Then comes the first command of the chapter: so also consider yourselves dead to sin and alive to God in Christ Jesus (verse 11). To “consider” is to reckon and hold as settled. Nothing here asks anyone to pretend that temptation is not felt. It asks people to regard themselves in line with what God has already accomplished.
 
-“我们的旧人和他同钉十字架，使罪身灭绝，叫我们不再作罪的奴仆”（罗 6:6）。信徒和基督联合：他死了，我们也算是死了；他复活了，我们也要与他同活（罗 6:8）。各教会传统对洗礼的方式和意义有不同的理解，“洗礼和圣餐：各传统的理解”一课介绍了这些看法；“在基督里：与基督联合”一课讲“与基督联合”。<br>
-“Our old man was crucified with him, that the body of sin might be done away with, so that we would no longer be in bondage to sin” (Romans 6:6). Believers are united with Christ: he died, and we are counted as having died; he was raised, and we will live with him (Romans 6:8). Church traditions understand the mode and meaning of baptism differently; the lesson on baptism and the Lord's Supper across the traditions introduces these views, and the lesson on union with Christ explains being “in Christ.”
+## 不要容罪作王（12–14 节） | Do not let sin reign (verses 12–14)
 
-## 看自己是死的，也是活的 | Consider yourselves dead and alive
+事实在先，命令在后。所以不要容罪在必死的身上作王，不要把肢体献给罪作不义的器具，倒要把自己献给神，把肢体作义的器具献给神（12–13 节）。“肢体”说得很具体，是手、眼、口这些天天在用的。第 14 节是应许，也是理由：罪必不能作你们的主，因为你们不在律法之下，乃在恩典之下。保罗没有说信徒不会再犯罪。他说的是罪已经不是主人了，它的命令可以不听。<br>
+The fact comes first and the command second. So do not let sin reign in your mortal body, do not present your members to sin as instruments of unrighteousness, and present yourselves to God and your members as instruments of righteousness to God (verses 12–13). “Members” is concrete: hands, eyes, mouth, the things in daily use. Verse 14 is both a promise and a reason: sin will not have dominion over you, for you are under grace and no longer under law. Paul does not say believers will never sin again. He says sin is no longer the master, and its orders need not be obeyed.
 
-“基督既从死里复活，就不再死，死也不再作他的主了”（罗 6:9）。所以保罗说：“这样，你们向罪也当看自己是死的；向神在基督耶稣里，却当看自己是活的”（罗 6:11）。这样“看”，就是按照神已经做成的事来看自己。<br>
-“Christ, being raised from the dead, dies no more. Death no longer has dominion over him!” (Romans 6:9). So Paul says, “Thus consider yourselves also to be dead to sin, but alive to God in Christ Jesus our Lord” (Romans 6:11). To “consider” yourself this way is to see yourself according to what God has already done.
+## 两个主人（15–23 节） | Two masters (verses 15–23)
 
-接着是实际的吩咐：“不要容罪在你们必死的身上作王”（罗 6:12）；要“像从死里复活的人，将自己献给神，并将肢体作义的器具献给神”（罗 6:13）。保罗也给了一个应许：“罪必不能作你们的主”（罗 6:14）。<br>
-Then comes the practical command: “Therefore don’t let sin reign in your mortal body” (Romans 6:12); instead, “present yourselves to God as alive from the dead, and your members as instruments of righteousness to God” (Romans 6:13). Paul also gives a promise: “For sin will not have dominion over you” (Romans 6:14).
-
-## 作谁的奴仆？ | Whose servant?
-
-保罗又问一次：在恩典之下，就可以犯罪吗？他再答“断乎不可！”（罗 6:15）。然后他说：“你们献上自己作奴仆，顺从谁，就作谁的奴仆”（罗 6:16）。人总是在顺从一样东西。<br>
-Paul asks again whether being under grace means we may sin, and again answers, “May it never be!” (Romans 6:15). Then he says that when you present yourselves as servants and obey someone, “you are the servants of whomever you obey” (Romans 6:16). Everyone is obeying something.
-
-“感谢神！因为你们从前虽然作罪的奴仆，现今却从心里顺服了所传给你们道理的模范。你们既从罪里得了释放，就作了义的奴仆”（罗 6:17-18）。保罗说他是“照人的常话”来讲的（罗 6:19），用的是读者熟悉的奴仆比方。<br>
-“But thanks be to God, that, whereas you were bondservants of sin, you became obedient from the heart to that form of teaching to which you were delivered. Being made free from sin, you became bondservants of righteousness” (Romans 6:17-18). Paul says, “I speak in human terms” (Romans 6:19), using the familiar picture of slavery.
-
-## 工价和恩赐 | Wages and gift
-
-保罗问：“你们现今所看为羞耻的事，当日有什么果子呢？那些事的结局就是死”（罗 6:21）。可是现在，信徒“作了神的奴仆，就有成圣的果子，那结局就是永生”（罗 6:22）。<br>
-Paul asks, “What fruit then did you have at that time in the things of which you are now ashamed? For the end of those things is death” (Romans 6:21). But now, Paul tells believers, “having become servants of God, you have your fruit of sanctification and the result of eternal life” (Romans 6:22).
-
-这一章的最后一句是：“因为罪的工价乃是死；惟有神的恩赐，在我们的主基督耶稣里，乃是永生”（罗 6:23）。死是挣来的工价，永生却是白白的恩赐。<br>
-The chapter ends: “For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord” (Romans 6:23). Death is a wage that is earned; eternal life is a free gift.
+第 15 节把开头的问题换了个说法又问一遍：在恩典之下，就可以犯罪吗？断乎不可。这一次保罗用奴仆来讲。人把自己献给谁，顺从谁，就作谁的奴仆：或作罪的奴仆以至于死，或作顺命的奴仆以至成义（16 节）。照这句话，没有第三种人，没有谁是完全不属任何主人的。罗马的信徒从前作罪的奴仆，现在从心里顺服了所传给他们的道理，从罪里得了释放，就作了义的奴仆（17–18 节）。保罗请他们比一比两个主人给的结果。从前那些事，现在想起来是羞耻，结局是死（21 节）。现今作了神的奴仆，有成圣的果子，结局是永生（22 节）。最后一节把两边的差别归结在两个词上。罪给的是“工价”，是人挣来的，就是死。神给的是“恩赐”，是白得的，就是在我们的主基督耶稣里的永生（23 节）。<br>
+Verse 15 asks the opening question again in other words: shall we sin because we are under grace? May it never be. This time Paul speaks in terms of servants. To whomever people present themselves as servants to obey, his servants they are, whether of sin leading to death or of obedience leading to righteousness (verse 16). By this sentence there is no third kind of person, no one who belongs to no master at all. The believers in Rome were once servants of sin, and now they have become obedient from the heart to the teaching delivered to them and, being made free from sin, have become servants of righteousness (verses 17–18). Paul asks them to compare what the two masters give. The things of their former life they are now ashamed of, and the end of those things is death (verse 21). Now that they are servants of God they have fruit of sanctification, and the end is eternal life (verse 22). The last verse gathers the difference into two words. What sin pays is “wages,” something earned, and it is death. What God gives is a “free gift,” something unearned, and it is eternal life in Christ Jesus our Lord (verse 23).

@@ -3,8 +3,8 @@ title:
   zh: "读罗马书 16 章：问安的名单，罗马教会的面孔"
   en: "Reading Romans 16: a list of greetings and the faces of the Roman church"
 summary:
-  zh: "保罗在信的结尾举荐带信的非比，向二十多个人问安，又提醒教会防备制造分裂的人。这份名单让我们看见罗马教会是些什么人。"
-  en: "At the end of the letter Paul commends Phoebe, who carries it, greets more than twenty people by name, and warns the church against those who cause divisions. The list shows who the Roman church was."
+  zh: "保罗举荐姊妹非比，向罗马的许多同工和信徒问安，警戒他们躲避制造分裂的人，最后把荣耀归给那能坚固他们的独一全智的神。"
+  en: "Paul commends the sister Phoebe, greets many fellow workers and believers in Rome, warns them to avoid those who cause divisions, and ends by giving glory to the only wise God who is able to establish them."
 unit: read-romans
 order: 12
 minutes: 7
@@ -36,66 +36,58 @@ study:
 hard:
   q: { zh: "第 7 节的犹尼亚是谁？“在使徒中是有名望的”是什么意思？", en: "Who is Junia in verse 7, and what does “notable among the apostles” mean?" }
   a: { zh: "这里有两个问题。第一，这个名字是女名“犹尼亚”还是男名“犹尼亚斯”。早期教会的作者多把这人看作女性，古代文献里也找不到“犹尼亚斯”这个男名的例子，所以今天多数学者和译本认为是女性，很可能是安多尼古的妻子。第二，这句话是说他们“是有名望的使徒”，还是“为使徒们所熟知”。原文两种读法都有学者支持。如果取前一种，这里的“使徒”多半是广义的，指受差遣传福音的人，和十二使徒有分别（参林后 8:23；腓 2:25）。保罗确定告诉我们的是：他们比保罗先信主，曾和他一同坐监。", en: "There are two questions. First, whether the name is the feminine Junia or a masculine Junias. Early church writers mostly took the person to be a woman, and no example of the masculine name Junias has been found in ancient sources, so most scholars and translations today read a woman, very likely the wife of Andronicus. Second, whether the phrase means they were “notable apostles” or “well known to the apostles.” Scholars support each reading of the Greek. On the first, “apostles” is most likely used in the wider sense of people sent out with the gospel, distinct from the Twelve (compare 2 Corinthians 8:23; Philippians 2:25). What Paul tells us for certain is that they believed before he did and had been in prison with him." }
-reflect:
-  - { zh: "这份名单里的人，大多数我们只知道一个名字。你怎样看“只被神记得”的服事？", en: "Of most people on this list we know only a name. How do you regard service that is remembered by God alone?" }
-  - { zh: "保罗称鲁孚的母亲“就是我的母亲”。在教会里，谁曾这样待你？", en: "Paul calls the mother of Rufus his own mother too. Who in the church has treated you so?" }
 check:
-  - q: { zh: "保罗怎样介绍非比？", en: "How does Paul introduce Phoebe?" }
+  - q: { zh: "保罗请罗马的信徒怎样对待非比（2 节）？", en: "How does Paul ask the believers in Rome to treat Phoebe (verse 2)?" }
     options:
-      - { zh: "坚革哩教会的执事，素来帮助许多人", en: "A servant of the church at Cenchreae and a helper of many" }
-      - { zh: "罗马教会的创立者", en: "The founder of the Roman church" }
-      - { zh: "他的亲属", en: "His relative" }
+      - { zh: "为主接待她，按她的需要帮助她", en: "Receive her in the Lord and help her as she needs" }
+      - { zh: "先查问清楚她是哪一国的人", en: "First find out what nation she is from" }
+      - { zh: "请她立刻回到坚革哩去", en: "Send her straight back to Cenchreae" }
     answer: 0
-    explain: { zh: "一般认为这封信是由她带到罗马的。见罗马书 16:1-2。", en: "She is generally thought to have carried the letter to Rome. See Romans 16:1-2." }
-  - q: { zh: "百基拉和亚居拉为保罗做了什么？", en: "What had Prisca and Aquila done for Paul?" }
+    explain: { zh: "保罗请他们为主接待她，在她需用的事上帮助她，因为她素来帮助许多人，也帮助了保罗。", en: "Paul asks them to receive her in the Lord and assist her in whatever she needs, for she has been a helper of many and of Paul himself." }
+  - q: { zh: "百基拉和亚居拉为保罗做过什么（3–4 节）？", en: "What did Prisca and Aquila do for Paul (verses 3–4)?" }
     options:
-      - { zh: "为他的命将自己的颈项置之度外", en: "They risked their own necks for his life" }
-      - { zh: "替他写了这封信", en: "They wrote this letter for him" }
-      - { zh: "给他施洗", en: "They baptized him" }
+      - { zh: "为他的命把自己的颈项置之度外", en: "They risked their own necks for his life" }
+      - { zh: "替他代笔写下了这封罗马书", en: "They wrote this letter down for him" }
+      - { zh: "为他在罗马城里管理银库", en: "They kept the city treasury for him" }
     answer: 0
-    explain: { zh: "见罗马书 16:3-4。代笔写信的是德提（22 节）。", en: "See Romans 16:3-4. The one who penned the letter was Tertius (verse 22)." }
-  - q: { zh: "保罗劝教会怎样对待离间他们、背乎所学之道的人？", en: "How does Paul tell the church to treat those who cause divisions contrary to the teaching they learned?" }
+    explain: { zh: "他们是保罗在基督耶稣里的同工，为他的性命冒过险，他们家里还有教会聚会。", en: "They are Paul's fellow workers in Christ Jesus who risked their lives for him, and an assembly meets in their house." }
+  - q: { zh: "保罗说要躲避的是哪一种人（17–18 节）？", en: "What kind of person does Paul say to avoid (verses 17–18)?" }
     options:
-      - { zh: "留意，躲避他们", en: "Look out for them and turn away from them" }
-      - { zh: "请他们来讲道", en: "Invite them to preach" }
-      - { zh: "告到官府去", en: "Report them to the magistrates" }
+      - { zh: "离间人、背乎所学之道的", en: "Those who cause divisions against the teaching learned" }
+      - { zh: "只吃蔬菜、信心软弱的", en: "Those weak in faith who eat only vegetables" }
+      - { zh: "从外邦来、名字陌生的", en: "Those from abroad with unfamiliar names" }
     answer: 0
-    explain: { zh: "见罗马书 16:17。", en: "See Romans 16:17." }
+    explain: { zh: "这些人离间信徒，背乎所学之道，服事自己的肚腹，用花言巧语诱惑老实人。这和 14 章信心软弱的人不是一类。", en: "These people cause divisions contrary to the teaching, serve their own belly and deceive the innocent with smooth talk. They are a different kind from the weak in faith of chapter 14." }
+  - q: { zh: "结尾的颂赞说，谁能坚固信徒的心（25 节）？", en: "According to the closing doxology, who is able to establish believers (verse 25)?" }
+    options:
+      - { zh: "神", en: "God" }
+      - { zh: "保罗", en: "Paul" }
+      - { zh: "该犹", en: "Gaius" }
+    answer: 0
+    explain: { zh: "惟有神能照保罗所传的福音坚固他们的心。保罗把他们交在神手里，把荣耀归给独一全智的神。", en: "God is the one able to establish them according to the gospel Paul preaches. Paul commits them to God and gives glory to the only wise God." }
 ---
 
-## 我们的姊妹非比 | Phoebe, our sister
+## 举荐非比（1–2 节） | Phoebe commended (verses 1–2)
 
-“我对你们举荐我们的姊妹非比；她是坚革哩教会中的女执事”（罗 16:1）。坚革哩是哥林多的港口。古时带信的人常常同时是这封信的介绍人，所以保罗先举荐她。保罗说她“素来帮助许多人，也帮助了我”（罗 16:2）。“帮助”一词在当时常指出钱出力支持别人的人。<br>
-“I commend to you Phoebe, our sister, who is a servant of the assembly that is at Cenchreae” (Romans 16:1). Cenchreae was the port of Corinth. In the ancient world the bearer of a letter often introduced it as well, which is why Paul commends her first. He says “she herself also has been a helper of many, and of my own self” (Romans 16:2). The word for “helper” was often used of a patron who supported others with means and effort.
+保罗向罗马的信徒举荐一位姊妹非比，她是坚革哩教会中的女执事。他请他们为主接待她，她在什么事上需要帮助，就帮助她。理由是她素来帮助许多人，也帮助了保罗（2 节）。一个帮助过许多人的人，到了新地方也需要别人帮助，教会之间就是这样彼此相待的。<br>
+Paul commends to the believers in Rome a sister named Phoebe, a servant of the assembly at Cenchreae. He asks them to receive her in the Lord and to assist her in whatever matter she may need them. The reason is that she has been a helper of many, and of Paul himself (verse 2). Someone who has helped many needs help in turn on arriving in a new place, and this is how churches treat one another.
 
-## 百基拉和亚居拉 | Prisca and Aquila
+## 一长串问安（3–16 节） | A long list of greetings (verses 3–16)
 
-“问百基拉和亚居拉安。他们在基督耶稣里与我同工，也为我的命将自己的颈项置之度外”（罗 16:3-4）。这对夫妇是织帐棚的，在哥林多接待过保罗，后来在以弗所教导过亚波罗（徒 18:1-3, 26）。现在他们回到罗马，家里又有教会聚会（罗 16:5）。他们搬到哪里，哪里就有一处聚会的地方。<br>
-“Greet Prisca and Aquila, my fellow workers in Christ Jesus, who risked their own necks for my life” (Romans 16:3-4). This couple were tentmakers who had hosted Paul in Corinth and later instructed Apollos in Ephesus (Acts 18:1-3, 26). Now they are back in Rome, and a church again meets in their house (Romans 16:5). Wherever they moved, a meeting place appeared.
+保罗没有去过罗马，却叫得出二十多个人的名字。这张名单很容易被跳过去，细看却能看出初期教会的样子。头一对是百基拉和亚居拉，夫妻二人是保罗的同工，为他的性命把自己的颈项置之度外，他们家里有教会（3–5 节）。使徒行传 18 章记着他们和保罗一同织帐棚，又教导过亚波罗。名单里有犹太人，保罗称为“我亲属”的有好几位；也有许多外邦名字。有男有女：马利亚为他们多受劳苦，土非拿氏和土富撒氏为主劳苦，彼息氏在主里多受劳苦（6、12 节）。保罗提到鲁孚的母亲，说她就是他的母亲（13 节）。第 7 节的安多尼古和犹尼亚，本课的“难点”有说明。保罗形容这些人的话反复是这几个：在基督里，在主里，同工，劳苦，所亲爱的。他记得各人做过什么。这封讲了十五章教义的信，是写给一群有名有姓的人的。聚会的地方是各人的家（5、14、15 节）。<br>
+Paul has never been to Rome and yet can name more than twenty people. The list is easily skipped, and a closer look shows what the early church was like. The first pair is Prisca and Aquila, a married couple who are Paul's fellow workers, who risked their own necks for his life, and in whose house an assembly meets (verses 3–5). Acts 18 tells how they made tents with Paul and instructed Apollos. The list includes Jews, several of whom Paul calls “my relatives,” and many Gentile names. There are men and women: Mary labored much for them, Tryphaena and Tryphosa labor in the Lord, and Persis labored much in the Lord (verses 6, 12). Paul mentions the mother of Rufus and says she is a mother to him as well (verse 13). The hard spot in this lesson discusses Andronicus and Junia in verse 7. The words Paul uses of these people keep recurring: in Christ, in the Lord, fellow worker, labored, beloved. He remembers what each one did. This letter, with its fifteen chapters of teaching, is written to people with names. Their meeting places are homes (verses 5, 14, 15).
 
-## 劳苦的人 | Those who labored
+## 躲避离间的人（17–20 节） | Avoid those who cause divisions (verses 17–20)
 
-名单很长。保罗提到马利亚，“她为你们多受劳苦”（罗 16:6）；“为主劳苦的土非拿氏和土富撒氏”（罗 16:12）；“为主多受劳苦的彼息氏”（罗 16:12）。这四位都是女性。名单里一共有十位左右的妇女，保罗称她们为同工、劳苦的人。<br>
-The list is long. Paul mentions Mary, of whom the Chinese version says she labored much for the believers (Romans 16:6); “Tryphaena and Tryphosa, who labor in the Lord” (Romans 16:12); and “Persis, the beloved, who labored much in the Lord” (Romans 16:12). All four are women. About ten women appear in the list, and Paul calls them fellow workers and laborers.
+问安中间，保罗插进一段警戒。有人离间他们，叫他们跌倒，背乎所学之道，要留意躲避这样的人（17 节）。这种人的记号有两个。动机上，他们不服事主基督，只服事自己的肚腹。方法上，他们用花言巧语诱惑老实人的心（18 节）。彼此接纳是 14 到 15 章的主题，这里说的是另一类人，他们违背的是“所学之道”，就是使徒所传的福音。保罗要罗马的信徒在善上聪明，在恶上愚拙（19 节）。接着是一个应许：赐平安的神快要将撒但践踏在你们脚下（20 节）。这话让人想起创世记 3:15 女人的后裔要伤蛇的头。<br>
+In the middle of the greetings Paul inserts a warning. Some cause divisions and occasions of stumbling, contrary to the teaching they learned, and such people are to be watched and avoided (verse 17). They have two marks. In motive, they do not serve the Lord Jesus Christ and serve their own belly. In method, by smooth and flattering speech they deceive the hearts of the innocent (verse 18). Accepting one another was the theme of chapters 14 and 15, and here a different kind of person is in view, one who goes against “the teaching,” the gospel the apostles delivered. Paul wants the believers in Rome to be wise in what is good and innocent in what is evil (verse 19). A promise follows: the God of peace will quickly crush Satan under your feet (verse 20). This recalls Genesis 3:15, where the offspring of the woman will bruise the serpent's head.
 
-名单里的名字有犹太的，有希腊的，有拉丁的。学者指出，其中好几个是当时奴隶和被释放的奴隶常用的名字；“亚利多布家里的人”和“拿其数家在主里的人”（罗 16:10-11）很可能是大户人家里的仆人。罗马的教会里，不同出身的人在一起。<br>
-The names are Jewish, Greek, and Latin. Scholars note that several were common among slaves and freed slaves; “those who are of the household of Aristobulus” and “them of the household of Narcissus” (Romans 16:10-11) were probably servants in great houses. In the Roman church people of different origins were together.
+## 同工的问安（21–24 节） | Greetings from Paul's companions (verses 21–24)
 
-“又问在主蒙拣选的鲁孚和他母亲安；他的母亲就是我的母亲”（罗 16:13）。马可福音提到替耶稣背十字架的古利奈人西门是“亚历山大和鲁孚的父亲”（可 15:21）。马可福音传统上被认为是在罗马写的，所以有人推测这是同一个鲁孚。这只是推测。<br>
-“Greet Rufus, the chosen in the Lord, and his mother and mine” (Romans 16:13). Mark's Gospel says that Simon of Cyrene, who carried the cross for Jesus, was “the father of Alexander and Rufus” (Mark 15:21). Mark is traditionally thought to have been written in Rome, so some suppose this is the same Rufus. It remains a supposition.
+和保罗在一起的人也问罗马信徒安：提摩太，几位亲属，代笔写这封信的德提，接待保罗和全教会的该犹，城内管银库的以拉都，兄弟括土。保罗写信的时候身边也有一群人。<br>
+Those who are with Paul also send greetings to the believers in Rome: Timothy, several relatives, Tertius who wrote the letter down, Gaius who is host to Paul and to the whole assembly, Erastus the treasurer of the city, and Quartus the brother. Paul too has a company around him as he writes.
 
-## 留意躲避 | Look out and turn away
+## 颂赞（25–27 节） | Doxology (verses 25–27)
 
-问安的中间插进一个警告：“那些离间你们、叫你们跌倒、背乎所学之道的人，我劝你们要留意躲避他们”（罗 16:17）。保罗给了一个辨认的办法：这样的人“只服事自己的肚腹，用花言巧语诱惑那些老实人的心”（罗 16:18）。<br>
-A warning breaks into the greetings: “look out for those who are causing the divisions and occasions of stumbling, contrary to the doctrine which you learned, and turn away from them” (Romans 16:17). Paul gives a way to recognize them: such people serve “their own belly; and by their smooth and flattering speech, they deceive the hearts of the innocent” (Romans 16:18).
-
-接着是一个应许：“赐平安的神快要将撒但践踏在你们脚下”（罗 16:20）。这句话让人想起创世记 3:15 里女人的后裔要伤蛇的头。<br>
-Then comes a promise: “And the God of peace will quickly crush Satan under your feet” (Romans 16:20). The line recalls Genesis 3:15, where the woman's offspring is to bruise the serpent's head.
-
-## 代笔的德提 | Tertius, who wrote
-
-保罗身边的人也问安。其中一句很特别：“我这代笔写信的德提，在主里面问你们安”（罗 16:22）。保罗口述，德提执笔。这位抄写的人在信的末尾加上了自己的一句话。<br>
-Paul's companions send greetings too. One line stands out: “I, Tertius, who write the letter, greet you in the Lord” (Romans 16:22). Paul dictated and Tertius wrote. The scribe added a sentence of his own at the end.
-
-全书用颂赞结束。和合本在 16:25-27，说那“永古隐藏不言的奥秘”如今显明出来，“使他们信服真道”（罗 16:25-26）。这和书信开头的话相呼应（罗 1:5）。这段颂赞在古抄本里的位置不完全一样，所以有些英文译本把它放在第 14 章末尾。<br>
-The letter ends with a doxology. In the Chinese Union Version it stands at 16:25-27 and speaks of a mystery long kept silent and now made known, leading the nations to the obedience of faith. It echoes the opening of the letter (Romans 1:5). The doxology is placed differently in the ancient manuscripts, which is why some English versions print it at the end of chapter 14.
+最后三节是一句很长的颂赞。保罗把罗马的信徒交在神手里：惟有神能照他所传的福音坚固他们的心（25 节）。这福音是永古隐藏的奥秘，如今显明出来，借着众先知的书指示万国的民，使他们信服真道（26 节）。“信服真道”在 1:5 出现过，全信的开头和结尾用的是同一句话。结尾是：愿荣耀因耶稣基督归与独一全智的神，直到永远（27 节）。<br>
+The last three verses are one long doxology. Paul commits the believers in Rome to God: he is the one who is able to establish them according to the Good News Paul preaches (verse 25). This gospel is the mystery kept secret through long ages and now revealed, made known by the Scriptures of the prophets to all the nations for obedience of faith (verse 26). “Obedience of faith” appeared in 1:5, and the letter begins and ends with the same phrase. The close is: to the only wise God, through Jesus Christ, be the glory forever (verse 27).

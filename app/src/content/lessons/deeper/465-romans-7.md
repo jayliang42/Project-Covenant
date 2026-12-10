@@ -3,8 +3,8 @@ title:
   zh: "读罗马书 7 章：我所愿意的善，我反不做"
   en: "Reading Romans 7: the good I want to do, I do not do"
 summary:
-  zh: "保罗说信徒借着基督的身体，在律法上也是死了，好归于另一位。律法本是圣洁的，却叫人知道什么是罪，罪趁着机会叫人死。接着他写了一段挣扎：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做。”最后他呼喊：“我真是苦啊！谁能救我脱离这取死的身体呢？感谢神，靠着我们的主耶稣基督就能脱离了。”"
-  en: "Paul says believers have died to the law through the body of Christ, to belong to another. The law is holy, yet it makes sin known, and sin seizes the opportunity to bring death. Then he describes a struggle: “For the good which I desire, I don’t do; but the evil which I don’t desire, that I practice.” He cries out: “What a wretched man I am! Who will deliver me out of the body of this death? I thank God through Jesus Christ, our Lord!”"
+  zh: "信徒在律法上死了，归于复活的基督。律法是圣洁的，罪却借着诫命叫人死。保罗写出愿意行善却行不出来的挣扎，出路在主耶稣基督。"
+  en: "Believers have died to the law and belong to the risen Christ. The law is holy, and sin uses the commandment to bring death. Paul describes the struggle of wanting to do good and not doing it, and the way out is in Jesus Christ our Lord."
 unit: read-romans
 order: 6
 minutes: 7
@@ -36,54 +36,53 @@ study:
 hard:
   q: { zh: "14–25 节里挣扎的“我”是谁？是信主以前的保罗，还是信主以后的保罗？", en: "Who is the struggling “I” of verses 14–25: Paul before faith, or Paul as a believer?" }
   a: { zh: "这是罗马书里争论很久的问题。奥古斯丁晚年、路德和加尔文认为是信主以后的保罗，说明信徒一生都在和罪挣扎；他们指出这里用的是现在时，又说“我以内心顺服神的律”。另一些解经者认为是没有圣灵、只靠律法的人的光景（可能是保罗回顾，或代表以色列），因为第 8 章立刻说“如今，那些在基督耶稣里的就不定罪了”，第 6 章又说信徒已经脱离了罪的辖制。还有人认为两者都有。各种读法都同意：靠自己的力量守律法是做不到的，答案在基督和圣灵里（7:25；8:1-4）。", en: "This has long been debated. The later Augustine, Luther, and Calvin held it to be Paul as a believer, showing that Christians struggle with sin all their lives; they note the present tense and that he says he serves God's law with his mind. Other interpreters see the condition of someone without the Spirit relying on the law (perhaps Paul looking back, or Paul speaking for Israel), since chapter 8 at once says there is no condemnation in Christ Jesus and chapter 6 said believers are freed from sin's rule. Others think both are in view. All readings agree that keeping the law by one's own strength fails, and that the answer is found in Christ and the Spirit (7:25; 8:1-4)." }
-reflect:
-  - { zh: "你有没有“立志为善由得我，只是行出来由不得我”的经历？那是在什么事上？", en: "Have you known what it is like to want to do good yet fail to do it? In what area?" }
-  - { zh: "保罗在挣扎中转向“靠着我们的主耶稣基督”。你在挣扎的时候，通常转向哪里？", en: "In his struggle Paul turns to “Jesus Christ, our Lord.” Where do you usually turn when you struggle?" }
 check:
-  - q: { zh: "保罗用什么比喻说明信徒和律法的关系？", en: "With what analogy does Paul explain believers' relation to the law?" }
+  - q: { zh: "保罗用婚姻的比方说明什么（1–4 节）？", en: "What does Paul show by the comparison with marriage (verses 1–4)?" }
     options:
-      - { zh: "丈夫死了，妻子就脱离了约束", en: "A wife freed from the law of her husband when he dies" }
-      - { zh: "仆人和主人", en: "Servant and master" }
-      - { zh: "父亲和儿子", en: "Father and son" }
+      - { zh: "信徒在律法上死了，归于复活的基督", en: "Believers died to the law and belong to the risen Christ" }
+      - { zh: "信徒必须同时归属律法和基督两边", en: "Believers must belong to both the law and Christ" }
+      - { zh: "律法对死了的人仍然有约束的权柄", en: "The law still binds those who have died" }
     answer: 0
-    explain: { zh: "见罗马书 7:1-4。", en: "See Romans 7:1-4." }
-  - q: { zh: "保罗怎样评价律法？", en: "How does Paul describe the law?" }
+    explain: { zh: "律法管人只管到死为止。信徒借着基督的身体在律法上死了，就归于那从死里复活的，结果子给神。", en: "The law has authority only until death. Believers died to the law through the body of Christ and are joined to him who was raised, to bear fruit to God." }
+  - q: { zh: "保罗怎样评价律法本身（12 节）？", en: "How does Paul assess the law itself (verse 12)?" }
     options:
-      - { zh: "律法是圣洁的，诫命也是圣洁、公义、良善的", en: "The law is holy, and the commandment holy, righteous, and good" }
-      - { zh: "律法是罪", en: "The law is sin" }
-      - { zh: "律法没有用", en: "The law is useless" }
+      - { zh: "圣洁、公义、良善", en: "Holy, righteous and good" }
+      - { zh: "就是罪恶的根源", en: "The very source of sin" }
+      - { zh: "已经没有用处了", en: "Of no further use" }
     answer: 0
-    explain: { zh: "见罗马书 7:7, 12。", en: "See Romans 7:7, 12." }
-  - q: { zh: "保罗在第 24 节呼喊什么？", en: "What does Paul cry out in verse 24?" }
+    explain: { zh: "律法是圣洁的，诫命也是圣洁、公义、良善的。叫人死的是罪，罪趁着机会借诫命发动。", en: "The law is holy, and the commandment holy, righteous and good. What brings death is sin, which takes its occasion through the commandment." }
+  - q: { zh: "14–23 节里的“我”，缺少的是什么（18 节）？", en: "What does the “I” of verses 14–23 lack (verse 18)?" }
     options:
-      - { zh: "我真是苦啊！谁能救我脱离这取死的身体呢", en: "What a wretched man I am! Who will deliver me?" }
-      - { zh: "我已经完全了", en: "I am already perfect" }
-      - { zh: "我不需要帮助", en: "I need no help" }
+      - { zh: "行出善来的力量", en: "Power to carry out the good" }
+      - { zh: "对于善恶的知识", en: "Knowledge of good and evil" }
+      - { zh: "愿意为善的心志", en: "Any desire to do good" }
     answer: 0
-    explain: { zh: "下一节就感谢神。见罗马书 7:24-25。", en: "The next verse thanks God. See Romans 7:24-25." }
+    explain: { zh: "他知道善，也愿意为善，喜欢神的律。他说立志为善由得我，只是行出来由不得我。", en: "He knows the good, wants to do it and delights in God's law. He says that to will is present with him, and doing what is good is not." }
+  - q: { zh: "这一章末了的喊叫得到了什么回答（25 节）？", en: "What answer does the cry at the end of the chapter receive (verse 25)?" }
+    options:
+      - { zh: "靠着主耶稣基督就能脱离", en: "Deliverance through Jesus Christ our Lord" }
+      - { zh: "更加努力遵行律法就可以", en: "Trying harder to keep the law" }
+      - { zh: "这样的挣扎是没有出路的", en: "There is no way out of the struggle" }
+    answer: 0
+    explain: { zh: "他问的是谁能救他。回答是：感谢神，靠着我们的主耶稣基督就能脱离了。下一章接着讲这出路。", en: "He asks who will deliver him. The answer: thanks be to God through Jesus Christ our Lord. The next chapter goes on to describe this way out." }
 ---
 
-## 归于那从死里复活的 | Joined to the one raised from the dead
+## 在律法上死了（1–6 节） | Dead to the law (verses 1–6)
 
-“读罗马书 6 章：向罪死，向神活”一课说，信徒向罪是死的。保罗接着用婚姻作比喻：丈夫死了，妻子就脱离了丈夫的律法（罗 7:2-3）。同样，信徒“借着基督的身体，在律法上也是死了，叫你们归于别人，就是归于那从死里复活的，叫我们结果子给神”（罗 7:4）。现在信徒按着心灵的新样服事主，“不按着仪文的旧样”（罗 7:6）。<br>
-The lesson on Romans 6 said that believers are dead to sin. Paul now uses marriage as a picture: when a husband dies, his wife is released from the law of the husband (Romans 7:2-3). In the same way, believers “were made dead to the law through the body of Christ, that you would be joined to another, to him who was raised from the dead, that we might produce fruit to God” (Romans 7:4). Now believers “serve in newness of the spirit” (Romans 7:6).
+上一章说信徒向罪死了，这一章说信徒向律法也死了。保罗用婚姻作比方：女人被律法约束，是在丈夫活着的时候；丈夫死了，她就脱离了这律法，可以归于别人（2–3 节）。律法管人只管到死为止。信徒借着基督的身体，在律法上也是死了，叫他们归于那从死里复活的，为的是结果子给神（4 节）。从前在肉体里的时候，恶欲借着律法在肢体中发动，结的是死亡的果子。现在脱离了律法，就按着心灵的新样服事主，不按着仪文的旧样（6 节）。<br>
+The previous chapter said believers died to sin, and this one says they have died to the law as well. Paul uses marriage as a comparison: a woman is bound by law to her husband while he lives, and if he dies she is discharged from that law and may be joined to another (verses 2–3). The law has authority over a person only until death. Believers were made dead to the law through the body of Christ, so as to be joined to him who was raised from the dead and to bear fruit to God (verse 4). Formerly, in the flesh, sinful passions worked through the law in their members and bore fruit for death. Now, discharged from the law, they serve in newness of the spirit and not in oldness of the letter (verse 6).
 
-## 律法是罪吗？ | Is the law sin?
+## 律法是罪吗（7–13 节） | Is the law sin (verses 7–13)
 
-“这样，我们可说什么呢？律法是罪吗？断乎不是！”（罗 7:7）。律法叫人认识罪：若不是律法说“不可起贪心”，保罗就不知何为贪心（罗 7:7）。可是罪“趁着机会，就借着诫命叫诸般的贪心在我里头发动”（罗 7:7-8）。问题不在律法，在于罪：“这样看来，律法是圣洁的，诫命也是圣洁、公义、良善的。”（罗 7:12）。<br>
-“What shall we say then? Is the law sin? May it never be!” (Romans 7:7). The law shows people what sin is; Paul would not have known coveting unless the law had said, “You shall not covet” (Romans 7:7). Yet sin, “finding occasion through the commandment, produced in me all kinds of coveting” (Romans 7:8). The fault lies with sin, and the law is good: Paul calls it holy, and says “the commandment holy, and righteous, and good” (Romans 7:12).
+话说到这里，有人会以为保罗看律法是坏东西。他问：律法是罪吗？断乎不是（7 节）。律法的作用是叫人知罪。他举了第十条诫命为例：若不是律法说“不可起贪心”，他就不知道什么是贪心。这一条管的是心里的事，外面看不出来。罪就趁着机会，借着诫命在他里头发动各样的贪心（8 节）。问题出在罪，不在诫命。所以他下结论：律法是圣洁的，诫命也是圣洁、公义、良善的（12 节）。叫人死的是罪。罪借着良善的东西叫人死，就显出它真是罪，恶到了极处（13 节）。<br>
+At this point someone might think Paul regards the law as a bad thing. He asks: is the law sin? May it never be (verse 7). The function of the law is to make sin known. He takes the tenth commandment as his example: had the law not said, “You shall not covet,” he would not have known what coveting is. This commandment governs what is in the heart and cannot be seen from outside. Sin, finding its occasion, produced in him through the commandment all kinds of coveting (verse 8). The fault lies with sin and not with the commandment. So he concludes: the law is holy, and the commandment holy, righteous and good (verse 12). What brings death is sin. By working death through what is good, sin is shown to be sin and to be sinful beyond measure (verse 13).
 
-## 我所愿意的善，我反不做 | The good I want to do, I do not do
+## 愿意的不做，不愿意的倒去做（14–23 节） | Not doing what I want, doing what I hate (verses 14–23)
 
-“因为我所做的，我自己不明白；我所愿意的，我并不做；我所恨恶的，我倒去做。”（罗 7:15）。“立志为善由得我，只是行出来由不得我。”（罗 7:18）。“我觉得肢体中另有个律和我心中的律交战”（罗 7:23）。许多人读到这里，都觉得说的就是自己。<br>
-“For I don’t know what I am doing. For I don’t practice what I desire to do; but what I hate, that I do” (Romans 7:15). “For desire is present with me, but I don’t find it doing that which is good” (Romans 7:18). “But I see a different law in my members, warring against the law of my mind” (Romans 7:23). Many readers find their own experience described here.
+这一段里的“我”是谁，是信主以前的人还是信主以后的人，解经者看法不同，本课的“难点”列出了几种理解。经文本身描写的是一种里外不一的光景。律法是属灵的，我却是属肉体的，是已经卖给罪了（14 节）。我所愿意的，我并不做；我所恨恶的，我倒去做（15 节）。这个人不是不知道善，他愿意为善，也喜欢神的律（22 节）。他缺的是行出来的力量：立志为善由得我，只是行出来由不得我（18 节）。他在自己肢体中发现另有个律，和他心中的律交战，把他掳去（23 节）。这段话说明了一件事：光有律法，光有好的愿望，都不能叫人行善。知道该做什么和做得出来之间有一段距离，律法填不上。<br>
+Who the “I” of this passage is, a person before coming to faith or after, is a point on which interpreters differ, and the hard spot in this lesson sets out the main readings. The text itself describes a state of inner division. The law is spiritual, and I am fleshly, sold under sin (verse 14). What I desire, I do not practice, and what I hate, that I do (verse 15). This person does not lack knowledge of the good; he desires to do good and delights in God's law (verse 22). What he lacks is power to carry it out: to will is present with me, and doing what is good is not (verse 18). He finds another law in his members warring against the law of his mind and bringing him into captivity (verse 23). The passage makes one thing clear: neither the law alone nor good intentions alone can make a person do good. There is a gap between knowing what to do and being able to do it, and the law cannot fill it.
 
-## 这里的“我”是谁？ | Who is the “I”?
+## 谁能救我（24–25 节） | Who will deliver me (verses 24–25)
 
-解经者对这段的“我”有不同的看法。有人认为保罗在描写信徒的经历：已经重生的人，仍然在和罪挣扎。也有人认为他在描写未信之人、或在律法之下的以色列，从基督里回头看那种无力的光景。还有人认为这段经文的重点是律法本身无力使人行善，并不在于描写某一个阶段。无论采取哪一种看法，解经者都同意：答案不在人更加努力，在于基督和圣灵，就是下一章要讲的。<br>
-Interpreters hold different views on the “I” in this passage. Some think Paul describes the experience of believers: people who have been born again still struggle with sin. Others think he describes an unbeliever, or Israel under the law, looking back from Christ at that helpless condition. Still others think the passage's point is that the law itself cannot make people do good, with no particular stage of life in view. Whatever view they take, interpreters agree that the answer lies in Christ and the Spirit, the subject of the next chapter, and not in trying harder.
-
-## 谁能救我？ | Who will deliver me?
-
-“我真是苦啊！谁能救我脱离这取死的身体呢？感谢神，靠着我们的主耶稣基督就能脱离了。”（罗 7:24-25）。保罗的呼喊转成了感谢。如果你一再在同一件事上跌倒，不要因此认定神已经放弃你；可以继续向神认罪、求帮助，也让可信任的信徒陪你同行。如果是难以摆脱的习惯或成瘾，寻求专业的帮助也是对的。<br>
-“What a wretched man I am! Who will deliver me out of the body of this death? I thank God through Jesus Christ, our Lord!” (Romans 7:24-25). Paul's cry turns into thanksgiving. If you keep falling in the same area, do not conclude that God has given up on you; keep confessing to God and asking for help, and let a believer you trust walk with you. If it is a habit or an addiction that is hard to break, seeking professional help is also right.
+挣扎到了头，是一声喊叫：我真是苦啊，谁能救我脱离这取死的身体呢（24 节）？他问的是“谁”，没有问“什么办法”。他需要的是一位拯救者。回答紧接着来：感谢神，靠着我们的主耶稣基督就能脱离了（25 节）。这一章到这里结束。下一章头一句就说，那些在基督耶稣里的就不定罪了，又讲到圣灵成就了律法做不到的事（8:1–4）。7 章和 8 章要连着读。<br>
+The struggle ends in a cry: what a wretched man I am! Who will deliver me out of the body of this death (verse 24)? He asks “who” and does not ask “by what method.” What he needs is a deliverer. The answer follows at once: I thank God through Jesus Christ our Lord (verse 25). The chapter ends here. The next chapter opens by saying there is now no condemnation for those who are in Christ Jesus, and goes on to tell how the Spirit accomplishes what the law could not (8:1–4). Chapters 7 and 8 are to be read together.

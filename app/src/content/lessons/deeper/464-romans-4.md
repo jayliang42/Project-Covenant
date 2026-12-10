@@ -3,8 +3,8 @@ title:
   zh: "读罗马书 4 章：亚伯拉罕信神，这就算为他的义"
   en: "Reading Romans 4: Abraham believed God, and it was credited to him as righteousness"
 summary:
-  zh: "保罗用亚伯拉罕说明人怎样称义：“亚伯拉罕信神，这就算为他的义。”他称义是在受割礼以前，所以他是一切信的人的父，不论受没受割礼。亚伯拉罕在无可指望的时候仍然信神的应许，这话也是为我们写的。"
-  en: "Paul uses Abraham to show how people are justified: “Abraham believed God, and it was accounted to him for righteousness.” He was justified before he was circumcised, so he is father of all who believe, circumcised or not. Abraham believed God's promise when there was no ground for hope, and this was written for us too."
+  zh: "保罗用亚伯拉罕证明称义是因着信：他信神，就算为他的义，那时他还没有受割礼，律法也还没有赐下。这话也是为信那叫耶稣复活之神的人写的。"
+  en: "Paul uses Abraham to prove that justification is by faith: he believed God and it was counted to him as righteousness, before he was circumcised and before the law was given. This was written also for those who believe in the God who raised Jesus."
 unit: read-romans
 order: 3
 minutes: 7
@@ -36,54 +36,58 @@ study:
 hard:
   q: { zh: "“算为义”是什么意思？是说神把没有义的人当作有义，好像假装一样吗？", en: "What does “accounted as righteousness” mean? Does God pretend that the unrighteous are righteous?" }
   a: { zh: "“算为”原是会计用语，指记在某人的账上。神学上对它有不同的说明：宗教改革的传统强调“归算”，基督的义被算在信的人身上，所以神的宣告建立在基督所成就的事上，并非假装；天主教的传统强调神在称义时也使人内里成为义；东正教强调与基督的联合。各传统都同意：称义的根据是神的恩典和基督的工作，信心是接受它的方式，神的宣告是真实的。", en: "“Accounted” is a bookkeeping term, meaning credited to someone's account. Theological traditions explain it differently: the Reformation tradition stresses imputation, Christ's righteousness credited to believers, so God's declaration rests on what Christ accomplished and involves no pretence; the Catholic tradition stresses that in justifying God also makes people inwardly righteous; the Orthodox stress union with Christ. All agree that justification rests on God's grace and Christ's work, that faith receives it, and that God's declaration is true." }
-reflect:
-  - { zh: "亚伯拉罕“在无可指望的时候，因信仍有指望”。你生活里有哪件事看起来没有指望？你可以怎样把它交给神？", en: "“Besides hope, Abraham in hope believed.” What in your life looks hopeless? How could you entrust it to God?" }
-  - { zh: "你是否有时觉得要先做得够好，神才会接纳你？这一章对你有什么提醒？", en: "Do you sometimes feel you must be good enough before God will accept you? What does this chapter suggest to you?" }
 check:
-  - q: { zh: "按 4:3，亚伯拉罕怎样称义？", en: "According to 4:3, how was Abraham justified?" }
+  - q: { zh: "创世记 15:6 说亚伯拉罕凭什么被算为义（3 节）？", en: "According to Genesis 15:6, on what basis was Abraham counted righteous (verse 3)?" }
     options:
-      - { zh: "他信神，这就算为他的义", en: "He believed God, and it was credited to him as righteousness" }
-      - { zh: "他受了割礼", en: "He was circumcised" }
-      - { zh: "他献了以撒", en: "He offered Isaac" }
+      - { zh: "他信神", en: "He believed God" }
+      - { zh: "他受割礼", en: "He was circumcised" }
+      - { zh: "他守律法", en: "He kept the law" }
     answer: 0
-    explain: { zh: "见罗马书 4:3；创世记 15:6。", en: "See Romans 4:3; Genesis 15:6." }
-  - q: { zh: "亚伯拉罕称义是在受割礼以前还是以后？", en: "Was Abraham justified before or after circumcision?" }
+    explain: { zh: "经上说亚伯拉罕信神，这就算为他的义。保罗用这节经文证明称义是因着信。", en: "Scripture says Abraham believed God, and it was accounted to him for righteousness. Paul uses this verse to prove that justification is by faith." }
+  - q: { zh: "保罗用工价的比方说明什么（4–5 节）？", en: "What does Paul show by the comparison with wages (verses 4–5)?" }
+    options:
+      - { zh: "称义不是做工挣来的，是因信白得的", en: "Justification is not earned by work; it is given to faith" }
+      - { zh: "做工越多的人，在神面前就越有义", en: "The more work, the more righteousness before God" }
+      - { zh: "信的人从此以后就不必再做任何工", en: "Believers need never work again" }
+    answer: 0
+    explain: { zh: "做工得的工价是该得的，不算恩典。不做工、只信称罪人为义的神，他的信就算为义。", en: "Wages for work are owed and are not grace. To the one who does not work and believes in him who justifies the ungodly, faith is counted as righteousness." }
+  - q: { zh: "亚伯拉罕算为义，是在受割礼以前还是以后（10 节）？", en: "Was Abraham counted righteous before or after he was circumcised (verse 10)?" }
     options:
       - { zh: "以前", en: "Before" }
       - { zh: "以后", en: "After" }
-      - { zh: "同一天", en: "On the same day" }
+      - { zh: "同时", en: "At the same time" }
     answer: 0
-    explain: { zh: "见罗马书 4:10。", en: "See Romans 4:10." }
-  - q: { zh: "保罗说亚伯拉罕是谁的父？", en: "Of whom does Paul say Abraham is the father?" }
+    explain: { zh: "他是在未受割礼的时候算为义的。割礼是后来的印证，所以他也作了未受割礼而信之人的父。", en: "He was counted righteous while uncircumcised. Circumcision came later as a seal, and so he is also the father of those who believe without being circumcised." }
+  - q: { zh: "亚伯拉罕在无可指望的时候，信心靠的是什么（20–21 节）？", en: "When there was no ground for hope, on what did Abraham's faith rest (verses 20–21)?" }
     options:
-      - { zh: "一切信的人，不论受没受割礼", en: "All who believe, circumcised or not" }
-      - { zh: "只有犹太人", en: "Only Jews" }
-      - { zh: "只有祭司", en: "Only priests" }
+      - { zh: "神所应许的必能做成", en: "God is able to do what he promised" }
+      - { zh: "自己的身体还很强健", en: "His own body was still strong" }
+      - { zh: "撒拉有把握能够生育", en: "Sarah was sure she could bear a child" }
     answer: 0
-    explain: { zh: "见罗马书 4:11-12, 16。", en: "See Romans 4:11-12, 16." }
+    explain: { zh: "他想到了自己和撒拉的情形，信心却不软弱。他仰望神的应许，满心相信神所应许的必能做成。", en: "He considered his own state and Sarah's, and his faith did not weaken. He looked to God's promise, fully assured that God was able to perform what he had promised." }
 ---
 
-## 亚伯拉罕信神 | Abraham believed God
+## 亚伯拉罕信神（1–8 节） | Abraham believed God (verses 1–8)
 
-“读罗马书 3 章：世人都犯了罪，如今却白白地称义”一课说，人称义是因着信。保罗接着问：那么我们的祖宗亚伯拉罕呢？保罗说，倘若亚伯拉罕是因行为称义，“就有可夸的；只是在神面前并无可夸”（罗 4:2）。经上说：“亚伯拉罕信神，这就算为他的义。”（罗 4:3）。这里保罗引用的是创世记 15:6。<br>
-The lesson on Romans 3 said that people are justified by faith. Paul then asks: what about our forefather Abraham? Paul says that if Abraham was justified by works, “he has something to boast about, but not toward God” (Romans 4:2). Scripture says, “Abraham believed God, and it was accounted to him for righteousness” (Romans 4:3). Paul is quoting Genesis 15:6.
+犹太人以亚伯拉罕为祖宗，他若是因行为称义的，保罗前面的话就站不住。保罗问：经上说什么呢？他引创世记 15:6：亚伯拉罕信神，这就算为他的义（3 节）。“算”是记账的词，这一章里用了许多次。保罗用工价来说明。做工的人得工价，那是他该得的，不算恩典。称义却是另一回事：不做工的，只信那称罪人为义的神，他的信就算为义（5 节）。“称罪人为义”是很重的话，神称为义的，是本来不义的人。保罗再请大卫作见证，引诗篇 32:1–2：得赦免其过、遮盖其罪的人是有福的，主不算为有罪的人是有福的（7–8 节）。算为义的另一面，就是不算为有罪。“算为义”的意思，本课的“难点”有进一步说明。<br>
+The Jews regard Abraham as their forefather, and if he was justified by works, what Paul has said cannot stand. Paul asks: what does the Scripture say? He cites Genesis 15:6: Abraham believed God, and it was accounted to him for righteousness (verse 3). “Accounted” is a bookkeeping word, and it is used many times in this chapter. Paul explains by wages. To one who works, the pay is what is owed and is not counted as grace. Justification is another matter: the one who does no work and believes in him who justifies the ungodly has his faith accounted for righteousness (verse 5). “Justifies the ungodly” is a weighty phrase, for those God declares righteous are people who were not righteous. Paul then calls David as a witness, citing Psalm 32:1–2: blessed are those whose iniquities are forgiven and whose sins are covered, and blessed is the man whom the Lord will by no means charge with sin (verses 7–8). The other side of being counted righteous is not being charged with sin. The hard spot in this lesson says more about what “counted as righteous” means.
 
-## 不做工的，只信 | Faith counted as righteousness
+## 在受割礼以前（9–12 节） | Before circumcision (verses 9–12)
 
-保罗用工价作比喻：做工的得工价，那是该得的；“惟有不做工的，只信称罪人为义的神，他的信就算为义。”（罗 4:5）。神称“罪人”为义，这是恩典。保罗又引大卫的话：“得赦免其过、遮盖其罪的，这人是有福的。”（罗 4:7，引自诗 32:1）。<br>
-Paul uses the picture of wages: a worker's pay is owed to him. “But to him who doesn’t work, but believes in him who justifies the ungodly, his faith is accounted for righteousness” (Romans 4:5). God counts the ungodly as righteous; that is grace. Paul also quotes David: “Blessed are they whose iniquities are forgiven, whose sins are covered” (Romans 4:7, quoting Psalm 32:1).
+这福是单给受割礼的人吗？保罗只问了一个时间上的问题：亚伯拉罕算为义，是在受割礼的时候，还是在未受割礼的时候？是在未受割礼的时候（10 节）。创世记里，算为义记在 15 章，割礼到 17 章才有。所以割礼不是称义的原因，它是一个印证，印证他未受割礼时因信所得的义（11 节）。这样，亚伯拉罕就作了两种人的父：未受割礼而信的人，和受了割礼又照他的信心去行的人（11–12 节）。<br>
+Is this blessing only for the circumcised? Paul asks a single question of timing: was righteousness counted to Abraham when he was circumcised or when he was uncircumcised? When he was uncircumcised (verse 10). In Genesis the counting of righteousness is recorded in chapter 15, and circumcision comes only in chapter 17. So circumcision is not the cause of justification; it is a seal of the righteousness of the faith he had while uncircumcised (verse 11). In this way Abraham is the father of two kinds of people: those who believe without being circumcised, and those who are circumcised and also walk in the steps of his faith (verses 11–12).
 
-## 在受割礼以前 | Before he was circumcised
+## 应许不是借着律法（13–17 节） | The promise is not through the law (verses 13–17)
 
-保罗问：亚伯拉罕被算为义，是在受割礼的时候，还是在未受割礼的时候？答案是在未受割礼的时候（罗 4:9-10）。割礼是后来才有的，是“作他未受割礼的时候因信称义的印证”（罗 4:11）。所以，亚伯拉罕是“一切未受割礼而信之人的父”，也是受割礼而跟随他信心脚踪之人的父（罗 4:11-12）。在神的家里，犹太人和外邦人都因信而来。<br>
-Paul asks: was Abraham counted righteous when he was circumcised, or before? The answer is before (Romans 4:9-10). Circumcision came later, as “a seal of the righteousness of the faith which he had while he was in uncircumcision” (Romans 4:11). So Abraham is “the father of all those who believe, though they might be in uncircumcision,” and also the father of the circumcised who walk in the steps of his faith (Romans 4:11-12). In God's family, Jews and Gentiles alike come by faith.
+神应许亚伯拉罕和他的后裔承受世界，这应许是因信而得的义赐下的，和律法无关（13 节）。若是属律法的人才得为后嗣，信就归于虚空，应许也废弃了。律法带来的是过犯和忿怒，它不能使应许成就（15 节）。第 16 节把几个词连成一条线：本乎信，所以属乎恩，所以应许定然归给一切后裔。应许若靠人守律法，就没有把握；它靠的是神的恩，所以是牢靠的。亚伯拉罕因此是“我们世人的父”，正如创世记 17:5 说他作多国的父。<br>
+God promised Abraham and his offspring that he would be heir of the world, and this promise came through the righteousness of faith, with the law playing no part (verse 13). If those who are of the law are the heirs, faith is made void and the promise is of no effect. What the law brings is transgression and wrath, and it cannot bring the promise to pass (verse 15). Verse 16 links several terms into one line: it is of faith, so that it may be according to grace, so that the promise may be sure to all the offspring. If the promise depended on people keeping the law there would be no certainty; it rests on God's grace, and so it is firm. Abraham is therefore “the father of us all,” as Genesis 17:5 says he is a father of many nations.
 
-## 在无可指望的时候，因信仍有指望 | In hope against hope
+## 亚伯拉罕的信是什么样的（17–22 节） | What Abraham's faith was like (verses 17–22)
 
-“亚伯拉罕所信的，是那叫死人复活、使无变为有的神”（罗 4:17）。“他在无可指望的时候，因信仍有指望”（罗 4:18）。他将近百岁，撒拉也早已不能生育，可是他“仰望神的应许，总没有因不信心里起疑惑，反倒因信心里得坚固，将荣耀归给神，且满心相信神所应许的必能做成”（罗 4:20-21）。从创世记的记载看，亚伯拉罕也有过软弱和疑惑（创 16; 17:17）；保罗说的，是他在关键时刻仍然信靠神的应许。<br>
-Abraham believed in “God, who gives life to the dead, and calls the things that are not, as though they were” (Romans 4:17). “Besides hope, Abraham in hope believed” (Romans 4:18). He was about a hundred years old, and Sarah had long been unable to bear children, yet “looking to the promise of God, he didn’t waver through unbelief, but grew strong through faith, giving glory to God, and being fully assured that what he had promised, he was also able to perform” (Romans 4:20-21). The Genesis account shows that Abraham also had moments of weakness and doubt (Genesis 16; 17:17); Paul speaks of how, at the decisive points, he still trusted God's promise.
+保罗接着描写这信。他所信的是那叫死人复活、使无变为有的神（17 节）。他的处境是无可指望的：自己将近百岁，身体如同已死，撒拉的生育也已经断绝（19 节）。他没有装作看不见这些。经文说他“想到”了，信心却没有软弱。他看着应许，将荣耀归给神，满心相信神所应许的必能做成（20–21 节）。照这里的话，信心是看准了那位应许的神是谁，并不是凭空的乐观。所以这就算为他的义（22 节）。创世记也记下了亚伯拉罕的软弱，例如 16 章夏甲的事。保罗在这里说的是他一生的方向。<br>
+Paul goes on to describe this faith. The one he believed is the God who gives life to the dead and calls the things that are not as though they were (verse 17). His situation was beyond hope: he was about a hundred years old, his body as good as dead, and Sarah's womb was dead too (verse 19). He did not pretend not to see this. The text says he considered it, and his faith did not weaken. He looked to the promise, gave glory to God, and was fully assured that what God had promised he was able to perform (verses 20–21). By this account faith is a settled view of who the promising God is, and it is no baseless optimism. Therefore it was counted to him as righteousness (verse 22). Genesis also records Abraham's weaknesses, such as the matter of Hagar in chapter 16. What Paul speaks of here is the direction of his whole life.
 
-## 也是为我们写的 | Written for us too
+## 也是为我们写的（23–25 节） | Written for our sake also (verses 23–25)
 
-“算为他义”的这句话“不是单为他写的，也是为我们将来得算为义之人写的，就是我们这信神使我们的主耶稣从死里复活的人”（罗 4:23-24）。“耶稣被交给人，是为我们的过犯；复活，是为叫我们称义”（罗 4:25）。<br>
-Paul says the words “credited to him for righteousness” were written for us also, “to whom it will be accounted, who believe in him who raised Jesus, our Lord, from the dead, who was delivered up for our trespasses, and was raised for our justification” (Romans 4:23-25).
+“算为他义”这句话是为亚伯拉罕写的，也是为后来的人写的，就是信神使我们的主耶稣从死里复活的人（24 节）。亚伯拉罕信的是叫死人复活的神，基督徒信的是同一位神，他已经叫耶稣复活了。最后一节把福音的两面说在一起：耶稣被交给人，是为我们的过犯；复活，是为叫我们称义（25 节）。<br>
+The words “it was accounted to him” were written for Abraham's sake and also for those who came later, who believe in him who raised Jesus our Lord from the dead (verse 24). Abraham believed in the God who raises the dead, and Christians believe in the same God, who has already raised Jesus. The last verse states two sides of the gospel together: Jesus was delivered up for our trespasses, and was raised for our justification (verse 25).

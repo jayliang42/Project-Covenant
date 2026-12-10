@@ -3,8 +3,8 @@ title:
   zh: "读罗马书 1 章：我不以福音为耻，神的义和神的忿怒"
   en: "Reading Romans 1: not ashamed of the gospel; God's righteousness and God's wrath"
 summary:
-  zh: "保罗向他还没有去过的罗马教会介绍自己和他所传的福音：“我不以福音为耻，这福音本是神的大能，要救一切相信的。”神的义在福音上显明；神的忿怒也从天上显明在人一切的不虔不义上，因为人把神的荣耀变为偶像。"
-  en: "Paul introduces himself and his gospel to the Roman church he has not yet visited: “I am not ashamed of the Good News, for it is the power of God for salvation for everyone who believes.” God's righteousness is revealed in it; God's wrath is also revealed against all ungodliness, because people exchanged God's glory for idols."
+  zh: "保罗向罗马的信徒介绍自己和他所传的福音：这福音是神的大能，要救一切相信的。接着他说明，人不荣耀神，神的忿怒就显明在人的不虔不义上。"
+  en: "Paul introduces himself and his gospel to the believers in Rome: the gospel is the power of God for salvation to everyone who believes. He then shows that people do not glorify God, and God's wrath is revealed against their ungodliness and unrighteousness."
 unit: read-romans
 order: 1
 minutes: 8
@@ -36,59 +36,53 @@ study:
 hard:
   q: { zh: "26–27 节常被用在同性关系的讨论上。应当怎样读？", en: "Verses 26–27 are often cited in discussions of same-sex relationships. How should they be read?" }
   a: { zh: "历代教会和今天多数传统把这两节理解为保罗把同性性行为列为违背神创造次序的罪；近几十年也有一些学者和教会提出不同的解读，认为保罗针对的是当时特定的做法，例如剥削性的关系。这是今天教会里有争议的问题。同时要留意上下文：保罗在 29–31 节接着列出嫉妒、争竞、谗毁、背约、无怜悯等许多罪，紧接着第 2 章就对论断别人的人说“你在什么事上论断人，就在什么事上定自己的罪”。这段经文的目的是说明所有人都需要福音，不能拿来单独针对某一群人，更不能成为轻视或伤害任何人的理由。", en: "Through church history and in most traditions today, these verses have been read as Paul naming same-sex sexual acts as sin against God's created order; in recent decades some scholars and churches have offered different readings, arguing that Paul addressed particular practices of his time, such as exploitative relationships. This is disputed in the church today. The context also matters: in verses 29–31 Paul lists envy, strife, slander, faithlessness, ruthlessness, and much more, and at once in chapter 2 he tells those who judge that in judging others they condemn themselves. The passage aims to show that all people need the gospel; it cannot be used to single out one group, still less as grounds for contempt or harm toward anyone." }
-reflect:
-  - { zh: "保罗说他“不以福音为耻”。在什么场合，你会不好意思说自己信耶稣？", en: "Paul says he is “not ashamed” of the gospel. In what settings do you feel embarrassed to say you believe in Jesus?" }
-  - { zh: "看着神所造的世界，有什么让你想到神的永能和神性？", en: "Looking at the world God made, what reminds you of his everlasting power and divinity?" }
 check:
-  - q: { zh: "保罗说福音是什么？", en: "What does Paul say the gospel is?" }
+  - q: { zh: "保罗为什么不以福音为耻（16 节）？", en: "Why is Paul not ashamed of the gospel (verse 16)?" }
     options:
-      - { zh: "神的大能，要救一切相信的", en: "The power of God for salvation to everyone who believes" }
-      - { zh: "一种哲学", en: "A philosophy" }
-      - { zh: "犹太人的律法", en: "The Jewish law" }
+      - { zh: "这福音是神的大能，要救一切相信的", en: "It is God's power for salvation to everyone who believes" }
+      - { zh: "罗马城里有学问的人都很喜欢听它", en: "The learned people of Rome enjoy hearing it" }
+      - { zh: "这福音是单单为犹太人预备下的", en: "It was prepared for Jews alone" }
     answer: 0
-    explain: { zh: "见罗马书 1:16。", en: "See Romans 1:16." }
-  - q: { zh: "按 1:17，义人必怎样得生？", en: "According to 1:17, how will the righteous live?" }
+    explain: { zh: "福音本是神的大能，要救一切相信的，先是犹太人，后是希腊人。领受的条件是信，没有民族的限制。", en: "The gospel is the power of God for salvation for everyone who believes, for the Jew first and also for the Greek. The condition is faith, with no limit of nation." }
+  - q: { zh: "照 3–4 节，福音的内容是什么？", en: "According to verses 3–4, what is the content of the gospel?" }
     options:
-      - { zh: "因信", en: "By faith" }
-      - { zh: "因行律法", en: "By works of the law" }
-      - { zh: "因献祭", en: "By sacrifice" }
+      - { zh: "神的儿子耶稣基督", en: "God's Son, Jesus Christ" }
+      - { zh: "摩西所传的律法", en: "The law given through Moses" }
+      - { zh: "保罗自己的经历", en: "Paul's own experience" }
     answer: 0
-    explain: { zh: "引自哈巴谷书 2:4。见罗马书 1:17。", en: "Quoted from Habakkuk 2:4. See Romans 1:17." }
-  - q: { zh: "人把神的荣耀变为什么？", en: "For what did people exchange God's glory?" }
+    explain: { zh: "福音论到神的儿子，我主耶稣基督：他从大卫后裔生，因从死里复活，以大能显明是神的儿子。", en: "The gospel concerns God's Son, Jesus Christ our Lord: born of David's offspring and declared with power to be the Son of God by the resurrection from the dead." }
+  - q: { zh: "保罗说人为什么无可推诿（20–21 节）？", en: "Why does Paul say people are without excuse (verses 20–21)?" }
     options:
-      - { zh: "偶像，好像人和飞禽走兽昆虫的样式", en: "Images resembling people, birds, animals, and creeping things" }
-      - { zh: "金钱", en: "Money" }
-      - { zh: "知识", en: "Knowledge" }
+      - { zh: "他们知道神，却不当作神荣耀他", en: "They knew God and did not glorify him as God" }
+      - { zh: "他们从来无法知道有一位神", en: "They could never have known there is a God" }
+      - { zh: "他们没有受过律法上的教训", en: "They were never taught the law" }
     answer: 0
-    explain: { zh: "见罗马书 1:23。", en: "See Romans 1:23." }
+    explain: { zh: "神的永能和神性借着所造之物可以晓得。人知道神，却不荣耀他，也不感谢他，所以无可推诿。", en: "God's everlasting power and divinity are perceived through what is made. People knew God and neither glorified him nor gave thanks, and so they are without excuse." }
+  - q: { zh: "这一段三次说神“任凭他们”（24、26、28 节）。这说明神的忿怒在这里是什么样子？", en: "Three times this passage says “God gave them up” (verses 24, 26, 28). What form does God's wrath take here?" }
+    options:
+      - { zh: "放手让人去走自己选的路", en: "Letting people go the way they chose" }
+      - { zh: "立刻降下火来把人灭尽", en: "Sending fire at once to destroy them" }
+      - { zh: "从此不再向任何人说话", en: "Never speaking to anyone again" }
+    answer: 0
+    explain: { zh: "人离弃神，神就任凭他们随着情欲和邪僻的心去行。离开神以后的混乱，本身就是审判的一部分。", en: "People abandon God, and God gives them up to their desires and their debased mind. The disorder that follows leaving God is itself part of the judgment." }
 ---
 
-## 奉召为使徒 | Called to be an apostle
+## 问安：福音是什么（1–7 节） | Greeting: what the gospel is (verses 1–7)
 
-“耶稣基督的仆人保罗，奉召为使徒，特派传神的福音。”（罗 1:1）。保罗写这封信的时候还没有去过罗马。他写信“给你们在罗马、为神所爱、奉召作圣徒的众人”（罗 1:7），为他们的信心感谢神，说：“我切切地想见你们”，好叫彼此的信心“同得安慰”（罗 1:11-12）。他说自己对所有人都欠了福音的债：“无论是希腊人、化外人、聪明人、愚拙人，我都欠他们的债”（罗 1:14）。<br>
-“Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God” (Romans 1:1). When Paul wrote this letter, he had not yet been to Rome. He wrote “to all who are in Rome, beloved of God, called to be saints” (Romans 1:7), thanked God for their faith, and said, “I long to see you,” so that they might be “encouraged in you, each of us by the other’s faith” (Romans 1:11-12). He says he owes the gospel to everyone: “I am debtor both to Greeks and to foreigners, both to the wise and to the foolish” (Romans 1:14). The book guide to Romans introduces the whole letter.
+保罗写信给一个不是他建立、他也没有去过的教会，所以问安比别的信长。他先说自己的身份：耶稣基督的仆人，奉召为使徒，特派传神的福音（1 节）。然后用几句话说明福音。福音是神从前借众先知在圣经上所应许的，是旧约早已指向的（2 节）。福音的内容是一个人：神的儿子，我主耶稣基督。按肉体说，他是从大卫后裔生的；因从死里复活，以大能显明是神的儿子（3–4 节）。保罗受使徒职分的目的，是在万国之中叫人为他的名信服真道（5 节）。这句话把信和顺服连在一起，同样的说法在全信的末了又出现一次（16:26）。<br>
+Paul writes to a church he did not found and has never visited, and so the greeting is longer than in his other letters. He first states who he is: a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God (verse 1). Then he describes the gospel in a few phrases. It is what God promised before through his prophets in the holy Scriptures, the thing the Old Testament already pointed to (verse 2). Its content is a person: God's Son, Jesus Christ our Lord. According to the flesh he was born of the offspring of David, and by the resurrection from the dead he was declared with power to be the Son of God (verses 3–4). The purpose of Paul's apostleship is the obedience of faith among all the nations for his name's sake (verse 5). The phrase joins faith and obedience, and it returns at the end of the letter (16:26).
 
-## 我不以福音为耻 | Not ashamed of the gospel
+## 保罗想去罗马（8–15 节） | Paul's wish to visit Rome (verses 8–15)
 
-保罗接着说出全书的主题：“我不以福音为耻；这福音本是神的大能，要救一切相信的，先是犹太人，后是希腊人。因为神的义正在这福音上显明出来；这义是本于信，以至于信。”（罗 1:16-17）。如经上所记：“义人必因信得生。”（罗 1:17）。在罗马帝国的首都，传讲一个被钉十字架的犹太人，很容易被人嘲笑。保罗却说，这个信息有神拯救人的能力。“义人必因信得生”引自哈巴谷书 2:4；后来马丁·路德读到这句话，对他明白福音有很大的影响。<br>
-Paul then states the theme of the whole letter: “For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who believes, for the Jew first, and also for the Greek. For in it is revealed God’s righteousness from faith to faith” (Romans 1:16-17). As it is written, “But the righteous shall live by faith” (Romans 1:17). In the capital of the Roman Empire, preaching a crucified Jew could easily draw ridicule. Yet Paul says this message carries God's power to save. “The righteous shall live by faith” comes from Habakkuk 2:4; centuries later Martin Luther read these words, and they shaped his understanding of the gospel.
+保罗为罗马信徒的信德感谢神，又说他常常在祷告里提到他们，求神让他能去（9–10 节）。他想去的目的写得很细。他先说要把属灵的恩赐分给他们，使他们可以坚固，紧接着就改了说法：这样，我在你们中间，因你与我彼此的信心，就可以同得安慰（12 节）。使徒也需要从普通信徒得安慰。他说自己欠了一笔债，无论希腊人、化外人、聪明人、愚拙人，他都欠他们的（14 节）。福音是托付给他要交出去的，所以他说是欠债。<br>
+Paul thanks God for the faith of the believers in Rome and says he constantly mentions them in his prayers, asking that he may be able to come (verses 9–10). He states his purpose with care. He first says he wants to impart some spiritual gift to strengthen them, and at once restates it: that is, that I with you may be encouraged in you, each of us by the other's faith (verse 12). An apostle too needs encouragement from ordinary believers. He says he is a debtor, both to Greeks and to foreigners, both to the wise and to the foolish (verse 14). The gospel was entrusted to him to be handed on, and that is why he calls it a debt.
 
-## 神的忿怒显明 | God's wrath revealed
+## 全信的主题（16–17 节） | The theme of the letter (verses 16–17)
 
-接着保罗讲到人的光景：“原来，神的忿怒从天上显明在一切不虔不义的人身上，就是那些行不义阻挡真理的人。”（罗 1:18）。神的忿怒是神对罪和不义的公义反应，和人发脾气不同。<br>
-Paul then describes the human condition: “For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of men who suppress the truth in unrighteousness” (Romans 1:18). God's wrath is his just response to sin and injustice, unlike a human outburst of temper.
+这两节是罗马书的主题。保罗说他不以福音为耻。理由是：这福音本是神的大能，要救一切相信的，先是犹太人，后是希腊人（16 节）。福音是一个消息，也是神施行拯救的能力。领受的条件只有一个，就是信，没有民族的限制。第 17 节解释福音为什么有这能力：神的义正在这福音上显明出来。这义本于信，以致于信，保罗引哈巴谷书 2:4 作根据：义人必因信得生。“神的义”在这封信里要一步步展开，说的是神怎样把不义的人算为义，同时自己仍是公义的（3:21–26）。<br>
+These two verses are the theme of Romans. Paul says he is not ashamed of the Good News. The reason: it is the power of God for salvation for everyone who believes, for the Jew first and also for the Greek (verse 16). The gospel is more than a piece of news; it is God's power at work to save. There is one condition for receiving it, which is faith, and no limit of nation. Verse 17 explains why the gospel has this power: in it is revealed God's righteousness. This righteousness is from faith to faith, and Paul cites Habakkuk 2:4 as his ground: the righteous shall live by faith. “God's righteousness” is unfolded step by step in this letter, and it concerns how God counts the unrighteous as righteous while himself remaining just (3:21–26).
 
-## 从所造之物认识神 | Knowing God from what he made
+## 神的忿怒显明出来（18–32 节） | The wrath of God revealed (verses 18–32)
 
-“自从造天地以来，神的永能和神性是明明可知的，虽是眼不能见，但借着所造之物就可以晓得，叫人无可推诿。”（罗 1:20）。星空、山海、生命的奇妙，都指向一位创造者。可是人“虽然知道神，却不当作神荣耀他，也不感谢他。他们的思念变为虚妄，无知的心就昏暗了。”（罗 1:21）。人其实认识神，问题是人不肯感谢、不肯敬拜他。<br>
-“For the invisible things of him since the creation of the world are clearly seen, being perceived through the things that are made, even his everlasting power and divinity, that they may be without excuse” (Romans 1:20). The starry sky, the mountains and seas, and the wonder of life all point to a Creator. Yet people, “knowing God, they didn’t glorify him as God, and didn’t give thanks, but became vain in their reasoning, and their senseless heart was darkened” (Romans 1:21). People do know God; the problem is that they refuse to give thanks and to worship him.
-
-## 敬拜受造之物 | Worshiping the creature
-
-“自称为聪明，反成了愚拙，将不能朽坏之神的荣耀变为偶像，仿佛必朽坏的人和飞禽、走兽、昆虫的样式。”（罗 1:22-23）。他们“将神的真实变为虚谎，去敬拜事奉受造之物，不敬奉那造物的主”（罗 1:25）。人总要敬拜某样东西：离开神，就会把钱财、名声、享乐或别的受造之物当作神。保罗接着列出人离弃神以后的各种罪（罗 1:24-32），包括贪婪、嫉妒、谗毁、不孝父母等；其中涉及性的经文，今天的教会有不同的理解和讨论。<br>
-“Professing themselves to be wise, they became fools, and traded the glory of the incorruptible God for the likeness of an image of corruptible man, and of birds, four-footed animals, and creeping things” (Romans 1:22-23). They “exchanged the truth of God for a lie, and worshiped and served the creature rather than the Creator” (Romans 1:25). People always worship something: apart from God, they make money, fame, pleasure, or some other created thing into a god. Paul goes on to list many sins that follow when people turn from God (Romans 1:24-32), including greed, envy, slander, and disobedience to parents; churches today understand and discuss the passages about sexuality in different ways.
-
-## 下一章：论断人的也无可推诿 | Next: the judge is without excuse too
-
-读第 1 章的人也许会想：那些人真坏。可是保罗在第 2 章马上说：“你这论断人的，无论你是谁，也无可推诿。”（罗 2:1）。到第 3 章他总结：“因为世人都犯了罪，亏缺了神的荣耀”（罗 3:23）。第 1 章的目的，是叫每一个人都看见自己需要福音。<br>
-A reader of chapter 1 might think, “Those people are terrible.” But in chapter 2 Paul says at once, “Therefore you are without excuse, O man, whoever you are who judge” (Romans 2:1). In chapter 3 he concludes, “for all have sinned, and fall short of the glory of God” (Romans 3:23). The purpose of chapter 1 is to help every person see their own need for the gospel.
+讲救恩以前，保罗先讲人为什么需要救恩。第 17 节说神的义“显明”出来，第 18 节说神的忿怒也“显明”出来，显明在一切不虔不义的人身上。人并不是不知道。自从造天地以来，神的永能和神性借着所造之物就可以晓得，叫人无可推诿（20 节）。问题在第 21 节：他们知道神，却不当作神荣耀他，也不感谢他。罪的根子是不肯把神当作神。接着是一个交换：他们把不能朽坏之神的荣耀，换成了人和鸟兽的像（23 节），把神的真实换成虚谎，去敬拜受造之物，不敬奉造物的主（25 节）。然后保罗三次说“神任凭他们”（24、26、28 节）。忿怒在这里的样子，是神放手让人去走自己选的路。人离弃神以后，情欲、关系、心思都乱了。26 到 27 节的经文，本课的“难点”专门作了说明。29 到 31 节的单子很长，里面有贪婪、嫉妒、争竞、背后说人、违背父母，这些都是平常人身上的罪。读这张单子的人，很难说里面没有自己的。下一章保罗正要对着自以为不在其中的人说话。<br>
+Before speaking of salvation Paul first says why people need it. Verse 17 said God's righteousness is “revealed,” and verse 18 says God's wrath is “revealed” too, against all ungodliness and unrighteousness of men. People are not without knowledge. Since the creation of the world God's everlasting power and divinity are perceived through the things that are made, so that people are without excuse (verse 20). The trouble is in verse 21: knowing God, they did not glorify him as God or give thanks. The root of sin is a refusal to treat God as God. An exchange follows: they traded the glory of the incorruptible God for images of man and of birds and animals (verse 23), and traded the truth of God for a lie and worshiped the creature in place of the Creator (verse 25). Then Paul says three times that “God gave them up” (verses 24, 26 and 28). Wrath here takes the form of God letting people go the way they have chosen. Once people abandon God, their desires, their relationships and their minds fall into disorder. The hard spot in this lesson deals with verses 26 and 27 on their own. The list of verses 29 to 31 is long and includes covetousness, envy, strife, gossip and disobedience to parents, which are the sins of ordinary people. A reader of this list can hardly claim to be absent from it. In the next chapter Paul turns to address exactly those who think they are not on it.
