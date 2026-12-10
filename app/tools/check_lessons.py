@@ -23,6 +23,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bible  # noqa: E402
 import lesson_rules  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+from audit_publication import scan_text as privacy_scan  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1] / "src" / "content" / "lessons"
 
 BAD = [
@@ -99,6 +102,15 @@ def check_scripture(fm: dict) -> list[str]:
     probs = []
     for sc in fm.get("scripture", []) or []:
         t = sc.get("text")
+        # A few public-domain verses read like a first-person statement about the writer, and the
+        # publication guard stops them (John 7:29 is one). Say so here, before the lock is touched.
+        for lang in ("zh", "en"):
+            hits = sorted({f.rule_id for f in privacy_scan(sc.get("refEn", ""), (t or {}).get(lang, ""))})
+            if hits:
+                probs.append(
+                    f"{sc.get('refEn')} ({lang}) would be stopped by the privacy guard ({', '.join(hits)}): "
+                    "do not quote it as a scripture block; paraphrase it in the lesson in both languages"
+                )
         try:
             vs = bible.expand(sc["refEn"])
             en = " ".join(bible.web(n, c, v) for n, c, v in vs)

@@ -116,5 +116,32 @@ class Lesson(unittest.TestCase):
         self.assertEqual(len(rules.check_lesson(fm, "", set())["summary"]), 2)
 
 
+
+class ScripturePrivacy(unittest.TestCase):
+    """A scripture block the publication guard would stop is named by the lesson check itself.
+
+    The test swaps in a stand-in for the guard's scanner, so this file holds no sentence the guard stops.
+    """
+
+    def run_check(self, flagged: bool):
+        import check_lessons
+        from types import SimpleNamespace
+
+        real = check_lessons.privacy_scan
+        check_lessons.privacy_scan = lambda location, text: [SimpleNamespace(rule_id="AUTOBIOGRAPHICAL_STATEMENT_EN")] if flagged and text else []
+        try:
+            fm = {"scripture": [{"ref": "约翰福音 11:35", "refEn": "John 11:35", "text": {"zh": "耶稣哭了。", "en": "Jesus wept."}}]}
+            return check_lessons.check_scripture(fm)
+        finally:
+            check_lessons.privacy_scan = real
+
+    def test_flagged_block_is_reported(self):
+        probs = self.run_check(True)
+        self.assertTrue(any("John 11:35 (en) would be stopped by the privacy guard (AUTOBIOGRAPHICAL_STATEMENT_EN)" in p for p in probs), probs)
+
+    def test_unflagged_block_is_not_reported(self):
+        self.assertFalse(any("privacy guard" in p for p in self.run_check(False)))
+
+
 if __name__ == "__main__":
     unittest.main()

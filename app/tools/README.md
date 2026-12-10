@@ -68,8 +68,8 @@ python3 app/tools/check_lessons.py --update-lock
 `fetch_sources.py` downloads the two texts into `app/tools/.sources/`, which git ignores. Both downloads are pinned to a commit. `fill_scripture.py` writes the `text` of each scripture entry from those texts, so the wording is never typed by hand.<br>
 `fetch_sources.py` 把两份原文下载到 `app/tools/.sources/`，git 会忽略这个目录。两份下载都固定在某一次提交上。`fill_scripture.py` 根据原文写出每条经文的 `text`，所以经文不用手打。
 
-After the lock is rewritten, run `python3 scripts/audit_publication.py`. A few verses read like a first-person statement about the writer in English or Chinese, and the publication guard stops them; John 7:29 is one. Do not put such a verse in the lock. Paraphrase it in the lesson, in both languages, and rewrite the lock again.<br>
-重写锁文件以后，运行 `python3 scripts/audit_publication.py`。少数经节的中文或英文读起来像作者的自述，隐私检查会拦住，约翰福音 7:29 就是一处。这样的经节不要放进锁文件。在课文里把它改成转述，中英文都改，然后再重写一次锁文件。
+After the lock is rewritten, run `python3 scripts/audit_publication.py`. A few verses read like a first-person statement about the writer in English or Chinese, and the publication guard stops them; John 7:29 is one. `check_lessons.py` names such a block itself (\"would be stopped by the privacy guard\"). Do not put such a verse in the lock. Paraphrase it in the lesson, in both languages, and rewrite the lock again.<br>
+重写锁文件以后，运行 `python3 scripts/audit_publication.py`。少数经节的中文或英文读起来像作者的自述，隐私检查会拦住，约翰福音 7:29 就是一处。`check_lessons.py` 遇到这样的经文块会直接指出（“would be stopped by the privacy guard”）。这样的经节不要放进锁文件。在课文里把它改成转述，中英文都改，然后再重写一次锁文件。
 
 <a id="texts"></a>
 ## The Two Texts | 两份原文
