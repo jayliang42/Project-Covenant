@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "见马可福音 14:36。保罗说，信徒因圣灵也呼叫“阿爸！父！”（罗 8:15）。", en: "See Mark 14:36. Paul says believers, by the Spirit, also cry “Abba! Father!” (Romans 8:15)." }
 sources:
+  - label: { zh: "“神的名字”（《犹太百科全书》1906）", en: "“Names of God” (Jewish Encyclopedia, 1906)" }
+    url: "https://jewishencyclopedia.com/articles/11305-names-of-god"
+    kind: reference
+    supports: { zh: "读经时以 Adonai 代替圣名；马所拉学者给 YHWH 加上 Adonai 的元音；“耶和华”的拼法由此而来", en: "Adonai was read in place of the Name; the Masoretes gave YHWH the vowels of Adonai; the form “Jehovah” arose from this" }
   - label: { zh: "四字神名（维基百科）", en: "Tetragrammaton (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Tetragrammaton"
 ---

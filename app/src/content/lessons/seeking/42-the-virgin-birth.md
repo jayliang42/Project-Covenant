@@ -41,6 +41,14 @@ check:
     answer: 1
     explain: { zh: "希伯来文是 almah，希腊文七十士译本是 parthenos。", en: "The Hebrew is almah; the Greek Septuagint has parthenos." }
 sources:
+  - label: { zh: "沙夫《基督教信经》：尼西亚-君士坦丁堡信经（CCEL）", en: "Schaff, Creeds of Christendom: the Niceno-Constantinopolitan Creed (CCEL)" }
+    url: "https://ccel.org/ccel/schaff/creeds1.iv.iii.html"
+    kind: primary
+    supports: { zh: "信经说基督由圣灵和童女马利亚成为肉身", en: "The creed confesses Christ incarnate by the Holy Spirit of the Virgin Mary" }
+  - label: { zh: "以赛亚书 7 章（七十士译本，Brenton 英译，eBible.org）", en: "Isaiah 7 (Septuagint, Brenton translation, eBible.org)" }
+    url: "https://ebible.org/eng-Brenton/ISA07.htm"
+    kind: primary
+    supports: { zh: "7:14 七十士译本作“必有童女怀孕”", en: "7:14 in the Septuagint: “a virgin shall conceive in the womb”" }
   - label: { zh: "耶稣的童贞女出生（维基百科）", en: "Virgin birth of Jesus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Virgin_birth_of_Jesus"
 ---

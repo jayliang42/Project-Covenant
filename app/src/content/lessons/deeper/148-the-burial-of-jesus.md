@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "约翰福音 19:39 说，尼哥底母带着没药和沉香约一百斤前来。亚利马太的约瑟向彼拉多求了身体，两人一起安葬耶稣。抹大拉的马利亚等妇女是在安息日以后才带香料来的（可 16:1）。", en: "John 19:39 says Nicodemus brought about a hundred pounds of myrrh and aloes. Joseph of Arimathea had asked Pilate for the body, and the two buried Jesus together. Mary Magdalene and other women brought spices after the Sabbath (Mark 16:1)." }
 sources:
+  - label: { zh: "《学说汇纂》卷 48（S. P. Scott 英译，格勒诺布尔大学）", en: "Digest, Book 48 (S. P. Scott translation, Université Grenoble Alpes)" }
+    url: "https://droitromain.univ-grenoble-alpes.fr/Anglica/D48_Scott.htm"
+    kind: primary
+    supports: { zh: "48.24.1：受刑者的尸体只在有人请求并获准时才埋葬，有时不准", en: "48.24.1: the bodies of the punished are buried only when requested and permission is granted, and sometimes it is refused" }
   - label: { zh: "耶稣的埋葬（维基百科）", en: "Burial of Jesus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Burial_of_Jesus"
 ---

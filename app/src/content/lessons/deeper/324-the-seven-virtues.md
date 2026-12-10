@@ -12,6 +12,10 @@ status: published
 review: checked
 art: branching-tree
 sources:
+  - label: { zh: "阿奎那《神学大全》第二集第一部第 61 题（英译，New Advent）", en: "Aquinas, Summa Theologiae I-II, Question 61 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/summa/2061.htm"
+    kind: primary
+    supports: { zh: "第 2 节：枢德有四个：智慧、公义、节制、勇敢；本题多处引用安波罗修和奥古斯丁", en: "Article 2: there are four cardinal virtues, prudence, justice, temperance and fortitude; the question cites Ambrose and Augustine" }
   - label: { zh: "大英百科全书：seven virtues（英文）", en: "Britannica: seven virtues" }
     url: "https://www.britannica.com/topic/seven-virtues"
 scripture:
