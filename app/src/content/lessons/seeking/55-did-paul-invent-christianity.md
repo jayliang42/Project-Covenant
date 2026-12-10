@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "加拉太书 2:9 说，那称为教会柱石的雅各、矶法、约翰，知道所赐给保罗的恩典，就向他和巴拿巴用右手行相交之礼。耶路撒冷的使徒承认了保罗传的福音。", en: "Galatians 2:9: James, Cephas and John, reputed to be pillars, recognized the grace given to Paul and gave him and Barnabas the right hand of fellowship. The Jerusalem apostles affirmed Paul's gospel." }
 sources:
+  - label: { zh: "尼采《敌基督》第 42 节（英译）", en: "Nietzsche, The Antichrist, §42 (English translation)" }
+    url: "https://monadnock.net/nietzsche/antichrist-42.html"
+    kind: primary
+    supports: { zh: "尼采称保罗“编造了他自己的基督教起源史”", en: "Nietzsche says Paul “invented his own history of Christian beginnings”" }
   - label: { zh: "保罗派基督教（维基百科）", en: "Pauline Christianity (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Paulanism"
 ---
