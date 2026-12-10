@@ -42,7 +42,7 @@ check:
     explain: { zh: "底米丢制造亚底米神的银龛，他对同行说，保罗劝人说“人手所做的不是神”，他们的生意有危险，大女神亚底米的庙也要被人轻忽（徒 19:24-27）。福音改变了人的信仰，也影响了偶像经济。", en: "Demetrius made silver shrines of Artemis and told fellow craftsmen that Paul was persuading people that gods made with hands are no gods, so their trade was endangered and the great goddess' temple would be despised (Acts 19:24-27). The gospel changed belief and also affected the idol trade." }
 sources:
   - label: { zh: "老普林尼《自然史》卷 36 第 21 章（英译）", en: "Pliny the Elder, Natural History 36.21 (English translation)" }
-    url: "https://peterburk.github.io/pliny/ChaptersHtml/36. Book XXXVI. The Natural History Of Stones./21. Chap. 21. (14.)-The Temple Of Diana At Ephesus..html"
+    url: "https://peterburk.github.io/pliny/ChaptersHtml/36.%20Book%20XXXVI.%20The%20Natural%20History%20Of%20Stones./21.%20Chap.%2021.%20(14.)-The%20Temple%20Of%20Diana%20At%20Ephesus..html"
     kind: primary
     supports: { zh: "以弗所的狄安娜（亚底米）神庙有 127 根柱子，每根高 60 尺", en: "The temple of Diana (Artemis) at Ephesus had 127 columns, each sixty feet high" }
   - label: { zh: "以弗所的亚底米神庙（维基百科）", en: "Temple of Artemis (Wikipedia)" }
