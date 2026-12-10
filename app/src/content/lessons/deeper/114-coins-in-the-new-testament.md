@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "一他连得大约是六千得拿利，一万他连得就是大约六千万得拿利，是一百得拿利的六十万倍。", en: "A talent was about six thousand denarii, so ten thousand talents was about sixty million denarii, six hundred thousand times one hundred denarii." }
 sources:
+  - label: { zh: "提比略银币（斯泰伦博斯大学古典钱币收藏）", en: "Silver denarius of Tiberius (Stellenbosch University ancient coin collection)" }
+    url: "https://academic.sun.ac.za/antieke/coins/muntwerf/tibbyr.html"
+    kind: primary
+    supports: { zh: "这种提比略银币就是马太 22 章、马可 12 章说的“纳税的钱”；正面铭文 TI. CAESAR DIVI AVG. F. AVGVSTVS", en: "This Tiberius denarius is known as the “tribute penny” of Matthew 22 and Mark 12; obverse legend TI. CAESAR DIVI AVG. F. AVGVSTVS" }
   - label: { zh: "他连得（重量单位，维基百科）", en: "Talent (measurement) (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Talent_(measurement)"
   - label: { zh: "纳税的银钱（维基百科）", en: "Tribute penny (Wikipedia)" }

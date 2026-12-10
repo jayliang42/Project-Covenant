@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "见路加福音 3:38。马太从亚伯拉罕往下写，路加从耶稣往上一直写到亚当。", en: "See Luke 3:38. Matthew works forward from Abraham, while Luke works back from Jesus to Adam." }
 sources:
+  - label: { zh: "优西比乌《教会史》卷 1 第 7 章（英译，CCEL）", en: "Eusebius, Church History 1.7 (English translation, CCEL)" }
+    url: "https://www.ccel.org/ccel/schaff/npnf201.iii.vi.vii.html"
+    kind: primary
+    supports: { zh: "引用阿非利加努致亚里斯泰德的信：雅各娶了无子而死的兄弟希里的妻子，约瑟按血统是雅各的儿子，按律法是希里的儿子", en: "Quotes Africanus's letter to Aristides: Jacob married the widow of his childless brother Eli, so Joseph was Jacob's son by nature and Eli's by law" }
   - label: { zh: "耶稣的家谱（维基百科）", en: "Genealogy of Jesus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Genealogy_of_Jesus"
 ---

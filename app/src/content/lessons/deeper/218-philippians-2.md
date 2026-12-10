@@ -12,6 +12,10 @@ status: published
 review: checked
 art: basin-towel
 sources:
+  - label: { zh: "I. Howard Marshall，“腓立比书 2:5–11 的基督颂”，《廷代尔学报》", en: "I. Howard Marshall, “The Christ-Hymn in Philippians 2:5–11,” Tyndale Bulletin" }
+    url: "https://tyndalebulletin.org/article/30672-the-christ-hymn-in-philippians-2-5-11.pdf"
+    kind: reference
+    supports: { zh: "Lohmeyer 的开创性研究确立了这段经文的诗歌性质；这首诗可能是另外写成的，未必出自保罗", en: "Lohmeyer's seminal work established the passage as a hymn; it may be a separate composition not written by Paul" }
   - label: { zh: "维基百科：腓立比书第 2 章（英文）", en: "Wikipedia: Philippians 2" }
     url: "https://en.wikipedia.org/wiki/Philippians_2"
 scripture:

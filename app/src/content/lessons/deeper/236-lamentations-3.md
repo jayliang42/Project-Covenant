@@ -12,6 +12,10 @@ status: published
 review: checked
 art: ruined-city
 sources:
+  - label: { zh: "“离合诗”（《犹太百科全书》1906）", en: "“Acrostics” (Jewish Encyclopedia, 1906)" }
+    url: "https://www.jewishencyclopedia.com/articles/750-acrostics"
+    kind: reference
+    supports: { zh: "耶利米哀歌 1–4 章按字母排列，第 3 章是三重离合诗；第 5 章不按字母，但也是 22 节", en: "Lamentations 1–4 are alphabetical and chapter 3 is a triple acrostic; chapter 5 is not alphabetical but has 22 verses" }
   - label: { zh: "维基百科：Book of Lamentations（英文）", en: "Wikipedia: Book of Lamentations" }
     url: "https://en.wikipedia.org/wiki/Book_of_Lamentations"
 scripture:

@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "见诗篇 13:5。哀歌常常从诉苦开始，转向信靠。", en: "See Psalm 13:5. Laments often begin with complaint and turn toward trust." }
 sources:
+  - label: { zh: "朋霍费尔《团契生活》和《圣经的祷告书》（朋霍费尔全集第 5 卷，Fortress Press）", en: "Bonhoeffer, Life Together and Prayerbook of the Bible (Dietrich Bonhoeffer Works, vol. 5, Fortress Press)" }
+    url: "https://fortresspress.com/store/productgroup/469/Life-Together-and-Prayerbook-of-the-Bible"
+    kind: reference
+    supports: { zh: "《圣经的祷告书》是朋霍费尔对诗篇的神学解读", en: "Prayerbook of the Bible is Bonhoeffer's theological interpretation of the Psalms" }
   - label: { zh: "朋霍费尔（维基百科）", en: "Dietrich Bonhoeffer (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Dietrich_Bonhoeffer"
 ---

@@ -12,6 +12,10 @@ status: published
 review: checked
 art: well-cup
 sources:
+  - label: { zh: "“麻风”（《犹太百科全书》1906）", en: "“Leprosy” (Jewish Encyclopedia, 1906)" }
+    url: "https://jewishencyclopedia.com/articles/9774-leprosy"
+    kind: reference
+    supports: { zh: "圣经的“大麻风”和现代麻风病很可能不是同一种病，包括多种皮肤病", en: "Biblical and modern leprosy are in all probability not the same disease; the biblical term covered several skin conditions" }
   - label: { zh: "维基百科：Tzaraath（英文）", en: "Wikipedia: Tzaraath" }
     url: "https://en.wikipedia.org/wiki/Tzaraath"
 scripture:
