@@ -3,8 +3,9 @@ import AppLayout from '../../../layouts/AppLayout.astro';
 import Bi from '../../../components/Bi.astro';
 import T from '../../../components/T.astro';
 import Icon from '../../../components/Icon.astro';
-import { loadTracks, lessonUrl, trackUrl, type TrackNode, type UnitNode } from '../../../lib/content';
+import { loadTracks, lessonUrl, trackUrl, libraryLink, type TrackNode, type UnitNode } from '../../../lib/content';
 import { prepare, quizHtml } from '../../../lib/quiz';
+import { RELATED_BRIDGES } from '../../../data/related';
 
 // One review page per unit that has at least two published lessons. The page is built
 // from the lessons themselves: their summaries, and one quiz question from each.
@@ -25,6 +26,20 @@ const questions = lessons
 const nextUnit = track.units.slice(ui + 1).find((u) => u.lessons.some((l) => l.data.status === 'published'));
 const nextLesson = nextUnit?.lessons.find((l) => l.data.status === 'published');
 const title = `单元回顾：${unit.title.zh}`;
+
+// For the course-end block: two related lessons outside this course, and the course's further reading.
+const allTracks = await loadTracks();
+const byId = new Map(allTracks.flatMap((t) => t.path.map((l) => [l.id, l] as const)));
+const inUnit = new Set(lessons.map((l) => l.id));
+const relatedOut = [...new Set(lessons.flatMap((l) => (RELATED_BRIDGES[l.id] || []).map((b) => b.id)))]
+  .filter((id) => !inUnit.has(id) && byId.has(id))
+  .slice(0, 2)
+  .map((id) => byId.get(id)!);
+const seenFurther = new Set<string>();
+const further = lessons
+  .flatMap((l) => l.data.further)
+  .filter((f) => (seenFurther.has(f.path.split('#')[0]) ? false : (seenFurther.add(f.path.split('#')[0]), true)))
+  .slice(0, 3);
 ---
 <AppLayout title={title} description={unit.summary?.zh} accent={track.data.color} back={{ href: trackUrl(track.id), label: track.data.title }}>
   <article class="lesson unit-review">
@@ -42,6 +57,29 @@ const title = `单元回顾：${unit.title.zh}`;
         />
       </p>
     </header>
+
+    <section class="card course-end" data-course-end data-track={track.id} data-unit={unit.id} hidden>
+      <h2><T zh="这门课读完了" en="You have finished this course" /></h2>
+      <p class="course-numbers" data-course-numbers></p>
+      <h3><T zh="这门课学了什么" en="What this course covered" /></h3>
+      <ul class="course-covered">
+        {lessons.map((l) => (
+          <li><a href={lessonUrl(l)}><strong><Bi text={l.data.title} /></strong></a>{l.data.summary && <small class="muted"><Bi text={l.data.summary} /></small>}</li>
+        ))}
+      </ul>
+      <h3><T zh="接下来读什么" en="What to read next" /></h3>
+      <ul class="course-next">
+        {nextLesson
+          ? <li><a href={lessonUrl(nextLesson)}><span class="eyebrow"><T zh="同一路径的下一门课" en="Next course in this path" /> · <Bi text={nextUnit!.title} /></span> <strong><Bi text={nextLesson.data.title} /></strong></a></li>
+          : <li><a href={trackUrl(track.id)}><span class="eyebrow"><T zh="这是本路径的最后一门课" en="This is the last course in this path" /></span> <strong><T zh="回到路径" en="Back to the path" /></strong></a></li>}
+        {relatedOut.map((l) => (
+          <li><a href={lessonUrl(l)}><span class="eyebrow"><T zh="相关的课" en="Related lesson" /></span> <strong><Bi text={l.data.title} /></strong></a></li>
+        ))}
+        {further.map((f) => { const link = libraryLink(f.path); return (
+          <li><a href={link.href} target={link.external ? '_blank' : undefined} rel={link.external ? 'noopener' : undefined}><span class="eyebrow"><T zh="延伸阅读" en="Further reading" /></span> <strong><Bi text={f.label} /></strong></a></li>
+        ); })}
+      </ul>
+    </section>
 
     {questions.length > 0 && (
       <section class="checks" data-review-sample="10">

@@ -16,13 +16,19 @@ export interface State {
   /** distinct local dates (YYYY-MM-DD) with any completed lesson */
   days: string[];
   settings: { lang: LangMode; theme: 'system' | 'light' | 'dark'; size: 'm' | 'l' | 'xl'; pair?: 'sentence' | 'paragraph' };
-  /** Spaced review of quiz questions: "lessonId#index" -> next due date and how many times in a row it was right. */
-  review?: Record<string, { due: string; step: number }>;
+  /**
+   * Spaced review of quiz questions: "lessonId#index" -> next due date and how many times in a row it was right.
+   * `queued` marks a question the reader has not answered yet: it was put here when the lesson was marked complete.
+   */
+  review?: Record<string, ReviewRecord>;
+  /** lessonId -> version code of the quiz its review records were made for (see quizVersion in lib/quiz.ts). */
+  quiz?: Record<string, string>;
   /** Verses the reader saved, keyed by English reference. Reviewed the same way. */
   verses?: Record<string, SavedVerse>;
   /** Reading plans the reader started: plan id -> start date and finished day numbers. */
   plans?: Record<string, { start: string; done: number[] }>;
 }
+export interface ReviewRecord { due: string; step: number; queued?: true }
 export interface SavedVerse { ref: string; refEn: string; zh: string; en?: string; lesson: string; added: string; due: string; step: number }
 
 const fresh = (): State => ({
@@ -75,14 +81,27 @@ export const today = () => {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 };
 
-export function setComplete(id: string, done: boolean) {
+/**
+ * Mark a lesson complete or not. On completing, the questions the reader has not answered go into
+ * tomorrow's review, so a lesson that was only read still comes back. Taking the mark off removes
+ * those unanswered questions again; answered ones stay. Returns how many questions were queued.
+ */
+export function setComplete(id: string, done: boolean, questions = quizInfo[id]?.count || 0): number {
+  let queued = 0;
   update((s) => {
     if (done) {
       s.completed[id] = new Date().toISOString();
       const t = today();
       if (!s.days.includes(t)) s.days = [...s.days, t].slice(-400);
-    } else delete s.completed[id];
+      queued = queueUnanswered(s, id, questions);
+    } else {
+      delete s.completed[id];
+      const review = { ...(s.review || {}) };
+      for (const key of Object.keys(review)) if (lessonOf(key) === id && review[key].queued) delete review[key];
+      s.review = review;
+    }
   });
+  return queued;
 }
 
 export function setNote(id: string, text: string) {
@@ -108,14 +127,22 @@ export function importJson(text: string) {
   const data = JSON.parse(text);
   if (!data || data.v !== 1 || typeof data.completed !== 'object') throw new Error('not a Covenant Learn backup');
   update((s) =>
-    Object.assign(s, fresh(), data, {
+    replace(s, {
+      ...fresh(),
+      ...data,
       notes: data.notes && typeof data.notes === 'object' ? data.notes : {},
       settings: { ...fresh().settings, ...data.settings },
     }),
   );
 }
+/** Clears everything except the reading settings: lessons, notes, review records, saved verses and plans. */
 export function reset() {
-  update((s) => Object.assign(s, fresh(), { settings: s.settings }));
+  update((s) => replace(s, { ...fresh(), settings: s.settings }));
+}
+/** Swap the whole state in place, so no field from before survives (listeners keep the same object). */
+function replace(s: State, next: State) {
+  for (const k of Object.keys(s)) delete (s as unknown as Record<string, unknown>)[k];
+  Object.assign(s, next);
 }
 
 // ---------- spaced review (all on this device) ----------
@@ -134,7 +161,67 @@ export function recordQuiz(lessonId: string, index: number, right: boolean) {
   update((s) => {
     const key = `${lessonId}#${index}`;
     s.review = { ...(s.review || {}), [key]: nextStep(s.review?.[key]?.step || 0, right) };
+    stamp(s, lessonId);
   });
+}
+
+// ---------- questions that come back, quiz versions, mastery ----------
+const lessonOf = (key: string) => key.slice(0, key.lastIndexOf('#'));
+/** What the pages told us about each lesson's quiz: how many questions, and the version code of the current set. */
+let quizInfo: Record<string, { count: number; version?: string }> = {};
+const stamp = (s: State, id: string) => {
+  const v = quizInfo[id]?.version;
+  if (v && s.quiz?.[id] !== v) s.quiz = { ...(s.quiz || {}), [id]: v };
+};
+function queueUnanswered(s: State, id: string, count: number): number {
+  const review = { ...(s.review || {}) };
+  let n = 0;
+  for (let i = 0; i < count; i++) {
+    const key = `${id}#${i}`;
+    if (!review[key]) {
+      review[key] = { due: addDays(1), step: 0, queued: true };
+      n += 1;
+    }
+  }
+  if (n) {
+    s.review = review;
+    stamp(s, id);
+  }
+  return n;
+}
+/**
+ * Tell the store about lessons' quizzes (the lesson page does this for itself, the course map for all).
+ * Review records are kept per "lesson, question number", so when a lesson's questions are rewritten its
+ * old records would land on different questions. For every lesson whose stored version code differs from
+ * the current one, the old records are dropped; if the lesson was read, its questions are queued again.
+ * Records made before version codes existed count as old. Nothing else in the reader's data is touched.
+ * Returns the ids of the lessons that were reset.
+ */
+export function setQuizInfo(lessons: Record<string, { count: number; version?: string }>): string[] {
+  quizInfo = { ...quizInfo, ...lessons };
+  const withRecords = new Set(Object.keys(state.review || {}).map(lessonOf));
+  const stale = [...withRecords].filter((id) => lessons[id]?.version && state.quiz?.[id] !== lessons[id].version);
+  if (!stale.length) return [];
+  update((s) => {
+    const review = { ...(s.review || {}) };
+    for (const key of Object.keys(review)) if (stale.includes(lessonOf(key))) delete review[key];
+    s.review = review;
+    for (const id of stale) {
+      if (s.completed[id]) queueUnanswered(s, id, lessons[id].count);
+      stamp(s, id);
+    }
+  });
+  return stale;
+}
+/** A question is remembered after three right answers in a row: by then it has come back after 1 day and after 3 days. */
+export const REMEMBERED_STEP = 3;
+export const questionState = (r?: ReviewRecord): 'new' | 'learning' | 'remembered' => (!r || r.queued ? 'new' : r.step >= REMEMBERED_STEP ? 'remembered' : 'learning');
+/** For a set of lessons (a course): how many were read, and how many of their questions are remembered. */
+export function mastery(lessonIds: string[], s = state) {
+  const ids = new Set(lessonIds);
+  let remembered = 0;
+  for (const [key, r] of Object.entries(s.review || {})) if (ids.has(lessonOf(key)) && questionState(r) === 'remembered') remembered += 1;
+  return { read: lessonIds.filter((id) => s.completed[id]).length, remembered };
 }
 export const dueQuestions = (s = state) => Object.entries(s.review || {}).filter(([, v]) => v.due <= today()).sort((a, b) => a[1].due.localeCompare(b[1].due)).map(([k]) => k);
 export function toggleVerse(v: Omit<SavedVerse, 'added' | 'due' | 'step'>) {

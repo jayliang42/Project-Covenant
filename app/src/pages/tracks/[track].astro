@@ -38,6 +38,7 @@ const d = track.data;
             <h2><Bi text={unit.title} /></h2>
             {unit.summary && <p class="muted unit-summary"><Bi text={unit.summary} /></p>}
             <p class="muted small unit-count"><T zh={`${unit.lessons.filter((l) => l.data.status === 'published').length} 课 · 点开看课程`} en={`${unit.lessons.filter((l) => l.data.status === 'published').length} lessons · open to see them`} /></p>
+            <p class="small unit-mastery" data-unit-mastery={`${track.id}:${unit.id}`}></p>
           </div>
           <span class="unit-bar" aria-hidden="true"><span></span></span>
           <small class="unit-label" data-unit-label></small>

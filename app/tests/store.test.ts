@@ -87,3 +87,86 @@ test('export and import give back the same state', () => {
   store.importJson(saved);
   assert.equal(store.exportJson(), saved);
 });
+
+test('completing a lesson queues its unanswered questions for tomorrow; undoing takes them back', () => {
+  store.recordQuiz('deeper/260-psalm-1', 1, true);
+  const answered = store.get().review!['deeper/260-psalm-1#1'];
+  assert.equal(store.setComplete('deeper/260-psalm-1', true, 4), 3);
+  const r = store.get().review!;
+  for (const i of [0, 2, 3]) assert.deepEqual(r[`deeper/260-psalm-1#${i}`], { due: day(1), step: 0, queued: true });
+  assert.deepEqual(r['deeper/260-psalm-1#1'], answered);
+  store.setComplete('deeper/260-psalm-1', false, 4);
+  assert.deepEqual(Object.keys(store.get().review!), ['deeper/260-psalm-1#1']);
+});
+
+test('a queued question that is answered becomes an ordinary record', () => {
+  store.setComplete('new/50-grief', true, 2);
+  store.recordQuiz('new/50-grief', 0, true);
+  assert.deepEqual(store.get().review!['new/50-grief#0'], { step: 1, due: day(1) });
+  store.setComplete('new/50-grief', false, 2);
+  assert.deepEqual(Object.keys(store.get().review!), ['new/50-grief#0']);
+});
+
+test('when a lesson quiz changes, only that lesson loses its old records, and a read lesson is queued again', () => {
+  store.setQuizInfo({ 'a/x': { count: 2, version: 'v1' }, 'a/y': { count: 1, version: 'w1' } });
+  store.recordQuiz('a/x', 0, true);
+  store.recordQuiz('a/x', 1, true);
+  store.recordQuiz('a/y', 0, true);
+  store.setComplete('a/x', true, 2);
+  assert.deepEqual(store.setQuizInfo({ 'a/x': { count: 3, version: 'v1' }, 'a/y': { count: 1, version: 'w1' } }), []);
+  assert.deepEqual(store.setQuizInfo({ 'a/x': { count: 3, version: 'v2' }, 'a/y': { count: 1, version: 'w1' } }), ['a/x']);
+  const r = store.get().review!;
+  for (const i of [0, 1, 2]) assert.deepEqual(r[`a/x#${i}`], { due: day(1), step: 0, queued: true });
+  assert.deepEqual(r['a/y#0'], { step: 1, due: day(1) });
+  assert.equal(store.get().quiz!['a/x'], 'v2');
+});
+
+test('records saved before version codes existed are treated as old once', () => {
+  store.update((s) => {
+    s.review = { 'b/z#0': { step: 2, due: day(3) } };
+    delete s.quiz;
+  });
+  assert.deepEqual(store.setQuizInfo({ 'b/z': { count: 1, version: 'k' } }), ['b/z']);
+  assert.deepEqual(store.get().review, {});
+  assert.deepEqual(store.setQuizInfo({ 'b/z': { count: 1, version: 'k' } }), []);
+});
+
+test('a question is remembered after three right answers in a row', () => {
+  assert.equal(store.questionState(undefined), 'new');
+  assert.equal(store.questionState({ due: day(1), step: 0, queued: true }), 'new');
+  for (let i = 0; i < 2; i++) store.recordQuiz('c/m', 0, true);
+  assert.equal(store.questionState(store.get().review!['c/m#0']), 'learning');
+  store.recordQuiz('c/m', 0, true);
+  assert.equal(store.questionState(store.get().review!['c/m#0']), 'remembered');
+  store.setComplete('c/m', true, 1);
+  store.setComplete('c/n', true, 2);
+  assert.deepEqual(store.mastery(['c/m', 'c/n', 'c/o']), { read: 2, remembered: 1 });
+});
+
+test('a backup made before these fields existed still imports', () => {
+  const old = { v: 1, completed: { 'curious/01': '2026-01-01T00:00:00Z' }, notes: { 'curious/01': 'hi' }, days: ['2026-01-01'], settings: { lang: 'both' }, review: { 'curious/01#0': { due: '2026-01-02', step: 1 } } };
+  store.importJson(JSON.stringify(old));
+  const s = store.get();
+  assert.equal(s.settings.lang, 'both');
+  assert.equal(s.settings.theme, 'system');
+  assert.deepEqual(s.review, old.review);
+  assert.equal(s.quiz, undefined);
+  const back = JSON.parse(store.exportJson());
+  assert.deepEqual(back.completed, old.completed);
+});
+
+test('importing a backup or clearing progress leaves nothing from before behind', () => {
+  store.recordQuiz('d/q', 0, true);
+  store.toggleVerse({ ref: '诗 23:1', refEn: 'Psalm 23:1', zh: '耶和华是我的牧者', lesson: 'd/q' });
+  store.startPlan('p1', true);
+  store.update((s) => (s.settings.size = 'l'));
+  store.importJson(JSON.stringify({ v: 1, completed: {}, days: [] }));
+  assert.equal(store.get().review, undefined);
+  assert.equal(store.get().verses, undefined);
+  assert.equal(store.get().plans, undefined);
+  store.recordQuiz('d/q', 0, true);
+  store.update((s) => (s.settings.size = 'xl'));
+  store.reset();
+  assert.equal(store.get().review, undefined);
+  assert.equal(store.get().settings.size, 'xl');
+});

@@ -5,7 +5,7 @@ import type { LangMode, State } from './store';
 import { gradeChoice, gradeMatch, gradeOrder, quizHtml, shuffled, type Question } from '../lib/quiz';
 
 type Text = { zh: string; en?: string };
-interface LessonInfo { id: string; title: Text; summary?: Text; unit: string; minutes: number; url: string }
+interface LessonInfo { id: string; title: Text; summary?: Text; unit: string; minutes: number; url: string; questions: number; version: string }
 interface TrackInfo { id: string; color: string; title: Text; url: string; lessons: LessonInfo[]; units: { id: string; title: Text; lessons: string[] }[] }
 
 
@@ -13,18 +13,20 @@ type Bridge = { id: string; reason: Text };
 const BASE = document.documentElement.dataset.base || '/';
 /** Course map: fetched once from data/course.json (HTTP- and service-worker-cached), not embedded in each page. */
 let data: { tracks: TrackInfo[] } = { tracks: [] };
-type RawTrack = { id: string; color: string; title: Text; units: { id: string; title: Text }[]; lessons: [string, string, string, number, number][] };
+type RawTrack = { id: string; color: string; title: Text; units: { id: string; title: Text }[]; lessons: [string, string, string, number, number, number?, string?][] };
 async function loadCourse() {
   const res = await fetch(`${BASE}data/course.json`);
   const raw: { tracks: RawTrack[] } = await res.json();
   data = {
     tracks: raw.tracks.map((t) => {
-      const lessons: LessonInfo[] = t.lessons.map(([slug, zh, en, u, minutes]) => ({
+      const lessons: LessonInfo[] = t.lessons.map(([slug, zh, en, u, minutes, questions = 0, version = '']) => ({
         id: `${t.id}/${slug}`,
         title: en ? { zh, en } : { zh },
         unit: t.units[u]?.id || '',
         minutes,
         url: `${BASE}learn/${t.id}/${slug}/`,
+        questions,
+        version,
       }));
       return {
         id: t.id,
@@ -51,6 +53,21 @@ const bi = (t: Text) =>
 const trackById = (id?: string) => data.tracks.find((t) => t.id === id);
 const doneIn = (t: TrackInfo, s: State) => t.lessons.filter((l) => s.completed[l.id]).length;
 const nextIn = (t: TrackInfo, s: State) => t.lessons.find((l) => !s.completed[l.id]);
+/** A course (a unit of a path): lessons read and questions remembered, out of how many. */
+function courseNumbers(t: TrackInfo, unitId: string, s: State) {
+  const lessons = t.lessons.filter((l) => l.unit === unitId);
+  const m = store.mastery(lessons.map((l) => l.id), s);
+  return { ...m, lessons: lessons.length, questions: lessons.reduce((a, l) => a + l.questions, 0) };
+}
+const numbersHtml = (n: ReturnType<typeof courseNumbers>) =>
+  ui(`读过 ${n.read} / ${n.lessons} 课，记住 ${n.remembered} / ${n.questions} 题`, `Read ${n.read} / ${n.lessons} lessons, remembered ${n.remembered} / ${n.questions} questions`);
+/** Tell the store every lesson's quiz size and version. Lessons whose questions changed get their old review records replaced. */
+function syncQuizVersions() {
+  const info: Record<string, { count: number; version?: string }> = {};
+  for (const l of data.tracks.flatMap((t) => t.lessons)) if (l.questions) info[l.id] = { count: l.questions, version: l.version || undefined };
+  const reset = store.setQuizInfo(info);
+  if (reset.length) toast(reset.length === 1 ? '有 1 课的测验改过了，这一课的题会重新出现在复习里。' : `有 ${reset.length} 课的测验改过了，这几课的题会重新出现在复习里。`, `The quizzes of ${reset.length} lesson${reset.length === 1 ? '' : 's'} changed. Their questions will come up in review again.`);
+}
 
 // ---------- toast ----------
 let toastTimer: number | undefined;
@@ -123,6 +140,7 @@ function renderProgress(s: State) {
     const next = nextIn(t, s);
     for (const u of t.units) {
       const ud = u.lessons.filter((id) => s.completed[id]).length;
+      $$(`[data-unit-mastery="${t.id}:${u.id}"]`).forEach((el) => (el.innerHTML = ud ? numbersHtml(courseNumbers(t, u.id, s)) : ''));
       $$(`[data-unit-progress="${t.id}:${u.id}"]`).forEach((el) => {
         el.style.setProperty('--p', u.lessons.length ? String(ud / u.lessons.length) : '0');
         const label = el.querySelector('[data-unit-label]');
@@ -149,6 +167,36 @@ function renderProgress(s: State) {
   $$('[data-set-track]').forEach((el) => el.toggleAttribute('hidden', el.dataset.setTrack === s.track));
   $$('[data-is-my-track]').forEach((el) => el.toggleAttribute('hidden', el.dataset.isMyTrack !== s.track));
   renderMyNotes(s);
+  renderMyCourses(s);
+  renderCourseEnd(s);
+}
+
+/** Me page: every course the reader has started, with its two numbers. */
+function renderMyCourses(s: State) {
+  const box = document.querySelector<HTMLElement>('[data-my-courses]');
+  if (!box) return;
+  const rows = data.tracks.flatMap((t) =>
+    t.units.map((u) => ({ t, u, n: courseNumbers(t, u.id, s) })).filter((x) => x.n.read > 0),
+  );
+  box.innerHTML = rows.length
+    ? `<ul class="course-list">${rows
+        .map(({ t, u, n }) => `<li><a href="${t.url}"><span class="note-track" style="--accent:${esc(t.color)}">${bi(t.title)}</span> <strong>${bi(u.title)}</strong></a><small class="muted">${numbersHtml(n)}</small></li>`)
+        .join('')}</ul>`
+    : `<p class="muted small">${ui('读完第一课以后，这里会显示每门课读过几课、记住几题。', 'After your first lesson, each course you start shows here with lessons read and questions remembered.')}</p>`;
+}
+
+/** Unit review page: once every lesson of the course is read, show the course-end block at the top. */
+function renderCourseEnd(s: State) {
+  const box = document.querySelector<HTMLElement>('[data-course-end]');
+  if (!box) return;
+  const t = trackById(box.dataset.track);
+  const unit = t?.units.find((u) => u.id === box.dataset.unit);
+  if (!t || !unit || !unit.lessons.length) return;
+  const n = courseNumbers(t, unit.id, s);
+  const finished = n.read === n.lessons;
+  box.hidden = !finished;
+  const nums = box.querySelector<HTMLElement>('[data-course-numbers]');
+  if (nums && finished) nums.innerHTML = numbersHtml(n);
 }
 
 function renderMyNotes(s: State) {
@@ -288,6 +336,8 @@ function setupLesson() {
   if (!article) return;
   const id = article.dataset.lessonId!;
   if (store.get().last !== id) store.update((s) => (s.last = id));
+  const quizCount = Number(article.dataset.quizCount || 0);
+  if (quizCount) store.setQuizInfo({ [id]: { count: quizCount, version: article.dataset.quizVersion } });
   const btn = document.querySelector<HTMLButtonElement>('[data-complete]');
   const after = document.querySelector<HTMLElement>('[data-after-complete]');
   const noteInput = document.querySelector<HTMLTextAreaElement>('[data-lesson-note]');
@@ -328,10 +378,11 @@ function setupLesson() {
   };
   btn?.addEventListener('click', () => {
     const done = !store.get().completed[id];
-    store.setComplete(id, done);
+    const queued = store.setComplete(id, done, quizCount);
     if (done) {
       const n = Object.keys(store.get().completed).length;
       if (n > 0 && n % 10 === 0) toast(`已经完成 ${n} 课。建议到“我的”页面导出一次备份。`, `${n} lessons done. Consider exporting a backup from the Me page.`);
+      else if (queued) toast(`完成了。这一课的 ${queued} 道题明天会出现在复习里。`, `Lesson complete. ${queued === 1 ? 'Its 1 question' : `Its ${queued} questions`} will come up in tomorrow's review.`);
       else toast('完成了！做得好', 'Lesson complete. Well done.');
       after?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
@@ -870,6 +921,7 @@ store.subscribe((s) => applySettings(s));
 loadCourse()
   .catch(() => undefined)
   .then(() => {
+    syncQuizVersions();
     store.subscribe(renderAll);
     renderAll(store.get());
     setupSearch();

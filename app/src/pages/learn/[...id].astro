@@ -74,13 +74,13 @@ const questionGroups = d.study
   : [];
 const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
 import { lessonDates } from '../../lib/updated.mjs';
-import { bi, prepare, quizHtml } from '../../lib/quiz';
+import { bi, prepare, quizHtml, quizVersion } from '../../lib/quiz';
 const updated = lessonDates().get(lesson.id)?.slice(0, 7);
 import QNote from '../../components/QNote.astro';
 ---
 <AppLayout title={d.title.zh} description={d.summary.zh} accent={track.data.color} back={{ href: trackUrl(track.id), label: track.data.title }}>
   <div class="read-progress" aria-hidden="true"></div>
-  <article class="lesson" data-lesson-id={lesson.id}>
+  <article class="lesson" data-lesson-id={lesson.id} data-quiz-count={d.check.length} data-quiz-version={d.check.length ? quizVersion(d.check) : undefined}>
     <header class="lesson-head">
       <p class="crumbs">
         <a href={trackUrl(track.id)}><Bi text={track.data.title} /></a>
@@ -251,8 +251,8 @@ import QNote from '../../components/QNote.astro';
     <section class="after-complete" data-after-complete hidden>
       {endsUnit && (
         <a class="card next-card" href={reviewUrl(track.id, unit.id)}>
-          <span class="eyebrow"><T zh="这个单元读完了" en="You have finished this unit" /></span>
-          <strong><T zh="做单元回顾" en="Review the unit" /></strong>
+          <span class="eyebrow"><T zh="这门课读完了" en="You have finished this course" /></span>
+          <strong><T zh="看这门课的回顾" en="See the course review" /></strong>
           <Icon name="right" />
         </a>
       )}
