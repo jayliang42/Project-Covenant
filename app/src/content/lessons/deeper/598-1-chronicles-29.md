@@ -3,8 +3,8 @@ title:
   zh: "读历代志上 29 章：我们把从你而得的献给你"
   en: "Reading 1 Chronicles 29: we have given you of your own"
 summary:
-  zh: "大卫晚年为圣殿预备材料，自己先献上积蓄，众首领和百姓也乐意奉献。大卫在会众面前祷告：“尊大、能力、荣耀、强胜、威严都是你的……我们把从你而得的献给你。”然后所罗门登基，大卫去世。"
-  en: "In his last days David gathers materials for the temple, gives from his own treasure, and the leaders and people give willingly too. Before the assembly David prays, “Yours, Yahweh, is the greatness, the power, the glory, the victory, and the majesty … we have given you of your own.” Then Solomon becomes king and David dies."
+  zh: "大卫为建殿献上自己的金银，首领们也乐意奉献。大卫称颂耶和华说，万物都从你而来，我们把从你而得的献给你。所罗门接续作王。"
+  en: "David gave his own gold and silver for the temple, and the leaders gave willingly too. David blessed Yahweh: all things come from you, and of your own have we given you. Solomon succeeded as king."
 unit: read-history
 order: 8.5
 minutes: 6
@@ -31,53 +31,48 @@ study:
 hard:
   q: { zh: "历代志很少提到大卫和拔示巴的事，也略过他晚年的家庭悲剧。这是不是在美化历史？", en: "Chronicles barely mentions David and Bathsheba and passes over the tragedies of his later family life. Is it whitewashing history?" }
   a: { zh: "学者有几种看法。历代志的作者写作时，撒母耳记和列王纪已经存在，读者都知道这些事，所以他不是在隐瞒。他的目的是为归回后的群体重新讲述历史，强调神对大卫家的应许和圣殿敬拜的重要，帮助一个小而灰心的群体看见自己和过去的连续。古代的历史书常有这样的选择性重点。也有人认为，历代志也写了大卫数点百姓的罪（代上 21），说明它并没有完全回避失败。两套历史书放在一起读，可以看见更完整的画面。", en: "Scholars offer several views. When Chronicles was written, Samuel and Kings already existed and readers knew these events, so the Chronicler was not hiding them. His purpose was to retell history for the post-exilic community, emphasizing God's promises to David's house and the importance of temple worship, helping a small, discouraged community see its continuity with the past. Ancient histories often had such selective emphases. Others note that Chronicles does record David's sin in taking a census (1 Chronicles 21), so it does not avoid failure entirely. Reading the two histories together gives a fuller picture." }
-reflect:
-  - { zh: "“因这些人诚心乐意献给耶和华，百姓就欢喜。”你最近一次乐意的奉献带给你什么？", en: "“The people rejoiced, because they offered willingly.” What did your last willing gift bring you?" }
-  - { zh: "大卫求神“使你的民常存这样的心思意念”（18 节）。你想为你的教会求什么样的心？", en: "David asked God to keep this desire forever in his people's hearts (verse 18). What kind of heart would you pray for your church?" }
 check:
-  - q: { zh: "神为什么不许大卫建殿？", en: "Why did God not allow David to build the temple?" }
+  - q: { zh: "大卫献上自己的金银以后，问众人什么（5 节）？", en: "After giving his own gold and silver, what did David ask the people (verse 5)?" }
     options:
-      - { zh: "大卫打仗流了许多人的血", en: "David had shed much blood in war" }
-      - { zh: "大卫没有足够的钱", en: "David lacked the money" }
-      - { zh: "大卫年纪太小", en: "David was too young" }
+      - { zh: "今日有谁乐意将自己献给耶和华", en: "Who offers willingly to consecrate himself to Yahweh today" }
+      - { zh: "今日有谁愿意接续我作王", en: "Who is willing to succeed me as king today" }
+      - { zh: "今日有谁能数清这些金银", en: "Who can count all this gold and silver today" }
     answer: 0
-    explain: { zh: "见历代志上 22:8；28:3。所以大卫为所罗门预备材料。", en: "See 1 Chronicles 22:8; 28:3. So David prepared the materials for Solomon." }
-  - q: { zh: "大卫在祷告中说，我们奉献的东西是从哪里来的？", en: "In his prayer, where does David say the gifts came from?" }
+    explain: { zh: "今日有谁乐意将自己献给耶和华呢？众首领就乐意献上。", en: "Who then offers willingly to consecrate himself today to Yahweh? Then the leaders offered willingly." }
+  - q: { zh: "大卫说，人献给神的东西是从哪里来的（14 节）？", en: "According to David, where does what people give to God come from (verse 14)?" }
     options:
-      - { zh: "万物都从神而来", en: "All things come from God" }
-      - { zh: "从外邦人得来的战利品", en: "Spoils taken from foreigners" }
-      - { zh: "百姓辛苦挣来的", en: "The people's hard-earned wages" }
+      - { zh: "万物都是从神而来", en: "All things come from God" }
+      - { zh: "是自己劳苦积攒的", en: "From one's own hard work" }
+      - { zh: "是从列国夺来的", en: "Taken from the nations" }
     answer: 0
-    explain: { zh: "“因为万物都从你而来，我们把从你而得的献给你。”（代上 29:14）", en: "“For all things come from you, and we have given you of your own.” (1 Chronicles 29:14)" }
-  - q: { zh: "大卫说人在世的日子像什么？", en: "What does David say our days on earth are like?" }
+    explain: { zh: "因为万物都是从你而来，我们把从你而得的献给你。", en: "For all things come from you, and of your own have we given you." }
+  - q: { zh: "大卫怎样说人在神面前的身份（15 节）？", en: "How did David describe people's standing before God (verse 15)?" }
     options:
-      - { zh: "影儿", en: "A shadow" }
-      - { zh: "高山", en: "A mountain" }
-      - { zh: "大河", en: "A great river" }
+      - { zh: "是客旅，是寄居的", en: "Strangers and foreigners" }
+      - { zh: "是地上的主人", en: "Masters of the earth" }
+      - { zh: "是长存不死的", en: "Enduring and undying" }
     answer: 0
-    explain: { zh: "见历代志上 29:15。大卫说我们在神面前是客旅，是寄居的。", en: "See 1 Chronicles 29:15. David says we are strangers and foreigners before God." }
+    explain: { zh: "我们在你面前是客旅，是寄居的，与我们列祖一样。我们在世的日子如影儿，不能长存。", en: "We are strangers before you, and foreigners, as all our fathers were. Our days on the earth are as a shadow, and there is no remaining." }
+  - q: { zh: "大卫为所罗门求的是什么（19 节）？", en: "What did David ask for Solomon (verse 19)?" }
+    options:
+      - { zh: "诚实的心，遵守神的命令", en: "A perfect heart to keep God's commandments" }
+      - { zh: "比列王更多的金银", en: "More gold and silver than other kings" }
+      - { zh: "四十年平安的国位", en: "Forty years of peaceful reign" }
+    answer: 0
+    explain: { zh: "求你赐我儿子所罗门诚实的心，遵守你的命令、法度、律例，成就这一切的事，用我所预备的建造殿宇。", en: "Give to Solomon my son a perfect heart, to keep your commandments, your testimonies and your statutes, to do all these things, and to build the palace for which I have made provision." }
 ---
 
-## 我心中爱慕我神的殿 | My affection for God's house
+## 乐意的奉献（1–9 节） | Willing gifts (verses 1–9)
 
-大卫对会众说，所罗门“还年幼娇嫩；这工程甚大，因这殿不是为人，乃是为耶和华神建造的”（代上 29:1）。他已经为圣殿尽力预备了金、银、铜、铁、木和宝石。接着他说：“且因我心中爱慕我神的殿，就在预备建造圣殿的材料之外，又将我自己积蓄的金银献上”（代上 29:3）。他先从自己开始。<br>
-David told the assembly that Solomon was “yet young and tender, and the work is great; for the palace is not for man, but for Yahweh God” (1 Chronicles 29:1). He had prepared gold, silver, bronze, iron, wood and precious stones. Then he said, “because I have set my affection on the house of my God, since I have a treasure of my own of gold and silver, I give it to the house of my God, over and above all that I have prepared” (1 Chronicles 29:3). He started with himself.
+大卫年老，建殿的事要交给所罗门。他对会众说，我儿子所罗门是神特选的，还年幼娇嫩，这工程甚大，因这殿是为耶和华神建造的（1 节）。神不许大卫亲手建殿（28:3），他没有因此撒手不管。他说，我为我神的殿已经尽力预备金、银、铜、铁、木和各样宝石（2 节）。又因心中爱慕神的殿，把自己积蓄的金银也献上，俄斐金三千他连得，精炼的银子七千他连得（3–4 节）。他先自己献了，然后问众人：今日有谁乐意将自己献给耶和华呢（5 节）？他问的是人，后问财物。众族长、各支派的首领、千夫长、百夫长和监管王工的官长都乐意献上（6 节）。经文一连用了几次“乐意”。因这些人诚心乐意献给耶和华，百姓就欢喜，大卫王也大大欢喜（9 节）。没有摊派，没有勉强。保罗在哥林多后书 9:7 说，各人要随本心所酌定的，不要作难，不要勉强，因为捐得乐意的人是神所喜爱的。<br>
+David was old, and the building of the temple was to pass to Solomon. He said to the assembly: Solomon my son, whom alone God has chosen, is yet young and tender, and the work is great, for the palace is for Yahweh God (verse 1). God did not allow David to build with his own hands (28:3), and he did not wash his hands of it on that account. He said: I have prepared with all my might for the house of my God gold, silver, bronze, iron, wood and all kinds of precious stones (verse 2). And because he had set his affection on the house of his God, he gave his own treasure of gold and silver as well, three thousand talents of gold of Ophir and seven thousand talents of refined silver (verses 3–4). He gave first himself, and then asked the people: who then offers willingly to consecrate himself today to Yahweh (verse 5)? His question is about the person before it is about property. The princes of the fathers' households, the princes of the tribes, the captains of thousands and of hundreds, and the rulers over the king's work offered willingly (verse 6). The text says “willingly” several times over. The people rejoiced because they offered willingly, with a perfect heart, to Yahweh; and David the king also rejoiced with great joy (verse 9). Nothing was levied and nothing forced. Paul says in 2 Corinthians 9:7: let each man give according as he has determined in his heart, without grief or compulsion, for God loves a cheerful giver.
 
-然后他问：“今日有谁乐意将自己献给耶和华呢？”（代上 29:5）。族长、首领、千夫长、百夫长都乐意奉献。“因这些人诚心乐意献给耶和华，百姓就欢喜，大卫王也大大欢喜。”（代上 29:9）。经文强调的不是数目，是“乐意”。<br>
-Then he asked who would willingly consecrate themselves to the Lord that day (1 Chronicles 29:5). Heads of families, leaders and commanders gave willingly. “Then the people rejoiced, because they offered willingly, because with a perfect heart they offered willingly to Yahweh; and David the king also rejoiced with great joy.” (1 Chronicles 29:9). The emphasis falls on willingness, not on amounts.
+## 都是从你而来（10–19 节） | All things come from you (verses 10–19)
 
-## 大卫的祷告 | David's prayer
+大卫在会众面前称颂耶和华。他先说神是谁：耶和华啊，尊大、能力、荣耀、强胜、威严都是你的，凡天上地下的都是你的，国度也是你的，丰富尊荣都从你而来，你也治理万物（11–12 节）。说话的是一位作了四十年王的人，他说国度是神的。接着他说到自己和百姓：我算什么，我的民算什么，竟能如此乐意奉献？因为万物都是从你而来，我们把从你而得的献给你（14 节）。这是全章的中心。人献给神的，没有一样原是人自己的。所以奉献没有可夸的，能献上已经是恩典。他又说，我们在你面前是客旅，是寄居的，与我们列祖一样，我们在世的日子如影儿，不能长存（15 节）。一个王这样说自己，像诗篇 39:12 说的一样。预备的这许多材料，都是从你而来，都是属你的（16 节）。然后他说到心：我的神啊，我知道你察验人心，喜悦正直（17 节）。神看重的是献的人的心。所以他最后求的也是心，求神使百姓常存这样的心思意念，坚定他们的心归向神，又求神赐所罗门诚实的心，遵守命令，建造殿宇（18–19 节）。金银已经够了，大卫所挂念的是下一代的心。<br>
+David blessed Yahweh before all the assembly. He begins with who God is: yours, Yahweh, is the greatness, the power, the glory, the victory and the majesty; all that is in the heavens and in the earth is yours; yours is the kingdom; both riches and honor come from you, and you rule over all (verses 11–12). The speaker has been king for forty years, and he says the kingdom is God's. Then he turns to himself and the people: who am I, and what is my people, that we should be able to offer so willingly as this? For all things come from you, and of your own have we given you (verse 14). Here is the center of the chapter. Nothing people give to God was theirs to begin with. So giving offers no ground for boasting, and to be able to give is already grace. He continues: we are strangers before you, and foreigners, as all our fathers were; our days on the earth are as a shadow, and there is no remaining (verse 15). A king speaks of himself this way, as Psalm 39:12 does. All this store that we have prepared comes from your hand and is all your own (verse 16). Then he speaks of the heart: I know, my God, that you try the heart and have pleasure in uprightness (verse 17). What God weighs is the heart of the giver. So his last request also concerns the heart: that God would keep this forever in the thoughts of the heart of his people and prepare their heart for him, and that God would give Solomon a perfect heart to keep his commandments and to build the palace (verses 18–19). The gold and silver are sufficient, and what occupies David is the heart of the next generation.
 
-“耶和华啊，尊大、能力、荣耀、强胜、威严都是你的；凡天上地下的都是你的；国度也是你的，并且你为至高，为万有之首。”（代上 29:11）。许多教会在主祷文结尾说“因为国度、权柄、荣耀全是你的”，这句话和这段祷告很相似。<br>
-“Yours, Yahweh, is the greatness, the power, the glory, the victory, and the majesty! For all that is in the heavens and in the earth is yours. Yours is the kingdom, Yahweh, and you are exalted as head above all.” (1 Chronicles 29:11). Many churches close the Lord's Prayer with “for yours is the kingdom, the power and the glory,” words closely resembling this prayer.
+## 所罗门坐在耶和华的位上（20–30 节） | Solomon on the throne of Yahweh (verses 20–30)
 
-大卫接着说：“我算什么，我的民算什么，竟能如此乐意奉献？因为万物都从你而来，我们把从你而得的献给你。”（代上 29:14）。奉献是把神本来给我们的还给他。他又说：“我们在你面前是客旅，是寄居的，与我们列祖一样。我们在世的日子如影儿，不能长存”（代上 29:15）。<br>
-David continued, “But who am I, and what is my people, that we should be able to offer so willingly as this? For all things come from you, and we have given you of your own.” (1 Chronicles 29:14). Giving means returning to God what he first gave us. He added, “For we are strangers before you, and foreigners, as all our fathers were. Our days on the earth are as a shadow, and there is no remaining.” (1 Chronicles 29:15).
-
-## 为下一代祷告 | Praying for the next generation
-
-大卫求神：“求你使你的民常存这样的心思意念，坚定他们的心归向你”（代上 29:18），又为所罗门求“一颗诚实的心”，遵守神的命令，建造圣殿（代上 29:19）。他知道自己看不到殿建成，却为将来建殿的人祷告。<br>
-David prayed, “keep this desire forever in the thoughts of the heart of your people, and prepare their heart for you” (1 Chronicles 29:18), and asked for Solomon a whole heart to keep God's commands and build the temple (1 Chronicles 29:19). He knew he would not see the temple finished, yet he prayed for those who would build it.
-
-所罗门坐在耶和华所赐的位上接续大卫作王（代上 29:23）。大卫“年纪老迈，日子满足，享受丰富、尊荣，就死了”（代上 29:28）。一个打了一生仗的君王，最后留下的是为敬拜预备的材料和一篇赞美的祷告。<br>
-Solomon sat on the throne of the Lord as king in place of David (1 Chronicles 29:23). David “died at a good old age, full of days, riches, and honor” (1 Chronicles 29:28). A king who fought all his life left behind materials prepared for worship and a prayer of praise.
+大卫对全会众说，你们应当称颂耶和华你们的神。会众就称颂耶和华，低头拜耶和华与王（20 节）。次日他们献祭，在耶和华面前吃喝，大大欢乐，奉耶和华的命再膏大卫的儿子所罗门作王，又膏撒督作祭司（21–22 节）。于是所罗门坐在耶和华所赐的位上，接续他父亲大卫作王（23 节）。英文译本这里直说是“耶和华的位”。以色列的王位是神的，王是坐在上面替神治理的人，这和大卫在 11 节说的“国度也是你的”相合。众首领、勇士和大卫王的众子都顺服所罗门（24 节）。大卫作以色列王共四十年，在希伯仑七年，在耶路撒冷三十三年。他年纪老迈，日子满足，享受丰富、尊荣，就死了（26–28 节）。历代志记大卫的晚年，重点放在预备建殿和敬拜上，这样取材的原因，本课的“难点”有说明。他留给后人的最后一个公开场面，是带着百姓称颂神。<br>
+David said to all the assembly: now bless Yahweh your God. All the assembly blessed Yahweh and bowed down before Yahweh and the king (verse 20). The next day they sacrificed, ate and drank before Yahweh with great gladness, made Solomon the son of David king the second time and anointed him before Yahweh, and anointed Zadok to be priest (verses 21–22). Then Solomon sat on the throne of Yahweh as king in place of David his father (verse 23). Israel's throne is God's, and the king is one who sits on it to rule for God, which agrees with David's words in verse 11, “yours is the kingdom.” All the princes, the mighty men and all the sons of King David submitted themselves to Solomon (verse 24). David reigned over Israel forty years, seven in Hebron and thirty-three in Jerusalem. He died in a good old age, full of days, riches and honor (verses 26–28). In telling of David's last years Chronicles concentrates on the preparations for the temple and on worship, and the hard spot in this lesson explains this choice of material. The last public scene he leaves behind is of him leading the people in blessing God.

@@ -3,8 +3,8 @@ title:
   zh: "读尼希米记 8 章：清清楚楚地念，讲明意思"
   en: "Reading Nehemiah 8: reading distinctly and giving the sense"
 summary:
-  zh: "城墙修好以后，百姓如同一人聚集在水门前，请文士以斯拉把律法书带来。以斯拉从清早念到晌午，众民侧耳而听。利未人清清楚楚地念，讲明意思，使百姓明白。百姓听了都哭了，领袖却说：“你们不要忧愁，因靠耶和华而得的喜乐是你们的力量。”他们又照律法守住棚节，大大喜乐。"
-  en: "After the walls are rebuilt, the people gather as one before the Water Gate and ask Ezra the scribe to bring the book of the law. Ezra reads from early morning until midday while the people listen attentively. The Levites read distinctly and give the sense so the people understand. The people weep as they listen, but their leaders say, “Don’t be grieved, for the joy of Yahweh is your strength.” Following the law, they keep the Feast of Booths with great joy."
+  zh: "百姓聚集在水门前，请以斯拉宣读律法书。众民听了都哭，尼希米说靠耶和华而得的喜乐是你们的力量。他们又照所写的守住棚节。"
+  en: "The people gathered before the water gate and asked Ezra to read the book of the law. They all wept as they heard it, and Nehemiah said: the joy of Yahweh is your strength. They then kept the feast of booths as it was written."
 unit: read-history
 order: 15
 minutes: 7
@@ -36,60 +36,48 @@ study:
 hard:
   q: { zh: "听见神的话而认罪悲伤，和因神而喜乐，哪一个更合适？", en: "When hearing God's word, which is more fitting: sorrow over sin, or joy in God?" }
   a: { zh: "尼希米记 8 和 9 章把两者都包括了：第 8 章领袖叫百姓在圣日里喜乐，第 9 章同月二十四日，百姓禁食、认罪（9:1-3）。许多解经者认为，悲伤和喜乐各有时候（传 3:4），认罪是真实的，神的恩典和饶恕也是真实的。不同传统的敬拜对这两者的侧重不同，有的偏重悔改，有的偏重庆祝，读者可以从这两章看见二者的平衡。", en: "Nehemiah 8 and 9 include both: in chapter 8 the leaders tell the people to rejoice on the holy day, and in chapter 9, on the twenty-fourth day of the same month, the people fast and confess (9:1-3). Many interpreters hold that there is a time for sorrow and a time for joy (Ecclesiastes 3:4): confession is real, and so are God's grace and forgiveness. Worship traditions weight these differently, some stressing repentance and others celebration, and these two chapters show a balance between them." }
-reflect:
-  - { zh: "百姓“侧耳而听”了好几个小时。你听讲道或读经的时候，最容易分心的是什么？", en: "The people listened attentively for hours. What most easily distracts you when you hear a sermon or read Scripture?" }
-  - { zh: "百姓先是哭，后来“大大快乐，因为他们明白所教训他们的话”。明白圣经怎样带给你喜乐？", en: "The people wept at first, and later celebrated with great joy “because they had understood the words.” How has understanding Scripture brought you joy?" }
 check:
-  - q: { zh: "百姓聚集在哪座门前听律法？", en: "Before which gate did the people gather to hear the law?" }
+  - q: { zh: "是谁提出要把律法书带来宣读（1 节）？", en: "Who asked for the book of the law to be brought (verse 1)?" }
     options:
-      - { zh: "水门", en: "The Water Gate" }
-      - { zh: "羊门", en: "The Sheep Gate" }
-      - { zh: "鱼门", en: "The Fish Gate" }
+      - { zh: "聚集在水门前的百姓", en: "The people gathered before the water gate" }
+      - { zh: "波斯王亚达薛西", en: "Artaxerxes king of Persia" }
+      - { zh: "和伦人参巴拉", en: "Sanballat the Horonite" }
     answer: 0
-    explain: { zh: "见尼希米记 8:1。", en: "See Nehemiah 8:1." }
-  - q: { zh: "以斯拉念律法书念了多久？", en: "How long did Ezra read the book of the law?" }
+    explain: { zh: "以色列人如同一人聚集在水门前的宽阔处，请文士以斯拉将律法书带来。", en: "All the people gathered as one man in the wide place before the water gate, and they asked Ezra the scribe to bring the book of the law." }
+  - q: { zh: "把第 8 节里的三件事按先后排好。", en: "Put the three things in verse 8 in order." }
+    type: order
+    items:
+      - { zh: "清清楚楚地念神的律法书", en: "They read distinctly in the law of God" }
+      - { zh: "讲明意思", en: "They gave the sense" }
+      - { zh: "百姓明白所念的", en: "The people understood the reading" }
+    explain: { zh: "他们清清楚楚地念神的律法书，讲明意思，使百姓明白所念的。", en: "They read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading." }
+  - q: { zh: "众民听见律法书上的话都哭了，尼希米他们怎样说（10 节）？", en: "When the people wept at the words of the law, what did Nehemiah and the others say (verse 10)?" }
     options:
-      - { zh: "从清早到晌午", en: "From early morning until midday" }
-      - { zh: "一整夜", en: "All night" }
-      - { zh: "七天七夜", en: "Seven days and nights" }
+      - { zh: "靠耶和华而得的喜乐是你们的力量", en: "The joy of Yahweh is your strength" }
+      - { zh: "你们哭得还不够，要再禁食七日", en: "You have not wept enough; fast seven more days" }
+      - { zh: "律法太难，以后不必再念给你们", en: "The law is too hard and need not be read again" }
     answer: 0
-    explain: { zh: "见尼希米记 8:3。", en: "See Nehemiah 8:3." }
-  - q: { zh: "领袖说什么是百姓的力量？", en: "What did the leaders say was the people's strength?" }
+    explain: { zh: "今日是我们主的圣日，你们不要忧愁，因靠耶和华而得的喜乐是你们的力量。", en: "Today is holy to our Lord. Do not be grieved, for the joy of Yahweh is your strength." }
+  - q: { zh: "次日他们在律法上读到什么，就照着去做（14 节）？", en: "What did they find written in the law on the second day, and then do (verse 14)?" }
     options:
-      - { zh: "靠耶和华而得的喜乐", en: "The joy of the Lord" }
-      - { zh: "新修的城墙", en: "The new wall" }
-      - { zh: "波斯王的诏书", en: "The Persian king's decree" }
+      - { zh: "要在七月节住棚", en: "To dwell in booths at the feast of the seventh month" }
+      - { zh: "要再加高城墙", en: "To raise the wall higher" }
+      - { zh: "要向波斯王进贡", en: "To pay tribute to the king of Persia" }
     answer: 0
-    explain: { zh: "见尼希米记 8:10。", en: "See Nehemiah 8:10." }
+    explain: { zh: "他们见律法上写着，耶和华借摩西吩咐以色列人要在七月节住棚。百姓就出去取树枝搭棚。", en: "They found written in the law how Yahweh had commanded by Moses that the children of Israel should dwell in booths in the feast of the seventh month. The people went out, brought branches and made booths." }
 ---
 
-## 一起聚集听神的话 | Gathering to hear God's word
+## 从清早到晌午（1–8 节） | From early morning until midday (verses 1–8)
 
-城墙修好以后，“他们如同一人聚集在水门前的宽阔处，请文士以斯拉将耶和华借摩西传给以色列人的律法书带来”（尼 8:1）。是百姓自己请以斯拉把书带来的。<br>
-After the walls were finished, “All the people gathered themselves together as one man into the wide place that was in front of the water gate; and they spoke to Ezra the scribe to bring the book of the law of Moses” (Nehemiah 8:1). It was the people themselves who asked Ezra to bring the book.
+城墙修完了。到了七月，以色列人如同一人聚集在水门前的宽阔处，请文士以斯拉将耶和华借摩西传给以色列人的律法书带来（1 节）。是百姓自己请求要听的。城墙保护一座城，可是使他们成为神子民的是神的话，墙修好以后他们要的是这个。七月初一日，祭司以斯拉将律法书带到听了能明白的男女会众面前，从清早到晌午，在那里读这律法书，众民侧耳而听（2–3 节）。以斯拉站在为这事特备的木台上（4 节）。他展开这书，众民就都站起来（5 节）。以斯拉称颂耶和华至大的神，众民都举手应声说，阿们，阿们，就低头，面伏于地，敬拜耶和华（6 节）。他们站立、举手、俯伏，敬拜的对象是耶和华，书是他的话。利未人使百姓明白律法，百姓都站在自己的地方（7 节）。他们清清楚楚地念神的律法书，讲明意思，使百姓明白所念的（8 节）。这一节里有三件事，念，讲明，明白。念了要讲，讲的目的是叫人明白。这一章里“明白”这个词一再出现（2、3、8、12 节）。<br>
+The wall was finished. When the seventh month came, all the people gathered themselves together as one man into the wide place in front of the water gate, and they asked Ezra the scribe to bring the book of the law of Moses, which Yahweh had commanded to Israel (verse 1). The people themselves asked to hear it. A wall protects a city, yet what makes them God's people is God's word, and with the wall done this is what they want. On the first day of the seventh month Ezra the priest brought the law before the assembly, both men and women and all who could hear with understanding, and he read from it from early morning until midday, and the ears of all the people were attentive to the book of the law (verses 2–3). Ezra stood on a pulpit of wood made for the purpose (verse 4). He opened the book, and when he opened it all the people stood up (verse 5). Ezra blessed Yahweh, the great God; all the people answered, Amen, Amen, with the lifting up of their hands, and they bowed their heads and worshiped Yahweh with their faces to the ground (verse 6). They stand, lift their hands and bow down; the one worshiped is Yahweh, and the book is his word. The Levites caused the people to understand the law, and the people stayed in their place (verse 7). They read in the book, in the law of God, distinctly; and they gave the sense, so that the people understood the reading (verse 8). Three things are in this verse: reading, explaining, understanding. What is read has to be explained, and the aim of explaining is that people understand. The word “understand” keeps returning in this chapter (verses 2, 3, 8, 12).
 
-以斯拉“从清早到晌午，在众男女、一切听了能明白的人面前读这律法书。众民侧耳而听”（尼 8:3）。听的人有男有女，凡能明白的都在场。<br>
-Ezra “read from it before the wide place that was in front of the water gate from early morning until midday, in the presence of the men and the women, and of those who could understand. The ears of all the people were attentive to the book of the law” (Nehemiah 8:3). The listeners were men and women, everyone who could understand.
+## 不要悲哀哭泣（9–12 节） | Do not mourn or weep (verses 9–12)
 
-## 站起来，说阿们 | Standing and saying Amen
+众民听见律法书上的话都哭了（9 节）。他们听明白了，就看见自己和神的要求相差多远，也明白了列祖和自己为什么遭遇这一切。神的话照出人的罪，哭是真听进去的表现。可是省长尼希米和以斯拉，并教训百姓的利未人对众民说，今日是耶和华你们神的圣日，不要悲哀哭泣（9 节）。又说，你们去吃肥美的，喝甘甜的，有不能预备的就分给他，因为今日是我们主的圣日。你们不要忧愁，因靠耶和华而得的喜乐是你们的力量（10 节）。七月初一日是律法所定吹角作记念的圣会（利 23:24），是分别为圣的日子。听了神的话而哭，是否就不对，本课的“难点”有说明。这里要看的是喜乐从哪里来。这喜乐是“靠耶和华而得的”，根基在神是谁，在他为他们做了什么。他们有罪，神却把他们从被掳之地带了回来，使城墙修成，如今又向他们说话。这样的喜乐是力量，忧愁使人软弱。喜乐里还有一样：分给不能预备的人。于是众民都去吃喝，也分给人，大大快乐，因为他们明白所教训他们的话（12 节）。早晨他们因为明白而哭，这时候因为明白而快乐。<br>
+All the people wept when they heard the words of the law (verse 9). Having understood, they saw how far they stood from what God requires, and saw why their fathers and they themselves had suffered all this. God's word exposes sin, and weeping shows that they had taken it in. Yet Nehemiah the governor, Ezra, and the Levites who taught the people said to all the people: today is holy to Yahweh your God; do not mourn or weep (verse 9). And further: go your way, eat the fat, drink the sweet, and send portions to him for whom nothing is prepared, for today is holy to our Lord. Do not be grieved, for the joy of Yahweh is your strength (verse 10). The first day of the seventh month is the holy convocation appointed by the law, a memorial of blowing of trumpets (Leviticus 23:24), a day set apart as holy. The hard spot in this lesson explains whether weeping at God's word is therefore wrong. What deserves notice here is where the joy comes from. It is the joy “of Yahweh,” grounded in who God is and what he has done for them. They have sinned, and still God has brought them back from captivity, let the wall be finished, and now speaks to them. Such joy is strength, and grief weakens. The joy includes one more thing: sharing with those who have nothing prepared. So all the people went their way to eat, to drink, to send portions and to celebrate, because they had understood the words that were declared to them (verse 12). In the morning they wept because they understood, and now they are glad because they understand.
 
-“以斯拉站在众民以上，在众民眼前展开这书。他一展开，众民就都站起来。以斯拉称颂耶和华至大的神；众民都举手应声说”：“阿们！阿们！”（尼 8:5-6）。他们向神的话表示敬重，并且低头敬拜。<br>
-“Ezra opened the book in the sight of all the people ... and when he opened it, all the people stood up. Then Ezra blessed Yahweh, the great God. All the people answered,” “Amen, Amen,” “with the lifting up of their hands” (Nehemiah 8:5-6). They showed reverence for God's word, and bowed in worship.
+## 照所写的住棚（13–18 节） | Booths, as it is written (verses 13–18)
 
-## 讲明意思 | Giving the sense
-
-利未人帮助百姓：“他们清清楚楚地念神的律法书，讲明意思，使百姓明白所念的”（尼 8:8）。只念出来还不够，还要讲明，让人明白。今天的讲道、查经、圣经翻译，都在做同样的事。<br>
-The Levites helped the people: “They read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading” (Nehemiah 8:8). Reading aloud was the first step; explaining so that people understood came next. Preaching, Bible study, and Bible translation today all do the same work.
-
-## 从哭泣到喜乐 | From weeping to joy
-
-“这是因为众民听见律法书上的话都哭了”（尼 8:9）。神的话照出了他们的罪和失败。可是尼希米、以斯拉和利未人对他们说：“今日是耶和华─你们神的圣日，不要悲哀哭泣。”又说：“你们去吃肥美的，喝甘甜的，有不能预备的就分给他，因为今日是我们主的圣日。你们不要忧愁，因靠耶和华而得的喜乐是你们的力量”（尼 8:9-10）。<br>
-“For all the people wept when they heard the words of the law” (Nehemiah 8:9). God's word had shown them their sin and failure. But Nehemiah, Ezra, and the Levites said, “Today is holy to Yahweh your God. Don’t mourn, nor weep.” And: “Go your way. Eat the fat, drink the sweet, and send portions to him for whom nothing is prepared, for today is holy to our Lord. Don’t be grieved, for the joy of Yahweh is your strength” (Nehemiah 8:9-10).
-
-在这次喜乐里，没有预备的人也要分到食物。“众民都去吃喝，也分给人，大大快乐，因为他们明白所教训他们的话”（尼 8:12）。喜乐来自明白神的话。<br>
-In this celebration, those with nothing prepared were to receive portions too. “All the people went their way to eat, to drink, to send portions, and to celebrate, because they had understood the words that were declared to them” (Nehemiah 8:12). Their joy came from understanding God's word.
-
-## 照着读到的去行 | Doing what they read
-
-第二天，他们读到律法里关于住棚节的吩咐，就去搭棚，住在棚里。“从嫩的儿子约书亚的时候直到这日，以色列人没有这样行。于是众人大大喜乐”（尼 8:17）。以斯拉每天都念律法书，一连七天（尼 8:18）。<br>
-The next day they read in the law about the Feast of Booths, and they made booths and lived in them. “For since the days of Jeshua the son of Nun to that day the children of Israel had not done so” (Nehemiah 8:17), and they celebrated with great gladness. Ezra read from the book of the law every day for seven days (Nehemiah 8:18).
+次日，众民的族长、祭司和利未人都聚集到文士以斯拉那里，要留心听律法上的话（13 节）。听了一天还不够，带头的人第二天回来接着学。他们见律法上写着，耶和华借摩西吩咐以色列人，要在七月节住棚（14 节）。这是利未记 23:42 的吩咐。他们读到了，就去做。百姓出去取了树枝来，各人在自己的房顶上，或院内，或神殿的院内，或水门的宽阔处，或以法莲门的宽阔处搭棚（16 节）。从掳到之地归回的全会众就搭棚，住在棚里。从嫩的儿子约书亚的时候直到这日，以色列人没有这样行，于是众人大大喜乐（17 节）。住棚是记念出埃及以后在旷野里神怎样保守他们。刚从被掳之地回来的人住在棚里，比别的世代更懂得这记念的意思。从头一天直到末一天，以斯拉每日念神的律法书。众人守节七日，第八日照例有严肃会（18 节）。这一章从读神的话开始，用读神的话结束。神的子民是这样重新建立起来的，他们聚集，听，明白，然后照着去行。申命记 31:10–13 早已吩咐，住棚节的时候要在以色列众人面前念这律法，使他们听，使他们学习。<br>
+On the second day the heads of fathers' households of all the people, the priests and the Levites gathered to Ezra the scribe to study the words of the law (verse 13). One day of hearing was not enough, and the leaders came back the next day to learn more. They found written in the law how Yahweh had commanded by Moses that the children of Israel should dwell in booths in the feast of the seventh month (verse 14). This is the command of Leviticus 23:42. They read it, and they went and did it. The people went out and brought branches and made themselves booths, each on the roof of his house, in their courts, in the courts of God's house, in the wide place of the water gate and in the wide place of Ephraim's gate (verse 16). All the assembly of those who had returned from the captivity made booths and lived in them. Since the days of Joshua the son of Nun to that day the children of Israel had not done so, and there was very great gladness (verse 17). Living in booths recalls how God kept them in the wilderness after the exodus. People newly back from captivity, living in booths, grasp this remembrance better than other generations. Day by day, from the first day to the last, Ezra read in the book of the law of God. They kept the feast seven days, and on the eighth day was a solemn assembly, according to the ordinance (verse 18). The chapter opens with the reading of God's word and closes with it. This is how God's people are rebuilt: they gather, hear, understand, and then do. Deuteronomy 31:10–13 had long since commanded that at the feast of booths this law be read before all Israel, that they may hear and learn.

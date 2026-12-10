@@ -3,8 +3,8 @@ title:
   zh: "读箴言 4 章：你要保守你心，胜过保守一切"
   en: "Reading Proverbs 4: keep your heart with all diligence"
 summary:
-  zh: "一位父亲教导儿子，转述自己父亲当年教他的话：“要得智慧，要得聪明。”他劝儿子不可行恶人的路，因为“义人的路好像黎明的光，越照越明，直到日午”，恶人的道却幽暗。最后他说：“你要保守你心，胜过保守一切，因为一生的果效是由心发出。”口要远离乖谬，眼目要向前正看，脚要离开邪恶。"
-  en: "A father instructs his son, passing on what his own father taught him: “Get wisdom. Get understanding.” He urges his son to avoid the path of the wicked, for “the path of the righteous is like the dawning light that shines more and more until the perfect day,” while the way of the wicked is darkness. Finally he says, “Keep your heart with all diligence, for out of it is the wellspring of life.” Keep the mouth from perversity, the eyes looking straight ahead, and the feet away from evil."
+  zh: "父亲把自己从父亲领受的教训传给儿子，要他不惜代价得智慧。义人的路像黎明的光越照越明。又要他保守心，胜过保守一切。"
+  en: "A father hands on to his sons the teaching he received from his own father and tells them to get wisdom whatever it costs. The path of the righteous is like the dawning light that shines more and more. Above all he is to keep his heart."
 unit: read-wisdom
 order: 4
 minutes: 6
@@ -36,54 +36,51 @@ study:
 hard:
   q: { zh: "有些人在家里没有得到好的教导，父母也不认识神。箴言 4 章还和他们有关吗？", en: "Some people received no good teaching at home, and their parents do not know God. Does Proverbs 4 still apply to them?" }
   a: { zh: "这个问题对很多读者很实际。箴言的“父亲”是智慧教导的形式，读者可以把自己放在“儿子”的位置，从神的话和属灵长辈那里领受智慧。新约说信徒在神的家里彼此教导（西 3:16），提多书也讲年长的教导年轻的（多 2:3-5）。有人从这里得着安慰：缺少的家庭传承可以在教会中得到补足，自己也可以成为下一代的开始。也要承认，原生家庭的伤痛是真实的，可能需要时间和帮助来处理。", en: "This question is practical for many readers. The “father” in Proverbs is a form of wisdom teaching; readers can take the place of the son and receive wisdom from God's word and from spiritual elders. The New Testament says believers teach one another in God's household (Colossians 3:16), and Titus speaks of older believers teaching younger ones (Titus 2:3-5). Some take comfort here: what a family did not pass on can be supplied in the church, and a person can become the start of a new line. It is also true that wounds from one's family of origin are real and may take time and help to work through." }
-reflect:
-  - { zh: "“你要保守你心。”最近有哪些东西进入你的心，影响你的想法和感受？你可以怎样保守自己的心？", en: "“Keep your heart.” What has been entering your heart lately and shaping your thoughts and feelings? How could you guard your heart?" }
-  - { zh: "这位父亲把自己父亲的教导传给下一代。你从长辈那里学到的哪一句智慧的话，至今还在帮助你？", en: "This father passes on his own father's teaching. What word of wisdom from an elder still helps you today?" }
 check:
-  - q: { zh: "父亲说要得什么？", en: "What does the father say to get?" }
+  - q: { zh: "父亲说，他所教的话最早是从谁那里领受的（3–4 节）？", en: "From whom does the father say he first received what he teaches (verses 3–4)?" }
     options:
-      - { zh: "智慧和聪明", en: "Wisdom and understanding" }
-      - { zh: "金子和银子", en: "Gold and silver" }
-      - { zh: "名声", en: "Fame" }
+      - { zh: "从他自己的父亲", en: "From his own father" }
+      - { zh: "从城门口的长老", en: "From the elders at the gate" }
+      - { zh: "从远方来的客旅", en: "From travelers from afar" }
     answer: 0
-    explain: { zh: "见箴言 4:5, 7。", en: "See Proverbs 4:5, 7." }
-  - q: { zh: "义人的路好像什么？", en: "What is the path of the righteous like?" }
+    explain: { zh: "他在父亲面前为孝子，父亲教训他说：你心要存记我的言语，遵守我的命令，便得存活。", en: "He was a son to his father, and his father taught him: let your heart retain my words; keep my commandments, and live." }
+  - q: { zh: "义人的路好像什么（18 节）？", en: "What is the path of the righteous like (verse 18)?" }
     options:
-      - { zh: "黎明的光", en: "The dawning light" }
-      - { zh: "夜间的雾", en: "Night fog" }
-      - { zh: "沙漠", en: "A desert" }
+      - { zh: "黎明的光，越照越明", en: "The dawning light, shining more and more" }
+      - { zh: "正午的日头，渐渐西沉", en: "The noon sun, slowly sinking" }
+      - { zh: "幽暗的夜，不见星光", en: "A dark night with no stars" }
     answer: 0
-    explain: { zh: "见箴言 4:18。", en: "See Proverbs 4:18." }
-  - q: { zh: "为什么要保守你心？", en: "Why should you guard your heart?" }
+    explain: { zh: "但义人的路好像黎明的光，越照越明，直到日午。恶人的道好像幽暗，自己不知因什么跌倒。", en: "The path of the righteous is like the dawning light, that shines more and more until the perfect day. The way of the wicked is like darkness; they do not know what they stumble over." }
+  - q: { zh: "为什么要保守心，胜过保守一切（23 节）？", en: "Why keep the heart above all else (verse 23)?" }
     options:
-      - { zh: "一生的果效是由心发出", en: "Out of it is the wellspring of life" }
-      - { zh: "心容易生病", en: "The heart gets sick easily" }
-      - { zh: "因为别人会看", en: "Because others are watching" }
+      - { zh: "因为一生的果效是由心发出", en: "Because out of it is the wellspring of life" }
+      - { zh: "因为心是身上最软弱的地方", en: "Because the heart is the body's weakest part" }
+      - { zh: "因为别人看不见人的心", en: "Because others cannot see the heart" }
     answer: 0
-    explain: { zh: "见箴言 4:23。", en: "See Proverbs 4:23." }
+    explain: { zh: "你要保守你心，胜过保守一切，因为一生的果效是由心发出。", en: "Keep your heart with all diligence, for out of it is the wellspring of life." }
+  - q: { zh: "把 24–27 节的吩咐和身体的部位配起来。", en: "Match the commands of verses 24–27 with the parts of the body." }
+    type: match
+    pairs:
+      - left: { zh: "口（24 节）", en: "Mouth (verse 24)" }
+        right: { zh: "除掉邪僻", en: "Put away perverseness" }
+      - left: { zh: "眼目（25 节）", en: "Eyes (verse 25)" }
+        right: { zh: "向前正看", en: "Look straight ahead" }
+      - left: { zh: "脚（27 节）", en: "Foot (verse 27)" }
+        right: { zh: "离开邪恶", en: "Remove from evil" }
+    explain: { zh: "除掉邪僻的口在第 24 节，眼目向前正看在第 25 节，使脚离开邪恶在第 27 节。", en: "The perverse mouth is put away in verse 24, the eyes look straight ahead in verse 25, and the foot is removed from evil in verse 27." }
 ---
 
-## 父亲的教训 | A father's instruction
+## 三代人的教训（1–9 节） | Teaching through three generations (verses 1–9)
 
-“众子啊，要听父亲的教训，留心得知聪明。”（箴 4:1）。这位父亲说，他自己年轻时，父亲也是这样教导他：“你心要存记我的言语，遵守我的命令，便得存活。”（箴 4:4）。智慧在家里一代一代传下去。并不是每个人都有这样的父母；没有的人，也可以在教会和长辈身上找到这样的教导。<br>
-“Listen, sons, to a father’s instruction. Pay attention and know understanding” (Proverbs 4:1). The father says that when he was young, his own father taught him the same way: “Let your heart retain my words. Keep my commandments, and live” (Proverbs 4:4). Wisdom is handed down within families, generation after generation. Not everyone has had such parents; those who have not can still find this kind of guidance in the church and among older believers.
+众子啊，要听父亲的教训，留心得知聪明（1 节）。接着父亲讲到自己小时候。他在父亲面前为孝子，在母亲眼中为独一的娇儿，父亲教训他说，你心要存记我的言语，遵守我的命令，便得存活（3–4 节）。这一章里有三代人，祖父教过父亲，父亲现在教儿子。信仰和智慧是这样一代传给一代的，申命记 6:6–7 吩咐的就是这件事。祖父教了什么呢？要得智慧，要得聪明，不可忘记（5 节）。不可离弃智慧，智慧就护卫你，要爱她，她就保守你（6 节）。智慧为首，所以要得智慧，在你一切所得之内必得聪明（7 节）。英文译本把后半句译作，即使要用你一切所有的去换，也要得聪明。智慧值得付上一切代价。高举智慧，她就使你高升，她必将华冠加在你头上（8–9 节）。有人在家里没有得过这样的教训，这样的人怎样读这一章，本课的“难点”有说明。<br>
+Listen, sons, to a father's instruction; pay attention and know understanding (verse 1). Then the father speaks of his own childhood. He was a son to his father, tender and an only child in the sight of his mother, and his father taught him: let your heart retain my words; keep my commandments, and live (verses 3–4). Three generations are in this chapter: the grandfather taught the father, and the father now teaches his sons. Faith and wisdom are handed down this way from one generation to the next, which is what Deuteronomy 6:6–7 commands. What did the grandfather teach? Get wisdom, get understanding; do not forget (verse 5). Do not forsake her, and she will preserve you; love her, and she will keep you (verse 6). Wisdom is supreme; get wisdom; yes, though it costs all your possessions, get understanding (verse 7). Wisdom is worth any price. Esteem her, and she will exalt you; she will give to your head a garland of grace (verses 8–9). Some people never received such teaching at home, and the hard spot in this lesson explains how such a person may read this chapter.
 
-## 要得智慧 | Get wisdom
+## 两条路（10–19 节） | Two paths (verses 10–19)
 
-“要得智慧，要得聪明，不可忘记，也不可偏离我口中的言语。不可离弃智慧，智慧就护卫你；要爱她，她就保守你。”（箴 4:5-6）。箴言常把智慧比作一位女子，要人去爱她、怀抱她。“智慧为首；所以，要得智慧。”（箴 4:7）。智慧值得用一切去换取。<br>
-“Get wisdom. Get understanding. Don’t forget, and don’t deviate from the words of my mouth. Don’t forsake her, and she will preserve you. Love her, and she will keep you” (Proverbs 4:5-6). Proverbs often pictures wisdom as a woman to be loved and embraced. “Wisdom is supreme. Get wisdom” (Proverbs 4:7). Wisdom is worth everything we have. The book guide to Proverbs introduces the book.
+我儿，你要听受我的言语，就必延年益寿（10 节）。我已指教你走智慧的道，引导你行正直的路，你行走，脚步必不致狭窄，你奔跑，也不致跌倒（11–12 节）。要持定训诲，不可放松，必当谨守，因为她是你的生命（13 节）。然后父亲说到另一条路，话说得很急：不可行恶人的路，不要走坏人的道，要躲避，不可经过，要转身而去（14–15 节）。一连几个动词，躲避，不经过，转身，走开。对付恶人的路，办法是离得远，连经过也不要。这等人若不行恶，不得睡觉，不使人跌倒，睡卧不安（16 节）。行恶在他们成了吃饭喝水一样的事（17 节）。接着是一个对比：但义人的路好像黎明的光，越照越明，直到日午（18 节）。恶人的道好像幽暗，自己不知因什么跌倒（19 节）。两条路的分别在于光。义人的路起初也只是黎明的微光，看得并不很清楚，可是越走越亮。恶人的路是越走越暗，跌倒了，连绊倒自己的是什么也不知道。约翰福音 8:12 记着耶稣说，我是世界的光，跟从我的，就不在黑暗里走，必要得着生命的光。<br>
+Listen, my son, and receive my sayings, and the years of your life will be many (verse 10). I have taught you in the way of wisdom; I have led you in straight paths; when you go, your steps will not be hampered, and when you run, you will not stumble (verses 11–12). Take firm hold of instruction; do not let her go; keep her, for she is your life (verse 13). Then the father speaks of the other path, with urgency: do not enter into the path of the wicked; do not walk in the way of evil men; avoid it, do not pass by it, turn from it and pass on (verses 14–15). The verbs pile up: avoid, do not pass by, turn, pass on. The way to deal with the path of the wicked is distance; do not even go near. For they do not sleep unless they do evil, and their sleep is taken away unless they make someone fall (verse 16). Doing evil has become to them like eating and drinking (verse 17). Then comes a contrast: the path of the righteous is like the dawning light, that shines more and more until the perfect day (verse 18). The way of the wicked is like darkness; they do not know what they stumble over (verse 19). What separates the two paths is light. The path of the righteous also begins with only the faint light of dawn, when things are not seen very clearly, and it grows brighter the farther one walks. The path of the wicked grows darker, and when they fall they do not even know what tripped them. John 8:12 records Jesus saying: I am the light of the world; he who follows me will not walk in the darkness, and will have the light of life.
 
-## 越照越明 | Brighter and brighter
+## 保守你心（20–27 节） | Keep your heart (verses 20–27)
 
-箴言比较两条路：“但义人的路好像黎明的光，越照越明，直到日午。恶人的道好像幽暗，自己不知因什么跌倒。”（箴 4:18-19）。跟随神的路不一定一开始就很清楚，可是会像清晨的天色一样慢慢亮起来。<br>
-Proverbs contrasts two paths: “But the path of the righteous is like the dawning light that shines more and more until the perfect day. The way of the wicked is like darkness. They don’t know what they stumble over” (Proverbs 4:18-19). The way of following God may not be clear from the start, yet it brightens gradually, like the sky at dawn.
-
-## 你要保守你心 | Keep your heart
-
-“你要保守你心，胜过保守一切”，“因为一生的果效是由心发出”（箴 4:23）。在箴言里，“心”包括人的思想、意志和情感。我们看什么、听什么、想什么，都会进到心里。“你要除掉邪僻的口”，“你的眼目要向前正看”，“要修平你脚下的路”（箴 4:24-26）。口、眼、脚，都和心连在一起。<br>
-“Keep your heart with all diligence, for out of it is the wellspring of life” (Proverbs 4:23). In Proverbs the “heart” includes a person's thoughts, will, and feelings. What we look at, listen to, and dwell on all enters the heart. “Put away from yourself a perverse mouth,” “Let your eyes look straight ahead,” and “Make the path of your feet level” (Proverbs 4:24-26). Mouth, eyes, and feet are all connected to the heart.
-
-## 不可偏向左右 | Turn neither right nor left
-
-“不可偏向左右；要使你的脚离开邪恶。”（箴 4:27）。智慧的路需要专心走下去。<br>
-“Don’t turn to the right hand nor to the left. Remove your foot from evil” (Proverbs 4:27). The way of wisdom calls for steady focus.
+我儿，要留心听我的言词，都不可离你的眼目，要存记在你心中，因为得着它的，就得了生命，又得了医全体的良药（20–22 节）。然后是这一章的中心：你要保守你心，胜过保守一切，因为一生的果效是由心发出（23 节）。心在圣经里是思想、意愿和情感的所在，是人里面作决定的地方。人的言语行为都是从那里流出来的，像水从泉源流出来。所以保守心是头一件事，放在一切之上。耶稣说，善人从他心里所存的善就发出善来，因为心里所充满的，口里就说出来（路 6:45）。又说，从里面，就是从人心里，发出恶念（可 7:21）。父亲接着从心说到身体的几处。口：你要除掉邪僻的口，弃绝乖谬的嘴（24 节）。眼：你的眼目要向前正看，你的眼睛当向前直观（25 节）。脚：要修平你脚下的路，坚定你一切的道，不可偏向左右，要使你的脚离开邪恶（26–27 节）。心是源头，口、眼、脚是出口。保守心并不是只在里面用功，要落实到说什么话，看什么，往哪里走。还要留意次序，这一段先说要把父亲的言词存记在心中（21 节），然后才说保守你心。心里先要装进神的话，才守得住。<br>
+My son, attend to my words; do not let them depart from your eyes; keep them in the center of your heart, for they are life to those who find them, and health to their whole body (verses 20–22). Then comes the center of the chapter: keep your heart with all diligence, for out of it is the wellspring of life (verse 23). In the Bible the heart is the seat of thought, will and feeling, the place within where a person decides. Words and deeds flow out from there, as water from a spring. Keeping the heart is therefore the first task, set above everything else. Jesus said: the good man out of the good treasure of his heart brings out that which is good, for out of the abundance of the heart his mouth speaks (Luke 6:45). And again: from within, out of the hearts of men, proceed evil thoughts (Mark 7:21). The father then moves from the heart to parts of the body. The mouth: put away from yourself a perverse mouth, and put corrupt lips far from you (verse 24). The eyes: let your eyes look straight ahead; fix your gaze directly before you (verse 25). The feet: make the path of your feet level; let all your ways be established; do not turn to the right hand nor to the left; remove your foot from evil (verses 26–27). The heart is the source, and mouth, eyes and feet are its outlets. Keeping the heart is no purely inward exercise; it has to reach what is said, what is looked at and where one goes. Note the order too: this section first tells the son to keep his father's words in his heart (verse 21) and only then to keep his heart. The heart must first be filled with God's word before it can be kept.

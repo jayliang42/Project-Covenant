@@ -3,8 +3,8 @@ title:
   zh: "读尼希米记 4 章：一手做工，一手拿兵器"
   en: "Reading Nehemiah 4: working with one hand, armed with the other"
 summary:
-  zh: "百姓重建耶路撒冷城墙，参巴拉嗤笑说：“这些软弱的犹大人做什么呢？”多比雅说狐狸上去也会把墙跐倒。百姓专心做工，城墙高到一半。敌人同谋要来攻击，他们祷告神，又派人昼夜看守。尼希米说：“不要怕他们！当记念主是大而可畏的。”从那时起，修造的人一手做工一手拿兵器。"
-  en: "As the people rebuild Jerusalem's wall, Sanballat mocks, “What are these feeble Jews doing?” Tobiah says a fox could knock it down. The people work with all their heart, and the wall rises to half its height. When enemies plot an attack, they pray to God and set a watch day and night. Nehemiah says, “Don’t be afraid of them! Remember the Lord, who is great and awesome.” From then on, the builders work with one hand and hold a weapon with the other."
+  zh: "仇敌嗤笑又同谋攻击，尼希米和百姓祷告神，又派人昼夜看守。众人一手做工一手拿兵器，他说我们的神必为我们争战。"
+  en: "The enemies mocked and then plotted an attack; Nehemiah and the people prayed to God and also set a watch day and night. They worked with one hand and held a weapon with the other, and he said: our God will fight for us."
 unit: read-history
 order: 14
 minutes: 6
@@ -36,54 +36,48 @@ study:
 hard:
   q: { zh: "尼希米求神不要遮掩敌人的罪孽（4–5 节）。这和耶稣说“为那逼迫你们的祷告”（太 5:44）怎样协调？", en: "Nehemiah asks God not to cover his enemies' iniquity (verses 4–5). How does this square with Jesus' command to pray for persecutors (Matthew 5:44)?" }
   a: { zh: "圣经里有一些“咒诅式祷告”，诗篇里也有不少。解经者有几种看法：有人认为尼希米把伸冤的事交给神，自己没有报复，这本身是一种克制（参 罗 12:19）；也有人认为新约带来更高的标准，耶稣教导要爱仇敌、为他们祷告；还有人认为这类祷告表达对神公义的渴望，基督徒可以向神诉说冤屈，同时求神使敌人悔改。不同的看法可以一起参考。", en: "Scripture contains some imprecatory prayers, many of them in the Psalms. Interpreters take several views. Some note that Nehemiah leaves vengeance to God and takes none himself, which is a form of restraint (see Romans 12:19). Others hold that the New Testament brings a higher standard, as Jesus teaches love and prayer for enemies. Still others see such prayers as a longing for God's justice; Christians can tell God of the wrongs done to them while also asking him to bring enemies to repentance. These views can be weighed together." }
-reflect:
-  - { zh: "尼希米既祷告，也派人看守。你在面对困难时，怎样把祷告和实际的行动结合起来？", en: "Nehemiah both prayed and set a guard. When facing difficulty, how do you combine prayer with practical action?" }
-  - { zh: "百姓疲倦，说：“我们不能建造城墙。”你现在在哪件事上觉得力气衰败？谁可以和你一起做？", en: "The tired people said, “We are not able to build the wall.” Where do you feel your strength fading? Who could work alongside you?" }
 check:
-  - q: { zh: "多比雅说什么动物上去能把城墙跐倒？", en: "What animal did Tobiah say could knock down the wall?" }
+  - q: { zh: "多比雅怎样嗤笑他们修造的城墙（3 节）？", en: "How did Tobiah mock the wall they were building (verse 3)?" }
     options:
-      - { zh: "狐狸", en: "A fox" }
-      - { zh: "狮子", en: "A lion" }
-      - { zh: "骆驼", en: "A camel" }
+      - { zh: "狐狸上去也必跐倒", en: "A fox climbing it would break it down" }
+      - { zh: "一百年也修造不完", en: "It will not be done in a hundred years" }
+      - { zh: "比巴比伦的城墙还高", en: "It is higher than Babylon's wall" }
     answer: 0
-    explain: { zh: "见尼希米记 4:3。", en: "See Nehemiah 4:3." }
-  - q: { zh: "尼希米对百姓说当记念什么？", en: "What did Nehemiah tell the people to remember?" }
+    explain: { zh: "多比雅说：他们所修造的石墙，就是狐狸上去也必跐倒。", en: "Tobiah said: what they are building, if a fox climbed up it, he would break down their stone wall." }
+  - q: { zh: "听见仇敌同谋来攻击，他们做了哪两件事（9 节）？", en: "On hearing of the plot to attack, what two things did they do (verse 9)?" }
+    options:
+      - { zh: "祷告神，又派人昼夜看守", en: "Prayed to God and set a watch day and night" }
+      - { zh: "停了工，又差人去求和", en: "Stopped work and sent to ask for peace" }
+      - { zh: "拆了墙，又逃回书珊城", en: "Tore down the wall and fled to Susa" }
+    answer: 0
+    explain: { zh: "然而，我们祷告我们的神，又因他们的缘故，就派人看守，昼夜防备。", en: "But we made our prayer to our God, and set a watch against them day and night because of them." }
+  - q: { zh: "尼希米叫惧怕的人记念什么（14 节）？", en: "What did Nehemiah tell the frightened people to remember (verse 14)?" }
     options:
       - { zh: "主是大而可畏的", en: "The Lord, who is great and awesome" }
-      - { zh: "波斯王的权柄", en: "The Persian king's power" }
-      - { zh: "城墙的高度", en: "The height of the wall" }
+      - { zh: "王的诏书和兵马", en: "The king's letters and horsemen" }
+      - { zh: "仇敌人数并不多", en: "That the enemy is few in number" }
     answer: 0
-    explain: { zh: "见尼希米记 4:14。", en: "See Nehemiah 4:14." }
-  - q: { zh: "修造城墙的人怎样做工？", en: "How did the builders work?" }
+    explain: { zh: "不要怕他们！当记念主是大而可畏的。你们要为弟兄、儿女、妻子、家产争战。", en: "Do not be afraid of them! Remember the Lord, who is great and awesome, and fight for your brothers, your sons, your daughters, your wives and your houses." }
+  - q: { zh: "扛抬材料的人怎样做工（17 节）？", en: "How did those who carried loads do their work (verse 17)?" }
     options:
-      - { zh: "一手做工一手拿兵器", en: "Working with one hand and holding a weapon in the other" }
-      - { zh: "只在夜里做工", en: "Only at night" }
-      - { zh: "雇外邦人代做", en: "By hiring foreigners" }
+      - { zh: "一手做工，一手拿兵器", en: "One hand on the work, one holding a weapon" }
+      - { zh: "白天歇息，夜间才做工", en: "Resting by day and working only at night" }
+      - { zh: "放下兵器，专心抬材料", en: "Laying weapons down to carry materials" }
     answer: 0
-    explain: { zh: "见尼希米记 4:17。", en: "See Nehemiah 4:17." }
+    explain: { zh: "修造城墙的，扛抬材料的，都一手做工一手拿兵器。", en: "Those who built the wall and those who carried loads worked with one hand and held a weapon with the other." }
 ---
 
-## 软弱的犹大人做什么呢？ | What are these feeble Jews doing?
+## 嗤笑（1–6 节） | Mockery (verses 1–6)
 
-参巴拉听见百姓修造城墙，就发怒，嗤笑说：“这些软弱的犹大人做什么呢？要保护自己吗？要献祭吗？要一日成功吗？”多比雅说：“他们所修造的石墙，就是狐狸上去也必跐倒。”（尼 4:1-3）。尼希米没有和他们争辩，只是向神祷告（尼 4:4-5）。被人嘲笑的时候，不一定要用话语回击。<br>
-When Sanballat heard that the people were rebuilding the wall, he was angry and mocked them: “What are these feeble Jews doing? Will they fortify themselves? Will they sacrifice? Will they finish in a day?” Tobiah said, “What they are building, if a fox climbed up it, he would break down their stone wall” (Nehemiah 4:1-3). Nehemiah did not argue with them; he prayed (Nehemiah 4:4-5). When mocked, there is no need to answer with words.
+参巴拉听见犹大人修造城墙就发怒，大大恼恨，嗤笑犹大人（1 节）。他对弟兄和撒马利亚的军兵说，这些软弱的犹大人做什么呢？要保护自己吗？要一日成功吗？要从土堆里拿出火烧的石头再立墙吗（2 节）？亚扪人多比雅站在旁边说，他们所修造的石墙，就是狐狸上去也必跐倒（3 节）。反对的头一种办法是嗤笑。嗤笑的话里有几分实情，人确实软弱，石头确实是烧过的。嗤笑要打击的是做工的人的心。尼希米没有去和他们对骂。他向神说，我们的神啊，求你垂听，因为我们被藐视，求你使他们的毁谤归于他们的头上（4 节）。他把受的羞辱交给神。祷告里求神不要遮掩他们的罪孽，这样的话该怎样理解，本课的“难点”有说明。祷告完了，下一句是：这样，我们修造城墙，城墙就都连络，高至一半，因为百姓专心做工（6 节）。祷告以后是接着做工。<br>
+When Sanballat heard that the Jews were building the wall he was angry and took great indignation, and mocked the Jews (verse 1). He said before his brothers and the army of Samaria: what are these feeble Jews doing? Will they fortify themselves? Will they finish in a day? Will they revive the stones out of the heaps of rubbish, seeing they are burned (verse 2)? Tobiah the Ammonite was by him and said: what they are building, if a fox climbed up it, he would break down their stone wall (verse 3). The first method of opposition is mockery. There is some fact in the mocking words: the people are indeed weak and the stones are indeed burned. What mockery strikes at is the heart of the workers. Nehemiah does not trade insults with them. He says to God: hear, our God, for we are despised; turn back their reproach on their own head (verse 4). He hands the insult he has received to God. The prayer asks God not to cover their iniquity, and the hard spot in this lesson explains how to read such words. After the prayer the next sentence is: so we built the wall; and all the wall was joined together to half its height, for the people had a mind to work (verse 6). After prayer comes more work.
 
-## 百姓专心做工 | The people had a mind to work
+## 同谋攻击，里面灰心（7–14 节） | A plot outside, discouragement inside (verses 7–14)
 
-“这样，我们修造城墙，城墙就都连络，高至一半，因为百姓专心做工。”（尼 4:6）。尼希米记 3 章列出了许多家族、各段城墙由不同的人负责。大家各尽其职，工作就有了进展。<br>
-“So we built the wall; and all the wall was joined together to half its height: for the people had a mind to work” (Nehemiah 4:6). Nehemiah 3 lists many families, each responsible for a section of the wall. As each did their part, the work moved forward.
+城墙的破裂渐渐堵塞，参巴拉、多比雅、亚拉伯人、亚扪人、亚实突人就甚发怒，大家同谋要来攻击耶路撒冷，使城内扰乱（7–8 节）。嗤笑没有用，就换成武力的威胁。尼希米写道，然而我们祷告我们的神，又因他们的缘故，就派人看守，昼夜防备（9 节）。这一节把两件事放在一起，祷告和派人看守。他没有因为祷告了就不设防，也没有因为设了防就不祷告。这时候里面也出了难处。犹大人说，灰土尚多，扛抬的人力气已经衰败，所以我们不能建造城墙（10 节）。工程到了一半，起头的热心过去了，完工还远，是容易灰心的时候。敌人说，趁他们不知不见，我们进入他们中间，杀他们，使工作止住（11 节）。那靠近敌人居住的犹大人十次从各处来报信（12 节）。外面有威胁，里面有疲乏，又有人反复传坏消息。尼希米使百姓各按宗族，拿刀、拿枪、拿弓站在城墙后边低洼的空处（13 节）。然后他对贵胄、官长和其余的人说，不要怕他们，当记念主是大而可畏的，你们要为弟兄、儿女、妻子、家产争战（14 节）。他叫他们看两处，先看神是谁，再看身边要保护的人。人惧怕的时候，眼睛只盯着仇敌。<br>
+When the breaches in the wall began to be filled, Sanballat, Tobiah, the Arabians, the Ammonites and the Ashdodites were very angry, and they all conspired together to come and fight against Jerusalem and to cause confusion in it (verses 7–8). Mockery failed, so it gave way to the threat of force. Nehemiah writes: but we made our prayer to our God, and set a watch against them day and night because of them (verse 9). This verse sets two things side by side: prayer and posting a guard. He did not leave the city unguarded because he had prayed, nor stop praying because he had posted a guard. At this point trouble also arose within. Judah said: the strength of the bearers of burdens is fading, and there is much rubble, so that we are not able to build the wall (verse 10). The work was half done; the first zeal had passed and completion was still far off, a time when discouragement comes easily. The adversaries said: they will not know or see until we come in among them and kill them and cause the work to cease (verse 11). The Jews who lived near the enemy came ten times from all places with warnings (verse 12). There is threat outside and weariness inside, and people keep repeating bad news. Nehemiah set the people by their families, with their swords, spears and bows, in the lowest parts of the space behind the wall (verse 13). Then he said to the nobles, the rulers and the rest of the people: do not be afraid of them; remember the Lord, who is great and awesome, and fight for your brothers, your sons, your daughters, your wives and your houses (verse 14). He has them look in two directions: first at who God is, then at those beside them who need protecting. A frightened person keeps his eyes fixed on the enemy.
 
-## 祷告，也派人看守 | Praying and keeping watch
+## 一手做工，一手拿兵器（15–23 节） | One hand on the work, one on the weapon (verses 15–23)
 
-敌人同谋要来攻击，“然而，我们祷告我们的神，又因他们的缘故，就派人看守，昼夜防备”（尼 4:8-9）。同时百姓也灰心了：“灰土尚多，扛抬的人力气已经衰败，所以我们不能建造城墙。”（尼 4:10）。尼希米没有忽略疲倦，也没有忽略危险。祷告和实际的预备并不冲突。<br>
-The enemies plotted to attack, “But we made our prayer to our God, and set a watch against them day and night because of them” (Nehemiah 4:8-9). At the same time the people grew discouraged: “The strength of the bearers of burdens is fading, and there is much rubble; so that we are not able to build the wall” (Nehemiah 4:10). Nehemiah ignored neither the weariness nor the danger. Prayer and practical preparation do not conflict.
-
-## 当记念主是大而可畏的 | Remember the Lord
-
-尼希米对众人说：“不要怕他们！当记念主是大而可畏的。你们要为弟兄、儿女、妻子、家产争战。”（尼 4:14）。他让百姓按着宗族站在城墙低洼的地方，又叫“修造城墙的，扛抬材料的，都一手做工一手拿兵器”（尼 4:17）。面对恐惧，尼希米先叫百姓记念神，然后一同守护彼此。<br>
-Nehemiah said to everyone, “Don’t be afraid of them! Remember the Lord, who is great and awesome, and fight for your brothers, your sons, your daughters, your wives, and your houses” (Nehemiah 4:14). He stationed the people by families at the low points of the wall, and “Those who built the wall, and those who bore burdens loaded themselves; everyone with one of his hands did the work, and with the other held his weapon” (Nehemiah 4:17). Facing fear, Nehemiah first called the people to remember God, then to protect one another together.
-
-## 五十二天 | Fifty-two days
-
-“以禄月二十五日，城墙修完了，共修了五十二天。”四围的外邦人听见了，“因为见这工作完成是出乎我们的神”（尼 6:15-16）。在嘲笑、威胁和疲倦之中，工作完成了，荣耀归给神。<br>
-“So the wall was finished in the twenty-fifth day of Elul, in fifty-two days.” When the surrounding nations heard, they perceived “that this work was done by our God” (Nehemiah 6:15-16). Amid mockery, threats, and weariness, the work was completed, and the glory went to God.
+仇敌听见他们的计谋被犹大人知道了，神也破坏了他们的计谋，众人就都回到城墙那里，各做各的工（15 节）。尼希米说破坏计谋的是神。从那日起，他的仆人一半做工，一半拿枪、拿盾牌、拿弓、穿铠甲（16 节）。扛抬材料的人都一手做工一手拿兵器，修造的人都腰间佩刀修造，吹角的人在尼希米旁边（17–18 节）。工没有因为要防备就停下来，防备也没有因为要赶工就松懈。城墙很长，做工的人彼此相离甚远，他就定了一个办法：你们听见角声在哪里，就聚集到我们那里去。我们的神必为我们争战（20 节）。兵器拿在手里，角声的安排也有了，他口里说的却是神必为我们争战。他做了人该做的预备，所倚靠的是神。他们做工，一半拿兵器，从天亮直到星宿出现的时候（21 节）。尼希米和弟兄、仆人，并跟从他的护兵，都不脱衣服，出去打水也带兵器（23 节）。带头的人和众人一样辛苦。保罗在以弗所书 6:18 讲完全副军装，接着说，靠着圣灵随时多方祷告祈求，并要在此警醒不倦。警醒和祷告，在尼希米这里是连在一起的。<br>
+When the enemies heard that their plan was known to the Jews, and that God had brought their counsel to nothing, all returned to the wall, everyone to his work (verse 15). Nehemiah says it was God who frustrated the plan. From that time on, half of his servants worked, and half held the spears, the shields, the bows and the coats of mail (verse 16). Those who carried loads worked with one hand and held a weapon with the other; each of the builders had his sword at his side as he built; and the one who sounded the trumpet was beside Nehemiah (verses 17–18). The work did not stop for the sake of defense, and the defense did not slacken for the sake of the work. The wall was long and the workers were far apart, so he set an arrangement: wherever you hear the sound of the trumpet, rally there to us. Our God will fight for us (verse 20). Weapons are in hand and the trumpet signal is arranged, and what he says is that our God will fight for us. He made the preparations people ought to make, and his reliance is on God. So they worked, half of them holding the spears, from the rising of the morning until the stars appeared (verse 21). Nehemiah, his brothers, his servants and the men of the guard who followed him did not take off their clothes, and each took his weapon even to the water (verse 23). The leader bears the same hardship as everyone else. After describing the whole armor in Ephesians 6, Paul goes on in verse 18: with all prayer and requests, praying at all times in the Spirit, and being watchful to this end in all perseverance. In Nehemiah watchfulness and prayer go together.

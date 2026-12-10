@@ -3,8 +3,8 @@ title:
   zh: "读雅歌 2 章：良人属我，我也属他"
   en: "Reading Song of Songs 2: my beloved is mine, and I am his"
 summary:
-  zh: "雅歌是一组爱情诗，新娘和良人彼此称赞、思念。第 2 章有春天的邀请：“我的佳偶，我的美人，起来，与我同去！”有“不要惊动、不要叫醒我所亲爱的，等他自己情愿”的嘱咐，也有“良人属我，我也属他”的宣告。"
-  en: "The Song of Songs is a collection of love poems in which a bride and her beloved praise and long for each other. Chapter 2 holds a spring invitation, “Rise up, my love, my beautiful one, and come away,” a charge not to “stir up, nor awaken love, until it so desires,” and the declaration, “My beloved is mine, and I am his.”"
+  zh: "女子和良人彼此称赞。她嘱咐众女子不要惊动爱情，等它自己情愿。良人说冬天已往，叫她起来同去。她说良人属我，我也属他。"
+  en: "The woman and her beloved praise each other. She charges the daughters of Jerusalem not to stir up love until it so desires. Her beloved says the winter is past and calls her to rise and come away. She says: my beloved is mine, and I am his."
 unit: read-wisdom
 order: 6.5
 minutes: 6
@@ -31,55 +31,53 @@ study:
 hard:
   q: { zh: "雅歌为什么在圣经里？它是讲夫妻之爱，还是比喻神和他百姓的爱？", en: "Why is the Song of Songs in the Bible? Is it about married love, or an allegory of God's love for his people?" }
   a: { zh: "历史上有几种主要读法。犹太传统常把它读作神和以色列的爱，许多教父和中世纪的解经者读作基督和教会，或基督和信徒灵魂的爱。近代许多解经者强调它首先是爱情诗，肯定神所造的男女之爱，传统上把它放在婚姻的盟约里理解（参 创 2:24）。也有人认为两者可以并存：圣经常用婚姻比喻神和他百姓的关系（何 2:19-20；弗 5:31-32），所以人间忠贞的爱可以指向神的爱。读者可以从字面的美好开始，再思想它指向什么。", en: "There have been several main readings. Jewish tradition often read it as the love between God and Israel; many church fathers and medieval interpreters read it as the love between Christ and the church, or Christ and the believing soul. Many modern interpreters stress that it is first of all love poetry that affirms the love between man and woman God created, traditionally understood within the covenant of marriage (compare Genesis 2:24). Others think both can stand: Scripture often uses marriage as a picture of God's relationship with his people (Hosea 2:19-20; Ephesians 5:31-32), so faithful human love can point to God's love. Readers can begin with the plain beauty of the text and then reflect on what it points to." }
-reflect:
-  - { zh: "“他以爱为旗在我以上。”被爱、被接纳的经验对你意味着什么？", en: "“His banner over me is love.” What does the experience of being loved and accepted mean to you?" }
-  - { zh: "“爱情，众水不能息灭”（8:7）。你在哪里看见过这样坚定的爱？", en: "“Many waters can’t quench love” (8:7). Where have you seen love that steadfast?" }
 check:
-  - q: { zh: "新娘说良人在男子中如同什么？", en: "What does the bride say her beloved is like among the sons?" }
+  - q: { zh: "良人说他的佳偶在女子中好像什么（2 节）？", en: "What does the beloved say his love is like among the daughters (verse 2)?" }
     options:
-      - { zh: "苹果树在树林中", en: "An apple tree among the trees of the wood" }
-      - { zh: "香柏树在黎巴嫩", en: "A cedar in Lebanon" }
-      - { zh: "葡萄树在园中", en: "A vine in the garden" }
+      - { zh: "百合花在荆棘内", en: "A lily among thorns" }
+      - { zh: "苹果树在树林中", en: "An apple tree in the wood" }
+      - { zh: "小狐狸在葡萄园", en: "A little fox in the vineyard" }
     answer: 0
-    explain: { zh: "见雅歌 2:3。她说她欢欢喜喜坐在他的荫下。", en: "See Song of Songs 2:3. She says she sat under his shadow with great delight." }
-  - q: { zh: "雅歌 2:7 嘱咐耶路撒冷的众女子不要做什么？", en: "What does Song of Songs 2:7 charge the daughters of Jerusalem not to do?" }
+    explain: { zh: "我的佳偶在女子中，好像百合花在荆棘内。苹果树是女子用来说良人的（3 节）。", en: "As a lily among thorns, so is my love among the daughters. The apple tree is what the woman says of her beloved (verse 3)." }
+  - q: { zh: "女子嘱咐耶路撒冷的众女子什么（7 节）？", en: "What does the woman charge the daughters of Jerusalem (verse 7)?" }
     options:
-      - { zh: "不要惊动、叫醒爱情，等它自己情愿", en: "Not to stir up or awaken love until it so desires" }
-      - { zh: "不要离开耶路撒冷", en: "Not to leave Jerusalem" }
-      - { zh: "不要唱歌跳舞", en: "Not to sing or dance" }
+      - { zh: "不要惊动爱情，等它自己情愿", en: "Not to stir up love until it so desires" }
+      - { zh: "快去为她寻找她的良人", en: "To hurry and find her beloved for her" }
+      - { zh: "把葡萄园的门关锁起来", en: "To lock the vineyard gate" }
     answer: 0
-    explain: { zh: "这句嘱咐在雅歌里出现了三次（2:7；3:5；8:4）。", en: "This charge appears three times in the Song (2:7; 3:5; 8:4)." }
-  - q: { zh: "新娘在 2:16 怎样宣告彼此的关系？", en: "How does the bride declare their bond in 2:16?" }
+    explain: { zh: "我嘱咐你们：不要惊动、不要叫醒我所亲爱的，等他自己情愿。这嘱咐在雅歌里出现三次。", en: "I adjure you that you not stir up, nor awaken love, until it so desires. The charge occurs three times in the Song." }
+  - q: { zh: "良人叫她起来同去，说了什么理由（11 节）？", en: "What reason does the beloved give for calling her to rise and come away (verse 11)?" }
+    options:
+      - { zh: "冬天已往，雨水止住过去了", en: "The winter is past; the rain is over and gone" }
+      - { zh: "夏天已到，葡萄都收完了", en: "Summer has come and the grapes are gathered" }
+      - { zh: "仇敌已近，城门就要关了", en: "The enemy is near and the gate will shut" }
+    answer: 0
+    explain: { zh: "因为冬天已往，雨水止住过去了。地上百花开放，百鸟鸣叫的时候已经来到。", en: "For behold, the winter is past. The rain is over and gone. The flowers appear on the earth. The time of the singing has come." }
+  - q: { zh: "女子怎样说她和良人的关系（16 节）？", en: "How does the woman describe herself and her beloved (verse 16)?" }
     options:
       - { zh: "良人属我，我也属他", en: "My beloved is mine, and I am his" }
-      - { zh: "我们要永远住在王宫", en: "We will live forever in the palace" }
-      - { zh: "我要去找别的良人", en: "I will look for another beloved" }
+      - { zh: "良人属我，我属自己", en: "My beloved is mine, and I am my own" }
+      - { zh: "良人和我，各不相属", en: "My beloved and I belong to no one" }
     answer: 0
-    explain: { zh: "见雅歌 2:16。类似的话在 6:3 再次出现。", en: "See Song of Songs 2:16. A similar line returns in 6:3." }
+    explain: { zh: "良人属我，我也属他；他在百合花中牧放群羊。", en: "My beloved is mine, and I am his. He browses among the lilies." }
 ---
 
-## 谷中的百合花 | A lily of the valleys
+## 荆棘内的百合花（1–3 节） | A lily among thorns (verses 1–3)
 
-新娘说：“我是沙仑的玫瑰花，是谷中的百合花。”（歌 2:1）。沙仑是地中海沿岸的平原，这里的花是常见的野花，她这样说可能带着谦虚。良人回答：“我的佳偶在女子中，好像百合花在荆棘内。”（歌 2:2）。她说：“我的良人在男子中，如同苹果树在树林中。我欢欢喜喜坐在他的荫下，尝他果子的滋味，觉得甘甜。”（歌 2:3）。两个人用大自然的画面彼此称赞。<br>
-The bride says, “I am a rose of Sharon, a lily of the valleys.” (Song of Songs 2:1). Sharon was a coastal plain, and its flowers were common wildflowers, so she may be speaking modestly. Her beloved answers, “As a lily among thorns, so is my love among the daughters.” (Song of Songs 2:2). She replies, “As the apple tree among the trees of the wood, so is my beloved among the sons. I sat down under his shadow with great delight, his fruit was sweet to my taste.” (Song of Songs 2:3). They praise each other with images from nature.
+雅歌是男女二人对唱的诗，这一章大半是女子的话。她先说到自己，说自己是沙仑的玫瑰花，是谷中的百合花（1 节）。良人接过她的话：我的佳偶在女子中，好像百合花在荆棘内（2 节）。她自比一朵花，他说在他眼里她是荆棘丛中唯一的那朵。她也用同样的句式回答：我的良人在男子中，如同苹果树在树林中（3 节）。树林里的树很多，结好果子、可以遮荫的只有这一棵。她说，我欢欢喜喜坐在他的荫下，尝他果子的滋味，觉得甘甜（3 节）。两个人彼此说的话是对称的，你夸我一句，我夸你一句。雅歌里的爱情是相互的，两个人都开口，都称赞对方，都以对方为乐。创世记 2:23 记着头一个男人见到女人时所说的话，也是一句欢喜的称赞。<br>
+The Song of Songs is poetry sung back and forth between a man and a woman, and most of this chapter is the woman's voice. She first speaks of herself, calling herself a rose of Sharon, a lily of the valleys (verse 1). Her beloved picks up her words: as a lily among thorns, so is my love among the daughters (verse 2). She compared herself to a flower, and he says that to his eyes she is the one flower among thorns. She answers in the same form: as the apple tree among the trees of the wood, so is my beloved among the sons (verse 3). The wood has many trees, and this is the one that bears good fruit and gives shade. She says: I sat down under his shadow with great delight, and his fruit was sweet to my taste (verse 3). What the two say to each other is symmetrical: one praises, and the other praises in return. Love in the Song is mutual; both speak, both praise the other, both delight in the other. Genesis 2:23 records what the first man said on seeing the woman, and it too is a glad word of praise.
 
-“他带我入筵宴所，以爱为旗在我以上。”（歌 2:4）。军队用旗帜标明归属，她说覆盖她的是爱。<br>
-“He brought me to the banquet hall. His banner over me is love.” (Song of Songs 2:4). An army's banner marked whom it belonged to; she says what covers her is love.
+## 不要惊动爱情（4–7 节） | Do not stir up love (verses 4–7)
 
-## 等它自己情愿 | Until it so desires
+他带我入筵宴所，以爱为旗在我以上（4 节）。旗是给人看的，表明归属。她在他那里是公开被爱的，不必遮掩。她说，我因思爱成病（5 节）。他的左手在我头下，他的右手将我抱住（6 节）。雅歌说到男女之间的爱慕和亲近，说得坦然，并不以此为羞。圣经从创世记起就说，夫妻二人赤身露体并不羞耻（创 2:25），箴言也劝人要喜悦幼年所娶的妻（箴 5:18–19）。这卷书为什么放在圣经里，本课的“难点”有说明。紧接着最亲密的一句，是一句嘱咐：耶路撒冷的众女子啊，我指着羚羊或田野的母鹿嘱咐你们，不要惊动、不要叫醒我所亲爱的，等他自己情愿（7 节）。英文译本译作：不要惊动、不要叫醒爱情，等它自己情愿。这句嘱咐在雅歌里出现三次（2:7，3:5，8:4）。爱情有它的时候，不可催逼，不可提早唤醒。说这话的是一个正在爱里的人，她深知爱情的力量，所以劝别人不要在时候未到以前去惊动它。称赞爱情和守住界限，在雅歌里是放在一起说的。<br>
+He brought me to the banquet hall, and his banner over me is love (verse 4). A banner is for others to see and marks belonging. With him she is loved openly and has nothing to hide. She says she is faint with love (verse 5). His left hand is under my head, and his right hand embraces me (verse 6). The Song speaks of desire and closeness between man and woman frankly and without shame. From Genesis on the Bible says that husband and wife were naked and were not ashamed (Genesis 2:25), and Proverbs urges a man to rejoice in the wife of his youth (Proverbs 5:18–19). The hard spot in this lesson explains why this book is in the Bible. Right after its most intimate line comes a charge: I adjure you, daughters of Jerusalem, by the roes, or by the hinds of the field, that you not stir up, nor awaken love, until it so desires (verse 7). This charge occurs three times in the Song (2:7; 3:5; 8:4). Love has its time; it is not to be forced or wakened early. The speaker is someone in the midst of love; she knows its power well, and so she urges others to leave it unstirred until its time has come. In the Song, praise of love and the keeping of limits are spoken together.
 
-“耶路撒冷的众女子啊，我指着羚羊或田野的母鹿嘱咐你们：不要惊动、不要叫醒我所亲爱的，等他自己情愿。”（歌 2:7）。这句话可以译作“不要激动爱情，等它自发”，在雅歌里出现三次（2:7；3:5；8:4）。爱情是美好的，也是有力量的，需要合适的时候。许多读者从这里学到，不要勉强或催促爱情，也要在婚姻的盟约以外守住界限。<br>
-“I adjure you, daughters of Jerusalem, by the roes, or by the hinds of the field, that you not stir up, nor awaken love, until it so desires.” (Song of Songs 2:7). The charge appears three times in the Song (2:7; 3:5; 8:4). Love is beautiful and strong, and it needs its proper time. Many readers learn here not to force or hurry love, and to keep its boundaries outside the covenant of marriage.
+## 冬天已往（8–14 节） | The winter is past (verses 8–14)
 
-## 冬天已往 | The winter is past
+听啊，是我良人的声音，看哪，他蹿山越岭而来（8 节）。他好像羚羊，或像小鹿，站在墙壁后，从窗户往里观看，从窗棂往里窥探（9 节）。他急着来，到了却站在墙外，没有闯进去，他开口邀请。我良人对我说，我的佳偶，我的美人，起来，与我同去（10 节）。因为冬天已往，雨水止住过去了，地上百花开放，百鸟鸣叫的时候已经来到，斑鸠的声音在我们境内也听见了，无花果树的果子渐渐成熟，葡萄树开花放香（11–13 节）。然后他又说一遍：我的佳偶，我的美人，起来，与我同去（13 节）。前面说爱情有它的时候，这里说时候到了，冬天过去了。他的邀请前后说了两遍，中间全是春天的景象，花，鸟，果子，香气。他接着说，我的鸽子啊，你在磐石穴中，在陡岩的隐密处，求你容我得见你的面貌，得听你的声音，因为你的声音柔和，你的面貌秀美（14 节）。鸽子躲在岩石缝里，是胆怯的样子。他并不勉强她出来，只说想看见她，想听她说话，并且告诉她，她的声音和面貌在他看来是好的。<br>
+The voice of my beloved! Behold, he comes, leaping on the mountains, skipping on the hills (verse 8). He is like a roe or a young deer; he stands behind our wall, looks in at the windows and glances through the lattice (verse 9). He hurries to come, and on arriving he stands outside the wall and does not force his way in; he speaks an invitation. My beloved spoke and said to me: rise up, my love, my beautiful one, and come away (verse 10). For the winter is past; the rain is over and gone; the flowers appear on the earth; the time of the singing has come, and the voice of the turtledove is heard in our land; the fig tree ripens her green figs, and the vines are in blossom and give out their fragrance (verses 11–13). Then he says it once more: arise, my love, my beautiful one, and come away (verse 13). Earlier the Song said love has its time, and here the time has come; the winter is over. His invitation is spoken twice, and between the two is nothing but spring: flowers, birds, fruit, fragrance. He goes on: my dove in the clefts of the rock, in the hiding places of the mountainside, let me see your face; let me hear your voice; for your voice is sweet, and your face is lovely (verse 14). A dove hiding in the rock is a picture of shyness. He does not compel her to come out; he says only that he wants to see her and hear her, and tells her that to him her voice and face are good.
 
-“听啊！是我良人的声音；看哪！他蹿山越岭而来。”（歌 2:8）。他站在墙外，从窗户往里看，对她说：“我的佳偶，我的美人，起来，与我同去！因为冬天已往，雨水止住过去了。”（歌 2:10-11）。花开了，斑鸠的声音听见了，无花果熟了，葡萄开花了（歌 2:12-13）。整个世界在邀请他们。<br>
-“The voice of my beloved! Behold, he comes, leaping on the mountains, skipping on the hills.” (Song of Songs 2:8). Standing outside the wall and looking through the windows, he says, “Rise up, my love, my beautiful one, and come away. For behold, the winter is past. The rain is over and gone.” (Song of Songs 2:10-11). Flowers appear, the turtledove is heard, figs ripen, vines blossom (Song of Songs 2:12-13). All creation seems to invite them.
+## 小狐狸，和彼此相属（15–17 节） | The little foxes, and belonging to each other (verses 15–17)
 
-## 小狐狸 | The little foxes
-
-“要给我们擒拿狐狸，就是毁坏葡萄园的小狐狸，因为我们的葡萄正在开花。”（歌 2:15）。在诗里，葡萄园常常比喻爱情或新娘自己。小狐狸体积小，却能在开花的时候毁坏收成。许多读者把它理解为一段关系里看似小、却会造成伤害的事，需要及早处理。<br>
-“Catch for us the foxes, the little foxes that plunder the vineyards; for our vineyards are in blossom.” (Song of Songs 2:15). In the Song the vineyard often stands for love or for the bride herself. Little foxes are small, yet they can ruin a harvest in its blossoming. Many readers take them as small things that can harm a relationship and need attention early.
-
-这一章以彼此相属的宣告结束：“良人属我，我也属他”（歌 2:16）。这样的爱是互相的、专一的。后来新娘说：“爱情如死之坚强……爱情，众水不能息灭，大水也不能淹没。”（歌 8:6-7）。<br>
-The chapter ends with a declaration of mutual belonging: “My beloved is mine, and I am his.” (Song of Songs 2:16). Such love is mutual and exclusive. Later the bride says, “love is strong as death … Many waters can’t quench love, neither can floods drown it.” (Song of Songs 8:6-7).
+要给我们擒拿狐狸，就是毁坏葡萄园的小狐狸，因为我们的葡萄正在开花（15 节）。葡萄园正开花的时候最经不起糟蹋。狐狸是小的，不起眼，却能毁坏园子。两个人的关系也是这样，要留意那些看来不大却会坏事的东西，并且经文说的是“我们的”葡萄园，“给我们”擒拿，这是两个人一同的事。然后是一句常被引用的话：良人属我，我也属他（16 节）。彼此相属，两边是对等的，她属他，他也属她。保罗讲夫妻的时候说了同样的意思，妻子没有权柄主张自己的身子，乃在丈夫，丈夫也没有权柄主张自己的身子，乃在妻子（林前 7:4）。这一章用她的一句话结束：我的良人哪，求你等到天起凉风，日影飞去的时候，你要转回，好像羚羊，或像小鹿在比特山上（17 节）。保罗在以弗所书 5:31–32 引了创世记里二人成为一体的话，然后说，这是极大的奥秘，但我是指着基督和教会说的。夫妻之间这样的爱，是神所赐的美好，也叫人想到基督怎样爱教会，为教会舍己（弗 5:25）。<br>
+Catch for us the foxes, the little foxes that plunder the vineyards; for our vineyards are in blossom (verse 15). A vineyard in blossom is least able to bear damage. Foxes are small and easily overlooked, and they can ruin a vineyard. So it is between two people: watch for the things that look minor and do harm; and the text says “our” vineyards and “for us,” which makes it a task the two share. Then comes a line that is often quoted: my beloved is mine, and I am his (verse 16). They belong to each other, and the two sides are equal: she is his, and he is hers. Paul says the same when he speaks of husband and wife: the wife does not have authority over her own body, the husband does; likewise the husband does not have authority over his own body, the wife does (1 Corinthians 7:4). The chapter ends with her words: until the day is cool and the shadows flee away, turn, my beloved, and be like a roe or a young deer on the mountains of Bether (verse 17). In Ephesians 5:31–32 Paul quotes the words of Genesis about the two becoming one flesh and then says: this mystery is great, and I speak concerning Christ and the assembly. Love like this between husband and wife is a good gift of God, and it also brings to mind how Christ loved the assembly and gave himself up for her (Ephesians 5:25).

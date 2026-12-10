@@ -3,8 +3,8 @@ title:
   zh: "读传道书 12 章：趁着年幼，当记念造你的主"
   en: "Reading Ecclesiastes 12: remember your Creator in the days of your youth"
 summary:
-  zh: "传道书最后一章说：“你趁着年幼……当记念造你的主。”接着用一连串图画描写人渐渐衰老：日头、月亮、星宿变为黑暗，看守房屋的发颤，推磨的稀少，直到“尘土仍归于地，灵仍归于赐灵的神”。传道者再说一次“虚空的虚空”。最后总结：“敬畏神，谨守他的诫命，这是人所当尽的本分。”因为神要审问人一切的行为。"
-  en: "The last chapter of Ecclesiastes says, “Remember also your Creator in the days of your youth.” Then a series of images describes growing old: the sun, moon and stars grow dark, the keepers of the house tremble, the grinders are few, until “the dust returns to the earth as it was, and the spirit returns to God who gave it.” The Preacher says once more, “Vanity of vanities.” His conclusion: “Fear God and keep his commandments; for this is the whole duty of man,” for God will bring every deed into judgment."
+  zh: "传道者劝人趁着年幼记念造他的主。尘土归于地，灵归于赐灵的神。总意就是敬畏神，谨守他的诫命，因为人所做的事神都必审问。"
+  en: "The Preacher urges people to remember their Creator while young. The dust returns to the earth, and the spirit to God who gave it. The end of the matter: fear God and keep his commandments, for God will bring every work into judgment."
 unit: read-wisdom
 order: 6
 minutes: 6
@@ -36,54 +36,53 @@ study:
 hard:
   q: { zh: "有人说传道书的结语（9–14 节）是后人加上去的，为了把一本“悲观”的书变得正统。怎样看这种说法？", en: "Some say the epilogue (verses 9–14) was added later to make a pessimistic book orthodox. How should this be viewed?" }
   a: { zh: "学者对此有讨论。有人认为结语用第三人称提到传道者，可能出自编者之手。也有人认为，即使如此，结语和全书是一致的：传道书一路说“日光之下”一切都是虚空，正是为了把人带到敬畏神这个结论；书中也多次提到敬畏神（3:14；5:7；8:12）和神的审判（3:17；11:9）。对读者来说，这卷书在正典中是一个整体，结语帮助我们读懂前面的困惑。", en: "Scholars discuss this. Some note that the epilogue speaks of the Preacher in the third person and may come from an editor. Others argue that, even so, the epilogue fits the book: Ecclesiastes keeps saying that everything “under the sun” is vanity precisely to bring readers to the conclusion of fearing God, and the book mentions fearing God (3:14; 5:7; 8:12) and God's judgment (3:17; 11:9) several times. For readers, the book stands as a whole in the canon, and the epilogue helps make sense of the perplexities that come before." }
-reflect:
-  - { zh: "“当记念造你的主。”在你现在这个人生阶段，记念神会是什么样子？", en: "“Remember also your Creator.” What would remembering God look like at your present stage of life?" }
-  - { zh: "传道者看见人生的短暂，最后的结论是敬畏神。这对你怎样安排时间和力气有什么提醒？", en: "Seeing how brief life is, the Preacher concludes that we should fear God. What does that suggest about how you spend your time and strength?" }
 check:
-  - q: { zh: "传道书 12:1 叫人趁着什么时候记念造他的主？", en: "According to Ecclesiastes 12:1, when should you remember your Creator?" }
+  - q: { zh: "传道者劝人在什么时候记念造他的主（1 节）？", en: "When does the Preacher urge people to remember their Creator (verse 1)?" }
     options:
-      - { zh: "年幼的时候", en: "In the days of your youth" }
-      - { zh: "年老的时候", en: "In old age" }
-      - { zh: "临死的时候", en: "At the point of death" }
+      - { zh: "趁着年幼，衰败的日子尚未来到", en: "In youth, before the evil days come" }
+      - { zh: "等到年老，诸事都已办完以后", en: "In old age, once everything is done" }
+      - { zh: "只在吊丧的人往来的那一天", en: "Only on the day the mourners go about" }
     answer: 0
-    explain: { zh: "见传道书 12:1。", en: "See Ecclesiastes 12:1." }
-  - q: { zh: "人死时灵归向哪里？", en: "Where does the spirit go at death?" }
+    explain: { zh: "你趁着年幼、衰败的日子尚未来到，就是你所说我毫无喜乐的那些年日未曾临近之先，当记念造你的主。", en: "Remember also your Creator in the days of your youth, before the evil days come, and the years draw near when you will say, I have no pleasure in them." }
+  - q: { zh: "人死的时候，尘土和灵各归哪里（7 节）？", en: "At death, where do the dust and the spirit each go (verse 7)?" }
     options:
-      - { zh: "赐灵的神", en: "To God who gave it" }
-      - { zh: "阴间", en: "To Sheol" }
-      - { zh: "天上的星宿", en: "To the stars" }
+      - { zh: "尘土归于地，灵归于赐灵的神", en: "Dust to the earth, spirit to God who gave it" }
+      - { zh: "尘土归于神，灵归于地", en: "Dust to God, spirit to the earth" }
+      - { zh: "尘土和灵都归于虚空", en: "Dust and spirit both to nothing" }
     answer: 0
-    explain: { zh: "见传道书 12:7。", en: "See Ecclesiastes 12:7." }
-  - q: { zh: "传道者说什么是人所当尽的本分？", en: "What does the Preacher call the whole duty of man?" }
+    explain: { zh: "尘土仍归于地，灵仍归于赐灵的神。这是创世记 2:7 倒过来。", en: "The dust returns to the earth as it was, and the spirit returns to God who gave it. This is Genesis 2:7 in reverse." }
+  - q: { zh: "智慧人的言语好像什么（11 节）？", en: "What are the words of the wise like (verse 11)?" }
+    options:
+      - { zh: "刺棍", en: "Goads" }
+      - { zh: "蚱蜢", en: "Grasshoppers" }
+      - { zh: "云彩", en: "Clouds" }
+    answer: 0
+    explain: { zh: "智慧人的言语好像刺棍；会中之师的言语又像钉稳的钉子，都是一个牧者所赐的。", en: "The words of the wise are like goads; and like nails well fastened are words from the masters of assemblies, which are given from one shepherd." }
+  - q: { zh: "全书的总意是什么（13 节）？", en: "What is the end of the matter for the whole book (verse 13)?" }
     options:
       - { zh: "敬畏神，谨守他的诫命", en: "Fear God and keep his commandments" }
-      - { zh: "吃喝快乐", en: "Eat, drink and be merry" }
-      - { zh: "积攒财富", en: "Gather wealth" }
+      - { zh: "著书要多，读书要勤", en: "Write many books and study hard" }
+      - { zh: "吃喝快乐，不问将来", en: "Eat, drink and ignore the future" }
     answer: 0
-    explain: { zh: "见传道书 12:13。", en: "See Ecclesiastes 12:13." }
+    explain: { zh: "这些事都已听见了，总意就是：敬畏神，谨守他的诫命，这是人所当尽的本分。", en: "This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man." }
 ---
 
-## 当记念造你的主 | Remember your Creator
+## 趁着年幼（1–2 节） | In the days of your youth (verses 1–2)
 
-“你趁着年幼、衰败的日子尚未来到……当记念造你的主。”（传 12:1）。“记念”在圣经里常常包括回应和顺从，并不限于想起来。年轻的时候有力气、有时间，是认识神、跟随神的好时候。这句话也并不表示年纪大了就太晚；任何年纪都可以转向神。<br>
-“Remember also your Creator in the days of your youth, before the evil days come” (Ecclesiastes 12:1). In Scripture, to “remember” often includes responding and obeying, beyond calling something to mind. Youth, with its strength and time, is a good season to know and follow God. Yet the verse does not mean it is ever too late; at any age one can turn to God.
+上一章末了，传道者对少年人说，你在幼年时当快乐，却要知道为这一切的事，神必审问你（11:9）。这一章接着说：你趁着年幼，衰败的日子尚未来到，就是你所说我毫无喜乐的那些年日未曾临近之先，当记念造你的主（1 节）。“记念”的意思是把他放在心上，照着他是造你的主这个事实来生活。他称神为“造你的主”。人是被造的，生命是领受来的，这是人认识自己的起点。为什么要趁着年幼？因为日子会衰败。人容易想，信仰的事等老了再说，年轻的时候先顾眼前。传道者说要倒过来。年轻的时候力量最足，前面的日子最长，正该在那时候把造他的主放在心上。不要等到日头、光明、月亮、星宿变为黑暗，雨后云彩反回（2 节）。雨下过了，云又回来，说的是好天气不再回头的年岁。<br>
+At the end of the previous chapter the Preacher said to the young man: rejoice in your youth, and know that for all these things God will bring you into judgment (11:9). This chapter continues: remember also your Creator in the days of your youth, before the evil days come, and the years draw near when you will say, I have no pleasure in them (verse 1). To “remember” is to keep him in mind and to live by the fact that he is your Creator. He calls God “your Creator.” People are made, and life is received; here self-knowledge begins. Why in youth? Because the days decline. People readily think that faith can wait for old age and that youth is for present concerns. The Preacher reverses this. In youth strength is fullest and the days ahead are longest, and that is the time to set one's Creator in the heart. Do it before the sun, the light, the moon and the stars are darkened, and the clouds return after the rain (verse 2). The rain has fallen and the clouds come back: these are the years when fair weather no longer returns.
 
-## 衰老的图画 | Pictures of growing old
+## 一座败落的房屋（3–7 节） | A house in decline (verses 3–7)
 
-接下来是一连串的图画：日头、月亮变暗，看守房屋的发颤，推磨的稀少，从窗户往外看的都昏暗，杏树开花，蚱蜢成为重担（传 12:2-5）。许多解经者认为，这些是描写身体衰老的比喻，例如手脚发抖、牙齿脱落、眼睛昏花、头发变白；也有人认为它描写的是一场暴风雨或一个家庭的衰败。无论怎样理解，经文都诚实地面对衰老和死亡，最后说：“尘土仍归于地，灵仍归于赐灵的神。”（传 12:7）。<br>
-Then comes a series of pictures: the sun and moon grow dark, the keepers of the house tremble, the grinders cease because they are few, those who look out of the windows are darkened, the almond tree blossoms, the grasshopper becomes a burden (Ecclesiastes 12:2-5). Many interpreters read these as images of the aging body: trembling hands and legs, lost teeth, failing eyes, whitening hair; others think they describe a storm or a household in decline. However they are read, the verses face aging and death squarely, and end, “the dust returns to the earth as it was, and the spirit returns to God who gave it” (Ecclesiastes 12:7). Growing old does not make a person less valuable; the lesson on growing old discusses this.
+接下来是一连串图画。看守房屋的发颤，有力的屈身，推磨的稀少就止息，从窗户往外看的都昏暗（3 节）。街门关闭，推磨的响声微小，雀鸟一叫，人就起来，唱歌的女子也都衰微（4 节）。人怕高处，路上有惊慌，杏树开花，蚱蜢成为重担，人所愿的也都废掉（5 节）。这些图画合起来，像一座渐渐败落的房屋，说的是人年老的光景，第 1 节的“衰败的日子”和第 5 节的下半句都指明了这一点。发颤，屈身，稀少，昏暗，声音微小，睡不安稳，样样都在减退。读来像是在说手、腿、牙齿和眼睛。他用诗来写，并不逐条解释，读的人不必把每一样都对上号。第 5 节下半句把话说明白了：因为人归他永远的家，吊丧的在街上往来。然后是四样破碎的器物：银链折断，金罐破裂，瓶子在泉旁损坏，水轮在井口破烂（6 节）。银的，金的，都是贵重的，生命是贵重的，却一下子断了。尘土仍归于地，灵仍归于赐灵的神（7 节）。这是创世记 2:7 倒过来，那里神用地上的尘土造人，将生气吹在他鼻孔里。第 3 章他问过，谁知道人的灵是往上升呢，到这里他说，灵归于赐灵的神。人的归宿是到神那里去，这使第 1 节的劝告格外要紧。<br>
+A series of pictures follows. The keepers of the house tremble, the strong men bow themselves, the grinders cease because they are few, and those who look out of the windows are darkened (verse 3). The doors are shut in the street; the sound of the grinding is low; one rises up at the voice of a bird; and all the daughters of music are brought low (verse 4). They are afraid of heights, and terrors are in the way; the almond tree blossoms, the grasshopper is a burden, and desire fails (verse 5). Taken together the pictures resemble a house slowly falling into decline, and they describe old age, as the “evil days” of verse 1 and the second half of verse 5 make plain. Trembling, bowing, growing few, growing dim, low sounds, broken sleep: everything is diminishing. It reads as though hands, legs, teeth and eyes are meant. He writes in poetry and does not explain item by item, and the reader need not match every detail. The second half of verse 5 states it outright: because man goes to his everlasting home, and the mourners go about the streets. Then come four broken objects: the silver cord is severed, the golden bowl is broken, the pitcher is broken at the spring, and the wheel is broken at the cistern (verse 6). Silver and gold are precious; life is precious, and it snaps in a moment. The dust returns to the earth as it was, and the spirit returns to God who gave it (verse 7). This is Genesis 2:7 in reverse, where God formed man from the dust of the ground and breathed into his nostrils the breath of life. In chapter 3 he asked who knows whether the spirit of man goes upward, and here he says the spirit returns to God who gave it. A person's destination is God, which makes the counsel of verse 1 all the more pressing.
 
-## 虚空的虚空 | Vanity of vanities
+## 虚空的虚空（8–12 节） | Vanity of vanities (verses 8–12)
 
-传道者说：“虚空的虚空，凡事都是虚空。”（传 12:8）。这句话回到了全书的开头（传 1:2）。“虚空”原文有气息、雾气的意思，许多学者认为它指的是人生短暂、抓不住，并不是说人生毫无意义。传道者在全书里一再说，人可以在神所赐的日子里享受劳碌的果子（传 3:13）。<br>
-“Vanity of vanities,” says the Preacher. “All is vanity!” (Ecclesiastes 12:8). The line takes us back to the start of the book (Ecclesiastes 1:2). Many scholars note that the Hebrew word translated “vanity” suggests breath or vapor, pointing to how brief and elusive life is, rather than claiming that life has no meaning at all. Throughout the book the Preacher says that people may enjoy the fruit of their labor in the days God gives (Ecclesiastes 3:13). The book guide to Ecclesiastes introduces the book.
+传道者说，虚空的虚空，凡事都是虚空（8 节）。全书开头是这句话（1:2），到这里又是这句话。他察看了智慧、享乐、劳碌、财富，样样都留不住。若是只看“日光之下”，结论就是这一句。可是书没有在这里结束。后面的话用第三人称来说传道者：他因有智慧，仍将知识教训众人，又默想，又考查，又陈说许多箴言（9 节）。他专心寻求可喜悦的言语，是凭正直写的诚实话（10 节）。智慧人的言语好像刺棍，会中之师的言语又像钉稳的钉子，都是一个牧者所赐的（11 节）。刺棍是赶牛用的，扎人，催人往前走。这本书读起来不舒服，它原是要刺人的。钉稳的钉子可以挂东西，叫人有处可倚。这些话都出于“一个牧者”。我儿，还有一层，你当受劝戒：著书多，没有穷尽，读书多，身体疲倦（12 节）。人的求知没有尽头，总要有一个地方可以停下来说，够了，要紧的是这个。<br>
+Vanity of vanities, says the Preacher; all is vanity (verse 8). The book opened with this sentence (1:2), and here it stands again. He has examined wisdom, pleasure, toil and wealth, and none of them can be kept. Looking only “under the sun,” this sentence is the conclusion. Yet the book does not end here. What follows speaks of the Preacher in the third person: because he was wise, he still taught the people knowledge; he pondered, sought out and set in order many proverbs (verse 9). He sought to find out acceptable words, and that which was written blamelessly, words of truth (verse 10). The words of the wise are like goads; and like nails well fastened are words from the masters of assemblies, which are given from one shepherd (verse 11). A goad is for driving oxen; it pricks and urges forward. This book is uncomfortable to read, and it was meant to prick. A firmly fastened nail can bear weight and gives something to lean on. These words all come from “one shepherd.” Furthermore, my son, be admonished: of making many books there is no end, and much study is a weariness of the flesh (verse 12). Human inquiry has no end, and there must be a place to stop and say: enough, here is what matters.
 
-## 智慧人的言语好像刺棍 | Words of the wise are like goads
+## 总意（13–14 节） | The end of the matter (verses 13–14)
 
-“智慧人的言语好像刺棍；会中之师的言语又像钉稳的钉子，都是一个牧者所赐的。”（传 12:11）。刺棍催人往前走，钉子把东西固定住。智慧的话有时刺人，却引导人走对的路。“着书多，没有穷尽；读书多，身体疲倦。”（传 12:12）。<br>
-“The words of the wise are like goads; and like nails well fastened are words from the masters of assemblies, which are given from one shepherd” (Ecclesiastes 12:11). A goad pushes one forward; a nail holds things firm. Words of wisdom may sting, yet they guide us on the right path. “Of making many books there is no end; and much study is a weariness of the flesh” (Ecclesiastes 12:12).
-
-## 总意就是：敬畏神 | The end of the matter
-
-“这些事都已听见了，总意就是：敬畏神，谨守他的诫命，这是人所当尽的本分”（传 12:13）。全书最后说：“因为人所做的事，连一切隐藏的事，无论是善是恶，神都必审问。”（传 12:14）。在一切看起来短暂、抓不住的事情中间，敬畏神是站得住的根基。<br>
-“This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man” (Ecclesiastes 12:13). The book closes, “For God will bring every work into judgment, with every hidden thing, whether it is good, or whether it is evil” (Ecclesiastes 12:14). Amid all that seems brief and beyond our grasp, the fear of God is solid ground.
+这些事都已听见了，总意就是敬畏神，谨守他的诫命，这是人所当尽的本分（13 节）。全书走了很长的路，落在这一句上。敬畏神，就是认他为神，认自己是被造的，这和第 1 节“记念造你的主”是同一件事。谨守他的诫命，是敬畏在生活里的样子。这两节是不是原书的结论，本课的“难点”有说明。理由在最后一节：因为人所做的事，连一切隐藏的事，无论是善是恶，神都必审问（14 节）。传道者一路说虚空，说日光之下的事留不住。如果事情到此为止，人怎样活就无所谓了。最后一节说并非如此。人所做的每一件事，连隐藏的，神都要过问，所以每一件事都有分量。凡事都是虚空这句话说的是日光之下，在神面前没有一件事是无关紧要的。保罗说，我们众人必要在基督台前显露出来，叫各人按着本身所行的，或善或恶受报（林后 5:10）。<br>
+This is the end of the matter; all has been heard: fear God and keep his commandments, for this is the whole duty of man (verse 13). The book has traveled a long road and comes to rest on this sentence. To fear God is to own him as God and oneself as made, the same thing as “remember your Creator” in verse 1. Keeping his commandments is what that fear looks like in daily life. The hard spot in this lesson explains whether these two verses are the original conclusion of the book. The reason is in the last verse: for God will bring every work into judgment, with every hidden thing, whether it is good or whether it is evil (verse 14). All along the Preacher has spoken of vanity and of how nothing under the sun can be kept. If the matter ended there, how one lives would make no difference. The last verse says otherwise. God will look into everything a person does, the hidden things included, and so every deed has weight. “All is vanity” describes life under the sun, and before God nothing is trivial. Paul says we must all be revealed before the judgment seat of Christ, that each one may receive the things in the body according to what he has done, whether good or bad (2 Corinthians 5:10).
