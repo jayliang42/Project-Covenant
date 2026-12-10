@@ -66,7 +66,7 @@ def rewrite(path: str) -> None:
 
 
 if __name__ == "__main__":
-    if not bible.using_sources():
+    if not bible.enable_sources():
         raise SystemExit("run python3 app/tools/fetch_sources.py first")
     for f in sys.argv[1:]:
         rewrite(f)

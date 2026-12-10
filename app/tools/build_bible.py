@@ -30,7 +30,7 @@ def slug(name: str) -> str:
 
 
 def main() -> int:
-    if not bible.using_sources():
+    if not bible.enable_sources():
         print("Run fetch_sources.py first.")
         return 1
     OUT.mkdir(parents=True, exist_ok=True)

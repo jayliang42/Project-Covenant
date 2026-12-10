@@ -1,10 +1,14 @@
-"""Check every lesson: plain-writing patterns, bilingual pairing, scripture wording, body quotes.
+"""Check every lesson: plain-writing patterns, bilingual pairing, scripture wording, body
+quotes, and the template rules in lesson_rules.py.
 
-    python3 app/tools/check_lessons.py                 # all lessons
-    python3 app/tools/check_lessons.py FILE...         # some lessons
-    python3 app/tools/check_lessons.py --update-lock   # rewrite scripture-lock.json (needs .sources/)
+    python3 app/tools/check_lessons.py                    # all lessons, verses from the lock
+    python3 app/tools/check_lessons.py FILE...            # some lessons
+    python3 app/tools/check_lessons.py --from-sources     # read verses from .sources/ instead
+    python3 app/tools/check_lessons.py --update-lock      # rewrite scripture-lock.json (needs .sources/)
+    python3 app/tools/check_lessons.py --write-baseline   # rewrite template-baseline.json from what fails now
 
-Exit status is 1 when a problem is found.
+Verses come from scripture-lock.json unless --from-sources or --update-lock is given,
+so a local run and CI agree. Exit status is 1 when a problem is found.
 """
 from __future__ import annotations
 
@@ -17,6 +21,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bible  # noqa: E402
+import lesson_rules  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1] / "src" / "content" / "lessons"
 
@@ -248,15 +253,44 @@ def check(path: Path) -> list[str]:
 def main() -> int:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     update = "--update-lock" in sys.argv
-    if update and not bible.using_sources():
-        print("--update-lock needs the sources: run python3 app/tools/fetch_sources.py first")
-        return 2
+    if update or "--from-sources" in sys.argv:
+        if not bible.enable_sources():
+            print("the sources are missing: run python3 app/tools/fetch_sources.py first")
+            return 2
     files = [Path(a) for a in args] or sorted(ROOT.glob("*/*.md"))
     total = 0
     for f in files:
         for p in check(f):
             total += 1
             print(f"{f.parent.name}/{f.name} | {p}")
+
+    # Template rules, compared with the list of lessons that do not meet them yet.
+    every = {f"{f.parent.name}/{f.stem}": split(f) for f in sorted(ROOT.glob("*/*.md"))}
+    shared = lesson_rules.shared_before_sentences([v[1] for v in every.values()])
+    baseline = lesson_rules.load_baseline()
+    found: dict[str, set[str]] = {}
+    for f in files:
+        key = f"{f.parent.name}/{f.stem}"
+        _, fm, _, body = every.get(key) or split(f)
+        for rule, msgs in lesson_rules.check_lesson(fm, body, shared).items():
+            found.setdefault(rule, set()).add(key)
+            if "--write-baseline" not in sys.argv and key not in baseline.get(rule, set()):
+                for msg in msgs:
+                    total += 1
+                    print(f"{f.parent.name}/{f.name} | template[{rule}]: {msg}")
+    if "--write-baseline" in sys.argv and not args:
+        lesson_rules.write_baseline(found)
+        baseline = lesson_rules.load_baseline()
+    if not args:
+        for rule in lesson_rules.RULES:
+            for key in sorted(baseline.get(rule, set()) - found.get(rule, set())):
+                total += 1
+                print(f"{key}.md | template[{rule}] now passes: take it out of template-baseline.json")
+        left = [(rule, len(found.get(rule, set()))) for rule in lesson_rules.RULES if found.get(rule)]
+        if left:
+            print("template rules not met yet (lessons):")
+            for rule, n in left:
+                print(f"  {rule}: {n}")
     mode = "sources" if bible.using_sources() else "lock"
     print(f"lessons: {len(files)}  problems: {total}  (scripture from {mode})")
     if update and not args:

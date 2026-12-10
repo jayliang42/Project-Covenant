@@ -40,18 +40,23 @@ jobs:
       - name: Audit historical content
         run: python3 scripts/audit_publication.py --history-content
 
-      - name: Check lesson writing, pairing, and scripture wording
+      # The lesson check and the app build run even when the history audit fails,
+      # so one failure does not hide another.
+      - name: Check lesson writing, pairing, scripture wording, and template rules
+        if: ${{ !cancelled() }}
         run: |
           python3 -c "import yaml" || python3 -m pip install --break-system-packages pyyaml
           python3 app/tools/check_lessons.py
 
       - name: Prepare public-domain Bible text for chapter pages
+        if: ${{ !cancelled() }}
         run: |
           python3 -m pip install --break-system-packages 'opencc-python-reimplemented==0.1.7'
           python3 app/tools/fetch_sources.py
           python3 app/tools/build_bible.py
 
       - name: Set up Node.js for learning app
+        if: ${{ !cancelled() }}
         uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -59,12 +64,14 @@ jobs:
           cache-dependency-path: app/package-lock.json
 
       - name: Typecheck and build learning app
+        if: ${{ !cancelled() }}
         working-directory: app
         env:
           ASTRO_TELEMETRY_DISABLED: 1
           BASE_PATH: /Project-Covenant/learn/
         run: |
           npm ci
+          npm test
           npm run check
           npm run build
 

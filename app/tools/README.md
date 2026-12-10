@@ -13,16 +13,44 @@ python3 app/tools/check_lessons.py            # all lessons | 全部课程
 python3 app/tools/check_lessons.py FILE...    # some lessons | 指定的课程
 ```
 
-The check reports four kinds of problem:<br>
-检查会报告四类问题：
+The check reports these kinds of problem:<br>
+检查会报告下面几类问题：
 
 - Plain-writing patterns from section 8 of `AGENTS.md`, such as "not X but Y", intensifiers and dashes.<br>`AGENTS.md` 第 8 节列出的文风问题，例如“不是……而是……”、强调词和破折号。
 - A Chinese paragraph without its English pair, or a heading without `中文 | English`.<br>中文段落后面没有对应的英文，或者标题没有写成 `中文 | English`。
 - A scripture block whose wording differs from the 1919 Chinese Union Version or the World English Bible.<br>经文块的文字和 1919 年和合本或 World English Bible 不一致。
 - A quoted verse in the body, written as `“…”（约 3:16）` or `“…” (John 3:16)`, whose words are not in the cited verses.<br>正文里写成 `“…”（约 3:16）` 或 `“…” (John 3:16)` 的引文，文字不在所引的经节里。
 
-CI runs this check on every pull request. It reads the verses from `scripture-lock.json`, so it needs no download.<br>
-每个 PR 的 CI 都会运行这项检查。它从 `scripture-lock.json` 读取经文，不需要下载。
+CI runs this check on every pull request. Both CI and a local run read the verses from `scripture-lock.json`, so the two agree and no download is needed. Add `--from-sources` to read the downloaded texts instead.<br>
+每个 PR 的 CI 都会运行这项检查。CI 和本地都从 `scripture-lock.json` 读取经文，所以两边结果相同，也不需要下载。要改读下载的原文，加 `--from-sources`。
+
+<a id="template-rules"></a>
+## Template Rules | 模板规则
+
+The check also measures the numbers that `CONTENT_GUIDE.md` asks for. The rules are in `lesson_rules.py`.<br>
+检查还会量 `CONTENT_GUIDE.md` 里要求的数字。规则写在 `lesson_rules.py` 里。
+
+For a chapter-reading lesson (one with `study`):<br>
+逐章读经的课（有 `study` 字段的课）：
+
+- At least 500 Chinese characters of explanation; quotations are at most 25% of the body; no quotation is longer than 20 Chinese characters.<br>讲解不少于 500 个汉字；引文不超过正文的 25%；一处引文不超过 20 个汉字。
+- Headings carry a verse range in both languages, such as `（13–16 节）` and `(verses 13–16)`, and together cover at least 80% of the chapter. One heading without a range is allowed.<br>小标题中英文都带节数范围，例如 `（13–16 节）` 和 `(verses 13–16)`，合起来覆盖全章八成以上的经节。允许有一个不带节数的小标题。
+- Verse numbers named in the body exist in the chapter.<br>正文提到的节数在这一章的范围以内。
+- The first sentence of `before` is not shared with another lesson; no sentence only points to another lesson; `reflect` is gone; there are three or four quiz questions.<br>`before` 的第一句不和别的课相同；没有只为指向另一课的句子；不再有 `reflect`；测验三到四题。
+
+For every lesson:<br>
+所有的课：
+
+- The summary has at most 60 Chinese characters (65 outside chapter-reading lessons) and holds no quotation.<br>摘要不超过 60 个汉字（逐章读经以外的课 65 个），不含引文。
+- A quiz explanation says why in at least 15 Chinese characters; a bare reference is not enough.<br>测验的解释用不少于 15 个汉字说明为什么，只写出处不算。
+- The right answer is not much longer than the wrong ones: at most 1.5 times their average length, or under four characters longer.<br>正确答案不比错误选项长很多：不超过它们平均长度的 1.5 倍，或者只长不到 4 个字。
+- `order`, `match` and `cloze` questions have the fields they need.<br>`order`、`match`、`cloze` 三种题的字段齐全。
+
+How the numbers are counted: only Chinese characters count. The Chinese half of each line is the text before `<br>`. A quotation is the text inside “ ” that holds six or more Chinese characters. Explanation is the body minus quotations.<br>
+数字的口径：只算汉字。每一行 `<br>` 之前是中文。“引文”是“”里 6 个汉字以上的内容。“讲解”是正文减去引文。
+
+`template-baseline.json` lists the lessons that do not meet a rule yet. A lesson outside the list must pass. A lesson in the list that now passes must be taken out, so the list only shrinks. Each run prints how many lessons are left for each rule; progress notes should quote that output.<br>
+`template-baseline.json` 记着现在还不达标的课。不在名单里的课必须达标。名单里的课达标以后必须从名单里删掉，所以名单只减不增。每次运行都会打印各条规则还剩多少课，进度记录应当引用这个输出。
 
 <a id="new-verses"></a>
 ## Cite a New Verse | 引用新的经文
@@ -39,6 +67,9 @@ python3 app/tools/check_lessons.py --update-lock
 
 `fetch_sources.py` downloads the two texts into `app/tools/.sources/`, which git ignores. Both downloads are pinned to a commit. `fill_scripture.py` writes the `text` of each scripture entry from those texts, so the wording is never typed by hand.<br>
 `fetch_sources.py` 把两份原文下载到 `app/tools/.sources/`，git 会忽略这个目录。两份下载都固定在某一次提交上。`fill_scripture.py` 根据原文写出每条经文的 `text`，所以经文不用手打。
+
+After the lock is rewritten, run `python3 scripts/audit_publication.py`. A few verses read like a first-person statement about the writer in English or Chinese, and the publication guard stops them; John 7:29 is one. Do not put such a verse in the lock. Paraphrase it in the lesson, in both languages, and rewrite the lock again.<br>
+重写锁文件以后，运行 `python3 scripts/audit_publication.py`。少数经节的中文或英文读起来像作者的自述，隐私检查会拦住，约翰福音 7:29 就是一处。这样的经节不要放进锁文件。在课文里把它改成转述，中英文都改，然后再重写一次锁文件。
 
 <a id="texts"></a>
 ## The Two Texts | 两份原文

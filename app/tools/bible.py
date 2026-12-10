@@ -5,8 +5,10 @@ Two back ends:
   by fetch_sources.py into .sources/ (needs the `opencc` package);
 - lock: scripture-lock.json, which holds every verse the lessons cite.
 
-The sources are used when .sources/ exists. Otherwise the lock is used, so the
-checks run in CI without any download.
+The lock is the default, so a local run and a CI run read the same verses and
+need no download. The sources are read only after enable_sources() is called
+(check_lessons.py --from-sources or --update-lock, fill_scripture.py,
+build_bible.py).
 """
 from __future__ import annotations
 
@@ -47,8 +49,18 @@ class NotInLock(KeyError):
     """A verse is cited that the lock does not hold yet."""
 
 
-def using_sources() -> bool:
+def have_sources() -> bool:
     return (SOURCES / "web" / "json").is_dir() and (SOURCES / "ChiUn.json").is_file()
+
+
+def enable_sources() -> bool:
+    """Read verses from .sources/ from now on. Returns False when the sources are not there."""
+    _state["sources"] = have_sources()
+    return bool(_state["sources"])
+
+
+def using_sources() -> bool:
+    return bool(_state.get("sources"))
 
 
 def _chi_books():

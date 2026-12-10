@@ -1,0 +1,106 @@
+"""Template rules for lessons (app/tools/lesson_rules.py)."""
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "app" / "tools"))
+import lesson_rules as rules  # noqa: E402
+
+
+def lesson(**extra):
+    fm = {
+        "title": {"zh": "读马可福音 10 章：小孩子和富有的人", "en": "Reading Mark 10: children and a rich man"},
+        "summary": {"zh": "耶稣接待小孩子，又对一个富有的人说话。", "en": "Jesus welcomes children."},
+        "before": {"zh": "这是上耶路撒冷路上的最后一站。读的时候留意两个人的对比。", "en": "The last stage."},
+        "study": {"observe": [], "interpret": [], "apply": []},
+        "check": [],
+    }
+    fm.update(extra)
+    return fm
+
+
+class Measure(unittest.TestCase):
+    def test_counts_only_chinese_and_separates_quotations(self):
+        body = "## 小标题 | Heading\n\n耶稣说：“让小孩子到我这里来”，门徒不明白。<br>\nJesus said, “Allow the little children to come to me.”\n"
+        m = rules.measure(body)
+        self.assertEqual(m["total"], 17)
+        self.assertEqual(m["commentary"], 8)
+        self.assertEqual(m["longest"], 9)
+
+    def test_short_quoted_words_are_not_quotations(self):
+        self.assertEqual(rules.quotes("这里的“恼怒”和 41 节的“恼怒”是同一个词。"), [])
+
+
+class Headings(unittest.TestCase):
+    def test_ranges_must_cover_the_chapter(self):
+        body = "## 小孩子（13–16 节）| Children (verses 13–16)\n\n正文。<br>\nBody.\n"
+        msgs = rules.check_headings(lesson(), body)
+        self.assertTrue(any("cover 4 of 52" in m for m in msgs))
+
+    def test_full_cover_passes_and_one_plain_heading_is_allowed(self):
+        body = ("## 上半（1–31 节）| First half (verses 1–31)\n\n"
+                "## 下半（32–52 节）| Second half (verses 32–52)\n\n"
+                "## 和别处的联系 | Links to the rest of Scripture\n")
+        self.assertEqual(rules.check_headings(lesson(), body), [])
+
+    def test_verse_beyond_the_chapter_is_reported(self):
+        body = "## 全章（1–60 节）| Whole chapter (verses 1–60)\n"
+        self.assertTrue(any("verse 60" in m for m in rules.check_headings(lesson(), body)))
+
+    def test_verse_numbers_in_the_body(self):
+        body = "门徒责备人（13 节），后来又争论（99 节）。<br>\nThe disciples rebuked them.\n"
+        self.assertEqual(len(rules.check_verse_numbers(lesson(), body)), 1)
+
+
+class Questions(unittest.TestCase):
+    def test_reference_only_explanation(self):
+        q = {"q": {"zh": "谁？"}, "options": [{"zh": "彼得"}, {"zh": "约翰"}], "answer": 0, "explain": {"zh": "见马可福音 10:14。"}}
+        self.assertIn("explain", rules.check_question(q))
+
+    def test_long_right_answer(self):
+        q = {"options": [{"zh": "忧忧愁愁地走了，因为他的产业很多"}, {"zh": "立刻变卖"}, {"zh": "和耶稣争论"}], "answer": 0,
+             "explain": {"zh": "二十二节说他忧忧愁愁地走了，因为他的产业很多。"}}
+        self.assertIn("option-length", rules.check_question(q))
+
+    def test_balanced_question_passes(self):
+        q = {"options": [{"zh": "因为他的产业很多"}, {"zh": "因为门徒拦阻他"}, {"zh": "因为他不信律法"}], "answer": 0,
+             "explain": {"zh": "二十二节说他忧忧愁愁地走了，因为他的产业很多。"}}
+        self.assertEqual(rules.check_question(q), {})
+
+    def test_new_question_types_need_their_fields(self):
+        why = {"zh": "经文按这个先后记下这几件事，可以对照十三到五十二节。"}
+        self.assertIn("quiz-shape", rules.check_question({"type": "order", "items": [{"zh": "甲"}], "explain": why}))
+        self.assertEqual(rules.check_question({"type": "order", "items": [{"zh": "甲"}, {"zh": "乙"}, {"zh": "丙"}], "explain": why}), {})
+        self.assertIn("quiz-shape", rules.check_question({"type": "match", "pairs": [{"left": {"zh": "甲"}}], "explain": why}))
+        self.assertIn("quiz-shape", rules.check_question({"type": "cloze", "verse": "Mark 10:14", "explain": why}))
+
+    def test_cloze_blank_must_be_in_the_scripture_block(self):
+        fm = lesson(scripture=[{"refEn": "Mark 10:14", "text": {"zh": "让小孩子到我这里来", "en": "Allow the little children to come to me"}}],
+                    check=[{"type": "cloze", "verse": "Mark 10:14", "blank": {"zh": "大人", "en": "little children"}, "options": [{"zh": "甲"}, {"zh": "乙"}]}])
+        msgs = rules.check_cloze(fm)
+        self.assertEqual(len(msgs), 1)
+        self.assertIn("(zh)", msgs[0])
+
+
+class Lesson(unittest.TestCase):
+    def test_other_lessons_only_get_summary_and_quiz_rules(self):
+        fm = lesson()
+        del fm["study"]
+        self.assertEqual(rules.check_lesson(fm, "正文。<br>\nBody.\n"), {})
+
+    def test_chapter_lesson_reports_each_rule(self):
+        fm = lesson(reflect=[{"zh": "想一想。"}])
+        body = "## 小标题 | Heading\n\n“我们素常彼此谈论，以为甘甜；我们与群众在神的殿中同行”。“用诗篇祷告”一课讲了这件事。<br>\nEnglish.\n"
+        found = rules.check_lesson(fm, body, {rules.first_sentence(fm["before"]["zh"])})
+        for rule in ("commentary", "quote-share", "quote-length", "headings", "before-repeat", "pointer", "reflect", "quiz-count"):
+            self.assertIn(rule, found)
+
+    def test_long_summary_and_quotation(self):
+        fm = lesson(summary={"zh": "耶稣说“让小孩子到我这里来，不要禁止他们”。" + "很长" * 30})
+        self.assertEqual(len(rules.check_lesson(fm, "", set())["summary"]), 2)
+
+
+if __name__ == "__main__":
+    unittest.main()
