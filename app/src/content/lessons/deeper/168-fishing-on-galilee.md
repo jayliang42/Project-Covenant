@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "这只船的重要在于，它让人看到那个时代、那个地区的船是什么样子。", en: "Its importance lies in showing the kind of boat used in that region and period." }
 sources:
+  - label: { zh: "Shelley Wachsmann，“加利利船：两千年前的船身完整出土”，《圣经考古评论》1988（节选，Center for Online Judaic Studies）", en: "Shelley Wachsmann, “The Galilee Boat: 2,000-Year-Old Hull Recovered Intact,” Biblical Archaeology Review, 1988 (excerpt, Center for Online Judaic Studies)" }
+    url: "https://cojs.org/?p=25529"
+    kind: reference
+    supports: { zh: "1985 至 1986 年大旱，湖水退下，1986 年 1 月在泥里发现这条船", en: "A severe drought in 1985–86 lowered the lake, and the boat was found in the mud in January 1986" }
   - label: { zh: "加利利海古船（维基百科）", en: "Sea of Galilee Boat (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat"
 ---

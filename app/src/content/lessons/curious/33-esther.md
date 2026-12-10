@@ -36,6 +36,10 @@ check:
     answer: 0
     explain: { zh: "见以斯帖记 9:22-26。“普珥”的意思是“签”，哈曼曾掣签选定灭绝犹太人的日子。", en: "See Esther 9:22-26. “Purim” means “lots”; Haman had cast lots to choose the day to destroy the Jews." }
 sources:
+  - label: { zh: "以斯帖记 4 章（七十士译本，Brenton 英译，eBible.org）", en: "Esther 4 (Septuagint, Brenton translation, eBible.org)" }
+    url: "https://ebible.org/eng-Brenton/EST04.htm"
+    kind: primary
+    supports: { zh: "希腊文本在这一章加入末底改和以斯帖的祷告，注明“希伯来文本没有”", en: "The Greek text adds the prayers of Mordecai and Esther here, marked as not in the Hebrew" }
   - label: { zh: "以斯帖补篇（维基百科）", en: "Additions to Esther (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Additions_to_Esther"
 ---

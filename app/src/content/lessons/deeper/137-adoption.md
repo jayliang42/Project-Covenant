@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "得儿子的名分已经开始，也要在身体复活的时候完全实现。", en: "Adoption has already begun, and it will be complete when the body is raised." }
 sources:
+  - label: { zh: "苏维托尼乌斯《奥古斯都传》（Loeb 英译，LacusCurtius）", en: "Suetonius, Life of Augustus (Loeb translation, LacusCurtius)" }
+    url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Augustus*.html"
+    kind: primary
+    supports: { zh: "第 7 章：他按照舅公凯撒的遗嘱取了“盖乌斯·凯撒”的名字", en: "Chapter 7: he took the name Gaius Caesar by the will of his great-uncle" }
   - label: { zh: "古罗马的收养（维基百科）", en: "Adoption in ancient Rome (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Adoption_in_ancient_Rome"
   - label: { zh: "阿爸（维基百科）", en: "Abba (Christianity) (Wikipedia)" }

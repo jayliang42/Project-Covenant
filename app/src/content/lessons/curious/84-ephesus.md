@@ -41,14 +41,18 @@ check:
     answer: 0
     explain: { zh: "底米丢制造亚底米神的银龛，他对同行说，保罗劝人说“人手所做的不是神”，他们的生意有危险，大女神亚底米的庙也要被人轻忽（徒 19:24-27）。福音改变了人的信仰，也影响了偶像经济。", en: "Demetrius made silver shrines of Artemis and told fellow craftsmen that Paul was persuading people that gods made with hands are no gods, so their trade was endangered and the great goddess' temple would be despised (Acts 19:24-27). The gospel changed belief and also affected the idol trade." }
 sources:
+  - label: { zh: "老普林尼《自然史》卷 36 第 21 章（英译）", en: "Pliny the Elder, Natural History 36.21 (English translation)" }
+    url: "https://peterburk.github.io/pliny/ChaptersHtml/36. Book XXXVI. The Natural History Of Stones./21. Chap. 21. (14.)-The Temple Of Diana At Ephesus..html"
+    kind: primary
+    supports: { zh: "以弗所的狄安娜（亚底米）神庙有 127 根柱子，每根高 60 尺", en: "The temple of Diana (Artemis) at Ephesus had 127 columns, each sixty feet high" }
   - label: { zh: "以弗所的亚底米神庙（维基百科）", en: "Temple of Artemis (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Temple_of_Artemis"
 ---
 
 ## 亚底米的城 | The city of Artemis
 
-以弗所在今天土耳其西部的塞尔丘克附近。城里的亚底米神庙是古代世界七大奇迹之一，后来重建的神庙长约 137 米、宽约 69 米，有一百多根石柱。神庙是以弗所人身份的中心，吸引了商人、君王和朝圣的人。今天那里只剩下地基和一根重新立起来的柱子。<br>
-Ephesus lay near modern Selçuk in western Turkey. Its Temple of Artemis was one of the Seven Wonders of the ancient world. The rebuilt temple measured about 137 by 69 metres with more than 127 columns. The temple was central to Ephesian civic identity and drew merchants, rulers, and pilgrims. Today only its foundations and a single reconstructed column remain.
+以弗所在今天土耳其西部的塞尔丘克附近。城里的亚底米神庙是古代世界七大奇迹之一，后来重建的神庙长约 137 米、宽约 69 米；罗马作家普林尼记载它有 127 根石柱。神庙是以弗所人身份的中心，吸引了商人、君王和朝圣的人。今天那里只剩下地基和一根重新立起来的柱子。<br>
+Ephesus lay near modern Selçuk in western Turkey. Its Temple of Artemis was one of the Seven Wonders of the ancient world. The rebuilt temple measured about 137 by 69 metres; the Roman writer Pliny records 127 columns. The temple was central to Ephesian civic identity and drew merchants, rulers, and pilgrims. Today only its foundations and a single reconstructed column remain.
 
 城里的书记对众人说：“谁不知道以弗所人的城是看守大亚底米的庙和从宙斯那里落下来的像呢？”（徒 19:35）。<br>
 The town clerk told the crowd, “what man is there who doesn't know that the city of the Ephesians is temple keeper of the great goddess Artemis, and of the image which fell down from Zeus?” (Acts 19:35).
