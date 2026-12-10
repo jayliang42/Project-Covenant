@@ -3,8 +3,8 @@ title:
   zh: "读创世记 15 章：亚伯兰信耶和华，耶和华就以此为他的义"
   en: "Reading Genesis 15: Abram believed Yahweh, who credited it to him for righteousness"
 summary:
-  zh: "亚伯兰对神说：“你还赐我什么呢？我无子。”神领他到外边，叫他数天上的星：“你的后裔将要如此。”“亚伯兰信耶和华，耶和华就以此为他的义。”神又吩咐他把牲畜劈开，夜里有冒烟的炉、烧着的火把从肉块中经过，神与亚伯兰立约，应许把这地赐给他的后裔。"
-  en: "Abram says to God, “What will you give me, since I go childless?” God brings him outside to count the stars: “So will your offspring be.” “He believed in Yahweh, who credited it to him for righteousness.” God tells him to cut animals in two; at night a smoking furnace and a flaming torch pass between the pieces, and God makes a covenant with Abram, promising the land to his descendants."
+  zh: "亚伯兰说自己无子，神领他看众星，应许他的后裔要如此。亚伯兰信耶和华，耶和华就以此为他的义。神又与他立约，把地赐给他的后裔。"
+  en: "Abram said he was childless, and God had him look at the stars and promised that his offspring would be like them. Abram believed Yahweh, who credited it to him as righteousness. God then made a covenant with him, giving the land to his offspring."
 unit: read-genesis
 order: 15
 minutes: 7
@@ -36,59 +36,55 @@ study:
 hard:
   q: { zh: "13–16 节说亚伯兰的后裔要在外邦受苦四百年，又说“亚摩利人的罪孽还没有满盈”。这是什么意思？", en: "Verses 13–16 say Abram's descendants will suffer four hundred years in a foreign land, and that the iniquity of the Amorites is not yet full. What does this mean?" }
   a: { zh: "神预先告诉亚伯兰，应许要经过很长的等待才成就：他的后裔要在埃及为奴，然后才回到这地（出埃及记就是这件事）。“亚摩利人的罪孽还没有满盈”显示神的审判有耐心：他不会在罪恶成熟以前就把地交出去。这段话常被用来讨论后来征服迦南的问题，许多解经者认为它说明那是神长久忍耐之后的审判，并非任意的掠夺。这仍是一个困难的问题。", en: "God tells Abram in advance that the promise will be fulfilled only after a long wait: his descendants will be enslaved in Egypt before returning to the land (the story of Exodus). That the Amorites' iniquity is not yet full shows patience in God's judgment: he would not hand over the land before evil had run its course. The passage is often cited in discussing the later conquest of Canaan, and many interpreters see it as showing that the conquest was judgment after long patience, beyond arbitrary seizure. It remains a hard question." }
-reflect:
-  - { zh: "亚伯兰对神说出自己的失望：“你还赐我什么呢？”你有没有一个等了很久、还没有实现的盼望？", en: "Abram told God his disappointment: “What will you give me?” Do you have a hope you have waited for a long time that has not yet come true?" }
-  - { zh: "亚伯兰得称为义，是因为他信神的应许。这对你理解自己怎样被神接纳有什么帮助？", en: "Abram was counted righteous because he believed God's promise. How does this help you understand how God accepts you?" }
 check:
-  - q: { zh: "神叫亚伯兰数什么？", en: "What did God tell Abram to count?" }
+  - q: { zh: "亚伯兰向神说出什么心事（2 节）？", en: "What burden did Abram bring to God (verse 2)?" }
     options:
-      - { zh: "天上的星", en: "The stars of the sky" }
-      - { zh: "海边的沙", en: "The sand of the sea" }
-      - { zh: "地上的尘土", en: "The dust of the earth" }
+      - { zh: "他没有儿子", en: "He had no child" }
+      - { zh: "他没有财物", en: "He had no wealth" }
+      - { zh: "他没有帐棚", en: "He had no tent" }
     answer: 0
-    explain: { zh: "见创世记 15:5。", en: "See Genesis 15:5." }
-  - q: { zh: "按 15:6，亚伯兰怎样被算为义？", en: "According to 15:6, how was Abram counted righteous?" }
+    explain: { zh: "主耶和华啊，我既无子，你还赐我什么呢？他打算让家里的仆人作后嗣。", en: "Lord Yahweh, what will you give me, since I go childless? He was planning for a household servant to be his heir." }
+  - q: { zh: "神叫亚伯兰看什么，来说明他的后裔（5 节）？", en: "What did God have Abram look at to picture his offspring (verse 5)?" }
     options:
-      - { zh: "他信耶和华", en: "He believed the Lord" }
-      - { zh: "他献了祭", en: "He offered sacrifice" }
-      - { zh: "他受了割礼", en: "He was circumcised" }
+      - { zh: "天上的众星", en: "The stars of the sky" }
+      - { zh: "海里的鱼", en: "The fish of the sea" }
+      - { zh: "园中的树", en: "The trees of a garden" }
     answer: 0
-    explain: { zh: "见创世记 15:6；罗马书 4:3。", en: "See Genesis 15:6; Romans 4:3." }
-  - q: { zh: "夜里什么从肉块中经过？", en: "What passed between the pieces at night?" }
+    explain: { zh: "你向天观看，数算众星，能数得过来吗？你的后裔将要如此。", en: "Look now toward the sky and count the stars, if you are able to count them. So your offspring will be." }
+  - q: { zh: "耶和华凭什么以亚伯兰为义（6 节）？", en: "On what basis did Yahweh count Abram righteous (verse 6)?" }
     options:
-      - { zh: "冒烟的炉和烧着的火把", en: "A smoking furnace and a flaming torch" }
-      - { zh: "亚伯兰和他的仆人", en: "Abram and his servant" }
-      - { zh: "一只鸽子", en: "A dove" }
+      - { zh: "他信耶和华", en: "He believed Yahweh" }
+      - { zh: "他献了祭牲", en: "He offered animals" }
+      - { zh: "他打了胜仗", en: "He won a battle" }
     answer: 0
-    explain: { zh: "见创世记 15:17。", en: "See Genesis 15:17." }
+    explain: { zh: "亚伯兰信耶和华，耶和华就以此为他的义。保罗在罗马书 4 章引这一节讲因信称义。", en: "Abram believed in Yahweh, who credited it to him for righteousness. Paul cites this verse in Romans 4 on justification by faith." }
+  - type: order
+    q: { zh: "把 9–18 节的事按先后排好。", en: "Put the events of verses 9–18 in order." }
+    items:
+      - { zh: "亚伯兰把祭牲劈开摆列", en: "Abram divides the animals and lays them out" }
+      - { zh: "亚伯兰吓飞鸷鸟", en: "Abram drives off the birds of prey" }
+      - { zh: "亚伯兰沉睡，神告诉他将来的事", en: "Abram sleeps, and God tells him what is to come" }
+      - { zh: "冒烟的炉和火把从肉块中经过", en: "A smoking furnace and a torch pass between the pieces" }
+      - { zh: "耶和华与亚伯兰立约，赐地", en: "Yahweh makes a covenant with Abram, giving the land" }
+    explain: { zh: "劈开祭牲在第 10 节，鸷鸟在第 11 节，沉睡和预告在 12–16 节，炉和火把在第 17 节，立约在第 18 节。", en: "The dividing is in verse 10, the birds in 11, the sleep and foretelling in 12–16, the furnace and torch in 17, and the covenant in 18." }
 ---
 
-## 你不要惧怕 | Do not be afraid
+## 无子的人和天上的星（1–6 节） | A childless man and the stars (verses 1–6)
 
-创世记 14 章里，亚伯兰刚刚打败几个王，救回了侄儿罗得。神在异象中对亚伯兰说：“亚伯兰，你不要惧怕！我是你的盾牌，必大大地赏赐你。”（创 15:1）。打完仗的亚伯兰也许担心报复，也担心自己没有后代。神先告诉他：我会保护你。<br>
-In Genesis 14 Abram had just defeated several kings and rescued his nephew Lot. Yahweh's word came to Abram in a vision: “Don’t be afraid, Abram. I am your shield” (Genesis 15:1). After the battle Abram may have feared revenge, and he was also anxious about having no descendants. God first tells him: I will protect you.
+“这事以后”，就是亚伯兰救回罗得、拒绝所多玛王的财物以后，耶和华在异象中对他说：亚伯兰，你不要惧怕，我是你的盾牌，必大大地赏赐你（1 节）。他刚打过仗，神说自己是他的盾牌。他刚拒绝了财物，神说自己要赏赐他。亚伯兰头一次开口回答神，说的是压在心里的事：主耶和华啊，我既无子，你还赐我什么呢？承受我家业的是大马士革人以利以谢（2–3 节）。应许已经过了许多年，他还是没有孩子，只好打算让家里的仆人作后嗣。神没有责备他，直接回答了：这人必不成为你的后嗣，你本身所生的才成为你的后嗣（4 节）。然后神领他走到外边，叫他向天观看，数算众星，说，你的后裔将要如此（5 节）。处境一点没有变，他仍旧年老，撒莱仍旧不生育，有的只是神的一句话。第 6 节是全本圣经里很要紧的一句：亚伯兰信耶和华，耶和华就以此为他的义。他被算为义，所凭的是信神的应许，并没有做成什么事。保罗在罗马书 4 章和加拉太书 3 章都引这一节，说明人称义是因着信。<br>
+“After these things,” that is, after Abram rescued Lot and refused the king of Sodom's goods, Yahweh's word came to him in a vision: do not be afraid, Abram; I am your shield, your exceedingly great reward (verse 1). He has just fought a battle, and God calls himself his shield. He has just refused goods, and God speaks of reward. Abram answers God aloud for the first time, and what he says is what weighs on him: Lord Yahweh, what will you give me, since I go childless, and he who will inherit my estate is Eliezer of Damascus (verses 2–3)? Many years have passed since the promise and he still has no child, and he can only plan to make a household servant his heir. God does not rebuke him and answers directly: this man will not be your heir; he who will come out of your own body will be your heir (verse 4). Then God brought him outside and told him to look toward the sky and count the stars, and said: so your offspring will be (verse 5). Nothing in his circumstances has changed; he is still old and Sarai still barren, and all he has is a word from God. Verse 6 is one of the weighty sentences of the whole Bible: he believed in Yahweh, who credited it to him for righteousness. He is counted righteous on the basis of believing God's promise, without having accomplished anything. Paul cites this verse in Romans 4 and Galatians 3 to show that a person is justified by faith.
 
-## 你还赐我什么呢？ | What will you give me?
+## 我怎能知道（7–11 节） | How may I know (verses 7–11)
 
-亚伯兰诚实地说出心里的失望：“主耶和华啊，我既无子，你还赐我什么呢？并且要承受我家业的是大马士革人以利以谢。”（创 15:2）。按当时的习惯，没有儿子的人可能会让家中的仆人继承产业。神说，承受他产业的会是“你本身所生的”（创 15:4）。亚伯兰可以把自己的疑问带到神面前，神也耐心地回答他。<br>
-Abram tells God plainly how disappointed he is: “Lord Yahweh, what will you give me, since I go childless, and he who will inherit my estate is Eliezer of Damascus?” (Genesis 15:2). By the custom of the time, a man without a son might let a servant of his household inherit his property. God says his heir will be one who comes “out of your own body” (Genesis 15:4). Abram could bring his questions to God, and God answered him patiently.
+神接着讲到地：我是耶和华，曾领你出了迦勒底的吾珥，为要将这地赐你为业（7 节）。亚伯兰问，我怎能知道必得这地为业呢（8 节）？刚说了他信，接着他就求一个凭据。神没有拒绝，吩咐他取一只母牛、一只母山羊、一只公绵羊，都是三年的，又取一只斑鸠、一只雏鸽（9 节）。亚伯兰把牲畜每样劈开，分成两半，一半对着一半摆列（10 节）。耶利米书 34:18 提到这种立约的方式，立约的人从劈开的肉块中间走过去。有鸷鸟下来落在肉上，亚伯兰把它们吓飞了（11 节）。<br>
+God then speaks of the land: I am Yahweh who brought you out of Ur of the Chaldees, to give you this land to inherit it (verse 7). Abram asks: how will I know that I will inherit it (verse 8)? He has just been said to believe, and next he asks for a pledge. God does not refuse and tells him to bring a heifer, a female goat and a ram, each three years old, with a turtledove and a young pigeon (verse 9). Abram divided the animals in the middle and laid each half opposite the other (verse 10). Jeremiah 34:18 mentions this way of making a covenant, in which the parties pass between the divided pieces. Birds of prey came down on the carcasses, and Abram drove them away (verse 11).
 
-## 数算众星 | Count the stars
+## 后裔要走的路（12–16 节） | The road ahead for his offspring (verses 12–16)
 
-神领他走到外边，说：“你向天观看，数算众星，能数得过来吗？”又对他说：“你的后裔将要如此。”（创 15:5）。接着经文说：“亚伯兰信耶和华，耶和华就以此为他的义。”（创 15:6）。这时亚伯兰还没有儿子，他相信的是神的应许。神把他的信算为义，也就是接纳他为义人。<br>
-God brought him outside and said, “Look now toward the sky, and count the stars, if you are able to count them.” He said to Abram, “So your offspring will be” (Genesis 15:5). Then the text says, “He believed in Yahweh, who credited it to him for righteousness” (Genesis 15:6). At this point Abram still had no son; what he believed was God's promise. God counted his faith as righteousness, that is, he accepted him as righteous.
+日头正落的时候，亚伯兰沉沉地睡了，有惊人的大黑暗落在他身上（12 节）。神把将来的事告诉他：你的后裔必寄居别人的地，又服事那地的人，那地的人要苦待他们四百年。那国神要惩罚，后来他们必带着许多财物从那里出来（13–14 节）。这是出埃及的事。亚伯兰自己要享大寿数，平平安安地归到列祖那里（15 节）。应许要过很久才成就，其中的时间和缘由，本课的“难点”有说明。神说得很实在，得地以前先有寄居和受苦。<br>
+As the sun was going down a deep sleep fell on Abram, and terror and great darkness fell on him (verse 12). God tells him what is to come: your offspring will live as foreigners in a land that is not theirs and will serve them, and they will afflict them four hundred years. God will judge that nation, and afterward they will come out with great wealth (verses 13–14). This is the exodus. Abram himself will go to his fathers in peace and be buried at a good old age (verse 15). The promise will be long in coming, and the hard spot in this lesson explains the time and the reason. God speaks plainly: before the land is possessed there will be sojourning and suffering.
 
-## 劈开的祭牲 | The divided animals
+## 神独自经过（17–21 节） | God passes through alone (verses 17–21)
 
-亚伯兰又问：“主耶和华啊，我怎能知道必得这地为业呢？”（创 15:8）。神叫他取来母牛、母山羊、公绵羊、斑鸠和雏鸽，把牲畜劈开，一半对着一半摆列（创 15:9-10）。耶利米书提到，古人立约时会把牛犊劈开，从中间经过（耶 34:18）。许多解经者认为，这样做的意思是：若违背这约，就甘愿像这些牲畜一样被劈开。神还告诉亚伯兰，他的后裔要在别人的地上受苦四百年，以后必带着许多财物出来（创 15:13-14）。<br>
-Abram asked again, “Lord Yahweh, how will I know that I will inherit it?” (Genesis 15:8). God told him to bring a heifer, a female goat, a ram, a turtledove, and a young pigeon, and to cut the animals in two and lay each half opposite the other (Genesis 15:9-10). Jeremiah mentions that people making a covenant would cut a calf in two and pass between its parts (Jeremiah 34:18). Many interpreters think this meant: if I break this covenant, may I be cut in two like these animals. God also told Abram that his descendants would be afflicted in a foreign land for four hundred years and would then come out with great wealth (Genesis 15:13-14).
-
-## 只有神从中间经过 | Only God passed between
-
-“日落天黑，不料有冒烟的炉并烧着的火把从那些肉块中经过。当那日，耶和华与亚伯兰立约”（创 15:17-18）。冒烟的炉和火把代表神的同在。经过肉块的只有神，亚伯兰当时在沉睡中（创 15:12）。许多解经者认为，这表示神自己担保这约必定成就，即使将来人软弱失信。<br>
-“When the sun went down, and it was dark, behold, a smoking furnace and a flaming torch passed between these pieces. In that day Yahweh made a covenant with Abram” (Genesis 15:17-18). The smoking furnace and the torch stand for God's presence. Only God passed between the pieces; Abram was in a deep sleep (Genesis 15:12). Many interpreters think this shows that God himself guaranteed the covenant would be fulfilled, even if people later proved weak and unfaithful.
-
-## 保罗怎样引用这一章 | How Paul quotes this chapter
-
-保罗在罗马书引用这句话：“亚伯拉罕信神，这就算为他的义。”（罗 4:3）。他指出，亚伯拉罕得称为义是在受割礼以前（罗 4:10），所以人得称为义是因着信。他又说，亚伯拉罕“满心相信神所应许的必能做成”（罗 4:21）。在加拉太书他说：“那以信为本的人，就是亚伯拉罕的子孙。”（加 3:7）。<br>
-In Romans Paul quotes this verse: “Abraham believed God, and it was accounted to him for righteousness” (Romans 4:3). He points out that Abraham was counted righteous before he was circumcised (Romans 4:10), so people are counted righteous through faith. He also says Abraham was “fully assured that what he had promised, he was also able to perform” (Romans 4:21). In Galatians he says, “Know therefore that those who are of faith are children of Abraham” (Galatians 3:7).
+日落天黑，有冒烟的炉并烧着的火把从那些肉块中经过（17 节）。出埃及记里神常在烟和火中显现，这里烟和火代表神亲自临到。经过肉块的只有这一方，亚伯兰没有走过去。这约是神单方面起誓担保的，能不能成就，全在神身上。当那日，耶和华与亚伯兰立约，说，我已赐给你的后裔，从埃及河直到幼发拉底大河之地（18 节）。接着列出住在那地的十族（19–21 节）。亚伯兰问怎能知道，神的回答是把自己押在这应许上。<br>
+When the sun went down and it was dark, a smoking furnace and a flaming torch passed between the pieces (verse 17). In Exodus God often appears in smoke and fire, and here the smoke and fire stand for God himself drawing near. Only this one party passes between the pieces, and Abram does not walk through. The covenant is sworn and guaranteed by God alone, and its fulfillment rests wholly on him. In that day Yahweh made a covenant with Abram, saying: I have given this land to your offspring, from the river of Egypt to the great river, the river Euphrates (verse 18). Ten peoples living in the land are then listed (verses 19–21). Abram asked how he could know, and God's answer was to pledge himself to the promise.

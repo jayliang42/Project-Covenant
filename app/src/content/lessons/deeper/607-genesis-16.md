@@ -3,8 +3,8 @@ title:
   zh: "读创世记 16 章：夏甲和看顾人的神"
   en: "Reading Genesis 16: Hagar and the God who sees"
 summary:
-  zh: "撒莱不生育，把使女夏甲给亚伯兰为妾。夏甲怀孕后家里起了冲突，撒莱苦待她，她逃到旷野。耶和华的使者在泉水旁找到她，应许她的儿子以实玛利。夏甲称耶和华为看顾人的神。"
-  en: "Sarai, childless, gives her servant Hagar to Abram. Once Hagar conceives the household turns bitter; Sarai mistreats her and she flees into the wilderness. The angel of Yahweh finds her by a spring and promises her a son, Ishmael. Hagar names Yahweh the God who sees."
+  zh: "撒莱不生育，把使女夏甲给亚伯兰为妾。夏甲有孕就小看主母，被苦待而逃走。耶和华的使者在旷野的水泉旁遇见她，她称耶和华为看顾人的神。"
+  en: "Sarai was barren and gave her servant Hagar to Abram as a wife. Hagar conceived and despised her mistress, was treated harshly and fled. Yahweh's angel found her by a spring in the wilderness, and she called Yahweh the God who sees."
 unit: read-genesis
 order: 16
 minutes: 6
@@ -31,50 +31,50 @@ study:
 hard:
   q: { zh: "使者叫夏甲“回到你主母那里，服在她手下”。这是不是说，受苦待的人都应该回去忍受？", en: "The angel told Hagar to “return to your mistress, and submit yourself.” Does this mean anyone who is mistreated should go back and endure it?" }
   a: { zh: "解经家对这句话有不同的理解。有人认为在当时的处境下，一个怀孕的逃奴独自在旷野几乎无法存活，回去是神为她和孩子保全生命的安排，而且神同时给了她应许和身份，她回去时已经知道神看见她。也有人注意到，21 章神后来让夏甲离开亚伯兰的家，并在旷野看顾她，所以 16 章的吩咐是针对那个时刻，不能当作普遍原则。各传统一般都同意：这节经文是描述神对夏甲个人的带领，并没有教导人留在受虐待的关系里。圣经其他地方一再要求保护受欺压的人（出 22:21-23；诗 82:3-4）。如果你或你认识的人正在家里或其他关系中受到伤害，寻求安全和帮助是对的，可以联系当地的紧急求助电话、家庭暴力援助机构，或信得过的牧者和朋友。", en: "Interpreters read this differently. Some note that a pregnant runaway slave alone in the wilderness could hardly survive, so returning was God's way of preserving her life and her child's, and that God gave her a promise and a name for him, so she went back knowing that God saw her. Others point out that in chapter 21 God later lets Hagar leave Abram's household and cares for her in the wilderness, so the command in chapter 16 fits that moment and is not a general rule. Traditions broadly agree that this verse describes God's guidance of Hagar in particular, and does not teach people to remain in abusive relationships. Scripture elsewhere repeatedly calls for protecting the oppressed (Exodus 22:21-23; Psalm 82:3-4). If you or someone you know is being harmed at home or in any relationship, seeking safety and help is right: contact local emergency services, a domestic-violence helpline, or a trusted pastor or friend." }
-reflect:
-  - { zh: "神问夏甲：“你从哪里来？要往哪里去？”如果神这样问你，你会怎样回答？", en: "God asked Hagar, “Where did you come from? Where are you going?” If God asked you that, how would you answer?" }
-  - { zh: "在你觉得没有人看见的时候，“看顾人的神”这个名字对你有什么意义？", en: "When you feel no one sees you, what does the name “a God who sees” mean to you?" }
 check:
-  - q: { zh: "夏甲是哪里人？", en: "Where was Hagar from?" }
+  - q: { zh: "撒莱为什么把夏甲给亚伯兰（2 节）？", en: "Why did Sarai give Hagar to Abram (verse 2)?" }
     options:
-      - { zh: "埃及", en: "Egypt" }
-      - { zh: "迦勒底的吾珥", en: "Ur of the Chaldees" }
-      - { zh: "哈兰", en: "Haran" }
+      - { zh: "她不能生育，想因使女得孩子", en: "She was barren and hoped for children through her servant" }
+      - { zh: "耶和华在异象中这样吩咐她", en: "Yahweh told her to in a vision" }
+      - { zh: "夏甲自己求作亚伯兰的妾", en: "Hagar herself asked to be his wife" }
     answer: 0
-    explain: { zh: "见创世记 16:1。亚伯兰一家是从吾珥和哈兰来的（11:31; 12:4）。", en: "See Genesis 16:1. Abram's family came from Ur and Haran (11:31; 12:4)." }
-  - q: { zh: "“以实玛利”是什么意思？", en: "What does the name “Ishmael” mean?" }
+    explain: { zh: "撒莱说：耶和华使我不能生育。求你和我的使女同房，或者我可以因她得孩子。", en: "Sarai said: Yahweh has restrained me from bearing. Please go in to my servant; it may be that I will obtain children by her." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "撒莱把夏甲给亚伯兰为妾", en: "Sarai gives Hagar to Abram as a wife" }
+      - { zh: "夏甲有孕，小看主母", en: "Hagar conceives and despises her mistress" }
+      - { zh: "撒莱苦待夏甲，夏甲逃走", en: "Sarai treats Hagar harshly and she flees" }
+      - { zh: "耶和华的使者在水泉旁遇见她", en: "Yahweh's angel finds her by the spring" }
+      - { zh: "夏甲生了以实玛利", en: "Hagar bears Ishmael" }
+    explain: { zh: "给为妾在第 3 节，小看主母在第 4 节，逃走在第 6 节，使者遇见她在第 7 节，生以实玛利在第 15 节。", en: "The giving is in verse 3, the despising in 4, the flight in 6, the angel's finding her in 7, and Ishmael's birth in 15." }
+  - q: { zh: "孩子为什么起名叫以实玛利（11 节）？", en: "Why was the child to be named Ishmael (verse 11)?" }
     options:
-      - { zh: "神听见", en: "God hears" }
-      - { zh: "喜笑", en: "Laughter" }
-      - { zh: "神必预备", en: "God will provide" }
+      - { zh: "耶和华听见了夏甲的苦情", en: "Yahweh heard Hagar's affliction" }
+      - { zh: "撒莱吩咐要用这个名字", en: "Sarai ordered the name" }
+      - { zh: "他生在书珥路上的井旁", en: "He was born by the well on the way to Shur" }
     answer: 0
-    explain: { zh: "见创世记 16:11，“因为耶和华听见了你的苦情”。“喜笑”是以撒名字的意思（21:6），“神必预备”在 22 章。", en: "See Genesis 16:11, “because Yahweh has heard your affliction.” “Laughter” is the sense of Isaac's name (21:6); “God will provide” is in chapter 22." }
-  - q: { zh: "夏甲给耶和华起了什么名字？", en: "What name did Hagar give to Yahweh?" }
+    explain: { zh: "你要生一个儿子，可以给他起名叫以实玛利，因为耶和华听见了你的苦情。", en: "You will bear a son and call his name Ishmael, because Yahweh has heard your affliction." }
+  - q: { zh: "夏甲称耶和华为什么（13 节）？", en: "What did Hagar call Yahweh (verse 13)?" }
     options:
-      - { zh: "看顾人的神", en: "A God who sees" }
-      - { zh: "全能的神", en: "God Almighty" }
-      - { zh: "至高的神", en: "God Most High" }
+      - { zh: "看顾人的神", en: "The God who sees" }
+      - { zh: "亚伯兰的盾牌", en: "Abram's shield" }
+      - { zh: "至高神的祭司", en: "Priest of God Most High" }
     answer: 0
-    explain: { zh: "见创世记 16:13。“全能的神”在 17:1 神向亚伯兰自称，“至高的神”在 14:18-20。", en: "See Genesis 16:13. God calls himself “God Almighty” to Abram in 17:1; “God Most High” appears in 14:18-20." }
+    explain: { zh: "夏甲就称那对她说话的耶和华为看顾人的神。别人不看她，神看见了她。", en: "Hagar called Yahweh who spoke to her a God who sees. Others did not look at her, and God saw her." }
 ---
 
-## 我们自己想办法 | A plan of our own
+## 撒莱的办法（1–6 节） | Sarai's plan (verses 1–6)
 
-“亚伯兰的妻子撒莱不给他生儿女。撒莱有一个使女，名叫夏甲，是埃及人。”（创 16:1）。撒莱说：“耶和华使我不能生育。求你和我的使女同房，或者我可以因她得孩子”（创 16:2）。在古代近东，这是被接受的做法，女奴生的孩子可以算作主母的孩子。“亚伯兰听从了撒莱的话。”（创 16:2）。这句话和 3:17 神责备亚当“听从妻子的话”用词相近，暗示这件事不对。<br>
-“Now Sarai, Abram’s wife, bore him no children. She had a servant, an Egyptian, whose name was Hagar.” (Genesis 16:1). Sarai said, “See now, Yahweh has restrained me from bearing. Please go in to my servant. It may be that I will obtain children by her.” (Genesis 16:2). In the ancient Near East this was an accepted practice: a slave's child could count as her mistress's. “Abram listened to the voice of Sarai.” (Genesis 16:2). The wording echoes 3:17, where God rebuked Adam for listening to his wife, hinting that this was a misstep.
+上一章神应许亚伯兰本身所生的要作后嗣，并没有提到撒莱。他们在迦南已经住了十年（3 节），撒莱仍旧不生育。她有一个使女，是埃及人，名叫夏甲。撒莱说，耶和华使我不能生育，求你和我的使女同房，或者我可以因她得孩子（2 节）。她的打算在当时的人看来并不出格，用意也是要应许成就。可是这是人替神想出来的办法。经文说，亚伯兰听从了撒莱的话。3:17 神对亚当说过相近的话，你既听从妻子的话。两处都是丈夫没有求问神。夏甲怀了孕，就小看她的主母（4 节）。撒莱怪亚伯兰说，我因你受屈（5 节）。亚伯兰不愿管这事，说，使女在你手下，你可以随意待她。撒莱苦待夏甲，夏甲就逃走了（6 节）。这件事里三个人都有不是，撒莱苦待人，亚伯兰推脱，夏甲轻慢。人用自己的办法帮神的应许，换来的是一家人的痛苦。<br>
+In the last chapter God promised that one from Abram's own body would be his heir and said nothing of Sarai. They had lived ten years in Canaan (verse 3), and Sarai was still barren. She had a servant, an Egyptian named Hagar. Sarai said: Yahweh has restrained me from bearing; please go in to my servant; it may be that I will obtain children by her (verse 2). Her plan was nothing unusual for that time, and her aim was to see the promise fulfilled. Yet it was a method people devised on God's behalf. The text says Abram listened to the voice of Sarai. In 3:17 God said something similar to Adam: because you listened to your wife's voice. In both places the husband did not inquire of God. Hagar conceived, and her mistress was despised in her eyes (verse 4). Sarai blamed Abram: this wrong is your fault (verse 5). Abram would not deal with the matter and said: your servant is in your hand; do to her whatever is good in your eyes. Sarai dealt harshly with Hagar, and she fled (verse 6). All three are at fault in this affair: Sarai mistreats, Abram evades, Hagar scorns. People helped God's promise along by their own method, and what they got was pain in the household.
 
-夏甲怀了孕，就小看撒莱；撒莱怪亚伯兰；亚伯兰说：“使女在你手下，你可以随意待她。”（创 16:6）。撒莱苦待她，她就逃走了。三个人都有错，可是付代价最多的是没有权力的那一个。<br>
-Hagar conceived and looked down on Sarai; Sarai blamed Abram; Abram said, “Behold, your maid is in your hand. Do to her whatever is good in your eyes.” (Genesis 16:6). Sarai dealt harshly with her, and she fled. All three did wrong, but the one with the least power paid the most.
+## 旷野里的水泉（7–12 节） | The spring in the wilderness (verses 7–12)
 
-## 泉水旁的相遇 | Meeting by the spring
+夏甲是个外邦的使女，没有地位，又怀着孕，独自逃在旷野。耶和华的使者在书珥路上的水泉旁遇见她（7 节）。圣经里“耶和华的使者”头一次出现，是来找这样一个人。使者叫出她的名字和身份：撒莱的使女夏甲，你从哪里来，要往哪里去（8 节）？亚伯兰和撒莱在这一章里没有叫过她的名字，只说“我的使女”“你的使女”。她回答了头一个问题，我从我的主母撒莱面前逃出来。第二个问题她答不上来。使者对她说了三段话。你回到你主母那里，服在她手下（9 节）。这句吩咐不好接受，本课的“难点”有说明。我必使你的后裔多到不可胜数（10 节）。这样的应许，前面只对亚伯兰说过。你要生一个儿子，可以给他起名叫以实玛利，因为耶和华听见了你的苦情（11 节）。“以实玛利”的意思就在这句话里，神听见。使者又说这孩子为人必像野驴，要住在众弟兄的东边（12 节）。<br>
+Hagar is a foreign servant with no standing, pregnant, and alone in the wilderness. Yahweh's angel found her by a fountain of water on the way to Shur (verse 7). The first appearance of “Yahweh's angel” in the Bible is a coming to such a person. The angel calls her by name and station: Hagar, Sarai's servant, where did you come from, and where are you going (verse 8)? Abram and Sarai never use her name in this chapter and say only “my servant” and “your servant.” She answers the first question: I am fleeing from the face of my mistress Sarai. The second she cannot answer. The angel says three things to her. Return to your mistress and submit yourself under her hands (verse 9). This instruction is hard to accept, and the hard spot in this lesson explains. I will greatly multiply your offspring, so that they will not be counted for multitude (verse 10). Until now such a promise had been spoken only to Abram. You will bear a son and call his name Ishmael, because Yahweh has heard your affliction (verse 11). The meaning of “Ishmael” is in that sentence: God hears. The angel adds that the boy will be like a wild donkey among men and will live opposite all his brothers (verse 12).
 
-“耶和华的使者在旷野书珥路上的水泉旁遇见她”（创 16:7）。书珥路是往埃及去的路，她大概想回家。使者叫她的名字：“撒莱的使女夏甲，你从哪里来？要往哪里去？”（创 16:8）。在这个家里没有人叫过她的名字，神却叫了。<br>
-“Yahweh’s angel found her by a fountain of water in the wilderness, by the fountain on the way to Shur.” (Genesis 16:7). The road to Shur led toward Egypt; she was probably heading home. The angel called her by name: “Hagar, Sarai’s servant, where did you come from? Where are you going?” (Genesis 16:8). In that household no one used her name; God did.
+## 看顾人的神（13–16 节） | The God who sees (verses 13–16)
 
-使者应许她：“你如今怀孕要生一个儿子，可以给他起名叫以实玛利（就是神听见的意思），因为耶和华听见了你的苦情。”（创 16:11）。神给亚伯兰的后裔应许，现在也给了这个埃及女奴。<br>
-The angel promised her, “Behold, you are with child, and will bear a son. You shall call his name Ishmael, because Yahweh has heard your affliction.” (Genesis 16:11). The promise of many descendants given to Abram is now given to this Egyptian slave woman too.
-
-## 看顾人的神 | The God who sees
-
-“夏甲就称那对她说话的耶和华为‘看顾人的神’。”（创 16:13）。常有解经家指出，她是旧约里唯一给神起名字的人。那口井因此叫“庇耳‧拉海‧莱”，意思大约是“那看顾我的活神之井”。一个没有地位、没有声音的人，在旷野里认识了那位听见又看见的神。<br>
-“She called the name of Yahweh who spoke to her, ‘You are a God who sees.’” (Genesis 16:13). Interpreters often note that she is the only person in the Old Testament who gives God a name. The well was called “Beer Lahai Roi,” roughly “well of the Living One who sees me.” A woman with no status and no voice came to know, in the wilderness, the God who hears and sees.
+夏甲就称那对她说话的耶和华为看顾人的神，说，在这里我也看见那看顾我的吗（13 节）？别人不看她，神看见了她。那井因此得名（14 节）。夏甲回去了，给亚伯兰生了一个儿子，亚伯兰给他起名叫以实玛利，那时亚伯兰年八十六岁（15–16 节）。这个名字留在亚伯兰家里，叫人记得耶和华听见了一个使女的苦情。以实玛利不是应许所指的那个儿子，神却照样看顾他和他的母亲。<br>
+Hagar called the name of Yahweh who spoke to her “You are a God who sees,” saying: have I even stayed alive after seeing him (verse 13)? Others did not look at her, and God saw her. The well took its name from this (verse 14). Hagar went back and bore Abram a son, and Abram called his name Ishmael; Abram was eighty-six years old (verses 15–16). The name stayed in Abram's household as a reminder that Yahweh heard the affliction of a servant woman. Ishmael was not the son the promise meant, and God still watched over him and his mother.

@@ -3,8 +3,8 @@ title:
   zh: "读创世记 22 章：神必自己预备"
   en: "Reading Genesis 22: God will provide"
 summary:
-  zh: "神试验亚伯拉罕，叫他把独生的儿子以撒献为燔祭。亚伯拉罕清早起来，带以撒上摩利亚山。以撒问：“燔祭的羊羔在哪里呢？”亚伯拉罕说：“神必自己预备。”他正要下手，耶和华的使者从天上呼叫他，他看见一只公羊，就献上代替儿子。他给那地方起名叫“耶和华以勒”。"
-  en: "God tests Abraham, telling him to offer his only son Isaac as a burnt offering. Abraham rises early and takes Isaac to Mount Moriah. Isaac asks, “Where is the lamb for a burnt offering?” Abraham answers, “God will provide himself the lamb.” As he raises the knife, the angel of the Lord calls from heaven; he sees a ram and offers it in his son's place. He names the place “The Lord Will Provide.”"
+  zh: "神试验亚伯拉罕，叫他把独生的儿子以撒献为燔祭。亚伯拉罕清早起来就去了，说神必自己预备羊羔。耶和华的使者拦住他，有一只公羊代替了以撒。"
+  en: "God tested Abraham, telling him to offer his only son Isaac as a burnt offering. Abraham rose early and went, saying that God would provide the lamb himself. Yahweh's angel stopped him, and a ram took Isaac's place."
 unit: read-genesis
 order: 22
 minutes: 8
@@ -36,54 +36,55 @@ study:
 hard:
   q: { zh: "神怎么会叫人献自己的孩子？这和当时外邦人献孩子的风俗有什么不同？", en: "How could God ask someone to sacrifice his child? How is this different from the child sacrifice of surrounding peoples?" }
   a: { zh: "这是一个困难的问题，犹太教和基督教都讨论了很久。几点值得留意：经文一开始就说这是“试验”（1 节），神从来没有让以撒被杀；结局是神亲自预备了替代的祭物。旧约后来明令禁止献孩子，称之为神所憎恶的事（利 18:21；申 12:31；耶 7:31）。许多人认为，这一章正是在向读者显明：以色列的神不要人献孩子，他自己预备祭物。基督徒也从这一章看见父神没有留下自己的儿子（罗 8:32）。读这一章时感到不安是正常的；这也是它的分量所在。", en: "This is a hard question, long discussed in Judaism and Christianity. Several points matter: the text says from the start that this is a test (verse 1), God never allowed Isaac to be killed, and the outcome is God himself providing a substitute. The Old Testament later forbids child sacrifice outright as abhorrent to God (Leviticus 18:21; Deuteronomy 12:31; Jeremiah 7:31). Many think the chapter shows precisely that Israel's God does not want children sacrificed; he provides the offering himself. Christians also see in it the Father who did not spare his own Son (Romans 8:32). Feeling disturbed reading it is natural; that is part of its weight." }
-reflect:
-  - { zh: "读这一章时，你心里有什么感受或疑问？试着把它们诚实地带到神面前。", en: "What feelings or questions does this chapter stir in you? Try bringing them openly before God." }
-  - { zh: "“神必自己预备。”你现在在哪一件事上需要信靠神的预备？", en: "“God will provide.” In what situation do you need to trust God's provision right now?" }
 check:
-  - q: { zh: "神叫亚伯拉罕把以撒献在哪里？", en: "Where did God tell Abraham to offer Isaac?" }
+  - q: { zh: "神叫亚伯拉罕把以撒带到哪里（2 节）？", en: "Where did God tell Abraham to take Isaac (verse 2)?" }
     options:
-      - { zh: "摩利亚地的一座山上", en: "On a mountain in the land of Moriah" }
-      - { zh: "西奈山", en: "Mount Sinai" }
-      - { zh: "迦密山", en: "Mount Carmel" }
+      - { zh: "摩利亚地的一座山上", en: "A mountain in the land of Moriah" }
+      - { zh: "别是巴的水井旁边", en: "Beside the well at Beersheba" }
+      - { zh: "幔利的橡树那里", en: "The oaks of Mamre" }
     answer: 0
-    explain: { zh: "见创世记 22:2。", en: "See Genesis 22:2." }
-  - q: { zh: "亚伯拉罕回答以撒说什么？", en: "What did Abraham answer Isaac?" }
+    explain: { zh: "你带着你的儿子，往摩利亚地去，在我所要指示你的山上，把他献为燔祭。", en: "Take your son and go into the land of Moriah; offer him there as a burnt offering on one of the mountains which I will tell you of." }
+  - q: { zh: "以撒问羊羔在哪里，亚伯拉罕怎样回答（8 节）？", en: "When Isaac asked where the lamb was, how did Abraham answer (verse 8)?" }
     options:
-      - { zh: "神必自己预备作燔祭的羊羔", en: "God will provide himself the lamb for a burnt offering" }
-      - { zh: "我们会在路上买", en: "We will buy one on the way" }
-      - { zh: "不需要羊羔", en: "No lamb is needed" }
+      - { zh: "神必自己预备", en: "God will provide it himself" }
+      - { zh: "仆人随后送来", en: "The servants will bring it" }
+      - { zh: "到山上再去买", en: "We will buy one on the mountain" }
     answer: 0
-    explain: { zh: "见创世记 22:8。", en: "See Genesis 22:8." }
-  - q: { zh: "最后献上的是什么？", en: "What was finally offered?" }
+    explain: { zh: "亚伯拉罕说：我儿，神必自己预备作燔祭的羊羔。于是二人同行。", en: "Abraham said: God will provide himself the lamb for a burnt offering, my son. So the two went on together." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "亚伯拉罕清早起来，劈柴出发", en: "Abraham rises early, splits wood and sets out" }
+      - { zh: "第三日远远看见那地方", en: "On the third day he sees the place far off" }
+      - { zh: "以撒问燔祭的羊羔在哪里", en: "Isaac asks where the lamb is" }
+      - { zh: "耶和华的使者从天上呼叫", en: "Yahweh's angel calls from the sky" }
+      - { zh: "公羊被献上，代替以撒", en: "The ram is offered in Isaac's place" }
+    explain: { zh: "出发在第 3 节，看见那地方在第 4 节，以撒的问话在第 7 节，使者呼叫在第 11 节，献公羊在第 13 节。", en: "The setting out is in verse 3, the sight of the place in 4, Isaac's question in 7, the angel's call in 11, and the ram in 13." }
+  - q: { zh: "亚伯拉罕给那地方起名叫什么（14 节）？", en: "What did Abraham name that place (verse 14)?" }
     options:
-      - { zh: "一只公羊", en: "A ram" }
-      - { zh: "以撒", en: "Isaac" }
-      - { zh: "一只鸽子", en: "A dove" }
+      - { zh: "耶和华以勒", en: "Yahweh Will Provide" }
+      - { zh: "别是巴", en: "Beersheba" }
+      - { zh: "伯特利", en: "Bethel" }
     answer: 0
-    explain: { zh: "见创世记 22:13。", en: "See Genesis 22:13." }
+    explain: { zh: "亚伯拉罕给那地方起名叫耶和华以勒，就是耶和华必预备的意思。", en: "Abraham called the name of that place “Yahweh Will Provide.”" }
 ---
 
-## 神要试验亚伯拉罕 | God tested Abraham
+## 神的试验（1–2 节） | God's test (verses 1–2)
 
-这些事以后，“神要试验亚伯拉罕”，呼叫他的名字，亚伯拉罕回答：“我在这里。”神说：“你带着你的儿子，就是你独生的儿子，你所爱的以撒，往摩利亚地去，在我所要指示你的山上，把他献为燔祭。”（创 22:1-2）。经文一开始就告诉读者，这是一个“试验”。以撒是神应许的儿子，神曾说要借着他使亚伯拉罕的后裔多起来。<br>
-After these things, “God tested Abraham,” calling him by name, and Abraham answered, “Here I am.” God said, “Now take your son, your only son, Isaac, whom you love, and go into the land of Moriah. Offer him there as a burnt offering on one of the mountains which I will tell you of” (Genesis 22:1-2). From the start the text tells the reader this is a test. Isaac was the son of promise, through whom God had said Abraham's offspring would grow.
+经文一开头就告诉读者，这是神要试验亚伯拉罕（1 节）。读的人知道这是试验，亚伯拉罕自己不知道。神说，你带着你的儿子，就是你独生的儿子，你所爱的以撒，往摩利亚地去，在我所要指示你的山上，把他献为燔祭（2 节）。这句话一层一层地说，你的儿子，你独生的，你所爱的，最后才说出名字。12 章神叫他离开本地、本族、父家，往所要指示的地去，那是放下过去。这里神又叫他往所要指示的山上去，放下的是将来，因为神自己说过，从以撒生的才要称为他的后裔（21:12）。应许和吩咐看起来相抵触。神怎么会这样吩咐，本课的“难点”有说明。<br>
+The text tells the reader at the outset that God is testing Abraham (verse 1). The reader knows it is a test, and Abraham does not. God said: take your son, your only son, Isaac, whom you love, and go into the land of Moriah; offer him there as a burnt offering on one of the mountains which I will tell you of (verse 2). The sentence builds layer on layer, your son, your only one, whom you love, and the name comes last. In chapter 12 God told him to leave his country, relatives and father's house for a land he would be shown, and that meant giving up his past. Here God again sends him to a mountain he will be shown, and what he gives up is the future, for God himself had said that his offspring would be named through Isaac (21:12). Promise and command appear to collide. The hard spot in this lesson explains how God could give such a command.
 
-## 燔祭的羊羔在哪里？ | Where is the lamb?
+## 三天的路（3–8 节） | A three-day journey (verses 3–8)
 
-父子二人一同上山，以撒背着柴，亚伯拉罕拿着火与刀。以撒问：“请看，火与柴都有了，但燔祭的羊羔在哪里呢？”亚伯拉罕说：“我儿，神必自己预备作燔祭的羊羔。”于是二人同行。（创 22:7-8）。经文没有描写亚伯拉罕的心情，只写了这几句简短的对话。希伯来书说，亚伯拉罕“以为神还能叫人从死里复活”（来 11:19）。<br>
-Father and son went up together, Isaac carrying the wood and Abraham the fire and the knife. Isaac asked, “Here is the fire and the wood, but where is the lamb for a burnt offering?” Abraham said, “God will provide himself the lamb for a burnt offering, my son.” So they both went together (Genesis 22:7-8). The text does not describe Abraham's feelings; it gives only this brief exchange. Hebrews says Abraham concluded “that God is able to raise up even from the dead” (Hebrews 11:19).
+亚伯拉罕清早起来，备上驴，带着两个仆人和以撒，也劈好了燔祭的柴，就起身往神所指示的地方去了（3 节）。经文没有记他心里怎样，只记他一件一件地做。路走了三天。到了第三日，他远远地看见那地方，对仆人说，你们和驴在此等候，我与童子往那里去拜一拜，就回到你们这里来（5 节）。他说的是“我们”回来。希伯来书 11:19 说，他以为神还能叫人从死里复活。他把柴放在以撒身上，自己手里拿着火与刀，二人同行（6 节）。路上只有一段对话。以撒说，父亲哪，火与柴都有了，但燔祭的羊羔在哪里呢？亚伯拉罕说，我儿，神必自己预备作燔祭的羊羔（7–8 节）。于是二人同行。<br>
+Abraham rose early in the morning, saddled his donkey, took two of his young men and Isaac, split the wood for the burnt offering, and went to the place of which God had told him (verse 3). The text does not record what was in his heart and only records what he did, one thing after another. The journey took three days. On the third day he saw the place far off and said to the young men: stay here with the donkey; the boy and I will go yonder, we will worship, and come back to you (verse 5). He says “we” will come back. Hebrews 11:19 says he concluded that God is able to raise up even from the dead. He laid the wood on Isaac and took in his hand the fire and the knife, and the two went together (verse 6). There is one exchange on the way. Isaac said: my father, here is the fire and the wood, but where is the lamb for a burnt offering? Abraham said: God will provide himself the lamb for a burnt offering, my son (verses 7–8). So the two went on together.
 
-## 你不可在这童子身上下手 | Don't lay your hand on the boy
+## 在山上（9–14 节） | On the mountain (verses 9–14)
 
-亚伯拉罕伸手拿刀的时候，耶和华的使者从天上呼叫他，说：“你不可在这童子身上下手。一点不可害他！”（创 22:12）。“亚伯拉罕举目观看，不料，有一只公羊，两角扣在稠密的小树中。亚伯拉罕就取了那只公羊来，献为燔祭，代替他的儿子。”（创 22:13）。他给那地方起名叫“耶和华以勒”，就是耶和华必预备的意思（创 22:14）。神亲自拦阻，也亲自预备了代替的祭物。<br>
-As Abraham took the knife, the angel of Yahweh called to him from the sky, “Don’t lay your hand on the boy or do anything to him” (Genesis 22:12). “Abraham lifted up his eyes, and looked, and saw that behind him was a ram caught in the thicket by his horns. Abraham went and took the ram, and offered him up for a burnt offering instead of his son” (Genesis 22:13). He named the place “Yahweh Will Provide” (Genesis 22:14). God himself stopped the sacrifice and himself provided a substitute.
+到了那地方，经文的节奏慢了下来。亚伯拉罕筑坛，摆好柴，捆绑以撒，放在坛的柴上，伸手拿刀（9–10 节）。就在这时，耶和华的使者从天上呼叫他，亚伯拉罕，亚伯拉罕。他说，我在这里。使者说，你不可在这童子身上下手，一点不可害他，现在我知道你是敬畏神的了，因为你没有将你的儿子，就是你独生的儿子，留下不给我（11–12 节）。亚伯拉罕举目观看，有一只公羊，两角扣在稠密的小树中，他就取了那只公羊来，献为燔祭，代替他的儿子（13 节）。“代替”是这里的关键词。他给那地方起名叫耶和华以勒，意思是耶和华必预备（14 节），正是他在路上对以撒说的话。亚伯拉罕的儿子被留下了。罗马书 8:32 说，神既不爱惜自己的儿子，为我们众人舍了。<br>
+At the place itself the narrative slows down. Abraham built the altar, laid the wood in order, bound Isaac, laid him on the altar on the wood, and stretched out his hand and took the knife (verses 9–10). At that moment Yahweh's angel called to him out of the sky: Abraham, Abraham. He said: here I am. The angel said: do not lay your hand on the boy or do anything to him, for now I know that you fear God, since you have not withheld your son, your only son, from me (verses 11–12). Abraham lifted up his eyes and saw a ram caught in the thicket by his horns, and he took the ram and offered it up for a burnt offering in the place of his son (verse 13). “In the place of” is the key phrase here. He called the name of that place “Yahweh Will Provide” (verse 14), the very thing he had said to Isaac on the way. Abraham's son was spared. Romans 8:32 says that God did not spare his own Son and delivered him up for us all.
 
-## 读者的疑问 | Readers' questions
+## 起誓的应许（15–24 节） | The promise on oath (verses 15–24)
 
-许多读者读到这里会感到不安：神怎么会叫人献上自己的孩子？解经者有不同的看法。许多人指出，周围的民族有献孩子给神明的做法，而这个故事的结局，正是神拦阻了这件事；后来的律法和先知也明确禁止这样做，神说这“并不是我所吩咐的，也不是我心所起的意”（耶 7:31）。也有人认为这个试验显出亚伯拉罕信靠的是神自己，超过信靠神所赐的礼物。也有读者承认这段经文仍然令人难以理解，并且把这份困惑带到神面前。无论怎样理解，圣经从来没有让人照着这件事去伤害孩子。如果你或你认识的孩子正在受到伤害，请马上联系当地的保护机构或报警。<br>
-Many readers feel uneasy here: how could God ask someone to offer his child? Interpreters see it in different ways. Many point out that surrounding peoples offered children to their gods, and that this story ends with God stopping exactly that; later the law and the prophets clearly forbid it, and God says it was something “which I didn’t command, nor did it come into my mind” (Jeremiah 7:31). Others see the test as showing that Abraham trusted God himself more than God's gift. Still other readers admit that the passage remains hard to understand and bring that struggle before God. However it is understood, Scripture never gives anyone license to harm a child on the basis of this story. If you or a child you know is being harmed, please contact local child protection services or the police right away.
-
-## 神不爱惜自己的儿子 | He did not spare his own Son
-
-许多基督徒在这个故事里看见耶稣的影子：亚伯拉罕“独生的儿子”，背着柴上山；神预备了代替的羊羔。新约说：“神既不爱惜自己的儿子，为我们众人舍了，岂不也把万物和他一同白白地赐给我们吗？”（罗 8:32）。以撒被换下来了，神的儿子却真的为我们献上。<br>
-Many Christians see a foreshadowing of Jesus in this story: Abraham's “only son” carrying the wood up the mountain, and God providing a lamb in his place. The New Testament says, “He who didn’t spare his own Son, but delivered him up for us all, how would he not also with him freely give us all things?” (Romans 8:32). Isaac was spared, while God's own Son was in fact given for us.
+使者第二次呼叫，传耶和华的话：我便指着自己起誓，论福，我必赐大福给你，论子孙，我必叫你的子孙多起来，如同天上的星，海边的沙，并且地上万国都必因你的后裔得福，因为你听从了我的话（16–18 节）。应许的内容与 12 章和 15 章相同，这一次加上了神的起誓。希伯来书 6:13–18 就是讲这件事。亚伯拉罕和以撒回到仆人那里，一同往别是巴去（19 节）。章末有一段拿鹤家的消息，提到彼土利生了利百加（23 节），为 24 章以撒娶妻作了预备。<br>
+The angel called a second time with Yahweh's word: I have sworn by myself that I will bless you greatly and multiply your offspring greatly like the stars of the heavens and like the sand on the seashore, and all the nations of the earth will be blessed by your offspring, because you have obeyed my voice (verses 16–18). The content of the promise is the same as in chapters 12 and 15, and this time God's oath is added. Hebrews 6:13–18 is about this event. Abraham and Isaac returned to the young men and went together to Beersheba (verse 19). The chapter closes with news of Nahor's family, mentioning that Bethuel became the father of Rebekah (verse 23), which prepares for Isaac's marriage in chapter 24.

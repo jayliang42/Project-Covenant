@@ -3,8 +3,8 @@ title:
   zh: "读创世记 2 章：园子、尘土和那人独居不好"
   en: "Reading Genesis 2: the garden, the dust, and “not good for the man to be alone”"
 summary:
-  zh: "神用尘土造人，把生气吹进他鼻孔，把他安置在伊甸园里修理看守。神说那人独居不好，就造了女人。二人成为一体，赤身露体并不羞耻。"
-  en: "God forms the man from dust, breathes life into him and sets him in Eden to tend it. Saying it is not good for him to be alone, God makes the woman. The two become one flesh, naked and unashamed."
+  zh: "神在第七日歇了工。他用尘土造人，把人安置在伊甸园修理看守，吩咐他不可吃分别善恶树的果子。那人独居不好，神造了女人，二人成为一体。"
+  en: "God rested on the seventh day. He formed man from dust, placed him in the garden of Eden to cultivate and keep it, and commanded him not to eat from the tree of the knowledge of good and evil. It was not good for the man to be alone, and God made the woman, and the two became one flesh."
 unit: read-genesis
 order: 2
 minutes: 7
@@ -31,47 +31,55 @@ study:
 hard:
   q: { zh: "创世记 1 章和 2 章的创造次序看起来不一样，这是两个互相矛盾的记载吗？", en: "The order of creation in Genesis 1 and 2 looks different. Are these two conflicting accounts?" }
   a: { zh: "1 章按六日排列，人最后被造；2 章先讲人，然后讲园子、动物和女人。读者有几种看法。许多解经家认为 2 章聚焦在第六日，并不重述整个创造次序，从人的角度讲人和神、和园子、和彼此的关系，所以次序按主题安排。也有学者认为两章原是不同来源的记载，编者把它们并排放在一起，让读者从两个角度看创造：1 章看神的大能和秩序，2 章看神的亲近和关怀。犹太和基督教的传统大多把两章当作互相补充来读。无论采取哪种看法，两章共同说明：世界和人都是神所造，人有特别的位置，也有特别的责任。", en: "Chapter 1 is arranged in six days with humans made last; chapter 2 tells of the man first, then the garden, the animals and the woman. Readers take several views. Many interpreters think chapter 2 focuses on the sixth day instead of retelling the whole sequence, describing from the human angle how people relate to God, the garden and one another, so its order is thematic. Some scholars think the two chapters come from different sources placed side by side by an editor, letting readers see creation from two angles: chapter 1 shows God's power and order, chapter 2 his closeness and care. Jewish and Christian tradition has mostly read the two as complementary. On any of these views, both chapters teach that the world and humanity are God's creation, and that people have a special place and a special responsibility." }
-reflect:
-  - { zh: "神亲手造人、亲自吹气。想一想：你的生命是神亲手所做的，这对今天的你意味着什么？", en: "God formed the man by hand and breathed into him himself. What does it mean for you today that your life is God's handiwork?" }
-  - { zh: "“那人独居不好。”你身边有没有一个孤单的人，是你可以去关心的？", en: "“It is not good for the man to be alone.” Is there a lonely person near you whom you could care for?" }
 check:
-  - q: { zh: "神用什么造人？", en: "What did God use to form the man?" }
+  - q: { zh: "神用什么造人（7 节）？", en: "From what did God form man (verse 7)?" }
     options:
       - { zh: "地上的尘土", en: "The dust of the ground" }
-      - { zh: "海里的水", en: "Water from the sea" }
-      - { zh: "园子里的树枝", en: "Branches from the garden" }
+      - { zh: "伊甸的河水", en: "The river of Eden" }
+      - { zh: "园中的树木", en: "The trees of the garden" }
     answer: 0
-    explain: { zh: "见创世记 2:7。神又将生气吹在他鼻孔里，他就成了有灵的活人。", en: "See Genesis 2:7. God also breathed the breath of life into his nostrils, and he became a living soul." }
-  - q: { zh: "神把人安置在伊甸园，要他做什么？", en: "What did God put the man in Eden to do?" }
+    explain: { zh: "耶和华神用地上的尘土造人，将生气吹在他鼻孔里，他就成了有灵的活人。", en: "Yahweh God formed man from the dust of the ground and breathed into his nostrils the breath of life, and man became a living soul." }
+  - q: { zh: "神把人安置在伊甸园里做什么（15 节）？", en: "What did God put the man in the garden to do (verse 15)?" }
     options:
-      - { zh: "修理、看守园子", en: "Cultivate and keep it" }
-      - { zh: "只是休息，什么也不做", en: "Simply rest and do nothing" }
-      - { zh: "建一座城", en: "Build a city" }
+      - { zh: "修理，看守", en: "Cultivate and keep it" }
+      - { zh: "歇了一切的工", en: "Rest from all work" }
+      - { zh: "砍去各样的树", en: "Cut down the trees" }
     answer: 0
-    explain: { zh: "见创世记 2:15。工作在人犯罪以前就是人生命的一部分；第一座城是该隐建的（4:17）。", en: "See Genesis 2:15. Work was part of human life before sin; the first city was built by Cain (4:17)." }
-  - q: { zh: "神为什么造女人？", en: "Why did God make the woman?" }
+    explain: { zh: "耶和华神将那人安置在伊甸园，使他修理，看守。工作在人犯罪以前就有了。", en: "Yahweh God put the man into the garden of Eden to cultivate and keep it. Work existed before the fall." }
+  - type: order
+    q: { zh: "把 18–25 节的事按先后排好。", en: "Put the events of verses 18–25 in order." }
+    items:
+      - { zh: "神说那人独居不好", en: "God says it is not good for the man to be alone" }
+      - { zh: "那人给走兽飞鸟起名", en: "The man names the animals and birds" }
+      - { zh: "神使那人沉睡，取下肋骨", en: "God puts the man to sleep and takes a rib" }
+      - { zh: "神领女人到那人跟前", en: "God brings the woman to the man" }
+      - { zh: "那人说这是我骨中的骨", en: "The man says: bone of my bones" }
+    explain: { zh: "独居不好在第 18 节，起名在 19–20 节，沉睡取肋骨在第 21 节，领到跟前在第 22 节，那人的话在第 23 节。", en: "Not good to be alone is in verse 18, the naming in 19–20, the sleep and the rib in 21, the bringing in 22, and the man's words in 23." }
+  - q: { zh: "第 24 节从造女人的事引出什么？", en: "What does verse 24 draw from the making of the woman?" }
     options:
-      - { zh: "神说那人独居不好，要为他造一个配偶帮助他", en: "God said it was not good for the man to be alone and made a helper comparable to him" }
-      - { zh: "因为动物不够多", en: "Because there were not enough animals" }
-      - { zh: "因为那人吃了禁果", en: "Because the man had eaten the forbidden fruit" }
+      - { zh: "人要离开父母，与妻子连合成为一体", en: "A man leaves his parents and joins his wife as one flesh" }
+      - { zh: "人要一生留在父母家里，不可离开", en: "A man stays in his parents' house for life" }
+      - { zh: "人要给一切的走兽飞鸟重新起名", en: "A man gives the animals and birds new names" }
     answer: 0
-    explain: { zh: "见创世记 2:18。那人给所有动物起了名，却没有遇见配偶帮助他（2:20）。吃禁果是 3 章的事。", en: "See Genesis 2:18. The man named every animal but found no helper comparable to him (2:20). The forbidden fruit comes in chapter 3." }
+    explain: { zh: "因此，人要离开父母，与妻子连合，二人成为一体。耶稣在马太福音 19 章引了这句话。", en: "Therefore a man will leave his father and his mother and will join with his wife, and they will be one flesh. Jesus cites this in Matthew 19." }
 ---
 
-## 尘土和气息 | Dust and breath
+## 第七日（1–3 节） | The seventh day (verses 1–3)
 
-“耶和华神用地上的尘土造人，将生气吹在他鼻孔里，他就成了有灵的活人，名叫亚当。”（创 2:7）。“亚当”在希伯来文里和“地”（adamah）的发音相近。人从地里来，这提醒人的有限和脆弱。可是神没有像造别的活物那样只说一句话，他亲自吹气。人是尘土，也带着神的气息。<br>
-“Yahweh God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.” (Genesis 2:7). In Hebrew, “adam” (man) sounds like “adamah” (ground). Coming from the ground reminds us how limited and fragile we are. Yet with the man God did more than speak, as he had for other creatures; he breathed into him himself. We are dust, and we carry God's breath.
+这三节是 1 章创造记述的结尾。天地万物都造齐了，神在第七日歇了他一切的工（1–2 节）。神歇工是因为工完成了，以赛亚书 40:28 说他并不疲乏。神赐福给第七日，定为圣日（3 节）。前六日神赐福给活物和人，这一日他赐福给一段时间。后来十诫里的安息日就以此为根据（出埃及记 20:11）。<br>
+These three verses conclude the creation account of chapter 1. The heavens and the earth were finished, and on the seventh day God rested from all his work (verses 1–2). God rested because the work was complete; Isaiah 40:28 says he does not grow weary. God blessed the seventh day and made it holy (verse 3). On the first six days God blessed living creatures and mankind, and on this day he blesses a span of time. The Sabbath of the Ten Commandments is later grounded on this (Exodus 20:11).
 
-## 园子和工作 | The garden and work
+## 尘土和生气（4–7 节） | Dust and the breath of life (verses 4–7)
 
-神在东方的伊甸立了一个园子，有悦人眼目、好作食物的树，园子当中有生命树和分别善恶的树（创 2:8-9）。“耶和华神将那人安置在伊甸园，使他修理，看守。”（创 2:15）。工作不是罪的结果，在一切还“甚好”的时候，人已经有了工作。神给人丰富的自由：“园中各样树上的果子，你可以随意吃”（创 2:16），只有一棵树不可吃。这条界线提醒人：他是受造的，生命和是非的标准在神那里。<br>
-God planted a garden eastward in Eden, with trees pleasant to see and good for food, and in the middle the tree of life and the tree of the knowledge of good and evil (Genesis 2:8-9). “Yahweh God took the man, and put him into the garden of Eden to cultivate and keep it.” (Genesis 2:15). Work is not a result of sin; while everything was still “very good,” the man already had work. God gave generous freedom: “You may freely eat of every tree of the garden” (Genesis 2:16), with only one tree forbidden. That limit reminded the man that he was a creature, and that life and the measure of good and evil belong to God.
+从第 4 节起，记述换了一个角度，并且开始用“耶和华神”这个称呼。1 章和 2 章的关系，本课的“难点”有说明。这里的焦点是人。耶和华神用地上的尘土造人，将生气吹在他鼻孔里，他就成了有灵的活人（7 节）。人有两面。他出于尘土，与地相连，3:19 说他要归于尘土。他的气息是神亲自吹进去的。这一节用的图画很近，像匠人用手塑造，又俯身吹气。1 章说神说有就有，这里说他亲手造人。<br>
+From verse 4 the account takes a different angle and begins to use the name “Yahweh God.” The hard spot in this lesson explains how chapters 1 and 2 relate. The focus here is man. Yahweh God formed man from the dust of the ground and breathed into his nostrils the breath of life, and man became a living soul (verse 7). Man has two sides. He comes from dust and is tied to the ground, and 3:19 says he will return to dust. His breath was breathed into him by God himself. The picture in this verse is a close one, like a craftsman shaping with his hands and then bending down to breathe. Chapter 1 says God spoke and it was so, and here he forms man by hand.
 
-## 不好的一件事 | The one thing not good
+## 园子和吩咐（8–17 节） | The garden and the command (verses 8–17)
 
-“耶和华神说：‘那人独居不好，我要为他造一个配偶帮助他。’”（创 2:18）。这时罪还没有进来，可是人一个人还不完整。那人给所有动物起了名，“只是那人没有遇见配偶帮助他”（创 2:20）。神使他沉睡，用他的肋骨造了女人，领到他面前。那人说：“这是我骨中的骨，肉中的肉”（创 2:23）。<br>
-“Yahweh God said, ‘It is not good for the man to be alone. I will make him a helper comparable to him.’” (Genesis 2:18). Sin had not yet entered, yet a person alone was incomplete. The man named all the animals, “but for man there was not found a helper comparable to him” (Genesis 2:20). God put him into a deep sleep, made the woman from his rib and brought her to him. The man said, “This is now bone of my bones, and flesh of my flesh.” (Genesis 2:23).
+耶和华神在东方的伊甸立了一个园子，把所造的人安置在那里（8 节）。园里各样的树悦人的眼目，果子好作食物，园子当中又有生命树和分别善恶的树（9 节）。有河从伊甸流出来滋润园子，分为四道（10–14 节）。神为人预备的地方是丰足的。人在园里有事要做，神使他修理、看守（15 节）。工作在人犯罪以前就有了，是神起初的安排。然后是圣经里神对人的头一个吩咐，先是宽大的许可，后是一条禁令：园中各样树上的果子，你可以随意吃，只是分别善恶树上的果子，你不可吃，因为你吃的日子必定死（16–17 节）。可以吃的是“各样”，不可吃的只有一棵。这条禁令叫人知道自己是受造的，善恶由神来定。<br>
+Yahweh God planted a garden eastward, in Eden, and there he put the man whom he had formed (verse 8). The trees of the garden were pleasant to the sight and good for food, and in the middle of the garden were the tree of life and the tree of the knowledge of good and evil (verse 9). A river went out of Eden to water the garden and parted into four (verses 10–14). The place God prepared for man was abundant. Man had work to do there; God put him in the garden to cultivate and keep it (verse 15). Work existed before the fall and was part of God's original arrangement. Then comes God's first command to man in the Bible, a wide permission followed by one prohibition: you may freely eat of every tree of the garden, and of the tree of the knowledge of good and evil you shall not eat, for in the day that you eat of it you will surely die (verses 16–17). What may be eaten is “every” tree, and what may not is one. This prohibition teaches man that he is a creature and that good and evil are defined by God.
 
-“帮助”这个词在旧约里多次用来指神自己帮助他的百姓，所以它不表示地位低。女人和男人同样照着神的形像被造（创 1:27），彼此相配。“因此，人要离开父母，与妻子连合，二人成为一体。”（创 2:24）。耶稣讲婚姻时引用了这句话（太 19:5）。这一章结束时说：“当时夫妻二人赤身露体，并不羞耻。”（创 2:25）。下一章，这份毫无遮掩的信任就要破碎了。<br>
-The word “helper” is used many times in the Old Testament of God himself helping his people, so it does not imply lower rank. Woman and man are alike made in God's image (Genesis 1:27), suited to each other. “Therefore a man will leave his father and his mother, and will join with his wife, and they will be one flesh.” (Genesis 2:24). Jesus quoted this when he spoke about marriage (Matthew 19:5). The chapter closes: “The man and his wife were both naked, and they were not ashamed.” (Genesis 2:25). In the next chapter that unguarded trust will break.
+## 那人独居不好（18–25 节） | Not good for the man to be alone (verses 18–25)
+
+1 章一再说“神看着是好的”。这里头一次出现“不好”：那人独居不好，我要为他造一个配偶帮助他（18 节）。神先把各样走兽飞鸟带到那人面前，那人给它们都起了名，只是没有遇见配偶帮助他（19–20 节）。经过这件事，那人自己也看出了缺乏。耶和华神使他沉睡，取下他的一条肋骨，造成一个女人，领她到那人跟前（21–22 节）。那人说，这是我骨中的骨，肉中的肉（23 节）。这是圣经里人说的头一句话，是一句欢喜的话。女人与他同出一体，与那些走兽飞鸟都不同。第 24 节从这件事引出婚姻：人要离开父母，与妻子连合，二人成为一体。耶稣在马太福音 19:4–6 引这句话讲婚姻不可分开。最后一节说，夫妻二人赤身露体，并不羞耻（25 节）。他们之间没有要遮掩的。下一章这光景就改变了。<br>
+Chapter 1 says again and again that “God saw that it was good.” Here “not good” appears for the first time: it is not good for the man to be alone; I will make him a helper comparable to him (verse 18). God first brought every animal of the field and bird of the sky to the man, and the man gave names to them all, and for the man no comparable helper was found (verses 19–20). Through this the man himself came to see the lack. Yahweh God caused a deep sleep to fall on him, took one of his ribs, made a woman and brought her to the man (verses 21–22). The man said: this is now bone of my bones and flesh of my flesh (verse 23). These are the first recorded human words in the Bible, and they are words of delight. The woman is of one substance with him, unlike all the animals and birds. Verse 24 draws marriage from this event: a man will leave his father and his mother and will join with his wife, and they will be one flesh. Jesus cites this sentence in Matthew 19:4–6 to teach that marriage is not to be broken apart. The last verse says the man and his wife were both naked and were not ashamed (verse 25). There was nothing between them to hide. In the next chapter this condition changes.
