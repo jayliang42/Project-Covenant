@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "罗马书 12:19 说，亲爱的弟兄，不要自己伸冤，宁可让步，听凭主怒，因为经上记着：主说，伸冤在我，我必报应。咒诅诗把愤怒交给神，没有自己动手报复。", en: "Romans 12:19: leave room for God's wrath instead of avenging yourselves, for it is written, vengeance is mine, I will repay, says the Lord. The imprecatory psalms hand anger to God instead of taking revenge." }
 sources:
+  - label: { zh: "Felix Just，“《时辰祈祷》省略的诗篇”（Catholic Resources）", en: "Felix Just, “Psalter Omissions in the Liturgy of the Hours” (Catholic Resources)" }
+    url: "https://1981.catholic-resources.org/LoH/Psalter-Omissions.html"
+    kind: reference
+    supports: { zh: "诗篇 58、83、109 篇整篇省略，另有一些诗篇省略了部分经节", en: "Psalms 58, 83 and 109 are omitted entirely, and verses are omitted from other psalms" }
   - label: { zh: "咒诅诗（维基百科）", en: "Imprecatory Psalms (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Imprecatory_Psalms"
 ---

@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "出埃及记 23:12 说，第七日要安息，“使牛、驴可以歇息，并使你婢女的儿子和寄居的都可以舒畅”。安息日照顾的是最容易被忽略的劳动者和动物。", en: "Exodus 23:12: rest on the seventh day, so that your ox and donkey may have rest, and the son of your servant woman and the foreigner may be refreshed. The Sabbath protected the most easily overlooked workers and animals." }
 sources:
+  - label: { zh: "Lynn White Jr.，“我们生态危机的历史根源”，《科学》1967", en: "Lynn White Jr., “The Historical Roots of Our Ecologic Crisis,” Science, 1967" }
+    url: "https://biology.kenyon.edu/courses/ENVS%20112/Assignments/White,%20Lynn.pdf"
+    kind: primary
+    supports: { zh: "原是 1966 年 12 月 26 日的演讲；文中说基督教“负有很大的罪责”", en: "Delivered as a lecture on 26 December 1966; it says Christianity “bears a huge burden of guilt”" }
   - label: { zh: "基督教对环境保护的看法（维基百科）", en: "Christian views on environmentalism (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Christian_views_on_environmentalism"
 ---

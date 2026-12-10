@@ -12,6 +12,10 @@ status: published
 review: checked
 art: voices-together
 sources:
+  - label: { zh: "《威斯敏斯特信条》第 21 章", en: "Westminster Confession of Faith, chapter 21" }
+    url: "https://bpc.org/wcf-ch-21"
+    kind: primary
+    supports: { zh: "21.1：敬拜真神可蒙悦纳的方式由神自己设立，不可用圣经没有规定的方式", en: "21.1: the acceptable way of worshipping God is instituted by himself, and not in any way not prescribed in Scripture" }
   - label: { zh: "礼仪（大英百科全书）", en: "Liturgy (Britannica)" }
     url: "https://britannica.com/topic/liturgy"
   - label: { zh: "公祷书（大英百科全书）", en: "Book of Common Prayer (Britannica)" }

@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "例如使徒行传 1:26 摇签选马提亚，箴言 16:33 说“定事由耶和华”。", en: "For example, Acts 1:26 casting lots for Matthias, and Proverbs 16:33 says its decision is from the Lord." }
 sources:
+  - label: { zh: "《天主教教理》第 2413 条（梵蒂冈）", en: "Catechism of the Catholic Church, 2413 (Vatican)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P8B.HTM"
+    kind: primary
+    supports: { zh: "赌博和打赌本身并不违反公义，但不可让人失去养活自己和别人所需的", en: "Games of chance and wagers are not in themselves contrary to justice, but become wrong when they deprive someone of what is needed" }
   - label: { zh: "基督教对赌博的看法（维基百科）", en: "Christian views on gambling (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Christian_views_on_gambling"
 ---

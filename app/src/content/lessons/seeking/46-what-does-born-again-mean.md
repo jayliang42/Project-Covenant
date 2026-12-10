@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "耶稣说：风随着意思吹，你听见风的响声，却不晓得从哪里来，往哪里去；凡从圣灵生的，也是如此（约 3:8）。圣灵的工作看不见，却能看见果效。", en: "Jesus said the wind blows where it wishes; you hear it but do not know where it comes from or goes; so is everyone born of the Spirit (John 3:8). The Spirit's work is unseen, but its effects are visible." }
 sources:
+  - label: { zh: "约翰·卫斯理第 45 篇讲道“新生”（CCEL）", en: "John Wesley, Sermon 45, “The New Birth” (CCEL)" }
+    url: "https://ccel.org/ccel/wesley/sermons.v.xlv.html"
+    kind: primary
+    supports: { zh: "洗礼和新生不是同一件事；新生是成圣的门，人重生时成圣就开始", en: "Baptism is not the new birth; the new birth is the gate of sanctification, which begins when we are born again" }
   - label: { zh: "重生（维基百科）", en: "Born again (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Born_again"
 ---

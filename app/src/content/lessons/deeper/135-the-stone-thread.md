@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "见哥林多前书 10:4：“那磐石就是基督。”", en: "See 1 Corinthians 10:4: “the rock was Christ.”" }
 sources:
+  - label: { zh: "《论教皇的权力与首位》（协同书，Concordia Publishing House）", en: "Treatise on the Power and Primacy of the Pope (Book of Concord, Concordia Publishing House)" }
+    url: "https://bookofconcord.cph.org/en/power-and-primacy-of-the-pope"
+    kind: primary
+    supports: { zh: "第 25 段：教会建立在彼得所作认信的职事上，不建立在人的权柄上", en: "Paragraph 25: the church is built on the ministry of the confession Peter made, not on the authority of a man" }
   - label: { zh: "彼得的认信（维基百科）", en: "Confession of Peter (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Confession_of_Peter"
 ---

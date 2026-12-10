@@ -50,6 +50,14 @@ further:
     path: Christian_Traditions/01_How_to_Name_the_Groups.md
     why: { zh: "介绍不同基督教传统在教会治理和礼仪上的异同，以及它们共同承认的大公信仰。", en: "Explains how Christian traditions differ on church government and sacramental practice, and the creedal faith they share." }
 sources:
+  - label: { zh: "《协同信条》详述篇第七条：圣餐（英译，Book of Concord）", en: "Formula of Concord, Solid Declaration VII: The Holy Supper (English translation, Book of Concord)" }
+    url: "https://bookofconcord.org/solid-declaration/the-holy-supper/"
+    kind: primary
+    supports: { zh: "第 35、38 段：“在饼里、在饼下、与饼同在”的说法", en: "Paragraphs 35 and 38: the phrases “in the bread, under the bread, with the bread”" }
+  - label: { zh: "天特会议第 13 次会议（英译，Hanover Historical Texts）", en: "Council of Trent, Session 13 (English translation, Hanover Historical Texts)" }
+    url: "https://history.hanover.edu/texts/trent/CT13.html"
+    kind: primary
+    supports: { zh: "第 4 章：饼的全部本质变成基督身体的本质，称为“变质”", en: "Chapter 4: the whole substance of the bread is converted into the substance of Christ's body, called transubstantiation" }
   - label: { zh: "圣餐神学（维基百科）", en: "Eucharistic theology (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Eucharistic_theology"
 ---
