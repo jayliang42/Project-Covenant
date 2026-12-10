@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "朋友出于爱心说的逆耳之言，比仇敌的奉承更可贵。", en: "A friend's hard words spoken in love are worth more than an enemy's flattery." }
 sources:
+  - label: { zh: "C. S. Lewis《四种爱》（1960，Internet Archive）", en: "C. S. Lewis, The Four Loves (1960, Internet Archive)" }
+    url: "https://ia800801.us.archive.org/3/items/fourloves01lewi/fourloves01lewi_hocr.html"
+    kind: primary
+    supports: { zh: "第 4 章开头：古人看友谊是人生的冠冕、品格的学校，现代世界却忽视它", en: "Chapter 4 opens: to the ancients friendship was the crown of life and the school of virtue; the modern world ignores it" }
   - label: { zh: "四种爱（维基百科）", en: "The Four Loves (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/The_Four_Loves"
 ---

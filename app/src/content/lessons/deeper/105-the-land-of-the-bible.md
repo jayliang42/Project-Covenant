@@ -41,6 +41,10 @@ check:
     answer: 1
     explain: { zh: "见申命记 11:11-14。秋雨在秋天开始耕种的时候下，春雨在收成以前下。", en: "See Deuteronomy 11:11-14. The early rain came in autumn when ploughing began, and the latter rain came before harvest." }
 sources:
+  - label: { zh: "“耶利哥”资料（ESV Global Study Bible）", en: "“Fact: Jericho” (ESV Global Study Bible)" }
+    url: "https://www.esv.org/resources/esv-global-study-bible/facts-joshua-5"
+    kind: reference
+    supports: { zh: "耶利哥是世界上最古老、海拔最低的城市之一，约在海平面以下 229 米", en: "Jericho is one of the oldest and lowest cities in the world, about 229 metres below sea level" }
   - label: { zh: "死海（维基百科）", en: "Dead Sea (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Dead_Sea"
   - label: { zh: "加利利海（维基百科）", en: "Sea of Galilee (Wikipedia)" }
@@ -79,8 +83,8 @@ Travelling east from the Mediterranean, the land falls roughly into four strips:
 
 ## “上”耶路撒冷，“下”耶利哥 | “Up” to Jerusalem, “down” to Jericho
 
-耶利哥在约旦河谷，海拔大约是负 258 米，被认为是世界上海拔最低的城市；它也是世界上最古老的城市之一。耶路撒冷在山上，两地高度相差一千米左右。所以好撒马利亚人比喻里的人是“从耶路撒冷下耶利哥去”（路 10:30），这条下坡路又荒凉又危险。<br>
-Jericho lies in the Jordan valley about 258 metres below sea level and is described as the lowest city in the world; it is also one of the oldest. Jerusalem stands in the hills, so the two differ in height by about a thousand metres. That is why the man in the parable of the good Samaritan was “going down from Jerusalem to Jericho” (Luke 10:30), a desolate and dangerous descent.
+耶利哥在约旦河谷，在海平面以下二百多米（各处给的数字从约 230 米到约 260 米不等），被认为是世界上海拔最低的城市之一；它也是世界上最古老的城市之一。耶路撒冷在山上，两地高度相差一千米左右。所以好撒马利亚人比喻里的人是“从耶路撒冷下耶利哥去”（路 10:30），这条下坡路又荒凉又危险。<br>
+Jericho lies in the Jordan valley more than two hundred metres below sea level (sources give figures from about 230 to about 260 metres) and is described as one of the lowest cities in the world; it is also one of the oldest. Jerusalem stands in the hills, so the two differ in height by about a thousand metres. That is why the man in the parable of the good Samaritan was “going down from Jerusalem to Jericho” (Luke 10:30), a desolate and dangerous descent.
 
 不论从哪个方向来，到耶路撒冷都是“上去”。上耶路撒冷守节的人唱的诗，就叫“上行之诗”（诗 120–134 篇）。“耶路撒冷被建造，如同连络整齐的一座城。众支派……上那里去”（诗 122:3-4）。<br>
 From any direction, travelling to Jerusalem meant going “up.” The psalms sung by pilgrims going up to the feasts are called the “Songs of Ascents” (Psalms 120–134). “Jerusalem, that is built as a city that is compact together, where the tribes go up” (Psalm 122:3-4).
