@@ -309,4 +309,3 @@ def write_baseline(found: dict[str, set[str]]) -> None:
         "lessons": {rule: sorted(ids) for rule, ids in sorted(found.items()) if ids},
     }
     BASELINE_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-
