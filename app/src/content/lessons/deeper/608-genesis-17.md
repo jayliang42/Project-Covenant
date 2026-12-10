@@ -53,13 +53,15 @@ check:
       - { zh: "大马士革人以利以谢", en: "Eliezer of Damascus" }
     answer: 0
     explain: { zh: "你妻子撒拉要给你生一个儿子，你要给他起名叫以撒，我要与他坚定所立的约。以实玛利也蒙赐福。", en: "Sarah your wife will bear you a son; you shall call his name Isaac, and I will establish my covenant with him. Ishmael is blessed as well." }
-  - q: { zh: "亚伯拉罕什么时候照神的吩咐行了割礼（23 节）？", en: "When did Abraham carry out the circumcision God commanded (verse 23)?" }
-    options:
-      - { zh: "正当那日", en: "That same day" }
-      - { zh: "十三年后", en: "Thirteen years later" }
-      - { zh: "以撒生后", en: "After Isaac was born" }
-    answer: 0
-    explain: { zh: "正当那日，亚伯拉罕遵着神的命，给他的儿子以实玛利和家里的一切男子都行了割礼。", en: "In the same day Abraham, as God had said to him, circumcised Ishmael his son and every male of his household." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "耶和华向九十九岁的亚伯兰显现", en: "Yahweh appears to Abram at ninety-nine" }
+      - { zh: "神给亚伯兰改名叫亚伯拉罕", en: "God renames Abram as Abraham" }
+      - { zh: "神吩咐所有的男子都要受割礼", en: "God commands that every male be circumcised" }
+      - { zh: "神给撒莱改名叫撒拉", en: "God renames Sarai as Sarah" }
+      - { zh: "亚伯拉罕当日给家中男子行割礼", en: "Abraham circumcises the men of his house that day" }
+    explain: { zh: "显现在第 1 节，亚伯拉罕改名在第 5 节，割礼的约在第 10 节，撒拉改名在第 15 节，行割礼在第 23 节。", en: "The appearing is in verse 1, Abraham’s new name in verse 5, the covenant of circumcision in verse 10, Sarah’s new name in verse 15, and the circumcision in verse 23." }
 ---
 
 ## 全能的神，新的名字（1–8 节） | God Almighty and a new name (verses 1–8)

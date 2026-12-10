@@ -53,13 +53,15 @@ check:
       - { zh: "进宫见王，求王收回这条禁令", en: "Goes to the king to ask that the decree be withdrawn" }
     answer: 0
     explain: { zh: "他一日三次，双膝跪在他神面前，祷告感谢，与素常一样。他没有开始新事，也没有停下来。", en: "He kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before. He began nothing new and stopped nothing." }
-  - q: { zh: "但以理在坑里为什么没有受伤（22 节）？", en: "Why was Daniel unharmed in the den (verse 22)?" }
-    options:
-      - { zh: "神差遣使者封住狮子的口", en: "God sent his angel and shut the lions' mouths" }
-      - { zh: "狮子已经吃饱不再饥饿", en: "The lions had eaten and were not hungry" }
-      - { zh: "王暗中派人把狮子牵走", en: "The king secretly had the lions led away" }
-    answer: 0
-    explain: { zh: "我的神差遣使者，封住狮子的口，叫狮子不伤我；因我在神面前无辜。", en: "My God has sent his angel, and has shut the lions' mouths, and they have not hurt me; because innocence was found in me before him." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "总长和总督求王立一条禁令", en: "The officials ask the king to sign a decree" }
+      - { zh: "但以理照常一日三次祷告", en: "Daniel prays three times a day as before" }
+      - { zh: "但以理被扔在狮子坑中", en: "Daniel is cast into the den of lions" }
+      - { zh: "次日黎明，王急忙往狮子坑去", en: "At dawn the king hurries to the den" }
+      - { zh: "但以理从坑里被系上来，毫无伤损", en: "Daniel is taken up from the den unharmed" }
+    explain: { zh: "禁令在第 7–9 节，祷告在第 10 节，扔进狮子坑在第 16 节，王去坑边在第 19 节，被系上来在第 23 节。", en: "The decree is in verses 7–9, the prayer in verse 10, the den in verse 16, the king at the den in verse 19, and Daniel taken up in verse 23." }
   - q: { zh: "把人物和他在这一章所做的事配起来。", en: "Match each party with what they do in this chapter." }
     type: match
     pairs:

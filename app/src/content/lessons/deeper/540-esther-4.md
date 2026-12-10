@@ -58,13 +58,15 @@ check:
       - { zh: "这位分与本族的人无关", en: "It has nothing to do with her people" }
     answer: 0
     explain: { zh: "焉知你得了王后的位分，不是为现今的机会吗？", en: "Who knows if you have not come to the kingdom for such a time as this?" }
-  - q: { zh: "以斯帖决定进去见王以前，要众人做什么（16 节）？", en: "Before going in to the king, what did Esther ask everyone to do (verse 16)?" }
-    options:
-      - { zh: "为她禁食三昼三夜", en: "Fast for her three days, night and day" }
-      - { zh: "预备兵器攻打哈曼", en: "Prepare weapons to attack Haman" }
-      - { zh: "连夜逃出书珊城去", en: "Flee Susa that very night" }
-    answer: 0
-    explain: { zh: "你当去招聚书珊城所有的犹大人，为我禁食三昼三夜，不吃不喝；我和我的宫女也要这样禁食。然后我违例进去见王，我若死就死吧！", en: "Go, gather together all the Jews who are present in Susa, and fast for me three days, night or day; I and my maidens will also fast. Then I will go in to the king, which is against the law; and if I perish, I perish." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "末底改撕裂衣服，穿麻衣，痛哭哀号", en: "Mordecai tears his clothes, puts on sackcloth and wails" }
+      - { zh: "以斯帖打发哈他革去见末底改", en: "Esther sends Hathach to Mordecai" }
+      - { zh: "末底改嘱咐她进去见王，为本族求", en: "Mordecai urges her to go to the king and plead for her people" }
+      - { zh: "以斯帖说未蒙召擅入内院的必被治死", en: "Esther says whoever enters uncalled is put to death" }
+      - { zh: "以斯帖要犹大人为她禁食三昼三夜", en: "Esther asks the Jews to fast for her three days" }
+    explain: { zh: "末底改哀哭在第 1 节，哈他革在第 5 节，末底改的嘱咐在第 8 节，以斯帖的顾虑在第 11 节，禁食的请求在第 16 节。", en: "Mordecai’s mourning is in verse 1, Hathach in verse 5, Mordecai’s charge in verse 8, Esther’s concern in verse 11, and her request for a fast in verse 16." }
 ---
 
 ## 披麻蒙灰（1–3 节） | Sackcloth and ashes (verses 1–3)

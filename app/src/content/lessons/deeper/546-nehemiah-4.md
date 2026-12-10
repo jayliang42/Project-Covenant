@@ -58,13 +58,15 @@ check:
       - { zh: "仇敌人数并不多", en: "That the enemy is few in number" }
     answer: 0
     explain: { zh: "不要怕他们！当记念主是大而可畏的。你们要为弟兄、儿女、妻子、家产争战。", en: "Do not be afraid of them! Remember the Lord, who is great and awesome, and fight for your brothers, your sons, your daughters, your wives and your houses." }
-  - q: { zh: "扛抬材料的人怎样做工（17 节）？", en: "How did those who carried loads do their work (verse 17)?" }
-    options:
-      - { zh: "一手做工，一手拿兵器", en: "One hand on the work, one holding a weapon" }
-      - { zh: "白天歇息，夜间才做工", en: "Resting by day and working only at night" }
-      - { zh: "放下兵器，专心抬材料", en: "Laying weapons down to carry materials" }
-    answer: 0
-    explain: { zh: "修造城墙的，扛抬材料的，都一手做工一手拿兵器。", en: "Those who built the wall and those who carried loads worked with one hand and held a weapon with the other." }
+  - type: order
+    q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
+    items:
+      - { zh: "参巴拉听见修造城墙，就发怒嗤笑", en: "Sanballat hears of the wall, is angry and mocks" }
+      - { zh: "城墙连络，高至一半", en: "The wall is joined together to half its height" }
+      - { zh: "仇敌同谋，要来攻击耶路撒冷", en: "The enemies conspire to come and fight against Jerusalem" }
+      - { zh: "他们祷告神，又派人昼夜看守", en: "They pray to God and set a watch day and night" }
+      - { zh: "一半人做工，一半人拿兵器", en: "Half do the work and half hold the weapons" }
+    explain: { zh: "嗤笑在第 1 节，城墙高至一半在第 6 节，仇敌同谋在第 8 节，祷告和看守在第 9 节，一半做工一半拿兵器在第 16 节。", en: "The mocking is in verse 1, the wall at half height in verse 6, the conspiracy in verse 8, prayer and the watch in verse 9, and the split between work and weapons in verse 16." }
 ---
 
 ## 嗤笑（1–6 节） | Mockery (verses 1–6)
