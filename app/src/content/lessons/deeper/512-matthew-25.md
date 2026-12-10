@@ -3,8 +3,8 @@ title:
   zh: "读马太福音 25 章：警醒、忠心，做在最小的一个身上"
   en: "Reading Matthew 25: watchful, faithful, done to the least of these"
 summary:
-  zh: "耶稣讲了三个关于他再来的比喻：十个童女，五个聪明的预备了油，五个愚拙的没有；按才干受银子的仆人，两个去做生意赚了，一个把银子埋在地里；人子在荣耀里审判万民，把人分开像牧人分开绵羊山羊，说：“这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了。”"
-  en: "Jesus tells three parables about his return: ten virgins, five wise who brought oil and five foolish who did not; servants entrusted with talents, two who traded and gained and one who buried his in the ground; and the Son of Man judging the nations, separating them as a shepherd separates sheep from goats, saying, “Inasmuch as you did it to one of the least of these my brothers, you did it to me.”"
+  zh: "耶稣讲了三段关于他再来的话：十个童女要预备好，领银子的仆人要忠心，人子审判万民时要看人怎样待他弟兄中最小的。"
+  en: "Jesus speaks three times about his coming: the ten virgins must be ready, the servants given money must be faithful, and when the Son of Man judges the nations he will look at how people treated the least of his brothers."
 unit: read-matthew-mark
 order: 8
 minutes: 7
@@ -36,54 +36,48 @@ study:
 hard:
   q: { zh: "绵羊和山羊的比喻是说人凭着帮助穷人就能得救吗？", en: "Does the sheep and goats parable mean people are saved by helping the poor?" }
   a: { zh: "各传统都同意，圣经整体教导人因恩典、借着信得救。这个比喻显明的是，真实的信心会在对最小者的爱里表现出来；而且绵羊们并不知道自己做了什么（37–39 节），他们不是为了得救去行善。“最小的弟兄”指谁，有不同理解：有的认为指一切贫穷受苦的人，有的认为特指受苦的门徒和传道人（参太 10:40-42）。两种理解都提醒：怎样对待软弱的人，就是怎样对待基督。", en: "All traditions agree that Scripture as a whole teaches salvation by grace through faith. The parable shows that real faith shows itself in love for the least; and the sheep did not know what they had done (verses 37–39), so they were not doing good to earn salvation. Who “the least of these my brothers” are is understood differently: some think of all who are poor and suffering, others specifically of suffering disciples and messengers (compare Matthew 10:40-42). Both readings remind us that how we treat the weak is how we treat Christ." }
-reflect:
-  - { zh: "神交给你的“银子”是什么？时间、能力、机会、关系？你怎样在不多的事上忠心？", en: "What “talents” has God entrusted to you: time, abilities, opportunities, relationships? How can you be faithful in small things?" }
-  - { zh: "饥饿的、作客旅的、生病的、坐监的，你身边有这样的人吗？这一周你可以为其中一位做什么？", en: "The hungry, the stranger, the sick, the prisoner: are there such people around you? What could you do this week for one of them?" }
 check:
-  - q: { zh: "聪明的童女和愚拙的童女有什么不同？", en: "How did the wise and foolish virgins differ?" }
+  - q: { zh: "十个童女里，聪明的和愚拙的分别在哪里？", en: "Where do the wise and the foolish virgins differ?" }
     options:
-      - { zh: "聪明的预备了油", en: "The wise brought oil" }
-      - { zh: "聪明的穿了白衣", en: "The wise wore white" }
-      - { zh: "聪明的没有睡觉", en: "The wise did not sleep" }
+      - { zh: "有没有预备油", en: "Whether they brought oil" }
+      - { zh: "有没有睡着", en: "Whether they fell asleep" }
+      - { zh: "有没有拿灯", en: "Whether they carried lamps" }
     answer: 0
-    explain: { zh: "十个童女都睡着了。见马太福音 25:4-5。", en: "All ten slept. See Matthew 25:4-5." }
-  - q: { zh: "主人对两个赚了钱的仆人说什么？", en: "What did the master say to the two servants who gained more?" }
+    explain: { zh: "十个都拿着灯，都睡着了。分别只在于有没有预备油，新郎迟延的时候这个分别才显出来。", en: "All ten carried lamps and all slept. The only difference was the oil, and it showed when the bridegroom delayed." }
+  - q: { zh: "赚了五千的和赚了二千的仆人，主人怎样对他们说？", en: "What does the master say to the servant who gained five talents and the one who gained two?" }
     options:
-      - { zh: "好，你这又良善又忠心的仆人", en: "Well done, good and faithful servant" }
-      - { zh: "你赚得太少", en: "You gained too little" }
-      - { zh: "把钱还给我", en: "Give the money back" }
+      - { zh: "说了完全一样的称赞", en: "He gives exactly the same praise" }
+      - { zh: "称赞赚五千的更多", en: "He praises the first more" }
+      - { zh: "责备赚二千的太少", en: "He rebukes the second for gaining too little" }
     answer: 0
-    explain: { zh: "见马太福音 25:21, 23。", en: "See Matthew 25:21, 23." }
-  - q: { zh: "王说做在最小的弟兄身上，就是做在谁身上？", en: "To whom does the King say deeds done to the least were done?" }
+    explain: { zh: "21 节和 23 节的话一字不差。主人看的是忠心，交给各人的本来就不一样多。", en: "Verses 21 and 23 are word for word the same. The master looks for faithfulness, and what he entrusted to each was different from the start." }
+  - q: { zh: "第三个仆人为什么把银子埋起来？", en: "Why does the third servant bury the money?" }
     options:
-      - { zh: "做在他身上", en: "To him" }
-      - { zh: "做在天使身上", en: "To angels" }
-      - { zh: "做在自己身上", en: "To oneself" }
+      - { zh: "他认定主人忍心，就害怕", en: "He was sure the master was hard, and was afraid" }
+      - { zh: "他打算留着给自己用", en: "He meant to keep it for himself" }
+      - { zh: "他做买卖赔光了本钱", en: "He traded and lost the capital" }
     answer: 0
-    explain: { zh: "见马太福音 25:40。", en: "See Matthew 25:40." }
+    explain: { zh: "他自己说，他知道主人是忍心的人，就害怕。他对主人的看法决定了他什么也不做。", en: "He says himself that he knew the master to be a hard man and was afraid. His view of the master led him to do nothing." }
+  - q: { zh: "王说，做在他弟兄中一个最小的身上的事，算是做在谁身上？", en: "The King says that what is done to one of the least of his brothers is done to whom?" }
+    options:
+      - { zh: "做在王自己身上", en: "To the King himself" }
+      - { zh: "做在天使的身上", en: "To the angels" }
+      - { zh: "只算在那人身上", en: "Only to that person" }
+    answer: 0
+    explain: { zh: "第 40 节说，这些事做在他弟兄中一个最小的身上，就是做在他身上。耶稣把自己和他们看作一体。", en: "Verse 40 says that what was done to one of the least of his brothers was done to him. Jesus counts himself as one with them." }
 ---
 
-## 十个童女 | Ten virgins
+## 十个童女（1–13 节） | The ten virgins (verses 1–13)
 
-“那时，天国好比十个童女拿着灯出去迎接新郎。其中有五个是愚拙的，五个是聪明的。”（太 25:1-2）。愚拙的没有预备油，新郎来迟了，她们去买油的时候，“新郎到了。那预备好了的，同他进去坐席，门就关了”（太 25:10）。耶稣的结论是：“所以，你们要警醒；因为那日子，那时辰，你们不知道。”（太 25:13）。警醒的意思是随时预备好，不在于计算日子。<br>
-“Then the Kingdom of Heaven will be like ten virgins, who took their lamps, and went out to meet the bridegroom. Five of them were foolish, and five were wise” (Matthew 25:1-2). The foolish ones brought no oil; the bridegroom was delayed, and while they went to buy oil, “the bridegroom came, and those who were ready went in with him to the wedding feast, and the door was shut” (Matthew 25:10). Jesus concludes: “Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming” (Matthew 25:13). To watch is to be ready at any time; it has nothing to do with calculating dates.
+24 章末了说到主人来的日子没有人知道。这一章用三段话讲等候的人该怎样活。十个童女都拿着灯，都在等新郎，都打盹睡着了。分别只有一处：五个预备了油，五个没有。新郎“迟延”了（5 节），等的时间比她们想的长。没有预备的人，在短的等候里看不出来，时间一长就露出来了。聪明的童女不肯分油，这个细节说的是：预备这件事别人替不了，到时候也借不来。门关了以后，新郎对后来的人说“我不认识你们”，和 7:23 的话相同。第 13 节是结论：要警醒，因为那日子那时辰你们不知道。<br>
+The end of chapter 24 said that no one knows the day the master comes. This chapter uses three passages to say how those who wait should live. All ten virgins have lamps, all are waiting for the bridegroom, and all grow drowsy and sleep. They differ at one point only: five brought oil and five did not. The bridegroom “delayed” (verse 5), and the wait is longer than they thought. Those who are unprepared do not show in a short wait and are exposed when the time grows long. The wise virgins will not share their oil, and the detail says that no one can prepare for another, and readiness cannot be borrowed at the last minute. After the door is shut the bridegroom tells the latecomers that he does not know them, the same words as in 7:23. Verse 13 is the conclusion: watch, for you do not know the day or the hour.
 
-## 按才受托 | The talents
+## 领银子的仆人（14–30 节） | The servants given money (verses 14–30)
 
-“天国又好比一个人要往外国去，就叫了仆人来，把他的家业交给他们，按着各人的才干给他们银子：一个给了五千，一个给了二千，一个给了一千”（太 25:14-15）。领五千和二千的都去做买卖，又赚了同样多。主人对他们说的话完全一样：“好，你这又良善又忠心的仆人，你在不多的事上有忠心，我要把许多事派你管理；可以进来享受你主人的快乐。”（太 25:21, 23）。主人看重的是忠心，没有比较谁赚得多。<br>
-“For it is like a man, going into another country, who called his own servants, and entrusted his goods to them. To one he gave five talents, to another two, to another one; to each according to his own ability” (Matthew 25:14-15). The servants with five and two talents traded and doubled them. The master said exactly the same thing to both: “Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things. Enter into the joy of your lord” (Matthew 25:21, 23). The master valued faithfulness and did not compare who earned more.
+上一个比喻讲预备，这一个讲在等候的日子里做什么。主人按各人的才干把银子交给仆人，数目不同。领得多的两个都去做买卖，各赚了一倍。主人对他们说的话一字不差（21、23 节）：称赞他们良善忠心，叫他们进来享受主人的快乐。赚得多的和赚得少的得了同样的称赞，主人看的是忠心。第三个仆人把银子埋了。他的理由在第 24 到 25 节：他认定主人是忍心的人，就害怕。他对主人的看法决定了他怎样做。主人说他又恶又懒。他并没有偷，也没有挥霍，他的错是什么也没做。交给人的东西原是要拿去用的，原样交还也算不得忠心。<br>
+The previous parable was about being ready, and this one is about what to do while waiting. The master entrusts money to his servants according to each one's ability, in different amounts. The two who receive more both trade with it and each doubles it. The master's words to them are identical (verses 21 and 23): he calls them good and faithful and tells them to enter into the joy of their lord. The one who gained more and the one who gained less receive the same praise, because what the master looks for is faithfulness. The third servant buries the money. His reason is in verses 24 and 25: he was sure the master was a hard man, and he was afraid. His view of the master decided what he did. The master calls him wicked and lazy. He did not steal and did not squander; his fault is that he did nothing. What is entrusted is meant to be used, and handing it back untouched does not count as faithfulness.
 
-## 我就害怕 | I was afraid
+## 人子审判万民（31–46 节） | The Son of Man judges the nations (verses 31–46)
 
-领一千的仆人说：“主啊，我知道你是忍心的人……我就害怕，去把你的一千银子埋藏在地里。”（太 25:24-25）。他眼中的主人是严厉的，这个看法让他什么也不敢做。主人称他为“又恶又懒的仆人”（太 25:26）。对神的错误认识会叫人退缩。认识神是怎样的主，才能放胆为他摆上。<br>
-The servant with one talent said, “Lord, I knew you that you are a hard man ... I was afraid, and went away and hid your talent in the earth” (Matthew 25:24-25). He saw his master as harsh, and that view kept him from doing anything. The master called him a “wicked and slothful servant” (Matthew 25:26). A wrong picture of God can make us shrink back. Knowing what kind of Lord he is frees us to give ourselves to his work.
-
-## 绵羊和山羊 | The sheep and the goats
-
-“当人子在他荣耀里、同着众天使降临的时候，要坐在他荣耀的宝座上。万民都要聚集在他面前。他要把他们分别出来，好像牧羊的分别绵羊山羊一般”（太 25:31-32）。王对右边的人说：“因为我饿了，你们给我吃，渴了，你们给我喝；我作客旅，你们留我住；我赤身露体，你们给我穿；我病了，你们看顾我；我在监里，你们来看我。”（太 25:35-36）。义人很惊讶，问什么时候做过这些事。王说：“这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了。”（太 25:40）。<br>
-“But when the Son of Man comes in his glory, and all the holy angels with him, then he will sit on the throne of his glory. Before him all the nations will be gathered, and he will separate them one from another, as a shepherd separates the sheep from the goats” (Matthew 25:31-32). The King says to those on his right, “for I was hungry, and you gave me food to eat. I was thirsty, and you gave me drink. I was a stranger, and you took me in. I was naked, and you clothed me. I was sick, and you visited me. I was in prison, and you came to me” (Matthew 25:35-36). The righteous are surprised and ask when they did these things. The King answers, “because you did it to one of the least of these my brothers, you did it to me” (Matthew 25:40).
-
-## 最小的弟兄是谁？ | Who are the least of these?
-
-解经者对“我这弟兄中一个最小的”有不同的理解。许多人认为它指一切有需要的人；也有许多人认为它主要指耶稣的门徒，特别是为福音受苦缺乏的信徒（参太 10:42；12:49-50）。无论哪一种理解，这段经文都告诉我们，耶稣把自己和软弱缺乏的人连在一起。比喻最后说，“这些人要往永刑里去；那些义人要往永生里去”（太 25:46），提醒我们这些事关系重大。<br>
-Interpreters understand “the least of these my brothers” in different ways. Many take it to mean all people in need; many others take it to mean mainly Jesus' disciples, especially believers suffering want for the gospel (compare Matthew 10:42; 12:49-50). Either way, the passage shows that Jesus identifies himself with the weak and needy. The parable closes, “These will go away into eternal punishment, but the righteous into eternal life” (Matthew 25:46), a reminder that these things carry great weight.
+最后一段写的是结局。人子在荣耀里降临，坐在宝座上，万民聚集在他面前，他把他们分开，像牧羊的分别绵羊和山羊。王对右边的人列出六件事：给饿的吃，给渴的喝，留客旅住，给赤身的穿，看顾病人，探望在监里的。都是很平常的事，没有一件是神迹。两边的人听了都吃惊，都问同一个问题：主啊，我们什么时候见过你？右边的人做的时候并不知道是做在他身上，他们做这些事也没有想到记功。王的回答是这一章的中心：这些事做在他弟兄中一个最小的身上，就是做在他身上了（40 节）。耶稣把自己和最小的弟兄看作一体。左边的人被定罪的原因是没有做（45 节），王没有提他们做过什么恶事，这一点和埋银子的仆人相同。这个比喻和因信得救是什么关系，本课的“难点”有说明。<br>
+The last passage describes the outcome. The Son of Man comes in his glory and sits on his throne, all the nations are gathered before him, and he separates them as a shepherd separates sheep from goats. To those on his right the King lists six things: feeding the hungry, giving drink to the thirsty, taking in the stranger, clothing the naked, caring for the sick, and visiting those in prison. They are all ordinary acts, and none is a miracle. Both groups are surprised and ask the same question: Lord, when did we see you? Those on the right did these things without knowing they were done to him, and they were not acting to earn credit. The King's reply is the center of the chapter: what was done to one of the least of his brothers was done to him (verse 40). Jesus counts himself as one with the least of his brothers. Those on the left are condemned for what they failed to do (verse 45), and the King names no evil deed of theirs, which is the same point as the servant who buried the money. The hard spot in this lesson explains how this passage relates to salvation by faith.

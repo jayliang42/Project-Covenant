@@ -109,6 +109,12 @@ def scope(fm: dict):
     return name, int(m.group(2)), int(m.group(3) or m.group(2))
 
 
+def verse_span(fm: dict):
+    """(first verse, last verse) when the English title names part of a chapter, "Reading <Book> <n>:<a>-<b>: …"."""
+    m = re.match(r"^Reading (?:[123] )?[A-Za-z][A-Za-z ]*? \d+:(\d+)[–-](\d+)[:,]", en(fm.get("title")))
+    return (int(m.group(1)), int(m.group(2))) if m else None
+
+
 _ZH_RANGE = re.compile(
     r"（\s*(?:(\d+)(?:\s*[–-]\s*(\d+))?\s*节|(\d+)[:：](\d+)(?:\s*[–-]\s*(?:(\d+)[:：])?(\d+))?|(\d+)(?:\s*[–-]\s*(\d+))?\s*[章篇])\s*）"
 )
@@ -151,15 +157,18 @@ def check_headings(fm: dict, body: str) -> list[str]:
     sc = scope(fm)
     if sc and sc[1] == sc[2]:
         n = verse_counts()[sc[0]][sc[1] - 1]
+        first, last = verse_span(fm) or (1, n)
+        last = min(last, n)
         seen: set[int] = set()
         for h in hs:
             named = heading_verses(h, sc[1]) or set()
-            seen |= {v for v in named if 1 <= v <= n}
+            seen |= {v for v in named if first <= v <= last}
             bad = [v for v in named if v > n]
             if bad:
                 out.append(f"heading names verse {max(bad)}; the chapter has {n}")
-        if len(seen) < 0.8 * n:
-            out.append(f"headings cover {len(seen)} of {n} verses (need 80%)")
+        want = last - first + 1
+        if len(seen) < 0.8 * want:
+            out.append(f"headings cover {len(seen)} of {want} verses (need 80%)")
     return out
 
 

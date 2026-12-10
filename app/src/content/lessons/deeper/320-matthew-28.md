@@ -3,8 +3,8 @@ title:
   zh: "读马太福音 28 章：他不在这里，已经复活了；你们要去，使万民作我的门徒"
   en: "Reading Matthew 28: he is not here, he has risen; go and make disciples of all nations"
 summary:
-  zh: "安息日过后，天快亮的时候，两个马利亚去看坟墓，地大震动，天使说：“他不在这里，照他所说的，已经复活了。”她们在路上遇见耶稣，就拜他。祭司长给兵丁银钱，叫他们说是门徒偷了尸首。复活的耶稣在加利利的山上对门徒说：“你们要去，使万民作我的门徒……我就常与你们同在，直到世界的末了。”"
-  en: "After the Sabbath, at dawn, the two Marys go to the tomb; there is an earthquake, and an angel says, “He is not here, for he has risen, just like he said.” On the way they meet Jesus and worship him. The chief priests pay the soldiers to say the disciples stole the body. On a mountain in Galilee the risen Jesus tells the disciples, “Go and make disciples of all nations … I am with you always, even to the end of the age.”"
+  zh: "两个马利亚去看坟墓，天使说耶稣已经复活了，耶稣也在路上遇见她们。祭司长买通兵丁。在加利利的山上，耶稣差门徒去使万民作门徒。"
+  en: "The two Marys go to the tomb, an angel says Jesus has risen, and Jesus himself meets them on the way. The chief priests bribe the soldiers. On a mountain in Galilee Jesus sends the disciples to make disciples of all nations."
 unit: read-matthew-mark
 order: 9
 minutes: 7
@@ -36,67 +36,49 @@ study:
 hard:
   q: { zh: "祭司长说门徒偷了尸首（13 节）。怎样看这种说法？", en: "The chief priests said the disciples stole the body (verse 13). What should we make of that claim?" }
   a: { zh: "马太记下这个说法“在犹太人中间传说，直到今日”（15 节），说明当时双方都承认坟墓是空的，争论的是原因。历史学家讨论复活时常提到几点：坟墓是空的；许多人说看见了复活的耶稣，包括原本怀疑或敌对的人（如雅各、保罗）；门徒从害怕躲藏变成公开宣讲，许多人甚至为此殉道。人很少会为自己知道是编造的事去死。对这些事实怎样解释，不同的人有不同的结论；基督教的信仰是耶稣从死里复活了。", en: "Matthew notes that this story was spread among the Jews “until today” (verse 15), showing that both sides agreed the tomb was empty and disputed only the cause. Historians discussing the resurrection often note several points: the tomb was empty; many said they saw the risen Jesus, including former doubters or opponents (such as James and Paul); and the disciples went from hiding in fear to preaching openly, many dying for it. People rarely die for what they know they invented. People draw different conclusions from these facts; Christian faith holds that Jesus rose from the dead." }
-reflect:
-  - { zh: "门徒见了耶稣就拜他，“然而还有人疑惑”。耶稣仍然把使命交给他们。这对带着疑问的你有什么安慰？", en: "The disciples worshipped Jesus, “but some doubted.” Jesus still gave them his commission. How does this encourage you if you have doubts?" }
-  - { zh: "“使万民作我的门徒”包括施洗和教导。在你的生活里，可以怎样参与这件事？", en: "“Make disciples of all nations” includes baptizing and teaching. How could you take part in this in your own life?" }
 check:
-  - q: { zh: "天使对妇女说什么？", en: "What did the angel say to the women?" }
+  - type: order
+    q: { zh: "把这一章的几件事按先后排好。", en: "Put these events of the chapter in order." }
+    items:
+      - { zh: "天使滚开石头", en: "An angel rolls away the stone" }
+      - { zh: "耶稣在路上遇见妇女", en: "Jesus meets the women on the way" }
+      - { zh: "祭司长拿银钱给兵丁", en: "The chief priests give money to the soldiers" }
+      - { zh: "十一个门徒在加利利的山上见耶稣", en: "The eleven see Jesus on the mountain in Galilee" }
+    explain: { zh: "天使在 2 节，耶稣遇见妇女在 9 节，兵丁受银钱在 12–15 节，加利利的山在 16–17 节。", en: "The angel is in verse 2, Jesus meets the women in verse 9, the soldiers are paid in verses 12–15, and the mountain in Galilee is in verses 16–17." }
+  - q: { zh: "耶稣差遣门徒以前，先宣告了什么（18 节）？", en: "What does Jesus announce before sending the disciples (verse 18)?" }
     options:
-      - { zh: "他不在这里，照他所说的，已经复活了", en: "He is not here; he has risen, as he said" }
-      - { zh: "他被人偷走了", en: "He has been stolen" }
-      - { zh: "他还在睡觉", en: "He is sleeping" }
+      - { zh: "所有的权柄都赐给他了", en: "All authority has been given to him" }
+      - { zh: "门徒从此不会再疑惑", en: "The disciples will never doubt again" }
+      - { zh: "圣殿很快就要被拆毁", en: "The temple will soon be torn down" }
     answer: 0
-    explain: { zh: "见马太福音 28:6。", en: "See Matthew 28:6." }
-  - q: { zh: "复活的耶稣在哪里见门徒，颁布大使命？", en: "Where did the risen Jesus meet the disciples and give the Great Commission?" }
+    explain: { zh: "差遣是用“所以”接在这句宣告后面的。门徒去使万民作门徒，根据是耶稣得了天上地下所有的权柄。", en: "The sending follows this announcement with “therefore.” The disciples go to all nations on the ground that Jesus has all authority in heaven and on earth." }
+  - q: { zh: "照 19–20 节，使人作门徒包括哪两件事？", en: "According to verses 19–20, what two things does making disciples include?" }
     options:
-      - { zh: "加利利的山上", en: "On a mountain in Galilee" }
-      - { zh: "耶路撒冷的圣殿", en: "In the Jerusalem temple" }
-      - { zh: "以马忤斯", en: "At Emmaus" }
+      - { zh: "给他们施洗，教训他们遵守", en: "Baptizing them and teaching them to observe" }
+      - { zh: "给他们银钱，带他们上山", en: "Giving them money and taking them up the mountain" }
+      - { zh: "叫他们禁食，替他们祷告", en: "Making them fast and praying for them" }
     answer: 0
-    explain: { zh: "见马太福音 28:16。", en: "See Matthew 28:16." }
-  - q: { zh: "耶稣说他要与门徒同在到什么时候？", en: "Until when does Jesus say he will be with his disciples?" }
+    explain: { zh: "耶稣说奉父、子、圣灵的名给他们施洗，又教训他们遵守他所吩咐的。受洗和学着遵行都在里面。", en: "Jesus says to baptize them in the name of the Father, Son and Holy Spirit and to teach them to observe what he commanded. Both baptism and learning to obey are included." }
+  - q: { zh: "第 17 节说门徒见了耶稣“还有人疑惑”。耶稣接下来做了什么？", en: "Verse 17 says that some doubted when they saw Jesus. What does Jesus do next?" }
     options:
-      - { zh: "直到世界的末了", en: "To the end of the age" }
-      - { zh: "直到他升天", en: "Until his ascension" }
-      - { zh: "直到圣殿被毁", en: "Until the temple falls" }
+      - { zh: "进前来，把使命交给他们", en: "He comes to them and gives them the mission" }
+      - { zh: "把疑惑的人打发回家去", en: "He sends the doubters home" }
+      - { zh: "等到没有人疑惑才开口", en: "He waits to speak until no one doubts" }
     answer: 0
-    explain: { zh: "见马太福音 28:20。", en: "See Matthew 28:20." }
+    explain: { zh: "马太照实写了门徒的疑惑。耶稣仍然进前来对他们说话，差遣他们，又应许与他们同在。", en: "Matthew records the disciples' doubt as it was. Jesus still comes and speaks to them, sends them, and promises to be with them." }
 ---
 
-## 天快亮的时候 | As it began to dawn
+## 空坟墓和妇女（1–10 节） | The empty tomb and the women (verses 1–10)
 
-“安息日将尽，七日的头一日，天快亮的时候，抹大拉的马利亚和那个马利亚来看坟墓”（太 28:1）。地大震动，主的使者把石头滚开，坐在上面；看守的兵吓得“甚至和死人一样”（太 28:4）。看守坟墓的人像死人，死了的耶稣却活了。<br>
-“Now after the Sabbath, as it began to dawn on the first day of the week, Mary Magdalene and the other Mary came to see the tomb” (Matthew 28:1). There was a great earthquake; an angel of the Lord rolled away the stone and sat on it, and the guards “became like dead men” (Matthew 28:4). The men guarding the tomb were like the dead, while the one who had died was alive.
+来看坟墓的两个马利亚，在 27:61 是看着耶稣被安葬的人。马太记了地震，记了天使滚开石头坐在上面。看守的兵丁吓得像死人一样，妇女却听见“不要害怕”。天使的话有三层。头一层是事实：他不在这里，已经复活了。第二层是根据：“照他所说的”，耶稣自己预先讲过（16:21；17:23；20:19）。第三层是差事：快去告诉他的门徒，他在你们以先往加利利去。妇女又害怕又大大地欢喜，跑着去报信（8 节）。路上耶稣亲自遇见她们。她们抱住他的脚拜他，复活的主是有身体可以抱住的。耶稣把天使的话又说了一遍，却换了一个称呼：去告诉“我的弟兄”（10 节）。这些人几天前都离开他逃走了（26:56），他仍然称他们为弟兄。<br>
+The two Marys who come to see the tomb are the ones who watched Jesus being buried in 27:61. Matthew records the earthquake and the angel who rolls away the stone and sits on it. The guards shake with fear and become like dead men, and the women hear, “Don’t be afraid” The angel's words have three layers. The first is the fact: he is not here, for he has risen. The second is the ground for it: “just like he said,” since Jesus himself foretold it (16:21; 17:23; 20:19). The third is an errand: go quickly and tell his disciples that he is going before you into Galilee. The women run to bring the news with fear and great joy (verse 8). On the way Jesus himself meets them. They take hold of his feet and worship him, and the risen Lord has a body that can be held. Jesus repeats what the angel said and changes one term: go and tell “my brothers” (verse 10). These men all left him and fled a few days before (26:56), and he still calls them brothers.
 
-天使对妇女说：“不要害怕！我知道你们是寻找那钉十字架的耶稣。他不在这里，照他所说的，已经复活了。你们来看安放主的地方。”（太 28:5-6）。“照他所说的”：耶稣早就几次告诉门徒他要复活（太 16:21）。<br>
-The angel said to the women, “Don’t be afraid, for I know that you seek Jesus, who has been crucified. He is not here, for he has risen, just like he said. Come, see the place where the Lord was lying” (Matthew 28:5-6). “Just like he said”: Jesus had told his disciples more than once that he would rise (Matthew 16:21).
+## 兵丁受了银钱（11–15 节） | The soldiers are paid (verses 11–15)
 
-## 耶稣遇见她们 | Jesus meets them
+妇女去报信的同时，另一些人也去报信：看守的兵丁把经历的事告诉了祭司长。祭司长没有去查看，也没有否认坟墓空了。他们拿出许多银钱，教兵丁说是门徒夜里来偷走的。对着同一件事，马太摆出两种说法，一种是妇女见证的，一种是用钱买来的。兵丁自称当时睡着了，却又说得出睡着的时候是谁来过。本课的“难点”进一步讨论了这种说法。<br>
+While the women go to tell the news, others go to tell it too: the guards report to the chief priests what happened. The chief priests do not go and look, and they do not deny that the tomb is empty. They produce a large sum of money and teach the soldiers to say that the disciples came at night and stole him. Matthew sets two accounts of the same event side by side, one given by the women as witnesses and one bought with money. The soldiers claim they were asleep and yet say who came while they slept. The hard spot in this lesson discusses this story further.
 
-妇女们“又害怕，又大大地欢喜”，跑去告诉门徒。路上，“忽然，耶稣遇见她们”（太 28:9）。她们抱住他的脚拜他。耶稣说：“不要害怕！你们去告诉我的弟兄，叫他们往加利利去，在那里必见我。”（太 28:10）。门徒都曾经离开他逃走，耶稣却称他们为“我的弟兄”。<br>
-The women left “with fear and great joy” to tell the disciples. On the way, “behold, Jesus met them” (Matthew 28:9). They took hold of his feet and worshipped him. Jesus said, “Don’t be afraid. Go tell my brothers that they should go into Galilee, and there they will see me” (Matthew 28:10). The disciples had all deserted him and fled, yet Jesus called them “my brothers.”
+## 在加利利的山上（16–20 节） | On the mountain in Galilee (verses 16–20)
 
-## 银钱和谣言 | Money and a rumour
-
-看守的兵进城报告。祭司长和长老商议，就拿许多银钱给兵丁，叫他们说：“夜间我们睡觉的时候，他的门徒来，把他偷去了。”马太说：“这话就传说在犹太人中间，直到今日”（太 28:11-15）。马太把这个说法记下来，也让读者看见它是怎样来的。<br>
-The guards went into the city and reported. The chief priests and elders took counsel and paid the soldiers, telling them to say, “his disciples came by night, and stole him away while we slept.” Matthew notes, “This saying was spread abroad among the Jews, and continues until today” (Matthew 28:11-15). Matthew records this story and also shows readers where it came from.
-
-## 有人疑惑 | Some doubted
-
-“十一个门徒往加利利去，到了耶稣约定的山上。他们见了耶稣就拜他，然而还有人疑惑”（太 28:16-17）。马太很坦白：在复活的耶稣面前，还是有人疑惑。耶稣没有责备他们，反倒走近他们，把使命交给他们。<br>
-“But the eleven disciples went into Galilee, to the mountain where Jesus had sent them. When they saw him, they bowed down to him, but some doubted” (Matthew 28:16-17). Matthew is candid: even before the risen Jesus, some doubted. Jesus did not rebuke them; he came near and gave them his commission.
-
-## 所有的权柄 | All authority
-
-“耶稣进前来，对他们说”：“天上地下所有的权柄都赐给我了。”（太 28:18）。魔鬼曾经要把世上万国给耶稣，条件是要他下拜（太 4:8-9），耶稣拒绝了；现在他走过十字架，得了天上地下所有的权柄。但以理书也说到一位像人子的，“得了权柄、荣耀、国度，使各方、各国、各族的人都事奉他”（但 7:14）。<br>
-“Jesus came to them and spoke to them, saying,” “All authority has been given to me in heaven and on earth” (Matthew 28:18). The devil had once offered Jesus all the kingdoms of the world if he would bow down (Matthew 4:8-9), and Jesus refused; now, having gone through the cross, he has all authority in heaven and on earth. Daniel spoke of one like a son of man to whom “Dominion was given him, and glory, and a kingdom, that all the peoples, nations, and languages should serve him” (Daniel 7:14).
-
-## 使万民作我的门徒 | Make disciples of all nations
-
-“所以，你们要去，使万民作我的门徒，奉父、子、圣灵的名给他们施洗……凡我所吩咐你们的，都教训他们遵守”（太 28:19-20）。耶稣以前差门徒只往“以色列家迷失的羊那里去”（太 10:6）；现在使命扩展到万民。使命包括施洗和教导：领人归入父、子、圣灵的名下，也教导他们遵守耶稣的话。<br>
-“Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all things that I commanded you” (Matthew 28:19-20). Earlier Jesus had sent the disciples only “to the lost sheep of the house of Israel” (Matthew 10:6); now the mission extends to all nations. The commission includes baptizing and teaching: bringing people into the name of the Father, Son, and Holy Spirit, and teaching them to keep Jesus' words.
-
-## 常与你们同在 | With you always
-
-马太福音的最后一句是：“我就常与你们同在，直到世界的末了”（太 28:20）。这卷书一开始就说，耶稣的名字叫以马内利，意思是“神与我们同在”（太 1:23）。开头和结尾互相呼应：同在的神差遣他的门徒出去，也一直与他们同去。<br>
-The last words of Matthew are: “Behold, I am with you always, even to the end of the age” (Matthew 28:20). The book began by saying Jesus would be called Immanuel, which means “God with us” (Matthew 1:23). The beginning and the end echo each other: the God who is with us sends his disciples out, and goes with them all the way. The book guide to Matthew introduces the whole book.
+十一个门徒照着约定到了加利利的山上。第 17 节很诚实：他们见了耶稣就拜他，然而还有人疑惑。马太没有把这句话删掉。耶稣进前来，对这样一群人说话，把使命交给他们。他的话有三部分。头一部分是宣告：天上地下所有的权柄都赐给他了（18 节）。4:8–9 里魔鬼在一座高山上要把万国给他，条件是拜魔鬼。耶稣拒绝了，走了十字架的路，现在父把一切权柄都赐给了他。第二部分是差遣，用“所以”和前面连起来。主要的命令是“使万民作我的门徒”。怎样使人作门徒，有两件事：奉父、子、圣灵的名给他们施洗，教训他们遵守耶稣所吩咐的一切。作门徒包括受洗归入三一神的名，也包括学着去遵行。10:5–6 耶稣曾差门徒只往以色列家去，现在范围是万民。第三部分是应许：我就常与你们同在，直到世界的末了（20 节）。马太福音开头说耶稣的名要称为以马内利，就是神与我们同在（1:23）。全书在同一个应许上结束。<br>
+The eleven disciples go, as arranged, to the mountain in Galilee. Verse 17 is frank: when they saw Jesus they worshiped him, but some doubted. Matthew does not strike the sentence out. Jesus comes to such a group, speaks to them and gives them the mission. His words have three parts. The first is an announcement: all authority in heaven and on earth has been given to him (verse 18). In 4:8–9 the devil, on a high mountain, offered him all the kingdoms on the condition that he worship the devil. Jesus refused and took the way of the cross, and now the Father has given him all authority. The second is the sending, joined to the first by “therefore.” The main command is to make disciples of all nations. Two things say how disciples are made: baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to observe all that Jesus commanded. Being a disciple includes baptism into the name of the triune God, and it includes learning to obey. In 10:5–6 Jesus sent the disciples only to the house of Israel, and now the scope is all nations. The third is a promise: I am with you always, even to the end of the age (verse 20). Matthew began by saying that Jesus would be called Immanuel, God with us (1:23). The whole book ends on the same promise.

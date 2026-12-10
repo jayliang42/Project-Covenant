@@ -3,8 +3,8 @@ title:
   zh: "读马太福音 13 章：撒种的比喻和天国的七个比喻"
   en: "Reading Matthew 13: the parable of the sower and seven parables of the kingdom"
 summary:
-  zh: "耶稣坐在船上，用比喻对岸上的人讲天国：撒种的比喻、稗子的比喻、芥菜种和面酵、藏宝和珠子、撒网。他解释撒种和稗子的比喻，说明同样的道落在不同的心里，结果不同；好的和坏的要到末了才分开。最后他回到家乡，乡人厌弃他。"
-  en: "Sitting in a boat, Jesus speaks to the crowd on the shore in parables about the Kingdom: the sower, the weeds, the mustard seed and the yeast, the hidden treasure and the pearl, the net. He explains the sower and the weeds: the same word falls into different hearts with different results, and good and bad are separated only at the end. Finally he returns to his hometown and is rejected."
+  zh: "耶稣用七个比喻讲天国：道撒在不同的心里，结果不同；好的和坏的一同长到收割；天国起初很小，却值得人舍弃一切去得。他的家乡人厌弃他。"
+  en: "Jesus tells seven parables of the kingdom: the word falls on different hearts with different results; good and bad grow together until the harvest; the kingdom begins small and is worth giving up everything to gain. His own town rejects him."
 unit: read-matthew-mark
 order: 5
 minutes: 8
@@ -36,59 +36,68 @@ study:
 hard:
   q: { zh: "10–15 节说耶稣用比喻，是“叫他们看也看不见，听也听不明白”。耶稣是故意让人不明白吗？", en: "Verses 10–15 say Jesus speaks in parables so that seeing they do not see and hearing they do not understand. Did Jesus deliberately obscure his meaning?" }
   a: { zh: "耶稣引以赛亚书 6:9-10，说明这些人“油蒙了心……眼睛是闭着的”（15 节）：问题先在他们不愿意听。比喻对愿意的人是打开的门，门徒来问，耶稣就解释给他们（18 节）；对拒绝的人，比喻成了审判，他们听了也不明白。所以比喻既是邀请，也是筛选。第 9 节“有耳可听的，就应当听”是对每个人的邀请。", en: "Jesus quotes Isaiah 6:9-10, saying their hearts have grown dull and they have closed their eyes (verse 15): the problem starts with unwillingness to hear. To the willing, parables are an open door; when the disciples ask, Jesus explains (verse 18). To those who refuse, parables become judgment: they hear without understanding. So parables both invite and sift. Verse 9, “He who has ears to hear, let him hear,” is an invitation to everyone." }
-reflect:
-  - { zh: "撒种比喻里的四种土，哪一种最像你现在的心？", en: "Of the four soils in the parable of the sower, which is most like your heart right now?" }
-  - { zh: "那人“欢欢喜喜地去变卖一切所有的”。你愿意为神的国放下什么？", en: "The man “in his joy ... sells all that he has.” What would you be willing to set aside for God's kingdom?" }
 check:
-  - q: { zh: "撒种的比喻里，结实百倍、六十倍、三十倍的是什么土？", en: "In the parable of the sower, which soil yields a hundredfold, sixty, or thirty?" }
+  - type: match
+    q: { zh: "把撒种比喻里的四种地和耶稣的解释配起来。", en: "Match the four soils of the parable with Jesus' explanation." }
+    pairs:
+      - left: { zh: "路旁", en: "The roadside" }
+        right: { zh: "听了不明白，道被夺去", en: "Hears without understanding; the word is snatched away" }
+      - left: { zh: "石头地", en: "Rocky ground" }
+        right: { zh: "没有根，遇逼迫就跌倒", en: "No root; falls away under persecution" }
+      - left: { zh: "荆棘", en: "Thorns" }
+        right: { zh: "被思虑和钱财挤住", en: "Choked by cares and riches" }
+      - left: { zh: "好土", en: "Good soil" }
+        right: { zh: "听了明白，结出果实", en: "Hears, understands and bears fruit" }
+    explain: { zh: "耶稣的解释在 19–23 节。种子都是一样的，结果不同是因为听的人不同。", en: "Jesus' explanation is in verses 19–23. The seed is the same in each case, and the results differ because the hearers differ." }
+  - q: { zh: "稗子的比喻里，主人为什么不让仆人马上薅稗子？", en: "In the parable of the weeds, why does the master not let the servants pull them at once?" }
     options:
-      - { zh: "好土", en: "Good soil" }
-      - { zh: "路旁", en: "The roadside" }
-      - { zh: "荆棘里", en: "Among thorns" }
+      - { zh: "恐怕连麦子也拔出来", en: "The wheat might be uprooted too" }
+      - { zh: "稗子以后会变成麦子", en: "The weeds will turn into wheat" }
+      - { zh: "仆人分不出哪是稗子", en: "The servants cannot tell which are weeds" }
     answer: 0
-    explain: { zh: "见马太福音 13:8, 23。", en: "See Matthew 13:8, 23." }
-  - q: { zh: "芥菜种比喻说天国像什么？", en: "What does the mustard seed parable say the Kingdom is like?" }
+    explain: { zh: "主人说容这两样一齐长，等着收割。耶稣解释说收割是世界的末了，那时由天使来分。", en: "The master says to let both grow together until the harvest. Jesus explains that the harvest is the end of the age, when angels do the sorting." }
+  - q: { zh: "找到宝贝的人和找到珠子的人，做了什么相同的事？", en: "What same thing do the man who finds the treasure and the man who finds the pearl do?" }
     options:
-      - { zh: "开始很小，后来长大成树", en: "Small at first, then growing into a tree" }
-      - { zh: "一座大城", en: "A great city" }
-      - { zh: "一块石头", en: "A stone" }
+      - { zh: "变卖一切所有的去买", en: "Sell all they have to buy it" }
+      - { zh: "把它分给贫穷的邻舍", en: "Share it with poor neighbors" }
+      - { zh: "藏起来以后就忘记了", en: "Hide it and then forget it" }
     answer: 0
-    explain: { zh: "见马太福音 13:31-32。", en: "See Matthew 13:31-32." }
-  - q: { zh: "耶稣在家乡时，人为什么厌弃他？", en: "Why did people in his hometown reject Jesus?" }
+    explain: { zh: "两个人都变卖了一切。头一个人是欢欢喜喜去的，他知道得着的比舍掉的贵重。", en: "Both sell everything. The first goes with joy, knowing that what he gains is worth more than what he gives up." }
+  - q: { zh: "家乡的人为什么厌弃耶稣？", en: "Why do the people of his own town take offense at Jesus?" }
     options:
-      - { zh: "他们认为他只是木匠的儿子", en: "They thought him only the carpenter's son" }
-      - { zh: "他没有行神迹", en: "He did no miracles" }
-      - { zh: "他讲的是外国话", en: "He spoke a foreign language" }
+      - { zh: "他们觉得早就认识他和他的家", en: "They think they already know him and his family" }
+      - { zh: "他不肯在会堂里教训人", en: "He refuses to teach in the synagogue" }
+      - { zh: "他责备他们不守安息日", en: "He rebukes them for breaking the Sabbath" }
     answer: 0
-    explain: { zh: "见马太福音 13:55-57。", en: "See Matthew 13:55-57." }
+    explain: { zh: "他们说他是木匠的儿子，他的母亲和弟兄妹妹他们都认识。熟悉反而拦住了他们。", en: "They say he is the carpenter's son and that they know his mother, brothers and sisters. Familiarity is what blocks them." }
 ---
 
-## 撒种的比喻 | The parable of the sower
+## 撒种的比喻（1–9 节） | The parable of the sower (verses 1–9)
 
-耶稣坐在船上，对岸上的群众讲比喻：“有一个撒种的出去撒种；撒的时候，有落在路旁的，飞鸟来吃尽了；有落在土浅石头地上的……有落在荆棘里的……又有落在好土里的，就结实，有一百倍的，有六十倍的，有三十倍的。”（太 13:3-8）。许多解经者指出，在当时的巴勒斯坦，农夫撒种的时候，种子难免落到路边、石地和荆棘里。比喻的重点，是同样的种子在不同的土里有不同的结果。<br>
-Sitting in a boat, Jesus told the crowd on the shore a parable: “Behold, a farmer went out to sow. As he sowed, some seeds fell by the roadside, and the birds came and devoured them. Others fell on rocky ground ... Others fell among thorns ... Others fell on good soil, and yielded fruit: some one hundred times as much, some sixty, and some thirty” (Matthew 13:3-8). Many interpreters note that in that time and place, a farmer sowing seed would inevitably have some fall on the path, on rocky ground, and among thorns. The point of the parable is that the same seed produces different results in different soil.
+耶稣坐在船上，众人站在岸上。头一个比喻里，撒种的人和种子都没有变，变的是种子落下去的地方：路旁、石头地、荆棘里、好土里。前三种地方都没有收成，原因各不相同。最后一种结出三十倍、六十倍、一百倍。耶稣讲完只说了一句：有耳可听的，就应当听。这个比喻讲的正是人怎样听。<br>
+Jesus sits in a boat and the crowd stands on the shore. In the first parable the sower and the seed stay the same, and what changes is where the seed falls: by the road, on rocky ground, among thorns, on good soil. The first three places yield nothing, each for a different reason. The last yields thirty, sixty and a hundred times as much. When he finishes Jesus says one thing only: whoever has ears to hear should hear. The parable is about how people hear.
 
-## 为什么用比喻？ | Why parables?
+## 为什么用比喻（10–17 节） | Why parables (verses 10–17)
 
-门徒问：“对众人讲话，为什么用比喻呢？”耶稣说：“因为天国的奥秘只叫你们知道，不叫他们知道。”（太 13:10-11）。又说：“我用比喻对他们讲，是因他们看也看不见，听也听不见，也不明白。”（太 13:13）。解经者对这段话有不同的理解。有人认为，比喻是对硬心的人的一种审判，把真理向不肯听的人隐藏；也有人认为，比喻像一扇门，吸引愿意追问的人进来，就像门徒那样来问耶稣。两种理解都看到，比喻要求听的人有回应。<br>
-The disciples asked, “Why do you speak to them in parables?” Jesus answered, “To you it is given to know the mysteries of the Kingdom of Heaven” (Matthew 13:10-11). He also said, “Therefore I speak to them in parables, because seeing they don’t see, and hearing, they don’t hear, neither do they understand” (Matthew 13:13). Interpreters understand these words in different ways. Some think parables are a form of judgment on hard hearts, hiding the truth from those who refuse to listen; others think parables are like a door that draws in those who are willing to ask more, as the disciples came and asked Jesus. Both views recognize that parables call for a response from the hearer.
+门徒问为什么对众人用比喻。耶稣的回答把人分成两种：一种得知天国的奥秘，一种看也看不见，听也听不见。他引了以赛亚书 6:9–10，那是神差遣以赛亚时说的话，说到百姓的心蒙了油。这段话怎样理解，本课的“难点”有说明。16 到 17 节转向门徒：他们的眼睛和耳朵是有福的，许多先知和义人盼望看见的，他们看见了。能明白是一种恩赐，门徒不能拿来夸口。<br>
+The disciples ask why he speaks to the crowds in parables. Jesus' answer divides people into two kinds: those given to know the mysteries of the kingdom, and those who see without seeing and hear without hearing. He cites Isaiah 6:9–10, the words God spoke when he sent Isaiah, about a people whose heart has grown dull. The hard spot in this lesson explains how this passage is to be understood. Verses 16 and 17 turn to the disciples: their eyes and ears are blessed, and they see what many prophets and righteous people longed to see. Understanding is a gift, and the disciples have no ground for boasting in it.
 
-## 四种土 | Four kinds of soil
+## 撒种比喻的解释（18–23 节） | The sower explained (verses 18–23)
 
-耶稣解释说，路旁的是听了不明白，“那恶者就来，把所撒在他心里的夺了去”；石头地上的是当下欢喜领受，“只因心里没有根”，遭了患难就跌倒；荆棘里的是“世上的思虑、钱财的迷惑把道挤住了，不能结实”；好地上的是“人听道明白了，后来结实”（太 13:19-23）。听道的人可以问自己：我听了以后，有没有明白、扎根、结果子？<br>
-Jesus explained that the seed by the roadside is the one who hears and does not understand, and “the evil one comes, and snatches away that which has been sown in his heart”; the rocky ground is the one who receives the word with joy, “yet he has no root in himself,” and stumbles when trouble comes; the thorns are “the cares of this age and the deceitfulness of riches” that “choke the word”; the good ground is “he who hears the word, and understands it, who most certainly bears fruit” (Matthew 13:19-23). Those who hear the word can ask themselves: after hearing, do I understand, put down roots, and bear fruit?
+耶稣亲自解释了四种地。路旁的是听了不明白，那恶者就把道夺去。石头地的是当下欢喜领受，心里却没有根，遇到患难逼迫就跌倒。荆棘里的是听了道，后来被世上的思虑和钱财的迷惑挤住。好地的是听了，明白了，结出果实。中间两种人起初看上去都不错，分别要过一段时间才显出来，一种败在苦难上，一种败在安逸和挂虑上。这个比喻给听的人一个问题：我是哪一种地？它也给传道的人一个提醒：种子没有问题，没有收成并不都是撒种的人的错。<br>
+Jesus himself explains the four soils. The roadside is the one who hears and does not understand, and the evil one snatches the word away. The rocky ground is the one who receives it at once with joy and has no root, and falls away when trouble or persecution comes. The thorns are the one who hears, and later the cares of this age and the deceitfulness of riches choke the word. The good soil is the one who hears, understands and bears fruit. The two in the middle both look well at first, and the difference shows only with time: one fails under hardship, the other under comfort and worry. The parable puts a question to the hearer: which soil am I? It also reminds the preacher that nothing is wrong with the seed, and a lack of harvest is not always the sower's fault.
 
-## 麦子、稗子和网 | Wheat, weeds, and a net
+## 稗子、芥菜种和面酵（24–43 节） | The weeds, the mustard seed and the leaven (verses 24–43)
 
-另一个比喻说，有仇敌在麦田里撒了稗子；主人说：“容这两样一齐长，等着收割。”（太 13:30）。撒网的比喻也说，到“世界的末了”，天使要把恶人从义人中分别出来（太 13:49）。在今天的世界里，善和恶混在一起，神的审判要等到末了才完全显明。解经者对“田”指世界还是教会有不同的看法，耶稣自己解释说“田地就是世界”（太 13:38）。<br>
-Another parable tells of an enemy sowing weeds in a wheat field; the master says, “Let both grow together until the harvest” (Matthew 13:30). The parable of the net also says that “in the end of the world” the angels will separate the wicked from the righteous (Matthew 13:49). In the present world good and evil are mixed together, and God's judgment will be fully revealed only at the end. Interpreters differ on whether the “field” stands for the world or the church; Jesus himself explains that “the field is the world” (Matthew 13:38).
+稗子的比喻回答一个问题：天国既然来了，为什么世上还有恶？主人说，这是仇敌做的。仆人想马上去薅，主人说不必，恐怕连麦子也拔出来，等收割的时候再分。耶稣后来在屋里解释：田地是世界，收割是世界的末了，收割的是天使（37–39 节）。分别善恶的事要等到那时，由人子差遣使者去做，不在现在，也不由仆人来做。结局是清楚的：作恶的被丢在火炉里，义人在父的国里发光如同太阳。中间夹着两个短比喻。芥菜种是百种里最小的，长起来却成了树。面酵藏在面里，直到全团发起来。天国开始的时候不起眼，它的结局却很大，它的工作常常是看不见的。<br>
+The parable of the weeds answers a question: if the kingdom has come, why is there still evil in the world? The master says an enemy has done this. The servants want to pull the weeds at once, and the master says no, since the wheat might be uprooted with them, and the sorting will wait for the harvest. Jesus later explains it in the house: the field is the world, the harvest is the end of the age, and the reapers are angels (verses 37–39). The separating of good and evil waits until then and is done by angels sent by the Son of Man; it is not for now and not for the servants. The outcome is plain: evildoers are thrown into the furnace of fire, and the righteous shine like the sun in the kingdom of their Father. Between come two short parables. The mustard seed is the smallest of seeds and grows into a tree. The leaven is hidden in the flour until the whole is leavened. The kingdom is unimpressive at its beginning and large at its end, and much of its work goes unseen.
 
-## 芥菜种、面酵、宝贝和珠子 | Mustard seed, yeast, treasure, and pearl
+## 宝贝、珠子和网（44–52 节） | The treasure, the pearl and the net (verses 44–52)
 
-“天国好像一粒芥菜种……这原是百种里最小的，等到长起来，却比各样的菜都大，且成了树”（太 13:31-32）。“天国好像面酵，有妇人拿来，藏在三斗面里，直等全团都发起来。”（太 13:33）。神的国开始时很小、看不见，却会长大、渗透。“天国好像宝贝藏在地里，人遇见了就把它藏起来，欢欢喜喜地去变卖一切所有的，买这块地。”（太 13:44）。为了神的国放下一切，在发现宝贝的人看来是欢喜的事。<br>
-“The Kingdom of Heaven is like a grain of mustard seed ... But when it is grown, it is greater than the herbs, and becomes a tree” (Matthew 13:31-32). “The Kingdom of Heaven is like yeast, which a woman took, and hid in three measures of meal, until it was all leavened” (Matthew 13:33). God's kingdom begins small and hidden, yet it grows and spreads through everything. “Again, the Kingdom of Heaven is like treasure hidden in the field, which a man found, and hid. In his joy, he goes and sells all that he has, and buys that field” (Matthew 13:44). For someone who has found the treasure, giving up everything for the kingdom is a matter of joy.
+藏在地里的宝贝和重价的珠子是一对。一个人是无意中遇见的，一个人本来就在寻找。两个人做了同一件事：变卖一切所有的去买。头一个人是“欢欢喜喜地”去的（44 节）。他并不觉得吃亏，他知道得着的比舍掉的贵重得多。撒网的比喻和稗子的比喻意思相近：网里各样的都有，到了岸上才分。讲完以后，耶稣问门徒明白了没有，又说受教作天国门徒的文士像一个家主，从库里拿出新的和旧的东西来（52 节）。<br>
+The treasure hidden in the field and the pearl of great price form a pair. One man comes upon it by chance, and the other is already searching. Both do the same thing: sell all they have to buy it. The first goes “in his joy” (verse 44). He does not feel he is losing, because he knows that what he gains is worth far more than what he gives up. The parable of the net is close in meaning to that of the weeds: every kind is in the net, and the sorting happens on the shore. When he has finished, Jesus asks the disciples whether they have understood, and says that a scribe trained for the Kingdom of Heaven is like a householder who brings out of his treasure things new and old (verse 52).
 
-## 新旧的东西 | New and old things
+## 在家乡被厌弃（53–58 节） | Rejected in his own town (verses 53–58)
 
-这一章最后，耶稣说：“凡文士受教作天国的门徒，就像一个家主从他库里拿出新旧的东西来。”（太 13:52）。明白天国的人，能把旧约的应许和耶稣带来的新事连在一起。<br>
-At the end of the chapter Jesus says, “Therefore every scribe who has been made a disciple in the Kingdom of Heaven is like a man who is a householder, who brings out of his treasure new and old things” (Matthew 13:52). Those who understand the kingdom can connect the promises of the Old Testament with the new things Jesus brings.
+这一章的末了是一个实例。家乡的人听了耶稣的教训也希奇，却被自己知道的事挡住了：他是木匠的儿子，他的母亲、弟兄、妹妹他们都认识。他们就厌弃他。他们听见了，却没有明白，正是比喻里说的那种光景。第 58 节说，耶稣因为他们不信，在那里不多行异能了。<br>
+The chapter ends with a live case. The people of his own town are astonished at Jesus' teaching too, and what they already know stands in their way: he is the carpenter's son, and they know his mother, his brothers and his sisters. So they take offense at him. They hear and do not understand, which is the very condition the parables describe. Verse 58 says that Jesus did not do many mighty works there because of their unbelief.

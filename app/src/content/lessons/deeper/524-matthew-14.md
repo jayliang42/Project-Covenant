@@ -3,8 +3,8 @@ title:
   zh: "读马太福音 14 章：五饼二鱼，是我，不要怕"
   en: "Reading Matthew 14: five loaves and two fish; it is I, don't be afraid"
 summary:
-  zh: "希律杀了施洗约翰。耶稣听见了，就退到野地去，许多人跟着他；他怜悯他们，用五个饼两条鱼叫五千人吃饱。当夜，他在海面上走向门徒，说：“你们放心，是我，不要怕！”彼得也在水面上走，看见风甚大就害怕，将要沉下去，耶稣伸手拉住他。"
-  en: "Herod has John the Baptist killed. When Jesus hears, he withdraws to a deserted place; crowds follow, and he has compassion on them, feeding five thousand with five loaves and two fish. That night he walks on the sea toward his disciples, saying, “Cheer up! It is I! Don’t be afraid.” Peter walks on the water too, but seeing the wind he is afraid, begins to sink, and Jesus takes his hand."
+  zh: "希律杀了施洗约翰。耶稣退到野地，怜悯跟来的人，用五个饼两条鱼喂饱他们。夜里他在海面上走到门徒那里，拉住下沉的彼得。"
+  en: "Herod kills John the Baptizer. Jesus withdraws to a deserted place, has compassion on the crowds who follow, and feeds them with five loaves and two fish. At night he walks on the sea to the disciples and catches the sinking Peter."
 unit: read-matthew-mark
 order: 6
 minutes: 7
@@ -36,54 +36,55 @@ study:
 hard:
   q: { zh: "耶稣说彼得是“小信的人”。那么彼得走出船外是错了吗？", en: "Jesus calls Peter “you of little faith.” Was Peter wrong to step out of the boat?" }
   a: { zh: "耶稣说的是彼得为什么“疑惑”（31 节），没有责备他出来。是耶稣叫他“你来吧”（29 节），船上其他人没有出来。彼得的信心让他走了几步，害怕让他沉下去，但他沉下去时喊“主啊，救我”，耶稣立刻伸手拉住他。许多读者在这里看见信心的真实样子：既有勇敢也有软弱，而耶稣在两种时候都在场。", en: "Jesus asks why Peter doubted (verse 31); he does not rebuke him for coming. It was Jesus who said, “Come” (verse 29), and no one else left the boat. Faith carried Peter a few steps, fear made him sink, and as he sank he cried, “Lord, save me!” and Jesus at once took his hand. Many readers see here what faith looks like in practice: both courage and weakness, with Jesus present in both." }
-reflect:
-  - { zh: "门徒说：“我们这里只有五个饼，两条鱼。”你手中有什么看起来很少的东西，可以交给耶稣使用？", en: "The disciples said, “We only have here five loaves and two fish.” What seemingly small thing in your hands could you give to Jesus to use?" }
-  - { zh: "彼得看见风浪就开始下沉。现在有什么“风浪”让你害怕？你可以怎样像彼得一样向主呼求？", en: "Peter began to sink when he saw the wind. What “wind and waves” frighten you now? How could you cry out to the Lord as Peter did?" }
 check:
-  - q: { zh: "谁下令杀了施洗约翰？", en: "Who ordered John the Baptist killed?" }
+  - type: order
+    q: { zh: "把这一章的几件事按先后排好。", en: "Put these events of the chapter in order." }
+    items:
+      - { zh: "耶稣听见约翰的死讯，退到野地", en: "Jesus hears of John's death and withdraws" }
+      - { zh: "五个饼两条鱼喂饱众人", en: "Five loaves and two fish feed the crowd" }
+      - { zh: "耶稣独自上山祷告", en: "Jesus goes up the mountain alone to pray" }
+      - { zh: "彼得在水面上走，将要沉下去", en: "Peter walks on the water and begins to sink" }
+      - { zh: "船上的人都拜耶稣", en: "Those in the boat worship Jesus" }
+    explain: { zh: "退到野地在 13 节，喂饱众人在 19–21 节，上山祷告在 23 节，彼得在 29–30 节，船上的人拜他在 33 节。", en: "The withdrawal is in verse 13, the feeding in 19–21, the prayer on the mountain in 23, Peter in 29–30, and the worship in the boat in 33." }
+  - q: { zh: "门徒说只有五个饼两条鱼，耶稣怎样回答？", en: "The disciples say they have only five loaves and two fish. How does Jesus answer?" }
     options:
-      - { zh: "希律", en: "Herod" }
-      - { zh: "彼拉多", en: "Pilate" }
-      - { zh: "该亚法", en: "Caiaphas" }
+      - { zh: "拿过来给我", en: "Bring them here to me" }
+      - { zh: "再去多买些", en: "Go and buy more" }
+      - { zh: "你们自己吃", en: "Eat them yourselves" }
     answer: 0
-    explain: { zh: "见马太福音 14:1-10。", en: "See Matthew 14:1-10." }
-  - q: { zh: "吃饱以后剩下的零碎装满了几个篮子？", en: "How many baskets of leftovers were gathered?" }
+    explain: { zh: "门徒看见的是不够。耶稣只要他们把手里所有的交给他，然后饼又经门徒的手分给众人。", en: "The disciples see that it is not enough. Jesus asks only that they hand him what they have, and then the bread goes out to the crowd through their hands." }
+  - q: { zh: "彼得将要沉下去的时候，耶稣先做了什么？", en: "When Peter begins to sink, what does Jesus do first?" }
     options:
-      - { zh: "十二个", en: "Twelve" }
-      - { zh: "七个", en: "Seven" }
-      - { zh: "五个", en: "Five" }
+      - { zh: "赶紧伸手拉住他", en: "He at once stretches out his hand and takes hold of him" }
+      - { zh: "先责备他的小信", en: "He first rebukes his little faith" }
+      - { zh: "叫他自己游回船", en: "He tells him to swim back to the boat" }
     answer: 0
-    explain: { zh: "见马太福音 14:20。", en: "See Matthew 14:20." }
-  - q: { zh: "彼得将要沉下去时喊什么？", en: "What did Peter cry as he began to sink?" }
+    explain: { zh: "第 31 节的次序是先伸手拉住，后说“你这小信的人”。彼得喊的只有一句：主啊，救我。", en: "The order in verse 31 is first the hand that catches him, then the words about little faith. Peter's cry is one short sentence: Lord, save me." }
+  - q: { zh: "希律明明忧愁，为什么还是杀了约翰（9 节）？", en: "Herod is grieved. Why does he still have John killed (verse 9)?" }
     options:
-      - { zh: "主啊，救我", en: "Lord, save me!" }
-      - { zh: "我要回船上", en: "I want to go back" }
-      - { zh: "这是谁", en: "Who is this?" }
+      - { zh: "因他起的誓和同席的人", en: "Because of his oath and his guests" }
+      - { zh: "因约翰要带领百姓作乱", en: "Because John was leading a revolt" }
+      - { zh: "因他认定约翰犯了死罪", en: "Because he judged John guilty of a capital crime" }
     answer: 0
-    explain: { zh: "见马太福音 14:30。", en: "See Matthew 14:30." }
+    explain: { zh: "希律先怕百姓，所以没有杀约翰。后来他怕在客人面前失信，就下令杀了。他怕的一直是人。", en: "Herod first feared the people and so did not kill John. Later he feared breaking his word before his guests and gave the order. It was people he feared throughout." }
 ---
 
-## 约翰之死 | The death of John
+## 约翰的死（1–12 节） | The death of John (verses 1–12)
 
-分封的王希律囚禁并杀害了施洗约翰（太 14:1-12）。约翰的门徒把他的尸首领去埋葬，就去告诉耶稣。“耶稣听见了，就上船从那里独自退到野地里去。”（太 14:13）。经文没有多描写耶稣的心情，可是他在这时退到僻静的地方。悲伤的时候，退到神面前是合宜的。<br>
-Herod the tetrarch had imprisoned and killed John the Baptist (Matthew 14:1-12). John's disciples buried him and went to tell Jesus. “Now when Jesus heard this, he withdrew from there in a boat, to a deserted place apart” (Matthew 14:13). The text says little about Jesus' feelings, yet at this moment he withdrew to a quiet place. In grief it is fitting to withdraw to God.
+这一段是倒着讲的：希律听见耶稣的名声，以为是约翰复活了，马太才回头交代约翰是怎么死的。约翰对希律说过，他娶兄弟的妻子是不合理的（4 节）。希律想杀他，又怕百姓。到了生日宴席上，他当众起了誓，就被自己的誓和同席的人困住了。第 9 节说王“忧愁”，却还是吩咐杀了约翰。希律一路怕的都是人：先怕百姓，后怕在客人面前丢脸。约翰说了真话，死在监里。11:11 耶稣说过，妇人所生的没有一个大过他。他的结局也预先指向耶稣自己的结局（17:12）。<br>
+This part is told backwards: Herod hears of Jesus' fame and thinks John has risen, and only then does Matthew go back to tell how John died. John had told Herod that it was not lawful for him to have his brother's wife (verse 4). Herod wanted to kill him and feared the people. At his birthday feast he swore an oath in public and was then trapped by the oath and by his guests. Verse 9 says the king was grieved, and he gave the order to kill John all the same. All along it is people Herod fears: first the crowd, then losing face before his guests. John spoke the truth and died in prison. In 11:11 Jesus said that among those born of women none was greater than he. His end also points ahead to the end of Jesus himself (17:12).
 
-## 就怜悯他们 | He had compassion on them
+## 喂饱五千人（13–21 节） | Feeding the five thousand (verses 13–21)
 
-众人从各城里步行跟随他。“耶稣出来，见有许多的人，就怜悯他们，治好了他们的病人。”（太 14:14）。他本来要独处，看见众人，却先怜悯他们。天晚了，门徒要耶稣叫众人散去，耶稣说：“不用他们去，你们给他们吃吧！”门徒说：“我们这里只有五个饼，两条鱼。”耶稣说：“拿过来给我。”（太 14:16-18）。<br>
-The crowds followed him on foot from the towns. “Jesus went out, and he saw a great multitude. He had compassion on them, and healed their sick” (Matthew 14:14). He had meant to be alone, yet seeing the crowds he had compassion first. When evening came, the disciples wanted him to send the crowds away, but Jesus said, “They don’t need to go away. You give them something to eat.” They said, “We only have here five loaves and two fish.” He said, “Bring them here to me” (Matthew 14:16-18).
+耶稣听见约翰的死讯，就独自退到野地去。众人步行跟来，他想独处的打算被打断了。第 14 节说他看见许多人，就怜悯他们，治好了他们的病人。天晚了，门徒的办法是叫众人散开各自去买。耶稣说：你们给他们吃吧。门徒算了算手里的：只有五个饼，两条鱼。耶稣说：拿过来给我。这四句对话是这件事的骨架。门徒看见的是不够，耶稣要的只是他们把所有的交给他。他望着天祝福，擘开，递给门徒，门徒再递给众人。饼是从门徒手里分出去的。结果所有人吃饱，剩下的零碎装满了十二个篮子。旷野里有饼吃，让人想起以色列人在旷野得吗哪的事（出 16 章）。<br>
+When Jesus hears of John's death he withdraws by himself to a deserted place. The crowds follow on foot, and his plan to be alone is interrupted. Verse 14 says he saw a great multitude, had compassion on them and healed their sick. Evening comes, and the disciples' solution is to send the crowds away to buy food for themselves. Jesus says: you give them something to eat. The disciples count what they hold: only five loaves and two fish. Jesus says: bring them here to me. These four lines of dialogue are the frame of the event. The disciples see that there is not enough, and all Jesus asks is that they hand over what they have. He looks up to heaven, blesses, breaks, and gives to the disciples, and the disciples give to the crowds. The bread goes out through the disciples' hands. In the end everyone is filled, and the broken pieces left over fill twelve baskets. Bread in the wilderness recalls Israel receiving manna in the wilderness (Exodus 16).
 
-## 他们都吃饱了 | They all ate and were filled
+## 海面上（22–33 节） | On the sea (verses 22–33)
 
-耶稣吩咐众人坐在草地上，“就拿着这五个饼，两条鱼，望着天祝福，擘开饼，递给门徒，门徒又递给众人。他们都吃，并且吃饱了”（太 14:19-20）。剩下的零碎装满了十二个篮子，“吃的人，除了妇女孩子，约有五千”（太 14:21）。耶稣用门徒手中少少的东西，供应了许多人，也让门徒亲手把饼递出去。<br>
-Jesus had the crowds sit on the grass, “and he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves to the disciples, and the disciples gave to the multitudes. They all ate, and were filled” (Matthew 14:19-20). Twelve baskets of leftovers were gathered, and “Those who ate were about five thousand men, in addition to women and children” (Matthew 14:21). Jesus used the little the disciples had to feed many, and let the disciples hand out the bread themselves.
+耶稣催门徒上船先走，自己上山祷告，直到晚上还是独自一人。门徒是照他的吩咐上船的，却遇上了逆风。照耶稣的话去做的人，也会遇到风浪。夜里四更天，耶稣在海面上向他们走来。门徒以为是鬼怪，害怕得喊叫起来。耶稣说：放心，是我，不要怕。只有马太记了彼得的事。彼得请求从水面上走到耶稣那里去，耶稣说“你来吧”，他就真的在水面上走了。后来他看见风大，就害怕，开始下沉。他喊：主啊，救我！耶稣赶紧伸手拉住他，然后才说他小信。耶稣先拉住他，然后才责备他。彼得的事，本课的“难点”还有讨论。他们上了船，风就住了。船上的人都拜耶稣，说他真是神的儿子（33 节）。8:27 平静风浪以后，门徒问“这是怎样的人”，到这里他们有了回答。<br>
+Jesus makes the disciples get into the boat and go ahead, and he goes up the mountain to pray, and when evening comes he is still there alone. The disciples board the boat at his command, and they meet a contrary wind. Those who do what Jesus says can still run into wind and waves. In the fourth watch of the night Jesus comes to them walking on the sea. The disciples think it is a ghost and cry out in fear. Jesus says: cheer up, it is I, do not be afraid. Only Matthew tells of Peter. Peter asks to come to Jesus on the water, Jesus says “Come,” and he does walk on the water. Then he sees that the wind is strong, is afraid, and begins to sink. He cries, “Lord, save me!” Jesus immediately stretches out his hand and takes hold of him, and only then speaks of his little faith. The rescue comes first and the rebuke second. The hard spot in this lesson says more about Peter. They get into the boat and the wind stops. Those in the boat worship Jesus and say he is the Son of God (verse 33). After the calming of the storm in 8:27 the disciples asked what kind of man this was, and here they have an answer.
 
-## 是我，不要怕 | It is I, don't be afraid
+## 革尼撒勒（34–36 节） | Gennesaret (verses 34–36)
 
-散了众人以后，耶稣独自上山祷告。门徒的船在海中，“因风不顺，被浪摇撼”。夜里四更天，耶稣在海面上走过来，门徒以为是鬼怪，害怕喊叫。耶稣连忙对他们说：“你们放心，是我，不要怕！”（太 14:23-27）。在最黑暗、最害怕的时候，耶稣来到他们那里。讲害怕的时候怎样刚强壮胆的那一课谈了怎样面对恐惧。<br>
-After sending the crowds away, Jesus went up the mountain alone to pray. The disciples' boat was in the middle of the sea, “distressed by the waves, for the wind was contrary.” In the fourth watch of the night Jesus came to them walking on the sea, and they cried out in fear, thinking he was a ghost. Immediately Jesus spoke to them, saying, “Cheer up! It is I! Don’t be afraid.” (Matthew 14:23-27). In the darkest and most frightening hour, Jesus came to them. The lesson on courage discusses facing fear.
-
-## 主啊，救我 | Lord, save me
-
-彼得说：“主，如果是你，请叫我从水面上走到你那里去。”耶稣说：“你来吧。”彼得就在水面上走，只因见风甚大，就害怕，将要沉下去，便喊着说：“主啊，救我！”（太 14:28-30）。“耶稣赶紧伸手拉住他”（太 14:31）。彼得的信心软弱，可是他知道该向谁呼求，耶稣也立刻伸手。船上的人都拜他，说他是神的儿子（太 14:33）。<br>
-Peter said, “Lord, if it is you, command me to come to you on the waters.” Jesus said, “Come!” Peter walked on the water, but when he saw that the wind was strong, he was afraid, and beginning to sink, he cried out, saying, “Lord, save me!” (Matthew 14:28-30). “Immediately Jesus stretched out his hand, took hold of him” (Matthew 14:31). Peter's faith was weak, yet he knew whom to call on, and Jesus reached out at once. Those in the boat worshiped him and called him the Son of God (Matthew 14:33).
+过了海，那里的人一认出耶稣，就把周围的病人都带来，只求摸他的衣裳䍁子，摸着的人都好了。9:20–22 里有一个妇人这样摸过，现在许多人都这样来。这一章开头是一个王，他听见耶稣的名声就不安。结尾是一群普通人，他们认出耶稣就把病人带来。<br>
+On the other side, as soon as the people recognize Jesus they bring all the sick from the region around, asking only to touch the fringe of his garment, and all who touch it are made well. In 9:20–22 one woman touched it in this way, and now many come like her. The chapter opens with a king who hears of Jesus' fame and is uneasy. It ends with ordinary people who recognize Jesus and bring him their sick.

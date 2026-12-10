@@ -3,8 +3,8 @@ title:
   zh: "读马太福音 6 章：在暗中察看的父"
   en: "Reading Matthew 6: the Father who sees in secret"
 summary:
-  zh: "耶稣教导施舍、祷告、禁食不要叫人看见，要在暗中做，在暗中察看的父必报答。他教门徒主祷文。又说不要为自己积攒财宝在地上，一个人不能事奉两个主；不要为生命忧虑吃什么喝什么，天父知道你们需要这一切，要先求他的国和他的义。"
-  en: "Jesus teaches that giving, prayer, and fasting should be done in secret, not to be seen, and the Father who sees in secret will reward. He teaches the Lord's Prayer. He says do not store up treasures on earth; no one can serve two masters; do not worry about what to eat or drink, for the Father knows your needs; seek first his Kingdom and his righteousness."
+  zh: "耶稣说施舍、祷告、禁食要行在暗中，天父在暗中察看。他教门徒怎样祷告，又叫他们不要为吃穿忧虑，要先求神的国和神的义。"
+  en: "Jesus says that giving, prayer and fasting are to be done in secret, where the Father sees. He teaches the disciples how to pray, and tells them not to be anxious about food and clothing and to seek first God's kingdom and his righteousness."
 unit: read-matthew-mark
 order: 2
 minutes: 7
@@ -36,66 +36,60 @@ study:
 hard:
   q: { zh: "耶稣说“不要为明天忧虑”。那么为将来储蓄、买保险、做计划是错的吗？", en: "Jesus says do not worry about tomorrow. Is saving, buying insurance, or planning wrong?" }
   a: { zh: "耶稣禁止的是“忧虑”，就是被将来的需要辖制、好像没有天父一样；他没有禁止预备。圣经在别处称赞蚂蚁预备粮食（箴 6:6-8），保罗也劝人做工养家（提前 5:8）。耶稣的话针对的是心的方向：财宝在哪里，心就在哪里。有计划和储蓄，同时信靠天父、不被钱财掌控、乐意分享，两者可以并存。", en: "Jesus forbids worry, being ruled by future needs as if there were no Father; he does not forbid preparation. Scripture elsewhere praises the ant for storing food (Proverbs 6:6-8), and Paul urges people to work and provide for their families (1 Timothy 5:8). Jesus addresses the direction of the heart: where your treasure is, there your heart is. One can plan and save while trusting the Father, not being ruled by money, and sharing gladly." }
-reflect:
-  - { zh: "你做的好事里，有没有哪一件，其实很在意别人看见？", en: "Among the good things you do, is there one where you care a lot about being seen?" }
-  - { zh: "“你的财宝在哪里，你的心也在那里。”从你的时间和金钱的去向看，你的心在哪里？", en: "“Where your treasure is, there your heart will be also.” Judging by where your time and money go, where is your heart?" }
 check:
-  - q: { zh: "耶稣说施舍时要怎样？", en: "How does Jesus say to give to the needy?" }
+  - q: { zh: "施舍、祷告、禁食三段里，重复出现的是哪一句话？", en: "Which sentence is repeated in the three parts on giving, prayer and fasting?" }
     options:
-      - { zh: "不要叫左手知道右手所做的", en: "Do not let your left hand know what your right hand does" }
-      - { zh: "在会堂里吹号", en: "Sound a trumpet in the synagogue" }
-      - { zh: "记在账上给人看", en: "Keep a public record" }
+      - { zh: "你父在暗中察看", en: "Your Father sees in secret" }
+      - { zh: "你们要先求他的国", en: "Seek first his kingdom" }
+      - { zh: "不要为明天忧虑", en: "Do not be anxious for tomorrow" }
     answer: 0
-    explain: { zh: "见马太福音 6:3。", en: "See Matthew 6:3." }
-  - q: { zh: "耶稣说一个人不能事奉哪两个主？", en: "Which two masters does Jesus say one cannot serve?" }
+    explain: { zh: "这句话在第 4、6、18 节各出现一次。耶稣关心的是这些事做给谁看，他没有反对这些事本身。", en: "The sentence occurs in verses 4, 6 and 18. Jesus is concerned with whom these things are done for, and he is not against the things themselves." }
+  - type: order
+    q: { zh: "把主祷文里的祈求按先后排好。", en: "Put these requests of the Lord's Prayer in order." }
+    items:
+      - { zh: "愿人都尊你的名为圣", en: "May your name be kept holy" }
+      - { zh: "愿你的国降临", en: "Let your Kingdom come" }
+      - { zh: "我们日用的饮食，今日赐给我们", en: "Give us today our daily bread" }
+      - { zh: "免我们的债", en: "Forgive us our debts" }
+      - { zh: "救我们脱离凶恶", en: "Deliver us from evil" }
+    explain: { zh: "前面的祈求关乎神的名、国、旨意，后面的才关乎人的饮食、赦免和保守。这个次序本身就是教导。", en: "The first requests concern God's name, kingdom and will, and only then come bread, forgiveness and keeping. The order itself teaches." }
+  - q: { zh: "耶稣用飞鸟和百合花的例子，要说明什么？", en: "What does Jesus mean to show by the birds and the lilies?" }
     options:
-      - { zh: "神和玛门", en: "God and mammon" }
-      - { zh: "父亲和母亲", en: "Father and mother" }
-      - { zh: "罗马和以色列", en: "Rome and Israel" }
+      - { zh: "神既看顾它们，更要看顾你们", en: "God cares for them, and much more for you" }
+      - { zh: "人应当像鸟一样，不必做工", en: "People should stop working, like the birds" }
+      - { zh: "衣服和饮食都是无关紧要的", en: "Food and clothing do not matter at all" }
     answer: 0
-    explain: { zh: "“玛门”指钱财。见马太福音 6:24。", en: "Mammon means wealth. See Matthew 6:24." }
-  - q: { zh: "耶稣说要先求什么？", en: "What does Jesus say to seek first?" }
+    explain: { zh: "两个例子都是从小推到大：神尚且养活飞鸟、妆饰野草，何况他的儿女。耶稣没有叫人不做工。", en: "Both examples argue from the lesser to the greater: God feeds birds and clothes grass, and how much more his children. Jesus does not tell anyone to stop working." }
+  - q: { zh: "主祷文之后，耶稣单单挑出哪一件事再讲了一遍（14–15 节）？", en: "After the Lord's Prayer, which one matter does Jesus single out to repeat (verses 14–15)?" }
     options:
-      - { zh: "他的国和他的义", en: "His Kingdom and his righteousness" }
-      - { zh: "衣食", en: "Food and clothing" }
-      - { zh: "名声", en: "Reputation" }
+      - { zh: "饶恕别人的过犯", en: "Forgiving others their trespasses" }
+      - { zh: "每天按时的祷告", en: "Praying at set times daily" }
+      - { zh: "祈求日用的饮食", en: "Asking for daily bread" }
     answer: 0
-    explain: { zh: "见马太福音 6:33。", en: "See Matthew 6:33." }
+    explain: { zh: "耶稣说，饶恕人的，天父也饶恕他；不饶恕人的，天父也不饶恕他。求赦免和饶恕人是连在一起的。", en: "Jesus says that the Father forgives those who forgive, and does not forgive those who do not. Asking for pardon and pardoning others go together." }
 ---
 
-## 不要在人面前行善 | Not doing good to be seen
+## 做给谁看（1–4 节） | Done for whom (verses 1–4)
 
-耶稣说：“你们要小心，不可将善事行在人的面前，故意叫他们看见，若是这样，就不能得你们天父的赏赐了”（太 6:1）。他接着用三个例子说明：施舍、祷告和禁食。<br>
-Jesus says, “Be careful that you don’t do your charitable giving before men, to be seen by them, or else you have no reward from your Father who is in heaven” (Matthew 6:1). He then gives three examples: giving, prayer, and fasting.
+第 1 节是下面三段的总纲：善事不可故意行在人面前叫人看见。耶稣没有反对施舍、祷告、禁食，三段都用“你施舍的时候”“你祷告的时候”这样的话开头，他认定门徒会做这些事。他问的是做给谁看。5:16 说过门徒的好行为要叫人看见，那里的目的是叫人把荣耀归给天父，这里说的是为自己得人的荣耀。在人面前吹号的人“已经得了他们的赏赐”（2 节），人的称赞就是全部。“不要叫左手知道右手所做的”是说连自己也不要在心里记功。<br>
+Verse 1 is the heading for the three parts that follow: good deeds are not to be done before people in order to be seen. Jesus is not against giving, prayer or fasting; each part begins with words like “when you give” and “when you pray,” and he takes it for granted that disciples will do these things. His question is for whom they are done. Matthew 5:16 said the disciples' good works should be seen, and there the aim was that people would give glory to the Father, while here the aim is to get glory for oneself. Those who sound a trumpet before people have received their reward (verse 2), and human praise is all of it. Not letting the left hand know what the right hand does means not even keeping a private tally of one's own merit.
 
-每个例子的结构都差不多：假冒为善的人做这些事是“故意叫人看见”，耶稣说“他们已经得了他们的赏赐”，也就是得到了人的称赞；跟随耶稣的人却要在暗中做。三段都以同一句话作结：“你父在暗中察看，必然报答你”（太 6:6）。<br>
-Each example follows a similar pattern: hypocrites do these things “that they may be seen by men,” and Jesus says, “they have received their reward,” namely people's praise; his followers are to do them in secret. All three end on the same note: “your Father who sees in secret will reward you openly” (Matthew 6:6).
+## 祷告和主祷文（5–15 节） | Prayer and the Lord's Prayer (verses 5–15)
 
-- **施舍**：“不要叫左手知道右手所做的”（太 6:3）。<br>
-  **Giving**: “don’t let your left hand know what your right hand does” (Matthew 6:3).
-- **祷告**：“要进你的内屋，关上门，祷告你在暗中的父”（太 6:6）。接着耶稣教门徒主祷文（太 6:9-13）。<br>
-  **Prayer**: “enter into your inner room, and having shut your door, pray to your Father who is in secret” (Matthew 6:6). Jesus then teaches the Lord's Prayer (Matthew 6:9-13).
-- **禁食**：“要梳头洗脸，不叫人看出你禁食来”（太 6:17-18）。<br>
-  **Fasting**: “anoint your head, and wash your face” so that others do not notice you are fasting (Matthew 6:17-18).
+耶稣纠正了两种祷告。一种是站在人多的地方祷告给人看（5 节）。一种是话多，以为重复就能叫神垂听（7 节）。纠正第二种的理由在第 8 节：没有祈求以先，父早已知道所需用的。祷告的用处因此不在于把消息告诉神，也不在于说动他。然后耶稣给了一个样式。称呼是“我们在天上的父”，祷告的人是以儿女的身份来的，而且用的是“我们”。前三个祈求都关乎神：他的名，他的国，他的旨意。后面的祈求才关乎人的需要：今天的饮食，罪债的赦免，试探中的保守。次序本身就是教导，和第 33 节“先求他的国”是一个意思。主祷文之后，耶稣只挑出一条再讲一遍，就是饶恕（14–15 节）。求神免自己的债的人，自己也要免别人的债，18 章有一个比喻专讲这件事。<br>
+Jesus corrects two kinds of prayer. One is praying in busy places in order to be seen (verse 5). The other is using many words, as though repetition would make God listen (verse 7). The reason for correcting the second is in verse 8: the Father knows what is needed before anyone asks. So prayer does not serve to inform God or to talk him round. Then Jesus gives a pattern. The address is “Our Father in heaven”: the one praying comes as a child, and says “our.” The first three requests concern God: his name, his kingdom, his will. Only then come the requests about human need: bread for today, forgiveness of debts, keeping in temptation. The order itself teaches, and it says the same as verse 33 about seeking his kingdom first. After the prayer Jesus picks out one point alone to repeat, which is forgiveness (verses 14–15). Whoever asks God to cancel his debts must cancel the debts of others, and chapter 18 has a parable on exactly this.
 
-耶稣没有禁止在公开场合祷告或行善，他在 5 章还说“你们的光也当这样照在人前”（太 5:16）。这里针对的是做事的动机：是为了让人看见，还是做给天父看。<br>
-Jesus does not forbid praying or doing good in public; in chapter 5 he even says, “Even so, let your light shine before men” (Matthew 5:16). The issue here is motive: whether we act to be seen by people or for our Father.
+## 禁食（16–18 节） | Fasting (verses 16–18)
 
-## 财宝和两个主 | Treasure and two masters
+这是第三个例子，格式和前两个一样：不可像假冒为善的人，他们已经得了赏赐；你要在暗中做，父在暗中察看。禁食的人照常梳头洗脸，旁人看不出来。三段里重复的那句话是这一章前半的中心：父在暗中察看。没有人看见的地方，仍然有一位在看。这句话对做给人看的人是警告，对默默去做的人是安慰。<br>
+This is the third example, and it follows the form of the first two: do not be like the hypocrites, who have received their reward; do it in secret, where the Father sees. The one who fasts washes and grooms as usual, and nobody can tell. The sentence repeated in all three parts is the center of the first half of the chapter: the Father sees in secret. Where no person is looking, one is still looking. To those who act for show this is a warning, and to those who act quietly it is a comfort.
 
-“不要为自己积攒财宝在地上……只要积攒财宝在天上……因为你的财宝在哪里，你的心也在那里”（太 6:19-21）。“一个人不能事奉两个主……你们不能又事奉神，又事奉玛门”（太 6:24）。和合本小字注明，“玛门”是“财利的意思”。<br>
-“Don’t lay up treasures for yourselves on the earth ... but lay up for yourselves treasures in heaven ... for where your treasure is, there your heart will be also” (Matthew 6:19-21). “No one can serve two masters ... You can’t serve both God and Mammon” (Matthew 6:24). The Chinese Union Version's note explains that Mammon means wealth.
+## 财宝、眼睛和两个主（19–24 节） | Treasure, the eye and two masters (verses 19–24)
 
-前面讲的是要谁看见我们，这里讲的是我们把心放在哪里。两段问的是同一个问题：我们为谁而活？<br>
-The earlier section asks whom we want to see us; this one asks where we set our hearts. Both ask the same question: whom do we live for?
+后半章从“赏赐”转到“财宝”。地上的财宝会被虫咬，会锈坏，会被偷，天上的不会。第 21 节说出了更深一层的理由：财宝在哪里，心也在那里。人的心跟着他看重的东西走。眼睛的比方说的是人注目的方向，眼睛看什么，全身就跟着亮或暗。第 24 节把话说到底：一个人不能事奉两个主。“玛门”指钱财。耶稣把钱财说成一个可以事奉的主，它会要人的忠心。<br>
+The second half of the chapter moves from “reward” to “treasure.” Treasure on earth can be eaten by moths, can rust and can be stolen, and treasure in heaven cannot. Verse 21 gives the further reason: where the treasure is, the heart is also. A person's heart follows what he values. The saying about the eye concerns where a person fixes his gaze, and the whole body is light or dark according to what the eye looks at. Verse 24 takes the matter to its end: no one can serve two masters. “Mammon” means wealth. Jesus speaks of wealth as a master that can be served, one that asks for a person's loyalty.
 
-## 不要忧虑 | Do not worry
+## 不要忧虑（25–34 节） | Do not be anxious (verses 25–34)
 
-“所以我告诉你们，不要为生命忧虑吃什么，喝什么；为身体忧虑穿什么……你们看那天上的飞鸟，也不种，也不收，也不积蓄在仓里，你们的天父尚且养活牠。你们不比飞鸟贵重得多吗？”（太 6:25-26）。<br>
-“Therefore I tell you, don’t be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear ... See the birds of the sky, that they don’t sow, neither do they reap, nor gather into barns. Your heavenly Father feeds them. Aren’t you of much more value than they?” (Matthew 6:25-26).
-
-“所以”这个词，把不要忧虑和前面连在一起：既然我们的财宝在天上，天父也看顾我们，就可以放下忧虑。“你们要先求他的国和他的义，这些东西都要加给你们了。所以，不要为明天忧虑，因为明天自有明天的忧虑；一天的难处一天当就够了”（太 6:33-34）。<br>
-The word “therefore” ties this section to what comes before: since our treasure is in heaven and our Father cares for us, we can put down our worry. “But seek first God’s Kingdom, and his righteousness; and all these things will be given to you as well. Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient” (Matthew 6:33-34).
-
-“登山宝训：一段一段读马太福音 5–7 章”一课介绍整篇登山宝训，“禁食：为什么，怎样做”和“忧虑的时候”两课把这一章的教导用在生活里，“表里如一：人前和暗中一样”一课讲人前人后的一致。<br>
-The lesson on the Sermon on the Mount introduces the whole sermon, the lessons on fasting and on anxiety apply this chapter to daily life, and the lesson on being the same inside and out discusses living the same in public and in private.
+第 25 节用“所以”开头，接着上文。不事奉钱财的人会问：那么吃什么，穿什么？耶稣的回答是叫他们看。飞鸟不种不收，天父养活它们。百合花不劳苦不纺线，所罗门最荣华的时候穿的还不如它。两个例子用的是同一种推理：神尚且这样看顾鸟和草，何况你们呢。他称门徒为“小信的人”（30 节），忧虑的根子在于不信父会看顾。第 32 节又说了一遍第 8 节的话：你们需用的，天父是知道的。然后是这一章的总结：先求他的国和他的义，这些东西都要加给你们（33 节）。“先”说的是次序，耶稣没有说饮食衣服不要紧。储蓄和计划算不算忧虑，本课的“难点”有说明。<br>
+Verse 25 begins with “therefore” and follows from what came before. Someone who does not serve wealth will ask what he is then to eat and wear. Jesus answers by telling them to look. The birds neither sow nor reap, and the heavenly Father feeds them. The lilies neither toil nor spin, and Solomon in all his glory was not dressed like one of them. Both examples reason the same way: if God cares like this for birds and grass, how much more for you. He calls the disciples people “of little faith” (verse 30), and the root of anxiety is not trusting that the Father will care for them. Verse 32 says again what verse 8 said: the heavenly Father knows what you need. Then comes the conclusion of the chapter: seek first his kingdom and his righteousness, and all these things will be given as well (verse 33). “First” is about order, and Jesus does not say that food and clothing are unimportant. The hard spot in this lesson takes up whether saving and planning count as anxiety.

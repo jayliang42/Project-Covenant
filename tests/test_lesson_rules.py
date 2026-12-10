@@ -55,6 +55,14 @@ class Headings(unittest.TestCase):
         self.assertEqual(rules.check_headings(lesson(), body), [])
         self.assertEqual(rules.heading_verses("## 一段（10:13–16）| A part (10:13–16)", 10), set(range(13, 17)))
 
+    def test_a_part_chapter_lesson_is_measured_against_its_own_verses(self):
+        fm = lesson(title={"zh": "读马可福音 10:13-31：小孩子和富有的人", "en": "Reading Mark 10:13-31: children and a rich man"})
+        self.assertEqual(rules.verse_span(fm), (13, 31))
+        body = "## 小孩子（13–16 节）| Children (verses 13–16)\n\n## 富有的人（17–31 节）| A rich man (verses 17–31)\n"
+        self.assertEqual(rules.check_headings(fm, body), [])
+        short = "## 小孩子（13–16 节）| Children (verses 13–16)\n"
+        self.assertTrue(any("cover 4 of 19" in m for m in rules.check_headings(fm, short)))
+
     def test_verse_numbers_in_the_body(self):
         body = "门徒责备人（13 节），后来又争论（99 节）。<br>\nThe disciples rebuked them.\n"
         self.assertEqual(len(rules.check_verse_numbers(lesson(), body)), 1)

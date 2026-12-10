@@ -3,8 +3,8 @@ title:
   zh: "读马太福音 18 章：像小孩子，找迷羊，饶恕七十个七次"
   en: "Reading Matthew 18: like a child, seeking the lost sheep, forgiving seventy times seven"
 summary:
-  zh: "门徒问天国里谁是最大的，耶稣叫一个小孩子站在他们中间，说要回转像小孩子。他警告不可绊倒小子，讲一百只羊里走失一只的比喻，又教导弟兄得罪你时怎样去劝。彼得问要饶恕几次，耶稣说七十个七次，并讲了一个不饶恕人的仆人的比喻。"
-  en: "The disciples ask who is greatest in the Kingdom; Jesus sets a child among them and says to turn and become like children. He warns against causing little ones to stumble, tells of the one lost sheep out of a hundred, and teaches how to approach a brother who sins against you. Peter asks how often to forgive; Jesus says seventy times seven, and tells of an unforgiving servant."
+  zh: "门徒问谁最大，耶稣叫一个小孩子站在当中。他讲到不可绊倒小子，天父寻找迷羊，弟兄犯罪怎样挽回，又用欠债仆人的比喻讲饶恕。"
+  en: "The disciples ask who is the greatest, and Jesus sets a little child among them. He speaks of not causing little ones to stumble, of the Father seeking the stray sheep, of how to win back a brother who sins, and of forgiveness in the parable of the indebted servant."
 unit: read-matthew-mark
 order: 7
 minutes: 8
@@ -36,59 +36,59 @@ study:
 hard:
   q: { zh: "“七十个七次”是说受了伤害也要一直忍受、不能保护自己吗？", en: "Does “seventy times seven” mean one must keep enduring harm without protecting oneself?" }
   a: { zh: "饶恕是放下报复和怨恨，把公道交给神；它不等于假装没有发生，也不等于必须恢复以前的关系或继续留在危险中。同一章里耶稣教导要指出弟兄的过错（15 节），必要时由教会处理（17 节）。面对反复的伤害或虐待，寻求安全、设立界线、让当事人承担后果，和饶恕并不矛盾。饶恕常常需要时间，也可以寻求牧者或专业人士的帮助。", en: "Forgiveness means letting go of revenge and resentment and leaving justice to God; it does not mean pretending nothing happened, nor that the relationship must be restored as before, nor remaining in danger. In this same chapter Jesus teaches pointing out a brother's fault (verse 15) and, if needed, involving the church (verse 17). In the face of repeated harm or abuse, seeking safety, setting boundaries, and letting the wrongdoer bear consequences do not contradict forgiveness. Forgiveness often takes time, and help from a pastor or professional is appropriate." }
-reflect:
-  - { zh: "“凡自己谦卑像这小孩子的，他在天国里就是最大的。”在你的生活里，谦卑会是什么样子？", en: "“Whoever therefore humbles himself as this little child is the greatest in the Kingdom of Heaven.” What would humility look like in your life?" }
-  - { zh: "你记得自己被神赦免了多少吗？这会怎样影响你对待得罪你的人？", en: "Do you remember how much God has forgiven you? How might that shape the way you treat someone who has wronged you?" }
 check:
-  - q: { zh: "耶稣说天国里谁是最大的？", en: "Who does Jesus say is greatest in the Kingdom?" }
+  - type: order
+    q: { zh: "弟兄得罪了你又不肯听，把耶稣说的步骤按先后排好。", en: "Your brother sins against you and will not listen. Put the steps Jesus gives in order." }
+    items:
+      - { zh: "只有他和你在一处时指出他的错", en: "Show him his fault when the two of you are alone" }
+      - { zh: "另外带一两个人同去", en: "Take one or two others with you" }
+      - { zh: "告诉教会", en: "Tell it to the assembly" }
+      - { zh: "看他像外邦人和税吏一样", en: "Treat him as a Gentile and a tax collector" }
+    explain: { zh: "这些步骤在 15–17 节。每一步都把知道的人限制在最小范围，目的是得着弟兄。", en: "The steps are in verses 15–17. Each keeps the number who know as small as possible, and the aim is to gain the brother." }
+  - q: { zh: "迷羊的比喻在这一章里要说明什么（14 节）？", en: "What does the parable of the stray sheep show in this chapter (verse 14)?" }
     options:
-      - { zh: "自己谦卑像小孩子的", en: "Whoever humbles himself like a little child" }
-      - { zh: "最有学问的", en: "The most learned" }
-      - { zh: "最早跟从他的", en: "The first to follow him" }
+      - { zh: "天父不愿小子里失丧一个", en: "The Father wills that none of the little ones perish" }
+      - { zh: "九十九只羊并不重要", en: "The ninety-nine sheep do not matter" }
+      - { zh: "走迷的羊应当受惩罚", en: "The stray sheep should be punished" }
     answer: 0
-    explain: { zh: "见马太福音 18:4。", en: "See Matthew 18:4." }
-  - q: { zh: "一百只羊走失一只，牧人怎样做？", en: "When one of a hundred sheep goes astray, what does the shepherd do?" }
+    explain: { zh: "耶稣的结论是天父不愿意这小子里失丧一个。门徒对走迷的人的态度，要照着天父的态度。", en: "Jesus concludes that the Father does not will that one of these little ones should perish. The disciples' attitude to one who strays is to follow the Father's." }
+  - q: { zh: "比喻里的王为什么责备头一个仆人？", en: "Why does the king in the parable rebuke the first servant?" }
     options:
-      - { zh: "撇下九十九只，去找那一只", en: "Leaves the ninety-nine and seeks the one" }
-      - { zh: "不管它", en: "Ignores it" }
-      - { zh: "再买一只", en: "Buys another" }
+      - { zh: "他蒙了怜恤却不怜恤同伴", en: "He received mercy and showed none to his fellow servant" }
+      - { zh: "他一直没有把债还清", en: "He never repaid the debt" }
+      - { zh: "他在算帐的时候说了谎", en: "He lied when the accounts were settled" }
     answer: 0
-    explain: { zh: "见马太福音 18:12。", en: "See Matthew 18:12." }
-  - q: { zh: "彼得问饶恕几次，耶稣怎样回答？", en: "How did Jesus answer Peter's question about how often to forgive?" }
+    explain: { zh: "王已经免了他的大债。王责备他，是因为他不肯像王怜恤他那样怜恤欠他小债的同伴。", en: "The king had already cancelled his great debt. The rebuke is that he would not show his fellow servant, who owed little, the mercy the king had shown him." }
+  - q: { zh: "耶稣说，怎样才能进天国（3 节）？", en: "What does Jesus say is needed to enter the Kingdom of Heaven (verse 3)?" }
     options:
-      - { zh: "七十个七次", en: "Seventy times seven" }
-      - { zh: "七次", en: "Seven times" }
-      - { zh: "三次", en: "Three times" }
+      - { zh: "回转，变成小孩子的样式", en: "To turn and become like little children" }
+      - { zh: "在门徒中间作最大的", en: "To be the greatest among the disciples" }
+      - { zh: "饶恕弟兄满了七次", en: "To forgive a brother a full seven times" }
     answer: 0
-    explain: { zh: "见马太福音 18:21-22。", en: "See Matthew 18:21-22." }
+    explain: { zh: "门徒问谁最大，耶稣说不变成小孩子的样式连进都进不去。小孩子的样式指自己谦卑。", en: "The disciples ask who is greatest, and Jesus says that without becoming like children they will not enter at all. Being like a child means humbling oneself." }
 ---
 
-## 天国里谁是最大的？ | Who is greatest?
+## 谁是最大的（1–5 节） | Who is the greatest (verses 1–5)
 
-门徒问：“天国里谁是最大的？”耶稣叫一个小孩子站在他们当中，说：“你们若不回转，变成小孩子的样式，断不得进天国。”（太 18:1-3）。在当时，小孩子没有地位，也不能为自己争什么。耶稣说，“凡自己谦卑像这小孩子的，他在天国里就是最大的”（太 18:4）。<br>
-The disciples asked, “Who then is greatest in the Kingdom of Heaven?” Jesus set a little child among them and said, “unless you turn, and become as little children, you will in no way enter into the Kingdom of Heaven” (Matthew 18:1-3). In that world children had no status and could claim nothing for themselves. Jesus said, “Whoever therefore humbles himself as this little child is the greatest in the Kingdom of Heaven” (Matthew 18:4).
+门徒问的是天国里的排名。耶稣的回答先退了一步：若不回转，变成小孩子的样式，连进都进不去（3 节）。第 4 节说明了小孩子的样式指什么：自己谦卑。小孩子没有地位可以依仗，凡事要靠别人。然后耶稣把话转了一个方向。门徒关心自己有多大，耶稣叫他们去接待小的：为他的名接待一个这样的小孩子，就是接待他。这一章以下的话都从这里出来，讲的是在门徒中间怎样对待那些弱小的、走迷的、得罪了自己的人。<br>
+The disciples ask about rank in the Kingdom of Heaven. Jesus' answer first steps back: unless they turn and become like little children they will not get in at all (verse 3). Verse 4 says what being like a child means: humbling oneself. A child has no standing to lean on and depends on others for everything. Then Jesus turns the matter around. The disciples care about how great they are, and Jesus tells them to receive the small: whoever receives one such little child in his name receives him. The rest of the chapter flows from here and concerns how, among disciples, to treat the weak, the straying and those who have wronged us.
 
-## 不可使小子跌倒 | Do not cause little ones to stumble
+## 不可绊倒小子（6–9 节） | Do not cause little ones to stumble (verses 6–9)
 
-“凡使这信我的一个小子跌倒的，倒不如把大磨石拴在这人的颈项上，沉在深海里。”（太 18:6）。耶稣对伤害软弱者的人说了很重的话。接着他说，若是手、脚、眼睛叫你跌倒，就要除掉（太 18:8-9）。解经者普遍认为这是夸张的说法，意思是要认真对待罪，宁可付上代价也要远离；它并不是叫人伤害自己的身体。如果你有伤害自己的念头，请立刻找可信任的人或当地的紧急求助电话。<br>
-“But whoever causes one of these little ones who believe in me to stumble, it would be better for him if a huge millstone were hung around his neck, and that he were sunk in the depths of the sea” (Matthew 18:6). Jesus speaks sternly to those who harm the vulnerable. He goes on to say that if a hand, foot, or eye causes you to stumble, you should be rid of it (Matthew 18:8-9). Interpreters widely agree that this is deliberate overstatement: take sin seriously and turn away from it whatever it costs. It is no instruction to harm one's body. If you have thoughts of harming yourself, please reach out right away to someone you trust or to your local crisis line.
+“小子”在这里指信耶稣的人里那些容易被忽视、容易跌倒的。耶稣用很重的话说到绊倒他们的人：把大磨石拴在颈项上沉在深海里，还比这强。8 到 9 节转向自己：手、脚、眼睛若叫你跌倒，就丢掉。这些话和 5:29–30 相同，是夸张的说法，意思是对付叫自己犯罪的东西不可手软。先说不可绊倒别人，再说不可绊倒自己，两件事是连着的。<br>
+“Little ones” here means those among believers in Jesus who are easily overlooked and easily made to fall. Jesus uses heavy words for anyone who causes them to stumble: it would be better to be sunk in the depths of the sea with a great millstone around the neck. Verses 8 and 9 turn to oneself: if hand, foot or eye causes you to stumble, throw it away. These words match 5:29–30 and are deliberate exaggeration; they mean that one must not go easy on whatever leads one into sin. First comes not tripping others, then not tripping oneself, and the two belong together.
 
-## 一百只羊里的一只 | One sheep out of a hundred
+## 迷羊（10–14 节） | The stray sheep (verses 10–14)
 
-“你们要小心，不可轻看这小子里的一个”（太 18:10）。“一个人若有一百只羊，一只走迷了路……他岂不撇下这九十九只，往山里去找那只迷路的羊吗？”（太 18:12）。“你们在天上的父也是这样，不愿意这小子里失丧一个。”（太 18:14）。在马太福音里，这个比喻是对教会说的：群体要去寻找走迷的弟兄姊妹。<br>
-“See that you don’t despise one of these little ones” (Matthew 18:10). “If a man has one hundred sheep, and one of them goes astray, doesn’t he leave the ninety-nine, go to the mountains, and seek that which has gone astray?” (Matthew 18:12). “Even so it is not the will of your Father who is in heaven that one of these little ones should perish” (Matthew 18:14). In Matthew the parable is addressed to the church: the community is to go looking for brothers and sisters who wander.
+第 10 节说不可轻看小子里的一个，理由是天父看重他们。耶稣用一个问题带出比喻：一百只羊走迷了一只，主人岂不去找吗？在路加福音 15 章，这个比喻是对埋怨耶稣接待罪人的人说的。在这里，它是对门徒说的，讲的是门徒中间走迷了的人。找着了，主人为这一只欢喜，比为那九十九只还大。第 14 节是结论：天父不愿意这小子里失丧一个。门徒群体对走迷的人该有什么态度，要从天父的态度来定。<br>
+Verse 10 says not to despise one of these little ones, and the reason is that the Father in heaven values them. Jesus introduces the parable with a question: if one of a hundred sheep goes astray, does the owner not go and look for it? In Luke 15 this parable is told to people who grumble that Jesus welcomes sinners. Here it is told to disciples and concerns one of their own who has strayed. When the sheep is found, the owner rejoices over it more than over the ninety-nine. Verse 14 is the conclusion: the Father does not will that one of these little ones should perish. The attitude of the community toward someone who strays is to be set by the Father's attitude.
 
-## 倘若你的弟兄得罪你 | If your brother sins against you
+## 弟兄得罪你（15–20 节） | If your brother sins against you (verses 15–20)
 
-“倘若你的弟兄得罪你，你就去，趁着只有他和你在一处的时候，指出他的错来。他若听你，你便得了你的弟兄”（太 18:15）。若不听，就带一两个人同去，再不听就告诉教会（太 18:16-17）。目的是挽回，并不是羞辱人。这个步骤适用于信徒之间一般的得罪；如果是虐待、性侵或其他犯罪，受害的人不需要先私下去面对伤害自己的人，应当寻求安全，向可信任的人和有关部门求助。<br>
-“If your brother sins against you, go, show him his fault between you and him alone. If he listens to you, you have gained back your brother” (Matthew 18:15). If he does not listen, take one or two others; if he still refuses, tell the church (Matthew 18:16-17). The aim is to win the person back, never to shame them. These steps are for ordinary offenses between believers; in cases of abuse, sexual assault, or other crimes, the person harmed does not need to confront the wrongdoer privately first, and should seek safety and turn to trusted people and the proper authorities.
+紧接着迷羊的比喻，耶稣讲了去找回弟兄的步骤。头一步是自己去，只有两个人在场的时候指出他的错。目的写在第 15 节：他若听你，你便得了你的弟兄。不听，再带一两个人去（参申 19:15）。还不听，才告诉教会。每一步都把知道的人限制在最小的范围里，每一步都给对方回转的机会。最后一步“看他像外邦人和税吏一样”，是承认他已经把自己放在群体以外了。耶稣自己怎样对待税吏，马太福音的读者是知道的（9:10–13）。18 到 20 节应许，教会这样同心去做、去求的时候，有耶稣在他们中间。<br>
+Directly after the parable of the stray sheep Jesus gives the steps for winning back a brother. The first step is to go oneself and show him his fault when only the two are present. The aim is written in verse 15: if he listens, you have gained your brother. If he does not listen, take one or two others (compare Deuteronomy 19:15). Only if he still refuses is it told to the assembly. Each step keeps the number who know as small as possible, and each step gives the other person a chance to turn. The final step, treating him as a Gentile and a tax collector, acknowledges that he has placed himself outside the community. Readers of Matthew know how Jesus himself treated tax collectors (9:10–13). Verses 18 to 20 promise that when the assembly acts and asks together in this way, Jesus is there among them.
 
-## 两三个人奉我的名聚会 | Where two or three gather
+## 饶恕多少次（21–35 节） | How many times to forgive (verses 21–35)
 
-“因为无论在哪里，有两三个人奉我的名聚会，那里就有我在他们中间。”（太 18:20）。这句话在上下文里和教会处理得罪的事连在一起：群体在祷告中寻求神的心意时，主应许与他们同在。它也常被用来鼓励人数很少的聚会。<br>
-“For where two or three are gathered together in my name, there I am in the middle of them” (Matthew 18:20). In context the saying is tied to how the church deals with wrongs: when the community seeks God's will in prayer, the Lord promises to be with them. It is also often used to encourage small gatherings.
-
-## 七十个七次 | Seventy times seven
-
-彼得问：“主啊，我弟兄得罪我，我当饶恕他几次呢？到七次可以吗？”耶稣说：“我对你说，不是到七次，乃是到七十个七次。”（太 18:21-22）。接着耶稣讲了一个比喻：一个仆人欠王一千万银子，王免了他的债；他出去却掐住一个欠他十两银子的同伴，不肯宽容（太 18:23-30）。被免了大债的人，也当怜恤别人。饶恕并不表示要假装伤害没有发生，也不表示要立刻恢复信任；饶恕常常需要时间。<br>
-Peter asked, “Lord, how often shall my brother sin against me, and I forgive him? Until seven times?” Jesus said to him, “I don’t tell you until seven times, but, until seventy times seven” (Matthew 18:21-22). Then Jesus told a parable: a servant owed the king ten thousand talents, and the king forgave the debt; yet that servant went out, seized a fellow servant who owed him a hundred denarii, and showed no patience (Matthew 18:23-30). Those forgiven a great debt are to show mercy to others. Forgiveness does not mean pretending the harm never happened, nor does it mean trust is restored at once; forgiveness often takes time.
+彼得问饶恕弟兄到七次够不够。耶稣的回答是七十个七次，意思是不要计数。然后他讲了一个比喻。头一个仆人欠王的是一笔他绝对还不起的债，王动了慈心，把债全免了。这个仆人出来，遇见一个欠他一小笔钱的同伴，就掐住他的喉咙。同伴求他的话，和他刚才求王的话几乎一样（26、29 节），他却不肯。王的话是整个比喻的中心：你不应当怜恤你的同伴，像我怜恤你吗（33 节）？饶恕人的根据在这里。人先被免了大债，所以应当免别人的小债。不肯饶恕的人，是忘了自己被免的有多少。第 35 节说要“从心里”饶恕。本课的“难点”讨论了饶恕和保护自己的关系。<br>
+Peter asks whether forgiving a brother seven times is enough. Jesus answers seventy times seven, which means: stop counting. Then he tells a parable. The first servant owes the king a debt he could never repay, and the king is moved with compassion and cancels all of it. This servant goes out, meets a fellow servant who owes him a small sum, and takes him by the throat. The fellow servant pleads in nearly the same words he himself has just used to the king (verses 26 and 29), and he refuses. The king's words are the center of the whole parable: should you not have had mercy on your fellow servant, as I had mercy on you (verse 33)? Here is the ground for forgiving others. A person has first been released from a great debt and so should release others from small ones. Whoever will not forgive has forgotten how much he was forgiven. Verse 35 says forgiveness is to be “from your hearts.” The hard spot in this lesson discusses how forgiving relates to protecting oneself.
