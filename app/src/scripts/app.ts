@@ -345,6 +345,7 @@ function setupLesson() {
   const id = article.dataset.lessonId!;
   if (store.get().last !== id) store.update((s) => (s.last = id));
   const quizCount = Number(article.dataset.quizCount || 0);
+  const words = (article.dataset.words || '').split(' ').filter(Boolean);
   if (quizCount) store.setQuizInfo({ [id]: { count: quizCount, version: article.dataset.quizVersion } });
   const btn = document.querySelector<HTMLButtonElement>('[data-complete]');
   const after = document.querySelector<HTMLElement>('[data-after-complete]');
@@ -386,7 +387,7 @@ function setupLesson() {
   };
   btn?.addEventListener('click', () => {
     const done = !store.get().completed[id];
-    const queued = store.setComplete(id, done, quizCount);
+    const queued = store.setComplete(id, done, quizCount, words);
     if (done) {
       const n = Object.keys(store.get().completed).length;
       if (n > 0 && n % 10 === 0) toast(`已经完成 ${n} 课。建议到“我的”页面导出一次备份。`, `${n} lessons done. Consider exporting a backup from the Me page.`);
@@ -633,7 +634,7 @@ function setupVerses() {
 }
 
 function renderReviewCount(s: State) {
-  const n = store.dueQuestions(s).length + store.dueVerses(s).length;
+  const n = store.dueQuestions(s).length + store.dueVerses(s).length + store.dueWords(s).length;
   $$('[data-review-count]').forEach((el) => (el.textContent = n ? String(n) : ''));
   $$('[data-review-card]').forEach((el) => el.toggleAttribute('hidden', !n));
   $$('[data-review-card-n]').forEach((el) => (el.textContent = String(n)));
@@ -653,15 +654,35 @@ function clozeCard(v: store.SavedVerse) {
   </div>`;
 }
 
+/**
+ * A word card asks from one language to the other. The direction alternates by day and word,
+ * so the same word is sometimes shown in Chinese first and sometimes in English first.
+ */
+function wordCard(id: string, [zh, en, defZh, defEn]: [string, string, string, string]) {
+  let h = 0;
+  for (const c of id + store.today()) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  const zhFirst = h % 2 === 0;
+  const ask = zhFirst
+    ? ui(`“${zh}”的英文是什么？它是什么意思？`, `What is “${zh}” in English, and what does it mean?`)
+    : ui(`“${en}”的中文是什么？它是什么意思？`, `What is “${en}” in Chinese, and what does it mean?`);
+  return `<div class="quiz verse-card word-card" data-word="${esc(id)}">
+    <p class="quiz-q"><span>${ask}</span></p>
+    <div class="word-answer" hidden><p><strong>${esc(zhFirst ? en : zh)}</strong></p><p>${bi({ zh: defZh, en: defEn })}</p></div>
+    <p class="verse-actions"><button type="button" class="btn" data-word-show>${ui('先回想，再点开', 'Recall, then reveal')}</button>
+    <span data-word-grade hidden><button type="button" class="btn" data-word-right>${ui('想起来了', 'I remembered')}</button> <button type="button" class="btn" data-word-wrong>${ui('没想起来', 'Not yet')}</button></span></p>
+  </div>`;
+}
+
 async function setupDailyReview() {
   const box = document.querySelector<HTMLElement>('[data-daily-review]');
   if (!box) return;
   const s = store.get();
   const due = store.dueQuestions(s);
   const verses = store.dueVerses(s).slice(0, 3);
+  const wordIds = store.dueWords(s).slice(0, 5);
   const pick = due.slice(0, 5);
   const empty = box.querySelector<HTMLElement>('[data-review-empty]');
-  if (!pick.length && !verses.length) {
+  if (!pick.length && !verses.length && !wordIds.length) {
     empty?.removeAttribute('hidden');
     return;
   }
@@ -681,6 +702,27 @@ async function setupDailyReview() {
     card.querySelector('[data-verse-right]')?.addEventListener('click', () => grade(true));
     card.querySelector('[data-verse-wrong]')?.addEventListener('click', () => grade(false));
   });
+
+  if (wordIds.length) {
+    const terms = await getJson<Record<string, [string, string, string, string]>>('data/glossary.json');
+    const wBox = box.querySelector<HTMLElement>('[data-review-words]')!;
+    wBox.innerHTML = wordIds.filter((id) => terms[id]).map((id) => wordCard(id, terms[id])).join('');
+    $$('[data-word]', wBox).forEach((card) => {
+      card.querySelector('[data-word-show]')?.addEventListener('click', (e) => {
+        card.classList.add('shown');
+        (e.currentTarget as HTMLElement).hidden = true;
+        card.querySelector('.word-answer')?.removeAttribute('hidden');
+        card.querySelector('[data-word-grade]')?.removeAttribute('hidden');
+      });
+      const grade = (right: boolean) => {
+        store.recordWord(card.dataset.word || '', right);
+        card.classList.add(right ? 'answered-right' : 'answered-wrong');
+        card.querySelector('[data-word-grade]')?.setAttribute('hidden', '');
+      };
+      card.querySelector('[data-word-right]')?.addEventListener('click', () => grade(true));
+      card.querySelector('[data-word-wrong]')?.addEventListener('click', () => grade(false));
+    });
+  }
 
   const tracks = [...new Set(pick.map((k) => trackOf(k)))];
   const sets = Object.assign({}, ...(await Promise.all(tracks.map((t) => getJson<Record<string, Question[]>>(`data/quiz/${t}.json`))))) as Record<string, Question[]>;

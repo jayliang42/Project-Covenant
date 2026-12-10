@@ -8,6 +8,8 @@ import { loadTracks, artUrl, lessonUrl, trackUrl, reviewUrl, passageUrl, library
 import { booksOfLesson, bookText, buildBookIndex, hasBibleText, quoteForExplain, readingScope, refPath } from '../../lib/bible';
 import Verses from '../../components/Verses.astro';
 import { RELATED_BRIDGES } from '../../data/related';
+import { loadGlossary } from '../../lib/glossary.mjs';
+import { termsIn } from '../../lib/rehype-glossary.mjs';
 
 export async function getStaticPaths() {
   const tracks = await loadTracks();
@@ -62,6 +64,9 @@ const splitTitle = (s?: string) => {
 };
 const [mainZh, subZh] = splitTitle(d.title.zh)!;
 const [mainEn, subEn] = splitTitle(d.title.en) || ['', ''];
+// "Words in this lesson": the first glossary terms the lesson's text uses (at most five).
+const glossary = new Map(loadGlossary().terms.map((t) => [t.id, t]));
+const words = termsIn(lesson.body || '').map((w) => glossary.get(w)!).filter(Boolean);
 const explainQuotes = await Promise.all(d.check.map((q) => quoteForExplain(q.explain?.zh)));
 const questionGroups = d.study
   ? ([
@@ -80,7 +85,7 @@ import QNote from '../../components/QNote.astro';
 ---
 <AppLayout title={d.title.zh} description={d.summary.zh} accent={track.data.color} back={{ href: trackUrl(track.id), label: track.data.title }}>
   <div class="read-progress" aria-hidden="true"></div>
-  <article class="lesson" data-lesson-id={lesson.id} data-quiz-count={d.check.length} data-quiz-version={d.check.length ? quizVersion(d.check) : undefined}>
+  <article class="lesson" data-lesson-id={lesson.id} data-quiz-count={d.check.length} data-quiz-version={d.check.length ? quizVersion(d.check) : undefined} data-words={words.length ? words.map((w) => w.id).join(' ') : undefined}>
     <header class="lesson-head">
       <p class="crumbs">
         <a href={trackUrl(track.id)}><Bi text={track.data.title} /></a>
@@ -149,6 +154,21 @@ import QNote from '../../components/QNote.astro';
     <div class="prose">
       <Content />
     </div>
+
+    {words.length > 0 && (
+      <section class="lesson-words">
+        <h2 class="block-title"><Icon name="book" size={18} /><T zh="本课词语" en="Words in this lesson" /></h2>
+        <dl>
+          {words.map((w) => (
+            <div class="lesson-word">
+              <dt><a href={url(`glossary/#${w.id}`)}><span data-lang="zh" class="bi-zh">{w.zh}</span><span data-lang="en" lang="en" class="bi-en">{w.en}</span></a></dt>
+              <dd><Bi text={{ zh: w.defZh, en: w.defEn }} /></dd>
+            </div>
+          ))}
+        </dl>
+        <p class="muted small"><T zh="读完这一课以后，这些词会出现在复习的词语卡里。" en="After you finish this lesson, these words come up as word cards in your review." /></p>
+      </section>
+    )}
 
     {d.hard && (
       <section class="hard-spot">

@@ -25,12 +25,15 @@ export interface State {
   quiz?: Record<string, string>;
   /** Verses the reader saved, keyed by English reference. Reviewed the same way. */
   verses?: Record<string, SavedVerse>;
+  /** Glossary words from lessons the reader completed: term id -> the lesson that brought it in, and its schedule. */
+  words?: Record<string, WordRecord>;
   /** The add-to-home-screen hint (iPhone and iPad Safari only): when it was shown after a lesson, and whether the reader closed it. */
   homeHint?: { shown?: string; closed?: string };
   /** Reading plans the reader started: plan id -> start date and finished day numbers. */
   plans?: Record<string, { start: string; done: number[] }>;
 }
 export interface ReviewRecord { due: string; step: number; queued?: true }
+export interface WordRecord { lesson: string; due: string; step: number; queued?: true }
 export interface SavedVerse { ref: string; refEn: string; zh: string; en?: string; lesson: string; added: string; due: string; step: number }
 
 const fresh = (): State => ({
@@ -88,7 +91,7 @@ export const today = () => {
  * tomorrow's review, so a lesson that was only read still comes back. Taking the mark off removes
  * those unanswered questions again; answered ones stay. Returns how many questions were queued.
  */
-export function setComplete(id: string, done: boolean, questions = quizInfo[id]?.count || 0): number {
+export function setComplete(id: string, done: boolean, questions = quizInfo[id]?.count || 0, words: string[] = []): number {
   let queued = 0;
   update((s) => {
     if (done) {
@@ -96,7 +99,11 @@ export function setComplete(id: string, done: boolean, questions = quizInfo[id]?
       const t = today();
       if (!s.days.includes(t)) s.days = [...s.days, t].slice(-400);
       queued = queueUnanswered(s, id, questions);
+      const all = { ...(s.words || {}) };
+      for (const w of words) if (!all[w]) all[w] = { lesson: id, due: addDays(1), step: 0, queued: true };
+      if (words.length) s.words = all;
     } else {
+      if (s.words) s.words = Object.fromEntries(Object.entries(s.words).filter(([, w]) => !(w.lesson === id && w.queued)));
       delete s.completed[id];
       const review = { ...(s.review || {}) };
       for (const key of Object.keys(review)) if (lessonOf(key) === id && review[key].queued) delete review[key];
@@ -241,6 +248,14 @@ export function recordVerse(refEn: string, right: boolean) {
   });
 }
 export const dueVerses = (s = state) => Object.values(s.verses || {}).filter((v) => v.due <= today());
+/** Word cards follow the same gaps as verses. */
+export function recordWord(id: string, right: boolean) {
+  update((s) => {
+    const w = s.words?.[id];
+    if (w) s.words = { ...s.words, [id]: { lesson: w.lesson, ...nextStep(w.step, right) } };
+  });
+}
+export const dueWords = (s = state) => Object.entries(s.words || {}).filter(([, w]) => w.due <= today()).sort((a, b) => a[1].due.localeCompare(b[1].due)).map(([id]) => id);
 export function startPlan(id: string, on: boolean) {
   update((s) => {
     const all = { ...(s.plans || {}) };

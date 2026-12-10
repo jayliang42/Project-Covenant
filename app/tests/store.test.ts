@@ -170,3 +170,20 @@ test('importing a backup or clearing progress leaves nothing from before behind'
   assert.equal(store.get().review, undefined);
   assert.equal(store.get().settings.size, 'xl');
 });
+
+test('words of a completed lesson come up the next day, follow the verse gaps, and leave with an undo', () => {
+  store.setComplete('e/w', true, 0, ['grace', 'faith']);
+  store.setComplete('e/v', true, 0, ['faith', 'church']);
+  const w = store.get().words!;
+  assert.deepEqual(w.grace, { lesson: 'e/w', due: day(1), step: 0, queued: true });
+  assert.equal(w.faith.lesson, 'e/w');
+  assert.equal(w.church.lesson, 'e/v');
+  store.recordWord('grace', true);
+  assert.deepEqual(store.get().words!.grace, { lesson: 'e/w', step: 1, due: day(1) });
+  store.recordWord('grace', true);
+  assert.equal(store.get().words!.grace.due, day(3));
+  store.setComplete('e/w', false, 0);
+  assert.deepEqual(Object.keys(store.get().words!).sort(), ['church', 'grace']);
+  store.update((s) => (s.words!.church.due = day(-1)));
+  assert.deepEqual(store.dueWords(), ['church']);
+});
