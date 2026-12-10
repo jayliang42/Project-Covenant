@@ -3,8 +3,8 @@ title:
   zh: "读哥林多后书 10–11 章：攻破坚固的营垒，夸那关乎软弱的事"
   en: "Reading 2 Corinthians 10–11: demolishing strongholds, boasting of weakness"
 summary:
-  zh: "有人说保罗“信又沉重又厉害，及至见面，却是气貌不扬”。保罗回应这些自称使徒的人：他争战的兵器不属血气；他不愿和他们比较，却被迫像“愚妄人”一样夸口，夸的却是他所受的苦和软弱。"
-  en: "Some said of Paul, “His letters are weighty and strong, but his bodily presence is weak.” Paul answers those claiming to be apostles: his weapons are not of the flesh; he will not compare himself with them, yet he is driven to boast “as one foolish,” and what he boasts of is his suffering and weakness."
+  zh: "有人轻看保罗，又有假使徒来另传一个耶稣。保罗说他争战的兵器不属血气，夸口当指着主夸。他被迫自夸，夸的却是所受的苦和自己的软弱。"
+  en: "Some look down on Paul, and false apostles have come preaching another Jesus. Paul says the weapons of his warfare are not of the flesh and that boasting should be in the Lord. Forced to boast, he boasts of his sufferings and his weakness."
 unit: read-corinthians
 order: 9.5
 minutes: 9
@@ -36,69 +36,58 @@ study:
 hard:
   q: { zh: "保罗说那些人是“假使徒”，撒但的差役。今天的教会可以用这段话随意称别人为假使徒吗？", en: "Paul calls these people “false apostles” and servants of Satan. May a church today use this passage to label others freely?" }
   a: { zh: "保罗下这样的判断有具体的根据：这些人传“另一个耶稣”“另一个福音”（11:4），借着信仰剥削信徒（11:20），并且自高自大。也就是说，问题出在福音的内容和生活的果子上；口才、风格或个人好恶都不能作判断的根据。许多传统提醒，这段话给教会分辨的标准，同时也要求谨慎：保罗自己在别处也承认，有人出于不纯的动机传基督，他仍然为基督被传开而欢喜（腓 1:15-18）。分辨的目的是保护信徒。", en: "Paul's verdict rests on specific grounds: they preach “another Jesus” and “a different good news” (11:4), they exploit believers (11:20), and they exalt themselves. The problem lies in the content of the gospel and the fruit of their lives; eloquence, style, and personal preference give no grounds for such a verdict. Many traditions note that the passage gives the church a standard for discernment and also calls for care: elsewhere Paul acknowledges that some preach Christ from impure motives, and he still rejoices that Christ is proclaimed (Philippians 1:15-18). The aim of discernment is to protect believers." }
-reflect:
-  - { zh: "保罗被人说“言语粗俗”。你有没有因为自己的外表、口才或背景，觉得没有资格服事？", en: "People said Paul's speech was despised. Have you felt unqualified to serve because of your looks, speech, or background?" }
-  - { zh: "“有谁软弱，我不软弱呢？”你最近为谁的软弱挂心？", en: "“Who is weak, and I am not weak?” Whose weakness has weighed on you lately?" }
 check:
-  - q: { zh: "保罗说他争战的兵器是什么样的？", en: "What does Paul say about the weapons of his warfare?" }
+  - q: { zh: "保罗说他争战的兵器要攻破什么（10:4–5）？", en: "What does Paul say the weapons of his warfare throw down (10:4–5)?" }
     options:
-      - { zh: "在神面前有能力，可以攻破坚固的营垒", en: "Mighty before God to throw down strongholds" }
-      - { zh: "是罗马的刀剑", en: "Roman swords" }
-      - { zh: "是雄辩的口才", en: "Eloquent rhetoric" }
+      - { zh: "拦阻人认识神的计谋和自高之事", en: "Reasonings and pride raised against the knowledge of God" }
+      - { zh: "哥林多城周围那些坚固的城墙", en: "The strong walls around Corinth" }
+      - { zh: "罗马人驻在亚该亚的军队营垒", en: "The Roman army's camps in Achaia" }
     answer: 0
-    explain: { zh: "见哥林多后书 10:4。", en: "See 2 Corinthians 10:4." }
-  - q: { zh: "保罗说撒但装作什么？", en: "As what does Paul say Satan masquerades?" }
+    explain: { zh: "这场仗是在人的心思上打的。兵器不属血气，要把人所有的心意夺回，使它顺服基督。", en: "This war is fought in the mind. The weapons are not of the flesh, and the aim is to bring every thought into captivity to the obedience of Christ." }
+  - q: { zh: "保罗说主赐他权柄是为了什么（10:8）？", en: "For what does Paul say the Lord gave him authority (10:8)?" }
     options:
-      - { zh: "光明的天使", en: "An angel of light" }
-      - { zh: "吼叫的狮子", en: "A roaring lion" }
-      - { zh: "穷苦的乞丐", en: "A poor beggar" }
+      - { zh: "造就他们", en: "To build them up" }
+      - { zh: "败坏他们", en: "To cast them down" }
+      - { zh: "辖管他们", en: "To lord it over them" }
     answer: 0
-    explain: { zh: "见哥林多后书 11:14。", en: "See 2 Corinthians 11:14." }
-  - q: { zh: "保罗在大马士革怎样逃脱？", en: "How did Paul escape at Damascus?" }
+    explain: { zh: "主赐给他权柄，是要造就他们，并不是要败坏他们。1:24 他也说过不是辖管他们的信心。", en: "The Lord gave him authority for building them up and not for casting them down. In 1:24 he also said he does not lord it over their faith." }
+  - q: { zh: "保罗最怕哥林多人遇到什么事（11:3–4）？", en: "What does Paul most fear for the Corinthians (11:3–4)?" }
     options:
-      - { zh: "在筐子里从城墙的窗户缒下去", en: "Let down in a basket through a window in the wall" }
-      - { zh: "趁夜从城门出去", en: "Through the gate at night" }
-      - { zh: "藏在船里", en: "Hidden on a ship" }
+      - { zh: "被引诱离开基督，接受另一个耶稣", en: "Being led away from Christ to accept another Jesus" }
+      - { zh: "嫌他的言语粗俗，不再读他的信", en: "Finding his speech crude and no longer reading his letters" }
+      - { zh: "不肯供给他生活上所需用的钱", en: "Refusing to support him with money" }
     answer: 0
-    explain: { zh: "见哥林多后书 11:32-33；参使徒行传 9:23-25。", en: "See 2 Corinthians 11:32-33; compare Acts 9:23-25." }
+    explain: { zh: "他怕他们像夏娃被蛇诱惑一样，失去向基督纯一清洁的心。有人另传一个耶稣，他们竟容让了。", en: "He fears that, as Eve was deceived by the serpent, they will lose their pure devotion to Christ. Someone preaches another Jesus and they put up with it." }
+  - q: { zh: "保罗被迫自夸的时候，夸的是什么（11:23–30）？", en: "When forced to boast, what does Paul boast of (11:23–30)?" }
+    options:
+      - { zh: "所受的苦和自己的软弱", en: "His sufferings and his weakness" }
+      - { zh: "口才和所行的许多神迹", en: "His eloquence and many miracles" }
+      - { zh: "他的学问和罗马的国籍", en: "His learning and Roman citizenship" }
+    answer: 0
+    explain: { zh: "他列出鞭打、监禁、船坏和各样危险，又说若必须自夸，就夸那关乎他软弱的事。", en: "He lists beatings, imprisonments, shipwrecks and many dangers, and says that if he must boast he will boast of what concerns his weakness." }
 ---
 
-## 气貌不扬 | Weak in presence
+## 争战的兵器（10:1–6） | The weapons of the warfare (10:1–6)
 
-“我－保罗，就是与你们见面的时候是谦卑的，不在你们那里的时候向你们是勇敢的，如今亲自借着基督的温柔、和平劝你们”（林后 10:1）。这句话里带着讽刺：对手说他在信里凶，见了面就软。“他的信又沉重又厉害，及至见面，却是气貌不扬，言语粗俗的”（林后 10:10）。<br>
-“Now I Paul, myself, entreat you by the humility and gentleness of Christ, I who in your presence am lowly among you, but being absent am bold toward you” (2 Corinthians 10:1). There is irony here: his opponents said he was fierce in letters and feeble in person. “His letters”, they say, “are weighty and strong, but his bodily presence is weak, and his speech is despised” (2 Corinthians 10:10).
+从这里起信的语气变了，保罗要面对那些攻击他的人。他开口用的是“基督的温柔和平”（10:1）。有人说他见面的时候谦卑，不在的时候才勇敢，又说他是凭着血气行事。保罗回答：我们虽然在血气中行事，却不凭着血气争战（10:3）。他争战的兵器在神面前有能力，可以攻破坚固的营垒。这营垒是什么，第 5 节说了：各样的计谋，各样拦阻人认识神的自高之事。他要把人所有的心意夺回，使它都顺服基督。这场仗是在人的心思上打的，对手是拦阻人认识神的想法，兵器是真理。<br>
+From here the tone of the letter changes, and Paul has to face those who attack him. He begins with “the humility and gentleness of Christ” (10:1). Some say he is lowly when present and bold only when away, and that he walks according to the flesh. Paul answers: though we walk in the flesh, we do not wage war according to the flesh (10:3). The weapons of his warfare are mighty before God for the throwing down of strongholds. What the strongholds are is said in verse 5: imaginations and every high thing that is exalted against the knowledge of God. He means to bring every thought into captivity to the obedience of Christ. This war is fought in the mind, the opponent is thinking that keeps people from knowing God, and the weapon is truth.
 
-在希腊罗马的城市里，一个演说家的外表、声音和修辞技巧，决定他受不受尊重。哥林多人用这把尺子量保罗。保罗没有为自己的外表辩解，他提醒他们：他的权柄“是要造就你们，并不是要败坏你们”（林后 10:8）。<br>
-In Greco-Roman cities an orator's presence, voice, and rhetorical skill decided how he was regarded. The Corinthians measured Paul by that rule. Paul does not defend his appearance; he reminds them that his authority was given “for building you up, and not for casting you down” (2 Corinthians 10:8).
+## 权柄是为造就人（10:7–11） | Authority is for building up (10:7–11)
 
-## 攻破坚固的营垒 | Throwing down strongholds
+哥林多人看的是眼前的外表。有人说保罗的信又沉重又厉害，及至见面却是气貌不扬，言语粗俗（10:10）。保罗说他不在的时候信上怎样说，见面的时候行事也必怎样。他提到主所赐的权柄，说明了它的用处：是要造就你们，并不是要败坏你们（10:8）。<br>
+The Corinthians look at outward appearance. Some say Paul's letters are weighty and strong while his bodily presence is weak and his speech despised (10:10). Paul says that what he is in word by letter when absent he will be in deed when present. He mentions the authority the Lord gave and states its purpose: for building you up and not for casting you down (10:8).
 
-“我们虽然在血气中行事，却不凭着血气争战”（林后 10:3）。他的兵器“在神面前有能力，可以攻破坚固的营垒，将各样的计谋，各样拦阻人认识神的那些自高之事，一概攻破了，又将人所有的心意夺回，使他都顺服基督”（林后 10:4-5）。<br>
-“For though we walk in the flesh, we don’t wage war according to the flesh” (2 Corinthians 10:3). His weapons are “mighty before God to the throwing down of strongholds, throwing down imaginations and every high thing that is exalted against the knowledge of God and bringing every thought into captivity to the obedience of Christ” (2 Corinthians 10:4-5).
+## 指着主夸口（10:12–18） | Boasting in the Lord (10:12–18)
 
-这里的“营垒”是思想上的：各种骄傲的论证和拦阻人认识神的想法。保罗面对的争战在人的心意里，他用的是真理，不靠压力或操纵。<br>
-The strongholds here are in the mind: proud arguments and ideas that stand against the knowledge of God. Paul's battle is fought in human thinking, and his weapon is truth, without pressure or manipulation.
+那些人拿自己度量自己，拿自己比较自己，保罗说这是不通达的（10:12）。他不肯过了界限夸口。哥林多是神量给他的地界，福音是他先传到那里的，他没有仗着别人的劳碌夸口（10:14–15）。他盼望哥林多人信心增长以后，能把福音传到更远的地方（10:16）。这一章的结论是：夸口的当指着主夸口，因为蒙悦纳的，不是自己称许的，乃是主所称许的（10:17–18）。<br>
+Those people measure themselves by themselves and compare themselves with themselves, and Paul says this shows no understanding (10:12). He will not boast beyond his limits. Corinth lies within the field God apportioned to him, he was the first to bring the Good News there, and he does not boast in other men's labors (10:14–15). He hopes that as the Corinthians' faith grows the Good News can be carried to regions beyond (10:16). The chapter concludes: he who boasts, let him boast in the Lord, for the one who is approved is the one whom the Lord commends, and commending oneself counts for nothing (10:17–18).
 
-## 用自己度量自己 | Measuring by themselves
+## 另一个耶稣，假使徒（11:1–15） | Another Jesus and false apostles (11:1–15)
 
-“他们用自己度量自己，用自己比较自己，乃是不通达的”（林后 10:12）。那些人立了一套标准，然后发现自己正合这套标准。保罗说，他只照神所量给他的界限做工，他把福音带到了哥林多，没有在别人的工作上夸口（林后 10:13-16）。“夸口的，当指着主夸口。因为蒙悦纳的，不是自己称许的，乃是主所称许的”（林后 10:17-18）。<br>
-“But they themselves, measuring themselves by themselves, and comparing themselves with themselves, are without understanding” (2 Corinthians 10:12). Those people set a standard and found that they met it. Paul says he works within the limits God assigned him; he brought the gospel to Corinth and does not boast in others' labours (2 Corinthians 10:13-16). “But “he who boasts, let him boast in the Lord.” For it isn’t he who commends himself who is approved, but whom the Lord commends” (2 Corinthians 10:17-18).
+保罗为什么这样着急？他说他曾把哥林多人许配给一个丈夫，要把他们如同贞洁的童女献给基督（11:2）。他怕他们的心偏于邪，像蛇用诡诈诱惑夏娃一样，失去向基督所存纯一清洁的心（11:3）。有人来另传一个耶稣，另一个灵，另一个福音，他们竟容让了（11:4）。这是事情的要害，问题不在保罗的面子。他又提到一件被人拿来攻击他的事：他在哥林多白白传福音，不受他们的供给（11:7–9）。他说这是为了不累着他们。然后他把话挑明：那等人是假使徒，行事诡诈，装作基督使徒的模样。这也不足为怪，连撒但也装作光明的天使（11:13–14）。这些假使徒是谁，本课的“难点”有说明。<br>
+Why is Paul so anxious? He says he betrothed the Corinthians to one husband, to present them as a pure virgin to Christ (11:2). He fears that as the serpent deceived Eve in his craftiness, their minds may be corrupted from the simplicity that is in Christ (11:3). Someone comes preaching another Jesus, a different spirit and a different gospel, and they put up with it (11:4). This is the heart of the matter, and Paul's standing is not the issue. He also mentions something used against him: in Corinth he preached God's Good News free of charge and took no support from them (11:7–9). He says this was so as not to burden them. Then he says it outright: such men are false apostles, deceitful workers, masquerading as Christ's apostles. And no wonder, for even Satan masquerades as an angel of light (11:13–14). The hard spot in this lesson explains who these false apostles were.
 
-## 另一个耶稣 | Another Jesus
+## 愚妄人的夸口（11:16–33） | A fool's boasting (11:16–33)
 
-“我为你们起的愤恨，原是神那样的愤恨。因为我曾把你们许配一个丈夫，要把你们如同贞洁的童女，献给基督”（林后 11:2）。保罗像为女儿订婚的父亲，怕她在婚礼前被人引诱。他担心有人来“另传一个耶稣”“另得一个福音”（林后 11:4），哥林多人却容让了。<br>
-“For I am jealous over you with a godly jealousy. For I married you to one husband, that I might present you as a pure virgin to Christ” (2 Corinthians 11:2). Paul is like a father who has betrothed his daughter and fears she will be led astray before the wedding. He fears someone preaching “another Jesus” and “a different good news” (2 Corinthians 11:4), and the Corinthians putting up with it.
-
-对手批评保罗不收哥林多人的钱。保罗说，他宁可“自居卑微”，靠马其顿弟兄的供给，也不愿累着他们（林后 11:7-9）。他接着说出这些人的真相：“那等人是假使徒，行事诡诈，装作基督使徒的模样。这也不足为怪，因为连撒但也装作光明的天使”（林后 11:13-14）。假的东西往往看起来很亮。<br>
-His opponents criticized him for refusing Corinthian money. Paul says he chose to humble himself and live on gifts from Macedonia rather than burden them (2 Corinthians 11:7-9). Then he names what these people are: “For such men are false apostles, deceitful workers, masquerading as Christ’s apostles. And no wonder, for even Satan masquerades as an angel of light” (2 Corinthians 11:13-14). What is false often looks bright.
-
-## 愚妄人的夸口 | A fool's boast
-
-保罗说，既然他们容忍那些“强你们作奴仆”“打你们的脸”的人（林后 11:20），他也只好像愚妄人一样夸一次口。先夸出身：“他们是希伯来人吗？我也是。他们是以色列人吗？我也是”（林后 11:22）。然后他转向一张出人意料的清单。<br>
-Since they put up with people who enslave them and strike them in the face (2 Corinthians 11:20), Paul says he too will boast once, like a fool. First his descent: “Are they Hebrews? So am I. Are they Israelites? So am I” (2 Corinthians 11:22). Then he turns to an unexpected list.
-
-“被犹太人鞭打五次，每次四十减去一下；被棍打了三次；被石头打了一次；遇着船坏三次，一昼一夜在深海里”（林后 11:24-25）。还有各种路上的危险、饥渴、寒冷。最重的一样是：“还有为众教会挂心的事，天天压在我身上”（林后 11:28）。<br>
-“Five times I received forty stripes minus one from the Jews. Three times I was beaten with rods. Once I was stoned. Three times I suffered shipwreck. I have been a night and a day in the deep” (2 Corinthians 11:24-25). Then dangers on the road, hunger, thirst, cold. Heaviest of all: “there is that which presses on me daily: anxiety for all the assemblies” (2 Corinthians 11:28).
-
-“我若必须自夸，就夸那关乎我软弱的事便了”（林后 11:30）。他最后夸的一件事，是在大马士革被人用筐子从城墙上缒下去逃命（林后 11:32-33）。当时罗马军中第一个登上敌城城墙的人会得到奖赏；保罗夸的却是从城墙上被放下去。下一章他继续讲软弱，“读哥林多后书 12 章：我的恩典够你用的”一课接着读。<br>
-“If I must boast, I will boast of the things that concern my weakness” (2 Corinthians 11:30). The last thing he boasts of is being lowered in a basket from the wall of Damascus to escape (2 Corinthians 11:32-33). Roman soldiers were decorated for being first over an enemy wall; Paul boasts of being let down from one. He continues with weakness in the next chapter, and the lesson on 2 Corinthians 12 reads on.
+对手凭着血气自夸，哥林多人也吃这一套。保罗说他只好也像愚妄人一样夸一回（11:16–18）。论出身，他们是希伯来人，是亚伯拉罕的后裔，他也是（11:22）。说到作基督的仆人，他说“我更是”，接下去拿出来的却是一张谁也不会羡慕的单子：多受劳苦，多下监牢，受鞭打过重，冒死是屡次有的。被犹太人鞭打五次，被棍打三次，被石头打一次，遇着船坏三次，又有江河、盗贼、同族、外邦人、城里、旷野、海中、假弟兄的危险，受劳碌困苦，又饥又渴，受寒冷，赤身露体（11:23–27）。此外还有天天压在他身上的事，就是为众教会挂心（11:28）。他总结说：我若必须自夸，就夸那关乎我软弱的事（11:30）。最后他讲了一件事：在大马士革，他是被人放在筐子里，从城墙的窗户缒下去才逃脱的（11:32–33）。这是很不体面的一幕，他拿来作这段夸口的结尾。照这两章的讲法，真使徒的记号是像基督那样受苦和软弱。<br>
+The opponents boast according to the flesh, and the Corinthians are taken in by it. Paul says he has no choice but to boast once as a fool (11:16–18). As to descent, they are Hebrews and offspring of Abraham, and so is he (11:22). When it comes to being servants of Christ he says “I am more so,” and what he then produces is a list no one would envy: in labors more abundantly, in prisons more abundantly, in stripes above measure, in deaths often. Five times beaten by the Jews, three times beaten with rods, once stoned, three times shipwrecked; in perils of rivers, of robbers, from his countrymen, from the Gentiles, in the city, in the wilderness, in the sea, among false brothers; in labor and travail, in hunger and thirst, in cold and nakedness (11:23–27). Beyond all this is what presses on him daily, anxiety for all the assemblies (11:28). He sums up: if I must boast, I will boast of the things that concern my weakness (11:30). Last, he tells of one event: in Damascus he escaped by being let down in a basket through a window in the wall (11:32–33). It is an undignified scene, and he uses it to close this boasting. By the account of these two chapters, the mark of a true apostle is suffering and weakness like Christ's.

@@ -3,8 +3,8 @@ title:
   zh: "读哥林多前书 15 章：基督已经从死里复活"
   en: "Reading 1 Corinthians 15: Christ has been raised from the dead"
 summary:
-  zh: "保罗重述他所传的福音：基督照圣经所说为我们的罪死了，而且埋葬了，又照圣经所说第三天复活了，并且显给许多人看。哥林多有人说没有死人复活，保罗说若没有复活，信就是枉然。他用种子比喻复活的身体，最后说：“死啊，你得胜的权势在哪里？”所以要坚固不可摇动，因为劳苦在主里面不是徒然的。"
-  en: "Paul restates the gospel he preached: Christ died for our sins according to the Scriptures, was buried, rose on the third day according to the Scriptures, and appeared to many. Some in Corinth said there is no resurrection of the dead; Paul says that without it faith is futile. He compares the resurrection body to a seed, and ends: “Death, where is your sting?” So be steadfast and immovable, since your labour is not in vain in the Lord."
+  zh: "保罗重述福音：基督为我们的罪死了，埋葬了，第三天复活了。基督若没有复活，信就是徒然。他是初熟的果子，属他的人也要复活，死要被胜过。"
+  en: "Paul restates the gospel: Christ died for our sins, was buried, and was raised on the third day. If Christ has not been raised, faith is in vain. He is the first fruits, and those who are his will also be raised, and death will be overcome."
 unit: read-corinthians
 order: 4
 minutes: 8
@@ -36,59 +36,59 @@ study:
 hard:
   q: { zh: "第 29 节说“为死人受洗”。这是什么意思？", en: "Verse 29 mentions being baptized for the dead. What does this mean?" }
   a: { zh: "这是新约里最难解的经文之一，学者提出过几十种解释，没有定论。可能是哥林多有人替已死的信徒受洗；保罗只是用这个做法来论证复活，没有表示赞同。也有人认为是指因为死去的信徒的见证而受洗，好在复活时与他们团聚。保罗在别处从来没有教导这种做法，各主要传统也都不实行。只有个别群体据此为死人代受洗礼，其他传统不接受。这一节的要点是：连哥林多人自己的做法都预设了复活。", en: "This is one of the hardest verses in the New Testament, with dozens of proposed explanations and no consensus. Perhaps some in Corinth were baptized on behalf of believers who had died; Paul uses the practice to argue for the resurrection without endorsing it. Others think it means being baptized because of the witness of believers who had died, hoping to be reunited at the resurrection. Paul never teaches such a practice elsewhere, and the major traditions do not practise it; a few groups perform proxy baptisms on this basis, which other traditions do not accept. The verse's point is that even the Corinthians' own practice assumes resurrection." }
-reflect:
-  - { zh: "保罗说：“基督若没有复活，你们的信便是徒然。”复活对你的信仰有多重要？", en: "Paul says, “If Christ has not been raised, your faith is vain.” How much does the resurrection matter to your faith?" }
-  - { zh: "“你们的劳苦在主里面不是徒然的。”你现在有什么劳苦，需要听见这句话？", en: "“Your labor is not in vain in the Lord.” What labor of yours right now needs to hear this?" }
 check:
-  - q: { zh: "保罗说他所领受又传给哥林多人的最要紧的是什么？", en: "What does Paul say is of first importance in what he received and passed on?" }
+  - type: order
+    q: { zh: "把 3–5 节福音的四句话按次序排好。", en: "Put the four statements of the gospel in verses 3–5 in order." }
+    items:
+      - { zh: "基督为我们的罪死了", en: "Christ died for our sins" }
+      - { zh: "埋葬了", en: "He was buried" }
+      - { zh: "第三天复活了", en: "He was raised on the third day" }
+      - { zh: "显给矶法和十二使徒看", en: "He appeared to Cephas and the twelve" }
+    explain: { zh: "埋葬证明他真死了，显现证明他真活了。死和复活两件事都是“照圣经所说”的。", en: "The burial shows he really died, and the appearances show he really lives. Both the death and the resurrection are “according to the Scriptures.”" }
+  - q: { zh: "保罗说，基督若没有复活，信徒的信怎样（17 节）？", en: "Paul says that if Christ has not been raised, what of the believers' faith (verse 17)?" }
     options:
-      - { zh: "基督为我们的罪死了，埋葬了，第三天复活了", en: "Christ died for our sins, was buried, and rose on the third day" }
-      - { zh: "怎样守节期", en: "How to keep the festivals" }
-      - { zh: "怎样说方言", en: "How to speak in tongues" }
+      - { zh: "是徒然的，他们仍在罪里", en: "It is futile, and they are still in their sins" }
+      - { zh: "还可以作为道德上的教训", en: "It still serves as moral teaching" }
+      - { zh: "并没有受到多大的影响", en: "It is hardly affected" }
     answer: 0
-    explain: { zh: "见哥林多前书 15:3-4。", en: "See 1 Corinthians 15:3-4." }
-  - q: { zh: "复活的基督曾一次显给多少弟兄看？", en: "To how many brothers at once did the risen Christ appear?" }
+    explain: { zh: "基督若没有复活，所传的、所信的都是枉然，信徒仍在罪里。这信仰立在复活这件事实上。", en: "If Christ has not been raised, the preaching and the faith are in vain and believers are still in their sins. This faith stands on the fact of the resurrection." }
+  - q: { zh: "称基督为“初熟的果子”是什么意思（20–23 节）？", en: "What does calling Christ “the first fruits” mean (verses 20–23)?" }
     options:
-      - { zh: "五百多", en: "More than five hundred" }
-      - { zh: "十二个", en: "Twelve" }
-      - { zh: "七十个", en: "Seventy" }
+      - { zh: "他先复活，属他的人以后也要复活", en: "He was raised first, and those who are his will be raised later" }
+      - { zh: "只有他复活，别的人都不能复活", en: "Only he is raised, and no one else can be" }
+      - { zh: "他把收割的庄稼分给了哥林多人", en: "He shared a harvest with the Corinthians" }
     answer: 0
-    explain: { zh: "其中多半还在。见哥林多前书 15:6。", en: "Most of whom were still alive. See 1 Corinthians 15:6." }
-  - q: { zh: "保罗说因为复活，信徒应当怎样？", en: "Because of the resurrection, how does Paul say believers should live?" }
+    explain: { zh: "初熟的果子是头一批收成，后面还有。在基督里众人也都要复活，各人按着自己的次序。", en: "First fruits are the first of a harvest, with more to follow. In Christ all will be made alive, each in his own order." }
+  - q: { zh: "讲完复活，保罗最后劝勉什么（58 节）？", en: "After teaching the resurrection, what does Paul finally urge (verse 58)?" }
     options:
-      - { zh: "坚固不可摇动，常常竭力多做主工", en: "Steadfast, immovable, always abounding in the Lord's work" }
-      - { zh: "吃吃喝喝，因为明天要死", en: "Eat and drink, for tomorrow we die" }
-      - { zh: "什么都不做，等候", en: "Do nothing and wait" }
+      - { zh: "坚固不摇动，常常竭力多做主工", en: "Be steadfast and always abound in the Lord's work" }
+      - { zh: "吃吃喝喝吧，因为明天要死了", en: "Eat and drink, for tomorrow we die" }
+      - { zh: "不必再做什么，只等号筒吹响", en: "Do nothing more and wait for the trumpet" }
     answer: 0
-    explain: { zh: "见哥林多前书 15:58。", en: "See 1 Corinthians 15:58." }
+    explain: { zh: "因为有复活，劳苦在主里面不是徒然的。所以要坚固，不可摇动，常常竭力多做主工。", en: "Because there is a resurrection, labor in the Lord is not in vain. So be steadfast, immovable, always abounding in the Lord's work." }
 ---
 
-## 我所领受又传给你们的 | What I received and passed on
+## 所传的福音（1–11 节） | The gospel that was preached (verses 1–11)
 
-“我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了”（林前 15:3-4）。许多学者认为，这几句是保罗从更早的信徒那里领受、在教会里流传的信仰告白。保罗接着列出复活的见证人：矶法、十二使徒，“后来一时显给五百多弟兄看，其中一大半到如今还在”，然后是雅各、众使徒，“末了也显给我看”（林前 15:5-8）。<br>
-“For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures” (1 Corinthians 15:3-4). Many scholars think these lines are an early statement of faith that Paul received from believers before him and that circulated in the churches. Paul then lists the witnesses of the resurrection: Cephas, the twelve, then “over five hundred brothers at once, most of whom remain until now,” then James, all the apostles, and “last of all ... he appeared to me also” (1 Corinthians 15:5-8).
+保罗把他先前传给他们的福音再告诉他们一遍。这福音是他“领受”又“传给”他们的（3 节），不是他自己想出来的。内容有四句：基督照圣经所说，为我们的罪死了；埋葬了；照圣经所说，第三天复活了；显给人看（3–5 节）。“埋葬了”证明他真死了，“显给人看”证明他真活了。两次说“照圣经所说”，这些事是旧约早已指向的。然后是一张见证人的名单：矶法，十二使徒，五百多弟兄，雅各，众使徒，末了是保罗自己（5–8 节）。他特意说五百多人里大半到如今还在，意思是可以去问。说到自己，保罗说他是使徒中最小的，因为他逼迫过神的教会，然而他今日成了何等人，是蒙神的恩才成的（9–10 节）。<br>
+Paul declares to them again the Good News he preached to them before. It is something he “received” and “delivered” to them (verse 3), and he did not devise it himself. Its content is in four statements: Christ died for our sins according to the Scriptures; he was buried; he was raised on the third day according to the Scriptures; and he appeared (verses 3–5). “Was buried” shows that he really died, and “appeared” shows that he really lives. “According to the Scriptures” is said twice, for these things are what the Old Testament pointed to. Then comes a list of witnesses: Cephas, the twelve, more than five hundred brothers, James, all the apostles, and last of all Paul himself (verses 5–8). He notes that most of the five hundred remain until now, which means they can be asked. Of himself Paul says he is the least of the apostles because he persecuted the assembly of God, and by the grace of God he is what he is (verses 9–10).
 
-## 蒙神的恩才成的 | By the grace of God I am what I am
+## 基督若没有复活（12–19 节） | If Christ has not been raised (verses 12–19)
 
-保罗说自己是“使徒中最小的，不配称为使徒，因为我从前逼迫神的教会”。可是他接着说：“然而，我今日成了何等人，是蒙神的恩才成的”（林前 15:9-10）。复活的主向一个逼迫教会的人显现，这本身就是恩典。<br>
-Paul calls himself “the least of the apostles, who is not worthy to be called an apostle, because I persecuted the assembly of God.” Then he adds, “But by the grace of God I am what I am” (1 Corinthians 15:9-10). That the risen Lord appeared to a man who had persecuted the church is itself grace.
+哥林多有人说没有死人复活的事（12 节）。保罗把这话推到底，看它会带出什么。没有死人复活，基督也就没有复活。基督若没有复活，后果是一连串的：所传的是枉然，所信的也是枉然；使徒成了为神妄作见证的；你们的信是徒然，你们仍在罪里；在基督里睡了的人也灭亡了（14–18 节）。最后一句是：我们若靠基督只在今生有指望，就算比众人更可怜（19 节）。保罗不认为没有复活的基督教还有什么价值。在他看来，这信仰立在一件事实上，这事实若不存在，整个信仰就倒了。<br>
+Some in Corinth are saying that there is no resurrection of the dead (verse 12). Paul follows the claim through to see where it leads. If there is no resurrection of the dead, neither has Christ been raised. If Christ has not been raised, the consequences come in a chain: the preaching is in vain and the faith is in vain; the apostles are found false witnesses of God; your faith is futile and you are still in your sins; those who have fallen asleep in Christ have perished (verses 14–18). The final sentence is: if we have only hoped in Christ in this life, we are of all men most pitiable (verse 19). Paul sees no value in a Christianity without the resurrection. As he sees it, this faith stands on a fact, and if the fact is absent the whole faith falls.
 
-## 基督若没有复活 | If Christ has not been raised
+## 初熟的果子（20–34 节） | The first fruits (verses 20–34)
 
-哥林多教会有人说“没有死人复活的事”（林前 15:12）。保罗说，那么后果是：“基督若没有复活，你们的信便是徒然，你们仍在罪里。”“我们若靠基督只在今生有指望，就算比众人更可怜。”（林前 15:17, 19）。保罗把整个信仰都建立在复活这件事上。接着他宣告：“但基督已经从死里复活，成为睡了之人初熟的果子。”（林前 15:20）。初熟的果子是收成的开始，后面还有整片庄稼。<br>
-Some in Corinth were saying “that there is no resurrection of the dead” (1 Corinthians 15:12). Paul spells out what follows: “If Christ has not been raised, your faith is vain; you are still in your sins.” “If we have only hoped in Christ in this life, we are of all men most pitiable” (1 Corinthians 15:17, 19). Paul rests the whole faith on the resurrection. Then he declares, “But now Christ has been raised from the dead. He became the first fruits of those who are asleep” (1 Corinthians 15:20). The first fruits are the start of the harvest, with a whole field still to come.
+“但基督已经从死里复活”，一句话把上面那一串都翻了过来。他是睡了之人初熟的果子（20 节）。初熟的果子是收成的头一批，后面还有同样的收成。死因一人而来，复活也因一人而来：在亚当里众人都死了，在基督里众人也都要复活（21–22 节）。次序是这样的：初熟的果子是基督，以后在他来的时候是那些属基督的，再后是末期，他把国交与父神（23–24 节）。基督必要作王，直到一切仇敌都服在他脚下，尽末了所毁灭的仇敌就是死（25–26 节）。29 到 34 节讲复活和现在怎样活的关系。保罗自己时刻冒险，天天冒死，若死人不复活，这一切有什么益处？那就不如吃吃喝喝，因为明天要死了（32 节）。人对将来的看法定规了他今天的活法。第 29 节为死人受洗的话，本课的“难点”有说明。<br>
+“But now Christ has been raised from the dead”: one sentence overturns the whole chain above. He is the first fruits of those who are asleep (verse 20). First fruits are the first portion of a harvest, with more of the same to follow. Death came by a man, and the resurrection of the dead came by a man: as in Adam all die, so in Christ all will be made alive (verses 21–22). The order is this: Christ the first fruits, then those who are Christ's at his coming, then the end, when he delivers the kingdom to God the Father (verses 23–24). Christ must reign until all his enemies are put under his feet, and the last enemy to be abolished is death (verses 25–26). Verses 29 to 34 connect the resurrection with how to live now. Paul himself is in danger every hour and dies daily; if the dead are not raised, what is the profit in it? Then one might as well eat and drink, for tomorrow we die (verse 32). A person's view of the future settles how he lives today. The hard spot in this lesson explains the words about being baptized for the dead in verse 29.
 
-## 在亚当里，在基督里 | In Adam, in Christ
+## 复活的身体（35–49 节） | The resurrection body (verses 35–49)
 
-“在亚当里众人都死了；照样，在基督里众人也都要复活。”（林前 15:22）。基督必要作王，“尽末了所毁灭的仇敌就是死”（林前 15:26）。这一段还提到“为死人受洗”（林前 15:29），这是新约里难解的经文之一，解经者提出过许多种解释，至今没有定论。<br>
-“For as in Adam all die, so also in Christ all will be made alive” (1 Corinthians 15:22). Christ must reign, and “The last enemy that will be abolished is death” (1 Corinthians 15:26). This section also mentions people who are “baptized for the dead” (1 Corinthians 15:29), one of the hard passages of the New Testament; interpreters have offered many explanations and have reached no agreement.
+有人会问：死人怎样复活，带着什么身体来（35 节）？保罗用种子回答。种下去的是一粒子粒，长出来的形体是另一个样子，是神给的（37–38 节）。种子和长出来的植物是同一个生命，样子却大不相同。死人复活也是这样，他用了四组对比：所种的是必朽坏的，复活的是不朽坏的；所种的是羞辱的，复活的是荣耀的；所种的是软弱的，复活的是强壮的；所种的是血气的身体，复活的是灵性的身体（42–44 节）。复活的仍是“身体”，并不是没有身体的灵魂。保罗又回到亚当和基督：我们既有属土的形状，将来也必有属天的形状（49 节）。<br>
+Someone will ask: how are the dead raised, and with what kind of body do they come (verse 35)? Paul answers with a seed. What is sown is a bare grain, and the body that grows from it is of another form, given by God (verses 37–38). Seed and plant are one life and look very different. So also is the resurrection of the dead, and he gives four contrasts: sown perishable, raised imperishable; sown in dishonor, raised in glory; sown in weakness, raised in power; sown a natural body, raised a spiritual body (verses 42–44). What is raised is still a “body,” and it is no bodiless soul. Paul returns to Adam and Christ: as we have borne the image of the one made of dust, we will also bear the image of the heavenly (verse 49).
 
-## 死人怎样复活？ | How are the dead raised?
+## 死被得胜吞灭（50–58 节） | Death swallowed up in victory (verses 50–58)
 
-或有人问：“死人怎样复活，带着什么身体来呢？”（林前 15:35）。保罗用种子回答：种下去的是子粒，长出来的是神所给的形体（林前 15:35-38）。“所种的是必朽坏的，复活的是不朽坏的；所种的是羞辱的，复活的是荣耀的；所种的是软弱的，复活的是强壮的”（林前 15:42-43）。复活的身体和现在的身体有连续，也有改变，就像种子和长成的植物。各传统都相信身体复活，对复活身体的细节则有不同的理解。<br>
-Someone will ask, “How are the dead raised?” and, “With what kind of body do they come?” (1 Corinthians 15:35). Paul answers with a seed: what is sown is a bare grain, and God gives it the body he chooses (1 Corinthians 15:36-38). “The body is sown perishable; it is raised imperishable. It is sown in dishonor; it is raised in glory. It is sown in weakness; it is raised in power” (1 Corinthians 15:42-43). The resurrection body is continuous with the present body and also changed, like a seed and the plant it becomes. Christian traditions all confess the resurrection of the body, while understanding its details in different ways.
-
-## 死啊，你的毒钩在哪里？ | Death, where is your sting?
-
-保罗说，到那日，“死被得胜吞灭”的话就要应验：“死啊！你得胜的权势在哪里？死啊！你的毒钩在哪里？”（林前 15:54-55）。“感谢神，使我们借着我们的主耶稣基督得胜。”（林前 15:57）。所以，“你们务要坚固，不可摇动，常常竭力多做主工；因为知道，你们的劳苦在主里面不是徒然的”（林前 15:58）。复活的盼望并不叫人不再为离世的亲人伤心；我们仍然哀哭，只是带着盼望。<br>
-Paul says that on that day the saying “Death is swallowed up in victory” will come true: “Death, where is your sting? Hades, where is your victory?” (1 Corinthians 15:54-55). “But thanks be to God, who gives us the victory through our Lord Jesus Christ” (1 Corinthians 15:57). So, “be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord” (1 Corinthians 15:58). The hope of resurrection does not stop us from grieving for loved ones who have died; we still mourn, yet we mourn with hope.
+保罗告诉他们一件奥秘的事：我们不是都要睡觉，乃是都要改变，就在一霎时，号筒末次吹响的时候（51–52 节）。必朽坏的要变成不朽坏的，必死的要变成不死的。那时经上的话要应验：死被得胜吞灭了（54 节；赛 25:8）。他向着死发问：你得胜的权势在哪里？你的毒钩在哪里（55 节）？死的毒钩是罪，罪的权势是律法，感谢神，使我们借着主耶稣基督得胜（56–57 节）。讲了五十七节的复活，最后一节落在今天的生活上：所以你们务要坚固，不可摇动，常常竭力多做主工，因为知道你们的劳苦在主里面不是徒然的（58 节）。<br>
+Paul tells them a mystery: not all of us will sleep, and all of us will be changed, in a moment, at the last trumpet (verses 51–52). The perishable will become imperishable and the mortal immortal. Then the saying that is written will come to pass: death is swallowed up in victory (verse 54; Isaiah 25:8). He puts a question to death: where is your victory? Where is your sting (verse 55)? The sting of death is sin and the power of sin is the law, and thanks be to God, who gives us the victory through our Lord Jesus Christ (verses 56–57). After fifty-seven verses on the resurrection the last verse lands on life today: therefore be steadfast, immovable, always abounding in the Lord's work, because you know that your labor is not in vain in the Lord (verse 58).

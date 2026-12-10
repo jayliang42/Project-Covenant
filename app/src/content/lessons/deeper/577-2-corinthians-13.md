@@ -3,8 +3,8 @@ title:
   zh: "读哥林多后书 13 章：自己省察，主耶稣基督的恩惠"
   en: "Reading 2 Corinthians 13: examine yourselves, the grace of the Lord Jesus Christ"
 summary:
-  zh: "保罗准备第三次去哥林多。他说，基督“因软弱被钉在十字架上，却因神的大能仍然活着”；又要哥林多人省察自己是否在信心里。全书用一句提到圣父、圣子、圣灵的祝福结束。"
-  en: "Paul prepares for his third visit to Corinth. Christ “was crucified through weakness, yet he lives through the power of God,” he says, and he calls the Corinthians to examine whether they are in the faith. The letter ends with a blessing naming the Father, the Son, and the Holy Spirit."
+  zh: "保罗第三次要去哥林多，警告不悔改的人他必不宽容。他叫他们自己省察有信心没有。他的权柄是为造就人。信以父、子、圣灵的祝福结束。"
+  en: "Paul is about to come to Corinth a third time and warns the unrepentant that he will not spare them. He tells them to examine themselves as to whether they are in the faith. His authority is for building up. The letter ends with a blessing in the name of Father, Son and Holy Spirit."
 unit: read-corinthians
 order: 10.5
 minutes: 6
@@ -36,58 +36,48 @@ study:
 hard:
   q: { zh: "第 5 节的“省察”会不会让信徒陷入不断怀疑自己是否得救的焦虑？", en: "Could the self-examination of verse 5 trap believers in constant anxiety about whether they are saved?" }
   a: { zh: "这是一个实际的牧养问题。上下文里，保罗的语气是有信心的：“岂不知……就有耶稣基督在你们心里吗？”他期待他们省察以后看见基督确实在他们里面，从而不再怀疑保罗的使徒身份，因为他们是借着保罗的传道信主的。各传统都教导省察的价值，也都提醒，省察的目的是让人回到基督面前，避免无休止地盯着自己。约翰一书说，“我们的心若责备我们，神比我们的心大”（约壹 3:20）。如果你发现自己长期陷在这样的焦虑里，和一位可信任的牧者或信徒谈一谈会有帮助。", en: "This is a real pastoral question. In context Paul's tone is confident: “Or don’t you know about your own selves, that Jesus Christ is in you?” He expects that on examining themselves they will find Christ in them, and so stop doubting Paul's apostleship, since they came to faith through his preaching. All the traditions value self-examination and also warn that its purpose is to bring a person back to Christ, without endless inward staring. 1 John says that if our heart condemns us, God is greater than our heart (1 John 3:20). If you find yourself stuck in that anxiety for a long time, talking with a trusted pastor or believer can help." }
-reflect:
-  - { zh: "“他因软弱被钉在十字架上，却因神的大能仍然活着。”你现在的软弱，在这句话的光照下有什么不同？", en: "“He was crucified through weakness, yet he lives through the power of God.” How does your present weakness look in the light of that sentence?" }
-  - { zh: "最后的祝福提到恩惠、慈爱和圣灵的感动（相交）。这三样里，你最需要的是哪一样？", en: "The final blessing names grace, love, and the fellowship of the Spirit. Which of the three do you most need?" }
 check:
-  - q: { zh: "保罗说这是他第几次要到哥林多去？", en: "Which visit to Corinth does Paul say this will be?" }
+  - q: { zh: "保罗怎样把自己的事奉和基督连在一起（4 节）？", en: "How does Paul tie his own ministry to Christ (verse 4)?" }
     options:
-      - { zh: "第三次", en: "The third" }
-      - { zh: "第一次", en: "The first" }
-      - { zh: "第五次", en: "The fifth" }
+      - { zh: "同他软弱，也因神的大能与他同活", en: "Weak with him, and alive with him by God's power" }
+      - { zh: "基督软弱，他自己却是一直刚强", en: "Christ was weak, while he himself is always strong" }
+      - { zh: "基督钉十字架，他就不必再受苦", en: "Christ was crucified, so he need not suffer" }
     answer: 0
-    explain: { zh: "见哥林多后书 13:1。", en: "See 2 Corinthians 13:1." }
-  - q: { zh: "保罗说主给他的权柄原是为了什么？", en: "For what does Paul say the Lord gave him authority?" }
+    explain: { zh: "基督因软弱被钉，却因神的大能活着。保罗也同他软弱，也因神的大能与他同活。这是使徒事奉的样式。", en: "Christ was crucified in weakness and lives by God's power. Paul too is weak in him and lives with him by God's power. This is the pattern of an apostle's ministry." }
+  - q: { zh: "哥林多人要考验保罗，保罗叫他们做什么（5 节）？", en: "The Corinthians want to test Paul. What does Paul tell them to do (verse 5)?" }
+    options:
+      - { zh: "自己省察有信心没有", en: "Examine whether they themselves are in the faith" }
+      - { zh: "去考验别的那些使徒", en: "Go and test the other apostles" }
+      - { zh: "再等一个更大的神迹", en: "Wait for a greater sign" }
+    answer: 0
+    explain: { zh: "他把问题转了过来，叫他们自己省察、自己试验。基督若在他们里面，传基督给他们的人也就不是可弃绝的。", en: "He turns the question around and has them examine and test themselves. If Christ is in them, the one who brought Christ to them is not disqualified." }
+  - q: { zh: "保罗说主赐他权柄是为了什么（10 节）？", en: "For what does Paul say the Lord gave him authority (verse 10)?" }
     options:
       - { zh: "为造就人", en: "For building up" }
-      - { zh: "为辖制人", en: "For domination" }
-      - { zh: "为得着供给", en: "For gaining support" }
+      - { zh: "为败坏人", en: "For tearing down" }
+      - { zh: "为得荣耀", en: "For his own glory" }
     answer: 0
-    explain: { zh: "见哥林多后书 13:10；参 10:8。", en: "See 2 Corinthians 13:10; compare 10:8." }
-  - q: { zh: "全书最后的祝福提到了谁？", en: "Whom does the closing blessing name?" }
+    explain: { zh: "他宁可先写信，免得见面时用严厉的手段。主所给的权柄原是为造就人，并不是为败坏人。", en: "He prefers to write first so that he need not deal sharply when present. The authority the Lord gave is for building up and not for tearing down." }
+  - q: { zh: "最后一节的祝福提到哪三样（14 节）？", en: "What three things does the final blessing name (verse 14)?" }
     options:
-      - { zh: "主耶稣基督、神、圣灵", en: "The Lord Jesus Christ, God, and the Holy Spirit" }
-      - { zh: "保罗、提摩太、提多", en: "Paul, Timothy, and Titus" }
-      - { zh: "彼得、雅各、约翰", en: "Peter, James, and John" }
+      - { zh: "主耶稣基督的恩惠，神的慈爱，圣灵的感动", en: "The grace of the Lord Jesus Christ, the love of God, the fellowship of the Holy Spirit" }
+      - { zh: "使徒的权柄，教会的合一，众圣徒的问安", en: "The apostle's authority, the church's unity, the saints' greetings" }
+      - { zh: "保罗的刚强，哥林多人的知识，提多的忠心", en: "Paul's strength, the Corinthians' knowledge, Titus's faithfulness" }
     answer: 0
-    explain: { zh: "这是新约里最常用于崇拜结束时的祝福之一。见哥林多后书 13:14。", en: "It is one of the New Testament blessings most often used at the close of worship. See 2 Corinthians 13:14." }
+    explain: { zh: "愿主耶稣基督的恩惠、神的慈爱、圣灵的感动，常与你们众人同在。子、父、圣灵并列在一句祝福里。", en: "The grace of the Lord Jesus Christ, the love of God, and the fellowship of the Holy Spirit be with you all. Son, Father and Spirit stand together in one blessing." }
 ---
 
-## 第三次来 | The third visit
+## 第三次去，必不宽容（1–4 节） | The third visit: he will not spare (verses 1–4)
 
-“这是我第三次要到你们那里去。“凭两三个人的口作见证，句句都要定准。””（林后 13:1）。保罗引申命记 19:15 的原则：他来的时候，事情要查清楚。他上一次来时说过，“我若再来，必不宽容”（林后 13:2）。<br>
-“This is the third time I am coming to you. “At the mouth of two or three witnesses shall every word be established”” (2 Corinthians 13:1). Paul cites the principle of Deuteronomy 19:15: when he comes, matters will be properly examined. On his previous visit he had warned that if he came again he would not spare (2 Corinthians 13:2).
+保罗引申命记 19:15 的原则：凭两三个人的口作见证，句句都要定准（1 节）。他这次去，是要照规矩处理事情。他对从前犯了罪又不悔改的人说，他若再来，必不宽容（2 节）。1:23 他说过上次没有去是为宽容他们，宽容是有期限的。哥林多人要一个凭据，证明基督在保罗里面说话。保罗的回答把他自己和基督连在一起：基督因软弱被钉在十字架上，却因神的大能仍然活着；我们也是这样同他软弱，但因神向你们所显的大能，也必与他同活（4 节）。十字架和复活是使徒事奉的样式，软弱和能力都在里面。这封信从头到尾讲的就是这件事。<br>
+Paul cites the principle of Deuteronomy 19:15: at the mouth of two or three witnesses every word shall be established (verse 1). On this visit he means to deal with matters in due order. To those who sinned before and have not repented he says that if he comes again he will not spare (verse 2). In 1:23 he said he stayed away earlier to spare them, and the sparing has a limit. The Corinthians want proof that Christ speaks in Paul. Paul's answer ties himself to Christ: Christ was crucified through weakness, yet he lives through the power of God; we also are weak in him, and we will live with him through the power of God toward you (verse 4). Cross and resurrection are the pattern of the apostle's ministry, and both weakness and power are in it. This has been the subject of the letter from beginning to end.
 
-## 软弱和大能 | Weakness and power
+## 省察自己（5–10 节） | Examine yourselves (verses 5–10)
 
-哥林多人要保罗拿出凭据，证明“基督在我里面说话”（林后 13:3）。保罗的回答又回到十字架：“他因软弱被钉在十字架上，却因神的大能仍然活着。我们也是这样同他软弱，但因神向你们所显的大能，也必与他同活”（林后 13:4）。<br>
-The Corinthians wanted proof “of Christ who speaks in me” (2 Corinthians 13:3). Paul's answer returns to the cross: “For he was crucified through weakness, yet he lives through the power of God. For we also are weak in him, but we will live with him through the power of God toward you” (2 Corinthians 13:4).
+哥林多人一直在考验保罗，保罗把问题转过来：你们总要自己省察有信心没有，也要自己试验（5 节）。他们若发现基督确实在自己里面，那也就证明了把基督传给他们的保罗不是可弃绝的（6 节）。这样的省察会不会叫人陷在不安里，本课的“难点”有讨论。7 到 9 节很能看出保罗的心。他求神叫他们一件恶事都不做，目的不是要显出自己是蒙悦纳的，是要他们行事端正，哪怕他自己看起来像是被弃绝的（7 节）。他们若都改正了，他带去的权柄就用不上，在人看来他仍是软弱的那一个。他说，即使我们软弱，你们刚强，我们也欢喜，并且我们所求的就是你们作完全人（9 节）。他宁可不在的时候写这些话，免得见面的时候用上严厉的手段。主给他的权柄原是为造就人，并不是为败坏人（10 节）。这句话 10:8 说过一次，在这里再说一遍。<br>
+The Corinthians have been putting Paul to the test, and Paul turns the question around: examine your own selves, whether you are in the faith; test your own selves (verse 5). If they find that Christ really is in them, that also shows that Paul, who brought Christ to them, is not disqualified (verse 6). The hard spot in this lesson discusses whether such self-examination leaves people in anxiety. Verses 7 to 9 show Paul's heart. He prays to God that they do no evil, and the purpose is that they may do what is honorable, even if he himself should seem to have failed; his own approval is not the point (verse 7). If they all put things right, the authority he brings will go unused, and in people's eyes he will still be the weak one. He says: we rejoice when we are weak and you are strong, and this we also pray for, even your becoming perfect (verse 9). He prefers to write these things while absent, so that when present he need not deal sharply. The authority the Lord gave him is for building up and not for tearing down (verse 10). He said this once in 10:8 and says it again here.
 
-这是整封信的主线：神的能力在软弱上显得完全（林后 12:9）。哥林多人看重外表的能力，保罗说，基督自己是在软弱中被钉死、在神的大能中复活的。跟从他的人也走这条路。<br>
-This is the thread running through the whole letter: God's power is made perfect in weakness (2 Corinthians 12:9). The Corinthians prized outward power; Paul says Christ himself was crucified in weakness and raised by God's power. Those who follow him walk the same road.
+## 末了的话和祝福（11–14 节） | Final words and blessing (verses 11–14)
 
-## 自己省察 | Examine yourselves
-
-“你们总要自己省察有信心没有，也要自己试验。岂不知你们若不是可弃绝的，就有耶稣基督在你们心里吗？”（林后 13:5）。哥林多人在审查保罗，保罗请他们先审查自己。这句话也有一层意思：他们的信心本身就是保罗使徒职分的凭据，因为他们是借着他信主的。<br>
-“Examine your own selves, whether you are in the faith. Test your own selves. Or don’t you know about your own selves, that Jesus Christ is in you?” (2 Corinthians 13:5). The Corinthians were examining Paul; he asks them to examine themselves first. There is another layer: their faith is itself the proof of his apostleship, since they believed through him.
-
-保罗关心他们好过关心自己的名声：“我们求神，叫你们一件恶事都不做；这不是要显明我们是蒙悦纳的，是要你们行事端正，任凭人看我们是被弃绝的吧！”（林后 13:7）。“即使我们软弱，你们刚强，我们也欢喜”（林后 13:9）。他写这封严厉的信，是希望到了以后“不用照主所给我的权柄严厉地待你们。这权柄原是为造就人，并不是为败坏人”（林后 13:10）。<br>
-Paul cares about their good more than his own name: “Now I pray to God that you do no evil; not that we may appear approved, but that you may do that which is honorable, though we are as reprobate” (2 Corinthians 13:7). “For we rejoice when we are weak and you are strong” (2 Corinthians 13:9). He writes sternly so that when he comes he “may not deal sharply when present, according to the authority which the Lord gave me for building up, and not for tearing down” (2 Corinthians 13:10).
-
-## 末了的话 | Final words
-
-“还有末了的话：愿弟兄们都喜乐。要作完全人；要受安慰；要同心合意；要彼此和睦。如此，仁爱和平的神必常与你们同在”（林后 13:11）。经过了这么多争执，保罗最后的劝勉是合一与和睦。<br>
-“Finally, brothers, rejoice! Be perfected. Be comforted. Be of the same mind. Live in peace, and the God of love and peace will be with you” (2 Corinthians 13:11). After so much conflict, Paul's last appeal is for unity and peace.
-
-全书用一句祝福结束：“愿主耶稣基督的恩惠、神的慈爱、圣灵的感动常与你们众人同在！”（林后 13:14）。“感动”原文是“相交”。这句话把圣父、圣子、圣灵放在一起，后来教会讲三位一体时常引用它，许多教会至今在聚会结束时用它祝福。一封充满冲突的信，以神的恩惠、慈爱和相交结束。<br>
-The letter ends with a blessing: “The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all” (2 Corinthians 13:14). It names the Father, the Son, and the Spirit together, the church later drew on it in speaking of the Trinity, and many churches still close their services with it. A letter full of conflict ends with God's grace, love, and fellowship.
+这封信里有许多严厉的话，结尾却是温和的。保罗给了几个简短的吩咐：要喜乐，要作完全人，要受安慰，要同心合意，要彼此和睦。接着是应许：仁爱和平的神必常与你们同在（11 节）。这个教会曾经分党、争闹，他最后要他们做的事都关乎彼此的关系。最后一节是一句祝福：愿主耶稣基督的恩惠、神的慈爱、圣灵的感动，常与你们众人同在（14 节）。恩惠、慈爱、相交，分别连着子、父、圣灵。保罗说的是“众人”，那些反对过他的人也在里面。<br>
+This letter contains many severe words, and its close is gentle. Paul gives a few brief instructions: rejoice, be perfected, be comforted, be of the same mind, live in peace. A promise follows: the God of love and peace will be with you (verse 11). This church has been divided and quarrelsome, and the last things he asks of them all concern their relations with one another. The final verse is a blessing: the grace of the Lord Jesus Christ, God's love, and the fellowship of the Holy Spirit be with you all (verse 14). Grace, love and fellowship are linked to the Son, the Father and the Spirit in turn. Paul says “you all,” and those who opposed him are included.

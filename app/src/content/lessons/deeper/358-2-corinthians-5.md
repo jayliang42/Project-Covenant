@@ -3,8 +3,8 @@ title:
   zh: "读哥林多后书 5 章：新造的人，劝人与神和好"
   en: "Reading 2 Corinthians 5: a new creation, and the ministry of reconciliation"
 summary:
-  zh: "保罗说地上的帐棚若拆毁了，我们有神所造的房屋在天上；“我们行事为人是凭着信心，不是凭着眼见”。基督的爱激励他们：一人既替众人死，活着的人就不再为自己活。若有人在基督里，他就是新造的人。神借着基督叫我们与他和好，又将劝人与他和好的职分赐给我们。"
-  en: "Paul says if our earthly tent is destroyed, we have a building from God in heaven; we walk by faith, not by sight. Christ's love compels them: since one died for all, those who live should no longer live for themselves. If anyone is in Christ, he is a new creation. God reconciled us to himself through Christ and gave us the ministry of reconciliation."
+  zh: "信徒有天上永存的房屋，现在凭信心行事，立志讨主喜悦。基督的爱激励保罗。神借着基督叫人与自己和好，又把劝人和好的职分交给使徒。"
+  en: "Believers have an eternal house in heaven; for now they walk by faith and aim to please the Lord. The love of Christ compels Paul. God reconciles people to himself through Christ and has given the apostles the ministry of reconciliation."
 unit: read-corinthians
 order: 8
 minutes: 7
@@ -36,54 +36,53 @@ study:
 hard:
   q: { zh: "第 10 节说“我们众人必要在基督台前显露出来，叫各人按着本身所行的……受报”。信徒得救是因着恩典，为什么还要按行为受审判？", en: "Verse 10 says we must all appear before the judgment seat of Christ to receive according to what we have done. If believers are saved by grace, why are they judged by deeds?" }
   a: { zh: "各传统的说明不同，但多数认为这里讲的审判不决定信徒是否得救，那是因着恩典、借着信（弗 2:8-9）；这审判显明各人一生的忠心，并有相应的赏赐或亏损（参林前 3:12-15）。也有传统把它理解为最后的审判，行为显明信心的真实。各传统都同意：恩典不取消人生的分量，信徒怎样生活是要紧的；保罗正是因此“立了志向，……要得主的喜悦”（9 节）。", en: "Traditions explain it differently, and most hold that this judgment does not decide whether believers are saved, which is by grace through faith (Ephesians 2:8-9); it reveals each one's faithfulness, with corresponding reward or loss (compare 1 Corinthians 3:12-15). Some traditions read it as the final judgment, in which deeds show the reality of faith. All agree that grace does not cancel the weight of life: how believers live matters, which is why Paul made it his aim to please the Lord (verse 9)." }
-reflect:
-  - { zh: "“若有人在基督里，他就是新造的人。”在你身上，有哪些“旧事”已经过去，哪些还在改变之中？", en: "“If anyone is in Christ, he is a new creation.” What “old things” in you have passed away, and what is still being changed?" }
-  - { zh: "保罗说信徒是“基督的使者”。在你的生活里，可以怎样帮助人与神和好、人与人和好？", en: "Paul says believers are “ambassadors on behalf of Christ.” How could you help people be reconciled to God and to one another?" }
 check:
-  - q: { zh: "保罗说我们行事为人是凭着什么？", en: "By what does Paul say we walk?" }
+  - q: { zh: "保罗把现在的身体和将来的身体各比作什么（1 节）？", en: "To what does Paul compare the present body and the future one (verse 1)?" }
     options:
-      - { zh: "信心，不是凭着眼见", en: "By faith, not by sight" }
-      - { zh: "感觉", en: "By feeling" }
-      - { zh: "别人的意见", en: "By others' opinions" }
+      - { zh: "地上的帐棚，天上永存的房屋", en: "An earthly tent and an eternal house in heaven" }
+      - { zh: "石头的殿宇，野地里的草棚", en: "A stone temple and a hut in the field" }
+      - { zh: "两样其实是完全相同的东西", en: "Two things that are exactly the same" }
     answer: 0
-    explain: { zh: "见哥林多后书 5:7。", en: "See 2 Corinthians 5:7." }
-  - q: { zh: "按 5:17，若有人在基督里，他就是什么？", en: "According to 5:17, if anyone is in Christ, what is he?" }
+    explain: { zh: "地上的帐棚是暂时的，会拆毁。信徒有神所造、在天上永存的房屋，圣灵是这事的凭据。", en: "The earthly tent is temporary and will be taken down. Believers have a building from God, eternal in the heavens, and the Spirit is the pledge of it." }
+  - q: { zh: "无论住在身内还是离开身外，保罗的志向是什么（9 节）？", en: "Whether at home in the body or away from it, what is Paul's aim (verse 9)?" }
     options:
-      - { zh: "新造的人", en: "A new creation" }
-      - { zh: "完全的人", en: "A perfect person" }
-      - { zh: "和从前一样", en: "The same as before" }
+      - { zh: "得主的喜悦", en: "To be pleasing to the Lord" }
+      - { zh: "得众人称赞", en: "To be praised by all" }
+      - { zh: "免去一切苦", en: "To avoid all hardship" }
     answer: 0
-    explain: { zh: "见哥林多后书 5:17。", en: "See 2 Corinthians 5:17." }
-  - q: { zh: "神把什么职分赐给了信徒？", en: "What ministry has God given to believers?" }
+    explain: { zh: "他立了志向要得主的喜悦，因为众人都要在基督台前显露出来，各人按着本身所行的受报。", en: "He makes it his aim to please the Lord, because all must appear before the judgment seat of Christ and each will receive according to what he has done." }
+  - q: { zh: "基督替众人死，是要叫活着的人怎样（15 节）？", en: "Christ died for all so that those who live should do what (verse 15)?" }
     options:
-      - { zh: "劝人与神和好的职分", en: "The ministry of reconciliation" }
-      - { zh: "审判世界的职分", en: "Judging the world" }
-      - { zh: "收税的职分", en: "Collecting taxes" }
+      - { zh: "不再为自己活，为主而活", en: "Live no longer for themselves and live for him" }
+      - { zh: "不必再顾念别的任何人", en: "Have no further concern for anyone else" }
+      - { zh: "照着自己所喜欢的去活", en: "Live however they please" }
     answer: 0
-    explain: { zh: "见哥林多后书 5:18-20。", en: "See 2 Corinthians 5:18-20." }
+    explain: { zh: "他替众人死，是叫活着的人不再为自己活，乃为替他们死而复活的主活。这就是基督的爱激励人的地方。", en: "He died for all so that the living should no longer live for themselves and should live for him who died and rose for them. This is how the love of Christ compels." }
+  - q: { zh: "照 18–19 节，是谁主动使人与神和好？", en: "According to verses 18–19, who takes the initiative in reconciling people to God?" }
+    options:
+      - { zh: "神借着基督", en: "God, through Christ" }
+      - { zh: "人靠着行善", en: "People, by good works" }
+      - { zh: "使徒凭着口才", en: "The apostles, by eloquence" }
+    answer: 0
+    explain: { zh: "一切都是出于神。神借着基督使我们与他和好，不将过犯归到人身上，又把劝人和好的职分托付使徒。", en: "All things are of God. He reconciled us to himself through Christ, not counting trespasses, and entrusted the ministry of reconciliation to the apostles." }
 ---
 
-## 地上的帐棚 | An earthly tent
+## 地上的帐棚和天上的房屋（1–5 节） | The earthly tent and the heavenly house (verses 1–5)
 
-保罗说：“我们原知道，我们这地上的帐棚若拆毁了，必得神所造，不是人手所造，在天上永存的房屋。”（林后 5:1）。我们现在的身体像帐棚，会旧、会坏；神应许的是永远的房屋。在这中间，我们“叹息劳苦”，盼望“这必死的被生命吞灭了”（林后 5:4）；神已经赐下圣灵作凭据（林后 5:5）。<br>
-Paul says, “For we know that if the earthly house of our tent is dissolved, we have a building from God, a house not made with hands, eternal, in the heavens” (2 Corinthians 5:1). Our present bodies are like tents that wear out; God has promised an eternal house. Meanwhile we groan under our burdens, longing “that what is mortal may be swallowed up by life” (2 Corinthians 5:4), and God has given us the Spirit as a down payment (2 Corinthians 5:5).
+上一章末了说要顾念所不见的，这里讲的就是那所不见的。现在的身体像一顶帐棚，是暂时的，会被拆毁。信徒有神所造的房屋，在天上永存（1 节）。保罗承认在这帐棚里是叹息劳苦的。他愿意的并不是脱下身体，乃是穿上那新的，好叫这必死的被生命吞灭了（4 节）。基督徒的盼望是 15 章所说的复活的身体，不是没有身体的灵魂。神为这事预备了我们，又赐圣灵作凭据（5 节）。凭据就是定金，先付的这一份保证后面的全数。<br>
+The previous chapter ended with looking to what is unseen, and this passage describes it. The present body is like a tent, temporary and liable to be taken down. Believers have a building from God, eternal in the heavens (verse 1). Paul admits that in this tent we groan and are burdened. What he wants is to be clothed with the new, which is more than putting off the body, so that what is mortal may be swallowed up by life (verse 4). The Christian hope is the resurrection body of 1 Corinthians 15 and no bodiless soul. God has prepared us for this and has given the Spirit as a pledge (verse 5). A pledge is a down payment, a first installment that guarantees the rest.
 
-## 凭着信心 | By faith
+## 凭信心，立志讨主喜悦（6–10 节） | By faith, aiming to please the Lord (verses 6–10)
 
-“因“我们行事为人是凭着信心，不是凭着眼见”。”（林后 5:7）。保罗说他“更愿意离开身体与主同住”，可是无论在哪里，“我们立了志向，要得主的喜悦”（林后 5:8-9）。因为“我们众人必要在基督台前显露出来，叫各人按着本身所行的，或善或恶受报。”（林后 5:10）。<br>
-“For we walk by faith, not by sight” (2 Corinthians 5:7). Paul said he would rather “be absent from the body and to be at home with the Lord,” yet wherever he was, “we make it our aim, whether at home or absent, to be well pleasing to him” (2 Corinthians 5:8-9). For “we must all be revealed before the judgment seat of Christ that each one may receive the things in the body according to what he has done, whether good or bad” (2 Corinthians 5:10).
+因为有这凭据，保罗时常坦然无惧。住在身内，便与主相离，所以行事为人是凭着信心，不是凭着眼见（7 节）。他更愿意离开身体与主同住（8 节）。然而无论在哪一种光景里，他的志向只有一个：要得主的喜悦（9 节）。理由是我们众人必要在基督台前显露出来，叫各人按着本身所行的受报（10 节）。这节经文和因信称义的关系，本课的“难点”有说明。信徒的将来有把握，这把握没有让保罗随便，反倒叫他认真对待现在所行的每一件事。<br>
+Having this pledge, Paul is always of good courage. While at home in the body we are absent from the Lord, and so we walk by faith and not by sight (verse 7). He would prefer to be absent from the body and at home with the Lord (verse 8). Yet in either state he has one aim: to be well pleasing to him (verse 9). The reason is that we must all be revealed before the judgment seat of Christ, that each may receive according to what he has done in the body (verse 10). The hard spot in this lesson explains how this verse relates to justification by faith. The believer's future is secure, and that security does not make Paul careless; it makes him take seriously everything he does now.
 
-## 基督的爱激励我们 | The love of Christ constrains us
+## 基督的爱激励我们（11–15 节） | The love of Christ compels us (verses 11–15)
 
-“原来基督的爱激励我们；因我们想，一人既替众人死，众人就都死了；并且他替众人死，是叫那些活着的人不再为自己活，乃为替他们死而复活的主活。”（林后 5:14-15）。保罗服事的动力，是基督为他死的爱。认识了这爱的人，生活的中心就从自己转到基督身上。<br>
-“For the love of Christ constrains us; because we judge thus, that one died for all, therefore all died. He died for all, that those who live should no longer live to themselves, but to him who for their sakes died and rose again” (2 Corinthians 5:14-15). Paul's motive for ministry was the love of Christ who died for him. Those who know this love find the center of their lives moving from themselves to Christ.
+保罗的事奉有两个动力。一个是知道主是可畏的，所以劝人（11 节）。一个是基督的爱激励我们（14 节）。他解释这爱怎样激励他：一人既替众人死，众人就都死了；他替众人死，是叫那些活着的人不再为自己活，乃为替他们死而复活的主活（14–15 节）。基督的死改变了人为谁而活。从前活着是以自己为中心，现在是为那一位活。<br>
+Two forces drive Paul's ministry. One is knowing the fear of the Lord, and so he persuades people (verse 11). The other is that the love of Christ compels us (verse 14). He explains how this love presses on him: one died for all, therefore all died; and he died for all so that those who live should no longer live to themselves and should live to him who for their sakes died and rose again (verses 14–15). The death of Christ changes the one for whom a person lives. Life once centered on oneself, and now it is lived for him.
 
-## 新造的人 | A new creation
+## 新造的人，和好的职分（16–21 节） | A new creation and the ministry of reconciliation (verses 16–21)
 
-“所以，我们从今以后，不凭着外貌……认人了。”（林后 5:16）。“若有人在基督里，他就是新造的人，旧事已过，都变成新的了。”（林后 5:17）。这改变是神开始的，人一生慢慢经历。从创世记的第一次创造，到“看哪，我将一切都更新了”（启 21:5），神一直在创造新的。<br>
-“Therefore we know no one after the flesh from now on” (2 Corinthians 5:16). “Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new” (2 Corinthians 5:17). God begins this change, and people experience it over a lifetime. From the first creation in Genesis to “Behold, I am making all things new” (Revelation 21:5), God has been making things new.
-
-## 劝人与神和好 | The ministry of reconciliation
-
-“一切都是出于神；他借着基督使我们与他和好，又将劝人与他和好的职分赐给我们。这就是神在基督里，叫世人与自己和好，不将他们的过犯归到他们身上”（林后 5:18-19）。所以，“我们作基督的使者，就好像神借我们劝你们一般。我们替基督求你们与神和好。”（林后 5:20）。和好的根据是：“神使那无罪……的，替我们成为罪，好叫我们在他里面成为神的义。”（林后 5:21）。<br>
-“But all things are of God, who reconciled us to himself through Jesus Christ, and gave to us the ministry of reconciliation; namely, that God was in Christ reconciling the world to himself, not reckoning to them their trespasses” (2 Corinthians 5:18-19). So “We are therefore ambassadors on behalf of Christ, as though God were entreating by us: we beg you on behalf of Christ, be reconciled to God” (2 Corinthians 5:20). The basis of reconciliation is this: “For him who knew no sin he made to be sin on our behalf; so that in him we might become the righteousness of God” (2 Corinthians 5:21). Christians place different emphases on how this verse explains the cross; the lesson on what the cross accomplished introduces them.
+这就改变了看人的眼光：从今以后不凭着外貌认人（16 节）。保罗从前也是凭外貌认基督的，现在不再这样了。第 17 节说，若有人在基督里，他就是新造的人，旧事已过，都变成新的了。这新造是从哪里来的？一切都是出于神（18 节）。接下来几节里，“和好”这个词出现了好几次。主动的是神：他借着基督使我们与他和好，不将人的过犯归到他们身上（18–19 节）。需要和好，是因为人的过犯使人与神为敌；神自己除去了这障碍。他又把劝人与他和好的职分和道理托付了使徒。所以保罗说自己是基督的使者，替基督求人：与神和好吧（20 节）。使者说的是差他来的那一位的话，神借着人的口在劝人。最后一节说明和好是怎样成就的：神使那无罪的替我们成为罪，好叫我们在他里面成为神的义（21 节）。我们的罪归在他身上，他的义归在我们身上。<br>
+This changes how people are regarded: from now on we know no one after the flesh (verse 16). Paul once regarded Christ by outward appearance too, and does so no longer. Verse 17 says that if anyone is in Christ, he is a new creation; the old things have passed away, and all things have become new. Where does this new creation come from? All things are of God (verse 18). In the verses that follow the word “reconcile” occurs several times. The one who acts is God: he reconciled us to himself through Jesus Christ, not counting people's trespasses against them (verses 18–19). Reconciliation is needed because human trespasses made people God's enemies, and God himself has removed the barrier. He has also committed to the apostles the ministry and the word of reconciliation. So Paul says he is an ambassador on behalf of Christ and begs people on Christ's behalf: be reconciled to God (verse 20). An ambassador speaks the words of the one who sent him, and God makes his appeal through a human mouth. The last verse says how reconciliation was accomplished: him who knew no sin he made to be sin on our behalf, so that in him we might become the righteousness of God (verse 21). Our sin is laid on him, and his righteousness is reckoned to us.

@@ -3,8 +3,8 @@ title:
   zh: "读哥林多后书 8–9 章：捐得乐意的人是神所喜爱的"
   en: "Reading 2 Corinthians 8–9: God loves a cheerful giver"
 summary:
-  zh: "保罗为耶路撒冷穷困的圣徒募捐。他举马其顿教会为例：他们在患难和穷乏之中，还格外乐意捐助。他提醒哥林多人，基督本来富足，却为他们成了贫穷。捐钱要按所有的，不要作难，不要勉强，“因为捐得乐意的人是神所喜爱的”。"
-  en: "Paul is collecting for the poor believers in Jerusalem. He points to the Macedonian churches, who in severe trial and deep poverty gave generously. He reminds the Corinthians that Christ, though rich, became poor for their sake. Give according to what you have, not reluctantly or under compulsion, “for God loves a cheerful giver.”"
+  zh: "保罗为耶路撒冷的圣徒劝捐。他举马其顿教会的榜样和基督的恩典，讲到均平、账目光明和甘心乐意的原则，末了感谢神说不尽的恩赐。"
+  en: "Paul appeals for a gift for the saints in Jerusalem. He points to the example of the Macedonian churches and to the grace of Christ, sets out the principles of equality, open accounts and cheerful giving, and ends by thanking God for his unspeakable gift."
 unit: read-corinthians
 order: 9
 minutes: 8
@@ -36,59 +36,58 @@ study:
 hard:
   q: { zh: "9:6 说“少种的少收，多种的多收”。这是说捐得越多，神就让你越富有吗？", en: "9:6 says whoever sows sparingly reaps sparingly, and whoever sows bountifully reaps bountifully. Does giving more make God make you richer?" }
   a: { zh: "有一种“成功神学”这样讲，各主要传统都不接受这种解读。保罗说神会使人“凡事常常充足，能多行各样善事”（9:8），又说神“必多加你们的种子，又增添你们仁义的果子”（9:10）：收成是为了能继续给予、多结仁义的果子，目的在感谢归给神（9:11-12）。马其顿信徒正是在穷乏中捐的，他们并没有因此发财。保罗也明说，捐献的目的是均平，并不要叫给予的人受累（8:13）。", en: "The so-called prosperity gospel teaches this, and the major traditions reject that reading. Paul says God makes all grace abound so that you may abound in every good work (9:8), and will multiply your seed and increase the fruits of your righteousness (9:10): the harvest is for further giving and the fruit of righteousness, leading to thanksgiving to God (9:11-12). The Macedonians gave out of deep poverty and did not grow rich by it. Paul also says the aim is equality, without burdening the givers to relieve others (8:13)." }
-reflect:
-  - { zh: "“他本来富足，却为你们成了贫穷。”想到耶稣为你做的，会怎样影响你对金钱的态度？", en: "“Though he was rich, yet for your sakes he became poor.” How does thinking about what Jesus did for you shape your attitude toward money?" }
-  - { zh: "你的奉献是出于乐意，还是出于勉强或别人的压力？可以怎样向神坦白这件事？", en: "Does your giving come from gladness, or from reluctance or pressure from others? How could you talk openly with God about this?" }
 check:
-  - q: { zh: "马其顿教会是在什么处境下捐献的？", en: "In what circumstances did the Macedonian churches give?" }
+  - q: { zh: "马其顿的教会能这样乐捐，秘诀是什么（8:5）？", en: "What is the secret of the Macedonian churches' generosity (8:5)?" }
     options:
-      - { zh: "在大患难和穷乏之中", en: "In great trial of affliction and deep poverty" }
-      - { zh: "富足有余的时候", en: "When wealthy" }
-      - { zh: "被保罗命令的时候", en: "When commanded by Paul" }
+      - { zh: "先把自己献给主", en: "They first gave themselves to the Lord" }
+      - { zh: "他们本来很富足", en: "They were wealthy to begin with" }
+      - { zh: "保罗命令了他们", en: "Paul ordered them to give" }
     answer: 0
-    explain: { zh: "见哥林多后书 8:1-2。", en: "See 2 Corinthians 8:1-2." }
-  - q: { zh: "保罗说基督为我们做了什么？", en: "What does Paul say Christ did for us?" }
+    explain: { zh: "他们在患难和极穷之中，按着力量而且过了力量捐助，因为他们先把自己献给了主。", en: "In affliction and deep poverty they gave according to their power and beyond it, because they first gave themselves to the Lord." }
+  - q: { zh: "保罗给哥林多人最深的捐献理由是什么（8:9）？", en: "What is the deepest reason Paul gives the Corinthians for giving (8:9)?" }
     options:
-      - { zh: "本来富足，却成了贫穷，叫我们因他的贫穷可以成为富足", en: "Though rich, became poor, so that through his poverty we might become rich" }
-      - { zh: "把钱分给门徒", en: "Gave money to the disciples" }
-      - { zh: "建了圣殿", en: "Built the temple" }
+      - { zh: "基督本来富足，却为他们成了贫穷", en: "Christ was rich and for their sakes became poor" }
+      - { zh: "捐得多的人将来必定发大财", en: "Those who give much will surely grow rich" }
+      - { zh: "不捐的人要被教会赶出去", en: "Those who do not give will be put out" }
     answer: 0
-    explain: { zh: "见哥林多后书 8:9。", en: "See 2 Corinthians 8:9." }
-  - q: { zh: "神喜爱什么样的捐献的人？", en: "What kind of giver does God love?" }
+    explain: { zh: "主耶稣基督本来富足，却为他们成了贫穷，叫他们因他的贫穷成为富足。基督徒给，是因为他先舍了自己。", en: "The Lord Jesus Christ was rich and for their sakes became poor, so that through his poverty they might become rich. Christians give because he first gave himself." }
+  - q: { zh: "保罗为什么打发几个人一同经手捐项（8:20–21）？", en: "Why does Paul have several people handle the gift together (8:20–21)?" }
     options:
-      - { zh: "捐得乐意的人", en: "A cheerful giver" }
-      - { zh: "捐得最多的人", en: "The one who gives most" }
-      - { zh: "被人看见的人", en: "The one who is seen" }
+      - { zh: "在主面前和人面前都行光明的事", en: "To do what is honorable before the Lord and before men" }
+      - { zh: "他自己拿不动那么多的银子", en: "He could not carry so much silver himself" }
+      - { zh: "他不相信提多一个人能办好", en: "He did not trust Titus to manage alone" }
     answer: 0
-    explain: { zh: "见哥林多后书 9:7。", en: "See 2 Corinthians 9:7." }
+    explain: { zh: "这是免得有人挑不是。钱的事情，自己问心无愧还不够，也要让别人看得明白。", en: "It is so that no one can find fault. In money matters a clear conscience is not enough, and others must be able to see that things are in order." }
+  - q: { zh: "神所喜爱的是怎样捐的人（9:7）？", en: "What kind of giver does God love (9:7)?" }
+    options:
+      - { zh: "捐得乐意的", en: "A cheerful one" }
+      - { zh: "捐得勉强的", en: "A reluctant one" }
+      - { zh: "捐得最多的", en: "The one who gives most" }
+    answer: 0
+    explain: { zh: "各人要随本心所酌定的，不要作难，不要勉强，因为捐得乐意的人是神所喜爱的。", en: "Each is to give as he has determined in his heart, not grudgingly or under compulsion, for God loves a cheerful giver." }
 ---
 
-## 为耶路撒冷的穷人募捐 | A collection for the poor in Jerusalem
+## 马其顿众教会的榜样（8:1–7） | The example of the Macedonian churches (8:1–7)
 
-保罗在外邦教会中为耶路撒冷穷困的信徒募捐。罗马书说：“因为马其顿和亚该亚人乐意凑出捐项给耶路撒冷圣徒中的穷人。”（罗 15:26）。许多学者认为，这次募捐对保罗来说也有合一的意义：外邦信徒帮助犹太信徒，显出他们在基督里是一家人。哥林多人一年前就开始预备，后来却停了下来，所以保罗写了这两章鼓励他们。<br>
-Paul gathered a collection among the Gentile churches for poor believers in Jerusalem. Romans says, “For it has been the good pleasure of Macedonia and Achaia to make a certain contribution for the poor among the saints who are at Jerusalem” (Romans 15:26). Many scholars think this collection also carried a meaning of unity for Paul: Gentile believers helping Jewish believers showed that they were one family in Christ. The Corinthians had begun preparing a year earlier but then stalled, so Paul wrote these two chapters to encourage them.
+保罗讲捐钱的事，用的头一个词是“恩”：他把神赐给马其顿众教会的恩告诉哥林多人（8:1）。“恩”这个字在这两章里出现了许多次，捐献在保罗看来是恩典的事。马其顿的教会在患难中受大试炼，又是极穷，却有满足的快乐，在乐捐上格外显出厚恩（8:2）。他们是按着力量，而且过了力量，自己甘心乐意地捐助，再三求保罗准他们在这事上有分（8:3–4）。秘诀在第 5 节：他们先把自己献给主。哥林多人在信心、口才、知识上都格外显出满足，保罗劝他们在这慈惠的事上也要这样（8:7）。<br>
+When Paul speaks about giving money the first word he reaches for is “grace”: he makes known to the Corinthians the grace of God given in the assemblies of Macedonia (8:1). The word recurs many times in these two chapters, and to Paul giving is a matter of grace. In a severe test of affliction and in deep poverty, the Macedonian churches had abundant joy that overflowed in rich generosity (8:2). They gave according to their power and beyond it, of their own accord, begging Paul earnestly for a share in this service (8:3–4). The secret is in verse 5: first they gave their own selves to the Lord. The Corinthians abound in faith, speech and knowledge, and Paul urges them to abound in this grace too (8:7).
 
-## 在极穷之间 | Out of deep poverty
+## 主耶稣基督的恩典（8:8–15） | The grace of our Lord Jesus Christ (8:8–15)
 
-保罗先讲马其顿众教会：“他们在患难中受大试炼的时候，仍有满足的快乐，在极穷之间还格外显出他们乐捐的厚恩。”（林后 8:2）。他们“是按着力量，而且也过了力量，自己甘心乐意地捐助”（林后 8:3）。保罗没有说这是他们的功劳，他说这是“神赐给马其顿众教会的恩”（林后 8:1）。乐意给予本身就是神的恩典在人心里的工作。<br>
-Paul first speaks of the churches of Macedonia: “in much proof of affliction, the abundance of their joy and their deep poverty abounded to the riches of their generosity” (2 Corinthians 8:2). Paul writes that “according to their power, I testify, yes and beyond their power, they gave of their own accord” (2 Corinthians 8:3). Paul does not call this their achievement; he calls it “the grace of God which has been given in the assemblies of Macedonia” (2 Corinthians 8:1). Glad generosity is itself the work of God's grace in people's hearts.
+保罗说明他不是在下命令（8:8）。命令出来的捐献不是他要的，所以他给的是理由。最深的理由是第 9 节：你们知道我们主耶稣基督的恩典，他本来富足，却为你们成了贫穷，叫你们因他的贫穷可以成为富足。基督徒舍得给，是因为有一位先为他们舍了。接着是实际的话。哥林多人去年就起了头，现在该把事办成（8:10–11）。神看的是愿做的心，是照人所有的悦纳，并不照他所无的（8:12）。目的也不是叫别人轻省、他们受累，乃是均平：现在你们的富余补他们的不足，将来他们的富余也可以补你们的不足（8:13–14）。他引出埃及记 16:18 收吗哪的事：多收的没有余，少收的也没有缺。<br>
+Paul makes it clear that he is not giving an order (8:8). Giving that comes from an order is not what he wants, and so he gives reasons. The deepest reason is verse 9: you know the grace of our Lord Jesus Christ, that though he was rich, yet for your sakes he became poor, that you through his poverty might become rich. Christians can give freely because someone first gave himself for them. Practical words follow. The Corinthians began a year ago and should now complete the work (8:10–11). God looks at the willing mind and accepts according to what a person has, and makes no demand on what he lacks (8:12). The aim is not that others be eased while they are burdened; the aim is equality: their abundance now supplies others' lack, and later others' abundance may supply theirs (8:13–14). He cites the gathering of manna in Exodus 16:18: he who gathered much had nothing over, and he who gathered little had no lack.
 
-## 他为你们成了贫穷 | He became poor for your sakes
+## 办事的人和账目（8:16–24） | The delegates and the accounts (8:16–24)
 
-保罗给的最重要的理由是基督：“你们知道我们主耶稣基督的恩典：他本来富足，却为你们成了贫穷，叫你们因他的贫穷，可以成为富足。”（林后 8:9）。基督的道成肉身和十字架，就是最大的给予。信徒的给予，是对这恩典的回应。<br>
-Paul's main reason is Christ himself: “For you know the grace of our Lord Jesus Christ, that though he was rich, yet for your sakes he became poor, that you through his poverty might become rich” (2 Corinthians 8:9). Christ's becoming human and his cross are the greatest giving of all. A believer's giving is a response to that grace.
+这一段读起来像事务性的交代，却很要紧。保罗不独自经手这笔钱。他打发提多去，同去的还有一位在众教会得称赞的兄弟，是众教会挑选的（8:18–19）。他说明这样安排的原因：免得有人因我们收的捐银很多就挑我们的不是；我们留心行光明的事，不但在主面前，就在人面前也是这样（8:20–21）。钱的事情，自己问心无愧还不够，要让别人也看得明白。<br>
+This part reads like administrative detail and matters a great deal. Paul does not handle the money alone. He sends Titus, and with him a brother praised in all the assemblies and appointed by the assemblies (8:18–19). He states why he arranges it this way: so that no one will blame us concerning this abundance which is administered by us; we take thought for things honorable in the sight of the Lord and also in the sight of men (8:20–21). In money matters a clear conscience is not enough, and others must be able to see that things are in order.
 
-## 照所有的，求均平 | According to what you have, for equality
+## 预先预备好（9:1–5） | Ready beforehand (9:1–5)
 
-保罗说：“因为人若有愿做的心，必蒙悦纳，乃是照他所有的，并不是照他所无的。”（林后 8:12）。他不要人为了捐献陷入困境；他要的是“均平”，现在的富余补别人的不足，将来别人的富余也可以补你们的不足（林后 8:13-14）。他引用旷野里收吗哪的事：“多收的也没有余；少收的也没有缺。”（林后 8:15；出 16:18）。保罗还派了可靠的弟兄同去经手这笔钱，“免得有人因我们收的捐银很多，就挑我们的不是”（林后 8:20）。<br>
-Paul says, “For if the readiness is there, it is acceptable according to what you have, not according to what you don’t have” (2 Corinthians 8:12). He does not want people to fall into hardship through giving; he wants “equality,” so that their present abundance meets others' need, and others' abundance may later meet theirs (2 Corinthians 8:13-14). He recalls the gathering of manna in the wilderness: “He who gathered much had nothing left over, and he who gathered little had no lack” (2 Corinthians 8:15; Exodus 16:18). Paul also sent trustworthy brothers to handle the money, because, he says, “We are avoiding this, that any man should blame us concerning this abundance which is administered by us” (2 Corinthians 8:20).
+保罗说他曾经对马其顿人夸过哥林多人的乐意，这话还激动了许多人（9:2）。所以他打发弟兄们先去，把从前所应许的捐资预备妥当，免得到时候措手不及，也好显出这捐是出于乐意，不是出于勉强（9:5）。<br>
+Paul says he has boasted of the Corinthians' readiness to the Macedonians, and that this stirred up very many of them (9:2). So he sends the brothers ahead to arrange in advance the gift they promised, so that it may not be a scramble at the last moment and may be seen as a matter of generosity and not of pressure (9:5).
 
-## 捐得乐意的人 | A cheerful giver
+## 捐得乐意的人（9:6–15） | The cheerful giver (9:6–15)
 
-保罗先说：“少种的少收，多种的多收”（林后 9:6），又说：“各人要随本心所酌定的，不要作难，不要勉强，因为捐得乐意的人是神所喜爱的。”（林后 9:7）。奉献要出于自愿，不是出于压力。如果有人用恐吓、罪疚感或“捐得越多越蒙福”的应许逼人捐钱，这和保罗的教导不合。保罗也说：“神能将各样的恩惠多多地加给你们，使你们凡事常常充足，能多行各样善事。”（林后 9:8）。神的供应，是为了让人能行善。<br>
-“Remember this: he who sows sparingly will also reap sparingly. He who sows bountifully will also reap bountifully. Let each man give according as he has determined in his heart, not grudgingly or under compulsion, for God loves a cheerful giver” (2 Corinthians 9:6-7). Giving should come from free choice, not from pressure. If someone uses threats, guilt, or promises that “the more you give, the more you will be blessed” to push people to give, that does not fit Paul's teaching. Paul also says, “And God is able to make all grace abound to you, that you, always having all sufficiency in everything, may abound to every good work” (2 Corinthians 9:8). God provides so that people can do good.
-
-## 说不尽的恩赐 | His indescribable gift
-
-保罗说，这样的捐献会叫许多人感谢神（林后 9:12），接受帮助的人也会为他们祷告（林后 9:14）。他最后说：“感谢神，因他有说不尽的恩赐！”（林后 9:15）。许多解经者认为，这“说不尽的恩赐”指的是基督自己。<br>
-Paul says that such giving will cause many to give thanks to God (2 Corinthians 9:12), and that those who receive the help will pray for the givers (2 Corinthians 9:14). He ends, “Now thanks be to God for his unspeakable gift!” (2 Corinthians 9:15). Many interpreters think this “unspeakable gift” is Christ himself.
+保罗用撒种作比方：少种的少收，多种的多收（9:6）。这句话是不是说捐得多就会发财，本课的“难点”有说明。第 7 节讲态度：各人要随本心所酌定的，不要作难，不要勉强，因为捐得乐意的人是神所喜爱的。第 8 节讲神的供应，目的说得很明白：神能将各样的恩惠多多地加给你们，使你们凡事常常充足，能多行各样善事。神加给人，是叫人有可给的。10 到 11 节再说一遍：赐种给撒种的那一位要多多加给他们种地的种子，叫他们凡事富足，可以多多施舍。这次供给有两个结果。一是补圣徒的缺乏。二是叫许多人越发感谢神，耶路撒冷的信徒要因这事归荣耀与神，又要为哥林多人祈祷（9:12–14）。外邦教会和犹太教会借着这笔捐项连在了一起。最后保罗回到一切给予的源头：感谢神，因他有说不尽的恩赐（9:15）。<br>
+Paul uses sowing as a comparison: he who sows sparingly will also reap sparingly, and he who sows bountifully will also reap bountifully (9:6). The hard spot in this lesson explains whether this means that giving more makes a person rich. Verse 7 concerns attitude: let each give as he has determined in his heart, not grudgingly or under compulsion, for God loves a cheerful giver. Verse 8 concerns God's supply, and the purpose is stated plainly: God is able to make all grace abound to you, so that having all sufficiency in everything you may abound to every good work. God gives to people so that they have something to give. Verses 10 and 11 say it again: he who supplies seed to the sower will multiply their seed for sowing, and they will be enriched in everything for all generosity. This service has two results. One is that the needs of the saints are met. The other is that many give more thanks to God; the believers in Jerusalem will glorify God for it and will pray for the Corinthians (9:12–14). Gentile churches and the Jewish church are joined by this gift. At the end Paul returns to the source of all giving: thanks be to God for his unspeakable gift (9:15).

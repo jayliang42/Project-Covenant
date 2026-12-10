@@ -3,8 +3,8 @@ title:
   zh: "读哥林多后书 6–7 章：现在正是拯救的日子，依着神的意思忧愁"
   en: "Reading 2 Corinthians 6–7: now is the day of salvation, godly sorrow"
 summary:
-  zh: "保罗列出他作神用人所经历的种种，“似乎忧愁，却是常常快乐的”；又劝哥林多人敞开心，不要和不信的同负一轭。第 7 章提多带回好消息，保罗说那封严厉的信带来了“依着神的意思”的忧愁，生出悔改。"
-  en: "Paul lists what he has endured as God's servant, “as sorrowful, yet always rejoicing,” and urges the Corinthians to open their hearts and not be unequally yoked with unbelievers. In chapter 7 Titus brings good news, and Paul says his severe letter produced godly sorrow that led to repentance."
+  zh: "保罗列出自己作神用人所受的苦，求哥林多人心地宽大，不要与不信的同负一轭。提多带回好消息，他为他们依着神的意思忧愁而欢喜。"
+  en: "Paul lists what he has suffered as God's servant, asks the Corinthians to open their hearts, and tells them not to be unequally yoked with unbelievers. Titus brings good news, and Paul rejoices in their godly sorrow."
 unit: read-corinthians
 order: 8.5
 minutes: 9
@@ -36,66 +36,58 @@ study:
 hard:
   q: { zh: "“你们和不信的原不相配，不要同负一轭”（6:14）是专指基督徒不可与不信的人结婚吗？", en: "Does “Don’t be unequally yoked with unbelievers” (6:14) refer specifically to marriage with unbelievers?" }
   a: { zh: "这句话常被用在婚姻上，但上下文更广。“同负一轭”的图画来自申命记 22:10，不可叫牛和驴同耕。保罗接着讲的是“神的殿和偶像有什么相同”（6:16），所以许多解经者认为，他首先针对的是哥林多信徒参与拜偶像的活动和对抗保罗的假使徒；他没有叫信徒与不信的人断绝来往（参林前 5:9-10）。多数传统也把这个原则用在婚姻和其他使人在信仰上受牵制的深度结合上，哥林多前书 7:39 也说寡妇再嫁“只是要嫁这在主里面的人”。对已经和不信的配偶结婚的人，保罗另有教导：不要离开（林前 7:12-14）。", en: "It is often applied to marriage, yet the context is wider. The picture of an unequal yoke comes from Deuteronomy 22:10, which forbids plowing with an ox and a donkey together. Paul goes on to ask what agreement a temple of God has with idols (6:16), so many interpreters think he first has in view the Corinthians' involvement in idol worship and in the false apostles opposing him; he does not tell believers to cut off contact with unbelievers (compare 1 Corinthians 5:9-10). Most traditions also apply the principle to marriage and to other close bonds that would bind a believer against their faith; 1 Corinthians 7:39 says a widow may remarry “only in the Lord.” For those already married to an unbelieving spouse, Paul teaches elsewhere that they should not leave (1 Corinthians 7:12-14)." }
-reflect:
-  - { zh: "“似乎一无所有，却是样样都有的。”这句话在你身上有几分是真的？", en: "“As having nothing, and yet possessing all things.” How much of that is true of you?" }
-  - { zh: "保罗说“那安慰丧气之人的神借着提多来安慰了我们”。神最近借着谁安慰过你？", en: "Paul says God, who comforts the lowly, comforted him by the coming of Titus. Through whom has God recently comforted you?" }
 check:
-  - q: { zh: "保罗引以赛亚书说“现在正是”什么时候？", en: "Quoting Isaiah, what does Paul say “now” is?" }
+  - q: { zh: "保罗拿什么来表明自己是神的用人（6:4–5）？", en: "What does Paul present as showing he is God's servant (6:4–5)?" }
     options:
-      - { zh: "悦纳的时候，拯救的日子", en: "The acceptable time, the day of salvation" }
-      - { zh: "审判的日子", en: "The day of judgment" }
-      - { zh: "休息的时候", en: "The time of rest" }
+      - { zh: "他所受的患难、鞭打、监禁", en: "His afflictions, beatings and imprisonments" }
+      - { zh: "他建立过的教会的数目", en: "The number of churches he founded" }
+      - { zh: "耶路撒冷使徒写的荐信", en: "Letters from the Jerusalem apostles" }
     answer: 0
-    explain: { zh: "引自以赛亚书 49:8。见哥林多后书 6:2。", en: "Quoted from Isaiah 49:8. See 2 Corinthians 6:2." }
-  - q: { zh: "保罗到了马其顿以后，神借着谁安慰了他？", en: "After Paul reached Macedonia, through whom did God comfort him?" }
+    explain: { zh: "他列出的是受苦的单子，又加上廉洁、恒忍、恩慈、无伪的爱心这些品格。", en: "What he lists is suffering, together with qualities such as pureness, perseverance, kindness and sincere love." }
+  - q: { zh: "保罗说不要与不信的同负一轭，根据是信徒的什么身份（6:16）？", en: "On what identity of believers does Paul ground the command not to be unequally yoked (6:16)?" }
     options:
-      - { zh: "提多", en: "Titus" }
-      - { zh: "提摩太", en: "Timothy" }
-      - { zh: "巴拿巴", en: "Barnabas" }
+      - { zh: "他们是永生神的殿", en: "They are a temple of the living God" }
+      - { zh: "他们比别人更聪明", en: "They are cleverer than others" }
+      - { zh: "他们要离开这世界", en: "They are to leave the world" }
     answer: 0
-    explain: { zh: "见哥林多后书 7:6。", en: "See 2 Corinthians 7:6." }
-  - q: { zh: "按 7:10，世俗的忧愁带来什么？", en: "According to 7:10, what does the sorrow of the world produce?" }
+    explain: { zh: "神的殿和偶像没有相同之处。信徒是永生神的殿，神应许在他们中间居住，作他们的父。", en: "A temple of God has nothing in common with idols. Believers are a temple of the living God, and God promises to dwell among them and be their Father." }
+  - q: { zh: "在马其顿，神怎样安慰了保罗（7:6–7）？", en: "How did God comfort Paul in Macedonia (7:6–7)?" }
     options:
-      - { zh: "死", en: "Death" }
-      - { zh: "得救", en: "Salvation" }
-      - { zh: "智慧", en: "Wisdom" }
+      - { zh: "借着提多来，并他带来的消息", en: "By the coming of Titus and the news he brought" }
+      - { zh: "叫外面的争战立刻都停止", en: "By stopping the conflicts around him at once" }
+      - { zh: "借着哥林多人送来的捐项", en: "By a gift of money from Corinth" }
     answer: 0
-    explain: { zh: "依着神意思的忧愁生出懊悔，以致得救。见哥林多后书 7:10。", en: "Godly sorrow produces repentance leading to salvation. See 2 Corinthians 7:10." }
+    explain: { zh: "那安慰丧气之人的神借着提多来安慰了他。提多说哥林多人想念保罗，为他哀恸，向他有热心。", en: "God, who comforts the lowly, comforted him by the coming of Titus. Titus reported that the Corinthians longed for Paul, mourned, and were zealous for him." }
+  - q: { zh: "两种忧愁的结果各是什么（7:10）？", en: "What does each of the two kinds of sorrow lead to (7:10)?" }
+    options:
+      - { zh: "依着神意思的生出悔改得救，世俗的叫人死", en: "Godly sorrow to repentance and salvation; worldly sorrow to death" }
+      - { zh: "两种忧愁都同样叫人悔改，以致得救", en: "Both lead equally to repentance and salvation" }
+      - { zh: "世俗的忧愁叫人得救，依着神的叫人死", en: "Worldly sorrow to salvation; godly sorrow to death" }
+    answer: 0
+    explain: { zh: "依着神的意思忧愁，生出没有后悔的懊悔，以致得救。世俗的忧愁只为后果难过，人没有改变。", en: "Godly sorrow works repentance to salvation, bringing no regret. Worldly sorrow grieves only over consequences, and the person is unchanged." }
 ---
 
-## 现在正是拯救的日子 | Now is the day of salvation
+## 不可徒受恩典（6:1–2） | Do not receive grace in vain (6:1–2)
 
-“我们与神同工的，也劝你们不可徒受他的恩典”（林后 6:1）。保罗引以赛亚书 49:8，接着说：“看哪，现在正是悦纳的时候！现在正是拯救的日子”（林后 6:2）。先知说的那一天已经来了，就是现在。<br>
-“Working together, we entreat also that you do not receive the grace of God in vain” (2 Corinthians 6:1). Paul quotes Isaiah 49:8 and adds, “Behold, now is the acceptable time. Behold, now is the day of salvation” (2 Corinthians 6:2). The day the prophet spoke of has come; it is now.
+上一章末了，保罗替基督求人与神和好。这里他转向哥林多的信徒：不可徒受他的恩典（6:1）。他引以赛亚书 49:8，然后说：现在正是悦纳的时候，现在正是拯救的日子（6:2）。恩典已经来了，不能拖着不回应。<br>
+At the end of the previous chapter Paul was begging people on Christ's behalf to be reconciled to God. Here he turns to the believers in Corinth: do not receive the grace of God in vain (6:1). He cites Isaiah 49:8 and then says: now is the acceptable time, now is the day of salvation (6:2). Grace has come, and the response to it cannot be put off.
 
-## 似乎……却是 | As … yet
+## 神用人的记号（6:3–13） | The marks of God's servant (6:3–13)
 
-接着保罗列出他怎样“表明自己是神的用人”（林后 6:4）。先是一串苦难：“忍耐、患难、穷乏、困苦、鞭打、监禁、扰乱、勤劳、警醒、不食”（林后 6:4-5）；再是一串品格：“廉洁、知识、恒忍、恩慈……无伪的爱心”（林后 6:6）；最后是一串对比。<br>
-Paul then lists how he commends himself “as servants of God” (2 Corinthians 6:4). First a string of hardships: “in great endurance, in afflictions, in hardships, in distresses, in beatings, in imprisonments, in riots, in labors, in watchings, in fastings” (2 Corinthians 6:4-5); then qualities: “in pureness, in knowledge, in perseverance, in kindness, in the Holy Spirit, in sincere love” (2 Corinthians 6:6); finally a string of contrasts.
+有人怀疑保罗够不够使徒的资格。他拿出来的凭据不是成就，是一张受苦的单子：患难、穷乏、困苦、鞭打、监禁、扰乱、勤劳、警醒、不食（6:4–5）。接着是他在这些事里的为人：廉洁、知识、恒忍、恩慈、圣灵的感化、无伪的爱心（6:6）。然后是一连串对句，写出别人怎样看他和实情怎样：似乎是诱惑人的，却是诚实的；似乎忧愁，却是常常快乐的；似乎贫穷，却是叫许多人富足的；似乎一无所有，却是样样都有的（6:8–10）。这样剖白以后，他直呼其名：哥林多人哪，我们向你们，口是张开的，心是宽宏的。你们狭窄，原不在乎我们，是在乎自己的心肠狭窄（6:11–12）。他像对儿女说话一样求他们：你们也要用宽宏的心报答我。<br>
+Some doubt whether Paul qualifies as an apostle. The credentials he produces are a list of sufferings and no record of achievements: afflictions, hardships, distresses, beatings, imprisonments, riots, labors, watchings, fastings (6:4–5). Then comes the manner of man he has been in these things: pureness, knowledge, perseverance, kindness, the Holy Spirit, sincere love (6:6). Then a run of paired phrases sets how others regard him beside the facts: as deceivers, and yet true; as sorrowful, yet always rejoicing; as poor, yet making many rich; as having nothing, and yet possessing all things (6:8–10). After laying himself open in this way he addresses them by name: our mouth is open to you, Corinthians; our heart is enlarged. You are not restricted by us; you are restricted by your own affections (6:11–12). He asks them as one speaking to his children: open your hearts wide to us in return.
 
-“似乎要死，却是活着的；似乎受责罚，却是不至丧命的；似乎忧愁，却是常常快乐的；似乎贫穷，却是叫许多人富足的；似乎一无所有，却是样样都有的”（林后 6:9-10）。外人看见的是前半句，保罗活在后半句里。<br>
-“As dying, and behold, we live; as punished, and not killed; as sorrowful, yet always rejoicing; as poor, yet making many rich; as having nothing, and yet possessing all things” (2 Corinthians 6:9-10). Outsiders saw the first half of each line; Paul lived in the second.
+## 不要同负一轭（6:14–7:1） | Do not be unequally yoked (6:14–7:1)
 
-## 敞开你们的心 | Open your hearts
+这一段语气一转：你们和不信的原不相配，不要同负一轭（6:14）。轭是把两头牲口套在一起拉犁的木头，套在一起就得往同一个方向走。保罗用五个反问说明理由：义和不义，光明和黑暗，基督和彼列，信主的和不信主的，神的殿和偶像，有什么相通呢（6:14–16）？根据是信徒的身份：我们是永生神的殿。他引旧约的应许，神要在他们中间居住来往，作他们的神，作他们的父（6:16–18）。这段话并不是叫信徒不和不信的人来往，哥林多前书 5:10 说过那样就得离开世界了。它适用到哪些事上，本课的“难点”有说明。结论在 7:1：既有这等应许，就当洁净自己，除去身体灵魂一切的污秽，敬畏神，得以成圣。应许在先，洁净自己是对应许的回应。<br>
+The tone changes in this part: do not be unequally yoked with unbelievers (6:14). A yoke is the bar that joins two animals to pull a plow, and animals yoked together must go the same way. Paul gives the reason in five questions: what fellowship have righteousness and iniquity, light and darkness, Christ and Belial, a believer and an unbeliever, a temple of God and idols (6:14–16)? The ground is who believers are: we are a temple of the living God. He cites Old Testament promises that God will dwell and walk among them and be their God and their Father (6:16–18). The passage does not tell believers to have no dealings with unbelievers, and 1 Corinthians 5:10 says that would mean leaving the world. The hard spot in this lesson explains to what matters it applies. The conclusion is in 7:1: having these promises, let us cleanse ourselves from all defilement of flesh and spirit, perfecting holiness in the fear of God. The promises come first, and cleansing oneself is the response to them.
 
-“哥林多人哪，我们向你们，口是张开的，心是宽宏的”（林后 6:11）。保罗说，他们之间的隔阂不在他这边：“你们狭窄，原不在乎我们，是在乎自己的心肠狭窄。你们也要照样用宽宏的心报答我”（林后 6:12-13）。<br>
-“Our mouth is open to you, Corinthians. Our heart is enlarged” (2 Corinthians 6:11). Paul says the distance between them is not on his side: “You are not restricted by us, but you are restricted by your own affections. Now in return, I speak as to my children: you also open your hearts” (2 Corinthians 6:12-13).
+## 提多带来的安慰（7:2–7） | The comfort Titus brought (7:2–7)
 
-就在这里，他插进一段警告：“你们和不信的原不相配，不要同负一轭”（林后 6:14）。接着一连五个问题：义和不义、光明和黑暗、基督和彼列、信的和不信的、神的殿和偶像，有什么相交？“因为我们是永生神的殿”（林后 6:16）。然后他回到原来的话：“你们要心地宽大收纳我们”（林后 7:2）。他要哥林多人向他敞开，同时不要向偶像敞开。<br>
-Right here he inserts a warning: “Don’t be unequally yoked with unbelievers” (2 Corinthians 6:14). Five questions follow: what do righteousness and iniquity, light and darkness, Christ and Belial, believer and unbeliever, God's temple and idols have in common? “For you are a temple of the living God” (2 Corinthians 6:16). Then he returns to his appeal: “Open your hearts to us” (2 Corinthians 7:2). He wants them open toward him and closed toward idols.
+保罗再求他们心地宽大收纳他，又说他这话不是要定他们的罪，他们常在他心里（7:2–3）。然后他接上了 2:13 断开的那件事。他到了马其顿，身体没有安宁，周围遭患难，外有争战，内有惧怕（7:5）。使徒也有惧怕的时候。那安慰丧气之人的神借着提多来安慰了他（7:6）。提多来了是安慰，他带来的消息也是安慰：哥林多人想念他，为他哀恸，向他有热心（7:7）。<br>
+Paul again asks them to open their hearts to him and says he does not say this to condemn them, for they are in his heart (7:2–3). Then he picks up the thread broken off at 2:13. When he came into Macedonia his flesh had no relief; he was afflicted on every side, with fightings outside and fears inside (7:5). An apostle too has times of fear. God, who comforts the lowly, comforted him by the coming of Titus (7:6). Titus's arrival was a comfort, and so was the news he carried: the Corinthians long for him, mourn, and are zealous for him (7:7).
 
-## 提多来了 | Titus arrives
+## 两种忧愁（7:8–16） | Two kinds of sorrow (7:8–16)
 
-第 7 章接上第 2 章中断的故事。“我们从前就是到了马其顿的时候，身体也不得安宁，周围遭患难，外有争战，内有惧怕”（林后 7:5）。“但那安慰丧气之人的神借着提多来安慰了我们”（林后 7:6）。提多带来的消息是：哥林多人想念保罗，为所发生的事哀恸，对他有热心（林后 7:7）。<br>
-Chapter 7 picks up the story broken off in chapter 2. “For even when we had come into Macedonia, our flesh had no relief, but we were afflicted on every side. Fightings were outside. Fear was inside” (2 Corinthians 7:5). “Nevertheless, he who comforts the lowly, God, comforted us by the coming of Titus” (2 Corinthians 7:6). Titus reported the Corinthians' longing for Paul, their mourning over what had happened, and their zeal for him (2 Corinthians 7:7).
-
-## 两种忧愁 | Two kinds of sorrow
-
-保罗说，他写了那封叫他们忧愁的信，曾经后悔过，现在不后悔了，“是因你们从忧愁中生出懊悔来”（林后 7:9）。他分出两种忧愁：“依着神的意思忧愁，就生出没有后悔的懊悔来，以致得救；但世俗的忧愁是叫人死”（林后 7:10）。<br>
-Paul says he once regretted the letter that grieved them and no longer does, “but that you were grieved to repentance” (2 Corinthians 7:9). He distinguishes two kinds of sorrow: “For godly sorrow produces repentance to salvation, which brings no regret. But the sorrow of the world produces death” (2 Corinthians 7:10).
-
-两种忧愁都会让人难过。世俗的忧愁可能只是懊恼后果，或者在自责里打转，越陷越深；依着神意思的忧愁把人带回神面前，生出改变。彼得和犹大都为出卖主难过，结局却不同。保罗列出哥林多人改变的样子：“殷勤、自诉、自恨、恐惧、想念、热心、责罚”（林后 7:11）。<br>
-Both kinds of sorrow hurt. Worldly sorrow may be distress over consequences, or self-reproach that circles and sinks; godly sorrow brings a person back to God and leads to change. Peter and Judas both grieved over betraying the Lord, and their ends differed. Paul lists what the Corinthians' change looked like: “what earnest care it worked in you. Yes, what defense, indignation, fear, longing, zeal, and vengeance!” (2 Corinthians 7:11).
-
-全段以喜乐结束：“我如今欢喜，能在凡事上为你们放心”（林后 7:16）。接下来两章讲为耶路撒冷穷困圣徒的捐献，“读哥林多后书 8–9 章：捐得乐意的人是神所喜爱的”一课接着读。<br>
-The section ends in joy: “I rejoice that in everything I am confident concerning you” (2 Corinthians 7:16). The next two chapters turn to the collection for the poor believers in Jerusalem, and the lesson on 2 Corinthians 8–9 reads on.
+保罗说到他那封叫他们忧愁的信。他曾经后悔，现在不后悔了，因为那忧愁只是暂时的，并且带出了悔改（7:8–9）。第 10 节分开了两种忧愁。依着神的意思忧愁，就生出没有后悔的懊悔来，以致得救。世俗的忧愁是叫人死。两种忧愁外表可以很像，分别在于结果。一种叫人转向神，改过来。另一种只是为后果难过，为丢了面子难过，人并没有改变。第 11 节列出哥林多人那忧愁所生的果子：殷勤、自诉、自恨、恐惧、想念、热心、责罚。这是真悔改的样子。保罗说他因此得了安慰，提多也因他们的顺服心里畅快。最后一句是：我如今欢喜，能在凡事上为你们放心（7:16）。<br>
+Paul speaks of the letter that made them sorry. He did regret it, and now he does not, because the sorrow lasted only a while and led to repentance (7:8–9). Verse 10 separates two kinds of sorrow. Godly sorrow works repentance to salvation, which brings no regret. The sorrow of the world works death. The two can look alike from outside, and they differ in their outcome. One turns a person to God and changes him. The other grieves only over consequences or lost face, and the person is not changed. Verse 11 lists what the Corinthians' sorrow produced: earnest care, defense of themselves, indignation, fear, longing, zeal, and readiness to see justice done. This is what real repentance looks like. Paul says he is comforted by this, and Titus too is refreshed by their obedience. The last sentence is: I rejoice that in everything I am confident concerning you (7:16).

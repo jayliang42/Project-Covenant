@@ -3,8 +3,8 @@ title:
   zh: "读哥林多前书 10 章：神是信实的，总要给你们开一条出路"
   en: "Reading 1 Corinthians 10: God is faithful and will make the way of escape"
 summary:
-  zh: "保罗用以色列人在旷野的历史警告哥林多人：他们都经历了神的拯救，却因拜偶像、行淫乱、试探主、发怨言而倒毙。“你们所遇见的试探，无非是人所能受的；神是信实的，必不叫你们受试探过于所能受的。”接着他讲主的筵席和鬼的筵席不能兼得，又说无论做什么，都要为荣耀神而行。"
-  en: "Paul warns the Corinthians from Israel's wilderness history: all experienced God's rescue, yet many fell through idolatry, immorality, testing the Lord, and grumbling. “No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able.” He then says one cannot share both the Lord's table and the table of demons, and that whatever you do, do all for God's glory."
+  zh: "保罗用以色列人在旷野的失败警戒哥林多人：以为站得稳的要谨慎。要逃避拜偶像。凡事都可行，却要求别人的益处，为荣耀神而行。"
+  en: "Paul warns the Corinthians by Israel's failures in the wilderness: whoever thinks he stands should take heed. They are to flee idolatry. All things are lawful, and they are to seek the good of others and act for the glory of God."
 unit: read-corinthians
 order: 2
 minutes: 8
@@ -36,59 +36,53 @@ study:
 hard:
   q: { zh: "第 13 节常被说成“神不会给你超过你能承受的”。这是说人生的苦难都不会超过我们能承受的吗？", en: "Verse 13 is often quoted as “God won't give you more than you can handle.” Does it mean no suffering in life will exceed what we can bear?" }
   a: { zh: "这节经文说的是“试探”，就是引人犯罪、离开神的压力，比如上文所说的拜偶像和淫乱；它应许的是神会开出路，叫人不必犯罪。它没有说人生的苦难都在人的承受力之内。保罗自己在别处说“被压太重，力不能胜，甚至连活命的指望都绝了”（林后 1:8），他说这是叫他们“不靠自己，只靠叫死人复活的神”。所以当苦难超过你能承受的，这并不说明你失败了；这时你需要神，也需要别人的帮助。", en: "The verse speaks of temptation, pressure to sin and turn from God, such as the idolatry and immorality just mentioned; it promises that God will provide a way out so one need not sin. It does not say all suffering in life stays within our strength. Paul himself wrote that he was burdened beyond his strength and despaired even of life (2 Corinthians 1:8), and said this was so they would rely on God who raises the dead. So when suffering exceeds what you can bear, that does not mean you have failed; it is a time when you need God and the help of others." }
-reflect:
-  - { zh: "在哪一方面，你容易觉得自己“站得稳”？保罗的提醒对你有什么意义？", en: "In what area do you tend to think you “stand” firm? What does Paul's warning mean for you?" }
-  - { zh: "想想你最近常遇到的一种试探。神可能为你预备了什么“出路”？", en: "Think of a temptation you have faced often lately. What “way of escape” might God have provided for you?" }
 check:
-  - q: { zh: "保罗说以色列人的事是为了什么写的？", en: "Why does Paul say the events of Israel's history were written?" }
+  - q: { zh: "保罗提起旷野里的以色列人，要哥林多人学到什么（5、12 节）？", en: "What does Paul want the Corinthians to learn from Israel in the wilderness (verses 5, 12)?" }
     options:
-      - { zh: "作为鉴戒，警戒我们", en: "As examples and warnings for us" }
-      - { zh: "为了娱乐", en: "For entertainment" }
-      - { zh: "为了记录人口", en: "To record the population" }
+      - { zh: "人人都有恩典的记号，多半却倒毙了，所以要谨慎", en: "All had the signs of grace and most fell, so take heed" }
+      - { zh: "受过洗、领过饼和杯的人，就不会再跌倒了", en: "Those baptized and sharing the bread and cup cannot fall" }
+      - { zh: "旷野里的事和末世的信徒已经没有什么关系", en: "The wilderness events have no bearing on later believers" }
     answer: 0
-    explain: { zh: "见哥林多前书 10:6, 11。", en: "See 1 Corinthians 10:6, 11." }
-  - q: { zh: "按 10:13，神怎样对待受试探的人？", en: "According to 10:13, what does God do for those tempted?" }
+    explain: { zh: "那一代人都经过海，都吃灵食喝灵水，多半却是神不喜欢的。所以自己以为站得稳的，须要谨慎。", en: "That generation all passed through the sea and ate and drank spiritual food and drink, and God was not pleased with most of them. So let him who thinks he stands take heed." }
+  - q: { zh: "第 13 节应许神为受试探的人做什么？", en: "What does verse 13 promise God will do for the tempted?" }
     options:
-      - { zh: "必不叫他们受试探过于所能受的，并开一条出路", en: "He will not let them be tempted beyond their ability and will provide a way out" }
-      - { zh: "让他们自己想办法", en: "Leave them to manage" }
-      - { zh: "使他们永远不受试探", en: "Keep them from all temptation forever" }
+      - { zh: "不叫试探过于所能受的，给他开出路", en: "Not let it exceed what they can bear, and provide a way out" }
+      - { zh: "叫他从此以后不再遇见任何的试探", en: "Keep them from ever meeting temptation again" }
+      - { zh: "叫他凭自己的力量就足够胜过试探", en: "Make their own strength enough to overcome it" }
     answer: 0
-    explain: { zh: "见哥林多前书 10:13。", en: "See 1 Corinthians 10:13." }
-  - q: { zh: "按 10:31，无论做什么都要怎样？", en: "According to 10:31, how should we do whatever we do?" }
+    explain: { zh: "神是信实的，必不叫人受试探过于所能受的，在受试探的时候总要开一条出路，叫人能忍受得住。", en: "God is faithful; he will not allow temptation beyond what one is able, and with it will make the way of escape so that one can endure." }
+  - q: { zh: "保罗为什么说不能喝主的杯又喝鬼的杯（16–21 节）？", en: "Why does Paul say one cannot drink the Lord's cup and the cup of demons (verses 16–21)?" }
     options:
-      - { zh: "为荣耀神而行", en: "For the glory of God" }
-      - { zh: "为自己的益处", en: "For our own benefit" }
-      - { zh: "为得人称赞", en: "For human praise" }
+      - { zh: "坐在谁的席上，就是与谁有分", en: "To sit at a table is to share with its host" }
+      - { zh: "偶像本身是又真又活的神明", en: "Idols are real and living gods" }
+      - { zh: "祭过偶像的肉吃了会生病", en: "Meat offered to idols makes people ill" }
     answer: 0
-    explain: { zh: "见哥林多前书 10:31。", en: "See 1 Corinthians 10:31." }
+    explain: { zh: "领主的杯是同领基督的血。外邦人所献的祭是祭鬼，在那席上有分就是与鬼相交，两样不能并存。", en: "The Lord's cup is a sharing of the blood of Christ. What the Gentiles sacrifice they sacrifice to demons, and sharing that table is fellowship with demons; the two cannot go together." }
+  - q: { zh: "这一章末了归结出的总原则是什么（31 节）？", en: "What general principle does the end of the chapter arrive at (verse 31)?" }
+    options:
+      - { zh: "无论做什么，都要为荣耀神而行", en: "Whatever you do, do all to the glory of God" }
+      - { zh: "凡事都可行，各人随自己的意思", en: "All is lawful, so each may do as he likes" }
+      - { zh: "信徒不可吃任何市上所卖的肉", en: "Believers may eat no meat sold in the market" }
+    answer: 0
+    explain: { zh: "或吃或喝，无论做什么，都要为荣耀神而行，也不要使人跌倒。保罗求的是众人的益处，叫他们得救。", en: "Whether eating or drinking or anything else, do all to the glory of God, and give no occasion for stumbling. Paul seeks the profit of the many, that they may be saved." }
 ---
 
-## 我们的祖宗 | Our fathers
+## 旷野的鉴戒（1–13 节） | The warning from the wilderness (verses 1–13)
 
-保罗说：“弟兄们，我不愿意你们不晓得，我们的祖宗从前都在云下，都从海中经过，都在云里、海里受洗归了摩西”（林前 10:1-2）。他们“都吃了一样的灵食，也都喝了一样的灵水”，“那磐石就是基督”（林前 10:3-4）。保罗写信给哥林多教会，那里大多是外邦信徒，他却称以色列人为“我们的祖宗”。在基督里，旧约的历史也成了外邦信徒的家族史。<br>
-Paul says, “Now I would not have you ignorant, brothers, that our fathers were all under the cloud, and all passed through the sea; and were all baptized into Moses in the cloud and in the sea” (1 Corinthians 10:1-2). They “all ate the same spiritual food; and all drank the same spiritual drink,” “and the rock was Christ” (1 Corinthians 10:3-4). Paul was writing to the church in Corinth, mostly Gentile believers, yet he calls the Israelites “our fathers.” In Christ, the history of the Old Testament becomes the family history of Gentile believers too.
+哥林多有些人觉得自己有知识，又受了洗、领了主的饼和杯，去偶像的庙里坐席也没有妨碍（8:10）。保罗请他们看以色列的祖宗。那一代人都在云下，都从海中经过，都吃了一样的灵食，喝了一样的灵水（1–4 节）。保罗连用了几个“都”字。他们人人都有神所赐的大恩，但他们中间多半是神不喜欢的人，倒毙在旷野（5 节）。有恩典的记号，并不保证人站立得住。他举了四件事作鉴戒：拜偶像，行奸淫，试探主，发怨言（7–10 节）。这四件在出埃及记和民数记里都有记载，在哥林多也都能找到相近的事。第 11 节说这些事写在经上，正是警戒我们这末世的人。结论有两句，要一起读。第 12 节是警告：自己以为站得稳的，须要谨慎，免得跌倒。第 13 节是安慰：你们所遇见的试探，无非是人所能受的；神是信实的，必不叫你们受试探过于所能受的，总要给你们开一条出路。这句话常被人怎样误用，本课的“难点”有说明。<br>
+Some in Corinth think that since they have knowledge and have been baptized and share the Lord's bread and cup, sitting at table in an idol's temple can do them no harm (8:10). Paul asks them to look at Israel's fathers. That generation were all under the cloud, all passed through the sea, all ate the same spiritual food and all drank the same spiritual drink (verses 1–4). Paul repeats the word “all.” Every one of them had great grace from God, and yet with most of them God was not well pleased, and they were overthrown in the wilderness (verse 5). Having the signs of grace does not guarantee that a person will stand. He names four things as warnings: idolatry, sexual immorality, testing the Lord, and grumbling (verses 7–10). All four are recorded in Exodus and Numbers, and each has its counterpart in Corinth. Verse 11 says these things were written for our admonition, on whom the ends of the ages have come. The conclusion is in two sentences that must be read together. Verse 12 warns: let him who thinks he stands be careful that he does not fall. Verse 13 comforts: no temptation has taken you except what is common to man; God is faithful, who will not allow you to be tempted above what you are able, and will with the temptation also make the way of escape. The hard spot in this lesson explains how this sentence is commonly misused.
 
-## 这些事都是我们的鉴戒 | These things were our examples
+## 主的筵席和鬼的筵席（14–22 节） | The Lord's table and the table of demons (verses 14–22)
 
-可是，这些人中间“多半是神不喜欢的人，所以在旷野倒毙”（林前 10:5）。保罗说：“这些事都是我们的鉴戒，叫我们不要贪恋恶事，像他们那样贪恋的”（林前 10:6）。他提到拜金牛犊的事：“百姓坐下吃喝，起来玩耍。”（林前 10:7；出 32:6），也提到淫乱、试探主、发怨言（林前 10:8-10）。他说：“他们遭遇这些事都要作为鉴戒，并且写在经上，正是警戒我们这末世的人。所以，自己以为站得稳的，须要谨慎，免得跌倒。”（林前 10:11-12）。受过洗、领过圣餐，并不等于可以随便生活。<br>
-Yet with most of them God “was not well pleased, for they were overthrown in the wilderness” (1 Corinthians 10:5). Paul says, “Now these things were our examples, to the intent we should not lust after evil things, as they also lusted” (1 Corinthians 10:6). He mentions the golden calf: “The people sat down to eat and drink, and rose up to play” (1 Corinthians 10:7; Exodus 32:6), and also sexual immorality, testing the Lord, and grumbling (1 Corinthians 10:8-10). He says, “Now all these things happened to them by way of example, and they were written for our admonition, on whom the ends of the ages have come. Therefore let him who thinks he stands be careful that he doesn’t fall” (1 Corinthians 10:11-12). Being baptized and taking the Lord's Supper does not mean one may live carelessly.
+所以保罗说：你们要逃避拜偶像的事（14 节）。他从主的晚餐讲起。我们所祝福的杯，是同领基督的血；所擘开的饼，是同领基督的身体（16 节）。吃这饼的人因此是一个身体（17 节）。吃祭物的人就是在祭坛上有分的，以色列人是这样，外邦人献祭的筵席也是这样。保罗并没有说偶像真是什么，8:4 他已经说过偶像算不得什么。他说的是，外邦人所献的祭是祭鬼，不是祭神，他不愿意信徒与鬼相交（20 节）。所以不能喝主的杯又喝鬼的杯（21 节）。坐在谁的席上，就是与谁有分，这件事不看坐席的人心里怎样想。最后他问：我们可惹主的愤恨吗？我们比他还有能力吗（22 节）？<br>
+So Paul says: flee from idolatry (verse 14). He begins from the Lord's Supper. The cup of blessing which we bless is a sharing of the blood of Christ, and the bread which we break is a sharing of the body of Christ (verse 16). Those who eat this bread are therefore one body (verse 17). Those who eat the sacrifices share in the altar; this holds for Israel and it holds for the sacrificial feasts of the Gentiles. Paul does not say that an idol is anything real, and in 8:4 he has already said an idol is nothing. What he says is that the things the Gentiles sacrifice they sacrifice to demons and not to God, and he does not want believers to have fellowship with demons (verse 20). So one cannot drink the cup of the Lord and the cup of demons (verse 21). To sit at someone's table is to share with that one, and this does not depend on what the guest is thinking. He ends by asking: do we provoke the Lord to jealousy? Are we stronger than he (verse 22)?
 
-## 神是信实的 | God is faithful
+## 凡事都可行，但不都有益处（23–30 节） | All things are lawful, but not all are profitable (verses 23–30)
 
-紧接着警告，保罗给了安慰：“你们所遇见的试探，无非是人所能受的。神是信实的，必不叫你们受试探过于所能受的；在受试探的时候，总要给你们开一条出路，叫你们能忍受得住。”（林前 10:13）。试探并不罕见，别人也经历过；神也不会撇下人独自面对。“出路”可能是离开一个地方、一个电话、一位朋友的提醒，或者一句及时想起的经文。如果你在某种试探或成瘾中长期挣扎，除了祷告，也可以找可信任的信徒和专业的辅导帮助你。<br>
-Right after the warning, Paul gives comfort: “No temptation has taken you except what is common to man. God is faithful,” and he “will with the temptation also make the way of escape, that you may be able to endure it” (1 Corinthians 10:13). Temptation is not unusual; others have faced it too, and God does not leave people to face it alone. The “way of escape” might be leaving a place, a phone call, a friend's reminder, or a verse remembered in time. If you have long struggled with a temptation or an addiction, along with praying, you can seek help from believers you trust and from professional counselors.
+“凡事都可行”这句话在 6:12 已经出现过。保罗在后面各加了一句：但不都有益处，但不都造就人（23 节）。衡量的标准换了。原来只问“我可以不可以”，现在要问“这对别人有没有益处”：无论何人，不要求自己的益处，乃要求别人的益处（24 节）。然后他给了很实际的指引。市上卖的肉只管吃，不必为良心的缘故查问来历，因为地和其中所充满的都属乎主（25–26 节；诗 24:1）。不信的人请你赴席，摆上什么只管吃。但若有人特意告诉你“这是献过祭的物”，就为那人和他良心的缘故不吃（28 节）。食物本身没有问题，要顾念的是那位看着你的人。<br>
+The saying “All things are lawful” has already appeared in 6:12. Paul adds a clause after it each time: not all things are profitable, and not all things build up (verse 23). The measure changes. Formerly the only question was “may I,” and now the question is whether this does others good: let no one seek his own, but each one his neighbor's good (verse 24). Then he gives practical guidance. Whatever is sold in the meat market may be eaten without asking where it came from for the sake of conscience, for the earth is the Lord's, and its fullness (verses 25–26; Psalm 24:1). If an unbeliever invites you to a meal, eat whatever is set before you. But if someone makes a point of telling you that this was offered to idols, do not eat it, for the sake of that person and of conscience (verse 28). Nothing is wrong with the food itself, and the one to be considered is the person watching you.
 
-## 主的杯和主的饼 | The Lord's cup and bread
+## 为荣耀神而行（10:31–33） | Do all to the glory of God (10:31–33)
 
-“我所亲爱的弟兄啊，你们要逃避拜偶像的事。”（林前 10:14）。历史学者指出，哥林多城里有许多庙宇，庙里的宴席常和献给偶像的祭物连在一起。保罗说：“我们所祝福的杯，岂不是同领基督的血吗？我们所擘开的饼，岂不是同领基督的身体吗？我们虽多，仍是一个饼，一个身体，因为我们都是分受这一个饼。”（林前 10:16-17）。领圣餐的人和基督、也和彼此相连，所以不能一面领主的杯，一面参与拜偶像的宴席（林前 10:21）。<br>
-“Therefore, my beloved, flee from idolatry” (1 Corinthians 10:14). Historians note that Corinth had many temples, and meals there were often tied to sacrifices offered to idols. Paul says, “The cup of blessing which we bless, isn’t it a sharing of the blood of Christ? The bread which we break, isn’t it a sharing of the body of Christ? Because there is one loaf of bread, we, who are many, are one body; for we all partake of the one loaf of bread” (1 Corinthians 10:16-17). Those who share the Lord's Supper are joined to Christ and to one another, so they cannot drink the Lord's cup and also take part in feasts for idols (1 Corinthians 10:21). Christian traditions understand the Lord's Supper in different ways; the lesson on baptism and the Supper across traditions introduces these views.
-
-## 凡事都可行，但不都造就人 | Not all things build up
-
-哥林多有人说“凡事都可行”。保罗回答：“凡事都可行，但不都有益处。凡事都可行，但不都造就人。无论何人，不要求自己的益处，乃要求别人的益处。”（林前 10:23-24）。在市场上买的肉，信徒可以吃，不必为良心的缘故问什么；可是如果有人特别指出这是祭过偶像的，为了那人的良心，就不要吃（林前 10:25-29）。自由要用在爱人身上。<br>
-Some in Corinth were saying, “All things are lawful for me” (1 Corinthians 10:23). Paul replies that not everything is profitable or builds others up. “Let no one seek his own, but each one his neighbor’s good” (1 Corinthians 10:24). Believers may eat meat bought in the market without raising questions for conscience' sake; but if someone points out that it was offered to idols, they should not eat it, for the sake of that person's conscience (1 Corinthians 10:25-29). Freedom is to be used in love.
-
-## 都要为荣耀神而行 | Do all to the glory of God
-
-这一章的结论是：“所以，你们或吃或喝，无论做什么，都要为荣耀神而行。”（林前 10:31）。吃饭、喝水这样平常的事，也可以荣耀神。保罗又说：“不拘是犹太人，是希腊人，是神的教会，你们都不要使他跌倒”（林前 10:32）。<br>
-The chapter concludes, “Whether therefore you eat, or drink, or whatever you do, do all to the glory of God” (1 Corinthians 10:31). Even ordinary things like eating and drinking can bring glory to God. Paul adds, “Give no occasion for stumbling, whether to Jews, or to Greeks, or to the assembly of God” (1 Corinthians 10:32).
+这场关于祭肉的讨论，最后归结成一条可以用在一切事上的原则：你们或吃或喝，无论做什么，都要为荣耀神而行（31 节）。接着是另一条：不拘是犹太人，是希腊人，是神的教会，你们都不要使他跌倒（32 节）。保罗说他自己就是这样行的，不求自己的益处，只求众人的益处，叫他们得救（33 节）。一条向着神，一条向着人，目的都是叫人得救。<br>
+The whole discussion of sacrificial meat comes down at the end to a principle that applies to everything: whether you eat or drink, or whatever you do, do all to the glory of God (verse 31). Another follows: give no occasion for stumbling, whether to Jews, or to Greeks, or to the assembly of God (verse 32). Paul says this is how he himself lives, seeking the profit of the many and setting his own aside, that they may be saved (verse 33). One principle faces God and the other faces people, and the aim of both is that people be saved.
