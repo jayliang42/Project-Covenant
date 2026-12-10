@@ -12,6 +12,10 @@ status: published
 review: checked
 art: voices-together
 sources:
+  - label: { zh: "“亚兰语”（《国际标准圣经百科》1915，Bible Study Tools）", en: "“Aramaic; Aramaic Language” (International Standard Bible Encyclopedia, 1915, Bible Study Tools)" }
+    url: "https://www.biblestudytools.com/dictionary/aramaic-aramaic-language/"
+    kind: reference
+    supports: { zh: "但以理书 2:4–7:28 和以斯拉记部分章节用亚兰文写；亚兰文是波斯帝国的官方语言，被掳归回后成为犹太人的日常用语", en: "Daniel 2:4–7:28 and parts of Ezra are in Aramaic; it was the official language of the Persian empire and became the Jews' spoken language after the return" }
   - label: { zh: "亚兰语（大英百科全书）", en: "Aramaic language (Britannica)" }
     url: "https://www.britannica.com/EBchecked/topic/32043/Aramaic-language"
 scripture:

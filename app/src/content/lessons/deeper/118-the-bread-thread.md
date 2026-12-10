@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "见马太福音 4:4。耶稣引用的正是摩西讲吗哪时说的话。", en: "See Matthew 4:4. Jesus quoted the very words Moses spoke about the manna." }
 sources:
+  - label: { zh: "“伯利恒”（《天主教百科全书》1907，New Advent）", en: "“Bethlehem” (Catholic Encyclopedia, 1907, New Advent)" }
+    url: "https://www.newadvent.org/cathen/02533a.htm"
+    kind: reference
+    supports: { zh: "希伯来文“伯利恒”意思是“粮食之家”", en: "The Hebrew name Bethlehem means “house of bread”" }
   - label: { zh: "吗哪（维基百科）", en: "Manna (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Manna"
   - label: { zh: "伯利恒（维基百科）", en: "Bethlehem (Wikipedia)" }
