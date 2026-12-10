@@ -107,8 +107,8 @@ const tabs = [
         : <a class="topbar-brand" href={url('')}><img src={url('icons/icon.svg')} alt="" width="28" height="28" /><T zh={APP.name.zh} en={APP.name.en} /></a>}
       <span class="topbar-tools">
       <a class="topbar-icon" href={url('search/')} aria-label="搜索 / Search"><Icon name="search" size={22} /></a>
-      <button type="button" class="lang-cycle" data-cycle-lang aria-label="切换语言 / Switch language">
-        <Icon name="lang" size={20} /><span data-lang-label>中文</span>
+      <button type="button" class="lang-cycle" data-cycle-lang title="切换语言 / Switch language">
+        <Icon name="lang" size={20} /><span class="visually-hidden">切换语言 / Switch language：</span><span data-lang-label>中文</span>
       </button>
       </span>
     </header>

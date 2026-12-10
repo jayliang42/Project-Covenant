@@ -11,7 +11,7 @@ const tracks = await loadTracks();
     <p class="muted"><T zh="四条路径，按你所在的阶段排列。每条都可以单独读。" en="Four paths, arranged by where you are. Each stands on its own." /></p>
   </header>
   <div class="track-grid">
-    {tracks.map((t) => <TrackCard track={t} />)}
+    {tracks.map((t) => <TrackCard track={t} level={2} />)}
   </div>
   <section class="find-row">
     <a class="card find-card" href={url('books/')}><strong><T zh="按书卷找课" en="Find lessons by book" /></strong><small class="muted"><T zh="想读某一卷书？看它有哪些课。" en="Want to read one book? See its lessons." /></small></a>
