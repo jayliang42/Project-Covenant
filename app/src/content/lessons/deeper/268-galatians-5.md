@@ -3,8 +3,8 @@ title:
   zh: "读加拉太书 5 章：在自由中顺着圣灵而行"
   en: "Reading Galatians 5: walking by the Spirit in freedom"
 summary:
-  zh: "保罗说基督释放了我们，叫我们得以自由；但不可把自由当作放纵情欲的机会，要用爱心互相服事。他对比情欲的事和圣灵的果子，劝人顺着圣灵而行。"
-  en: "Paul says Christ has set us free, and freedom is not an opening for the flesh: serve one another in love. He contrasts the works of the flesh with the fruit of the Spirit and urges walking by the Spirit."
+  zh: "基督释放了我们，要站稳，不再被奴仆的轭辖制。自由不是放纵情欲的机会，要用爱心互相服事。顺着圣灵而行，就结出圣灵的果子。"
+  en: "Christ has set us free, and we are to stand firm and not be held again by a yoke of bondage. Freedom is no opening for the flesh; through love we are to serve one another. Those who walk by the Spirit bear the fruit of the Spirit."
 unit: read-prison
 order: 4
 minutes: 7
@@ -36,69 +36,53 @@ study:
 hard:
   q: { zh: "“你们若被圣灵引导，就不在律法以下”（18 节）。那么基督徒可以不管道德规范了吗？", en: "“If you are led by the Spirit, you are not under the law” (verse 18). May Christians then disregard moral standards?" }
   a: { zh: "保罗在同一章说，行情欲之事的人“必不能承受神的国”（21 节），又说圣灵的果子“没有律法禁止”（23 节）。他的意思是：被圣灵引导的人，生活会结出比律法要求更多的果子；律法禁止的事，圣灵也不会引人去做。不在律法以下，意思是不靠守律法得救，也不被律法定罪；道德的分量并没有因此减轻。各传统对律法在信徒生活中的“用处”有不同说明，但都同意这一点。", en: "In the same chapter Paul says that those who practise the works of the flesh will not inherit the Kingdom of God (verse 21), and that against the fruit of the Spirit “there is no law” (verse 23). His meaning is that people led by the Spirit bear fruit beyond what the law requires, and the Spirit does not lead anyone into what the law forbids. Not being under the law means not being saved by keeping it and not being condemned by it; it leaves morality as weighty as ever. The traditions explain the law's role in the believer's life differently, and all agree on this." }
-reflect:
-  - { zh: "你有没有觉得，要多做一些事、守一些规矩，神才会接纳你？加拉太书 5:1 对你说什么？", en: "Have you ever felt that you must do more or keep certain rules before God will accept you? What does Galatians 5:1 say to you?" }
-  - { zh: "圣灵所结的九样果子里，你最希望哪一样在你身上长出来？", en: "Of the nine aspects of the fruit of the Spirit, which do you most long to see grow in you?" }
 check:
-  - q: { zh: "保罗说不可把自由当作什么？", en: "What does Paul say freedom must not become?" }
+  - q: { zh: "照第 1 节，基督释放了我们，我们该怎样？", en: "According to verse 1, since Christ has set us free, what are we to do?" }
+    options:
+      - { zh: "站立得稳，不再被奴仆的轭挟制", en: "Stand firm and not be held again by a yoke of bondage" }
+      - { zh: "想做什么就做什么，不受约束", en: "Do whatever we like without restraint" }
+      - { zh: "受割礼，使这自由得以完全", en: "Be circumcised to complete this freedom" }
+    answer: 0
+    explain: { zh: "基督释放了我们，叫我们得以自由，所以要站立得稳，不要再被奴仆的轭挟制。", en: "Christ has set us free, so we are to stand firm and not be entangled again with a yoke of bondage." }
+  - q: { zh: "在基督耶稣里，什么才有功效（6 节）？", en: "In Christ Jesus, what is it that counts (verse 6)?" }
+    options:
+      - { zh: "使人生发仁爱的信心", en: "Faith working through love" }
+      - { zh: "受过割礼的记号", en: "The mark of circumcision" }
+      - { zh: "没有受割礼的身份", en: "The state of being uncircumcised" }
+    answer: 0
+    explain: { zh: "受割礼不受割礼全无功效，惟独使人生发仁爱的信心才有功效。真的信心会生出爱来。", en: "Neither circumcision nor uncircumcision amounts to anything; what counts is faith working through love. Real faith gives rise to love." }
+  - q: { zh: "保罗说不可把自由当作什么（13 节）？", en: "What does Paul say freedom must not be used as (verse 13)?" }
     options:
       - { zh: "放纵情欲的机会", en: "An opportunity for the flesh" }
-      - { zh: "传福音的机会", en: "An opportunity to preach" }
-      - { zh: "休息的机会", en: "A chance to rest" }
+      - { zh: "服事人的机会", en: "An opportunity to serve" }
+      - { zh: "爱邻舍的机会", en: "An opportunity to love one's neighbor" }
     answer: 0
-    explain: { zh: "见加拉太书 5:13。", en: "See Galatians 5:13." }
-  - q: { zh: "下列哪一项属于圣灵所结的果子？", en: "Which of these belongs to the fruit of the Spirit?" }
+    explain: { zh: "蒙召是要得自由，只是不可将自由当作放纵情欲的机会，总要用爱心互相服事。", en: "They were called for freedom, and must not use it as an opportunity for the flesh; through love they are to serve one another." }
+  - q: { zh: "保罗说怎样就不放纵肉体的情欲（16 节）？", en: "How does Paul say one avoids fulfilling the lust of the flesh (verse 16)?" }
     options:
-      - { zh: "忍耐", en: "Patience" }
-      - { zh: "纷争", en: "Strife" }
-      - { zh: "嫉妒", en: "Envy" }
+      - { zh: "顺着圣灵而行", en: "By walking by the Spirit" }
+      - { zh: "多立一些规条", en: "By adding more rules" }
+      - { zh: "离开一切的人", en: "By withdrawing from everyone" }
     answer: 0
-    explain: { zh: "见加拉太书 5:22-23。", en: "See Galatians 5:22-23." }
-  - q: { zh: "保罗说全律法都包在哪一句话之内？", en: "In which one saying does Paul say the whole law is fulfilled?" }
-    options:
-      - { zh: "爱人如己", en: "Love your neighbor as yourself" }
-      - { zh: "当守安息日", en: "Keep the Sabbath" }
-      - { zh: "不可起假誓", en: "Do not swear falsely" }
-    answer: 0
-    explain: { zh: "见加拉太书 5:14。", en: "See Galatians 5:14." }
+    explain: { zh: "顺着圣灵而行，就不放纵肉体的情欲。圣灵在人里面结出仁爱、喜乐、和平等果子。", en: "Walking by the Spirit, one does not fulfill the lust of the flesh. The Spirit bears in a person the fruit of love, joy, peace and the rest." }
 ---
 
-## 站立得稳 | Stand firm
+## 站立得稳（1–6 节） | Stand firm (verses 1–6)
 
-加拉太的教会里，有人教导外邦信徒必须受割礼、守摩西律法，才算完全属神。“逐卷导读：加拉太书”一课介绍了这个背景。保罗在 5 章开头说：“基督释放了我们，叫我们得以自由。所以要站立得稳，不要再被奴仆的轭挟制”（加 5:1）。<br>
-In the Galatian churches some taught that Gentile believers had to be circumcised and keep the law of Moses to belong fully to God; the book guide to Galatians explains this background. Paul opens chapter 5: “Stand firm therefore in the liberty by which Christ has made us free, and don’t be entangled again with a yoke of bondage” (Galatians 5:1).
+前四章的道理在第 1 节变成一句吩咐：基督释放了我们，叫我们得以自由，所以要站立得稳，不要再被奴仆的轭挟制。保罗接着说明割礼这件事有多重。人若为了称义去受割礼，基督就与他无益了，他是欠着行全律法的债（2–3 节）。靠律法是一整套的路，不能只取一样。要靠律法称义的人，是与基督隔绝，从恩典中坠落了（4 节）。这一节怎样理解，本课的“难点”有说明。信徒走的是另一条路：靠着圣灵，凭着信心，等候所盼望的义（5 节）。第 6 节把要紧的事说出来：在基督耶稣里，受割礼不受割礼全无功效，惟独使人生发仁爱的信心才有功效。保罗反对的是把割礼当作条件。真的信心会生出爱来。<br>
+The teaching of the first four chapters becomes a command in verse 1: stand firm in the liberty by which Christ has made us free, and do not be entangled again with a yoke of bondage. Paul then shows how much is at stake in circumcision. If a person receives circumcision in order to be justified, Christ will profit him nothing, and he is a debtor to do the whole law (verses 2–3). Relying on the law is a whole system, and one cannot take a single piece of it. Those who want to be justified by the law are alienated from Christ and have fallen away from grace (verse 4). The hard spot in this lesson explains how this verse is understood. Believers walk another way: through the Spirit, by faith, they wait for the hope of righteousness (verse 5). Verse 6 states what matters: in Christ Jesus neither circumcision nor uncircumcision amounts to anything; what counts is faith working through love. What Paul opposes is making circumcision a condition. Real faith gives rise to love.
 
-他说：“原来在基督耶稣里，受割礼不受割礼全无功效，惟独使人生发仁爱的信心才有功效”（加 5:6）。人蒙神接纳，是靠着信靠基督；这样的信心会在爱里活出来。<br>
-He says, “For in Christ Jesus neither circumcision amounts to anything, nor uncircumcision, but faith working through love” (Galatians 5:6). People are accepted by God through trusting Christ, and such faith shows itself in love.
+## 谁拦阻了你们（7–12 节） | Who hindered you (verses 7–12)
 
-## 自由是为了爱 | Freedom for love
+保罗用赛跑作比方：你们向来跑得好，有谁拦阻你们，叫你们不顺从真理呢（7 节）？这样的劝导不是出于召他们的那一位（8 节）。一点面酵能使全团都发起来，小小的偏差会影响整个教会（9 节）。他仍然在主里信他们必不怀别样的心，搅扰他们的人必担当自己的罪名（10 节）。他自己若仍旧传割礼，就不会受逼迫了，十字架讨厌的地方也就没有了（11 节）。十字架告诉人，人自己的功劳不算数，这是它叫人不舒服的地方。<br>
+Paul uses running as a comparison: you were running well; who interfered with you so that you should not obey the truth (verse 7)? This persuasion is not from him who calls them (verse 8). A little yeast grows through the whole lump, and a small deviation can affect a whole church (verse 9). He still has confidence in the Lord that they will think no other way, and the one who troubles them will bear his judgment (verse 10). If Paul himself still preached circumcision he would not be persecuted, and the stumbling block of the cross would be removed (verse 11). The cross tells people that their own merit does not count, and that is what makes it offensive.
 
-自由很容易被误会成“想做什么就做什么”。保罗说：“弟兄们，你们蒙召是要得自由，只是不可将你们的自由当作放纵情欲的机会，总要用爱心互相服事”（加 5:13）。保罗又说，全律法都包在“爱人如己”这一句话之内（加 5:14）。<br>
-Freedom is easily mistaken for doing whatever we like. Paul says, “For you, brothers, were called for freedom. Only don’t use your freedom for gain to the flesh, but through love be servants to one another” (Galatians 5:13). He adds that the whole law is fulfilled in one word: “You shall love your neighbor as yourself” (Galatians 5:14).
+## 自由和爱（13–15 节） | Freedom and love (verses 13–15)
 
-基督徒的自由，是从罪和靠行为称义的捆绑中被释放出来，好去自由地爱神、爱人。<br>
-Christian freedom is release from sin and from trying to earn righteousness, so that we can freely love God and others.
+讲了这么多自由，保罗马上防备另一种误会：你们蒙召是要得自由，只是不可将你们的自由当作放纵情欲的机会，总要用爱心互相服事（13 节）。自由有两个仇敌，一个是回头守律法求称义，一个是放纵。全律法都包在“爱人如己”这一句话之内（14 节）。不在律法以下的人，倒在爱里成全了律法所要的。第 15 节看得出加拉太教会当时的情形：你们若相咬相吞，只怕要彼此消灭了。<br>
+Having said so much about freedom, Paul at once guards against another misunderstanding: you were called for freedom; only do not use your freedom as an opportunity for the flesh, and through love be servants to one another (verse 13). Freedom has two enemies, one being a return to law-keeping for justification and the other being license. The whole law is fulfilled in one word, in this: “You shall love your neighbor as yourself” (verse 14). Those who are not under the law end by fulfilling in love what the law asks. Verse 15 shows the state of the Galatian churches at the time: if you bite and devour one another, take care that you do not consume one another.
 
-## 顺着圣灵而行 | Walking by the Spirit
+## 顺着圣灵而行（16–26 节） | Walk by the Spirit (verses 16–26)
 
-“我说，你们当顺着圣灵而行，就不放纵肉体的情欲了。因为情欲和圣灵相争，圣灵和情欲相争”（加 5:16-17）。保罗承认，信徒里面有争战。他的回答是：每天顺着圣灵而行。<br>
-“But I say, walk by the Spirit, and you won’t fulfill the lust of the flesh. For the flesh lusts against the Spirit, and the Spirit against the flesh” (Galatians 5:16-17). Paul acknowledges that there is a struggle within believers. His answer is to walk by the Spirit day by day.
-
-## 情欲的事和圣灵的果子 | The deeds of the flesh and the fruit of the Spirit
-
-保罗列出“情欲的事”：奸淫、污秽、邪荡、拜偶像、邪术、仇恨、争竞、忌恨、恼怒、结党、纷争、异端、嫉妒、醉酒、荒宴等（加 5:19-21）。这张单子里，除了一般人认为严重的罪，也有很多关系上的罪：争竞、忌恨、结党、纷争。<br>
-Paul lists “the deeds of the flesh”: sexual immorality, uncleanness, idolatry, sorcery, hatred, strife, jealousies, outbursts of anger, rivalries, divisions, envy, drunkenness, orgies, and the like (Galatians 5:19-21). Alongside sins people usually think serious, the list includes many sins of relationship: strife, jealousy, rivalries, divisions.
-
-接着他说：“圣灵所结的果子，就是仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制。这样的事没有律法禁止”（加 5:22-23）。<br>
-Then he says, “But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. Against such things there is no law” (Galatians 5:22-23).
-
-英文 WEB 译本里，“情欲的事”是复数（deeds），“果子”却是单数（fruit）。这九样品格像一棵树结出的果子，是圣灵在人里面慢慢长出来的；单靠人自己咬牙，做不出来。<br>
-In the WEB, “deeds” is plural, while “fruit” is singular. These nine qualities are like the fruit of one tree: the Spirit grows them in a person over time, and they are not produced by gritting our teeth.
-
-## 不要彼此惹气 | Not provoking one another
-
-“凡属基督耶稣的人，是已经把肉体连肉体的邪情私欲同钉在十字架上了。我们若是靠圣灵得生，就当靠圣灵行事。不要贪图虚名，彼此惹气，互相嫉妒”（加 5:24-26）。顺着圣灵而行，会在我们怎样对待身边的人上显出来。<br>
-“Those who belong to Christ have crucified the flesh with its passions and lusts. If we live by the Spirit, let’s also walk by the Spirit. Let’s not become conceited, provoking one another, and envying one another” (Galatians 5:24-26). Walking by the Spirit shows in how we treat the people around us.
-
-“逐卷导读：加拉太书”一课介绍整卷书，“品格的成长：圣灵所结的果子”一课逐一讲九样果子，“读哥林多后书 4 章：宝贝放在瓦器里”一课读保罗的另一段书信。<br>
-The book guide to Galatians introduces the whole letter, the lesson on growing in character looks at the nine aspects of the fruit one by one, and the lesson on 2 Corinthians 4 reads another passage from Paul.
+怎样才不放纵情欲？保罗没有再给一套规条。他说：你们当顺着圣灵而行，就不放纵肉体的情欲了（16 节）。信徒里面有一场争战，情欲和圣灵相争，彼此相敌（17 节）。他列出情欲的事，说是显而易见的：奸淫、污秽、邪荡、拜偶像、邪术、仇恨、争竞、忌恨、恼怒、结党、纷争、异端、嫉妒、醉酒、荒宴等类（19–21 节）。这张单子里，关乎人与人相争的占了一大半，和第 15 节正相应。他警告说，行这样事的人必不能承受神的国。然后是圣灵所结的果子：仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制（22–23 节）。前面叫“情欲的事”，这里叫“果子”。果子是长出来的，是生命的结果。属基督耶稣的人，是已经把肉体连肉体的邪情私欲同钉在十字架上了（24 节）。最后两节回到教会生活：我们若是靠圣灵得生，就当靠圣灵行事，不要贪图虚名，彼此惹气，互相嫉妒（25–26 节）。<br>
+How is one to keep from indulging the flesh? Paul gives no new set of rules. He says: walk by the Spirit, and you will not fulfill the lust of the flesh (verse 16). There is a conflict within the believer, the flesh against the Spirit and the Spirit against the flesh (verse 17). He lists the deeds of the flesh and calls them obvious: adultery, uncleanness, lustfulness, idolatry, sorcery, hatred, strife, jealousies, outbursts of anger, rivalries, divisions, heresies, envy, drunkenness, orgies and the like (verses 19–21). More than half of this list concerns conflict between people, which matches verse 15. He warns that those who practice such things will not inherit God's Kingdom. Then comes the fruit of the Spirit: love, joy, peace, patience, kindness, goodness, faith, gentleness and self-control (verses 22–23). The first list is called “deeds,” and this one “fruit.” Fruit grows; it is what a life produces. Those who belong to Christ have crucified the flesh with its passions and lusts (verse 24). The last two verses return to church life: if we live by the Spirit, let us also walk by the Spirit, and let us not become conceited, provoking one another and envying one another (verses 25–26).

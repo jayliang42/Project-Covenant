@@ -3,8 +3,8 @@ title:
   zh: "读加拉太书 6 章：互相担当重担，只夸十字架"
   en: "Reading Galatians 6: bear one another's burdens, boast only in the cross"
 summary:
-  zh: "保罗教加拉太人怎样彼此对待：用温柔的心挽回跌倒的人，互相担当重担，行善不可丧志。最后他亲笔写下：“我断不以别的夸口，只夸我们主耶稣基督的十字架。”"
-  en: "Paul teaches the Galatians how to treat one another: restore the fallen gently, bear one another's burdens, and do not grow weary in doing good. Finally he writes in his own hand: “far be it from me to boast, except in the cross of our Lord Jesus Christ.”"
+  zh: "保罗教加拉太人用温柔的心挽回犯错的人，互相担当重担。人种的是什么，收的也是什么，行善不可丧志。他只夸基督的十字架，要紧的是作新造的人。"
+  en: "Paul teaches the Galatians to restore one who has fallen in a spirit of gentleness and to bear one another's burdens. A person reaps what he sows, and they are not to grow weary in doing good. He boasts only in the cross of Christ, and what matters is a new creation."
 unit: read-prison
 order: 5
 minutes: 7
@@ -36,59 +36,48 @@ study:
 hard:
   q: { zh: "保罗说“作新造的人才有用”（15 节）。这是说受割礼或不受割礼都无所谓吗？", en: "Paul says what matters is a new creation (verse 15). Does that mean circumcision does not matter at all?" }
   a: { zh: "对外邦信徒来说，保罗坚决反对把割礼当作称义的条件（5:2-4）。但割礼本身作为犹太人的习俗，他并不反对：他曾为提摩太行割礼，好让他在犹太人中服事（徒 16:3）。他在这里说，无论受不受割礼，都不能使人在神面前有地位；要紧的是神在基督里造成的新人。他在别处说法相近：“受割礼算不得什么，不受割礼也算不得什么，只要守神的诫命就是了”（林前 7:19）。", en: "For Gentile believers Paul firmly opposes making circumcision a condition of justification (5:2-4). Yet he did not oppose circumcision as a Jewish custom: he had Timothy circumcised for the sake of ministry among Jews (Acts 16:3). Here he says that neither circumcision nor its absence gives anyone standing before God; what matters is the new creation God makes in Christ. He says something similar elsewhere: circumcision is nothing and uncircumcision is nothing; what matters is keeping God's commandments (1 Corinthians 7:19)." }
-reflect:
-  - { zh: "你身边有谁正背着沉重的担子？这个星期你可以怎样帮他分担一点？", en: "Who around you is carrying a heavy burden? How could you help share it a little this week?" }
-  - { zh: "你在哪件好事上快要灰心了？“若不灰心，到了时候就要收成”对你有什么鼓励？", en: "In what good work are you close to giving up? How does “we will reap in due season, if we don’t give up” encourage you?" }
 check:
-  - q: { zh: "保罗说挽回被过犯所胜的人，要用什么样的心？", en: "With what spirit does Paul say to restore someone caught in a fault?" }
+  - q: { zh: "有人被过犯所胜，属灵的人当怎样待他（1 节）？", en: "When someone is caught in a fault, how are the spiritual to treat him (verse 1)?" }
     options:
-      - { zh: "温柔的心", en: "A spirit of gentleness" }
-      - { zh: "严厉的心", en: "A harsh spirit" }
-      - { zh: "冷淡的心", en: "An indifferent spirit" }
+      - { zh: "用温柔的心把他挽回过来", en: "Restore him in a spirit of gentleness" }
+      - { zh: "当众责备他，叫众人惧怕", en: "Rebuke him publicly to frighten the rest" }
+      - { zh: "不必理会，由他自己去改", en: "Leave him to mend on his own" }
     answer: 0
-    explain: { zh: "见加拉太书 6:1。", en: "See Galatians 6:1." }
-  - q: { zh: "按第 9–10 节，信徒应当怎样？", en: "According to verses 9–10, what should believers do?" }
+    explain: { zh: "要用温柔的心把他挽回过来，又当自己小心，恐怕也被引诱。挽回人的自己也会跌倒。", en: "He is to be restored in a spirit of gentleness, with the restorer watching himself lest he also be tempted. The one who restores can fall too." }
+  - q: { zh: "怎样就完全了基督的律法（2 节）？", en: "How is the law of Christ fulfilled (verse 2)?" }
     options:
-      - { zh: "行善不可丧志，向众人行善，向信徒一家的人更当这样", en: "Not grow weary in doing good, and do good to all, especially the household of faith" }
-      - { zh: "只向信徒行善", en: "Do good only to believers" }
-      - { zh: "等到有回报再行善", en: "Do good only when repaid" }
+      - { zh: "互相担当各人的重担", en: "By bearing one another's burdens" }
+      - { zh: "谨守日子和各样节期", en: "By observing days and seasons" }
+      - { zh: "叫外邦信徒都受割礼", en: "By having Gentile believers circumcised" }
     answer: 0
-    explain: { zh: "见加拉太书 6:9-10。", en: "See Galatians 6:9-10." }
-  - q: { zh: "保罗说他只夸什么？", en: "In what alone does Paul boast?" }
+    explain: { zh: "各人的重担要互相担当，如此就完全了基督的律法。各人自己的本分仍要自己担当。", en: "Bearing one another's burdens fulfills the law of Christ. Each still carries his own proper responsibility." }
+  - q: { zh: "保罗为什么劝人行善不可丧志（9 节）？", en: "Why does Paul urge them not to grow weary in doing good (verse 9)?" }
+    options:
+      - { zh: "若不灰心，到了时候就要收成", en: "In due season they will reap if they do not give up" }
+      - { zh: "行善的人当天就能看见果效", en: "Those who do good see results the same day" }
+      - { zh: "行善可以叫人在神面前称义", en: "Doing good justifies a person before God" }
+    answer: 0
+    explain: { zh: "撒种和收割之间隔着时间。顺着圣灵撒种的必收永生，所以不可丧志。", en: "Time lies between sowing and reaping. The one who sows to the Spirit will reap eternal life, and so they are not to lose heart." }
+  - q: { zh: "保罗说他只夸什么（14 节）？", en: "In what alone does Paul say he boasts (verse 14)?" }
     options:
       - { zh: "主耶稣基督的十字架", en: "The cross of our Lord Jesus Christ" }
-      - { zh: "自己的学问", en: "His own learning" }
-      - { zh: "加拉太人的人数", en: "The number of Galatian converts" }
+      - { zh: "自己所受的割礼", en: "His own circumcision" }
+      - { zh: "跟随他的人很多", en: "The number of his followers" }
     answer: 0
-    explain: { zh: "见加拉太书 6:14。", en: "See Galatians 6:14." }
+    explain: { zh: "他只夸主耶稣基督的十字架。受割礼不受割礼都无关紧要，要紧的就是作新造的人。", en: "He boasts only in the cross of our Lord Jesus Christ. Neither circumcision nor uncircumcision is anything; what matters is a new creation." }
 ---
 
-## 用温柔的心挽回 | Restore with gentleness
+## 挽回和担当（1–5 节） | Restoring and bearing (verses 1–5)
 
-加拉太书 5 章讲在自由中顺着圣灵而行，6 章说明这在教会生活中是什么样子。保罗说：“弟兄们，若有人偶然被过犯所胜，你们属灵的人就当用温柔的心把他挽回过来；又当自己小心，恐怕也被引诱。”（加 6:1）。目标是挽回，不是羞辱；态度是温柔，因为自己也可能跌倒。如果过犯涉及对别人的伤害，例如欺压、暴力或侵犯，挽回犯错的人的同时，也要先保护受害的人，并按需要寻求有关部门的帮助。<br>
-Galatians 5 speaks of walking by the Spirit in freedom; chapter 6 shows what this looks like in church life. Paul says, “Brothers, even if a man is caught in some fault, you who are spiritual must restore such a one in a spirit of gentleness; looking to yourself so that you also aren’t tempted” (Galatians 6:1). The aim is restoration, not shame; the manner is gentle, because we too can fall. If the fault involves harm to others, such as oppression, violence, or abuse, those who were harmed must be protected first while the wrongdoer is restored, and help should be sought from the proper authorities as needed.
+上一章讲顺着圣灵而行，这里马上有一个实际的例子。若有人偶然被过犯所胜，属灵的人就当用温柔的心把他挽回过来，又当自己小心，恐怕也被引诱（1 节）。挽回是把脱了位的接回原处。做这事的人要温柔，也要知道自己同样会跌倒。你们各人的重担要互相担当，如此就完全了基督的律法（2 节）。那些人要加拉太人守摩西的律法，保罗说担当弟兄的重担就成全了基督的律法。第 3 到 5 节防备人自以为了不起：人若无有，自己还以为有，就是自欺了。各人应当察验自己的行为，不必拿别人来比。第 5 节说各人必担当自己的担子，和第 2 节并不矛盾。第 2 节说的是把人压垮的重担，要彼此帮；第 5 节说的是各人自己的本分，要向神交账。<br>
+The previous chapter spoke of walking by the Spirit, and here is a practical case at once. If someone is caught in some fault, those who are spiritual are to restore him in a spirit of gentleness, looking to themselves so that they also are not tempted (verse 1). To restore is to set back in place what has slipped out. The one who does it must be gentle and must know that he can fall in the same way. Bear one another's burdens, and so fulfill the law of Christ (verse 2). Those others want the Galatians to keep the law of Moses, and Paul says that bearing a brother's burden fulfills the law of Christ. Verses 3 to 5 guard against self-importance: if anyone thinks himself to be something when he is nothing, he deceives himself. Each is to test his own work and has no need to measure himself against another. Verse 5 says each will bear his own burden, and this does not contradict verse 2. Verse 2 speaks of loads that crush a person, where others must help; verse 5 speaks of each person's own responsibility, for which he answers to God.
 
-## 互相担当重担 | Bear one another's burdens
+## 种什么，收什么（6–10 节） | Sowing and reaping (verses 6–10)
 
-“你们各人的重担要互相担当，如此，就完全了基督的律法。”（加 6:2）。“基督的律法”，许多解经者认为指的是基督爱人的命令。几节以后保罗又说：“因为各人必担当自己的担子。”（加 6:5）。这两句并不矛盾：许多学者指出，这两处用的希腊文字词不同，前者指压得人喘不过气的重担，后者指每个人该背的日常担子。有些担子要大家一起扛，有些责任要各人自己负。<br>
-“Bear one another’s burdens, and so fulfill the law of Christ” (Galatians 6:2). Many interpreters take “the law of Christ” to mean Christ's command to love. A few verses later Paul says, “For each man will bear his own burden” (Galatians 6:5). These two sayings do not conflict: many scholars point out that the Greek words differ, the first meaning a crushing weight and the second the ordinary load each person carries. Some burdens are to be carried together, and some responsibilities each person must bear.
+在道理上受教的，当把一切需用的供给施教的人（6 节）。然后是一句警告：不要自欺，神是轻慢不得的，人种的是什么，收的也是什么（7 节）。顺着情欲撒种的，必从情欲收败坏；顺着圣灵撒种的，必从圣灵收永生（8 节）。因信称义并没有使人怎样活变成无所谓的事。本课的“难点”讨论了这一点。撒种和收割之间隔着时间，所以保罗说：我们行善，不可丧志，若不灰心，到了时候就要收成（9 节）。所以有了机会就当向众人行善，向信徒一家的人更当这样（10 节）。<br>
+The one who is taught the word is to share all good things with the one who teaches (verse 6). Then comes a warning: do not be deceived; God is not mocked, for whatever a man sows, that he will also reap (verse 7). The one who sows to his own flesh will from the flesh reap corruption, and the one who sows to the Spirit will from the Spirit reap eternal life (verse 8). Justification by faith does not make the way a person lives a matter of indifference. The hard spot in this lesson discusses this. Time lies between sowing and harvest, and so Paul says: let us not be weary in doing good, for we will reap in due season if we do not give up (verse 9). So as we have opportunity let us do good toward all, and especially toward those of the household of the faith (verse 10).
 
-## 种的是什么，收的也是什么 | Whatever a man sows
+## 只夸十字架（11–18 节） | Boasting only in the cross (verses 11–18)
 
-“不要自欺，神是轻慢不得的。人种的是什么，收的也是什么。顺着情欲撒种的，必从情欲收败坏；顺着圣灵撒种的，必从圣灵收永生。”（加 6:7-8）。中国人也说“种瓜得瓜，种豆得豆”。保罗的重点是：一个人怎样生活，会有相应的结果。这和“因果报应”的轮回思想不同，因为保罗说的收成最终在神手里，而且救恩是本乎恩典。<br>
-“Don’t be deceived. God is not mocked, for whatever a man sows, that he will also reap. For he who sows to his own flesh will from the flesh reap corruption. But he who sows to the Spirit will from the Spirit reap eternal life” (Galatians 6:7-8). Chinese has a similar saying: plant melons and you get melons, plant beans and you get beans. Paul's point is that how a person lives leads to corresponding results. This differs from ideas of karma and rebirth, because the harvest Paul speaks of is in God's hands, and salvation comes by grace.
-
-## 行善不可丧志 | Do not grow weary
-
-“我们行善，不可丧志；若不灰心，到了时候就要收成。所以，有了机会就当向众人行善，向信徒一家的人更当这样。”（加 6:9-10）。行善常常看不见立刻的结果，容易灰心。保罗鼓励信徒坚持下去，因为收成的时候会到。他要信徒向“众人”行善，也特别看顾信徒一家的人。<br>
-“Let’s not be weary in doing good, for we will reap in due season, if we don’t give up. So then, as we have opportunity, let’s do what is good toward all men, and especially toward those who are of the household of the faith” (Galatians 6:9-10). Doing good often brings no immediate result, and it is easy to lose heart. Paul encourages believers to keep going, because the harvest will come. He wants them to do good to “all men,” and to take special care of the household of faith.
-
-## 亲手写的大字 | Large letters in his own hand
-
-“请看我亲手写给你们的字是何等的大呢！”（加 6:11）。保罗写信常常请人代笔，最后亲手写几句。有学者推测，他写大字是为了强调，也有人认为和他的视力有关。那些要求外邦信徒受割礼的人，是想“借着你们的肉体夸口”（加 6:13）。<br>
-“See with what large letters I write to you with my own hand” (Galatians 6:11). Paul often used a scribe and then wrote a few final lines himself. Some scholars suggest he wrote large letters for emphasis; others think it may have had to do with his eyesight. Those pressing Gentile believers to be circumcised wanted to “boast in your flesh” (Galatians 6:13).
-
-## 只夸十字架 | Boasting only in the cross
-
-“但我断不以别的夸口，只夸我们主耶稣基督的十字架；因这十字架，就我而论，世界已经钉在十字架上；就世界而论，我已经钉在十字架上。”（加 6:14）。在罗马世界，十字架是羞辱的刑具，保罗却以它为夸口。他说：“受割礼不受割礼都无关紧要，要紧的就是作新造的人。”（加 6:15）。他身上“带着耶稣的印记”（加 6:17），许多解经者认为指的是他为福音受的伤痕。<br>
-“But far be it from me to boast, except in the cross of our Lord Jesus Christ, through which the world has been crucified to me, and I to the world” (Galatians 6:14). In the Roman world the cross was an instrument of shame, yet Paul makes it his boast. He says, “For in Christ Jesus neither is circumcision anything, nor uncircumcision” (Galatians 6:15); what matters is a new creation. He bears “the marks of the Lord Jesus branded on my body” (Galatians 6:17), which many interpreters take to be the scars he received for the gospel.
+信的末了，保罗亲手写了几行大字（11 节）。他最后一次说到那些人：他们勉强加拉太人受割礼，是希图外貌体面，无非是怕自己为基督的十字架受逼迫（12 节）。他们自己也不守律法，要别人受割礼，不过是要借着别人的肉体夸口（13 节）。保罗夸的是另一样：我断不以别的夸口，只夸我们主耶稣基督的十字架；因这十字架，就我而论，世界已经钉在十字架上，就世界而论，我已经钉在十字架上（14 节）。然后是全信的一句总结：受割礼不受割礼都无关紧要，要紧的就是作新造的人（15 节）。5:6 说要紧的是生发仁爱的信心，这里说是新造，两句讲的是同一件事的里外。凡照此理而行的，愿平安、怜悯加给他们（16 节）。他又说自己身上带着耶稣的印记（17 节），那是为主受的伤。别人看重的是割礼的记号，他有的是这些。<br>
+At the end of the letter Paul writes some lines in large letters with his own hand (verse 11). He speaks of those people one last time: they compel the Galatians to be circumcised to make a good show in the flesh, only so that they may not be persecuted for the cross of Christ (verse 12). They do not keep the law themselves, and they want others circumcised so that they may boast in their flesh (verse 13). Paul boasts in something else: far be it from me to boast except in the cross of our Lord Jesus Christ, through which the world has been crucified to me, and I to the world (verse 14). Then comes a summary of the whole letter: neither circumcision nor uncircumcision is anything; what matters is a new creation (verse 15). In 5:6 what mattered was faith working through love, and here it is a new creation; the two say the inside and the outside of one thing. As many as walk by this rule, peace and mercy be on them (verse 16). He adds that he bears the marks of the Lord Jesus branded on his body (verse 17), wounds received for the Lord. Others prize the mark of circumcision, and these are what he has.

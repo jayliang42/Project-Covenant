@@ -3,8 +3,8 @@ title:
   zh: "读歌罗西书 4 章：恒切祷告，言语用盐调和，一串同工的名字"
   en: "Reading Colossians 4: steadfast prayer, speech seasoned with salt, a list of fellow workers"
 summary:
-  zh: "保罗在信的结尾讲祷告和怎样与教会以外的人交往，然后一个一个地提到身边的同工。从这些名字里，可以看见早期教会是怎样连在一起的。"
-  en: "Paul closes the letter with prayer and conduct toward outsiders, then names his companions one by one. The names show how the early churches were joined together."
+  zh: "保罗劝歌罗西人恒切祷告，用智慧与外人交往，言语带着和气。他介绍送信的推基古和阿尼西母，转达同工的问安，又叫他们与老底嘉教会交换书信。"
+  en: "Paul urges the Colossians to continue steadfastly in prayer, to walk in wisdom toward outsiders, and to let their speech be gracious. He introduces Tychicus and Onesimus, who carry the letter, passes on greetings from fellow workers, and has them exchange letters with the church at Laodicea."
 unit: read-prison
 order: 18.5
 minutes: 7
@@ -36,60 +36,58 @@ study:
 hard:
   q: { zh: "第 16 节提到“从老底嘉来的书信”。这封信在哪里？", en: "Verse 16 mentions “the letter from Laodicea.” Where is that letter?" }
   a: { zh: "没有人确知。有人认为它已经失传；也有人认为它就是今天的以弗所书，因为以弗所书最早的一些抄本里没有“在以弗所”几个字，可能原是一封在各教会传阅的信。后世流传过一封《老底嘉书》，学者普遍认为是后人编写的。这一节至少说明，保罗的信从一开始就在教会之间传着念。", en: "No one knows for certain. Some think it is lost. Others think it is the letter we call Ephesians, since some of the earliest copies of Ephesians lack the words “at Ephesus,” and it may have been a circular letter. A later “Epistle to the Laodiceans” circulated, and scholars generally regard it as a later composition. The verse shows at least that Paul's letters were passed from church to church from the start." }
-reflect:
-  - { zh: "保罗在捆锁中求的是“开传道的门”。如果是你，你会先求什么？", en: "In chains, Paul asked for “a door for the word.” What would you have asked for first?" }
-  - { zh: "这一章里哪一个名字让你停下来？为什么？", en: "Which name in this chapter made you stop? Why?" }
 check:
-  - q: { zh: "保罗请歌罗西人为他祷告，求的是什么？", en: "What did Paul ask the Colossians to pray for on his behalf?" }
+  - q: { zh: "保罗在捆锁中，请歌罗西人为他求什么（3–4 节）？", en: "In bonds, what does Paul ask the Colossians to pray for (verses 3–4)?" }
     options:
-      - { zh: "神开传道的门，叫他能讲基督的奥秘", en: "That God would open a door for the word, to speak the mystery of Christ" }
-      - { zh: "他早日从监里出来", en: "That he would soon be released from prison" }
-      - { zh: "他的对手受到惩罚", en: "That his opponents would be punished" }
+      - { zh: "神给他开传道的门", en: "That God would open a door for the word" }
+      - { zh: "他能早日得着释放", en: "That he be released soon" }
+      - { zh: "看守的人遭到报应", en: "That his guards be punished" }
     answer: 0
-    explain: { zh: "他提到自己为此被捆锁，求的却是把这奥秘讲明。见歌罗西书 4:3-4。", en: "He mentions his bonds, and asks that he may make the mystery clear. See Colossians 4:3-4." }
-  - q: { zh: "和推基古一同去歌罗西的阿尼西谋，保罗怎样称呼他？", en: "How does Paul describe Onesimus, who travels to Colossae with Tychicus?" }
+    explain: { zh: "他求神开传道的门，叫他能把基督的奥秘按着所该说的话讲明出来。他没有提出监的事。", en: "He asks for an open door for the word, so that he may make the mystery of Christ clear as he ought. He does not mention release." }
+  - q: { zh: "信徒对外人说话应当怎样（6 节）？", en: "How should believers speak to outsiders (verse 6)?" }
+    options:
+      - { zh: "带着和气，好像用盐调和", en: "With grace, seasoned with salt" }
+      - { zh: "尽量少说，免得惹出麻烦", en: "As little as possible, to avoid trouble" }
+      - { zh: "对各人都说一样的那套话", en: "Saying the same set words to everyone" }
+    answer: 0
+    explain: { zh: "言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人。对不同的人有不同的回答。", en: "Speech is always to be with grace, seasoned with salt, so that they know how to answer each one. Different people need different answers." }
+  - q: { zh: "保罗在这里怎样称呼阿尼西母（9 节）？", en: "What does Paul call Onesimus here (verse 9)?" }
     options:
       - { zh: "亲爱忠心的兄弟", en: "The faithful and beloved brother" }
-      - { zh: "逃走的奴仆", en: "A runaway slave" }
-      - { zh: "教会的长老", en: "An elder of the church" }
+      - { zh: "逃走的那个奴仆", en: "The runaway slave" }
+      - { zh: "与我同坐监的人", en: "My fellow prisoner" }
     answer: 0
-    explain: { zh: "腓利门书讲了阿尼西谋的故事；在这里保罗只称他为兄弟。见歌罗西书 4:9。", en: "The letter to Philemon tells his story; here Paul calls him simply a brother. See Colossians 4:9." }
-  - q: { zh: "保罗吩咐歌罗西人念完这封信以后做什么？", en: "What were the Colossians to do after reading this letter?" }
+    explain: { zh: "保罗称他为亲爱忠心的兄弟，是你们那里的人，没有提他原来的身份。腓利门书讲的是他的事。", en: "Paul calls him the faithful and beloved brother, one of their own, without mentioning his former status. The letter to Philemon concerns him." }
+  - q: { zh: "以巴弗为歌罗西人做什么（12 节）？", en: "What does Epaphras do for the Colossians (verse 12)?" }
     options:
-      - { zh: "交给老底嘉的教会，叫他们也念", en: "Have it read in the church of the Laodiceans too" }
-      - { zh: "收藏起来，不给外人看", en: "Store it away from outsiders" }
-      - { zh: "送回给保罗", en: "Send it back to Paul" }
+      - { zh: "在祷告之间常为他们竭力祈求", en: "He strives for them constantly in prayer" }
+      - { zh: "替他们把这封信送到老底嘉", en: "He carries this letter to Laodicea for them" }
+      - { zh: "为他们在罗马向官长求情", en: "He pleads for them before officials in Rome" }
     answer: 0
-    explain: { zh: "见歌罗西书 4:16。", en: "See Colossians 4:16." }
+    explain: { zh: "以巴弗是他们那里的人，在祷告之间常为他们竭力祈求，愿他们在神一切的旨意上得以完全。", en: "Epaphras is one of their own and always strives for them in prayer, that they may stand complete in all the will of God." }
 ---
 
-## 也有一位主在天上 | A Master in heaven
+## 作主人的（1 节） | Masters (verse 1)
 
-第 1 节接着上一章：“你们作主人的，要公公平平地待仆人，因为知道你们也有一位主在天上”（西 4:1）。在当时的社会里，主人对仆人几乎可以随意处置。保罗提醒主人：他自己也在一位主的手下。<br>
-Verse 1 completes the previous chapter: “Masters, give to your servants that which is just and equal, knowing that you also have a Master in heaven” (Colossians 4:1). In that society a master could treat a servant almost as he pleased. Paul reminds the master that he too is under a Master.
+这一节接着上一章对仆人的话，是那一对里的另一边。作主人的要公公平平地待仆人，理由是他们自己也有一位主在天上。3:25 说主不偏待人，这话对仆人对主人都一样。<br>
+This verse follows the words to servants in the previous chapter and is the other side of that pair. Masters are to give their servants what is just and equal, and the reason is that they too have a Master in heaven. Chapter 3:25 said there is no partiality, and that holds for servant and master alike.
 
-## 恒切祷告 | Steadfast in prayer
+## 祷告和外人（2–6 节） | Prayer and outsiders (verses 2–6)
 
-“你们要恒切祷告，在此警醒感恩”（西 4:2）。恒切是不放弃，警醒是不昏睡，感恩是记得已经得着的。保罗接着请他们代求：“也要为我们祷告，求神给我们开传道的门，能以讲基督的奥秘（我为此被捆锁）”（西 4:3）。他人在捆锁之中，所求的是福音的门打开。<br>
-“Continue steadfastly in prayer, watching in it with thanksgiving” (Colossians 4:2). To be steadfast is to keep on, to watch is to stay awake, to give thanks is to remember what has been received. Paul then asks for their prayers: “praying together for us also, that God may open to us a door for the word, to speak the mystery of Christ, for which I am also in bonds” (Colossians 4:3). He is in chains, and what he asks for is an open door for the Good News.
+保罗给了两方面的吩咐。向着神：要恒切祷告，在此警醒感恩（2 节）。他请他们也为他祷告。他人在捆锁之中，求的却不是出监，是求神给他开传道的门，能以讲基督的奥秘，叫他按着所该说的话把这奥秘发明出来（3–4 节）。向着外人，就是教会以外的人：要爱惜光阴，用智慧与他们交往（5 节）。言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人（6 节）。这里说的是“各人”，对不同的人要有不同的回答。保罗所教的传福音，包括祷告，也包括信徒平日的举止和说话。<br>
+Paul gives instructions in two directions. Toward God: continue steadfastly in prayer, watching in it with thanksgiving (verse 2). He asks them to pray for him too. He is in bonds, and what he asks for is an open door for the word and not release, that he may speak the mystery of Christ and make it clear as he ought to speak (verses 3–4). Toward outsiders, those not of the church: walk in wisdom toward them, redeeming the time (verse 5). Let your speech always be with grace, seasoned with salt, that you may know how you ought to answer each one (verse 6). It says “each one”: different people need different answers. Evangelism as Paul teaches it includes prayer and also the everyday conduct and speech of believers.
 
-## 与外人交往 | Toward outsiders
+## 送信的人（7–9 节） | The bearers of the letter (verses 7–9)
 
-“你们要爱惜光阴，用智慧与外人交往”（西 4:5）。“外人”指教会以外的人。保罗没有叫信徒躲开他们，他关心的是怎样和他们相处。“你们的言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人”（西 4:6）。盐使食物有味道。和气的话可以有内容，有内容的话也可以和气。“回答各人”说明各人的问题不一样，回答也要听清了再说。<br>
-“Walk in wisdom toward those who are outside, redeeming the time” (Colossians 4:5). “Those who are outside” are people outside the church. Paul does not tell believers to avoid them; his concern is how to live among them. “Let your speech always be with grace, seasoned with salt, that you may know how you ought to answer each one” (Colossians 4:6). Salt gives food its taste. Gracious words can have substance, and words of substance can be gracious. “Each one” implies that people ask different things, and an answer has to follow listening.
+推基古是保罗亲爱的兄弟，忠心的执事，和他一同作主的仆人。保罗打发他去，好叫歌罗西人知道他的光景，又叫他安慰他们的心（7–8 节）。同去的是阿尼西母，保罗称他为亲爱忠心的兄弟，又说他是“你们那里的人”（9 节）。腓利门书讲的就是这个人的事，他原是歌罗西一个信徒家里的奴仆。保罗在这里只称他为兄弟，没有提他的身份。<br>
+Tychicus is Paul's beloved brother, a faithful servant and fellow bondservant in the Lord. Paul sends him so that the Colossians may know his circumstances and so that he may comfort their hearts (verses 7–8). With him goes Onesimus, whom Paul calls the faithful and beloved brother and “one of you” (verse 9). The letter to Philemon is about this man, who was a slave in the household of a believer at Colossae. Here Paul calls him simply a brother and does not mention his status.
 
-## 一串名字 | A list of names
+## 同工的问安（10–14 节） | Greetings from fellow workers (verses 10–14)
 
-带信的是推基古，“他是忠心的执事，和我一同作主的仆人”（西 4:7）。同去的是阿尼西谋，“一位亲爱忠心的兄弟”，“他也是你们那里的人”（西 4:9）。腓利门书告诉我们，阿尼西谋原是歌罗西一个信徒家里的奴仆。保罗在这里一句也没有提他的过去。<br>
-The letter is carried by Tychicus, “the beloved brother, faithful servant, and fellow bondservant in the Lord” (Colossians 4:7). With him goes Onesimus, “the faithful and beloved brother, who is one of you” (Colossians 4:9). The letter to Philemon tells us that Onesimus had been a slave in the house of a believer at Colossae. Here Paul says nothing of his past.
+问安的人里，亚里达古、马可、耶数是奉割礼的人，保罗说只有这三个人是为神的国与他一同做工的，也是叫他心里得安慰的（10–11 节）。马可是巴拿巴的表弟。使徒行传 15:37–39 记着保罗曾经因为马可和巴拿巴分开，这里他吩咐歌罗西人，马可若到了就接待他。以巴弗是歌罗西本地人，他在祷告之间常为他们竭力地祈求，愿他们在神一切的旨意上得以完全（12 节）。此外还有亲爱的医生路加，和底马（14 节）。<br>
+Among those who send greetings, Aristarchus, Mark and Jesus called Justus are of the circumcision, and Paul says these are his only fellow workers for God's Kingdom from among them and that they have been a comfort to him (verses 10–11). Mark is the cousin of Barnabas. Acts 15:37–39 records that Paul and Barnabas once parted over Mark, and here he instructs the Colossians to receive Mark if he comes. Epaphras is one of their own, always striving for them in his prayers, that they may stand perfect and complete in all the will of God (verse 12). There are also Luke, the beloved physician, and Demas (verse 14).
 
-问安的人里有“巴拿巴的表弟马可”（西 4:10）。使徒行传记着，保罗和巴拿巴曾经因为马可起了争论，以致分开（徒 15:37-39）。到写这封信的时候，马可在保罗身边，保罗还嘱咐教会接待他。圣经没有记这中间发生了什么，只让我们看见结果。<br>
-Among those sending greetings is “Mark, the cousin of Barnabas” (Colossians 4:10). Acts records that Paul and Barnabas once disagreed over Mark so sharply that they parted (Acts 15:37-39). By the time of this letter Mark is at Paul's side, and Paul tells the church to receive him. Scripture does not record what happened in between; it shows only the outcome.
+## 末了的话（15–18 节） | Closing words (verses 15–18)
 
-以巴弗是歌罗西人，“他在祷告之间，常为你们竭力地祈求，愿你们在神一切的旨意上得以完全”（西 4:12）。还有“所亲爱的医生路加和底马”（西 4:14）。底马后来离开了保罗（提后 4:10）。同一串名字里，有人回来，有人离开。<br>
-Epaphras, a Colossian, is “always striving for you in his prayers, that you may stand perfect and complete in all the will of God” (Colossians 4:12). There are also “Luke the beloved physician and Demas” (Colossians 4:14). Demas later left Paul (2 Timothy 4:10). In one list of names, one person has come back and another will leave.
-
-## 亲笔问安 | With my own hand
-
-保罗提到“宁法，并她家里的教会”（西 4:15）。早期的教会没有专门的建筑，在信徒家里聚会。他又嘱咐亚基布：“务要谨慎，尽你从主所受的职分”（西 4:17）。最后他自己提笔：“我－保罗亲笔问你们安。你们要记念我的捆锁。愿恩惠常与你们同在！”（西 4:18）。<br>
-Paul mentions the church that meets in the house of Nymphas (Colossians 4:15). The early churches had no buildings of their own and met in homes. He charges Archippus, “Take heed to the ministry which you have received in the Lord, that you fulfill it” (Colossians 4:17). Then he takes the pen himself: “The salutation of me, Paul, with my own hand: remember my bonds. Grace be with you” (Colossians 4:18).
+保罗问老底嘉的弟兄和宁法，并她家里的教会安（15 节）。歌罗西人念了这封信，要交给老底嘉的教会也念，他们也要念从老底嘉来的书信（16 节）。使徒的信是在教会里公开念的，并且在各教会之间传看。那封从老底嘉来的信，本课的“难点”有说明。他带话给亚基布：务要谨慎，尽你从主所受的职分（17 节）。最后保罗亲笔问安，只加了一句请求：你们要记念我的捆锁（18 节）。<br>
+Paul greets the brothers in Laodicea, and Nympha and the assembly in her house (verse 15). When this letter has been read among the Colossians it is to be read in the assembly of the Laodiceans as well, and they are to read the letter from Laodicea (verse 16). An apostle's letter is read aloud in the church and passed between churches. The hard spot in this lesson discusses the letter from Laodicea. He sends word to Archippus: take heed to the ministry which you have received in the Lord, that you fulfill it (verse 17). Last, Paul writes the greeting with his own hand and adds a single request: remember my bonds (verse 18).

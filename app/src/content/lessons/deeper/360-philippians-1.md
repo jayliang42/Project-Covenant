@@ -3,8 +3,8 @@ title:
   zh: "读腓立比书 1 章：我活着就是基督"
   en: "Reading Philippians 1: for me to live is Christ"
 summary:
-  zh: "保罗在捆锁中写信，为腓立比人感谢神。他说自己的捆锁反倒叫福音兴旺，又说“我活着就是基督，我死了就有益处”。"
-  en: "Writing in chains, Paul thanks God for the Philippians. He says his imprisonment has advanced the gospel, and that “to me to live is Christ, and to die is gain.”"
+  zh: "保罗在捆锁中为腓立比人感谢、祷告，说他的遭遇反倒叫福音兴旺。他活着就是基督，死了就有益处。他劝他们行事与福音相称，同心站稳。"
+  en: "In chains Paul gives thanks and prays for the Philippians and says that what has happened to him has advanced the gospel. For him to live is Christ and to die is gain. He urges them to live worthily of the gospel and stand firm together."
 unit: read-prison
 order: 12
 minutes: 7
@@ -36,49 +36,58 @@ study:
 hard:
   q: { zh: "保罗说“情愿离世与基督同在”（23 节）。基督徒可以盼望死吗？", en: "Paul says he desires to depart and be with Christ (verse 23). May a Christian long for death?" }
   a: { zh: "保罗盼望的是与基督同在，他同时选择为别人的益处活下去（24–25 节）。基督教传统都分清这两件事：盼望将来与主同在，和厌倦生命、想结束生命，是不同的。如果你常常想离开这个世界，或者觉得活着没有意思，请告诉一位你信任的人，或者寻求专业的帮助。你的生命对神和对身边的人都很宝贵。", en: "Paul's hope is to be with Christ, and he chooses to live on for the good of others (verses 24–25). Christian tradition distinguishes these: hoping to be with the Lord is different from weariness of life or wishing to end it. If you often long to leave this world or feel life has no point, please tell someone you trust or seek professional help. Your life is precious to God and to those around you." }
-reflect:
-  - { zh: "保罗在捆锁中仍然为别人感谢神。你今天可以为哪几个人感谢神？", en: "Even in chains Paul thanked God for others. Whom could you thank God for today?" }
-  - { zh: "“我活着就是基督。”如果把“基督”换成别的东西，比如工作、成绩、家人，你的生活会是什么样子？", en: "“For to me to live is Christ.” If you replaced “Christ” with something else, such as work, achievements, or family, what would your life look like?" }
 check:
-  - q: { zh: "保罗说他受的捆锁带来了什么结果？", en: "What did Paul say his imprisonment had resulted in?" }
+  - q: { zh: "保罗对腓立比人有什么把握（6 节）？", en: "What confidence does Paul have about the Philippians (verse 6)?" }
     options:
-      - { zh: "福音兴旺，弟兄们越发放胆传道", en: "The gospel advanced, and believers grew bolder to speak" }
-      - { zh: "他决定不再传福音", en: "He decided to stop preaching" }
-      - { zh: "腓立比教会解散了", en: "The Philippian church broke up" }
+      - { zh: "神在他们心里动了善工，必成全这工", en: "God began a good work in them and will complete it" }
+      - { zh: "他们已经完全，不再需要什么长进", en: "They are already perfect and need no growth" }
+      - { zh: "他自己很快就要从监里被释放出来", en: "He himself will soon be released" }
     answer: 0
-    explain: { zh: "见腓立比书 1:12-14。", en: "See Philippians 1:12-14." }
-  - q: { zh: "有人出于嫉妒传基督，保罗怎样回应？", en: "How did Paul respond to those who preached Christ out of envy?" }
+    explain: { zh: "那在他们心里动了善工的，必成全这工，直到耶稣基督的日子。工是神起头的，神也要做完。", en: "He who began a good work in them will complete it until the day of Jesus Christ. God began the work and God will finish it." }
+  - q: { zh: "保罗受捆锁带来了什么结果（12–14 节）？", en: "What has come of Paul's imprisonment (verses 12–14)?" }
     options:
-      - { zh: "基督被传开了，他就欢喜", en: "He rejoiced that Christ was proclaimed" }
-      - { zh: "写信叫他们闭口", en: "He wrote to silence them" }
-      - { zh: "向官府控告他们", en: "He reported them to the authorities" }
+      - { zh: "福音兴旺，弟兄越发放胆传道", en: "The gospel advances and the brothers speak more boldly" }
+      - { zh: "福音受阻，弟兄都不敢再开口", en: "The gospel is hindered and the brothers fall silent" }
+      - { zh: "御营全军都起来逼迫众教会", en: "The palace guard rises to persecute the churches" }
     answer: 0
-    explain: { zh: "见腓立比书 1:15-18。", en: "See Philippians 1:15-18." }
-  - q: { zh: "保罗为什么认为自己还会活下去？", en: "Why did Paul expect to remain alive?" }
+    explain: { zh: "他所遭遇的事反倒叫福音兴旺。御营全军知道他是为基督受捆锁，弟兄多半越发放胆传神的道。", en: "What happened to him has advanced the gospel. The whole palace guard knows his chains are for Christ, and most of the brothers speak God's word more boldly." }
+  - q: { zh: "有人出于嫉妒传基督，保罗怎样看（18 节）？", en: "Some preach Christ out of envy. How does Paul regard it (verse 18)?" }
     options:
-      - { zh: "为了腓立比信徒在信心上长进喜乐", en: "For the Philippians' progress and joy in the faith" }
-      - { zh: "因为官府已经判他无罪", en: "Because the court had acquitted him" }
-      - { zh: "因为他想回家", en: "Because he wanted to go home" }
+      - { zh: "基督究竟被传开了，为此就欢喜", en: "Christ is proclaimed, and in that he rejoices" }
+      - { zh: "这些人所传的应当被咒诅", en: "What they preach deserves a curse" }
+      - { zh: "要设法叫这些人不能再传", en: "They must be stopped from preaching" }
     answer: 0
-    explain: { zh: "见腓立比书 1:24-25。", en: "See Philippians 1:24-25." }
+    explain: { zh: "这些人传的仍是基督，问题在动机。保罗说无论怎样基督被传开了，他就欢喜。", en: "These people still preach Christ, and the fault is in their motive. Paul says that either way Christ is proclaimed, and he rejoices." }
+  - q: { zh: "保罗在生和死之间怎样衡量（21–25 节）？", en: "How does Paul weigh life against death (verses 21–25)?" }
+    options:
+      - { zh: "离世与基督同在好得多，活着却为他们更要紧", en: "To be with Christ is far better; to remain is more needful for them" }
+      - { zh: "活着是好得多的，死了对他是没有一点益处", en: "To live is far better; to die would be no gain" }
+      - { zh: "生和死对他都一样，所以随便哪样都无所谓", en: "Life and death are the same to him, so he does not care" }
+    answer: 0
+    explain: { zh: "他活着就是基督，死了就有益处。他情愿离世与基督同在，却认定要为他们的益处留下。", en: "For him to live is Christ and to die is gain. He desires to depart and be with Christ, and is convinced he will remain for their good." }
 ---
 
-## 感谢和信心 | Thanksgiving and confidence
+## 感谢和把握（1–8 节） | Thanksgiving and confidence (verses 1–8)
 
-保罗说：“我每逢想念你们，就感谢我的神；每逢为你们众人祈求的时候，常是欢欢喜喜地祈求。因为从头一天直到如今，你们是同心合意地兴旺福音。”（腓 1:3-5）。他深信：“那在你们心里动了善工的，必成全这工，直到耶稣基督的日子。”（腓 1:6）。他为他们祷告，愿他们的爱心“在知识和各样见识上多而又多”（腓 1:9）。<br>
-Paul says, “I thank my God whenever I remember you, always in every request of mine on behalf of you all, making my requests with joy, for your partnership in furtherance of the Good News from the first day until now” (Philippians 1:3-5). He is confident that he who began a good work in them will complete it until the day of Jesus Christ (Philippians 1:6). He prays that their love “may abound yet more and more in knowledge and all discernment” (Philippians 1:9). The lesson Philippians (1) for new believers reads this passage.
+保罗每逢想念腓立比人，就感谢神，为他们祈求的时候常是欢欢喜喜的（3–4 节）。他感谢的原因是：从头一天直到如今，他们是同心合意地兴旺福音（5 节）。使徒行传 16 章记着这教会是怎样开始的。第 6 节是他对他们的把握：那在你们心里动了善工的，必成全这工，直到耶稣基督的日子。这把握落在神身上，工是神起头的，神也要做完。他说无论他在捆锁之中，还是辩明证实福音的时候，他们都与他一同得恩（7 节）。<br>
+Whenever Paul remembers the Philippians he thanks God, and he always prays for them with joy (verses 3–4). The reason for his thanks is their partnership in furthering the Good News from the first day until now (verse 5). Acts 16 tells how this church began. Verse 6 is his confidence about them: he who began a good work in you will complete it until the day of Jesus Christ. The confidence rests on God, who began the work and will finish it. He says that both in his bonds and in the defense and confirmation of the Good News they all share grace with him (verse 7).
 
-## 捆锁叫福音兴旺 | Chains that advance the gospel
+## 保罗的祷告（9–11 节） | Paul's prayer (verses 9–11)
 
-保罗被关着，却说他的遭遇叫福音兴旺：他受的捆锁“在御营全军和其余的人中，已经显明是为基督的缘故”，弟兄们也“越发放胆传神的道，无所惧怕”（腓 1:12-14）。有人传基督是出于嫉妒，想加增他的苦楚；保罗说：“或是假意，或是真心，无论怎样，基督究竟被传开了。为此，我就欢喜”（腓 1:15-18）。他关心的，是基督被传开，不在乎自己的名声。<br>
-Though imprisoned, Paul says his circumstances advanced the gospel: “it became evident to the whole palace guard, and to all the rest, that my bonds are in Christ,” and the brothers became “more abundantly bold to speak the word of God without fear” (Philippians 1:12-14). Some preached Christ out of envy, hoping to add to his suffering; Paul says, “whether in pretense or in truth, Christ is proclaimed. I rejoice in this” (Philippians 1:15-18). What mattered to him was that Christ was proclaimed, whatever became of his own reputation.
+他为他们求的是：爱心在知识和各样见识上多而又多（9 节）。爱要有知识和见识，才能分别是非，作诚实无过的人，直到基督的日子（10 节）。结果是靠着耶稣基督结满仁义的果子，叫荣耀称赞归与神（11 节）。<br>
+What he asks for them is that their love may abound more and more in knowledge and all discernment (verse 9). Love needs knowledge and discernment in order to approve what is excellent and to be sincere and without offense until the day of Christ (verse 10). The result is being filled with the fruits of righteousness which are through Jesus Christ, to the glory and praise of God (verse 11).
 
-## 活着就是基督 | To live is Christ
+## 捆锁叫福音兴旺（12–18 节） | Chains that advance the gospel (verses 12–18)
 
-保罗不知道自己会被释放还是被处死，他说：“无论是生是死，总叫基督在我身上照常显大。因我活着就是基督，我死了就有益处。”（腓 1:20-21）。他“情愿离世与基督同在，因为这是好得无比的”，可是为了信徒的缘故，他知道自己还要留下，“使你们在所信的道上又长进又喜乐”（腓 1:23-25）。保罗盼望与基督同在，同时也愿意为别人活下去。如果你常常想离开这个世界，觉得活着没有意思，请告诉信任的人，或者寻求专业的帮助；你的生命对神和对身边的人都很宝贵。<br>
-Not knowing whether he would be released or executed, Paul says, “now also Christ will be magnified in my body, whether by life or by death. For to me to live is Christ, and to die is gain” (Philippians 1:20-21). He had “the desire to depart and be with Christ, which is far better,” yet for the believers' sake he knew he would remain, “for your progress and joy in the faith” (Philippians 1:23-25). Paul longed to be with Christ and was also willing to live on for others. If you often long to leave this world or feel life has no point, please tell someone you trust or seek professional help; your life is precious to God and to those around you.
+腓立比人为他担心，保罗就告诉他们，他所遭遇的事反倒叫福音兴旺（12 节）。他举了两个结果。御营全军和其余的人都知道他是为基督的缘故受捆锁（13 节）。在主里的弟兄多半因他受的捆锁，越发放胆传神的道（14 节）。接着他说到一件叫人不舒服的事：有人传基督是出于嫉妒纷争，出于结党，想要加增他捆锁的苦楚（15–17 节）。保罗的反应是：这有何妨呢？或是假意，或是真心，无论怎样，基督究竟被传开了，为此我就欢喜（18 节）。这些人传的仍是基督，问题在动机，所以保罗这样说。加拉太书 1 章对传别的福音的人，他的话完全不同。他把基督被传开看得比自己的处境和名声要紧。<br>
+The Philippians are anxious about him, and Paul tells them that the things which happened to him have turned out for the progress of the Good News (verse 12). He gives two results. It has become evident to the whole palace guard and to all the rest that his bonds are in Christ (verse 13). Most of the brothers in the Lord, made confident through his bonds, are more abundantly bold to speak the word of God without fear (verse 14). Then he mentions something uncomfortable: some preach Christ out of envy and strife, from selfish ambition, thinking to add affliction to his chains (verses 15–17). Paul's response is this: what does it matter? Whether in pretense or in truth, Christ is proclaimed, and in this he rejoices (verse 18). These people still preach Christ, and the fault lies in their motive, which is why Paul speaks so. In Galatians 1, of those who preach another gospel, his words are entirely different. He sets the proclaiming of Christ above his own situation and reputation.
 
-## 与福音相称 | Worthy of the gospel
+## 活着就是基督（19–26 节） | To live is Christ (verses 19–26)
 
-“只要你们行事为人与基督的福音相称……知道你们同有一个心志，站立得稳，为所信的福音齐心努力。”（腓 1:27）。保罗说，他们蒙恩信服基督，也要为他受苦（腓 1:29）。<br>
-“Only let your way of life be worthy of the Good News of Christ ... that you stand firm in one spirit, with one soul striving for the faith of the Good News” (Philippians 1:27). Paul says they have been granted, for Christ's sake, both to believe in him and to suffer for him (Philippians 1:29).
+保罗不知道这次受审的结果是生是死。他所切慕所盼望的只有一件：无论是生是死，总叫基督在他身上照常显大（20 节）。然后是第 21 节：因我活着就是基督，我死了就有益处。他把两条路放在一起称量。离世与基督同在，是好得多的（23 节）。在肉身活着，为腓立比人更要紧的（24 节）。他自己情愿的是前一样，他认定要来的却是后一样，因为这于他们有益（25 节）。连生死这件事，他也是按着别人的益处来看的。第 23 节的话，本课的“难点”有说明。<br>
+Paul does not know whether this trial will end in life or death. His earnest expectation and hope is one thing only: that Christ will be magnified in his body, whether by life or by death (verse 20). Then comes verse 21: for to me to live is Christ, and to die is gain. He weighs the two paths against each other. To depart and be with Christ is far better (verse 23). To remain in the flesh is more needful for the Philippians' sake (verse 24). His own desire is for the first, and what he is convinced will come is the second, because it is for their good (verse 25). Even life and death he views according to what benefits others. The hard spot in this lesson explains verse 23.
+
+## 行事与福音相称（27–30 节） | A life worthy of the gospel (verses 27–30)
+
+无论保罗能不能来，有一件事是他们要做的：行事为人与基督的福音相称（27 节）。具体说来，是同有一个心志站立得稳，为所信的福音齐心努力，凡事不怕敌人的惊吓（27–28 节）。第 29 节把受苦说成恩典：你们蒙恩，不但得以信服基督，并要为他受苦。信是赐给他们的，为他受苦也是赐给他们的。他们的争战和保罗的是同一场（30 节）。<br>
+Whether or not Paul can come, one thing is theirs to do: live in a manner worthy of the Good News of Christ (verse 27). In practice this means standing firm in one spirit, striving together with one soul for the faith of the Good News, and in nothing being frightened by adversaries (verses 27–28). Verse 29 speaks of suffering as a gift: it has been granted to you on behalf of Christ both to believe in him and to suffer on his behalf. Believing was granted to them, and so is suffering for him. Their conflict is the same as Paul's (verse 30).
