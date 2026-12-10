@@ -50,6 +50,10 @@ further:
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md
     why: { zh: "预备分享时可以用的读经方法和工具。", en: "Reading methods and tools to use when preparing." }
 sources:
+  - label: { zh: "《解经讲道》（Haddon W. Robinson）书评（9Marks）", en: "Book review: Biblical Preaching, by Haddon W. Robinson (9Marks)" }
+    url: "https://www.9marks.org/?p=249735"
+    kind: reference
+    supports: { zh: "此书 1980 年初版；Robinson 认为每篇讲道都要有一个统一的中心思想", en: "First published in 1980; Robinson holds that every sermon must have a central, unifying idea" }
   - label: { zh: "罗宾逊（维基百科）", en: "Haddon Robinson (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Haddon_Robinson"
 ---

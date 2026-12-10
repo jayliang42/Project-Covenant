@@ -12,6 +12,10 @@ status: published
 review: checked
 art: voices-together
 sources:
+  - label: { zh: "“七十士译本”（Livius.org）", en: "“Septuagint” (Livius.org)" }
+    url: "https://www.livius.org/sources/about/septuagint/"
+    kind: reference
+    supports: { zh: "摩西五经在主前 3 世纪前半译成希腊文，先知书和其他经卷在主前 2 世纪由不同的人翻译", en: "The Law was translated in the first half of the third century BC, the Prophets and Writings by various people in the second century" }
   - label: { zh: "和合本（维基百科）", en: "Chinese Union Version (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Chinese_Union_Version"
   - label: { zh: "七十士译本（大英百科全书）", en: "Septuagint (Britannica)" }
