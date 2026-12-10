@@ -3,8 +3,8 @@ title:
   zh: "读雅各书 2 章：不可按外貌待人，信心没有行为是死的"
   en: "Reading James 2: show no partiality; faith without works is dead"
 summary:
-  zh: "雅各责备教会按贫富待人：给富人好座位，叫穷人站着。他说这样就是偏心，违背了“爱人如己”的至尊律法。接着他讲信心和行为：信心若没有行为就是死的；亚伯拉罕和喇合都因行为显出了信心。"
-  en: "James rebukes the church for treating people by wealth: good seats for the rich, standing room for the poor. This is partiality and breaks the royal law, “love your neighbor as yourself.” He then speaks of faith and works: faith without works is dead; Abraham and Rahab showed their faith by what they did."
+  zh: "雅各责备教会按外貌待人，重看富足人，羞辱贫穷人。他又说信心若没有行为就是死的，亚伯拉罕和喇合的信心都有行为并行。"
+  en: "James rebukes the church for showing partiality, honoring the rich and shaming the poor. He also says faith without works is dead, and that the faith of Abraham and Rahab worked together with deeds."
 unit: read-hebrews-james
 order: 9
 minutes: 8
@@ -36,54 +36,53 @@ study:
 hard:
   q: { zh: "雅各说“人称义是因着行为，不是单因着信”（24 节），保罗说“人称义是因着信，不在乎遵行律法”（罗 3:28）。两人矛盾吗？", en: "James says a person is justified by works and not by faith only (verse 24); Paul says a person is justified by faith apart from works of the law (Romans 3:28). Do they contradict each other?" }
   a: { zh: "历史上有人认为两者矛盾，马丁·路德一度对雅各书评价不高。多数解经者认为两人用词的意思不同：保罗说的“行为”是“律法的行为”，指靠守律法换取接纳；雅各说的“行为”是信心结出的爱的行动。保罗说的“信”是投靠基督的信；雅各批评的“信”是只有头脑同意、像鬼魔那样的信（19 节）。保罗自己也说“使人生发仁爱的信心才有功效”（加 5:6），并说信徒是“为要叫我们行善”而造成的（弗 2:10）。两人一起说明：人因信得救，真实的信必然活出来。", en: "Some have seen a contradiction, and Martin Luther at one time thought little of James. Most interpreters hold that the two use words differently: Paul's “works” are “works of the law,” keeping the law to earn acceptance; James's “works” are acts of love that faith produces. Paul's “faith” is trust in Christ; the “faith” James criticizes is mere mental assent, like the demons' (verse 19). Paul himself speaks of “faith working through love” (Galatians 5:6) and says believers were created for good works (Ephesians 2:10). Together they say that people are saved through faith, and living faith shows itself in life." }
-reflect:
-  - { zh: "在你的教会或小组里，有没有人因为衣着、收入或身份被看轻？你可以怎样接待他们？", en: "In your church or small group, is anyone looked down on because of clothing, income, or status? How could you welcome them?" }
-  - { zh: "你身边有没有像雅各说的那样，缺衣缺食的人？你的信心可以怎样在他们身上“行”出来？", en: "Is there anyone near you who, as James says, lacks clothing or food? How could your faith be worked out toward them?" }
 check:
-  - q: { zh: "雅各说按外貌待人违背了哪一条律法？", en: "Which law does James say partiality breaks?" }
+  - q: { zh: "聚会里的人怎样待那穿华美衣服的和那穷人（2–3 节）？", en: "How did people at the meeting treat the well-dressed man and the poor man (verses 2–3)?" }
     options:
-      - { zh: "爱人如己的至尊律法", en: "The royal law: love your neighbor as yourself" }
-      - { zh: "守安息日的律法", en: "The Sabbath law" }
-      - { zh: "献祭的律法", en: "The law of sacrifice" }
+      - { zh: "请前一个坐好位，叫后一个站着", en: "A good seat for the first; the second told to stand" }
+      - { zh: "两个人都被请到好位上去坐下", en: "Both were shown to good seats" }
+      - { zh: "叫那穿华美衣服的人站在门外", en: "The well-dressed man was left outside" }
     answer: 0
-    explain: { zh: "见雅各书 2:8-9。", en: "See James 2:8-9." }
-  - q: { zh: "雅各说没有行为的信心是怎样的？", en: "What does James say faith without works is?" }
+    explain: { zh: "他们重看那穿华美衣服的人，请他坐好位，又对穷人说你站在那里。雅各说这是偏心待人。", en: "They paid regard to the man in fine clothing and gave him a good seat, and told the poor man to stand. James calls this partiality." }
+  - q: { zh: "雅各称哪一条为至尊的律法（8 节）？", en: "Which command does James call the royal law (verse 8)?" }
     options:
-      - { zh: "死的", en: "Dead" }
-      - { zh: "更纯洁", en: "Purer" }
-      - { zh: "更成熟", en: "More mature" }
+      - { zh: "要爱人如己", en: "Love your neighbor as yourself" }
+      - { zh: "不可奸淫", en: "Do not commit adultery" }
+      - { zh: "不可杀人", en: "Do not commit murder" }
     answer: 0
-    explain: { zh: "见雅各书 2:17, 26。", en: "See James 2:17, 26." }
-  - q: { zh: "雅各举了哪位女性作信心有行为的例子？", en: "Which woman does James give as an example of faith with works?" }
+    explain: { zh: "经上记着说要爱人如己，全守这至尊的律法才是好的。按外貌待人便是犯罪。", en: "Scripture says to love your neighbor as yourself, and to fulfill this royal law is to do well. Showing partiality is sin." }
+  - q: { zh: "雅各为什么提到鬼魔也信（19 节）？", en: "Why does James mention that the demons also believe (verse 19)?" }
     options:
-      - { zh: "喇合", en: "Rahab" }
-      - { zh: "撒拉", en: "Sarah" }
-      - { zh: "路得", en: "Ruth" }
+      - { zh: "说明只承认道理还算不得活的信心", en: "Assent to doctrine alone is not living faith" }
+      - { zh: "说明神只有一位这道理是错的", en: "The doctrine that God is one is mistaken" }
+      - { zh: "说明鬼魔将来也都要一同得救", en: "The demons too will be saved in the end" }
     answer: 0
-    explain: { zh: "她接待使者，从别的路上放他们走。见雅各书 2:25。", en: "She received the messengers and sent them out another way. See James 2:25." }
+    explain: { zh: "你信神只有一位，你信的不错；鬼魔也信，却是战惊。只在口头上承认的信心没有行为，是死的。", en: "You believe that God is one, and you do well; the demons also believe and shudder. Faith that stays on the lips has no works and is dead." }
+  - q: { zh: "雅各举了哪两个人作信心有行为的例子（21、25 节）？", en: "Which two people does James give as examples of faith with works (verses 21, 25)?" }
+    options:
+      - { zh: "亚伯拉罕和喇合", en: "Abraham and Rahab" }
+      - { zh: "摩西和约书亚", en: "Moses and Joshua" }
+      - { zh: "大卫和所罗门", en: "David and Solomon" }
+    answer: 0
+    explain: { zh: "亚伯拉罕把以撒献在坛上，喇合接待使者，放他们从别的路上出去。两人的信心都有行为并行。", en: "Abraham offered Isaac on the altar, and Rahab received the messengers and sent them out another way. In both, faith worked together with deeds." }
 ---
 
-## 不可按外貌待人 | Show no partiality
+## 不可按外貌待人（1–7 节） | No partiality (verses 1–7)
 
-“我的弟兄们，你们信奉我们荣耀的主耶稣基督，便不可按着外貌待人。”（雅 2:1）。雅各举例：一个戴金戒指、穿华美衣服的人进了会堂，大家请他坐好位子；一个穿肮脏衣服的穷人进来，却叫他站着，或坐在脚凳下边（雅 2:2-3）。雅各说：“神岂不是拣选了世上的贫穷人，叫他们在信上富足”（雅 2:5）。<br>
-“My brothers, don’t hold the faith of our Lord Jesus Christ of glory with partiality” (James 2:1). James gives an example: a man with a gold ring and fine clothing comes into the assembly and is given a good seat; a poor man in filthy clothing comes in and is told to stand, or sit by someone's footstool (James 2:2-3). James says, “Didn’t God choose those who are poor in this world to be rich in faith” (James 2:5).
+上一章末了说真虔诚是看顾孤儿寡妇。这一章开头讲一件相反的事。信奉荣耀的主耶稣基督，便不可按着外貌待人（1 节）。雅各描写了一个聚会的场面。一个人带着金戒指、穿着华美衣服进来，一个穷人穿着肮脏衣服进来。众人请前一个坐好位，叫后一个站着，或坐在脚凳下边（2–3 节）。雅各说这是偏心待人，用恶意断定人（4 节）。他给了两个理由。头一个关乎神：神拣选了世上的贫穷人，叫他们在信上富足，承受他所应许的国（5 节）。神看重的人，教会倒去羞辱。第二个关乎经历：欺压他们、拉他们到公堂去的，正是富足人（6 节）。<br>
+The last chapter ended by saying true religion is to care for orphans and widows. This chapter opens with the opposite. Those who hold the faith of our glorious Lord Jesus Christ must not show partiality (verse 1). James describes a scene at a meeting. A man comes in with a gold ring and fine clothing, and a poor man comes in wearing filthy clothing. People invite the first to a good seat and tell the second to stand, or to sit by a footstool (verses 2–3). James says this is showing partiality and becoming judges with evil thoughts (verse 4). He gives two reasons. The first concerns God: God chose those who are poor in this world to be rich in faith and heirs of the Kingdom he promised (verse 5). The people God honors, the church is shaming. The second concerns experience: those who oppress them and drag them before the courts are the rich (verse 6).
 
-## 至尊的律法 | The royal law
+## 至尊的律法（8–13 节） | The royal law (verses 8–13)
 
-雅各说，经上记着“要爱人如己”，“你们若全守这至尊的律法才是好的。”（雅 2:8）。这句话出自利未记 19:18，耶稣也说这是第二条大的诫命。按外貌待人，就违背了爱人如己的律法（雅 2:9）。雅各又说：“怜悯原是向审判夸胜。”（雅 2:13）。<br>
-James writes that if you fulfill the royal law according to the Scripture, “You shall love your neighbor as yourself,” then “you do well” (James 2:8). This comes from Leviticus 19:18, and Jesus called it the second great commandment. Showing partiality breaks the law of loving one's neighbor (James 2:9). James adds, “Mercy triumphs over judgment” (James 2:13).
+雅各把这件事放到律法底下来看。经上记着说要爱人如己，这是利未记 19:18 的话，雅各称它为至尊的律法（8 节）。按外貌待人就是没有爱那个穷人如己，便是犯罪（9 节）。有人会觉得这是小事。雅各说律法是一个整体：凡遵守全律法的，只在一条上跌倒，就是犯了众条，因为说“不可奸淫”的那一位也说了“不可杀人”（10–11 节）。律法背后是同一位神，违背哪一条都是违背他。所以要照使人自由的律法说话行事（12 节）。这一段以怜悯结束：不怜悯人的，也要受无怜悯的审判；怜悯原是向审判夸胜（13 节）。耶稣在马太福音 5:7 说，怜恤人的人有福了，因为他们必蒙怜恤。<br>
+James places the matter under the law. Scripture says to love your neighbor as yourself, the words of Leviticus 19:18, and James calls this the royal law (verse 8). To show partiality is to fail to love that poor man as oneself, and it is sin (verse 9). Someone may think this a small matter. James says the law is one whole: whoever keeps the whole law and yet stumbles in one point has become guilty of all, for he who said “Do not commit adultery” also said “Do not commit murder” (verses 10–11). The same God stands behind the law, and to break any part is to go against him. So speak and act as those who are to be judged by the law of freedom (verse 12). The section ends with mercy: judgment is without mercy to him who has shown no mercy, and mercy triumphs over judgment (verse 13). Jesus says in Matthew 5:7 that the merciful are blessed, for they will obtain mercy.
 
-## 没有行为的信心 | Faith without works
+## 没有行为的信心（14–19 节） | Faith without works (verses 14–19)
 
-“我的弟兄们，若有人说自己有信心，却没有行为，有什么益处呢？这信心能救他吗？”（雅 2:14）。雅各举了一个具体的例子：弟兄姊妹缺衣缺食，有人对他们说：“平平安安地去吧！愿你们穿得暖，吃得饱”，却不给他们需要的东西，“这有什么益处呢？这样，信心若没有行为就是死的。”（雅 2:15-17）。他又说：“你信神只有一位，你信的不错；鬼魔也信，却是战惊。”（雅 2:19）。只在头脑里承认一些道理，还不是雅各所说的活的信心。<br>
-“What good is it, my brothers, if a man says he has faith, but has no works? Can faith save him?” (James 2:14). James gives a concrete case: brothers and sisters lack clothing and food, and someone tells them, “Go in peace. Be warmed and filled,” but gives them nothing they need; “what good is it? Even so faith, if it has no works, is dead in itself” (James 2:15-17). He adds, “You believe that God is one. You do well. The demons also believe, and shudder” (James 2:19). Merely agreeing to certain truths in one's head is not yet the living faith James describes.
+接着雅各提出一个问题：若有人说自己有信心，却没有行为，这信心能救他吗（14 节）？注意是“说”自己有信心。雅各讲的是一种只停在口头上的信。他举了一个例子，和前面的穷人相连。弟兄或姊妹缺衣缺食，有人对他们说，平平安安地去吧，愿你们穿得暖吃得饱，却不给他们身体所需用的，这有什么益处呢（15–16 节）？只说好话的爱心没有用处，只说好话的信心也是这样。信心若没有行为就是死的（17 节）。雅各又举了一个更尖锐的例子：你信神只有一位，你信的不错，鬼魔也信，却是战惊（19 节）。承认正确的道理还算不得得救的信心，鬼魔的道理并没有错。<br>
+Next James raises a question: if a man says he has faith and has no works, can that faith save him (verse 14)? Note that he “says” he has faith. James is speaking of a faith that stays on the lips. He gives an example connected with the poor man above. A brother or sister is without clothing and daily food, and someone tells them, go in peace, be warmed and filled, and does not give them what the body needs; what good is it (verses 15–16)? Love that offers only kind words is useless, and so is faith that offers only words. Faith, if it has no works, is dead in itself (verse 17). James gives a sharper example still: you believe that God is one, and you do well; the demons also believe, and shudder (verse 19). Assent to correct doctrine does not yet amount to saving faith, and the demons' doctrine is not mistaken.
 
-## 亚伯拉罕和喇合 | Abraham and Rahab
+## 亚伯拉罕和喇合（20–26 节） | Abraham and Rahab (verses 20–26)
 
-雅各说，亚伯拉罕把以撒献在坛上，“可见，信心是与他的行为并行，而且信心因着行为才得成全。”（雅 2:22）。他也引用经上的话：“亚伯拉罕信神，这就算为他的义。”（雅 2:23）。妓女喇合接待探子，放他们从别的路出去，也是一样（雅 2:25）。一位是以色列的祖先，一位是外邦的妓女；两人的信心都表现在冒险的行动上。最后雅各说：“身体没有灵魂是死的，信心没有行为也是死的。”（雅 2:26）。<br>
-James says that when Abraham offered Isaac on the altar, “You see that faith worked with his works, and by works faith was perfected” (James 2:22). He also quotes Scripture: “Abraham believed God, and it was accounted to him as righteousness” (James 2:23). The same was true of Rahab the prostitute, who welcomed the spies and sent them out another way (James 2:25). One was the ancestor of Israel, the other a Gentile prostitute; the faith of both showed itself in risky action. James concludes, “For as the body apart from the spirit is dead, even so faith apart from works is dead” (James 2:26).
-
-## 雅各和保罗 | James and Paul
-
-雅各说：“这样看来，人称义是因着行为，不是单因着信。”（雅 2:24）。保罗却说：“人称义是因着信，不在乎遵行律法。”（罗 3:28）。两人都用亚伯拉罕作例子。基督徒对这两段经文的关系有几种理解：许多解经者认为，两人说的“信心”意思不同，雅各批评的是只在嘴上承认、鬼魔也有的那种“信”；也有人认为两人说的“称义”角度不同，保罗讲人怎样在神面前被算为义，雅各讲真信心怎样在行为上显明出来。天主教和新教对称义的教导也有不同的侧重。各种理解大都同意，得救的信心会结出爱的果子，正如保罗所说：“惟独使人生发仁爱的信心才有功效。”（加 5:6）。<br>
-James says, “You see then that by works, a man is justified,” and he adds that this is not by faith in isolation (James 2:24). Paul says, “a man is justified by faith apart from the works of the law” (Romans 3:28). Both use Abraham as an example. Christians have understood the relationship between these passages in several ways: many interpreters think the two mean different things by “faith,” and that James criticizes a mere verbal assent that even demons have; others think they use “justified” from different angles, Paul speaking of how a person is counted righteous before God, and James of how true faith is shown in deeds. Catholic and Protestant teaching on justification also place their emphases differently. Most views agree that saving faith bears the fruit of love, as Paul says: “faith working through love” (Galatians 5:6).
+雅各用两个人来证明。头一个是祖宗亚伯拉罕，他把儿子以撒献在坛上（21 节）。雅各说，信心是与他的行为并行，而且信心因着行为才得成全（22 节）。这就应验了创世记 15:6 的话：亚伯拉罕信神，这就算为他的义（23 节）。创世记 15 章在先，献以撒在 22 章。许多年前神算他为义的那个信，在献以撒的事上显出来是真的。第二个是喇合，她接待使者，又放他们从别的路上出去（25 节）。一个是以色列的祖宗，一个是迦南的妓女，雅各特意选了相距最远的两个人。两个人的信都使他们付了代价去行。第 24 节说人称义是因着行为，不是单因着信，这话和保罗的话是什么关系，本课的“难点”有说明。最后一个比方作结：身体没有灵魂是死的，信心没有行为也是死的（26 节）。<br>
+James proves the point with two people. The first is Abraham our father, who offered up Isaac his son on the altar (verse 21). James says faith worked with his works, and by works faith was perfected (verse 22). So the words of Genesis 15:6 were fulfilled: Abraham believed God, and it was accounted to him as righteousness (verse 23). Genesis 15 comes first, and the offering of Isaac is in chapter 22. The faith that God counted as righteousness many years before was shown to be real in the offering of Isaac. The second is Rahab, who received the messengers and sent them out another way (verse 25). One is the ancestor of Israel and the other a Canaanite prostitute; James deliberately chose two people as far apart as possible. In both, faith led them to act at a cost. Verse 24 says a person is justified by works and not by faith alone, and the hard spot in this lesson explains how this relates to Paul's words. A final comparison closes the chapter: as the body apart from the spirit is dead, even so faith apart from works is dead (verse 26).

@@ -3,8 +3,8 @@ title:
   zh: "读希伯来书 12 章：存心忍耐，仰望耶稣"
   en: "Reading Hebrews 12: running with perseverance, looking to Jesus"
 summary:
-  zh: "有这许多的见证人，如同云彩围着我们，就当放下各样的重担，存心忍耐，奔那摆在前头的路程，仰望为我们信心创始成终的耶稣。神管教我们，是因为他爱我们，是要我们在他的圣洁上有分。我们来到的不是西奈山，是锡安山，所以要感恩，用虔诚敬畏的心事奉神。"
-  en: "Surrounded by so great a cloud of witnesses, let us lay aside every weight and run with endurance the race set before us, looking to Jesus, the author and perfecter of faith. God disciplines us because he loves us, so that we may share his holiness. We have come to Mount Zion, not Sinai, so let us be thankful and serve God with reverence and awe."
+  zh: "有许多见证人围着我们，就当存心忍耐奔前头的路程，仰望耶稣。神管教我们如同待儿子。我们来到的是锡安山，当用敬畏的心事奉神。"
+  en: "With so many witnesses around us, we are to run with perseverance the race set before us, looking to Jesus. God disciplines us as sons. We have come to Mount Zion and are to serve God with reverence."
 unit: read-hebrews-james
 order: 6
 minutes: 7
@@ -36,71 +36,53 @@ study:
 hard:
   q: { zh: "第 5–11 节说神管教我们。是不是所有的苦难都是神在惩罚我？", en: "Verses 5–11 speak of God's discipline. Is all suffering God punishing me?" }
   a: { zh: "这里的“管教”原文是教育、训练的意思，目的是“使我们在他的圣洁上有分”（10 节），结出“平安的果子，就是义”（11 节）。作者在写给受逼迫的信徒，他们是因为信仰受苦。所以这段话教人在苦难中看见神的训练和爱，并没有说每一样苦难都是对某个罪的惩罚；约伯记和约翰福音 9:3 也反对这种简单的对应。苦难中的人需要安慰和陪伴，不需要别人替他找出“犯了什么罪”。", en: "The word for discipline means training or education, aimed at sharing God's holiness (verse 10) and yielding the peaceful fruit of righteousness (verse 11). The writer addresses persecuted believers suffering for their faith, apart from any sin of theirs. The passage teaches people to see God's training and love in hardship; it does not say every suffering punishes a particular sin, and Job and John 9:3 also oppose such a simple link. People who suffer need comfort and company, not someone searching out what sin they committed." }
-reflect:
-  - { zh: "有什么“重担”或“容易缠累”你的东西，正拖慢你跟随耶稣的脚步？", en: "What weight, or what easily entangling sin, is slowing you down as you follow Jesus?" }
-  - { zh: "当你觉得“疲倦灰心”的时候，可以怎样“思想”耶稣所忍受的？", en: "When you grow weary and faint, how can you “consider him” and what he endured?" }
 check:
-  - q: { zh: "作者说要仰望谁？", en: "To whom does the writer say to look?" }
+  - q: { zh: "奔跑的时候要仰望谁（2 节）？", en: "To whom are we to look while running (verse 2)?" }
     options:
-      - { zh: "为我们信心创始成终的耶稣", en: "Jesus, the author and perfecter of faith" }
-      - { zh: "摩西", en: "Moses" }
-      - { zh: "亚伯拉罕", en: "Abraham" }
+      - { zh: "为我们信心创始成终的耶稣", en: "Jesus, author and perfecter of faith" }
+      - { zh: "如同云彩围着的众见证人", en: "The cloud of witnesses around us" }
+      - { zh: "同在场上奔跑的其他的人", en: "The other runners on the course" }
     answer: 0
-    explain: { zh: "见希伯来书 12:2。", en: "See Hebrews 12:2." }
-  - q: { zh: "神管教我们是为了什么？", en: "For what purpose does God discipline us?" }
+    explain: { zh: "存心忍耐，奔那摆在前头的路程，仰望为我们信心创始成终的耶稣。他忍受了十字架的苦难。", en: "Run with perseverance the race set before us, looking to Jesus, the author and perfecter of faith, who endured the cross." }
+  - q: { zh: "作者说神的管教表明什么（7–8 节）？", en: "What does the author say God's discipline shows (verses 7–8)?" }
     options:
-      - { zh: "使我们在他的圣洁上有分", en: "That we may share in his holiness" }
-      - { zh: "显出他的怒气", en: "To show his anger" }
-      - { zh: "让我们离开他", en: "To drive us away" }
+      - { zh: "神待我们如同待儿子", en: "God is treating us as sons" }
+      - { zh: "神已经丢弃了我们", en: "God has abandoned us" }
+      - { zh: "神不留意我们的事", en: "God is not attending to us" }
     answer: 0
-    explain: { zh: "见希伯来书 12:10。", en: "See Hebrews 12:10." }
-  - q: { zh: "作者说我们来到的是哪座山？", en: "To which mountain does the writer say we have come?" }
+    explain: { zh: "你们所忍受的，是神管教你们，待你们如同待儿子。管教原是众子所共受的。", en: "What you endure is God's discipline, dealing with you as with sons. Discipline is shared by all his children." }
+  - q: { zh: "管教后来为经练过的人结出什么（11 节）？", en: "What does discipline later yield for those trained by it (verse 11)?" }
     options:
-      - { zh: "锡安山，永生神的城", en: "Mount Zion, the city of the living God" }
-      - { zh: "西奈山", en: "Mount Sinai" }
-      - { zh: "橄榄山", en: "The Mount of Olives" }
+      - { zh: "平安的果子，就是义", en: "The peaceful fruit of righteousness" }
+      - { zh: "愁苦，一直到末了", en: "Grief to the very end" }
+      - { zh: "毒根，扰乱众人", en: "A bitter root that troubles all" }
     answer: 0
-    explain: { zh: "见希伯来书 12:22。", en: "See Hebrews 12:22." }
+    explain: { zh: "凡管教的事，当时不觉得快乐，反觉得愁苦，后来却为那经练过的人结出平安的果子，就是义。", en: "All discipline seems grievous for the present, and afterward it yields the peaceful fruit of righteousness to those trained by it." }
+  - q: { zh: "作者说读者来到的是哪一座山（22 节）？", en: "To which mountain does the author say the readers have come (verse 22)?" }
+    options:
+      - { zh: "锡安山，天上的耶路撒冷", en: "Mount Zion, the heavenly Jerusalem" }
+      - { zh: "那有火焰密云、能摸的山", en: "The mountain of fire and cloud that can be touched" }
+      - { zh: "挪亚的方舟所停的那座山", en: "The mountain where Noah's ark rested" }
+    answer: 0
+    explain: { zh: "你们原不是来到那能摸的山，乃是来到锡安山，永生神的城邑，就是天上的耶路撒冷。", en: "You have not come to a mountain that might be touched; you have come to Mount Zion, the city of the living God, the heavenly Jerusalem." }
 ---
 
-## 如同云彩的见证人 | A cloud of witnesses
+## 仰望耶稣（1–3 节） | Looking to Jesus (verses 1–3)
 
-希伯来书 11 章列出了亚伯、挪亚、亚伯拉罕、摩西等许多凭信心生活的人。12 章一开始说：“我们既有这许多的见证人，如同云彩围着我们，就当放下各样的重担，脱去容易缠累我们的罪，存心忍耐，奔那摆在我们前头的路程”（来 12:1）。<br>
-Hebrews 11 lists Abel, Noah, Abraham, Moses, and many others who lived by faith. Chapter 12 opens, “Therefore let’s also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let’s run with perseverance the race that is set before us” (Hebrews 12:1).
+“所以”把上一章的名单变成了一幅图画。那许多见证人如同云彩围着我们，我们是在场上奔跑的人（1 节）。跑的人要做两件事。一是放下各样的重担，脱去容易缠累的罪。重担和罪分开说，有些东西算不上罪，却拖慢脚步。二是存心忍耐。这是长跑，要的是耐力。跑的时候眼睛看哪里呢？仰望为我们信心创始成终的耶稣（2 节）。上一章的人物是见证人，耶稣是创始成终的那一位。他因那摆在前面的喜乐，就轻看羞辱，忍受了十字架的苦难，便坐在神宝座的右边。读者要思想这位忍受罪人顶撞的，免得疲倦灰心（3 节）。<br>
+“Therefore” turns the list of the last chapter into a picture. That great cloud of witnesses surrounds us, and we are runners on the course (verse 1). A runner must do two things. One is to lay aside every weight and the sin which so easily entangles. Weight and sin are named separately; some things do not amount to sin and still slow the pace. The other is to run with perseverance. This is a long race, and what it takes is endurance. Where do the eyes look during the run? To Jesus, the author and perfecter of faith (verse 2). The people of the last chapter are witnesses, and Jesus is the one who begins and completes. For the joy that was set before him he endured the cross, despising its shame, and has sat down at the right hand of the throne of God. The readers are to consider him who endured such contradiction of sinners, so that they do not grow weary and faint (verse 3).
 
-作者把信仰生活比作一场长跑。跑长路的人要放下多余的重担，也要脱去会把脚缠住的东西。这场赛跑需要的是“忍耐”。<br>
-The writer pictures the life of faith as a long-distance race. A runner must lay aside extra weight and anything that tangles the feet. What this race calls for is perseverance.
+## 父的管教（4–13 节） | The Father's discipline (verses 4–13)
 
-## 仰望耶稣 | Looking to Jesus
+读者在受苦，作者给他们一个看待苦难的方法。他先提醒他们，与罪恶相争还没有到流血的地步（4 节）。然后引箴言 3:11–12：我儿，你不可轻看主的管教，因为主所爱的，他必管教（5–6 节）。他们所忍受的，是神待他们如同待儿子（7 节）。管教证明有父子的关系，没有管教的反倒不是儿子（8 节）。作者拿地上的父亲作比：生身的父随己意管教我们，我们尚且敬重他，万灵的父管教我们，是要我们得益处，使我们在他的圣洁上有分（9–10 节）。他不讳言管教的滋味：当时不觉得快乐，反觉得愁苦，后来却为那经练过的人结出平安的果子，就是义（11 节）。所以要把下垂的手、发酸的腿挺起来（12 节）。是否一切苦难都是神的管教，本课的“难点”有说明。<br>
+The readers are suffering, and the author gives them a way to regard it. He first reminds them that in striving against sin they have not yet resisted to blood (verse 4). Then he cites Proverbs 3:11–12: my son, do not take lightly the chastening of the Lord, for whom the Lord loves he disciplines (verses 5–6). What they endure is God dealing with them as with sons (verse 7). Discipline is evidence of the relationship of father and child, and those without it are the ones who are not sons (verse 8). The author compares earthly fathers: our human fathers disciplined us as seemed good to them and we respected them, and the Father of spirits disciplines us for our profit, that we may be partakers of his holiness (verses 9–10). He does not hide how discipline feels: for the present it seems grievous and no cause for joy, and afterward it yields the peaceful fruit of righteousness to those who have been trained by it (verse 11). Therefore lift up the hands that hang down and the feeble knees (verse 12). The hard spot in this lesson explains whether all suffering is God's discipline.
 
-奔跑的时候要“仰望为我们信心创始成终的耶稣。他因那摆在前面的喜乐，就轻看羞辱，忍受了十字架的苦难，便坐在神宝座的右边”（来 12:2）。耶稣自己就是跑完全程的那一位。<br>
-As we run we are “looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God” (Hebrews 12:2). Jesus himself is the one who ran the whole course.
+## 不可失了神的恩（14–17 节） | Do not fall short of grace (verses 14–17)
 
-“那忍受罪人这样顶撞的，你们要思想，免得疲倦灰心”（来 12:3）。觉得累的时候，想一想耶稣所忍受的，可以重新得力。<br>
-“For consider him who has endured such contradiction of sinners against himself, that you don’t grow weary, fainting in your souls” (Hebrews 12:3). When we are tired, considering what Jesus endured can renew our strength.
+接着是对全体的劝勉：追求与众人和睦，并要追求圣洁，非圣洁没有人能见主（14 节）。又要彼此看顾，恐怕有人失了神的恩，恐怕有毒根生出来扰乱众人（15 节）。作者举以扫为戒。他因一点食物把自己长子的名分卖了，后来想要承受祝福，虽然号哭切求，却得不着门路（16–17 节）。这是创世记 25 章和 27 章的事。以扫为了眼前的东西放弃了长远的产业。读者面对的试探相近：为了眼前免受逼迫，放弃所承认的指望。<br>
+An exhortation to the whole community follows: follow after peace with all people and the sanctification without which no one will see the Lord (verse 14). They are also to watch over one another, lest anyone fall short of the grace of God, and lest any root of bitterness spring up and trouble them (verse 15). The author holds up Esau as a warning. He sold his birthright for one meal, and afterward when he desired to inherit the blessing he found no place for a change of mind, though he sought it with tears (verses 16–17). These are the events of Genesis 25 and 27. Esau gave up a lasting inheritance for something at hand. The readers face a similar temptation: to give up the hope they confess in order to escape persecution now.
 
-## 父亲的管教 | A father's discipline
+## 两座山（18–29 节） | Two mountains (verses 18–29)
 
-作者接着引用箴言：“我儿，你不可轻看主的管教，被他责备的时候也不可灰心；因为主所爱的，他必管教”（来 12:5-6；参箴 3:11-12）。他说，信徒经历的艰难，神可以用来训练他们，“是要我们得益处，使我们在他的圣洁上有分”（来 12:10）。“后来却为那经练过的人结出平安的果子，就是义”（来 12:11）。<br>
-The writer then quotes Proverbs: “My son, don’t take lightly the chastening of the Lord, nor faint when you are reproved by him; for whom the Lord loves, he disciplines” (Hebrews 12:5-6; compare Proverbs 3:11-12). He says God can use the hardships believers face to train them, “for our profit, that we may be partakers of his holiness” (Hebrews 12:10). Later, he says, discipline “yields the peaceful fruit of righteousness to those who have been trained by it” (Hebrews 12:11).
-
-读这段经文的时候要小心两件事。第一，它没有说每一次受苦都是神在惩罚某个罪；约伯记和耶稣对生来瞎眼之人的话（约 9:3），都提醒我们不要这样下判断。第二，这里讲的是神的管教，绝不能拿来为任何人的暴力或虐待辩护。如果你正在受到伤害，请寻求可信任的人和当地相关机构的帮助。<br>
-Two cautions are needed in reading this passage. First, it does not say that every suffering is God punishing a particular sin; the book of Job and Jesus' words about the man born blind (John 9:3) warn us against such judgments. Second, it speaks of God's discipline and can never be used to justify anyone's violence or abuse. If you are being harmed, please seek help from people you trust and from the relevant local services.
-
-## 修直道路，彼此照顾 | Straight paths and care for one another
-
-“所以，你们要把下垂的手、发酸的腿挺起来；也要为自己的脚，把道路修直了”（来 12:12-13）。作者也提醒信徒要“追求与众人和睦”，并且“谨慎，恐怕有人失了神的恩”（来 12:14-15）。这场赛跑是大家一起跑的。<br>
-“Therefore lift up the hands that hang down and the feeble knees, and make straight paths for your feet” (Hebrews 12:12-13). The writer also urges believers, “Follow after peace with all men,” and to keep “looking carefully lest there be any man who falls short of the grace of God” (Hebrews 12:14-15). This race is run together.
-
-## 来到锡安山 | Come to Mount Zion
-
-作者把西奈山的可怕和锡安山的喜乐相比：“你们乃是来到锡安山，永生神的城邑，就是天上的耶路撒冷。那里有千万的天使……并新约的中保耶稣，以及所洒的血；这血所说的比亚伯的血所说的更美”（来 12:22-24）。亚伯的血向神呼喊伸冤，耶稣的血带来赦免与和好。<br>
-The writer contrasts the terror of Sinai with the joy of Zion: “But you have come to Mount Zion, and to the city of the living God, the heavenly Jerusalem, and to innumerable multitudes of angels ... to Jesus, the mediator of a new covenant, and to the blood of sprinkling that speaks better than that of Abel” (Hebrews 12:22-24). Abel's blood cried out to God for justice; the blood of Jesus brings forgiveness and peace.
-
-## 不能震动的国 | A kingdom that cannot be shaken
-
-“所以我们既得了不能震动的国，就当感恩，照神所喜悦的，用虔诚、敬畏的心事奉神。因为我们的神乃是烈火”（来 12:28-29）。世上的许多东西都会被震动，神的国却站立得住。<br>
-“Therefore, receiving a Kingdom that can’t be shaken, let’s have grace, through which we serve God acceptably, with reverence and awe, for our God is a consuming fire” (Hebrews 12:28-29). Much in this world will be shaken, yet God's kingdom will stand.
-
-“读希伯来书 11 章：信就是所望之事的实底”一课读前一章，“逐卷导读：希伯来书”一课介绍整卷书，“受苦的时候”一课讲怎样面对苦难。<br>
-The lesson on Hebrews 11 reads the previous chapter, the book guide to Hebrews introduces the whole letter, and the lesson on suffering discusses how to face hardship.
+最后作者用两座山把全书的对比总括起来。头一座是西奈山，他没有提名，只描写它：能摸的山，有火焰、密云、黑暗、暴风、角声（18–19 节）。百姓求不要再向他们说话，连摩西也恐惧战兢（19–21 节）。第二座是锡安山。读者已经来到永生神的城邑，天上的耶路撒冷。那里有千万的天使，有名录在天上的总会，有审判众人的神，有被成全之义人的灵魂，有新约的中保耶稣和他所洒的血（22–24 节）。亚伯的血从地里呼求伸冤，耶稣的血说的是赦免，所以更美。来到这样的地方，责任更重。不可弃绝那向你们说话的（25 节）。全书从神说话开始，到这里仍是劝人听。作者引哈该书 2:6，说神还要再震动天地一次，受造之物都要挪去，使那不被震动的常存（26–27 节）。我们既得了不能震动的国，就当感恩，用虔诚敬畏的心事奉神，因为我们的神乃是烈火（28–29 节）。<br>
+Finally the author sums up the contrasts of the whole book with two mountains. The first is Sinai, which he does not name and only describes: a mountain that might be touched, with burning fire, blackness, darkness, storm and the sound of a trumpet (verses 18–19). The people begged that no more be spoken to them, and even Moses was terrified and trembling (verses 19–21). The second is Mount Zion. The readers have come to the city of the living God, the heavenly Jerusalem. There are innumerable multitudes of angels, the assembly of the firstborn enrolled in heaven, God the Judge of all, the spirits of just men made perfect, and Jesus the mediator of a new covenant with the blood of sprinkling (verses 22–24). Abel's blood cried from the ground for justice, and the blood of Jesus speaks forgiveness, which is why it speaks better. Coming to such a place brings heavier responsibility. See that you do not refuse him who speaks (verse 25). The book began with God speaking, and here it is still urging people to listen. The author cites Haggai 2:6, saying God will shake earth and heaven once more, and created things will be removed so that what is not shaken may remain (verses 26–27). Receiving a Kingdom that cannot be shaken, let us have grace and serve God acceptably with reverence and awe, for our God is a consuming fire (verses 28–29).

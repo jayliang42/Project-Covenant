@@ -3,8 +3,8 @@ title:
   zh: "读希伯来书 9 章：只一次进入圣所，成了永远赎罪的事"
   en: "Reading Hebrews 9: once for all into the Holy Place, obtaining eternal redemption"
 summary:
-  zh: "作者描写旧帐幕的摆设和大祭司一年一次进至圣所的事，然后说基督用自己的血只一次进入天上的圣所。全章用“一次”贯穿：人一次死，基督一次被献，将来第二次显现。"
-  en: "The writer describes the furnishings of the old tabernacle and the high priest's yearly entry into the Most Holy Place, then shows Christ entering the heavenly sanctuary once with his own blood. “Once” runs through the chapter: people die once, Christ was offered once, and he will appear a second time."
+  zh: "旧帐幕里大祭司一年一次带着血进至圣所。基督用自己的血只一次进入天上的圣所，成了永远赎罪的事，将来要第二次显现。"
+  en: "In the old tabernacle the high priest entered the Most Holy Place once a year with blood. Christ entered the heavenly sanctuary once for all with his own blood, obtained eternal redemption, and will appear a second time."
 unit: read-hebrews-james
 order: 3.8
 minutes: 8
@@ -36,63 +36,53 @@ study:
 hard:
   q: { zh: "“若不流血，罪就不得赦免了。”神为什么需要血才能赦罪？难道神不能直接饶恕吗？", en: "“Apart from shedding of blood there is no remission.” Why does God require blood to forgive? Could he forgive without it?" }
   a: { zh: "这是一个很古老的问题，基督教神学有几种说明。有人强调罪带来死（罗 6:23），血代表生命（利 17:11），赦罪需要有一个生命代替罪人承担死的后果。有人强调神是公义的，赦罪不能等于说罪无所谓，十字架显明神既公义又称人为义（罗 3:26）。也有人强调基督的死是神亲自承担罪的代价，因为在这里献祭的不是人，是神的儿子自己（14 节）。这些说明可以互相补充。各传统都同意：赦罪对人是白白的，对神却付了代价。", en: "This is an ancient question, and Christian theology offers several explanations. Some stress that sin brings death (Romans 6:23) and blood stands for life (Leviticus 17:11), so forgiveness requires a life to bear death's consequence in the sinner's place. Some stress that God is just, so forgiveness cannot mean that sin does not matter; the cross shows God as both just and the justifier (Romans 3:26). Others stress that in Christ's death God himself bears the cost, since the one who offers is the Son himself (verse 14). The explanations complement one another. All the traditions agree that forgiveness is free to us and was costly to God." }
-reflect:
-  - { zh: "旧约的祭司一年又一年地献祭，罪的记念总是回来。你有没有过这样“一再回来”的愧疚？", en: "Year after year the old priests offered sacrifice and the memory of sin kept returning. Have you known guilt that keeps coming back?" }
-  - { zh: "第 28 节说基督要向“那等候他的人”第二次显现。“等候”在你的生活里是什么样子？", en: "Verse 28 says Christ will appear a second time to those eagerly waiting. What does waiting look like in your life?" }
 check:
-  - q: { zh: "旧约时代，谁可以进入至圣所？多久一次？", en: "Under the old covenant, who could enter the Most Holy Place, and how often?" }
+  - q: { zh: "旧帐幕里，谁可以进第二层，多久一次（7 节）？", en: "In the old tabernacle, who could enter the second part, and how often (verse 7)?" }
     options:
-      - { zh: "大祭司一个人，一年一次", en: "The high priest alone, once a year" }
-      - { zh: "所有的祭司，每天", en: "All the priests, daily" }
-      - { zh: "任何以色列人，每个安息日", en: "Any Israelite, every Sabbath" }
+      - { zh: "惟有大祭司，一年一次", en: "The high priest alone, once a year" }
+      - { zh: "众祭司，每日都可以进", en: "All the priests, every day" }
+      - { zh: "众百姓，每逢节期进去", en: "All the people, at each feast" }
     answer: 0
-    explain: { zh: "见希伯来书 9:7。", en: "See Hebrews 9:7." }
-  - q: { zh: "基督带着什么进入圣所？", en: "With what did Christ enter the Holy Place?" }
+    explain: { zh: "第二层帐幕惟有大祭司一年一次独自进去，没有不带着血为自己和百姓的过错献上。", en: "Into the second part the high priest alone went once in the year, not without blood, offered for himself and for the errors of the people." }
+  - q: { zh: "旧的礼物和祭物有什么做不到（9 节）？", en: "What could the old gifts and sacrifices not do (verse 9)?" }
     options:
-      - { zh: "自己的血", en: "His own blood" }
-      - { zh: "山羊和牛犊的血", en: "The blood of goats and calves" }
-      - { zh: "金香炉", en: "A golden censer" }
+      - { zh: "就着良心叫礼拜的人完全", en: "Make the worshiper perfect in conscience" }
+      - { zh: "按着条例叫人的身体洁净", en: "Make the body clean by regulation" }
+      - { zh: "叫大祭司每年进入至圣所", en: "Bring the high priest in each year" }
     answer: 0
-    explain: { zh: "见希伯来书 9:12。", en: "See Hebrews 9:12." }
-  - q: { zh: "按第 27–28 节，人一次死，死后有审判；基督一次被献，将来要怎样？", en: "According to verses 27–28, people die once and then face judgment; Christ was offered once, and what will he do?" }
+    explain: { zh: "所献的礼物和祭物，就着良心说，都不能叫礼拜的人得以完全。它们不过是属肉体的条例。", en: "The gifts and sacrifices offered could not, concerning the conscience, make the worshiper perfect. They were only fleshly ordinances." }
+  - q: { zh: "基督用什么进入圣所，进了几次（12 节）？", en: "With what did Christ enter the Holy Place, and how many times (verse 12)?" }
     options:
-      - { zh: "第二次显现，为拯救等候他的人", en: "Appear a second time for the salvation of those waiting for him" }
-      - { zh: "再一次被献为祭", en: "Be offered again" }
-      - { zh: "不再与人有关系", en: "Have no further dealings with people" }
+      - { zh: "用自己的血，只一次", en: "His own blood, once for all" }
+      - { zh: "用牛羊的血，每年去", en: "Blood of animals, every year" }
+      - { zh: "不用血，进了许多次", en: "No blood, many times" }
     answer: 0
-    explain: { zh: "见希伯来书 9:28。", en: "See Hebrews 9:28." }
+    explain: { zh: "他不用山羊和牛犊的血，乃用自己的血，只一次进入圣所，成了永远赎罪的事。", en: "Through his own blood, and no longer that of goats and calves, he entered once for all into the Holy Place, having obtained eternal redemption." }
+  - q: { zh: "基督第二次显现是为了什么（28 节）？", en: "For what will Christ appear a second time (verse 28)?" }
+    options:
+      - { zh: "拯救那等候他的人", en: "To save those who wait for him" }
+      - { zh: "再一次把自己献上", en: "To offer himself again" }
+      - { zh: "重新建造地上帐幕", en: "To rebuild the earthly tabernacle" }
+    answer: 0
+    explain: { zh: "基督既然一次被献，担当了多人的罪，将来要向那等候他的人第二次显现，是为拯救他们。", en: "Christ, having been offered once to bear the sins of many, will appear a second time to those who are eagerly waiting for him, for salvation." }
 ---
 
-## 旧帐幕的摆设 | The old tabernacle
+## 旧帐幕和它的限度（1–10 节） | The old tabernacle and its limits (verses 1–10)
 
-“原来前约有礼拜的条例和属世界的圣幕”（来 9:1）。作者按出埃及记的描写，带读者走进帐幕。头一层叫圣所，“里面有灯台、桌子，和陈设饼”（来 9:2）。第二道幔子后面是至圣所，里面有约柜，“柜里有盛吗哪的金罐和亚伦发过芽的杖，并两块约版”（来 9:4），上面有基路伯罩着施恩座。作者说：“这几件我现在不能一一细说”（来 9:5）。他要讲的是进去的方式。<br>
-“Now indeed even the first covenant had ordinances of divine service and an earthly sanctuary” (Hebrews 9:1). Following Exodus, the writer walks the reader through the tabernacle. The first room, the Holy Place, held “the lamp stand, the table, and the show bread” (Hebrews 9:2). Behind the second veil was the Most Holy Place, with the ark containing “a golden pot holding the manna, Aaron’s rod that budded, and the tablets of the covenant” (Hebrews 9:4), and cherubim above overshadowing the mercy seat. The writer says, “of which things we can’t speak now in detail” (Hebrews 9:5). His concern is how one enters.
+上一章说地上的帐幕是影像。这一章先把这影像描写一遍。帐幕有两层。头一层叫圣所，里面有灯台、桌子和陈设饼（2 节）。第二幔子后是至圣所，有包金的约柜，柜上面有基路伯的影罩着施恩座（3–5 节）。作者说这几件不能一一细说，他要讲的是人怎样进去。众祭司常进头一层（6 节）。第二层惟有大祭司一年一次独自进去，没有不带着血的，为自己和百姓的过错献上（7 节）。这是利未记 16 章赎罪日的条例。作者从这安排里读出圣灵的意思：进入至圣所的路还未显明（8 节）。有幔子，有次数的限制，有人的限制，都说明路还没有打开。并且所献的礼物和祭物，就着良心说，都不能叫礼拜的人得以完全（9 节）。这些条例管得到身体，够不到良心，是命定到振兴的时候为止的（10 节）。<br>
+The last chapter said the earthly tabernacle was a shadow. This chapter first describes that shadow. The tabernacle had two parts. The first was called the Holy Place, and in it were the lamp stand, the table and the show bread (verse 2). Behind the second veil was the Holy of Holies, with the ark of the covenant overlaid with gold, and above it cherubim of glory overshadowing the mercy seat (verses 3–5). The author says he cannot speak of these things in detail; his subject is how people entered. The priests went continually into the first part (verse 6). Into the second the high priest alone went once in the year, not without blood, which he offered for himself and for the errors of the people (verse 7). This is the ordinance of the Day of Atonement in Leviticus 16. From this arrangement the author reads the Holy Spirit's meaning: the way into the Holy Place was not yet revealed (verse 8). The veil, the limit on times and the limit on persons all show that the way was not yet open. And the gifts and sacrifices offered were incapable, concerning the conscience, of making the worshiper perfect (verse 9). These ordinances reach the body and cannot reach the conscience, and were imposed until a time of reformation (verse 10).
 
-## 路还未显明 | The way not yet open
+## 只一次进入圣所（11–14 节） | Once for all into the Holy Place (verses 11–14)
 
-普通祭司天天进头一层。至于第二层，“惟有大祭司一年一次独自进去，没有不带着血”（来 9:7）。作者说，这个安排本身就是信息：“圣灵用此指明，头一层帐幕仍存的时候，进入至圣所的路还未显明”（来 9:8）。神的同在有一道幔子隔着。<br>
-Ordinary priests entered the first room daily. Into the second “the high priest alone, once in the year, not without blood” (Hebrews 9:7). The writer says the arrangement itself carries a message: “The Holy Spirit is indicating this, that the way into the Holy Place wasn’t yet revealed while the first tabernacle was still standing” (Hebrews 9:8). A veil separated people from God's presence.
+“但现在基督已经来到”，对比从这里开始（11 节）。有三样不同。帐幕不同：他经过那更大更全备的帐幕，不是人手所造的。血不同：不用山羊和牛犊的血，用的是自己的血。次数不同：只一次进入圣所，成了永远赎罪的事（12 节）。大祭司每年要再进去，可见上一年的事没有做完。基督进去一次，事就成了，并且是永远的。第 13 到 14 节用“何况”来论证。牲畜的血尚且能叫人身体洁净，何况基督借着永远的灵，将自己无瑕无疵献给神，他的血岂不更能洗净人的良心，除去死行，使人事奉那永生神吗？旧的祭够不到的良心，基督的血够得到。洗净了是为着事奉。<br>
+“But Christ having come”: the contrast begins here (verse 11). Three things differ. The tabernacle differs: he passed through the greater and more perfect tabernacle, not made with hands. The blood differs: his own blood, and no longer that of goats and calves. The number of times differs: he entered once for all into the Holy Place, having obtained eternal redemption (verse 12). The high priest had to go in again each year, which shows that the previous year's work was unfinished. Christ entered once and the work was done, and done forever. Verses 13 and 14 argue with “how much more.” If the blood of animals makes the flesh clean, how much more will the blood of Christ, who through the eternal Spirit offered himself without defect to God, cleanse the conscience from dead works to serve the living God? The conscience, which the old sacrifices could not reach, is reached by the blood of Christ. The cleansing is for the sake of service.
 
-那些祭物“就着良心说，都不能叫礼拜的人得以完全”（来 9:9）。它们能使身体在礼仪上洁净，却够不到良心。它们是“命定到振兴的时候为止”的（来 9:10）。<br>
-Those sacrifices were “incapable, concerning the conscience, of making the worshiper perfect” (Hebrews 9:9). They could make the body ritually clean and could not reach the conscience. They were “imposed until a time of reformation” (Hebrews 9:10).
+## 新约的中保，立约的血（15–22 节） | Mediator of a new covenant; the blood of the covenant (verses 15–22)
 
-## 用自己的血 | Through his own blood
+因此基督作了新约的中保。他受死，赎了人在前约之时所犯的罪过，叫蒙召的人得着永远的产业（15 节）。他的死向前有效，也向后有效，旧约时代的人得赦免，凭的也是这一次的死。作者用“遗命”作比方，原文里“约”和“遗命”是同一个字：遗命要等留遗命的人死了才有效力（16–17 节）。前约也是用血立的。出埃及记 24 章记着摩西把血洒在百姓身上，说这血是立约的凭据（19–20 节）。作者总结说，按着律法，凡物差不多都是用血洁净的，若不流血，罪就不得赦免了（22 节）。神为什么要用血赦罪，本课的“难点”有讨论。<br>
+For this reason Christ is the mediator of a new covenant. His death took place for the redemption of the transgressions that were under the first covenant, so that those who have been called may receive the promise of the eternal inheritance (verse 15). His death is effective backward as well as forward, and people in Old Testament times were forgiven on the basis of this one death also. The author uses the comparison of a will; in the original, “covenant” and “will” are the same word: a will is in force only when the one who made it has died (verses 16–17). The first covenant too was dedicated with blood. Exodus 24 records Moses sprinkling the blood on the people and saying that this is the blood of the covenant (verses 19–20). The author sums up: according to the law nearly everything is cleansed with blood, and apart from shedding of blood there is no remission (verse 22). The hard spot in this lesson discusses why God forgives by means of blood.
 
-“但现在基督已经来到”（来 9:11）。他经过的帐幕“不是人手所造”，带的血“不用山羊和牛犊的血，乃用自己的血”，进去的次数是“只一次”，成就的是“永远赎罪的事”（来 9:11-12）。每一处都和旧的大祭司对照。<br>
-“But Christ having come” (Hebrews 9:11). The tabernacle he passed through was “not made with hands,” the blood he brought was “not … the blood of goats and calves, but … his own blood,” he entered “once for all,” and what he obtained was “eternal redemption” (Hebrews 9:11-12). Each phrase answers to the old high priest.
+## 一次显现，第二次显现（23–28 节） | One appearing and a second (verses 23–28)
 
-“何况基督借着永远的灵，将自己无瑕无疵献给神，他的血岂不更能洗净你们的心，除去你们的死行，使你们事奉那永生神吗？”（来 9:14）。旧的祭物洗身体，基督的血洗良心。“死行”可以理解为不能带来生命的行为，包括想用宗教的努力赚取神的接纳。良心被洗净，人就能自由地事奉神。<br>
-“How much more will the blood of Christ, who through the eternal Spirit offered himself without defect to God, cleanse your conscience from dead works to serve the living God?” (Hebrews 9:14). The old sacrifices washed the body; Christ's blood washes the conscience. “Dead works” can be understood as deeds that cannot bring life, including religious effort meant to earn God's acceptance. With a cleansed conscience a person is free to serve God.
-
-## 约和遗命 | Covenant and testament
-
-作者用了一个双关：希腊文的“约”也可以指“遗命”。“凡有遗命必须等到留遗命的人死了”（来 9:16）。旧约的设立也有死：摩西把血洒在书上和百姓身上，说：“这血就是神与你们立约的凭据”（来 9:20，出 24:8）。“若不流血，罪就不得赦免了”（来 9:22）。<br>
-The writer plays on a double meaning: the Greek word for “covenant” can also mean a will. “For where a last will and testament is, there must of necessity be the death of him who made it” (Hebrews 9:16). The first covenant too was inaugurated with death: Moses sprinkled blood on the book and the people, saying, “This is the blood of the covenant which God has commanded you” (Hebrews 9:20, from Exodus 24:8). “Apart from shedding of blood there is no remission” (Hebrews 9:22).
-
-## 一次 | Once
-
-基督“乃是进了天堂，如今为我们显在神面前”（来 9:24）。他不必年年献上自己，“如今在这末世显现一次，把自己献为祭，好除掉罪”（来 9:26）。<br>
-Christ entered “into heaven itself, now to appear in the presence of God for us” (Hebrews 9:24). He need not offer himself year after year; “now once at the end of the ages, he has been revealed to put away sin by the sacrifice of himself” (Hebrews 9:26).
-
-全章用一个对照结束：“按着定命，人人都有一死，死后且有审判。像这样，基督既然一次被献，担当了多人的罪，将来要向那等候他的人第二次显现，并与罪无关，乃是为拯救他们”（来 9:27-28）。第一次他来是为了担当罪，第二次来是为了完成拯救。“读希伯来书 10 章：一次献祭，又新又活的路”一课接着读。<br>
-The chapter ends with a parallel: “it is appointed for men to die once, and after this, judgment, so Christ also, having been offered once to bear the sins of many, will appear a second time, without sin, to those who are eagerly waiting for him for salvation” (Hebrews 9:27-28). He came the first time to bear sin, and will come the second time to complete salvation. The lesson on Hebrews 10 reads on.
+最后一段把基督的工作放在三个“显”字上。他如今为我们显在神面前，他进的是天堂本身，那人手所造的圣所不过是影像（24 节）。他在这末世显现一次，把自己献为祭，好除掉罪（26 节）。作者强调他不是多次献上，若是那样，他从创世以来就必多次受苦了。将来他要向那等候他的人第二次显现，与罪无关，是为拯救他们（28 节）。作者用人的经历作比：按着定命，人人都有一死，死后且有审判（27 节）。人只死一次，基督也只被献一次，担当了多人的罪。赎罪日那天，百姓在外面等大祭司从至圣所出来。信徒现在也是这样等候。<br>
+The last section sets Christ's work under three appearings. He now appears in the presence of God for us; he entered heaven itself, and the holy place made with hands was only a representation (verse 24). He has been revealed once at the end of the ages to put away sin by the sacrifice of himself (verse 26). The author stresses that he does not offer himself often, for then he must have suffered often since the foundation of the world. He will appear a second time, without sin, to those who are eagerly waiting for him for salvation (verse 28). The author draws on human experience: it is appointed for men to die once, and after this, judgment (verse 27). A person dies once, and Christ was offered once to bear the sins of many. On the Day of Atonement the people waited outside for the high priest to come out of the Most Holy Place. Believers now wait in the same way.

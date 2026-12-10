@@ -3,8 +3,8 @@ title:
   zh: "读雅各书 5 章：忍耐等候主来，出于信心的祈祷"
   en: "Reading James 5: patient waiting for the Lord, and the prayer of faith"
 summary:
-  zh: "雅各严厉责备欺压工人的富人，劝受苦的信徒忍耐，等候主来，像农夫等候地里的出产。他说要以约伯为榜样；不可起誓；有病的要请教会的长老来为他祷告；义人祈祷所发的力量是大有功效的。"
-  en: "James sternly rebukes the rich who defraud their workers, and urges suffering believers to be patient until the Lord comes, like a farmer waiting for the harvest. He points to Job's endurance, forbids oaths, tells the sick to call the elders to pray, and says the prayer of a righteous person has great power."
+  zh: "雅各责备亏欠工人工钱的富足人，劝弟兄们忍耐等候主来，像农夫等候出产，以众先知和约伯为榜样。受苦的要祷告，有病的请长老来，彼此认罪代求。"
+  en: "James rebukes the rich who hold back their workers' wages, and urges the brothers to wait patiently for the Lord's coming like a farmer waiting for the crop, taking the prophets and Job as examples. The suffering are to pray, the sick to call the elders, and all to confess and pray for one another."
 unit: read-hebrews-james
 order: 12
 minutes: 7
@@ -36,54 +36,56 @@ study:
 hard:
   q: { zh: "14–15 节说请长老抹油祷告，“出于信心的祈祷要救那病人”。如果病人没有好，是信心不够吗？", en: "Verses 14–15 say elders should anoint and pray, and “the prayer of faith will heal him who is sick.” If the person is not healed, was faith lacking?" }
   a: { zh: "各传统对这段话的做法不同：天主教的病人傅油圣事、许多教会的长老为病人祷告，都以它为根据。圣经没有说每一次祷告后病都会好：保罗留下特罗非摩病了（提后 4:20），保罗自己身上的刺也没有挪去（林后 12:7-9）。“救”在原文也可以指神的拯救和扶起。把没有得医治归咎于病人的信心，会给受苦的人加上重担；雅各没有这个意思。祷告和就医并不冲突。", en: "Traditions practise this differently: the Catholic sacrament of anointing of the sick and elders' prayer for the sick in many churches both draw on it. Scripture does not say every prayer brings recovery: Paul left Trophimus sick (2 Timothy 4:20), and his own thorn was not removed (2 Corinthians 12:7-9). “Save” can also mean God's rescue and raising up. Blaming the sick person's faith when healing does not come lays a heavy burden on those who suffer, and is no part of James's meaning. Prayer and medical care do not conflict." }
-reflect:
-  - { zh: "你现在在等候什么？农夫等候雨水的样子，对你有什么提醒？", en: "What are you waiting for now? What does the picture of a farmer waiting for rain suggest to you?" }
-  - { zh: "“要彼此认罪，互相代求。”你有没有一位可以这样彼此代祷的信徒朋友？", en: "“Confess your offenses to one another, and pray for one another.” Do you have a believing friend with whom you can do this?" }
 check:
-  - q: { zh: "雅各劝信徒像谁那样忍耐等候？", en: "Like whom does James urge believers to wait patiently?" }
+  - q: { zh: "雅各责备富足人对工人做了什么（4 节）？", en: "What does James rebuke the rich for doing to their workers (verse 4)?" }
     options:
-      - { zh: "等候地里宝贵出产的农夫", en: "A farmer waiting for the precious fruit of the earth" }
-      - { zh: "等候命令的士兵", en: "A soldier awaiting orders" }
-      - { zh: "等候船的商人", en: "A merchant waiting for a ship" }
+      - { zh: "亏欠他们的工钱", en: "Keeping back their wages" }
+      - { zh: "给的工钱太多了", en: "Paying them too much" }
+      - { zh: "不许他们守节期", en: "Forbidding them the feasts" }
     answer: 0
-    explain: { zh: "见雅各书 5:7。", en: "See James 5:7." }
-  - q: { zh: "雅各举哪位先知说明人的祷告有力量？", en: "Which prophet does James cite to show the power of prayer?" }
+    explain: { zh: "工人给他们收割庄稼，他们亏欠工钱，这工钱有声音呼叫，收割之人的冤声已经入了万军之主的耳。", en: "The laborers mowed their fields and the wages were kept back; those wages cry out, and the reapers' cries have entered the ears of the Lord of Armies." }
+  - q: { zh: "把雅各举的榜样和各自的事配起来（7、11、17 节）。", en: "Match the examples James gives with what each did (verses 7, 11, 17)." }
+    type: match
+    pairs:
+      - left: { zh: "农夫", en: "The farmer" }
+        right: { zh: "等候秋雨春雨", en: "Waits for the early and late rain" }
+      - left: { zh: "约伯", en: "Job" }
+        right: { zh: "在苦难中忍耐", en: "Perseveres in suffering" }
+      - left: { zh: "以利亚", en: "Elijah" }
+        right: { zh: "恳切祷告", en: "Prays earnestly" }
+    explain: { zh: "农夫忍耐等候地里的出产，约伯的忍耐人都听见过，以利亚恳切祷告，雨就不下，又祷告，雨就降下。", en: "The farmer waits patiently for the crop, Job's perseverance is well known, and Elijah prayed earnestly and it did not rain, then prayed again and it rained." }
+  - q: { zh: "雅各叫有病的人怎样做（14 节）？", en: "What does James tell the sick to do (verse 14)?" }
     options:
-      - { zh: "以利亚", en: "Elijah" }
-      - { zh: "以赛亚", en: "Isaiah" }
-      - { zh: "约拿", en: "Jonah" }
+      - { zh: "请教会的长老来为他祷告", en: "Call the elders to pray over him" }
+      - { zh: "独自忍耐，不要告诉别人", en: "Endure alone and tell no one" }
+      - { zh: "起誓说病好了必定还愿", en: "Swear an oath to repay if healed" }
     answer: 0
-    explain: { zh: "他和我们是一样性情的人。见雅各书 5:17-18。", en: "He was a man with a nature like ours. See James 5:17-18." }
-  - q: { zh: "按 5:19-20，叫一个罪人从迷路上转回来的人会怎样？", en: "According to 5:19-20, what happens when someone turns a sinner back from error?" }
+    explain: { zh: "有病了的该请教会的长老来，他们可以奉主的名用油抹他，为他祷告。", en: "The sick should call for the elders of the assembly, who pray over him, anointing him with oil in the name of the Lord." }
+  - q: { zh: "雅各说以利亚是怎样的人（17 节）？", en: "What kind of man does James say Elijah was (verse 17)?" }
     options:
-      - { zh: "救一个灵魂不死，遮盖许多的罪", en: "Saves a soul from death and covers a multitude of sins" }
-      - { zh: "得到奖金", en: "Receives a reward of money" }
-      - { zh: "成为长老", en: "Becomes an elder" }
+      - { zh: "与我们是一样性情的人", en: "A man with a nature like ours" }
+      - { zh: "从来没有软弱过的人", en: "A man who never knew weakness" }
+      - { zh: "不需要祷告的大先知", en: "A great prophet with no need to pray" }
     answer: 0
-    explain: { zh: "见雅各书 5:20。", en: "See James 5:20." }
+    explain: { zh: "以利亚与我们是一样性情的人，他恳切祷告，雨就不下，他又祷告，天就降下雨来。", en: "Elijah was a man with a nature like ours; he prayed earnestly and it did not rain, and he prayed again and the sky gave rain." }
 ---
 
-## 亏欠的工钱在呼叫 | Withheld wages cry out
+## 责备富足人（1–6 节） | A rebuke to the rich (verses 1–6)
 
-“嗐！你们这些富足人哪，应当哭泣、号咷，因为将有苦难临到你们身上。”（雅 5:1）。雅各责备的，是那些靠欺压致富的人：“工人给你们收割庄稼，你们亏欠他们的工钱，这工钱有声音呼叫，并且那收割之人的冤声已经入了万军之主的耳了。”（雅 5:4）。神听得见被亏欠之人的声音。<br>
-“Come now, you rich, weep and howl for your miseries that are coming on you” (James 5:1). James rebukes those who grew rich by oppression: “Behold, the wages of the laborers who mowed your fields, which you have kept back by fraud, cry out, and the cries of those who reaped have entered into the ears of the Lord of Armies” (James 5:4). God hears the cries of those who are cheated.
+上一章末了说到做买卖得利的人，这里说到已经富足的人，口气像旧约的先知。他们应当哭泣号咷，因为将有苦难临到（1 节）。他们的财物坏了，衣服被虫子咬了，金银长了锈（2–3 节）。积攒的东西自己就在朽坏。那锈还要作见证，证明他们有而不用。雅各指出三样罪。第一是亏欠工钱：工人给他们收割庄稼，工钱被扣住，这工钱有声音呼叫，收割之人的冤声已经入了万军之主的耳（4 节）。律法早就吩咐雇工的工价要当日给他（申 24:15）。第二是奢侈：在世上享美福，好宴乐（5 节）。第三是欺压：定了义人的罪，把他杀害，他也不抵挡（6 节）。这一段没有叫他们悔改的话，是宣告审判。受欺压的人听见，就知道神听见了他们的冤声。<br>
+The last chapter ended with those who trade for profit, and this one turns to those already rich, in the tone of an Old Testament prophet. They should weep and howl for the miseries that are coming on them (verse 1). Their riches are corrupted, their garments moth-eaten, their gold and silver corroded (verses 2–3). The hoard is decaying by itself. The corrosion will also testify against them, proof that they had and did not use. James names three sins. The first is unpaid wages: laborers mowed their fields and the wages were kept back; those wages cry out, and the cries of the reapers have entered the ears of the Lord of Armies (verse 4). The law had long commanded that a hired worker be paid on the day (Deuteronomy 24:15). The second is luxury: living delicately on the earth and taking pleasure (verse 5). The third is oppression: they condemned and murdered the righteous one, and he does not resist (verse 6). This section contains no call for them to repent; it announces judgment. The oppressed who hear it know that God has heard their cry.
 
-## 像农夫一样忍耐 | Patient like a farmer
+## 忍耐等候主来（7–12 节） | Patient until the Lord comes (verses 7–12)
 
-“弟兄们哪，你们要忍耐，直到主来。看哪，农夫忍耐等候地里宝贵的出产，直到得了秋雨春雨。你们也当忍耐，坚固你们的心，因为主来的日子近了。”（雅 5:7-8）。在等候中，雅各提醒：“弟兄们，你们不要彼此埋怨，免得受审判。”（雅 5:9）。他举先知和约伯为例：“你们听见过约伯的忍耐，也知道主给他的结局，明显主是满心怜悯，大有慈悲。”（雅 5:11）。<br>
-“Be patient therefore, brothers, until the coming of the Lord. Behold, the farmer waits for the precious fruit of the earth, being patient over it, until it receives the early and late rain. You also be patient. Establish your hearts, for the coming of the Lord is at hand” (James 5:7-8). While waiting, James warns, “Don’t grumble, brothers, against one another, so that you won’t be judged” (James 5:9). He points to the prophets and to Job: “You have heard of the perseverance of Job, and have seen the Lord in the outcome, and how the Lord is full of compassion and mercy” (James 5:11).
+“弟兄们哪”，雅各转向受苦的信徒：你们要忍耐，直到主来（7 节）。他举了三个榜样。头一个是农夫，他忍耐等候地里宝贵的出产，直到得了秋雨春雨（7 节）。农夫做不了什么来催雨，可是他知道收成会来。你们也当忍耐，坚固你们的心，因为主来的日子近了（8 节）。在难处里人容易彼此埋怨，雅各说不要这样，审判的主站在门前了（9 节）。第二个榜样是奉主名说话的众先知，他们能受苦能忍耐（10 节）。第三个是约伯。读者听见过约伯的忍耐，也知道主给他的结局，可见主是满心怜悯，大有慈悲（11 节）。约伯在苦难里说过许多激烈的话，可是他没有离开神。雅各看重的是结局，苦难到末了显出的是主的怜悯。第 12 节讲不可起誓，是，就说是，不是，就说不是，这是耶稣在马太福音 5:34–37 说过的。<br>
+“Brothers”: James turns to the suffering believers. Be patient until the coming of the Lord (verse 7). He gives three examples. The first is the farmer, who waits for the precious fruit of the earth, being patient over it until it receives the early and late rain (verse 7). A farmer can do nothing to hurry the rain, and still he knows the harvest will come. You also be patient and establish your hearts, for the coming of the Lord is at hand (verse 8). In hardship people easily grumble against one another; James says not to, for the judge stands at the door (verse 9). The second example is the prophets who spoke in the name of the Lord, an example of suffering and of perseverance (verse 10). The third is Job. The readers have heard of the perseverance of Job and have seen the Lord in the outcome, how the Lord is full of compassion and mercy (verse 11). Job said many fierce things in his suffering, and still he did not leave God. What James values is the outcome: at the end of the suffering what appears is the Lord's mercy. Verse 12 forbids oaths: let your yes be yes and your no, no, as Jesus said in Matthew 5:34–37.
 
-## 是，就说是 | Let your yes be yes
+## 祷告（13–18 节） | Prayer (verses 13–18)
 
-“我的弟兄们，最要紧的是不可起誓……你们说话，是，就说是；不是，就说不是，免得你们落在审判之下。”（雅 5:12）。这和耶稣在登山宝训里的教导相似（太 5:37）。信徒说话要可靠，不需要靠发誓来让人相信。<br>
-James says, “But above all things, my brothers, don’t swear” (James 5:12); a plain yes or no should be enough. This echoes Jesus' teaching in the Sermon on the Mount (Matthew 5:37). Believers' words should be reliable, without needing oaths to be believed.
+这封信从试炼开始，以祷告结束。雅各把各种境况都引到神面前。受苦的该祷告，喜乐的该歌颂（13 节）。有病的该请教会的长老来，他们奉主的名用油抹他，为他祷告（14 节）。出于信心的祈祷要救那病人，主必叫他起来（15 节）。病人没有好是不是信心不够，本课的“难点”有说明。雅各又说，要彼此认罪，互相代求（16 节）。祷告的事不限于长老，是众人彼此做的。义人祈祷所发的力量是大有功效的。他举以利亚为例，并且特意说，以利亚与我们是一样性情的人（17 节）。列王纪上 17 到 18 章记着，他祷告，雨就不下，他又祷告，天就降下雨来。雅各提他，是要读者知道，祷告有功效并不限于特别的人。<br>
+This letter began with trials and ends with prayer. James brings every condition before God. Is anyone suffering? Let him pray. Is any cheerful? Let him sing praises (verse 13). Is any sick? Let him call for the elders of the assembly, and let them pray over him, anointing him with oil in the name of the Lord (verse 14). The prayer of faith will heal him who is sick, and the Lord will raise him up (verse 15). The hard spot in this lesson explains whether a lack of healing means a lack of faith. James also says to confess sins to one another and pray for one another (verse 16). Prayer is not confined to the elders; it is what all do for each other. The insistent prayer of a righteous person is powerfully effective. He gives Elijah as an example and takes care to say that Elijah was a man with a nature like ours (verse 17). 1 Kings 17 and 18 record that he prayed and it did not rain, and he prayed again and the sky gave rain. James mentions him so that the readers will know that effective prayer is not limited to special people.
 
-## 出于信心的祈祷 | The prayer of faith
+## 使失迷的人回转（19–20 节） | Turning back the one who strays (verses 19–20)
 
-“你们中间有受苦的呢，他就该祷告；有喜乐的呢，他就该歌颂。你们中间有病了的呢，他就该请教会的长老来；他们可以奉主的名用油抹他，为他祷告。出于信心的祈祷要救那病人，主必叫他起来”（雅 5:13-15）。“所以你们要彼此认罪，互相代求，使你们可以得医治。”（雅 5:16）。各传统对用油抹病人有不同的做法，有的把它当作圣礼，有的作为简单的代祷。为病人祷告并不代替看医生；神也常常借着医疗医治人。神并没有医好每一个人，这不表示病人信心不够。<br>
-“Is any among you suffering? Let him pray. Is any cheerful? Let him sing praises. Is any among you sick? Let him call for the elders of the assembly, and let them pray over him, anointing him with oil in the name of the Lord, and the prayer of faith will heal him who is sick, and the Lord will raise him up” (James 5:13-15). “Confess your offenses to one another, and pray for one another, that you may be healed” (James 5:16). Traditions practice anointing the sick differently: some as a sacrament, others as a simple act of prayer. Praying for the sick does not replace seeing a doctor; God often heals through medical care. God does not heal every person, and that does not mean the sick person lacks faith.
-
-## 与我们是一样性情的人 | A man like us
-
-“以利亚与我们是一样性情的人，他恳切祷告，求不要下雨，雨就三年零六个月不下在地上。他又祷告，天就降下雨来，地也生出土产。”（雅 5:17-18）。以利亚并不是超人，他也会害怕、会灰心，可是他向神祷告。书信最后说，使迷失的人回转，“便是救一个灵魂不死”（雅 5:20）。<br>
-“Elijah was a man with a nature like ours, and he prayed earnestly that it might not rain, and it didn’t rain on the earth for three years and six months. He prayed again, and the sky gave rain, and the earth produced its fruit” (James 5:17-18). Elijah was no superhuman; he too knew fear and discouragement, yet he prayed to God. The letter ends by saying that whoever turns a sinner back “will save a soul from death” (James 5:20).
+这封信没有问安的结尾，最后一句话是一件要做的事。弟兄中间若有失迷真道的，有人使他回转，这人该知道，叫一个罪人从迷路上转回，便是救一个灵魂不死，并且遮盖许多的罪（19–20 节）。全书责备了许多事：偏心，舌头，争战，夸口。雅各自己写这信，就是在做使人回转的事，末了他把这件事交给读者彼此去做。<br>
+This letter has no closing greeting, and its last sentence is something to be done. If any among the brothers wanders from the truth and someone turns him back, let him know that whoever turns a sinner from the error of his way will save a soul from death and will cover a multitude of sins (verses 19–20). The letter has rebuked many things: partiality, the tongue, fights, boasting. In writing it James himself has been doing the work of turning people back, and at the end he hands this work to the readers to do for one another.

@@ -3,8 +3,8 @@ title:
   zh: "读希伯来书 8 章：影像和真帐幕，写在心上的新约"
   en: "Reading Hebrews 8: the shadow and the true tabernacle, a new covenant written on the heart"
 summary:
-  zh: "作者说出全书的“第一要紧”：我们有一位坐在天上的大祭司，在真帐幕里供职。地上的帐幕是天上事的影像。他又引耶利米书 31 章，说神应许的新约是写在人心上的。"
-  en: "The writer states the main point of the whole letter: we have a high priest seated in heaven, serving in the true tabernacle. The earthly tabernacle was a copy and shadow of heavenly things. Then, quoting Jeremiah 31, he shows that the new covenant God promised is written on the heart."
+  zh: "我们有一位大祭司坐在天上，在真帐幕里供职，作更美之约的中保。神借耶利米应许新约，要把律法写在人心上，不再记念罪愆。"
+  en: "We have a high priest seated in heaven, serving in the true tabernacle, of which the earthly one is a shadow. He is mediator of a better covenant. Through Jeremiah God promised a new covenant, writing his law on hearts and remembering sins no more."
 unit: read-hebrews-james
 order: 3.6
 minutes: 6
@@ -36,60 +36,48 @@ study:
 hard:
   q: { zh: "第 13 节说旧约“渐旧渐衰”，“快归无有”。这是说旧约圣经没有用了吗？", en: "Verse 13 says the first covenant is “becoming old” and “near to vanishing away.” Does this mean the Old Testament is no longer of use?" }
   a: { zh: "这里的“旧约”指神在西奈山与以色列所立的约，特别是它的祭司和献祭制度，不是指旧约圣经这部书。希伯来书本身处处引用旧约圣经，当作神现在说的话（参来 3:7）。“快归无有”很可能和写信的时间有关：如果这封信写在公元 70 年耶路撒冷圣殿被毁以前，圣殿的献祭当时还在进行，作者说它即将过去。各传统对旧约律法在今天怎样应用有不同的说明，但都同意旧约圣经仍是神的话。", en: "“The first covenant” here means the covenant God made with Israel at Sinai, especially its priesthood and sacrifices, not the Old Testament as a book. Hebrews itself constantly quotes the Old Testament as God's present word (compare Hebrews 3:7). “Near to vanishing away” may relate to when the letter was written: if before the temple's destruction in AD 70, the sacrifices were still going on, and the writer says they are about to pass. The traditions explain differently how the Old Testament law applies today, and all agree that the Old Testament remains God's word." }
-reflect:
-  - { zh: "“他们从最小的到至大的，都必认识我。”你认识神，是从别人那里听来的，还是你自己认识的？", en: "“All will know me, from their least to their greatest.” Do you know God from what others have told you, or for yourself?" }
-  - { zh: "这一章里神说了许多次“我要”。哪一句“我要”对你最重要？", en: "God says “I will” many times in this chapter. Which one matters most to you?" }
 check:
-  - q: { zh: "作者说他所讲的事中“第一要紧的”是什么？", en: "What does the writer call the main point of what he is saying?" }
+  - q: { zh: "作者说所讲的事里第一要紧的是什么（1 节）？", en: "What does the author call the main point of what is being said (verse 1)?" }
     options:
-      - { zh: "我们有一位坐在天上宝座右边的大祭司", en: "We have a high priest seated at the right hand of the throne in heaven" }
-      - { zh: "我们要重建圣殿", en: "We must rebuild the temple" }
-      - { zh: "我们要守安息日", en: "We must keep the Sabbath" }
+      - { zh: "我们有一位坐在天上的大祭司", en: "We have a high priest seated in heaven" }
+      - { zh: "地上的帐幕要再造得更加华美", en: "The earthly tabernacle must be rebuilt finer" }
+      - { zh: "摩西在山上所领受的各样条例", en: "The regulations Moses received on the mountain" }
     answer: 0
-    explain: { zh: "见希伯来书 8:1。", en: "See Hebrews 8:1." }
-  - q: { zh: "8–12 节引用的是哪一位先知的话？", en: "Which prophet is quoted in verses 8–12?" }
+    explain: { zh: "第一要紧的，就是我们有这样的大祭司，已经坐在天上至大者宝座的右边。", en: "The main point is that we have such a high priest, who sat down on the right hand of the throne of the Majesty in the heavens." }
+  - q: { zh: "地上祭司所供奉的事是什么（5 节）？", en: "What is it that the earthly priests serve (verse 5)?" }
     options:
-      - { zh: "耶利米", en: "Jeremiah" }
-      - { zh: "以赛亚", en: "Isaiah" }
-      - { zh: "约拿", en: "Jonah" }
+      - { zh: "天上事的形状和影像", en: "A copy and shadow of heavenly things" }
+      - { zh: "天上的本物和真帐幕", en: "The heavenly realities and true tabernacle" }
+      - { zh: "同天上的事毫无关系", en: "Something unrelated to heavenly things" }
     answer: 0
-    explain: { zh: "引自耶利米书 31:31-34。", en: "Quoted from Jeremiah 31:31-34." }
-  - q: { zh: "按新约的应许，神要把律法放在哪里？", en: "Under the new covenant, where will God put his laws?" }
+    explain: { zh: "他们供奉的事本是天上事的形状和影像，摩西造帐幕是照着在山上指示他的样式。", en: "What they serve is a copy and shadow of the heavenly things; Moses made the tabernacle after the pattern shown him on the mountain." }
+  - q: { zh: "新约里神要把律法写在哪里（10 节）？", en: "Where will God write his law in the new covenant (verse 10)?" }
     options:
-      - { zh: "放在他们里面，写在他们心上", en: "In their minds, written on their hearts" }
-      - { zh: "刻在新的石版上", en: "On new stone tablets" }
-      - { zh: "交给祭司保管", en: "In the keeping of the priests" }
+      - { zh: "人的心上", en: "On hearts" }
+      - { zh: "石版上", en: "On stone tablets" }
+      - { zh: "帐幕里", en: "In the tabernacle" }
     answer: 0
-    explain: { zh: "见希伯来书 8:10。", en: "See Hebrews 8:10." }
+    explain: { zh: "我要将我的律法放在他们里面，写在他们心上；我要作他们的神，他们要作我的子民。", en: "I will put my laws into their mind and write them on their heart; I will be their God and they will be my people." }
+  - q: { zh: "新约对罪的应许是什么（12 节）？", en: "What does the new covenant promise about sins (verse 12)?" }
+    options:
+      - { zh: "宽恕不义，不再记念罪愆", en: "Mercy on unrighteousness, sins remembered no more" }
+      - { zh: "每年一次重新提起罪来", en: "Sins brought up again once a year" }
+      - { zh: "各人要照自己的罪受报", en: "Each repaid according to his sins" }
+    answer: 0
+    explain: { zh: "我要宽恕他们的不义，不再记念他们的罪愆。这是新约其余应许的根基。", en: "I will be merciful to their unrighteousness and will remember their sins no more. This is the basis of the other promises." }
 ---
 
-## 第一要紧的 | The main point
+## 第一要紧的（1–6 节） | The main point (verses 1–6)
 
-“我们所讲的事，其中第一要紧的，就是我们有这样的大祭司，已经坐在天上至大者宝座的右边”（来 8:1）。作者停下来，把前面几章收成一句话。旧约的祭司在圣所里一直站着，因为工作做不完；这位大祭司“坐”下了。第 10 章会再回到这个“坐”字（来 10:11-12）。<br>
-“Now in the things which we are saying, the main point is this. We have such a high priest, who sat down on the right hand of the throne of the Majesty in the heavens” (Hebrews 8:1). The writer pauses to gather the previous chapters into one sentence. The priests of Israel stood in the sanctuary because their work was never finished; this high priest “sat down.” Chapter 10 returns to the word (Hebrews 10:11-12).
+作者自己说出了要点：我们所讲的事，其中第一要紧的，就是我们有这样的大祭司（1 节）。他已经坐在天上至大者宝座的右边。1 章开头说过他洗净了人的罪就坐下，这里再说一次。他供职的地方是真帐幕，是主所支的，不是人所支的（2 节）。这就引出地上和天上的对比。地上已经有照律法献礼物的祭司（4 节）。他们供奉的事是天上事的形状和影像（5 节）。作者引出埃及记 25:40 为证：摩西造帐幕的时候，神吩咐他各样物件都要照着在山上指示他的样式。会幕从一开始就是照着另一个样式做的。影像有它的用处，它叫人知道有本体，却代替不了本体。如今耶稣所得的职任是更美的，他作更美之约的中保，这约是凭更美之应许立的（6 节）。短短一节里有三个“更美”。<br>
+The author states the point himself: in the things we are saying, the main point is this, that we have such a high priest (verse 1). He sat down on the right hand of the throne of the Majesty in the heavens. The opening of chapter 1 said that he made purification for sins and sat down, and here it is said again. The place of his service is the true tabernacle, which the Lord pitched, not man (verse 2). This leads to a contrast between earth and heaven. On earth there are already priests who offer the gifts according to the law (verse 4). What they serve is a copy and shadow of the heavenly things (verse 5). The author cites Exodus 25:40 as evidence: when Moses was about to make the tabernacle, God told him to make everything according to the pattern shown him on the mountain. From the beginning the tabernacle was made after another pattern. A shadow has its use, for it tells of a reality, and it cannot replace the reality. Now Jesus has obtained a more excellent ministry, as he is the mediator of a better covenant, which has been enacted on better promises (verse 6). Three times in one short verse something is called better.
 
-## 影像和实体 | Shadow and reality
+## 前约的缺欠（7–9 节） | The fault of the first covenant (verses 7–9)
 
-他“在圣所，就是真帐幕里，作执事；这帐幕是主所支的，不是人所支的”（来 8:2）。地上的祭司“供奉的事本是天上事的形状和影像”（来 8:5）。作者引了出埃及记的话：神吩咐摩西“作各样的物件都要照着在山上指示你的样式”（来 8:5，出 25:40）。<br>
-He is “a servant of the sanctuary and of the true tabernacle, which the Lord pitched, not man” (Hebrews 8:2). The earthly priests “serve a copy and shadow of the heavenly things” (Hebrews 8:5). The writer quotes Exodus: God told Moses, “See, you shall make everything according to the pattern that was shown to you on the mountain” (Hebrews 8:5, from Exodus 25:40).
+为什么需要新的约？那前约若没有瑕疵，就无处寻求后约了（7 节）。作者的证据是耶利米书 31:31–34，他把这段话整段引了出来。神在旧约时代就亲口说要另立新约，可见前约本身是指向后面的。新约不像神领他们祖宗出埃及时所立的约，因为他们不恒心守那约（9 节）。前约的缺欠在人这一边：约把要求摆在人面前，人做不到。<br>
+Why is a new covenant needed? If that first covenant had been faultless, no place would have been sought for a second (verse 7). The author's evidence is Jeremiah 31:31–34, which he quotes in full. God himself said in Old Testament times that he would make a new covenant, which shows that the first covenant pointed beyond itself. The new one is unlike the covenant made when God led their fathers out of Egypt, for they did not continue in that covenant (verse 9). The fault of the first covenant lay on the human side: it set requirements before people, and they could not meet them.
 
-影子有实物的形状，让人知道实物是什么样的，可是影子不能代替实物。帐幕是神亲自设计的，所以它有价值；它是影子，所以它指向别的东西。<br>
-A shadow has the shape of the real thing and shows what it is like, yet it cannot take its place. The tabernacle was designed by God himself, so it has worth; it is a shadow, so it points beyond itself.
+## 写在心上的新约（10–13 节） | The new covenant written on the heart (verses 10–13)
 
-## 前约和后约 | The first and the second covenant
-
-“那前约若没有瑕疵，就无处寻求后约了”（来 8:7）。接着的一句说明瑕疵在哪里：“所以主指责他的百姓说”（来 8:8）。引文里神说，旧约的问题是“他们不恒心守我的约”（来 8:9）。律法本身是圣洁的（罗 7:12），可是它写在石版上，不能改变人心。<br>
-“For if that first covenant had been faultless, then no place would have been sought for a second” (Hebrews 8:7). The next sentence shows where the fault lay: “For finding fault with them” (Hebrews 8:8). In the quotation God says the problem was that “they didn’t continue in my covenant” (Hebrews 8:9). The law itself is holy (Romans 7:12), yet written on stone it could not change the heart.
-
-## 写在心上 | Written on the heart
-
-耶利米在以色列亡国的时候说出这个应许。新约有几样：神要“将我的律法放在他们里面，写在他们心上”；“我要作他们的神；他们要作我的子民”（来 8:10）；“他们从最小的到至大的，都必认识我”（来 8:11）；“我要宽恕他们的不义，不再记念他们的罪愆”（来 8:12）。<br>
-Jeremiah gave this promise as the nation fell. The new covenant holds several things: God will “put my laws into their mind, I will also write them on their heart”; “I will be their God, and they will be my people” (Hebrews 8:10); “all will know me, from their least to their greatest” (Hebrews 8:11); “I will be merciful to their unrighteousness. I will remember their sins and lawless deeds no more” (Hebrews 8:12).
-
-这些应许几乎都以“我要”开头。旧约说“你们要”，新约说“我要”。神没有降低要求，他应许亲自在人心里做成这事。耶稣在最后的晚餐举起杯说“这杯是用我血所立的新约”（路 22:20），指的就是这个约。<br>
-Nearly every promise begins with “I will.” The old covenant said “you shall”; the new says “I will.” God has not lowered the standard; he promises to do the work in the heart himself. When Jesus raised the cup at the Last Supper and spoke of “the new covenant in my blood” (Luke 22:20), this is the covenant he meant.
-
-## 渐旧渐衰 | Growing old
-
-“既说新约，就以前约为旧了；但那渐旧渐衰的，就必快归无有了”（来 8:13）。只要神说“新”，“旧”就已经确定了。下一章作者会细看旧帐幕的摆设和献祭，说明它们怎样指向基督，“读希伯来书 9 章：不流血就没有赦免”一课接着读。<br>
-“In that he says, “A new covenant”, he has made the first old. But that which is becoming old and grows aged is near to vanishing away” (Hebrews 8:13). Once God says “new,” “old” is settled. In the next chapter the writer looks closely at the old tabernacle and its sacrifices to show how they point to Christ, and the lesson on Hebrews 9 reads on.
+耶利米书的应许有四项。第一，我要将我的律法放在他们里面，写在他们心上（10 节）。从前律法写在石版上，在人外面，如今写在心上，人里面有了遵行的心。第二，我要作他们的神，他们要作我的子民（10 节）。这关系是约的根本，从出埃及记就有，现在得以成就。第三，他们从最小的到至大的都必认识我（11 节）。认识神是约里每一个人都有的，不限于少数人。第四，我要宽恕他们的不义，不再记念他们的罪愆（12 节）。这一项是前面三项的根基，罪得了赦免，人才能亲近神、认识神。往后两章要讲这赦免是怎样成就的。最后一节说，既说新约，就以前约为旧了（13 节）。这里的“旧”指什么，本课的“难点”有说明。<br>
+The promise in Jeremiah has four parts. First, I will put my laws into their mind and write them on their heart (verse 10). The law was once written on tablets of stone, outside the person, and now it is written on the heart, so that there is a will within to keep it. Second, I will be their God and they will be my people (verse 10). This relationship is the root of the covenant, present since Exodus and now brought to fulfillment. Third, all will know me, from the least of them to the greatest (verse 11). Knowing God belongs to everyone in the covenant and is not limited to a few. Fourth, I will be merciful to their unrighteousness and will remember their sins no more (verse 12). This part is the basis of the other three, for only when sin is forgiven can people draw near to God and know him. The next two chapters tell how this forgiveness was accomplished. The last verse says that in speaking of a new covenant he has made the first old (verse 13). The hard spot in this lesson explains what “old” refers to here.

@@ -3,8 +3,8 @@ title:
   zh: "读希伯来书 1–2 章：神借着他儿子晓谕我们"
   en: "Reading Hebrews 1–2: God has spoken to us by his Son"
 summary:
-  zh: "希伯来书开头说，神从前借着众先知多次多方地晓谕列祖，末世借着他儿子晓谕我们。儿子比天使更高。他也成为人，与人同有血肉之体，要借着死败坏掌死权的魔鬼，并且在凡事上与弟兄相同，成为慈悲忠信的大祭司。"
-  en: "Hebrews opens: God spoke long ago through the prophets in many ways, and in these last days through his Son. The Son is greater than the angels. He also became human, sharing flesh and blood, to destroy through death the one who had the power of death, and was made like his brothers in every way to become a merciful and faithful high priest."
+  zh: "神从前借着众先知晓谕列祖，末世借着他儿子晓谕我们。儿子远超过天使，又亲自成了血肉之体，借着死败坏掌死权的，成为慈悲忠信的大祭司。"
+  en: "God spoke long ago to the fathers through the prophets and has in these last days spoken to us by his Son. The Son is far above the angels, and he himself took flesh and blood, through death brought to nothing the one who held the power of death, and became a merciful and faithful high priest."
 unit: read-hebrews-james
 order: 1
 minutes: 8
@@ -36,54 +36,53 @@ study:
 hard:
   q: { zh: "1:5 引诗篇说“你是我的儿子，我今日生你”。这是说儿子有开始，是后来被生出来的吗？", en: "1:5 quotes the psalm, “You are my Son. Today I have become your father.” Does this mean the Son had a beginning?" }
   a: { zh: "诗篇 2 篇原来是给以色列君王登基时用的，“今日生你”是立王的说法。新约把它用在耶稣的复活和升天上（徒 13:33）。希伯来书在同一章说万有是借着儿子造的（1:2），说他是神荣耀的光辉、神本体的真像（1:3），又用诗篇 102 说他“起初立了地的根基”（1:10）。所以这节说的是儿子被立为王、得着名分，并没有说他的存在有开始。尼西亚信经用“受生，而非受造”表达教会的理解。", en: "Psalm 2 was a coronation psalm for Israel's king, and “today I have become your father” is enthronement language. The New Testament applies it to Jesus' resurrection and exaltation (Acts 13:33). In the same chapter Hebrews says all things were made through the Son (1:2), calls him the radiance of God's glory and the exact image of his being (1:3), and applies Psalm 102 to him: in the beginning he laid the foundation of the earth (1:10). The verse therefore speaks of the Son's installation as king, without implying that his existence began. The Nicene Creed expresses the church's understanding as “begotten, not made.”" }
-reflect:
-  - { zh: "神“借着他儿子晓谕我们”。你最近从耶稣身上听见神对你说什么？", en: "God “has spoken to us by his Son.” What have you recently heard God say to you through Jesus?" }
-  - { zh: "耶稣“自己既然被试探而受苦，就能搭救被试探的人”。你正在面对什么试探，可以带到他面前？", en: "Jesus, “in that he himself has suffered being tempted, he is able to help those who are tempted.” What temptation are you facing that you could bring to him?" }
 check:
-  - q: { zh: "按 1:1-2，神末世借着谁晓谕我们？", en: "According to 1:1-2, through whom has God spoken in these last days?" }
+  - q: { zh: "神在这末世借着谁晓谕我们（1:2）？", en: "By whom has God spoken to us in these last days (1:2)?" }
     options:
       - { zh: "他儿子", en: "His Son" }
-      - { zh: "天使", en: "Angels" }
-      - { zh: "摩西", en: "Moses" }
+      - { zh: "众先知", en: "The prophets" }
+      - { zh: "众天使", en: "The angels" }
     answer: 0
-    explain: { zh: "见希伯来书 1:1-2。", en: "See Hebrews 1:1-2." }
-  - q: { zh: "作者说天使是什么？", en: "What does the writer say angels are?" }
+    explain: { zh: "神在古时借着众先知多次多方地晓谕列祖，在这末世借着他儿子晓谕我们。", en: "God spoke in the past to the fathers through the prophets, and at the end of these days has spoken to us by his Son." }
+  - q: { zh: "1:14 说天使是什么？", en: "What does 1:14 say the angels are?" }
     options:
-      - { zh: "服役的灵，奉差遣为承受救恩的人效力", en: "Ministering spirits sent to serve those who will inherit salvation" }
-      - { zh: "应当敬拜的对象", en: "Beings to be worshipped" }
-      - { zh: "比儿子更高的", en: "Higher than the Son" }
+      - { zh: "服役的灵，为承受救恩的人效力", en: "Serving spirits for those who inherit salvation" }
+      - { zh: "坐在神右边、与子同掌权柄的", en: "Those who reign with the Son at God's right hand" }
+      - { zh: "创造天地、托住万有的那一位", en: "The one who made and upholds all things" }
     answer: 0
-    explain: { zh: "见希伯来书 1:14。", en: "See Hebrews 1:14." }
-  - q: { zh: "儿子为什么要与人同有血肉之体？", en: "Why did the Son share in flesh and blood?" }
+    explain: { zh: "天使都是服役的灵，奉差遣为那将要承受救恩的人效力。坐在神右边的是儿子。", en: "The angels are all serving spirits, sent out for the sake of those who will inherit salvation. The one seated at God's right hand is the Son." }
+  - q: { zh: "2:1 警告读者要防备什么？", en: "Against what does 2:1 warn the readers?" }
     options:
-      - { zh: "要借着死败坏掌死权的魔鬼，释放怕死的人", en: "To destroy through death the one with the power of death and free those who feared death" }
-      - { zh: "要在地上作王", en: "To reign as an earthly king" }
-      - { zh: "要建造新的圣殿", en: "To build a new temple" }
+      - { zh: "随流失去", en: "Drifting away" }
+      - { zh: "天使发怒", en: "The anger of angels" }
+      - { zh: "听道太多", en: "Hearing too much" }
     answer: 0
-    explain: { zh: "见希伯来书 2:14-15。", en: "See Hebrews 2:14-15." }
+    explain: { zh: "我们当越发郑重所听见的道理，恐怕我们随流失去。这是慢慢漂走的图画。", en: "We ought to pay greater attention to the things heard, lest we drift away. It is a picture of slowly being carried off." }
+  - q: { zh: "耶稣为什么亲自成了血肉之体（2:14–15）？", en: "Why did Jesus himself take flesh and blood (2:14–15)?" }
+    options:
+      - { zh: "借着死败坏掌死权的，释放怕死的人", en: "To defeat through death the holder of death's power and free the fearful" }
+      - { zh: "因为他比天使微小，本来就是被造的", en: "Because he was lower than angels and a created being" }
+      - { zh: "为了管辖天使，叫众使者都服事他", en: "To rule the angels and have them serve him" }
+    answer: 0
+    explain: { zh: "他亲自成了血肉之体，特要借着死败坏那掌死权的魔鬼，并要释放那些一生因怕死而为奴仆的人。", en: "He partook of flesh and blood so that through death he might bring to nothing the devil, who had the power of death, and deliver those held in bondage by fear of death." }
 ---
 
-## 借着他儿子说话 | Spoken by his Son
+## 神借着儿子说话（1:1–4） | God has spoken by his Son (1:1–4)
 
-“神既在古时借着众先知多次多方地晓谕列祖，就在这末世借着他儿子晓谕我们”（来 1:1-2）。神说话的方式从先知到儿子，儿子是神最完全的启示。“他是神荣耀所发的光辉，是神本体的真像，常用他权能的命令托住万有。他洗净了人的罪，就坐在高天至大者的右边。”（来 1:3）。<br>
-“God, having in the past spoken to the fathers through the prophets at many times and in various ways, has at the end of these days spoken to us by his Son” (Hebrews 1:1-2). God's speaking moves from the prophets to the Son, who is God's fullest revelation. The Son is “the radiance of his glory,” upholding “all things by the word of his power,” and “when he had by himself purified us of our sins, sat down on the right hand of the Majesty on high” (Hebrews 1:3). The book guide to Hebrews introduces the whole letter.
+这卷书没有问安，一开头就讲神说话。神在古时借着众先知多次多方地晓谕列祖，在这末世借着他儿子晓谕我们（1:1–2）。从前的话是多次多方的，一点一点给的；如今的话是借着儿子说的。然后作者用一连串的话讲这位儿子是谁。他是承受万有的，诸世界是借着他造的。他是神荣耀所发的光辉，是神本体的真像，用权能的命令托住万有。他洗净了人的罪，就坐在高天至大者的右边（1:2–3）。这几句话讲到创造、托住万有、洗罪和坐下。“洗净了罪”和“坐下”是全书后面要展开的题目：祭司的工作做完了，所以他坐下。<br>
+This book has no greeting and begins at once with God speaking. God, having in the past spoken to the fathers through the prophets at many times and in various ways, has at the end of these days spoken to us by his Son (1:1–2). The earlier word came at many times and in many ways, given piece by piece; the present word is spoken by the Son. Then the author says in a chain of phrases who this Son is. He is heir of all things, and through him the worlds were made. He is the radiance of God's glory and the very image of his substance, upholding all things by the word of his power. When he had made purification for sins, he sat down on the right hand of the Majesty on high (1:2–3). These lines speak of creation, upholding all things, purification for sins and sitting down. “Purification for sins” and “sat down” are subjects the rest of the book will unfold: the priest's work is finished, and so he sits.
 
-## 比天使更尊贵 | Greater than the angels
+## 儿子远超过天使（1:5–14） | The Son is far above the angels (1:5–14)
 
-希伯来书一连引用了几处旧约经文，说明儿子比天使尊贵：神从来没有对哪个天使说“你是我的儿子，我今日生你”（来 1:5，引诗 2:7）；神说：“神的使者都要拜他”（来 1:6）；“论到子却说：神啊，你的宝座是永永远远的”（来 1:8，引诗 45:6）；神也没有对天使说“你坐在我的右边”（来 1:13，引诗 110:1）。天使是“服役的灵、奉差遣为那将要承受救恩的人效力”（来 1:14）。<br>
-Hebrews strings together several Old Testament passages to show that the Son is greater than the angels: God never said to any angel, “You are my Son. Today I have become your father” (Hebrews 1:5, quoting Psalm 2:7); God says, “Let all the angels of God worship him” (Hebrews 1:6); of the Son he says, “Your throne, O God, is forever and ever” (Hebrews 1:8, quoting Psalm 45:6); and God never told an angel, “Sit at my right hand” (Hebrews 1:13, quoting Psalm 110:1). Angels are “serving spirits, sent out to do service for the sake of those who will inherit salvation” (Hebrews 1:14).
+作者引了七处旧约经文，把儿子和天使相比。神对哪一个天使说过“你是我的儿子”呢（1:5，引诗篇 2:7 和撒母耳记下 7:14）？这句话是否表示儿子有开始，本课的“难点”有说明。天使都要拜他（1:6）。天使是使者，是仆役，像风像火焰（1:7，引诗篇 104:4）。论到子，经上却说他的宝座是永永远远的（1:8–9，引诗篇 45 篇）。天地是他造的，天地要像衣服渐渐旧了，他却永不改变（1:10–12，引诗篇 102 篇）。坐在神右边的是他，没有一个天使得过这话（1:13，引诗篇 110:1）。天使是服役的灵，奉差遣为那将要承受救恩的人效力（1:14）。对比很清楚：天使服事，儿子作王；天使被造，儿子创造；天地会旧，儿子长存。<br>
+The author cites seven Old Testament passages to compare the Son with the angels. To which of the angels did God ever say “You are my Son” (1:5, citing Psalm 2:7 and 2 Samuel 7:14)? The hard spot in this lesson explains whether this sentence means that the Son had a beginning. All the angels are to worship him (1:6). Angels are messengers and servants, like winds and flames of fire (1:7, citing Psalm 104:4). Of the Son, Scripture says his throne is forever and ever (1:8–9, citing Psalm 45). He made the heavens and the earth; they will grow old like a garment, and he does not change (1:10–12, citing Psalm 102). He is the one seated at God's right hand, and no angel was ever told this (1:13, citing Psalm 110:1). Angels are serving spirits, sent out to do service for the sake of those who will inherit salvation (1:14). The contrast is clear: angels serve and the Son reigns; angels are made and the Son creates; heaven and earth wear out and the Son remains.
 
-## 不要随流失去 | Do not drift away
+## 不可随流失去（2:1–4） | Do not drift away (2:1–4)
 
-第 2 章开头劝告：“所以，我们当越发郑重所听见的道理，恐怕我们随流失去。”（来 2:1）。信心常常像船一样，是慢慢漂走的，很少一下子丢掉。听过福音的人，要郑重对待所听见的话。<br>
-Chapter 2 begins with a warning: “Therefore we ought to pay greater attention to the things that were heard, lest perhaps we drift away” (Hebrews 2:1). Faith is often lost slowly, like a boat drifting from its mooring, more than all at once. Those who have heard the gospel are to take it seriously.
+全书的教导和劝勉是交替着来的，这里是头一段劝勉。说话的既是这样一位，我们当越发郑重所听见的道理，恐怕随流失去（2:1）。“随流失去”是船没有系住、慢慢漂走的图画。离开常常是这样不知不觉的，未必出于故意背弃。借着天使所传的话，就是律法，尚且是确定的，干犯的都受了报应；我们若忽略这么大的救恩，怎能逃罪呢（2:2–3）？这救恩起先是主亲自讲的，后来是听见的人证实的，神又用神迹奇事和圣灵的恩赐同他们作见证（2:3–4）。<br>
+Teaching and exhortation alternate throughout the book, and this is the first exhortation. Since the one who speaks is such a person, we ought to pay greater attention to the things that were heard, lest perhaps we drift away (2:1). “Drift away” is the picture of a boat left untied and slowly carried off. Leaving often happens in this unnoticed way and need not come from deliberate rejection. The word spoken through angels, that is the law, proved steadfast, and every transgression received its penalty; how will we escape if we neglect so great a salvation (2:2–3)? This salvation was first spoken through the Lord and was confirmed by those who heard, with God also testifying by signs and wonders and gifts of the Holy Spirit (2:3–4).
 
-## 为人人尝了死味 | Tasting death for everyone
+## 成了血肉之体（2:5–18） | He took flesh and blood (2:5–18)
 
-“惟独见那成为比天使小一点的耶稣……因为受死的苦，就得了尊贵荣耀为冠冕，叫他因着神的恩，为人人尝了死味。”（来 2:9）。儿子“亲自成了血肉之体，特要借着死败坏那掌死权的，就是魔鬼，并要释放那些一生因怕死而为奴仆的人。”（来 2:14-15）。许多人心里都怕死，耶稣亲自经过死，打开了出路。<br>
-“But we see him who has been made a little lower than the angels, Jesus, because of the suffering of death crowned with glory and honor, that by the grace of God he should taste of death for everyone” (Hebrews 2:9). The Son “also himself in the same way partook of the same, that through death he might bring to nothing him who had the power of death, that is, the devil, and might deliver all of them who through fear of death were all their lifetime subject to bondage” (Hebrews 2:14-15). Many people live with a fear of death, and Jesus went through death himself to open the way out.
-
-## 慈悲忠信的大祭司 | A merciful and faithful high priest
-
-“所以，他凡事该与他的弟兄相同，为要在神的事上成为慈悲忠信的大祭司，为百姓的罪献上挽回祭。他自己既然被试探而受苦，就能搭救被试探的人。”（来 2:17-18）。耶稣不是远远地同情我们，他自己经历过人的软弱和试探。<br>
-“Therefore he was obligated in all things to be made like his brothers, that he might become a merciful and faithful high priest in things pertaining to God, to make atonement for the sins of the people. For in that he himself has suffered being tempted, he is able to help those who are tempted” (Hebrews 2:17-18). Jesus does not sympathize from a distance; he himself experienced human weakness and temptation.
+儿子既然远超过天使，为什么他曾经比天使小，并且受苦受死呢？作者引诗篇 8 篇来回答。诗篇说神叫人比天使微小一点，赐他荣耀尊贵为冠冕，叫万物都服在他脚下（2:6–8）。只是如今我们还不见万物都服人。我们看见的是耶稣：他成为比天使小一点的，因为受死的苦，就得了尊贵荣耀为冠冕，为人人尝了死味（2:9）。诗篇里讲人的那些话，在耶稣身上成就了。他要领许多的儿子进荣耀里去，所以称他们为弟兄也不以为耻（2:10–11）。接着作者说明他为什么要成为人。儿女同有血肉之体，他也照样亲自成了血肉之体。目的有两个：借着死败坏那掌死权的魔鬼，并释放那些一生因怕死而为奴仆的人（2:14–15）。他若没有身体就不能死，所以他取了身体。他凡事与他的弟兄相同，为要成为慈悲忠信的大祭司，为百姓的罪献上挽回祭（2:17）。“大祭司”这个称呼在这里头一次出现，往后几章要细讲。最后一节说到今天的帮助：他自己既然被试探而受苦，就能搭救被试探的人（2:18）。<br>
+If the Son is far above the angels, why was he once lower than the angels, and why did he suffer and die? The author answers from Psalm 8. The psalm says God made man a little lower than the angels, crowned him with glory and honor, and put all things in subjection under his feet (2:6–8). Yet we do not now see all things subjected to man. What we see is Jesus: made a little lower than the angels, crowned with glory and honor because of the suffering of death, tasting death for everyone (2:9). What the psalm says of man has been fulfilled in Jesus. He brings many children to glory, and so he is not ashamed to call them brothers (2:10–11). Then the author explains why he had to become human. Since the children have shared in flesh and blood, he himself in the same way partook of the same. The purposes are two: through death to bring to nothing him who had the power of death, that is, the devil, and to deliver all who through fear of death were all their lifetime subject to bondage (2:14–15). Without a body he could not die, and so he took a body. He was made like his brothers in all things, to become a merciful and faithful high priest and to make atonement for the sins of the people (2:17). The title “high priest” appears here for the first time, and the following chapters treat it in detail. The last verse speaks of help for today: since he himself has suffered being tempted, he is able to help those who are tempted (2:18).

@@ -3,8 +3,8 @@ title:
   zh: "读希伯来书 3 章：比摩西更配得荣耀，趁着还有今日"
   en: "Reading Hebrews 3: worthy of more glory than Moses, while it is called today"
 summary:
-  zh: "作者把耶稣和摩西相比：摩西是神家里忠心的仆人，基督是治理这家的儿子。接着他引诗篇 95 篇，用旷野那一代人的失败劝读者不可硬心。"
-  en: "The writer compares Jesus with Moses: Moses was a faithful servant in God's house, Christ the Son over it. Then, quoting Psalm 95, he uses the failure of the wilderness generation to urge his readers not to harden their hearts."
+  zh: "作者把耶稣和摩西相比：摩西是神家里尽忠的仆人，基督是治理这家的儿子。他引诗篇 95 篇，用旷野那一代人的不信劝读者趁着今日彼此相劝。"
+  en: "The author compares Jesus with Moses: Moses was a faithful servant in God's house, and Christ is the Son over it. He cites Psalm 95 and uses the unbelief of the wilderness generation to urge the readers to exhort one another while it is called today."
 unit: read-hebrews-james
 order: 1.5
 minutes: 7
@@ -36,58 +36,48 @@ study:
 hard:
   q: { zh: "第 6 节和第 14 节都说“若……坚持到底”。这是说得救要靠自己坚持吗？", en: "Verses 6 and 14 both say “if we hold … firm to the end.” Does salvation then depend on our own perseverance?" }
   a: { zh: "基督徒对这类经文有不同的读法。有的传统认为，这是真实的条件：信徒可能离弃神，所以要儆醒。有的传统认为，坚持到底是真信心的记号：第 14 节说“就在基督里有分了”，用的是已经成就的说法，坚持显明这件事是真的。两种读法都同意作者的用意：警告是真的，要认真听；信徒也不是单独去坚持，作者马上讲到彼此相劝，下一章又讲到一位体恤我们软弱的大祭司。", en: "Christians read such verses in different ways. Some traditions take the condition as real: believers may fall away from God and so must watch. Others take perseverance as the mark of real faith: verse 14 says “we have become partakers of Christ,” a thing already done, and holding firm shows it to be so. Both readings agree on the writer's purpose: the warning is real and must be heeded, and believers do not persevere alone. He speaks at once of mutual exhortation, and in the next chapter of a high priest who sympathizes with our weaknesses." }
-reflect:
-  - { zh: "“我们……便是他的家了。”把教会看作神的家，你在这个家里是什么位置？", en: "“We are his house.” If the church is God's house, what is your place in it?" }
-  - { zh: "旷野那一代人看见了神的作为四十年，心仍然刚硬。看见神的作为和信靠神，为什么是两回事？", en: "The wilderness generation saw God's deeds for forty years and still hardened their hearts. Why are seeing God's deeds and trusting him two different things?" }
 check:
-  - q: { zh: "作者怎样比较摩西和基督在神家里的身份？", en: "How does the writer compare the positions of Moses and Christ in God's house?" }
+  - q: { zh: "摩西和基督在神的家里各是什么身份（5–6 节）？", en: "What are the standings of Moses and Christ in God's house (verses 5–6)?" }
     options:
-      - { zh: "摩西是仆人，基督是儿子", en: "Moses as a servant, Christ as a Son" }
-      - { zh: "摩西是君王，基督是先知", en: "Moses as king, Christ as prophet" }
-      - { zh: "两人的身份相同", en: "Both hold the same position" }
+      - { zh: "摩西是仆人，基督是儿子", en: "Moses a servant, Christ a Son" }
+      - { zh: "摩西是儿子，基督是仆人", en: "Moses a son, Christ a servant" }
+      - { zh: "两人都是仆人，并无分别", en: "Both servants, with no difference" }
     answer: 0
-    explain: { zh: "两人都尽忠，身份不同。见希伯来书 3:5-6。", en: "Both were faithful; their positions differ. See Hebrews 3:5-6." }
-  - q: { zh: "7–11 节引用的诗篇讲的是以色列人历史上的哪一段？", en: "Which period of Israel's history does the psalm quoted in verses 7–11 recall?" }
+    explain: { zh: "摩西为仆人，在神的全家尽忠；基督为儿子，治理神的家。两位都尽忠，身份不同。", en: "Moses was faithful in all God's house as a servant; Christ is faithful as a Son over God's house. Both were faithful, and their standing differs." }
+  - q: { zh: "作者引的诗篇劝人今日听见神的话要怎样（7–8 节）？", en: "What does the psalm urge when God's voice is heard today (verses 7–8)?" }
     options:
-      - { zh: "出埃及以后在旷野的四十年", en: "The forty years in the wilderness after the exodus" }
-      - { zh: "被掳到巴比伦", en: "The exile in Babylon" }
-      - { zh: "所罗门建殿", en: "Solomon building the temple" }
+      - { zh: "不可硬着心", en: "Do not harden your hearts" }
+      - { zh: "回到埃及去", en: "Go back to Egypt" }
+      - { zh: "等四十年后", en: "Wait forty years" }
     answer: 0
-    explain: { zh: "引文出自诗篇 95:7-11。见希伯来书 3:8-9, 16-17。", en: "The quotation is from Psalm 95:7-11. See Hebrews 3:8-9, 16-17." }
-  - q: { zh: "按第 19 节，那一代人不能进入安息的原因是什么？", en: "According to verse 19, why could that generation not enter the rest?" }
+    explain: { zh: "你们今日若听他的话，就不可硬着心，像在旷野惹他发怒、试探他的时候一样。", en: "Today if you will hear his voice, do not harden your hearts as in the rebellion, in the day of trial in the wilderness." }
+  - q: { zh: "作者叫读者怎样防备心里刚硬（13 节）？", en: "How does the author tell the readers to guard against hardening (verse 13)?" }
+    options:
+      - { zh: "趁着还有今日，天天彼此相劝", en: "Exhort one another daily while it is today" }
+      - { zh: "各人独自持守，不必麻烦别人", en: "Each hold fast alone without troubling others" }
+      - { zh: "等到被罪迷惑以后再回头悔改", en: "Wait until deceived by sin and then repent" }
+    answer: 0
+    explain: { zh: "总要趁着还有今日，天天彼此相劝，免得有人被罪迷惑，心里就刚硬了。", en: "Exhort one another day by day, so long as it is called today, lest anyone be hardened by the deceitfulness of sin." }
+  - q: { zh: "旷野那一代人不能进入安息，原因是什么（19 节）？", en: "Why could the wilderness generation not enter the rest (verse 19)?" }
     options:
       - { zh: "不信", en: "Unbelief" }
-      - { zh: "敌人太强", en: "The enemy was too strong" }
-      - { zh: "路太远", en: "The road was too long" }
+      - { zh: "路远", en: "Distance" }
+      - { zh: "缺粮", en: "Lack of food" }
     answer: 0
-    explain: { zh: "见希伯来书 3:19。", en: "See Hebrews 3:19." }
+    explain: { zh: "他们不能进入安息是因为不信的缘故。他们都经历过出埃及的拯救，却没有走到终点。", en: "They were not able to enter in because of unbelief. All had experienced the rescue from Egypt and yet did not reach the end." }
 ---
 
-## 思想耶稣 | Consider Jesus
+## 比摩西更配得荣耀（1–6 节） | Worthy of more glory than Moses (verses 1–6)
 
-“同蒙天召的圣洁弟兄啊，你们应当思想我们所认为使者、为大祭司的耶稣”（来 3:1）。“使者”原文就是“使徒”，受差遣的人。全本新约只有这里称耶稣为使徒：他是神差到人这里来的，又是替人到神那里去的大祭司。作者叫疲倦的读者做一件事：“思想”他。<br>
-“Therefore, holy brothers, partakers of a heavenly calling, consider the Apostle and High Priest of our confession: Jesus” (Hebrews 3:1). Only here in the New Testament is Jesus called an apostle, one who is sent: he is sent from God to us, and as high priest goes to God for us. The writer gives weary readers one thing to do: “consider” him.
+前两章说儿子超过天使，这里说他超过摩西。作者称读者为同蒙天召的圣洁弟兄，叫他们思想耶稣（1 节）。“思想”是定睛细看的意思，这是全书对付灰心的办法。作者没有贬低摩西。摩西在神的全家尽忠，这是民数记 12:7 里神亲口说的，耶稣也为那设立他的尽忠（2 节）。分别在于身份。头一个比方是房屋和建造房屋的人：建造的比房屋更尊荣（3 节）。第二个比方是仆人和儿子：摩西为仆人，在神的全家尽忠，为要证明将来必传说的事；基督为儿子，治理神的家（5–6 节）。摩西在家里面，基督在家之上。摩西的事奉指向将来的事，基督就是那将来的事。第 6 节末了说到读者：我们若将可夸的盼望和胆量坚持到底，便是他的家了。这个“若”字怎样理解，本课的“难点”有说明。<br>
+The first two chapters said the Son is above the angels, and here he is above Moses. The author calls the readers holy brothers, partakers of a heavenly calling, and tells them to consider Jesus (verse 1). “Consider” means to fix the eyes and look closely, and this is the book's remedy for discouragement. The author does not belittle Moses. Moses was faithful in all God's house, as God himself said in Numbers 12:7, and Jesus was faithful to him who appointed him (verse 2). The difference lies in standing. The first comparison is a house and its builder: the builder has more honor than the house (verse 3). The second is servant and son: Moses was faithful in all God's house as a servant, for a testimony of things to be spoken afterward; Christ is faithful as a Son over God's house (verses 5–6). Moses is within the house, and Christ is over it. Moses' service pointed to things to come, and Christ is those things. The end of verse 6 turns to the readers: we are his house, if we hold fast our confidence and the glorying of our hope firm to the end. The hard spot in this lesson explains how this “if” is understood.
 
-## 仆人和儿子 | Servant and Son
+## 旷野的鉴戒（7–11 节） | The warning from the wilderness (verses 7–11)
 
-“他为那设立他的尽忠，如同摩西在神的全家尽忠一样”（来 3:2）。作者先肯定摩西。民数记里神亲自说过摩西“在我全家尽忠”（民 12:7）。然后他说：“他比摩西算是更配多得荣耀，好像建造房屋的比房屋更尊荣”（来 3:3）。<br>
-He “was faithful to him who appointed him, as also Moses was in all his house” (Hebrews 3:2). The writer first affirms Moses. In Numbers God himself says Moses is faithful in all his house (Numbers 12:7). Then he says, “For he has been counted worthy of more glory than Moses, because he who built the house has more honor than the house” (Hebrews 3:3).
+说到摩西，就想到跟随摩西的那一代人。作者引了诗篇 95:7–11，并且说这是“圣灵有话说”（7 节）。诗篇的话是：你们今日若听他的话，就不可硬着心，像在旷野惹他发怒的时候一样。那一代人看见神的作为有四十年之久，却常常心里迷糊，不晓得神的作为（9–10 节）。神起誓说他们断不可进入他的安息（11 节）。这件事记在民数记 14 章：探子回来报恶信，百姓不肯进迦南。<br>
+Mention of Moses brings to mind the generation that followed him. The author cites Psalm 95:7–11 and says it is what “the Holy Spirit says” (verse 7). The psalm's words are: today if you will hear his voice, do not harden your hearts as in the rebellion in the wilderness. That generation saw God's works for forty years and yet always erred in their heart and did not know his ways (verses 9–10). God swore that they would not enter into his rest (verse 11). The event is recorded in Numbers 14: the spies brought back a bad report and the people refused to enter Canaan.
 
-区别在身份上：“摩西为仆人，在神的全家诚然尽忠……但基督为儿子，治理神的家”（来 3:5-6）。摩西的工作是“为要证明将来必传说的事”（来 3:5），他指向后来要来的那一位。读者如果为了回到摩西那里而离开基督，就是离开摩西所指向的。<br>
-The difference is one of position: “Moses indeed was faithful in all his house as a servant … but Christ is faithful as a Son over his house” (Hebrews 3:5-6). Moses served “for a testimony of those things which were afterward to be spoken” (Hebrews 3:5); he pointed to the one who was to come. Readers who leave Christ to return to Moses leave the one to whom Moses pointed.
+## 趁着还有今日（12–19 节） | While it is called today (verses 12–19)
 
-## 今日若听他的话 | Today, if you hear his voice
-
-作者引诗篇 95 篇，开头说“圣灵有话说”（来 3:7）。他把几百年前的诗篇当作圣灵此刻对读者说的话。诗里回顾旷野的事：百姓看见了神的作为“有四十年之久”（来 3:9），却一再试探神，结果那一代人没有进入应许之地。<br>
-The writer quotes Psalm 95, introducing it with “even as the Holy Spirit says” (Hebrews 3:7). He treats a psalm centuries old as the Spirit's present word to his readers. The psalm looks back to the wilderness: the people “saw my deeds for forty years” (Hebrews 3:9), yet tested God again and again, and that generation did not enter the promised land.
-
-“弟兄们，你们要谨慎，免得你们中间或有人存着不信的恶心，把永生神离弃了”（来 3:12）。那一代人是从埃及出来的，是经过红海的。有一个好的开头，不能代替走完全程。<br>
-“Beware, brothers, lest perhaps there might be in any one of you an evil heart of unbelief, in falling away from the living God” (Hebrews 3:12). That generation had come out of Egypt and passed through the sea. A good beginning does not take the place of finishing the journey.
-
-## 天天彼此相劝 | Exhort one another daily
-
-防备的办法很具体：“总要趁着还有今日，天天彼此相劝，免得你们中间有人被罪迷惑，心里就刚硬了”（来 3:13）。心变硬是慢慢来的，人自己常常觉察不到，所以需要别人。“天天”说明这件事不能只留给聚会的日子。<br>
-The safeguard is concrete: “exhort one another day by day, so long as it is called “today”, lest any one of you be hardened by the deceitfulness of sin” (Hebrews 3:13). A heart hardens slowly, and the person often does not notice, which is why others are needed. “Day by day” shows that this cannot be left to the days of meeting.
-
-全章用三个问题和一个结论结束。惹神发怒的是谁？是“跟着摩西从埃及出来的众人”（来 3:16）。“这样看来，他们不能进入安息是因为不信的缘故了”（来 3:19）。“读希伯来书 4 章：进入安息，坦然来到施恩的宝座前”一课接着讲这安息。<br>
-The chapter ends with three questions and a conclusion. Who rebelled? “All those who came out of Egypt led by Moses” (Hebrews 3:16). “We see that they weren’t able to enter in because of unbelief” (Hebrews 3:19). The lesson on Hebrews 4 goes on to speak of this rest.
+作者把诗篇用在读者身上。他们要谨慎，免得中间有人存着不信的恶心，把永生神离弃了（12 节）。防备的办法是大家一同做的：总要趁着还有今日，天天彼此相劝，免得有人被罪迷惑，心里就刚硬了（13 节）。心硬是被罪一点一点迷惑成的，所以要天天相劝，并且要彼此相劝，没有人可以独自持守。“今日”这个词从诗篇来，意思是神还在说话，还有机会。第 14 节重复了坚持到底的话。然后作者连问三个问题，每个问题的答案都在旷野（16–18 节）。惹神发怒的是谁？是跟着摩西从埃及出来的众人。神厌烦谁？是那些犯罪、尸首倒在旷野的人。神向谁起誓？是向那些不信从的人。这些人都经历过出埃及的拯救。有一个好的开头，并不保证走到终点。结论在第 19 节：他们不能进入安息，是因为不信的缘故。<br>
+The author applies the psalm to the readers. They are to take care, lest there be in any one of them an evil heart of unbelief, in falling away from the living God (verse 12). The safeguard is something done together: exhort one another day by day, so long as it is called “today,” lest any one be hardened by the deceitfulness of sin (verse 13). A hard heart is produced little by little by sin's deceit, and so exhortation must be daily and mutual; no one can hold fast alone. The word “today” comes from the psalm and means that God is still speaking and there is still opportunity. Verse 14 repeats the words about holding fast to the end. Then the author asks three questions in a row, and the answer to each lies in the wilderness (verses 16–18). Who provoked God? All those who came out of Egypt led by Moses. With whom was God displeased? Those who sinned, whose bodies fell in the wilderness. To whom did God swear? To those who were disobedient. All of them had experienced the rescue from Egypt. A good beginning does not guarantee reaching the end. The conclusion is in verse 19: they were not able to enter in because of unbelief.
