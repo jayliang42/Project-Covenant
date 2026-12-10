@@ -49,8 +49,8 @@ For every lesson:<br>
 How the numbers are counted: only Chinese characters count. The Chinese half of each line is the text before `<br>`. A quotation is the text inside “ ” that holds six or more Chinese characters. Explanation is the body minus quotations.<br>
 数字的口径：只算汉字。每一行 `<br>` 之前是中文。“引文”是“”里 6 个汉字以上的内容。“讲解”是正文减去引文。
 
-`template-baseline.json` lists the lessons that do not meet a rule yet. A lesson outside the list must pass. A lesson in the list that now passes must be taken out, so the list only shrinks. Each run prints how many lessons are left for each rule; progress notes should quote that output.<br>
-`template-baseline.json` 记着现在还不达标的课。不在名单里的课必须达标。名单里的课达标以后必须从名单里删掉，所以名单只减不增。每次运行都会打印各条规则还剩多少课，进度记录应当引用这个输出。
+`template-baseline.json` used to list the lessons that did not meet a rule yet. The list reached zero on 2026-12-10 and the file was removed, so every lesson must now pass every rule. Do not bring the file back to let a lesson through; fix the lesson.<br>
+`template-baseline.json` 原来记着还不达标的课。名单在 2026-12-10 清空，文件已经删除，现在每一课都必须通过每一条规则。不要为了放行某一课把文件加回来，要改课文。
 
 <a id="new-verses"></a>
 ## Cite a New Verse | 引用新的经文

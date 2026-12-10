@@ -1,4 +1,0 @@
-{
- "note": "Lessons that do not meet a template rule yet. check_lessons.py lets these through and fails on any other lesson. Take a lesson out when it is fixed; never add one.",
- "lessons": {}
-}
