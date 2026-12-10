@@ -41,6 +41,10 @@ check:
     answer: 2
     explain: { zh: "见启示录 3:15-16。接着耶稣说：“我站在门外叩门”（启 3:20）。", en: "See Revelation 3:15-16. Then Jesus says, “I stand at the door and knock” (Revelation 3:20)." }
 sources:
+  - label: { zh: "司可福串珠圣经启示录 1 章注释（1917，Bible Study Tools）", en: "Scofield Reference Notes on Revelation 1 (1917, Bible Study Tools)" }
+    url: "https://www.biblestudytools.com/commentaries/scofield-reference-notes/revelation/revelation-1.html"
+    kind: primary
+    supports: { zh: "历史派读法的一例：七封信显示从约主后 96 年到末了教会历史的七个阶段", en: "An example of the historicist reading: seven phases of church history from about AD 96 to the end" }
   - label: { zh: "亚细亚的七个教会（维基百科）", en: "Seven churches of Asia (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Seven_churches_of_Asia"
 ---

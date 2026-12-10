@@ -41,6 +41,14 @@ check:
     answer: 1
     explain: { zh: "传道书说：“你向神许愿，偿还不可迟延……你许愿不还，不如不许”（传 5:4-5）。在神面前说话要谨慎。", en: "Ecclesiastes says when you vow a vow to God, don't delay to pay it; it is better not to vow than to vow and not pay (Ecclesiastes 5:4-5). Words before God call for care." }
 sources:
+  - label: { zh: "《威斯敏斯特信条》第 22 章", en: "Westminster Confession of Faith, chapter 22" }
+    url: "https://bpc.org/wcf-ch-22"
+    kind: primary
+    supports: { zh: "另一种看法：合法的起誓是敬拜的一部分，在新约之下也有圣经根据", en: "The other view: a lawful oath is part of religious worship and is warranted under the New Testament" }
+  - label: { zh: "《施莱特海姆信条》1527（英译，anabaptists.org）", en: "Schleitheim Confession, 1527 (English translation, anabaptists.org)" }
+    url: "https://anabaptists.org/history/schleith.html"
+    kind: primary
+    supports: { zh: "第 7 条按马太福音 5 章禁止起誓", en: "Article 7 forbids oaths on the basis of Matthew 5" }
   - label: { zh: "誓言（维基百科）", en: "Oath (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Oath"
 ---

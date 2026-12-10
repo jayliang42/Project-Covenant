@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "见马太福音 4:5-7。魔鬼引用诗篇 91 篇，却断章取义；耶稣用整本圣经的教导来回应。", en: "See Matthew 4:5-7. The devil quoted Psalm 91 out of context; Jesus answered from the wider teaching of Scripture." }
 sources:
+  - label: { zh: "IVP 新约注释：马太福音 4:1–11“神的儿子通过试验”（Bible Gateway）", en: "IVP New Testament Commentary, Matthew 4:1–11, “God's Son Passes the Test” (Bible Gateway)" }
+    url: "https://biblegateway.com/resources/ivp-nt/Gods-Son-Passes-Test"
+    kind: reference
+    supports: { zh: "耶稣在旷野成功了，以色列在那里失败了；三次回答都引用以色列没有遵守的申命记诫命", en: "Jesus succeeded in the wilderness where Israel failed, quoting three commands from Deuteronomy that Israel did not keep" }
   - label: { zh: "耶稣受试探（维基百科）", en: "Temptation of Christ (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Temptation_of_Christ"
 ---

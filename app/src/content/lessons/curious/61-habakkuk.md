@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "哈巴谷书 2:4 的这句话在新约被引用三次：罗马书 1:17、加拉太书 3:11 和希伯来书 10:38。宗教改革时期，马丁·路德特别看重罗马书 1:17 这句。", en: "Habakkuk 2:4 is quoted three times in the New Testament: Romans 1:17, Galatians 3:11 and Hebrews 10:38. During the Reformation Martin Luther gave Romans 1:17 special weight." }
 sources:
+  - label: { zh: "F. Gigot，“哈巴谷”（《天主教百科全书》1910，New Advent）", en: "F. Gigot, “Habacuc” (Catholic Encyclopedia, 1910, New Advent)" }
+    url: "https://www.newadvent.org/cathen/07097a.htm"
+    kind: reference
+    supports: { zh: "先知很可能活动于主前 7 世纪末，书中迦勒底人的情形最符合主前 605–600 年", en: "The prophet probably flourished toward the end of the seventh century BC; the picture of the Chaldeans fits 605–600 BC best" }
   - label: { zh: "哈巴谷书（维基百科）", en: "Book of Habakkuk (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Habakkuk"
 ---

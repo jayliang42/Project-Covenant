@@ -41,6 +41,10 @@ check:
     answer: 0
     explain: { zh: "见使徒行传 8:32-35。腓利“从这经上起，对他传讲耶稣”。", en: "See Acts 8:32-35. Philip, “beginning from this Scripture, preached to him about Jesus.”" }
 sources:
+  - label: { zh: "Charles Souvay，“以赛亚”（《天主教百科全书》1910，New Advent）", en: "Charles Souvay, “Isaias” (Catholic Encyclopedia, 1910, New Advent)" }
+    url: "https://www.newadvent.org/cathen/08179b.htm"
+    kind: reference
+    supports: { zh: "大多数现代非天主教学者认为 40–66 章出自后来的作者；1908 年宗座圣经委员会认为这不足以证明", en: "Most modern non-Catholic scholars assign chapters 40–66 to a later writer; the 1908 Pontifical Biblical Commission held this unproven" }
   - label: { zh: "以赛亚书（维基百科）", en: "Book of Isaiah (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Isaiah"
 ---
