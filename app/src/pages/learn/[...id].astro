@@ -10,6 +10,7 @@ import Verses from '../../components/Verses.astro';
 import { RELATED_BRIDGES } from '../../data/related';
 import { loadGlossary } from '../../lib/glossary.mjs';
 import { termsIn } from '../../lib/rehype-glossary.mjs';
+import { libraryForBook, MINOR_PROPHETS_OVERVIEW } from '../../data/book-library';
 
 export async function getStaticPaths() {
   const tracks = await loadTracks();
@@ -64,6 +65,18 @@ const splitTitle = (s?: string) => {
 };
 const [mainZh, subZh] = splitTitle(d.title.zh)!;
 const [mainEn, subEn] = splitTitle(d.title.en) || ['', ''];
+// "Go deeper": what the lesson itself lists, then the library documents for its book (chapter readings and book guides).
+// A guide to many books at once (the twelve Minor Prophets) gets the shared documents without a link per book.
+const guideBooks = d.unit.startsWith('guides-') ? books : [];
+const tableDocs = scope ? libraryForBook(scope.book) : guideBooks.length > 2 ? [...(guideBooks.every((b) => b.group === 'minor') ? [MINOR_PROPHETS_OVERVIEW] : []), ...libraryForBook(guideBooks[0], false)] : guideBooks.flatMap((b) => libraryForBook(b));
+// One link per library document: skip a table entry when the lesson already links that file (any section).
+const fileOf = (p: string) => p.split('#')[0];
+const handFiles = new Set(d.further.map((f) => fileOf(f.path)));
+const tablePaths = new Set<string>();
+const further = [
+  ...d.further,
+  ...tableDocs.filter((x) => !handFiles.has(fileOf(x.path)) && !tablePaths.has(x.path) && (tablePaths.add(x.path), true)).map((x) => ({ path: x.path, label: x.label, why: undefined })),
+];
 // "Words in this lesson": the first glossary terms the lesson's text uses (at most five).
 const glossary = new Map(loadGlossary().terms.map((t) => [t.id, t]));
 const words = termsIn(lesson.body || '').map((w) => glossary.get(w)!).filter(Boolean);
@@ -237,11 +250,11 @@ import QNote from '../../components/QNote.astro';
       </section>
     )}
 
-    {d.further.length > 0 && (
+    {further.length > 0 && (
       <section class="further">
         <h2 class="block-title"><Icon name="library" size={18} /><T zh="想读得更深" en="Go deeper" /></h2>
         <ul>
-          {d.further.map((f) => { const link = libraryLink(f.path); return (
+          {further.map((f) => { const link = libraryLink(f.path); return (
             <li>
               <a href={link.href} target={link.external ? '_blank' : undefined} rel={link.external ? 'noopener' : undefined}>
                 <span class="further-copy">
