@@ -40,10 +40,17 @@ const scripture = z.object({
   text: text.optional(), // only public-domain wording (和合本 1919 / WEB)
 });
 
+// A quiz question. `type` defaults to multiple choice. The other shapes are described in
+// src/lib/quiz.ts; the build checks each one in src/lib/content.ts.
 const question = z.object({
-  q: text,
-  options: z.array(text).min(2).max(5),
-  answer: z.number().int().min(0),
+  type: z.enum(['choice', 'order', 'match', 'cloze']).default('choice'),
+  q: text.optional(),
+  options: z.array(text).max(5).default([]),
+  answer: z.number().int().min(0).default(0),
+  items: z.array(text).default([]), // order: written in the right order
+  pairs: z.array(z.object({ left: text, right: text })).default([]), // match
+  verse: z.string().optional(), // cloze: refEn of one of this lesson's scripture blocks
+  blank: text.optional(), // cloze: the words taken out of that verse
   explain: text.optional(),
 });
 

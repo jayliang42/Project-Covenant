@@ -74,6 +74,7 @@ const questionGroups = d.study
   : [];
 const trackTitleOf = (l: LessonEntry) => byId.get(l.id)!.track.data.title;
 import { lessonDates } from '../../lib/updated.mjs';
+import { bi, prepare, quizHtml } from '../../lib/quiz';
 const updated = lessonDates().get(lesson.id)?.slice(0, 7);
 import QNote from '../../components/QNote.astro';
 ---
@@ -192,18 +193,12 @@ import QNote from '../../components/QNote.astro';
       <section class="checks">
         <h2 class="block-title"><Icon name="quiz" size={18} /><T zh="小测验" en="Quick check" /></h2>
         {d.check.map((q, qi) => (
-          <div class="quiz" data-quiz data-answer={q.answer} data-lesson={lesson.id} data-qi={qi}>
-            <p class="quiz-q"><span class="quiz-n">{qi + 1}</span><span><Bi text={q.q} /></span></p>
-            <div class="quiz-options">
-              {q.options.map((o, oi) => <button type="button" data-option={oi}><Bi text={o} /></button>)}
-            </div>
-            <p class="quiz-result" data-quiz-result hidden>
-              <strong class="right-msg"><T zh="答对了。" en="Correct." /></strong>
-              <strong class="wrong-msg"><T zh="再想想，正确答案已标出。" en="Not quite. The right answer is marked." /></strong>
-              {q.explain && <> <Bi text={q.explain} /></>}
-              {explainQuotes[qi] && <span class="explain-quote"><Bi text={{ zh: explainQuotes[qi]!.zh, en: explainQuotes[qi]!.en }} /></span>}
-            </p>
-          </div>
+          <Fragment set:html={quizHtml(prepare(q, d.scripture), {
+            n: qi + 1,
+            lessonId: lesson.id,
+            qi,
+            after: explainQuotes[qi] ? `<span class="explain-quote">${bi({ zh: explainQuotes[qi]!.zh, en: explainQuotes[qi]!.en })}</span>` : '',
+          })} />
         ))}
       </section>
     )}

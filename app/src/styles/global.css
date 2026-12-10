@@ -548,6 +548,33 @@ html:not([data-lang-mode="both"]) .prose h2 .lang-seg { display: inline; }
 .quiz .right-msg { color: var(--good); }
 .quiz .wrong-msg { color: var(--bad); }
 .quiz.answered-right .wrong-msg, .quiz.answered-wrong .right-msg { display: none; }
+/* order: tap the items one by one; match: one list per item */
+.quiz-order { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.quiz-order button {
+  width: 100%; display: flex; align-items: center; gap: 12px; text-align: left; font: inherit; color: var(--text);
+  background: var(--bg); border: 1.5px solid transparent; border-radius: var(--radius-sm); padding: 10px 16px; cursor: pointer; min-height: 48px;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+.quiz-order button:hover:not(:disabled) { border-color: var(--accent-text); }
+.quiz-order button:disabled { cursor: default; }
+.quiz-order button.picked { border-color: var(--accent-text); }
+.quiz-order button.correct { border-color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
+.quiz-order button.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 10%, transparent); }
+.quiz-pick {
+  flex: none; width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--line);
+  display: grid; place-items: center; font-size: 0.82rem; font-weight: 700;
+}
+.quiz-order button.picked .quiz-pick, .quiz-order button:disabled .quiz-pick { border-color: transparent; background: color-mix(in srgb, var(--accent-text) 13%, transparent); color: var(--accent-text); }
+.quiz-match { display: grid; gap: 8px; }
+.quiz-pair {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 12px; align-items: center;
+  background: var(--bg); border: 1.5px solid transparent; border-radius: var(--radius-sm); padding: 8px 12px 8px 16px;
+}
+.quiz-pair select { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 8px 10px; min-height: 44px; max-width: 100%; }
+.quiz-pair.correct { border-color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
+.quiz-pair.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 10%, transparent); }
+.quiz-tools { margin: 10px 0 0; }
+@media (max-width: 520px) { .quiz-pair { grid-template-columns: 1fr; gap: 6px; padding: 10px 12px; } }
 
 .further a {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
