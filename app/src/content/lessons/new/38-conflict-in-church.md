@@ -30,7 +30,7 @@ check:
     options:
       - { zh: "趁只有两个人的时候，去跟他说", en: "Go and tell him privately" }
       - { zh: "先告诉其他弟兄姊妹", en: "Tell other members first" }
-      - { zh: "在网上公开说出来", en: "Post about it publicly online" }
+      - { zh: "在网上向众人公开说出来", en: "Post it online for everyone to see" }
     answer: 0
     explain: { zh: "见马太福音 18:15。如果对方不听，再带一两个人同去（太 18:16）。", en: "See Matthew 18:15. If they will not listen, take one or two others along (Matthew 18:16)." }
   - q: { zh: "如果有人在教会里受到虐待或人身威胁，应该怎样做？", en: "If someone in the church is being abused or physically threatened, what should be done?" }

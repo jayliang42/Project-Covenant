@@ -34,7 +34,7 @@ check:
   - q: { zh: "主后 431 年以弗所会议支持称马利亚为 Theotokos（“生神者”或“神之母”），主要是为了说明什么？", en: "The Council of Ephesus in 431 upheld calling Mary Theotokos (“God-bearer”). What was this mainly meant to affirm?" }
     options:
       - { zh: "她所生的是神的儿子，耶稣是一个位格", en: "The one she bore is God's Son, one person" }
-      - { zh: "马利亚自己有神性", en: "Mary herself is divine" }
+      - { zh: "马利亚自己也是有神性的", en: "Mary herself is also divine" }
       - { zh: "马利亚是三位一体的一位", en: "Mary is a member of the Trinity" }
     answer: 0
     explain: { zh: "这个称号首先是关于耶稣的说法。聂斯脱利反对这个称号，会议认为他的看法分开了基督的神性和人性。", en: "The title is first of all a statement about Jesus. Nestorius objected to it, and the council judged that his view divided Christ's divinity from his humanity." }

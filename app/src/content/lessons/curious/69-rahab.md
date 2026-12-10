@@ -35,7 +35,7 @@ check:
     explain: { zh: "喇合对探子说，她听见神使红海干了，人心就消化了，因为“耶和华─你们的神本是上天下地的神”（书 2:11）。一个迦南妇女，在以色列人进城之前就承认了耶和华。", en: "Rahab told the spies that hearing how God dried up the Red Sea, their hearts melted, “for Yahweh your God, he is God in heaven above, and on earth beneath” (Joshua 2:11). A Canaanite woman confessed Yahweh before Israel even entered the city." }
   - q: { zh: "新约在哪里提到喇合？", en: "Where does the New Testament mention Rahab?" }
     options:
-      - { zh: "使徒行传和启示录", en: "Acts and Revelation" }
+      - { zh: "使徒行传、罗马书和启示录", en: "Acts, Romans and Revelation" }
       - { zh: "马太福音的家谱、希伯来书和雅各书", en: "Matthew's genealogy, Hebrews and James" }
       - { zh: "路加福音的家谱和罗马书", en: "Luke's genealogy and Romans" }
     answer: 1

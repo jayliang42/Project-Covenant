@@ -33,7 +33,7 @@ reflect:
 check:
   - q: { zh: "撒玛利亚妇人为什么对耶稣向她要水喝感到惊讶？", en: "Why was the Samaritan woman surprised that Jesus asked her for a drink?" }
     options:
-      - { zh: "因为井里没有水", en: "Because the well was dry" }
+      - { zh: "因为那口井里早已没有水", en: "Because that well had long been dry" }
       - { zh: "因为犹太人和撒玛利亚人没有来往", en: "Because Jews had no dealings with Samaritans" }
       - { zh: "因为耶稣带着自己的水", en: "Because Jesus had water of his own" }
     answer: 1

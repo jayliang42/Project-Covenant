@@ -30,7 +30,7 @@ check:
     options:
       - { zh: "对神的惧怕和逃避", en: "Fear and avoidance of God" }
       - { zh: "没有后悔的懊悔，以致得救", en: "Repentance leading to salvation without regret" }
-      - { zh: "一辈子的自责", en: "Lifelong self-blame" }
+      - { zh: "一辈子放不下的自责", en: "Self-blame that never lets go" }
     answer: 1
     explain: { zh: "哥林多后书 7:10 说，依着神的意思忧愁，就生出没有后悔的懊悔来，以致得救；但世俗的忧愁是叫人死。健康的悔改带人向前，世俗的忧愁让人困在原地。", en: "2 Corinthians 7:10: godly sorrow produces repentance that leads to salvation and leaves no regret, but worldly sorrow produces death. Healthy repentance moves us forward; worldly sorrow keeps us stuck." }
   - q: { zh: "彼得三次不认主以后，复活的耶稣怎样对待他？", en: "After Peter denied Jesus three times, how did the risen Jesus treat him?" }

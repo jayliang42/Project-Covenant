@@ -3,7 +3,7 @@ title:
   zh: "收割的主线：从“稼穑不停息”到“地上的庄稼已经熟透”"
   en: "The harvest thread: from “seed time and harvest” to “the harvest of the earth is ripe”"
 summary:
-  zh: "从“稼穑不停息”、初熟的一捆和留给穷人的田角，到“庄稼多，工人少”和最后的收割。收割的主线讲神的信实、慷慨、宣教和审判。"
+  zh: "从稼穑不停息的应许、初熟的一捆和留给穷人的田角，到耶稣说庄稼多而工人少，和最后的收割。收割的主线讲神的信实、慷慨、宣教和审判。"
   en: "From the promise of seedtime and harvest, firstfruits and gleanings for the poor, to a plentiful harvest with few workers and the final reaping. The harvest thread: God's faithfulness, generosity, mission and judgment."
 unit: images-2
 order: 12

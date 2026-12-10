@@ -30,7 +30,7 @@ check:
     options:
       - { zh: "这货财是我力量、我能力得来的", en: "My power got me this wealth" }
       - { zh: "我们还缺少很多东西", en: "We still lack much" }
-      - { zh: "我们要回埃及去", en: "Let us return to Egypt" }
+      - { zh: "我们要回到埃及地去", en: "Let us go back to the land of Egypt" }
     answer: 0
     explain: { zh: "摩西警告以色列人，吃得饱足、房屋财物加增以后，恐怕心里说：这货财是我力量、我能力得来的。要记念耶和华你的神，因为得货财的力量是他给你的（申 8:12-18）。", en: "Moses warned that when Israel was full and prosperous they might say, “My power and the might of my hand has gotten me this wealth.” Remember Yahweh, for he gives the power to get wealth (Deuteronomy 8:12-18)." }
   - q: { zh: "保罗说他学会了什么秘诀？", en: "What secret did Paul say he had learned?" }

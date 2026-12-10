@@ -34,8 +34,8 @@ check:
   - q: { zh: "利未记 17–26 章常被学者称为什么？它反复出现的一句话是什么？", en: "What do scholars often call Leviticus 17–26, and what line recurs in it?" }
     options:
       - { zh: "“圣洁法典”，反复说“你们要圣洁，因为我耶和华你们的神是圣洁的”", en: "The “Holiness Code,” repeating “You shall be holy; for I, Yahweh your God, am holy”" }
-      - { zh: "“智慧书”，反复说“敬畏耶和华是智慧的开端”", en: "The “wisdom book,” repeating “The fear of Yahweh is the beginning of wisdom”" }
-      - { zh: "“君王法典”，反复说“王要怎样治理”", en: "The “royal code,” repeating how the king should rule" }
+      - { zh: "“智慧之书”，反复说“敬畏耶和华是智慧的开端”", en: "The “book of wisdom,” repeating “The fear of Yahweh is the beginning of wisdom”" }
+      - { zh: "“君王法典”，反复说“王要怎样治理他的百姓”", en: "The “royal code,” repeating how the king should rule his people" }
     answer: 0
     explain: { zh: "这一部分把圣洁从祭坛延伸到日常生活：性、邻舍关系、生意、节期、土地。彼得前书 1:16 引用了这句话。", en: "This section extends holiness from the altar into everyday life: sexuality, neighbours, business, festivals, and land. 1 Peter 1:16 quotes the line." }
   - q: { zh: "耶稣说“爱人如己”是第二条最大的诫命。这句话最早出自哪里？", en: "Jesus called “love your neighbor as yourself” the second greatest commandment. Where does it first appear?" }

@@ -34,7 +34,7 @@ check:
   - q: { zh: "按罗马总督普林尼（约主后 112 年）给皇帝图拉真的信，基督徒聚会时做什么？", en: "According to the Roman governor Pliny's letter to Emperor Trajan (about AD 112), what did Christians do when they met?" }
     options:
       - { zh: "夜间聚会讨论罗马的政局", en: "Met at night to discuss politics" }
-      - { zh: "每天在神庙外公开讲道", en: "Preached daily outside temples" }
+      - { zh: "每天在神庙外面公开讲道", en: "Preached publicly outside the temples every day" }
       - { zh: "天亮前聚会唱诗赞美基督，立誓不行恶", en: "Met before dawn to sing to Christ and vowed to do no wrong" }
     answer: 2
     explain: { zh: "普林尼处死了坚持不放弃信仰的人。图拉真回信说，不要主动搜捕基督徒，也不要接受匿名的指控。", en: "Pliny executed those who refused to give up their faith. Trajan replied that Christians were not to be sought out, and anonymous accusations were not to be accepted." }

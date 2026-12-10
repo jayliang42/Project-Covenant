@@ -36,7 +36,7 @@ check:
   - q: { zh: "保罗在哥林多后书 1 章怎样描述他在亚细亚的经历？", en: "How does Paul describe his experience in Asia in 2 Corinthians 1?" }
     options:
       - { zh: "一切都顺利，没有遇到困难", en: "Everything went smoothly" }
-      - { zh: "他从来没有觉得软弱", en: "He never felt weak" }
+      - { zh: "他在那里从来没有觉得软弱", en: "He never felt weak there" }
       - { zh: "被压太重，力不能胜，连活命的指望都绝了", en: "Crushed beyond strength, despairing of life" }
     answer: 2
     explain: { zh: "保罗说，他们在亚细亚遭遇苦难，被压太重，力不能胜，甚至连活命的指望都绝了（林后 1:8），这是叫他们不靠自己，只靠叫死人复活的神（1:9）。使徒也会到绝望的边缘。若你也有活不下去的念头，请尽快联系身边可信任的人或当地的危机热线。", en: "Paul says that in Asia they were burdened beyond their strength, so that they despaired even of life (2 Corinthians 1:8), that they might rely on God who raises the dead (1:9). Even apostles came near despair. If you have thoughts of not wanting to live, please contact someone you trust or a local crisis line soon." }

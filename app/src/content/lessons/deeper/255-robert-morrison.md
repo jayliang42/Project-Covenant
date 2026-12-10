@@ -38,7 +38,7 @@ check:
       - { zh: "外国人不能公开传教，这职位让他留在中国", en: "Foreigners couldn't openly evangelize; the post let him stay" }
       - { zh: "伦敦会要他用薪水支持差会", en: "The LMS wanted his salary to fund the mission" }
     answer: 1
-    explain: { zh: "他在 1809 年被聘为东印度公司的翻译。", en: "He was appointed translator to the East India Company in 1809." }
+    explain: { zh: "那时外国人不能公开传教。他在 1809 年被聘为东印度公司的翻译，才得以留在中国。", en: "Foreigners could not preach openly then. He was appointed translator to the East India Company in 1809, which let him stay in China." }
   - q: { zh: "第一位中国新教信徒是谁？", en: "Who was the first Chinese Protestant believer?" }
     options:
       - { zh: "蔡高，1814 年受洗", en: "Cai Gao, baptised in 1814" }

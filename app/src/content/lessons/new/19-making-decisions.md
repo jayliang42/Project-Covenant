@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "求神，神厚赐与众人，也不斥责人", en: "Ask God, who gives to all liberally and without reproach" }
       - { zh: "等一个特别的梦或记号", en: "Wait for a special dream or sign" }
-      - { zh: "随自己的感觉走", en: "Follow whatever feels right" }
+      - { zh: "随着自己的感觉去行", en: "Go by whatever feels right" }
     answer: 0
     explain: { zh: "圣经直接应许神会把智慧赐给求的人。神给智慧，常常是借着他的话、别人的建议和对情况的了解。", en: "Scripture directly promises that God gives wisdom to those who ask. God often gives it through his word, the advice of others, and a clear view of the situation." }
   - q: { zh: "箴言 15:22 对做计划的人说了什么？", en: "What does Proverbs 15:22 say to people making plans?" }

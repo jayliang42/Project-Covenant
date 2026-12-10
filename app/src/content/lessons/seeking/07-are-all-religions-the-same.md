@@ -35,9 +35,9 @@ check:
     explain: { zh: "保罗从这座坛说起，承认雅典人在寻求，然后告诉他们自己所认识的神（徒 17:23）。他先尊重听众，再清楚说出自己的信仰。", en: "Paul began with this altar, acknowledged that the Athenians were searching, and then told them about the God he knew (Acts 17:23). He respected his listeners first and then stated his own faith clearly." }
   - q: { zh: "下面哪一项是基督教和许多宗教明显不同的地方？", en: "Which of these sets Christianity clearly apart from many religions?" }
     options:
-      - { zh: "它教人要诚实、孝顺、帮助别人", en: "It teaches honesty, respect for parents, and helping others" }
+      - { zh: "它教导人要诚实、孝顺父母、帮助别人", en: "It teaches honesty, respect for parents, and helping other people" }
       - { zh: "它说人得救靠神的恩典，中心是一位死而复活的人", en: "It says people are saved by God's grace, and its centre is a man who died and rose again" }
-      - { zh: "它有经典和祈祷", en: "It has scriptures and prayer" }
+      - { zh: "它有自己的经典，也教导人要祈祷", en: "It has its own scriptures and teaches people to pray" }
     answer: 1
     explain: { zh: "许多宗教都有经典、祈祷和道德教导。基督教的特别之处，在于它说人靠恩典得救，并且把整个信仰放在耶稣复活这件历史事件上（林前 15:17）。", en: "Many religions have scriptures, prayer, and moral teaching. Christianity stands out in saying people are saved by grace and in resting the whole faith on a historical event, Jesus' resurrection (1 Corinthians 15:17)." }
 further:

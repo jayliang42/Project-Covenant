@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "基督借着死和复活战胜了罪、死亡和魔鬼的权势", en: "Christ defeated the powers of sin, death, and the devil through his death and resurrection" }
       - { zh: "十字架只是一个好榜样，没有别的意义", en: "The cross is only a good example, with no other meaning" }
-      - { zh: "耶稣其实没有死", en: "Jesus did not really die" }
+      - { zh: "耶稣其实没有死在十字架上", en: "Jesus did not really die on the cross" }
     answer: 0
     explain: { zh: "经文根据如“既将一切执政的、掌权的掳来……就仗着十字架夸胜”（西 2:15），以及基督“借着死败坏那掌死权的”（来 2:14）。", en: "Its scriptural basis includes Colossians 2:15, where Christ disarmed the powers and triumphed over them, and Hebrews 2:14, where through death he would “bring to nothing him who had the power of death.”" }
   - q: { zh: "下面哪一种说法比较合适？", en: "Which statement is most fitting?" }

@@ -30,7 +30,7 @@ check:
     options:
       - { zh: "这事该交给罗马巡抚审判", en: "This should go to the Roman governor" }
       - { zh: "你们中间谁没有罪，谁就先拿石头打她", en: "Let whoever is without sin throw the first stone" }
-      - { zh: "照摩西的律法处理吧", en: "Deal with her by Moses' law" }
+      - { zh: "你们就照摩西的律法处理吧", en: "Then deal with her by Moses’ law" }
     answer: 1
     explain: { zh: "文士和法利赛人想试探耶稣。他起初弯腰用指头在地上画字，后来说：“你们中间谁是没有罪的，谁就可以先拿石头打她”（约 8:7）。他们从老到少一个一个地出去了。耶稣对妇人说：“我也不定你的罪。去吧，从此不要再犯罪了。”", en: "The scribes and Pharisees were testing Jesus. He stooped and wrote on the ground, then said, “He who is without sin among you, let him throw the first stone at her” (John 8:7). They left one by one, from the oldest. Jesus told her, “Neither do I condemn you. Go your way. From now on, sin no more.”" }
   - q: { zh: "关于这段经文，古抄本的情况怎样？", en: "What is the situation of this passage in the ancient manuscripts?" }

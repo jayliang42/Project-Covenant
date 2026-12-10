@@ -39,7 +39,7 @@ check:
       - { zh: "神没有提到这件事", en: "God does not mention it" }
       - { zh: "神说这不是他所吩咐的", en: "God says he never commanded it" }
     answer: 2
-    explain: { zh: "利未记 18:21 也禁止把儿女献给摩洛。", en: "Leviticus 18:21 also forbids giving children to Molech." }
+    explain: { zh: "耶利米书 7:31 里神说这不是他所吩咐的，也不是他心所起的意。利未记 18:21 也禁止把儿女献给摩洛。", en: "In Jeremiah 7:31 God says he did not command it, nor did it come into his mind. Leviticus 18:21 also forbids giving children to Molech." }
 sources:
   - label: { zh: "迈蒙尼德《迷途指津》第三部第 24 章（Friedländer 英译，sacred-texts）", en: "Maimonides, Guide for the Perplexed III.24 (Friedländer translation, sacred-texts)" }
     url: "https://sacred-texts.com/jud/gfp/gfp160.htm"

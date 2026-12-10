@@ -3,8 +3,8 @@ title:
   zh: "门的主线：从方舟的门到“我站在门外叩门”"
   en: "The door thread: from the ark's door to “I stand at the door and knock”"
 summary:
-  zh: "从“罪伏在门前”、方舟的门、逾越节的门框，到“我就是门”和“我站在门外叩门”。门的主线。"
-  en: "From sin crouching at the door, the door of the ark and the Passover doorposts, to “I am the door” and “I stand at the door and knock.” The door thread."
+  zh: "从“罪伏在门前”、方舟的门、逾越节的门框，到耶稣自称是门，又说他站在门外叩门。门的主线。"
+  en: "From sin crouching at the door, the door of the ark and the Passover doorposts, to Jesus calling himself the door and saying he stands at the door and knocks. The door thread."
 unit: images-3
 order: 2
 minutes: 6

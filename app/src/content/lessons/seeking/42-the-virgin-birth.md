@@ -39,7 +39,7 @@ check:
       - { zh: "希伯来文用词和马太所引希腊文译本不同", en: "The Hebrew word differs from the Greek version Matthew quotes" }
       - { zh: "这节经文其实不在以赛亚书里", en: "The verse is not in Isaiah" }
     answer: 1
-    explain: { zh: "希伯来文是 almah，希腊文七十士译本是 parthenos。", en: "The Hebrew is almah; the Greek Septuagint has parthenos." }
+    explain: { zh: "以赛亚书 7:14 的希伯来文用词是 almah，马太所引的希腊文七十士译本用的是 parthenos。", en: "The Hebrew word in Isaiah 7:14 is almah; the Greek Septuagint, which Matthew quotes, has parthenos." }
 sources:
   - label: { zh: "沙夫《基督教信经》：尼西亚-君士坦丁堡信经（CCEL）", en: "Schaff, Creeds of Christendom: the Niceno-Constantinopolitan Creed (CCEL)" }
     url: "https://ccel.org/ccel/schaff/creeds1.iv.iii.html"

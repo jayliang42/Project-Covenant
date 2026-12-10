@@ -35,7 +35,7 @@ check:
     explain: { zh: "十字架刑又痛苦又公开，是用来羞辱人、警告人的。所以保罗说，传钉十字架的基督“在犹太人为绊脚石，在外邦人为愚拙”（林前 1:23）。", en: "Crucifixion was painful and public, meant to shame and to warn. That is why Paul says that preaching Christ crucified was “a stumbling block to Jews, and foolishness to Greeks” (1 Corinthians 1:23)." }
   - q: { zh: "耶稣断气的时候，《马可福音》记载圣殿里发生了什么？", en: "According to Mark, what happened in the temple when Jesus died?" }
     options:
-      - { zh: "圣殿倒塌了", en: "The temple collapsed" }
+      - { zh: "圣殿的墙和柱子都倒塌了", en: "The walls and pillars of the temple collapsed" }
       - { zh: "殿里的幔子从上到下裂为两半", en: "The veil of the temple was torn in two from top to bottom" }
       - { zh: "大祭司宣布耶稣无罪", en: "The high priest declared Jesus innocent" }
     answer: 1

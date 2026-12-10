@@ -3,8 +3,8 @@ title:
   zh: "约翰福音（四）：成了！我的主，我的神！你跟从我吧！（18–21 章）"
   en: "John (4): It is finished! My Lord and my God! Follow me! (chapters 18–21)"
 summary:
-  zh: "约翰福音 18–21 章：耶稣被捕受审、钉十字架说“成了”，复活后叫马利亚的名字，多马说“我的主，我的神”，彼得被挽回。"
-  en: "John 18–21: Jesus arrested, tried and crucified, saying “It is finished”; the risen Lord calls Mary by name, Thomas confesses “My Lord and my God,” and Peter is restored."
+  zh: "约翰福音 18–21 章：耶稣被捕受审、钉十字架说“成了”，复活后叫马利亚的名字，多马认他为主为神，彼得被挽回。"
+  en: "John 18–21: Jesus arrested, tried and crucified, saying “It is finished”; the risen Lord calls Mary by name, Thomas confesses him as Lord and God, and Peter is restored."
 unit: john
 order: 4
 minutes: 9

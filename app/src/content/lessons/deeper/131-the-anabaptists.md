@@ -39,7 +39,7 @@ check:
       - { zh: "巴尔塔撒·胡伯迈尔", en: "Balthasar Hubmaier" }
       - { zh: "门诺·西门斯", en: "Menno Simons" }
     answer: 2
-    explain: { zh: "他在 1536 年离开天主教会，加入重洗派。", en: "He left the Catholic Church and joined the Anabaptists in 1536." }
+    explain: { zh: "门诺会的名字来自门诺·西门斯。他在 1536 年离开天主教会，加入重洗派。", en: "The Mennonites take their name from Menno Simons. He left the Catholic Church and joined the Anabaptists in 1536." }
 sources:
   - label: { zh: "《施莱特海姆信条》（1527，Wenger 英译，华盛顿大学课程网页）", en: "The Schleitheim Confession (1527, Wenger translation, University of Washington course page)" }
     url: "https://courses.washington.edu/hist112/SCHLEITHEIM%20CONFESSION%20OF%20FAITH.htm"

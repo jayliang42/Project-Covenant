@@ -3,8 +3,8 @@ title:
   zh: "成功神学：信心会带来健康和财富吗？"
   en: "The prosperity gospel: does faith bring health and wealth?"
 summary:
-  zh: "“信心够大、奉献够多，神就一定让你健康富足。”成功神学的来历、常用的经文，以及圣经怎样看苦难和财富。"
-  en: "“Enough faith and giving guarantee health and wealth.” Where the prosperity gospel came from, the verses it cites, and what Scripture says about suffering and wealth."
+  zh: "成功神学说，信心够大、奉献够多，神就一定让人健康富足。它的来历、常用的经文，以及圣经怎样看苦难和财富。"
+  en: "The prosperity gospel says that enough faith and giving guarantee health and wealth. Where it came from, the verses it cites, and what Scripture says about suffering and wealth."
 unit: ethics
 order: 6
 minutes: 9

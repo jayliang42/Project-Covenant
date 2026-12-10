@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "七罪宗这份清单是怎样来的？", en: "Where does the list of seven deadly sins come from?" }
     options:
-      - { zh: "耶稣在登山宝训中列出的", en: "Listed by Jesus in the Sermon on the Mount" }
+      - { zh: "耶稣在登山宝训中亲自列出的", en: "Listed by Jesus himself in the Sermon on the Mount" }
       - { zh: "从圣经教导中整理出来，不是圣经原有的清单", en: "Compiled from biblical teaching, not a list in Scripture" }
       - { zh: "箴言 6 章列出的七样神所恨恶的", en: "The seven things God hates in Proverbs 6" }
     answer: 1
@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "因为别的罪常常从它们生出来", en: "Because other sins spring from them" }
       - { zh: "因为它们是最轻的罪", en: "Because they are the least serious sins" }
-      - { zh: "因为只有君王会犯", en: "Because only kings commit them" }
+      - { zh: "因为只有君王才会犯这些罪", en: "Because only kings commit these sins" }
     answer: 0
     explain: { zh: "维基百科引阿奎那说，它们是其他罪的“头和形式”。", en: "Wikipedia cites Aquinas calling them “the head and form of all the other sins.”" }
 sources:

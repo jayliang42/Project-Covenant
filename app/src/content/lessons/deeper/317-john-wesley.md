@@ -3,7 +3,7 @@ title:
   zh: "约翰·卫斯理：“心里异样地温暖”和马背上的传道人"
   en: "John Wesley: a heart “strangely warmed” and a preacher on horseback"
 summary:
-  zh: "卫斯理在 1738 年一次聚会中“心里异样地温暖”，此后骑马走遍英国向矿工和农民传道。他的一生和循道运动的影响。"
+  zh: "卫斯理在 1738 年一次聚会中觉得心里异样地温暖，此后骑马走遍英国向矿工和农民传道。他的一生和循道运动的影响。"
   en: "In 1738 John Wesley felt his heart “strangely warmed,” then rode across Britain preaching to miners and farmers. His life and the influence of the Methodist movement."
 unit: history-reformation
 order: 16

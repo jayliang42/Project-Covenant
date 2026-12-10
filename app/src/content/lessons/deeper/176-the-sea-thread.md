@@ -3,7 +3,7 @@ title:
   zh: "海的主线：从“渊面黑暗”到“海也不再有了”"
   en: "The sea thread: from “darkness on the surface of the deep” to “the sea is no more”"
 summary:
-  zh: "海在圣经里常代表混乱和危险，神却分开红海、平静风浪，新天新地里“海也不再有了”。神怎样胜过令人害怕的力量。"
+  zh: "海在圣经里常代表混乱和危险，神却分开红海、平静风浪，新天新地里不再有海。神怎样胜过令人害怕的力量。"
   en: "In Scripture the sea often stands for chaos and danger, yet God parts the sea, calms storms, and in the new creation there is no more sea. How God overcomes what we fear."
 unit: images-2
 order: 8

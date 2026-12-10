@@ -35,7 +35,7 @@ check:
     explain: { zh: "耶稣看见门徒拦阻，就恼怒，说：“让小孩子到我这里来，不要禁止他们，因为在神国的，正是这样的人”（可 10:14），然后抱着他们，为他们祝福。", en: "Seeing the disciples hinder them, Jesus was indignant and said, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these” (Mark 10:14), then took them in his arms and blessed them." }
   - q: { zh: "如果怀疑有孩子受到伤害，教会应当怎样做？", en: "If a church suspects a child is being harmed, what should it do?" }
     options:
-      - { zh: "先找嫌疑人谈话，再决定", en: "Talk to the suspect first, then decide" }
+      - { zh: "先找嫌疑人谈话，再决定怎么办", en: "Talk to the suspect first, then decide what to do" }
       - { zh: "按当地法律向有关部门报告，保护孩子", en: "Report to authorities as the law requires and protect the child" }
       - { zh: "为了教会的名声，私下处理", en: "Handle it privately for the church's reputation" }
     answer: 1

@@ -3,8 +3,8 @@ title:
   zh: "光的主线：从“要有光”到“不再有黑夜”"
   en: "The light thread: from “Let there be light” to “There will be no night”"
 summary:
-  zh: "从“要有光”到“不再有黑夜”，中间有火柱、“耶和华是我的亮光”和“我是世界的光”。沿着光这条线读整本圣经。"
-  en: "From “let there be light” to “there will be no night,” with the pillar of fire, “the Lord is my light” and “I am the light of the world.” Tracing light through Scripture."
+  zh: "从“要有光”到“不再有黑夜”，中间有火柱，有诗人称耶和华为亮光，有耶稣自称世界的光。沿着光这条线读整本圣经。"
+  en: "From “let there be light” to “there will be no night,” with the pillar of fire, the psalmist calling the Lord his light, and Jesus calling himself the light of the world. Tracing light through Scripture."
 unit: images-1
 order: 5
 minutes: 7
@@ -39,7 +39,7 @@ check:
       - { zh: "“你们要躲在黑暗里”", en: "“Hide in the darkness”" }
       - { zh: "“光不重要”", en: "“Light does not matter”" }
     answer: 0
-    explain: { zh: "见马太福音 5:14。门徒的光来自基督。", en: "See Matthew 5:14. The disciples' light comes from Christ." }
+    explain: { zh: "耶稣在马太福音 5:14 对门徒说“你们是世上的光”。门徒的光来自基督。", en: "In Matthew 5:14 Jesus tells his disciples, “You are the light of the world.” The disciples’ light comes from Christ." }
 ---
 
 ## 要有光 | Let there be light

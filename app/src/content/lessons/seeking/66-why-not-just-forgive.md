@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "没有人夺他的命，是他自己舍的", en: "No one takes it; he lays it down" }
       - { zh: "他是被迫的，没有选择", en: "He was forced" }
-      - { zh: "他其实没有真的死", en: "He did not die" }
+      - { zh: "他其实并没有真的死去", en: "He did not really die at all" }
     answer: 0
     explain: { zh: "耶稣说：我将命舍去，好再取回来。没有人夺我的命去，是我自己舍的；我有权柄舍了，也有权柄取回来（约 10:17-18）。", en: "Jesus said he lays down his life to take it up again; no one takes it from him, he lays it down of his own accord, with authority to lay it down and take it up (John 10:17-18)." }
 ---

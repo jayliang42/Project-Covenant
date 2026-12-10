@@ -3,8 +3,8 @@ title:
   zh: "说话的伦理：诚实、传闲话和舌头"
   en: "The ethics of speech: truthfulness, gossip, and the tongue"
 summary:
-  zh: "“不可作假见证”，雅各说舌头像一点火。圣经对诚实、传闲话、恶言的教导，以及日常说话的操练。"
-  en: "“You shall not bear false witness,” and James likens the tongue to a spark. Scripture on truthfulness, gossip and harsh words, and the daily discipline of speech."
+  zh: "十诫禁止作假见证，雅各说舌头像一点火。圣经对诚实、传闲话、恶言的教导，以及日常说话的操练。"
+  en: "The Ten Commandments forbid false witness, and James likens the tongue to a spark. Scripture on truthfulness, gossip and harsh words, and the daily discipline of speech."
 unit: ethics
 order: 8
 minutes: 8
@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "传闲话的人要被逐出城门", en: "The gossip shall be driven from the gate" }
       - { zh: "火缺了柴就熄灭，无人传舌争竞便止息", en: "Without wood the fire goes out; without gossip quarrels cease" }
-      - { zh: "传舌的人终必自己跌倒", en: "The gossip will fall in the end" }
+      - { zh: "传舌的人到头来必自己跌倒", en: "The gossip will himself fall in the end" }
     answer: 1
     explain: { zh: "箴言 18:8 也说：“传舌人的言语如同美食，深入人的心腹。”闲话好听，所以容易传开。", en: "Proverbs 18:8 adds, “The words of a gossip are like dainty morsels: they go down into a person's innermost parts.” Gossip is tasty, which is why it spreads." }
 sources:

@@ -3,7 +3,7 @@ title:
   zh: "水的主线：从“神的灵运行在水面上”到“生命水的河”"
   en: "The water thread: from “the Spirit hovering over the waters” to “a river of water of life”"
 summary:
-  zh: "从“神的灵运行在水面上”到“生命水的河”，中间有洪水、红海、磐石出水和耶稣说“人若渴了”。沿着水这条线读整本圣经。"
+  zh: "从神的灵运行在水面上，到生命水的河，中间有洪水、红海、磐石出水和耶稣对口渴之人的邀请。沿着水这条线读整本圣经。"
   en: "From the Spirit over the waters to the river of the water of life, with the flood, the sea, water from the rock and Jesus' invitation to the thirsty. Tracing water through Scripture."
 unit: images-1
 order: 6

@@ -34,13 +34,13 @@ check:
   - q: { zh: "士师记反复出现的循环是什么？", en: "What cycle recurs in Judges?" }
     options:
       - { zh: "离开神，受欺压，呼求，得救，又离开", en: "Turning away, oppression, crying out, rescue, relapse" }
-      - { zh: "打仗，得胜，分地，立王", en: "War, victory, land allotment, kingship" }
-      - { zh: "被掳，悔改，归回，重建", en: "Exile, repentance, return, rebuilding" }
+      - { zh: "出去打仗，得胜，分地，立王", en: "Going to war, victory, land allotment, kingship" }
+      - { zh: "被掳，悔改，归回，重建圣殿", en: "Exile, repentance, return, rebuilding the temple" }
     answer: 0
     explain: { zh: "士师记 2:18-19 概括了这个循环。书的最后几章越来越黑暗，反复说“那时，以色列中没有王”。", en: "Judges 2:18-19 summarizes the cycle. The book's last chapters grow darker and darker, repeating, “In those days there was no king in Israel.”" }
   - q: { zh: "约书亚记本身怎样描写占领迦南的程度？", en: "How does Joshua itself describe the extent of the conquest?" }
     options:
-      - { zh: "说迦南人全部被赶出", en: "That all Canaanites were driven out" }
+      - { zh: "说迦南人已经全部被赶出去了", en: "That all the Canaanites had been driven out" }
       - { zh: "说以色列人一块地也没有得到", en: "That Israel gained no land at all" }
       - { zh: "既说应许都应验了，也说还有许多未得之地", en: "Both that the promises were fulfilled and that much land remained" }
     answer: 2

@@ -3,7 +3,7 @@ title:
   zh: "施洗约翰：为耶稣预备道路的人"
   en: "John the Baptist: the one who prepared the way for Jesus"
 summary:
-  zh: "施洗约翰在旷野呼召人悔改，为耶稣施洗，说“他必兴旺，我必衰微”，后来在监里也有疑问。他怎样指向耶稣。"
+  zh: "施洗约翰在旷野呼召人悔改，为耶稣施洗，说耶稣必兴旺，自己必衰微，后来在监里也有疑问。他怎样指向耶稣。"
   en: "John the Baptist called people to repent, baptized Jesus, said he must decrease, and later had doubts in prison. How he pointed to Jesus."
 unit: jesus-beginning
 order: 6

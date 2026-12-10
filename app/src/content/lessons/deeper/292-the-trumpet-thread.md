@@ -3,7 +3,7 @@ title:
   zh: "角声的主线：从西奈山的角声到“号筒末次吹响”"
   en: "The trumpet thread: from the trumpet at Sinai to “the last trumpet”"
 summary:
-  zh: "西奈山的角声、招聚会众的号、禧年宣告自由的角，到先知呼召悔改和“号筒末次吹响”。角声的主线。"
+  zh: "西奈山的角声、招聚会众的号、禧年宣告自由的角，到先知呼召悔改和末次吹响的号筒。角声的主线。"
   en: "The trumpet at Sinai, trumpets that gathered the people, the Jubilee horn proclaiming liberty, the prophets' call to repent, and the last trumpet. The trumpet thread."
 unit: images-3
 order: 9

@@ -3,7 +3,7 @@ title:
   zh: "火的主线：从烧着的荆棘到“舌头如火焰”"
   en: "The fire thread: from the burning bush to “tongues like fire”"
 summary:
-  zh: "烧着的荆棘、火柱、西奈山的火、迦密山的火、炼金的火，到五旬节舌头如火焰。“我们的神乃是烈火”是什么意思。"
+  zh: "烧着的荆棘、火柱、西奈山的火、迦密山的火、炼金的火，到五旬节舌头如火焰。圣经说神是烈火，这是什么意思。"
   en: "The burning bush, the pillar of fire, fire at Sinai and Carmel, the refiner's fire, and tongues of fire at Pentecost. What it means that our God is a consuming fire."
 unit: images-2
 order: 7

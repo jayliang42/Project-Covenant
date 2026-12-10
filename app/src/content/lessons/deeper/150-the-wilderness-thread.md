@@ -39,7 +39,7 @@ check:
       - { zh: "启示录", en: "Revelation" }
       - { zh: "箴言", en: "Proverbs" }
     answer: 0
-    explain: { zh: "例如马太福音 4:4 引用申命记 8:3。", en: "For example, Matthew 4:4 quotes Deuteronomy 8:3." }
+    explain: { zh: "耶稣三次回答魔鬼，引的都是申命记，例如马太福音 4:4 引用申命记 8:3。", en: "Jesus answered the devil three times, each time from Deuteronomy; for example, Matthew 4:4 quotes Deuteronomy 8:3." }
 ---
 
 ## 夏甲在旷野 | Hagar in the wilderness

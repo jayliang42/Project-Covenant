@@ -36,7 +36,7 @@ check:
   - q: { zh: "罗马书 8:23 说信徒还在等候什么？", en: "According to Romans 8:23, what are believers still waiting for?" }
     options:
       - { zh: "得着儿子的名分，就是身体得赎", en: "Adoption, the redemption of the body" }
-      - { zh: "成为天使", en: "Becoming angels" }
+      - { zh: "变成天上的天使", en: "Becoming angels in heaven" }
       - { zh: "离开身体，永远不再有身体", en: "Leaving the body behind forever" }
     answer: 0
     explain: { zh: "得儿子的名分已经开始，也要在身体复活的时候完全实现。", en: "Adoption has already begun, and it will be complete when the body is raised." }

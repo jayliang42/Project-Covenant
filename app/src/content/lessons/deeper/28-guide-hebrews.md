@@ -40,7 +40,7 @@ check:
     explain: { zh: "东方教会较早接受它出于保罗，西方教会到耶柔米和奥古斯丁以后才普遍接受。今天多数学者认为作者不是保罗，历来提出的人选有巴拿巴、亚波罗、路加等。", en: "The Eastern church accepted Pauline authorship earlier; in the West it became general only after Jerome and Augustine. Most scholars today think the author was not Paul, and candidates proposed over the centuries include Barnabas, Apollos, and Luke." }
   - q: { zh: "希伯来书反复说耶稣的献祭有什么特点？", en: "What does Hebrews repeatedly say about Jesus' sacrifice?" }
     options:
-      - { zh: "要每年重复", en: "It must be repeated every year" }
+      - { zh: "要每年重复献上一次", en: "It must be offered again every year" }
       - { zh: "只一次献上，就永远有效", en: "It was offered once for all and is effective forever" }
       - { zh: "只对犹太人有效", en: "It is effective only for Jews" }
     answer: 1

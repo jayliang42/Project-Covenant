@@ -3,8 +3,8 @@ title:
   zh: "蛇的主线：从伊甸园的古蛇到“人子也必照样被举起来”"
   en: "The serpent thread: from the ancient serpent in Eden to “even so must the Son of Man be lifted up”"
 summary:
-  zh: "伊甸园的蛇、女人的后裔伤蛇的头、旷野的铜蛇，到“人子也必照样被举起来”和启示录的古蛇。蛇的主线。"
-  en: "The serpent in Eden, the promise that the woman's offspring would crush it, the bronze serpent, “so must the Son of Man be lifted up,” and the ancient serpent of Revelation. The serpent thread."
+  zh: "伊甸园的蛇、女人的后裔伤蛇的头、旷野的铜蛇，到耶稣说人子也要照样被举起来，和启示录的古蛇。蛇的主线。"
+  en: "The serpent in Eden, the promise that the woman’s offspring would crush it, the bronze serpent, Jesus’ word that the Son of Man must be lifted up in the same way, and the ancient serpent of Revelation. The serpent thread."
 unit: images-4
 order: 10
 minutes: 8

@@ -31,7 +31,7 @@ check:
   - q: { zh: "1947 年发现的“死海古卷”（如大以赛亚书卷 1QIsaᵃ）对旧约文本研究最大的贡献是什么？", en: "What was a major contribution of the Dead Sea Scrolls (such as the Great Isaiah Scroll, 1QIsaᵃ) to Old Testament textual study?" }
     options:
       - { zh: "证明旧约是在中世纪才由拉比写成的", en: "Proved rabbis wrote the Old Testament in the Middle Ages" }
-      - { zh: "里面主要是新约的希腊文书信抄本", en: "They are mostly Greek New Testament letters" }
+      - { zh: "里面主要是新约各卷的希腊文书信抄本", en: "They are mostly Greek copies of New Testament letters" }
       - { zh: "提供比马所拉抄本早约一千年的抄本，显示文本相当稳定", en: "Texts a thousand years older than the Masoretic, showing stability" }
     answer: 2
     explain: { zh: "死海古卷让学者可以直接比对相隔一千年的希伯来文抄本。结果显示文本的主体传承可靠，也有助于校勘细节。", en: "The Qumran scrolls let scholars compare Hebrew manuscripts a thousand years apart. The results show that the main body of the text was passed on reliably, and they help with points of detail." }

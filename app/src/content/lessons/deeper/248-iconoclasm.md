@@ -3,7 +3,7 @@ title:
   zh: "圣像之争：教会里可以有图像吗？"
   en: "The iconoclast controversy: may the church use images?"
 summary:
-  zh: "八、九世纪东方教会为圣像争论了一百多年：一方引用“不可雕刻偶像”，一方说神既成了肉身就可以描绘基督。各方的理由和结果。"
+  zh: "八、九世纪东方教会为圣像争论了一百多年：一方引用不可雕刻偶像的诫命，一方说神既成了肉身就可以描绘基督。各方的理由和结果。"
   en: "For over a century in the eighth and ninth centuries the Eastern church argued over icons: one side cited the ban on images, the other the incarnation. The arguments and the outcome."
 unit: church-history
 order: 16

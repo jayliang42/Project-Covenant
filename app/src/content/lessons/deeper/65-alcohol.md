@@ -41,7 +41,7 @@ check:
   - q: { zh: "2006 年美南浸信会的决议说了什么？", en: "What did the Southern Baptist Convention's 2006 resolution say?" }
     options:
       - { zh: "完全反对饮用含酒精的饮料，引起会内辩论", en: "Total opposition to alcohol, sparking internal debate" }
-      - { zh: "鼓励信徒在家适量饮酒", en: "Moderate drinking at home is encouraged" }
+      - { zh: "鼓励信徒在自己家里适量饮酒", en: "Believers are encouraged to drink moderately in their own homes" }
       - { zh: "圣餐必须使用发酵的葡萄酒", en: "Communion must use fermented wine" }
     answer: 0
     explain: { zh: "反对这项决议的人认为，圣经禁止的是醉酒，不一定是喝酒本身；他们也提到耶稣把水变成酒。", en: "Those who opposed it argued that Scripture forbids drunkenness, not necessarily drinking itself, and pointed out that Jesus turned water into wine." }

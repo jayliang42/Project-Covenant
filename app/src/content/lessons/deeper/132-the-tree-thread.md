@@ -36,7 +36,7 @@ check:
   - q: { zh: "保罗在加拉太书 3:13 引用哪一句经文来讲基督的死？", en: "Which verse does Paul quote in Galatians 3:13 about Christ's death?" }
     options:
       - { zh: "“凡挂在木头上都是被咒诅的”", en: "“Cursed is everyone who hangs on a tree”" }
-      - { zh: "“要有光”", en: "“Let there be light”" }
+      - { zh: "“神说要有光，就有了光”", en: "“God said, ‘Let there be light,’ and there was light”" }
       - { zh: "“耶和华是我的牧者”", en: "“Yahweh is my shepherd”" }
     answer: 0
     explain: { zh: "他引用申命记 21:23，说基督为我们成了咒诅，赎我们脱离律法的咒诅。", en: "He quotes Deuteronomy 21:23, saying Christ became a curse for us to redeem us from the curse of the law." }

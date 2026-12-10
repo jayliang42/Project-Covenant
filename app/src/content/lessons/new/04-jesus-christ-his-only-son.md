@@ -29,7 +29,7 @@ check:
     options:
       - { zh: "神假装穿了一件人形外壳，其实没有真身体", en: "God merely put on a human disguise without a real body" }
       - { zh: "永恒的圣子不丢弃神性，真实地取了人性，降生为人，住在我们中间", en: "The eternal Son of God, without ceasing to be God, took on true human nature and lived among us" }
-      - { zh: "一个普通人靠修炼变成了神", en: "An ordinary man became a god through self-cultivation" }
+      - { zh: "一个普通人靠着自己多年的修炼，最后变成了神", en: "An ordinary man, through years of self-cultivation, finally became a god" }
     answer: 1
     explain:
       zh: 正统的基督教信仰承认，耶稣基督有完全的神性，也有完全的人性。他真的会饥饿、疲乏、流泪，同时又是生命的主。

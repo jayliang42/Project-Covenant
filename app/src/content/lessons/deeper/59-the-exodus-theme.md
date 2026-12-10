@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "“我们逾越节的羔羊基督已经被杀献祭了”", en: "“Christ, our Passover, has been sacrificed in our place”" }
       - { zh: "他说基督徒必须每年守逾越节", en: "He says Christians must keep the Passover every year" }
-      - { zh: "他没有提到逾越节", en: "He never mentions the Passover" }
+      - { zh: "他在书信里没有提到逾越节", en: "He never mentions the Passover in his letters" }
     answer: 0
     explain: { zh: "这是哥林多前书 5:7。耶稣也是在逾越节的晚餐上设立圣餐的。", en: "This is 1 Corinthians 5:7. Jesus also instituted the Lord's Supper at a Passover meal." }
 further:

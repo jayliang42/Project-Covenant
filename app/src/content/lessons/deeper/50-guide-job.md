@@ -40,7 +40,7 @@ check:
     explain: { zh: "读者从第 1–2 章已经知道约伯受苦并不是因为犯罪。最后神说，他们议论神“不如我的仆人约伯说的是”（伯 42:7）。", en: "Readers know from chapters 1–2 that Job's suffering is not because of sin. At the end God says they have not spoken of him what is right, “as my servant Job has” (Job 42:7)." }
   - q: { zh: "神从旋风中回答约伯时，主要做了什么？", en: "When God answers Job from the whirlwind, what does he mainly do?" }
     options:
-      - { zh: "把天上的对话告诉了约伯", en: "Told Job about the heavenly conversation" }
+      - { zh: "把天上的那场对话告诉了约伯", en: "Told Job about that conversation in heaven" }
       - { zh: "同意朋友们的看法，责备约伯", en: "Agreed with the friends and rebuked Job" }
       - { zh: "问了许多创造的事，却没有解释受苦的原因", en: "Asked about creation without explaining the suffering" }
     answer: 2

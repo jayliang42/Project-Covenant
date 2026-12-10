@@ -3,7 +3,7 @@ title:
   zh: "拉撒路：耶稣哭了，又叫死人出来"
   en: "Lazarus: Jesus wept, and called the dead man out"
 summary:
-  zh: "拉撒路死了四天，耶稣说“复活在我，生命也在我”，在坟前哭了，又叫拉撒路出来。耶稣怎样面对死亡和悲伤。"
+  zh: "拉撒路死了四天，耶稣说复活和生命都在他，在坟前哭了，又叫拉撒路出来。耶稣怎样面对死亡和悲伤。"
   en: "Lazarus has been dead four days; Jesus says he is the resurrection and the life, weeps at the tomb, and calls Lazarus out. How Jesus faces death and grief."
 unit: jesus-people
 order: 4

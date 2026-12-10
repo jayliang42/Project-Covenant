@@ -48,7 +48,7 @@ check:
       - { zh: "人死后就不存在了", en: "People cease to exist after death" }
       - { zh: "所有人最后都会得救", en: "Everyone will be saved in the end" }
     answer: 0
-    explain: { zh: "他们常引用希伯来书 10:14 等经文。", en: "They often cited texts such as Hebrews 10:14." }
+    explain: { zh: "他们认为基督一次献祭已经足够，常引用希伯来书 10:14 等经文。", en: "They held that Christ’s one sacrifice is enough, and often cited texts such as Hebrews 10:14." }
 ---
 
 ## 问题从哪里来 | Where the question comes from

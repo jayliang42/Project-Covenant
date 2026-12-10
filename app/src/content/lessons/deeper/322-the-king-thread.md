@@ -3,7 +3,7 @@ title:
   zh: "君王的主线：从“耶和华必作王”到“万王之王”"
   en: "The king thread: from “Yahweh will reign” to “King of kings”"
 summary:
-  zh: "“耶和华必作王”、以色列要一个王、大卫之约、和平的君，到“万王之王”。君王的主线讲谁才是王。"
+  zh: "耶和华作王、以色列要一个王、大卫之约、和平的君，到“万王之王”。君王的主线讲谁才是王。"
   en: "“The Lord will reign,” Israel's demand for a king, the covenant with David, the Prince of Peace, and the King of kings. The king thread: who rightfully rules."
 unit: images-4
 order: 2

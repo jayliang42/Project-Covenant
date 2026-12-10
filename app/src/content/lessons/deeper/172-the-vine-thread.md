@@ -3,8 +3,8 @@ title:
   zh: "葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”"
   en: "The vine thread: from “the song of the vineyard” to “I am the true vine”"
 summary:
-  zh: "从以赛亚的葡萄园之歌、从埃及挪出的葡萄树，到“我是真葡萄树”。神怎样栽种他的子民，又在基督里使他们结果子。"
-  en: "From Isaiah's song of the vineyard and the vine brought out of Egypt to “I am the true vine.” How God plants his people and makes them fruitful in Christ."
+  zh: "从以赛亚的葡萄园之歌、从埃及挪出的葡萄树，到耶稣自称真葡萄树。神怎样栽种他的子民，又在基督里使他们结果子。"
+  en: "From Isaiah’s song of the vineyard and the vine brought out of Egypt to Jesus calling himself the true vine. How God plants his people and makes them fruitful in Christ."
 unit: images-2
 order: 6
 minutes: 8

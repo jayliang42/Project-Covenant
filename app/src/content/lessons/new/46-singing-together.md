@@ -39,7 +39,7 @@ check:
       - { zh: "祷告，唱诗赞美神", en: "Prayed and sang hymns to God" }
       - { zh: "向狱卒讲道", en: "Preached to the jailer" }
     answer: 1
-    explain: { zh: "见使徒行传 16:25。“众囚犯也侧耳而听。”", en: "See Acts 16:25. “The prisoners were listening to them.”" }
+    explain: { zh: "使徒行传 16:25 说，约在半夜，保罗和西拉祷告，唱诗赞美神，众囚犯也侧耳而听。", en: "Acts 16:25 says that about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them." }
 sources:
   - label: { zh: "《奇妙十架》（When I Survey the Wondrous Cross，Hymnary.org）", en: "When I Survey the Wondrous Cross (Hymnary.org)" }
     url: "https://www.hymnary.org/text/when_i_survey_the_wondrous_cross_watts"

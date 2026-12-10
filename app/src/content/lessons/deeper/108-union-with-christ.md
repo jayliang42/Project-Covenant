@@ -3,8 +3,8 @@ title:
   zh: "在基督里：与基督联合"
   en: "In Christ: union with Christ"
 summary:
-  zh: "保罗常说“在基督里”，耶稣说“我是葡萄树，你们是枝子”。与基督联合怎样连起称义、成圣和得儿子的名分，以及各传统的理解。"
-  en: "Paul often says “in Christ,” and Jesus says “I am the vine, you are the branches.” How union with Christ ties together justification, sanctification and adoption, across traditions."
+  zh: "保罗常说“在基督里”，耶稣把自己比作葡萄树，把门徒比作枝子。与基督联合怎样连起称义、成圣和得儿子的名分，以及各传统的理解。"
+  en: "Paul often says “in Christ,” and Jesus calls himself the vine and his disciples the branches. How union with Christ ties together justification, sanctification and adoption, across traditions."
 unit: doctrine-salvation
 order: 5
 minutes: 8

@@ -30,7 +30,7 @@ check:
     options:
       - { zh: "苦难，但在他里面有平安", en: "Trouble, but peace in him" }
       - { zh: "永远不会有难处", en: "No trouble ever" }
-      - { zh: "一定会发财", en: "Certain wealth" }
+      - { zh: "一定会发财致富", en: "Certain wealth and riches" }
     answer: 0
     explain: { zh: "耶稣说，我将这些事告诉你们，是要叫你们在我里面有平安；在世上你们有苦难，但你们可以放心，我已经胜了世界（约 16:33）。他没有应许没有苦难，应许的是同在和得胜。", en: "Jesus said he told them these things so that in him they may have peace; in the world they will have trouble, but take heart, he has overcome the world (John 16:33). He promised presence and victory, not a trouble-free life." }
   - q: { zh: "在耶稣的比喻里，盖在磐石上的房子遇到风雨会怎样？", en: "In Jesus' parable, what happens to the house built on rock when the storm comes?" }

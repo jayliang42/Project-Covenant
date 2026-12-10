@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "不认耶稣基督是成了肉身来的", en: "Denying Jesus Christ came in the flesh" }
       - { zh: "要求外邦信徒受割礼", en: "Requiring Gentile circumcision" }
-      - { zh: "宣称主已经再来了", en: "Claiming the Lord had already returned" }
+      - { zh: "宣称主的日子已经到了", en: "Claiming the day of the Lord had already come" }
     answer: 0
     explain: { zh: "见约翰二书 7 节。约翰一书 4:2-3 也用了几乎一样的说法。", en: "See 2 John 7. 1 John 4:2-3 uses almost the same words." }
   - q: { zh: "约翰三书里，长老为什么批评丢特腓？", en: "Why does the elder criticize Diotrephes in 3 John?" }

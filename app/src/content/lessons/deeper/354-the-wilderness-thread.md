@@ -3,7 +3,7 @@ title:
   zh: "旷野的主线：从夏甲的水泉到“在旷野预备耶和华的路”"
   en: "The wilderness thread: from Hagar's spring to “Prepare the way of Yahweh in the wilderness”"
 summary:
-  zh: "旷野缺水、危险、孤单，也是神常常遇见人的地方：夏甲、以色列、以利亚，到“在旷野预备耶和华的路”。旷野的主线。"
+  zh: "旷野缺水、危险、孤单，也是神常常遇见人的地方：夏甲、以色列、以利亚，到那在旷野预备道路的呼声。旷野的主线。"
   en: "The wilderness is dry, dangerous and lonely, yet often where God meets people: Hagar, Israel, Elijah, and the call to prepare the Lord's way in the desert. The wilderness thread."
 unit: images-4
 order: 6

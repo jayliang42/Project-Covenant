@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "约翰说，我们若认自己的罪，神会怎样？", en: "According to John, what does God do if we confess our sins?" }
     options:
-      - { zh: "只赦免小的罪", en: "Forgive only small sins" }
+      - { zh: "只赦免我们那些小的罪", en: "Forgive only our small sins" }
       - { zh: "必要赦免，洗净我们一切的不义", en: "Forgive and cleanse us from all unrighteousness" }
       - { zh: "要我们先补偿才赦免", en: "Forgive after we make up for it" }
     answer: 1

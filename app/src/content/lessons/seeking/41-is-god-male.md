@@ -36,7 +36,7 @@ check:
   - q: { zh: "天主教教理问答怎样说神的性别？", en: "What does the Catechism of the Catholic Church say about God and sex?" }
     options:
       - { zh: "神超越人的性别，既不是男人也不是女人", en: "God transcends gender, neither man nor woman" }
-      - { zh: "神有男人的身体和性别", en: "God has a male body" }
+      - { zh: "神有男人的身体，也有男人的性别", en: "God has a male body and a male sex" }
       - { zh: "神其实是女性，只是被称为父", en: "God is female but called Father" }
     answer: 0
     explain: { zh: "教理问答也说，神的爱可以用父亲和母亲两种画面来描述。", en: "The Catechism also says God's love can be described with images of both fatherhood and motherhood." }

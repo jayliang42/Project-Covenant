@@ -3,8 +3,8 @@ title:
   zh: "神的公义：审判全地的主岂不行公义吗？"
   en: "The justice of God: shall not the Judge of all the earth do right?"
 summary:
-  zh: "“审判全地的主岂不行公义吗？”神自己行事正直，也为受欺压的人伸冤，在十字架上同时显出公义和怜悯。神的公义。"
-  en: "“Shall not the Judge of all the earth do right?” God acts justly himself, defends the oppressed, and at the cross shows both justice and mercy. The justice of God."
+  zh: "亚伯拉罕问，审判全地的主岂不行公义吗。神自己行事正直，也为受欺压的人伸冤，在十字架上同时显出公义和怜悯。神的公义。"
+  en: "Abraham asked whether the Judge of all the earth would not do right. God acts justly himself, defends the oppressed, and at the cross shows both justice and mercy. The justice of God."
 unit: doctrine
 order: 5
 minutes: 8

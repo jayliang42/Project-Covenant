@@ -32,7 +32,7 @@ check:
       - { zh: "因为他很富有", en: "From his wealth" }
       - { zh: "因为他戴金面具", en: "From a golden mask he wore" }
     answer: 0
-    explain: { zh: "Chrysostom 的意思是“金口”，和他的讲道有关。", en: "Chrysostom means “golden-mouthed,” a title tied to his preaching." }
+    explain: { zh: "Chrysostom 这个称号的意思是“金口”，是因为他很会讲道才有的。", en: "The title Chrysostom means “golden-mouthed,” and it was given because of his preaching." }
   - q: { zh: "约翰在君士坦丁堡做主教以后怎样了？", en: "What happened to John after he became bishop of Constantinople?" }
     options:
       - { zh: "辞去主教回到安提阿教书", en: "Resigned and returned to teach in Antioch" }

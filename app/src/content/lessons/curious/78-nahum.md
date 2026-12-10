@@ -32,14 +32,14 @@ check:
       - { zh: "诗篇 103:8-10", en: "Psalm 103:8-10" }
       - { zh: "出埃及记 34:6-7", en: "Exodus 34:6-7" }
     answer: 2
-    explain: { zh: "比较约拿书 4:2、那鸿书 1:3 和出埃及记 34:6-7。", en: "Compare Jonah 4:2, Nahum 1:3, and Exodus 34:6-7." }
+    explain: { zh: "出埃及记 34:6-7 说神不轻易发怒，又说他万不以有罪的为无罪。约拿书 4:2 引了前一半，那鸿书 1:3 两半都提到。", en: "Exodus 34:6-7 says God is slow to anger and that he will by no means clear the guilty. Jonah 4:2 quotes the first half, and Nahum 1:3 mentions both." }
   - q: { zh: "那鸿书 1:15 说有报好信传平安之人的脚登山。哪一处经文有相似的话？", en: "Nahum 1:15 speaks of the feet of one who brings good news on the mountains. Which passage has similar words?" }
     options:
       - { zh: "以赛亚书 52:7", en: "Isaiah 52:7" }
       - { zh: "利未记 1:1", en: "Leviticus 1:1" }
       - { zh: "路得记 1:1", en: "Ruth 1:1" }
     answer: 0
-    explain: { zh: "比较那鸿书 1:15 和以赛亚书 52:7。", en: "Compare Nahum 1:15 and Isaiah 52:7." }
+    explain: { zh: "那鸿书 1:15 和以赛亚书 52:7 都说到报好信、传平安之人的脚登山。", en: "Nahum 1:15 and Isaiah 52:7 both speak of the feet on the mountains of one who brings good news and publishes peace." }
 ---
 
 ## 同一座城，两个故事 | One city, two stories

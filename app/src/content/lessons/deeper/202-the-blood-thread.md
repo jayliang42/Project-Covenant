@@ -3,7 +3,7 @@ title:
   zh: "血的主线：从亚伯的血到“说的比亚伯的血更美”"
   en: "The blood thread: from Abel's blood to blood that “speaks better than that of Abel”"
 summary:
-  zh: "亚伯的血、逾越节羔羊的血、立约的血，到耶稣“说的比亚伯的血更美”的血。血的主线讲罪、救赎和新约。"
+  zh: "亚伯的血、逾越节羔羊的血、立约的血，到耶稣所洒的血，这血所说的比亚伯的血更美。血的主线讲罪、救赎和新约。"
   en: "Abel's blood, the Passover lamb's blood, the blood of the covenant, and Jesus' blood that speaks better than Abel's. The blood thread: sin, redemption and the new covenant."
 unit: images-3
 order: 1

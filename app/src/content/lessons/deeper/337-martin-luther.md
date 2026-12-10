@@ -50,9 +50,9 @@ check:
     options:
       - { zh: "公开承认并拒绝这些激烈的言论", en: "It publicly acknowledged and rejected this violent invective" }
       - { zh: "说这些话都是别人伪造的", en: "It said the writings were forgeries" }
-      - { zh: "没有任何回应", en: "It made no response" }
+      - { zh: "一直没有作出任何回应", en: "It never made any response" }
     answer: 0
-    explain: { zh: "见该会 1994 年发表的《致犹太群体的声明》。", en: "See the ELCA's 1994 Declaration to the Jewish Community." }
+    explain: { zh: "该会在 1994 年发表《致犹太群体的声明》，公开承认并拒绝路德这些激烈的言论。", en: "In 1994 the ELCA issued its Declaration to the Jewish Community, publicly acknowledging and rejecting this violent invective of Luther." }
 ---
 
 ## 雷雨中的誓言 | A vow in a thunderstorm

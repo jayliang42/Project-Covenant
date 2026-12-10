@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "扫罗，因为他没有完全遵行神的吩咐", en: "Saul, because he had not fully obeyed God's command" }
       - { zh: "大卫，在他和拔示巴的事以后", en: "David, after the affair with Bathsheba" }
-      - { zh: "以利的两个儿子", en: "Eli's two sons" }
+      - { zh: "以利的两个儿子何弗尼和非尼哈", en: "Eli’s two sons, Hophni and Phinehas" }
     answer: 0
     explain: { zh: "见撒母耳记上 15:22。扫罗留下了神吩咐要毁灭的东西，又说是为了献祭。", en: "See 1 Samuel 15:22. Saul kept what God had commanded to be destroyed, then claimed it was for sacrifice." }
   - q: { zh: "撒母耳记下 7 章神给大卫的应许是什么？", en: "What did God promise David in 2 Samuel 7?" }

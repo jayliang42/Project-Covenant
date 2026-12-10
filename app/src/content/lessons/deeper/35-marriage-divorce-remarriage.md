@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "奸淫，以及无法挽回的故意遗弃", en: "Adultery, and wilful desertion that cannot be remedied" }
       - { zh: "性格不合和经济困难", en: "Incompatibility and financial hardship" }
-      - { zh: "没有任何情况", en: "No cause at all" }
+      - { zh: "没有任何情况可以解除", en: "No cause at all can dissolve it" }
     answer: 0
     explain: { zh: "根据是马太福音 19:9 的“若不是为淫乱的缘故”和哥林多前书 7:15 的“不信的人要离去，就由他离去吧”。很多新教教会持类似的看法。", en: "The grounds are “except for sexual immorality” in Matthew 19:9 and “if the unbeliever departs, let there be separation” in 1 Corinthians 7:15. Many Protestant churches hold a similar view." }
 further:

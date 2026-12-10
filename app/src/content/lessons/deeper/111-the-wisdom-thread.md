@@ -3,8 +3,8 @@ title:
   zh: "智慧主线：从“敬畏耶和华”到“基督是神的智慧”"
   en: "The wisdom thread: from “the fear of Yahweh” to “Christ, the wisdom of God”"
 summary:
-  zh: "从箴言、约伯记、传道书到“一人比所罗门更大”和“基督是神的智慧”。沿着智慧这条线读整本圣经。"
-  en: "From Proverbs, Job and Ecclesiastes to “one greater than Solomon” and “Christ the wisdom of God.” Tracing wisdom through Scripture."
+  zh: "从箴言、约伯记、传道书，到那位比所罗门更大的，和保罗说基督是神的智慧。沿着智慧这条线读整本圣经。"
+  en: "From Proverbs, Job and Ecclesiastes to the one greater than Solomon and Paul’s word that Christ is the wisdom of God. Tracing wisdom through Scripture."
 unit: images-1
 order: 3
 minutes: 8

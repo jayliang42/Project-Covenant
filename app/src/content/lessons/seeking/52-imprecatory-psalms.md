@@ -32,7 +32,7 @@ check:
       - { zh: "诗篇 23 篇", en: "Psalm 23" }
       - { zh: "诗篇 100 篇", en: "Psalm 100" }
     answer: 0
-    explain: { zh: "一般被看作咒诅诗的有诗篇 55、59、69、79、109 和 137 篇。", en: "Psalms 55, 59, 69, 79, 109, and 137 are generally considered imprecatory." }
+    explain: { zh: "一般被看作咒诅诗的有诗篇 55、59、69、79、109 和 137 篇，诗篇 109 篇是其中一篇。", en: "Psalms 55, 59, 69, 79, 109, and 137 are generally considered imprecatory, and Psalm 109 is one of them." }
   - q: { zh: "罗马书 12:19 说，伸冤是谁的事？", en: "According to Romans 12:19, whose is vengeance?" }
     options:
       - { zh: "受害者的家族", en: "The victim's family" }

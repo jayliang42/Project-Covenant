@@ -3,7 +3,7 @@ title:
   zh: "盐的主线：从“立约的盐”到“你们是世上的盐”"
   en: "The salt thread: from “the salt of the covenant” to “you are the salt of the earth”"
 summary:
-  zh: "素祭要配盐，神立的是盐约，以利沙用盐治好水源，耶稣说“你们是世上的盐”。盐的主线。"
+  zh: "素祭要配盐，神立的是盐约，以利沙用盐治好水源，耶稣称门徒为世上的盐。盐的主线。"
   en: "Offerings seasoned with salt, God's covenant of salt, Elisha healing water with salt, and Jesus calling his followers the salt of the earth. The salt thread."
 unit: images-3
 order: 10

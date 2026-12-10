@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：耶利米哀歌"
   en: "Book guide: Lamentations"
 summary:
-  zh: "耶利米哀歌是五首为耶路撒冷陷落写的哀歌，前四首按希伯来字母排列，全书正中有“他的怜悯不致断绝”。怎样读哀歌。"
-  en: "Lamentations holds five laments over Jerusalem's fall, the first four acrostic, with “his compassion does not fail” at its center. How to read the book."
+  zh: "耶利米哀歌是五首为耶路撒冷陷落写的哀歌，前四首按希伯来字母排列，全书正中说神的怜悯不致断绝。怎样读哀歌。"
+  en: "Lamentations holds five laments over Jerusalem’s fall, the first four acrostic, with the confession that his compassion does not fail at its center. How to read the book."
 unit: guides-ot
 order: 19
 minutes: 7

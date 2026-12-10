@@ -30,14 +30,14 @@ check:
     options:
       - { zh: "因为米甸人的军队很少", en: "Because the Midianite army was small" }
       - { zh: "免得以色列人夸口是自己救了自己", en: "So Israel could not boast that they saved themselves" }
-      - { zh: "因为军中的粮食不够", en: "Because there was not enough food for the army" }
+      - { zh: "因为军中的粮食不够吃", en: "Because there was not enough food to feed the army" }
     answer: 1
     explain: { zh: "耶和华说跟随基甸的人过多，“免得以色列人向我夸大，说‘是我们自己的手救了我们’”（士 7:2）。三万二千人最后只剩三百人，米甸人却“如同蝗虫那样多”（士 7:12）。", en: "Yahweh said Gideon had too many men, “lest Israel brag against me, saying, ‘My own hand has saved me’” (Judges 7:2). Thirty-two thousand were reduced to three hundred, while the Midianites were as many as locusts (Judges 7:12)." }
   - q: { zh: "士师记最后一句话是什么？", en: "What is the last sentence of Judges?" }
     options:
       - { zh: "“那时，以色列中没有王，各人任意而行”", en: "“In those days there was no king in Israel. Everyone did that which was right in his own eyes.”" }
       - { zh: "“以色列人从此永远敬畏神”", en: "“From then on Israel feared God forever”" }
-      - { zh: "“参孙作王四十年”", en: "“Samson reigned forty years”" }
+      - { zh: "“参孙在以色列作王四十年”", en: "“Samson reigned over Israel forty years”" }
     answer: 0
     explain: { zh: "见士师记 21:25。这句话为后来的撒母耳和君王时代做了铺垫。", en: "See Judges 21:25. It sets the stage for Samuel and the era of the kings." }
 ---

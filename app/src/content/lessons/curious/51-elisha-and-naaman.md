@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "是谁告诉乃缦可以去找以色列的先知？", en: "Who told Naaman he could go to the prophet in Israel?" }
     options:
-      - { zh: "亚兰王的一位谋士", en: "An adviser to the king of Aram" }
+      - { zh: "亚兰王身边的一位谋士", en: "An adviser at the side of the king of Aram" }
       - { zh: "以色列王派来的使者", en: "A messenger from the king of Israel" }
       - { zh: "被掳来服事乃缦妻子的小女孩", en: "A captive girl serving Naaman's wife" }
     answer: 2

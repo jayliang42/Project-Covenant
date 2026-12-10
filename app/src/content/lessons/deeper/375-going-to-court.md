@@ -30,7 +30,7 @@ check:
     options:
       - { zh: "在市场上买祭过偶像的肉", en: "Buying idol meat in the market" }
       - { zh: "弟兄与弟兄告状，告在不信主的人面前", en: "Believers suing each other before unbelievers" }
-      - { zh: "向罗马政府纳税", en: "Paying taxes to Rome" }
+      - { zh: "向罗马政府缴纳各样的税", en: "Paying all kinds of taxes to Rome" }
     answer: 1
     explain: { zh: "保罗说：“你们竟是弟兄与弟兄告状，而且告在不信主的人面前”（林前 6:6）。他劝信徒在教会里找有智慧的人审断（6:5）。这段讲的是信徒之间的纠纷，不等于说受害的人不可报警或求助于法律。", en: "Paul wrote, “But brother goes to law with brother, and that before unbelievers!” (1 Corinthians 6:6), urging them to find wise people in the church to judge (6:5). It concerns disputes between believers; it does not forbid victims of crime from going to the police or the law." }
   - q: { zh: "保罗在凯撒利亚受审时做了什么？", en: "What did Paul do when he was on trial in Caesarea?" }

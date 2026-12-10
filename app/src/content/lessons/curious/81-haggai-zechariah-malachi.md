@@ -39,7 +39,7 @@ check:
       - { zh: "约拿", en: "Jonah" }
       - { zh: "俄巴底亚", en: "Obadiah" }
     answer: 0
-    explain: { zh: "比较撒迦利亚书 9:9 和马太福音 21:4-5。", en: "Compare Zechariah 9:9 and Matthew 21:4-5." }
+    explain: { zh: "撒迦利亚书 9:9 说锡安的王谦谦和和地骑着驴来。马太福音 21:4-5 说耶稣骑驴进城应验了这话。", en: "Zechariah 9:9 says Zion’s king comes lowly, riding on a donkey. Matthew 21:4-5 says Jesus’ entry on a donkey fulfilled this." }
 ---
 
 ## 先顾自己的房子 | Their own houses first

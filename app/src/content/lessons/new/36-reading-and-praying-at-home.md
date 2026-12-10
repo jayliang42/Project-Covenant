@@ -41,7 +41,7 @@ check:
   - q: { zh: "提摩太的信心最早是从谁那里来的？", en: "From whom did Timothy's faith first come?" }
     options:
       - { zh: "他的父亲和祖父", en: "His father and grandfather" }
-      - { zh: "耶路撒冷的祭司", en: "A priest in Jerusalem" }
+      - { zh: "耶路撒冷圣殿的祭司", en: "A priest of the temple in Jerusalem" }
       - { zh: "外祖母罗以和母亲友妮基", en: "His grandmother Lois and mother Eunice" }
     answer: 2
     explain: { zh: "见提摩太后书 1:5。保罗还说，提摩太“是从小明白圣经”（提后 3:15）。", en: "See 2 Timothy 1:5. Paul also says that Timothy had known the holy Scriptures “from infancy” (2 Timothy 3:15)." }

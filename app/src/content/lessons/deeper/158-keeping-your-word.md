@@ -3,7 +3,7 @@ title:
   zh: "说话算话：誓言、承诺和守信"
   en: "Keeping your word: oaths, promises, and faithfulness"
 summary:
-  zh: "耶稣说“是就说是，不是就说不是”。圣经怎样看誓言和许愿，基督徒对起誓的不同做法，以及怎样做一个守信的人。"
+  zh: "耶稣教导人说话是就说是。圣经怎样看誓言和许愿，基督徒对起誓的不同做法，以及怎样做一个守信的人。"
   en: "Jesus said to let your yes be yes. What Scripture says about oaths and vows, how Christians differ on swearing oaths, and how to be people who keep their word."
 unit: ethics
 order: 13

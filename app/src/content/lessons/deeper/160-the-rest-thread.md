@@ -3,7 +3,7 @@ title:
   zh: "安息的主线：从第七日到神的子民的安息"
   en: "The rest thread: from the seventh day to the rest of God's people"
 summary:
-  zh: "从神第七日的安息、安息日和安息年，到耶稣说“我就使你们得安息”，希伯来书说另有安息为神的子民存留。安息的主线。"
+  zh: "从神第七日的安息、安息日和安息年，到耶稣应许使人得安息，希伯来书说另有安息为神的子民存留。安息的主线。"
   en: "From God's seventh-day rest, Sabbath and sabbatical year, to Jesus' offer of rest and Hebrews' promised Sabbath rest for God's people. The rest thread."
 unit: images-2
 order: 3

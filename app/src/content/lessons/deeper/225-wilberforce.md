@@ -48,7 +48,7 @@ check:
       - { zh: "1789 年", en: "1789" }
       - { zh: "1859 年", en: "1859" }
     answer: 0
-    explain: { zh: "1807 年 2 月，下议院以 283 票对 16 票通过二读。", en: "In February 1807 the Commons carried the bill's second reading by 283 votes to 16." }
+    explain: { zh: "废除奴隶贸易的法案在 1807 年通过。那年 2 月，下议院以 283 票对 16 票通过二读。", en: "The bill abolishing the slave trade passed in 1807. In February of that year the Commons carried its second reading by 283 votes to 16." }
 ---
 
 ## 年轻的议员 | A young member of Parliament

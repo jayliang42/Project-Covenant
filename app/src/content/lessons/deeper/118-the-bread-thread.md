@@ -3,8 +3,8 @@ title:
   zh: "饼的主线：从旷野的吗哪到“生命的粮”"
   en: "The bread thread: from manna in the wilderness to “the bread of life”"
 summary:
-  zh: "从旷野的吗哪到“我就是生命的粮”和最后的晚餐，饼的图画贯穿整本圣经。也提醒中文读者和合本常把“饼”译成别的词。"
-  en: "From manna in the wilderness to “I am the bread of life” and the Last Supper, bread runs through Scripture. Also notes how the Chinese Union Version often translates “bread” differently."
+  zh: "从旷野的吗哪到耶稣自称生命的粮，再到最后的晚餐，饼的图画贯穿整本圣经。也提醒中文读者和合本常把“饼”译成别的词。"
+  en: "From manna in the wilderness to Jesus calling himself the bread of life and the Last Supper, bread runs through Scripture. Also notes how the Chinese Union Version often translates “bread” differently."
 unit: images-1
 order: 4
 minutes: 8

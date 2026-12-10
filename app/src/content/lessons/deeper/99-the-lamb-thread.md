@@ -3,8 +3,8 @@ title:
   zh: "羔羊主线：从亚伯的献祭到启示录的羔羊"
   en: "The lamb thread: from Abel's offering to the Lamb of Revelation"
 summary:
-  zh: "亚伯的献祭、“神必自己预备羊羔”、逾越节的羔羊、以赛亚的受苦仆人，到启示录宝座中的羔羊。羔羊的主线。"
-  en: "Abel's offering, “God will provide the lamb,” the Passover lamb, Isaiah's suffering servant, and the Lamb on Revelation's throne. The lamb thread."
+  zh: "亚伯的献祭、亚伯拉罕说神必自己预备羊羔、逾越节的羔羊、以赛亚的受苦仆人，到启示录宝座中的羔羊。羔羊的主线。"
+  en: "Abel’s offering, Abraham’s word that God will provide the lamb, the Passover lamb, Isaiah’s suffering servant, and the Lamb on Revelation’s throne. The lamb thread."
 unit: whole-bible
 order: 7
 minutes: 8
@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "牛羊的血不能除罪，基督一次献上自己", en: "Animal blood cannot remove sin; Christ offered himself once" }
       - { zh: "旧约的献祭仍要每年继续", en: "Old Testament sacrifices continue yearly" }
-      - { zh: "献祭只是犹太人的风俗", en: "Sacrifice was only a Jewish custom" }
+      - { zh: "献祭只是犹太人自己的风俗", en: "Sacrifice was only a custom of the Jews" }
     answer: 0
     explain: { zh: "见希伯来书 10:4、10。“逐卷导读：利未记”和“逐卷导读：希伯来书”两课有更多介绍。", en: "See Hebrews 10:4, 10. The book guides to Leviticus and Hebrews say more." }
 sources:

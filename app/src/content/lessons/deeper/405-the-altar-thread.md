@@ -3,8 +3,8 @@ title:
   zh: "祭坛的主线：从挪亚筑坛到“我们有一祭坛”"
   en: "The altar thread: from Noah's altar to “We have an altar”"
 summary:
-  zh: "挪亚筑坛，亚伯拉罕到处筑坛，以利亚重修迦密山的坛，希伯来书说“我们有一祭坛”。祭坛的主线。"
-  en: "Noah built an altar, Abraham built altars wherever he went, Elijah rebuilt the altar on Carmel, and Hebrews says “we have an altar.” The altar thread."
+  zh: "挪亚筑坛，亚伯拉罕到处筑坛，以利亚重修迦密山的坛，希伯来书说信徒也有一座祭坛。祭坛的主线。"
+  en: "Noah built an altar, Abraham built altars wherever he went, Elijah rebuilt the altar on Carmel, and Hebrews says believers too have an altar. The altar thread."
 unit: images-4
 order: 11
 minutes: 8

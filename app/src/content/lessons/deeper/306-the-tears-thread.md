@@ -29,7 +29,7 @@ check:
   - q: { zh: "希西家病重祷告以后，神借以赛亚对他说了什么？", en: "After Hezekiah prayed in his illness, what did God say to him through Isaiah?" }
     options:
       - { zh: "你当安心，你的病必不至死", en: "Be at peace; your illness is not unto death" }
-      - { zh: "你要把家事安排好", en: "Set your house in order" }
+      - { zh: "你要把家里的事安排好", en: "Set the affairs of your house in order" }
       - { zh: "我听见了你的祷告，看见了你的眼泪", en: "I have heard your prayer, I have seen your tears" }
     answer: 2
     explain: { zh: "以赛亚先告诉希西家“你当留遗命与你的家，因为你必死，不能活了”，希西家转脸向墙痛哭祷告。以赛亚还没出中院，神就叫他回去说：“我听见了你的祷告，看见了你的眼泪”，要加他十五年寿数（王下 20:1-6）。", en: "Isaiah first told Hezekiah to set his house in order, for he would die; Hezekiah turned to the wall and wept in prayer. Before Isaiah left the court, God sent him back: “I have heard your prayer. I have seen your tears,” adding fifteen years (2 Kings 20:1-6)." }

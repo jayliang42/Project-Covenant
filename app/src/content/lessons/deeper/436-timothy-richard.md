@@ -41,7 +41,7 @@ check:
     options:
       - { zh: "认为他把一个好的理论推得太过了", en: "That he was driving a good theory to death" }
       - { zh: "认为这是唯一正确的方法", en: "That it was the only right method" }
-      - { zh: "从来没有评论过", en: "He never commented on it" }
+      - { zh: "从来没有评论过他的方法", en: "He never commented on his method" }
     answer: 0
     explain: { zh: "根据华人基督教史人物辞典引用的戴德生的话。", en: "According to the Hudson Taylor quotation in the Biographical Dictionary of Chinese Christianity." }
 ---

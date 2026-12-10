@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：哥林多后书"
   en: "Book guide: 2 Corinthians"
 summary:
-  zh: "哥林多后书是保罗最个人化的书信，讲他的眼泪、软弱和身上的刺，也为使徒的身份辩护，写下“我的恩典够你用的”。"
-  en: "Second Corinthians is Paul's most personal letter, speaking of his tears, weakness and thorn, defending his apostleship, and recording “My grace is sufficient for you.”"
+  zh: "哥林多后书是保罗最个人化的书信，讲他的眼泪、软弱和身上的刺，也为使徒的身份辩护，记下主说他的恩典够保罗用。"
+  en: "Second Corinthians is Paul’s most personal letter, speaking of his tears, weakness and thorn, defending his apostleship, and recording the Lord’s word that his grace is sufficient."
 unit: guides-nt
 order: 8
 minutes: 9
@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "为耶路撒冷贫穷的信徒募捐", en: "The collection for the poor believers in Jerusalem" }
       - { zh: "建造哥林多的会堂", en: "Building a synagogue in Corinth" }
-      - { zh: "选立长老", en: "Appointing elders" }
+      - { zh: "在各教会选立长老", en: "Appointing elders in every church" }
     answer: 0
     explain: { zh: "保罗以基督为榜样：“他本来富足，却为你们成了贫穷”（林后 8:9），又说“捐得乐意的人是神所喜爱的”（林后 9:7）。", en: "Paul points to Christ: “though he was rich, yet for your sakes he became poor” (2 Corinthians 8:9), and says, “God loves a cheerful giver” (2 Corinthians 9:7)." }
 sources:

@@ -34,7 +34,7 @@ check:
   - q: { zh: "希伯来诗歌最常见的特点是什么？", en: "What is the most common feature of Hebrew poetry?" }
     options:
       - { zh: "平行：两行从不同角度说相近的意思", en: "Parallelism: lines saying related things from different angles" }
-      - { zh: "押韵：每两行句尾同韵", en: "Rhyme: each pair of lines rhymes" }
+      - { zh: "押韵：每两行的句尾都同韵", en: "Rhyme: the ends of each pair of lines rhyme" }
       - { zh: "格律：每行音节数目固定", en: "Meter: a fixed number of syllables" }
     answer: 0
     explain: { zh: "例如“诸天述说神的荣耀；穹苍传扬他的手段”（诗 19:1），第二行用不同的话重复第一行的意思。平行在翻译后大多还能看出来。", en: "For example, “The heavens declare the glory of God. The expanse shows his handiwork” (Psalm 19:1). The second line repeats the first in other words. Parallelism mostly survives translation." }

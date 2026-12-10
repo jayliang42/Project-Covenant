@@ -3,7 +3,7 @@ title:
   zh: "禁食：为什么，怎样做"
   en: "Fasting: why and how"
 summary:
-  zh: "耶稣说“你们禁食的时候”，好像默认门徒会禁食。各传统的禁食做法，为什么禁食，以及怎样安全地开始。"
+  zh: "耶稣讲禁食时说的是“禁食的时候”，好像默认门徒会禁食。各传统的禁食做法，为什么禁食，以及怎样安全地开始。"
   en: "Jesus said “when you fast,” as if expecting it. Fasting practices across traditions, why we fast, and how to begin safely."
 unit: daily
 order: 9
@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "圣灰星期三和耶稣受难日", en: "Ash Wednesday and Good Friday" }
       - { zh: "圣诞节和复活节", en: "Christmas and Easter" }
-      - { zh: "每个主日", en: "Every Sunday" }
+      - { zh: "一年里的每一个主日", en: "Every Sunday of the year" }
     answer: 0
     explain: { zh: "禁食的规定适用于 18 岁到 59 岁的人；14 岁以上的人在四旬期的星期五不吃肉。", en: "The fasting rule applies from age 18 to 59; those 14 and older abstain from meat on the Fridays of Lent." }
 sources:

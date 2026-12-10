@@ -34,7 +34,7 @@ check:
   - q: { zh: "艾米在印度南部的杜纳威主要做什么？", en: "What was Amy's main work at Dohnavur in South India?" }
     options:
       - { zh: "收容和照顾处境危险的孩子", en: "Rescuing and caring for children at risk" }
-      - { zh: "在大学里教英文", en: "Teaching English at a college" }
+      - { zh: "在一所大学里教英文", en: "Teaching English at a local college" }
       - { zh: "翻译泰米尔文圣经", en: "Translating the Tamil Bible" }
     answer: 0
     explain: { zh: "艾米·卡迈克尔在印度南部的杜纳威建立团契，收容和照顾处境危险的孩子，许多是被献给庙宇的女孩。她在那里服事了五十多年，一直没有回英国。", en: "Amy Carmichael founded the Dohnavur Fellowship in south India to rescue and care for children at risk, many of them girls dedicated to temples. She served there more than fifty years without returning to Britain." }

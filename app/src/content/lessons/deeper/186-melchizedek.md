@@ -39,7 +39,7 @@ check:
       - { zh: "至高者的儿子", en: "Son of the Most High" }
       - { zh: "撒冷的祭司", en: "Priest of Salem" }
     answer: 0
-    explain: { zh: "见希伯来书 7:2。“撒冷王”就是“平安王”。", en: "See Hebrews 7:2. “King of Salem” means “king of peace.”" }
+    explain: { zh: "希伯来书 7:2 说，他头一个名翻出来就是仁义王，他又名撒冷王，就是平安王的意思。", en: "Hebrews 7:2 says his name means first “king of righteousness,” and that he is also king of Salem, which means “king of peace.”" }
 ---
 
 ## 创世记里的三节经文 | Three verses in Genesis

@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "逃离腓利门、后来信主的奴隶阿尼西谋", en: "Onesimus, a slave who left Philemon and came to faith" }
       - { zh: "被关在歌罗西的同工以巴弗", en: "Epaphras, imprisoned in Colossae" }
-      - { zh: "腓利门的儿子亚基布", en: "Archippus, Philemon's son" }
+      - { zh: "在腓利门家里聚会的亚基布", en: "Archippus, who met with the church in Philemon’s house" }
     answer: 0
     explain: { zh: "保罗称阿尼西谋为“我在捆锁中所生的儿子”（门 10）。“阿尼西谋”这个名字意思是“有益处”，保罗用这个字说：“他从前与你没有益处，但如今与你我都有益处”（门 11）。", en: "Paul calls Onesimus “my child, whom I have become the father of in my chains” (Philemon 10). The name Onesimus means “useful,” and Paul plays on it: “who once was useless to you, but now is useful to you and to me” (Philemon 11)." }
   - q: { zh: "2011 年英国新约学会对歌罗西书作者的调查结果大致是怎样的？", en: "Roughly what did a 2011 survey at the British New Testament Conference find about the authorship of Colossians?" }

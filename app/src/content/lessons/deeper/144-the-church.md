@@ -3,7 +3,7 @@ title:
   zh: "教会是什么？“独一、神圣、大公、使徒的教会”"
   en: "What is the church? “One, holy, catholic, and apostolic”"
 summary:
-  zh: "“独一、神圣、大公、使徒的教会”这四个词从哪里来？新约里教会的画面，以及天主教、东正教和新教的不同理解。"
+  zh: "教会被称为独一、神圣、大公、从使徒传下来的，这四个词从哪里来？新约里教会的画面，以及天主教、东正教和新教的不同理解。"
   en: "Where do “one, holy, catholic and apostolic” come from? New Testament pictures of the church, and how Catholic, Orthodox and Protestant traditions understand these marks."
 unit: doctrine-salvation
 order: 14
@@ -35,8 +35,8 @@ check:
     explain: { zh: "这个词来自希腊文，意思是“普遍的、普世的”。", en: "The word comes from Greek and means “general” or “universal.”" }
   - q: { zh: "早期信徒恒心遵守的四件事是什么？", en: "What four things did the early believers continue in steadfastly?" }
     options:
-      - { zh: "禁食、施舍、守节、朝圣", en: "Fasting, almsgiving, feasts, pilgrimage" }
-      - { zh: "唱诗、讲道、奉献、探访", en: "Singing, preaching, giving, visiting" }
+      - { zh: "禁食、施舍、守节期、去朝圣", en: "Fasting, almsgiving, keeping feasts, going on pilgrimage" }
+      - { zh: "唱诗、讲道、奉献、探访病人", en: "Singing, preaching, giving, visiting the sick" }
       - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "The apostles' teaching, fellowship, breaking bread, prayer" }
     answer: 2
     explain: { zh: "使徒行传 2:42 说五旬节受洗的人“都恒心遵守使徒的教训，彼此交接，擘饼，祈祷”。这四件事常被看作教会生活的基本样式。", en: "Acts 2:42 says those baptized at Pentecost continued steadfastly in the apostles' teaching and fellowship, in the breaking of bread, and prayer. These four are often seen as the basic shape of church life." }

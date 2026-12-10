@@ -34,14 +34,14 @@ check:
   - q: { zh: "按皮尤研究中心 2011 年的报告，全世界基督徒中各传统大约占多少？", en: "According to the Pew Research Center's 2011 report, roughly what share of the world's Christians belongs to each tradition?" }
     options:
       - { zh: "天主教约一半，新教约 37%，东正教约 12%", en: "Catholic about half, Protestant about 37%, Orthodox about 12%" }
-      - { zh: "新教约 90%，其他约 10%", en: "Protestant about 90%, others about 10%" }
-      - { zh: "三者各占三分之一", en: "A third each" }
+      - { zh: "新教约 90%，天主教和东正教约 10%", en: "Protestant about 90%, Catholic and Orthodox about 10%" }
+      - { zh: "三个传统各占三分之一", en: "A third for each tradition" }
     answer: 0
     explain: { zh: "其余约 1% 属于其他群体。皮尤把五旬节派和灵恩派分别计算，他们分布在各传统中。", en: "The remaining 1% belong to other groups. Pew counts Pentecostals and charismatics separately; they are found across the traditions." }
   - q: { zh: "下面哪一项是三大传统共同承认的？", en: "Which of these do all three traditions affirm?" }
     options:
       - { zh: "三位一体和尼西亚信经", en: "The Trinity and the Nicene Creed" }
-      - { zh: "七件圣礼", en: "Seven sacraments" }
+      - { zh: "一共有七件圣礼", en: "That there are seven sacraments" }
       - { zh: "教宗的首要地位", en: "Papal primacy" }
     answer: 0
     explain: { zh: "这些是早期大公会议确定的信仰，三大传统都接受。圣礼的数目和教宗的权柄正是分歧所在。", en: "These are the faith defined by the early ecumenical councils, accepted by all three. The number of sacraments and the pope's authority are among the points of difference." }

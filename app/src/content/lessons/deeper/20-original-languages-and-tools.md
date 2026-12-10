@@ -40,7 +40,7 @@ check:
     explain: { zh: "希伯来文有 22 个辅音字母。为了保存读法，马所拉学者大约在主后 7–10 世纪给经文加上了元音和诵读符号。", en: "Hebrew has 22 consonant letters. To preserve the traditional reading, the Masoretes added vowel and reading marks to the text roughly between the 7th and 10th centuries AD." }
   - q: { zh: "有人说希腊文的“能力”（dunamis）就是“炸药”（dynamite）的意思。这种说法有什么问题？", en: "Someone says the Greek word for power, dunamis, means “dynamite.” What is wrong with that?" }
     options:
-      - { zh: "dunamis 只用来指神迹", en: "Dunamis refers only to miracles" }
+      - { zh: "dunamis 在新约里只用来指神迹", en: "In the New Testament dunamis refers only to miracles" }
       - { zh: "炸药是后来才有的，不能倒过来解释", en: "Dynamite came much later, so it cannot explain the Greek" }
       - { zh: "这个词在希腊文里意思是“爆炸”", en: "The Greek word means “explosion”" }
     answer: 1

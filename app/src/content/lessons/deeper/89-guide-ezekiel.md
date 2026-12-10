@@ -41,7 +41,7 @@ check:
   - q: { zh: "以西结书 34 章说神要亲自做什么？", en: "What does Ezekiel 34 say God himself will do?" }
     options:
       - { zh: "把羊群交给祭司看管", en: "Give the flock to the priests" }
-      - { zh: "惩罚所有走迷的羊", en: "Punish every straying sheep" }
+      - { zh: "惩罚所有走迷了路的羊", en: "Punish every sheep that has strayed" }
       - { zh: "亲自寻找他的羊，立大卫作牧人", en: "Seek his sheep himself and set David as shepherd" }
     answer: 2
     explain: { zh: "见以西结书 34:11、23。耶稣说“我是好牧人”（约 10:11），常被看作和这段经文有关。", en: "See Ezekiel 34:11, 23. Jesus' words “I am the good shepherd” (John 10:11) are often linked with this passage." }

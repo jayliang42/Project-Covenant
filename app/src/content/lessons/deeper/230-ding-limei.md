@@ -40,7 +40,7 @@ check:
   - q: { zh: "丁立美晚年主要做什么？", en: "What was Ding Limei's main work in his later years?" }
     options:
       - { zh: "在神学院和圣经学院培养传道人", en: "Training preachers in seminaries" }
-      - { zh: "在各大学巡回布道", en: "Itinerant preaching at universities" }
+      - { zh: "在全国各大学巡回布道", en: "Itinerant preaching at universities across the country" }
       - { zh: "在乡村开办学校和医院", en: "Running village schools and clinics" }
     answer: 0
     explain: { zh: "1923 年起他在华北神学院教书，1932 年到天津的一所圣经学院任副院长。", en: "From 1923 he taught at North China Theological Seminary, and in 1932 became assistant dean of a Bible college in Tianjin." }

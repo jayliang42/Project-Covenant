@@ -3,7 +3,7 @@ title:
   zh: 怎样带一次尊重经文、也尊重人的查经
   en: How to lead a Bible study that respects both the text and the people
 summary:
-  zh: 带查经的人容易一个人讲到底，也容易让讨论变成闲聊。本课介绍怎样用“观察、解释、应用”三类问题，带大家一起读懂经文。
+  zh: "带查经的人容易一个人讲到底，也容易让讨论变成闲聊。本课介绍怎样用观察、解释、应用三类问题，带大家一起读懂经文。"
   en: A study leader can easily end up lecturing, or let the discussion turn into small talk. This lesson shows how to use observation, interpretation, and application questions to help a group understand the passage together.
 unit: leading
 order: 1

@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "诗人说神已经永远离开他", en: "God had left him forever" }
       - { zh: "但我倚靠你的慈爱，我要向耶和华歌唱", en: "But I trust in your love; I will sing to Yahweh" }
-      - { zh: "诗人决定从此不再祷告", en: "The psalmist stopped praying" }
+      - { zh: "诗人决定从此再也不祷告了", en: "The psalmist resolved never to pray again" }
     answer: 1
     explain: { zh: "诗篇 13 篇一连问了四次“要到几时呢”，最后说：但我倚靠你的慈爱，我的心因你的救恩快乐；我要向耶和华歌唱，因他用厚恩待我（诗 13:5-6）。哀歌可以从诉苦走到信靠。", en: "Psalm 13 asks “How long?” four times, then ends, “But I trust in your loving kindness. My heart rejoices in your salvation. I will sing to Yahweh, because he has been good to me” (13:5-6). Lament can move from complaint to trust." }
 ---

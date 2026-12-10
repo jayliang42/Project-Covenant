@@ -3,7 +3,7 @@ title:
   zh: "西里尔和美多德：为斯拉夫人造字译经"
   en: "Cyril and Methodius: an alphabet and a Bible for the Slavs"
 summary:
-  zh: "九世纪的西里尔和美多德两兄弟为斯拉夫人造字，把圣经和礼仪译成斯拉夫语，被称为“斯拉夫人的使徒”。他们的工作和艰难。"
+  zh: "九世纪的西里尔和美多德两兄弟为斯拉夫人造字，把圣经和礼仪译成斯拉夫语，后人称他们为斯拉夫人的使徒。他们的工作和艰难。"
   en: "In the ninth century the brothers Cyril and Methodius created an alphabet for the Slavs and translated Scripture and liturgy into Slavonic, becoming “apostles to the Slavs.” Their work and struggles."
 unit: church-history
 order: 17

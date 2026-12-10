@@ -3,7 +3,7 @@ title:
   zh: "创造和新创造：从伊甸园到新耶路撒冷"
   en: "Creation and new creation: from Eden to the New Jerusalem"
 summary:
-  zh: "圣经从“起初神创造天地”开始，以新天新地结束，最后又出现生命树和河流。沿着创造和新创造读整本圣经。"
+  zh: "圣经从神创造天地开始，以新天新地结束，最后又出现生命树和河流。沿着创造和新创造读整本圣经。"
   en: "Scripture opens with the creation of heaven and earth and ends with a new heaven and earth, where the tree of life and the river reappear. Reading the Bible from creation to new creation."
 unit: whole-bible
 order: 6

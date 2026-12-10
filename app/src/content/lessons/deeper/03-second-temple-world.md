@@ -31,7 +31,7 @@ check:
   - q: { zh: "从旧约《玛拉基书》到新约《马太福音》的大约四百年（两约之间），犹太地先后受过哪些帝国或政权的统治？", en: "During the roughly four centuries between the end of the Old Testament and the birth of Jesus, which sequence of powers ruled Judea?" }
     options:
       - { zh: "亚述、巴比伦、波斯、罗马", en: "Assyria, Babylon, Persia, Rome" }
-      - { zh: "埃及、亚述、希腊、罗马", en: "Egypt, Assyria, Greece, Rome" }
+      - { zh: "埃及、亚述、希腊化王朝、罗马", en: "Egypt, Assyria, the Hellenistic kingdoms, Rome" }
       - { zh: "波斯、希腊化王朝、哈斯摩尼、罗马", en: "Persia, the Hellenistic kingdoms, the Hasmoneans, Rome" }
     answer: 2
     explain: { zh: "因为这几次政权更替，新约时代通行希腊文，犹太地既有犹太公会，又有罗马巡抚，百姓也迫切盼望弥赛亚来拯救。", en: "Because of these changes of rule, first-century Judea used Greek alongside Aramaic, had both a Jewish Sanhedrin and a Roman prefect, and longed for the Messiah to deliver it." }

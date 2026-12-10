@@ -41,7 +41,7 @@ check:
   - q: { zh: "耶稣在马太福音 6:7-8 怎样讲祷告？", en: "What does Jesus say about prayer in Matthew 6:7-8?" }
     options:
       - { zh: "不可用许多重复话，父早已知道你们所需", en: "Do not babble; the Father knows your needs" }
-      - { zh: "话说得越多，越容易蒙垂听", en: "More words are heard better" }
+      - { zh: "话说得越多越长，越容易蒙垂听", en: "The more and longer the words, the better they are heard" }
       - { zh: "只有祭司才可以替人祷告", en: "Only priests may pray for others" }
     answer: 0
     explain: { zh: "耶稣把祷告讲成孩子对父亲说话，不是念咒语，也不是靠次数打动神。", en: "Jesus describes prayer as a child speaking to a father. It is no spell, and God is not moved by the number of repetitions." }

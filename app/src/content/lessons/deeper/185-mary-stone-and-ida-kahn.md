@@ -32,7 +32,7 @@ check:
       - { zh: "1807 年", en: "1807" }
       - { zh: "1949 年", en: "1949" }
     answer: 0
-    explain: { zh: "她们 1892 年去美国，1896 年毕业。", en: "They went to the United States in 1892 and graduated in 1896." }
+    explain: { zh: "石美玉和康成 1892 年去美国，1896 年从密歇根大学医学院毕业。", en: "Mary Stone and Ida Kahn went to the United States in 1892 and graduated from the University of Michigan medical school in 1896." }
   - q: { zh: "康成后来在哪里开设了医院？", en: "Where did Ida Kahn later found a hospital?" }
     options:
       - { zh: "南昌", en: "Nanchang" }

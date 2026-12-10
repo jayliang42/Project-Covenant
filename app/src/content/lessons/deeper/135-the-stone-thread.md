@@ -39,7 +39,7 @@ check:
       - { zh: "摩西", en: "Moses" }
       - { zh: "亚伦", en: "Aaron" }
     answer: 0
-    explain: { zh: "见哥林多前书 10:4：“那磐石就是基督。”", en: "See 1 Corinthians 10:4: “the rock was Christ.”" }
+    explain: { zh: "保罗说他们所喝的是出于随着他们的灵磐石，“那磐石就是基督”（林前 10:4）。", en: "Paul says they drank of a spiritual rock that followed them, and “the rock was Christ” (1 Corinthians 10:4)." }
 sources:
   - label: { zh: "《论教皇的权力与首位》（协同书，Concordia Publishing House）", en: "Treatise on the Power and Primacy of the Pope (Book of Concord, Concordia Publishing House)" }
     url: "https://bookofconcord.cph.org/en/power-and-primacy-of-the-pope"

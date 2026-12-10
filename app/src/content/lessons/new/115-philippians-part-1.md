@@ -3,8 +3,8 @@ title:
   zh: "腓立比书（一）：活着就是基督，以基督的心为心（1–2 章）"
   en: "Philippians (1): To live is Christ; have the mind of Christ (chapters 1–2)"
 summary:
-  zh: "腓立比书 1–2 章：保罗在捆锁中感谢神，说“我活着就是基督”，劝信徒以基督的心为心，同心合意。"
-  en: "Philippians 1–2: in chains Paul gives thanks, says “to live is Christ,” and urges believers to have the mind of Christ and be united."
+  zh: "腓立比书 1–2 章：保罗在捆锁中感谢神，说他活着就是基督，劝信徒以基督的心为心，同心合意。"
+  en: "Philippians 1–2: in chains Paul gives thanks, says that for him to live is Christ, and urges believers to have the mind of Christ and be united."
 unit: letter
 order: 7
 minutes: 8

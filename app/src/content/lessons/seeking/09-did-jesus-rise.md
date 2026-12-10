@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "说耶稣其实没有死", en: "Say that Jesus had not really died" }
       - { zh: "说门徒夜里来把尸体偷走了", en: "Say that the disciples came at night and stole the body" }
-      - { zh: "说坟墓找错了", en: "Say that everyone went to the wrong tomb" }
+      - { zh: "说妇女们找错了坟墓", en: "Say that the women went to the wrong tomb" }
     answer: 1
     explain: { zh: "《马太福音》28:12-15 记下了这个说法。这个说法本身也承认坟墓是空的。", en: "Matthew 28:12–15 records this story. The story itself admits the tomb was empty." }
 further:

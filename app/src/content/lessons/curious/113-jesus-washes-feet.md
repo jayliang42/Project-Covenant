@@ -3,7 +3,7 @@ title:
   zh: "耶稣为门徒洗脚：“我给你们作了榜样”"
   en: "Jesus washes his disciples' feet: “I have given you an example”"
 summary:
-  zh: "最后的晚餐上，耶稣束上手巾，一个一个洗门徒的脚，说“我给你们作了榜样”。主怎样服事，我们也怎样彼此服事。"
+  zh: "最后的晚餐上，耶稣束上手巾，一个一个洗门徒的脚，给他们作了榜样。主怎样服事，我们也怎样彼此服事。"
   en: "At the Last Supper Jesus wraps a towel around himself and washes his disciples' feet as an example. How the Lord served, and how we are to serve one another."
 unit: jesus-cross
 order: 1

@@ -36,8 +36,8 @@ check:
   - q: { zh: "游叙弗伦难题问的是什么？", en: "What does the Euthyphro dilemma ask?" }
     options:
       - { zh: "虔诚是因本身虔诚被神喜爱，还是因被神喜爱才虔诚", en: "Is the pious loved by the gods because it is pious, or pious because loved?" }
-      - { zh: "人死后到底会去哪里，有没有审判", en: "Where people go after death" }
-      - { zh: "神是否存在，能不能用理性证明", en: "Whether God's existence can be proven" }
+      - { zh: "人死了以后到底会去哪里，有没有审判", en: "Where people go after death and whether there is judgment" }
+      - { zh: "神是否存在，人能不能用理性来证明", en: "Whether God exists and whether reason can prove it" }
     answer: 0
     explain: { zh: "这是柏拉图的对话录《游叙弗伦》里苏格拉底提出的问题。", en: "Socrates poses this question in Plato's dialogue Euthyphro." }
 sources:

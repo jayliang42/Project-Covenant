@@ -27,7 +27,7 @@ check:
       - { zh: "为她向王写请愿书", en: "Write a petition to the king" }
       - { zh: "准备逃到别的城去", en: "Prepare to flee to another city" }
     answer: 0
-    explain: { zh: "见以斯帖记 4:16。她说：“我若死就死吧！”", en: "See Esther 4:16. She said, “If I perish, I perish.”" }
+    explain: { zh: "以斯帖请末底改招聚书珊城的犹大人，为她禁食三昼三夜（斯 4:16）。她说：“我若死就死吧！”", en: "Esther asked Mordecai to gather the Jews in Susa and fast for her three days, night and day (Esther 4:16). She said, “If I perish, I perish.”" }
   - q: { zh: "犹太人每年过哪个节日来记念以斯帖记里的拯救？", en: "Which yearly festival do Jews keep to remember the deliverance in Esther?" }
     options:
       - { zh: "普珥节", en: "Purim" }

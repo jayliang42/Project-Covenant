@@ -3,7 +3,7 @@ title:
   zh: "梦的主线：从雅各的梯子到“老年人要做异梦”"
   en: "The dream thread: from Jacob's stairway to “your old men will dream dreams”"
 summary:
-  zh: "雅各的梯子、约瑟的梦、但以理解梦、约瑟在梦中得指示，圣经也提醒“多梦就多虚幻”。梦的主线和怎样分辨。"
+  zh: "雅各的梯子、约瑟的梦、但以理解梦、约瑟在梦中得指示，圣经也提醒人多梦就多有虚幻。梦的主线和怎样分辨。"
   en: "Jacob's ladder, Joseph's dreams, Daniel interpreting dreams, Joseph guided in a dream, and the warning that many dreams bring vanity. The dream thread, and discernment."
 unit: images-4
 order: 13

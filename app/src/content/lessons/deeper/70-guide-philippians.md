@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "无论缺乏还是富足，保罗靠基督学会了知足", en: "Whether in need or in plenty, Paul has learned contentment through Christ" }
       - { zh: "只要有信心，任何比赛都能赢", en: "With enough faith you can win any contest" }
-      - { zh: "基督徒不会遇到缺乏", en: "Christians never face need" }
+      - { zh: "基督徒永远不会遇到缺乏的时候", en: "Christians will never face a time of need" }
     answer: 0
     explain: { zh: "前面两节说：“我知道怎样处卑贱，也知道怎样处丰富……或饱足，或饥饿，或有余，或缺乏，随事随在，我都得了秘诀”（腓 4:12）。4:13 是这段话的结论。", en: "The verses before it say Paul knows how to live humbly and how to abound, how to be filled and to be hungry (Philippians 4:12). Verse 13 is the conclusion of that passage." }
   - q: { zh: "保罗在腓立比书 2:5-11 用基督的什么榜样劝勉信徒？", en: "What example of Christ does Paul use in Philippians 2:5-11 to exhort believers?" }

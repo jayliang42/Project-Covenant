@@ -40,7 +40,7 @@ check:
     explain: { zh: "例如参孙（士 14:6）和大卫（撒上 16:13）。先知盼望将来神要把他的灵放在百姓里面（结 36:27），约珥说要浇灌“凡有血气的”。", en: "For example Samson (Judges 14:6) and David (1 Samuel 16:13). The prophets looked forward to God putting his Spirit within his people (Ezekiel 36:27), and Joel spoke of the Spirit poured out on “all flesh.”" }
   - q: { zh: "东西方教会在“和子”（filioque）问题上的分歧是什么？", en: "What is the East-West disagreement over the filioque?" }
     options:
-      - { zh: "圣灵是不是神", en: "Whether the Spirit is God" }
+      - { zh: "圣灵是不是神，有没有位格", en: "Whether the Spirit is God and is a person" }
       - { zh: "圣灵是否在五旬节第一次出现", en: "Whether the Spirit first appeared at Pentecost" }
       - { zh: "圣灵是从父和子而出，还是从父藉着子而出", en: "Whether the Spirit proceeds from Father and Son, or from Father through Son" }
     answer: 2

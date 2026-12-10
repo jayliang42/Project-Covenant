@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "预测遥远将来的细节，满足人的好奇", en: "Predicting details of the distant future to satisfy curiosity" }
       - { zh: "代神向百姓说话，呼唤他们回到与神所立的约", en: "Speaking for God to the people and calling them back to their covenant with him" }
-      - { zh: "管理圣殿的献祭", en: "Running the temple sacrifices" }
+      - { zh: "管理圣殿里每天的献祭和节期", en: "Running the daily sacrifices and feasts of the temple" }
     answer: 1
     explain: { zh: "先知的话大部分是对当时的百姓说的：指出他们违背了约，警告审判，也应许恢复。讲将来的部分，也和这个约有关。", en: "Most of what the prophets said was addressed to their own generation: exposing how the people had broken the covenant, warning of judgment, and promising restoration. Even what they said about the future was tied to this covenant." }
   - q: { zh: "《马太福音》2:15 引用何西阿书 11:1“我从埃及召出我的儿子来”。何西阿原来说的是谁？", en: "Matthew 2:15 quotes Hosea 11:1, “Out of Egypt I called my son.” Whom was Hosea originally speaking about?" }

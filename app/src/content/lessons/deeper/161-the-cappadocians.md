@@ -39,7 +39,7 @@ check:
       - { zh: "一所培养神父的学校", en: "A school for training priests" }
       - { zh: "一座给修士隐居的山洞", en: "A cave retreat for monks" }
     answer: 0
-    explain: { zh: "后人称之为“巴西尔城”（Basiliad）。", en: "It came to be called the Basiliad." }
+    explain: { zh: "巴西尔在凯撒利亚城外建了收容穷人、旅客和病人的地方，后人称之为“巴西尔城”（Basiliad）。", en: "Outside Caesarea Basil built a place that took in the poor, travelers and the sick; it came to be called the Basiliad." }
 sources:
   - label: { zh: "巴西尔《论圣灵》（《尼西亚及后尼西亚教父》第二辑第 8 卷，CCEL）", en: "Basil, On the Holy Spirit (Nicene and Post-Nicene Fathers, series 2, vol. 8, CCEL)" }
     url: "https://ccel.org/ccel/schaff/npnf208.vii.i.html"

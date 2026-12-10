@@ -33,9 +33,9 @@ check:
     options:
       - { zh: "写在《思想录》的第一页", en: "On the first page of the Pensées" }
       - { zh: "写在纸上，缝进衣服里随身带着", en: "On paper sewn into his coat" }
-      - { zh: "写在给姐姐的信里", en: "In a letter to his sister" }
+      - { zh: "写在一封给姐姐的信里", en: "In a letter written to his sister" }
     answer: 1
-    explain: { zh: "这份文字后来被称为《追思》（Memorial）。", en: "This text later became known as the Memorial." }
+    explain: { zh: "帕斯卡把那一夜的经历写在纸上，缝进衣服里随身带着。这份文字后来被称为《追思》（Memorial）。", en: "Pascal wrote the experience of that night on paper and kept it sewn into his clothing. This text later became known as the Memorial." }
   - q: { zh: "《思想录》是什么？", en: "What are the Pensées?" }
     options:
       - { zh: "批评耶稣会的书信集", en: "Letters criticizing the Jesuits" }

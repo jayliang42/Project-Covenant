@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "保罗在雅典说神“不用人手服事”的原因是什么？", en: "Why did Paul say in Athens that God is not “served by men's hands”?" }
     options:
-      - { zh: "神只要人献祭，不要别的", en: "God wants only sacrifices" }
+      - { zh: "神只要人献祭，别的都不要", en: "God wants sacrifices and nothing else" }
       - { zh: "神不缺什么，他将生命气息万物赐给人", en: "God lacks nothing; he gives life and breath to all" }
       - { zh: "神不在乎人，也不关心人间", en: "God does not care about people" }
     answer: 1

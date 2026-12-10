@@ -39,7 +39,7 @@ check:
       - { zh: "两处说的都是领袖摩西本人", en: "Both refer to Moses" }
       - { zh: "两处说的都是当时的罗马皇帝", en: "Both refer to the emperor" }
     answer: 0
-    explain: { zh: "比较腓立比书 2:10-11 和以赛亚书 45:22-23。", en: "Compare Philippians 2:10-11 with Isaiah 45:22-23." }
+    explain: { zh: "以赛亚书 45:22-23 里耶和华说万膝必向他跪拜。腓立比书 2:10-11 把这话用在耶稣身上。", en: "In Isaiah 45:22-23 Yahweh says every knee will bow to him. Philippians 2:10-11 applies these words to Jesus." }
 sources:
   - label: { zh: "小普林尼书信 10.96–97（福特汉姆大学网络史料集）", en: "Pliny, Letters 10.96–97 (Fordham Internet History Sourcebooks)" }
     url: "https://sourcebooks.web.fordham.edu/source/pliny1.asp"

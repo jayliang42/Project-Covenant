@@ -39,9 +39,9 @@ check:
     options:
       - { zh: "他们不会完全、最终地从恩典中坠落，必恒忍到底", en: "They cannot totally or finally fall from grace and will persevere to the end" }
       - { zh: "他们随时可能失去救恩，再也不能挽回", en: "They may lose salvation at any moment, beyond recovery" }
-      - { zh: "这个问题不重要", en: "The question does not matter" }
+      - { zh: "这个问题不重要，不必去讨论", en: "The question does not matter and need not be discussed" }
     answer: 0
-    explain: { zh: "见威斯敏斯特信条第 17 章第 1 节。", en: "See Westminster Confession 17.1." }
+    explain: { zh: "威斯敏斯特信条第 17 章第 1 节说，真信徒不会完全、最终地从恩典中坠落，必恒忍到底。", en: "Westminster Confession 17.1 says that true believers cannot totally or finally fall from grace and will persevere to the end." }
   - q: { zh: "循道宗的信条怎样说受了圣灵以后的人？", en: "What do the Methodist Articles say about those who have received the Holy Spirit?" }
     options:
       - { zh: "可能离开恩典，也可能靠神的恩典再起来、改过", en: "They may fall from grace, and by God's grace rise again" }

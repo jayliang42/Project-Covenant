@@ -3,7 +3,7 @@ title:
   zh: "逐卷导读：申命记"
   en: "Book guide: Deuteronomy"
 summary:
-  zh: "申命记是摩西在以色列人进迦南之前的几篇讲话，“以色列啊，你要听”出自这里，耶稣受试探时三次引用它。结构和主题。"
+  zh: "申命记是摩西在以色列人进迦南之前的几篇讲话，“你要听”那段话出自这里，耶稣受试探时三次引用它。结构和主题。"
   en: "Deuteronomy gathers Moses' speeches before Israel entered Canaan; the Shema comes from it, and Jesus quoted it three times when tempted. Its structure and themes."
 unit: guides-ot
 order: 5

@@ -41,7 +41,7 @@ check:
   - q: { zh: "小组里有人分享了很私人的事，你应该怎样做？", en: "If someone in the group shares something very personal, what should you do?" }
     options:
       - { zh: "告诉别的朋友，让大家一起为他祷告", en: "Tell other friends so they can pray" }
-      - { zh: "当作没听见，以后不再提", en: "Pretend not to have heard" }
+      - { zh: "当作没有听见，以后在任何情况下都不再提", en: "Pretend not to have heard and never mention it again under any circumstances" }
       - { zh: "保密；若有人会受伤害，请带领者和负责同工一起处理", en: "Keep it confidential; if someone may be harmed, involve leaders" }
     answer: 2
     explain: { zh: "保密能让人放心说真话。但保密有限度，遇到安全问题要先顾安全。", en: "Confidentiality lets people speak truthfully. But it has limits: where safety is at stake, safety comes first." }

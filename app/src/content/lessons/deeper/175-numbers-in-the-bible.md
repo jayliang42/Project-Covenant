@@ -29,7 +29,7 @@ check:
   - q: { zh: "新耶路撒冷的门上写着什么名字？", en: "What names are written on the gates of the New Jerusalem?" }
     options:
       - { zh: "以色列十二个支派的名字", en: "The names of the twelve tribes of Israel" }
-      - { zh: "七个教会的名字", en: "The names of the seven churches" }
+      - { zh: "亚细亚七个教会的名字", en: "The names of the seven churches of Asia" }
       - { zh: "众先知的名字", en: "The names of the prophets" }
     answer: 0
     explain: { zh: "见启示录 21:12。根基上写着十二使徒的名字（启 21:14）。", en: "See Revelation 21:12. The foundations bear the names of the twelve apostles (Revelation 21:14)." }

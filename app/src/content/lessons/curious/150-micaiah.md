@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "改装上阵，仍被随便射的箭射中而死", en: "He disguised himself but was killed by a random arrow" }
       - { zh: "得胜回来，把米该雅放了", en: "He returned victorious and freed Micaiah" }
-      - { zh: "中途撤兵，免了一死", en: "He withdrew midway and escaped death" }
+      - { zh: "中途撤兵回家，免了一死", en: "He withdrew midway, went home and escaped death" }
     answer: 0
     explain: { zh: "亚哈改装上阵，想躲开米该雅的预言，“有一人随便开弓，恰巧射入以色列王的甲缝里”，他当晚就死了（王上 22:30-37）。人不能用伪装躲开神的话。", en: "Ahab disguised himself to evade Micaiah's word, but a man drew his bow at random and struck the king between the joints of his armor, and he died that evening (1 Kings 22:30-37). No disguise could escape God's word." }
 ---
