@@ -46,6 +46,10 @@ check:
     answer: 1
     explain: { zh: "这时先顾安全，及时联系当地的紧急服务。“小组里遇到难处时怎么办”一课讲得更详细。", en: "Put safety first and contact local emergency services promptly. The lesson on hard moments in a group covers this in more detail." }
 sources:
+  - label: { zh: "“环形理论”（DeathWise，2013）", en: "“Ring Theory” (DeathWise, 2013)" }
+    url: "https://www.deathwise.org/2013/07/18/ring-theory/"
+    kind: reference
+    supports: { zh: "介绍 Susan Silk 和 Barry Goldman 在《洛杉矶时报》发表的“环形理论”：中心的人可以向任何人倾诉，其他人只向外圈的人倾诉", en: "Summarises Susan Silk and Barry Goldman's Los Angeles Times piece: the person at the centre may vent to anyone; others vent only outward" }
   - label: { zh: "圈子理论（维基百科）", en: "Ring theory (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Ring_theory_(psychology)"
 ---
