@@ -46,6 +46,10 @@ check:
     answer: 0
     explain: { zh: "在 109 位学者中，56 位认为是保罗所写，17 位认为不是，36 位不确定。", en: "Of 109 scholars, 56 favoured Pauline authorship, 17 rejected it, and 36 were uncertain." }
 sources:
+  - label: { zh: "Philip La G. Du Toit，“比较有争议和无争议书信中的保罗基督论”，《Verbum et Ecclesia》2026", en: "Philip La G. Du Toit, “Comparing Pauline Christology in the Disputed and Undisputed Letters,” Verbum et Ecclesia, 2026" }
+    url: "https://www.scielo.org.za/pdf/vee/v47n1/31.pdf"
+    kind: reference
+    supports: { zh: "多数学者认为歌罗西书 1:15–20 引用了一首赞美诗或认信，可能经过改写", en: "Most scholars see Colossians 1:15–20 as quoting a hymn or confession, probably adapted" }
   - label: { zh: "歌罗西书（维基百科）", en: "Epistle to the Colossians (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Epistle_to_the_Colossians"
 ---

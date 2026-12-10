@@ -46,6 +46,14 @@ check:
     answer: 2
     explain: { zh: "见约书亚记 13:1 和 21:45。士师记 1 章也列出许多没有被赶出的迦南城邑。", en: "See Joshua 13:1 and 21:45. Judges 1 also lists many Canaanite towns that were not driven out." }
 sources:
+  - label: { zh: "Bryant G. Wood，“以色列人征服了耶利哥吗？”，《圣经考古评论》1990（节选，Center for Online Judaic Studies）", en: "Bryant G. Wood, “Did the Israelites Conquer Jericho?” Biblical Archaeology Review, 1990 (excerpt, Center for Online Judaic Studies)" }
+    url: "https://cojs.org/did_the_israelites_conquer_jericho/"
+    kind: reference
+    supports: { zh: "Kenyon 的发掘使多数学者认为约书亚的时代那里没有城；Wood 根据她的最终报告重新检视证据", en: "Kenyon's excavation led most scholars to conclude there was no city in Joshua's time; Wood re-examines the evidence from her final report" }
+  - label: { zh: "J. Gordon McConville，“现代学术中的旧约历史书”，《Themelios》22:3", en: "J. Gordon McConville, “The Old Testament Historical Books in Modern Scholarship,” Themelios 22:3" }
+    url: "https://www.thegospelcoalition.org/themelios/article/the-old-testament-historical-books-in-modern-scholarship/"
+    kind: reference
+    supports: { zh: "Martin Noth 在 1943 年提出，申命记到列王纪是一部“申命记史书”", en: "Martin Noth argued in 1943 that Deuteronomy through Kings form one Deuteronomistic History" }
   - label: { zh: "约书亚记（维基百科）", en: "Book of Joshua (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Joshua"
   - label: { zh: "士师记（维基百科）", en: "Book of Judges (Wikipedia)" }

@@ -50,6 +50,10 @@ further:
     path: Bible_Timeline/分裂王国至归回_帝国史料与逐事件对照.md
     why: { zh: "看主前 597 年和 586 年两次被掳的背景。", en: "See the background of the deportations of 597 and 586 BC." }
 sources:
+  - label: { zh: "“以西结”（《犹太百科全书》1906）", en: "“Ezekiel” (Jewish Encyclopedia, 1906)" }
+    url: "https://www.jewishencyclopedia.com/articles/5950-ezekiel"
+    kind: reference
+    supports: { zh: "以西结是祭司，第一次被掳到巴比伦，住在迦巴鲁河边的提勒亚毕；他的预言跨越二十二年", en: "A priest exiled after Jerusalem's first capture, he lived at Tel-abib on the Chebar; his prophecies span twenty-two years" }
   - label: { zh: "以西结书（维基百科）", en: "Book of Ezekiel (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Ezekiel"
 ---

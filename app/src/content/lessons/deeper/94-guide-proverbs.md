@@ -46,6 +46,10 @@ check:
     answer: 2
     explain: { zh: "见箴言 25:1。如果照字面理解，这一部分在主前 8 世纪末整理成集。", en: "See Proverbs 25:1. Taken at face value, this section was compiled in the late eighth century BC." }
 sources:
+  - label: { zh: "《阿蒙尼姆普的智慧》节选（Center for Online Judaic Studies）", en: "The Wisdom of Amenemope, excerpts (Center for Online Judaic Studies)" }
+    url: "https://cojs.org/?p=8266"
+    kind: primary
+    supports: { zh: "“侧耳听所说的话”等句子和箴言 22:17 相似", en: "Lines such as “Give thine ears, hear what is said” resemble Proverbs 22:17" }
   - label: { zh: "箴言（维基百科）", en: "Book of Proverbs (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Proverbs"
   - label: { zh: "阿蒙尼姆普的教训（维基百科）", en: "Instruction of Amenemope (Wikipedia)" }

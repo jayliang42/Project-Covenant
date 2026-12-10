@@ -46,6 +46,10 @@ check:
     answer: 0
     explain: { zh: "保罗以基督为榜样：“他本来富足，却为你们成了贫穷”（林后 8:9），又说“捐得乐意的人是神所喜爱的”（林后 9:7）。", en: "Paul points to Christ: “though he was rich, yet for your sakes he became poor” (2 Corinthians 8:9), and says, “God loves a cheerful giver” (2 Corinthians 9:7)." }
 sources:
+  - label: { zh: "《保罗达哥林多人后书》导论（BYU Studies）", en: "Introduction to Paul's Second Epistle to the Corinthians (BYU Studies)" }
+    url: "https://byustudies.byu.edu/online-book/pauls-second-epistle-to-the-corinthians/introduction-108"
+    kind: reference
+    supports: { zh: "有人认为这封信由两封或更多封信组成，作者本人不同意；有学者认为 10–13 章的语气和 1–7 章不一致", en: "Some propose the letter combines two or more letters, which the author doubts; some scholars find chapters 10–13 inconsistent in tone with 1–7" }
   - label: { zh: "哥林多后书（维基百科）", en: "Second Epistle to the Corinthians (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Second_Epistle_to_the_Corinthians"
 ---

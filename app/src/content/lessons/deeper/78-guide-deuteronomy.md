@@ -50,6 +50,10 @@ further:
     path: Bible_Timeline/Bible_Covenants_Bilingual.md
     why: { zh: "申命记是在摩押平原重申西奈之约。", en: "Deuteronomy renews the Sinai covenant on the plains of Moab." }
 sources:
+  - label: { zh: "J. A. Thompson，“古代近东条约格式的意义”，《廷代尔学报》", en: "J. A. Thompson, “The Significance of the Ancient Near Eastern Treaty Pattern,” Tyndale Bulletin" }
+    url: "https://tyndalebulletin.org/article/32389-the-significance-of-the-ancient-near-eastern-treaty-pattern.pdf"
+    kind: reference
+    supports: { zh: "列出条约的常见部分；1954 年 Mendenhall 指出旧约多处可见这种格式，申命记可以按这种格式来读", en: "Lists the usual parts of a treaty; Mendenhall in 1954 saw the pattern in many parts of the Old Testament, and Deuteronomy can be read in its terms" }
   - label: { zh: "申命记（维基百科）", en: "Book of Deuteronomy (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Deuteronomy"
 ---

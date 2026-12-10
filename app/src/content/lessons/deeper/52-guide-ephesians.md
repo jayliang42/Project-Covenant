@@ -46,6 +46,10 @@ check:
     answer: 2
     explain: { zh: "保罗在以弗所住了大约三年（徒 20:31），信里却没有问候任何人，这也使一些人认为它是一封传阅的信。", en: "Paul lived in Ephesus for about three years (Acts 20:31), yet the letter greets no one by name, which also leads some to think it was a circular letter." }
 sources:
+  - label: { zh: "以弗所书 1:1 及经文注释（NET Bible，Biblia）", en: "Ephesians 1:1 with textual note (NET Bible, Biblia)" }
+    url: "https://biblia.com/bible/gs-netbible/Eph1.1"
+    kind: reference
+    supports: { zh: "注释说最早、最重要的抄本（包括 𝔓46）没有“在以弗所”", en: "The note says the earliest and most important witnesses, including 𝔓46, omit “in Ephesus”" }
   - label: { zh: "保罗致以弗所人书（大英百科）", en: "Letter of Paul to the Ephesians (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/topic/Letter-of-Paul-to-the-Ephesians"
 ---

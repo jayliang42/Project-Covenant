@@ -50,6 +50,10 @@ further:
     path: Bible_Timeline/分裂王国至归回_帝国史料与逐事件对照.md
     why: { zh: "把列王纪的事件放在亚述和巴比伦的历史里对照。", en: "Compare the events of Kings with Assyrian and Babylonian history." }
 sources:
+  - label: { zh: "J. Gordon McConville，“现代学术中的旧约历史书”，《Themelios》22:3", en: "J. Gordon McConville, “The Old Testament Historical Books in Modern Scholarship,” Themelios 22:3" }
+    url: "https://www.thegospelcoalition.org/themelios/article/the-old-testament-historical-books-in-modern-scholarship/"
+    kind: reference
+    supports: { zh: "Martin Noth 在 1943 年提出，申命记到列王纪是一部“申命记史书”", en: "Martin Noth argued in 1943 that Deuteronomy through Kings form one Deuteronomistic History" }
   - label: { zh: "列王纪（维基百科）", en: "Books of Kings (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Books_of_Kings"
 ---

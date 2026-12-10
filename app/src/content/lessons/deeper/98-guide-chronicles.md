@@ -46,6 +46,10 @@ check:
     answer: 0
     explain: { zh: "列王纪下 21 章只记玛拿西的恶行。历代志多记了他的悔改，这符合全书强调悔改和祷告的重点。", en: "2 Kings 21 records only Manasseh's evil. Chronicles adds his repentance, in keeping with its emphasis on repentance and prayer." }
 sources:
+  - label: { zh: "“历代志（Paralipomenon）”（《天主教百科全书》1911，New Advent）", en: "“Paralipomenon” (Catholic Encyclopedia, 1911, New Advent)" }
+    url: "https://www.newadvent.org/cathen/11472a.htm"
+    kind: reference
+    supports: { zh: "希伯来抄本中原是一卷，七十士译本为方便分成两卷；希腊文书名意思是“略过的事”", en: "One work in Hebrew manuscripts, divided by the Septuagint for convenience; the Greek title means things passed over" }
   - label: { zh: "历代志（维基百科）", en: "Books of Chronicles (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Books_of_Chronicles"
 ---

@@ -50,6 +50,10 @@ further:
     path: Bible_Timeline/使徒行传与保罗书信_旅程年代与城市史料对照.md
     why: { zh: "了解保罗在哥林多和以弗所的时间。", en: "See when Paul was in Corinth and Ephesus." }
 sources:
+  - label: { zh: "“哥林多前书：导论与大纲”（Bible.org）", en: "“I Corinthians: Introduction and Outline” (Bible.org)" }
+    url: "https://bible.org/article/i-corinthians-introduction-and-outline"
+    kind: reference
+    supports: { zh: "保罗约在主后 53 年从以弗所写这封信", en: "Paul wrote the letter from Ephesus in about AD 53" }
   - label: { zh: "圣经文学：哥林多前书（大英百科）", en: "Biblical literature: The First Letter of Paul to the Corinthians (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/topic/biblical-literature/The-First-Letter-of-Paul-to-the-Corinthians"
 ---
