@@ -3,8 +3,8 @@ title:
   zh: "读提摩太前书 6 章：敬虔加上知足的心便是大利"
   en: "Reading 1 Timothy 6: godliness with contentment is great gain"
 summary:
-  zh: "保罗讲仆人怎样对待主人，又警告那些把敬虔当得利门路的人：“敬虔加上知足的心便是大利”，“贪财是万恶之根”。他嘱咐提摩太要逃避这些，打那美好的仗，又吩咐富足的人不要倚靠无定的钱财。"
-  en: "Paul speaks of how servants should treat masters and warns those who treat godliness as a means of gain: “godliness with contentment is great gain,” and “the love of money is a root of all kinds of evil.” He charges Timothy to flee these things and fight the good fight, and tells the rich not to trust in uncertain riches."
+  zh: "保罗讲仆人怎样待主人，又说有人把敬虔当得利的门路。敬虔加上知足便是大利，贪财是万恶之根。提摩太要打美好的仗，富足的人要倚靠神。"
+  en: "Paul speaks of how servants treat masters, and of people who take godliness as a way to gain. Godliness with contentment is great gain, and the love of money is a root of all kinds of evil. He charges Timothy to fight the good fight and the rich to rely on God."
 unit: read-pastoral
 order: 6
 minutes: 7
@@ -36,54 +36,53 @@ study:
 hard:
   q: { zh: "1–2 节叫作仆人的尊敬主人。保罗是在支持奴隶制吗？", en: "Verses 1–2 tell slaves to honor their masters. Is Paul endorsing slavery?" }
   a: { zh: "保罗写信的时候，奴隶制是罗马社会的普遍制度，人口中有很大一部分是奴隶。保罗的劝勉是给身在其中的信徒的，目的是“免得神的名和道理被人亵渎”（1 节）。他在别处说，奴仆若能得自由，“就求自由更好”（林前 7:21），又把拐卖人口的列在罪人中间（提前 1:10），还请腓利门把阿尼西谋当作弟兄接纳。后来的基督徒正是从圣经里人人按神形像被造、在基督里同为一家的教导出发，推动了废奴。今天各教会都拒绝奴隶制。", en: "When Paul wrote, slavery was a standard institution of Roman society, and a large share of the population were slaves. His instructions are for believers living within it, so that God's name and teaching are not blasphemed (verse 1). Elsewhere he says that a slave who can gain freedom should take it (1 Corinthians 7:21), lists slave traders among sinners (1 Timothy 1:10), and asks Philemon to receive Onesimus as a brother. Later Christians drew on the biblical teaching that all bear God's image and are one family in Christ in working to abolish slavery. Churches today reject slavery." }
-reflect:
-  - { zh: "“只要有衣有食，就当知足。”你现在最容易在哪方面不知足？", en: "“Having food and clothing, we will be content with that.” In what area do you find it hardest to be content right now?" }
-  - { zh: "保罗嘱咐富足的人“甘心施舍，乐意供给人”。你可以怎样慷慨地使用神给你的？", en: "Paul tells the rich to be “ready to distribute, willing to share.” How could you use what God has given you generously?" }
 check:
-  - q: { zh: "保罗说什么便是大利？", en: "What does Paul say is great gain?" }
+  - q: { zh: "保罗说那些传异教的人把敬虔当作什么（5 节）？", en: "What do the false teachers take godliness to be (verse 5)?" }
     options:
-      - { zh: "敬虔加上知足的心", en: "Godliness with contentment" }
-      - { zh: "很多的财产", en: "Great wealth" }
-      - { zh: "很高的地位", en: "High status" }
+      - { zh: "得利的门路", en: "A means of gain" }
+      - { zh: "受苦的缘由", en: "A cause of suffering" }
+      - { zh: "无用的重担", en: "A useless burden" }
     answer: 0
-    explain: { zh: "见提摩太前书 6:6。", en: "See 1 Timothy 6:6." }
-  - q: { zh: "保罗叫提摩太要追求哪些？", en: "What does Paul tell Timothy to pursue?" }
+    explain: { zh: "他们以敬虔为得利的门路。保罗回答说，敬虔加上知足的心便是大利了。", en: "They suppose that godliness is a means of gain. Paul answers that godliness with contentment is great gain." }
+  - q: { zh: "保罗说知足的理由是什么（7 节）？", en: "What reason does Paul give for contentment (verse 7)?" }
     options:
-      - { zh: "公义、敬虔、信心、爱心、忍耐、温柔", en: "Righteousness, godliness, faith, love, patience, gentleness" }
-      - { zh: "名声和财富", en: "Fame and wealth" }
-      - { zh: "辩论的技巧", en: "Debating skill" }
+      - { zh: "我们没有带什么来，也不能带什么去", en: "We brought nothing in and can carry nothing out" }
+      - { zh: "钱财本身就是恶，信徒一点不可有", en: "Money is evil in itself and believers may have none" }
+      - { zh: "主快来了，所以不必再作工谋生了", en: "The Lord is coming, so work is no longer needed" }
     answer: 0
-    explain: { zh: "见提摩太前书 6:11。", en: "See 1 Timothy 6:11." }
-  - q: { zh: "保罗吩咐今世富足的人不要倚靠什么？", en: "What does Paul tell the rich not to trust in?" }
+    explain: { zh: "我们没有带什么到世上来，也不能带什么去。只要有衣有食，就当知足。", en: "We brought nothing into the world and cannot carry anything out. Having food and clothing, we will be content with that." }
+  - q: { zh: "第 10 节说什么是万恶之根？", en: "What does verse 10 call a root of all kinds of evil?" }
     options:
-      - { zh: "无定的钱财", en: "Uncertain riches" }
-      - { zh: "神", en: "God" }
-      - { zh: "教会", en: "The church" }
+      - { zh: "贪财", en: "The love of money" }
+      - { zh: "钱财", en: "Money" }
+      - { zh: "作工", en: "Work" }
     answer: 0
-    explain: { zh: "要倚靠那厚赐百物给我们享受的神。见提摩太前书 6:17。", en: "They are to trust in God, who richly provides. See 1 Timothy 6:17." }
+    explain: { zh: "贪财是万恶之根。经文说的是贪恋钱财的心，有人因此被引诱离了真道。", en: "The love of money is a root of all kinds of evil. The text speaks of greed for money, by which some have been led astray from the faith." }
+  - q: { zh: "保罗嘱咐今世富足的人倚靠什么（17 节）？", en: "On what does Paul tell the rich in this age to rely (verse 17)?" }
+    options:
+      - { zh: "厚赐百物给我们享受的神", en: "God, who richly provides all things" }
+      - { zh: "自己手里积存无定的钱财", en: "Their own uncertain stored-up riches" }
+      - { zh: "教会里别的富足人的帮助", en: "The help of other rich church members" }
+    answer: 0
+    explain: { zh: "不要自高，也不要倚靠无定的钱财，只要倚靠那厚赐百物给我们享受的神，又要在好事上富足。", en: "Do not be arrogant or set your hope on uncertain riches, and set it on God who richly provides everything to enjoy, and be rich in good works." }
 ---
 
-## 以敬虔为得利的门路 | Godliness as a means of gain
+## 仆人和主人（1–2 节） | Servants and masters (verses 1–2)
 
-保罗提醒提摩太，有些人传别的教训，“专好问难，争辩言词”，“他们以敬虔为得利的门路。”（提前 6:4-5）。有人把信仰当作发财的工具，以为敬虔就会带来金钱和成功。保罗回答：“然而，敬虔加上知足的心便是大利了”（提前 6:6）。<br>
-Paul warns Timothy that some teach a different doctrine and are “obsessed with arguments, disputes, and word battles,” people “who suppose that godliness is a means of gain” (1 Timothy 6:4-5). Some treat faith as a way to get rich, thinking that godliness will bring money and success. Paul answers, “But godliness with contentment is great gain” (1 Timothy 6:6).
+上一章讲教会里的寡妇和长老，这里讲到在轭下作仆人的。他们当以自己的主人配受十分的恭敬，理由是免得神的名和道理被人亵渎（1 节）。主人若也是信徒，仆人不可因为彼此是弟兄就轻看他，要加意服事（2 节）。保罗关心的是外人怎样看这道。这两节和奴隶制的关系，本课的“难点”有说明。<br>
+The last chapter dealt with widows and elders in the church, and this one comes to those who are servants under the yoke. They are to count their own masters worthy of all honor, and the reason is that the name of God and the doctrine not be blasphemed (verse 1). If the master is also a believer, the servant is not to despise him because they are brothers and is to serve him all the more (verse 2). Paul's concern is how outsiders regard this teaching. The hard spot in this lesson explains how these two verses relate to slavery.
 
-## 有衣有食，就当知足 | Content with food and clothing
+## 敬虔和知足（3–10 节） | Godliness and contentment (verses 3–10)
 
-“因为我们没有带什么到世上来，也不能带什么去。只要有衣有食，就当知足。”（提前 6:7-8）。人生来两手空空，离开时也带不走什么。保罗在别处说：“我无论在什么景况都可以知足，这是我已经学会了。”（腓 4:11）。知足是可以学习的，它来自对神的信靠。<br>
-“For we brought nothing into the world, and we certainly can’t carry anything out. But having food and clothing, we will be content with that” (1 Timothy 6:7-8). People come into the world empty-handed and leave the same way. Elsewhere Paul says, “I have learned in whatever state I am, to be content in it” (Philippians 4:11). Contentment can be learned, and it grows out of trust in God.
+保罗回到信一开头的题目，就是那些传异教的人。这等人不服从主耶稣基督纯正的话，自高自大，一无所知，专好争辩言词，生出嫉妒、纷争、毁谤（3–4 节）。第 5 节点出他们的动机：他们以敬虔为得利的门路。保罗接过“利”这个字来讲。敬虔加上知足的心便是大利了（6 节）。敬虔的利在于有了它人就满足。理由很平实：我们没有带什么到世上来，也不能带什么去，只要有衣有食，就当知足（7–8 节）。约伯记 1:21 有同样的话。接着是警告。想要发财的人陷在迷惑里，落在网罗和许多无知有害的私欲里（9 节）。贪财是万恶之根，有人贪恋钱财，就被引诱离了真道，用许多愁苦把自己刺透了（10 节）。经文说的是“贪财”，是那想要发财的心，钱财本身经文没有定为恶。下面 17 到 19 节对已经富足的人另有吩咐。<br>
+Paul returns to the subject with which the letter began, those who teach a different doctrine. Such a person does not consent to the sound words of our Lord Jesus Christ; he is conceited, knowing nothing, obsessed with arguments and word battles, from which come envy, strife and insulting (verses 3–4). Verse 5 names their motive: they suppose that godliness is a means of gain. Paul picks up the word “gain.” Godliness with contentment is great gain (verse 6). The gain of godliness is that a person who has it is satisfied. The reason given is plain: we brought nothing into the world and we cannot carry anything out, and having food and clothing we will be content with that (verses 7–8). Job 1:21 says the same. Then comes the warning. Those who are determined to be rich fall into temptation, a snare and many foolish and harmful lusts (verse 9). The love of money is a root of all kinds of evil; some, being greedy for it, have been led astray from the faith and have pierced themselves through with many sorrows (verse 10). The text speaks of the “love of money,” the desire to get rich, and it does not call money itself evil. Verses 17 to 19 below give separate instructions to those who are already rich.
 
-## 贪财是万恶之根 | The love of money
+## 属神的人（11–16 节） | The man of God (verses 11–16)
 
-“但那些想要发财的人，就陷在迷惑、落在网罗和许多无知有害的私欲里，叫人沉在败坏和灭亡中。贪财是万恶之根。”（提前 6:9-10）。保罗说的是“贪财”，也就是爱钱，钱本身不是罪。和合本译作“万恶之根”，英文的 WEB 等译本作“各样邪恶的一个根”，许多解经者认为后者更贴近原文。有人贪恋钱财，“就被引诱离了真道，用许多愁苦把自己刺透了。”（提前 6:10）。<br>
-“But those who are determined to be rich fall into a temptation, a snare, and many foolish and harmful lusts, such as drown men in ruin and destruction. For the love of money is a root of all kinds of evil” (1 Timothy 6:9-10). Paul speaks of the love of money; money itself is not sin. The Chinese Union Version renders this “the root of all evil,” while the WEB and other English versions have “a root of all kinds of evil,” which many interpreters think is closer to the original. Some “have been led astray from the faith in their greed, and have pierced themselves through with many sorrows” (1 Timothy 6:10).
+保罗转向提摩太，称他为“属神的人”，给他四个动词：逃避这些事，追求公义、敬虔、信心、爱心、忍耐、温柔，为真道打那美好的仗，持定永生（11–12 节）。有要躲开的，有要追赶的，有要争战的，有要抓住的。提摩太蒙召的时候曾在许多见证人面前作过美好的见证。保罗在神面前，并在向本丢彼拉多作过美好见证的基督耶稣面前嘱咐他，要守这命令，毫不玷污，直到主耶稣基督显现（13–14 节）。耶稣在彼拉多面前没有退缩，提摩太要学的就是这个。说到主的显现，保罗又一次转成颂赞：那可称颂、独有权能的万王之王、万主之主，独一不死，住在人不能靠近的光里，是人未曾看见、也是不能看见的（15–16 节）。贪财的人眼里只有看得见的东西，保罗叫提摩太看那看不见的一位。<br>
+Paul turns to Timothy, calls him “man of God,” and gives him four verbs: flee these things; follow after righteousness, godliness, faith, love, perseverance and gentleness; fight the good fight of faith; take hold of the eternal life (verses 11–12). There is something to run from, something to pursue, something to fight for and something to grasp. When Timothy was called he confessed the good confession in the sight of many witnesses. Paul charges him before God, and before Christ Jesus who testified the good confession before Pontius Pilate, to keep the commandment without spot until the appearing of our Lord Jesus Christ (verses 13–14). Jesus did not draw back before Pilate, and this is what Timothy is to learn. At the mention of the Lord's appearing Paul once more turns to praise: the blessed and only Ruler, the King of kings and Lord of lords, who alone has immortality, dwelling in unapproachable light, whom no man has seen nor can see (verses 15–16). The lover of money has eyes only for what can be seen, and Paul directs Timothy to the one who cannot be seen.
 
-## 打那美好的仗 | Fight the good fight
+## 嘱咐富足的人（17–21 节） | A charge to the rich (verses 17–21)
 
-“但你这属神的人要逃避这些事，追求公义、敬虔、信心、爱心、忍耐、温柔。你要为真道打那美好的仗，持定永生。”（提前 6:11-12）。保罗叫提摩太逃避贪心，也叫他追求另一些东西。贪财会把人拉离真道；追求公义和敬虔，叫人持定永生。<br>
-“But you, man of God, flee these things, and follow after righteousness, godliness, faith, love, perseverance, and gentleness. Fight the good fight of faith. Take hold of the eternal life” (1 Timothy 6:11-12). Paul tells Timothy to flee greed and also to pursue other things. The love of money pulls people away from the faith; pursuing righteousness and godliness helps them take hold of eternal life.
-
-## 嘱咐富足的人 | A charge to the rich
-
-保罗没有说富人一定不能得救，他教导他们怎样使用钱财：“你要嘱咐那些今世富足的人，不要自高，也不要倚靠无定的钱财；只要倚靠那厚赐百物给我们享受的神。”（提前 6:17）。“又要嘱咐他们行善，在好事上富足，甘心施舍，乐意供给人”（提前 6:18）。神“厚赐百物给我们享受”，钱财可以享用，也可以用来行善、帮助别人。最后，保罗嘱咐提摩太：“你要保守所托付你的”（提前 6:20）。<br>
-Paul does not say that the rich cannot be saved; he teaches them how to use their wealth: “Charge those who are rich in this present world that they not be arrogant, nor have their hope set on the uncertainty of riches” (1 Timothy 6:17), and he points them to “the living God, who richly provides us with everything to enjoy.” He continues, “that they do good, that they be rich in good works, that they be ready to distribute, willing to share” (1 Timothy 6:18). God “richly provides us with everything to enjoy”; money can be enjoyed and can also be used to do good and help others. Finally Paul charges Timothy, “guard that which is committed to you” (1 Timothy 6:20).
+教会里有今世富足的人，保罗没有叫他们放弃钱财，给了他们三条。不要自高。不要倚靠无定的钱财，只要倚靠那厚赐百物给我们享受的神（17 节）。又要行善，在好事上富足，甘心施舍，乐意供给人（18 节）。这样是为自己积成美好的根基，预备将来，持定那真实的生命（19 节）。富足的人要换一种富足法，在好事上富足。最后是对提摩太的总嘱咐：要保守所托付你的，躲避世俗的虚谈和那敌真道、似是而非的学问（20 节）。<br>
+There are people in the church who are rich in this present age. Paul does not tell them to give up their wealth, and he gives them three instructions. Do not be arrogant. Do not set your hope on the uncertainty of riches, and set it on the living God, who richly provides us with everything to enjoy (verse 17). And do good, be rich in good works, be ready to distribute and willing to share (verse 18). In this way they lay up in store for themselves a good foundation against the time to come, that they may lay hold of eternal life (verse 19). The rich are to be rich in another way, rich in good works. Last comes the general charge to Timothy: guard that which is committed to you, turning away from empty chatter and the oppositions of what is falsely called knowledge (verse 20).

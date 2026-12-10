@@ -3,8 +3,8 @@ title:
   zh: "读帖撒罗尼迦前书 5 章：要常常喜乐，不住地祷告，凡事谢恩"
   en: "Reading 1 Thessalonians 5: always rejoice, pray without ceasing, in everything give thanks"
 summary:
-  zh: "保罗说主的日子来到，好像夜间的贼，所以信徒要儆醒谨守。接着一连串简短的劝勉：尊重带领的人，扶助软弱的，要常常喜乐，不住地祷告，凡事谢恩。"
-  en: "Paul says the day of the Lord comes like a thief in the night, so believers are to stay awake and sober. A string of short exhortations follows: respect those who lead, help the weak, rejoice always, pray without ceasing, give thanks in everything."
+  zh: "主的日子来到像夜间的贼。信徒是白昼之子，要警醒谨守，披戴信、爱和得救的盼望。保罗又给了一串短劝勉，末了把他们交托给信实的神。"
+  en: "The day of the Lord comes like a thief in the night. Believers are children of the day and are to watch and be sober, putting on faith, love and the hope of salvation. Paul adds a series of short instructions and ends by committing them to the faithful God."
 unit: read-pastoral
 order: 2
 minutes: 7
@@ -36,59 +36,56 @@ study:
 hard:
   q: { zh: "“凡事谢恩”是不是说，遇到坏事也要为它感谢？", en: "Does “in everything give thanks” mean thanking God for bad things?" }
   a: { zh: "原文是“在凡事中”谢恩，许多解经者指出，这是说在任何处境里都要感谢；恶事本身并没有因此变成好事。圣经里也有哀歌和诉苦的祷告（参诗 13；22），保罗自己也流过泪（林后 2:4）。在难处中谢恩，是记得神仍然同在、仍然信实；这和假装不痛苦是两回事。", en: "The Greek says “in everything,” and many interpreters note that this means giving thanks in every circumstance, without calling evil itself good. Scripture also contains laments and complaints in prayer (see Psalms 13; 22), and Paul himself wept (2 Corinthians 2:4). Thanksgiving in hardship remembers that God is still present and faithful; it is not pretending there is no pain." }
-reflect:
-  - { zh: "保罗说要“勉励灰心的人，扶助软弱的人”。这个星期，你身边有谁需要你这样做？", en: "Paul says to “encourage the faint-hearted; support the weak.” Who around you needs this from you this week?" }
-  - { zh: "今天有哪三件事，你可以为它们谢恩？", en: "What are three things you can give thanks for today?" }
 check:
-  - q: { zh: "主的日子来到，好像什么？", en: "What will the day of the Lord be like when it comes?" }
+  - q: { zh: "主的日子对信徒和对别人有什么不同（4–5 节）？", en: "How does the day of the Lord differ for believers and for others (verses 4–5)?" }
     options:
-      - { zh: "夜间的贼", en: "A thief in the night" }
-      - { zh: "春天的花", en: "Spring flowers" }
-      - { zh: "日出", en: "Sunrise" }
+      - { zh: "信徒是白昼之子，那日不像贼临到他们", en: "Believers are of the day, and it does not overtake them like a thief" }
+      - { zh: "信徒预先知道日期，别的人不能知道", en: "Believers know the date in advance and others cannot" }
+      - { zh: "那日子只临到别人，与信徒没有关系", en: "The day comes only on others and has nothing to do with believers" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦前书 5:2。", en: "See 1 Thessalonians 5:2." }
-  - q: { zh: "保罗说信徒是什么样的人？", en: "What does Paul call believers?" }
+    explain: { zh: "日期信徒同样不知道。不同的是他们的身份：他们是光明之子，白昼之子，所以要警醒谨守。", en: "Believers do not know the date either. What differs is who they are: children of light and of the day, and so they watch and are sober." }
+  - q: { zh: "神预定信徒得着什么（9 节）？", en: "To what has God appointed believers (verse 9)?" }
     options:
-      - { zh: "光明之子，白昼之子", en: "Children of light and of the day" }
-      - { zh: "黑夜之子", en: "Children of the night" }
-      - { zh: "世界之子", en: "Children of the world" }
+      - { zh: "借着主耶稣基督得救", en: "Salvation through our Lord Jesus Christ" }
+      - { zh: "在那日子受刑罚", en: "Wrath on that day" }
+      - { zh: "预先知道时候日期", en: "Knowledge of times and seasons" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦前书 5:5。", en: "See 1 Thessalonians 5:5." }
-  - q: { zh: "保罗说对一切的事要怎样？", en: "What does Paul say to do with all things?" }
+    explain: { zh: "神不是预定我们受刑，乃是预定我们借着主耶稣基督得救。他替我们死，叫我们与他同活。", en: "God appointed us to obtain salvation through our Lord Jesus Christ, and not to wrath. He died for us so that we should live together with him." }
+  - type: match
+    q: { zh: "照第 14 节，把不同光景的人和对待的办法配起来。", en: "Following verse 14, match each kind of person with the way to treat them." }
+    pairs:
+      - left: { zh: "不守规矩的人", en: "The disorderly" }
+        right: { zh: "警戒", en: "Admonish" }
+      - left: { zh: "灰心的人", en: "The fainthearted" }
+        right: { zh: "勉励", en: "Encourage" }
+      - left: { zh: "软弱的人", en: "The weak" }
+        right: { zh: "扶助", en: "Support" }
+    explain: { zh: "不同光景的人要用不同的办法。对众人都要忍耐。", en: "People in different conditions need different treatment. Patience is owed to all." }
+  - q: { zh: "保罗凭什么相信他们能全然成圣（24 节）？", en: "On what ground does Paul trust that they will be wholly sanctified (verse 24)?" }
     options:
-      - { zh: "凡事察验，善美的要持守", en: "Test all things and hold fast to what is good" }
-      - { zh: "全部接受", en: "Accept everything" }
-      - { zh: "全部拒绝", en: "Reject everything" }
+      - { zh: "那召他们的神是信实的，必成就这事", en: "The God who calls them is faithful and will do it" }
+      - { zh: "他们已经做到了前面所有的吩咐", en: "They have already kept all the instructions above" }
+      - { zh: "保罗自己要常常为他们祷告", en: "Paul himself will keep praying for them" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦前书 5:21。", en: "See 1 Thessalonians 5:21." }
+    explain: { zh: "那召你们的本是信实的，他必成就这事。成圣是神的旨意，也是神自己要成就的工。", en: "He who calls you is faithful and will do it. Sanctification is God's will and also God's own work." }
 ---
 
-## 像夜间的贼 | Like a thief in the night
+## 主的日子（1–11 节） | The day of the Lord (verses 1–11)
 
-帖撒罗尼迦的信徒关心主再来的事。保罗在 4 章讲了已经睡了的信徒要复活，5 章接着说：“弟兄们，论到时候、日期，不用写信给你们，因为你们自己明明晓得，主的日子来到，好像夜间的贼一样。”（帖前 5:1-2）。耶稣也用过贼的比喻（太 24:43-44）。没有人知道那日子的时间，所以重要的是随时预备好。<br>
-The believers in Thessalonica were concerned about the Lord's return. In chapter 4 Paul spoke of the resurrection of believers who have died; in chapter 5 he goes on: “But concerning the times and the seasons, brothers, you have no need that anything be written to you. For you yourselves know well that the day of the Lord comes like a thief in the night” (1 Thessalonians 5:1-2). Jesus also used the picture of a thief (Matthew 24:43-44). No one knows when that day will come, so what matters is to be ready at all times.
+上一章末了讲主的降临，人自然要问什么时候。保罗说论到时候日期，不用写信给他们，因为他们自己明明晓得，主的日子来到，好像夜间的贼一样（1–2 节）。耶稣用过同一个比方（太 24:43）。人正说“平安稳妥”的时候，灾祸忽然临到，如同产难临到怀胎的妇人（3 节）。对信徒，话就不同了：你们却不在黑暗里，叫那日子临到你们像贼一样（4 节）。日期他们同样不知道，不同的是他们的身份：都是光明之子，都是白昼之子（5 节）。从这身份推出该有的样子：不要睡觉像别人一样，总要警醒谨守（6 节）。既然属乎白昼，就应当谨守，把信和爱当作护心镜遮胸，把得救的盼望当作头盔戴上（8 节）。信、爱、望这三样在 1:3 出现过。第 9 到 10 节讲信徒将来的把握：神不是预定我们受刑，乃是预定我们借着主耶稣基督得救；他替我们死，叫我们无论醒着睡着，都与他同活。这一段和上一章一样，以彼此劝慰结束（11 节）。<br>
+The end of the previous chapter spoke of the Lord's coming, and people naturally ask when. Paul says that concerning times and seasons they have no need for anything to be written, for they themselves know well that the day of the Lord comes like a thief in the night (verses 1–2). Jesus used the same comparison (Matthew 24:43). When people are saying “peace and safety,” sudden destruction comes on them like birth pains on a pregnant woman (verse 3). To believers the word is different: you are not in darkness, that the day should overtake you like a thief (verse 4). They do not know the date any more than others do, and what differs is who they are: all children of light and children of the day (verse 5). From this identity follows how they should be: let us not sleep as the rest do, and let us watch and be sober (verse 6). Belonging to the day, they are to be sober, putting on the breastplate of faith and love and, for a helmet, the hope of salvation (verse 8). Faith, love and hope appeared together in 1:3. Verses 9 and 10 give the believer's assurance about the future: God appointed us to the obtaining of salvation through our Lord Jesus Christ and did not appoint us to wrath; Christ died for us, that whether we wake or sleep we should live together with him. Like the previous chapter, this part ends with encouraging one another (verse 11).
 
-## 光明之子 | Children of light
+## 教会里的相待（12–15 节） | How to treat one another in the church (verses 12–15)
 
-“弟兄们，你们却不在黑暗里，叫那日子临到你们像贼一样。你们都是光明之子，都是白昼之子。”（帖前 5:4-5）。所以，“我们不要睡觉像别人一样，总要警醒谨守。”（帖前 5:6）。保罗用了穿戴装备的比喻：“把信和爱当作护心镜遮胸，把得救的盼望当作头盔戴上。”（帖前 5:8）。他提醒，神预定我们“借着我们主耶稣基督得救。他替我们死，叫我们无论醒着，睡着，都与他同活。”（帖前 5:9-10）。以弗所书 6 章也用了类似的比喻。<br>
-“But you, brothers, aren’t in darkness, that the day should overtake you like a thief. You are all children of light and children of the day” (1 Thessalonians 5:4-5). So we are to stay awake and be sober (1 Thessalonians 5:6). Paul uses the picture of putting on armor: “putting on the breastplate of faith and love, and for a helmet, the hope of salvation” (1 Thessalonians 5:8). He reminds them that God appointed us “to the obtaining of salvation through our Lord Jesus Christ, who died for us, that, whether we wake or sleep, we should live together with him” (1 Thessalonians 5:9-10). Ephesians 6 uses a similar picture.
+保罗先讲怎样对待带领的人：要敬重那在他们中间劳苦、在主里面治理他们、劝戒他们的，因他们所做的工，用爱心格外尊重他们（12–13 节）。然后讲怎样对待不同光景的人，各有各的办法：不守规矩的要警戒，灰心的要勉励，软弱的要扶助，又要向众人忍耐（14 节）。对灰心的人用警戒的办法，或者对不守规矩的人只是安慰，都用错了。无论是谁都不可以恶报恶，要追求良善（15 节）。<br>
+Paul first says how to treat those who lead: know those who labor among them, are over them in the Lord and admonish them, and respect and honor them in love for their work's sake (verses 12–13). Then he says how to treat people in different conditions, each in its own way: admonish the disorderly, encourage the fainthearted, support the weak, be patient toward all (verse 14). To admonish the fainthearted, or merely to soothe the disorderly, is to use the wrong remedy. See that no one repays evil for evil, and always follow after what is good (verse 15).
 
-## 彼此劝慰，互相建立 | Encourage one another
+## 喜乐、祷告、谢恩（16–22 节） | Rejoice, pray, give thanks (verses 16–22)
 
-等候主再来，并不是什么都不做地等。保罗说：“所以，你们该彼此劝慰，互相建立，正如你们素常所行的。”（帖前 5:11）。他请信徒敬重在他们中间劳苦、带领他们的人（帖前 5:12-13），又说：“要警戒不守规矩的人，勉励灰心的人，扶助软弱的人，也要向众人忍耐。”（帖前 5:14）。不同的人需要不同的对待：有的人需要提醒，有的人需要鼓励，有的人需要扶持。<br>
-Waiting for the Lord's return does not mean waiting idly. Paul says, “Therefore exhort one another, and build each other up, even as you also do” (1 Thessalonians 5:11). He asks the believers to respect those who labor among them and lead them (1 Thessalonians 5:12-13), and says, “Admonish the disorderly; encourage the faint-hearted; support the weak; be patient toward all” (1 Thessalonians 5:14). Different people need different care: some need a warning, some need encouragement, some need support.
+接下来是几句很短的吩咐。要常常喜乐，不住地祷告，凡事谢恩，因为这是神在基督耶稣里向你们所定的旨意（16–18 节）。4:3 说神的旨意是要他们成为圣洁，这里又说了神旨意的一面。“凡事谢恩”的意思，本课的“难点”有说明。然后是关于聚会的话：不要消灭圣灵的感动，不要藐视先知的讲论，但要凡事察验，善美的要持守，各样的恶事要禁戒不做（19–22 节）。两头都要顾到，不要压制，也不要照单全收。<br>
+A few very short commands follow. Rejoice always, pray without ceasing, in everything give thanks, for this is the will of God in Christ Jesus toward you (verses 16–18). Chapter 4:3 said God's will is their sanctification, and here is another side of his will. The hard spot in this lesson explains what “in everything give thanks” means. Then come words about their meetings: do not quench the Spirit, do not despise prophecies, test all things and hold firmly what is good, and abstain from every form of evil (verses 19–22). Both ends are to be kept: no suppressing, and no swallowing everything whole.
 
-## 常常喜乐，不住祷告，凡事谢恩 | Rejoice, pray, give thanks
+## 交托给信实的神（23–28 节） | Committed to the faithful God (verses 23–28)
 
-“要常常喜乐，不住地祷告，凡事谢恩；因为这是神在基督耶稣里向你们所定的旨意。”（帖前 5:16-18）。这三句话很短，却可以成为一生的操练。“不住地祷告”，许多解经者认为指的是一整天都和神保持交通，并不要求人一刻不停地开口祷告。“凡事谢恩”是在各样的事情中都可以感谢，并不要求人为坏事本身感恩。保罗写这封信的时候，帖撒罗尼迦的信徒正受逼迫（帖前 2:14）。喜乐不等于假装没有难处。如果你心情低落，很难喜乐，也可以把这样的心情带到神面前，并和可信任的人谈谈。<br>
-“Always rejoice. Pray without ceasing. In everything give thanks, for this is the will of God in Christ Jesus toward you” (1 Thessalonians 5:16-18). These three lines are short, yet they can become a lifelong practice. Many interpreters understand “pray without ceasing” as keeping company with God through the whole day, rather than speaking prayers every moment. “In everything give thanks” means giving thanks in every circumstance; it does not ask people to be thankful for evil itself. When Paul wrote this letter, the Thessalonian believers were suffering persecution (1 Thessalonians 2:14). Joy does not mean pretending there are no troubles. If you feel low and find it hard to rejoice, you can bring that feeling to God, and also talk with someone you trust.
-
-## 凡事察验 | Test all things
-
-“不要消灭圣灵的感动；不要藐视先知的讲论。但要凡事察验；善美的要持守，各样的恶事要禁戒不做。”（帖前 5:19-22）。保罗既不要信徒轻视圣灵借人所说的话，也不要他们什么都相信。听到的教导和感动，都要用神的话去察验。<br>
-“Don’t quench the Spirit. Don’t despise prophecies. Test all things, and hold firmly that which is good. Abstain from every form of evil” (1 Thessalonians 5:19-22). Paul wants believers neither to dismiss what the Spirit says through people nor to believe everything they hear. Teaching and impressions are to be tested by God's word.
-
-## 他必成就这事 | He will do it
-
-保罗的祝福说：“愿赐平安的神亲自使你们全然成圣！又愿你们的灵与魂与身子得蒙保守，在我们主耶稣基督降临的时候，完全无可指摘！”（帖前 5:23）。接着他说：“那召你们的本是信实的，他必成就这事。”（帖前 5:24）。信徒成圣，最后靠的是神的信实。<br>
-Paul's blessing says, “May the God of peace himself sanctify you completely. May your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ” (1 Thessalonians 5:23). Then he says, “He who calls you is faithful, who will also do it” (1 Thessalonians 5:24). In the end, a believer's growth in holiness rests on God's faithfulness.
+这么多吩咐以后，保罗用一个祷告和一个应许收尾。愿赐平安的神亲自使你们全然成圣，又愿你们的灵与魂与身子得蒙保守，在我主耶稣基督降临的时候完全无可指摘（23 节）。那召你们的本是信实的，他必成就这事（24 节）。成圣是神的旨意，也是神自己要成就的工。保罗又请他们为他祷告，嘱咐把这信念给众弟兄听（25、27 节）。<br>
+After so many instructions Paul closes with a prayer and a promise. May the God of peace himself sanctify you completely, and may your whole spirit, soul and body be preserved blameless at the coming of our Lord Jesus Christ (verse 23). He who calls you is faithful, who will also do it (verse 24). Sanctification is God's will, and it is also a work God himself will accomplish. Paul asks them to pray for him and charges that this letter be read to all the brothers (verses 25, 27).

@@ -3,8 +3,8 @@ title:
   zh: "读提摩太前书 5 章：如同父亲、母亲、弟兄、姊妹；看顾寡妇，敬重长老"
   en: "Reading 1 Timothy 5: as fathers, mothers, brothers, sisters; care for widows, honor for elders"
 summary:
-  zh: "保罗教提摩太怎样对待教会里不同的人：把年长的当作父母，把年轻的当作弟兄姊妹；教会怎样看顾寡妇；怎样敬重长老，又怎样处理对长老的控告。"
-  en: "Paul teaches Timothy how to treat different people in the church: the older as parents, the younger as brothers and sisters; how the church cares for widows; how to honor elders and how to handle accusations against them."
+  zh: "保罗教提摩太待教会里的人如同家人：年长的如父母，年轻的如弟兄姊妹。教会要看顾真无倚靠的寡妇，敬重长老，处理控告要有见证，不可偏心。"
+  en: "Paul teaches Timothy to treat people in the church as family: the older as fathers and mothers, the younger as brothers and sisters. The church is to care for widows left with no one, honor elders, require witnesses for accusations, and show no partiality."
 unit: read-pastoral
 order: 5.5
 minutes: 8
@@ -36,69 +36,48 @@ study:
 hard:
   q: { zh: "11–14 节对年轻寡妇的话听起来很严厉。应当怎样读？", en: "Verses 11–14 sound harsh toward younger widows. How should they be read?" }
   a: { zh: "许多解经者认为，“记在册子上”的寡妇向教会许过愿，专心祷告和服事，由教会供养；第 12 节的“当初所许的愿”指的就是这个愿。保罗担心年轻的寡妇许了愿以后又想再婚，所以劝她们一开始就不要登记，可以再嫁人、治理家务（14 节）。这样读，保罗并没有责备再婚，他在别处也说寡妇可以自由再嫁（林前 7:39）。这段话针对的是以弗所教会当时出现的情况（13、15 节），不能读成对所有年轻寡妇的评价。", en: "Many interpreters think the enrolled widows had made a pledge to the church to devote themselves to prayer and service, and were supported by it; “their first pledge” in verse 12 would be that pledge. Paul fears that younger widows, having pledged, would then wish to remarry, so he advises them not to enroll and to marry and manage a household (verse 14). On this reading Paul does not fault remarriage; elsewhere he says a widow is free to marry (1 Corinthians 7:39). The passage answers what had arisen in the Ephesian church (verses 13, 15) and cannot be read as a verdict on all younger widows." }
-reflect:
-  - { zh: "把教会里年长的人看作父亲和母亲，会怎样改变你对他们说话的方式？", en: "How would seeing older church members as fathers and mothers change the way you speak to them?" }
-  - { zh: "“不可存成见，行事也不可有偏心。”你在哪些人身上最容易有偏心？", en: "“Without prejudice, doing nothing by partiality.” Toward whom are you most easily partial?" }
 check:
-  - q: { zh: "按第 4 节，寡妇若有儿女或孙子孙女，应当怎样？", en: "According to verse 4, what should happen when a widow has children or grandchildren?" }
+  - q: { zh: "保罗叫提摩太怎样劝老年人（1 节）？", en: "How does Paul tell Timothy to exhort an older man (verse 1)?" }
     options:
-      - { zh: "他们先在自己家中学着行孝，报答亲恩", en: "They should first show piety at home and repay their parents" }
-      - { zh: "教会接过全部的责任", en: "The church takes over the whole responsibility" }
-      - { zh: "把她送到别的城去", en: "She is sent to another city" }
+      - { zh: "如同父亲", en: "As a father" }
+      - { zh: "如同仆人", en: "As a servant" }
+      - { zh: "如同学生", en: "As a pupil" }
     answer: 0
-    explain: { zh: "这样教会才能救济那些真无倚靠的。见提摩太前书 5:4, 16。", en: "The church is then free to relieve those with no one. See 1 Timothy 5:4, 16." }
-  - q: { zh: "保罗引用哪两句话，说明劳苦教导的长老应当得供给？", en: "Which two sayings does Paul quote to show that elders who labor in teaching should be supported?" }
+    explain: { zh: "不可严责老年人，只要劝他如同父亲。教会是神的家，待人要照家里的关系。", en: "Do not rebuke an older man, and exhort him as a father. The church is God's household, and people are treated accordingly." }
+  - q: { zh: "寡妇若有儿女或孙子孙女，谁应当先供养她（4 节）？", en: "If a widow has children or grandchildren, who should support her first (verse 4)?" }
     options:
-      - { zh: "牛踹谷的时候不可笼住牠的嘴；工人得工价是应当的", en: "Do not muzzle the ox when it treads the grain; the laborer is worthy of his wages" }
-      - { zh: "爱人如己；以眼还眼", en: "Love your neighbor as yourself; an eye for an eye" }
-      - { zh: "施比受更为有福；凡事都可行", en: "It is more blessed to give than to receive; all things are lawful" }
+      - { zh: "她的儿女和孙子孙女", en: "Her children and grandchildren" }
+      - { zh: "教会里的长老和执事", en: "The church's elders and servants" }
+      - { zh: "记在册子上的寡妇们", en: "The widows on the list" }
     answer: 0
-    explain: { zh: "第一句出自申命记 25:4，第二句见路加福音 10:7。见提摩太前书 5:18。", en: "The first is from Deuteronomy 25:4; the second appears in Luke 10:7. See 1 Timothy 5:18." }
-  - q: { zh: "对长老的控告，要有什么才可以受理？", en: "What is required before an accusation against an elder is received?" }
+    explain: { zh: "儿孙要先在自己家中学着行孝，报答亲恩。人若不看顾亲属，就是背了真道。", en: "Children and grandchildren are first to show piety at home and repay their parents. One who does not provide for his own has denied the faith." }
+  - q: { zh: "控告长老的呈子，要有什么才可以收（19 节）？", en: "What is required before an accusation against an elder is received (verse 19)?" }
     options:
       - { zh: "两三个见证", en: "Two or three witnesses" }
-      - { zh: "全教会一致同意", en: "The agreement of the whole church" }
-      - { zh: "一个人的话就够了", en: "One person's word is enough" }
+      - { zh: "一个人的话", en: "One person's word" }
+      - { zh: "众人的传言", en: "General rumor" }
     answer: 0
-    explain: { zh: "见提摩太前书 5:19。下一节接着说，犯罪的要在众人面前责备。", en: "See 1 Timothy 5:19. The next verse adds that those who sin are to be reproved before all." }
+    explain: { zh: "控告长老的呈子，非有两三个见证就不要收。查实犯罪的，要在众人面前责备。", en: "An accusation against an elder is received only at the word of two or three witnesses. Those found to sin are reproved before all." }
+  - q: { zh: "保罗为什么说给人行按手的礼不可急促（22、24 节）？", en: "Why does Paul say not to lay hands on anyone hastily (verses 22, 24)?" }
+    options:
+      - { zh: "有些人的罪是随后才显出来的", en: "Some people's sins show up only later" }
+      - { zh: "按手的礼只有保罗自己可以行", en: "Only Paul himself may lay on hands" }
+      - { zh: "教会里的长老已经多得用不完", en: "The church already has too many elders" }
+    answer: 0
+    explain: { zh: "有些人的罪是明显的，有些人的罪是随后跟了去的。时间会叫人看清楚，所以不可急促。", en: "Some people's sins are evident and some follow later. Time makes people plain, and so there should be no haste." }
 ---
 
-## 如同一家人 | As a family
+## 如同一家人（1–2 节） | As one family (verses 1–2)
 
-“不可严责老年人，只要劝他如同父亲；劝少年人如同弟兄；劝老年妇女如同母亲；劝少年妇女如同姊妹；总要清清洁洁的”（提前 5:1-2）。提摩太年轻，却要带领比他年长的人。保罗教他用家里人的眼光看各人：对长辈有敬重，对同辈有平等，对异性有清洁。<br>
-“Don’t rebuke an older man, but exhort him as a father; the younger men as brothers; the elder women as mothers; the younger as sisters, in all purity” (1 Timothy 5:1-2). Timothy was young and had to lead people older than himself. Paul teaches him to see each as family: respect toward elders, equality toward peers, purity toward the other sex.
+3 章称教会为神的家，这里就照着家里的关系讲怎样待人。不可严责老年人，只要劝他如同父亲，劝少年人如同弟兄，劝老年妇女如同母亲，劝少年妇女如同姊妹，总要清清洁洁的（1–2 节）。提摩太有责任劝人，劝的时候要记得对方在这个家里是谁。<br>
+Chapter 3 called the church the house of God, and here the relationships of a household set the way people are treated. Do not rebuke an older man, and exhort him as a father, the younger men as brothers, the elder women as mothers, the younger women as sisters, in all purity (verses 1–2). Timothy has a duty to exhort, and when he does he must remember who the other person is in this household.
 
-## 真为寡妇的 | Widows indeed
+## 看顾寡妇（3–16 节） | Care for widows (verses 3–16)
 
-“要尊敬那真为寡妇的”（提前 5:3）。这里的“尊敬”包括物质上的供养。旧约多次吩咐看顾寡妇和孤儿，耶路撒冷的教会从起初就每天供给寡妇（徒 6:1）。<br>
-“Honor widows who are widows indeed” (1 Timothy 5:3). “Honor” here includes material support. The Old Testament repeatedly commands care for widows and orphans, and the Jerusalem church provided for widows daily from the beginning (Acts 6:1).
+这一段最长。寡妇没有丈夫供养，旧约多次吩咐人看顾她们，使徒行传 6 章里耶路撒冷的教会天天供给寡妇。保罗在这里定下几条分别。第一，要尊敬那“真为寡妇的”，就是独居无靠、仰赖神、昼夜祈求祷告的（3、5 节）。第二，寡妇若有儿女或孙子孙女，他们要先在自己家中学着行孝，报答亲恩（4 节）。保罗的话很重：人若不看顾亲属，尤其是自己家里的人，就是背了真道，比不信的人还不好（8 节）。信仰先要在供养家人这件事上显出来。第三，记在册子上的寡妇要年纪到六十岁，有行善的名声，如养育儿女，接待远人，洗圣徒的脚，救济遭难的人（9–10 节）。第四，年轻的寡妇不要登记，保罗愿意她们嫁人，生养儿女，治理家务（11–14 节）。这几节话听来严厉，本课的“难点”作了说明。末了一节把原则说清楚：有亲人的由亲人供养，不可累着教会，好使教会能救济那真无倚靠的寡妇（16 节）。教会的力量有限，要用在没有别的依靠的人身上。<br>
+This is the longest section. A widow had no husband to support her; the Old Testament commands care for widows many times, and in Acts 6 the church in Jerusalem provided for widows daily. Here Paul sets out several distinctions. First, honor those who are “widows indeed,” that is, left alone, with their hope set on God and continuing in petitions and prayers night and day (verses 3, 5). Second, if a widow has children or grandchildren, let them learn first to show piety toward their own family and to repay their parents (verse 4). Paul's words are heavy: anyone who does not provide for his own, and especially his own household, has denied the faith and is worse than an unbeliever (verse 8). Faith is to show itself first in supporting one's family. Third, a widow enrolled on the list is to be at least sixty years old, with a reputation for good works such as bringing up children, showing hospitality to strangers, washing the saints' feet and relieving the afflicted (verses 9–10). Fourth, younger widows are not to be enrolled; Paul desires that they marry, bear children and rule the household (verses 11–14). These verses sound severe, and the hard spot in this lesson explains them. The final verse states the principle: those who have relatives are to be supported by them, and the assembly is not to be burdened, so that it may relieve those who are widows indeed (verse 16). The church's means are limited and are to go to those who have no other support.
 
-保罗先分清责任：“若寡妇有儿女，或有孙子孙女，便叫他们先在自己家中学着行孝，报答亲恩，因为这在神面前是可悦纳的”（提前 5:4）。接着他说了很重的一句话：“人若不看顾亲属，就是背了真道，比不信的人还不好”（提前 5:8）。照顾年老的亲人是信仰的一部分。<br>
-Paul first sorts out responsibility: “if any widow has children or grandchildren, let them learn first to show piety toward their own family and to repay their parents, for this is acceptable in the sight of God” (1 Timothy 5:4). Then comes a weighty line: “if anyone doesn’t provide for his own, and especially his own household, he has denied the faith, and is worse than an unbeliever” (1 Timothy 5:8). Caring for ageing relatives is part of the faith.
+## 敬重长老，公正处事（17–25 节） | Honor for elders and fairness (verses 17–25)
 
-“那独居无靠、真为寡妇的，是仰赖神，昼夜不住地祈求祷告”（提前 5:5）。没有家人可靠的，教会就是她的家。第 16 节把原则说得很清楚：家里有寡妇的，自己救济她们，“好使教会能救济那真无倚靠的寡妇”（提前 5:16）。<br>
-“Now she who is a widow indeed and desolate, has her hope set on God, and continues in petitions and prayers night and day” (1 Timothy 5:5). For one with no family to rely on, the church is her family. Verse 16 states the principle plainly: those who have widows in the family should relieve them, so that the church “might relieve those who are widows indeed” (1 Timothy 5:16).
-
-## 记在册子上 | Enrolled
-
-第 9–10 节讲到“记在册子上”的寡妇：年纪到六十岁，“又有行善的名声，就如养育儿女，接待远人，洗圣徒的脚，救济遭难的人”（提前 5:10）。这些妇女受教会供养，自己也有服事。保罗建议年轻的寡妇再嫁（提前 5:14），上面“难点”一栏讲了这段话的背景。<br>
-Verses 9–10 speak of widows who are “enrolled”: at least sixty, “approved by good works, if she has brought up children, if she has been hospitable to strangers, if she has washed the saints’ feet, if she has relieved the afflicted” (1 Timothy 5:10). These women were supported by the church and also served. Paul advises younger widows to marry (1 Timothy 5:14); the hard question above gives the background.
-
-## 敬重长老 | Honoring elders
-
-“那善于管理教会的长老，当以为配受加倍的敬奉；那劳苦传道教导人的，更当如此”（提前 5:17）。保罗引了两句话：“牛在场上踹谷的时候，不可笼住牠的嘴”，“工人得工价是应当的”（提前 5:18）。教会应当供给专心教导的人。<br>
-“Let the elders who rule well be counted worthy of double honor, especially those who labor in the word and in teaching” (1 Timothy 5:17). Paul quotes two sayings: “You shall not muzzle the ox when it treads out the grain,” and “The laborer is worthy of his wages” (1 Timothy 5:18). A church should provide for those who give themselves to teaching.
-
-带领的人容易受到不实的指责，所以“控告长老的呈子，非有两三个见证就不要收”（提前 5:19）。带领的人犯了罪也不能遮掩：“犯罪的人，当在众人面前责备他，叫其余的人也可以惧怕”（提前 5:20）。两条放在一起，既不轻信控告，也不包庇过错。保罗郑重地加上一句：“不可存成见，行事也不可有偏心”（提前 5:21）。<br>
-Leaders are open to false charges, so “Don’t receive an accusation against an elder, except at the word of two or three witnesses” (1 Timothy 5:19). Nor may a leader's sin be covered: “Those who sin, reprove in the sight of all, that the rest also may be in fear” (1 Timothy 5:20). Taken together, the two rules neither credit accusations lightly nor shield wrongdoing. Paul adds solemnly that Timothy is to act “without prejudice, doing nothing by partiality” (1 Timothy 5:21).
-
-今天的教会处理对带领者的指控，尤其是涉及伤害他人的指控时，这两节都要认真对待：受伤害的人需要被听见和保护，事情需要查清，必要时也要按当地法律报告有关部门。<br>
-When a church today handles accusations against a leader, above all accusations of harm to others, both verses need to be taken seriously: those who have been hurt need to be heard and protected, the matter needs to be examined, and where the law requires it the authorities should be informed.
-
-## 不可急促 | Not hastily
-
-“给人行按手的礼，不可急促”（提前 5:22）。设立带领的人要花时间观察。原因在末尾两节：“有些人的罪是明显的”，有些“是随后跟了去的”；“善行也有明显的，那不明显的也不能隐藏”（提前 5:24-25）。时间会把人的样子显出来。<br>
-“Lay hands hastily on no one” (1 Timothy 5:22). Appointing leaders takes time and observation. The reason is in the closing verses: “Some men’s sins are evident,” and “some also follow later”; “there are good works that are obvious, and those that are otherwise can’t be hidden” (1 Timothy 5:24-25). Time shows what a person is.
-
-中间夹着一句给提摩太个人的话：“因你胃口不清，屡次患病，再不要照常喝水，可以稍微用点酒”（提前 5:23）。保罗在讲教会大事的当中，记得同工的胃。<br>
-In the midst of this stands a personal word to Timothy: “Be no longer a drinker of water only, but use a little wine for your stomach’s sake and your frequent infirmities” (1 Timothy 5:23). While dealing with the great affairs of the church, Paul remembers his fellow worker's stomach.
+善于管理教会的长老，当以为配受加倍的敬奉，劳苦传道教导人的更当如此（17 节）。保罗引了两句话作根据：牛在场上踹谷的时候不可笼住它的嘴，出自申命记 25:4；工人得工价是应当的，与路加福音 10:7 耶稣的话相同（18 节）。然后讲到长老犯错的时候。控告长老的呈子，没有两三个见证就不要收（19 节），这是申命记 19:15 的原则，保护带领的人不被一个人的话毁掉。查实犯罪的，要在众人面前责备，叫其余的人也惧怕（20 节）。保护和追究两样都有。保罗郑重地嘱咐提摩太，行事不可存成见，不可有偏心（21 节）。给人行按手的礼不可急促（22 节），因为有些人的罪是明显的，有些人的罪是随后才显出来的，善行也是这样（24–25 节）。时间会叫人看清楚。中间第 23 节是一句私人的话，劝提摩太因胃口不清、屡次患病，可以稍微用点酒。<br>
+Elders who rule well are to be counted worthy of double honor, especially those who labor in the word and in teaching (verse 17). Paul cites two sayings as grounds: do not muzzle the ox when it treads out the grain, from Deuteronomy 25:4; and the laborer is worthy of his wages, which matches the words of Jesus in Luke 10:7 (verse 18). Then he turns to the time when an elder does wrong. An accusation against an elder is not to be received except at the word of two or three witnesses (verse 19); this is the principle of Deuteronomy 19:15, and it protects leaders from being ruined by one person's word. Those who are found to sin are to be reproved in the sight of all, so that the rest also may be in fear (verse 20). Protection and accountability are both present. Paul solemnly charges Timothy to act without prejudice and to do nothing by partiality (verse 21). Hands are not to be laid on anyone hastily (verse 22), because some people's sins are evident and some show up only later, and the same is true of good works (verses 24–25). Time makes people plain. In between, verse 23 is a personal word, advising Timothy to use a little wine because of his stomach and his frequent illnesses.

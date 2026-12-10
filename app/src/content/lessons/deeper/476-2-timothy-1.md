@@ -3,8 +3,8 @@ title:
   zh: "读提摩太后书 1 章：不是胆怯的心，乃是刚强、仁爱、谨守的心"
   en: "Reading 2 Timothy 1: a spirit of power, love, and self-control"
 summary:
-  zh: "保罗在监里写信给提摩太，想起他祖母和母亲的信心，劝他把神所赐的恩赐再如火挑旺起来，不要以主的见证为耻，也不要以保罗的捆锁为耻，要和他同受苦难。"
-  en: "Writing from prison, Paul recalls the faith of Timothy's grandmother and mother, urges him to fan into flame God's gift, and not to be ashamed of the testimony of the Lord or of Paul's chains, but to share in suffering with him."
+  zh: "保罗在捆锁中写信给提摩太，想起他外祖母和母亲的信心，劝他把恩赐再如火挑旺起来，不要以给主作见证为耻，要牢牢守住所交托他的善道。"
+  en: "Paul writes to Timothy in chains, remembers the faith of his grandmother and mother, and urges him to stir up his gift, not to be ashamed of the testimony of the Lord, and to guard the good thing committed to him."
 unit: read-pastoral
 order: 7
 minutes: 7
@@ -36,59 +36,53 @@ study:
 hard:
   q: { zh: "第 7 节说神赐的“不是胆怯的心”。那么基督徒感到害怕，就是信心不够吗？", en: "Verse 7 says God did not give a spirit of fear. Does a Christian who feels afraid lack faith?" }
   a: { zh: "提摩太看来是比较胆怯的人（参林前 16:10），保罗没有责备他的性情，只提醒提摩太神所赐的是什么，并且叫他“与我为福音同受苦难”（8 节）。圣经里许多人物都害怕过，耶稣在客西马尼也忧伤得几乎要死。这里说的“胆怯的心”，是让人退缩、不敢为福音作见证的那种惧怕。感到害怕不等于没有信心；保罗劝勉的是靠着神给的力量，在害怕中仍然站稳。如果恐惧长期影响你的生活，寻求专业帮助也是合宜的。", en: "Timothy seems to have been timid by nature (compare 1 Corinthians 16:10). Paul does not rebuke his temperament; he reminds him what God has given and asks him to share in suffering for the gospel (verse 8). Many people in Scripture were afraid, and Jesus himself was in anguish in Gethsemane. The “spirit of fear” here is the fear that makes a person shrink back from bearing witness. Feeling afraid is not the same as lacking faith; Paul's charge is to stand firm in the strength God gives, even while afraid. If fear affects your life over a long time, seeking professional help is also appropriate." }
-reflect:
-  - { zh: "提摩太的信心有外祖母和母亲的影响。有谁在你的信仰路上留下了印记？你可以怎样感谢他们？", en: "Timothy's faith was shaped by his grandmother and mother. Who has left a mark on your journey of faith? How could you thank them?" }
-  - { zh: "“神赐给我们，不是胆怯的心。”你现在在哪件事上需要神所赐的刚强和仁爱？", en: "“God didn’t give us a spirit of fear.” Where do you need God's gift of power and love right now?" }
 check:
-  - q: { zh: "保罗提到提摩太的哪两位亲人有无伪的信心？", en: "Which two relatives of Timothy does Paul mention as having sincere faith?" }
+  - q: { zh: "提摩太的信先在谁的心里（5 节）？", en: "In whom did Timothy's faith live first (verse 5)?" }
     options:
-      - { zh: "外祖母罗以和母亲友尼基", en: "His grandmother Lois and his mother Eunice" }
-      - { zh: "父亲和姐姐", en: "His father and sister" }
-      - { zh: "舅舅和姑母", en: "His uncle and aunt" }
+      - { zh: "外祖母罗以和母亲友妮基", en: "His grandmother Lois and mother Eunice" }
+      - { zh: "腓吉路和黑摩其尼两个人", en: "Phygelus and Hermogenes" }
+      - { zh: "阿尼色弗和他一家的人", en: "Onesiphorus and his household" }
     answer: 0
-    explain: { zh: "见提摩太后书 1:5。", en: "See 2 Timothy 1:5." }
-  - q: { zh: "保罗劝提摩太把什么再如火挑旺起来？", en: "What does Paul urge Timothy to fan into flame?" }
+    explain: { zh: "这无伪的信是先在他外祖母罗以和他母亲友妮基心里的，保罗深信也在提摩太心里。", en: "This sincere faith lived first in his grandmother Lois and his mother Eunice, and Paul is persuaded it is in Timothy also." }
+  - q: { zh: "保罗提醒提摩太对所得的恩赐怎样做（6 节）？", en: "What does Paul remind Timothy to do with his gift (verse 6)?" }
     options:
-      - { zh: "借着按手所得的神的恩赐", en: "The gift of God given through the laying on of hands" }
-      - { zh: "他的名声", en: "His reputation" }
-      - { zh: "他的财产", en: "His property" }
+      - { zh: "再如火挑旺起来", en: "Stir it up like a fire" }
+      - { zh: "小心地收藏起来", en: "Store it carefully away" }
+      - { zh: "转交给亚细亚人", en: "Pass it to those in Asia" }
     answer: 0
-    explain: { zh: "见提摩太后书 1:6。", en: "See 2 Timothy 1:6." }
-  - q: { zh: "谁常使保罗快活，不以他的锁链为耻？", en: "Who often refreshed Paul and was not ashamed of his chains?" }
+    explain: { zh: "保罗提醒他把神所给的恩赐再如火挑旺起来，因为神赐的是刚强、仁爱、谨守的心。", en: "Paul reminds him to stir up the gift of God, because God gave a spirit of power, love and self-control." }
+  - q: { zh: "保罗受苦却不以为耻，他的理由是什么（12 节）？", en: "Paul suffers and is not ashamed. What is his reason (verse 12)?" }
     options:
-      - { zh: "阿尼色弗", en: "Onesiphorus" }
-      - { zh: "腓吉路", en: "Phygelus" }
-      - { zh: "黑摩其尼", en: "Hermogenes" }
+      - { zh: "他知道所信的是谁，深信主能保全", en: "He knows whom he has believed and trusts him to guard" }
+      - { zh: "他知道自己很快就要从监里出来", en: "He knows he will soon be released from prison" }
+      - { zh: "亚细亚的众人都站在他的这一边", en: "Everyone in Asia stands on his side" }
     answer: 0
-    explain: { zh: "后两人在离弃他的人中间。见提摩太后书 1:15-17。", en: "The other two were among those who deserted him. See 2 Timothy 1:15-17." }
+    explain: { zh: "他知道所信的是谁，也深信他能保全所交付他的，直到那日。他的把握在主身上。", en: "He knows him whom he has believed and is persuaded that he is able to guard what has been committed, against that day. His assurance rests on the Lord." }
+  - q: { zh: "阿尼色弗在罗马做了什么（16–17 节）？", en: "What did Onesiphorus do in Rome (verses 16–17)?" }
+    options:
+      - { zh: "殷勤地找保罗，不以他的锁链为耻", en: "Sought Paul diligently, unashamed of his chain" }
+      - { zh: "同亚细亚的众人一起离弃了保罗", en: "Turned from Paul with all those in Asia" }
+      - { zh: "劝保罗不要再为福音受这些苦难", en: "Urged Paul to stop suffering for the gospel" }
+    answer: 0
+    explain: { zh: "他屡次使保罗畅快，不以保罗的锁链为耻，在罗马的时候殷勤地找他，并且找着了。", en: "He often refreshed Paul, was not ashamed of his chain, and in Rome sought him diligently and found him." }
 ---
 
-## 记念你的眼泪 | Remembering your tears
+## 想念和感谢（1–5 节） | Remembrance and thanks (verses 1–5)
 
-“作基督耶稣使徒的保罗写信给我亲爱的儿子提摩太。”（提后 1:1-2）。许多学者认为，这是保罗最后一封信，写信时他在罗马被囚。保罗说，他祈祷的时候不住地想念提摩太，“记念你的眼泪，昼夜切切地想要见你”（提后 1:3-4）。信仰里的情谊是真实的，分离也是真实的痛。<br>
-Paul writes “to Timothy, my beloved child” (2 Timothy 1:2). Many scholars think this is Paul's last letter, written while he was imprisoned in Rome. Paul says he remembers Timothy constantly in his prayers, “remembering your tears,” longing night and day to see him (2 Timothy 1:3-4). Friendship in faith is real, and so is the pain of separation.
+保罗称提摩太为“亲爱的儿子”（2 节）。他祈祷的时候不住地想念提摩太，记念他的眼泪，昼夜切切地想要见他（3–4 节）。这封信从头到尾带着这样的感情，4 章里保罗两次催他赶紧来。保罗感谢神的事有一件：提摩太心里无伪的信。这信是先在他外祖母罗以和母亲友妮基心里的（5 节）。信仰在这个家里传了三代，从外祖母到母亲，再到提摩太。保罗说自己也是“接续祖先”事奉神（3 节）。使徒行传 16:1 说提摩太的母亲是信主的犹太妇人。<br>
+Paul calls Timothy “my beloved child” (verse 2). In his prayers he remembers Timothy unceasingly, remembers his tears, and longs night and day to see him (verses 3–4). The whole letter carries this feeling, and in chapter 4 Paul twice presses him to come soon. One thing Paul gives thanks for: the sincere faith in Timothy. This faith lived first in his grandmother Lois and his mother Eunice (verse 5). Faith was handed on in this family through three generations, from grandmother to mother to Timothy. Paul says that he too serves God as his forefathers did (verse 3). Acts 16:1 says Timothy's mother was a Jewish woman who believed.
 
-## 外祖母和母亲的信心 | The faith of a grandmother and a mother
+## 把恩赐挑旺起来（6–7 节） | Stir up the gift (verses 6–7)
 
-保罗想起提摩太“心里无伪之信，这信是先在你外祖母罗以和你母亲友妮基心里的，我深信也在你的心里”（提后 1:5）。信仰常常在家庭里一代一代传下去。可是每一代人仍然要自己相信；保罗说，他深信这信心“也在你的心里”。<br>
-Paul recalls “the sincere faith that is in you, which lived first in your grandmother Lois, and your mother Eunice, and, I am persuaded, in you also” (2 Timothy 1:5). Faith is often handed down within families from one generation to the next. Yet each generation must still believe for itself; Paul is persuaded this faith is “in you also.”
+因为这信是真的，保罗提醒提摩太，把神借他按手所给的恩赐再如火挑旺起来（6 节）。火不挑就会暗下去，恩赐也要人去用。理由在第 7 节：神赐给我们的，不是胆怯的心，乃是刚强、仁爱、谨守的心。这句话和人的害怕是什么关系，本课的“难点”有说明。<br>
+Because this faith is real, Paul reminds Timothy to stir up the gift of God which is in him through the laying on of Paul's hands (verse 6). A fire that is not stirred grows dim, and a gift must be put to use. The reason is in verse 7: God did not give us a spirit of fear; he gave one of power, love and self-control. The hard spot in this lesson explains how this sentence relates to human fear.
 
-## 不是胆怯的心 | Not a spirit of fear
+## 不以福音为耻（8–14 节） | Not ashamed of the gospel (verses 8–14)
 
-“为此我提醒你，使你将神借我按手所给你的恩赐再如火挑旺起来。因为神赐给我们，不是胆怯的心，乃是刚强、仁爱、谨守的心。”（提后 1:6-7）。保罗说的是传福音、作见证时的胆怯。这节经文并不表示，有焦虑或惧怕的人就是信心不够；焦虑常常有复杂的原因，有时也需要医生或辅导的帮助。神赐的刚强，可以在我们软弱害怕的时候扶持我们。<br>
-“For this cause, I remind you that you should stir up the gift of God which is in you through the laying on of my hands. For God didn’t give us a spirit of fear, but of power, love, and self-control” (2 Timothy 1:6-7). Paul is speaking of timidity in bearing witness to the gospel. The verse does not mean that people who struggle with anxiety or fear lack faith; anxiety often has complex causes and may call for help from a doctor or counselor. The power God gives can hold us up when we are weak and afraid.
+“耻”这个字在这一章出现三次。保罗叫提摩太不要以给主作见证为耻，也不要以他这被囚的人为耻，总要按神的能力，与他为福音同受苦难（8 节）。他接着说明这福音为什么值得受苦。神救了我们，以圣召召我们，是按他的旨意和恩典，不是按我们的行为（9 节）。这恩典在万古之先就在基督耶稣里赐下了，如今借着救主基督耶稣的显现才表明出来。他已经把死废去，借着福音将不能坏的生命彰显出来（10 节）。保罗写这话的时候是面对死亡的人，4:6 说他离世的时候到了。死既已废去，他就可以不以为耻。第 12 节是他自己的见证：我知道我所信的是谁，也深信他能保全我所交付他的，直到那日。他的把握放在一位他认识的主身上。然后是对提摩太的两句嘱咐：从保罗所听的纯正话语的规模要常常守着，所交托的善道要靠着住在我们里面的圣灵牢牢地守着（13–14 节）。保罗把自己交付给主，主把善道交托给人，两边用的是相近的说法。<br>
+The word “ashamed” appears three times in this chapter. Paul tells Timothy not to be ashamed of the testimony of our Lord, nor of Paul his prisoner, and to endure hardship for the gospel according to the power of God (verse 8). He then explains why this gospel is worth suffering for. God saved us and called us with a holy calling, according to his own purpose and grace and not according to our works (verse 9). This grace was given in Christ Jesus before times eternal and has now been revealed by the appearing of our Savior Christ Jesus. He abolished death and brought life and immortality to light through the gospel (verse 10). Paul writes this as a man facing death; 4:6 says the time of his departure has come. Since death has been abolished, he need not be ashamed. Verse 12 is his own testimony: I know him whom I have believed, and I am persuaded that he is able to guard that which I have committed to him against that day. His assurance rests on a Lord he knows. Then come two instructions to Timothy: hold the pattern of sound words heard from Paul, and guard the good thing committed to him through the Holy Spirit who dwells in us (verses 13–14). Paul commits himself to the Lord, and the Lord commits the good deposit to people; similar language is used for both.
 
-## 不要以为耻 | Do not be ashamed
+## 离弃的和不以为耻的（15–18 节） | Those who turned away and one unashamed (verses 15–18)
 
-“你不要以给我们的主作见证为耻，也不要以我这为主被囚的为耻；总要按神的能力，与我为福音同受苦难。”（提后 1:8）。神救我们、召我们，是按他的旨意和恩典，“这恩典是万古之先，在基督耶稣里赐给我们的”（提后 1:9）。基督“已经把死废去，借着福音，将不能坏的生命彰显出来”（提后 1:10）。<br>
-“Therefore don’t be ashamed of the testimony of our Lord, nor of me his prisoner; but endure hardship for the Good News according to the power of God” (2 Timothy 1:8). God saved and called us according to his own purpose and grace, “which was given to us in Christ Jesus before times eternal” (2 Timothy 1:9). Christ “abolished death, and brought life and immortality to light through the Good News” (2 Timothy 1:10).
-
-## 我知道我所信的是谁 | I know whom I have believed
-
-“然而我不以为耻；因为知道我所信的是谁”，也深信他能保全所交付他的，直到那日（提后 1:12）。保罗在监狱里，前途未卜，他的把握不在处境，在于他所信的那一位。他嘱咐提摩太：“从前所交托你的善道，你要靠着那住在我们里面的圣灵牢牢地守着。”（提后 1:14）。<br>
-“Yet I am not ashamed, for I know him whom I have believed, and I am persuaded that he is able to guard that which I have committed to him against that day” (2 Timothy 1:12). Paul was in prison with an uncertain future; his confidence rested on the one he believed, and not on his circumstances. He urges Timothy, “That good thing which was committed to you, guard through the Holy Spirit who dwells in us” (2 Timothy 1:14).
-
-## 被离弃，也被找着 | Deserted, and also sought out
-
-“凡在亚细亚的人都离弃我”（提后 1:15）。可是阿尼色弗“屡次使我畅快，不以我的锁链为耻”，在罗马的时候“殷勤地找我，并且找着了”（提后 1:16-17）。在别人离开的时候，一个愿意来探望的朋友十分宝贵。<br>
-“All who are in Asia turned away from me” (2 Timothy 1:15). Yet Onesiphorus “often refreshed me,” and when he was in Rome, “he sought me diligently and found me” (2 Timothy 1:16-17). When others walk away, a friend who comes to visit is precious.
+末了保罗举了正反两面的例子。凡在亚细亚的人都离弃了他，其中有腓吉路和黑摩其尼（15 节）。阿尼色弗却不同，他屡次使保罗畅快，不以保罗的锁链为耻，在罗马的时候殷勤地找他，并且找着了（16–17 节）。这是“耻”字第三次出现。保罗两次求主怜悯他和他一家的人。提摩太要走哪一条路，已经有人走在前面。<br>
+At the end Paul gives examples on both sides. All who are in Asia turned away from him, among them Phygelus and Hermogenes (verse 15). Onesiphorus was different: he often refreshed Paul, was not ashamed of his chain, and when he was in Rome sought him diligently and found him (verses 16–17). This is the third appearance of the word “ashamed.” Twice Paul asks the Lord's mercy for him and his household. Whichever way Timothy is to take, someone has already walked it before him.

@@ -3,8 +3,8 @@ title:
   zh: "读帖撒罗尼迦前书 4 章：不要像没有指望的人一样忧伤"
   en: "Reading 1 Thessalonians 4: do not grieve like those who have no hope"
 summary:
-  zh: "保罗劝帖撒罗尼迦人过圣洁的生活，彼此相爱，安静做自己的事。然后他回答一个让他们忧伤的问题：已经死去的信徒怎么样了？主再来的时候，死了的人要先复活。"
-  en: "Paul urges the Thessalonians to live holy lives, love one another, and work quietly. Then he answers a question that grieved them: what of believers who have died? When the Lord comes, the dead in Christ will rise first."
+  zh: "神的旨意是要信徒成为圣洁，远避淫行，彼此相爱，安静做工。论到已经睡了的信徒，不要像没有指望的人那样忧伤，主来的时候他们要先复活。"
+  en: "God's will is the sanctification of believers: to abstain from sexual immorality, to love one another, and to work quietly. As for believers who have fallen asleep, they are not to grieve as those without hope, for when the Lord comes the dead in Christ will rise first."
 unit: read-pastoral
 order: 1
 minutes: 6
@@ -36,64 +36,49 @@ study:
 hard:
   q: { zh: "第 17 节说信徒要“被提到云里，在空中与主相遇”。这是说信徒会在大灾难以前被接走吗？", en: "Verse 17 says believers will be caught up in the clouds to meet the Lord in the air. Does this mean believers will be taken away before a great tribulation?" }
   a: { zh: "这是一个有争议的问题。有一种看法（时代论）认为，这里讲的是主在大灾难以前秘密地接走教会。许多别的传统认为，这段经文讲的是主公开的再来：“相遇”这个词在当时常指城里的人出城迎接来访的君王，再陪他进城，所以信徒是迎接主回到地上。保罗在这里没有谈灾难的时间，他的重点是安慰：死了的和活着的信徒都要和主永远同在（17 节）。", en: "This is disputed. One view (dispensationalist) holds that the passage describes the Lord secretly taking the church away before a great tribulation. Many other traditions hold that it describes the Lord's public return: the word for “meet” was then used of citizens going out to welcome a visiting ruler and escort him back into the city, so believers go to meet the Lord as he comes to earth. Paul does not discuss the timing of any tribulation here; his point is comfort: believers living and dead will be with the Lord forever (verse 17)." }
-reflect:
-  - { zh: "你失去过所爱的人吗？“有指望的忧伤”对你来说是什么样子？", en: "Have you lost someone you love? What does grief with hope look like for you?" }
-  - { zh: "保罗说“你们当用这些话彼此劝慰”。这一周，你可以怎样安慰一位正在哀伤的人？", en: "Paul says, “comfort one another with these words.” How could you comfort someone who is grieving this week?" }
 check:
-  - q: { zh: "保罗说神的旨意是什么？", en: "What does Paul say is the will of God?" }
+  - q: { zh: "照第 3 节，神对信徒的旨意是什么？", en: "According to verse 3, what is God's will for believers?" }
     options:
-      - { zh: "要你们成为圣洁，远避淫行", en: "Your sanctification, that you abstain from sexual immorality" }
-      - { zh: "要你们离开城市", en: "That you leave the city" }
-      - { zh: "要你们不再做工", en: "That you stop working" }
+      - { zh: "成为圣洁，远避淫行", en: "Sanctification, abstaining from sexual immorality" }
+      - { zh: "推算主再来的日期", en: "Working out the date of the Lord's return" }
+      - { zh: "离开工作，专心等候", en: "Leaving work to do nothing but wait" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦前书 4:3。", en: "See 1 Thessalonians 4:3." }
-  - q: { zh: "主降临的时候，谁先复活？", en: "When the Lord comes, who rises first?" }
+    explain: { zh: "神的旨意就是要他们成为圣洁，远避淫行，各人用圣洁、尊贵守着自己的身体。", en: "God's will is their sanctification: to abstain from sexual immorality and for each to control his own body in sanctification and honor." }
+  - q: { zh: "保罗劝信徒立志做哪几件平常的事（11 节）？", en: "What ordinary things does Paul urge believers to aim at (verse 11)?" }
     options:
-      - { zh: "那在基督里死了的人", en: "The dead in Christ" }
-      - { zh: "所有活着的人", en: "All the living" }
-      - { zh: "天使", en: "The angels" }
+      - { zh: "作安静人，办自己的事，亲手做工", en: "A quiet life, minding their own business, working with their hands" }
+      - { zh: "变卖家业，周游各地，不再做工", en: "Selling up, travelling about and no longer working" }
+      - { zh: "多管别人的事，指出各人的错", en: "Minding others' affairs and pointing out their faults" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦前书 4:16。", en: "See 1 Thessalonians 4:16." }
-  - q: { zh: "保罗为什么写这段关于主再来的话？", en: "Why does Paul write about the Lord's coming?" }
+    explain: { zh: "要立志作安静人，办自己的事，亲手做工，叫他们向外人行事端正，自己也没有什么缺乏。", en: "They are to aim at a quiet life, their own business and manual work, so as to walk properly toward outsiders and lack nothing." }
+  - q: { zh: "论到睡了的信徒，保罗怎样说到忧伤（13 节）？", en: "What does Paul say about grief for believers who have fallen asleep (verse 13)?" }
     options:
-      - { zh: "叫信徒用这些话彼此劝慰", en: "So believers may comfort one another with these words" }
-      - { zh: "叫信徒计算主来的日子", en: "So believers can calculate the date" }
-      - { zh: "叫信徒停止工作等候", en: "So believers stop working and wait" }
+      - { zh: "不要像没有指望的人那样忧伤", en: "Do not grieve like those who have no hope" }
+      - { zh: "信徒根本不应当有任何忧伤", en: "Believers should not grieve at all" }
+      - { zh: "忧伤得越重，越显出有爱心", en: "The heavier the grief, the greater the love" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦前书 4:13, 18。", en: "See 1 Thessalonians 4:13, 18." }
+    explain: { zh: "他没有禁止忧伤，他说忧伤里有指望。耶稣死而复活了，在耶稣里睡了的人神也必一同带来。", en: "He does not forbid grief; he says there is hope within it. Jesus died and rose, and God will bring with him those who have fallen asleep in Jesus." }
+  - type: order
+    q: { zh: "把 16–17 节所说的事按次序排好。", en: "Put what verses 16–17 describe in order." }
+    items:
+      - { zh: "主亲自从天降临", en: "The Lord himself descends from heaven" }
+      - { zh: "在基督里死了的人先复活", en: "The dead in Christ rise first" }
+      - { zh: "活着存留的人一同被提，与主相遇", en: "Those alive are caught up with them to meet the Lord" }
+      - { zh: "和主永远同在", en: "Being with the Lord forever" }
+    explain: { zh: "活着的人不能在睡了的人之先。先是他们复活，然后一同与主相遇，从此和主永远同在。", en: "The living will not precede those who sleep. First they rise, then all meet the Lord together, and so they are with the Lord forever." }
 ---
 
-## 讨神喜悦的生活 | A life that pleases God
+## 成为圣洁（1–8 节） | Sanctification (verses 1–8)
 
-保罗先劝信徒：“你们既然受了我们的教训，知道该怎样行可以讨神的喜悦，就要照你们现在所行的更加勉励”（帖前 4:1）。“神的旨意就是要你们成为圣洁，远避淫行”（帖前 4:3）。<br>
-Paul first urges the believers, “that as you received from us how you ought to walk and to please God, that you abound more and more” (1 Thessalonians 4:1). “For this is the will of God: your sanctification, that you abstain from sexual immorality” (1 Thessalonians 4:3).
+保罗说帖撒罗尼迦人已经在照着所受的教训行，他劝他们更加勉励（1 节）。然后直接讲到一件事：神的旨意就是要你们成为圣洁，远避淫行（3 节）。要各人晓得怎样用圣洁、尊贵守着自己的身体，不放纵私欲的邪情，像那不认识神的外邦人（4–5 节）。这件事也关系到别人：不要一个人在这事上越分，欺负他的弟兄（6 节）。淫行会伤到别人。保罗给了三个理由。主必报应（6 节）。神召我们本是要我们成为圣洁（7 节）。弃绝这教训的，弃绝的是那赐圣灵给他们的神（8 节）。<br>
+Paul says the Thessalonians are already walking as they were taught, and he urges them to abound more and more (verse 1). Then he comes directly to one matter: this is the will of God, your sanctification, that you abstain from sexual immorality (verse 3). Each is to know how to control his own body in sanctification and honor, not in the passion of lust like the Gentiles who do not know God (verses 4–5). The matter concerns others too: no one should take advantage of and wrong a brother in this (verse 6). Sexual immorality harms other people. Paul gives three reasons. The Lord is an avenger in all these things (verse 6). God called us for sanctification (verse 7). Whoever rejects this teaching rejects God, who gives his Holy Spirit to them (verse 8).
 
-论到彼此相爱，他说他们已经“蒙了神的教训，叫你们彼此相爱”，但还要更加勉励；又要“立志作安静人，办自己的事，亲手做工”，好叫外人看见他们行事端正（帖前 4:9-12）。<br>
-On brotherly love, he says they are already “taught by God to love one another,” yet should abound more; they should also “make it your ambition to lead a quiet life, and to do your own business, and to work with your own hands,” so that outsiders see them living properly (1 Thessalonians 4:9-12).
+## 相爱和安静做工（9–12 节） | Love and quiet work (verses 9–12)
 
-## 论到睡了的人 | Concerning those who have fallen asleep
+论到弟兄相爱，保罗说不用人写信给他们，他们自己蒙了神的教训，并且向马其顿全地的众弟兄已经这样行，只劝他们更加勉励（9–10 节）。接着是三件很平常的事：立志作安静人，办自己的事，亲手做工（11 节）。目的有两个：向外人行事端正，自己也没有什么缺乏（12 节）。信徒在外人眼中的见证，包括踏踏实实地做工养活自己。帖撒罗尼迦后书 3 章还要回到这件事上。<br>
+As for brotherly love, Paul says they have no need that anyone write to them, for they themselves are taught by God, and they already practice it toward all the brothers in Macedonia; he only urges them to abound more and more (verses 9–10). Three very ordinary things follow: make it your ambition to lead a quiet life, to do your own business, and to work with your own hands (verse 11). There are two aims: to walk properly toward those outside, and to have need of nothing (verse 12). A believer's witness before outsiders includes working steadily for a living. 2 Thessalonians 3 returns to this.
 
-帖撒罗尼迦的信徒有人去世了。活着的人担心：主再来的时候，这些已经死了的人会怎样？保罗写道：“论到睡了的人，我们不愿意弟兄们不知道，恐怕你们忧伤，像那些没有指望的人一样”（帖前 4:13）。<br>
-Some of the Thessalonian believers had died. Those still living worried: what would happen to them when the Lord returned? Paul writes, “But we don’t want you to be ignorant, brothers, concerning those who have fallen asleep, so that you don’t grieve like the rest, who have no hope” (1 Thessalonians 4:13).
+## 睡了的人（13–18 节） | Those who have fallen asleep (verses 13–18)
 
-保罗没有说信徒不可以忧伤。耶稣自己在拉撒路的坟前也“哭了”（约 11:35）。保罗说的是：信徒的忧伤和没有指望的人不同，因为“我们若信耶稣死而复活了，那已经在耶稣里睡了的人，神也必将他们与耶稣一同带来”（帖前 4:14）。<br>
-Paul does not say believers must not grieve. Jesus himself “wept” at Lazarus's tomb (John 11:35). Paul says that believers' grief differs from that of those without hope, because “if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus” (1 Thessalonians 4:14).
-
-## 主必亲自降临 | The Lord himself will come
-
-“因为主必亲自从天降临，有呼叫的声音和天使长的声音，又有神的号吹响；那在基督里死了的人必先复活。以后我们这活着还存留的人必和他们一同被提到云里，在空中与主相遇。这样，我们就要和主永远同在”（帖前 4:16-17）。<br>
-“For the Lord himself will descend from heaven with a shout, with the voice of the archangel and with God’s trumpet. The dead in Christ will rise first, then we who are alive, who are left, will be caught up together with them in the clouds, to meet the Lord in the air. So we will be with the Lord forever” (1 Thessalonians 4:16-17).
-
-关于主再来的时间和次序，基督徒有不同的理解，“基督再来和“千禧年”：几种末世观”一课介绍了几种看法。这段经文的重点很清楚：死了的信徒并没有被落下；最后，所有属主的人都要“和主永远同在”。<br>
-Christians understand the timing and sequence of the Lord's return in different ways; the lesson on the return of Christ and the millennium introduces several views. The point of this passage is clear: believers who have died are not left behind, and in the end all who belong to the Lord will “be with the Lord forever.”
-
-## 用这些话彼此劝慰 | Comfort one another
-
-保罗写这段话，是为了安慰人：“所以，你们当用这些话彼此劝慰”（帖前 4:18）。接着他说，主的日子来到“好像夜间的贼一样”（帖前 5:2），所以信徒要警醒。<br>
-Paul wrote these words to comfort: “Therefore comfort one another with these words” (1 Thessalonians 4:18). He goes on to say that the day of the Lord comes “like a thief in the night” (1 Thessalonians 5:2), so believers should stay alert.
-
-如果你正在为失去亲人而哀伤，不必压抑自己的眼泪。可以把哀伤带到神面前，也让身边的人陪伴你。如果哀伤长期压得你无法正常生活，或者有伤害自己的念头，请尽快寻求医生、心理辅导或危机热线的帮助。<br>
-If you are grieving the loss of someone you love, you need not hold back your tears. Bring your grief to God, and let people around you keep you company. If grief weighs on you so long that you cannot carry on daily life, or if you have thoughts of harming yourself, please seek help from a doctor, a counsellor, or a crisis line as soon as you can.
-
-“失去亲人的时候”一课讲怎样走过哀伤，“身体的复活：读哥林多前书 15 章”一课讲复活的盼望，“逐卷导读：帖撒罗尼迦前后书”一课介绍这两封信。<br>
-The lesson on grief discusses how to walk through loss, the lesson on the resurrection of the body discusses the hope of resurrection, and the book guide to the Thessalonian letters introduces both letters.
+教会里有信徒去世了，活着的人为他们担心：主来的时候，这些人会不会错过？保罗不愿意他们不知道，恐怕他们忧伤，像那些没有指望的人一样（13 节）。他没有说不可以忧伤，他说的是忧伤里有指望。指望的根据是一件事实：我们若信耶稣死而复活了，那已经在耶稣里睡了的人，神也必将他们与耶稣一同带来（14 节）。他照主的话告诉他们次序：活着存留到主降临的人，断不能在那已经睡了的人之先（15 节）。主必亲自从天降临，有呼叫的声音和天使长的声音，又有神的号吹响，那在基督里死了的人必先复活（16 节）。以后活着还存留的人必和他们一同被提到云里，在空中与主相遇（17 节）。这一节引出的问题，本课的“难点”有说明。这段话的落脚点在最后半句：这样，我们就要和主永远同在。保罗讲这些，是为了安慰人：你们当用这些话彼此劝慰（18 节）。<br>
+Some believers in the church have died, and the living are anxious for them: will they miss out when the Lord comes? Paul does not want them to be ignorant, so that they do not grieve like the rest who have no hope (verse 13). He does not forbid grief; he says there is hope within it. The hope rests on a fact: if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus (verse 14). By the word of the Lord he tells them the order: we who are alive, who are left until the coming of the Lord, will in no way precede those who have fallen asleep (verse 15). The Lord himself will descend from heaven with a shout, with the voice of the archangel and with God's trumpet, and the dead in Christ will rise first (verse 16). Then those who are alive and are left will be caught up together with them in the clouds to meet the Lord in the air (verse 17). The hard spot in this lesson explains the questions this verse raises. The passage comes to rest in its final clause: so we will be with the Lord forever. Paul says all this in order to comfort: therefore comfort one another with these words (verse 18).

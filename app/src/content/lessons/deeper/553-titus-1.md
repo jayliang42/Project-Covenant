@@ -3,8 +3,8 @@ title:
   zh: "读提多书 1 章：在各城设立长老"
   en: "Reading Titus 1: appoint elders in every city"
 summary:
-  zh: "保罗把提多留在克里特，要他在各城设立长老。这一章讲带领的人应当是什么样的人，又讲怎样对待扰乱教会的教导。"
-  en: "Paul left Titus in Crete to appoint elders in every city. The chapter describes what kind of person a leader should be and how to deal with teaching that unsettles the church."
+  zh: "保罗留提多在克里特，在各城设立长老。长老必须无可指责，坚守真实的道理。有人口称认识神，行事却和他相背，提多要责备他们。"
+  en: "Paul left Titus in Crete to set in order what remained and to appoint elders in every city. An elder must be blameless and hold to the faithful word. Some profess to know God and deny him by their works, and Titus is to reprove them."
 unit: read-pastoral
 order: 10.5
 minutes: 7
@@ -36,72 +36,48 @@ study:
 hard:
   q: { zh: "第 12 节引用“克里特人常说谎话”，保罗还说“这个见证是真的”。这是在贬低一个民族吗？", en: "Verse 12 quotes “Cretans are always liars,” and Paul adds, “This testimony is true.” Is this a slur on a people?" }
   a: { zh: "这句话出自克里特人自己的一位诗人，传统上认为是埃庇米尼得斯。保罗引用的是当地人对自己社会风气的评语，针对的是第 10–11 节那些为钱财教导人、败坏人全家的人。许多解经者提醒，这句话不能读成对每一个克里特人的判断：保罗写信的对象正是克里特的教会，他期望从克里特人中间设立无可指责的长老。今天引用这节经文时也要小心，不可拿它来给任何民族贴标签。", en: "The line comes from a Cretan poet, traditionally identified as Epimenides. Paul cites a local verdict on the island's social habits, and aims it at the people of verses 10–11 who teach for money and upset whole households. Many interpreters caution against reading it as a judgment on every Cretan: Paul is writing to the churches of Crete and expects blameless elders to be found among Cretans. The verse calls for care today as well; it gives no warrant for labelling any people." }
-reflect:
-  - { zh: "“神的管家”这个说法，让你怎样看带领教会的人？", en: "How does the phrase “God’s steward” shape the way you see those who lead a church?" }
-  - { zh: "第 16 节说有人“说是认识神，行事却和他相背”。你自己说的和做的，在哪里最容易分开？", en: "Verse 16 speaks of people who profess to know God and deny him by their deeds. Where do your own words and deeds most easily part?" }
 check:
-  - q: { zh: "保罗把提多留在克里特，要他做什么？", en: "Why did Paul leave Titus in Crete?" }
+  - q: { zh: "保罗留提多在克里特做什么（5 节）？", en: "What did Paul leave Titus in Crete to do (verse 5)?" }
     options:
-      - { zh: "把没有办完的事办整齐，在各城设立长老", en: "To set in order what was lacking and appoint elders in every city" }
-      - { zh: "为耶路撒冷的教会收集捐款", en: "To collect funds for the church in Jerusalem" }
-      - { zh: "写下保罗的行程", en: "To write an account of Paul's travels" }
+      - { zh: "办完未了的事，在各城设立长老", en: "Finish what remained and appoint elders in every city" }
+      - { zh: "为耶路撒冷的圣徒收齐捐项", en: "Collect the gift for the saints in Jerusalem" }
+      - { zh: "预备船只，好同保罗往罗马去", en: "Prepare ships to sail with Paul to Rome" }
     answer: 0
-    explain: { zh: "见提多书 1:5。", en: "See Titus 1:5." }
-  - q: { zh: "按第 9 节，长老为什么要坚守真实的道理？", en: "According to verse 9, why must an elder hold to the faithful word?" }
+    explain: { zh: "保罗留他在克里特，是要他将那没有办完的事都办整齐了，又在各城设立长老。", en: "Paul left him in Crete to set in order the things that were lacking and to appoint elders in every city." }
+  - q: { zh: "长老坚守真实的道理，就能做哪两件事（9 节）？", en: "Holding to the faithful word, what two things can an elder do (verse 9)?" }
     options:
-      - { zh: "为了能用纯正的教训劝人，也能回答反对的人", en: "To be able to exhort in sound doctrine and to answer those who contradict" }
-      - { zh: "为了在辩论中显出学问", en: "To display learning in debate" }
-      - { zh: "为了得到更高的地位", en: "To gain a higher position" }
+      - { zh: "用纯正的教训劝化人，驳倒争辩的人", en: "Exhort in sound doctrine and refute those who contradict" }
+      - { zh: "叫众人都得钱财，又得着好名声", en: "Bring everyone wealth and good repute" }
+      - { zh: "讲解无穷的家谱和荒渺的言语", en: "Expound endless genealogies and fables" }
     answer: 0
-    explain: { zh: "教导有两面：劝勉和驳正。见提多书 1:9。", en: "Teaching has two sides: encouraging and correcting. See Titus 1:9." }
-  - q: { zh: "第 11 节说那些人教导不该教导的，是因为什么？", en: "According to verse 11, why do those people teach what they should not?" }
+    explain: { zh: "坚守所教真实的道理，就能将纯正的教训劝化人，又能把争辩的人驳倒了。", en: "Holding to the faithful word, he is able to exhort in sound doctrine and to convict those who contradict." }
+  - q: { zh: "提多严严责备那些人，目的是什么（13 节）？", en: "What is the aim of Titus's sharp reproof (verse 13)?" }
     options:
-      - { zh: "贪不义之财", en: "For dishonest gain" }
-      - { zh: "不识字", en: "They could not read" }
-      - { zh: "受了保罗的差派", en: "Paul had sent them" }
+      - { zh: "使他们在真道上纯全无疵", en: "That they may be sound in the faith" }
+      - { zh: "把他们永远赶出克里特岛", en: "To drive them from Crete for good" }
+      - { zh: "叫提多在众人面前有名声", en: "To give Titus a name before all" }
     answer: 0
-    explain: { zh: "见提多书 1:11。", en: "See Titus 1:11." }
+    explain: { zh: "要严严地责备他们，使他们在真道上纯全无疵。责备是为了医治。", en: "Reprove them sharply, that they may be sound in the faith. Reproof is meant to heal." }
+  - q: { zh: "保罗怎样形容那些人（16 节）？", en: "How does Paul describe those people (verse 16)?" }
+    options:
+      - { zh: "说是认识神，行事却和他相背", en: "They profess to know God and deny him by deeds" }
+      - { zh: "不认识神，行事却合神的心意", en: "They do not know God and yet please him" }
+      - { zh: "认识神，在各样善事上都热心", en: "They know God and are zealous for good" }
+    answer: 0
+    explain: { zh: "他们说是认识神，行事却和他相背，在各样善事上是可废弃的。", en: "They profess that they know God, and by their deeds they deny him, being unfit for any good work." }
 ---
 
-## 无谎言的神 | God, who cannot lie
+## 问安（1–4 节） | Greeting (verses 1–4)
 
-保罗的问安比平常长。他说自己作使徒，是“盼望那无谎言的神在万古之先所应许的永生”（多 1:2）。这句话放在信的开头，后面他要讲到说谎话的人和纯正的教训。教会所传的道，根基在一位不说谎的神。<br>
-Paul's greeting is longer than usual. He is an apostle “in hope of eternal life, which God, who can’t lie, promised before time began” (Titus 1:2). The phrase stands at the head of a letter that will speak of liars and of sound teaching. The message the church carries rests on a God who does not lie.
+这段问安比别的信长。保罗说自己作使徒，是为着神选民的信心和敬虔真理的知识（1 节）。“敬虔”和“真理”连在一起，这是全信的主题：真的道理带出敬虔的生活。这一切建立在永生的盼望上，是那无谎言的神在万古之先所应许的（2 节）。“无谎言的神”这个说法，和下面第 12 节引的那句话遥遥相对。提多是保罗照着共信之道的“真儿子”（4 节）。<br>
+This greeting is longer than in other letters. Paul says his apostleship serves the faith of God's chosen ones and the knowledge of the truth which is according to godliness (verse 1). “Truth” and “godliness” are joined, and this is the theme of the whole letter: true teaching issues in godly living. All of it rests on the hope of eternal life, which God, who cannot lie, promised before time began (verse 2). The phrase “God, who cannot lie” stands over against the saying quoted in verse 12 below. Titus is Paul's “true child” according to a common faith (verse 4).
 
-他称提多为“照着我们共信之道作我真儿子的”（多 1:4）。提多是外邦人，保罗是犹太人，两人共有一个信仰。<br>
-He calls Titus “my true child according to a common faith” (Titus 1:4). Titus was a Gentile and Paul a Jew, and they shared one faith.
+## 在各城设立长老（5–9 节） | Elders in every city (verses 5–9)
 
-## 在各城设立长老 | Elders in every city
+保罗留提多在克里特有两件事：把没有办完的事办整齐，在各城设立长老（5 节）。教会建立起来以后需要有人带领。条件和提摩太前书 3 章相近，“无可指责”说了两次（6、7 节）。先看他的家：只作一个妇人的丈夫，儿女也是信主的，没有人告他们放荡不服约束（6 节）。这里“长老”和“监督”交替使用，说的是同一等人。监督是神的管家，管的是别人的家业。然后是五样“不”：不任性，不暴躁，不因酒滋事，不打人，不贪无义之财（7 节）。再是六样正面的：乐意接待远人，好善，庄重，公平，圣洁，自持（8 节）。最后一条关乎道理：坚守所教真实的道理，这样才能做两件事，用纯正的教训劝化人，又把争辩的人驳倒（9 节）。带领的人要能建立，也要能防守。<br>
+Paul left Titus in Crete for two things: to set in order what was lacking, and to appoint elders in every city (verse 5). Once churches are founded they need people to lead them. The requirements are close to those in 1 Timothy 3, and “blameless” is said twice (verses 6, 7). His household comes first: the husband of one wife, having children who believe, who are not accused of loose or unruly behavior (verse 6). “Elder” and “overseer” are used interchangeably here for the same people. The overseer is God's steward, managing what belongs to another. Then come five negatives: not self-pleasing, not easily angered, not given to wine, not violent, not greedy for dishonest gain (verse 7). Then six positives: given to hospitality, a lover of good, sober minded, fair, holy, self-controlled (verse 8). The last requirement concerns doctrine: holding to the faithful word as taught, so that he can do two things, exhort in sound doctrine and convict those who contradict (verse 9). A leader must be able to build up and to defend.
 
-“我从前留你在克里特，是要你将那没有办完的事都办整齐了，又照我所吩咐你的，在各城设立长老”（多 1:5）。福音传到一个地方以后，还有“没有办完的事”。教会需要有人牧养。“长老”是复数，“各城”都要有：带领是几个人一同承担的事。<br>
-“I left you in Crete for this reason, that you would set in order the things that were lacking and appoint elders in every city, as I directed you” (Titus 1:5). After the Good News reaches a place, things are still “lacking.” A church needs people to shepherd it. “Elders” is plural and every city is to have them: leading is shared among several.
+## 要堵住的口（10–16 节） | Mouths to be stopped (verses 10–16)
 
-第 5 节说“长老”，第 7 节说“监督”，中间用“既是”连着。许多解经者据此认为，在这封信里两个词指同一种职分。后来教会的治理方式有不同的发展，各传统对这两个词的理解也有分别。<br>
-Verse 5 says “elders” and verse 7 says “overseer,” joined by “For.” Many interpreters conclude that in this letter the two words name one office. Church government later developed in different ways, and the traditions understand the two words differently.
-
-## 什么样的人 | What kind of person
-
-先看家里：“无可指责的人，只作一个妇人的丈夫，儿女也是信主的”（多 1:6）。再看性情：“不任性，不暴躁，不因酒滋事，不打人，不贪无义之财”（多 1:7）。再看正面的：“乐意接待远人，好善，庄重，公平，圣洁自持”（多 1:8）。<br>
-First the home: “blameless, the husband of one wife, having children who believe” (Titus 1:6). Then temperament: “not self-pleasing, not easily angered, not given to wine, not violent, not greedy for dishonest gain” (Titus 1:7). Then the positive side: “given to hospitality, a lover of good, sober minded, fair, holy, self-controlled” (Titus 1:8).
-
-“只作一个妇人的丈夫”怎样理解，教会里有几种看法：有人认为指不可多妻，有人认为指对婚姻忠贞，也有人认为涉及再婚的问题。各种读法都同意，这句话要求的是婚姻上的忠实。<br>
-The phrase “the husband of one wife” has been read in several ways: as excluding polygamy, as requiring marital faithfulness, or as touching on remarriage. All the readings agree that it asks for faithfulness in marriage.
-
-单子的最后才讲到教导：“坚守所教真实的道理，就能将纯正的教训劝化人，又能把争辩的人驳倒了”（多 1:9）。在这张单子里，一个人的生活排在他的口才前面。<br>
-Only at the end does the list come to teaching: “holding to the faithful word which is according to the teaching, that he may be able to exhort in the sound doctrine, and to convict those who contradict him” (Titus 1:9). On this list a person's life comes before a person's eloquence.
-
-## 扰乱教会的人 | Those who unsettle the church
-
-为什么这样看重长老？“因为有许多人不服约束，说虚空话欺哄人”（多 1:10）。“他们因贪不义之财，将不该教导的教导人，败坏人的全家”（多 1:11）。保罗指出两个记号：教导的内容出了问题，教导的动机是钱财。<br>
-Why does Paul care so much about elders? “For there are also many unruly men, vain talkers and deceivers” (Titus 1:10), “men who overthrow whole houses, teaching things which they ought not, for dishonest gain’s sake” (Titus 1:11). Paul points to two marks: the content of the teaching has gone wrong, and its motive is money.
-
-提多要“严严地责备他们”，目的是“使他们在真道上纯全无疵”（多 1:13）。责备是为了挽回。<br>
-Titus is to “reprove them sharply,” and the aim is “that they may be sound in the faith” (Titus 1:13). The rebuke is meant to restore.
-
-## 说的和做的 | Words and deeds
-
-“在洁净的人，凡物都洁净；在污秽不信的人，什么都不洁净，连心地和天良也都污秽了”（多 1:15）。那些人看重外面的规条，保罗说问题出在里面。这句话讲的是食物和礼仪上的洁净，不能拿来说任何行为都无所谓。<br>
-“To the pure, all things are pure; but to those who are defiled and unbelieving, nothing is pure; but both their mind and their conscience are defiled” (Titus 1:15). Those people stressed outward rules; Paul says the trouble is within. The saying concerns purity in food and ritual, and cannot be used to say that any conduct is acceptable.
-
-全章用一句话结束：“他们说是认识神，行事却和他相背”（多 1:16）。前面长老的单子和这一句正好相对：一边是生活和所信的相合，一边是生活和所说的相背。下一课“读提多书 2–3 章：神救众人的恩典显明出来”接着读这封信。<br>
-The chapter ends with one line: “They profess that they know God, but by their deeds they deny him” (Titus 1:16). It stands opposite the list for elders: on one side a life that agrees with what is believed, on the other a life that contradicts what is said. The next lesson reads on through Titus 2–3.
+长老需要能驳倒人，是因为克里特有许多人不服约束，说虚空话欺哄人，奉割礼的尤其这样（10 节）。他们为贪不义之财，把不该教导的教导人，败坏人的全家（11 节）。保罗引了克里特本地人的一句话，说克里特人常说谎话。这句引语怎样理解，本课的“难点”有说明。提多要严严地责备他们，目的是使他们在真道上纯全无疵（13 节）。责备是为了医治。这些人的教训里有犹太人荒渺的言语和人的诫命（14 节），看来涉及什么洁净、什么不洁净。保罗回答说：在洁净的人，凡物都洁净；在污秽不信的人，什么都不洁净，连心地和天良也都污秽了（15 节）。洁净与否在于人的心。耶稣在马可福音 7 章说过，从外面进去的不能污秽人，从里面出来的才污秽人。最后一节是对这些人的判语：他们说是认识神，行事却和他相背（16 节）。口里的认识和行事不一致，正与第 1 节“敬虔真理”相反。<br>
+Elders need to be able to refute because in Crete there are many unruly people, empty talkers and deceivers, especially those of the circumcision (verse 10). For the sake of dishonest gain they teach what they ought not and overthrow whole households (verse 11). Paul quotes a saying from a Cretan about Cretans always being liars. The hard spot in this lesson explains how this quotation is understood. Titus is to reprove them sharply, and the aim is that they may be sound in the faith (verse 13). Reproof is meant to heal. Their teaching includes Jewish fables and commandments of men (verse 14), which seem to concern what is clean and unclean. Paul answers: to the pure all things are pure; to those who are defiled and unbelieving nothing is pure, and both their mind and their conscience are defiled (verse 15). Purity depends on the heart. Jesus said in Mark 7 that what goes into a person from outside cannot defile him, and what comes out from within does. The last verse is the verdict on these people: they profess that they know God, and by their deeds they deny him (verse 16). A professed knowledge that does not match conduct is the reverse of the “truth which is according to godliness” in verse 1.

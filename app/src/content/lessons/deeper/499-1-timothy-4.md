@@ -3,8 +3,8 @@ title:
   zh: "读提摩太前书 4 章：不可叫人小看你年轻"
   en: "Reading 1 Timothy 4: let no one despise your youth"
 summary:
-  zh: "保罗警告末后有人要离弃真道，禁止嫁娶，禁戒食物。他说神所造的物都是好的。接着他劝提摩太操练敬虔，“不可叫人小看你年轻”，要在言语、行为、爱心、信心、清洁上作信徒的榜样。"
-  en: "Paul warns that in later times some will depart from the faith, forbidding marriage and certain foods. He says everything God created is good. Then he urges Timothy to train himself in godliness: “Let no man despise your youth,” but be an example in speech, conduct, love, faith, and purity."
+  zh: "保罗说后来必有人离弃真道，禁止嫁娶，禁戒食物，而神所造的物都是好的。他劝提摩太在敬虔上操练自己，虽然年轻，要作信徒的榜样。"
+  en: "Paul says that in later times some will fall away from the faith, forbidding marriage and foods, though everything God created is good. He urges Timothy to exercise himself in godliness and, young as he is, to be an example to the believers."
 unit: read-pastoral
 order: 5
 minutes: 6
@@ -36,54 +36,48 @@ study:
 hard:
   q: { zh: "“神所造的物，样样都好”（4 节）是说基督徒可以随意吃喝享受吗？", en: "“Every creature of God is good” (verse 4): does it mean Christians may eat and enjoy anything without limit?" }
   a: { zh: "保罗在这里反对的是把禁欲当作属灵的标准，他肯定婚姻和食物是神的好礼物，要“存着感谢的心领受”（4 节），并且“借着神的道和人的祈求成为圣洁”（5 节）。这并不取消节制：他在同一封信里提醒监督“不因酒滋事”（3:3），在别处也说，为了弟兄的缘故可以不吃（罗 14:21）。感谢、节制和爱，三样一起。", en: "Paul opposes making abstinence the measure of spirituality; he affirms marriage and food as God's good gifts, to be received with thanksgiving (verse 4) and sanctified by the word of God and prayer (verse 5). That does not cancel self-control: in the same letter he says an overseer must not be given to wine (3:3), and elsewhere that one may abstain for a brother's sake (Romans 14:21). Thanksgiving, self-control, and love belong together." }
-reflect:
-  - { zh: "保罗说要“在敬虔上操练自己”。你现在有哪一个属灵的习惯，想要像锻炼身体一样持续操练？", en: "Paul says, “Exercise yourself toward godliness.” What spiritual habit would you like to practice as steadily as physical exercise?" }
-  - { zh: "在言语、行为、爱心、信心、清洁这几方面，你最想在哪一方面成为别人的榜样？", en: "Of word, conduct, love, faith, and purity, in which area would you most like to be an example to others?" }
 check:
-  - q: { zh: "保罗说末后有人要禁止什么？", en: "What does Paul say some will forbid in later times?" }
+  - q: { zh: "保罗提到那些离弃真道的人禁止什么（3 节）？", en: "What do those who fall away forbid (verse 3)?" }
     options:
       - { zh: "嫁娶和某些食物", en: "Marriage and certain foods" }
-      - { zh: "祷告", en: "Prayer" }
-      - { zh: "读经", en: "Reading Scripture" }
+      - { zh: "祷告和宣读圣经", en: "Prayer and Scripture reading" }
+      - { zh: "操练身体和劳苦", en: "Bodily exercise and labor" }
     answer: 0
-    explain: { zh: "见提摩太前书 4:3。", en: "See 1 Timothy 4:3." }
-  - q: { zh: "保罗说敬虔有什么益处？", en: "What does Paul say godliness is profitable for?" }
+    explain: { zh: "他们禁止嫁娶，又禁戒食物。保罗说这些是神所造的，是叫信的人感谢着领受的。", en: "They forbid marriage and command abstinence from foods. Paul says God created these to be received with thanksgiving by believers." }
+  - q: { zh: "保罗怎样回答禁戒食物的教训（4 节）？", en: "How does Paul answer the teaching about abstaining from foods (verse 4)?" }
     options:
-      - { zh: "凡事都有益处，有今生和来生的应许", en: "All things, with promise for this life and the life to come" }
-      - { zh: "只对今生有益", en: "Only this life" }
-      - { zh: "没有益处", en: "Nothing" }
+      - { zh: "神所造的都是好的，要感谢着领受", en: "All God made is good, to be received with thanks" }
+      - { zh: "食物确实叫人污秽，越少吃越好", en: "Food does defile, and the less eaten the better" }
+      - { zh: "只有年长的信徒才可以随意吃喝", en: "Only older believers may eat freely" }
     answer: 0
-    explain: { zh: "见提摩太前书 4:8。", en: "See 1 Timothy 4:8." }
-  - q: { zh: "保罗叫提摩太在他来到以前以什么为念？", en: "Until Paul comes, what should Timothy give attention to?" }
+    explain: { zh: "凡神所造的物都是好的，若感谢着领受，就没有一样可弃的，都因神的道和人的祈求成为圣洁了。", en: "Every creature of God is good, and nothing is to be rejected if received with thanksgiving, for it is sanctified through the word of God and prayer." }
+  - q: { zh: "敬虔比操练身体多出什么益处（8 节）？", en: "What value does godliness have beyond bodily exercise (verse 8)?" }
     options:
-      - { zh: "宣读、劝勉、教导", en: "Reading, exhortation, and teaching" }
-      - { zh: "经商", en: "Business" }
-      - { zh: "旅行", en: "Travel" }
+      - { zh: "有今生和来生的应许", en: "A promise for this life and the next" }
+      - { zh: "叫人今生不再患病", en: "Freedom from illness in this life" }
+      - { zh: "叫人今生富足有余", en: "Wealth and plenty in this life" }
     answer: 0
-    explain: { zh: "见提摩太前书 4:13。", en: "See 1 Timothy 4:13." }
+    explain: { zh: "操练身体，益处还少，惟独敬虔，凡事都有益处，因有今生和来生的应许。", en: "Bodily exercise has some value, and godliness has value in all things, having the promise of the life which is now and of that which is to come." }
+  - q: { zh: "提摩太年轻，保罗叫他怎样得人敬重（12 节）？", en: "Timothy is young. How does Paul tell him to win respect (verse 12)?" }
+    options:
+      - { zh: "在言语、行为、爱心上作榜样", en: "By being an example in word, life and love" }
+      - { zh: "严严地责备一切小看他的人", en: "By sharply rebuking all who despise him" }
+      - { zh: "等到年纪大了再出来教导人", en: "By waiting until he is older to teach" }
+    answer: 0
+    explain: { zh: "不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样。", en: "Let no one despise your youth, and be an example to those who believe, in word, in your way of life, in love, in faith and in purity." }
 ---
 
-## 凡神所造的物都是好的 | Everything God created is good
+## 离弃真道的人（1–5 节） | Those who fall away (verses 1–5)
 
-保罗警告，“在后来的时候，必有人离弃真道”；这些人“禁止嫁娶，又禁戒食物”（提前 4:1-3）。可是保罗说：“凡神所造的物都是好的，若感谢着领受，就没有一样可弃的，都因神的道和人的祈求成为圣洁了。”（提前 4:4-5）。神所造的世界是好的，婚姻和食物都可以感谢着领受。<br>
-Paul warns that “in later times some will fall away from the faith”; such people forbid marriage and command people “to abstain from foods” (1 Timothy 4:1-3). But Paul says, “For every creature of God is good, and nothing is to be rejected, if it is received with thanksgiving. For it is sanctified through the word of God and prayer” (1 Timothy 4:4-5). The world God made is good; marriage and food can both be received with thanks.
+上一章末了称颂了敬虔的奥秘，这一章开头就说有人要离弃它。圣灵明说，在后来的时候必有人离弃真道，听从引诱人的邪灵和鬼魔的道理（1 节）。保罗指出这些教训的来路在邪灵，传的人是说谎的，良心如同被热铁烙惯了（2 节）。教训的内容听起来却很敬虔：禁止嫁娶，又禁戒食物（3 节）。它叫人以为，离开神所造的东西越远就越圣洁。保罗的回答从创造讲起。食物是神所造的，是叫那信而明白真道的人感谢着领受的。凡神所造的物都是好的，若感谢着领受，就没有一样可弃的（4 节）。这回到创世记 1 章，神看着一切所造的都甚好。圣洁在于领受的方式：这些东西因神的道和人的祈求成为圣洁（5 节）。这句话和节制的关系，本课的“难点”有说明。<br>
+The last chapter ended by praising the mystery of godliness, and this one opens by saying that some will abandon it. The Spirit says expressly that in later times some will fall away from the faith, paying attention to seducing spirits and doctrines of demons (verse 1). Paul traces these teachings to such spirits, and those who pass them on speak lies and have consciences branded as with a hot iron (verse 2). Yet the content sounds devout: forbidding marriage and commanding abstinence from foods (verse 3). It leads people to think that the farther one stays from what God made, the holier one is. Paul's answer starts from creation. Foods are things God created to be received with thanksgiving by those who believe and know the truth. Every creature of God is good, and nothing is to be rejected if it is received with thanksgiving (verse 4). This goes back to Genesis 1, where God saw all that he had made and it was very good. Holiness lies in the manner of receiving: these things are sanctified through the word of God and prayer (verse 5). The hard spot in this lesson explains how this sentence relates to self-control.
 
-## 在敬虔上操练自己 | Train yourself in godliness
+## 在敬虔上操练自己（6–10 节） | Exercise yourself in godliness (verses 6–10)
 
-保罗劝提摩太“在敬虔上操练自己”（提前 4:7），又说：“操练身体，益处还少；惟独敬虔，凡事都有益处，因有今生和来生的应许。”（提前 4:8）。保罗并不是说身体不重要；他说操练身体有益处，只是敬虔的益处更长远。属灵的成长也像锻炼一样，需要持续的操练。<br>
-“Exercise yourself toward godliness. For bodily exercise has some value, but godliness has value in all things, having the promise of the life which is now, and of that which is to come” (1 Timothy 4:7-8). Paul does not dismiss the body; he says bodily exercise has value, while godliness has value that reaches further. Spiritual growth, like physical training, takes steady practice.
+提摩太若把这些事提醒弟兄们，便是基督耶稣的好执事（6 节）。他自己也要在真道的话语上得滋养。保罗给了一反一正两条吩咐：弃绝世俗的言语和荒渺的话，在敬虔上操练自己（7 节）。“操练”是运动场上的词，要反复去做，要花力气。保罗接着拿两种操练作比较：操练身体，益处还少，惟独敬虔，凡事都有益处，因有今生和来生的应许（8 节）。他承认操练身体有益处，只是这益处止于今生，敬虔的益处贯通今生和来生。这是又一句“可信的话”（9 节）。他和同工劳苦努力，正是为此，因为他们的指望在乎永生的神，他是万人的救主，尤其是信徒的救主（10 节）。这和 2 章的话相连：神愿意万人得救，而得着这救恩的是相信的人。<br>
+If Timothy reminds the brothers of these things, he will be a good servant of Christ Jesus (verse 6). He himself is to be nourished in the words of the faith. Paul gives one negative and one positive instruction: refuse profane fables, and exercise yourself toward godliness (verse 7). “Exercise” is a word from the training ground; it means repeated effort. Paul then compares two kinds of exercise: bodily exercise has some value, and godliness has value in all things, having the promise of the life which is now and of that which is to come (verse 8). He grants that bodily exercise has value, though the value ends with this life, while the value of godliness runs through this life and the next. This is another “faithful saying” (verse 9). He and his fellow workers labor and strive to this end, because they have set their trust in the living God, who is the Savior of all people, especially of those who believe (verse 10). This connects with chapter 2: God desires all people to be saved, and those who receive this salvation are those who believe.
 
-## 万人的救主 | The Savior of all
+## 作信徒的榜样（11–16 节） | An example to the believers (verses 11–16)
 
-保罗说：“我们劳苦努力，正是为此，因我们的指望在乎永生的神”（提前 4:10）。他称神是万人的救主，尤其是信徒的救主（提前 4:10）。对这句话怎样理解，解经者有不同的看法，可是都同意：神的心意是怜悯世人，信靠他的人得着他的救恩。<br>
-“For to this end we both labor and suffer reproach, because we have set our trust in the living God, who is the Savior of all men, especially of those who believe” (1 Timothy 4:10). Interpreters understand this verse in different ways, yet agree that God's heart is merciful toward all people, and those who trust him receive his salvation.
-
-## 不可叫人小看你年轻 | Let no one despise your youth
-
-“不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样。”（提前 4:12）。提摩太年轻，可能有人因此轻看他。保罗没有叫他去争取别人的尊重，他叫提摩太用生活作榜样。<br>
-“Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity” (1 Timothy 4:12). Timothy was young, and some may have looked down on him for it. Paul does not tell him to demand respect; he tells him to set an example with his life.
-
-## 使众人看出你的长进 | Let your progress be seen
-
-“你要以宣读、劝勉、教导为念”（提前 4:13）。“你不要轻忽所得的恩赐”（提前 4:14）。“这些事你要殷勤去做，并要在此专心，使众人看出你的长进来。”（提前 4:15）。长进是一步一步的，别人看得出来，是因为持续地在做。<br>
-“Until I come, pay attention to reading, to exhortation, and to teaching” (1 Timothy 4:13). “Don’t neglect the gift that is in you” (1 Timothy 4:14). “Be diligent in these things. Give yourself wholly to them, that your progress may be revealed to all” (1 Timothy 4:15). Progress comes step by step, and others see it because it continues.
+这些事提摩太要吩咐人，也要教导人（11 节）。他年轻，在教会里要教导比他年长的人。保罗没有叫他用权柄压人，是叫他作榜样：不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样（12 节）。年轻人得人敬重的路是生活。在保罗来到以前，提摩太要以宣读、劝勉、教导为念（13 节）。这三样都围着圣经，先读出来，再劝勉，再教导。他不要轻忽所得的恩赐，那是在众长老按手的时候赐给他的（14 节）。恩赐是神给的，也要人去用。第 15 节的吩咐是殷勤、专心，使众人看出他的长进来。保罗没有要求提摩太已经完全，只要求别人看得出他在往前走。最后一句把人和教训放在一起：要谨慎自己和自己的教训，在这些事上恒心，这样行，又能救自己，又能救听他的人（16 节）。传道的人教训纯正，生活也要相称，两样少了哪一样都会伤到听的人。<br>
+Timothy is to command and teach these things (verse 11). He is young and must teach people older than himself in the church. Paul does not tell him to press his authority; he tells him to be an example: let no one despise your youth, and be an example to those who believe, in word, in your way of life, in love, in faith and in purity (verse 12). The way a young person earns respect is by how he lives. Until Paul comes, Timothy is to pay attention to reading, to exhortation and to teaching (verse 13). All three center on Scripture: first it is read aloud, then comes exhortation, then teaching. He is not to neglect the gift that is in him, which was given with the laying on of the hands of the elders (verse 14). A gift is given by God and must also be put to use. The charge in verse 15 is to be diligent and give himself wholly to these things, so that his progress may be seen by all. Paul does not require that Timothy already be perfect; he requires that others can see him moving forward. The last sentence puts the person and the teaching together: pay attention to yourself and to your teaching and continue in these things, for in doing this you will save both yourself and those who hear you (verse 16). A preacher's teaching must be sound and his life must match it, and if either is lacking the hearers are harmed.

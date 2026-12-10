@@ -3,8 +3,8 @@ title:
   zh: "读提摩太前书 3 章：监督、执事和敬虔的奥秘"
   en: "Reading 1 Timothy 3: overseers, servants, and the mystery of godliness"
 summary:
-  zh: "保罗讲监督和执事应当是什么样的人，又说明写这些话的目的：叫人知道在神的家中当怎样行。全章用一首关于基督的短诗结束。"
-  en: "Paul describes the kind of people overseers and servants should be, and states why he writes: so that people know how to behave in God's house. The chapter ends with a short poem about Christ."
+  zh: "保罗列出监督和执事该有的品格：无可指摘，管好自己的家，在教外有好名声。他要人知道在神的家中当怎样行，末了称颂敬虔的奥秘。"
+  en: "Paul lists the character required of overseers and of servants of the church: blameless, managing their own households well, and of good repute outside. He writes so that people may know how to behave in the house of God. He ends by praising the mystery of godliness."
 unit: read-pastoral
 order: 4.6
 minutes: 7
@@ -36,66 +36,48 @@ study:
 hard:
   q: { zh: "第 11 节的“女执事”，原文只是“女人”。这里说的是谁？", en: "Verse 11 reads “women” in the Greek. Who is meant?" }
   a: { zh: "和合本译作“女执事”，并在括号里注明原文是“女人”；有的英文译本译作“他们的妻子”。支持“女执事”的人指出，这一节夹在讲执事的段落中间，用“也是如此”引出，格式和第 8 节相同，而且原文没有“他们的”这个词；罗马书 16:1 也称非比为教会的执事。支持“执事的妻子”的人指出，下一节又回到执事“只作一个妇人的丈夫”。各教会在这一点上的做法不同。两种读法都同意，保罗对这些妇女的品格有同样高的要求。", en: "Some translations render it “their wives,” others “women” or “deaconesses”; the Chinese Union Version has “女执事” with a note that the Greek says “women.” Those who read “women servants” observe that the verse sits inside the section on servants, is introduced with “in the same way” like verse 8, and has no word for “their” in the Greek; Romans 16:1 also calls Phoebe a servant of the church. Those who read “wives” observe that the next verse returns to servants as “husbands of one wife.” Churches differ in practice here. Both readings agree that Paul sets the same high standard of character for these women." }
-reflect:
-  - { zh: "这两张单子里，哪一条让你想到一位你敬重的带领者？", en: "Which item in these lists brings to mind a leader you respect?" }
-  - { zh: "教会是“真理的柱石和根基”。这个说法给你所在的教会带来什么责任？", en: "The church is “the pillar and ground of the truth.” What responsibility does that lay on your own church?" }
 check:
-  - q: { zh: "为什么初入教的不可作监督？", en: "Why should a new convert not be an overseer?" }
+  - q: { zh: "监督的条件里，哪一样是关乎才干的（2 节）？", en: "Which of the overseer's requirements concerns ability (verse 2)?" }
     options:
-      - { zh: "恐怕他自高自大", en: "He may become puffed up" }
-      - { zh: "他还没有奉献够", en: "He has not yet given enough" }
-      - { zh: "他不认识保罗", en: "He does not know Paul" }
+      - { zh: "善于教导", en: "Being good at teaching" }
+      - { zh: "善于经营", en: "Being good at business" }
+      - { zh: "善于辩论", en: "Being good at debate" }
     answer: 0
-    explain: { zh: "见提摩太前书 3:6。", en: "See 1 Timothy 3:6." }
-  - q: { zh: "执事在服事以前要先经过什么？", en: "What must servants undergo before they serve?" }
+    explain: { zh: "这张单子上几乎全是品格和生活，讲才干的只有善于教导一样。头一条是必须无可指摘。", en: "Nearly everything on the list concerns character and life, and only being good at teaching concerns ability. The first item is being without reproach." }
+  - q: { zh: "保罗为什么要求监督管好自己的家（5 节）？", en: "Why does Paul require an overseer to manage his own household well (verse 5)?" }
+    options:
+      - { zh: "不会管理自己的家，就不能照管神的教会", en: "One who cannot manage his house cannot care for God's church" }
+      - { zh: "家里的事比教会的事更加要紧一些", en: "Household matters outweigh church matters" }
+      - { zh: "这样他的儿女将来可以接替他的职分", en: "So that his children may inherit his office" }
+    answer: 0
+    explain: { zh: "人若不知道管理自己的家，焉能照管神的教会呢？家是最近的试验场。", en: "If a man does not know how to rule his own house, how will he take care of God's assembly? The home is the nearest testing ground." }
+  - q: { zh: "执事在担任职分以前要怎样（10 节）？", en: "What must happen before servants of the church take office (verse 10)?" }
     options:
       - { zh: "先受试验，没有可责之处", en: "They are first tested and found blameless" }
-      - { zh: "先到耶路撒冷去", en: "A journey to Jerusalem" }
-      - { zh: "先交一笔钱", en: "A payment" }
+      - { zh: "先捐出一大笔钱财给教会", en: "They first give a large sum to the church" }
+      - { zh: "先在教外得着很高的地位", en: "They first gain high standing outside" }
     answer: 0
-    explain: { zh: "见提摩太前书 3:10。", en: "See 1 Timothy 3:10." }
-  - q: { zh: "保罗说写这些事的目的是什么？", en: "What does Paul give as his purpose in writing these things?" }
+    explain: { zh: "这等人也要先受试验，若没有可责之处，然后叫他们作执事。", en: "They are first to be tested, and then let them serve if they are blameless." }
+  - q: { zh: "保罗称教会为什么（15 节）？", en: "What does Paul call the church (verse 15)?" }
     options:
-      - { zh: "叫人知道在神的家中当怎样行", en: "That people may know how to behave in God's house" }
-      - { zh: "叫提摩太离开以弗所", en: "That Timothy would leave Ephesus" }
-      - { zh: "叫教会给他送供给", en: "That the church would send him support" }
+      - { zh: "神的家，真理的柱石和根基", en: "The house of God, the pillar and ground of the truth" }
+      - { zh: "教法师辩论律法的地方", en: "A place for teachers of the law to debate" }
+      - { zh: "监督和执事自己的产业", en: "The property of overseers and servants" }
     answer: 0
-    explain: { zh: "见提摩太前书 3:14-15。", en: "See 1 Timothy 3:14-15." }
+    explain: { zh: "教会是神的家，是永生神的教会，真理的柱石和根基。所以人要知道在其中当怎样行。", en: "The church is God's house, the assembly of the living God, the pillar and ground of the truth. So people need to know how to behave in it." }
 ---
 
-## 羡慕善工 | Desiring a good work
+## 作监督的（1–7 节） | Overseers (verses 1–7)
 
-“人若想要得监督的职分，就是羡慕善工”（提前 3:1）。保罗先肯定这个心愿，又说这是“工”，是要做的事。“监督”的意思是照看的人。<br>
-“Someone who seeks to be an overseer desires a good work” (1 Timothy 3:1). Paul first affirms the desire and calls it “work,” something to be done. “Overseer” means one who watches over.
+保罗用一句“可信的话”开头：人若想要得监督的职分，就是羡慕善工（1 节）。他称这职分为“工”，是要做事的。接着是一张单子。这张单子上几乎全是品格和生活，讲才干的只有一样，就是善于教导（2 节）。头一条是总纲：必须无可指摘。然后分几面讲。在婚姻上，只作一个妇人的丈夫。在自己身上，有节制，自守，端正。待人方面，乐意接待远人，不因酒滋事，不打人，要温和，不争竞。在钱财上，不贪财（2–3 节）。第 4 到 5 节讲他的家：要好好管理自己的家，使儿女凡事端庄顺服。保罗说明了理由：人若不知道管理自己的家，焉能照管神的教会呢？家是最近的试验场。第 6 节说初入教的不可作监督，恐怕他自高自大，落在魔鬼所受的刑罚里。第 7 节把眼光放到教会以外：监督也必须在教外有好名声，恐怕被人毁谤。这些条件大都是每个信徒该有的品格，对带领的人只是必须看得出来。<br>
+Paul opens with a “faithful saying”: if someone seeks to be an overseer, he desires a good work (verse 1). He calls the office a “work,” something to be done. A list follows. Nearly everything on it concerns character and way of life, and only one item concerns ability, namely being good at teaching (verse 2). The first item is the heading: he must be without reproach. Then several sides are covered. In marriage, the husband of one wife. In himself, temperate, sensible, orderly. Toward others, hospitable, not a drinker, not violent, gentle, not quarrelsome. As to money, not covetous (verses 2–3). Verses 4 and 5 concern his household: he must rule his own house well, having children in subjection with all reverence. Paul gives the reason: if a man does not know how to rule his own house, how will he take care of God's assembly? The home is the nearest testing ground. Verse 6 says he must not be a new convert, lest being puffed up he fall into the same condemnation as the devil. Verse 7 looks beyond the church: he must have good testimony from those who are outside, so that he does not fall into reproach. Most of these requirements are qualities every believer should have, and in a leader they must be visibly present.
 
-接下来的单子几乎都讲品格：“无可指责，只作一个妇人的丈夫，有节制，自守，端正，乐意接待远人，善于教导”（提前 3:2）；“不因酒滋事，不打人，只要温和，不争竞，不贪财”（提前 3:3）。这些大多是每个信徒都应当有的。带领的人要在这些事上可以给人看。<br>
-The list that follows is nearly all about character: “without reproach, the husband of one wife, temperate, sensible, modest, hospitable, good at teaching” (1 Timothy 3:2); “not a drinker, not violent, not greedy for money, but gentle, not quarrelsome, not covetous” (1 Timothy 3:3). Most of these belong to every believer. A leader is to be someone in whom they can be seen.
+## 作执事的（8–13 节） | Servants of the church (verses 8–13)
 
-## 家里和教外 | At home and outside
+“执事”这个词原是服事人的意思。对他们的要求和监督相近：必须端庄，不一口两舌，不好喝酒，不贪不义之财，要存清洁的良心，固守真道的奥秘（8–9 节）。这等人也要先受试验，若没有可责之处，然后叫他们作执事（10 节）。担任职分以前要有一段观察的时间。第 11 节说到“女执事”，有的译本作“妇人”，指的是女执事还是执事的妻子，本课的“难点”有说明。对她们的要求是端庄，不说谗言，有节制，凡事忠心。执事也要作一个妇人的丈夫，好好管理儿女和自己的家（12 节）。善作执事的，自己就得到美好的地步，并且在基督耶稣里的真道上大有胆量（13 节）。<br>
+The word for these servants means one who serves others. What is required of them is close to what is required of overseers: reverent, not double-tongued, not addicted to much wine, not greedy for money, holding the mystery of the faith in a pure conscience (verses 8–9). They too are first to be tested, and then let them serve if they are blameless (verse 10). A period of observation comes before office. Verse 11 speaks of “their wives” or “women,” and whether this means women who serve in this office or the wives of those who do is explained in the hard spot in this lesson. What is asked of them is to be reverent, not slanderers, temperate, faithful in all things. Servants too are to be husbands of one wife, ruling their children and their own houses well (verse 12). Those who have served well gain for themselves a good standing and great boldness in the faith which is in Christ Jesus (verse 13).
 
-“人若不知道管理自己的家，焉能照管神的教会呢？”（提前 3:5）。家是最难装样子的地方。保罗用“照管”这个词，路加福音里那个好撒马利亚人“照应”受伤的人，用的是同一个词（路 10:34）。<br>
-“How could someone who doesn’t know how to rule one’s own house take care of God’s assembly?” (1 Timothy 3:5). Home is the hardest place to keep up an appearance. The word for “take care of” is the word used of the good Samaritan caring for the wounded man (Luke 10:34).
+## 神的家，敬虔的奥秘（14–16 节） | The house of God and the mystery of godliness (verses 14–16)
 
-“初入教的不可作监督，恐怕他自高自大”（提前 3:6）。“监督也必须在教外有好名声”（提前 3:7）。教会选带领的人，也要听听外面的人怎样看他。<br>
-The overseer is to be “not a new convert, lest being puffed up he fall into the same condemnation as the devil” (1 Timothy 3:6). “Moreover he must have good testimony from those who are outside” (1 Timothy 3:7). In choosing leaders a church should also hear how outsiders see them.
-
-## 执事 | Servants
-
-“执事”的原文就是“服事的人”。他们“必须端庄，不一口两舌，不好喝酒，不贪不义之财；要存清洁的良心，固守真道的奥秘”（提前 3:8-9）。“这等人也要先受试验，若没有可责之处，然后叫他们作执事”（提前 3:10）。<br>
-The word for these people means simply “servants.” They “must be reverent, not double-tongued, not addicted to much wine, not greedy for money, holding the mystery of the faith in a pure conscience” (1 Timothy 3:8-9). “Let them also first be tested; then let them serve if they are blameless” (1 Timothy 3:10).
-
-执事的单子里没有“善于教导”。许多解经者据此认为，执事的工作偏重实际的照顾，使徒行传 6 章选出七个人管理饭食，常被看作这种服事的开头。保罗说，“善作执事的，自己就得到美好的地步”（提前 3:13）。<br>
-The list for servants lacks “good at teaching.” Many interpreters conclude that their work lay chiefly in practical care; the seven chosen in Acts 6 to oversee the daily distribution are often seen as the beginning of such service. Paul says that “those who have served well gain for themselves a good standing” (1 Timothy 3:13).
-
-## 神的家 | God's house
-
-保罗说明写信的原因：“倘若我耽延日久，你也可以知道在神的家中当怎样行。这家就是永生神的教会，真理的柱石和根基”（提前 3:15）。教会是一个家，所以前面一再讲到家。教会又托着真理，像柱子托着屋顶，所以带领的人的生活要和所传的相称。<br>
-Paul states why he writes: “if I wait long, that you may know how men ought to behave themselves in God’s house, which is the assembly of the living God, the pillar and ground of the truth” (1 Timothy 3:15). The church is a household, which is why the household keeps appearing. The church also holds up the truth as a pillar holds a roof, which is why a leader's life must fit the message.
-
-## 敬虔的奥秘 | The mystery of godliness
-
-“大哉，敬虔的奥秘，无人不以为然！就是神在肉身显现，被圣灵称义（或译：在灵性称义），被天使看见，被传于外邦，被世人信服，被接在荣耀里”（提前 3:16）。这六句话节奏整齐，许多学者认为是早期教会的一首诗歌或信条。<br>
-“Without controversy, the mystery of godliness is great: God was revealed in the flesh, justified in the spirit, seen by angels, preached among the nations, believed on in the world, and received up in glory” (1 Timothy 3:16). The six lines are evenly measured, and many scholars think they come from an early hymn or confession.
-
-第一句在古抄本里有差别：有的写“神在肉身显现”，更早的一些抄本写“他在肉身显现”。两种写法说的都是基督。这首诗把前面的单子放回它的根基上：教会所守的真理是一个人，就是成了肉身、又被接在荣耀里的那一位。<br>
-The first line varies among ancient manuscripts: some read “God was revealed in the flesh,” and some earlier ones read “He was revealed in the flesh.” Either way the subject is Christ. The poem sets the preceding lists back on their foundation: the truth the church holds is a person, the one revealed in the flesh and received up in glory.
+保罗说明他写这些话的目的。他指望快到提摩太那里去，倘若耽延日久，提摩太也可以知道在神的家中当怎样行（14–15 节）。他用三个说法称呼教会：神的家，永生神的教会，真理的柱石和根基。教会要把真理托住，叫人看得见，所以带领教会的是什么样的人就很要紧。最后一节讲这真理的内容。保罗称它为“敬虔的奥秘”，用六个短句讲基督：神在肉身显现，被圣灵称义，被天使看见，被传于外邦，被世人信服，被接在荣耀里（16 节）。从显现在肉身里，到被接在荣耀里，说的是基督的一生和福音的传开。上面讲的品格和秩序，都是为了托住这一位。<br>
+Paul states why he writes these things. He hopes to come to Timothy shortly, and if he is delayed Timothy will know how people ought to behave in God's house (verses 14–15). He gives the church three names: the house of God, the assembly of the living God, the pillar and ground of the truth. The church is to hold the truth up where it can be seen, and so the kind of people who lead it matters a great deal. The last verse gives the content of this truth. Paul calls it “the mystery of godliness” and speaks of Christ in six short lines: God was revealed in the flesh, justified in the spirit, seen by angels, preached among the nations, believed on in the world, and received up in glory (verse 16). From being revealed in flesh to being received up in glory, the lines tell of Christ's life and of the gospel's spread. The character and order described above exist to hold up this one.

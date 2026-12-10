@@ -3,8 +3,8 @@ title:
   zh: "读提摩太前书 2 章：为万人祷告，只有一位中保"
   en: "Reading 1 Timothy 2: prayer for all people, one mediator"
 summary:
-  zh: "保罗吩咐教会先为万人祷告，因为只有一位神，一位中保。后半章讲聚会中的男人和女人，其中几节是教会里看法分歧较大的经文。"
-  en: "Paul directs the church to pray first for all people, since there is one God and one mediator. The second half concerns men and women in the gathering and includes verses on which churches differ widely."
+  zh: "保罗劝教会第一要为万人、为君王祷告，因为神愿意万人得救，只有一位中保基督耶稣，他舍己作万人的赎价。他又讲到男人和女人在聚会中的样子。"
+  en: "Paul urges that first of all prayers be made for all people and for kings, because God desires all to be saved and there is one mediator, Christ Jesus, who gave himself as a ransom for all. He also speaks of the conduct of men and women in the assembly."
 unit: read-pastoral
 order: 4.3
 minutes: 8
@@ -36,66 +36,48 @@ study:
 hard:
   q: { zh: "11–12 节说“我不许女人讲道，也不许她辖管男人”。今天的教会怎样理解？", en: "Verses 11–12 say, “I don’t permit a woman to teach, nor to exercise authority over a man.” How do churches understand this today?" }
   a: { zh: "这是教会里看法分歧较大的经文，认真读经的人得出了不同的结论。一种看法认为，保罗以创造的次序为理由（13 节），所以这是给各时代教会的吩咐，教会中某些教导和治理的职分由男人担任。另一种看法认为，保罗针对的是以弗所当时的情况：假教训在那里传开，一些妇女受了影响（提后 3:6），所以这是特定处境中的吩咐；他们也指出，新约别处记着妇女祷告、说预言、教导人、与保罗同工（林前 11:5；徒 18:26；罗 16:1-7）。两种看法之内还有不同的做法。第 15 节“在生产上得救”也有几种解释，没有定论。读者可以了解自己所在教会的立场和理由，也尊重持另一种看法的信徒。", en: "Churches differ widely on these verses, and careful readers have reached different conclusions. One view holds that Paul grounds the instruction in the order of creation (verse 13), so that it applies to the church in every age, and certain offices of teaching and oversight are held by men. Another view holds that Paul is addressing the situation in Ephesus, where false teaching was spreading and some women had been drawn in (2 Timothy 3:6), so that the instruction belongs to that setting; it also notes that elsewhere in the New Testament women pray, prophesy, instruct, and work alongside Paul (1 Corinthians 11:5; Acts 18:26; Romans 16:1-7). Within each view practice varies. Verse 15, “saved through her childbearing,” has several explanations and no settled one. Readers can learn the position of their own church and its reasons, and respect believers who hold the other view." }
-reflect:
-  - { zh: "“他愿意万人得救。”这句话里有没有一个你觉得难以包括进去的人？", en: "God “desires all people to be saved.” Is there someone you find hard to include in that?" }
-  - { zh: "“只有一位中保。”你有没有在神和自己之间放过别的人或别的东西？", en: "“One mediator.” Have you placed another person or thing between God and yourself?" }
 check:
-  - q: { zh: "保罗说“第一”要做的是什么？", en: "What does Paul say is to be done “first of all”?" }
+  - q: { zh: "保罗说教会第一要做的是什么（1 节）？", en: "What does Paul say the church is to do first of all (verse 1)?" }
     options:
-      - { zh: "为万人恳求、祷告、代求、祝谢", en: "Petitions, prayers, intercessions, and thanksgivings for all people" }
-      - { zh: "选出带领的人", en: "Choosing leaders" }
-      - { zh: "收集捐项", en: "Taking a collection" }
+      - { zh: "为万人恳求、祷告、代求、祝谢", en: "Make petitions, prayers, intercessions and thanks for all people" }
+      - { zh: "同那些传异教的人辩论到底", en: "Argue it out with the false teachers" }
+      - { zh: "设法叫君王和在位的人下台", en: "Work to remove kings and rulers" }
     answer: 0
-    explain: { zh: "见提摩太前书 2:1。", en: "See 1 Timothy 2:1." }
-  - q: { zh: "保罗说为君王和在位的人祷告，为的是什么？", en: "For what purpose does Paul direct prayer for kings and those in high places?" }
+    explain: { zh: "第一要为万人祷告，也为君王和一切在位的，使信徒可以敬虔端正，平安无事地度日。", en: "First of all prayer is to be made for all people, kings and rulers included, so that believers may live quiet and godly lives." }
+  - q: { zh: "为万人祷告的根据是什么（4 节）？", en: "What is the ground for praying for all people (verse 4)?" }
     options:
-      - { zh: "使信徒可以敬虔、端正、平安无事地度日", en: "That believers may lead a tranquil and quiet life in godliness and reverence" }
-      - { zh: "使信徒得到官职", en: "That believers may gain public office" }
-      - { zh: "使君王免去他们的税", en: "That kings may cancel their taxes" }
+      - { zh: "神愿意万人得救，明白真道", en: "God desires all to be saved and to know the truth" }
+      - { zh: "万人都已经得救，不必再传", en: "All are already saved and need no preaching" }
+      - { zh: "君王吩咐教会要为他祷告", en: "Kings have ordered the church to pray for them" }
     answer: 0
-    explain: { zh: "见提摩太前书 2:2。下一节接着说这在神面前是好的。", en: "See 1 Timothy 2:2. The next verse adds that this is good in God's sight." }
-  - q: { zh: "第 9–10 节说，自称敬神的女人应当以什么为妆饰？", en: "According to verses 9–10, with what should women who profess godliness adorn themselves?" }
+    explain: { zh: "神愿意万人得救，明白真道。所以教会的祷告不能只围着自己人。", en: "God desires all people to be saved and to come to knowledge of the truth. So the church's prayer cannot circle only around its own." }
+  - q: { zh: "在神和人中间有几位中保（5 节）？", en: "How many mediators are there between God and men (verse 5)?" }
+    options:
+      - { zh: "只有一位，降世为人的基督耶稣", en: "One, the man Christ Jesus" }
+      - { zh: "有许多，各国各有自己的中保", en: "Many, each nation having its own" }
+      - { zh: "没有，各人直接凭自己的善行", en: "None; each comes by his own good works" }
+    answer: 0
+    explain: { zh: "只有一位神，也只有一位中保，就是降世为人的基督耶稣，他舍自己作万人的赎价。", en: "There is one God and one mediator, the man Christ Jesus, who gave himself as a ransom for all." }
+  - q: { zh: "保罗说敬神的女人当以什么为妆饰（10 节）？", en: "With what does Paul say women professing godliness should adorn themselves (verse 10)?" }
     options:
       - { zh: "善行", en: "Good works" }
-      - { zh: "黄金和珍珠", en: "Gold and pearls" }
-      - { zh: "贵价的衣裳", en: "Expensive clothing" }
+      - { zh: "黄金", en: "Gold" }
+      - { zh: "编发", en: "Braided hair" }
     answer: 0
-    explain: { zh: "见提摩太前书 2:10。", en: "See 1 Timothy 2:10." }
+    explain: { zh: "不以编发、黄金、珍珠和贵价的衣裳为妆饰，只要有善行，这才与自称是敬神的女人相宜。", en: "Not braided hair, gold, pearls or costly clothing; good works are what befit women who profess godliness." }
 ---
 
-## 第一要为万人祷告 | First of all, prayer for all
+## 为万人祷告（1–7 节） | Prayer for all people (verses 1–7)
 
-“我劝你，第一要为万人恳求、祷告、代求、祝谢”（提前 2:1）。保罗讲教会的秩序，从祷告开始。四个词从不同的方面讲同一件事：把需要告诉神，来到神面前，替别人求，为所得的感谢。对象是“万人”。<br>
-“I exhort therefore, first of all, that petitions, prayers, intercessions, and givings of thanks be made for all men” (1 Timothy 2:1). Paul's teaching on church order begins with prayer. The four words view one thing from different sides: bringing needs to God, coming before him, asking on behalf of others, and giving thanks for what has been received. The object is “all.”
+讲完了要防备的教训，保罗讲教会聚集时该做的事，头一样是祷告。要为万人恳求、祷告、代求、祝谢（1 节）。范围是“万人”，这个词在这几节里反复出现。其中特别提到君王和一切在位的（2 节）。为他们祷告的目的，是使信徒可以敬虔端正，平安无事地度日。这在神我们救主面前是好的，可蒙悦纳的（3 节）。为万人祷告的根据是神的心意：他愿意万人得救，明白真道（4 节）。接着是这一章在教义上的中心：只有一位神，在神和人中间只有一位中保，乃是降世为人的基督耶稣，他舍自己作万人的赎价（5–6 节）。神只有一位，所以他是万人的神。中保只有一位，所以人人都要借着他来。他舍己是为“万人”，所以教会的祷告不能只围着自己人。保罗奉派作外邦人的师傅，就是为了这个（7 节）。“愿意万人得救”和拣选的关系，本课的“难点”有说明。<br>
+Having dealt with the teaching to be guarded against, Paul turns to what the church should do when it gathers, and the first thing is prayer. Petitions, prayers, intercessions and thanksgivings are to be made for all people (verse 1). The scope is “all,” a word that keeps returning in these verses. Kings and all who are in high places are singled out (verse 2). The purpose of praying for them is that believers may lead a tranquil and quiet life in all godliness and reverence. This is good and acceptable in the sight of God our Savior (verse 3). The ground for praying for all is God's desire: he desires all people to be saved and come to full knowledge of the truth (verse 4). Then comes the doctrinal center of the chapter: there is one God, and one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all (verses 5–6). There is one God, and so he is God of all. There is one mediator, and so everyone must come through him. He gave himself for “all,” and so the church's prayer cannot circle only around its own people. This is why Paul was appointed a teacher of the Gentiles (verse 7). The hard spot in this lesson explains how the desire that all be saved relates to election.
 
-他特别提到“君王和一切在位的”（提前 2:2）。写这封信的时候，罗马的掌权者不认识神。保罗教信徒为他们祷告，“使我们可以敬虔、端正、平安无事地度日”（提前 2:2）。<br>
-He names in particular “kings and all who are in high places” (1 Timothy 2:2). When the letter was written, Rome's rulers did not know God. Paul teaches believers to pray for them, “that we may lead a tranquil and quiet life in all godliness and reverence” (1 Timothy 2:2).
+## 男人的祷告（8 节） | The men's prayer (verse 8)
 
-## 一位神，一位中保 | One God, one mediator
+保罗愿男人无忿怒，无争论，举起圣洁的手，随处祷告。要紧的是举起来的手是圣洁的，祷告的人彼此之间没有怒气和争论。1 章说那些异教只生辩论，这里说祷告的人要放下争论。<br>
+Paul desires that the men in every place pray, lifting up holy hands without anger and doubting. What matters is that the hands lifted are holy and that those who pray have no anger or quarrel among them. Chapter 1 said the different doctrine produces only disputes, and here those who pray are to lay disputes down.
 
-为什么要为万人祷告？因为神“愿意万人得救，明白真道”（提前 2:4）。保罗接着给出根据：“因为只有一位神，在神和人中间，只有一位中保，乃是降世为人的基督耶稣；他舍自己作万人的赎价”（提前 2:5-6）。<br>
-Why pray for all? Because God “desires all people to be saved and come to full knowledge of the truth” (1 Timothy 2:4). Paul then gives the ground: “For there is one God, and one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all” (1 Timothy 2:5-6).
+## 女人的妆饰和学道（9–15 节） | The women's adornment and learning (verses 9–15)
 
-神只有一位，所以他是所有人的神。中保只有一位，所以所有人到神那里去都经过他。“中保”是站在两方中间、使两方和好的人。保罗特别说他是“人”：他成了人，才能代表人。<br>
-There is one God, so he is the God of all. There is one mediator, so all who come to God come through him. A mediator stands between two parties and reconciles them. Paul stresses that he is “the man”: having become human, he can stand for humans.
-
-“愿意万人得救”和神的拣选怎样放在一起，各传统的解释不同。有人强调神对所有人的心意，有人把“万人”理解为各种各样的人，包括前面提到的君王。两种读法在这里得出同一个做法：祷告不可把任何一类人排除在外。<br>
-How “desires all people to be saved” fits with God's election is explained differently among the traditions. Some stress God's will toward every person; others take “all” as all kinds of people, including the kings just mentioned. Here both readings lead to one practice: prayer is to exclude no class of person.
-
-## 举起圣洁的手 | Lifting up holy hands
-
-“我愿男人无忿怒，无争论（或译：疑惑），举起圣洁的手，随处祷告”（提前 2:8）。举手是当时祷告的姿势。保罗看重的是手“圣洁”，心里没有怒气和争吵。第 1 章提到教会里有辩论和争执，这里的吩咐正对着那种情形。<br>
-“I desire therefore that the men in every place pray, lifting up holy hands without anger and doubting” (1 Timothy 2:8). Raised hands were the posture of prayer then. What matters to Paul is that the hands be “holy” and the heart free of anger and quarrelling. Chapter 1 mentioned disputes in the church, and this instruction meets that situation.
-
-## 以善行为妆饰 | Adorned with good works
-
-对女人，保罗说要“以正派衣裳为妆饰，不以编发、黄金、珍珠，和贵价的衣裳为妆饰，只要有善行”（提前 2:9-10）。当时富有的妇女用华丽的发式和珠宝显示地位。在教会里，贫富的人坐在一起，这样的显示会带来分别。保罗说，敬神的人的美在善行上。<br>
-To women Paul says they should “adorn themselves in decent clothing, with modesty and propriety,” and “with good works” (1 Timothy 2:9-10). Wealthy women of the time displayed rank through elaborate hair and jewellery. In the church rich and poor sat together, and such display made distinctions. Paul says the beauty of the godly lies in good works.
-
-## 沉静学道 | Learning in quietness
-
-“女人要沉静学道”（提前 2:11）。在当时，这句话的前半有新意：妇女要“学道”。接下来的两节（提前 2:12-14）怎样理解，教会之间差别很大，上面“难点”一栏介绍了主要的两种看法。<br>
-“Let a woman learn in quietness” (1 Timothy 2:11). For that time the first part of the sentence was notable: women are to “learn.” The next verses (1 Timothy 2:12-14) are understood in widely different ways among the churches; the hard question above sets out the two main views.
-
-读这样的经文，可以分开两件事：经文说了什么，和我所在的教会怎样实行。前一件需要耐心读上下文；后一件需要在自己的教会里，和带领的人一起查考。<br>
-With a passage like this it helps to keep two things apart: what the text says, and how one's own church practises it. The first calls for patient reading of the context; the second is to be worked through in one's own church, with those who lead it.
+对女人，保罗先讲妆饰：要廉耻、自守，以正派衣裳为妆饰，不以编发、黄金、珍珠和贵价的衣裳为妆饰，只要有善行，这才与自称是敬神的女人相宜（9–10 节）。重点在什么叫人看重，是善行，不是穿戴。彼得前书 3:3–4 有相近的话。然后是 11 到 12 节：女人要沉静学道，一味地顺服；我不许女人讲道，也不许她辖管男人，只要沉静。头一句是肯定的吩咐，女人要学道。保罗接着从创世记 2 到 3 章给出理由（13–14 节）。这两节在今天的教会里怎样应用，各传统的理解和做法不同，第 15 节也有几种解释，本课的“难点”作了介绍。读的时候要分清两件事：经文说了什么，各教会怎样理解它的适用范围。<br>
+To the women Paul speaks first of adornment: with modesty and propriety, in decent clothing, not with braided hair, gold, pearls or expensive clothing, and with good works, which is fitting for women professing godliness (verses 9–10). The point is what makes a person respected, and it is good works and not dress. 1 Peter 3:3–4 says something similar. Then come verses 11 and 12: let a woman learn in quietness with full submission; I do not permit a woman to teach nor to exercise authority over a man, and she is to be in quietness. The first sentence is a positive instruction, that a woman is to learn. Paul then gives reasons from Genesis 2 and 3 (verses 13–14). How these two verses apply in the church today is understood and practiced differently in different traditions, and verse 15 has several interpretations as well; the hard spot in this lesson introduces them. Two things should be kept apart in reading: what the text says, and how each church understands the range of its application.

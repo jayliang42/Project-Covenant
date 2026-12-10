@@ -3,8 +3,8 @@ title:
   zh: "读帖撒罗尼迦后书 3 章：主是信实的，行善不可丧志"
   en: "Reading 2 Thessalonians 3: the Lord is faithful; do not grow weary in doing good"
 summary:
-  zh: "保罗请帖撒罗尼迦人为他祷告，说主是信实的。接着他责备一些不肯做工、到处闲荡的人：若有人不肯做工，就不可吃饭。他又劝众人行善不可丧志。"
-  en: "Paul asks the Thessalonians to pray for him and affirms that the Lord is faithful. He then rebukes some who refused to work and went about idle: if anyone will not work, neither let him eat. He urges all not to grow weary in doing good."
+  zh: "保罗请他们为主的道快快行开祷告。他吩咐他们远离不肯做工的人，自己行善不可丧志，又要把这样的人当弟兄劝戒。"
+  en: "Paul asks them to pray that the word of the Lord may spread quickly. He commands them to keep away from those who walk in idleness and refuse to work, not to grow weary in doing good, and to admonish such a person as a brother."
 unit: read-pastoral
 order: 3
 minutes: 6
@@ -36,54 +36,53 @@ study:
 hard:
   q: { zh: "保罗说“不可吃饭”，是不是太严厉，甚至缺乏同情？", en: "Is “neither let him eat” harsh or lacking compassion?" }
   a: { zh: "保罗说的是“不肯做工”的人；不能做工的人另当别论。早期教会照顾寡妇、病人和穷人（徒 6:1；提前 5:3），保罗自己也为耶路撒冷的穷人募捐。这里的问题是有能力的人不做工，反倒依靠别人供养，还“专管闲事”（11 节）。保罗的处理也有分寸：目的是让他羞愧回转，仍然把他当弟兄（14–15 节）。", en: "Paul speaks of those who will not work, distinct from those who cannot. The early church cared for widows, the sick, and the poor (Acts 6:1; 1 Timothy 5:3), and Paul himself collected for the poor in Jerusalem. The problem here is able people refusing to work, living off others, and meddling (verse 11). Paul's response is measured: the aim is that the person be ashamed and turn, and he is still treated as a brother (verses 14–15)." }
-reflect:
-  - { zh: "“行善不可丧志。”你在哪一件持续行善的事上感到疲倦了？今天可以怎样求神加力？", en: "“Don’t be weary in doing what is right.” In what ongoing good work have you grown tired? How could you ask God for strength today?" }
-  - { zh: "保罗说对不按规矩的人，“不要以他为仇人，要劝他如弟兄”。这对你处理教会里的矛盾有什么提醒？", en: "Paul says of the unruly, “Don’t count him as an enemy, but admonish him as a brother.” What does this suggest about handling conflict in the church?" }
 check:
-  - q: { zh: "保罗请帖撒罗尼迦人为他求什么？", en: "What did Paul ask the Thessalonians to pray for?" }
+  - q: { zh: "保罗说到人不都有信心，接着说了什么（3 节）？", en: "Having said that not all have faith, what does Paul say next (verse 3)?" }
     options:
-      - { zh: "主的道快快行开，得着荣耀", en: "That the word of the Lord may spread rapidly and be glorified" }
-      - { zh: "他能早日退休", en: "That he might soon retire" }
-      - { zh: "他能得到很多财物", en: "That he might gain wealth" }
+      - { zh: "主是信实的，要坚固、保护他们", en: "The Lord is faithful and will establish and guard them" }
+      - { zh: "所以他们谁也不可以再相信", en: "So they should trust no one at all" }
+      - { zh: "没有信心的人都必速速灭亡", en: "Those without faith will swiftly perish" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦后书 3:1。", en: "See 2 Thessalonians 3:1." }
-  - q: { zh: "保罗在帖撒罗尼迦时怎样维持生活？", en: "How did Paul support himself in Thessalonica?" }
+    explain: { zh: "人不都是有信心的，但主是信实的，要坚固他们，保护他们脱离那恶者。", en: "Not all have faith, and the Lord is faithful; he will establish them and guard them from the evil one." }
+  - q: { zh: "这一章说的“不按规矩而行”是指什么（11 节）？", en: "What does “walking in a disorderly way” mean in this chapter (verse 11)?" }
     options:
-      - { zh: "昼夜做工，免得叫人受累", en: "By working night and day so as not to burden anyone" }
-      - { zh: "靠教会供养", en: "By the church's support" }
-      - { zh: "靠朋友馈送", en: "By gifts from friends" }
+      - { zh: "什么工都不做，反倒专管闲事", en: "Doing no work and being busybodies" }
+      - { zh: "聚会的时候说话的声音太大", en: "Speaking too loudly in meetings" }
+      - { zh: "做工太多，没有时间去聚会", en: "Working too much to attend meetings" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦后书 3:8。", en: "See 2 Thessalonians 3:8." }
-  - q: { zh: "对不听劝的人，保罗说不要以他为什么？", en: "What does Paul say not to count the one who will not heed?" }
+    explain: { zh: "有人什么工都不做，反倒专管闲事。保罗吩咐他们安静做工，吃自己的饭。", en: "Some do no work at all and are busybodies. Paul commands them to work quietly and eat their own bread." }
+  - q: { zh: "保罗在他们那里昼夜做工，为的是什么（8–9 节）？", en: "Why did Paul work night and day among them (verses 8–9)?" }
     options:
-      - { zh: "仇人", en: "An enemy" }
-      - { zh: "弟兄", en: "A brother" }
-      - { zh: "朋友", en: "A friend" }
+      - { zh: "免得累着他们，也给他们作榜样", en: "So as not to burden them, and to give them an example" }
+      - { zh: "他没有权柄接受教会的供给", en: "He had no right to receive support" }
+      - { zh: "他要积攒钱财好往别处去", en: "He was saving money to travel elsewhere" }
     answer: 0
-    explain: { zh: "要劝他如弟兄。见帖撒罗尼迦后书 3:15。", en: "Warn him as a brother. See 2 Thessalonians 3:15." }
+    explain: { zh: "他辛苦劳碌，免得叫他们一人受累。这并不是因他没有权柄，乃是要给他们作榜样。", en: "He labored so as not to burden any of them. This was not for lack of the right, and was to give them an example." }
+  - q: { zh: "对不听劝的人，教会不和他交往，同时要怎样看他（15 节）？", en: "When the church keeps away from someone who will not listen, how is he still to be regarded (verse 15)?" }
+    options:
+      - { zh: "不以他为仇人，劝他如弟兄", en: "As a brother to be admonished, and no enemy" }
+      - { zh: "当作外人，从此不再理会", en: "As an outsider to be ignored from now on" }
+      - { zh: "当作仇人，叫众人防备他", en: "As an enemy everyone should guard against" }
+    answer: 0
+    explain: { zh: "不和他交往，是叫他自觉羞愧。但不要以他为仇人，要劝他如弟兄。", en: "Keeping away is meant to make him ashamed. Yet he is not to be counted an enemy and is to be admonished as a brother." }
 ---
 
-## 请你们为我们祷告 | Pray for us
+## 请为我们祷告（1–5 节） | Pray for us (verses 1–5)
 
-“弟兄们，我还有话说：请你们为我们祷告，好叫主的道理快快行开，得着荣耀，正如在你们中间一样”（帖后 3:1）。保罗也请他们为他祷告，叫他“脱离无理之恶人的手”（帖后 3:2）。接着他说：“但主是信实的，要坚固你们，保护你们脱离那恶者。”（帖后 3:3）。“愿主引导你们的心，叫你们爱神，并学基督的忍耐！”（帖后 3:5）。<br>
-“Finally, brothers, pray for us, that the word of the Lord may spread rapidly and be glorified, even as also with you” (2 Thessalonians 3:1). Paul also asks them to pray “that we may be delivered from unreasonable and evil men” (2 Thessalonians 3:2). Then he says, “But the Lord is faithful, who will establish you and guard you from the evil one” (2 Thessalonians 3:3). “May the Lord direct your hearts into God’s love, and into the perseverance of Christ” (2 Thessalonians 3:5).
+保罗请他们祷告，求两件事。头一件是主的道理快快行开，得着荣耀，正如在他们中间一样（1 节）。第二件是叫他和同工脱离无理之恶人的手，因为人不都是有信心的（2 节）。说到人没有信心，他马上转到主：但主是信实的，要坚固你们，保护你们脱离那恶者（3 节）。人靠不住，主靠得住。他靠主深信他们现在和将来都必遵行他所吩咐的（4 节），又为他们求：愿主引导你们的心，叫你们爱神，并学基督的忍耐（5 节）。<br>
+Paul asks them to pray for two things. The first is that the word of the Lord may spread rapidly and be glorified, as it was among them (verse 1). The second is that he and his companions may be delivered from unreasonable and evil men, for not all have faith (verse 2). Having spoken of people without faith, he turns at once to the Lord: but the Lord is faithful, who will establish you and guard you from the evil one (verse 3). People cannot be relied on, and the Lord can. He has confidence in the Lord that they both do and will do what he commands (verse 4), and he prays for them: may the Lord direct your hearts into God's love and into the perseverance of Christ (verse 5).
 
-## 给你们作榜样 | An example to follow
+## 不按规矩而行的人（6–12 节） | Those who walk in idleness (verses 6–12)
 
-保罗提醒他们，他在帖撒罗尼迦的时候“未尝白吃人的饭，倒是辛苦劳碌，昼夜做工，免得叫你们一人受累”（帖后 3:8）。他其实有权柄接受供应，却选择亲手做工，给信徒作榜样（帖后 3:9）。<br>
-Paul reminds them that while he was in Thessalonica he paid for the bread he ate and worked “night and day” so as to burden none of them (2 Thessalonians 3:8). He had the right to receive support, yet chose to work with his own hands as an example to the believers (2 Thessalonians 3:9).
+保罗奉主耶稣基督的名吩咐他们：凡有弟兄不按规矩而行，不遵守从使徒所受的教训，就当远离他（6 节）。这“不按规矩”指什么，下文说明了：有人什么工都不做，反倒专管闲事（11 节）。前书 4:11 劝过他们亲手做工，5:14 说要警戒不守规矩的人，看来问题还在。保罗先讲自己的榜样。他在他们那里未尝不按规矩而行，也未尝白吃人的饭，倒是辛苦劳碌，昼夜做工，免得叫他们一人受累（7–8 节）。他并不是没有权柄接受供给，他这样做是要给他们作榜样（9 节）。然后是那句规矩：若有人不肯做工，就不可吃饭（10 节）。这里说的是“不肯”，不是“不能”。本课的“难点”讨论了这句话的范围。对那些人，保罗靠主耶稣基督吩咐、劝戒他们，要安静做工，吃自己的饭（12 节）。<br>
+In the name of the Lord Jesus Christ Paul commands them: withdraw from every brother who walks in rebellion and not after the tradition received from the apostles (verse 6). What this disorderly walk is, the passage goes on to say: some do no work at all and are busybodies (verse 11). The first letter urged them in 4:11 to work with their hands and in 5:14 to admonish the disorderly, and it appears the problem remains. Paul first points to his own example. Among them he did not behave in a disorderly way or eat anyone's bread for nothing; he worked in labor and travail night and day so as not to burden any of them (verses 7–8). He did have the right to receive support, and he did this to make himself an example for them (verse 9). Then comes the rule: if anyone is not willing to work, do not let him eat (verse 10). The word is “not willing,” and it is not “not able.” The hard spot in this lesson discusses how far this sentence reaches. To those people Paul gives a command and an exhortation in the Lord Jesus Christ: work with quietness and eat your own bread (verse 12).
 
-## 若有人不肯做工 | If anyone is not willing to work
+## 行善不可丧志（13–15 节） | Do not be weary in doing well (verses 13–15)
 
-“若有人不肯做工，就不可吃饭。”（帖后 3:10）。保罗说，有人“什么工都不做，反倒专管闲事”（帖后 3:11）。许多解经者认为，这可能和一些人以为主马上就要再来、因而不再工作有关。要留意的是，保罗说的是“不肯”做工的人；因为生病、年老、残障、照顾家人或找不到工作而不能工作的人，并不在这句话的范围里，教会应当照顾他们。<br>
-“If anyone is not willing to work, don’t let him eat” (2 Thessalonians 3:10). Paul says some “don’t work at all, but are busybodies” (2 Thessalonians 3:11). Many interpreters think this may be connected with people who believed the Lord would return at any moment and so stopped working. Note that Paul speaks of those who are “not willing” to work; those who cannot work because of illness, age, disability, caregiving, or being unable to find a job are outside this saying, and the church should care for them.
+保罗对其余的人说：你们行善不可丧志（13 节）。若有人不听这信上的话，要记下他，不和他交往，叫他自觉羞愧（14 节）。下一句给这样的管教定了界限：但不要以他为仇人，要劝他如弟兄（15 节）。疏远是为了叫他回头，他仍是弟兄。<br>
+To the rest Paul says: do not be weary in doing well (verse 13). If anyone does not obey the word in this letter, note that person and have no company with him, so that he may be ashamed (verse 14). The next sentence sets the limit of such discipline: do not count him as an enemy, and admonish him as a brother (verse 15). The distance is meant to bring him back, and he is still a brother.
 
-## 安静做工，行善不可丧志 | Work quietly, and do not grow weary
+## 祝福和亲笔问安（16–18 节） | Blessing and greeting in Paul's own hand (verses 16–18)
 
-保罗劝这样的人“要安静做工，吃自己的饭”（帖后 3:12）。接着他对所有人说：“弟兄们，你们行善不可丧志。”（帖后 3:13）。持续行善会让人疲倦，尤其是看不见果效的时候。保罗没有否认疲倦，他劝人不要因此放弃。<br>
-Paul urges such people “that they work with quietness and eat their own bread” (2 Thessalonians 3:12). Then he says to everyone, “But you, brothers, don’t be weary in doing what is right” (2 Thessalonians 3:13). Doing good over the long haul can be tiring, especially when we see no results. Paul does not deny the weariness; he urges people not to give up because of it.
-
-## 要劝他如弟兄 | Admonish him as a brother
-
-对不听从的人，保罗说要“记下他，不和他交往，叫他自觉羞愧。但不要以他为仇人，要劝他如弟兄。”（帖后 3:14-15）。目的是挽回，并不是排斥。信的最后是祝福：“愿赐平安的主随时随事亲自给你们平安！”（帖后 3:16）。保罗还亲笔问安（帖后 3:17）。<br>
-For those who will not obey, Paul says, “note that man, that you have no company with him, to the end that he may be ashamed. Don’t count him as an enemy, but admonish him as a brother” (2 Thessalonians 3:14-15). The aim is restoration, never rejection. The letter ends with a blessing: “Now may the Lord of peace himself give you peace at all times in all ways” (2 Thessalonians 3:16). Paul adds a greeting in his own hand (2 Thessalonians 3:17).
+愿赐平安的主随时随事亲自给你们平安（16 节）。保罗亲笔问安，说凡他的信都以此为记，他的笔迹就是这样（17 节）。2:2 提到有冒他名的书信，亲笔的记号是让他们能分辨。<br>
+Now may the Lord of peace himself give you peace at all times in all ways (verse 16). Paul writes the greeting with his own hand and says this is the sign in every letter of his; this is how he writes (verse 17). Chapter 2:2 mentions a letter as if from him, and the mark of his own hand lets them tell the difference.
