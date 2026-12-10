@@ -36,71 +36,49 @@ study:
 hard:
   q: { zh: "第 8–10 节引诗篇说基督“升上高天”“降在地下”，是什么意思？", en: "Verses 8–10 quote a psalm and say Christ “ascended” and “descended.” What is meant?" }
   a: { zh: "主要有三种读法。一是指基督降生到地上来；二是指他死后降到阴间；三是指他升天以后借着圣灵降临，把恩赐赐给教会。经文没有细说。三种读法都同意这一段的用意：升天的基督把恩赐分给教会，叫身体长大。", en: "There are three main readings: his coming down to earth in the incarnation; his descent to the realm of the dead; or his coming at Pentecost by the Spirit after the ascension to give gifts. The text does not spell it out. All three agree on the point: the ascended Christ gives gifts so that the body grows." }
-reflect:
-  - { zh: "“用爱心互相宽容。”在你的教会或家里，有谁是你需要多一点宽容的？", en: "“Bearing with one another in love.” In your church or home, who do you need to bear with a little more?" }
-  - { zh: "保罗说不要“含怒到日落”。有没有一件让你生气的事，你今天可以开始处理？", en: "Paul says, “Don't let the sun go down on your wrath.” Is there something that angered you that you could begin to deal with today?" }
 check:
   - q: { zh: "第 4 章在全书里处在什么位置？", en: "Where does chapter 4 stand in the letter?" }
     options:
-      - { zh: "从讲神的作为，转到讲信徒怎样行事为人", en: "It turns from what God has done to how believers are to walk" }
-      - { zh: "全书的问安", en: "It is the greeting" }
-      - { zh: "全书的结束语", en: "It is the closing" }
+      - { zh: "从神的作为转到信徒的生活", en: "It turns from what God has done to how believers live" }
+      - { zh: "是全书开头的问安和赞美", en: "It is the opening greeting and praise" }
+      - { zh: "是全书最后的问候和祝福", en: "It is the closing greeting and blessing" }
     answer: 0
-    explain: { zh: "4:1 以“所以”连接前三章，劝读者行事为人与蒙召的恩相称。", en: "4:1 links back with “therefore” and urges a walk worthy of the calling." }
-  - q: { zh: "按第 11–16 节，基督把恩赐赐给教会，目的是什么？", en: "According to verses 11–16, why does Christ give gifts to the church?" }
+    explain: { zh: "4:1 用“劝”字开始，要读者行事为人与蒙召的恩相称，前三章讲的恩是这劝勉的根据。", en: "In 4:1 Paul begins to urge readers to live in a way that fits their calling; the grace of the first three chapters is the ground." }
+  - q: { zh: "按第 11–12 节，建立基督身体的工作由谁来做？", en: "According to verses 11–12, who does the work of building up the body of Christ?" }
     options:
-      - { zh: "装备圣徒去服事，叫基督的身体在爱中长大", en: "To equip the saints to serve, so that the body of Christ grows in love" }
-      - { zh: "让少数人包办所有的工作", en: "So that a few people do all the work" }
-      - { zh: "分出信徒的等级", en: "To rank believers" }
+      - { zh: "众圣徒，由牧师教师来装备", en: "All the saints, equipped by pastors and teachers" }
+      - { zh: "只有使徒和先知这些人", en: "Only apostles and prophets" }
+      - { zh: "只有牧师和教师这些人", en: "Only pastors and teachers" }
     answer: 0
-    explain: { zh: "见以弗所书 4:12、16。", en: "See Ephesians 4:12, 16." }
-  - q: { zh: "“脱去旧人、穿上新人”在这一章里落到哪些事上？", en: "To what does “put off the old self, put on the new” come down in this chapter?" }
+    explain: { zh: "第 12 节说这些职分是为要成全圣徒，叫圣徒各尽其职，身体是这样建立起来的。", en: "Verse 12 says these offices exist to equip the saints for their work of service, and so the body is built up." }
+  - q: { zh: "第 15 节说信徒怎样才能长进？", en: "How does verse 15 say believers grow?" }
     options:
-      - { zh: "说实话、处理怒气、亲手做工、说造就人的话、彼此饶恕", en: "Telling the truth, handling anger, working with one's hands, speaking to build up, forgiving one another" }
-      - { zh: "换一套衣服", en: "Changing clothes" }
-      - { zh: "离开人群独自生活", en: "Leaving society to live alone" }
+      - { zh: "用爱心说诚实话", en: "By speaking the truth in love" }
+      - { zh: "避开难说的实话", en: "By avoiding hard truths" }
+      - { zh: "说实话不必顾及人", en: "By speaking truth without regard for people" }
     answer: 0
-    explain: { zh: "25–32 节把新生活落在很具体的日常行为上。", en: "Verses 25–32 set the new life in everyday conduct." }
+    explain: { zh: "第 15 节把诚实和爱心放在一起。只有其中一样，就不是保罗说的长进的办法。", en: "Verse 15 keeps truth and love together. Either one alone is not the way of growth Paul describes." }
 ---
 
-## 与蒙召的恩相称 | Worthy of the calling
+## 与蒙召的恩相称（1–6 节） | Worthy of the calling (verses 1–6)
 
-“我为主被囚的劝你们：既然蒙召，行事为人就当与蒙召的恩相称。”（弗 4:1）。前三章讲神在基督里赐下的各样福气，第 4 章开始讲怎样活出来。<br>
-“I therefore, the prisoner in the Lord, beg you to walk worthily of the calling with which you were called” (Ephesians 4:1). The first three chapters describe the blessings God has given in Christ; chapter 4 begins to show how to live them out.
+第 1 节是全书的转折。前三章讲神在基督里做了什么，这里保罗开始“劝”读者：既然蒙了召，行事为人就要和这恩相称。他先讲的是品格：谦虚、温柔、忍耐，用爱心互相宽容，用和平彼此联络（2–3 节）。这几样都是和别人相处时才用得上的。第 3 节说合一是“圣灵所赐”的，信徒要做的是“竭力保守”。4 到 6 节一连说了七个“一”：一个身体，一个圣灵，一个指望，一主，一信，一洗，一神。合一的根据是这七样大家同有的，不在于人人看法一样。<br>
+Verse 1 is the turning point of the letter. The first three chapters told what God has done in Christ, and here Paul begins to urge his readers: since they have been called, their lives should fit that calling. He speaks first of character: humility, gentleness, patience, bearing with one another in love, and being bound together in peace (verses 2–3). All of these are needed only when living with other people. Verse 3 says that unity is given by the Spirit, and what believers must do is keep it with every effort. Verses 4 to 6 name seven things that are one: one body, one Spirit, one hope, one Lord, one faith, one baptism, one God. Unity rests on these seven things that all share, and it does not depend on everyone holding the same opinions.
 
-## 竭力保守合一 | Keep the unity
+## 恩赐和长大（7–16 节） | Gifts and growing up (verses 7–16)
 
-“凡事谦虚、温柔、忍耐，用爱心互相宽容，用和平彼此联络，竭力保守圣灵所赐合而为一的心。”（弗 4:2-3）。合一是圣灵已经赐下的，信徒要“竭力保守”。保罗接着说：“身体只有一个，圣灵只有一个……一主，一信，一洗，一神，就是众人的父”（弗 4:4-6）。<br>
-“with all lowliness and humility, with patience, bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace” (Ephesians 4:2-3). Unity is given by the Spirit; believers are to be eager to keep it. Paul continues, “There is one body and one Spirit ... one Lord, one faith, one baptism, one God and Father of all” (Ephesians 4:4-6).
+第 7 节从“众人”转到“各人”：同有一位主的人，各自领受的恩赐并不一样。保罗引诗篇 68:18，说升上高天的基督把恩赐赏给人（8 节）。9 到 10 节的“升上”“降下”怎样理解，本课的“难点”列出了三种读法。第 11 节列出几种职分：使徒、先知、传福音的、牧师和教师。第 12 节说明他们的任务是成全圣徒，叫圣徒各尽其职。所以建立身体的工作是众圣徒一起做的。<br>
+Verse 7 moves from “all” to “each”: those who share one Lord do not all receive the same gift. Paul cites Psalm 68:18 and says that the ascended Christ gave gifts to people (verse 8). The hard spot in this lesson sets out three readings of “ascended” and “descended” in verses 9 and 10. Verse 11 lists several offices: apostles, prophets, evangelists, pastors and teachers. Verse 12 says their task is to equip the saints, so that the saints do the work of serving. So the building up of the body is work that all the saints do together.
 
-## 恩赐和长大 | Gifts and growing up
+13 到 16 节讲这工作的目标，用的是身体长大的图画。目标是众人长大成人，满有基督长成的身量（13 节）。反面是“小孩子”，被各样的教训吹得飘来飘去（14 节）。长大的办法写在第 15 节：用爱心说诚实话。诚实话和爱心要放在一起。第 16 节说，全身靠着元首基督联络起来，每一个肢体各按各职，身体就渐渐增长。<br>
+Verses 13 to 16 give the goal of this work, in the picture of a body growing up. The goal is that all grow to maturity, to the full stature of Christ (verse 13). The opposite is to be children, blown about by every kind of teaching (verse 14). Verse 15 says how growth happens: by speaking the truth in love. Truth and love are to be kept together. Verse 16 says that the whole body is joined together through Christ the head, each part does its own work, and so the body grows.
 
-“我们各人蒙恩，都是照基督所量给各人的恩赐。”（弗 4:7）。基督赐下使徒、先知、传福音的、牧师和教师，“为要成全圣徒，各尽其职，建立基督的身体”（弗 4:11-12）。带领的人要装备众人，众人都要服事。目标是“得以长大成人，满有基督长成的身量”（弗 4:13）。<br>
-“But to each one of us, the grace was given according to the measure of the gift of Christ” (Ephesians 4:7). Christ gave apostles, prophets, evangelists, shepherds, and teachers “for the perfecting of the saints, to the work of serving, to the building up of the body of Christ” (Ephesians 4:11-12). Leaders are to equip everyone, and everyone is to serve. The goal is “a full grown man, to the measure of the stature of the fullness of Christ” (Ephesians 4:13).
+## 脱去旧人，穿上新人（17–24 节） | Putting off the old, putting on the new (verses 17–24)
 
-成熟的信徒不再像小孩子“被一切异教之风摇动”，要“用爱心说诚实话，凡事长进，连于元首基督”（弗 4:14-15）。全身“百节各按各职……在爱中建立自己”（弗 4:16）。<br>
-Mature believers are no longer like children “carried about with every wind of doctrine”; instead, “speaking truth in love, we may grow up in all things into him who is the head, Christ” (Ephesians 4:14-15). The whole body, with every joint doing its part, “makes the body increase to the building up of itself in love” (Ephesians 4:16).
+第 17 节又用“所以”开头，从教会的合一转到各人的生活。保罗先描写不认识神的生活：心地昏昧，心里刚硬，放纵私欲（18–19 节）。第 20 节的“却不是这样”是转折：读者是“学了基督”的人。22 到 24 节用换衣服的图画说了三件事：脱去旧人，心志改换一新，穿上新人。新人是“照着神的形像造的”，这话让人想到创世记 1:27。<br>
+Verse 17 again begins with “therefore,” and moves from the unity of the church to the life of each person. Paul first describes life without the knowledge of God: a darkened understanding, a hardened heart, and giving oneself up to lust (verses 18–19). The words “not so” in verse 20 mark the turn: the readers are people who have learned Christ. Verses 22 to 24 say three things in the picture of changing clothes: put off the old self, be made new in the mind, and put on the new self. The new self is created in the likeness of God, which recalls Genesis 1:27.
 
-## 脱去旧人，穿上新人 | Put off the old, put on the new
+## 新人的样子（25–32 节） | What the new self looks like (verses 25–32)
 
-保罗说，要“脱去你们从前行为上的旧人”，“又要将你们的心志改换一新，并且穿上新人；这新人是照着神的形像造的，有真理的仁义和圣洁”（弗 4:22-24）。“衣服的主线：从无花果树叶到洁白的细麻衣”一课讲了“脱下”和“穿上”的画面。<br>
-Paul says to “put away, as concerning your former way of life, the old man,” and “be renewed in the spirit of your mind, and put on the new man, who in the likeness of God has been created in righteousness and holiness of truth” (Ephesians 4:22-24). The lesson on the clothing thread explores this picture of putting off and putting on.
-
-## 新人的样子 | What the new self looks like
-
-接着保罗列出几样具体的事：<br>
-Paul then lists several concrete things:
-
-- “你们要弃绝谎言，各人与邻舍说实话”（弗 4:25）。<br>
-  “Therefore putting away falsehood, speak truth each one with his neighbor” (Ephesians 4:25).
-- “生气却不要犯罪；不可含怒到日落，也不可给魔鬼留地步”（弗 4:26-27）。<br>
-  Be angry and do not sin; “Don’t let the sun go down on your wrath, and don’t give place to the devil” (Ephesians 4:26-27).
-- “从前偷窃的，不要再偷；总要劳力，亲手做正经事，就可有余分给那缺少的人”（弗 4:28）。<br>
-  “Let him who stole steal no more; but rather let him labor, producing with his hands something that is good, that he may have something to give to him who has need” (Ephesians 4:28).
-- “污秽的言语一句不可出口，只要随事说造就人的好话，叫听见的人得益处”（弗 4:29）。<br>
-  “Let no corrupt speech proceed out of your mouth, but only what is good for building others up as the need may be, that it may give grace to those who hear” (Ephesians 4:29).
-- “不要叫神的圣灵担忧”（弗 4:30）。<br>
-  “Don’t grieve the Holy Spirit of God” (Ephesians 4:30).
-
-最后一节说：“并要以恩慈相待，存怜悯的心，彼此饶恕，正如神在基督里饶恕了你们一样。”（弗 4:32）。我们饶恕人，是因为先被神饶恕了。<br>
-The last verse says, “And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you” (Ephesians 4:32). We forgive because God first forgave us.
+最后一段把“脱去”和“穿上”落到具体的事上。每一条几乎都是先说不要做什么，再说要做什么，有的还给出理由。弃绝谎言，说实话，因为我们互相为肢体（25 节）。生气却不要犯罪，不可含怒到日落（26–27 节）。不再偷窃，亲手做工，好分给缺少的人（28 节）。污秽的话不出口，只说造就人的好话（29 节）。除掉苦毒和恼恨，以恩慈相待，彼此饶恕（31–32 节）。第 30 节夹在中间，提醒读者这些事和圣灵有关：他们受了圣灵的印记，不要叫圣灵担忧。全章最后一句给出饶恕的根据：神在基督里先饶恕了我们。<br>
+The last part brings “put off” and “put on” down to particular things. Almost every item says first what not to do, then what to do, and some add a reason. Put away falsehood and speak the truth, because we are members of one another (verse 25). Be angry and do not sin, and do not let the sun go down on your anger (verses 26–27). Steal no longer, but work with your own hands, so as to have something to give to those in need (verse 28). Let no corrupt talk come out, only what builds others up (verse 29). Put away bitterness and rage, be kind to one another, and forgive one another (verses 31–32). Verse 30 stands in the middle and reminds readers that these things concern the Spirit: they were sealed with the Holy Spirit and should not grieve him. The last sentence of the chapter gives the ground of forgiveness: God in Christ forgave us first.

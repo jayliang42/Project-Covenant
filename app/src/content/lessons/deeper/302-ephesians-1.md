@@ -36,9 +36,6 @@ study:
 hard:
   q: { zh: "“拣选”和“预定”是什么意思？", en: "What do “chose” and “predestined” mean?" }
   a: { zh: "基督徒主要有三种读法。改革宗传统认为，神在永恒里拣选了具体的人，这是他们相信的原因。阿民念和卫斯理传统认为，神预先知道谁会相信，并拣选在基督里的人。还有一些解经者强调，这里说的是神拣选了一个群体，就是在基督里的教会，个人因信进入其中。三种读法都认为得救出于恩典，都认为这段话是用来赞美的。保罗没有用它回答“谁没有被拣选”。", en: "Christians read this in three main ways. The Reformed tradition holds that God chose particular people in eternity, and that this is why they believe. The Arminian and Wesleyan traditions hold that God foreknew who would believe and chose those who are in Christ. Other interpreters stress that the text speaks of a people, the church in Christ, which a person enters by faith. All three agree that salvation is by grace and that the passage is given for praise. Paul does not use it to answer who was left out." }
-reflect:
-  - { zh: "保罗在信的开头先赞美神。在你向神求以前，你可以先为哪些属灵的福气感谢他？", en: "Paul begins his letter with praise. Before you ask God for anything, what spiritual blessings could you thank him for?" }
-  - { zh: "保罗求神“照明你们心中的眼睛”。你最希望在哪方面更清楚地认识神？", en: "Paul prays that “the eyes of your hearts” would be enlightened. In what way do you most want to know God more clearly?" }
 check:
   - q: { zh: "第 3 到 14 节反复出现的一句话是什么？", en: "Which phrase keeps returning in verses 3 to 14?" }
     options:
@@ -63,39 +60,32 @@ check:
     explain: { zh: "3–14 节是赞美，15–23 节是祷告。信徒的生活要到第 4 章才讲。", en: "Verses 3–14 are praise and 15–23 are prayer. The believers' way of life comes only in chapter 4." }
 ---
 
-## 一段长长的赞美 | A long burst of praise
+## 问安（1–2 节） | Greeting (verses 1–2)
 
-保罗写信给以弗所的信徒，问安以后，就说：“愿颂赞归与我们主耶稣基督的父神！他在基督里曾赐给我们天上各样属灵的福气”（弗 1:3）。从第 3 节到第 14 节，原文多半被看作一个很长的句子，像一口气说不完的感谢。“在基督里”“在他里面”这样的话一再出现。<br>
-Writing to the believers in Ephesus, Paul greets them and then says, “Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavenly places in Christ” (Ephesians 1:3). Verses 3 to 14 are often described as one long sentence in the original, like thanks that cannot stop for breath. Phrases such as “in Christ” and “in him” come up again and again.
+保罗说自己是“奉神旨意”作使徒的，又称收信的人为“圣徒”。这里的圣徒指所有在基督耶稣里的人。他用“恩惠”和“平安”问安，这两样都从父神和主耶稣基督而来。<br>
+Paul says he is an apostle “through the will of God,” and he calls his readers “saints.” Saints here means all who are in Christ Jesus. He greets them with grace and peace, and both come from God the Father and the Lord Jesus Christ.
 
-## 父神的拣选 | Chosen by the Father
+## 父的拣选（3–6 节） | The Father chooses (verses 3–6)
 
-“就如神从创立世界以前，在基督里拣选了我们，使我们在他面前成为圣洁，无有瑕疵；又因爱我们，就按着自己的意旨所喜悦的，预定我们借着耶稣基督得儿子的名分”（弗 1:4-5）。<br>
-“even as he chose us in him before the foundation of the world, that we would be holy and without defect before him in love, having predestined us for adoption as children through Jesus Christ to himself, according to the good pleasure of his desire” (Ephesians 1:4-5).
+第 3 节是全段的总题：神“在基督里”赐下了各样属灵的福气。4 到 6 节先讲父所做的事，用了两个动词：“拣选”和“预定”。拣选的时间是“创立世界以前”，目的是叫我们在他面前成为圣洁。预定的内容是叫我们得儿子的名分。保罗说，神这样做是因为爱，是照他自己所喜悦的。这一小段以称赞神的恩典结束（6 节）。拣选和预定怎样理解，基督徒有不同的读法，本课的“难点”列出了主要的三种。<br>
+Verse 3 states the theme of the whole passage: God has given every spiritual blessing “in Christ.” Verses 4 to 6 speak first of what the Father has done, with two verbs: he chose and he predestined. The choosing was “before the foundation of the world,” and its purpose is that we would be holy before him. What he predestined is our adoption as children. Paul says God did this out of love and according to his own good pleasure. This part ends with praise of God's grace (verse 6). Christians read choosing and predestining in different ways, and the hard spot in this lesson sets out the three main ones.
 
-“拣选”和“预定”怎样理解，基督徒之间有不同的看法：有人认为是神从永远就拣选了特定的人；有人认为是神预先知道谁会相信；也有人强调这里讲的主要是神在基督里拣选了一群人。各种看法都承认，得救是出于神的恩典。“神的主权和人的选择”一课介绍了这些看法；“得儿子的名分：成为神的儿女”一课讲“儿子的名分”。<br>
-Christians understand “choosing” and “predestining” in different ways: some hold that God chose particular people from eternity; some that God foreknew who would believe; others stress that the text speaks mainly of God choosing a people in Christ. All these views agree that salvation comes from God's grace. The lesson on God's sovereignty and human choice introduces these views, and the lesson on adoption discusses becoming God's children.
+## 子的救赎（7–12 节） | The Son redeems (verses 7–12)
 
-## 爱子的救赎 | Redeemed in the Beloved
+第 7 节转到爱子所做的事：我们借着他的血得蒙救赎，过犯得以赦免。保罗接连两次形容恩典的多：恩典是“丰富”的，是“充充足足”赏给我们的（7–8 节）。接着他讲到神让我们知道的“奥秘”（9 节）。奥秘的内容写在第 10 节：到了日期满足的时候，天上地上的一切都要在基督里同归于一。所以救赎从个人的过犯得赦免开始，一直通到万有的归一。11 到 12 节说“我们”在基督里得了基业，这一小段又以神的荣耀得着称赞结束。<br>
+Verse 7 turns to what the beloved Son has done: through his blood we have redemption and the forgiveness of our trespasses. Paul describes the abundance of grace twice in a row: it is rich, and God made it abound toward us (verses 7–8). Then he speaks of the “mystery” God has made known to us (verse 9). Verse 10 says what the mystery is: in the fullness of the times, everything in heaven and on earth will be summed up in Christ. So redemption begins with one person's trespasses forgiven and reaches as far as the gathering of all things. Verses 11 and 12 say that “we” were given an inheritance in Christ, and this part too ends with the praise of God's glory.
 
-“我们借这爱子的血得蒙救赎，过犯得以赦免，乃是照他丰富的恩典”（弗 1:7）。神“叫我们知道他旨意的奥秘”：“在日期满足的时候，使天上、地上、一切所有的都在基督里面同归于一”（弗 1:9-10）。神的计划，最后是要叫万有在基督里合而为一。<br>
-“in whom we have our redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace” (Ephesians 1:7). God has made “known to us the mystery of his will”: “to sum up all things in Christ, the things in the heavens and the things on the earth, in him” (Ephesians 1:9-10). God's plan is ultimately to bring all things together in Christ.
+## 圣灵的印记（13–14 节） | The Spirit seals (verses 13–14)
 
-## 圣灵的印记 | Sealed with the Spirit
+第 13 节的主语从“我们”换成了“你们”。保罗列出三步：听见真理的道，信了基督，受了圣灵为印记。印记表明一样东西属于谁。第 14 节又用了一个图画：圣灵是得基业的“凭据”。和合本在这里加了小字，说原文是“质”，就是先交付的一部分，用来保证其余的将来一定给足。这一小段第三次以神的荣耀得着称赞结束。回头看 3 到 14 节，父拣选，子救赎，圣灵印证，三段都归到神的荣耀。<br>
+In verse 13 the subject changes from “we” to “you.” Paul names three steps: they heard the word of the truth, they believed in Christ, and they were sealed with the Holy Spirit. A seal shows whose a thing is. Verse 14 adds another picture: the Spirit is the “pledge” of our inheritance. The Chinese Union Version adds a note here that the original word means a pledge, a first part handed over to guarantee that the rest will be given in full. For the third time a part ends with the praise of God's glory. Looking back over verses 3 to 14, the Father chooses, the Son redeems, the Spirit seals, and all three parts end in God's glory.
 
-“你们既听见真理的道，就是那叫你们得救的福音，也信了基督，既然信他，就受了所应许的圣灵为印记”（弗 1:13）。印记表明属于谁。保罗说，圣灵是“我们得基业的凭据”（弗 1:14），就像一笔预付的定金，保证将来的产业。<br>
-“In him you also, having heard the word of the truth, the Good News of your salvation—in whom, having also believed, you were sealed with the promised Holy Spirit” (Ephesians 1:13). A seal shows ownership. Paul says the Spirit is “a pledge of our inheritance” (Ephesians 1:14), like a deposit guaranteeing what is still to come.
+## 为读者祷告（15–19 节） | A prayer for the readers (verses 15–19)
 
-这一段里，父神拣选，圣子救赎，圣灵印证；每一段都以“使他的荣耀得着称赞”这类话作结（弗 1:6、12、14）。<br>
-In this passage the Father chooses, the Son redeems, and the Spirit seals; each part ends with words like “to the praise of his glory” (Ephesians 1:6, 12, 14).
+第 15 节的“因此”把祷告和前面的赞美连了起来。保罗听见他们的信心和爱心，就不住地感谢神。他求的主要是一件事：叫他们“真知道他”（17 节）。18 到 19 节把这件事分成三样：神的恩召带来怎样的指望，神在圣徒中的基业有怎样丰盛的荣耀，神向信的人显出的能力有多么浩大。这三样读者都已经有了。保罗求的是他们心中的眼睛被照明，能看见自己已经有的。<br>
+The words “for this cause” in verse 15 join the prayer to the praise before it. Paul has heard of their faith and their love, and he does not stop giving thanks to God. He asks for one thing above all: that they may have “the knowledge of him” (verse 17). Verses 18 and 19 divide this into three: the hope that God's calling brings, the riches of the glory of his inheritance in the saints, and the greatness of his power toward those who believe. The readers already have all three. Paul asks that the eyes of their hearts be enlightened, so that they see what they already have.
 
-## 照明心中的眼睛 | Eyes of the heart enlightened
+## 基督在万有之上（20–23 节） | Christ over all things (verses 20–23)
 
-赞美之后，保罗为他们祷告，求神“将那赐人智慧和启示的灵赏给你们，使你们真知道他，并且照明你们心中的眼睛”（弗 1:17-18）。他求的是让他们知道三件事：神的恩召有何等指望，神在圣徒中的基业有何等丰盛的荣耀，神向信的人所显的能力是何等浩大（弗 1:18-19）。<br>
-After the praise, Paul prays that God “may give to you a spirit of wisdom and revelation in the knowledge of him, having the eyes of your hearts enlightened” (Ephesians 1:17-18). He asks that they may know three things: the hope of God's calling, the riches of the glory of his inheritance in the saints, and the greatness of his power toward those who believe (Ephesians 1:18-19).
-
-这能力，就是神使基督“从死里复活，叫他在天上坐在自己的右边”的能力（弗 1:20）。神“又将万有服在他的脚下，使他为教会作万有之首”（弗 1:22）。<br>
-This is the power God worked when he raised Christ “from the dead and made him to sit at his right hand in the heavenly places” (Ephesians 1:20). God “put all things in subjection under his feet, and gave him to be head over all things for the assembly” (Ephesians 1:22).
-
-“读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙”一课接着读下去。<br>
-The lesson on Ephesians 2 reads on.
+保罗接着说明这能力有多大。神用它叫基督从死里复活，又叫他坐在自己的右边（20 节）。第 21 节列出各样执政的、掌权的，基督都“远超过”他们，今世如此，来世也如此。第 22 节说万有都服在他的脚下，这话呼应诗篇 8:6。最后两节把基督和教会连在一起：他是教会的头，教会是他的身体（22–23 节）。叫基督复活、升高的能力，就是神向信的人显出的那能力。<br>
+Paul then shows how great this power is. With it God raised Christ from the dead and seated him at his right hand (verse 20). Verse 21 lists every kind of rule and authority, and Christ is “far above” them all, in this age and in the age to come. Verse 22 says that all things are put under his feet, which echoes Psalm 8:6. The last two verses join Christ and the church: he is the head of the church, and the church is his body (verses 22–23). The power that raised and exalted Christ is the same power God shows toward those who believe.

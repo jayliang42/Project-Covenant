@@ -49,6 +49,12 @@ class Headings(unittest.TestCase):
         body = "## 全章（1–60 节）| Whole chapter (verses 1–60)\n"
         self.assertTrue(any("verse 60" in m for m in rules.check_headings(lesson(), body)))
 
+    def test_a_range_in_another_chapter_is_present_but_not_measured(self):
+        body = ("## 开头（9:42–50）| Opening (9:42–50)\n\n"
+                "## 全章（1–52 节）| Whole chapter (verses 1–52)\n")
+        self.assertEqual(rules.check_headings(lesson(), body), [])
+        self.assertEqual(rules.heading_verses("## 一段（10:13–16）| A part (10:13–16)", 10), set(range(13, 17)))
+
     def test_verse_numbers_in_the_body(self):
         body = "门徒责备人（13 节），后来又争论（99 节）。<br>\nThe disciples rebuked them.\n"
         self.assertEqual(len(rules.check_verse_numbers(lesson(), body)), 1)

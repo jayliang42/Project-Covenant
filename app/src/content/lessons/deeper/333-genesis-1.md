@@ -36,59 +36,58 @@ study:
 hard:
   q: { zh: "“六日”是六个二十四小时吗？", en: "Are the six days six periods of twenty-four hours?" }
   a: { zh: "相信圣经的基督徒有几种读法。有人按字面读，认为是六个普通的日子，地球很年轻。有人认为“日”指很长的时期，和地球古老的看法相容。有人认为这一章用一周的框架，按主题来安排创造的工作，重点在谁造了世界和为什么造，没有打算给出时间表。也有人强调它是在和古代近东的创世故事对话。几种读法都承认神是创造主，人有他的形像。“科学和信仰一定有冲突吗？”一课谈了相关的问题。", en: "Christians who hold to Scripture read this in several ways. Some read six ordinary days and a young earth. Some take the days as long ages, compatible with an old earth. Some see a week used as a frame to arrange the works of creation by theme, with the weight on who made the world and why, and no timetable intended. Others stress its conversation with the creation stories of the ancient Near East. All these readings confess God as Creator and humankind as made in his image. The lesson on science and faith takes up related questions." }
-reflect:
-  - { zh: "神“看着是好的”，一再出现在这一章里。今天你在受造的世界里，看见了什么好的？", en: "“God saw that it was good” appears again and again in this chapter. What good have you noticed in creation today?" }
-  - { zh: "每个人都有神的形像。这会怎样改变你看待一个你不喜欢的人？", en: "Every person bears God's image. How might this change the way you see someone you find hard to like?" }
 check:
-  - q: { zh: "前三天和后三天是怎样对应的？", en: "How do the first three days match the last three?" }
+  - type: order
+    q: { zh: "按第 3–27 节的先后，把神所造的排好。", en: "Put what God made in the order of verses 3–27." }
+    items:
+      - { zh: "光", en: "Light" }
+      - { zh: "旱地和菜蔬", en: "Dry land and plants" }
+      - { zh: "日月星辰", en: "Sun, moon and stars" }
+      - { zh: "鱼和飞鸟", en: "Fish and birds" }
+      - { zh: "地上的活物和人", en: "Land animals and human beings" }
+    explain: { zh: "光在头一日，旱地和菜蔬在第三日，光体在第四日，鱼和鸟在第五日，地上的活物和人在第六日。", en: "Light is on the first day, dry land and plants on the third, the lights on the fourth, fish and birds on the fifth, land animals and people on the sixth." }
+  - q: { zh: "前三日和后三日是怎样对应的？", en: "How do the first three days match the next three?" }
     options:
-      - { zh: "前三天分开并预备出空间，后三天把这些空间装满", en: "The first three divide and prepare spaces; the last three fill them" }
-      - { zh: "前三天造人，后三天造动物", en: "Humankind in the first three, animals in the last three" }
-      - { zh: "两者没有关系", en: "They are unrelated" }
+      - { zh: "前三日分出地方，后三日把它装满", en: "The first three make places; the next three fill them" }
+      - { zh: "前三日造出活物，后三日给它起名", en: "The first three make creatures; the next three name them" }
+      - { zh: "前三日和后三日讲的是同样的事", en: "The two sets tell the same events twice" }
     answer: 0
-    explain: { zh: "光对光体，天和水对飞鸟和鱼，地对走兽和人。", en: "Light matches the lights; sky and sea match birds and fish; land matches animals and humankind." }
-  - q: { zh: "这一章把日月叫作“光体”，有什么用意？", en: "What is the point of calling sun and moon “lights”?" }
+    explain: { zh: "光对光体，水和天空对鱼和飞鸟，旱地对地上的活物和人。第 2 节说的空虚混沌就这样被分开、装满。", en: "Light matches the lights, waters and sky match fish and birds, dry land matches land animals and people. The formless and empty earth of verse 2 is divided and filled." }
+  - q: { zh: "第四日只把日月叫作“大光”“小光”，并说明它们的用处。这样写说明什么？", en: "The fourth day calls the sun and moon only the greater and lesser light and states their uses. What does this show?" }
     options:
-      - { zh: "它们是受造之物，有神指定的用处，不是神明", en: "They are created things with a use God assigned, not gods" }
-      - { zh: "作者不知道它们的名字", en: "The writer did not know their names" }
-      - { zh: "为了押韵", en: "For the sake of rhyme" }
+      - { zh: "它们是神造的，用处由神定", en: "God made them and set their uses" }
+      - { zh: "它们比别的受造之物尊贵", en: "They rank above other creatures" }
+      - { zh: "它们掌管着人一生的祸福", en: "They rule human fortunes" }
     answer: 0
-    explain: { zh: "见创世记 1:14-18。", en: "See Genesis 1:14-18." }
-  - q: { zh: "神造人以后，怎样评价他所造的一切？", en: "After making humankind, how does God judge all that he has made?" }
-    options:
-      - { zh: "甚好", en: "Very good" }
-      - { zh: "还不够好", en: "Not yet good enough" }
-      - { zh: "只有人是好的", en: "Only humankind is good" }
-    answer: 0
-    explain: { zh: "见创世记 1:31。", en: "See Genesis 1:31." }
+    explain: { zh: "14–18 节说光体是神造的，是神摆在天空的，为要分昼夜、作记号、定节令。它们是受造之物。", en: "Verses 14–18 say the lights were made by God and set in the sky by God, to divide day from night and to mark signs and seasons. They are created things." }
 ---
 
-## 起初 | In the beginning
+## 起初（1–2 节） | In the beginning (verses 1–2)
 
-“起初，神创造天地。”（创 1:1）。圣经没有先证明神存在，开头就说神是创造者。“地是空虚混沌，渊面黑暗；神的灵运行在水面上。”（创 1:2）。约翰福音也用“太初”开头：“万物是借着他造的”（约 1:3）。<br>
-“In the beginning, God created the heavens and the earth” (Genesis 1:1). The Bible does not begin by proving that God exists; it begins by naming him as Creator. “The earth was formless and empty. Darkness was on the surface of the deep and God’s Spirit was hovering over the surface of the waters” (Genesis 1:2). John's Gospel also opens with “In the beginning”: “All things were made through him” (John 1:3).
+圣经的第一句话的主语是神。这一章没有论证神存在，也没有讲神从哪里来，它从神的作为讲起。第 2 节描写地起初的样子，用了三个说法：空虚混沌，渊面黑暗，水。接下来的六日正是对着这三样说的：神造出光，把水分开，又把空虚的地装满。这一节还说神的灵运行在水面上，神从一开始就在场。<br>
+The subject of the Bible's first sentence is God. The chapter does not argue that God exists or say where he came from; it begins with what he does. Verse 2 describes the earth at first in three ways: formless and empty, dark over the deep, and covered with water. The six days that follow answer these three: God makes light, divides the waters, and fills the empty earth. The verse also says that God's Spirit was moving over the waters, so God is present from the start.
 
-## 神说，就有了 | God spoke, and it was so
+## 前三日：分开（3–13 节） | The first three days: dividing (verses 3–13)
 
-神说“要有光”，就有了光；神看光是好的（创 1:3-4）。这一章一再说“神说……事就这样成了”。诗篇说：“诸天借耶和华的命而造；万象借他口中的气而成。”（诗 33:6）。希伯来书说：“我们因着信，就知道诸世界是借神话造成的”（来 11:3）。<br>
-God said, “Let there be light,” and there was light, and God saw that the light was good (Genesis 1:3-4). The chapter says again and again that God spoke and it was so. The psalm says, “By Yahweh’s word, the heavens were made: all their army by the breath of his mouth” (Psalm 33:6). Hebrews says, “By faith, we understand that the universe has been framed by the word of God” (Hebrews 11:3).
+每一日的写法几乎一样：神说，事就这样成了，神看着是好的，有晚上，有早晨。神只用说话就造成了，诗篇 33:6 和希伯来书 11:3 都这样讲。前三日里，神做的主要是“分开”：头一日分开光和暗，第二日把水分为上下，第三日叫水聚在一处，露出旱地。神还给分出来的东西起名：昼、夜、天、地、海。第三日有两件事，旱地露出来以后，地又长出菜蔬和树木，所以这一日两次说“神看着是好的”（10、12 节）。<br>
+Each day is told in almost the same way: God said, it was so, God saw that it was good, there was evening and there was morning. God makes things simply by speaking, as Psalm 33:6 and Hebrews 11:3 also say. In the first three days God's main work is dividing: on the first day light from darkness, on the second the waters above from the waters below, and on the third the waters are gathered so that dry land appears. God also names what he has divided: day, night, sky, earth and seas. The third day has two works, for after the dry land appears the earth brings out plants and trees, and so the day says twice that God saw that it was good (verses 10 and 12).
 
-## 分开和装满 | Shaping and filling
+## 后三日：装满（14–25 节） | The next three days: filling (verses 14–25)
 
-第 2 节说地是“空虚混沌”。接下来的六日里，读者可以看到两组：前三日神分开光暗、天和水、海和地；后三日神造日月星辰、鱼和鸟、走兽和人，把前三日的空间装满。日月星辰也是神造的，只是“管昼”“管夜”的光（创 1:16）。<br>
-Verse 2 says the earth was “formless and empty.” Over the next six days readers can see two groups: in the first three days God separates light from darkness, sky from water, and sea from land; in the second three he makes sun, moon, and stars, fish and birds, animals and people, filling the spaces made in the first three. Even the sun, moon, and stars are made by God, lights to rule the day and the night (Genesis 1:16).
+后三日和前三日一一对应。第四日造光体，对着头一日的光。第五日造鱼和飞鸟，对着第二日分开的水和天空。第六日造地上的活物，对着第三日的旱地。前三日预备出地方，后三日把这些地方装满。第四日没有说出太阳和月亮的名字，只叫它们“大光”和“小光”。经文说它们是神造的，是神摆在天空的，用处也是神定的：分昼夜，作记号，定节令（14–18 节）。第五日第一次出现“赐福”：神赐福给水里和空中的活物，叫它们滋生繁多（22 节）。“各从其类”一再出现，受造的世界是有次序的。<br>
+The next three days match the first three one by one. The fourth day makes the lights, answering the light of the first day. The fifth day makes fish and birds, answering the waters and sky divided on the second day. The sixth day makes the living creatures of the land, answering the dry ground of the third day. The first three days prepare the places, and the next three fill them. The fourth day does not give the sun and moon their names; it calls them only the greater light and the lesser light. The text says that God made them, that God set them in the sky, and that God gave them their uses: to divide day from night, to be signs, and to mark seasons (verses 14–18). On the fifth day blessing appears for the first time: God blesses the creatures of the water and the air and tells them to multiply (verse 22). The words “after their kind” come again and again, and the created world has an order.
 
-## 照着神的形像 | In God's image
+## 照着神的形像（26–31 节） | In the image of God (verses 26–31)
 
-神说要照着自己的形像造人，使他们管理全地。然后，“神就照着自己的形像造人，乃是照着他的形像造男造女。”（创 1:26-27）。神赐福给他们，叫他们生养众多、治理这地（创 1:28）。男人和女人都有神的形像，都被托付照管受造的世界。<br>
-God said, “Let’s make man in our image, after our likeness.” Then “God created man in his own image. In God’s image he created him; male and female he created them” (Genesis 1:26-27). God blessed them and told them to be fruitful and to care for the earth (Genesis 1:28). Men and women alike bear God's image and are entrusted with the care of creation.
+造人的写法和前面不同。前面都是“神说，要有”，这里神先说出自己的打算（26 节）。第 27 节三次说到“造”，两次说到“形像”，并且说明男人和女人都是照着神的形像造的。经文没有解释“形像”是什么，只把它和一个任务连在一起：管理海里、空中和地上的活物（26、28 节）。神赐福给人，像赐福给鱼和鸟一样，又加上“治理这地”。29 到 30 节说，神把菜蔬和果子赐给人作食物，把青草赐给走兽和飞鸟：人和动物吃的都是神给的。第 31 节是第七次说“好”，这一次是“甚好”，说的是神所造的一切。<br>
+The making of human beings is told differently from what came before. Before, God said, “Let there be”; here God first states what he intends (verse 26). Verse 27 speaks of creating three times and of the image twice, and it says plainly that male and female are both made in the image of God. The text does not explain what the image is; it ties it to a task: to rule over the creatures of the sea, the air and the land (verses 26 and 28). God blesses human beings as he blessed the fish and the birds, and adds that they are to subdue the earth. Verses 29 and 30 say that God gives plants and fruit to people for food and green plants to the animals and birds: what people and animals eat is given by God. Verse 31 is the seventh time the chapter says “good,” and this time it is “very good,” said of everything God had made.
 
-## 甚好，和第七日 | Good beyond measure, and the seventh day
+## 第七日（2:1–3） | The seventh day (2:1–3)
 
-“神看着一切所造的都甚好。”（创 1:31）。整个受造的世界，在神眼中是好的。“到第七日，神造物的工已经完毕，就在第七日歇了他一切的工，安息了。神赐福给第七日，定为圣日”（创 2:2-3）。<br>
-God saw everything he had made, and it was good beyond measure (Genesis 1:31). The whole creation is good in God's eyes. “On the seventh day God finished his work which he had done; and he rested on the seventh day from all his work which he had done. God blessed the seventh day, and made it holy” (Genesis 2:2-3).
+这一段要读到下一章的头三节才完整。第七日神歇了一切的工，赐福给这一日，定它为圣日。前六日每一日都以“有晚上，有早晨”结束，第七日没有这句话。出埃及记 20:8–11 讲安息日的诫命，用的就是这里的理由。<br>
+The passage is complete only when the first three verses of the next chapter are read. On the seventh day God rested from all his work, blessed the day, and made it holy. Each of the six days ends with “there was evening and there was morning,” and the seventh day has no such line. Exodus 20:8–11 gives this as the reason for the Sabbath commandment.
 
 ## 怎样理解“六日” | How to understand the six days
 
-基督徒对创世记 1 章的“日”有几种理解：有人认为是六个二十四小时的日子；有人认为每一“日”代表一段很长的时间；也有人认为这一章用“六日一周”的结构来讲神创造的次序和意义，重点不在时间长短。这些看法都相信神是创造者。<br>
-Christians understand the “days” of Genesis 1 in several ways: some see six twenty-four-hour days; some take each “day” as a long period of time; others think the chapter uses the framework of a six-day week to present the order and meaning of creation, with less focus on duration. All these views hold that God is the Creator.
+基督徒对创世记 1 章的“日”有几种理解：有人认为是六个二十四小时的日子；有人认为每一“日”代表一段很长的时间；也有人认为这一章用“六日一周”的结构来讲神创造的次序和意义，重点不在时间长短。这些看法都相信神是创造者。本课的“难点”对这几种读法有更多说明。<br>
+Christians understand the “days” of Genesis 1 in several ways: some take them as six twenty-four-hour days; some take each “day” as a long period of time; others hold that the chapter uses the frame of a six-day week to tell the order and meaning of God's creating, with no stress on the length of time. All these views confess God as Creator. The hard spot in this lesson says more about these readings.

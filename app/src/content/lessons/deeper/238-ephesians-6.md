@@ -36,72 +36,61 @@ study:
 hard:
   q: { zh: "保罗对“作仆人的”说话，是不是在赞成奴隶制？", en: "Paul addresses slaves. Is he endorsing slavery?" }
   a: { zh: "这里的“仆人”指罗马社会里的奴隶。保罗没有在这封信里要求废除这个制度，他是在教导已经处在其中的信徒怎样活。他同时说了当时少有人说的话：主人和奴隶在天上有同一位主，他并不偏待人，主人不可威吓奴隶。后来的基督徒对这些经文读法不同，有人用它们为奴隶制辩护，也有人根据人人有神的形像和在基督里合一的教导推动废奴。“圣经支持奴隶制吗？”一课讨论了这个问题。", en: "The word refers to slaves in Roman society. In this letter Paul does not call for an end to the institution; he teaches believers already within it how to live. He also says what few then said: master and slave have the same Lord in heaven, who shows no partiality, and masters must give up threatening. Later Christians read such texts differently. Some used them to defend slavery; others, drawing on the image of God in every person and unity in Christ, worked for abolition. The lesson on the Bible and slavery takes up the question." }
-reflect:
-  - { zh: "这几样“军装”里，你现在最需要“穿上”哪一样？为什么？", en: "Of these pieces of armor, which do you most need to “put on” now? Why?" }
-  - { zh: "保罗在军装之后紧接着讲祷告。你可以为哪一位正在争战的弟兄姊妹祷告？", en: "Right after the armor, Paul speaks of prayer. Which brother or sister in a struggle could you pray for?" }
 check:
-  - q: { zh: "按第 12 节，信徒争战的对象是谁？", en: "According to verse 12, against whom do believers struggle?" }
+  - q: { zh: "按第 12 节，信徒争战的对象是谁？", en: "According to verse 12, whom do believers struggle against?" }
     options:
-      - { zh: "属灵气的恶势力，不是属血气的人", en: "Spiritual forces of evil, not flesh and blood" }
-      - { zh: "意见不同的弟兄姊妹", en: "Fellow believers who disagree" }
-      - { zh: "不信的邻居", en: "Unbelieving neighbors" }
+      - { zh: "属灵气的恶势力", en: "Spiritual forces of evil" }
+      - { zh: "意见不同的信徒", en: "Believers who disagree" }
+      - { zh: "不信主的邻居", en: "Unbelieving neighbours" }
     answer: 0
-    explain: { zh: "见以弗所书 6:12。所以保罗给的装备是真理、公义、福音、信德、救恩和神的道。", en: "See Ephesians 6:12. So the equipment he names is truth, righteousness, the Good News, faith, salvation and the word of God." }
+    explain: { zh: "第 12 节说争战的对象不是属血气的人，所以保罗给的装备是真理、公义、福音、信德和神的道。", en: "Verse 12 says the struggle is not against flesh and blood, so the armor Paul gives is truth, righteousness, the gospel, faith and the word of God." }
   - q: { zh: "军装里用来进攻的是哪一件？", en: "Which piece of the armor is for attack?" }
     options:
-      - { zh: "圣灵的宝剑，就是神的道", en: "The sword of the Spirit, which is the word of God" }
-      - { zh: "信德的藤牌", en: "The shield of faith" }
+      - { zh: "圣灵的宝剑", en: "The sword of the Spirit" }
+      - { zh: "信德的盾牌", en: "The shield of faith" }
       - { zh: "救恩的头盔", en: "The helmet of salvation" }
     answer: 0
-    explain: { zh: "见以弗所书 6:17。其余几件都是防护用的。", en: "See Ephesians 6:17. The other pieces protect." }
-  - q: { zh: "讲完军装以后，保罗紧接着嘱咐什么？", en: "What does Paul urge straight after the armor?" }
+    explain: { zh: "第 17 节说宝剑就是神的道。带子、护心镜、鞋、盾牌和头盔都是防护用的。", en: "Verse 17 says the sword is the word of God. The belt, breastplate, shoes, shield and helmet all protect." }
+  - q: { zh: "保罗在监里请读者为他求什么（19–20 节）？", en: "From prison, what does Paul ask the readers to pray for (verses 19–20)?" }
     options:
-      - { zh: "靠着圣灵随时多方祷告，也为众圣徒和他祈求", en: "Praying at all times in the Spirit, for all the saints and for him" }
-      - { zh: "独自退到旷野去", en: "Withdrawing alone to the wilderness" }
-      - { zh: "不必再警醒", en: "No further need to watch" }
+      - { zh: "能放胆讲明福音", en: "Boldness to make the gospel known" }
+      - { zh: "能早日得着释放", en: "An early release" }
+      - { zh: "能少受一些苦楚", en: "Less suffering" }
     answer: 0
-    explain: { zh: "见以弗所书 6:18-20。祷告没有对应哪一件军装，它贯穿整套装备。", en: "See Ephesians 6:18-20. Prayer matches no single piece; it runs through all of them." }
+    explain: { zh: "保罗两次说到“放胆”。他带着锁链，求的仍然是把福音讲明，没有提自己的处境。", en: "Paul speaks of boldness twice. In chains, he still asks to make the gospel plain and says nothing of his own situation." }
 ---
 
-## 靠着主刚强 | Strong in the Lord
+## 儿女和父亲（1–4 节） | Children and fathers (verses 1–4)
 
-“我还有末了的话：你们要靠着主，倚赖他的大能大力作刚强的人。要穿戴神所赐的全副军装，就能抵挡魔鬼的诡计”（弗 6:10-11）。<br>
-“Finally, be strong in the Lord, and in the strength of his might. Put on the whole armor of God, that you may be able to stand against the wiles of the devil” (Ephesians 6:10-11).
+保罗接着 5:21 以下的话，讲家里的第二种关系。他直接对儿女说话，可见儿女也在听这封信的会众当中。听从父母的理由有两个：这是理所当然的，这也是诫命。第 2 节引的是十诫里的一条，见出埃及记 20:12。对父亲的话也有两面：不要惹儿女的气，要照着主的教训养育他们（4 节）。儿女有本分，父亲同样有本分。<br>
+Paul continues from 5:21 onward with the second relationship in the household. He speaks to children directly, so children were among those who heard the letter read. He gives two reasons for obeying parents: it is right, and it is a commandment. Verse 2 quotes one of the Ten Commandments, found in Exodus 20:12. His word to fathers also has two sides: do not provoke your children, and bring them up in the Lord's instruction (verse 4). Children have a duty, and fathers have one as well.
 
-刚强的来源在主那里，军装也是“神所赐的”。保罗说，信徒的争战对象是黑暗中的属灵势力，并不是属血气的人（弗 6:12）。所以，基督徒不把身边的人当作敌人。<br>
-The source of strength is the Lord, and the armor is God's gift. Paul says that believers' struggle is against spiritual forces of darkness, and against no human being of flesh and blood (Ephesians 6:12). So Christians do not treat the people around them as the enemy.
+## 仆人和主人（5–9 节） | Slaves and masters (verses 5–9)
 
-## 站立得住 | To stand
+这一段先对仆人说了四节，再对主人说了一节。对仆人的话反复指向基督：听从主人要像听从基督，作事要像基督的仆人，像是服事主（5–7 节）。第 8 节说，为奴的和自主的都要从主得赏赐。第 9 节对主人说“也是一理”，又禁止他们威吓人，理由是主人和仆人在天上同有一位主，他不偏待人。保罗这样写是不是赞成奴隶制，本课的“难点”有说明。<br>
+This part gives four verses to slaves and then one to masters. The words to slaves point again and again to Christ: obey as you would obey Christ, work as slaves of Christ, serve as serving the Lord (verses 5–7). Verse 8 says that slave and free alike will receive their reward from the Lord. Verse 9 tells masters to “do the same,” and forbids them to threaten, because master and slave have the same Lord in heaven, and he shows no partiality. The hard spot in this lesson discusses whether Paul is approving of slavery here.
 
-“所以，要拿起神所赐的全副军装，好在磨难的日子抵挡仇敌，并且成就了一切，还能站立得住”（弗 6:13）。这段话里多次出现“站立”或“站稳”。保罗没有要信徒到处寻找属灵的敌人，他要他们在难处中站稳。<br>
-“Therefore put on the whole armor of God, that you may be able to withstand in the evil day, and having done all, to stand” (Ephesians 6:13). The word “stand” recurs in this passage. Paul does not ask believers to go looking for spiritual enemies; he asks them to stand firm in hard times.
+## 靠着主刚强（10–13 节） | Be strong in the Lord (verses 10–13)
 
-## 六样装备 | Six pieces of equipment
+第 10 节的“末了的话”把全书带到结尾。刚强的来源在主那里，军装也是“神所赐的”，这话在 11 节和 13 节各说了一次。第 12 节说明对手是谁：是执政的、掌权的属灵势力，属血气的人不在其内。所以信徒不把身边的人当作仇敌。和合本的小字说，“争战”原文是“摔跤”，这是贴身的较量。这一段的目标是“站立得住”，保罗在 11、13、14 节一再说到抵挡和站稳。<br>
+The “finally” of verse 10 brings the letter to its close. Strength comes from the Lord, and the armor too is “of God,” as verses 11 and 13 each say. Verse 12 says who the opponents are: spiritual rulers and authorities, and flesh and blood are not among them. So believers do not treat the people around them as enemies. The Chinese Union Version notes that the word for “struggle” means wrestling, a contest at close quarters. The aim of this part is to stand, and in verses 11, 13 and 14 Paul speaks again and again of withstanding and standing firm.
 
-“所以要站稳了，用真理当作带子束腰，用公义当作护心镜遮胸，又用平安的福音当作预备走路的鞋穿在脚上。此外，又拿着信德当作盾牌，可以灭尽那恶者一切的火箭；并戴上救恩的头盔，拿着圣灵的宝剑，就是神的道”（弗 6:14-17）。<br>
-“Stand therefore, having the utility belt of truth buckled around your waist, and having put on the breastplate of righteousness, and having fitted your feet with the preparation of the Good News of peace, above all, taking up the shield of faith, with which you will be able to quench all the fiery darts of the evil one. And take the helmet of salvation, and the sword of the Spirit, which is the word of God” (Ephesians 6:14-17).
+## 六样装备（14–17 节） | Six pieces of armor (verses 14–17)
 
-这些图画大多来自以赛亚书。以赛亚说，神自己“以公义为铠甲……以拯救为头盔”（赛 59:17）；又说：“那报佳音，传平安……这人的脚登山何等佳美！”（赛 52:7）。信徒穿上的，是神自己的装备。<br>
-Many of these images come from Isaiah. Isaiah says that God himself “put on righteousness as a breastplate, and a helmet of salvation on his head” (Isaiah 59:17), and, “How beautiful on the mountains are the feet of him who brings good news, who publishes peace” (Isaiah 52:7). What believers put on is God's own armor.
+保罗列出六样：真理的带子，公义的护心镜，平安福音的鞋，信德的盾牌，救恩的头盔，圣灵的宝剑。前五样都是防护用的，只有宝剑可以进攻，保罗说它就是神的道。耶稣在旷野受试探的时候，三次用经上的话回答（太 4:1-11）。这些图画有的出自以赛亚书：那里说神自己以公义为铠甲，以拯救为头盔（赛 59:17），又说到报佳音、传平安之人的脚（赛 52:7）。信徒穿上的是神自己的装备。每一样指向的也都是神所赐的：真理、公义、福音、救恩和神的道。<br>
+Paul lists six pieces: the belt of truth, the breastplate of righteousness, the shoes of the gospel of peace, the shield of faith, the helmet of salvation, and the sword of the Spirit. The first five protect, and only the sword can attack; Paul says it is the word of God. When Jesus was tempted in the wilderness, he answered three times with words of Scripture (Matthew 4:1-11). Some of these pictures come from Isaiah: there God himself puts on righteousness as a breastplate and salvation as a helmet (Isaiah 59:17), and the feet of the one who brings good news of peace are named (Isaiah 52:7). What believers put on is God's own armor. Each piece also points to something God gives: truth, righteousness, the gospel, salvation and the word of God.
 
-- **真理和公义**：诚实地生活，行事正直。<br>
-  **Truth and righteousness**: living with integrity and doing what is right.
-- **平安的福音**：随时预备好把和平的好消息带给别人。<br>
-  **The gospel of peace**: being ready to carry the good news of peace to others.
-- **信德的盾牌**：在怀疑、控告和试探来的时候，信靠神的应许。<br>
-  **The shield of faith**: trusting God's promises when doubts, accusations, and temptations come.
-- **救恩的头盔和圣灵的宝剑**：记得自己已经蒙救赎，并且用神的话回应试探，像耶稣在旷野那样（太 4:1-11）。<br>
-  **The helmet of salvation and the sword of the Spirit**: remembering that we are redeemed, and answering temptation with God's word, as Jesus did in the wilderness (Matthew 4:1-11).
+## 随时多方祷告（18–20 节） | Praying at all times (verses 18–20)
 
-## 随时多方祷告 | Praying at all times
+讲完军装，保罗接着讲祷告。祷告没有对应哪一件军装，它贯穿整套装备。第 18 节一连用了几个表示“全部”的说法：随时，多方，警醒不倦，为众圣徒。然后保罗请读者为他祈求。他求的是能放胆讲明福音，没有求早日得释放（19–20 节）。他称自己是“带锁链的使者”：使者本来代表君王说话，这一位使者却带着锁链。<br>
+After the armor Paul speaks of prayer. Prayer is not matched to any one piece; it runs through the whole. Verse 18 piles up words for “all”: at all times, with all kinds of prayer, with all perseverance, for all the saints. Then Paul asks the readers to pray for him. What he asks for is boldness to make the gospel known, and he does not ask for an early release (verses 19–20). He calls himself “an ambassador in chains”: an ambassador speaks for a king, and this one wears chains.
 
-军装之后，保罗紧接着说：“靠着圣灵，随时多方祷告祈求；并要在此警醒不倦，为众圣徒祈求”（弗 6:18）。他也请他们为自己祷告，使他能“放胆开口讲明福音的奥秘”（弗 6:19）。保罗写这封信时，是“带锁链的使者”（弗 6:20）。<br>
-Right after the armor, Paul says, “with all prayer and requests, praying at all times in the Spirit, and being watchful to this end in all perseverance and requests for all the saints” (Ephesians 6:18). He asks them to pray for him too, that he might “make known with boldness the mystery of the Good News” (Ephesians 6:19). As he wrote, he was “an ambassador in chains” (Ephesians 6:20).
+## 结语（21–24 节） | Closing words (verses 21–24)
 
-## 一点提醒 | A word of care
+送信的人是推基古，他要把保罗的景况告诉读者，也要安慰他们（21–22 节）。信的结尾和开头一样，是平安和恩惠（23–24 节，对照 1:2）。<br>
+The letter is carried by Tychicus, who will tell the readers how Paul is and will comfort them (verses 21–22). The letter ends as it began, with peace and grace (verses 23–24; compare 1:2).
+
+## 一点提醒 | A word of caution
 
 圣经说有属灵的争战，但不是每一种难处都要看成邪灵作祟。身体和心理的疾病需要医治；如果你或身边的人有持续的情绪低落、焦虑或其他困扰，请寻求医生或专业辅导的帮助，同时也请教会一同祷告。<br>
-Scripture speaks of a spiritual struggle, yet not every difficulty should be read as the work of evil spirits. Physical and mental illnesses need treatment; if you or someone near you faces ongoing low mood, anxiety, or other struggles, please seek help from a doctor or a professional counsellor, and ask the church to pray as well.
-
-“天使、魔鬼和属灵的争战：圣经说了什么”一课讲属灵的争战，“逐卷导读：以弗所书”一课介绍全书，“读以弗所书 2 章：本乎恩，也因着信；拆毁了中间隔断的墙”一课读以弗所书的另一章。<br>
-The lesson on angels, the devil, and spiritual warfare discusses the spiritual struggle, the book guide to Ephesians introduces the whole letter, and the lesson on Ephesians 2 reads another chapter of the letter.
+Scripture speaks of spiritual warfare, but not every difficulty should be put down to evil spirits. Illnesses of body and mind need treatment; if you or someone near you has lasting low mood, anxiety or other distress, please seek help from a doctor or a professional counsellor, and ask the church to pray with you.

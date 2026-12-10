@@ -174,9 +174,15 @@ def check_pairing(fm: dict, body: str) -> list[str]:
         if not x.get("en"):
             probs.append("reflect missing en")
     for q in fm.get("check", []) or []:
-        if not q["q"].get("en") or any(not o.get("en") for o in q["options"]):
+        kind = q.get("type", "choice")
+        texts = [q["q"]] if q.get("q") or kind == "choice" else []
+        texts += list(q.get("options") or []) + list(q.get("items") or [])
+        texts += [side for p in q.get("pairs") or [] for side in (p.get("left") or {}, p.get("right") or {})]
+        if q.get("blank"):
+            texts.append(q["blank"])
+        if any(not (t or {}).get("en") for t in texts):
             probs.append("check missing en")
-        if q["answer"] >= len(q["options"]):
+        if kind == "choice" and q.get("answer", 0) >= len(q.get("options") or []):
             probs.append("answer out of range")
         if q.get("explain") and not q["explain"].get("en"):
             probs.append("explain missing en")

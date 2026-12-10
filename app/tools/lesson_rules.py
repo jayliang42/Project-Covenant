@@ -122,15 +122,18 @@ def headings(body: str) -> list[str]:
     return [line for line in body.split("\n") if line.startswith("## ")]
 
 
-def heading_verses(h: str) -> set[int] | None:
-    """Verses a single-chapter heading names, e.g. （13–16 节） -> {13..16}. None when it names no range."""
+def heading_verses(h: str, chapter: int | None = None) -> set[int] | None:
+    """Verses a heading names in the lesson's chapter, e.g. （13–16 节） -> {13..16}. None when it names no range.
+
+    A range in another chapter, such as （52:13–15） in a lesson on chapter 53, counts as present but adds no verses.
+    """
     m = _ZH_RANGE.search(h.split("|")[0])
     if not m:
         return None
     if m.group(1):
         a, b = int(m.group(1)), int(m.group(2) or m.group(1))
         return set(range(a, b + 1))
-    if m.group(3) and not m.group(5):
+    if m.group(3) and not m.group(5) and (chapter is None or int(m.group(3)) == chapter):
         a = int(m.group(4))
         b = int(m.group(6) or a)
         return set(range(a, b + 1))
@@ -150,8 +153,9 @@ def check_headings(fm: dict, body: str) -> list[str]:
         n = verse_counts()[sc[0]][sc[1] - 1]
         seen: set[int] = set()
         for h in hs:
-            seen |= {v for v in (heading_verses(h) or set()) if 1 <= v <= n}
-            bad = [v for v in (heading_verses(h) or set()) if v > n]
+            named = heading_verses(h, sc[1]) or set()
+            seen |= {v for v in named if 1 <= v <= n}
+            bad = [v for v in named if v > n]
             if bad:
                 out.append(f"heading names verse {max(bad)}; the chapter has {n}")
         if len(seen) < 0.8 * n:
