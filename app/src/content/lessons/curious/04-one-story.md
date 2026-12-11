@@ -35,6 +35,13 @@ check:
       - { zh: "从亚伯拉罕蒙召开始，到耶稣复活结束", en: "From Abraham's call to Jesus' resurrection" }
     answer: 1
     explain: { zh: "《创世记》第 1–2 章和《启示录》第 21–22 章首尾呼应，中间讲的是从创造走到新创造的过程。", en: "Genesis 1–2 and Revelation 21–22 open and close the story, and everything between follows the path from one to the other." }
+  - q: { zh: "按这一课，今天跟随耶稣的人处在故事的哪一幕？", en: "According to this lesson, which act of the story are followers of Jesus in today?" }
+    options:
+      - { zh: "第四幕：耶稣在地上的工作", en: "Act 4: Jesus' work on earth" }
+      - { zh: "第五幕：教会把好消息带到万国", en: "Act 5: the church carries the good news to the nations" }
+      - { zh: "第六幕：天地更新，神与人同住", en: "Act 6: heaven and earth renewed, God living with people" }
+    answer: 1
+    explain: { zh: "这一课说，第五幕到《使徒行传》第 28 章并没有结束，今天跟随耶稣的人仍然在第五幕里。", en: "The lesson says Act 5 did not end with Acts 28, and everyone who follows Jesus today is still in Act 5." }
 further:
   - label: { zh: "圣经时间线一页速览", en: "Bible Timeline Cheat Sheet" }
     path: Bible_Timeline/Bible_Timeline_Cheat_Sheet.md

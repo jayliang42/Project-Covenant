@@ -40,6 +40,13 @@ check:
       - { zh: "神赦免罪孽，把律法写在人心上", en: "God forgives sin and writes the law on hearts" }
     answer: 2
     explain: { zh: "西奈的律法本身是圣洁良善的，但刻在石版上的律法改变不了人刚硬的心。新约借着基督的血和圣灵的内住，带来赦罪和内心的更新。", en: "The Sinai law is holy and good, but a law written on stone tablets could not change hard hearts. The New Covenant brings forgiveness and inward renewal through Christ's blood and the indwelling Spirit." }
+  - q: { zh: "保罗在加拉太书 3:17 怎样讲西奈的律法和亚伯拉罕之约的关系？", en: "In Galatians 3:17, how does Paul relate the Sinai law to the covenant with Abraham?" }
+    options:
+      - { zh: "四百三十年后才有的律法，不能废掉神先前所立的约", en: "The law, which came 430 years later, cannot cancel the covenant God made before" }
+      - { zh: "律法一来，先前向亚伯拉罕所立的约就作废了", en: "Once the law came, the earlier covenant with Abraham was cancelled" }
+      - { zh: "律法和亚伯拉罕之约是同一年在西奈山上立的", en: "The law and the covenant with Abraham were both made at Sinai in the same year" }
+    answer: 0
+    explain: { zh: "保罗说，四百三十年以后才有的律法，“不能……废掉”神先前向亚伯拉罕所立的约（加 3:17）。各传统怎样理解这几个约之间的关系，正文后面有介绍。", en: "Paul says that the law, which came 430 years later, cannot cancel the covenant God made earlier with Abraham (Galatians 3:17). The lesson goes on to show how the traditions read the relation between the covenants." }
 further:
   - label: { zh: "圣经中的圣约（双语专题）", en: "Covenants of the Bible (Bilingual)" }
     path: Bible_Timeline/Bible_Covenants_Bilingual.md

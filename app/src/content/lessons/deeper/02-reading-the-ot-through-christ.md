@@ -30,6 +30,13 @@ check:
       - { zh: "只看新约有没有引用这段经文", en: "Only check whether the New Testament quotes it" }
     answer: 0
     explain: { zh: "预表（Typology）的根据是真实的历史和圣约的结构。它不能绕开经文原来的意思。", en: "Biblical typology rests on real history and on the structure of the covenants. It cannot bypass what the passage originally meant." }
+  - q: { zh: "这一课说，读旧约的人常有哪两种偏差？", en: "According to this lesson, what two mistakes do readers of the Old Testament often make?" }
+    options:
+      - { zh: "只当道德故事读；脱离上下文牵强附会", en: "Reading it only as moral stories; allegorizing without context" }
+      - { zh: "只读新约引用过的段落；跳过律法书的条例", en: "Reading only passages the New Testament quotes; skipping the laws" }
+      - { zh: "只按字面去读；只读有神迹的那些故事", en: "Reading only literally; reading only the miracle stories" }
+    answer: 0
+    explain: { zh: "第一种把亚伯拉罕、摩西、大卫只当作好榜样；第二种不管经文原来在讲什么，看见木头就说是十字架。新约作者示范的读法是先尊重经文原意，再看它怎样指向基督。", en: "The first treats Abraham, Moses and David only as good examples; the second ignores what a passage is about and calls every piece of wood the cross. The New Testament writers first respect the passage's own meaning and then show how it points to Christ." }
 further:
   - label: { zh: "借着基督读圣经（双语讲道研读笔记）", en: "Reading Scripture Through Christ" }
     path: Bilingual_Notes/2026-02-04_Wednesday_Reading_Scripture_Through_Christ.md

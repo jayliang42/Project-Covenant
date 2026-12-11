@@ -35,6 +35,13 @@ check:
       - { zh: "直接证明圣经所记大卫做过的每一件事", en: "It proves everything the Bible says David did" }
     answer: 1
     explain: { zh: "铭文能说明这个王朝在历史上存在。它的神学意义要从圣经文本去理解。这两件事要分开说。", en: "The inscription shows that the dynasty existed in history. Its theological meaning has to be drawn from the biblical text. The two should be kept separate." }
+  - q: { zh: "考古材料和圣经记载对不上的时候（例如耶利哥），这一课建议怎样说？", en: "When archaeology and the biblical account do not line up (Jericho, for example), what does this lesson suggest saying?" }
+    options:
+      - { zh: "说清楚哪些是发掘出来的、哪些是推测、哪些还不知道", en: "Say clearly what was excavated, what is inference, and what is not yet known" }
+      - { zh: "认定考古学家一定挖错了地方，这些结果不必理会", en: "Assume the archaeologists dug in the wrong place and ignore the results" }
+      - { zh: "认定圣经的这段记载因此不可信，整卷书都不必读", en: "Conclude the account is unreliable and the whole book need not be read" }
+    answer: 0
+    explain: { zh: "这一课说，遇到对不上或证据不足的地方，要分清发掘出来的事实、推测和目前还不知道的部分。背景相符不等于神迹已被证明，对不上也不等于已被推翻。", en: "The lesson says that where the evidence does not line up or is too thin, one should separate what was excavated, what is inference, and what is still unknown. A matching background does not prove a miracle, and a mismatch does not settle the question either." }
 further:
   - label: { zh: "史料与考古旁证索引", en: "Historical & Archaeological Evidence Index" }
     path: Bible_Timeline/史料与考古旁证索引.md

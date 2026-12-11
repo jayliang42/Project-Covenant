@@ -35,6 +35,13 @@ check:
       - { zh: "观察 → 解释 → 应用", en: "Observe → Interpret → Apply" }
     answer: 2
     explain: { zh: "先看清经文说了什么、对当时的听众是什么意思，再谈今天的应用，才不会把自己的想法硬塞进圣经。", en: "Seeing what the text says and meant in context first keeps us from reading our own wishes into it." }
+  - q: { zh: "如果漏读了几天，这一课建议怎样做？", en: "If you miss a few days, what does this lesson suggest?" }
+    options:
+      - { zh: "不用补读，也不用自责，从今天接着读", en: "Do not make them up or blame yourself; carry on from today" }
+      - { zh: "先把漏掉的章节都补读完，再往下读", en: "First read all the missed chapters, then go on" }
+      - { zh: "从这卷书的第一章重新开始读起", en: "Start the book again from chapter one" }
+    answer: 0
+    explain: { zh: "这一课说，读经是为了认识神，读经计划只是一个帮助，所以漏了几天就从今天接着读。", en: "The lesson says we read the Bible to know God and a reading plan is only a help, so after missing a few days you simply carry on from today." }
 further:
   - label: { zh: "读经工具箱：归纳法、文体与常见误区", en: "Bible Reading Toolkit: Method, Genres & Pitfalls" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md

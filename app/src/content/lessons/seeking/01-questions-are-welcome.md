@@ -40,6 +40,13 @@ check:
       - { zh: "“你不要再问了”", en: "“Stop asking”" }
     answer: 1
     explain: { zh: "《约翰福音》里多次有人被邀请“来看”。这卷书请读者自己来查考。", en: "In the Gospel of John, people are invited more than once to \"come and see.\" The book asks readers to look into it for themselves." }
+  - q: { zh: "这一课分出了哪两种怀疑？", en: "What two kinds of doubt does this lesson describe?" }
+    options:
+      - { zh: "找借口的怀疑和求真的怀疑", en: "Doubt as an excuse and doubt that seeks the truth" }
+      - { zh: "对神的怀疑和对教会的怀疑", en: "Doubt about God and doubt about the church" }
+      - { zh: "年轻人的怀疑和年长者的怀疑", en: "The doubts of the young and the doubts of the old" }
+    answer: 0
+    explain: { zh: "找借口的怀疑并不想知道答案；求真的怀疑觉得这件事重要，所以认真查考证据。这条路径是为第二种人准备的。", en: "Doubt as an excuse does not want an answer; doubt that seeks the truth thinks the matter important and examines the evidence. This path is written for the second kind." }
 further:
   - label: { zh: "《求真寻道：约翰福音研经问答》使用指南", en: "John Study & Inquiry Guide" }
     path: Book_Studies/求真寻道_约翰福音研经问答_使用指南.md

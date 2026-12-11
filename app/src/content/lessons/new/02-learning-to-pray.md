@@ -30,6 +30,13 @@ check:
       - { zh: "不要关上门，一个人在内屋里祷告", en: "Don't shut the door and pray alone" }
     answer: 1
     explain: { zh: "天父看重真实的信心和关系，不看重表演和重复的话。", en: "The Father values real trust and relationship, and does not value performance or empty repetition." }
+  - q: { zh: "按这一课，主祷文后半段教我们为哪三件事祷告？", en: "According to this lesson, what three things does the second half of the Lord's Prayer teach us to pray for?" }
+    options:
+      - { zh: "日用的饮食、饶恕与和好、胜过试探", en: "Daily bread, forgiveness and reconciliation, strength in temptation" }
+      - { zh: "身体健康、工作顺利、家人平安", en: "Good health, success at work, a safe family" }
+      - { zh: "教会兴旺、国家太平、天下和平", en: "A growing church, a peaceful country, world peace" }
+    answer: 0
+    explain: { zh: "耶稣先教我们仰望神：神的名、神的国、神的旨意。后半段才为三件具体的事祷告：日用的饮食，饶恕与和好，在试探中得蒙保守。", en: "Jesus first teaches us to look to God: his name, his kingdom, his will. Only then does the prayer turn to three needs: daily bread, forgiveness and reconciliation, and protection in temptation." }
 further:
   - label: { zh: "主祷文双语细读", en: "The Lord's Prayer (Bilingual Study)" }
     path: Bible_Timeline/Lords_Prayer_Bilingual.md
