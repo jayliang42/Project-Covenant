@@ -276,7 +276,8 @@ def _fm_strings(x):
 
 
 def check_verse_quotes(fm: dict, body: str) -> list[str]:
-    """In a chapter-reading lesson, “…”（12 节） and “…” (verse 12) must be wording from that verse of the chapter.
+    """In a chapter-reading lesson, “…”（12 节） and “…” (verse 12) must be wording from that verse of the chapter,
+    and “…”（3:16） and “…” (3:16) wording from that chapter and verse of the lesson's own book.
 
     check_quotes covers quotations that name their book; these name only a verse of the lesson's own chapter.
     The body and the front matter (summary, study questions, hard spot, quiz) are both checked.
@@ -310,6 +311,27 @@ def check_verse_quotes(fm: dict, body: str) -> list[str]:
                     continue
                 segs = [cjk(x) for x in re.split(r"……|…", q) if cjk(x)]
                 if not any(all(x in t for x in segs) for t in (plain, noted)):
+                    out.append(f"quote not in {book} {spec}: “{q}”")
+            # “…”（49:5-7）: a chapter and verse of the lesson's own book, with no book name.
+            for m in re.finditer(r"“([^”]{4,})”[^“”（\n]{0,4}（(\d+)[:：](\d+)(?:\s*[–-]\s*(\d+))?）", text):
+                q = m.group(1)
+                spec = f"{m.group(2)}:{m.group(3)}" + (f"-{m.group(4)}" if m.group(4) else "")
+                plain, noted = read(spec, "zh"), read(spec, "zh", True)
+                if plain is None or noted is None:
+                    continue
+                segs = [cjk(x) for x in re.split(r"……|…", q) if cjk(x)]
+                if not any(all(x in t for x in segs) for t in (plain, noted)):
+                    out.append(f"quote not in {book} {spec}: “{q}”")
+        if n != 0:
+            en_text = text if n != 1 else "\n".join(ln for ln in text.split("\n") if re.match(r"[A-Z“\"(]", ln))
+            for m in re.finditer(r"“([^”]{8,})”[^“”(\n]{0,6}\((\d+):(\d+)(?:\s*[–-]\s*(\d+))?\)", en_text):
+                q = m.group(1)
+                spec = f"{m.group(2)}:{m.group(3)}" + (f"-{m.group(4)}" if m.group(4) else "")
+                vt = read(spec, "en")
+                if vt is None:
+                    continue
+                segs = [" ".join(words(x)) for x in re.split(r"\.\.\.|…", q)]
+                if not all(x in vt for x in segs if x):
                     out.append(f"quote not in {book} {spec}: “{q}”")
         if n != 0 and first == last:
             if n == 1:

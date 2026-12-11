@@ -184,6 +184,23 @@ class VerseQuotes(unittest.TestCase):
         finally:
             check_lessons._verses = real
 
+    def test_chapter_and_verse_without_book(self):
+        import check_lessons
+
+        real = check_lessons._verses
+        seen = []
+        def fake(book, spec, lang, keep_notes=False):
+            seen.append((book, spec))
+            return check_lessons.zhcore("耶稣说：愿你平安。") if lang == "zh" else "jesus said peace be with you"
+        check_lessons._verses = fake
+        try:
+            fm = {"title": {"zh": "读约翰福音 20：平安", "en": "Reading John 20: Peace"}}
+            body = "前面说过“你们来看看”（14:27）。<br>\nEarlier he said “look at this” (14:27).\n"
+            self.assertEqual(len(check_lessons.check_verse_quotes(fm, body)), 2)
+            self.assertIn(("John", "14:27"), seen)
+        finally:
+            check_lessons._verses = real
+
     def test_wrong_quotes_are_reported(self):
         probs = self.run_check("耶稣说：你们看。", "Jesus said, Look.")
         self.assertEqual(len(probs), 2, probs)

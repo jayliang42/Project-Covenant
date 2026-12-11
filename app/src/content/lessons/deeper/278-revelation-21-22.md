@@ -29,7 +29,7 @@ study:
     - { zh: "22:1-5 和创世记 2–3 章有哪些对应？", en: "What correspondences with Genesis 2–3 appear in 22:1-5?" }
   interpret:
     - { zh: "城里“没有殿”（21:22）。在一本这样看重圣殿的圣经里，这说明了什么？", en: "The city has no temple (21:22). In a Bible that so values the temple, what does this show?" }
-    - { zh: "“看哪，我将一切都更新了”（21:5）：是造一个全新的世界，还是把旧的更新？两种理解有什么不同？", en: "“Behold, I make all things new” (21:5): a brand-new world, or the old made new? What difference does it make?" }
+    - { zh: "“看哪，我将一切都更新了”（21:5）：是造一个全新的世界，还是把旧的更新？两种理解有什么不同？", en: "“Behold, I am making all things new” (21:5): a brand-new world, or the old made new? What difference does it make?" }
   apply:
     - { zh: "你最盼望新天新地里的哪一样？", en: "What do you most long for in the new heaven and earth?" }
     - { zh: "知道将来“不再有眼泪”，怎样影响你今天面对悲伤的方式？", en: "How does knowing there will be no more tears shape the way you face grief today?" }
