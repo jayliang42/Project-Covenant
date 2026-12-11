@@ -1,3 +1,4 @@
+// The home page now fetches the per-course files in [track]/. This whole-path file stays for older cached pages.
 import type { APIRoute } from 'astro';
 import { loadTracks } from '../../../lib/content';
 import { TRACK_ORDER } from '../../../config';

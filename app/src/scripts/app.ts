@@ -283,10 +283,11 @@ async function renderForYou(s: State, primaryNextId?: string) {
     .map(([id]) => id)[0];
   const anchorId = s.last || recentDoneId || primaryNextId;
 
-  // Curated links live in data/related/<track>.json; only the tracks we need are fetched.
+  // Curated links live in data/related/<track>/<course>.json; only the courses we need are fetched.
+  const course = (id: string) => `${trackOf(id)}/${byId.get(id)?.lesson.unit || ''}`;
   const anchors = [anchorId, recentDoneId !== anchorId ? recentDoneId : undefined].filter(Boolean) as string[];
   const bridgeSets = await Promise.all(
-    anchors.map((id) => getJson<Record<string, Bridge[]>>(`data/related/${trackOf(id)}.json`).then((m) => m[id] || [])),
+    anchors.map((id) => getJson<Record<string, Bridge[]>>(`data/related/${course(id)}.json`).then((m) => m[id] || [])),
   );
   if (run !== forYouRun) return;
 
@@ -320,7 +321,7 @@ async function renderForYou(s: State, primaryNextId?: string) {
     return;
   }
   const sums = await Promise.all(
-    [...new Set(picks.map((p) => p.track.id))].map((t) => getJson<Record<string, Text>>(`data/summaries/${t}.json`)),
+    [...new Set(picks.map((p) => course(p.lesson.id)))].map((c) => getJson<Record<string, Text>>(`data/summaries/${c}.json`)),
   );
   if (run !== forYouRun) return;
   const summary = Object.assign({}, ...sums) as Record<string, Text>;
