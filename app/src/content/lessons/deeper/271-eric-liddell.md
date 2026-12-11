@@ -41,9 +41,9 @@ check:
     explain: { zh: "据大英百科全书，100 米是他最强的项目，但决赛在星期日，他没有参加。", en: "According to Britannica, the 100 metres was his strongest event, but he did not run because the final was on a Sunday." }
   - q: { zh: "利德尔在潍县集中营里做了哪些事？", en: "What did Liddell do in the Weihsien camp?" }
     options:
-      - { zh: "被日军安排去管理仓库", en: "Was assigned to run the storehouse" }
+      - { zh: "被日军安排去管理营里的仓库", en: "Was assigned to run the camp's storehouse" }
       - { zh: "教孩子数学和科学，带运动和查经", en: "Taught children math and science, led sports and Bible study" }
-      - { zh: "组织大家设法逃出集中营", en: "Organized an escape" }
+      - { zh: "组织营里的人设法逃出集中营", en: "Organized the prisoners to escape the camp" }
     answer: 1
     explain: { zh: "据《中国基督教人物传记辞典》，孩子们叫他“埃里克叔叔”。", en: "According to the Biographical Dictionary of Chinese Christianity, the children called him “Uncle Eric.”" }
 ---

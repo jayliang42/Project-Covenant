@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "使徒行传 2:42 说，初代信徒恒心遵守哪几件事？", en: "According to Acts 2:42, what did the first believers continue in?" }
     options:
-      - { zh: "读书、工作、休息、各样娱乐", en: "Study, work, rest, all kinds of leisure" }
+      - { zh: "读书、工作、休息，还有各样娱乐", en: "Study, work, rest, all kinds of leisure" }
       - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "Apostles' teaching, fellowship, breaking bread, prayer" }
       - { zh: "禁食、守节期、献祭、去朝圣", en: "Fasting, keeping feasts, sacrifice, going on pilgrimage" }
     answer: 1

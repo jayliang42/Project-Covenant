@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "拉玛拜在饥荒中做了什么？", en: "What did Ramabai do during the famine?" }
     options:
-      - { zh: "写信请求殖民政府开仓赈灾", en: "Petitioned the government for relief" }
+      - { zh: "写信请求英国殖民政府开仓赈灾", en: "Petitioned the British colonial government for relief" }
       - { zh: "到乡村收容数以千计的妇女和孩子", en: "Took in thousands of women and children from villages" }
-      - { zh: "到英国募款，暂时离开印度", en: "Went to England to raise funds" }
+      - { zh: "暂时离开印度，到英国为灾民募款", en: "Left India for a time to raise funds in England" }
     answer: 1
     explain: { zh: "据记载，1896 年饥荒时，她坐牛车走访马哈拉施特拉的村庄，把数以千计的妇女和孩子带到她的机构。", en: "In the 1896 famine she toured villages in Maharashtra by bullock cart and brought thousands of women and children to her mission." }
   - q: { zh: "拉玛拜把圣经译成了哪一种语言？", en: "Into which language did Ramabai translate the Bible?" }

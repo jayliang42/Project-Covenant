@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "约翰说他写这本书的目的是什么？", en: "What does John say is the purpose of his book?" }
     options:
-      - { zh: "记录犹太人从古到今的历史", en: "To record Jewish history" }
+      - { zh: "详细记录犹太人从古到今的历史", en: "To record Jewish history in detail from ancient times" }
       - { zh: "叫人信耶稣是基督，因他的名得生命", en: "That people believe and have life in his name" }
-      - { zh: "教人遵守摩西全部的律法", en: "To teach all of Moses' law" }
+      - { zh: "教人一条不漏地遵守摩西全部的律法", en: "To teach every last command of Moses' law" }
     answer: 1
     explain: { zh: "约翰福音 20:31 说，记这些事要叫你们信耶稣是基督，是神的儿子，并且叫你们信了他，就可以因他的名得生命。", en: "John 20:31: these are written that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name." }
   - q: { zh: "施洗约翰看见耶稣的时候说什么？", en: "What did John the Baptist say when he saw Jesus?" }

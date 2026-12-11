@@ -35,8 +35,8 @@ check:
     explain: { zh: "耶稣说这穷寡妇所投的比众人还多，“因为他们都是自己有余，拿出来投在里头；但这寡妇是自己不足，把她一切养生的都投上了”（可 12:43-44）。她投的是两个小钱，就是一个大钱。", en: "Jesus said this poor widow gave more than all the others, for they gave out of their abundance, but she out of her poverty gave everything she had to live on (Mark 12:43-44). She gave two small coins." }
   - q: { zh: "这件事之前，耶稣警告门徒防备谁？", en: "Just before this, whom did Jesus warn his disciples about?" }
     options:
-      - { zh: "在圣殿里兑换银钱的商人", en: "Money-changers in the temple" }
-      - { zh: "向百姓收重税的税吏", en: "Tax collectors who overcharged" }
+      - { zh: "在圣殿外院兑换银钱、卖鸽子的商人", en: "Money-changers and dove-sellers in the temple court" }
+      - { zh: "向百姓多收重税的罗马税吏", en: "Roman tax collectors who overcharged the people" }
       - { zh: "侵吞寡妇家产、假意长祷的文士", en: "Scribes who devour widows' houses and make long prayers for show" }
     answer: 2
     explain: { zh: "耶稣刚警告门徒要防备文士：他们好穿长衣游行，喜爱人在街市上问他们安，“他们侵吞寡妇的家产，假意作很长的祷告”（可 12:38-40）。紧接着一个穷寡妇的奉献，形成强烈的对比。", en: "Jesus had just warned against the scribes who like long robes and greetings in the marketplace, who devour widows' houses and for a pretense make long prayers (Mark 12:38-40). Right after comes a poor widow's offering, a stark contrast." }

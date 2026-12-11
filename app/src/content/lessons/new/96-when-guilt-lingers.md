@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "约翰一书说，我们的心若责备我们，怎么样？", en: "According to 1 John, what is true if our heart condemns us?" }
     options:
-      - { zh: "我们要先惩罚自己，才能被赦免", en: "We must punish ourselves first" }
+      - { zh: "我们要先好好惩罚自己，然后才能被赦免", en: "We must punish ourselves first" }
       - { zh: "神比我们的心大，一切事没有不知道的", en: "God is greater than our heart and knows all" }
-      - { zh: "我们就不能再到神面前来了", en: "We can no longer come to God" }
+      - { zh: "我们从此就不能再到神面前来了", en: "We can never again come before God" }
     answer: 1
     explain: { zh: "约翰一书 3:20 说，我们的心若责备我们，神比我们的心大，一切事没有不知道的。罪疚感不是最后的判决，神的判断比我们的感觉大。若罪疚感长期压着你，也可以找牧者或辅导人员谈谈。", en: "1 John 3:20: if our heart condemns us, God is greater than our heart and knows all things. Guilt feelings are not the final verdict. If guilt weighs on you for a long time, consider talking with a pastor or counselor." }
   - q: { zh: "彼得三次不认主以后，复活的耶稣怎样对待他？", en: "After Peter denied him three times, how did the risen Jesus treat him?" }

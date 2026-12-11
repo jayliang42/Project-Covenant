@@ -31,8 +31,8 @@ check:
   - q: { zh: "根据《以弗所书》2:8-9，一个人得以与神和好（得救）的根基是什么？", en: "According to Ephesians 2:8–9, what is the basis on which a person is saved and reconciled to God?" }
     options:
       - { zh: "本乎神的恩典，借着信心领受，不靠功德", en: "By God's grace, received through faith, not by merit" }
-      - { zh: "靠自己先攒够道德积分，表现完美", en: "By earning enough moral credit" }
-      - { zh: "靠背诵足够多的神学名词", en: "By memorizing theological terms" }
+      - { zh: "靠自己先攒够道德积分，处处表现完美", en: "By earning enough moral credit" }
+      - { zh: "靠背诵足够多、足够难的神学名词", en: "By memorizing enough difficult theological terms" }
     answer: 0
     explain: { zh: "信心好比伸出空手，接受神在基督里白白赐下的恩典。它不是拿去换救恩的代价。", en: "Faith is like holding out an empty hand to receive the grace God freely gives in Christ. It is not a price paid for salvation." }
   - q: { zh: "圣经里的“悔改”（希腊文 metanoia）主要是什么意思？", en: "What is the main meaning of \"repentance\" (Greek metanoia) in the New Testament?" }

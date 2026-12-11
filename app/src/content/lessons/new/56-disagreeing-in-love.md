@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "罗马书 14:3 说吃的人和不吃的人应该怎样对待彼此？", en: "According to Romans 14:3, how should those who eat and those who don't treat each other?" }
     options:
-      - { zh: "不吃的人要离开那个教会", en: "Those who abstain must leave" }
+      - { zh: "不吃肉的人要离开那个教会", en: "Those who abstain from meat must leave the church" }
       - { zh: "互不轻看、互不论断，因为神已收纳他", en: "Neither despise nor judge; God has received him" }
-      - { zh: "所有人都必须吃一样的东西", en: "Everyone must eat the same" }
+      - { zh: "教会里所有人都必须吃一样的东西", en: "Everyone in the church must eat the same" }
     answer: 1
     explain: { zh: "罗马书 14:3 说，吃的人不可轻看不吃的人，不吃的人不可论断吃的人，因为神已经收纳他了。在不是根本的问题上，信徒可以有不同的做法，仍然彼此接纳。", en: "Romans 14:3: the one who eats should not despise the one who does not, and the one who abstains should not judge the one who eats, for God has received him. On secondary matters believers may differ and still accept one another." }
   - q: { zh: "保罗说知识和爱心有什么分别？", en: "How does Paul contrast knowledge and love?" }

@@ -40,9 +40,9 @@ check:
     explain: { zh: "声明肯定神的赐福可以包括健康和物质的福祉，也肯定勤劳；但拒绝把神的能力当成可以用话语、行为或仪式操纵的东西，也拒绝用“奉献金钱”取代悔改和信靠的呼召。", en: "The statement affirms that God's blessing can include health and material welfare, and affirms hard work; but it rejects treating God's power as something to be manipulated by words, actions, or rituals, and rejects replacing the call to repentance and faith with a call to give money." }
   - q: { zh: "希伯来书 11 章怎样描写一些有信心的人？", en: "How does Hebrews 11 describe some people of faith?" }
     options:
-      - { zh: "他们一生平安，没有受过逼迫", en: "They lived in peace without persecution" }
+      - { zh: "他们一生平安顺利，从来没有受过逼迫", en: "They lived in peace without persecution" }
       - { zh: "他们受苦飘流，仍因信得了美好的证据", en: "They suffered and wandered yet were commended for faith" }
-      - { zh: "他们因为信心大，后来都发了财", en: "Their great faith made them rich" }
+      - { zh: "他们因为信心大，后来都在地上发了财", en: "Their great faith made them rich" }
     answer: 1
     explain: { zh: "信心和贫穷、受苦可以同时存在。这和“信心够大就一定富足健康”的说法不合。", en: "Faith can coexist with poverty and suffering. This does not fit the claim that enough faith always brings wealth and health." }
 sources:

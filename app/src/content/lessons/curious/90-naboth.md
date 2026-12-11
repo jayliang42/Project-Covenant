@@ -35,9 +35,9 @@ check:
     explain: { zh: "拿伯说：“我敬畏耶和华，万不敢将我先人留下的产业给你”（王上 21:3）。按律法，地是耶和华的，各家的产业不可永卖（利 25:23）。亚哈其实愿意出好价钱或换更好的葡萄园（王上 21:2）。", en: "Naboth said, “May Yahweh forbid me, that I should give the inheritance of my fathers to you” (1 Kings 21:3). Under the law the land was Yahweh's and family inheritances were not to be sold permanently (Leviticus 25:23). Ahab had offered a good price or a better vineyard (1 Kings 21:2)." }
   - q: { zh: "亚哈听了以利亚的话以后怎样做？", en: "What did Ahab do after hearing Elijah's words?" }
     options:
-      - { zh: "把葡萄园还给拿伯的家人", en: "Returned the vineyard to Naboth's family" }
+      - { zh: "把葡萄园还给拿伯家里的人", en: "Returned the vineyard to Naboth's family" }
       - { zh: "撕裂衣服、禁食，在神面前自卑", en: "Tore his clothes, fasted and humbled himself" }
-      - { zh: "下令捉拿以利亚", en: "Ordered Elijah's arrest" }
+      - { zh: "下令全国捉拿先知以利亚", en: "Ordered the prophet Elijah hunted down" }
     answer: 1
     explain: { zh: "亚哈听了以利亚的话，就撕裂衣服，禁食，身穿麻布，睡卧也穿着。神对以利亚说，亚哈既在我面前自卑，他在世的日子我不降这祸（王上 21:27-29）。经文没有说他归还葡萄园。", en: "On hearing Elijah, Ahab tore his clothes, fasted and wore sackcloth, even sleeping in it. God told Elijah that since Ahab humbled himself, the disaster would not come in his days (1 Kings 21:27-29). The text does not say he returned the vineyard." }
 ---

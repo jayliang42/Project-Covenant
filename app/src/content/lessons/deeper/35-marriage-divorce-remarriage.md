@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "天主教会怎样看待离婚后在民法上再婚的信徒？", en: "How does the Catholic Church regard believers who divorce and remarry civilly?" }
     options:
-      - { zh: "一律开除教籍，不能再参加弥撒", en: "They are excommunicated and barred from Mass" }
+      - { zh: "一律开除教籍，以后不能再参加弥撒", en: "They are excommunicated and barred from Mass" }
       - { zh: "前婚若有效，新结合不被承认，一般不能领圣体", en: "If the first marriage was valid, the new union is not recognized and Communion is generally withheld" }
-      - { zh: "神父同意后，可以在教堂重新举行婚礼", en: "With a priest's consent they may marry again in church" }
+      - { zh: "只要神父同意，就可以在教堂重新举行婚礼", en: "With a priest's consent they may marry again in church" }
     answer: 1
     explain: { zh: "《天主教教理》第 1650 条这样说。2016 年的《爱的喜乐》提出在个别情况下陪伴和分辨，各地主教对它的解读不一。“婚姻无效”的宣告是说这次婚姻从一开始就没有有效成立，和离婚不同。", en: "Paragraph 1650 of the Catechism says this. Amoris laetitia (2016) called for accompaniment and discernment in individual cases, and bishops have interpreted it differently. A declaration of nullity states that a marriage was never validly contracted, which differs from divorce." }
   - q: { zh: "《威斯敏斯特信条》认为哪两种情况可以解除婚姻？", en: "According to the Westminster Confession, which two causes can dissolve a marriage?" }

@@ -35,8 +35,8 @@ check:
     explain: { zh: "吕底亚是卖紫色布的，素来敬拜神。“主就开导她的心，叫她留心听保罗所讲的话”（徒 16:14）。她和全家受洗以后，才请保罗一行人住在她家（徒 16:15）。", en: "Lydia, a seller of purple who worshiped God, listened; “the Lord opened her heart to listen to the things which were spoken by Paul” (Acts 16:14). Only after she and her household were baptized did she invite Paul's group to stay (Acts 16:15)." }
   - q: { zh: "禁卒问：“我当怎样行才可以得救？”保罗和西拉怎样回答？", en: "The jailer asked, “What must I do to be saved?” How did Paul and Silas answer?" }
     options:
-      - { zh: "你先放了我们，再受洗归主", en: "Free us first, then be baptized" }
-      - { zh: "你要悔改，离开罗马人的神", en: "Repent and leave the Roman gods" }
+      - { zh: "你先把我们放了，然后再受洗归主", en: "Free us first, then be baptized" }
+      - { zh: "你要悔改，离开罗马人所拜的神", en: "Repent and leave the Roman gods" }
       - { zh: "当信主耶稣，你和你一家都必得救", en: "Believe in the Lord Jesus, and you will be saved, you and your household" }
     answer: 2
     explain: { zh: "地震以后监门都开了，禁卒以为囚犯逃走，要自杀。保罗喊住他。禁卒问怎样得救，他们说：“当信主耶稣，你和你一家都必得救”（徒 16:31），当夜他和全家都受了洗。", en: "After the earthquake opened the prison doors, the jailer, thinking the prisoners had fled, was about to kill himself when Paul stopped him. Asked how to be saved, they said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household” (Acts 16:31), and that night he and his household were baptized." }

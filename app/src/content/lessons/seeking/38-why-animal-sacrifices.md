@@ -35,8 +35,8 @@ check:
     explain: { zh: "见利未记 5:7。利未记 5:11 还为更穷的人预备了细面。", en: "See Leviticus 5:7. Leviticus 5:11 also allowed fine flour for those even poorer." }
   - q: { zh: "希伯来书怎样看旧约的动物献祭？", en: "How does Hebrews regard Old Testament animal sacrifice?" }
     options:
-      - { zh: "动物献祭要在圣殿里永远继续", en: "Animal sacrifice must continue forever" }
-      - { zh: "旧约的献祭从来就没有任何意义", en: "Old Testament sacrifice was meaningless" }
+      - { zh: "动物献祭要在耶路撒冷圣殿里永远继续", en: "Animal sacrifice must continue forever" }
+      - { zh: "旧约的献祭从来就没有任何意义和作用", en: "Old Testament sacrifice was meaningless" }
       - { zh: "动物的血不能除罪，基督献了一次永远的祭", en: "Animal blood cannot remove sin; Christ offered one sacrifice forever" }
     answer: 2
     explain: { zh: "希伯来书 10:4 说，公牛和山羊的血断不能除罪；10:12 说基督献了一次永远的赎罪祭，就在神的右边坐下了。旧约献祭指向基督，也在基督里完成。", en: "Hebrews 10:4: the blood of bulls and goats cannot take away sins; 10:12: Christ offered one sacrifice for sins forever and sat down at God's right hand. The old sacrifices pointed to Christ and are fulfilled in him." }

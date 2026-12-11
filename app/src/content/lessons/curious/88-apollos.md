@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "百基拉和亚居拉听了亚波罗讲道以后，怎样做？", en: "What did Priscilla and Aquila do after hearing Apollos preach?" }
     options:
-      - { zh: "劝他先去耶路撒冷见使徒", en: "Urged him to visit the apostles first" }
+      - { zh: "劝他先去耶路撒冷见使徒们", en: "Urged him to visit the apostles first" }
       - { zh: "接他来，把神的道讲解得更详细", en: "Took him aside and explained the way of God more accurately" }
-      - { zh: "请他到哥林多去讲道", en: "Sent him to preach in Corinth" }
+      - { zh: "立刻请他到哥林多去讲道", en: "Sent him off at once to preach in Corinth" }
     answer: 1
     explain: { zh: "亚波罗是有学问的犹太人，熟练圣经，只晓得约翰的洗礼。百基拉和亚居拉听了，“就接他来，将神的道给他讲解更加详细”（徒 18:24-26），没有当众纠正他。", en: "Apollos was a learned Jew, mighty in the Scriptures, who knew only John's baptism. Priscilla and Aquila heard him and took him aside and explained the way of God more accurately (Acts 18:24-26), without correcting him in public." }
   - q: { zh: "保罗说，栽种和浇灌以后，是谁叫它生长？", en: "According to Paul, after planting and watering, who gives the growth?" }

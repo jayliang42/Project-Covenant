@@ -29,8 +29,8 @@ check:
   - q: { zh: "哲学家 Schellenberg 的“隐藏论证”大意是什么？", en: "What is the gist of Schellenberg's hiddenness argument?" }
     options:
       - { zh: "完全慈爱的神不会让真诚寻求的人找不到他", en: "A perfectly loving God would not let sincere seekers miss him" }
-      - { zh: "世上多数人都相信，所以神一定存在", en: "Most people in the world believe, so God must exist" }
-      - { zh: "神存在，但他从来没有向人说过话", en: "God exists but has never spoken to people" }
+      - { zh: "世上多数人都相信有神，所以神一定存在", en: "Most people in the world believe, so God must exist" }
+      - { zh: "神存在，但他从来没有用任何方式向人说过话", en: "God exists but has never spoken to people" }
     answer: 0
     explain: { zh: "这个论证见于他 1993 年的书《神的隐藏和人的理性》。很多基督教哲学家对它作了回应。", en: "The argument appears in his 1993 book Divine Hiddenness and Human Reason. Many Christian philosophers have responded to it." }
   - q: { zh: "约翰福音说谁把看不见的神“表明出来”？", en: "According to John's Gospel, who has made the unseen God known?" }

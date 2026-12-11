@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "《彼得前书》3:15 说，有人问我们心中盼望的缘由时，要怎样回答？", en: "According to 1 Peter 3:15, how should we answer when someone asks about the hope in us?" }
     options:
-      - { zh: "用最有力的辩论压倒对方", en: "Win the argument as forcefully as possible" }
+      - { zh: "用最有力的辩论在众人面前压倒对方", en: "Win the argument as forcefully as possible" }
       - { zh: "常作准备，以温柔、敬畏的心回答", en: "Always be ready, and answer with humility and respect" }
-      - { zh: "不用回答，信仰是私事", en: "Do not answer; faith is a private matter" }
+      - { zh: "不用回答，信仰是个人的私事", en: "Do not answer; faith is a private matter" }
     answer: 1
     explain: { zh: "彼得要信徒有准备，也要有好的态度。说什么和怎样说都重要。", en: "Peter asks believers to be prepared and also to have the right attitude. What we say and how we say it both matter." }
   - q: { zh: "耶稣医好被鬼附的人以后，叫他做什么？", en: "After Jesus healed the man possessed by demons, what did he tell him to do?" }
     options:
-      - { zh: "什么都不要说，先去见祭司", en: "Say nothing and show himself to the priest" }
+      - { zh: "什么都不要对人说，先去给祭司察看", en: "Say nothing and show himself to the priest" }
       - { zh: "回家去，把主为他做的事告诉亲属", en: "Go home and tell his family what the Lord did" }
-      - { zh: "跟着耶稣上船，一起去传道", en: "Get in the boat and travel with Jesus" }
+      - { zh: "跟着耶稣上船，和门徒一起去传道", en: "Get in the boat and travel with Jesus" }
     answer: 1
     explain: { zh: "耶稣说：“你回家去，到你的亲属那里，将主为你所做的是何等大的事……都告诉他们”（可 5:19）。讲自己经历过的事，是很自然的开始。", en: "Jesus said, “Go to your house, to your friends, and tell them what great things the Lord has done for you” (Mark 5:19). Telling what you have experienced is a natural place to start." }
 further:

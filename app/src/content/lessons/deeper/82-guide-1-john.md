@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "约翰一书里检验“灵”的一个标准是什么？", en: "What is one test John gives for testing the spirits?" }
     options:
-      - { zh: "能够行医治和其他神迹", en: "Healing and working other miracles" }
+      - { zh: "能够行医治和其他神迹奇事", en: "Healing and working other miracles" }
       - { zh: "承认耶稣基督是成了肉身来的", en: "Confessing Jesus Christ came in the flesh" }
-      - { zh: "能够说预言，也能说方言", en: "Prophesying and speaking in tongues" }
+      - { zh: "能够说预言，也能在聚会中说方言", en: "Prophesying and speaking in tongues" }
     answer: 1
     explain: { zh: "见约翰一书 4:2。离开教会的人似乎否认耶稣真有肉身，所以约翰在信的开头就说，生命之道是“亲眼看过、亲手摸过的”（约壹 1:1）。", en: "See 1 John 4:2. Those who had left seem to have denied that Jesus had a real body, which is why John opens by saying the Word of life was something “we have seen with our eyes ... and our hands touched” (1 John 1:1)." }
   - q: { zh: "“约翰短句”（约壹 5:7-8 中关于“父、道、圣灵”的字句）为什么在现代译本里多半不出现？", en: "Why do most modern translations omit the “Johannine Comma” (the words about “the Father, the Word, and the Holy Spirit” in 1 John 5:7-8)?" }

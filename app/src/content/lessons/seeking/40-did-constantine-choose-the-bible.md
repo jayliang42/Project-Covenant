@@ -36,7 +36,7 @@ check:
   - q: { zh: "最早列出现在这 27 卷新约书卷的是谁？", en: "Who first listed the 27 books of today's New Testament?" }
     options:
       - { zh: "亚他那修，在 367 年的复活节书信里", en: "Athanasius, in his Easter letter of 367" }
-      - { zh: "君士坦丁，在 325 年的会议上", en: "Constantine, at the council of 325" }
+      - { zh: "君士坦丁皇帝，在 325 年的会议上", en: "Emperor Constantine, at the council of 325" }
       - { zh: "马丁·路德，在 16 世纪的时候", en: "Martin Luther, during the sixteenth century" }
     answer: 0
     explain: { zh: "亚他那修的书信在尼西亚会议之后四十多年，也不是皇帝的命令。", en: "Athanasius's letter came more than forty years after Nicaea, and it was not an imperial decree." }

@@ -36,8 +36,8 @@ check:
   - q: { zh: "在马可福音 4 章，撒种的人睡觉起来，种子怎样了？", en: "In Mark 4, what happened to the seed while the sower slept and rose?" }
     options:
       - { zh: "发芽渐长，那人却不晓得如何这样", en: "It sprouted and grew, though he did not know how" }
-      - { zh: "被天上的飞鸟吃掉了一半", en: "Half of it was eaten by the birds of the sky" }
-      - { zh: "要等他浇水施肥才发芽", en: "It sprouted only after he watered it" }
+      - { zh: "种子被天上的飞鸟吃掉了一半", en: "Half of it was eaten by the birds of the sky" }
+      - { zh: "要等他每天浇水施肥才发芽", en: "It sprouted only after he watered and fed it daily" }
     answer: 0
     explain: { zh: "这个比喻只记在马可福音：人把种撒在地上，黑夜睡觉，白日起来，种子就发芽渐长，“那人却不晓得如何这样”（可 4:26-29）。神国的生长靠神的能力，人看不见过程。", en: "This parable appears only in Mark: a man scatters seed, sleeps and rises night and day, and the seed sprouts and grows, though he does not know how (Mark 4:26-29). The Kingdom grows by God's power, in ways people cannot see." }
 ---

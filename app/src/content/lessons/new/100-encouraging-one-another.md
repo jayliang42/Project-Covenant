@@ -35,8 +35,8 @@ check:
     explain: { zh: "使徒行传 4:36 说，有一个利未人，名叫约瑟，使徒称他为巴拿巴（巴拿巴翻出来就是劝慰子）。后来他接纳刚信主的扫罗，也给马可第二次机会。“雷子”是雅各和约翰的称号（可 3:17）。", en: "Acts 4:36: a Levite named Joseph was called Barnabas by the apostles, meaning Son of Encouragement. He later welcomed the newly converted Saul and gave Mark a second chance. “Sons of thunder” was James and John's name (Mark 3:17)." }
   - q: { zh: "希伯来书为什么说要“天天彼此相劝”？", en: "Why does Hebrews say to “exhort one another day by day”?" }
     options:
-      - { zh: "为了让聚会的时间更长", en: "To make meetings longer" }
-      - { zh: "为了显出谁最属灵", en: "To show who is most spiritual" }
+      - { zh: "为了让每次聚会的时间更长", en: "To make each meeting last longer" }
+      - { zh: "为了在众人面前显出谁最属灵", en: "To show everyone who is most spiritual" }
       - { zh: "免得有人被罪迷惑，心里刚硬", en: "Lest anyone be hardened by sin's deceit" }
     answer: 2
     explain: { zh: "希伯来书 3:13 说，总要趁着还有今日，天天彼此相劝，免得你们中间有人被罪迷惑，心里就刚硬了。彼此鼓励是保护。", en: "Hebrews 3:13: exhort one another daily, while it is called today, so that none of you is hardened by the deceitfulness of sin. Encouragement protects us." }

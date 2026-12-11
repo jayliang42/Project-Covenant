@@ -36,7 +36,7 @@ check:
   - q: { zh: "早期信徒恒心遵守的四件事是什么？", en: "What four things did the early believers continue in steadfastly?" }
     options:
       - { zh: "禁食、施舍、守节期、去朝圣", en: "Fasting, almsgiving, keeping feasts, going on pilgrimage" }
-      - { zh: "唱诗、讲道、奉献、探访病人", en: "Singing, preaching, giving, visiting the sick" }
+      - { zh: "唱诗、讲道、奉献、探访病人和穷人", en: "Singing, preaching, giving, visiting the sick" }
       - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "The apostles' teaching, fellowship, breaking bread, prayer" }
     answer: 2
     explain: { zh: "使徒行传 2:42 说五旬节受洗的人“都恒心遵守使徒的教训，彼此交接，擘饼，祈祷”。这四件事常被看作教会生活的基本样式。", en: "Acts 2:42 says those baptized at Pentecost continued steadfastly in the apostles' teaching and fellowship, in the breaking of bread, and prayer. These four are often seen as the basic shape of church life." }

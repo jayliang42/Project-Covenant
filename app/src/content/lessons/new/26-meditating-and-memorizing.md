@@ -33,8 +33,8 @@ reflect:
 check:
   - q: { zh: "圣经里的“默想”主要是什么意思？", en: "What does “meditate” mainly mean in the Bible?" }
     options:
-      - { zh: "把头脑完全放空，什么都不想", en: "Emptying the mind of all thought" }
-      - { zh: "只能在教会里由牧师带领的仪式", en: "A ritual only done in church" }
+      - { zh: "把头脑完全放空，什么都不去想", en: "Emptying the mind of all thought" }
+      - { zh: "只能在教会里由牧师带领进行的仪式", en: "A ritual only done in church" }
       - { zh: "反复思想、低声念诵神的话，让它进到心里", en: "Pondering and murmuring God's word until it takes root" }
     answer: 2
     explain: { zh: "诗篇 1 篇说有福的人“昼夜思想”神的律法。约书亚记 1:8 把“不离开你的口”和“昼夜思想”放在一起，又说目的是“谨守遵行”。", en: "Psalm 1 says the blessed person meditates on God's law “day and night.” Joshua 1:8 puts “shall not depart from your mouth” together with “meditate on it day and night,” and says the aim is “to observe to do” what is written." }
@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "连出处一起背，每天复习，先背短的", en: "Learn the reference with it, review daily, and start with short verses" }
       - { zh: "一次背一整章，背完就不用再看", en: "Learn a whole chapter at once and never look at it again" }
-      - { zh: "只背自己喜欢的半句", en: "Learn only the half-verse you like" }
+      - { zh: "只挑自己喜欢的半句来背，不管上下文", en: "Learn only the half-verse you like, ignoring the context" }
     answer: 0
     explain: { zh: "背下来以后要常复习，才记得住。也要读这节经文的上下文，免得断章取义。", en: "Verses stay only if you review them often. Read each verse's context too, so you don't take it out of context." }
 further:

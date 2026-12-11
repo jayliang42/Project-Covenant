@@ -30,7 +30,7 @@ check:
     options:
       - { zh: "记念在埃及作奴仆，神领他们出来", en: "Remember slavery in Egypt and God's rescue" }
       - { zh: "记念神六日创造，第七日安息", en: "Remember God's six days and seventh-day rest" }
-      - { zh: "记念在西奈山领受律法", en: "Remember receiving the law at Sinai" }
+      - { zh: "记念在西奈山领受律法和十诫", en: "Remember receiving the law and the ten commandments at Sinai" }
     answer: 0
     explain: { zh: "见申命记 5:15。出埃及记 20:11 则把安息日和创造连在一起。", en: "See Deuteronomy 5:15. Exodus 20:11 links the Sabbath with creation." }
   - q: { zh: "希伯来书 4 章说，为神的子民还存留着什么？", en: "According to Hebrews 4, what remains for the people of God?" }

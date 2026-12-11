@@ -40,8 +40,8 @@ check:
   - q: { zh: "亚伦为什么不可随时进幔子内（2 节）？", en: "Why could Aaron not go within the veil at just any time (verse 2)?" }
     options:
       - { zh: "免得他死亡，因神在施恩座上显现", en: "Lest he die, for God appears on the mercy seat" }
-      - { zh: "幔子内地方窄小，容不下人", en: "The space within the veil was too small" }
-      - { zh: "那里是他两个儿子的坟地", en: "His two sons were buried there" }
+      - { zh: "幔子内的地方太窄小，容不下人", en: "The space within the veil was too small" }
+      - { zh: "那里是他两个儿子被埋葬的地方", en: "His two sons were buried there" }
     answer: 0
     explain: { zh: "不可随时进圣所的幔子内，到柜上的施恩座前，免得他死亡，因为我要从云中显现在施恩座上。", en: "Do not come at just any time within the veil before the mercy seat, lest you die, for I will appear in the cloud on the mercy seat." }
   - q: { zh: "亚伦先为谁献赎罪祭（6 节）？", en: "For whom did Aaron first offer a sin offering (verse 6)?" }

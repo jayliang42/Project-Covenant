@@ -30,7 +30,7 @@ check:
     options:
       - { zh: "自然律有一贯经验支持，见证神迹的话几乎永远不够", en: "Uniform experience supports natural law, so testimony to miracles almost never suffices" }
       - { zh: "神迹在逻辑上根本不可能发生，是自相矛盾", en: "Miracles are logically impossible" }
-      - { zh: "古代从来没有任何人声称见过神迹", en: "No ancient person claimed to see one" }
+      - { zh: "古代从来没有任何人声称自己亲眼见过神迹", en: "No one in ancient times ever claimed to have seen a miracle" }
     answer: 0
     explain: { zh: "休谟说，除非见证是假的这件事比神迹本身更不可思议，否则没有见证足以证实神迹。批评者讨论了他怎样定义神迹，以及怎样衡量见证。", en: "Hume said that no testimony is sufficient to establish a miracle unless its falsehood would be more miraculous than the event itself. Critics have questioned how he defines a miracle and how he weighs testimony." }
   - q: { zh: "圣经怎样看神迹的说法？", en: "How does the Bible treat claims of miracles?" }

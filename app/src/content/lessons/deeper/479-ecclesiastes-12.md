@@ -47,8 +47,8 @@ check:
   - q: { zh: "人死的时候，尘土和灵各归哪里（7 节）？", en: "At death, where do the dust and the spirit each go (verse 7)?" }
     options:
       - { zh: "尘土归于地，灵归于赐灵的神", en: "Dust to the earth, spirit to God who gave it" }
-      - { zh: "尘土归于神，灵归于地", en: "Dust to God, spirit to the earth" }
-      - { zh: "尘土和灵都归于虚空", en: "Dust and spirit both to nothing" }
+      - { zh: "尘土归于赐它的神，灵归于地", en: "Dust to God who gave it, spirit to the earth" }
+      - { zh: "尘土和灵都一同归于虚空", en: "Dust and spirit both go together to nothing" }
     answer: 0
     explain: { zh: "尘土仍归于地，灵仍归于赐灵的神。这是创世记 2:7 倒过来。", en: "The dust returns to the earth as it was, and the spirit returns to God who gave it. This is Genesis 2:7 in reverse." }
   - q: { zh: "智慧人的言语好像什么（11 节）？", en: "What are the words of the wise like (verse 11)?" }

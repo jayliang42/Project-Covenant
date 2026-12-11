@@ -36,8 +36,8 @@ check:
   - q: { zh: "保罗说，信徒为离世的人忧伤，和别人有什么不同？", en: "According to Paul, how is believers' grief different?" }
     options:
       - { zh: "不像那些没有指望的人一样", en: "Not like those without hope" }
-      - { zh: "信徒根本不应该忧伤", en: "Believers should not grieve" }
-      - { zh: "信徒要尽快忘记悲伤", en: "Believers should forget quickly" }
+      - { zh: "信徒遇到亲人去世根本不应该忧伤", en: "Believers should not grieve at all when someone dies" }
+      - { zh: "信徒要尽快忘记悲伤，不要再提", en: "Believers should forget the grief quickly and not speak of it" }
     answer: 0
     explain: { zh: "见帖撒罗尼迦前书 4:13-14。保罗没有说不可忧伤，他说不要像没有指望的人那样忧伤。", en: "See 1 Thessalonians 4:13-14. Paul does not forbid grief; he says not to grieve like those who have no hope." }
 ---

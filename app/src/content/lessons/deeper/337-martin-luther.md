@@ -49,8 +49,8 @@ check:
   - q: { zh: "1994 年美国福音信义会怎样回应路德攻击犹太人的文字？", en: "How did the Evangelical Lutheran Church in America respond in 1994 to Luther's writings against Jews?" }
     options:
       - { zh: "公开承认并拒绝这些激烈的言论", en: "It publicly acknowledged and rejected this violent invective" }
-      - { zh: "说这些话都是别人伪造的", en: "It said the writings were forgeries" }
-      - { zh: "一直没有作出任何回应", en: "It never made any response" }
+      - { zh: "说这些话都是别人假借他名义伪造的", en: "It said others forged the writings in his name" }
+      - { zh: "一直到今天都没有作出任何回应", en: "It has never made any response to this day" }
     answer: 0
     explain: { zh: "该会在 1994 年发表《致犹太群体的声明》，公开承认并拒绝路德这些激烈的言论。", en: "In 1994 the ELCA issued its Declaration to the Jewish Community, publicly acknowledging and rejecting this violent invective of Luther." }
 ---

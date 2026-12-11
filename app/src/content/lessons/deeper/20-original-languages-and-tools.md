@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "dunamis 在新约里只用来指神迹", en: "In the New Testament dunamis refers only to miracles" }
       - { zh: "炸药是后来才有的，不能倒过来解释", en: "Dynamite came much later, so it cannot explain the Greek" }
-      - { zh: "这个词在希腊文里意思是“爆炸”", en: "The Greek word means “explosion”" }
+      - { zh: "这个词在希腊文里原来的意思是“爆炸”", en: "The Greek word originally means “explosion”" }
     answer: 1
     explain: { zh: "这叫“时代错置”。一个词的意思要看它在当时、在上下文里怎样用，不能看它后来变成了哪个词。", en: "This is called anachronism. A word's meaning depends on how it was used at the time and in context, not on what later words came from it." }
 further:

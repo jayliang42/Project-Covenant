@@ -29,8 +29,8 @@ check:
   - q: { zh: "彼得对瘸腿的人说了什么？", en: "What did Peter say to the lame man?" }
     options:
       - { zh: "金银我都没有，只把我所有的给你", en: "Silver and gold I have none, but what I have I give you" }
-      - { zh: "我们为你祷告，明天再来", en: "We will pray for you; come back tomorrow" }
-      - { zh: "你去会堂找管会堂的人帮你", en: "Go to the synagogue ruler for help" }
+      - { zh: "我们先为你祷告，你明天再来这里", en: "We will pray for you first; come back here tomorrow" }
+      - { zh: "你去会堂找管会堂的人来帮你吧", en: "Go to the synagogue ruler for help" }
     answer: 0
     explain: { zh: "瘸腿的人求周济，彼得说：“金银我都没有，只把我所有的给你：我奉拿撒勒人耶稣基督的名，叫你起来行走！”（徒 3:6）。那人就跳起来，走着跳着赞美神。", en: "The lame man asked for alms; Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!” (Acts 3:6). He leaped up, walking and praising God." }
   - q: { zh: "公会禁止彼得、约翰奉耶稣的名讲论，他们怎样回答？", en: "When the council forbade Peter and John to speak in Jesus' name, how did they answer?" }

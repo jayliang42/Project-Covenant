@@ -29,8 +29,8 @@ check:
   - q: { zh: "西安的“大秦景教流行中国碑”记载了什么？", en: "What does the Nestorian Stele in Xi'an record?" }
     options:
       - { zh: "唐朝时有传教士带着经书来到长安", en: "Missionaries bringing scriptures to Chang'an in the Tang dynasty" }
-      - { zh: "19 世纪第一部中文圣经的出版", en: "The publication of the first Chinese Bible in the 19th century" }
-      - { zh: "和合本翻译和出版的过程", en: "How the Union Version was translated and published" }
+      - { zh: "19 世纪第一部完整的中文圣经的出版", en: "The publication of the first Chinese Bible in the 19th century" }
+      - { zh: "和合本从翻译到出版的整个过程", en: "How the Union Version was translated and published" }
     answer: 0
     explain: { zh: "碑立于主后 781 年，记载主后 635 年阿罗本等人从“大秦”来到长安，得到唐太宗的接待。碑在明朝末年（约 1620 年代）重新被发现。", en: "Erected in AD 781, the stele records that Alopen and others came from “Daqin” to Chang'an in AD 635 and were received by Emperor Taizong. It was rediscovered in the late Ming dynasty, in the 1620s." }
   - q: { zh: "为什么和合本有“神版”和“上帝版”？", en: "Why does the Union Version come in a 神 edition and a 上帝 edition?" }

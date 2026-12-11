@@ -34,15 +34,15 @@ check:
   - q: { zh: "士师记结尾说“那时，以色列中没有王，各人任意而行”。这句话在读叙事时提醒我们什么？", en: "Judges ends, “In those days there was no king in Israel. Everyone did that which was right in his own eyes.” What does this remind us when reading narrative?" }
     options:
       - { zh: "书里记下的事，不一定是作者赞同的事", en: "What a book records is not always what its writer approves" }
-      - { zh: "士师记里的人做的都是好榜样", en: "Everyone in Judges is a good example" }
-      - { zh: "旧约叙事和今天没有关系", en: "Old Testament narrative has nothing to do with today" }
+      - { zh: "士师记里的人做的都是给我们的好榜样", en: "Everyone in Judges is a good example for us" }
+      - { zh: "旧约叙事和今天的信徒没有关系", en: "Old Testament narrative has nothing to do with today's believers" }
     answer: 0
     explain: { zh: "作者常常不直接评论。他们用这样的总结句、事情的结果和前后的对比，让读者自己看出对错。", en: "Writers often do not comment directly. They use summary lines like this, the outcome of events, and contrasts to let readers see what was right and wrong." }
   - q: { zh: "《威斯敏斯德信条》第 19 章怎样看旧约的礼仪律和民事律？", en: "How does chapter 19 of the Westminster Confession treat the ceremonial and judicial laws?" }
     options:
       - { zh: "礼仪律已废，民事律已终止，道德律仍有效", en: "Ceremonial ended, civil expired, moral remains" }
-      - { zh: "礼仪律仍有效，民事律和道德律已废", en: "Ceremonial remains; civil and moral ended" }
-      - { zh: "三类律法今天都要照样遵守", en: "All three must still be kept as written" }
+      - { zh: "礼仪律今天仍有效，民事律和道德律都已废", en: "Ceremonial remains; civil and moral ended" }
+      - { zh: "三类律法今天都要照着字面一样遵守", en: "All three must still be kept as written" }
     answer: 0
     explain: { zh: "信条同时说道德律永远约束所有人。这就是常说的律法“三分法”。", en: "The Confession also says the moral law binds everyone forever. This is the familiar threefold division of the law." }
 further:

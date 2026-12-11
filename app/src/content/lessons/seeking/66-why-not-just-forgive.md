@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "罗马书 3 章说，神设立耶稣作挽回祭，是要显明什么？", en: "According to Romans 3, God set forth Jesus as an atoning sacrifice to demonstrate what?" }
     options:
-      - { zh: "人可以靠自己的努力得救", en: "That people save themselves" }
+      - { zh: "人可以靠自己的努力和善行得救", en: "That people save themselves by effort and good deeds" }
       - { zh: "他自己为义，也称信耶稣的人为义", en: "That he is just and justifies believers" }
-      - { zh: "神其实并不在乎人的罪", en: "That God ignores sin" }
+      - { zh: "神其实并不在乎人犯的罪", en: "That God does not care about the sins people commit" }
     answer: 1
     explain: { zh: "罗马书 3:25-26 说，神设立耶稣作挽回祭，是要显明神的义，使人知道他自己为义，也称信耶稣的人为义。赦免没有取消公义，十字架同时显出两者。", en: "Romans 3:25-26: God set forth Jesus as an atoning sacrifice to show his righteousness, that he might be just and the justifier of those who believe in Jesus. Forgiveness does not cancel justice; the cross shows both." }
   - q: { zh: "耶稣说他的命是怎样舍的？", en: "How did Jesus say his life would be laid down?" }

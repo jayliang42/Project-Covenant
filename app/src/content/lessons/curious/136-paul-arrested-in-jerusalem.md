@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "当夜主对保罗说了什么？", en: "What did the Lord say to Paul that night?" }
     options:
-      - { zh: "你要在公会面前为我殉道", en: "You will die for me before the council" }
+      - { zh: "你要在公会面前为我殉道，不必害怕", en: "You will die for me before the council; do not fear" }
       - { zh: "放心吧！你也必在罗马为我作见证", en: "Take courage; you must also testify in Rome" }
-      - { zh: "你要立刻离开耶路撒冷", en: "Leave Jerusalem at once" }
+      - { zh: "你要立刻离开耶路撒冷，躲到别处", en: "Leave Jerusalem at once and hide elsewhere" }
     answer: 1
     explain: { zh: "保罗在公会前受审后被带回营楼。“当夜，主站在保罗旁边，说：‘放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证’”（徒 23:11）。后来的一切危险都没有拦阻这个应许。", en: "After Paul's hearing before the council, he was taken back to the barracks. That night the Lord stood by him and said, “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome” (Acts 23:11). No later danger stopped that promise." }
   - q: { zh: "谁把四十多人埋伏的消息告诉了保罗？", en: "Who told Paul about the ambush of more than forty men?" }

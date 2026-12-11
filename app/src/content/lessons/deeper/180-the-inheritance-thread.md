@@ -35,9 +35,9 @@ check:
     explain: { zh: "神对亚伦说：“你在以色列人的地上不可有产业……我就是你的分，是你的产业”（民 18:20；申 10:9）。利未人分散住在各支派中的城里，靠百姓的十分之一生活。他们站在金牛犊事件中耶和华这一边（出 32:26）。", en: "God told Aaron he would have no land inheritance in Israel: “I am your portion and your inheritance” (Numbers 18:20; Deuteronomy 10:9). The Levites lived in towns among the tribes, supported by tithes. They had sided with Yahweh at the golden calf (Exodus 32:26)." }
   - q: { zh: "彼得前书说，信徒的基业是什么样的？", en: "According to 1 Peter, what is the believer's inheritance like?" }
     options:
-      - { zh: "要靠自己的行为积存", en: "To be earned by one's own deeds" }
+      - { zh: "要靠自己的行为一点点积存", en: "To be earned bit by bit by one's own deeds" }
       - { zh: "不能朽坏、不能玷污、不能衰残", en: "Incorruptible, undefiled, unfading" }
-      - { zh: "要在迦南地重新分配", en: "To be redistributed in Canaan" }
+      - { zh: "要在迦南地按支派重新分配", en: "To be redistributed in Canaan by tribe" }
     answer: 1
     explain: { zh: "彼得前书 1:3-4 说，神借着耶稣从死里复活重生了我们，叫我们得着“不能朽坏、不能玷污、不能衰残、为你们存留在天上的基业”。地上的产业会失去，这产业不会。", en: "1 Peter 1:3-4 says God has given us new birth through Jesus' resurrection to an inheritance incorruptible, undefiled, unfading, reserved in heaven. Earthly inheritance can be lost; this one cannot." }
 ---

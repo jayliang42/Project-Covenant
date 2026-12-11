@@ -36,8 +36,8 @@ check:
   - q: { zh: "教会的儿童活动，安全上最基本的一条做法是什么？", en: "What is one of the most basic safety practices for church children's activities?" }
     options:
       - { zh: "至少有两位经过教会审核的成年人在场", en: "At least two adults, vetted by the church, are present" }
-      - { zh: "任何愿意的人都可以单独带孩子", en: "Anyone willing may take children alone" }
-      - { zh: "不需要让父母知道活动安排", en: "Parents need not know the arrangements" }
+      - { zh: "任何愿意帮忙的人都可以单独带孩子", en: "Anyone willing to help may take children alone" }
+      - { zh: "活动的安排不需要让父母知道", en: "Parents need not be told how activities are arranged" }
     answer: 0
     explain: { zh: "很多教会的保护儿童规定都要求至少两位经过审核的成年人在场，线上活动也一样。", en: "Many churches' safeguarding policies require at least two vetted adults present, online as well as in person." }
 sources:

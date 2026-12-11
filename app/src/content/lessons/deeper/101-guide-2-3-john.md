@@ -40,8 +40,8 @@ check:
     explain: { zh: "见约翰二书 7 节。约翰一书 4:2-3 也用了几乎一样的说法。", en: "See 2 John 7. 1 John 4:2-3 uses almost the same words." }
   - q: { zh: "约翰三书里，长老为什么批评丢特腓？", en: "Why does the elder criticize Diotrephes in 3 John?" }
     options:
-      - { zh: "教导耶稣并没有成为肉身来", en: "Taught Jesus had not come in the flesh" }
-      - { zh: "把教会的奉献据为己有", en: "Kept the church's offerings for himself" }
+      - { zh: "在教会里教导耶稣并没有成为肉身来", en: "Taught Jesus had not come in the flesh" }
+      - { zh: "把教会收到的奉献据为己有", en: "Kept the church's offerings for himself" }
       - { zh: "好为首，不接待弟兄，还赶人出教会", en: "Loved preeminence, refused the brothers, put others out" }
     answer: 2
     explain: { zh: "见约翰三书 9-10 节。信里没有说丢特腓教导错误的道理，争执看来是关于接待和领导。", en: "See 3 John 9-10. The letter does not say Diotrephes taught false doctrine; the dispute seems to be about hospitality and leadership." }

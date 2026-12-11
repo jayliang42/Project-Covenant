@@ -41,8 +41,8 @@ check:
   - q: { zh: "1640 年代的《威斯敏斯德公共崇拜指南》怎样看节期？", en: "How did the Westminster Directory for Public Worship (1640s) view holy days?" }
     options:
       - { zh: "只有主日是圣日，其他节日没有圣经根据", en: "Only the Lord's Day is holy; other feasts lack warrant" }
-      - { zh: "要求信徒每年守所有教会节期", en: "All feasts must be kept yearly" }
-      - { zh: "只守圣诞节和复活节两个节日", en: "Keep only Christmas and Easter" }
+      - { zh: "要求信徒每年都要守所有的教会节期", en: "Believers must keep every church feast each year" }
+      - { zh: "一年只守圣诞节和复活节两个节日", en: "Keep only Christmas and Easter each year" }
     answer: 0
     explain: { zh: "这是部分改革宗和清教徒传统的立场。今天许多长老会和改革宗教会也庆祝圣诞节和复活节。", en: "This is the position of part of the Reformed and Puritan tradition. Many Presbyterian and Reformed churches today do celebrate Christmas and Easter." }
 further:

@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "第二圣殿立根基的时候，见过旧殿的老年人怎样？", en: "When the foundation of the second temple was laid, what did the old men who had seen the first temple do?" }
     options:
-      - { zh: "老年人都不愿意参加", en: "The old people refused to take part" }
-      - { zh: "老年人反对在旧址上重建", en: "The old people opposed rebuilding on the old site" }
+      - { zh: "老年人都不愿意参加立根基的事", en: "The old people refused to take part in laying the foundation" }
+      - { zh: "老年人反对在原来的旧址上重建", en: "The old people opposed rebuilding on the old site" }
       - { zh: "有人大声哭号，也有许多人欢呼", en: "Some wept aloud while many shouted for joy" }
     answer: 2
     explain: { zh: "见过旧殿的老年人“大声哭号”，也有许多人大声欢呼，人分不清哪是欢呼、哪是哭号的声音（拉 3:12-13）。新殿的规模比不上所罗门的殿，可是神的工作重新开始了。", en: "The old men who had seen the first temple “wept with a loud voice,” while many shouted for joy, so no one could tell the joy from the weeping (Ezra 3:12-13). The new temple could not match Solomon's, yet God's work had begun again." }

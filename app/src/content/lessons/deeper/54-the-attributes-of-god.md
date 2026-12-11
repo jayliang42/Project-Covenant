@@ -34,8 +34,8 @@ check:
   - q: { zh: "神学上常把神的属性分为哪两类？", en: "Into what two groups does theology often divide God's attributes?" }
     options:
       - { zh: "只属于神的，和人可以有份的", en: "Those unique to God and those humans can share" }
-      - { zh: "旧约显明的，和新约显明的", en: "Those shown in the Old and in the New Testament" }
-      - { zh: "圣父的，和圣子的", en: "Those of the Father and those of the Son" }
+      - { zh: "旧约里显明的，和新约里显明的", en: "Those shown in the Old and in the New Testament" }
+      - { zh: "属于圣父的，和属于圣子的", en: "Those belonging to the Father and those belonging to the Son" }
     answer: 0
     explain: { zh: "改革宗常称为“不可传递的”和“可传递的”属性。", en: "Reformed theology often calls them “incommunicable” and “communicable” attributes." }
   - q: { zh: "“开放神论”主张什么？", en: "What does open theism hold?" }

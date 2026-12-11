@@ -221,7 +221,7 @@ def check_question(q: dict) -> dict[str, list[str]]:
         others = [v for i, v in enumerate(opts) if i != a]
         if others and 0 <= a < len(opts):
             mean = sum(others) / len(others)
-            if opts[a] > 1.35 * mean and opts[a] - mean >= 3:
+            if opts[a] > 1.25 * mean and opts[a] - mean >= 3:
                 out.setdefault("option-length", []).append(f"right answer {opts[a]} characters, wrong ones average {mean:.1f}")
     elif kind == "order":
         items = q.get("items") or []

@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "申命记 21 章对被挂在木头上的尸首有什么规定？", en: "What does Deuteronomy 21 require for a body hung on a tree?" }
     options:
-      - { zh: "要挂到安息日过后再取下", en: "Leave it until after the Sabbath" }
-      - { zh: "要由祭司检验后才可埋葬", en: "Bury it only after a priest inspects it" }
+      - { zh: "要一直挂到安息日过后再取下来", en: "Leave it until after the Sabbath" }
+      - { zh: "要先由祭司检验以后才可以埋葬", en: "Bury it only after a priest inspects it" }
       - { zh: "不可留在木头上过夜，要当日葬埋", en: "Do not leave it overnight; bury it that day" }
     answer: 2
     explain: { zh: "申命记 21:22-23 规定，被挂在木头上的尸首不可留在木头上过夜，必要当日葬埋，因为被挂的人是在神面前受咒诅的。所以约瑟和尼哥底母在安息日前赶着安葬耶稣，保罗也引用这节说基督为我们受了咒诅（加 3:13）。", en: "Deuteronomy 21:22-23 says a body hanged on a tree must be buried that day and not left overnight, for one hanged is cursed by God. So Joseph and Nicodemus buried Jesus before the Sabbath, and Paul cites this verse to say Christ became a curse for us (Galatians 3:13)." }

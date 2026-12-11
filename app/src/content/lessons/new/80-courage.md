@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "神吩咐约书亚刚强壮胆，理由是什么？", en: "Why did God tell Joshua to be strong and courageous?" }
     options:
-      - { zh: "前面没有任何困难", en: "No difficulties lay ahead" }
+      - { zh: "前面的路上没有任何困难", en: "No difficulties lay on the road ahead" }
       - { zh: "神无论往哪里去都与他同在", en: "God would be with him wherever he went" }
-      - { zh: "约书亚的军队人数最多", en: "Joshua's army was largest" }
+      - { zh: "约书亚的军队比迦南人数最多", en: "Joshua's army outnumbered the Canaanites" }
     answer: 1
     explain: { zh: "神对约书亚说，你当刚强壮胆，不要惧怕，也不要惊惶，因为你无论往哪里去，耶和华你的神必与你同在（书 1:9）。勇气的根据是神同在，不是没有困难。", en: "God told Joshua to be strong and courageous, not afraid or dismayed, for Yahweh his God would be with him wherever he went (Joshua 1:9). Courage rests on God's presence, not the absence of danger." }
   - q: { zh: "公会的人看见彼得和约翰的胆量，认出了什么？", en: "When the council saw the boldness of Peter and John, what did they recognise?" }

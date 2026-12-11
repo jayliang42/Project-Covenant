@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "被请的客人推辞以后，主人叫仆人去请谁？", en: "After the invited guests made excuses, whom did the master send his servant to bring?" }
     options:
-      - { zh: "原来客人的家人和朋友", en: "The original guests' families and friends" }
+      - { zh: "原来那些客人的家人和朋友", en: "The families and friends of the original guests" }
       - { zh: "贫穷的、残废的、瞎眼的、瘸腿的", en: "The poor, the maimed, the blind and the lame" }
-      - { zh: "城里的官长和富户", en: "The city's officials and wealthy" }
+      - { zh: "城里有名的官长和富户", en: "The city's well-known officials and wealthy" }
     answer: 1
     explain: { zh: "被请的人都推辞，主人就动怒，对仆人说：“快出去，到城里大街小巷，领那贫穷的、残废的、瞎眼的、瘸腿的来”，后来又叫人到路上篱笆那里去请（路 14:21-23）。", en: "All the invited guests made excuses, so the master angrily told his servant to go quickly into the streets and lanes and bring in the poor, maimed, blind and lame, then out to the highways and hedges (Luke 14:21-23)." }
   - q: { zh: "下面哪一个是比喻里客人推辞的理由？", en: "Which of these was one of the guests' excuses in the parable?" }

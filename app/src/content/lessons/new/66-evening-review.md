@@ -35,8 +35,8 @@ check:
     explain: { zh: "诗篇 139:23-24 说，神啊，求你鉴察我，知道我的心思，看在我里面有什么恶行没有，引导我走永生的道路。晚上回顾一天时，可以用这几句祷告。", en: "Psalm 139:23-24: search me, God, know my heart, see if there is any wicked way in me, and lead me in the everlasting way. These lines make a good evening prayer." }
   - q: { zh: "约翰一书 1:9 说，我们若认自己的罪，神会怎样？", en: "According to 1 John 1:9, what does God do if we confess our sins?" }
     options:
-      - { zh: "要我们先做好事来补偿罪", en: "Require good deeds as payment" }
-      - { zh: "要看我们认罪的态度好不好", en: "Depend on how well we confess" }
+      - { zh: "要我们先多做好事来补偿犯的罪", en: "Require good deeds as payment" }
+      - { zh: "要看我们认罪时的态度好不好", en: "Depend on how well we confess" }
       - { zh: "必要赦免我们，洗净我们一切的不义", en: "Forgive and cleanse us from all unrighteousness" }
     answer: 2
     explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。认罪以后可以安心睡觉。", en: "1 John 1:9: if we confess our sins, he is faithful and just to forgive us and cleanse us from all unrighteousness. After confession we can sleep in peace." }

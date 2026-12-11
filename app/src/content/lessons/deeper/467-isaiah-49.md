@@ -42,8 +42,8 @@ check:
   - q: { zh: "仆人说自己的劳碌怎样，又把什么交在耶和华那里（4 节）？", en: "What does the servant say of his labor, and what does he leave with Yahweh (verse 4)?" }
     options:
       - { zh: "劳碌是徒然，当得的理在耶和华那里", en: "He labored in vain; the justice due him is with Yahweh" }
-      - { zh: "劳碌大有成效，不必再仰望神", en: "His labor succeeded; he need not look to God" }
-      - { zh: "从来没有劳碌，只等候赏赐", en: "He never labored and only awaits reward" }
+      - { zh: "劳碌大有成效，从此不必再仰望神", en: "His labor succeeded; he need not look to God" }
+      - { zh: "从来没有劳碌过，只是等候赏赐", en: "He never labored and only awaits reward" }
     answer: 0
     explain: { zh: "我却说：我劳碌是徒然；我尽力是虚无虚空。然而，我当得的理必在耶和华那里。", en: "But I said, I have labored in vain. I have spent my strength in vain for nothing; yet surely the justice due to me is with Yahweh." }
   - q: { zh: "神说使雅各众支派复兴尚为小事，还要仆人作什么（6 节）？", en: "God says raising up the tribes of Jacob is too light a thing. What more is the servant to be (verse 6)?" }

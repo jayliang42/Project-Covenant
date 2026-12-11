@@ -34,14 +34,14 @@ check:
   - q: { zh: "马太福音把耶稣的教训编成几大段讲论？每段结尾常用什么话？", en: "Into how many great discourses does Matthew gather Jesus' teaching, and how does each usually end?" }
     options:
       - { zh: "五段，结尾常说“耶稣讲完了这些话”", en: "Five, each usually ending “When Jesus had finished saying these things”" }
-      - { zh: "三段，结尾常说“阿们”", en: "Three, each ending “Amen”" }
-      - { zh: "七段，结尾常说“这是耶和华说的”", en: "Seven, each ending “says Yahweh”" }
+      - { zh: "三段，结尾常说“阿们，愿荣耀归给神”", en: "Three, each ending “Amen, glory to God”" }
+      - { zh: "七段，结尾常说“这是万军之耶和华说的”", en: "Seven, each ending “says Yahweh of Armies”" }
     answer: 0
     explain: { zh: "五段是：登山宝训（5–7 章）、差遣门徒（10 章）、天国的比喻（13 章）、门徒群体的生活（18 章）、末世的讲论（23–25 章）。", en: "The five are the Sermon on the Mount (5–7), the sending of the disciples (10), the parables of the kingdom (13), life in the community of disciples (18), and the discourse on the end (23–25)." }
   - q: { zh: "关于马太福音和马可福音的关系，多数学者怎样看？", en: "What do most scholars think about the relationship between Matthew and Mark?" }
     options:
       - { zh: "马可福音先写成，马太用它作主要的材料之一", en: "Mark was written first, and Matthew used it as one of his main sources" }
-      - { zh: "两卷书没有任何关系", en: "The two books have no relationship" }
+      - { zh: "两卷书没有任何关系，是各自独立写成的", en: "The two books have no relationship and were written independently" }
       - { zh: "马可福音是马太福音的缩写本，这是学界的定论", en: "Mark is an abridgement of Matthew, and this is settled scholarship" }
     answer: 0
     explain: { zh: "马太保留了马可的大部分内容和地理顺序，又加入了家谱、童年故事、登山宝训等材料。也有少数学者主张马太在先，这个问题在“怎样读四福音”一课有介绍。", en: "Matthew keeps most of Mark's content and geographical outline, and adds the genealogy, infancy stories, the Sermon on the Mount, and more. A minority of scholars hold that Matthew came first; the lesson on reading the four Gospels introduces this question." }

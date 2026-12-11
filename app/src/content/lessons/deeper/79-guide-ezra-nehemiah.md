@@ -41,8 +41,8 @@ check:
   - q: { zh: "尼希米记 8 章宣读律法时，利未人做了什么？", en: "When the law was read in Nehemiah 8, what did the Levites do?" }
     options:
       - { zh: "清楚地念，讲明意思，使百姓明白", en: "Read clearly and explained the sense so people understood" }
-      - { zh: "用亚兰文翻译给外邦人听", en: "Translated into Aramaic for foreigners" }
-      - { zh: "只念给祭司和首领听", en: "Read only to priests and leaders" }
+      - { zh: "用亚兰文翻译给城里的外邦人听", en: "Translated into Aramaic for foreigners" }
+      - { zh: "只念给祭司、利未人和首领听", en: "Read only to priests, Levites and leaders" }
     answer: 0
     explain: { zh: "见尼希米记 8:8。这常被看作讲解圣经的一个早期例子：念出经文，再说明意思。", en: "See Nehemiah 8:8. This is often seen as an early example of explaining Scripture: reading the text, then making its meaning plain." }
 further:

@@ -48,7 +48,7 @@ check:
     options:
       - { zh: "免得以色列人夸口说是自己的手救了自己", en: "Lest Israel boast that its own hand saved it" }
       - { zh: "因为营里的粮食不够这许多人吃", en: "Because the camp lacked food for so many" }
-      - { zh: "因为米甸的军兵只有三百个人", en: "Because Midian had only three hundred soldiers" }
+      - { zh: "因为米甸的军兵只有三百个人，不用多派", en: "Because Midian had only three hundred soldiers, so no more were needed" }
     answer: 0
     explain: { zh: "跟随你的人过多，我不能将米甸人交在他们手中，免得以色列人向我夸大，说：是我们自己的手救了我们。", en: "The people with you are too many for me to give the Midianites into their hand, lest Israel brag against me, saying: my own hand has saved me." }
   - type: order

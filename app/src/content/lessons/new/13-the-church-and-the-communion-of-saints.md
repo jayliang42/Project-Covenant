@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "都同意信徒在基督里相连，对请圣徒代祷看法不同", en: "All agree believers are joined in Christ but differ on asking saints' prayers" }
       - { zh: "各传统对这句话的理解完全一样，没有分歧", en: "Every tradition understands it identically" }
-      - { zh: "这句话只是指主日聚会后一起吃饭", en: "It only means eating together after church" }
+      - { zh: "这句话只是指主日聚会以后大家一起吃饭", en: "It only means eating together after church" }
     answer: 0
     explain: { zh: "天主教和东正教会请在天上的圣徒代祷，也为离世的人祷告。新教纪念圣徒、效法他们的信心，但祷告只向神，因为“在神和人中间，只有一位中保”（提前 2:5）。", en: "Catholic and Orthodox Christians ask the saints in heaven to pray for them and also pray for the departed. Protestants remember the saints and follow their faith, but direct prayer to God alone, since there is “one mediator between God and men” (1 Timothy 2:5)." }
 further:

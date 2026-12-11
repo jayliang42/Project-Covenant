@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "圣殿的墙和柱子都倒塌了", en: "The walls and pillars of the temple collapsed" }
       - { zh: "殿里的幔子从上到下裂为两半", en: "The veil of the temple was torn in two from top to bottom" }
-      - { zh: "大祭司宣布耶稣无罪", en: "The high priest declared Jesus innocent" }
+      - { zh: "大祭司当众宣布耶稣无罪", en: "The high priest publicly declared Jesus innocent" }
     answer: 1
     explain: { zh: "幔子隔开圣所和至圣所。《希伯来书》说，耶稣的死为人开了一条到神面前的路（来 10:19-20）。", en: "The veil separated the holy place from the most holy place. Hebrews says Jesus' death opened a way for people to come before God (Hebrews 10:19–20)." }
 further:

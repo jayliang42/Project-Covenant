@@ -41,8 +41,8 @@ check:
   - q: { zh: "加拉太书 5 章说“果子”，没有说“果子们”。这提醒我们什么？", en: "Galatians 5 says “fruit,” not “fruits.” What does this remind us of?" }
     options:
       - { zh: "九样品格是一个整体，都从同一位圣灵来", en: "The nine form one whole from one Spirit" }
-      - { zh: "每个人只需要有其中一样就够了", en: "Each person needs only one of them" }
-      - { zh: "这些品格只有传道人才需要", en: "Only preachers need these traits" }
+      - { zh: "每个信徒只需要有其中一样就够了", en: "Each person needs only one of them" }
+      - { zh: "这些品格只有传道人和长老才需要", en: "Only preachers and elders need these traits" }
     answer: 0
     explain: { zh: "原文“果子”是单数。这和林前 12 章的“恩赐”不同：恩赐各人不同，果子是每个信徒都要结的。", en: "The original word for “fruit” is singular. This differs from the “gifts” of 1 Corinthians 12: gifts vary from person to person, while every believer is to bear the fruit." }
 sources:

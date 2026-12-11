@@ -38,9 +38,9 @@ check:
     explain: { zh: "帕斯卡把那一夜的经历写在纸上，缝进衣服里随身带着。这份文字后来被称为《追思》（Memorial）。", en: "Pascal wrote the experience of that night on paper and kept it sewn into his clothing. This text later became known as the Memorial." }
   - q: { zh: "《思想录》是什么？", en: "What are the Pensées?" }
     options:
-      - { zh: "批评耶稣会的书信集", en: "Letters criticizing the Jesuits" }
+      - { zh: "批评耶稣会神学的书信集", en: "Letters criticizing the Jesuits' theology" }
       - { zh: "为基督教辩护的未完成笔记", en: "Unfinished notes defending Christianity" }
-      - { zh: "关于概率的数学论文", en: "A mathematical treatise on probability" }
+      - { zh: "一篇关于概率的数学论文", en: "A mathematical treatise on probability" }
     answer: 1
     explain: { zh: "《思想录》是帕斯卡计划写的一部基督教护教著作的笔记，他 1662 年去世时还没有完成，1670 年整理出版。批评耶稣会的是他另一部作品《致外省人信札》。", en: "The Pensées are notes for a planned defense of Christianity, unfinished at his death in 1662 and published in 1670. His criticism of the Jesuits was a different work, the Provincial Letters." }
 ---

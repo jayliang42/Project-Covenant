@@ -66,8 +66,8 @@ check:
   - q: { zh: "家乡的人为什么厌弃耶稣？", en: "Why do the people of his own town take offense at Jesus?" }
     options:
       - { zh: "他们觉得早就认识他和他的家", en: "They think they already know him and his family" }
-      - { zh: "他不肯在会堂里教训人", en: "He refuses to teach in the synagogue" }
-      - { zh: "他责备他们不守安息日", en: "He rebukes them for breaking the Sabbath" }
+      - { zh: "他不肯在家乡的会堂里教训人", en: "He refuses to teach in his home synagogue" }
+      - { zh: "他当众责备他们不守安息日", en: "He rebukes them for breaking the Sabbath" }
     answer: 0
     explain: { zh: "他们说他是木匠的儿子，他的母亲和弟兄妹妹他们都认识。熟悉反而拦住了他们。", en: "They say he is the carpenter's son and that they know his mother, brothers and sisters. Familiarity is what blocks them." }
 ---

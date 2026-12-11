@@ -36,8 +36,8 @@ check:
   - q: { zh: "摩西对神说，若神不亲自同去，他就怎样？", en: "What did Moses say if God's presence would not go with them?" }
     options:
       - { zh: "就不要把我们从这里领上去", en: "Then do not lead us up from here" }
-      - { zh: "那我们就自己去迦南", en: "Then we will go on alone" }
-      - { zh: "那就让天使带领我们", en: "Then let an angel lead us" }
+      - { zh: "那我们就自己上去，进迦南", en: "Then we will go up into Canaan alone" }
+      - { zh: "那就让你的使者带领我们", en: "Then let your angel lead us" }
     answer: 0
     explain: { zh: "神说要差使者领路，自己却不同去（出 33:2-3）。摩西说：“你若不亲自和我同去，就不要把我们从这里领上去”（33:15）。他宁可留在旷野，也不愿没有神同在的应许之地。", en: "God offered to send an angel but not go himself (Exodus 33:2-3). Moses said, “If your presence doesn’t go with me, don’t carry us up from here” (33:15). He would rather stay than enter the land without God." }
 ---

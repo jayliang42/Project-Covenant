@@ -40,9 +40,9 @@ check:
     explain: { zh: "路加福音 15:1-2 交代了场合：税吏和罪人都挨近耶稣要听他讲道，法利赛人和文士私下议论说“这个人接待罪人，又同他们吃饭”。故事里的大儿子，说的就是这些自以为一直守规矩的人。", en: "Luke 15:1-2 sets the scene: tax collectors and sinners came near to hear Jesus, and the Pharisees and scribes grumbled that “This man welcomes sinners, and eats with them.” The older son in the story stands for those who thought they had always kept the rules." }
   - q: { zh: "小儿子还在远处，父亲做了什么？", en: "What did the father do while the younger son was still far off?" }
     options:
-      - { zh: "等他走到门口认错", en: "He waited for him to reach the door and apologise" }
+      - { zh: "坐在家里，等他走到门口认错", en: "He waited for him to reach the door and apologise" }
       - { zh: "看见他，就动了慈心，跑去抱着他", en: "He saw him, was moved with compassion, ran, and embraced him" }
-      - { zh: "派仆人去问他带回了多少钱", en: "He sent a servant to ask how much money he had brought back" }
+      - { zh: "先派仆人去问他带回了多少钱", en: "He sent a servant to ask how much money he had brought back" }
     answer: 1
     explain: { zh: "在当时的文化里，有身份的长辈不会当众奔跑。儿子准备好的那句“把我当作一个雇工吧”还没有说出口，父亲已经吩咐人拿袍子和戒指来。", en: "In that culture a dignified elder did not run in public. Before the son could say his prepared line, “make me as one of your hired servants,” the father was already calling for the robe and the ring." }
 further:

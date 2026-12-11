@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "诗篇 13 篇的诗人一开始问了什么？", en: "What does the psalmist ask at the start of Psalm 13?" }
     options:
-      - { zh: "神啊，你为什么离弃我？", en: "God, why have you forsaken me?" }
-      - { zh: "耶和华啊，谁能住你的帐幕？", en: "Yahweh, who may dwell in your tent?" }
+      - { zh: "我的神，我的神，为什么离弃我？", en: "My God, my God, why have you forsaken me?" }
+      - { zh: "耶和华啊，谁能寄居你的帐幕？", en: "Yahweh, who may dwell in your tent?" }
       - { zh: "耶和华啊，你忘记我要到几时呢？", en: "How long, Yahweh, will you forget me?" }
     answer: 2
     explain: { zh: "见诗篇 13:1。诗的最后说：“但我倚靠你的慈爱”（诗 13:5）。", en: "See Psalm 13:1. The psalm ends, “But I trust in your loving kindness” (Psalm 13:5)." }

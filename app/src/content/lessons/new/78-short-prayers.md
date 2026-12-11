@@ -36,8 +36,8 @@ check:
   - q: { zh: "耶稣说祷告不可像外邦人那样怎样？", en: "What did Jesus say not to do in prayer, as the Gentiles do?" }
     options:
       - { zh: "用许多重复话，以为话多必蒙垂听", en: "Babble, thinking many words are heard" }
-      - { zh: "用很短很平常的几句话", en: "Use a few plain words" }
-      - { zh: "在心里默默地祷告，不出声", en: "Pray silently" }
+      - { zh: "只用很短、很平常的几句话", en: "Use only a few short, plain words" }
+      - { zh: "只在心里默默地祷告，一声都不出", en: "Pray only silently, without a sound" }
     answer: 0
     explain: { zh: "耶稣说，祷告不可像外邦人用许多重复话，他们以为话多了必蒙垂听；父在你们祈求以前，早已知道你们需要什么（太 6:7-8）。短祷告完全可以。", en: "Jesus said not to babble like the Gentiles, who think many words get heard; the Father knows what you need before you ask (Matthew 6:7-8). Short prayers are fine." }
 sources:

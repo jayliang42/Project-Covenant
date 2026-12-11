@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "发生在信徒身上的每件事本身都是好事", en: "Everything that happens to a believer is good in itself" }
       - { zh: "神能使万事互相效力，叫爱他的人得益处", en: "God works all things together for the good of those who love him" }
-      - { zh: "爱神的人不会遇到坏事", en: "Bad things do not happen to those who love God" }
+      - { zh: "真心爱神的人一生不会遇到任何坏事", en: "Nothing bad ever happens to those who love God" }
     answer: 1
     explain: { zh: "这节经文没有说苦难本身是好的。它说的是神在万事当中做工。下一节说明，这“益处”是使信徒效法他儿子的模样（罗 8:29）。", en: "The verse does not say that suffering is good in itself. It says that God is at work in all things. The next verse explains that this “good” is to be conformed to the image of his Son (Romans 8:29)." }
 further:

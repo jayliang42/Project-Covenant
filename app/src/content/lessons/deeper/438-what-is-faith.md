@@ -36,8 +36,8 @@ check:
   - q: { zh: "保罗说，信道是从哪里来的？", en: "According to Paul, where does faith come from?" }
     options:
       - { zh: "从听道来，听道从基督的话来", en: "From hearing, and hearing by the word" }
-      - { zh: "从多做善事慢慢积累来", en: "From good works over time" }
-      - { zh: "从亲眼看见神迹来", en: "From seeing miracles" }
+      - { zh: "从多做善事，一点点慢慢积累来", en: "From good works, built up little by little" }
+      - { zh: "从亲眼看见神迹奇事来", en: "From seeing signs and miracles with one’s own eyes" }
     answer: 0
     explain: { zh: "罗马书 10:17 说：“可见，信道是从听道来的，听道是从基督的话来的。”前面几节说，没有传道的，人怎能听见（10:14）。", en: "Romans 10:17: “So faith comes by hearing, and hearing by the word of God.” Just before, Paul asks how they will hear without someone preaching (10:14)." }
 ---

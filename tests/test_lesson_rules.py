@@ -79,7 +79,7 @@ class Questions(unittest.TestCase):
         self.assertIn("option-length", rules.check_question(q))
 
     def test_somewhat_longer_right_answer(self):
-        # 10 characters against wrong ones of 7: more than 1.35 times and 3 characters longer.
+        # 10 characters against wrong ones of 7: more than 1.25 times and 3 characters longer.
         q = {"options": [{"zh": "他忧忧愁愁地走了回去"}, {"zh": "他立刻变卖了家"}, {"zh": "他和耶稣争论律"}], "answer": 0,
              "explain": {"zh": "二十二节说他忧忧愁愁地走了，因为他的产业很多。"}}
         self.assertIn("option-length", rules.check_question(q))

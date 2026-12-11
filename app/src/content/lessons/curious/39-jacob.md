@@ -35,9 +35,9 @@ check:
     explain: { zh: "见创世记 28:12。耶稣后来说，人要看见神的使者“上去下来在人子身上”（约 1:51）。", en: "See Genesis 28:12. Jesus later said people would see the angels of God “ascending and descending on the Son of Man” (John 1:51)." }
   - q: { zh: "雅各和那人摔跤以后，有什么改变？", en: "What changed for Jacob after he wrestled with the man?" }
     options:
-      - { zh: "他和哥哥以扫立约分地", en: "He made a treaty with Esau to divide the land" }
+      - { zh: "他和哥哥以扫立约，把地分开", en: "He made a treaty with Esau to divide the land" }
       - { zh: "名字改为以色列，大腿也瘸了", en: "He was renamed Israel and left limping" }
-      - { zh: "他得到父亲的祝福", en: "He received his father's blessing" }
+      - { zh: "他得到父亲以撒的祝福", en: "He received his father Isaac's blessing" }
     answer: 1
     explain: { zh: "那人说：“你的名不要再叫雅各，要叫以色列”（创 32:28），雅各“经过毘努伊勒，他的大腿就瘸了”（创 32:31）。父亲的祝福是他早年骗来的（27 章）。", en: "The man said, “Your name will no longer be called Jacob, but Israel” (Genesis 32:28), and as he passed Peniel he was limping because of his thigh (Genesis 32:31). The father's blessing he had obtained by deceit years earlier (chapter 27)." }
 ---

@@ -36,7 +36,7 @@ check:
   - q: { zh: "遇到虐待或者违法的事，下面哪一种做法比较合适？", en: "When abuse or something illegal has happened, which response is most appropriate?" }
     options:
       - { zh: "先确保安全，向教会以外的人和有关部门求助", en: "Get safe and seek help from outsiders and authorities" }
-      - { zh: "为了教会的名声，先保持沉默再说", en: "Stay silent for now for the sake of the church’s name" }
+      - { zh: "为了教会的名声，先保持沉默，以后再说", en: "Stay silent for now for the sake of the church’s name" }
       - { zh: "不告诉任何人，只靠自己私下去解决", en: "Tell no one at all and handle it privately on your own" }
     answer: 0
     explain: { zh: "保护受害的人比保护教会的名声更重要。耶稣对伤害小子的人发出最严厉的警告（太 18:6）。", en: "Protecting those who are harmed matters more than protecting a church's reputation. Jesus gave his sternest warning to those who harm the little ones (Matthew 18:6)." }

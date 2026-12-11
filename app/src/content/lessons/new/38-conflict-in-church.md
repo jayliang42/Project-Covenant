@@ -29,7 +29,7 @@ check:
   - q: { zh: "按马太福音 18 章，弟兄得罪你的时候，第一步是什么？", en: "According to Matthew 18, what is the first step when a brother sins against you?" }
     options:
       - { zh: "趁只有两个人的时候，去跟他说", en: "Go and tell him privately" }
-      - { zh: "先告诉其他弟兄姊妹", en: "Tell other members first" }
+      - { zh: "先去告诉教会里其他弟兄姊妹", en: "First tell other members of the church" }
       - { zh: "在网上向众人公开说出来", en: "Post it online for everyone to see" }
     answer: 0
     explain: { zh: "见马太福音 18:15。如果对方不听，再带一两个人同去（太 18:16）。", en: "See Matthew 18:15. If they will not listen, take one or two others along (Matthew 18:16)." }

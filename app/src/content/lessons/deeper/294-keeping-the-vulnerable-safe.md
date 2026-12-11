@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "先找嫌疑人谈话，再决定怎么办", en: "Talk to the suspect first, then decide what to do" }
       - { zh: "按当地法律向有关部门报告，保护孩子", en: "Report to authorities as the law requires and protect the child" }
-      - { zh: "为了教会的名声，私下处理", en: "Handle it privately for the church's reputation" }
+      - { zh: "为了教会的名声，在内部私下处理", en: "Handle it privately inside the church for its reputation" }
     answer: 1
     explain: { zh: "保护受害的人比保护名声更重要。圣经说“当保护贫寒和穷乏的人，救他们脱离恶人的手”（诗 82:4）。", en: "Protecting those who are harmed matters more than protecting a reputation. Scripture says, “Rescue the weak and needy. Deliver them out of the hand of the wicked” (Psalm 82:4)." }
 ---

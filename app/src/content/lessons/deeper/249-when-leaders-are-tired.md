@@ -36,7 +36,7 @@ check:
   - q: { zh: "门徒忙得连吃饭也没有工夫的时候，耶稣对他们说什么？", en: "When the disciples had no time even to eat, what did Jesus tell them?" }
     options:
       - { zh: "你们来，同我到旷野地方去歇一歇", en: "Come apart into a deserted place and rest awhile" }
-      - { zh: "庄稼多，作工的人少", en: "The harvest is plentiful, workers few" }
+      - { zh: "要收的庄稼多，作工的人少", en: "The harvest is plentiful, but the workers are few" }
       - { zh: "你们要儆醒祷告，免得入了迷惑", en: "Watch and pray lest you enter temptation" }
     answer: 0
     explain: { zh: "门徒回来报告所做的事，来往的人多，他们连吃饭也没有工夫。耶稣说：“你们来，同我暗暗地到旷野地方去歇一歇”（可 6:31）。“你们给他们吃吧”是紧接着在喂饱五千人时说的。", en: "The apostles returned to report, and so many came and went that they had no time to eat. Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). “You give them something to eat” came right after, at the feeding of the five thousand." }

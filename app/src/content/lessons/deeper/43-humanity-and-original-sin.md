@@ -41,7 +41,7 @@ check:
   - q: { zh: "按美国正教会的解答，东正教认为亚当的后代继承了什么？", en: "According to the Orthodox Church in America, what do Adam's descendants inherit in Orthodox teaching?" }
     options:
       - { zh: "罪的后果，主要是死亡，不包括亚当的罪责", en: "Sin's consequences, chiefly death, not Adam's guilt" }
-      - { zh: "亚当的罪责和后果都归给后人", en: "Both Adam's guilt and its consequences" }
+      - { zh: "亚当的罪责和后果都一样归给后人", en: "Both Adam's guilt and its consequences" }
       - { zh: "什么也没有继承，人生来完全无罪", en: "Nothing; people are born entirely free of sin's effects" }
     answer: 0
     explain: { zh: "东正教常把这称为“祖先的罪”。《威斯敏斯德信条》则说，亚当的罪责“归算”给他所有的后代。", en: "Orthodox often call this “ancestral sin.” The Westminster Confession, by contrast, says the guilt of Adam's sin was “imputed” to all his descendants." }

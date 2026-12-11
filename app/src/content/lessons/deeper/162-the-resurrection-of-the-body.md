@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "保罗说基督若没有复活会怎样？", en: "What does Paul say follows if Christ has not been raised?" }
     options:
-      - { zh: "他的教训仍然值得遵行", en: "His teaching would still be worth following" }
+      - { zh: "他的教训和榜样仍然值得遵行", en: "His teaching and example would still be worth following" }
       - { zh: "我们所传的和你们所信的都是枉然", en: "Our preaching and your faith are in vain" }
-      - { zh: "信徒仍然可以在灵里与他相交", en: "Believers could still commune with him in spirit" }
+      - { zh: "信徒仍然可以在灵里继续与他相交", en: "Believers could still commune with him in spirit" }
     answer: 1
     explain: { zh: "保罗说：“基督若没有复活，我们所传的便是枉然，你们所信的也是枉然”，又说“你们仍在罪里”（林前 15:14, 17）。对保罗来说，复活是福音的根基。", en: "Paul said, “If Christ has not been raised, then our preaching is in vain, and your faith also is in vain,” and “you are still in your sins” (1 Corinthians 15:14, 17). For Paul the resurrection is the foundation of the gospel." }
   - q: { zh: "保罗用什么比喻来说明复活的身体？", en: "What image does Paul use to explain the resurrection body?" }

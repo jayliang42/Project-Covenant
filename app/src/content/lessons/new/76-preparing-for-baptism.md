@@ -29,8 +29,8 @@ check:
   - q: { zh: "埃提阿伯的太监听了腓利讲耶稣以后，做了什么？", en: "After Philip told the Ethiopian official about Jesus, what happened?" }
     options:
       - { zh: "到了有水的地方，腓利就给他施洗", en: "At water, Philip baptized him" }
-      - { zh: "回国以后才慢慢考虑这件事", en: "Thought it over after returning home" }
-      - { zh: "他说要先去圣殿献祭", en: "Said he must first sacrifice at the temple" }
+      - { zh: "回国以后再慢慢考虑受洗这件事", en: "Thought about baptism after returning home" }
+      - { zh: "他说要先回耶路撒冷圣殿献祭", en: "Said he must first go back to sacrifice at the temple" }
     answer: 0
     explain: { zh: "腓利从以赛亚书讲耶稣。两人往前走，到了有水的地方，太监说：“看哪，这里有水”，问有什么能拦阻他受洗。于是两个人下到水里，腓利就给他施洗（徒 8:35-38）。", en: "Philip explained Jesus from Isaiah. They came to water and the eunuch said, “Behold, here is water. What is keeping me from being baptized?” They went down into the water and Philip baptized him (Acts 8:35-38)." }
   - q: { zh: "罗马书 6:4 说洗礼表明什么？", en: "According to Romans 6:4, what does baptism show?" }

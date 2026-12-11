@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "被掳，悔改，回归，重建城墙", en: "Exile, repentance, return, rebuilding the walls" }
       - { zh: "离开神，受欺压，呼求，神兴起士师", en: "Turning away, oppression, crying out, a judge raised up" }
-      - { zh: "打仗，得胜，立王，建造圣殿", en: "Battle, victory, crowning a king, building the temple" }
+      - { zh: "出去打仗，得胜，立王，建造圣殿", en: "Battle, victory, crowning a king, building the temple" }
     answer: 1
     explain: { zh: "士师记 2:18-19 概括了这个循环。全书最后说：“那时，以色列中没有王，各人任意而行”（士 21:25）。", en: "Judges 2:18-19 summarises the cycle. The book ends, “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25)." }
   - q: { zh: "路得记结尾说，路得的儿子俄备得是谁的祖父？", en: "At the end of Ruth, whose grandfather is Ruth's son Obed said to be?" }

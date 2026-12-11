@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "马利亚听了牧羊人的话以后怎样？", en: "What did Mary do after hearing the shepherds?" }
     options:
-      - { zh: "马上去告诉所有的人", en: "Told everyone at once" }
+      - { zh: "马上去把这事告诉所有的人", en: "Told everyone about it at once" }
       - { zh: "把这一切存在心里，反复思想", en: "Treasured it all, pondering in her heart" }
-      - { zh: "很快就忘记了这件事", en: "Quickly forgot it" }
+      - { zh: "过了不久就忘记了这件事", en: "Forgot about it before long" }
     answer: 1
     explain: { zh: "牧羊人把天使的话传开以后，马利亚却把这一切的事存在心里，反复思想（路 2:19）。把发生的事记下来、反复思想，是写日记的一个好理由。", en: "After the shepherds spread the angel's message, Mary treasured all these things and pondered them in her heart (Luke 2:19). Recording and reflecting on events is a good reason to keep a journal." }
   - q: { zh: "神吩咐哈巴谷怎样处理他看见的默示？", en: "What did God tell Habakkuk to do with the vision?" }

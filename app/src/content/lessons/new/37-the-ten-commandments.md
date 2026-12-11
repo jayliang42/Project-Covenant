@@ -29,14 +29,14 @@ check:
   - q: { zh: "十诫的开头先说了什么？", en: "What do the Ten Commandments say first?" }
     options:
       - { zh: "神是谁，以及他已经把以色列从为奴之家领出来", en: "Who God is, and that he has already brought Israel out of the house of slavery" }
-      - { zh: "人要先守好全部律法，神才会救他们", en: "People must keep the whole law first, and then God will save them" }
+      - { zh: "人要先守好全部的律法，神然后才会救他们", en: "People must keep the whole law first, and then God will save them" }
       - { zh: "违反每一条诫命各要受什么样的刑罚", en: "What penalty follows from breaking each of the commands" }
     answer: 0
     explain: { zh: "见出埃及记 20:2。神先拯救，然后才把诫命交给蒙救的百姓。", en: "See Exodus 20:2. God rescues first, and then gives the commands to the people he has rescued." }
   - q: { zh: "为什么不同的教会给十诫的编号不一样？", en: "Why do churches number the commandments differently?" }
     options:
-      - { zh: "有的教会删去了其中几条", en: "Some churches deleted commandments" }
-      - { zh: "旧约原文其实有二十条", en: "The original has twenty commandments" }
+      - { zh: "有的教会自己删去了其中几条", en: "Some churches deleted a few commandments themselves" }
+      - { zh: "旧约的原文里其实一共有二十条", en: "The original text actually has twenty commandments" }
       - { zh: "经文没有标号，各传统的划分不同", en: "The text has no numbers; traditions divide it differently" }
     answer: 2
     explain: { zh: "例如天主教和路德宗把“不可有别的神”和“不可做偶像”合成第一条，把“不可贪恋”分成两条；改革宗和东正教把前两句分开。内容是一样的。", en: "For example, Catholics and Lutherans combine “no other gods” and “no idols” into the first commandment and split the coveting command into two, while the Reformed and Orthodox keep the first two separate. The content is the same." }

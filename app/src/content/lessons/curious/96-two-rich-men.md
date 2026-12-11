@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "无知的财主打算怎样处理丰盛的出产？", en: "What did the rich fool plan to do with his abundant crops?" }
     options:
-      - { zh: "借给邻舍，收取利息", en: "Lend it to neighbors at interest" }
+      - { zh: "借给邻舍，按月收取利息", en: "Lend it to neighbors at monthly interest" }
       - { zh: "拆了仓房，盖更大的收藏起来", en: "Tear down his barns and build bigger ones" }
-      - { zh: "把多余的卖掉换成金银", en: "Sell the surplus for gold and silver" }
+      - { zh: "把多余的粮食卖掉换成金银", en: "Sell the surplus grain for gold and silver" }
     answer: 1
     explain: { zh: "财主说：“我要把这仓房拆了，另盖更大的，在那里好收藏我一切的粮食和财物”，然后对自己的灵魂说可以安安逸逸地吃喝快乐。神却说：“今夜必要你的灵魂”（路 12:18-20）。", en: "The rich man said he would pull down his barns and build bigger ones to store all his grain and goods, then tell his soul to eat, drink and be merry. God said, “tonight your soul is required of you” (Luke 12:18-20)." }
   - q: { zh: "在财主和拉撒路的比喻里，亚伯拉罕说，如果人不听摩西和先知的话会怎样？", en: "In the parable of the rich man and Lazarus, what did Abraham say about those who do not listen to Moses and the prophets?" }

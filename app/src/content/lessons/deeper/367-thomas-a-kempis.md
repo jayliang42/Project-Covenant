@@ -47,8 +47,8 @@ check:
   - q: { zh: "关于《效法基督》的作者，下面哪种说法比较准确？", en: "Which statement about the authorship of The Imitation of Christ is most accurate?" }
     options:
       - { zh: "一般认为是托马斯写的，但仍有争论", en: "Usually credited to Thomas, though disputed" }
-      - { zh: "确定是神学家热尔松写的", en: "Certainly by the theologian Jean Gerson" }
-      - { zh: "是许多修士共同编成的会规", en: "A rule compiled by many monks" }
+      - { zh: "学界确定是神学家热尔松写的", en: "Scholars are certain it is by the theologian Jean Gerson" }
+      - { zh: "是修道院许多修士共同编成的会规", en: "A monastery rule compiled by many monks" }
     answer: 0
     explain: { zh: "《效法基督》由 1418 到 1427 年间写成的四本小书合成。大英百科全书说作者是谁“仍有争论”，但很可能是托马斯写的。", en: "The Imitation of Christ gathers four small books written between 1418 and 1427. Britannica says the authorship is “in dispute,” but Thomas probably wrote it." }
 ---

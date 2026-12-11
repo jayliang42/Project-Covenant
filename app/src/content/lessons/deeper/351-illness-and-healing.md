@@ -31,8 +31,8 @@ reflect:
 check:
   - q: { zh: "好撒马利亚人怎样照顾受伤的人？", en: "How did the good Samaritan care for the wounded man?" }
     options:
-      - { zh: "为他祷告以后，请路过的人照顾", en: "Prayed for him and asked passersby to help" }
-      - { zh: "赶到耶路撒冷，请祭司来医治", en: "Hurried to Jerusalem to bring a priest" }
+      - { zh: "为他祷告以后，请后面路过的人照顾他", en: "Prayed for him and asked passersby to help" }
+      - { zh: "赶到耶路撒冷，请圣殿的祭司来医治他", en: "Hurried to Jerusalem to bring a temple priest to heal him" }
       - { zh: "用油和酒倒在伤处，包好，带到店里照应", en: "Poured on oil and wine, bandaged him, took him to an inn" }
     answer: 2
     explain: { zh: "撒马利亚人“上前用油和酒倒在他的伤处，包裹好了，扶他骑上自己的牲口，带到店里去照应他”（路 10:34），第二天还留下钱给店主。照顾病人包括具体的医治和花费。", en: "The Samaritan bound up his wounds, pouring on oil and wine, set him on his own animal, brought him to an inn and took care of him (Luke 10:34), leaving money with the innkeeper. Care for the sick includes practical treatment and cost." }

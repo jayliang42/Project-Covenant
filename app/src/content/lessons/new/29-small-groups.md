@@ -40,7 +40,7 @@ check:
     explain: { zh: "使徒行传 2:46 说他们“天天同心合意恒切地在殿里，且在家中擘饼”。大聚会和家中的小聚会两样都有。", en: "Acts 2:46 says, “Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home.” They had both large gatherings and small ones in homes." }
   - q: { zh: "小组里有人分享了很私人的事，你应该怎样做？", en: "If someone in the group shares something very personal, what should you do?" }
     options:
-      - { zh: "告诉别的朋友，让大家一起为他祷告", en: "Tell other friends so they can pray" }
+      - { zh: "告诉组里别的朋友，让大家在聚会中一起为他祷告", en: "Tell other friends in the group so everyone can pray" }
       - { zh: "当作没有听见，以后在任何情况下都不再提", en: "Pretend not to have heard and never mention it again under any circumstances" }
       - { zh: "保密；若有人会受伤害，请带领者和负责同工一起处理", en: "Keep it confidential; if someone may be harmed, involve leaders" }
     answer: 2

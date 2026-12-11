@@ -35,9 +35,9 @@ check:
     explain: { zh: "聚会是为了彼此帮助。所以经文接着说：“你们不可停止聚会，好像那些停止惯了的人。”", en: "Meeting together is for helping one another. That is why the passage goes on: “not forsaking our own assembling together, as the custom of some is.”" }
   - q: { zh: "找教会时，下面哪一项最需要看重？", en: "When looking for a church, which of these matters most?" }
     options:
-      - { zh: "人数是否多，活动是否热闹", en: "Large numbers and lively events" }
+      - { zh: "聚会人数是否多，活动是否热闹", en: "Large attendance and lively events" }
       - { zh: "是否忠实讲解圣经，宣讲基督的福音", en: "Faithful Bible teaching and the gospel of Christ" }
-      - { zh: "建筑是否漂亮，设备是否齐全", en: "An attractive, well-equipped building" }
+      - { zh: "教堂建筑是否漂亮，设备是否齐全", en: "An attractive, well-equipped building" }
     answer: 1
     explain: { zh: "建筑、人数、音乐风格都可以不同。教会的根基是神的话和耶稣基督的福音。", en: "Buildings, size, and music styles can all vary. A church's foundation is God's word and the gospel of Jesus Christ." }
 further:

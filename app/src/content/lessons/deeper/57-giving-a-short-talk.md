@@ -40,9 +40,9 @@ check:
     explain: { zh: "尼希米记 8:8 说，利未人“清清楚楚地念神的律法书，讲明意思，使百姓明白所念的”。先明白，才能讲明。", en: "Nehemiah 8:8 says they “read in the book... distinctly; and they gave the sense, so that they understood the reading.” You need to understand before you can explain." }
   - q: { zh: "下面哪一种是本课提到的常见毛病？", en: "Which of these is a common fault mentioned in this lesson?" }
     options:
-      - { zh: "分享结束时一起简短祷告", en: "Closing with a short prayer together" }
+      - { zh: "分享结束的时候大家一起简短祷告", en: "Closing with a short prayer together" }
       - { zh: "把经文当引子，讲的是自己想讲的", en: "Using the text as a springboard for one's own ideas" }
-      - { zh: "讲之前把经文完整读出来", en: "Reading the passage aloud first" }
+      - { zh: "讲之前先把整段经文完整读出来", en: "Reading the passage aloud first" }
     answer: 1
     explain: { zh: "分享的内容应当从经文本身出来。也要避免内容太多、时间太长。", en: "What you say should come from the passage itself. Also avoid including too much and running too long." }
 further:

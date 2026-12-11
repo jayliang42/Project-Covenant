@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "只要有相似的地方，就证明圣经是从别处抄来的", en: "Any similarity proves the Bible was copied from elsewhere" }
       - { zh: "相似和不同都要看，并且说明证据能支持到什么程度", en: "Look at both similarities and differences, and state how far the evidence goes" }
-      - { zh: "这些材料和圣经无关，完全不必去看", en: "These materials have nothing to do with the Bible and can be ignored entirely" }
+      - { zh: "这些材料和圣经毫无关系，读圣经时完全不必去看", en: "These materials have nothing to do with the Bible and can be ignored entirely" }
     answer: 1
     explain: { zh: "相似可能来自共同的文化环境，不一定是直接借用。不同的地方常常更能显出圣经自己的信息。", en: "Similarities may come from a shared cultural setting and do not necessarily mean direct borrowing. The differences often show the Bible's own message more clearly." }
 further:

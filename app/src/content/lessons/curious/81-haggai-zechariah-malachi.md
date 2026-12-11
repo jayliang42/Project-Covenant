@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "哈该责备百姓什么？", en: "What did Haggai rebuke the people for?" }
     options:
-      - { zh: "他们在殿里献上有残疾的祭牲", en: "They offered blemished animals at the temple" }
-      - { zh: "他们娶了外邦女子为妻", en: "They married foreign wives" }
+      - { zh: "他们在殿里的坛上献上有残疾的祭牲", en: "They offered blemished animals at the temple" }
+      - { zh: "他们中间有许多人娶了外邦女子为妻", en: "Many of them married foreign wives" }
       - { zh: "神的殿荒凉，他们却住天花板的房屋", en: "God's house lay in ruins while they lived in paneled houses" }
     answer: 2
     explain: { zh: "被掳归回的百姓说“建造耶和华殿的时候还没有到”，哈该就问：“这殿仍然荒凉，你们自己还住天花板的房屋吗？”（该 1:2-4）。献有残疾的祭牲是玛拉基的责备（玛 1:8），娶外邦女子是以斯拉和尼希米处理的问题。", en: "The returned exiles said the time had not come to build Yahweh's house, so Haggai asked whether it was time for them to live in paneled houses while this house lay waste (Haggai 1:2-4). Blemished sacrifices are Malachi's charge (Malachi 1:8); foreign marriages were addressed by Ezra and Nehemiah." }

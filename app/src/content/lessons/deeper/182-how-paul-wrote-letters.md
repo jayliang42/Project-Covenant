@@ -36,8 +36,8 @@ check:
   - q: { zh: "保罗吩咐歌罗西人念完书信以后怎样做？", en: "What did Paul tell the Colossians to do after reading his letter?" }
     options:
       - { zh: "交给老底嘉的教会，叫他们也念", en: "Pass it to Laodicea to be read there" }
-      - { zh: "抄写后寄还给保罗", en: "Copy it and return it to Paul" }
-      - { zh: "在长老会议上讨论后再公开", en: "Discuss it in an elders' meeting first" }
+      - { zh: "抄写一份留下，原信寄还给保罗", en: "Keep a copy and return the original to Paul" }
+      - { zh: "先在长老会议上讨论，然后再公开", en: "Discuss it in an elders' meeting first" }
     answer: 0
     explain: { zh: "保罗说：“你们念了这书信，便交给老底嘉的教会，叫他们也念；你们也要念从老底嘉来的书信”（西 4:16）。书信在聚会中念出来，并在教会之间传阅。", en: "Paul wrote that when this letter had been read among them, it should be read in the Laodicean church too, and they should read the letter from Laodicea (Colossians 4:16). Letters were read aloud and passed between churches." }
 ---

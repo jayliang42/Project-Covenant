@@ -40,8 +40,8 @@ check:
     explain: { zh: "两个民族之间有几百年的隔阂。当时的拉比通常也不在公开场合和不认识的妇女说话。耶稣越过了这两道界限。", en: "The two peoples had been estranged for centuries. Rabbis of the time also did not usually speak in public with women they did not know. Jesus crossed both lines." }
   - q: { zh: "撒该见了耶稣以后做了什么？", en: "What did Zacchaeus do after meeting Jesus?" }
     options:
-      - { zh: "辞去税吏的职务，跟随耶稣", en: "Quit tax collecting and followed Jesus" }
-      - { zh: "把讹诈来的钱原数还给人", en: "Returned exactly what he had taken" }
+      - { zh: "当天辞去税吏的职务，跟随耶稣", en: "Quit tax collecting and followed Jesus" }
+      - { zh: "把讹诈来的钱一分不多地原数还给人", en: "Returned exactly what he had taken" }
       - { zh: "把一半家产给穷人，讹诈的还四倍", en: "Gave half to the poor and repaid fourfold" }
     answer: 2
     explain: { zh: "耶稣没有先要求他这样做。撒该是在被耶稣接纳以后，自己站起来说了这番话。", en: "Jesus did not demand this first. Zacchaeus stood and said it himself after Jesus had welcomed him." }

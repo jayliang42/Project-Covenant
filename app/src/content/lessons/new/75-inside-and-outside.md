@@ -29,8 +29,8 @@ check:
   - q: { zh: "耶稣说施舍的时候要怎样？", en: "What did Jesus say about giving to the needy?" }
     options:
       - { zh: "不要叫左手知道右手所做的", en: "Don't let the left hand know what the right does" }
-      - { zh: "先在会堂里吹号宣告", en: "Sound a trumpet in the synagogue" }
-      - { zh: "让大家知道好作榜样", en: "Let everyone see as an example" }
+      - { zh: "先在会堂和街上吹号宣告", en: "Sound a trumpet in the synagogue and the street" }
+      - { zh: "让大家都知道，好作众人的榜样", en: "Let everyone know, as an example to all" }
     answer: 0
     explain: { zh: "耶稣说，施舍的时候不可在前面吹号，像假冒为善的人那样；要行得隐密，不要叫左手知道右手所做的，你父在暗中察看，必然报答你（太 6:2-4）。", en: "Jesus said to give in secret instead of sounding a trumpet as hypocrites do, not letting the left hand know what the right does, and the Father who sees in secret will reward you (Matthew 6:2-4)." }
   - q: { zh: "耶稣对法利赛人说，应当先洗净杯盘的哪里？", en: "According to Jesus, which part of the cup should be cleaned first?" }

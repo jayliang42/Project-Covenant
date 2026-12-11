@@ -40,9 +40,9 @@ check:
     explain: { zh: "他是一位平信徒修士，主要在厨房工作；后来腿疾加重，改做修鞋的活。", en: "He was a lay brother who worked mainly in the kitchen; when his leg grew worse, he was given sandal repair." }
   - q: { zh: "《与神同在》这本书是怎样来的？", en: "How did The Practice of the Presence of God come about?" }
     options:
-      - { zh: "他为初入会的修士写的手册", en: "A manual he wrote for novices" }
+      - { zh: "他亲手为初入会的修士写的一本手册", en: "A manual he wrote by hand for novices" }
       - { zh: "他去世后，别人整理他的谈话和书信", en: "Others compiled his conversations and letters after his death" }
-      - { zh: "他晚年口述给院长的自传", en: "An autobiography dictated in old age" }
+      - { zh: "他晚年口述、由院长记下来的自传", en: "An autobiography he dictated in old age to the prior" }
     answer: 1
     explain: { zh: "据记载，神父约瑟夫·德博福尔把他的谈话记录下来并整理成书。", en: "According to the records, Abbé Joseph de Beaufort recorded and compiled his conversations." }
 ---

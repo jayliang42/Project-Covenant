@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "神今天不再医治人或回应祷告", en: "God no longer heals or answers prayer" }
       - { zh: "神迹性的恩赐在使徒时代以后停止了", en: "Miraculous gifts ceased after the apostolic age" }
-      - { zh: "所有属灵恩赐今天都已停止", en: "All spiritual gifts have ceased today" }
+      - { zh: "所有属灵恩赐今天都已经完全停止", en: "All spiritual gifts have entirely ceased today" }
     answer: 1
     explain: { zh: "停止论者并不否认神今天会医治人、回应祷告。他们说的是，像使徒那样行神迹、说方言、说预言的恩赐已经停止。", en: "Cessationists do not deny that God heals people or answers prayer today. Their claim is that gifts like the apostles' miracles, tongues, and prophecy have ceased." }
   - q: { zh: "神召会的《基本真理》怎样讲说方言？", en: "What do the Assemblies of God Fundamental Truths say about speaking in tongues?" }

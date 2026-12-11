@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "马上给出一节经文和解决方法，然后继续查经", en: "Quickly give a verse and a solution, then carry on with the study" }
       - { zh: "停下来，先听，表达关心，可以一起为他祷告，会后再跟进", en: "Pause, listen, show care, perhaps pray together, and follow up afterwards" }
-      - { zh: "提醒他这不是分享时间，请他会后再说", en: "Remind them this is not sharing time and ask them to wait until afterwards" }
+      - { zh: "提醒他现在不是分享的时间，请他聚会以后再说", en: "Remind them this is not sharing time and ask them to wait until afterwards" }
     answer: 1
     explain: { zh: "“与哀哭的人要同哭”（罗 12:15）。查经的进度可以放慢，人比进度要紧。", en: "“Weep with those who weep” (Romans 12:15). The study can wait. People matter more than finishing the material." }
   - q: { zh: "如果组员透露自己或别人有受伤害的危险，带领者应该怎样做？", en: "If a member reveals that they or someone else is in danger of harm, what should the leader do?" }

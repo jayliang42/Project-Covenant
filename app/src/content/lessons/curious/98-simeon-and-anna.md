@@ -29,8 +29,8 @@ check:
   - q: { zh: "圣灵启示西面什么？", en: "What had the Holy Spirit revealed to Simeon?" }
     options:
       - { zh: "他未死以前必看见主所立的基督", en: "He would not die before seeing the Lord's Christ" }
-      - { zh: "他要亲手为弥赛亚行割礼", en: "He would circumcise the Messiah himself" }
-      - { zh: "他要活着看见圣殿重建", en: "He would live to see the temple rebuilt" }
+      - { zh: "他要在圣殿亲手为弥赛亚行割礼", en: "He would circumcise the Messiah himself in the temple" }
+      - { zh: "他要活着看见圣殿重新建好", en: "He would live to see the temple rebuilt" }
     answer: 0
     explain: { zh: "西面又公义又虔诚，素常盼望以色列的安慰者来到。圣灵启示他，他未死以前必看见主所立的基督（路 2:25-26）。他抱着婴孩耶稣说：“如今可以照你的话，释放仆人安然去世”（2:29）。", en: "Simeon was righteous and devout, waiting for the consolation of Israel. The Holy Spirit revealed that he would not die before seeing the Lord's Christ (Luke 2:25-26). Holding the infant Jesus he said, “now you are releasing your servant, Master, according to your word, in peace” (2:29)." }
   - q: { zh: "西面说这孩子是什么？", en: "What did Simeon say this child would be?" }

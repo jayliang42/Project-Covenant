@@ -25,9 +25,9 @@ reflect:
 check:
   - q: { zh: "耶稣在《马太福音》第 6 章教导门徒祷告时，提醒他们不要做什么？", en: "In Matthew 6, what did Jesus warn his disciples not to do when praying?" }
     options:
-      - { zh: "不要为每天的饮食需要向神祈求", en: "Don't ask God for daily food" }
+      - { zh: "不要为每天的饮食和需要向神祈求", en: "Don't ask God for daily food" }
       - { zh: "不要做给人看，也不要以为话多才蒙垂听", en: "Don't pray for show or think many words win a hearing" }
-      - { zh: "不要关上门，一个人在屋里祷告", en: "Don't shut the door and pray alone" }
+      - { zh: "不要关上门，一个人在内屋里祷告", en: "Don't shut the door and pray alone" }
     answer: 1
     explain: { zh: "天父看重真实的信心和关系，不看重表演和重复的话。", en: "The Father values real trust and relationship, and does not value performance or empty repetition." }
 further:

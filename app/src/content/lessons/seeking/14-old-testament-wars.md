@@ -33,8 +33,8 @@ reflect:
 check:
   - q: { zh: "申命记 9:4-5 说，以色列人得迦南地，是因为什么？", en: "According to Deuteronomy 9:4-5, why did Israel receive the land of Canaan?" }
     options:
-      - { zh: "因为以色列人比别人更正直", en: "Because Israel was more upright" }
-      - { zh: "因为以色列人的军队更强", en: "Because Israel's army was stronger" }
+      - { zh: "因为以色列人比别的民族更正直", en: "Because Israel was more upright than other peoples" }
+      - { zh: "因为以色列人的军队比他们更强", en: "Because Israel's army was stronger than theirs" }
       - { zh: "因为那些国民的恶，也因为神的应许", en: "Because of those nations' wickedness and God's promise" }
     answer: 2
     explain: { zh: "经文明说：“并不是因你的义，也不是因你心里正直。”后来以色列人自己犯同样的罪，神也同样审判了他们，使他们被掳。", en: "The text says plainly, “Not for your righteousness or for the uprightness of your heart.” Later, when Israel committed the same sins, God judged Israel in the same way and sent them into exile." }

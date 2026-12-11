@@ -37,9 +37,9 @@ reflect:
 check:
   - q: { zh: "胡斯去康斯坦茨会议的时候，得到了什么保证？", en: "What guarantee did Hus have when he went to the Council of Constance?" }
     options:
-      - { zh: "波希米亚贵族的武装护送", en: "An armed escort of Bohemian nobles" }
+      - { zh: "一队波希米亚贵族的武装护送", en: "An armed escort of Bohemian nobles" }
       - { zh: "西吉斯蒙德王的安全通行保证", en: "King Sigismund's safe-conduct" }
-      - { zh: "教宗亲笔写的赦免令", en: "A papal pardon" }
+      - { zh: "教宗亲笔签名写的赦免令", en: "A pardon signed by the pope himself" }
     answer: 1
     explain: { zh: "他得到了安全通行保证，却在到达后不久被关押。", en: "He had a safe-conduct, yet was imprisoned soon after arriving." }
   - q: { zh: "胡斯在受审时怎样回应？", en: "How did Hus respond at his trial?" }

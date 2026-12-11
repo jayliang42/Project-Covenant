@@ -42,9 +42,9 @@ check:
     explain: { zh: "会议推翻了 754 年反圣像的会议，恢复了圣像。", en: "It reversed the iconoclast council of 754 and restored icons." }
   - q: { zh: "大马士革的约翰为圣像辩护的主要理由是什么？", en: "What was John of Damascus's main argument for icons?" }
     options:
-      - { zh: "皇帝有权决定敬拜的方式", en: "The emperor decides how to worship" }
+      - { zh: "皇帝有权决定教会敬拜的方式", en: "The emperor decides how the church worships" }
       - { zh: "神在基督里成了肉身，可以被看见", en: "God became visible flesh in Christ" }
-      - { zh: "圣像比圣经更能教导人", en: "Images teach better than Scripture" }
+      - { zh: "圣像比圣经更能教导不识字的人", en: "Images teach the unlettered better than Scripture" }
     answer: 1
     explain: { zh: "大马士革的约翰说，旧约禁止为看不见的神造像，但神在基督里成了肉身，人看见了他，所以描绘基督是承认道成肉身。他也区分对圣像的尊敬和只归给神的敬拜。", en: "John of Damascus argued that the Old Testament forbade images of the invisible God, but in Christ God became flesh and was seen, so depicting Christ confesses the incarnation. He distinguished veneration of images from worship due to God alone." }
 ---

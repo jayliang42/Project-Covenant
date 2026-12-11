@@ -40,8 +40,8 @@ check:
   - q: { zh: "地上的君王一同商议，要做什么（2–3 节）？", en: "What do the kings of the earth take counsel to do (verses 2–3)?" }
     options:
       - { zh: "敌挡耶和华和他的受膏者，挣开捆绑", en: "Oppose Yahweh and his Anointed and break their bonds" }
-      - { zh: "一同上锡安山，向耶和华献祭", en: "Go up to Zion together to sacrifice to Yahweh" }
-      - { zh: "彼此立约，使列国永远和好", en: "Make a covenant for lasting peace among nations" }
+      - { zh: "一同上锡安山，在那里向耶和华献祭", en: "Go up to Zion together to sacrifice to Yahweh" }
+      - { zh: "彼此立约，使天下列国永远和好", en: "Make a covenant for lasting peace among nations" }
     answer: 0
     explain: { zh: "世上的君王一齐起来，臣宰一同商议，要敌挡耶和华并他的受膏者，说：我们要挣开他们的捆绑，脱去他们的绳索。", en: "The kings of the earth take a stand, and the rulers take counsel together, against Yahweh and against his Anointed, saying: let us break their bonds apart, and cast their cords from us." }
   - q: { zh: "坐在天上的那一位怎样回应（4–6 节）？", en: "How does the one who sits in the heavens respond (verses 4–6)?" }

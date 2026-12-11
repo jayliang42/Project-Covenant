@@ -34,14 +34,14 @@ check:
   - q: { zh: "约翰写《约翰一书》的目的之一是什么？", en: "What is one reason John gives for writing 1 John?" }
     options:
       - { zh: "叫信神儿子之名的人知道自己有永生", en: "So that those who believe in the name of the Son of God may know that they have eternal life" }
-      - { zh: "叫信徒一直不确定，免得骄傲", en: "To keep believers uncertain so they will not become proud" }
-      - { zh: "列出得救以前必须做完的事", en: "To list what must be done before a person can be saved" }
+      - { zh: "叫信徒一直不确定自己得救，免得骄傲", en: "To keep believers uncertain so they will not become proud" }
+      - { zh: "一条条列出人得救以前必须做完的事", en: "To list what must be done before a person can be saved" }
     answer: 0
     explain: { zh: "约翰一书 5:13 直接说了写信的目的。圣经希望信徒有确据，这确据建立在神的应许上。", en: "1 John 5:13 states the purpose directly. Scripture wants believers to have assurance, and that assurance rests on God's promise." }
   - q: { zh: "关于“真信徒会不会失去救恩”，下面哪一项准确描述了各传统的看法？", en: "Which statement accurately describes what the traditions teach about whether a true believer can lose salvation?" }
     options:
-      - { zh: "所有传统都一致说，真信徒绝对不会失去救恩", en: "Every tradition agrees that a true believer can never fall away" }
-      - { zh: "所有传统都一致说，信徒随时都可能失去救恩", en: "Every tradition agrees that a believer can lose salvation at any moment" }
+      - { zh: "所有传统历来都一致说，真信徒绝对不会失去救恩", en: "Every tradition agrees that a true believer can never fall away" }
+      - { zh: "所有传统历来都一致说，信徒随时都可能失去救恩", en: "Every tradition agrees that a believer can lose salvation at any moment" }
       - { zh: "改革宗说必蒙保守；信义宗、卫斯理宗和天主教说可能离弃", en: "Reformed say kept to the end; Lutheran, Wesleyan and Catholic say one may fall away" }
     answer: 2
     explain: { zh: "这是教会里长期存在的分歧。各方都同意两点：救恩出于神的恩典，信徒要继续信靠基督。", en: "This is a long-standing disagreement in the church. All sides agree on two points: salvation comes from God's grace, and believers are to keep trusting Christ." }

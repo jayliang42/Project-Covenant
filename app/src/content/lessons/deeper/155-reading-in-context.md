@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "腓立比书 4:13“我靠着那加给我力量的，凡事都能做”的上下文在讲什么？", en: "What is the context of Philippians 4:13, “I can do all things through Christ, who strengthens me”?" }
     options:
-      - { zh: "勇敢面对逼迫和死亡", en: "Facing persecution and death bravely" }
+      - { zh: "在监狱里勇敢面对逼迫和死亡", en: "Facing persecution and death bravely in prison" }
       - { zh: "在饱足或饥饿中都学会知足", en: "Learning contentment in plenty or hunger" }
-      - { zh: "在比赛和考试中得胜", en: "Winning contests and exams" }
+      - { zh: "靠基督在比赛和考试中得胜", en: "Winning contests and exams through Christ" }
     answer: 1
     explain: { zh: "保罗前面说：“我无论在什么景况都可以知足，这是我已经学会了”，饱足、饥饿、有余、缺乏都经历过，接着才说“我靠着那加给我力量的，凡事都能做”（腓 4:11-13）。这节经文讲的是在各种处境中知足的力量。", en: "Paul first says he has learned to be content in whatever state he is in, having known plenty and hunger, abundance and need, and then says, “I can do all things through Christ who strengthens me” (Philippians 4:11-13). The verse is about strength to be content in any circumstance." }
   - q: { zh: "耶利米书 29:11 首先是对谁说的？", en: "To whom was Jeremiah 29:11 first spoken?" }

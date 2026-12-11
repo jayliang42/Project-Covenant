@@ -36,8 +36,8 @@ check:
   - q: { zh: "以利亚在何烈山上，耶和华在哪里向他说话？", en: "On Mount Horeb, how did Yahweh speak to Elijah?" }
     options:
       - { zh: "烈风、地震、火以后，微小的声音", en: "After wind, quake and fire, a quiet voice" }
-      - { zh: "在山崩石碎的烈风之中", en: "In the rock-shattering wind" }
-      - { zh: "在地震和火焰之中", en: "In the earthquake and fire" }
+      - { zh: "在那山崩石碎的大烈风之中", en: "In the rock-shattering wind" }
+      - { zh: "在后来的地震和火焰之中", en: "In the earthquake and the fire that followed" }
     answer: 0
     explain: { zh: "列王纪上 19:11-12 说，耶和华从那里经过，有烈风大作、崩山碎石，耶和华却不在风中；风后地震，也不在其中；地震后有火，也不在火中；火后有微小的声音。神常在安静中说话。", en: "1 Kings 19:11-12: a great wind tore the mountains, but Yahweh was not in the wind; then an earthquake and a fire, but he was not in them; after the fire came a still small voice. God often speaks in quiet." }
 ---

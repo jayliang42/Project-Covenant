@@ -49,8 +49,8 @@ check:
   - q: { zh: "要对胆怯的人说什么（4 节）？", en: "What is to be said to the fearful (verse 4)?" }
     options:
       - { zh: "不要惧怕，你们的神必来拯救你们", en: "Do not be afraid; your God will come and save you" }
-      - { zh: "快快逃跑，仇敌已经临近了", en: "Run quickly; the enemy is near" }
-      - { zh: "各人自救，不要再等候神", en: "Save yourselves and stop waiting for God" }
+      - { zh: "你们快快逃跑，仇敌已经临近了", en: "Run quickly; the enemy is near" }
+      - { zh: "你们各人自救，不要再等候神", en: "Save yourselves, each one, and stop waiting for God" }
     answer: 0
     explain: { zh: "对胆怯的人说：你们要刚强，不要惧怕！看哪，你们的神必来报仇，他必来拯救你们。", en: "Tell those who have a fearful heart: be strong! Do not be afraid! Behold, your God will come with vengeance. He will come and save you." }
   - q: { zh: "把 5–6 节里的话配起来。", en: "Match the phrases of verses 5–6." }

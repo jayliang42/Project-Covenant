@@ -29,8 +29,8 @@ check:
   - q: { zh: "施洗约翰派人问耶稣时，耶稣怎样回答？", en: "How did Jesus answer when John the Baptist sent to ask him?" }
     options:
       - { zh: "叫他们把所看见所听见的告诉约翰", en: "Tell John what you see and hear" }
-      - { zh: "叫他们转告约翰要坚定信心", en: "Tell John to stand firm in faith" }
-      - { zh: "叫他们请约翰亲自来见他", en: "Tell John to come in person" }
+      - { zh: "叫他们转告约翰，要在监里坚定信心", en: "Tell John to stand firm in faith in prison" }
+      - { zh: "叫他们请约翰出监以后亲自来见他", en: "Tell John to come in person once released" }
     answer: 0
     explain: { zh: "见马太福音 11:2-6。耶稣接着还称赞了约翰（太 11:11）。", en: "See Matthew 11:2-6. Jesus then went on to praise John (Matthew 11:11)." }
   - q: { zh: "彼得说回答别人的问题时要怎样？", en: "How does Peter say we should answer people's questions?" }

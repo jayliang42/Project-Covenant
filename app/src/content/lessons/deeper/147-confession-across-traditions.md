@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "圣公会对私人认罪的态度常被概括为哪句话？", en: "How is the Anglican attitude to private confession often summarised?" }
     options:
-      - { zh: "人人必须，每年至少一次", en: "All must, at least yearly" }
-      - { zh: "只有神职人员可以", en: "Only clergy may" }
+      - { zh: "人人必须认罪，每年至少一次", en: "All must confess, at least yearly" }
+      - { zh: "只有神职人员可以，平信徒不行", en: "Only clergy may, not lay people" }
       - { zh: "人人可以，无人必须，有人应当", en: "All may, none must, some should" }
     answer: 2
     explain: { zh: "这句话常用来概括圣公会的态度：私人向神职人员认罪是可以的，不是必须的，但对某些良心不安的人有帮助。天主教把告解作为圣事，要求至少每年一次；多数新教教会不设私人认罪的制度。", en: "This saying sums up the Anglican approach: private confession to a priest is available, not required, and helpful for some troubled consciences. Catholics treat confession as a sacrament required at least yearly; most Protestant churches have no formal private confession." }

@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "诗篇 1 篇说，昼夜思想神律法的人像什么？", en: "According to Psalm 1, what is the person who meditates on God's law like?" }
     options:
-      - { zh: "一阵被风吹散、不结果子的糠", en: "Chaff driven by the wind" }
-      - { zh: "一座建在沙土上的房子", en: "A house built on sand" }
+      - { zh: "一阵被风吹散、什么都不结的糠秕", en: "Chaff driven by the wind" }
+      - { zh: "一座盖在沙土上、风一吹就倒的房子", en: "A house built on sand that falls in the wind" }
       - { zh: "一棵栽在溪水旁、按时结果子的树", en: "A tree by streams, fruitful in season" }
     answer: 2
     explain: { zh: "诗篇 1:2-3 说，惟喜爱耶和华的律法、昼夜思想的人，要像一棵树栽在溪水旁，按时候结果子，叶子也不枯干。被风吹散的糠是恶人的样子（1:4）。树长大需要时间，读经也是。", en: "Psalm 1:2-3: the one who delights in Yahweh's law and meditates on it day and night is like a tree planted by streams, bearing fruit in season. Chaff blown away describes the wicked (1:4). Trees take time to grow; so does Bible reading." }

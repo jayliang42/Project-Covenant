@@ -35,8 +35,8 @@ check:
   - q: { zh: "大卫献上自己的金银以后，问众人什么（5 节）？", en: "After giving his own gold and silver, what did David ask the people (verse 5)?" }
     options:
       - { zh: "今日有谁乐意将自己献给耶和华", en: "Who offers willingly to consecrate himself to Yahweh today" }
-      - { zh: "今日有谁愿意接续我作王", en: "Who is willing to succeed me as king today" }
-      - { zh: "今日有谁能数清这些金银", en: "Who can count all this gold and silver today" }
+      - { zh: "今日有谁愿意接续我作以色列的王", en: "Who is willing to succeed me as king today" }
+      - { zh: "今日有谁能数清这些金银和宝石", en: "Who can count all this gold and silver today" }
     answer: 0
     explain: { zh: "今日有谁乐意将自己献给耶和华呢？众首领就乐意献上。", en: "Who then offers willingly to consecrate himself today to Yahweh? Then the leaders offered willingly." }
   - q: { zh: "大卫说，人献给神的东西是从哪里来的（14 节）？", en: "According to David, where does what people give to God come from (verse 14)?" }

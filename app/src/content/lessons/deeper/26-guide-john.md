@@ -40,9 +40,9 @@ check:
     explain: { zh: "约翰在前一节说，耶稣还行了许多神迹没有记在这书上。他是有选择地写的，选择的标准就是这个目的。", en: "In the previous verse John says Jesus did many other signs not written in this book. He wrote selectively, and this purpose guided his choices." }
   - q: { zh: "关于约翰福音的作者，下面哪一项准确？", en: "Which statement about the authorship of John is accurate?" }
     options:
-      - { zh: "书中说作者是使徒彼得的门徒马可", en: "It names Mark, Peter's disciple, as author" }
+      - { zh: "书中说作者是使徒彼得的门徒，就是马可", en: "It names Mark, Peter's disciple, as author" }
       - { zh: "书中称作者为耶稣所爱的门徒，传统认为是约翰", en: "It names “the disciple Jesus loved”; tradition says John" }
-      - { zh: "书中写明作者是西庇太的儿子约翰", en: "It names John son of Zebedee as author" }
+      - { zh: "书中写明作者是西庇太的儿子、使徒约翰", en: "It names the apostle John son of Zebedee as author" }
     answer: 1
     explain: { zh: "约翰福音 21:24 说，记载这些事的就是这位门徒。2 世纪的爱任纽认为他就是使徒约翰。", en: "John 21:24 says this disciple is the one who wrote these things. In the 2nd century Irenaeus identified him as the apostle John." }
 further:

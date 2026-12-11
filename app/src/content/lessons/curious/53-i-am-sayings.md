@@ -35,9 +35,9 @@ check:
     explain: { zh: "见约翰福音 6 章。耶稣喂饱众人以后，第二天在迦百农讲到生命的粮（约 6:24-35）。", en: "See John 6. After feeding the crowd, Jesus spoke the next day in Capernaum about the bread of life (John 6:24-35)." }
   - q: { zh: "约翰说他写这本福音书的目的是什么？", en: "What purpose does John give for writing his Gospel?" }
     options:
-      - { zh: "为耶稣受审留下法庭记录", en: "To leave a court record of Jesus' trial" }
+      - { zh: "为耶稣受审留下一份完整的法庭记录", en: "To leave a complete court record of Jesus' trial" }
       - { zh: "叫人信耶稣是基督，因他的名得生命", en: "That people may believe Jesus is the Christ and have life in his name" }
-      - { zh: "补充其他福音书没写的神迹", en: "To add miracles the other Gospels left out" }
+      - { zh: "补充其他三卷福音书没写的神迹", en: "To add miracles the other three Gospels left out" }
     answer: 1
     explain: { zh: "见约翰福音 20:30-31。约翰也说耶稣行的神迹很多，“没有记在这书上”。", en: "See John 20:30-31. John also says Jesus did many other signs “which are not written in this book.”" }
 sources:

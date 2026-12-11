@@ -40,8 +40,8 @@ check:
     explain: { zh: "幔子把至圣所和外面隔开。幔子裂开，表明借着耶稣的死，通到神面前的路打开了（参看来 10:19-20）。", en: "The veil separated the Most Holy Place from the rest. Its tearing shows that through Jesus' death the way into God's presence has been opened (compare Hebrews 10:19-20)." }
   - q: { zh: "关于马可福音 16:9-20，下面哪一项准确？", en: "Which statement about Mark 16:9-20 is accurate?" }
     options:
-      - { zh: "所有现存的古抄本都有这一段", en: "Every ancient manuscript contains it" }
-      - { zh: "这一段是 20 世纪的译者加进去的", en: "Translators added it in the twentieth century" }
+      - { zh: "所有现存的古抄本都一样有这一段", en: "Every ancient manuscript contains it" }
+      - { zh: "这一段是 20 世纪的英文译者加进去的", en: "English translators added it in the twentieth century" }
       - { zh: "最早的两部全本希腊文抄本没有这一段", en: "The two earliest complete Greek manuscripts lack it" }
     answer: 2
     explain: { zh: "4 世纪的西奈抄本和梵蒂冈抄本都停在 16:8。绝大多数较晚的抄本有这一段。耶稣复活这件事，四福音和保罗书信都有记载，不依赖这几节。", en: "Codex Sinaiticus and Codex Vaticanus, both from the 4th century, stop at 16:8. The great majority of later manuscripts include the passage. The resurrection itself is attested in all four Gospels and in Paul's letters and does not depend on these verses." }

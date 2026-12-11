@@ -40,8 +40,8 @@ check:
     explain: { zh: "保罗说，人称义“不是因行律法，乃是因信耶稣基督”（加 2:16）。他看到，若在基督以外再加条件，就成了“别的福音”（加 1:6）。", en: "Paul says “a man is not justified by the works of the law but through faith in Jesus Christ” (Galatians 2:16). He saw that adding conditions beyond Christ would make it “a different good news” (Galatians 1:6)." }
   - q: { zh: "关于加拉太书的收信人，“南加拉太说”认为是谁？", en: "According to the South Galatian view, who received the letter?" }
     options:
-      - { zh: "北部安居拉一带的加拉太族人", en: "Galatians around Ancyra in the north" }
-      - { zh: "以弗所附近的几间家庭教会", en: "House churches near Ephesus" }
+      - { zh: "北部安居拉一带的加拉太族人的城镇", en: "Galatians around Ancyra in the north" }
+      - { zh: "以弗所附近乡间的几间家庭教会", en: "House churches near Ephesus" }
       - { zh: "保罗第一次旅行建立的路司得等教会", en: "Churches like Lystra from Paul's first journey" }
     answer: 2
     explain: { zh: "另一种“北加拉太说”认为收信人是北部安居拉一带的加拉太族人。学者施莱纳指出，两种看法主要影响保罗年表，不太影响对书信内容的理解。", en: "The North Galatian view holds that the recipients were ethnic Galatians in the north, around Ancyra. Scholar Thomas Schreiner notes that the two views mainly affect Pauline chronology, not the interpretation of the letter." }

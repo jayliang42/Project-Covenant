@@ -46,7 +46,7 @@ check:
     options:
       - { zh: "有，他晚年加入了摩拉维亚弟兄会", en: "Yes, he joined the Moravians late in life" }
       - { zh: "没有，他到去世都是圣公会牧师", en: "No, he died an Anglican clergyman" }
-      - { zh: "有，1784 年正式离开", en: "Yes, he left formally in 1784" }
+      - { zh: "有，1784 年正式离开，另立新宗派", en: "Yes, he left formally in 1784 to found a new denomination" }
     answer: 1
     explain: { zh: "卫斯理一生都是英国圣公会的牧师，他希望循道运动在圣公会里面推动更新。1784 年他为美国按立传道人，这一步让分离更难避免，但循道会正式成为独立宗派是在他 1791 年去世以后。", en: "Wesley remained an Anglican priest all his life, hoping Methodism would renew the Church of England. His 1784 ordinations for America made separation hard to avoid, but Methodism became a separate denomination only after his death in 1791." }
 ---

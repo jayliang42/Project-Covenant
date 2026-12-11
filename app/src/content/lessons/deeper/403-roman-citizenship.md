@@ -32,8 +32,8 @@ check:
   - q: { zh: "千夫长说他怎样得到罗马民籍？保罗呢？", en: "How did the commanding officer say he got his citizenship? And Paul?" }
     options:
       - { zh: "千夫长用许多银子买来，保罗生来就是", en: "The commander bought it; Paul was born a citizen" }
-      - { zh: "两人都是生来就有罗马民籍", en: "Both were born Roman citizens" }
-      - { zh: "两人都是在军中服役换来的", en: "Both earned it by army service" }
+      - { zh: "两人都是一生下来就有罗马民籍", en: "Both were born Roman citizens" }
+      - { zh: "两人都是在罗马军中服役换来的", en: "Both earned it by service in the Roman army" }
     answer: 0
     explain: { zh: "千夫长说：“我用许多银子才入了罗马的民籍。”保罗说：“我生来就是”（徒 22:28）。那些要拷问保罗的人听了就退去，千夫长也害怕，因为他捆绑了罗马人（22:29）。", en: "The commander said, “I bought my citizenship for a great price.” Paul said, “But I was born a Roman” (Acts 22:28). Those about to examine him withdrew, and the commander was afraid for having bound a Roman (22:29)." }
   - q: { zh: "保罗在非斯都面前说了什么，后来被送到罗马？", en: "What did Paul say before Festus that led to his being sent to Rome?" }

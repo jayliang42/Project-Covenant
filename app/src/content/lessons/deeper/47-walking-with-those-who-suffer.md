@@ -34,8 +34,8 @@ check:
   - q: { zh: "约伯的三个朋友刚来的时候做了什么？", en: "What did Job's three friends do when they first came?" }
     options:
       - { zh: "陪他坐了七天七夜，一言不发", en: "Sat with him seven days and nights in silence" }
-      - { zh: "先为他献祭，求神赦免他", en: "Offered sacrifice for his forgiveness" }
-      - { zh: "劝他赶快向神认罪", en: "Urged him to confess his sins at once" }
+      - { zh: "先为他献上燔祭，求神赦免他", en: "Offered burnt offerings for his forgiveness" }
+      - { zh: "劝他赶快向神认罪悔改", en: "Urged him to confess and repent at once" }
     answer: 0
     explain: { zh: "后来他们开口，坚持说约伯受苦一定是因为犯罪，神最后责备了他们（伯 42:7）。陪伴常常比解释更有帮助。", en: "Later they spoke and insisted Job must be suffering for his sin, and in the end God rebuked them (Job 42:7). Being present often helps more than explaining." }
   - q: { zh: "下面哪一种情况，应当尽快请教会负责的同工和专业人士一同帮助？", en: "In which situation should you quickly involve responsible church leaders and professionals?" }

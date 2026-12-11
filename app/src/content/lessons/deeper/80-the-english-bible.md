@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "丁道尔从原文翻译并印刷，威克里夫从拉丁文、手抄", en: "Tyndale translated from originals and printed; Wycliffe from Latin, by hand" }
       - { zh: "丁道尔从拉丁文翻译，威克里夫从希腊文翻译", en: "Tyndale from Latin, Wycliffe from Greek" }
-      - { zh: "两人都从原文翻译，只是年代不同", en: "Both from originals, only at different dates" }
+      - { zh: "两人都是从原文翻译的，只是所在的年代不同", en: "Both from originals, only at different dates" }
     answer: 0
     explain: { zh: "威克里夫圣经约在 1382–1395 年间从拉丁文武加大译本翻译。丁道尔的新约 1526 年在德国沃尔姆斯印刷，是最早直接从原文翻译的英文圣经之一。", en: "The Wycliffe Bible was translated from the Latin Vulgate around 1382–1395. Tyndale's New Testament was printed at Worms in Germany in 1526 and was among the first English Scriptures translated directly from the original languages." }
   - q: { zh: "中文和合本（1919）和英文圣经有什么关系？", en: "How is the Chinese Union Version (1919) connected with the English Bible?" }

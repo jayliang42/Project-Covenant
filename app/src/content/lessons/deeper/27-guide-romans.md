@@ -40,8 +40,8 @@ check:
     explain: { zh: "保罗在信里说，他多次想去罗马都被阻挡，希望路过罗马再往西班牙去（罗 15:22-24）。这封信也是在为这次访问做准备。", en: "Paul says in the letter that he had often been prevented from coming to Rome, and that he hoped to visit on his way to Spain (Romans 15:22-24). The letter partly prepares for that visit." }
   - q: { zh: "“保罗新观”和传统的读法分歧主要在哪里？", en: "Where do the New Perspective on Paul and the traditional reading chiefly differ?" }
     options:
-      - { zh: "保罗是否认为人要靠恩典得救", en: "Whether Paul held salvation is by grace" }
-      - { zh: "罗马书是否真是保罗写的", en: "Whether Paul actually wrote Romans" }
+      - { zh: "保罗到底是否认为人要靠恩典得救", en: "Whether Paul held salvation is by grace" }
+      - { zh: "罗马书是否真是保罗本人写的", en: "Whether Paul himself actually wrote Romans" }
       - { zh: "“律法的行为”指什么，称义回答什么问题", en: "What “works of the law” means and what justification answers" }
     answer: 2
     explain: { zh: "两方都相信人得救是出于神的恩典。分歧在于保罗当时针对的是靠功德得救的想法，还是以割礼、饮食律法划分谁属于神百姓的做法。", en: "Both sides believe salvation is by God's grace. They differ on whether Paul was opposing the idea of earning salvation by merit, or the use of circumcision and food laws to mark out who belongs to God's people." }

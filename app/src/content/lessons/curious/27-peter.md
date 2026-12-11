@@ -41,8 +41,8 @@ check:
   - q: { zh: "关于马太福音 16:18“我要把我的教会建造在这磐石上”，下面哪一项准确？", en: "Which statement about Matthew 16:18, “on this rock I will build my assembly,” is accurate?" }
     options:
       - { zh: "天主教以此为教宗职分的根据，其他传统理解不同", en: "Catholics ground the papacy in it; other traditions read it differently" }
-      - { zh: "各传统都认为“磐石”只指彼得的信心", en: "All traditions take the “rock” as Peter's faith only" }
-      - { zh: "各传统都认为它确立了罗马主教的权柄", en: "All traditions see it as establishing the bishop of Rome's authority" }
+      - { zh: "各传统都一致认为“磐石”只指彼得的信心", en: "All traditions take the “rock” as Peter's faith only" }
+      - { zh: "各传统都一致认为它确立了罗马主教的权柄", en: "All traditions see it as establishing the bishop of Rome's authority" }
     answer: 0
     explain: { zh: "大英百科说，今天多数学者认为“磐石”指彼得本人；早期也有人理解为基督或彼得的信心。是否由此推出历代罗马主教的权柄，各传统看法不同。", en: "Britannica says most scholars today take the “rock” to mean Peter himself; some earlier interpreters took it as Christ or Peter's faith. Whether it implies authority for later bishops of Rome is where the traditions differ." }
 sources:

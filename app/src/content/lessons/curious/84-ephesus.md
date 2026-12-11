@@ -36,8 +36,8 @@ check:
   - q: { zh: "银匠底米丢为什么要聚集众人？", en: "Why did the silversmith Demetrius gather a crowd?" }
     options:
       - { zh: "怕生意受损，亚底米的庙被人轻忽", en: "He feared lost business and dishonor to Artemis' temple" }
-      - { zh: "保罗在会堂里批评了他", en: "Paul had criticized him in the synagogue" }
-      - { zh: "城里的官长不肯收他的银器", en: "City officials refused his silver goods" }
+      - { zh: "保罗在会堂里当众批评了他", en: "Paul had criticized him in the synagogue" }
+      - { zh: "城里的官长不肯收他做的银器", en: "City officials refused his silver goods" }
     answer: 0
     explain: { zh: "底米丢制造亚底米神的银龛，他对同行说，保罗劝人说“人手所做的不是神”，他们的生意有危险，大女神亚底米的庙也要被人轻忽（徒 19:24-27）。福音改变了人的信仰，也影响了偶像经济。", en: "Demetrius made silver shrines of Artemis and told fellow craftsmen that Paul was persuading people that gods made with hands are no gods, so their trade was endangered and the great goddess' temple would be despised (Acts 19:24-27). The gospel changed belief and also affected the idol trade." }
 sources:

@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "门徒在客西马尼园睡着的时候，耶稣怎样说？", en: "When the disciples fell asleep in Gethsemane, what did Jesus say?" }
     options:
-      - { zh: "你们不配再作我的门徒", en: "You are no longer fit to be my disciples" }
-      - { zh: "你们不用再祷告了", en: "You need not pray any more" }
+      - { zh: "你们这样睡觉，不配再作我的门徒", en: "Sleeping like this, you are no longer fit to be my disciples" }
+      - { zh: "你们睡吧，不用再祷告了", en: "Sleep on; you need not pray any more" }
       - { zh: "总要警醒祷告，免得入了迷惑", en: "Watch and pray, lest you enter temptation" }
     answer: 2
     explain: { zh: "耶稣回来看见门徒睡着，就对彼得说：你们不能同我警醒片时吗？总要警醒祷告，免得入了迷惑；你们心灵固然愿意，肉体却软弱了（太 26:40-41）。耶稣明白人的软弱。", en: "Finding the disciples asleep, Jesus said to Peter, could you not watch with me one hour? Watch and pray that you may not enter temptation; the spirit is willing but the flesh is weak (Matthew 26:40-41). Jesus understood human weakness." }

@@ -29,8 +29,8 @@ check:
   - q: { zh: "哥林多前书 15:3-5 常被学者看作什么？", en: "How do scholars often regard 1 Corinthians 15:3-5?" }
     options:
       - { zh: "比保罗更早、可能来自耶路撒冷的信条", en: "A creed older than Paul's letter, likely from Jerusalem" }
-      - { zh: "二世纪才被人加进去的经文", en: "A second-century insertion" }
-      - { zh: "保罗晚年自己写的一首诗歌", en: "A hymn Paul wrote late in life" }
+      - { zh: "到了二世纪才被抄写的人加进去的经文", en: "A passage copyists inserted in the second century" }
+      - { zh: "保罗晚年在罗马自己写的一首诗歌", en: "A hymn Paul wrote himself late in life in Rome" }
     answer: 0
     explain: { zh: "维基百科说，这段信条很可能来自耶路撒冷的使徒群体，许多学者注意到它很古老。", en: "Wikipedia says the creed probably originated from the Jerusalem apostolic community, and many scholars have noted its antiquity." }
   - q: { zh: "加拉太书 2:9 里，哪几位“柱石”向保罗行相交之礼？", en: "In Galatians 2:9, which “pillars” gave Paul the right hand of fellowship?" }

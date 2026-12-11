@@ -34,8 +34,8 @@ check:
   - q: { zh: "在马太福音 18 章的比喻里，那个仆人错在哪里？", en: "In the parable of Matthew 18, what did the servant do wrong?" }
     options:
       - { zh: "被免了极大的债，却不肯免同伴小债", en: "Forgiven a huge debt, he would not forgive a small one" }
-      - { zh: "欠了主人的债，一直没有还清", en: "He owed his master and never repaid" }
-      - { zh: "没有按时上工，被主人责备", en: "He came late to work and was rebuked" }
+      - { zh: "欠了主人很多债，一直没有还清", en: "He owed his master and never repaid" }
+      - { zh: "没有按时上工，被主人当众责备", en: "He came late to work and was rebuked publicly" }
     answer: 0
     explain: { zh: "主人对他说：“你不应当怜恤你的同伴，像我怜恤你吗？”（太 18:33）饶恕别人的力量，来自先被神饶恕。", en: "The master says to him, “Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?” (Matthew 18:33). The strength to forgive others comes from first being forgiven by God." }
   - q: { zh: "下面哪一项符合圣经讲的饶恕？", en: "Which of these fits what the Bible means by forgiveness?" }

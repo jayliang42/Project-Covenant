@@ -36,8 +36,8 @@ check:
   - q: { zh: "希伯来书 11 章说，那些存着信心死的人在羡慕什么？", en: "According to Hebrews 11, what did those who died in faith long for?" }
     options:
       - { zh: "一个更美的家乡，就是天上的", en: "A better country, a heavenly one" }
-      - { zh: "回到他们出来的那地", en: "The land they had left" }
-      - { zh: "在迦南得着更多产业", en: "More property in Canaan" }
+      - { zh: "回到他们从前出来的那地", en: "The land they had once left" }
+      - { zh: "在迦南地得着更多的产业", en: "More property in the land of Canaan" }
     answer: 0
     explain: { zh: "见希伯来书 11:16。经文接着说，神“已经给他们预备了一座城”。", en: "See Hebrews 11:16. It goes on to say God “has prepared a city for them.”" }
 ---

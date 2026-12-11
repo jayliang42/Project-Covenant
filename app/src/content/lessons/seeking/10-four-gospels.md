@@ -35,9 +35,9 @@ check:
     explain: { zh: "“对观”的意思是可以放在一起对照着看。这三本书有很多相同的故事，次序也常常相近。《约翰福音》有很多其他三本没有的内容。", en: "“Synoptic” means they can be viewed side by side. The three share many of the same stories, often in a similar order. John contains much material the other three do not." }
   - q: { zh: "四福音书记载耶稣十字架上的牌子，写法各有不同。这说明什么？", en: "The four Gospels word the sign on Jesus' cross differently. What does that show?" }
     options:
-      - { zh: "只有一本福音书对，其他三本都错", en: "Only one Gospel is right" }
+      - { zh: "四本里只有一本福音书对，其他三本都错", en: "Only one Gospel is right and the other three wrong" }
       - { zh: "作者没有逐字照抄，但在“犹太人的王”上一致", en: "The writers differ in wording and agree on “King of the Jews”" }
-      - { zh: "这件事一定是后来的人编出来的", en: "The event must be invented" }
+      - { zh: "这件事一定是后来的人自己编出来的", en: "The event must have been invented later" }
     answer: 1
     explain: { zh: "《马可福音》写“犹太人的王”，《约翰福音》写“犹太人的王，拿撒勒人耶稣”。牌子可能用三种文字写成（约 19:20），作者也可能各自概括。主要内容是一致的。", en: "Mark has “THE KING OF THE JEWS,” and John has “JESUS OF NAZARETH, THE KING OF THE JEWS.” The sign may have been written in three languages (John 19:20), and each author may have summarized it in his own way. The main content agrees." }
 further:

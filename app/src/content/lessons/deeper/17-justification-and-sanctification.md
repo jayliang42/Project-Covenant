@@ -34,8 +34,8 @@ check:
   - q: { zh: "“称义”最接近下面哪一种画面？", en: "Which picture is closest to “justification”?" }
     options:
       - { zh: "法官宣告一个人在法律上无罪", en: "A judge declaring someone not guilty before the law" }
-      - { zh: "一个人慢慢学会一项手艺", en: "Someone slowly learning a craft" }
-      - { zh: "一个人每天打卡积分", en: "Someone collecting points every day" }
+      - { zh: "一个人跟着师傅慢慢学会一项手艺", en: "Someone slowly learning a craft" }
+      - { zh: "一个人每天打卡积分，攒够了换奖品", en: "Someone collecting daily points to trade for a prize" }
     answer: 0
     explain: { zh: "称义是法庭的用语。“我们既因信称义，就……得与神相和”（罗 5:1）。成圣才更像慢慢学会一门手艺，是一生的过程。", en: "Justification is a law-court term. “Being therefore justified by faith, we have peace with God” (Romans 5:1). Sanctification is more like slowly learning a craft, a lifelong process." }
   - q: { zh: "《哥林多后书》3:18 怎样描述成圣？", en: "How does 2 Corinthians 3:18 describe sanctification?" }

@@ -29,8 +29,8 @@ check:
   - q: { zh: "大卫的孩子死后，他说了什么？", en: "What did David say after his child died?" }
     options:
       - { zh: "我必往他那里去，他却不能回我这里来", en: "I will go to him; he will not return to me" }
-      - { zh: "我要继续禁食哭泣，好让他回来", en: "I will keep fasting and weeping to bring him back" }
-      - { zh: "我从今以后再也不想他了", en: "From now on I will not think of him again" }
+      - { zh: "我要继续禁食哭泣，好让神叫他回来", en: "I will keep fasting and weeping to bring him back" }
+      - { zh: "我从今以后再也不去想念这个孩子了", en: "From now on I will not think of him again" }
     answer: 0
     explain: { zh: "大卫的孩子死后，他起来吃饭，说：孩子还活着，我禁食哭泣；现在孩子死了，我何必禁食？我必往他那里去，他却不能回我这里来（撒下 12:22-23）。许多人从这句话得到安慰。失去孩子的痛很深，请让身边的人和教会陪伴你，必要时也寻求哀伤辅导。", en: "After his child died David rose and ate, saying he had fasted while the child lived; now he will go to the child, but the child will not return to him (2 Samuel 12:22-23). Many find comfort here. Losing a child brings deep pain; let others and your church walk with you, and seek grief counseling if needed." }
   - q: { zh: "耶稣对带小孩子来的人怎样？", en: "How did Jesus respond to those bringing little children?" }

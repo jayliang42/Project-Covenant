@@ -33,8 +33,8 @@ reflect:
 check:
   - q: { zh: "路加福音 15 章的三个比喻（失羊、失钱、浪子）是对谁讲的？", en: "To whom were the three parables of Luke 15 (lost sheep, lost coin, lost son) addressed?" }
     options:
-      - { zh: "在加利利海边刚被呼召的门徒", en: "Disciples just called by the Sea of Galilee" }
-      - { zh: "跟着耶稣上耶路撒冷的众人", en: "Crowds following him to Jerusalem" }
+      - { zh: "在加利利海边刚被呼召、跟从他的门徒", en: "Disciples just called by the Sea of Galilee" }
+      - { zh: "跟着耶稣一路上耶路撒冷去的众人", en: "Crowds following him to Jerusalem" }
       - { zh: "抱怨耶稣接待罪人的法利赛人和文士", en: "Pharisees and scribes grumbling that he welcomed sinners" }
     answer: 2
     explain: { zh: "所以浪子比喻的结尾落在大儿子身上：他代表的正是在外面不肯进来的法利赛人。", en: "That is why the parable of the lost son ends with the elder brother: he stands for the Pharisees who refuse to come in." }
