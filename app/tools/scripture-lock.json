@@ -97,6 +97,10 @@
    "Now the serpent was more subtle than any animal of the field which Yahweh God had made. He said to the woman, “Has God really said, ‘You shall not eat of any tree of the garden’?”",
    "耶和华神所造的，惟有蛇比田野一切的活物更狡猾。蛇对女人说：「神岂是真说不许你们吃园中所有树上的果子吗？」"
   ],
+  "Genesis 3:3": [
+   "but not the fruit of the tree which is in the middle of the garden. God has said, ‘You shall not eat of it. You shall not touch it, lest you die.’ ”",
+   "惟有园当中那棵树上的果子，神曾说：『你们不可吃，也不可摸，免得你们死。』」"
+  ],
   "Genesis 3:5": [
    "for God knows that in the day you eat it, your eyes will be opened, and you will be like God, knowing good and evil.”",
    "因为神知道，你们吃的日子眼睛就明亮了，你们便如神能知道善恶。」"
@@ -800,6 +804,18 @@
   "Genesis 31:40": [
    "This was my situation: in the day the drought consumed me, and the frost by night; and my sleep fled from my eyes.",
    "我白日受尽干热，黑夜受尽寒霜，不得合眼睡着，我常是这样。"
+  ],
+  "Genesis 32:3": [
+   "Jacob sent messengers in front of him to Esau, his brother, to the land of Seir, the field of Edom.",
+   "雅各打发人先往西珥地去，就是以东地，见他哥哥以扫，"
+  ],
+  "Genesis 32:4": [
+   "He commanded them, saying, “This is what you shall tell my lord, Esau: ‘This is what your servant, Jacob, says. I have lived as a foreigner with Laban, and stayed until now.",
+   "吩咐他们说：「你们对我主以扫说：『你的仆人雅各这样说：我在拉班那里寄居，直到如今。"
+  ],
+  "Genesis 32:5": [
+   "I have cattle, donkeys, flocks, male servants, and female servants. I have sent to tell my lord, that I may find favor in your sight.’ ”",
+   "我有牛、驴、羊群、仆婢，现在打发人来报告我主，为要在你眼前蒙恩。』」"
   ],
   "Genesis 32:10": [
    "I am not worthy of the least of all the loving kindnesses, and of all the truth, which you have shown to your servant; for with just my staff I crossed over this Jordan; and now I have become two companies.",
@@ -4897,6 +4913,10 @@
    "Yahweh is my light and my salvation. Whom shall I fear? Yahweh is the strength of my life. Of whom shall I be afraid?",
    "（大卫的诗。）耶和华是我的亮光，是我的拯救，我还怕谁呢？耶和华是我性命的保障（或译：力量），我还惧谁呢？"
   ],
+  "Psalms 27:3": [
+   "Though an army should encamp against me, my heart shall not fear. Though war should rise against me, even then I will be confident.",
+   "虽有军兵安营攻击我，我的心也不害怕；虽然兴起刀兵攻击我，我必仍旧安稳。"
+  ],
   "Psalms 27:4": [
    "One thing I have asked of Yahweh, that I will seek after: that I may dwell in Yahweh’s house all the days of my life, to see Yahweh’s beauty, and to inquire in his temple.",
    "有一件事，我曾求耶和华，我仍要寻求：就是一生一世住在耶和华的殿中，瞻仰他的荣美，在他的殿里求问。"
@@ -5664,6 +5684,14 @@
   "Psalms 116:15": [
    "Precious in Yahweh’s sight is the death of his saints.",
    "在耶和华眼中，看圣民之死极为宝贵。"
+  ],
+  "Psalms 116:18": [
+   "I will pay my vows to Yahweh, yes, in the presence of all his people,",
+   "我要在他众民面前，在耶和华殿的院内，在耶路撒冷当中，向耶和华还我的愿。你们要赞美耶和华！"
+  ],
+  "Psalms 116:19": [
+   "in the courts of Yahweh’s house, in the middle of you, Jerusalem. Praise Yah!",
+   ""
   ],
   "Psalms 118:22": [
    "The stone which the builders rejected has become the cornerstone.",
@@ -6681,6 +6709,10 @@
    "Then the lame man will leap like a deer, and the tongue of the mute will sing; for waters will break out in the wilderness, and streams in the desert.",
    "那时，瘸子必跳跃像鹿；哑巴的舌头必能歌唱。在旷野必有水发出；在沙漠必有河涌流。"
   ],
+  "Isaiah 35:8": [
+   "A highway will be there, a road, and it will be called “The Holy Way”. The unclean shall not pass over it, but it will be for those who walk in the Way. Wicked fools shall not go there.",
+   "在那里必有一条大道，称为圣路。污秽人不得经过，必专为赎民行走；行路的人虽愚昧，也不致失迷。"
+  ],
   "Isaiah 35:10": [
    "Then Yahweh’s ransomed ones will return, and come with singing to Zion; and everlasting joy will be on their heads. They will obtain gladness and joy, and sorrow and sighing will flee away.”",
    "并且耶和华救赎的民必归回，歌唱来到锡安；永乐必归到他们的头上；他们必得着欢喜快乐，忧愁叹息尽都逃避。"
@@ -6764,6 +6796,10 @@
   "Isaiah 43:4": [
    "Since you have been precious and honored in my sight, and I have loved you, therefore I will give people in your place, and nations instead of your life.",
    "因我看你为宝为尊；又因我爱你，所以我使人代替你，使列邦人替换你的生命。"
+  ],
+  "Isaiah 43:10": [
+   "“You are my witnesses,” says Yahweh, “With my servant whom I have chosen; that you may know and believe me, and understand that I am he. Before me there was no God formed, neither will there be after me.",
+   "耶和华说：你们是我的见证，我所拣选的仆人。既是这样，便可以知道，且信服我，又明白我就是耶和华。在我以前没有真神（真：原文是造作的）；在我以后也必没有。"
   ],
   "Isaiah 43:16": [
    "Yahweh, who makes a way in the sea, and a path in the mighty waters,",
@@ -7229,6 +7265,10 @@
    "You shall seek me, and find me, when you search for me with all your heart.",
    "你们寻求我，若专心寻求我，就必寻见。"
   ],
+  "Jeremiah 31:1": [
+   "“At that time,” says Yahweh, “I will be the God of all the families of Israel, and they will be my people.”",
+   "耶和华说：「那时，我必作以色列各家的神；他们必作我的子民。」"
+  ],
   "Jeremiah 31:3": [
    "Yahweh appeared of old to me, saying, “Yes, I have loved you with an everlasting love. Therefore I have drawn you with loving kindness.",
    "古时（或译：从远方）耶和华向以色列（原文是我）显现，说：我以永远的爱爱你，因此我以慈爱吸引你。"
@@ -7456,6 +7496,10 @@
   "Ezekiel 37:14": [
    "I will put my Spirit in you, and you will live. Then I will place you in your own land; and you will know that I, Yahweh, have spoken it and performed it,” says Yahweh.’ ”",
    "我必将我的灵放在你们里面，你们就要活了。我将你们安置在本地，你们就知道我─耶和华如此说，也如此成就了。这是耶和华说的。』」"
+  ],
+  "Ezekiel 37:16": [
+   "“You, son of man, take one stick, and write on it, ‘For Judah, and for the children of Israel his companions.’ Then take another stick, and write on it, ‘For Joseph, the stick of Ephraim, and for all the house of Israel his companions.’",
+   "「人子啊，你要取一根木杖，在其上写『为犹大和他的同伴以色列人』；又取一根木杖，在其上写『为约瑟，就是为以法莲，又为他的同伴以色列全家』。"
   ],
   "Ezekiel 43:4": [
    "Yahweh’s glory came into the house by the way of the gate which faces toward the east.",
@@ -7753,6 +7797,10 @@
    "You will have plenty to eat, and be satisfied, and will praise the name of Yahweh, your God, who has dealt wondrously with you; and my people will never again be disappointed.",
    "你们必多吃而得饱足，就赞美为你们行奇妙事之耶和华─你们神的名。我的百姓必永远不致羞愧。"
   ],
+  "Joel 2:27": [
+   "You will know that I am among Israel, and that I am Yahweh, your God, and there is no one else; and my people will never again be disappointed.",
+   "你们必知道我是在以色列中间，又知道我是耶和华─你们的神；在我以外并无别神。我的百姓必永远不致羞愧。"
+  ],
   "Joel 2:28": [
    "“It will happen afterward, that I will pour out my Spirit on all flesh; and your sons and your daughters will prophesy. Your old men will dream dreams. Your young men will see visions.",
    "以后，我要将我的灵浇灌凡有血气的。你们的儿女要说预言；你们的老年人要做异梦，少年人要见异象。"
@@ -7952,6 +8000,10 @@
   "Micah 5:5": [
    "He will be our peace when Assyria invades our land, and when he marches through our fortresses, then we will raise against him seven shepherds, and eight leaders of men.",
    "这位必作我们的平安。当亚述人进入我们的地境，践踏宫殿的时候，我们就立起七个牧者，八个首领攻击他。"
+  ],
+  "Micah 5:10": [
+   "“It will happen in that day”, says Yahweh, “that I will cut off your horses out from among you, and will destroy your chariots.",
+   "耶和华说：到那日，我必从你中间剪除马匹，毁坏车辆，"
   ],
   "Micah 6:2": [
    "Hear, you mountains, Yahweh’s controversy, and you enduring foundations of the earth; for Yahweh has a controversy with his people, and he will contend with Israel.",
@@ -8225,9 +8277,17 @@
    "Bring the whole tithe into the storehouse, that there may be food in my house, and test me now in this,” says Yahweh of Armies, “if I will not open you the windows of heaven, and pour you out a blessing, that there will not be room enough for.",
    "万军之耶和华说：你们要将当纳的十分之一全然送入仓库，使我家有粮，以此试试我，是否为你们敞开天上的窗户，倾福与你们，甚至无处可容。"
   ],
+  "Malachi 3:13": [
+   "“Your words have been stout against me,” says Yahweh. “Yet you say, ‘What have we spoken against you?’",
+   "耶和华说：「你们用话顶撞我，你们还说：『我们用什么话顶撞了你呢？』"
+  ],
   "Malachi 3:16": [
    "Then those who feared Yahweh spoke one with another; and Yahweh listened, and heard, and a book of memory was written before him, for those who feared Yahweh, and who honored his name.",
    "那时，敬畏耶和华的彼此谈论，耶和华侧耳而听，且有纪念册在他面前，记录那敬畏耶和华、思念他名的人。"
+  ],
+  "Malachi 3:17": [
+   "They shall be mine,” says Yahweh of Armies, “my own possession in the day that I make, and I will spare them, as a man spares his own son who serves him.",
+   "万军之耶和华说：「在我所定的日子，他们必属我，特特归我。我必怜恤他们，如同人怜恤服事自己的儿子。"
   ],
   "Malachi 4:2": [
    "But to you who fear my name shall the sun of righteousness arise with healing in its wings. You will go out, and leap like calves of the stall.",
@@ -8652,6 +8712,10 @@
   "Matthew 6:29": [
    "yet I tell you that even Solomon in all his glory was not dressed like one of these.",
    "然而我告诉你们，就是所罗门极荣华的时候，他所穿戴的，还不如这花一朵呢！"
+  ],
+  "Matthew 6:30": [
+   "But if God so clothes the grass of the field, which today exists, and tomorrow is thrown into the oven, won’t he much more clothe you, you of little faith?",
+   "你们这小信的人哪！野地里的草今天还在，明天就丢在炉里，神还给它这样的妆饰，何况你们呢！"
   ],
   "Matthew 6:32": [
    "For the Gentiles seek after all these things; for your heavenly Father knows that you need all these things.",
@@ -9765,6 +9829,10 @@
    "So they went with the guard and made the tomb secure, sealing the stone.",
    "他们就带着看守的兵同去，封了石头，将坟墓把守妥当。"
   ],
+  "Matthew 28:10": [
+   "Then Jesus said to them, “Don’t be afraid. Go tell my brothers that they should go into Galilee, and there they will see me.”",
+   "耶稣对她们说：「不要害怕！你们去告诉我的弟兄，叫他们往加利利去，在那里必见我。」"
+  ],
   "Matthew 28:16": [
    "But the eleven disciples went into Galilee, to the mountain where Jesus had sent them.",
    "十一个门徒往加利利去，到了耶稣约定的山上。"
@@ -10321,6 +10389,10 @@
    "A cloud came, overshadowing them, and a voice came out of the cloud, “This is my beloved Son. Listen to him.”",
    "有一朵云彩来遮盖他们；也有声音从云彩里出来，说：「这是我的爱子，你们要听他。」"
   ],
+  "Mark 9:9": [
+   "As they were coming down from the mountain, he commanded them that they should tell no one what things they had seen, until after the Son of Man had risen from the dead.",
+   "下山的时候，耶稣嘱咐他们说：「人子还没有从死里复活，你们不要将所看见的告诉人。」"
+  ],
   "Mark 9:22": [
    "Often it has cast him both into the fire and into the water to destroy him. But if you can do anything, have compassion on us, and help us.”",
    "鬼屡次把他扔在火里、水里，要灭他。你若能做什么，求你怜悯我们，帮助我们。」"
@@ -10332,6 +10404,10 @@
   "Mark 9:24": [
    "Immediately the father of the child cried out with tears, “I believe. Help my unbelief!”",
    "孩子的父亲立时喊着说（有古卷：立时流泪地喊着说）：「我信！但我信不足，求主帮助。」"
+  ],
+  "Mark 9:31": [
+   "For he was teaching his disciples, and said to them, “The Son of Man is being handed over to the hands of men, and they will kill him; and when he is killed, on the third day he will rise again.”",
+   "于是教训门徒，说：「人子将要被交在人手里，他们要杀害他；被杀以后，过三天他要复活。」"
   ],
   "Mark 9:34": [
    "But they were silent, for they had disputed with one another on the way about who was the greatest.",
@@ -10465,6 +10541,10 @@
    "He began to speak to them in parables. “A man planted a vineyard, put a hedge around it, dug a pit for the wine press, built a tower, rented it out to a farmer, and went into another country.",
    "耶稣就用比喻对他们说：「有人栽了一个葡萄园，周围圈上篱笆，挖了一个压酒池，盖了一座楼，租给园户，就往外国去了。"
   ],
+  "Mark 12:6": [
+   "Therefore still having one, his beloved son, he sent him last to them, saying, ‘They will respect my son.’",
+   "园主还有一位是他的爱子，末后又打发他去，意思说：『他们必尊敬我的儿子。』"
+  ],
   "Mark 12:13": [
    "They sent some of the Pharisees and the Herodians to him, that they might trap him with words.",
    "后来，他们打发几个法利赛人和几个希律党的人到耶稣那里，要就着他的话陷害他。"
@@ -10596,6 +10676,10 @@
   "Mark 14:15": [
    "He will himself show you a large upper room furnished and ready. Get ready for us there.”",
    "他必指给你们摆设整齐的一间大楼，你们就在那里为我们预备。」"
+  ],
+  "Mark 14:19": [
+   "They began to be sorrowful, and to ask him one by one, “Surely not I?” And another said, “Surely not I?”",
+   "他们就忧愁起来，一个一个地问他说：「是我吗？」"
   ],
   "Mark 14:22": [
    "As they were eating, Jesus took bread, and when he had blessed, he broke it, and gave to them, and said, “Take, eat. This is my body.”",
@@ -11704,6 +11788,10 @@
   "Luke 15:29": [
    "But he answered his father, ‘Behold, these many years I have served you, and I never disobeyed a commandment of yours, but you never gave me a goat, that I might celebrate with my friends.",
    "他对父亲说：『我服事你这多年，从来没有违背过你的命，你并没有给我一只山羊羔，叫我和朋友一同快乐。"
+  ],
+  "Luke 15:30": [
+   "But when this your son came, who has devoured your living with prostitutes, you killed the fattened calf for him.’",
+   "但你这个儿子和娼妓吞尽了你的产业，他一来了，你倒为他宰了肥牛犊。』"
   ],
   "Luke 15:31": [
    "“He said to him, ‘Son, you are always with me, and all that is mine is yours.",
@@ -14945,6 +15033,14 @@
    "Or do you despise the riches of his goodness, forbearance, and patience, not knowing that the goodness of God leads you to repentance?",
    "还是你藐视他丰富的恩慈、宽容、忍耐，不晓得他的恩慈是领你悔改呢？"
   ],
+  "Romans 2:9": [
+   "oppression, and anguish on every soul of man who does evil, to the Jew first, and also to the Greek.",
+   "将患难、困苦加给一切作恶的人，先是犹太人，后是希腊人，"
+  ],
+  "Romans 2:10": [
+   "But glory, honor, and peace go to every man who does good, to the Jew first, and also to the Greek.",
+   "却将荣耀、尊贵、平安加给一切行善的人，先是犹太人，后是希腊人。"
+  ],
   "Romans 2:11": [
    "For there is no partiality with God.",
    "因为神不偏待人。"
@@ -15233,6 +15329,10 @@
    "who are Israelites; whose is the adoption, the glory, the covenants, the giving of the law, the service, and the promises;",
    "他们是以色列人；那儿子的名分、荣耀、诸约、律法、礼仪、应许都是他们的。"
   ],
+  "Romans 9:7": [
+   "Neither, because they are Abraham’s offspring, are they all children. But, “your offspring will be accounted as from Isaac.”",
+   "也不因为是亚伯拉罕的后裔就都作他的儿女；惟独「从以撒生的才要称为你的后裔。」"
+  ],
   "Romans 9:15": [
    "For he said to Moses, “I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion.”",
    "因他对摩西说：我要怜悯谁就怜悯谁，要恩待谁就恩待谁。"
@@ -15376,6 +15476,10 @@
   "Romans 13:4": [
    "for he is a servant of God to you for good. But if you do that which is evil, be afraid, for he doesn’t bear the sword in vain; for he is a servant of God, an avenger for wrath to him who does evil.",
    "因为他是神的用人，是与你有益的。你若作恶，却当惧怕；因为他不是空空地佩剑；他是神的用人，是伸冤的，刑罚那作恶的。"
+  ],
+  "Romans 13:6": [
+   "For this reason you also pay taxes, for they are servants of God’s service, continually doing this very thing.",
+   "你们纳粮，也为这个缘故；因他们是神的差役，常常特管这事。"
   ],
   "Romans 13:8": [
    "Owe no one anything, except to love one another; for he who loves his neighbor has fulfilled the law.",
@@ -17265,6 +17369,14 @@
    "Let no one rob you of your prize by self-abasement and worshiping of the angels, dwelling in the things which he has not seen, vainly puffed up by his fleshly mind,",
    "不可让人因着故意谦虚和敬拜天使，就夺去你们的奖赏。这等人拘泥在所见过的（有古卷：这等人窥察所没有见过的），随着自己的欲心，无故地自高自大，"
   ],
+  "Colossians 2:20": [
+   "If you died with Christ from the elements of the world, why, as though living in the world, do you subject yourselves to ordinances,",
+   "你们若是与基督同死，脱离了世上的小学，为什么仍像在世俗中活着、服从那「不可拿、不可尝、不可摸」等类的规条呢？"
+  ],
+  "Colossians 2:21": [
+   "“Don’t handle, nor taste, nor touch”",
+   ""
+  ],
   "Colossians 3:1": [
    "If then you were raised together with Christ, seek the things that are above, where Christ is, seated on the right hand of God.",
    "所以，你们若真与基督一同复活，就当求在上面的事；那里有基督坐在神的右边。"
@@ -17565,6 +17677,10 @@
    "The greeting of me, Paul, with my own hand, which is the sign in every letter: this is how I write.",
    "我─保罗亲笔问你们安。凡我的信都以此为记，我的笔迹就是这样。"
   ],
+  "I Timothy 1:2": [
+   "to Timothy, my true child in faith: Grace, mercy, and peace, from God our Father and Christ Jesus our Lord.",
+   "写信给那因信主作我真儿子的提摩太。愿恩惠、怜悯、平安从父神和我们主基督耶稣归与你！"
+  ],
   "I Timothy 1:4": [
    "and not to pay attention to myths and endless genealogies, which cause disputes, rather than God’s stewardship, which is in faith—",
    "也不可听从荒渺无凭的话语和无穷的家谱；这等事只生辩论，并不发明神在信上所立的章程。"
@@ -17681,6 +17797,10 @@
    "For bodily exercise has some value, but godliness has value in all things, having the promise of the life which is now, and of that which is to come.",
    "「操练身体，益处还少；惟独敬虔，凡事都有益处，因有今生和来生的应许。」"
   ],
+  "I Timothy 4:9": [
+   "This saying is faithful and worthy of all acceptance.",
+   "这话是可信的，是十分可佩服的。"
+  ],
   "I Timothy 4:12": [
    "Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
    "不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样。"
@@ -17776,6 +17896,10 @@
   "II Timothy 1:2": [
    "to Timothy, my beloved child: Grace, mercy, and peace, from God the Father and Christ Jesus our Lord.",
    "写信给我亲爱的儿子提摩太。愿恩惠、怜悯、平安从父神和我们主基督耶稣归与你！"
+  ],
+  "II Timothy 1:3": [
+   "I thank God, whom I serve as my forefathers did, with a pure conscience. How unceasing is my memory of you in my petitions, night and day",
+   "我感谢神，就是我接续祖先用清洁的良心所事奉的神。祈祷的时候，不住的想念你，"
   ],
   "II Timothy 1:4": [
    "longing to see you, remembering your tears, that I may be filled with joy;",
@@ -18077,6 +18201,10 @@
    "but Christ is faithful as a Son over his house. We are his house, if we hold fast our confidence and the glorying of our hope firm to the end.",
    "但基督为儿子，治理神的家；我们若将可夸的盼望和胆量坚持到底，便是他的家了。"
   ],
+  "Hebrews 3:7": [
+   "Therefore, even as the Holy Spirit says, “Today if you will hear his voice,",
+   "圣灵有话说：你们今日若听他的话，"
+  ],
   "Hebrews 3:12": [
    "Beware, brothers, lest perhaps there might be in any one of you an evil heart of unbelief, in falling away from the living God;",
    "弟兄们，你们要谨慎，免得你们中间或有人存着不信的恶心，把永生神离弃了。"
@@ -18092,6 +18220,14 @@
   "Hebrews 4:2": [
    "For indeed we have had good news preached to us, even as they also did, but the word they heard didn’t profit them, because it wasn’t mixed with faith by those who heard.",
    "因为有福音传给我们，像传给他们一样；只是所听见的道与他们无益，因为他们没有信心与所听见的道调和。"
+  ],
+  "Hebrews 4:4": [
+   "For he has said this somewhere about the seventh day, “God rested on the seventh day from all his works;”",
+   "论到第七日，有一处说：「到第七日，神就歇了他一切的工。」"
+  ],
+  "Hebrews 4:5": [
+   "and in this place again, “They will not enter into my rest.”",
+   "又有一处说：「他们断不可进入我的安息！」"
   ],
   "Hebrews 4:9": [
    "There remains therefore a Sabbath rest for the people of God.",
@@ -18553,6 +18689,10 @@
    "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.",
    "你们中间若有缺少智慧的，应当求那厚赐与众人、也不斥责人的神，主就必赐给他。"
   ],
+  "James 1:8": [
+   "He is a double-minded man, unstable in all his ways.",
+   "心怀二意的人，在他一切所行的路上都没有定见。"
+  ],
   "James 1:12": [
    "Blessed is a person who endures temptation, for when he has been approved, he will receive the crown of life, which the Lord promised to those who love him.",
    "忍受试探的人是有福的，因为他经过试验以后，必得生命的冠冕；这是主应许给那些爱他之人的。"
@@ -18592,6 +18732,14 @@
   "James 2:9": [
    "But if you show partiality, you commit sin, being convicted by the law as transgressors.",
    "但你们若按外貌待人，便是犯罪，被律法定为犯法的。"
+  ],
+  "James 2:10": [
+   "For whoever keeps the whole law, and yet stumbles in one point, he has become guilty of all.",
+   "因为凡遵守全律法的，只在一条上跌倒，他就是犯了众条。"
+  ],
+  "James 2:11": [
+   "For he who said, “Do not commit adultery,” also said, “Do not commit murder.” Now if you do not commit adultery, but murder, you have become a transgressor of the law.",
+   "原来那说「不可奸淫」的，也说「不可杀人」；你就是不奸淫，却杀人，仍是成了犯律法的。"
   ],
   "James 2:14": [
    "What good is it, my brothers, if a man says he has faith, but has no works? Can faith save him?",
@@ -19184,6 +19332,14 @@
   "I John 2:20": [
    "You have an anointing from the Holy One, and you all have knowledge.",
    "你们从那圣者受了恩膏，并且知道这一切的事（或译：都有知识）。"
+  ],
+  "I John 2:27": [
+   "As for you, the anointing which you received from him remains in you, and you don’t need for anyone to teach you. But as his anointing teaches you concerning all things, and is true, and is no lie, and even as it taught you, you will remain in him.",
+   "你们从主所受的恩膏常存在你们心里，并不用人教训你们，自有主的恩膏在凡事上教训你们。这恩膏是真的，不是假的；你们要按这恩膏的教训住在主里面。"
+  ],
+  "I John 2:28": [
+   "Now, little children, remain in him, that when he appears, we may have boldness, and not be ashamed before him at his coming.",
+   "小子们哪，你们要住在主里面。这样，他若显现，我们就可以坦然无惧；当他来的时候，在他面前也不至于惭愧。"
   ],
   "I John 3:1": [
    "See how great a love the Father has given to us, that we should be called children of God! For this cause the world doesn’t know us, because it didn’t know him.",

@@ -143,5 +143,33 @@ class ScripturePrivacy(unittest.TestCase):
         self.assertFalse(any("privacy guard" in p for p in self.run_check(False)))
 
 
+class VerseQuotes(unittest.TestCase):
+    """“…”（N 节） and “…” (verse N) in a chapter lesson are checked against that verse.
+
+    The test swaps in a stand-in for the verse lookup, so it needs neither the lock nor the sources.
+    """
+
+    BODY = "他说“愿你平安”（2 节）。<br>\nHe said “peace be with you” (verse 2).\n"
+
+    def run_check(self, zh: str, en: str):
+        import check_lessons
+
+        real = check_lessons._verses
+        texts = {"zh": check_lessons.zhcore(zh), "en": " ".join(check_lessons.words(en))}
+        check_lessons._verses = lambda book, spec, lang, keep_notes=False: texts[lang]
+        try:
+            fm = {"title": {"zh": "读约翰福音 20：平安", "en": "Reading John 20: Peace"}}
+            return check_lessons.check_verse_quotes(fm, self.BODY)
+        finally:
+            check_lessons._verses = real
+
+    def test_matching_quotes_pass(self):
+        self.assertEqual(self.run_check("耶稣说：愿你平安。", "Jesus said, Peace be with you."), [])
+
+    def test_wrong_quotes_are_reported(self):
+        probs = self.run_check("耶稣说：你们看。", "Jesus said, Look.")
+        self.assertEqual(len(probs), 2, probs)
+
+
 if __name__ == "__main__":
     unittest.main()

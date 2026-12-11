@@ -20,6 +20,7 @@ The check reports these kinds of problem:<br>
 - A Chinese paragraph without its English pair, or a heading without `中文 | English`.<br>中文段落后面没有对应的英文，或者标题没有写成 `中文 | English`。
 - A scripture block whose wording differs from the 1919 Chinese Union Version or the World English Bible.<br>经文块的文字和 1919 年和合本或 World English Bible 不一致。
 - A quoted verse in the body, written as `“…”（约 3:16）` or `“…” (John 3:16)`, whose words are not in the cited verses.<br>正文里写成 `“…”（约 3:16）` 或 `“…” (John 3:16)` 的引文，文字不在所引的经节里。
+- In a chapter-reading lesson, a quote that names only a verse of its own chapter, written as `“…”（12 节）` or `“…” (verse 12)`, whose words are not in that verse.<br>读章节的课里只写本章节数的引文，写成 `“…”（12 节）` 或 `“…” (verse 12)`，文字不在那一节里。
 
 CI runs this check on every pull request. Both CI and a local run read the verses from `scripture-lock.json`, so the two agree and no download is needed. Add `--from-sources` to read the downloaded texts instead.<br>
 每个 PR 的 CI 都会运行这项检查。CI 和本地都从 `scripture-lock.json` 读取经文，所以两边结果相同，也不需要下载。要改读下载的原文，加 `--from-sources`。
