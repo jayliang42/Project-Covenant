@@ -29,13 +29,13 @@ study:
     - { zh: "18–20 节大使命里有哪几个动词？", en: "Which verbs appear in the Great Commission (verses 18–20)?" }
   interpret:
     - { zh: "第 17 节说门徒“见了耶稣就拜他，然而还有人疑惑”。马太为什么记下“还有人疑惑”？", en: "Verse 17 says they worshipped him, but some doubted. Why does Matthew record the doubt?" }
-    - { zh: "“天上地下所有的权柄都赐给我了”（18 节）和“所以你们要去”（19 节）是什么关系？", en: "How does “All authority has been given to me” (verse 18) relate to “Go therefore” (verse 19)?" }
+    - { zh: "“天上地下所有的权柄都赐给我了”（18 节）和“所以你们要去”（19 节）是什么关系？", en: "How does “All authority has been given to me” (verse 18) relate to “Go and make disciples of all nations” (verse 19)?" }
   apply:
     - { zh: "“使万民作我的门徒”：你身边有谁，你可以陪他一起学习跟随耶稣？", en: "“Make disciples of all nations”: who near you could you walk with in learning to follow Jesus?" }
     - { zh: "“我就常与你们同在”：今天哪一件事，你需要记得这个应许？", en: "“I am with you always”: in what today do you need to remember this promise?" }
 hard:
   q: { zh: "祭司长说门徒偷了尸首（13 节）。怎样看这种说法？", en: "The chief priests said the disciples stole the body (verse 13). What should we make of that claim?" }
-  a: { zh: "马太记下这个说法“在犹太人中间传说，直到今日”（15 节），说明当时双方都承认坟墓是空的，争论的是原因。历史学家讨论复活时常提到几点：坟墓是空的；许多人说看见了复活的耶稣，包括原本怀疑或敌对的人（如雅各、保罗）；门徒从害怕躲藏变成公开宣讲，许多人甚至为此殉道。人很少会为自己知道是编造的事去死。对这些事实怎样解释，不同的人有不同的结论；基督教的信仰是耶稣从死里复活了。", en: "Matthew notes that this story was spread among the Jews “until today” (verse 15), showing that both sides agreed the tomb was empty and disputed only the cause. Historians discussing the resurrection often note several points: the tomb was empty; many said they saw the risen Jesus, including former doubters or opponents (such as James and Paul); and the disciples went from hiding in fear to preaching openly, many dying for it. People rarely die for what they know they invented. People draw different conclusions from these facts; Christian faith holds that Jesus rose from the dead." }
+  a: { zh: "马太记下这个说法“这话就传说在犹太人中间，直到今日”（15 节），说明当时双方都承认坟墓是空的，争论的是原因。历史学家讨论复活时常提到几点：坟墓是空的；许多人说看见了复活的耶稣，包括原本怀疑或敌对的人（如雅各、保罗）；门徒从害怕躲藏变成公开宣讲，许多人甚至为此殉道。人很少会为自己知道是编造的事去死。对这些事实怎样解释，不同的人有不同的结论；基督教的信仰是耶稣从死里复活了。", en: "Matthew notes that this story was spread among the Jews “until today” (verse 15), showing that both sides agreed the tomb was empty and disputed only the cause. Historians discussing the resurrection often note several points: the tomb was empty; many said they saw the risen Jesus, including former doubters or opponents (such as James and Paul); and the disciples went from hiding in fear to preaching openly, many dying for it. People rarely die for what they know they invented. People draw different conclusions from these facts; Christian faith holds that Jesus rose from the dead." }
 check:
   - type: order
     q: { zh: "把这一章的几件事按先后排好。", en: "Put these events of the chapter in order." }

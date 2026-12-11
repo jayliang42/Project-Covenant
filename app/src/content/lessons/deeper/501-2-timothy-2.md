@@ -29,7 +29,7 @@ study:
     - { zh: "24–25 节说主的仆人应当是什么样的？", en: "What should the Lord's servant be like according to verses 24–25?" }
   interpret:
     - { zh: "第 13 节说“我们纵然失信，他仍是可信的”，可是第 12 节说“我们若不认他，他也必不认我们”。两句怎样放在一起？", en: "Verse 13 says if we are faithless he remains faithful, yet verse 12 says if we deny him he will deny us. How do the two fit?" }
-    - { zh: "“按着正意分解真理的道”（15 节）是什么意思？", en: "What does “rightly dividing the word of truth” (verse 15) mean?" }
+    - { zh: "“按着正意分解真理的道”（15 节）是什么意思？", en: "What does “properly handling the Word of Truth” (verse 15) mean?" }
   apply:
     - { zh: "有没有一个比你年轻的信徒，你可以把所学的交托给他？", en: "Is there a younger believer to whom you could entrust what you have learned?" }
     - { zh: "你最近有没有卷入“愚拙无学问的辩论”（23 节）？下一次可以怎样不同？", en: "Have you lately been drawn into foolish and ignorant disputes (verse 23)? What could you do differently next time?" }

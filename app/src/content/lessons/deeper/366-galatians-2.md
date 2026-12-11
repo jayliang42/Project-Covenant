@@ -35,7 +35,7 @@ study:
     - { zh: "彼得因为怕人而改变做法。你在什么人面前最容易这样？", en: "Peter changed his conduct out of fear of others. Before whom are you most apt to do the same?" }
 hard:
   q: { zh: "保罗公开责备彼得，这样做合适吗？", en: "Was it right for Paul to rebuke Peter publicly?" }
-  a: { zh: "保罗说他“当着众人面前”说（14 节），因为彼得的做法是公开的，已经影响了很多人，连巴拿巴也随伙装假（13 节）。耶稣在马太福音 18 章教导私下的过错先私下处理；公开的、影响群体的事，有时需要公开处理。这件事也没有使两人永远分开：彼得后来在信中称保罗为“我们所亲爱的兄弟”（彼后 3:15）。", en: "Paul says he spoke “before them all” (verse 14) because Peter's conduct was public and had swayed many, even Barnabas (verse 13). Jesus taught in Matthew 18 that a private wrong is first handled privately; a public matter that affects the community sometimes needs public handling. Nor did the episode part them for good: Peter later calls Paul “our beloved brother” (2 Peter 3:15)." }
+  a: { zh: "保罗说他“在众人面前”说（14 节），因为彼得的做法是公开的，已经影响了很多人，连巴拿巴也随伙装假（13 节）。耶稣在马太福音 18 章教导私下的过错先私下处理；公开的、影响群体的事，有时需要公开处理。这件事也没有使两人永远分开：彼得后来在信中称保罗为“我们所亲爱的兄弟”（彼后 3:15）。", en: "Paul says he spoke “before them all” (verse 14) because Peter's conduct was public and had swayed many, even Barnabas (verse 13). Jesus taught in Matthew 18 that a private wrong is first handled privately; a public matter that affects the community sometimes needs public handling. Nor did the episode part them for good: Peter later calls Paul “our beloved brother” (2 Peter 3:15)." }
 check:
   - q: { zh: "耶路撒冷那些有名望的使徒对保罗所传的福音怎样（6–9 节）？", en: "How did the apostles of repute in Jerusalem respond to Paul's gospel (verses 6–9)?" }
     options:

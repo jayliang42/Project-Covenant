@@ -29,7 +29,7 @@ study:
     - { zh: "耶稣向门徒显现时，怎样证明他不是魂（39–43 节）？", en: "When Jesus appeared to the disciples, how did he show he was not a spirit (verses 39–43)?" }
   interpret:
     - { zh: "他们为什么在擘饼的时候才认出耶稣？", en: "Why did they recognize Jesus only when he broke the bread?" }
-    - { zh: "耶稣说“这些话都是必须应验的”（44 节）。为什么他要用旧约来解释自己的受难和复活？", en: "Jesus says everything written must be fulfilled (verse 44). Why does he explain his suffering and resurrection from the Old Testament?" }
+    - { zh: "耶稣说“凡指着我的话都必须应验”（44 节）。为什么他要用旧约来解释自己的受难和复活？", en: "Jesus says everything written must be fulfilled (verse 44). Why does he explain his suffering and resurrection from the Old Testament?" }
   apply:
     - { zh: "你有没有一个“我们素来所盼望的”落空了的时刻？耶稣怎样在那时和你同行？", en: "Have you known a moment when what you had hoped for collapsed? How did Jesus walk with you then?" }
     - { zh: "读经的时候，你的心有没有“火热”过？是什么帮助了你？", en: "Has your heart ever burned while reading Scripture? What helped?" }

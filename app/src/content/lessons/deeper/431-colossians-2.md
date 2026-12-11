@@ -58,7 +58,7 @@ check:
       - { zh: "交给执政掌权的去追讨", en: "Handed it to the powers to collect" }
     answer: 0
     explain: { zh: "神涂抹了在律例上所写攻击我们的字据，把它撤去，钉在十字架上，又胜过了一切执政掌权的。", en: "God wiped out the handwriting in ordinances that was against us, removed it and nailed it to the cross, and triumphed over the powers." }
-  - q: { zh: "保罗怎样评价“不可拿、不可尝、不可摸”这类规条（23 节）？", en: "How does Paul assess rules like “do not handle, taste or touch” (verse 23)?" }
+  - q: { zh: "保罗在 23 节怎样评价“不可拿、不可尝、不可摸”（20–21 节）这类规条？", en: "In verse 23, how does Paul assess rules like “Don’t handle, nor taste, nor touch” (verses 20–21)?" }
     options:
       - { zh: "徒有智慧之名，克制情欲毫无功效", en: "A show of wisdom with no power against the flesh" }
       - { zh: "是叫信徒长进的最稳妥的办法", en: "The surest way for believers to grow" }

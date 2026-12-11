@@ -29,7 +29,7 @@ study:
     - { zh: "15–20 节摩西把哪两条路摆在百姓面前？", en: "What two ways does Moses set before the people in verses 15–20?" }
   interpret:
     - { zh: "第 6 节说神要给人的心行割礼。这和人自己“归向耶和华”（2 节）怎样放在一起？", en: "Verse 6 says God will circumcise their hearts. How does this fit with the people returning to the Lord (verse 2)?" }
-    - { zh: "摩西说这命令“不是难行的”（11 节），可是以色列人一再失败。怎样理解这句话？", en: "Moses says the command is not too hard (verse 11), yet Israel failed again and again. How should this be understood?" }
+    - { zh: "摩西说这命令“不是你难行的”（11 节），可是以色列人一再失败。怎样理解这句话？", en: "Moses says the command is not too hard (verse 11), yet Israel failed again and again. How should this be understood?" }
   apply:
     - { zh: "你现在面前有什么“生与死”的选择，哪怕是很小的？", en: "What choice of life or death, however small, is before you now?" }
     - { zh: "“这话离你甚近”：神的话离你近吗？你怎样让它更近？", en: "“The word is very near you”: is God's word near you? How could you bring it nearer?" }

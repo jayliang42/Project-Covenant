@@ -28,7 +28,7 @@ study:
     - { zh: "3–5 节用洗礼说明了哪几件事？", en: "What does verses 3–5 explain by means of baptism?" }
     - { zh: "第 11–13 节有哪些“要”？", en: "What commands appear in verses 11–13?" }
   interpret:
-    - { zh: "“看自己向罪是死的”（11 节）是什么意思？这是自我暗示，还是承认一件已经发生的事？", en: "What does “reckon yourselves dead to sin” (verse 11) mean? Is it self-persuasion or acknowledging something already true?" }
+    - { zh: "“向罪也当看自己是死的”（11 节）是什么意思？这是自我暗示，还是承认一件已经发生的事？", en: "What does “consider yourselves also to be dead to sin” (verse 11) mean? Is it self-persuasion or acknowledging something already true?" }
     - { zh: "保罗说信徒是“义的奴仆”（18 节）。在讲自由的福音里，为什么还用“奴仆”这个词？", en: "Paul calls believers slaves of righteousness (verse 18). Why use the word “slave” in a gospel of freedom?" }
   apply:
     - { zh: "有没有一种罪，你一直对自己说“反正神会赦免”？", en: "Is there a sin about which you keep telling yourself, “God will forgive anyway”?" }

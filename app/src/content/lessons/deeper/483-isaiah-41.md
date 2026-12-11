@@ -30,7 +30,7 @@ study:
     - { zh: "神称以色列为什么（8–9 节）？", en: "What does God call Israel (verses 8–9)?" }
     - { zh: "21–24 节神向偶像提出什么挑战？", en: "What challenge does God put to the idols (verses 21–24)?" }
   interpret:
-    - { zh: "列国惊惶时去造偶像，彼此说“你壮胆吧”（6–7 节）。这和神对以色列说“不要害怕”有什么对比？", en: "When the nations tremble, they make idols and say to one another, “Be strong!” (verses 6–7). How does this contrast with God telling Israel, “Don’t be afraid”?" }
+    - { zh: "列国惊惶时去造偶像，彼此说“壮胆吧”（6 节）。这和神对以色列说“不要害怕”有什么对比？", en: "When the nations tremble, they make idols and say to one another, “Be strong!” (verses 6–7). How does this contrast with God telling Israel, “Don’t be afraid”?" }
     - { zh: "神称以色列为“虫”（14 节），又应许使他成为打粮的器具（15 节）。这两个图画说明什么？", en: "God calls Israel a worm (verse 14) yet promises to make it a threshing sledge (verse 15). What do these images show?" }
   apply:
     - { zh: "你在害怕时，会转向什么“偶像”寻求安全感？", en: "When afraid, to what idols do you turn for security?" }

@@ -28,7 +28,7 @@ study:
     - { zh: "第 2–3 节说以色列人的问题是什么？", en: "What is Israel's problem, according to verses 2–3?" }
     - { zh: "9–10 节讲了“口”和“心”各做什么？", en: "What do the mouth and the heart each do in verses 9–10?" }
   interpret:
-    - { zh: "“律法的总结就是基督”（4 节）中的“总结”可以理解为终点，也可以理解为目标。两种理解各说明什么？", en: "“Christ is the end of the law” (verse 4): “end” can mean termination or goal. What does each meaning suggest?" }
+    - { zh: "“律法的总结就是基督”（4 节）中的“总结”可以理解为终点，也可以理解为目标。两种理解各说明什么？", en: "“Christ is the fulfillment of the law” (verse 4): “fulfillment” can be read as an end point or as a goal. What does each reading suggest?" }
     - { zh: "第 12 节说“犹太人和希腊人并没有分别”。这和第 9 章的拣选怎样放在一起？", en: "Verse 12 says there is no distinction between Jew and Greek. How does this fit with the election of chapter 9?" }
   apply:
     - { zh: "你有没有一种热心，其实是想立自己的义？", en: "Do you have a zeal that is really an effort to establish your own righteousness?" }

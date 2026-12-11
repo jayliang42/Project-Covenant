@@ -29,13 +29,13 @@ study:
     - { zh: "12–14 节里，保罗用了赛跑的哪些说法？", en: "Which racing images does Paul use in verses 12–14?" }
   interpret:
     - { zh: "第 9 节对比了两种义。各是从哪里来的？", en: "Verse 9 contrasts two kinds of righteousness. Where does each come from?" }
-    - { zh: "保罗说“我不是以为已经得着了”（12 节），又说“我们到了什么地步，就当照着什么地步行”（16 节）。这两句怎样平衡？", en: "Paul says he has not yet laid hold (verse 12), and also “whereunto we have already attained, let us walk by the same rule” (verse 16). How do the two balance?" }
+    - { zh: "保罗说“这不是说我已经得着了”（12 节），又说“我们到了什么地步，就当照着什么地步行”（16 节）。这两句怎样平衡？", en: "Paul says he has not yet laid hold (verse 12), and also “to the extent that we have already attained, let’s walk by the same rule” (verse 16). How do the two balance?" }
   apply:
     - { zh: "你心里有哪些“资格”，是你暗暗靠着在神面前站立的？", en: "What credentials do you quietly rely on to stand before God?" }
     - { zh: "“忘记背后”：有没有一件过去的事，失败或成功，还在拉住你？", en: "“Forgetting the things which are behind”: is there something in your past, failure or success, still holding you back?" }
 hard:
   q: { zh: "保罗说要“效法我”（17 节），这不是太骄傲吗？", en: "Paul says, “be imitators together of me” (verse 17). Isn't that proud?" }
-  a: { zh: "在古代，学生跟着老师学，看老师怎样生活，这是常见的教导方式。保罗在同一章说自己“还没有得着”，“不是已经完全了”（12 节），所以他请人效法的是一个还在奔跑的人；他请他们留意“照我们榜样行的人”（17 节），把别的信徒也包括进来。他在别处说得更清楚：“你们该效法我，像我效法基督一样”（林前 11:1）。", en: "In the ancient world students learned by following a teacher and watching how he lived, and this was an ordinary way of teaching. In this chapter Paul says he has not yet obtained and is not yet perfect (verse 12), so what he asks them to imitate is someone still running; he also points to others who walk by the same example (verse 17). Elsewhere he puts it more plainly: imitate me as I imitate Christ (1 Corinthians 11:1)." }
+  a: { zh: "在古代，学生跟着老师学，看老师怎样生活，这是常见的教导方式。保罗在同一章说“这不是说我已经得着了，已经完全了”（12 节），所以他请人效法的是一个还在奔跑的人；他请他们留意“照我们榜样行的人”（17 节），把别的信徒也包括进来。他在别处说得更清楚：“你们该效法我，像我效法基督一样”（林前 11:1）。", en: "In the ancient world students learned by following a teacher and watching how he lived, and this was an ordinary way of teaching. In this chapter Paul says he has not yet obtained and is not yet perfect (verse 12), so what he asks them to imitate is someone still running; he also points to others who walk by the same example (verse 17). Elsewhere he puts it more plainly: imitate me as I imitate Christ (1 Corinthians 11:1)." }
 check:
   - q: { zh: "保罗先前以为有益的事，现在怎样看（7–8 节）？", en: "How does Paul now regard what he once counted as gain (verses 7–8)?" }
     options:

@@ -34,8 +34,8 @@ study:
     - { zh: "你在生活中“操练敬虔”的具体方式是什么？", en: "What concrete practices of godliness are part of your life?" }
     - { zh: "如果你年轻，或者在某方面资历浅，第 12 节对你说什么？如果你年长，你怎样对待年轻的同工？", en: "If you are young or new in some role, what does verse 12 say to you? If you are older, how do you treat younger co-workers?" }
 hard:
-  q: { zh: "“神所造的物，样样都好”（4 节）是说基督徒可以随意吃喝享受吗？", en: "“Every creature of God is good” (verse 4): does it mean Christians may eat and enjoy anything without limit?" }
-  a: { zh: "保罗在这里反对的是把禁欲当作属灵的标准，他肯定婚姻和食物是神的好礼物，要“存着感谢的心领受”（4 节），并且“借着神的道和人的祈求成为圣洁”（5 节）。这并不取消节制：他在同一封信里提醒监督“不因酒滋事”（3:3），在别处也说，为了弟兄的缘故可以不吃（罗 14:21）。感谢、节制和爱，三样一起。", en: "Paul opposes making abstinence the measure of spirituality; he affirms marriage and food as God's good gifts, to be received with thanksgiving (verse 4) and sanctified by the word of God and prayer (verse 5). That does not cancel self-control: in the same letter he says an overseer must not be given to wine (3:3), and elsewhere that one may abstain for a brother's sake (Romans 14:21). Thanksgiving, self-control, and love belong together." }
+  q: { zh: "“凡神所造的物都是好的”（4 节）是说基督徒可以随意吃喝享受吗？", en: "“Every creature of God is good” (verse 4): does it mean Christians may eat and enjoy anything without limit?" }
+  a: { zh: "保罗在这里反对的是把禁欲当作属灵的标准，他肯定婚姻和食物是神的好礼物，要“感谢着领受”（4 节），它们也“因神的道和人的祈求成为圣洁”（5 节）。这并不取消节制：他在同一封信里提醒监督“不因酒滋事”（3:3），在别处也说，为了弟兄的缘故可以不吃（罗 14:21）。感谢、节制和爱，三样一起。", en: "Paul opposes making abstinence the measure of spirituality; he affirms marriage and food as God's good gifts, to be received with thanksgiving (verse 4) and sanctified by the word of God and prayer (verse 5). That does not cancel self-control: in the same letter he says an overseer must not be given to wine (3:3), and elsewhere that one may abstain for a brother's sake (Romans 14:21). Thanksgiving, self-control, and love belong together." }
 check:
   - q: { zh: "保罗提到那些离弃真道的人禁止什么（3 节）？", en: "What do those who fall away forbid (verse 3)?" }
     options:

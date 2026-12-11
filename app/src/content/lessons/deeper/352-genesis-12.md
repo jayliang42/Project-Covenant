@@ -28,7 +28,7 @@ study:
     - { zh: "1–3 节神给亚伯兰的应许有哪几样？", en: "What promises does God give Abram in verses 1–3?" }
     - { zh: "10–20 节亚伯兰为什么说撒莱是他妹子？结果怎样？", en: "Why did Abram say Sarai was his sister (verses 10–20), and what happened?" }
   interpret:
-    - { zh: "“地上的万族都要因你得福”（3 节）在新约里被怎样理解（参加 3:8）？", en: "How is “all the families of the earth will be blessed in you” (verse 3) understood in the New Testament (compare Galatians 3:8)?" }
+    - { zh: "“地上的万族都要因你得福”（3 节）在新约里被怎样理解（参加 3:8）？", en: "How is “All the families of the earth will be blessed through you” (verse 3) understood in the New Testament (compare Galatians 3:8)?" }
     - { zh: "刚刚信靠神出发的亚伯兰，转眼就因为害怕说谎。圣经为什么记下他的失败？", en: "Abram, who had just set out in trust, soon lied out of fear. Why does Scripture record his failure?" }
   apply:
     - { zh: "神有没有叫你离开某种熟悉的东西，往一个还看不清的方向走？", en: "Has God called you to leave something familiar for a direction you cannot yet see?" }

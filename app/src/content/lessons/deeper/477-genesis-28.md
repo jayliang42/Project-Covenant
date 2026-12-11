@@ -34,7 +34,7 @@ study:
     - { zh: "你有没有一个“耶和华真在这里，我竟不知道”的经历？", en: "Have you had a moment of “Surely the Lord is in this place, and I didn't know it”?" }
     - { zh: "你在什么地方觉得孤单、像在逃亡？“我也与你同在”对你说什么？", en: "Where do you feel alone, as if on the run? What does “I am with you” say to you?" }
 hard:
-  q: { zh: "雅各的愿说“神若与我同在……我就必以耶和华为我的神”（20–21 节）。这是在和神讲条件吗？", en: "Jacob's vow says, “If God will be with me … then Yahweh will be my God” (verses 20–21). Is he bargaining with God?" }
+  q: { zh: "雅各的愿说“神若与我同在……我就必以耶和华为我的神”（20–21 节）。这是在和神讲条件吗？", en: "Jacob's vow says, “If God will be with me … and Yahweh will be my God” (verses 20–21). Is he bargaining with God?" }
   a: { zh: "许多解经者认为是的：这时的雅各还是那个惯于讨价还价的人，他的信心刚刚开始。神并没有因此拒绝他；在接下来二十年里，神实现了每一个应许，慢慢改变了他（参 32 章）。也有人指出，希伯来文的“若”可以译作“既然”，表示雅各是在回应神的应许。无论哪种读法，这一章显示，神先向人施恩，人的信心是在这恩典里一步一步长起来的。", en: "Many interpreters think so: Jacob is still a bargainer, and his faith is only beginning. God does not reject him for it; over the next twenty years he fulfils every promise and slowly changes Jacob (see chapter 32). Others note that the Hebrew “if” can be rendered “since,” making Jacob's words a response to God's promise. On either reading, the chapter shows God first showing grace, and faith growing step by step within that grace." }
 check:
   - q: { zh: "以撒这次给雅各祝福，求神把什么赐给他（4 节）？", en: "In this blessing, what did Isaac ask God to give Jacob (verse 4)?" }

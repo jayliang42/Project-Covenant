@@ -29,7 +29,7 @@ study:
     - { zh: "第 22–23 节的圣灵果子有哪几样？哪几样和人际关系有关？", en: "What does the fruit of the Spirit in verses 22–23 include? Which have to do with relationships?" }
   interpret:
     - { zh: "保罗说“果子”，不说“果子们”。这对理解圣灵的工作有什么帮助？", en: "Paul says “fruit,” singular. How does that help in understanding the Spirit's work?" }
-    - { zh: "“全律法都包在‘爱人如己’这一句话之内了”（14 节）。既然不在律法以下，为什么还说成全律法？", en: "“The whole law is fulfilled in one word: love your neighbor as yourself” (verse 14). If believers are not under the law, why speak of fulfilling it?" }
+    - { zh: "“全律法都包在‘爱人如己’这一句话之内了”（14 节）。既然不在律法以下，为什么还说成全律法？", en: "“The whole law is fulfilled in one word” (verse 14), and that word is to love your neighbor as yourself. If believers are not under the law, why speak of fulfilling it?" }
   apply:
     - { zh: "19–21 节的清单里，哪一样你最熟悉？", en: "Which item in the list of verses 19–21 do you know best?" }
     - { zh: "第 15 节说“相咬相吞”。你所在的群体里有这样的事吗？你可以怎样用爱心服事？", en: "Verse 15 speaks of biting and devouring one another. Does that happen in your community? How could you serve in love?" }

@@ -28,7 +28,7 @@ study:
     - { zh: "9–10 节收割时要留下什么？给谁？", en: "What must be left at harvest in verses 9–10, and for whom?" }
     - { zh: "“我是耶和华”在这一章出现了多少次？", en: "How many times does “I am Yahweh” appear in this chapter?" }
   interpret:
-    - { zh: "“爱人如己”（18 节）出自这一章。这里的上下文怎样定义“邻舍”？33–34 节又加上了谁？", en: "“Love your neighbour as yourself” (verse 18) comes from this chapter. How does the context define “neighbour”? Whom do verses 33–34 add?" }
+    - { zh: "“爱人如己”（18 节）出自这一章。这里的上下文怎样定义“邻舍”？33–34 节又加上了谁？", en: "“love your neighbor as yourself” (verse 18) comes from this chapter. How does the context define “neighbour”? Whom do verses 33–34 add?" }
     - { zh: "这一章把礼仪的规定和社会公义的规定放在一起。这说明圣洁是什么？", en: "This chapter sets ritual rules beside rules of social justice. What does this show holiness to be?" }
   apply:
     - { zh: "你的生活里，有什么可以“留在田角”给有需要的人？", en: "What could you leave “at the edges of your field” for those in need?" }

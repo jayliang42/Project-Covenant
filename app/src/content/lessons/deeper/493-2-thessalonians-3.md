@@ -28,11 +28,11 @@ study:
     - { zh: "7–9 节保罗说他在帖撒罗尼迦时怎样生活？他为什么这样做？", en: "How did Paul live in Thessalonica according to verses 7–9, and why?" }
     - { zh: "14–15 节怎样对待不听劝的人？有哪两面？", en: "How are those who will not heed to be treated in verses 14–15? What two sides are there?" }
   interpret:
-    - { zh: "“若有人不肯做工，就不可吃饭”（10 节）是针对什么样的人？它是不是说不能工作的人也不该得帮助？", en: "At whom is “if anyone will not work, neither let him eat” (verse 10) aimed? Does it mean those unable to work should not be helped?" }
+    - { zh: "“若有人不肯做工，就不可吃饭”（10 节）是针对什么样的人？它是不是说不能工作的人也不该得帮助？", en: "At whom is “If anyone is not willing to work, don’t let him eat” (verse 10) aimed? Does it mean those unable to work should not be helped?" }
     - { zh: "第 15 节说“不要以他为仇人，要劝他如弟兄”。这和第 14 节“不和他交往”怎样放在一起？", en: "Verse 15 says to warn him as a brother and not count him an enemy. How does that fit with verse 14, “have no company with him”?" }
   apply:
     - { zh: "你的工作，有没有一些部分你想逃避？保罗的话对你说什么？", en: "Is there part of your work you would like to avoid? What do Paul's words say to you?" }
-    - { zh: "“行善不可丧志”（13 节）：你在哪一件长期的好事上累了？", en: "“Do not be weary in doing well” (verse 13): in what long-term good work are you tired?" }
+    - { zh: "“行善不可丧志”（13 节）：你在哪一件长期的好事上累了？", en: "“don’t be weary in doing what is right” (verse 13): in what long-term good work are you tired?" }
 hard:
   q: { zh: "保罗说“不可吃饭”，是不是太严厉，甚至缺乏同情？", en: "Is “neither let him eat” harsh or lacking compassion?" }
   a: { zh: "保罗说的是“不肯做工”的人；不能做工的人另当别论。早期教会照顾寡妇、病人和穷人（徒 6:1；提前 5:3），保罗自己也为耶路撒冷的穷人募捐。这里的问题是有能力的人不做工，反倒依靠别人供养，还“专管闲事”（11 节）。保罗的处理也有分寸：目的是让他羞愧回转，仍然把他当弟兄（14–15 节）。", en: "Paul speaks of those who will not work, distinct from those who cannot. The early church cared for widows, the sick, and the poor (Acts 6:1; 1 Timothy 5:3), and Paul himself collected for the poor in Jerusalem. The problem here is able people refusing to work, living off others, and meddling (verse 11). Paul's response is measured: the aim is that the person be ashamed and turn, and he is still treated as a brother (verses 14–15)." }

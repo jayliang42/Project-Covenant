@@ -262,50 +262,67 @@ def check_quotes(raw_fm: str, body: str) -> list[str]:
     return out
 
 
+def _fm_strings(x):
+    """Every string in the front matter outside the scripture blocks, which check_scripture covers."""
+    if isinstance(x, str):
+        yield x
+    elif isinstance(x, dict):
+        for k, v in x.items():
+            if k != "scripture":
+                yield from _fm_strings(v)
+    elif isinstance(x, list):
+        for v in x:
+            yield from _fm_strings(v)
+
+
 def check_verse_quotes(fm: dict, body: str) -> list[str]:
     """In a chapter-reading lesson, “…”（12 节） and “…” (verse 12) must be wording from that verse of the chapter.
 
     check_quotes covers quotations that name their book; these name only a verse of the lesson's own chapter.
+    The body and the front matter (summary, study questions, hard spot, quiz) are both checked.
     """
     sc = lesson_rules.scope(fm)
     if not sc:
         return []
     book, first, last = sc
+    texts = [lesson_rules.zh_body(body), body] + list(_fm_strings(fm))
     out = []
-    zh_text = lesson_rules.zh_body(body)
-    for m in re.finditer(r"“([^”]{4,})”[^“”（\n]{0,4}（(?:(\d+)[:：])?(\d+)(?:\s*[–-]\s*(\d+))?\s*节）", zh_text):
-        q = m.group(1)
-        if not m.group(2) and first != last:
-            continue  # a lesson on several chapters names the chapter when it means one
-        ch = int(m.group(2)) if m.group(2) else first
-        spec = f"{ch}:{m.group(3)}" + (f"-{m.group(4)}" if m.group(4) else "")
+
+    def read(spec, lang, keep_notes=False):
         try:
-            texts = [_verses(book, spec, "zh"), _verses(book, spec, "zh", keep_notes=True)]
+            return _verses(book, spec, lang, keep_notes)
         except bible.NotInLock as e:
             out.append(f"not in scripture-lock.json: {e.args[0]} (run fetch_sources.py, then --update-lock)")
-            continue
         except Exception:  # noqa: BLE001
             out.append(f"quote: cannot read {book} {spec}")
-            continue
-        segs = [cjk(x) for x in re.split(r"……|…", q) if cjk(x)]
-        if not any(all(s in t for s in segs) for t in texts):
-            out.append(f"quote not in {book} {spec}: “{q}”")
-    if first == last:
-        en_text = "\n".join(ln for ln in body.split("\n") if re.match(r"[A-Z“\"(]", ln))
-        for m in re.finditer(r"“([^”]{8,})”[^“”(\n]{0,6}\(verses? (\d+)(?:\s*[–-]\s*(\d+))?\)", en_text):
-            q = m.group(1)
-            spec = f"{first}:{m.group(2)}" + (f"-{m.group(3)}" if m.group(3) else "")
-            try:
-                vt = _verses(book, spec, "en")
-            except bible.NotInLock as e:
-                out.append(f"not in scripture-lock.json: {e.args[0]} (run fetch_sources.py, then --update-lock)")
-                continue
-            except Exception:  # noqa: BLE001
-                out.append(f"quote: cannot read {book} {spec}")
-                continue
-            segs = [" ".join(words(x)) for x in re.split(r"\.\.\.|…", q)]
-            if not all(x in vt for x in segs if x):
-                out.append(f"quote not in {book} {spec}: “{q}”")
+        return None
+
+    for n, text in enumerate(texts):
+        if n != 1:
+            for m in re.finditer(r"“([^”]{4,})”[^“”（\n]{0,4}（(?:(\d+)[:：])?(\d+)(?:\s*[–-]\s*(\d+))?\s*节）", text):
+                q = m.group(1)
+                if not m.group(2) and first != last:
+                    continue  # a lesson on several chapters names the chapter when it means one
+                ch = int(m.group(2)) if m.group(2) else first
+                spec = f"{ch}:{m.group(3)}" + (f"-{m.group(4)}" if m.group(4) else "")
+                plain, noted = read(spec, "zh"), read(spec, "zh", True)
+                if plain is None or noted is None:
+                    continue
+                segs = [cjk(x) for x in re.split(r"……|…", q) if cjk(x)]
+                if not any(all(x in t for x in segs) for t in (plain, noted)):
+                    out.append(f"quote not in {book} {spec}: “{q}”")
+        if n != 0 and first == last:
+            if n == 1:
+                text = "\n".join(ln for ln in text.split("\n") if re.match(r"[A-Z“\"(]", ln))
+            for m in re.finditer(r"“([^”]{8,})”[^“”(\n]{0,6}\(verses? (\d+)(?:\s*[–-]\s*(\d+))?\)", text):
+                q = m.group(1)
+                spec = f"{first}:{m.group(2)}" + (f"-{m.group(3)}" if m.group(3) else "")
+                vt = read(spec, "en")
+                if vt is None:
+                    continue
+                segs = [" ".join(words(x)) for x in re.split(r"\.\.\.|…", q)]
+                if not all(x in vt for x in segs if x):
+                    out.append(f"quote not in {book} {spec}: “{q}”")
     return out
 
 

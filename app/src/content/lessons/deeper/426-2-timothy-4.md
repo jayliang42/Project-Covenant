@@ -29,7 +29,7 @@ study:
     - { zh: "9–21 节提到了多少个人名？哪些人离开了，哪些人在帮他？", en: "How many names appear in verses 9–21? Who left Paul, and who helped him?" }
   interpret:
     - { zh: "第 3–4 节说人要“耳朵发痒”，随从自己的情欲。这是什么样的听道态度？", en: "Verses 3–4 speak of people with itching ears following their own desires. What attitude to teaching is that?" }
-    - { zh: "保罗说“我被浇奠”（6 节）。这个图画来自旧约的献祭，它说明保罗怎样看自己的死？", en: "Paul says he is being poured out as a drink offering (verse 6). The image comes from Old Testament sacrifice. How does it show the way Paul saw his death?" }
+    - { zh: "保罗说“我现在被浇奠”（6 节）。这个图画来自旧约的献祭，它说明保罗怎样看自己的死？", en: "Paul says he is being poured out as a drink offering (verse 6). The image comes from Old Testament sacrifice. How does it show the way Paul saw his death?" }
   apply:
     - { zh: "你喜欢听的讲道，是挑战你的，还是让你舒服的？", en: "Do you prefer teaching that challenges you or teaching that comforts you?" }
     - { zh: "保罗曾和马可分开（徒 15:39），现在却说“他在传道的事上于我有益处”（11 节）。你和谁之间有可能这样和好？", en: "Paul had parted from Mark (Acts 15:39), yet now says Mark is useful to him for ministry (verse 11). With whom might you be reconciled like this?" }

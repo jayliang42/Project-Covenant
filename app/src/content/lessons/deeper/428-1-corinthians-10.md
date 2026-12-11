@@ -32,7 +32,7 @@ study:
     - { zh: "保罗说偶像算不得什么（19 节），又说不可吃鬼的筵席（21 节）。两句怎样放在一起？", en: "Paul says an idol is nothing (verse 19), yet forbids sharing the table of demons (verse 21). How do the two fit?" }
   apply:
     - { zh: "你现在面对的试探，“出路”可能在哪里？", en: "Where might the way of escape lie in the temptation you face now?" }
-    - { zh: "“凡事都可行，但不都有益处”（23 节）：你有没有一件“可以”做、却不造就人的事？", en: "“All things are lawful, but not all things build up” (verse 23): is there something permitted that does not build others up?" }
+    - { zh: "“凡事都可行，但不都有益处”（23 节）：你有没有一件“可以”做、却不造就人的事？", en: "Paul answers “All things are lawful for me” with “not all things build up” (verse 23): is there something permitted that does not build others up?" }
 hard:
   q: { zh: "第 13 节常被说成“神不会给你超过你能承受的”。这是说人生的苦难都不会超过我们能承受的吗？", en: "Verse 13 is often quoted as “God won't give you more than you can handle.” Does it mean no suffering in life will exceed what we can bear?" }
   a: { zh: "这节经文说的是“试探”，就是引人犯罪、离开神的压力，比如上文所说的拜偶像和淫乱；它应许的是神会开出路，叫人不必犯罪。它没有说人生的苦难都在人的承受力之内。保罗自己在别处说“被压太重，力不能胜，甚至连活命的指望都绝了”（林后 1:8），他说这是叫他们“不靠自己，只靠叫死人复活的神”。所以当苦难超过你能承受的，这并不说明你失败了；这时你需要神，也需要别人的帮助。", en: "The verse speaks of temptation, pressure to sin and turn from God, such as the idolatry and immorality just mentioned; it promises that God will provide a way out so one need not sin. It does not say all suffering in life stays within our strength. Paul himself wrote that he was burdened beyond his strength and despaired even of life (2 Corinthians 1:8), and said this was so they would rely on God who raises the dead. So when suffering exceeds what you can bear, that does not mean you have failed; it is a time when you need God and the help of others." }

@@ -26,7 +26,7 @@ study:
     - { zh: "约瑟说这是“得罪神”。他明明也会得罪主人，为什么他把这件事看作是对神的罪（参 诗 51:4）？", en: "Joseph called it a sin “against God,” beyond wronging his master. Why did he see it as sin against God (compare Psalm 51:4)?" }
     - { zh: "约瑟又一次因为一件“衣裳”被人诬陷（对照 37 章的彩衣）。这个重复有什么意义？", en: "Once again a garment is used to frame Joseph (compare the tunic in chapter 37). What does this repetition suggest?" }
   apply:
-    - { zh: "约瑟“不与她同寝，也不和她在一处”（10 节），面对诱惑时他连在一起都避开。你面对试探时，有没有需要避开的地方或处境？", en: "Joseph would not lie with her “or be with her” (verse 10), avoiding her company altogether. Facing temptation, are there places or situations you need to avoid?" }
+    - { zh: "约瑟“不与她同寝，也不和她在一处”（10 节），面对诱惑时他连在一起都避开。你面对试探时，有没有需要避开的地方或处境？", en: "Joseph would not lie with her “or to be with her” (verse 10), avoiding her company altogether. Facing temptation, are there places or situations you need to avoid?" }
     - { zh: "约瑟做对了，却被冤枉坐监。当你做对的事却遭受不公时，“耶和华与约瑟同在”这句话对你有什么帮助？", en: "Joseph did right and was wrongly imprisoned. When you do right and suffer unfairly, how does “Yahweh was with Joseph” help you?" }
 hard:
   q: { zh: "如果耶和华与约瑟同在，为什么他还会被诬告、被关进监狱？", en: "If Yahweh was with Joseph, why was he still falsely accused and imprisoned?" }

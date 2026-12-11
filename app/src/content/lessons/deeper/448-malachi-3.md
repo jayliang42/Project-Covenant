@@ -30,7 +30,7 @@ study:
     - { zh: "神说他要差遣谁在他前面预备道路（1 节）？", en: "Whom does God say he will send to prepare the way before him (verse 1)?" }
     - { zh: "敬畏耶和华的人做了什么？神怎样回应（16 节）？", en: "What did those who feared the Lord do, and how did God respond (verse 16)?" }
   interpret:
-    - { zh: "“我是不改变的”（6 节）为什么是以色列没有灭亡的原因？", en: "Why is “I don’t change” (verse 6) the reason Israel was not consumed?" }
+    - { zh: "“因我─耶和华是不改变的”（6 节）为什么是以色列没有灭亡的原因？", en: "Why is “I, Yahweh, don’t change” (verse 6) the reason Israel was not consumed?" }
     - { zh: "福音书说 3:1 的使者是施洗约翰（太 11:10）。那么“忽然进入他殿的主”指谁？", en: "The Gospels identify the messenger of 3:1 as John the Baptist (Matthew 11:10). Who then is the Lord who suddenly comes to his temple?" }
   apply:
     - { zh: "神像炼金的火炼净他的百姓。你现在有没有经历被炼净的过程？", en: "God refines his people like fire. Are you going through refining now?" }

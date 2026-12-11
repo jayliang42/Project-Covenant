@@ -37,7 +37,7 @@ hard:
   q: { zh: "创世记 3 章是历史，还是比喻？", en: "Is Genesis 3 history or allegory?" }
   a: { zh: "基督徒的看法不同。有的传统按字面理解，认为亚当和夏娃是历史上的第一对人，伊甸园和蛇都是实际的；有的传统认为这段经文用象征的语言讲述真实的事：人类在历史的起头离弃了神，罪和死由此进入世界；也有人认为它主要是神学性的叙事，讲每个人身上都在发生的事。各传统都同意这段经文的教导：神造的世界本是好的，人的悖逆带来了罪和死，神没有放弃人，并且应许了拯救（罗 5:12-21 也以此为前提）。", en: "Christians differ. Some traditions read it literally, holding Adam and Eve to be the first historical couple and Eden and the serpent actual; some take it as symbolic language for a real event: at the dawn of history humanity turned from God, and sin and death entered the world; others read it mainly as theological narrative describing what happens in every human life. All agree on its teaching: God's world was good, human rebellion brought sin and death, God did not abandon humanity, and he promised rescue (Romans 5:12-21 assumes this)." }
 check:
-  - q: { zh: "蛇怎样回答女人说的“免得你们死”（4 节）？", en: "How does the serpent answer the woman's words “lest you die” (verse 4)?" }
+  - q: { zh: "蛇在 4 节怎样回答女人说的“免得你们死”（3 节）？", en: "In verse 4, how does the serpent answer the woman's words “lest you die” (verse 3)?" }
     options:
       - { zh: "你们不一定死", en: "You will not surely die" }
       - { zh: "你们今日必死", en: "You will die today" }

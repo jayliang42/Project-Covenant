@@ -29,7 +29,7 @@ study:
     - { zh: "15–16 节说哪两样是神所喜悦的祭？", en: "What two sacrifices please God according to verses 15–16?" }
   interpret:
     - { zh: "第 2 节说接待客旅，“有接待了天使，却不知道”。作者想到的可能是旧约的哪件事？", en: "Verse 2 says some have entertained angels unaware. Which Old Testament event might the writer have in mind?" }
-    - { zh: "“出到营外”（13 节）对当时的读者意味着什么？", en: "What would “going outside the camp” (verse 13) have meant for the first readers?" }
+    - { zh: "“出到营外”（13 节）对当时的读者意味着什么？", en: "What would it have meant for the first readers to “go out to him outside of the camp” (verse 13)?" }
   apply:
     - { zh: "你最近有没有接待过一位“客旅”，比如新来的人、外地人、孤单的人？", en: "Have you recently welcomed a stranger: a newcomer, someone from elsewhere, someone alone?" }
     - { zh: "“要记念被捆绑的人，好像与他们同受捆绑”（3 节）。你可以怎样记念为信仰受苦的人？", en: "“Remember those who are in bonds, as bound with them” (verse 3). How could you remember those who suffer for their faith?" }

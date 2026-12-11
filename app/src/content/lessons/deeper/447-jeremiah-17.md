@@ -31,7 +31,7 @@ study:
     - { zh: "耶利米在 14 节求神做什么？", en: "What does Jeremiah ask of God in verse 14?" }
   interpret:
     - { zh: "“人心比万物都诡诈”（9 节）说明人为什么需要神鉴察？", en: "“The heart is deceitful above all things” (verse 9). Why does this mean people need God to search them?" }
-    - { zh: "树“在炎热和干旱之年”仍结果子（8 节），这说明信靠神的人不会遇到困难吗？", en: "The tree still bears fruit in heat and drought (verse 8). Does this mean those who trust God face no hardship?" }
+    - { zh: "树“在干旱之年毫无挂虑，而且结果不止”（8 节），这说明信靠神的人不会遇到困难吗？", en: "The tree still bears fruit in heat and drought (verse 8). Does this mean those who trust God face no hardship?" }
   apply:
     - { zh: "你最近在什么事上倚靠人多过倚靠神？", en: "Lately, in what have you relied more on people than on God?" }
     - { zh: "你会不会求神鉴察你的心？", en: "Do you ask God to search your heart?" }

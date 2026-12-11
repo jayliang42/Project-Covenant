@@ -34,7 +34,7 @@ study:
     - { zh: "你身边有谁正背着很重的担子？你可以替他分担哪一部分？", en: "Who near you is carrying a heavy burden? What part of it could you share?" }
     - { zh: "你在哪一件好事上快要“丧志”了？", en: "In what good work are you close to growing weary?" }
 hard:
-  q: { zh: "保罗说“作新造的人才有用”（15 节）。这是说受割礼或不受割礼都无所谓吗？", en: "Paul says what matters is a new creation (verse 15). Does that mean circumcision does not matter at all?" }
+  q: { zh: "保罗说“要紧的就是作新造的人”（15 节）。这是说受割礼或不受割礼都无所谓吗？", en: "Paul says what matters is a new creation (verse 15). Does that mean circumcision does not matter at all?" }
   a: { zh: "对外邦信徒来说，保罗坚决反对把割礼当作称义的条件（5:2-4）。但割礼本身作为犹太人的习俗，他并不反对：他曾为提摩太行割礼，好让他在犹太人中服事（徒 16:3）。他在这里说，无论受不受割礼，都不能使人在神面前有地位；要紧的是神在基督里造成的新人。他在别处说法相近：“受割礼算不得什么，不受割礼也算不得什么，只要守神的诫命就是了”（林前 7:19）。", en: "For Gentile believers Paul firmly opposes making circumcision a condition of justification (5:2-4). Yet he did not oppose circumcision as a Jewish custom: he had Timothy circumcised for the sake of ministry among Jews (Acts 16:3). Here he says that neither circumcision nor its absence gives anyone standing before God; what matters is the new creation God makes in Christ. He says something similar elsewhere: circumcision is nothing and uncircumcision is nothing; what matters is keeping God's commandments (1 Corinthians 7:19)." }
 check:
   - q: { zh: "有人被过犯所胜，属灵的人当怎样待他（1 节）？", en: "When someone is caught in a fault, how are the spiritual to treat him (verse 1)?" }

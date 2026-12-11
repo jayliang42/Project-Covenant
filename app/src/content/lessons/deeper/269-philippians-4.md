@@ -29,7 +29,7 @@ study:
     - { zh: "第 8 节列出了哪些值得思念的事？", en: "Which things worth thinking about does verse 8 list?" }
   interpret:
     - { zh: "“我靠着那加给我力量的，凡事都能做”（13 节）放在知足的上下文里。这句话原本是在说什么？", en: "“I can do all things through Christ” (verse 13) sits in a passage about contentment. What is it saying in context?" }
-    - { zh: "保罗说“这不是我求什么馈送，所求的就是你们的果子渐渐增多”（17 节）。他为什么这样解释？", en: "Paul says he seeks fruit that increases to their account, more than the gift itself (verse 17). Why does he explain this?" }
+    - { zh: "保罗说“我并不求什么餽送，所求的就是你们的果子渐渐增多”（17 节）。他为什么这样解释？", en: "Paul says he seeks fruit that increases to their account, more than the gift itself (verse 17). Why does he explain this?" }
   apply:
     - { zh: "你现在最挂虑的一件事是什么？试着照第 6 节，把它连同感谢一起告诉神。", en: "What worries you most right now? Try bringing it to God as verse 6 says, together with thanks." }
     - { zh: "第 2 节点名劝两个人和好。你和谁之间需要“在主里同心”？", en: "Verse 2 names two people and urges them to agree. With whom do you need to be of one mind in the Lord?" }

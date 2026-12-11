@@ -32,7 +32,7 @@ study:
     - { zh: "第 21 节说神使那无罪的替我们成为罪。这句话说明了十字架的什么意义？", en: "Verse 21 says God made him who knew no sin to be sin for us. What does this show about the cross?" }
   apply:
     - { zh: "你和谁之间需要和好？神叫我们与他和好，对你有什么推动？", en: "With whom do you need to be reconciled? How does God's reconciling you to himself move you?" }
-    - { zh: "“基督的爱激励我们”（14 节）：现在推动你生活的主要是什么？", en: "“The love of Christ compels us” (verse 14): what mainly drives your life now?" }
+    - { zh: "“基督的爱激励我们”（14 节）：现在推动你生活的主要是什么？", en: "“the love of Christ constrains us” (verse 14): what mainly drives your life now?" }
 hard:
   q: { zh: "第 10 节说“我们众人必要在基督台前显露出来，叫各人按着本身所行的……受报”。信徒得救是因着恩典，为什么还要按行为受审判？", en: "Verse 10 says we must all appear before the judgment seat of Christ to receive according to what we have done. If believers are saved by grace, why are they judged by deeds?" }
   a: { zh: "各传统的说明不同，但多数认为这里讲的审判不决定信徒是否得救，那是因着恩典、借着信（弗 2:8-9）；这审判显明各人一生的忠心，并有相应的赏赐或亏损（参林前 3:12-15）。也有传统把它理解为最后的审判，行为显明信心的真实。各传统都同意：恩典不取消人生的分量，信徒怎样生活是要紧的；保罗正是因此“立了志向，……要得主的喜悦”（9 节）。", en: "Traditions explain it differently, and most hold that this judgment does not decide whether believers are saved, which is by grace through faith (Ephesians 2:8-9); it reveals each one's faithfulness, with corresponding reward or loss (compare 1 Corinthians 3:12-15). Some traditions read it as the final judgment, in which deeds show the reality of faith. All agree that grace does not cancel the weight of life: how believers live matters, which is why Paul made it his aim to please the Lord (verse 9)." }
