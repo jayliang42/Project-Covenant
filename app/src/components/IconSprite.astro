@@ -1,0 +1,11 @@
+---
+/** Hidden <symbol> definitions for `<Icon sprite />`. Put it once on a page that uses sprite icons. */
+import { paths, type IconName } from '../lib/icons';
+interface Props { names: IconName[] }
+const { names } = Astro.props;
+---
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  {names.map((n) => (
+    <symbol id={`icon-${n}`} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d={paths[n]} /></symbol>
+  ))}
+</svg>

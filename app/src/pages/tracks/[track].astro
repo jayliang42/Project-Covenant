@@ -3,6 +3,7 @@ import AppLayout from '../../layouts/AppLayout.astro';
 import Bi from '../../components/Bi.astro';
 import T from '../../components/T.astro';
 import Icon from '../../components/Icon.astro';
+import IconSprite from '../../components/IconSprite.astro';
 import ProgressRing from '../../components/ProgressRing.astro';
 import { loadTracks, artUrl, lessonUrl, reviewUrl, url, type TrackNode } from '../../lib/content';
 
@@ -28,6 +29,7 @@ const d = track.data;
     </div>
   </header>
 
+  <IconSprite names={["check", "book"]} />
   <ol class="units">
     {track.units.map((unit, ui) => (
       <li class="unit">
@@ -49,7 +51,7 @@ const d = track.data;
             l.data.status === 'published' ? (
               <li class="node" data-lesson-node={l.id}>
                 <a href={lessonUrl(l)}>
-                  <span class="node-dot"><Icon name="check" size={18} class="node-check" /><Icon name="book" size={18} class="node-book" /></span>
+                  <span class="node-dot"><Icon name="check" size={18} class="node-check" sprite /><Icon name="book" size={18} class="node-book" sprite /></span>
                   <span class="node-card">
                     <span class="node-text">
                       <strong><Bi text={l.data.title} /></strong>
