@@ -58,6 +58,13 @@ check:
       - { zh: "说实话不必顾及人", en: "By speaking truth without regard for people" }
     answer: 0
     explain: { zh: "第 15 节把诚实和爱心放在一起。只有其中一样，就不是保罗说的长进的办法。", en: "Verse 15 keeps truth and love together. Either one alone is not the way of growth Paul describes." }
+  - q: { zh: "第 26 节怎样讲生气？", en: "What does verse 26 say about anger?" }
+    options:
+      - { zh: "生气却不要犯罪，不可含怒到日落", en: "Be angry and do not sin; do not let the sun go down on your wrath" }
+      - { zh: "信徒在任何情况下都不可以生气", en: "Believers must never be angry under any circumstances" }
+      - { zh: "生了气就要当场发出来才好", en: "Anger should always be let out on the spot" }
+    answer: 0
+    explain: { zh: "第 26 节说“生气却不要犯罪；不可含怒到日落”，第 27 节接着说不可给魔鬼留地步。怒气要在当天处理。", en: "Verse 26 says to be angry and not sin, and not to let the sun go down on your wrath; verse 27 adds that you should give no place to the devil. Anger is to be dealt with the same day." }
 ---
 
 ## 与蒙召的恩相称（1–6 节） | Worthy of the calling (verses 1–6)

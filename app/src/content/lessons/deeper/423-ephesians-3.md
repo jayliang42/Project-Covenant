@@ -58,6 +58,13 @@ check:
       - { zh: "是全书开头的问安", en: "It is the opening greeting" }
     answer: 0
     explain: { zh: "3:20-21 的颂赞结束了讲神作为的前三章，4:1 开始讲蒙召的人怎样行事为人。", en: "The praise in 3:20-21 closes the three chapters on what God has done; 4:1 begins how the called should live." }
+  - q: { zh: "按第 20 节，保罗说神能怎样？", en: "According to verse 20, what does Paul say God is able to do?" }
+    options:
+      - { zh: "成就一切，超过我们所求所想的", en: "Do all things, far beyond what we ask or think" }
+      - { zh: "只成就我们所求的，不多也不少", en: "Do exactly what we ask, no more and no less" }
+      - { zh: "等我们够好了，才会成就", en: "Act only once we are good enough" }
+    answer: 0
+    explain: { zh: "第 20 节说神能照着运行在我们心里的大力，“充充足足地成就一切，超过我们所求所想的”。保罗的祷告以这句赞美作结。", en: "Verse 20 says God is able to do exceedingly abundantly above all that we ask or think, by the power at work in us. Paul ends his prayer with this praise." }
 ---
 
 ## 被囚的保罗和奥秘（1–6 节） | Paul the prisoner and the mystery (verses 1–6)

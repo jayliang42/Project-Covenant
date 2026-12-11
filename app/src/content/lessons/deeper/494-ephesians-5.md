@@ -58,6 +58,13 @@ check:
       - { zh: "身份和行事彼此没有关系", en: "Identity and conduct are unrelated" }
     answer: 0
     explain: { zh: "保罗先说他们在主里面已经是光明的，然后才吩咐他们行事。这和 2:8–10 恩典在先、善行在后的次序一样。", en: "Paul first says they already are light in the Lord and only then tells them how to walk. This matches 2:8–10: grace first, good works after." }
+  - q: { zh: "按第 16 节，为什么要爱惜光阴？", en: "According to verse 16, why should believers make the most of their time?" }
+    options:
+      - { zh: "因为现今的世代邪恶", en: "Because the days are evil" }
+      - { zh: "因为主再来的日期已经定了", en: "Because the date of the Lord's return is already fixed" }
+      - { zh: "因为人一生只能做一件事", en: "Because a person can do only one thing in life" }
+    answer: 0
+    explain: { zh: "第 15–16 节说要谨慎行事，像智慧人，“要爱惜光阴，因为现今的世代邪恶”。", en: "Verses 15–16 say to walk carefully, as wise people, redeeming the time, because the days are evil." }
 ---
 
 ## 凭爱心行事（1–7 节） | Walk in love (verses 1–7)

@@ -58,6 +58,13 @@ check:
       - { zh: "犹太人、外邦人和罗马人", en: "Jews, Gentiles and Romans" }
     answer: 0
     explain: { zh: "22 节是受造之物，23 节是有圣灵初结果子的人，26 节是替我们祷告的圣灵。", en: "Verse 22 is the creation, verse 23 those who have the first fruits of the Spirit, and verse 26 the Spirit who intercedes for us." }
+  - q: { zh: "按第 15 节，信徒所受的灵使他们怎样呼叫神？", en: "According to verse 15, how does the Spirit believers received lead them to call on God?" }
+    options:
+      - { zh: "阿爸！父！", en: "Abba! Father!" }
+      - { zh: "主啊，可怜我！", en: "Lord, have mercy on me!" }
+      - { zh: "万军之耶和华", en: "Yahweh of Armies" }
+    answer: 0
+    explain: { zh: "第 15 节说信徒所受的是“儿子的心”，因此呼叫“阿爸！父！”。奴仆怕主人，儿子可以亲近父亲。", en: "Verse 15 says believers received the Spirit of adoption, by whom they cry “Abba! Father!” A slave fears a master; a child can come near to a father." }
 ---
 
 ## 不定罪了（1–4 节） | No condemnation (verses 1–4)

@@ -58,6 +58,13 @@ check:
       - { zh: "先讲信徒的本分，再讲神的恩典", en: "The believers' duties, then God's grace" }
     answer: 0
     explain: { zh: "3–14 节是赞美，15–23 节是祷告。信徒的生活要到第 4 章才讲。", en: "Verses 3–14 are praise and 15–23 are prayer. The believers' way of life comes only in chapter 4." }
+  - q: { zh: "按第 4 节，神是在什么时候拣选了信徒？", en: "According to verse 4, when did God choose believers?" }
+    options:
+      - { zh: "创立世界以前", en: "Before the foundation of the world" }
+      - { zh: "信徒受洗的那一天", en: "On the day they were baptized" }
+      - { zh: "信徒行善满了以后", en: "After they had done enough good works" }
+    answer: 0
+    explain: { zh: "第 4 节说神“从创立世界以前，在基督里拣选了我们”，使我们在他面前成为圣洁。拣选在先，圣洁的生活在后。", en: "Verse 4 says God chose us in Christ before the foundation of the world, so that we would be holy before him. The choosing comes first, and the holy life follows." }
 ---
 
 ## 问安（1–2 节） | Greeting (verses 1–2)

@@ -58,6 +58,13 @@ check:
       - { zh: "能少受一些苦楚", en: "Less suffering" }
     answer: 0
     explain: { zh: "保罗两次说到“放胆”。他带着锁链，求的仍然是把福音讲明，没有提自己的处境。", en: "Paul speaks of boldness twice. In chains, he still asks to make the gospel plain and says nothing of his own situation." }
+  - q: { zh: "按第 4 节，保罗怎样吩咐作父亲的？", en: "According to verse 4, what does Paul tell fathers?" }
+    options:
+      - { zh: "不要惹儿女的气，照主的教训养育他们", en: "Raise them in the Lord's instruction and do not provoke them" }
+      - { zh: "严厉管教儿女，让他们从小害怕父亲", en: "Discipline harshly so the children fear their father from early on" }
+      - { zh: "把教导儿女的事都交给教会和老师", en: "Leave teaching the children entirely to the church and teachers" }
+    answer: 0
+    explain: { zh: "第 4 节吩咐作父亲的“不要惹儿女的气”，要“照着主的教训和警戒养育他们”。前面 1–3 节先对儿女说话。", en: "Verse 4 tells fathers to raise their children in the discipline and instruction of the Lord, and not to provoke them. Verses 1–3 speak to the children first." }
 ---
 
 ## 儿女和父亲（1–4 节） | Children and fathers (verses 1–4)

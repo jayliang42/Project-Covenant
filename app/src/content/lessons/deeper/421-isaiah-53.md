@@ -58,6 +58,13 @@ check:
       - { zh: "诗到他的埋葬就结束", en: "The poem ends at his burial" }
     answer: 0
     explain: { zh: "8–9 节讲他的死和埋葬，10–12 节却说他要看见后裔，神要高举他。诗以高举开始，也以高举结束。", en: "Verses 8–9 tell of his death and grave, yet verses 10–12 say he will see offspring and God will exalt him. The poem begins and ends with exaltation." }
+  - q: { zh: "第 7 节怎样描写仆人受欺压时的样子？", en: "How does verse 7 describe the servant when he is oppressed?" }
+    options:
+      - { zh: "像羊羔被牵到宰杀之地，他不开口", en: "Like a lamb led to the slaughter, he did not open his mouth" }
+      - { zh: "他大声喊冤，求人为他伸冤", en: "He cried out loudly for someone to defend him" }
+      - { zh: "他起来反抗，与欺压他的人争战", en: "He rose up and fought those who oppressed him" }
+    answer: 0
+    explain: { zh: "第 7 节两次说他“不开口”，又说他“像羊羔被牵到宰杀之地”。腓利向埃提阿伯的太监讲的正是这一段（徒 8:32-35）。", en: "Verse 7 twice says he did not open his mouth, and compares him to a lamb led to the slaughter. In Acts 8:32–35 Philip explains this passage to the Ethiopian official." }
 ---
 
 ## 被高举的仆人（52:13–15） | The servant lifted up (52:13–15)

@@ -60,6 +60,13 @@ check:
       - { zh: "它们掌管着人一生的祸福", en: "They rule human fortunes" }
     answer: 0
     explain: { zh: "14–18 节说光体是神造的，是神摆在天空的，为要分昼夜、作记号、定节令。它们是受造之物。", en: "Verses 14–18 say the lights were made by God and set in the sky by God, to divide day from night and to mark signs and seasons. They are created things." }
+  - q: { zh: "第 31 节，神看着一切所造的，结论是什么？", en: "In verse 31, what does God conclude about everything he made?" }
+    options:
+      - { zh: "都甚好", en: "It was very good" }
+      - { zh: "还需要人去完成", en: "It still needed people to finish it" }
+      - { zh: "有好有坏", en: "Some was good, some bad" }
+    answer: 0
+    explain: { zh: "前几日神看着都说“好”。到第六日造完一切，第 31 节说“神看着一切所造的都甚好”。", en: "On the earlier days God saw that each work was good. After the sixth day, verse 31 says that everything he had made was very good." }
 ---
 
 ## 起初（1–2 节） | In the beginning (verses 1–2)

@@ -63,6 +63,13 @@ check:
       - { zh: "受过苦的人以后不再受苦", en: "Those who suffer once will not suffer again" }
     answer: 0
     explain: { zh: "耶稣说他们在天上的赏赐是大的，又说从前的先知也是这样被人逼迫。他没有应许逼迫会停止。", en: "Jesus says their reward in heaven is great and that the prophets before them were persecuted in the same way. He does not promise the persecution will stop." }
+  - q: { zh: "按第 1–2 节，耶稣在什么地方、对谁讲这些话？", en: "According to verses 1–2, where and to whom does Jesus speak these words?" }
+    options:
+      - { zh: "上了山，坐下，教训来到跟前的门徒", en: "He went up the mountain, sat down, and taught the disciples who came to him" }
+      - { zh: "在耶路撒冷的圣殿里，对祭司和文士讲", en: "In the Jerusalem temple, to the priests and scribes" }
+      - { zh: "在加利利海的一条船上，对岸上众人讲", en: "From a boat on the Sea of Galilee, to the crowd on shore" }
+    answer: 0
+    explain: { zh: "第 1–2 节说耶稣看见许多人，“就上了山，既已坐下，门徒到他跟前来”，他就开口教训他们。", en: "Verses 1–2 say that when Jesus saw the crowds he went up onto the mountain and sat down, his disciples came to him, and he taught them." }
 ---
 
 ## 上山坐下（1–2 节） | Up the mountain (verses 1–2)

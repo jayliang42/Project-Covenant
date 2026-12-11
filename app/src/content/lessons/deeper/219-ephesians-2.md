@@ -65,6 +65,13 @@ check:
       - { zh: "第 8 节“本乎恩”和第 9 节“行为”", en: "Verse 8, “by grace,” and verse 9, “works”" }
     answer: 0
     explain: { zh: "1–3 节和 11–12 节讲从前的光景，第 4 节和第 13 节各用一个转折词带出神所做的事。", en: "Verses 1–3 and 11–12 describe the past; verses 4 and 13 each turn to what God has done." }
+  - q: { zh: "按第 1 节，保罗说读者从前是什么光景？", en: "According to verse 1, what was the readers' condition before?" }
+    options:
+      - { zh: "死在过犯罪恶之中", en: "Dead in transgressions and sins" }
+      - { zh: "只是有些软弱，需要帮助", en: "Only somewhat weak and in need of help" }
+      - { zh: "已经靠行为接近了神", en: "Already near to God by their deeds" }
+    answer: 0
+    explain: { zh: "第 1 节说“你们死在过犯罪恶之中，他叫你们活过来”。死人不能自己活过来，所以第 8 节说得救是本乎恩。", en: "Verse 1 says they were dead in transgressions and sins, and God made them alive. The dead cannot raise themselves, which is why verse 8 says salvation is by grace." }
 ---
 
 ## 从前是死的（1–3 节） | Once dead (verses 1–3)
