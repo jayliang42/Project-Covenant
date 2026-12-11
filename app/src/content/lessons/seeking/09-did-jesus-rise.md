@@ -40,6 +40,13 @@ check:
       - { zh: "说妇女们天还黑，找错了坟墓", en: "Say that the women went to the wrong tomb in the dark" }
     answer: 1
     explain: { zh: "《马太福音》28:12-15 记下了这个说法。这个说法本身也承认坟墓是空的。", en: "Matthew 28:12–15 records this story. The story itself admits the tomb was empty." }
+  - q: { zh: "四福音书都说最先发现空坟墓的是谁？这一课为什么觉得这一点值得注意？", en: "Who do all four Gospels say first found the tomb empty, and why does this lesson find that worth noting?" }
+    options:
+      - { zh: "妇女；当时妇女的证词常常不被看重", en: "Women; women's testimony was often given little weight then" }
+      - { zh: "彼得和约翰；他们是最有名的使徒", en: "Peter and John; they were the best-known apostles" }
+      - { zh: "看守的兵丁；他们是罗马的官方证人", en: "The guards; they were official Roman witnesses" }
+    answer: 0
+    explain: { zh: "这一课说，四福音书都说最先发现空坟墓的是妇女。在当时，妇女的证词常常不被看重，如果故事是编的，作者大概不会这样安排。", en: "The lesson notes that all four Gospels say women first found the tomb empty. At the time women's testimony was often given little weight, so someone inventing the story would probably not have told it this way." }
 further:
   - label: { zh: "复活与早期见证：文本史与历史研究边界", en: "Resurrection and Early Witnesses: Textual History and Historical Boundaries" }
     path: Bible_Timeline/复活与早期见证_文本史与历史研究边界.md

@@ -40,6 +40,13 @@ check:
       - { zh: "只是灵魂得自由的一个比喻", en: "Only as a metaphor for the soul set free" }
     answer: 0
     explain: { zh: "马大说：“我知道在末日复活的时候，他必复活”（约 11:24）。但以理书 12:2 也讲到末日的复活。", en: "Martha said, “I know that he will rise again in the resurrection at the last day” (John 11:24). Daniel 12:2 also speaks of resurrection at the end." }
+  - q: { zh: "妇女们回来报信说耶稣复活了，使徒起初怎样反应？", en: "When the women reported that Jesus had risen, how did the apostles first react?" }
+    options:
+      - { zh: "以为是胡言，不相信", en: "They thought it was nonsense and did not believe" }
+      - { zh: "立刻相信，欢喜地去传扬", en: "They believed at once and went out joyfully to tell others" }
+      - { zh: "去告诉祭司长和官长", en: "They went to tell the chief priests and rulers" }
+    answer: 0
+    explain: { zh: "路加记载，妇女们回来报信，“使徒以为是胡言，就不相信”（路 24:11）。这一课用它说明，门徒自己起初也不信。", en: "Luke records that when the women reported it, the apostles thought their words were nonsense and did not believe them (Luke 24:11). The lesson uses this to show that the disciples themselves did not believe at first." }
 sources:
   - label: { zh: "弗雷泽《金枝》1922 年节本（古腾堡计划）", en: "Frazer, The Golden Bough, 1922 abridged edition (Project Gutenberg)" }
     url: "https://www.gutenberg.org/ebooks/3623"

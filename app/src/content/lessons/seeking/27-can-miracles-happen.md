@@ -40,6 +40,13 @@ check:
       - { zh: "圣经从来没有提到过神迹", en: "The Bible never mentions miracles" }
     answer: 0
     explain: { zh: "见马太福音 24:24。约翰福音说，记下神迹的目的，是叫人信耶稣是基督（约 20:31）。", en: "See Matthew 24:24. John's Gospel says the signs were written down so that people would believe that Jesus is the Christ (John 20:31)." }
+  - q: { zh: "这一课说，一件神迹可信不可信，很大程度上取决于什么？", en: "According to this lesson, what largely decides whether a miracle report is credible?" }
+    options:
+      - { zh: "原来是否认为有神", en: "Whether one already thinks there is a God" }
+      - { zh: "讲述的人读书多不多", en: "How educated the person telling it is" }
+      - { zh: "事情发生在哪一个国家", en: "Which country it happened in" }
+    answer: 0
+    explain: { zh: "这一课引斯坦福哲学百科说，一件神迹可信不可信，很大程度上取决于你原来是否认为有神。如果有神，问题就变成某一个具体的神迹有没有足够的证据。", en: "The lesson cites the Stanford Encyclopedia of Philosophy: whether a miracle report is credible depends largely on whether one already thinks there is a God. If there is, the question becomes whether a particular miracle has enough evidence." }
 sources:
   - label: { zh: "神迹（斯坦福哲学百科，Larmer）", en: "Miracles (Stanford Encyclopedia of Philosophy, Larmer)" }
     url: "https://plato.stanford.edu/entries/miracles/"

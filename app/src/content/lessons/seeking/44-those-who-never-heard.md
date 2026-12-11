@@ -40,6 +40,13 @@ check:
       - { zh: "传福音的必要", en: "The need to preach the gospel" }
     answer: 2
     explain: { zh: "保罗说，人未曾信他，怎能求他呢？未曾听见他，怎能信他呢？没有传道的，怎能听见呢？若没有奉差遣，怎能传道呢？（罗 10:14-15）所以他看重差派人去传福音。", en: "Paul asks how people can call on one they have not believed, believe one they have not heard, or hear without a preacher, and how preachers go unless sent (Romans 10:14-15). So he stresses sending people with the gospel." }
+  - q: { zh: "彼得在使徒行传 10 章说，各国中什么样的人为主所悦纳？", en: "In Acts 10, what kind of people does Peter say are acceptable to God in every nation?" }
+    options:
+      - { zh: "敬畏主、行义的人", en: "Those who fear him and do what is right" }
+      - { zh: "出生在犹太家庭的人", en: "Those born into Jewish families" }
+      - { zh: "住在耶路撒冷的人", en: "Those who live in Jerusalem" }
+    answer: 0
+    explain: { zh: "彼得说：“神是不偏待人。原来，各国中那敬畏主、行义的人都为主所悦纳”（徒 10:34-35）。这一课用它说明神公义，也不偏待人。", en: "Peter says that God shows no partiality, and in every nation whoever fears him and does what is right is acceptable to him (Acts 10:34-35). The lesson uses this to show that God is just and impartial." }
 sources:
   - label: { zh: "没有听过福音之人的命运（维基百科）", en: "Fate of the unlearned (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Fate_of_the_unlearned"

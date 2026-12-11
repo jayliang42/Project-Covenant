@@ -40,6 +40,13 @@ check:
       - { zh: "提摩太、提多、路加", en: "Timothy, Titus and Luke" }
     answer: 1
     explain: { zh: "加拉太书 2:9 说，那称为教会柱石的雅各、矶法、约翰，知道所赐给保罗的恩典，就向他和巴拿巴用右手行相交之礼。耶路撒冷的使徒承认了保罗传的福音。", en: "Galatians 2:9: James, Cephas and John, reputed to be pillars, recognized the grace given to Paul and gave him and Barnabas the right hand of fellowship. The Jerusalem apostles affirmed Paul's gospel." }
+  - q: { zh: "保罗说他第一次上耶路撒冷见了谁？", en: "Whom does Paul say he saw on his first visit to Jerusalem?" }
+    options:
+      - { zh: "彼得和主的兄弟雅各", en: "Peter and James the Lord's brother" }
+      - { zh: "大祭司和公会的人", en: "The high priest and the council" }
+      - { zh: "迦玛列和他的门生", en: "Gamaliel and his students" }
+    answer: 0
+    explain: { zh: "保罗说，过了三年他上耶路撒冷去见彼得，和他同住了十五天，也见了主的兄弟雅各（加 1:18-19）。这一课用它说明，保罗认识亲眼见过耶稣的人。", en: "Paul says that three years later he went up to Jerusalem to visit Peter, stayed with him fifteen days, and also saw James the Lord's brother (Galatians 1:18-19). The lesson uses this to show that Paul knew people who had seen Jesus." }
 sources:
   - label: { zh: "尼采《敌基督》第 42 节（英译）", en: "Nietzsche, The Antichrist, §42 (English translation)" }
     url: "https://monadnock.net/nietzsche/antichrist-42.html"

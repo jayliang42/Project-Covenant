@@ -49,6 +49,13 @@ check:
       - { zh: "是他前世犯了罪，今生受报", en: "Sin in a past life" }
     answer: 1
     explain: { zh: "门徒问这人生来瞎眼是谁犯了罪，是这人还是他父母。耶稣说，也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来（约 9:2-3）。耶稣拒绝了用因果报应解释苦难。", en: "The disciples asked whether this man or his parents sinned, causing his blindness. Jesus said neither, but that God's works might be shown in him (John 9:2-3). Jesus rejected explaining suffering as karmic payback." }
+  - q: { zh: "有人说施洗约翰是以利亚转世。路加怎样描写约翰？", en: "Some say John the Baptist was Elijah reborn. How does Luke describe John?" }
+    options:
+      - { zh: "带着以利亚的心志能力", en: "Coming in the spirit and power of Elijah" }
+      - { zh: "就是以利亚本人投胎", en: "Elijah himself reborn" }
+      - { zh: "是以利亚的亲生儿子", en: "Elijah's own son" }
+    answer: 0
+    explain: { zh: "这一课说，有人引用耶稣说约翰“就是那应当来的以利亚”（太 11:14）来讲轮回。可是路加说约翰是带着“以利亚的心志能力”（路 1:17）。", en: "The lesson says some cite Jesus' words that John is the Elijah who was to come (Matthew 11:14) as evidence of reincarnation. But Luke says John came in the spirit and power of Elijah (Luke 1:17)." }
 ---
 
 ## 轮回和业报说的是什么 | What rebirth and karma teach

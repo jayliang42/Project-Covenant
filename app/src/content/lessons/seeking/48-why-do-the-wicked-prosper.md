@@ -40,6 +40,13 @@ check:
       - { zh: "他已经忘记了应许", en: "He forgot his promise" }
     answer: 1
     explain: { zh: "彼得后书 3:9 说，主所应许的尚未成就，是因为他宽容你们，不愿有一人沉沦，愿人人都悔改。", en: "2 Peter 3:9: what looks like delay in the Lord's promise is his patience toward you, for he wants everyone to come to repentance and none to perish." }
+  - q: { zh: "诗篇 73 篇的作者最后发现最宝贵的是什么？", en: "What does the writer of Psalm 73 finally find most precious?" }
+    options:
+      - { zh: "神自己是他的福分", en: "God himself is his portion" }
+      - { zh: "他终于也发了财", en: "He finally became rich too" }
+      - { zh: "恶人都已经灭亡", en: "The wicked have all perished" }
+    answer: 0
+    explain: { zh: "诗人最后说：“除你以外，在天上我有谁呢？……神是我心里的力量，又是我的福分，直到永远”（诗 73:25-26）。这一课说，他发现最宝贵的是神自己。", en: "The psalmist ends by saying that he has no one in heaven but God, and that God is the strength of his heart and his portion forever (Psalm 73:25-26). The lesson says he found that God himself is most precious." }
 ---
 
 ## 圣经里的人也问过 | People in Scripture asked too

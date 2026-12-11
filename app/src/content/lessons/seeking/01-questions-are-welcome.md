@@ -47,6 +47,13 @@ check:
       - { zh: "年轻人的怀疑和年长者的怀疑", en: "The doubts of the young and the doubts of the old" }
     answer: 0
     explain: { zh: "找借口的怀疑并不想知道答案；求真的怀疑觉得这件事重要，所以认真查考证据。这条路径是为第二种人准备的。", en: "Doubt as an excuse does not want an answer; doubt that seeks the truth thinks the matter important and examines the evidence. This path is written for the second kind." }
+  - q: { zh: "多马说不看见钉痕总不信，八天后耶稣怎样对待他？", en: "Thomas said he would not believe without seeing the nail marks. How did Jesus treat him eight days later?" }
+    options:
+      - { zh: "没有赶走他，叫他伸过指头来摸自己的手", en: "He did not send him away, and told him to put out his finger and see his hands" }
+      - { zh: "责备他信心太小，叫他离开门徒的群体", en: "He rebuked his small faith and sent him away from the disciples" }
+      - { zh: "没有理会他，只向别的门徒显现说话", en: "He ignored him and spoke only to the other disciples" }
+    answer: 0
+    explain: { zh: "《约翰福音》20 章说，八天后耶稣再次显现。他没有赶走多马，对他说：“伸过你的指头来，摸我的手。”", en: "John 20 says that eight days later Jesus appeared again. He did not send Thomas away, and told him to put his finger there and see his hands." }
 further:
   - label: { zh: "《求真寻道：约翰福音研经问答》使用指南", en: "John Study & Inquiry Guide" }
     path: Book_Studies/求真寻道_约翰福音研经问答_使用指南.md

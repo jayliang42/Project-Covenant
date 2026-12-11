@@ -40,6 +40,13 @@ check:
       - { zh: "受害者自己", en: "The victim" }
     answer: 1
     explain: { zh: "罗马书 12:19 说，亲爱的弟兄，不要自己伸冤，宁可让步，听凭主怒，因为经上记着：主说，伸冤在我，我必报应。咒诅诗把愤怒交给神，没有自己动手报复。", en: "Romans 12:19: leave room for God's wrath instead of avenging yourselves, for it is written, vengeance is mine, I will repay, says the Lord. The imprecatory psalms hand anger to God instead of taking revenge." }
+  - q: { zh: "这一课指出，这些求报应的祷告是向谁说的？", en: "According to this lesson, to whom are these prayers for vengeance spoken?" }
+    options:
+      - { zh: "向神说的，求神来审判", en: "To God, asking him to judge" }
+      - { zh: "向仇敌当面说的，要吓退他们", en: "To the enemies' faces, to frighten them off" }
+      - { zh: "向众人宣告的，号召大家报仇", en: "To the people, calling them to take revenge" }
+    answer: 0
+    explain: { zh: "这一课说，这些祷告是向神说的，求神来审判，诗人没有说要自己动手。“耶和华啊，你是伸冤的神”（诗 94:1）。新约也说：“伸冤在我，我必报应”（罗 12:19）。", en: "The lesson says these prayers are spoken to God, asking him to judge; the psalmist does not say he will act himself. Psalm 94:1 calls Yahweh the God to whom vengeance belongs, and the New Testament says vengeance belongs to the Lord (Romans 12:19)." }
 sources:
   - label: { zh: "Felix Just，“《时辰祈祷》省略的诗篇”（Catholic Resources）", en: "Felix Just, “Psalter Omissions in the Liturgy of the Hours” (Catholic Resources)" }
     url: "https://1981.catholic-resources.org/LoH/Psalter-Omissions.html"

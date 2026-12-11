@@ -45,6 +45,13 @@ check:
       - { zh: "天主教准许敬祖礼，多数新教改用别的方式纪念", en: "Catholics permit ancestral rites; most Protestants remember in other ways" }
     answer: 2
     explain: { zh: "各教会都同意两点：要孝敬父母、纪念先人；敬拜只归给神。分歧在于某个具体动作算是表达敬意，还是算敬拜。", en: "All churches agree on two points: parents are to be honoured and the dead remembered, and worship belongs to God alone. They differ on whether a particular act expresses respect or amounts to worship." }
+  - q: { zh: "耶稣说“爱父母过于爱我的，不配作我的门徒”。这一课怎样解释这句话？", en: "Jesus said that whoever loves father or mother more than him is not worthy of him. How does this lesson explain the saying?" }
+    options:
+      - { zh: "神在人心里的位置要在一切之上", en: "God's place in a person's heart is above everything" }
+      - { zh: "信了耶稣就要离开父母、不再来往", en: "Believers must leave their parents and cut off contact" }
+      - { zh: "父母反对的事，信徒一律不可听从", en: "Believers must refuse anything their parents object to" }
+    answer: 0
+    explain: { zh: "这一课说，这句话的意思是神在人心里的位置要在一切之上，包括最亲的人。大多数时候，爱神和爱父母并不冲突；即使不同意父母的要求，仍然可以说话恭敬，照常尽儿女的责任。", en: "The lesson says the saying means God's place in a person's heart is above everything, the closest family included. Most of the time loving God and loving parents do not conflict, and even when one cannot agree with parents one can still speak respectfully and keep caring for them." }
 further:
   - label: { zh: "十诫", en: "The Ten Commandments" }
     path: Bible_Timeline/Ten_Commandments_Bilingual.md

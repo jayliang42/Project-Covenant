@@ -40,6 +40,13 @@ check:
       - { zh: "只赦免第一次犯的罪", en: "Forgive only first offenses" }
     answer: 0
     explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。", en: "1 John 1:9: if we confess our sins, he is faithful and just to forgive us and cleanse us from all unrighteousness." }
+  - q: { zh: "有人会问“可以仍在罪中、叫恩典显多吗”。这一课说这说明保罗传的恩典怎样？", en: "Some asked whether they could go on sinning so that grace might abound. What does this lesson say that shows about the grace Paul preached?" }
+    options:
+      - { zh: "确实白白赐下，听的人才会这样问", en: "It really was given freely, which is why people asked" }
+      - { zh: "要靠行为换来，所以没人这样问", en: "It had to be earned by works, so no one asked" }
+      - { zh: "只给犹太人，外邦人不能领受", en: "It was only for Jews and not for Gentiles" }
+    answer: 0
+    explain: { zh: "这一课说，保罗所传的恩典，确实让人听了会以为“那就可以随便了”。如果他传的是靠行为得救，就不会有人这样问。", en: "The lesson says the grace Paul preached really could make people think anything goes. If he had preached salvation by works, no one would have asked this question." }
 ---
 
 ## 保罗自己提出的问题 | A question Paul raised himself

@@ -40,6 +40,13 @@ check:
       - { zh: "基督徒都认为这个问题不重要，不必讨论", en: "Christians think it unimportant and not worth discussing" }
     answer: 0
     explain: { zh: "有人认为地球很年轻，有人接受地球很古老，也有人接受进化是神创造的方式。这些看法都承认神是创造主。", en: "Some believe the earth is young, some accept that it is very old, and some accept evolution as the way God created. All of these views hold that God is the Creator." }
+  - q: { zh: "今天研究科学史的学者大多怎样看“科学与宗教冲突论”？", en: "How do most historians of science today view the “conflict thesis” about science and religion?" }
+    options:
+      - { zh: "认为它把历史讲得太简单了", en: "That it makes the history too simple" }
+      - { zh: "认为它完全准确，已有定论", en: "That it is entirely accurate and settled" }
+      - { zh: "认为科学家大多是无神论者", en: "That most scientists have been atheists" }
+    answer: 0
+    explain: { zh: "这一课说，“冲突论”在 19 世纪后期流行起来，今天研究科学史的学者大多认为它把历史讲得太简单了。近代科学的许多开创者，例如开普勒、波义耳、牛顿，都是有信仰的人。", en: "The lesson says the “conflict thesis” spread in the late nineteenth century, and most historians of science today think it makes the history too simple. Many founders of modern science, such as Kepler, Boyle and Newton, were people of faith." }
 further:
   - label: { zh: "从三一之爱看创造（一）（双语讲道研读笔记）", en: "Creation from Triune Love, Part 1 (Bilingual Study)" }
     path: Bilingual_Notes/2026-01-28_Wednesday_Creation_from_Triune_Love_Part_1.md

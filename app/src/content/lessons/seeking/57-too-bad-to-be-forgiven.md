@@ -40,6 +40,13 @@ check:
       - { zh: "请他们原谅他就好", en: "Asked them to forgive him" }
     answer: 0
     explain: { zh: "撒该对耶稣说，他要把所有的一半给穷人，若讹诈了谁，就还他四倍（路 19:8）。蒙赦免以后，他主动去弥补过去的伤害。", en: "Zacchaeus told Jesus he would give half his goods to the poor and repay fourfold anyone he had defrauded (Luke 19:8). Forgiven, he set out to repair past harm." }
+  - q: { zh: "玛拿西王拜偶像、流无辜人的血，后来在急难中恳求神，结果怎样？", en: "King Manasseh worshiped idols and shed innocent blood. When he later pleaded with God in distress, what happened?" }
+    options:
+      - { zh: "神允准他的祈求，垂听他的祷告", en: "God accepted his plea and heard his prayer" }
+      - { zh: "神没有理会他，任凭他灭亡", en: "God ignored him and left him to perish" }
+      - { zh: "神要他先献一千只牛才听", en: "God required a thousand bulls before listening" }
+    answer: 0
+    explain: { zh: "这一课说，玛拿西王拜偶像，流了许多无辜人的血（王下 21:16）。可是他在急难中恳求神，“耶和华就允准他的祈求，垂听他的祷告”（代下 33:13）。", en: "The lesson says King Manasseh worshiped idols and shed much innocent blood (2 Kings 21:16). Yet when he pleaded with God in his distress, God accepted his plea and heard his prayer (2 Chronicles 33:13)." }
 ---
 
 ## 圣经里做过很坏的事的人 | People in Scripture who did terrible things

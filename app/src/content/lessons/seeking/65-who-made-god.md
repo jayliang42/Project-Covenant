@@ -40,6 +40,13 @@ check:
       - { zh: "天上地上能看见和不能看见的万物", en: "All things in heaven and earth, visible and invisible" }
     answer: 2
     explain: { zh: "歌罗西书 1:16 说，万有都是靠他造的，无论是天上的、地上的、能看见的、不能看见的。被造的是万物，造物主自己不在被造之列。", en: "Colossians 1:16: by him all things were created, in heaven and on earth, visible and invisible. All things are created; the Creator himself is not among them." }
+  - q: { zh: "神向摩西介绍自己时说了什么？", en: "How did God introduce himself to Moses?" }
+    options:
+      - { zh: "我是自有永有的", en: "I AM WHO I AM" }
+      - { zh: "我是众神中最大的", en: "I am the greatest of the gods" }
+      - { zh: "我是你们祖先造出来的", en: "I was made by your ancestors" }
+    answer: 0
+    explain: { zh: "神向摩西介绍自己：“我是自有永有的”（出 3:14）。这一课说，神的存在不靠别的什么。", en: "God introduced himself to Moses as I AM WHO I AM (Exodus 3:14). The lesson says God's existence does not depend on anything else." }
 ---
 
 ## 一个好问题 | A good question

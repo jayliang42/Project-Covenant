@@ -45,6 +45,13 @@ check:
       - { zh: "他不回答，被鞭打后释放", en: "He was silent, flogged and freed" }
     answer: 0
     explain: { zh: "耶稣还引用了但以理书 7 章“人子驾云而来”的话。在公会看来，这是僭妄的话。", en: "Jesus also drew on Daniel 7, the Son of Man coming with the clouds. To the council this was blasphemy." }
+  - q: { zh: "复活以后多马对耶稣说“我的主！我的神！”。这一课指出耶稣怎样回应？", en: "After the resurrection Thomas said to Jesus, “My Lord and my God!” How does this lesson say Jesus responded?" }
+    options:
+      - { zh: "没有纠正他，接受了这样的称呼", en: "He did not correct him and accepted the words" }
+      - { zh: "立刻阻止他，说自己只是一个人", en: "He stopped him at once, saying he was only a man" }
+      - { zh: "责备他说了僭妄的话，叫他悔改", en: "He rebuked him for blasphemy and told him to repent" }
+    answer: 0
+    explain: { zh: "这一课说，犹太人只敬拜神。多马说“我的主！我的神！”，耶稣没有纠正他（约 20:28）。使徒行传里有人要拜彼得和巴拿巴，他们立刻阻止。", en: "The lesson notes that Jews worshiped God alone. When Thomas said these words, Jesus did not correct him (John 20:28). In Acts, when people tried to worship Peter and Barnabas, they stopped them at once." }
 further:
   - label: { zh: "历史与考古旁证索引", en: "Index of Historical and Archaeological Evidence" }
     path: Bible_Timeline/史料与考古旁证索引.md

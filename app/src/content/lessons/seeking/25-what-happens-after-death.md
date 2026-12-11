@@ -45,6 +45,13 @@ check:
       - { zh: "所有基督徒对此的看法完全一样，历来没有分歧", en: "All Christians agree and always have" }
     answer: 1
     explain: { zh: "各传统都同意：最终的盼望是身体复活和新天新地。", en: "All traditions agree that the final hope is the resurrection of the body and a new heaven and earth." }
+  - q: { zh: "按这一课，各传统都同意基督徒最终的盼望是什么？", en: "According to this lesson, what final Christian hope do all traditions agree on?" }
+    options:
+      - { zh: "身体复活，和新天新地", en: "The resurrection of the body and a new heaven and earth" }
+      - { zh: "灵魂永远离开身体，住在天上", en: "The soul leaving the body forever to live in heaven" }
+      - { zh: "死后转世，在世上重新开始", en: "Being reborn after death to start again on earth" }
+    answer: 0
+    explain: { zh: "这一课说，各传统都同意，基督徒最终的盼望是身体复活，和新天新地；灵魂永远离开身体并不是终点。", en: "The lesson says all traditions agree that the final Christian hope is the resurrection of the body and a new heaven and earth; the soul leaving the body forever is not the end point." }
 sources:
   - label: { zh: "《天主教教理》1030–1032：最后的炼净（梵蒂冈）", en: "Catechism of the Catholic Church 1030–1032: The Final Purification, or Purgatory (Vatican)" }
     url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.html"

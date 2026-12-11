@@ -45,6 +45,13 @@ check:
       - { zh: "能说明写作特点，不能代替个人的判断", en: "Shows its features but cannot replace your judgment" }
     answer: 2
     explain: { zh: "抄本多、写得早，说明今天的文本接近原来写下的；内容是否真实，要另外查证和判断。", en: "Many early copies show that today's text is close to what was first written. Whether the content is true has to be checked and judged separately." }
+  - q: { zh: "这一课说，基督信仰押在哪一件事上？", en: "According to this lesson, what does the Christian faith rest on?" }
+    options:
+      - { zh: "耶稣的死和复活这件历史事件", en: "The historical event of Jesus' death and resurrection" }
+      - { zh: "一套关于修身养性的道德教训", en: "A set of moral teachings on self-cultivation" }
+      - { zh: "一位先知在山上得到的异象", en: "A vision a prophet received on a mountain" }
+    answer: 0
+    explain: { zh: "这一课说，基督信仰的中心是一件历史事件：耶稣的死和复活。保罗写道，复活的基督一时显给五百多弟兄看，其中一大半当时还在（林前 15:6）。", en: "The lesson says the center of the Christian faith is a historical event: Jesus' death and resurrection. Paul writes that the risen Christ appeared to more than five hundred brothers at once, most of whom were still alive (1 Corinthians 15:6)." }
 further:
   - label: { zh: "圣经是怎样传到我们手中的", en: "How the Bible Came to Us" }
     path: Bible_Timeline/How_the_Bible_Came_to_Us_Bilingual.md

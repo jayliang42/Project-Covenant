@@ -40,6 +40,13 @@ check:
       - { zh: "未尝不显出证据，常施恩惠", en: "Did not leave himself without witness, doing good" }
     answer: 2
     explain: { zh: "保罗在路司得说，神在从前的世代任凭万国各行其道，然而为自己未尝不显出证据来，就如常施恩惠，从天降雨，赏赐丰年（徒 14:16-17）。", en: "At Lystra Paul said that in past generations God let the nations go their own ways, yet he did not leave himself without witness, doing good, giving rain and fruitful seasons (Acts 14:16-17)." }
+  - q: { zh: "彼得后书 3 章怎样讲神的时间？", en: "What does 2 Peter 3 say about God's time?" }
+    options:
+      - { zh: "主看一日如千年，千年如一日", en: "With the Lord one day is as a thousand years" }
+      - { zh: "神的时间表已经全部告诉人了", en: "God has told people his whole timetable" }
+      - { zh: "神早已忘记了自己的应许", en: "God has long forgotten his promise" }
+    answer: 0
+    explain: { zh: "彼得说：“主看一日如千年，千年如一日”（彼后 3:8）。他又说，神迟延审判，是因为他“宽容你们”（彼后 3:9）。这一课说，我们觉得漫长的时间，在神看来不一样。", en: "Peter says that with the Lord one day is as a thousand years and a thousand years as one day (2 Peter 3:8), and that God delays because he is patient with us (2 Peter 3:9). The lesson says time that feels long to us looks different to God." }
 ---
 
 ## 时候满足 | The fullness of the time

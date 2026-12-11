@@ -40,6 +40,13 @@ check:
       - { zh: "只要自己感觉好就可以了", en: "Whatever feels good" }
     answer: 0
     explain: { zh: "见路加福音 9:23 和马太福音 11:28。圣经两方面都讲。", en: "See Luke 9:23 and Matthew 11:28. The Bible speaks of both." }
+  - q: { zh: "这一课说，“你信是因为你想信”这个说法，还可以怎样用？", en: "According to this lesson, how else can the claim “you believe because you want to” be used?" }
+    options:
+      - { zh: "同样可以用在不信的人身上", en: "It can be turned on unbelievers too" }
+      - { zh: "只能用来证明神不存在", en: "It can only prove that God does not exist" }
+      - { zh: "只适用于心理学家自己", en: "It applies only to psychologists themselves" }
+    answer: 0
+    explain: { zh: "这一课说，愿望可以往两个方向推。哲学家内格尔本人不信神，他写过自己希望无神论是真的。所以双方都应该问自己：我的愿望有没有影响我怎样看证据？", en: "The lesson says wishes can push both ways. The philosopher Thomas Nagel, who does not believe in God, wrote that he wants atheism to be true. So both sides should ask whether their wishes shape how they see the evidence." }
 sources:
   - label: { zh: "《一个幻觉的未来》（维基百科）", en: "The Future of an Illusion (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/The_Future_of_an_Illusion"

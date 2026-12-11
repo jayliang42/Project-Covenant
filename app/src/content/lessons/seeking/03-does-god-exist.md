@@ -42,6 +42,13 @@ check:
       - { zh: "借着受造之物和良知，也借着先知、圣经和基督", en: "Through creation and conscience, and through prophets, Scripture and Christ" }
     answer: 2
     explain: { zh: "《诗篇》19 篇和《罗马书》1–2 章讲受造界与良心的见证，而《约翰福音》1:18 与《希伯来书》1:1-2 宣告神在耶稣基督里把自己清楚显明出来。", en: "Psalm 19 and Romans 1–2 speak of the witness of creation and conscience, and John 1:18 and Hebrews 1:1–2 declare that God has made himself clearly known in Jesus Christ." }
+  - q: { zh: "这一课用烧开水的例子说明什么？", en: "What does this lesson use the example of boiling water to show?" }
+    options:
+      - { zh: "弄懂了自然的机制，并不能排除有创造主", en: "Understanding how nature works does not rule out a Creator" }
+      - { zh: "科学的解释都不可靠，只能单单靠信心", en: "Scientific explanations are unreliable, so only faith counts" }
+      - { zh: "水烧开以后，物理定律就不再起作用了", en: "Once the water boils, physical laws stop applying" }
+    answer: 0
+    explain: { zh: "科学能说明水怎样因分子运动而沸腾，“有人想泡茶”能说明这壶水为什么被烧开。两种解释可以同时成立，所以弄懂了自然界的机制，并不能因此排除创造主。", en: "Science explains how the water boils through molecular motion, and “someone wanted tea” explains why the kettle was put on. Both explanations stand together, so understanding the mechanism does not rule out a Creator." }
 further:
   - label: { zh: "《游子吟：永恒在召唤》全书解读与阅读指南", en: "Song of a Wanderer Reading Guide" }
     path: Book_Studies/游子吟_永恒在召唤_全书解读与阅读指南.md

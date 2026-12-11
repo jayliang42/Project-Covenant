@@ -47,6 +47,13 @@ check:
       - { zh: "让人在六道中不断轮回", en: "Endless cycles of rebirth" }
     answer: 1
     explain: { zh: "启示录 21:4 说，神要擦去他们一切的眼泪，不再有死亡，也不再有悲哀、哭号、疼痛，因为以前的事都过去了。基督教对苦的盼望是神亲手医治和更新。", en: "Revelation 21:4: he will wipe away every tear; death will be no more, nor mourning, crying or pain, for the former things have passed away. The Christian hope for suffering is God's own healing and renewal." }
+  - q: { zh: "这一课说，圣经认为苦最深的根源是什么？", en: "According to this lesson, what does the Bible see as the deepest root of suffering?" }
+    options:
+      - { zh: "人和神关系的破裂", en: "The broken relationship between people and God" }
+      - { zh: "人前世所造的业", en: "Karma from former lives" }
+      - { zh: "人心里的各种欲望", en: "The many desires in the human heart" }
+    answer: 0
+    explain: { zh: "这一课说，两种看法都注意到人的欲望和苦有关系，圣经也说私欲会生出罪来（雅 1:15）。可是圣经认为，苦最深的根源是人和神关系的破裂。", en: "The lesson says both traditions see a link between desire and suffering, and the Bible too says desire gives birth to sin (James 1:15). Yet the Bible holds that the deepest root of suffering is the broken relationship between people and God." }
 ---
 
 ## 佛教怎样讲苦 | How Buddhism speaks of suffering

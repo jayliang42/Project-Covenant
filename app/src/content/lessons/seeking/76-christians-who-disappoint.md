@@ -40,6 +40,13 @@ check:
       - { zh: "他们是在自欺", en: "They deceive themselves" }
     answer: 2
     explain: { zh: "约翰一书 1:8 说，我们若说自己无罪，便是自欺，真理不在我们心里了。基督徒也是罪人，失望是可以理解的。", en: "1 John 1:8: if we say we have no sin, we deceive ourselves and the truth is not in us. Christians are sinners too, so disappointment is understandable." }
+  - q: { zh: "这一课用“有病的人才用得着医生”说明教会是怎样的地方？", en: "What does this lesson use the saying that the sick need a doctor to show about the church?" }
+    options:
+      - { zh: "聚集知道自己有病、需要医治的人", en: "A gathering of people who know they are sick and need healing" }
+      - { zh: "只接纳生活上完全没有毛病的好人", en: "A place that accepts only people with no faults" }
+      - { zh: "让人在外面表现得好看的地方", en: "A place for looking good in front of others" }
+    answer: 0
+    explain: { zh: "有人批评耶稣和税吏、罪人一起吃饭，耶稣说：“康健的人用不着医生，有病的人才用得着”（可 2:17）。这一课说，教会里聚集的，是知道自己有病、需要医治的人。", en: "When people criticized Jesus for eating with tax collectors and sinners, he said that the healthy do not need a doctor and the sick do (Mark 2:17). The lesson says the church gathers people who know they are sick and need healing." }
 ---
 
 ## 失望是真实的 | The disappointment is real

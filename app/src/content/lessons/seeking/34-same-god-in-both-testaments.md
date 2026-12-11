@@ -40,6 +40,13 @@ check:
       - { zh: "旧约和新约同样重要，二者不可分开", en: "Both testaments matter equally and belong together" }
     answer: 1
     explain: { zh: "他大约在 144 年被罗马的教会开除，教父们写书反驳他，例如特土良的《驳马吉安》。", en: "He was excommunicated by the church in Rome around 144, and church fathers wrote against him, for example Tertullian's Against Marcion." }
+  - q: { zh: "约拿为什么逃避神的差遣？", en: "Why did Jonah run from God's call?" }
+    options:
+      - { zh: "他知道神有怜悯，会后悔不降灾", en: "He knew God was merciful and would relent from the disaster" }
+      - { zh: "他害怕尼尼微城的人会杀害他", en: "He feared the people of Nineveh would kill him" }
+      - { zh: "他觉得自己口才不好，说不出话", en: "He thought he spoke too poorly to deliver it" }
+    answer: 0
+    explain: { zh: "约拿说：“我知道你是有恩典、有怜悯的神，不轻易发怒，有丰盛的慈爱，并且后悔不降所说的灾”（拿 4:2）。这一课用它说明，旧约里的神也是有怜悯的神。", en: "Jonah says he knew God was gracious and merciful, slow to anger, abounding in love, and ready to relent from disaster (Jonah 4:2). The lesson uses this to show that the God of the Old Testament is merciful too." }
 sources:
   - label: { zh: "特土良《驳马吉安》五卷（CCEL）", en: "Tertullian, Five Books Against Marcion (CCEL)" }
     url: "https://ccel.org/ccel/tertullian/against_marcion"

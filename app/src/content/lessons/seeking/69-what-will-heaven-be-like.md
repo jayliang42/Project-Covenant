@@ -40,6 +40,13 @@ check:
       - { zh: "永远一直坐在云上弹琴唱歌", en: "Sitting on clouds playing harps forever" }
     answer: 0
     explain: { zh: "以赛亚书 65:21-22 说，他们要建造房屋，自己居住；栽种葡萄园，吃其中的果子；我选民亲手劳碌得来的必长久享用。新天新地里有工作，也有享受。", en: "Isaiah 65:21-22: they will build houses and live in them, plant vineyards and eat their fruit; my chosen will long enjoy the work of their hands. The new creation includes work and enjoyment." }
+  - q: { zh: "启示录 22 章说神的仆人在那里要做什么？", en: "According to Revelation 22, what will God's servants do there?" }
+    options:
+      - { zh: "事奉他，也要见他的面", en: "Serve him and see his face" }
+      - { zh: "整天睡觉，不用再做什么", en: "Sleep all day with nothing to do" }
+      - { zh: "各自回到自己的家乡", en: "Each return to his own homeland" }
+    answer: 0
+    explain: { zh: "启示录说：“他的仆人都要事奉他，也要见他的面”（启 22:3-4）。这一课说，那里也不是什么都不做。", en: "Revelation says his servants will serve him and see his face (Revelation 22:3-4). The lesson says that life there is not one of doing nothing." }
 ---
 
 ## 死后与基督同在 | Being with Christ after death

@@ -40,6 +40,13 @@ check:
       - { zh: "神其实是女性，只是在圣经里被称为父", en: "God is female but is called Father in the Bible" }
     answer: 0
     explain: { zh: "教理问答也说，神的爱可以用父亲和母亲两种画面来描述。", en: "The Catechism also says God's love can be described with images of both fatherhood and motherhood." }
+  - q: { zh: "按创世记 1:27，谁是照着神的形像造的？", en: "According to Genesis 1:27, who is made in God's image?" }
+    options:
+      - { zh: "男人和女人都是", en: "Both men and women" }
+      - { zh: "只有男人", en: "Men only" }
+      - { zh: "只有亚当一个人", en: "Adam alone" }
+    answer: 0
+    explain: { zh: "创世记 1:27 说：“神就照着自己的形像造人，乃是照着他的形像造男造女。”男人和女人一样，都是照着神的形像造的。", en: "Genesis 1:27 says God created humankind in his own image, male and female. Men and women alike bear God's image." }
 sources:
   - label: { zh: "《天主教教理》第 238–248 条：父（梵蒂冈）", en: "Catechism of the Catholic Church 238–248: The Father (Vatican)" }
     url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html"

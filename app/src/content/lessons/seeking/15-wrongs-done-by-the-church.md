@@ -45,6 +45,13 @@ check:
       - { zh: "宣布教会在历史上从来没有犯过错", en: "Declared the church had never once erred in history" }
     answer: 1
     explain: { zh: "这一天被称为“宽恕日”。祷文提到为维护真理而用过的不当手段，以及得罪以色列民、损害妇女尊严、侵犯各民族权利等过错。", en: "The day is known as the Day of Pardon. The prayers named wrongful methods used in the service of truth, and sins against the people of Israel, against the dignity of women, and against the rights of peoples, among others." }
+  - q: { zh: "这一课说，评价基督教是否可信，最后要看什么？", en: "According to this lesson, what finally decides whether Christianity is credible?" }
+    options:
+      - { zh: "耶稣本人：他是谁，说了什么、做了什么", en: "Jesus himself: who he is, what he said and did" }
+      - { zh: "历史上自称基督徒的人做得好不好", en: "Whether people called Christians have behaved well in history" }
+      - { zh: "今天世界各地教会人数的多少和增长", en: "How many people attend churches around the world today" }
+    answer: 0
+    explain: { zh: "这一课说，圣经从来没有说信徒是无罪的人；自称基督徒的人，有的照耶稣的话做了，有的没有。所以评价基督教是否可信，最后要看耶稣本人。", en: "The lesson says the Bible never claims believers are without sin; some who call themselves Christians followed Jesus' words and some did not. So whether Christianity is credible finally rests on Jesus himself." }
 further:
   - label: { zh: "基督教传统", en: "Christian Traditions" }
     path: Christian_Traditions/README.md

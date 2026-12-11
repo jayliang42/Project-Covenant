@@ -45,6 +45,13 @@ check:
       - { zh: "从不洁净的食物", en: "From unclean food" }
     answer: 1
     explain: { zh: "耶稣说：“因为从心里发出来的，有恶念、凶杀、奸淫、苟合、偷盗、妄证、谤讟”（太 15:19）。环境会影响人，但圣经说问题的根在人心里。", en: "Jesus said, “For out of the heart come evil thoughts, murders, adulteries, sexual sins, thefts, false testimony, and blasphemies” (Matthew 15:19). Surroundings affect people, but the Bible locates the root of the problem in the heart." }
+  - q: { zh: "按这一课，雅各书 4:17 说什么也是罪？", en: "According to this lesson, what does James 4:17 also call sin?" }
+    options:
+      - { zh: "知道行善，却不去行", en: "Knowing the good to do and not doing it" }
+      - { zh: "行善的时候让别人知道", en: "Letting others see your good deeds" }
+      - { zh: "为了得赏赐才去行善", en: "Doing good only to gain a reward" }
+    answer: 0
+    explain: { zh: "这一课列出罪的几种样子，其中一种是没做该做的。雅各说：“人若知道行善，却不去行，这就是他的罪了”（雅 4:17）。", en: "One kind of sin the lesson lists is failing to do what we should. James says that whoever knows the good he ought to do and does not do it sins (James 4:17)." }
 further:
   - label: { zh: "神圣洁的爱与公义的忿怒（双语讲道研读笔记）", en: "God's Holy Love and Righteous Wrath (Bilingual Study)" }
     path: Bilingual_Notes/2026-02-25_Wednesday_Gods_Holy_Love_and_Righteous_Wrath.md

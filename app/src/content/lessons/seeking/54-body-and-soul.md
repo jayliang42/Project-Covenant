@@ -40,6 +40,13 @@ check:
       - { zh: "a body（一个身体）", en: "“a body”" }
     answer: 0
     explain: { zh: "希伯来文 nephesh 可以指魂，也可以指整个人或生命。", en: "The Hebrew nephesh can mean the soul and also the whole person or life." }
+  - q: { zh: "罗马书 12:1 劝信徒怎样？", en: "What does Romans 12:1 urge believers to do?" }
+    options:
+      - { zh: "将身体献上，当作活祭", en: "Present their bodies as a living sacrifice" }
+      - { zh: "轻看身体，只顾灵魂", en: "Despise the body and care only for the soul" }
+      - { zh: "离开身体，与主同住", en: "Leave the body to be at home with the Lord" }
+    answer: 0
+    explain: { zh: "这一课说，各种看法都肯定要用身体事奉神：“将身体献上，当作活祭，是圣洁的，是神所喜悦的”（罗 12:1）。“离开身体与主同住”是保罗在哥林多后书 5:8 的话，讲的是另一件事。", en: "The lesson says every view affirms serving God with the body: present your bodies as a living sacrifice, holy and acceptable to God (Romans 12:1). Being at home with the Lord away from the body is Paul's phrase in 2 Corinthians 5:8, about something else." }
 sources:
   - label: { zh: "三分说（维基百科）", en: "Tripartite (theology) (Wikipedia)" }
     url: "https://www.wikiwand.com/en/articles/Tripartite_(theology)"

@@ -40,6 +40,13 @@ check:
       - { zh: "耶稣的母亲", en: "Jesus' mother" }
     answer: 0
     explain: { zh: "复活的耶稣先向抹大拉的马利亚显现，差她去告诉门徒；她就去告诉门徒说：我已经看见了主（约 20:17-18）。当时女人的见证常不被看重，福音书却记下她是第一位见证人。", en: "The risen Jesus appeared first to Mary Magdalene and sent her to tell the disciples; she went and said, I have seen the Lord (John 20:17-18). Women's testimony was often discounted then, yet the Gospels record her as the first witness." }
+  - q: { zh: "士师记 4:4 说底波拉是什么人？", en: "According to Judges 4:4, who was Deborah?" }
+    options:
+      - { zh: "女先知，当时作以色列的士师", en: "A prophetess who was judging Israel at the time" }
+      - { zh: "以色列王的妻子，住在王宫里", en: "The wife of Israel's king, living in the palace" }
+      - { zh: "外邦女子，后来归信以色列的神", en: "A foreign woman who later turned to Israel's God" }
+    answer: 0
+    explain: { zh: "这一课说，底波拉是女先知，“当时作以色列的士师”（士 4:4）。旧约里还有路得、哈拿、亚比该、以斯帖等重要的女性。", en: "The lesson says Deborah was a prophetess who was judging Israel at that time (Judges 4:4). The Old Testament has other important women too, such as Ruth, Hannah, Abigail and Esther." }
 ---
 
 ## 这个问题从哪里来 | Where the question comes from

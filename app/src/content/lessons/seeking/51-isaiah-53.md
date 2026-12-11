@@ -40,6 +40,13 @@ check:
       - { zh: "巴比伦王", en: "The king of Babylon" }
     answer: 0
     explain: { zh: "这是中世纪以后犹太解经的主流看法，拉什的注释就是一个例子。", en: "This became the majority Jewish view from the medieval period on; Rashi's commentary is one example." }
+  - q: { zh: "埃提阿伯的太监读以赛亚书这一段，问腓利什么？", en: "When the Ethiopian official read this passage, what did he ask Philip?" }
+    options:
+      - { zh: "先知说的是自己，还是别人", en: "Whether the prophet meant himself or someone else" }
+      - { zh: "这卷书是什么时候写成的", en: "When the book was written" }
+      - { zh: "怎样才能到耶路撒冷去敬拜", en: "How he could go to Jerusalem to worship" }
+    answer: 0
+    explain: { zh: "太监问腓利：“先知说这话是指着谁？是指着自己呢？是指着别人呢？”腓利“就开口从这经上起，对他传讲耶稣”（徒 8:34-35）。", en: "The official asked Philip whether the prophet was speaking about himself or someone else, and Philip began with this scripture and told him about Jesus (Acts 8:34-35)." }
 sources:
   - label: { zh: "游斯丁《与特来弗的对话》第 10–30 章（New Advent）", en: "Justin Martyr, Dialogue with Trypho, chapters 10–30 (New Advent)" }
     url: "https://newadvent.org/fathers/01282.htm"

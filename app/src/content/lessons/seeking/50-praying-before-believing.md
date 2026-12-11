@@ -40,6 +40,13 @@ check:
       - { zh: "只接受从小就信的人", en: "Accepts only lifelong believers" }
     answer: 0
     explain: { zh: "耶稣说：凡父所赐给我的人必到我这里来；到我这里来的，我总不丢弃他（约 6:37）。来的时候不必先变得够好。", en: "Jesus said all the Father gives him will come to him, and whoever comes to him he will never cast out (John 6:37). No one has to become good enough first." }
+  - q: { zh: "希伯来书 11:6 说，到神面前来的人必须信什么？", en: "According to Hebrews 11:6, what must those who come to God believe?" }
+    options:
+      - { zh: "信有神，且信他赏赐寻求他的人", en: "That God exists and rewards those who seek him" }
+      - { zh: "信自己已经没有任何罪", en: "That they no longer have any sin" }
+      - { zh: "信所有的问题都已经想通", en: "That every question has been worked out" }
+    answer: 0
+    explain: { zh: "希伯来书说：“到神面前来的人必须信有神，且信他赏赐那寻求他的人”（来 11:6）。这一课说，祷告不需要先把所有问题想通；一点点愿意相信“也许有神”、愿意寻求的心，就可以开始祷告。", en: "Hebrews says that whoever comes to God must believe that he exists and that he rewards those who seek him (Hebrews 11:6). The lesson says prayer does not wait until every question is settled; a little willingness to believe that God may be there, and to seek him, is enough to begin." }
 ---
 
 ## 哥尼流：还没听过福音的祷告 | Cornelius: praying before he heard the gospel

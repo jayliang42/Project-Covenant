@@ -45,6 +45,13 @@ check:
       - { zh: "所有教会对洗礼的看法都完全一样", en: "All churches agree on baptism" }
     answer: 1
     explain: { zh: "新约里信主的人通常很快就受洗（徒 2:41；8:36-38）。各教会的分歧在于洗礼本身成就了什么。", en: "In the New Testament those who came to faith were usually baptized soon afterwards (Acts 2:41; 8:36-38). Churches differ on what baptism itself accomplishes." }
+  - q: { zh: "和耶稣同钉十字架的一个犯人，这一课用他说明什么？", en: "What does this lesson use one of the criminals crucified with Jesus to show?" }
+    options:
+      - { zh: "他没机会受洗行善，耶稣仍应许他在乐园", en: "He had no chance to be baptized or do good, yet Jesus promised him paradise" }
+      - { zh: "他先受了洗，所以耶稣才答应他的请求", en: "He had been baptized first, so Jesus granted his request" }
+      - { zh: "他做了许多善事，所以耶稣记念他", en: "He had done many good deeds, so Jesus remembered him" }
+    answer: 0
+    explain: { zh: "这个犯人求耶稣在得国降临的时候记念他，耶稣说：“今日你要同我在乐园里了”（路 23:42-43）。这一课说，他没有机会受洗，也没有机会做任何事。", en: "The criminal asked Jesus to remember him when he came into his Kingdom, and Jesus told him that today he would be with him in Paradise (Luke 23:42-43). The lesson says he had no chance to be baptized or to do anything." }
 further:
   - label: { zh: "第一步", en: "First Steps" }
     path: Bible_Timeline/First_Steps_Bilingual.md

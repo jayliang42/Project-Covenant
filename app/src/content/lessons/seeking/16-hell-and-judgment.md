@@ -45,6 +45,13 @@ check:
       - { zh: "各传统对此只有一种完全一致的看法", en: "All traditions hold one and the same view" }
     answer: 1
     explain: { zh: "三种看法都承认有最后的审判。它们的不同在于审判的结果是什么样子、持续多久。", en: "All three views affirm a final judgment. They differ on what its outcome is like and how long it lasts." }
+  - q: { zh: "按这一课，很多基督徒怎样理解地狱？", en: "According to this lesson, how do many Christians understand hell?" }
+    options:
+      - { zh: "人坚持不要神的最终结果", en: "The final result of people insisting on being without God" }
+      - { zh: "神预先为一些人定下的去处", en: "A place God decided ahead of time for some people" }
+      - { zh: "只是吓唬人的比喻，并不存在", en: "Only a scare story that does not exist" }
+    answer: 0
+    explain: { zh: "这一课说，很多基督徒把地狱理解为人坚持不要神的最终结果。《天主教教理》说地狱是人自己选择、最终与神隔绝的状态，并且说神没有预定任何人下地狱。", en: "The lesson says many Christians understand hell as the final result of people insisting on being without God. The Catechism of the Catholic Church describes it as a final separation from God that people choose, and says God predestines no one to hell." }
 further:
   - label: { zh: "主日笔记：天堂与基督徒的盼望", en: "Sunday notes: Heaven and Christian Hope" }
     path: Bilingual_Notes/2025-11-23_Sunday_Heaven_and_Christian_Hope.md

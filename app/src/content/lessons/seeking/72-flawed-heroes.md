@@ -40,6 +40,13 @@ check:
       - { zh: "一位降世的天使", en: "An angel in human form" }
     answer: 0
     explain: { zh: "雅各书 5:17 说，以利亚与我们是一样性情的人，他恳切祷告，求不要下雨，雨就三年零六个月不下在地上。以利亚也曾灰心求死（王上 19:4）。", en: "James 5:17: Elijah was a man with a nature like ours; he prayed earnestly that it might not rain, and it did not rain for three and a half years. Elijah also despaired and asked to die (1 Kings 19:4)." }
+  - q: { zh: "雅各骗了父亲，这一课说后来怎样？", en: "Jacob deceived his father. What does this lesson say happened later?" }
+    options:
+      - { zh: "他自己也被舅舅拉班欺骗", en: "He himself was deceived by his uncle Laban" }
+      - { zh: "他从此一生平安，没有难处", en: "He lived in peace all his life with no trouble" }
+      - { zh: "他的父亲立刻收回了祝福", en: "His father took back the blessing at once" }
+    answer: 0
+    explain: { zh: "这一课说，圣经常常只是把事情记下来，不在每个故事后面加评语；可是从故事本身可以看出后果：雅各骗了父亲，后来自己也被舅舅拉班欺骗。", en: "The lesson says the Bible often records events without comment after each story, yet the stories show the consequences: Jacob deceived his father and was later deceived himself by his uncle Laban." }
 ---
 
 ## 一张不好看的名单 | An unflattering list

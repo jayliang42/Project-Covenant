@@ -40,6 +40,13 @@ check:
       - { zh: "是，所有人那时都完全确定了", en: "Yes, by then every one was certain" }
     answer: 1
     explain: { zh: "马太福音 28:17 说，他们见了耶稣就拜他，然而还有人疑惑。耶稣接着把大使命交给所有的人（28:18-20），没有先排除疑惑的人。", en: "Matthew 28:17: when they saw him they worshiped, but some doubted. Jesus then gave the Great Commission to them all (28:18-20) without first excluding the doubters." }
+  - q: { zh: "许多人离开耶稣的时候，彼得怎样回答？", en: "When many people left Jesus, how did Peter answer?" }
+    options:
+      - { zh: "主啊，你有永生之道，我们还归从谁呢", en: "Lord, you have the words of eternal life; to whom would we go?" }
+      - { zh: "我们也要离开，等想通了再回来", en: "We will leave too and come back once we understand" }
+      - { zh: "我们留下，因为你行的神迹最多", en: "We will stay because you do the most miracles" }
+    answer: 0
+    explain: { zh: "耶稣问十二个门徒：“你们也要去吗？”彼得回答：“主啊，你有永生之道，我们还归从谁呢？”（约 6:67-68）。这一课说，不是每个问题都要先有答案。", en: "Jesus asked the Twelve whether they would leave too, and Peter answered that Jesus had the words of eternal life, so to whom would they go (John 6:67-68). The lesson says not every question has to be answered first." }
 ---
 
 ## 信不足的父亲 | A father with little faith

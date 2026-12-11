@@ -42,6 +42,13 @@ check:
       - { zh: "长期陷在自我厌恶和懊恼里，走不出来", en: "Endless self-loathing and regret with no way out" }
     answer: 1
     explain: { zh: "悔改和信靠是同一个动作的两面：离开原来的方向（悔改），转向基督（信靠）。", en: "Repentance and faith are two sides of one step: turning from the old direction and trusting Christ." }
+  - q: { zh: "这一课把“信”分成三层，用坐上椅子作比方的是哪一层？", en: "This lesson divides faith into three layers. Which layer does sitting on a chair illustrate?" }
+    options:
+      - { zh: "信靠：把自己的生命托付给主", en: "Trust: entrusting one's life to the Lord" }
+      - { zh: "知道：听明白福音讲的是什么", en: "Knowing: understanding what the gospel says" }
+      - { zh: "认同：在理智上承认这是真的", en: "Assent: agreeing in mind that it is true" }
+    answer: 0
+    explain: { zh: "这一课说，承认一把椅子结实是认同，真的坐上去才是信靠。雅各书 2:19 说鬼魔也信，却只到前两层；圣经说的信要走到第三层。", en: "The lesson says that agreeing a chair is sturdy is assent, and sitting on it is trust. James 2:19 says even demons believe, but they stop at the first two layers; the faith the Bible speaks of goes on to the third." }
 further:
   - label: { zh: "福音的邀请（双语讲道研读笔记）", en: "The Gospel Invitation" }
     path: Bilingual_Notes/2025-12-21_Sunday_The_Gospel_Invitation.md

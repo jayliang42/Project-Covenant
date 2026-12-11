@@ -40,6 +40,13 @@ check:
       - { zh: "神是否存在，人能不能单单用理性一步步来证明", en: "Whether God exists and whether reason alone can prove it" }
     answer: 0
     explain: { zh: "这是柏拉图的对话录《游叙弗伦》里苏格拉底提出的问题。", en: "Socrates poses this question in Plato's dialogue Euthyphro." }
+  - q: { zh: "这一课说，不信神的人能不能行善？", en: "According to this lesson, can people who do not believe in God do good?" }
+    options:
+      - { zh: "能，律法的功用刻在人心里", en: "Yes; the work of the law is written on human hearts" }
+      - { zh: "不能，只有基督徒会做好事", en: "No; only Christians do good" }
+      - { zh: "只有读过圣经的人才能行善", en: "Only people who have read the Bible can do good" }
+    answer: 0
+    explain: { zh: "这一课说，圣经并不说只有基督徒才会做好事。保罗说，没有律法的外邦人顺着本性行律法上的事，“这是显出律法的功用刻在他们心里”（罗 2:15）。", en: "The lesson says the Bible does not claim only Christians do good. Paul says that Gentiles without the law who do by nature what it requires show that the work of the law is written on their hearts (Romans 2:14-15)." }
 sources:
   - label: { zh: "柏拉图《游叙弗伦》（Jowett 英译，古腾堡计划）", en: "Plato, Euthyphro (Jowett translation, Project Gutenberg)" }
     url: "https://www.gutenberg.org/ebooks/1642"

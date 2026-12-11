@@ -40,6 +40,13 @@ check:
       - { zh: "叫门徒把孩子们带开", en: "Had disciples take them away" }
     answer: 1
     explain: { zh: "有人带着小孩子来，门徒责备他们。耶稣恼怒，说让小孩子到我这里来，不要禁止他们，因为在神国的正是这样的人；于是抱着小孩子，给他们按手祝福（可 10:13-16）。", en: "People brought children and the disciples rebuked them. Jesus was indignant: let the children come, do not hinder them, for the kingdom belongs to such as these; and he took them in his arms and blessed them (Mark 10:13-16)." }
+  - q: { zh: "马太福音 18:14 说，天上的父怎样看这些小子？", en: "According to Matthew 18:14, how does the Father in heaven regard these little ones?" }
+    options:
+      - { zh: "不愿意这小子里失丧一个", en: "He does not want one of them to be lost" }
+      - { zh: "要等他们长大了才看顾", en: "He cares for them only once they grow up" }
+      - { zh: "只看顾受过洗的孩子", en: "He cares only for baptized children" }
+    answer: 0
+    explain: { zh: "耶稣说：“你们在天上的父也是这样，不愿意这小子里失丧一个”（太 18:14）。这一课说，圣经没有一段经文详细回答夭折的孩子去了哪里，但清楚地说明了神的心意。", en: "Jesus says the Father in heaven does not want one of these little ones to be lost (Matthew 18:14). The lesson says no passage answers in detail where children who die go, but the Bible makes God's heart clear." }
 ---
 
 ## 先说给正在哀伤的人 | First, to those who are grieving

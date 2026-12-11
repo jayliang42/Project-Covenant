@@ -42,6 +42,13 @@ check:
       - { zh: "所有的古抄本之间连一个字的差别都没有", en: "No two manuscripts differ by even a single word" }
     answer: 0
     explain: { zh: "文本校勘学不隐瞒异文，例如《马可福音》结尾的长短两种版本，现代圣经都有注明。学者的结论是，经文要传达的信息是可靠的。", en: "Textual criticism does not hide variants. Modern Bibles note, for example, the longer and shorter endings of Mark. Scholars conclude that the message of the text is reliable." }
+  - q: { zh: "这一课说圣经的流传和传话游戏不同，主要不同在哪里？", en: "This lesson says the Bible's transmission differs from a game of telephone. What is the main difference?" }
+    options:
+      - { zh: "抄本很多，分散各地，可以互相比对", en: "There are many copies in many places, which can be compared" }
+      - { zh: "抄写的人从来不会出任何差错", en: "The copyists never made a single mistake" }
+      - { zh: "使徒写的原稿一直保存到今天", en: "The apostles' original manuscripts survive today" }
+    answer: 0
+    explain: { zh: "传话游戏会走样，是因为只有一条线，前面的人说了什么也没有留下记录。圣经的抄本很多，分散在亚历山大、安提阿、罗马等地，可以互相比对。", en: "A game of telephone goes wrong because there is one line and no record of what was said before. The Bible survives in many copies spread across places such as Alexandria, Antioch and Rome, which can be compared." }
 further:
   - label: { zh: "圣经是怎样传到我们手中的", en: "How the Bible Came to Us" }
     path: Bible_Timeline/How_the_Bible_Came_to_Us_Bilingual.md

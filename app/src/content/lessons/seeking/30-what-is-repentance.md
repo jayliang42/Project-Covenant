@@ -40,6 +40,13 @@ check:
       - { zh: "没有后悔的懊悔，以致得救", en: "Repentance leading to salvation" }
     answer: 2
     explain: { zh: "见哥林多后书 7:10。“世俗的忧愁是叫人死”。", en: "See 2 Corinthians 7:10. “The sorrow of the world produces death.”" }
+  - q: { zh: "撒该遇见耶稣以后说的话，这一课用它说明悔改会怎样？", en: "What does this lesson use Zacchaeus's words after meeting Jesus to show about repentance?" }
+    options:
+      - { zh: "会在生活中显出来", en: "It shows in how one lives" }
+      - { zh: "只停在心里，不必让人看见", en: "It stays in the heart; no one needs to see it" }
+      - { zh: "要先哭够了，才算悔改", en: "It counts only after enough weeping" }
+    answer: 0
+    explain: { zh: "撒该说：“我把所有的一半给穷人；我若讹诈了谁，就还他四倍”（路 19:8）。这一课说，悔改会在生活中显出来：他从贪财转向慷慨，从欺压人转向赔偿。", en: "Zacchaeus said he would give half his goods to the poor and repay fourfold anyone he had cheated (Luke 19:8). The lesson says repentance shows in life: he turned from greed to generosity, and from taking to repaying." }
 sources:
   - label: { zh: "路德《九十五条论纲》英译全文（古腾堡计划）", en: "Luther, the Ninety-five Theses in English (Project Gutenberg)" }
     url: "https://www.gutenberg.org/ebooks/274"

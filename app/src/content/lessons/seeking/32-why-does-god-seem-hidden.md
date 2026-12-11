@@ -40,6 +40,13 @@ check:
       - { zh: "在宝座前的天使", en: "An angel before the throne" }
     answer: 0
     explain: { zh: "见约翰福音 1:18。耶稣也说：“人看见了我，就是看见了父”（约 14:9）。", en: "See John 1:18. Jesus also said, “He who has seen me has seen the Father” (John 14:9)." }
+  - q: { zh: "以赛亚书 45:15 怎样称呼神？这一课用它说明什么？", en: "What does Isaiah 45:15 call God, and what does this lesson use it to show?" }
+    options:
+      - { zh: "自隐的神；圣经承认神有时好像藏起来", en: "A God who hides himself; Scripture admits God can seem hidden" }
+      - { zh: "大能的神；神总是让人很容易看见", en: "The mighty God; God is always easy to see" }
+      - { zh: "忌邪的神；神只向以色列人显明自己", en: "The jealous God; God reveals himself only to Israel" }
+    answer: 0
+    explain: { zh: "以赛亚说：“救主以色列的神啊，你实在是自隐的神”（赛 45:15）。这一课说，圣经没有假装神总是很容易被看见；诗篇 22 篇的作者也呼喊神为什么离弃他。", en: "Isaiah calls the God of Israel a God who hides himself (Isaiah 45:15). The lesson says the Bible does not pretend God is always easy to see; the writer of Psalm 22 also cries out asking why God has forsaken him." }
 sources:
   - label: { zh: "帕斯卡《思想录》（Trotter 英译，古腾堡计划）", en: "Pascal, Pensées (Trotter translation, Project Gutenberg)" }
     url: "https://gutenberg.org/files/18269/18269-h/18269-h.htm"

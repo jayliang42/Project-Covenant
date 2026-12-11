@@ -40,6 +40,13 @@ check:
       - { zh: "医好伤心的人，也数点星宿", en: "He heals the brokenhearted and counts the stars" }
     answer: 2
     explain: { zh: "诗篇 147:3-4 说，他医好伤心的人，裹好他们的伤处；他数点星宿的数目，一一称它的名。数算星辰的神，也俯就伤心的人。", en: "Psalm 147:3-4: he heals the brokenhearted and binds their wounds; he counts the stars and calls them all by name. The God who numbers stars stoops to the brokenhearted." }
+  - q: { zh: "大卫在诗篇 56 篇求神怎样对待他的眼泪？", en: "In Psalm 56, what does David ask God to do with his tears?" }
+    options:
+      - { zh: "装在神的皮袋里，记在册子上", en: "Keep them in his bottle and record them in his book" }
+      - { zh: "擦干以后就忘记，不必再提", en: "Wipe them away and forget them" }
+      - { zh: "等他不哭了才来听他祷告", en: "Wait until he stops crying before hearing him" }
+    answer: 0
+    explain: { zh: "大卫在流亡中祷告：“求你把我眼泪装在你的皮袋里。这不都记在你册子上吗？”（诗 56:8）。这一课说，神也在乎人的眼泪这样的小事。", en: "David prayed in exile, asking God to put his tears in his bottle and asking whether they were not in God's book (Psalm 56:8). The lesson says God cares even about our tears." }
 ---
 
 ## 人算什么？ | What is man?

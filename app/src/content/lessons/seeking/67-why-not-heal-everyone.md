@@ -40,6 +40,13 @@ check:
       - { zh: "是他自己在母腹中犯了罪", en: "He sinned in the womb" }
     answer: 0
     explain: { zh: "门徒问这人生来瞎眼是谁犯了罪。耶稣说，也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来（约 9:2-3）。疾病不一定是某个人犯罪的结果。", en: "The disciples asked whose sin caused the man's blindness. Jesus said neither his nor his parents', but that God's works might be revealed in him (John 9:2-3). Illness is not necessarily the result of someone's sin." }
+  - q: { zh: "保罗的同工里，有谁生了病没有被医好？", en: "Which of Paul's co-workers fell ill and was not healed?" }
+    options:
+      - { zh: "特罗非摩，留在米利都", en: "Trophimus, left sick at Miletus" }
+      - { zh: "路加，留在罗马城里", en: "Luke, left sick at Rome" }
+      - { zh: "西拉，留在腓立比城", en: "Silas, left sick at Philippi" }
+    answer: 0
+    explain: { zh: "保罗说：“特罗非摩病了，我就留他在米利都”（提后 4:20）。他也劝提摩太因为“胃口不清，屡次患病”，可以稍微用点酒（提前 5:23）。这一课用这些例子说明，圣经里也有没有被医好的人。", en: "Paul writes that he left Trophimus sick at Miletus (2 Timothy 4:20), and he advised Timothy to take a little wine for his stomach and frequent illnesses (1 Timothy 5:23). The lesson uses these to show that the Bible also records people who were not healed." }
 ---
 
 ## 耶稣医好了许多人 | Jesus healed many

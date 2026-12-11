@@ -45,6 +45,13 @@ check:
       - { zh: "基督徒普遍认为这些命令今天仍然照样适用", en: "Christians generally think these commands still apply today as they stand" }
     answer: 0
     explain: { zh: "各种理解都同意一点：这些命令只属于那个特定的时间和地点，没有任何人可以拿来为今天的暴力辩护。", en: "All the understandings agree on one point: the commands belonged to that one time and place, and no one may use them to justify violence today." }
+  - q: { zh: "这一课举喇合的例子，说明什么？", en: "What does this lesson use the example of Rahab to show?" }
+    options:
+      - { zh: "愿意归向神的人得了保全", en: "Those who turned to God were spared" }
+      - { zh: "迦南人都没有受到审判", en: "None of the Canaanites were judged" }
+      - { zh: "以色列人只攻打了耶利哥", en: "Israel attacked only Jericho" }
+    answer: 0
+    explain: { zh: "耶利哥城的喇合承认以色列的神是“上天下地的神”，她和全家都活了下来（书 2:11；6:25）。她的名字后来出现在耶稣的家谱里（太 1:5）。", en: "Rahab of Jericho confessed Israel's God as God in heaven above and on earth beneath, and she and her household survived (Joshua 2:11; 6:25). Her name later appears in Jesus' genealogy (Matthew 1:5)." }
 further:
   - label: { zh: "约书亚记至王国形成：考古模型与证据边界", en: "Joshua to the monarchy: archaeological models and the limits of evidence" }
     path: Bible_Timeline/约书亚至王国形成_考古模型与证据边界.md

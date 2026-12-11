@@ -40,6 +40,13 @@ check:
       - { zh: "要先受够了苦", en: "Must suffer enough first" }
     answer: 1
     explain: { zh: "罗马书 8:1 说，如今那些在基督耶稣里的就不定罪了。同一章也说我们与基督一同受苦（8:17），所以受苦不等于被定罪。", en: "Romans 8:1: there is now no condemnation for those in Christ Jesus. The same chapter speaks of suffering with Christ (8:17), so suffering does not mean condemnation." }
+  - q: { zh: "这一课说，难处和罪的后果有没有关系？", en: "According to this lesson, are hardships connected with the consequences of sin?" }
+    options:
+      - { zh: "有些有关，不能一概而论", en: "Some are, and no single rule covers them all" }
+      - { zh: "所有难处都是犯罪的直接报应", en: "Every hardship is direct punishment for sin" }
+      - { zh: "罪从来不会带来任何后果", en: "Sin never has any consequences" }
+    answer: 0
+    explain: { zh: "这一课说，罪确实有后果：“人种的是什么，收的也是什么”（加 6:7），例如说谎失去了信任、乱花钱欠了债。耶稣也说，那个人生来瞎眼，并不是因为他或他父母犯了罪（约 9:1-3）。", en: "The lesson says sin does have consequences: whatever a person sows, that he will also reap (Galatians 6:7); lying loses trust, and reckless spending leads to debt. Jesus also said the man born blind was not blind because of his own sin or his parents' (John 9:1-3)." }
 ---
 
 ## 一个很常见的问题 | A common question

@@ -40,6 +40,13 @@ check:
       - { zh: "戴王冠的君王", en: "A king wearing a crown" }
     answer: 0
     explain: { zh: "罗马地下墓穴里早期的画像，大多把耶稣画成没有胡子的年轻人；到了 6 世纪，有胡子的样子才成为通常的画法。", en: "Early images in the Roman catacombs mostly show Jesus as a young man without a beard; the bearded image became standard by the sixth century." }
+  - q: { zh: "以赛亚书 53:2 怎样描写受苦的仆人的外貌？", en: "How does Isaiah 53:2 describe the suffering servant's appearance?" }
+    options:
+      - { zh: "无佳形美容，也无美貌使人羡慕", en: "No form or majesty, no beauty that we should desire him" }
+      - { zh: "脸面明亮如日头，衣裳洁白如光", en: "A face shining like the sun and clothes white as light" }
+      - { zh: "头与发皆白，如白羊毛，如雪", en: "Head and hair white as wool, like snow" }
+    answer: 0
+    explain: { zh: "以赛亚书说那位受苦的仆人“无佳形美容；我们看见他的时候，也无美貌使我们羡慕他”（赛 53:2）。另外两项出自登山变像（太 17:2）和启示录（启 1:14）。", en: "Isaiah says the suffering servant had no form or majesty, no beauty that we should desire him (Isaiah 53:2). The other two options come from the transfiguration (Matthew 17:2) and from Revelation 1:14." }
 sources:
   - label: { zh: "德尔图良《论基督的肉身》（英译，New Advent）", en: "Tertullian, On the Flesh of Christ (English translation, New Advent)" }
     url: "https://www.newadvent.org/fathers/0315.htm"

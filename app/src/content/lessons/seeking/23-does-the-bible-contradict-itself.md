@@ -45,6 +45,13 @@ check:
       - { zh: "这证明整本圣经里的数字都不可信", en: "This proves every number in the Bible is unreliable" }
     answer: 1
     explain: { zh: "古代抄本里，数字是比较容易抄错的地方。持守“无误”的人通常认为无误是指原稿。", en: "Numbers are among the places most easily miscopied in ancient manuscripts. Those who hold to inerrancy usually apply it to the original manuscripts." }
+  - q: { zh: "马可说耶稣医好一个瞎子巴底买，马太说有两个瞎子。这一课怎样解释？", en: "Mark says Jesus healed one blind man, Bartimaeus; Matthew mentions two. How does this lesson explain it?" }
+    options:
+      - { zh: "马可只提了有名字的一位，没有说只有一位", en: "Mark names only the one with a name and does not say there was only one" }
+      - { zh: "马太记错了人数，读的时候应当以马可为准", en: "Matthew miscounted, so readers should follow Mark" }
+      - { zh: "这是两次不同的旅程，地点也不同", en: "These were two different journeys to different places" }
+    answer: 0
+    explain: { zh: "马可说耶稣出耶利哥时医好一个瞎子巴底买（可 10:46），马太说有两个瞎子（太 20:30）。这一课说，马可只提了其中有名字的一位，并没有说只有一位。两段话说法不一样，不一定就是矛盾。", en: "Mark says Jesus healed a blind man named Bartimaeus as he left Jericho (Mark 10:46), and Matthew mentions two blind men (Matthew 20:30). The lesson says Mark names only the one with a name and does not say there was only one. Different wording is not always a contradiction." }
 sources:
   - label: { zh: "《芝加哥圣经无误声明》（Carolina University）", en: "The Chicago Statement on Biblical Inerrancy (Carolina University)" }
     url: "https://divinity.carolinau.edu/chicago-statement-biblical-inerrancy"

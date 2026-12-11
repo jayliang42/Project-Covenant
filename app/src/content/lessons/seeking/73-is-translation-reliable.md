@@ -49,6 +49,13 @@ check:
       - { zh: "只让祭司在场听", en: "Let only priests listen" }
     answer: 0
     explain: { zh: "尼希米记 8:8 说，他们清清楚楚地念神的律法书，讲明意思，使百姓明白所念的。当时百姓多说亚兰语，也许需要翻译和解释。翻译和讲解从很早就有。", en: "Nehemiah 8:8: they read from the law of God clearly, explained the meaning, and helped the people understand. Many then spoke Aramaic and may have needed translation and explanation. Translating and explaining began early." }
+  - q: { zh: "和合本里常见的“或译”“原文是”是什么？", en: "What are the notes “or translated” and “the original reads” often found in the CUV?" }
+    options:
+      - { zh: "译者在小字里注明的不同译法", en: "Notes in small print giving other possible renderings" }
+      - { zh: "后来的人偷偷加进去的话", en: "Words someone secretly added later" }
+      - { zh: "只有牧师才能看懂的记号", en: "Marks only pastors can understand" }
+    answer: 0
+    explain: { zh: "这一课说，译本之间的差别，好的译本通常会在小字注明。和合本里常见的“或译”“原文是”就是这样的注，例如约翰福音 3:17 就有一处。", en: "The lesson says good translations usually mark such differences in small print. The CUV's frequent notes “or translated” and “the original reads” are notes of this kind; John 3:17 has one." }
 ---
 
 ## 不是传话游戏 | Not a game of telephone

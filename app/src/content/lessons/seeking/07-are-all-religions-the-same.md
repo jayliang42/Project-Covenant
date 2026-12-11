@@ -40,6 +40,13 @@ check:
       - { zh: "它有自己的经典和节期，也教导人要常常祈祷", en: "It has its own scriptures and festivals, and teaches people to pray often" }
     answer: 1
     explain: { zh: "许多宗教都有经典、祈祷和道德教导。基督教的特别之处，在于它说人靠恩典得救，并且把整个信仰放在耶稣复活这件历史事件上（林前 15:17）。", en: "Many religions have scriptures, prayer, and moral teaching. Christianity stands out in saying people are saved by grace and in resting the whole faith on a historical event, Jesus' resurrection (1 Corinthians 15:17)." }
+  - q: { zh: "纽毕真指出“盲人摸象”的故事有什么问题？", en: "What problem does Newbigin point out in the story of the blind men and the elephant?" }
+    options:
+      - { zh: "讲故事的人要看见整头象，才知道各人只摸到一部分", en: "The storyteller must see the whole elephant to know each man touched only part" }
+      - { zh: "它证明所有宗教在每一个教导上都完全一样", en: "It proves that all religions are the same in every teaching" }
+      - { zh: "盲人的人数太少，不能代表世上所有的宗教", en: "There are too few blind men to stand for every religion in the world" }
+    answer: 0
+    explain: { zh: "纽毕真指出，讲故事的人（原来的版本里是一位国王）能看见整头大象，所以才知道每个盲人只摸到一部分。说“所有宗教都只看到一部分”的人，其实也在提出一个关于全部真理的主张。", en: "Newbigin points out that the storyteller (a king in the original version) can see the whole elephant, which is how he knows each blind man touched only a part. Someone who says every religion sees only part is also making a claim about the whole truth." }
 further:
   - label: { zh: "基督教传统", en: "Christian Traditions" }
     path: Christian_Traditions/README.md

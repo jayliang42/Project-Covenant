@@ -45,6 +45,13 @@ check:
       - { zh: "离开人群独自生活", en: "By withdrawing to live alone" }
     answer: 1
     explain: { zh: "圣经讲的自由有方向：人被释放出来，是为了能去爱。", en: "Freedom in the Bible has a direction: people are set free so that they are able to love." }
+  - q: { zh: "这一课用想戒烟却戒不掉的人说明什么？", en: "What does this lesson use the person who wants to quit smoking and cannot to show?" }
+    options:
+      - { zh: "没有人拦着，也不等于自由", en: "Having no one stop you does not make you free" }
+      - { zh: "抽烟的人比别人更自由", en: "Smokers are freer than other people" }
+      - { zh: "戒烟只能靠别人管着", en: "Quitting depends only on being controlled by others" }
+    answer: 0
+    explain: { zh: "这一课说，自由还有一种意思：有能力去做应该做、也愿意做的事。想戒烟却戒不掉的人，没有人拦着他抽烟，可他并不自由。", en: "The lesson says freedom also means being able to do what one ought and wants to do. A man who wants to quit smoking and cannot has no one stopping him, yet he is not free." }
 further:
   - label: { zh: "主日笔记：在基督的自由里生活", en: "Sunday notes: Christian Living in Christ's Freedom" }
     path: Bilingual_Notes/2026-01-11_Sunday_Christian_Living_in_Christs_Freedom.md

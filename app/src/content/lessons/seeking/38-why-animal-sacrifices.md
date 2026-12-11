@@ -40,6 +40,13 @@ check:
       - { zh: "动物的血不能除罪，基督献了一次永远的祭", en: "Animal blood cannot remove sin; Christ offered one sacrifice forever" }
     answer: 2
     explain: { zh: "希伯来书 10:4 说，公牛和山羊的血断不能除罪；10:12 说基督献了一次永远的赎罪祭，就在神的右边坐下了。旧约献祭指向基督，也在基督里完成。", en: "Hebrews 10:4: the blood of bulls and goats cannot take away sins; 10:12: Christ offered one sacrifice for sins forever and sat down at God's right hand. The old sacrifices pointed to Christ and are fulfilled in him." }
+  - q: { zh: "献祭的人要按手在燔祭牲的头上，这一课说这表示什么？", en: "The worshiper laid a hand on the head of the burnt offering. What does this lesson say that showed?" }
+    options:
+      - { zh: "动物代替人死", en: "The animal dies in the person's place" }
+      - { zh: "献祭的人在祝福牲畜", en: "The worshiper is blessing the animal" }
+      - { zh: "牲畜是献祭的人的财产", en: "The animal is the worshiper's property" }
+    answer: 0
+    explain: { zh: "利未记 1:4 说，献祭的人“要按手在燔祭牲的头上，燔祭便蒙悦纳，为他赎罪”。这一课说，这表示动物代替人死，也让人看见罪带来的是死亡。", en: "Leviticus 1:4 says the worshiper lays his hand on the head of the burnt offering, and it is accepted to make atonement for him. The lesson says this shows the animal dying in the person's place, so that people see that sin brings death." }
 sources:
   - label: { zh: "迈蒙尼德《迷途指津》第三部第 32 章（Friedländer 英译，sacred-texts）", en: "Maimonides, Guide for the Perplexed III.32 (Friedländer translation, sacred-texts)" }
     url: "https://sacred-texts.com/jud/gfp/gfp168.htm"

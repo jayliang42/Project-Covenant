@@ -40,6 +40,13 @@ check:
       - { zh: "两处说的都是当时的罗马皇帝", en: "Both refer to the emperor" }
     answer: 0
     explain: { zh: "以赛亚书 45:22-23 里耶和华说万膝必向他跪拜。腓立比书 2:10-11 把这话用在耶稣身上。", en: "In Isaiah 45:22-23 Yahweh says every knee will bow to him. Philippians 2:10-11 applies these words to Jesus." }
+  - q: { zh: "学者赫塔多认为，把耶稣当作神来敬拜是怎样出现的？", en: "According to the scholar Larry Hurtado, how did the worship of Jesus as God arise?" }
+    options:
+      - { zh: "在最早的犹太基督徒中间很快出现", en: "It appeared quickly among the earliest Jewish Christians" }
+      - { zh: "要到几百年后的外邦教会才慢慢形成", en: "It formed slowly in Gentile churches centuries later" }
+      - { zh: "是罗马皇帝下令以后才开始的", en: "It began only after a Roman emperor ordered it" }
+    answer: 0
+    explain: { zh: "这一课说，赫塔多认为把耶稣当作神来敬拜，在最早的犹太基督徒中间就出现了，更像一次“爆发”，没有经过漫长的演变。也有学者提出质疑，例如邓雅各。", en: "The lesson says Hurtado argues that worship of Jesus as God appeared among the earliest Jewish Christians, more like an explosion than a long development. Other scholars, such as James Dunn, question this." }
 sources:
   - label: { zh: "小普林尼书信 10.96–97（福特汉姆大学网络史料集）", en: "Pliny, Letters 10.96–97 (Fordham Internet History Sourcebooks)" }
     url: "https://sourcebooks.web.fordham.edu/source/pliny1.asp"

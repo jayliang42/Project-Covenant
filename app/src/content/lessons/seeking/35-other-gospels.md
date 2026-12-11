@@ -40,6 +40,13 @@ check:
       - { zh: "1945 年在埃及拿戈玛第的发现", en: "The 1945 discovery at Nag Hammadi in Egypt" }
     answer: 0
     explain: { zh: "在这以前，四福音和保罗书信等主要书卷，到 2 世纪中叶已经被几乎所有基督徒作者接受。", en: "Before that, the major writings such as the four Gospels and Paul's letters had been accepted by almost all Christian authorities by the mid-second century." }
+  - q: { zh: "早期教会认定新约书卷，主要看哪几件事？", en: "What did the early church mainly look at in recognizing New Testament books?" }
+    options:
+      - { zh: "使徒来源、合乎使徒的信仰、各地教会普遍接受", en: "Apostolic origin, agreement with the apostles' faith, wide acceptance in the churches" }
+      - { zh: "由一次大公会议投票决定，再由皇帝批准", en: "A council vote, approved afterwards by the emperor" }
+      - { zh: "只看书写得早不早，凡是早的都收进来", en: "Only how early a book was written; every early book was included" }
+    answer: 0
+    explain: { zh: "这一课说，新约书卷不是某一次会议突然决定的。早期教会主要看：这卷书是不是使徒或者他们身边的人写的；内容是不是和使徒传下来的信仰一致；是不是各地的教会普遍接受、在聚会中诵读。", en: "The lesson says the New Testament books were not decided suddenly by one council. The early church mainly asked whether a book came from an apostle or someone close to one, whether it agreed with the faith the apostles handed down, and whether churches everywhere accepted it and read it in worship." }
 sources:
   - label: { zh: "爱任纽《驳异端》第 1 卷第 31 章（New Advent）", en: "Irenaeus, Against Heresies 1.31 (New Advent)" }
     url: "https://www.newadvent.org/fathers/0103131.htm"

@@ -45,6 +45,13 @@ check:
       - { zh: "人死了就像灯灭了一样", en: "Death is like a lamp going out" }
     answer: 0
     explain: { zh: "耶稣对马大说：复活在我，生命也在我；信我的人虽然死了，也必复活（约 11:25）。孔子则说“未知生，焉知死”（《论语·先进》），较少谈死后的事。", en: "Jesus told Martha, I am the resurrection and the life; whoever believes in me, though he die, will live (John 11:25). Confucius said, not yet knowing life, how can one know death? (Analects 11), speaking little of the afterlife." }
+  - q: { zh: "以弗所书 6:2-3 说孝敬父母是一条怎样的诫命？", en: "According to Ephesians 6:2-3, what kind of commandment is honoring one's parents?" }
+    options:
+      - { zh: "第一条带应许的诫命", en: "The first commandment with a promise" }
+      - { zh: "只给小孩子的诫命", en: "A command only for small children" }
+      - { zh: "新约废掉了的诫命", en: "A command the New Testament abolished" }
+    answer: 0
+    explain: { zh: "这一课说，圣经也看重孝道：“要孝敬父母，使你得福，在世长寿”，这是第一条带应许的诫命（弗 6:2-3）。耶稣也责备过用宗教理由逃避奉养父母的人。", en: "The lesson says the Bible values honoring parents too: honor your father and mother, that it may go well with you, the first commandment with a promise (Ephesians 6:2-3). Jesus also rebuked people who used religious reasons to avoid supporting their parents." }
 ---
 
 ## 己所不欲，勿施于人 | What you do not want done to yourself

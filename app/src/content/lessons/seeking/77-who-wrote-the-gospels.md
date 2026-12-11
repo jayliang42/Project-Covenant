@@ -49,6 +49,13 @@ check:
       - { zh: "路加福音", en: "Luke" }
     answer: 0
     explain: { zh: "许多学者认为马可福音最早，马太和路加都用了马可福音的材料。", en: "Many scholars think Mark came first and that Matthew and Luke both used material from Mark." }
+  - q: { zh: "路加在福音书开头怎样说明他的材料来源？", en: "How does Luke describe his sources at the start of his Gospel?" }
+    options:
+      - { zh: "照亲眼看见的人所传，又详细考察", en: "From eyewitnesses' reports, carefully investigated" }
+      - { zh: "是他在梦中从天使那里听来的话", en: "From words an angel told him in a dream" }
+      - { zh: "是他凭自己想象编出来的故事", en: "From stories he made up himself" }
+    answer: 0
+    explain: { zh: "路加在开头说，这些事“是照传道的人从起初亲眼看见又传给我们的”，他“从起头都详细考察了”，要按着次序写下来（路 1:1-4）。", en: "Luke says at the start that these things were handed down by those who were eyewitnesses from the beginning, and that he investigated everything carefully in order to write an orderly account (Luke 1:1-4)." }
 ---
 
 ## 书里没有署名 | No signature in the text

@@ -40,6 +40,13 @@ check:
       - { zh: "他没有提到", en: "He does not mention it" }
     answer: 0
     explain: { zh: "见《犹太古史》20.9.1。现代学者几乎都承认这一段是原文。", en: "See Antiquities 20.9.1. Modern scholarship almost universally accepts it as authentic." }
+  - q: { zh: "现存最早讲到耶稣的资料是什么？大约写于什么时候？", en: "What are the earliest surviving sources about Jesus, and when were they written?" }
+    options:
+      - { zh: "保罗的书信，约主后 48 到 62 年", en: "Paul's letters, about AD 48 to 62" }
+      - { zh: "马可福音，约主后 150 年", en: "Mark's Gospel, about AD 150" }
+      - { zh: "塔西佗的《编年史》，约主后 116 年", en: "Tacitus's Annals, about AD 116" }
+    answer: 0
+    explain: { zh: "这一课说，现存最早讲到耶稣的资料是保罗的书信，一般认为写于主后 48 到 62 年左右。保罗不是耶稣在世时的同伴，但他认识亲眼见过耶稣的人，例如彼得和主的兄弟雅各（加 1:18-19）。", en: "The lesson says the earliest surviving sources about Jesus are Paul's letters, generally dated to about AD 48–62. Paul did not travel with Jesus during his lifetime. He did know people who had seen Jesus, such as Peter and James the Lord's brother (Galatians 1:18-19)." }
 sources:
   - label: { zh: "约瑟夫《犹太古史》20.200（Whiston 英译）", en: "Josephus, Antiquities 20.200 (Whiston translation)" }
     url: "https://lexundria.com/j_aj/20.200-20.203/wst"

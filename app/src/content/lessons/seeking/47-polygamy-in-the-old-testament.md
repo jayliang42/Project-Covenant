@@ -40,6 +40,13 @@ check:
       - { zh: "雅各娶两个妻子的故事", en: "Jacob's two wives" }
     answer: 0
     explain: { zh: "耶稣回答离婚的问题时说，起初造人的是造男造女，并且说人要离开父母，与妻子连合，二人成为一体（太 19:4-6，引用创 1:27；2:24）。他回到起初的设计，没有拿后来多妻的例子作标准。", en: "Answering on divorce, Jesus said the Creator made them male and female, and a man shall leave his parents and be joined to his wife, the two becoming one flesh (Matthew 19:4-6, citing Genesis 1:27; 2:24). He went back to the original design, not later polygamous examples." }
+  - q: { zh: "摩西的律法对将来的王有什么要求？所罗门怎样做？", en: "What did the law of Moses require of a future king, and what did Solomon do?" }
+    options:
+      - { zh: "不可多立妃嫔；所罗门却有妃嫔一千", en: "Not to take many wives; Solomon had a thousand" }
+      - { zh: "要多立妃嫔；所罗门照样遵守了", en: "To take many wives; Solomon obeyed" }
+      - { zh: "律法没有规定；所罗门只娶了一个", en: "The law said nothing; Solomon had only one wife" }
+    answer: 0
+    explain: { zh: "申命记 17:17 要求王“不可为自己多立妃嫔，恐怕他的心偏邪”。所罗门却有妃七百、嫔三百，“他的妃嫔诱惑他的心去随从别神”（王上 11:3-4）。", en: "Deuteronomy 17:17 says the king must not take many wives, lest his heart turn away. Solomon had seven hundred wives and three hundred concubines, and they turned his heart after other gods (1 Kings 11:3-4)." }
 ---
 
 ## 记载和教导 | Recording and teaching

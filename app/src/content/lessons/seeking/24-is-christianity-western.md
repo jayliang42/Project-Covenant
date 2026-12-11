@@ -45,6 +45,13 @@ check:
       - { zh: "约 99%", en: "About 99%" }
     answer: 0
     explain: { zh: "1910 年，约三分之二的基督徒住在欧洲；到 2010 年，住在欧洲的只占约四分之一。", en: "In 1910 about two-thirds of Christians lived in Europe; by 2010 only about a quarter did." }
+  - q: { zh: "这一课说，耶稣生活和传道的地方在哪里？", en: "According to this lesson, where did Jesus live and teach?" }
+    options:
+      - { zh: "亚洲西部，就是今天的中东", en: "Western Asia, today's Middle East" }
+      - { zh: "欧洲南部，就是今天的意大利", en: "Southern Europe, today's Italy" }
+      - { zh: "北非，就是今天的埃及一带", en: "North Africa, around today's Egypt" }
+    answer: 0
+    explain: { zh: "这一课说，耶稣是犹太人，生在伯利恒，在加利利和耶路撒冷生活和传道。这些地方都在亚洲的西部，就是今天的中东。", en: "The lesson says Jesus was a Jew, born in Bethlehem, who lived and taught in Galilee and Jerusalem. These places are in western Asia, today's Middle East." }
 further:
   - label: { zh: "圣经地点", en: "Bible Places" }
     path: Maps/Bible_Places_Bilingual.md

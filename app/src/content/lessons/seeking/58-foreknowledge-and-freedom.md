@@ -43,6 +43,13 @@ check:
       - { zh: "神预先知道，不等于神使人去做", en: "God foreknowing does not mean God causing" }
     answer: 2
     explain: { zh: "斯坦福哲学百科介绍奥古斯丁的看法：神的预知不是所预知之事的原因。", en: "The Stanford Encyclopedia of Philosophy presents Augustine's view that God's foreknowledge does not cause the foreknown act." }
+  - q: { zh: "波爱修怎样回答这个问题？", en: "How did Boethius answer this question?" }
+    options:
+      - { zh: "神不在时间之中，在永恒里一同看见一切", en: "God is outside time and sees past, present and future together in eternity" }
+      - { zh: "神只知道过去的事，不知道将来的事", en: "God knows only what is past and nothing of the future" }
+      - { zh: "人的每一个选择都是神事先替人做好的", en: "God has made every one of our choices for us beforehand" }
+    answer: 0
+    explain: { zh: "这一课介绍，波爱修认为神不在时间之中。对神来说，没有“昨天已经知道”这回事，他在永恒里一同看见过去、现在和将来。也有批评者不同意这个说法。", en: "The lesson explains that Boethius held that God is not in time. For God there is no knowing something yesterday; in eternity he sees past, present and future together. Critics have questioned this answer." }
 ---
 
 ## 问题是什么 | What the question is

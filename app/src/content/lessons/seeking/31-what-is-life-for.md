@@ -40,6 +40,13 @@ check:
       - { zh: "当孝敬父母；不可杀人", en: "Honor your father and mother; do not kill" }
     answer: 0
     explain: { zh: "耶稣说，你要尽心、尽性、尽意爱主你的神，这是诫命中的第一，且是最大的；其次也相仿，就是要爱人如己。这两条诫命是律法和先知一切道理的总纲（太 22:37-40）。", en: "Jesus said the first and greatest commandment is to love the Lord your God with all your heart, soul and mind, and the second is like it: love your neighbor as yourself. On these two hang the whole law and the prophets (Matthew 22:37-40)." }
+  - q: { zh: "奥古斯丁在《忏悔录》的开头写了什么？", en: "What did Augustine write at the start of his Confessions?" }
+    options:
+      - { zh: "我们的心若不在你里面安息，就不得安宁", en: "Our heart is restless until it rests in you" }
+      - { zh: "人应当先认识自己，再去认识神", en: "One should know oneself first, and then God" }
+      - { zh: "人生的意义在于建立功业，留名后世", en: "Life's meaning lies in great achievements and a lasting name" }
+    answer: 0
+    explain: { zh: "大约 400 年，奥古斯丁在《忏悔录》的开头写道：“你造我们是为了你，我们的心若不在你里面安息，就不得安宁。”这一课说，很多人追求了一样又一样东西以后，发现心里仍然有一块空着。", en: "Around AD 400 Augustine wrote at the start of his Confessions that God made us for himself, and our heart is restless until it rests in him. The lesson says many people find an empty place remains after pursuing one thing after another." }
 sources:
   - label: { zh: "《威斯敏斯德小要理问答》全文（CCEL）", en: "Westminster Shorter Catechism, full text (CCEL)" }
     url: "https://ccel.org/creeds/westminster-shorter-cat.html"

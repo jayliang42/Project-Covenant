@@ -42,6 +42,13 @@ check:
       - { zh: "宣称痛苦只是心里的幻觉，不去想就不痛", en: "Pain is an illusion of the mind; ignore it and it won't hurt" }
     answer: 1
     explain: { zh: "圣经给出一个理解苦难的框架（受造界的失落和最终的更新），也告诉我们神亲自与受苦的人同在，耶稣手上有钉痕。", en: "Scripture gives a framework for understanding suffering (a fallen creation awaiting renewal), and it also tells us that God is with those who suffer. Jesus' hands bear the nail marks." }
+  - q: { zh: "按这一课，约伯的朋友什么时候做得最好？", en: "According to this lesson, when did Job's friends do best?" }
+    options:
+      - { zh: "开口讲道理以前，陪他坐了七天", en: "When they sat with him for seven days before they began to argue" }
+      - { zh: "向约伯解释受苦是因为他犯了罪", en: "When they explained that he suffered because of his sin" }
+      - { zh: "替约伯向神献祭，求神赦免他", en: "When they offered sacrifices for him and asked God to forgive him" }
+    answer: 0
+    explain: { zh: "这一课说，正在受苦的人最先需要的常常是有人陪伴，论证可以以后再说。约伯的朋友在开口讲道理以前，陪他坐了七天，那是他们做得最好的时候。", en: "The lesson says that people who are suffering usually need company first, and arguments can wait. Job's friends did best when they sat with him for seven days before they began to argue." }
 further:
   - label: { zh: "在盼望中面对苦难（双语讲道研读笔记）", en: "Suffering with Hope (Bilingual Study)" }
     path: Bilingual_Notes/2026-01-18_Sunday_Suffering_with_Hope.md

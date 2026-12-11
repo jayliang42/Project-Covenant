@@ -40,6 +40,13 @@ check:
       - { zh: "风雨根本不会临到那房子", en: "No storm came" }
     answer: 1
     explain: { zh: "耶稣说，听了他的话就去行的，好比聪明人把房子盖在磐石上；雨淋、水冲、风吹，撞着那房子，房子总不倒塌（太 7:24-25）。两座房子都遇到风雨，差别在根基。", en: "Jesus said whoever hears and does his words is like a wise man who built on rock; rain, floods and wind beat on the house, and it did not fall (Matthew 7:24-25). Both houses faced storms; the difference was the foundation." }
+  - q: { zh: "这一课怎样解释罗马书 8:28 的“万事都互相效力”？", en: "How does this lesson explain Romans 8:28, that all things work together?" }
+    options:
+      - { zh: "神能在其中做工，叫人得益处", en: "God can work in all of it for good" }
+      - { zh: "发生的每件事本身都是好事", en: "Everything that happens is good in itself" }
+      - { zh: "爱神的人不会遇到任何坏事", en: "Nothing bad ever happens to those who love God" }
+    answer: 0
+    explain: { zh: "这一课说，“我们晓得万事都互相效力，叫爱神的人得益处”（罗 8:28）这句话并没有说每件事本身都好，它说的是神能在其中做工。", en: "The lesson says Romans 8:28 does not claim that every event is good in itself; it says God can work in all of it for the good of those who love him." }
 ---
 
 ## 一个常见的期待 | A common expectation

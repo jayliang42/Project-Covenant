@@ -40,6 +40,13 @@ check:
       - { zh: "加倍惩罚他们的罪", en: "Punish them double" }
     answer: 1
     explain: { zh: "耶利米书 18:7-8 说，我何时论到一邦或一国说要拔出、拆毁、毁坏，我所说的那一国若是转离他们的恶，我就必后悔，不将我想要施行的灾祸降与他们。神的警告常带着悔改的邀请。", en: "Jeremiah 18:7-8: if I announce that a nation will be uprooted and that nation turns from its evil, I will relent of the disaster I intended. God's warnings often carry an invitation to repent." }
+  - q: { zh: "许多神学家怎样理解圣经说神“后悔”？", en: "How do many theologians understand the Bible's statements that God relented?" }
+    options:
+      - { zh: "用人的语言来描写神", en: "As describing God in human language" }
+      - { zh: "神常常犯错，所以要改正", en: "God often makes mistakes and has to correct them" }
+      - { zh: "神的本性和旨意随时在变", en: "God's nature and purpose keep changing" }
+    answer: 0
+    explain: { zh: "这一课说，许多神学家认为，“后悔”是用人的语言描写神，就像圣经说神的“手”“眼睛”一样；神的本性和永恒的旨意不改变，他在历史中也真实地回应人。", en: "The lesson says many theologians read God's relenting as describing God in human language, as Scripture speaks of his hand or his eyes; his nature and eternal purpose do not change, and he does respond to people in history." }
 ---
 
 ## 圣经里的两种说法 | Two kinds of statements

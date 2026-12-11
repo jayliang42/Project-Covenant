@@ -40,6 +40,13 @@ check:
       - { zh: "这节经文其实出自以赛亚书以外的书卷", en: "The verse actually comes from a book other than Isaiah" }
     answer: 1
     explain: { zh: "以赛亚书 7:14 的希伯来文用词是 almah，马太所引的希腊文七十士译本用的是 parthenos。", en: "The Hebrew word in Isaiah 7:14 is almah; the Greek Septuagint, which Matthew quotes, has parthenos." }
+  - q: { zh: "马太和路加讲耶稣的出生，角度有什么不同？", en: "How do Matthew and Luke differ in the angle from which they tell Jesus' birth?" }
+    options:
+      - { zh: "马太从约瑟写，路加从马利亚写", en: "Matthew tells it from Joseph's side, Luke from Mary's" }
+      - { zh: "马太从马利亚写，路加从约瑟写", en: "Matthew tells it from Mary's side, Luke from Joseph's" }
+      - { zh: "两卷书都从东方博士的角度写", en: "Both tell it from the magi's side" }
+    answer: 0
+    explain: { zh: "这一课说，两段记载的角度不同：马太从约瑟的角度写，天使在梦中向约瑟显现；路加从马利亚的角度写。", en: "The lesson says the two accounts take different angles: Matthew writes from Joseph's side, with the angel appearing to Joseph in a dream, and Luke writes from Mary's." }
 sources:
   - label: { zh: "沙夫《基督教信经》：尼西亚-君士坦丁堡信经（CCEL）", en: "Schaff, Creeds of Christendom: the Niceno-Constantinopolitan Creed (CCEL)" }
     url: "https://ccel.org/ccel/schaff/creeds1.iv.iii.html"

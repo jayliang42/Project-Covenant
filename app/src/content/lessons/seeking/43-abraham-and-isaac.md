@@ -40,6 +40,13 @@ check:
       - { zh: "神说这不是他所吩咐的", en: "God says he never commanded it" }
     answer: 2
     explain: { zh: "耶利米书 7:31 里神说这不是他所吩咐的，也不是他心所起的意。利未记 18:21 也禁止把儿女献给摩洛。", en: "In Jeremiah 7:31 God says he did not command it, nor did it come into his mind. Leviticus 18:21 also forbids giving children to Molech." }
+  - q: { zh: "希伯来书说，亚伯拉罕献以撒的时候心里怎样想？", en: "According to Hebrews, what did Abraham reason as he offered Isaac?" }
+    options:
+      - { zh: "以为神还能叫人从死里复活", en: "That God could raise the dead" }
+      - { zh: "以为以撒并不是应许之子", en: "That Isaac was not the promised son" }
+      - { zh: "以为献了以撒就能得到更多儿子", en: "That offering Isaac would earn him more sons" }
+    answer: 0
+    explain: { zh: "神曾经应许“从以撒生的，才要称为你的后裔”（创 21:12）。希伯来书说，亚伯拉罕“以为神还能叫人从死里复活”（来 11:19）。", en: "God had promised that Abraham's offspring would be named through Isaac (Genesis 21:12). Hebrews says Abraham reasoned that God could raise the dead (Hebrews 11:19)." }
 sources:
   - label: { zh: "迈蒙尼德《迷途指津》第三部第 24 章（Friedländer 英译，sacred-texts）", en: "Maimonides, Guide for the Perplexed III.24 (Friedländer translation, sacred-texts)" }
     url: "https://sacred-texts.com/jud/gfp/gfp160.htm"

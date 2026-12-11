@@ -40,6 +40,13 @@ check:
       - { zh: "马丁·路德，在 16 世纪的时候", en: "Martin Luther, during the sixteenth century" }
     answer: 0
     explain: { zh: "亚他那修的书信在尼西亚会议之后四十多年，也不是皇帝的命令。", en: "Athanasius's letter came more than forty years after Nicaea, and it was not an imperial decree." }
+  - q: { zh: "“尼西亚会议定下正典”这个说法，主要来源似乎是谁？", en: "Who seems to be the main source of the claim that the council of Nicaea fixed the canon?" }
+    options:
+      - { zh: "18 世纪的伏尔泰", en: "Voltaire in the 18th century" }
+      - { zh: "4 世纪的亚他那修", en: "Athanasius in the 4th century" }
+      - { zh: "16 世纪的路德", en: "Luther in the 16th century" }
+    answer: 0
+    explain: { zh: "这一课说，这个说法的主要来源似乎是 18 世纪的伏尔泰。他引用的故事出自一部叫作 Synodicon Vetus 的晚期文献，学者称之为虚构的轶事。现存资料里没有尼西亚会议讨论正典的记录。", en: "The lesson says the claim seems to come mainly from Voltaire in the eighteenth century, who drew on a story in a late document called the Synodicon Vetus that scholars regard as fictional. No surviving record shows the council of Nicaea discussing the canon." }
 sources:
   - label: { zh: "亚他那修第 39 封复活节书信（367，New Advent）", en: "Athanasius, Festal Letter 39 (367, New Advent)" }
     url: "https://www.newadvent.org/fathers/2806039.htm"

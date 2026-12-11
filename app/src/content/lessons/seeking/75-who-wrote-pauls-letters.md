@@ -47,6 +47,13 @@ check:
       - { zh: "罗马教会的一位长老", en: "An elder in Rome" }
     answer: 1
     explain: { zh: "罗马书 16:22 说，我这代笔写信的德丢，在主里面问你们安。保罗常请人代笔，自己在信尾亲笔问安（林前 16:21；加 6:11）。", en: "Romans 16:22: I Tertius, who wrote this letter, greet you in the Lord. Paul often used a scribe and added a greeting in his own hand at the end (1 Corinthians 16:21; Galatians 6:11)." }
+  - q: { zh: "关于希伯来书的作者，今天多数学者怎样看？", en: "What do most scholars today think about the author of Hebrews?" }
+    options:
+      - { zh: "多数认为不是保罗写的", en: "Most think Paul did not write it" }
+      - { zh: "一致认为是保罗亲笔写的", en: "All agree Paul wrote it himself" }
+      - { zh: "认为是彼得写给罗马人的", en: "They think Peter wrote it to the Romans" }
+    answer: 0
+    explain: { zh: "这一课说，希伯来书没有署名，教会历史上曾被归给保罗，但早在俄利根的时候就有人怀疑；今天多数学者认为不是保罗写的。", en: "The lesson says Hebrews names no author. The church once attributed it to Paul, doubts go back as far as Origen, and most scholars today think Paul did not write it." }
 ---
 
 ## 信是怎样写成的 | How the letters were written

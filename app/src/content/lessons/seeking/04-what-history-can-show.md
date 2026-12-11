@@ -42,6 +42,13 @@ check:
       - { zh: "认定圣经的这段记载因此不可信，整卷书都不必读", en: "Conclude the account is unreliable and the whole book need not be read" }
     answer: 0
     explain: { zh: "这一课说，遇到对不上或证据不足的地方，要分清发掘出来的事实、推测和目前还不知道的部分。背景相符不等于神迹已被证明，对不上也不等于已被推翻。", en: "The lesson says that where the evidence does not line up or is too thin, one should separate what was excavated, what is inference, and what is still unknown. A matching background does not prove a miracle, and a mismatch does not settle the question either." }
+  - q: { zh: "按这一课所引的塔西佗，基督是在谁统治时、被谁处死的？", en: "According to Tacitus as quoted in this lesson, under whose reign and by whom was Christ executed?" }
+    options:
+      - { zh: "提比留统治时，被巡抚本丢·彼拉多处死", en: "Under Tiberius, by the governor Pontius Pilate" }
+      - { zh: "尼禄统治时，被罗马城的官长处死", en: "Under Nero, by the officials of Rome" }
+      - { zh: "奥古斯都统治时，被希律王处死", en: "Under Augustus, by King Herod" }
+    answer: 0
+    explain: { zh: "这一课引塔西佗的《编年史》说，基督“在提比留统治时，被巡抚本丢·彼拉多处以极刑”。多数学者认为这段是塔西佗原文，是独立于基督教的罗马资料。", en: "The lesson cites the Annals of Tacitus: Christ was executed by the governor Pontius Pilate in the reign of Tiberius. Most scholars regard the passage as genuine, an independent Roman source." }
 further:
   - label: { zh: "史料与考古旁证索引", en: "Historical & Archaeological Evidence Index" }
     path: Bible_Timeline/史料与考古旁证索引.md

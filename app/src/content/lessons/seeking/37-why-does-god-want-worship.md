@@ -40,6 +40,13 @@ check:
       - { zh: "他们献上的祭物太少太差", en: "Their offerings were too few" }
     answer: 1
     explain: { zh: "见以赛亚书 1:13-17。神说：“学习行善，寻求公平，解救受欺压的。”", en: "See Isaiah 1:13-17. God says, “Learn to do well. Seek justice. Relieve the oppressed.”" }
+  - q: { zh: "这一课说，人如果不敬拜神，会怎样？", en: "According to this lesson, what happens when people do not worship God?" }
+    options:
+      - { zh: "总会把心交给别的东西", en: "They give their hearts to something else" }
+      - { zh: "就再也不需要任何东西", en: "They no longer need anything at all" }
+      - { zh: "就会变得完全自由", en: "They become completely free" }
+    answer: 0
+    explain: { zh: "这一课说，圣经认为人总会把心交给某样东西。金钱、成功、别人的认可、一段关系，都可能成为心里最高的东西；它们向人要很多，却给不了人想要的满足。", en: "The lesson says the Bible holds that people always give their hearts to something. Money, success, others' approval or a relationship can become the highest thing in the heart; they demand a great deal and cannot give the satisfaction people want." }
 ---
 
 ## 一个合理的疑问 | A fair question

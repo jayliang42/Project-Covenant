@@ -45,6 +45,13 @@ check:
       - { zh: "只有祭司才可以在圣殿里替人祷告", en: "Only priests may pray for others, in the temple" }
     answer: 0
     explain: { zh: "耶稣把祷告讲成孩子对父亲说话，不是念咒语，也不是靠次数打动神。", en: "Jesus describes prayer as a child speaking to a father. It is no spell, and God is not moved by the number of repetitions." }
+  - q: { zh: "这一课说圣经也记下了没有照所求成就的祷告。下面哪一个是这一课举的例子？", en: "This lesson says the Bible records prayers that were not granted as asked. Which of these is one of its examples?" }
+    options:
+      - { zh: "保罗三次求主挪去身上的刺", en: "Paul asking three times for his thorn to be removed" }
+      - { zh: "所罗门求智慧，神没有赐给他", en: "Solomon asking for wisdom and not receiving it" }
+      - { zh: "哈拿求儿子，一直没有得着", en: "Hannah asking for a son and never having one" }
+    answer: 0
+    explain: { zh: "这一课举了两个例子：耶稣在客西马尼园求父把苦杯撤去，然后说“不要照我的意思，只要照你的意思”；保罗三次求主挪去他身上的刺，主说“我的恩典够你用的”。", en: "The lesson gives two examples: in Gethsemane Jesus asked the Father to take the cup away and then prayed for the Father's will to be done; Paul asked three times for his thorn to be removed, and the Lord said his grace was enough." }
 further:
   - label: { zh: "主祷文逐句读", en: "The Lord’s Prayer, Phrase by Phrase" }
     path: Bible_Timeline/Lords_Prayer_Bilingual.md

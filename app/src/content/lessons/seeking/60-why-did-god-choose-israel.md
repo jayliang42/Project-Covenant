@@ -40,6 +40,13 @@ check:
       - { zh: "地上的万族", en: "All the families of the earth" }
     answer: 2
     explain: { zh: "神对亚伯兰说，地上的万族都要因你得福（创 12:3）。拣选一个民族，是为了把祝福带给所有民族。", en: "God told Abram that all the families of the earth would be blessed through him (Genesis 12:3). Choosing one people was for blessing all peoples." }
+  - q: { zh: "这一课举的哪一位外族女子，后来成了大卫王的曾祖母？", en: "Which foreign woman in this lesson later became King David's great-grandmother?" }
+    options:
+      - { zh: "摩押女子路得", en: "Ruth the Moabite" }
+      - { zh: "西顿的那个寡妇", en: "The widow of Sidon" }
+      - { zh: "尼尼微城的王后", en: "The queen of Nineveh" }
+    answer: 0
+    explain: { zh: "路得对婆婆说：“你的国就是我的国，你的神就是我的神”（得 1:16），后来成了大卫王的曾祖母。这一课用她说明旧约里神对外族人的关心。", en: "Ruth told her mother-in-law that her people would be Ruth's people and her God Ruth's God (Ruth 1:16), and she later became King David's great-grandmother. The lesson uses her to show God's care for other peoples in the Old Testament." }
 ---
 
 ## 一个合理的问题 | A fair question

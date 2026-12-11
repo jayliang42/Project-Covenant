@@ -40,6 +40,13 @@ check:
       - { zh: "使徒的教训、交接、擘饼、祈祷", en: "Teaching, fellowship, breaking bread, prayer" }
     answer: 2
     explain: { zh: "使徒行传 2:42 说，最早的信徒都恒心遵守使徒的教训，彼此交接，擘饼，祈祷。这四件事都是和别人一起做的。", en: "Acts 2:42: the earliest believers devoted themselves to the apostles' teaching, fellowship, breaking bread and prayer, all done together." }
+  - q: { zh: "希伯来书 10:24-25 劝信徒怎样？", en: "What does Hebrews 10:24-25 urge believers to do?" }
+    options:
+      - { zh: "不可停止聚会，要彼此相顾", en: "Not to give up meeting, and to care for one another" }
+      - { zh: "信主以后就不必再聚会", en: "To stop gathering once they believe" }
+      - { zh: "只在节期的时候才聚会", en: "To meet only at the festivals" }
+    answer: 0
+    explain: { zh: "希伯来书劝信徒“不可停止聚会”，要“彼此相顾，激发爱心，勉励行善”（来 10:24-25）。这一课说，信耶稣的人被放在一个群体里。", en: "Hebrews urges believers not to give up meeting together, and to consider how to stir one another to love and good works (Hebrews 10:24-25). The lesson says that those who believe in Jesus are placed in a community." }
 ---
 
 ## 一个常见的想法 | A common thought

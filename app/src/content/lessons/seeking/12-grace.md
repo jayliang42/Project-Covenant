@@ -45,6 +45,13 @@ check:
       - { zh: "什么工钱都没有得到", en: "Nothing at all" }
     answer: 0
     explain: { zh: "家主说：“我给那后来的和给你一样，这是我愿意的”（太 20:14）。比喻讲的是神的慷慨，他给人的超过人挣得的。", en: "The owner said, “It is my desire to give to this last just as much as to you” (Matthew 20:14). The parable is about God's generosity: he gives more than people earn." }
+  - q: { zh: "蒙了恩典的人还要不要行善？这一课怎样回答？", en: "Should people who have received grace still do good? How does this lesson answer?" }
+    options:
+      - { zh: "要，行善是对恩典的回应", en: "Yes, good works are a response to grace" }
+      - { zh: "不必，恩典使行善变得多余", en: "No, grace makes good works unnecessary" }
+      - { zh: "要，行善多了才能保住恩典", en: "Yes, enough good works keep grace from being lost" }
+    answer: 0
+    explain: { zh: "保罗在以弗所书 2:8-9 说得救本乎恩，接着在第 10 节说，我们在基督里造成，“为要叫我们行善”。行善是对恩典的回应，人不是靠行善去换恩典。", en: "In Ephesians 2:8-9 Paul says salvation is by grace, and in verse 10 he says we were created in Christ for good works. Good works are a response to grace; people do not earn grace by them." }
 further:
   - label: { zh: "耶稣的比喻", en: "Parables of Jesus" }
     path: Bible_Timeline/Parables_of_Jesus_Bilingual.md

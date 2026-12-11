@@ -40,6 +40,13 @@ check:
       - { zh: "他在十字架上其实并没有真的死去", en: "He did not really die on the cross at all" }
     answer: 0
     explain: { zh: "耶稣说：我将命舍去，好再取回来。没有人夺我的命去，是我自己舍的；我有权柄舍了，也有权柄取回来（约 10:17-18）。", en: "Jesus said he lays down his life to take it up again; no one takes it from him, he lays it down of his own accord, with authority to lay it down and take it up (John 10:17-18)." }
+  - q: { zh: "这一课用被人打碎东西的例子说明什么？", en: "What does this lesson use the example of someone breaking your things to show?" }
+    options:
+      - { zh: "饶恕的人往往要自己承担损失", en: "The one who forgives usually bears the loss" }
+      - { zh: "饶恕只要说一句算了，没有代价", en: "Forgiving costs nothing; you just say never mind" }
+      - { zh: "打碎东西的人一定要加倍赔偿", en: "Whoever breaks something must always pay double" }
+    answer: 0
+    explain: { zh: "这一课说，有人打碎了你的东西、伤了你的心，你饶恕他，损失并没有消失，是你自己承担了下来。饶恕的人往往要付上代价。", en: "The lesson says that when someone breaks your things or hurts you and you forgive, the loss does not vanish; you carry it yourself. Forgiveness usually costs the one who forgives." }
 ---
 
 ## 一个合理的问题 | A fair question

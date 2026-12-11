@@ -45,6 +45,13 @@ check:
       - { zh: "看着他，就爱他，让他自己决定", en: "Looked at him, loved him, let him choose" }
     answer: 2
     explain: { zh: "《马可福音》10:21 说，耶稣“看着他，就爱他”。耶稣说得很清楚，也尊重这个人的选择。", en: "Mark 10:21 says Jesus “looking at him loved him.” Jesus spoke plainly and respected the man's choice." }
+  - q: { zh: "宝贝藏在地里的比喻，说明跟随耶稣的什么？", en: "What does the parable of the treasure hidden in a field show about following Jesus?" }
+    options:
+      - { zh: "放下一切，因为得到的更好，心里欢喜", en: "He gives up everything gladly, because what he gains is better" }
+      - { zh: "要先把宝贝藏好，不让别人知道", en: "He must hide the treasure so no one else knows" }
+      - { zh: "变卖一切以后，心里只剩下忧愁", en: "After selling everything he is left only with sorrow" }
+    answer: 0
+    explain: { zh: "耶稣说，人遇见藏在地里的宝贝，“欢欢喜喜地去变卖一切所有的，买这块地”（太 13:44）。这一课说，放下的东西是真的，得到的也是真的。", en: "Jesus says the man who finds treasure hidden in a field goes in his joy, sells all he has and buys the field (Matthew 13:44). The lesson says that what is given up is real, and what is gained is real too." }
 further:
   - label: { zh: "圣经故事线第一步", en: "First Steps in the Bible Story" }
     path: Bible_Timeline/First_Steps_Bilingual.md

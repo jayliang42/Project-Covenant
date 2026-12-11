@@ -40,6 +40,13 @@ check:
       - { zh: "这件事一定是后来的人自己编出来的", en: "The event must have been invented later" }
     answer: 1
     explain: { zh: "《马可福音》写“犹太人的王”，《约翰福音》写“犹太人的王，拿撒勒人耶稣”。牌子可能用三种文字写成（约 19:20），作者也可能各自概括。主要内容是一致的。", en: "Mark has “THE KING OF THE JEWS,” and John has “JESUS OF NAZARETH, THE KING OF THE JEWS.” The sign may have been written in three languages (John 19:20), and each author may have summarized it in his own way. The main content agrees." }
+  - q: { zh: "几个证人讲同一件事，细节有出入，主要内容一致。这一课说法庭通常怎样看？", en: "When several witnesses agree on the main events and differ in details, how does this lesson say courts usually view it?" }
+    options:
+      - { zh: "认为这样的证词比较可信", en: "As more credible testimony" }
+      - { zh: "认为证人中间一定有人说谎", en: "As proof that one of them is lying" }
+      - { zh: "认为整件事不可能发生过", en: "As proof that the event never happened" }
+    answer: 0
+    explain: { zh: "这一课说，几个证人讲同一件事，细节上有出入，主要内容却一致，法庭通常认为这样的证词比较可信。几份证词一字不差，反而会让人怀疑是事先串通好的。", en: "The lesson says that when several witnesses agree on the main events and differ in details, courts usually find their testimony more credible. Statements that match word for word raise suspicion of collusion." }
 further:
   - label: { zh: "新约时间线", en: "New Testament Timeline" }
     path: Bible_Timeline/New_Testament_Timeline_Bilingual.md

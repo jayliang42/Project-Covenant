@@ -45,6 +45,13 @@ check:
       - { zh: "各宗派完全相同的教会治理和组织", en: "Identical church government" }
     answer: 1
     explain: { zh: "这些是早期信经表达的信仰。宗派之间的分别，多数在这些基本信仰以外的地方。", en: "This is the faith expressed in the early creeds. Most differences between denominations lie outside this core." }
+  - q: { zh: "这一课说，慕道的朋友可以先放下宗派的问题，先问什么？", en: "This lesson says seekers can set aside the question of denominations. What should they ask first?" }
+    options:
+      - { zh: "耶稣是谁，他真的复活了吗", en: "Who Jesus is, and whether he really rose" }
+      - { zh: "哪一个宗派的人数最多", en: "Which denomination is the largest" }
+      - { zh: "哪一个宗派的历史最长", en: "Which denomination is the oldest" }
+    answer: 0
+    explain: { zh: "这一课说，对慕道的朋友来说，宗派的问题可以先放一放。更重要的问题是：耶稣是谁？他真的复活了吗？前面几课已经讨论过这些问题。", en: "The lesson says that seekers can set the question of denominations aside for now. The more important questions are who Jesus is and whether he really rose, which earlier lessons discuss." }
 sources:
   - label: { zh: "全球基督教（皮尤研究中心，2011）", en: "Global Christianity (Pew Research Center, 2011)" }
     url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/"

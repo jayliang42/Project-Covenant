@@ -40,6 +40,13 @@ check:
       - { zh: "历史上所有基督徒都一致反对奴隶制", en: "All Christians in history opposed it" }
     answer: 1
     explain: { zh: "例如贵格会、卫斯理、威伯福斯根据圣经反对奴隶制；美国南方也有人引用以弗所书 6:5 等经文为奴隶制辩护。", en: "For example, the Quakers, Wesley, and Wilberforce opposed slavery from Scripture, while some in the American South cited passages such as Ephesians 6:5 to defend it." }
+  - q: { zh: "摩西律法对因欠债卖身为奴的希伯来人怎样规定？", en: "What did the law of Moses say about a Hebrew who became a servant through debt?" }
+    options:
+      - { zh: "服事六年，第七年白白地出去", en: "He served six years and went free in the seventh" }
+      - { zh: "一辈子作奴仆，子孙也一样", en: "He was a slave for life, and so were his children" }
+      - { zh: "主人可以随意把他卖到外邦", en: "The master could sell him abroad at will" }
+    answer: 0
+    explain: { zh: "出埃及记 21:2 说，希伯来人卖身为奴，“必服事你六年；第七年他可以自由，白白地出去”。放他走的时候也不可使他空手而去。这一课介绍的一种理解是，律法在限制当时已有的制度。", en: "Exodus 21:2 says a Hebrew servant was to serve six years and go free in the seventh without paying, and he was not to be sent away empty-handed. One reading the lesson presents is that the law was limiting an institution that already existed." }
 sources:
   - label: { zh: "约翰·卫斯理《关于奴隶制的思考》（古登堡计划）", en: "John Wesley, Thoughts upon Slavery (Project Gutenberg)" }
     url: "https://gutenberg.org/ebooks/68144"
