@@ -3,7 +3,8 @@ import { loadTracks } from '../../../lib/content';
 import { TRACK_ORDER } from '../../../config';
 import { prepare } from '../../../lib/quiz';
 
-// Quiz questions per track, ready to show, fetched only by the daily review page.
+// Quiz questions for a whole path. The daily review now fetches the per-course files in [track]/;
+// it falls back to this file for lessons a copy saved offline earlier does not have.
 export const getStaticPaths = () => TRACK_ORDER.map((track) => ({ params: { track } }));
 
 export const GET: APIRoute = async ({ params }) => {

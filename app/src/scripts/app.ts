@@ -724,9 +724,14 @@ async function setupDailyReview() {
     });
   }
 
-  const tracks = [...new Set(pick.map((k) => trackOf(k)))];
-  const sets = Object.assign({}, ...(await Promise.all(tracks.map((t) => getJson<Record<string, Question[]>>(`data/quiz/${t}.json`))))) as Record<string, Question[]>;
   const all = data.tracks.flatMap((t) => t.lessons);
+  // Fetch only the courses the due questions come from.
+  const ids = [...new Set(pick.map((k) => k.split('#')[0]))];
+  const courses = [...new Set(ids.map((id) => `${trackOf(id)}/${all.find((l) => l.id === id)?.unit || ''}`))];
+  const sets = Object.assign({}, ...(await Promise.all(courses.map((c) => getJson<Record<string, Question[]>>(`data/quiz/${c}.json`))))) as Record<string, Question[]>;
+  // A copy saved offline before the per-course files existed holds only the whole-path file.
+  const missing = [...new Set(ids.filter((id) => !sets[id]).map(trackOf))];
+  if (missing.length) Object.assign(sets, ...(await Promise.all(missing.map((t) => getJson<Record<string, Question[]>>(`data/quiz/${t}.json`)))));
   const qBox = box.querySelector<HTMLElement>('[data-review-questions]')!;
   let n = 0;
   qBox.innerHTML = pick
@@ -783,13 +788,13 @@ function setupOffline() {
         const unit = b.closest('details');
         const status = unit?.querySelector<HTMLElement>('[data-offline-status]');
         const lessons = $$<HTMLAnchorElement>('[data-lesson-node] a', unit || document).map((a) => a.href);
-        // Also what the daily review needs offline: its page, this path's quiz data, the glossary for word cards,
+        // Also what the daily review needs offline: its page, this course's quiz data, the glossary for word cards,
         // and this course's review page.
-        const track = document.querySelector<HTMLElement>('[data-set-track]')?.dataset.setTrack;
+        const course = unit?.querySelector<HTMLElement>('[data-unit-progress]')?.dataset.unitProgress?.replace(':', '/');
         const extra = [
           `${BASE}review/`,
           `${BASE}data/glossary.json`,
-          ...(track ? [`${BASE}data/quiz/${track}.json`] : []),
+          ...(course ? [`${BASE}data/quiz/${course}.json`] : []),
           ...$$<HTMLAnchorElement>('.review-node a', unit || document).map((a) => a.href),
         ];
         const urls = [...lessons, ...extra];
