@@ -40,6 +40,13 @@ check:
       - { zh: "这人没有犯什么该死该绑的罪", en: "This man has done nothing worthy of death or chains" }
     answer: 2
     explain: { zh: "亚基帕和非斯都退出来商量，说：“这人并没有犯什么该死该绑的罪”，亚基帕又说：“这人若没有上告于凯撒，就可以释放了”（徒 26:31-32）。罗马官员一再承认保罗无罪。", en: "Agrippa and Festus withdrew and agreed that this man had done nothing worthy of death or bonds, and Agrippa said he could have been released had he not appealed to Caesar (Acts 26:31-32). Roman officials repeatedly found Paul innocent." }
+  - q: { zh: "非斯都说保罗癫狂了，保罗怎样回答？", en: "When Festus said Paul was out of his mind, how did Paul answer?" }
+    options:
+      - { zh: "我说的乃是真实明白话", en: "I speak true and sober words" }
+      - { zh: "我承认自己确实是癫狂了", en: "I admit I am out of my mind" }
+      - { zh: "请大人先把我释放再说", en: "Please release me first" }
+    answer: 0
+    explain: { zh: "非斯都大声说保罗的学问太大，反叫他癫狂了。保罗说：“非斯都大人，我不是癫狂，我说的乃是真实明白话”（徒 26:24-25）。", en: "Festus shouted that Paul's great learning had driven him mad. Paul answered that he was not mad, and that he was speaking true and sober words (Acts 26:24-25)." }
 ---
 
 ## 在腓力斯面前 | Before Felix

@@ -40,6 +40,13 @@ check:
       - { zh: "后人为方便查找加上的", en: "Added later to make passages easy to find" }
     answer: 2
     explain: { zh: "原稿没有章节号。读经时可以留意：一章的结尾不一定是一段意思的结尾。", en: "The original manuscripts had no chapter or verse numbers. When you read, keep in mind that the end of a chapter is not always the end of a thought." }
+  - q: { zh: "这一课说，读经时为什么最好看看前后几节？", en: "According to this lesson, why is it good to read the verses around a passage?" }
+    options:
+      - { zh: "章节号可能把一段意思切开", en: "Chapter and verse numbers can split a thought" }
+      - { zh: "前后几节通常比较好背", en: "Nearby verses are easier to memorize" }
+      - { zh: "那样读得比较快一点", en: "It makes reading faster" }
+    answer: 0
+    explain: { zh: "这一课说，章节号让人很快找到一句话，可是它也会把一段完整的意思切开。所以读经的时候，最好看看前后几节，再看整段在讲什么。", en: "The lesson says verse numbers help us find a sentence quickly, and they can also cut a complete thought apart. So when reading, look at the verses around it and see what the whole passage is saying." }
 further:
   - label: { zh: "读经工具箱", en: "Bible Reading Toolkit" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md

@@ -40,6 +40,13 @@ check:
       - { zh: "他们亲眼见过他的威荣", en: "They had been eyewitnesses of his majesty" }
     answer: 2
     explain: { zh: "彼得写道：“我们……乃是亲眼见过他的威荣”，并说他们同耶稣在圣山的时候，亲自听见从天上来的声音（彼后 1:16-18）。他强调这不是编造的故事。", en: "Peter wrote that they “were eyewitnesses of his majesty,” and that on the holy mountain they heard the voice from heaven themselves (2 Peter 1:16-18). He stressed that this was no invented tale." }
+  - q: { zh: "彼得说要搭三座棚的时候，云彩里的声音说什么？", en: "When Peter offered to build three shelters, what did the voice from the cloud say?" }
+    options:
+      - { zh: "这是我的爱子，你们要听他", en: "This is my beloved Son; listen to him" }
+      - { zh: "你们就在这山上搭三座棚吧", en: "Yes, build three shelters on this mountain" }
+      - { zh: "你们快快下山回到城里去吧", en: "Hurry down the mountain to the town" }
+    answer: 0
+    explain: { zh: "彼得说要搭三座棚，话还没说完，“忽然有一朵光明的云彩遮盖他们，且有声音从云彩里出来，说：这是我的爱子，我所喜悦的。你们要听他！”（太 17:4-5）", en: "While Peter was still speaking about the three shelters, a bright cloud overshadowed them, and a voice from the cloud said, This is my beloved Son, with whom I am well pleased; listen to him (Matthew 17:4-5)." }
 ---
 
 ## 你们说我是谁？ | Who do you say I am?

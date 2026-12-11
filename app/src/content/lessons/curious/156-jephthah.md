@@ -40,6 +40,13 @@ check:
       - { zh: "没有王，各人任意而行", en: "No king, and everyone did what was right in his own eyes" }
     answer: 2
     explain: { zh: "士师记的结尾说：“那时，以色列中没有王，各人任意而行”（士 21:25）。全书一再出现百姓离开神、受欺压、呼求、得拯救、又离开的循环，后来的士师像耶弗他、参孙，本身也带着很多问题。", en: "Judges ends: “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25). The book repeats the cycle of turning away, oppression, crying out, rescue and relapse, and later judges such as Jephthah and Samson were themselves seriously flawed." }
+  - q: { zh: "这一课说，无论对结局怎样理解，耶弗他的誓言怎样？", en: "According to this lesson, however the ending is understood, what was Jephthah's vow like?" }
+    options:
+      - { zh: "轻率的，给女儿带来痛苦", en: "Rash, and it brought his daughter great pain" }
+      - { zh: "是神亲自吩咐的好誓言", en: "A good vow God himself commanded" }
+      - { zh: "没有给任何人带来影响", en: "It affected no one" }
+    answer: 0
+    explain: { zh: "这一课说，解经者对结局有不同的理解；无论哪种理解，这个誓言都是轻率的，给一个无辜的女儿带来很大的痛苦。", en: "The lesson says interpreters understand the ending differently, but on any reading the vow was rash and brought great pain to an innocent daughter." }
 ---
 
 ## 被赶出家门的人 | The one driven from home

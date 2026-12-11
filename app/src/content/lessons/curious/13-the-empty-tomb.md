@@ -40,6 +40,13 @@ check:
       - { zh: "在他们面前行了一个从天上来的大神迹", en: "Performed a great sign from heaven before them" }
     answer: 1
     explain: { zh: "耶稣说：“摸我看看！魂无骨无肉，你们看，我是有的”（路 24:39）。福音书讲的是身体的复活。", en: "Jesus said, “Touch me and see, for a spirit doesn’t have flesh and bones, as you see that I have” (Luke 24:39). The Gospels describe a bodily resurrection." }
+  - q: { zh: "保罗说，若基督没有复活，会怎样？", en: "According to Paul, what follows if Christ has not been raised?" }
+    options:
+      - { zh: "所传的和所信的都是枉然", en: "Preaching and faith are both in vain" }
+      - { zh: "信仰仍然和从前一样有意义", en: "Faith means just as much as before" }
+      - { zh: "教会只是少了一个节日而已", en: "The church just loses one holiday" }
+    answer: 0
+    explain: { zh: "保罗说得很直接：“若基督没有复活，我们所传的便是枉然，你们所信的也是枉然”（林前 15:14）。", en: "Paul says it plainly: if Christ has not been raised, our preaching is in vain and your faith is also in vain (1 Corinthians 15:14)." }
 further:
   - label: { zh: "复活与早期见证：文本史与历史研究边界", en: "Resurrection and Early Witnesses: Textual History and Historical Boundaries" }
     path: Bible_Timeline/复活与早期见证_文本史与历史研究边界.md

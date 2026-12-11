@@ -40,6 +40,13 @@ check:
       - { zh: "他是在示罗圣殿里出生的", en: "He was born at the Shiloh sanctuary" }
     answer: 1
     explain: { zh: "哈拿在示罗哭着祷告，许愿若得儿子就把他献给耶和华。后来她生了儿子，起名叫撒母耳，说：“这是我从耶和华那里求来的”（撒上 1:20）。孩子断奶以后，她就把他带到示罗交给以利。", en: "Hannah prayed in tears at Shiloh, vowing to give a son to Yahweh. She bore a son and named him Samuel, saying, “Because I have asked him of Yahweh” (1 Samuel 1:20). After he was weaned she brought him to Eli at Shiloh." }
+  - q: { zh: "以利祝福哈拿以后，她还没有怀孕，脸上怎样？", en: "After Eli blessed Hannah, before she conceived, what was her face like?" }
+    options:
+      - { zh: "再不带愁容了", en: "No longer sad" }
+      - { zh: "仍然愁眉苦脸", en: "Still full of sorrow" }
+      - { zh: "生气地瞪着以利", en: "Glaring angrily at Eli" }
+    answer: 0
+    explain: { zh: "“于是妇人走去吃饭，面上再不带愁容了”（撒上 1:18）。这一课说，这时她还没有怀孕，事情还没有改变，她的心却已经不同了。", en: "The woman went her way and ate, and her face was no longer sad (1 Samuel 1:18). The lesson says she had not yet conceived and nothing had changed, yet her heart was already different." }
 ---
 
 ## 年年的愁苦 | Sorrow year after year

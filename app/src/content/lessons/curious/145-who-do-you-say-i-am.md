@@ -40,6 +40,13 @@ check:
       - { zh: "舍己，背起十字架来跟从他", en: "Deny themselves, take up their cross and follow" }
     answer: 2
     explain: { zh: "耶稣刚说自己要受苦被杀，彼得劝他不可，被耶稣责备。接着耶稣说：“若有人要跟从我，就当舍己，背起他的十字架来跟从我”（太 16:24）。跟从他就是走他所走的路。", en: "Jesus had just said he would suffer and be killed, and Peter rebuked him and was rebuked in turn. Then Jesus said, “If anyone desires to come after me, let him deny himself, and take up his cross, and follow me” (Matthew 16:24): to follow him is to walk his road." }
+  - q: { zh: "彼得劝耶稣不要受苦，耶稣怎样责备他？", en: "When Peter urged Jesus not to suffer, how did Jesus rebuke him?" }
+    options:
+      - { zh: "你只体贴人的意思", en: "You think only of human things" }
+      - { zh: "你说得对，我不去耶路撒冷了", en: "You are right; I won't go to Jerusalem" }
+      - { zh: "你的心意很好，我会考虑", en: "You mean well; I will think about it" }
+    answer: 0
+    explain: { zh: "耶稣转过来，对彼得说：“撒但，退我后边去吧！你是绊我脚的；因为你不体贴神的意思，只体贴人的意思。”（太 16:23）", en: "Jesus turned and said to Peter, Get behind me, Satan; you are a stumbling block to me, for you are setting your mind on human things and not on the things of God (Matthew 16:23)." }
 ---
 
 ## 人说我是谁？ | Who do people say I am?

@@ -40,6 +40,13 @@ check:
       - { zh: "和耶稣争论律法的意思", en: "He argued with Jesus about the law" }
     answer: 0
     explain: { zh: "耶稣叫他变卖所有的分给穷人，“他听见这话，脸上就变了色，忧忧愁愁地走了，因为他的产业很多”（可 10:22）。经文说耶稣是“爱他”才这样说的（可 10:21）。", en: "Jesus told him to sell everything and give to the poor; “his face fell at that saying, and he went away sorrowful, for he was one who had great possessions” (Mark 10:22). The text says Jesus said this because he loved him (Mark 10:21)." }
+  - q: { zh: "门徒问“这样谁能得救呢？”耶稣怎样回答？", en: "When the disciples asked, Then who can be saved? how did Jesus answer?" }
+    options:
+      - { zh: "在人是不能，在神凡事都能", en: "With people it is impossible, but with God all things are possible" }
+      - { zh: "只要多做善事就一定能", en: "Anyone who does enough good can" }
+      - { zh: "只有跟从他的门徒才能", en: "Only his disciples can" }
+    answer: 0
+    explain: { zh: "“门徒就分外希奇，对他说：这样谁能得救呢？耶稣看着他们，说：在人是不能，在神却不然，因为神凡事都能”（可 10:26-27）。这一课说，得救是神做成的事，人靠自己做不到。", en: "The disciples were astonished and asked who then could be saved. Jesus looked at them and said that with people it is impossible, but not with God, for all things are possible with God (Mark 10:26-27). The lesson says salvation is God's work; people cannot do it themselves." }
 ---
 
 ## 让小孩子到我这里来 | Let the little children come

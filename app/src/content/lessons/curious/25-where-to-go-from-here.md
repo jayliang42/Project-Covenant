@@ -40,6 +40,13 @@ check:
       - { zh: "先把整本旧约背熟，然后再听福音", en: "Memorized the whole Old Testament before hearing the gospel" }
     answer: 0
     explain: { zh: "庇哩亚人“甘心领受这道，天天考查圣经，要晓得这道是与不是”（徒 17:11）。他们愿意听，也自己去查证。", en: "The Bereans “received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so” (Acts 17:11). They were willing to listen and also checked for themselves." }
+  - q: { zh: "这一课建议每次读完一段，问自己哪三个问题？", en: "What three questions does this lesson suggest asking after each reading?" }
+    options:
+      - { zh: "说了什么，神怎样，和我有何关系", en: "What it says, what God is like, how it relates to me" }
+      - { zh: "有几个字，几个人名，几个地名", en: "How many words, names and places it has" }
+      - { zh: "作者是谁，写给谁，在哪里写", en: "Who wrote it, to whom, and where" }
+    answer: 0
+    explain: { zh: "这一课建议每次读一段，一章左右就够了。读完问自己三个问题：这段说了什么？它说明神是怎样的？它和我有什么关系？", en: "The lesson suggests reading about a chapter at a time and then asking three questions: What does this passage say? What does it show about God? How does it relate to me?" }
 further:
   - label: { zh: "读经工具箱", en: "Bible Reading Toolkit" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md

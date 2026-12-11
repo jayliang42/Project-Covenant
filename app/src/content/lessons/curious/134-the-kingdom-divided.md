@@ -40,6 +40,13 @@ check:
       - { zh: "怕百姓去耶路撒冷献祭，心归向罗波安", en: "He feared worship in Jerusalem would turn hearts back to Rehoboam" }
     answer: 2
     explain: { zh: "耶罗波安心里说，这百姓若上耶路撒冷献祭，他们的心必归向罗波安，就铸造了两个金牛犊，放在伯特利和但（王上 12:26-29）。出于政治考虑的宗教改变，成了北国长期的罪。", en: "Jeroboam reasoned that if the people went to sacrifice in Jerusalem their hearts would return to Rehoboam, so he made two golden calves and set them in Bethel and Dan (1 Kings 12:26-29). A religious change driven by politics became the northern kingdom's lasting sin." }
+  - q: { zh: "这一课说，罗波安用严厉的话回答百姓，结果怎样？", en: "According to this lesson, what came of Rehoboam's harsh answer to the people?" }
+    options:
+      - { zh: "国家分裂了", en: "The kingdom split" }
+      - { zh: "百姓更加顺服", en: "The people became more obedient" }
+      - { zh: "敌国前来投降", en: "Enemy nations surrendered" }
+    answer: 0
+    explain: { zh: "这一课引用箴言：“回答柔和，使怒消退；言语暴戾，触动怒气”（箴 15:1）。罗波安的一句硬话，让国家分裂了。", en: "The lesson quotes Proverbs: a gentle answer turns away wrath, and a harsh word stirs up anger (Proverbs 15:1). Rehoboam's one harsh answer split the kingdom." }
 ---
 
 ## 分裂的种子 | The seeds of division

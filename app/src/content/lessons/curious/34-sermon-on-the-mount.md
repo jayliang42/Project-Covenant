@@ -40,6 +40,13 @@ check:
       - { zh: "听了还要去行", en: "Hearing and also doing" }
     answer: 2
     explain: { zh: "见马太福音 7:24-27。听了不去行的人，好比把房子盖在沙土上。", en: "See Matthew 7:24-27. Someone who hears but does not act is like a man who built on sand." }
+  - q: { zh: "耶稣在登山宝训里说门徒是世上的什么？", en: "In the Sermon on the Mount, what did Jesus call his disciples?" }
+    options:
+      - { zh: "盐和光", en: "Salt and light" }
+      - { zh: "王和祭司", en: "Kings and priests" }
+      - { zh: "金和银", en: "Gold and silver" }
+    answer: 0
+    explain: { zh: "耶稣说：“你们是世上的盐……你们是世上的光。城造在山上是不能隐藏的”（太 5:13-14）。这一课说，门徒要让别人看见他们的好行为，便将荣耀归给天父。", en: "Jesus said, You are the salt of the earth; you are the light of the world. A city set on a hill cannot be hidden (Matthew 5:13-14). The lesson says disciples are to let others see their good works and give glory to the Father." }
 sources:
   - label: { zh: "《施莱特海姆信条》1527（英译，anabaptists.org）", en: "Schleitheim Confession, 1527 (English translation, anabaptists.org)" }
     url: "https://anabaptists.org/history/schleith.html"

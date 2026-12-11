@@ -40,6 +40,13 @@ check:
       - { zh: "呼召亚伯拉罕，借他赐福万族", en: "Called Abraham to bless all nations through him" }
     answer: 2
     explain: { zh: "巴别塔在创世记 11 章，接着 12:1-3 神呼召亚伯拉罕，应许地上的万族都要因他得福。与挪亚立约在巴别塔之前（9 章），西奈山的律法要到出埃及记才出现。", en: "Babel is in Genesis 11; right after, in 12:1-3, God calls Abraham and promises that all the families of the earth will be blessed through him. The covenant with Noah comes earlier (chapter 9), and the law at Sinai not until Exodus." }
+  - q: { zh: "人在巴别要建造城和塔，是为了什么？", en: "Why did people at Babel want to build a city and a tower?" }
+    options:
+      - { zh: "为要传扬自己的名", en: "To make a name for themselves" }
+      - { zh: "为要敬拜神", en: "To worship God" }
+      - { zh: "为要躲避洪水", en: "To escape a flood" }
+    answer: 0
+    explain: { zh: "洪水以后，人又聚在一起说：“来吧！我们要建造一座城和一座塔，塔顶通天，为要传扬我们的名，免得我们分散在全地上”（创 11:4）。", en: "After the flood people gathered and said, Come, let us build a city and a tower with its top in the heavens, to make a name for ourselves, so we will not be scattered over the earth (Genesis 11:4)." }
 sources:
   - label: { zh: "洪水泥板，《吉尔伽美什史诗》第十一块（大英博物馆 K.3375）", en: "The Flood Tablet, Gilgamesh tablet 11 (British Museum K.3375)" }
     url: "https://www.britishmuseum.org/collection/object/W_K-3375"

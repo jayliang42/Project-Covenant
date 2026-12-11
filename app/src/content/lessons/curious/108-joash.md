@@ -40,6 +40,13 @@ check:
       - { zh: "立耶何耶大的儿子作大祭司", en: "Made Jehoiada's son high priest" }
     answer: 0
     explain: { zh: "耶何耶大在世时，约阿施行耶和华看为正的事，还重修圣殿。耶何耶大死后，他听从犹大的首领，离弃耶和华的殿，事奉偶像（代下 24:17-18），后来竟把劝诫他的耶何耶大之子撒迦利亚用石头打死（24:20-22）。", en: "While Jehoiada lived, Joash did right and repaired the temple. After Jehoiada died, he listened to Judah's officials, abandoned Yahweh's house and served idols (2 Chronicles 24:17-18), and even had Jehoiada's son Zechariah stoned for rebuking him (24:20-22)." }
+  - q: { zh: "这一课说，约阿施的故事提醒我们什么？", en: "According to this lesson, what does Joash's story remind us of?" }
+    options:
+      - { zh: "信仰要成为自己和神的关系", en: "Faith must become our own relationship with God" }
+      - { zh: "只要有好老师就一定不会跌倒", en: "A good teacher means we will never fall" }
+      - { zh: "修好圣殿就是最好的信仰", en: "Repairing the temple is the best faith" }
+    answer: 0
+    explain: { zh: "这一课说，经文两次说，约阿施行正的事是在耶何耶大“在世的时候”“教训他的时候”。老师一死，他就听从了别人。信仰可以从别人那里学来，却要成为自己和神的关系，才能在扶持的人离开以后站立得住。", en: "The lesson notes that the text twice says Joash did right while Jehoiada was alive and teaching him. When his teacher died, he listened to others. Faith can be learned from others, and it has to become our own relationship with God to stand after those who supported us are gone." }
 ---
 
 ## 藏在殿里的王子 | The prince hidden in the temple

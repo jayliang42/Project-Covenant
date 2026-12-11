@@ -40,6 +40,13 @@ check:
       - { zh: "有益处", en: "Useful" }
     answer: 2
     explain: { zh: "阿尼西谋的名字意思是“有益处”。保罗用这个名字说双关语：“他从前与你没有益处，但如今与你我都有益处”（门 11）。和合本在这里加了小注说明这个意思。", en: "Onesimus means “useful.” Paul plays on the name: “who once was useless to you, but now is useful to you and to me” (Philemon 11). The Chinese Union Version adds a note explaining it." }
+  - q: { zh: "保罗说，阿尼西谋若亏负腓利门，要怎样？", en: "What did Paul say about any wrong Onesimus had done to Philemon?" }
+    options:
+      - { zh: "都归在保罗的帐上", en: "Charge it to Paul's account" }
+      - { zh: "叫阿尼西谋加倍赔还", en: "Make Onesimus repay double" }
+      - { zh: "交给罗马官府处理", en: "Hand it to the Roman courts" }
+    answer: 0
+    explain: { zh: "保罗说：“他若亏负你，或欠你什么，都归在我的帐上；我必偿还，这是我─保罗亲笔写的。”（门 1:18-19）。这一课说，保罗愿意替阿尼西谋承担他的亏欠。", en: "Paul wrote that if Onesimus had wronged Philemon or owed him anything, it should be charged to Paul's account; Paul would repay it, and he wrote this with his own hand (Philemon 1:18-19). The lesson says Paul was willing to carry Onesimus's debt." }
 ---
 
 ## 一封写给家庭教会的信 | A letter to a house church

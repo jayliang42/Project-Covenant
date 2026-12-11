@@ -45,6 +45,13 @@ check:
       - { zh: "先派仆人去问他带回了多少钱", en: "He sent a servant to ask how much money he had brought back" }
     answer: 1
     explain: { zh: "在当时的文化里，有身份的长辈不会当众奔跑。儿子准备好的那句“把我当作一个雇工吧”还没有说出口，父亲已经吩咐人拿袍子和戒指来。", en: "In that culture a dignified elder did not run in public. Before the son could say his prepared line, “make me as one of your hired servants,” the father was already calling for the robe and the ring." }
+  - q: { zh: "大儿子对父亲说起弟弟的时候，怎样称呼他？", en: "When the older son spoke to his father about his brother, what did he call him?" }
+    options:
+      - { zh: "你这个儿子", en: "This son of yours" }
+      - { zh: "我的好兄弟", en: "My good brother" }
+      - { zh: "我亲爱的弟弟", en: "My dear little brother" }
+    answer: 0
+    explain: { zh: "这一课说，大儿子一直在家，心却离父亲很远。他把自己和父亲的关系看成做工和报酬，也不肯称弟弟为“我的兄弟”，只说“你这个儿子”。", en: "The lesson says the older son stayed home, yet his heart was far from his father. He saw their relationship as work and wages, and would not call his brother my brother, only this son of yours." }
 further:
   - label: { zh: "耶稣的比喻", en: "Parables of Jesus" }
     path: Bible_Timeline/Parables_of_Jesus_Bilingual.md

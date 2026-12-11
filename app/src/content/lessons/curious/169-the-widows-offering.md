@@ -40,6 +40,13 @@ check:
       - { zh: "侵吞寡妇家产、假意长祷的文士", en: "Scribes who devour widows' houses and make long prayers for show" }
     answer: 2
     explain: { zh: "耶稣刚警告门徒要防备文士：他们好穿长衣游行，喜爱人在街市上问他们安，“他们侵吞寡妇的家产，假意作很长的祷告”（可 12:38-40）。紧接着一个穷寡妇的奉献，形成强烈的对比。", en: "Jesus had just warned against the scribes who like long robes and greetings in the marketplace, who devour widows' houses and for a pretense make long prayers (Mark 12:38-40). Right after comes a poor widow's offering, a stark contrast." }
+  - q: { zh: "这一课说，耶稣看见了寡妇的什么？", en: "According to this lesson, what did Jesus see about the widow?" }
+    options:
+      - { zh: "投了什么，也看见剩下什么", en: "What she gave and what she had left" }
+      - { zh: "她身上穿的衣服是不是很旧", en: "Whether her clothes were old" }
+      - { zh: "她一年来圣殿多少次", en: "How often she came to the temple" }
+    answer: 0
+    explain: { zh: "这一课说，没有人注意这个寡妇，耶稣却看见了。他看见她投了什么，也看见她剩下什么。我们给出去的、做过的，即使别人看来很小，耶稣都看见。", en: "The lesson says no one noticed this widow, but Jesus did. He saw what she put in and what she had left. Whatever we give or do, even if others think it small, Jesus sees." }
 ---
 
 ## 防备文士 | Beware of the scribes

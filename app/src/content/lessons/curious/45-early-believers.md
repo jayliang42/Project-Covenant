@@ -40,6 +40,13 @@ check:
       - { zh: "当作亲爱的兄弟接待他", en: "Receive him as a beloved brother" }
     answer: 2
     explain: { zh: "保罗请腓利门收留阿尼西母，“不再是奴仆，乃是高过奴仆，是亲爱的兄弟”（门 16），还说阿尼西母若欠了什么，都归在保罗的账上（门 18）。", en: "Paul asked Philemon to receive Onesimus “no longer as a slave, but more than a slave, a beloved brother” (Philemon 16), and said any debt Onesimus owed should be charged to Paul (Philemon 18)." }
+  - q: { zh: "多加死后，众寡妇拿什么给彼得看？", en: "After Dorcas died, what did the widows show Peter?" }
+    options:
+      - { zh: "多加为她们做的衣裳", en: "Clothes Dorcas had made for them" }
+      - { zh: "多加留下的银钱", en: "Money Dorcas left behind" }
+      - { zh: "多加写的书信", en: "Letters Dorcas had written" }
+    answer: 0
+    explain: { zh: "这一课说，多加广行善事，多施赒济。她死后，众寡妇都站在彼得旁边哭，把多加和她们在一起的时候所做的里衣外衣拿给他看（徒 9:36-39）。", en: "The lesson says Dorcas was full of good works and acts of charity. After she died, the widows stood by Peter weeping and showed him the tunics and garments she had made while she was with them (Acts 9:36-39)." }
 ---
 
 ## 多加：为寡妇做衣服的人 | Dorcas: who made clothes for widows

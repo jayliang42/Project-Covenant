@@ -40,6 +40,13 @@ check:
       - { zh: "“参孙在以色列作王四十年，国中太平”", en: "“Samson reigned over Israel forty years, and the land had rest”" }
     answer: 0
     explain: { zh: "见士师记 21:25。这句话为后来的撒母耳和君王时代做了铺垫。", en: "See Judges 21:25. It sets the stage for Samuel and the era of the kings." }
+  - q: { zh: "神的使者向基甸显现的时候，基甸在做什么？", en: "What was Gideon doing when the angel of the LORD appeared to him?" }
+    options:
+      - { zh: "在酒醡里偷偷打麦子", en: "Threshing wheat in secret in a winepress" }
+      - { zh: "在城门口大声讲道", en: "Preaching loudly at the city gate" }
+      - { zh: "在军营里操练兵丁", en: "Training soldiers in camp" }
+    answer: 0
+    explain: { zh: "神的使者向在酒醡里偷偷打麦子的基甸显现，说：“大能的勇士啊，耶和华与你同在！”（士 6:12）。这一课说，圣经没有掩饰士师们的软弱，神却仍然使用他们。", en: "The angel of the LORD appeared to Gideon as he was threshing wheat in secret in a winepress and said, The LORD is with you, mighty warrior (Judges 6:12). The lesson says the Bible does not hide the judges' weaknesses, yet God still used them." }
 ---
 
 ## 一再重复的循环 | A repeating cycle

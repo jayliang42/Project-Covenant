@@ -45,6 +45,13 @@ check:
       - { zh: "他一生不会再有争战", en: "He would never fight again" }
     answer: 0
     explain: { zh: "这个应许后来成为以色列人盼望“弥赛亚”的根据。新约开头第一句就称耶稣为“大卫的子孙”（太 1:1）。", en: "This promise became the ground of Israel's hope for a Messiah. The first sentence of the New Testament calls Jesus “the son of David” (Matthew 1:1)." }
+  - q: { zh: "这一课说，诗篇里数量最多的一类诗是什么？", en: "According to this lesson, which kind of psalm is most common?" }
+    options:
+      - { zh: "哀歌", en: "Laments" }
+      - { zh: "战歌", en: "War songs" }
+      - { zh: "婚礼的歌", en: "Wedding songs" }
+    answer: 0
+    explain: { zh: "这一课说，诗篇里有各种情绪：赞美、感谢、认罪、求救、愤怒、疑惑。数量最多的一类是哀歌，就是人在难处里向神呼求的诗。", en: "The lesson says the Psalms hold every kind of feeling: praise, thanks, confession, pleas for help, anger and doubt. The most common kind is the lament, a cry to God from trouble." }
 further:
   - label: { zh: "不同时候读的诗篇", en: "Psalms for Different Times" }
     path: Bible_Timeline/Psalms_for_Different_Times_Bilingual.md

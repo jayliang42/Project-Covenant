@@ -45,6 +45,13 @@ check:
       - { zh: "把一半家产给穷人，讹诈的还四倍", en: "Gave half to the poor and repaid fourfold" }
     answer: 2
     explain: { zh: "耶稣没有先要求他这样做。撒该是在被耶稣接纳以后，自己站起来说了这番话。", en: "Jesus did not demand this first. Zacchaeus stood and said it himself after Jesus had welcomed him." }
+  - q: { zh: "这一课说，耶稣遇见这三个人有什么共同点？", en: "According to this lesson, what did Jesus' three encounters have in common?" }
+    options:
+      - { zh: "先接纳人，改变随后发生", en: "He welcomed them first, and change followed" }
+      - { zh: "先要人改好，才接纳他", en: "He made them change before welcoming them" }
+      - { zh: "只接纳有地位的人", en: "He welcomed only people of rank" }
+    answer: 0
+    explain: { zh: "这一课说，三次相遇里，耶稣都清楚对方的情况，也都没有因此走开。他先接纳人，人的改变随后发生。", en: "The lesson says that in all three encounters Jesus knew the person's situation and did not walk away because of it. He welcomed them first, and their change followed." }
 further:
   - label: { zh: "求真寻道：约翰福音研经问答", en: "Seeking the Truth: study questions on John" }
     path: Book_Studies/求真寻道_约翰福音研经问答_使用指南.md

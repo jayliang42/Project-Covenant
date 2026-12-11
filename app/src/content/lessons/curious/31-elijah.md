@@ -40,6 +40,13 @@ check:
       - { zh: "耶稣登山变像的时候", en: "At Jesus' transfiguration" }
     answer: 2
     explain: { zh: "马太福音 17:3 说，摩西和以利亚在山上同耶稣说话。耶稣在十字架上呼喊时，旁边的人以为他在呼叫以利亚（太 27:47），以利亚并没有出现。施洗约翰被说成有“以利亚的心志能力”（路 1:17）。", en: "Matthew 17:3 says Moses and Elijah talked with Jesus on the mountain. At the cross bystanders thought Jesus was calling Elijah (Matthew 27:47), but Elijah did not appear. John the Baptist is said to come in “the spirit and power of Elijah” (Luke 1:17)." }
+  - q: { zh: "以利亚在迦密山上问百姓什么？", en: "What did Elijah ask the people on Mount Carmel?" }
+    options:
+      - { zh: "你们心持两意要到几时呢", en: "How long will you waver between two opinions?" }
+      - { zh: "你们愿意给我多少银子", en: "How much silver will you give me?" }
+      - { zh: "你们谁愿意跟我走呢", en: "Who will come with me?" }
+    answer: 0
+    explain: { zh: "以利亚对百姓说：“你们心持两意要到几时呢？若耶和华是神，就当顺从耶和华；若巴力是神，就当顺从巴力”（王上 18:21）。", en: "Elijah said to the people, How long will you waver between two opinions? If the LORD is God, follow him; if Baal, follow him (1 Kings 18:21)." }
 sources:
   - label: { zh: "库尔赫石碑（主前 853 年，网上犹太研究中心）", en: "The Kurkh Stele, 853 BCE (Center for Online Judaic Studies)" }
     url: "https://cojs.org/?p=6525"

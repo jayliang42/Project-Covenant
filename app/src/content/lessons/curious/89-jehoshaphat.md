@@ -40,6 +40,13 @@ check:
       - { zh: "汲沦溪", en: "The Kidron brook" }
     answer: 0
     explain: { zh: "见历代志下 20:26。“比拉迦”就是“称颂”的意思。", en: "See 2 Chronicles 20:26. “Beracah” means “blessing.”" }
+  - q: { zh: "约沙法面对大军祷告，最后说什么？", en: "Facing a great army, how did Jehoshaphat end his prayer?" }
+    options:
+      - { zh: "我们的眼目单仰望你", en: "Our eyes are on you" }
+      - { zh: "我们一定能打败敌人", en: "We will surely defeat them" }
+      - { zh: "求你快快派援军来", en: "Send reinforcements quickly" }
+    answer: 0
+    explain: { zh: "约沙法最后说：“因为我们无力抵挡这来攻击我们的大军，我们也不知道怎样行，我们的眼目单仰望你”（代下 20:12）。这一课说，约沙法没有假装不怕。", en: "Jehoshaphat ended by saying they had no power against the great army coming against them and did not know what to do; their eyes were on God (2 Chronicles 20:12). The lesson says Jehoshaphat did not pretend he was unafraid." }
 ---
 
 ## 教导百姓的王 | A king who taught the people

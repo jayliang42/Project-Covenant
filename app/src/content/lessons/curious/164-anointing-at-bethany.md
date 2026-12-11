@@ -40,6 +40,13 @@ check:
       - { zh: "在哪里传福音，也要述说她所做的", en: "Wherever the gospel is preached, her deed will be told" }
     answer: 2
     explain: { zh: "耶稣说：“普天之下，无论在什么地方传这福音，也要述说这女人所做的，以为记念”（可 14:9）。门徒看为浪费的事，耶稣称为美事。", en: "Jesus said, “wherever this Good News may be preached throughout the whole world, that which this woman has done will also be spoken of for a memorial of her” (Mark 14:9). What the disciples called waste, Jesus called a beautiful thing." }
+  - q: { zh: "耶稣说这女人把香膏预先浇在他身上，是为了什么事？", en: "Jesus said the woman poured the ointment on him beforehand for what?" }
+    options:
+      - { zh: "为他安葬的事", en: "For his burial" }
+      - { zh: "为他登基作王", en: "For his crowning as king" }
+      - { zh: "为他庆祝生日", en: "For his birthday" }
+    answer: 0
+    explain: { zh: "耶稣说：“她在我身上做的是一件美事。”（可 14:6）他又说，她是尽她所能的，为他安葬的事把香膏预先浇在他身上（可 14:8）。", en: "Jesus said she had done a beautiful thing for him (Mark 14:6). He added that she had done what she could, anointing his body beforehand for burial (Mark 14:8)." }
 ---
 
 ## 伯大尼的筵席 | A dinner in Bethany

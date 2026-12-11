@@ -37,6 +37,13 @@ check:
       - { zh: "只有亚当和夏娃之间的关系", en: "Only the relationship between Adam and Eve" }
     answer: 0
     explain: { zh: "圣经里的“罪”包括违反规矩，但根本上是人与神之间信任的破裂，由此带来人生和世界的失序。", en: "In Scripture, sin includes breaking rules, but at root it is a break of trust with God, and from it disorder spreads into ourselves, our relationships, and creation." }
+  - q: { zh: "人躲起来之后，神说的第一句话是什么？", en: "After the man and woman hid, what was the first thing God said?" }
+    options:
+      - { zh: "你在哪里？", en: "Where are you?" }
+      - { zh: "你为什么犯罪？", en: "Why did you sin?" }
+      - { zh: "你马上离开园子！", en: "Leave the garden at once!" }
+    answer: 0
+    explain: { zh: "这一课说，人躲起来之后，神来到园中，他说的第一句话是“你在哪里？”，是在找人。圣经后面的故事，讲的就是神怎样一步步把躲藏的人找回来。", en: "The lesson says that after they hid, God came into the garden, and his first words were, Where are you? He was looking for them. The rest of the Bible's story tells how God step by step brings hiding people back." }
 further:
   - label: { zh: "三一之爱中的创造（双语研读笔记 Part 1）", en: "Creation from Triune Love (Part 1)" }
     path: Bilingual_Notes/2026-01-28_Wednesday_Creation_from_Triune_Love_Part_1.md

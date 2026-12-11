@@ -40,6 +40,13 @@ check:
       - { zh: "责备彼得，叫他马上离开园子", en: "Rebuked Peter and sent him out of the garden" }
     answer: 1
     explain: { zh: "有一个门徒砍掉大祭司仆人的右耳，耶稣说：“到了这个地步，由他们吧！”就摸那人的耳朵，把他治好了（路 22:50-51）。约翰福音说动刀的是彼得，仆人名叫马勒古（约 18:10）。这是耶稣被捕前最后一次医治。", en: "One disciple cut off the high priest's servant's right ear. Jesus said, “Permit them to seize me,” touched the ear and healed him (Luke 22:50-51). John names Peter and the servant Malchus (John 18:10). It was Jesus' last healing before his arrest." }
+  - q: { zh: "这一课说，在旧约里“杯”常常用来讲什么？", en: "According to this lesson, what does “the cup” often stand for in the Old Testament?" }
+    options:
+      - { zh: "神的忿怒和审判", en: "God's wrath and judgment" }
+      - { zh: "节期的欢乐筵席", en: "Festive celebration meals" }
+      - { zh: "圣殿里的献祭", en: "Temple sacrifices" }
+    answer: 0
+    explain: { zh: "这一课说，在旧约里，“杯”常常用来讲神的忿怒和审判，例如“他忿怒之杯”（赛 51:17）。耶稣要喝的这杯，就是他将要承受的苦难和死亡。", en: "The lesson says that in the Old Testament the cup often speaks of God's wrath and judgment, as in the cup of his wrath (Isaiah 51:17). The cup Jesus was to drink was the suffering and death he would bear." }
 ---
 
 ## 照常往橄榄山去 | As his custom was

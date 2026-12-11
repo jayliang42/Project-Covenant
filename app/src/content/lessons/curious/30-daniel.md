@@ -40,6 +40,13 @@ check:
       - { zh: "七十个七的预言", en: "The prophecy of the seventy weeks" }
     answer: 0
     explain: { zh: "见但以理书 7:13-14 和马可福音 14:62。“人子”是耶稣最常用来称呼自己的说法。", en: "See Daniel 7:13-14 and Mark 14:62. “Son of Man” was the title Jesus most often used for himself." }
+  - q: { zh: "三个朋友对王说“即或不然”，这一课说这表明什么？", en: "When the three friends told the king “but if not,” what does this lesson say it showed?" }
+    options:
+      - { zh: "忠心不以得救为条件", en: "Their loyalty did not depend on rescue" }
+      - { zh: "他们不信神能救他们", en: "They doubted God could save them" }
+      - { zh: "他们想和王讨价还价", en: "They wanted to bargain with the king" }
+    answer: 0
+    explain: { zh: "这一课说，“即或不然”这几个字很重要。三个朋友相信神能救他们，可是他们的忠心不以得救为条件（但 3:17-18）。", en: "The lesson says the words but if not matter. The three friends believed God could save them, yet their faithfulness did not depend on being rescued (Daniel 3:17-18)." }
 ---
 
 ## 被带到巴比伦 | Taken to Babylon

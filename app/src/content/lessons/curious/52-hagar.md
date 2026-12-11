@@ -40,6 +40,13 @@ check:
       - { zh: "神赐福", en: "God blesses" }
     answer: 0
     explain: { zh: "和合本注明“就是神听见的意思”，因为“耶和华听见了你的苦情”（创 16:11）。", en: "The Chinese Union Version notes that it means “God hears,” because “Yahweh has heard your affliction” (Genesis 16:11)." }
+  - q: { zh: "神的使者在旷野遇见夏甲，问她什么？", en: "When the angel of the LORD found Hagar in the wilderness, what did he ask her?" }
+    options:
+      - { zh: "你从哪里来？要往哪里去？", en: "Where have you come from, and where are you going?" }
+      - { zh: "你为什么不听主母的话？", en: "Why didn't you obey your mistress?" }
+      - { zh: "你有没有带够食物？", en: "Did you bring enough food?" }
+    answer: 0
+    explain: { zh: "“耶和华的使者在旷野书珥路上的水泉旁遇见她，对她说：撒莱的使女夏甲，你从哪里来？要往哪里去？”（创 16:7-8）。这一课说，神的使者叫出了她的名字。", en: "The angel of the LORD found her by a spring on the way to Shur and said, Hagar, servant of Sarai, where have you come from and where are you going? (Genesis 16:7-8). The lesson notes that the angel called her by name." }
 ---
 
 ## 一个没有选择的使女 | A servant with no choice

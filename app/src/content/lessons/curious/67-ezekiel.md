@@ -40,6 +40,13 @@ check:
       - { zh: "耶和华的所在", en: "Yahweh is there" }
     answer: 2
     explain: { zh: "以西结书最后一句说：“从此以后，这城的名字必称为‘耶和华的所在’”（结 48:35）。全书从神的荣耀离开圣殿（10 章）开始，到神重新住在他百姓中间结束。“耶和华我们的义”出自耶利米书 23:6。", en: "The last line of Ezekiel: “The name of the city from that day shall be, ‘Yahweh is there’” (Ezekiel 48:35). The book moves from God's glory leaving the temple (chapter 10) to God dwelling among his people again. “Yahweh our righteousness” comes from Jeremiah 23:6." }
+  - q: { zh: "神借以西结应许要赐给百姓怎样的心？", en: "What kind of heart did God promise through Ezekiel to give his people?" }
+    options:
+      - { zh: "除掉石心，赐给肉心", en: "A heart of flesh in place of stone" }
+      - { zh: "除掉肉心，赐给石心", en: "A heart of stone in place of flesh" }
+      - { zh: "一颗更加骄傲的心", en: "A prouder heart" }
+    answer: 0
+    explain: { zh: "这一课说，神应许要赐给他们一个新心，将新灵放在他们里面，除掉石心，赐给他们肉心，并且把神的灵放在他们里面（结 36:26-27）。", en: "The lesson says God promised to give them a new heart and put a new spirit within them, removing the heart of stone and giving them a heart of flesh, and putting his Spirit within them (Ezekiel 36:26-27)." }
 ---
 
 ## 河边的祭司 | A priest by the river

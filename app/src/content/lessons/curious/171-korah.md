@@ -40,6 +40,13 @@ check:
       - { zh: "二百五十个首领", en: "The two hundred fifty leaders" }
     answer: 0
     explain: { zh: "民数记 26:11 特别说：“然而可拉的众子没有死亡。”后来诗篇里有十一篇标题写着“可拉后裔的诗”（如诗 42、84 篇）。叛逆者的后代成了圣殿的歌者。", en: "Numbers 26:11 notes, “Notwithstanding, the sons of Korah didn’t die.” Later eleven psalms are titled “of the sons of Korah” (such as Psalms 42 and 84). A rebel's descendants became temple singers." }
+  - q: { zh: "可拉的后裔后来在诗篇里唱什么？", en: "What did the descendants of Korah later sing in the Psalms?" }
+    options:
+      - { zh: "宁可在神殿中看门", en: "Better a doorkeeper in God's house" }
+      - { zh: "要在会中作最大的", en: "We must be the greatest in the assembly" }
+      - { zh: "要夺回祭司的职任", en: "We will take back the priesthood" }
+    answer: 0
+    explain: { zh: "这一课说，可拉想要更高的位置，他的后裔却唱：“在你的院宇住一日，胜似在别处住千日；宁可在我神殿中看门，不愿住在恶人的帐棚里。”（诗 84:10）", en: "The lesson says Korah wanted a higher position, yet his descendants sang that a day in God's courts is better than a thousand elsewhere; they would rather be doorkeepers in the house of God than dwell in the tents of wickedness (Psalm 84:10)." }
 ---
 
 ## 你们擅自专权！ | You take too much on yourselves!

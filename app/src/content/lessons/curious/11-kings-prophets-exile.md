@@ -45,6 +45,13 @@ check:
       - { zh: "以色列永远不会被外国打败", en: "That Israel would never be defeated" }
     answer: 0
     explain: { zh: "拿单转达神的话：建造圣殿的会是大卫的儿子，神要坚定他后裔的国位直到永远（撒下 7:12-16）。大卫自己没有建圣殿；以色列后来也被外国打败。新约说耶稣就是这位“大卫的子孙”。", en: "Nathan relayed God's word: David's son would build the temple, and God would establish his descendant's throne forever (2 Samuel 7:12-16). David did not build the temple himself, and Israel was later defeated by foreign powers. The New Testament presents Jesus as this “Son of David.”" }
+  - q: { zh: "这一课说，旧约结束的时候，百姓还在等什么？", en: "According to this lesson, what were the people still waiting for at the end of the Old Testament?" }
+    options:
+      - { zh: "先知应许的那位君王", en: "The king the prophets promised" }
+      - { zh: "更多的金银财宝", en: "More gold and silver" }
+      - { zh: "回到埃及去的机会", en: "A chance to return to Egypt" }
+    answer: 0
+    explain: { zh: "这一课说，旧约结束时，百姓回到了家乡，可是先知应许的那位君王还没有来，他们仍然在外国的统治之下。", en: "The lesson says that at the end of the Old Testament the people were back home, yet the king the prophets promised had not come, and they were still under foreign rule." }
 further:
   - label: { zh: "旧约时间线", en: "Old Testament Timeline" }
     path: Bible_Timeline/Old_Testament_Timeline_Bilingual.md

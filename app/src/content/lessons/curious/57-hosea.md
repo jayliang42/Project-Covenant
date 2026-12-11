@@ -40,6 +40,13 @@ check:
       - { zh: "我喜爱怜恤，不喜爱祭祀", en: "I desire mercy, and not sacrifice" }
     answer: 2
     explain: { zh: "耶稣两次引用何西阿书 6:6“我喜爱怜恤，不喜爱祭祀”（太 9:13; 12:7），回应批评他与罪人吃饭、门徒掐麦穗的人。何西阿书 11:1 说神从埃及召出他的儿子，这句是马太自己引用的（太 2:15），不是耶稣说的。", en: "Jesus twice quoted Hosea 6:6, “I desire mercy, and not sacrifice” (Matthew 9:13; 12:7), answering critics of his eating with sinners and of his disciples plucking grain. Hosea 11:1, about God calling his son out of Egypt, is quoted by Matthew himself (Matthew 2:15), not by Jesus." }
+  - q: { zh: "神吩咐何西阿再去爱他的妻子，好像什么？", en: "God told Hosea to love his wife again. Like what?" }
+    options:
+      - { zh: "像神爱偏向别神的以色列", en: "As God loves Israel though they turn to other gods" }
+      - { zh: "像父亲爱听话的长子", en: "As a father loves an obedient firstborn" }
+      - { zh: "像王爱打胜仗的军队", en: "As a king loves a victorious army" }
+    answer: 0
+    explain: { zh: "神又对何西阿说：“你再去爱一个淫妇……好像以色列人，虽然偏向别神……耶和华还是爱他们”（何 3:1）。这一课也说，何西阿的婚姻是一个关于神的爱的比喻，它并没有要求人留在受伤害、受虐待的关系里。", en: "God told Hosea to go again and love his wife, just as the LORD loves the Israelites though they turn to other gods (Hosea 3:1). The lesson also says Hosea's marriage is a picture of God's love; it does not require anyone to stay in a harmful or abusive relationship." }
 sources:
   - label: { zh: "“何西阿（Osee）”（《天主教百科全书》1911，New Advent）", en: "“Osee (Hosea)” (Catholic Encyclopedia, 1911, New Advent)" }
     url: "https://www.newadvent.org/cathen/11337a.htm"

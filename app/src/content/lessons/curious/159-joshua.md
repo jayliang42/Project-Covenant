@@ -40,6 +40,13 @@ check:
       - { zh: "耶和华已将这地赐给你们为业", en: "Yahweh has given you this land as your inheritance" }
     answer: 0
     explain: { zh: "约书亚晚年召集各支派，叫他们选择要事奉的神，说：“至于我和我家，我们必定事奉耶和华”（书 24:15）。“刚强壮胆”是神在约书亚刚接任时对他说的话（书 1:6-9）。", en: "In old age Joshua gathered the tribes and told them to choose whom they would serve: “but as for me and my house, we will serve Yahweh” (Joshua 24:15). “Be strong and courageous” is what God told Joshua when he first took leadership (Joshua 1:6-9)." }
+  - q: { zh: "这一课说，以色列人走干地过约旦河，像他们的父辈经历的哪件事？", en: "According to this lesson, crossing the Jordan on dry ground was like what their parents had experienced?" }
+    options:
+      - { zh: "过红海", en: "Crossing the Red Sea" }
+      - { zh: "进埃及", en: "Going down into Egypt" }
+      - { zh: "造金牛犊", en: "Making the golden calf" }
+    answer: 0
+    explain: { zh: "这一课说，抬约柜的祭司站在约旦河中的干地上，“以色列众人都从干地上过去”（书 3:17），就像他们的父辈过红海一样。", en: "The lesson says the priests carrying the ark stood on dry ground in the middle of the Jordan, and all Israel crossed over on dry ground (Joshua 3:17), just as their parents had crossed the Red Sea." }
 ---
 
 ## 摩西的帮手 | Moses' assistant

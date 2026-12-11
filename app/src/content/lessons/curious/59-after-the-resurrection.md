@@ -40,6 +40,13 @@ check:
       - { zh: "夫子，你真的复活了", en: "Teacher, it is really you" }
     answer: 1
     explain: { zh: "多马说过不摸到钉痕就不信。八天以后耶稣请他来摸，多马说：“我的主！我的神！”（约 20:28）。“你是基督，永生神的儿子”是彼得在该撒利亚腓立比说的（太 16:16）。", en: "Thomas had said he would not believe without touching the nail marks. Eight days later Jesus invited him to touch, and Thomas said, “My Lord and my God!” (John 20:28). “You are the Christ, the Son of the living God” was Peter's confession at Caesarea Philippi (Matthew 16:16)." }
+  - q: { zh: "复活的耶稣在加利利海边为门徒预备了什么？", en: "What did the risen Jesus have ready for his disciples by the Sea of Galilee?" }
+    options:
+      - { zh: "炭火和早饭", en: "A charcoal fire and breakfast" }
+      - { zh: "一条新船", en: "A new boat" }
+      - { zh: "一封书信", en: "A letter" }
+    answer: 0
+    explain: { zh: "这一课说，岸上已经生了炭火，耶稣说：“你们来吃早饭”（约 21:12）。吃完以后，耶稣三次问曾经三次不认他的彼得：“你爱我吗？”", en: "The lesson says a charcoal fire was already burning on the shore, and Jesus said, Come and have breakfast (John 21:12). After they ate, Jesus asked Peter, who had denied him three times, three times whether he loved him." }
 ---
 
 ## 以马忤斯路上 | On the road to Emmaus

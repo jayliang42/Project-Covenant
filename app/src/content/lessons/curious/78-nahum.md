@@ -40,6 +40,13 @@ check:
       - { zh: "路得记 1:1", en: "Ruth 1:1" }
     answer: 0
     explain: { zh: "那鸿书 1:15 和以赛亚书 52:7 都说到报好信、传平安之人的脚登山。", en: "Nahum 1:15 and Isaiah 52:7 both speak of the feet on the mountains of one who brings good news and publishes peace." }
+  - q: { zh: "这一课说，神“不轻易发怒”是为了什么？", en: "According to this lesson, why is God slow to anger?" }
+    options:
+      - { zh: "给人悔改的机会", en: "To give people time to repent" }
+      - { zh: "表示神不在乎罪", en: "Because he does not care about sin" }
+      - { zh: "表示神没有能力", en: "Because he lacks power" }
+    answer: 0
+    explain: { zh: "这一课说，神“不轻易发怒”，给人悔改的机会。可是神的忍耐不是放任，持续的残暴最后会受审判。", en: "The lesson says God is slow to anger, giving people the chance to repent. Yet his patience is not permissiveness; persistent cruelty is finally judged." }
 ---
 
 ## 同一座城，两个故事 | One city, two stories

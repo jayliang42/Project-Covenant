@@ -40,6 +40,13 @@ check:
       - { zh: "主啊，你若早来，我会更信你", en: "Lord, had you come earlier I would believe more" }
     answer: 1
     explain: { zh: "耶稣说“复活在我，生命也在我”，问马大信不信。马大说：“主啊，是的，我信你是基督，是神的儿子，就是那要临到世界的”（约 11:27）。在哀伤中她仍说出了信心。", en: "Jesus said, “I am the resurrection and the life,” and asked if she believed. Martha said, “Yes, Lord. I have come to believe that you are the Christ, God’s Son, he who comes into the world” (John 11:27). In grief she still confessed faith." }
+  - q: { zh: "这一课说，耶稣怎样看马大和马利亚这两种不同的人？", en: "According to this lesson, how did Jesus regard Martha and Mary, two different kinds of people?" }
+    options:
+      - { zh: "两个都爱", en: "He loved them both" }
+      - { zh: "只喜欢马利亚", en: "He favored only Mary" }
+      - { zh: "只喜欢马大", en: "He favored only Martha" }
+    answer: 0
+    explain: { zh: "这一课说，马大勤快、直率，常常是先动手做事的人；马利亚安静，常常坐在耶稣脚前。耶稣两个都爱。服事和聆听都需要。", en: "The lesson says Martha was hardworking and direct, often the first to get things done; Mary was quiet and often sat at Jesus' feet. Jesus loved them both. Both serving and listening are needed." }
 ---
 
 ## 在马大家里 | At Martha's house

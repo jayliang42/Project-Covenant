@@ -40,6 +40,13 @@ check:
       - { zh: "诗篇 22 篇", en: "Psalm 22" }
     answer: 1
     explain: { zh: "见使徒行传 8:32-35。腓利“从这经上起，对他传讲耶稣”。", en: "See Acts 8:32-35. Philip, “beginning from this Scripture, preached to him about Jesus.”" }
+  - q: { zh: "司提反临死的时候为打他的人怎样求？", en: "As he was dying, what did Stephen pray for those stoning him?" }
+    options:
+      - { zh: "求主不要将这罪归于他们", en: "Lord, do not hold this sin against them" }
+      - { zh: "求神立刻惩罚打他的人", en: "Punish them at once" }
+      - { zh: "求门徒以后为他报仇", en: "Let the disciples avenge him" }
+    answer: 0
+    explain: { zh: "司提反临死的时候，“呼吁主说：求主耶稣接收我的灵魂！又跪下大声喊着说：主啊，不要将这罪归于他们！”（徒 7:59-60）。这一课说，这两句话很像耶稣在十字架上说的话。", en: "As he was dying, Stephen called out, Lord Jesus, receive my spirit, then knelt and cried, Lord, do not hold this sin against them (Acts 7:59-60). The lesson notes how much these words echo what Jesus said on the cross." }
 sources:
   - label: { zh: "爱任纽《驳异端》卷 4 第 23 章（英译，New Advent）", en: "Irenaeus, Against Heresies 4.23 (English translation, New Advent)" }
     url: "https://www.newadvent.org/fathers/0103423.htm"

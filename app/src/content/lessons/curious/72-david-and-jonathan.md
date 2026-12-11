@@ -40,6 +40,13 @@ check:
       - { zh: "因为米非波设立了战功", en: "Because Mephibosheth won a battle" }
     answer: 1
     explain: { zh: "大卫问：“扫罗家还有剩下的人没有？我要因约拿单的缘故向他施恩”（撒下 9:1），就把扫罗的田地都归还瘸腿的米非波设，让他常与王同席吃饭（撒下 9:7）。大卫遵守了与约拿单的盟约。", en: "David asked whether anyone was left of Saul's house to whom he could show kindness for Jonathan's sake (2 Samuel 9:1), then restored Saul's land to lame Mephibosheth and had him eat at the king's table always (2 Samuel 9:7). David kept his covenant with Jonathan." }
+  - q: { zh: "扫罗要杀大卫的时候，约拿单怎样做？", en: "When Saul wanted to kill David, what did Jonathan do?" }
+    options:
+      - { zh: "提醒他父亲要杀他", en: "Warned David that his father meant to kill him" }
+      - { zh: "替他去向非利士人求情", en: "Pleaded with the Philistines for him" }
+      - { zh: "把扫罗关进王宫的监里", en: "Locked Saul in the palace prison" }
+    answer: 0
+    explain: { zh: "“扫罗的儿子约拿单却甚喜爱大卫。约拿单告诉大卫说：我父扫罗想要杀你，所以明日早晨你要小心，到一个僻静地方藏身”（撒上 19:1-2）。这一课说，约拿单夹在父亲和朋友之间，选择了说真话、保护无辜的人。", en: "Saul's son Jonathan delighted in David and told him that his father Saul was seeking to kill him, so he should be on guard in the morning and hide in a secret place (1 Samuel 19:1-2). The lesson says Jonathan, caught between his father and his friend, chose to tell the truth and protect the innocent." }
 ---
 
 ## 两个人的心契合 | Two hearts knit together

@@ -40,6 +40,13 @@ check:
       - { zh: "我们以后只在家里私下讲", en: "From now on we will speak only privately at home" }
     answer: 0
     explain: { zh: "公会恐吓他们不可再奉耶稣的名讲论。彼得、约翰说：“听从你们，不听从神，这在神面前合理不合理，你们自己酌量吧！我们所看见所听见的，不能不说”（徒 4:19-20）。", en: "The council threatened them not to speak in Jesus' name. Peter and John said, “Whether it is right in the sight of God to listen to you rather than to God, judge for yourselves, for we can’t help telling the things which we saw and heard” (Acts 4:19-20)." }
+  - q: { zh: "彼得对众人说，那瘸腿的人是怎样好的？", en: "What did Peter tell the crowd about how the lame man was healed?" }
+    options:
+      - { zh: "是耶稣的名叫他健壮", en: "Jesus' name made him strong" }
+      - { zh: "是彼得的虔诚叫他好了", en: "Peter's piety healed him" }
+      - { zh: "是约翰的医术叫他好了", en: "John's medical skill healed him" }
+    answer: 0
+    explain: { zh: "彼得说：“为什么定睛看我们，以为我们凭自己的能力和虔诚使这人行走呢？”（徒 3:12）。这一课说，彼得告诉众人，是耶稣的名叫这人健壮了（徒 3:16）。", en: "Peter asked why they stared at them, as though by their own power or godliness they had made the man walk (Acts 3:12). The lesson says Peter told them it was the name of Jesus that made this man strong (Acts 3:16)." }
 ---
 
 ## 殿门口的人 | The man at the gate

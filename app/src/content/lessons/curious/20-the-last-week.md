@@ -45,6 +45,13 @@ check:
       - { zh: "规则相同，但用的历法不同", en: "Same rule, different calendars" }
     answer: 2
     explain: { zh: "两边都沿用主后 325 年尼西亚会议以来的规则：春分后第一次月圆之后的第一个主日。1582 年西方改用格里高利历以后，两种历法推算出的日期常常不同。", en: "Both follow the rule in use since the Council of Nicaea in AD 325: the first Sunday after the first full moon following the spring equinox. After the West adopted the Gregorian calendar in 1582, the two calendars often give different dates." }
+  - q: { zh: "这一课说，福音书讲到耶稣的最后一周时怎样写？", en: "According to this lesson, how do the Gospels handle Jesus' last week?" }
+    options:
+      - { zh: "速度慢了下来，用很多篇幅", en: "They slow down and give it much space" }
+      - { zh: "只用一两句话就带过去了", en: "They pass over it in a sentence or two" }
+      - { zh: "几卷福音书都没有提这一周", en: "None of them mention that week" }
+    answer: 0
+    explain: { zh: "这一课说，福音书讲耶稣三年左右的工作，写得很快；讲到最后一周，速度就慢了下来。《马可福音》16 章里有 6 章讲这一周。", en: "The lesson says the Gospels move quickly through Jesus' roughly three years of work, then slow down for the last week. In Mark, 6 of the 16 chapters cover that week." }
 further:
   - label: { zh: "新约时间线", en: "New Testament Timeline" }
     path: Bible_Timeline/New_Testament_Timeline_Bilingual.md

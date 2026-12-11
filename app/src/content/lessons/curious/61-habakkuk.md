@@ -40,6 +40,13 @@ check:
       - { zh: "耶稣在登山宝训中", en: "Jesus in the Sermon on the Mount" }
     answer: 0
     explain: { zh: "哈巴谷书 2:4 的这句话在新约被引用三次：罗马书 1:17、加拉太书 3:11 和希伯来书 10:38。宗教改革时期，马丁·路德特别看重罗马书 1:17 这句。", en: "Habakkuk 2:4 is quoted three times in the New Testament: Romans 1:17, Galatians 3:11 and Hebrews 10:38. During the Reformation Martin Luther gave Romans 1:17 special weight." }
+  - q: { zh: "这一课说，哈巴谷书到最后，什么改变了？", en: "According to this lesson, what had changed by the end of Habakkuk?" }
+    options:
+      - { zh: "他的心改变了", en: "His heart" }
+      - { zh: "他的处境全都改变了", en: "All his circumstances" }
+      - { zh: "巴比伦立刻被打败了", en: "Babylon was defeated at once" }
+    answer: 0
+    explain: { zh: "这一课说，哈巴谷的处境没有改变，他的心改变了。他从抱怨开始，以歌唱结束，说即使田地不出粮食，他仍要因耶和华欢欣（哈 3:17-18）。", en: "The lesson says Habakkuk's circumstances did not change; his heart did. He began with complaint and ended in song, saying that even if the fields yield no food he will rejoice in the LORD (Habakkuk 3:17-18)." }
 sources:
   - label: { zh: "F. Gigot，“哈巴谷”（《天主教百科全书》1910，New Advent）", en: "F. Gigot, “Habacuc” (Catholic Encyclopedia, 1910, New Advent)" }
     url: "https://www.newadvent.org/cathen/07097a.htm"

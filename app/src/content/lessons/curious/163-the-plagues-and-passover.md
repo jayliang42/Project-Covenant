@@ -40,6 +40,13 @@ check:
       - { zh: "牛犊的血", en: "A calf's blood" }
     answer: 1
     explain: { zh: "各家要宰一只无残疾的羊羔，把血涂在门框和门楣上。神说：“我一见这血，就越过你们去”（出 12:7, 13）。新约称基督是“我们逾越节的羔羊”（林前 5:7）。", en: "Each household killed an unblemished lamb and put its blood on the doorposts and lintel. God said, “When I see the blood, I will pass over you” (Exodus 12:7, 13). The New Testament calls Christ “our Passover” lamb (1 Corinthians 5:7)." }
+  - q: { zh: "神吩咐以色列人每年守逾越节，儿女问起时要怎样回答？", en: "God told Israel to keep the Passover every year. How were they to answer when their children asked about it?" }
+    options:
+      - { zh: "这是逾越节的祭，神救了我们", en: "It is the Passover sacrifice; God saved us" }
+      - { zh: "这只是一个吃饭的老习俗", en: "It is just an old meal custom" }
+      - { zh: "这是为了纪念法老的恩典", en: "It honors Pharaoh's kindness" }
+    answer: 0
+    explain: { zh: "神吩咐以色列人每年守逾越节。“你们的儿女问你们说：‘行这礼是什么意思？’你们就说：‘这是献给耶和华逾越节的祭。……救了我们各家。’”（出 12:26-27）", en: "God told Israel to keep the Passover every year. When their children asked what the rite meant, they were to say it is the sacrifice of the LORD's Passover, who spared their houses (Exodus 12:26-27)." }
 ---
 
 ## “耶和华是谁？” | “Who is Yahweh?”

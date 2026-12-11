@@ -40,6 +40,13 @@ check:
       - { zh: "先去耶路撒冷圣殿向祭司求助", en: "Went first to the priests at the Jerusalem temple" }
     answer: 1
     explain: { zh: "天使说希律要寻找孩子除灭他，约瑟“就起来，夜间带着小孩子和他母亲往埃及去”（太 2:14），直到希律死了。马太说这应验了“我从埃及召出我的儿子”。", en: "The angel warned that Herod would seek to kill the child, and Joseph rose and took the child and his mother by night into Egypt (Matthew 2:14), staying until Herod died. Matthew says this fulfilled “Out of Egypt I called my son.”" }
+  - q: { zh: "这一课说，约瑟每次在梦中得到指示以后怎样做？", en: "According to this lesson, what did Joseph do each time he was instructed in a dream?" }
+    options:
+      - { zh: "起来照着去做", en: "Got up and did it" }
+      - { zh: "先找人商量再说", en: "Talked it over with others first" }
+      - { zh: "等第二个梦再决定", en: "Waited for a second dream" }
+    answer: 0
+    explain: { zh: "这一课说，马太福音的这几章里，约瑟三次在梦中得到指示，每一次都是“起来”照着去做。“约瑟醒了，起来，就遵着主使者的吩咐把妻子娶过来”（太 1:24）。", en: "The lesson says that in these chapters of Matthew, Joseph is instructed in dreams three times, and each time he gets up and does it. When Joseph woke, he did as the angel of the Lord commanded and took Mary as his wife (Matthew 1:24)." }
 ---
 
 ## 一个义人的难题 | A righteous man's dilemma

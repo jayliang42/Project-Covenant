@@ -42,6 +42,13 @@ check:
       - { zh: "先从一卷福音书或创世记的故事开始", en: "Start with a Gospel or the stories of Genesis" }
     answer: 2
     explain: { zh: "福音书讲耶稣的生平，创世记讲故事的开头，都比较好懂。利未记的条例和启示录的异象需要更多背景，可以稍后再读。", en: "The Gospels tell Jesus' life and Genesis tells how the story begins, and both are easier to follow. The laws of Leviticus and the visions of Revelation need more background and can come later." }
+  - q: { zh: "这一课说，“旧约”“新约”的“约”指什么？", en: "According to this lesson, what does “testament” in Old and New Testament refer to?" }
+    options:
+      - { zh: "神与人立的盟约", en: "The covenant God made with people" }
+      - { zh: "一本书的约定价格", en: "An agreed price for a book" }
+      - { zh: "古代的一种书写材料", en: "An ancient writing material" }
+    answer: 0
+    explain: { zh: "这一课说，“约”指神与人立的盟约。旧约和新约是这段盟约关系的两个历史阶段：旧约 39 卷，新约 27 卷。", en: "The lesson says testament refers to the covenant God made with people. The Old and New Testaments are two historical stages of that covenant relationship: 39 books in the Old and 27 in the New." }
 further:
   - label: { zh: "第一步：怎样开始读圣经", en: "First Steps: How to Start Reading" }
     path: Bible_Timeline/First_Steps_Bilingual.md

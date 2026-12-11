@@ -40,6 +40,13 @@ check:
       - { zh: "回家去见他的家人", en: "Went home to his family" }
     answer: 1
     explain: { zh: "耶稣说“你去吧，你的信救了你”，巴底买立刻看见了，“就在路上跟随耶稣”（可 10:52）。这条路通往耶路撒冷和十字架。", en: "Jesus said, “Go your way. Your faith has made you well,” and immediately Bartimaeus received his sight and followed Jesus on the way (Mark 10:52), the road to Jerusalem and the cross." }
+  - q: { zh: "许多人责备巴底买，不许他作声，他怎样做？", en: "When many people rebuked Bartimaeus and told him to be quiet, what did he do?" }
+    options:
+      - { zh: "越发大声地喊", en: "Cried out all the more" }
+      - { zh: "就安静下来不喊了", en: "Fell silent" }
+      - { zh: "生气地离开了路旁", en: "Left the roadside angry" }
+    answer: 0
+    explain: { zh: "“有许多人责备他，不许他作声。他却越发大声喊着说”：“大卫的子孙哪，可怜我吧！”（可 10:48）。这一课说，别人觉得他在打扰，他却不肯放过这个机会。", en: "Many rebuked him and told him to be quiet, but he cried out all the more, Son of David, have mercy on me (Mark 10:48). The lesson says others thought he was a nuisance, and he would not let the moment pass." }
 ---
 
 ## 路旁的呼喊 | A cry by the wayside

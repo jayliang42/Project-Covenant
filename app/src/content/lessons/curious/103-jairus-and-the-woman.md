@@ -40,6 +40,13 @@ check:
       - { zh: "大利大，古米", en: "Talitha cumi" }
     answer: 2
     explain: { zh: "耶稣拉着孩子的手说：“大利大，古米！”翻出来就是“闺女，我吩咐你起来！”（可 5:41）。马可保留了耶稣说的亚兰话。“以法大”是耶稣医治耳聋舌结的人时说的（可 7:34），“马拉那他”意思是“主必要来”（林前 16:22）。", en: "Jesus took the child's hand and said, “Talitha cumi!” meaning “Girl, I tell you, get up!” (Mark 5:41). Mark preserves Jesus' Aramaic words. “Ephphatha” is what Jesus said healing a deaf man (Mark 7:34); “Maranatha” means “Come, Lord” (1 Corinthians 16:22)." }
+  - q: { zh: "耶稣当着众人怎样称呼那个患血漏的女人？", en: "What did Jesus call the woman with the bleeding in front of the crowd?" }
+    options:
+      - { zh: "女儿", en: "Daughter" }
+      - { zh: "妇人", en: "Woman" }
+      - { zh: "罪人", en: "Sinner" }
+    answer: 0
+    explain: { zh: "耶稣对她说：“女儿，你的信救了你，平平安安地回去吧！你的灾病痊愈了”（可 5:34）。这一课说，她的身体得了医治，耶稣也当着众人称她为“女儿”。", en: "Jesus said to her, Daughter, your faith has made you well; go in peace and be healed of your disease (Mark 5:34). The lesson says her body was healed, and Jesus also called her daughter in front of everyone." }
 ---
 
 ## 一位父亲的请求 | A father's plea

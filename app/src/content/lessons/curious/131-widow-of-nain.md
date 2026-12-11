@@ -40,6 +40,13 @@ check:
       - { zh: "把他交给他母亲", en: "Gave him back to his mother" }
     answer: 2
     explain: { zh: "死人坐起，并且说话，“耶稣便把他交给他母亲”（路 7:15）。对一个寡妇来说，独子是她的依靠，耶稣把儿子和生活的保障一起还给她。众人都惊奇，说有大先知在他们中间兴起来了。", en: "The dead man sat up and spoke, and Jesus gave him to his mother (Luke 7:15). For a widow, an only son was her support; Jesus gave back both her son and her security. The people said a great prophet had arisen among them." }
+  - q: { zh: "这一课说，拿因城的这件事是谁先开始的？", en: "According to this lesson, who took the first step at Nain?" }
+    options:
+      - { zh: "耶稣先看见她，怜悯她", en: "Jesus saw her and had compassion first" }
+      - { zh: "寡妇先跑来求耶稣", en: "The widow ran to Jesus first" }
+      - { zh: "门徒先请耶稣帮忙", en: "The disciples asked Jesus first" }
+    answer: 0
+    explain: { zh: "这一课说，没有人来求耶稣。“主看见那寡妇，就怜悯她，对她说”：“不要哭！”（路 7:13）。耶稣先看见了她，先怜悯她。", en: "The lesson says no one asked Jesus for help. When the Lord saw the widow, he had compassion on her and said, Do not weep (Luke 7:13). Jesus saw her first and had compassion first." }
 ---
 
 ## 城门口的两队人 | Two crowds at the gate

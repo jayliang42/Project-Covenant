@@ -40,6 +40,13 @@ check:
       - { zh: "中途听了劝，撤兵回家，免了一死", en: "He heeded advice, withdrew midway, went home and escaped death" }
     answer: 0
     explain: { zh: "亚哈改装上阵，想躲开米该雅的预言，“有一人随便开弓，恰巧射入以色列王的甲缝里”，他当晚就死了（王上 22:30-37）。人不能用伪装躲开神的话。", en: "Ahab disguised himself to evade Micaiah's word, but a man drew his bow at random and struck the king between the joints of his armor, and he died that evening (1 Kings 22:30-37). No disguise could escape God's word." }
+  - q: { zh: "亚哈为什么恨先知米该雅？", en: "Why did Ahab hate the prophet Micaiah?" }
+    options:
+      - { zh: "他总不说吉语，单说凶言", en: "He never prophesied good, only bad" }
+      - { zh: "他从来都不肯来见亚哈王", en: "He never came to see King Ahab" }
+      - { zh: "他是犹大王派来的探子", en: "He was a spy sent by Judah's king" }
+    answer: 0
+    explain: { zh: "亚哈说还有一个人，是音拉的儿子米该雅，“只是我恨他；因为他指着我所说的预言，不说吉语，单说凶言。”（王上 22:8）。这一课说，亚哈不想知道真相，只想听人说他会赢。", en: "Ahab said there was one more man, Micaiah son of Imlah, but he hated him, because he never prophesied good concerning him, only evil (1 Kings 22:8). The lesson says Ahab did not want the truth; he only wanted to hear that he would win." }
 ---
 
 ## 四百个先知 | Four hundred prophets

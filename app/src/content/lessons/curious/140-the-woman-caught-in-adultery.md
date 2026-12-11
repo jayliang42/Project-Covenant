@@ -40,6 +40,13 @@ check:
       - { zh: "最早的希腊文抄本没有这一段", en: "The earliest Greek manuscripts lack this passage" }
     answer: 2
     explain: { zh: "约翰福音 7:53–8:11 不见于最早的几份希腊文抄本，有的抄本把它放在别处，所以现代圣经常加括号或脚注。许多学者认为这是一个流传很早、可信的耶稣故事，后来被抄进约翰福音；教会历来在崇拜中诵读它。", en: "John 7:53–8:11 is absent from the earliest Greek manuscripts and appears elsewhere in some, so modern Bibles often bracket or footnote it. Many scholars think it is an early, credible story about Jesus later copied into John; the church has long read it in worship." }
+  - q: { zh: "耶稣最后对那妇人说什么？", en: "What did Jesus finally say to the woman?" }
+    options:
+      - { zh: "我也不定你的罪，不要再犯罪", en: "Neither do I condemn you; sin no more" }
+      - { zh: "你的罪不算什么，照旧生活吧", en: "Your sin is nothing; carry on as before" }
+      - { zh: "你必须先去圣殿献上赎罪祭", en: "You must first offer a sin offering" }
+    answer: 0
+    explain: { zh: "耶稣说：“我也不定你的罪。去吧，从此不要再犯罪了！”（约 8:11）。这一课说，他没有把她做的事说成无所谓；怜悯在前，新的生活在后。", en: "Jesus said, Neither do I condemn you; go, and from now on sin no more (John 8:11). The lesson says he did not treat what she had done as nothing; mercy came first, and a new life after." }
 ---
 
 ## 一个圈套 | A trap

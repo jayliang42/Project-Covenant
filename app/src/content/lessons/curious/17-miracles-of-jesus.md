@@ -45,6 +45,13 @@ check:
       - { zh: "把所看见所听见的告诉约翰", en: "Go and tell John what you see and hear" }
     answer: 2
     explain: { zh: "耶稣列举的这些事，正是先知以赛亚说神来拯救的时候会发生的事（赛 35:5-6；61:1）。他用神迹回答了“你是谁”的问题。", en: "The things Jesus lists are what the prophet Isaiah said would happen when God came to save (Isaiah 35:5-6; 61:1). He answers the question “who are you?” with his miracles." }
+  - q: { zh: "这一课说，福音书里的神迹大多是为谁行的？", en: "According to this lesson, for whom were most of the miracles in the Gospels done?" }
+    options:
+      - { zh: "病人、穷人和被轻看的人", en: "The sick, the poor and the despised" }
+      - { zh: "富人和有权势的官长", en: "Wealthy men and officials" }
+      - { zh: "耶稣自己和他的家人", en: "Jesus himself and his family" }
+    answer: 0
+    explain: { zh: "这一课说，福音书里的神迹大多是这样：对象是病人、穷人、外邦人、被人看不起的人。耶稣没有用神迹为自己谋好处，也拒绝了为表演而行神迹的要求（太 12:38-39）。", en: "The lesson says most miracles in the Gospels are for the sick, the poor, foreigners and the despised. Jesus did not use miracles for his own benefit, and he refused requests to perform signs as a show (Matthew 12:38-39)." }
 further:
   - label: { zh: "耶稣的神迹", en: "Miracles of Jesus" }
     path: Bible_Timeline/Miracles_of_Jesus_Bilingual.md

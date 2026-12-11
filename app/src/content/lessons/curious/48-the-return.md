@@ -40,6 +40,13 @@ check:
       - { zh: "一百二十天", en: "One hundred twenty days" }
     answer: 0
     explain: { zh: "“城墙修完了，共修了五十二天”（尼 6:15）。尼希米面对讥笑和威胁，叫百姓一手做工、一手拿兵器（尼 4:17）。连仇敌也知道“这工作完成是出乎我们的神”（尼 6:16）。", en: "“So the wall was finished... in fifty-two days” (Nehemiah 6:15). Facing mockery and threats, Nehemiah had the people work with one hand and hold a weapon with the other (Nehemiah 4:17). Even their enemies saw that the work was done by God (Nehemiah 6:16)." }
+  - q: { zh: "以斯拉定志做哪三件事？", en: "What three things did Ezra set his heart to do?" }
+    options:
+      - { zh: "考究、遵行、再教导别人", en: "Study the law, do it, and teach it" }
+      - { zh: "建造圣殿、修好城墙、打仗", en: "Build the temple, repair the walls, go to war" }
+      - { zh: "禁食、献祭、再回到波斯", en: "Fast, sacrifice, and return to Persia" }
+    answer: 0
+    explain: { zh: "“以斯拉定志考究遵行耶和华的律法，又将律例典章教训以色列人”（拉 7:10）。这一课说，他先考究，再遵行，然后教导。", en: "Ezra had set his heart to study the law of the LORD, to do it, and to teach its statutes and rules in Israel (Ezra 7:10). The lesson notes the order: first study, then do, then teach." }
 ---
 
 ## 塞鲁士的诏书 | Cyrus's decree

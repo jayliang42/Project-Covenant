@@ -40,6 +40,13 @@ check:
       - { zh: "所罗门在耶路撒冷建殿的时候", en: "When Solomon built the temple in Jerusalem" }
     answer: 0
     explain: { zh: "和合本诗篇 3 篇的标题：“大卫逃避他儿子押沙龙的时候作的诗。”", en: "The heading says it was written when David fled from his son Absalom." }
+  - q: { zh: "押沙龙怎样暗中得了以色列人的心？", en: "How did Absalom quietly win the hearts of Israel?" }
+    options:
+      - { zh: "在城门口拦住求王判断的人", en: "By intercepting people at the gate who sought the king's judgment" }
+      - { zh: "把自己的财产都分给穷人", en: "By giving all his wealth to the poor" }
+      - { zh: "在战场上打败了非利士人", en: "By defeating the Philistines in battle" }
+    answer: 0
+    explain: { zh: "这一课说，押沙龙站在城门口，拦住来求王判断的人，“这样，押沙龙暗中得了以色列人的心”（撒下 15:6）。", en: "The lesson says Absalom stood at the city gate and stopped people coming to the king for judgment, and in this way he stole the hearts of the people of Israel (2 Samuel 15:6)." }
 ---
 
 ## 刀剑不离开你的家 | The sword will not depart from your house

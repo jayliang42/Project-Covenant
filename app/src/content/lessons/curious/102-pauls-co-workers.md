@@ -40,6 +40,13 @@ check:
       - { zh: "他在传道的事上于保罗有益处", en: "He was useful to Paul in ministry" }
     answer: 2
     explain: { zh: "保罗当年因马可中途离开，不肯再带他（徒 15:37-39）；多年以后却写信说：“你来的时候要把马可带来，因为他在传道的事上于我有益处”（提后 4:11）。破裂的关系得到了修复。", en: "Paul once refused to take Mark after he left mid-journey (Acts 15:37-39); years later he wrote, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11). The broken relationship had been mended." }
+  - q: { zh: "保罗说，以巴弗常为歌罗西人做什么？", en: "According to Paul, what did Epaphras keep doing for the Colossians?" }
+    options:
+      - { zh: "在祷告中为他们竭力祈求", en: "Struggling for them in prayer" }
+      - { zh: "替他们收集各地的捐款", en: "Collecting gifts for them" }
+      - { zh: "替他们写了好几封信", en: "Writing several letters for them" }
+    answer: 0
+    explain: { zh: "保罗说以巴弗“在祷告之间，常为你们竭力地祈求，愿你们在神一切的旨意上得以完全，信心充足，能站立得稳”（西 4:12）。这一课说，他的工作，很多是在祷告里做的。", en: "Paul says Epaphras was always struggling for them in his prayers, that they might stand mature and fully assured in all the will of God (Colossians 4:12). The lesson says much of his work was done in prayer." }
 ---
 
 ## 名单背后的人 | The people behind the lists

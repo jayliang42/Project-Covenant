@@ -40,6 +40,13 @@ check:
       - { zh: "他晚年体力衰退，走不动了", en: "His strength failed in old age" }
     answer: 1
     explain: { zh: "见民数记 20:12。申命记 34:7 说他死的时候“眼目没有昏花，精神没有衰败”。", en: "See Numbers 20:12. Deuteronomy 34:7 says that when he died “his eye was not dim, nor his strength gone.”" }
+  - q: { zh: "摩西说，神要兴起一位怎样的先知？", en: "According to Moses, what kind of prophet would God raise up?" }
+    options:
+      - { zh: "一位像摩西的先知", en: "A prophet like Moses" }
+      - { zh: "一位比亚伦更大的祭司", en: "A priest greater than Aaron" }
+      - { zh: "一位征服埃及的君王", en: "A king who would conquer Egypt" }
+    answer: 0
+    explain: { zh: "摩西曾说：“耶和华你的神要从你们弟兄中间给你兴起一位先知，像我，你们要听从他”（申 18:15）。这一课说，彼得在圣殿里引用这句话，说它指的是耶稣（徒 3:22）。", en: "Moses said the LORD would raise up a prophet like him from among their brothers, and they were to listen to him (Deuteronomy 18:15). The lesson says Peter quoted this in the temple and applied it to Jesus (Acts 3:22)." }
 ---
 
 ## 从水里拉出来 | Drawn out of the water

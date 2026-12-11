@@ -40,6 +40,13 @@ check:
       - { zh: "耶路撒冷被毁的那年", en: "The year Jerusalem was destroyed" }
     answer: 0
     explain: { zh: "以赛亚书 6:1 说：“当乌西雅王崩的那年，我见主坐在高高的宝座上。”一位在位五十二年的王死了，以赛亚看见了那位永远坐在宝座上的王。", en: "Isaiah 6:1: “In the year that King Uzziah died, I saw the Lord sitting on a throne, high and lifted up.” As a king who had reigned fifty-two years died, Isaiah saw the King who reigns forever." }
+  - q: { zh: "历代志说，乌西雅在什么时候心高气傲？", en: "According to Chronicles, when did Uzziah become proud?" }
+    options:
+      - { zh: "强盛以后", en: "After he became strong" }
+      - { zh: "打了败仗以后", en: "After losing a battle" }
+      - { zh: "生病以后", en: "After he fell ill" }
+    answer: 0
+    explain: { zh: "经文用一句话说出转折：“他既强盛，就心高气傲，以致行事邪僻，干犯耶和华─他的神”（代下 26:16）。这一课说，成功也是试探。", en: "One sentence marks the turn: when he was strong, his heart was lifted up to his destruction, and he sinned against the LORD his God (2 Chronicles 26:16). The lesson says success is also a temptation." }
 ---
 
 ## 寻求神的年轻王 | A young king who sought God

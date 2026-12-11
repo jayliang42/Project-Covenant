@@ -40,6 +40,13 @@ check:
       - { zh: "大祭司当众宣布耶稣无罪", en: "The high priest publicly declared Jesus innocent" }
     answer: 1
     explain: { zh: "幔子隔开圣所和至圣所。《希伯来书》说，耶稣的死为人开了一条到神面前的路（来 10:19-20）。", en: "The veil separated the holy place from the most holy place. Hebrews says Jesus' death opened a way for people to come before God (Hebrews 10:19–20)." }
+  - q: { zh: "这一课说，“赎价”是什么意思？", en: "According to this lesson, what is a ransom?" }
+    options:
+      - { zh: "赎出奴隶或俘虏所付的代价", en: "The price paid to free a slave or captive" }
+      - { zh: "圣殿里每年都要交的税钱", en: "A yearly tax paid at the temple" }
+      - { zh: "罗马士兵每个月领的薪水", en: "A Roman soldier's monthly pay" }
+    answer: 0
+    explain: { zh: "耶稣说，他来是要“舍命作多人的赎价”（可 10:45）。这一课说，赎价是把奴隶或俘虏赎出来所付的代价。", en: "Jesus said he came to give his life as a ransom for many (Mark 10:45). The lesson says a ransom is the price paid to free a slave or a captive." }
 further:
   - label: { zh: "使徒信经逐句读", en: "The Apostles’ Creed, Phrase by Phrase" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md

@@ -40,6 +40,13 @@ check:
       - { zh: "站在殿顶上，一句话也没有回应", en: "He stood on the temple top and did not answer a word" }
     answer: 0
     explain: { zh: "见马太福音 4:5-7。魔鬼引用诗篇 91 篇，却断章取义；耶稣用整本圣经的教导来回应。", en: "See Matthew 4:5-7. The devil quoted Psalm 91 out of context; Jesus answered from the wider teaching of Scripture." }
+  - q: { zh: "这一课说，耶稣在旷野四十天让人想起什么？", en: "According to this lesson, what do Jesus' forty days in the wilderness recall?" }
+    options:
+      - { zh: "以色列人在旷野的四十年", en: "Israel's forty years in the wilderness" }
+      - { zh: "所罗门建殿用的年数", en: "The years Solomon spent building the temple" }
+      - { zh: "雅各在哈兰的年日", en: "Jacob's years in Haran" }
+    answer: 0
+    explain: { zh: "这一课说，四十天让人想起以色列人在旷野的四十年。摩西对以色列人说：“你也要记念耶和华你的神在旷野引导你这四十年，是要苦炼你，试验你，要知道你心内如何”（申 8:2）。", en: "The lesson says the forty days recall Israel's forty years in the wilderness. Moses told Israel to remember how the LORD led them those forty years in the wilderness, to humble and test them, to know what was in their hearts (Deuteronomy 8:2)." }
 sources:
   - label: { zh: "IVP 新约注释：马太福音 4:1–11“神的儿子通过试验”（Bible Gateway）", en: "IVP New Testament Commentary, Matthew 4:1–11, “God's Son Passes the Test” (Bible Gateway)" }
     url: "https://biblegateway.com/resources/ivp-nt/Gods-Son-Passes-Test"

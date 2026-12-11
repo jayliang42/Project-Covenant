@@ -40,6 +40,13 @@ check:
       - { zh: "欢欣喜乐，并且欢呼", en: "Rejoices over them with joy and singing" }
     answer: 2
     explain: { zh: "西番雅书前面多讲审判，结尾却说：耶和华在你中间，是施行拯救、大有能力的，必因你欢欣喜乐，默然爱你，且因你喜乐而欢呼（番 3:17）。神喜悦他的百姓。", en: "Zephaniah speaks much of judgment, yet ends by saying Yahweh is in your midst, a mighty one who saves; he will rejoice over you with joy, quiet you in his love, and rejoice over you with singing (Zephaniah 3:17). God delights in his people." }
+  - q: { zh: "西番雅书 1:12 说，有些人心里怎样想？", en: "According to Zephaniah 1:12, what did some people say in their hearts?" }
+    options:
+      - { zh: "神必不降福，也不降祸", en: "The LORD will do neither good nor harm" }
+      - { zh: "神天天都在看着我们", en: "God watches us every day" }
+      - { zh: "神很快就要降福给我们", en: "God will soon bless us" }
+    answer: 0
+    explain: { zh: "神说，他必惩罚那些心里说“耶和华必不降福，也不降祸”的人（番 1:12）。这一课说，这些人不一定公开否认神，只是觉得神和他们的生活没有关系。", en: "God said he would punish those who say in their hearts that the LORD will do neither good nor harm (Zephaniah 1:12). The lesson says these people may not openly deny God; they simply feel he has nothing to do with their lives." }
 ---
 
 ## 约西亚时代的先知 | A prophet in Josiah's day

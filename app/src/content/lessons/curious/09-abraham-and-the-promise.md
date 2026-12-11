@@ -40,6 +40,13 @@ check:
       - { zh: "亚伯兰的义来自他的家族地位", en: "Abram's righteousness came from his family's status" }
     answer: 1
     explain: { zh: "这句话发生在割礼和律法之前。保罗在《罗马书》4 章和《加拉太书》3 章用它说明：人因信被神算为义。", en: "This happens before circumcision and before the law. Paul uses it in Romans 4 and Galatians 3 to show that people are counted righteous by faith." }
+  - q: { zh: "这一课说，神医治世界的计划从哪里开始？", en: "According to this lesson, where does God's plan to heal the world begin?" }
+    options:
+      - { zh: "从一个家族开始", en: "With one family" }
+      - { zh: "从一位有名的君王开始", en: "With a famous king" }
+      - { zh: "从一支庞大的军队开始", en: "With a great army" }
+    answer: 0
+    explain: { zh: "这一课说，《创世记》1–11 章讲的是全人类；从第 12 章开始，故事集中讲亚伯兰一个人。神医治世界的计划，从一个家族开始。", en: "The lesson says Genesis 1 to 11 is about all humanity; from chapter 12 the story focuses on one man, Abram. God's plan to heal the world begins with one family." }
 further:
   - label: { zh: "圣经人物", en: "People of the Bible" }
     path: Bible_Timeline/Bible_People_Bilingual.md

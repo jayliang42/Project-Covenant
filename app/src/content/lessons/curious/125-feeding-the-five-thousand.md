@@ -40,6 +40,13 @@ check:
       - { zh: "十二个", en: "Twelve" }
     answer: 2
     explain: { zh: "耶稣吩咐把剩下的零碎收拾起来，免得有糟蹋的，门徒就装满了十二个篮子（约 6:12-13）。喂饱四千人那次剩下七筐（可 8:8）。", en: "Jesus told them to gather the leftover pieces so nothing would be lost, and they filled twelve baskets (John 6:12-13). At the feeding of the four thousand, seven baskets were left (Mark 8:8)." }
+  - q: { zh: "众人要来强逼耶稣作王，耶稣怎样做？", en: "When the crowd wanted to make Jesus king by force, what did he do?" }
+    options:
+      - { zh: "独自又退到山上去了", en: "Withdrew again to the mountain alone" }
+      - { zh: "答应他们，进城作王", en: "Agreed and went to the city as king" }
+      - { zh: "叫门徒去招兵买马", en: "Told the disciples to raise an army" }
+    answer: 0
+    explain: { zh: "众人看见这个神迹，就说他是那要到世间来的先知（约 6:14）。“耶稣既知道众人要来强逼他作王，就独自又退到山上去了”（约 6:15）。", en: "When the people saw this sign, they said he was the Prophet who was to come into the world (John 6:14). Knowing they meant to take him by force to make him king, Jesus withdrew again to the mountain by himself (John 6:15)." }
 ---
 
 ## 山上的人群 | The crowd on the hillside

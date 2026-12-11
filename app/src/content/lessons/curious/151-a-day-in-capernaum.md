@@ -40,6 +40,13 @@ check:
       - { zh: "留在迦百农继续医病", en: "Stay in Capernaum to keep healing" }
     answer: 1
     explain: { zh: "天未亮，耶稣到旷野去祷告。门徒找到他说“众人都找你”，耶稣说：“我们可以往别处去，到邻近的乡村，我也好在那里传道，因为我是为这事出来的”（可 1:35-38）。他没有被众人的需要牵着走。", en: "Before dawn Jesus went to a deserted place to pray. When the disciples said everyone was looking for him, he said, “Let’s go elsewhere into the next towns, that I may preach there also, because I came out for this reason” (Mark 1:35-38). The crowd's demands did not set his course." }
+  - q: { zh: "耶稣医好西门的岳母以后，她做了什么？", en: "After Jesus healed Simon's mother-in-law, what did she do?" }
+    options:
+      - { zh: "服事他们", en: "Served them" }
+      - { zh: "继续躺着休息", en: "Stayed in bed to rest" }
+      - { zh: "到会堂去献祭", en: "Went to the synagogue to offer a sacrifice" }
+    answer: 0
+    explain: { zh: "“西门的岳母正害热病躺着，就有人告诉耶稣。耶稣进前拉着她的手，扶她起来，热就退了，她就服事他们。”（可 1:30-31）", en: "Simon's mother-in-law lay sick with a fever, and they told Jesus about her. He came, took her by the hand and lifted her up, and the fever left her, and she began to serve them (Mark 1:30-31)." }
 ---
 
 ## 海边的呼召 | A call by the sea

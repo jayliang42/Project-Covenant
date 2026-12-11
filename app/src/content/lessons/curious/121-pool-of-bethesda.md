@@ -40,6 +40,13 @@ check:
       - { zh: "因为他没有先见祭司", en: "Because he had not seen a priest first" }
     answer: 0
     explain: { zh: "那人痊愈，拿起褥子走了，“那天是安息日”，犹太人就对他说：“今天是安息日，你拿褥子是不可的”（约 5:9-10）。他们只看到规条被违反，没有为他得医治而欢喜。", en: "The man was healed and carried his mat, and that day was a Sabbath, so the Jewish leaders said it was not lawful for him to carry his mat (John 5:9-10). They saw only a broken rule, not a man made well." }
+  - q: { zh: "耶稣问“你要痊愈吗？”，那人怎样回答？", en: "When Jesus asked, Do you want to be healed? how did the man answer?" }
+    options:
+      - { zh: "没有人把我放进池子", en: "No one puts me into the pool" }
+      - { zh: "我早已不想再痊愈了", en: "I gave up wanting to be healed" }
+      - { zh: "我的病很快就会好的", en: "I will be well soon" }
+    answer: 0
+    explain: { zh: "他回答：“先生，水动的时候，没有人把我放在池子里；我正去的时候，就有别人比我先下去”（约 5:7）。这一课说，他没有直接说“要”，只说出了自己的无助。", en: "He answered that he had no one to put him into the pool when the water was stirred, and while he was going, someone else stepped down before him (John 5:7). The lesson says he never said yes outright; he spoke of his helplessness." }
 ---
 
 ## 池边的病人 | The sick by the pool

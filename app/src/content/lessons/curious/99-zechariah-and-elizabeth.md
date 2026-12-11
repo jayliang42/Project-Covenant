@@ -40,6 +40,13 @@ check:
       - { zh: "“他的名字是以利亚。”", en: "“His name is Elijah.”" }
     answer: 0
     explain: { zh: "亲友要照父亲的名字叫孩子撒迦利亚，伊利莎白说要叫约翰。撒迦利亚要了写字的板，写上“他的名字是约翰”，口就开了，舌头也舒展了（路 1:59-64）。他终于相信了天使的话。", en: "Relatives wanted to name the baby Zechariah after his father, but Elizabeth said John. Zechariah asked for a tablet and wrote, “His name is John,” and his mouth was opened (Luke 1:59-64). He had come to believe the angel's word." }
+  - q: { zh: "这一课说，撒迦利亚和伊利莎白多年没有孩子，是不是表示神不喜悦他们？", en: "According to this lesson, did Zechariah and Elizabeth's childlessness mean God was displeased with them?" }
+    options:
+      - { zh: "不代表，他们在神面前是义人", en: "No; they were righteous before God" }
+      - { zh: "代表他们一定是暗中犯了罪", en: "Yes; they must have sinned in secret" }
+      - { zh: "代表神早已经忘记了他们", en: "Yes; God had forgotten them" }
+    answer: 0
+    explain: { zh: "这一课说，路加先说他们在神面前都是义人，再说他们没有孩子（路 1:6-7）。没有孩子不代表神不喜悦他们。", en: "The lesson says Luke first calls them both righteous before God, and then says they had no children (Luke 1:6-7). Having no children did not mean God was displeased with them." }
 ---
 
 ## 义人，却没有孩子 | Righteous, yet childless

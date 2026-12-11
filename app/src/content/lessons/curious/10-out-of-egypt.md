@@ -40,6 +40,13 @@ check:
       - { zh: "在他们进入迦南四十年以后", en: "Forty years after they entered Canaan" }
     answer: 1
     explain: { zh: "神先把他们救出来（出 12–14 章），然后在西奈山赐下律法（出 19–20 章）。律法是给已经蒙救的人的。", en: "God rescued them first (Exodus 12–14) and then gave the law at Sinai (Exodus 19–20). The law was given to people who had already been rescued." }
+  - q: { zh: "以色列人被追到海边的时候，摩西对百姓说什么？", en: "When Israel was trapped at the sea, what did Moses tell the people?" }
+    options:
+      - { zh: "不要惧怕，只管站住", en: "Do not fear; stand firm" }
+      - { zh: "快回埃及向法老投降", en: "Go back and surrender to Pharaoh" }
+      - { zh: "大家各自逃命去吧", en: "Everyone run for your lives" }
+    answer: 0
+    explain: { zh: "摩西对百姓说：“不要惧怕，只管站住！看耶和华今天向你们所要施行的救恩”（出 14:13）。海水分开，百姓走干地过去了。", en: "Moses told the people not to be afraid, to stand firm, and see the salvation the LORD would work for them that day (Exodus 14:13). The sea parted, and the people crossed on dry ground." }
 further:
   - label: { zh: "十诫", en: "The Ten Commandments" }
     path: Bible_Timeline/Ten_Commandments_Bilingual.md

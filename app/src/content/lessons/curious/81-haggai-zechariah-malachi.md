@@ -40,6 +40,13 @@ check:
       - { zh: "俄巴底亚", en: "Obadiah" }
     answer: 0
     explain: { zh: "撒迦利亚书 9:9 说锡安的王谦谦和和地骑着驴来。马太福音 21:4-5 说耶稣骑驴进城应验了这话。", en: "Zechariah 9:9 says Zion’s king comes lowly, riding on a donkey. Matthew 21:4-5 says Jesus’ entry on a donkey fulfilled this." }
+  - q: { zh: "玛拉基书开头，神说“我曾爱你们”，百姓怎样回应？", en: "At the start of Malachi, God says, I have loved you. How do the people respond?" }
+    options:
+      - { zh: "你在何事上爱我们呢", en: "How have you loved us?" }
+      - { zh: "我们也一直爱你", en: "We have always loved you too" }
+      - { zh: "求你赦免我们的罪", en: "Forgive our sins" }
+    answer: 0
+    explain: { zh: "玛拉基书开头，神说：“我曾爱你们。”百姓却问：“你在何事上爱我们呢？”（玛 1:2）。这一课说，回来的百姓变得冷淡，怀疑神的爱。", en: "Malachi opens with God saying, I have loved you, and the people asking, How have you loved us? (Malachi 1:2). The lesson says the returned people had grown cold and doubted God's love." }
 ---
 
 ## 先顾自己的房子 | Their own houses first

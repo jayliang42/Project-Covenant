@@ -40,6 +40,13 @@ check:
       - { zh: "照亮外邦人的光，以色列的荣耀", en: "A light for the Gentiles and the glory of Israel" }
     answer: 2
     explain: { zh: "西面说这孩子是“照亮外邦人的光，又是你民以色列的荣耀”（路 2:32），又对马利亚说他要叫以色列中许多人跌倒、许多人兴起，她的心也要被刀刺透（2:34-35）。", en: "Simeon called the child “a light for revelation to the nations, and the glory of your people Israel” (Luke 2:32), and told Mary he would cause the fall and rising of many in Israel, and a sword would pierce her own soul (2:34-35)." }
+  - q: { zh: "亚拿看见孩子耶稣以后做了什么？", en: "What did Anna do after she saw the child Jesus?" }
+    options:
+      - { zh: "称谢神，把孩子的事告诉人", en: "Thanked God and told others about the child" }
+      - { zh: "安静地回家，没有对人说", en: "Went home quietly and told no one" }
+      - { zh: "请祭司为孩子祝福", en: "Asked a priest to bless the child" }
+    answer: 0
+    explain: { zh: "“正当那时，她进前来称谢神，将孩子的事对一切盼望耶路撒冷得救赎的人讲说”（路 2:38）。这一课说，长久的祷告得着回应以后，她就去告诉别人。", en: "At that very hour she came up, gave thanks to God and spoke of the child to all who were waiting for the redemption of Jerusalem (Luke 2:38). The lesson says that once her long prayers were answered, she went and told others." }
 ---
 
 ## 盼望安慰者的西面 | Simeon, waiting for consolation

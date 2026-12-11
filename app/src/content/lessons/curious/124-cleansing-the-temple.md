@@ -40,6 +40,13 @@ check:
       - { zh: "会堂", en: "The synagogue" }
     answer: 0
     explain: { zh: "见约翰福音 2:21-22。门徒在他复活以后才想起这话。", en: "See John 2:21-22. The disciples remembered these words after he rose from the dead." }
+  - q: { zh: "这一课说，耶稣在圣殿里的怒气是为了什么？", en: "According to this lesson, what was Jesus' anger in the temple for?" }
+    options:
+      - { zh: "为神的殿和来敬拜的人", en: "For God's house and those who came to worship" }
+      - { zh: "为自己受的委屈报复", en: "To avenge wrongs done to him" }
+      - { zh: "为了赶走罗马的军队", en: "To drive out the Roman army" }
+    answer: 0
+    explain: { zh: "这一课说，这是福音书里耶稣发怒的少数场面之一。他的怒气是为神的殿、为来敬拜的人；他没有为自己报复。这一段不能拿来为个人的暴力或发泄怒气辩护。", en: "The lesson says this is one of the few scenes in the Gospels where Jesus is angry. His anger was for God's house and for those who came to worship; he was not avenging himself. This passage cannot be used to justify personal violence or venting anger." }
 ---
 
 ## 逾越节前的圣殿 | The temple before Passover

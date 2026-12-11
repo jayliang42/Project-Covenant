@@ -40,6 +40,13 @@ check:
       - { zh: "忌邪的神，必追讨罪到四代", en: "A jealous God visiting sin to the fourth generation" }
     answer: 1
     explain: { zh: "金牛犊事件以后，神在摩西面前宣告：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实”（出 34:6）。他也说必不以有罪的为无罪，可是恩典放在最前面。", en: "After the golden calf, God proclaimed before Moses, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth” (Exodus 34:6). He also said he would not clear the guilty; mercy comes first." }
+  - q: { zh: "神说他自己不同去，摩西怎样回答？", en: "When God said he would not go with them himself, how did Moses answer?" }
+    options:
+      - { zh: "你若不同去，就不要领我们上去", en: "If you do not go, do not lead us up" }
+      - { zh: "那我们自己上去也就好了", en: "Then we will go up on our own" }
+      - { zh: "那就请你派一位天使去吧", en: "Then please send an angel" }
+    answer: 0
+    explain: { zh: "神说可以让他们进应许之地，但他自己不同去（出 33:3）。摩西不肯：“你若不亲自和我同去，就不要把我们从这里领上去。”（出 33:15）", en: "God said they could enter the promised land, but he would not go with them himself (Exodus 33:3). Moses would not accept it: if your presence does not go with us, do not bring us up from here (Exodus 33:15)." }
 ---
 
 ## 等不及的百姓 | A people who could not wait

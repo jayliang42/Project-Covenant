@@ -40,6 +40,13 @@ check:
       - { zh: "决定按犹太人的方式受割礼", en: "They decided to be circumcised" }
     answer: 0
     explain: { zh: "信由犹大和西拉带到安提阿，众人念了，“因为信上安慰的话就欢喜了”（徒 15:31）。会议只要求外邦信徒禁戒几件事，没有加给他们割礼的重担（徒 15:28-29）。", en: "Judas and Silas brought the letter to Antioch; when it was read, the people rejoiced over its encouragement (Acts 15:31). The council asked Gentile believers to abstain from a few things, without laying circumcision on them (Acts 15:28-29)." }
+  - q: { zh: "这一课说，耶路撒冷会议给了一个怎样处理分歧的例子？", en: "According to this lesson, what example does the Jerusalem council give for handling disagreement?" }
+    options:
+      - { zh: "一起听经历、查圣经、寻求圣灵", en: "Hearing experiences, searching Scripture, seeking the Spirit together" }
+      - { zh: "按人数多少投票，少数服从", en: "Voting by numbers, with the minority giving way" }
+      - { zh: "请罗马的官府出面来裁决", en: "Asking the Roman authorities to decide" }
+    answer: 0
+    explain: { zh: "这一课说，这次会议给了一个处理分歧的例子：大家聚在一起，听经历、查考圣经、寻求圣灵的带领（徒 15:28），然后写下决定，用安慰的话传出去。", en: "The lesson says the council gives an example for handling disagreement: gathering together, hearing experiences, searching Scripture and seeking the Spirit's guidance (Acts 15:28), then writing down the decision and sending it with words of encouragement." }
 ---
 
 ## 一个大问题 | A big question

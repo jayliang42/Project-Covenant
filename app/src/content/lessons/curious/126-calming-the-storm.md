@@ -40,6 +40,13 @@ check:
       - { zh: "我们是不是应该回到岸上", en: "Should we turn back to shore?" }
     answer: 0
     explain: { zh: "风浪平静以后，门徒反而“大大地惧怕”，彼此说：“这到底是谁，连风和海也听从他了？”（可 4:41）。旧约说只有神能平静海浪（诗 107:29），门徒开始问耶稣的身份。", en: "After the calm the disciples were even more afraid and said to one another, “Who then is this, that even the wind and the sea obey him?” (Mark 4:41). The Old Testament says God stills the sea (Psalm 107:29); the disciples began asking who Jesus is." }
+  - q: { zh: "门徒叫醒耶稣的时候说了什么？", en: "What did the disciples say when they woke Jesus?" }
+    options:
+      - { zh: "夫子！我们丧命，你不顾吗？", en: "Teacher, don't you care that we are perishing?" }
+      - { zh: "夫子，请你起来帮我们划船", en: "Teacher, get up and help us row" }
+      - { zh: "夫子，我们还是回岸上去吧", en: "Teacher, let's go back to shore" }
+    answer: 0
+    explain: { zh: "“门徒叫醒了他，说”：“夫子！我们丧命，你不顾吗？”（可 4:38）。这一课说，这句话里有害怕，也有埋怨，圣经没有删掉门徒这样的话。", en: "The disciples woke him and said, Teacher, don't you care that we are perishing? (Mark 4:38). The lesson says these words hold fear and complaint, and the Bible did not remove them." }
 ---
 
 ## “我们渡到那边去吧” | “Let’s go over to the other side”

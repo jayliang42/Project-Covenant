@@ -40,6 +40,13 @@ check:
       - { zh: "他们自己的家人", en: "Their own families" }
     answer: 1
     explain: { zh: "王说：“这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了”（太 25:40）；不做的，也就是不做在他身上（25:45）。耶稣把自己和饥饿、作客旅、生病、坐监的人连在一起。", en: "The King says that whatever they did for one of the least of these his brothers, they did for him (Matthew 25:40), and whatever they did not do, they did not do for him (25:45). Jesus identifies himself with the hungry, the stranger, the sick and the prisoner." }
+  - q: { zh: "按才受托的比喻里，第三个仆人为什么把银子埋在地里？", en: "In the parable of the talents, why did the third servant bury his money?" }
+    options:
+      - { zh: "他害怕，又看错了主人", en: "He was afraid and misjudged his master" }
+      - { zh: "他想留着以后自己用", en: "He wanted to keep it for himself" }
+      - { zh: "主人吩咐他这样做", en: "His master told him to" }
+    answer: 0
+    explain: { zh: "第三个仆人说：“主啊，我知道你是忍心的人……我就害怕，去把你的一千银子埋藏在地里”（太 25:24-25）。这一课说，他看错了主人，也因为害怕什么都没有做。主人看重的，是仆人有没有忠心地使用交托给他的东西。", en: "The third servant said he knew his master was a hard man, so he was afraid and hid the talent in the ground (Matthew 25:24-25). The lesson says he misjudged his master and, out of fear, did nothing. What the master valued was whether his servants used faithfully what had been entrusted to them." }
 sources:
   - label: { zh: "IVP 新约注释：马太福音 25:31–46“绵羊和山羊的分别”（Bible Gateway）", en: "IVP New Testament Commentary, Matthew 25:31–46, “The Division of the Sheep and the Goats” (Bible Gateway)" }
     url: "https://search.biblegateway.com/resources/ivp-nt/Division-Sheep-Goats"

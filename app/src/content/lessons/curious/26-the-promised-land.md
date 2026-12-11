@@ -45,6 +45,13 @@ check:
       - { zh: "亚伯拉罕", en: "Abraham" }
     answer: 0
     explain: { zh: "“这俄备得是耶西的父，耶西是大卫的父”（得 4:17）。马太福音的耶稣家谱也提到路得（太 1:5）。", en: "“He is the father of Jesse, the father of David” (Ruth 4:17). Matthew's genealogy of Jesus also names Ruth (Matthew 1:5)." }
+  - q: { zh: "这一课说，在“各人任意而行”的年代，路得记讲的是什么？", en: "According to this lesson, what is the book of Ruth about in an age when everyone did what was right in their own eyes?" }
+    options:
+      - { zh: "忠诚、恩慈和神安静的看顾", en: "Loyalty, kindness and God's quiet care" }
+      - { zh: "以色列打胜仗的经过", en: "Israel's victories in battle" }
+      - { zh: "建造圣殿的详细尺寸", en: "The temple's exact measurements" }
+    answer: 0
+    explain: { zh: "这一课说，在“各人任意而行”的年代，路得记讲的是忠诚、恩慈和神安静的看顾。一个外邦女子，成了大卫王的曾祖母。", en: "The lesson says that in an age when everyone did as they saw fit, Ruth tells of loyalty, kindness and God's quiet care. A foreign woman became King David's great-grandmother." }
 further:
   - label: { zh: "旧约时间线", en: "Old Testament Timeline" }
     path: Bible_Timeline/Old_Testament_Timeline_Bilingual.md

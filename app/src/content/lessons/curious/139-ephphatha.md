@@ -40,6 +40,13 @@ check:
       - { zh: "叫众人围过来作见证", en: "Called the crowd to witness" }
     answer: 1
     explain: { zh: "耶稣领他离开众人，到一边去，用指头探他的耳朵，吐唾沫抹他的舌头，望天叹息，说“以法大”，就是开了吧（可 7:33-34）。他用这个耳聋的人能明白的方式，一步一步对待他。", en: "Jesus took him aside from the crowd, put his fingers in his ears, touched his tongue with spittle, looked up to heaven, sighed, and said, “Ephphatha,” that is, “Be opened” (Mark 7:33-34). He dealt with the deaf man in ways he could understand." }
+  - q: { zh: "众人看见那人能听能说，怎样说耶稣？", en: "When the crowd saw the man hearing and speaking, what did they say about Jesus?" }
+    options:
+      - { zh: "他所做的事都好", en: "He has done all things well" }
+      - { zh: "他是一个术士", en: "He is a sorcerer" }
+      - { zh: "他应当离开这里", en: "He should leave this place" }
+    answer: 0
+    explain: { zh: "众人说：“他所做的事都好，他连聋子也叫他们听见，哑巴也叫他们说话”（可 7:36-37）。这一课说，以赛亚曾说，神来拯救的时候，“聋子的耳必开通”（赛 35:5）。", en: "The people said he had done all things well, making even the deaf hear and the mute speak (Mark 7:36-37). The lesson notes that Isaiah said when God comes to save, the ears of the deaf will be opened (Isaiah 35:5)." }
 ---
 
 ## 低加坡里 | The Decapolis

@@ -45,6 +45,13 @@ check:
       - { zh: "27 卷", en: "Twenty-seven" }
     answer: 1
     explain: { zh: "其中 7 卷，学者普遍认为出自保罗本人。另外 6 卷的作者，学者看法不一；教会传统认为都是保罗写的。", en: "Scholars widely agree that seven of them come from Paul himself. Scholars differ on the other six, which church tradition attributes to Paul." }
+  - q: { zh: "主对亚拿尼亚怎样说保罗？", en: "What did the Lord tell Ananias about Paul?" }
+    options:
+      - { zh: "是我所拣选的器皿", en: "He is my chosen instrument" }
+      - { zh: "是要被审判的罪人", en: "He is a sinner to be judged" }
+      - { zh: "是罗马派来的探子", en: "He is a spy sent by Rome" }
+    answer: 0
+    explain: { zh: "主对亚拿尼亚说，这人“是我所拣选的器皿，要在外邦人和君王，并以色列人面前宣扬我的名”（徒 9:15）。", en: "The Lord told Ananias that this man was his chosen instrument to carry his name before the Gentiles and kings and the people of Israel (Acts 9:15)." }
 further:
   - label: { zh: "圣经地点", en: "Bible Places" }
     path: Maps/Bible_Places_Bilingual.md

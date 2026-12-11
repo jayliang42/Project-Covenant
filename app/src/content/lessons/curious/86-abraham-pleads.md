@@ -40,6 +40,13 @@ check:
       - { zh: "神记念亚伯拉罕", en: "God remembered Abraham" }
     answer: 2
     explain: { zh: "经文总结说：神毁灭平原诸城的时候，“他记念亚伯拉罕”，就打发罗得从倾覆之中出来（创 19:29）。罗得得救，和亚伯拉罕的代求有关。", en: "The text sums up: when God destroyed the cities of the plain, he remembered Abraham and sent Lot out of the overthrow (Genesis 19:29). Lot's rescue is tied to Abraham's intercession." }
+  - q: { zh: "亚伯拉罕为所多玛求情时，怎样说自己？", en: "As Abraham pleaded for Sodom, how did he describe himself?" }
+    options:
+      - { zh: "我虽然是灰尘", en: "I am but dust" }
+      - { zh: "我是神的勇士", en: "I am God's warrior" }
+      - { zh: "我是列国的王", en: "I am a king of nations" }
+    answer: 0
+    explain: { zh: "亚伯拉罕说：“我虽然是灰尘，还敢对主说话”（创 18:27）。这一课说，神愿意听人真诚的提问，他的审判是公义的，他也乐意施怜悯。", en: "Abraham said that though he was but dust and ashes, he dared to speak to the Lord (Genesis 18:27). The lesson says God is willing to hear sincere questions; his judgment is just, and he delights to show mercy." }
 ---
 
 ## 帐棚门口的客人 | Visitors at the tent door

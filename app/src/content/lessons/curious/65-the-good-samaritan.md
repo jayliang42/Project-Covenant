@@ -40,6 +40,13 @@ check:
       - { zh: "你去照样行吧", en: "Go and do likewise" }
     answer: 2
     explain: { zh: "耶稣问三个人中哪一个是落在强盗手中那人的邻舍，律法师答“是怜悯他的”，耶稣说：“你去照样行吧”（路 10:36-37）。问题从“谁是我的邻舍”变成“我要作谁的邻舍”。", en: "Jesus asked which of the three proved a neighbor to the man attacked by robbers; the lawyer said, “He who showed mercy,” and Jesus said, “Go and do likewise” (Luke 10:36-37). The question shifted from “who is my neighbor” to “whose neighbor will I be.”" }
+  - q: { zh: "这一课说，耶稣把律法师的问题换成了什么？", en: "According to this lesson, what did Jesus turn the lawyer's question into?" }
+    options:
+      - { zh: "我愿不愿意做别人的邻舍", en: "Am I willing to be a neighbor to someone?" }
+      - { zh: "律法里哪条诫命最大", en: "Which commandment in the law is greatest?" }
+      - { zh: "强盗应该受什么刑罚", en: "How should the robbers be punished?" }
+    answer: 0
+    explain: { zh: "律法师问：“谁是我的邻舍？”耶稣最后问：“这三个人哪一个是落在强盗手中的邻舍呢？”律法师回答：“是怜悯他的。”耶稣说：“你去照样行吧”（路 10:36-37）。这一课说，问题从“谁值得我去爱”，变成了“我愿不愿意做有需要的人的邻舍”。", en: "The lawyer asked, Who is my neighbor? Jesus finally asked which of the three proved to be a neighbor to the man who fell among robbers. The lawyer said, The one who showed him mercy. Jesus said, Go and do likewise (Luke 10:36-37). The lesson says the question changed from who deserves my love to whether I am willing to be a neighbor to someone in need." }
 sources:
   - label: { zh: "俄利根《路加福音讲道》第 34 篇（英译节选，Verbum）", en: "Origen, Homilies on Luke 34 (English excerpt, Verbum)" }
     url: "https://blog.verbum.com/2021/08/origen-on-the-parable-of-the-good-samaritan/"

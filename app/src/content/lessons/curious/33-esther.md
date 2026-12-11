@@ -35,6 +35,13 @@ check:
       - { zh: "住棚节", en: "Tabernacles" }
     answer: 0
     explain: { zh: "见以斯帖记 9:22-26。“普珥”的意思是“签”，哈曼曾掣签选定灭绝犹太人的日子。", en: "See Esther 9:22-26. “Purim” means “lots”; Haman had cast lots to choose the day to destroy the Jews." }
+  - q: { zh: "末底改对以斯帖说，她若闭口不言会怎样？", en: "What did Mordecai tell Esther would happen if she kept silent?" }
+    options:
+      - { zh: "犹大人必从别处得救", en: "Deliverance would come from elsewhere" }
+      - { zh: "犹大人一定会全部灭亡", en: "All the Jews would surely perish" }
+      - { zh: "王会立刻来问她原因", en: "The king would come and ask her why" }
+    answer: 0
+    explain: { zh: "末底改对她说：“此时你若闭口不言，犹大人必从别处得解脱，蒙拯救；你和你父家必致灭亡。焉知你得了王后的位分不是为现今的机会吗？”（斯 4:14）", en: "Mordecai told her that if she kept silent, relief and deliverance would rise for the Jews from another place, while she and her father's house would perish; and who knows whether she had come to royal position for such a time as this (Esther 4:14)." }
 sources:
   - label: { zh: "以斯帖记 4 章（七十士译本，Brenton 英译，eBible.org）", en: "Esther 4 (Septuagint, Brenton translation, eBible.org)" }
     url: "https://ebible.org/eng-Brenton/EST04.htm"

@@ -40,6 +40,13 @@ check:
       - { zh: "下令全国捉拿先知以利亚", en: "Ordered the prophet Elijah hunted down" }
     answer: 1
     explain: { zh: "亚哈听了以利亚的话，就撕裂衣服，禁食，身穿麻布，睡卧也穿着。神对以利亚说，亚哈既在我面前自卑，他在世的日子我不降这祸（王上 21:27-29）。经文没有说他归还葡萄园。", en: "On hearing Elijah, Ahab tore his clothes, fasted and wore sackcloth, even sleeping in it. God told Elijah that since Ahab humbled himself, the disaster would not come in his days (1 Kings 21:27-29). The text does not say he returned the vineyard." }
+  - q: { zh: "这一课说，亚哈的贪心是怎样一步一步发展的？", en: "According to this lesson, how did Ahab's greed grow step by step?" }
+    options:
+      - { zh: "想要、不高兴，最后谋杀", en: "Wanting, sulking, then murder" }
+      - { zh: "一开始就决定要杀人", en: "He planned murder from the start" }
+      - { zh: "只是想要，没有做什么", en: "He only wanted it and did nothing" }
+    answer: 0
+    explain: { zh: "这一课说，一开始只是想要，接着是不高兴，最后变成了谋杀。“不可贪恋人的房屋……并他一切所有的”（出 20:17）。", en: "The lesson says it began with wanting, then sulking, and ended in murder. Do not covet your neighbor's house or anything that belongs to your neighbor (Exodus 20:17)." }
 ---
 
 ## 王想要一块葡萄园 | A king wants a vineyard

@@ -40,6 +40,13 @@ check:
       - { zh: "神已经数算你国的年日", en: "God has numbered the days of your kingdom" }
     answer: 1
     explain: { zh: "但以理解释墙上的字：弥尼是神数算你国的年日到此完毕；提客勒是你被称在天平里，显出你的亏欠；毗勒斯是你的国分裂，归给玛代人和波斯人（但 5:26-28）。三个选项分别是三个字的意思。", en: "Daniel explained the writing: Mene, God has numbered your kingdom and ended it; Tekel, you are weighed in the balances and found wanting; Peres, your kingdom is divided and given to the Medes and Persians (Daniel 5:26-28). The three options are the three words." }
+  - q: { zh: "这一课说，尼布甲尼撒和伯沙撒的结局有什么不同？", en: "According to this lesson, how did the endings of Nebuchadnezzar and Belshazzar differ?" }
+    options:
+      - { zh: "一个被降卑后承认神，一个不肯自卑", en: "One was humbled and honored God; the other would not humble himself" }
+      - { zh: "两个王最后都谦卑下来认识了神", en: "Both humbled themselves and came to know God" }
+      - { zh: "两个王都一直骄傲到底，没有改变", en: "Both stayed proud to the end" }
+    answer: 0
+    explain: { zh: "这一课说，两个王都骄傲，都看见了神的作为。尼布甲尼撒被降卑以后，举目望天，承认神；伯沙撒知道前人的经历，却不肯自卑。", en: "The lesson says both kings were proud, and both saw God's works. Nebuchadnezzar, once humbled, lifted his eyes to heaven and acknowledged God; Belshazzar knew what had happened to the king before him, yet would not humble himself." }
 ---
 
 ## 王宫上的夸口 | A boast on the palace roof

@@ -40,6 +40,13 @@ check:
       - { zh: "他得到父亲以撒的祝福", en: "He received his father Isaac's blessing" }
     answer: 1
     explain: { zh: "那人说：“你的名不要再叫雅各，要叫以色列”（创 32:28），雅各“经过毘努伊勒，他的大腿就瘸了”（创 32:31）。父亲的祝福是他早年骗来的（27 章）。", en: "The man said, “Your name will no longer be called Jacob, but Israel” (Genesis 32:28), and as he passed Peniel he was limping because of his thigh (Genesis 32:31). The father's blessing he had obtained by deceit years earlier (chapter 27)." }
+  - q: { zh: "雅各在伯特利梦醒以后说什么？", en: "What did Jacob say when he woke from his dream at Bethel?" }
+    options:
+      - { zh: "耶和华在这里，我竟不知道", en: "The LORD is in this place, and I did not know it" }
+      - { zh: "这不过是一个普通的梦罢了", en: "It was only an ordinary dream" }
+      - { zh: "我要赶快离开这个地方去", en: "I must hurry away from this place" }
+    answer: 0
+    explain: { zh: "雅各醒来说：“耶和华真在这里，我竟不知道！”（创 28:16）。他给那地方起名叫伯特利，就是神殿的意思（创 28:19）。", en: "Jacob woke and said, Surely the LORD is in this place, and I did not know it (Genesis 28:16). He named the place Bethel, meaning house of God (Genesis 28:19)." }
 ---
 
 ## 抓住脚跟 | Grabbing the heel

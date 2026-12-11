@@ -40,6 +40,13 @@ check:
       - { zh: "司提反", en: "Stephen" }
     answer: 1
     explain: { zh: "使徒行传 4:36-37 说，生在塞浦路斯的利未人约瑟，使徒称他为巴拿巴（就是劝慰子），卖了田地，把价银放在使徒脚前。紧接着 5 章，亚拿尼亚和撒非喇也卖田产，却私下留了一部分，又假装全部献上。", en: "Acts 4:36-37 tells of Joseph, a Levite from Cyprus whom the apostles called Barnabas (Son of Encouragement), who sold a field and laid the money at the apostles' feet. Right after, in chapter 5, Ananias and Sapphira sold property, secretly kept part, and pretended to give it all." }
+  - q: { zh: "彼得的话说明，亚拿尼亚和撒非喇有义务卖田、把价银全部献上吗？", en: "Do Peter's words show that Ananias and Sapphira had to sell the land and give all the money?" }
+    options:
+      - { zh: "没有义务，问题是他们说谎", en: "No; the problem was their lie" }
+      - { zh: "有义务，因为人人都要卖田", en: "Yes; everyone had to sell land" }
+      - { zh: "有义务，必须全部献给使徒", en: "Yes; all of it had to go to the apostles" }
+    answer: 0
+    explain: { zh: "这一课说，彼得的话说明，他们没有义务卖田，也没有义务把全部价银献上。问题在于他们说谎，想要得到全部献上的名声。", en: "The lesson says Peter's words show they did not have to sell the land or give all the money. The problem was that they lied, wanting credit for giving everything." }
 ---
 
 ## 一心一意的教会 | A church of one heart

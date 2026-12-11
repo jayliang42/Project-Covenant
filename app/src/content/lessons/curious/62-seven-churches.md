@@ -40,6 +40,13 @@ check:
       - { zh: "不冷也不热，如温水", en: "Neither cold nor hot, but lukewarm" }
     answer: 2
     explain: { zh: "见启示录 3:15-16。接着耶稣说：“我站在门外叩门”（启 3:20）。", en: "See Revelation 3:15-16. Then Jesus says, “I stand at the door and knock” (Revelation 3:20)." }
+  - q: { zh: "对最受责备的老底嘉教会，耶稣说他站在哪里？", en: "To the church in Laodicea, the most rebuked, where did Jesus say he was standing?" }
+    options:
+      - { zh: "站在门外叩门", en: "At the door, knocking" }
+      - { zh: "坐在宝座上审判", en: "On a throne judging" }
+      - { zh: "站在远处观望", en: "Far off, watching" }
+    answer: 0
+    explain: { zh: "对最受责备的老底嘉，耶稣说：“看哪，我站在门外叩门，若有听见我声音就开门的，我要进到他那里去，我与他，他与我一同坐席”（启 3:20）。这一课说，责备的后面是邀请。", en: "To Laodicea, the most rebuked, Jesus said he stands at the door and knocks; if anyone hears his voice and opens the door, he will come in and eat with them, and they with him (Revelation 3:20). The lesson says the rebuke is followed by an invitation." }
 sources:
   - label: { zh: "司可福串珠圣经启示录 1 章注释（1917，Bible Study Tools）", en: "Scofield Reference Notes on Revelation 1 (1917, Bible Study Tools)" }
     url: "https://www.biblestudytools.com/commentaries/scofield-reference-notes/revelation/revelation-1.html"

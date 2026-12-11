@@ -40,6 +40,13 @@ check:
       - { zh: "路加福音的家谱、罗马书和加拉太书", en: "Luke's genealogy, Romans and Galatians" }
     answer: 1
     explain: { zh: "新约三次提到喇合：她是耶稣家谱中的一位（太 1:5），希伯来书说她“因着信”没有和不顺从的人一同灭亡（来 11:31），雅各书说她接待使者，是因行为称义的例子（雅 2:25）。", en: "The New Testament mentions Rahab three times: in Jesus' genealogy (Matthew 1:5), in Hebrews as one who by faith did not perish with the disobedient (Hebrews 11:31), and in James as an example of being justified by works when she received the messengers (James 2:25)." }
+  - q: { zh: "探子叫喇合在窗户上系什么？", en: "What did the spies tell Rahab to tie in her window?" }
+    options:
+      - { zh: "朱红线绳", en: "A scarlet cord" }
+      - { zh: "白色布条", en: "A white cloth" }
+      - { zh: "一盏油灯", en: "An oil lamp" }
+    answer: 0
+    explain: { zh: "探子叫她把“这条朱红线绳系在缒我们下去的窗户上”，又要她把父母、弟兄和全家都聚到她家里（书 2:18）。耶利哥城倒塌以后，约书亚把喇合和她父家都救活了（书 6:25）。", en: "The spies told her to tie this scarlet cord in the window through which she let them down, and to gather her parents, brothers and whole family into her house (Joshua 2:18). When Jericho fell, Joshua spared Rahab and her family (Joshua 6:25)." }
 ---
 
 ## 耶利哥城里的一个女人 | A woman in Jericho

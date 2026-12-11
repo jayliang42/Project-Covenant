@@ -40,6 +40,13 @@ check:
       - { zh: "我要把四倍赔给乌利亚家", en: "I will repay Uriah's house fourfold" }
     answer: 1
     explain: { zh: "大卫没有辩解，对拿单说：“我得罪耶和华了！”拿单说：“耶和华已经除掉你的罪，你必不至于死”（撒下 12:13）。诗篇 51 篇传统上被认为是他这时的悔罪诗。", en: "David made no excuse and said to Nathan, “I have sinned against Yahweh.” Nathan said Yahweh had put away his sin; he would not die (2 Samuel 12:13). Psalm 51 is traditionally linked to his repentance here." }
+  - q: { zh: "诗篇 51 篇里，大卫除了求神赦免，还求什么？", en: "In Psalm 51, besides forgiveness, what else did David ask for?" }
+    options:
+      - { zh: "为他造清洁的心", en: "A clean heart created in him" }
+      - { zh: "让他的罪不被人知道", en: "That no one would learn of his sin" }
+      - { zh: "让他的王位更加稳固", en: "A more secure throne" }
+    answer: 0
+    explain: { zh: "这一课说，大卫除了求神赦免，也求一颗新的心：“神啊，求你为我造清洁的心……求你使我仍得救恩之乐”（诗 51:10-12）。", en: "The lesson says that besides forgiveness, David asked for a new heart: create in me a clean heart, O God, and restore to me the joy of your salvation (Psalm 51:10-12)." }
 ---
 
 ## 王宫平顶上 | On the palace roof

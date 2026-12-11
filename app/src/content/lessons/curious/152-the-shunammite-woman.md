@@ -40,6 +40,13 @@ check:
       - { zh: "把孩子放在神人床上，去找以利沙", en: "Laid him on the prophet's bed and went to Elisha" }
     answer: 2
     explain: { zh: "孩子死在母亲怀里，她把他放在神人的床上，关上门，骑驴到迦密山找以利沙。仆人问她平安不平安，她只说“平安”，直到见了以利沙才抱住他的脚（王下 4:20-27）。", en: "The child died on his mother's lap; she laid him on the prophet's bed, shut the door, and rode to Mount Carmel to find Elisha. Asked if all was well, she said only, “It is well,” until she reached Elisha and clung to his feet (2 Kings 4:20-27)." }
+  - q: { zh: "书念的妇人为以利沙做了什么？", en: "What did the Shunammite woman do for Elisha?" }
+    options:
+      - { zh: "在墙上盖了一间小楼", en: "Built a small room on the roof" }
+      - { zh: "为他挖了一口水井", en: "Dug a well for him" }
+      - { zh: "为他立了一座祭坛", en: "Built an altar for him" }
+    answer: 0
+    explain: { zh: "她对丈夫说：“我看出那常从我们这里经过的是圣洁的神人。我们可以为他在墙上盖一间小楼，在其中安放床榻、桌子、椅子、灯台”（王下 4:9-10）。这一课说，这是很实际的接待。", en: "She told her husband she could see that the man who often passed by was a holy man of God, and they could build him a small room on the roof with a bed, a table, a chair and a lamp (2 Kings 4:9-10). The lesson calls this a very practical kind of hospitality." }
 ---
 
 ## 墙上的小楼 | A room on the roof

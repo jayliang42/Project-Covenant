@@ -40,6 +40,13 @@ check:
       - { zh: "行神迹奇事", en: "Their signs and wonders" }
     answer: 1
     explain: { zh: "耶稣说：“你们若有彼此相爱的心，众人因此就认出你们是我的门徒了”（约 13:35）。这是他在最后的晚餐上给的“新命令”：要像他爱门徒那样彼此相爱（13:34）。", en: "Jesus said, “By this everyone will know that you are my disciples, if you have love for one another” (John 13:35). It was his “new commandment” at the Last Supper: love one another as he loved them (13:34)." }
+  - q: { zh: "彼得说“你永不可洗我的脚”，耶稣怎样回答？", en: "When Peter said, You shall never wash my feet, how did Jesus answer?" }
+    options:
+      - { zh: "我若不洗你，你就与我无分了", en: "If I do not wash you, you have no part with me" }
+      - { zh: "那你就去请别人替你洗吧", en: "Then ask someone else to wash them" }
+      - { zh: "好吧，那我就先洗别人的脚", en: "Fine, I will wash the others first" }
+    answer: 0
+    explain: { zh: "彼得说：“你永不可洗我的脚！”耶稣说：“我若不洗你，你就与我无分了”（约 13:8）。这一课说，领受主的服事，也是跟随他的开始。", en: "Peter said, You shall never wash my feet. Jesus answered, If I do not wash you, you have no part with me (John 13:8). The lesson says receiving the Lord's service is also where following him begins." }
 ---
 
 ## 爱他们到底 | He loved them to the end

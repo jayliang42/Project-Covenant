@@ -40,6 +40,13 @@ check:
       - { zh: "流奶与蜜之地", en: "A land of milk and honey" }
     answer: 1
     explain: { zh: "亚干在亚割谷被处死，“亚割”的意思是连累、苦恼。何西阿书 2:15 说神要“使亚割谷作为指望的门”。曾经因罪受审判的地方，神应许要使它成为盼望的开始。", en: "Achan was executed in the Valley of Achor, meaning “trouble.” Hosea 2:15 says God will make the Valley of Achor a door of hope. The place of judgment for sin becomes, by God's promise, a beginning of hope." }
+  - q: { zh: "这一课用哪几个词描述亚干犯罪的经过？", en: "Which words does this lesson use to describe how Achan sinned?" }
+    options:
+      - { zh: "看见、贪爱、拿去、藏起来", en: "Saw, coveted, took, hid" }
+      - { zh: "听见、怀疑、逃跑、认罪", en: "Heard, doubted, fled, confessed" }
+      - { zh: "梦见、祷告、拿去、献上", en: "Dreamed, prayed, took, offered" }
+    answer: 0
+    explain: { zh: "亚干承认，他在所夺的财物中看见一件美好的衣服和一些金银，就贪爱这些物件，便拿去了，藏在帐棚内的地里（书 7:21）。这一课用“看见，贪爱，拿去，藏起来”来描述这个过程。", en: "Achan admitted that among the spoil he saw a fine robe and some silver and gold, coveted them, took them and hid them in the ground in his tent (Joshua 7:21). The lesson sums up the steps as saw, coveted, took, hid." }
 ---
 
 ## 当灭的物 | The devoted things

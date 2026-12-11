@@ -40,6 +40,13 @@ check:
       - { zh: "我买了一块地，必须去看看", en: "I have bought a field and must go see it" }
     answer: 2
     explain: { zh: "比喻里的三个推辞都是平常的事：买了一块地要去看，买了五对牛要去试，刚娶了妻（路 14:18-20）。这些本身不是坏事，却让人错过了主人的筵席。", en: "The three excuses are ordinary: a field to see, five yoke of oxen to try out, a new wife (Luke 14:18-20). None is bad in itself, yet each made the guest miss the master's feast." }
+  - q: { zh: "这一课说，比喻里的主人要怎样？", en: "According to this lesson, what does the master in the parable want?" }
+    options:
+      - { zh: "坐满他的屋子", en: "His house filled" }
+      - { zh: "只请有钱的人", en: "Only rich guests" }
+      - { zh: "取消这个筵席", en: "The banquet cancelled" }
+    answer: 0
+    explain: { zh: "这一课说，这个比喻里的邀请还在继续：主人要“坐满我的屋子”（路 14:23）。神邀请人来到他的筵席，不看人能不能报答。", en: "The lesson says the invitation in this parable still stands: the master wants his house to be filled (Luke 14:23). God invites people to his banquet whether or not they can repay him." }
 ---
 
 ## 在法利赛人家里吃饭 | Dinner at a Pharisee's house

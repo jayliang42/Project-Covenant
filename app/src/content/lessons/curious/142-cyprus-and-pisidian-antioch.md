@@ -40,6 +40,13 @@ check:
       - { zh: "外邦人要先受割礼才能得救", en: "Gentiles must be circumcised to be saved" }
     answer: 1
     explain: { zh: "保罗从以色列的历史讲到大卫的后裔耶稣，说：“赦罪的道是由这人传给你们的”，信靠他的人在一切不能靠摩西律法称义的事上都得称义了（徒 13:38-39）。", en: "Paul traced Israel's history to Jesus, David's descendant, and said forgiveness of sins is proclaimed through him, and everyone who believes is justified from all things from which the law of Moses could not justify (Acts 13:38-39)." }
+  - q: { zh: "安提阿的教会怎样差派巴拿巴和扫罗出去？", en: "How did the church in Antioch send out Barnabas and Saul?" }
+    options:
+      - { zh: "禁食祷告时，圣灵吩咐分派", en: "The Spirit set them apart as the church fasted and prayed" }
+      - { zh: "两人自己决定出去旅行", en: "The two decided to travel on their own" }
+      - { zh: "罗马方伯命令他们出去", en: "A Roman proconsul ordered them out" }
+    answer: 0
+    explain: { zh: "这一课说，叙利亚安提阿的教会禁食祷告的时候，圣灵吩咐他们为圣灵分派巴拿巴和扫罗。“他们既被圣灵差遣，就下到西流基，从那里坐船往塞浦路斯去”（徒 13:4）。", en: "The lesson says that while the church in Syrian Antioch was fasting and praying, the Holy Spirit told them to set apart Barnabas and Saul. Sent out by the Holy Spirit, they went down to Seleucia and sailed from there to Cyprus (Acts 13:4)." }
 ---
 
 ## 被圣灵差遣 | Sent by the Holy Spirit

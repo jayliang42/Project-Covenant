@@ -45,6 +45,13 @@ check:
       - { zh: "约瑟死后，家人立刻回到迦南", en: "After Joseph died his family went straight back to Canaan" }
     answer: 0
     explain: { zh: "见出埃及记 1:8。约瑟临死前还嘱咐，将来离开埃及时要把他的骸骨带走（创 50:25）。", en: "See Exodus 1:8. Before he died, Joseph asked that his bones be carried up when Israel left Egypt (Genesis 50:25)." }
+  - q: { zh: "这一课说，约瑟的故事有没有说他受的苦是好事？", en: "According to this lesson, does Joseph's story call his suffering a good thing?" }
+    options:
+      - { zh: "没有，神在恶意中仍然工作", en: "No; God works even through evil intent" }
+      - { zh: "有，受苦本身就是好事", en: "Yes; suffering is good in itself" }
+      - { zh: "有，哥哥们做得没有错", en: "Yes; the brothers did nothing wrong" }
+    answer: 0
+    explain: { zh: "这一课说，约瑟的故事没有说他受的苦是好事，哥哥们的恶也被称为恶。它说的是：神在人的恶意中间仍然在工作，可以把它转成保全生命的事。", en: "The lesson says Joseph's story does not call his suffering good, and his brothers' evil is called evil. What it says is that God is still at work in the middle of human malice and can turn it into saving many lives." }
 ---
 
 ## 偏爱和嫉妒 | Favouritism and envy

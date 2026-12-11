@@ -40,6 +40,13 @@ check:
       - { zh: "11 章，和平的国度", en: "Chapter 11, the peaceful kingdom" }
     answer: 0
     explain: { zh: "见使徒行传 8:32-35。腓利“从这经上起，对他传讲耶稣”。", en: "See Acts 8:32-35. Philip, “beginning from this Scripture, preached to him about Jesus.”" }
+  - q: { zh: "以赛亚看见圣者的异象以后，第一个反应是什么？", en: "What was Isaiah's first response to his vision of the Holy One?" }
+    options:
+      - { zh: "祸哉！我是嘴唇不洁的人", en: "Woe is me; I am a man of unclean lips" }
+      - { zh: "我早就知道神是这样的了", en: "I always knew God was like this" }
+      - { zh: "我要马上去把这事告诉王", en: "I must tell the king at once" }
+    answer: 0
+    explain: { zh: "以赛亚的第一个反应是：“祸哉！我灭亡了！因为我是嘴唇不洁的人，又住在嘴唇不洁的民中”（赛 6:5）。这一课说，一位撒拉弗拿着坛上的炭火沾他的嘴，说他的罪孽除掉了。", en: "Isaiah's first response was, Woe is me, for I am lost; I am a man of unclean lips and live among a people of unclean lips (Isaiah 6:5). The lesson says a seraph touched his mouth with a coal from the altar and said his guilt was taken away." }
 sources:
   - label: { zh: "Charles Souvay，“以赛亚”（《天主教百科全书》1910，New Advent）", en: "Charles Souvay, “Isaias” (Catholic Encyclopedia, 1910, New Advent)" }
     url: "https://www.newadvent.org/cathen/08179b.htm"

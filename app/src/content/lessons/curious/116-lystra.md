@@ -40,6 +40,13 @@ check:
       - { zh: "亚伯拉罕和以色列的历史", en: "Abraham and Israel's history" }
     answer: 0
     explain: { zh: "路司得人要把保罗和巴拿巴当神来献祭。保罗对这些不熟悉旧约的人，从创造天地海的永生神讲起，说神从天降雨、赏赐丰年，未尝不显出证据来（徒 14:15-17）。他在会堂里则常从旧约讲起。", en: "The people of Lystra wanted to sacrifice to Paul and Barnabas as gods. To these listeners unfamiliar with the Old Testament, Paul began with the living God who made heaven, earth and sea and gives rain and fruitful seasons as a witness (Acts 14:15-17). In synagogues he usually began from the Scriptures." }
+  - q: { zh: "巴拿巴和保罗听说众人要向他们献祭，怎样做？", en: "When Barnabas and Paul heard the crowd wanted to offer sacrifices to them, what did they do?" }
+    options:
+      - { zh: "撕开衣裳，说我们也是人", en: "Tore their clothes and said they were only human" }
+      - { zh: "接受献祭，好叫众人信主", en: "Accepted it so people would believe" }
+      - { zh: "悄悄地离开了那座城", en: "Quietly left the city" }
+    answer: 0
+    explain: { zh: "巴拿巴和保罗听见，就撕开衣裳，跳进众人中间，喊着说：“诸君，为什么做这事呢？我们也是人，性情和你们一样”（徒 14:14-15）。", en: "When Barnabas and Paul heard it, they tore their clothes, rushed into the crowd and shouted, Why are you doing this? We too are human, with the same nature as you (Acts 14:14-15)." }
 ---
 
 ## 生来瘸腿的人 | A man lame from birth

@@ -40,6 +40,13 @@ check:
       - { zh: "扫罗家乡基比亚城的统治权", en: "Rule over Gibeah, Saul's home town" }
     answer: 0
     explain: { zh: "大卫说：“我必因你父亲约拿单的缘故施恩与你，将你祖父扫罗的一切田地都归还你，你也可以常与我同席吃饭”（撒下 9:7）。米非波设两脚都瘸，自称“死狗”，却被当作王的儿子一样对待。", en: "David said he would show kindness for Jonathan's sake, restore all the land of Saul, and that Mephibosheth would always eat at his table (2 Samuel 9:7). Lame in both feet and calling himself a dead dog, he was treated like one of the king's sons." }
+  - q: { zh: "米非波设见大卫的时候，说自己像什么？", en: "When Mephibosheth met David, what did he compare himself to?" }
+    options:
+      - { zh: "死狗一般", en: "A dead dog" }
+      - { zh: "勇士一样", en: "A mighty warrior" }
+      - { zh: "王子一样", en: "A prince" }
+    answer: 0
+    explain: { zh: "米非波设说：“仆人算什么，不过如死狗一般，竟蒙王这样眷顾！”（撒下 9:8）。这一课说，他没有什么可以给大卫；他得到的一切，都出于大卫的恩待。", en: "Mephibosheth said, What is your servant, that you should look on a dead dog such as I am? (2 Samuel 9:8). The lesson says he had nothing to give David; everything he received came from David's kindness." }
 ---
 
 ## 摔瘸的孩子 | The boy who was lamed

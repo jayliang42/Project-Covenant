@@ -40,6 +40,13 @@ check:
       - { zh: "哥尼流全家都跪下拜彼得", en: "Cornelius' household knelt before Peter" }
     answer: 1
     explain: { zh: "彼得还在说话，“圣灵降在一切听道的人身上”，跟彼得同来的犹太信徒都很惊奇，因为圣灵的恩赐也浇在外邦人身上（徒 10:44-45）。哥尼流起初确曾俯伏拜彼得，彼得拉他起来（10:25-26），那是在讲道之前。", en: "While Peter was still speaking, the Holy Spirit fell on all who heard, and the Jewish believers with him were amazed that the gift was poured out on Gentiles too (Acts 10:44-45). Cornelius had fallen at Peter's feet earlier, before the sermon, and Peter raised him up (10:25-26)." }
+  - q: { zh: "彼得在哥尼流家里说，他看出了什么？", en: "In Cornelius's house, what did Peter say he now understood?" }
+    options:
+      - { zh: "神是不偏待人", en: "God shows no partiality" }
+      - { zh: "外邦人不能得救", en: "Gentiles cannot be saved" }
+      - { zh: "犹太人比外邦人强", en: "Jews are better than Gentiles" }
+    answer: 0
+    explain: { zh: "彼得开口说：“我真看出神是不偏待人。原来，各国中那敬畏主、行义的人都为主所悦纳”（徒 10:34-35）。", en: "Peter said he now understood that God shows no partiality; in every nation anyone who fears him and does what is right is acceptable to him (Acts 10:34-35)." }
 ---
 
 ## 两个异象 | Two visions

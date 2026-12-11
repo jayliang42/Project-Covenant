@@ -40,6 +40,13 @@ check:
       - { zh: "寡妇应当先供养先知，再顾自己", en: "Widows should feed prophets before themselves" }
     answer: 0
     explain: { zh: "耶稣在拿撒勒说：以利亚的时候，以色列中有许多寡妇，以利亚却没有奉差往她们一个人那里去，只奉差往西顿的撒勒法一个寡妇那里去（路 4:25-26）。会堂里的人听了就怒气满胸，因为耶稣说神的恩也临到外邦人。", en: "In Nazareth Jesus said there were many widows in Israel in Elijah's time, yet Elijah was sent to none of them but to a widow of Zarephath in Sidon (Luke 4:25-26). The synagogue was filled with rage, because Jesus said God's grace reached Gentiles too." }
+  - q: { zh: "以利亚请撒勒法的寡妇先做什么？", en: "What did Elijah ask the widow of Zarephath to do first?" }
+    options:
+      - { zh: "先为他做一个小饼", en: "Make him a small cake first" }
+      - { zh: "先把油卖了换钱", en: "Sell the oil for money first" }
+      - { zh: "先离开这座城去", en: "Leave the town first" }
+    answer: 0
+    explain: { zh: "以利亚说：“不要惧怕！可以照你所说的去做吧！只要先为我做一个小饼拿来给我，然后为你和你的儿子做饼。”他传达神的应许：“坛内的面必不减少，瓶里的油必不缺短，直到耶和华使雨降在地上的日子。”（王上 17:13-14）", en: "Elijah told her not to be afraid. She should first make him a small cake, and then make something for herself and her son. He passed on God's promise that the jar of flour would not run out and the jug of oil would not fail until the LORD sent rain on the earth (1 Kings 17:13-14)." }
 ---
 
 ## 溪边的乌鸦 | Ravens by the brook

@@ -40,6 +40,13 @@ check:
       - { zh: "没有行路，等她被领进来", en: "Did not move on until she was brought back" }
     answer: 2
     explain: { zh: "米利暗因毁谤摩西长了大麻风，被关在营外七天，“百姓没有行路，直等到把米利暗领进来”（民 12:15）。全会众一起等她回来。", en: "Miriam, struck with leprosy for speaking against Moses, was shut outside the camp seven days, and the people did not travel until she was brought in again (Numbers 12:15). The whole community waited for her." }
+  - q: { zh: "米利暗毁谤摩西以后长了大麻风，摩西怎样做？", en: "After Miriam spoke against Moses and became leprous, what did Moses do?" }
+    options:
+      - { zh: "为她哀求神医治她", en: "Cried to God to heal her" }
+      - { zh: "要求神重重惩罚她", en: "Asked God to punish her severely" }
+      - { zh: "把她赶出以色列营", en: "Drove her out of Israel's camp" }
+    answer: 0
+    explain: { zh: "被毁谤的摩西没有报复，反倒为她哀求：“神啊，求你医治她！”（民 12:13）。这一课说，米利暗的失败没有抹去她的一生，神后来借弥迦仍然记念她（弥 6:4）。", en: "Moses, who had been slandered, did not retaliate; he cried out, O God, please heal her (Numbers 12:13). The lesson says Miriam's failure did not erase her life; through Micah God still remembered her (Micah 6:4)." }
 ---
 
 ## 河边的姊姊 | The sister by the river

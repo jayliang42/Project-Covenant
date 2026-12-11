@@ -40,6 +40,13 @@ check:
       - { zh: "在乎谁先出手", en: "It depends on who strikes first" }
     answer: 0
     explain: { zh: "大卫对歌利亚说：“你来攻击我，是靠着刀枪和铜戟；我来攻击你，是靠着万军之耶和华的名”，又说“争战的胜败全在乎耶和华”（撒上 17:45-47）。", en: "David told Goliath that he came with sword and spear, but David came in the name of Yahweh of Armies, “for the battle is Yahweh’s” (1 Samuel 17:45-47)." }
+  - q: { zh: "这一课说，读大卫和歌利亚的故事时，大卫自己把焦点放在哪里？", en: "According to this lesson, where did David himself put the focus in the story of Goliath?" }
+    options:
+      - { zh: "放在神身上", en: "On God" }
+      - { zh: "放在弱者胜过强者", en: "On the weak beating the strong" }
+      - { zh: "放在自己的勇气上", en: "On his own courage" }
+    answer: 0
+    explain: { zh: "这一课说，人常把这个故事用来讲“弱者战胜强者”。在经文里，大卫自己把焦点放在神身上：他要普天下的人知道“以色列中有神”（撒上 17:46）。", en: "The lesson says people often use this story to speak of the weak beating the strong. In the text, David himself puts the focus on God: he wants all the earth to know that there is a God in Israel (1 Samuel 17:46)." }
 ---
 
 ## 人看外貌，神看内心 | People look at appearance; God looks at the heart

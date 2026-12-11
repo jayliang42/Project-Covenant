@@ -42,6 +42,13 @@ check:
       - { zh: "第六幕：天地更新，神与人同住", en: "Act 6: heaven and earth renewed, God living with people" }
     answer: 1
     explain: { zh: "这一课说，第五幕到《使徒行传》第 28 章并没有结束，今天跟随耶稣的人仍然在第五幕里。", en: "The lesson says Act 5 did not end with Acts 28, and everyone who follows Jesus today is still in Act 5." }
+  - q: { zh: "按这一课，整个故事的转折点是哪一幕？", en: "According to this lesson, which act is the turning point of the whole story?" }
+    options:
+      - { zh: "第四幕：耶稣", en: "Act 4: Jesus" }
+      - { zh: "第二幕：失落", en: "Act 2: The fall" }
+      - { zh: "第三幕：应许与以色列", en: "Act 3: Promise and Israel" }
+    answer: 0
+    explain: { zh: "这一课说，第四幕是整个故事的转折点。新约宣告，以色列等候的弥赛亚就是拿撒勒人耶稣。他在十字架上担当罪，第三天复活，为世界开了与神和好的路。", en: "The lesson says Act 4 is the turning point of the whole story. The New Testament proclaims that Jesus of Nazareth is the Messiah Israel awaited. He bore sin on the cross and rose on the third day, opening the way for the world to be reconciled to God." }
 further:
   - label: { zh: "圣经时间线一页速览", en: "Bible Timeline Cheat Sheet" }
     path: Bible_Timeline/Bible_Timeline_Cheat_Sheet.md

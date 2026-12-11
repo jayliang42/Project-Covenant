@@ -45,6 +45,13 @@ check:
       - { zh: "人子要三日三夜在地里头", en: "The Son of Man will be three days and nights in the earth" }
     answer: 2
     explain: { zh: "耶稣说：“约拿三日三夜在大鱼肚腹中，人子也要这样三日三夜在地里头”（太 12:40），又说尼尼微人听了约拿所传的就悔改了，“在这里有一人比约拿更大”（太 12:41）。", en: "Jesus said, as Jonah was three days and three nights in the belly of the huge fish, so the Son of Man will be three days and three nights in the heart of the earth (Matthew 12:40), and that the Ninevites repented at Jonah's preaching while “someone greater than Jonah is here” (Matthew 12:41)." }
+  - q: { zh: "这一课说，约拿书里谁比先知更快回应神？", en: "According to this lesson, who responds to God faster than the prophet in Jonah?" }
+    options:
+      - { zh: "外邦水手和尼尼微人", en: "The foreign sailors and the Ninevites" }
+      - { zh: "以色列的祭司和长老", en: "Israel's priests and elders" }
+      - { zh: "约拿的家人和朋友", en: "Jonah's family and friends" }
+    answer: 0
+    explain: { zh: "这一课说，约拿书里，外邦水手和尼尼微人都比先知更快回应神。神的怜悯临到以色列，也临到以色列的敌人，甚至顾念城里的牲畜。", en: "The lesson says that in Jonah the foreign sailors and the people of Nineveh respond to God faster than the prophet does. God's mercy reaches Israel and Israel's enemies too, and he cares even for the city's animals." }
 further:
   - label: { zh: "旧约时间线", en: "Old Testament Timeline" }
     path: Bible_Timeline/Old_Testament_Timeline_Bilingual.md

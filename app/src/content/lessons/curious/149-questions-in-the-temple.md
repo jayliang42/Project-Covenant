@@ -40,6 +40,13 @@ check:
       - { zh: "你离神的国不远了", en: "You are not far from God's Kingdom" }
     answer: 2
     explain: { zh: "一个文士问哪一条诫命是第一，耶稣答爱神、爱人。文士说这比一切燔祭和各样祭祀好得多，耶稣见他答得有智慧，就说：“你离神的国不远了”（可 12:32-34）。", en: "A scribe asked which commandment is first; Jesus answered love of God and neighbor. The scribe said this is more than all burnt offerings and sacrifices, and Jesus, seeing he answered wisely, said, “You are not far from God’s Kingdom” (Mark 12:32-34)." }
+  - q: { zh: "这一课说，许多解经的人认为“神的物”包括什么？", en: "According to this lesson, what do many interpreters say “the things that are God's” include?" }
+    options:
+      - { zh: "我们自己整个人", en: "Our whole selves" }
+      - { zh: "只有圣殿里的银钱", en: "Only the money in the temple" }
+      - { zh: "只有安息日的时间", en: "Only the time on the Sabbath" }
+    answer: 0
+    explain: { zh: "这一课说，钱币上有凯撒的像。许多解经的人指出，人是照着神的形像造的（创 1:27），所以“神的物”包括我们自己整个人。", en: "The lesson says the coin bore Caesar's image. Many interpreters point out that people are made in God's image (Genesis 1:27), so the things that are God's include our whole selves." }
 ---
 
 ## 在圣殿里的那几天 | Those days in the temple

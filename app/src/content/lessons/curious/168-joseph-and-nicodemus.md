@@ -40,6 +40,13 @@ check:
       - { zh: "细麻布和一口新的石棺", en: "Linen cloth and a new stone coffin" }
     answer: 1
     explain: { zh: "尼哥底母就是从前夜里去见耶稣的人，这时“带着没药和沉香约有一百斤前来”（约 19:39），和约瑟一起用细麻布加上香料把耶稣的身体裹好。这样多的香料，是安葬君王的规格。", en: "Nicodemus, who had first come to Jesus by night, brought about a hundred pounds of myrrh and aloes (John 19:39), and with Joseph wrapped Jesus' body in linen with the spices. Such a quantity was fit for a king's burial." }
+  - q: { zh: "尼哥底母第一次来见耶稣是在什么时候？", en: "When did Nicodemus first come to see Jesus?" }
+    options:
+      - { zh: "夜里", en: "At night" }
+      - { zh: "正午", en: "At noon" }
+      - { zh: "安息日的早晨", en: "On a Sabbath morning" }
+    answer: 0
+    explain: { zh: "“有一个法利赛人，名叫尼哥底母，是犹太人的官。这人夜里来见耶稣”（约 3:1-2）。这一课说，约瑟和尼哥底母的信心长得很慢，到了最需要的时候，他们站了出来。", en: "There was a Pharisee named Nicodemus, a ruler of the Jews, who came to Jesus by night (John 3:1-2). The lesson says Joseph's and Nicodemus's faith grew slowly, and when it was needed most, they stepped forward." }
 ---
 
 ## 夜里来的人 | The man who came by night

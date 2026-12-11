@@ -40,6 +40,13 @@ check:
       - { zh: "你若再来，我必叫人追杀你到底", en: "If you come again I will hunt you to the end" }
     answer: 0
     explain: { zh: "大卫在洞外向扫罗举起衣襟，说他本可以杀王却没有。扫罗放声大哭，说：“你比我公义；因为你以善待我，我却以恶待你”（撒上 24:16-17）。", en: "David held up the robe corner outside the cave and said he could have killed the king but did not. Saul wept aloud and said, “You are more righteous than I; for you have done good to me, whereas I have done evil to you” (1 Samuel 24:16-17)." }
+  - q: { zh: "第二次亚比筛要用枪刺死扫罗，大卫怎样说？", en: "The second time Abishai wanted to spear Saul, what did David say?" }
+    options:
+      - { zh: "不可害死他", en: "Do not destroy him" }
+      - { zh: "快刺吧，机会难得", en: "Strike now; this is your chance" }
+      - { zh: "等他醒了再动手", en: "Wait until he wakes up" }
+    answer: 0
+    explain: { zh: "亚比筛要用枪刺死扫罗，大卫说：“不可害死他。有谁伸手害耶和华的受膏者而无罪呢？”他把这件事交给神，只拿走了扫罗头旁的枪和水瓶（撒上 26:9-11）。", en: "Abishai wanted to spear Saul, and David said, Do not destroy him; who can lay a hand on the LORD's anointed and be guiltless? He left the matter to God and took only the spear and water jug by Saul's head (1 Samuel 26:9-11)." }
 ---
 
 ## 被追杀的人 | A hunted man

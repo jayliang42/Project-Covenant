@@ -45,6 +45,13 @@ check:
       - { zh: "住棚节（收藏节）", en: "Booths (Feast of Ingathering)" }
     answer: 1
     explain: { zh: "“五旬”就是五十天。这个节期在逾越节之后第五十天，原是庆祝收割初熟庄稼的日子。", en: "“Pentecost” means “fiftieth.” The feast falls on the fiftieth day after Passover and originally celebrated the first of the grain harvest." }
+  - q: { zh: "住棚节的时候，百姓住在棚里记念什么？", en: "At the Feast of Tabernacles, what did living in shelters remind the people of?" }
+    options:
+      - { zh: "祖先在旷野住帐棚", en: "Their ancestors living in tents in the wilderness" }
+      - { zh: "所罗门建成圣殿", en: "Solomon finishing the temple" }
+      - { zh: "挪亚一家出方舟", en: "Noah's family leaving the ark" }
+    answer: 0
+    explain: { zh: "这一课说，住棚节在秋季收成结束以后，百姓住在树枝搭的棚里七天，记念祖先在旷野住帐棚的日子（利 23:42-43）。", en: "The lesson says the Feast of Tabernacles came in autumn after the harvest. The people lived for seven days in shelters made of branches, remembering their ancestors living in tents in the wilderness (Leviticus 23:42-43)." }
 further:
   - label: { zh: "圣经中的节期", en: "Feasts of the Bible" }
     path: Bible_Timeline/Feasts_of_the_Bible_Bilingual.md

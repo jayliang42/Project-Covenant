@@ -40,6 +40,13 @@ check:
       - { zh: "这城的人不肯听，你要离开", en: "This city will not listen; leave it" }
     answer: 1
     explain: { zh: "主在夜间异象中对保罗说：“不要怕，只管讲，不要闭口！有我与你同在，必没有人下手害你，因为在这城里我有许多的百姓”（徒 18:9-10）。保罗就在那里住了一年零六个月。", en: "At night in a vision the Lord told Paul to speak and not be silent or afraid, for he was with him, no one would harm him, and he had many people in that city (Acts 18:9-10). Paul stayed a year and six months." }
+  - q: { zh: "保罗后来写信回想在哥林多的日子，说自己当时怎样？", en: "Writing later about his time in Corinth, how did Paul say he had been?" }
+    options:
+      - { zh: "又软弱，又惧怕又甚战兢", en: "Weak, afraid and trembling" }
+      - { zh: "勇敢刚强，一点也不怕", en: "Bold and strong, not afraid at all" }
+      - { zh: "很得意，觉得自己很成功", en: "Proud of his success" }
+    answer: 0
+    explain: { zh: "这一课说，主对保罗说“不要怕”，可见他当时心里害怕。保罗后来写信给哥林多教会，回想那段日子：“我在你们那里，又软弱，又惧怕又甚战兢”（林前 2:3）。", en: "The lesson says the Lord told Paul not to be afraid, which shows he was afraid. Paul later wrote to the Corinthian church that he had been with them in weakness and fear and much trembling (1 Corinthians 2:3)." }
 ---
 
 ## 做帐棚的人 | Tentmakers

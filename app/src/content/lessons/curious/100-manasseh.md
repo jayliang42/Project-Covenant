@@ -40,6 +40,13 @@ check:
       - { zh: "和亚述王立约纳贡", en: "Made a tribute treaty with Assyria" }
     answer: 0
     explain: { zh: "玛拿西被掳到巴比伦，在急难中恳求耶和华，在神面前自卑，神就使他归回耶路撒冷（代下 33:12-13）。回来以后他除掉外邦的神像，重修耶和华的坛，吩咐犹大人事奉耶和华（33:15-16）。", en: "Taken captive to Babylon, Manasseh in distress sought Yahweh and humbled himself, and God brought him back to Jerusalem (2 Chronicles 33:12-13). He then removed the foreign gods, repaired Yahweh's altar and told Judah to serve Yahweh (33:15-16)." }
+  - q: { zh: "这一课说，把列王纪和历代志对玛拿西的记载放在一起读，可以看见什么？", en: "According to this lesson, what do we see when we read the Kings and Chronicles accounts of Manasseh together?" }
+    options:
+      - { zh: "怜悯临到恶人，罪也留下伤害", en: "Mercy reaches the worst, and sin leaves lasting harm" }
+      - { zh: "两卷书说法矛盾，只能信其中一卷", en: "The books contradict, so trust only one" }
+      - { zh: "悔改以后，罪就没有任何后果了", en: "After repentance sin has no consequences" }
+    answer: 0
+    explain: { zh: "这一课说，列王纪下 21 章只记了玛拿西的恶行，历代志下 33 章还记了他的悔改。两卷书放在一起读，可以看见两件事：神的怜悯可以临到最坏的人；罪也会留下长久的伤害，需要别人用很长的时间去修补。", en: "The lesson says 2 Kings 21 records only Manasseh's evil, while 2 Chronicles 33 also records his repentance. Read together, they show two things: God's mercy can reach the worst of people, and sin leaves lasting harm that others take a long time to repair." }
 ---
 
 ## 好父亲的坏儿子 | A good father's wicked son

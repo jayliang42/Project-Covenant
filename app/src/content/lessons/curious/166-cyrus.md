@@ -40,6 +40,13 @@ check:
       - { zh: "在巴比伦为神建一座殿", en: "Build a temple to God in Babylon" }
     answer: 1
     explain: { zh: "古列元年，他下诏说，耶和华天上的神吩咐他在耶路撒冷建造殿宇，凡神的子民都可以上去重建（拉 1:1-3），还把尼布甲尼撒掠去的圣殿器皿交还他们（1:7-8）。", en: "In his first year Cyrus decreed that the God of heaven had charged him to build a house in Jerusalem, and any of God's people could go up and build it (Ezra 1:1-3); he also returned the temple vessels Nebuchadnezzar had taken (1:7-8)." }
+  - q: { zh: "以赛亚书说古列认识耶和华吗？", en: "According to Isaiah, did Cyrus know the LORD?" }
+    options:
+      - { zh: "不认识，神却使用他", en: "No, yet God used him" }
+      - { zh: "他是以色列的祭司", en: "He was a priest of Israel" }
+      - { zh: "他从小在圣殿长大", en: "He grew up in the temple" }
+    answer: 0
+    explain: { zh: "这一课说，古列不是以色列人，以赛亚书说他“不认识”耶和华，神却使用他成就自己的应许。神说：“我是耶和华，在我以外并没有别神”（赛 45:5）。", en: "The lesson says Cyrus was not an Israelite, and Isaiah says he did not know the LORD, yet God used him to keep his promise. God says, I am the LORD, and there is no other; besides me there is no God (Isaiah 45:5)." }
 ---
 
 ## 七十年满了 | When seventy years are complete

@@ -40,6 +40,13 @@ check:
       - { zh: "他走到一半就累了", en: "He grew tired halfway" }
     answer: 0
     explain: { zh: "彼得从船上下去，在水面上走向耶稣，“只因见风甚大，就害怕，将要沉下去”，便喊“主啊，救我！”耶稣立刻伸手拉住他，说：“你这小信的人哪，为什么疑惑呢？”（太 14:29-31）。", en: "Peter stepped out and walked on the water toward Jesus, but seeing the strong wind he was afraid and began to sink, crying, “Lord, save me!” Jesus immediately took hold of him and said, “You of little faith, why did you doubt?” (Matthew 14:29-31)." }
+  - q: { zh: "耶稣和彼得上了船、风停了以后，船上的人怎样？", en: "After Jesus and Peter got into the boat and the wind stopped, what did those in the boat do?" }
+    options:
+      - { zh: "都拜他，说他是神的儿子", en: "Worshiped him and called him God's Son" }
+      - { zh: "都跳下船去，往岸上游", en: "Jumped out and swam to shore" }
+      - { zh: "都责怪彼得太冒失了", en: "Blamed Peter for being rash" }
+    answer: 0
+    explain: { zh: "“他们上了船，风就住了。在船上的人都拜他”，说：“你真是神的儿子了。”（太 14:32-33）。这一课说，这次风浪以后，门徒对耶稣是谁有了新的认识。", en: "When they got into the boat, the wind stopped, and those in the boat worshiped him, saying that he was the Son of God (Matthew 14:32-33). The lesson says that after this storm the disciples understood more of who Jesus is." }
 ---
 
 ## 山上祷告，海上风浪 | Prayer on the mountain, wind on the sea

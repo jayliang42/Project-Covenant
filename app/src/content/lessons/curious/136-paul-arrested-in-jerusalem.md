@@ -40,6 +40,13 @@ check:
       - { zh: "一位同情保罗的法利赛人", en: "A Pharisee sympathetic to Paul" }
     answer: 0
     explain: { zh: "四十多个犹太人起誓不吃不喝，要埋伏杀保罗。“保罗的外甥听见他们设下埋伏，就来到营楼里告诉保罗”（徒 23:16），又被带去告诉千夫长，千夫长当夜派兵护送保罗到该撒利亚。", en: "More than forty men vowed not to eat or drink until they killed Paul. Paul's sister's son heard of the ambush and came into the barracks to tell Paul (Acts 23:16), then told the commander, who sent Paul under guard to Caesarea that night." }
+  - q: { zh: "先知亚迦布怎样表明保罗在耶路撒冷要被捆绑？", en: "How did the prophet Agabus show that Paul would be bound in Jerusalem?" }
+    options:
+      - { zh: "用保罗的腰带捆自己的手脚", en: "He tied his own hands and feet with Paul's belt" }
+      - { zh: "把保罗的外衣撕成两半", en: "He tore Paul's cloak in two" }
+      - { zh: "在沙地上画了一座监牢", en: "He drew a prison in the sand" }
+    answer: 0
+    explain: { zh: "这一课说，先知亚迦布“就拿保罗的腰带捆上自己的手脚”，说犹太人在耶路撒冷要这样捆绑这腰带的主人（徒 21:10-11）。", en: "The lesson says the prophet Agabus took Paul's belt and tied his own hands and feet, saying the Jews in Jerusalem would bind the owner of this belt in the same way (Acts 21:10-11)." }
 ---
 
 ## 亚迦布的腰带 | Agabus and the belt

@@ -40,6 +40,13 @@ check:
       - { zh: "派人去查看坟墓是否真的空了", en: "They sent people to check the tomb" }
     answer: 1
     explain: { zh: "许多犹太人因此信了耶稣，“从那日起，他们就商议要杀耶稣”（约 11:53）；祭司长又商议连拉撒路也要杀，因为有好些人为他的缘故信了耶稣（约 12:10-11）。", en: "Many believed in Jesus because of this, and “from that day forward they took counsel that they might put him to death” (John 11:53); the chief priests also plotted to kill Lazarus, because many believed in Jesus on his account (John 12:10-11)." }
+  - q: { zh: "这一课说，耶稣知道马上要叫拉撒路复活，为什么还哭了？", en: "According to this lesson, why did Jesus weep though he knew he would raise Lazarus?" }
+    options:
+      - { zh: "他和悲伤的人一起悲伤", en: "He grieved with those who grieved" }
+      - { zh: "他担心自己做不到", en: "He feared he could not do it" }
+      - { zh: "他因为来晚了被责备", en: "He was blamed for coming late" }
+    answer: 0
+    explain: { zh: "这一课说，耶稣知道自己马上要叫拉撒路复活，他还是哭了（约 11:35）。他和悲伤的人一起悲伤。希伯来书说，我们的大祭司“并非不能体恤我们的软弱”（来 4:15）。", en: "The lesson says Jesus knew he was about to raise Lazarus, yet he wept (John 11:35). He grieved with those who grieved. Hebrews says our high priest is able to sympathize with our weaknesses (Hebrews 4:15)." }
 ---
 
 ## 耶稣所爱的人病了 | The one Jesus loves is ill

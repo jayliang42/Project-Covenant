@@ -40,6 +40,13 @@ check:
       - { zh: "拜偶像的人会招来火蛇咬人的刑罚", en: "Idolaters bring on the punishment of biting serpents" }
     answer: 0
     explain: { zh: "耶稣对尼哥底母说：“摩西在旷野怎样举蛇，人子也必照样被举起来，叫一切信他的都得永生”（约 3:14-15）。被蛇咬的以色列人仰望铜蛇就活了（民 21:8-9），人仰望被举在十字架上的耶稣，也得生命。", en: "Jesus told Nicodemus that as Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may have eternal life (John 3:14-15). Bitten Israelites who looked at the bronze serpent lived (Numbers 21:8-9); those who look to Jesus lifted on the cross receive life." }
+  - q: { zh: "十个探子说自己在那地的人面前像什么？", en: "What did the ten spies say they were like compared to the people of the land?" }
+    options:
+      - { zh: "蚱蜢", en: "Grasshoppers" }
+      - { zh: "巨人", en: "Giants" }
+      - { zh: "狮子", en: "Lions" }
+    answer: 0
+    explain: { zh: "十个探子说：“我们不能上去攻击那民，因为他们比我们强壮……据我们看，自己就如蚱蜢一样；据他们看，我们也是如此”（民 13:31-33）。约书亚和迦勒却劝百姓不要怕。", en: "The ten spies said they could not go up against the people, who were stronger than they; they seemed like grasshoppers in their own eyes, and so they seemed to them (Numbers 13:31-33). Joshua and Caleb urged the people not to be afraid." }
 ---
 
 ## 流奶与蜜之地 | A land flowing with milk and honey

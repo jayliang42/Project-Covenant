@@ -40,6 +40,13 @@ check:
       - { zh: "新约只给祭司和利未人", en: "The new covenant is only for priests and Levites" }
     answer: 0
     explain: { zh: "见耶利米书 31:33。希伯来书 8 章引用了这段话，说它在耶稣身上实现了。", en: "See Jeremiah 31:33. Hebrews 8 quotes this passage as fulfilled in Jesus." }
+  - q: { zh: "巴比伦围城的时候，神吩咐耶利米做什么？", en: "While Babylon besieged the city, what did God tell Jeremiah to do?" }
+    options:
+      - { zh: "买堂兄弟的一块田", en: "Buy his cousin's field" }
+      - { zh: "赶快逃出城去", en: "Flee the city" }
+      - { zh: "把圣殿的门锁上", en: "Lock the temple doors" }
+    answer: 0
+    explain: { zh: "这一课说，神吩咐被关着的耶利米去买他堂兄弟在亚拿突的一块田。城都快要被攻破了，神却说：“将来在这地必有人再买房屋、田地，和葡萄园”（耶 32:15）。买田是一个记号：审判以后还有将来。", en: "The lesson says God told the imprisoned Jeremiah to buy his cousin's field in Anathoth. The city was about to fall, yet God said houses, fields and vineyards would again be bought in this land (Jeremiah 32:15). Buying the field was a sign that there was a future beyond judgment." }
 ---
 
 ## 不知怎样说话的年轻人 | A young man who did not know how to speak

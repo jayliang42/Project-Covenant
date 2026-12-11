@@ -40,6 +40,13 @@ check:
       - { zh: "有人从死里复活，他们也不听", en: "Even if someone rose from the dead, they would not listen" }
     answer: 2
     explain: { zh: "财主求亚伯拉罕打发拉撒路去警告他的弟兄。亚伯拉罕说他们有摩西和先知的话，“若不听从摩西和先知的话，就是有一个从死里复活的，他们也是不听劝”（路 16:31）。", en: "The rich man asked Abraham to send Lazarus to warn his brothers. Abraham said they had Moses and the prophets: “If they don’t listen to Moses and the prophets, neither will they be persuaded if one rises from the dead” (Luke 16:31)." }
+  - q: { zh: "这一课说，这两个比喻提醒我们财富可能怎样？", en: "According to this lesson, what do these two parables warn that wealth can do?" }
+    options:
+      - { zh: "让人忘记神，看不见有需要的人", en: "Make us forget God and overlook people in need" }
+      - { zh: "让人更加爱神，也更爱邻舍", en: "Make us love God and neighbor more" }
+      - { zh: "让人一生都不会遇到难处", en: "Keep us from all trouble in life" }
+    answer: 0
+    explain: { zh: "这一课说，这两个比喻提醒我们：财富可能让人忘记神，也看不见身边有需要的人。箴言里有一个祷告：“使我也不贫穷也不富足”（箴 30:8）。", en: "The lesson says these parables warn that wealth can make us forget God and fail to see people in need around us. Proverbs has a prayer: give me neither poverty nor riches (Proverbs 30:8)." }
 ---
 
 ## 分家产的请求 | A request about an inheritance

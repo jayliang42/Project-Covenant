@@ -49,6 +49,13 @@ check:
       - { zh: "耶稣行一件神迹", en: "Jesus perform a miracle" }
     answer: 2
     explain: { zh: "希律看见耶稣就很欢喜，因为听见过他的事，想看他行一件神迹（路 23:8）。他问了许多话，耶稣却一言不答。希律和他的兵丁就藐视戏弄耶稣，给他穿上华丽的衣服送回彼拉多那里。", en: "Herod was glad to see Jesus, having heard about him, and hoped to see him do a miracle (Luke 23:8). He questioned him at length, but Jesus answered nothing. Herod and his soldiers mocked him, dressed him in fine clothing and sent him back to Pilate." }
+  - q: { zh: "这一课说，公会为什么把耶稣解到彼拉多面前？", en: "According to this lesson, why did the council take Jesus to Pilate?" }
+    options:
+      - { zh: "公会没有权柄执行死刑", en: "The council could not carry out a death sentence" }
+      - { zh: "彼拉多是耶稣的朋友", en: "Pilate was Jesus' friend" }
+      - { zh: "耶稣自己要求见巡抚", en: "Jesus asked to see the governor" }
+    answer: 0
+    explain: { zh: "这一课说，公会没有权柄执行死刑（约 18:31），就把耶稣解到罗马巡抚彼拉多面前，控告他诱惑国民、禁止纳税给凯撒，并说自己是基督，是王（路 23:2）。", en: "The lesson says the council had no authority to carry out the death penalty (John 18:31), so they took Jesus to the Roman governor Pilate, accusing him of misleading the nation, forbidding taxes to Caesar, and claiming to be Christ, a king (Luke 23:2)." }
 ---
 
 ## 在大祭司和公会面前 | Before the high priest and the council

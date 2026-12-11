@@ -40,6 +40,13 @@ check:
       - { zh: "为要不要带马可同去起了争论", en: "They disagreed over taking Mark along" }
     answer: 2
     explain: { zh: "见使徒行传 15:36-40。后来保罗也说马可“于我有益处”（提后 4:11）。", en: "See Acts 15:36-40. Later Paul himself said Mark was “useful to me” (2 Timothy 4:11)." }
+  - q: { zh: "巴拿巴到了安提阿，后来亲自去大数找谁？", en: "After coming to Antioch, whom did Barnabas go to Tarsus to find?" }
+    options:
+      - { zh: "扫罗", en: "Saul" }
+      - { zh: "彼得", en: "Peter" }
+      - { zh: "马可", en: "Mark" }
+    answer: 0
+    explain: { zh: "巴拿巴自己去大数找扫罗，把他带到安提阿。“他们足有一年的工夫和教会一同聚集，教训了许多人。门徒称为基督徒是从安提阿起首”（徒 11:25-26）。", en: "Barnabas went to Tarsus himself to find Saul and brought him to Antioch. For a whole year they met with the church and taught many people, and the disciples were first called Christians at Antioch (Acts 11:25-26)." }
 ---
 
 ## 卖田的利未人 | A Levite who sold his field

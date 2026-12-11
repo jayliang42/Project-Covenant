@@ -40,6 +40,13 @@ check:
       - { zh: "补充其他三卷福音书没写的神迹", en: "To add miracles the other three Gospels left out" }
     answer: 1
     explain: { zh: "见约翰福音 20:30-31。约翰也说耶稣行的神迹很多，“没有记在这书上”。", en: "See John 20:30-31. John also says Jesus did many other signs “which are not written in this book.”" }
+  - q: { zh: "耶稣说“我是葡萄树，你们是枝子”，离了他会怎样？", en: "Jesus said, I am the vine; you are the branches. What happens apart from him?" }
+    options:
+      - { zh: "就不能做什么", en: "We can do nothing" }
+      - { zh: "就做得更好", en: "We do better" }
+      - { zh: "就更加自由", en: "We are freer" }
+    answer: 0
+    explain: { zh: "耶稣说：“我是葡萄树，你们是枝子。常在我里面的，我也常在他里面，这人就多结果子；因为离了我，你们就不能做什么”（约 15:5）。", en: "Jesus said, I am the vine; you are the branches. Whoever abides in me and I in him bears much fruit, for apart from me you can do nothing (John 15:5)." }
 sources:
   - label: { zh: "IVP 新约注释：约翰福音 8:31–59（Bible Gateway）", en: "IVP New Testament Commentary, John 8:31–59 (Bible Gateway)" }
     url: "https://www.biblegateway.com/resources/ivp-nt/Jesus-Clearly-Reveals-Both"

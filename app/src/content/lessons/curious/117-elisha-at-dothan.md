@@ -40,6 +40,13 @@ check:
       - { zh: "全部击杀，免留后患", en: "Kill them all to prevent trouble" }
     answer: 1
     explain: { zh: "以色列王问：“我可以击杀他们不可？”以利沙说不可，要在他们面前设摆饮食，然后放他们回到主人那里。王就大设筵席，“从此，亚兰军不再犯以色列境了”（王下 6:21-23）。", en: "The king of Israel asked whether to strike them down. Elisha said no: set bread and water before them and let them return to their master. The king prepared a great feast, and Aramean raiders no longer came into Israel (2 Kings 6:21-23)." }
+  - q: { zh: "以利沙对看见敌军而害怕的仆人说什么？", en: "What did Elisha tell his frightened servant who saw the enemy army?" }
+    options:
+      - { zh: "与我们同在的比他们更多", en: "Those with us are more than those with them" }
+      - { zh: "我们赶快从后门逃走吧", en: "Let's run out the back way" }
+      - { zh: "我们去向亚兰王投降吧", en: "Let's surrender to the king of Aram" }
+    answer: 0
+    explain: { zh: "以利沙回答：“不要惧怕！与我们同在的比与他们同在的更多。”（王下 6:16）。这一课说，仆人看见的敌军是真的，神的保护也是真的，只是他起初看不见。", en: "Elisha answered, Do not be afraid, for those who are with us are more than those who are with them (2 Kings 6:16). The lesson says the army the servant saw was real, and so was God's protection; he just could not see it at first." }
 ---
 
 ## 王的计划被说破了 | The king's plans revealed

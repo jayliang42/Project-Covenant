@@ -47,6 +47,13 @@ check:
       - { zh: "有，她就是马大", en: "Yes, she was Martha" }
     answer: 0
     explain: { zh: "后来有人把她和抹大拉的马利亚当成同一个人，但圣经没有这样说。", en: "Later some identified her with Mary Magdalene, but Scripture does not say so." }
+  - q: { zh: "这个女人离开以前，耶稣对她说什么？", en: "Before the woman left, what did Jesus say to her?" }
+    options:
+      - { zh: "你的信救了你，平平安安回去", en: "Your faith has saved you; go in peace" }
+      - { zh: "你以后不要再进西门的家门", en: "Never come into Simon's house again" }
+      - { zh: "你要先去圣殿献祭再说", en: "Go and offer a sacrifice at the temple first" }
+    answer: 0
+    explain: { zh: "耶稣又对她说：“你的信救了你；平平安安回去吧！”（路 7:50）。这一课说，她进门的时候被人看作“罪人”，出门的时候带着耶稣给她的平安。", en: "Jesus said to her, Your faith has saved you; go in peace (Luke 7:50). The lesson says she came in seen as a sinner and left with the peace Jesus gave her." }
 ---
 
 ## 一顿饭和一个不速之客 | A meal and an uninvited guest

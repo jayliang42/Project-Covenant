@@ -40,6 +40,13 @@ check:
       - { zh: "三次都为以色列人祝福", en: "He blessed Israel all three times" }
     answer: 2
     explain: { zh: "巴勒带巴兰换了三个地方献祭，巴兰每次只能说神放在他口中的话，结果三次都为以色列人祝福。巴勒生气地说：“你这三次竟为他们祝福”（民 24:10）。", en: "Balak took Balaam to three places to offer sacrifices, but each time Balaam could speak only what God put in his mouth, and all three times he blessed Israel. Balak angrily said that he had blessed them three times (Numbers 24:10)." }
+  - q: { zh: "巴兰在路上为什么三次打他的驴？", en: "Why did Balaam beat his donkey three times on the road?" }
+    options:
+      - { zh: "驴看见天使，三次躲开", en: "It saw the angel and turned aside three times" }
+      - { zh: "驴一路偷吃路边的庄稼", en: "It kept eating crops by the road" }
+      - { zh: "驴累了，不肯再往前走", en: "It was tired and refused to go on" }
+    answer: 0
+    explain: { zh: "这一课说，耶和华的使者站在路上敌挡巴兰。驴看见了天使，三次躲开，巴兰就三次打驴（民 22:22-28）。一位出名的先知，看见的还不如他骑的驴。", en: "The lesson says the angel of the LORD stood in the road to oppose Balaam. The donkey saw the angel and turned aside three times, and Balaam beat it three times (Numbers 22:22-28). A famous prophet saw less than the donkey he rode." }
 sources:
   - label: { zh: "代尔阿拉铭文（英译，Livius.org）", en: "Deir Alla inscription (English translation, Livius.org)" }
     url: "https://livius.org/sources/content/deir-alla-inscription"

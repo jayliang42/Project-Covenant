@@ -40,6 +40,13 @@ check:
       - { zh: "大臣回到家的那一刻", en: "The moment the official reached home" }
     answer: 1
     explain: { zh: "仆人迎接他说孩子活了。他问热是什么时候退的，仆人说昨日未时，“他便知道正是耶稣对他说‘你儿子活了’的时候”，他和全家就都信了（约 4:51-53）。", en: "His servants met him with the news his son lived. He asked when the fever left; they said at the seventh hour the day before, and he knew it was the hour Jesus had spoken, and he and his whole household believed (John 4:51-53)." }
+  - q: { zh: "耶稣说“回去吧，你的儿子活了！”以后，那位大臣怎样？", en: "After Jesus said, Go; your son lives, what did the official do?" }
+    options:
+      - { zh: "信了这话，就回去了", en: "Believed the word and went home" }
+      - { zh: "坚持要耶稣跟他回家", en: "Insisted Jesus come home with him" }
+      - { zh: "失望地坐在路边哭", en: "Sat by the road weeping in despair" }
+    answer: 0
+    explain: { zh: "“耶稣对他说”：“回去吧，你的儿子活了！”“那人信耶稣所说的话就回去了”（约 4:50）。这一课说，耶稣没有跟他走，没有摸孩子，只说了一句话。", en: "Jesus said to him, Go; your son lives. The man believed the word Jesus spoke and went on his way (John 4:50). The lesson notes that Jesus did not go with him or touch the child; he spoke one sentence." }
 ---
 
 ## 又到了迦拿 | Back in Cana

@@ -40,6 +40,13 @@ check:
       - { zh: "诗篇 23 篇", en: "Psalm 23" }
     answer: 1
     explain: { zh: "耶稣用亚兰话呼喊“以利！以利！拉马撒巴各大尼？”（太 27:46），这是诗篇 22:1 的话。这篇诗从被离弃的呼喊开始，后半却转向赞美和万国归向神。以赛亚书 53 章讲受苦的仆人，但这句话出自诗篇 22。", en: "Jesus cried in Aramaic, “Eli, Eli, lima sabachthani?” (Matthew 27:46), the words of Psalm 22:1. The psalm begins with a cry of abandonment but turns to praise and the nations turning to God. Isaiah 53 speaks of the suffering servant, but this line is from Psalm 22." }
+  - q: { zh: "耶稣被钉的时候，第一句话是为谁求赦免？", en: "When Jesus was crucified, for whom did his first words ask forgiveness?" }
+    options:
+      - { zh: "为钉他的人", en: "Those crucifying him" }
+      - { zh: "为他自己", en: "Himself" }
+      - { zh: "为他的门徒", en: "His disciples" }
+    answer: 0
+    explain: { zh: "“当下耶稣说”：“父啊！赦免他们；因为他们所做的，他们不晓得。”（路 23:34）。这一课说，他被钉的时候，第一句是为钉他的人求赦免。", en: "Jesus said, Father, forgive them, for they do not know what they are doing (Luke 23:34). The lesson says that as he was crucified, his first words asked forgiveness for those crucifying him." }
 ---
 
 ## 七句话从哪里来 | Where the seven sayings come from

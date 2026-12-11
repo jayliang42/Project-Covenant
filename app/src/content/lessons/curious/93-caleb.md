@@ -40,6 +40,13 @@ check:
       - { zh: "约旦河东的城邑", en: "Towns east of the Jordan" }
     answer: 0
     explain: { zh: "迦勒八十五岁时说自己还像摩西打发他窥探那地的时候一样强壮，请约书亚把神那日应许的山地给他，虽然那里有亚衲族人和坚固的城（书 14:10-12）。他没有求安稳的地方养老。", en: "At eighty-five Caleb said he was as strong as when Moses sent him to spy, and asked Joshua for the hill country God had promised, though giants and fortified cities were there (Joshua 14:10-12). He did not ask for an easy place to retire." }
+  - q: { zh: "神怎样说迦勒？", en: "What did God say about Caleb?" }
+    options:
+      - { zh: "另有一个心志，专一跟从神", en: "He had a different spirit and followed God fully" }
+      - { zh: "身体比别的探子都强壮", en: "He was stronger than the other spies" }
+      - { zh: "比别的探子更聪明能干", en: "He was smarter than the other spies" }
+    answer: 0
+    explain: { zh: "神说：“惟独我的仆人迦勒，因他另有一个心志，专一跟从我，我就把他领进他所去过的那地”（民 14:24）。", en: "God said that because his servant Caleb had a different spirit and followed him fully, he would bring him into the land he had gone into (Numbers 14:24)." }
 ---
 
 ## 十二个探子 | Twelve spies

@@ -40,6 +40,13 @@ check:
       - { zh: "从天上来的大祭司", en: "The high priest from heaven" }
     answer: 0
     explain: { zh: "约翰说：“看哪，神的羔羊，除去世人罪孽的！”（约 1:29）。羔羊让人想起逾越节和献祭。约翰自己被问是不是以利亚时，说“我不是”（约 1:21）。", en: "John said, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29). The lamb recalls Passover and the sacrifices. When asked whether he himself was Elijah, John said, “I am not” (John 1:21)." }
+  - q: { zh: "大家都去耶稣那里了，施洗约翰怎样说？", en: "When everyone was going to Jesus, what did John the Baptist say?" }
+    options:
+      - { zh: "他必兴旺，我必衰微", en: "He must increase; I must decrease" }
+      - { zh: "我们两人一样大", en: "We are equals" }
+      - { zh: "我比他先来，所以更大", en: "I came first, so I am greater" }
+    answer: 0
+    explain: { zh: "这一课说，后来有人告诉约翰，大家都去耶稣那里了。约翰没有嫉妒，他说：“他必兴旺，我必衰微”（约 3:30）。", en: "The lesson says that when John was told everyone was going to Jesus, he was not jealous. He said, He must increase, but I must decrease (John 3:30)." }
 sources:
   - label: { zh: "约瑟夫论施洗约翰（《犹太古史》18.116–119，Livius.org）", en: "Josephus on John the Baptist (Antiquities 18.116–119, Livius.org)" }
     url: "https://livius.org/sources/content/josephus/jewish-antiquities/josephus-on-john-the-baptist"

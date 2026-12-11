@@ -40,6 +40,13 @@ check:
       - { zh: "以为是兵丁，不敢出声", en: "Thought it was soldiers and kept silent" }
     answer: 0
     explain: { zh: "罗大听出是彼得的声音，“欢喜得顾不得开门，跑进去告诉众人”，众人却说她是疯了，又说必是他的天使（徒 12:14-15）。他们正为彼得祷告，祷告蒙应允时却不敢相信。", en: "Rhoda recognized Peter's voice and, in her joy, ran in to tell them without opening the gate; they said she was crazy, then that it must be his angel (Acts 12:14-15). They were praying for Peter yet could not believe the answer." }
+  - q: { zh: "行刑前一夜，彼得在监里怎样？", en: "On the night before he was to be brought out, what was Peter doing in prison?" }
+    options:
+      - { zh: "睡着了", en: "Sleeping" }
+      - { zh: "整夜哭泣", en: "Weeping all night" }
+      - { zh: "试着逃跑", en: "Trying to escape" }
+    answer: 0
+    explain: { zh: "这一课说，希律要提他出来的前一夜，彼得被两条铁链锁着，睡在两个兵丁当中（徒 12:6）。第二天可能就要被处死，他却睡着了。", en: "The lesson says that on the night before Herod was to bring him out, Peter was bound with two chains and sleeping between two soldiers (Acts 12:6). He might be executed the next day, and he was asleep." }
 ---
 
 ## 雅各被杀，彼得被抓 | James killed, Peter arrested

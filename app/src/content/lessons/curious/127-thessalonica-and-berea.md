@@ -40,6 +40,13 @@ check:
       - { zh: "耶路撒冷的圣殿将要被拆毁", en: "The temple in Jerusalem would be destroyed" }
     answer: 0
     explain: { zh: "保罗一连三个安息日在会堂里，本着圣经讲解，说明基督必须受害，从死里复活，又说“我所传与你们的这位耶稣就是基督”（徒 17:2-3）。", en: "For three Sabbaths Paul reasoned from the Scriptures in the synagogue, explaining that the Christ had to suffer and rise from the dead, and that “This Jesus, whom I proclaim to you, is the Christ” (Acts 17:2-3)." }
+  - q: { zh: "这一课说，考查圣经有没有拦阻庇哩亚人相信？", en: "According to this lesson, did examining the Scriptures keep the Bereans from believing?" }
+    options:
+      - { zh: "没有，他们是查考以后信的", en: "No; they believed after examining" }
+      - { zh: "有，查得越多越不信", en: "Yes; the more they checked, the less they believed" }
+      - { zh: "有，所以他们都离开了", en: "Yes; so they all left" }
+    answer: 0
+    explain: { zh: "“所以他们中间多有相信的，又有希腊尊贵的妇女，男子也不少”（徒 17:12）。这一课说，考查圣经并没有拦阻他们相信，他们是查考以后信的。", en: "Many of them believed, along with a good number of prominent Greek women and men (Acts 17:12). The lesson says examining the Scriptures did not keep them from believing; they believed after examining." }
 ---
 
 ## 帖撒罗尼迦：本着圣经辩论 | Thessalonica: reasoning from the Scriptures

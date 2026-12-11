@@ -40,6 +40,13 @@ check:
       - { zh: "罗马", en: "Rome" }
     answer: 1
     explain: { zh: "《使徒行传》11:26 说：“门徒称为‘基督徒’是从安提阿起首。”安提阿在今天土耳其南部，是当时罗马帝国的大城。", en: "Acts 11:26 says, “The disciples were first called Christians in Antioch.” Antioch, in what is now southern Turkey, was one of the great cities of the Roman Empire." }
+  - q: { zh: "这一课说，《使徒行传》大致照什么次序写？", en: "According to this lesson, in what order is Acts roughly written?" }
+    options:
+      - { zh: "从耶路撒冷一直到地极", en: "From Jerusalem out to the ends of the earth" }
+      - { zh: "从罗马开始，最后到耶路撒冷", en: "From Rome, ending in Jerusalem" }
+      - { zh: "从埃及开始，最后到巴比伦", en: "From Egypt, ending in Babylon" }
+    answer: 0
+    explain: { zh: "耶稣升天之前对门徒说：“但圣灵降临在你们身上，你们就必得着能力，并要在耶路撒冷、犹太全地，和撒马利亚，直到地极，作我的见证”（徒 1:8）。这一课说，《使徒行传》大致就是照这个次序写的。", en: "Before he ascended, Jesus told the disciples they would receive power when the Holy Spirit came on them, and be his witnesses in Jerusalem, in all Judea and Samaria, and to the ends of the earth (Acts 1:8). The lesson says Acts is written roughly in that order." }
 further:
   - label: { zh: "使徒行传与保罗书信：旅程年代与城市史料对照", en: "Acts and Paul: Journeys, Chronology, and Urban Evidence" }
     path: Bible_Timeline/使徒行传与保罗书信_旅程年代与城市史料对照.md

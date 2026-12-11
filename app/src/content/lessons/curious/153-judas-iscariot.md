@@ -40,6 +40,13 @@ check:
       - { zh: "跑到坟墓去等", en: "Ran to wait at the tomb" }
     answer: 0
     explain: { zh: "鸡叫以后，主转过身来看彼得，彼得想起主的话，“就出去痛哭”（路 22:61-62）。犹大后悔以后把钱丢在殿里（太 27:3-5），两人都失败了，结局却不同：彼得后来被挽回。", en: "After the rooster crowed, the Lord turned and looked at Peter, and Peter remembered and “went out, and wept bitterly” (Luke 22:61-62). Judas, in remorse, threw the money into the temple (Matthew 27:3-5). Both failed, but Peter was later restored." }
+  - q: { zh: "这一课说，犹大和彼得失败以后的差别在哪里？", en: "According to this lesson, what was the difference between Judas and Peter after they failed?" }
+    options:
+      - { zh: "有没有回到耶稣面前", en: "Whether they came back to Jesus" }
+      - { zh: "谁犯的罪更大一些", en: "Whose sin was greater" }
+      - { zh: "谁跟随耶稣的时间更长", en: "Who followed Jesus longer" }
+    answer: 0
+    explain: { zh: "这一课说，犹大把自己的罪带到祭司长那里，他们不在乎；彼得的失败最后被带到耶稣面前，耶稣挽回了他。差别在于失败以后，有没有回到那位愿意赦免的主面前。无论你做过什么，都可以回到耶稣那里。", en: "The lesson says Judas took his sin to the chief priests, who did not care; Peter's failure was finally brought before Jesus, who restored him. The difference was whether, after failing, they came back to the Lord who is willing to forgive. Whatever you have done, you can come back to Jesus." }
 ---
 
 ## 十二个人中的一个 | One of the Twelve

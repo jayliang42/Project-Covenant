@@ -40,6 +40,13 @@ check:
       - { zh: "刀枪都在之前的几次战役中损坏丢失了", en: "Their weapons had been broken or lost in earlier battles" }
     answer: 0
     explain: { zh: "撒母耳记上 13:19-22 说，以色列全地没有一个铁匠，因为非利士人怕希伯来人制造刀枪；以色列人磨农具都要下到非利士人那里。打仗的时候，只有扫罗和约拿单有刀有枪。", en: "1 Samuel 13:19-22 says no smith was found in Israel, because the Philistines feared the Hebrews would make swords or spears; Israelites had to go to the Philistines to sharpen tools. In battle only Saul and Jonathan had sword and spear." }
+  - q: { zh: "约拿单的拿兵器的少年人对他说什么？", en: "What did Jonathan's armor-bearer say to him?" }
+    options:
+      - { zh: "我必跟随你，与你同心", en: "I am with you heart and soul" }
+      - { zh: "我们还是先回营里去吧", en: "Let's go back to camp first" }
+      - { zh: "我要先回去禀告扫罗王", en: "I must report to King Saul first" }
+    answer: 0
+    explain: { zh: "“拿兵器的对他说”：“随你的心意行吧。你可以上去，我必跟随你，与你同心。”（撒上 14:7）。这一课说，这个少年人的名字没有留下，他的忠心却记在圣经里。", en: "His armor-bearer told him to do all that was in his heart: go ahead, and I am with you heart and soul (1 Samuel 14:7). The lesson says this young man's name is not recorded, yet his loyalty is written in Scripture." }
 ---
 
 ## 躲在山洞里的百姓 | People hiding in caves

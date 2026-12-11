@@ -40,6 +40,13 @@ check:
       - { zh: "一钱银子的十二分之一", en: "One twelfth of a denarius" }
     answer: 1
     explain: { zh: "家主从最后来的开始发工钱，每人一钱银子；清早来的以为会多得，也只得一钱，就埋怨。家主说：“因为我作好人，你就红了眼吗？”（太 20:9-15）。这比喻讲神恩典的慷慨。", en: "The landowner paid from the last to the first, a denarius each; those hired at dawn expected more and grumbled. He asked whether their eye was evil because he was good (Matthew 20:9-15). The parable speaks of the generosity of God's grace." }
+  - q: { zh: "这一课说，这两个比喻都在问我们什么？", en: "According to this lesson, what question do both parables put to us?" }
+    options:
+      - { zh: "领受了恩典，会怎样待别人", en: "Having received grace, how will we treat others?" }
+      - { zh: "怎样才能赚到更多的工钱", en: "How can we earn higher wages?" }
+      - { zh: "欠了债以后要怎样逃走", en: "How do we escape after falling into debt?" }
+    answer: 0
+    explain: { zh: "这一课说，两个比喻都在讲恩典，也都在问我们：领受了恩典的人，会怎样待别人？会像那个仆人一样掐住同伴的喉咙，还是像清早的工人一样嫉妒别人得了恩典？", en: "The lesson says both parables are about grace, and both ask us how those who have received grace will treat others. Will we seize a fellow servant by the throat, like the servant, or resent the grace others receive, like the early workers?" }
 ---
 
 ## 要饶恕几次？ | How many times must I forgive?

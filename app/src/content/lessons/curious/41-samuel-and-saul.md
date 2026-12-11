@@ -40,6 +40,13 @@ check:
       - { zh: "只是厌弃撒母耳", en: "They rejected only Samuel" }
     answer: 1
     explain: { zh: "神对撒母耳说：“他们不是厌弃你，乃是厌弃我，不要我作他们的王”（撒上 8:7）。百姓不满撒母耳的儿子们不行正道（8:3, 5），但神指出问题更深：他们不要神作王。", en: "God told Samuel, “they have not rejected you, but they have rejected me as the king over them” (1 Samuel 8:7). The people objected that Samuel's sons did not walk in his ways (8:3, 5); God pointed to the deeper problem: they did not want God as king." }
+  - q: { zh: "以色列的长老要求立王时，说要像什么？", en: "When Israel's elders asked for a king, what did they want to be like?" }
+    options:
+      - { zh: "像列国一样", en: "Like all the nations" }
+      - { zh: "像摩西一样", en: "Like Moses" }
+      - { zh: "像天使一样", en: "Like the angels" }
+    answer: 0
+    explain: { zh: "以色列的长老对撒母耳说：“现在求你为我们立一个王治理我们，像列国一样”（撒上 8:5）。神对撒母耳说，他们厌弃的是神作他们的王（撒上 8:7）。", en: "Israel's elders told Samuel to appoint a king to judge them like all the nations (1 Samuel 8:5). God told Samuel that they had rejected God from being king over them (1 Samuel 8:7)." }
 ---
 
 ## 哈拿的祷告 | Hannah's prayer

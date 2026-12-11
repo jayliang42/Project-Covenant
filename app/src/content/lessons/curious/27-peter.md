@@ -45,6 +45,13 @@ check:
       - { zh: "各传统都一致认为它确立了罗马主教的权柄", en: "All traditions see it as establishing the bishop of Rome's authority" }
     answer: 0
     explain: { zh: "大英百科说，今天多数学者认为“磐石”指彼得本人；早期也有人理解为基督或彼得的信心。是否由此推出历代罗马主教的权柄，各传统看法不同。", en: "Britannica says most scholars today take the “rock” to mean Peter himself; some earlier interpreters took it as Christ or Peter's faith. Whether it implies authority for later bishops of Rome is where the traditions differ." }
+  - q: { zh: "彼得第一次见识耶稣的能力时，俯伏在耶稣面前说什么？", en: "When Peter first saw Jesus' power, what did he say as he fell at his feet?" }
+    options:
+      - { zh: "主啊，离开我，我是个罪人", en: "Go away from me, Lord; I am a sinner" }
+      - { zh: "请你作我们以色列的王", en: "Be our king over Israel" }
+      - { zh: "请你明天再帮我们打鱼", en: "Help us fish again tomorrow" }
+    answer: 0
+    explain: { zh: "这一课说，彼得第一次见识耶稣的能力时，俯伏在耶稣面前说：“主啊，离开我，我是个罪人！”（路 5:8）耶稣却叫他跟从自己，说要叫他“得人”。", en: "The lesson says that when Peter first saw Jesus' power, he fell at his feet and said, Go away from me, Lord, for I am a sinful man (Luke 5:8). Jesus instead called him to follow and said he would catch people." }
 sources:
   - label: { zh: "优西比乌《教会史》第 3 卷（New Advent）", en: "Eusebius, Church History, Book 3 (New Advent)" }
     url: "https://www.newadvent.org/fathers/250103.htm"

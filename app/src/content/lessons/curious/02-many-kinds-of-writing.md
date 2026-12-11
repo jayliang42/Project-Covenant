@@ -42,6 +42,13 @@ check:
       - { zh: "句尾押韵，每行字数相同", en: "Rhyme at line ends, with equal line lengths" }
     answer: 1
     explain: { zh: "希伯来诗歌靠意思上的呼应（平行句法），不靠句尾押韵，所以译成中文或英文后仍然看得出来。", en: "Hebrew poetry pairs meanings (parallelism) and does not depend on rhyming line endings, so the pattern still shows in Chinese and English translation." }
+  - q: { zh: "这一课说，圣经叙事里记下某人做了某事，代表什么？", en: "According to this lesson, what does it mean when a biblical narrative records that someone did something?" }
+    options:
+      - { zh: "只是记录，不代表赞成", en: "It is a record, not an endorsement" }
+      - { zh: "就是要我们也照着去做", en: "We are meant to do the same" }
+      - { zh: "说明那件事一定是对的", en: "It shows the act was right" }
+    answer: 0
+    explain: { zh: "这一课说，读历史叙事要留意：圣经记下某人做了某事，只是记录，不代表赞成我们照着做。", en: "The lesson says that when reading narrative, note that when the Bible records what someone did, it is a record, and it does not mean the Bible approves of it for us to copy." }
 further:
   - label: { zh: "读经工具箱：文体与方法", en: "Bible Reading Toolkit: Genres & Method" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md

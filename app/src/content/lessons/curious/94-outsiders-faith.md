@@ -40,6 +40,13 @@ check:
       - { zh: "我愿意先作你的门徒，然后再求", en: "I will become your disciple first, then ask" }
     answer: 0
     explain: { zh: "耶稣说不好拿儿女的饼丢给狗吃，妇人说：“主啊，不错；但是狗也吃牠主人桌子上掉下来的碎渣儿。”（太 15:27）。耶稣称赞她的信心大，她的女儿就好了（15:28）。", en: "Jesus said it was not right to throw the children's bread to the dogs; she replied, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table” (Matthew 15:27). Jesus praised her great faith and her daughter was healed (15:28)." }
+  - q: { zh: "这一课说，百夫长和迦南妇人有什么共同点？", en: "According to this lesson, what did the centurion and the Canaanite woman have in common?" }
+    options:
+      - { zh: "都谦卑，也信耶稣能帮助", en: "Both were humble and trusted Jesus could help" }
+      - { zh: "都是罗马军队的军官", en: "Both were Roman army officers" }
+      - { zh: "都是犹太会堂的领袖", en: "Both were synagogue leaders" }
+    answer: 0
+    explain: { zh: "这一课说，这两个人都谦卑：一个说“我不敢当”，一个说“狗也吃碎渣儿”。他们也都相信耶稣能够，也愿意帮助。", en: "The lesson says both were humble: one said he was not worthy to have Jesus under his roof, the other that even dogs eat the crumbs. Both also believed Jesus was able and willing to help." }
 ---
 
 ## 罗马百夫长 | A Roman centurion

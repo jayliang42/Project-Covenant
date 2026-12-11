@@ -40,6 +40,13 @@ check:
       - { zh: "在雅各到伯特利筑坛以前", en: "Before Jacob built the altar at Bethel" }
     answer: 0
     explain: { zh: "从伯特利起行，离以法他还有一段路程，拉结临产甚是艰难，生下便雅悯就死了，葬在以法他的路旁，以法他就是伯利恒（创 35:16-19）。", en: "Traveling from Bethel, still some distance from Ephrath, Rachel had hard labor, bore Benjamin and died, and was buried on the way to Ephrath, that is, Bethlehem (Genesis 35:16-19)." }
+  - q: { zh: "拉结对雅各说“你给我孩子”，雅各怎样回答？", en: "When Rachel told Jacob to give her children, how did he answer?" }
+    options:
+      - { zh: "我岂能代替神作主呢", en: "Am I in the place of God?" }
+      - { zh: "我明天就带你去看医生", en: "I will take you to a doctor tomorrow" }
+      - { zh: "这都是你姐姐的错", en: "It is all your sister's fault" }
+    answer: 0
+    explain: { zh: "拉结对雅各说：“你给我孩子，不然我就死了。”雅各生气地回答：“叫你不生育的是神，我岂能代替他作主呢？”（创 30:1-2）。这一课说，圣经照实记下这个家的嫉妒和伤痛。", en: "Rachel said to Jacob, Give me children, or I shall die. Jacob answered angrily that it was God who had kept her from having children; was he in the place of God? (Genesis 30:1-2). The lesson says the Bible records this family's jealousy and pain as it was." }
 ---
 
 ## 姐姐和妹妹 | The elder and the younger

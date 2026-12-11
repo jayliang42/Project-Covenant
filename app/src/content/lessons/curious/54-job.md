@@ -40,6 +40,13 @@ check:
       - { zh: "称赞约伯的朋友说得对", en: "Said Job's friends had spoken rightly" }
     answer: 0
     explain: { zh: "神从旋风中问约伯：“我立大地根基的时候，你在哪里呢？”（伯 38:4），接着讲星辰、海洋和动物，却没有提到第一、二章天上的对话。最后神说约伯的朋友议论神“不如我的仆人约伯说的是”（伯 42:7）。", en: "From the whirlwind God asked Job, “Where were you when I laid the foundations of the earth?” (Job 38:4), and spoke of stars, sea and animals, without mentioning the heavenly scenes of chapters 1–2. In the end God said Job's friends had not spoken of him what is right, as Job had (Job 42:7)." }
+  - q: { zh: "神最后怎样评价约伯的朋友？", en: "In the end, what did God say about Job's friends?" }
+    options:
+      - { zh: "他们说的不如约伯说的是", en: "They had not spoken rightly as Job had" }
+      - { zh: "朋友们替神说的话全都对", en: "Everything they said for God was right" }
+      - { zh: "约伯向神发问全都错了", en: "Job was wrong to question God" }
+    answer: 0
+    explain: { zh: "神对约伯的朋友说：“你们议论我不如我的仆人约伯说的是”（伯 42:7）。这一课说，那个向神大声发问的约伯，比那些替神讲道理的朋友说得更对。", en: "God told Job's friends that they had not spoken of him what was right, as his servant Job had (Job 42:7). The lesson says Job, who cried out his questions to God, spoke more rightly than the friends who argued on God's behalf." }
 ---
 
 ## 一个完全正直的人 | A blameless and upright man

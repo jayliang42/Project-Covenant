@@ -40,6 +40,13 @@ check:
       - { zh: "伯利恒；马太用它说明耶稣生在伯利恒", en: "Bethlehem; Matthew uses it of Jesus' birthplace" }
     answer: 2
     explain: { zh: "弥迦书 5:2 说，伯利恒以法他虽然在犹大诸城中为小，将来却有一位掌权的从那里出来。马太福音 2:5-6 记载，希律问基督当生在哪里，祭司长和文士就引用这节，回答在伯利恒。", en: "Micah 5:2 says that though Bethlehem Ephrathah is small among Judah's clans, a ruler will come from it. In Matthew 2:5-6, when Herod asked where the Christ would be born, the chief priests and scribes quoted this verse: in Bethlehem." }
+  - q: { zh: "阿摩司责备以色列怎样对待穷人？", en: "How did Amos accuse Israel of treating the poor?" }
+    options:
+      - { zh: "为一双鞋卖了穷人", en: "Selling the needy for a pair of sandals" }
+      - { zh: "把粮食分给穷人", en: "Sharing grain with the poor" }
+      - { zh: "请穷人来参加节期", en: "Inviting the poor to the feasts" }
+    answer: 0
+    explain: { zh: "阿摩司责备以色列“为银子卖了义人，为一双鞋卖了穷人”（摩 2:6）。这一课说，那时节期和献祭照样进行。", en: "Amos accused Israel of selling the righteous for silver and the needy for a pair of sandals (Amos 2:6). The lesson notes that festivals and sacrifices went on as usual at the time." }
 ---
 
 ## 两个普通人 | Two ordinary men

@@ -45,6 +45,13 @@ check:
       - { zh: "门徒在世时就一定会看到", en: "The disciples would surely see it in their lifetime" }
     answer: 1
     explain: { zh: "耶稣说：“但那日子，那时辰，没有人知道……惟独父知道”（太 24:36）。所以基督徒对任何推算末日日期的说法都要谨慎。", en: "Jesus said, “No one knows of that day and hour ... but my Father only” (Matthew 24:36). That is why Christians should be wary of anyone who claims to calculate the date of the end." }
+  - q: { zh: "启示录 22 章说，生命树的叶子是做什么的？", en: "According to Revelation 22, what are the leaves of the tree of life for?" }
+    options:
+      - { zh: "为医治万民", en: "For healing the nations" }
+      - { zh: "为装饰圣城", en: "For decorating the city" }
+      - { zh: "为给天使吃", en: "For angels to eat" }
+    answer: 0
+    explain: { zh: "这一课说，城里有生命水的河，河两边有生命树，“树上的叶子乃为医治万民”（启 22:2）。在《创世记》里，人离开了有生命树的园子；在《启示录》里，生命树又出现了。", en: "The lesson says a river of the water of life runs through the city, with the tree of life on each side, and the leaves of the tree are for the healing of the nations (Revelation 22:2). In Genesis people left the garden with the tree of life; in Revelation the tree appears again." }
 further:
   - label: { zh: "天堂与基督徒盼望（双语讲道研读笔记）", en: "Heaven and Christian Hope (Bilingual Study)" }
     path: Bilingual_Notes/2025-11-23_Sunday_Heaven_and_Christian_Hope.md

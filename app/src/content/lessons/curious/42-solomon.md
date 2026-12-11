@@ -40,6 +40,13 @@ check:
       - { zh: "他被埃及法老打败", en: "He was defeated by Pharaoh of Egypt" }
     answer: 0
     explain: { zh: "所罗门有许多外邦妃嫔，“所罗门年老的时候，他的妃嫔诱惑他的心去随从别神”（王上 11:4）。神因此说国要从他儿子手中分裂出去（王上 11:11-13）。", en: "Solomon had many foreign wives, and “when Solomon was old, his wives turned away his heart after other gods” (1 Kings 11:4). So God said the kingdom would be torn from his son (1 Kings 11:11-13)." }
+  - q: { zh: "所罗门怎样分辨谁是孩子的亲生母亲？", en: "How did Solomon tell which woman was the child's real mother?" }
+    options:
+      - { zh: "看谁宁可放弃也不让孩子死", en: "He saw who would rather give him up than see him die" }
+      - { zh: "看谁先跑到王面前来告状", en: "He saw who came to the king first" }
+      - { zh: "看孩子长得比较像谁", en: "He saw whom the baby looked like" }
+    answer: 0
+    explain: { zh: "这一课说，所罗门叫人拿刀来，说要把孩子劈成两半。孩子的亲生母亲立刻求王把孩子给对方，不要杀他；另一个却说就劈了吧。所罗门就知道谁是孩子的母亲（王上 3:16-27）。", en: "The lesson says Solomon called for a sword and said to cut the child in two. The real mother at once begged the king to give the child to the other woman and not kill him; the other said to divide him. So Solomon knew who the mother was (1 Kings 3:16-27)." }
 ---
 
 ## 求智慧的王 | The king who asked for wisdom

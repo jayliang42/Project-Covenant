@@ -40,6 +40,13 @@ check:
       - { zh: "命令祭司把书抄写一份存档", en: "Ordered the priests to copy and file it" }
     answer: 1
     explain: { zh: "约西亚听见律法书上的话，就撕裂衣服（王下 22:11）。他派人去问女先知户勒大，神说因为他心里敬服、自卑哭泣，必蒙垂听（22:19）。随后他召集百姓，在耶和华面前立约遵行（23:2-3）。以赛亚在约西亚之前的时代就已经去世。", en: "On hearing the words of the law, Josiah tore his clothes (2 Kings 22:11). He sent to inquire of the prophetess Huldah, and God said that because his heart was tender and he humbled himself and wept, he was heard (22:19). Then he gathered the people to make a covenant before Yahweh (23:2-3). Isaiah had lived in an earlier generation." }
+  - q: { zh: "希西家为什么打碎摩西所造的铜蛇？", en: "Why did Hezekiah break the bronze serpent Moses had made?" }
+    options:
+      - { zh: "以色列人向铜蛇烧香", en: "Israel was burning incense to it" }
+      - { zh: "铜蛇已经生锈坏了", en: "It had rusted and broken" }
+      - { zh: "亚述人要来抢铜蛇", en: "The Assyrians wanted to seize it" }
+    answer: 0
+    explain: { zh: "希西家“打碎摩西所造的铜蛇，因为到那时以色列人仍向铜蛇烧香”（王下 18:4）。这一课说，那条铜蛇本来是神在旷野用来医治百姓的（民 21:8-9），后来却成了人拜的对象。", en: "Hezekiah broke the bronze serpent Moses had made, because the Israelites had been burning incense to it (2 Kings 18:4). The lesson says God had once used it to heal the people in the wilderness (Numbers 21:8-9), and later it became an object of worship." }
 sources:
   - label: { zh: "“希西家的失败：西拿基立年鉴”（Center for Online Judaic Studies）", en: "“Hezekiah's Defeat: The Annals of Sennacherib” (Center for Online Judaic Studies)" }
     url: "https://cojs.org/hezekiah-s_defeat-_the_annals_of_sennacherib_on_the_taylor-_jerusalem-_and_oriental_institute_prisms-_700_bce/"

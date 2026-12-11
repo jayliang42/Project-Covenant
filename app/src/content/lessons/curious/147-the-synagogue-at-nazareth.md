@@ -40,6 +40,13 @@ check:
       - { zh: "今天这经应验在你们耳中了", en: "Today this Scripture is fulfilled in your hearing" }
     answer: 2
     explain: { zh: "耶稣把书卷起来坐下，众人都定睛看他，他说：“今天这经应验在你们耳中了”（路 4:21）。他宣告以赛亚所说受膏者的工作，就从他开始。", en: "Jesus rolled up the scroll and sat down, with all eyes on him, and said, “Today, this Scripture has been fulfilled in your hearing” (Luke 4:21). He announced that the anointed one's work in Isaiah begins with him." }
+  - q: { zh: "耶稣提到撒勒法的寡妇和乃缦以后，会堂里的人怎样？", en: "After Jesus mentioned the widow of Zarephath and Naaman, how did the synagogue react?" }
+    options:
+      - { zh: "怒气满胸，要推他下山崖", en: "Filled with rage, they tried to throw him off a cliff" }
+      - { zh: "都悔改了，请他一直留下来", en: "They repented and asked him to stay" }
+      - { zh: "都称赞他讲得实在很好", en: "They praised how well he spoke" }
+    answer: 0
+    explain: { zh: "“会堂里的人听见这话，都怒气满胸”，他们把耶稣带到山崖，要把他推下去。“他却从他们中间直行，过去了。”（路 4:28-30）", en: "When they heard this, everyone in the synagogue was filled with rage. They led Jesus to the brow of the hill to throw him down, but he passed through their midst and went away (Luke 4:28-30)." }
 ---
 
 ## 回到长大的地方 | Back to the town where he grew up

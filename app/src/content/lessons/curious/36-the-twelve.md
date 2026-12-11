@@ -40,6 +40,13 @@ check:
       - { zh: "巴拿巴", en: "Barnabas" }
     answer: 0
     explain: { zh: "门徒提名两个人：叫巴撒巴的约瑟和马提亚，摇签摇出马提亚（徒 1:23-26）。巴拿巴后来和保罗一起传道，没有被选为十二使徒之一。", en: "The disciples proposed two men, Joseph called Barsabbas and Matthias, and the lot fell on Matthias (Acts 1:23-26). Barnabas later traveled with Paul and was not chosen as one of the Twelve." }
+  - q: { zh: "这一课说，十二使徒里哪两个人原本可能站在对立的两边？", en: "According to this lesson, which two of the Twelve may once have stood on opposite sides?" }
+    options:
+      - { zh: "收税的马太和奋锐党的西门", en: "Matthew the tax collector and Simon the Zealot" }
+      - { zh: "彼得和他的兄弟安得烈", en: "Peter and his brother Andrew" }
+      - { zh: "雅各和他的兄弟约翰", en: "James and his brother John" }
+    answer: 0
+    explain: { zh: "这一课说，“奋锐党”也可以理解为“热心的人”。如果西门来自反对罗马统治的群体，那么他和替统治者收过税的马太，竟然成了同伴。", en: "The lesson says Zealot can also mean zealous one. If Simon came from a group opposed to Roman rule, then he and Matthew, who had collected taxes for the rulers, became companions." }
 sources:
   - label: { zh: "IVP 新约注释：马太福音 10:2–4“最早的宣教士”（Bible Gateway）", en: "IVP New Testament Commentary, Matthew 10:2–4, “The First Missionaries” (Bible Gateway)" }
     url: "https://www.biblegateway.com/resources/ivp-nt/First-Missionaries"

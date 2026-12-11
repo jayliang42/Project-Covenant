@@ -40,6 +40,13 @@ check:
       - { zh: "众人都得了救，上了岸", en: "Everyone reached land safely" }
     answer: 2
     explain: { zh: "兵丁本想杀囚犯，免得他们逃走，百夫长要救保罗，拦阻了他们；会游水的跳下水，其余的用板子或船上的碎木，“这样，众人都得了救，上了岸”（徒 27:42-44），正像保罗先前转达的神的应许（徒 27:22-24）。", en: "The soldiers planned to kill the prisoners lest they escape, but the centurion, wanting to save Paul, stopped them; swimmers jumped in and the rest used planks, “so they all escaped safely to the land” (Acts 27:42-44), as Paul had relayed God's promise (Acts 27:22-24)." }
+  - q: { zh: "使徒行传以什么画面结束？", en: "With what scene does the book of Acts end?" }
+    options:
+      - { zh: "保罗放胆传道，没有人禁止", en: "Paul preaching boldly, unhindered" }
+      - { zh: "保罗被处死，教会解散", en: "Paul executed and the church scattered" }
+      - { zh: "保罗被释放，回到大数", en: "Paul released and back in Tarsus" }
+    answer: 0
+    explain: { zh: "使徒行传这样结束：“保罗在自己所租的房子里住了足足两年。凡来见他的人，他全都接待，放胆传讲神国的道，将主耶稣基督的事教导人，并没有人禁止”（徒 28:30-31）。这一课说，书的最后一个画面，是福音继续被传开。", en: "Acts ends with Paul living two whole years in his own rented house, welcoming all who came, proclaiming the kingdom of God and teaching about the Lord Jesus Christ with all boldness and without hindrance (Acts 28:30-31). The lesson says the book's last picture is the gospel still going out." }
 ---
 
 ## 想去罗马 | Wanting to go to Rome

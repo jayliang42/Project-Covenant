@@ -40,6 +40,13 @@ check:
       - { zh: "他们认为不该在安息日治病", en: "They thought healing on the Sabbath was wrong" }
     answer: 1
     explain: { zh: "耶稣说“你的罪赦了”，文士心里议论：“这个人为什么这样说呢？他说僭妄的话了。除了神以外，谁能赦罪呢？”（可 2:6-7）。耶稣就叫瘫子起来行走，证明人子在地上有赦罪的权柄。这件事并不是在安息日。", en: "When Jesus said, “your sins are forgiven,” the scribes reasoned, “Why does this man speak blasphemies like that? Who can forgive sins but God alone?” (Mark 2:6-7). Jesus then healed the man to show the Son of Man has authority on earth to forgive sins. This was not on a Sabbath." }
+  - q: { zh: "耶稣看见了谁的信心？", en: "Whose faith did Jesus see?" }
+    options:
+      - { zh: "瘫子和抬他来的朋友", en: "The paralyzed man and the friends who carried him" }
+      - { zh: "只有瘫子自己一个人", en: "Only the paralyzed man" }
+      - { zh: "这座房子的主人和家人", en: "The owner of the house and his family" }
+    answer: 0
+    explain: { zh: "“耶稣见他们的信心，就对瘫子说”：“小子，你的罪赦了。”（可 2:5）。这一课说，耶稣看见的是“他们的”信心，包括那几个抬他来的朋友。", en: "When Jesus saw their faith, he said to the paralyzed man, Son, your sins are forgiven (Mark 2:5). The lesson says Jesus saw their faith, including the friends who carried him." }
 ---
 
 ## 挤满人的房子 | A crowded house

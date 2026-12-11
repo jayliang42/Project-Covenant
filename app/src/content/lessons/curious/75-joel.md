@@ -40,6 +40,13 @@ check:
       - { zh: "遥远隐藏，不容易寻见", en: "Distant and hidden, hard to find" }
     answer: 0
     explain: { zh: "约珥呼召百姓“撕裂心肠，不撕裂衣服，归向耶和华”，因为他“有恩典，有怜悯，不轻易发怒，有丰盛的慈爱”（珥 2:13）。这几乎是出埃及记 34:6 神向摩西宣告自己名字时的原话。", en: "Joel called the people to tear their hearts and not their garments and return to Yahweh, for he is “gracious and merciful, slow to anger, and abundant in loving kindness” (Joel 2:13), almost the same words God used in proclaiming his name to Moses in Exodus 34:6." }
+  - q: { zh: "神借约珥说，百姓要撕裂什么，不撕裂什么？", en: "Through Joel, what did God tell the people to tear, and what not?" }
+    options:
+      - { zh: "撕裂心肠，不撕裂衣服", en: "Tear your hearts, not your garments" }
+      - { zh: "撕裂衣服，不撕裂心肠", en: "Tear your garments, not your hearts" }
+      - { zh: "撕裂书卷，不撕裂帐幕", en: "Tear scrolls, not tents" }
+    answer: 0
+    explain: { zh: "神说：“你们要撕裂心肠，不撕裂衣服。归向耶和华你们的神；因为他有恩典，有怜悯，不轻易发怒，有丰盛的慈爱”（珥 2:12-13）。这一课说，撕裂衣服是古人表示悲伤的动作，神要的是心里的回转。", en: "God said to tear their hearts and not their garments, and return to the LORD their God, for he is gracious and merciful, slow to anger and abounding in steadfast love (Joel 2:12-13). The lesson says tearing clothes was an ancient sign of grief; God wanted the heart to turn." }
 ---
 
 ## 一场蝗灾 | A locust plague

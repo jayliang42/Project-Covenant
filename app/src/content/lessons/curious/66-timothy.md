@@ -40,6 +40,13 @@ check:
       - { zh: "言语、行为、爱心、信心、清洁", en: "Speech, conduct, love, faith and purity" }
     answer: 2
     explain: { zh: "保罗说：“不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样”（提前 4:12）。年轻人可以用生活赢得别人的尊重。", en: "Paul wrote, “Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity” (1 Timothy 4:12). A young person can earn respect through how they live." }
+  - q: { zh: "保罗怎样称赞提摩太待他？", en: "How did Paul praise the way Timothy served with him?" }
+    options:
+      - { zh: "像儿子待父亲一样", en: "As a son with a father" }
+      - { zh: "像仆人待主人一样", en: "As a servant with a master" }
+      - { zh: "像学生待老师一样", en: "As a student with a teacher" }
+    answer: 0
+    explain: { zh: "保罗这样称赞他：“我没有别人与我同心，实在挂念你们的事……他兴旺福音，与我同劳，待我像儿子待父亲一样”（腓 2:20-22）。", en: "Paul praised him: he had no one else like-minded who cared for them as Timothy did; Timothy had served with him in the gospel as a son with a father (Philippians 2:20-22)." }
 ---
 
 ## 外祖母和母亲的信心 | The faith of a grandmother and mother

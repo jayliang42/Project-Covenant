@@ -40,6 +40,13 @@ check:
       - { zh: "要等他每天浇水施肥才发芽", en: "It sprouted only after he watered and fed it daily" }
     answer: 0
     explain: { zh: "这个比喻只记在马可福音：人把种撒在地上，黑夜睡觉，白日起来，种子就发芽渐长，“那人却不晓得如何这样”（可 4:26-29）。神国的生长靠神的能力，人看不见过程。", en: "This parable appears only in Mark: a man scatters seed, sleeps and rises night and day, and the seed sprouts and grows, though he does not know how (Mark 4:26-29). The Kingdom grows by God's power, in ways people cannot see." }
+  - q: { zh: "藏宝的人和寻珠的商人遇见宝贝以后怎样做？", en: "In the parables of the hidden treasure and the pearl, what did the finders do?" }
+    options:
+      - { zh: "变卖一切所有的去买", en: "Sold all they had to buy it" }
+      - { zh: "告诉全城的人来看", en: "Told the whole town to come and see" }
+      - { zh: "小心地把它留在原处", en: "Carefully left it where it was" }
+    answer: 0
+    explain: { zh: "“天国好像宝贝藏在地里，人遇见了就把它藏起来，欢欢喜喜地去变卖一切所有的，买这块地。”寻找好珠子的买卖人遇见一颗重价的珠子，也去变卖他一切所有的，买了这颗珠子（太 13:44-46）。", en: "The kingdom of heaven is like treasure hidden in a field, which a man found and hid; then in his joy he sold all he had and bought that field. A merchant looking for fine pearls found one of great value, sold all he had and bought it (Matthew 13:44-46)." }
 ---
 
 ## 神的国近了 | God's kingdom is at hand

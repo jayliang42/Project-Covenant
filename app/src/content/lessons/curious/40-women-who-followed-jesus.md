@@ -40,6 +40,13 @@ check:
       - { zh: "她是伯大尼马大和拉撒路的妹妹", en: "She was the sister of Martha and Lazarus of Bethany" }
     answer: 0
     explain: { zh: "见路加福音 8:2-3。说她是妓女，或者把她和其他几位女子当成同一个人，是 591 年以后在西方流传的说法，圣经并没有这样说。", en: "See Luke 8:2-3. The idea that she was a prostitute, or the same person as other women in the Gospels, spread in the West after 591; the Bible does not say this." }
+  - q: { zh: "这一课说，跟随耶稣的这些妇女怎样帮助耶稣和门徒？", en: "According to this lesson, how did the women who followed Jesus help him and the disciples?" }
+    options:
+      - { zh: "出钱供给他们的需要", en: "They supported them with their own money" }
+      - { zh: "替他们打仗保护他们", en: "They fought to protect them" }
+      - { zh: "替他们写下所有的话", en: "They wrote down everything they said" }
+    answer: 0
+    explain: { zh: "这一课说，这些妇女有的被耶稣医治过，有的来自有地位的家庭，比如希律王管家的妻子约亚拿。她们跟着耶稣走路，也出钱供给他和门徒的需要（路 8:1-3）。", en: "The lesson says some of these women had been healed by Jesus, and some came from families of standing, such as Joanna, the wife of Herod's steward. They traveled with Jesus and supported him and the disciples out of their own means (Luke 8:1-3)." }
 sources:
   - label: { zh: "格列高利一世《福音书讲道》第 33 篇（英译，Roger Pearse 网志）", en: "Gregory the Great, Homily 33 on the Gospels (English translation, Roger Pearse's weblog)" }
     url: "https://www.roger-pearse.com/weblog/2020/10/12/a-homily-of-gregory-the-great-and-mary-magdalene/"

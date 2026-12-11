@@ -40,6 +40,13 @@ check:
       - { zh: "当信主耶稣，你和你一家都必得救", en: "Believe in the Lord Jesus, and you will be saved, you and your household" }
     answer: 2
     explain: { zh: "地震以后监门都开了，禁卒以为囚犯逃走，要自杀。保罗喊住他。禁卒问怎样得救，他们说：“当信主耶稣，你和你一家都必得救”（徒 16:31），当夜他和全家都受了洗。", en: "After the earthquake opened the prison doors, the jailer, thinking the prisoners had fled, was about to kill himself when Paul stopped him. Asked how to be saved, they said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household” (Acts 16:31), and that night he and his household were baptized." }
+  - q: { zh: "这一课说，腓立比的这三个人有什么共同点？", en: "According to this lesson, what did the three people in Philippi have in common?" }
+    options:
+      - { zh: "背景不同，福音都临到他们", en: "Different backgrounds, and the gospel reached each of them" }
+      - { zh: "他们都是城里的犹太人领袖", en: "They were all Jewish leaders in the city" }
+      - { zh: "他们原来都是很有钱的人", en: "They had all been wealthy" }
+    answer: 0
+    explain: { zh: "这一课说，一个做生意的妇人，一个被奴役的女孩，一个看守监狱的禁卒，背景完全不同，福音都临到了他们。", en: "The lesson says a businesswoman, an enslaved girl and a jailer had completely different backgrounds, and the gospel reached each of them." }
 ---
 
 ## “请你过到马其顿来” | “Come over into Macedonia”

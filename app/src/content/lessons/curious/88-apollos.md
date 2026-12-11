@@ -40,6 +40,13 @@ check:
       - { zh: "神", en: "God" }
     answer: 2
     explain: { zh: "哥林多人分党说“我是属保罗的”“我是属亚波罗的”。保罗说：“我栽种了，亚波罗浇灌了，惟有神叫他生长”（林前 3:6），所以栽种的、浇灌的都算不得什么。", en: "The Corinthians divided into factions, “I follow Paul,” “I follow Apollos.” Paul said, “I planted. Apollos watered. But God gave the increase” (1 Corinthians 3:6), so neither planter nor waterer is anything." }
+  - q: { zh: "亚波罗到了亚该亚以后怎样？", en: "What did Apollos do after he went to Achaia?" }
+    options:
+      - { zh: "多帮助蒙恩信主的人", en: "Greatly helped those who had believed" }
+      - { zh: "在那里开设了一间学房", en: "Opened a school there" }
+      - { zh: "和保罗争夺带领的位置", en: "Competed with Paul for leadership" }
+    answer: 0
+    explain: { zh: "这一课说，亚波罗到了亚该亚，多帮助那蒙恩信主的人，又引圣经证明耶稣是基督（徒 18:27-28）。他有口才，也肯受教。", en: "The lesson says that when Apollos reached Achaia, he greatly helped those who through grace had believed, showing from the Scriptures that Jesus was the Christ (Acts 18:27-28). He was eloquent and also teachable." }
 ---
 
 ## 有学问的亚历山大人 | A learned man from Alexandria

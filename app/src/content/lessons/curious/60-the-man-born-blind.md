@@ -40,6 +40,13 @@ check:
       - { zh: "称耶稣为先知，但不肯相信", en: "He called Jesus a prophet but would not believe" }
     answer: 1
     explain: { zh: "这人先称耶稣为“那个人”（约 9:11），又说“他是个先知”（9:17），被赶出会堂以后，耶稣找到他，他说：“主啊，我信！”就拜耶稣（9:38）。他的眼睛和他的信心都一步步被打开。", en: "The man first called Jesus “a man called Jesus” (John 9:11), then “He is a prophet” (9:17); after he was thrown out, Jesus found him, and he said, “Lord, I believe!” and worshiped him (9:38). His sight and his faith opened step by step." }
+  - q: { zh: "这一课说，这个生来瞎眼的人对耶稣的认识是怎样的？", en: "According to this lesson, how did the man born blind come to know Jesus?" }
+    options:
+      - { zh: "一步一步加深", en: "Step by step, more and more" }
+      - { zh: "一开始就完全明白", en: "Fully from the start" }
+      - { zh: "越来越模糊不清", en: "Less and less clearly" }
+    answer: 0
+    explain: { zh: "这一课说，他是一步一步认识耶稣的：先说“有一个人，名叫耶稣”，又说“是个先知”；被赶出去以后，耶稣找到他，他就说“主啊，我信”，并且拜耶稣。", en: "The lesson says he came to know Jesus step by step: first he spoke of a man called Jesus, then called him a prophet, and after he was thrown out, Jesus found him, and he said, Lord, I believe, and worshiped him." }
 ---
 
 ## 是谁犯了罪？ | Who sinned?

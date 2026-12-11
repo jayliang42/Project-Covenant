@@ -40,6 +40,13 @@ check:
       - { zh: "先去给祭司察看，献上礼物", en: "First show himself to the priest and offer a gift" }
     answer: 0
     explain: { zh: "见马可福音 5:19。他就在低加坡里传扬耶稣为他做的事。", en: "See Mark 5:19. He went and proclaimed in the Decapolis what Jesus had done for him." }
+  - q: { zh: "众人看见那人好了，反而怎样？", en: "When the people saw the man restored, how did they react?" }
+    options:
+      - { zh: "害怕，央求耶稣离开", en: "They were afraid and begged Jesus to leave" }
+      - { zh: "大大欢喜，请耶稣住下", en: "They rejoiced and asked Jesus to stay" }
+      - { zh: "都跟着耶稣上了船", en: "They all followed Jesus into the boat" }
+    answer: 0
+    explain: { zh: "众人来看，看见那人“坐着，穿上衣服，心里明白过来，他们就害怕”（可 5:15）。这一课说，他们怕的是能做这事的耶稣，于是央求耶稣离开。", en: "The people came and saw the man sitting there, clothed and in his right mind, and they were afraid (Mark 5:15). The lesson says what they feared was Jesus, who could do this, so they begged him to leave." }
 ---
 
 ## 坟茔里的人 | The man among the tombs

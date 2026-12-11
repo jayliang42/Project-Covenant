@@ -40,6 +40,13 @@ check:
       - { zh: "献祭", en: "Sacrifice" }
     answer: 0
     explain: { zh: "希伯来书 11:5-6 讲到以诺被接去以前已经得了神喜悦他的明证，接着说：“人非有信，就不能得神的喜悦”，因为到神面前来的人必须信有神，且信他赏赐那寻求他的人。", en: "Hebrews 11:5-6 says Enoch was commended as pleasing God, then: “Without faith it is impossible to be well pleasing to him,” for whoever comes to God must believe that he exists and rewards those who seek him." }
+  - q: { zh: "这一课引用先知阿摩司的哪个问题来说明“同行”？", en: "Which question from the prophet Amos does this lesson use to explain walking together?" }
+    options:
+      - { zh: "二人若不同心，岂能同行", en: "Can two walk together unless agreed?" }
+      - { zh: "谁能一天走完全程呢", en: "Who can walk the whole way in a day?" }
+      - { zh: "为什么一定要一起走路", en: "Why must people walk together?" }
+    answer: 0
+    explain: { zh: "这一课说，“与神同行”好像两个人一起走路，一路说话。先知阿摩司问：“二人若不同心，岂能同行呢？”（摩 3:3）", en: "The lesson says walking with God is like two people walking and talking along the way. The prophet Amos asks whether two can walk together unless they are agreed (Amos 3:3)." }
 ---
 
 ## 一长串“就死了” | A long list of “then he died”

@@ -40,6 +40,13 @@ check:
       - { zh: "城里的官长不肯收他做的银器", en: "City officials refused his silver goods" }
     answer: 0
     explain: { zh: "底米丢制造亚底米神的银龛，他对同行说，保罗劝人说“人手所做的不是神”，他们的生意有危险，大女神亚底米的庙也要被人轻忽（徒 19:24-27）。福音改变了人的信仰，也影响了偶像经济。", en: "Demetrius made silver shrines of Artemis and told fellow craftsmen that Paul was persuading people that gods made with hands are no gods, so their trade was endangered and the great goddess' temple would be despised (Acts 19:24-27). The gospel changed belief and also affected the idol trade." }
+  - q: { zh: "有人想冒用耶稣的名赶鬼，恶鬼怎样回答？", en: "When some tried to cast out a demon in Jesus' name, what did the evil spirit answer?" }
+    options:
+      - { zh: "耶稣我认识，你们却是谁", en: "Jesus I know, but who are you?" }
+      - { zh: "我们立刻就离开这里", en: "We will leave at once" }
+      - { zh: "你们比保罗更有能力", en: "You have more power than Paul" }
+    answer: 0
+    explain: { zh: "有几个人想冒用耶稣的名赶鬼，恶鬼却说：“耶稣我认识，保罗我也知道。你们却是谁呢？”（徒 19:15）。这一课说，后来许多行邪术的人把书拿来，在众人面前焚烧。", en: "Some people tried to use Jesus' name to drive out evil spirits, but the spirit said, Jesus I know, and Paul I recognize, but who are you? (Acts 19:15). The lesson says many who had practiced magic later brought their books and burned them publicly." }
 sources:
   - label: { zh: "老普林尼《自然史》卷 36 第 21 章（英译）", en: "Pliny the Elder, Natural History 36.21 (English translation)" }
     url: "https://peterburk.github.io/pliny/ChaptersHtml/36.%20Book%20XXXVI.%20The%20Natural%20History%20Of%20Stones./21.%20Chap.%2021.%20(14.)-The%20Temple%20Of%20Diana%20At%20Ephesus..html"

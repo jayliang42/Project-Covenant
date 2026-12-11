@@ -42,6 +42,13 @@ check:
       - { zh: "让他先作雇工，再看他的表现", en: "Made him a hired servant first, to test him" }
     answer: 1
     explain: { zh: "比喻里的父亲不顾体面跑去迎接儿子，描绘神主动向罪人施恩。", en: "The father who runs to meet his son pictures God taking the first step in grace toward sinners." }
+  - q: { zh: "耶稣出来传道，中心信息是什么？", en: "What was the central message of Jesus' preaching?" }
+    options:
+      - { zh: "神的国近了，当悔改信福音", en: "God's kingdom is near; repent and believe" }
+      - { zh: "要多守规矩，多做好事", en: "Keep more rules and do more good" }
+      - { zh: "要赶走罗马人，复兴国家", en: "Drive out Rome and restore the nation" }
+    answer: 0
+    explain: { zh: "耶稣出来传道，中心信息是一句话：“日期满了，神的国近了。你们当悔改，信福音！”（可 1:15）", en: "The center of Jesus' preaching was one sentence: the time is fulfilled, and the kingdom of God is at hand; repent and believe the good news (Mark 1:15)." }
 further:
   - label: { zh: "登山宝训双语导读", en: "Sermon on the Mount (Bilingual Guide)" }
     path: Bible_Timeline/Sermon_on_the_Mount_Bilingual.md

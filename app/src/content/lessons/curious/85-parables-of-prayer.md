@@ -40,6 +40,13 @@ check:
       - { zh: "税吏", en: "The tax collector" }
     answer: 2
     explain: { zh: "法利赛人列举自己的善行，税吏却远远站着捶胸说：“神啊，开恩可怜我这个罪人！”耶稣说：“这人回家去比那人倒算为义了”（路 18:13-14）。自高的必降为卑，自卑的必升为高。", en: "The Pharisee listed his good deeds, while the tax collector stood far off, beat his chest and said, “God, be merciful to me, a sinner!” Jesus said this man went home justified rather than the other (Luke 18:13-14). Everyone who exalts himself will be humbled." }
+  - q: { zh: "耶稣讲完半夜借饼的比喻，接着说什么？", en: "After the parable of the friend at midnight, what did Jesus say?" }
+    options:
+      - { zh: "祈求，就给你们", en: "Ask, and it will be given to you" }
+      - { zh: "不要在半夜打扰别人", en: "Don't bother people at midnight" }
+      - { zh: "朋友之间不要借东西", en: "Friends shouldn't borrow from each other" }
+    answer: 0
+    explain: { zh: "耶稣接着说：“你们祈求，就给你们；寻找，就寻见；叩门，就给你们开门”（路 11:9）。这一课说，前两个比喻教人恒切地祷告，不要灰心。", en: "Jesus went on to say, Ask, and it will be given to you; seek, and you will find; knock, and it will be opened to you (Luke 11:9). The lesson says the first two parables teach persistent prayer without losing heart." }
 ---
 
 ## 半夜借饼的朋友 | The friend at midnight

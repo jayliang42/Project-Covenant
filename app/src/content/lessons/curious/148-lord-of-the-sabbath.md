@@ -40,6 +40,13 @@ check:
       - { zh: "会堂里可不可以讨论律法", en: "Whether the law could be debated in synagogue" }
     answer: 0
     explain: { zh: "会堂里有一个枯干一只手的人，众人窥探耶稣会不会在安息日医治他。耶稣问：“在安息日行善行恶，救命害命，哪样是可以的呢？”他们都不作声（可 3:4）。", en: "A man with a withered hand was in the synagogue, and people watched whether Jesus would heal on the Sabbath. He asked, “Is it lawful on the Sabbath day to do good, or to do harm? To save a life, or to kill?” They were silent (Mark 3:4)." }
+  - q: { zh: "这一课说，耶稣在安息日的事上反对的是什么？", en: "According to this lesson, what did Jesus oppose about the Sabbath?" }
+    options:
+      - { zh: "把安息日变成拦阻人的重担", en: "Turning it into a burden that blocks help" }
+      - { zh: "人在安息日停下工作休息", en: "People resting from work on the Sabbath" }
+      - { zh: "人在安息日去会堂敬拜神", en: "People worshiping in the synagogue on the Sabbath" }
+    answer: 0
+    explain: { zh: "这一课说，耶稣没有废掉安息日，他常常在安息日进会堂（路 4:16）。他反对的是把安息日变成重担、拦阻人得帮助的做法。", en: "The lesson says Jesus did not abolish the Sabbath; he regularly went to the synagogue on the Sabbath (Luke 4:16). What he opposed was turning the Sabbath into a burden that kept people from being helped." }
 ---
 
 ## 安息日原来的意思 | What the Sabbath was for

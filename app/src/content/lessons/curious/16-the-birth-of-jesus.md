@@ -45,6 +45,13 @@ check:
       - { zh: "因为这是约瑟父亲和祖父的名字", en: "Because it was the name of Joseph's father and grandfather" }
     answer: 1
     explain: { zh: "“耶稣”是希伯来名字“约书亚”的希腊文写法，意思是“耶和华拯救”。经文见马太福音 1:21。", en: "“Jesus” is the Greek form of the Hebrew name “Joshua,” which means “Yahweh saves.” See Matthew 1:21." }
+  - q: { zh: "圣经说来拜耶稣的博士有几个？", en: "How many wise men does the Bible say came to worship Jesus?" }
+    options:
+      - { zh: "没有说是几个", en: "It does not say" }
+      - { zh: "正好三个", en: "Exactly three" }
+      - { zh: "一共十二个", en: "Twelve" }
+    answer: 0
+    explain: { zh: "这一课说，圣经只说“有几个博士”，没有说是三个，也没有说他们是王。“三个”的说法来自他们献上的三样礼物：黄金、乳香、没药。", en: "The lesson says the Bible only speaks of wise men, without saying there were three or that they were kings. The idea of three comes from the three gifts they brought: gold, frankincense and myrrh." }
 further:
   - label: { zh: "圣经中的人物", en: "People of the Bible" }
     path: Bible_Timeline/Bible_People_Bilingual.md

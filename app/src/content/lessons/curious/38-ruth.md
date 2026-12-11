@@ -40,6 +40,13 @@ check:
       - { zh: "交给祭司，作为初熟的供物", en: "Give it to the priests as firstfruits" }
     answer: 1
     explain: { zh: "见申命记 24:19。路得就是这样在波阿斯的田里拾麦穗。", en: "See Deuteronomy 24:19. This is how Ruth came to glean in Boaz's field." }
+  - q: { zh: "城里的妇人对拿俄米说路得怎样？", en: "What did the women of the town tell Naomi about Ruth?" }
+    options:
+      - { zh: "比有七个儿子还好", en: "Better than seven sons" }
+      - { zh: "不如一个亲生的儿子", en: "Not as good as one son of her own" }
+      - { zh: "应该回摩押娘家去", en: "She should go back to Moab" }
+    answer: 0
+    explain: { zh: "城里的妇人对拿俄米说：“他必提起你的精神，奉养你的老，因为是爱慕你的那儿妇所生的。有这儿妇比有七个儿子还好！”（得 4:15）", en: "The women told Naomi the child would renew her life and care for her in old age, for he was born to her daughter-in-law who loved her, who was better to her than seven sons (Ruth 4:15)." }
 sources:
   - label: { zh: "“路得记”（《天主教百科全书》1912，New Advent）", en: "“Book of Ruth” (Catholic Encyclopedia, 1912, New Advent)" }
     url: "https://www.newadvent.org/cathen/13276a.htm"

@@ -40,6 +40,13 @@ check:
       - { zh: "为她祈求耶和华", en: "He prayed to Yahweh for her" }
     answer: 2
     explain: { zh: "“以撒因他妻子不生育，就为她祈求耶和华；耶和华应允他的祈求”（创 25:21）。以撒没有像父亲那样另找使女。利百加怀孕时，以撒已经六十岁，他们等了二十年（创 25:20, 26）。", en: "“Isaac entreated Yahweh for his wife, because she was barren. Yahweh was entreated by him” (Genesis 25:21). Unlike his father, Isaac did not take a servant woman. Isaac was sixty when the twins were born; they had waited twenty years (Genesis 25:20, 26)." }
+  - q: { zh: "家人问利百加“你和这人同去吗？”她怎样回答？", en: "When her family asked Rebekah, Will you go with this man? what did she say?" }
+    options:
+      - { zh: "我去", en: "I will go" }
+      - { zh: "我要再想想", en: "I need to think about it" }
+      - { zh: "我不去", en: "I will not go" }
+    answer: 0
+    explain: { zh: "家人问利百加：“你和这人同去吗？”她说：“我去”（创 24:58）。这一课说，以撒娶了她，并且爱她。", en: "Her family asked Rebekah, Will you go with this man? She said, I will go (Genesis 24:58). The lesson says Isaac married her and loved her." }
 ---
 
 ## 为以撒找妻子 | Finding a wife for Isaac

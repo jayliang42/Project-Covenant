@@ -40,6 +40,13 @@ check:
       - { zh: "撒马利亚人", en: "A Samaritan" }
     answer: 2
     explain: { zh: "十个人都得了洁净，只有一个回来大声归荣耀给神，俯伏在耶稣脚前感谢他，“这人是撒马利亚人”（路 17:15-16）。耶稣说：“除了这外族人，再没有别人回来归荣耀与神吗？”", en: "All ten were cleansed, but only one returned, glorifying God and falling at Jesus' feet in thanks, “and he was a Samaritan” (Luke 17:15-16). Jesus asked whether none but this foreigner returned to give glory to God." }
+  - q: { zh: "十个长大麻风的人为什么远远地站着？", en: "Why did the ten lepers stand far off?" }
+    options:
+      - { zh: "按律法，他们要独居营外", en: "The law required them to live apart" }
+      - { zh: "他们怕耶稣会责备他们", en: "They feared Jesus would scold them" }
+      - { zh: "他们走路走得太累了", en: "They were too tired to walk" }
+    answer: 0
+    explain: { zh: "这一课说，按摩西律法，长大麻风的人要独居营外，见人要喊“不洁净了”（利 13:45-46）。所以他们只能远远地站着，高声求耶稣可怜他们。", en: "The lesson says that under the law of Moses, people with leprosy had to live outside the camp and call out unclean when others came near (Leviticus 13:45-46). So they could only stand far off and call to Jesus for mercy." }
 ---
 
 ## 远远地站着 | Standing at a distance

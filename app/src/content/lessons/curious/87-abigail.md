@@ -40,6 +40,13 @@ check:
       - { zh: "她送来的食物救了他的军队", en: "Her food saved his starving army" }
     answer: 0
     explain: { zh: "大卫对亚比该说：“你和你的见识也当称赞；因为你今日拦阻我亲手报仇、流人的血”（撒上 25:32-33）。她带来的食物固然有用，大卫感谢的却是她使他免于犯罪。", en: "David said to Abigail, “blessed is your discretion, and blessed are you, who have kept me today from blood guiltiness, and from avenging myself with my own hand” (1 Samuel 25:33). Her food helped, but David thanked her above all for keeping him from sin." }
+  - q: { zh: "亚比该知道大卫要来报仇以后，怎样做？", en: "When Abigail learned David was coming for revenge, what did she do?" }
+    options:
+      - { zh: "带着食物亲自去迎接", en: "Took food and went to meet him herself" }
+      - { zh: "派仆人去向扫罗告发", en: "Sent a servant to inform Saul" }
+      - { zh: "躲起来等大卫离开", en: "Hid until David left" }
+    answer: 0
+    explain: { zh: "“亚比该急忙将二百饼，两皮袋酒，五只收拾好了的羊……都驮在驴上”（撒上 25:18），亲自去迎接大卫。这一课说，她请大卫不要让自己将来因为流无辜人的血而心里不安。", en: "Abigail quickly took two hundred loaves, two skins of wine and five sheep ready dressed, loaded them on donkeys (1 Samuel 25:18), and went to meet David herself. The lesson says she urged David not to burden his conscience by shedding innocent blood." }
 ---
 
 ## 拿八和亚比该 | Nabal and Abigail

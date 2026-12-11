@@ -40,6 +40,13 @@ check:
       - { zh: "从死里复活", en: "The resurrection of the dead" }
     answer: 2
     explain: { zh: "保罗讲到神借着他从死里复活的人审判天下，“众人听见从死里复活的话，就有讥诮他的”，也有人说要再听，有几个人信了（徒 17:31-34）。希腊哲学多半看轻身体，复活的观念让他们难以接受。", en: "Paul spoke of God judging the world by the man he raised from the dead; when they heard of the resurrection, some mocked, others wanted to hear more, and a few believed (Acts 17:31-34). Greek philosophy often disdained the body, so resurrection was hard for them to accept." }
+  - q: { zh: "保罗在雅典说，神离我们各人怎样？", en: "What did Paul say in Athens about how far God is from each of us?" }
+    options:
+      - { zh: "离我们各人不远", en: "Not far from each of us" }
+      - { zh: "远在天边，不管人间", en: "Far away and uninvolved" }
+      - { zh: "只住在雅典的庙里", en: "Living only in Athens' temples" }
+    answer: 0
+    explain: { zh: "保罗说，神从一本造出万族的人，“要叫他们寻求神，或者可以揣摩而得，其实他离我们各人不远”（徒 17:26-27）。", en: "Paul said God made every nation from one man so that they would seek him and perhaps reach out and find him, though he is not far from each of us (Acts 17:26-27)." }
 ---
 
 ## 满城都是偶像 | A city full of idols

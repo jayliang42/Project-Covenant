@@ -40,6 +40,13 @@ check:
       - { zh: "满山有火车火马围绕以利沙", en: "Horses and chariots of fire all around Elisha" }
     answer: 2
     explain: { zh: "见列王纪下 6:16-17。以利沙说：“与我们同在的比与他们同在的更多。”", en: "See 2 Kings 6:16-17. Elisha said, “Those who are with us are more than those who are with them.”" }
+  - q: { zh: "乃缦生气要走的时候，他的仆人怎样劝他？", en: "When Naaman was about to leave in anger, how did his servants persuade him?" }
+    options:
+      - { zh: "大事你都肯做，何况沐浴", en: "You would do a great thing; how much more wash and be clean?" }
+      - { zh: "我们还是回亚兰去吧", en: "Let's just go back to Aram" }
+      - { zh: "去找别处的先知试一试", en: "Try a prophet somewhere else" }
+    answer: 0
+    explain: { zh: "他的仆人劝他：“先知若吩咐你做一件大事，你岂不做吗？何况说你去沐浴而得洁净呢？”乃缦就去了，在约旦河里沐浴七回，他的肉复原了（王下 5:13-14）。", en: "His servants said that if the prophet had told him to do some great thing, he would have done it; how much more when he only said to wash and be clean. Naaman went and dipped seven times in the Jordan, and his flesh was restored (2 Kings 5:13-14)." }
 ---
 
 ## 加倍的灵 | A double portion

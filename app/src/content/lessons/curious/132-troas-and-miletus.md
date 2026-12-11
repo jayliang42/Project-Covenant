@@ -40,6 +40,13 @@ check:
       - { zh: "耶路撒冷的使徒", en: "The apostles in Jerusalem" }
     answer: 1
     explain: { zh: "保罗在米利都对以弗所的长老告别，说以后他们不能再见他的面，“如今我把你们交托神和他恩惠的道”（徒 20:32），又提醒他们要牧养神的教会，防备凶暴的豺狼。", en: "At Miletus Paul said farewell to the Ephesian elders, who would not see his face again: “Now... I entrust you to God, and to the word of his grace” (Acts 20:32), urging them to shepherd God's church and beware of savage wolves." }
+  - q: { zh: "保罗提醒以弗所的长老记念主耶稣的哪句话？", en: "Which saying of the Lord Jesus did Paul remind the Ephesian elders to remember?" }
+    options:
+      - { zh: "施比受更为有福", en: "It is more blessed to give than to receive" }
+      - { zh: "受比施更为有福", en: "It is more blessed to receive than to give" }
+      - { zh: "先顾好自己再说", en: "Look after yourself first" }
+    answer: 0
+    explain: { zh: "保罗说，他用自己的手做工，供给自己和同伴，也扶助软弱的人，又当记念主耶稣的话：“施比受更为有福”（徒 20:35）。这一课说，这句耶稣的话，四本福音书都没有记载，是保罗在这里引用的。", en: "Paul said he had worked with his own hands to supply his and his companions' needs and to help the weak, remembering the words of the Lord Jesus, It is more blessed to give than to receive (Acts 20:35). The lesson notes that none of the four Gospels records this saying; Paul quotes it here." }
 ---
 
 ## 特罗亚：讲到半夜 | Troas: talking until midnight

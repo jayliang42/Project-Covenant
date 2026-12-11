@@ -40,6 +40,13 @@ check:
       - { zh: "因拜偶像离弃神", en: "Abandoning God for idols" }
     answer: 1
     explain: { zh: "俄巴底亚说以东住在山穴高处，心里说“谁能将我拉下地去呢？”，他们是“因狂傲自欺”（俄 1:3-4）。以东以为险要的地势能保护自己，看着犹大遭难还幸灾乐祸。", en: "Obadiah says Edom, dwelling high in the rocks, said in its heart, “Who will bring me down to the ground?”; its proud heart had deceived it (Obadiah 1:3-4). Edom trusted its mountain strongholds and gloated over Judah's disaster." }
+  - q: { zh: "俄巴底亚书说，以东在兄弟遭难的时候做了什么？", en: "According to Obadiah, what did Edom do when its brother was in trouble?" }
+    options:
+      - { zh: "站在一旁，像与敌人同伙", en: "Stood aside like one of the enemy" }
+      - { zh: "出兵帮助兄弟抵挡敌人", en: "Sent troops to help its brother" }
+      - { zh: "派人送粮食去救济", en: "Sent food to relieve them" }
+    answer: 0
+    explain: { zh: "神借俄巴底亚说：“当外人掳掠雅各的财物……你竟站在一旁，像与他们同伙”（俄 1:10-11）。这一课说，先知列出以东的错：兄弟遭难的日子，不当瞪眼看着，也不当因此欢乐。", en: "Through Obadiah God said that when strangers carried off Jacob's wealth, Edom stood aloof like one of them (Obadiah 1:10-11). The lesson says the prophet lists Edom's wrongs: they should not have gloated over their brother's day of disaster or rejoiced at it." }
 ---
 
 ## 兄弟之国 | Brother nations

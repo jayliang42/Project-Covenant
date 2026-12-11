@@ -40,6 +40,13 @@ check:
       - { zh: "迦拿全城的人都来跟从他", en: "All of Cana came to follow him" }
     answer: 0
     explain: { zh: "约翰说，这是耶稣所行的头一件神迹，“显出他的荣耀来，他的门徒就信他了”（约 2:11）。管筵席的人只知道好酒留到后来，并不知道酒从哪里来（2:9-10）。", en: "John says this was the first of Jesus' signs, revealing his glory, and his disciples believed in him (John 2:11). The master of the feast only noticed the good wine was saved for last, not knowing where it came from (2:9-10)." }
+  - q: { zh: "管筵席的尝了水变的酒，对新郎说什么？", en: "After tasting the water made wine, what did the master of the feast say to the bridegroom?" }
+    options:
+      - { zh: "你倒把好酒留到如今", en: "You have kept the good wine until now" }
+      - { zh: "这酒的味道太淡了", en: "This wine is too weak" }
+      - { zh: "这酒是从哪里买来的", en: "Where did you buy this wine?" }
+    answer: 0
+    explain: { zh: "管筵席的尝了，不知道酒是从哪里来的，只有舀水的用人知道。他对新郎说：“人都是先摆上好酒，等客喝足了，才摆上次的，你倒把好酒留到如今！”（约 2:10）", en: "The master of the feast tasted it without knowing where it came from; only the servants who drew the water knew. He told the bridegroom that everyone serves the good wine first and the poorer wine after the guests have drunk freely, but he had kept the good wine until now (John 2:10)." }
 ---
 
 ## 酒用完了 | The wine ran out

@@ -42,6 +42,13 @@ check:
       - { zh: "拉比、老师", en: "Rabbi, teacher" }
     answer: 0
     explain: { zh: "“基督”和“弥赛亚”都是“受膏者”的意思，是一个头衔，不是姓氏。旧约里君王、祭司受膏，先知们应许一位要来的受膏君王。", en: "Both “Christ” and “Messiah” mean “the Anointed One”; it is a title, not a surname. In the Old Testament kings and priests were anointed, and the prophets promised a coming anointed king." }
+  - q: { zh: "耶稣在凯撒利亚·腓立比路上问门徒什么？", en: "What did Jesus ask his disciples on the road near Caesarea Philippi?" }
+    options:
+      - { zh: "你们说我是谁？", en: "Who do you say I am?" }
+      - { zh: "你们要跟我去哪里？", en: "Where will you go with me?" }
+      - { zh: "你们今天吃了什么？", en: "What did you eat today?" }
+    answer: 0
+    explain: { zh: "这一课说，耶稣留给每个读者的问题，还是他在凯撒利亚·腓立比路上问门徒的那一句：“你们说我是谁？”（可 8:29）", en: "The lesson says the question Jesus leaves every reader is the one he asked his disciples near Caesarea Philippi: Who do you say I am? (Mark 8:29)." }
 further:
   - label: { zh: "新约时间线双语导览", en: "New Testament Timeline (Bilingual)" }
     path: Bible_Timeline/New_Testament_Timeline_Bilingual.md

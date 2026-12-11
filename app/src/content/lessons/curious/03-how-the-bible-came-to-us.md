@@ -42,6 +42,13 @@ check:
       - { zh: "因为古代的原文抄本都已经遗失", en: "Because all the ancient manuscripts have been lost" }
     answer: 0
     explain: { zh: "基督教从一开始就把圣经译成各种语言，让各族的人用母语读经。", en: "From its earliest days Christianity has translated the Scriptures, so that people of every language can read them in their own tongue." }
+  - q: { zh: "这一课说，1947 年发现的死海古卷有什么意义？", en: "According to this lesson, why do the Dead Sea Scrolls found in 1947 matter?" }
+    options:
+      - { zh: "让抄本年代往前推了一千多年", en: "They pushed the manuscript record back over a thousand years" }
+      - { zh: "证明旧约是近代才写成的", en: "They proved the Old Testament is modern" }
+      - { zh: "找到了新约作者的亲笔原稿", en: "They were the New Testament authors' own originals" }
+    answer: 0
+    explain: { zh: "这一课说，1947 年在死海边的昆兰洞穴发现了死海古卷。它把现存希伯来圣经抄本的年代往前推了一千多年，学者因此可以直接比较相隔千年的抄本，看文本有多稳定、有哪些差异。", en: "The lesson says the Dead Sea Scrolls were found in 1947 in caves at Qumran by the Dead Sea. They pushed the date of surviving Hebrew Bible manuscripts back by more than a thousand years, so scholars can compare copies a thousand years apart and see how stable the text is and where it differs." }
 further:
   - label: { zh: "圣经是怎样传到我们手中的（双语导读）", en: "How the Bible Came to Us (Bilingual)" }
     path: Bible_Timeline/How_the_Bible_Came_to_Us_Bilingual.md

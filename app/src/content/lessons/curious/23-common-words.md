@@ -45,6 +45,13 @@ check:
       - { zh: "靠守律法和行善", en: "By keeping the law and doing good" }
     answer: 1
     explain: { zh: "保罗特别加了一句：“也不是出于行为，免得有人自夸。”", en: "Paul adds pointedly, “not of works, that no one would boast.”" }
+  - q: { zh: "这一课说，“悔改”和“后悔”有什么不同？", en: "According to this lesson, how does repentance differ from regret?" }
+    options:
+      - { zh: "转过身来，回到神那里", en: "Turning around and coming back to God" }
+      - { zh: "只是心里难过一阵子", en: "Feeling bad for a while" }
+      - { zh: "向别人赔钱了事", en: "Paying people off to settle it" }
+    answer: 0
+    explain: { zh: "这一课说，“悔改”的意思是心思转变：转过身来，离开原来的方向，回到神那里。它比后悔多了一步。", en: "The lesson says repentance means a change of mind: turning around, leaving the old direction and coming back to God. It goes one step further than regret." }
 further:
   - label: { zh: "词汇表", en: "Glossary" }
     path: Glossary/README.md
