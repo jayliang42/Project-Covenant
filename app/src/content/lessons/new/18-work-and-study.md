@@ -45,6 +45,13 @@ check:
       - { zh: "工作只要应付老板、不被骂就可以", en: "It is enough to keep the boss from complaining" }
     answer: 1
     explain: { zh: "这句话最初是写给作仆人的信徒的。保罗告诉他们，他们事奉的是主基督。", en: "The sentence was first written to believers who were servants. Paul tells them that they serve the Lord Christ." }
+  - q: { zh: "第四条诫命说六日要劳碌，第七日要怎样？", en: "The fourth commandment says to work six days. What about the seventh?" }
+    options:
+      - { zh: "向耶和华守安息日", en: "Keep it as a Sabbath to the LORD" }
+      - { zh: "加倍工作补回进度", en: "Work double to catch up" }
+      - { zh: "把工作交给仆人做", en: "Hand the work to servants" }
+    answer: 0
+    explain: { zh: "第四条诫命说：“六日要劳碌做你一切的工，但第七日是向耶和华你神当守的安息日”（出 20:9-10）。神自己在创造以后歇了工，也吩咐人停下来。", en: "The fourth commandment says to labor six days and do all your work, and the seventh day is a Sabbath to the LORD your God (Exodus 20:9-10). God himself rested after creation, and he tells people to stop too." }
 further:
   - label: { zh: "十诫", en: "The Ten Commandments" }
     path: Bible_Timeline/Ten_Commandments_Bilingual.md

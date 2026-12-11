@@ -40,6 +40,13 @@ check:
       - { zh: "住在王宫里", en: "Living in a palace" }
     answer: 0
     explain: { zh: "以赛亚书 53:3 说，他被藐视，被人厌弃，多受痛苦，常经忧患。新约把这段经文用在耶稣身上（徒 8:32-35）。耶稣懂得被拒绝的滋味。", en: "Isaiah 53:3: he was despised and rejected by men, a man of suffering acquainted with grief. The New Testament applies this to Jesus (Acts 8:32-35). Jesus knows rejection." }
+  - q: { zh: "利亚生第四个儿子的时候说了什么？", en: "What did Leah say when her fourth son was born?" }
+    options:
+      - { zh: "这回我要赞美耶和华", en: "This time I will praise the LORD" }
+      - { zh: "这回丈夫必定爱我", en: "This time my husband will surely love me" }
+      - { zh: "这回我要离开这个家", en: "This time I will leave this home" }
+    answer: 0
+    explain: { zh: "雅各爱拉结，冷落了利亚。利亚给头几个儿子起名，都盼望丈夫爱她；生第四个儿子时，她说：“这回我要赞美耶和华”（创 29:35）。", en: "Jacob loved Rachel and neglected Leah. Leah named her first sons hoping her husband would love her; when her fourth son was born, she said she would praise the LORD this time (Genesis 29:35)." }
 ---
 
 ## 被拒绝的痛 | The pain of rejection

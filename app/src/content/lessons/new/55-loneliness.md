@@ -40,6 +40,13 @@ check:
       - { zh: "罗马的官员", en: "A Roman official" }
     answer: 1
     explain: { zh: "保罗说，他初次申诉的时候，没有人前来帮助，竟都离弃他，惟有主站在他旁边，加给他力量（提后 4:16-17）。人离开的时候，主仍然同在。", en: "Paul wrote that at his first defense no one came to support him and all deserted him, but the Lord stood by him and strengthened him (2 Timothy 4:16-17). When people leave, the Lord remains." }
+  - q: { zh: "神在创造的时候说，那人独居怎样？", en: "At creation, what did God say about the man being alone?" }
+    options:
+      - { zh: "独居不好", en: "It is not good" }
+      - { zh: "独居最好", en: "It is best" }
+      - { zh: "独居清静", en: "It is peaceful" }
+    answer: 0
+    explain: { zh: "神在创造的时候说：“那人独居不好”（创 2:18）。这一课说，人被造成需要和别人在一起，觉得孤单并不代表你信心不够。", en: "At creation God said it is not good for the man to be alone (Genesis 2:18). The lesson says people are made to need one another, and feeling lonely does not mean your faith is lacking." }
 ---
 
 ## 孤单不是罪 | Loneliness is not sin

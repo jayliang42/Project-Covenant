@@ -45,6 +45,13 @@ check:
       - { zh: "不再和对方说话", en: "Stop speaking to them" }
     answer: 0
     explain: { zh: "彼得前书 3:1-2 也说，不信的配偶可能“因……品行被感化过来”。耐心和爱比劝说更有力量。", en: "1 Peter 3:1-2 also says an unbelieving spouse may be won “by the behavior” of the believer. Patience and love speak louder than arguments." }
+  - q: { zh: "保罗对作父亲的说什么？", en: "What does Paul say to fathers?" }
+    options:
+      - { zh: "不要惹儿女的气", en: "Do not provoke your children" }
+      - { zh: "要叫儿女凡事都怕你", en: "Make your children fear you in everything" }
+      - { zh: "儿女的事都交给母亲", en: "Leave the children to their mother" }
+    answer: 0
+    explain: { zh: "保罗说：“你们作父亲的，不要惹儿女的气，恐怕他们失了志气”（西 3:21）。", en: "Paul tells fathers not to provoke their children, so that they will not lose heart (Colossians 3:21)." }
 further:
   - label: { zh: "关键经文", en: "Key Passages" }
     path: Bible_Timeline/Key_Passages_Bilingual.md

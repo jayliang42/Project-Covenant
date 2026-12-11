@@ -40,6 +40,13 @@ check:
       - { zh: "必要赦免我们，洗净我们一切的不义", en: "Forgive and cleanse us from all unrighteousness" }
     answer: 2
     explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。认罪以后可以安心睡觉。", en: "1 John 1:9: if we confess our sins, he is faithful and just to forgive us and cleanse us from all unrighteousness. After confession we can sleep in peace." }
+  - q: { zh: "这一课说，晚上省察自己的目的是什么？", en: "According to this lesson, what is the purpose of reviewing ourselves in the evening?" }
+    options:
+      - { zh: "回到神面前", en: "To return to God" }
+      - { zh: "把自己骂一顿", en: "To scold ourselves" }
+      - { zh: "证明自己比别人好", en: "To prove we are better than others" }
+    answer: 0
+    explain: { zh: "这一课说，省察自己的目的是回到神面前。“我们当深深考察自己的行为，再归向耶和华”（哀 3:40）。", en: "The lesson says the purpose of self-examination is to return to God. Let us search and examine our ways, and turn again to the LORD (Lamentations 3:40)." }
 ---
 
 ## 在床上的时候 | On your bed

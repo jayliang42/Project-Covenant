@@ -45,6 +45,13 @@ check:
       - { zh: "一年里的每一个主日早晨", en: "Every Sunday morning of the year" }
     answer: 0
     explain: { zh: "禁食的规定适用于 18 岁到 59 岁的人；14 岁以上的人在四旬期的星期五不吃肉。", en: "The fasting rule applies from age 18 to 59; those 14 and older abstain from meat on the Fridays of Lent." }
+  - q: { zh: "以赛亚书 58 章说，神喜悦的禁食包括什么？", en: "According to Isaiah 58, what is part of the fast God delights in?" }
+    options:
+      - { zh: "把饼分给饥饿的人", en: "Sharing bread with the hungry" }
+      - { zh: "禁食的天数越多越好", en: "Fasting as many days as possible" }
+      - { zh: "让众人都看见自己禁食", en: "Letting everyone see that we fast" }
+    answer: 0
+    explain: { zh: "这一课说，禁食的目的不是向神证明自己，也不是赚取什么。以赛亚书 58 章说，神喜悦的禁食是“把你的饼分给饥饿的人，将飘流的穷人接到你家中”（赛 58:7）。", en: "The lesson says fasting is not for proving ourselves to God or earning anything. Isaiah 58 says the fast God delights in includes sharing bread with the hungry and bringing the homeless poor into your house (Isaiah 58:7)." }
 sources:
   - label: { zh: "四旬期的禁食和守斋（美国天主教主教团）", en: "Catholic Information on Lenten Fast and Abstinence (USCCB)" }
     url: "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/lent/catholic-information-on-lenten-fast-and-abstinence"

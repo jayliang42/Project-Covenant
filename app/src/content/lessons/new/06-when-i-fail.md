@@ -40,6 +40,13 @@ check:
       - { zh: "三次问“你爱我吗”，又说“你喂养我的羊”", en: "Asked three times “Do you love me?” and said “Feed my sheep”" }
     answer: 2
     explain: { zh: "耶稣没有回避彼得的失败，也重新把责任交给他（约 21:15-17）。", en: "Jesus did not ignore Peter's failure, and he gave him a task again (John 21:15–17)." }
+  - q: { zh: "这一课怎样分清内疚和定罪？", en: "How does this lesson tell guilt apart from condemnation?" }
+    options:
+      - { zh: "内疚让人回到神面前，认罪后可放下", en: "Guilt brings you back to God, and after confession you can let it go" }
+      - { zh: "内疚要一直背着，才显出真心悔改", en: "Guilt must be carried always to show sincere repentance" }
+      - { zh: "认了罪以后，人仍然一直被神定罪", en: "Even after confession one stays condemned by God" }
+    answer: 0
+    explain: { zh: "这一课说，内疚让你回到神面前，认罪以后就可以放下。保罗说：“如今，那些在基督耶稣里的就不定罪了”（罗 8:1）。", en: "The lesson says guilt brings you back to God, and once you have confessed you can let it go. Paul says there is now no condemnation for those who are in Christ Jesus (Romans 8:1)." }
 further:
   - label: { zh: "在基督里的安息与平安（双语讲道研读笔记）", en: "Rest and Peace in Christ (Bilingual Study)" }
     path: Bilingual_Notes/2026-02-15_Sunday_Rest_and_Peace_in_Christ.md

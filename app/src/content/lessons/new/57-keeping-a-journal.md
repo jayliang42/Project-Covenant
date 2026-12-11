@@ -40,6 +40,13 @@ check:
       - { zh: "只在心里记住", en: "Keep it in his heart" }
     answer: 0
     explain: { zh: "耶和华对哈巴谷说，要将这默示明明地写在版上，使读的人容易读（哈 2:2），因为这默示有一定的日期，虽然迟延，还要等候（2:3）。写下来可以帮助人等候和记念。", en: "Yahweh told Habakkuk to write the vision plainly on tablets so it could be read easily (Habakkuk 2:2), for it awaits its appointed time; though it tarries, wait for it (2:3). Writing helps us wait and remember." }
+  - q: { zh: "这一课介绍的“三行笔记”写哪三行？", en: "What three lines does the “three-line note” in this lesson include?" }
+    options:
+      - { zh: "经文说什么，对我说什么，我怎样回应", en: "What the passage says, what it says to me, how I respond" }
+      - { zh: "今天吃了什么，见了谁，花了多少钱", en: "What I ate, whom I saw, what I spent" }
+      - { zh: "哪句最难懂，哪句最长，哪句最短", en: "The hardest, longest and shortest verses" }
+    answer: 0
+    explain: { zh: "这一课说，三行笔记就是读完一段经文写三行：这段经文说了什么？它对我说了什么？我要怎样回应神？", en: "The lesson says a three-line note means writing three lines after reading a passage: What does it say? What does it say to me? How will I respond to God?" }
 ---
 
 ## 要记念，不可忘记 | Remember, do not forget

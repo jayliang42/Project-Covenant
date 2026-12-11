@@ -40,6 +40,13 @@ check:
       - { zh: "不告诉任何人，只靠自己私下去解决", en: "Tell no one at all and handle it privately on your own" }
     answer: 0
     explain: { zh: "保护受害的人比保护教会的名声更重要。耶稣对伤害小子的人发出最严厉的警告（太 18:6）。", en: "Protecting those who are harmed matters more than protecting a church's reputation. Jesus gave his sternest warning to those who harm the little ones (Matthew 18:6)." }
+  - q: { zh: "这一课说，教会领袖伤害了人，是否表示神也是这样？", en: "According to this lesson, if church leaders hurt people, does that mean God is like them?" }
+    options:
+      - { zh: "不是，神责备伤害群羊的牧人", en: "No; God rebukes shepherds who harm the flock" }
+      - { zh: "是，领袖的做法就是神的意思", en: "Yes; leaders' actions are God's will" }
+      - { zh: "是，受伤的人应当默默忍受", en: "Yes; the hurt should suffer in silence" }
+    answer: 0
+    explain: { zh: "这一课说，神借以西结责备只知牧养自己、用强暴辖制群羊的牧人（结 34:2-4）。教会领袖伤害人，不代表神也是这样。", en: "The lesson says God, through Ezekiel, rebuked shepherds who fed only themselves and ruled the flock harshly (Ezekiel 34:2-4). When church leaders hurt people, it does not mean God is like them." }
 ---
 
 ## 圣经没有回避这种伤 | Scripture does not avoid this kind of hurt

@@ -40,6 +40,13 @@ check:
       - { zh: "离开久了，渐渐把他们忘了", en: "Gone so long, he was forgetting them" }
     answer: 1
     explain: { zh: "保罗对歌罗西人说，他身子虽与他们相离，心却与他们同在，见他们循规蹈矩，信基督的心也坚固，就欢喜了（西 2:5）。不在身边时，仍可以用关心和祷告同在。", en: "Paul told the Colossians that though absent in body he was with them in spirit, rejoicing at their order and firm faith (Colossians 2:5). When apart, we can still be present through care and prayer." }
+  - q: { zh: "这一课建议怎样看待网上聚会？", en: "How does this lesson suggest thinking about online services?" }
+    options:
+      - { zh: "把它当作桥梁，能到场就去", en: "As a bridge; attend in person when you can" }
+      - { zh: "完全代替去教会，永远在家", en: "As a full substitute; stay home for good" }
+      - { zh: "网上聚会一点用处也没有", en: "As useless" }
+    answer: 0
+    explain: { zh: "这一课建议把网上聚会当作桥梁：不能到场的时候用它，能到场的时候尽量去。也要和一两个弟兄姊妹保持联系，不要只做观众。", en: "The lesson suggests treating online services as a bridge: use them when you cannot be there, and go in person when you can. Keep in touch with one or two fellow believers, and take part as a member of the church." }
 ---
 
 ## 隔着距离的服事 | Ministry at a distance

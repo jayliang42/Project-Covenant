@@ -40,6 +40,13 @@ check:
       - { zh: "只说造就人的好话，网上的话也一样", en: "Speak only what builds up, online too" }
     answer: 2
     explain: { zh: "见以弗所书 4:29。耶稣说：“凡人所说的闲话，当审判的日子必要句句供出来”（太 12:36）。", en: "See Ephesians 4:29. Jesus said, “every idle word that men speak, they will give account of it in the day of judgment” (Matthew 12:36)." }
+  - q: { zh: "这一课说，社交媒体上的内容看多了，人容易怎样？", en: "According to this lesson, what can happen when we look at social media a lot?" }
+    options:
+      - { zh: "觉得自己不如别人", en: "We feel we fall short of others" }
+      - { zh: "更加感谢神的恩典", en: "We thank God more for his grace" }
+      - { zh: "更加了解别人的难处", en: "We understand others' struggles better" }
+    answer: 0
+    explain: { zh: "这一课说，社交媒体上，别人常常只展示生活里最好的一面。看多了，人容易觉得自己不如别人。保罗说：“我无论在什么景况都可以知足，这是我已经学会了”（腓 4:11）。", en: "The lesson says people often show only the best parts of their lives on social media. After looking a lot, we easily feel we fall short of others. Paul says he has learned to be content in whatever state he is in (Philippians 4:11)." }
 ---
 
 ## 时间 | Time

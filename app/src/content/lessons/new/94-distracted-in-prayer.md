@@ -40,6 +40,13 @@ check:
       - { zh: "凡事，借着祷告和感谢", en: "Everything, with prayer and thanks" }
     answer: 2
     explain: { zh: "腓立比书 4:6 说，应当一无挂虑，只要凡事借着祷告、祈求和感谢，将你们所要的告诉神。分心时想到的事，也可以变成祷告的内容。", en: "Philippians 4:6: in everything, by prayer and petition with thanksgiving, make your requests known to God instead of being anxious. Even distracting thoughts can become prayer." }
+  - q: { zh: "这一课说，发现自己祷告时走神，可以怎样做？", en: "According to this lesson, what can you do when you notice your mind wandering in prayer?" }
+    options:
+      - { zh: "不责备自己，回来接着祷告", en: "Don't scold yourself; come back and keep praying" }
+      - { zh: "停下来，今天就不再祷告了", en: "Stop and not pray any more today" }
+      - { zh: "严厉地责备自己一顿", en: "Scold yourself harshly" }
+    answer: 0
+    explain: { zh: "这一课说，发现自己走神，不用责备自己，简单地说一句“主啊，我回来了”，再接着祷告。让我们分心的常常是心里放不下的事，也可以把它们拿来祷告。", en: "The lesson says that when you notice your mind wandering, there is no need to scold yourself. Simply say, Lord, I'm back, and keep praying. What distracts us is often what weighs on our hearts, and we can pray about that too." }
 ---
 
 ## 你不是唯一的一个 | You are not the only one

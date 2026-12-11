@@ -40,6 +40,13 @@ check:
       - { zh: "身高", en: "Height" }
     answer: 1
     explain: { zh: "撒母耳看见高大的以利押，以为就是神要膏的人。耶和华说不要看他的外貌和身材，因为人是看外貌，耶和华是看内心（撒上 16:7）。", en: "Samuel saw tall Eliab and assumed he was the one. Yahweh said not to look at his appearance or height: man looks at the outward appearance, but Yahweh looks at the heart (1 Samuel 16:7)." }
+  - q: { zh: "这一课建议在哪里认识人比较好？", en: "Where does this lesson suggest getting to know people?" }
+    options:
+      - { zh: "在教会和小组的群体里", en: "Among others at church and in groups" }
+      - { zh: "只在网上私下聊天", en: "Only in private online chats" }
+      - { zh: "只靠父母安排见面", en: "Only through meetings parents arrange" }
+    answer: 0
+    explain: { zh: "这一课建议在群体里认识人：在教会、小组、团契活动中认识人，可以看到对方在不同场合的样子。", en: "The lesson suggests getting to know people in community: at church, in small groups and fellowship activities you can see how someone is in different settings." }
 ---
 
 ## 先想清楚婚姻是什么 | First, what marriage is

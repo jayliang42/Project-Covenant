@@ -40,6 +40,13 @@ check:
       - { zh: "以巴弗", en: "Epaphras" }
     answer: 2
     explain: { zh: "歌罗西书 1:7 说，他们是从以巴弗学的福音，他是保罗所亲爱、一同作仆人的，为他们作了基督忠心的执事。保罗本人似乎没有去过歌罗西（2:1）。", en: "Colossians 1:7: they learned the gospel from Epaphras, Paul's beloved fellow servant and a faithful minister of Christ for them. Paul himself had apparently not visited Colossae (2:1)." }
+  - q: { zh: "歌罗西书 2 章说，信徒既然接受了主基督耶稣，就当怎样？", en: "According to Colossians 2, since believers have received Christ Jesus the Lord, what should they do?" }
+    options:
+      - { zh: "在他里面生根建造，信心坚固", en: "Be rooted and built up in him, firm in the faith" }
+      - { zh: "另外寻找更高深的学问", en: "Look for some higher knowledge elsewhere" }
+      - { zh: "先守好饮食和节期的规条", en: "First keep the rules about food and festivals" }
+    answer: 0
+    explain: { zh: "第 2 章劝告：“你们既然接受了主基督耶稣，就当遵他而行，在他里面生根建造，信心坚固”（西 2:6-7）。", en: "Chapter 2 urges that as they received Christ Jesus the Lord, they should walk in him, rooted and built up in him and established in the faith (Colossians 2:6-7)." }
 ---
 
 ## 这封信是怎样来的 | How the letter came about

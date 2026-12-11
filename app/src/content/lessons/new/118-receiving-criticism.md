@@ -40,6 +40,13 @@ check:
       - { zh: "在会堂里当着众人指责他讲错了", en: "Rebuked him in front of everyone for getting it wrong" }
     answer: 1
     explain: { zh: "百基拉、亚居拉听了亚波罗讲道，就接他来，将神的道给他讲解更加详细（徒 18:26）。他们私下纠正，亚波罗也虚心接受，后来大有帮助。", en: "Priscilla and Aquila heard Apollos, took him aside and explained the way of God more accurately (Acts 18:26). They corrected him privately, he received it, and he became a great help." }
+  - q: { zh: "这一课引用雅各书，说被批评的时候要怎样？", en: "Which words from James does this lesson give for when we are criticized?" }
+    options:
+      - { zh: "快快地听，慢慢地说，慢慢地动怒", en: "Quick to hear, slow to speak, slow to anger" }
+      - { zh: "快快地说，慢慢地听，不要动怒", en: "Quick to speak, slow to hear, never angry" }
+      - { zh: "马上回答，先为自己辩明清楚", en: "Answer at once and defend yourself fully" }
+    answer: 0
+    explain: { zh: "这一课说，被批评的时候先听完，慢一点回答。雅各说：“你们各人要快快地听，慢慢地说，慢慢地动怒”（雅 1:19）。", en: "The lesson says to hear the other person out and answer slowly. James says everyone should be quick to hear, slow to speak and slow to anger (James 1:19)." }
 ---
 
 ## 为什么被批评这么难受 | Why criticism hurts

@@ -40,6 +40,13 @@ check:
       - { zh: "看得比别人都高", en: "Above others" }
     answer: 0
     explain: { zh: "罗马书 12:3 说，不要看自己过于所当看的，要照着神所分给各人信心的大小，看得合乎中道。谦卑是准确地看自己，不高看，也不贬低。", en: "Romans 12:3 warns against thinking of yourself more highly than you ought and calls for sober judgment, according to the measure of faith God has given. Humility sees oneself accurately, neither inflated nor crushed." }
+  - q: { zh: "保罗问“你有什么不是领受的呢？”这一课说，我们的能力、机会和健康是怎样来的？", en: "Paul asks what we have that we did not receive. According to this lesson, where do our abilities, opportunities and health come from?" }
+    options:
+      - { zh: "都是领受来的", en: "They are all received" }
+      - { zh: "全靠自己努力赚来的", en: "We earned them all ourselves" }
+      - { zh: "是比别人更好的证明", en: "They prove we are better than others" }
+    answer: 0
+    explain: { zh: "保罗问：“使你与人不同的是谁呢？你有什么不是领受的呢？若是领受的，为何自夸，仿佛不是领受的呢？”（林前 4:7）。这一课说，能力、机会、健康和身边的人，都是领受的。", en: "Paul asks who makes us different from anyone else, and what we have that we did not receive; and if we received it, why we boast as if we had not (1 Corinthians 4:7). The lesson says abilities, opportunities, health and the people around us are all received." }
 ---
 
 ## 谦卑是什么 | What humility is

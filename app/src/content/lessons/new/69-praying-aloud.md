@@ -40,6 +40,13 @@ check:
       - { zh: "天上的天使", en: "The angels" }
     answer: 0
     explain: { zh: "罗马书 8:26 说，我们的软弱有圣灵帮助，我们本不晓得当怎样祷告，只是圣灵亲自用说不出来的叹息替我们祷告。不会说也可以祷告。", en: "Romans 8:26: the Spirit helps our weakness; when we do not know how to pray as we should, the Spirit himself intercedes for us with groans too deep for words. You can pray even without words." }
+  - q: { zh: "这一课说，别人祷告时你在心里同意并说“阿们”，这算什么？", en: "According to this lesson, what is it when you agree in your heart and say amen as someone prays?" }
+    options:
+      - { zh: "也是参与一起祷告", en: "It is joining in the prayer" }
+      - { zh: "表示祷告太长了", en: "It means the prayer was too long" }
+      - { zh: "只是聚会的习惯，没有意思", en: "Only a habit with no meaning" }
+    answer: 0
+    explain: { zh: "这一课说，别人祷告的时候，你心里同意，说“阿们”，也是一起祷告（林前 14:16）。还不想出声祷告的人，可以先从这里开始。", en: "The lesson says that when someone prays and you agree in your heart and say amen, you are praying together (1 Corinthians 14:16). Someone not ready to pray aloud can start there." }
 ---
 
 ## 紧张是很正常的 | Feeling nervous is normal

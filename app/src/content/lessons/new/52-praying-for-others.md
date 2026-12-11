@@ -40,6 +40,13 @@ check:
       - { zh: "叫他将来不必受苦", en: "That he would not have to suffer later" }
     answer: 1
     explain: { zh: "耶稣对彼得说：“但我已经为你祈求，叫你不至于失了信心。你回头以后，要坚固你的弟兄”（路 22:32）。耶稣知道彼得会跌倒，为他祈求的是跌倒以后还能回头。", en: "Jesus told Peter, “but I prayed for you, that your faith wouldn’t fail. You, when once you have turned again, establish your brothers” (Luke 22:32). Jesus knew Peter would fall and prayed that he would return." }
+  - q: { zh: "这一课说，在小组里分享别人的代祷事项之前要怎样？", en: "According to this lesson, what should you do before sharing someone's prayer request in a group?" }
+    options:
+      - { zh: "先问问当事人愿不愿意", en: "Ask the person first" }
+      - { zh: "越详细越好，大家才会用心祷告", en: "Give every detail so people pray harder" }
+      - { zh: "直接发到群组里就可以了", en: "Just post it in the group chat" }
+    answer: 0
+    explain: { zh: "这一课说，别人告诉你的代祷事项，有时是很私人的事。在小组或者别人面前分享之前，先问问当事人愿不愿意。“传闲话”有时会披上“代祷”的外衣。", en: "The lesson says prayer requests people tell you can be very personal. Before sharing one in a group or with others, ask the person first. Gossip sometimes dresses itself up as prayer." }
 ---
 
 ## 圣经里为别人祷告的人 | People in Scripture who prayed for others

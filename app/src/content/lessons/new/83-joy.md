@@ -40,6 +40,13 @@ check:
       - { zh: "强大的军队和兵器", en: "A strong army and its weapons" }
     answer: 0
     explain: { zh: "百姓听了律法的话都哭了。尼希米说，今日是耶和华的圣日，不要忧愁，因靠耶和华而得的喜乐是你们的力量（尼 8:9-10）。", en: "When the people wept at hearing the law, Nehemiah said this day was holy to Yahweh: do not grieve, for the joy of Yahweh is your strength (Nehemiah 8:9-10)." }
+  - q: { zh: "保罗怎样形容自己？", en: "How does Paul describe himself?" }
+    options:
+      - { zh: "似乎忧愁，却常常快乐", en: "As sorrowful, yet always rejoicing" }
+      - { zh: "从来没有忧愁过", en: "Never sorrowful at all" }
+      - { zh: "常常忧愁，从不快乐", en: "Always sorrowful, never glad" }
+    answer: 0
+    explain: { zh: "保罗形容自己“似乎忧愁，却是常常快乐的”（林后 6:10）。这一课说，圣经说的喜乐，可以和忧伤同时存在。", en: "Paul describes himself as sorrowful, yet always rejoicing (2 Corinthians 6:10). The lesson says the joy the Bible speaks of can exist alongside sorrow." }
 ---
 
 ## 监狱里的喜乐 | Joy in prison

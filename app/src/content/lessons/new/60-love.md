@@ -40,6 +40,13 @@ check:
       - { zh: "因为我们天生善良", en: "Because we are good by nature" }
     answer: 1
     explain: { zh: "约翰一书 4:19 说，我们爱，因为神先爱我们。爱的源头在神，我们是回应他的爱。", en: "1 John 4:19: we love because he first loved us. Love begins with God; ours is a response." }
+  - q: { zh: "这一课说，哥林多前书 13 章讲的爱主要是什么？", en: "According to this lesson, what is the love of 1 Corinthians 13 mainly about?" }
+    options:
+      - { zh: "行动和态度，例如忍耐和恩慈", en: "Actions and attitudes like patience and kindness" }
+      - { zh: "一种很强烈的浪漫感觉", en: "A strong romantic feeling" }
+      - { zh: "对恶事睁一只眼闭一只眼", en: "Turning a blind eye to wrong" }
+    answer: 0
+    explain: { zh: "这一课说，这里讲的爱，主要是行动和态度，例如忍耐、恩慈、不计算人的恶。保罗也说爱“只喜欢真理”（林前 13:6），所以爱不会对恶事睁一只眼闭一只眼。", en: "The lesson says the love here is mainly about actions and attitudes, such as patience, kindness and keeping no record of wrongs. Paul also says love rejoices in the truth (1 Corinthians 13:6), so love does not turn a blind eye to wrong." }
 ---
 
 ## 写给一个争吵的教会 | Written to a quarrelling church

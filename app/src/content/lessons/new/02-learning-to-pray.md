@@ -37,6 +37,13 @@ check:
       - { zh: "教会兴旺、国家太平、天下和平", en: "A growing church, a peaceful country, world peace" }
     answer: 0
     explain: { zh: "耶稣先教我们仰望神：神的名、神的国、神的旨意。后半段才为三件具体的事祷告：日用的饮食，饶恕与和好，在试探中得蒙保守。", en: "Jesus first teaches us to look to God: his name, his kingdom, his will. Only then does the prayer turn to three needs: daily bread, forgiveness and reconciliation, and protection in temptation." }
+  - q: { zh: "按这一课，《十二使徒遗训》教导信徒每天念主祷文几次？", en: "According to this lesson, how many times a day did the Didache teach believers to pray the Lord's Prayer?" }
+    options:
+      - { zh: "三次", en: "Three times" }
+      - { zh: "一次", en: "Once" }
+      - { zh: "七次", en: "Seven times" }
+    answer: 0
+    explain: { zh: "这一课说，《十二使徒遗训》是很早的基督徒手册，多数学者认为写于 1 世纪。它教导信徒每天念主祷文三次。", en: "The lesson says the Didache, a very early Christian manual that most scholars date to the first century, taught believers to pray the Lord's Prayer three times a day." }
 further:
   - label: { zh: "主祷文双语细读", en: "The Lord's Prayer (Bilingual Study)" }
     path: Bible_Timeline/Lords_Prayer_Bilingual.md

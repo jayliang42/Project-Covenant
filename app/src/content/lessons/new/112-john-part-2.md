@@ -40,6 +40,13 @@ check:
       - { zh: "把羊卖掉", en: "Sells them" }
     answer: 1
     explain: { zh: "耶稣说：我是好牧人，好牧人为羊舍命（约 10:11）。雇工看见狼来就逃走，因为羊不是他自己的（10:12-13）。", en: "Jesus said, I am the good shepherd; the good shepherd lays down his life for the sheep (John 10:11). The hired hand flees from wolves because the sheep are not his (10:12-13)." }
+  - q: { zh: "耶稣说，真理必叫信他的人怎样？", en: "According to Jesus, what will the truth do for those who believe him?" }
+    options:
+      - { zh: "得以自由", en: "Make them free" }
+      - { zh: "富足有余", en: "Make them rich" }
+      - { zh: "胜过仇敌", en: "Make them defeat their enemies" }
+    answer: 0
+    explain: { zh: "这一课读到，耶稣对信他的人说：“你们必晓得真理，真理必叫你们得以自由。”（约 8:32）", en: "The lesson reads that Jesus told those who believed him that they would know the truth, and the truth would make them free (John 8:32)." }
 ---
 
 ## 毕士大池边 | At the pool of Bethesda

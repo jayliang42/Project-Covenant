@@ -40,6 +40,13 @@ check:
       - { zh: "经文没有标号，各传统的划分不同", en: "The text has no numbers; traditions divide it differently" }
     answer: 2
     explain: { zh: "例如天主教和路德宗把“不可有别的神”和“不可做偶像”合成第一条，把“不可贪恋”分成两条；改革宗和东正教把前两句分开。内容是一样的。", en: "For example, Catholics and Lutherans combine “no other gods” and “no idols” into the first commandment and split the coveting command into two, while the Reformed and Orthodox keep the first two separate. The content is the same." }
+  - q: { zh: "这一课说，“不可偷盗”也是要我们做什么？", en: "According to this lesson, what does “do not steal” also ask of us?" }
+    options:
+      - { zh: "靠自己劳动，帮人保住东西", en: "Live by our work and help others keep what is theirs" }
+      - { zh: "把自己的东西都锁好就行", en: "Just lock up our own things" }
+      - { zh: "只要没被人发现就可以", en: "Anything is fine if no one finds out" }
+    answer: 0
+    explain: { zh: "这一课说，很多教会的教导都会讲每一条诫命禁止什么，也讲它要人做什么。例如“不可偷盗”，也是要我们靠自己的劳动生活，帮助别人保住他们的东西。", en: "The lesson says many churches teach both what each commandment forbids and what it asks. For example, do not steal also means living by our own work and helping others keep what is theirs." }
 sources:
   - label: { zh: "路德《小问答》：十诫（Book of Concord）", en: "Luther's Small Catechism: the Ten Commandments (Book of Concord)" }
     url: "https://bookofconcord.org/small-catechism/part-i/"

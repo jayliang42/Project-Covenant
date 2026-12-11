@@ -40,6 +40,13 @@ check:
       - { zh: "沉默", en: "Silence" }
     answer: 0
     explain: { zh: "彼得前书 4:8 说，最要紧的是彼此切实相爱，因为爱能遮掩许多的罪。爱愿意宽容别人的过错。", en: "1 Peter 4:8: above all, love one another earnestly, for love covers a multitude of sins. Love is willing to bear with others' faults." }
+  - q: { zh: "有人问信徒心中盼望的缘由，彼得劝他们怎样？", en: "When anyone asks believers the reason for their hope, what does Peter urge?" }
+    options:
+      - { zh: "常作准备，以温柔敬畏的心回答", en: "Always be ready to answer with gentleness and respect" }
+      - { zh: "避开这个话题不谈，免得引起争论", en: "Avoid the subject to keep from arguing" }
+      - { zh: "用有力的辩论当场把对方驳倒", en: "Defeat the other person on the spot with strong arguments" }
+    answer: 0
+    explain: { zh: "彼得说：“有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人”（彼前 3:15）。", en: "Peter says that when anyone asks the reason for the hope in you, you should always be ready to answer with gentleness and respect (1 Peter 3:15)." }
 ---
 
 ## 客旅和寄居的人 | Foreigners and pilgrims

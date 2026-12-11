@@ -40,6 +40,13 @@ check:
       - { zh: "圣殿的墙上", en: "On temple walls" }
     answer: 0
     explain: { zh: "希伯来书 8:10 引用耶利米书 31:33：我要将我的律法放在他们里面，写在他们心上；我要作他们的神，他们要作我的子民。", en: "Hebrews 8:10 quotes Jeremiah 31:33: I will put my laws into their minds and write them on their hearts; I will be their God and they will be my people." }
+  - q: { zh: "希伯来书 7 章说，旧约的祭司都会死，耶稣这位大祭司怎样？", en: "Hebrews 7 says the old priests all died. What about Jesus as high priest?" }
+    options:
+      - { zh: "永远常存，职任长久不更换", en: "He lives forever and his priesthood never passes on" }
+      - { zh: "任期满了以后也要换别人", en: "Someone replaces him when his term ends" }
+      - { zh: "只在每年的节期才供职", en: "He serves only at the yearly festivals" }
+    answer: 0
+    explain: { zh: "旧约的祭司都会死，“这位既是永远常存的，他祭司的职任就长久不更换。”（来 7:24）。他是长远活着，替靠着他进到神面前的人祈求（来 7:25）。", en: "Priests under the old covenant all died. Jesus lives forever, so his priesthood does not pass to anyone else (Hebrews 7:24). He always lives to intercede for those who come to God through him (Hebrews 7:25)." }
 ---
 
 ## 照着麦基洗德的等次 | After the order of Melchizedek

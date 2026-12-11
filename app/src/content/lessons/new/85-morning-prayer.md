@@ -40,6 +40,13 @@ check:
       - { zh: "城里传来的新消息", en: "Fresh news from the city" }
     answer: 0
     explain: { zh: "耶利米哀歌 3:22-23 说，我们不至消灭，是出于耶和华诸般的慈爱，是因他的怜悯不至断绝；每早晨这都是新的，你的诚实广大。这是在耶路撒冷被毁的哀歌中写的。", en: "Lamentations 3:22-23: because of Yahweh's loving kindnesses we are not consumed; his compassion does not fail; they are new every morning, and great is his faithfulness. These words were written amid grief over Jerusalem's ruin." }
+  - q: { zh: "这一课建议早晨祷告可以先做什么？", en: "What does this lesson suggest doing first in morning prayer?" }
+    options:
+      - { zh: "为新的一天感谢神", en: "Thank God for the new day" }
+      - { zh: "先看完手机里的消息", en: "Read all the phone messages" }
+      - { zh: "先把昨天的事想一遍", en: "Go over everything from yesterday" }
+    answer: 0
+    explain: { zh: "这一课建议早晨先感谢：“这是耶和华所定的日子，我们在其中要高兴欢喜！”（诗 118:24）。然后读一小段经文，把今天的事交托给神，也为一个人祷告。", en: "The lesson suggests starting with thanks: this is the day the LORD has made; let us rejoice and be glad in it (Psalm 118:24). Then read a short passage, hand the day's tasks to God, and pray for one person." }
 ---
 
 ## 耶稣的早晨 | Jesus' mornings

@@ -40,6 +40,13 @@ check:
       - { zh: "只在心里默默地祷告，一声都不出", en: "Pray only silently, without a sound" }
     answer: 0
     explain: { zh: "耶稣说，祷告不可像外邦人用许多重复话，他们以为话多了必蒙垂听；父在你们祈求以前，早已知道你们需要什么（太 6:7-8）。短祷告完全可以。", en: "Jesus said not to babble like the Gentiles, who think many words get heard; the Father knows what you need before you ask (Matthew 6:7-8). Short prayers are fine." }
+  - q: { zh: "彼得在水上快要沉下去的时候，怎样祷告？", en: "How did Peter pray when he began to sink in the water?" }
+    options:
+      - { zh: "主啊，救我！", en: "Lord, save me!" }
+      - { zh: "主啊，我要回船上！", en: "Lord, I want to go back to the boat!" }
+      - { zh: "主啊，这都是你的错！", en: "Lord, this is all your fault!" }
+    answer: 0
+    explain: { zh: "彼得在水上快要沉下去，便喊着说：“主啊，救我！”（太 14:30）。这一课说，圣经里这些祷告都很短，都是从心里发出的呼求。", en: "As Peter began to sink in the water, he cried out, Lord, save me (Matthew 14:30). The lesson says these prayers in the Bible are all short cries from the heart." }
 sources:
   - label: { zh: "《天主教教理》：祈祷的道路（梵蒂冈）", en: "Catechism of the Catholic Church: the way of prayer (Vatican)" }
     url: "https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_two/article_2.html"

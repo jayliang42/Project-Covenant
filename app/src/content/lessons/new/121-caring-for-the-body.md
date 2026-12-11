@@ -40,6 +40,13 @@ check:
       - { zh: "马上上山去打仗", en: "Go to battle at once" }
     answer: 1
     explain: { zh: "以利亚在罗腾树下求死后睡着了。天使拍醒他说起来吃吧，他吃了又躺下睡；天使第二次叫他起来吃（王上 19:5-7）。疲倦到极点时，先吃饭睡觉也是神的照顾。", en: "Elijah asked to die and fell asleep. An angel woke him to eat; he ate and slept again, and the angel fed him a second time (1 Kings 19:5-7). When exhausted, food and sleep are part of God's care." }
+  - q: { zh: "神对撒母耳说，人是看外貌，耶和华是看什么？", en: "God told Samuel that people look at the outward appearance. What does the LORD look at?" }
+    options:
+      - { zh: "看内心", en: "The heart" }
+      - { zh: "看才干", en: "Ability" }
+      - { zh: "看出身", en: "Family background" }
+    answer: 0
+    explain: { zh: "这一课说，今天很多人为外貌焦虑。神对撒母耳说：“人是看外貌；耶和华是看内心。”（撒上 16:7）", en: "The lesson says many people today are anxious about their looks. God told Samuel that people look at the outward appearance, and the LORD looks at the heart (1 Samuel 16:7)." }
 ---
 
 ## 身体是好的 | The body is good

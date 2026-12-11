@@ -40,6 +40,13 @@ check:
       - { zh: "为圣殿设立的", en: "For the temple" }
     answer: 0
     explain: { zh: "门徒在安息日掐麦穗，法利赛人指责他们。耶稣说：“安息日是为人设立的，人不是为安息日设立的”（可 2:27）。安息是神给人的礼物。", en: "When the disciples picked grain on the Sabbath and the Pharisees objected, Jesus said, “The Sabbath was made for man, not man for the Sabbath” (Mark 2:27). Rest is God's gift to people." }
+  - q: { zh: "诗篇 127:2 说，耶和华所亲爱的，必叫他怎样？", en: "According to Psalm 127:2, what does the LORD give to those he loves?" }
+    options:
+      - { zh: "安然睡觉", en: "Peaceful sleep" }
+      - { zh: "日夜劳碌", en: "Labor day and night" }
+      - { zh: "早起晚睡", en: "Early mornings and late nights" }
+    answer: 0
+    explain: { zh: "诗篇说：“你们清晨早起，夜晚安歇，吃劳碌得来的饭，本是枉然；惟有耶和华所亲爱的，必叫他安然睡觉”（诗 127:2）。这一课说，睡觉也是信靠。", en: "The psalm says it is in vain to rise early and go late to rest, eating the bread of anxious toil, for the LORD gives sleep to those he loves (Psalm 127:2). The lesson says sleep is also an act of trust." }
 sources:
   - label: { zh: "《威斯敏斯德信条》论敬拜与安息日（CCEL）", en: "Westminster Confession, of religious worship and the Sabbath day (CCEL)" }
     url: "https://ccel.org/ccel/anonymous/westminster3.i.xxiii.html"

@@ -40,6 +40,13 @@ check:
       - { zh: "彼得", en: "Peter" }
     answer: 1
     explain: { zh: "保罗对提摩太说，独有路加在我这里；你来的时候要把马可带来，因为他在传道的事上于我有益处（提后 4:11）。曾经离队的马可后来成了保罗的帮手。", en: "Paul told Timothy only Luke was with him; bring Mark, for he is useful to me in ministry (2 Timothy 4:11). Mark, who once left, became Paul's helper." }
+  - q: { zh: "保罗说，圣经都是怎样来的？", en: "According to Paul, where does all Scripture come from?" }
+    options:
+      - { zh: "神所默示的", en: "It is inspired by God" }
+      - { zh: "人凭着自己的意思写的", en: "People wrote it from their own ideas" }
+      - { zh: "古时的哲学家编出来的", en: "Ancient philosophers made it up" }
+    answer: 0
+    explain: { zh: "保罗说：“圣经都是神所默示的……于教训、督责、使人归正、教导人学义都是有益的”（提后 3:16）。", en: "Paul says all Scripture is inspired by God and is useful for teaching, for reproof, for correction and for instruction in righteousness (2 Timothy 3:16)." }
 ---
 
 ## 一封临别的信 | A farewell letter

@@ -45,6 +45,13 @@ check:
       - { zh: "这些品格只有传道人和长老才需要", en: "Only preachers and elders need these traits" }
     answer: 0
     explain: { zh: "原文“果子”是单数。这和林前 12 章的“恩赐”不同：恩赐各人不同，果子是每个信徒都要结的。", en: "The original word for “fruit” is singular. This differs from the “gifts” of 1 Corinthians 12: gifts vary from person to person, while every believer is to bear the fruit." }
+  - q: { zh: "这一课说，信徒的品格怎样长出来？", en: "According to this lesson, how does a believer's character grow?" }
+    options:
+      - { zh: "像树结果子一样，慢慢长出来", en: "Slowly, like fruit on a tree" }
+      - { zh: "信主的那一天就全部长好", en: "All at once on the day of faith" }
+      - { zh: "只要下定决心，一夜就改变", en: "Overnight, once we decide firmly" }
+    answer: 0
+    explain: { zh: "这一课说，果子是慢慢长出来的。一棵树不会一夜之间结果，信徒的品格也是这样。保罗说，信徒“就变成主的形状，荣上加荣”（林后 3:18）。", en: "The lesson says fruit grows slowly. A tree does not bear fruit overnight, and a believer's character is the same. Paul says believers are being changed into the Lord's image from glory to glory (2 Corinthians 3:18)." }
 sources:
   - label: { zh: "《威斯敏斯德信条》第 13 章：论成圣", en: "Westminster Confession of Faith, Chapter 13: Of Sanctification" }
     url: "https://bpc.org/wcf-ch-13"

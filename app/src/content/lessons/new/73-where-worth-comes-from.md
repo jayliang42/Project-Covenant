@@ -40,6 +40,13 @@ check:
       - { zh: "人是照着神形像被造的", en: "People are made in God's likeness" }
     answer: 2
     explain: { zh: "雅各书 3:9 说，我们用舌头颂赞那为主为父的，又用舌头咒诅那照着神形像被造的人。每个人都带着神的形像，所以不可轻贱任何人，也不必轻贱自己。", en: "James 3:9: with the tongue we bless our Lord and Father, and with it we curse people made in God's likeness. Everyone bears God's image, so no one, including ourselves, should be despised." }
+  - q: { zh: "耶稣用什么说明我们在神面前贵重？", en: "What did Jesus use to show that we are precious to God?" }
+    options:
+      - { zh: "麻雀和被数过的头发", en: "Sparrows and hairs that are numbered" }
+      - { zh: "田里的庄稼和葡萄", en: "Crops and grapes in the field" }
+      - { zh: "海里的鱼和天上的星", en: "Fish in the sea and stars in the sky" }
+    answer: 0
+    explain: { zh: "耶稣说：“五个麻雀不是卖二分银子吗？但在神面前，一个也不忘记；就是你们的头发，也都被数过了。不要惧怕，你们比许多麻雀还贵重！”（路 12:6-7）", en: "Jesus said that five sparrows are sold for two small coins, yet God does not forget one of them; even the hairs of your head are numbered. Do not be afraid; you are worth more than many sparrows (Luke 12:6-7)." }
 ---
 
 ## 我们常用的尺子 | The rulers we use

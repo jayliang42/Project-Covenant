@@ -40,6 +40,13 @@ check:
       - { zh: "望", en: "Hope" }
     answer: 0
     explain: { zh: "哥林多前书 13:13 说，如今常存的有信，有望，有爱这三样，其中最大的是爱。", en: "1 Corinthians 13:13: now faith, hope and love remain, these three, and the greatest of these is love." }
+  - q: { zh: "保罗说，神必不叫我们受试探过于所能受的，在受试探的时候还会怎样？", en: "Paul says God will not let us be tempted beyond what we can bear. What else will he do when we are tempted?" }
+    options:
+      - { zh: "开一条出路", en: "Provide a way out" }
+      - { zh: "把一切试探都挪走", en: "Take every temptation away" }
+      - { zh: "让我们自己去想办法", en: "Leave us to find our own way" }
+    answer: 0
+    explain: { zh: "保罗说：“你们所遇见的试探，无非是人所能受的。神是信实的，必不叫你们受试探过于所能受的；在受试探的时候，总要给你们开一条出路，叫你们能忍受得住。”（林前 10:13）", en: "Paul says no temptation has come to them that is not common to people. God is faithful and will not let them be tempted beyond what they can bear; with the temptation he will also provide a way out, so that they can endure it (1 Corinthians 10:13)." }
 ---
 
 ## 知识和爱心 | Knowledge and love

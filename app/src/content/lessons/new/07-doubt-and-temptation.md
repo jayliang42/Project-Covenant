@@ -40,6 +40,13 @@ check:
       - { zh: "信主以后就不会再受任何试探", en: "Believers are no longer tempted" }
     answer: 1
     explain: { zh: "受试探不等于犯罪，耶稣自己也受过试探（来 4:15）。圣经应许在试探中有出路。", en: "Being tempted is not the same as sinning. Jesus himself was tempted (Hebrews 4:15). The Bible promises a way out in every temptation." }
+  - q: { zh: "这一课说疑惑和试探有什么分别？", en: "According to this lesson, how do doubt and temptation differ?" }
+    options:
+      - { zh: "疑惑多关乎想法，试探多关乎欲望", en: "Doubt is mostly about thoughts, temptation mostly about desires" }
+      - { zh: "疑惑本身就是罪，试探却不是罪", en: "Doubt itself is sin, but temptation is not" }
+      - { zh: "两者完全是一回事，没有分别", en: "They are exactly the same thing" }
+    answer: 0
+    explain: { zh: "这一课说，疑惑多半和想法有关，试探多半和欲望有关：明知不对，却很想去做。两种时候都不要一个人待着。", en: "The lesson says doubt mostly has to do with thoughts, and temptation mostly with desires: wanting to do what one knows is wrong. In both cases it helps not to be alone." }
 further:
   - label: { zh: "胜过忧虑（双语讲道研读笔记）", en: "Overcoming Worry (Bilingual Study)" }
     path: Bilingual_Notes/2026-05-31_Sunday_Overcoming_Worry.md

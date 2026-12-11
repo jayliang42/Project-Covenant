@@ -40,6 +40,13 @@ check:
       - { zh: "停在原来的样子", en: "Staying the same" }
     answer: 0
     explain: { zh: "保罗说，我们不丧胆；外体虽然毁坏，内心却一天新似一天（林后 4:16）。身体衰老的时候，内在的生命仍可以成长。", en: "Paul wrote that we do not lose heart: though our outer self is wasting away, our inner self is renewed day by day (2 Corinthians 4:16). As the body ages, the inner life can still grow." }
+  - q: { zh: "以赛亚书 46:4 神对年老的人应许什么？", en: "What does God promise the old in Isaiah 46:4?" }
+    options:
+      - { zh: "直到发白，我仍怀搋", en: "Even to gray hairs I will carry you" }
+      - { zh: "年老以后就要靠自己", en: "In old age you are on your own" }
+      - { zh: "只顾念年轻有力的人", en: "I care only for the young and strong" }
+    answer: 0
+    explain: { zh: "神借以赛亚说：“直到你们年老，我仍这样；直到你们发白，我仍怀搋。我已造作，也必保抱；我必怀抱，也必拯救”（赛 46:4）。", en: "Through Isaiah God says that even to old age and gray hairs he is the same and will carry them; he has made them, and he will bear and rescue them (Isaiah 46:4)." }
 ---
 
 ## 诚实地面对年老 | Facing old age plainly

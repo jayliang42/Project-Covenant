@@ -40,6 +40,13 @@ check:
       - { zh: "知识和各样见识", en: "Knowledge and discernment" }
     answer: 2
     explain: { zh: "保罗在腓立比书 1:9 说，他所祷告的，就是要他们的爱心在知识和各样见识上多而又多，使他们能分别是非（1:10）。爱需要明白和判断力。", en: "In Philippians 1:9 Paul prays that their love may abound more and more in knowledge and discernment, so they can approve what is excellent (1:10). Love needs understanding and judgment." }
+  - q: { zh: "这一课说，保罗写在书信里的这几段祷告，求的多半是什么？", en: "According to this lesson, what do the prayers Paul wrote in his letters mostly ask for?" }
+    options:
+      - { zh: "属灵的事，例如认识神", en: "Spiritual things, like knowing God" }
+      - { zh: "生意兴旺、身体健康", en: "Business success and good health" }
+      - { zh: "在城里得着名声地位", en: "Fame and status in the city" }
+    answer: 0
+    explain: { zh: "这一课说，保罗也请别人为他的旅程和处境祷告（罗 15:30-32）。可是他写在书信里的这几段祷告，求的多半是属灵的事：认识神，明白基督的爱，活出合神心意的生活。", en: "The lesson says Paul also asked others to pray about his travels and circumstances (Romans 15:30-32). The prayers he wrote in his letters, though, mostly ask for spiritual things: knowing God, grasping Christ's love, and living in a way that pleases God." }
 ---
 
 ## 保罗求的是什么 | What Paul asked for

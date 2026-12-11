@@ -40,6 +40,13 @@ check:
       - { zh: "不像那些没有指望的人", en: "Not like those without hope" }
     answer: 2
     explain: { zh: "保罗说：“论到睡了的人，我们不愿意弟兄们不知道，恐怕你们忧伤，像那些没有指望的人一样”（帖前 4:13）。信徒仍然会忧伤，只是带着复活的盼望（4:14）。", en: "Paul wrote that he did not want them ignorant about those who have fallen asleep, “so that you don’t grieve like the rest, who have no hope” (1 Thessalonians 4:13). Believers still grieve, with the hope of resurrection (4:14)." }
+  - q: { zh: "大卫的儿子押沙龙死了，大卫怎样？", en: "When David's son Absalom died, what did David do?" }
+    options:
+      - { zh: "上城门楼哀哭，恨不得替他死", en: "Went up to weep and wished he had died instead" }
+      - { zh: "立刻举行庆祝，因为打了胜仗", en: "Celebrated at once because the battle was won" }
+      - { zh: "一滴眼泪也没有流", en: "Did not shed a single tear" }
+    answer: 0
+    explain: { zh: "大卫的儿子押沙龙死了，王就心里伤恸，上城门楼去哀哭，说他恨不得替儿子死（撒下 18:33）。这一课说，哀伤不是缺乏信心。", en: "When David's son Absalom died, the king was shaken and went up to the room over the gate to weep, saying he wished he had died instead of his son (2 Samuel 18:33). The lesson says grief is not a lack of faith." }
 ---
 
 ## 哀伤不是缺乏信心 | Grief is not a lack of faith

@@ -45,6 +45,13 @@ check:
       - { zh: "必须马上像从前一样信任对方", en: "Having to trust the person again at once, just as before" }
     answer: 1
     explain: { zh: "罗马书 12:19 说：“不要自己伸冤。”饶恕是放下报复。信任要靠对方的改变慢慢重建，有些情况还需要保护自己或寻求法律帮助。", en: "Romans 12:19 says, “Don’t seek revenge yourselves.” Forgiveness is laying down revenge. Trust is rebuilt slowly as the other person changes, and some situations also call for protecting yourself or seeking legal help." }
+  - q: { zh: "彼得问要饶恕弟兄几次，耶稣怎样回答？", en: "Peter asked how many times to forgive a brother. How did Jesus answer?" }
+    options:
+      - { zh: "七十个七次", en: "Seventy times seven" }
+      - { zh: "到七次为止", en: "Up to seven times" }
+      - { zh: "到三次为止", en: "Up to three times" }
+    answer: 0
+    explain: { zh: "彼得问耶稣，弟兄得罪他，他当饶恕几次，到七次可以吗？耶稣回答说，要到“七十个七次”（太 18:21-22）。这一课说，他的意思是不要再数了。", en: "Peter asked how many times he should forgive a brother who sins against him: up to seven times? Jesus answered, seventy times seven (Matthew 18:21-22). The lesson says he meant to stop counting." }
 further:
   - label: { zh: "主祷文逐句读", en: "The Lord’s Prayer, Phrase by Phrase" }
     path: Bible_Timeline/Lords_Prayer_Bilingual.md

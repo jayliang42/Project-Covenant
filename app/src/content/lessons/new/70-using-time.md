@@ -40,6 +40,13 @@ check:
       - { zh: "趁着人多，我们再多做一点工", en: "Let us work more while the crowds are here" }
     answer: 1
     explain: { zh: "门徒回来报告所做的事，来往的人多，他们连吃饭也没有工夫。耶稣说：“你们来，同我暗暗地到旷野地方去歇一歇”（可 6:31）。善用时间也包括休息。", en: "The disciples returned with reports, and so many came and went that they had no time to eat. Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). Using time well includes rest." }
+  - q: { zh: "耶稣对忙乱的马大说，不可少的有几件？", en: "Jesus told the busy Martha that how many things are needed?" }
+    options:
+      - { zh: "只有一件", en: "Only one" }
+      - { zh: "有许多件", en: "Many" }
+      - { zh: "有三件", en: "Three" }
+    answer: 0
+    explain: { zh: "耶稣说：“马大！马大！你为许多的事思虑烦扰，但是不可少的只有一件；马利亚已经选择那上好的福分”（路 10:40-42）。这一课说，忙乱让马大忽略了坐在耶稣脚前听他说话。", en: "Jesus told Martha she was anxious and troubled about many things, but only one thing is needed, and Mary had chosen the good portion (Luke 10:40-42). The lesson says Martha's busyness made her miss sitting at Jesus' feet to listen." }
 ---
 
 ## 数算自己的日子 | Counting our days

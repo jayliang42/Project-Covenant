@@ -40,6 +40,13 @@ check:
       - { zh: "信徒要尽快忘记悲伤，不要再提", en: "Believers should forget the grief quickly and not speak of it" }
     answer: 0
     explain: { zh: "见帖撒罗尼迦前书 4:13-14。保罗没有说不可忧伤，他说不要像没有指望的人那样忧伤。", en: "See 1 Thessalonians 4:13-14. Paul does not forbid grief; he says not to grieve like those who have no hope." }
+  - q: { zh: "这一课建议怎样陪伴哀哭的人？", en: "How does this lesson suggest being with people who mourn?" }
+    options:
+      - { zh: "简单地表达关心，少讲道理", en: "Show care simply and explain little" }
+      - { zh: "详细解释为什么会发生这事", en: "Explain in detail why it happened" }
+      - { zh: "劝他们赶快忘记，不要再哭", en: "Urge them to forget fast and stop crying" }
+    answer: 0
+    explain: { zh: "这一课建议：简单地表达关心，“我很难过”“我在为你们祷告”往往就够了；少讲道理，不要急着解释为什么会发生这样的事。", en: "The lesson suggests showing care simply: I'm so sorry, or I'm praying for you, is often enough. Explain little, and do not rush to say why it happened." }
 ---
 
 ## 圣经里的哀哭 | Mourning in Scripture

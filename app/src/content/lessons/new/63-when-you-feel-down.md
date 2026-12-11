@@ -40,6 +40,13 @@ check:
       - { zh: "被压太重，力不能胜，连活命的指望都绝了", en: "Crushed beyond strength, despairing of life" }
     answer: 2
     explain: { zh: "保罗说，他们在亚细亚遭遇苦难，被压太重，力不能胜，甚至连活命的指望都绝了（林后 1:8），这是叫他们不靠自己，只靠叫死人复活的神（1:9）。使徒也会到绝望的边缘。若你也有活不下去的念头，请尽快联系身边可信任的人或当地的危机热线。", en: "Paul says that in Asia they were burdened beyond their strength, so that they despaired even of life (2 Corinthians 1:8), that they might rely on God who raises the dead (1:9). Even apostles came near despair. If you have thoughts of not wanting to live, please contact someone you trust or a local crisis line soon." }
+  - q: { zh: "保罗说，神借着谁的到来安慰了他？", en: "According to Paul, whose arrival did God use to comfort him?" }
+    options:
+      - { zh: "提多", en: "Titus" }
+      - { zh: "巴拿巴", en: "Barnabas" }
+      - { zh: "彼得", en: "Peter" }
+    answer: 0
+    explain: { zh: "这一课说，保罗在难处中，是借着提多的到来得安慰的（林后 7:6）。所以心情低落的时候，不要孤立自己。", en: "The lesson says that in his troubles Paul was comforted by the arrival of Titus (2 Corinthians 7:6). So when you feel down, do not cut yourself off from others." }
 ---
 
 ## 圣经里低落的人 | People in Scripture who felt low

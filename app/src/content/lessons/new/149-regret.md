@@ -40,6 +40,13 @@ check:
       - { zh: "从此不再和他说话", en: "Stopped speaking to him" }
     answer: 0
     explain: { zh: "彼得三次不认主，复活的耶稣三次问他“你爱我吗”，每次都把羊交给他牧养（约 21:15-17）。失败以后仍有新的开始。", en: "Peter denied Jesus three times; the risen Jesus asked three times, “Do you love me?” and each time gave him the sheep to tend (John 21:15-17). Failure can be followed by a new start." }
+  - q: { zh: "约瑟对当年卖他的哥哥们说，他们的意思是要害他，神的意思是怎样？", en: "Joseph told the brothers who sold him that they meant to harm him. What did he say God meant?" }
+    options:
+      - { zh: "神的意思原是好的", en: "God meant it for good" }
+      - { zh: "神要借这事惩罚哥哥们", en: "God meant to punish the brothers" }
+      - { zh: "神没有理会这件事", en: "God paid no attention to it" }
+    answer: 0
+    explain: { zh: "约瑟被哥哥们卖了，多年以后他对他们说：“从前你们的意思是要害我，但神的意思原是好的”（创 50:20）。这一课也说，这并不表示过去的错不要紧。", en: "Joseph's brothers sold him. Years later he told them that they meant evil against him, and God meant it for good (Genesis 50:20). The lesson adds that this does not make past wrongs unimportant." }
 ---
 
 ## 每个人都有后悔的事 | Everyone has regrets

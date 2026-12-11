@@ -40,6 +40,13 @@ check:
       - { zh: "捐得最多的人", en: "The largest giver" }
     answer: 1
     explain: { zh: "哥林多后书 9:7 说，各人要随本心所酌定的，不要作难，不要勉强，因为捐得乐意的人是神所喜爱的。", en: "2 Corinthians 9:7: each should give as he has decided in his heart, not reluctantly or under compulsion, for God loves a cheerful giver." }
+  - q: { zh: "保罗三次求主挪去身上的刺，主怎样回答？", en: "Paul asked the Lord three times to remove his thorn. How did the Lord answer?" }
+    options:
+      - { zh: "我的恩典够你用的", en: "My grace is sufficient for you" }
+      - { zh: "我立刻就为你挪去", en: "I will take it away at once" }
+      - { zh: "这是你犯罪的报应", en: "This is the punishment for your sin" }
+    answer: 0
+    explain: { zh: "保罗身上有一根“刺”，他三次求主挪去，主却对他说：“我的恩典够你用的，因为我的能力是在人的软弱上显得完全。”（林后 12:9）", en: "Paul had a thorn and asked the Lord three times to remove it. The Lord said to him that his grace was sufficient, for his power is made perfect in weakness (2 Corinthians 12:9)." }
 ---
 
 ## 赐各样安慰的神 | The God of all comfort

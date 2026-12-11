@@ -40,6 +40,13 @@ check:
       - { zh: "有人讥诮，也有人说要再听", en: "Some mocked, some wanted more" }
     answer: 2
     explain: { zh: "使徒行传 17:32 说，众人听见死人复活的话，就有讥诮他的；又有人说：我们再听你讲这个吧。接着说有几个人信了（17:34）。被嘲笑和被接受常常同时发生。", en: "Acts 17:32: when they heard of the resurrection, some mocked, while others said, we will hear you again on this. A few believed (17:34). Mockery and acceptance often come together." }
+  - q: { zh: "耶稣说，对咒诅我们的人要怎样？", en: "What did Jesus say to do for those who curse us?" }
+    options:
+      - { zh: "为他祝福", en: "Bless them" }
+      - { zh: "也咒诅他", en: "Curse them back" }
+      - { zh: "远远躲开他", en: "Stay far away from them" }
+    answer: 0
+    explain: { zh: "耶稣说：“咒诅你们的，要为他祝福！凌辱你们的，要为他祷告！”（路 6:28）。这一课说，被取笑的时候也可以为取笑我们的人祝福。", en: "Jesus said to bless those who curse you and pray for those who mistreat you (Luke 6:28). The lesson says that when we are mocked we can bless those who mock us." }
 ---
 
 ## 耶稣也被嗤笑过 | Jesus too was scoffed at

@@ -45,6 +45,13 @@ check:
       - { zh: "一年只守圣诞节和复活节两个节日", en: "Keep only Christmas and Easter each year" }
     answer: 0
     explain: { zh: "这是部分改革宗和清教徒传统的立场。今天许多长老会和改革宗教会也庆祝圣诞节和复活节。", en: "This is the position of part of the Reformed and Puritan tradition. Many Presbyterian and Reformed churches today do celebrate Christmas and Easter." }
+  - q: { zh: "五旬节（圣灵降临节）记念什么？", en: "What does Pentecost remember?" }
+    options:
+      - { zh: "圣灵降临，教会诞生", en: "The Spirit's coming and the church's birth" }
+      - { zh: "耶稣在马槽里降生", en: "Jesus' birth in the manger" }
+      - { zh: "东方博士来朝拜耶稣", en: "The wise men coming to worship Jesus" }
+    answer: 0
+    explain: { zh: "这一课说，五旬节在复活节后第五十天，记念圣灵降临，教会诞生。", en: "The lesson says Pentecost comes fifty days after Easter and remembers the coming of the Holy Spirit and the birth of the church." }
 further:
   - label: { zh: "圣经中的节期", en: "Feasts of the Bible" }
     path: Bible_Timeline/Feasts_of_the_Bible_Bilingual.md

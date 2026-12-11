@@ -40,6 +40,13 @@ check:
       - { zh: "抵挡魔鬼的诡计", en: "To stand against the devil's schemes" }
     answer: 2
     explain: { zh: "以弗所书 6:11-12 说，要穿戴神所赐的全副军装，就能抵挡魔鬼的诡计，因为我们并不是与属血气的争战。这场争战不是对人。", en: "Ephesians 6:11-12: put on the full armor of God to stand against the devil's schemes, for our struggle is not against flesh and blood. The fight is not against people." }
+  - q: { zh: "以弗所书 4 章说，生气的时候要怎样？", en: "What does Ephesians 4 say about anger?" }
+    options:
+      - { zh: "生气却不要犯罪，不可含怒到日落", en: "Be angry without sinning; don't let the sun set on it" }
+      - { zh: "生气就当场发出来，免得憋在心里", en: "Let it all out at once so it doesn't build up" }
+      - { zh: "信徒在任何时候都不可以生气", en: "Believers may never be angry at any time" }
+    answer: 0
+    explain: { zh: "保罗说要脱去旧人、穿上新人，这在日常生活里很具体：“生气却不要犯罪；不可含怒到日落”（弗 4:26）。", en: "Paul says to put off the old self and put on the new, and this is concrete in daily life: be angry and do not sin, and do not let the sun go down on your anger (Ephesians 4:26)." }
 ---
 
 ## 合一和长大 | Unity and growth

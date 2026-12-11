@@ -40,6 +40,13 @@ check:
       - { zh: "你们来，同我到旷野去歇一歇", en: "Come away and rest awhile" }
     answer: 2
     explain: { zh: "门徒回来，来往的人多，他们连吃饭也没有工夫。耶稣说：你们来，同我暗暗地到旷野地方去歇一歇（可 6:31）。耶稣看重门徒的休息。", en: "With so many coming and going, the disciples had no time to eat. Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). Jesus valued their rest." }
+  - q: { zh: "以利亚在何烈山经历了烈风、地震和火，后来有什么？", en: "At Horeb Elijah saw a strong wind, an earthquake and a fire. What came after?" }
+    options:
+      - { zh: "微小的声音", en: "A still small voice" }
+      - { zh: "更大的地震", en: "A greater earthquake" }
+      - { zh: "天上的大雷", en: "Loud thunder from heaven" }
+    answer: 0
+    explain: { zh: "这一课读到，以利亚到了何烈山，有烈风、地震、火，耶和华都不在其中；“火后有微小的声音。”（王上 19:11-12）。神在安静中向以利亚说话。", en: "The lesson reads that at Horeb there was a strong wind, an earthquake and a fire, and the LORD was not in any of them. After the fire came a still small voice (1 Kings 19:11-12). God spoke to Elijah in the quiet." }
 ---
 
 ## 大胜利以后的崩溃 | Collapse after a great victory

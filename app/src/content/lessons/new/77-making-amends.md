@@ -40,6 +40,13 @@ check:
       - { zh: "只说一声对不起", en: "Just apologize" }
     answer: 1
     explain: { zh: "撒该对耶稣说，他要把所有的一半给穷人，若讹诈了谁，就还他四倍（路 19:8）。悔改会带出具体的弥补。", en: "Zacchaeus told Jesus he would give half his goods to the poor, and if he had defrauded anyone he would repay fourfold (Luke 19:8). Repentance leads to concrete restitution." }
+  - q: { zh: "这一课说，道歉的时候为什么不要加“但是”？", en: "According to this lesson, why should we not add “but” to an apology?" }
+    options:
+      - { zh: "会把道歉变成辩解", en: "It turns the apology into an excuse" }
+      - { zh: "会让这句话变得太长", en: "It makes the sentence too long" }
+      - { zh: "这样说不合乎语法规则", en: "It breaks the rules of grammar" }
+    answer: 0
+    explain: { zh: "这一课说，“对不起，但是你也……”会把道歉变成辩解。道歉时要说清楚自己做错了什么，也不要求对方马上原谅。", en: "The lesson says that saying sorry, but you also... turns an apology into an excuse. When apologizing, say clearly what you did wrong, and do not demand to be forgiven at once." }
 ---
 
 ## 先去和好 | First be reconciled

@@ -40,6 +40,13 @@ check:
       - { zh: "你的信心还不够", en: "Your faith is too small" }
     answer: 1
     explain: { zh: "保罗三次求主叫那根刺离开他。主说：“我的恩典够你用的，因为我的能力是在人的软弱上显得完全”（林后 12:8-9）。神不一定除去病痛，但应许在其中加给恩典。", en: "Paul asked three times for the thorn to be removed. The Lord said, “My grace is sufficient for you, for my power is made perfect in weakness” (2 Corinthians 12:8-9). God may leave an illness in place, and he promises grace within it." }
+  - q: { zh: "希西家生病的时候，以赛亚吩咐取什么贴在疮上？", en: "When Hezekiah was ill, what did Isaiah say to put on the boil?" }
+    options:
+      - { zh: "一块无花果饼", en: "A cake of figs" }
+      - { zh: "一块圣殿的石头", en: "A stone from the temple" }
+      - { zh: "一卷律法书", en: "A scroll of the law" }
+    answer: 0
+    explain: { zh: "这一课说，圣经并没有把祷告和医治的方法对立起来。希西家生病的时候，神应许医治他，以赛亚又说：“当取一块无花果饼来，贴在疮上，王必痊愈”（赛 38:21）。看医生并不表示信心不够。", en: "The lesson says the Bible does not set prayer against medical care. When Hezekiah was ill, God promised to heal him, and Isaiah also said to take a cake of figs and lay it on the boil so the king would recover (Isaiah 38:21). Seeing a doctor does not mean a lack of faith." }
 ---
 
 ## 为医治祷告 | Praying for healing

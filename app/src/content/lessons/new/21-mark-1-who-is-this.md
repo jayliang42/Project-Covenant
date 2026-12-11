@@ -45,6 +45,13 @@ check:
       - { zh: "约翰", en: "John" }
     answer: 1
     explain: { zh: "2 世纪初的帕皮亚说，马可是彼得的传译，把彼得讲述的主的言行准确地写了下来，只是没有按次序。这段话保存在优西比乌的《教会史》里。", en: "Papias, in the early 2nd century, says that Mark was Peter's interpreter and wrote down accurately what Peter related of the Lord's words and deeds, though not in order. The statement is preserved in Eusebius's Church History." }
+  - q: { zh: "耶稣平静风浪以后，门徒彼此说什么？", en: "After Jesus calmed the storm, what did the disciples say to one another?" }
+    options:
+      - { zh: "这到底是谁，连风和海也听从他", en: "Who is this, that even wind and sea obey him?" }
+      - { zh: "我们以后再也不要坐船出海了", en: "We should never go out in a boat again" }
+      - { zh: "这只是一场偶然的天气变化", en: "It was only a chance change in the weather" }
+    answer: 0
+    explain: { zh: "耶稣平静风浪，门徒彼此说：“这到底是谁，连风和海也听从他了”（可 4:41）。这一课说，1–8 章记的事，每一件都显出耶稣的权柄。", en: "After Jesus calmed the storm, the disciples asked one another who this was, since even the wind and the sea obeyed him (Mark 4:41). The lesson says the events in chapters 1 to 8 each show Jesus' authority." }
 further:
   - label: { zh: "耶稣的神迹", en: "Miracles of Jesus" }
     path: Bible_Timeline/Miracles_of_Jesus_Bilingual.md

@@ -40,6 +40,13 @@ check:
       - { zh: "从此可以不再读经祷告", en: "No more need to read Scripture or pray" }
     answer: 0
     explain: { zh: "罗马书 5:1 说，我们既因信称义，就借着我们的主耶稣基督得与神相和。接下来保罗说，在患难中也是欢欢喜喜的（5:3），所以称义不等于没有难处。", en: "Romans 5:1: having been justified by faith, we have peace with God through our Lord Jesus Christ. Paul goes on to rejoice in sufferings (5:3), so justification does not mean no troubles." }
+  - q: { zh: "罗马书 3:23-24 说，人怎样得以称义？", en: "According to Romans 3:23-24, how are people justified?" }
+    options:
+      - { zh: "蒙神的恩典，因基督的救赎白白称义", en: "Freely, by God's grace through Christ's redemption" }
+      - { zh: "靠自己多行善事，积够了功德", en: "By doing enough good works to earn it" }
+      - { zh: "生在信徒的家里，自然就称义", en: "By being born into a believing family" }
+    answer: 0
+    explain: { zh: "保罗说：“因为世人都犯了罪，亏缺了神的荣耀；如今却蒙神的恩典，因基督耶稣的救赎，就白白地称义。”（罗 3:23-24）", en: "Paul says all have sinned and fall short of the glory of God, and are justified freely by his grace through the redemption that is in Christ Jesus (Romans 3:23-24)." }
 ---
 
 ## 这封信的背景 | Background to the letter

@@ -40,6 +40,13 @@ check:
       - { zh: "照亮脚前路的灯", en: "A lamp for the path" }
     answer: 1
     explain: { zh: "以赛亚书 55:10-11 说，雨雪从天降下，滋润地土，使地发芽结实；神口所出的话也必不徒然返回，要成就他所喜悦的。读的时候不觉得什么，神的话仍在工作。“剑”和“灯”是别处的比喻（来 4:12；诗 119:105）。", en: "Isaiah 55:10-11: as rain and snow water the earth and make it sprout, so God's word will accomplish his purpose and not return empty. Even when reading feels dry, the word is at work. Sword and lamp are images from elsewhere (Hebrews 4:12; Psalm 119:105)." }
+  - q: { zh: "以马忤斯路上的两个门徒说，耶稣给他们讲解圣经的时候，他们的心怎样？", en: "The two disciples on the road to Emmaus said what happened to their hearts as Jesus explained the Scriptures?" }
+    options:
+      - { zh: "心里火热", en: "Their hearts burned" }
+      - { zh: "很想睡觉", en: "They grew sleepy" }
+      - { zh: "觉得无聊", en: "They felt bored" }
+    answer: 0
+    explain: { zh: "这一课建议和别人一起读经。以马忤斯路上的两个门徒说：“他……给我们讲解圣经的时候，我们的心岂不是火热的吗？”（路 24:32）", en: "The lesson suggests reading the Bible with others. The two disciples on the road to Emmaus said their hearts burned within them as he opened the Scriptures to them (Luke 24:32)." }
 ---
 
 ## 这很常见 | This is common

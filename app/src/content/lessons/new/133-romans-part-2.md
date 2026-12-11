@@ -40,6 +40,13 @@ check:
       - { zh: "永远不会再受苦", en: "They never suffer" }
     answer: 1
     explain: { zh: "罗马书 8:1 说，如今那些在基督耶稣里的就不定罪了。同一章也说我们与基督一同受苦（8:17），又说圣灵帮助我们的软弱（8:26）。", en: "Romans 8:1: there is now no condemnation for those in Christ Jesus. The same chapter speaks of suffering with Christ (8:17) and the Spirit helping our weakness (8:26)." }
+  - q: { zh: "罗马书 8:26 说，我们不知道怎样祷告的时候，谁替我们祷告？", en: "According to Romans 8:26, who prays for us when we do not know how to pray?" }
+    options:
+      - { zh: "圣灵亲自替我们祷告", en: "The Spirit himself" }
+      - { zh: "天使替我们向神祷告", en: "Angels pray to God for us" }
+      - { zh: "就不用再祷告了", en: "We no longer need to pray" }
+    answer: 0
+    explain: { zh: "这一课读到，我们不知道怎样祷告的时候，“圣灵亲自用说不出来的叹息替我们祷告”（罗 8:26）。", en: "The lesson reads that when we do not know how to pray, the Spirit himself intercedes for us with groanings that cannot be uttered (Romans 8:26)." }
 ---
 
 ## 向罪死，向神活 | Dead to sin, alive to God

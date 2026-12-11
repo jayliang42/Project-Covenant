@@ -40,6 +40,13 @@ check:
       - { zh: "怎样避开生活中一切的困难", en: "How to avoid all trouble" }
     answer: 0
     explain: { zh: "保罗说，他知道怎样处卑贱，也知道怎样处丰富；或饱足或饥饿，或有余或缺乏，都得了秘诀（腓 4:12）。顺境也需要学习。", en: "Paul said he knew how to be abased and how to abound; in fullness and hunger, plenty and need, he had learned the secret (Philippians 4:12). Prosperity also has to be learned." }
+  - q: { zh: "耶稣比喻里那个田产丰盛的财主，打算怎样做？", en: "In Jesus' parable, what did the rich man with a plentiful harvest plan to do?" }
+    options:
+      - { zh: "拆了仓房，盖更大的", en: "Tear down his barns and build bigger ones" }
+      - { zh: "把多余的粮食分给穷人", en: "Give his extra grain to the poor" }
+      - { zh: "卖掉田产，搬到远方去", en: "Sell his land and move far away" }
+    answer: 0
+    explain: { zh: "耶稣讲过一个比喻：一个财主田产丰盛，打算拆了仓房盖更大的，好安安逸逸地吃喝快乐。神却说他是无知的人，当夜就要他的灵魂（路 12:16-20）。", en: "Jesus told of a rich man whose land produced plenty. He planned to tear down his barns and build bigger ones, then eat, drink and be merry. God called him a fool and said his soul would be required that very night (Luke 12:16-20)." }
 ---
 
 ## 饱足以后容易忘记 | Easy to forget when full

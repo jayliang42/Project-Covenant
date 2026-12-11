@@ -40,6 +40,13 @@ check:
       - { zh: "好为首，把接待弟兄的人赶出教会", en: "Loved to be first and expelled those who welcomed brothers" }
     answer: 2
     explain: { zh: "约翰三书 9-10 节说，丢特腓好为首，不接待使徒，用恶言妄论他们，自己不接待弟兄，有人愿意接待，他就禁止，并且把那人赶出教会。这是滥用权力的例子。", en: "3 John 9-10: Diotrephes loved to be first, refused the apostles, slandered them, would not welcome the brothers, stopped those who wanted to, and put them out of the church. It is an example of abused authority." }
+  - q: { zh: "离开一间教会以后，这一课劝人怎样做？", en: "After leaving a church, what does this lesson urge?" }
+    options:
+      - { zh: "尽快找到新的教会", en: "Find a new church soon" }
+      - { zh: "先在家休息几年再说", en: "Rest at home for a few years first" }
+      - { zh: "从此只在网上听道", en: "Only listen to sermons online from now on" }
+    answer: 0
+    explain: { zh: "这一课说，离开一间教会以后，要尽快找到新的教会。希伯来书说：“你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉”（来 10:25）。", en: "The lesson says that after leaving a church you should find a new one soon. Hebrews says not to give up meeting together, as some are in the habit of doing, and to encourage one another (Hebrews 10:25)." }
 ---
 
 ## 先停一停 | Pause first

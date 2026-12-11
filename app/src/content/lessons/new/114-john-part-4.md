@@ -40,6 +40,13 @@ check:
       - { zh: "我的主！我的神！", en: "My Lord and my God!" }
     answer: 2
     explain: { zh: "多马说除非看见钉痕，他总不信。八天以后耶稣让他摸伤痕，多马说：“我的主！我的神！”（约 20:28）耶稣说，那没有看见就信的有福了（20:29）。", en: "Thomas said he would not believe without seeing the nail marks. Eight days later Jesus invited him to touch, and Thomas said, “My Lord and my God!” (John 20:28). Jesus said, blessed are those who have not seen and believed (20:29)." }
+  - q: { zh: "抹大拉的马利亚在坟墓外面哭的时候，起初以为耶稣是谁？", en: "When Mary Magdalene was weeping outside the tomb, who did she first think Jesus was?" }
+    options:
+      - { zh: "看园的", en: "The gardener" }
+      - { zh: "一位天使", en: "An angel" }
+      - { zh: "一个兵丁", en: "A soldier" }
+    answer: 0
+    explain: { zh: "这一课读到，抹大拉的马利亚在坟墓外面哭，以为耶稣是看园的。耶稣叫她的名字，她才认出他来（约 20:15-16）。", en: "The lesson reads that Mary Magdalene was weeping outside the tomb and thought Jesus was the gardener. When Jesus called her by name, she knew him (John 20:15-16)." }
 ---
 
 ## 被捕和受审 | Arrest and trial

@@ -40,6 +40,13 @@ check:
       - { zh: "不要和儿女多说话", en: "Do not talk much with them" }
     answer: 1
     explain: { zh: "以弗所书 6:4 说，你们作父亲的，不要惹儿女的气，只要照着主的教训和警戒养育他们。歌罗西书 3:21 还说，恐怕他们失了志气。", en: "Ephesians 6:4 tells fathers to raise their children in the discipline and instruction of the Lord without provoking them to anger. Colossians 3:21 adds, lest they become discouraged." }
+  - q: { zh: "这一课说，箴言 22:6“教养孩童，使他走当行的道”是什么样的话？", en: "According to this lesson, what kind of saying is Proverbs 22:6 about training a child?" }
+    options:
+      - { zh: "智慧的格言，讲一般的道理", en: "A proverb stating a general truth" }
+      - { zh: "保证每个孩子都不会离开", en: "A guarantee no child will stray" }
+      - { zh: "只是写给君王家里的话", en: "Words meant only for royal homes" }
+    answer: 0
+    explain: { zh: "箴言说：“教养孩童，使他走当行的道，就是到老他也不偏离”（箴 22:6）。这一课说，箴言是智慧的格言，讲的是一般的道理，不能当作每一个家庭都必然如此的保证。", en: "Proverbs says to train up a child in the way he should go, and when he is old he will not depart from it (Proverbs 22:6). The lesson says Proverbs are wise sayings about general patterns, and this one cannot be treated as a guarantee for every family." }
 ---
 
 ## 儿女是神所赐的 | Children are God's gift

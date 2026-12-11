@@ -45,6 +45,13 @@ check:
       - { zh: "只挑自己喜欢的半句来背，不管上下文", en: "Learn only the half-verse you like, ignoring the context" }
     answer: 0
     explain: { zh: "背下来以后要常复习，才记得住。也要读这节经文的上下文，免得断章取义。", en: "Verses stay only if you review them often. Read each verse's context too, so you don't take it out of context." }
+  - q: { zh: "这一课建议的默想步骤里，读过、想过以后，最后做什么？", en: "In the meditation steps this lesson suggests, what comes last after reading and thinking?" }
+    options:
+      - { zh: "用这句话祷告", en: "Pray with the passage" }
+      - { zh: "把整章背下来", en: "Memorize the whole chapter" }
+      - { zh: "写一篇读经报告", en: "Write a report on it" }
+    answer: 0
+    explain: { zh: "这一课建议：选一小段，慢慢读两三遍，想一想这句话说了神的什么、对我今天有什么意思，最后用这句话祷告，把它变成你对神说的话。", en: "The lesson suggests choosing a short passage, reading it slowly two or three times, thinking about what it says about God and what it means for you today, and finally praying with it, turning it into your own words to God." }
 further:
   - label: { zh: "关键经文", en: "Key Passages" }
     path: Bible_Timeline/Key_Passages_Bilingual.md

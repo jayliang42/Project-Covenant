@@ -45,6 +45,13 @@ check:
       - { zh: "平时只读新约，不读旧约", en: "Reading only the New Testament" }
     answer: 0
     explain: { zh: "约翰也说：“我们相爱，不要只在言语和舌头上，总要在行为和诚实上”（约壹 3:18）。", en: "John says likewise: “Let's not love in word only, or with the tongue only, but in deed and truth” (1 John 3:18)." }
+  - q: { zh: "弥迦说，神向人所要的是什么？", en: "According to Micah, what does God require of people?" }
+    options:
+      - { zh: "行公义，好怜悯，谦卑与神同行", en: "To do justice, love mercy and walk humbly with God" }
+      - { zh: "献上千千的公羊，万万的油河", en: "To offer thousands of rams and rivers of oil" }
+      - { zh: "把长子献上，为自己赎罪", en: "To give up the firstborn for one's sin" }
+    answer: 0
+    explain: { zh: "这一课说，旧约常把孤儿、寡妇、寄居的人和穷人放在一起说。弥迦概括说：“他向你所要的是什么呢？只要你行公义，好怜悯，存谦卑的心，与你的神同行”（弥 6:8）。", en: "The lesson says the Old Testament often speaks of orphans, widows, foreigners and the poor together. Micah sums it up: God requires us to do justice, love mercy and walk humbly with our God (Micah 6:8)." }
 sources:
   - label: { zh: "尤利安致阿萨修斯的信（约 362 年，Roman Letters）", en: "Julian to Arsacius, c. 362 (Roman Letters)" }
     url: "https://romanletters.org/letters/julian_emperor/22"

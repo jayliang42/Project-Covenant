@@ -40,6 +40,13 @@ check:
       - { zh: "以恶报恶", en: "Repay evil with evil" }
     answer: 1
     explain: { zh: "罗马书 12:21 说，你不可为恶所胜，反要以善胜恶。前面保罗说不要自己伸冤，宁可让步，听凭主怒（12:19）。这不等于要人留在危险中；遇到伤害仍要寻求安全和帮助。", en: "Romans 12:21 tells us to overcome evil with good instead of being overcome by it. Before this Paul says to leave vengeance to God (12:19). This does not mean staying in danger; seek safety and help when harmed." }
+  - q: { zh: "这一课说，把事交托给神是什么意思？", en: "According to this lesson, what does entrusting our cause to God mean?" }
+    options:
+      - { zh: "把最后的判断留给神", en: "Leaving the final judgment to God" }
+      - { zh: "以后什么话都不再说", en: "Never saying anything again" }
+      - { zh: "等机会再自己报复", en: "Waiting for a chance to get even" }
+    answer: 0
+    explain: { zh: "诗篇说：“当将你的事交托耶和华，并倚靠他，他就必成全。”（诗 37:5）这一课说，交托，就是把最后的判断留给神。交托也不等于什么都不能说。", en: "The psalm says to commit your way to the LORD and trust in him, and he will act (Psalm 37:5). The lesson says entrusting means leaving the final judgment to God. It does not mean we can say nothing." }
 ---
 
 ## 圣经里受冤屈的人 | People in Scripture who were wronged

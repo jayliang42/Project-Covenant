@@ -40,6 +40,13 @@ check:
       - { zh: "把讲道记在笔记里就够了", en: "Taking notes is enough" }
     answer: 0
     explain: { zh: "雅各书 1:22 说：“只是你们要行道，不要单单听道，自己欺哄自己。”他接着说，听道不行道的人，像对着镜子看了自己的脸，走后就忘了（1:23-24）。", en: "James 1:22 says to be doers of the word, since those who only listen deceive themselves. Hearing without doing is like seeing your face in a mirror and forgetting it (1:23-24)." }
+  - q: { zh: "这一课说，听到不明白或不同意的地方，可以怎样做？", en: "According to this lesson, what can you do when you hear something you don't understand or agree with?" }
+    options:
+      - { zh: "先记下来，聚会后再去查考", en: "Note it and look into it after the service" }
+      - { zh: "当场站起来打断讲员", en: "Stand up and interrupt the speaker" }
+      - { zh: "从此不再来这间教会", en: "Never come back to that church" }
+    answer: 0
+    explain: { zh: "这一课说，聚会的时候可以跟着经文看，记几句简单的笔记；听到不明白或者不同意的地方，先记下来，聚会后再去查考。", en: "The lesson says to follow the passage during the service and jot a few simple notes. When you hear something you don't understand or agree with, note it and look into it after the service." }
 ---
 
 ## 听道很重要 | Hearing matters

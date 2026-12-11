@@ -40,6 +40,13 @@ check:
       - { zh: "巴拿巴", en: "Barnabas" }
     answer: 2
     explain: { zh: "扫罗到了耶路撒冷，想与门徒结交，他们都怕他，不信他是门徒。惟有巴拿巴接待他，领他去见使徒（徒 9:26-27）。", en: "When Saul came to Jerusalem and tried to join the disciples, they were afraid of him. But Barnabas took him and brought him to the apostles (Acts 9:26-27)." }
+  - q: { zh: "这一课说，新约有没有记载一套固定的入会程序？", en: "According to this lesson, does the New Testament record a fixed process for joining a church?" }
+    options:
+      - { zh: "没有，各教会的做法不同", en: "No, churches do it differently" }
+      - { zh: "有，必须上满十二次课", en: "Yes, twelve classes are required" }
+      - { zh: "有，必须由使徒亲自批准", en: "Yes, an apostle must approve it" }
+    answer: 0
+    explain: { zh: "这一课说，新约没有记载一套固定的入会程序，各教会的做法不同。有的教会请新朋友上几次课，再公开立约成为会友；有的教会认为受了洗、固定参加聚会和圣餐的人就是会友。", en: "The lesson says the New Testament records no fixed process for joining, and churches do it differently. Some ask newcomers to take a few classes and then make a public covenant as members; others count those who are baptized and regularly attend worship and communion as members." }
 ---
 
 ## 加添到一个群体里 | Added to a community

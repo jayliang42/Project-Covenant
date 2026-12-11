@@ -40,6 +40,13 @@ check:
       - { zh: "不可叫人小看你年轻，要作信徒的榜样", en: "Let no one despise your youth; be an example" }
     answer: 2
     explain: { zh: "保罗对提摩太说，不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样（提前 4:12）。年轻人也可以带领和服事。", en: "Paul told Timothy to let no one look down on his youth and to be an example to believers in word, conduct, love, faith and purity (1 Timothy 4:12). The young can lead and serve too." }
+  - q: { zh: "诗篇 145:4 说，这代要对那代做什么？", en: "According to Psalm 145:4, what should one generation do for the next?" }
+    options:
+      - { zh: "颂赞神的作为，传扬他的大能", en: "Praise God's works and tell of his power" }
+      - { zh: "把家产一代一代传下去", en: "Pass down the family property" }
+      - { zh: "只讲自己这一代的成就", en: "Speak only of its own achievements" }
+    answer: 0
+    explain: { zh: "诗篇说：“这代要对那代颂赞你的作为，也要传扬你的大能”（诗 145:4）。这一课建议请年长的信徒讲讲神在他们生命中的作为。", en: "The psalm says one generation shall praise God's works to another and declare his mighty acts (Psalm 145:4). The lesson suggests inviting older believers to tell what God has done in their lives." }
 ---
 
 ## 神的家 | God's household

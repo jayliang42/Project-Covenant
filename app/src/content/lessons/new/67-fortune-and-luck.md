@@ -40,6 +40,13 @@ check:
       - { zh: "明年我们做生意一定会赚到钱", en: "Our business will certainly make money next year" }
     answer: 1
     explain: { zh: "雅各书 4:13-15 说，不要说今天明天要往某城去做买卖得利，你们的生命不过是一片云雾；只当说：“主若愿意，我们就可以活着，也可以做这事，或做那事。”", en: "James 4:13-15: do not say you will go to a city and trade and profit, for your life is a vapor; instead say, “If the Lord wills, we will both live, and do this or that.”" }
+  - q: { zh: "这一课说，圣经为什么禁止占卜、观兆这些事？", en: "According to this lesson, why does the Bible forbid divination and omens?" }
+    options:
+      - { zh: "它们把人的信靠从神身上移开", en: "They turn our trust away from God" }
+      - { zh: "因为算命的人收费太高太贵", en: "Fortune-tellers charge too much" }
+      - { zh: "因为它们是外国传来的东西", en: "They came from foreign lands" }
+    answer: 0
+    explain: { zh: "这一课说，圣经禁止这些事，原因是它们把人的信靠从神身上转移开。神愿意我们直接到他面前，带着信任来求问他。", en: "The lesson says the Bible forbids these things because they turn people's trust away from God. God wants us to come straight to him and ask him with trust." }
 ---
 
 ## 想知道明天 | Wanting to know tomorrow

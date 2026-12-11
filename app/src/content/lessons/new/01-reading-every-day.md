@@ -42,6 +42,13 @@ check:
       - { zh: "从这卷书的第一章重新开始读起", en: "Start the book again from chapter one" }
     answer: 0
     explain: { zh: "这一课说，读经是为了认识神，读经计划只是一个帮助，所以漏了几天就从今天接着读。", en: "The lesson says we read the Bible to know God and a reading plan is only a help, so after missing a few days you simply carry on from today." }
+  - q: { zh: "这一课建议，还没选好第一卷书的人可以从哪里开始？", en: "If you have not chosen a first book, where does this lesson suggest starting?" }
+    options:
+      - { zh: "马可福音或腓立比书", en: "Mark or Philippians" }
+      - { zh: "利未记或民数记", en: "Leviticus or Numbers" }
+      - { zh: "启示录或但以理书", en: "Revelation or Daniel" }
+    answer: 0
+    explain: { zh: "这一课建议，可以从《马可福音》（共 16 章，每天半章，一个月读完）或《腓立比书》开始。这条路径的“读完一卷福音书”单元也带着读马可福音。", en: "The lesson suggests starting with Mark (16 chapters, half a chapter a day, finished in a month) or with Philippians. This path's unit on reading a Gospel also takes you through Mark." }
 further:
   - label: { zh: "读经工具箱：归纳法、文体与常见误区", en: "Bible Reading Toolkit: Method, Genres & Pitfalls" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md

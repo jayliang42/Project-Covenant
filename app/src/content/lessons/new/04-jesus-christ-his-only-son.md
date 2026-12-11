@@ -41,6 +41,13 @@ check:
       - { zh: "人为自己的错找理由，证明自己对", en: "Making excuses to prove oneself right" }
     answer: 1
     explain: { zh: "称义是神出于恩典、像法官一样作出的宣告：因着基督所成就的工，信靠他的人不再被定罪（罗 8:1）。", en: "Justification is a verdict God gives by grace, as a judge would. Because of what Christ has done, those who trust him are no longer condemned (Romans 8:1)." }
+  - q: { zh: "拿先斯的贵格利说“凡他没有取的，他就没有医治”，是在回答哪一种说法？", en: "Gregory of Nazianzus said that what Christ did not take on, he did not heal. What teaching was he answering?" }
+    options:
+      - { zh: "耶稣有人的身体，却没有人的心智", en: "That Jesus had a human body but no human mind" }
+      - { zh: "耶稣只是一位好老师，并不是神", en: "That Jesus was only a good teacher and not God" }
+      - { zh: "耶稣在十字架上并没有真的死去", en: "That Jesus did not really die on the cross" }
+    answer: 0
+    explain: { zh: "这一课说，4 世纪有人教导耶稣有人的身体，却没有人的心智。贵格利回答：“凡他没有取的，他就没有医治。”基督要医治整个人，就取了完整的人性。", en: "The lesson says that in the fourth century some taught that Jesus had a human body but no human mind. Gregory answered that what he did not take on, he did not heal: to heal the whole person, Christ took on a whole human nature." }
 further:
   - label: { zh: "使徒信经双语导读", en: "Apostles' Creed (Bilingual Guide)" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md

@@ -40,6 +40,13 @@ check:
       - { zh: "各传统理解不同，有的版本改写或略去", en: "Traditions differ; some versions reword or omit it" }
     answer: 2
     explain: { zh: "天主教和东正教认为基督释放了在他以前的义人；加尔文把它理解为基督在十字架上所受的痛苦；美国圣公会 1979 年的公祷书改作“降到死人那里”。", en: "Catholics and Orthodox hold that Christ freed the righteous who had died before him; Calvin understood it as Christ's suffering on the cross; the Episcopal Church's 1979 Book of Common Prayer says “descended to the dead.”" }
+  - q: { zh: "耶稣升天的时候，天使说他将来会怎样？", en: "When Jesus ascended, what did the angels say he would do?" }
+    options:
+      - { zh: "怎样往天上去，还要怎样来", en: "Come back the same way he went" }
+      - { zh: "从此不会再回到地上来", en: "Never come back to earth" }
+      - { zh: "只会在门徒的梦中出现", en: "Appear only in the disciples' dreams" }
+    answer: 0
+    explain: { zh: "耶稣升天的时候，天使对门徒说：“加利利人哪，你们为什么站着望天呢？这离开你们被接升天的耶稣，你们见他怎样往天上去，他还要怎样来”（徒 1:11）。", en: "When Jesus ascended, the angels asked the disciples why they stood looking into the sky, and told them that this Jesus, taken up into heaven, would come back in the same way they saw him go (Acts 1:11)." }
 sources:
   - label: { zh: "《天主教教理》：基督降在阴间（梵蒂冈）", en: "Catechism of the Catholic Church: Christ descended into hell (Vatican)" }
     url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_5/paragraph_1_christ_descended_into_hell.html"

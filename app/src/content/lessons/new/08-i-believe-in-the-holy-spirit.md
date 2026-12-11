@@ -45,6 +45,13 @@ check:
       - { zh: "我们比别人更属灵", en: "That we are more spiritual than others" }
     answer: 0
     explain: { zh: "“圣灵与我们的心同证我们是神的儿女。”所以信徒可以像孩子一样称神为“阿爸！父！”（罗 8:15）。", en: "“The Spirit himself testifies with our spirit that we are children of God.” That is why believers can call God “Abba! Father!” like children (Romans 8:15)." }
+  - q: { zh: "耶稣说要赐下“保惠师”。这一课说这个词是什么意思？", en: "Jesus promised another Counselor. What does this lesson say the word means?" }
+    options:
+      - { zh: "在身边帮助人的那一位", en: "One who comes alongside to help" }
+      - { zh: "专门审判人罪的那一位", en: "One whose work is to condemn sin" }
+      - { zh: "只在旧约时代工作的那一位", en: "One who worked only in Old Testament times" }
+    answer: 0
+    explain: { zh: "耶稣说：“我要求父，父就另外赐给你们一位保惠师，叫他永远与你们同在，就是真理的圣灵”（约 14:16-17）。这一课说，“保惠师”的意思是在身边帮助的那一位。", en: "Jesus said he would ask the Father, who would give them another Counselor to be with them forever, the Spirit of truth (John 14:16-17). The lesson says the word means one who comes alongside to help." }
 further:
   - label: { zh: "使徒信经逐句读", en: "The Apostles’ Creed, Phrase by Phrase" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md

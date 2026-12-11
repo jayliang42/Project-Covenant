@@ -40,6 +40,13 @@ check:
       - { zh: "每年献上一次燔祭", en: "Offer a burnt offering yearly" }
     answer: 1
     explain: { zh: "罗马书 12:1 说，所以弟兄们，我以神的慈悲劝你们，将身体献上，当作活祭，是圣洁的，是神所喜悦的；你们如此事奉乃是理所当然的。整个生活都是敬拜。", en: "Romans 12:1: by the mercies of God, present your bodies a living sacrifice, holy and acceptable to God, which is your reasonable service. All of life becomes worship." }
+  - q: { zh: "罗马的信徒在饮食和守日子上看法不同，保罗劝他们怎样？", en: "When the believers in Rome disagreed about food and special days, what did Paul urge?" }
+    options:
+      - { zh: "接纳信心软弱的，不要彼此论断", en: "Welcome the weak in faith and do not judge" }
+      - { zh: "大家投票，少数一定要服从多数", en: "Vote, and the minority must follow the majority" }
+      - { zh: "把看法不同的人都请出教会", en: "Put everyone who disagrees out of the church" }
+    answer: 0
+    explain: { zh: "罗马的信徒在饮食和守日子上有不同的看法。保罗说：“信心软弱的，你们要接纳，但不要辩论所疑惑的事。”（罗 14:1）。他劝大家不要彼此论断。", en: "The believers in Rome disagreed about food and special days. Paul says to welcome the one who is weak in faith without quarreling over opinions (Romans 14:1), and he urges them not to judge one another." }
 ---
 
 ## 为同胞忧愁 | Grief for his own people

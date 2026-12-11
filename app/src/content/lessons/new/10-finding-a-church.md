@@ -40,6 +40,13 @@ check:
       - { zh: "教堂建筑是否漂亮，设备是否齐全", en: "An attractive, well-equipped building" }
     answer: 1
     explain: { zh: "建筑、人数、音乐风格都可以不同。教会的根基是神的话和耶稣基督的福音。", en: "Buildings, size, and music styles can all vary. A church's foundation is God's word and the gospel of Jesus Christ." }
+  - q: { zh: "这一课建议，去过几次教会以后可以做什么？", en: "What does this lesson suggest doing after visiting a church a few times?" }
+    options:
+      - { zh: "参加一个小组或查经班", en: "Join a small group or Bible study" }
+      - { zh: "马上申请作教会的领袖", en: "Apply at once to be a church leader" }
+      - { zh: "每周换一间教会去试试", en: "Try a different church each week" }
+    answer: 0
+    explain: { zh: "这一课说，去过几次以后，可以试着参加一个小组或查经班。在大聚会里不容易认识人，小组里比较容易建立关系。找到教会以后，也不要一直换来换去。", en: "The lesson says that after a few visits you can try joining a small group or Bible study. It is hard to get to know people in a large service and easier in a small group. Once you find a church, it advises against moving around." }
 further:
   - label: { zh: "教会作为家与使命（双语讲道研读笔记）", en: "Church as Family and Mission (Bilingual Study)" }
     path: Bilingual_Notes/2026-01-04_Sunday_Church_as_Family_and_Mission.md

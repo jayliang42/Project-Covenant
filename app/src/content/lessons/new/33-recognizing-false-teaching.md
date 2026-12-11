@@ -45,6 +45,13 @@ check:
       - { zh: "要求断绝家人朋友，不许向外求证", en: "Demands cutting off family and forbids outside checking" }
     answer: 2
     explain: { zh: "健康的教会欢迎人查证，像庇哩亚人一样“天天考查圣经”（徒 17:11）。", en: "Healthy churches welcome checking, like the Bereans who examined “the Scriptures daily” (Acts 17:11)." }
+  - q: { zh: "庇哩亚人为什么被称赞？", en: "Why are the Bereans commended?" }
+    options:
+      - { zh: "天天考查圣经，查证所听的道", en: "They checked the Scriptures daily" }
+      - { zh: "听见什么新道理都马上相信", en: "They believed every new teaching at once" }
+      - { zh: "从来不和别人讨论信仰", en: "They never discussed faith with anyone" }
+    answer: 0
+    explain: { zh: "这一课说，健康的教会会欢迎人查证。庇哩亚人“天天考查圣经，要晓得这道是与不是”（徒 17:11），这是被称赞的。", en: "The lesson says a healthy church welcomes people checking what they hear. The Bereans examined the Scriptures daily to see whether these things were so (Acts 17:11), and they are commended for it." }
 further:
   - label: { zh: "使徒信经", en: "The Apostles' Creed" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md

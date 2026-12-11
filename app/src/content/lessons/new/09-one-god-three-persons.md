@@ -45,6 +45,13 @@ check:
       - { zh: "有三位神，他们一直合作得很好", en: "Three gods who cooperate well" }
     answer: 1
     explain: { zh: "第一种是三神论，第三种是主后 4 世纪被尼西亚会议否定的亚流派观点。正统信仰坚持神只有一位，又承认父、子、圣灵三个位格。", en: "The first is tritheism, and the third is the Arian view rejected at the Council of Nicaea in the 4th century. Historic Christian faith holds that God is one and confesses three persons: Father, Son, and Spirit." }
+  - q: { zh: "用“水、冰和水蒸气”比喻三位一体，这一课提醒有什么问题？", en: "What problem does this lesson point out with comparing the Trinity to water, ice and steam?" }
+    options:
+      - { zh: "容易把人带到形态论那里去", en: "It can lead people toward modalism" }
+      - { zh: "比喻很准确，没有任何局限", en: "It is exact and has no limits" }
+      - { zh: "会叫人以为有三位神", en: "It makes people think there are three gods" }
+    answer: 0
+    explain: { zh: "这一课说，人常用比喻来讲三位一体，例如水、冰和水蒸气。这些比喻都有局限，有的还会把人带到形态论那里去：以为一位神有时以父的身份出现，有时以子或圣灵的身份出现。", en: "The lesson says people often use analogies such as water, ice and steam for the Trinity. All analogies have limits, and some lead toward modalism: the idea that one God appears sometimes as Father and sometimes as Son or Spirit." }
 further:
   - label: { zh: "父、子与圣灵（双语讲道研读笔记）", en: "The Father, Son, and Spirit (Bilingual Study)" }
     path: Bilingual_Notes/2026-01-21_Wednesday_The_Father_Son_and_Spirit.md

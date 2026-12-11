@@ -40,6 +40,13 @@ check:
       - { zh: "你自己每天不放松的努力", en: "Your own unrelenting daily effort" }
     answer: 1
     explain: { zh: "保罗说，他深信那在你们心里动了善工的，必成全这工，直到耶稣基督的日子（腓 1:6）。成长的主要推动者是神。", en: "Paul was confident that he who began a good work in them would carry it on to completion until the day of Christ Jesus (Philippians 1:6). God is the one who brings growth to completion." }
+  - q: { zh: "这一课路线图的第一步是什么？", en: "What is the first step in this lesson's roadmap?" }
+    options:
+      - { zh: "建立每天读经祷告的习惯", en: "Build a daily habit of Bible reading and prayer" }
+      - { zh: "一个月内读完整本圣经", en: "Read the whole Bible within a month" }
+      - { zh: "先去当小组的带领者", en: "Become a small group leader first" }
+    answer: 0
+    explain: { zh: "这一课说，第一步是每天的根基：先建立每天读一点圣经、祷告的习惯，也明白得救的确据，知道跌倒以后怎样回到神面前。成长需要时间，不必一次学完所有的事。", en: "The lesson says the first step is a daily foundation: build a habit of reading a little Scripture and praying each day, understand the assurance of salvation, and know how to return to God after falling. Growth takes time, and you need not learn everything at once." }
 ---
 
 ## 像婴孩一样渐长 | Growing like a newborn

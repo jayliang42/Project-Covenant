@@ -40,6 +40,13 @@ check:
       - { zh: "叫仆人把他赶走", en: "Had servants drive him off" }
     answer: 0
     explain: { zh: "路加福音 15:20 说，相离还远，他父亲看见，就动了慈心，跑去抱着他的颈项，连连与他亲嘴。父亲没有等儿子说完认错的话。", en: "Luke 15:20: while he was still far off, his father saw him, was moved with compassion, ran, fell on his neck and kissed him. The father did not wait for the son's full confession." }
+  - q: { zh: "主给以弗所教会的话有哪三步？", en: "What three steps are in the Lord's words to the church in Ephesus?" }
+    options:
+      - { zh: "回想、悔改、行起初所行的事", en: "Remember, repent, do the first works" }
+      - { zh: "离开、休息、换一间教会", en: "Leave, rest, change churches" }
+      - { zh: "忍耐、等候、什么都不做", en: "Endure, wait, do nothing" }
+    answer: 0
+    explain: { zh: "主给以弗所教会的话有三步：“应当回想你是从哪里坠落的，并要悔改，行起初所行的事。”（启 2:5）", en: "The Lord's words to the church in Ephesus have three steps: remember from where you have fallen, repent, and do the first works (Revelation 2:5)." }
 ---
 
 ## 起初的爱心 | Your first love

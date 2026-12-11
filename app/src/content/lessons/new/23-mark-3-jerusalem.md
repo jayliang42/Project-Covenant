@@ -45,6 +45,13 @@ check:
       - { zh: "那日子已经过去了", en: "That day has already passed" }
     answer: 1
     explain: { zh: "所以耶稣给门徒的吩咐是“警醒”，没有叫他们推算日期。", en: "So the instruction Jesus gives the disciples is to keep watch. He does not tell them to calculate dates." }
+  - q: { zh: "文士问哪一条诫命是第一要紧的，耶稣怎样回答？", en: "A scribe asked which commandment is the most important. How did Jesus answer?" }
+    options:
+      - { zh: "爱主你的神，也要爱人如己", en: "Love God, and love your neighbor as yourself" }
+      - { zh: "守好安息日，按时到圣殿献祭", en: "Keep the Sabbath and offer sacrifices on time" }
+      - { zh: "按时纳税给凯撒，顺服罗马", en: "Pay taxes to Caesar and obey Rome" }
+    answer: 0
+    explain: { zh: "有一个文士问耶稣，诫命中哪一条是第一要紧的。耶稣回答说：“你要尽心、尽性、尽意、尽力爱主你的神。”其次是“要爱人如己”（可 12:30-31）。", en: "A scribe asked Jesus which commandment is the most important. Jesus answered that we must love the Lord our God with all our heart, soul, mind and strength, and the second is to love our neighbor as ourselves (Mark 12:30-31)." }
 further:
   - label: { zh: "新约时间线", en: "New Testament Timeline" }
     path: Bible_Timeline/New_Testament_Timeline_Bilingual.md

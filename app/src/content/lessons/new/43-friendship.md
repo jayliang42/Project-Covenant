@@ -40,6 +40,13 @@ check:
       - { zh: "说明他不是真朋友", en: "They show he is no friend" }
     answer: 0
     explain: { zh: "朋友出于爱心说的逆耳之言，比仇敌的奉承更可贵。", en: "A friend's hard words spoken in love are worth more than an enemy's flattery." }
+  - q: { zh: "箴言 13:20 说，与谁同行的必得智慧？", en: "According to Proverbs 13:20, whoever walks with whom becomes wise?" }
+    options:
+      - { zh: "与智慧人同行", en: "With the wise" }
+      - { zh: "与有钱人同行", en: "With the rich" }
+      - { zh: "与有名的人同行", en: "With the famous" }
+    answer: 0
+    explain: { zh: "箴言说：“与智慧人同行的，必得智慧；和愚昧人作伴的，必受亏损”（箴 13:20）。保罗也说：“滥交是败坏善行”（林前 15:33）。", en: "Proverbs says whoever walks with the wise becomes wise, and the companion of fools suffers harm (Proverbs 13:20). Paul also says bad company corrupts good character (1 Corinthians 15:33)." }
 sources:
   - label: { zh: "C. S. Lewis《四种爱》（1960，Internet Archive）", en: "C. S. Lewis, The Four Loves (1960, Internet Archive)" }
     url: "https://ia800801.us.archive.org/3/items/fourloves01lewi/fourloves01lewi_hocr.html"

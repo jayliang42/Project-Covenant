@@ -40,6 +40,13 @@ check:
       - { zh: "隐秘的事，好叫我们明白", en: "Secret things, so we may understand" }
     answer: 1
     explain: { zh: "“隐秘的事是属耶和华─我们神的；惟有明显的事是永远属我们和我们子孙的。”", en: "“The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever.”" }
+  - q: { zh: "下面哪一项是这一课建议遇到难懂经文时的做法？", en: "Which of these does this lesson suggest when a passage is hard to understand?" }
+    options:
+      - { zh: "读上下文的前后几节", en: "Read the verses around it" }
+      - { zh: "跳过这卷书，以后不再读", en: "Skip the book and never read it again" }
+      - { zh: "认定那一段经文写错了", en: "Decide the passage is a mistake" }
+    answer: 0
+    explain: { zh: "这一课建议看上下文：把前后几节、整章读一遍，很多难处在上下文里就清楚了。也可以先祷告，用经文解释经文，请教别人，把问题记下来。", en: "The lesson suggests reading the context: read the verses around it and the whole chapter, and many difficulties become clear. You can also pray first, let Scripture explain Scripture, ask others, and write down your questions." }
 ---
 
 ## 看不懂是正常的 | Not understanding is normal

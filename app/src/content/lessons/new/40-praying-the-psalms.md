@@ -40,6 +40,13 @@ check:
       - { zh: "诗人放弃祷告，从此再也不求神了", en: "The psalmist gives up praying and never asks God again" }
     answer: 1
     explain: { zh: "见诗篇 13:5。哀歌常常从诉苦开始，转向信靠。", en: "See Psalm 13:5. Laments often begin with complaint and turn toward trust." }
+  - q: { zh: "这一课建议用诗篇祷告时，读到触动你的一节以后做什么？", en: "When praying the Psalms, what does this lesson suggest doing with a verse that touches you?" }
+    options:
+      - { zh: "用自己的话把它祷告出来", en: "Pray it in your own words" }
+      - { zh: "一次读完整卷诗篇才算数", en: "Read the whole book or it doesn't count" }
+      - { zh: "只默读，不可以读出声音", en: "Read silently and never aloud" }
+    answer: 0
+    explain: { zh: "这一课建议：选一篇诗篇，慢慢读，留意哪一节触动你，再用自己的话祷告出来。例如读到“耶和华是我的牧者”，可以说：“主啊，你是我的牧者。”不必一次读完，一节、两节就够了。", en: "The lesson suggests choosing a psalm, reading slowly, noticing which verse touches you, and praying it in your own words. For example, after reading that the LORD is my shepherd, you can say, Lord, you are my shepherd. One or two verses are enough." }
 sources:
   - label: { zh: "朋霍费尔《团契生活》和《圣经的祷告书》（朋霍费尔全集第 5 卷，Fortress Press）", en: "Bonhoeffer, Life Together and Prayerbook of the Bible (Dietrich Bonhoeffer Works, vol. 5, Fortress Press)" }
     url: "https://fortresspress.com/store/productgroup/469/Life-Together-and-Prayerbook-of-the-Bible"

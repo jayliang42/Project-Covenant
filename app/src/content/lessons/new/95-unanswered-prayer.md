@@ -40,6 +40,13 @@ check:
       - { zh: "不要一直麻烦神", en: "Don't bother God" }
     answer: 0
     explain: { zh: "路加福音 18:1 说，耶稣设一个比喻，是要人常常祷告，不可灰心。不义的官尚且因寡妇常来求而为她伸冤，何况爱我们的神（18:6-7）。", en: "Luke 18:1: Jesus told a parable so they would always pray and not lose heart. If an unjust judge granted a persistent widow justice, how much more will the God who loves us (18:6-7)." }
+  - q: { zh: "耶稣在客西马尼园求父把杯撤去，最后怎样说？", en: "In Gethsemane Jesus asked the Father to remove the cup. What did he say in the end?" }
+    options:
+      - { zh: "只要成就你的意思", en: "Let your will be done" }
+      - { zh: "一定要成就我的意思", en: "My will must be done" }
+      - { zh: "如果不撤去我就不去", en: "If you don't remove it I won't go" }
+    answer: 0
+    explain: { zh: "耶稣在客西马尼园祷告：“父啊！你若愿意，就把这杯撤去；然而，不要成就我的意思，只要成就你的意思”（路 22:42）。这一课说，父没有把杯撤去。", en: "In Gethsemane Jesus prayed, Father, if you are willing, remove this cup from me; yet let your will be done, and not mine (Luke 22:42). The lesson notes that the Father did not remove the cup." }
 ---
 
 ## 圣经里也有人问“要到几时” | People in Scripture asked “How long?”

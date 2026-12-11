@@ -40,6 +40,13 @@ check:
       - { zh: "说话越尖锐，越能说服外人", en: "The sharper the words, the more they persuade" }
     answer: 1
     explain: { zh: "歌罗西书 4:6 说，你们的言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人。和气又有味道的话，对外人也有吸引力。", en: "Colossians 4:6: let your speech always be gracious, seasoned with salt, so you know how to answer each person. Kind and thoughtful words draw outsiders in." }
+  - q: { zh: "保罗说，无论做什么，都要怎样？", en: "What does Paul say to do in whatever we do?" }
+    options:
+      - { zh: "奉主耶稣的名，借着他感谢父神", en: "Do it in the name of the Lord Jesus, giving thanks" }
+      - { zh: "先想想这件事对自己有没有好处", en: "First think about whether it benefits ourselves" }
+      - { zh: "要做给别人看，好得着人的称赞", en: "Do it to be seen and praised by others" }
+    answer: 0
+    explain: { zh: "保罗说：“无论做什么，或说话或行事，都要奉主耶稣的名，借着他感谢父神。”（西 3:17）", en: "Paul says that whatever they do, in word or deed, they should do it all in the name of the Lord Jesus, giving thanks to God the Father through him (Colossians 3:17)." }
 ---
 
 ## 思念上面的事 | Set your mind on things above

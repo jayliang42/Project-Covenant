@@ -40,6 +40,13 @@ check:
       - { zh: "说明人死后会轮回，转世再来", en: "To teach that people are reborn after death" }
     answer: 0
     explain: { zh: "帖撒罗尼迦前书 4:13 说，论到睡了的人，不愿意弟兄们不知道，恐怕你们忧伤，像那些没有指望的人一样。保罗接着讲复活的盼望（4:14-17）。", en: "1 Thessalonians 4:13: Paul did not want them ignorant about those who sleep, lest they grieve like those without hope. He then speaks of the resurrection hope (4:14-17)." }
+  - q: { zh: "帖撒罗尼迦前书 5 章说，神在基督耶稣里向我们所定的旨意是什么？", en: "According to 1 Thessalonians 5, what is God's will for us in Christ Jesus?" }
+    options:
+      - { zh: "常常喜乐，不住祷告，凡事谢恩", en: "Rejoice always, pray constantly, give thanks in everything" }
+      - { zh: "多赚钱财，多置产业，多享福气", en: "Earn more, own more, enjoy more" }
+      - { zh: "远离众人，独自修行，不再说话", en: "Withdraw from people, live alone, stop speaking" }
+    answer: 0
+    explain: { zh: "信的最后是一连串简短的劝勉：“要常常喜乐，不住地祷告，凡事谢恩；因为这是神在基督耶稣里向你们所定的旨意。”（帖前 5:16-18）", en: "The letter ends with short exhortations: rejoice always, pray without ceasing, and give thanks in everything, for this is God's will in Christ Jesus for you (1 Thessalonians 5:16-18)." }
 ---
 
 ## 一个受苦的年轻教会 | A young church under pressure

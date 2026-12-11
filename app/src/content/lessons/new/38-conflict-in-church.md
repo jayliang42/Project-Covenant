@@ -40,6 +40,13 @@ check:
       - { zh: "不告诉任何人，自己默默忍下去", en: "Tell no one and endure it" }
     answer: 0
     explain: { zh: "马太福音 18 章的步骤是为一般的得罪和误会准备的。遇到虐待和危险，先保护人的安全。", en: "The steps in Matthew 18 are meant for ordinary offences and misunderstandings. Where there is abuse or danger, protecting people comes first." }
+  - q: { zh: "保罗和巴拿巴为马可起了争论以后，保罗和马可的关系后来怎样？", en: "After Paul and Barnabas argued over Mark, what later happened between Paul and Mark?" }
+    options:
+      - { zh: "后来修复了", en: "It was mended" }
+      - { zh: "一生再也没有来往", en: "They never spoke again" }
+      - { zh: "马可后来离开了信仰", en: "Mark later left the faith" }
+    answer: 0
+    explain: { zh: "保罗和巴拿巴为了要不要带马可同去，起了争论，甚至彼此分开（徒 15:39）。这一课说，保罗和马可的关系后来也修复了。保罗晚年写信说：“你来的时候，要把马可带来，因为他在传道的事上于我有益处”（提后 4:11）。", en: "Paul and Barnabas disagreed so sharply over taking Mark that they parted ways (Acts 15:39). The lesson says Paul and Mark's relationship was later mended. Late in life Paul wrote asking Timothy to bring Mark, because he was useful for the ministry (2 Timothy 4:11)." }
 ---
 
 ## 连使徒也有矛盾 | Even apostles had conflicts

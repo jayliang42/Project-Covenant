@@ -40,6 +40,13 @@ check:
       - { zh: "果子", en: "The fruit" }
     answer: 0
     explain: { zh: "耶稣说：我是葡萄树，你们是枝子；常在我里面的，我也常在他里面，这人就多结果子，因为离了我，你们就不能做什么（约 15:5）。父是栽培的人（15:1）。", en: "Jesus said, I am the vine, you are the branches; whoever remains in me bears much fruit, for apart from me you can do nothing (John 15:5). The Father is the gardener (15:1)." }
+  - q: { zh: "耶稣说，一粒麦子若是落在地里死了，会怎样？", en: "Jesus said that if a grain of wheat falls into the earth and dies, what happens?" }
+    options:
+      - { zh: "就结出许多子粒来", en: "It bears much fruit" }
+      - { zh: "就永远消失不见了", en: "It is gone for good" }
+      - { zh: "就长成一棵大树", en: "It grows into a tall tree" }
+    answer: 0
+    explain: { zh: "耶稣说：“一粒麦子不落在地里死了，仍旧是一粒，若是死了，就结出许多子粒来。”（约 12:24）", en: "Jesus said that a grain of wheat stays a single grain unless it falls into the earth and dies; if it dies, it bears much fruit (John 12:24)." }
 ---
 
 ## 拉撒路：复活在我 | Lazarus: I am the resurrection

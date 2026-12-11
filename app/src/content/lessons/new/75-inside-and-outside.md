@@ -40,6 +40,13 @@ check:
       - { zh: "外面", en: "The outside" }
     answer: 1
     explain: { zh: "耶稣责备法利赛人洗净杯盘的外面，里面却盛满了勒索和放荡，说要先洗净杯盘的里面，好叫外面也干净了（太 23:25-26）。", en: "Jesus rebuked the Pharisees for cleaning the outside of the cup while the inside was full of greed, telling them to clean the inside first so the outside may also be clean (Matthew 23:25-26)." }
+  - q: { zh: "这一课说，表里如一的意思是什么？", en: "According to this lesson, what does being the same inside and out mean?" }
+    options:
+      - { zh: "不必假装，诚实地承认软弱", en: "No pretending; admitting weakness openly" }
+      - { zh: "在人前一定要显得完美", en: "Always looking perfect in front of others" }
+      - { zh: "暗中怎样都可以，只要人前好", en: "Anything goes in private if we look good in public" }
+    answer: 0
+    explain: { zh: "这一课说，表里如一的意思是不必假装：在神面前和在人面前，都可以诚实地承认自己的软弱，让神从里面改变我们。", en: "The lesson says being the same inside and out means we need not pretend: before God and before people we can openly admit our weakness and let God change us from within." }
 ---
 
 ## 为了让人看见 | To be seen by others

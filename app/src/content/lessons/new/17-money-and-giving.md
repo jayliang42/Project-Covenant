@@ -45,6 +45,13 @@ check:
       - { zh: "所有教会都认为奉献完全不重要，可有可无", en: "All churches think giving unimportant and optional" }
     answer: 0
     explain: { zh: "两种看法都同意哥林多后书 9:7 的原则：各人随本心所酌定的给，不要勉强。", en: "Both views accept the principle of 2 Corinthians 9:7: each should give as he has decided in his heart, without compulsion." }
+  - q: { zh: "耶稣说穷寡妇投的两个小钱比众人还多，为什么？", en: "Why did Jesus say the poor widow's two small coins were more than everyone else's gifts?" }
+    options:
+      - { zh: "她是在不足的时候给的", en: "She gave out of her poverty" }
+      - { zh: "她的钱币比别人的值钱", en: "Her coins were worth more" }
+      - { zh: "她每天都来投钱", en: "She gave every day" }
+    answer: 0
+    explain: { zh: "耶稣看见一个穷寡妇投了两个小钱，就说她所投的比众人还多，因为别人是有余才给，她是在不足的时候给（路 21:3-4）。", en: "Jesus saw a poor widow put in two small coins and said she had put in more than all the others, because they gave out of their abundance and she gave out of her poverty (Luke 21:3-4)." }
 further:
   - label: { zh: "登山宝训", en: "The Sermon on the Mount" }
     path: Bible_Timeline/Sermon_on_the_Mount_Bilingual.md

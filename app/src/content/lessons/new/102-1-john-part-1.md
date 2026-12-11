@@ -40,6 +40,13 @@ check:
       - { zh: "若遵守他的诫命", en: "If we keep his commands" }
     answer: 2
     explain: { zh: "约翰一书 2:3 说，我们若遵守他的诫命，就晓得是认识他。认识神会在生活中显出来，他的命令里头一条就是彼此相爱（2:7-10）。", en: "1 John 2:3: we know that we know him if we keep his commands. Knowing God shows in life, and his chief command is to love one another (2:7-10)." }
+  - q: { zh: "约翰说“不要爱世界”，这里的“世界”指什么？", en: "When John says not to love the world, what does “the world” mean here?" }
+    options:
+      - { zh: "与神对立的那一套价值", en: "The set of values opposed to God" }
+      - { zh: "神所造的山川草木和大自然", en: "The mountains, plants and natural world God made" }
+      - { zh: "世上所有的人和他们的家", en: "All the people in the world and their families" }
+    answer: 0
+    explain: { zh: "约翰说：“不要爱世界和世界上的事”（约壹 2:15）。这一课说，这里的“世界”指的是与神对立的那一套价值：肉体的情欲、眼目的情欲，并今生的骄傲。", en: "John says not to love the world or the things in the world (1 John 2:15). The lesson says “the world” here means the set of values opposed to God: the desire of the flesh, the desire of the eyes, and the pride of life." }
 ---
 
 ## 这封信的背景 | About this letter

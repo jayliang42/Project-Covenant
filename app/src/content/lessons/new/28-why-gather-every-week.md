@@ -45,6 +45,13 @@ check:
       - { zh: "吃饭聊天，各人自由分享", en: "A meal and open conversation" }
     answer: 0
     explain: { zh: "今天各教会崇拜的形式不同，但很多都保留了这几个部分。", en: "Churches today worship in different forms, but many keep these same parts." }
+  - q: { zh: "游斯丁说，选在这一天聚会的原因之一是什么？", en: "According to Justin, what is one reason Christians met on that day?" }
+    options:
+      - { zh: "这是耶稣从死里复活的日子", en: "It was the day Jesus rose from the dead" }
+      - { zh: "这天是罗马皇帝规定的假日", en: "The emperor had made it a holiday" }
+      - { zh: "这天市场关门，大家都有空", en: "Markets closed and everyone was free" }
+    answer: 0
+    explain: { zh: "这一课说，游斯丁说明选在这一天的原因：这是神开始创造世界的第一日，也是耶稣基督从死里复活的日子。", en: "The lesson says Justin explained why they met on that day: it was the first day, when God began to create the world, and the day Jesus Christ rose from the dead." }
 further:
   - label: { zh: "主祷文", en: "The Lord's Prayer" }
     path: Bible_Timeline/Lords_Prayer_Bilingual.md

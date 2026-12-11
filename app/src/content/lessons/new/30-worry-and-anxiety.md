@@ -45,6 +45,13 @@ check:
       - { zh: "考试前一天晚上有点紧张，睡不太着", en: "Some nerves and trouble sleeping the night before an exam" }
     answer: 1
     explain: { zh: "寻求专业帮助并不表示信心不够。如果有伤害自己的念头，要马上联系当地的紧急服务或危机热线，并告诉一个信得过的人。", en: "Seeking professional help is not a sign of weak faith. If you have thoughts of harming yourself, contact local emergency services or a crisis line right away, and tell someone you trust." }
+  - q: { zh: "这一课建议“分开能做的和不能做的”，意思是什么？", en: "This lesson suggests separating what we can do from what we cannot. What does that mean?" }
+    options:
+      - { zh: "能做的去做，做不了的交给神", en: "Do what you can; give the rest to God" }
+      - { zh: "只做容易的，难的就不去管", en: "Do the easy things and ignore the hard ones" }
+      - { zh: "什么都不做，全部交给别人", en: "Do nothing and leave it all to others" }
+    answer: 0
+    explain: { zh: "这一课建议：今天能做的一步，就去做；做不了的，用祷告交给神。耶稣也说：“一天的难处一天当就够了。”（太 6:34）", en: "The lesson suggests taking the step you can take today and handing what you cannot do to God in prayer. Jesus also said each day has enough trouble of its own (Matthew 6:34)." }
 ---
 
 ## 圣经里的忧虑 | Worry in the Bible

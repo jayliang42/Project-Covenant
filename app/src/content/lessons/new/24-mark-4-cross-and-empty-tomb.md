@@ -45,6 +45,13 @@ check:
       - { zh: "最早的两部全本希腊文抄本没有这一段", en: "The two earliest complete Greek manuscripts lack it" }
     answer: 2
     explain: { zh: "4 世纪的西奈抄本和梵蒂冈抄本都停在 16:8。绝大多数较晚的抄本有这一段。耶稣复活这件事，四福音和保罗书信都有记载，不依赖这几节。", en: "Codex Sinaiticus and Codex Vaticanus, both from the 4th century, stop at 16:8. The great majority of later manuscripts include the passage. The resurrection itself is attested in all four Gospels and in Paul's letters and does not depend on these verses." }
+  - q: { zh: "空坟墓那里穿白袍的少年人，叫妇女们去告诉谁？", en: "At the empty tomb, whom did the young man in white tell the women to tell?" }
+    options:
+      - { zh: "他的门徒和彼得", en: "His disciples and Peter" }
+      - { zh: "大祭司和公会", en: "The high priest and the council" }
+      - { zh: "彼拉多和兵丁", en: "Pilate and the soldiers" }
+    answer: 0
+    explain: { zh: "那少年人说：“你们可以去告诉他的门徒和彼得”（可 16:7）。这一课说，彼得刚刚三次不认主，这里特别提到他的名字。", en: "The young man said to go and tell his disciples and Peter (Mark 16:7). The lesson says Peter had just denied Jesus three times, and here he is named." }
 further:
   - label: { zh: "复活与早期见证", en: "The Resurrection and Early Testimony" }
     path: Bible_Timeline/复活与早期见证_文本史与历史研究边界.md

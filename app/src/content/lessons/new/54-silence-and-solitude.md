@@ -40,6 +40,13 @@ check:
       - { zh: "在后来的地震和火焰之中", en: "In the earthquake and the fire that followed" }
     answer: 0
     explain: { zh: "列王纪上 19:11-12 说，耶和华从那里经过，有烈风大作、崩山碎石，耶和华却不在风中；风后地震，也不在其中；地震后有火，也不在火中；火后有微小的声音。神常在安静中说话。", en: "1 Kings 19:11-12: a great wind tore the mountains, but Yahweh was not in the wind; then an earthquake and a fire, but he was not in them; after the fire came a still small voice. God often speaks in quiet." }
+  - q: { zh: "诗篇 131 篇用什么比喻在神面前的安静？", en: "What picture does Psalm 131 use for being quiet before God?" }
+    options:
+      - { zh: "断过奶的孩子在母亲怀中", en: "A weaned child with its mother" }
+      - { zh: "在沙漠中独行的旅人", en: "A traveler alone in a desert" }
+      - { zh: "在山顶守望的哨兵", en: "A watchman on a mountaintop" }
+    answer: 0
+    explain: { zh: "诗人说：“我的心平稳安静，好像断过奶的孩子在他母亲的怀中”（诗 131:2）。这一课说，安静是在神面前安歇，好像孩子在母亲怀里。", en: "The psalmist says he has calmed and quieted his soul like a weaned child with its mother (Psalm 131:2). The lesson says quiet is resting before God, like a child in its mother's arms." }
 ---
 
 ## 耶稣怎样独处 | How Jesus withdrew

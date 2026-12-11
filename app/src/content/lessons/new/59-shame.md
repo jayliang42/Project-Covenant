@@ -40,6 +40,13 @@ check:
       - { zh: "要她先去圣殿献上赎罪祭再说", en: "Told her to offer a sin offering at the temple first" }
     answer: 0
     explain: { zh: "那女人在法利赛人西门家里用眼泪湿耶稣的脚。西门心里轻看她，耶稣却对她说：“你的罪赦免了”，又说她的信救了她，叫她平平安安地回去（路 7:48, 50）。", en: "A woman wet Jesus' feet with her tears at Simon the Pharisee's house. Simon looked down on her, but Jesus said, “Your sins are forgiven,” and “Your faith has saved you. Go in peace” (Luke 7:48, 50)." }
+  - q: { zh: "这一课说，罪疚感和羞耻感有什么不同？", en: "According to this lesson, how does guilt differ from shame?" }
+    options:
+      - { zh: "罪疚针对一件事，羞耻针对整个人", en: "Guilt is about an act; shame is about the whole person" }
+      - { zh: "罪疚只有大人有，羞耻只有小孩有", en: "Only adults feel guilt; only children feel shame" }
+      - { zh: "两者完全一样，没有任何分别", en: "They are the same with no difference" }
+    answer: 0
+    explain: { zh: "这一课说，罪疚感常常针对一件事：“我做错了。”羞耻感常常针对整个人：“我这个人不好，不配被爱。”罪疚感可以带我们去认罪。", en: "The lesson says guilt usually focuses on an act: I did something wrong. Shame usually focuses on the whole person: I am bad and not worth loving. Guilt can lead us to confess." }
 ---
 
 ## 罪疚和羞耻 | Guilt and shame

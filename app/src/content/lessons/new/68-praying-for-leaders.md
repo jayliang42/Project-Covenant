@@ -40,6 +40,13 @@ check:
       - { zh: "甘心乐意，作群羊的榜样，不辖制人", en: "Willingly, as examples, not domineering" }
     answer: 2
     explain: { zh: "彼得前书 5:2-3 说，长老要牧养群羊，按着神旨意照管他们，不是出于勉强，乃是出于甘心；不是为贪财，乃是出于乐意；不是辖制所托付的，乃是作群羊的榜样。", en: "1 Peter 5:2-3: elders are to shepherd the flock willingly and eagerly, as God wants, without greed for gain, setting an example for those entrusted to them instead of lording it over them." }
+  - q: { zh: "这一课说，对带领者有意见时，可以先怎样做？", en: "According to this lesson, what can you do first when you have concerns about a leader?" }
+    options:
+      - { zh: "先祷告，再私下温和地说明", en: "Pray first, then speak privately and gently" }
+      - { zh: "在群组里公开地批评他们", en: "Criticize them openly in the group chat" }
+      - { zh: "从此不再参加聚会", en: "Stop attending altogether" }
+    answer: 0
+    explain: { zh: "这一课说，对带领者有意见时，可以先祷告，再私下温和地说明。如果遇到的是控制、欺骗或伤害，就要寻求帮助。", en: "The lesson says that when you have concerns about a leader, you can pray first and then speak to them privately and gently. If you meet control, deception or harm, seek help." }
 ---
 
 ## 保罗请人为他祷告 | Paul asked for prayer

@@ -40,6 +40,13 @@ check:
       - { zh: "主", en: "The Lord" }
     answer: 2
     explain: { zh: "保罗说，他初次申诉时没有人前来帮助，竟都离弃了他；惟有主站在他旁边，加给他力量（提后 4:16-17）。他也求神不要把这罪归给离弃他的人。", en: "Paul said that at his first defense no one stood with him and all deserted him, but the Lord stood by him and strengthened him (2 Timothy 4:16-17). He asked that it not be counted against them." }
+  - q: { zh: "大卫在诗篇 55 篇说，要把重担怎样？", en: "In Psalm 55, what does David say to do with our burden?" }
+    options:
+      - { zh: "卸给耶和华", en: "Cast it on the LORD" }
+      - { zh: "推给背叛他的人", en: "Push it onto the betrayer" }
+      - { zh: "自己一个人扛", en: "Carry it alone" }
+    answer: 0
+    explain: { zh: "大卫在同一篇诗篇里说：“你要把你的重担卸给耶和华，他必抚养你”（诗 55:22）。这一课说，被背叛的痛，耶稣亲身尝过，我们可以带着这份痛来到他面前。", en: "In the same psalm David says to cast your burden on the LORD, and he will sustain you (Psalm 55:22). The lesson says Jesus himself knew the pain of betrayal, and we can bring that pain to him." }
 ---
 
 ## 知己的朋友 | A familiar friend

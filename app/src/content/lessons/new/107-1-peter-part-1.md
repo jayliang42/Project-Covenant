@@ -40,6 +40,13 @@ check:
       - { zh: "金银财物", en: "Silver and gold" }
     answer: 1
     explain: { zh: "彼得前书 1:18-19 说，你们得赎，不是凭着能坏的金银等物，乃是凭着基督的宝血，如同无瑕疵、无玷污的羔羊之血。", en: "1 Peter 1:18-19: you were redeemed with the precious blood of Christ, a price beyond perishable silver or gold, like that of a lamb without blemish." }
+  - q: { zh: "彼得劝信徒像什么一样爱慕纯净的灵奶？", en: "Peter urges believers to long for pure spiritual milk like what?" }
+    options:
+      - { zh: "才生的婴孩爱慕奶一样", en: "As newborn babies long for milk" }
+      - { zh: "口渴的鹿切慕溪水一样", en: "As a thirsty deer longs for streams" }
+      - { zh: "饥饿的人寻找粮食一样", en: "As hungry people look for bread" }
+    answer: 0
+    explain: { zh: "彼得说：“就要爱慕那纯净的灵奶，像才生的婴孩爱慕奶一样，叫你们因此渐长，以致得救”（彼前 2:2）。这一课说，信徒也要天天亲近神的话。", en: "Peter says to long for pure spiritual milk, like newborn babies, so that by it you may grow up to salvation (1 Peter 2:2). The lesson says believers need to come to God's word daily." }
 ---
 
 ## 这封信的背景 | About this letter

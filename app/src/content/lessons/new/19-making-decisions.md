@@ -45,6 +45,13 @@ check:
       - { zh: "事先做计划表明人缺少信心", en: "Planning ahead shows a lack of faith" }
     answer: 0
     explain: { zh: "圣经鼓励人向别人请教。成熟的信徒、了解你的家人和有经验的人，都可能看到你没有看到的地方。", en: "Scripture encourages people to seek advice. Mature believers, family who know you, and people with experience may see what you have missed." }
+  - q: { zh: "这一课说，做决定的第一步是什么？", en: "According to this lesson, what is the first step in making a decision?" }
+    options:
+      - { zh: "看圣经对这件事有没有明确的教导", en: "See whether the Bible clearly teaches about it" }
+      - { zh: "先求神给一个特别的梦或记号", en: "Ask God for a special dream or sign" }
+      - { zh: "先问问自己心里最想要什么", en: "Ask yourself what you want most" }
+    answer: 0
+    explain: { zh: "这一课说，做决定的第一步，是看这件事圣经有没有明确的教导。如果一个选择需要你撒谎、欺骗或伤害人，就不必再问它是不是神的带领。", en: "The lesson says the first step is to see whether the Bible clearly teaches about the matter. If a choice requires you to lie, cheat or harm someone, there is no need to ask whether it is God's leading." }
 further:
   - label: { zh: "读经工具箱", en: "Bible Reading Toolkit" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md

@@ -45,6 +45,13 @@ check:
       - { zh: "改革宗说必蒙保守；信义宗、卫斯理宗和天主教说可能离弃", en: "Reformed say kept to the end; Lutheran, Wesleyan and Catholic say one may fall away" }
     answer: 2
     explain: { zh: "这是教会里长期存在的分歧。各方都同意两点：救恩出于神的恩典，信徒要继续信靠基督。", en: "This is a long-standing disagreement in the church. All sides agree on two points: salvation comes from God's grace, and believers are to keep trusting Christ." }
+  - q: { zh: "这一课说，确据最终要建立在什么上面？", en: "According to this lesson, what should assurance finally rest on?" }
+    options:
+      - { zh: "神说过的话", en: "What God has said" }
+      - { zh: "当天的感觉", en: "How we feel that day" }
+      - { zh: "别人的评价", en: "What others think of us" }
+    answer: 0
+    explain: { zh: "这一课说，确据建立在神的应许、圣灵的见证和生命的改变上面。感觉最不稳定，同一个人今天觉得很有把握，明天可能觉得很远，所以确据要建立在神说过的话上面。", en: "The lesson says assurance rests on God's promises, the Spirit's witness and a changed life. Feelings are the least steady: the same person may feel sure today and far away tomorrow, so assurance should rest on what God has said." }
 further:
   - label: { zh: "第一步", en: "First Steps" }
     path: Bible_Timeline/First_Steps_Bilingual.md

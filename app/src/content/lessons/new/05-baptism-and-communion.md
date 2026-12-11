@@ -42,6 +42,13 @@ check:
       - { zh: "一栋有尖顶和彩色玻璃窗的建筑物", en: "A building with a steeple and stained glass" }
     answer: 1
     explain: { zh: "教堂是建筑，教会是人。教会是一群蒙恩的罪人，他们聚在基督的话语和圣礼周围，彼此建造。", en: "A church building is a building, and the church is people. It is a company of forgiven sinners who gather around Christ's word and sacraments and build one another up." }
+  - q: { zh: "这一课用烧红的炭说明什么？", en: "What does this lesson use glowing coals to show?" }
+    options:
+      - { zh: "信徒需要和别的信徒在一起", en: "Believers need to be with other believers" }
+      - { zh: "信仰靠个人的热心，不必聚会", en: "Faith depends on personal zeal, so gathering is unnecessary" }
+      - { zh: "信主的热心过一阵子总会冷掉", en: "Zeal for the faith always cools after a while" }
+    answer: 0
+    explain: { zh: "这一课说，炉子里烧红的炭挤在一起能保持热度，单独夹出来放在地上，很快就凉了。新约里许多“彼此”的命令，只有在实际的教会生活里才能做到。", en: "The lesson says glowing coals kept together in a stove stay hot, while one taken out and set on the ground soon cools. The New Testament's many “one another” commands can only be lived out in actual church life." }
 further:
   - label: { zh: "教会作为神的家与使命（双语讲道研读笔记）", en: "Church as Family and Mission" }
     path: Bilingual_Notes/2026-01-04_Sunday_Church_as_Family_and_Mission.md

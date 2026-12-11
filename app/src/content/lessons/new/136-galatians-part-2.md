@@ -40,6 +40,13 @@ check:
       - { zh: "财富", en: "Wealth" }
     answer: 1
     explain: { zh: "加拉太书 5:22-23 说，圣灵所结的果子，就是仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制。", en: "Galatians 5:22-23: the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness and self-control." }
+  - q: { zh: "保罗说，信徒蒙召得自由，这自由应当怎样用？", en: "Paul says believers are called to freedom. How should they use it?" }
+    options:
+      - { zh: "用爱心互相服事", en: "To serve one another in love" }
+      - { zh: "放纵自己的情欲", en: "To indulge their own desires" }
+      - { zh: "想做什么就做什么", en: "To do whatever they want" }
+    answer: 0
+    explain: { zh: "保罗说：“弟兄们，你们蒙召是要得自由，只是不可将你们的自由当作放纵情欲的机会，总要用爱心互相服事。”（加 5:13）", en: "Paul says they were called to freedom. They must not use that freedom as an opportunity for the flesh; through love they should serve one another (Galatians 5:13)." }
 ---
 
 ## 不是奴仆，乃是儿子 | No longer a slave, but a son

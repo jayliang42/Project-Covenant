@@ -40,6 +40,13 @@ check:
       - { zh: "知识叫人自高自大，爱心能造就人", en: "Knowledge puffs up; love builds up" }
     answer: 2
     explain: { zh: "保罗在讨论祭偶像之物时说，知识是叫人自高自大，惟有爱心能造就人（林前 8:1）。在争论里，对的知识也要用爱来使用。", en: "Discussing food offered to idols, Paul wrote that knowledge puffs up, but love builds up (1 Corinthians 8:1). Even correct knowledge must be used in love." }
+  - q: { zh: "保罗说，神的国在乎什么？", en: "According to Paul, what is the kingdom of God about?" }
+    options:
+      - { zh: "公义、和平，并圣灵中的喜乐", en: "Righteousness, peace and joy in the Holy Spirit" }
+      - { zh: "该吃什么、不该吃什么的规矩", en: "Rules about what to eat and not eat" }
+      - { zh: "该守哪一天、不守哪一天", en: "Which days to keep and which not" }
+    answer: 0
+    explain: { zh: "保罗说神的国在乎“公义、和平，并圣灵中的喜乐”（罗 14:17）。这一课说，罗马书 14 章讲的是饮食和日子这一类的事，福音的根本不在其中。", en: "Paul says the kingdom of God is about righteousness, peace and joy in the Holy Spirit (Romans 14:17). The lesson says Romans 14 deals with matters like food and days, which are outside the core of the gospel." }
 ---
 
 ## 罗马教会的分歧 | Disagreements in the Roman church

@@ -40,6 +40,13 @@ check:
       - { zh: "要按处境运用智慧", en: "Wisdom must fit the situation" }
     answer: 2
     explain: { zh: "什么时候该回答，什么时候不该回答，需要分辨。", en: "Knowing when to answer and when not to requires discernment." }
+  - q: { zh: "这一课建议每天读箴言的哪一章？", en: "Which chapter of Proverbs does this lesson suggest reading each day?" }
+    options:
+      - { zh: "当天是几号，就读第几章", en: "The chapter that matches the date" }
+      - { zh: "每天都只读第一章", en: "Always chapter 1" }
+      - { zh: "每天随便翻到哪章读哪章", en: "Whatever page falls open" }
+    answer: 0
+    explain: { zh: "这一课说，箴言有 31 章，当天是几号，就读第几章。每天挑一句最打动你的话，抄下来或背下来，再想一想今天可以怎样用。", en: "The lesson says Proverbs has 31 chapters, so read the chapter that matches the day's date. Each day pick the line that speaks to you most, copy it out or memorize it, and think about how to use it today." }
 ---
 
 ## 智慧的根基 | The foundation of wisdom

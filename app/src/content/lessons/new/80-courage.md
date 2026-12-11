@@ -40,6 +40,13 @@ check:
       - { zh: "他们背后有罗马官长支持", en: "Roman officials backed them" }
     answer: 0
     explain: { zh: "公会的人见彼得、约翰的胆量，又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的（徒 4:13）。他们的勇气来自和耶稣在一起。", en: "The council saw the boldness of Peter and John, realized they were unschooled ordinary men, marveled, and recognized that they had been with Jesus (Acts 4:13). Their courage came from time with Jesus." }
+  - q: { zh: "诗篇 56:3 的诗人害怕的时候怎样做？", en: "What did the psalmist in Psalm 56:3 do when he was afraid?" }
+    options:
+      - { zh: "倚靠神", en: "Trusted God" }
+      - { zh: "假装不怕", en: "Pretended not to be afraid" }
+      - { zh: "逃到远方", en: "Ran far away" }
+    answer: 0
+    explain: { zh: "诗人说：“我惧怕的时候要倚靠你。”（诗 56:3）这一课说，他没有假装不怕，他在害怕的时候倚靠神。勇气的意思，是害怕的时候仍然倚靠神，去做对的事。", en: "The psalmist says that when he is afraid, he will trust in God (Psalm 56:3). The lesson says he did not pretend he was unafraid; he trusted God while afraid. Courage means trusting God and doing what is right even when we are afraid." }
 ---
 
 ## 害怕的人 | People who were afraid

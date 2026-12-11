@@ -45,6 +45,13 @@ check:
       - { zh: "教廷到这时才第一次下令禁止这些礼仪", en: "Only then did Rome ban the rites for the first time" }
     answer: 1
     explain: { zh: "在这之前，1704 年、1715 年和 1742 年的教廷决定都禁止这些礼仪。这段争论称为“中国礼仪之争”。", en: "Before this, papal decisions in 1704, 1715, and 1742 had banned the rites. The dispute is known as the Chinese Rites controversy." }
+  - q: { zh: "这一课说，关于祭祖礼仪，争论的焦点在于什么？", en: "According to this lesson, what is the core question in the debate over ancestor rites?" }
+    options:
+      - { zh: "是纪念敬意，还是向死人祈求", en: "Whether a rite honors the dead or prays to them" }
+      - { zh: "祭品要准备多少才算孝顺", en: "How many offerings count as filial" }
+      - { zh: "扫墓一定要在哪一天去", en: "Which day the grave must be visited" }
+    answer: 0
+    explain: { zh: "这一课说，圣经看重孝敬父母，也纪念先人；旧约又禁止向死人求问、求助（申 18:11）。所以争论的焦点在于：某个礼仪是表达纪念和敬意，还是在向死去的人祈求、献祭。", en: "The lesson says the Bible honors parents and remembers those who came before, and the Old Testament forbids consulting the dead (Deuteronomy 18:11). So the core question is whether a rite expresses remembrance and respect, or prays and sacrifices to the dead." }
 sources:
   - label: { zh: "中国礼仪之争（大英百科）", en: "Chinese Rites Controversy (Encyclopaedia Britannica)" }
     url: "https://www.britannica.com/event/Chinese-Rites-Controversy"

@@ -40,6 +40,13 @@ check:
       - { zh: "保罗以后没有再提到他", en: "Paul never mentioned him again" }
     answer: 0
     explain: { zh: "马可在第一次旅程中途离开，保罗后来不肯带他（徒 13:13；15:37-38）。多年以后，保罗却对提摩太说，你来的时候要把马可带来，因为他在传道的事上于我有益处（提后 4:11）。", en: "Mark left during the first journey, and Paul later refused to take him (Acts 13:13; 15:37-38). Years later Paul told Timothy to bring Mark, for he was useful to him in ministry (2 Timothy 4:11)." }
+  - q: { zh: "这一课说失败和犯罪有什么不同？", en: "According to this lesson, how does failure differ from sin?" }
+    options:
+      - { zh: "失败本身不是罪", en: "Failure in itself is not sin" }
+      - { zh: "失败一定是因为犯了罪", en: "Failure always comes from sin" }
+      - { zh: "失败比犯罪更加严重", en: "Failure is worse than sin" }
+    answer: 0
+    explain: { zh: "这一课说，考试没考好、生意亏了，这些是失败。它们可能有自己的原因，也可能有很多不在自己手里的原因，但本身不是罪。", en: "The lesson says a failed exam or a lost business is a failure. It may have causes of our own, or many beyond our control, but in itself it is not sin." }
 ---
 
 ## 失败和犯罪不一样 | Failure is different from sin

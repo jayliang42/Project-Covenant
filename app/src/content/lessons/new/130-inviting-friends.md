@@ -40,6 +40,13 @@ check:
       - { zh: "神", en: "God" }
     answer: 2
     explain: { zh: "保罗说：我栽种了，亚波罗浇灌了，惟有神叫他生长（林前 3:6）。我们邀请、分享，结果交给神。", en: "Paul said, I planted, Apollos watered, but God gave the growth (1 Corinthians 3:6). We invite and share; results are God's." }
+  - q: { zh: "抬瘫子的人因为人多进不去，就怎样做？", en: "When the crowd kept them out, what did the men carrying the paralyzed man do?" }
+    options:
+      - { zh: "上了房顶，从瓦间把他缒下去", en: "Went up on the roof and let him down through the tiles" }
+      - { zh: "在门外等了一整天才进去", en: "Waited outside the door all day" }
+      - { zh: "请门徒把耶稣请到外面来", en: "Asked the disciples to bring Jesus outside" }
+    answer: 0
+    explain: { zh: "有人抬着一个瘫子要到耶稣那里，因为人多进不去，就“上了房顶，从瓦间把他连褥子缒到当中，正在耶稣面前。”（路 5:19）。这一课说，朋友的信心和努力，把瘫子带到了耶稣面前。", en: "Some people carrying a paralyzed man could not get in because of the crowd, so they went up on the roof and let him down through the tiles right in front of Jesus (Luke 5:19). The lesson says the friends' faith and effort brought the man to Jesus." }
 ---
 
 ## 领他去见耶稣 | He brought him to Jesus

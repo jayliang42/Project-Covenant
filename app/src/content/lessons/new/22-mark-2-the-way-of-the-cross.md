@@ -45,6 +45,13 @@ check:
       - { zh: "受人服事，在耶路撒冷作王", en: "To be served and reign in Jerusalem" }
     answer: 1
     explain: { zh: "这一节常被看作全书的钥节。“赎价”是为了使人得释放而付的代价。", en: "This verse is often called the key verse of the book. A “ransom” is the price paid to set someone free." }
+  - q: { zh: "那位求耶稣医治儿子的父亲怎样祷告？", en: "How did the father who asked Jesus to heal his son pray?" }
+    options:
+      - { zh: "我信！但我信不足，求主帮助", en: "I believe; help my unbelief" }
+      - { zh: "我不信，除非你先行神迹", en: "I won't believe unless you do a sign first" }
+      - { zh: "我的信心已经足够了", en: "My faith is already enough" }
+    answer: 0
+    explain: { zh: "这一段有一位父亲的祷告，很多信徒都觉得亲切：“我信！但我信不足，求主帮助”（可 9:24）。", en: "In this section a father prays a prayer many believers find close to home: I believe; help my unbelief (Mark 9:24)." }
 further:
   - label: { zh: "关键经文", en: "Key Passages" }
     path: Bible_Timeline/Key_Passages_Bilingual.md

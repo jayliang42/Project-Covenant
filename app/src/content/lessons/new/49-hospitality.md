@@ -40,6 +40,13 @@ check:
       - { zh: "只在节日款待别人", en: "Only on holidays" }
     answer: 1
     explain: { zh: "彼得前书 4:9 说：“你们要互相款待，不发怨言。”接待别人的关键在甘心，不在排场。", en: "1 Peter 4:9: “Be hospitable to one another without grumbling.” Hospitality depends on a willing heart, not on display." }
+  - q: { zh: "亚伯拉罕在帐棚门口看见三个陌生人，怎样做？", en: "When Abraham saw three strangers at his tent door, what did he do?" }
+    options:
+      - { zh: "跑去迎接，请他们洗脚歇息", en: "Ran to meet them and invited them to wash and rest" }
+      - { zh: "关上帐棚门，假装不在", en: "Shut the tent and pretended to be away" }
+      - { zh: "叫仆人去把他们打发走", en: "Had a servant send them off" }
+    answer: 0
+    explain: { zh: "亚伯拉罕在帐棚门口看见三个陌生人，就跑去迎接他们，拿水给他们洗脚，请他们在树下歇息，又拿饼来（创 18:2-5）。这一课说，他后来才知道，来的是神的使者。", en: "When Abraham saw three strangers at his tent door, he ran to meet them, brought water to wash their feet, invited them to rest under the tree and brought bread (Genesis 18:2-5). The lesson says he only later learned they were God's messengers." }
 ---
 
 ## 圣经里的接待 | Hospitality in the Bible

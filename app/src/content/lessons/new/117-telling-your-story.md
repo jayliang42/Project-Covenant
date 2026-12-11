@@ -40,6 +40,13 @@ check:
       - { zh: "我比法利赛人更懂律法", en: "I know the law better than you" }
     answer: 0
     explain: { zh: "法利赛人追问那被医好的瞎子，他说：他是个罪人不是，我不知道；有一件事我知道，从前我是眼瞎的，如今能看见了（约 9:25）。说自己经历的事就够了。", en: "Questioned by the Pharisees, the man said he did not know whether Jesus was a sinner; one thing he knew: he was blind and now he sees (John 9:25). Telling what happened to you is enough." }
+  - q: { zh: "这一课建议用哪三段来整理自己信主的经历？", en: "Which three parts does this lesson suggest for arranging your story of coming to faith?" }
+    options:
+      - { zh: "信主以前、怎样认识耶稣、信主以后", en: "Before faith, how you met Jesus, after faith" }
+      - { zh: "家庭背景、学业成绩、事业成就", en: "Family background, school results, career success" }
+      - { zh: "神学问题、哲学论证、最后结论", en: "Theological questions, philosophical arguments, a conclusion" }
+    answer: 0
+    explain: { zh: "这一课说，保罗在亚基帕王面前讲自己的经历，可以分成三段：以前、遇见耶稣、以后（徒 26 章）。你也可以这样整理：信主以前是什么样子，怎样认识了耶稣，信主以后有什么不同。", en: "The lesson says Paul's account before King Agrippa falls into three parts: before, meeting Jesus, and after (Acts 26). You can arrange your own story the same way: what life was like before, how you came to know Jesus, and what is different now." }
 ---
 
 ## 回家去告诉他们 | Go home and tell them

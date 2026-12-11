@@ -42,6 +42,13 @@ check:
       - { zh: "作为受洗和敬拜用的简明信仰纲要", en: "A short summary of faith for baptism and worship" }
     answer: 2
     explain: { zh: "信经的权威在圣经之下。它是对圣经主要内容的忠实概括，按父、子、圣灵分成三段。", en: "A creed stands under the authority of Scripture. It is a faithful summary of Scripture's main teaching, in three parts on the Father, the Son, and the Spirit." }
+  - q: { zh: "这一课说，因为相信神是创造万有的主，基督徒就不必怎样？", en: "According to this lesson, because God is the maker of all things, what need Christians not do?" }
+    options:
+      - { zh: "害怕命运、风水或星象", en: "Fear fate, feng shui or the stars" }
+      - { zh: "再去工作和学习", en: "Work or study any more" }
+      - { zh: "再照顾受造的世界", en: "Care for the created world any more" }
+    answer: 0
+    explain: { zh: "这一课说，日月星辰、山川草木都是神造的，他自己不属于受造之物。所以基督徒不拜任何受造之物，也不必害怕命运、风水或星象。", en: "The lesson says God made the sun, moon, stars, mountains and plants, and is not himself part of creation. So Christians worship nothing created, and need not fear fate, feng shui or the stars." }
 further:
   - label: { zh: "使徒信经双语导读", en: "Apostles' Creed (Bilingual Guide)" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md

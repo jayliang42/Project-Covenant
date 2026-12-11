@@ -40,6 +40,13 @@ check:
       - { zh: "就是死的", en: "It is dead" }
     answer: 2
     explain: { zh: "雅各书 2:17 说，信心若没有行为就是死的；2:26 又说，身体没有灵魂是死的，信心没有行为也是死的。活的信心会生出行动。", en: "James 2:17: faith without works is dead; 2:26 adds that as the body without the spirit is dead, so faith without works is dead. Living faith acts." }
+  - q: { zh: "雅各说，只听道不行道的人像什么？", en: "According to James, what is someone who hears the word and does not do it like?" }
+    options:
+      - { zh: "照完镜子就忘了自己样子的人", en: "Someone who looks in a mirror and forgets what he looks like" }
+      - { zh: "把房子盖在磐石上、不怕风雨的人", en: "Someone who built his house on the rock and feared no storm" }
+      - { zh: "栽在溪水旁、按时结果子的树", en: "A tree planted by streams that bears fruit in season" }
+    answer: 0
+    explain: { zh: "雅各说：“只是你们要行道，不要单单听道，自己欺哄自己”（雅 1:22）。只听不行的人，好像照镜子以后转身就忘了自己的样子（雅 1:23-24）。", en: "James says to be doers of the word and not hearers only, deceiving yourselves (James 1:22). Someone who only hears is like a man who looks at his face in a mirror and then forgets what he looks like (James 1:23-24)." }
 ---
 
 ## 这封信的背景 | About this letter

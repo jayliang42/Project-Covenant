@@ -40,6 +40,13 @@ check:
       - { zh: "凡事借着祷告和感谢告诉神", en: "Tell God everything with prayer and thanks" }
     answer: 2
     explain: { zh: "腓立比书 4:6 说，应当一无挂虑，只要凡事借着祷告、祈求和感谢，将你们所要的告诉神，神所赐出人意外的平安必保守你们的心怀意念（4:7）。", en: "Philippians 4:6: in everything, by prayer and thanksgiving, make your requests known to God instead of being anxious, and his peace will guard your hearts (4:7)." }
+  - q: { zh: "保罗说“我靠着那加给我力量的，凡事都能做”，是在讲什么？", en: "When Paul says he can do all things through Christ who strengthens him, what is he talking about?" }
+    options:
+      - { zh: "他学会了在什么景况都知足", en: "Having learned to be content in any situation" }
+      - { zh: "他能行各样的神迹奇事", en: "Being able to do all kinds of miracles" }
+      - { zh: "他能在各种比赛中得胜", en: "Being able to win every contest" }
+    answer: 0
+    explain: { zh: "保罗说：“我无论在什么景况都可以知足，这是我已经学会了……我靠着那加给我力量的，凡事都能做。”（腓 4:11-13）。他是在讲知足：他知道怎样处卑贱，也知道怎样处丰富（腓 4:12）。", en: "Paul says he has learned to be content in whatever state he is in, and that he can do all things through Christ, who strengthens him (Philippians 4:11-13). He is talking about contentment: he knows how to live with little and how to live with plenty (Philippians 4:12)." }
 ---
 
 ## 以认识基督为至宝 | The surpassing worth of knowing Christ

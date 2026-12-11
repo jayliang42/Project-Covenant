@@ -40,6 +40,13 @@ check:
       - { zh: "祷告，唱诗赞美神", en: "Prayed and sang hymns" }
     answer: 2
     explain: { zh: "保罗和西拉被打、上了木狗，约在半夜，他们祷告，唱诗赞美神，众囚犯也侧耳而听（徒 16:25）。", en: "Beaten and in stocks, Paul and Silas prayed and sang hymns to God at midnight, while the other prisoners listened (Acts 16:25)." }
+  - q: { zh: "这一课说，感谢和赞美常常各为什么？", en: "According to this lesson, what are thanks and praise each often for?" }
+    options:
+      - { zh: "感谢为神所做的事，赞美为神是怎样的神", en: "Thanks for what God has done, praise for who God is" }
+      - { zh: "感谢为过去的事情，赞美为将来的事", en: "Thanks for the past, praise for the future" }
+      - { zh: "感谢只在祷告里，赞美只在唱诗时", en: "Thanks only in prayer, praise only in singing" }
+    answer: 0
+    explain: { zh: "这一课说，感谢常为神所做的事，赞美常为神是怎样的神。诗人说：“耶和华─我们的主啊，你的名在全地何其美！”（诗 8:1）", en: "The lesson says thanks is often for what God has done, and praise is often for who God is. The psalmist says the LORD's name is majestic in all the earth (Psalm 8:1)." }
 ---
 
 ## 感谢和赞美 | Thanksgiving and praise

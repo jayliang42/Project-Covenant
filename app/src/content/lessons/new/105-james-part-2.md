@@ -40,6 +40,13 @@ check:
       - { zh: "一切都靠自己努力，不必去问神", en: "It all depends on our own effort; no need to ask God" }
     answer: 0
     explain: { zh: "雅各书 4:13-15 说，你们的生命不过是一片云雾，所以只当说：主若愿意，我们就可以活着，也可以做这事，或做那事。", en: "James 4:13-15: your life is a vapor, so you ought to say, if the Lord wills, we will live and do this or that." }
+  - q: { zh: "雅各用马嚼环和船舵说明什么？", en: "What does James use a horse's bit and a ship's rudder to show?" }
+    options:
+      - { zh: "舌头虽小，能控制很大的东西", en: "The tongue is small but steers great things" }
+      - { zh: "人应当学会骑马和驾船", en: "People should learn to ride and to sail" }
+      - { zh: "小东西都不值得在意", en: "Small things are not worth attention" }
+    answer: 0
+    explain: { zh: "雅各说，马嘴里的嚼环、船上的小舵，都能控制很大的东西，舌头也是这样。他又说：“颂赞和咒诅从一个口里出来！我的弟兄们，这是不应当的！”（雅 3:10）。", en: "James says a bit in a horse's mouth and a small rudder control large things, and the tongue is like them. He adds that blessing and cursing should not come out of the same mouth (James 3:10)." }
 ---
 
 ## 舌头 | The tongue

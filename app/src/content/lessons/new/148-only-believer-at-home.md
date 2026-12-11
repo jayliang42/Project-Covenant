@@ -40,6 +40,13 @@ check:
       - { zh: "说话越大声，越能说服家人", en: "The louder you speak, the more family are persuaded" }
     answer: 1
     explain: { zh: "歌罗西书 4:6 说，你们的言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人。在家里谈信仰，和气比争辩更有帮助。", en: "Colossians 4:6: let your speech always be gracious, seasoned with salt, so you know how to answer each person. At home, kindness helps more than argument." }
+  - q: { zh: "这一课说，家人往往更看重我们的什么？", en: "According to this lesson, what do family members often notice more?" }
+    options:
+      - { zh: "我们怎样生活", en: "How we live" }
+      - { zh: "我们读了多少书", en: "How much we have read" }
+      - { zh: "我们去哪间教会", en: "Which church we attend" }
+    answer: 0
+    explain: { zh: "这一课说，家人看我们怎样生活，往往多过听我们怎样讲。信主以后更孝顺、更有耐心、更愿意承担家务、说话更温和，比讲许多道理更能让家人看见福音。", en: "The lesson says family members often watch how we live more than they listen to what we say. Being more respectful to parents, more patient, more willing to share chores and gentler in speech shows them the gospel more than many arguments." }
 ---
 
 ## 你不是第一个 | You are not the first

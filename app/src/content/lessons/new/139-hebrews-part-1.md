@@ -40,6 +40,13 @@ check:
       - { zh: "脚前的灯", en: "A lamp for the feet" }
     answer: 1
     explain: { zh: "希伯来书 6:19 说，我们有这指望，如同灵魂的锚，又坚固又牢靠，且通入幔内。锚让船在风浪中不被冲走。", en: "Hebrews 6:19: we have this hope as an anchor of the soul, sure and steadfast, entering behind the veil. An anchor keeps a ship from drifting in storms." }
+  - q: { zh: "希伯来书 4 章说，我们的大祭司怎样？", en: "What does Hebrews 4 say about our high priest?" }
+    options:
+      - { zh: "凡事受过试探，只是没有犯罪", en: "Tempted in every way, yet without sin" }
+      - { zh: "从来没有受过任何试探", en: "He was never tempted at all" }
+      - { zh: "受过试探，也和我们一样犯过罪", en: "He was tempted and sinned as we do" }
+    answer: 0
+    explain: { zh: "希伯来书说，我们的大祭司“也曾凡事受过试探，与我们一样，只是他没有犯罪。”（来 4:15）。所以我们可以坦然无惧地来到施恩的宝座前（来 4:16）。", en: "Hebrews says our high priest was tempted in every way as we are, yet without sin (Hebrews 4:15). So we can come boldly to the throne of grace (Hebrews 4:16)." }
 ---
 
 ## 这封信写给谁 | Who the letter was written to

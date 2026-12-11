@@ -40,6 +40,13 @@ check:
       - { zh: "看哪，那位先知", en: "Behold, the Prophet" }
     answer: 0
     explain: { zh: "约翰福音 1:29 说，次日，约翰看见耶稣来到他那里，就说：看哪，神的羔羊，除去世人罪孽的。", en: "John 1:29: the next day John saw Jesus coming and said, behold, the Lamb of God, who takes away the sin of the world." }
+  - q: { zh: "耶稣在迦拿的婚宴上行了什么神迹？", en: "What sign did Jesus do at the wedding in Cana?" }
+    options:
+      - { zh: "把水变成酒", en: "Turned water into wine" }
+      - { zh: "使死人复活", en: "Raised the dead" }
+      - { zh: "叫瞎眼的看见", en: "Gave sight to the blind" }
+    answer: 0
+    explain: { zh: "约翰说：“这是耶稣所行的头一件神迹，是在加利利的迦拿行的，显出他的荣耀来；他的门徒就信他了”（约 2:11）。", en: "John says this, at Cana in Galilee, was the first of Jesus' signs; he revealed his glory, and his disciples believed in him (John 2:11)." }
 ---
 
 ## 这卷书的背景 | About this book

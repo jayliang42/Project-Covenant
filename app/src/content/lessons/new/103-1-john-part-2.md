@@ -40,6 +40,13 @@ check:
       - { zh: "记录以弗所教会早年的历史", en: "To record the early history of the church" }
     answer: 0
     explain: { zh: "约翰一书 5:13 说，我将这些话写给你们信奉神儿子之名的人，要叫你们知道自己有永生。这封信要给信徒确据。", en: "1 John 5:13: I write these things to you who believe in the name of the Son of God, so that you may know you have eternal life. The letter aims to give assurance." }
+  - q: { zh: "约翰给了什么标准来试验那些灵？", en: "What test does John give for the spirits?" }
+    options:
+      - { zh: "是否认耶稣基督是成了肉身来的", en: "Whether it confesses that Jesus Christ came in the flesh" }
+      - { zh: "说话的人有没有行过许多神迹奇事", en: "Whether the speaker has done many signs and wonders" }
+      - { zh: "说话的人在教会里是不是很有名望", en: "Whether the speaker is well known in the church" }
+    answer: 0
+    explain: { zh: "约翰说：“一切的灵，你们不可都信，总要试验那些灵是出于神的不是”（约壹 4:1）。他给的标准是：“凡灵认耶稣基督是成了肉身来的，就是出于神的”（约壹 4:2）。", en: "John tells his readers to test the spirits to see whether they are from God, and not to believe every spirit (1 John 4:1). His test: every spirit that confesses that Jesus Christ has come in the flesh is from God (1 John 4:2)." }
 ---
 
 ## 我们现在是神的儿女 | We are now God's children

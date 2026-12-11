@@ -40,6 +40,13 @@ check:
       - { zh: "等候主人回来的仆人", en: "A servant awaiting his master" }
     answer: 0
     explain: { zh: "雅各书 5:7-8 说，看哪，农夫忍耐等候地里宝贵的出产，直到得了秋雨春雨；你们也当忍耐，坚固你们的心，因为主来的日子近了。", en: "James 5:7-8: the farmer waits patiently for the precious fruit of the earth until it receives the early and late rain; you also be patient and strengthen your hearts, for the Lord's coming is near." }
+  - q: { zh: "诗篇 130 篇说，我的心等候主，胜于谁等候天亮？", en: "Psalm 130 says my soul waits for the Lord more than whom waits for the morning?" }
+    options:
+      - { zh: "守夜的", en: "Watchmen" }
+      - { zh: "种地的", en: "Farmers" }
+      - { zh: "打鱼的", en: "Fishermen" }
+    answer: 0
+    explain: { zh: "诗人说：“我的心等候主，胜于守夜的，等候天亮”（诗 130:6）。这一课说，守夜的人知道天一定会亮，只是不知道还要多久。", en: "The psalmist says his soul waits for the Lord more than watchmen wait for the morning (Psalm 130:6). The lesson says the watchman knows dawn will come; he just does not know how long it will take." }
 ---
 
 ## 圣经里等候的人 | People in Scripture who waited

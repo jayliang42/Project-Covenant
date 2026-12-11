@@ -40,6 +40,13 @@ check:
       - { zh: "免得有人被罪迷惑，心里刚硬", en: "Lest anyone be hardened by sin's deceit" }
     answer: 2
     explain: { zh: "希伯来书 3:13 说，总要趁着还有今日，天天彼此相劝，免得你们中间有人被罪迷惑，心里就刚硬了。彼此鼓励是保护。", en: "Hebrews 3:13: exhort one another daily, while it is called today, so that none of you is hardened by the deceitfulness of sin. Encouragement protects us." }
+  - q: { zh: "约拿单在旷野见大卫时做了什么？", en: "What did Jonathan do when he went to see David in the wilderness?" }
+    options:
+      - { zh: "使他倚靠神得以坚固", en: "Strengthened his trust in God" }
+      - { zh: "劝他回宫向扫罗认错", en: "Urged him to go back and apologize to Saul" }
+      - { zh: "给他带去兵器和粮食", en: "Brought him weapons and food" }
+    answer: 0
+    explain: { zh: "撒母耳记上 23:16 说，约拿单往树林里去见大卫，“使他倚靠神得以坚固”。这一课用他说明，劝勉是帮助对方倚靠神。", en: "1 Samuel 23:16 says Jonathan went to David in the woods and strengthened his hand in God. The lesson uses him to show that encouragement helps another person rely on God." }
 ---
 
 ## 劝勉是什么 | What encouragement is

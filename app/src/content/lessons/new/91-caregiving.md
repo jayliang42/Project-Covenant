@@ -40,6 +40,13 @@ check:
       - { zh: "你可以把百姓交给别人，自己回家去", en: "You may hand the people over and go home" }
     answer: 0
     explain: { zh: "叶忒罗看见摩西从早到晚独自审判百姓，就说：你和这些百姓必都疲惫，因为这事太重，你独自一人办理不了（出 18:17-18），并建议他分担给别人。照顾人的人也需要帮手。", en: "Seeing Moses judging the people alone from morning to evening, Jethro said he and the people would wear out, for the work was too heavy to do alone (Exodus 18:17-18), and advised sharing it. Caregivers need help too." }
+  - q: { zh: "这一课说，与其说“有需要就告诉我”，不如怎样帮忙？", en: "According to this lesson, instead of saying let me know if you need anything, how can we help?" }
+    options:
+      - { zh: "主动提出具体时间来帮忙", en: "Offer a specific time to help" }
+      - { zh: "等对方自己开口来求助", en: "Wait for them to ask for help" }
+      - { zh: "只在网上留言问候一下", en: "Just leave a message online" }
+    answer: 0
+    explain: { zh: "这一课说，与其说“有需要就告诉我”，不如主动提出：“我星期六下午可以来陪他三个小时。”也要记得照顾者本人，问候被照顾的人，也问候照顾他的人。", en: "The lesson says that instead of saying let me know if you need anything, offer something specific, such as: I can come and sit with him for three hours on Saturday afternoon. Remember the caregiver too, and check on both the person cared for and the one caring." }
 ---
 
 ## 照顾是一份爱 | Caregiving is love

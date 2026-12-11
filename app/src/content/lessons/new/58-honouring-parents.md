@@ -40,6 +40,13 @@ check:
       - { zh: "因为那些父母自己已经很富有", en: "Those parents were already rich" }
     answer: 0
     explain: { zh: "耶稣说，摩西吩咐要孝敬父母，你们倒说，人若对父母说“我所当奉给你的已经作了各耳板（就是供献的意思）”，以后就不用奉养父母了。这样就是用传统废了神的道（可 7:10-13）。", en: "Jesus said Moses commanded honoring parents, but they taught that if someone declared his support for his parents “Corban,” a gift to God, he need not help them. This voided God's word by tradition (Mark 7:10-13)." }
+  - q: { zh: "路得对婆婆拿俄米说了什么？", en: "What did Ruth say to her mother-in-law Naomi?" }
+    options:
+      - { zh: "你往哪里去，我也往那里去", en: "Where you go, I will go" }
+      - { zh: "我要回到摩押娘家去了", en: "I am going back to my family in Moab" }
+      - { zh: "你年老了，我照顾不了你", en: "You are old; I cannot care for you" }
+    answer: 0
+    explain: { zh: "路得对婆婆拿俄米说：“你往哪里去，我也往那里去；你在哪里住宿，我也在那里住宿；你的国就是我的国，你的神就是我的神”（得 1:16）。这一课用路得作照顾长辈的榜样。", en: "Ruth told Naomi that where she went, Ruth would go; where she stayed, Ruth would stay; her people would be Ruth's people and her God Ruth's God (Ruth 1:16). The lesson holds up Ruth as an example of caring for an older family member." }
 ---
 
 ## 第一条带应许的诫命 | The first commandment with a promise

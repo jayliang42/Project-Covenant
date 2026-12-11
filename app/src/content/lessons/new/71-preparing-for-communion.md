@@ -40,6 +40,13 @@ check:
       - { zh: "在坛上献上更多的礼物来补偿", en: "Offer a bigger gift on the altar to make up for it" }
     answer: 1
     explain: { zh: "耶稣说，你在祭坛上献礼物的时候，若想起弟兄向你怀怨，就把礼物留在坛前，先去同弟兄和好，然后来献礼物（太 5:23-24）。和好比礼仪更要紧。", en: "Jesus said if you remember at the altar that your brother has something against you, leave your gift, first be reconciled, then come and offer it (Matthew 5:23-24). Reconciliation comes before ritual." }
+  - q: { zh: "这一课说，人需要等到自己够好了才能领圣餐吗？", en: "According to this lesson, must people wait until they are good enough to take communion?" }
+    options:
+      - { zh: "不需要，耶稣是为罪人舍身", en: "No; Jesus gave himself for sinners" }
+      - { zh: "需要，要先一年没有犯罪", en: "Yes; first go a year without sin" }
+      - { zh: "需要，要先做够了好事", en: "Yes; first do enough good works" }
+    answer: 0
+    explain: { zh: "这一课说，省察的目的，是让人带着悔改和感恩来领受。没有人需要等到自己够好了才能来。圣餐记念的，是耶稣为罪人舍身流血。", en: "The lesson says self-examination helps people come with repentance and thanks. No one needs to wait until they are good enough. Communion remembers Jesus giving his body and blood for sinners." }
 ---
 
 ## 保罗针对的问题 | The problem Paul was addressing

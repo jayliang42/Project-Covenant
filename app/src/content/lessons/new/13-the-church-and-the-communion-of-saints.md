@@ -45,6 +45,13 @@ check:
       - { zh: "这句话只是指主日聚会以后大家一起吃饭", en: "It only means eating together after church" }
     answer: 0
     explain: { zh: "天主教和东正教会请在天上的圣徒代祷，也为离世的人祷告。新教纪念圣徒、效法他们的信心，但祷告只向神，因为“在神和人中间，只有一位中保”（提前 2:5）。", en: "Catholic and Orthodox Christians ask the saints in heaven to pray for them and also pray for the departed. Protestants remember the saints and follow their faith, but direct prayer to God alone, since there is “one mediator between God and men” (1 Timothy 2:5)." }
+  - q: { zh: "这一课说，教会被称为“圣”，是因为什么？", en: "According to this lesson, why is the church called holy?" }
+    options:
+      - { zh: "它属于神，神也在其中洁净它", en: "It belongs to God, who is cleansing it" }
+      - { zh: "教会里的人都不会犯错", en: "Its people never do wrong" }
+      - { zh: "教会历史上从没有过失", en: "Its history has no failures" }
+    answer: 0
+    explain: { zh: "这一课说，“圣”的意思是“分别出来归给神”。教会里的人仍然会犯错，教会历史上也有很多过失。教会被称为“圣”，是因为它属于神，神也在其中一步一步地洁净他的子民。", en: "The lesson says holy means set apart for God. People in the church still do wrong, and church history has many failures. The church is called holy because it belongs to God, and God is at work in it, cleansing his people step by step." }
 further:
   - label: { zh: "使徒信经逐句读", en: "The Apostles’ Creed, Phrase by Phrase" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md

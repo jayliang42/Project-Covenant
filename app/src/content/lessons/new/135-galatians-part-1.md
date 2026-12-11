@@ -40,6 +40,13 @@ check:
       - { zh: "监狱的钥匙", en: "A prison key" }
     answer: 1
     explain: { zh: "加拉太书 3:24 说，律法是我们训蒙的师傅，引我们到基督那里，使我们因信称义。训蒙的师傅是照管孩子的人，孩子长大就不再需要他（3:25）。", en: "Galatians 3:24: the law was our guardian to bring us to Christ, that we might be justified by faith. A guardian looked after children and was no longer needed once they grew up (3:25)." }
+  - q: { zh: "加拉太书 3:28 说，信徒在基督耶稣里怎样？", en: "According to Galatians 3:28, what are believers in Christ Jesus?" }
+    options:
+      - { zh: "都成为一了", en: "All one" }
+      - { zh: "按民族分成几等", en: "Ranked by nation" }
+      - { zh: "按身份分成高低", en: "Ranked by status" }
+    answer: 0
+    explain: { zh: "保罗说：“并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了。”（加 3:28）。这一课说，在基督里，民族、身份、性别都不再是在神面前高低的标准。", en: "Paul says there is neither Jew nor Greek, slave nor free, male nor female, for they are all one in Christ Jesus (Galatians 3:28). The lesson says that in Christ, nation, status and sex no longer rank anyone higher or lower before God." }
 ---
 
 ## 这封信为什么写 | Why the letter was written

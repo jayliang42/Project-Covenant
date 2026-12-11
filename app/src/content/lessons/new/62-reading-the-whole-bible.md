@@ -40,6 +40,13 @@ check:
       - { zh: "只作为古代文学来欣赏", en: "Only to be enjoyed as literature" }
     answer: 0
     explain: { zh: "提摩太后书 3:16-17 说，圣经都是神所默示的，于教训、督责、使人归正、教导人学义都是有益的，叫属神的人得以完全，预备行各样的善事。", en: "2 Timothy 3:16-17: all Scripture is God-breathed and profitable for teaching, reproof, correction and training in righteousness, so that God's people may be equipped for every good work." }
+  - q: { zh: "这一课说，读经计划落后了怎么办？", en: "According to this lesson, what should you do if you fall behind on a reading plan?" }
+    options:
+      - { zh: "不要放弃，从今天的进度接着读", en: "Don't quit; pick up from today's reading" }
+      - { zh: "必须先补完所有落下的部分", en: "First catch up on everything missed" }
+      - { zh: "干脆停下来，明年重新开始", en: "Stop and start over next year" }
+    answer: 0
+    explain: { zh: "这一课说，落后了不要放弃，从今天的进度接着读就好。读不懂的地方先记下来，继续往下读，以后再问人或查资料。", en: "The lesson says that if you fall behind, don't quit; just pick up from today's reading. Note what you don't understand, keep reading, and ask someone or look it up later." }
 ---
 
 ## 为什么要读整本圣经 | Why read the whole Bible

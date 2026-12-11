@@ -40,6 +40,13 @@ check:
       - { zh: "你必永远不受苦", en: "You will never suffer" }
     answer: 0
     explain: { zh: "希伯来书 13:5 说，你们存心不可贪爱钱财，要以自己所有的为足，因为主曾说：我总不撇下你，也不丢弃你。知足的根据是神的同在。", en: "Hebrews 13:5: keep free from the love of money and be content with what you have, for he has said, I will never leave you nor forsake you. Contentment rests on God's presence." }
+  - q: { zh: "希伯来书 12 章说，主对他所爱的人怎样？", en: "According to Hebrews 12, what does the Lord do with those he loves?" }
+    options:
+      - { zh: "必管教他", en: "He disciplines them" }
+      - { zh: "必任凭他", en: "He leaves them to themselves" }
+      - { zh: "必离弃他", en: "He abandons them" }
+    answer: 0
+    explain: { zh: "作者提醒读者，苦难中也有神的管教：“因为主所爱的，他必管教”（来 12:6）。管教当时不觉得快乐，后来却为经练过的人结出平安的果子，就是义（来 12:11）。", en: "The writer reminds readers that God disciplines in hardship too: the Lord disciplines the one he loves (Hebrews 12:6). Discipline is painful at the time, and later it yields the peaceful fruit of righteousness for those trained by it (Hebrews 12:11)." }
 ---
 
 ## 信就是所望之事的实底 | Faith is assurance

@@ -40,6 +40,13 @@ check:
       - { zh: "并不成就神的义", en: "Does not produce God's righteousness" }
     answer: 2
     explain: { zh: "雅各书 1:19-20 说，要快快地听，慢慢地说，慢慢地动怒，“因为人的怒气并不成就神的义”。", en: "James 1:19-20: be quick to hear, slow to speak, slow to anger, “for the anger of man doesn’t produce the righteousness of God.”" }
+  - q: { zh: "约拿看见神宽恕尼尼微就生气，神问他什么？", en: "Jonah was angry that God spared Nineveh. What did God ask him?" }
+    options:
+      - { zh: "你这样发怒合乎理吗？", en: "Is it right for you to be angry?" }
+      - { zh: "你为什么不早点离开？", en: "Why didn't you leave earlier?" }
+      - { zh: "你要我也惩罚你吗？", en: "Do you want me to punish you too?" }
+    answer: 0
+    explain: { zh: "约拿看见神宽恕尼尼微，就很生气。神问他：“你这样发怒合乎理吗？”（拿 4:4）。这一课说，我们的怒气常常来自自己的利益受了损失、面子受了伤，或者事情没有照着我们的意思发生。", en: "Jonah was very angry when God spared Nineveh. God asked him whether it was right for him to be angry (Jonah 4:4). The lesson says our anger often comes from losing something we wanted, wounded pride, or things not going our way." }
 ---
 
 ## 怒气本身不一定是罪 | Anger itself is not always sin

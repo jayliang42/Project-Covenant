@@ -40,6 +40,13 @@ check:
       - { zh: "智者", en: "The wise" }
     answer: 0
     explain: { zh: "箴言 16:32 说，不轻易发怒的，胜过勇士；治服己心的，强如取城。控制自己比征服别人更难。", en: "Proverbs 16:32: one slow to anger is better than the mighty, and one who rules his spirit than one who takes a city. Self-control is harder than conquest." }
+  - q: { zh: "这一课说，忍耐不等于什么？", en: "According to this lesson, what does patience not mean?" }
+    options:
+      - { zh: "对错事一声不吭，或留在危险里", en: "Keeping silent about wrong, or staying in danger" }
+      - { zh: "在排队堵车时把等候变成祷告", en: "Turning waiting in line or traffic into prayer" }
+      - { zh: "常常记得神怎样忍耐了我们", en: "Remembering how patient God has been with us" }
+    answer: 0
+    explain: { zh: "这一课说，忍耐不等于对错事一声不吭，也不等于留在危险里。保罗在同一节经文里也说要“警戒不守规矩的人”（帖前 5:14）。", en: "The lesson says patience does not mean staying silent about wrong or remaining in danger. In the same verse Paul also says to warn those who are unruly (1 Thessalonians 5:14)." }
 ---
 
 ## 神的忍耐 | God's patience

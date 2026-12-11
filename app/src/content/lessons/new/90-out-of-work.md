@@ -40,6 +40,13 @@ check:
       - { zh: "因为他顾念你们", en: "Because he cares for you" }
     answer: 2
     explain: { zh: "彼得前书 5:7 说，你们要将一切的忧虑卸给神，因为他顾念你们。失业时的焦虑是真实的，可以向神说，也可以找人帮忙。", en: "1 Peter 5:7: cast all your anxiety on him, because he cares for you. Worry during unemployment is real; we can tell God and also ask people for help." }
+  - q: { zh: "路得和拿俄米一无所有地回到伯利恒，神怎样供应她们？", en: "When Ruth and Naomi came back to Bethlehem with nothing, how did God provide for them?" }
+    options:
+      - { zh: "借着波阿斯的善待", en: "Through Boaz's kindness" }
+      - { zh: "从天上降下吗哪", en: "By sending manna from heaven" }
+      - { zh: "让她们挖到宝藏", en: "By letting them dig up treasure" }
+    answer: 0
+    explain: { zh: "这一课说，路得和婆婆拿俄米回到伯利恒时，一无所有。路得去田里拾取麦穗，神借着波阿斯的善待供应了她们（得 2 章）。", en: "The lesson says Ruth and Naomi came back to Bethlehem with nothing. Ruth gleaned grain in the fields, and God provided for them through Boaz's kindness (Ruth 2)." }
 ---
 
 ## 失业带来的压力 | The pressure of being out of work

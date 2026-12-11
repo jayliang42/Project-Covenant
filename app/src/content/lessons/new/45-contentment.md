@@ -40,6 +40,13 @@ check:
       - { zh: "他一直没有走出来，到最后还在怀疑", en: "He never got past it and still doubted at the end" }
     answer: 0
     explain: { zh: "见诗篇 73:16-17。后来他说：“除你以外，在天上我有谁呢？”", en: "See Psalm 73:16-17. Then he says, “Whom do I have in heaven? There is no one on earth whom I desire besides you.”" }
+  - q: { zh: "这一课说，十诫的最后一条和其他诫命有什么不同？", en: "According to this lesson, how does the last commandment differ from the others?" }
+    options:
+      - { zh: "它讲的是人心里的贪恋", en: "It deals with desire in the heart" }
+      - { zh: "它只适用于有钱的人", en: "It applies only to the rich" }
+      - { zh: "它是后来才加上去的", en: "It was added later" }
+    answer: 0
+    explain: { zh: "十诫的最后一条说：“不可贪恋人的房屋；也不可贪恋人的妻子、仆婢、牛驴，并他一切所有的”（出 20:17）。这一课说，其他诫命多半讲行为，这一条讲的是心。", en: "The last commandment says not to covet your neighbor's house, wife, servants, ox, donkey or anything that belongs to your neighbor (Exodus 20:17). The lesson says most of the other commandments deal with actions, and this one deals with the heart." }
 ---
 
 ## 比较和嫉妒 | Comparison and envy

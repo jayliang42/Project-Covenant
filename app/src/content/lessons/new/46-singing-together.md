@@ -40,6 +40,13 @@ check:
       - { zh: "向狱卒讲道", en: "Preached to the jailer" }
     answer: 1
     explain: { zh: "使徒行传 16:25 说，约在半夜，保罗和西拉祷告，唱诗赞美神，众囚犯也侧耳而听。", en: "Acts 16:25 says that about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them." }
+  - q: { zh: "最后的晚餐以后，耶稣和门徒做了什么，就出去往橄榄山？", en: "After the Last Supper, what did Jesus and the disciples do before going out to the Mount of Olives?" }
+    options:
+      - { zh: "唱了诗", en: "Sang a hymn" }
+      - { zh: "献了祭", en: "Offered a sacrifice" }
+      - { zh: "睡了觉", en: "Went to sleep" }
+    answer: 0
+    explain: { zh: "最后的晚餐以后，耶稣和门徒“唱了诗，就出来往橄榄山去”（太 26:30）。这一课说，那天夜里耶稣就被捕了。", en: "After the Last Supper, Jesus and the disciples sang a hymn and went out to the Mount of Olives (Matthew 26:30). The lesson notes that Jesus was arrested that very night." }
 sources:
   - label: { zh: "《奇妙十架》（When I Survey the Wondrous Cross，Hymnary.org）", en: "When I Survey the Wondrous Cross (Hymnary.org)" }
     url: "https://www.hymnary.org/text/when_i_survey_the_wondrous_cross_watts"

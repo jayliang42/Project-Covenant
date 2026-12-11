@@ -40,6 +40,13 @@ check:
       - { zh: "回耶路撒冷以后才祷告", en: "Only after returning home" }
     answer: 0
     explain: { zh: "但以理知道禁令已经盖印，还是回到家里，窗户开向耶路撒冷，一日三次，双膝跪在神面前，祷告感谢，与素常一样（但 6:10）。在异乡，他保持着自己的信仰习惯。", en: "Knowing the decree was signed, Daniel went home, windows open toward Jerusalem, and knelt three times a day, praying and giving thanks as before (Daniel 6:10). Far from home he kept his habits of faith." }
+  - q: { zh: "约瑟被卖到埃及，住在主人家中，圣经怎样说？", en: "When Joseph was sold to Egypt and lived in his master's house, what does the Bible say?" }
+    options:
+      - { zh: "耶和华与他同在", en: "The LORD was with him" }
+      - { zh: "他每天都想逃跑", en: "He tried to run away every day" }
+      - { zh: "他忘记了自己的神", en: "He forgot his God" }
+    answer: 0
+    explain: { zh: "约瑟被卖到埃及，“住在他主人埃及人的家中，耶和华与他同在”（创 39:2）。这一课说，想家、孤单、不适应，圣经里的人也经历过。", en: "Joseph was sold to Egypt and lived in the house of his Egyptian master, and the LORD was with him (Genesis 39:2). The lesson says homesickness, loneliness and struggling to adjust are things people in the Bible knew too." }
 ---
 
 ## 离家的人 | People far from home

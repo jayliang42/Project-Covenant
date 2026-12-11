@@ -45,6 +45,13 @@ check:
       - { zh: "真心爱神的人一生不会遇到任何坏事", en: "Nothing bad ever happens to those who love God" }
     answer: 1
     explain: { zh: "这节经文没有说苦难本身是好的。它说的是神在万事当中做工。下一节说明，这“益处”是使信徒效法他儿子的模样（罗 8:29）。", en: "The verse does not say that suffering is good in itself. It says that God is at work in all things. The next verse explains that this “good” is to be conformed to the image of his Son (Romans 8:29)." }
+  - q: { zh: "这一课说，约伯的朋友起初做得最好的是什么？", en: "According to this lesson, what did Job's friends do best at first?" }
+    options:
+      - { zh: "陪他坐了七天，一句话也不说", en: "Sat with him seven days without a word" }
+      - { zh: "一来就指出他犯了什么罪", en: "Pointed out his sin as soon as they came" }
+      - { zh: "劝他快快离开那个地方", en: "Urged him to leave that place quickly" }
+    answer: 0
+    explain: { zh: "这一课说，陪伴受苦的人，先听，少解释。约伯的朋友起初陪他坐了七天，一句话也不说，那是他们做得最好的时候（伯 2:13）。", en: "The lesson says that with someone who is suffering, we should listen first and explain little. Job's friends first sat with him for seven days without saying a word, and that was their best moment (Job 2:13)." }
 further:
   - label: { zh: "不同时候读的诗篇", en: "Psalms for Different Times" }
     path: Bible_Timeline/Psalms_for_Different_Times_Bilingual.md

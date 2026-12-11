@@ -40,6 +40,13 @@ check:
       - { zh: "三次问他，托付他喂养主的羊", en: "Asked him three times and entrusted his sheep" }
     answer: 2
     explain: { zh: "彼得三次不认主。复活的耶稣三次问他“你爱我吗”，每次都托付他喂养主的羊（约 21:15-17）。耶稣没有回避失败，也把使命重新交给他。", en: "Peter denied Jesus three times. The risen Jesus asked him three times, “Do you love me?” and each time entrusted him with his sheep (John 21:15-17). Jesus faced the failure and restored his calling." }
+  - q: { zh: "这一课说，神“不记念”我们的罪是什么意思？", en: "According to this lesson, what does it mean that God “remembers our sins no more”?" }
+    options:
+      - { zh: "不再拿这罪和我们算账", en: "He no longer holds the sin against us" }
+      - { zh: "神的记性不好，想不起来了", en: "God's memory is poor and he forgets" }
+      - { zh: "罪本来就没有什么要紧的", en: "Sin never mattered much anyway" }
+    answer: 0
+    explain: { zh: "神说：“惟有我为自己的缘故涂抹你的过犯；我也不记念你的罪恶”（赛 43:25）。这一课说，神说他“不记念”，意思是他不再拿这罪来和我们算账。我们自己可能还会想起，但想起来的时候，可以记得神已经怎样处理了它。", en: "God says he blots out our transgressions for his own sake and will not remember our sins (Isaiah 43:25). The lesson says this means he no longer holds the sin against us. We may still recall it, and when we do, we can remember how God has already dealt with it." }
 ---
 
 ## 两种忧愁 | Two kinds of sorrow

@@ -40,6 +40,13 @@ check:
       - { zh: "跟着耶稣上船，和门徒一起去传道", en: "Get in the boat and travel with Jesus" }
     answer: 1
     explain: { zh: "耶稣说：“你回家去，到你的亲属那里，将主为你所做的是何等大的事……都告诉他们”（可 5:19）。讲自己经历过的事，是很自然的开始。", en: "Jesus said, “Go to your house, to your friends, and tell them what great things the Lord has done for you” (Mark 5:19). Telling what you have experienced is a natural place to start." }
+  - q: { zh: "保罗说“我栽种了，亚波罗浇灌了”，那么是谁叫他生长？", en: "Paul says he planted and Apollos watered. Who gives the growth?" }
+    options:
+      - { zh: "惟有神", en: "God alone" }
+      - { zh: "栽种的保罗", en: "Paul, who planted" }
+      - { zh: "浇灌的亚波罗", en: "Apollos, who watered" }
+    answer: 0
+    explain: { zh: "保罗说：“我栽种了，亚波罗浇灌了，惟有神叫他生长”（林前 3:6）。这一课说，人能不能信，不是靠我们说得多好，所以也要为人祷告。", en: "Paul says he planted, Apollos watered, and God gave the growth (1 Corinthians 3:6). The lesson says whether someone believes does not depend on how well we speak, so we also pray for people." }
 further:
   - label: { zh: "盐、光与山上之城（双语讲道研读笔记）", en: "Salt, Light, and a City on a Hill (Bilingual Study)" }
     path: Bilingual_Notes/2026-03-29_Sunday_Salt_Light_and_City_on_a_Hill.md

@@ -40,6 +40,13 @@ check:
       - { zh: "神", en: "God" }
     answer: 2
     explain: { zh: "哥林多前书 3:6-7 说，我栽种了，亚波罗浇灌了，惟有神叫他生长。可见栽种的算不得什么，浇灌的也算不得什么；只在那叫他生长的神。", en: "1 Corinthians 3:6-7: I planted, Apollos watered, but God gave the growth. So neither the planter nor the waterer is anything, but only God who gives growth." }
+  - q: { zh: "哥林多教会有人说属保罗，有人说属亚波罗，保罗劝他们怎样？", en: "Some Corinthians said they followed Paul and others Apollos. What did Paul urge?" }
+    options:
+      - { zh: "一心一意，彼此相合", en: "Be united in one mind" }
+      - { zh: "各人跟从自己喜欢的老师", en: "Each follow the teacher they like" }
+      - { zh: "按带领人分成几个小教会", en: "Split into small churches by leader" }
+    answer: 0
+    explain: { zh: "保罗说：“弟兄们，我借我们主耶稣基督的名劝你们都说一样的话。你们中间也不可分党，只要一心一意，彼此相合。”（林前 1:10）", en: "Paul appeals to them in the name of our Lord Jesus Christ to agree with one another, to have no divisions among them, and to be united in the same mind (1 Corinthians 1:10)." }
 ---
 
 ## 写给哥林多的信 | A letter to Corinth

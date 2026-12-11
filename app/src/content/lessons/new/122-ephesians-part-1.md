@@ -40,6 +40,13 @@ check:
       - { zh: "中间隔断的墙", en: "The dividing wall" }
     answer: 2
     explain: { zh: "以弗所书 2:14 说，基督是我们的和睦，将两下合而为一，拆毁了中间隔断的墙。犹太人和外邦人在基督里成为一个新人（2:15）。", en: "Ephesians 2:14: Christ is our peace, who made the two one and broke down the dividing wall of hostility. Jews and Gentiles become one new humanity in him (2:15)." }
+  - q: { zh: "以弗所书 2 章说，人从前在过犯罪恶中是什么光景？", en: "According to Ephesians 2, what was our condition in trespasses and sins?" }
+    options:
+      - { zh: "死在过犯罪恶之中", en: "Dead in trespasses and sins" }
+      - { zh: "本来很好，只差一点", en: "Basically good, only a little short" }
+      - { zh: "只是生了一点小病", en: "Only a little unwell" }
+    answer: 0
+    explain: { zh: "第 2 章说：“你们死在过犯罪恶之中，他叫你们活过来。”（弗 2:1）。神有丰富的怜悯，在我们死在过犯中的时候，叫我们与基督一同活过来（弗 2:4-5）。", en: "Chapter 2 says they were dead in trespasses and sins, and God made them alive (Ephesians 2:1). Rich in mercy, God made us alive together with Christ even when we were dead in our trespasses (Ephesians 2:4-5)." }
 ---
 
 ## 这封信的结构 | How the letter is arranged

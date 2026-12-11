@@ -40,6 +40,13 @@ check:
       - { zh: "诗人决定从此再也不向神祷告了", en: "The psalmist resolved never to pray to God again" }
     answer: 1
     explain: { zh: "诗篇 13 篇一连问了四次“要到几时呢”，最后说：但我倚靠你的慈爱，我的心因你的救恩快乐；我要向耶和华歌唱，因他用厚恩待我（诗 13:5-6）。哀歌可以从诉苦走到信靠。", en: "Psalm 13 asks “How long?” four times, then ends, “But I trust in your loving kindness. My heart rejoices in your salvation. I will sing to Yahweh, because he has been good to me” (13:5-6). Lament can move from complaint to trust." }
+  - q: { zh: "这一课说，旷野里的怨言和诗篇的哀告，一个分别在于对着谁说。哀告是对着谁说的？", en: "This lesson says one difference between grumbling in the wilderness and lament in the Psalms is who it is spoken to. Who is lament spoken to?" }
+    options:
+      - { zh: "直接对神说的", en: "Directly to God" }
+      - { zh: "说给仇敌听的", en: "To enemies" }
+      - { zh: "写给后人看的", en: "To later readers" }
+    answer: 0
+    explain: { zh: "这一课说，旷野里的怨言常常是对着摩西、对着彼此说的，在背后议论；诗篇的哀告是直接对神说的，带着痛苦往神那里去，求他回应。", en: "The lesson says the grumbling in the wilderness was often spoken to Moses or to one another, behind people's backs; the laments in the Psalms are spoken straight to God, taking pain to him and asking him to answer." }
 ---
 
 ## 旷野里的怨言 | Grumbling in the wilderness

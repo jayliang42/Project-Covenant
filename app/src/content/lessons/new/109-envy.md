@@ -40,6 +40,13 @@ check:
       - { zh: "你要和他比一比", en: "Compare yourself to him" }
     answer: 0
     explain: { zh: "耶稣告诉彼得他将来怎样死，彼得看见约翰，就问：主啊，这人将来如何？耶稣说：我若要他等到我来的时候，与你何干？你跟从我吧（约 21:21-22）。", en: "After Jesus told Peter how he would die, Peter saw John and asked, “Lord, what about this man?” Jesus said, “If I desire that he stay until I come, what is that to you? You follow me” (John 21:21-22)." }
+  - q: { zh: "箴言 14:30 怎样说嫉妒？", en: "What does Proverbs 14:30 say about envy?" }
+    options:
+      - { zh: "嫉妒是骨中的朽烂", en: "Envy is rottenness to the bones" }
+      - { zh: "嫉妒能叫人更加努力", en: "Envy makes people work harder" }
+      - { zh: "嫉妒是人之常情，无伤大雅", en: "Envy is only natural and does no harm" }
+    answer: 0
+    explain: { zh: "箴言说：“心中安静是肉体的生命；嫉妒是骨中的朽烂”（箴 14:30）。这一课说，嫉妒伤害自己，也伤害别人。", en: "Proverbs says a calm heart gives life to the body, but envy rots the bones (Proverbs 14:30). The lesson says envy harms both ourselves and others." }
 ---
 
 ## 嫉妒从比较开始 | Envy begins with comparison

@@ -40,6 +40,13 @@ check:
       - { zh: "爱是给没有恩赐的人的", en: "Love is for people who have no gifts" }
     answer: 1
     explain: { zh: "保罗把讲恩赐的第 12 章和第 14 章，用讲爱的第 13 章连在一起。恩赐要用爱来使用。", en: "Paul links chapter 12 and chapter 14, which are about gifts, with chapter 13, which is about love. Gifts are to be used in love." }
+  - q: { zh: "不知道自己有什么恩赐的人，这一课建议怎样开始？", en: "For someone who does not know their gifts, how does this lesson suggest starting?" }
+    options:
+      - { zh: "先去服事，在做的过程中慢慢发现", en: "Start serving and discover them along the way" }
+      - { zh: "先等神在梦里或异象中告诉自己", en: "Wait for God to tell you in a dream or vision" }
+      - { zh: "先参加恩赐测验，合格才服事", en: "Pass a gifts test before serving" }
+    answer: 0
+    explain: { zh: "这一课说，很多人一开始不知道自己有什么恩赐。比较实际的做法是先去服事，从有需要的地方开始，例如接待新朋友、带孩子、做饭，在做的过程中慢慢发现。", en: "The lesson says many people do not know their gifts at first. A practical way is to start serving where there is need, such as welcoming newcomers, caring for children or cooking, and to discover your gifts along the way." }
 further:
   - label: { zh: "仆人式带领（双语讲道研读笔记）", en: "Servant Leadership (Bilingual Study)" }
     path: Bilingual_Notes/2026-01-25_Sunday_Servant_Leadership.md

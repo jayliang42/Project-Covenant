@@ -40,6 +40,13 @@ check:
       - { zh: "按律法领受", en: "Received by the law" }
     answer: 0
     explain: { zh: "提摩太前书 4:4-5 说，凡神所造的物都是好的，若感谢着领受，就没有一样可弃的，都因神的道和人的祈求成为圣洁了。", en: "1 Timothy 4:4-5: everything God created is good, and nothing is to be rejected if received with thanksgiving, for it is sanctified by the word of God and prayer." }
+  - q: { zh: "保罗在风浪中的船上做了什么？", en: "What did Paul do on the ship in the storm?" }
+    options:
+      - { zh: "拿着饼，在众人面前祝谢了神", en: "Took bread and gave thanks to God in front of everyone" }
+      - { zh: "叫大家先禁食，等风浪过去", en: "Told everyone to fast until the storm passed" }
+      - { zh: "独自躲起来祷告，不和别人吃饭", en: "Hid away to pray alone and ate with no one" }
+    answer: 0
+    explain: { zh: "这一课说，保罗劝船上的人吃饭，然后“就拿着饼，在众人面前祝谢了神，擘开吃”（徒 27:35）。在危险中，他仍然为饮食感谢神。", en: "The lesson says Paul urged those on the ship to eat, then took bread, gave thanks to God in front of everyone, broke it and ate (Acts 27:35). In danger he still thanked God for food." }
 ---
 
 ## 耶稣吃饭以前祝谢 | Jesus gave thanks before eating

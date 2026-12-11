@@ -40,6 +40,13 @@ check:
       - { zh: "在河里把身体和衣服洗干净", en: "Washing body and clothes clean in a river" }
     answer: 1
     explain: { zh: "罗马书 6:3-4 说，我们受洗归入基督耶稣的人，是受洗归入他的死；所以藉着洗礼归入死，和他一同埋葬，叫我们一举一动有新生的样式。", en: "Romans 6:3-4: those baptized into Christ Jesus were baptized into his death, buried with him through baptism, so that we too might walk in newness of life." }
+  - q: { zh: "这一课说，受洗以前需要等到自己够好吗？", en: "According to this lesson, must we wait until we are good enough to be baptized?" }
+    options:
+      - { zh: "不必等到自己够好才受洗", en: "No need to wait until we are good enough" }
+      - { zh: "受洗以前要先读完整本圣经", en: "We must first read the whole Bible" }
+      - { zh: "受洗要等到年老的时候", en: "Baptism should wait until old age" }
+    answer: 0
+    explain: { zh: "这一课说，不必等到自己“够好”，洗礼是对神恩典的回应。保罗曾被问：“现在你为什么耽延呢？起来……受洗”（徒 22:16）。", en: "The lesson says there is no need to wait until we are good enough; baptism is a response to God's grace. Paul himself was asked why he was waiting, and told to get up and be baptized (Acts 22:16)." }
 ---
 
 ## 使徒行传里的洗礼 | Baptism in Acts

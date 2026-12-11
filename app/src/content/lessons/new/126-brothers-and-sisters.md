@@ -40,6 +40,13 @@ check:
       - { zh: "要谨慎自守，免去一切的贪心", en: "Guard against all covetousness" }
     answer: 2
     explain: { zh: "有人请耶稣叫他兄长和他分家业。耶稣说谁立我作你们断事的官呢，又对众人说：你们要谨慎自守，免去一切的贪心，因为人的生命不在乎家道丰富（路 12:13-15）。", en: "Someone asked Jesus to make his brother share the inheritance. Jesus declined to arbitrate and told the crowd, “Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses” (Luke 12:13-15)." }
+  - q: { zh: "雅各多年以后回家，以扫怎样迎接他？", en: "When Jacob came home years later, how did Esau meet him?" }
+    options:
+      - { zh: "跑来抱住他，两个人就哭了", en: "Ran to embrace him, and they wept" }
+      - { zh: "派人在路上埋伏，要杀死他", en: "Set an ambush on the road to kill him" }
+      - { zh: "不肯见他，叫仆人把他赶走", en: "Refused to see him and had servants drive him off" }
+    answer: 0
+    explain: { zh: "多年以后，雅各回家，心里害怕以扫报复；“以扫跑来迎接他，将他抱住，又搂着他的颈项，与他亲嘴，两个人就哭了。”（创 33:4）", en: "Years later Jacob came home afraid that Esau would take revenge. Esau ran to meet him, embraced him, fell on his neck and kissed him, and they wept (Genesis 33:4)." }
 ---
 
 ## 我岂是看守我兄弟的吗？ | Am I my brother's keeper?

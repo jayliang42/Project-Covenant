@@ -40,6 +40,13 @@ check:
       - { zh: "各样处境中都可以感谢神", en: "Thank God in every situation" }
     answer: 2
     explain: { zh: "保罗说的是“凡事谢恩”，在各样的事上感谢。哈巴谷在田地不出粮食的时候，仍然“因救我的神喜乐”（哈 3:18）。", en: "Paul speaks of giving thanks in everything. When the fields yielded no food, Habakkuk could still say, “I will be joyful in the God of my salvation” (Habakkuk 3:18)." }
+  - q: { zh: "诗篇 103:2 说，不可忘记什么？", en: "According to Psalm 103:2, what must we not forget?" }
+    options:
+      - { zh: "他的一切恩惠", en: "All his benefits" }
+      - { zh: "自己的一切功劳", en: "All our own achievements" }
+      - { zh: "别人的一切过错", en: "All the wrongs others did" }
+    answer: 0
+    explain: { zh: "诗人对自己说：“我的心哪，你要称颂耶和华！不可忘记他的一切恩惠！”（诗 103:2）。这一课说，感恩让人记得，我们所有的都是领受来的。", en: "The psalmist tells his own soul to bless the LORD and not forget all his benefits (Psalm 103:2). The lesson says thanksgiving reminds us that all we have is received." }
 ---
 
 ## 那九个在哪里？ | Where are the nine?

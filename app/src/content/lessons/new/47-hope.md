@@ -40,6 +40,13 @@ check:
       - { zh: "患难生忍耐，忍耐生老练，老练生盼望", en: "Suffering, perseverance, character, hope" }
     answer: 2
     explain: { zh: "保罗说，在患难中也欢欢喜喜，“因为知道患难生忍耐，忍耐生老练，老练生盼望”（罗 5:3-4），而且盼望不至于羞耻，因为神的爱浇灌在我们心里（5:5）。", en: "Paul says we rejoice in sufferings, knowing that suffering produces perseverance, perseverance proven character, and character hope (Romans 5:3-4), a hope that does not disappoint because God's love has been poured into our hearts (5:5)." }
+  - q: { zh: "这一课说，锚能为船做什么？", en: "According to this lesson, what does an anchor do for a ship?" }
+    options:
+      - { zh: "让船在风浪中不被冲走", en: "Keeps it from being swept away in a storm" }
+      - { zh: "叫海上的风浪完全停下来", en: "Makes the storm stop completely" }
+      - { zh: "让船在海上开得更快一些", en: "Makes the ship sail faster" }
+    answer: 0
+    explain: { zh: "希伯来书说：“我们有这指望，如同灵魂的锚，又坚固又牢靠”（来 6:19）。这一课说，锚不能阻止风浪，它能让船在风浪中不被冲走。", en: "Hebrews says we have this hope as an anchor of the soul, sure and steadfast (Hebrews 6:19). The lesson says an anchor does not stop the storm; it keeps the ship from being swept away in it." }
 ---
 
 ## 有根基的盼望 | A hope with a foundation

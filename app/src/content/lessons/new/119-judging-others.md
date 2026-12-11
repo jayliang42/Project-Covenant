@@ -40,6 +40,13 @@ check:
       - { zh: "在聚会中当着众人公开责备他", en: "Rebuke him in front of everyone at the meeting" }
     answer: 0
     explain: { zh: "加拉太书 6:1 说，若有人偶然被过犯所胜，你们属灵的人就当用温柔的心把他挽回过来，又当自己小心，恐怕也被引诱。", en: "Galatians 6:1: if someone is caught in a sin, you who are spiritual should restore him gently, watching yourselves lest you also be tempted." }
+  - q: { zh: "下面哪一项属于这一课说的、圣经所禁止的论断？", en: "Which of these is a kind of judging that this lesson says the Bible forbids?" }
+    options:
+      - { zh: "猜测别人的动机", en: "Guessing other people's motives" }
+      - { zh: "分辨一件事的是非对错", en: "Telling right from wrong in a matter" }
+      - { zh: "私下温柔地指出弟兄的错", en: "Pointing out a brother's fault privately and gently" }
+    answer: 0
+    explain: { zh: "这一课说，耶稣也说要“按公平断定是非”（约 7:24），所以不要论断并不等于不分是非。圣经禁止的论断，包括定人的罪、轻看人、猜测别人的动机、只看外表、把自己放在神的位置上。", en: "The lesson says Jesus also told people to judge with right judgment (John 7:24), so not judging does not mean ignoring right and wrong. The judging the Bible forbids includes condemning or despising others, guessing their motives, looking only at appearance, and putting ourselves in God's place." }
 ---
 
 ## 刺和梁木 | The speck and the beam

@@ -40,6 +40,13 @@ check:
       - { zh: "君王的形像", en: "The form of a king" }
     answer: 1
     explain: { zh: "腓立比书 2:7 说，基督反倒虚己，取了奴仆的形像，成为人的样式。保罗用这段话劝信徒彼此谦让（2:3-5）。", en: "Philippians 2:7: Christ emptied himself, taking the form of a servant, being made in human likeness. Paul uses this to urge humility toward one another (2:3-5)." }
+  - q: { zh: "保罗劝腓立比的信徒怎样看待别人？", en: "How does Paul urge the Philippians to regard others?" }
+    options:
+      - { zh: "各人看别人比自己强", en: "Count others better than themselves" }
+      - { zh: "各人看自己比别人强", en: "Count themselves better than others" }
+      - { zh: "各人先顾好自己的事", en: "Look after their own affairs first" }
+    answer: 0
+    explain: { zh: "保罗说：“凡事不可结党，不可贪图虚浮的荣耀；只要存心谦卑，各人看别人比自己强。各人不要单顾自己的事，也要顾别人的事。”（腓 2:3-4）", en: "Paul tells them to do nothing out of rivalry or conceit, and in humility to count others better than themselves, each looking also to the interests of others (Philippians 2:3-4)." }
 ---
 
 ## 这封信的背景 | About this letter

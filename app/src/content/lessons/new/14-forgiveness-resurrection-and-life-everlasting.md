@@ -45,6 +45,13 @@ check:
       - { zh: "永生要等死后才开始，和现在的生活无关", en: "Eternal life begins only after death and has nothing to do with life now" }
     answer: 0
     explain: { zh: "永生讲的是和神的关系，这关系从信的时候就开始，死也不能把它中断。", en: "Eternal life is about a relationship with God. It begins when a person believes, and death cannot break it." }
+  - q: { zh: "这一课说，罪得赦免的根据是什么？", en: "According to this lesson, what is forgiveness based on?" }
+    options:
+      - { zh: "基督在十字架上所做的事", en: "What Christ did on the cross" }
+      - { zh: "我们当天心里的感觉", en: "How we feel on a given day" }
+      - { zh: "我们行善积下的功劳", en: "The merit of our good works" }
+    answer: 0
+    explain: { zh: "这一课说，赦免的根据是基督在十字架上所做的事，所以它不取决于我们当天的感觉。诗篇说：“东离西有多远，他叫我们的过犯离我们也有多远”（诗 103:12）。", en: "The lesson says forgiveness rests on what Christ did on the cross, so it does not depend on how we feel on a given day. The psalm says that as far as the east is from the west, so far has he removed our transgressions from us (Psalm 103:12)." }
 further:
   - label: { zh: "使徒信经逐句读", en: "The Apostles’ Creed, Phrase by Phrase" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md

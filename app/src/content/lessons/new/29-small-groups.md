@@ -45,6 +45,13 @@ check:
       - { zh: "保密；若有人会受伤害，请带领者和负责同工一起处理", en: "Keep it confidential; if someone may be harmed, involve leaders" }
     answer: 2
     explain: { zh: "保密能让人放心说真话。但保密有限度，遇到安全问题要先顾安全。", en: "Confidentiality lets people speak truthfully. But it has limits: where safety is at stake, safety comes first." }
+  - q: { zh: "传道书 4 章说两个人总比一个人好，原因之一是什么？", en: "Ecclesiastes 4 says two are better than one. What is one reason?" }
+    options:
+      - { zh: "跌倒的时候，可以扶起同伴", en: "If one falls, the other can lift him up" }
+      - { zh: "两个人可以分到更多财物", en: "Two people can get more possessions" }
+      - { zh: "吵架的时候有人可以作证", en: "Someone can be a witness in a quarrel" }
+    answer: 0
+    explain: { zh: "这一课说，在几个人中间，人比较容易说出真实的困难。传道书说：“两个人总比一个人好……若是跌倒，这人可以扶起他的同伴”（传 4:9-10）。", en: "The lesson says people find it easier to share real struggles among a few people. Ecclesiastes says two are better than one, for if one falls, the other can lift up his companion (Ecclesiastes 4:9-10)." }
 ---
 
 ## 为什么需要小组 | Why small groups
