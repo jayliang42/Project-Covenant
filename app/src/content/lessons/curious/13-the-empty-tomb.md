@@ -35,9 +35,9 @@ check:
     explain: { zh: "四福音书都说妇女们最先到了坟墓，抹大拉的马利亚是其中一位。彼得和约翰是听了妇女的话才跑去的（约 20:2-3）；亚利马太的约瑟是安葬耶稣的人。在那个时代，妇女的证词常常不被看重，福音书仍然这样记载。", en: "All four Gospels say women reached the tomb first, Mary Magdalene among them. Peter and John ran there after hearing the women (John 20:2-3); Joseph of Arimathea was the one who buried Jesus. Women's testimony was often discounted in that era, yet the Gospels record it this way." }
   - q: { zh: "《路加福音》里，复活的耶稣怎样让门徒知道他不是鬼魂？", en: "In Luke, how did the risen Jesus show the disciples he was not a ghost?" }
     options:
-      - { zh: "请天使为他作见证", en: "Had angels testify for him" }
+      - { zh: "请坟墓旁的天使为他作见证", en: "Had the angels at the tomb testify for him" }
       - { zh: "让他们摸他，又在他们面前吃东西", en: "Let them touch him and ate in front of them" }
-      - { zh: "在他们面前行了一个大神迹", en: "Performed a great miracle before them" }
+      - { zh: "在他们面前行了一个从天上来的大神迹", en: "Performed a great sign from heaven before them" }
     answer: 1
     explain: { zh: "耶稣说：“摸我看看！魂无骨无肉，你们看，我是有的”（路 24:39）。福音书讲的是身体的复活。", en: "Jesus said, “Touch me and see, for a spirit doesn’t have flesh and bones, as you see that I have” (Luke 24:39). The Gospels describe a bodily resurrection." }
 further:

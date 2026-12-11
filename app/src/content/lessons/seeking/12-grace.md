@@ -34,8 +34,8 @@ check:
   - q: { zh: "《罗马书》6:23 把“罪的工价”和“神的恩赐”对比。神的恩赐是什么？", en: "Romans 6:23 contrasts “the wages of sin” with “the free gift of God.” What is God's gift?" }
     options:
       - { zh: "在我们的主基督耶稣里的永生", en: "Eternal life in Christ Jesus our Lord" }
-      - { zh: "今生的财富和健康", en: "Wealth and health in this life" }
-      - { zh: "一套更容易遵守的规矩", en: "An easier set of rules to keep" }
+      - { zh: "今生的财富、健康和平安", en: "Wealth, health and ease in this life" }
+      - { zh: "一套比律法更容易遵守的规矩", en: "A set of rules easier to keep than the law" }
     answer: 0
     explain: { zh: "工价是做工挣来的，恩赐是白白送的。保罗用这两个词说明：死是人挣来的，永生是神送的。", en: "Wages are earned by work, and a gift is given freely. Paul uses the two words to show that death is earned, and eternal life is given by God." }
   - q: { zh: "在葡萄园工人的比喻里，最后一个钟头才来的工人得到了什么？", en: "In the parable of the vineyard workers, what did those who came at the last hour receive?" }

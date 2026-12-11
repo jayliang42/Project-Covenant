@@ -35,9 +35,9 @@ check:
     explain: { zh: "箴言 12:1 说，喜爱管教的，就是喜爱知识；恨恶责备的，却是畜类。愿意被指正的人才会进步。", en: "Proverbs 12:1: whoever loves correction loves knowledge, but one who hates reproof is stupid. Those willing to be corrected grow." }
   - q: { zh: "百基拉和亚居拉听了亚波罗讲道以后怎样做？", en: "What did Priscilla and Aquila do after hearing Apollos preach?" }
     options:
-      - { zh: "叫他以后不要再讲道", en: "Told him to stop preaching" }
+      - { zh: "叫他以后不要再在会堂讲道", en: "Told him to stop preaching in the synagogue" }
       - { zh: "接他来，将神的道讲解得更详细", en: "Took him aside and explained more accurately" }
-      - { zh: "在会堂里当众指责他", en: "Rebuked him publicly" }
+      - { zh: "在会堂里当着众人指责他讲错了", en: "Rebuked him in front of everyone for getting it wrong" }
     answer: 1
     explain: { zh: "百基拉、亚居拉听了亚波罗讲道，就接他来，将神的道给他讲解更加详细（徒 18:26）。他们私下纠正，亚波罗也虚心接受，后来大有帮助。", en: "Priscilla and Aquila heard Apollos, took him aside and explained the way of God more accurately (Acts 18:26). They corrected him privately, he received it, and he became a great help." }
 ---

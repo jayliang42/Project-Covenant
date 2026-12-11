@@ -30,16 +30,16 @@ reflect:
 check:
   - q: { zh: "1947 年发现的“死海古卷”（如大以赛亚书卷 1QIsaᵃ）对旧约文本研究最大的贡献是什么？", en: "What was a major contribution of the Dead Sea Scrolls (such as the Great Isaiah Scroll, 1QIsaᵃ) to Old Testament textual study?" }
     options:
-      - { zh: "证明旧约是在中世纪才由拉比写成的", en: "Proved rabbis wrote the Old Testament in the Middle Ages" }
-      - { zh: "里面主要是新约各卷的希腊文书信抄本", en: "They are mostly Greek copies of New Testament letters" }
+      - { zh: "证明旧约是在中世纪才由几位拉比写成的", en: "Proved that a few rabbis wrote the Old Testament in the Middle Ages" }
+      - { zh: "里面主要是新约各卷书信的希腊文抄本和注释", en: "They are mostly Greek copies of New Testament letters with commentary" }
       - { zh: "提供比马所拉抄本早约一千年的抄本，显示文本相当稳定", en: "Texts a thousand years older than the Masoretic, showing stability" }
     answer: 2
     explain: { zh: "死海古卷让学者可以直接比对相隔一千年的希伯来文抄本。结果显示文本的主体传承可靠，也有助于校勘细节。", en: "The Qumran scrolls let scholars compare Hebrew manuscripts a thousand years apart. The results show that the main body of the text was passed on reliably, and they help with points of detail." }
   - q: { zh: "关于新约抄本中的“异文”（variants），下面哪项描述符合文本校勘学的事实？", en: "Which statement accurately describes textual variants among New Testament manuscripts?" }
     options:
       - { zh: "多是拼写词序等细节，可比对恢复，主要教义不受影响", en: "Mostly spelling and word order; recoverable; no major doctrine affected" }
-      - { zh: "每一份抄本讲的都是完全不同的故事", en: "Every manuscript tells a different story" }
-      - { zh: "所有抄本之间没有任何一个字的差别", en: "No two manuscripts differ by a single word" }
+      - { zh: "每一份抄本讲的都是完全不同的故事和教导", en: "Every manuscript tells a different story with different teaching" }
+      - { zh: "所有抄本之间连一个字的差别都没有", en: "No two manuscripts differ by even a single word" }
     answer: 0
     explain: { zh: "文本校勘学不隐瞒异文，例如《马可福音》结尾的长短两种版本，现代圣经都有注明。学者的结论是，经文要传达的信息是可靠的。", en: "Textual criticism does not hide variants. Modern Bibles note, for example, the longer and shorter endings of Mark. Scholars conclude that the message of the text is reliable." }
 further:

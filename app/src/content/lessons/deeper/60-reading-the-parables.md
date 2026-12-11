@@ -40,9 +40,9 @@ check:
     explain: { zh: "所以浪子比喻的结尾落在大儿子身上：他代表的正是在外面不肯进来的法利赛人。", en: "That is why the parable of the lost son ends with the elder brother: he stands for the Pharisees who refuse to come in." }
   - q: { zh: "关于比喻的寓意解释，下面哪一项比较准确？", en: "Which statement about allegorical readings of the parables is more accurate?" }
     options:
-      - { zh: "每个比喻只能有一个要点", en: "Each parable has exactly one point" }
+      - { zh: "每个比喻只能有一个要点，其余都不算", en: "Each parable has exactly one point and nothing else counts" }
       - { zh: "比喻可以有几个要点，但要从上下文出发", en: "Parables may have several points, read in context" }
-      - { zh: "每个细节都必须有象征意义", en: "Every detail must be symbolic" }
+      - { zh: "每个细节都必须有象征意义，不能放过", en: "Every detail must be symbolic, none left out" }
     answer: 1
     explain: { zh: "耶稣自己也解释过撒种的比喻里几样东西代表什么（可 4:13-20），所以比喻里可以有象征，但不必给每个细节都找意思。", en: "Jesus himself explained what several things in the parable of the sower stand for (Mark 4:13-20), so parables can contain symbols, but not every detail needs a meaning." }
 further:

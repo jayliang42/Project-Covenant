@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "箴言 26:4 说“不要照愚昧人的愚妄话回答他”，26:5 又说“要照愚昧人的愚妄话回答他”。这两句最好怎样理解？", en: "Proverbs 26:4 says, “Don't answer a fool according to his folly,” and 26:5 says, “Answer a fool according to his folly.” How are these best understood?" }
     options:
-      - { zh: "两句里只有一句是对的", en: "Only one is true" }
+      - { zh: "两句里只有一句是对的，另一句错了", en: "Only one is true; the other is wrong" }
       - { zh: "有意并列：不同处境用不同方式回应", en: "Placed together on purpose: different situations, different responses" }
-      - { zh: "编者没有发现前后写错了", en: "The editor missed an error" }
+      - { zh: "编者没有发现前后两句写错了", en: "The editor missed an error between the two lines" }
     answer: 1
     explain: { zh: "两句各自说明了理由：一句是“恐怕你与他一样”，一句是“免得他自以为有智慧”。智慧文学常用这种方式让读者思考。", en: "Each gives its own reason: “lest you also be like him,” and “lest he be wise in his own eyes.” Wisdom literature often uses this to make readers think." }
   - q: { zh: "撒母耳记和历代志记载大卫数点百姓的数字不同。常见的解释有哪些？", en: "Samuel and Chronicles give different numbers for David's census. What explanations are commonly offered?" }
     options:
-      - { zh: "这两段经文的数字其实完全一样", en: "The numbers are the same" }
+      - { zh: "这两段经文的数字其实完全一样，没有差别", en: "The numbers are actually the same, with no difference" }
       - { zh: "统计范围可能不同，或抄写出错，学者看法不一", en: "Different scope or copying errors; scholars differ" }
-      - { zh: "这证明整本圣经的数字都不可信", en: "All Bible numbers are unreliable" }
+      - { zh: "这证明整本圣经里的数字都不可信", en: "This proves every number in the Bible is unreliable" }
     answer: 1
     explain: { zh: "古代抄本里，数字是比较容易抄错的地方。持守“无误”的人通常认为无误是指原稿。", en: "Numbers are among the places most easily miscopied in ancient manuscripts. Those who hold to inerrancy usually apply it to the original manuscripts." }
 sources:

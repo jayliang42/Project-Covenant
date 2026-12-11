@@ -36,8 +36,8 @@ check:
   - q: { zh: "公会禁止彼得、约翰奉耶稣的名讲论，他们怎样回答？", en: "When the council forbade Peter and John to speak in Jesus' name, how did they answer?" }
     options:
       - { zh: "我们所看见所听见的，不能不说", en: "We cannot help speaking what we have seen and heard" }
-      - { zh: "我们暂时离开耶路撒冷", en: "We will leave Jerusalem for now" }
-      - { zh: "我们只在家里私下讲", en: "We will speak only privately at home" }
+      - { zh: "我们暂时离开耶路撒冷，躲一躲", en: "We will leave Jerusalem for now and lie low" }
+      - { zh: "我们以后只在家里私下讲", en: "From now on we will speak only privately at home" }
     answer: 0
     explain: { zh: "公会恐吓他们不可再奉耶稣的名讲论。彼得、约翰说：“听从你们，不听从神，这在神面前合理不合理，你们自己酌量吧！我们所看见所听见的，不能不说”（徒 4:19-20）。", en: "The council threatened them not to speak in Jesus' name. Peter and John said, “Whether it is right in the sight of God to listen to you rather than to God, judge for yourselves, for we can’t help telling the things which we saw and heard” (Acts 4:19-20)." }
 ---

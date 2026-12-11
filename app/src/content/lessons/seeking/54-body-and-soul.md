@@ -29,8 +29,8 @@ check:
   - q: { zh: "三分说常引用哪一节经文？", en: "Which verse is often cited for the threefold (trichotomist) view?" }
     options:
       - { zh: "帖撒罗尼迦前书 5:23", en: "1 Thessalonians 5:23" }
-      - { zh: "约翰福音 3:16", en: "John 3:16" }
-      - { zh: "创世记 1:1", en: "Genesis 1:1" }
+      - { zh: "帖撒罗尼迦后书 2:15", en: "2 Thessalonians 2:15" }
+      - { zh: "哥林多前书 13:13", en: "1 Corinthians 13:13" }
     answer: 0
     explain: { zh: "“愿你们的灵与魂与身子得蒙保守。”反对的人认为“灵”和“魂”在这里是同义词，用来表示全人。", en: "“May your whole spirit, soul, and body be preserved.” Opponents read spirit and soul here as synonyms expressing the whole person." }
   - q: { zh: "创世记 2:7 里“有灵的活人”，英文译本 WEB 怎样翻译？", en: "How does the WEB translate the phrase in Genesis 2:7 that the Chinese Union Version renders “a living person with spirit”?" }

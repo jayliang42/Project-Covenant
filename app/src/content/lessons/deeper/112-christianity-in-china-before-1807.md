@@ -24,8 +24,8 @@ check:
   - q: { zh: "现存最早记载基督教来到中国的文物是什么？", en: "What is the earliest surviving record of Christianity's arrival in China?" }
     options:
       - { zh: "西安的大秦景教流行中国碑", en: "The Nestorian Stele in Xi'an" }
-      - { zh: "泉州的十字架石刻", en: "Cross carvings in Quanzhou" }
-      - { zh: "北京的利玛窦墓碑", en: "Matteo Ricci's tomb in Beijing" }
+      - { zh: "泉州出土的十字架石刻", en: "Cross carvings unearthed in Quanzhou" }
+      - { zh: "北京的利玛窦墓碑和碑文", en: "Matteo Ricci's tomb and its inscription in Beijing" }
     answer: 0
     explain: { zh: "碑立于唐朝，记载主后 635 年阿罗本来到长安。", en: "The stele dates from the Tang dynasty and records Alopen's arrival in Chang'an in AD 635." }
   - q: { zh: "利玛窦和谁一起把欧几里得的《几何原本》译成中文？", en: "With whom did Matteo Ricci translate Euclid's Elements into Chinese?" }

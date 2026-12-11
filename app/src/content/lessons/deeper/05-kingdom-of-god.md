@@ -41,8 +41,8 @@ check:
   - q: { zh: "学者常用“已经，还没有”来描述神的国。这是什么意思？", en: "Scholars often describe God's kingdom as “already and not yet.” What does that mean?" }
     options:
       - { zh: "神的国已经借着耶稣来到，却要等他再来时才完全实现", en: "The kingdom has already come through Jesus, but will be fully realized only when he returns" }
-      - { zh: "神的国只在将来，和现在没有关系", en: "The kingdom is only in the future and has nothing to do with now" }
-      - { zh: "神的国已经完全实现，世界不会再有苦难", en: "The kingdom has fully arrived, and there will be no more suffering" }
+      - { zh: "神的国只在将来，和信徒现在的生活没有关系", en: "The kingdom is only in the future and has nothing to do with believers' lives now" }
+      - { zh: "神的国已经完全实现，这个世界不会再有苦难", en: "The kingdom has fully arrived, and this world will see no more suffering" }
     answer: 0
     explain: { zh: "耶稣赶鬼、医病、赦罪，表明国度已经来到（太 12:28）。他又教门徒祷告“愿你的国降临”，说明还有完成的那一天。", en: "Jesus cast out demons, healed, and forgave sins, showing that the kingdom had come (Matthew 12:28). He also taught his disciples to pray “Let your Kingdom come,” showing that its completion is still ahead." }
 further:

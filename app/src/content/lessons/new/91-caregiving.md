@@ -36,8 +36,8 @@ check:
   - q: { zh: "叶忒罗对摩西说了什么？", en: "What did Jethro say to Moses?" }
     options:
       - { zh: "这事太重，你独自一人办理不了", en: "This is too heavy for you to do alone" }
-      - { zh: "你应该再多做一些", en: "You should do even more" }
-      - { zh: "你可以把百姓交给别人", en: "You may give up the people" }
+      - { zh: "你应该再多做一些，不要偷懒", en: "You should do even more and not slack" }
+      - { zh: "你可以把百姓交给别人，自己回家去", en: "You may hand the people over and go home" }
     answer: 0
     explain: { zh: "叶忒罗看见摩西从早到晚独自审判百姓，就说：你和这些百姓必都疲惫，因为这事太重，你独自一人办理不了（出 18:17-18），并建议他分担给别人。照顾人的人也需要帮手。", en: "Seeing Moses judging the people alone from morning to evening, Jethro said he and the people would wear out, for the work was too heavy to do alone (Exodus 18:17-18), and advised sharing it. Caregivers need help too." }
 ---

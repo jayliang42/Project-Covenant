@@ -36,8 +36,8 @@ check:
   - q: { zh: "雅各说做计划的时候应当怎样说？", en: "What does James say we should say when making plans?" }
     options:
       - { zh: "主若愿意，我们就可以做这事或那事", en: "If the Lord wills, we will do this or that" }
-      - { zh: "明天一定会成功赚钱", en: "We will succeed tomorrow for certain" }
-      - { zh: "一切都靠自己努力，不必问神", en: "It all depends on us, not God" }
+      - { zh: "明天我们一定会成功，赚到钱", en: "We will certainly succeed and make money tomorrow" }
+      - { zh: "一切都靠自己努力，不必去问神", en: "It all depends on our own effort; no need to ask God" }
     answer: 0
     explain: { zh: "雅各书 4:13-15 说，你们的生命不过是一片云雾，所以只当说：主若愿意，我们就可以活着，也可以做这事，或做那事。", en: "James 4:13-15: your life is a vapor, so you ought to say, if the Lord wills, we will live and do this or that." }
 ---

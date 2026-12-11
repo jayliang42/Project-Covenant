@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "耶稣说要先做什么，才能看得清楚去掉弟兄眼中的刺？", en: "According to Jesus, what must we do first to see clearly to remove the speck from a brother's eye?" }
     options:
-      - { zh: "先告诉所有的人", en: "Tell everyone first" }
-      - { zh: "先等他自己改正", en: "Wait for him to change" }
+      - { zh: "先把他的错告诉所有的人", en: "First tell everyone about his fault" }
+      - { zh: "先等他自己发现、自己改正", en: "Wait for him to notice and change himself" }
       - { zh: "先去掉自己眼中的梁木", en: "Remove the log from your own eye" }
     answer: 2
     explain: { zh: "耶稣说，你这假冒为善的人，先去掉自己眼中的梁木，然后才能看得清楚，去掉你弟兄眼中的刺（太 7:5）。先省察自己，再去帮助别人。", en: "Jesus said, you hypocrite, first take the log out of your own eye, then you will see clearly to remove the speck from your brother's eye (Matthew 7:5). Examine yourself before helping others." }
   - q: { zh: "加拉太书 6:1 说，有人被过犯所胜，属灵的人当怎样做？", en: "According to Galatians 6:1, what should spiritual people do when someone is caught in a fault?" }
     options:
       - { zh: "用温柔的心把他挽回过来", en: "Restore him gently" }
-      - { zh: "从此远离这个人", en: "Avoid him" }
-      - { zh: "在会中公开责备他", en: "Rebuke him publicly" }
+      - { zh: "从此远离这个人，不再来往", en: "Avoid him from then on and cut contact" }
+      - { zh: "在聚会中当着众人公开责备他", en: "Rebuke him in front of everyone at the meeting" }
     answer: 0
     explain: { zh: "加拉太书 6:1 说，若有人偶然被过犯所胜，你们属灵的人就当用温柔的心把他挽回过来，又当自己小心，恐怕也被引诱。", en: "Galatians 6:1: if someone is caught in a sin, you who are spiritual should restore him gently, watching yourselves lest you also be tempted." }
 ---

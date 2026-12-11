@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "约翰说，我们若认自己的罪，神会怎样？", en: "According to John, what does God do if we confess our sins?" }
     options:
-      - { zh: "只赦免我们那些小的罪", en: "Forgive only our small sins" }
+      - { zh: "只赦免我们那些比较小的罪", en: "Forgive only our smaller sins" }
       - { zh: "必要赦免，洗净我们一切的不义", en: "Forgive and cleanse us from all unrighteousness" }
-      - { zh: "要我们先补偿才赦免", en: "Forgive after we make up for it" }
+      - { zh: "要我们先作出补偿，然后才赦免", en: "Forgive only after we have made up for it" }
     answer: 1
     explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。", en: "1 John 1:9: if we confess our sins, he is faithful and righteous to forgive us and cleanse us from all unrighteousness." }
   - q: { zh: "约翰说，我们怎样晓得自己认识神？", en: "How does John say we know that we know God?" }

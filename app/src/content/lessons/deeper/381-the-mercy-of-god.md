@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "神在西奈山向摩西宣告，他是怎样的神？", en: "At Sinai, how did God describe himself to Moses?" }
     options:
-      - { zh: "高高在上，不过问人间的事", en: "Far above, uninvolved in human affairs" }
+      - { zh: "高高在上，不过问人间的事，也不听祷告", en: "Far above, uninvolved in human affairs and deaf to prayer" }
       - { zh: "有怜悯有恩典，不轻易发怒，有丰盛的慈爱", en: "Merciful, gracious, slow to anger, abounding in love" }
-      - { zh: "严厉公正，一点过犯都不放过", en: "Severe, letting no offense pass" }
+      - { zh: "严厉公正，一点过犯都不放过，也不赦免", en: "Severe and just, letting no offense pass and forgiving none" }
     answer: 1
     explain: { zh: "耶和华在摩西面前宣告：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实”（出 34:6）。这段话在旧约里多次被引用，例如诗篇 103:8 和约拿书 4:2。", en: "Yahweh proclaimed before Moses, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth” (Exodus 34:6). The words echo through the Old Testament, for example Psalm 103:8 and Jonah 4:2." }
   - q: { zh: "耶稣说，我们要怎样慈悲？", en: "According to Jesus, how should we be merciful?" }

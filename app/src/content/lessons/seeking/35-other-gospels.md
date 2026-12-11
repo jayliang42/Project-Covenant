@@ -36,8 +36,8 @@ check:
   - q: { zh: "现存最早完整列出新约二十七卷书的是什么？", en: "What is the earliest known list naming exactly the twenty-seven New Testament books?" }
     options:
       - { zh: "亚他那修在 367 年写的复活节书信", en: "Athanasius's Easter letter of 367" }
-      - { zh: "宗教改革时期的一次会议", en: "A council during the Reformation" }
-      - { zh: "1945 年拿戈玛第的发现", en: "The 1945 discovery at Nag Hammadi" }
+      - { zh: "宗教改革时期在德国召开的一次会议", en: "A council held in Germany during the Reformation" }
+      - { zh: "1945 年在埃及拿戈玛第的发现", en: "The 1945 discovery at Nag Hammadi in Egypt" }
     answer: 0
     explain: { zh: "在这以前，四福音和保罗书信等主要书卷，到 2 世纪中叶已经被几乎所有基督徒作者接受。", en: "Before that, the major writings such as the four Gospels and Paul's letters had been accepted by almost all Christian authorities by the mid-second century." }
 sources:

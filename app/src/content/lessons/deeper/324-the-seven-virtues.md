@@ -35,9 +35,9 @@ reflect:
 check:
   - q: { zh: "“枢德”的“枢”是什么意思？", en: "What does “cardinal” in “cardinal virtues” mean?" }
     options:
-      - { zh: "钥匙，打开天国的门", en: "A key to the Kingdom" }
+      - { zh: "钥匙，用来打开天国的门", en: "A key that opens the door of the Kingdom" }
       - { zh: "门轴，别的品格靠它们转动", en: "A hinge on which other virtues turn" }
-      - { zh: "基石，教会建在其上", en: "A cornerstone of the church" }
+      - { zh: "基石，整个教会建造在其上", en: "A cornerstone on which the whole church is built" }
     answer: 1
     explain: { zh: "“枢德”的“枢”是门轴的意思，拉丁文 cardo 也是“门轴”。智慧、公义、勇敢、节制被称为四枢德，意思是其他品格都靠它们转动。这个说法来自希腊哲学，后来被安波罗修、奥古斯丁等教父吸收。", en: "“Cardinal” comes from the Latin cardo, “hinge.” Prudence, justice, courage and temperance are called cardinal virtues because others turn on them. The idea came from Greek philosophy and was taken up by Ambrose, Augustine and others." }
   - q: { zh: "信、望、爱三样里，保罗说哪一样最大？", en: "Of faith, hope, and love, which did Paul call the greatest?" }

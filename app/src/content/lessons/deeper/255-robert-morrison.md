@@ -34,9 +34,9 @@ reflect:
 check:
   - q: { zh: "马礼逊在广州为什么要做东印度公司的翻译？", en: "Why did Morrison work as a translator for the East India Company in Guangzhou?" }
     options:
-      - { zh: "公司答应帮他把圣经运进内地", en: "The company promised to ship Bibles inland" }
+      - { zh: "公司答应用商船帮他把圣经运进内地", en: "The company promised to carry Bibles inland on its ships" }
       - { zh: "外国人不能公开传教，这职位让他留在中国", en: "Foreigners couldn't openly evangelize; the post let him stay" }
-      - { zh: "伦敦会要他用薪水支持差会", en: "The LMS wanted his salary to fund the mission" }
+      - { zh: "伦敦会要他用公司的薪水来支持差会", en: "The LMS wanted his company salary to fund the mission" }
     answer: 1
     explain: { zh: "那时外国人不能公开传教。他在 1809 年被聘为东印度公司的翻译，才得以留在中国。", en: "Foreigners could not preach openly then. He was appointed translator to the East India Company in 1809, which let him stay in China." }
   - q: { zh: "第一位中国新教信徒是谁？", en: "Who was the first Chinese Protestant believer?" }

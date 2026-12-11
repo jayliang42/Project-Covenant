@@ -33,8 +33,8 @@ reflect:
 check:
   - q: { zh: "下面哪一项是圣经成书方式的特点？", en: "Which of these is a feature of how the Bible was written?" }
     options:
-      - { zh: "由一位先知在一个地方一次写成", en: "One prophet in one place at once" }
-      - { zh: "里面只有格言和诗歌，没有历史记载", en: "It holds only sayings and poems, no history" }
+      - { zh: "由一位先知在一个地方、一段时间里一次写成", en: "One prophet wrote it in one place, all in one period" }
+      - { zh: "里面只有格言和诗歌，没有任何历史记载", en: "It holds only sayings and poems, with no history at all" }
       - { zh: "许多作者历时约一千五百年写成，常有具体时地人", en: "Many authors over about 1,500 years, with concrete times, places and people" }
     answer: 2
     explain: { zh: "例如路加福音 3:1-2 用当时的皇帝、巡抚、分封的王和大祭司来标明约翰开始传道的时间。这样写，读者就可以去查证。", en: "Luke 3:1-2, for example, dates the start of John's preaching by the emperor, governor, tetrarchs, and high priests then in office. Writing this way lets readers check." }

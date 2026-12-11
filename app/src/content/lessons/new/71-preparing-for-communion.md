@@ -35,9 +35,9 @@ check:
     explain: { zh: "保罗说，哥林多人聚会吃主的晚餐时，各人先吃自己的饭，甚至这个饥饿，那个酒醉，叫那没有的羞愧（林前 11:20-22）。轻看穷弟兄，就是轻看神的教会。", en: "Paul said that at the Lord's Supper each Corinthian went ahead with his own meal, so one was hungry and another drunk, shaming those who had nothing (1 Corinthians 11:20-22). Despising poor members despises God's church." }
   - q: { zh: "耶稣说，在祭坛上献礼物时想起弟兄向你怀怨，要怎样做？", en: "According to Jesus, what should you do if, while offering a gift, you remember a brother has something against you?" }
     options:
-      - { zh: "献完礼物以后再说", en: "Deal with it afterward" }
+      - { zh: "先献完礼物，以后有空再说", en: "Offer the gift and deal with it some other time" }
       - { zh: "先去同弟兄和好，然后来献礼物", en: "First be reconciled, then offer the gift" }
-      - { zh: "献上更多的礼物来补偿", en: "Offer a bigger gift" }
+      - { zh: "在坛上献上更多的礼物来补偿", en: "Offer a bigger gift on the altar to make up for it" }
     answer: 1
     explain: { zh: "耶稣说，你在祭坛上献礼物的时候，若想起弟兄向你怀怨，就把礼物留在坛前，先去同弟兄和好，然后来献礼物（太 5:23-24）。和好比礼仪更要紧。", en: "Jesus said if you remember at the altar that your brother has something against you, leave your gift, first be reconciled, then come and offer it (Matthew 5:23-24). Reconciliation comes before ritual." }
 ---

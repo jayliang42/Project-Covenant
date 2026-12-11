@@ -41,8 +41,8 @@ check:
   - q: { zh: "关于基督徒怎样理解这些经文，下面哪一项准确？", en: "Which statement about how Christians understand these passages is accurate?" }
     options:
       - { zh: "基督徒有几种不同的理解，没有一种能消除全部的困难", en: "Christians hold several different understandings, and none removes every difficulty" }
-      - { zh: "所有基督徒都认为这些经文不成问题", en: "All Christians think these passages pose no problem" }
-      - { zh: "基督徒认为这些命令今天仍然适用", en: "Christians think these commands still apply today" }
+      - { zh: "所有基督徒都认为这些经文不成问题，不需要解释", en: "All Christians think these passages pose no problem and need no explanation" }
+      - { zh: "基督徒普遍认为这些命令今天仍然照样适用", en: "Christians generally think these commands still apply today as they stand" }
     answer: 0
     explain: { zh: "各种理解都同意一点：这些命令只属于那个特定的时间和地点，没有任何人可以拿来为今天的暴力辩护。", en: "All the understandings agree on one point: the commands belonged to that one time and place, and no one may use them to justify violence today." }
 further:

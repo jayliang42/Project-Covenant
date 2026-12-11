@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "耶稣问律法师“律法上写的是什么？你念的是怎样呢？”这个问题有什么作用？", en: "Jesus asked the lawyer, “What is written in the law? How do you read it?” What did this question do?" }
     options:
-      - { zh: "让对方在众人面前难堪", en: "To embarrass him publicly" }
-      - { zh: "考他能不能背诵律法", en: "To test whether he could recite the law" }
+      - { zh: "让对方在众人面前难堪，说不出话", en: "To embarrass him publicly and leave him speechless" }
+      - { zh: "考他能不能一字不差地背诵律法", en: "To test whether he could recite the law word for word" }
       - { zh: "让对方回到经文，说出自己的理解", en: "To send him back to Scripture to state his own understanding" }
     answer: 2
     explain: { zh: "见路加福音 10:25-28。律法师自己回答了，耶稣说：“你回答的是。”", en: "See Luke 10:25-28. The lawyer answered himself, and Jesus said, “You have answered correctly.”" }

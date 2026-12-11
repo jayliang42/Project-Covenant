@@ -31,9 +31,9 @@ reflect:
 check:
   - q: { zh: "帕斯卡把 1654 年 11 月 23 日夜里的经历记在哪里？", en: "Where did Pascal keep his record of the night of 23 November 1654?" }
     options:
-      - { zh: "写在《思想录》的第一页", en: "On the first page of the Pensées" }
+      - { zh: "写在《思想录》手稿的第一页", en: "On the first page of the Pensées manuscript" }
       - { zh: "写在纸上，缝进衣服里随身带着", en: "On paper sewn into his coat" }
-      - { zh: "写在一封给姐姐的信里", en: "In a letter written to his sister" }
+      - { zh: "写在一封寄给姐姐的长信里", en: "In a long letter sent to his sister" }
     answer: 1
     explain: { zh: "帕斯卡把那一夜的经历写在纸上，缝进衣服里随身带着。这份文字后来被称为《追思》（Memorial）。", en: "Pascal wrote the experience of that night on paper and kept it sewn into his clothing. This text later became known as the Memorial." }
   - q: { zh: "《思想录》是什么？", en: "What are the Pensées?" }

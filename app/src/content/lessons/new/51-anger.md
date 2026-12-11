@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "以弗所书 4:26 怎样讲生气？", en: "What does Ephesians 4:26 say about anger?" }
     options:
-      - { zh: "信徒永远不可以生气", en: "Believers must never be angry" }
-      - { zh: "生了气就一定要发出来", en: "Anger must always be vented" }
+      - { zh: "信徒在任何情况下都不可以生气", en: "Believers must never be angry under any circumstances" }
+      - { zh: "生了气就一定要发出来，不然伤身", en: "Anger must always be vented, or it does harm" }
       - { zh: "生气却不要犯罪，不可含怒到日落", en: "Be angry and do not sin; not past sunset" }
     answer: 2
     explain: { zh: "以弗所书 4:26-27 说：“生气却不要犯罪；不可含怒到日落”，也不可给魔鬼留地步。生气本身不一定是罪，要紧的是不让它停留、变成伤害。", en: "Ephesians 4:26-27: “Be angry, and don’t sin.” Don’t let the sun go down on your wrath, and give no place to the devil. Anger is not always sin; what matters is not letting it linger and turn to harm." }

@@ -41,8 +41,8 @@ check:
   - q: { zh: "哥林多后书 8–9 章主要讲什么？", en: "What do 2 Corinthians 8–9 mainly concern?" }
     options:
       - { zh: "为耶路撒冷贫穷的信徒募捐", en: "The collection for the poor believers in Jerusalem" }
-      - { zh: "建造哥林多的会堂", en: "Building a synagogue in Corinth" }
-      - { zh: "在各教会选立长老", en: "Appointing elders in every church" }
+      - { zh: "为哥林多的信徒建造会堂", en: "Building a meeting house for the believers in Corinth" }
+      - { zh: "在亚该亚各教会选立长老", en: "Appointing elders in every church of Achaia" }
     answer: 0
     explain: { zh: "保罗以基督为榜样：“他本来富足，却为你们成了贫穷”（林后 8:9），又说“捐得乐意的人是神所喜爱的”（林后 9:7）。", en: "Paul points to Christ: “though he was rich, yet for your sakes he became poor” (2 Corinthians 8:9), and says, “God loves a cheerful giver” (2 Corinthians 9:7)." }
 sources:

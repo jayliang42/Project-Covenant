@@ -29,7 +29,7 @@ check:
   - q: { zh: "接待第一次来的人，下面哪一种做法比较合适？", en: "Which approach suits a first-time visitor best?" }
     options:
       - { zh: "简单介绍自己，陪他坐，解释接下来会做什么，不追问私人的事", en: "Introduce yourself briefly, sit with them, explain what happens next, and avoid probing personal questions" }
-      - { zh: "当众请他做自我介绍和分享信仰经历", en: "Ask them to introduce themselves and share their faith story in front of everyone" }
+      - { zh: "当众请他站起来做自我介绍，并分享自己的信仰经历", en: "Ask them to stand up, introduce themselves and share their faith story in front of everyone" }
       - { zh: "一次介绍给十几个人，并马上邀请他参加各种服事", en: "Introduce them to a dozen people at once and immediately invite them to serve" }
     answer: 0
     explain: { zh: "第一次来的人常常紧张。让人慢慢认识大家，比一次给太多信息更好。", en: "First-time visitors are often nervous. Letting them get to know people gradually works better than giving too much at once." }

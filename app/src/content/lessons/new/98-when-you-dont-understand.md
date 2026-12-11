@@ -29,8 +29,8 @@ check:
   - q: { zh: "埃提阿伯的太监读以赛亚书时，对腓利说了什么？", en: "What did the Ethiopian official say to Philip while reading Isaiah?" }
     options:
       - { zh: "“没有人指教我，怎能明白呢？”", en: "“How can I, unless someone explains it to me?”" }
-      - { zh: "“这些话我全都明白了。”", en: "“I understand all of these words.”" }
-      - { zh: "“这本书不值得读。”", en: "“This book is not worth reading.”" }
+      - { zh: "“先知这些话我全都明白了。”", en: "“I understand all of the prophet's words.”" }
+      - { zh: "“这卷书我看不值得再读下去。”", en: "“This scroll is not worth reading any further.”" }
     answer: 0
     explain: { zh: "见使徒行传 8:31。他请腓利上车，与他同坐。", en: "See Acts 8:31. He invited Philip to sit with him." }
   - q: { zh: "申命记 29:29 说，哪一类的事是属我们的？", en: "According to Deuteronomy 29:29, which things belong to us?" }

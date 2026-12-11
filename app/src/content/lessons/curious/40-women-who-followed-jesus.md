@@ -36,8 +36,8 @@ check:
   - q: { zh: "关于抹大拉的马利亚，下面哪一种说法有圣经根据？", en: "Which statement about Mary Magdalene has a biblical basis?" }
     options:
       - { zh: "耶稣从她身上赶出七个鬼", en: "Jesus had cast seven demons out of her" }
-      - { zh: "她以前是妓女", en: "She had been a prostitute" }
-      - { zh: "她是伯大尼马大的妹妹", en: "She was Martha of Bethany's sister" }
+      - { zh: "她以前是城里有名的妓女", en: "She had been a well-known prostitute in the town" }
+      - { zh: "她是伯大尼马大和拉撒路的妹妹", en: "She was the sister of Martha and Lazarus of Bethany" }
     answer: 0
     explain: { zh: "见路加福音 8:2-3。说她是妓女，或者把她和其他几位女子当成同一个人，是 591 年以后在西方流传的说法，圣经并没有这样说。", en: "See Luke 8:2-3. The idea that she was a prostitute, or the same person as other women in the Gospels, spread in the West after 591; the Bible does not say this." }
 sources:

@@ -35,9 +35,9 @@ check:
     explain: { zh: "喇合对探子说，她听见神使红海干了，人心就消化了，因为“耶和华─你们的神本是上天下地的神”（书 2:11）。一个迦南妇女，在以色列人进城之前就承认了耶和华。", en: "Rahab told the spies that hearing how God dried up the Red Sea, their hearts melted, “for Yahweh your God, he is God in heaven above, and on earth beneath” (Joshua 2:11). A Canaanite woman confessed Yahweh before Israel even entered the city." }
   - q: { zh: "新约在哪里提到喇合？", en: "Where does the New Testament mention Rahab?" }
     options:
-      - { zh: "使徒行传、罗马书和启示录", en: "Acts, Romans and Revelation" }
+      - { zh: "使徒行传、罗马书和启示录的第一章", en: "Acts, Romans and the first chapter of Revelation" }
       - { zh: "马太福音的家谱、希伯来书和雅各书", en: "Matthew's genealogy, Hebrews and James" }
-      - { zh: "路加福音的家谱和罗马书", en: "Luke's genealogy and Romans" }
+      - { zh: "路加福音的家谱、罗马书和加拉太书", en: "Luke's genealogy, Romans and Galatians" }
     answer: 1
     explain: { zh: "新约三次提到喇合：她是耶稣家谱中的一位（太 1:5），希伯来书说她“因着信”没有和不顺从的人一同灭亡（来 11:31），雅各书说她接待使者，是因行为称义的例子（雅 2:25）。", en: "The New Testament mentions Rahab three times: in Jesus' genealogy (Matthew 1:5), in Hebrews as one who by faith did not perish with the disobedient (Hebrews 11:31), and in James as an example of being justified by works when she received the messengers (James 2:25)." }
 ---

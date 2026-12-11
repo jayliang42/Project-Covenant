@@ -40,8 +40,8 @@ check:
     explain: { zh: "改革宗常称为“不可传递的”和“可传递的”属性。", en: "Reformed theology often calls them “incommunicable” and “communicable” attributes." }
   - q: { zh: "“开放神论”主张什么？", en: "What does open theism hold?" }
     options:
-      - { zh: "神预定了每一件事，人没有选择", en: "God determines everything; humans have no choice" }
-      - { zh: "神创造世界以后就不再介入", en: "God does not intervene after creation" }
+      - { zh: "神预定了每一件事，人完全没有选择", en: "God determines everything; humans have no choice at all" }
+      - { zh: "神创造世界以后就不再介入世上的事", en: "God does not intervene in the world after creation" }
       - { zh: "神不完全预先知道人的每一个自由选择", en: "God does not exhaustively foreknow every free choice" }
     answer: 2
     explain: { zh: "2003 年，福音派神学会投票时，没有达到开除两位开放神论学者所需的三分之二多数，但很多福音派神学家批评这个看法。", en: "In 2003 the Evangelical Theological Society's vote fell short of the two-thirds majority needed to expel two open theist scholars, though many evangelical theologians criticise the view." }

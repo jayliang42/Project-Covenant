@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "耶稣看见门徒拦阻人带小孩子来，有什么反应？", en: "How did Jesus react when the disciples tried to stop people bringing children to him?" }
     options:
-      - { zh: "他叫父母先回家去", en: "He sent the parents home" }
+      - { zh: "他叫父母先带孩子回家去", en: "He sent the parents home with their children" }
       - { zh: "他恼怒，说让小孩子到他这里来", en: "He was indignant and said, let the children come" }
-      - { zh: "他说等讲完道再见孩子", en: "He said he would see them later" }
+      - { zh: "他说等他讲完道以后再见孩子", en: "He said he would see the children after he finished teaching" }
     answer: 1
     explain: { zh: "耶稣看见门徒拦阻，就恼怒，说：“让小孩子到我这里来，不要禁止他们，因为在神国的，正是这样的人”（可 10:14），然后抱着他们，为他们祝福。", en: "Seeing the disciples hinder them, Jesus was indignant and said, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these” (Mark 10:14), then took them in his arms and blessed them." }
   - q: { zh: "如果怀疑有孩子受到伤害，教会应当怎样做？", en: "If a church suspects a child is being harmed, what should it do?" }

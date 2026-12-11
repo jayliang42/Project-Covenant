@@ -40,9 +40,9 @@ check:
     explain: { zh: "保罗说：“我活着就是基督，我死了就有益处……情愿离世与基督同在，因为这是好得无比的”（腓 1:21-23）。", en: "Paul says, “to me to live is Christ, and to die is gain... having the desire to depart and be with Christ, which is far better” (Philippians 1:21-23)." }
   - q: { zh: "关于人死后到复活之前的状态，下面哪一项准确？", en: "Which statement about the state between death and resurrection is accurate?" }
     options:
-      - { zh: "圣经教导人死后会立刻转世，再活一次", en: "The Bible teaches reincarnation" }
+      - { zh: "圣经教导人死后会立刻转世，在世上再活一次", en: "The Bible teaches people are reborn at once to live on earth again" }
       - { zh: "看法不同：多数说灵魂与主同在，也有炼狱和无知觉的看法", en: "Views differ: most say with the Lord; others hold purgatory or soul sleep" }
-      - { zh: "所有基督徒对此的看法完全一样，没有分歧", en: "All Christians agree" }
+      - { zh: "所有基督徒对此的看法完全一样，历来没有分歧", en: "All Christians agree and always have" }
     answer: 1
     explain: { zh: "各传统都同意：最终的盼望是身体复活和新天新地。", en: "All traditions agree that the final hope is the resurrection of the body and a new heaven and earth." }
 sources:

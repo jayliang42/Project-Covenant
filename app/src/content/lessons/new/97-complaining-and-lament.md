@@ -35,9 +35,9 @@ check:
     explain: { zh: "“我在他面前吐露我的苦情，陈说我的患难。”（诗 142:2）", en: "“I pour out my complaint before him. I tell him my troubles.” (Psalm 142:2)" }
   - q: { zh: "诗篇 13 篇在问了几次“要到几时呢”以后，是怎样结束的？", en: "After asking “How long?” several times, how does Psalm 13 end?" }
     options:
-      - { zh: "诗人说神已经永远离开他", en: "God had left him forever" }
+      - { zh: "诗人说神已经永远离开他，不会再回来", en: "God had left him forever and would not return" }
       - { zh: "但我倚靠你的慈爱，我要向耶和华歌唱", en: "But I trust in your love; I will sing to Yahweh" }
-      - { zh: "诗人决定从此再也不祷告了", en: "The psalmist resolved never to pray again" }
+      - { zh: "诗人决定从此再也不向神祷告了", en: "The psalmist resolved never to pray to God again" }
     answer: 1
     explain: { zh: "诗篇 13 篇一连问了四次“要到几时呢”，最后说：但我倚靠你的慈爱，我的心因你的救恩快乐；我要向耶和华歌唱，因他用厚恩待我（诗 13:5-6）。哀歌可以从诉苦走到信靠。", en: "Psalm 13 asks “How long?” four times, then ends, “But I trust in your loving kindness. My heart rejoices in your salvation. I will sing to Yahweh, because he has been good to me” (13:5-6). Lament can move from complaint to trust." }
 ---

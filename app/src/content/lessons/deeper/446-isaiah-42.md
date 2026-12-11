@@ -56,8 +56,8 @@ check:
   - q: { zh: "神要怎样引领瞎子（16 节）？", en: "How will God lead the blind (verse 16)?" }
     options:
       - { zh: "领他们走不知道的路，使黑暗变为光明", en: "By paths they do not know, turning darkness to light" }
-      - { zh: "叫他们留在原处，等候天亮", en: "By leaving them where they are until dawn" }
-      - { zh: "叫他们彼此搀扶，自己找路", en: "By having them guide one another" }
+      - { zh: "叫他们留在原处不动，安静等候天亮", en: "By leaving them still where they are to wait quietly for dawn" }
+      - { zh: "叫他们彼此搀扶，摸着黑自己找路", en: "By having them hold each other and feel their own way in the dark" }
     answer: 0
     explain: { zh: "我要引瞎子行不认识的道，领他们走不知道的路；在他们面前使黑暗变为光明，并不离弃他们。", en: "I will bring the blind by a way that they do not know. I will make darkness light before them. I will not forsake them." }
   - q: { zh: "第 19 节说谁眼瞎耳聋？", en: "Whom does verse 19 call blind and deaf?" }

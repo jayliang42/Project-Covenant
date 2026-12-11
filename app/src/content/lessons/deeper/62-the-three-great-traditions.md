@@ -41,8 +41,8 @@ check:
   - q: { zh: "下面哪一项是三大传统共同承认的？", en: "Which of these do all three traditions affirm?" }
     options:
       - { zh: "三位一体和尼西亚信经", en: "The Trinity and the Nicene Creed" }
-      - { zh: "一共有七件圣礼", en: "That there are seven sacraments" }
-      - { zh: "教宗的首要地位", en: "Papal primacy" }
+      - { zh: "一共有七件圣礼，缺一不可", en: "That there are seven sacraments, all of them needed" }
+      - { zh: "罗马教宗在全教会的首要地位", en: "The primacy of the pope over the whole church" }
     answer: 0
     explain: { zh: "这些是早期大公会议确定的信仰，三大传统都接受。圣礼的数目和教宗的权柄正是分歧所在。", en: "These are the faith defined by the early ecumenical councils, accepted by all three. The number of sacraments and the pope's authority are among the points of difference." }
 further:

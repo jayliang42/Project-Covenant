@@ -35,9 +35,9 @@ check:
     explain: { zh: "保罗说：“我劝你，第一要为万人恳求、祷告、代求、祝谢”，也为一切在位的人祷告（提前 2:1-2），因为神愿意万人得救（2:4）。", en: "Paul wrote, “I exhort therefore, first of all, that petitions, prayers, intercessions, and givings of thanks be made for all men,” including those in authority (1 Timothy 2:1-2), for God desires all to be saved (2:4)." }
   - q: { zh: "耶稣对彼得说他已经为彼得祈求什么？", en: "What did Jesus tell Peter he had prayed for him?" }
     options:
-      - { zh: "叫他永不跌倒", en: "That he would never fall" }
+      - { zh: "叫他一生永不跌倒", en: "That he would never fall all his life" }
       - { zh: "叫他不至于失了信心", en: "That his faith would not fail" }
-      - { zh: "叫他不必受苦", en: "That he would not suffer" }
+      - { zh: "叫他将来不必受苦", en: "That he would not have to suffer later" }
     answer: 1
     explain: { zh: "耶稣对彼得说：“但我已经为你祈求，叫你不至于失了信心。你回头以后，要坚固你的弟兄”（路 22:32）。耶稣知道彼得会跌倒，为他祈求的是跌倒以后还能回头。", en: "Jesus told Peter, “but I prayed for you, that your faith wouldn’t fail. You, when once you have turned again, establish your brothers” (Luke 22:32). Jesus knew Peter would fall and prayed that he would return." }
 ---

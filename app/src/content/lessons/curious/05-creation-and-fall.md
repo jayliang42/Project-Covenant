@@ -26,8 +26,8 @@ check:
   - q: { zh: "在《创世记》第 1 章里，“人按着神的形像被造”最重要的含义是什么？", en: "In Genesis 1, what is a central meaning of humans being made \"in the image of God\"?" }
     options:
       - { zh: "每个人都有尊严，受托照管受造的世界", en: "Every person has dignity and is entrusted with caring for creation" }
-      - { zh: "只有君王才代表神治理世界", en: "Only kings represent God in ruling the world" }
-      - { zh: "人的外貌和神的样子相像", en: "Humans look physically like God" }
+      - { zh: "只有君王和祭司才代表神治理世界", en: "Only kings and priests represent God in ruling the world" }
+      - { zh: "人的外貌和身材跟神的样子相像", en: "Humans look like God in face and body" }
     answer: 0
     explain: { zh: "在古代近东，通常只有君王被称为神明的“形像”。《创世记》却说每一个人，无论男女和出身，都有神的形像。", en: "In the ancient Near East, usually only the king was called a god's \"image.\" Genesis says that every human being, male and female, bears God's image." }
   - q: { zh: "《创世记》第 3 章里，人背离神之后，哪几重关系同时出现了裂痕？", en: "According to Genesis 3, which relationships fractured when humanity turned away from God?" }

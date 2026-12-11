@@ -36,8 +36,8 @@ check:
   - q: { zh: "拉结是在什么时候死的？", en: "When did Rachel die?" }
     options:
       - { zh: "在往以法他的路上生便雅悯时", en: "On the road to Ephrath, giving birth to Benjamin" }
-      - { zh: "在拉班家里生约瑟的时候", en: "In Laban's house, giving birth to Joseph" }
-      - { zh: "在伯特利筑坛以前", en: "Before the altar was built at Bethel" }
+      - { zh: "在哈兰拉班家里生约瑟的时候", en: "In Laban's house in Haran, giving birth to Joseph" }
+      - { zh: "在雅各到伯特利筑坛以前", en: "Before Jacob built the altar at Bethel" }
     answer: 0
     explain: { zh: "从伯特利起行，离以法他还有一段路程，拉结临产甚是艰难，生下便雅悯就死了，葬在以法他的路旁，以法他就是伯利恒（创 35:16-19）。", en: "Traveling from Bethel, still some distance from Ephrath, Rachel had hard labor, bore Benjamin and died, and was buried on the way to Ephrath, that is, Bethlehem (Genesis 35:16-19)." }
 ---

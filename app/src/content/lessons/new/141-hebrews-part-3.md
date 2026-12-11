@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "希伯来书 11:1 怎样形容信心？", en: "How does Hebrews 11:1 describe faith?" }
     options:
-      - { zh: "要等看见了以后才相信", en: "Believing only after seeing" }
-      - { zh: "一种乐观积极的好心情", en: "An optimistic mood" }
+      - { zh: "要等亲眼看见了以后才相信", en: "Believing only after seeing with your own eyes" }
+      - { zh: "一种乐观积极、凡事往好处想的心情", en: "An optimistic mood that looks on the bright side" }
       - { zh: "所望之事的实底，未见之事的确据", en: "Assurance of things hoped for" }
     answer: 2
     explain: { zh: "希伯来书 11:1 说，信就是所望之事的实底，是未见之事的确据。接着整章列出亚伯拉罕、摩西等人凭信心行事的例子。", en: "Hebrews 11:1: faith is the assurance of things hoped for, the conviction of things not seen. The chapter then lists Abraham, Moses and others who acted by faith." }

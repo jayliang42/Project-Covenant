@@ -35,9 +35,9 @@ check:
     explain: { zh: "见马太福音 1:18-25 和路加福音 1:26-38。马可福音、约翰福音和保罗书信没有讲到。", en: "See Matthew 1:18-25 and Luke 1:26-38. Mark, John, and Paul's letters do not mention it." }
   - q: { zh: "以赛亚书 7:14 的讨论主要在于什么？", en: "What is the main point of discussion about Isaiah 7:14?" }
     options:
-      - { zh: "学者对这节经文没有任何讨论", en: "Scholars do not discuss it" }
+      - { zh: "学者对这节经文的用词没有任何讨论", en: "Scholars do not discuss the verse's wording at all" }
       - { zh: "希伯来文用词和马太所引希腊文译本不同", en: "The Hebrew word differs from the Greek version Matthew quotes" }
-      - { zh: "这节经文其实不在以赛亚书里", en: "The verse is not in Isaiah" }
+      - { zh: "这节经文其实出自以赛亚书以外的书卷", en: "The verse actually comes from a book other than Isaiah" }
     answer: 1
     explain: { zh: "以赛亚书 7:14 的希伯来文用词是 almah，马太所引的希腊文七十士译本用的是 parthenos。", en: "The Hebrew word in Isaiah 7:14 is almah; the Greek Septuagint, which Matthew quotes, has parthenos." }
 sources:

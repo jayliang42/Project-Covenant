@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "1907 年在上海召开的新教宣教百年大会，在这个问题上表达了什么看法？", en: "What view did the 1907 Protestant Centenary Missionary Conference in Shanghai express on this question?" }
     options:
-      - { zh: "认为祭祖和信仰完全可以相容", en: "Ancestor worship fits well with the faith" }
+      - { zh: "认为祭拜祖先和基督信仰完全可以相容", en: "Ancestor worship fits well with the Christian faith" }
       - { zh: "不能祭拜祖先，但要尽孝，用有益活人的方式纪念", en: "No ancestor worship, but filial piety and remembrance that helps the living" }
-      - { zh: "认为基督徒不必再理会祖先和孝道", en: "Christians need not care about ancestors or filial piety" }
+      - { zh: "认为基督徒信主以后不必再理会祖先和孝道", en: "Once they believe, Christians need not care about ancestors or filial piety" }
     answer: 1
     explain: { zh: "大会的决议还建议，例如修整坟墓，或用先人的名义建学校、医院、教堂。", en: "Its resolutions also suggested, for example, tending graves, or building schools, hospitals, or churches in memory of the departed." }
   - q: { zh: "天主教对中国祭祖礼仪的立场，在 1939 年有什么变化？", en: "How did the Catholic position on Chinese ancestral rites change in 1939?" }
     options:
-      - { zh: "教廷重申禁令，没有任何改变", en: "Rome repeated the ban unchanged" }
+      - { zh: "教廷再次重申禁令，没有作任何改变", en: "Rome restated the ban again without any change" }
       - { zh: "教廷发布法令，准许参加祭孔和祭祖的礼", en: "A decree permitted honoring Confucius and ancestors" }
-      - { zh: "教廷第一次下令禁止这些礼仪", en: "Rome banned the rites for the first time" }
+      - { zh: "教廷到这时才第一次下令禁止这些礼仪", en: "Only then did Rome ban the rites for the first time" }
     answer: 1
     explain: { zh: "在这之前，1704 年、1715 年和 1742 年的教廷决定都禁止这些礼仪。这段争论称为“中国礼仪之争”。", en: "Before this, papal decisions in 1704, 1715, and 1742 had banned the rites. The dispute is known as the Chinese Rites controversy." }
 sources:

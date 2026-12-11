@@ -40,9 +40,9 @@ check:
     explain: { zh: "保罗写这封信的时候正在坐监。他没有说问题会马上消失。他说的是：神的平安会保守人的心。", en: "Paul wrote this letter from prison. He does not say problems will vanish at once; he says God's peace will guard the heart." }
   - q: { zh: "下面哪种情况，除了祷告，也应当尽快寻求医生或专业人士的帮助？", en: "In which situation should you, besides praying, quickly seek help from a doctor or professional?" }
     options:
-      - { zh: "等候面试结果时有点着急", en: "Some worry before interview results" }
+      - { zh: "等候工作面试结果的时候有点着急", en: "Some worry while waiting for job interview results" }
       - { zh: "焦虑长期影响生活，或有伤害自己的念头", en: "Anxiety disrupts life long-term or brings thoughts of self-harm" }
-      - { zh: "考试前一天晚上有点紧张睡不着", en: "Trouble sleeping before an exam" }
+      - { zh: "考试前一天晚上有点紧张，睡不太着", en: "Some nerves and trouble sleeping the night before an exam" }
     answer: 1
     explain: { zh: "寻求专业帮助并不表示信心不够。如果有伤害自己的念头，要马上联系当地的紧急服务或危机热线，并告诉一个信得过的人。", en: "Seeking professional help is not a sign of weak faith. If you have thoughts of harming yourself, contact local emergency services or a crisis line right away, and tell someone you trust." }
 ---

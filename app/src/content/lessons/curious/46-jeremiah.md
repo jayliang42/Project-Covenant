@@ -29,8 +29,8 @@ check:
   - q: { zh: "耶利米在窑匠家里学到了什么？", en: "What did Jeremiah learn at the potter's house?" }
     options:
       - { zh: "以色列在神手中，好像泥在窑匠手中", en: "Israel is in God's hand like clay in the potter's" }
-      - { zh: "坏了的器皿只能丢弃", en: "A spoiled vessel can only be thrown away" }
-      - { zh: "器皿做成以后就不能再改", en: "Once made, a vessel cannot be changed" }
+      - { zh: "坏了的器皿只能丢弃，不能再做", en: "A spoiled vessel can only be thrown away, never remade" }
+      - { zh: "器皿一旦做成，窑匠就不能再改它", en: "Once a vessel is made, the potter cannot change it" }
     answer: 0
     explain: { zh: "窑匠做坏了一个器皿，就用同一块泥另做一个。神说：“泥在窑匠的手中怎样，你们在我的手中也怎样”（耶 18:6）。神有权柄，也愿意重新塑造悔改的人（耶 18:7-8）。", en: "When a vessel was spoiled, the potter reworked the same clay into another. God said, “as the clay in the potter’s hand, so are you in my hand” (Jeremiah 18:6). God has authority, and is willing to reshape those who repent (Jeremiah 18:7-8)." }
   - q: { zh: "耶利米书 31 章应许的“新约”有什么特点？", en: "What marks the “new covenant” promised in Jeremiah 31?" }

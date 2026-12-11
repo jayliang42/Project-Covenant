@@ -36,8 +36,8 @@ check:
   - q: { zh: "保罗为什么写到“睡了的人”？", en: "Why did Paul write about “those who have fallen asleep”?" }
     options:
       - { zh: "免得信徒像没有指望的人一样忧伤", en: "So believers would not grieve without hope" }
-      - { zh: "叫信徒不再记念去世的人", en: "So they would forget the dead" }
-      - { zh: "说明人死后会轮回转世", en: "To teach reincarnation" }
+      - { zh: "叫信徒不再记念已经去世的人", en: "So believers would stop remembering those who had died" }
+      - { zh: "说明人死后会轮回，转世再来", en: "To teach that people are reborn after death" }
     answer: 0
     explain: { zh: "帖撒罗尼迦前书 4:13 说，论到睡了的人，不愿意弟兄们不知道，恐怕你们忧伤，像那些没有指望的人一样。保罗接着讲复活的盼望（4:14-17）。", en: "1 Thessalonians 4:13: Paul did not want them ignorant about those who sleep, lest they grieve like those without hope. He then speaks of the resurrection hope (4:14-17)." }
 ---

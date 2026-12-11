@@ -34,15 +34,15 @@ check:
   - q: { zh: "先知们怎样批评以色列的献祭？", en: "How did the prophets criticize Israel's sacrifices?" }
     options:
       - { zh: "没有怜悯和悔改的献祭神不喜悦", en: "God does not want sacrifice without mercy and repentance" }
-      - { zh: "献祭只能在耶路撒冷进行", en: "Sacrifice must be only in Jerusalem" }
-      - { zh: "献祭的牲畜不够完美", en: "The animals offered were imperfect" }
+      - { zh: "献祭只能在耶路撒冷的圣殿进行", en: "Sacrifice may be offered only at the temple in Jerusalem" }
+      - { zh: "百姓献祭的牲畜有残疾，不够完美", en: "The animals offered were blemished and imperfect" }
     answer: 0
     explain: { zh: "见何西阿书 6:6、诗篇 51:17。耶稣两次引用何西阿书这句话（太 9:13；12:7）。", en: "See Hosea 6:6 and Psalm 51:17. Jesus quoted Hosea's words twice (Matthew 9:13; 12:7)." }
   - q: { zh: "希伯来书怎样看旧约的献祭？", en: "How does Hebrews view the Old Testament sacrifices?" }
     options:
       - { zh: "牛羊的血不能除罪，基督一次献上自己", en: "Animal blood cannot remove sin; Christ offered himself once" }
-      - { zh: "旧约的献祭仍要每年继续", en: "Old Testament sacrifices continue yearly" }
-      - { zh: "献祭只是犹太人自己的风俗", en: "Sacrifice was only a custom of the Jews" }
+      - { zh: "旧约的献祭在基督以后仍要每年继续", en: "Old Testament sacrifices continue yearly even after Christ" }
+      - { zh: "献祭只是古代犹太人自己的风俗", en: "Sacrifice was only a custom of the ancient Jews" }
     answer: 0
     explain: { zh: "见希伯来书 10:4、10。“逐卷导读：利未记”和“逐卷导读：希伯来书”两课有更多介绍。", en: "See Hebrews 10:4, 10. The book guides to Leviticus and Hebrews say more." }
 sources:

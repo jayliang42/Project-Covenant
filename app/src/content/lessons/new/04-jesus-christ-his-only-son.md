@@ -27,7 +27,7 @@ check:
       zh: “道成肉身”（Incarnation，约翰福音 1:14）的意思是什么？
       en: What does "the Incarnation" (John 1:14, "the Word became flesh") mean?
     options:
-      - { zh: "神假装穿了一件人形外壳，其实没有真身体", en: "God merely put on a human disguise without a real body" }
+      - { zh: "神只是假装穿上了一件人形的外壳，其实没有真实的身体", en: "God merely pretended to put on a human shell and never had a real body" }
       - { zh: "永恒的圣子不丢弃神性，真实地取了人性，降生为人，住在我们中间", en: "The eternal Son of God, without ceasing to be God, took on true human nature and lived among us" }
       - { zh: "一个普通人靠着自己多年的修炼，最后变成了神", en: "An ordinary man, through years of self-cultivation, finally became a god" }
     answer: 1

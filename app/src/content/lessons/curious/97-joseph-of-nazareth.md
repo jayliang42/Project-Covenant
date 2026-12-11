@@ -35,9 +35,9 @@ check:
     explain: { zh: "约瑟是个义人，“不愿意明明地羞辱她，想要暗暗地把她休了”（太 1:19）。他正思念这事，天使在梦中叫他不要怕，把马利亚娶过来。", en: "Joseph, a righteous man, did not want to shame her publicly and intended to divorce her quietly (Matthew 1:19). As he considered this, an angel in a dream told him not to fear taking Mary as his wife." }
   - q: { zh: "天使在梦中警告约瑟以后，约瑟怎样做？", en: "After the angel warned Joseph in a dream, what did he do?" }
     options:
-      - { zh: "回到拿撒勒躲起来", en: "Went back to Nazareth to hide" }
+      - { zh: "带着全家回到拿撒勒躲起来", en: "Took the family back to Nazareth to hide" }
       - { zh: "夜间带着孩子和母亲往埃及去", en: "Took the child and his mother to Egypt by night" }
-      - { zh: "先去耶路撒冷向祭司求助", en: "Went first to the priests in Jerusalem" }
+      - { zh: "先去耶路撒冷圣殿向祭司求助", en: "Went first to the priests at the Jerusalem temple" }
     answer: 1
     explain: { zh: "天使说希律要寻找孩子除灭他，约瑟“就起来，夜间带着小孩子和他母亲往埃及去”（太 2:14），直到希律死了。马太说这应验了“我从埃及召出我的儿子”。", en: "The angel warned that Herod would seek to kill the child, and Joseph rose and took the child and his mother by night into Egypt (Matthew 2:14), staying until Herod died. Matthew says this fulfilled “Out of Egypt I called my son.”" }
 ---

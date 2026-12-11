@@ -40,8 +40,8 @@ check:
     explain: { zh: "2 世纪中期起，教会一致认为作者是医生路加。大英百科介绍的批判学者认为“我们”段落不一定表示作者是保罗的同伴。", en: "From the mid-second century the church held unanimously that the author was Luke the physician. Critical scholars summarised by Britannica argue that the “we” passages do not necessarily mean the author travelled with Paul." }
   - q: { zh: "读使徒行传时，为什么要分辨“描述”和“规定”？", en: "Why distinguish between describing and prescribing when reading Acts?" }
     options:
-      - { zh: "书中的事件大多没有历史根据", en: "Most events lack historical basis" }
-      - { zh: "书中只有命令，没有叙事", en: "The book contains only commands" }
+      - { zh: "书中记载的事件大多没有历史根据", en: "Most events it records lack historical basis" }
+      - { zh: "书中只有给教会的命令，没有叙事", en: "The book contains only commands for the church, no narrative" }
       - { zh: "记下的事不一定都是每个时代要照做的", en: "Not everything recorded is a pattern for every age" }
     answer: 2
     explain: { zh: "例如受圣灵的经历在书中有几种不同的次序，各传统对哪些是常态有不同的理解。", en: "For example, the order of receiving the Spirit differs in several episodes, and the traditions understand differently which pattern is the norm." }

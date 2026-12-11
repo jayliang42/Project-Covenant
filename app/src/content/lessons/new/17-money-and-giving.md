@@ -41,8 +41,8 @@ check:
   - q: { zh: "关于基督徒是否必须奉献收入的十分之一，下面哪一项准确？", en: "Which statement about whether Christians must give a tenth of their income is accurate?" }
     options:
       - { zh: "看法不同：有的以十一为标准，有的强调甘心按能力给", en: "Views differ: some hold the tithe as standard, others stress willing giving" }
-      - { zh: "新约明确规定每人必须奉献十分之一", en: "The New Testament explicitly requires a tithe" }
-      - { zh: "所有教会都认为奉献完全不重要", en: "All churches think giving unimportant" }
+      - { zh: "新约明确规定，每个信徒都必须奉献收入的十分之一", en: "The New Testament explicitly requires every believer to give a tenth of income" }
+      - { zh: "所有教会都认为奉献完全不重要，可有可无", en: "All churches think giving unimportant and optional" }
     answer: 0
     explain: { zh: "两种看法都同意哥林多后书 9:7 的原则：各人随本心所酌定的给，不要勉强。", en: "Both views accept the principle of 2 Corinthians 9:7: each should give as he has decided in his heart, without compulsion." }
 further:

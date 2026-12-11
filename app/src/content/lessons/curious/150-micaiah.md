@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "米该雅对劝他说吉言的使者怎样回答？", en: "How did Micaiah answer the messenger who urged him to speak favourably?" }
     options:
-      - { zh: "我要先求王赦免我", en: "I will first ask the king's pardon" }
+      - { zh: "我要先求王赦免我，再说话", en: "I will first ask the king's pardon, then speak" }
       - { zh: "耶和华对我说什么，我就说什么", en: "What Yahweh says to me, that I will speak" }
-      - { zh: "我会先看众先知怎样说", en: "I will see what the other prophets say" }
+      - { zh: "我会先看看众先知怎样说，再说", en: "I will hear what the other prophets say first" }
     answer: 1
     explain: { zh: "使者劝米该雅和众先知一样说吉言，米该雅说：“我指着永生的耶和华起誓，耶和华对我说什么，我就说什么”（王上 22:14）。四百个先知都说王会得胜，只有他说了实话，因此被下在监里。", en: "The messenger urged Micaiah to agree with the other prophets; he said, “As Yahweh lives, what Yahweh says to me, that I will speak” (1 Kings 22:14). Four hundred prophets promised victory; he alone told the truth and was put in prison." }
   - q: { zh: "亚哈最后怎样了？", en: "What finally happened to Ahab?" }
     options:
       - { zh: "改装上阵，仍被随便射的箭射中而死", en: "He disguised himself but was killed by a random arrow" }
-      - { zh: "得胜回来，把米该雅放了", en: "He returned victorious and freed Micaiah" }
-      - { zh: "中途撤兵回家，免了一死", en: "He withdrew midway, went home and escaped death" }
+      - { zh: "得胜回来，照约定把米该雅放了出来", en: "He returned victorious and freed Micaiah as promised" }
+      - { zh: "中途听了劝，撤兵回家，免了一死", en: "He heeded advice, withdrew midway, went home and escaped death" }
     answer: 0
     explain: { zh: "亚哈改装上阵，想躲开米该雅的预言，“有一人随便开弓，恰巧射入以色列王的甲缝里”，他当晚就死了（王上 22:30-37）。人不能用伪装躲开神的话。", en: "Ahab disguised himself to evade Micaiah's word, but a man drew his bow at random and struck the king between the joints of his armor, and he died that evening (1 Kings 22:30-37). No disguise could escape God's word." }
 ---

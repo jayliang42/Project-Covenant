@@ -36,8 +36,8 @@ check:
   - q: { zh: "第一世纪的犹太人一般怎样理解“复活”？", en: "How did first-century Jews generally understand “resurrection”?" }
     options:
       - { zh: "是末日神的百姓一同复活的事", en: "As something that would happen to God's people together at the last day" }
-      - { zh: "是每年春天重复发生的事", en: "As something repeated every spring" }
-      - { zh: "只是灵魂的比喻", en: "Only as a metaphor for the soul" }
+      - { zh: "是像庄稼一样每年春天重复发生的事", en: "As something repeated every spring like the crops" }
+      - { zh: "只是灵魂得自由的一个比喻", en: "Only as a metaphor for the soul set free" }
     answer: 0
     explain: { zh: "马大说：“我知道在末日复活的时候，他必复活”（约 11:24）。但以理书 12:2 也讲到末日的复活。", en: "Martha said, “I know that he will rise again in the resurrection at the last day” (John 11:24). Daniel 12:2 also speaks of resurrection at the end." }
 sources:

@@ -33,8 +33,8 @@ reflect:
 check:
   - q: { zh: "最早的信徒除了在殿里聚会以外，还在哪里聚会？", en: "Besides meeting in the temple, where else did the first believers gather?" }
     options:
-      - { zh: "只在各城的犹太会堂里聚会", en: "Only in the synagogues" }
-      - { zh: "在城外河边祷告的地方", en: "At a riverside place of prayer" }
+      - { zh: "只在各城的犹太会堂里，安息日聚会", en: "Only in the synagogues of each town on the Sabbath" }
+      - { zh: "在城门外河边一个祷告的地方", en: "At a place of prayer by the river outside the gate" }
       - { zh: "在家中擘饼，存着欢喜诚实的心用饭", en: "Breaking bread in homes with glad hearts" }
     answer: 2
     explain: { zh: "使徒行传 2:46 说他们“天天同心合意恒切地在殿里，且在家中擘饼”。大聚会和家中的小聚会两样都有。", en: "Acts 2:46 says, “Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home.” They had both large gatherings and small ones in homes." }

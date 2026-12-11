@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "主责备以弗所教会什么？", en: "What did the Lord hold against the church in Ephesus?" }
     options:
-      - { zh: "不肯奉献钱财", en: "They gave no money" }
-      - { zh: "没有建好会堂", en: "They built no hall" }
+      - { zh: "不肯为穷人奉献钱财", en: "They gave no money for the poor" }
+      - { zh: "没有把聚会的地方建好", en: "They had not built a proper meeting place" }
       - { zh: "把起初的爱心离弃了", en: "They left their first love" }
     answer: 2
     explain: { zh: "主称赞以弗所教会劳碌、忍耐、分辨假使徒，然后说：然而有一件事我要责备你，就是你把起初的爱心离弃了（启 2:2-4），又叫他们回想是从哪里坠落的，并要悔改（2:5）。", en: "The Lord praised Ephesus for labor, endurance and discernment, then said, but I have this against you, that you left your first love (Revelation 2:2-4), calling them to remember, repent and return (2:5)." }

@@ -29,8 +29,8 @@ check:
   - q: { zh: "申命记 7 章说，耶和华拣选以色列，是因为什么？", en: "According to Deuteronomy 7, why did Yahweh choose Israel?" }
     options:
       - { zh: "因为耶和华爱他们，又要守向列祖起的誓", en: "Because Yahweh loved them and kept his oath" }
-      - { zh: "因为他们的人数在万民中最多", en: "Because they were the most numerous" }
-      - { zh: "因为他们比别的民族更公义", en: "Because they were more righteous than others" }
+      - { zh: "因为他们的人数在万民中最多、最强", en: "Because they were the most numerous and strongest of peoples" }
+      - { zh: "因为他们比别的民族更公义、更顺服", en: "Because they were more righteous and obedient than others" }
     answer: 0
     explain: { zh: "申命记 7:7-8 说，耶和华拣选以色列，并非因他们人数多，他们在万民中是最少的；“只因耶和华爱你们，又因要守他向你们列祖所起的誓”。9:4-6 也说，这不是因为他们的义。", en: "Deuteronomy 7:7-8: Yahweh did not choose Israel for their numbers, for they were the fewest; it was because Yahweh loved them and kept the oath he swore to their fathers. 9:4-6 adds it was not for their righteousness either." }
   - q: { zh: "希伯来书说，主怎样对待他所爱的人？", en: "According to Hebrews, how does the Lord treat those he loves?" }

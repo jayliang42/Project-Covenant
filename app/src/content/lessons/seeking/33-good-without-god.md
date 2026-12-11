@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "保罗在罗马书 2 章怎样说没有律法的外邦人？", en: "What does Paul say in Romans 2 about Gentiles who do not have the law?" }
     options:
-      - { zh: "他们根本不需要神的帮助", en: "They do not need God" }
+      - { zh: "他们根本不需要神的帮助，也能完全行善", en: "They do not need God and can do good perfectly" }
       - { zh: "有时顺着本性行律法的事，律法刻在心里", en: "They sometimes do by nature what the law requires; it is written on their hearts" }
-      - { zh: "他们完全不能分辨是非善恶", en: "They cannot tell right from wrong" }
+      - { zh: "他们完全不能分辨是非善恶，也没有良心", en: "They cannot tell right from wrong and have no conscience" }
     answer: 1
     explain: { zh: "见罗马书 2:14-15。保罗接着在 3:23 说“世人都犯了罪”。", en: "See Romans 2:14-15. Paul goes on to say in 3:23 that “all have sinned.”" }
   - q: { zh: "游叙弗伦难题问的是什么？", en: "What does the Euthyphro dilemma ask?" }
     options:
       - { zh: "虔诚是因本身虔诚被神喜爱，还是因被神喜爱才虔诚", en: "Is the pious loved by the gods because it is pious, or pious because loved?" }
-      - { zh: "人死了以后到底会去哪里，有没有审判", en: "Where people go after death and whether there is judgment" }
-      - { zh: "神是否存在，人能不能用理性来证明", en: "Whether God exists and whether reason can prove it" }
+      - { zh: "人死了以后到底会去哪里，将来有没有审判", en: "Where people go after death and whether a judgment is coming" }
+      - { zh: "神是否存在，人能不能单单用理性来证明", en: "Whether God exists and whether reason alone can prove it" }
     answer: 0
     explain: { zh: "这是柏拉图的对话录《游叙弗伦》里苏格拉底提出的问题。", en: "Socrates poses this question in Plato's dialogue Euthyphro." }
 sources:

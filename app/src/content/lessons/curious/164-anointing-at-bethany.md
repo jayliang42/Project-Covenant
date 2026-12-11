@@ -35,8 +35,8 @@ check:
     explain: { zh: "有人心里很不喜悦，说这香膏可以卖三十多两银子赒济穷人（可 14:4-5）。约翰福音说说这话的是犹大，他其实是贼（约 12:4-6）。耶稣说她是为他的安葬预先膏他的身体。", en: "Some were indignant, saying the perfume could have been sold for more than three hundred denarii and given to the poor (Mark 14:4-5). John says Judas said it, who was a thief (John 12:4-6). Jesus said she had anointed his body beforehand for burial." }
   - q: { zh: "耶稣说，这女人的事将来会怎样？", en: "What did Jesus say would happen to the story of this woman?" }
     options:
-      - { zh: "她的名字要刻在圣殿里", en: "Her name would be carved in the temple" }
-      - { zh: "她要成为第一个女使徒", en: "She would become the first woman apostle" }
+      - { zh: "她的名字要刻在耶路撒冷的圣殿里", en: "Her name would be carved in the temple at Jerusalem" }
+      - { zh: "她要成为教会里第一个女使徒", en: "She would become the church's first woman apostle" }
       - { zh: "在哪里传福音，也要述说她所做的", en: "Wherever the gospel is preached, her deed will be told" }
     answer: 2
     explain: { zh: "耶稣说：“普天之下，无论在什么地方传这福音，也要述说这女人所做的，以为记念”（可 14:9）。门徒看为浪费的事，耶稣称为美事。", en: "Jesus said, “wherever this Good News may be preached throughout the whole world, that which this woman has done will also be spoken of for a memorial of her” (Mark 14:9). What the disciples called waste, Jesus called a beautiful thing." }

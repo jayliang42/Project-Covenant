@@ -37,9 +37,9 @@ check:
     explain: { zh: "信心好比伸出空手，接受神在基督里白白赐下的恩典。它不是拿去换救恩的代价。", en: "Faith is like holding out an empty hand to receive the grace God freely gives in Christ. It is not a price paid for salvation." }
   - q: { zh: "圣经里的“悔改”（希腊文 metanoia）主要是什么意思？", en: "What is the main meaning of \"repentance\" (Greek metanoia) in the New Testament?" }
     options:
-      - { zh: "发誓以后再也不会有任何软弱", en: "Vowing never to be weak again" }
+      - { zh: "向神发誓，以后再也不会有任何软弱", en: "Vowing to God never to be weak again" }
       - { zh: "心意和方向的转变，从背向神转回面向神", en: "A change of mind and direction, turning back to God" }
-      - { zh: "长期陷在自我厌恶和懊恼里", en: "Endless self-loathing" }
+      - { zh: "长期陷在自我厌恶和懊恼里，走不出来", en: "Endless self-loathing and regret with no way out" }
     answer: 1
     explain: { zh: "悔改和信靠是同一个动作的两面：离开原来的方向（悔改），转向基督（信靠）。", en: "Repentance and faith are two sides of one step: turning from the old direction and trusting Christ." }
 further:

@@ -29,8 +29,8 @@ check:
   - q: { zh: "五旬节是什么时候？", en: "When was Pentecost?" }
     options:
       - { zh: "逾越节以后第五十天的犹太节期", en: "A Jewish feast held fifty days after Passover" }
-      - { zh: "记念耶稣出生的那一天", en: "The day that marks Jesus’ birth" }
-      - { zh: "罗马皇帝登基的纪念日", en: "The anniversary of a Roman emperor's accession" }
+      - { zh: "教会每年记念耶稣出生的那一天", en: "The day the church marks Jesus’ birth each year" }
+      - { zh: "罗马皇帝登基做王的纪念日", en: "The anniversary of a Roman emperor's coming to the throne" }
     answer: 0
     explain: { zh: "五旬节在旧约叫“七七节”，是收割的节期（利 23:15-16）。那天有从各地来耶路撒冷过节的犹太人，所以门徒一开口，就有许多地方的人听见了。", en: "In the Old Testament Pentecost is the Feast of Weeks, a harvest festival (Leviticus 23:15–16). Jews from many lands were in Jerusalem for it, so when the disciples spoke, people from many places heard them." }
   - q: { zh: "门徒第一次被人称为“基督徒”是在哪里？", en: "Where were the disciples first called “Christians”?" }

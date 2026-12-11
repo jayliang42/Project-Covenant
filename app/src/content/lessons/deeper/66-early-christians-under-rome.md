@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "按罗马总督普林尼（约主后 112 年）给皇帝图拉真的信，基督徒聚会时做什么？", en: "According to the Roman governor Pliny's letter to Emperor Trajan (about AD 112), what did Christians do when they met?" }
     options:
-      - { zh: "夜间聚会讨论罗马的政局", en: "Met at night to discuss politics" }
-      - { zh: "每天在神庙外面公开讲道", en: "Preached publicly outside the temples every day" }
+      - { zh: "在夜间秘密聚会，讨论罗马的政局", en: "Met secretly at night to discuss Roman politics" }
+      - { zh: "每天在城里的神庙外面公开讲道", en: "Preached publicly outside the city temples every day" }
       - { zh: "天亮前聚会唱诗赞美基督，立誓不行恶", en: "Met before dawn to sing to Christ and vowed to do no wrong" }
     answer: 2
     explain: { zh: "普林尼处死了坚持不放弃信仰的人。图拉真回信说，不要主动搜捕基督徒，也不要接受匿名的指控。", en: "Pliny executed those who refused to give up their faith. Trajan replied that Christians were not to be sought out, and anonymous accusations were not to be accepted." }
   - q: { zh: "主后 362 年前后，罗马皇帝尤利安（反对基督教）在信中承认了什么？", en: "Around AD 362, what did the emperor Julian, an opponent of Christianity, admit in a letter?" }
     options:
-      - { zh: "他们从不纳税", en: "They never pay taxes" }
+      - { zh: "他们从来不向皇帝纳税", en: "They never pay taxes to the emperor" }
       - { zh: "他们也养活我们的穷人", en: "They feed our poor as well as theirs" }
-      - { zh: "他们比我们更富有", en: "They are richer than we are" }
+      - { zh: "他们比我们这些人更富有", en: "They are richer than people like us" }
     answer: 1
     explain: { zh: "尤利安认为，基督徒对陌生人的善待和对死者的照顾，是基督教传开的原因之一。", en: "Julian believed that the Christians' kindness to strangers and care for the dead were among the reasons Christianity spread." }
 further:

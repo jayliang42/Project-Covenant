@@ -33,8 +33,8 @@ reflect:
 check:
   - q: { zh: "耶稣用盖楼的比喻，是想让听的人做什么？", en: "What did Jesus want his listeners to do with the parable of building a tower?" }
     options:
-      - { zh: "赶快决定跟从，不用多想", en: "Decide quickly without thinking" }
-      - { zh: "多赚些钱，好盖自己的楼", en: "Earn money to build a tower" }
+      - { zh: "赶快决定跟从，什么都不用多想", en: "Decide quickly and think about nothing" }
+      - { zh: "先多赚些钱，好盖自己的楼", en: "First earn money to build your own tower" }
       - { zh: "先坐下来计算代价，想清楚再跟从", en: "Sit down and count the cost first" }
     answer: 2
     explain: { zh: "耶稣没有用好听的话把人拉进来。他请人先想清楚：跟随他会改变生活的方向（路 14:28-33）。", en: "Jesus did not draw people in with easy promises. He asked them to think it through first, because following him changes the direction of a life (Luke 14:28–33)." }

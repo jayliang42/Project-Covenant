@@ -40,9 +40,9 @@ check:
     explain: { zh: "奥古斯丁认为每一个谎言都是罪，只是罪责轻重不同。阿奎那也认为基督徒不可说谎。朋霍费尔则认为，为了从凶手手中救朋友，可以说谎，但无论怎样选择都带着罪疚。", en: "Augustine held that every lie is a sin, though some are more blameworthy than others. Aquinas also held that Christians may never lie. Bonhoeffer held that one should lie to save a friend from a murderer, though either choice carried guilt." }
   - q: { zh: "箴言 26:20 怎样描写传闲话？", en: "How does Proverbs 26:20 describe gossip?" }
     options:
-      - { zh: "传闲话的人要被逐出城门", en: "The gossip shall be driven from the gate" }
+      - { zh: "传闲话的人要被长老逐出城门", en: "The gossip shall be driven from the gate by the elders" }
       - { zh: "火缺了柴就熄灭，无人传舌争竞便止息", en: "Without wood the fire goes out; without gossip quarrels cease" }
-      - { zh: "传舌的人到头来必自己跌倒", en: "The gossip will himself fall in the end" }
+      - { zh: "传舌的人到头来必在人前自己跌倒", en: "The gossip will himself fall in front of others in the end" }
     answer: 1
     explain: { zh: "箴言 18:8 也说：“传舌人的言语如同美食，深入人的心腹。”闲话好听，所以容易传开。", en: "Proverbs 18:8 adds, “The words of a gossip are like dainty morsels: they go down into a person's innermost parts.” Gossip is tasty, which is why it spreads." }
 sources:

@@ -36,8 +36,8 @@ check:
   - q: { zh: "诗篇 3 篇的标题说，这首诗是在什么时候写的？", en: "According to its heading in the Chinese Union Version, when was Psalm 3 written?" }
     options:
       - { zh: "大卫逃避他儿子押沙龙的时候", en: "When David fled from his son Absalom" }
-      - { zh: "大卫打败歌利亚的时候", en: "When David defeated Goliath" }
-      - { zh: "所罗门建殿的时候", en: "When Solomon built the temple" }
+      - { zh: "大卫年轻时打败歌利亚的时候", en: "When young David defeated Goliath" }
+      - { zh: "所罗门在耶路撒冷建殿的时候", en: "When Solomon built the temple in Jerusalem" }
     answer: 0
     explain: { zh: "和合本诗篇 3 篇的标题：“大卫逃避他儿子押沙龙的时候作的诗。”", en: "The heading says it was written when David fled from his son Absalom." }
 ---

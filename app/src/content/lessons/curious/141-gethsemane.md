@@ -35,9 +35,9 @@ check:
     explain: { zh: "耶稣俯伏祷告：“我父啊，倘若可行，求你叫这杯离开我；然而，不要照我的意思，只要照你的意思”（太 26:39）。“杯”在旧约常指神的忿怒和审判，耶稣要承受的就是这杯。", en: "Jesus fell on his face and prayed, “My Father, if it is possible, let this cup pass away from me; nevertheless, not what I desire, but what you desire” (Matthew 26:39). In the Old Testament the cup often stands for God's wrath and judgment, which Jesus was to bear." }
   - q: { zh: "彼得砍掉大祭司仆人的耳朵以后，耶稣做了什么？", en: "After Peter cut off the high priest's servant's ear, what did Jesus do?" }
     options:
-      - { zh: "叫兵丁先放走门徒", en: "Told the soldiers to free the disciples first" }
+      - { zh: "叫兵丁先放走身边的门徒", en: "Told the soldiers to let the disciples with him go first" }
       - { zh: "摸那人的耳朵，把他治好了", en: "Touched his ear and healed him" }
-      - { zh: "责备彼得，叫他离开", en: "Rebuked Peter and sent him away" }
+      - { zh: "责备彼得，叫他马上离开园子", en: "Rebuked Peter and sent him out of the garden" }
     answer: 1
     explain: { zh: "有一个门徒砍掉大祭司仆人的右耳，耶稣说：“到了这个地步，由他们吧！”就摸那人的耳朵，把他治好了（路 22:50-51）。约翰福音说动刀的是彼得，仆人名叫马勒古（约 18:10）。这是耶稣被捕前最后一次医治。", en: "One disciple cut off the high priest's servant's right ear. Jesus said, “Permit them to seize me,” touched the ear and healed him (Luke 22:50-51). John names Peter and the servant Malchus (John 18:10). It was Jesus' last healing before his arrest." }
 ---

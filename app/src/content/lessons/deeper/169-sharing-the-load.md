@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "叶忒罗建议摩西怎样做？", en: "What did Jethro advise Moses to do?" }
     options:
-      - { zh: "只处理最重要的案件", en: "Handle only the most important cases" }
+      - { zh: "只处理最重要的案件，其余不管", en: "Handle only the most important cases and drop the rest" }
       - { zh: "拣选敬畏神、诚实的人一同管理", en: "Choose God-fearing, trustworthy men to share the work" }
-      - { zh: "每天更早起来处理案件", en: "Start earlier each day" }
+      - { zh: "每天更早起来，处理更多的案件", en: "Start earlier each day and hear more cases" }
     answer: 1
     explain: { zh: "叶忒罗看见摩西从早到晚审判百姓，说：“你这做的不好……这事太重，你独自一人办理不了”，建议他拣选有才能、敬畏神、诚实无妄、恨不义之财的人作千夫长、百夫长，小事由他们审判（出 18:17-22）。", en: "Jethro saw Moses judging from morning to evening and said this was not good; it was too heavy for one person. He advised choosing able, God-fearing, trustworthy men who hate unjust gain as leaders of thousands and hundreds to judge small matters (Exodus 18:17-22)." }
   - q: { zh: "使徒选立七个人管理饭食以后，结果怎样？", en: "What happened after the apostles appointed seven men to oversee the food distribution?" }

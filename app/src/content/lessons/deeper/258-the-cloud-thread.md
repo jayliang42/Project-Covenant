@@ -29,8 +29,8 @@ check:
   - q: { zh: "以色列人在旷野什么时候起行？", en: "When did the Israelites set out in the wilderness?" }
     options:
       - { zh: "云彩从帐幕收上去的时候", en: "When the cloud lifted from the tabernacle" }
-      - { zh: "摩西吹响银号的时候", en: "When Moses blew the silver trumpets" }
-      - { zh: "每个安息日过后", en: "After each Sabbath" }
+      - { zh: "摩西亲自吹响两枝银号的时候", en: "When Moses himself blew the two silver trumpets" }
+      - { zh: "每个安息日过后的早晨", en: "On the morning after each Sabbath" }
     answer: 0
     explain: { zh: "民数记 9:17 说：“云彩几时从帐幕收上去，以色列人就几时起行；云彩在哪里停住，以色列人就在哪里安营。”有时停一夜，有时停很久，百姓按神的带领行止。银号是召集会众和拔营的信号，跟着云彩的指示吹。", en: "Numbers 9:17: whenever the cloud lifted from the tent, Israel set out; where it settled, they camped. Sometimes overnight, sometimes long. The silver trumpets signaled assembly and departure, following the cloud." }
   - q: { zh: "耶稣升天的时候发生了什么？", en: "What happened when Jesus ascended?" }

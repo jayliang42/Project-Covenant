@@ -36,8 +36,8 @@ check:
   - q: { zh: "罗马书 5:1 说，我们因信称义以后得到什么？", en: "According to Romans 5:1, what do we have after being justified by faith?" }
     options:
       - { zh: "借着主耶稣基督得与神相和", en: "Peace with God through Jesus Christ" }
-      - { zh: "从此不再有任何难处", en: "No more troubles" }
-      - { zh: "可以不再读经祷告", en: "No more need for prayer" }
+      - { zh: "从此在世上不再有任何难处", en: "No more troubles in this world" }
+      - { zh: "从此可以不再读经祷告", en: "No more need to read Scripture or pray" }
     answer: 0
     explain: { zh: "罗马书 5:1 说，我们既因信称义，就借着我们的主耶稣基督得与神相和。接下来保罗说，在患难中也是欢欢喜喜的（5:3），所以称义不等于没有难处。", en: "Romans 5:1: having been justified by faith, we have peace with God through our Lord Jesus Christ. Paul goes on to rejoice in sufferings (5:3), so justification does not mean no troubles." }
 ---

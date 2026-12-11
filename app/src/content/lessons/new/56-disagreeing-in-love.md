@@ -35,8 +35,8 @@ check:
     explain: { zh: "罗马书 14:3 说，吃的人不可轻看不吃的人，不吃的人不可论断吃的人，因为神已经收纳他了。在不是根本的问题上，信徒可以有不同的做法，仍然彼此接纳。", en: "Romans 14:3: the one who eats should not despise the one who does not, and the one who abstains should not judge the one who eats, for God has received him. On secondary matters believers may differ and still accept one another." }
   - q: { zh: "保罗说知识和爱心有什么分别？", en: "How does Paul contrast knowledge and love?" }
     options:
-      - { zh: "知识比爱心更加重要", en: "Knowledge matters more than love" }
-      - { zh: "知识和爱心彼此没有关系", en: "They are unrelated" }
+      - { zh: "知识比爱心更加重要，要先求知识", en: "Knowledge matters more than love; seek it first" }
+      - { zh: "知识和爱心彼此没有关系，各管各的", en: "Knowledge and love are unrelated and separate" }
       - { zh: "知识叫人自高自大，爱心能造就人", en: "Knowledge puffs up; love builds up" }
     answer: 2
     explain: { zh: "保罗在讨论祭偶像之物时说，知识是叫人自高自大，惟有爱心能造就人（林前 8:1）。在争论里，对的知识也要用爱来使用。", en: "Discussing food offered to idols, Paul wrote that knowledge puffs up, but love builds up (1 Corinthians 8:1). Even correct knowledge must be used in love." }

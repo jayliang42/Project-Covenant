@@ -33,8 +33,8 @@ reflect:
 check:
   - q: { zh: "哥林多前书 15:3-5 为什么特别重要？", en: "Why is 1 Corinthians 15:3-5 especially important?" }
     options:
-      - { zh: "它规定了主日聚会的程序", en: "It sets the order of Sunday worship" }
-      - { zh: "它说明了属灵恩赐的次序", en: "It ranks spiritual gifts" }
+      - { zh: "它详细规定了主日聚会的程序", en: "It sets out the order of Sunday worship in detail" }
+      - { zh: "它按高低说明了各样属灵恩赐的次序", en: "It ranks the spiritual gifts from highest to lowest" }
       - { zh: "它记下了保罗领受又传下的福音要点", en: "It records the gospel Paul received and passed on" }
     answer: 2
     explain: { zh: "这封信约写于主后 53 或 54 年，所以这段话说明，复活的见证在耶稣死后二十多年以内已经被当作早已传下来的内容。", en: "The letter was written around AD 53 or 54, so this passage shows that the resurrection testimony was already being handed on as received tradition within about twenty-odd years of Jesus' death." }

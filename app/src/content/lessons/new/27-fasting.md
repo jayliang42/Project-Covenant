@@ -41,8 +41,8 @@ check:
   - q: { zh: "按美国天主教主教团的说明，拉丁礼天主教徒在哪两天必须禁食？", en: "According to the US Catholic bishops, on which two days must Latin Catholics fast?" }
     options:
       - { zh: "圣灰星期三和耶稣受难日", en: "Ash Wednesday and Good Friday" }
-      - { zh: "圣诞节和复活节", en: "Christmas and Easter" }
-      - { zh: "一年里的每一个主日", en: "Every Sunday of the year" }
+      - { zh: "圣诞节和复活节的当天", en: "Christmas Day and Easter Day" }
+      - { zh: "一年里的每一个主日早晨", en: "Every Sunday morning of the year" }
     answer: 0
     explain: { zh: "禁食的规定适用于 18 岁到 59 岁的人；14 岁以上的人在四旬期的星期五不吃肉。", en: "The fasting rule applies from age 18 to 59; those 14 and older abstain from meat on the Fridays of Lent." }
 sources:

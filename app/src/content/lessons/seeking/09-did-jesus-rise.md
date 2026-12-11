@@ -28,16 +28,16 @@ reflect:
 check:
   - q: { zh: "《哥林多前书》15:3-7 为什么受到历史学家重视？", en: "Why do historians pay close attention to 1 Corinthians 15:3–7?" }
     options:
-      - { zh: "因为它是四福音书里最长的一段记载", en: "It is the longest Gospel passage" }
-      - { zh: "因为它是罗马官方保存的审判记录", en: "It is an official Roman record" }
+      - { zh: "因为它是四福音书里关于复活最长的一段记载", en: "It is the longest Gospel passage about the resurrection" }
+      - { zh: "因为它是罗马官方保存下来的审判耶稣的记录", en: "It is an official Roman record of the trial of Jesus" }
       - { zh: "保罗说这是他领受的传统，可能在耶稣死后几年内形成", en: "Paul calls it received tradition, likely formed within years of Jesus' death" }
     answer: 2
     explain: { zh: "《哥林多前书》大约写于主后 50 年代中期。保罗在信里引用了一段更早的传统，所以这段内容比信本身还要早。", en: "1 Corinthians was written in the mid-50s AD. Paul quotes an earlier tradition in it, so this passage is older than the letter itself." }
   - q: { zh: "《马太福音》记载，祭司长让看守的兵丁怎样解释坟墓空了？", en: "According to Matthew, how did the chief priests tell the guards to explain the empty tomb?" }
     options:
-      - { zh: "说耶稣其实没有死", en: "Say that Jesus had not really died" }
+      - { zh: "说耶稣其实没有死，只是昏过去了", en: "Say that Jesus only fainted and had not died" }
       - { zh: "说门徒夜里来把尸体偷走了", en: "Say that the disciples came at night and stole the body" }
-      - { zh: "说妇女们找错了坟墓", en: "Say that the women went to the wrong tomb" }
+      - { zh: "说妇女们天还黑，找错了坟墓", en: "Say that the women went to the wrong tomb in the dark" }
     answer: 1
     explain: { zh: "《马太福音》28:12-15 记下了这个说法。这个说法本身也承认坟墓是空的。", en: "Matthew 28:12–15 records this story. The story itself admits the tomb was empty." }
 further:

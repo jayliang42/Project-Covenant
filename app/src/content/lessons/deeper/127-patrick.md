@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "帕特里克年轻时在爱尔兰做什么？", en: "What did Patrick do in Ireland as a young man?" }
     options:
-      - { zh: "在罗马军队服役", en: "He served in the Roman army" }
+      - { zh: "在不列颠的罗马军队里服役", en: "He served in the Roman army in Britain" }
       - { zh: "被海盗掳去，作了六年牧人", en: "Captured by raiders, he herded sheep six years" }
-      - { zh: "在修道院学习拉丁文", en: "He studied Latin in a monastery" }
+      - { zh: "在高卢的修道院学习拉丁文", en: "He studied Latin in a monastery in Gaul" }
     answer: 1
     explain: { zh: "他十六岁被爱尔兰海盗掳去，在那里作了六年牧人，后来逃回不列颠。", en: "At sixteen he was seized by Irish pirates and spent six years as a herdsman before escaping to Britain." }
   - q: { zh: "可以确定是帕特里克本人写的文字有哪些？", en: "Which writings are accepted as Patrick's own?" }

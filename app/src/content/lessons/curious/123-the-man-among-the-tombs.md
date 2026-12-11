@@ -36,8 +36,8 @@ check:
   - q: { zh: "那人求跟随耶稣，耶稣叫他做什么？", en: "When the man asked to go with Jesus, what did Jesus tell him to do?" }
     options:
       - { zh: "回家，把主为他做的事告诉亲属", en: "Go home and tell his people what the Lord had done" }
-      - { zh: "跟他上船，作他的门徒", en: "Get in the boat and be his disciple" }
-      - { zh: "去给祭司察看，献上礼物", en: "Show himself to the priest and offer a gift" }
+      - { zh: "跟他上船离开，作他的门徒", en: "Get in the boat, leave with him and be his disciple" }
+      - { zh: "先去给祭司察看，献上礼物", en: "First show himself to the priest and offer a gift" }
     answer: 0
     explain: { zh: "见马可福音 5:19。他就在低加坡里传扬耶稣为他做的事。", en: "See Mark 5:19. He went and proclaimed in the Decapolis what Jesus had done for him." }
 ---

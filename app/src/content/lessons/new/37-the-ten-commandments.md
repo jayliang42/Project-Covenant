@@ -30,7 +30,7 @@ check:
     options:
       - { zh: "神是谁，以及他已经把以色列从为奴之家领出来", en: "Who God is, and that he has already brought Israel out of the house of slavery" }
       - { zh: "人要先守好全部律法，神才会救他们", en: "People must keep the whole law first, and then God will save them" }
-      - { zh: "违反每一条诫命各有什么刑罚", en: "The penalty for breaking each command" }
+      - { zh: "违反每一条诫命各要受什么样的刑罚", en: "What penalty follows from breaking each of the commands" }
     answer: 0
     explain: { zh: "见出埃及记 20:2。神先拯救，然后才把诫命交给蒙救的百姓。", en: "See Exodus 20:2. God rescues first, and then gives the commands to the people he has rescued." }
   - q: { zh: "为什么不同的教会给十诫的编号不一样？", en: "Why do churches number the commandments differently?" }

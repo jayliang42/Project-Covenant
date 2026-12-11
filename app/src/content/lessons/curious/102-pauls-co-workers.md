@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "以巴弗提为什么几乎病死？", en: "Why did Epaphroditus nearly die?" }
     options:
-      - { zh: "在腓立比被众人用石头打", en: "He was stoned by a crowd in Philippi" }
+      - { zh: "在腓立比城里被众人用石头打", en: "He was stoned by a crowd in the city of Philippi" }
       - { zh: "为做基督的工夫，冒着性命服事保罗", en: "He risked his life in Christ's work, serving Paul" }
-      - { zh: "在海上遇难，漂流了一昼夜", en: "He was shipwrecked and adrift a night and a day" }
+      - { zh: "在海上遇难，在深海里漂流了一昼夜", en: "He was shipwrecked and adrift in the deep a night and a day" }
     answer: 1
     explain: { zh: "以巴弗提是腓立比教会派去服事坐监的保罗的人。保罗说他“为做基督的工夫，几乎至死，不顾性命，要补足你们供给我的不及之处”（腓 2:30）。海上遇难和被石头打都是保罗自己的经历（林后 11:25）。", en: "Epaphroditus was sent by the Philippian church to serve Paul in prison. Paul says he came close to death for the work of Christ, risking his life to supply what they could not (Philippians 2:30). Shipwreck and stoning were Paul's own experiences (2 Corinthians 11:25)." }
   - q: { zh: "保罗在提摩太后书里为什么要提摩太把马可带来？", en: "In 2 Timothy, why did Paul ask Timothy to bring Mark?" }

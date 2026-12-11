@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "仔细计算就能知道", en: "It can be worked out by careful calculation" }
       - { zh: "没有人知道，惟有父知道", en: "No one knows, only the Father" }
-      - { zh: "已经过去了", en: "It has already passed" }
+      - { zh: "那日子已经过去了", en: "That day has already passed" }
     answer: 1
     explain: { zh: "所以耶稣给门徒的吩咐是“警醒”，没有叫他们推算日期。", en: "So the instruction Jesus gives the disciples is to keep watch. He does not tell them to calculate dates." }
 further:

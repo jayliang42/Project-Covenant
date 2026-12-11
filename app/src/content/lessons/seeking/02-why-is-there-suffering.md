@@ -31,15 +31,15 @@ check:
   - q: { zh: "在《约伯记》结尾，神怎样评价约伯那三个用“因果报应公式”指责他的朋友？", en: "At the end of the Book of Job, how does God evaluate Job's three friends who blamed Job's suffering on hidden sin?" }
     options:
       - { zh: "责备他们说的不如约伯说的是", en: "Rebuked them for not speaking rightly as Job had" }
-      - { zh: "称赞他们替神说了好话", en: "Praised them for defending God" }
-      - { zh: "对他们的话不置可否", en: "Made no comment" }
+      - { zh: "称赞他们在约伯面前替神说了好话", en: "Praised them for defending God before Job" }
+      - { zh: "对他们所说的话不置可否", en: "Made no comment on what they had said" }
     answer: 0
     explain: { zh: "《约伯记》整卷书都在反驳“受苦一定是遭报应”的说法，也容许受苦的人向神倾吐哀伤。", en: "The Book of Job argues against the idea that all suffering is payback for personal sin, and it allows sufferers to pour out their grief to God." }
   - q: { zh: "基督教信仰面对苦难最独特的地方是什么？", en: "What is distinctive about how the Christian faith faces human suffering?" }
     options:
-      - { zh: "保证信主的人一生不遇灾祸", en: "Believers never meet disaster" }
+      - { zh: "保证信主的人一生不遇灾祸，也不生病", en: "Believers never meet disaster or fall ill" }
       - { zh: "神在基督里亲自进入苦难，并应许擦去眼泪", en: "God entered suffering in Christ and promises to wipe away tears" }
-      - { zh: "宣称痛苦只是幻觉，不想就不痛", en: "Pain is an illusion" }
+      - { zh: "宣称痛苦只是心里的幻觉，不去想就不痛", en: "Pain is an illusion of the mind; ignore it and it won't hurt" }
     answer: 1
     explain: { zh: "圣经给出一个理解苦难的框架（受造界的失落和最终的更新），也告诉我们神亲自与受苦的人同在，耶稣手上有钉痕。", en: "Scripture gives a framework for understanding suffering (a fallen creation awaiting renewal), and it also tells us that God is with those who suffer. Jesus' hands bear the nail marks." }
 further:

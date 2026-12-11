@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "犹推古为什么从楼上掉下去？", en: "Why did Eutychus fall from the window?" }
     options:
-      - { zh: "楼上的人太多，把他挤下去了", en: "The crowded room pushed him out" }
-      - { zh: "他想下楼时踩空了", en: "He missed a step going downstairs" }
+      - { zh: "楼上的人太多太挤，把他挤下去了", en: "The room was so packed that he was pushed out" }
+      - { zh: "他想下楼回家时踩空了楼梯", en: "He missed a stair going down to go home" }
       - { zh: "保罗讲得很久，他在窗台上睡熟了", en: "Paul talked long and he fell asleep in the window" }
     answer: 2
     explain: { zh: "保罗第二天要走，就讲论直到半夜。有个少年人叫犹推古，坐在窗台上，因为保罗讲了许久，他就睡熟了，从三层楼上掉下去（徒 20:7-9）。保罗下去抱着他，他就活了过来。", en: "Paul, leaving the next day, talked until midnight. A young man named Eutychus sat in the window and, as Paul talked on, sank into deep sleep and fell from the third story (Acts 20:7-9). Paul went down and embraced him, and he was alive." }

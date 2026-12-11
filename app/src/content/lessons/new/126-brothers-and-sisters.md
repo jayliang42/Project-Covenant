@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "耶和华问该隐“你兄弟亚伯在哪里”，该隐怎样回答？", en: "When Yahweh asked Cain, “Where is Abel, your brother?”, how did Cain answer?" }
     options:
-      - { zh: "他在田里放羊，一切都好", en: "He is fine in the field" }
-      - { zh: "我杀了他，求你赦免我", en: "I killed him; forgive me" }
+      - { zh: "他在田里放羊，一切都好，你不用挂心", en: "He is in the field with the sheep; all is well, don't worry" }
+      - { zh: "是我杀了他，求你赦免我的罪", en: "It was I who killed him; forgive my sin" }
       - { zh: "我不知道！我岂是看守我兄弟的吗？", en: "I don't know. Am I my brother's keeper?" }
     answer: 2
     explain: { zh: "该隐杀了亚伯以后，耶和华问他：你兄弟亚伯在哪里？该隐说：我不知道！我岂是看守我兄弟的吗？（创 4:9）圣经的答案是：我们对兄弟姊妹有责任。", en: "After Cain killed Abel, Yahweh asked where his brother was. Cain said, “I don’t know. Am I my brother’s keeper?” (Genesis 4:9). Scripture's answer is that we are responsible for one another." }

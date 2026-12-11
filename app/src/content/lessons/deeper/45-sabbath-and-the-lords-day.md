@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "《威斯敏斯德信条》第 21 章怎样看主日？", en: "How does chapter 21 of the Westminster Confession view the Lord's Day?" }
     options:
-      - { zh: "基督徒仍应在第七日守安息", en: "Christians should still keep the seventh day" }
+      - { zh: "基督徒仍应在第七日照旧守安息", en: "Christians should still keep the seventh day as before" }
       - { zh: "安息日改为第一日，整日用来敬拜和行怜悯", en: "The Sabbath moved to the first day, kept wholly for worship and mercy" }
-      - { zh: "安息日已经废除，没有特别的日子", en: "The Sabbath is abolished; no day is special" }
+      - { zh: "安息日已经废除，一周里没有特别的日子", en: "The Sabbath is abolished; no day of the week is special" }
     answer: 1
     explain: { zh: "信条说要停下自己的工作、言语和关于工作和娱乐的思想，把整日用在公开和私下的敬拜上，以及必需和怜悯的事上。", en: "The Confession says to rest from one's own work, words, and thoughts about employment and recreation, and to give the whole day to public and private worship and to duties of necessity and mercy." }
   - q: { zh: "路德在《大教理问答》里怎样讲第三条诫命（即十诫的安息日诫命）？", en: "How does Luther treat the Sabbath commandment (his third commandment) in the Large Catechism?" }

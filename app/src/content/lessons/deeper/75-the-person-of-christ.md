@@ -41,7 +41,7 @@ check:
   - q: { zh: "希伯来书说，耶稣“凡事该与他的弟兄相同”，为的是什么？", en: "Hebrews says Jesus had to be made like his brothers in all things. For what purpose?" }
     options:
       - { zh: "证明人可以靠自己的努力胜过罪", en: "To prove people can overcome sin by effort" }
-      - { zh: "向天使显明神的智慧", en: "To display God's wisdom to the angels" }
+      - { zh: "向天上的天使显明神百般的智慧", en: "To display God's many-sided wisdom to the angels in heaven" }
       - { zh: "成为慈悲忠信的大祭司，为百姓献挽回祭", en: "To be a merciful and faithful high priest making atonement" }
     answer: 2
     explain: { zh: "见希伯来书 2:17。4:15 又说，他能体恤我们的软弱，因为他也曾凡事受过试探，只是没有犯罪。", en: "See Hebrews 2:17. Hebrews 4:15 adds that he can sympathize with our weaknesses because he was tempted in every way, yet without sin." }

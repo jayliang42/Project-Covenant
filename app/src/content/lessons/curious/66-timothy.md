@@ -29,8 +29,8 @@ check:
   - q: { zh: "保罗说提摩太的信心先在谁的心里？", en: "In whom did Paul say Timothy's faith lived first?" }
     options:
       - { zh: "外祖母罗以和母亲友妮基", en: "His grandmother Lois and mother Eunice" }
-      - { zh: "他的父亲和外祖父", en: "His father and grandfather" }
-      - { zh: "百基拉和亚居拉", en: "Priscilla and Aquila" }
+      - { zh: "他的希腊人父亲和外祖父", en: "His Greek father and his grandfather" }
+      - { zh: "百基拉和亚居拉夫妇", en: "The couple Priscilla and Aquila" }
     answer: 0
     explain: { zh: "保罗说提摩太无伪的信心，“是先在你外祖母罗以和你母亲友妮基心里的”（提后 1:5），又说他从小明白圣经（提后 3:15）。使徒行传 16:1 说他父亲是希腊人。", en: "Paul says Timothy's sincere faith first lived in his grandmother Lois and his mother Eunice (2 Timothy 1:5), and that he had known the Scriptures from childhood (2 Timothy 3:15). Acts 16:1 says his father was Greek." }
   - q: { zh: "保罗劝提摩太在哪些方面作信徒的榜样？", en: "In what areas did Paul urge Timothy to be an example?" }

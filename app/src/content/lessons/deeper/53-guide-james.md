@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "路德说雅各书是“稻草的书信”，是在什么意义上说的？", en: "In what sense did Luther call James an “epistle of straw”?" }
     options:
-      - { zh: "他认为雅各书是新约最重要的一卷", en: "He thought James the most important book" }
+      - { zh: "他认为雅各书是新约里最重要的一卷书", en: "He thought James the most important book of the New Testament" }
       - { zh: "他认为雅各书较少直接讲福音，仍保留在圣经里", en: "He thought James said little of the gospel, yet kept it in his Bible" }
-      - { zh: "他把雅各书从德文圣经里删掉了", en: "He removed James from his German Bible" }
+      - { zh: "他把雅各书从自己的德文圣经里删掉了", en: "He cut James out of his own German Bible" }
     answer: 1
     explain: { zh: "这句话出自 1522 年德文新约的总序言，1537 年以后的版本删去了这句话。路德把雅各书和希伯来书、犹大书、启示录排在新约的最后。", en: "The remark comes from the general preface to the 1522 German New Testament and was dropped from editions after 1537. Luther placed James with Hebrews, Jude, and Revelation at the end of the New Testament." }
   - q: { zh: "改革宗常怎样解释保罗说“人称义是因着信”和雅各说“人称义是因着行为，不是单因着信”？", en: "How do Reformed interpreters often reconcile Paul's “a man is justified by faith” with James's “by works, a man is justified, and not only by faith”?" }

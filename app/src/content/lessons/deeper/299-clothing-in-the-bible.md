@@ -35,9 +35,9 @@ check:
     explain: { zh: "律法说，若拿邻舍的衣服作当头，“必在日落以先归还他”，因为那是他夜间唯一的盖头，他哀求时神必应允（出 22:26-27；申 24:12-13）。律法保护穷人最基本的需要。", en: "The law says if you take your neighbor's garment as a pledge, return it before sunset, for it is his only covering at night, and God will hear him when he cries (Exodus 22:26-27; Deuteronomy 24:12-13). The law protected the poor's most basic needs." }
   - q: { zh: "耶稣的里衣有什么特别？", en: "What was special about Jesus' tunic?" }
     options:
-      - { zh: "缝着蓝色的繸子", en: "Sewn with blue tassels" }
+      - { zh: "四角缝着蓝色的繸子", en: "With blue tassels sewn on the four corners" }
       - { zh: "没有缝儿，上下一片织成", en: "Seamless, woven in one piece" }
-      - { zh: "是紫色的细麻布", en: "Made of purple linen" }
+      - { zh: "是染成紫色的细麻布", en: "Made of linen dyed purple" }
     answer: 1
     explain: { zh: "兵丁分了耶稣的衣服，那件里衣“原来没有缝儿，是上下一片织成的”，他们就拈阄，看谁得着（约 19:23-24）。约翰说这应验了诗篇 22:18。", en: "The soldiers divided Jesus' clothes; his tunic was seamless, woven in one piece, so they cast lots for it (John 19:23-24). John says this fulfilled Psalm 22:18." }
 ---

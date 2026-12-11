@@ -40,7 +40,7 @@ check:
     explain: { zh: "这些条约常有序言、历史回顾、条款、见证和祝福咒诅等部分。十诫开头先讲神把以色列领出埃及，再讲诫命，和这种格式有相似之处。学者对比较的细节仍有讨论。", en: "These treaties often have a preamble, a historical prologue, stipulations, witnesses, and blessings and curses. The Ten Commandments begin by recalling how God brought Israel out of Egypt before giving commands, which resembles this pattern. Scholars still debate the details of the comparison." }
   - q: { zh: "比较圣经和古代近东文献时，下面哪一种态度比较合适？", en: "Which attitude is most appropriate when comparing the Bible with ancient Near Eastern texts?" }
     options:
-      - { zh: "只要有相似的地方，就证明圣经是抄来的", en: "Any similarity proves the Bible was copied" }
+      - { zh: "只要有相似的地方，就证明圣经是从别处抄来的", en: "Any similarity proves the Bible was copied from elsewhere" }
       - { zh: "相似和不同都要看，并且说明证据能支持到什么程度", en: "Look at both similarities and differences, and state how far the evidence goes" }
       - { zh: "这些材料和圣经无关，完全不必去看", en: "These materials have nothing to do with the Bible and can be ignored entirely" }
     answer: 1

@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "申命记 24:15 怎样吩咐给雇工工钱？", en: "What does Deuteronomy 24:15 say about paying hired workers?" }
     options:
-      - { zh: "每月月底一起结算", en: "Settle at month's end" }
-      - { zh: "工作完成以后再给", en: "Pay after the work is done" }
+      - { zh: "每月到了月底再一起结算", en: "Settle it all together at the end of the month" }
+      - { zh: "整件工作完成以后再给", en: "Pay once the whole job is done" }
       - { zh: "当日给工价，不可等到日落", en: "Pay the same day, before sunset" }
     answer: 2
     explain: { zh: "见申命记 24:14-15。雅各书 5:4 也说亏欠工人的工钱“有声音呼叫”。", en: "See Deuteronomy 24:14-15. James 5:4 also says withheld wages “cry out.”" }

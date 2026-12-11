@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "申命记 8 章说神让以色列在旷野四十年是为了什么？", en: "According to Deuteronomy 8, why did God lead Israel in the wilderness forty years?" }
     options:
-      - { zh: "等候约旦河水退去再过河", en: "To wait for the Jordan to recede" }
-      - { zh: "让百姓学会建造会幕", en: "To teach them to build the tabernacle" }
+      - { zh: "在旷野等候约旦河水退去再过河", en: "To wait in the wilderness for the Jordan to recede" }
+      - { zh: "让百姓有时间学会建造会幕", en: "To give them time to learn to build the tabernacle" }
       - { zh: "苦炼、试验他们，知道他们心内如何", en: "To humble and test them, to know their hearts" }
     answer: 2
     explain: { zh: "见申命记 8:2-3。神也在旷野赐吗哪给他们吃。", en: "See Deuteronomy 8:2-3. God also fed them manna in the wilderness." }

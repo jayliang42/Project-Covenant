@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "在古代近东，“形像”这个词常和什么连在一起？", en: "In the ancient Near East, what was the word “image” often connected with?" }
     options:
-      - { zh: "家中供奉的祖先牌位", en: "Ancestral tablets at home" }
+      - { zh: "家中供奉在桌上的祖先牌位", en: "Ancestral tablets kept on a table at home" }
       - { zh: "君王的像，代表君王的权柄", en: "A king's statue representing his rule" }
-      - { zh: "祭司穿的圣衣", en: "Priestly garments" }
+      - { zh: "大祭司在圣殿里穿的圣衣", en: "The garments the high priest wore in the temple" }
     answer: 1
     explain: { zh: "例如主前 9 世纪叙利亚的一座王像上的铭文，就用了和“形像”“样式”同源的亚兰文词。创世记却说每一个人，男人和女人，都是照着神的形像造的。", en: "A 9th-century BC royal statue from Syria, for example, bears an inscription using Aramaic words related to “image” and “likeness.” Genesis says instead that every human being, male and female, is made in God's image." }
   - q: { zh: "新约说谁是“那不能看见之神的像”？", en: "Whom does the New Testament call “the image of the invisible God”?" }

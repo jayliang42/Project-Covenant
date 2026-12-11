@@ -65,8 +65,8 @@ check:
   - q: { zh: "神怎样回应耶利米祷告开头的话（17、27 节）？", en: "How does God respond to the opening of Jeremiah's prayer (verses 17, 27)?" }
     options:
       - { zh: "拿他的话反问：岂有我难成的事吗", en: "He turns it into a question: is anything too hard for me" }
-      - { zh: "责备他不该在围城里祷告", en: "He rebukes him for praying in a siege" }
-      - { zh: "告诉他这块地买错了", en: "He tells him the purchase was a mistake" }
+      - { zh: "责备他不该在被围困的城里祷告", en: "He rebukes him for praying in a city under siege" }
+      - { zh: "告诉他这块地买错了，银子白花了", en: "He tells him the purchase was a mistake and the silver wasted" }
     answer: 0
     explain: { zh: "耶利米说：在你没有难成的事。神说：我是凡有血气者的神，岂有我难成的事吗？", en: "Jeremiah said: there is nothing too hard for you. God said he is the God of all flesh, and asked: is there anything too hard for me?" }
 ---

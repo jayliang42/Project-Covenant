@@ -34,15 +34,15 @@ check:
   - q: { zh: "希伯来诗歌最常见的特点是什么？", en: "What is the most common feature of Hebrew poetry?" }
     options:
       - { zh: "平行：两行从不同角度说相近的意思", en: "Parallelism: lines saying related things from different angles" }
-      - { zh: "押韵：每两行的句尾都同韵", en: "Rhyme: the ends of each pair of lines rhyme" }
-      - { zh: "格律：每行音节数目固定", en: "Meter: a fixed number of syllables" }
+      - { zh: "押韵：每两行的句尾都要同一个韵", en: "Rhyme: each pair of lines must end on the same sound" }
+      - { zh: "格律：每一行的音节数目都是固定的", en: "Meter: every line has a fixed number of syllables" }
     answer: 0
     explain: { zh: "例如“诸天述说神的荣耀；穹苍传扬他的手段”（诗 19:1），第二行用不同的话重复第一行的意思。平行在翻译后大多还能看出来。", en: "For example, “The heavens declare the glory of God. The expanse shows his handiwork” (Psalm 19:1). The second line repeats the first in other words. Parallelism mostly survives translation." }
   - q: { zh: "读《箴言》时，下面哪一种理解比较准确？", en: "Which is the more accurate way to read Proverbs?" }
     options:
       - { zh: "每一句都是神对每个人的保证，不会有例外", en: "Every line is God's guarantee to every person, with no exceptions" }
       - { zh: "箴言讲的是生活中通常会发生的规律，要按情况来用", en: "Proverbs describe how life usually works and must be applied with judgement" }
-      - { zh: "箴言只适用于古代，今天没有用了", en: "Proverbs applied only in ancient times and are useless today" }
+      - { zh: "箴言只适用于古代以色列，今天已经没有用了", en: "Proverbs applied only in ancient Israel and are useless today" }
     answer: 1
     explain: { zh: "箴言是智慧的观察，讲的是通常的情况。例如“教养孩童，使他走当行的道，就是到老他也不偏离”（箴 22:6）说的是一般的结果。", en: "Proverbs are wise observations about what usually happens. For example, “Train up a child in the way he should go, and when he is old he will not depart from it” (Proverbs 22:6) describes the usual outcome." }
 further:

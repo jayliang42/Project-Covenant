@@ -38,8 +38,8 @@ check:
   - q: { zh: "现代主要的圣经译本，多数是从什么翻译的？", en: "Most major modern Bible translations are made from what?" }
     options:
       - { zh: "希伯来文、亚兰文和希腊文的原文校勘本", en: "Critical editions of the Hebrew, Aramaic and Greek" }
-      - { zh: "前一个译本的译本，一层一层转译", en: "A chain of translations of translations" }
-      - { zh: "现代人收集的口头传说", en: "Modern oral traditions" }
+      - { zh: "前一个译本的译本，一层一层往下转译", en: "A chain of translations, each made from the one before" }
+      - { zh: "现代学者到各地收集的口头传说", en: "Oral traditions gathered by modern scholars" }
     answer: 0
     explain: { zh: "现代主要译本多半直接从原文校勘本翻译：旧约用希伯来文和亚兰文的校勘本，新约用希腊文的校勘本。所以通常没有层层转译的问题。", en: "Most major modern translations work directly from critical editions of the original texts: Hebrew and Aramaic for the Old Testament, Greek for the New. They are not usually chains of translations like a game of telephone." }
   - q: { zh: "尼希米记 8 章，以斯拉等人念律法书的时候还做了什么？", en: "In Nehemiah 8, what else did Ezra and the others do as they read the law?" }

@@ -35,8 +35,8 @@ check:
   - q: { zh: "1924 年巴黎奥运会，利德尔为什么没有参加 100 米赛跑？", en: "Why did Liddell not run the 100 metres at the 1924 Paris Olympics?" }
     options:
       - { zh: "因为决赛安排在星期日", en: "Because the final was on a Sunday" }
-      - { zh: "因为他受了伤", en: "Because he was injured" }
-      - { zh: "因为他没有入选", en: "Because he was not selected" }
+      - { zh: "因为他在预赛中受了伤", en: "Because he was injured in a heat" }
+      - { zh: "因为他没有入选这个项目", en: "Because he was not selected for that event" }
     answer: 0
     explain: { zh: "据大英百科全书，100 米是他最强的项目，但决赛在星期日，他没有参加。", en: "According to Britannica, the 100 metres was his strongest event, but he did not run because the final was on a Sunday." }
   - q: { zh: "利德尔在潍县集中营里做了哪些事？", en: "What did Liddell do in the Weihsien camp?" }

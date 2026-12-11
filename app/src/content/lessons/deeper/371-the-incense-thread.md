@@ -29,8 +29,8 @@ check:
   - q: { zh: "会幕里，亚伦什么时候在香坛上烧香？", en: "When did Aaron burn incense on the altar in the tabernacle?" }
     options:
       - { zh: "每天早晨收拾灯和黄昏点灯的时候", en: "Every morning and evening when tending the lamps" }
-      - { zh: "每年赎罪日进入至圣所的时候", en: "Once a year on the Day of Atonement" }
-      - { zh: "每个安息日献祭以后", en: "After each Sabbath sacrifice" }
+      - { zh: "每年一次赎罪日进入至圣所的时候", en: "Once a year on the Day of Atonement" }
+      - { zh: "每个安息日早晨献完祭以后", en: "After the morning sacrifice on each Sabbath" }
     answer: 0
     explain: { zh: "出埃及记 30:7-8 说，亚伦每早晨收拾灯的时候要烧香，黄昏点灯的时候也要在耶和华面前烧香，“作为世世代代常烧的香”。赎罪日带香进至圣所是另外一条规定（利 16:12-13）。", en: "Exodus 30:7-8: Aaron burns incense every morning when he tends the lamps and every evening when he lights them, a perpetual incense. Bringing incense into the Most Holy Place on the Day of Atonement is a separate rule (Leviticus 16:12-13)." }
   - q: { zh: "启示录 5 章说，金炉里盛满的香是什么？", en: "According to Revelation 5, what is the incense in the golden bowls?" }

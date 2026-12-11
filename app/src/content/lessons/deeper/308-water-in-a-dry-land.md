@@ -36,8 +36,8 @@ check:
   - q: { zh: "耶利米说百姓做了哪两件恶事？", en: "What two evils does Jeremiah say the people committed?" }
     options:
       - { zh: "离弃活水的泉源，凿出破裂的池子", en: "Forsaking living water for broken cisterns" }
-      - { zh: "不纳十分之一，又不守安息日", en: "Withholding tithes and breaking Sabbath" }
-      - { zh: "拜巴力，又杀害先知", en: "Worshiping Baal and killing prophets" }
+      - { zh: "不纳十分之一，又不守安息日为圣", en: "Withholding tithes and not keeping the Sabbath holy" }
+      - { zh: "在山上拜巴力，又杀害神的先知", en: "Worshiping Baal on the hills and killing God's prophets" }
     answer: 0
     explain: { zh: "耶利米书 2:13 说：“我的百姓做了两件恶事：就是离弃我这活水的泉源，为自己凿出池子，是破裂不能存水的池子。”离开神，转向偶像，就像丢下泉水去用漏水的池子。", en: "Jeremiah 2:13: “My people have committed two evils: they have forsaken me, the spring of living waters, and cut out cisterns for themselves: broken cisterns that can’t hold water.” Leaving God for idols is like abandoning a spring for a leaking tank." }
 ---

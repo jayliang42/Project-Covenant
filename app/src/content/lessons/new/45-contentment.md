@@ -36,8 +36,8 @@ check:
   - q: { zh: "诗篇 73 篇的作者什么时候不再嫉妒恶人？", en: "When did the writer of Psalm 73 stop envying the wicked?" }
     options:
       - { zh: "进了神的圣所，思想他们的结局", en: "When he entered God's sanctuary and considered their end" }
-      - { zh: "他自己变得更有钱以后", en: "When he became richer himself" }
-      - { zh: "他一直没有走出来", en: "He never got past it" }
+      - { zh: "他自己也变得像恶人那样有钱以后", en: "When he became as rich as the wicked" }
+      - { zh: "他一直没有走出来，到最后还在怀疑", en: "He never got past it and still doubted at the end" }
     answer: 0
     explain: { zh: "见诗篇 73:16-17。后来他说：“除你以外，在天上我有谁呢？”", en: "See Psalm 73:16-17. Then he says, “Whom do I have in heaven? There is no one on earth whom I desire besides you.”" }
 ---

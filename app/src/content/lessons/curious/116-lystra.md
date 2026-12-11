@@ -29,8 +29,8 @@ check:
   - q: { zh: "路司得的众人看见瘸腿的人被医好，以为发生了什么？", en: "When the crowd at Lystra saw the lame man healed, what did they think had happened?" }
     options:
       - { zh: "神借着人形降临了", en: "The gods had come down in human form" }
-      - { zh: "医生来了", en: "A doctor had arrived" }
-      - { zh: "这是一场骗局", en: "It was a trick" }
+      - { zh: "有一位有名的医生来了", en: "A famous doctor had come to town" }
+      - { zh: "这是两个外地人的骗局", en: "It was a trick by two strangers" }
     answer: 0
     explain: { zh: "见使徒行传 14:11。他们称巴拿巴为宙斯，称保罗为希耳米。", en: "See Acts 14:11. They called Barnabas Zeus and Paul Hermes (Jupiter and Mercury in the WEB)." }
   - q: { zh: "保罗在路司得向众人讲神的时候，从哪里讲起？", en: "When Paul spoke of God to the crowd at Lystra, where did he begin?" }

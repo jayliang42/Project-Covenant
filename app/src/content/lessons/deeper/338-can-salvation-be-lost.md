@@ -38,8 +38,8 @@ check:
   - q: { zh: "威斯敏斯特信条怎样说真信徒？", en: "What does the Westminster Confession say about true believers?" }
     options:
       - { zh: "他们不会完全、最终地从恩典中坠落，必恒忍到底", en: "They cannot totally or finally fall from grace and will persevere to the end" }
-      - { zh: "他们随时可能失去救恩，再也不能挽回", en: "They may lose salvation at any moment, beyond recovery" }
-      - { zh: "这个问题不重要，不必去讨论", en: "The question does not matter and need not be discussed" }
+      - { zh: "他们随时可能失去救恩，一旦失去就再也不能挽回", en: "They may lose salvation at any moment, and once lost it is beyond recovery" }
+      - { zh: "这个问题不重要，信徒不必去讨论", en: "The question does not matter and believers need not discuss it" }
     answer: 0
     explain: { zh: "威斯敏斯特信条第 17 章第 1 节说，真信徒不会完全、最终地从恩典中坠落，必恒忍到底。", en: "Westminster Confession 17.1 says that true believers cannot totally or finally fall from grace and will persevere to the end." }
   - q: { zh: "循道宗的信条怎样说受了圣灵以后的人？", en: "What do the Methodist Articles say about those who have received the Holy Spirit?" }

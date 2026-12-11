@@ -34,8 +34,8 @@ check:
   - q: { zh: "耶稣断气的时候，圣殿里发生了什么？", en: "What happened in the temple when Jesus breathed his last?" }
     options:
       - { zh: "殿里的幔子从上到下裂为两半", en: "The veil of the temple was torn in two from top to bottom" }
-      - { zh: "祭司当时就停止了献祭", en: "The priests stopped the sacrifices at once" }
-      - { zh: "圣殿的门自己关上了", en: "The temple doors shut by themselves" }
+      - { zh: "殿里的祭司当时就停止了献祭", en: "The temple priests stopped the sacrifices at once" }
+      - { zh: "圣殿的大门在众人面前自己关上了", en: "The great temple doors shut by themselves before everyone" }
     answer: 0
     explain: { zh: "幔子把至圣所和外面隔开。幔子裂开，表明借着耶稣的死，通到神面前的路打开了（参看来 10:19-20）。", en: "The veil separated the Most Holy Place from the rest. Its tearing shows that through Jesus' death the way into God's presence has been opened (compare Hebrews 10:19-20)." }
   - q: { zh: "关于马可福音 16:9-20，下面哪一项准确？", en: "Which statement about Mark 16:9-20 is accurate?" }

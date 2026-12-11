@@ -40,9 +40,9 @@ check:
     explain: { zh: "会议承认子与父“同质”（希腊文 homoousios），也就是子和父同样是神。要废掉旧约的是 2 世纪的马吉安，教会更早就拒绝了他的主张。", en: "The council confessed that the Son is “of one substance” (Greek homoousios) with the Father, meaning the Son is God just as the Father is. Throwing out the Old Testament was the view of Marcion in the 2nd century, which the church had already rejected." }
   - q: { zh: "主后 451 年的迦克墩会议怎样描述基督？", en: "How did the Council of Chalcedon in AD 451 describe Christ?" }
     options:
-      - { zh: "神和人是两个位格，彼此合作", en: "God and man as two persons cooperating" }
+      - { zh: "神和人是两个位格，在他身上彼此合作", en: "God and man as two persons cooperating within him" }
       - { zh: "一个位格，神人二性，不相混也不分离", en: "One person in two natures, unmixed and undivided" }
-      - { zh: "神性取代了人性，只像人", en: "The divine replaced the human; he only seemed human" }
+      - { zh: "神性取代了人性，他只是看起来像人", en: "The divine replaced the human, so he only seemed human" }
     answer: 1
     explain: { zh: "迦克墩的说法划出了边界：不能说耶稣只是看起来像人，也不能把他分成两个位格。它没有解释这件事“怎样”成立，只是守住圣经说的两面。", en: "Chalcedon drew two boundaries: Jesus was truly human, with a real human nature, and he cannot be split into two persons. It did not explain how this works. It held together both things the Bible says." }
 further:

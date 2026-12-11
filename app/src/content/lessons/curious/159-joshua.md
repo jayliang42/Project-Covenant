@@ -36,8 +36,8 @@ check:
   - q: { zh: "约书亚晚年对百姓说了什么？", en: "What did Joshua say to the people in his old age?" }
     options:
       - { zh: "至于我和我家，我们必定事奉耶和华", en: "As for me and my house, we will serve Yahweh" }
-      - { zh: "你们要刚强壮胆，不要惧怕", en: "Be strong and courageous; don't be afraid" }
-      - { zh: "耶和华已将这地赐给你们", en: "Yahweh has given you this land" }
+      - { zh: "你们要刚强壮胆，不要惧怕，也不要惊惶", en: "Be strong and courageous; don't be afraid or dismayed" }
+      - { zh: "耶和华已将这地赐给你们为业", en: "Yahweh has given you this land as your inheritance" }
     answer: 0
     explain: { zh: "约书亚晚年召集各支派，叫他们选择要事奉的神，说：“至于我和我家，我们必定事奉耶和华”（书 24:15）。“刚强壮胆”是神在约书亚刚接任时对他说的话（书 1:6-9）。", en: "In old age Joshua gathered the tribes and told them to choose whom they would serve: “but as for me and my house, we will serve Yahweh” (Joshua 24:15). “Be strong and courageous” is what God told Joshua when he first took leadership (Joshua 1:6-9)." }
 ---

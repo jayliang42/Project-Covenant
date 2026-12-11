@@ -36,8 +36,8 @@ check:
   - q: { zh: "耶稣怎样对待那个用眼泪湿他脚的女人？", en: "How did Jesus treat the woman who wet his feet with her tears?" }
     options:
       - { zh: "说她的罪赦免了，叫她平平安安回去", en: "Said her sins were forgiven and sent her in peace" }
-      - { zh: "叫人把她带出法利赛人的家", en: "Had her removed from the house" }
-      - { zh: "要她先去圣殿献赎罪祭", en: "Told her to offer a sin offering first" }
+      - { zh: "叫人立刻把她带出法利赛人的家", en: "Had her put out of the Pharisee's house at once" }
+      - { zh: "要她先去圣殿献上赎罪祭再说", en: "Told her to offer a sin offering at the temple first" }
     answer: 0
     explain: { zh: "那女人在法利赛人西门家里用眼泪湿耶稣的脚。西门心里轻看她，耶稣却对她说：“你的罪赦免了”，又说她的信救了她，叫她平平安安地回去（路 7:48, 50）。", en: "A woman wet Jesus' feet with her tears at Simon the Pharisee's house. Simon looked down on her, but Jesus said, “Your sins are forgiven,” and “Your faith has saved you. Go in peace” (Luke 7:48, 50)." }
 ---

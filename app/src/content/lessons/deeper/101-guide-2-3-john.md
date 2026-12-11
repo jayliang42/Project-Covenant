@@ -34,8 +34,8 @@ check:
   - q: { zh: "约翰二书警告的“迷惑人的”有什么特点？", en: "What marks the “deceivers” that 2 John warns about?" }
     options:
       - { zh: "不认耶稣基督是成了肉身来的", en: "Denying Jesus Christ came in the flesh" }
-      - { zh: "要求外邦信徒受割礼", en: "Requiring Gentile circumcision" }
-      - { zh: "宣称主的日子已经到了", en: "Claiming the day of the Lord had already come" }
+      - { zh: "要求外邦信徒都要受割礼", en: "Requiring every Gentile believer to be circumcised" }
+      - { zh: "宣称主的日子现在已经到了", en: "Claiming the day of the Lord had already arrived now" }
     answer: 0
     explain: { zh: "见约翰二书 7 节。约翰一书 4:2-3 也用了几乎一样的说法。", en: "See 2 John 7. 1 John 4:2-3 uses almost the same words." }
   - q: { zh: "约翰三书里，长老为什么批评丢特腓？", en: "Why does the elder criticize Diotrephes in 3 John?" }

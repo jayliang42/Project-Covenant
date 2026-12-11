@@ -40,8 +40,8 @@ check:
     explain: { zh: "约翰一书 5:13 直接说了写信的目的。圣经希望信徒有确据，这确据建立在神的应许上。", en: "1 John 5:13 states the purpose directly. Scripture wants believers to have assurance, and that assurance rests on God's promise." }
   - q: { zh: "关于“真信徒会不会失去救恩”，下面哪一项准确描述了各传统的看法？", en: "Which statement accurately describes what the traditions teach about whether a true believer can lose salvation?" }
     options:
-      - { zh: "所有传统都说真信徒绝对不会失去救恩", en: "Every tradition says believers can never fall away" }
-      - { zh: "所有传统都说信徒随时会失去救恩", en: "Every tradition says salvation is easily lost" }
+      - { zh: "所有传统都一致说，真信徒绝对不会失去救恩", en: "Every tradition agrees that a true believer can never fall away" }
+      - { zh: "所有传统都一致说，信徒随时都可能失去救恩", en: "Every tradition agrees that a believer can lose salvation at any moment" }
       - { zh: "改革宗说必蒙保守；信义宗、卫斯理宗和天主教说可能离弃", en: "Reformed say kept to the end; Lutheran, Wesleyan and Catholic say one may fall away" }
     answer: 2
     explain: { zh: "这是教会里长期存在的分歧。各方都同意两点：救恩出于神的恩典，信徒要继续信靠基督。", en: "This is a long-standing disagreement in the church. All sides agree on two points: salvation comes from God's grace, and believers are to keep trusting Christ." }

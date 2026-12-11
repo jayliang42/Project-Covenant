@@ -40,9 +40,9 @@ check:
     explain: { zh: "神把人安置在伊甸园，“使他修理，看守”。工作在堕落以前就有。堕落以后，地长出荆棘，工作才变得劳苦（创 3:17-19）。", en: "God put the man in the garden of Eden “to cultivate and keep it.” Work existed before the fall. After the fall the ground produced thorns and work became toil (Genesis 3:17-19)." }
   - q: { zh: "歌罗西书 3:23 对工作的人说了什么？", en: "What does Colossians 3:23 say to people who work?" }
     options:
-      - { zh: "只有在教会里做的事才算事奉", en: "Only what is done in church counts as service" }
+      - { zh: "只有在教会里做的事才算是事奉神", en: "Only what is done in church counts as serving God" }
       - { zh: "无论做什么，都要从心里做，像是给主做的", en: "Whatever you do, work heartily, as for the Lord" }
-      - { zh: "工作只要应付老板就可以", en: "It is enough to satisfy the boss" }
+      - { zh: "工作只要应付老板、不被骂就可以", en: "It is enough to keep the boss from complaining" }
     answer: 1
     explain: { zh: "这句话最初是写给作仆人的信徒的。保罗告诉他们，他们事奉的是主基督。", en: "The sentence was first written to believers who were servants. Paul tells them that they serve the Lord Christ." }
 further:

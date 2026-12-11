@@ -33,8 +33,8 @@ reflect:
 check:
   - q: { zh: "耶稣在约翰福音 16:33 对门徒说了什么？", en: "What does Jesus tell his disciples in John 16:33?" }
     options:
-      - { zh: "信我的人在世上不会遇到苦难", en: "Those who believe will not suffer" }
-      - { zh: "苦难临到是因为信心还不够", en: "Suffering comes from weak faith" }
+      - { zh: "信我的人在世上不会遇到任何苦难", en: "Those who believe in me will not suffer anything in the world" }
+      - { zh: "苦难临到是因为你们的信心还不够", en: "Suffering comes because your faith is still too weak" }
       - { zh: "在世上有苦难，但可以放心，我已胜了世界", en: "You will have trouble, but take heart: I have overcome" }
     answer: 2
     explain: { zh: "耶稣事先告诉门徒会有苦难。他给的应许是在他里面有平安，并且他已经得胜。", en: "Jesus tells the disciples beforehand that trouble will come. What he promises is peace in him, and that he has already overcome." }

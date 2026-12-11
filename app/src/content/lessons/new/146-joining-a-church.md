@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "五旬节受洗的人，以后“恒心遵守”哪些事？", en: "After being baptized at Pentecost, what did the believers continue steadfastly in?" }
     options:
-      - { zh: "只在节期上圣殿去", en: "Only temple feasts" }
+      - { zh: "只在每年的节期上圣殿去", en: "Only going to the temple for the yearly feasts" }
       - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "Teaching, fellowship, breaking bread, prayer" }
-      - { zh: "各自在家读经，不再聚会", en: "Reading alone, no gathering" }
+      - { zh: "各自在家里读经，不再一起聚会", en: "Each reading at home, no longer meeting together" }
     answer: 1
     explain: { zh: "使徒行传 2:41-42 说，那天受洗的约有三千人，都恒心遵守使徒的教训，彼此交接，擘饼，祈祷。受洗以后，他们加入一个群体。", en: "Acts 2:41-42: about three thousand were baptized that day, and they devoted themselves to the apostles' teaching, fellowship, breaking bread and prayer. After baptism they joined a community." }
   - q: { zh: "保罗到耶路撒冷想与门徒结交时，谁接待他？", en: "When Saul tried to join the disciples in Jerusalem, who welcomed him?" }

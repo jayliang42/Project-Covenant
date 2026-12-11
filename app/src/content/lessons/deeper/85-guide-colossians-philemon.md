@@ -41,8 +41,8 @@ check:
   - q: { zh: "2011 年英国新约学会对歌罗西书作者的调查结果大致是怎样的？", en: "Roughly what did a 2011 survey at the British New Testament Conference find about the authorship of Colossians?" }
     options:
       - { zh: "约一半认为是保罗，三分之一不确定", en: "About half said Paul; a third were unsure" }
-      - { zh: "约九成认为是保罗所写", en: "About ninety percent said Paul" }
-      - { zh: "约九成认为不是保罗所写", en: "About ninety percent said not Paul" }
+      - { zh: "约九成认为是保罗亲笔所写", en: "About ninety percent said Paul wrote it himself" }
+      - { zh: "约九成认为不是保罗本人所写", en: "About ninety percent said Paul did not write it" }
     answer: 0
     explain: { zh: "在 109 位学者中，56 位认为是保罗所写，17 位认为不是，36 位不确定。", en: "Of 109 scholars, 56 favoured Pauline authorship, 17 rejected it, and 36 were uncertain." }
 sources:

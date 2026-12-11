@@ -36,8 +36,8 @@ check:
   - q: { zh: "魔鬼在第二次试探中也引用了经文。耶稣怎样回应？", en: "In the second temptation the devil also quoted Scripture. How did Jesus respond?" }
     options:
       - { zh: "“经上又记着说：不可试探主你的神”", en: "“Again, it is written, ‘You shall not test the Lord, your God’”" }
-      - { zh: "照着魔鬼引的经文跳了下去", en: "He jumped, following the devil's quotation" }
-      - { zh: "一句话也没有回应", en: "He did not answer a word" }
+      - { zh: "照着魔鬼引的经文，从殿顶上跳了下去", en: "He jumped from the temple top, following the devil's quotation" }
+      - { zh: "站在殿顶上，一句话也没有回应", en: "He stood on the temple top and did not answer a word" }
     answer: 0
     explain: { zh: "见马太福音 4:5-7。魔鬼引用诗篇 91 篇，却断章取义；耶稣用整本圣经的教导来回应。", en: "See Matthew 4:5-7. The devil quoted Psalm 91 out of context; Jesus answered from the wider teaching of Scripture." }
 sources:

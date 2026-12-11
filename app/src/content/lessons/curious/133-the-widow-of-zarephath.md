@@ -36,8 +36,8 @@ check:
   - q: { zh: "耶稣在拿撒勒的会堂里提到这个寡妇，是要说明什么？", en: "When Jesus mentioned this widow in the synagogue at Nazareth, what was he pointing out?" }
     options:
       - { zh: "神差以利亚去帮助一个外邦寡妇", en: "God sent Elijah to a foreign widow" }
-      - { zh: "先知只该帮助以色列人", en: "Prophets should help only Israelites" }
-      - { zh: "寡妇应当先供养先知", en: "Widows should feed prophets first" }
+      - { zh: "先知只该帮助本国的以色列人", en: "Prophets should help only their own people, Israel" }
+      - { zh: "寡妇应当先供养先知，再顾自己", en: "Widows should feed prophets before themselves" }
     answer: 0
     explain: { zh: "耶稣在拿撒勒说：以利亚的时候，以色列中有许多寡妇，以利亚却没有奉差往她们一个人那里去，只奉差往西顿的撒勒法一个寡妇那里去（路 4:25-26）。会堂里的人听了就怒气满胸，因为耶稣说神的恩也临到外邦人。", en: "In Nazareth Jesus said there were many widows in Israel in Elijah's time, yet Elijah was sent to none of them but to a widow of Zarephath in Sidon (Luke 4:25-26). The synagogue was filled with rage, because Jesus said God's grace reached Gentiles too." }
 ---

@@ -30,14 +30,14 @@ check:
     options:
       - { zh: "唐朝时有传教士带着经书来到长安", en: "Missionaries bringing scriptures to Chang'an in the Tang dynasty" }
       - { zh: "19 世纪第一部中文圣经的出版", en: "The publication of the first Chinese Bible in the 19th century" }
-      - { zh: "和合本的翻译过程", en: "How the Union Version was translated" }
+      - { zh: "和合本翻译和出版的过程", en: "How the Union Version was translated and published" }
     answer: 0
     explain: { zh: "碑立于主后 781 年，记载主后 635 年阿罗本等人从“大秦”来到长安，得到唐太宗的接待。碑在明朝末年（约 1620 年代）重新被发现。", en: "Erected in AD 781, the stele records that Alopen and others came from “Daqin” to Chang'an in AD 635 and were received by Emperor Taizong. It was rediscovered in the late Ming dynasty, in the 1620s." }
   - q: { zh: "为什么和合本有“神版”和“上帝版”？", en: "Why does the Union Version come in a 神 edition and a 上帝 edition?" }
     options:
       - { zh: "因为译者们对用哪个中文词翻译“God”长期没有共识", en: "Because the translators long disagreed on which Chinese word should translate “God”" }
-      - { zh: "因为两版的经文内容不同", en: "Because the two editions have different content" }
-      - { zh: "因为一版是给天主教的，一版是给新教的", en: "Because one is for Catholics and one for Protestants" }
+      - { zh: "因为两版所根据的经文内容不同", en: "Because the two editions are based on different texts" }
+      - { zh: "因为一版是给天主教会的，一版是给新教教会的", en: "Because one is for the Catholic Church and one for Protestant churches" }
     answer: 0
     explain: { zh: "19 世纪的传教士争论了很久，这被称为“译名之争”。最后的办法是同时印两种版本，只在这个词上不同，其余文字一样。", en: "Nineteenth-century missionaries argued about this for a long time, in what is called the Term Question. The solution was to print two editions that differ only in this word and are otherwise identical." }
 further:

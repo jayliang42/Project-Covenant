@@ -29,8 +29,8 @@ check:
   - q: { zh: "耶稣在殿里对卖鸽子的人说了什么？", en: "What did Jesus say to those who sold doves in the temple?" }
     options:
       - { zh: "不要将我父的殿当作买卖的地方", en: "Don't make my Father's house a marketplace" }
-      - { zh: "把你们的鸽子献给穷人吧", en: "Give your doves to the poor" }
-      - { zh: "你们可以到外院去卖", en: "You may sell in the outer court" }
+      - { zh: "把你们笼子里的鸽子都献给穷人吧", en: "Give the doves in your cages to the poor" }
+      - { zh: "你们可以到圣殿的外院去卖", en: "You may sell in the temple's outer court" }
     answer: 0
     explain: { zh: "耶稣拿绳子做成鞭子，把牛羊赶出圣殿，推翻兑换银钱的桌子，对卖鸽子的说：“把这些东西拿去！不要将我父的殿当作买卖的地方”（约 2:15-16）。门徒想起经上说“我为你的殿心里焦急”。", en: "Jesus made a whip of cords, drove out the cattle and sheep, overturned the money-changers' tables, and told those selling doves, “Take these things out of here! Don’t make my Father’s house a marketplace!” (John 2:15-16). His disciples recalled, “Zeal for your house will eat me up.”" }
   - q: { zh: "耶稣说“你们拆毁这殿，我三日内要再建立起来”，这里的“殿”指什么？", en: "When Jesus said, “Destroy this temple, and in three days I will raise it up,” what did he mean by “temple”?" }

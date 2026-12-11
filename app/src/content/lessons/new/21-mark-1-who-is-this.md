@@ -34,7 +34,7 @@ check:
   - q: { zh: "在马可福音 2 章，耶稣对瘫子说“你的罪赦了”，文士为什么不满？", en: "In Mark 2, Jesus tells the paralysed man, “your sins are forgiven.” Why do the scribes object?" }
     options:
       - { zh: "因为他们认为只有神能赦罪", en: "Because they hold that only God can forgive sins" }
-      - { zh: "因为那天是安息日", en: "Because it was the Sabbath" }
+      - { zh: "因为那天是安息日，不可治病", en: "Because it was the Sabbath, when healing was not allowed" }
       - { zh: "因为瘫子没有先献祭", en: "Because the man had not offered a sacrifice first" }
     answer: 0
     explain: { zh: "文士心里说：“除了神以外，谁能赦罪呢？”耶稣就叫瘫子起来行走，“要叫你们知道，人子在地上有赦罪的权柄”（可 2:10）。", en: "The scribes reason in their hearts that no one can forgive sins but God. Jesus then tells the man to get up and walk, “that you may know that the Son of Man has authority on earth to forgive sins” (Mark 2:10)." }

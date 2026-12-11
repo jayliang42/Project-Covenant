@@ -36,8 +36,8 @@ check:
   - q: { zh: "耶利米哀歌说，什么“每早晨都是新的”？", en: "According to Lamentations, what is “new every morning”?" }
     options:
       - { zh: "耶和华的慈爱和怜悯", en: "Yahweh's love and mercies" }
-      - { zh: "人自己的力气", en: "Human strength" }
-      - { zh: "城里的消息", en: "News of the city" }
+      - { zh: "人自己每天的力气", en: "People's own strength each day" }
+      - { zh: "城里传来的新消息", en: "Fresh news from the city" }
     answer: 0
     explain: { zh: "耶利米哀歌 3:22-23 说，我们不至消灭，是出于耶和华诸般的慈爱，是因他的怜悯不至断绝；每早晨这都是新的，你的诚实广大。这是在耶路撒冷被毁的哀歌中写的。", en: "Lamentations 3:22-23: because of Yahweh's loving kindnesses we are not consumed; his compassion does not fail; they are new every morning, and great is his faithfulness. These words were written amid grief over Jerusalem's ruin." }
 ---

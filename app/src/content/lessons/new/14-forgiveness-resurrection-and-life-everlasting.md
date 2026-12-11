@@ -41,8 +41,8 @@ check:
   - q: { zh: "约翰福音 17:3 怎样说明“永生”？", en: "How does John 17:3 explain “eternal life”?" }
     options:
       - { zh: "永生就是认识独一的真神和他所差来的耶稣基督", en: "Eternal life is knowing the only true God and Jesus Christ whom he sent" }
-      - { zh: "永生只是现在的日子无限地延长下去", en: "Eternal life is only the present life stretched out without end" }
-      - { zh: "永生要等死后才开始，和现在无关", en: "Eternal life begins only after death and has nothing to do with the present" }
+      - { zh: "永生只是现在这样的日子无限地延长下去", en: "Eternal life is only the present life stretched out without end" }
+      - { zh: "永生要等死后才开始，和现在的生活无关", en: "Eternal life begins only after death and has nothing to do with life now" }
     answer: 0
     explain: { zh: "永生讲的是和神的关系，这关系从信的时候就开始，死也不能把它中断。", en: "Eternal life is about a relationship with God. It begins when a person believes, and death cannot break it." }
 further:

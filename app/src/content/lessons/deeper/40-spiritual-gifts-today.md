@@ -41,8 +41,8 @@ check:
   - q: { zh: "神召会的《基本真理》怎样讲说方言？", en: "What do the Assemblies of God Fundamental Truths say about speaking in tongues?" }
     options:
       - { zh: "说方言是受圣灵的洗最初的外在记号", en: "Tongues are the initial physical sign of Spirit baptism" }
-      - { zh: "说方言是得救的必要条件", en: "Tongues are required for salvation" }
-      - { zh: "说方言只在使徒时代出现", en: "Tongues occurred only in the apostolic age" }
+      - { zh: "说方言是每个人得救的必要条件", en: "Tongues are required for everyone to be saved" }
+      - { zh: "说方言只在使徒时代出现，以后完全停止", en: "Tongues occurred only in the apostolic age and then stopped entirely" }
     answer: 0
     explain: { zh: "这是古典五旬节派的立场。很多灵恩派和延续论者相信恩赐今天继续，但不认为每个受圣灵的洗的人都必定说方言。", en: "This is the classical Pentecostal position. Many charismatics and continuationists believe the gifts continue today without holding that everyone baptised in the Spirit must speak in tongues." }
 further:

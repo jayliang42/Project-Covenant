@@ -42,8 +42,8 @@ check:
     explain: { zh: "她们 1923 年离开山西霍州，往西北去，后来以酒泉为基地。", en: "They left Huozhou in Shanxi in 1923, went northwest, and later based themselves at Jiuquan." }
   - q: { zh: "她们在戈壁一带主要怎样工作？", en: "How did they mainly work in the Gobi region?" }
     options:
-      - { zh: "在绿洲城镇开办医院", en: "Running hospitals in oasis towns" }
-      - { zh: "在大城市举办布道大会", en: "Holding large city rallies" }
+      - { zh: "在沿路的绿洲城镇开办医院", en: "Running hospitals in oasis towns along the way" }
+      - { zh: "在各大城市举办布道大会", en: "Holding large rallies in the big cities" }
       - { zh: "带着圣经书册，沿商路来回奔走", en: "Traveling trade routes with Scriptures and tracts" }
     answer: 2
     explain: { zh: "她们把书册装在车上，常常只和几位中国同工一起走。", en: "They loaded their books on a cart and often travelled with only a few Chinese co-workers." }

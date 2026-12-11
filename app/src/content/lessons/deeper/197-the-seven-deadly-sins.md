@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "七罪宗这份清单是怎样来的？", en: "Where does the list of seven deadly sins come from?" }
     options:
-      - { zh: "耶稣在登山宝训中亲自列出的", en: "Listed by Jesus himself in the Sermon on the Mount" }
+      - { zh: "耶稣在登山宝训中亲自一条一条列出的", en: "Listed one by one by Jesus himself in the Sermon on the Mount" }
       - { zh: "从圣经教导中整理出来，不是圣经原有的清单", en: "Compiled from biblical teaching, not a list in Scripture" }
       - { zh: "箴言 6 章列出的七样神所恨恶的", en: "The seven things God hates in Proverbs 6" }
     answer: 1

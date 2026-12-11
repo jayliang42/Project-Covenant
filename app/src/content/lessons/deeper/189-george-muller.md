@@ -36,8 +36,8 @@ check:
   - q: { zh: "慕勒的孤儿院经费从哪里来？", en: "Where did the money for Müller's orphan houses come from?" }
     options:
       - { zh: "别人主动的奉献，他不向人募款", en: "Unsolicited gifts; he never asked anyone" }
-      - { zh: "英国政府的慈善拨款", en: "Government charity grants" }
-      - { zh: "他自己办的出版社收入", en: "Income from his own press" }
+      - { zh: "英国政府每年的慈善拨款", en: "Yearly charity grants from the British government" }
+      - { zh: "他自己办的出版社卖书的收入", en: "Book sales from his own publishing house" }
     answer: 0
     explain: { zh: "他不领薪水，也不向人开口要钱，经费都来自别人主动的奉献。", en: "He took no salary and made no requests for money; the funds came from unsolicited gifts." }
 sources:

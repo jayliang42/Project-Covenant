@@ -40,8 +40,8 @@ check:
     explain: { zh: "希律从主前 20 年左右开始扩建第二圣殿，主后 70 年犹太战争中被罗马将军提多的军队焚毁，应验了耶稣说的“将来在这里没有一块石头留在石头上”（太 24:2）。巴比伦拆毁的是所罗门建的第一座圣殿。", en: "Herod began expanding the second temple around 20 BC; in AD 70, during the Jewish War, Titus' army burned it, fulfilling Jesus' word that not one stone would be left on another (Matthew 24:2). Babylon destroyed Solomon's first temple." }
   - q: { zh: "1871 年找到的那块石碑上写的是什么？", en: "What did the stone tablet found in 1871 say?" }
     options:
-      - { zh: "记录希律献殿的年份", en: "Recording the year Herod dedicated the temple" }
-      - { zh: "列出祭司的二十四个班次", en: "Listing the twenty-four priestly courses" }
+      - { zh: "记录希律王献殿的年份和献祭", en: "Recording the year and sacrifices of Herod's temple dedication" }
+      - { zh: "列出祭司的二十四个班次和次序", en: "Listing the twenty-four priestly courses in order" }
       - { zh: "禁止外族人越过栏杆，违者自负死罪", en: "Forbidding foreigners past the barrier on pain of death" }
     answer: 2
     explain: { zh: "1871 年发现的希腊文石碑警告外族人不可越过圣所四围的栏杆，违者“自负死罪”。约瑟夫也记载过这样的警告。保罗在以弗所书 2:14 说基督拆毁了中间隔断的墙，很多人认为和这道栏杆有关。", en: "The Greek inscription found in 1871 warned foreigners not to pass the barrier around the sanctuary, on pain of death. Josephus mentions such warnings. Many link Paul's words in Ephesians 2:14 about Christ breaking down the dividing wall to this barrier." }

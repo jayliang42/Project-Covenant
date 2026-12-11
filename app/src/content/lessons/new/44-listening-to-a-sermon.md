@@ -29,7 +29,7 @@ check:
   - q: { zh: "庇哩亚人听了保罗传道以后做了什么？", en: "What did the Bereans do after hearing Paul preach?" }
     options:
       - { zh: "甘心领受，天天考查圣经，看是不是这样", en: "Received it eagerly and checked the Scriptures daily" }
-      - { zh: "什么也不查，全部照单接受", en: "Accepted everything without checking" }
+      - { zh: "什么也不查，听到的全部照单接受", en: "Accepted everything they heard without checking anything" }
       - { zh: "把保罗赶出会堂，拒绝再听", en: "Drove Paul out of the synagogue and refused to listen any more" }
     answer: 0
     explain: { zh: "见使徒行传 17:11。他们既乐意领受，又认真查考。", en: "See Acts 17:11. They were both eager to receive and careful to check." }

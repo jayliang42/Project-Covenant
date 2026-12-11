@@ -35,9 +35,9 @@ check:
     explain: { zh: "约翰在约翰二书 12 节说，他还有许多事要写给他们，却不愿意用纸墨写出来，但盼望到他们那里，当面谈论，使他们的喜乐满足。书信有用，见面更好。", en: "In 2 John 12, John says he has much to write but would rather not use paper and ink; he hopes to come and speak face to face so their joy may be full. Letters help; meeting is better." }
   - q: { zh: "保罗不在歌罗西人那里的时候，他说自己怎样？", en: "When Paul was away from the Colossians, what did he say?" }
     options:
-      - { zh: "不再为他们祷告了", en: "He stopped praying for them" }
+      - { zh: "已经不再为他们祷告了", en: "He had stopped praying for them" }
       - { zh: "身子虽离开，心却与他们同在", en: "Absent in body, present in spirit" }
-      - { zh: "已经渐渐把他们忘了", en: "He was forgetting them" }
+      - { zh: "离开久了，渐渐把他们忘了", en: "Gone so long, he was forgetting them" }
     answer: 1
     explain: { zh: "保罗对歌罗西人说，他身子虽与他们相离，心却与他们同在，见他们循规蹈矩，信基督的心也坚固，就欢喜了（西 2:5）。不在身边时，仍可以用关心和祷告同在。", en: "Paul told the Colossians that though absent in body he was with them in spirit, rejoicing at their order and firm faith (Colossians 2:5). When apart, we can still be present through care and prayer." }
 ---

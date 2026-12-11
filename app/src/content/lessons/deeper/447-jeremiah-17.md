@@ -42,8 +42,8 @@ check:
   - q: { zh: "犹大的罪刻在哪里（1 节）？", en: "Where is Judah's sin engraved (verse 1)?" }
     options:
       - { zh: "他们的心版上和坛角上", en: "On the tablet of their heart and the horns of their altars" }
-      - { zh: "耶路撒冷的城门上", en: "On the gates of Jerusalem" }
-      - { zh: "河边的树身上", en: "On the trunks of trees by the river" }
+      - { zh: "耶路撒冷各城门的门框上", en: "On the doorposts of the gates of Jerusalem" }
+      - { zh: "栽在河边的那些树身上", en: "On the trunks of the trees planted by the river" }
     answer: 0
     explain: { zh: "犹大的罪是用铁笔、用金钢钻记录的，铭刻在他们的心版上和坛角上。", en: "The sin of Judah is written with a pen of iron, and with the point of a diamond. It is engraved on the tablet of their heart, and on the horns of your altars." }
   - q: { zh: "把两种人和比方配起来（5–8 节）。", en: "Match the two kinds of people with their pictures (verses 5–8)." }

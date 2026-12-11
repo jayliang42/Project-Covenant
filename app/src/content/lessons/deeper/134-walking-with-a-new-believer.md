@@ -29,8 +29,8 @@ check:
   - q: { zh: "保罗嘱咐提摩太把所听见的交托给什么样的人？", en: "To what kind of people did Paul tell Timothy to entrust what he had heard?" }
     options:
       - { zh: "忠心能教导别人的人", en: "Faithful people who will be able to teach others" }
-      - { zh: "只有教会领袖", en: "Only church leaders" }
-      - { zh: "任何有钱的人", en: "Anyone wealthy" }
+      - { zh: "只交托给教会的领袖", en: "Only to the leaders of the church" }
+      - { zh: "任何愿意出钱的人", en: "Anyone willing to pay" }
     answer: 0
     explain: { zh: "见提摩太后书 2:2。这里有好几代人：保罗、提摩太、忠心的人、别人。", en: "See 2 Timothy 2:2. Several generations appear here: Paul, Timothy, faithful people, and others." }
   - q: { zh: "下面哪一项是陪伴初信者时应当避免的？", en: "Which of the following should be avoided when walking with a new believer?" }

@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "以西结在哪里看见神的异象？", en: "Where did Ezekiel see visions of God?" }
     options:
-      - { zh: "约旦河旁的旷野", en: "In the wilderness by the Jordan" }
+      - { zh: "约旦河东边的摩押旷野", en: "In the wilderness of Moab east of the Jordan" }
       - { zh: "迦勒底人之地的迦巴鲁河边", en: "By the river Chebar in the land of the Chaldeans" }
       - { zh: "耶路撒冷圣殿的内院", en: "In the inner court of the Jerusalem temple" }
     answer: 1

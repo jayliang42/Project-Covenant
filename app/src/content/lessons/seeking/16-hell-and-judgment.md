@@ -40,9 +40,9 @@ check:
     explain: { zh: "福音书里关于地狱的话大部分出自耶稣之口。他也是那位为罪人舍命的人。", en: "Most of what the Gospels say about hell comes from the mouth of Jesus. He is also the one who gave his life for sinners." }
   - q: { zh: "关于地狱的性质，下面哪一项准确描述了教会里的情况？", en: "Which statement accurately describes the church's teaching on the nature of hell?" }
     options:
-      - { zh: "现在的教会都已经不再讲审判", en: "Churches no longer speak of judgment" }
+      - { zh: "现在的教会都已经不再讲审判和地狱", en: "Churches today no longer speak of judgment or hell" }
       - { zh: "多数教导永远刑罚，也有消灭论和普救的盼望", en: "Most teach eternal punishment; some hold annihilation or hope for universal salvation" }
-      - { zh: "各传统对此只有一种一致的看法", en: "All traditions hold one view" }
+      - { zh: "各传统对此只有一种完全一致的看法", en: "All traditions hold one and the same view" }
     answer: 1
     explain: { zh: "三种看法都承认有最后的审判。它们的不同在于审判的结果是什么样子、持续多久。", en: "All three views affirm a final judgment. They differ on what its outcome is like and how long it lasts." }
 further:

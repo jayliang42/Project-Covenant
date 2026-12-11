@@ -40,9 +40,9 @@ check:
     explain: { zh: "这次会议是为了结束 726 年开始的“圣像破坏之争”。东正教和天主教都接受它的结论。", en: "The council sought to end the Iconoclastic Controversy that began in 726. Orthodox and Catholics both accept its conclusion." }
   - q: { zh: "《奥格斯堡信条》第 21 条怎样看圣徒？", en: "How does Article 21 of the Augsburg Confession view the saints?" }
     options:
-      - { zh: "应当完全不提圣徒的名字", en: "Saints' names should not be mentioned" }
+      - { zh: "应当完全不提圣徒的名字和事迹", en: "Saints' names and stories should never be mentioned" }
       - { zh: "可以纪念和效法圣徒，但不向他们祈求", en: "Saints may be remembered and imitated, not invoked" }
-      - { zh: "应当每天向圣徒祈求代祷", en: "Saints should be invoked daily" }
+      - { zh: "应当每天固定向圣徒祈求代祷", en: "Saints should be asked to intercede at set times every day" }
     answer: 1
     explain: { zh: "这是信义宗的立场，大多数新教教会也持类似的看法。", en: "This is the Lutheran position, and most Protestant churches hold a similar view." }
 sources:

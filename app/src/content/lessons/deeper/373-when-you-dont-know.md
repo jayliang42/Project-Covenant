@@ -30,14 +30,14 @@ check:
     options:
       - { zh: "请耶路撒冷的使徒来裁决", en: "Asked the Jerusalem apostles to decide" }
       - { zh: "天天考查圣经，要晓得这道是与不是", en: "Searched the Scriptures daily to check it" }
-      - { zh: "立刻把保罗赶出城去", en: "Drove Paul out of town at once" }
+      - { zh: "立刻聚集起来把保罗赶出城去", en: "Gathered at once and drove Paul out of town" }
     answer: 1
     explain: { zh: "使徒行传 17:11 说，庇哩亚人甘心领受这道，“天天考查圣经，要晓得这道是与不是”。路加称赞他们比帖撒罗尼迦的人更开明。有疑问的时候，可以带着问题去查考圣经。", en: "Acts 17:11: the Bereans received the word readily, examining the Scriptures daily to see whether these things were so, and Luke commends them. When unsure, we can take our questions to Scripture." }
   - q: { zh: "百基拉和亚居拉听见亚波罗讲道以后怎样做？", en: "What did Priscilla and Aquila do after hearing Apollos preach?" }
     options:
-      - { zh: "写信叫各教会不要接待他", en: "Wrote to churches not to receive him" }
+      - { zh: "写信给各地教会，叫他们不要接待他", en: "Wrote to the churches telling them not to receive him" }
       - { zh: "接他来，将神的道给他讲解更加详细", en: "Took him aside and explained the way more accurately" }
-      - { zh: "在会堂里当众纠正他", en: "Corrected him publicly in the synagogue" }
+      - { zh: "在会堂里当着众人的面纠正他", en: "Corrected him in front of everyone in the synagogue" }
     answer: 1
     explain: { zh: "亚波罗只晓得约翰的洗礼。百基拉、亚居拉听见他讲道，“就接他来，将神的道给他讲解更加详细”（徒 18:26）。后来亚波罗去亚该亚，大大帮助了信徒（18:27-28）。", en: "Apollos knew only John's baptism. Priscilla and Aquila heard him, took him aside and explained the way of God more accurately (Acts 18:26). He then went to Achaia and was a great help to the believers (18:27-28)." }
 ---

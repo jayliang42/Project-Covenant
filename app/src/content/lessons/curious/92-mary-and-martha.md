@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "耶稣对马大说，什么是不可少的？", en: "What did Jesus tell Martha was needed?" }
     options:
-      - { zh: "要姊妹同心一起服事", en: "For sisters to serve together" }
+      - { zh: "要姊妹两个同心一起服事", en: "For the two sisters to serve together" }
       - { zh: "只有一件，马利亚已经选择了", en: "Only one thing, which Mary has chosen" }
-      - { zh: "先把客人招待周全", en: "First to serve the guests well" }
+      - { zh: "先把家里的客人招待周全", en: "First to see to every guest in the house" }
     answer: 1
     explain: { zh: "马大为许多事思虑烦扰，要耶稣叫马利亚来帮忙。耶稣说：“不可少的只有一件；马利亚已经选择那上好的福分”（路 10:41-42），就是坐在他脚前听道。", en: "Martha, anxious about many things, asked Jesus to send Mary to help. Jesus said, “one thing is needed. Mary has chosen the good part” (Luke 10:41-42): sitting at his feet to hear him." }
   - q: { zh: "拉撒路死后，马大对耶稣说了什么？", en: "After Lazarus died, what did Martha say to Jesus?" }

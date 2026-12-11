@@ -29,8 +29,8 @@ check:
   - q: { zh: "1961 年在该撒利亚发现的石碑上写着什么？", en: "What does the stone found at Caesarea in 1961 record?" }
     options:
       - { zh: "彼拉多的名字和犹太巡抚的身份", en: "Pilate's name and title as prefect of Judea" }
-      - { zh: "耶稣受审的判决书", en: "The verdict of Jesus' trial" }
-      - { zh: "十字架上写着罪状的牌子", en: "The placard from the cross" }
+      - { zh: "罗马官方写给耶稣受审的判决书", en: "The official Roman verdict of Jesus' trial" }
+      - { zh: "十字架上用三种文字写着罪状的牌子", en: "The placard from the cross in three languages" }
     answer: 0
     explain: { zh: "1961 年在该撒利亚的古剧场发现一块石碑，拉丁文铭文提到“本丢·彼拉多”和他作“犹太巡抚”的职位。这是新约以外第一件提到彼拉多名字的考古文物。", en: "In 1961 a stone found at the theater in Caesarea bore a Latin inscription naming Pontius Pilate as prefect of Judea. It was the first archaeological object outside the New Testament to name him." }
   - q: { zh: "耶稣对彼拉多说，他的权柄是从哪里来的？", en: "According to Jesus, where did Pilate's power come from?" }

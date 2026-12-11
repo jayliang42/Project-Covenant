@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "门徒问这人生来瞎眼是谁犯了罪，耶稣怎样回答？", en: "When the disciples asked who sinned, how did Jesus answer?" }
     options:
-      - { zh: "是他自己在出生前犯了罪", en: "He himself sinned before birth" }
+      - { zh: "是他自己在出生以前就犯了罪", en: "He himself sinned before he was born" }
       - { zh: "是要在他身上显出神的作为来", en: "So that God's works might be revealed in him" }
-      - { zh: "是他父母犯了罪", en: "His parents sinned" }
+      - { zh: "是他父母犯了罪，报应在他身上", en: "His parents sinned and he bore the penalty" }
     answer: 1
     explain: { zh: "耶稣回答：“也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来”（约 9:3）。当时很多人认为病痛一定是某个罪的直接惩罚，耶稣拒绝了这种推论。", en: "Jesus answered, “This man didn’t sin, nor did his parents; but, that the works of God might be revealed in him” (John 9:3). Many then assumed illness was a direct punishment for some sin; Jesus rejected that inference." }
   - q: { zh: "这个人对耶稣的认识最后到了哪一步？", en: "Where did the man's understanding of Jesus finally arrive?" }

@@ -41,8 +41,8 @@ check:
   - q: { zh: "为什么有的教会给婴孩施洗，有的只给信的人施洗？", en: "Why do some churches baptize infants and others baptize only believers?" }
     options:
       - { zh: "因为它们对洗礼和信心、和神的约的关系理解不同", en: "Because they understand differently how baptism relates to faith and to God's covenant" }
-      - { zh: "因为它们所用的圣经译本各不相同", en: "Because they use different Bible translations" }
-      - { zh: "因为婴孩洗礼是到了 20 世纪才出现的", en: "Because infant baptism appeared only in the 20th century" }
+      - { zh: "因为它们在崇拜中所用的圣经译本各不相同", en: "Because they use different Bible translations in worship" }
+      - { zh: "因为婴孩洗礼是到了 20 世纪才在教会里出现的", en: "Because infant baptism appeared in the church only in the 20th century" }
     answer: 0
     explain: { zh: "施行婴孩洗礼的教会引用“这应许是给你们和你们的儿女”（徒 2:39）和全家受洗的记载；只给信徒施洗的教会指出，新约里的洗礼都是在人悔改相信以后。", en: "Churches that baptize infants cite “the promise is to you, and to your children” (Acts 2:39) and the accounts of whole households being baptized. Churches that baptize only believers point out that in the New Testament baptism always follows repentance and faith." }
 further:

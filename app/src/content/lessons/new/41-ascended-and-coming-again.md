@@ -35,8 +35,8 @@ check:
     explain: { zh: "希伯来书 7:25 说，凡靠着他进到神面前的人，他都能拯救到底，“因为他是长远活着，替他们祈求”。罗马书 8:34 也说基督现今在神的右边，替我们祈求。", en: "Hebrews 7:25: he can save completely those who come to God through him, “seeing that he lives forever to make intercession for them.” Romans 8:34 also says Christ is at God's right hand interceding for us." }
   - q: { zh: "关于信经里“降在阴间”这一句，下面哪一种说法比较准确？", en: "Which statement about the Creed's line “he descended into hell” is most accurate?" }
     options:
-      - { zh: "所有教会的理解完全一样", en: "Every church understands it the same way" }
-      - { zh: "它是说耶稣在地狱里受刑罚", en: "It means Jesus was punished in hell" }
+      - { zh: "所有教会对这句的理解完全一样", en: "Every church understands this line the same way" }
+      - { zh: "它是说耶稣在地狱里受永远的刑罚", en: "It means Jesus suffered eternal punishment in hell" }
       - { zh: "各传统理解不同，有的版本改写或略去", en: "Traditions differ; some versions reword or omit it" }
     answer: 2
     explain: { zh: "天主教和东正教认为基督释放了在他以前的义人；加尔文把它理解为基督在十字架上所受的痛苦；美国圣公会 1979 年的公祷书改作“降到死人那里”。", en: "Catholics and Orthodox hold that Christ freed the righteous who had died before him; Calvin understood it as Christ's suffering on the cross; the Episcopal Church's 1979 Book of Common Prayer says “descended to the dead.”" }

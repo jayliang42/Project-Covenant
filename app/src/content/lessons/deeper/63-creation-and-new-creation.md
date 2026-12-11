@@ -34,8 +34,8 @@ check:
   - q: { zh: "罗马书 8 章说受造之物在盼望什么？", en: "According to Romans 8, what does creation hope for?" }
     options:
       - { zh: "脱离败坏，得享神儿女自由的荣耀", en: "Freedom from decay into the glory of God's children" }
-      - { zh: "被毁灭，好让新世界取代", en: "Destruction to make way for a new world" }
-      - { zh: "回到伊甸园原来的样子", en: "A return to Eden as it was" }
+      - { zh: "被完全毁灭，好让新的世界取代", en: "Complete destruction to make way for a new world" }
+      - { zh: "回到伊甸园起初原来的样子", en: "A return to Eden exactly as it first was" }
     answer: 0
     explain: { zh: "保罗说一切受造之物“一同叹息，劳苦”，等候得赎。这说明神的救赎也关乎整个受造界。", en: "Paul says the whole creation “groans and travails” as it waits for redemption. God's redemption concerns the whole creation as well." }
   - q: { zh: "彼得后书 3:10 有一处抄本差异，涉及什么？", en: "What does the textual variant in 2 Peter 3:10 concern?" }

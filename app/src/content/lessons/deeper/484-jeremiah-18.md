@@ -49,8 +49,8 @@ check:
   - q: { zh: "神论到一国说要拆毁，那国若转意离开恶，神就怎样（8 节）？", en: "If a nation God has spoken against turns from its evil, what does God do (verse 8)?" }
     options:
       - { zh: "不将想要施行的灾祸降与他们", en: "He does not bring the disaster he intended" }
-      - { zh: "仍旧照所说的拆毁他们", en: "He tears them down as he said anyway" }
-      - { zh: "把灾祸加倍降与他们", en: "He brings double disaster on them" }
+      - { zh: "仍旧照先前所说的拆毁他们", en: "He tears them down anyway, as he said before" }
+      - { zh: "把灾祸加倍地降与他们，不留余地", en: "He brings double disaster on them, sparing nothing" }
     answer: 0
     explain: { zh: "我所说的那一邦，若是转意离开他们的恶，我就必后悔，不将我想要施行的灾祸降与他们。", en: "If that nation, concerning which I have spoken, turns from their evil, I will repent of the evil that I thought to do to them." }
   - q: { zh: "百姓听了回头的呼吁，怎样回答（12 节）？", en: "How did the people answer the call to return (verse 12)?" }

@@ -40,8 +40,8 @@ check:
     explain: { zh: "士师记 2:18-19 概括了这个循环。书的最后几章越来越黑暗，反复说“那时，以色列中没有王”。", en: "Judges 2:18-19 summarizes the cycle. The book's last chapters grow darker and darker, repeating, “In those days there was no king in Israel.”" }
   - q: { zh: "约书亚记本身怎样描写占领迦南的程度？", en: "How does Joshua itself describe the extent of the conquest?" }
     options:
-      - { zh: "说迦南人已经全部被赶出去了", en: "That all the Canaanites had been driven out" }
-      - { zh: "说以色列人一块地也没有得到", en: "That Israel gained no land at all" }
+      - { zh: "说迦南人已经全部被赶出去，一个不剩", en: "That every last Canaanite had been driven out" }
+      - { zh: "说以色列人到最后一块地也没有得到", en: "That in the end Israel gained no land at all" }
       - { zh: "既说应许都应验了，也说还有许多未得之地", en: "Both that the promises were fulfilled and that much land remained" }
     answer: 2
     explain: { zh: "见约书亚记 13:1 和 21:45。士师记 1 章也列出许多没有被赶出的迦南城邑。", en: "See Joshua 13:1 and 21:45. Judges 1 also lists many Canaanite towns that were not driven out." }

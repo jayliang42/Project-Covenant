@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "耶稣被差役打的时候说了什么？", en: "What did Jesus say when an officer struck him?" }
     options:
-      - { zh: "他一句话也没有说", en: "He said nothing" }
-      - { zh: "他叫天使来惩罚那人", en: "He called angels to punish him" }
+      - { zh: "他默默忍受，一句话也没有说", en: "He bore it silently and said nothing" }
+      - { zh: "他叫天上的天使来惩罚那人", en: "He called angels from heaven to punish the man" }
       - { zh: "我若说的是，你为什么打我呢？", en: "If I spoke well, why do you strike me?" }
     answer: 2
     explain: { zh: "大祭司的一个差役用手掌打耶稣。耶稣说：我若说的不是，你可以指证那不是；我若说的是，你为什么打我呢？（约 18:22-23）。他没有报复，也没有假装这是对的。", en: "An officer struck Jesus. Jesus said that if he had spoken wrongly, testify to the wrong; but if rightly, why strike him? (John 18:22-23). He did not retaliate, nor did he pretend it was right." }

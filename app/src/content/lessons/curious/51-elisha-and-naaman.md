@@ -29,7 +29,7 @@ check:
   - q: { zh: "是谁告诉乃缦可以去找以色列的先知？", en: "Who told Naaman he could go to the prophet in Israel?" }
     options:
       - { zh: "亚兰王身边的一位谋士", en: "An adviser at the side of the king of Aram" }
-      - { zh: "以色列王派来的使者", en: "A messenger from the king of Israel" }
+      - { zh: "以色列王派到亚兰来的使者", en: "A messenger the king of Israel sent to Aram" }
       - { zh: "被掳来服事乃缦妻子的小女孩", en: "A captive girl serving Naaman's wife" }
     answer: 2
     explain: { zh: "一个从以色列被掳去的小女孩对主母说，乃缦若去见撒玛利亚的先知，必能治好他的大麻风（王下 5:2-3）。以色列王收到信反而撕裂衣服，以为亚兰王找借口挑衅（王下 5:7）。", en: "A little girl taken captive from Israel told her mistress that if Naaman saw the prophet in Samaria, he would be healed of leprosy (2 Kings 5:2-3). The king of Israel, on receiving the letter, tore his clothes, thinking Aram was seeking a quarrel (2 Kings 5:7)." }

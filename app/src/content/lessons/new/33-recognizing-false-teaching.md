@@ -33,8 +33,8 @@ reflect:
 check:
   - q: { zh: "约翰一书 4 章给的一个分辨标准是什么？", en: "What is one test given in 1 John 4?" }
     options:
-      - { zh: "参加的人数是不是很多", en: "Whether many people attend" }
-      - { zh: "有没有行出许多神迹奇事", en: "Whether many signs and wonders happen" }
+      - { zh: "参加聚会的人数是不是很多", en: "Whether many people attend its meetings" }
+      - { zh: "有没有在众人面前行出许多神迹奇事", en: "Whether many signs and wonders happen in public" }
       - { zh: "是否承认耶稣基督是成了肉身来的", en: "Whether it confesses Jesus Christ came in the flesh" }
     answer: 2
     explain: { zh: "关于耶稣是谁的教导，是分辨的基本标准。耶稣也说要“凭着他们的果子”认出假先知（太 7:16）。", en: "Teaching about who Jesus is provides the basic test. Jesus also said false prophets are known “by their fruits” (Matthew 7:16)." }

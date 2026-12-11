@@ -34,15 +34,15 @@ check:
   - q: { zh: "2006 年发表的 STEP 研究发现了什么？", en: "What did the STEP study published in 2006 find?" }
     options:
       - { zh: "陌生人按固定祷文代祷，并发症没有减少", en: "Prayer by strangers with set words did not reduce complications" }
-      - { zh: "代祷使病人的并发症减少了一半", en: "Prayer halved complications" }
-      - { zh: "被代祷的病人都活得更久", en: "Prayed-for patients lived longer" }
+      - { zh: "代祷使接受手术的病人并发症减少了一半", en: "Prayer halved complications among surgery patients" }
+      - { zh: "被代祷的病人都比别人活得更久", en: "Prayed-for patients all lived longer than the others" }
     answer: 0
     explain: { zh: "研究者自己说明，这项研究只测试了一种标准化的代祷，没有回答神是否垂听祷告的问题。", en: "The researchers themselves stated that the study tested one standardised kind of intercession and did not address whether God answers prayer." }
   - q: { zh: "耶稣在马太福音 6:7-8 怎样讲祷告？", en: "What does Jesus say about prayer in Matthew 6:7-8?" }
     options:
       - { zh: "不可用许多重复话，父早已知道你们所需", en: "Do not babble; the Father knows your needs" }
       - { zh: "话说得越多越长，越容易蒙垂听", en: "The more and longer the words, the better they are heard" }
-      - { zh: "只有祭司才可以替人祷告", en: "Only priests may pray for others" }
+      - { zh: "只有祭司才可以在圣殿里替人祷告", en: "Only priests may pray for others, in the temple" }
     answer: 0
     explain: { zh: "耶稣把祷告讲成孩子对父亲说话，不是念咒语，也不是靠次数打动神。", en: "Jesus describes prayer as a child speaking to a father. It is no spell, and God is not moved by the number of repetitions." }
 further:

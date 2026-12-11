@@ -40,7 +40,7 @@ check:
     explain: { zh: "也就是在日常生活的各种时候。信仰的传承主要发生在家里，在平常的日子里。", en: "That is, in all the ordinary moments of life. Faith is passed on mainly at home, on ordinary days." }
   - q: { zh: "提摩太的信心最早是从谁那里来的？", en: "From whom did Timothy's faith first come?" }
     options:
-      - { zh: "他的父亲和祖父", en: "His father and grandfather" }
+      - { zh: "他的希腊人父亲和祖父", en: "His Greek father and his grandfather" }
       - { zh: "耶路撒冷圣殿的祭司", en: "A priest of the temple in Jerusalem" }
       - { zh: "外祖母罗以和母亲友妮基", en: "His grandmother Lois and mother Eunice" }
     answer: 2

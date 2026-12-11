@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "百夫长为什么请耶稣不必到他家里去？", en: "Why did the centurion tell Jesus he need not come to his house?" }
     options:
-      - { zh: "他想先请长老们来求情", en: "He wanted the elders to plead for him first" }
+      - { zh: "他想先请犹太人的长老们来替他求情", en: "He wanted the Jewish elders to plead for him first" }
       - { zh: "他觉得不配，相信耶稣说一句话就够了", en: "He felt unworthy and trusted Jesus' word alone" }
       - { zh: "他怕犹太人进外邦人家会不洁", en: "He feared Jesus would be defiled entering a Gentile home" }
     answer: 1
@@ -36,8 +36,8 @@ check:
   - q: { zh: "迦南妇人怎样回答耶稣关于“儿女的饼”的话？", en: "How did the Canaanite woman answer Jesus' words about “the children's bread”?" }
     options:
       - { zh: "狗也吃主人桌上掉下的碎渣儿", en: "Even dogs eat the crumbs from their masters' table" }
-      - { zh: "我也是亚伯拉罕的后裔", en: "I too am a child of Abraham" }
-      - { zh: "我愿意先作门徒再求", en: "I will become a disciple first, then ask" }
+      - { zh: "我虽是外邦人，也是亚伯拉罕的后裔", en: "Though a Gentile, I too am a child of Abraham" }
+      - { zh: "我愿意先作你的门徒，然后再求", en: "I will become your disciple first, then ask" }
     answer: 0
     explain: { zh: "耶稣说不好拿儿女的饼丢给狗吃，妇人说：“主啊，不错；但是狗也吃牠主人桌子上掉下来的碎渣儿。”（太 15:27）。耶稣称赞她的信心大，她的女儿就好了（15:28）。", en: "Jesus said it was not right to throw the children's bread to the dogs; she replied, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table” (Matthew 15:27). Jesus praised her great faith and her daughter was healed (15:28)." }
 ---

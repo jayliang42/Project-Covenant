@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "保罗在雅典说神“不用人手服事”的原因是什么？", en: "Why did Paul say in Athens that God is not “served by men's hands”?" }
     options:
-      - { zh: "神只要人献祭，别的都不要", en: "God wants sacrifices and nothing else" }
+      - { zh: "神只要人献上祭物，别的什么都不要", en: "God wants offerings from people and nothing else at all" }
       - { zh: "神不缺什么，他将生命气息万物赐给人", en: "God lacks nothing; he gives life and breath to all" }
-      - { zh: "神不在乎人，也不关心人间", en: "God does not care about people" }
+      - { zh: "神不在乎人，也不关心人间发生的事", en: "God does not care about people or what happens on earth" }
     answer: 1
     explain: { zh: "保罗在雅典说，创造宇宙的神不住人手所造的殿，也不用人手服事，好像缺少什么，自己倒将生命、气息、万物赐给万人（徒 17:24-25）。敬拜是人对神恩典的回应。", en: "In Athens Paul said the God who made the world does not live in temples made by hands, nor is he served by human hands as though he needed anything, since he gives everyone life, breath and all things (Acts 17:24-25). Worship meets no need in God; it is our response to his grace." }
   - q: { zh: "以赛亚书第 1 章里，神为什么不喜悦以色列人的聚会和献祭？", en: "In Isaiah 1, why was God displeased with Israel's assemblies and offerings?" }

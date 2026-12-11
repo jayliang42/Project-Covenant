@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "撒母耳听见神呼唤时，以利教他怎样回答？", en: "When Samuel heard God calling, how did Eli teach him to answer?" }
     options:
-      - { zh: "耶和华啊，请说，仆人敬听", en: "Speak, Yahweh; for your servant hears" }
+      - { zh: "请说，仆人敬听", en: "Speak; for your servant hears" }
       - { zh: "我在这里，请差遣我", en: "Here I am. Send me" }
       - { zh: "主啊，你是谁？", en: "Who are you, Lord?" }
     answer: 0

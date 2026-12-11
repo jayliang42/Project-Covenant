@@ -36,8 +36,8 @@ check:
   - q: { zh: "尼希米记说，什么是百姓的力量？", en: "According to Nehemiah, what is the people's strength?" }
     options:
       - { zh: "靠耶和华而得的喜乐", en: "The joy of Yahweh" }
-      - { zh: "新修好的城墙", en: "The rebuilt walls" }
-      - { zh: "强大的军队", en: "A strong army" }
+      - { zh: "新修好的耶路撒冷城墙", en: "The newly rebuilt walls of Jerusalem" }
+      - { zh: "强大的军队和兵器", en: "A strong army and its weapons" }
     answer: 0
     explain: { zh: "百姓听了律法的话都哭了。尼希米说，今日是耶和华的圣日，不要忧愁，因靠耶和华而得的喜乐是你们的力量（尼 8:9-10）。", en: "When the people wept at hearing the law, Nehemiah said this day was holy to Yahweh: do not grieve, for the joy of Yahweh is your strength (Nehemiah 8:9-10)." }
 ---

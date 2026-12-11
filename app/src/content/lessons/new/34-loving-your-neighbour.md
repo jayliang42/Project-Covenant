@@ -34,8 +34,8 @@ check:
   - q: { zh: "在好撒玛利亚人的故事里，耶稣最后问的是什么？", en: "In the story of the good Samaritan, what question does Jesus finally ask?" }
     options:
       - { zh: "这三个人哪一个是落在强盗手中的邻舍", en: "Which of the three was a neighbor to the victim" }
-      - { zh: "按律法，哪些人才算是邻舍", en: "Who counts as a neighbor under the law" }
-      - { zh: "那几个强盗应当受什么惩罚", en: "How the robbers should be punished" }
+      - { zh: "按着摩西的律法，哪些人才算是邻舍", en: "Who counts as a neighbor under Moses' law" }
+      - { zh: "那几个强盗被抓到以后应当受什么惩罚", en: "How the robbers should be punished once caught" }
     answer: 0
     explain: { zh: "律法师问“谁是我的邻舍”，想划一条界线。耶稣讲完故事，反过来问谁作了邻舍，然后说：“你去照样行吧”（路 10:37）。", en: "The lawyer asked “Who is my neighbor?” hoping to draw a line. After the story Jesus turned it around, asking who acted as a neighbor, and said, “Go and do likewise” (Luke 10:37)." }
   - q: { zh: "雅各书 2:15-16 用什么例子说明空口的爱没有用？", en: "What example does James 2:15-16 use to show that love in words alone is useless?" }

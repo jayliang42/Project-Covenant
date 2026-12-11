@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "神说他怎样把以色列人从埃及带出来？", en: "How did God say he brought Israel out of Egypt?" }
     options:
-      - { zh: "如父亲抱着孩子", en: "As a father carries a child" }
+      - { zh: "如父亲把孩子抱在怀里", en: "As a father holds a child in his arms" }
       - { zh: "如鹰将他们背在翅膀上", en: "As on eagles' wings" }
-      - { zh: "如牧人背着小羊", en: "As a shepherd carries a lamb" }
+      - { zh: "如牧人把小羊背在肩上", en: "As a shepherd carries a lamb on his shoulders" }
     answer: 1
     explain: { zh: "神在西奈山对以色列说：“我向埃及人所行的事，你们都看见了，且看见我如鹰将你们背在翅膀上，带来归我”（出 19:4）。申命记 32:11 也用鹰搅动巢窝、展开翅膀接取雏鹰来比喻神的看顾。", en: "At Sinai God said, “You have seen what I did to the Egyptians, and how I bore you on eagles’ wings, and brought you to myself” (Exodus 19:4). Deuteronomy 32:11 also pictures God like an eagle spreading its wings to catch its young." }
   - q: { zh: "波阿斯说路得来投靠在谁的翅膀下？", en: "Under whose wings did Boaz say Ruth had come to take refuge?" }

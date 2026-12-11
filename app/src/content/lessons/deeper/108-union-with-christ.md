@@ -28,15 +28,15 @@ reflect:
 check:
   - q: { zh: "罗马书 6 章怎样把洗礼和与基督联合连在一起？", en: "How does Romans 6 connect baptism with union with Christ?" }
     options:
-      - { zh: "洗礼使人从此不再犯罪", en: "Baptism makes one sinless from then on" }
+      - { zh: "洗礼使人从此一生不再犯罪", en: "Baptism makes one sinless for the rest of life" }
       - { zh: "和基督一同埋葬，也要过新生的样式", en: "Buried with Christ to walk in newness of life" }
-      - { zh: "洗礼是外在仪式，和得救无关", en: "Baptism is an outward rite unrelated to salvation" }
+      - { zh: "洗礼只是外在的仪式，和得救完全无关", en: "Baptism is only an outward rite with nothing to do with salvation" }
     answer: 1
     explain: { zh: "见罗马书 6:4-5：“我们若在他死的形状上与他联合，也要在他复活的形状上与他联合。”", en: "See Romans 6:4-5: “If we have become united with him in the likeness of his death, we will also be part of his resurrection.”" }
   - q: { zh: "东正教讲的“成神”（theosis）是什么意思？", en: "What does the Orthodox teaching on theosis mean?" }
     options:
-      - { zh: "人最终会变成神的本质", en: "Becoming divine in essence" }
-      - { zh: "人靠自己的修行成神", en: "Becoming divine by one's own effort" }
+      - { zh: "人最终会变成和神一样的本质", en: "Becoming the same in essence as God" }
+      - { zh: "人靠自己多年的修行成神", en: "Becoming divine by years of one's own discipline" }
       - { zh: "借着恩典与神联合，越来越像神", en: "Union with God by grace, becoming more like him" }
     answer: 2
     explain: { zh: "东正教神学区分神的本质和神的作为（能量）；人分享神的生命，却不会变成神的本质。", en: "Orthodox theology distinguishes God's essence from his energies; people share in God's life without becoming God in essence." }

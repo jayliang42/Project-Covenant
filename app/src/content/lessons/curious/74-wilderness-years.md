@@ -36,8 +36,8 @@ check:
   - q: { zh: "耶稣用铜蛇的故事说明什么？", en: "What did Jesus use the bronze serpent story to explain?" }
     options:
       - { zh: "人子也要被举起来，叫信他的得永生", en: "The Son of Man must be lifted up, that believers may have eternal life" }
-      - { zh: "人在旷野要靠神的供应", en: "People in the wilderness must rely on God" }
-      - { zh: "拜偶像会招来毒蛇的刑罚", en: "Idolatry brings the punishment of serpents" }
+      - { zh: "人在旷野要天天靠神的供应过活", en: "People in the wilderness must live on what God provides each day" }
+      - { zh: "拜偶像的人会招来火蛇咬人的刑罚", en: "Idolaters bring on the punishment of biting serpents" }
     answer: 0
     explain: { zh: "耶稣对尼哥底母说：“摩西在旷野怎样举蛇，人子也必照样被举起来，叫一切信他的都得永生”（约 3:14-15）。被蛇咬的以色列人仰望铜蛇就活了（民 21:8-9），人仰望被举在十字架上的耶稣，也得生命。", en: "Jesus told Nicodemus that as Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may have eternal life (John 3:14-15). Bitten Israelites who looked at the bronze serpent lived (Numbers 21:8-9); those who look to Jesus lifted on the cross receive life." }
 ---

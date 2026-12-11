@@ -29,8 +29,8 @@ check:
   - q: { zh: "班扬为什么在贝德福德的监狱里关了十二年？", en: "Why did Bunyan spend twelve years in prison in Bedford?" }
     options:
       - { zh: "他不肯答应停止讲道", en: "He refused to agree to stop preaching" }
-      - { zh: "他欠了债", en: "He was in debt" }
-      - { zh: "他在军队里逃跑", en: "He deserted from the army" }
+      - { zh: "他欠了债，无力偿还", en: "He was in debt and could not pay" }
+      - { zh: "他从军队里逃跑了", en: "He deserted from the army" }
     answer: 0
     explain: { zh: "班扬在 1660 年讲道时被捕，因为不肯答应停止讲道，被关到 1672 年。", en: "Bunyan was arrested while preaching in 1660 and, refusing to agree to stop preaching, was held until 1672." }
   - q: { zh: "在《天路历程》里，基督徒的重担在哪里脱落？", en: "In The Pilgrim's Progress, where does Christian's burden fall away?" }

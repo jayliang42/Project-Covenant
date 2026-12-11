@@ -36,8 +36,8 @@ check:
   - q: { zh: "关于《创世记》1 章和地球的年龄，基督徒的看法是怎样的？", en: "What do Christians think about Genesis 1 and the age of the earth?" }
     options:
       - { zh: "有几种不同的看法，但都相信神是创造主", en: "Several views, all affirming God as Creator" }
-      - { zh: "所有基督徒的看法完全一样", en: "All Christians agree" }
-      - { zh: "基督徒都认为这个问题不重要", en: "Christians think it unimportant" }
+      - { zh: "所有基督徒对这个问题的看法完全一样", en: "All Christians agree on this question" }
+      - { zh: "基督徒都认为这个问题不重要，不必讨论", en: "Christians think it unimportant and not worth discussing" }
     answer: 0
     explain: { zh: "有人认为地球很年轻，有人接受地球很古老，也有人接受进化是神创造的方式。这些看法都承认神是创造主。", en: "Some believe the earth is young, some accept that it is very old, and some accept evolution as the way God created. All of these views hold that God is the Creator." }
 further:

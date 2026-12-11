@@ -28,8 +28,8 @@ reflect:
 check:
   - q: { zh: "利未人为什么在以色列地没有产业？", en: "Why did the Levites have no inheritance in the land of Israel?" }
     options:
-      - { zh: "他们犯了罪，产业被收回", en: "Their land was taken for sin" }
-      - { zh: "他们自愿把地分给别的支派", en: "They gave their land to other tribes" }
+      - { zh: "他们犯了罪，原有的产业被收回", en: "Their land was taken back because of their sin" }
+      - { zh: "他们自愿把自己的地分给别的支派", en: "They chose to give their own land to other tribes" }
       - { zh: "耶和华是他们的分，十分之一归给他们", en: "Yahweh was their portion and the tithe was theirs" }
     answer: 2
     explain: { zh: "神对亚伦说：“你在以色列人的境内不可有产业……我就是你的分，是你的产业”（民 18:20），又把以色列中出产的十分之一赐给利未人，酬他们在会幕的劳（18:21）。他们散住在各支派的城里服事。", en: "God told Aaron, “You shall have no inheritance in their land... I am your portion and your inheritance” (Numbers 18:20), and gave the Levites Israel's tithe in return for their service at the tent (18:21). They lived in towns among the tribes." }

@@ -36,8 +36,8 @@ check:
   - q: { zh: "耶稣说他的命是怎样舍的？", en: "How did Jesus say his life would be laid down?" }
     options:
       - { zh: "没有人夺他的命，是他自己舍的", en: "No one takes it; he lays it down" }
-      - { zh: "他是被迫的，没有选择", en: "He was forced" }
-      - { zh: "他其实并没有真的死去", en: "He did not really die at all" }
+      - { zh: "他是被罗马人逼迫的，没有选择", en: "He was forced by the Romans and had no choice" }
+      - { zh: "他在十字架上其实并没有真的死去", en: "He did not really die on the cross at all" }
     answer: 0
     explain: { zh: "耶稣说：我将命舍去，好再取回来。没有人夺我的命去，是我自己舍的；我有权柄舍了，也有权柄取回来（约 10:17-18）。", en: "Jesus said he lays down his life to take it up again; no one takes it from him, he lays it down of his own accord, with authority to lay it down and take it up (John 10:17-18)." }
 ---

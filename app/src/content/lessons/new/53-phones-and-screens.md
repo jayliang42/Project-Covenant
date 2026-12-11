@@ -28,15 +28,15 @@ reflect:
 check:
   - q: { zh: "保罗说“凡事我都可行”，接着说了什么？", en: "After saying “All things are lawful for me,” what did Paul add?" }
     options:
-      - { zh: "所以做什么都没有关系", en: "So nothing really matters" }
-      - { zh: "所以要远离一切新东西", en: "So avoid anything new" }
+      - { zh: "所以信徒做什么都没有关系", en: "So nothing a believer does really matters" }
+      - { zh: "所以信徒要远离一切新的东西", en: "So believers should avoid anything new" }
       - { zh: "但不都有益处，我总不受它的辖制", en: "But not all are helpful; I will not be mastered" }
     answer: 2
     explain: { zh: "保罗引用哥林多人的口号“凡事我都可行”，接着说，但不都有益处；无论哪一件，我总不受它的辖制（林前 6:12）。手机本身不是问题，要问的是它有没有在辖制我们。", en: "Paul quotes the Corinthian slogan “All things are lawful for me” and replies that not all are helpful, and he will not be brought under the power of anything (1 Corinthians 6:12). The question is whether a phone has begun to master us." }
   - q: { zh: "以弗所书 4:29 怎样讲说话？这也适用于网上的留言吗？", en: "What does Ephesians 4:29 say about speech? Does it apply to online comments?" }
     options:
-      - { zh: "网上说的话不算数，可以随便", en: "Online words don't count" }
-      - { zh: "只要匿名，说什么都可以", en: "Anything goes if anonymous" }
+      - { zh: "网上说的话不算数，怎么说都可以随便", en: "Online words don't count, so say anything" }
+      - { zh: "只要是匿名的，说什么都可以", en: "Anything goes as long as it is anonymous" }
       - { zh: "只说造就人的好话，网上的话也一样", en: "Speak only what builds up, online too" }
     answer: 2
     explain: { zh: "见以弗所书 4:29。耶稣说：“凡人所说的闲话，当审判的日子必要句句供出来”（太 12:36）。", en: "See Ephesians 4:29. Jesus said, “every idle word that men speak, they will give account of it in the day of judgment” (Matthew 12:36)." }

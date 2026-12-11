@@ -54,8 +54,8 @@ check:
   - q: { zh: "公义的冠冕要赐给谁（8 节）？", en: "To whom will the crown of righteousness be given (verse 8)?" }
     options:
       - { zh: "保罗，和凡爱慕主显现的人", en: "Paul and all who love the Lord's appearing" }
-      - { zh: "只赐给保罗一个人", en: "Paul alone" }
-      - { zh: "只赐给作使徒的人", en: "Apostles only" }
+      - { zh: "只赐给保罗一个人，别人都没有", en: "Paul alone and no one else" }
+      - { zh: "只赐给那些作使徒的人", en: "Only those who were apostles" }
     answer: 0
     explain: { zh: "这冠冕是按着公义审判的主到那日要赐的，不但赐给保罗，也赐给凡爱慕他显现的人。", en: "The Lord, the righteous judge, will give this crown on that day, to Paul and also to all who have loved his appearing." }
   - q: { zh: "保罗初次申诉的时候，谁站在他旁边（16–17 节）？", en: "At Paul's first defense, who stood by him (verses 16–17)?" }

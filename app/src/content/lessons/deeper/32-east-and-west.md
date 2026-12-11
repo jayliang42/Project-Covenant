@@ -29,15 +29,15 @@ check:
   - q: { zh: "下面哪一项是东西教会分歧的主要问题之一？", en: "Which of these was one of the main issues dividing East and West?" }
     options:
       - { zh: "罗马主教的权柄和信经里的“和子”", en: "The bishop of Rome's authority and the filioque" }
-      - { zh: "三位一体和基督的神人二性", en: "The Trinity and Christ's two natures" }
-      - { zh: "新约正典的范围", en: "The extent of the New Testament canon" }
+      - { zh: "三位一体的教义和基督的神人二性", en: "The doctrine of the Trinity and Christ's two natures" }
+      - { zh: "新约正典应当包括哪些书卷", en: "Which books the New Testament canon should include" }
     answer: 0
     explain: { zh: "另一个具体的争议是圣餐用无酵饼还是有酵饼。双方在三位一体、基督的神人二性、七次大公会议等方面仍然一致。", en: "Another specific dispute was whether to use unleavened or leavened bread in the Eucharist. The two sides still agree on the Trinity, the two natures of Christ, and the seven ecumenical councils." }
   - q: { zh: "1965 年发生了什么？", en: "What happened in 1965?" }
     options:
-      - { zh: "双方共同修订了《尼西亚信经》", en: "Both sides revised the Nicene Creed together" }
+      - { zh: "双方坐下来共同修订了《尼西亚信经》", en: "Both sides sat down and revised the Nicene Creed together" }
       - { zh: "教宗和牧首同时撤销了 1054 年的互相绝罚", en: "Pope and Patriarch lifted the 1054 excommunications" }
-      - { zh: "东西教会正式恢复了共融", en: "East and West formally restored communion" }
+      - { zh: "东西两边的教会正式恢复了完全的共融", en: "East and West formally restored full communion" }
     answer: 1
     explain: { zh: "两人在 1964 年于耶路撒冷会面。撤销绝罚是和解的姿态，两个教会至今仍没有恢复共融。", en: "The two had met in Jerusalem in 1964. Lifting the excommunications was a gesture of reconciliation, and the two churches have still not restored communion." }
 further:

@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "箴言 26:4-5 把两句看似相反的话放在一起，说明什么？", en: "What does Proverbs 26:4-5 show by placing two apparently opposite sayings side by side?" }
     options:
-      - { zh: "两句是不同作者的意见", en: "They are two authors' opinions" }
+      - { zh: "两句是两位不同作者互相矛盾的意见", en: "They are the conflicting opinions of two authors" }
       - { zh: "要按具体情况判断哪一句适用", en: "One must judge which applies in each case" }
-      - { zh: "后一句取代了前一句", en: "The second replaces the first" }
+      - { zh: "后一句纠正并取代了前一句", en: "The second corrects and replaces the first" }
     answer: 1
     explain: { zh: "一句说“不要照愚昧人的愚妄话回答他”，另一句说“要照……回答他”。智慧就在于分辨什么时候用哪一句。", en: "One says, “Don't answer a fool according to his folly,” the next, “Answer a fool according to his folly.” Wisdom lies in discerning which fits the moment." }
   - q: { zh: "箴言 25–29 章的标题说这些箴言是谁誊录的？", en: "According to the heading of Proverbs 25–29, who copied these proverbs?" }

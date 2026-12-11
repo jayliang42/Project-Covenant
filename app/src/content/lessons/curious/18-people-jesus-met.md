@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "撒玛利亚妇人为什么对耶稣向她要水喝感到惊讶？", en: "Why was the Samaritan woman surprised that Jesus asked her for a drink?" }
     options:
-      - { zh: "因为那口井里早已没有水", en: "Because that well had long been dry" }
+      - { zh: "因为那口井里早已干了，没有水", en: "Because that well had dried up long before" }
       - { zh: "因为犹太人和撒玛利亚人没有来往", en: "Because Jews had no dealings with Samaritans" }
-      - { zh: "因为耶稣带着自己的水", en: "Because Jesus had water of his own" }
+      - { zh: "因为耶稣自己随身带着水", en: "Because Jesus carried water of his own" }
     answer: 1
     explain: { zh: "两个民族之间有几百年的隔阂。当时的拉比通常也不在公开场合和不认识的妇女说话。耶稣越过了这两道界限。", en: "The two peoples had been estranged for centuries. Rabbis of the time also did not usually speak in public with women they did not know. Jesus crossed both lines." }
   - q: { zh: "撒该见了耶稣以后做了什么？", en: "What did Zacchaeus do after meeting Jesus?" }

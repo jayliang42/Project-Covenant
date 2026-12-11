@@ -35,9 +35,9 @@ check:
     explain: { zh: "文士说耶稣是被别西卜附着，是靠着鬼王赶鬼。耶稣讲了亵渎圣灵的话以后，马可解释说：这话是因为他们说他是被污鬼附着的（可 3:22-30）。他们把圣灵的工作说成是魔鬼的工作。", en: "The scribes said Jesus had Beelzebul and cast out demons by the prince of demons. After Jesus spoke of blasphemy against the Spirit, Mark explains: because they said he had an unclean spirit (Mark 3:22-30). They called the Spirit's work the devil's." }
   - q: { zh: "约翰一书 1:9 怎样应许？", en: "What does 1 John 1:9 promise?" }
     options:
-      - { zh: "神只赦免从来不犯错的人", en: "God forgives only the sinless" }
+      - { zh: "神只赦免那些从来不犯错的人", en: "God forgives only those who never do wrong" }
       - { zh: "我们若认罪，神必赦免，洗净一切不义", en: "If we confess, God forgives and cleanses us" }
-      - { zh: "只有小的罪才可以被赦免", en: "Only small sins are forgiven" }
+      - { zh: "只有比较小的罪才可以被赦免", en: "Only the smaller sins can be forgiven" }
     answer: 1
     explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。许多牧者指出，担心自己犯了不得赦免之罪的人，正因为还在乎，通常就不是那种情况。", en: "1 John 1:9: if we confess our sins, he is faithful and just to forgive us and cleanse us from all unrighteousness. Many pastors note that those who fear they have committed the unforgivable sin, because they still care, usually have not." }
 sources:

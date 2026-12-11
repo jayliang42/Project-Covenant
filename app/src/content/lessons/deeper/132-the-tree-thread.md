@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "“凡挂在木头上都是被咒诅的”", en: "“Cursed is everyone who hangs on a tree”" }
       - { zh: "“神说要有光，就有了光”", en: "“God said, ‘Let there be light,’ and there was light”" }
-      - { zh: "“耶和华是我的牧者”", en: "“Yahweh is my shepherd”" }
+      - { zh: "“耶和华是我的牧者，我必不致缺乏”", en: "“Yahweh is my shepherd; I shall lack nothing”" }
     answer: 0
     explain: { zh: "他引用申命记 21:23，说基督为我们成了咒诅，赎我们脱离律法的咒诅。", en: "He quotes Deuteronomy 21:23, saying Christ became a curse for us to redeem us from the curse of the law." }
 ---

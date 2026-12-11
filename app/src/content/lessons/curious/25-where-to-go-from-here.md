@@ -36,8 +36,8 @@ check:
   - q: { zh: "庇哩亚人读经有什么值得学的地方？", en: "What is worth imitating in how the Bereans read Scripture?" }
     options:
       - { zh: "天天考查圣经，看所听的是不是这样", en: "Examined the Scriptures daily to check what they heard" }
-      - { zh: "只信使徒亲口讲的，不必读经", en: "Trusted only the apostles' words, without reading" }
-      - { zh: "先把旧约背熟，再听福音", en: "Memorized the Old Testament before hearing the gospel" }
+      - { zh: "只信使徒亲口讲的话，自己不必读经", en: "Trusted only what the apostles said, without reading Scripture themselves" }
+      - { zh: "先把整本旧约背熟，然后再听福音", en: "Memorized the whole Old Testament before hearing the gospel" }
     answer: 0
     explain: { zh: "庇哩亚人“甘心领受这道，天天考查圣经，要晓得这道是与不是”（徒 17:11）。他们愿意听，也自己去查证。", en: "The Bereans “received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so” (Acts 17:11). They were willing to listen and also checked for themselves." }
 further:

@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "席胜魔是在什么时候、通过什么认识李修善的？", en: "When and how did Xi Shengmo meet David Hill?" }
     options:
-      - { zh: "1874 年在太原医馆戒烟时", en: "At a Taiyuan opium clinic in 1874" }
+      - { zh: "1874 年在太原的医馆戒鸦片烟时", en: "While quitting opium at a Taiyuan clinic in 1874" }
       - { zh: "1877 年山西饥荒时，通过宣教士的征文", en: "In the 1877 Shanxi famine, through a mission essay contest" }
-      - { zh: "1880 年在北京参加科举考试时", en: "At the Beijing exams in 1880" }
+      - { zh: "1880 年到北京参加科举考试的时候", en: "While sitting the imperial exams in Beijing in 1880" }
     answer: 1
     explain: { zh: "饥荒救济期间，宣教士举办征文，席胜魔得奖，李修善请他作语文老师。", en: "During famine relief, missionaries held an essay contest; Xi won, and David Hill hired him as a language teacher." }
   - q: { zh: "“胜魔”这个名字是什么意思？", en: "What does the name “Shengmo” mean?" }

@@ -29,8 +29,8 @@ check:
   - q: { zh: "彼得说亚拿尼亚的罪是什么？", en: "According to Peter, what was Ananias's sin?" }
     options:
       - { zh: "欺哄圣灵，假装全部献上", en: "Lying to the Holy Spirit, pretending to give everything" }
-      - { zh: "没有把田地全部卖掉", en: "Not selling all his land" }
-      - { zh: "奉献得太少", en: "Giving too little" }
+      - { zh: "没有把家里的田地全部卖掉", en: "Not selling all of his family land" }
+      - { zh: "奉献给使徒的钱太少", en: "Giving the apostles too little money" }
     answer: 0
     explain: { zh: "彼得说，田地和价银本来都由他作主（徒 5:4）。问题在于他说谎。", en: "Peter said the land and money were his to decide about (Acts 5:4). The problem was the lie." }
   - q: { zh: "在亚拿尼亚之前，谁卖了田地，把价银放在使徒脚前？", en: "Before Ananias, who sold a field and laid the money at the apostles' feet?" }

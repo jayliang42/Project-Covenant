@@ -36,8 +36,8 @@ check:
   - q: { zh: "改革宗教会认罪的常规方式是什么？", en: "What is the normal form of confession in Reformed churches?" }
     options:
       - { zh: "在崇拜中一起认罪", en: "Corporate confession in worship" }
-      - { zh: "只向神父告解", en: "Only confession to a priest" }
-      - { zh: "从不认罪", en: "Never confessing" }
+      - { zh: "只能私下向神父告解", en: "Only private confession to a priest" }
+      - { zh: "完全不需要认罪", en: "No confession is needed at all" }
     answer: 0
     explain: { zh: "改革宗也引用雅各书 5:16 鼓励彼此认罪。", en: "Reformed churches also cite James 5:16 to encourage confessing to one another." }
 sources:

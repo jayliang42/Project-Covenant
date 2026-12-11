@@ -29,8 +29,8 @@ check:
   - q: { zh: "五旬节那天，彼得引用约珥书哪一段？", en: "On Pentecost, which passage of Joel did Peter quote?" }
     options:
       - { zh: "神要将他的灵浇灌凡有血气的", en: "God will pour out his Spirit on all flesh" }
-      - { zh: "蝗虫吃尽田地的出产", en: "Locusts devouring the land's produce" }
-      - { zh: "要撕裂心肠，不撕裂衣服", en: "Tear your heart and not your garments" }
+      - { zh: "蝗虫吃尽了田地的一切出产", en: "Locusts devouring all the land's produce" }
+      - { zh: "你们要撕裂心肠，不撕裂衣服", en: "You must tear your heart and not your garments" }
     answer: 0
     explain: { zh: "五旬节门徒被圣灵充满，众人以为他们醉了。彼得说这正是约珥所说的：“在末后的日子，我要将我的灵浇灌凡有血气的”（徒 2:16-17；珥 2:28）。蝗灾和撕裂心肠也都在约珥书里，但彼得那天引用的是浇灌圣灵这一段。", en: "At Pentecost the disciples were filled with the Spirit and some thought them drunk. Peter said this was what Joel spoke of: “in the last days... I will pour out my Spirit on all flesh” (Acts 2:16-17; Joel 2:28). The locusts and the call to tear one's heart are also in Joel, but Peter quoted the outpouring of the Spirit." }
   - q: { zh: "约珥书 2:13 说神有怎样的性情？", en: "According to Joel 2:13, what is God like?" }

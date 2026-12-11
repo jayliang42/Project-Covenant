@@ -35,8 +35,8 @@ check:
     explain: { zh: "大祭司该亚法说：“一个人替百姓死，免得通国灭亡，就是你们的益处。”约翰说他这话不是出于自己，是预言耶稣将要替这一国死（约 11:49-52）。他出于政治算计，却说出了福音的真理。", en: "High priest Caiaphas said it was better that one man die for the people than the whole nation perish. John adds that he spoke this as high priest, prophesying that Jesus would die for the nation (John 11:49-52). Speaking from political calculation, he voiced a gospel truth." }
   - q: { zh: "迦玛列劝公会怎样对待使徒？", en: "What did Gamaliel advise the council to do with the apostles?" }
     options:
-      - { zh: "把他们交给罗马巡抚审判", en: "Hand them to the Roman governor" }
-      - { zh: "先鞭打他们，再放走", en: "Flog them, then release them" }
+      - { zh: "把他们交给罗马巡抚，按罗马法审判", en: "Hand them to the Roman governor to be tried under Roman law" }
+      - { zh: "先鞭打他们一顿，再把他们放走", en: "Flog them first, then let them go" }
       - { zh: "不要管他们，若出于神就不能败坏", en: "Leave them alone; if from God, it cannot be overthrown" }
     answer: 2
     explain: { zh: "法利赛人迦玛列劝公会：这些人所谋所行的，若是出于人，必要败坏；若是出于神，你们不能败坏他们，恐怕倒是攻击神了（徒 5:38-39）。公会听了，但仍然打了使徒才放走他们（5:40）。", en: "The Pharisee Gamaliel advised that if this work was of men it would fail, but if of God they could not overthrow it, and might be found fighting God (Acts 5:38-39). The council agreed, though they still beat the apostles before releasing them (5:40)." }

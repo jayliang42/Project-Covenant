@@ -29,8 +29,8 @@ check:
   - q: { zh: "诗篇 139:23-24 的诗人求神做什么？", en: "In Psalm 139:23-24, what does the psalmist ask God to do?" }
     options:
       - { zh: "鉴察他的心，引导他走永生的道路", en: "Search his heart and lead him in the everlasting way" }
-      - { zh: "让他忘记今天所有的事", en: "Make him forget the day" }
-      - { zh: "惩罚今天得罪他的人", en: "Punish those who wronged him" }
+      - { zh: "让他睡前忘记今天发生的所有事", en: "Make him forget everything that happened that day" }
+      - { zh: "惩罚今天在城里得罪他的人", en: "Punish those in the city who wronged him that day" }
     answer: 0
     explain: { zh: "诗篇 139:23-24 说，神啊，求你鉴察我，知道我的心思，看在我里面有什么恶行没有，引导我走永生的道路。晚上回顾一天时，可以用这几句祷告。", en: "Psalm 139:23-24: search me, God, know my heart, see if there is any wicked way in me, and lead me in the everlasting way. These lines make a good evening prayer." }
   - q: { zh: "约翰一书 1:9 说，我们若认自己的罪，神会怎样？", en: "According to 1 John 1:9, what does God do if we confess our sins?" }

@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "1675 年施本尔在《敬虔的愿望》里提出了什么？", en: "What did Spener propose in Pia Desideria (1675)?" }
     options:
-      - { zh: "把讲道改为用拉丁文以示庄重", en: "Preach in Latin for reverence" }
+      - { zh: "把讲道改为用拉丁文，以示庄重，并减少读经", en: "Preach in Latin for reverence and read less Scripture" }
       - { zh: "多读圣经、小组查经、信徒皆祭司、爱心实践", en: "More Bible reading, small groups, the priesthood of believers, love in action" }
-      - { zh: "废除信条，只保留主祷文", en: "Abolish creeds, keep only the Lord's Prayer" }
+      - { zh: "废除所有信条和教理问答，只保留主祷文", en: "Abolish all creeds and catechisms, keep only the Lord's Prayer" }
     answer: 1
     explain: { zh: "他还提出要改革神学教育，讲道要造就人的内心。他在法兰克福家中办的查经小组，参加的人后来被称为“敬虔派”。", en: "He also called for reforming theological education and for preaching aimed at edifying the inner life. Those who joined the Bible study groups in his home in Frankfurt came to be called Pietists." }
   - q: { zh: "大觉醒的影响包括什么？", en: "What were some effects of the Great Awakening?" }

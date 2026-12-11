@@ -36,8 +36,8 @@ check:
   - q: { zh: "当时以色列人为什么几乎没有刀枪？", en: "Why did the Israelites have almost no swords or spears at the time?" }
     options:
       - { zh: "以色列没有铁匠，非利士人不让他们造刀枪", en: "Israel had no smiths; the Philistines forbade weapon-making" }
-      - { zh: "扫罗把兵器都收进了王宫", en: "Saul stored all weapons in his palace" }
-      - { zh: "刀枪都在之前的战役中损坏了", en: "Their weapons had broken in earlier battles" }
+      - { zh: "扫罗下令把兵器都收进王宫看守起来", en: "Saul had all weapons locked away in his palace under guard" }
+      - { zh: "刀枪都在之前的几次战役中损坏丢失了", en: "Their weapons had been broken or lost in earlier battles" }
     answer: 0
     explain: { zh: "撒母耳记上 13:19-22 说，以色列全地没有一个铁匠，因为非利士人怕希伯来人制造刀枪；以色列人磨农具都要下到非利士人那里。打仗的时候，只有扫罗和约拿单有刀有枪。", en: "1 Samuel 13:19-22 says no smith was found in Israel, because the Philistines feared the Hebrews would make swords or spears; Israelites had to go to the Philistines to sharpen tools. In battle only Saul and Jonathan had sword and spear." }
 ---

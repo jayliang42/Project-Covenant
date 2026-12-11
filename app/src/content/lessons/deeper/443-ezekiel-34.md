@@ -49,8 +49,8 @@ check:
   - q: { zh: "撤了这些牧人以后，谁来寻找羊（11 节）？", en: "With these shepherds removed, who will search for the sheep (verse 11)?" }
     options:
       - { zh: "主耶和华亲自寻找", en: "The Lord Yahweh himself" }
-      - { zh: "列国的君王", en: "The kings of the nations" }
-      - { zh: "肥壮的羊", en: "The fat sheep" }
+      - { zh: "列国的君王派人寻找", en: "The kings of the nations send searchers" }
+      - { zh: "肥壮的羊自己去找", en: "The fat sheep go looking themselves" }
     answer: 0
     explain: { zh: "主耶和华如此说：看哪，我必亲自寻找我的羊，将它们寻见。", en: "The Lord Yahweh says: behold, I myself, even I, will search for my sheep, and will seek them out." }
   - q: { zh: "把第 16 节里神要做的事配起来。", en: "Match what God will do in verse 16." }

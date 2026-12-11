@@ -35,8 +35,8 @@ check:
     explain: { zh: "保罗对提摩太说，不可严厉地责备老年人，只要劝他如同父亲；劝少年人如同弟兄，劝老年妇女如同母亲，劝少年妇女如同姊妹（提前 5:1-2）。教会像一个家。", en: "Paul told Timothy to appeal to an older man as a father instead of rebuking him harshly, and to treat younger men as brothers, older women as mothers, younger women as sisters (1 Timothy 5:1-2). The church is like a family." }
   - q: { zh: "保罗对年轻的提摩太说什么？", en: "What did Paul tell the young Timothy?" }
     options:
-      - { zh: "等你年纪大了再开始服事", en: "Wait until you are older to serve" }
-      - { zh: "年轻人只需要听，不必开口", en: "Young people should only listen" }
+      - { zh: "等你年纪大了、有经验了再开始服事", en: "Wait until you are older and experienced before serving" }
+      - { zh: "年轻人在教会里只需要听，不必开口", en: "Young people in church should only listen, not speak" }
       - { zh: "不可叫人小看你年轻，要作信徒的榜样", en: "Let no one despise your youth; be an example" }
     answer: 2
     explain: { zh: "保罗对提摩太说，不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样（提前 4:12）。年轻人也可以带领和服事。", en: "Paul told Timothy to let no one look down on his youth and to be an example to believers in word, conduct, love, faith and purity (1 Timothy 4:12). The young can lead and serve too." }

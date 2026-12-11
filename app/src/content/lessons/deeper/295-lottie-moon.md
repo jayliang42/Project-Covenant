@@ -42,8 +42,8 @@ check:
   - q: { zh: "1888 年，她的呼吁推动了什么？", en: "What did her appeals help bring about in 1888?" }
     options:
       - { zh: "一项为宣教的圣诞节奉献", en: "A Christmas offering for missions" }
-      - { zh: "一所大学的建立", en: "The founding of a university" }
-      - { zh: "一本中文圣经的出版", en: "The publication of a Chinese Bible" }
+      - { zh: "一所以她命名的大学的建立", en: "The founding of a university named after her" }
+      - { zh: "她翻译的一本中文圣经的出版", en: "The publication of a Chinese Bible she translated" }
     answer: 0
     explain: { zh: "据记载，第一年的奉献足够差派三位新的宣教士到中国。", en: "According to the records, the first year's offering was enough to send three new missionaries to China." }
 ---

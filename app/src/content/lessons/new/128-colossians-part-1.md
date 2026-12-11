@@ -29,8 +29,8 @@ check:
   - q: { zh: "歌罗西书 1 章怎样描写基督？", en: "How does Colossians 1 describe Christ?" }
     options:
       - { zh: "那不能看见之神的像，万有靠他造", en: "The image of the invisible God, creator of all" }
-      - { zh: "一位有智慧的普通老师", en: "A wise ordinary teacher" }
-      - { zh: "众天使中最高的一位", en: "The highest of the angels" }
+      - { zh: "一位很有智慧、但只是普通人的老师", en: "A very wise teacher who was only an ordinary man" }
+      - { zh: "众天使中地位最高、最有能力的一位", en: "The highest and mightiest of the angels" }
     answer: 0
     explain: { zh: "歌罗西书 1:15-16 说，爱子是那不能看见之神的像，是首生的，在一切被造的以先；因为万有都是靠他造的。保罗特别强调基督高过天使和一切权柄。", en: "Colossians 1:15-16: the Son is the image of the invisible God, the firstborn over all creation, for by him all things were created. Paul stresses that Christ is above angels and every power." }
   - q: { zh: "歌罗西人是从谁那里学到福音的？", en: "From whom had the Colossians learned the gospel?" }

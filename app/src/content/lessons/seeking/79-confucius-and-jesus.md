@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "孔子说“己所不欲，勿施于人”，耶稣说的意思相近的话是什么？", en: "Confucius said, “What you do not want done to yourself, do not do to others.” What similar saying did Jesus give?" }
     options:
-      - { zh: "各人先顾好自己，再管别人", en: "Look after yourself first" }
+      - { zh: "各人先顾好自己和家里，再去管别人", en: "Look after yourself and your household first" }
       - { zh: "你们愿意人怎样待你们，也要怎样待人", en: "Do to others as you would have them do to you" }
-      - { zh: "以眼还眼，以牙还牙，不必多让", en: "An eye for an eye, no more" }
+      - { zh: "以眼还眼，以牙还牙，一步也不必多让", en: "An eye for an eye, and not a step more" }
     answer: 1
     explain: { zh: "耶稣说，无论何事，你们愿意人怎样待你们，你们也要怎样待人（太 7:12；路 6:31）。孔子说“己所不欲，勿施于人”（《论语·卫灵公》）。一个从不要做什么说起，一个从主动去做说起。", en: "Jesus said, whatever you want others to do to you, do also to them (Matthew 7:12; Luke 6:31). Confucius said, what you do not want done to yourself, do not do to others (Analects 15). One is phrased as restraint, the other as action." }
   - q: { zh: "关于死亡，耶稣说了什么？", en: "What did Jesus say about death?" }

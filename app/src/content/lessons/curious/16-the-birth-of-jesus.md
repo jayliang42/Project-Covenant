@@ -40,9 +40,9 @@ check:
     explain: { zh: "福音书只说耶稣生在希律王的时候，没有日期。12 月 25 日最早见于主后 336 年罗马的记录；东方一些教会在 1 月 6 日或 7 日纪念。重点是纪念他降生，日期本身不是信仰的内容。", en: "The Gospels say only that Jesus was born in the days of King Herod, with no date. December 25 first appears in a Roman record from AD 336; some Eastern churches celebrate on January 6 or 7. The point is to remember his birth; the date itself is not an article of faith." }
   - q: { zh: "天使说要给孩子起名叫“耶稣”，原因是什么？", en: "Why does the angel say the child is to be named “Jesus”?" }
     options:
-      - { zh: "因为这是当时最少见的名字", en: "Because it was the rarest name of the time" }
+      - { zh: "因为这是当时犹太人最少见的名字", en: "Because it was the rarest Jewish name of the time" }
       - { zh: "因他要将自己的百姓从罪恶里救出来", en: "Because he will save his people from their sins" }
-      - { zh: "因为这是约瑟父亲的名字", en: "Because it was the name of Joseph's father" }
+      - { zh: "因为这是约瑟父亲和祖父的名字", en: "Because it was the name of Joseph's father and grandfather" }
     answer: 1
     explain: { zh: "“耶稣”是希伯来名字“约书亚”的希腊文写法，意思是“耶和华拯救”。经文见马太福音 1:21。", en: "“Jesus” is the Greek form of the Hebrew name “Joshua,” which means “Yahweh saves.” See Matthew 1:21." }
 further:

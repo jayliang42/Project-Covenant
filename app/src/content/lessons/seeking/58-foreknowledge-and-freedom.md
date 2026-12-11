@@ -32,8 +32,8 @@ check:
   - q: { zh: "使徒行传 2:23 怎样讲耶稣被钉十字架？", en: "How does Acts 2:23 speak of Jesus' crucifixion?" }
     options:
       - { zh: "按神的定旨先见，也借无法之人的手", en: "By God's plan and foreknowledge, and by lawless hands" }
-      - { zh: "只是人的错，和神完全无关", en: "Only human fault, unrelated to God" }
-      - { zh: "只是神做的，人没有责任", en: "Only God's act, with no human guilt" }
+      - { zh: "只是人的错，和神的旨意完全无关", en: "Only human fault, unrelated to God's purpose" }
+      - { zh: "只是神做的，经手的人没有责任", en: "Only God's act; those involved bore no guilt" }
     answer: 0
     explain: { zh: "彼得在五旬节说，耶稣按着神的定旨先见被交与人，你们就借着无法之人的手，把他钉在十字架上杀了（徒 2:23）。经文同时讲神的计划和人的责任。", en: "At Pentecost Peter said Jesus was delivered up by God's set plan and foreknowledge, and they crucified him by the hands of lawless men (Acts 2:23). The text holds God's plan and human responsibility together." }
   - q: { zh: "奥古斯丁怎样回答这个问题？", en: "How did Augustine answer this question?" }

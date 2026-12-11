@@ -36,8 +36,8 @@ check:
   - q: { zh: "保罗在帖撒罗尼迦的会堂里讲解什么？", en: "What did Paul explain in the synagogue at Thessalonica?" }
     options:
       - { zh: "基督必须受害，从死里复活", en: "The Christ had to suffer and rise from the dead" }
-      - { zh: "外邦人也要守割礼", en: "Gentiles must also be circumcised" }
-      - { zh: "圣殿将要被拆毁", en: "The temple would be destroyed" }
+      - { zh: "外邦人信了以后也要守割礼", en: "Gentiles who believe must also be circumcised" }
+      - { zh: "耶路撒冷的圣殿将要被拆毁", en: "The temple in Jerusalem would be destroyed" }
     answer: 0
     explain: { zh: "保罗一连三个安息日在会堂里，本着圣经讲解，说明基督必须受害，从死里复活，又说“我所传与你们的这位耶稣就是基督”（徒 17:2-3）。", en: "For three Sabbaths Paul reasoned from the Scriptures in the synagogue, explaining that the Christ had to suffer and rise from the dead, and that “This Jesus, whom I proclaim to you, is the Christ” (Acts 17:2-3)." }
 ---

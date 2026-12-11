@@ -30,9 +30,9 @@ reflect:
 check:
   - q: { zh: "1993 年出土的“但丘碑文”（Tel Dan Stele）提到“大卫家”，这类考古证据能直接说明什么？", en: "The Tel Dan Stele (found in 1993) mentions the \"House of David.\" What does a find like this directly establish?" }
     options:
-      - { zh: "什么都说明不了，只是传说", en: "It shows nothing; it is legend" }
+      - { zh: "什么都说明不了，大卫只是后人的传说", en: "It shows nothing; David is a later legend" }
       - { zh: "主前 9 世纪的外邦铭文已提到大卫的王朝", en: "A 9th-century BC foreign inscription already named David's dynasty" }
-      - { zh: "直接证明大卫做过的每一件事", en: "It proves everything David did" }
+      - { zh: "直接证明圣经所记大卫做过的每一件事", en: "It proves everything the Bible says David did" }
     answer: 1
     explain: { zh: "铭文能说明这个王朝在历史上存在。它的神学意义要从圣经文本去理解。这两件事要分开说。", en: "The inscription shows that the dynasty existed in history. Its theological meaning has to be drawn from the biblical text. The two should be kept separate." }
 further:

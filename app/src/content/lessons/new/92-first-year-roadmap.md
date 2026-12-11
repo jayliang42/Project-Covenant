@@ -35,9 +35,9 @@ check:
     explain: { zh: "使徒行传 2:42 说，初代信徒都恒心遵守使徒的教训，彼此交接，擘饼，祈祷。这四件事可以作为初信第一年的基本习惯。", en: "Acts 2:42: the early believers devoted themselves to the apostles' teaching, fellowship, the breaking of bread and prayer. These four can be basic habits for a first year of faith." }
   - q: { zh: "腓立比书 1:6 说，谁会成全在你心里动了的善工？", en: "According to Philippians 1:6, who will complete the good work begun in you?" }
     options:
-      - { zh: "你的牧师和小组", en: "Your pastor and group" }
+      - { zh: "你的牧师、小组和带你的人", en: "Your pastor, your group and your mentor" }
       - { zh: "那在你心里动了善工的神", en: "God, who began the good work in you" }
-      - { zh: "你自己每天的努力", en: "Your own daily effort" }
+      - { zh: "你自己每天不放松的努力", en: "Your own unrelenting daily effort" }
     answer: 1
     explain: { zh: "保罗说，他深信那在你们心里动了善工的，必成全这工，直到耶稣基督的日子（腓 1:6）。成长的主要推动者是神。", en: "Paul was confident that he who began a good work in them would carry it on to completion until the day of Christ Jesus (Philippians 1:6). God is the one who brings growth to completion." }
 ---

@@ -29,15 +29,15 @@ check:
   - q: { zh: "十二岁的耶稣在殿里做什么？", en: "What was twelve-year-old Jesus doing in the temple?" }
     options:
       - { zh: "坐在教师中间，一面听一面问", en: "Sitting among the teachers, listening and asking" }
-      - { zh: "在殿里帮助祭司献祭", en: "Helping the priests with sacrifices" }
-      - { zh: "在外院向众人讲道", en: "Preaching to crowds in the outer court" }
+      - { zh: "在殿里帮助祭司宰杀献祭", en: "Helping the priests slaughter the sacrifices" }
+      - { zh: "在圣殿外院向众人讲道", en: "Preaching to crowds in the temple’s outer court" }
     answer: 0
     explain: { zh: "约瑟和马利亚过了三天才在殿里找到耶稣，“他正坐在教师中间，一面听，一面问”，凡听见他的都希奇他的聪明和应对（路 2:46-47）。", en: "After three days Joseph and Mary found Jesus in the temple, sitting among the teachers, listening and asking questions, and all who heard him were amazed at his understanding (Luke 2:46-47)." }
   - q: { zh: "提摩太的信心先是在谁的心里？", en: "In whom did Timothy's faith first live?" }
     options:
       - { zh: "外祖母罗以和母亲友妮基", en: "His grandmother Lois and mother Eunice" }
-      - { zh: "他的父亲和祖父", en: "His father and grandfather" }
-      - { zh: "路司得会堂的拉比", en: "The rabbi of Lystra's synagogue" }
+      - { zh: "他的希腊人父亲和祖父", en: "His Greek father and his grandfather" }
+      - { zh: "路司得城里会堂的拉比", en: "The rabbi of the synagogue in the town of Lystra" }
     answer: 0
     explain: { zh: "保罗说提摩太无伪的信心，是先在他外祖母罗以和母亲友妮基心里的（提后 1:5），他从小就明白圣经（3:15）。使徒行传 16:1 说他父亲是希腊人。", en: "Paul says Timothy's sincere faith first lived in his grandmother Lois and mother Eunice (2 Timothy 1:5), and he knew the Scriptures from childhood (3:15). Acts 16:1 says his father was Greek." }
 ---

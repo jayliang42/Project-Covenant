@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "它教导人要诚实、孝顺父母、帮助别人", en: "It teaches honesty, respect for parents, and helping other people" }
       - { zh: "它说人得救靠神的恩典，中心是一位死而复活的人", en: "It says people are saved by God's grace, and its centre is a man who died and rose again" }
-      - { zh: "它有自己的经典，也教导人要祈祷", en: "It has its own scriptures and teaches people to pray" }
+      - { zh: "它有自己的经典和节期，也教导人要常常祈祷", en: "It has its own scriptures and festivals, and teaches people to pray often" }
     answer: 1
     explain: { zh: "许多宗教都有经典、祈祷和道德教导。基督教的特别之处，在于它说人靠恩典得救，并且把整个信仰放在耶稣复活这件历史事件上（林前 15:17）。", en: "Many religions have scriptures, prayer, and moral teaching. Christianity stands out in saying people are saved by grace and in resting the whole faith on a historical event, Jesus' resurrection (1 Corinthians 15:17)." }
 further:

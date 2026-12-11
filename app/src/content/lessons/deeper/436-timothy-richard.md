@@ -32,16 +32,16 @@ reflect:
 check:
   - q: { zh: "1876–1879 年的华北大饥荒期间，李提摩太做了什么？", en: "What did Richard do during the North China famine of 1876–1879?" }
     options:
-      - { zh: "离开灾区，回英国募款", en: "Left for Britain to raise funds" }
-      - { zh: "留在城里翻译经书", en: "Stayed in the city translating" }
+      - { zh: "离开灾区，回英国为灾民募款", en: "Left for Britain to raise funds for the victims" }
+      - { zh: "留在城里专心翻译经书", en: "Stayed in the city and focused on translating" }
       - { zh: "发放赈灾的钱，后来办孤儿院", en: "Distributed relief and later founded orphanages" }
     answer: 2
     explain: { zh: "根据华人基督教史人物辞典，1876–1879 年华北大饥荒中，李提摩太发放救济的钱，也分发福音单张和经文，后来办了几所孤儿院。这场饥荒使他相信中国需要科学和工业方面的教育。", en: "According to the Biographical Dictionary of Chinese Christianity, during the 1876–1879 famine Richard distributed relief money along with tracts and Scripture, and later founded several orphanages. The famine convinced him China needed scientific and industrial education." }
   - q: { zh: "戴德生对李提摩太的方法有什么评论？", en: "What did Hudson Taylor say about Richard's method?" }
     options:
       - { zh: "认为他把一个好的理论推得太过了", en: "That he was driving a good theory to death" }
-      - { zh: "认为这是唯一正确的方法", en: "That it was the only right method" }
-      - { zh: "从来没有评论过他的方法", en: "He never commented on his method" }
+      - { zh: "认为这是宣教唯一正确的方法", en: "That it was the only right method of mission" }
+      - { zh: "从来没有公开评论过他的方法", en: "He never publicly commented on his method" }
     answer: 0
     explain: { zh: "根据华人基督教史人物辞典引用的戴德生的话。", en: "According to the Hudson Taylor quotation in the Biographical Dictionary of Chinese Christianity." }
 ---

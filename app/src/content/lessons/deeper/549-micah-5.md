@@ -56,8 +56,8 @@ check:
   - q: { zh: "雅各余剩的人在多国的民中像什么（7 节）？", en: "What is the remnant of Jacob like among many peoples (verse 7)?" }
     options:
       - { zh: "从耶和华那里降下的露水", en: "Dew from Yahweh" }
-      - { zh: "被大风吹散的糠秕", en: "Chaff driven by the wind" }
-      - { zh: "无人看守的羊群", en: "A flock with no keeper" }
+      - { zh: "被大风吹散、无处可落的糠秕", en: "Chaff driven off by the wind with nowhere to land" }
+      - { zh: "在山上走散、无人看守的羊群", en: "A flock scattered on the hills with no keeper" }
     answer: 0
     explain: { zh: "雅各余剩的人必在多国的民中，如从耶和华那里降下的露水，又如甘霖降在草上，不仗赖人力。", en: "The remnant of Jacob will be among many peoples, like dew from Yahweh, like showers on the grass, that do not wait for man." }
   - q: { zh: "到那日，神要从他百姓中间剪除什么（10–13 节）？", en: "In that day, what will God cut off from among his people (verses 10–13)?" }

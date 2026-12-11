@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "诗篇 73 篇的作者什么时候才明白过来？", en: "When did the writer of Psalm 73 begin to understand?" }
     options:
-      - { zh: "他到最后也没有明白", en: "He never understood" }
+      - { zh: "他到诗篇的最后也没有明白", en: "He never understood, even by the end of the psalm" }
       - { zh: "等他进了神的圣所，思想他们的结局", en: "When he entered God's sanctuary and saw their end" }
-      - { zh: "等他自己也发了大财以后", en: "When he became rich too" }
+      - { zh: "等他自己也像恶人一样发了大财以后", en: "When he became rich like the wicked" }
     answer: 1
     explain: { zh: "诗篇 73 篇的诗人看见恶人亨通，几乎失脚。他说：我思索怎能明白这事，眼看实系为难，等我进了神的圣所，思想他们的结局，我才明白（诗 73:16-17）。", en: "The psalmist nearly slipped when he saw the wicked prosper. He tried to understand and it was troublesome, until he entered God's sanctuary and considered their end (Psalm 73:16-17)." }
   - q: { zh: "彼得说主还没有成就应许，原因是什么？", en: "According to Peter, why has the Lord not yet fulfilled his promise?" }

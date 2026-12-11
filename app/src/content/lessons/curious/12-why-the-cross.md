@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "在罗马帝国，十字架刑通常用在什么人身上？", en: "In the Roman Empire, who was usually crucified?" }
     options:
-      - { zh: "犯了罪的元老和贵族", en: "Senators and nobles who broke the law" }
+      - { zh: "犯了罪的罗马元老和贵族", en: "Roman senators and nobles who broke the law" }
       - { zh: "奴隶、叛乱者和被征服地区的人", en: "Slaves, rebels, and people from conquered lands" }
-      - { zh: "在战场上立功的士兵", en: "Soldiers honoured for bravery" }
+      - { zh: "在战场上立了大功的罗马士兵", en: "Roman soldiers honoured for bravery in battle" }
     answer: 1
     explain: { zh: "十字架刑又痛苦又公开，是用来羞辱人、警告人的。所以保罗说，传钉十字架的基督“在犹太人为绊脚石，在外邦人为愚拙”（林前 1:23）。", en: "Crucifixion was painful and public, meant to shame and to warn. That is why Paul says that preaching Christ crucified was “a stumbling block to Jews, and foolishness to Greeks” (1 Corinthians 1:23)." }
   - q: { zh: "耶稣断气的时候，《马可福音》记载圣殿里发生了什么？", en: "According to Mark, what happened in the temple when Jesus died?" }

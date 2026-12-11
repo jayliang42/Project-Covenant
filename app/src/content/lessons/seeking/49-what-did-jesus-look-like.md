@@ -29,8 +29,8 @@ check:
   - q: { zh: "四福音有没有描写耶稣的长相？", en: "Do the four Gospels describe Jesus' appearance?" }
     options:
       - { zh: "没有，只提到他衣裳的䍁子这类细节", en: "No; they mention only details such as the fringe of his garment" }
-      - { zh: "有，详细写了他的身高和发色", en: "Yes, they give his height and hair colour" }
-      - { zh: "有，说他是金发蓝眼", en: "Yes, they say he had fair hair and blue eyes" }
+      - { zh: "有，详细写了他的身高、发色和相貌", en: "Yes, they give his height, hair colour and features" }
+      - { zh: "有，说他是金发蓝眼、个子很高", en: "Yes, they say he was tall with fair hair and blue eyes" }
     answer: 0
     explain: { zh: "四福音没有描写耶稣的外貌，只提到人摸他衣裳的䍁子（太 14:36；路 8:44）。", en: "The Gospels do not describe Jesus' looks; they mention people touching the fringe of his garment (Matthew 14:36; Luke 8:44)." }
   - q: { zh: "最早的耶稣画像大多是什么样子？", en: "What did the earliest images of Jesus mostly look like?" }

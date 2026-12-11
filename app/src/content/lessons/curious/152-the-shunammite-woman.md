@@ -35,8 +35,8 @@ check:
     explain: { zh: "以利沙要报答她的接待，问可不可以替她向王或元帅求什么。她说：“我在我本乡安居无事”（王下 4:13）。她接待神人不图回报。后来以利沙应许她明年要抱一个儿子。", en: "Elisha wanted to repay her hospitality and asked if he could speak for her to the king or commander. She said, “I dwell among my own people” (2 Kings 4:13). She sought nothing in return. Later Elisha promised she would have a son." }
   - q: { zh: "孩子死了以后，书念的妇人做了什么？", en: "After her son died, what did the woman of Shunem do?" }
     options:
-      - { zh: "请村里的祭司为孩子献祭", en: "Asked the village priest to offer sacrifice" }
-      - { zh: "马上派人去请医生", en: "Sent at once for a physician" }
+      - { zh: "请村里的祭司来为孩子献祭祷告", en: "Asked the village priest to come and offer sacrifice" }
+      - { zh: "马上派仆人骑驴去城里请医生", en: "Sent a servant on a donkey to fetch a physician" }
       - { zh: "把孩子放在神人床上，去找以利沙", en: "Laid him on the prophet's bed and went to Elisha" }
     answer: 2
     explain: { zh: "孩子死在母亲怀里，她把他放在神人的床上，关上门，骑驴到迦密山找以利沙。仆人问她平安不平安，她只说“平安”，直到见了以利沙才抱住他的脚（王下 4:20-27）。", en: "The child died on his mother's lap; she laid him on the prophet's bed, shut the door, and rode to Mount Carmel to find Elisha. Asked if all was well, she said only, “It is well,” until she reached Elisha and clung to his feet (2 Kings 4:20-27)." }

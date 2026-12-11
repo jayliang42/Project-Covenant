@@ -36,8 +36,8 @@ check:
   - q: { zh: "加尔文怎样理解“降在阴间”？", en: "How did Calvin understand “descended into hell”?" }
     options:
       - { zh: "指基督在死以前所受的痛苦和羞辱", en: "As Christ's suffering and humiliation before his death" }
-      - { zh: "指基督去释放所有的死人", en: "As Christ freeing all the dead" }
-      - { zh: "认为这句话应当删掉", en: "As a line that should be deleted" }
+      - { zh: "指基督下到阴间去释放所有的死人", en: "As Christ going down to free all the dead" }
+      - { zh: "认为这句话不合圣经，应当删掉", en: "As an unbiblical line that should be deleted" }
     answer: 0
     explain: { zh: "加尔文反对基督去释放被囚之人的看法，改革宗把这句话理解为基督受死以前的痛苦和羞辱。", en: "Calvin opposed the idea that Christ freed prisoners; the Reformed read the line as Christ's pain and humiliation before death." }
 sources:

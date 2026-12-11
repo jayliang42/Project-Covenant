@@ -29,8 +29,8 @@ check:
   - q: { zh: "保罗说如果有各种恩赐却没有爱，会怎样？", en: "What does Paul say about having every gift but no love?" }
     options:
       - { zh: "成了鸣的锣、响的钹，算不得什么", en: "A noisy gong or clanging cymbal, nothing" }
-      - { zh: "恩赐本身比爱更加重要", en: "Gifts matter more than love" }
-      - { zh: "恩赐越多，爱也就越多", en: "More gifts bring more love" }
+      - { zh: "属灵的恩赐本身比爱更加重要", en: "Spiritual gifts themselves matter more than love" }
+      - { zh: "恩赐越多的人，爱也就越多", en: "Those with more gifts have more love" }
     answer: 0
     explain: { zh: "保罗说，即使能说万人的方言和天使的话语，能明白各样奥秘，有全备的信，甚至舍己身叫人焚烧，却没有爱，仍然成了鸣的锣、响的钹，算不得什么，与他无益（林前 13:1-3）。", en: "Paul says that even with tongues of men and angels, all knowledge, all faith, even giving his body to be burned, without love he is a noisy gong or clanging cymbal, nothing, and gains nothing (1 Corinthians 13:1-3)." }
   - q: { zh: "约翰说我们为什么能爱？", en: "According to John, why can we love?" }

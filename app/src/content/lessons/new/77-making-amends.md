@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "耶稣说，献礼物的时候若想起弟兄向你怀怨，应当怎样？", en: "What did Jesus say to do if you remember at the altar that your brother has something against you?" }
     options:
-      - { zh: "等对方先来找你道歉", en: "Wait for him to apologize" }
+      - { zh: "等对方先来找你，向你道歉", en: "Wait for him to come and apologize first" }
       - { zh: "把礼物留在坛前，先去同弟兄和好", en: "Leave the gift and first be reconciled" }
-      - { zh: "献完礼物以后再去处理", en: "Offer it, then deal with it" }
+      - { zh: "先把礼物献完，以后有空再去处理", en: "Offer the gift first and deal with it later" }
     answer: 1
     explain: { zh: "耶稣说，在祭坛上献礼物时，若想起弟兄向你怀怨，就把礼物留在坛前，先去同弟兄和好，然后来献礼物（太 5:23-24）。是你得罪了别人，就由你先去。", en: "Jesus said if at the altar you remember your brother has something against you, leave your gift, go first and be reconciled, then offer it (Matthew 5:23-24). If you caused the hurt, you go first." }
   - q: { zh: "撒该说，他若讹诈了谁，要怎样？", en: "What did Zacchaeus say he would do if he had cheated anyone?" }

@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "主后 635 年，唐太宗的时候", en: "AD 635, under Emperor Taizong of the Tang" }
       - { zh: "1807 年，马礼逊来华的时候", en: "1807, when Robert Morrison arrived" }
-      - { zh: "1949 年以后", en: "After 1949" }
+      - { zh: "1949 年以后，改革开放之前", en: "After 1949, before the reform era" }
     answer: 0
     explain: { zh: "碑立于主后 781 年，记载阿罗本在 635 年来到长安。这比基督教传到北欧的一些地方还早。", en: "The stele, erected in AD 781, records that Alopen reached Chang'an in 635. This is earlier than Christianity reached some parts of northern Europe." }
   - q: { zh: "按皮尤研究中心 2011 年的报告，大约多少比例的基督徒住在南半球的发展中地区？", en: "According to the Pew Research Center's 2011 report, about what share of Christians live in the Global South?" }

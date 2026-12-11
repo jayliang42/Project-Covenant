@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "下面哪一项是各传统都共同相信的？", en: "Which of these do all the traditions hold in common?" }
     options:
-      - { zh: "信徒会在大灾难以前被提", en: "Believers will be raptured before the tribulation" }
+      - { zh: "信徒会在七年大灾难以前被提", en: "Believers will be raptured before the seven-year tribulation" }
       - { zh: "基督要可见地再来，死人复活，神审判", en: "Christ's visible return, resurrection and judgment" }
-      - { zh: "千禧年是字面上的一千年", en: "The millennium is a literal thousand years" }
+      - { zh: "千禧年是字面上的一千年，在地上", en: "The millennium is a literal thousand years on earth" }
     answer: 1
     explain: { zh: "《尼西亚信经》说：“他将来必有荣耀再来，审判活人死人，他的国度永无穷尽。”其余的问题，各传统看法不同。", en: "The Nicene Creed says, “He will come again in glory to judge the living and the dead, and his kingdom will have no end.” On the other questions the traditions differ." }
   - q: { zh: "“时代论”和“大灾难前被提”的看法主要是从什么时候开始流行的？", en: "When did dispensationalism and the pre-tribulation rapture mainly begin to spread?" }

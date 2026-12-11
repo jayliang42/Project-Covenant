@@ -34,8 +34,8 @@ check:
   - q: { zh: "保罗归信以前在做什么？", en: "What was Paul doing before his conversion?" }
     options:
       - { zh: "他是热心的法利赛人，逼迫教会", en: "He was a zealous Pharisee who persecuted the church" }
-      - { zh: "他是耶稣的十二门徒之一", en: "He was one of Jesus' twelve disciples" }
-      - { zh: "他是罗马的巡抚", en: "He was a Roman governor" }
+      - { zh: "他是耶稣在加利利拣选的十二门徒之一", en: "He was one of the twelve disciples Jesus chose in Galilee" }
+      - { zh: "他是罗马派到犹太的巡抚", en: "He was the governor Rome sent to Judea" }
     answer: 0
     explain: { zh: "保罗自己说，他从前“极力逼迫残害神的教会”（加 1:13）。《使徒行传》记载，司提反被石头打死的时候，他也在场。", en: "Paul himself says he once persecuted “the assembly of God and ravaged it” (Galatians 1:13). Acts records that he was present when Stephen was stoned." }
   - q: { zh: "新约里有几卷书信署名保罗？", en: "How many New Testament letters bear Paul's name?" }

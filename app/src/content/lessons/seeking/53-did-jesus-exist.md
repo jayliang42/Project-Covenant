@@ -29,8 +29,8 @@ check:
   - q: { zh: "哪两件关于耶稣的事几乎得到所有学者的认同？", en: "Which two events in Jesus' life have almost universal assent among scholars?" }
     options:
       - { zh: "受约翰的洗，在彼拉多手下被钉十字架", en: "His baptism by John and his crucifixion under Pilate" }
-      - { zh: "在伯利恒出生，在埃及长大", en: "His birth in Bethlehem and his upbringing in Egypt" }
-      - { zh: "在罗马城讲道，在雅典城去世", en: "Preaching in the city of Rome and dying in Athens" }
+      - { zh: "在伯利恒出生，在埃及一直长大成人", en: "His birth in Bethlehem and his upbringing in Egypt" }
+      - { zh: "在罗马城讲道多年，后来在雅典城去世", en: "Preaching in the city of Rome and dying in Athens" }
     answer: 0
     explain: { zh: "维基百科说，只有这两件事几乎得到普遍的认同。", en: "Wikipedia says only these two events have almost universal assent." }
   - q: { zh: "约瑟夫在《犹太古史》哪一段提到“称为基督的耶稣的兄弟，名叫雅各”？", en: "Where in the Antiquities does Josephus mention “the brother of Jesus, who was called Christ, whose name was James”?" }

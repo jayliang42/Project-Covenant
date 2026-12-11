@@ -33,8 +33,8 @@ reflect:
 check:
   - q: { zh: "克理威廉 1792 年的小册子主要主张什么？", en: "What was the main argument of William Carey's 1792 pamphlet?" }
     options:
-      - { zh: "差会应当由国家资助", en: "Mission agencies should be state-funded" }
-      - { zh: "传福音以前先要改革英国教会", en: "Reform England's church before mission" }
+      - { zh: "差会应当由国家出钱资助", en: "Mission agencies should be paid for by the state" }
+      - { zh: "向外传福音以前，先要改革英国教会", en: "Reform England's church before taking the gospel abroad" }
       - { zh: "使万民作门徒的吩咐今天仍然有效", en: "The command to make disciples of all nations still binds" }
     answer: 2
     explain: { zh: "当时一些人认为，大使命只是给使徒的。克理反驳这种看法，同年就成立了浸信会差会，第二年他自己去了印度。", en: "Some at the time thought the Great Commission was given only to the apostles. Carey rebutted this, the Baptist Missionary Society was founded that same year, and the next year he went to India himself." }

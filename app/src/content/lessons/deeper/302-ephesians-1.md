@@ -40,8 +40,8 @@ check:
   - q: { zh: "第 3 到 14 节反复出现的一句话是什么？", en: "Which phrase keeps returning in verses 3 to 14?" }
     options:
       - { zh: "在基督里（在他里面）", en: "In Christ (in him)" }
-      - { zh: "在律法以下", en: "Under the law" }
-      - { zh: "在圣殿里", en: "In the temple" }
+      - { zh: "在律法以下（守律法的人）", en: "Under the law (those who keep it)" }
+      - { zh: "在圣殿里（在祭坛前）", en: "In the temple (before the altar)" }
     answer: 0
     explain: { zh: "这一段的每一样福气都和“在基督里”连在一起，这是全段的线索。", en: "Every blessing in the passage is tied to being in Christ. That phrase is its thread." }
   - q: { zh: "保罗说圣灵是“我们得基业的凭据”。这个说法的意思最接近哪一项？", en: "Paul calls the Spirit “a pledge of our inheritance.” Which meaning is closest?" }

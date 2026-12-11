@@ -34,8 +34,8 @@ check:
   - q: { zh: "预备分享时，本课建议第一步做什么？", en: "What does this lesson suggest as the first step in preparing a talk?" }
     options:
       - { zh: "反复读经文，弄明白它原来的意思", en: "Read the passage until you understand its meaning" }
-      - { zh: "先找几个能吸引人的故事", en: "Find some engaging stories first" }
-      - { zh: "先查别人讲过的讲章", en: "Look up others' sermons first" }
+      - { zh: "先找几个能吸引人的故事和笑话", en: "Find some engaging stories and jokes first" }
+      - { zh: "先上网查别人讲过的讲章", en: "Look up others' sermons online first" }
     answer: 0
     explain: { zh: "尼希米记 8:8 说，利未人“清清楚楚地念神的律法书，讲明意思，使百姓明白所念的”。先明白，才能讲明。", en: "Nehemiah 8:8 says they “read in the book... distinctly; and they gave the sense, so that they understood the reading.” You need to understand before you can explain." }
   - q: { zh: "下面哪一种是本课提到的常见毛病？", en: "Which of these is a common fault mentioned in this lesson?" }

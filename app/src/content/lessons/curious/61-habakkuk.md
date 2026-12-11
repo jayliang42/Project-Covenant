@@ -36,7 +36,7 @@ check:
   - q: { zh: "“义人因信得生”这句话在新约里被谁引用？", en: "Who quotes “the righteous will live by faith” in the New Testament?" }
     options:
       - { zh: "保罗和希伯来书的作者", en: "Paul and the writer of Hebrews" }
-      - { zh: "彼得和约翰", en: "Peter and John" }
+      - { zh: "彼得和约翰在书信里", en: "Peter and John in their letters" }
       - { zh: "耶稣在登山宝训中", en: "Jesus in the Sermon on the Mount" }
     answer: 0
     explain: { zh: "哈巴谷书 2:4 的这句话在新约被引用三次：罗马书 1:17、加拉太书 3:11 和希伯来书 10:38。宗教改革时期，马丁·路德特别看重罗马书 1:17 这句。", en: "Habakkuk 2:4 is quoted three times in the New Testament: Romans 1:17, Galatians 3:11 and Hebrews 10:38. During the Reformation Martin Luther gave Romans 1:17 special weight." }

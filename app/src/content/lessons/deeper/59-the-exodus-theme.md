@@ -34,15 +34,15 @@ check:
   - q: { zh: "在出埃及的故事里，神先做什么，然后才在西奈山颁布律法？", en: "In the exodus story, what does God do first, before giving the law at Sinai?" }
     options:
       - { zh: "先救以色列人脱离埃及的奴役", en: "He first rescues Israel from slavery in Egypt" }
-      - { zh: "先要求他们守全部的律法", en: "He first requires them to keep the whole law" }
-      - { zh: "先让他们建圣殿", en: "He first has them build the temple" }
+      - { zh: "先要求他们守全部的律法，才救他们", en: "He first requires them to keep the whole law, then rescues them" }
+      - { zh: "先让他们在埃及为他建圣殿", en: "He first has them build him a temple in Egypt" }
     answer: 0
     explain: { zh: "十诫开头就说：“我是耶和华你的神，曾将你从埃及地为奴之家领出来”（出 20:2）。先有救赎，后有顺服的生活。", en: "The Ten Commandments begin, “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage” (Exodus 20:2). Redemption comes first, then a life of obedience." }
   - q: { zh: "保罗怎样把逾越节和基督连起来？", en: "How does Paul connect the Passover with Christ?" }
     options:
       - { zh: "“我们逾越节的羔羊基督已经被杀献祭了”", en: "“Christ, our Passover, has been sacrificed in our place”" }
-      - { zh: "他说基督徒必须每年守逾越节", en: "He says Christians must keep the Passover every year" }
-      - { zh: "他在书信里没有提到逾越节", en: "He never mentions the Passover in his letters" }
+      - { zh: "他说外邦基督徒也必须每年守逾越节", en: "He says Gentile Christians must also keep the Passover every year" }
+      - { zh: "他在所有书信里都没有提到逾越节", en: "He never mentions the Passover in any of his letters" }
     answer: 0
     explain: { zh: "这是哥林多前书 5:7。耶稣也是在逾越节的晚餐上设立圣餐的。", en: "This is 1 Corinthians 5:7. Jesus also instituted the Lord's Supper at a Passover meal." }
 further:

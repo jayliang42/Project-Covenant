@@ -40,8 +40,8 @@ check:
     explain: { zh: "这句话和希伯来文的神名“耶和华”相关，表明神不依靠任何别的而存在。耶稣说“还没有亚伯拉罕就有了我”（约 8:58），用的是同样的说法。", en: "This saying is linked to the Hebrew divine name Yahweh and shows that God exists without depending on anything else. Jesus uses the same expression when he says, “before Abraham came into existence, I AM” (John 8:58)." }
   - q: { zh: "关于出埃及的年代，下面哪一项准确？", en: "Which statement about the date of the exodus is accurate?" }
     options:
-      - { zh: "学者都一致同意定在主前 1446 年", en: "Scholars all agree on 1446 BC" }
-      - { zh: "学者都一致同意定在主前 1250 年", en: "Scholars all agree on 1250 BC" }
+      - { zh: "学者都一致同意，出埃及定在主前 1446 年", en: "Scholars all agree the exodus was in 1446 BC" }
+      - { zh: "学者都一致同意，出埃及定在主前 1250 年", en: "Scholars all agree the exodus was in 1250 BC" }
       - { zh: "有早期说和晚期说，也有人认为无法确定", en: "Early and late dates are proposed; some think it cannot be fixed" }
     answer: 2
     explain: { zh: "早期说根据列王纪上 6:1 推算；晚期说根据出埃及记 1:11 的兰塞城和考古资料。主前 1208 年前后的麦伦普塔石碑已经提到迦南有“以色列”。", en: "The early date is reckoned from 1 Kings 6:1. The late date draws on the city of Rameses in Exodus 1:11 and on archaeology. The Merneptah Stele of about 1208 BC already mentions “Israel” in Canaan." }

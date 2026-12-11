@@ -33,7 +33,7 @@ reflect:
 check:
   - q: { zh: "耶稣受洗的时候，圣经怎样描写父、子、圣灵？", en: "At Jesus' baptism, how does the Bible describe the Father, the Son, and the Spirit?" }
     options:
-      - { zh: "只有耶稣一个人在场", en: "Only Jesus is present" }
+      - { zh: "只有耶稣一个人在场，父和圣灵都没有出现", en: "Only Jesus is present; neither the Father nor the Spirit appears" }
       - { zh: "子在水中受洗，圣灵像鸽子降下，父从天上说话", en: "The Son is baptized, the Spirit descends like a dove, and the Father speaks from heaven" }
       - { zh: "三者轮流出现，先是父，再是子，最后是圣灵", en: "They appear one after another: first the Father, then the Son, then the Spirit" }
     answer: 1

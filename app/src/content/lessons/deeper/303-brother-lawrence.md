@@ -33,9 +33,9 @@ reflect:
 check:
   - q: { zh: "劳伦斯弟兄在修道院里主要做什么工作？", en: "What work did Brother Lawrence mainly do in the monastery?" }
     options:
-      - { zh: "修道院花园的园丁", en: "Gardening for the monastery" }
+      - { zh: "在修道院花园里当园丁", en: "Working as the monastery's gardener" }
       - { zh: "厨房的工作，后来修补鞋子", en: "Kitchen work, later mending sandals" }
-      - { zh: "修道院的图书管理", en: "Running the monastery library" }
+      - { zh: "管理修道院的图书和抄本", en: "Running the monastery's library and manuscripts" }
     answer: 1
     explain: { zh: "他是一位平信徒修士，主要在厨房工作；后来腿疾加重，改做修鞋的活。", en: "He was a lay brother who worked mainly in the kitchen; when his leg grew worse, he was given sandal repair." }
   - q: { zh: "《与神同在》这本书是怎样来的？", en: "How did The Practice of the Presence of God come about?" }

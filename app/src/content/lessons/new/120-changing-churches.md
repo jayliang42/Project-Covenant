@@ -35,8 +35,8 @@ check:
     explain: { zh: "以弗所书 4:2-3 说，凡事谦虚、温柔、忍耐，用爱心互相宽容，用和平彼此联络，竭力保守圣灵所赐合而为一的心。就算换教会，也要尽量和平地离开。", en: "Ephesians 4:2-3: with humility, gentleness and patience, bearing with one another in love, make every effort to keep the unity of the Spirit in the bond of peace. Even when changing churches, leave in peace if possible." }
   - q: { zh: "约翰三书里的丢特腓做了什么？", en: "What did Diotrephes do in 3 John?" }
     options:
-      - { zh: "谦卑地接待所有来访的人", en: "Welcomed all visitors humbly" }
-      - { zh: "为了保护教会而舍命", en: "Died protecting the church" }
+      - { zh: "谦卑地接待所有来访的弟兄和客旅", en: "Welcomed all visiting brothers and strangers humbly" }
+      - { zh: "为了保护教会，在逼迫中舍命", en: "Gave his life protecting the church under persecution" }
       - { zh: "好为首，把接待弟兄的人赶出教会", en: "Loved to be first and expelled those who welcomed brothers" }
     answer: 2
     explain: { zh: "约翰三书 9-10 节说，丢特腓好为首，不接待使徒，用恶言妄论他们，自己不接待弟兄，有人愿意接待，他就禁止，并且把那人赶出教会。这是滥用权力的例子。", en: "3 John 9-10: Diotrephes loved to be first, refused the apostles, slandered them, would not welcome the brothers, stopped those who wanted to, and put them out of the church. It is an example of abused authority." }

@@ -29,7 +29,7 @@ check:
   - q: { zh: "以赛亚看见的撒拉弗彼此呼喊什么？", en: "What did the seraphim call out to one another in Isaiah's vision?" }
     options:
       - { zh: "哈利路亚！赞美耶和华", en: "Hallelujah! Praise Yahweh" }
-      - { zh: "以色列啊，你要听", en: "Hear, Israel" }
+      - { zh: "以色列啊，你要听！耶和华我们神是独一的主", en: "Hear, Israel: Yahweh is our God. Yahweh is one" }
       - { zh: "圣哉！圣哉！圣哉！万军之耶和华", en: "Holy, holy, holy is Yahweh of Armies" }
     answer: 2
     explain: { zh: "以赛亚看见撒拉弗彼此呼喊：“圣哉！圣哉！圣哉！万军之耶和华；他的荣光充满全地”（赛 6:3）。以赛亚就说：“祸哉！我灭亡了，因为我是嘴唇不洁的人”（6:5）。神的圣洁让人看见自己的不洁。", en: "Isaiah saw seraphim calling, “Holy, holy, holy, is Yahweh of Armies! The whole earth is full of his glory!” (Isaiah 6:3). Isaiah cried, “Woe is me! For I am undone, because I am a man of unclean lips” (6:5). God's holiness exposes human uncleanness." }

@@ -34,8 +34,8 @@ check:
   - q: { zh: "腓立比书 2:12-13 怎样描述人的努力和神的工作？", en: "How does Philippians 2:12-13 describe human effort and God's work?" }
     options:
       - { zh: "人要做成得救的工夫，因为是神在人心里运行", en: "Work out salvation, for God works in you" }
-      - { zh: "人什么都不用做，神会全部替人做好", en: "People do nothing; God does everything" }
-      - { zh: "人靠自己的努力，可以赚得救恩", en: "People earn salvation by effort" }
+      - { zh: "人什么都不用做，神会把一切全部替人做好", en: "People need do nothing; God does it all for them" }
+      - { zh: "人靠自己不断的努力，可以赚得救恩", en: "People earn salvation by constant effort" }
     answer: 0
     explain: { zh: "保罗把两样放在一起：人要认真操练，而这份愿意和能力是神给的。", en: "Paul puts the two together: people are to train in earnest, and the will and power to do so come from God." }
   - q: { zh: "加拉太书 5 章说“果子”，没有说“果子们”。这提醒我们什么？", en: "Galatians 5 says “fruit,” not “fruits.” What does this remind us of?" }

@@ -44,7 +44,7 @@ For every lesson:<br>
 
 - The summary has at most 60 Chinese characters (65 outside chapter-reading lessons) and holds no quotation.<br>摘要不超过 60 个汉字（逐章读经以外的课 65 个），不含引文。
 - A quiz explanation says why in at least 15 Chinese characters; a bare reference is not enough.<br>测验的解释用不少于 15 个汉字说明为什么，只写出处不算。
-- The right answer is not much longer than the wrong ones: at most 1.5 times their average length, or under four characters longer.<br>正确答案不比错误选项长很多：不超过它们平均长度的 1.5 倍，或者只长不到 4 个字。
+- The right answer is not much longer than the wrong ones: at most 1.35 times their average length, or under three characters longer.<br>正确答案不比错误选项长很多：不超过它们平均长度的 1.35 倍，或者只长不到 3 个字。
 - `order`, `match` and `cloze` questions have the fields they need.<br>`order`、`match`、`cloze` 三种题的字段齐全。
 
 How the numbers are counted: only Chinese characters count. The Chinese half of each line is the text before `<br>`. A quotation is the text inside “ ” that holds six or more Chinese characters. Explanation is the body minus quotations.<br>

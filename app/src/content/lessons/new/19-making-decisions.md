@@ -34,15 +34,15 @@ check:
   - q: { zh: "雅各书 1:5 说，缺少智慧的人应当怎样做？", en: "According to James 1:5, what should a person who lacks wisdom do?" }
     options:
       - { zh: "求神，神厚赐与众人，也不斥责人", en: "Ask God, who gives to all liberally and without reproach" }
-      - { zh: "等一个特别的梦或记号", en: "Wait for a special dream or sign" }
-      - { zh: "随着自己的感觉去行", en: "Go by whatever feels right" }
+      - { zh: "先等神给一个特别的梦或记号", en: "First wait for God to send a special dream or sign" }
+      - { zh: "怎样觉得对，就随着自己的感觉去行", en: "Simply go by whatever feels right to you" }
     answer: 0
     explain: { zh: "圣经直接应许神会把智慧赐给求的人。神给智慧，常常是借着他的话、别人的建议和对情况的了解。", en: "Scripture directly promises that God gives wisdom to those who ask. God often gives it through his word, the advice of others, and a clear view of the situation." }
   - q: { zh: "箴言 15:22 对做计划的人说了什么？", en: "What does Proverbs 15:22 say to people making plans?" }
     options:
       - { zh: "不先商议，所谋无效；谋士众多，所谋乃成", en: "Plans fail without counsel; with many advisers they succeed" }
-      - { zh: "计划越保密越好，不必告诉别人", en: "Keep plans secret from others" }
-      - { zh: "做计划表明人缺少信心", en: "Planning shows a lack of faith" }
+      - { zh: "计划越保密越好，不必告诉任何别人", en: "Keep plans as secret as possible; tell no one" }
+      - { zh: "事先做计划表明人缺少信心", en: "Planning ahead shows a lack of faith" }
     answer: 0
     explain: { zh: "圣经鼓励人向别人请教。成熟的信徒、了解你的家人和有经验的人，都可能看到你没有看到的地方。", en: "Scripture encourages people to seek advice. Mature believers, family who know you, and people with experience may see what you have missed." }
 further:

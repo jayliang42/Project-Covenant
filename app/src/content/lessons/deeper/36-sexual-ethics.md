@@ -33,16 +33,16 @@ reflect:
 check:
   - q: { zh: "关于避孕，下面哪一项准确？", en: "Which statement about contraception is accurate?" }
     options:
-      - { zh: "所有教会都反对任何形式的避孕", en: "All churches oppose every form of contraception" }
-      - { zh: "所有教会都接受任何形式的避孕", en: "All churches accept every form of contraception" }
+      - { zh: "所有教会都一致反对任何形式的避孕", en: "All churches agree in opposing every form of contraception" }
+      - { zh: "所有教会都一致接受任何形式的避孕", en: "All churches agree in accepting every form of contraception" }
       - { zh: "天主教只接受自然方法，多数新教教会接受避孕", en: "Catholics accept only natural methods; most Protestant churches accept contraception" }
     answer: 2
     explain: { zh: "1930 年圣公会的兰柏会议是最早有条件接受避孕的大型教会会议之一。各教会都反对堕胎。", en: "The Anglican Lambeth Conference of 1930 was among the first large church gatherings to accept contraception under conditions. All the churches oppose abortion." }
   - q: { zh: "关于同性关系，下面哪一项准确描述了今天的情况？", en: "Which statement accurately describes the situation today regarding same-sex relationships?" }
     options:
       - { zh: "多数教会坚持一男一女，一些主流新教教会已改变", en: "Most hold to man-and-woman marriage; some mainline churches have changed" }
-      - { zh: "所有新教教会都已为同性伴侣证婚", en: "All Protestant churches now marry same-sex couples" }
-      - { zh: "只有天主教和东正教还坚持传统立场", en: "Only Catholics and Orthodox keep the traditional view" }
+      - { zh: "所有新教教会现在都已经为同性伴侣证婚", en: "Every Protestant church now marries same-sex couples" }
+      - { zh: "只有天主教和东正教还在坚持传统的立场", en: "Only the Catholic and Orthodox churches still keep the traditional view" }
     answer: 0
     explain: { zh: "这个问题在一些宗派里造成了分裂，例如 2019 年以后约有 7600 间美国的联合卫理公会堂会离开了宗派。天主教和东正教也都教导，要尊重和关怀有同性倾向的人。", en: "The question has divided some denominations: after 2019, for example, about 7,600 U.S. United Methodist congregations left the denomination. The Catholic and Orthodox churches also teach that people with same-sex attraction are to be treated with respect and care." }
 further:

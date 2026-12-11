@@ -28,9 +28,9 @@ reflect:
 check:
   - q: { zh: "耶稣对西门和安得烈说了什么？", en: "What did Jesus say to Simon and Andrew?" }
     options:
-      - { zh: "你们回去补网，明天再来", en: "Go mend your nets and come tomorrow" }
+      - { zh: "你们先回去补网，明天早上再来", en: "Go and mend your nets first, and come back tomorrow morning" }
       - { zh: "来跟从我，我要叫你们得人如得鱼", en: "Come after me, and I will make you fishers of men" }
-      - { zh: "你们把网撒在船的右边", en: "Cast your net on the right side of the boat" }
+      - { zh: "你们把网撒在船的右边，就必得着", en: "Cast the net on the right side of the boat, and you will find" }
     answer: 1
     explain: { zh: "耶稣在加利利海边看见西门和安得烈撒网，说：“来跟从我，我要叫你们得人如得鱼一样”，他们就立刻舍了网跟从他（可 1:17-18）。“撒在船的右边”是复活后在提比哩亚海边的事（约 21:6）。", en: "By the Sea of Galilee Jesus saw Simon and Andrew casting a net and said, “Come after me, and I will make you into fishers for men,” and immediately they left their nets and followed (Mark 1:17-18). “Cast on the right side” is after the resurrection (John 21:6)." }
   - q: { zh: "众人都找耶稣的时候，耶稣说要做什么？", en: "When everyone was looking for Jesus, what did he say he would do?" }

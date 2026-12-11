@@ -35,9 +35,9 @@ check:
     explain: { zh: "两地的高度相差一千米左右，所以好撒马利亚人比喻里的人是“从耶路撒冷下耶利哥去”（路 10:30）。", en: "The two places differ in height by about a thousand metres, which is why the man in the parable of the good Samaritan was “going down from Jerusalem to Jericho” (Luke 10:30)." }
   - q: { zh: "“秋雨春雨”为什么重要？", en: "Why did “the early rain and the latter rain” matter?" }
     options:
-      - { zh: "节期要按下雨的日子来定", en: "Feasts were set by the rains" }
+      - { zh: "每年的节期要按下雨的日子来定", en: "The yearly feasts were set by when the rain fell" }
       - { zh: "没有大河浇灌，庄稼要靠按时的雨水", en: "With no great river, crops depend on timely rain" }
-      - { zh: "雨水能冲走地里的蝗虫", en: "Rain washes away locusts" }
+      - { zh: "雨水能把地里的蝗虫都冲走", en: "Rain washes the locusts out of the fields" }
     answer: 1
     explain: { zh: "见申命记 11:11-14。秋雨在秋天开始耕种的时候下，春雨在收成以前下。", en: "See Deuteronomy 11:11-14. The early rain came in autumn when ploughing began, and the latter rain came before harvest." }
 sources:
