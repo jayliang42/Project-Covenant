@@ -29,7 +29,7 @@ const d = track.data;
     </div>
   </header>
 
-  <IconSprite names={["check", "book"]} />
+  <IconSprite names={["check", "book", "quiz"]} />
   <ol class="units">
     {track.units.map((unit, ui) => (
       <li class="unit">
@@ -77,7 +77,7 @@ const d = track.data;
           {unit.lessons.filter((l) => l.data.status === 'published').length > 1 && (
             <li class="node review-node">
               <a href={reviewUrl(track.id, unit.id)}>
-                <span class="node-dot"><Icon name="quiz" size={18} /></span>
+                <span class="node-dot"><Icon name="quiz" size={18} sprite /></span>
                 <span class="node-card">
                   <span class="node-text">
                     <strong><T zh="单元回顾" en="Unit review" /></strong>

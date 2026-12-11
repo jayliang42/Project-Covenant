@@ -3,6 +3,7 @@ import AppLayout from '../../layouts/AppLayout.astro';
 import Bi from '../../components/Bi.astro';
 import T from '../../components/T.astro';
 import Icon from '../../components/Icon.astro';
+import IconSprite from '../../components/IconSprite.astro';
 import { loadTracks, lessonUrl, url, type LessonEntry } from '../../lib/content';
 import { BOOKS, buildBookIndex, hasBibleText, type BookIndex } from '../../lib/bible';
 
@@ -22,6 +23,7 @@ const citedChapters = [...entry.cited.keys()].sort((a, z) => a - z);
 const unit = b.slug === 'psalms' ? { zh: '篇', en: 'Psalm' } : { zh: '章', en: 'ch.' };
 ---
 <AppLayout title={`${b.zh} · 按书卷找课`} description={`${b.zh}：导读、逐章读，以及讲到这卷书的课`} back={{ href: url('books/'), label: { zh: '书卷', en: 'Books' } }}>
+  <IconSprite names={["right"]} />
   <article class="lesson book-page">
     <header class="lesson-head">
       <p class="crumbs"><a href={url('books/')}><T zh="按书卷找课" en="Lessons by book" /></a></p>
@@ -39,7 +41,7 @@ const unit = b.slug === 'psalms' ? { zh: '篇', en: 'Psalm' } : { zh: '章', en:
         <h2 class="block-title"><Icon name="book" size={18} /><T zh="先看全貌" en="Start with the whole book" /></h2>
         <ul>
           {[...entry.guides, ...entry.parts].map((l) => (
-            <li><a href={lessonUrl(l)}><span class="further-copy"><strong class="further-label"><Bi text={l.data.title} /></strong><small class="further-why muted"><Bi text={trackTitle(l)} /> · <T zh={`${l.data.minutes} 分钟`} en={`${l.data.minutes} min`} /></small></span><Icon name="right" size={14} /></a></li>
+            <li><a href={lessonUrl(l)}><span class="further-copy"><strong class="further-label"><Bi text={l.data.title} /></strong><small class="further-why muted"><Bi text={trackTitle(l)} /> · <T zh={`${l.data.minutes} 分钟`} en={`${l.data.minutes} min`} /></small></span><Icon name="right" size={14} sprite /></a></li>
           ))}
         </ul>
       </section>
@@ -67,7 +69,7 @@ const unit = b.slug === 'psalms' ? { zh: '篇', en: 'Psalm' } : { zh: '章', en:
       {readingLessons.length > 0 && (
         <div class="further"><ul>
           {readingLessons.map((l) => (
-            <li><a href={lessonUrl(l)} data-lesson-node={l.id}><span class="further-copy"><strong class="further-label"><Bi text={l.data.title} /></strong></span><Icon name="right" size={14} /></a></li>
+            <li><a href={lessonUrl(l)} data-lesson-node={l.id}><span class="further-copy"><strong class="further-label"><Bi text={l.data.title} /></strong></span><Icon name="right" size={14} sprite /></a></li>
           ))}
         </ul></div>
       )}
@@ -81,7 +83,7 @@ const unit = b.slug === 'psalms' ? { zh: '篇', en: 'Psalm' } : { zh: '章', en:
             <h3><T zh={`第 ${c} ${unit.zh}`} en={`${b.slug === 'psalms' ? 'Psalm' : 'Chapter'} ${c}`} /></h3>
             <ul>
               {entry.cited.get(c)!.map((l) => (
-                <li><a href={lessonUrl(l)}><span class="further-copy"><strong class="further-label"><Bi text={l.data.title} /></strong><small class="further-why muted"><Bi text={trackTitle(l)} /></small></span><Icon name="right" size={14} /></a></li>
+                <li><a href={lessonUrl(l)}><span class="further-copy"><strong class="further-label"><Bi text={l.data.title} /></strong><small class="further-why muted"><Bi text={trackTitle(l)} /></small></span><Icon name="right" size={14} sprite /></a></li>
               ))}
             </ul>
           </div>
