@@ -41,3 +41,12 @@ export function loadWordCards() {
   );
   return words;
 }
+
+let people;
+/** People cards in story order: { name, verse, testament, not } from src/data/cards/people.yaml. */
+export function loadPeopleCards() {
+  if (people) return people;
+  const raw = CARDS && existsSync(resolve(CARDS, 'people.yaml')) ? parse(readFileSync(resolve(CARDS, 'people.yaml'), 'utf8')) || [] : [];
+  people = raw.map((e) => ({ name: String(e.name), verse: verse(String(e.verse)), testament: e.testament === 'nt' ? 'nt' : 'ot', not: e.not || [] }));
+  return people;
+}

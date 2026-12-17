@@ -1,0 +1,97 @@
+# People cards: one card per person, in the order of the Bible story.
+# The name and the words that find lessons about the person come from app/src/data/topics.ts (PEOPLE).
+#   verse:     a verse that names the person. It must be a single verse in app/tools/scripture-lock.json,
+#              and its Chinese text must contain the name. The card shows it as written; nothing new is said.
+#   testament: ot or nt, which pack the card goes in.
+#   not:       longer names that contain this one, left out when listing lessons (约拿单 contains 约拿).
+# Names that stand for more than one person in the lessons (雅各, 约瑟, 扫罗, 马利亚, 腓利) have no card.
+# Checked by app/tools/check_cards.py.
+- name: 亚当和夏娃
+  verse: Genesis 3:21
+  testament: ot
+- name: 挪亚
+  verse: Hebrews 11:7
+  testament: ot
+- name: 亚伯拉罕
+  verse: Hebrews 11:8
+  testament: ot
+- name: 撒拉
+  verse: Genesis 21:1
+  testament: ot
+  not: [撒拉弗]
+- name: 以撒
+  verse: Hebrews 11:17
+  testament: ot
+- name: 摩西
+  verse: Deuteronomy 34:10
+  testament: ot
+- name: 约书亚
+  verse: Exodus 24:13
+  testament: ot
+- name: 路得
+  verse: Ruth 1:16
+  testament: ot
+- name: 撒母耳
+  verse: 1 Samuel 3:19
+  testament: ot
+- name: 大卫
+  verse: Matthew 1:6
+  testament: ot
+- name: 所罗门
+  verse: 1 Kings 4:30
+  testament: ot
+- name: 以利亚
+  verse: James 5:17
+  testament: ot
+- name: 以利沙
+  verse: 1 Kings 19:16
+  testament: ot
+- name: 希西家
+  verse: 2 Kings 19:15
+  testament: ot
+- name: 约西亚
+  verse: 2 Kings 22:1
+  testament: ot
+- name: 以赛亚
+  verse: Acts 8:28
+  testament: ot
+- name: 耶利米
+  verse: Jeremiah 36:32
+  testament: ot
+- name: 以西结
+  verse: Ezekiel 1:3
+  testament: ot
+- name: 但以理
+  verse: Daniel 1:8
+  testament: ot
+- name: 约拿
+  verse: Jonah 1:17
+  testament: ot
+  not: [约拿单]
+- name: 以斯帖
+  verse: Esther 2:7
+  testament: ot
+- name: 约伯
+  verse: Job 1:1
+  testament: ot
+- name: 施洗约翰
+  verse: Matthew 11:11
+  testament: nt
+- name: 彼得
+  verse: Acts 10:34
+  testament: nt
+- name: 多马
+  verse: John 20:28
+  testament: nt
+- name: 司提反
+  verse: Acts 6:8
+  testament: nt
+- name: 保罗
+  verse: Acts 13:9
+  testament: nt
+- name: 巴拿巴
+  verse: Acts 14:14
+  testament: nt
+- name: 提摩太
+  verse: Acts 16:1
+  testament: nt

@@ -2,15 +2,19 @@
 // the glossary groups, the 66 books in their groups, and the single verses each unit quotes.
 // Nothing here is written by hand except the short descriptions of each kind of pack.
 import { loadGlossary } from './glossary.mjs';
+import { loadPeopleCards } from './cards.mjs';
+import { PEOPLE } from '../data/topics';
 import { BOOKS, GROUPS } from './bible';
 import { loadTracks, type Text } from './content';
 
-export type PackKind = 'words' | 'books' | 'verses';
+export type PackKind = 'words' | 'books' | 'people' | 'verses';
 /** A verse on a card: the lesson's scripture block, already checked against the two texts. */
 export interface PackVerse { ref: string; refEn: string; zh: string; en?: string; lesson: string }
 /** A Bible book on a card: its group, and the books just before and after it in the canon. */
 export interface PackBook { en: string; zh: string; group: string; prev?: Text; next?: Text }
-export interface PackCard { key: string; verse?: PackVerse; book?: PackBook }
+/** A person on a card: a verse that names them, and the lessons whose titles name them. */
+export interface PackPerson { zh: string; en: string; verse: { ref: string; refEn: string; zh: string; en?: string }; lessons: { id: string; title: Text }[]; more: number }
+export interface PackCard { key: string; verse?: PackVerse; book?: PackBook; person?: PackPerson }
 export interface Pack { id: string; kind: PackKind; title: Text; section: Text; cards: PackCard[] }
 
 export const KIND_TEXT: Record<PackKind, { title: Text; about: Text }> = {
@@ -21,6 +25,10 @@ export const KIND_TEXT: Record<PackKind, { title: Text; about: Text }> = {
   books: {
     title: { zh: '圣经书卷', en: 'Books of the Bible' },
     about: { zh: '66 卷书，按八组分开。卡片问一卷书属于哪一组，或者它后面是哪一卷。', en: 'The 66 books in eight groups. A card asks which group a book belongs to, or which book comes next.' },
+  },
+  people: {
+    title: { zh: '圣经人物', en: 'People in the Bible' },
+    about: { zh: '卡片问你记得这个人的哪些事。背面是一节提到这个人的经文，以及讲到这个人的课。', en: 'A card asks what you remember about a person. The back shows a verse that names them and the lessons about them.' },
   },
   verses: {
     title: { zh: '各单元的经文', en: 'Verses by unit' },
@@ -62,7 +70,27 @@ export function loadPacks(): Promise<Pack[]> {
       });
     }
 
-    for (const t of await loadTracks()) {
+    const tracks = await loadTracks();
+    const lessons = tracks.flatMap((t) => t.path);
+    const people = loadPeopleCards();
+    for (const [testament, title] of [['ot', { zh: '旧约人物', en: 'Old Testament people' }], ['nt', { zh: '新约人物', en: 'New Testament people' }]] as const) {
+      const cards: PackCard[] = [];
+      for (const p of people.filter((x: { testament: string }) => x.testament === testament)) {
+        const listed = PEOPLE.find((x) => x.zh === p.name);
+        if (!listed) continue;
+        const words = listed.match ?? [listed.zh];
+        const names = (t: string) => words.some((w) => (p.not as string[]).reduce((acc: string, x: string) => acc.split(x).join(''), t).includes(w));
+        const about = lessons.filter((l) => names(l.data.title.zh));
+        const slug = listed.en.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
+        cards.push({
+          key: `p:${slug}`,
+          person: { zh: listed.zh, en: listed.en, verse: p.verse, lessons: about.slice(0, 5).map((l) => ({ id: l.id, title: l.data.title })), more: Math.max(0, about.length - 5) },
+        });
+      }
+      if (cards.length) packs.push({ id: `people-${testament}`, kind: 'people', title, section: KIND_TEXT.people.title, cards });
+    }
+
+    for (const t of tracks) {
       for (const u of t.units) {
         const seen = new Map<string, PackCard>();
         for (const l of u.lessons) {

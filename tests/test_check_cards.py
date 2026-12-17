@@ -55,3 +55,35 @@ class WordCardTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PeopleCardTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.saved = check_cards.CARDS
+        check_cards.CARDS = Path(self.tmp.name)
+
+    def tearDown(self):
+        check_cards.CARDS = self.saved
+        self.tmp.cleanup()
+
+    def check(self, text: str) -> list[str]:
+        (check_cards.CARDS / "people.yaml").write_text(text, encoding="utf-8")
+        return check_cards.check_people()
+
+    def test_the_committed_file_passes(self):
+        check_cards.CARDS = self.saved
+        self.assertEqual(check_cards.check_people(), [])
+
+    def test_a_good_entry_passes(self):
+        self.assertEqual(self.check("- name: 路得\n  verse: Ruth 1:16\n  testament: ot\n"), [])
+
+    def test_unknown_name_duplicate_and_testament(self):
+        out = self.check("- name: 无名氏\n  verse: Ruth 1:16\n  testament: ot\n- name: 路得\n  verse: Ruth 1:16\n  testament: ot\n- name: 路得\n  verse: Ruth 1:16\n  testament: old\n")
+        self.assertTrue(any("not a name in PEOPLE" in p for p in out))
+        self.assertTrue(any("listed twice" in p for p in out))
+        self.assertTrue(any("testament must be" in p for p in out))
+
+    def test_verse_must_name_the_person(self):
+        out = self.check("- name: 路得\n  verse: Titus 2:11\n  testament: ot\n")
+        self.assertTrue(any("does not contain 路得" in p for p in out))

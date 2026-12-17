@@ -8,7 +8,12 @@ words.yaml adds an example verse and easy-to-mix-up words to glossary entries:
 - `verse` is a single verse that is in scripture-lock.json, and its Chinese text holds the word;
 - the verse passes the same privacy scan as the lessons' scripture blocks.
 
-Card packs (packs/*.yaml) are checked here too once they exist. Exit status is 1 when a problem is found.
+people.yaml gives a verse to people listed in app/src/data/topics.ts (PEOPLE):
+- every name is in that list, once;
+- `verse` is a single verse in the lock whose Chinese text holds the name (or one of its match words);
+- `testament` is ot or nt.
+
+Exit status is 1 when a problem is found.
 """
 from __future__ import annotations
 
@@ -53,6 +58,66 @@ def glossary_terms() -> dict[str, dict]:
     return terms
 
 
+TOPICS = APP / "src" / "data" / "topics.ts"
+
+
+def people_list() -> dict[str, list[str]]:
+    """PEOPLE in topics.ts: Chinese name -> the words that find lessons about the person."""
+    text = TOPICS.read_text(encoding="utf-8")
+    block = text[text.index("export const PEOPLE"):text.index("];", text.index("export const PEOPLE"))]
+    out: dict[str, list[str]] = {}
+    for m in re.finditer(r"\{ zh: '([^']+)', en: '[^']*'(?:, match: \[([^\]]*)\])? \}", block):
+        out[m.group(1)] = re.findall(r"'([^']+)'", m.group(2)) if m.group(2) else [m.group(1)]
+    return out
+
+
+def load_people() -> list[dict]:
+    path = CARDS / "people.yaml"
+    if not path.exists():
+        return []
+    return yaml.safe_load(path.read_text(encoding="utf-8")) or []
+
+
+def check_people() -> list[str]:
+    out: list[str] = []
+    known = people_list()
+    seen: set[str] = set()
+    for i, entry in enumerate(load_people()):
+        name = (entry or {}).get("name", "")
+        where = f"people.yaml #{i + 1} {name}"
+        if name not in known:
+            out.append(f"{where}: not a name in PEOPLE (app/src/data/topics.ts)")
+            continue
+        if name in seen:
+            out.append(f"{where}: listed twice")
+        seen.add(name)
+        unknown = set(entry) - {"name", "verse", "testament", "not"}
+        if unknown:
+            out.append(f"{where}: unknown fields {sorted(unknown)}")
+        if entry.get("testament") not in ("ot", "nt"):
+            out.append(f"{where}: testament must be ot or nt")
+        ref = entry.get("verse")
+        if not ref:
+            out.append(f"{where}: needs a verse")
+            continue
+        try:
+            en, zh = verse_text(str(ref))
+        except KeyError as e:
+            out.append(f"{where}: not in scripture-lock.json: {e.args[0]}")
+            continue
+        except ValueError as e:
+            out.append(f"{where}: {e}")
+            continue
+        longer = entry.get("not") or []
+        if not any(w in zh.replace(x, "") for w in known[name] for x in longer or [""]):
+            out.append(f"{where}: {ref} does not contain {'/'.join(known[name])}")
+        for lang, text in (("en", en), ("zh", zh)):
+            hits = sorted({f.rule_id for f in privacy_scan(str(ref), text)})
+            if hits:
+                out.append(f"{where}: {ref} ({lang}) trips the privacy scan: {', '.join(hits)}")
+    return out
+
+
 def load_words() -> dict[str, dict]:
     path = CARDS / "words.yaml"
     if not path.exists():
@@ -71,8 +136,9 @@ def verse_text(ref: str) -> tuple[str, str]:
 
 def touch_verses() -> None:
     """Read every card verse once, so `check_lessons.py --update-lock` keeps them in the lock."""
-    for entry in load_words().values():
-        if isinstance(entry, dict) and entry.get("verse"):
+    entries = [e for e in load_words().values() if isinstance(e, dict)] + [e for e in load_people() if isinstance(e, dict)]
+    for entry in entries:
+        if entry.get("verse"):
             try:
                 verse_text(str(entry["verse"]))
             except (KeyError, ValueError):
@@ -124,12 +190,12 @@ def check_words(terms: dict[str, dict]) -> list[str]:
 
 def main() -> int:
     terms = glossary_terms()
-    problems = check_words(terms)
+    problems = check_words(terms) + check_people()
     for p in problems:
         print(p)
     words = load_words()
     print(f"words: {len(words)} entries, {sum(1 for e in words.values() if isinstance(e, dict) and e.get('verse'))} with a verse"
-          f"  problems: {len(problems)}  (scripture from {'sources' if bible.using_sources() else 'lock'})")
+          f"; people: {len(load_people())}  problems: {len(problems)}  (scripture from {'sources' if bible.using_sources() else 'lock'})")
     return 1 if problems else 0
 
 

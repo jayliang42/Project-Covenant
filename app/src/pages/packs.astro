@@ -5,7 +5,7 @@ import { url } from '../lib/content';
 import { loadPacks, KIND_TEXT, type PackKind } from '../lib/packs';
 
 const packs = await loadPacks();
-const kinds: PackKind[] = ['words', 'books', 'verses'];
+const kinds: PackKind[] = ['words', 'books', 'people', 'verses'];
 // Verse packs are listed under their learning path.
 const sections = (kind: PackKind) => {
   const list = packs.filter((p) => p.kind === kind);

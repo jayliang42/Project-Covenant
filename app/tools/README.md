@@ -66,6 +66,9 @@ python3 app/tools/check_cards.py
 The check reports a word that is not in the glossary, an easy-to-mix-up pair listed only one way, and an example verse that is not a single verse in `scripture-lock.json` or whose Chinese text does not contain the word. A one-character word gets no example verse. CI runs this check next to the lesson check.<br>
 检查会报告：词汇表里没有的词；只写了一边的混淆词对；例句不是锁文件里的单独一节，或者和合本那一节里没有这个词。只有一个字的词不配例句。CI 在课程检查后面运行这项检查。
 
+`src/data/cards/people.yaml` gives a verse to people listed in `src/data/topics.ts`. The check reports a name that is not in that list, a name listed twice, and a verse that is not in the lock or does not contain the name.<br>
+`src/data/cards/people.yaml` 给 `src/data/topics.ts` 里列出的人物各配一节经文。检查会报告：名单里没有的名字、重复的名字，以及不在锁文件里或没有提到这个名字的经文。
+
 `check_lessons.py --update-lock` keeps the example verses in the lock, so a card verse stays there even if no lesson cites it.<br>
 `check_lessons.py --update-lock` 会把例句一起留在锁文件里，所以即使没有课引用某节例句，它也不会被删掉。
 

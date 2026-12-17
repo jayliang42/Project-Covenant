@@ -28,7 +28,8 @@ type Term = [string, string, string, string, VerseText | null, string[]];
 const plain = (s = '') => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
 interface Item { key: string; practice: boolean; fresh?: boolean }
 interface PackBook { en: string; zh: string; group: string; prev?: Text; next?: Text }
-interface PackData { id: string; kind: string; title: Text; cards: { key: string; verse?: VerseText & { lesson: string }; book?: PackBook }[] }
+interface PackPerson { zh: string; en: string; verse: VerseText; lessons: { id: string; title: Text }[]; more: number }
+interface PackData { id: string; kind: string; title: Text; cards: { key: string; verse?: VerseText & { lesson: string }; book?: PackBook; person?: PackPerson }[] }
 
 // ---------- reading verses aloud (the browser's own speech, nothing is downloaded) ----------
 const speechLang = () => (store.get().settings.lang === 'en' ? 'en' : 'zh');
@@ -80,6 +81,7 @@ export async function setupTrainer(d: TrainerDeps) {
   for (const p of catalog) for (const k of p.keys) packsOf.set(k, [...(packsOf.get(k) || []), p.id]);
   const verseByRef = new Map<string, VerseText & { lesson: string }>();
   const bookByName = new Map<string, PackBook>();
+  const personByKey = new Map<string, PackPerson>();
   const groups = new Map<string, { title: Text; books: PackBook[] }>();
   const loadedPacks = new Set<string>();
   async function loadPacks(ids: string[]) {
@@ -90,6 +92,7 @@ export async function setupTrainer(d: TrainerDeps) {
       loadedPacks.add(p.id);
       for (const c of p.cards) {
         if (c.verse) verseByRef.set(c.verse.refEn, c.verse);
+        if (c.person) personByKey.set(c.key, c.person);
         if (c.book) {
           bookByName.set(c.book.en, c.book);
           const g = groups.get(c.book.group) || { title: p.title, books: [] };
@@ -121,6 +124,7 @@ export async function setupTrainer(d: TrainerDeps) {
     if (k === 'w') return Boolean(terms[key.slice(2)]);
     if (k === 'v') return Boolean(verseOf(key.slice(2)));
     if (k === 'b') return bookByName.has(key.slice(2));
+    if (k === 'p') return personByKey.has(key);
     if (k === 'q') return lessonById.has(key.slice(2, key.lastIndexOf('#')));
     return false;
   };
@@ -136,7 +140,7 @@ export async function setupTrainer(d: TrainerDeps) {
     const s = store.get();
     // The reader's packs, oldest first, give the new cards; due cards from packs need their pack's file too.
     const started = Object.entries(s.packs).sort((a, b) => a[1].localeCompare(b[1])).map(([id]) => id).filter((id) => catalog.some((p) => p.id === id));
-    const forDue = store.dueCards(s).filter((k) => (store.kindOf(k) === 'v' && !s.saved[k.slice(2)]) || store.kindOf(k) === 'b').map((k) => packsOf.get(k)?.[0]);
+    const forDue = store.dueCards(s).filter((k) => (store.kindOf(k) === 'v' && !s.saved[k.slice(2)]) || ['b', 'p'].includes(store.kindOf(k))).map((k) => packsOf.get(k)?.[0]);
     await loadPacks([...started, ...forDue.filter((x): x is string => Boolean(x))]);
     // New cards take turns between the reader's packs, so one large pack does not hold back the others.
     const lists = started.map((id) => catalog.find((p) => p.id === id)!.keys);
@@ -196,6 +200,22 @@ export async function setupTrainer(d: TrainerDeps) {
             ${example ? `<figure class="trainer-example"><figcaption class="muted small">${ui('例句', 'Example')} · ${bi({ zh: example.ref, en: example.refEn })}</figcaption><blockquote>${bi({ zh: example.zh, en: example.en })}</blockquote></figure>` : ''}
             ${others.length ? `<div class="trainer-confuse"><p class="muted small">${ui('容易和它混淆的词', 'Easy to mix up with')}</p><dl>${others.map((o) => `<dt>${esc(terms[o][0])} · <span lang="en">${esc(terms[o][1])}</span></dt><dd>${bi({ zh: plain(terms[o][2]), en: plain(terms[o][3]) })}</dd>`).join('')}</dl></div>` : ''}
             ${store.struggling(card) ? `<p class="small"><a href="${d.base}glossary/#${esc(id)}">${ui('这个词连着两次没想起来，到词汇表再看一遍', 'Missed twice in a row. Read it again in the glossary')}</a></p>` : ''}
+          </div>`,
+      };
+    }
+    if (kind === 'p') {
+      const p = personByKey.get(key)!;
+      const slug = p.en.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
+      return {
+        kind: { zh: '人物', en: 'Person' },
+        reveal: true,
+        html: `<h2 class="trainer-ask" tabindex="-1">${ui(`“${p.zh}”是谁？你记得哪些事？`, `Who is ${p.en}? What do you remember?`)}</h2>
+          <div class="trainer-back" hidden>
+            <p class="trainer-term"><strong>${esc(p.zh)} · <span lang="en">${esc(p.en)}</span></strong></p>
+            <figure class="trainer-example"><figcaption class="muted small">${bi({ zh: p.verse.ref, en: p.verse.refEn })}</figcaption><blockquote>${bi({ zh: p.verse.zh, en: p.verse.en })}</blockquote></figure>
+            ${p.lessons.length ? `<p class="muted small">${ui('讲到这个人的课', 'Lessons about this person')}</p>
+            <ul class="trainer-lessons">${p.lessons.map((l) => `<li><a href="${d.base}learn/${esc(l.id)}/">${bi(l.title)}</a></li>`).join('')}</ul>
+            ${p.more ? `<p class="small"><a href="${d.base}topics/#${esc(slug)}">${ui(`还有 ${p.more} 课`, `${p.more} more`)}</a></p>` : ''}` : ''}
           </div>`,
       };
     }
