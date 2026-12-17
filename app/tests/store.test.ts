@@ -12,102 +12,231 @@ const mem = new Map<string, string>();
 
 const store = await import('../src/scripts/store.ts');
 
-const day = (n: number) => {
-  const d = new Date();
-  d.setDate(d.getDate() + n);
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-};
+// Time is moved by hand: every test starts on 2027-03-01.
+let now = '2027-03-01';
+store.clock.today = () => now;
+const day = (n: number) => store.addDays(n, '2027-03-01');
+const go = (n: number) => (now = day(n));
+const card = (key: string) => store.get().cards[key];
 
 beforeEach(() => {
+  now = '2027-03-01';
   store.reset();
-  store.update((s) => {
-    s.review = {};
-    s.verses = {};
-  });
 });
 
-test('a right answer comes back after 1, 3, 7 and 21 days, then rests', () => {
-  const key = 'deeper/521-mark-10#0';
-  const gaps = [1, 3, 7, 21];
-  for (let i = 0; i < gaps.length; i++) {
-    store.recordQuiz('deeper/521-mark-10', 0, true);
-    assert.deepEqual(store.get().review![key], { step: i + 1, due: day(gaps[i]) });
+// ---------- the four grades ----------
+
+test('answered right each time it is due, a card comes back after 1, 3, 7 and 21 days, then rests', () => {
+  const key = 'q:deeper/521-mark-10#0';
+  let t = 0;
+  for (const gap of [1, 3, 7, 21]) {
+    store.rate(key, 3);
+    assert.equal(card(key).due, day(t + gap));
+    t += gap;
+    go(t);
   }
-  store.recordQuiz('deeper/521-mark-10', 0, true);
-  assert.equal(store.get().review![key].due, '9999-12-31');
+  store.rate(key, 3);
+  assert.equal(card(key).due, '9999-12-31');
 });
 
-test('a wrong answer starts the question again and brings it back tomorrow', () => {
-  store.recordQuiz('new/50-grief', 1, true);
-  store.recordQuiz('new/50-grief', 1, true);
-  store.recordQuiz('new/50-grief', 1, false);
-  assert.deepEqual(store.get().review!['new/50-grief#1'], { step: 0, due: day(1) });
+test('"not yet" starts the card again tomorrow and counts misses in a row', () => {
+  const key = 'v:John 3:16';
+  store.rate(key, 3);
+  go(1);
+  store.rate(key, 3);
+  go(4);
+  store.rate(key, 1);
+  assert.deepEqual(card(key), { step: 0, due: day(5), last: day(4), miss: 1 });
+  go(5);
+  store.rate(key, 1);
+  assert.equal(card(key).miss, 2);
+  assert.equal(store.struggling(card(key)), true);
+  go(6);
+  store.rate(key, 3);
+  assert.equal(card(key).miss, undefined);
+  // Back on time the day after a miss: one rung, no extra rung for the gap.
+  assert.equal(card(key).step, 1);
 });
 
-test('only questions that are due are offered, oldest first', () => {
+test('"partly" keeps the card on its rung and brings it back after the same gap', () => {
+  const key = 'w:grace';
+  store.rate(key, 3);
+  go(1);
+  store.rate(key, 3);
+  assert.equal(card(key).step, 2);
+  for (const t of [4, 7, 10]) {
+    go(t);
+    store.rate(key, 2);
+    assert.equal(card(key).step, 2);
+    assert.equal(card(key).due, day(t + 3));
+  }
+});
+
+test('"without thinking" climbs two rungs, at most', () => {
+  store.rate('b:Genesis', 4);
+  assert.deepEqual(card('b:Genesis'), { step: 2, due: day(3), last: day(0) });
+  go(3);
+  store.rate('b:Genesis', 4);
+  assert.equal(card('b:Genesis').step, 4);
+  assert.equal(card('b:Genesis').due, day(24));
+});
+
+// ---------- answers outside the schedule ----------
+
+test('answering right again before the card is due does not move it up', () => {
+  const key = 'q:new/50-grief#1';
+  store.recordQuiz('new/50-grief', 1, true);
+  store.recordQuiz('new/50-grief', 1, true);
+  store.recordQuiz('new/50-grief', 1, true);
+  assert.deepEqual(card(key), { step: 1, due: day(1), last: day(0) });
+  store.rate(key, 4);
+  assert.equal(card(key).step, 1);
+});
+
+test('a wrong answer before the card is due still starts it again', () => {
+  const key = 'q:new/50-grief#1';
+  store.rate(key, 3);
+  go(1);
+  store.rate(key, 3);
+  store.rate(key, 1);
+  assert.deepEqual(card(key), { step: 0, due: day(2), last: day(1), miss: 1 });
+});
+
+test('a card answered right long after it was due climbs one rung more', () => {
+  const key = 'v:Psalm 23:1';
+  store.rate(key, 3);
+  go(5);
+  store.rate(key, 3);
+  assert.equal(card(key).step, 3);
+  assert.equal(card(key).due, day(12));
+});
+
+test('a long gap and "without thinking" together still climb only two rungs', () => {
+  const key = 'v:Psalm 23:1';
+  store.rate(key, 3);
+  go(30);
+  store.rate(key, 4);
+  assert.equal(card(key).step, 3);
+});
+
+// ---------- flags and word cards ----------
+
+test('a card marked easy to mix up uses shorter gaps and climbs one rung at a time', () => {
+  const key = 'w:mercy';
+  store.setFlag(key, true);
+  store.rate(key, 4);
+  assert.equal(card(key).step, 1);
+  assert.equal(card(key).due, day(1));
+  go(1);
+  store.rate(key, 3, 'explain');
+  assert.equal(card(key).due, day(2));
+  store.setFlag(key, false);
+  assert.equal(card(key).flag, undefined);
+});
+
+test('a word stops at rung 2 until it has been explained in the reader\'s own words', () => {
+  const key = 'w:grace';
+  store.rate(key, 4);
+  assert.equal(card(key).step, 2);
+  go(3);
+  store.rate(key, 4);
+  assert.equal(card(key).step, 2);
+  go(6);
+  store.rate(key, 3, 'explain');
+  assert.equal(card(key).step, 3);
+  // Other kinds of card are not held back.
+  store.rate('v:John 1:1', 4);
+  assert.equal(card('v:John 1:1').step, 2);
+  store.rate('b:Ruth', 3);
+  go(7);
+  store.rate('b:Ruth', 4);
+  assert.equal(card('b:Ruth').step, 3);
+});
+
+test('a preview shows what each grade would do and saves nothing', () => {
+  store.rate('q:a/b#0', 3);
+  go(1);
+  const before = store.exportJson();
+  assert.equal(store.preview('q:a/b#0', 1).due, day(2));
+  assert.equal(store.preview('q:a/b#0', 2).due, day(2));
+  assert.equal(store.preview('q:a/b#0', 3).due, day(4));
+  assert.equal(store.preview('q:a/b#0', 4).due, day(8));
+  assert.equal(store.exportJson(), before);
+});
+
+// ---------- what is due ----------
+
+test('due cards come flagged first, then oldest first, and can be asked for by kind', () => {
   store.update((s) => {
-    s.review = {
-      'a#0': { step: 1, due: day(-2) },
-      'b#0': { step: 1, due: day(3) },
-      'c#0': { step: 2, due: day(-5) },
-      'd#0': { step: 1, due: day(0) },
+    s.cards = {
+      'q:a#0': { step: 1, due: day(-2) },
+      'q:b#0': { step: 1, due: day(3) },
+      'w:faith': { step: 2, due: day(-5) },
+      'v:John 3:16': { step: 1, due: day(0), flag: true },
+      'q:d#0': { step: 1, due: day(0) },
     };
   });
-  assert.deepEqual(store.dueQuestions(), ['c#0', 'a#0', 'd#0']);
+  assert.deepEqual(store.dueCards(), ['v:John 3:16', 'w:faith', 'q:a#0', 'q:d#0']);
+  assert.deepEqual(store.dueCards(undefined, undefined, 'q'), ['q:a#0', 'q:d#0']);
 });
 
-test('a saved verse is due the next day and follows the same gaps', () => {
-  store.toggleVerse({ ref: '约 3:16', refEn: 'John 3:16', zh: '神爱世人', lesson: 'curious/01' });
-  assert.equal(store.get().verses!['John 3:16'].due, day(1));
-  store.recordVerse('John 3:16', true);
-  assert.equal(store.get().verses!['John 3:16'].due, day(1));
-  store.recordVerse('John 3:16', true);
-  assert.equal(store.get().verses!['John 3:16'].due, day(3));
-  store.toggleVerse({ ref: '约 3:16', refEn: 'John 3:16', zh: '神爱世人', lesson: 'curious/01' });
-  assert.equal(store.get().verses!['John 3:16'], undefined);
+test('a card is remembered from rung 3, and a course counts its remembered questions', () => {
+  assert.equal(store.cardState(undefined), 'new');
+  assert.equal(store.cardState({ due: day(1), step: 0, queued: true }), 'new');
+  store.recordQuiz('c/m', 0, true);
+  go(1);
+  store.recordQuiz('c/m', 0, true);
+  assert.equal(store.cardState(card('q:c/m#0')), 'learning');
+  go(4);
+  store.recordQuiz('c/m', 0, true);
+  assert.equal(store.cardState(card('q:c/m#0')), 'remembered');
+  store.setComplete('c/m', true, 1);
+  store.setComplete('c/n', true, 2);
+  assert.deepEqual(store.mastery(['c/m', 'c/n', 'c/o']), { read: 2, remembered: 1 });
 });
 
-test('a backup made before review existed still imports, and keeps settings whole', () => {
-  store.importJson(JSON.stringify({ v: 1, completed: { 'new/01-start': '2026-01-01T00:00:00.000Z' }, days: ['2026-01-01'], settings: { lang: 'en' } }));
-  const s = store.get();
-  assert.equal(Object.keys(s.completed).length, 1);
-  assert.deepEqual(s.notes, {});
-  assert.equal(s.settings.lang, 'en');
-  assert.equal(s.settings.theme, 'system');
-  assert.throws(() => store.importJson('{"v":2}'));
-});
+// ---------- lessons, words and verses ----------
 
-test('export and import give back the same state', () => {
-  store.setComplete('new/01-start', true);
-  store.setNote('new/01-start', '一条笔记');
-  store.recordQuiz('new/01-start', 0, true);
-  const saved = store.exportJson();
-  store.reset();
-  assert.equal(Object.keys(store.get().completed).length, 0);
-  store.importJson(saved);
-  assert.equal(store.exportJson(), saved);
-});
-
-test('completing a lesson queues its unanswered questions for tomorrow; undoing takes them back', () => {
+test('completing a lesson queues its unanswered questions and words for tomorrow; undoing takes them back', () => {
   store.recordQuiz('deeper/260-psalm-1', 1, true);
-  const answered = store.get().review!['deeper/260-psalm-1#1'];
-  assert.equal(store.setComplete('deeper/260-psalm-1', true, 4), 3);
-  const r = store.get().review!;
-  for (const i of [0, 2, 3]) assert.deepEqual(r[`deeper/260-psalm-1#${i}`], { due: day(1), step: 0, queued: true });
-  assert.deepEqual(r['deeper/260-psalm-1#1'], answered);
+  const answered = card('q:deeper/260-psalm-1#1');
+  assert.equal(store.setComplete('deeper/260-psalm-1', true, 4, ['psalm', 'grace']), 3);
+  for (const i of [0, 2, 3]) assert.deepEqual(card(`q:deeper/260-psalm-1#${i}`), { step: 0, due: day(1), queued: true });
+  assert.deepEqual(card('q:deeper/260-psalm-1#1'), answered);
+  assert.deepEqual(card('w:psalm'), { step: 0, due: day(1), queued: true, from: 'deeper/260-psalm-1' });
+  store.rate('w:grace', 3);
   store.setComplete('deeper/260-psalm-1', false, 4);
-  assert.deepEqual(Object.keys(store.get().review!), ['deeper/260-psalm-1#1']);
+  assert.deepEqual(Object.keys(store.get().cards).sort(), ['q:deeper/260-psalm-1#1', 'w:grace']);
 });
 
-test('a queued question that is answered becomes an ordinary record', () => {
+test('a word already brought in by another lesson keeps its first lesson', () => {
+  store.setComplete('e/w', true, 0, ['faith']);
+  store.setComplete('e/v', true, 0, ['faith', 'church']);
+  assert.equal(card('w:faith').from, 'e/w');
+  assert.equal(card('w:church').from, 'e/v');
+});
+
+test('a queued question answered the same day counts as new and climbs', () => {
   store.setComplete('new/50-grief', true, 2);
   store.recordQuiz('new/50-grief', 0, true);
-  assert.deepEqual(store.get().review!['new/50-grief#0'], { step: 1, due: day(1) });
-  store.setComplete('new/50-grief', false, 2);
-  assert.deepEqual(Object.keys(store.get().review!), ['new/50-grief#0']);
+  assert.deepEqual(card('q:new/50-grief#0'), { step: 1, due: day(1), last: day(0) });
 });
 
-test('when a lesson quiz changes, only that lesson loses its old records, and a read lesson is queued again', () => {
+test('a saved verse is due the next day; removing it removes its card', () => {
+  store.toggleVerse({ ref: '约 3:16', refEn: 'John 3:16', zh: '神爱世人', lesson: 'curious/01' });
+  assert.equal(store.get().saved['John 3:16'].added, day(0));
+  assert.deepEqual(card('v:John 3:16'), { step: 0, due: day(1), queued: true });
+  go(1);
+  store.rate('v:John 3:16', 3);
+  assert.equal(card('v:John 3:16').due, day(2));
+  store.toggleVerse({ ref: '约 3:16', refEn: 'John 3:16', zh: '神爱世人', lesson: 'curious/01' });
+  assert.equal(store.get().saved['John 3:16'], undefined);
+  assert.equal(card('v:John 3:16'), undefined);
+});
+
+// ---------- quiz versions ----------
+
+test('when a lesson quiz changes, only that lesson loses its question cards, and a read lesson is queued again', () => {
   store.setQuizInfo({ 'a/x': { count: 2, version: 'v1' }, 'a/y': { count: 1, version: 'w1' } });
   store.recordQuiz('a/x', 0, true);
   store.recordQuiz('a/x', 1, true);
@@ -115,44 +244,42 @@ test('when a lesson quiz changes, only that lesson loses its old records, and a 
   store.setComplete('a/x', true, 2);
   assert.deepEqual(store.setQuizInfo({ 'a/x': { count: 3, version: 'v1' }, 'a/y': { count: 1, version: 'w1' } }), []);
   assert.deepEqual(store.setQuizInfo({ 'a/x': { count: 3, version: 'v2' }, 'a/y': { count: 1, version: 'w1' } }), ['a/x']);
-  const r = store.get().review!;
-  for (const i of [0, 1, 2]) assert.deepEqual(r[`a/x#${i}`], { due: day(1), step: 0, queued: true });
-  assert.deepEqual(r['a/y#0'], { step: 1, due: day(1) });
-  assert.equal(store.get().quiz!['a/x'], 'v2');
+  for (const i of [0, 1, 2]) assert.deepEqual(card(`q:a/x#${i}`), { step: 0, due: day(1), queued: true });
+  assert.equal(card('q:a/y#0').step, 1);
+  assert.equal(store.get().quiz['a/x'], 'v2');
 });
 
-test('records saved before version codes existed are treated as old once', () => {
-  store.update((s) => {
-    s.review = { 'b/z#0': { step: 2, due: day(3) } };
-    delete s.quiz;
-  });
-  assert.deepEqual(store.setQuizInfo({ 'b/z': { count: 1, version: 'k' } }), ['b/z']);
-  assert.deepEqual(store.get().review, {});
-  assert.deepEqual(store.setQuizInfo({ 'b/z': { count: 1, version: 'k' } }), []);
+// ---------- saving, backups and the old format ----------
+
+test('export and import give back the same state', () => {
+  store.setComplete('new/01-start', true);
+  store.setNote('new/01-start', '一条笔记');
+  store.recordQuiz('new/01-start', 0, true);
+  store.setFlag('w:grace', true);
+  const saved = store.exportJson();
+  store.reset();
+  assert.equal(Object.keys(store.get().completed).length, 0);
+  store.importJson(saved);
+  assert.equal(store.exportJson(), saved);
 });
 
-test('a question is remembered after three right answers in a row', () => {
-  assert.equal(store.questionState(undefined), 'new');
-  assert.equal(store.questionState({ due: day(1), step: 0, queued: true }), 'new');
-  for (let i = 0; i < 2; i++) store.recordQuiz('c/m', 0, true);
-  assert.equal(store.questionState(store.get().review!['c/m#0']), 'learning');
-  store.recordQuiz('c/m', 0, true);
-  assert.equal(store.questionState(store.get().review!['c/m#0']), 'remembered');
-  store.setComplete('c/m', true, 1);
-  store.setComplete('c/n', true, 2);
-  assert.deepEqual(store.mastery(['c/m', 'c/n', 'c/o']), { read: 2, remembered: 1 });
+test('a version 1 backup is refused', () => {
+  assert.throws(() => store.importJson(JSON.stringify({ v: 1, completed: {}, days: [] })));
+  assert.throws(() => store.importJson('{"v":2}'));
 });
 
-test('a backup made before these fields existed still imports', () => {
-  const old = { v: 1, completed: { 'curious/01': '2026-01-01T00:00:00Z' }, notes: { 'curious/01': 'hi' }, days: ['2026-01-01'], settings: { lang: 'both' }, review: { 'curious/01#0': { due: '2026-01-02', step: 1 } } };
-  store.importJson(JSON.stringify(old));
-  const s = store.get();
-  assert.equal(s.settings.lang, 'both');
-  assert.equal(s.settings.theme, 'system');
-  assert.deepEqual(s.review, old.review);
-  assert.equal(s.quiz, undefined);
-  const back = JSON.parse(store.exportJson());
-  assert.deepEqual(back.completed, old.completed);
+test('a version 1 state on the device is dropped; its language, theme and path are kept', () => {
+  mem.clear();
+  mem.set('covenant-learn:v1', JSON.stringify({ v: 1, track: 'seeking', completed: { 'a/b': 'x' }, settings: { lang: 'en', theme: 'dark' }, review: { 'a/b#0': { step: 1, due: '2027-01-01' } } }));
+  const s = store.load();
+  assert.equal(s.v, 2);
+  assert.equal(s.track, 'seeking');
+  assert.equal(s.settings.lang, 'en');
+  assert.equal(s.settings.theme, 'dark');
+  assert.deepEqual(s.completed, {});
+  assert.deepEqual(s.cards, {});
+  assert.equal(mem.has('covenant-learn:v1'), false);
+  assert.equal(JSON.parse(mem.get('covenant-learn:v2')!).v, 2);
 });
 
 test('importing a backup or clearing progress leaves nothing from before behind', () => {
@@ -160,30 +287,13 @@ test('importing a backup or clearing progress leaves nothing from before behind'
   store.toggleVerse({ ref: '诗 23:1', refEn: 'Psalm 23:1', zh: '耶和华是我的牧者', lesson: 'd/q' });
   store.startPlan('p1', true);
   store.update((s) => (s.settings.size = 'l'));
-  store.importJson(JSON.stringify({ v: 1, completed: {}, days: [] }));
-  assert.equal(store.get().review, undefined);
-  assert.equal(store.get().verses, undefined);
+  store.importJson(JSON.stringify({ v: 2, completed: {}, days: [] }));
+  assert.deepEqual(store.get().cards, {});
+  assert.deepEqual(store.get().saved, {});
   assert.equal(store.get().plans, undefined);
   store.recordQuiz('d/q', 0, true);
   store.update((s) => (s.settings.size = 'xl'));
   store.reset();
-  assert.equal(store.get().review, undefined);
+  assert.deepEqual(store.get().cards, {});
   assert.equal(store.get().settings.size, 'xl');
-});
-
-test('words of a completed lesson come up the next day, follow the verse gaps, and leave with an undo', () => {
-  store.setComplete('e/w', true, 0, ['grace', 'faith']);
-  store.setComplete('e/v', true, 0, ['faith', 'church']);
-  const w = store.get().words!;
-  assert.deepEqual(w.grace, { lesson: 'e/w', due: day(1), step: 0, queued: true });
-  assert.equal(w.faith.lesson, 'e/w');
-  assert.equal(w.church.lesson, 'e/v');
-  store.recordWord('grace', true);
-  assert.deepEqual(store.get().words!.grace, { lesson: 'e/w', step: 1, due: day(1) });
-  store.recordWord('grace', true);
-  assert.equal(store.get().words!.grace.due, day(3));
-  store.setComplete('e/w', false, 0);
-  assert.deepEqual(Object.keys(store.get().words!).sort(), ['church', 'grace']);
-  store.update((s) => (s.words!.church.due = day(-1)));
-  assert.deepEqual(store.dueWords(), ['church']);
 });

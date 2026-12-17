@@ -41,6 +41,9 @@ See [CONTENT_GUIDE.md](./CONTENT_GUIDE.md). In short, each lesson is one Markdow
 Which lessons a person should review first, and how to record a review: [REVIEW_PLAN.md](./REVIEW_PLAN.md).<br>
 先请人审哪些课、审完怎样记录，见 [REVIEW_PLAN.md](./REVIEW_PLAN.md)。
 
+How the daily review decides when a card comes back: [REVIEW_RULES.md](./REVIEW_RULES.md).<br>
+“今日复习”怎样决定一张卡什么时候再出现，见 [REVIEW_RULES.md](./REVIEW_RULES.md)。
+
 <a id="structure"></a>
 ## Project Structure | 项目结构
 

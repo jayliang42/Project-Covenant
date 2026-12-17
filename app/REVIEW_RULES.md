@@ -1,0 +1,67 @@
+# Review Rules | 复习规则
+
+> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
+
+This page says how the app decides when a card comes back. The code is in `src/scripts/store.ts` and the tests are in `tests/store.test.ts`. All of it runs on the reader's device.<br>
+这一页说明应用怎样决定一张卡什么时候再出现。代码在 `src/scripts/store.ts`，测试在 `tests/store.test.ts`。全部在读者自己的设备上运行。
+
+- [Kinds of card | 卡的种类](#kinds)
+- [The ladder | 阶梯](#ladder)
+- [The four answers | 四档](#grades)
+- [Other rules | 其他规则](#rules)
+- [Saved data | 存下来的数据](#saved-data)
+
+<a id="kinds"></a>
+## Kinds of Card | 卡的种类
+
+| Key / 键 | Card / 卡 | Comes from / 来源 |
+| --- | --- | --- |
+| `q:<lesson>#<n>` | A quiz question / 测验题 | A lesson's quick check / 课程的小测验 |
+| `w:<id>` | A word / 词语 | The glossary, when a lesson that uses the word is completed / 词汇表；读完用到这个词的课时加入 |
+| `v:<reference>` | A verse / 经文 | A verse the reader saved / 读者收藏的经文 |
+| `b:<book>` | A Bible book / 书卷 | The list of the 66 books / 66 卷书的列表 |
+
+All four kinds use one schedule.<br>
+四种卡用同一套排期。
+
+<a id="ladder"></a>
+## The Ladder | 阶梯
+
+A card sits on a rung from 0 to 4. On rung 0 it comes back the next day. On rungs 1, 2, 3 and 4 it comes back after 1, 3, 7 and 21 days. A card that climbs past rung 4 rests and does not come back.<br>
+每张卡在第 0 到第 4 格中的一格。第 0 格第二天再出现；第 1、2、3、4 格分别隔 1、3、7、21 天再出现。升过第 4 格的卡不再出现。
+
+A card on rung 3 or higher counts as remembered. By then the reader answered it right after 1 day and again after 3 days.<br>
+到第 3 格及以上算“记住”。这时读者已经隔 1 天答对过一次，隔 3 天又答对过一次。
+
+<a id="grades"></a>
+## The Four Answers | 四档
+
+| Answer / 档 | Words / 意思 | What happens / 排期 |
+| --- | --- | --- |
+| 1 · Not yet / 没想起来 | The reader could not recall it. / 想不起来。 | Back to rung 0, due tomorrow. / 回到第 0 格，明天再出现。 |
+| 2 · Partly / 想起一部分 | Half right, or mixed up with another word. / 对了一半，或者和别的词弄混了。 | Stays on its rung and comes back after the same gap. / 留在原格，隔同样的天数再出现。 |
+| 3 · Yes / 想起来了 | Right. / 答对了。 | Up one rung. / 升一格。 |
+| 4 · At once / 脱口而出 | Right without thinking. / 不用想就答对。 | Up two rungs. / 升两格。 |
+
+The app marks a quiz question itself: a right answer counts as 3 and a wrong one as 1.<br>
+测验题由应用判对错：答对算第 3 档，答错算第 1 档。
+
+“Partly” never pushes a card further away, so a reader who picks it after forgetting does no harm.<br>
+“想起一部分”不会把卡推远，所以读者忘了却按了它，也不会出问题。
+
+<a id="rules"></a>
+## Other Rules | 其他规则
+
+1. A card answered before it is due keeps its rung and its date. Answering it again on the same day cannot move it up. A wrong answer still starts it again.<br>没到期的卡答对不升格，日期也不变，所以同一天反复答对不会升格。答错照样回到第 0 格。
+2. A card answered right later than planned, after at least as many days as the next rung's gap, climbs one rung more. A card never climbs more than two rungs at a time.<br>比计划晚、并且隔的天数已经达到下一格的间隔时还答对，多升一格。一次最多升两格。
+3. A card the reader marks as easy to mix up uses gaps of 1, 1, 3 and 7 days, climbs one rung at a time, and comes first in a round.<br>读者标为“容易混淆”的卡，间隔改为 1、1、3、7 天，每次只升一格，并排在一轮的最前面。
+4. After two misses in a row, the review points the reader back to the lesson or the glossary entry.<br>连续两次没想起来，复习页给出回到这一课或词汇表条目的链接。
+5. A word card asks for recall on rungs 0 and 1. From rung 2 it asks the reader to explain the word in their own words, and it cannot climb past rung 2 until they have done so once.<br>词语卡在第 0、1 格问回想；从第 2 格起请读者用自己的话讲这个词，讲对过一次之前不能升过第 2 格。
+
+<a id="saved-data"></a>
+## Saved Data | 存下来的数据
+
+Progress is saved in the browser under the key `covenant-learn:v2`. Each card keeps its rung, its due date, the date of the last answer, and whether it is marked as easy to mix up. Backups are files of the same data. A backup from the first version of the app cannot be imported, and a first-version state on the device is replaced; only its reading settings and chosen path are kept.<br>
+进度存在浏览器里，键名是 `covenant-learn:v2`。每张卡记下第几格、到期日、上次作答的日期，以及是否标为容易混淆。备份文件就是这些数据。第一版应用的备份不能导入；设备上第一版的进度会被替换，只保留阅读设置和选定的路径。
+
+[Back to the app guide | 返回应用说明](./README.md)

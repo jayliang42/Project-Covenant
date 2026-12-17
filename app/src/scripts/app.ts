@@ -619,12 +619,12 @@ function setupReviewSample() {
 // ---------- saved verses, daily review, reading plans, print ----------
 function setupVerses() {
   const buttons = $$<HTMLButtonElement>('[data-save-verse]');
-  const paint = (s: State) => buttons.forEach((b) => b.setAttribute('aria-pressed', String(Boolean(s.verses?.[b.dataset.refEn || '']))));
+  const paint = (s: State) => buttons.forEach((b) => b.setAttribute('aria-pressed', String(Boolean(s.saved[b.dataset.refEn || '']))));
   buttons.forEach((b) =>
     b.addEventListener('click', () => {
       const d = b.dataset;
       store.toggleVerse({ ref: d.ref || '', refEn: d.refEn || '', zh: d.zh || '', en: d.en || undefined, lesson: d.lesson || '' });
-      if (store.get().verses?.[d.refEn || '']) toast('已收藏，明天会出现在“今日复习”里', 'Saved. It will appear in your review tomorrow.');
+      if (store.get().saved[d.refEn || '']) toast('已收藏，明天会出现在“今日复习”里', 'Saved. It will appear in your review tomorrow.');
     }),
   );
   if (buttons.length) {
@@ -635,7 +635,7 @@ function setupVerses() {
 }
 
 function renderReviewCount(s: State) {
-  const n = store.dueQuestions(s).length + store.dueVerses(s).length + store.dueWords(s).length;
+  const n = store.dueCards(s).length;
   $$('[data-review-count]').forEach((el) => (el.textContent = n ? String(n) : ''));
   $$('[data-review-card]').forEach((el) => el.toggleAttribute('hidden', !n));
   $$('[data-review-card-n]').forEach((el) => (el.textContent = String(n)));
@@ -650,6 +650,7 @@ function clozeCard(v: store.SavedVerse) {
   return `<div class="quiz verse-card" data-verse="${esc(v.refEn)}">
     <p class="quiz-q"><span>${bi({ zh: v.ref, en: v.refEn })}</span></p>
     <blockquote><span data-lang="zh" class="bi-zh">${esc(zh.slice(0, cut))}<span class="cloze" data-cloze>${esc(zh.slice(cut))}</span></span>${en ? `<span data-lang="en" lang="en" class="bi-en">${esc(en.slice(0, cutEn))}<span class="cloze" data-cloze>${esc(en.slice(cutEn))}</span></span>` : ''}</blockquote>
+    ${store.struggling(store.get().cards[`v:${v.refEn}`]) ? `<p class="small"><a href="${BASE}learn/${esc(v.lesson)}/">${ui('这节经文连着两次没想起来，回到这一课再读一遍', 'Missed twice in a row. Read the lesson again')}</a></p>` : ''}
     <p class="verse-actions"><button type="button" class="btn" data-verse-show>${ui('先回想，再点开', 'Recall, then reveal')}</button>
     <span data-verse-grade hidden><button type="button" class="btn" data-verse-right>${ui('想起来了', 'I remembered')}</button> <button type="button" class="btn" data-verse-wrong>${ui('没想起来', 'Not yet')}</button></span></p>
   </div>`;
@@ -663,12 +664,17 @@ function wordCard(id: string, [zh, en, defZh, defEn]: [string, string, string, s
   let h = 0;
   for (const c of id + store.today()) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   const zhFirst = h % 2 === 0;
-  const ask = zhFirst
-    ? ui(`“${zh}”的英文是什么？它是什么意思？`, `What is “${zh}” in English, and what does it mean?`)
-    : ui(`“${en}”的中文是什么？它是什么意思？`, `What is “${en}” in Chinese, and what does it mean?`);
-  return `<div class="quiz verse-card word-card" data-word="${esc(id)}">
+  // From rung 2 a word is explained in the reader's own words; before that it is recalled.
+  const explain = (store.get().cards[`w:${id}`]?.step || 0) >= store.EXPLAIN_STEP;
+  const ask = explain
+    ? ui(`朋友问你“${zh}”是什么意思，你怎么说？`, `A friend asks what “${en}” means. What do you say?`)
+    : zhFirst
+      ? ui(`“${zh}”的英文是什么？它是什么意思？`, `What is “${zh}” in English, and what does it mean?`)
+      : ui(`“${en}”的中文是什么？它是什么意思？`, `What is “${en}” in Chinese, and what does it mean?`);
+  return `<div class="quiz verse-card word-card" data-word="${esc(id)}" data-mode="${explain ? 'explain' : 'recall'}">
     <p class="quiz-q"><span>${ask}</span></p>
-    <div class="word-answer" hidden><p><strong>${esc(zhFirst ? en : zh)}</strong></p><p>${bi({ zh: defZh, en: defEn })}</p></div>
+    <div class="word-answer" hidden><p><strong>${esc(explain ? `${zh} · ${en}` : zhFirst ? en : zh)}</strong></p><p>${bi({ zh: defZh, en: defEn })}</p></div>
+    ${store.struggling(store.get().cards[`w:${id}`]) ? `<p class="small"><a href="${BASE}glossary/#${esc(id)}">${ui('这个词连着两次没想起来，到词汇表再看一遍', 'Missed twice in a row. Read it again in the glossary')}</a></p>` : ''}
     <p class="verse-actions"><button type="button" class="btn" data-word-show>${ui('先回想，再点开', 'Recall, then reveal')}</button>
     <span data-word-grade hidden><button type="button" class="btn" data-word-right>${ui('想起来了', 'I remembered')}</button> <button type="button" class="btn" data-word-wrong>${ui('没想起来', 'Not yet')}</button></span></p>
   </div>`;
@@ -678,9 +684,9 @@ async function setupDailyReview() {
   const box = document.querySelector<HTMLElement>('[data-daily-review]');
   if (!box) return;
   const s = store.get();
-  const due = store.dueQuestions(s);
-  const verses = store.dueVerses(s).slice(0, 3);
-  const wordIds = store.dueWords(s).slice(0, 5);
+  const due = store.dueCards(s, undefined, 'q').map((k) => k.slice(2));
+  const verses = store.dueCards(s, undefined, 'v').map((k) => s.saved[k.slice(2)]).filter(Boolean).slice(0, 3);
+  const wordIds = store.dueCards(s, undefined, 'w').map((k) => k.slice(2)).slice(0, 5);
   const pick = due.slice(0, 5);
   const empty = box.querySelector<HTMLElement>('[data-review-empty]');
   if (!pick.length && !verses.length && !wordIds.length) {
@@ -696,7 +702,7 @@ async function setupDailyReview() {
       card.querySelector('[data-verse-grade]')?.removeAttribute('hidden');
     });
     const grade = (right: boolean) => {
-      store.recordVerse(card.dataset.verse || '', right);
+      store.rate(`v:${card.dataset.verse || ''}`, right ? 3 : 1);
       card.classList.add(right ? 'answered-right' : 'answered-wrong');
       card.querySelector('[data-verse-grade]')?.setAttribute('hidden', '');
     };
@@ -716,7 +722,7 @@ async function setupDailyReview() {
         card.querySelector('[data-word-grade]')?.removeAttribute('hidden');
       });
       const grade = (right: boolean) => {
-        store.recordWord(card.dataset.word || '', right);
+        store.rate(`w:${card.dataset.word || ''}`, right ? 3 : 1, card.dataset.mode === 'explain' ? 'explain' : 'recall');
         card.classList.add(right ? 'answered-right' : 'answered-wrong');
         card.querySelector('[data-word-grade]')?.setAttribute('hidden', '');
       };
@@ -759,7 +765,7 @@ async function setupDailyReview() {
 function renderSavedVerses(s: State) {
   const box = document.querySelector<HTMLElement>('[data-my-verses]');
   if (!box) return;
-  const list = Object.values(s.verses || {}).sort((a, b) => b.added.localeCompare(a.added));
+  const list = Object.values(s.saved).sort((a, b) => b.added.localeCompare(a.added));
   if (!list.length) {
     box.innerHTML = `<p class="muted small">${ui('还没有收藏的经文。在任意一课“今天读的经文”下面点“收藏这节经文”。', 'No saved verses yet. Tap "Save this verse" under "Read today" in any lesson.')}</p>`;
     return;
@@ -773,7 +779,7 @@ function renderSavedVerses(s: State) {
     .join('')}</ul>`;
   $$<HTMLButtonElement>('[data-drop-verse]', box).forEach((b) =>
     b.addEventListener('click', () => {
-      const v = store.get().verses?.[b.dataset.dropVerse || ''];
+      const v = store.get().saved[b.dataset.dropVerse || ''];
       if (v) store.toggleVerse(v);
     }),
   );

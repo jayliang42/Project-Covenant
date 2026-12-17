@@ -46,7 +46,7 @@ const tabs = [
     <script is:inline>
       // Apply saved reader settings before first paint (no flash).
       try {
-        var s = JSON.parse(localStorage.getItem('covenant-learn:v1') || '{}');
+        var s = JSON.parse(localStorage.getItem('covenant-learn:v2') || localStorage.getItem('covenant-learn:v1') || '{}');
         var d = document.documentElement, o = s.settings || {};
         if (o.lang) d.dataset.langMode = o.lang;
         if (o.theme) d.dataset.theme = o.theme;
