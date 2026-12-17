@@ -3,18 +3,21 @@
 // Nothing here is written by hand except the short descriptions of each kind of pack.
 import { loadGlossary } from './glossary.mjs';
 import { loadPeopleCards } from './cards.mjs';
+import { loadPlaces } from './places.mjs';
 import { PEOPLE } from '../data/topics';
 import { BOOKS, GROUPS } from './bible';
 import { loadTracks, type Text } from './content';
 
-export type PackKind = 'words' | 'books' | 'people' | 'verses';
+export type PackKind = 'words' | 'books' | 'people' | 'places' | 'verses';
 /** A verse on a card: the lesson's scripture block, already checked against the two texts. */
 export interface PackVerse { ref: string; refEn: string; zh: string; en?: string; lesson: string }
 /** A Bible book on a card: its group, and the books just before and after it in the canon. */
 export interface PackBook { en: string; zh: string; group: string; prev?: Text; next?: Text }
 /** A person on a card: a verse that names them, and the lessons whose titles name them. */
 export interface PackPerson { zh: string; en: string; verse: { ref: string; refEn: string; zh: string; en?: string }; lessons: { id: string; title: Text }[]; more: number }
-export interface PackCard { key: string; verse?: PackVerse; book?: PackBook; person?: PackPerson }
+/** A place on a card, as the library's places page describes it. */
+export interface PackPlace { id: string; zh: string; en: string; read: Text; about: Text }
+export interface PackCard { key: string; verse?: PackVerse; book?: PackBook; person?: PackPerson; place?: PackPlace }
 export interface Pack { id: string; kind: PackKind; title: Text; section: Text; cards: PackCard[] }
 
 export const KIND_TEXT: Record<PackKind, { title: Text; about: Text }> = {
@@ -29,6 +32,10 @@ export const KIND_TEXT: Record<PackKind, { title: Text; about: Text }> = {
   people: {
     title: { zh: '圣经人物', en: 'People in the Bible' },
     about: { zh: '卡片问你记得这个人的哪些事。背面是一节提到这个人的经文，以及讲到这个人的课。', en: 'A card asks what you remember about a person. The back shows a verse that names them and the lessons about them.' },
+  },
+  places: {
+    title: { zh: '圣经地名', en: 'Places of the Bible' },
+    about: { zh: '资料库“圣经地名”一页里的 25 个地方。卡片问那里发生过什么，背面是那一页的说明和该读的章节。', en: 'The 25 places on the library page “Places of the Bible”. A card asks what happened there; the back shows that page’s note and the chapters to read.' },
   },
   verses: {
     title: { zh: '各单元的经文', en: 'Verses by unit' },
@@ -89,6 +96,16 @@ export function loadPacks(): Promise<Pack[]> {
       }
       if (cards.length) packs.push({ id: `people-${testament}`, kind: 'people', title, section: KIND_TEXT.people.title, cards });
     }
+
+    const places = loadPlaces();
+    if (places.length)
+      packs.push({
+        id: 'places',
+        kind: 'places',
+        title: KIND_TEXT.places.title,
+        section: KIND_TEXT.places.title,
+        cards: places.map((p) => ({ key: `l:${p.id}`, place: { id: p.id, zh: p.zh, en: p.en, read: p.read, about: p.about } })),
+      });
 
     for (const t of tracks) {
       for (const u of t.units) {

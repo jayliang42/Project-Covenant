@@ -70,8 +70,8 @@ The back of a word card shows the glossary definition. For 41 words it also show
 <a id="packs"></a>
 ## Card Packs | 卡包
 
-A reader can add card packs at `/packs/` and practise without reading a lesson first. The packs are built from what the site already has: the five glossary groups, the 66 books in their eight groups, 29 people from the topics page, and, for each unit, the single verses its lessons quote. A reader who finishes every lesson of a unit is offered that unit's verses on the path page.<br>
-读者可以在 `/packs/` 加入卡包，不读课也能练。卡包都由网站已有的内容生成：词汇表的五组词、按八组分的 66 卷书、“主题和人物”页上的 29 个人物，以及每个单元各课引用的单节经文。读完一个单元的全部课程以后，路径页会提出把这个单元的经文加入训练。
+A reader can add card packs at `/packs/` and practise without reading a lesson first. The packs are built from what the site already has: the five glossary groups, the 66 books in their eight groups, 29 people from the topics page, the 25 places on the library page “Places of the Bible”, and, for each unit, the single verses its lessons quote. A reader who finishes every lesson of a unit is offered that unit's verses on the path page.<br>
+读者可以在 `/packs/` 加入卡包，不读课也能练。卡包都由网站已有的内容生成：词汇表的五组词、按八组分的 66 卷书、“主题和人物”页上的 29 个人物、资料库“圣经地名”一页里的 25 个地方，以及每个单元各课引用的单节经文。读完一个单元的全部课程以后，路径页会提出把这个单元的经文加入训练。
 
 A round shows the due cards first. If there is room, it adds cards from the reader's packs that they have not met, taking turns between packs, and at most 5 new cards a day.<br>
 一轮先出到期的卡。还有空位时，再从读者的卡包里加没练过的卡，几个卡包轮流出，每天最多 5 张新卡。
@@ -81,6 +81,9 @@ A book card asks which group a book belongs to, or which book comes after it.<br
 
 A person card asks who the person is. Its back shows one verse that names them, from `src/data/cards/people.yaml`, and up to five lessons whose titles name them. Names that stand for more than one person in the lessons, such as 雅各 (Jacob or James), have no card.<br>
 人物卡问这个人是谁。背面显示一节提到这个人的经文（写在 `src/data/cards/people.yaml`），以及最多五课标题里提到这个人的课。在课程里指不止一个人的名字（例如“雅各”，可能指旧约的雅各，也可能指新约里叫雅各的人）没有卡。
+
+A place card asks what happened there. Its back shows the note and the chapters to read from the places page, word for word, with a link to that page.<br>
+地名卡问那里发生过什么。背面逐字显示“圣经地名”一页里的说明和该读的章节，并链接到那一页。
 
 <a id="saved-data"></a>
 ## Saved Data | 存下来的数据
