@@ -4,11 +4,12 @@
 import { loadGlossary } from './glossary.mjs';
 import { loadPeopleCards } from './cards.mjs';
 import { loadPlaces } from './places.mjs';
+import { loadStoryStops } from './story.mjs';
 import { PEOPLE } from '../data/topics';
 import { BOOKS, GROUPS } from './bible';
 import { loadTracks, type Text } from './content';
 
-export type PackKind = 'words' | 'books' | 'people' | 'places' | 'verses';
+export type PackKind = 'story' | 'words' | 'books' | 'people' | 'places' | 'verses';
 /** A verse on a card: the lesson's scripture block, already checked against the two texts. */
 export interface PackVerse { ref: string; refEn: string; zh: string; en?: string; lesson: string }
 /** A Bible book on a card: its group, and the books just before and after it in the canon. */
@@ -17,10 +18,16 @@ export interface PackBook { en: string; zh: string; group: string; prev?: Text; 
 export interface PackPerson { zh: string; en: string; verse: { ref: string; refEn: string; zh: string; en?: string }; lessons: { id: string; title: Text }[]; more: number }
 /** A place on a card, as the library's places page describes it. */
 export interface PackPlace { id: string; zh: string; en: string; read: Text; about: Text }
-export interface PackCard { key: string; verse?: PackVerse; book?: PackBook; person?: PackPerson; place?: PackPlace }
+/** A stop on the story line, as the First Steps page gives it, with the stops on either side. */
+export interface PackStop { id: string; zh: string; en: string; read: Text; about: Text; n: number; prev?: Text; next?: Text }
+export interface PackCard { key: string; verse?: PackVerse; book?: PackBook; person?: PackPerson; place?: PackPlace; stop?: PackStop }
 export interface Pack { id: string; kind: PackKind; title: Text; section: Text; cards: PackCard[] }
 
 export const KIND_TEXT: Record<PackKind, { title: Text; about: Text }> = {
+  story: {
+    title: { zh: '故事主线', en: 'The story line' },
+    about: { zh: '资料库“圣经故事线第一步”一页的十站，按故事的先后。卡片问一站讲什么，或者它后面是哪一站。', en: 'The ten stops on the library page “First Steps in the Bible Story”, in story order. A card asks what a stop is about, or which stop comes next.' },
+  },
   words: {
     title: { zh: '基础词语', en: 'Key words' },
     about: { zh: '词汇表里的词，按词汇表的五组分开。卡片背面是词汇表的释义。', en: 'Words from the glossary, in its five groups. The back of each card shows the glossary definition.' },
@@ -50,6 +57,16 @@ let cache: Promise<Pack[]> | undefined;
 export function loadPacks(): Promise<Pack[]> {
   cache ??= (async () => {
     const packs: Pack[] = [];
+    const stops = loadStoryStops();
+    const name = (x?: { zh: string; en: string }) => (x ? { zh: x.zh, en: x.en } : undefined);
+    if (stops.length)
+      packs.push({
+        id: 'story',
+        kind: 'story',
+        title: KIND_TEXT.story.title,
+        section: KIND_TEXT.story.title,
+        cards: stops.map((x, i) => ({ key: `t:${x.id}`, stop: { ...x, n: i + 1, prev: name(stops[i - 1]), next: name(stops[i + 1]) } })),
+      });
     const glossary = loadGlossary();
     glossary.groups.forEach((g, i) =>
       packs.push({

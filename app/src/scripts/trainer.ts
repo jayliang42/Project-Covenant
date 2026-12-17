@@ -30,7 +30,8 @@ interface Item { key: string; practice: boolean; fresh?: boolean }
 interface PackBook { en: string; zh: string; group: string; prev?: Text; next?: Text }
 interface PackPerson { zh: string; en: string; verse: VerseText; lessons: { id: string; title: Text }[]; more: number }
 interface PackPlace { id: string; zh: string; en: string; read: Text; about: Text }
-interface PackData { id: string; kind: string; title: Text; cards: { key: string; verse?: VerseText & { lesson: string }; book?: PackBook; person?: PackPerson; place?: PackPlace }[] }
+interface PackStop { id: string; zh: string; en: string; read: Text; about: Text; n: number; prev?: Text; next?: Text }
+interface PackData { id: string; kind: string; title: Text; cards: { key: string; verse?: VerseText & { lesson: string }; book?: PackBook; person?: PackPerson; place?: PackPlace; stop?: PackStop }[] }
 
 // ---------- reading verses aloud (the browser's own speech, nothing is downloaded) ----------
 const speechLang = () => (store.get().settings.lang === 'en' ? 'en' : 'zh');
@@ -84,6 +85,7 @@ export async function setupTrainer(d: TrainerDeps) {
   const bookByName = new Map<string, PackBook>();
   const personByKey = new Map<string, PackPerson>();
   const placeByKey = new Map<string, PackPlace>();
+  const stopByKey = new Map<string, PackStop>();
   const groups = new Map<string, { title: Text; books: PackBook[] }>();
   const loadedPacks = new Set<string>();
   async function loadPacks(ids: string[]) {
@@ -96,6 +98,7 @@ export async function setupTrainer(d: TrainerDeps) {
         if (c.verse) verseByRef.set(c.verse.refEn, c.verse);
         if (c.person) personByKey.set(c.key, c.person);
         if (c.place) placeByKey.set(c.key, c.place);
+        if (c.stop) stopByKey.set(c.key, c.stop);
         if (c.book) {
           bookByName.set(c.book.en, c.book);
           const g = groups.get(c.book.group) || { title: p.title, books: [] };
@@ -129,6 +132,7 @@ export async function setupTrainer(d: TrainerDeps) {
     if (k === 'b') return bookByName.has(key.slice(2));
     if (k === 'p') return personByKey.has(key);
     if (k === 'l') return placeByKey.has(key);
+    if (k === 't') return stopByKey.has(key);
     if (k === 'q') return lessonById.has(key.slice(2, key.lastIndexOf('#')));
     return false;
   };
@@ -144,7 +148,7 @@ export async function setupTrainer(d: TrainerDeps) {
     const s = store.get();
     // The reader's packs, oldest first, give the new cards; due cards from packs need their pack's file too.
     const started = Object.entries(s.packs).sort((a, b) => a[1].localeCompare(b[1])).map(([id]) => id).filter((id) => catalog.some((p) => p.id === id));
-    const forDue = store.dueCards(s).filter((k) => (store.kindOf(k) === 'v' && !s.saved[k.slice(2)]) || ['b', 'p', 'l'].includes(store.kindOf(k))).map((k) => packsOf.get(k)?.[0]);
+    const forDue = store.dueCards(s).filter((k) => (store.kindOf(k) === 'v' && !s.saved[k.slice(2)]) || ['b', 'p', 'l', 't'].includes(store.kindOf(k))).map((k) => packsOf.get(k)?.[0]);
     await loadPacks([...started, ...forDue.filter((x): x is string => Boolean(x))]);
     // New cards take turns between the reader's packs, so one large pack does not hold back the others.
     const lists = started.map((id) => catalog.find((p) => p.id === id)!.keys);
@@ -204,6 +208,27 @@ export async function setupTrainer(d: TrainerDeps) {
             ${example ? `<figure class="trainer-example"><figcaption class="muted small">${ui('例句', 'Example')} · ${bi({ zh: example.ref, en: example.refEn })}</figcaption><blockquote>${bi({ zh: example.zh, en: example.en })}</blockquote></figure>` : ''}
             ${others.length ? `<div class="trainer-confuse"><p class="muted small">${ui('容易和它混淆的词', 'Easy to mix up with')}</p><dl>${others.map((o) => `<dt>${esc(terms[o][0])} · <span lang="en">${esc(terms[o][1])}</span></dt><dd>${bi({ zh: plain(terms[o][2]), en: plain(terms[o][3]) })}</dd>`).join('')}</dl></div>` : ''}
             ${store.struggling(card) ? `<p class="small"><a href="${d.base}glossary/#${esc(id)}">${ui('这个词连着两次没想起来，到词汇表再看一遍', 'Missed twice in a row. Read it again in the glossary')}</a></p>` : ''}
+          </div>`,
+      };
+    }
+    if (kind === 't') {
+      const t = stopByKey.get(key)!;
+      let h = 0;
+      for (const c of key + store.today()) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+      // Two questions, alternating by day: what the stop is about, or which stop comes next.
+      const askNext = Boolean(t.next) && h % 2 === 1;
+      return {
+        kind: { zh: '故事主线', en: 'Story line' },
+        reveal: true,
+        html: `<h2 class="trainer-ask" tabindex="-1">${askNext
+          ? ui(`故事主线上，“${t.zh}”的下一站是什么？`, `On the story line, which stop comes after “${t.en}”?`)
+          : ui(`故事主线的第 ${t.n} 站是“${t.zh}”。这一站讲什么？`, `Stop ${t.n} on the story line is “${t.en}”. What is it about?`)}</h2>
+          <div class="trainer-back" hidden>
+            ${askNext && t.next ? `<p class="trainer-term"><strong>${ui(`下一站：${t.next.zh}`, `Next: ${t.next.en}`)}</strong></p>` : ''}
+            <p class="trainer-term"><strong>${t.n}. ${esc(t.zh)} · <span lang="en">${esc(t.en)}</span></strong></p>
+            <p>${bi(t.about)}</p>
+            <p class="muted small">${ui('该读', 'Read')}：${bi(t.read)}</p>
+            <p class="small"><a href="${d.base}ref/first-steps/#${esc(t.id)}">${ui('在“圣经故事线第一步”一页里看', 'See it on the First Steps page')}</a></p>
           </div>`,
       };
     }

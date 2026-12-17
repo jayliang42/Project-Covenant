@@ -11,7 +11,7 @@ export type LangMode = 'zh' | 'en' | 'both';
  * One schedule for every kind of card. The key says what the card is:
  * `q:<lessonId>#<index>` a quiz question, `w:<glossary id>` a word, `v:<English reference>` a verse,
  * `b:<English book name>` a Bible book, `p:<slug of the English name>` a person,
- * `l:<anchor on the library's places page>` a place.
+ * `l:<anchor on the library's places page>` a place, `t:<anchor of a stop on the First Steps page>` a story stop.
  */
 export interface Card {
   /** How many rungs up the ladder the card is. 0 = starting again; above GAPS.length = resting. */
@@ -227,7 +227,7 @@ export const EXPLAIN_STEP = 2;
 export type Grade = 1 | 2 | 3 | 4;
 export type Mode = 'recall' | 'explain' | 'listen';
 
-export const kindOf = (key: string) => key.slice(0, key.indexOf(':')) as 'q' | 'w' | 'v' | 'b' | 'p' | 'l';
+export const kindOf = (key: string) => key.slice(0, key.indexOf(':')) as 'q' | 'w' | 'v' | 'b' | 'p' | 'l' | 't';
 const lessonOf = (key: string) => key.slice(2, key.lastIndexOf('#'));
 
 /** Days until the card comes back from this rung. */
@@ -349,7 +349,7 @@ export function mastery(lessonIds: string[], s = state) {
   return { read: lessonIds.filter((id) => s.completed[id]).length, remembered };
 }
 /** Keys of the cards due today: flagged cards first, then the longest overdue. */
-export function dueCards(s = state, on = today(), kind?: 'q' | 'w' | 'v' | 'b' | 'p' | 'l') {
+export function dueCards(s = state, on = today(), kind?: 'q' | 'w' | 'v' | 'b' | 'p' | 'l' | 't') {
   return Object.entries(s.cards)
     .filter(([k, c]) => (!kind || kindOf(k) === kind) && c.due <= on)
     .sort((a, b) => Number(Boolean(b[1].flag)) - Number(Boolean(a[1].flag)) || a[1].due.localeCompare(b[1].due) || a[0].localeCompare(b[0]))
