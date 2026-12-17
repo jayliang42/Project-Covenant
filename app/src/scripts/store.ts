@@ -352,6 +352,16 @@ export function dueCards(s = state, on = today(), kind?: 'q' | 'w' | 'v' | 'b') 
     .map(([k]) => k);
 }
 
+/** At most this many cards in one round of the daily review. */
+export const ROUND_SIZE = 12;
+/**
+ * The cards for one round: due cards, flagged first and then the longest overdue, at most ROUND_SIZE.
+ * `canShow` leaves out cards the page cannot draw (for example a word that is no longer in the glossary).
+ */
+export function planRound(s = state, on = today(), canShow: (key: string) => boolean = () => true, size = ROUND_SIZE) {
+  return dueCards(s, on).filter(canShow).slice(0, size);
+}
+
 // ---------- saved verses ----------
 export function toggleVerse(v: Omit<SavedVerse, 'added'>) {
   update((s) => {

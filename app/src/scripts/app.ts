@@ -2,7 +2,8 @@
 // this adds language switching, local progress, quizzes and settings.
 import * as store from './store';
 import type { LangMode, State } from './store';
-import { gradeChoice, gradeMatch, gradeOrder, quizHtml, shuffled, type Question } from '../lib/quiz';
+import { gradeChoice, gradeMatch, gradeOrder, shuffled } from '../lib/quiz';
+import { setupTrainer } from './trainer';
 
 type Text = { zh: string; en?: string };
 interface LessonInfo { id: string; title: Text; summary?: Text; unit: string; minutes: number; url: string; questions: number; version: string }
@@ -415,6 +416,7 @@ function setupQuizzes(root: ParentNode = document) {
         quiz.dataset.recorded = '1';
         store.recordQuiz(quiz.dataset.lesson, Number(quiz.dataset.qi), right);
       }
+      quiz.dispatchEvent(new CustomEvent('quiz-answered', { detail: { right } }));
     };
     const type = quiz.dataset.type || 'choice';
     if (type === 'order') setupOrder(quiz, finish);
@@ -639,127 +641,6 @@ function renderReviewCount(s: State) {
   $$('[data-review-count]').forEach((el) => (el.textContent = n ? String(n) : ''));
   $$('[data-review-card]').forEach((el) => el.toggleAttribute('hidden', !n));
   $$('[data-review-card-n]').forEach((el) => (el.textContent = String(n)));
-}
-
-/** Hide the second half of a verse; the reader recalls it, then reveals and marks how it went. */
-function clozeCard(v: store.SavedVerse) {
-  const zh = v.zh;
-  const cut = Math.max(4, Math.floor(zh.length / 2));
-  const en = v.en || '';
-  const cutEn = en.indexOf(' ', Math.floor(en.length / 2));
-  return `<div class="quiz verse-card" data-verse="${esc(v.refEn)}">
-    <p class="quiz-q"><span>${bi({ zh: v.ref, en: v.refEn })}</span></p>
-    <blockquote><span data-lang="zh" class="bi-zh">${esc(zh.slice(0, cut))}<span class="cloze" data-cloze>${esc(zh.slice(cut))}</span></span>${en ? `<span data-lang="en" lang="en" class="bi-en">${esc(en.slice(0, cutEn))}<span class="cloze" data-cloze>${esc(en.slice(cutEn))}</span></span>` : ''}</blockquote>
-    ${store.struggling(store.get().cards[`v:${v.refEn}`]) ? `<p class="small"><a href="${BASE}learn/${esc(v.lesson)}/">${ui('这节经文连着两次没想起来，回到这一课再读一遍', 'Missed twice in a row. Read the lesson again')}</a></p>` : ''}
-    <p class="verse-actions"><button type="button" class="btn" data-verse-show>${ui('先回想，再点开', 'Recall, then reveal')}</button>
-    <span data-verse-grade hidden><button type="button" class="btn" data-verse-right>${ui('想起来了', 'I remembered')}</button> <button type="button" class="btn" data-verse-wrong>${ui('没想起来', 'Not yet')}</button></span></p>
-  </div>`;
-}
-
-/**
- * A word card asks from one language to the other. The direction alternates by day and word,
- * so the same word is sometimes shown in Chinese first and sometimes in English first.
- */
-function wordCard(id: string, [zh, en, defZh, defEn]: [string, string, string, string]) {
-  let h = 0;
-  for (const c of id + store.today()) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  const zhFirst = h % 2 === 0;
-  // From rung 2 a word is explained in the reader's own words; before that it is recalled.
-  const explain = (store.get().cards[`w:${id}`]?.step || 0) >= store.EXPLAIN_STEP;
-  const ask = explain
-    ? ui(`朋友问你“${zh}”是什么意思，你怎么说？`, `A friend asks what “${en}” means. What do you say?`)
-    : zhFirst
-      ? ui(`“${zh}”的英文是什么？它是什么意思？`, `What is “${zh}” in English, and what does it mean?`)
-      : ui(`“${en}”的中文是什么？它是什么意思？`, `What is “${en}” in Chinese, and what does it mean?`);
-  return `<div class="quiz verse-card word-card" data-word="${esc(id)}" data-mode="${explain ? 'explain' : 'recall'}">
-    <p class="quiz-q"><span>${ask}</span></p>
-    <div class="word-answer" hidden><p><strong>${esc(explain ? `${zh} · ${en}` : zhFirst ? en : zh)}</strong></p><p>${bi({ zh: defZh, en: defEn })}</p></div>
-    ${store.struggling(store.get().cards[`w:${id}`]) ? `<p class="small"><a href="${BASE}glossary/#${esc(id)}">${ui('这个词连着两次没想起来，到词汇表再看一遍', 'Missed twice in a row. Read it again in the glossary')}</a></p>` : ''}
-    <p class="verse-actions"><button type="button" class="btn" data-word-show>${ui('先回想，再点开', 'Recall, then reveal')}</button>
-    <span data-word-grade hidden><button type="button" class="btn" data-word-right>${ui('想起来了', 'I remembered')}</button> <button type="button" class="btn" data-word-wrong>${ui('没想起来', 'Not yet')}</button></span></p>
-  </div>`;
-}
-
-async function setupDailyReview() {
-  const box = document.querySelector<HTMLElement>('[data-daily-review]');
-  if (!box) return;
-  const s = store.get();
-  const due = store.dueCards(s, undefined, 'q').map((k) => k.slice(2));
-  const verses = store.dueCards(s, undefined, 'v').map((k) => s.saved[k.slice(2)]).filter(Boolean).slice(0, 3);
-  const wordIds = store.dueCards(s, undefined, 'w').map((k) => k.slice(2)).slice(0, 5);
-  const pick = due.slice(0, 5);
-  const empty = box.querySelector<HTMLElement>('[data-review-empty]');
-  if (!pick.length && !verses.length && !wordIds.length) {
-    empty?.removeAttribute('hidden');
-    return;
-  }
-  const vBox = box.querySelector<HTMLElement>('[data-review-verses]')!;
-  vBox.innerHTML = verses.map(clozeCard).join('');
-  $$('[data-verse]', vBox).forEach((card) => {
-    card.querySelector('[data-verse-show]')?.addEventListener('click', (e) => {
-      card.classList.add('shown');
-      (e.currentTarget as HTMLElement).hidden = true;
-      card.querySelector('[data-verse-grade]')?.removeAttribute('hidden');
-    });
-    const grade = (right: boolean) => {
-      store.rate(`v:${card.dataset.verse || ''}`, right ? 3 : 1);
-      card.classList.add(right ? 'answered-right' : 'answered-wrong');
-      card.querySelector('[data-verse-grade]')?.setAttribute('hidden', '');
-    };
-    card.querySelector('[data-verse-right]')?.addEventListener('click', () => grade(true));
-    card.querySelector('[data-verse-wrong]')?.addEventListener('click', () => grade(false));
-  });
-
-  if (wordIds.length) {
-    const terms = await getJson<Record<string, [string, string, string, string]>>('data/glossary.json');
-    const wBox = box.querySelector<HTMLElement>('[data-review-words]')!;
-    wBox.innerHTML = wordIds.filter((id) => terms[id]).map((id) => wordCard(id, terms[id])).join('');
-    $$('[data-word]', wBox).forEach((card) => {
-      card.querySelector('[data-word-show]')?.addEventListener('click', (e) => {
-        card.classList.add('shown');
-        (e.currentTarget as HTMLElement).hidden = true;
-        card.querySelector('.word-answer')?.removeAttribute('hidden');
-        card.querySelector('[data-word-grade]')?.removeAttribute('hidden');
-      });
-      const grade = (right: boolean) => {
-        store.rate(`w:${card.dataset.word || ''}`, right ? 3 : 1, card.dataset.mode === 'explain' ? 'explain' : 'recall');
-        card.classList.add(right ? 'answered-right' : 'answered-wrong');
-        card.querySelector('[data-word-grade]')?.setAttribute('hidden', '');
-      };
-      card.querySelector('[data-word-right]')?.addEventListener('click', () => grade(true));
-      card.querySelector('[data-word-wrong]')?.addEventListener('click', () => grade(false));
-    });
-  }
-
-  const all = data.tracks.flatMap((t) => t.lessons);
-  // Fetch only the courses the due questions come from.
-  const ids = [...new Set(pick.map((k) => k.split('#')[0]))];
-  const courses = [...new Set(ids.map((id) => `${trackOf(id)}/${all.find((l) => l.id === id)?.unit || ''}`))];
-  const sets = Object.assign({}, ...(await Promise.all(courses.map((c) => getJson<Record<string, Question[]>>(`data/quiz/${c}.json`))))) as Record<string, Question[]>;
-  // A copy saved offline before the per-course files existed holds only the whole-path file.
-  const missing = [...new Set(ids.filter((id) => !sets[id]).map(trackOf))];
-  if (missing.length) Object.assign(sets, ...(await Promise.all(missing.map((t) => getJson<Record<string, Question[]>>(`data/quiz/${t}.json`)))));
-  const qBox = box.querySelector<HTMLElement>('[data-review-questions]')!;
-  let n = 0;
-  qBox.innerHTML = pick
-    .map((key) => {
-      const [lessonId, idx] = key.split('#');
-      const q = sets[lessonId]?.[Number(idx)];
-      const lesson = all.find((l) => l.id === lessonId);
-      if (!q || !lesson) return '';
-      n += 1;
-      return quizHtml(q, {
-        n,
-        lessonId,
-        qi: Number(idx),
-        after: ` <a class="review-back" href="${lesson.url}">${ui('回到这一课', 'Back to this lesson')}：${bi(lesson.title)}</a>`,
-      });
-    })
-    .join('');
-  setupQuizzes(qBox);
-  const left = due.length - pick.length;
-  const leftEl = box.querySelector<HTMLElement>('[data-review-left]');
-  if (leftEl && left > 0) leftEl.innerHTML = ui(`还有 ${left} 题到期，做完这几题刷新页面可以继续。`, `${left} more are due. Reload the page after these to continue.`);
 }
 
 function renderSavedVerses(s: State) {
@@ -1043,7 +924,13 @@ loadCourse()
     store.subscribe(renderAll);
     renderAll(store.get());
     setupSearch();
-    setupDailyReview();
+    void setupTrainer({
+      base: BASE,
+      lessons: () => data.tracks.flatMap((t) => t.lessons),
+      getJson,
+      setupQuizzes,
+      toast,
+    });
     if (!document.querySelector('details.unit-body[open]')) document.querySelector('details.unit-body')?.setAttribute('open', '');
   });
 setupReviewSample();

@@ -297,3 +297,16 @@ test('importing a backup or clearing progress leaves nothing from before behind'
   assert.deepEqual(store.get().cards, {});
   assert.equal(store.get().settings.size, 'xl');
 });
+
+test('a round holds at most twelve due cards, flagged first, and leaves out cards the page cannot show', () => {
+  store.update((s) => {
+    for (let i = 0; i < 20; i++) s.cards[`q:a/l${String(i).padStart(2, '0')}#0`] = { step: 1, due: day(-i) };
+    s.cards['w:gone'] = { step: 1, due: day(-30) };
+    s.cards['w:grace'] = { step: 1, due: day(0), flag: true };
+  });
+  const round = store.planRound(undefined, undefined, (k) => k !== 'w:gone');
+  assert.equal(round.length, store.ROUND_SIZE);
+  assert.equal(round[0], 'w:grace');
+  assert.equal(round[1], 'q:a/l19#0');
+  assert.equal(round.includes('w:gone'), false);
+});
