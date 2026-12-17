@@ -30,6 +30,27 @@ interface Item { key: string; practice: boolean; fresh?: boolean }
 interface PackBook { en: string; zh: string; group: string; prev?: Text; next?: Text }
 interface PackData { id: string; kind: string; title: Text; cards: { key: string; verse?: VerseText & { lesson: string }; book?: PackBook }[] }
 
+// ---------- reading verses aloud (the browser's own speech, nothing is downloaded) ----------
+const speechLang = () => (store.get().settings.lang === 'en' ? 'en' : 'zh');
+function voiceFor(lang: 'zh' | 'en') {
+  if (!('speechSynthesis' in window)) return undefined;
+  return speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith(lang));
+}
+/** Listening is offered only where the device has a voice for the reading language. */
+const canListen = () => Boolean(voiceFor(speechLang()));
+function speak(text: string, slow = false) {
+  const lang = speechLang();
+  const voice = voiceFor(lang);
+  if (!voice) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.voice = voice;
+  u.lang = voice.lang;
+  u.rate = slow ? 0.8 : 1;
+  speechSynthesis.speak(u);
+}
+const stopSpeaking = () => ('speechSynthesis' in window ? speechSynthesis.cancel() : undefined);
+
 /** When a card comes back, in words: tomorrow, in 7 days, or not again. */
 export function whenLabel(due: string, on = store.today()): [string, string] {
   if (due.startsWith('9999')) return ['不再出现', 'Not again'];
@@ -136,7 +157,13 @@ export async function setupTrainer(d: TrainerDeps) {
     show();
   }
 
-  const modeOf = (key: string): Mode => (store.kindOf(key) === 'w' && (store.get().cards[key]?.step || 0) >= store.EXPLAIN_STEP ? 'explain' : 'recall');
+  const listening = () => Boolean(store.get().settings.listen) && canListen();
+  const modeOf = (key: string): Mode => {
+    const kind = store.kindOf(key);
+    if (kind === 'w' && (store.get().cards[key]?.step || 0) >= store.EXPLAIN_STEP) return 'explain';
+    if (kind === 'v' && listening()) return 'listen';
+    return 'recall';
+  };
 
   function front(item: Item): { kind: Text; html: string; reveal: boolean } {
     const { key } = item;
@@ -192,6 +219,23 @@ export async function setupTrainer(d: TrainerDeps) {
           </div>`,
       };
     }
+    if (kind === 'v' && modeOf(key) === 'listen') {
+      const v = verseOf(key.slice(2))!;
+      return {
+        kind: { zh: '经文 · 听', en: 'Verse · Listen' },
+        reveal: true,
+        html: `<h2 class="trainer-ask" tabindex="-1">${ui('听这节经文。它说了什么？出自哪一卷书？', 'Listen to this verse. What does it say, and which book is it from?')}</h2>
+          <p class="trainer-play">
+            <button type="button" class="btn" data-play>${ui('▶ 播放', '▶ Play')}</button>
+            <button type="button" class="btn btn-ghost" data-play-slow>${ui('慢速', 'Slower')}</button>
+          </p>
+          <div class="trainer-back" hidden>
+            <p class="trainer-term"><strong>${bi({ zh: v.ref, en: v.refEn })}</strong></p>
+            <blockquote class="trainer-verse">${bi({ zh: v.zh, en: v.en })}</blockquote>
+            <p class="small"><a href="${d.base}learn/${esc(v.lesson)}/">${store.struggling(card) ? ui('这节经文连着两次没想起来，回到这一课再读一遍', 'Missed twice in a row. Read the lesson again') : ui('讲这节经文的课', 'The lesson on this verse')}</a></p>
+          </div>`,
+      };
+    }
     if (kind === 'v') {
       const v = verseOf(key.slice(2))!;
       const cut = Math.max(4, Math.floor(v.zh.length / 2));
@@ -240,6 +284,13 @@ export async function setupTrainer(d: TrainerDeps) {
     </article>`;
     stage.querySelector<HTMLElement>('.trainer-ask')?.focus({ preventScroll: true });
     stage.querySelector('[data-reveal]')?.addEventListener('click', reveal);
+    stopSpeaking();
+    if (store.kindOf(item.key) === 'v' && modeOf(item.key) === 'listen') {
+      const v = verseOf(item.key.slice(2))!;
+      const text = speechLang() === 'en' && v.en ? v.en : v.zh;
+      stage.querySelector('[data-play]')?.addEventListener('click', () => speak(text));
+      stage.querySelector('[data-play-slow]')?.addEventListener('click', () => speak(text, true));
+    }
     stage.querySelector('[data-next]')?.addEventListener('click', next);
     stage.querySelector('[data-flag]')?.addEventListener('click', (e) => {
       const b = e.currentTarget as HTMLButtonElement;
@@ -305,6 +356,7 @@ export async function setupTrainer(d: TrainerDeps) {
   }
 
   function finish() {
+    stopSpeaking();
     const left = store.planRound(store.get(), undefined, canShow, packKeys).keys.length;
     stage.innerHTML = `<article class="trainer-card trainer-end">
       <h2 class="trainer-ask" tabindex="-1">${ui('今天到这里', 'That is all for now')}</h2>
@@ -314,6 +366,22 @@ export async function setupTrainer(d: TrainerDeps) {
     stage.querySelector<HTMLElement>('.trainer-ask')?.focus({ preventScroll: true });
     stage.querySelector('[data-again]')?.addEventListener('click', () => void startRound());
   }
+
+  // The listen switch shows only where the device can read aloud in the reading language.
+  const tools = box.querySelector<HTMLElement>('[data-trainer-tools]');
+  const listenBtn = box.querySelector<HTMLButtonElement>('[data-listen]');
+  const paintTools = () => {
+    tools?.toggleAttribute('hidden', !canListen());
+    listenBtn?.setAttribute('aria-pressed', String(listening()));
+  };
+  listenBtn?.addEventListener('click', () => {
+    store.update((s) => (s.settings.listen = !s.settings.listen));
+    paintTools();
+    if (queue[pos] && !revealed) show();
+  });
+  if ('speechSynthesis' in window) speechSynthesis.addEventListener?.('voiceschanged', paintTools);
+  paintTools();
+  window.addEventListener('pagehide', stopSpeaking);
 
   document.addEventListener('keydown', (e) => {
     if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;

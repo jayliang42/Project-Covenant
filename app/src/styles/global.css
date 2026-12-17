@@ -915,3 +915,8 @@ a.term:hover { text-decoration-style: solid; }
 .trainer-books li[aria-current="true"] { font-weight: 700; }
 .unit-pack-row { margin: 6px 0 0; }
 .unit-pack-row[hidden] { display: none; }
+.trainer-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; margin: 0 0 10px; }
+.trainer-tools[hidden] { display: none; }
+.trainer-tools [aria-pressed="true"] { background: color-mix(in srgb, var(--accent-text) 12%, transparent); }
+.trainer-tools [aria-pressed="true"]::before { content: "● "; }
+.trainer-play { display: flex; gap: 8px; flex-wrap: wrap; margin: 0; }
