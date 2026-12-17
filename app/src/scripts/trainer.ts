@@ -62,6 +62,22 @@ export function whenLabel(due: string, on = store.today()): [string, string] {
   return [`${n} 天后`, `In ${n} days`];
 }
 
+/**
+ * Situations for explaining a word in your own words. One is picked per word and day, so the same word
+ * comes back in a different setting. The last one is used only for words with an easy-to-mix-up partner.
+ */
+const SITUATIONS: ((zh: string, en: string) => [string, string])[] = [
+  (zh, en) => [`一起读经时，有人问“${zh}”是什么意思。你用一两句话怎么说？`, `While reading the Bible together, someone asks what “${en}” means. How would you say it in a sentence or two?`],
+  (zh, en) => [`一位第一次来教会的朋友听到“${zh}”，问你是什么意思。你怎么回答？`, `A friend at church for the first time hears “${en}” and asks what it means. What do you say?`],
+  (zh, en) => [`一个孩子问你“${zh}”是什么。你用孩子听得懂的话怎么说？`, `A child asks you what “${en}” is. How would you say it in words a child understands?`],
+  (zh, en) => [`一位不读圣经的同事问你“${zh}”是什么意思。你怎么说？`, `A coworker who does not read the Bible asks what “${en}” means. What do you say?`],
+  (zh, en) => [`你在经文里读到“${zh}”。先不看释义，用自己的话说它是什么意思。`, `You meet “${en}” in a passage. Before looking it up, say in your own words what it means.`],
+];
+const mixUp = (zh: string, en: string, oz: string, oe: string): [string, string] => [
+  `有人把“${zh}”和“${oz}”当成一回事。你怎么说明“${zh}”是什么意思？`,
+  `Someone treats “${en}” and “${oe}” as the same thing. How would you explain what “${en}” means?`,
+];
+
 const GRADES: { g: Grade; zh: string; en: string }[] = [
   { g: 1, zh: '没想起来', en: 'Not yet' },
   { g: 2, zh: '想起一部分', en: 'Partly' },
@@ -191,8 +207,11 @@ export async function setupTrainer(d: TrainerDeps) {
       // A reader who reads in Chinese only is asked for the meaning, not for the English word.
       const zhOnly = store.get().settings.lang === 'zh';
       const zhFirst = zhOnly || h % 2 === 0;
+      // Explaining: a situation picked by word and day; a word with a partner sometimes gets the mix-up one.
+      const other = others.length ? terms[others[h % others.length]] : undefined;
+      const situation = other && h % 3 === 0 ? mixUp(zh, en, other[0], other[1]) : SITUATIONS[h % SITUATIONS.length](zh, en);
       const ask = explain
-        ? ui(`朋友问你“${zh}”是什么意思，你怎么说？`, `A friend asks what “${en}” means. What do you say?`)
+        ? ui(situation[0], situation[1])
         : zhOnly
           ? ui(`“${zh}”是什么意思？`, `What does “${en}” mean?`)
           : zhFirst

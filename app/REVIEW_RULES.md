@@ -58,7 +58,7 @@ The app marks a quiz question itself: a right answer counts as 3 and a wrong one
 2. A card answered right later than planned, after at least as many days as the next rung's gap, climbs one rung more. A card never climbs more than two rungs at a time.<br>比计划晚、并且隔的天数已经达到下一格的间隔时还答对，多升一格。一次最多升两格。
 3. A card the reader marks as easy to mix up uses gaps of 1, 1, 3 and 7 days, climbs one rung at a time, and comes first in a round.<br>读者标为“容易混淆”的卡，间隔改为 1、1、3、7 天，每次只升一格，并排在一轮的最前面。
 4. After two misses in a row, the review points the reader back to the lesson or the glossary entry.<br>连续两次没想起来，复习页给出回到这一课或词汇表条目的链接。
-5. A word card asks for recall on rungs 0 and 1. From rung 2 it asks the reader to explain the word in their own words, and it cannot climb past rung 2 until they have done so once.<br>词语卡在第 0、1 格问回想；从第 2 格起请读者用自己的话讲这个词，讲对过一次之前不能升过第 2 格。
+5. A word card asks for recall on rungs 0 and 1. From rung 2 it asks the reader to explain the word in their own words, and it cannot climb past rung 2 until they have done so once. The question puts the word in a setting, such as a friend at church for the first time, a child or a coworker, and the setting changes from day to day. A word with an easy-to-mix-up partner is sometimes asked against that partner.<br>词语卡在第 0、1 格问回想；从第 2 格起请读者用自己的话讲这个词，讲对过一次之前不能升过第 2 格。问题会给一个场合，例如第一次来教会的朋友、孩子或同事，场合每天换。有容易混淆的词的，有时会问两个词的区别。
 6. With “Listen to verses” on, a verse card is read aloud by the device's own voice with the words hidden. The switch appears only when the device has a voice for the reading language. Nothing is downloaded.<br>打开“听经文”以后，经文卡由设备自带的朗读读出来，不显示文字。只有设备有这种阅读语言的朗读声音时，才显示这个开关。不下载任何东西。
 
 <a id="word-cards"></a>
