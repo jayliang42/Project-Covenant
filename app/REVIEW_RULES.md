@@ -64,14 +64,14 @@ The app marks a quiz question itself: a right answer counts as 3 and a wrong one
 <a id="word-cards"></a>
 ## Word Cards | 词语卡
 
-The back of a word card shows the glossary definition. For 41 words it also shows an example verse, and for 16 words it shows the definition of a word that is easy to mix up with it, such as grace and mercy. Both come from `src/data/cards/words.yaml` and are checked by `tools/check_cards.py`.<br>
-词语卡的背面显示词汇表里的释义。其中 41 个词还显示一节例句；16 个词还并排显示一个容易和它混淆的词的释义，例如恩典和怜悯。这两样都写在 `src/data/cards/words.yaml`，由 `tools/check_cards.py` 检查。
+The back of a word card shows the glossary definition. For 43 words it also shows an example verse, and for 20 words it shows the definition of a word that is easy to mix up with it, such as grace and mercy. Both come from `src/data/cards/words.yaml` and are checked by `tools/check_cards.py`.<br>
+词语卡的背面显示词汇表里的释义。其中 43 个词还显示一节例句；20 个词还并排显示一个容易和它混淆的词的释义，例如恩典和怜悯。这两样都写在 `src/data/cards/words.yaml`，由 `tools/check_cards.py` 检查。
 
 <a id="packs"></a>
 ## Card Packs | 卡包
 
-A reader can add card packs at `/packs/` and practise without reading a lesson first. The packs are built from what the site already has: the ten stops of the story line on “First Steps in the Bible Story”, the five glossary groups, the 66 books in their eight groups, 29 people from the topics page, the 25 places on the library page “Places of the Bible”, and, for each unit, the single verses its lessons quote. A reader who finishes every lesson of a unit is offered that unit's verses on the path page.<br>
-读者可以在 `/packs/` 加入卡包，不读课也能练。卡包都由网站已有的内容生成：“圣经故事线第一步”一页的十站故事主线、词汇表的五组词、按八组分的 66 卷书、“主题和人物”页上的 29 个人物、资料库“圣经地名”一页里的 25 个地方，以及每个单元各课引用的单节经文。读完一个单元的全部课程以后，路径页会提出把这个单元的经文加入训练。
+A reader can add card packs at `/packs/` and practise without reading a lesson first. The packs are built from what the site already has: the ten stops of the story line on “First Steps in the Bible Story”, the glossary groups (including Further Study, whose words are not linked in lessons), the 66 books in their eight groups, 29 people from the topics page, the 25 places on the library page “Places of the Bible”, and, for each unit, the single verses its lessons quote. A reader who finishes every lesson of a unit is offered that unit's verses on the path page.<br>
+读者可以在 `/packs/` 加入卡包，不读课也能练。卡包都由网站已有的内容生成：“圣经故事线第一步”一页的十站故事主线、词汇表各组的词（包括“继续研读”一组，这一组的词在课程里不加链接）、按八组分的 66 卷书、“主题和人物”页上的 29 个人物、资料库“圣经地名”一页里的 25 个地方，以及每个单元各课引用的单节经文。读完一个单元的全部课程以后，路径页会提出把这个单元的经文加入训练。
 
 A round shows the due cards first. If there is room, it adds cards from the reader's packs that they have not met, taking turns between packs, and at most 5 new cards a day.<br>
 一轮先出到期的卡。还有空位时，再从读者的卡包里加没练过的卡，几个卡包轮流出，每天最多 5 张新卡。

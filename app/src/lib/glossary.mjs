@@ -7,12 +7,17 @@ import { resolve } from 'node:path';
 const FILE = ['../Glossary/README.md', 'Glossary/README.md'].map((p) => resolve(process.cwd(), p)).find((p) => existsSync(p));
 
 let cache;
-/** @returns {{groups: {en:string, zh:string, terms: any[]}[], terms: {id:string,en:string,zh:string,defEn:string,defZh:string,zhForms:string[],enForms:string[]}[]}} */
+/**
+ * `groups` and `terms` are the words lessons link to. `further` is the glossary's "Further Study" group:
+ * it is not linked in lessons, but its words can be practised as review cards.
+ * @returns {{groups: {en:string, zh:string, terms: any[]}[], terms: {id:string,en:string,zh:string,defEn:string,defZh:string,zhForms:string[],enForms:string[]}[], further: {en:string, zh:string, terms: any[]} | null}}
+ */
 export function loadGlossary() {
   if (cache) return cache;
   const lines = readFileSync(FILE, 'utf8').split(/\r?\n/);
   const groups = [];
   const terms = [];
+  let further = null;
   let group = null;
   let id = null;
   for (let i = 0; i < lines.length; i++) {
@@ -21,8 +26,9 @@ export function loadGlossary() {
     if (anchor) { id = anchor[1]; continue; }
     const h2 = /^## (.+?) \| (.+)$/.exec(line);
     if (h2) {
-      group = /^terms-/.test(id || '') ? { en: h2[1], zh: h2[2], terms: [] } : null;
-      if (group) groups.push(group);
+      group = /^terms-/.test(id || '') || id === 'further-study-terms' ? { en: h2[1], zh: h2[2], terms: [] } : null;
+      if (group && id === 'further-study-terms') further = group;
+      else if (group) groups.push(group);
       continue;
     }
     const h3 = /^### (.+?) \| (.+)$/.exec(line);
@@ -40,9 +46,9 @@ export function loadGlossary() {
     const zhForms = zh.split(/[（）()、\/]/).map((s) => s.trim()).filter((s) => s.length >= 2);
     const enForms = en.split(/ or |\//).map((s) => s.trim()).filter((s) => s.length >= 4);
     const term = { id, en, zh, defEn: body[0], defZh: body[1], zhForms, enForms };
-    terms.push(term);
+    if (group !== further) terms.push(term);
     group.terms.push(term);
   }
-  cache = { groups, terms };
+  cache = { groups, terms, further };
   return cache;
 }

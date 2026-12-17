@@ -29,8 +29,8 @@ export const KIND_TEXT: Record<PackKind, { title: Text; about: Text }> = {
     about: { zh: '资料库“圣经故事线第一步”一页的十站，按故事的先后。卡片问一站讲什么，或者它后面是哪一站。', en: 'The ten stops on the library page “First Steps in the Bible Story”, in story order. A card asks what a stop is about, or which stop comes next.' },
   },
   words: {
-    title: { zh: '基础词语', en: 'Key words' },
-    about: { zh: '词汇表里的词，按词汇表的五组分开。卡片背面是词汇表的释义。', en: 'Words from the glossary, in its five groups. The back of each card shows the glossary definition.' },
+    title: { zh: '词语', en: 'Words' },
+    about: { zh: '词汇表里的词，按词汇表的分组；最后一组是“继续研读”。卡片背面是词汇表的释义。', en: 'Words from the glossary, in its groups; the last group is “Further Study”. The back of each card shows the glossary definition.' },
   },
   books: {
     title: { zh: '圣经书卷', en: 'Books of the Bible' },
@@ -68,7 +68,7 @@ export function loadPacks(): Promise<Pack[]> {
         cards: stops.map((x, i) => ({ key: `t:${x.id}`, stop: { ...x, n: i + 1, prev: name(stops[i - 1]), next: name(stops[i + 1]) } })),
       });
     const glossary = loadGlossary();
-    glossary.groups.forEach((g, i) =>
+    [...glossary.groups, ...(glossary.further ? [glossary.further] : [])].forEach((g, i) =>
       packs.push({
         id: `words-${i + 1}`,
         kind: 'words',

@@ -37,7 +37,7 @@ GLOSSARY = APP.parent / "Glossary" / "README.md"
 
 
 def glossary_terms() -> dict[str, dict]:
-    """The words the app reads from the glossary, the same way app/src/lib/glossary.mjs does."""
+    """The words the app reads from the glossary (the linked groups and Further Study), as app/src/lib/glossary.mjs does."""
     terms: dict[str, dict] = {}
     lines = GLOSSARY.read_text(encoding="utf-8").splitlines()
     anchor = None
@@ -48,7 +48,7 @@ def glossary_terms() -> dict[str, dict]:
             anchor = m.group(1)
             continue
         if re.match(r"^## .+? \| .+$", line):
-            in_terms = bool(anchor and anchor.startswith("terms-"))
+            in_terms = bool(anchor and (anchor.startswith("terms-") or anchor == "further-study-terms"))
             continue
         m = re.match(r"^### (.+?) \| (.+)$", line)
         if m and in_terms and anchor:

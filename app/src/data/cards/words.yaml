@@ -95,6 +95,7 @@ baptism:
   verse: Mark 1:4
 cross:
   verse: 1 Corinthians 1:18
+  confuse: [atonement]
 holiness:
   verse: Ephesians 4:24
 mercy:
@@ -106,3 +107,11 @@ amen:
   verse: Psalms 41:13
 pharisee:
   verse: John 3:1
+righteousness:
+  confuse: [justification]
+atonement:
+  verse: Leviticus 16:30
+  confuse: [cross]
+justification:
+  verse: Romans 5:1
+  confuse: [righteousness]

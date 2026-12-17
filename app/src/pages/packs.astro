@@ -13,7 +13,7 @@ const sections = (kind: PackKind) => {
   return kind === 'verses' ? names.map((n) => ({ name: n, packs: list.filter((p) => p.section.zh === n.zh) })) : [{ name: undefined, packs: list }];
 };
 ---
-<AppLayout title="卡包" description="不读课也能练的卡：基础词语、圣经书卷和各单元的经文" back={{ href: url('review/'), label: { zh: '今日复习', en: "Today's review" } }}>
+<AppLayout title="卡包" description="不读课也能练的卡：故事主线、词语、书卷、人物、地名和各单元的经文" back={{ href: url('review/'), label: { zh: '今日复习', en: "Today's review" } }}>
   <header class="page-head">
     <h1><T zh="卡包" en="Card packs" /></h1>
     <p class="muted"><T zh="加入一个卡包以后，它的卡会出现在“今日复习”里，每天最多 5 张新卡，和到期的卡一起练。随时可以移出；已经练过的记录会留着。" en="Once you add a pack, its cards come up in Today's review: at most 5 new cards a day, together with the cards that are due. You can take a pack out at any time; what you have practised is kept." /></p>
