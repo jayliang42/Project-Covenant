@@ -26,7 +26,9 @@ type VerseText = { ref: string; refEn: string; zh: string; en?: string };
 type Term = [string, string, string, string, VerseText | null, string[]];
 /** Glossary definitions may hold Markdown links to other entries; a card shows only their words. */
 const plain = (s = '') => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
-interface Item { key: string; practice: boolean }
+interface Item { key: string; practice: boolean; fresh?: boolean }
+interface PackBook { en: string; zh: string; group: string; prev?: Text; next?: Text }
+interface PackData { id: string; kind: string; title: Text; cards: { key: string; verse?: VerseText & { lesson: string }; book?: PackBook }[] }
 
 /** When a card comes back, in words: tomorrow, in 7 days, or not again. */
 export function whenLabel(due: string, on = store.today()): [string, string] {
@@ -50,6 +52,33 @@ export async function setupTrainer(d: TrainerDeps) {
   const empty = box.querySelector<HTMLElement>('[data-review-empty]');
 
   const terms = await d.getJson<Record<string, Term>>('data/glossary.json');
+  // Packs: the list says which pack holds which card; a pack's own file holds what its cards show.
+  const listed = await d.getJson<{ id: string; keys: string[] }[]>('data/packs.json');
+  const catalog = Array.isArray(listed) ? listed : [];
+  const packsOf = new Map<string, string[]>();
+  for (const p of catalog) for (const k of p.keys) packsOf.set(k, [...(packsOf.get(k) || []), p.id]);
+  const verseByRef = new Map<string, VerseText & { lesson: string }>();
+  const bookByName = new Map<string, PackBook>();
+  const groups = new Map<string, { title: Text; books: PackBook[] }>();
+  const loadedPacks = new Set<string>();
+  async function loadPacks(ids: string[]) {
+    const todo = [...new Set(ids)].filter((id) => !loadedPacks.has(id));
+    const got = await Promise.all(todo.map((id) => d.getJson<PackData | null>(`data/packs/${id}.json`)));
+    for (const p of got) {
+      if (!p || !Array.isArray(p.cards)) continue;
+      loadedPacks.add(p.id);
+      for (const c of p.cards) {
+        if (c.verse) verseByRef.set(c.verse.refEn, c.verse);
+        if (c.book) {
+          bookByName.set(c.book.en, c.book);
+          const g = groups.get(c.book.group) || { title: p.title, books: [] };
+          if (!g.books.some((b) => b.en === c.book!.en)) g.books.push(c.book);
+          groups.set(c.book.group, g);
+        }
+      }
+    }
+  }
+  const verseOf = (refEn: string) => store.get().saved[refEn] || verseByRef.get(refEn);
   const lessons = d.lessons();
   const lessonById = new Map(lessons.map((l) => [l.id, l]));
   const trackOf = (id: string) => id.split('/')[0];
@@ -69,7 +98,8 @@ export async function setupTrainer(d: TrainerDeps) {
   const canShow = (key: string) => {
     const k = store.kindOf(key);
     if (k === 'w') return Boolean(terms[key.slice(2)]);
-    if (k === 'v') return Boolean(store.get().saved[key.slice(2)]);
+    if (k === 'v') return Boolean(verseOf(key.slice(2)));
+    if (k === 'b') return bookByName.has(key.slice(2));
     if (k === 'q') return lessonById.has(key.slice(2, key.lastIndexOf('#')));
     return false;
   };
@@ -79,11 +109,21 @@ export async function setupTrainer(d: TrainerDeps) {
   let total = 0;
   let revealed = false;
   let missedAgain = new Set<string>();
+  let packKeys: string[] = [];
 
   async function startRound() {
-    const keys = store.planRound(store.get(), undefined, canShow);
-    await loadQuestions(keys);
-    queue = keys.filter((k) => store.kindOf(k) !== 'q' || question(k).q).map((key) => ({ key, practice: false }));
+    const s = store.get();
+    // The reader's packs, oldest first, give the new cards; due cards from packs need their pack's file too.
+    const started = Object.entries(s.packs).sort((a, b) => a[1].localeCompare(b[1])).map(([id]) => id).filter((id) => catalog.some((p) => p.id === id));
+    const forDue = store.dueCards(s).filter((k) => (store.kindOf(k) === 'v' && !s.saved[k.slice(2)]) || store.kindOf(k) === 'b').map((k) => packsOf.get(k)?.[0]);
+    await loadPacks([...started, ...forDue.filter((x): x is string => Boolean(x))]);
+    // New cards take turns between the reader's packs, so one large pack does not hold back the others.
+    const lists = started.map((id) => catalog.find((p) => p.id === id)!.keys);
+    packKeys = [];
+    for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) packKeys.push(l[i]);
+    const plan = store.planRound(s, undefined, canShow, packKeys);
+    await loadQuestions(plan.keys);
+    queue = plan.keys.filter((k) => store.kindOf(k) !== 'q' || question(k).q).map((key) => ({ key, practice: false, fresh: plan.fresh.has(key) }));
     pos = 0;
     total = queue.length;
     missedAgain = new Set();
@@ -132,8 +172,28 @@ export async function setupTrainer(d: TrainerDeps) {
           </div>`,
       };
     }
+    if (kind === 'b') {
+      const b = bookByName.get(key.slice(2))!;
+      const g = groups.get(b.group);
+      let h = 0;
+      for (const c of key + store.today()) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+      // Two questions about a book, alternating by day: its group, or the book after it.
+      const askNext = Boolean(b.next) && h % 2 === 1;
+      return {
+        kind: { zh: '书卷', en: 'Book' },
+        reveal: true,
+        html: `<h2 class="trainer-ask" tabindex="-1">${askNext
+          ? ui(`《${b.zh}》后面是哪一卷书？`, `Which book comes after ${b.en}?`)
+          : ui(`《${b.zh}》属于哪一组书卷？`, `Which group of books is ${b.en} in?`)}</h2>
+          <div class="trainer-back" hidden>
+            ${askNext && b.next ? `<p class="trainer-term"><strong>${bi({ zh: `《${b.next.zh}》`, en: b.next.en })}</strong></p>` : ''}
+            ${g ? `<p class="trainer-term"><strong>${bi(g.title)}</strong></p>
+            <ol class="trainer-books">${g.books.map((x) => `<li${x.en === b.en ? ' aria-current="true"' : ''}>${bi({ zh: x.zh, en: x.en })}</li>`).join('')}</ol>` : ''}
+          </div>`,
+      };
+    }
     if (kind === 'v') {
-      const v = store.get().saved[key.slice(2)];
+      const v = verseOf(key.slice(2))!;
       const cut = Math.max(4, Math.floor(v.zh.length / 2));
       const en = v.en || '';
       const cutEn = en.indexOf(' ', Math.floor(en.length / 2));
@@ -168,7 +228,7 @@ export async function setupTrainer(d: TrainerDeps) {
     const f = front(item);
     const flagged = Boolean(store.get().cards[item.key]?.flag);
     stage.innerHTML = `<article class="trainer-card" data-kind="${store.kindOf(item.key)}">
-      <p class="trainer-meta muted small">${ui(`第 ${pos + 1} 张，共 ${queue.length} 张`, `Card ${pos + 1} of ${queue.length}`)} · ${bi(f.kind)}${item.practice ? ` · ${ui('再看一次，不影响排期', 'One more look; the schedule does not change')}` : ''}</p>
+      <p class="trainer-meta muted small">${ui(`第 ${pos + 1} 张，共 ${queue.length} 张`, `Card ${pos + 1} of ${queue.length}`)} · ${bi(f.kind)}${item.fresh ? ` · ${ui('新卡', 'New')}` : ''}${item.practice ? ` · ${ui('再看一次，不影响排期', 'One more look; the schedule does not change')}` : ''}</p>
       ${f.html}
       <div class="trainer-actions">
         ${f.reveal ? `<button type="button" class="btn btn-primary trainer-reveal" data-reveal>${ui('先回想，再点开', 'Recall, then reveal')}</button>` : ''}
@@ -232,6 +292,7 @@ export async function setupTrainer(d: TrainerDeps) {
 
   function grade(item: Item, g: Grade) {
     const saved = store.rate(item.key, g, modeOf(item.key));
+    if (item.fresh) store.noteNew();
     if (g === 1) again(item.key);
     const [wz, we] = whenLabel(saved.due);
     d.toast(`已记录，${wz}再出现`, `Saved. Back ${we.toLowerCase()}.`);
@@ -244,11 +305,11 @@ export async function setupTrainer(d: TrainerDeps) {
   }
 
   function finish() {
-    const left = store.planRound(store.get(), undefined, canShow).length;
+    const left = store.planRound(store.get(), undefined, canShow, packKeys).keys.length;
     stage.innerHTML = `<article class="trainer-card trainer-end">
       <h2 class="trainer-ask" tabindex="-1">${ui('今天到这里', 'That is all for now')}</h2>
       <p>${ui(`这一轮复习了 ${total} 张卡。`, `You went through ${total} card${total === 1 ? '' : 's'} in this round.`)}</p>
-      ${left ? `<p><button type="button" class="btn btn-primary" data-again>${ui(`还有 ${left} 张到期，再来一轮`, `${left} more due. Another round`)}</button></p>` : ''}
+      ${left ? `<p><button type="button" class="btn btn-primary" data-again>${ui(`还有 ${left} 张可以练，再来一轮`, `${left} more to practise. Another round`)}</button></p>` : ''}
     </article>`;
     stage.querySelector<HTMLElement>('.trainer-ask')?.focus({ preventScroll: true });
     stage.querySelector('[data-again]')?.addEventListener('click', () => void startRound());

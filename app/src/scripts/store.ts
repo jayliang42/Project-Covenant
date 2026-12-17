@@ -52,6 +52,8 @@ export interface State {
   saved: Record<string, SavedVerse>;
   /** Card packs the reader started: pack id -> start date. */
   packs: Record<string, string>;
+  /** How many new cards from packs the reader has met today, so a day brings at most NEW_PER_DAY. */
+  introduced?: { day: string; n: number };
   /** The add-to-home-screen hint (iPhone and iPad Safari only): when it was shown after a lesson, and whether the reader closed it. */
   homeHint?: { shown?: string; closed?: string };
   /** Reading plans the reader started: plan id -> start date and finished day numbers. */
@@ -86,6 +88,7 @@ function normalise(raw: Partial<State>): State {
     quiz: obj(raw.quiz),
     saved: obj(raw.saved),
     packs: obj(raw.packs),
+    introduced: raw.introduced && typeof raw.introduced.day === 'string' ? raw.introduced : undefined,
   };
 }
 
@@ -354,12 +357,47 @@ export function dueCards(s = state, on = today(), kind?: 'q' | 'w' | 'v' | 'b') 
 
 /** At most this many cards in one round of the daily review. */
 export const ROUND_SIZE = 12;
+/** At most this many new cards from packs in one day. */
+export const NEW_PER_DAY = 5;
+/** New pack cards the reader can still meet today. */
+export const newLeft = (s = state, on = today()) => Math.max(0, NEW_PER_DAY - (s.introduced?.day === on ? s.introduced.n : 0));
+/** Count one new pack card as met today. */
+export function noteNew() {
+  update((s) => {
+    const on = today();
+    s.introduced = { day: on, n: (s.introduced?.day === on ? s.introduced.n : 0) + 1 };
+  });
+}
 /**
- * The cards for one round: due cards, flagged first and then the longest overdue, at most ROUND_SIZE.
+ * The cards for one round: due cards first, flagged and then the longest overdue; then, if there is
+ * room, cards from the reader's packs that they have not met, up to what is left of today's new cards.
  * `canShow` leaves out cards the page cannot draw (for example a word that is no longer in the glossary).
+ * Returns the keys, and which of them are new.
  */
-export function planRound(s = state, on = today(), canShow: (key: string) => boolean = () => true, size = ROUND_SIZE) {
-  return dueCards(s, on).filter(canShow).slice(0, size);
+export function planRound(s = state, on = today(), canShow: (key: string) => boolean = () => true, packKeys: string[] = [], size = ROUND_SIZE) {
+  const due = dueCards(s, on).filter(canShow).slice(0, size);
+  const room = Math.min(size - due.length, newLeft(s, on));
+  const fresh = room > 0 ? [...new Set(packKeys)].filter((k) => !s.cards[k] && canShow(k)).slice(0, room) : [];
+  return { keys: [...due, ...fresh], fresh: new Set(fresh) };
+}
+
+// ---------- packs ----------
+export function setPack(id: string, on: boolean) {
+  update((s) => {
+    if (on) s.packs[id] = s.packs[id] || today();
+    else delete s.packs[id];
+  });
+}
+/** For a pack's cards: how many the reader has met, and how many are remembered. */
+export function packNumbers(keys: string[], s = state) {
+  let met = 0;
+  let remembered = 0;
+  for (const k of keys) {
+    const st = cardState(s.cards[k]);
+    if (st !== 'new') met += 1;
+    if (st === 'remembered') remembered += 1;
+  }
+  return { met, remembered, total: keys.length };
 }
 
 // ---------- saved verses ----------

@@ -1,0 +1,48 @@
+---
+import AppLayout from '../layouts/AppLayout.astro';
+import T from '../components/T.astro';
+import { url } from '../lib/content';
+import { loadPacks, KIND_TEXT, type PackKind } from '../lib/packs';
+
+const packs = await loadPacks();
+const kinds: PackKind[] = ['words', 'books', 'verses'];
+// Verse packs are listed under their learning path.
+const sections = (kind: PackKind) => {
+  const list = packs.filter((p) => p.kind === kind);
+  const names = [...new Map(list.map((p) => [p.section.zh, p.section])).values()];
+  return kind === 'verses' ? names.map((n) => ({ name: n, packs: list.filter((p) => p.section.zh === n.zh) })) : [{ name: undefined, packs: list }];
+};
+---
+<AppLayout title="卡包" description="不读课也能练的卡：基础词语、圣经书卷和各单元的经文" back={{ href: url('review/'), label: { zh: '今日复习', en: "Today's review" } }}>
+  <header class="page-head">
+    <h1><T zh="卡包" en="Card packs" /></h1>
+    <p class="muted"><T zh="加入一个卡包以后，它的卡会出现在“今日复习”里，每天最多 5 张新卡，和到期的卡一起练。随时可以移出；已经练过的记录会留着。" en="Once you add a pack, its cards come up in Today's review: at most 5 new cards a day, together with the cards that are due. You can take a pack out at any time; what you have practised is kept." /></p>
+    <p><a class="btn" href={url('review/')}><T zh="去今日复习" en="Go to today's review" /></a></p>
+  </header>
+
+  {kinds.map((kind) => (
+    <section class="pack-kind" id={kind}>
+      <h2><T zh={KIND_TEXT[kind].title.zh} en={KIND_TEXT[kind].title.en} /></h2>
+      <p class="muted small"><T zh={KIND_TEXT[kind].about.zh} en={KIND_TEXT[kind].about.en} /></p>
+      {sections(kind).map((sec) => (
+        <div class="pack-section">
+          {sec.name && <h3><T zh={sec.name.zh} en={sec.name.en} /></h3>}
+          <ul class="pack-list">
+            {sec.packs.map((p) => (
+              <li class="pack-row" id={p.id} data-pack={p.id}>
+                <div class="pack-name">
+                  <strong><T zh={p.title.zh} en={p.title.en} /></strong>
+                  <span class="muted small" data-pack-numbers><T zh={`${p.cards.length} 张`} en={`${p.cards.length} cards`} /></span>
+                </div>
+                <button type="button" class="btn pack-toggle" data-pack-toggle={p.id} aria-pressed="false">
+                  <span class="when-off"><T zh="加入训练" en="Add to review" /></span>
+                  <span class="when-on"><T zh="已加入 · 移出" en="Added · Remove" /></span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+  ))}
+</AppLayout>

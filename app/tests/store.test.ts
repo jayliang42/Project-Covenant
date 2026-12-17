@@ -304,9 +304,37 @@ test('a round holds at most twelve due cards, flagged first, and leaves out card
     s.cards['w:gone'] = { step: 1, due: day(-30) };
     s.cards['w:grace'] = { step: 1, due: day(0), flag: true };
   });
-  const round = store.planRound(undefined, undefined, (k) => k !== 'w:gone');
+  const round = store.planRound(undefined, undefined, (k) => k !== 'w:gone', ['b:Ruth']).keys;
   assert.equal(round.length, store.ROUND_SIZE);
   assert.equal(round[0], 'w:grace');
   assert.equal(round[1], 'q:a/l19#0');
   assert.equal(round.includes('w:gone'), false);
+  assert.equal(round.includes('b:Ruth'), false);
+});
+
+test('new pack cards fill the room left in a round, at most five a day, and skip cards already met', () => {
+  store.update((s) => (s.cards['q:a/x#0'] = { step: 1, due: day(0) }));
+  store.rate('b:Ruth', 3);
+  const keys = ['b:Genesis', 'b:Exodus', 'b:Ruth', 'b:Leviticus', 'b:Numbers', 'b:Deuteronomy', 'b:Joshua', 'b:Judges'];
+  const r = store.planRound(undefined, undefined, undefined, keys);
+  assert.deepEqual(r.keys, ['q:a/x#0', 'b:Genesis', 'b:Exodus', 'b:Leviticus', 'b:Numbers', 'b:Deuteronomy']);
+  assert.deepEqual([...r.fresh], ['b:Genesis', 'b:Exodus', 'b:Leviticus', 'b:Numbers', 'b:Deuteronomy']);
+  for (let i = 0; i < 3; i++) store.noteNew();
+  assert.equal(store.newLeft(), 2);
+  assert.equal(store.planRound(undefined, undefined, undefined, keys).fresh.size, 2);
+  go(1);
+  assert.equal(store.newLeft(), 5);
+});
+
+test('starting and stopping a pack, and counting its cards', () => {
+  store.setPack('books-law', true);
+  assert.equal(store.get().packs['books-law'], day(0));
+  go(2);
+  store.setPack('books-law', true);
+  assert.equal(store.get().packs['books-law'], day(0));
+  store.rate('b:Genesis', 3);
+  store.update((s) => (s.cards['b:Exodus'] = { step: 3, due: day(9), last: day(2) }));
+  assert.deepEqual(store.packNumbers(['b:Genesis', 'b:Exodus', 'b:Leviticus']), { met: 2, remembered: 1, total: 3 });
+  store.setPack('books-law', false);
+  assert.equal(store.get().packs['books-law'], undefined);
 });

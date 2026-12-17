@@ -6,6 +6,7 @@ import Icon from '../../components/Icon.astro';
 import IconSprite from '../../components/IconSprite.astro';
 import ProgressRing from '../../components/ProgressRing.astro';
 import { loadTracks, artUrl, lessonUrl, reviewUrl, url, type TrackNode } from '../../lib/content';
+import { loadPacks } from '../../lib/packs';
 
 export async function getStaticPaths() {
   const tracks = await loadTracks();
@@ -13,6 +14,7 @@ export async function getStaticPaths() {
 }
 const { track } = Astro.props as { track: TrackNode };
 const d = track.data;
+const packCounts = new Map((await loadPacks()).map((p) => [p.id, p.cards.length]));
 ---
 <AppLayout title={d.title.zh} description={d.description.zh} accent={d.color} back={{ href: url('tracks/'), label: { zh: '路径', en: 'Paths' } }}>
   <header class="track-hero">
@@ -45,6 +47,11 @@ const d = track.data;
           <span class="unit-bar" aria-hidden="true"><span></span></span>
           <small class="unit-label" data-unit-label></small>
         </summary>
+        {packCounts.has(`unit-${track.id}-${unit.id}`) && (
+          <p class="unit-pack-row" data-unit-pack={`unit-${track.id}-${unit.id}`} data-unit-key={`${track.id}:${unit.id}`} hidden>
+            <button type="button" class="btn" data-start-pack={`unit-${track.id}-${unit.id}`}><T zh={`读完了。把这个单元的 ${packCounts.get(`unit-${track.id}-${unit.id}`)} 节经文加入训练`} en={`Done. Add this unit's ${packCounts.get(`unit-${track.id}-${unit.id}`)} verses to your review`} /></button>
+          </p>
+        )}
         <p class="offline-row"><button type="button" class="btn btn-ghost" data-offline-unit hidden><T zh="离线保存这门课" en="Save this course for offline reading" /></button><small class="muted" data-offline-status aria-live="polite"></small></p>
         <ol class="path">
           {unit.lessons.map((l) =>

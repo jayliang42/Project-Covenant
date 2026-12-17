@@ -116,6 +116,11 @@ document.addEventListener('click', (e) => {
   const pair = target.closest<HTMLElement>('[data-set-pair]');
   if (pair) store.update((s) => (s.settings.pair = pair.dataset.setPair as 'sentence' | 'paragraph'));
 
+  const startPack = target.closest<HTMLElement>('[data-start-pack]');
+  if (startPack) {
+    store.setPack(startPack.dataset.startPack || '', true);
+    toast('已加入。这些经文会出现在“今日复习”里，每天最多 5 张新卡。', 'Added. These verses will come up in your review, at most 5 new cards a day.');
+  }
   const choose = target.closest<HTMLElement>('[data-choose-track], [data-set-track]');
   if (choose) {
     const id = choose.dataset.chooseTrack || choose.dataset.setTrack!;
@@ -142,6 +147,8 @@ function renderProgress(s: State) {
     for (const u of t.units) {
       const ud = u.lessons.filter((id) => s.completed[id]).length;
       $$(`[data-unit-mastery="${t.id}:${u.id}"]`).forEach((el) => (el.innerHTML = ud ? numbersHtml(courseNumbers(t, u.id, s)) : ''));
+      // A finished unit offers its verses as a card pack, until the reader adds it.
+      $$(`[data-unit-key="${t.id}:${u.id}"]`).forEach((el) => el.toggleAttribute('hidden', !(u.lessons.length && ud === u.lessons.length) || Boolean(s.packs[el.dataset.unitPack || ''])));
       $$(`[data-unit-progress="${t.id}:${u.id}"]`).forEach((el) => {
         el.style.setProperty('--p', u.lessons.length ? String(ud / u.lessons.length) : '0');
         const label = el.querySelector('[data-unit-label]');
@@ -643,6 +650,38 @@ function renderReviewCount(s: State) {
   $$('[data-review-card-n]').forEach((el) => (el.textContent = String(n)));
 }
 
+/** The packs page: each pack's buttons and numbers. */
+async function setupPacks() {
+  const rows = $$('[data-pack]');
+  if (!rows.length) return;
+  const catalog = await getJson<{ id: string; keys: string[] }[]>('data/packs.json');
+  const keys = new Map((Array.isArray(catalog) ? catalog : []).map((p) => [p.id, p.keys]));
+  const paint = (s: State) =>
+    rows.forEach((row) => {
+      const id = row.dataset.pack || '';
+      const on = Boolean(s.packs[id]);
+      row.querySelector('[data-pack-toggle]')?.setAttribute('aria-pressed', String(on));
+      const k = keys.get(id);
+      const el = row.querySelector<HTMLElement>('[data-pack-numbers]');
+      if (!k || !el) return;
+      const n = store.packNumbers(k, s);
+      el.innerHTML = n.met
+        ? ui(`练过 ${n.met} / ${n.total} 张，记住 ${n.remembered} 张`, `Practised ${n.met} / ${n.total}, remembered ${n.remembered}`)
+        : ui(`${n.total} 张`, `${n.total} cards`);
+    });
+  rows.forEach((row) =>
+    row.querySelector('[data-pack-toggle]')?.addEventListener('click', () => {
+      const id = row.dataset.pack || '';
+      const on = !store.get().packs[id];
+      store.setPack(id, on);
+      if (on) toast('已加入。新卡会出现在“今日复习”里，每天最多 5 张。', 'Added. New cards will come up in your review, at most 5 a day.');
+      else toast('已移出。练过的记录还在。', 'Removed. What you practised is kept.');
+    }),
+  );
+  store.subscribe(paint);
+  paint(store.get());
+}
+
 function renderSavedVerses(s: State) {
   const box = document.querySelector<HTMLElement>('[data-my-verses]');
   if (!box) return;
@@ -682,6 +721,9 @@ function setupOffline() {
         const extra = [
           `${BASE}review/`,
           `${BASE}data/glossary.json`,
+          `${BASE}data/packs.json`,
+          ...$$<HTMLElement>('[data-unit-pack]', unit || document).map((el) => `${BASE}data/packs/${el.dataset.unitPack}.json`),
+          ...Object.keys(store.get().packs).map((id) => `${BASE}data/packs/${id}.json`),
           ...(course ? [`${BASE}data/quiz/${course}.json`] : []),
           ...$$<HTMLAnchorElement>('.review-node a', unit || document).map((a) => a.href),
         ];
@@ -935,6 +977,7 @@ loadCourse()
   });
 setupReviewSample();
 setupVerses();
+void setupPacks();
 setupPlans();
 setupOffline();
 setupReadAloud();

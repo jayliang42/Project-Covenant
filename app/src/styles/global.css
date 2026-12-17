@@ -897,3 +897,21 @@ a.term:hover { text-decoration-style: solid; }
 .trainer-confuse dl { margin: 0; }
 .trainer-confuse dt { font-weight: 650; margin-top: 4px; }
 .trainer-confuse dd { margin: 2px 0 0; }
+
+/* Card packs (/packs/). */
+.pack-kind { margin: 28px 0 8px; }
+.pack-kind > h2 { margin-bottom: 4px; }
+.pack-section h3 { font-size: 1rem; margin: 18px 0 6px; }
+.pack-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.pack-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 10px 14px;
+}
+.pack-name { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pack-toggle .when-on, .pack-toggle[aria-pressed="true"] .when-off { display: none; }
+.pack-toggle[aria-pressed="true"] .when-on { display: inline; }
+.pack-toggle[aria-pressed="true"] { background: color-mix(in srgb, var(--accent-text) 10%, var(--surface)); border-color: var(--accent-text); }
+.trainer-books { margin: 4px 0 0; padding-left: 1.2em; columns: 2; column-gap: 24px; }
+.trainer-books li[aria-current="true"] { font-weight: 700; }
+.unit-pack-row { margin: 6px 0 0; }
+.unit-pack-row[hidden] { display: none; }

@@ -10,6 +10,7 @@ This page says how the app decides when a card comes back. The code is in `src/s
 - [The four answers | 四档](#grades)
 - [Other rules | 其他规则](#rules)
 - [Word cards | 词语卡](#word-cards)
+- [Card packs | 卡包](#packs)
 - [Saved data | 存下来的数据](#saved-data)
 
 <a id="kinds"></a>
@@ -64,6 +65,18 @@ The app marks a quiz question itself: a right answer counts as 3 and a wrong one
 
 The back of a word card shows the glossary definition. For 41 words it also shows an example verse, and for 16 words it shows the definition of a word that is easy to mix up with it, such as grace and mercy. Both come from `src/data/cards/words.yaml` and are checked by `tools/check_cards.py`.<br>
 词语卡的背面显示词汇表里的释义。其中 41 个词还显示一节例句；16 个词还并排显示一个容易和它混淆的词的释义，例如恩典和怜悯。这两样都写在 `src/data/cards/words.yaml`，由 `tools/check_cards.py` 检查。
+
+<a id="packs"></a>
+## Card Packs | 卡包
+
+A reader can add card packs at `/packs/` and practise without reading a lesson first. The packs are built from what the site already has: the five glossary groups, the 66 books in their eight groups, and, for each unit, the single verses its lessons quote. A reader who finishes every lesson of a unit is offered that unit's verses on the path page.<br>
+读者可以在 `/packs/` 加入卡包，不读课也能练。卡包都由网站已有的内容生成：词汇表的五组词、按八组分的 66 卷书，以及每个单元各课引用的单节经文。读完一个单元的全部课程以后，路径页会提出把这个单元的经文加入训练。
+
+A round shows the due cards first. If there is room, it adds cards from the reader's packs that they have not met, taking turns between packs, and at most 5 new cards a day.<br>
+一轮先出到期的卡。还有空位时，再从读者的卡包里加没练过的卡，几个卡包轮流出，每天最多 5 张新卡。
+
+A book card asks which group a book belongs to, or which book comes after it.<br>
+书卷卡问一卷书属于哪一组，或者它后面是哪一卷。
 
 <a id="saved-data"></a>
 ## Saved Data | 存下来的数据

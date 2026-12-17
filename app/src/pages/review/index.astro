@@ -10,9 +10,9 @@ import { url } from '../../lib/content';
     <p class="muted small"><T zh="电脑上可以按空格或回车点开，按 1 到 4 选档。" en="On a computer, press Space or Enter to reveal and 1 to 4 to answer." /> <a href={url('review/rules/')}><T zh="复习规则" en="How review works" /></a></p>
   </header>
   <section class="trainer" data-trainer>
-    <p class="muted" data-review-empty hidden><T zh="今天没有要复习的卡。读完一课、做了测验，明天这里就会有卡。" en="Nothing is due today. Finish a lesson and its quick check, and cards will appear here tomorrow." /></p>
+    <p class="muted" data-review-empty hidden><T zh="今天没有要复习的卡。读完一课、做了测验，明天这里就会有卡。也可以加入一个卡包，不读课也能练。" en="Nothing is due today. Finish a lesson and its quick check, and cards will appear here tomorrow. You can also add a card pack and practise without reading a lesson." /> <a href={url('packs/')}><T zh="看看卡包" en="See the card packs" /></a></p>
     <div data-trainer-stage aria-live="off"></div>
     <noscript><p class="muted"><T zh="复习要用到 JavaScript。" en="Review needs JavaScript." /></p></noscript>
   </section>
-  <p><a class="btn" href={url('me/#verses')}><T zh="我收藏的经文" en="My saved verses" /></a></p>
+  <p class="review-links"><a class="btn" href={url('packs/')}><T zh="卡包" en="Card packs" /></a> <a class="btn" href={url('me/#verses')}><T zh="我收藏的经文" en="My saved verses" /></a></p>
 </AppLayout>
