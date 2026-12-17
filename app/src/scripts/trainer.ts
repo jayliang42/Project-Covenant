@@ -21,7 +21,9 @@ const ui = (zh: string, en: string) => `<span data-ui="zh">${esc(zh)}</span><spa
 const bi = (t: Text) =>
   t.en ? `<span data-lang="zh" class="bi-zh">${esc(t.zh)}</span><span data-lang="en" lang="en" class="bi-en">${esc(t.en)}</span>` : `<span data-lang="both">${esc(t.zh)}</span>`;
 
-type Term = [string, string, string, string];
+type VerseText = { ref: string; refEn: string; zh: string; en?: string };
+/** [Chinese, English, Chinese definition, English definition, example verse, easy-to-mix-up ids] (data/glossary.json). */
+type Term = [string, string, string, string, VerseText | null, string[]];
 /** Glossary definitions may hold Markdown links to other entries; a card shows only their words. */
 const plain = (s = '') => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
 interface Item { key: string; practice: boolean }
@@ -102,7 +104,8 @@ export async function setupTrainer(d: TrainerDeps) {
     const card = store.get().cards[key];
     if (kind === 'w') {
       const id = key.slice(2);
-      const [zh, en, defZh, defEn] = terms[id];
+      const [zh, en, defZh, defEn, example, confuse = []] = terms[id];
+      const others = confuse.filter((o) => terms[o]);
       const explain = modeOf(key) === 'explain';
       let h = 0;
       for (const c of id + store.today()) h = (h * 31 + c.charCodeAt(0)) >>> 0;
@@ -123,6 +126,8 @@ export async function setupTrainer(d: TrainerDeps) {
           <div class="trainer-back" hidden>
             <p class="trainer-term"><strong>${esc(zh)} · <span lang="en">${esc(en)}</span></strong></p>
             <p>${bi({ zh: plain(defZh), en: plain(defEn) })}</p>
+            ${example ? `<figure class="trainer-example"><figcaption class="muted small">${ui('例句', 'Example')} · ${bi({ zh: example.ref, en: example.refEn })}</figcaption><blockquote>${bi({ zh: example.zh, en: example.en })}</blockquote></figure>` : ''}
+            ${others.length ? `<div class="trainer-confuse"><p class="muted small">${ui('容易和它混淆的词', 'Easy to mix up with')}</p><dl>${others.map((o) => `<dt>${esc(terms[o][0])} · <span lang="en">${esc(terms[o][1])}</span></dt><dd>${bi({ zh: plain(terms[o][2]), en: plain(terms[o][3]) })}</dd>`).join('')}</dl></div>` : ''}
             ${store.struggling(card) ? `<p class="small"><a href="${d.base}glossary/#${esc(id)}">${ui('这个词连着两次没想起来，到词汇表再看一遍', 'Missed twice in a row. Read it again in the glossary')}</a></p>` : ''}
           </div>`,
       };

@@ -9,6 +9,7 @@ This page says how the app decides when a card comes back. The code is in `src/s
 - [The ladder | 阶梯](#ladder)
 - [The four answers | 四档](#grades)
 - [Other rules | 其他规则](#rules)
+- [Word cards | 词语卡](#word-cards)
 - [Saved data | 存下来的数据](#saved-data)
 
 <a id="kinds"></a>
@@ -57,6 +58,12 @@ The app marks a quiz question itself: a right answer counts as 3 and a wrong one
 3. A card the reader marks as easy to mix up uses gaps of 1, 1, 3 and 7 days, climbs one rung at a time, and comes first in a round.<br>读者标为“容易混淆”的卡，间隔改为 1、1、3、7 天，每次只升一格，并排在一轮的最前面。
 4. After two misses in a row, the review points the reader back to the lesson or the glossary entry.<br>连续两次没想起来，复习页给出回到这一课或词汇表条目的链接。
 5. A word card asks for recall on rungs 0 and 1. From rung 2 it asks the reader to explain the word in their own words, and it cannot climb past rung 2 until they have done so once.<br>词语卡在第 0、1 格问回想；从第 2 格起请读者用自己的话讲这个词，讲对过一次之前不能升过第 2 格。
+
+<a id="word-cards"></a>
+## Word Cards | 词语卡
+
+The back of a word card shows the glossary definition. For 41 words it also shows an example verse, and for 16 words it shows the definition of a word that is easy to mix up with it, such as grace and mercy. Both come from `src/data/cards/words.yaml` and are checked by `tools/check_cards.py`.<br>
+词语卡的背面显示词汇表里的释义。其中 41 个词还显示一节例句；16 个词还并排显示一个容易和它混淆的词的释义，例如恩典和怜悯。这两样都写在 `src/data/cards/words.yaml`，由 `tools/check_cards.py` 检查。
 
 <a id="saved-data"></a>
 ## Saved Data | 存下来的数据

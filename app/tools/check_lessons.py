@@ -398,6 +398,8 @@ def main() -> int:
     mode = "sources" if bible.using_sources() else "lock"
     print(f"lessons: {len(files)}  problems: {total}  (scripture from {mode})")
     if update and not args:
+        import check_cards  # card verses stay in the lock too
+        check_cards.touch_verses()
         print("lock verses:", bible.write_lock())
     return 1 if total else 0
 

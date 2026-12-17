@@ -53,6 +53,22 @@ How the numbers are counted: only Chinese characters count. The Chinese half of 
 `template-baseline.json` used to list the lessons that did not meet a rule yet. The list reached zero on 2026-12-10 and the file was removed, so every lesson must now pass every rule. Do not bring the file back to let a lesson through; fix the lesson.<br>
 `template-baseline.json` 原来记着还不达标的课。名单在 2026-12-10 清空，文件已经删除，现在每一课都必须通过每一条规则。不要为了放行某一课把文件加回来，要改课文。
 
+<a id="cards"></a>
+## Check the Review Cards | 检查复习卡
+
+```bash
+python3 app/tools/check_cards.py
+```
+
+`src/data/cards/words.yaml` adds two things to a glossary word's review card: an example verse and the words that are easy to mix up with it. The word and its definition stay in `Glossary/README.md`.<br>
+`src/data/cards/words.yaml` 给词汇表里一个词的复习卡加两样东西：一节例句，以及容易和它混淆的词。词和释义仍然只写在 `Glossary/README.md`。
+
+The check reports a word that is not in the glossary, an easy-to-mix-up pair listed only one way, and an example verse that is not a single verse in `scripture-lock.json` or whose Chinese text does not contain the word. A one-character word gets no example verse. CI runs this check next to the lesson check.<br>
+检查会报告：词汇表里没有的词；只写了一边的混淆词对；例句不是锁文件里的单独一节，或者和合本那一节里没有这个词。只有一个字的词不配例句。CI 在课程检查后面运行这项检查。
+
+`check_lessons.py --update-lock` keeps the example verses in the lock, so a card verse stays there even if no lesson cites it.<br>
+`check_lessons.py --update-lock` 会把例句一起留在锁文件里，所以即使没有课引用某节例句，它也不会被删掉。
+
 <a id="new-verses"></a>
 ## Cite a New Verse | 引用新的经文
 

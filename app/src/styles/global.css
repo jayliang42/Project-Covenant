@@ -890,3 +890,10 @@ a.term:hover { text-decoration-style: solid; }
   .trainer-card { padding: 16px; }
 }
 .trainer-end { align-items: flex-start; }
+.trainer-example { margin: 4px 0 10px; }
+.trainer-example blockquote { margin: 4px 0 0; padding-left: 12px; border-left: 3px solid var(--gold); display: flex; flex-direction: column; gap: 4px; line-height: 1.75; }
+.trainer-confuse { background: var(--surface-2); border-radius: var(--radius-sm); padding: 10px 14px; margin-top: 6px; }
+.trainer-confuse p { margin: 0 0 4px; }
+.trainer-confuse dl { margin: 0; }
+.trainer-confuse dt { font-weight: 650; margin-top: 4px; }
+.trainer-confuse dd { margin: 2px 0 0; }

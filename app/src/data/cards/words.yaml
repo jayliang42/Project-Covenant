@@ -1,0 +1,108 @@
+# Word cards: what each glossary word adds on the back of its card in the daily review.
+# The word and its definition come from Glossary/README.md; only the extras are written here.
+#   verse:   an example verse. It must be in app/tools/scripture-lock.json, and its Chinese text
+#            must contain the word. Leave it out when no cited verse uses the word.
+#   confuse: words that are easy to mix up with this one. Pairs go both ways. The card back shows
+#            both glossary definitions side by side; nothing new is written.
+# Checked by app/tools/check_cards.py. Rules: app/REVIEW_RULES.md.
+
+creation:
+  verse: Genesis 2:3
+promise:
+  verse: Romans 4:21
+blessing:
+  verse: 1 Peter 3:9
+faith:
+  verse: Luke 17:5
+grace:
+  verse: Titus 2:11
+  confuse: [mercy]
+repentance:
+  verse: Romans 2:4
+forgiveness:
+  verse: Psalms 130:4
+salvation:
+  verse: Isaiah 12:3
+  confuse: [redemption]
+redemption:
+  verse: Romans 3:24
+  confuse: [salvation]
+messiah:
+  verse: John 1:41
+  confuse: [christ]
+christ:
+  verse: Acts 8:5
+  confuse: [messiah]
+gospel:
+  confuse: [gospels]
+gospels:
+  confuse: [gospel]
+kingdom:
+  verse: Mark 4:26
+holy-spirit:
+  verse: Acts 13:52
+disciple:
+  verse: John 6:66
+  confuse: [apostle]
+apostle:
+  verse: Acts 2:43
+  confuse: [disciple]
+gentile:
+  verse: Acts 15:19
+israel:
+  verse: Psalms 121:4
+  confuse: [judah]
+judah:
+  verse: 2 Chronicles 17:9
+  confuse: [israel]
+prophet:
+  verse: Haggai 1:3
+  confuse: [priest]
+priest:
+  verse: Luke 1:9
+  confuse: [prophet]
+law:
+  verse: 2 Kings 22:11
+tabernacle:
+  verse: Exodus 40:34
+  confuse: [temple]
+temple:
+  verse: Habakkuk 2:20
+  confuse: [tabernacle]
+sacrifice:
+  verse: Luke 2:24
+passover:
+  verse: Luke 2:41
+exile:
+  verse: Ezekiel 1:2
+return:
+  verse: Isaiah 10:21
+resurrection:
+  verse: 1 Corinthians 15:21
+parable:
+  verse: Luke 18:1
+psalm:
+  verse: Luke 24:44
+wisdom:
+  verse: Proverbs 3:19
+pentecost:
+  verse: Acts 2:1
+prayer:
+  verse: Colossians 4:2
+worship:
+  verse: Psalms 86:9
+baptism:
+  verse: Mark 1:4
+cross:
+  verse: 1 Corinthians 1:18
+holiness:
+  verse: Ephesians 4:24
+mercy:
+  verse: Ephesians 2:4
+  confuse: [grace]
+sabbath:
+  verse: Exodus 20:8
+amen:
+  verse: Psalms 41:13
+pharisee:
+  verse: John 3:1
