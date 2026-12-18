@@ -48,3 +48,11 @@ test('人子啊 addressing Ezekiel is not taken for the title Son of Man', () =>
   assert.ok(!termsIn('他对我说：“人子啊，你站起来”').includes('son-of-man'));
   assert.ok(termsIn('人子来，并不是要受人的服事').includes('son-of-man'));
 });
+
+test('the last day of a feast and a church fasting season are not taken for the glossary senses', () => {
+  assert.ok(!termsIn('节期的末日，就是最大之日').includes('last-day'));
+  assert.ok(!termsIn('住棚节的末日，耶稣站着').includes('last-day'));
+  assert.ok(termsIn('在末日我要叫他复活').includes('last-day'));
+  assert.ok(!termsIn('一个禁食节期：大斋期').includes('festivals'));
+  assert.ok(termsIn('耶和华的节期').includes('festivals'));
+});

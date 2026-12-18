@@ -21,6 +21,7 @@ Each “first use” link points to the page where the recommended beginner rout
 - Journey and hope | 旅程与盼望: [Exodus / 出埃及](#exodus) · [Exile / 被掳](#exile) · [Return / 归回](#return) · [Resurrection / 复活](#resurrection) · [Parable / 比喻](#parable) · [Psalm / 诗篇](#psalm) · [Wisdom / 智慧](#wisdom) · [Canon / 正典](#canon) · [Pentecost / 五旬节](#pentecost) · [New creation / 新创造](#new-creation)
 - Prayer and church life | 祷告与教会生活: [Prayer / 祷告](#prayer) · [Worship / 敬拜](#worship) · [Baptism / 洗礼](#baptism) · [Lord’s Supper / 圣餐](#lords-supper) · [Cross / 十字架](#cross) · [Holiness / 圣洁](#holiness) · [Righteousness / 义](#righteousness) · [Mercy / 怜悯](#mercy) · [Sabbath / 安息日](#sabbath) · [Lord / 主](#lord) · [Amen / 阿们](#amen) · [Hallelujah / 哈利路亚](#hallelujah) · [Pharisee / 法利赛人](#pharisee) · [Epistle / 书信](#epistle) · [Apocalyptic / 启示文学](#apocalyptic)
 - More words from the lessons | 课程里的更多词语: [Angel / 天使](#angel) · [Satan or devil / 撒但（魔鬼）](#satan) · [Miracle / 神迹](#miracle) · [Eternal life / 永生](#eternal-life) · [Witness / 见证](#witness) · [Elder / 长老](#elder) · [Deacon / 执事](#deacon) · [Spiritual gift / 恩赐](#spiritual-gift) · [Fasting / 禁食](#fasting) · [Temptation / 试探](#temptation) · [Lamb / 羔羊](#lamb) · [High priest / 大祭司](#high-priest) · [Circumcision / 割礼](#circumcision) · [Synagogue / 会堂](#synagogue) · [Sanhedrin / 公会](#sanhedrin) · [Confession of sin / 认罪](#confession) · [Prophecy / 预言](#prophecy) · [Son of Man / 人子](#son-of-man) · [Son of God / 神的儿子](#son-of-god) · [Reconciliation / 和好](#reconciliation) · [Vision / 异象](#vision) · [Idol / 偶像](#idol) · [Saint / 圣徒](#saint) · [Scribe / 文士](#scribe) · [Judge (leader) / 士师](#judge) · [Tax collector / 税吏](#tax-collector) · [Ten Commandments / 十诫](#ten-commandments) · [Levite / 利未人](#levite) · [Burnt offering / 燔祭](#burnt-offering) · [Born again / 重生](#born-again) · [Ark of the covenant / 约柜](#ark-of-the-covenant) · [Most Holy Place / 至圣所](#most-holy-place) · [Mediator / 中保](#mediator) · [Savior / 救主](#savior) · [Sadducee / 撒都该人](#sadducee) · [Festival of Booths / 住棚节](#festival-of-booths) · [Day of Atonement / 赎罪日](#day-of-atonement)
+- More words, second set | 更多词语（第二组）: [Fear of the Lord / 敬畏](#fear-of-the-lord) · [Clean / 洁净](#clean) · [Shepherd / 牧人](#shepherd) · [Festivals / 节期](#festivals) · [Sanctuary / 圣所](#sanctuary) · [Giving / 奉献](#giving) · [Lord’s Day / 主日](#lords-day) · [Intercession / 代求](#intercession) · [Sheol or Hades / 阴间](#sheol) · [Ransom / 赎价](#ransom) · [Chosen / 拣选](#chosen) · [Sanctification / 成圣](#sanctification) · [Last day / 末日](#last-day) · [Altar / 祭坛](#altar) · [Promised land / 应许之地](#promised-land) · [Wilderness / 旷野](#wilderness) · [Sin offering / 赎罪祭](#sin-offering) · [Chief priests / 祭司长](#chief-priests) · [Samaritan / 撒马利亚人（撒玛利亚人）](#samaritan) · [Northern kingdom / 北国](#northern-kingdom) · [Southern kingdom / 南国](#southern-kingdom) · [Father in heaven / 天父](#father-in-heaven) · [Flesh / 肉体](#flesh) · [Hell / 地狱](#hell) · [Remnant / 余民](#remnant) · [Fruit of the Spirit / 圣灵的果子](#fruit-of-the-spirit) · [Judgment / 审判](#judgment) · [Anointed one / 受膏者](#anointed-one) · [Inspiration or oracle / 默示](#inspiration) · [Kingdom of heaven / 天国](#kingdom-of-heaven)
 
 - Further study | 继续研读: [Trinity / 三一／三位一体](#trinity) · [Incarnation / 道成肉身](#incarnation) · [Atonement / 赎罪](#atonement) · [Justification / 称义](#justification) · [Manuscript / 抄本](#manuscript) · [Reception history / 接收史](#reception-history) · [Septuagint / 七十士译本](#septuagint)
 
@@ -825,6 +826,252 @@ The yearly day when the high priest made atonement for himself and the people. I
 每年一次的日子，大祭司为自己和百姓赎罪。以色列人这一天不做工，要刻苦己心。
 
 **Read | 阅读：** Leviticus 16:29–34; Leviticus 23:27 / 利未记 16:29–34；利未记 23:27
+
+<a id="terms-96"></a>
+## More Words from the Lessons, Second Set | 课程里的更多词语（第二组）
+
+A second set of words the lessons use often. As in the first set, each explanation stays with what the listed verses say.<br>
+课程里常用的第二组词。和第一组一样，每条解释只写所列经文说到的内容。
+
+<a id="fear-of-the-lord"></a>
+### Fear of the Lord | 敬畏
+
+Deep respect and awe toward God, shown in trusting and obeying him. Proverbs calls the fear of the LORD the beginning of knowledge.<br>
+对神深深的尊敬和畏惧，表现在信靠和顺服他。箴言说，敬畏耶和华是知识的开端。
+
+**Read | 阅读：** Deuteronomy 10:12; Proverbs 1:7 / 申命记 10:12；箴言 1:7
+
+<a id="clean"></a>
+### Clean | 洁净
+
+In the law of Moses, being fit to take part in worship. Certain foods, skin diseases and touching a dead body made a person unclean. In Peter’s vision God said not to call unclean what he has made clean.<br>
+在摩西律法里，指可以参与敬拜的状态。某些食物、皮肤病和摸死尸，会使人不洁净。彼得在异象里听见神说，神所洁净的，不可当作俗物。
+
+**Read | 阅读：** Leviticus 11:46–47; Leviticus 13:45–46; Numbers 19:11; Acts 10:15 / 利未记 11:46–47；利未记 13:45–46；民数记 19:11；使徒行传 10:15
+
+<a id="shepherd"></a>
+### Shepherd | 牧人
+
+Someone who looks after sheep. The Bible also uses the word for God and for leaders who care for his people, and Jesus calls himself the good shepherd.<br>
+看守羊群的人。圣经也用这个词指神，以及照管神百姓的领袖；耶稣称自己是好牧人。
+
+**Read | 阅读：** Psalm 23:1; Ezekiel 34:2; John 10:11 / 诗篇 23:1；以西结书 34:2；约翰福音 10:11
+
+<a id="festivals"></a>
+### Festivals | 节期
+
+The yearly feasts God appointed for Israel. Three times a year the men were to come before him: at the Feast of Unleavened Bread, the Feast of Weeks and the Festival of Booths.<br>
+神为以色列定的每年的节日。男丁一年三次要朝见神，就是在除酵节、七七节、住棚节。
+
+**Read | 阅读：** Leviticus 23:2; Deuteronomy 16:16 / 利未记 23:2；申命记 16:16
+
+<a id="sanctuary"></a>
+### Sanctuary | 圣所
+
+A holy place made for God to live among his people. It can mean the whole tabernacle or temple, or its outer holy room in front of the Most Holy Place.<br>
+为神造的圣洁地方，好让神住在百姓中间。它可以指整个会幕或圣殿，也可以指至圣所外面的那一间。
+
+**Read | 阅读：** Exodus 25:8; Exodus 26:33 / 出埃及记 25:8；出埃及记 26:33
+
+<a id="giving"></a>
+### Giving | 奉献
+
+Giving to God, with money and goods and with one’s whole self. Paul says God loves a cheerful giver, and he urges believers to present their bodies as a living sacrifice.<br>
+把钱财物品，也把自己献给神。保罗说，捐得乐意的人是神所喜爱的；他也劝信徒将身体献上，当作活祭。
+
+**Read | 阅读：** 2 Corinthians 9:7; Romans 12:1 / 哥林多后书 9:7；罗马书 12:1
+
+<a id="lords-day"></a>
+### Lord’s Day | 主日
+
+Sunday, the first day of the week, the day Jesus rose from the dead. Believers met on that day, and John calls it the Lord’s Day.<br>
+星期日，就是七日的第一日，耶稣在这一天复活。信徒在这一天聚会，约翰称它为主日。
+
+**Read | 阅读：** John 20:1; Acts 20:7; Revelation 1:10 / 约翰福音 20:1；使徒行传 20:7；启示录 1:10
+
+<a id="intercession"></a>
+### Intercession | 代求
+
+Praying for other people. Paul asks that prayers and intercessions be made for all people.<br>
+为别人祷告。保罗劝人为万人祈求、代求。
+
+**Read | 阅读：** 1 Timothy 2:1; James 5:16 / 提摩太前书 2:1；雅各书 5:16
+
+<a id="sheol"></a>
+### Sheol or Hades | 阴间
+
+The place of the dead. Old Testament texts call it Sheol, and the New Testament calls it Hades. Jesus says he holds the keys of death and Hades.<br>
+死人所在的地方。旧约称它为 Sheol，新约称它为 Hades。耶稣说，他拿着死亡和阴间的钥匙。
+
+**Read | 阅读：** Psalm 16:10; Revelation 1:18 / 诗篇 16:10；启示录 1:18
+
+<a id="ransom"></a>
+### Ransom | 赎价
+
+The price paid to set someone free. Jesus said he came to give his life as a ransom for many.<br>
+为使人得自由而付的代价。耶稣说，他来是要舍命，作多人的赎价。
+
+**Read | 阅读：** Mark 10:45; 1 Timothy 2:6 / 马可福音 10:45；提摩太前书 2:6
+
+<a id="chosen"></a>
+### Chosen | 拣选
+
+God choosing a person or a people for himself, such as Israel. Peter calls believers a chosen people.<br>
+神为自己拣选一个人或一群人，例如以色列。彼得称信徒是被拣选的族类。
+
+**Read | 阅读：** Deuteronomy 7:6; 1 Peter 2:9 / 申命记 7:6；彼得前书 2:9
+
+<a id="sanctification"></a>
+### Sanctification | 成圣
+
+Being made holy and set apart for God. Paul tells the Corinthians that they were washed, sanctified and justified in the name of the Lord Jesus.<br>
+被分别为圣、归给神。保罗对哥林多人说，他们已经奉主耶稣的名洗净、成圣、称义。
+
+**Read | 阅读：** 1 Corinthians 1:2; 1 Corinthians 6:11 / 哥林多前书 1:2；哥林多前书 6:11
+
+<a id="last-day"></a>
+### Last day | 末日
+
+The last day, when the dead will be raised and judged. Jesus says he will raise up on the last day everyone who believes in him.<br>
+最后的日子，那时死人要复活、受审判。耶稣说，凡信他的人，在末日他要叫他复活。
+
+**Read | 阅读：** John 6:40; John 12:48 / 约翰福音 6:40；约翰福音 12:48
+
+<a id="altar"></a>
+### Altar | 祭坛
+
+A raised place where sacrifices were offered to God. Noah built one after the flood.<br>
+向神献祭的台。洪水以后，挪亚为耶和华筑了一座坛。
+
+**Read | 阅读：** Genesis 8:20; Exodus 27:1; Matthew 5:23 / 创世记 8:20；出埃及记 27:1；马太福音 5:23
+
+<a id="promised-land"></a>
+### Promised land | 应许之地
+
+Canaan, the land God promised to give to Abraham’s descendants.<br>
+迦南地，神应许要赐给亚伯拉罕后裔的地方。
+
+**Read | 阅读：** Genesis 12:5–7; Hebrews 11:9 / 创世记 12:5–7；希伯来书 11:9
+
+<a id="wilderness"></a>
+### Wilderness | 旷野
+
+Dry, open country with few people. Israel wandered in the wilderness for forty years, and Jesus was tempted there.<br>
+人烟稀少的干旱荒地。以色列人在旷野漂流四十年，耶稣也在旷野受试探。
+
+**Read | 阅读：** Numbers 14:33; Matthew 4:1 / 民数记 14:33；马太福音 4:1
+
+<a id="sin-offering"></a>
+### Sin offering | 赎罪祭
+
+An offering for sin. When a person had sinned, the priest offered it to make atonement, and the person was forgiven.<br>
+为罪献的祭。人犯了罪，祭司献上赎罪祭为他赎罪，他就必蒙赦免。
+
+**Read | 阅读：** Leviticus 4:27–31 / 利未记 4:27–31
+
+<a id="chief-priests"></a>
+### Chief priests | 祭司长
+
+The leading priests in Jerusalem in Jesus’ time. With the scribes and elders they sent people to arrest Jesus.<br>
+耶稣时代耶路撒冷祭司中的首领。他们和文士、长老一起派人去捉拿耶稣。
+
+**Read | 阅读：** Mark 14:43; Matthew 27:1 / 马可福音 14:43；马太福音 27:1
+
+<a id="samaritan"></a>
+### Samaritan | 撒马利亚人（撒玛利亚人）
+
+A person from Samaria, which lay between Judea and Galilee. Jews and Samaritans had no dealings with each other. Jesus spoke with a Samaritan woman and told a parable about a Samaritan who helped a wounded man.<br>
+撒马利亚地方的人，撒马利亚在犹太和加利利之间。犹太人和撒马利亚人没有来往。耶稣曾和一个撒马利亚妇人谈话，又讲了一个撒马利亚人救助受伤之人的比喻。
+
+**Read | 阅读：** John 4:3–4; John 4:9; Luke 10:33–34 / 约翰福音 4:3–4；约翰福音 4:9；路加福音 10:33–34
+
+<a id="northern-kingdom"></a>
+### Northern kingdom | 北国
+
+The kingdom of Israel in the north. After Solomon, all the tribes except Judah broke away from David’s family and made Jeroboam king. Assyria later took its people away.<br>
+北方的以色列国。所罗门以后，除了犹大支派，以色列众人背叛大卫家，立耶罗波安作王。后来亚述把它的百姓掳走。
+
+**Read | 阅读：** 1 Kings 12:19–20; 2 Kings 17:6 / 列王纪上 12:19–20；列王纪下 17:6
+
+<a id="southern-kingdom"></a>
+### Southern kingdom | 南国
+
+The kingdom of Judah in the south, ruled from Jerusalem by David’s family. Babylon later took its people into exile.<br>
+南方的犹大国，由大卫家在耶路撒冷作王。后来巴比伦把它的百姓掳去。
+
+**Read | 阅读：** 1 Kings 12:20; 2 Kings 25:8–11 / 列王纪上 12:20；列王纪下 25:8–11
+
+<a id="father-in-heaven"></a>
+### Father in heaven | 天父
+
+God as the Father in heaven, whom Jesus taught his disciples to pray to.<br>
+在天上的父神，耶稣教门徒向他祷告。
+
+**Read | 阅读：** Matthew 6:9; Matthew 6:26 / 马太福音 6:9；马太福音 6:26
+
+<a id="flesh"></a>
+### Flesh | 肉体
+
+The human body and life in it, with its weakness. Paul also uses the word for living by human desires instead of by the Spirit.<br>
+人的身体和在身体里的生命，有它的软弱。保罗也用这个词指随从人的私欲生活，不随从圣灵。
+
+**Read | 阅读：** Matthew 26:41; Romans 8:5 / 马太福音 26:41；罗马书 8:5
+
+<a id="hell"></a>
+### Hell | 地狱
+
+In Jesus’ teaching, the place of final punishment. He warned that God can destroy both soul and body there.<br>
+在耶稣的教导里，指最后受刑罚的地方。他警告说，神能把身体和灵魂都灭在地狱里。
+
+**Read | 阅读：** Matthew 10:28; Mark 9:43 / 马太福音 10:28；马可福音 9:43
+
+<a id="remnant"></a>
+### Remnant | 余民
+
+The part of God’s people left after judgment, who return to God and rely on him.<br>
+神的百姓经过审判之后剩下的人，他们必归回神，倚靠神。
+
+**Read | 阅读：** Isaiah 10:20–22 / 以赛亚书 10:20–22
+
+<a id="fruit-of-the-spirit"></a>
+### Fruit of the Spirit | 圣灵的果子
+
+What the Holy Spirit produces in believers: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness and self-control.<br>
+圣灵在信徒身上结出的果子：仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制。
+
+**Read | 阅读：** Galatians 5:22–23 / 加拉太书 5:22–23
+
+<a id="judgment"></a>
+### Judgment | 审判
+
+God judging people and nations by what is right. The Bible also speaks of a judgment that every person will face after death.<br>
+神按公义审判个人和列国。圣经也说，人死后都要面对审判。
+
+**Read | 阅读：** Psalm 9:8; Hebrews 9:27 / 诗篇 9:8；希伯来书 9:27
+
+<a id="anointed-one"></a>
+### Anointed one | 受膏者
+
+A person anointed with oil and set apart by God, such as a king. Psalm 2 speaks of the LORD and his anointed, and the apostles read it about Jesus the Christ.<br>
+用膏油膏立、被神分别出来的人，例如君王。诗篇第 2 篇说到耶和华和他的受膏者，使徒把这话用在基督耶稣身上。
+
+**Read | 阅读：** 1 Samuel 24:6; Psalm 2:2; Acts 4:26–27 / 撒母耳记上 24:6；诗篇 2:2；使徒行传 4:26–27
+
+<a id="inspiration"></a>
+### Inspiration or oracle | 默示
+
+Two uses. Paul says all Scripture is inspired by God. In the prophets, a message from God, often about a nation, such as the message about Babylon.<br>
+有两种用法。保罗说，圣经都是神所默示的。在先知书里，指神给的信息，常是论到某一国，例如论巴比伦的默示。
+
+**Read | 阅读：** 2 Timothy 3:16; Isaiah 13:1 / 提摩太后书 3:16；以赛亚书 13:1
+
+<a id="kingdom-of-heaven"></a>
+### Kingdom of heaven | 天国
+
+Matthew’s usual way to say the kingdom of God. Where Mark writes “the kingdom of God is at hand”, Matthew writes “the kingdom of heaven is at hand”.<br>
+马太福音常用的说法，意思就是神的国。马可福音写“神的国近了”的地方，马太福音写“天国近了”。
+
+**Read | 阅读：** Matthew 4:17; Mark 1:15 / 马太福音 4:17；马可福音 1:15
 
 <a id="further-study-terms"></a>
 ## Further Study | 继续研读

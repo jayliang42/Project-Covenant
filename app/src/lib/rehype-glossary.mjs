@@ -9,7 +9,7 @@ const SKIP = new Set(['a', 'pre', 'code', 'script', 'style', 'h1', 'h2', 'h3', '
 const CJK = /[一-鿿]/;
 // Words whose everyday sense (or a second biblical sense, such as Judas for 犹大) would make the tooltip wrong.
 const NO_ZH = new Set(['犹大', '归回', '智慧', '创造', '祝福']);
-const NO_EN = new Set(['fall', 'return', 'cross', 'lord', 'exodus', 'judah', 'wisdom', 'psalm', 'creation', 'blessing', 'promise', 'church', 'elder', 'vision']);
+const NO_EN = new Set(['fall', 'return', 'cross', 'lord', 'exodus', 'judah', 'wisdom', 'psalm', 'creation', 'blessing', 'promise', 'church', 'elder', 'vision', 'clean', 'giving', 'chosen', 'inspiration', 'last day']);
 /**
  * A word is not linked inside a longer name: a Bible book (使徒 in 使徒行传, 福音 in 马太福音, 士师 in 士师记)
  * or a church name (公会 in 圣公会 and 大公会议, 长老 in 长老会).
@@ -24,10 +24,14 @@ function insideLonger(text, i, word) {
 }
 /**
  * Other senses the glossary entry does not cover: 永生 before 神 or 的耶和华 means "living" (永生神,
- * 指着永生的耶和华), and 人子啊 is how God addresses Ezekiel, not the title Jesus used.
+ * 指着永生的耶和华); 人子啊 is how God addresses Ezekiel, not the title Jesus used; 节的末日 is the last
+ * day of a feast (住棚节的末日); 禁食节期 is a season of the church year, not one of Israel's festivals.
  */
 const livingSense = (text, i, word) =>
-  (word === '永生' && /^(神|的(神|耶和华|主|上帝))/.test(text.slice(i + 2))) || (word === '人子' && text[i + 2] === '啊');
+  (word === '永生' && /^(神|的(神|耶和华|主|上帝))/.test(text.slice(i + 2))) ||
+  (word === '人子' && text[i + 2] === '啊') ||
+  (word === '末日' && /节期?的?$/.test(text.slice(Math.max(0, i - 3), i))) ||
+  (word === '节期' && text.slice(Math.max(0, i - 2), i) === '禁食');
 /**
  * 新约 is also "the new covenant" (Jeremiah 31:31, Luke 22:20), and the glossary entry defines the New Testament.
  * Leave it unlinked where the covenant is meant: after 立 or 这 ("另立新约", "所立的新约", "这新约"), before
