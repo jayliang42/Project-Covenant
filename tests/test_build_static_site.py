@@ -730,8 +730,9 @@ class CurrentPublicationCorpusTests(unittest.TestCase):
             # One source heading-shaped line is inside a fenced Markdown example.
             # Three book-guide section indexes now use the reader outline;
             # their heading IDs remain anchors, and their local-only tables go.
+            # The glossary group "More Words from the Lessons" adds 1 + 37 headings.
             self.assertEqual(
-                2591,
+                2629,
                 sum(len(re.findall(r"<h[1-6](?: |>)", text)) for text in html_texts),
             )
             self.assertEqual(248, sum(text.count("<table>") for text in html_texts))

@@ -68,9 +68,11 @@ export function loadPacks(): Promise<Pack[]> {
         cards: stops.map((x, i) => ({ key: `t:${x.id}`, stop: { ...x, n: i + 1, prev: name(stops[i - 1]), next: name(stops[i + 1]) } })),
       });
     const glossary = loadGlossary();
-    [...glossary.groups, ...(glossary.further ? [glossary.further] : [])].forEach((g, i) =>
+    // Pack ids come from the group's English name, so adding a group later does not move the others.
+    const slug = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
+    [...glossary.groups, ...(glossary.further ? [glossary.further] : [])].forEach((g) =>
       packs.push({
-        id: `words-${i + 1}`,
+        id: `words-${slug(g.en)}`,
         kind: 'words',
         title: { zh: g.zh, en: g.en },
         section: KIND_TEXT.words.title,

@@ -20,6 +20,7 @@ Each “first use” link points to the page where the recommended beginner rout
 - People and worship | 群体与敬拜: [Disciple / 门徒](#disciple) · [Apostle / 使徒](#apostle) · [Church / 教会](#church) · [Gentile / 外邦人](#gentile) · [Israel / 以色列](#israel) · [Judah / 犹大](#judah) · [Prophet / 先知](#prophet) · [Priest / 祭司](#priest) · [Law or Torah / 律法](#law) · [Tabernacle / 会幕](#tabernacle) · [Temple / 圣殿](#temple) · [Sacrifice / 献祭](#sacrifice) · [Passover / 逾越节](#passover)
 - Journey and hope | 旅程与盼望: [Exodus / 出埃及](#exodus) · [Exile / 被掳](#exile) · [Return / 归回](#return) · [Resurrection / 复活](#resurrection) · [Parable / 比喻](#parable) · [Psalm / 诗篇](#psalm) · [Wisdom / 智慧](#wisdom) · [Canon / 正典](#canon) · [Pentecost / 五旬节](#pentecost) · [New creation / 新创造](#new-creation)
 - Prayer and church life | 祷告与教会生活: [Prayer / 祷告](#prayer) · [Worship / 敬拜](#worship) · [Baptism / 洗礼](#baptism) · [Lord’s Supper / 圣餐](#lords-supper) · [Cross / 十字架](#cross) · [Holiness / 圣洁](#holiness) · [Righteousness / 义](#righteousness) · [Mercy / 怜悯](#mercy) · [Sabbath / 安息日](#sabbath) · [Lord / 主](#lord) · [Amen / 阿们](#amen) · [Hallelujah / 哈利路亚](#hallelujah) · [Pharisee / 法利赛人](#pharisee) · [Epistle / 书信](#epistle) · [Apocalyptic / 启示文学](#apocalyptic)
+- More words from the lessons | 课程里的更多词语: [Angel / 天使](#angel) · [Satan or devil / 撒但（魔鬼）](#satan) · [Miracle / 神迹](#miracle) · [Eternal life / 永生](#eternal-life) · [Witness / 见证](#witness) · [Elder / 长老](#elder) · [Deacon / 执事](#deacon) · [Spiritual gift / 恩赐](#spiritual-gift) · [Fasting / 禁食](#fasting) · [Temptation / 试探](#temptation) · [Lamb / 羔羊](#lamb) · [High priest / 大祭司](#high-priest) · [Circumcision / 割礼](#circumcision) · [Synagogue / 会堂](#synagogue) · [Sanhedrin / 公会](#sanhedrin) · [Confession of sin / 认罪](#confession) · [Prophecy / 预言](#prophecy) · [Son of Man / 人子](#son-of-man) · [Son of God / 神的儿子](#son-of-god) · [Reconciliation / 和好](#reconciliation) · [Vision / 异象](#vision) · [Idol / 偶像](#idol) · [Saint / 圣徒](#saint) · [Scribe / 文士](#scribe) · [Judge (leader) / 士师](#judge) · [Tax collector / 税吏](#tax-collector) · [Ten Commandments / 十诫](#ten-commandments) · [Levite / 利未人](#levite) · [Burnt offering / 燔祭](#burnt-offering) · [Born again / 重生](#born-again) · [Ark of the covenant / 约柜](#ark-of-the-covenant) · [Most Holy Place / 至圣所](#most-holy-place) · [Mediator / 中保](#mediator) · [Savior / 救主](#savior) · [Sadducee / 撒都该人](#sadducee) · [Festival of Booths / 住棚节](#festival-of-booths) · [Day of Atonement / 赎罪日](#day-of-atonement)
 
 - Further study | 继续研读: [Trinity / 三一／三位一体](#trinity) · [Incarnation / 道成肉身](#incarnation) · [Atonement / 赎罪](#atonement) · [Justification / 称义](#justification) · [Manuscript / 抄本](#manuscript) · [Reception history / 接收史](#reception-history) · [Septuagint / 七十士译本](#septuagint)
 
@@ -522,6 +523,308 @@ A kind of writing that uses visions and symbols to reveal God’s rule over hist
 借异象和象征揭示神掌管历史的文体，见于但以理书的部分章节和启示录。
 
 [Read more | 延伸阅读](../Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md#genre-apocalyptic)
+
+<a id="terms-59"></a>
+## More Words from the Lessons | 课程里的更多词语
+
+These words come up often in the lessons. Each explanation stays with what the listed verses say, so you can read them and check.<br>
+这些词在课程里常出现。每条解释只写所列经文说到的内容，你可以读这些经文核对。
+
+<a id="angel"></a>
+### Angel | 天使
+
+A spirit God sends with a message or to help people. The angel Gabriel was sent to Mary.<br>
+神差遣的灵，去传话或帮助人。天使加百列曾被差去见马利亚。
+
+**Read | 阅读：** Luke 1:26–27; Hebrews 1:14 / 路加福音 1:26–27；希伯来书 1:14
+
+<a id="satan"></a>
+### Satan or devil | 撒但（魔鬼）
+
+The enemy of God and of people in the Bible. He tempted Jesus in the wilderness.<br>
+圣经里与神和人为敌的那一位。他曾在旷野试探耶稣。
+
+**Read | 阅读：** Matthew 4:1; Revelation 12:9 / 马太福音 4:1；启示录 12:9
+
+<a id="miracle"></a>
+### Miracle | 神迹
+
+An act of God’s power, such as healing someone or calming a storm. John’s Gospel says it wrote down Jesus’ miracles so that people would believe.<br>
+显出神能力的作为，例如医好病人、平静风浪。约翰福音说，记下耶稣行的神迹，是要叫人信。
+
+**Read | 阅读：** Mark 4:39; John 2:11; John 20:30–31 / 马可福音 4:39；约翰福音 2:11；约翰福音 20:30–31
+
+<a id="eternal-life"></a>
+### Eternal life | 永生
+
+The life God gives that does not end. In John’s Gospel it is knowing the only true God and Jesus Christ.<br>
+神所赐、不会结束的生命。约翰福音说，认识独一的真神和耶稣基督，就是永生。
+
+**Read | 阅读：** John 3:16; John 17:3 / 约翰福音 3:16；约翰福音 17:3
+
+<a id="witness"></a>
+### Witness | 见证
+
+Telling what you have seen or know to be true. Jesus sent his disciples to be his witnesses.<br>
+把自己看见或确知的事说出来。耶稣差门徒去作他的见证。
+
+**Read | 阅读：** Acts 1:8 / 使徒行传 1:8
+
+<a id="elder"></a>
+### Elder | 长老
+
+In Israel, the leaders of a town or of the whole people. In the early church, leaders appointed in each church to teach and care for it.<br>
+在以色列，指一城或全民的领袖。在初期教会，指各教会选立、教导和照管会众的领袖。
+
+**Read | 阅读：** Exodus 3:16; Acts 14:23; Titus 1:5 / 出埃及记 3:16；使徒行传 14:23；提多书 1:5
+
+<a id="deacon"></a>
+### Deacon | 执事
+
+Someone who serves. In the New Testament churches, deacons served alongside the overseers, and Paul lists what is required of them.<br>
+服事人的人。在新约的教会里，执事和监督一起服事，保罗列出了作执事的条件。
+
+**Read | 阅读：** Philippians 1:1; 1 Timothy 3:8–10 / 腓立比书 1:1；提摩太前书 3:8–10
+
+<a id="spiritual-gift"></a>
+### Spiritual gift | 恩赐
+
+A gift from God. Paul uses the word for the different abilities the Holy Spirit gives believers so that they can serve one another.<br>
+神所赐的礼物。保罗用这个词说圣灵给信徒不同的能力，让他们彼此服事。
+
+**Read | 阅读：** 1 Corinthians 12:4–7; 1 Peter 4:10 / 哥林多前书 12:4–7；彼得前书 4:10
+
+<a id="fasting"></a>
+### Fasting | 禁食
+
+Going without food for a time, usually to pray or to show sorrow and turn back to God.<br>
+一段时间不吃东西，通常是为了祷告，或表示悲伤、回转归向神。
+
+**Read | 阅读：** Jonah 3:5; Matthew 6:16–18; Acts 14:23 / 约拿书 3:5；马太福音 6:16–18；使徒行传 14:23
+
+<a id="temptation"></a>
+### Temptation | 试探
+
+A pull or pressure toward doing wrong. Jesus was tempted in every way as people are, yet he did not sin.<br>
+引人做错事的引诱或压力。耶稣凡事受过试探，与人一样，只是他没有犯罪。
+
+**Read | 阅读：** Matthew 4:1; Hebrews 4:15 / 马太福音 4:1；希伯来书 4:15
+
+<a id="lamb"></a>
+### Lamb | 羔羊
+
+A young sheep, offered in sacrifices such as the Passover. John the Baptist called Jesus the Lamb of God.<br>
+小羊，用在逾越节等献祭里。施洗约翰称耶稣为神的羔羊。
+
+**Read | 阅读：** Exodus 12:3–5; John 1:29 / 出埃及记 12:3–5；约翰福音 1:29
+
+<a id="high-priest"></a>
+### High priest | 大祭司
+
+The leading priest of Israel. Once a year he went alone into the Most Holy Place. Hebrews calls Jesus a great high priest.<br>
+以色列祭司的首领，每年一次独自进入至圣所。希伯来书称耶稣为尊荣的大祭司。
+
+**Read | 阅读：** Hebrews 9:7; Hebrews 4:14 / 希伯来书 9:7；希伯来书 4:14
+
+<a id="circumcision"></a>
+### Circumcision | 割礼
+
+Cutting off the foreskin, given to Abraham as the sign of God’s covenant. When some taught that Gentile believers must be circumcised, the church in Jerusalem decided not to put that burden on them.<br>
+割去包皮，神赐给亚伯拉罕作立约的记号。有人教导外邦信徒必须受割礼，耶路撒冷的教会决定不把这个重担放在他们身上。
+
+**Read | 阅读：** Genesis 17:10–11; Acts 15:1–2; Acts 15:28–29 / 创世记 17:10–11；使徒行传 15:1–2；使徒行传 15:28–29
+
+<a id="synagogue"></a>
+### Synagogue | 会堂
+
+A Jewish meeting place where people prayed and read Scripture. Jesus and Paul taught in synagogues.<br>
+犹太人聚会的地方，在那里读经、祷告。耶稣和保罗都在会堂里教导人。
+
+**Read | 阅读：** Luke 4:16; Acts 17:1–2 / 路加福音 4:16；使徒行传 17:1–2
+
+<a id="sanhedrin"></a>
+### Sanhedrin | 公会
+
+The Jewish council in Jerusalem, led by the high priest. It tried Jesus and later questioned the apostles.<br>
+耶路撒冷犹太人的议会，由大祭司主持。它审问过耶稣，后来也审问使徒。
+
+**Read | 阅读：** Mark 14:55; Acts 5:27 / 马可福音 14:55；使徒行传 5:27
+
+<a id="confession"></a>
+### Confession of sin | 认罪
+
+Telling God, and sometimes other people, the wrong you have done.<br>
+向神承认自己做错的事，有时也向别人承认。
+
+**Read | 阅读：** Psalm 32:5; 1 John 1:9; James 5:16 / 诗篇 32:5；约翰一书 1:9；雅各书 5:16
+
+<a id="prophecy"></a>
+### Prophecy | 预言
+
+A message from God spoken through a person. Peter says prophecy did not come from human will but from people moved by the Holy Spirit.<br>
+神借着人说出的信息。彼得说，预言不是出于人意，乃是人被圣灵感动说出来的。
+
+**Read | 阅读：** 2 Peter 1:20–21 / 彼得后书 1:20–21
+
+<a id="son-of-man"></a>
+### Son of Man | 人子
+
+A title Jesus often used for himself. Daniel saw one like a son of man receive a lasting kingdom from God.<br>
+耶稣常用来称呼自己的名号。但以理在异象中看见一位像人子的，从神领受永远的国。
+
+**Read | 阅读：** Daniel 7:13–14; Mark 10:45 / 但以理书 7:13–14；马可福音 10:45
+
+<a id="son-of-god"></a>
+### Son of God | 神的儿子
+
+A title of Jesus. At his baptism a voice from heaven called him “my beloved Son”.<br>
+耶稣的称号。他受洗时，有声音从天上称他为“我的爱子”。
+
+**Read | 阅读：** Matthew 3:17; Mark 1:1 / 马太福音 3:17；马可福音 1:1
+
+<a id="reconciliation"></a>
+### Reconciliation | 和好
+
+Making peace again after a broken relationship, between people or between people and God. Paul says God reconciled people to himself through Christ.<br>
+关系破裂之后重新和睦，可以是人与人，也可以是人与神。保罗说，神借着基督使人与他和好。
+
+**Read | 阅读：** Matthew 5:23–24; 2 Corinthians 5:18–19 / 马太福音 5:23–24；哥林多后书 5:18–19
+
+<a id="vision"></a>
+### Vision | 异象
+
+Something God shows a person, sometimes at night, to give a message. Ezekiel and Paul saw visions.<br>
+神显给人看的景象，有时在夜间，用来传达信息。以西结和保罗都见过异象。
+
+**Read | 阅读：** Ezekiel 1:1; Acts 16:9 / 以西结书 1:1；使徒行传 16:9
+
+<a id="idol"></a>
+### Idol | 偶像
+
+An image or object worshipped as a god. The Ten Commandments forbid making idols and bowing down to them.<br>
+被人当作神来拜的像或物件。十诫禁止为自己雕刻偶像，也禁止跪拜它们。
+
+**Read | 阅读：** Exodus 20:4–5; 1 John 5:21 / 出埃及记 20:4–5；约翰一书 5:21
+
+<a id="saint"></a>
+### Saint | 圣徒
+
+In the New Testament, a word for all of God’s people. Paul greets the saints of whole churches in his letters.<br>
+新约里对所有属神之人的称呼。保罗在书信里问候整个教会的众圣徒。
+
+**Read | 阅读：** Philippians 1:1; 1 Corinthians 1:2 / 腓立比书 1:1；哥林多前书 1:2
+
+<a id="scribe"></a>
+### Scribe | 文士
+
+A teacher who knew the law of Moses well. In the Gospels scribes often appear with the Pharisees.<br>
+精通摩西律法的教师。福音书里，文士常和法利赛人一起出现。
+
+**Read | 阅读：** Ezra 7:6; Mark 2:16 / 以斯拉记 7:6；马可福音 2:16
+
+<a id="judge"></a>
+### Judge (leader) | 士师
+
+A leader God raised up to rescue Israel in the time when Israel had no king, such as Deborah.<br>
+以色列还没有王的时候，神兴起来拯救以色列的领袖，例如底波拉。
+
+**Read | 阅读：** Judges 2:16; Judges 4:4; Judges 21:25 / 士师记 2:16；士师记 4:4；士师记 21:25
+
+<a id="tax-collector"></a>
+### Tax collector | 税吏
+
+A person who collected taxes. In the Gospels people looked down on tax collectors, and Jesus ate with them.<br>
+收税的人。福音书里，人们看不起税吏，耶稣却和他们一同吃饭。
+
+**Read | 阅读：** Matthew 9:10–11; Luke 19:2–7 / 马太福音 9:10–11；路加福音 19:2–7
+
+<a id="ten-commandments"></a>
+### Ten Commandments | 十诫
+
+The ten basic commands God gave Israel at Mount Sinai and wrote on two stone tablets.<br>
+神在西奈山赐给以色列的十条基本诫命，写在两块石版上。
+
+**Read | 阅读：** Exodus 20:1–3; Exodus 31:18; Deuteronomy 4:13 / 出埃及记 20:1–3；出埃及记 31:18；申命记 4:13
+
+<a id="levite"></a>
+### Levite | 利未人
+
+A member of the tribe of Levi, set apart to help the priests and to serve at the tabernacle.<br>
+利未支派的人，被分别出来协助祭司，在会幕里服事。
+
+**Read | 阅读：** Numbers 3:6–8 / 民数记 3:6–8
+
+<a id="burnt-offering"></a>
+### Burnt offering | 燔祭
+
+An animal offered to God and burned whole on the altar.<br>
+献给神、在坛上全部烧掉的祭牲。
+
+**Read | 阅读：** Leviticus 1:3–9; Genesis 22:2 / 利未记 1:3–9；创世记 22:2
+
+<a id="born-again"></a>
+### Born again | 重生
+
+A new start of life that comes from God. Jesus told Nicodemus that no one can see the kingdom of God unless he is born again.<br>
+从神而来的生命的新开始。耶稣对尼哥底母说，人若不重生，就不能见神的国。
+
+**Read | 阅读：** John 3:3; 1 Peter 1:3 / 约翰福音 3:3；彼得前书 1:3
+
+<a id="ark-of-the-covenant"></a>
+### Ark of the covenant | 约柜
+
+The gold-covered chest that held the stone tablets of the covenant. It stood in the Most Holy Place.<br>
+包金的柜子，里面放着约版，安放在至圣所里。
+
+**Read | 阅读：** Exodus 25:10–11; Exodus 26:33–34; Hebrews 9:3–4 / 出埃及记 25:10–11；出埃及记 26:33–34；希伯来书 9:3–4
+
+<a id="most-holy-place"></a>
+### Most Holy Place | 至圣所
+
+The inner room of the tabernacle and later the temple, where the ark stood. Only the high priest went in, once a year.<br>
+会幕和后来圣殿最里面的一间，约柜放在那里。只有大祭司每年进去一次。
+
+**Read | 阅读：** Exodus 26:33–34; 1 Kings 8:6; Hebrews 9:7 / 出埃及记 26:33–34；列王纪上 8:6；希伯来书 9:7
+
+<a id="mediator"></a>
+### Mediator | 中保
+
+Someone who stands between two sides to bring them together. Paul writes that there is one mediator between God and people, Christ Jesus.<br>
+站在双方中间、使双方和好的人。保罗写道，在神和人中间只有一位中保，就是基督耶稣。
+
+**Read | 阅读：** 1 Timothy 2:5 / 提摩太前书 2:5
+
+<a id="savior"></a>
+### Savior | 救主
+
+One who rescues. The Bible calls God the Savior, and an angel announced Jesus’ birth as the birth of a Savior.<br>
+拯救人的那一位。圣经称神为救主，天使也宣告耶稣的降生是救主的降生。
+
+**Read | 阅读：** Isaiah 43:11; Luke 2:11 / 以赛亚书 43:11；路加福音 2:11
+
+<a id="sadducee"></a>
+### Sadducee | 撒都该人
+
+A member of a Jewish group connected with the high priest in Jerusalem. They did not believe in the resurrection.<br>
+犹太人中的一派，与耶路撒冷的大祭司关系密切。他们不信复活。
+
+**Read | 阅读：** Acts 5:17; Acts 23:8 / 使徒行传 5:17；使徒行传 23:8
+
+<a id="festival-of-booths"></a>
+### Festival of Booths | 住棚节
+
+A yearly festival when Israel lived in booths for seven days, to remember that God made them live in booths after he brought them out of Egypt.<br>
+以色列每年的节期，要住在棚里七天，记念神领他们出埃及以后，曾使他们住在棚里。
+
+**Read | 阅读：** Leviticus 23:42–43 / 利未记 23:42–43
+
+<a id="day-of-atonement"></a>
+### Day of Atonement | 赎罪日
+
+The yearly day when the high priest made atonement for himself and the people. Israel did no work that day and humbled themselves before God.<br>
+每年一次的日子，大祭司为自己和百姓赎罪。以色列人这一天不做工，要刻苦己心。
+
+**Read | 阅读：** Leviticus 16:29–34; Leviticus 23:27 / 利未记 16:29–34；利未记 23:27
 
 <a id="further-study-terms"></a>
 ## Further Study | 继续研读

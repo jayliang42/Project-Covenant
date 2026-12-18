@@ -27,3 +27,24 @@ test('at most five words, in the order they first appear, from Chinese lines onl
   assert.equal(words.length, 5);
   assert.equal(words[0], termsIn('恩典')[0]);
 });
+
+test('a word inside a Bible book name or a church tradition is not taken', () => {
+  assert.deepEqual(termsIn('使徒行传'), []);
+  assert.deepEqual(termsIn('马太福音'), []);
+  assert.deepEqual(termsIn('士师记'), []);
+  assert.deepEqual(termsIn('出埃及记'), []);
+  assert.deepEqual(termsIn('圣公会、卫理公会、长老会和梵蒂冈第二次大公会议'), []);
+  assert.deepEqual(termsIn('使徒保罗传福音'), ['apostle', 'gospel']);
+  assert.deepEqual(termsIn('底波拉作士师'), ['judge']);
+  assert.deepEqual(termsIn('长老和执事'), ['elder', 'deacon']);
+});
+
+test('永生 meaning "living" is not taken for eternal life', () => {
+  for (const s of ['你是基督，是永生神的儿子', '我指着永生的耶和华起誓', '永生的神']) assert.ok(!termsIn(s).includes('eternal-life'), s);
+  assert.ok(termsIn('叫一切信他的，不致灭亡，反得永生').includes('eternal-life'));
+});
+
+test('人子啊 addressing Ezekiel is not taken for the title Son of Man', () => {
+  assert.ok(!termsIn('他对我说：“人子啊，你站起来”').includes('son-of-man'));
+  assert.ok(termsIn('人子来，并不是要受人的服事').includes('son-of-man'));
+});
