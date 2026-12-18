@@ -441,6 +441,10 @@
    "I will establish my covenant between me and you and your offspring after you throughout their generations for an everlasting covenant, to be a God to you and to your offspring after you.",
    "我要与你并你世世代代的后裔坚立我的约，作永远的约，是要作你和你后裔的神。"
   ],
+  "Genesis 17:10": [
+   "This is my covenant, which you shall keep, between me and you and your offspring after you. Every male among you shall be circumcised.",
+   "你们所有的男子都要受割礼；这就是我与你并你的后裔所立的约，是你们所当遵守的。"
+  ],
   "Genesis 17:15": [
    "God said to Abraham, “As for Sarai your wife, you shall not call her name Sarai, but her name will be Sarah.",
    "神又对亚伯拉罕说：「你的妻子撒莱不可再叫撒莱，她的名要叫撒拉。"
@@ -1181,6 +1185,10 @@
    "God said moreover to Moses, “You shall tell the children of Israel this, ‘Yahweh, the God of your fathers, the God of Abraham, the God of Isaac, and the God of Jacob, has sent me to you.’ This is my name forever, and this is my memorial to all generations.",
    "神又对摩西说：「你要对以色列人这样说：『耶和华─你们祖宗的神，就是亚伯拉罕的神，以撒的神，雅各的神，打发我到你们这里来。』耶和华是我的名，直到永远；这也是我的纪念，直到万代。"
   ],
+  "Exodus 3:16": [
+   "Go and gather the elders of Israel together, and tell them, ‘Yahweh, the God of your fathers, the God of Abraham, of Isaac, and of Jacob, has appeared to me, saying, “I have surely visited you, and seen that which is done to you in Egypt.",
+   "你去招聚以色列的长老，对他们说：『耶和华－你们祖宗的神，就是亚伯拉罕的神，以撒的神，雅各的神，向我显现，说：我实在眷顾了你们，我也看见埃及人怎样待你们。"
+  ],
   "Exodus 4:10": [
    "Moses said to Yahweh, “O Lord, I am not eloquent, neither before now, nor since you have spoken to your servant; for I am slow of speech, and of a slow tongue.”",
    "摩西对耶和华说：「主啊，我素日不是能言的人，就是从你对仆人说话以后，也是这样。我本是拙口笨舌的。」"
@@ -1533,6 +1541,10 @@
    "“You shall make a lamp stand of pure gold. The lamp stand shall be made of hammered work. Its base, its shaft, its cups, its buds, and its flowers shall be of one piece with it.",
    "「要用精金做一个灯台。灯台的座和干与杯、球、花，都要接连一块锤出来。"
   ],
+  "Exodus 26:33": [
+   "You shall hang up the veil under the clasps, and shall bring the ark of the covenant in there within the veil. The veil shall separate the holy place from the most holy for you.",
+   "要使幔子垂在钩子下，把法柜抬进幔子内；这幔子要将圣所和至圣所隔开。"
+  ],
   "Exodus 27:20": [
    "“You shall command the children of Israel, that they bring to you pure olive oil beaten for the light, to cause a lamp to burn continually.",
    "「你要吩咐以色列人，把那为点灯捣成的清橄榄油拿来给你，使灯常常点着。"
@@ -1673,6 +1685,10 @@
    "Then the cloud covered the Tent of Meeting, and Yahweh’s glory filled the tabernacle.",
    "当时，云彩遮盖会幕，耶和华的荣光就充满了帐幕。"
   ],
+  "Leviticus 1:3": [
+   "“ ‘If his offering is a burnt offering from the herd, he shall offer a male without defect. He shall offer it at the door of the Tent of Meeting, that he may be accepted before Yahweh.",
+   "「他的供物若以牛为燔祭，就要在会幕门口献一只没有残疾的公牛，可以在耶和华面前蒙悦纳。"
+  ],
   "Leviticus 1:4": [
    "He shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement for him.",
    "他要按手在燔祭牲的头上，燔祭便蒙悦纳，为他赎罪。"
@@ -1680,6 +1696,10 @@
   "Leviticus 2:13": [
    "Every offering of your meal offering you shall season with salt. You shall not allow the salt of the covenant of your God to be lacking from your meal offering. With all your offerings you shall offer salt.",
    "凡献为素祭的供物都要用盐调和，在素祭上不可缺了你神立约的盐。一切的供物都要配盐而献。"
+  ],
+  "Leviticus 4:29": [
+   "He shall lay his hand on the head of the sin offering, and kill the sin offering in the place of burnt offering.",
+   "按手在赎罪祭牲的头上，在那宰燔祭牲的地方宰了。"
   ],
   "Leviticus 5:7": [
    "“ ‘If he can’t afford a lamb, then he shall bring his trespass offering for that in which he has sinned, two turtledoves, or two young pigeons, to Yahweh; one for a sin offering, and the other for a burnt offering.",
@@ -1704,6 +1724,10 @@
   "Leviticus 11:44": [
    "For I am Yahweh your God. Sanctify yourselves therefore, and be holy; for I am holy. You shall not defile yourselves with any kind of creeping thing that moves on the earth.",
    "我是耶和华─你们的神；所以你们要成为圣洁，因为我是圣洁的。你们也不可在地上的爬物污秽自己。"
+  ],
+  "Leviticus 11:47": [
+   "to make a distinction between the unclean and the clean, and between the living thing that may be eaten and the living thing that may not be eaten.’ ”",
+   "要把洁净的和不洁净的，可吃的与不可吃的活物，都分别出来。"
   ],
   "Leviticus 13:45": [
    "“The leper in whom the plague is shall wear torn clothes, and the hair of his head shall hang loose. He shall cover his upper lip, and shall cry, ‘Unclean! Unclean!’",
@@ -1785,6 +1809,10 @@
    "You shall have just balances, just weights, a just ephah, and a just hin. I am Yahweh your God, who brought you out of the land of Egypt.",
    "要用公道天平、公道法码、公道升斗、公道秤。我是耶和华─你们的神，曾把你们从埃及地领出来的。"
   ],
+  "Leviticus 23:2": [
+   "“Speak to the children of Israel, and tell them, ‘The set feasts of Yahweh, which you shall proclaim to be holy convocations, even these are my set feasts.",
+   "「你晓谕以色列人说：耶和华的节期，你们要宣告为圣会的节期。"
+  ],
   "Leviticus 23:10": [
    "“Speak to the children of Israel, and tell them, ‘When you have come into the land which I give to you, and shall reap its harvest, then you shall bring the sheaf of the first fruits of your harvest to the priest.",
    "「你晓谕以色列人说：你们到了我赐给你们的地，收割庄稼的时候，要将初熟的庄稼一捆带给祭司。"
@@ -1796,6 +1824,10 @@
   "Leviticus 23:24": [
    "“Speak to the children of Israel, saying, ‘In the seventh month, on the first day of the month, there shall be a solemn rest for you, a memorial of blowing of trumpets, a holy convocation.",
    "「你晓谕以色列人说：七月初一，你们要守为圣安息日，要吹角作纪念，当有圣会。"
+  ],
+  "Leviticus 23:27": [
+   "“However on the tenth day of this seventh month is the day of atonement. It shall be a holy convocation to you. You shall afflict yourselves and you shall offer an offering made by fire to Yahweh.",
+   "「七月初十是赎罪日；你们要守为圣会，并要刻苦己心，也要将火祭献给耶和华。"
   ],
   "Leviticus 23:42": [
    "You shall dwell in temporary shelters for seven days. All who are native-born in Israel shall dwell in temporary shelters,",
@@ -2201,6 +2233,10 @@
    "then you shall tell your son, “We were Pharaoh’s slaves in Egypt. Yahweh brought us out of Egypt with a mighty hand;",
    "你就告诉你的儿子说：『我们在埃及作过法老的奴仆；耶和华用大能的手将我们从埃及领出来，"
   ],
+  "Deuteronomy 7:6": [
+   "For you are a holy people to Yahweh your God. Yahweh your God has chosen you to be a people for his own possession, above all peoples who are on the face of the earth.",
+   "因为你归耶和华─你神为圣洁的民；耶和华─你神从地上的万民中拣选你，特作自己的子民。"
+  ],
   "Deuteronomy 7:7": [
    "Yahweh didn’t set his love on you nor choose you, because you were more in number than any people; for you were the fewest of all peoples;",
    "「耶和华专爱你们，拣选你们，并非因你们的人数多于别民，原来你们的人数在万民中是最少的。"
@@ -2280,6 +2316,10 @@
   "Deuteronomy 9:6": [
    "Know therefore that Yahweh your God doesn’t give you this good land to possess for your righteousness, for you are a stiff-necked people.",
    "「你当知道，耶和华─你神将这美地赐你为业，并不是因你的义；你本是硬着颈项的百姓。"
+  ],
+  "Deuteronomy 10:12": [
+   "Now, Israel, what does Yahweh your God require of you, but to fear Yahweh your God, to walk in all his ways, to love him, and to serve Yahweh your God with all your heart and with all your soul,",
+   "「以色列啊，现在耶和华─你神向你所要的是什么呢？只要你敬畏耶和华─你的神，遵行他的道，爱他，尽心尽性事奉他，"
   ],
   "Deuteronomy 10:18": [
    "He executes justice for the fatherless and widow and loves the foreigner in giving him food and clothing.",
@@ -4581,6 +4621,10 @@
    "This house was finished on the third day of the month Adar, which was in the sixth year of the reign of Darius the king.",
    "大流士王第六年，亚达月初三日，这殿修成了。"
   ],
+  "Ezra 7:6": [
+   "this Ezra went up from Babylon. He was a skilled scribe in the law of Moses, which Yahweh, the God of Israel, had given; and the king granted him all his request, according to Yahweh his God’s hand on him.",
+   "这以斯拉从巴比伦上来，他是敏捷的文士，通达耶和华─以色列神所赐摩西的律法书。王允准他一切所求的，是因耶和华─他神的手帮助他。"
+  ],
   "Ezra 7:10": [
    "For Ezra had set his heart to seek Yahweh’s law, and to do it, and to teach statutes and ordinances in Israel.",
    "以斯拉定志考究遵行耶和华的律法，又将律例典章教训以色列人。"
@@ -4972,6 +5016,10 @@
   "Psalms 8:9": [
    "Yahweh, our Lord, how majestic is your name in all the earth!",
    "耶和华─我们的主啊，你的名在全地何其美！"
+  ],
+  "Psalms 9:8": [
+   "He will judge the world in righteousness. He will administer judgment to the peoples in uprightness.",
+   "他要按公义审判世界，按正直判断万民。"
   ],
   "Psalms 10:14": [
    "But you do see trouble and grief. You consider it to take it into your hand. You help the victim and the fatherless.",
@@ -7121,6 +7169,10 @@
    "“You are my witnesses,” says Yahweh, “With my servant whom I have chosen; that you may know and believe me, and understand that I am he. Before me there was no God formed, neither will there be after me.",
    "耶和华说：你们是我的见证，我所拣选的仆人。既是这样，便可以知道，且信服我，又明白我就是耶和华。在我以前没有真神（真：原文是造作的）；在我以后也必没有。"
   ],
+  "Isaiah 43:11": [
+   "I myself am Yahweh. Besides me, there is no savior.",
+   "惟有我是耶和华；除我以外没有救主。"
+  ],
   "Isaiah 43:16": [
    "Yahweh, who makes a way in the sea, and a path in the mighty waters,",
    "耶和华在沧海中开道，在大水中开路，"
@@ -8864,6 +8916,10 @@
   "Matthew 4:11": [
    "Then the devil left him, and behold, angels came and served him.",
    "于是，魔鬼离了耶稣，有天使来伺候他。"
+  ],
+  "Matthew 4:17": [
+   "From that time, Jesus began to preach, and to say, “Repent! For the Kingdom of Heaven is at hand.”",
+   "从那时候，耶稣就传起道来，说：「天国近了，你们应当悔改！」"
   ],
   "Matthew 4:18": [
    "Walking by the sea of Galilee, he saw two brothers: Simon, who is called Peter, and Andrew, his brother, casting a net into the sea; for they were fishermen.",
@@ -11149,6 +11205,10 @@
    "Watch and pray, that you may not enter into temptation. The spirit indeed is willing, but the flesh is weak.”",
    "总要警醒祷告，免得入了迷惑。你们心灵固然愿意，肉体却软弱了。」"
   ],
+  "Mark 14:43": [
+   "Immediately, while he was still speaking, Judas, one of the twelve, came—and with him a multitude with swords and clubs, from the chief priests, the scribes, and the elders.",
+   "说话之间，忽然那十二个门徒里的犹大来了，并有许多人带着刀棒，从祭司长和文士并长老那里与他同来。"
+  ],
   "Mark 14:50": [
    "They all left him, and fled.",
    "门徒都离开他，逃走了。"
@@ -11340,6 +11400,10 @@
   "Luke 1:25": [
    "“Thus has the Lord done to me in the days in which he looked at me, to take away my reproach among men.”",
    "说：「主在眷顾我的日子，这样看待我，要把我在人间的羞耻除掉。」"
+  ],
+  "Luke 1:26": [
+   "Now in the sixth month, the angel Gabriel was sent from God to a city of Galilee named Nazareth,",
+   "到了第六个月，天使加百列奉神的差遣往加利利的一座城去（这城名叫拿撒勒），"
   ],
   "Luke 1:28": [
    "Having come in, the angel said to her, “Rejoice, you highly favored one! The Lord is with you. Blessed are you among women!”",
@@ -13108,6 +13172,10 @@
   "John 6:37": [
    "All those whom the Father gives me will come to me. He who comes to me I will in no way throw out.",
    "凡父所赐给我的人必到我这里来；到我这里来的，我总不丢弃他。"
+  ],
+  "John 6:40": [
+   "This is the will of the one who sent me, that everyone who sees the Son, and believes in him, should have eternal life; and I will raise him up at the last day.”",
+   "因为我父的意思是叫一切见子而信的人得永生，并且在末日我要叫他复活。」"
   ],
   "John 6:44": [
    "No one can come to me unless the Father who sent me draws him, and I will raise him up in the last day.",
@@ -19017,6 +19085,14 @@
    "In that he says, “A new covenant”, he has made the first old. But that which is becoming old and grows aged is near to vanishing away.",
    "既说新约，就以前约为旧了；但那渐旧渐衰的，就必快归无有了。"
   ],
+  "Hebrews 9:4": [
+   "having a golden altar of incense, and the ark of the covenant overlaid on all sides with gold, in which was a golden pot holding the manna, Aaron’s rod that budded, and the tablets of the covenant;",
+   "有金香炉（炉：或译坛），有包金的约柜，柜里有盛吗哪的金罐和亚伦发过芽的杖，并两块约版；"
+  ],
+  "Hebrews 9:7": [
+   "but into the second the high priest alone, once in the year, not without blood, which he offers for himself, and for the errors of the people.",
+   "至于第二层帐幕，惟有大祭司一年一次独自进去，没有不带着血为自己和百姓的过错献上。"
+  ],
   "Hebrews 9:11": [
    "But Christ having come as a high priest of the coming good things, through the greater and more perfect tabernacle, not made with hands, that is to say, not of this creation,",
    "但现在基督已经来到，作了将来美事的大祭司，经过那更大更全备的帐幕，不是人手所造，也不是属乎这世界的；"
@@ -19128,6 +19204,10 @@
   "Hebrews 11:8": [
    "By faith, Abraham, when he was called, obeyed to go out to the place which he was to receive for an inheritance. He went out, not knowing where he went.",
    "亚伯拉罕因着信，蒙召的时候就遵命出去，往将来要得为业的地方去；出去的时候，还不知往哪里去。"
+  ],
+  "Hebrews 11:9": [
+   "By faith, he lived as an alien in the land of promise, as in a land not his own, dwelling in tents with Isaac and Jacob, the heirs with him of the same promise.",
+   "他因着信，就在所应许之地作客，好像在异地居住帐棚，与那同蒙一个应许的以撒、雅各一样。"
   ],
   "Hebrews 11:10": [
    "For he looked for the city which has the foundations, whose builder and maker is God.",
