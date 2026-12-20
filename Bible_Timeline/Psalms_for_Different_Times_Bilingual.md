@@ -1,6 +1,5 @@
 <a id="psalms-for-different-times-overview"></a>
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
 # Psalms for Different Times | 不同处境中的诗篇
 
 <a id="in-three-sentences"></a>

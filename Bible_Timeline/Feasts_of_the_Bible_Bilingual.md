@@ -1,6 +1,5 @@
 <a id="feasts-overview"></a>
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
 # Feasts of the Bible | 圣经中的节期
 
 <a id="in-three-sentences"></a>

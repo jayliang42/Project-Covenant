@@ -1,7 +1,5 @@
 # Why Christian Traditions Emerged: A Historical Family Tree | 基督教传统为何出现：历史谱系
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 > **Research date / 研究日期：2026-09-04.** This guide explains how communions, denominations, movements, and theological approaches emerged. It is a map of historical relationships, not a claim that every separation was necessary, that one date created an entire church, or that every member of a tradition thinks alike.
 > **本页解释教会共融体、宗派、运动与神学取向如何形成。它是一张历史关系地图，不是说每次分裂都必不可少、某一天就创造了整间教会，也不是说同一传统中的每个人都想法相同。**
 

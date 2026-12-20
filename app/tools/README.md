@@ -1,7 +1,5 @@
 # Lesson Tools | 课程工具
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 These scripts check and prepare the lessons in `src/content/lessons/`. They need Python 3 and the `pyyaml` package.<br>
 这些脚本用来检查和准备 `src/content/lessons/` 里的课程。运行需要 Python 3 和 `pyyaml` 包。
 

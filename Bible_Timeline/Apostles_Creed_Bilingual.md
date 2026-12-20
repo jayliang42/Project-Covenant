@@ -1,6 +1,5 @@
 <a id="apostles-creed-overview"></a>
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
 # The Apostles’ Creed, Phrase by Phrase | 使徒信经逐句读
 
 <a id="in-three-sentences"></a>

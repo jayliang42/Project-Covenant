@@ -1,7 +1,5 @@
 # Cleanup Validation | 整理后验证记录
 
-> Status: Draft (AI-assisted; not human reviewed) | 状态：Draft（AI 辅助草稿，未人工审阅）
-
 <a id="validation-index"></a>
 ## Contents | 目录
 

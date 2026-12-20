@@ -1,7 +1,5 @@
 # Delighting in the Trinity Discipleship Guide | 《喜乐于三一神》门徒训练指南
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 <a id="in-three-sentences"></a>
 > **In Three Sentences | 三句话读懂本篇**
 >

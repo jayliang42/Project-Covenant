@@ -1,7 +1,5 @@
 # Review Rules | 复习规则
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 This page says how the app decides when a card comes back. The code is in `src/scripts/store.ts` and the tests are in `tests/store.test.ts`. All of it runs on the reader's device.<br>
 这一页说明应用怎样决定一张卡什么时候再出现。代码在 `src/scripts/store.ts`，测试在 `tests/store.test.ts`。全部在读者自己的设备上运行。
 

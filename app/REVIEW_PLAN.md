@@ -1,7 +1,5 @@
 # Human Review Plan | 人工审阅计划
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 Every lesson is drafted by AI. A script checks quotations against the source texts; nothing else has been checked by a person yet. This page says which lessons a person should review first, who is suited to review them, and how to record a review.<br>
 每一课都由 AI 起草。程序只核对经文引用；其余内容还没有人审过。这一页说明先审哪些课、适合谁来审、审完怎样记录。
 

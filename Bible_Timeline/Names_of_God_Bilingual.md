@@ -1,6 +1,5 @@
 <a id="names-of-god-overview"></a>
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
 # Names and Titles of God | 神的名字与称号
 
 <a id="in-three-sentences"></a>

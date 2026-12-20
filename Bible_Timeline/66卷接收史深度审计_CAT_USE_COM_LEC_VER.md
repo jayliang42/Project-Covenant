@@ -1,7 +1,5 @@
 # 66-Book Reception-History Depth Audit | 66 卷接收史深度审计：从“有 RX”到“RX 到底有多深”
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 <a id="in-three-sentences"></a>
 > **In Three Sentences | 三句话读懂本篇**
 >

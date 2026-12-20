@@ -1,7 +1,5 @@
 # Project Covenant | 圣约计划
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 > Read the Bible as one connected story, in English, in Chinese, or side by side. Start with a short guide, follow a reading plan, or look up a person, a place, or a word.<br>
 > 把圣经当作一条连贯的故事来读，可以读英文、读中文，也可以中英对照。从一篇短导读开始，跟着阅读计划走，或者查一个人物、地点或词语。
 
@@ -77,8 +75,8 @@
 <a id="about"></a>
 ## About This Library | 关于本资料库
 
-Project Covenant combines biblical theology, historical context, manuscripts, and archaeology, and says what each kind of evidence can and cannot show. AI helps draft, organize, and translate it, and every page is still a Draft that has not been reviewed by a person.<br>
-Project Covenant 结合圣经神学、历史语境、抄本和考古材料，并说明每类证据能支持什么、不能支持什么。资料由 AI 辅助起草、整理和翻译；所有页面仍是 Draft，尚未经过人工审阅。
+Project Covenant combines biblical theology, historical context, manuscripts, and archaeology, and says what each kind of evidence can and cannot show. AI helps draft, organize, and translate it.<br>
+Project Covenant 结合圣经神学、历史语境、抄本和考古材料，并说明每类证据能支持什么、不能支持什么。资料由 AI 辅助起草、整理和翻译。
 
 Page content does not include the maintainer's personal experiences, testimony, church attendance records, or contact information. Source churches are described only in general terms.<br>
 页面内容不包含维护者的个人经历、见证、聚会出席记录和联系方式。来源教会只以泛称描述。

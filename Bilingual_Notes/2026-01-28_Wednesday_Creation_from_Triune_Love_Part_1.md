@@ -1,7 +1,5 @@
 # Creation from Triune Love, Part 1 | 从三一之爱看创造（一）
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 <a id="in-three-sentences"></a>
 > **In Three Sentences | 三句话读懂本篇**
 >

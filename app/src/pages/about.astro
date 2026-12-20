@@ -25,17 +25,14 @@ const reviewed = all.filter((l) => l.data.review === 'reviewed').length;
       </ul>
 
       <h2 id="how"><T zh="这些课是怎么写的" en="How the lessons are written" /></h2>
-      <p><T zh={`课程由 AI 起草。全站目前 ${all.length} 课，其中 ${reviewed} 课经过人工审阅。每课标题下面的标签写明它的状态。`} en={`The lessons are drafted by AI. Of the ${all.length} lessons on the site, ${reviewed} have been reviewed by a person. The label under each lesson title shows its status.`} /></p>
-      <ul>
-        <li><strong><T zh="草稿" en="Draft" /></strong>：<T zh="AI 写完，还没有做任何核对。" en="written by AI, with no checks yet." /></li>
-        <li><strong><T zh="AI 起草 · 经文引用已自动核对 · 未经人工审阅" en="AI draft · quotations auto-checked · not human reviewed" /></strong>：<T zh="程序把课里带出处的经文引用，对照两种译本的原文逐字核对过；中英文两边成对。程序不检查解释是否妥当、历史事实是否准确、教义的表述是否平衡。" en="a script has checked every quotation that carries a reference, word for word, against the two translations, and that the Chinese and English are paired. It does not check whether an explanation is sound, a historical fact accurate, or a doctrinal statement balanced." /></li>
-        <li><strong><T zh="已人工审阅" en="Reviewed by a person" /></strong>：<T zh="有人逐段读过并核对过，标签上写审阅的年月。内容以后有改动，会重新审。" en="someone has read and checked it section by section; the label gives the month of the review. If the lesson changes later, it is reviewed again." /></li>
-      </ul>
+      <p><T zh={`课程由 AI 起草。全站目前 ${all.length} 课，其中 ${reviewed} 课经过人工审阅，这些课的标题下面写着审阅的年月。`} en={`The lessons are drafted by AI. Of the ${all.length} lessons on the site, ${reviewed} have been reviewed by a person; those show the month of the review under the title.`} /></p>
+      <p><T zh="程序把课里带出处的经文引用，对照两种译本的原文逐字核对过；中英文两边成对。程序不检查解释是否妥当、历史事实是否准确、教义的表述是否平衡。" en="A script has checked every quotation that carries a reference, word for word, against the two translations, and that the Chinese and English are paired. It does not check whether an explanation is sound, a historical fact accurate, or a doctrinal statement balanced." /></p>
       <p><T zh="历史、背景和各传统的课，在课末列出资料来源。来源是为了让你自己去查，不是为了让你不必查。" en="Lessons on history, background and the traditions list their sources at the end. The sources are there so that you can check, not so that you need not." /></p>
 
       <h2 id="corrections"><T zh="发现错误" en="If you find a mistake" /></h2>
       <p><T zh="这些课一定有错。如果你发现经文引错、事实不准、翻译不通，或者某个传统的看法被说偏了，请告诉把这个网站介绍给你的人，或者带到你所在的教会里讨论。更正过的地方会记在这一页。" en="There will be mistakes in these lessons. If you find a misquoted verse, an inaccurate fact, a poor translation, or a tradition's view described unfairly, tell the person who pointed you to this site, or raise it in your own church. Corrections will be recorded on this page." /></p>
       <ul class="corrections">
+        <li><T zh="2026 年 12 月：课程标题下面不再显示草稿和“未经人工审阅”的标签，只有经过人工审阅的课显示审阅年月。" en="December 2026: lesson titles no longer carry the draft and “not human reviewed” labels; only lessons reviewed by a person show the month of the review." /></li>
         <li><T zh="2026 年 12 月：每课的标签由“已核对”改为“AI 起草 · 经文引用已自动核对 · 未经人工审阅”，因为原来的说法会让人以为有人审过。" en="December 2026: the label on each lesson changed from “checked” to “AI draft · quotations auto-checked · not human reviewed,” because the old wording suggested a person had reviewed it." /></li>
         <li><T zh="2026 年 12 月：“读以弗所书 2 章”一课里一处英文经文引用的措辞，改成和 WEB 译本原文一致。" en="December 2026: one English quotation in the lesson on Ephesians 2 was corrected to match the wording of the WEB translation." /></li>
         <li><T zh="2026 年 12 月：寻求者和好奇者两条路径里 52 道“想一想”，原来默认读者已经在祷告或相信，现在改成观察和思考的问题。" en="December 2026: 52 reflection questions in the curious and seeking paths assumed the reader already prays or believes; they now ask the reader to observe and think." /></li>

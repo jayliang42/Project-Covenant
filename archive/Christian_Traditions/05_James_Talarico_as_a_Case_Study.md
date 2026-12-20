@@ -1,7 +1,5 @@
 # James Talarico as a Case Study | James Talarico 个案研究
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 > **Evidence date / 证据日期：2026-09-04.** This page separates verified institutional facts, a congregation's self-description, media labels, Talarico's own words, and this guide's limited interpretation.
 > **本页把经过核实的制度性事实、堂会自述、媒体标签、Talarico 本人的表达，以及本导读的有限解读分别处理。**
 

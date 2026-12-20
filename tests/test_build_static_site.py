@@ -735,7 +735,7 @@ class CurrentPublicationCorpusTests(unittest.TestCase):
                 2660,
                 sum(len(re.findall(r"<h[1-6](?: |>)", text)) for text in html_texts),
             )
-            self.assertEqual(248, sum(text.count("<table>") for text in html_texts))
+            self.assertEqual(247, sum(text.count("<table>") for text in html_texts))
             self.assertEqual(24, sum(text.count("<pre><code>") for text in html_texts))
             self.assertGreaterEqual(sum(text.count("<a ") for text in html_texts), 1850)
 
@@ -786,13 +786,12 @@ class CurrentPublicationCorpusTests(unittest.TestCase):
                     "Book_Studies/", "Christian_Traditions/", "Maps/",
                 )):
                     source = (REPO_ROOT / source_path).read_text(encoding="utf-8")
-                    self.assertIn("Status: Draft (AI draft; not human reviewed)",
-                                  "\n".join(source.splitlines()[:5]))
+                    self.assertNotIn("Status: Draft", "\n".join(source.splitlines()[:5]))
                     rendered_page = (output / source_path_to_output(source_path)).read_text(
                         encoding="utf-8"
                     )
-                    self.assertIn('<span class="status-badge">Draft</span>', rendered_page)
-                    self.assertIn("AI draft; not human reviewed", visible_text(rendered_page))
+                    self.assertNotIn('<span class="status-badge">', rendered_page)
+                    self.assertNotIn("not human reviewed", visible_text(rendered_page))
 
             core_sources = [
                 path for path in manifest_paths

@@ -1,6 +1,5 @@
 <a id="bible-places-overview"></a>
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
 # Places of the Bible | 圣经地名
 
 <a id="in-three-sentences"></a>

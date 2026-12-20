@@ -1,7 +1,5 @@
 # Christmas Praise and Hope | 圣诞的赞美与盼望
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 <a id="in-three-sentences"></a>
 > **In Three Sentences | 三句话读懂本篇**
 >

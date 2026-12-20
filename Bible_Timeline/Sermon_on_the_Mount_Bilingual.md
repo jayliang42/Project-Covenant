@@ -1,6 +1,5 @@
 <a id="sermon-on-the-mount-overview"></a>
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
 # The Sermon on the Mount at a Glance | 登山宝训概览
 
 <a id="in-three-sentences"></a>

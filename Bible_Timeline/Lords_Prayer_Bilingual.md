@@ -1,6 +1,5 @@
 <a id="lords-prayer-overview"></a>
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
 # The Lord’s Prayer, Line by Line | 主祷文逐句读
 
 <a id="in-three-sentences"></a>

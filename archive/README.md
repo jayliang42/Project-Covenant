@@ -1,7 +1,5 @@
 # Archived Topics | 旧专题归档
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 These are older topics that are no longer maintained. They are retained for reference and a later decision about deletion or extraction of relevant material. They are excluded from the active reading navigation and the website publication allowlist. Moving a page here does not approve its accuracy, source permissions, or conclusions; the original subject matter remains readable in this repository.
 
 这些是不再维护的旧专题，暂留作参考，供后续决定是否删除或提取有关材料。它们已退出活动阅读导航和网站发布白名单。归档不代表认可其准确性、来源许可或结论；原有题材仍可在仓库中阅读。

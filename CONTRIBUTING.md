@@ -1,7 +1,5 @@
 # Contributing | 参与整理
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 <a id="bilingual-standard"></a>
 ## Bilingual standard | 双语标准
 

@@ -1,6 +1,5 @@
 <a id="miracles-overview"></a>
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
 # Miracles of Jesus | 耶稣的神迹
 
 <a id="in-three-sentences"></a>

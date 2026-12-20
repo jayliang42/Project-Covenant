@@ -1,7 +1,5 @@
 # Privacy and Publication Policy | 隐私与发布政策
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 ## Purpose | 目的
 
 Project Covenant is a public reading library. Public pages may explain Scripture, historical research, archaeology, Christian books, and teaching themes. Page content does not include the maintainer's personal experiences, testimony, church attendance records, or contact information.<br>

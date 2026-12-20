@@ -1,7 +1,5 @@
 # Reading Interface | 阅读界面
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 The static site now presents the approved study library as a book-style reading interface. The existing export, build, verification, and offline-package commands remain unchanged.
 
 静态站点现在以读书式界面呈现经过审核的研读资料库。现有导出、构建、验证和离线打包命令保持不变。
@@ -16,9 +14,9 @@ On the home page, the collections also appear as a shelf: one numbered book spin
 
 首页还把各栏目排成一个书架：每个栏目一条带编号的书脊，写着名称、一句说明和篇数；首页的主要章节带编号。页眉下方有一条细线显示读到页面的什么位置；它只用 CSS（滚动时间线）实现，浏览器不支持或读者偏好减少动效时不显示，也不增加任何脚本。
 
-Every article starts with the same header: collection and position, title, the page's own summary, and one meta line with a small review-status badge and the reading time. The site moves or drops only repeated reading aids that the Markdown keeps for GitHub: the review-status quote becomes the badge; a “fully bilingual” language-status box is dropped, and other language-status notes move into an expandable editorial note at the end; a route table that only links to sections of the same page is dropped because the outline replaces it; the per-image “original illustration” line is replaced by one footer note; and a final row of “Back to …” links is replaced by the previous/next navigation. Every anchor ID those blocks carried is kept, so existing links still work.
+Every article starts with the same header: collection and position, title, the page's own summary, and one meta line with the reading time. The site moves or drops only repeated reading aids that the Markdown keeps for GitHub: a review-status quote, where a page still has one, becomes a small badge; a “fully bilingual” language-status box is dropped, and other language-status notes move into an expandable editorial note at the end; a route table that only links to sections of the same page is dropped because the outline replaces it; the per-image “original illustration” line is replaced by one footer note; and a final row of “Back to …” links is replaced by the previous/next navigation. Every anchor ID those blocks carried is kept, so existing links still work.
 
-每篇文章使用统一的开头：栏目与位置、标题、本篇摘要，以及一行包含审阅状态小标签和阅读时间的信息。网站只移动或省略 Markdown 为 GitHub 保留的重复阅读辅助：审阅状态引用框改为小标签；“完整双语”的语言状态框省略，其他语言状态说明移到文末可展开的整理说明；只链接本页小节的路线表由页内目录取代；每张插图下的“原创插画”说明改为页脚统一说明；文末的“返回……”链接行由上一篇／下一篇导航取代。这些区块原有的锚点 ID 全部保留，旧链接仍然有效。
+每篇文章使用统一的开头：栏目与位置、标题、本篇摘要，以及一行阅读时间。网站只移动或省略 Markdown 为 GitHub 保留的重复阅读辅助：页面若还有审阅状态引用框，就改为小标签；“完整双语”的语言状态框省略，其他语言状态说明移到文末可展开的整理说明；只链接本页小节的路线表由页内目录取代；每张插图下的“原创插画”说明改为页脚统一说明；文末的“返回……”链接行由上一篇／下一篇导航取代。这些区块原有的锚点 ID 全部保留，旧链接仍然有效。
 
 The design includes system-following dark mode, keyboard focus indicators, a skip-to-content link, reduced-motion support, horizontally scrollable tables, and print styles. Credited maps and public-domain illustrations are local files; no remote fonts, images, or runtime dependencies are added.
 

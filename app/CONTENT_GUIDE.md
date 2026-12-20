@@ -1,7 +1,5 @@
 # Content Guide | 内容编辑指南
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 All learning content lives in `src/content/`. You only edit Markdown and YAML; the pages, navigation, progress and offline cache update themselves on the next build.<br>
 所有课程内容都在 `src/content/` 里。只需要改 Markdown 和 YAML，页面、导航、进度和离线缓存会在下次构建时自动更新。
 
@@ -37,7 +35,7 @@ unit: church            # 必须是该路径 YAML 里某个单元的 id
 order: 2                # 单元内的顺序，可以用 1.5 插队
 minutes: 6              # 预计阅读分钟数
 status: published       # published 上线；planned 只显示“筹备中”
-review: draft           # draft 显示“草稿·待人工审阅”；AI 核对过改成 checked（显示“AI 起草 · 经文引用已自动核对 · 未经人工审阅”）；人工审过改成 reviewed
+review: draft           # AI 核对过改成 checked；人工审过改成 reviewed，页面只给 reviewed 显示“已人工审阅”和年月
 art: table-fellowship   # 可选：../assets/art/ 里的插画名（不带 .svg）
 scripture:
   - { ref: "来 10:24-25", refEn: "Hebrews 10:24-25" }

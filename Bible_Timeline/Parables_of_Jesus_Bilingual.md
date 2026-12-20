@@ -1,6 +1,5 @@
 <a id="parables-overview"></a>
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
 # Parables of Jesus | 耶稣的比喻
 
 <a id="in-three-sentences"></a>

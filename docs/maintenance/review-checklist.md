@@ -1,7 +1,5 @@
 # Human Review Checklist | 人工审阅清单
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 These 15 pages are ordered by likely value to a new reader, then by the risk of a misleading historical claim. Check the cited sources, Scripture references, quotation boundaries and clarity yourself; automated tests do not establish historical accuracy or theological agreement. / 下列15页先按新读者价值，再按历史表述误导风险排序。请亲自核对来源、经文编号、引文边界和易懂程度；自动测试不能证明史实准确或神学观点一致。
 
 Only the human reviewer changes a page to Reviewed after examining it. Leave unreviewed pages Draft, and record any remaining question rather than treating this list as completed. This maintenance checklist is excluded from the website allowlist. / 只有人工审阅者检查后，才自行把相应页面改为Reviewed；未审页面继续保留Draft。应记录未决问题，不能把本清单视为已完成。此维护清单不进入网站白名单。

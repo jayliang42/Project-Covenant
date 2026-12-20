@@ -1,6 +1,5 @@
 <a id="how-the-bible-came-overview"></a>
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
 # How the Bible Came to Us | 圣经是怎样传到我们手中的
 
 <a id="in-three-sentences"></a>

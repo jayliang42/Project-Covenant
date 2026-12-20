@@ -1,7 +1,5 @@
 # About This Library | 关于本资料库
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 > How Project Covenant is written and reviewed, what its language labels mean, where its research stops, and how to build or read it offline.<br>
 > 本页说明 Project Covenant 如何编写和审阅、语言标注的含义、研究的边界，以及如何构建或离线阅读。
 
@@ -14,16 +12,11 @@ Project Covenant 把圣经读成一条连贯的故事线：创造、堕落、圣
 <a id="how-this-library-is-made"></a>
 ## How This Library Is Made | 资料库如何编写
 
-AI assists with drafting, organizing, and translating this library. Sermon notes are summaries based on sermon content; supplemental studies and editorial inferences must be identified as such. Each major content page begins with a review status. AI assistance and automated checks do not establish historical accuracy, quotation permission, or human review.<br>
-本资料库由 AI 辅助起草、整理和翻译。讲道笔记依据讲道内容整理；补充查考与编辑推论须明确说明。每个主要内容页开头标注审阅状态。AI 辅助与自动检查不能证明史料准确、引文已获许可或内容已经人工审阅。
+AI assists with drafting, organizing, and translating this library. Sermon notes are summaries based on sermon content; supplemental studies and editorial inferences must be identified as such. AI assistance and automated checks do not establish historical accuracy, quotation permission, or human review.<br>
+本资料库由 AI 辅助起草、整理和翻译。讲道笔记依据讲道内容整理；补充查考与编辑推论须明确说明。AI 辅助与自动检查不能证明史料准确、引文已获许可或内容已经人工审阅。
 
-| Status / 状态 | Meaning / 含义 |
-| --- | --- |
-| Draft | AI draft; not human reviewed. / AI 草稿，未人工审阅。 |
-| Reviewed | Human reviewed; assigned only after an actual human review. / 已人工审阅，仅在完成人工审阅后标注。 |
-
-All major content pages in this cleanup remain Draft. Language coverage and technical privacy checks are separate from this content-review status. Historical statements marked “Pending verification / 待核实” remain unresolved.<br>
-本次整理的主要内容页全部保留 Draft。语言覆盖程度、技术隐私检查与内容审阅状态分别记录。标为“待核实”的历史说法仍未解决。
+Historical statements marked “Pending verification / 待核实” remain unresolved.<br>
+标为“待核实”的历史说法仍未解决。
 
 <a id="bilingual-reading-status"></a>
 ## Bilingual Reading Status | 双语阅读状态
@@ -99,7 +92,7 @@ The current release tools require a POSIX system. Before placing the files on an
 ```text
 Project-Covenant/
 ├── README.md                  # Bilingual project entry | 双语项目入口
-├── ABOUT.md                   # About, review status, and build notes | 关于、审阅状态与构建说明
+├── ABOUT.md                   # About and build notes | 关于与构建说明
 ├── LICENSE.md                 # Content and software license map | 内容与软件授权总览
 ├── LICENSE-CODE               # Canonical MIT software license | MIT 软件许可标准文本
 ├── CONTRIBUTING.md            # Bilingual writing and source rules | 双语写作与来源规则

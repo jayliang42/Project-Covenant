@@ -1,7 +1,5 @@
 # Credits and Licenses | 资料来源与授权
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 <a id="credits-index"></a>
 ## Contents | 目录
 

@@ -1,7 +1,5 @@
 # Where Christian Traditions Disagree | 基督教传统在哪里有分歧
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 > A comparison of the questions behind Christian disagreements, with representative positions rather than a winner-and-loser chart.
 > 本页比较基督教分歧背后的问题，并列出代表性立场，而不是制作胜负排行榜。
 

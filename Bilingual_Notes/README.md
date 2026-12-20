@@ -1,7 +1,5 @@
 # Notes Hub | 讲道与团契笔记中心
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 > Sermon and fellowship notes, listed by source-session date and grouped by theme.
 > 按来源讲道／团契日期排列、并按主题分组的笔记。
 
@@ -91,8 +89,8 @@ Worship with the whole life, living in freedom, serving one another, and invitin
 
 ## Reading Status | 阅读状态
 
-Notes use bilingual titles and paired English/Chinese summaries or sections. The index records the source date and language coverage. Language completion does not establish human review: the Draft label at the top of each major page records that review is still pending.<br>
-笔记使用双语标题，并提供成对的英文／中文总结或章节。索引记录来源日期与语言覆盖。语言整理完成不代表已经人工审阅；主要页面开头的 Draft 标注说明人工审阅仍待完成。
+Notes use bilingual titles and paired English/Chinese summaries or sections. The index records the source date and language coverage.<br>
+笔记使用双语标题，并提供成对的英文／中文总结或章节。索引记录来源日期与语言覆盖。
 
 ## Privacy Boundary | 隐私边界
 

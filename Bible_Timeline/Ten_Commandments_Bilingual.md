@@ -1,6 +1,5 @@
 <a id="ten-commandments-overview"></a>
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
 # The Ten Commandments | 十诫
 
 <a id="in-three-sentences"></a>

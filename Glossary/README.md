@@ -1,7 +1,5 @@
 # Glossary | 词汇表
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 These short explanations are a starting point, not a substitute for reading a passage. A word may have a different emphasis in another book.<br>
 这些白话解释只是起点，不能代替阅读经文；同一个词在不同书卷中，侧重点可能不同。
 

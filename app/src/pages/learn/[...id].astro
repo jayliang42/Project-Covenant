@@ -113,11 +113,7 @@ import QNote from '../../components/QNote.astro';
         <span><T zh={`本单元第 ${unitIndex + 1} / ${unitDone.length} 课`} en={`Lesson ${unitIndex + 1} of ${unitDone.length} in this unit`} /></span>
         {books.map((b) => <a class="book-chip" href={url(`books/${b.slug}/`)}><T zh={b.zh} en={b.en} /></a>)}
         {updated && <span class="lesson-updated"><T zh={`更新于 ${updated}`} en={`Updated ${updated}`} /></span>}
-        {d.review === 'draft'
-          ? <span class="badge draft" title="AI draft; not human reviewed"><T zh="草稿 · 待人工审阅" en="Draft · not yet reviewed" /></span>
-          : d.review === 'checked'
-            ? <a class="badge checked" href={url('about/#how')} title="Drafted by AI. Scripture quotations are checked automatically against the source texts. Not yet reviewed by a person."><T zh="AI 起草 · 经文引用已自动核对 · 未经人工审阅" en="AI draft · quotations auto-checked · not human reviewed" /></a>
-            : <a class="badge reviewed" href={url('about/#how')}><T zh={`已人工审阅${d.reviewedOn ? ` · ${d.reviewedOn}` : ''}`} en={`Reviewed by a person${d.reviewedOn ? ` · ${d.reviewedOn}` : ''}`} /></a>}
+        {d.review === 'reviewed' && <a class="badge reviewed" href={url('about/#how')}><T zh={`已人工审阅${d.reviewedOn ? ` · ${d.reviewedOn}` : ''}`} en={`Reviewed by a person${d.reviewedOn ? ` · ${d.reviewedOn}` : ''}`} /></a>}
       </p>
     </header>
 

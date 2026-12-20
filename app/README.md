@@ -1,7 +1,5 @@
 # Covenant Learn App | 圣约学堂应用
 
-> Status: Draft (AI draft; not human reviewed) | 状态：Draft（AI 草稿，未人工审阅）
-
 A responsive learning app (web + installable PWA) built on top of the Project Covenant library. It offers four learning paths: Curious, Seeking, New believer and Going deeper.<br>
 在 Project Covenant 资料库之上做的响应式学习应用（网页＋可安装的 PWA），分为四条学习路径：对圣经好奇、认真思考信仰、刚开始信、扎根成长。
 
