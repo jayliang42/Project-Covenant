@@ -732,7 +732,7 @@ class CurrentPublicationCorpusTests(unittest.TestCase):
             # their heading IDs remain anchors, and their local-only tables go.
             # The glossary groups "More Words from the Lessons" add 1 + 37 and 1 + 30 headings.
             self.assertEqual(
-                2660,
+                2687,
                 sum(len(re.findall(r"<h[1-6](?: |>)", text)) for text in html_texts),
             )
             self.assertEqual(247, sum(text.count("<table>") for text in html_texts))

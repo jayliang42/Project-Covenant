@@ -20,6 +20,7 @@ Each “first use” link points to the page where the recommended beginner rout
 - Prayer and church life | 祷告与教会生活: [Prayer / 祷告](#prayer) · [Worship / 敬拜](#worship) · [Baptism / 洗礼](#baptism) · [Lord’s Supper / 圣餐](#lords-supper) · [Cross / 十字架](#cross) · [Holiness / 圣洁](#holiness) · [Righteousness / 义](#righteousness) · [Mercy / 怜悯](#mercy) · [Sabbath / 安息日](#sabbath) · [Lord / 主](#lord) · [Amen / 阿们](#amen) · [Hallelujah / 哈利路亚](#hallelujah) · [Pharisee / 法利赛人](#pharisee) · [Epistle / 书信](#epistle) · [Apocalyptic / 启示文学](#apocalyptic)
 - More words from the lessons | 课程里的更多词语: [Angel / 天使](#angel) · [Satan or devil / 撒但（魔鬼）](#satan) · [Miracle / 神迹](#miracle) · [Eternal life / 永生](#eternal-life) · [Witness / 见证](#witness) · [Elder / 长老](#elder) · [Deacon / 执事](#deacon) · [Spiritual gift / 恩赐](#spiritual-gift) · [Fasting / 禁食](#fasting) · [Temptation / 试探](#temptation) · [Lamb / 羔羊](#lamb) · [High priest / 大祭司](#high-priest) · [Circumcision / 割礼](#circumcision) · [Synagogue / 会堂](#synagogue) · [Sanhedrin / 公会](#sanhedrin) · [Confession of sin / 认罪](#confession) · [Prophecy / 预言](#prophecy) · [Son of Man / 人子](#son-of-man) · [Son of God / 神的儿子](#son-of-god) · [Reconciliation / 和好](#reconciliation) · [Vision / 异象](#vision) · [Idol / 偶像](#idol) · [Saint / 圣徒](#saint) · [Scribe / 文士](#scribe) · [Judge (leader) / 士师](#judge) · [Tax collector / 税吏](#tax-collector) · [Ten Commandments / 十诫](#ten-commandments) · [Levite / 利未人](#levite) · [Burnt offering / 燔祭](#burnt-offering) · [Born again / 重生](#born-again) · [Ark of the covenant / 约柜](#ark-of-the-covenant) · [Most Holy Place / 至圣所](#most-holy-place) · [Mediator / 中保](#mediator) · [Savior / 救主](#savior) · [Sadducee / 撒都该人](#sadducee) · [Festival of Booths / 住棚节](#festival-of-booths) · [Day of Atonement / 赎罪日](#day-of-atonement)
 - More words, second set | 更多词语（第二组）: [Fear of the Lord / 敬畏](#fear-of-the-lord) · [Clean / 洁净](#clean) · [Shepherd / 牧人](#shepherd) · [Festivals / 节期](#festivals) · [Sanctuary / 圣所](#sanctuary) · [Giving / 奉献](#giving) · [Lord’s Day / 主日](#lords-day) · [Intercession / 代求](#intercession) · [Sheol or Hades / 阴间](#sheol) · [Ransom / 赎价](#ransom) · [Chosen / 拣选](#chosen) · [Sanctification / 成圣](#sanctification) · [Last day / 末日](#last-day) · [Altar / 祭坛](#altar) · [Promised land / 应许之地](#promised-land) · [Wilderness / 旷野](#wilderness) · [Sin offering / 赎罪祭](#sin-offering) · [Chief priests / 祭司长](#chief-priests) · [Samaritan / 撒马利亚人（撒玛利亚人）](#samaritan) · [Northern kingdom / 北国](#northern-kingdom) · [Southern kingdom / 南国](#southern-kingdom) · [Father in heaven / 天父](#father-in-heaven) · [Flesh / 肉体](#flesh) · [Hell / 地狱](#hell) · [Remnant / 余民](#remnant) · [Fruit of the Spirit / 圣灵的果子](#fruit-of-the-spirit) · [Judgment / 审判](#judgment) · [Anointed one / 受膏者](#anointed-one) · [Inspiration or oracle / 默示](#inspiration) · [Kingdom of heaven / 天国](#kingdom-of-heaven)
+- More words, third set | 更多词语（第三组）: [Glory / 荣耀](#glory) · [Steadfast love or loving kindness / 慈爱](#steadfast-love) · [Faithfulness / 信实](#faithfulness) · [Offspring / 后裔](#offspring) · [Fulfillment / 应验](#fulfillment) · [Throne / 宝座](#throne) · [Rock / 磐石](#rock) · [Pharaoh / 法老](#pharaoh) · [Members of the body / 肢体](#members) · [Conscience / 良心](#conscience) · [Crown / 冠冕](#crown) · [Manna / 吗哪](#manna) · [Noah’s ark / 方舟](#noahs-ark) · [Garden of Eden / 伊甸园](#eden) · [Tree of life / 生命树](#tree-of-life) · [Counselor or Helper / 保惠师（训慰师）](#counselor) · [Ascension / 升天](#ascension) · [Sermon on the Mount / 登山宝训](#sermon-on-the-mount) · [Lord’s Prayer / 主祷文](#lords-prayer) · [Immanuel / 以马内利](#immanuel) · [Unclean spirit / 污鬼](#unclean-spirit) · [Laying on of hands / 按手](#laying-on-of-hands) · [Golden calf / 金牛犊](#golden-calf) · [Baal / 巴力](#baal) · [Rabbi / 拉比](#rabbi) · [Son of David / 大卫的子孙](#son-of-david)
 
 - Further study | 继续研读: [Trinity / 三一／三位一体](#trinity) · [Incarnation / 道成肉身](#incarnation) · [Atonement / 赎罪](#atonement) · [Justification / 称义](#justification) · [Manuscript / 抄本](#manuscript) · [Reception history / 接收史](#reception-history) · [Septuagint / 七十士译本](#septuagint)
 
@@ -1070,6 +1071,220 @@ Matthew’s usual way to say the kingdom of God. Where Mark writes “the kingdo
 马太福音常用的说法，意思就是神的国。马可福音写“神的国近了”的地方，马太福音写“天国近了”。
 
 **Read | 阅读：** Matthew 4:17; Mark 1:15 / 马太福音 4:17；马可福音 1:15
+
+<a id="terms-126"></a>
+## More Words from the Lessons, Third Set | 课程里的更多词语（第三组）
+
+A third set of words the lessons use often. As in the first two sets, each explanation stays with what the listed verses say.<br>
+课程里常用的第三组词。和前两组一样，每条解释只写所列经文说到的内容。
+
+<a id="glory"></a>
+### Glory | 荣耀
+
+The greatness and splendor of God. The heavens declare God’s glory, and all have sinned and fall short of it. Jesus said he glorified the Father on earth by finishing the work the Father gave him.<br>
+神的伟大和光辉。诸天述说神的荣耀；世人都犯了罪，亏缺了神的荣耀。耶稣说，他完成了父托付的事，就在地上荣耀了父。
+
+**Read | 阅读：** Psalm 19:1; Romans 3:23; John 17:4 / 诗篇 19:1；罗马书 3:23；约翰福音 17:4
+
+<a id="steadfast-love"></a>
+### Steadfast love or loving kindness | 慈爱
+
+God’s faithful, lasting love for his people. When God proclaimed his name to Moses, he called himself abundant in loving kindness, and the psalms say his loving kindness endures forever.<br>
+神对他百姓信实、长久的爱。神向摩西宣告自己的名，说自己有丰盛的慈爱；诗篇说，他的慈爱永远长存。
+
+**Read | 阅读：** Exodus 34:6; Psalm 136:1; Lamentations 3:22 / 出埃及记 34:6；诗篇 136:1；耶利米哀歌 3:22
+
+<a id="faithfulness"></a>
+### Faithfulness | 信实
+
+Keeping one’s word. The Bible calls God faithful: he keeps his covenant with those who love him, and he forgives those who confess their sins.<br>
+说话算数、守信。圣经说神是信实的：他向爱他的人守约，也赦免认自己罪的人。
+
+**Read | 阅读：** Deuteronomy 7:9; 1 Corinthians 1:9; 1 John 1:9 / 申命记 7:9；哥林多前书 1:9；约翰一书 1:9
+
+<a id="offspring"></a>
+### Offspring | 后裔
+
+Children and descendants. God told the serpent that the woman’s offspring would bruise its head, and promised the land to Abram’s offspring. Paul says that those who belong to Christ are Abraham’s offspring.<br>
+子孙后代。神对蛇说，女人的后裔要伤它的头；神又应许把地赐给亚伯兰的后裔。保罗说，属于基督的人就是亚伯拉罕的后裔。
+
+**Read | 阅读：** Genesis 3:14–15; Genesis 12:7; Galatians 3:29 / 创世记 3:14–15；创世记 12:7；加拉太书 3:29
+
+<a id="fulfillment"></a>
+### Fulfillment | 应验
+
+A word spoken earlier coming true. Matthew says events happened to fulfill what the Lord said through the prophet, and Jesus said everything written about him in the law of Moses, the prophets and the psalms must be fulfilled.<br>
+先前说的话成就了。马太福音说，有些事发生，是要应验主借先知所说的话；耶稣说，摩西的律法、先知的书和诗篇上所记指着他的话，都必须应验。
+
+**Read | 阅读：** Matthew 1:22; Luke 4:21; Luke 24:44 / 马太福音 1:22；路加福音 4:21；路加福音 24:44
+
+<a id="throne"></a>
+### Throne | 宝座
+
+The seat of a king. Isaiah saw the Lord sitting on a high throne, and John saw a throne set in heaven with one sitting on it. Hebrews invites believers to come boldly to the throne of grace.<br>
+君王坐的位。以赛亚看见主坐在高高的宝座上；约翰看见天上安置着一个宝座，有一位坐在上面。希伯来书请信徒坦然无惧地来到施恩的宝座前。
+
+**Read | 阅读：** Isaiah 6:1; Revelation 4:2; Hebrews 4:16 / 以赛亚书 6:1；启示录 4:2；希伯来书 4:16
+
+<a id="rock"></a>
+### Rock | 磐石
+
+A large, solid rock. The Bible calls God a rock, someone to take refuge in. Jesus compared a person who hears and does his words to a man who built his house on the rock, and Paul says the rock that followed Israel was Christ.<br>
+又大又坚固的石头。圣经称神为磐石，是人可以投靠的。耶稣说，听了他的话就去行的人，好比把房子盖在磐石上；保罗说，随着以色列人的那灵磐石就是基督。
+
+**Read | 阅读：** Deuteronomy 32:4; Psalm 18:2; Matthew 7:24; 1 Corinthians 10:4 / 申命记 32:4；诗篇 18:2；马太福音 7:24；哥林多前书 10:4
+
+<a id="pharaoh"></a>
+### Pharaoh | 法老
+
+The title of the king of Egypt. In Exodus a new king made the Israelites build storage cities for Pharaoh, and Pharaoh refused to let Israel go.<br>
+埃及王的称号。出埃及记里，新王起来，叫以色列人为法老建造积货城；法老不容以色列人去。
+
+**Read | 阅读：** Exodus 1:8; Exodus 1:11; Exodus 5:2 / 出埃及记 1:8；出埃及记 1:11；出埃及记 5:2
+
+<a id="members"></a>
+### Members of the body | 肢体
+
+The parts of one body. Paul compares believers to the members of one body: many members with different uses, together the body of Christ.<br>
+身体的各部分。保罗把信徒比作一个身子上的肢体：肢体很多，用处不同，合起来是基督的身子。
+
+**Read | 阅读：** Romans 12:4–5; 1 Corinthians 12:12; 1 Corinthians 12:27 / 罗马书 12:4–5；哥林多前书 12:12；哥林多前书 12:27
+
+<a id="conscience"></a>
+### Conscience | 良心
+
+The inner sense of right and wrong. Paul said he always tried to keep a clear conscience toward God and people. Hebrews says the blood of Christ cleanses the conscience.<br>
+人里面分辨是非的心。保罗说，他对神对人常存无亏的良心。希伯来书说，基督的血能洗净人的良心。
+
+**Read | 阅读：** Acts 24:16; 1 Timothy 1:5; Hebrews 9:14 / 使徒行传 24:16；提摩太前书 1:5；希伯来书 9:14
+
+<a id="crown"></a>
+### Crown | 冠冕
+
+A crown worn on the head. Soldiers mocked Jesus with a crown of thorns. The New Testament speaks of the crown of righteousness and the crown of life that the Lord will give.<br>
+戴在头上的冠。兵丁用荆棘编成冠冕，戴在耶稣头上戏弄他。新约说，主要赐下公义的冠冕和生命的冠冕。
+
+**Read | 阅读：** Matthew 27:29; 2 Timothy 4:8; James 1:12 / 马太福音 27:29；提摩太后书 4:8；雅各书 1:12
+
+<a id="manna"></a>
+### Manna | 吗哪
+
+The food God gave Israel in the wilderness. It was white like coriander seed and tasted like wafers with honey, and Israel ate it for forty years. Jesus spoke of the manna and called himself the bread of life.<br>
+神在旷野赐给以色列人的食物。它颜色白，像芫荽子，滋味像搀蜜的薄饼；以色列人吃了四十年。耶稣提到吗哪，并说自己是生命的粮。
+
+**Read | 阅读：** Exodus 16:15; Exodus 16:31; Exodus 16:35; John 6:31; John 6:35 / 出埃及记 16:15；出埃及记 16:31；出埃及记 16:35；约翰福音 6:31；约翰福音 6:35
+
+<a id="noahs-ark"></a>
+### Noah’s ark | 方舟
+
+The ship God told Noah to build before the flood. When every living thing on the earth was destroyed, only Noah and those with him in the ark were left. Hebrews says Noah prepared it by faith, and Peter says eight people were saved through water.<br>
+神吩咐挪亚在洪水以前造的大船。地上各类的活物都被除灭，只留下挪亚和那些与他同在方舟里的。希伯来书说，挪亚因着信预备了方舟；彼得说，借着水得救的只有八个人。
+
+**Read | 阅读：** Genesis 6:14; Genesis 6:17; Genesis 7:23; Hebrews 11:7; 1 Peter 3:20 / 创世记 6:14；创世记 6:17；创世记 7:23；希伯来书 11:7；彼得前书 3:20
+
+<a id="eden"></a>
+### Garden of Eden | 伊甸园
+
+The garden God planted eastward, in Eden. He put the man he had formed there to work it and keep it, and later sent him out of the garden.<br>
+神在东方的伊甸立的园子。神把所造的人安置在那里修理看守，后来又打发他出了伊甸园。
+
+**Read | 阅读：** Genesis 2:8; Genesis 2:15; Genesis 3:23 / 创世记 2:8；创世记 2:15；创世记 3:23
+
+<a id="tree-of-life"></a>
+### Tree of life | 生命树
+
+A tree in the middle of the garden of Eden. After the man came to know good and evil, God kept him from eating from the tree of life and living forever. Revelation shows the tree of life again, yielding fruit every month, its leaves for the healing of the nations.<br>
+伊甸园当中的一棵树。人能知道善恶以后，神不让他再摘生命树的果子吃、永远活着。启示录又提到生命树，每月都结果子，树上的叶子为医治万民。
+
+**Read | 阅读：** Genesis 2:9; Genesis 3:22; Genesis 3:24; Revelation 22:2 / 创世记 2:9；创世记 3:22；创世记 3:24；启示录 22:2
+
+<a id="counselor"></a>
+### Counselor or Helper | 保惠师（训慰师）
+
+Jesus’ name for the Holy Spirit. The Father would send the Counselor in Jesus’ name, to be with the disciples forever, teach them all things and remind them of what Jesus said. Jesus said the Counselor would come after he went away.<br>
+耶稣对圣灵的称呼。父要因耶稣的名差保惠师来，叫他永远与门徒同在，将一切的事指教他们，叫他们想起耶稣说过的话。耶稣说，他去了，保惠师才会来。
+
+**Read | 阅读：** John 14:16; John 14:26; John 16:7 / 约翰福音 14:16；约翰福音 14:26；约翰福音 16:7
+
+<a id="ascension"></a>
+### Ascension | 升天
+
+Going up into heaven. Elijah went up by a whirlwind into heaven. Jesus was taken up while the disciples watched, and a cloud received him out of their sight. Two men in white clothing said he will come back in the same way they saw him go.<br>
+往天上去。以利亚乘旋风升天。耶稣在门徒眼前被取上升，有一朵云彩把他接去。两个身穿白衣的人说，他们见他怎样往天上去，他还要怎样来。
+
+**Read | 阅读：** 2 Kings 2:11; Luke 24:51; Acts 1:9–11 / 列王纪下 2:11；路加福音 24:51；使徒行传 1:9–11
+
+<a id="sermon-on-the-mount"></a>
+### Sermon on the Mount | 登山宝训
+
+The name readers give to Jesus’ teaching in Matthew 5 to 7. Jesus went up onto the mountain, sat down and taught his disciples. When he finished, the crowds were astonished, because he taught as one with authority.<br>
+读者给马太福音 5 至 7 章耶稣的教训起的名字。耶稣上了山，坐下教训门徒；讲完以后，众人希奇他的教训，因为他像有权柄的人。
+
+**Read | 阅读：** Matthew 5:1–2; Matthew 7:28–29 / 马太福音 5:1–2；马太福音 7:28–29
+
+<a id="lords-prayer"></a>
+### Lord’s Prayer | 主祷文
+
+The prayer Jesus taught his disciples, which begins by calling God our Father in heaven. Luke tells that a disciple asked Jesus to teach them to pray.<br>
+耶稣教门徒的祷告，开头称神为我们在天上的父。路加福音记载，有门徒求耶稣教导他们祷告。
+
+**Read | 阅读：** Matthew 6:9–13; Luke 11:1–4 / 马太福音 6:9–13；路加福音 11:1–4
+
+<a id="immanuel"></a>
+### Immanuel | 以马内利
+
+A name that means God with us. Isaiah said the virgin would bear a son and call his name Immanuel. Matthew says this was fulfilled in the birth of Jesus.<br>
+意思是神与我们同在。以赛亚说，童女要怀孕生子，给他起名叫以马内利。马太福音说，这话应验在耶稣的降生上。
+
+**Read | 阅读：** Isaiah 7:14; Matthew 1:22–23 / 以赛亚书 7:14；马太福音 1:22–23
+
+<a id="unclean-spirit"></a>
+### Unclean spirit | 污鬼
+
+A spirit that takes hold of a person. In the synagogue at Capernaum Jesus commanded an unclean spirit to come out of a man. The people were amazed that even the unclean spirits obey him.<br>
+附在人身上的鬼。耶稣在迦百农的会堂里，吩咐附在一个人身上的污鬼出来；众人都惊讶，说连污鬼也听从他。
+
+**Read | 阅读：** Mark 1:21–27 / 马可福音 1:21–27
+
+<a id="laying-on-of-hands"></a>
+### Laying on of hands | 按手
+
+Placing hands on a person or an animal. In the law a worshiper laid a hand on the head of the burnt offering, and Moses laid hands on Joshua. Jesus laid his hands on the sick and healed them. The apostles laid hands on the seven chosen to serve, and the church at Antioch did so before sending out Barnabas and Saul.<br>
+把手按在人或牲畜头上。律法规定献燔祭的人要按手在燔祭牲的头上；摩西按手在约书亚头上。耶稣按手在病人身上，治好他们。使徒按手在选出来管理事务的七个人头上；安提阿的教会按手在巴拿巴和扫罗头上，打发他们出去。
+
+**Read | 阅读：** Leviticus 1:4; Numbers 27:22–23; Mark 6:5; Acts 6:3–6; Acts 13:1–3 / 利未记 1:4；民数记 27:22–23；马可福音 6:5；使徒行传 6:3–6；使徒行传 13:1–3
+
+<a id="golden-calf"></a>
+### Golden calf | 金牛犊
+
+A calf idol made of gold. While Moses stayed on the mountain, Aaron made one from the people’s gold rings, and they said it was the god who brought them out of Egypt; Moses burned it and ground it to powder. Later King Jeroboam made two golden calves and said the same to the people.<br>
+用金子铸的牛犊偶像。摩西在山上迟延不下来的时候，亚伦用百姓的金环铸了牛犊，百姓说这是领他们出埃及地的神；摩西用火焚烧，磨得粉碎。后来耶罗波安王铸了两个金牛犊，也对众民这样说。
+
+**Read | 阅读：** Exodus 32:1–4; Exodus 32:20; 1 Kings 12:28 / 出埃及记 32:1–4；出埃及记 32:20；列王纪上 12:28
+
+<a id="baal"></a>
+### Baal | 巴力
+
+A god of the peoples around Israel. Israel left the LORD to serve Baal. Elijah asked the people how long they would waver between the LORD and Baal, and in the end they fell on their faces and said the LORD is God.<br>
+以色列四围列国所拜的神。以色列人离弃耶和华，去事奉巴力。以利亚问众民，心持两意要到几时；后来众民俯伏在地，说耶和华是神。
+
+**Read | 阅读：** Judges 2:12–13; 1 Kings 18:21; 1 Kings 18:39 / 士师记 2:12–13；列王纪上 18:21；列王纪上 18:39
+
+<a id="rabbi"></a>
+### Rabbi | 拉比
+
+A title meaning teacher. Disciples called Jesus Rabbi. Jesus said some love to be called Rabbi, but told his disciples not to take the title, because they have one teacher.<br>
+称呼，意思是夫子，就是老师。门徒称耶稣为拉比。耶稣说有人喜爱被称为拉比，却对门徒说不要受拉比的称呼，因为只有一位是他们的夫子。
+
+**Read | 阅读：** John 1:38; Matthew 23:7–8 / 约翰福音 1:38；马太福音 23:7–8
+
+<a id="son-of-david"></a>
+### Son of David | 大卫的子孙
+
+A descendant of King David. The angel called Joseph son of David. It is also a title for Jesus: Matthew’s genealogy opens with it, and two blind men and the crowds in Jerusalem called Jesus by it.<br>
+大卫王的后代。天使称约瑟为大卫的子孙。这也是对耶稣的称呼：马太福音的家谱以它开头；两个瞎子和耶路撒冷的众人，都这样称呼耶稣。
+
+**Read | 阅读：** Matthew 1:1; Matthew 1:6; Matthew 1:20; Matthew 9:27; Matthew 21:9–10 / 马太福音 1:1；马太福音 1:6；马太福音 1:20；马太福音 9:27；马太福音 21:9–10
 
 <a id="further-study-terms"></a>
 ## Further Study | 继续研读

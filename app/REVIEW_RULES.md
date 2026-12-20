@@ -62,8 +62,8 @@ The app marks a quiz question itself: a right answer counts as 3 and a wrong one
 <a id="word-cards"></a>
 ## Word Cards | 词语卡
 
-The back of a word card shows the glossary definition. For 102 words it also shows an example verse, and for 20 words it shows the definition of a word that is easy to mix up with it, such as grace and mercy. Both come from `src/data/cards/words.yaml` and are checked by `tools/check_cards.py`.<br>
-词语卡的背面显示词汇表里的释义。其中 102 个词还显示一节例句；20 个词还并排显示一个容易和它混淆的词的释义，例如恩典和怜悯。这两样都写在 `src/data/cards/words.yaml`，由 `tools/check_cards.py` 检查。
+The back of a word card shows the glossary definition. For 126 words it also shows an example verse, and for 20 words it shows the definition of a word that is easy to mix up with it, such as grace and mercy. Both come from `src/data/cards/words.yaml` and are checked by `tools/check_cards.py`.<br>
+词语卡的背面显示词汇表里的释义。其中 126 个词还显示一节例句；20 个词还并排显示一个容易和它混淆的词的释义，例如恩典和怜悯。这两样都写在 `src/data/cards/words.yaml`，由 `tools/check_cards.py` 检查。
 
 <a id="packs"></a>
 ## Card Packs | 卡包

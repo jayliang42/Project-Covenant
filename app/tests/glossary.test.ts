@@ -56,3 +56,10 @@ test('the last day of a feast and a church fasting season are not taken for the 
   assert.ok(!termsIn('一个禁食节期：大斋期').includes('festivals'));
   assert.ok(termsIn('耶和华的节期').includes('festivals'));
 });
+
+test('巴力 and 拉比 inside a personal name are not linked', () => {
+  assert.ok(!termsIn('基甸又叫耶路巴力').includes('baal'));
+  assert.ok(termsIn('若巴力是神，就当顺从巴力').includes('baal'));
+  assert.ok(!termsIn('底波拉是拉比多的妻').includes('rabbi'));
+  assert.ok(termsIn('拉比，在哪里住').includes('rabbi'));
+});

@@ -9,12 +9,12 @@ const SKIP = new Set(['a', 'pre', 'code', 'script', 'style', 'h1', 'h2', 'h3', '
 const CJK = /[一-鿿]/;
 // Words whose everyday sense (or a second biblical sense, such as Judas for 犹大) would make the tooltip wrong.
 const NO_ZH = new Set(['犹大', '归回', '智慧', '创造', '祝福']);
-const NO_EN = new Set(['fall', 'return', 'cross', 'lord', 'exodus', 'judah', 'wisdom', 'psalm', 'creation', 'blessing', 'promise', 'church', 'elder', 'vision', 'clean', 'giving', 'chosen', 'inspiration', 'last day']);
+const NO_EN = new Set(['fall', 'return', 'cross', 'lord', 'exodus', 'judah', 'wisdom', 'psalm', 'creation', 'blessing', 'promise', 'church', 'elder', 'vision', 'clean', 'giving', 'chosen', 'inspiration', 'last day', 'glory', 'faithfulness', 'offspring', 'fulfillment', 'throne', 'rock', 'conscience', 'crown', 'counselor', 'helper']);
 /**
  * A word is not linked inside a longer name: a Bible book (使徒 in 使徒行传, 福音 in 马太福音, 士师 in 士师记)
- * or a church name (公会 in 圣公会 and 大公会议, 长老 in 长老会).
+ * or a church name (公会 in 圣公会 and 大公会议, 长老 in 长老会), or a personal name (巴力 in 耶路巴力, 拉比 in 拉比多).
  */
-const LONGER = [...BOOK_ROWS.map((r) => r[1]), '圣公会', '卫理公会', '公会议', '长老会', '长老制', '长老宗'];
+const LONGER = [...BOOK_ROWS.map((r) => r[1]), '圣公会', '卫理公会', '公会议', '长老会', '长老制', '长老宗', '耶路巴力', '拉比多'];
 function insideLonger(text, i, word) {
   for (const w of LONGER) {
     if (w.length <= word.length) continue;
