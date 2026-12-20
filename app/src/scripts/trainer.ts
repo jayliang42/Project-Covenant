@@ -23,7 +23,7 @@ const bi = (t: Text) =>
 
 type VerseText = { ref: string; refEn: string; zh: string; en?: string };
 /** [Chinese, English, Chinese definition, English definition, example verse, easy-to-mix-up ids] (data/glossary.json). */
-type Term = [string, string, string, string, VerseText | null, string[]];
+type Term = [string, string, string, string, VerseText | null, string[], [string, string] | null];
 /** Glossary definitions may hold Markdown links to other entries; a card shows only their words. */
 const plain = (s = '') => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
 interface Item { key: string; practice: boolean; fresh?: boolean }
@@ -199,7 +199,7 @@ export async function setupTrainer(d: TrainerDeps) {
     const card = store.get().cards[key];
     if (kind === 'w') {
       const id = key.slice(2);
-      const [zh, en, defZh, defEn, example, confuse = []] = terms[id];
+      const [zh, en, defZh, defEn, example, confuse = [], own = null] = terms[id];
       const others = confuse.filter((o) => terms[o]);
       const explain = modeOf(key) === 'explain';
       let h = 0;
@@ -207,9 +207,12 @@ export async function setupTrainer(d: TrainerDeps) {
       // A reader who reads in Chinese only is asked for the meaning, not for the English word.
       const zhOnly = store.get().settings.lang === 'zh';
       const zhFirst = zhOnly || h % 2 === 0;
-      // Explaining: a situation picked by word and day; a word with a partner sometimes gets the mix-up one.
+      // Explaining: a situation picked by word and day; a word with a partner sometimes gets the mix-up one,
+      // and a word with a hand-written situation gets that one on every other day.
       const other = others.length ? terms[others[h % others.length]] : undefined;
-      const situation = other && h % 3 === 0 ? mixUp(zh, en, other[0], other[1]) : SITUATIONS[h % SITUATIONS.length](zh, en);
+      const situation: [string, string] = other && h % 3 === 0
+        ? mixUp(zh, en, other[0], other[1])
+        : own && (h >> 1) % 2 === 0 ? [own[0], own[1]] : SITUATIONS[h % SITUATIONS.length](zh, en);
       const ask = explain
         ? ui(situation[0], situation[1])
         : zhOnly

@@ -4,111 +4,245 @@
 #            must contain the word. Leave it out when no cited verse uses the word.
 #   confuse: words that are easy to mix up with this one. Pairs go both ways. The card back shows
 #            both glossary definitions side by side; nothing new is written.
+#   situation: a hand-written setting for explaining the word in your own words, { zh, en }. It states
+#            no facts, names the word in both languages and ends with a question.
 # Checked by app/tools/check_cards.py. Rules: app/REVIEW_RULES.md.
 
 creation:
   verse: Genesis 2:3
+  situation:
+    zh: "散步时孩子问你，“创造”是什么意思。你用孩子听得懂的话怎么说？"
+    en: "On a walk, a child asks you what “creation” means. How would you say it in words a child understands?"
 promise:
   verse: Romans 4:21
+  situation:
+    zh: "你答应孩子的事没做到，他很失望。后来他问，神的“应许”会不会也这样。你怎么说明神的“应许”是什么意思？"
+    en: "You broke a promise to your child, and he was disappointed. Later he asks whether God’s “promise” could be like that. First, how would you explain what a promise from God is?"
 blessing:
   verse: 1 Peter 3:9
+  situation:
+    zh: "饭前有人求神赐福这顿饭，一位新朋友问“祝福”是什么意思。你怎么说？"
+    en: "Before a meal someone asks God to bless the food, and a new friend asks what a “blessing” is. What do you say?"
 faith:
   verse: Luke 17:5
+  situation:
+    zh: "朋友说，信心就是相信自己。你怎么用自己的话说明圣经里的“信心”？"
+    en: "A friend says faith means believing in yourself. How would you explain “faith” as the Bible uses the word?"
 grace:
   verse: Titus 2:11
   confuse: [mercy]
+  situation:
+    zh: "朋友说，她要先把生活整理好，才配来教会。你会怎样向她说明“恩典”这个词？"
+    en: "A friend says she must sort out her life before she is good enough to come to church. How would you explain the word “grace” to her?"
 repentance:
   verse: Romans 2:4
+  situation:
+    zh: "有人以为“悔改”就是心里难过一阵子。你怎么说明“悔改”的意思？"
+    en: "Someone thinks “repentance” means feeling sorry for a while. How would you explain what repentance means?"
 forgiveness:
   verse: Psalms 130:4
+  situation:
+    zh: "两个朋友吵完架，其中一个问你，神的“赦免”和我们原谅别人有什么关系。你会先怎样说明“赦免”是什么意思？"
+    en: "After an argument, a friend asks you how God’s “forgiveness” relates to forgiving others. First, how would you explain what forgiveness is?"
 salvation:
   verse: Isaiah 12:3
   confuse: [redemption]
+  situation:
+    zh: "同事拿着一张写着“救恩”的传单，问你这两个字是什么意思。你怎么说？"
+    en: "A coworker shows you a leaflet with the word “salvation” on it and asks what it means. What do you say?"
 redemption:
   verse: Romans 3:24
   confuse: [salvation]
+  situation:
+    zh: "孩子问你“救赎”是什么意思。你用一个生活里的例子怎么说明？"
+    en: "A child asks you what “redemption” means. How would you explain it with an example from everyday life?"
 messiah:
   verse: John 1:41
   confuse: [christ]
+  situation:
+    zh: "朋友在一首曲子的名字里看到“弥赛亚”，问这个词是什么意思。你怎么说？"
+    en: "A friend sees “Messiah” in the title of a piece of music and asks what the word means. What do you say?"
 christ:
   verse: Acts 8:5
   confuse: [messiah]
+  situation:
+    zh: "朋友以为“基督”是耶稣的姓。你怎么说明“基督”的意思？"
+    en: "A friend thinks “Christ” is Jesus’ last name. How would you explain what Christ means?"
 gospel:
   confuse: [gospels]
+  situation:
+    zh: "朋友问，你们常说的“福音”是什么好消息。你用两三句话怎么说？"
+    en: "A friend asks what good news you mean when you talk about the “gospel”. How would you say it in two or three sentences?"
 gospels:
   confuse: [gospel]
+  situation:
+    zh: "朋友在目录旁边看到“福音书”这个说法，问它指的是哪几卷、为什么这样叫。你怎么说明？"
+    en: "A friend meets the term “Gospels” and asks which books it means and why they have that name. How would you explain?"
 kingdom:
   verse: Mark 4:26
+  situation:
+    zh: "主日学的孩子问，“神的国”在哪里，能不能在地图上找到。你用孩子听得懂的话怎么说明？"
+    en: "A Sunday school child asks where the “Kingdom of God” is and whether it is on a map. How would you explain it in words a child understands?"
 holy-spirit:
   verse: Acts 13:52
+  situation:
+    zh: "朋友听到“圣灵”这个词，以为是一种看不见的能量。你怎么用自己的话说明“圣灵”？"
+    en: "A friend hears about the “Holy Spirit” and imagines some kind of invisible energy. How would you explain the Holy Spirit in your own words?"
 disciple:
   verse: John 6:66
   confuse: [apostle]
+  situation:
+    zh: "你说想做耶稣的“门徒”，朋友问这个词是什么意思。你怎么说明？"
+    en: "You say you want to be a “disciple” of Jesus, and a friend asks what the word means. How would you explain it?"
 apostle:
   verse: Acts 2:43
   confuse: [disciple]
+  situation:
+    zh: "小组读使徒行传时，有人问“使徒”和“门徒”是不是一个意思。你怎么说明“使徒”？"
+    en: "In a group reading Acts, someone asks whether an “apostle” and a disciple are the same. How would you explain what an apostle is?"
 gentile:
   verse: Acts 15:19
+  situation:
+    zh: "读新约时朋友问，常出现的“外邦人”是不是指外国人。你怎么说明？"
+    en: "Reading the New Testament, a friend asks whether “Gentile” means foreigner. How would you explain?"
 israel:
   verse: Psalms 121:4
   confuse: [judah]
+  situation:
+    zh: "孩子在圣经地图上看到“以色列”，问这是一个人的名字还是一个地方。你怎么说明？"
+    en: "A child sees “Israel” on a Bible map and asks whether it is a person or a place. How would you explain?"
 judah:
   verse: 2 Chronicles 17:9
   confuse: [israel]
+  situation:
+    zh: "朋友读旧约时，把“犹大”和出卖耶稣的那个人弄混了。你怎么说明旧约里的“犹大”？"
+    en: "Reading the Old Testament, a friend mixes up “Judah” with Judas, who betrayed Jesus. How would you explain what Judah is?"
 prophet:
   verse: Haggai 1:3
   confuse: [priest]
+  situation:
+    zh: "朋友以为“先知”就是会预测未来的人。你怎么用自己的话说明圣经里的“先知”？"
+    en: "A friend thinks a “prophet” is someone who predicts the future. How would you explain what a prophet is in the Bible?"
 priest:
   verse: Luke 1:9
   confuse: [prophet]
+  situation:
+    zh: "同事问，旧约里的“祭司”每天做什么工作。你怎么说？"
+    en: "A coworker asks what a “priest” in the Old Testament did. What do you say?"
 law:
   verse: 2 Kings 22:11
+  situation:
+    zh: "朋友读利未记时被那么多规矩难住了，问“律法”是什么。你怎么说明？"
+    en: "A friend got stuck in Leviticus with all its rules and asks what the “Law” is. How would you explain?"
 tabernacle:
   verse: Exodus 40:34
   confuse: [temple]
+  situation:
+    zh: "孩子问“会幕”是什么样的地方。你用孩子听得懂的话怎么说明？"
+    en: "A child asks what kind of place the “tabernacle” was. How would you explain it in words a child understands?"
 temple:
   verse: Habakkuk 2:20
   confuse: [tabernacle]
+  situation:
+    zh: "朋友旅行时看见很多庙，问圣经里的“圣殿”是不是同一类地方。你怎么说明“圣殿”？"
+    en: "On a trip a friend sees many temples and asks whether the “temple” in the Bible was the same kind of place. How would you explain?"
 sacrifice:
   verse: Luke 2:24
+  situation:
+    zh: "同事听说旧约里常常宰牛羊“献祭”，觉得很奇怪。你怎么用自己的话说明“献祭”？"
+    en: "A coworker hears that the Old Testament often speaks of killing animals for “sacrifice” and finds it strange. How would you explain sacrifice in your own words?"
 passover:
   verse: Luke 2:41
+  situation:
+    zh: "同事邀请你参加“逾越节”的晚餐。回来以后，孩子问这个节日是纪念什么。你怎么说？"
+    en: "A coworker invites you to a “Passover” meal. Afterwards your child asks what the feast remembers. What do you say?"
 exile:
   verse: Ezekiel 1:2
+  situation:
+    zh: "小组读耶利米书，有人问常提到的“被掳”是怎么回事。你怎么说明？"
+    en: "In a group reading Jeremiah, someone asks what the “exile” was. How would you explain?"
 return:
   verse: Isaiah 10:21
+  situation:
+    zh: "读以斯拉记时，有人问“归回”是从哪里回到哪里。你怎么说明？"
+    en: "Reading Ezra, someone asks about the “return”: who came back, from where to where. How would you explain?"
 resurrection:
   verse: 1 Corinthians 15:21
+  situation:
+    zh: "复活节前，同事问你“复活”和死后去天堂是不是一个意思。你怎么说明“复活”？"
+    en: "Before Easter a coworker asks whether “resurrection” means the same as going to heaven after death. How would you explain resurrection?"
 parable:
   verse: Luke 18:1
+  situation:
+    zh: "孩子听完耶稣讲的一个故事，问耶稣为什么要讲“比喻”。你会先怎样说明“比喻”是什么？"
+    en: "After hearing a story Jesus told, a child asks why Jesus told a “parable”. First, how would you explain what a parable is?"
 psalm:
   verse: Luke 24:44
+  situation:
+    zh: "朋友心情低落，你建议她读一篇“诗篇”。她问诗篇是什么样的文字。你怎么介绍？"
+    en: "A friend is feeling low and you suggest she read a “Psalm”. She asks what kind of writing a psalm is. How would you describe it?"
 wisdom:
   verse: Proverbs 3:19
+  situation:
+    zh: "同学说“智慧”就是聪明、成绩好。你怎么说明圣经里的“智慧”？"
+    en: "A classmate says “wisdom” means being clever and getting good grades. How would you explain wisdom as the Bible uses it?"
 pentecost:
   verse: Acts 2:1
+  situation:
+    zh: "朋友在日历上看到“五旬节”，问教会为什么记念这一天。你怎么说明？"
+    en: "A friend sees “Pentecost” on a calendar and asks why churches mark the day. How would you explain?"
 prayer:
   verse: Colossians 4:2
+  situation:
+    zh: "朋友说自己不会“祷告”，怕说错话。你怎么用自己的话说明祷告是什么？"
+    en: "A friend says she does not know how to pray and is afraid of getting it wrong. How would you explain what “prayer” is?"
 worship:
   verse: Psalms 86:9
+  situation:
+    zh: "朋友以为“敬拜”就是主日唱歌的那一段时间。你怎么说明“敬拜”的意思？"
+    en: "A friend thinks “worship” is the singing time on Sunday. How would you explain what worship means?"
 baptism:
   verse: Mark 1:4
+  situation:
+    zh: "朋友要受“洗礼”，她的家人问这个仪式代表什么。你怎么说明？"
+    en: "A friend is about to be baptized, and her family asks what “baptism” stands for. How would you explain?"
 cross:
   verse: 1 Corinthians 1:18
   confuse: [atonement]
+  situation:
+    zh: "同事看到教会楼顶的“十字架”，问它代表什么。你怎么说？"
+    en: "A coworker sees a “cross” on top of a church and asks what it stands for. What do you say?"
 holiness:
   verse: Ephesians 4:24
+  situation:
+    zh: "孩子问“圣洁”是不是就是很干净。你用孩子听得懂的话怎么说明“圣洁”？"
+    en: "A child asks whether “holiness” means being very clean. How would you explain it in words a child understands?"
 mercy:
   verse: Ephesians 2:4
   confuse: [grace]
+  situation:
+    zh: "孩子做错了事，等着你罚他，你却放过了他。他问这是不是就叫“怜悯”。你怎么说明？"
+    en: "Your child did wrong and waited to be punished, but you let it go. He asks if that is what “mercy” means. How would you explain?"
 sabbath:
   verse: Exodus 20:8
+  situation:
+    zh: "朋友工作很忙，从来不休息。你怎么用自己的话向他说明“安息日”的意思？"
+    en: "A friend works all the time and never rests. How would you explain the “Sabbath” to him in your own words?"
 amen:
   verse: Psalms 41:13
+  situation:
+    zh: "孩子问，祷告最后为什么要说“阿们”。你怎么说明“阿们”的意思？"
+    en: "A child asks why people say “Amen” at the end of a prayer. How would you explain what Amen means?"
 pharisee:
   verse: John 3:1
+  situation:
+    zh: "朋友说某人像个“法利赛人”，意思是假冒为善。你怎么说明圣经里的“法利赛人”是什么人？"
+    en: "A friend calls someone a “Pharisee”, meaning a hypocrite. How would you explain who the Pharisees were in the Bible?"
 righteousness:
   confuse: [justification]
+  situation:
+    zh: "朋友觉得自己比大多数人都好，问这样算不算圣经里说的“义”。你怎么说明“义”的意思？"
+    en: "A friend feels better than most people and asks whether that counts as “righteousness” in the Bible. How would you explain righteousness?"
 atonement:
   verse: Leviticus 16:30
   confuse: [cross]
@@ -281,3 +415,63 @@ rabbi:
   verse: John 1:38
 son-of-david:
   verse: Matthew 1:1
+bible:
+  situation:
+    zh: "朋友看见你书架上很厚的一本“圣经”，问这是一本什么书。你用两三句话怎么介绍？"
+    en: "A friend sees a thick “Bible” on your shelf and asks what kind of book it is. How would you introduce it in two or three sentences?"
+old-testament:
+  situation:
+    zh: "有人问你，“旧约”是不是已经过时、可以不读了。你会先怎样说明“旧约”指的是什么？"
+    en: "Someone asks whether the “Old Testament” is out of date and can be skipped. First, how would you explain what the Old Testament is?"
+new-testament:
+  situation:
+    zh: "你送朋友一本小册子，封面写着“新约”。她问为什么叫这个名字。你怎么说？"
+    en: "You give a friend a small booklet labeled “New Testament”. She asks what the name means. What do you say?"
+fall:
+  situation:
+    zh: "查经时有人问，大家常说的“堕落”是什么意思。你怎么说？"
+    en: "In a Bible study someone asks what people mean by “the Fall”. What do you say?"
+sin:
+  situation:
+    zh: "同事说自己从来没犯过法，不明白基督徒为什么说人都有“罪”。你怎么说明“罪”的意思？"
+    en: "A coworker says they have never broken the law and asks why Christians talk about “sin”. How would you explain what sin means?"
+covenant:
+  situation:
+    zh: "朋友在婚礼上听牧师讲到“约”，回来问你圣经里的“约”是什么意思。你怎么回答？"
+    en: "At a wedding a friend hears the pastor speak of a “covenant”, and later asks you what a covenant is in the Bible. How do you answer?"
+church:
+  situation:
+    zh: "朋友指着一栋有十字架的楼，问那是不是“教会”。你怎么说明圣经里“教会”的意思？"
+    en: "A friend points at a building with a cross and asks if that is the “church”. How would you explain what the Bible means by church?"
+exodus:
+  situation:
+    zh: "看完一部讲摩西的电影，朋友问“出埃及”指的是什么。你怎么说明？"
+    en: "After a film about Moses, a friend asks what the “Exodus” was. How would you explain it?"
+canon:
+  situation:
+    zh: "朋友在一本讲圣经的书里看到“正典”这个词，问它是什么意思。你怎么说？"
+    en: "A friend meets the word “canon” in a book about the Bible and asks what it means. What do you say?"
+new-creation:
+  situation:
+    zh: "朋友问，信耶稣以后人真的会变吗。你怎么用“新创造”这个词回答？"
+    en: "A friend asks whether people really change after coming to faith in Jesus. How would you answer using the words “new creation”?"
+lords-supper:
+  situation:
+    zh: "第一次来教会的朋友看到大家分饼和杯，问你这是什么。你怎么说明“圣餐”？"
+    en: "A friend at church for the first time sees people share the bread and the cup and asks what it is. How would you explain the “Lord’s Supper”?"
+lord:
+  situation:
+    zh: "朋友听你祷告时一直说“主”，问这个称呼是什么意思。你怎么说？"
+    en: "A friend hears you keep saying “Lord” when you pray and asks what the title means. What do you say?"
+hallelujah:
+  situation:
+    zh: "朋友在一首歌里听到“哈利路亚”，问这是什么意思。你怎么说？"
+    en: "A friend hears “Hallelujah” in a song and asks what it means. What do you say?"
+epistle:
+  situation:
+    zh: "朋友翻开新约，问后面那么多卷为什么叫“书信”。你怎么说明？"
+    en: "A friend opens the New Testament and asks why so many of its books are called “Epistles”. How would you explain?"
+apocalyptic:
+  situation:
+    zh: "朋友读启示录觉得很吓人，问它为什么写得这么奇怪。你怎么用“启示文学”这个词说明？"
+    en: "A friend finds Revelation frightening and asks why it is written so strangely. How would you explain using the term “apocalyptic”?"

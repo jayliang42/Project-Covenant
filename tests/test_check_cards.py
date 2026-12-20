@@ -52,6 +52,20 @@ class WordCardTests(unittest.TestCase):
         out = self.check("sin:\n  verse: Romans 3:23\n")
         self.assertTrue(any("one character" in p for p in out), out)
 
+    def test_a_good_situation_passes(self):
+        ok = 'sin:\n  situation:\n    zh: "同事问“罪”是什么意思。你怎么说？"\n    en: "A coworker asks what “sin” means. What do you say?"\n'
+        self.assertEqual(self.check(ok), [])
+
+    def test_situation_must_name_the_word_ask_and_keep_the_style(self):
+        out = self.check('grace:\n  situation:\n    zh: "这不是规矩而是礼物。你怎么说"\n    en: "How would you explain mercy."\n'
+                         'mercy:\n  situation:\n    zh: "只有中文"\n')
+        self.assertTrue(any("zh does not name 恩典" in p for p in out), out)
+        self.assertTrue(any("en does not name Grace" in p for p in out), out)
+        self.assertTrue(any("zh does not end with ？" in p for p in out), out)
+        self.assertTrue(any("en does not end with ?" in p for p in out), out)
+        self.assertTrue(any("style[contrast" in p for p in out), out)
+        self.assertTrue(any("needs non-empty `zh` and `en`" in p for p in out), out)
+
 
 if __name__ == "__main__":
     unittest.main()

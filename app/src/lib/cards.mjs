@@ -32,12 +32,12 @@ export function verse(refEn) {
 }
 
 let words;
-/** id -> { verse?: { ref, refEn, zh, en }, confuse?: string[] } */
+/** id -> { verse?: { ref, refEn, zh, en }, confuse?: string[], situation?: { zh, en } } */
 export function loadWordCards() {
   if (words) return words;
   const raw = CARDS && existsSync(resolve(CARDS, 'words.yaml')) ? parse(readFileSync(resolve(CARDS, 'words.yaml'), 'utf8')) || {} : {};
   words = Object.fromEntries(
-    Object.entries(raw).map(([id, e]) => [id, { ...(e.verse ? { verse: verse(String(e.verse)) } : {}), ...(e.confuse?.length ? { confuse: e.confuse } : {}) }]),
+    Object.entries(raw).map(([id, e]) => [id, { ...(e.verse ? { verse: verse(String(e.verse)) } : {}), ...(e.confuse?.length ? { confuse: e.confuse } : {}), ...(e.situation ? { situation: { zh: String(e.situation.zh), en: String(e.situation.en) } } : {}) }]),
   );
   return words;
 }
