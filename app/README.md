@@ -70,8 +70,8 @@ app/
   **视觉语言：**暖纸底色、大号衬线标题、大圆角的柔和卡片、胶囊形按钮和标签，用细线代替方框。学习路径做成带编号的书脊，各用自己的颜色。深色模式用暖炭色，并把每条路径的颜色调亮，保证链接和按钮看得清。
 - **Small reading aids:** the first questions scroll sideways on phones, and a thin line at the top of a lesson shows how far you have read. The line is CSS only and appears where the browser supports scroll timelines.<br>
   **阅读小辅助：**手机上“先读一个问题”的卡片可以横向滑动；课程页顶部有一条细线显示读到哪里。这条线只用 CSS 实现，在支持滚动时间线的浏览器里才显示。
-- **Bite-sized lessons** (5–10 minutes) on a visible path, with scripture, reflection questions, a quick check, and links into the full library.<br>
-  **短课程**（5–10 分钟），排在清楚可见的路径上，每课有经文、思考题、小测验和延伸阅读。
+- **Bite-sized lessons** (5–10 minutes) on a visible path, with scripture, a private notes box, a quick check, and links into the full library.<br>
+  **短课程**（5–10 分钟），排在清楚可见的路径上，每课有经文、私人笔记框、小测验和延伸阅读。
 - **Gentle progress:** a weekly day count instead of streak pressure. Missing a day costs nothing.<br>
   **温和的进度：**只显示“本周学习天数”，不搞连续打卡压力，漏一天不扣任何东西。
 - **Private by default:** progress is stored only in the browser's localStorage. There are no accounts, analytics or remote fonts, and backups are exported and imported as files.<br>

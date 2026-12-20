@@ -228,7 +228,7 @@ function renderMyNotes(s: State) {
   if (!entries.length) {
     box.innerHTML = `<div class="notes-empty">
       <p>${ui('还没有保存的思考笔记。', 'No reflection notes saved yet.')}</p>
-      <p class="muted small">${ui('在任意一课的「想一想」下方写下你的体会，会自动保存在本机浏览器中，并随备份文件一起导出。', 'Write your thoughts under "Reflect" in any lesson. They stay in this browser and are included when you export a backup.')}</p>
+      <p class="muted small">${ui('在任意一课的「我的笔记」或「查经问题」下方写下你的体会，会自动保存在本机浏览器中，并随备份文件一起导出。', 'Write your thoughts under "My notes" or "Study questions" in any lesson. They stay in this browser and are included when you export a backup.')}</p>
     </div>`;
     return;
   }

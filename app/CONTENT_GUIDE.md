@@ -39,7 +39,7 @@ review: draft           # AI 核对过改成 checked；人工审过改成 review
 art: table-fellowship   # 可选：../assets/art/ 里的插画名（不带 .svg）
 scripture:
   - { ref: "来 10:24-25", refEn: "Hebrews 10:24-25" }
-reflect:
+reflect:                # 2026-12 起页面暂不显示，课末只留“我的笔记”；字段照常写、照常检查
   - { zh: 一个思考题。, en: A reflection question. }
 check:
   - q: { zh: 一个小测验问题？, en: A quiz question? }
@@ -149,7 +149,7 @@ A chapter-reading lesson should take the reader through the text, in the order o
 before:                       # 读之前：两三句定位，加一个读的时候要留意的事
   zh: "……"
   en: "..."
-study:                        # 三层问题；有了它，页面不再显示 reflect
+study:                        # 三层问题，页面显示为“查经问题”
   observe:                    # 观察：看着经文就能回答
     - { zh: "……", en: "..." }
   interpret:                  # 解释：这是什么意思
