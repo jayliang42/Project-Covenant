@@ -835,7 +835,8 @@ function homeHintApplies() {
   const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   const safari = /Safari\//.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|GSA\/|MicroMessenger|DuckDuckGo|Line\//.test(ua);
   const standalone = (navigator as Navigator & { standalone?: boolean }).standalone === true || matchMedia('(display-mode: standalone)').matches;
-  return ios && safari && !standalone;
+  // The iOS app keeps its data as an app does; the hint is for the website in Safari.
+  return ios && safari && !standalone && !import.meta.env.PUBLIC_NATIVE;
 }
 const homeHintHtml = (closeLabel: [string, string]) => `
   <h2>${ui('把圣约学堂添加到主屏幕', 'Add Covenant Learn to your Home Screen')}</h2>
@@ -985,6 +986,8 @@ setupLesson();
 setupQuizzes();
 setupMe();
 setupKeyboard();
+// The iOS and Android apps add the daily review reminder; the website never loads the plugin.
+if (import.meta.env.PUBLIC_NATIVE) void import('./native');
 
 // Keep tabs in sync if progress changes in another tab/window.
 window.addEventListener('storage', (e) => {

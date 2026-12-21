@@ -5,3 +5,8 @@ dist/
 public/repo-assets/
 # Generated from icon.svg / maskable.svg by scripts/sync-assets.mjs
 public/icons/*.png
+/dist-native/
+# Generated on the Mac by `npm run native:setup` (see STORE_LISTING.md); the audit keeps binary files out of the repository.
+/android/
+/ios/
+/assets/

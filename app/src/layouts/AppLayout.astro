@@ -131,7 +131,7 @@ const tabs = [
     <script>
       import '../scripts/app';
     </script>
-    {import.meta.env.PROD && (
+    {import.meta.env.PROD && !import.meta.env.PUBLIC_NATIVE && (
       <script is:inline define:vars={{ sw: url('sw.js'), scope: url('') }}>
         if ('serviceWorker' in navigator) {
           window.addEventListener('load', function () { navigator.serviceWorker.register(sw, { scope: scope }).catch(function () {}); });

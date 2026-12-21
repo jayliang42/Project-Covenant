@@ -14,6 +14,8 @@ const base = process.env.BASE_PATH || '/';
 
 export default defineConfig({
   base,
+  // The native apps build into their own folder, so the site in dist/ is never overwritten by it.
+  outDir: process.env.OUT_DIR || 'dist',
   site: process.env.SITE_URL || undefined,
   trailingSlash: 'always',
   build: { format: 'directory' },

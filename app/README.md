@@ -42,6 +42,9 @@ Which lessons a person should review first, and how to record a review: [REVIEW_
 How the daily review decides when a card comes back: [REVIEW_RULES.md](./REVIEW_RULES.md).<br>
 “今日复习”怎样决定一张卡什么时候再出现，见 [REVIEW_RULES.md](./REVIEW_RULES.md)。
 
+The iOS and Android apps, their store text and how to build them: [STORE_LISTING.md](./STORE_LISTING.md).<br>
+iOS 和 Android app、商店文字和构建方法，见 [STORE_LISTING.md](./STORE_LISTING.md)。
+
 <a id="structure"></a>
 ## Project Structure | 项目结构
 

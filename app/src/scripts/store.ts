@@ -44,7 +44,7 @@ export interface State {
   last?: string;
   /** distinct local dates (YYYY-MM-DD) with any completed lesson */
   days: string[];
-  settings: { lang: LangMode; theme: 'system' | 'light' | 'dark'; size: 'm' | 'l' | 'xl'; pair?: 'sentence' | 'paragraph'; listen?: boolean };
+  settings: { lang: LangMode; theme: 'system' | 'light' | 'dark'; size: 'm' | 'l' | 'xl'; pair?: 'sentence' | 'paragraph'; listen?: boolean; /** daily review reminder time "HH:MM" (apps only) */ remind?: string };
   /** Every scheduled card, keyed as described on Card. */
   cards: Record<string, Card>;
   /** lessonId -> version code of the quiz its question cards were made for (see quizVersion in lib/quiz.ts). */

@@ -1,0 +1,28 @@
+---
+import AppLayout from '../layouts/AppLayout.astro';
+import { url } from '../lib/content';
+// Shown in both languages at once, whatever the language setting, because app store reviewers read this page.
+const rows: [string, string][] = [
+  ['本站和圣约学堂 app 不收集任何个人数据。没有账号，不需要登录，也没有广告。', 'This website and the Covenant Learn app collect no personal data. There is no account, no sign-in and no advertising.'],
+  ['你的学习进度、笔记、收藏的经文、复习排期和设置，只保存在你这台设备上（浏览器或 app 的本地存储），不会上传到任何服务器。', 'Your progress, notes, saved verses, review schedule and settings are kept only on your device, in the browser’s or the app’s local storage. They are never uploaded to any server.'],
+  ['本站和 app 不使用分析统计、跟踪工具或第三方脚本，也不使用 cookie 识别你。', 'The website and the app use no analytics, no tracking tools and no third-party scripts, and no cookies that identify you.'],
+  ['在 app 里打开“每天提醒我复习”时，提醒由手机系统在本机定时发出，提醒的时间只存在你的设备上。关掉开关就不再提醒。', 'If you turn on the daily review reminder in the app, your phone schedules the reminder on the device itself, and the time you choose is stored only on your device. Turn the switch off to stop the reminders.'],
+  ['“导出备份”生成的文件由你自己保存，我们看不到。清除学习记录或删除 app，就会删掉设备上的这些数据。', 'A file made with “Export backup” is saved by you, and we cannot see it. Clearing your progress or deleting the app removes this data from the device.'],
+  ['app 里的课程和经文都打包在安装文件里。点到资料库网站或其他网站的链接时，会用系统浏览器打开，那些网站各有自己的隐私说明。', 'The lessons and Bible text in the app are bundled with it. Links to the library website or other websites open in your system browser, and those sites have their own privacy notices.'],
+  ['本站不面向 13 岁以下儿童收集任何信息，因为本站对任何人都不收集信息。', 'We collect no information from children under 13, because we collect no information from anyone.'],
+  ['这份说明如果有改动，会更新在这一页，并改写下面的日期。有问题可以通过 App Store 或 Google Play 页面上的开发者联系方式找到我们。', 'If this notice changes, this page will be updated along with the date below. For questions, use the developer contact shown on the App Store or Google Play page.'],
+];
+---
+<AppLayout title="隐私说明" description="圣约学堂网站和 app 不收集个人数据">
+  <article class="lesson about-page">
+    <header class="lesson-head">
+      <h1>隐私说明 <span lang="en">Privacy Policy</span></h1>
+      <p class="lead">圣约学堂网站和 app <span lang="en">Covenant Learn website and app</span></p>
+    </header>
+    <div class="prose">
+      {rows.map(([zh, en]) => (<><p>{zh}</p><p lang="en">{en}</p></>))}
+      <p class="muted small">更新日期 <span lang="en">Last updated</span>：2026-12-21</p>
+      <p><a class="btn" href={url('about/')}>关于本站 <span lang="en">About this site</span></a></p>
+    </div>
+  </article>
+</AppLayout>
