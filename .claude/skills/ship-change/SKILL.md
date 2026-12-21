@@ -39,6 +39,7 @@ Between the two commands the reviewer works through `DIR`, following `.claude/sk
 两条命令之间，审的 agent 照 `.claude/skills/review-lesson/SKILL.md` 把 `DIR` 里的材料做完。
 
 - Confirm each error against the passage or the source yourself, then fix it in both languages and run the checks again.<br>每个错误先自己对照经文或来源确认，再把中英文都改掉，重新跑检查。
+- Fix a warning when you can confirm it and the fix is small. Otherwise leave the text and say so in the log row.<br>warn 级的问题，能确认而且改动小的就改。否则不动课文，在记录那一行里说明。
 - Where the reviewer disagrees with a quiz key, read the passage. Fix the key, or rewrite the question so only one option is right.<br>审阅的 agent 和测验答案不一致的地方，去读经文。改答案，或者把题改到只有一个选项是对的。
 - When you think a finding is wrong, give the reviewer's finding and your reason to a second reviewer. If the two reviewers disagree, add the item to `docs/maintenance/review-queue.md` and leave the text as it was before your change.<br>你认为某条记录不对时，把这条记录和你的理由交给第二个审阅的 agent。两个审阅的 agent 意见不同，就把这一项记进 `docs/maintenance/review-queue.md`，课文保持你修改之前的样子。
 - A lesson on a sensitive topic listed in `app/REVIEW_PLAN.md` is merged only when the review has no error and no open item.<br>`app/REVIEW_PLAN.md` 列出的敏感题目的课，审阅没有错误、也没有未决事项，才能合并。

@@ -22,5 +22,6 @@ A run plants known errors in copies of real lessons and counts how many the revi
 | Month / 年月 | Lessons / 范围 | Result / 结果 | What was done / 处理 |
 | --- | --- | --- | --- |
 | 2026-12 | The 16 benchmark lessons, read in full by the reviewer / 考题用的 16 课，审课 agent 通读 | 3 warnings outside the planted errors / 埋错以外有 3 条 warn | All three fixed: a place name in `deeper/539-acts-27`, and the “before you read” text of `deeper/519-jonah-4` and `deeper/513-acts-16`. / 三条都已修改：`deeper/539-acts-27` 的一个地名，`deeper/519-jonah-4` 和 `deeper/513-acts-16` 的读前提示。 |
+| 2026-12 | The 3 lessons changed above, by a second reviewer / 上面改过的 3 课，换一个审的 agent | lessons: 3, clean: 3, key disagreements: 0, errors: 0, warnings: 6 | Four fixed in `deeper/513-acts-16` and `deeper/519-jonah-4`. Two are in hard-spot text and went to the [review queue](./review-queue.md). / 四条已修改，在 `deeper/513-acts-16` 和 `deeper/519-jonah-4`。两条在难点的文字里，记进了[待决事项](./review-queue.md)。 |
 
 [Back to the review plan | 返回审阅计划](../../app/REVIEW_PLAN.md)
