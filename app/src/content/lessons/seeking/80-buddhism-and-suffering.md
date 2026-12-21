@@ -74,7 +74,7 @@ Both views notice that human desire is connected with suffering. The Bible also 
 ## 神进入了人的苦 | God entered human suffering
 
 圣经最独特的地方，是说神自己进入了人的苦。耶稣“多受痛苦，常经忧患”（赛 53:3），在十字架上受死。希伯来书说：“因我们的大祭司并非不能体恤我们的软弱。他也曾凡事受过试探，与我们一样，只是他没有犯罪。”（来 4:15）。耶稣邀请人：“凡劳苦担重担的人可以到我这里来，我就使你们得安息。”（太 11:28）。基督徒相信，解脱的道路是神来到人中间，背负了人的罪和苦，并不靠人自己修行到达。<br>
-What stands out most in the Bible is that God himself entered human suffering. Jesus was “a man of suffering and acquainted with disease” (Isaiah 53:3) and died on a cross. Hebrews says, “For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin” (Hebrews 4:15). Jesus invites people, “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28). Christians believe that the way out is God coming among us and bearing our sin and suffering, more than our own practice carrying us there.
+What stands out most in the Bible is that God himself entered human suffering. Jesus was “a man of suffering and acquainted with disease” (Isaiah 53:3) and died on a cross. Hebrews says, “For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin” (Hebrews 4:15). Jesus invites people, “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28). Christians believe that the way out is God coming among us and bearing our sin and suffering. People do not reach it by their own practice.
 
 ## 将来的盼望 | The hope to come
 

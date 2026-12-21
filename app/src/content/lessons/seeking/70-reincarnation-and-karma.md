@@ -48,7 +48,7 @@ check:
       - { zh: "要在他身上显出神的作为来", en: "So God's works might be shown in him" }
       - { zh: "是他前世犯了罪，今生受报", en: "Sin in a past life" }
     answer: 1
-    explain: { zh: "门徒问这人生来瞎眼是谁犯了罪，是这人还是他父母。耶稣说，也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来（约 9:2-3）。耶稣拒绝了用因果报应解释苦难。", en: "The disciples asked whether this man or his parents sinned, causing his blindness. Jesus said neither, but that God's works might be shown in him (John 9:2-3). Jesus rejected explaining suffering as karmic payback." }
+    explain: { zh: "门徒问这人生来瞎眼是谁犯了罪，是这人还是他父母。耶稣说，也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来（约 9:2-3）。耶稣没有把这个人的瞎眼解释成谁犯罪的报应。", en: "The disciples asked whether this man or his parents sinned, causing his blindness. Jesus said neither, but that God's works might be shown in him (John 9:2-3). Jesus did not explain this man's blindness as payback for anyone's sin." }
   - q: { zh: "有人说施洗约翰是以利亚转世。路加怎样描写约翰？", en: "Some say John the Baptist was Elijah reborn. How does Luke describe John?" }
     options:
       - { zh: "带着以利亚的心志能力", en: "Coming in the spirit and power of Elijah" }
@@ -66,7 +66,7 @@ check:
 ## 相近的地方：种什么，收什么 | Common ground: reaping what you sow
 
 圣经也说行为有后果：“不要自欺，神是轻慢不得的。人种的是什么，收的也是什么。”（加 6:7）。神是公义的，人做的事在神面前是要交账的。圣经和业报的观念都不认为善恶无所谓。<br>
-The Bible also says deeds have consequences: “Don’t be deceived. God is not mocked, for whatever a man sows, that he will also reap” (Galatians 6:7). God is just, and what people do matters before him. The Bible and the idea of karma agree that good and evil make a difference.
+The Bible also says deeds have consequences: “Don’t be deceived. God is not mocked, for whatever a man sows, that he will also reap” (Galatians 6:7). God is just, and people must give an account to him for what they do. The Bible and the idea of karma agree that good and evil make a difference.
 
 ## 不同之一：人只活一次 | First difference: one life
 

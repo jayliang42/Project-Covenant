@@ -106,7 +106,7 @@ According to the Internet Encyclopedia of Philosophy, there are roughly three vi
 - **多元论**：哲学家希克（John Hick）认为，各大宗教都是对同一个终极实在的不同回应，在使人从以自我为中心转向他人和实在这方面，大致同样有效。批评者认为，多元论要求重新解释各宗教对自己的说法，而大多数信徒不会接受；它本身也是一种和其他宗教竞争的主张。<br>
   **Pluralism**: The philosopher John Hick held that the major religions are different responses to one ultimate reality, roughly equally effective in turning people from self-centredness toward others and that reality. Critics argue that pluralism requires reinterpreting what religions say about themselves, which most believers would reject, and that it is itself a competing claim.
 
-关于从来没有听过福音的人会怎样，各传统的看法也不同，“地狱和审判”一课介绍过。<br>
+关于从来没有听过福音的人会怎样，各传统的看法也不同，“地狱和审判”一课有介绍。<br>
 On what becomes of those who never hear the gospel, the traditions also differ; the lesson on hell and judgment introduces their views.
 
 ## 耶稣的说法 | What Jesus claimed
@@ -114,8 +114,8 @@ On what becomes of those who never hear the gospel, the traditions also differ; 
 耶稣说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去”（约 14:6）。这句话让人很难对他保持中立。如果他说的是错的，他就是一个自视过高的老师。如果他说的是真的，人就需要认真面对他。<br>
 Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6). This makes it hard to stay neutral about him. If he was wrong, he was a teacher who thought far too much of himself. If he was right, people need to deal with him seriously.
 
-基督徒相信这句话，也要尊重别人。保罗在雅典先认真看了他们的宗教，再清楚说出自己相信什么（徒 17:22-31）。今天的基督徒也可以这样做：尊重信其他宗教的朋友，听他们怎么说，也坦白说出自己为什么相信耶稣。<br>
-Christians who believe this are still called to respect others. In Athens Paul first paid close attention to their religion and then said clearly what he believed (Acts 17:22–31). Christians today can do the same: respect friends of other faiths, listen to them, and say plainly why they trust Jesus.
+基督徒相信这句话，也要尊重别人。保罗在雅典先认真看了他们的宗教，从他们一座写着“未识之神”的坛说起，再清楚说出自己相信什么（徒 17:22-31）。今天的基督徒也可以这样做：尊重信其他宗教的朋友，听他们怎么说，也坦白说出自己为什么相信耶稣。<br>
+Christians who believe this are still called to respect others. In Athens Paul first paid close attention to their religion, began from an altar of theirs inscribed “To an unknown god”, and then said clearly what he believed (Acts 17:22–31). Christians today can do the same: respect friends of other faiths, listen to them, and say plainly why they trust Jesus.
 
 如果你还在比较和思考，这很正常。一个比较好的起点，是直接去读耶稣在福音书里说了什么、做了什么，再自己判断。<br>
 If you are still comparing and thinking it over, that is normal. A good place to start is to read for yourself what Jesus said and did in the Gospels, and then judge for yourself.

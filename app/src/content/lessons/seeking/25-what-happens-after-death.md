@@ -44,7 +44,7 @@ check:
       - { zh: "看法不同：多数说灵魂与主同在，也有炼狱和无知觉的看法", en: "Views differ: most say with the Lord; others hold purgatory or soul sleep" }
       - { zh: "所有基督徒对此的看法完全一样，历来没有分歧", en: "All Christians agree and always have" }
     answer: 1
-    explain: { zh: "各传统都同意：最终的盼望是身体复活和新天新地。", en: "All traditions agree that the final hope is the resurrection of the body and a new heaven and earth." }
+    explain: { zh: "这一课说，这段时间的细节圣经说得不多，各传统的理解不同：多数新教和东正教说灵魂立刻与基督同在，天主教讲炼净，安息日会说死是没有知觉的状态。圣经没有教导转世（来 9:27）。", en: "The lesson says Scripture gives few details about this period and the traditions differ: most Protestants and Orthodox say the soul is at once with Christ, Catholics teach a purification, and Adventists say death is an unconscious state. The Bible does not teach rebirth (Hebrews 9:27)." }
   - q: { zh: "按这一课，各传统都同意基督徒最终的盼望是什么？", en: "According to this lesson, what final Christian hope do all traditions agree on?" }
     options:
       - { zh: "身体复活，和新天新地", en: "The resurrection of the body and a new heaven and earth" }

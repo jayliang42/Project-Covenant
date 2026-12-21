@@ -102,5 +102,5 @@ A sceptic will say that when prayer succeeds God gets the credit, and when it fa
 基督徒当中，对神今天多常用神迹回应祷告，也有不同的看法。五旬节派和灵恩派的教会期待神常常行神迹医治。另一些教会认为，神今天多半借着平常的途径回应，例如医生、药物和别人的帮助。两方都祷告，也都承认神可以照他的意思行事。<br>
 Among Christians there are also different views on how often God now answers prayer by miracle. Pentecostal and charismatic churches expect God to heal miraculously often. Other churches think God now answers mostly through ordinary means, such as doctors, medicine, and the help of other people. Both pray, and both grant that God may act as he wills.
 
-如果你还不确定有没有神，也可以试着祷告。可以这样说：“神啊，如果你在，请让我认识你。”这样的祷告，圣经说神喜欢听（耶 29:13）。<br>
-If you are not yet sure there is a God, you can still try praying. You might say, “God, if you are there, let me come to know you.” The Bible says that God is glad to hear a prayer like this (Jeremiah 29:13).
+如果你还不确定有没有神，也可以试着祷告。可以这样说：“神啊，如果你在，请让我认识你。”圣经记着神的应许：专心寻求他的人必寻见（耶 29:13）。<br>
+If you are not yet sure there is a God, you can still try praying. You might say, “God, if you are there, let me come to know you.” The Bible records God's promise that those who seek him with all their heart will find him (Jeremiah 29:13).

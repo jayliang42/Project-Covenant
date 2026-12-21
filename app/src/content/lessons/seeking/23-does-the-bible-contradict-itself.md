@@ -59,8 +59,8 @@ sources:
 
 ## 先把问题说清楚 | First, be clear about the question
 
-两段话说法不一样，不一定就是矛盾。矛盾是指两件事不可能同时为真。很多人说圣经有矛盾，其实没有具体读过相关的经文。这个问题值得认真对待，也值得具体地看。<br>
-Two passages that say things differently do not necessarily contradict each other. A contradiction means two things cannot both be true. Many who say the Bible contradicts itself have not read the passages in question. The question deserves to be taken seriously, and to be looked at concretely.
+两段话说法不一样，不一定就是矛盾。矛盾是指两件事不可能同时为真。有些说法只是听来的，所以值得把相关的经文找出来具体读一读。这个问题值得认真对待，也值得具体地看。<br>
+Two passages that say things differently do not necessarily contradict each other. A contradiction means two things cannot both be true. Some of these claims are passed on second-hand, so it is worth looking up the passages and reading them. The question deserves to be taken seriously, and to be looked at concretely.
 
 ## 几种常见的情况 | Some common cases
 

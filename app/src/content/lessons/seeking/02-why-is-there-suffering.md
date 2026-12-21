@@ -34,7 +34,7 @@ check:
       - { zh: "称赞他们在约伯面前替神说了好话", en: "Praised them for defending God before Job" }
       - { zh: "对他们所说的话不置可否", en: "Made no comment on what they had said" }
     answer: 0
-    explain: { zh: "《约伯记》整卷书都在反驳“受苦一定是遭报应”的说法，也容许受苦的人向神倾吐哀伤。", en: "The Book of Job argues against the idea that all suffering is payback for personal sin, and it allows sufferers to pour out their grief to God." }
+    explain: { zh: "伯 42:7 记载，神责备这三个朋友议论他不如约伯说的是。《约伯记》整卷书都在反驳“受苦一定是遭报应”的说法，也容许受苦的人向神倾吐哀伤。", en: "In Job 42:7 God rebukes the three friends for not speaking of him rightly, as Job had. The Book of Job argues against the idea that all suffering is payback for personal sin, and it allows sufferers to pour out their grief to God." }
   - q: { zh: "基督教信仰面对苦难最独特的地方是什么？", en: "What is distinctive about how the Christian faith faces human suffering?" }
     options:
       - { zh: "保证信主的人一生不遇灾祸，也不生病", en: "Believers never meet disaster or fall ill" }

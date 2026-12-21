@@ -39,7 +39,7 @@ check:
       - { zh: "什么都不是被造的，都是永恒的", en: "Nothing; everything is eternal" }
       - { zh: "天上地上能看见和不能看见的万物", en: "All things in heaven and earth, visible and invisible" }
     answer: 2
-    explain: { zh: "歌罗西书 1:16 说，万有都是靠他造的，无论是天上的、地上的、能看见的、不能看见的。被造的是万物，造物主自己不在被造之列。", en: "Colossians 1:16: by him all things were created, in heaven and on earth, visible and invisible. All things are created; the Creator himself is not among them." }
+    explain: { zh: "约翰福音 1:3 说，万物是借着他造的；凡被造的，没有一样不是借着他造的。被造的是万物，造物主自己不在被造之列。", en: "John 1:3 says all things were made through him, and without him nothing was made that has been made. All things are created; the Creator himself is not among them." }
   - q: { zh: "神向摩西介绍自己时说了什么？", en: "How did God introduce himself to Moses?" }
     options:
       - { zh: "我是自有永有的", en: "I AM WHO I AM" }

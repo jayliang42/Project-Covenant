@@ -31,7 +31,7 @@ check:
   - q: { zh: "关于自然科学与“神是否存在”的关系，下面哪种说法更准确？", en: "Which statement more accurately describes the relationship between natural science and the question of God's existence?" }
     options:
       - { zh: "信仰要求人拒绝一切科学研究，生病也不可接受医学治疗", en: "Faith requires rejecting all science and refusing medical treatment when ill" }
-      - { zh: "科学研究宇宙怎样运作，为何存在是哲学神学问题，两者不互相排斥", en: "Science studies how the universe works; why it exists is a philosophical question; they need not conflict" }
+      - { zh: "科学研究宇宙怎样运作，为何存在是哲学神学问题，两者不互相排斥", en: "Science studies how the universe works; why it exists is a question for philosophy and theology; they need not conflict" }
       - { zh: "物理定律能描述行星运转，所以证明宇宙没有创造者", en: "Physical laws prove there is no creator" }
     answer: 1
     explain: { zh: "从开普勒、牛顿到许多现代科学家都认为，研究自然规律和敬畏创造主并不矛盾。同时，也不应把科学理论直接当成神学教义。", en: "From Kepler and Newton to many modern scientists, people have held that studying nature's laws and revering the Creator do not conflict. At the same time, scientific theories should not be treated as theological doctrine." }
@@ -78,16 +78,16 @@ The Bible does not ask for blind belief. It asks us to notice three signposts we
 为什么有万物存在，而不是什么都没有？为什么宇宙遵循精密的物理定律，这些定律能用数学描述，又使生命得以存在？<br>
 Why is there something and not nothing? Why does the universe follow precise physical laws that can be described mathematically and that allow life to exist?
 
-这些观察算不上实验室里的物理证明。但它们合理地指向一位有智慧的创造主（诗 19:1）**。自然科学和信仰也并不冲突**。科学能解释水壶里的水怎样因分子运动而沸腾。“有人想泡茶”能解释这壶水为什么被烧开。两种解释可以同时成立。同样，弄懂了自然界的机制，并不能因此排除创造主的存在。<br>
-These observations are not a laboratory proof. But they point reasonably toward a wise Creator (Psalm 19:1). **Natural science and faith do not conflict either.** Science can explain how the water in a kettle boils through the motion of molecules. "Someone wanted tea" explains why the kettle was put on. Both explanations can be true at once. In the same way, understanding the mechanisms of nature does not rule out a Creator.
+这些观察算不上实验室里的物理证明。但它们合理地指向一位有智慧的创造主（诗 19:1）**。自然科学和信仰也不一定冲突**。科学能解释水壶里的水怎样因分子运动而沸腾。“有人想泡茶”能解释这壶水为什么被烧开。两种解释可以同时成立。同样，弄懂了自然界的机制，并不能因此排除创造主的存在。<br>
+These observations are not a laboratory proof. But they point reasonably toward a wise Creator (Psalm 19:1). **Natural science and faith need not conflict either.** Science can explain how the water in a kettle boils through the motion of molecules. "Someone wanted tea" explains why the kettle was put on. Both explanations can be true at once. In the same way, understanding the mechanisms of nature does not rule out a Creator.
 
 ## 路标二：人心里的道德直觉（罗马书 2:14-15） | Signpost 2: The moral sense within us (Romans 2:14–15)
 
 几乎所有人，无论在什么文化里，看到欺凌弱小、背叛和虐待，心里都会强烈地觉得“这是不对的”。这种感觉比“不合群”“不划算”强得多。我们相信有一个**客观的公义和良善的标准**，高于强权，连掌权的人也要按它受审。<br>
 Almost everyone, in every culture, feels strongly that bullying the weak, betrayal, and abuse are wrong. The feeling is much stronger than finding them antisocial or costly. We believe there is an **objective standard of justice and goodness** above power, by which even rulers are judged.
 
-《罗马书》2:15 说，这种是非之心（良知）是律法的功用刻在人心里。它指向一位公义良善的立法者。<br>
-Romans 2:15 describes conscience as the work of the law written on human hearts. It points to a just and good lawgiver.
+《罗马书》2:15 说，律法的功用刻在人心里，人的是非之心（良知）也一同作见证。它指向一位公义良善的立法者。<br>
+Romans 2:15 says the work of the law is written on human hearts, and that conscience bears witness with it. It points to a just and good lawgiver.
 
 ## 哲学家怎样讨论这些路标 | How philosophers discuss these signposts
 
@@ -104,7 +104,7 @@ The first two signposts have formal names in philosophy. They have been debated 
 **The moral argument.** C. S. Lewis's Mere Christianity begins with a moral argument: everyone senses a standard of right and wrong, and that standard points to a lawgiver. Opponents argue that our moral sense can be explained by evolution, and some philosophers hold that objective morality is possible without God. Supporters reply that the difficulty arises from evolution combined with the assumption that there is no God; if God guided evolution, an evolutionary account does not conflict with the moral argument.
 
 这些论证都不像数学证明那样让人无法反驳。很多人觉得，几条线索放在一起，比单独一条更有分量。它们能帮助人认真地问，最后还要看第三个路标。<br>
-None of these arguments compels agreement the way a mathematical proof does. Many people find that several clues taken together weigh more than any one alone. They can help a person ask the question seriously, and in the end the third signpost still matters most.
+None of these arguments compels agreement the way a mathematical proof does. Many people find that several clues taken together weigh more than any one alone. They can help a person ask the question seriously, and in the end one still has to look at the third signpost.
 
 ## 路标三：神有没有说话（约翰福音 1:14, 18） | Signpost 3: Has God spoken? (John 1:14, 18)
 
