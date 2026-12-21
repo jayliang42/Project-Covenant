@@ -15,6 +15,7 @@ Agents working in this repository add one line here when something slowed them d
 | 2026-12 | The privacy audit stops Bible verses written in the first person, and English text shaped like a street address. / 隐私审计会拦第一人称的经文自述句，以及形状像街道地址的英文。 | Retell the verse in the third person. / 改成第三人称转述。 |
 | 2026-12 | The style check stops some words even inside a Bible quotation. / 文风检查连经文引文里的某些词也会拦。 | Paraphrase the verse. / 把那一节转述出来。 |
 | 2026-12 | The Markdown audit reads a line that starts with `#` inside a code block as a page title. / Markdown 审计把代码块里以 `#` 开头的行当成页面标题。 | Put no comment at the start of a line in a code block. / 代码块里不要在行首写注释。 |
+| 2026-12 | Reviewers of topical lessons cannot open the listed sources, so their `fact` findings rest on recall. In one unit of 22 lessons, 11 of 27 warnings were of this kind. / 审专题课的 agent 打不开课里列的来源，所以它们的 `fact` 类记录靠的是回忆。一个 22 课的单元里，27 条 warn 有 11 条属于这一类。 | Let `review_packet.py` put the text of each listed source in the packet, or give the reviewer web access for topical units. / 让 `review_packet.py` 把每个来源的文字放进材料，或者审专题单元时让审的 agent 可以联网。 |
 
 <a id="settled"></a>
 ## Settled | 已处理
