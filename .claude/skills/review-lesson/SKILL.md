@@ -12,10 +12,11 @@ You check what the scripts cannot check: whether the lesson says what the passag
 
 1. Get the packets. The agent that asked for the review gives you a folder made by `python3 app/tools/review_packet.py make`. Open `<id>.md` for each lesson. Do not open `key.json`.<br>拿到材料包。请你审阅的 agent 会给你一个由 `python3 app/tools/review_packet.py make` 生成的文件夹。每一课先打开 `<id>.md`。不要打开 `key.json`。
 2. Read the passage first, then the lesson.<br>先读经文，再读课文。
-3. Answer every quiz question from the passage and the lesson. Write the answers into `findings/<id>.json` before you go on. The format is in `SCHEMA.txt`.<br>根据经文和课文回答每一道测验题。先把答案写进 `findings/<id>.json`，再往下做。格式见 `SCHEMA.txt`。
-4. Now open `<id>.after.md`. Where your answer differs from the key, read the question again. Keep your answer if the passage supports it. Change it only if you misread, and say so in a finding of kind `quiz` with severity `warn`.<br>现在打开 `<id>.after.md`。你的答案和标准答案不同的地方，把题再读一遍。经文支持你的答案就保留。只有你自己读错了才改，并且写一条 `quiz` 类、`warn` 级的记录说明。
-5. Go through the checks below and add findings to the same file.<br>照下面的清单检查，把发现的问题写进同一个文件。
-6. Tell the agent that asked that you are done. It runs `python3 app/tools/review_packet.py grade --packets DIR`.<br>告诉请你审阅的 agent 你做完了。由它运行 `python3 app/tools/review_packet.py grade --packets DIR`。
+3. If the packet has a section “Sources the lesson lists”, open each source the lesson leans on and check the statement against it. Open only the listed sources. If a source will not open after two tries, say so in the finding and mark it `warn`. A packet without that section is judged from the packet alone.<br>材料里如果有“Sources the lesson lists”一节，就把课文依靠的每个来源打开，对照着核对那句话。只打开列出的来源。试两次还打不开，在记录里写明，并标成 `warn`。没有这一节的材料，只按材料本身判断。
+4. Answer every quiz question from the passage and the lesson. Write the answers into `findings/<id>.json` before you go on. The format is in `SCHEMA.txt`.<br>根据经文和课文回答每一道测验题。先把答案写进 `findings/<id>.json`，再往下做。格式见 `SCHEMA.txt`。
+5. Now open `<id>.after.md`. Where your answer differs from the key, read the question again. Keep your answer if the passage supports it. Change it only if you misread, and say so in a finding of kind `quiz` with severity `warn`.<br>现在打开 `<id>.after.md`。你的答案和标准答案不同的地方，把题再读一遍。经文支持你的答案就保留。只有你自己读错了才改，并且写一条 `quiz` 类、`warn` 级的记录说明。
+6. Go through the checks below and add findings to the same file.<br>照下面的清单检查，把发现的问题写进同一个文件。
+7. Tell the agent that asked that you are done. It runs `python3 app/tools/review_packet.py grade --packets DIR`.<br>告诉请你审阅的 agent 你做完了。由它运行 `python3 app/tools/review_packet.py grade --packets DIR`。
 
 ## What to check | 查什么
 
@@ -36,6 +37,7 @@ You check what the scripts cannot check: whether the lesson says what the passag
 ## Rules for a finding | 一条记录的规矩
 
 - Quote the words at fault and give the verse or source that shows the problem. A finding with no evidence is not filed.<br>引出有问题的原话，写出能说明问题的经节或来源。没有依据的问题不写。
+- Do not file a `fact` finding from memory alone. Either the packet or a listed source you opened shows the problem, or the lesson gives no source at all for a statement from outside the Bible; say which.<br>不要只凭记忆写 `fact` 类的记录。要么材料或者你打开的来源能说明问题，要么课文对一句圣经以外的说法根本没有列来源；写明是哪一种。
 - Give the smallest fix, in both languages when both are affected.<br>给出最小的改法；两种语言都受影响的，两边都写。
 - Do not file style preferences, or anything `check_lessons.py` already checks: quotation wording, lengths, heading format.<br>不写文风上的偏好，也不写 `check_lessons.py` 已经在查的事：引文原话、字数、标题格式。
 - Do not edit the lesson. The writing agent makes the fix.<br>不要改课文。修改由写课的 agent 来做。

@@ -18,7 +18,7 @@ You are the coordinator for this session. You decide what is done next and wheth
 
 - Keep a batch small enough to finish, review and merge in this session: one unit of lessons, one tool with its tests, or one page.<br>一批的大小，要让这次会话能做完、审完并合并：一个单元的课，一个带测试的工具，或者一个页面。
 - Write down, before any work starts, what the batch changes and what output will show that it is done.<br>动手之前先写下：这一批改什么，看到什么输出就算做完。
-- Do not start a second batch while the first has an open pull request.<br>第一批的 PR 还开着的时候，不要开始第二批。
+- While one batch's pull request waits for its checks, you may start the reviewers for the next batch, because they only read. Do not edit files for the next batch until the first pull request is merged.<br>一批的 PR 在等检查的时候，可以先启动下一批的审的 agent，因为它们只读不写。第一批的 PR 合并之前，不要为下一批改文件。
 
 ## 3. Hand out the work | 派活
 

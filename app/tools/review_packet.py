@@ -15,6 +15,7 @@ The reviewer writes DIR/findings/<id>.json (see SCHEMA). `grade` compares the bl
 with the key and prints every disagreement and finding. Exit status is 1 when a lesson has an
 error-level finding, a wrong key, or no findings file.
 
+A lesson that lists sources tells the reviewer it may open them, and only them.
 A chapter-reading lesson gets its whole chapter when app/tools/.sources/ is present
 (python3 app/tools/fetch_sources.py). Without it the packet holds only the verses the lesson
 cites, from scripture-lock.json, and says so.
@@ -177,7 +178,9 @@ def build(path: Path, root: Path = ROOT) -> tuple[str, str, dict]:
         front += ["## Hard spot", "", f"- Q: {both(hard.get('q'))}", f"- A: {both(hard.get('a'))}", ""]
     sources = fm.get("sources") or []
     if sources:
-        front += ["## Sources the lesson lists", ""]
+        front += ["## Sources the lesson lists", "",
+                  "You may open these sources, and only these, to check what the lesson says from outside the Bible. "
+                  "Do not search for or open anything else.", ""]
         for s in sources:
             front.append("- " + json.dumps(s, ensure_ascii=False) if isinstance(s, dict) else f"- {s}")
         front.append("")

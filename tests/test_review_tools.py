@@ -78,6 +78,14 @@ class Packet(unittest.TestCase):
         match = self.key["quiz"]["3"]["answer"]
         self.assertIn(f"- {match['2']}. 求能看见 / Asks to see", self.front)
 
+    def test_sources_note_only_when_the_lesson_lists_sources(self):
+        self.assertNotIn("You may open these sources", self.front)
+        path = self.tmp / "deeper" / "2-with-sources.md"
+        path.write_text(LESSON.replace("unit: read-mark", "unit: read-mark\nsources:\n  - title: A reference\n    url: https://example.org/a"), encoding="utf-8")
+        front = rp.build(path, self.tmp)[0]
+        self.assertIn("You may open these sources, and only these", front)
+        self.assertIn("https://example.org/a", front)
+
     def test_shuffle_is_stable(self):
         self.assertEqual(rp.build(self.path, self.tmp)[0], self.front)
 

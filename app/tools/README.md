@@ -67,8 +67,8 @@ python3 app/tools/review_packet.py grade --packets DIR
 `make` writes one packet per lesson: the passage, the lesson, and the quiz with its options shuffled and no key. The key and the explanations go in a second file that the reviewer opens after answering. `grade` compares the reviewer's answers with the key and lists its findings. It exits with 1 when a key is disputed, an error is filed, or a lesson has no findings file.<br>
 `make` 给每一课写一份材料：经文、课文，以及选项打乱、不带答案的测验。答案和解释放在另一个文件里，审的 agent 做完题再打开。`grade` 把它的答案和标准答案对照，并列出它记录的问题。有答案对不上、有 error 级的问题，或者某一课没有交记录文件时，退出码是 1。
 
-A chapter-reading lesson gets its whole chapter when `.sources/` is present. Without it the packet holds only the cited verses.<br>
-有 `.sources/` 时，逐章读经的课会带上整章经文。没有的话，材料里只有课文引用的经节。
+A lesson that lists sources gets a note that the reviewer may open those sources, and only those. A chapter-reading lesson gets its whole chapter when `.sources/` is present. Without it the packet holds only the cited verses.<br>
+列了来源的课，材料里会注明审的 agent 可以打开这些来源，而且只能打开这些。有 `.sources/` 时，逐章读经的课会带上整章经文。没有的话，材料里只有课文引用的经节。
 
 ```bash
 python3 app/tools/review_bench.py make --out DIR --planted FILE
