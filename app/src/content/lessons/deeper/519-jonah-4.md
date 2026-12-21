@@ -23,8 +23,8 @@ scripture:
       zh: "何况这尼尼微大城，其中不能分辨左手右手的有十二万多人，并有许多牲畜，我岂能不爱惜呢？”"
       en: "Shouldn’t I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can’t discern between their right hand and their left hand; and also much livestock?”"
 before:
-  zh: "约拿书讲一个不愿去尼尼微（亚述首都，以色列的敌人）的先知。1–2 章他逃跑、被大鱼吞下，3 章他传信息、尼尼微悔改，神就不降灾。第 4 章是全书的高潮：约拿为神的怜悯生气。全章两段：1–4 节约拿的怒气，5–11 节蓖麻和神的问题。小先知书是旧约最后十二卷，篇幅较短，所以称“小”，信息并不小。"
-  en: "Jonah tells of a prophet unwilling to go to Nineveh, Assyria's capital and Israel's enemy. In chapters 1–2 he flees and is swallowed by a fish; in chapter 3 he preaches, Nineveh repents, and God relents. Chapter 4 is the climax: Jonah is angry at God's mercy. There are two parts: Jonah's anger in verses 1–4, and the vine and God's question in verses 5–11. The Minor Prophets are the last twelve books of the Old Testament, called “minor” for their length, not their message."
+  zh: "约拿书讲一个不愿去尼尼微（亚述的大城，以色列的敌人）的先知。1–2 章他逃跑、被大鱼吞下，3 章他传信息、尼尼微悔改，神就不降灾。第 4 章是全书的高潮：约拿为神的怜悯生气。全章两段：1–4 节约拿的怒气，5–11 节蓖麻和神的问题。小先知书是旧约最后十二卷，篇幅较短，所以称“小”，信息并不小。"
+  en: "Jonah tells of a prophet unwilling to go to Nineveh, a great city of Assyria, Israel's enemy. In chapters 1–2 he flees and is swallowed by a fish; in chapter 3 he preaches, Nineveh repents, and God relents. Chapter 4 is the climax: Jonah is angry at God's mercy. There are two parts: Jonah's anger in verses 1–4, and the vine and God's question in verses 5–11. The Minor Prophets are the last twelve books of the Old Testament, called “minor” for their length, not their message."
 study:
   observe:
     - { zh: "约拿为什么当初要逃往他施（2 节）？", en: "Why did Jonah first flee to Tarshish (verse 2)?" }

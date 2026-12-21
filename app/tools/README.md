@@ -51,6 +51,33 @@ How the numbers are counted: only Chinese characters count. The Chinese half of 
 `template-baseline.json` used to list the lessons that did not meet a rule yet. The list reached zero on 2026-12-10 and the file was removed, so every lesson must now pass every rule. Do not bring the file back to let a lesson through; fix the lesson.<br>
 `template-baseline.json` 原来记着还不达标的课。名单在 2026-12-10 清空，文件已经删除，现在每一课都必须通过每一条规则。不要为了放行某一课把文件加回来，要改课文。
 
+<a id="review"></a>
+## Review by an Agent | agent 审阅
+
+The checks above cannot tell whether a lesson says what the passage says or whether a quiz key is right. An agent that did not write the lesson checks that.<br>
+上面的检查判断不了课文讲的是不是经文说的，也判断不了测验答案对不对。这些由一个没有写这一课的 agent 来查。
+
+```bash
+python3 app/tools/review_packet.py make --out DIR FILE...          # named lessons | 指定的课
+python3 app/tools/review_packet.py make --out DIR --changed origin/main   # changed lessons | 改过的课
+python3 app/tools/review_packet.py make --out DIR --sample 20 --seed 202701   # a sample | 随机抽样
+python3 app/tools/review_packet.py grade --packets DIR
+```
+
+`make` writes one packet per lesson: the passage, the lesson, and the quiz with its options shuffled and no key. The key and the explanations go in a second file that the reviewer opens after answering. `grade` compares the reviewer's answers with the key and lists its findings. It exits with 1 when a key is disputed, an error is filed, or a lesson has no findings file.<br>
+`make` 给每一课写一份材料：经文、课文，以及选项打乱、不带答案的测验。答案和解释放在另一个文件里，审的 agent 做完题再打开。`grade` 把它的答案和标准答案对照，并列出它记录的问题。有答案对不上、有 error 级的问题，或者某一课没有交记录文件时，退出码是 1。
+
+A chapter-reading lesson gets its whole chapter when `.sources/` is present. Without it the packet holds only the cited verses.<br>
+有 `.sources/` 时，逐章读经的课会带上整章经文。没有的话，材料里只有课文引用的经节。
+
+```bash
+python3 app/tools/review_bench.py make --out DIR --planted FILE
+python3 app/tools/review_bench.py score --packets DIR --planted FILE
+```
+
+The benchmark measures the reviewer. It copies chapter-reading lessons, plants one error in most of them (a wrong key, a wrong verse number, an English number that differs from the Chinese, a swapped name), and leaves some unchanged. Keep `FILE` away from the reviewer. The lessons in the repository are not touched.<br>
+这套考题用来量审的 agent。它复制逐章读经的课，在大部分副本里各埋一个错（答案标错、节数写错、英文数字和中文不一致、人名或地名换掉），另留几课不动。`FILE` 不要让审的 agent 看到。仓库里的课不会被改动。
+
 <a id="cards"></a>
 ## Check the Review Cards | 检查复习卡
 

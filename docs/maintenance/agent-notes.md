@@ -1,0 +1,25 @@
+# Agent Notes | agent 工作记录
+
+Agents working in this repository add one line here when something slowed them down or surprised them. The next agent reads this page before starting. When the same problem appears twice, turn it into a check or a line in a skill, then move the entry under “Settled”. This maintenance page is excluded from the website allowlist.<br>
+在这个仓库里工作的 agent，遇到拖慢自己或者出乎意料的事，就在这里加一行。下一个 agent 开工前先读这一页。同一个问题出现两次，就把它做成一条检查，或者写进某个 skill，再把这一条移到“已处理”下面。这份维护页面不进入网站白名单。
+
+- [Open | 未处理](#open)
+- [Settled | 已处理](#settled)
+
+<a id="open"></a>
+## Open | 未处理
+
+| Date / 日期 | What happened / 发生了什么 | Suggested fix / 建议 |
+| --- | --- | --- |
+| 2026-12 | A pull request title with a colon broke the script that opens pull requests. / PR 标题里有冒号，开 PR 的脚本出错。 | Keep colons out of pull request titles. / PR 标题不写冒号。 |
+| 2026-12 | The privacy audit stops Bible verses written in the first person, and English text shaped like a street address. / 隐私审计会拦第一人称的经文自述句，以及形状像街道地址的英文。 | Retell the verse in the third person. / 改成第三人称转述。 |
+| 2026-12 | The style check stops some words even inside a Bible quotation. / 文风检查连经文引文里的某些词也会拦。 | Paraphrase the verse. / 把那一节转述出来。 |
+
+<a id="settled"></a>
+## Settled | 已处理
+
+| Date / 日期 | What happened / 发生了什么 | Now handled by / 现在由什么处理 |
+| --- | --- | --- |
+| 2026-12 | Quotations cited by verse number only were not checked against the verse. / 只写节数的引文没有对照经文检查。 | `app/tools/check_lessons.py` |
+
+[Back to the review plan | 返回审阅计划](../../app/REVIEW_PLAN.md)

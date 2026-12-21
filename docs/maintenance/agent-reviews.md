@@ -1,0 +1,26 @@
+# Agent Review Log | agent 审阅记录
+
+One row for each review run and each run of the reviewer benchmark. The numbers are copied from the last lines that `app/tools/review_packet.py grade` and `app/tools/review_bench.py score` print. This maintenance page is excluded from the website allowlist.<br>
+每次审阅、每次跑审课考题各记一行。数字照抄 `app/tools/review_packet.py grade` 和 `app/tools/review_bench.py score` 输出的最后几行。这份维护页面不进入网站白名单。
+
+- [Benchmark runs | 考题成绩](#benchmark)
+- [Review runs | 审阅记录](#reviews)
+
+<a id="benchmark"></a>
+## Benchmark Runs | 考题成绩
+
+A run plants known errors in copies of real lessons and counts how many the reviewer finds. Run it again when the reviewer's instructions or the model change. A score of 100% on a small set mostly shows that the planted errors are easy, so add harder kinds when that happens.<br>
+每次在真实课文的副本里埋进已知的错误，数审课 agent 找出了几个。审课的说明或者模型有变动时重跑。小样本上得到 100%，多半说明埋的错太容易，这时就该加更难的错误类型。
+
+| Month / 年月 | Command / 命令 | Planted errors found / 找出的埋错 | Control lessons flagged / 被标记的对照课 |
+| --- | --- | --- | --- |
+| 2026-12 | `make --cases 16 --seed 1` | found 12 of 12 planted errors | 0 of 4 |
+
+<a id="reviews"></a>
+## Review Runs | 审阅记录
+
+| Month / 年月 | Lessons / 范围 | Result / 结果 | What was done / 处理 |
+| --- | --- | --- | --- |
+| 2026-12 | The 16 benchmark lessons, read in full by the reviewer / 考题用的 16 课，审课 agent 通读 | 3 warnings outside the planted errors / 埋错以外有 3 条 warn | All three fixed: a place name in `deeper/539-acts-27`, and the “before you read” text of `deeper/519-jonah-4` and `deeper/513-acts-16`. / 三条都已修改：`deeper/539-acts-27` 的一个地名，`deeper/519-jonah-4` 和 `deeper/513-acts-16` 的读前提示。 |
+
+[Back to the review plan | 返回审阅计划](../../app/REVIEW_PLAN.md)

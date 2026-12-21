@@ -167,3 +167,25 @@ These rules apply to new and revised reader-facing text in the library and the l
 - 英文里本来要用破折号的地方，改用句号、逗号或冒号。中文不用破折号（——）插入补充说明。
 - 提交之前，把每句话念出来。如果你不会这样对朋友说，或者读者要读两遍才懂，就重写。
 - 改文风时不能改变事实。如果改写会改变某个论断，先核对这个论断，并在报告里说明改了什么。
+
+## 9. Agent Roles and Handoffs | agent 的分工和交接
+
+Work in this repository is split between agents so that no agent approves its own work. The steps for each role are in `.claude/skills/`. An agent that cannot read that folder automatically should open the named file and follow it.
+
+- **Writer.** Writes or revises lessons, questions, glossary entries and code. Follows `.claude/skills/write-lesson/SKILL.md`.
+- **Reviewer.** Reads lessons it did not write, answers each quiz without the key, and files findings. It never edits a lesson. Follows `.claude/skills/review-lesson/SKILL.md`; the agent definition is `.claude/agents/lesson-reviewer.md`.
+- **Source finder and source checker.** Two different agents confirm every statement from outside the Bible before it is added. Both follow `.claude/skills/verify-source/SKILL.md`.
+- **Shipper.** Runs the checks, opens the pull request, merges when the checks pass, and deals with a failing check. Follows `.claude/skills/ship-change/SKILL.md`. The writer may also be the shipper.
+- The maintainer does not review pull requests. The gate is the scripts plus the agent review. Do not ask the maintainer to review content; put an unsettled question in `docs/maintenance/review-queue.md` and carry on with other work.
+- Measure the reviewer with `python3 app/tools/review_bench.py` when its instructions or the model change, and record the result in `docs/maintenance/agent-reviews.md`.
+- Read `docs/maintenance/agent-notes.md` before starting, and add a line when something slows you down.
+
+本仓库的工作分给不同的 agent 做，任何 agent 都不批准自己的工作。每个角色的步骤写在 `.claude/skills/` 里。不会自动读取这个文件夹的 agent，打开指明的文件照着做。
+
+- **写的 agent。** 写或修改课程、题目、词汇表条目和代码。照 `.claude/skills/write-lesson/SKILL.md` 做。
+- **审的 agent。** 读不是自己写的课，不看答案先做每道测验题，再记录发现的问题。它不改课文。照 `.claude/skills/review-lesson/SKILL.md` 做；agent 的定义在 `.claude/agents/lesson-reviewer.md`。
+- **找来源的 agent 和验来源的 agent。** 圣经以外的每一句说法，加进仓库之前由两个不同的 agent 确认。两者都照 `.claude/skills/verify-source/SKILL.md` 做。
+- **提交的 agent。** 跑检查，开 PR，检查通过后合并，处理失败的检查。照 `.claude/skills/ship-change/SKILL.md` 做。写的 agent 可以兼任。
+- 维护者不审 PR。把关的是脚本加上 agent 审阅。不要请维护者审内容；定不下来的问题记进 `docs/maintenance/review-queue.md`，然后继续做别的工作。
+- 审课的说明或者模型有变动时，用 `python3 app/tools/review_bench.py` 量一次审的 agent，把结果记进 `docs/maintenance/agent-reviews.md`。
+- 开工前先读 `docs/maintenance/agent-notes.md`；有什么事拖慢了你，就加一行。

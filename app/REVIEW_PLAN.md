@@ -47,9 +47,31 @@ reviewedOn: "2027-01"     # year and month / 年月
 The page then shows “已人工审阅 · 2027-01”. If the lesson's content changes later, set `review` back to `checked` until it has been read again.<br>
 页面会显示“已人工审阅 · 2027-01”。以后内容有改动，把 `review` 改回 `checked`，重新审过再改回来。
 
+<a id="agent-review"></a>
+## Agent review | agent 审阅
+
+Until a person has reviewed a lesson, an agent that did not write it reviews it. This does not make a lesson `reviewed`; that value still means a person read it.<br>
+在有人审过一课之前，先由一个没有写这一课的 agent 来审。这不会让一课变成 `reviewed`；这个值仍然表示有人读过。
+
+- The reviewer gets the passage, the lesson and the quiz without its key. It answers the quiz first, and `tools/review_packet.py` compares its answers with the key. It then checks the six points above and files findings with the verse or source for each.<br>审的 agent 拿到经文、课文和没有答案的测验。它先做题，`tools/review_packet.py` 把它的答案和标准答案对照。然后它照上面六条检查，每个问题都写出经节或来源。
+- Every changed lesson is reviewed before its pull request is merged. A lesson on a sensitive topic is merged only when the review has no error and no open item.<br>每一课改动以后，PR 合并之前都要审。敏感题目的课，审阅没有错误、也没有未决事项，才能合并。
+- `tools/review_bench.py` plants known errors in copies of lessons and counts how many the reviewer finds. The results are in [agent-reviews.md](../docs/maintenance/agent-reviews.md).<br>`tools/review_bench.py` 在课文的副本里埋进已知的错误，数审的 agent 找出了几个。成绩记在 [agent-reviews.md](../docs/maintenance/agent-reviews.md)。
+- What two reviewers cannot settle goes to [review-queue.md](../docs/maintenance/review-queue.md).<br>两个审的 agent 定不下来的事，记进 [review-queue.md](../docs/maintenance/review-queue.md)。
+
+The steps are in `.claude/skills/review-lesson/SKILL.md` at the top of the repository.<br>
+步骤写在仓库根目录的 `.claude/skills/review-lesson/SKILL.md`。
+
 ## Monthly spot check | 每月抽查
 
-Each month pick 20 lessons at random, check facts and the context of quotations against the sources, and note the number and kind of errors found in `docs/maintenance/`. Resume adding lessons only when the results have met your standard for three months in a row.<br>
-每月随机抽 20 课，对照来源核对事实和引文的上下文，把发现的错误数量和类型记在 `docs/maintenance/`。连续三个月达到你定的标准，再恢复加课。
+Each month an agent reviews 20 lessons picked at random, with a different seed each month:<br>
+每月由 agent 审随机抽出的 20 课，每个月换一个种子：
+
+```bash
+python3 app/tools/review_packet.py make --out DIR --sample 20 --seed 202701
+python3 app/tools/review_packet.py grade --packets DIR
+```
+
+Confirmed errors are fixed in a pull request, and the run is recorded in [agent-reviews.md](../docs/maintenance/agent-reviews.md). If a month finds an error in more than two of the 20 lessons, review the whole unit those lessons belong to before adding lessons to it.<br>
+确认的错误用一个 PR 改掉，这次抽查记进 [agent-reviews.md](../docs/maintenance/agent-reviews.md)。如果某个月 20 课里有两课以上查出错误，先把这些课所在的单元整个审一遍，再往这个单元加课。
 
 [Back to app README | 返回应用说明](./README.md)
