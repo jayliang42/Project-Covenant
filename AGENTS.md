@@ -172,6 +172,7 @@ These rules apply to new and revised reader-facing text in the library and the l
 
 Work in this repository is split between agents so that no agent approves its own work. The steps for each role are in `.claude/skills/`. An agent that cannot read that folder automatically should open the named file and follow it.
 
+- **Coordinator.** Picks the next item from `docs/maintenance/backlog.md`, hands the parts to the other roles, accepts the result and updates the backlog. Follows `.claude/skills/run-backlog/SKILL.md`. A session that is told to keep working, or that starts with no one present, takes this role.
 - **Writer.** Writes or revises lessons, questions, glossary entries and code. Follows `.claude/skills/write-lesson/SKILL.md`.
 - **Reviewer.** Reads lessons it did not write, answers each quiz without the key, and files findings. It never edits a lesson. Follows `.claude/skills/review-lesson/SKILL.md`; the agent definition is `.claude/agents/lesson-reviewer.md`.
 - **Source finder and source checker.** Two different agents confirm every statement from outside the Bible before it is added. Both follow `.claude/skills/verify-source/SKILL.md`.
@@ -182,6 +183,7 @@ Work in this repository is split between agents so that no agent approves its ow
 
 本仓库的工作分给不同的 agent 做，任何 agent 都不批准自己的工作。每个角色的步骤写在 `.claude/skills/` 里。不会自动读取这个文件夹的 agent，打开指明的文件照着做。
 
+- **调度的 agent。** 从 `docs/maintenance/backlog.md` 里取下一项，把各部分交给其他角色，验收结果，更新待办清单。照 `.claude/skills/run-backlog/SKILL.md` 做。被要求“继续做”的会话，或者开工时没有人在场的会话，担任这个角色。
 - **写的 agent。** 写或修改课程、题目、词汇表条目和代码。照 `.claude/skills/write-lesson/SKILL.md` 做。
 - **审的 agent。** 读不是自己写的课，不看答案先做每道测验题，再记录发现的问题。它不改课文。照 `.claude/skills/review-lesson/SKILL.md` 做；agent 的定义在 `.claude/agents/lesson-reviewer.md`。
 - **找来源的 agent 和验来源的 agent。** 圣经以外的每一句说法，加进仓库之前由两个不同的 agent 确认。两者都照 `.claude/skills/verify-source/SKILL.md` 做。

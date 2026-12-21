@@ -14,6 +14,7 @@ Agents working in this repository add one line here when something slowed them d
 | 2026-12 | A pull request title with a colon broke the script that opens pull requests. / PR 标题里有冒号，开 PR 的脚本出错。 | Keep colons out of pull request titles. / PR 标题不写冒号。 |
 | 2026-12 | The privacy audit stops Bible verses written in the first person, and English text shaped like a street address. / 隐私审计会拦第一人称的经文自述句，以及形状像街道地址的英文。 | Retell the verse in the third person. / 改成第三人称转述。 |
 | 2026-12 | The style check stops some words even inside a Bible quotation. / 文风检查连经文引文里的某些词也会拦。 | Paraphrase the verse. / 把那一节转述出来。 |
+| 2026-12 | The Markdown audit reads a line that starts with `#` inside a code block as a page title. / Markdown 审计把代码块里以 `#` 开头的行当成页面标题。 | Put no comment at the start of a line in a code block. / 代码块里不要在行首写注释。 |
 
 <a id="settled"></a>
 ## Settled | 已处理
