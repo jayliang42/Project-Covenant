@@ -69,6 +69,8 @@ def check_scene(slug: str, d: dict) -> list[str]:
         at = f"{slug}.{s.get('id')}"
         for k in TEXTS:
             out += check_text(f"{at}.{k}", s.get(k))
+        if "place" in s:
+            out += check_text(f"{at}.place", s["place"])
         if not s.get("verses"):
             out.append(f"{at}: needs a verse")
         for ref in s.get("verses") or []:

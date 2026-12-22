@@ -16,11 +16,12 @@ above:
     zh: 海图
     en: Chart
   note:
-    zh: 从每拉到马耳他的路线。暴风里，经文只提到一个小岛和亚得里亚海，其余的位置只是大概。点名字可以过去。
-    en: The route from Myra to Malta. During the storm Acts names only a small island and the Adriatic Sea, so the other positions are rough. Tap a name to go there.
+    zh: 从每拉到马耳他的路线。暴风里，经文只说船经过一个小岛，后来在亚得里亚海漂流，其余的位置只是大概。点名字可以过去。
+    en: The route from Myra to Malta. During the storm Acts places the ship only near a small island and later in the Adriatic Sea, so the other positions are rough. Tap a name to go there.
 stations:
 - id: myra
   name: { zh: "运粮船", en: "The grain ship" }
+  place: { zh: "每拉", en: "Myra" }
   size: { zh: "经文没有写船的尺寸", en: "Acts gives no size for the ship" }
   verses: [Acts 27:1, Acts 27:5, Acts 27:6]
   about:
@@ -32,6 +33,7 @@ stations:
   go: { zh: "开往克里特", en: "Sail for Crete" }
 - id: havens
   name: { zh: "佳澳", en: "Fair Havens" }
+  place: { zh: "克里特", en: "Crete" }
   size: { zh: "禁食的节期已经过了", en: "The Fast was already over" }
   verses: [Acts 27:9, Acts 27:10, Acts 27:11]
   about:
@@ -133,6 +135,7 @@ stations:
   go: { zh: "上岸", en: "To the shore" }
 - id: malta
   name: { zh: "上岸", en: "Ashore" }
+  place: { zh: "马耳他", en: "Malta" }
   size: { zh: "众人都得了救", en: "Everyone reached land" }
   verses: [Acts 27:43, Acts 27:44, Acts 28:1]
   about:

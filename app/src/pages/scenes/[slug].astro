@@ -100,7 +100,7 @@ const { scene } = Astro.props;
     </div>
     <div class="labels">
       <svg aria-hidden="true"></svg>
-      {scene.stations.map((s, i) => <button type="button" data-label={s.id} data-goto={i} hidden><T zh={s.name.zh} en={s.name.en} /></button>)}
+      {scene.stations.map((s, i) => <button type="button" data-label={s.id} data-goto={i} hidden><T zh={s.place ? `${s.place.zh}：${s.name.zh}` : s.name.zh} en={s.place ? `${s.place.en}: ${s.name.en}` : s.name.en} /></button>)}
     </div>
     <p class="above-note"><T zh={scene.above.note.zh} en={scene.above.note.en} /></p>
     <div class="toast" role="status" aria-live="polite" data-toast></div>
