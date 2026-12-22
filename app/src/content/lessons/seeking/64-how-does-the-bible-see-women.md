@@ -51,8 +51,11 @@ check:
 
 ## 这个问题从哪里来 | Where the question comes from
 
-圣经是在古代近东和罗马世界里写成的，那时的社会大多以男性为中心。旧约里有一夫多妻，有些律法和故事读起来令人难过。圣经如实记下了这些，但记下来不等于赞成；“旧约里的一夫多妻：圣经赞成吗？”一课讨论了这一点。<br>
-The Bible was written in the ancient Near East and the Roman world, societies that were largely centred on men. The Old Testament includes polygamy, and some laws and stories are painful to read. Scripture records these plainly in its narratives; recording something is different from approving it; the lesson on polygamy in the Old Testament discusses this.
+圣经是在古代近东和罗马世界里写成的，那时的社会大多以男性为中心。旧约里有一夫多妻，有些律法和故事读起来令人难过。圣经的故事如实记下了人做的事，但记下来不等于赞成；“旧约里的一夫多妻：圣经赞成吗？”一课讨论了这一点。<br>
+The Bible was written in the ancient Near East and the Roman world, societies that were largely centred on men. The Old Testament includes polygamy, and some laws and stories are painful to read. The Bible's stories record plainly what people did, and recording something is different from approving it; the lesson on polygamy in the Old Testament discusses this.
+
+律法和故事不同，因为律法是神借摩西颁布的，不能只说圣经把它们记了下来。例如，律法提到丈夫可以写休书打发妻子离开（申 24:1）。耶稣说，摩西许他们休妻，是“因为你们的心硬”，“但起初并不是这样”（太 19:8）。还有一些律法今天读来仍然很难，基督徒对它们有不同的解释。<br>
+Laws are different from stories: they were given by God through Moses, so it is not enough to say that the Bible only records them. For example, the law speaks of a husband writing a certificate of divorce and sending his wife away (Deuteronomy 24:1). Jesus said Moses allowed divorce “because of the hardness of your hearts,” “but from the beginning it has not been so” (Matthew 19:8). Other laws are still hard to read today, and Christians explain them in different ways.
 
 所以读圣经关于女性的经文，要看整本圣经的大方向，也要看每段经文的背景。<br>
 So when reading passages about women, we need to look at the direction of Scripture as a whole, and at the setting of each passage.

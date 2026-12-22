@@ -12,10 +12,20 @@ status: published
 review: checked
 art: compass-rose
 sources:
-  - label: { zh: "《论语·卫灵公》（中国哲学书电子化计划）", en: "Analects, Wei Ling Gong (Chinese Text Project)" }
-    url: "https://ctext.org/analects/wei-ling-gong/zhs?en=on"
+  - label: { zh: "《论语·卫灵公》（Chinese Notes）", en: "Analects, Wei Ling Gong (Chinese Notes)" }
+    url: "https://chinesenotes.com/lunyu/lunyu015.html"
+    kind: primary
+    supports: { zh: "子贡问一言可以终身行之，孔子答“其恕乎”；理雅各英译", en: "Zigong asks for one word to practice for life and Confucius answers with reciprocity, in Legge's translation" }
   - label: { zh: "《论语·先进》（Chinese Notes）", en: "Analects, Xian Jin (Chinese Notes)" }
     url: "https://chinesenotes.com/lunyu/lunyu011.html"
+  - label: { zh: "孔子（网络哲学百科，英文）", en: "Confucius (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/confucius/"
+    kind: reference
+    supports: { zh: "人生来相近，君子和小人的分别在于后天的学习和修养", en: "People are alike at birth; what sets the junzi apart is developed through learning and self-cultivation" }
+  - label: { zh: "中国基督教神学（圣安德鲁斯神学百科，Chow、Wong，英文）", en: "Chinese Christian Theology (St Andrews Encyclopaedia of Theology, Chow and Wong)" }
+    url: "https://www.saet.ac.uk/Christianity/ChineseChristianTheology"
+    kind: reference
+    supports: { zh: "杨廷筠论事奉神和事奉父母；陆征祥论儒家教导和成圣的呼召；梁发论道德和基督的救赎", en: "Yang Tingyun on serving God and parents; Lou Tseng-tsiang on Confucian teaching and the call to holiness; Liang Fa on morality and Christ's atonement" }
 scripture:
   - ref: 马太福音 7:12
     refEn: Matthew 7:12
@@ -61,8 +71,8 @@ The Analects record that when Zigong asked whether there was one word to practic
 
 ## 孝敬父母 | Honoring parents
 
-儒家传统非常重视孝道。圣经也说：“要孝敬父母，使你得福，在世长寿。”这是第一条带应许的诫命（弗 6:2-3）。耶稣责备过那些用宗教理由逃避奉养父母的人（可 7:10-13）。在这一点上，中国信徒常常发现，信主以后对父母的孝敬可以更深。不同的是，圣经把孝敬父母放在敬爱神之下：神是最先要敬爱的。“孝敬父母：成年以后怎样尊敬和照顾父母”一课谈了这件事。<br>
-The Confucian tradition places great weight on filial piety. The Bible also says, “Honor your father and mother,” which is “the first commandment with a promise” (Ephesians 6:2-3). Jesus rebuked those who used religious reasons to avoid supporting their parents (Mark 7:10-13). On this point Chinese believers often find that coming to faith can deepen their respect for their parents. The difference is that the Bible places honoring parents beneath loving God: God is to be loved first. The lesson on honoring parents as adults discusses this.
+儒家传统非常重视孝道。圣经也说：“要孝敬父母，使你得福，在世长寿。”这是第一条带应许的诫命（弗 6:2-3）。耶稣责备过那些用宗教理由逃避奉养父母的人（可 7:10-13）。明代的信徒杨廷筠认为，事奉神的人也必须事奉父母。不同的是，圣经把孝敬父母放在敬爱神之下：神是最先要敬爱的。“孝敬父母：成年以后怎样尊敬和照顾父母”一课谈了这件事。<br>
+The Confucian tradition places great weight on filial piety. The Bible also says, “Honor your father and mother,” which is “the first commandment with a promise”: “that it may be well with you, and you may live long on the earth” (Ephesians 6:2-3). Jesus rebuked those who used religious reasons to avoid supporting their parents (Mark 7:10-13). Yang Tingyun, a Chinese believer of the Ming dynasty, held that serving God requires serving one's parents. The difference is that the Bible places honoring parents beneath loving God: God is to be loved first. The lesson on honoring parents as adults discusses this.
 
 ## 未知生，焉知死？ | While you do not know life, how can you know death?
 
@@ -76,5 +86,5 @@ The Confucian tradition stresses self-cultivation, holding that a person can bec
 
 ## 中国信徒的不同看法 | Different views among Chinese believers
 
-中国基督徒对儒家传统有不同的看法。有人认为，儒家的许多教导像是福音的预备，帮助中国人明白圣经的伦理；也有人提醒，不要把基督教只理解成一套道德，忽略了罪、恩典和复活。保罗在雅典说，神造万族，“要叫他们寻求神，或者可以揣摩而得，其实他离我们各人不远”（徒 17:27）。我们可以尊重自己的文化传统，同时让耶稣基督成为信仰的中心。“基督教是西方的宗教吗？”一课谈了相关的问题，“基督教为什么有那么多宗派？”一课接着回答别的问题。<br>
-Chinese Christians hold different views of the Confucian tradition. Some see many Confucian teachings as a kind of preparation for the gospel that helps Chinese people grasp biblical ethics; others caution against reducing Christianity to a moral code and overlooking sin, grace, and resurrection. In Athens Paul said that God made every nation “that they should seek the Lord, if perhaps they might reach out for him and find him, though he is not far from each one of us” (Acts 17:27). We can respect our own cultural heritage while letting Jesus Christ be the center of our faith. The lesson on whether Christianity is a Western religion discusses a related question, and the lesson on why there are so many denominations answers another question.
+中国基督徒对儒家传统有不同的看法。有人看重两者相通的地方，例如做过外交官、后来成为修士的陆征祥认为，儒家的教导预先呼应了基督徒成圣的呼召。也有人看重两者不同的地方，例如 19 世纪写《劝世良言》的梁发说，人靠自己的努力达不到道德上的正直，要靠基督的救赎和圣灵的工作。保罗在雅典说，神造万族，“要叫他们寻求神，或者可以揣摩而得，其实他离我们各人不远”（徒 17:27）。我们可以尊重自己的文化传统，同时让耶稣基督成为信仰的中心。“基督教是西方的宗教吗？”一课谈了相关的问题，“基督教为什么有那么多宗派？”一课接着回答别的问题。<br>
+Chinese Christians hold different views of the Confucian tradition. Some stress what the two share: Lou Tseng-tsiang, a diplomat who later became a monk, held that Confucian teaching anticipated the Christian call to holiness. Others stress the difference: Liang Fa, who wrote Good News to Admonish the Ages in the 19th century, said that people cannot become morally upright by their own effort and need Christ's atonement and the work of the Holy Spirit. In Athens Paul said that God made every nation “that they should seek the Lord, if perhaps they might reach out for him and find him, though he is not far from each one of us” (Acts 17:27). We can respect our own cultural heritage while letting Jesus Christ be the center of our faith. The lesson on whether Christianity is a Western religion discusses a related question, and the lesson on why there are so many denominations answers another question.

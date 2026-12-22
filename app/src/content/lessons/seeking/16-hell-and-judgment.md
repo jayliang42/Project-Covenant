@@ -48,10 +48,10 @@ check:
   - q: { zh: "按这一课，很多基督徒怎样理解地狱？", en: "According to this lesson, how do many Christians understand hell?" }
     options:
       - { zh: "人坚持不要神的最终结果", en: "The final result of people insisting on being without God" }
-      - { zh: "神预先为一些人定下的去处", en: "A place God decided ahead of time for some people" }
+      - { zh: "每个人死后都要去受苦的地方", en: "A place where everyone must go to suffer after death" }
       - { zh: "只是吓唬人的比喻，并不存在", en: "Only a scare story that does not exist" }
     answer: 0
-    explain: { zh: "这一课说，很多基督徒把地狱理解为人坚持不要神的最终结果。《天主教教理》说地狱是人自己选择、最终与神隔绝的状态，并且说神没有预定任何人下地狱。", en: "The lesson says many Christians understand hell as the final result of people insisting on being without God. The Catechism of the Catholic Church describes it as a final separation from God that people choose, and says God predestines no one to hell." }
+    explain: { zh: "这一课说，很多基督徒把地狱理解为人坚持不要神的最终结果。《天主教教理》说地狱是人自己选择、最终与神隔绝的状态。", en: "The lesson says many Christians understand hell as the final result of people insisting on being without God. The Catechism of the Catholic Church describes it as a final separation from God that people choose." }
 further:
   - label: { zh: "主日笔记：天堂与基督徒的盼望", en: "Sunday notes: Heaven and Christian Hope" }
     path: Bilingual_Notes/2025-11-23_Sunday_Heaven_and_Christian_Hope.md
@@ -73,6 +73,14 @@ sources:
     kind: primary
   - label: { zh: "“教会之外无救恩”是什么意思（Catholic Answers）", en: "What “No Salvation Outside the Church” Means (Catholic Answers)" }
     url: "https://www.catholic.com/magazine/print-edition/what-no-salvation-outside-the-church-means"
+  - label: { zh: "《威斯敏斯特信条》第 3 章（Bible Presbyterian Church）", en: "Westminster Confession of Faith, chapter 3 (Bible Presbyterian Church)" }
+    url: "https://bpc.org/wcf-ch-3"
+    kind: primary
+    supports: { zh: "第 1、3、7 条：预定与永死", en: "Sections 1, 3 and 7: predestination and everlasting death" }
+  - label: { zh: "宗教多样性的理论（网络哲学百科）", en: "Theories of Religious Diversity (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/reli-div/"
+    kind: reference
+    supports: { zh: "基督徒对没有听过福音之人的不同看法", en: "Differing Christian views on those who never heard the gospel" }
 ---
 
 ## 耶稣自己讲过审判 | Jesus himself spoke of judgment
@@ -94,8 +102,8 @@ First, God is just. Abraham asks, “Shouldn’t the Judge of all the earth do r
 第二，神不愿意人灭亡。“主……宽容你们，不愿有一人沉沦，乃愿人人都悔改”（彼后 3:9）。“他愿意万人得救，明白真道”（提前 2:4）。按基督信仰，神为了让人不被定罪，亲自在十字架上为人的罪死了。<br>
 Second, God does not want people to perish. “The Lord... is patient with us, not wishing that anyone should perish, but that all should come to repentance” (2 Peter 3:9). He “desires all people to be saved and come to full knowledge of the truth” (1 Timothy 2:4). According to the Christian faith, God himself died for human sin on the cross so that people need not be condemned.
 
-很多基督徒这样理解地狱：它是人坚持不要神的最终结果。《天主教教理》把地狱定义为人自己选择、最终与神隔绝的状态，并且说神没有预定任何人下地狱。<br>
-Many Christians understand hell as the final outcome of a person's settled refusal of God. The Catechism of the Catholic Church defines hell as a state of definitive self-exclusion from communion with God, and says that God predestines no one to go to hell.
+很多基督徒这样理解地狱：它是人坚持不要神的最终结果。《天主教教理》把地狱定义为人自己选择、最终与神隔绝的状态，并且说神没有预定任何人下地狱。改革宗里有人对预定另有理解：《威斯敏斯特信条》第 3 章说，神预定一些人得永生，也预定另一些人受永死；它同时说，神不是罪的创始者，这些人受罚是因为他们自己的罪。<br>
+Many Christians understand hell as the final outcome of a person's settled refusal of God. The Catechism of the Catholic Church defines hell as a state of definitive self-exclusion from communion with God, and says that God predestines no one to go to hell. Some in the Reformed tradition understand predestination differently. Chapter 3 of the Westminster Confession says that God predestined some to everlasting life and foreordained others to everlasting death. It also says that God is not the author of sin and that these are punished for their own sin.
 
 ## 对地狱的三种理解 | Three understandings of hell
 
@@ -117,13 +125,15 @@ In addition, the Catholic Church teaches purgatory: those who die in God's grace
 这是另一个常见的问题，基督徒的回答也不一样。<br>
 This is another common question, and Christians answer it differently.
 
-- **有人认为**，新约说得救要靠信耶稣，所以教会要把福音传给万民。没有听过的人怎样受审判，要交托给公义的神。<br>
-  **Some hold** that the New Testament ties salvation to faith in Jesus, which is why the church must take the gospel to all peoples, and that how those who never heard will be judged must be left to the just God.
-- **也有人认为**，人只能靠基督得救，但神可以把基督的救恩施给那些没有机会听见、却按所得的光寻求他的人。《天主教教理》第 847 条说，那些并非出于自己的过错而不认识基督福音的人，如果诚心寻求神，在恩典的推动下努力按良心所认识的去行神的旨意，也可能得到永远的救恩。不少新教徒也持类似的看法。<br>
-  **Others hold** that people are saved only through Christ, and that God can apply Christ's salvation to those who had no chance to hear and yet sought him by the light they had. Paragraph 847 of the Catechism of the Catholic Church says that those who through no fault of their own do not know the gospel of Christ, and who sincerely seek God and, moved by grace, try to do his will as their conscience shows it, may also achieve eternal salvation. A good number of Protestants hold a similar view.
+- **有人认为**，新约说得救要靠信耶稣，所以没有听过福音、没有信的人不能得救。这也是他们看重向万民传福音的原因。<br>
+  **Some hold** that the New Testament ties salvation to faith in Jesus, so those who never heard the gospel and never believed are not saved. This is one reason they put such weight on taking the gospel to all peoples.
+- **另一些人说**，圣经没有讲明没有听过的人结局怎样，所以他们不下结论，把这件事交托给公义的神。<br>
+  **Others say** that Scripture does not settle what becomes of those who never heard, so they draw no conclusion and leave the matter to the just God.
+- **还有人认为**，人只能靠基督得救，但神可以把基督的救恩施给那些没有机会听见、却按所得的光寻求他的人。《天主教教理》第 847 条说，那些并非出于自己的过错而不认识基督福音的人，如果诚心寻求神，在恩典的推动下努力按良心所认识的去行神的旨意，也可能得到永远的救恩。不少新教徒也持类似的看法。<br>
+  **Still others hold** that people are saved only through Christ, and that God can apply Christ's salvation to those who had no chance to hear and yet sought him by the light they had. Paragraph 847 of the Catechism of the Catholic Church says that those who through no fault of their own do not know the gospel of Christ, and who sincerely seek God and, moved by grace, try to do his will as their conscience shows it, may also achieve eternal salvation. A good number of Protestants hold a similar view.
 
-两种看法都同意一点，就是亚伯拉罕说的那句话：审判全地的主必行公义。没有人会受到不公平的对待。<br>
-Both views agree on the point Abraham made: the Judge of all the earth will do right. No one will be treated unfairly.
+这几种看法都同意一点，就是亚伯拉罕说的那句话：审判全地的主必行公义。没有人会受到不公平的对待。<br>
+All of these views agree on the point Abraham made: the Judge of all the earth will do right. No one will be treated unfairly.
 
 如果你想到的是一位已经离世的亲人，没有人能替神宣判他的结局。你可以把他交托给公义又有怜悯的神，也可以找人说说你的难过。<br>
 If you are thinking of someone you have lost, no one can pronounce God's verdict on that person. You can entrust them to the God who is just and merciful, and you can talk with someone about your grief.

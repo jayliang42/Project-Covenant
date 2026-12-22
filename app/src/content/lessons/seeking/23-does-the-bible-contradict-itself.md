@@ -4,7 +4,7 @@ title:
   en: "Does the Bible contradict itself?"
 summary:
   zh: "用几个常被提到的例子分辨：哪些是读法问题，哪些和抄写有关，哪些至今没有公认的解答，以及各传统对圣经无误的不同理解。"
-  en: "Using common examples to sort out which apparent contradictions come from reading, which from copying, and which remain unresolved, plus how traditions view the Bible's trustworthiness."
+  en: "Using common examples to sort out which apparent contradictions come from reading, which from copying, and which remain unresolved, plus how traditions understand the inerrancy of the Bible."
 unit: big-questions
 order: 14
 minutes: 8
@@ -44,7 +44,7 @@ check:
       - { zh: "统计范围可能不同，或抄写出错，学者看法不一", en: "Different scope or copying errors; scholars differ" }
       - { zh: "这证明整本圣经里的数字都不可信", en: "This proves every number in the Bible is unreliable" }
     answer: 1
-    explain: { zh: "古代抄本里，数字是比较容易抄错的地方。持守“无误”的人通常认为无误是指原稿。", en: "Numbers are among the places most easily miscopied in ancient manuscripts. Those who hold to inerrancy usually apply it to the original manuscripts." }
+    explain: { zh: "两书的统计范围可能不同，例如是否包括常备军。古代抄本里，数字是比较容易抄错的地方。持守“无误”的人通常认为无误是指原稿。", en: "The two books may have counted different groups, for example with or without the standing army. Numbers are also among the places most easily miscopied in ancient manuscripts. Those who hold to inerrancy usually apply it to the original manuscripts." }
   - q: { zh: "马可说耶稣医好一个瞎子巴底买，马太说有两个瞎子。这一课怎样解释？", en: "Mark says Jesus healed one blind man, Bartimaeus; Matthew mentions two. How does this lesson explain it?" }
     options:
       - { zh: "马可只提了有名字的一位，没有说只有一位", en: "Mark names only the one with a name and does not say there was only one" }
@@ -58,6 +58,19 @@ sources:
   - label: { zh: "《启示宪章》第 11 节（梵二会议，梵蒂冈）", en: "Dei Verbum, section 11 (Second Vatican Council, Vatican)" }
     url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
     kind: primary
+  - label: { zh: "进耶利哥还是出耶利哥？（Jimmy Akin，Catholic Answers）", en: "Entering or Leaving Jericho? (Jimmy Akin, Catholic Answers)" }
+    url: "https://www.catholic.com/audio/ddp/entering-or-leaving-jericho"
+    supports: { zh: "新旧两个耶利哥城，以及路加怎样安排材料", en: "The old and new Jericho, and how Luke arranged his material" }
+  - label: { zh: "犹大是怎样死的？（Jimmy Akin，Catholic Answers）", en: "How Did Judas Iscariot Die? (Jimmy Akin, Catholic Answers)" }
+    url: "https://shop.catholic.com/blog/how-did-judas-iscariot-die/"
+    supports: { zh: "上吊以后坠落的解释，以及两个独立的传统", en: "The explanation that the body fell after the hanging, and the two independent traditions" }
+  - label: { zh: "犹大是怎样死的？福音书差异个案（Peter Bolt，摩尔神学院）", en: "How did Judas die? A case study in Gospel discrepancies (Peter Bolt, Moore College)" }
+    url: "https://moore.edu.au/?p=11297"
+    supports: { zh: "谁买了那块田", en: "Who bought the field" }
+  - label: { zh: "数点百姓（BiblicalTraining 圣经词典）", en: "Numbering of the People (BiblicalTraining library)" }
+    url: "https://www.biblicaltraining.org/library/numbering-of-the-people"
+    kind: reference
+    supports: { zh: "两处数字的不同和几种解释", en: "The differing numbers and the explanations offered" }
 ---
 
 ## 先把问题说清楚 | First, be clear about the question
@@ -73,8 +86,8 @@ Two passages that say things differently do not necessarily contradict each othe
 **2. 不同的角度和详略**。马可说耶稣出耶利哥时医好一个瞎子巴底买（可 10:46），马太说有两个瞎子（太 20:30）。一种常见的解释是，马可只提了其中一位的名字，并没有说只有一位。路加说是“将近耶利哥的时候”（路 18:35），有人认为当时有新旧两个耶利哥城，也有人认为路加按主题安排材料。几个证人讲同一件事，详略和角度不同，是常见的情况。<br>
 **2. Different angles and detail.** Mark says Jesus healed a blind man, Bartimaeus, as he left Jericho (Mark 10:46); Matthew says there were two blind men (Matthew 20:30). A common explanation is that Mark names one of them and does not say there was only one. Luke says it happened “as he came near Jericho” (Luke 18:35). Some suggest there were then an old and a new Jericho; others think Luke arranged the material by theme. Several witnesses telling the same event with different detail and angles is common.
 
-**3. 两个说法可以并存，也可能需要解释**。马太说犹大“出去吊死了”（太 27:5），使徒行传说他“身子仆倒，肚腹崩裂”（徒 1:18）。从很早开始就有人认为两件事都发生了：他上吊以后尸体坠落。也有学者认为这是两个独立的传统，不必硬要合在一起。<br>
-**3. Two accounts that may both stand, or may need explanation.** Matthew says Judas “went away and hanged himself” (Matthew 27:5); Acts says “falling headlong, his body burst open” (Acts 1:18). From early on some have held that both happened: after he hanged himself, his body fell. Other scholars regard them as two independent traditions that need not be forced together.
+**3. 两个说法可以并存，也可能需要解释**。马太说犹大“出去吊死了”（太 27:5），使徒行传说他“身子仆倒，肚腹崩裂”（徒 1:18）。有人认为两件事都发生了：他上吊以后，尸体坠落下来。也有人认为这是两个独立的传统，各自保留了事情的不同方面。两处对谁买了那块田，说法也不同：马太说，祭司长用犹大退回的银钱买了田（太 27:6-7）；使徒行传说是犹大买的（徒 1:18）。有人解释说，祭司长用的是犹大的钱，等于替他买的。这是后人的推测，经文自己没有说明。<br>
+**3. Two accounts that may both stand, or may need explanation.** Matthew says Judas “went away and hanged himself” (Matthew 27:5); Acts says “falling headlong, his body burst open” (Acts 1:18). Some hold that both happened: after he hanged himself, his body fell. Others see two independent traditions that keep different aspects of the event. The two also differ on who bought the field. Matthew says the chief priests bought it with the silver Judas had returned (Matthew 27:6-7), and Acts says Judas bought it (Acts 1:18). Some explain that the priests used Judas’ money and so bought it, in effect, on his behalf. That is a later suggestion, and the text itself does not say so.
 
 **4. 数字和抄写**。撒母耳记下 24:9 说以色列有拿刀的勇士八十万，犹大有五十万；历代志上 21:5 说以色列有一百一十万，犹大有四十七万。有人认为两书的统计范围不同，例如是否包括常备军；也有人认为数字在抄写中出了差错，因为在古代抄本里，数字是比较容易抄错的地方。学者对这一处没有一致的看法。<br>
 **4. Numbers and copying.** 2 Samuel 24:9 counts 800,000 fighting men in Israel and 500,000 in Judah; 1 Chronicles 21:5 counts 1,100,000 in Israel and 470,000 in Judah. Some think the two books counted different groups, for example whether the standing army was included. Others think the numbers were miscopied, since numbers are among the places most easily miscopied in ancient manuscripts. Scholars do not agree on this passage.

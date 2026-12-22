@@ -3,8 +3,8 @@ title:
   zh: "基督教是西方的宗教吗？"
   en: "Is Christianity a Western religion?"
 summary:
-  zh: "耶稣生在亚洲西部，福音最早传到中东、北非、埃塞俄比亚和印度，唐朝就有基督徒到长安，今天大多数基督徒住在欧美以外。"
-  en: "Jesus was born in western Asia; the gospel first reached the Middle East, North Africa, Ethiopia and India; Christians reached Chang'an under the Tang; most Christians today live outside Europe and North America."
+  zh: "耶稣生在亚洲西部，福音很早就传到中东、北非、埃塞俄比亚和印度，唐朝就有基督徒到长安，今天大多数基督徒住在欧美以外。"
+  en: "Jesus was born in western Asia; the gospel early on reached the Middle East, North Africa, Ethiopia and India; Christians reached Chang'an under the Tang; most Christians today live outside Europe and North America."
 unit: hard-questions
 order: 16
 minutes: 7
@@ -61,8 +61,10 @@ sources:
     url: "https://sourcebooks.web.fordham.edu/halsall/eastasia/781nestorian.asp"
   - label: { zh: "阿克苏姆的埃扎纳王（EBSCO Research Starters）", en: "Ezana of Aksum (EBSCO Research Starters)" }
     url: "https://www.ebsco.com/research-starters/religion-and-philosophy/ezana-aksum"
-  - label: { zh: "印度的多马派基督徒（大英百科）", en: "Thomas Christians (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/print/article/115623"
+  - label: { zh: "多马派基督徒（Sebastian Brock，《戈尔吉亚叙利亚传统百科词典》）", en: "Thomas Christians (Sebastian P. Brock, Gorgias Encyclopedic Dictionary of the Syriac Heritage)" }
+    url: "https://gedsh.bethmardutho.org/Thomas-Christians"
+    kind: reference
+    supports: { zh: "使徒多马的传统，以及 6 世纪初马拉巴尔的教会", en: "The tradition of the apostle Thomas, and the church in Malabar in the early sixth century" }
   - label: { zh: "全球基督教（皮尤研究中心，2011）", en: "Global Christianity (Pew Research Center, 2011)" }
     url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/"
 ---
@@ -74,18 +76,18 @@ Most of the missionaries who came to China in modern times were from Europe and 
 
 ## 从亚洲西部开始 | It began in western Asia
 
-耶稣是犹太人，生在伯利恒，在加利利和耶路撒冷生活和传道。这些地方都在亚洲的西部，就是今天的中东。圣经的作者几乎都是生活在这一带的犹太人。<br>
-Jesus was a Jew, born in Bethlehem, who lived and taught in Galilee and Jerusalem. These places are in western Asia, in today's Middle East. Almost all the Bible's writers were Jews living in this region.
+耶稣是犹太人，生在伯利恒，在加利利和耶路撒冷生活和传道。这些地方都在亚洲的西部，就是今天的中东。圣经的作者几乎都是犹太人，其中大多数生活在这一带。<br>
+Jesus was a Jew, born in Bethlehem, who lived and taught in Galilee and Jerusalem. These places are in western Asia, in today's Middle East. Almost all the Bible's writers were Jews, and most of them lived in this region.
 
-五旬节那天，听见门徒讲话的人来自帕提亚、米底亚、以拦、美索不达米亚、埃及、利比亚和阿拉伯等地（徒 2:9-11），这些地方大都在今天的伊朗、伊拉克、土耳其、埃及和利比亚。不久，腓利向一位埃塞俄比亚女王的官员传福音，那人受洗以后回到非洲（徒 8 章）。耶稣对门徒说，他们要“在耶路撒冷、犹太全地，和撒马利亚，直到地极”为他作见证（徒 1:8）。<br>
-On the day of Pentecost, those who heard the disciples came from Parthia, Media, Elam, Mesopotamia, Egypt, Libya, Arabia, and elsewhere (Acts 2:9-11), places mostly in today's Iran, Iraq, Turkey, Egypt, and Libya. Soon after, Philip shared the gospel with an official of the Ethiopian queen, who was baptised and returned to Africa (Acts 8). Jesus told his disciples they would be his witnesses “in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth” (Acts 1:8).
+五旬节那天，听见门徒讲话的是犹太人和归入犹太教的人。他们来自帕提亚、米底亚、以拦、美索不达米亚、埃及、利比亚和阿拉伯等地，也有从罗马来的客旅（徒 2:9-11）。除了罗马，这些地方大都在今天的伊朗、伊拉克、土耳其、埃及和利比亚。不久，腓利向一位埃塞俄比亚女王的官员传福音，那人受洗以后，欢欢喜喜地继续上路（徒 8:27-39）。耶稣对门徒说，他们要“在耶路撒冷、犹太全地，和撒马利亚，直到地极”为他作见证（徒 1:8）。<br>
+On the day of Pentecost, those who heard the disciples were Jews and converts to Judaism. They came from Parthia, Media, Elam, Mesopotamia, Egypt, Libya, Arabia, and elsewhere, and there were visitors from Rome too (Acts 2:9-11). Apart from Rome, these places are mostly in today's Iran, Iraq, Turkey, Egypt, and Libya. Soon after, Philip shared the gospel with an official of the Ethiopian queen, who was baptised and went on his way rejoicing (Acts 8:27-39). Jesus told his disciples they would be his witnesses “in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth” (Acts 1:8).
 
 ## 早期向东、向南传 | Spreading east and south early on
 
-- **非洲**：埃及的亚历山大城很早就是基督教的中心。在今天埃塞俄比亚一带的阿克苏姆王国，埃扎纳王大约在主后 333 年归信基督；EBSCO 的资料称阿克苏姆是“非洲最古老的基督教国家”。<br>
-  **Africa**: Alexandria in Egypt was a centre of Christianity very early. In the kingdom of Aksum, in today's Ethiopia, King Ezana became a Christian around AD 333; an EBSCO reference calls Aksum “the oldest Christian state in Africa.”
-- **印度**：印度西南部喀拉拉一带的“多马派基督徒”，按他们自己的传统，信仰来自使徒多马。他们是世界上很古老的一支基督教传统。<br>
-  **India**: The Thomas Christians of Kerala in southwestern India trace their faith, by their own tradition, to the apostle Thomas. Theirs is a very old Christian tradition.
+- **非洲**：埃及的亚历山大城很早就是基督教的中心。在今天埃塞俄比亚一带的阿克苏姆王国，埃扎纳王大约在主后 333 年归信基督；EBSCO 的资料称埃塞俄比亚是“非洲最古老的基督教国家”。<br>
+  **Africa**: Alexandria in Egypt was a centre of Christianity very early. In the kingdom of Aksum, in today's Ethiopia, King Ezana became a Christian around AD 333; an EBSCO reference calls Ethiopia “the oldest Christian state in Africa.”
+- **印度**：印度西南部喀拉拉一带的“多马派基督徒”，按他们自己的传统，信仰来自使徒多马。6 世纪初，旅行者科斯马斯（Cosmas Indicopleustes）已经提到马拉巴尔有一间教会。<br>
+  **India**: The Thomas Christians of Kerala in southwestern India trace their faith, by their own tradition, to the apostle Thomas. In the early sixth century the traveller Cosmas Indicopleustes already mentioned a church in Malabar.
 - **中国**：西安的“大秦景教流行中国碑”立于主后 781 年，记载东方教会的阿罗本在 635 年来到长安，受到唐太宗的接待。“扎根成长”路径里“圣经怎样来到中文世界”一课讲得更详细。<br>
   **China**: The Nestorian Stele in Xi'an, erected in AD 781, records that Alopen of the Church of the East reached Chang'an in 635 and was received by Emperor Taizong. The lesson on the Bible in the Chinese world, in the Going Deeper path, says more.
 
