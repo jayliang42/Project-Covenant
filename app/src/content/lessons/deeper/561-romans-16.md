@@ -11,6 +11,14 @@ minutes: 7
 status: published
 review: checked
 art: voices-together
+sources:
+  - label: { zh: "屈梭多模《罗马书讲道》第 31 篇（英译文，New Advent）", en: "John Chrysostom, Homily 31 on Romans (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/210231.htm"
+    kind: primary
+    supports: { zh: "屈梭多模说到犹尼亚的时候，称她是女人，并把她算在使徒中", en: "Chrysostom speaks of Junia as a woman and counts her among the apostles" }
+  - label: { zh: "普雷托《女使徒犹尼亚：查考历史记录》（CBE International）", en: "Dennis J. Preato, Junia, a Female Apostle: An Examination of the Historical Record (CBE International)" }
+    url: "https://www.cbeinternational.org/resource/junia-female-apostle-examination-historical-record/"
+    supports: { zh: "四世纪到十二世纪的拉丁教父把犹尼亚看作女性；学者对“在使徒中是有名望的”有两种读法", en: "Latin fathers from the fourth to the twelfth century took Junia to be a woman; scholars read “notable among the apostles” in two ways" }
 scripture:
   - ref: 罗马书 16:1-2
     refEn: Romans 16:1-2
@@ -35,7 +43,7 @@ study:
     - { zh: "有没有一位为你“多受劳苦”的人，你还没有谢过？", en: "Is there someone who has labored much for you whom you have not yet thanked?" }
 hard:
   q: { zh: "第 7 节的犹尼亚是谁？“在使徒中是有名望的”是什么意思？", en: "Who is Junia in verse 7, and what does “notable among the apostles” mean?" }
-  a: { zh: "这里有两个问题。第一，这个名字是女名“犹尼亚”还是男名“犹尼亚斯”。早期教会的作者多把这人看作女性，古代文献里也找不到“犹尼亚斯”这个男名的例子，所以今天多数学者和译本认为是女性，很可能是安多尼古的妻子。第二，这句话是说他们“是有名望的使徒”，还是“为使徒们所熟知”。原文两种读法都有学者支持。如果取前一种，这里的“使徒”多半是广义的，指受差遣传福音的人，和十二使徒有分别（参林后 8:23；腓 2:25）。保罗确定告诉我们的是：他们比保罗先信主，曾和他一同坐监。", en: "There are two questions. First, whether the name is the feminine Junia or a masculine Junias. Early church writers mostly took the person to be a woman, and no example of the masculine name Junias has been found in ancient sources, so most scholars and translations today read a woman, very likely the wife of Andronicus. Second, whether the phrase means they were “notable apostles” or “well known to the apostles.” Scholars support each reading of the Greek. On the first, “apostles” is most likely used in the wider sense of people sent out with the gospel, distinct from the Twelve (compare 2 Corinthians 8:23; Philippians 2:25). What Paul tells us for certain is that they believed before he did and had been in prison with him." }
+  a: { zh: "这里有两个问题。第一，这个名字是女名“犹尼亚”还是男名“犹尼亚斯”。屈梭多模讲解这一章的时候，称她是女人。有一篇查考历史记录的文章说，四世纪到十二世纪的拉丁教父也都这样看。英文 WEB 译本印的是女名。和合本的“犹尼亚”是音译，看不出是男名还是女名。第二，这句话是说他们“是有名望的使徒”，还是“为使徒们所熟知”。原文两种读法都有学者支持。如果取前一种，这里的“使徒”多半是广义的，指受差遣传福音的人，和十二使徒有分别（参林后 8:23；腓 2:25）。保罗确定告诉我们的是：他们比保罗先信主，曾和他一同坐监。", en: "There are two questions. First, whether the name is the feminine Junia or a masculine Junias. Chrysostom, preaching on this chapter, speaks of her as a woman. One study of the historical record says that the Latin fathers from the fourth to the twelfth century did the same. The World English Bible prints the feminine name. The Chinese spelling 犹尼亚 follows the sound and does not show which is meant. Second, whether the phrase means they were “notable apostles” or “well known to the apostles.” Scholars support each reading of the Greek. On the first, “apostles” is most likely used in the wider sense of people sent out with the gospel, distinct from the Twelve (compare 2 Corinthians 8:23; Philippians 2:25). What Paul tells us for certain is that they believed before he did and had been in prison with him." }
 check:
   - q: { zh: "保罗请罗马的信徒怎样对待非比（2 节）？", en: "How does Paul ask the believers in Rome to treat Phoebe (verse 2)?" }
     options:
@@ -58,7 +66,7 @@ check:
       - { zh: "从外邦来、名字陌生的", en: "Those from abroad with unfamiliar names" }
     answer: 0
     explain: { zh: "这些人离间信徒，背乎所学之道，服事自己的肚腹，用花言巧语诱惑老实人。这和 14 章信心软弱的人不是一类。", en: "These people cause divisions contrary to the teaching, serve their own belly and deceive the innocent with smooth talk. They are a different kind from the weak in faith of chapter 14." }
-  - q: { zh: "结尾的颂赞说，谁能坚固信徒的心（25 节）？", en: "According to the closing doxology, who is able to establish believers (verse 25)?" }
+  - q: { zh: "结尾的颂赞说，谁能坚固信徒的心（25 节）？", en: "According to the closing doxology, who is able to establish believers (verse 25; 14:24 in the World English Bible)?" }
     options:
       - { zh: "神", en: "God" }
       - { zh: "保罗", en: "Paul" }
@@ -69,13 +77,13 @@ check:
 
 ## 举荐非比（1–2 节） | Phoebe commended (verses 1–2)
 
-保罗向罗马的信徒举荐一位姊妹非比，她是坚革哩教会中的女执事。他请他们为主接待她，她在什么事上需要帮助，就帮助她。理由是她素来帮助许多人，也帮助了保罗（2 节）。一个帮助过许多人的人，到了新地方也需要别人帮助，教会之间就是这样彼此相待的。<br>
-Paul commends to the believers in Rome a sister named Phoebe, a servant of the assembly at Cenchreae. He asks them to receive her in the Lord and to assist her in whatever matter she may need them. The reason is that she has been a helper of many, and of Paul himself (verse 2). Someone who has helped many needs help in turn on arriving in a new place, and this is how churches treat one another.
+保罗向罗马的信徒举荐一位姊妹非比，她是坚革哩教会中的女执事（1 节）。“女执事”这个词，有的英文译本作“仆人”。它是不是指教会里的职分，信徒的看法不同。保罗请他们为主接待她，她在什么事上需要帮助，就帮助她。理由是她素来帮助许多人，也帮助了保罗（2 节）。一个帮助过许多人的人，到了新地方也需要别人帮助，教会之间就是这样彼此相待的。<br>
+Paul commends to the believers in Rome a sister named Phoebe, a servant of the assembly at Cenchreae (verse 1). The Chinese Union Version has “deaconess” where the World English Bible has “servant.” Believers differ on whether the word names an office in the church. Paul asks them to receive her in the Lord and to assist her in whatever matter she may need them. The reason is that she has been a helper of many, and of Paul himself (verse 2). Someone who has helped many needs help in turn on arriving in a new place, and this is how churches treat one another.
 
 ## 一长串问安（3–16 节） | A long list of greetings (verses 3–16)
 
-保罗没有去过罗马，却叫得出二十多个人的名字。这张名单很容易被跳过去，细看却能看出初期教会的样子。头一对是百基拉和亚居拉，夫妻二人是保罗的同工，为他的性命把自己的颈项置之度外，他们家里有教会（3–5 节）。使徒行传 18 章记着他们和保罗一同织帐棚，又教导过亚波罗。名单里有犹太人，保罗称为“我亲属”的有好几位；也有许多外邦名字。有男有女：马利亚为他们多受劳苦，土非拿氏和土富撒氏为主劳苦，彼息氏在主里多受劳苦（6、12 节）。保罗提到鲁孚的母亲，说她就是他的母亲（13 节）。第 7 节的安多尼古和犹尼亚，本课的“难点”有说明。保罗形容这些人的话反复是这几个：在基督里，在主里，同工，劳苦，所亲爱的。他记得各人做过什么。这封讲了十五章教义的信，是写给一群有名有姓的人的。聚会的地方是各人的家（5、14、15 节）。<br>
-Paul has never been to Rome and yet can name more than twenty people. The list is easily skipped, and a closer look shows what the early church was like. The first pair is Prisca and Aquila, a married couple who are Paul's fellow workers, who risked their own necks for his life, and in whose house an assembly meets (verses 3–5). Acts 18 tells how they made tents with Paul and instructed Apollos. The list includes Jews, several of whom Paul calls “my relatives,” and many Gentile names. There are men and women: Mary labored much for them, Tryphaena and Tryphosa labor in the Lord, and Persis labored much in the Lord (verses 6, 12). Paul mentions the mother of Rufus and says she is a mother to him as well (verse 13). The hard spot in this lesson discusses Andronicus and Junia in verse 7. The words Paul uses of these people keep recurring: in Christ, in the Lord, fellow worker, labored, beloved. He remembers what each one did. This letter, with its fifteen chapters of teaching, is written to people with names. Their meeting places are homes (verses 5, 14, 15).
+保罗没有去过罗马，却叫得出二十多个人的名字。这张名单很容易被跳过去，细看却能看出初期教会的样子。头一对是百基拉和亚居拉，夫妻二人是保罗的同工，为他的性命把自己的颈项置之度外，他们家里有教会（3–5 节）。使徒行传 18 章记着他们和保罗一同织帐棚，又教导过亚波罗。名单里有犹太人，保罗称为“我亲属”的有好几位；也有许多外邦名字。有男有女：马利亚多受劳苦（和合本作“为你们”，有的英文译本作“为我们”），土非拿氏和土富撒氏为主劳苦，彼息氏在主里多受劳苦（6、12 节）。保罗提到鲁孚的母亲，说她就是他的母亲（13 节）。第 7 节的安多尼古和犹尼亚，本课的“难点”有说明。保罗形容这些人的话反复是这几个：在基督里，在主里，同工，劳苦，所亲爱的。他记得各人做过什么。这封讲了十五章教义的信，是写给一群有名有姓的人的。有一处教会在百基拉和亚居拉的家里（5 节）。14、15 节各提到几个人和“与他们在一处”的信徒，可能是另外两群一同聚会的人。<br>
+Paul has never been to Rome and yet can name more than twenty people. The list is easily skipped, and a closer look shows what the early church was like. The first pair is Prisca and Aquila, a married couple who are Paul's fellow workers, who risked their own necks for his life, and in whose house an assembly meets (verses 3–5). Acts 18 tells how they made tents with Paul and instructed Apollos. The list includes Jews, several of whom Paul calls “my relatives,” and many Gentile names. There are men and women: Mary labored much (“for us” in the World English Bible, “for you” in the Chinese Union Version), Tryphaena and Tryphosa labor in the Lord, and Persis labored much in the Lord (verses 6, 12). Paul mentions the mother of Rufus and says she is a mother to him as well (verse 13). The hard spot in this lesson discusses Andronicus and Junia in verse 7. The words Paul uses of these people keep recurring: in Christ, in the Lord, fellow worker, labored, beloved. He remembers what each one did. This letter, with its fifteen chapters of teaching, is written to people with names. One assembly meets in the house of Prisca and Aquila (verse 5). Verses 14 and 15 each name several people and the believers “with them,” who may be two more groups that met together.
 
 ## 躲避离间的人（17–20 节） | Avoid those who cause divisions (verses 17–20)
 
@@ -89,5 +97,5 @@ Those who are with Paul also send greetings to the believers in Rome: Timothy, s
 
 ## 颂赞（25–27 节） | Doxology (verses 25–27)
 
-最后三节是一句很长的颂赞。保罗把罗马的信徒交在神手里：惟有神能照他所传的福音坚固他们的心（25 节）。这福音是永古隐藏的奥秘，如今显明出来，借着众先知的书指示万国的民，使他们信服真道（26 节）。“信服真道”在 1:5 出现过，全信的开头和结尾用的是同一句话。结尾是：愿荣耀因耶稣基督归与独一全智的神，直到永远（27 节）。<br>
-The last three verses are one long doxology. Paul commits the believers in Rome to God: he is the one who is able to establish them according to the Good News Paul preaches (verse 25). This gospel is the mystery kept secret through long ages and now revealed, made known by the Scriptures of the prophets to all the nations for obedience of faith (verse 26). “Obedience of faith” appeared in 1:5, and the letter begins and ends with the same phrase. The close is: to the only wise God, through Jesus Christ, be the glory forever (verse 27).
+最后三节是一句很长的颂赞。有的英文译本把这三节放在 14:24–26。保罗把罗马的信徒交在神手里：惟有神能照他所传的福音坚固他们的心（25 节）。这福音是永古隐藏的奥秘，如今显明出来，借着众先知的书指示万国的民，使他们信服真道（26 节）。“信服真道”在 1:5 出现过，全信的开头和结尾用的是同一句话。结尾是：愿荣耀因耶稣基督归与独一全智的神，直到永远（27 节）。<br>
+The last three verses are one long doxology. The World English Bible prints these three verses at 14:24–26, and the Chinese Union Version has them here as 16:25–27. Paul commits the believers in Rome to God: he is the one who is able to establish them according to the Good News Paul preaches (verse 25). This gospel is the mystery kept secret through long ages and now revealed, made known by the Scriptures of the prophets to all the nations for obedience of faith (verse 26). “Obedience of faith” appeared in 1:5, and the letter begins and ends with the same phrase. The close is: to the only wise God, through Jesus Christ, be the glory forever (verse 27).

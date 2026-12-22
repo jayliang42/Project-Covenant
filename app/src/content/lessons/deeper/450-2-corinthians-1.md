@@ -3,7 +3,7 @@ title:
   zh: "读哥林多后书 1 章：赐各样安慰的神"
   en: "Reading 2 Corinthians 1: the God of all comfort"
 summary:
-  zh: "保罗称颂赐各样安慰的神：他在患难中得了安慰，就能安慰别人。他在亚西亚几乎丧命，学会单靠叫死人复活的神。他改变行程并非反复不定。"
+  zh: "保罗称颂赐各样安慰的神：他在患难中得了安慰，就能安慰别人。他在亚细亚几乎丧命，学会单靠叫死人复活的神。他改变行程并非反复不定。"
   en: "Paul blesses the God of all comfort: comforted in affliction, he is able to comfort others. In Asia he nearly lost his life and learned to rely only on God who raises the dead. He also explains that his change of plans was not fickleness."
 unit: read-corinthians
 order: 5
@@ -28,7 +28,7 @@ study:
     - { zh: "3–7 节里，安慰从哪里来？到哪里去？", en: "In verses 3–7, where does comfort come from and where does it go?" }
     - { zh: "8–10 节保罗怎样描写他在亚细亚的遭遇？", en: "How does Paul describe what happened to him in Asia (verses 8–10)?" }
   interpret:
-    - { zh: "保罗说苦难是要“叫我们不靠自己，只靠叫死人复活的神”（9 节）。苦难怎样做到这一点？", en: "Paul says the affliction was so they would rely on God who raises the dead (verse 9). How does suffering do that?" }
+    - { zh: "保罗说苦难是要“叫我们不靠自己，只靠叫死人复活的神”（9 节）。这次苦难怎样叫他学会这样倚靠？", en: "Paul says the affliction was so they would rely on God who raises the dead (verse 9). How did this affliction teach him that reliance?" }
     - { zh: "第 20 节说“神的应许，不论有多少，在基督都是是的”。这是什么意思？", en: "Verse 20 says all God's promises are “yes” in Christ. What does this mean?" }
   apply:
     - { zh: "你从神得过什么安慰，可以拿来安慰别人？", en: "What comfort have you received from God that you could pass on to others?" }
@@ -44,10 +44,10 @@ check:
       - { zh: "叫哥林多人知道他比人刚强", en: "That the Corinthians may see he is stronger" }
     answer: 0
     explain: { zh: "神在一切患难中安慰我们，叫我们能用他所赐的安慰去安慰遭患难的人。受安慰的人成了安慰的管道。", en: "God comforts us in all affliction so that we can comfort the afflicted with the comfort he gives. The comforted become channels of comfort." }
-  - q: { zh: "保罗从亚西亚的苦难里学到什么（9 节）？", en: "What did Paul learn from the affliction in Asia (verse 9)?" }
+  - q: { zh: "保罗从亚细亚的苦难里学到什么（9 节）？", en: "What did Paul learn from the affliction in Asia (verse 9)?" }
     options:
       - { zh: "不靠自己，只靠叫死人复活的神", en: "To rely on God who raises the dead and not on himself" }
-      - { zh: "以后再也不要到亚西亚去传道", en: "Never to preach in Asia again" }
+      - { zh: "以后再也不要到亚细亚去传道", en: "Never to preach in Asia again" }
       - { zh: "只要够刚强就不会被重担压倒", en: "That enough strength keeps one from being crushed" }
     answer: 0
     explain: { zh: "他被压太重，连活命的指望都绝了。这是叫他不靠自己，只靠叫死人复活的神。", en: "He was weighed down beyond his power and despaired even of life. This was so that he would rely on God who raises the dead and not on himself." }
@@ -72,10 +72,10 @@ check:
 保罗的信通常以感谢收信人的事开头，这封信却以称颂神开头：愿颂赞归与我们主耶稣基督的父神，就是发慈悲的父，赐各样安慰的神（3 节）。“安慰”这个词在 3 到 7 节里出现了许多次，和它并排的是“患难”和“苦楚”。保罗没有说信徒可以免去患难。他说的是神在一切患难中安慰我们。这安慰有一个去向：叫我们能用神所赐的安慰去安慰那遭各样患难的人（4 节）。受过安慰的人成了安慰的管道。第 5 节把苦和安慰都连到基督身上：我们既多受基督的苦楚，就靠基督多得安慰。保罗和哥林多人之间刚经过一段紧张，他先让他们知道，他受的苦和得的安慰都是为着他们（6 节）。<br>
 Paul's letters usually open with thanks for something in the recipients, and this one opens with praise to God: blessed be the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort (verse 3). The word “comfort” occurs many times in verses 3 to 7, and beside it stand “affliction” and “sufferings.” Paul does not say believers are spared affliction. He says God comforts us in all our affliction. The comfort has a destination: that we may be able to comfort those who are in any affliction with the comfort we ourselves receive from God (verse 4). Those who have been comforted become channels of comfort. Verse 5 ties both suffering and comfort to Christ: as the sufferings of Christ abound to us, so our comfort also abounds through Christ. Paul and the Corinthians have just come through a strained period, and he first lets them know that both his suffering and his comfort are for their sake (verse 6).
 
-## 在亚西亚的苦难（8–11 节） | The affliction in Asia (verses 8–11)
+## 在亚细亚的苦难（8–11 节） | The affliction in Asia (verses 8–11)
 
-保罗举了一个新近的例子。他们在亚西亚遭遇苦难，被压太重，力不能胜，甚至连活命的指望都绝了（8 节）。他没有说是什么事，也没有把自己写成一个从不动摇的人。这句话的意思，本课的“难点”有说明。他看出这件事的用意：叫我们不靠自己，只靠叫死人复活的神（9 节）。走到自己毫无办法的地步，人才学会这样倚靠。神救了他们，他们指望他将来还要救。他也请哥林多人用祈祷帮助他，好叫许多人为他所得的恩一同谢恩（11 节）。<br>
-Paul gives a recent example. In Asia they met an affliction that weighed them down exceedingly, beyond their power, so much that they despaired even of life (verse 8). He does not say what it was, and he does not present himself as a man who never wavers. The hard spot in this lesson explains what this sentence means. He sees the purpose of the event: that we should trust in God who raises the dead and no longer in ourselves (verse 9). A person learns this kind of reliance when he has reached the point of having no resources of his own. God delivered them, and they hope he will deliver them again. He also asks the Corinthians to help by their prayers, so that many may give thanks for the gift granted to him (verse 11).
+保罗举了一个新近的例子。他们在亚细亚遭遇苦难，被压太重，力不能胜，甚至连活命的指望都绝了（8 节）。他没有说是什么事，也没有把自己写成一个从不动摇的人。这句话的意思，本课的“难点”有说明。他看出这件事的用意：叫我们不靠自己，只靠叫死人复活的神（9 节）。保罗说，他在自己毫无办法的时候学了这样倚靠。这是他自己的经历，不是说人人都要被压垮才能信靠神。神救了他们，他们指望他将来还要救。他也请哥林多人用祈祷帮助他，好叫许多人为他所得的恩一同谢恩（11 节）。<br>
+Paul gives a recent example. In Asia they met an affliction that weighed them down exceedingly, beyond their power, so much that they despaired even of life (verse 8). He does not say what it was, and he does not present himself as a man who never wavers. The hard spot in this lesson explains what this sentence means. He sees the purpose of the event: that we should trust in God who raises the dead and no longer in ourselves (verse 9). Paul says that he learned this reliance when he had no resources of his own left. This is his own experience, and it does not mean that everyone must be crushed in order to trust God. God delivered them, and they hope he will deliver them again. He also asks the Corinthians to help by their prayers, so that many may give thanks for the gift granted to him (verse 11).
 
 ## 行程改变不是反复不定（12–22 节） | A change of plans is not fickleness (verses 12–22)
 

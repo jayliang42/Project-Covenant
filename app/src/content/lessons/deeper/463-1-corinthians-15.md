@@ -22,7 +22,7 @@ scripture:
     text:
       zh: "感谢神，使我们借着我们的主耶稣基督得胜。所以，我亲爱的弟兄们，你们务要坚固，不可摇动，常常竭力多做主工；因为知道，你们的劳苦在主里面不是徒然的。"
       en: "But thanks be to God, who gives us the victory through our Lord Jesus Christ. Therefore, my beloved brothers, be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord."
-before: { zh: "这是新约里讲复活最详细的一章。哥林多有人受希腊思想影响，认为身体不重要，灵魂得救就够了，所以否认身体的复活。全章有五段：1–11 节福音和见证人，12–19 节若没有复活，20–28 节基督是初熟的果子，35–49 节复活的身体，50–58 节最后的胜利（29–34 节是中间的一段辩论）。读 3–8 节时，数一数复活的基督显给了多少人看。", en: "This is the New Testament's fullest chapter on the resurrection. Some in Corinth, influenced by Greek thought, considered the body unimportant and denied bodily resurrection. There are five main parts: the gospel and witnesses in verses 1–11, if there is no resurrection in verses 12–19, Christ the first fruits in verses 20–28, the resurrection body in verses 35–49, and final victory in verses 50–58 (verses 29–34 are an interlude of argument). In verses 3–8, count how many people the risen Christ appeared to." }
+before: { zh: "这是新约里讲复活最详细的一章。哥林多有人说没有死人复活的事（12 节），保罗没有说明他们的理由。有学者认为他们是希腊人，在希腊人看来，身体复活是愚拙的想法。全章有五段：1–11 节福音和见证人，12–19 节若没有复活，20–28 节基督是初熟的果子，35–49 节复活的身体，50–58 节最后的胜利（29–34 节是中间的一段辩论）。读 3–8 节时，数一数复活的基督显给了多少人看。", en: "This is the New Testament's fullest chapter on the resurrection. Some in Corinth said that there is no resurrection of the dead (verse 12), and Paul does not give their reasons. Some scholars think that they were Greeks, to whom the idea of a bodily resurrection seemed foolish. There are five main parts: the gospel and witnesses in verses 1–11, if there is no resurrection in verses 12–19, Christ the first fruits in verses 20–28, the resurrection body in verses 35–49, and final victory in verses 50–58 (verses 29–34 are an interlude of argument). In verses 3–8, count how many people the risen Christ appeared to." }
 study:
   observe:
     - { zh: "3–8 节列出了哪些复活的见证人？", en: "Which witnesses of the resurrection are listed in verses 3–8?" }
@@ -35,7 +35,7 @@ study:
     - { zh: "你面对死亡，或者想到所爱的人的死，第 54–57 节对你说什么？", en: "Facing death, or thinking of the death of someone you love, what do verses 54–57 say to you?" }
 hard:
   q: { zh: "第 29 节说“为死人受洗”。这是什么意思？", en: "Verse 29 mentions being baptized for the dead. What does this mean?" }
-  a: { zh: "这是新约里最难解的经文之一，学者提出过几十种解释，没有定论。可能是哥林多有人替已死的信徒受洗；保罗只是用这个做法来论证复活，没有表示赞同。也有人认为是指因为死去的信徒的见证而受洗，好在复活时与他们团聚。保罗在别处从来没有教导这种做法，各主要传统也都不实行。只有个别群体据此为死人代受洗礼，其他传统不接受。这一节的要点是：连哥林多人自己的做法都预设了复活。", en: "This is one of the hardest verses in the New Testament, with dozens of proposed explanations and no consensus. Perhaps some in Corinth were baptized on behalf of believers who had died; Paul uses the practice to argue for the resurrection without endorsing it. Others think it means being baptized because of the witness of believers who had died, hoping to be reunited at the resurrection. Paul never teaches such a practice elsewhere, and the major traditions do not practise it; a few groups perform proxy baptisms on this basis, which other traditions do not accept. The verse's point is that even the Corinthians' own practice assumes resurrection." }
+  a: { zh: "这是新约里很难解的一节，解释很多，没有定论。许多现代学者认为，这里说的是活人替死人受洗；保罗用这个做法来论证复活，没有说他赞同。有些学者不这样看，他们认为“受洗”“为”或“死人”在这里另有意思。古代的看法也不同：马吉安派有这种做法，特土良、屈梭多模等人认为保罗说的不是代替死人受洗。今天，耶稣基督后期圣徒教会替死人施行洗礼，并引用这一节；福音派网站 The Gospel Coalition 的一篇文章认为，这种做法和福音不合。保罗在别处没有教导过它。这一节的要点是：若没有复活，为死人受洗就没有意义。", en: "This is a very hard verse, with many explanations and no consensus. Many modern scholars think it speaks of living people being baptized on behalf of the dead; Paul uses the practice to argue for the resurrection and does not say that he approves of it. Some scholars disagree and think that “baptized,” “for” or “the dead” has another sense here. Ancient views differed too: the Marcionites had such a practice, while Tertullian, Chrysostom and others held that Paul does not mean baptism in place of the dead. Today The Church of Jesus Christ of Latter-day Saints performs baptisms for the dead and refers to this verse; an article on the evangelical site The Gospel Coalition says that the practice is contrary to the gospel. Paul does not teach it elsewhere. The verse's point is that being baptized for the dead makes no sense if there is no resurrection." }
 check:
   - type: order
     q: { zh: "把 3–5 节福音的四句话按次序排好。", en: "Put the four statements of the gospel in verses 3–5 in order." }
@@ -66,6 +66,23 @@ check:
       - { zh: "不必再做什么，只等号筒吹响", en: "Do nothing more and wait for the trumpet" }
     answer: 0
     explain: { zh: "因为有复活，劳苦在主里面不是徒然的。所以要坚固，不可摇动，常常竭力多做主工。", en: "Because there is a resurrection, labor in the Lord is not in vain. So be steadfast, immovable, always abounding in the Lord's work." }
+sources:
+  - label: { zh: "罗伯逊与普卢默《哥林多前书注释》（ICC），15 章（BibleHub）", en: "Robertson and Plummer, 1 Corinthians (ICC), chapter 15 (BibleHub)" }
+    url: "https://biblehub.com/commentaries/icc/1_corinthians/15.htm"
+    kind: reference
+    supports: { zh: "12 节那些否认复活的人是希腊人；在希腊人看来，身体复活是愚拙的", en: "The deniers in verse 12 were Greeks, to whom bodily resurrection was foolishness" }
+  - label: { zh: "J. David Stark：早期解经者怎样理解哥林多前书 15:29（Religions 14.6，2023 年）", en: "J. David Stark, “Traditional Conflict Management: How Early Interpreters Address Paul’s Reference to Those Baptized for the Dead (1 Corinthians 15:29)” (Religions 14.6, 2023)" }
+    url: "https://www.mdpi.com/2077-1444/14/6/772"
+    kind: reference
+    supports: { zh: "许多现代学者理解为代替死人受洗；马吉安派的做法；特土良、屈梭多模等人不接受这种解释", en: "Modern scholars often read it as proxy baptism; the Marcionite practice; Tertullian, Chrysostom and others rejected that reading" }
+  - label: { zh: "保罗说的“为死人受洗”是什么意思？（The Gospel Coalition）", en: "What Does Paul Mean by Baptism for the Dead? (The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/article/what-does-paul-mean-by-baptism-for-the-dead/"
+    kind: reference
+    supports: { zh: "解释很多，意思不确定；有些学者对关键的词另作解释；不接受后期圣徒的做法", en: "Many interpretations and an uncertain meaning; some scholars take the key terms in another sense; it rejects the Latter-day Saint practice" }
+  - label: { zh: "为死人施洗（耶稣基督后期圣徒教会）", en: "Baptisms for the Dead (The Church of Jesus Christ of Latter-day Saints)" }
+    url: "https://www.churchofjesuschrist.org/study/manual/gospel-topics/baptisms-for-the-dead?lang=eng"
+    kind: primary
+    supports: { zh: "该教会替死人施行洗礼，并引用哥林多前书 15:29", en: "The church performs proxy baptisms for the dead and refers to 1 Corinthians 15:29" }
 ---
 
 ## 所传的福音（1–11 节） | The gospel that was preached (verses 1–11)
