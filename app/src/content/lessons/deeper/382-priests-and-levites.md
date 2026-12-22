@@ -35,7 +35,7 @@ check:
     explain: { zh: "神对亚伦说：“你在以色列人的境内不可有产业……我就是你的分，是你的产业”（民 18:20），又把以色列中出产的十分之一赐给利未人，酬他们在会幕的劳（18:21）。他们散住在各支派的城里服事。", en: "God told Aaron, “You shall have no inheritance in their land... I am your portion and your inheritance” (Numbers 18:20), and gave the Levites Israel's tithe in return for their service at the tent (18:21). They lived in towns among the tribes." }
   - q: { zh: "希伯来书说，耶稣作大祭司和旧约的祭司有什么不同？", en: "According to Hebrews, how is Jesus' priesthood different from that of the Old Testament priests?" }
     options:
-      - { zh: "他每年进入至圣所献牛羊", en: "He offers animals yearly in the holy place" }
+      - { zh: "他每年进入至圣所献牛羊", en: "He enters the Most Holy Place yearly to offer animals" }
       - { zh: "他永远常存，长远活着替人祈求", en: "He lives forever and always intercedes" }
       - { zh: "他出于利未支派亚伦的家", en: "He came from Aaron's line in Levi" }
     answer: 1

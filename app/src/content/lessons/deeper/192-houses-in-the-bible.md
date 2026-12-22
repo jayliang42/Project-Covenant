@@ -39,7 +39,7 @@ check:
       - { zh: "祷告", en: "Praying" }
       - { zh: "吃饭", en: "Eating" }
     answer: 1
-    explain: { zh: "彼得在约帕硝皮匠西门家里，约在午正上房顶去祷告，觉得饿了，魂游象外，看见天上缒下一块布（徒 10:9-11）。平顶房的屋顶是安静祷告的地方；晒麻是喇合在耶利哥的房顶上做的（书 2:6）。", en: "In Joppa at Simon the tanner's house, Peter went up on the roof about noon to pray, grew hungry, fell into a trance and saw a sheet let down from heaven (Acts 10:9-11). Flat roofs were quiet places for prayer; drying flax was what Rahab did on her roof in Jericho (Joshua 2:6)." }
+    explain: { zh: "彼得在约帕硝皮匠西门家里，约在午正上房顶去祷告，觉得饿了，魂游象外，看见天上缒下一块布（徒 10:9-11）。可见房顶也可以用来祷告；晒麻是喇合在耶利哥的房顶上做的（书 2:6）。", en: "In Joppa at Simon the tanner's house, Peter went up on the roof about noon to pray, grew hungry, fell into a trance and saw a sheet let down from heaven (Acts 10:9-11). So a roof could also be used for prayer; drying flax was what Rahab did on her roof in Jericho (Joshua 2:6)." }
 ---
 
 ## 平平的房顶 | Flat roofs
@@ -59,8 +59,8 @@ In Scripture, roofs had many uses:
 - **宣扬**：耶稣说：“在内室附耳所说的，将要在房上被人宣扬”（路 12:3）。<br>
   **Proclaiming**: Jesus said, “What you have spoken in the ear in the inner rooms will be proclaimed on the housetops” (Luke 12:3).
 
-耶稣讲到末日的急迫时，也说：“在房上的，不要下来拿家里的东西”（太 24:17）。<br>
-Speaking of the urgency of the last days, Jesus said, “Let him who is on the housetop not go down to take out the things that are in his house” (Matthew 24:17).
+耶稣讲到大灾难来的时候要赶快逃走，也说：“在房上的，不要下来拿家里的东西”（太 24:17）。<br>
+Telling people to flee at once when the great suffering came, Jesus said, “Let him who is on the housetop not go down to take out the things that are in his house” (Matthew 24:17).
 
 ## 拆了房顶 | Breaking through the roof
 

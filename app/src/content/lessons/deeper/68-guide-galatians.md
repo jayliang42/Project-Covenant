@@ -87,9 +87,9 @@ New Testament scholar Thomas Schreiner leans toward the South Galatian view, but
 ## 全书的论证 | The argument of the letter
 
 **第 1–2 章：保罗的福音从哪里来。** 保罗说，他的福音是从耶稣基督启示来的，不是从人领受的。他归信三年后才去耶路撒冷见彼得（加 1:18）。后来在安提阿，彼得因为怕从耶路撒冷来的人，就不再和外邦信徒一同吃饭，保罗“当面抵挡他”（加 2:11）。在保罗看来，饭桌上分开，就是否认外邦人因信已经成了神的家人。<br>
-**Chapters 1–2: where Paul's gospel came from.** Paul says his gospel came by revelation from Jesus Christ, not from people. He went to Jerusalem to see Peter only three years after his conversion (Galatians 1:18). Later at Antioch, Peter stopped eating with Gentile believers out of fear of people from Jerusalem, and Paul “resisted him to his face” (Galatians 2:11). For Paul, separating at the table denied that Gentiles had already become God's family through faith.
+**Chapters 1–2: where Paul's gospel came from.** Paul says his gospel came by revelation from Jesus Christ, not from people. He did not go to Jerusalem to see Peter until three years after his conversion (Galatians 1:18). Later at Antioch, Peter stopped eating with Gentile believers out of fear of people from Jerusalem, and Paul “resisted him to his face” (Galatians 2:11). For Paul, separating at the table denied that Gentiles had already become God's family through faith.
 
-这一段的结论是：“人称义不是因行律法，乃是因信耶稣基督”（加 2:16）。紧接着是保罗最有名的一句话：“我已经与基督同钉十字架，现在活着的不再是我，乃是基督在我里面活着”（加 2:20）。<br>
+这一段的结论是：“人称义不是因行律法，乃是因信耶稣基督”（加 2:16）。紧接着是保罗很有名的一句话：“我已经与基督同钉十字架，现在活着的不再是我，乃是基督在我里面活着”（加 2:20）。<br>
 The section concludes: “A man is not justified by the works of the law but through faith in Jesus Christ” (Galatians 2:16). Then comes one of Paul's best-known sentences: “I have been crucified with Christ, and it is no longer I who live, but Christ lives in me” (Galatians 2:20).
 
 **第 3–4 章：亚伯拉罕和律法。** 保罗提醒他们：“亚伯拉罕信神，这就算为他的义”（加 3:6）。神先给亚伯拉罕应许，律法是“四百三十年以后”才有的，不能废掉这应许（加 3:17）。律法是“训蒙的师傅，引我们到基督那里”（加 3:24）。“及至时候满足，神就差遣他的儿子……叫我们得着儿子的名分”（加 4:4-5）。所以，“并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了”（加 3:28）。<br>
@@ -100,7 +100,7 @@ The section concludes: “A man is not justified by the works of the law but thr
 
 ## 加拉太书和宗教改革 | Galatians and the Reformation
 
-路德很看重这封信，称它为“我的凯蒂”，用的是他妻子凯瑟琳·冯·波拉的昵称。他在 1516–1517 年第一次讲授加拉太书，1519 年出版了讲章，1531 年再讲一遍，修订后在 1535 年出版。这部注释后来也有英文译本，今天在网上可以免费读到。<br>
+路德很看重这封信，称它为“我的凯蒂”，用的是他妻子凯瑟琳·冯·波拉的昵称。他在 1516–1517 年第一次讲授加拉太书，1519 年把讲课的内容出版成注释，1531 年再讲一遍，修订后在 1535 年出版。这部注释后来也有英文译本，今天在网上可以免费读到。<br>
 Luther valued this letter highly and called it “my Katie,” using the pet name of his wife, Katharina von Bora. He first lectured on Galatians in 1516–1517, published lectures in 1519, lectured on it again in 1531, and published the revised lectures in 1535. That commentary was later translated into English and can be read free online today.
 
 20 世纪以来，有学者提出“保罗新观”，认为加拉太书里的“律法的行为”主要指割礼、饮食条例、守节期这些把犹太人和外邦人分开的标记。按这种读法，信的重点是外邦人不必先成为犹太人，就能成为神的百姓。另一些学者认为，宗教改革的读法仍然抓住了保罗的意思。两种读法都同意，加拉太书讲的是：在基督里，犹太人和外邦人因信同为一家。<br>

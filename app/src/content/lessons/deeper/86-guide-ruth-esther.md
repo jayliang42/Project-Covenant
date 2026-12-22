@@ -37,7 +37,7 @@ check:
       - { zh: "它只记载了波斯王的法令", en: "It records only Persian decrees" }
       - { zh: "从头到尾没有明确提到神", en: "It never explicitly mentions God" }
     answer: 2
-    explain: { zh: "希伯来圣经里只有以斯帖记和雅歌没有明确提到神。七十士译本里的以斯帖记有一些增补，包括末底改和以斯帖的祷告；天主教和东正教把这些增补算作次经或第二正典。", en: "Esther and the Song of Songs are the only books of the Hebrew Bible that do not explicitly mention God. The Septuagint version of Esther includes additions, among them prayers of Mordecai and Esther; Catholic and Orthodox churches count these as deuterocanonical." }
+    explain: { zh: "希伯来圣经里只有以斯帖记和雅歌没有明确提到神（雅歌 8:6 有一个词，有些译本译作“耶和华的烈焰”）。七十士译本里的以斯帖记有一些增补，包括末底改和以斯帖的祷告；天主教和东正教把这些增补算作第二正典。", en: "Esther and the Song of Songs are the only books of the Hebrew Bible that do not explicitly mention God (some versions render one word in Song of Songs 8:6 as “flame of Yahweh”). The Septuagint version of Esther includes additions, among them prayers of Mordecai and Esther; Catholic and Orthodox churches count these as deuterocanonical." }
   - q: { zh: "犹太人在哪个节期诵读路得记？", en: "At which festival do Jews read the book of Ruth?" }
     options:
       - { zh: "住棚节（收藏节）", en: "Sukkot (Booths)" }
@@ -87,8 +87,8 @@ The story of Esther is set in the Persian city of Susa; King Ahasuerus is usuall
 接着是一连串“刚好”：王那夜睡不着，叫人念历史给他听，刚好念到末底改救过王的命（斯 6:1-2）；哈曼为末底改预备的木架，最后挂了他自己。犹太人得救以后，定下“普珥日”，世世代代纪念（斯 9:28）。学者大多认为这卷书是为了说明普珥节的来历而写的；它的历史性有争议，主流看法把它看作一部历史小说，也有学者认为它有历史价值。<br>
 Then comes a chain of “just in time” events: that night the king cannot sleep and has the chronicles read to him, which happen to record that Mordecai once saved his life (Esther 6:1-2); the gallows Haman prepared for Mordecai is used for Haman himself. After the Jews are saved, the days of Purim are established to be remembered in every generation (Esther 9:28). Most scholars think the book was written to explain the origin of Purim; its historicity is debated, with the mainstream view treating it as a historical novella and some scholars arguing that it has historical value.
 
-希伯来文的以斯帖记从头到尾没有明确提到神，希伯来圣经里只有它和雅歌是这样。希腊文七十士译本加了一些段落，包括末底改和以斯帖的祷告，天主教和东正教把这些增补算作第二正典。没有提到神，不等于神不在：末底改说拯救会“从别处”来，以斯帖先禁食三天才去见王。读者可以在这些“刚好”里看见一位隐藏却掌管一切的神。<br>
-The Hebrew book of Esther never explicitly mentions God; in the Hebrew Bible only Esther and the Song of Songs are like this. The Greek Septuagint adds passages, including prayers by Mordecai and Esther, which Catholic and Orthodox churches count as deuterocanonical. Not naming God does not mean God is absent: Mordecai says deliverance will come “from another place,” and Esther fasts for three days before going to the king. Readers can see in these “coincidences” a hidden God who governs all things.
+希伯来文的以斯帖记从头到尾没有明确提到神，希伯来圣经里只有它和雅歌是这样（雅歌 8:6 有一个词，有些译本译作“耶和华的烈焰”）。希腊文七十士译本加了一些段落，包括末底改和以斯帖的祷告，天主教和东正教把这些增补算作第二正典。没有提到神，不等于神不在：末底改说拯救会“从别处”来，以斯帖先禁食三天才去见王。读者可以在这些“刚好”里看见一位隐藏却掌管一切的神。<br>
+The Hebrew book of Esther never explicitly mentions God; in the Hebrew Bible only Esther and the Song of Songs are like this (some versions render one word in Song of Songs 8:6 as “flame of Yahweh”). The Greek Septuagint adds passages, including prayers by Mordecai and Esther, which Catholic and Orthodox churches count as deuterocanonical. Not naming God does not mean God is absent: Mordecai says deliverance will come “from another place,” and Esther fasts for three days before going to the king. Readers can see in these “coincidences” a hidden God who governs all things.
 
 ## 一起读的意义 | Why read them together
 

@@ -32,7 +32,7 @@ check:
       - { zh: "提摩太", en: "Timothy" }
       - { zh: "非比", en: "Phoebe" }
     answer: 0
-    explain: { zh: "罗马书 16:22 说：“我这代笔写信的德提，在主里问你们安。”保罗常口述，由别人执笔，最后亲笔问安（林前 16:21；加 6:11）。非比是带这封信去罗马的人（罗 16:1）。", en: "Romans 16:22: “I, Tertius, who write the letter, greet you in the Lord.” Paul often dictated, adding a greeting in his own hand at the end (1 Corinthians 16:21; Galatians 6:11). Phoebe likely carried the letter to Rome (Romans 16:1)." }
+    explain: { zh: "罗马书 16:22 说：“我这代笔写信的德提，在主里问你们安。”保罗常口述，由别人执笔，最后亲笔问安（林前 16:21；加 6:11）。非比很可能是带这封信去罗马的人（罗 16:1-2）。", en: "Romans 16:22: “I, Tertius, who write the letter, greet you in the Lord.” Paul often dictated, adding a greeting in his own hand at the end (1 Corinthians 16:21; Galatians 6:11). Phoebe likely carried the letter to Rome (Romans 16:1-2)." }
   - q: { zh: "保罗吩咐歌罗西人念完书信以后怎样做？", en: "What did Paul tell the Colossians to do after reading his letter?" }
     options:
       - { zh: "交给老底嘉的教会，叫他们也念", en: "Pass it to Laodicea to be read there" }

@@ -88,8 +88,8 @@ This promise became one root of the Old Testament hope for a Messiah. Matthew op
 撒母耳记没有把大卫写成完人。他和拔示巴犯奸淫，又设计杀了她的丈夫乌利亚。先知拿单讲了一个比喻，然后对大卫说：“你就是那人！”（撒下 12:7）。大卫说：“我得罪耶和华了！”（撒下 12:13）。诗篇 51 篇的标题把那篇认罪诗和这件事连在一起。<br>
 Samuel does not portray David as flawless. He commits adultery with Bathsheba and arranges the death of her husband, Uriah. The prophet Nathan tells a parable and then says to David, “You are the man” (2 Samuel 12:7). David replies, “I have sinned against Yahweh” (2 Samuel 12:13). The title of Psalm 51 connects that psalm of confession with this event.
 
-罪的后果在大卫家中延续。押沙龙叛乱被杀，大卫哭着说：“我儿押沙龙啊！我儿，我儿押沙龙啊！我恨不得替你死”（撒下 18:33）。扫罗和大卫都犯了罪；不同的是，大卫被指出时承认了，扫罗却一再找理由。<br>
-The consequences of sin continue in David's family. When Absalom rebels and is killed, David weeps, “My son Absalom! My son, my son Absalom! I wish I had died for you” (2 Samuel 18:33). Saul and David both sinned; the difference is that David confessed when confronted, while Saul kept making excuses.
+罪的后果在大卫家中延续。押沙龙叛乱被杀，大卫哭着说：“我儿押沙龙啊！我儿，我儿押沙龙啊！我恨不得替你死”（撒下 18:33）。扫罗和大卫都犯了罪，被指出时的回应却不同。大卫立刻承认了。扫罗先一再找理由，后来说“我有罪了”，还求撒母耳在百姓面前抬举他（撒上 15:20-30）。<br>
+The consequences of sin continue in David's family. When Absalom rebels and is killed, David weeps, “My son Absalom! My son, my son Absalom! I wish I had died for you” (2 Samuel 18:33). Saul and David both sinned, but they responded differently when confronted. David confessed at once. Saul first made excuses, and when he did say, “I have sinned,” he still asked Samuel to honor him before the people (1 Samuel 15:20-30).
 
 ## 学者对成书的讨论 | Scholarly discussion of its composition
 

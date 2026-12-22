@@ -37,14 +37,14 @@ check:
       - { zh: "百姓听信恶信，不肯进迦南", en: "The people believed the bad report and refused to enter" }
       - { zh: "摩西在米利巴击打磐石", en: "Moses struck the rock at Meribah" }
     answer: 1
-    explain: { zh: "见民数记 13–14 章。只有约书亚和迦勒说那地是美地，劝百姓不要害怕。", en: "See Numbers 13–14. Only Joshua and Caleb said the land was good and urged the people not to fear." }
+    explain: { zh: "见民数记 13–14 章。探子当中，只有约书亚和迦勒劝百姓不要害怕，进去得那地。", en: "See Numbers 13–14. Of the spies, only Joshua and Caleb urged the people not to fear and to go in." }
   - q: { zh: "耶稣怎样引用民数记 21 章铜蛇的故事？", en: "How did Jesus use the story of the bronze serpent in Numbers 21?" }
     options:
       - { zh: "人子也必照样被举起来", en: "So must the Son of Man be lifted up" }
       - { zh: "铜蛇后来被希西家打碎", en: "Hezekiah later broke the bronze serpent" }
       - { zh: "仰望铜蛇就像仰望律法", en: "Looking at the serpent is like looking to the law" }
     answer: 0
-    explain: { zh: "见约翰福音 3:14。紧接着就是“神爱世人”（约 3:16）。", en: "See John 3:14. It is followed immediately by “For God so loved the world” (John 3:16)." }
+    explain: { zh: "见约翰福音 3:14。隔一节就是“神爱世人”（约 3:16）。", en: "See John 3:14. Two verses later comes “For God so loved the world” (John 3:16)." }
 sources:
   - label: { zh: "刻有祭司祝福的银卷护身符（以色列博物馆，Google Arts & Culture）", en: "Priestly Benediction on amulets (Israel Museum, Google Arts & Culture)" }
     url: "https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"
@@ -68,16 +68,16 @@ God led them by the cloud: “Whenever the cloud was taken up from over the Tent
 
 ## 抱怨和悖逆 | Complaint and rebellion
 
-出了埃及不久，百姓就开始抱怨：“我们记得，在埃及的时候不花钱就吃鱼，也记得有黄瓜、西瓜、韭菜、葱、蒜”（民 11:5）。<br>
-Soon after leaving Egypt the people began to complain: “We remember the fish, which we ate in Egypt for nothing; the cucumbers, and the melons, and the leeks, and the onions, and the garlic” (Numbers 11:5).
+离开西奈山不久，百姓又开始抱怨：“我们记得，在埃及的时候不花钱就吃鱼，也记得有黄瓜、西瓜、韭菜、葱、蒜”（民 11:5）。<br>
+Soon after leaving Sinai the people began to complain again: “We remember the fish, which we ate in Egypt for nothing; the cucumbers, and the melons, and the leeks, and the onions, and the garlic” (Numbers 11:5).
 
 最严重的一次在加低斯。摩西派十二个探子去窥探迦南，十个人回来说：“我们在那里看见亚衲族人……据我们看，自己就如蚱蜢一样”（民 13:33）。约书亚和迦勒却说：“有耶和华与我们同在，不要怕他们！”（民 14:9）。百姓不肯进去，神就宣告那一代人要在旷野漂流四十年，只有约书亚和迦勒能进入那地。摩西为百姓求情，引用神的话：“耶和华不轻易发怒，并有丰盛的慈爱，赦免罪孽和过犯”（民 14:18）。<br>
 The most serious rebellion came at Kadesh. Moses sent twelve spies to scout Canaan; ten came back saying, “There we saw the Nephilim ... We were in our own sight as grasshoppers” (Numbers 13:33). But Joshua and Caleb said, “Yahweh is with us. Don't fear them” (Numbers 14:9). The people refused to go in, so God declared that that generation would wander in the wilderness for forty years, and only Joshua and Caleb would enter the land. Moses interceded for the people, quoting God's own words: “Yahweh is slow to anger, and abundant in loving kindness, forgiving iniquity and disobedience” (Numbers 14:18).
 
 ## 铜蛇 | The bronze serpent
 
-百姓又抱怨，有火蛇咬人。神吩咐摩西造一条蛇挂在杆子上，“凡被蛇咬的，一望这铜蛇就活了”（民 21:9）。耶稣对尼哥底母说：“摩西在旷野怎样举蛇，人子也必照样被举起来”（约 3:14），接着就是“神爱世人”那一节。<br>
-When the people complained again, venomous snakes bit them. God told Moses to make a serpent and set it on a pole, and “when he looked at the serpent of bronze, he lived” (Numbers 21:9). Jesus told Nicodemus, “As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up” (John 3:14), followed by the verse “For God so loved the world.”
+百姓又抱怨，有火蛇咬人。神吩咐摩西造一条蛇挂在杆子上，“凡被蛇咬的，一望这铜蛇就活了”（民 21:9）。耶稣对尼哥底母说：“摩西在旷野怎样举蛇，人子也必照样被举起来”（约 3:14），隔一节就是“神爱世人”。<br>
+When the people complained again, venomous snakes bit them. God told Moses to make a serpent and set it on a pole, and “when he looked at the serpent of bronze, he lived” (Numbers 21:9). Jesus told Nicodemus, “As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up” (John 3:14), and two verses later comes “For God so loved the world.”
 
 ## 巴兰的祝福 | Balaam's blessings
 

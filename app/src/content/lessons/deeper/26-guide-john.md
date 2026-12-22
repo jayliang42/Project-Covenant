@@ -33,7 +33,7 @@ reflect:
 check:
   - q: { zh: "约翰在 20:31 怎样说明写这卷书的目的？", en: "How does John state the purpose of his book in 20:31?" }
     options:
-      - { zh: "按时间顺序记下耶稣三年的事工", en: "To record Jesus' three years in order" }
+      - { zh: "按时间顺序记下耶稣的全部事工", en: "To record all of Jesus' ministry in order" }
       - { zh: "叫人信耶稣是基督，因他的名得生命", en: "That people may believe Jesus is the Christ and have life" }
       - { zh: "补上其他福音书遗漏的神迹", en: "To supply miracles the others omitted" }
     answer: 1
@@ -44,7 +44,7 @@ check:
       - { zh: "书中称作者为耶稣所爱的门徒，传统认为是约翰", en: "It names “the disciple Jesus loved”; tradition says John" }
       - { zh: "书中写明作者是西庇太的儿子、使徒约翰", en: "It names the apostle John son of Zebedee as author" }
     answer: 1
-    explain: { zh: "约翰福音 21:24 说，记载这些事的就是这位门徒。2 世纪的爱任纽认为他就是使徒约翰。", en: "John 21:24 says this disciple is the one who wrote these things. In the 2nd century Irenaeus identified him as the apostle John." }
+    explain: { zh: "约翰福音 21:24 说，记载这些事的就是这位门徒。2 世纪的爱任纽称他为“主的门徒约翰”，教会传统认为他就是使徒约翰。", en: "John 21:24 says this disciple is the one who wrote these things. In the 2nd century Irenaeus called him “John, the disciple of the Lord,” and church tradition takes him to be the apostle John." }
 further:
   - label: { zh: "求真寻道：约翰福音研经问答", en: "Seeking the Truth: study questions on John" }
     path: Book_Studies/求真寻道_约翰福音研经问答_使用指南.md
@@ -55,14 +55,21 @@ further:
 sources:
   - label: { zh: "约翰福音（杨百翰大学 Religious Studies Center）", en: "The Gospel of John (BYU Religious Studies Center)" }
     url: "https://rsc.byu.edu/new-testament-history-culture-society/gospel-john"
+  - label: { zh: "爱任纽《驳异端》卷三第 1 章（New Advent）", en: "Irenaeus, Against Heresies, Book III, chapter 1 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103301.htm"
+    kind: primary
+    supports: { zh: "“主的门徒约翰”曾靠在主的怀里，住在以弗所时发表了这卷福音书", en: "John, the disciple of the Lord, who leaned on his breast, published the Gospel while living at Ephesus" }
 ---
 
 ## 和另外三卷不同 | Different from the other three
 
-约翰福音里没有耶稣的比喻，没有赶鬼的记载，也没有设立圣餐的那段话。它有很多别的福音书没有的内容：迦拿的婚宴、尼哥底母、撒玛利亚妇人、拉撒路复活、最后晚餐时的长篇讲论（13–17 章）。对观福音的耶稣大多在加利利工作，约翰福音记了耶稣好几次上耶路撒冷过节，由此推算耶稣公开工作大约三年。<br>
-John has no parables, no exorcisms, and no words instituting the Lord's Supper. It has much the other Gospels lack: the wedding at Cana, Nicodemus, the Samaritan woman, the raising of Lazarus, and the long discourse at the last supper (chapters 13–17). In the Synoptics Jesus works mostly in Galilee, while John records several visits to Jerusalem for the feasts, from which Jesus' public work is reckoned at about three years.
+约翰福音里没有对观福音那种故事式的比喻，没有赶鬼的记载，也没有设立圣餐的那段话。它有很多别的福音书没有的内容：迦拿的婚宴、尼哥底母、撒玛利亚妇人、拉撒路复活、最后晚餐时的长篇讲论（13–17 章）。对观福音的耶稣大多在加利利工作，约翰福音记了耶稣好几次上耶路撒冷过节，由此推算耶稣公开工作两到三年。<br>
+John has none of the story parables found in the Synoptics, no exorcisms, and no words instituting the Lord's Supper. It has much the other Gospels lack: the wedding at Cana, Nicodemus, the Samaritan woman, the raising of Lazarus, and the long discourse at the last supper (chapters 13–17). In the Synoptics Jesus works mostly in Galilee, while John records several visits to Jerusalem for the feasts, from which Jesus' public work is reckoned at two or three years.
 
 ## 结构 | Structure
+
+下面是一种分法，各家划分的起止经节略有不同。<br>
+This is one way to outline the book; scholars place the divisions at slightly different verses.
 
 - **1:1-18 序言**：“太初有道，道与神同在，道就是神……道成了肉身，住在我们中间”（约 1:1，14）。<br>
   **1:1-18, the prologue**: “In the beginning was the Word, and the Word was with God, and the Word was God... The Word became flesh, and lived among us” (John 1:1, 14).
@@ -88,8 +95,8 @@ John has no parables, no exorcisms, and no words instituting the Lord's Supper. 
 耶稣用“我是”加上一个比喻来说明自己：生命的粮（6:35）、世界的光（8:12）、羊的门（10:7）、好牧人（10:11）、复活和生命（11:25）、道路、真理、生命（14:6）、真葡萄树（15:1）。<br>
 Jesus describes himself with “I am” and an image: the bread of life (6:35), the light of the world (8:12), the door of the sheep (10:7), the good shepherd (10:11), the resurrection and the life (11:25), the way, the truth, and the life (14:6), and the true vine (15:1).
 
-约翰福音里还有几处没有比喻的“我是”，例如“还没有亚伯拉罕就有了我”（约 8:58）。听的人拿石头要打他，因为他们听出这是在用神在燃烧的荆棘中自称的名字。<br>
-John also has several “I am” sayings without an image, such as “before Abraham came into existence, I AM” (John 8:58). His hearers picked up stones to throw at him, because they heard him using the name God gave himself at the burning bush.
+约翰福音里还有几处没有比喻的“我是”，例如“还没有亚伯拉罕就有了我”（约 8:58）。听的人拿石头要打他。经文没有说明原因。很多解经者认为，他们听出这是在用神在燃烧的荆棘中自称的名字。<br>
+John also has several “I am” sayings without an image, such as “before Abraham came into existence, I AM” (John 8:58). His hearers picked up stones to throw at him. The text does not give the reason. Many interpreters think they heard him using the name God gave himself at the burning bush.
 
 ## 写作的目的 | Purpose
 
@@ -104,5 +111,5 @@ The verb in “that you may believe” has two readings in the ancient manuscrip
 书里没有作者的名字，只说为这些事作见证并且记载的，是“耶稣所爱的那门徒”（约 21:20，24）。这位门徒在最后的晚餐时靠在耶稣怀里，在十字架下受托照顾耶稣的母亲。<br>
 The book does not name its author. It says that the one who testifies to these things and wrote them is “the disciple whom Jesus loved” (John 21:20, 24). This disciple leaned against Jesus at the last supper and at the cross was entrusted with the care of Jesus' mother.
 
-2 世纪的爱任纽说，这位门徒就是西庇太的儿子、使徒约翰，他晚年住在以弗所，在那里写了这卷福音书。这是教会的传统看法，很多学者至今仍持守。也有学者提出，作者可能是帕皮亚提到的“长老约翰”，或者是一位不在十二使徒之列的耶路撒冷门徒，还有人提出拉撒路。不少学者认为，书的最后定稿可能经过这位门徒的群体整理，21:24 的“我们也知道他的见证是真的”就是这群人的话。学者通常把成书时间定在主后 90 年代。<br>
-In the 2nd century Irenaeus said that this disciple was John son of Zebedee, the apostle, who in old age lived at Ephesus and wrote the Gospel there. This is the church's traditional view, and many scholars still hold it. Others suggest that the author may have been “John the Elder,” whom Papias mentions, or a Jerusalem disciple outside the Twelve, and some have proposed Lazarus. A good number of scholars think the final form may have been completed by the disciple's community, and that “We know that his witness is true” in 21:24 is their voice. Scholars usually date the book to the AD 90s.
+2 世纪的爱任纽说，靠在耶稣怀里的那位是“主的门徒约翰”，他住在以弗所时写了这卷福音书。教会传统认为他就是西庇太的儿子、使徒约翰，很多学者至今仍持守。也有学者提出，作者可能是帕皮亚提到的“长老约翰”，还有人提出拉撒路。也有学者认为，这卷书后来可能经过编者整理，21:24 可能是编者加上的话。学者通常把成书时间定在主后 90 年代。<br>
+In the 2nd century Irenaeus said that the one who leaned on Jesus' breast was “John, the disciple of the Lord,” who published the Gospel while living at Ephesus. Church tradition takes him to be the apostle John, son of Zebedee, and many scholars still hold this view. Others suggest that the author may have been “John the Elder,” whom Papias mentions, and some have proposed Lazarus. Some scholars also think that a later editor may have worked on the book, and that 21:24 may be the editor's addition. Scholars usually date the book to the AD 90s.

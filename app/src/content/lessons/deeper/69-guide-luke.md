@@ -57,8 +57,22 @@ sources:
     url: "https://www.newadvent.org/fathers/0103301.htm"
     kind: primary
     supports: { zh: "2 世纪末的爱任纽说，保罗的同伴路加把保罗所传的福音写成书", en: "Irenaeus, late in the second century, says Luke, Paul's companion, wrote down the gospel Paul preached" }
-  - label: { zh: "圣路加：路加的著作（大英百科）", en: "Saint Luke: Luke's writings (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/biography/Saint-Luke/Lukes-writings"
+  - label: { zh: "爱任纽《驳异端》第 3 卷第 14 章（New Advent）", en: "Irenaeus, Against Heresies 3.14 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103314.htm"
+    kind: primary
+    supports: { zh: "爱任纽根据使徒行传的“我们”段落和保罗书信，说作者是保罗的同伴路加", en: "Irenaeus argues from the “we” passages in Acts and from Paul's letters that the author was Luke, Paul's companion" }
+  - label: { zh: "Richard Heard《新约导论》（1950）第 9 章：路加福音", en: "Richard Heard, An Introduction to the New Testament (1950), chapter 9: The Gospel of Luke" }
+    url: "https://www.religion-online.org/book-chapter/chapter-9-the-gospel-of-luke/"
+    kind: reference
+    supports: { zh: "路加是作者的传统到近代才有人质疑；写作时间很可能在主后 70 年以后", en: "The tradition of Luke's authorship was undisputed till modern times; the Gospel was probably written after AD 70" }
+  - label: { zh: "《路加–使徒行传》，载《新天主教百科全书》", en: "“Luke-Acts,” New Catholic Encyclopedia" }
+    url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/luke-acts"
+    kind: reference
+    supports: { zh: "20 世纪不少学者因保罗在使徒行传和书信里的差异而不接受路加是作者；菲茨迈尔的回答；路加的写作训练", en: "Many twentieth-century scholars doubted Luke's authorship because Paul differs in Acts and in his letters; Fitzmyer's answer; Luke's training as a writer" }
+  - label: { zh: "使徒行传写于何时、为何而写？（Joseph B. Tyson，The Bible and Interpretation，2011）", en: "When and Why Was the Acts of the Apostles Written? (Joseph B. Tyson, The Bible and Interpretation, 2011)" }
+    url: "https://bibleinterp.arizona.edu/opeds/actapo358006"
+    kind: reference
+    supports: { zh: "使徒行传年代的三种看法：60 年代初、约 80–90 年、约 110–120 年", en: "Three views on the date of Acts: the early 60s, about 80–90, and about 110–120" }
 ---
 
 ## 两卷书的上卷 | The first of two volumes
@@ -68,11 +82,11 @@ Luke begins by explaining how it was written: “Many have undertaken to set in 
 
 ## 作者和年代 | Author and date
 
-两卷书都没有写出作者的名字。大英百科说，不到一百年，教会里就有一个普遍而没有争议的传统，认为作者是医生路加、保罗的同工。保罗在书信里提到过“所亲爱的医生路加”（西 4:14）。使徒行传有几段从“他们”换成“我们”（例如徒 16:10），传统认为这是作者自己在场的地方。<br>
-Neither book names its author. Britannica says that within a century there was a widespread and undisputed tradition naming the physician Luke, Paul's companion. Paul's letters mention “Luke the beloved physician” (Colossians 4:14). Several passages in Acts switch from “they” to “we” (for example Acts 16:10), which tradition takes as places where the author was present.
+两卷书都没有写出作者的名字。2 世纪末的爱任纽说，作者是保罗的同伴路加。这个传统到近代才有人质疑。保罗在书信里提到过“所亲爱的医生路加”（西 4:14）。使徒行传有几段从“他们”换成“我们”（例如徒 16:10），传统认为这是作者自己在场的地方。<br>
+Neither book names its author. Irenaeus, late in the second century, says the author was Luke, Paul's companion. This tradition was not disputed until modern times. Paul's letters mention “Luke the beloved physician” (Colossians 4:14). Several passages in Acts switch from “they” to “we” (for example Acts 16:10), which tradition takes as places where the author was present.
 
-大英百科说，这两卷书大概写于犹太战争期间或稍后（主后 66–73 年）。也有学者不认为作者是路加，把它们定在 1 世纪更晚的时候，理由包括路加的神学和保罗不同、使徒行传 15 章和加拉太书 2 章记的耶路撒冷会议不太一致。大英百科认为前两个理由的前提有问题，第三个理由常被夸大。作者的希腊文很讲究，是一位受过良好教育的人。<br>
-Britannica says the two books were probably written during or shortly after the Jewish revolt (AD 66–73). Some scholars reject Luke's authorship and date them later in the first century, arguing that Luke's theology differs from Paul's and that Acts 15 does not match the Jerusalem meeting in Galatians 2. Britannica considers the first two arguments to rest on questionable premises and the third to be often exaggerated. The author wrote polished Greek and was well educated.
+学者对年代的看法不一。很多学者认为路加福音写于主后 70 年圣殿被毁以后。使徒行传是下卷，多数现代学者把它定在 80–90 年左右；也有人定在 60 年代初，或 2 世纪初。有些学者不认为作者是保罗的同伴，因为使徒行传里的保罗和保罗自己书信里的样子不同。另一些学者回答说，这些差异不足以证明作者不认识保罗，他可能只是写作时没有用保罗的书信。从序言和写法看，作者熟悉当时的修辞训练。<br>
+Scholars differ on the date. Many think Luke was written after the temple was destroyed in AD 70. Acts is the second volume, and most modern scholars date it to about 80–90; others place it in the early 60s or early in the second century. Some scholars doubt that the author was Paul's companion, because the Paul of Acts differs from the Paul of the letters. Others answer that these differences do not prove that the author never knew Paul; he may simply not have used Paul's letters when he wrote. The preface and the way the books are written show that the author knew the rhetorical training of his day.
 
 ## 全书的结构 | The shape of the book
 
@@ -90,7 +104,7 @@ Britannica says the two books were probably written during or shortly after the 
 **穷人。** 路加记的福气是：“你们贫穷的人有福了！因为神的国是你们的”（路 6:20）。他也记了财主和拉撒路的比喻（路 16 章），常提醒人钱财的危险。<br>
 **The poor.** Luke's beatitude reads, “Blessed are you who are poor, God's Kingdom is yours” (Luke 6:20). He also records the parable of the rich man and Lazarus (Luke 16) and often warns about the danger of wealth.
 
-**罪人和被排斥的人。** 法利赛人抱怨：“这个人接待罪人，又同他们吃饭”（路 15:2）。耶稣就讲了失羊、失钱、浪子三个比喻（路 15 章）。税吏撒该的故事以这句话结束：“人子来，为要寻找、拯救失丧的人”（路 19:10）。路加还记了好撒玛利亚人的比喻（路 10 章），让被犹太人看不起的撒玛利亚人成为榜样。<br>
+**罪人和被排斥的人。** 法利赛人抱怨：“这个人接待罪人，又同他们吃饭”（路 15:2）。耶稣就讲了失羊、失钱、浪子三个比喻（路 15 章）。税吏撒该的故事以这句话结束：“人子来，为要寻找、拯救失丧的人”（路 19:10）。路加还记了好撒玛利亚人的比喻（路 10 章），让被许多犹太人看不起的撒玛利亚人成为榜样。<br>
 **Sinners and outsiders.** The Pharisees complained, “This man welcomes sinners, and eats with them” (Luke 15:2). Jesus answered with three parables: the lost sheep, the lost coin, and the prodigal son (Luke 15). The story of the tax collector Zacchaeus ends, “The Son of Man came to seek and to save that which was lost” (Luke 19:10). Luke also records the parable of the good Samaritan (Luke 10), which makes a Samaritan, despised by many Jews, the example to follow.
 
 **妇女。** 路加写道，跟随耶稣的除了十二个门徒，还有抹大拉的马利亚、约亚拿、苏撒拿“和好些别的妇女，都是用自己的财物供给耶稣和门徒”（路 8:3）。马利亚、伊利沙伯、女先知亚拿、马大和马利亚在这卷书里都有分量。<br>
@@ -101,8 +115,8 @@ Britannica says the two books were probably written during or shortly after the 
 路加常写耶稣祷告。耶稣受洗后“正祷告的时候，天就开了”（路 3:21）；选立十二个使徒之前，他“上山祷告，整夜祷告神”（路 6:12）。路加也记了教人恒切祷告的比喻，例如半夜求饼的朋友（路 11 章）和不义的官（路 18 章）。<br>
 Luke often shows Jesus praying. After his baptism, while he “was praying. The sky was opened” (Luke 3:21); before choosing the twelve apostles, he “went out to the mountain to pray, and he continued all night in prayer to God” (Luke 6:12). Luke also records parables that teach persistent prayer, such as the friend at midnight (Luke 11) and the unjust judge (Luke 18).
 
-圣灵在路加的两卷书里贯穿始终：从马利亚怀孕、耶稣受洗，到五旬节圣灵降临、福音传到外邦。大英百科指出，使徒行传 1 章耶稣临别的话说明了路加的关注。他引导教会少去猜测末日的时候，在等候的时候忠心作见证。<br>
-The Holy Spirit runs through both of Luke's volumes: from Mary's conception and Jesus' baptism to the Spirit's coming at Pentecost and the spread of the gospel to the Gentiles. Britannica notes that Jesus' parting words in Acts 1 show Luke's concern. He turned the church away from guessing the timing of the end and toward faithful witness while it waits.
+圣灵在路加的两卷书里贯穿始终：从马利亚怀孕、耶稣受洗，到五旬节圣灵降临、福音传到外邦。使徒行传 1 章里，门徒问以色列国是不是就在这时候复兴。耶稣说，父所定的时候不是他们可以知道的；圣灵降临以后，他们要为他作见证（徒 1:6-8）。<br>
+The Holy Spirit runs through both of Luke's volumes: from the time Mary conceived Jesus, through Jesus' baptism, to the Spirit's coming at Pentecost and the spread of the gospel to the Gentiles. In Acts 1 the disciples ask whether the kingdom will now be restored to Israel. Jesus says that the times the Father has set are not for them to know, and that they will be his witnesses when the Holy Spirit has come (Acts 1:6-8).
 
 ## 读路加福音的建议 | Suggestions for reading
 
