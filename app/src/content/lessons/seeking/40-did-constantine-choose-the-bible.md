@@ -32,8 +32,8 @@ check:
       - { zh: "把全本圣经翻译成拉丁文", en: "Translating the Bible into Latin" }
       - { zh: "基督的神性，以及复活节的日期", en: "Christ's divinity and the date of Easter" }
     answer: 2
-    explain: { zh: "主后 325 年的尼西亚会议主要回应亚流关于基督不是永恒的神的说法，也讨论了统一复活节日期等事。会议没有讨论新约正典有哪些书卷；正典是在几个世纪里逐渐被教会公认的。", en: "The Council of Nicaea in 325 mainly answered Arius' teaching that Christ was not eternally God, and also dealt with a common date for Easter. It did not decide the New Testament canon, which churches recognized gradually over centuries." }
-  - q: { zh: "最早列出现在这 27 卷新约书卷的是谁？", en: "Who first listed the 27 books of today's New Testament?" }
+    explain: { zh: "主后 325 年的尼西亚会议主要回应亚流（又译阿里乌）关于基督不是永恒的神的说法，也讨论了统一复活节日期等事。会议没有讨论新约正典有哪些书卷；正典是在几个世纪里逐渐被教会公认的。", en: "The Council of Nicaea in 325 mainly answered Arius' teaching that Christ was not eternally God, and also dealt with a common date for Easter. It did not decide the New Testament canon, which churches recognized gradually over centuries." }
+  - q: { zh: "现存最早恰好列出今天新约 27 卷的书目，是谁写的？", en: "Who wrote the earliest known list naming exactly the 27 books of today's New Testament?" }
     options:
       - { zh: "亚他那修，在 367 年的复活节书信里", en: "Athanasius, in his Easter letter of 367" }
       - { zh: "君士坦丁皇帝，在 325 年的会议上", en: "Emperor Constantine, at the council of 325" }
@@ -52,6 +52,22 @@ sources:
     url: "https://www.newadvent.org/fathers/2806039.htm"
     kind: primary
     supports: { zh: "367 年这封信列出的新约书卷，合计正是今天的 27 卷", en: "The New Testament books this 367 letter lists, which add up to today's 27" }
+  - label: { zh: "优西比乌《君士坦丁传》4.36（New Advent）", en: "Eusebius, Life of Constantine 4.36 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/25024.htm"
+    kind: primary
+    supports: { zh: "君士坦丁写信请优西比乌为君士坦丁堡的教会预备五十部圣经", en: "Constantine writes asking Eusebius for fifty copies of the Scriptures for the church in Constantinople" }
+  - label: { zh: "爱任纽《驳异端》第 3 卷第 11 章（New Advent）", en: "Irenaeus, Against Heresies 3.11 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103311.htm"
+    kind: primary
+    supports: { zh: "第 8 节说福音书不能多于四卷，也不能少于四卷", en: "Section 8 says there can be neither more nor fewer than four Gospels" }
+  - label: { zh: "新约与正典（Arthur G. Patzia，The Bible and Interpretation，2011）", en: "The New Testament and Canon (Arthur G. Patzia, The Bible and Interpretation, 2011)" }
+    url: "https://bibleinterp.arizona.edu/node/3164"
+    kind: reference
+    supports: { zh: "四福音作为一组到 2 世纪末已被接受；保罗书信到 3 世纪中叶有相当一致的看法", en: "The four Gospels were accepted as a set by the end of the second century; views on Paul's letters were fairly uniform by the middle of the third" }
+  - label: { zh: "新约的正典化（Daniel Becerra，杨百翰大学宗教研究中心）", en: "The Canonization of the New Testament (Daniel Becerra, BYU Religious Studies Center)" }
+    url: "https://rsc.byu.edu/new-testament-history-culture-society/canonization-new-testament"
+    kind: reference
+    supports: { zh: "保罗书信的合集到 2 世纪末已很常见；四福音作为一组到 3 世纪中叶被广泛接受", en: "Collections of Paul's letters were common by the end of the second century; the four Gospels were widely accepted as a set by the middle of the third" }
   - label: { zh: "第一次尼西亚会议（维基百科）", en: "First Council of Nicaea (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
   - label: { zh: "新约正典的发展（维基百科）", en: "Development of the New Testament canon (Wikipedia)" }
@@ -60,16 +76,16 @@ sources:
 
 ## 尼西亚会议讨论了什么 | What Nicaea discussed
 
-325 年 5 月到 7 月，君士坦丁皇帝召集各地的主教在尼西亚开会。会议主要处理的是基督的神性问题，也就是关于阿里乌的争论；会议还定下统一庆祝复活节的日期，并写成了尼西亚信经的第一部分。<br>
+325 年 5 月到 7 月，君士坦丁皇帝召集各地的主教在尼西亚开会。会议主要处理的是基督的神性问题，也就是关于亚流（又译阿里乌）的争论；会议还定下统一庆祝复活节的日期，并写成了尼西亚信经的第一部分。<br>
 From May to July 325 the emperor Constantine summoned bishops to a council at Nicaea. It dealt mainly with the deity of Christ, the controversy over Arius; it also set a uniform date for celebrating Easter and produced the first part of the Nicene Creed.
 
-现存的资料里，没有会议讨论圣经正典的记录。君士坦丁也没有在会上下令抄写圣经。<br>
-The surviving sources contain no record of any discussion of the biblical canon at the council. Nor did Constantine commission any Bibles at the council.
+现存的资料里，没有会议讨论圣经正典的记录。君士坦丁也没有在会上下令抄写圣经。331 年，他才为君士坦丁堡的教会订制了五十部圣经。他写给优西比乌的信里，没有列出里面有哪些书卷。<br>
+The surviving sources contain no record of any discussion of the biblical canon at the council. Nor did Constantine commission any Bibles at the council. In 331 he did order fifty Bibles for the church in Constantinople. His letter to Eusebius about them does not list which books they contained.
 
 ## 在尼西亚以前 | Before Nicaea
 
-早在 2 世纪，主要的新约书卷已经被各地教会普遍接受。到 2 世纪中叶，“主要”的书卷几乎被所有的教会领袖接受。约在 180 年，爱任纽坚持福音书有四卷。通常认为写于 2 世纪末的“穆拉托利残篇”，是现存最早的大致列出新约书卷的清单，其中包括四福音。<br>
-As early as the second century the main New Testament books were widely received by the churches. By the middle of that century the “major” writings were accepted by almost all Christian leaders. Around 180 Irenaeus insisted on four Gospels. The Muratorian fragment, usually dated to the late second century, is the earliest known list of mostly New Testament books, and it includes four Gospels.
+到 2 世纪末，四福音和保罗书信已经在许多教会里使用。什么时候算是普遍接受，学者的判断不同，大约在 2 世纪末到 3 世纪中叶之间。约在 180 年，爱任纽坚持福音书有四卷。通常认为写于 2 世纪末的“穆拉多利残篇”，是现存最早的大致列出新约书卷的清单，其中包括四福音。<br>
+By the end of the second century the four Gospels and Paul's letters were in use in many churches. Scholars differ on when they were generally accepted, with dates from the end of the second century to the middle of the third. Around 180 Irenaeus insisted on four Gospels. The Muratorian fragment, usually dated to the late second century, is the earliest known list of mostly New Testament books, and it includes four Gospels.
 
 新约本身也显出这个过程的开始。彼得把保罗的信和“别的经书”相提并论（彼后 3:15-16）。保罗吩咐他的信要在各教会之间传读（西 4:16）。提摩太前书 5:18 说“经上说”，接着引了两句话；第二句“工人得工价是应当的”和耶稣在路加福音 10:7 说的话相同。<br>
 The New Testament itself shows the beginning of this process. Peter places Paul's letters alongside “the other Scriptures” (2 Peter 3:15-16). Paul directed that his letters be read from church to church (Colossians 4:16). 1 Timothy 5:18 says “the Scripture says” and quotes two lines; the second, “The laborer is worthy of his wages,” matches Jesus' words in Luke 10:7.
@@ -81,8 +97,8 @@ Several books were discussed for a long time: Hebrews, James, 2 Peter, 2 John, 3
 
 ## 在尼西亚以后 | After Nicaea
 
-367 年，亚历山大的主教亚他那修在一封复活节书信里，列出了今天新约的 27 卷书。393 年的希坡会议可能是第一个接受现在这份新约目录的会议，后来 397 年和 419 年的迦太基会议也接受了它。这些都是教会内部的讨论，并不是皇帝的命令。<br>
-In 367 Athanasius, bishop of Alexandria, listed the twenty-seven books of today's New Testament in an Easter letter. The Synod of Hippo in 393 may have been the first council to accept the present New Testament list, and the Councils of Carthage in 397 and 419 accepted it as well. These were discussions within the church, not imperial decrees.
+367 年，亚历山大的主教亚他那修在一封复活节书信里，列出了今天新约的 27 卷书。这是现存最早恰好列出这 27 卷的书目。393 年的希坡会议可能是第一个接受现在这份新约目录的会议，后来 397 年和 419 年的迦太基会议也接受了它。这些都是教会内部的讨论，并不是皇帝的命令。<br>
+In 367 Athanasius, bishop of Alexandria, listed the twenty-seven books of today's New Testament in an Easter letter. It is the earliest known list naming exactly these books. The Synod of Hippo in 393 may have been the first council to accept the present New Testament list, and the Councils of Carthage in 397 and 419 accepted it as well. These were discussions within the church, not imperial decrees.
 
 ## 这个说法从哪里来 | Where the claim came from
 

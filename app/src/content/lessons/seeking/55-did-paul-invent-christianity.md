@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "哥林多前书 15:3-5 常被学者看作什么？", en: "How do scholars often regard 1 Corinthians 15:3-5?" }
     options:
-      - { zh: "比保罗更早、可能来自耶路撒冷的信条", en: "A creed older than Paul's letter, likely from Jerusalem" }
+      - { zh: "比这封信更早、可能来自耶路撒冷的信条", en: "A creed older than Paul's letter, likely from Jerusalem" }
       - { zh: "到了二世纪才被抄写的人加进去的经文", en: "A passage copyists inserted in the second century" }
       - { zh: "保罗晚年在罗马自己写的一首诗歌", en: "A hymn Paul wrote himself late in life in Rome" }
     answer: 0
@@ -61,18 +61,18 @@ sources:
 维基百科介绍，有些作者认为保罗“扭曲了原本的教导”，或者认为“基督教大部分是他发明的”。尼采和罗素都表达过这类看法。19 世纪的学者鲍尔认为，保罗和其他门徒对立，后来的大公教会是把保罗和耶路撒冷教会的观点合在一起。不过维基百科也说，自从哈纳克以后，鲍尔的这个立场已经大体被放弃了。<br>
 According to Wikipedia, some writers argue that Paul “distorted the original and true doctrine,” or that “Christianity is largely his invention.” Friedrich Nietzsche and Bertrand Russell expressed views of this kind. The nineteenth-century scholar Ferdinand Christian Baur held that Paul was opposed to the other disciples and that later Catholic Christianity combined Paul's views with those of the Jerusalem church. Yet Wikipedia also notes that this Tübingen position “has been generally abandoned” since Adolf von Harnack.
 
-## 比保罗更早的信条 | A creed older than Paul
+## 比保罗书信更早的信条 | A creed older than Paul's letters
 
-保罗写道：“我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了，并且显给矶法看，然后显给十二使徒看”（林前 15:3-5）。维基百科说，这段信条“很可能来自耶路撒冷的使徒群体”，许多学者注意到它很古老。保罗传的，是他从别人那里领受的。<br>
-Paul wrote, “For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve” (1 Corinthians 15:3-5). Wikipedia says this creed was “probably originating from the Jerusalem apostolic community,” and many scholars have noted its antiquity. What Paul preached, he had first received.
+保罗写道：“我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了，并且显给矶法看，然后显给十二使徒看”（林前 15:3-5）。维基百科说，这段信条“很可能来自耶路撒冷的使徒群体”，许多学者注意到它很古老。保罗说，他传的这些话是他先领受的；这节经文没有说是从谁领受的。<br>
+Paul wrote, “For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve” (1 Corinthians 15:3-5). Wikipedia says this creed was “probably originating from the Jerusalem apostolic community,” and many scholars have noted its antiquity. Paul says he had first received the words he passed on; the verse does not say from whom.
 
 讲到圣餐，保罗也说：“我当日传给你们的，原是从主领受的，就是主耶稣被卖的那一夜，拿起饼来”（林前 11:23）。<br>
 On the Lord's Supper, too, Paul says, “For I received from the Lord that which also I delivered to you, that the Lord Jesus on the night in which he was betrayed took bread” (1 Corinthians 11:23).
 
 ## 保罗和耶路撒冷的使徒 | Paul and the Jerusalem apostles
 
-保罗强调他的福音“乃是从耶稣基督启示来的”（加 1:12）。同时，他也去耶路撒冷见彼得，和他同住了十五天，还见了主的兄弟雅各（加 1:18-19）。后来他又上耶路撒冷，把所传的福音向有名望的人陈说，“那称为教会柱石的雅各、矶法、约翰，就向我和巴拿巴用右手行相交之礼”（加 2:2, 9）。<br>
-Paul stresses that his gospel “came to me through revelation of Jesus Christ” (Galatians 1:12). At the same time, he went to Jerusalem to visit Peter and stayed with him fifteen days, and he also saw James the Lord's brother (Galatians 1:18-19). Later he went up again and laid his gospel before the leaders, and “James and Cephas and John, those who were reputed to be pillars, gave to Barnabas and me the right hand of fellowship” (Galatians 2:2, 9).
+保罗讲到他的福音时说：“我不是从人领受的，也不是人教导我的，乃是从耶稣基督启示来的”（加 1:12）。同时，他也去耶路撒冷见彼得，和他同住了十五天，还见了主的兄弟雅各（加 1:18-19）。后来他又上耶路撒冷，把所传的福音向有名望的人陈说，“那称为教会柱石的雅各、矶法、约翰，就向我和巴拿巴用右手行相交之礼”（加 2:2, 9）。<br>
+Paul says of his gospel, “I didn’t receive it from man, nor was I taught it, but it came to me through revelation of Jesus Christ” (Galatians 1:12). At the same time, he went to Jerusalem to visit Peter and stayed with him fifteen days, and he also saw James the Lord's brother (Galatians 1:18-19). Later he went up again and laid his gospel before the leaders, and “James and Cephas and John, those who were reputed to be pillars, gave to Barnabas and me the right hand of fellowship” (Galatians 2:2, 9).
 
 维基百科引用学者赫塔多的看法：保罗认为自己对基督的理解和耶路撒冷教会基本一致，这不利于“保罗和早期的犹太地耶稣运动截然不同”的说法。保罗自己也说：“不拘是我，是众使徒，我们如此传，你们也如此信了”（林前 15:11）。<br>
 Wikipedia cites the scholar Larry Hurtado: Paul regarded his views of Christ and those of the Jerusalem church as essentially similar, which works against claims of a sharp break from the Judean “Jesus movements.” Paul himself says, “Whether then it is I or they, so we preach, and so you believed” (1 Corinthians 15:11).
@@ -84,8 +84,8 @@ Paul says he was “circumcised the eighth day, of the stock of Israel, of the t
 
 ## 小结 | Summary
 
-保罗对基督教的影响很大，这一点没有人否认。可是从他的书信看，他传的主要内容（基督的死、埋葬、复活和显现）是他从更早的信徒那里领受的，耶路撒冷的使徒也承认他。各大基督教传统都认为保罗的书信是对福音的正当解释。读者可以自己读保罗的书信和福音书，比较看看。<br>
-No one denies that Paul's influence on Christianity was great. But his letters show that what he preached at the centre (Christ's death, burial, resurrection, and appearances) he received from earlier believers, and the Jerusalem apostles accepted him. The major Christian traditions hold Paul's writings to be a legitimate interpretation of the gospel. Readers can read Paul's letters and the Gospels for themselves and compare.
+保罗对基督教的影响很大，这一点没有人否认。可是保罗在书信里说，他传的主要内容（基督的死、埋葬、复活和显现）和其他使徒所传的一致，耶路撒冷的使徒也承认他。许多学者注意到，他引用的信条很古老，很可能在他写信以前就有了。各大基督教传统都认为保罗的书信是对福音的正当解释。读者可以自己读保罗的书信和福音书，比较看看。<br>
+No one denies that Paul's influence on Christianity was great. But in his letters Paul says that what he preached at the centre (Christ's death, burial, resurrection, and appearances) was what the other apostles preached too, and that the Jerusalem apostles accepted him. Many scholars have noted that the creed he quotes is very old, and it probably existed before he wrote. The major Christian traditions hold Paul's writings to be a legitimate interpretation of the gospel. Readers can read Paul's letters and the Gospels for themselves and compare.
 
 “耶稣是神，是后来才有的说法吗？”一课讨论早期信徒怎样敬拜耶稣，“保罗：从逼迫教会的人到使徒”一课讲保罗的生平。<br>
 The lesson on whether Jesus' divinity was a later idea discusses how early believers worshipped Jesus, and the lesson on Paul tells his life story.

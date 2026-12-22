@@ -39,7 +39,7 @@ check:
       - { zh: "宗教改革时期在德国召开的一次会议", en: "A council held in Germany during the Reformation" }
       - { zh: "1945 年在埃及拿戈玛第的发现", en: "The 1945 discovery at Nag Hammadi in Egypt" }
     answer: 0
-    explain: { zh: "在这以前，四福音和保罗书信等主要书卷，到 2 世纪中叶已经被几乎所有基督徒作者接受。", en: "Before that, the major writings such as the four Gospels and Paul's letters had been accepted by almost all Christian authorities by the mid-second century." }
+    explain: { zh: "在这以前，四福音和保罗书信到 2 世纪末已经在许多教会里使用。", en: "Before that, the four Gospels and Paul's letters were already in use in many churches by the end of the second century." }
   - q: { zh: "早期教会认定新约书卷，主要看哪几件事？", en: "What did the early church mainly look at in recognizing New Testament books?" }
     options:
       - { zh: "使徒来源、合乎使徒的信仰、各地教会普遍接受", en: "Apostolic origin, agreement with the apostles' faith, wide acceptance in the churches" }
@@ -52,6 +52,18 @@ sources:
     url: "https://www.newadvent.org/fathers/0103131.htm"
     kind: primary
     supports: { zh: "爱任纽说有人造出一部虚构的历史，称为“犹大福音”", en: "Irenaeus says some produce a fictitious history they call the Gospel of Judas" }
+  - label: { zh: "爱任纽《驳异端》第 3 卷第 11 章（New Advent）", en: "Irenaeus, Against Heresies 3.11 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103311.htm"
+    kind: primary
+    supports: { zh: "第 8 节说福音书不能多于四卷，也不能少于四卷", en: "Section 8 says there can be neither more nor fewer than four Gospels" }
+  - label: { zh: "新约与正典（Arthur G. Patzia，The Bible and Interpretation，2011）", en: "The New Testament and Canon (Arthur G. Patzia, The Bible and Interpretation, 2011)" }
+    url: "https://bibleinterp.arizona.edu/node/3164"
+    kind: reference
+    supports: { zh: "四福音作为一组到 2 世纪末已被接受；保罗书信到 3 世纪中叶有相当一致的看法", en: "The four Gospels were accepted as a set by the end of the second century; views on Paul's letters were fairly uniform by the middle of the third" }
+  - label: { zh: "新约的正典化（Daniel Becerra，杨百翰大学宗教研究中心）", en: "The Canonization of the New Testament (Daniel Becerra, BYU Religious Studies Center)" }
+    url: "https://rsc.byu.edu/new-testament-history-culture-society/canonization-new-testament"
+    kind: reference
+    supports: { zh: "保罗书信的合集到 2 世纪末已很常见；四福音作为一组到 3 世纪中叶被广泛接受", en: "Collections of Paul's letters were common by the end of the second century; the four Gospels were widely accepted as a set by the middle of the third" }
   - label: { zh: "多马福音（维基百科）", en: "Gospel of Thomas (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Gospel_of_Thomas"
   - label: { zh: "犹大福音（维基百科）", en: "Gospel of Judas (Wikipedia)" }
@@ -78,16 +90,16 @@ The book is a dialogue between Jesus and Judas, with a Gnostic cosmology featuri
 
 ## 四福音的特点 | What marks the four Gospels
 
-路加在福音书开头说，他写的是“照传道的人从起初亲眼看见又传给我们的”，而且他“从起头都详细考察了”（路 1:2-3）。约翰一书说：“就是我们所听见、所看见、亲眼看过、亲手摸过的”（约壹 1:1）。四福音都是 1 世纪写成的，和亲眼见过耶稣的人有直接关系。“为什么有四本福音书？它们说法不一样怎么办？”一课介绍四福音。<br>
-Luke opens his Gospel saying he writes what “those who from the beginning were eyewitnesses and servants of the word delivered” and that he “traced the course of all things accurately from the first” (Luke 1:2-3). 1 John says, “That which we have heard, that which we have seen with our eyes, that which we saw, and our hands touched” (1 John 1:1). The four Gospels were written in the first century and are directly connected to people who saw Jesus. The lesson on why there are four Gospels introduces them.
+路加在福音书开头说，他写的是“照传道的人从起初亲眼看见又传给我们的”，而且他“从起头都详细考察了”（路 1:2-3）。约翰一书说：“就是我们所听见、所看见、亲眼看过、亲手摸过的”（约壹 1:1）。四福音一般认为是 1 世纪写成的，教会传统把它们和使徒或使徒身边的人连在一起。学者对这些传统可信到什么程度看法不一。“为什么有四本福音书？它们说法不一样怎么办？”一课介绍四福音。<br>
+Luke opens his Gospel saying he writes what “those who from the beginning were eyewitnesses and servants of the word delivered” and that he “traced the course of all things accurately from the first” (Luke 1:2-3). 1 John says, “That which we have heard, that which we have seen with our eyes, that which we saw, and our hands touched” (1 John 1:1). The four Gospels are generally dated to the first century, and church tradition links them to apostles or their close associates. Scholars differ on how far these traditions can be trusted. The lesson on why there are four Gospels introduces them.
 
 ## 早期教会怎样认定新约 | How the early church recognized the New Testament
 
 新约书卷不是某一次会议突然决定的。早期教会主要看几件事：这卷书是不是使徒或者他们身边的人写的；内容是不是和使徒传下来的信仰一致；是不是各地的教会普遍接受、在聚会中诵读。<br>
 The New Testament books were not decided suddenly at a single council. The early church mainly asked several questions: Was the book written by an apostle or a close associate? Did its content agree with the faith handed down by the apostles? Was it widely received and read in churches everywhere?
 
-四福音、保罗书信等主要书卷，到 2 世纪中叶已经被几乎所有基督徒作者接受。2 世纪末，爱任纽就主张福音书只有四卷。通常认为写于 2 世纪末的穆拉多利残篇，已经列出了大部分新约书卷。367 年，亚历山大的主教亚他那修在复活节书信里列出了新约二十七卷书，这是现存最早完整列出这些书卷的文献。<br>
-The main writings, such as the four Gospels and Paul's letters, were accepted by almost all Christian authorities by the middle of the second century. Late in that century Irenaeus argued that there are four Gospels, no more and no fewer. The Muratorian Fragment, usually dated to the late second century, already lists most New Testament books. In 367 Athanasius, bishop of Alexandria, listed the twenty-seven books of the New Testament in an Easter letter, the earliest known list naming exactly these books.
+到 2 世纪末，四福音和保罗书信已经在许多教会里使用。什么时候算是普遍接受，学者的判断不同，大约在 2 世纪末到 3 世纪中叶之间。约在 180 年，爱任纽就主张福音书只有四卷。通常认为写于 2 世纪末的穆拉多利残篇，已经列出了大部分新约书卷。367 年，亚历山大的主教亚他那修在复活节书信里列出了新约二十七卷书，这是现存最早完整列出这些书卷的文献。<br>
+By the end of the second century the four Gospels and Paul's letters were in use in many churches. Scholars differ on when they were generally accepted, with dates from the end of the second century to the middle of the third. Around 180 Irenaeus argued that there are four Gospels, no more and no fewer. The Muratorian Fragment, usually dated to the late second century, already lists most New Testament books. In 367 Athanasius, bishop of Alexandria, listed the twenty-seven books of the New Testament in an Easter letter, the earliest known list naming exactly these books.
 
 保罗曾提醒：“无论是我们，是天上来的使者，若传福音给你们，与我们所传给你们的不同，他就应当被咒诅”（加 1:8）。“扎根成长”路径里的“圣经的默示、权威和正典：各传统怎样看”一课更详细地讲到正典的形成。<br>
 Paul warned, “Even though we, or an angel from heaven, should preach to you any ‘good news’ other than that which we preached to you, let him be cursed” (Galatians 1:8). The lesson on inspiration, authority, and canon in the Going deeper path covers the formation of the canon in more detail.
