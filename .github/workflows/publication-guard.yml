@@ -48,6 +48,7 @@ jobs:
           python3 -c "import yaml" || python3 -m pip install --break-system-packages pyyaml
           python3 app/tools/check_lessons.py
           python3 app/tools/check_cards.py
+          python3 app/tools/check_scenes.py
 
       # Restored only after the lesson check, which must read the lock file with no source texts present.
       # The download is pinned to fixed commits inside fetch_sources.py, so its hash is a safe cache key.

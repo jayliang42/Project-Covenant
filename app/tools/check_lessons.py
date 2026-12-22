@@ -400,6 +400,8 @@ def main() -> int:
     if update and not args:
         import check_cards  # card verses stay in the lock too
         check_cards.touch_verses()
+        import check_scenes  # and the verses of the walk-through scenes
+        check_scenes.touch_verses()
         print("lock verses:", bible.write_lock())
     return 1 if total else 0
 

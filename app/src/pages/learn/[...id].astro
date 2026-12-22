@@ -95,6 +95,9 @@ import { lessonDates } from '../../lib/updated.mjs';
 import { bi, prepare, quizHtml, quizVersion } from '../../lib/quiz';
 const updated = lessonDates().get(lesson.id)?.slice(0, 7);
 import QNote from '../../components/QNote.astro';
+import SceneLink from '../../components/SceneLink.astro';
+import { sceneForLesson } from '../../lib/scenes.mjs';
+const sceneLink = sceneForLesson(lesson.id);
 ---
 <AppLayout title={d.title.zh} description={d.summary.zh} accent={track.data.color} back={{ href: trackUrl(track.id), label: track.data.title }}>
   <div class="read-progress" aria-hidden="true"></div>
@@ -139,6 +142,8 @@ import QNote from '../../components/QNote.astro';
         </ul>
       </section>
     )}
+
+    {sceneLink && <SceneLink link={sceneLink} />}
 
     {d.before && (
       <section class="before-reading">

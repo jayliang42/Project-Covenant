@@ -1,0 +1,192 @@
+---
+// A walk-through scene fills the screen, so it has its own frame and does not use AppLayout.
+// The text of every stop is in the page. With 3D it shows one stop at a time beside the scene;
+// without 3D (or in the text version) it is an ordinary page.
+import '../../styles/global.css';
+import T from '../../components/T.astro';
+import Bi from '../../components/Bi.astro';
+import Icon from '../../components/Icon.astro';
+import { APP } from '../../config';
+import { url } from '../../lib/content';
+import { loadScenes } from '../../lib/scenes.mjs';
+
+export function getStaticPaths() {
+  return loadScenes().map((scene) => ({ params: { slug: scene.slug }, props: { scene } }));
+}
+const { scene } = Astro.props;
+---
+<!doctype html>
+<html lang="zh-Hans" data-lang-mode="zh" data-theme="dark" data-size="m" data-base={url('')}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{`${scene.title.zh} · ${APP.name.zh}`}</title>
+    <meta name="description" content={scene.summary.zh} />
+    <meta name="theme-color" content="#170f33" />
+    <link rel="icon" href={url('icons/icon.svg')} type="image/svg+xml" />
+    <script is:inline>
+      try {
+        var s = JSON.parse(localStorage.getItem('covenant-learn:v2') || '{}').settings || {};
+        if (s.lang) document.documentElement.dataset.langMode = s.lang;
+        if (s.lang === 'en') document.documentElement.lang = 'en';
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="scene" data-mode="text" data-engine={scene.engine}>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div id="fade"></div>
+    <header class="bar">
+      <a class="pill" href={url('scenes/')} data-exit><Icon name="left" size={18} /><T zh="离开" en="Leave" /></a>
+      <span class="grow"></span>
+      <button class="pill only-3d" type="button" id="night" aria-pressed="false"><span class="off"><T zh="入夜" en="Night" /></span><span class="on"><T zh="黄昏" en="Dusk" /></span></button>
+      <button class="pill only-3d" type="button" id="above" aria-pressed="false"><span class="off"><T zh="俯瞰" en="From above" /></span><span class="on"><T zh="返回" en="Back" /></span></button>
+      <button class="pill has-3d" type="button" id="mode"><span class="to-text"><T zh="文字版" en="Text" /></span><span class="to-3d"><T zh="立体版" en="3D" /></span></button>
+      <button class="pill" type="button" data-cycle-lang title="切换语言 / Switch language"><Icon name="lang" size={18} /><span data-lang-label>中文</span></button>
+    </header>
+
+    <main>
+      <div class="intro">
+        <h1><T zh={scene.title.zh} en={scene.title.en} /></h1>
+        <p><T zh={scene.summary.zh} en={scene.summary.en} /></p>
+        <button class="go only-3d" type="button" id="start" disabled><span class="wait"><T zh="正在搭建……" en="Building…" /></span><span class="ready"><T zh="走进去" en="Walk in" /></span></button>
+        <p class="no3d" hidden><T zh="这台设备打不开立体场景，下面是文字版。" en="This device cannot show the 3D scene. The text version is below." /></p>
+      </div>
+      <section class="scene-card" aria-live="polite">
+        <div class="stops">
+          {scene.stations.map((s, i) => (
+            <article data-stop={s.id} data-index={i} data-name={s.name.zh} data-name-en={s.name.en}>
+              <h2><Bi text={s.name} /></h2>
+              <p class="size"><Bi text={s.size} /></p>
+              {s.verses.map((v) => (
+                <blockquote>
+                  <Bi text={{ zh: v.zh, en: v.en }} />
+                  <cite><T zh={`${v.ref} · 和合本`} en={`${v.refEn} · WEB`} /></cite>
+                </blockquote>
+              ))}
+              <p><Bi text={s.about} /></p>
+              {s.check && (
+                <div class="ask" data-answer={s.check.answer}>
+                  <p class="q"><Bi text={s.check.q} /></p>
+                  {s.check.options.map((o, k) => <button type="button" data-k={k}><Bi text={o} /></button>)}
+                  <p class="again" role="status" hidden><T zh="不是这个，再试试。" en="Not that one. Try again." /></p>
+                  <p class="why" role="status" hidden><Bi text={s.check.explain} /></p>
+                </div>
+              )}
+              <dl class="basis">
+                <dt><T zh="经文写明" en="In the text" /></dt><dd><Bi text={s.stated} /></dd>
+                <dt class="guess"><T zh="这里是推测" en="Our guess" /></dt><dd><Bi text={s.guess} /></dd>
+              </dl>
+              {s.history.length > 0 && (
+                <details class="history">
+                  <summary><T zh="史料怎么说" en="What history adds" /></summary>
+                  <ul>
+                    {s.history.map((h) => (
+                      <li><Bi text={h.text} /> <a href={h.source.url} target="_blank" rel="noopener"><T zh={h.source.label.zh} en={h.source.label.en} /></a></li>
+                    ))}
+                  </ul>
+                </details>
+              )}
+            </article>
+          ))}
+        </div>
+        <nav class="only-3d">
+          <button class="pill" type="button" id="prev"><T zh="后退" en="Back" /></button>
+          {scene.stations.map((s, i) => <button class="go next" type="button" data-from={i} hidden><T zh={s.go.zh} en={s.go.en} /></button>)}
+        </nav>
+      </section>
+    </main>
+    <div class="dots only-3d" role="group" aria-label="Stops / 站点">
+      {scene.stations.map((s, i) => <button type="button" data-goto={i} aria-label={`${s.name.zh} / ${s.name.en}`} title={s.name.zh}></button>)}
+    </div>
+    <div class="labels">
+      <svg aria-hidden="true"></svg>
+      {scene.stations.map((s, i) => <button type="button" data-label={s.id} data-goto={i} hidden><T zh={s.name.zh} en={s.name.en} /></button>)}
+    </div>
+    <p class="above-note"><T zh="院子长 100 肘、宽 50 肘，约 45 × 22.5 米。这里把顶盖拿掉了，点名字可以走过去。" en="The court is 100 × 50 cubits, about 45 × 22.5 m. The roof is lifted off here. Tap a name to go there." /></p>
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
+    <script>
+      import '../../scripts/app';
+      import '../../scripts/scene-page';
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  body.scene { --deep: #170f33; --panel: #1d1342; --ink: #f6efe2; --soft: #c9bde0; --red: #c92c3a; --glow: #f3bf5e; --rule: #43357a; margin: 0; padding: 0; background: var(--deep); color: var(--ink); min-height: 100%; }
+  .scene [hidden] { display: none !important; }
+  .scene button { font: inherit; color: inherit; cursor: pointer; }
+  .scene button:focus-visible, .scene a:focus-visible, .scene summary:focus-visible { outline: 3px solid var(--glow); outline-offset: 2px; }
+  .scene h1, .scene h2 { font-family: var(--font-serif); margin: 0; line-height: 1.12; color: inherit; }
+  .scene .bar { position: fixed; z-index: 5; inset: 0 0 auto; display: flex; gap: 8px; padding: calc(10px + var(--safe-top)) 12px 0; pointer-events: none; }
+  .scene .grow { flex: 1; }
+  .scene .pill { pointer-events: auto; display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 10px; background: rgb(29 19 66 / 86%); color: var(--ink); font-size: 15px; text-decoration: none; white-space: nowrap; }
+  .scene .pill:not([aria-pressed="true"]) .on, .scene .pill[aria-pressed="true"] .off { display: none; }
+  .scene .go { min-height: 48px; padding: 0 22px; border: 0; border-radius: 10px; background: var(--red); color: #fff; font-weight: 700; }
+  .scene .go:disabled { opacity: .75; cursor: progress; }
+  .scene #start:disabled .ready, .scene #start:not(:disabled) .wait { display: none; }
+  .scene .size { margin: 6px 0 14px; color: var(--glow); font-weight: 600; }
+  .scene blockquote { margin: 0 0 14px; padding: 0; border: 0; font-family: var(--font-serif); font-size: 1.08rem; line-height: 1.75; color: inherit; }
+  .scene cite { display: block; font: 14px/1.5 var(--font); color: var(--soft); }
+  .scene article p { margin: 0 0 14px; line-height: 1.65; }
+  .scene .q { font-weight: 700; }
+  .scene .ask button { display: block; width: 100%; min-height: 44px; margin: 8px 0; padding: 9px 14px; border: 1px solid var(--rule); border-radius: 10px; background: none; text-align: start; line-height: 1.45; }
+  .scene .ask button.ok { background: var(--glow); border-color: var(--glow); color: #241503; }
+  .scene .ask button.ok .bi-en { color: inherit; }
+  .scene .ask button.no { border-color: #ff9aa2; color: #ffc3c8; }
+  .scene .basis { margin: 4px 0 14px; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 15px; line-height: 1.6; }
+  .scene .basis dt { font-weight: 700; color: var(--glow); }
+  .scene .basis dt.guess { color: #ff9aa2; }
+  .scene .basis dd { margin: 0 0 8px; }
+  .scene .history { font-size: 15px; margin-bottom: 14px; }
+  .scene .history summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; }
+  .scene .history summary::after { content: "＋"; margin-inline-start: 6px; color: var(--glow); }
+  .scene .history[open] summary::after { content: "－"; }
+  .scene .history ul { margin: 0; padding-inline-start: 1.1em; line-height: 1.6; }
+  .scene .history li { margin-bottom: 10px; }
+  .scene .history a { color: var(--glow); }
+  html[data-lang-mode="both"] .scene .bi-en { color: var(--soft); }
+
+  /* text version */
+  .scene[data-mode="text"] :is(.only-3d, .dots, .labels, #gl, #fade, .above-note, .to-text) { display: none !important; }
+  .scene:not([data-has3d]) .has-3d { display: none; }
+  .scene[data-mode="text"] main { max-width: 720px; margin: 0 auto; padding: calc(84px + var(--safe-top)) 20px 80px; }
+  .scene[data-mode="text"] .intro h1 { font-size: 44px; margin-bottom: 12px; }
+  .scene[data-mode="text"] article { padding-top: 44px; }
+  .scene[data-mode="text"] article h2 { font-size: 28px; }
+
+  /* 3D version */
+  .scene[data-mode="3d"] { position: fixed; inset: 0; overflow: hidden; }
+  .scene[data-mode="3d"] .to-3d { display: none; }
+  .scene #gl { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+  .scene #fade { position: fixed; inset: 0; background: #0d0720; opacity: 0; pointer-events: none; transition: opacity .3s; }
+  .scene[data-mode="3d"] .intro { position: fixed; left: max(6vw, 20px); right: 20px; bottom: max(7vh, 28px); max-width: 560px; text-shadow: 0 1px 14px #170f33; }
+  .scene[data-mode="3d"] .intro h1 { font-size: clamp(46px, 9vw, 92px); }
+  .scene[data-mode="3d"] .intro p { margin: 14px 0 20px; font-size: 17px; max-width: 30em; }
+  .scene[data-mode="3d"]:not([data-view="open"]) .intro { display: none; }
+  .scene[data-mode="3d"]:not([data-view="stop"]) :is(.scene-card, .dots) { display: none; }
+  .scene[data-mode="3d"] article:not([data-on]) { display: none; }
+  .scene[data-mode="3d"] .scene-card { position: fixed; display: flex; flex-direction: column; overflow: hidden; background: var(--panel); }
+  .scene[data-mode="3d"] .stops { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 18px 20px 8px; }
+  .scene[data-mode="3d"] article h2 { font-size: 27px; }
+  .scene .scene-card nav { display: flex; gap: 10px; padding: 10px 14px calc(12px + var(--safe-bottom)); border-top: 1px solid var(--rule); }
+  .scene .scene-card nav .go { flex: 1; padding: 0 12px; }
+  .scene .scene-card nav .pill { border: 1px solid var(--rule); background: none; }
+  .scene .dots { position: fixed; display: flex; }
+  .scene .dots button { width: 30px; height: 44px; padding: 0; border: 0; background: none; display: grid; place-items: center; }
+  .scene .dots button::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: rgb(246 239 226 / 50%); }
+  .scene .dots button[aria-current="true"]::before { background: var(--glow); transform: scale(1.5); }
+  .scene .labels svg { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; fill: #f5bc50; stroke: #f5bc50; stroke-width: 2; }
+  .scene .labels button { position: fixed; left: 0; top: 0; min-height: 36px; padding: 0 10px; border: 0; border-radius: 8px; background: rgb(29 19 66 / 90%); font-size: 14px; font-weight: 700; white-space: nowrap; }
+  .scene[data-mode="3d"]:not([data-view="above"]) :is(.labels, .above-note) { display: none; }
+  .scene .above-note { position: fixed; left: 16px; right: 16px; bottom: calc(16px + var(--safe-bottom)); max-width: 560px; margin: 0 auto; padding: 14px 18px; border-radius: 14px; background: var(--panel); }
+  @media (min-width: 760px) {
+    .scene[data-mode="3d"] .scene-card { left: 20px; top: 76px; bottom: 20px; width: 360px; border-radius: 16px; }
+    .scene .dots { bottom: 20px; left: calc(50% + 190px); transform: translateX(-50%); }
+  }
+  @media (max-width: 759px) {
+    .scene[data-mode="3d"] .scene-card { left: 0; right: 0; bottom: 0; height: 46%; border-radius: 18px 18px 0 0; }
+    .scene .dots { bottom: 46%; left: 50%; transform: translateX(-50%); }
+    .scene .bar { gap: 6px; padding-inline: 8px; }
+    .scene .pill { padding: 0 11px; font-size: 14px; }
+  }
+</style>

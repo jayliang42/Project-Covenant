@@ -1,0 +1,24 @@
+---
+/** A card in a lesson that opens the walk-through scene at the stop the lesson is about. */
+import T from './T.astro';
+import Icon from './Icon.astro';
+import ScenePoster from './ScenePoster.astro';
+import { url } from '../lib/content';
+interface Props { link: { scene: any; index: number; station: any } }
+const { link } = Astro.props;
+---
+<a class="scene-link" href={`${url(`scenes/${link.scene.slug}/`)}#${link.station.id}`}>
+  <span class="scene-thumb"><ScenePoster /></span>
+  <span class="scene-copy">
+    <strong><T zh={link.scene.title.zh} en={link.scene.title.en} /></strong>
+    <small class="muted"><T zh={`立体场景，从“${link.station.name.zh}”开始看`} en={`3D scene, starting at: ${link.station.name.en}`} /></small>
+  </span>
+  <Icon name="right" size={18} />
+</a>
+<style>
+  .scene-link { display: grid; grid-template-columns: 116px minmax(0, 1fr) auto; gap: 16px; align-items: center; margin: 22px 0; padding: 0 16px 0 0; border-radius: var(--radius); overflow: hidden; background: var(--surface); box-shadow: var(--shadow); color: inherit; text-decoration: none; }
+  .scene-link:hover strong { text-decoration: underline; }
+  .scene-thumb { height: 88px; }
+  .scene-copy { display: grid; gap: 2px; }
+  .scene-copy strong { font-family: var(--font-serif); font-size: 1.1rem; }
+</style>

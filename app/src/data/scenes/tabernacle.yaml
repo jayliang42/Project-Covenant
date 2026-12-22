@@ -1,0 +1,465 @@
+# A walk-through scene. Text for each stop, in walking order. Format and rules: app/tools/check_scenes.py.
+# `stated` is what the Bible text gives; `guess` is what the scene adds; `history` needs a source for every line.
+title:
+  zh: 走进会幕
+  en: Walk into the tabernacle
+summary:
+  zh: 照《出埃及记》写的尺寸搭起来的会幕。从营地走进院子，经过祭坛，穿过幔子，走到约柜前面。
+  en: The tabernacle, built to the measurements in Exodus. Walk from the camp into the court, past the altar and through the veil to the ark.
+minutes: 8
+engine: tabernacle
+stations:
+- id: camp
+  name:
+    zh: 营地
+    en: The camp
+  size:
+    zh: 会幕立在营的中间
+    en: The tent stood in the middle of the camp
+  verses:
+  - Exodus 25:8
+  - Numbers 2:17
+  - Exodus 40:38
+  about:
+    zh: 以色列人在旷野起行的时候，把会幕拆下来抬着走，到了下一站再立起来。这里的米数按 1 肘约 45 厘米换算。
+    en: When Israel moved on through the desert, they took the tabernacle down, carried it, and set it up again at the next stop. The metres here take a cubit as about 45 cm.
+  stated:
+    zh: 神吩咐他们造圣所，为要住在他们中间
+    en: God told them to build a sanctuary so that he would live among them
+  guess:
+    zh: 帐棚的样子和数目，云柱的样子，远处的山
+    en: The look and number of the tents, the look of the cloud, and the hills
+  history:
+  - text:
+      zh: 学者对会幕记载与历史的关系看法不同。格拉夫和威尔豪森认为它是被掳之后的祭司作者虚构的；克罗斯认为它依据较早的记录，写的是一座实际存在过的帐幕，可能是大卫搭的那一座，他指的不是旷野里的帐幕。
+      en: 'Scholars disagree about how the tabernacle account relates to history: Graf and Wellhausen held that priestly writers after the exile invented it, and Cross argued that it rests on older records of a real tent, perhaps the one David set up. He did not mean a tent in the wilderness.'
+    source:
+      label:
+        zh: 霍曼，TheTorah.com
+        en: Homan, TheTorah.com
+      url: https://www.thetorah.com/article/the-tabernacle-in-its-ancient-near-eastern-context
+  - text:
+      zh: 埃及的卡叠什战役浮雕刻有拉美西斯二世的军营。霍曼把它和会幕作比较：院子的长是宽的两倍，入口在东边正中，帐篷长宽比为3比1，里间是正方形。
+      en: 'Egyptian reliefs of the battle of Kadesh show a camp of Ramesses II that Homan compares with the tabernacle: a court twice as long as wide, an entrance in the middle of the east side, and a 3:1 tent with a square inner room.'
+    source:
+      label:
+        zh: 霍曼，TheTorah.com
+        en: Homan, TheTorah.com
+      url: https://www.thetorah.com/article/the-tabernacle-in-its-ancient-near-eastern-context
+  - text:
+      zh: 贝都因人的黑帐篷用黑色或棕色的山羊毛或绵羊毛长布条缝成，用绳子拉紧，三面别上围布。
+      en: Bedouin black tents are made of long strips of black or brown goat hair or sheep wool sewn together, with ropes and a side cloth pinned on three sides.
+    source:
+      label:
+        zh: 《Aramco World》，1966 年
+        en: Aramco World, 1966
+      url: https://archive.aramcoworld.com/issue/196603/the.black.tent.htm
+  go:
+    zh: 走到院门
+    en: Go to the gate
+- id: gate
+  name:
+    zh: 院门
+    en: The gate
+  size:
+    zh: 宽 20 肘，约 9 米
+    en: 20 cubits wide, about 9 m
+  verses:
+  - Exodus 27:16
+  about:
+    zh: 院子四面围着细麻帷子。门帘在东面，用蓝色、紫色、朱红色线织成。
+    en: Linen hangings enclose the court. The screen is on the east side, woven in blue, purple and scarlet.
+  stated:
+    zh: 门的宽度、颜色，和四根柱子
+    en: The width, the colours, and four pillars
+  guess:
+    zh: 花纹的样子
+    en: The pattern on the cloth
+  history:
+  - text:
+      zh: 研究以色列南部亭纳出土的染色织物的学者说，希伯来文颜色词 argaman 和 tekhelet 很可能分别指紫色和蓝紫色，其中 tekhelet 的具体色调还不清楚。
+      en: Researchers who studied dyed cloth found at Timna, in southern Israel, say that the Hebrew colour words argaman and tekhelet most probably mean purple and violet-blue, and that the exact shade of tekhelet is still unknown.
+    source:
+      label:
+        zh: PLOS ONE 论文
+        en: PLOS ONE article
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7842898
+  check:
+    q:
+      zh: 帐幕院子的门在哪一面？
+      en: On which side of the court is the gate?
+    options:
+    - zh: 在东面
+      en: On the east side
+    - zh: 在西面
+      en: On the west side
+    - zh: 在南面
+      en: On the south side
+    answer: 0
+    explain:
+      zh: 出埃及记 27:13-16 写院子的东面，门帘就在这一面，长二十肘。
+      en: Exodus 27:13-16 describes the east side of the court, and the gate screen of twenty cubits is on that side.
+  go:
+    zh: 掀开门帘
+    en: Open the screen
+- id: altar
+  name:
+    zh: 燔祭坛
+    en: The altar of burnt offering
+  size:
+    zh: 长宽各 5 肘，高 3 肘，约 2.25 × 2.25 × 1.35 米
+    en: 5 × 5 × 3 cubits, about 2.25 × 2.25 × 1.35 m
+  verses:
+  - Exodus 27:1
+  - Exodus 27:2
+  about:
+    zh: 进了院子，先看到的是祭坛。皂荚木外面包着铜，四个拐角各有一个角。
+    en: Inside the court the altar comes first. It is acacia wood covered with bronze, with a horn on each corner.
+  stated:
+    zh: 尺寸、材料、四个角，和坛上的铜网
+    en: The size, the material, the four horns, and the bronze grating
+  guess:
+    zh: 离院门有多远，和角的弯曲
+    en: How far it stood from the gate, and the curve of the horns
+  history:
+  - text:
+      zh: 别是巴、米吉多和但出土的坛角石形状像半个月牙，立在坛的四角，尖端朝内。
+      en: Horn stones from Beersheba, Megiddo and Tel Dan are half-crescent in shape, and they rise at the corners of the altar and point inward.
+    source:
+      label:
+        zh: 大型有角祭坛，COJS
+        en: Large Horned Altar, COJS
+      url: https://cojs.org/large_horned_altar-_10th-8th_century_bce/
+  - text:
+      zh: 这些大型石坛用凿过的石头砌成，年代约为公元前10至前8世纪；《出埃及记》写的坛用皂荚木做，外面包铜。
+      en: These large altars were built of cut stone in about the 10th to 8th centuries BC, and Exodus describes an altar of acacia wood covered with bronze.
+    source:
+      label:
+        zh: 大型有角祭坛，COJS
+        en: Large Horned Altar, COJS
+      url: https://cojs.org/large_horned_altar-_10th-8th_century_bce/
+  check:
+    q:
+      zh: 燔祭坛的外面用什么包裹？
+      en: What covers the altar of burnt offering?
+    options:
+    - zh: 用金包裹
+      en: It is covered with gold
+    - zh: 用银包裹
+      en: It is covered with silver
+    - zh: 用铜包裹
+      en: It is covered with bronze
+    answer: 2
+    explain:
+      zh: 出埃及记 27:2 说，用铜把坛包裹。帐幕里面的香坛和桌子用金包裹。
+      en: Exodus 27:2 says to overlay it with bronze. The incense altar and the table inside the tent are overlaid with gold.
+  go:
+    zh: 走到洗濯盆
+    en: Go to the basin
+- id: basin
+  name:
+    zh: 洗濯盆
+    en: The basin
+  size:
+    zh: 经文没有写尺寸
+    en: The text gives no size
+  verses:
+  - Exodus 30:18
+  - Exodus 40:32
+  about:
+    zh: 盆放在祭坛和会幕的中间。出埃及记 38:8 说，做盆的铜来自会幕门前伺候的妇人的镜子。
+    en: It stands between the altar and the tent. Exodus 38:8 says its bronze came from the mirrors of the women who served at the entrance.
+  stated:
+    zh: 用铜做，盆里盛水，放在坛和会幕中间
+    en: Made of bronze, filled with water, between the altar and the tent
+  guess:
+    zh: 大小和形状
+    en: Its size and shape
+  history: []
+  check:
+    q:
+      zh: 摩西和祭司什么时候在这里洗手洗脚？
+      en: When did Moses and the priests wash here?
+    options:
+    - zh: 每年赎罪日洗一次
+      en: Once a year, on the Day of Atonement
+    - zh: 进会幕或者就近坛的时候
+      en: When they entered the tent or came near the altar
+    - zh: 每逢安息日的早晨
+      en: Every Sabbath morning
+    answer: 1
+    explain:
+      zh: 出埃及记 40:32 说，他们进会幕或就近坛的时候，便都洗濯。
+      en: Exodus 40:32 says they washed when they went into the tent and when they came near to the altar.
+  go:
+    zh: 走到帐幕门口
+    en: Go to the tent
+- id: tent
+  name:
+    zh: 帐幕
+    en: The tent
+  size:
+    zh: 长 30 肘，高 10 肘，约 13.5 × 4.5 米
+    en: 30 cubits long and 10 high, about 13.5 × 4.5 m
+  verses:
+  - Exodus 26:14
+  - Exodus 26:29
+  about:
+    zh: 里面立着包金的木板，外面盖着山羊毛的罩棚、染红的公羊皮，和一层顶盖。每块板宽 1.5 肘，一边二十块，连起来是 30 肘。
+    en: Boards covered with gold stand inside. Goats’ hair curtains, rams’ skins dyed red, and a top covering lie over them. Each board is 1.5 cubits wide, and twenty in a row make 30 cubits.
+  stated:
+    zh: 竖板的高度和数目，罩棚有几层
+    en: The height and number of the boards, and the layers of covering
+  guess:
+    zh: 帐幕的宽度，顶是平的，木料是实心的板；最外一层是什么皮，译法不同
+    en: The width of the tent, a flat roof and solid boards. Translators differ on what the top covering was made of
+  history:
+  - text:
+      zh: 最外层罩棚用的希伯来词 tachash，译者意见不一，英文译本有獾皮、鼠海豚皮、山羊皮、精细皮革和儒艮皮等译法。
+      en: 'Translators do not agree on the Hebrew word tachash for the outermost covering: versions have badger skins, porpoise skins, goatskins, fine leather and dugong hides.'
+    source:
+      label:
+        zh: 圣经考古学会图书馆
+        en: BAS Library
+      url: https://library.biblicalarchaeology.org/sidebar/of-badger-skins-and-dugong-hides-a-translators-guide-to-tabernacle-covers/
+  - text:
+      zh: 有人认为竖立的木料是实心木板。A. R. S. Kennedy 认为它们是中间镂空的框架，从里面可以透过框架看见内层幔子。
+      en: Some readers take the wooden uprights as solid boards. A. R. S. Kennedy took them as open frames through which the inner curtain could be seen from inside.
+    source:
+      label:
+        zh: 国际标准圣经百科
+        en: International Standard Bible Encyclopedia
+      url: https://www.biblestudytools.com/encyclopedias/isbe/tabernacle-a.html
+  - text:
+      zh: 约公元前2575至前2551年，埃及王后赫特菲利斯有一座包金的木制华盖，可以拆开，接合处包有铜皮。
+      en: Queen Hetepheres of Egypt, in about 2575 to 2551 BC, had a canopy of gold-covered wood that could be taken apart, with copper sheathing at the joints.
+    source:
+      label:
+        zh: 波士顿美术馆
+        en: Museum of Fine Arts, Boston
+      url: https://www.mfa.org/collections/object/canopy-of-queen-hetepheres-i-reproduction-148163
+  go:
+    zh: 走进圣所
+    en: Enter the holy place
+- id: lampstand
+  name:
+    zh: 金灯台
+    en: The lampstand
+  size:
+    zh: 用一他连得精金做成
+    en: Made from one talent of pure gold
+  verses:
+  - Exodus 25:31
+  - Exodus 25:37
+  about:
+    zh: 经文没有提到窗户。灯台在南边，这里的亮光来自上面的七盏灯。
+    en: The text mentions no windows. The lampstand is on the south side, and the light here comes from its seven lamps.
+  stated:
+    zh: 中间一个干，两旁各三个枝子，七个灯盏
+    en: One shaft, three branches on each side, and seven lamps
+  guess:
+    zh: 高度、枝子的弯曲，和底座的样子
+    en: Its height, the curve of its branches, and the shape of its base
+  history:
+  - text:
+      zh: 《出埃及记》没有说明灯台的枝子是什么形状；后来的图像里直的和弯的都有。
+      en: Exodus does not say what shape the branches had, and later images show both straight and curved ones.
+    source:
+      label:
+        zh: 《圣经及其接受史百科》
+        en: Encyclopedia of the Bible and Its Reception
+      url: https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/c/1118/files/2020/10/Encyclopedia-of-the-Bible-and-Its-Reception-Online-Menorah.pdf
+  - text:
+      zh: 马提亚·安提哥那在公元前39年发行的一枚钱币上有七枝灯台的图像。第二圣殿时期留下来的灯台图像很少。
+      en: A coin of Mattathias Antigonus from 39 BC shows the seven-branched lampstand. Only a few pictures of it survive from the Second Temple period.
+    source:
+      label:
+        zh: 《圣经及其接受史百科》
+        en: Encyclopedia of the Bible and Its Reception
+      url: https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/c/1118/files/2020/10/Encyclopedia-of-the-Bible-and-Its-Reception-Online-Menorah.pdf
+  - text:
+      zh: 洛杉矶郡立艺术博物馆收藏了一盏在以色列制作的单芯陶灯，年代约为公元前700年。它是敞口的碗，碗边捏出一个灯嘴，宽12.7厘米。
+      en: A single-wick lamp from Israel, made in about 700 BC and now in the Los Angeles County Museum of Art, is an open clay bowl with a pinched spout. It is 12.7 cm wide.
+    source:
+      label:
+        zh: 洛杉矶郡立艺术博物馆
+        en: LACMA
+      url: https://collections.lacma.org/object/63358
+  check:
+    q:
+      zh: 灯台的两旁一共杈出几个枝子？
+      en: How many branches come out of the sides of the lampstand?
+    options:
+    - zh: 一共六个枝子
+      en: Six branches in all
+    - zh: 一共七个枝子
+      en: Seven branches in all
+    - zh: 一共十二个枝子
+      en: Twelve branches in all
+    answer: 0
+    explain:
+      zh: 出埃及记 25:32 说，这旁三个，那旁三个。加上中间的干，正好放七盏灯。
+      en: Exodus 25:32 says three on one side and three on the other. With the shaft in the middle there is room for seven lamps.
+  go:
+    zh: 转身看桌子
+    en: Turn to the table
+- id: table
+  name:
+    zh: 陈设饼的桌子
+    en: The table of the bread
+  size:
+    zh: 长 2 肘，宽 1 肘，高 1.5 肘，约 90 × 45 × 67 厘米
+    en: 2 × 1 × 1.5 cubits, about 90 × 45 × 67 cm
+  verses:
+  - Exodus 25:23
+  - Exodus 25:30
+  about:
+    zh: 桌子在北边，和灯台相对。利未记 24:5-6 说，桌上摆十二个饼，分成两行，每行六个。
+    en: The table stands on the north side, opposite the lampstand. Leviticus 24:5-6 says twelve loaves lay on it in two rows of six.
+  stated:
+    zh: 尺寸、包金，和十二个饼
+    en: The size, the gold covering, and twelve loaves
+  guess:
+    zh: 饼的形状，和怎样叠放
+    en: The shape of the loaves and how they were stacked
+  history:
+  - text:
+      zh: 《米示拿》说圣殿的陈设饼长10掌、宽5掌，两头折起来。
+      en: The Mishnah describes the temple loaves as 10 handbreadths long and 5 wide, with both ends folded up.
+    source:
+      label:
+        zh: 《米示拿》素祭篇 11，Posen 图书馆
+        en: Mishnah Menahot 11, Posen Library
+      url: https://www.posenlibrary.com/node/11124
+  go:
+    zh: 走到香坛
+    en: Go to the incense altar
+- id: incense
+  name:
+    zh: 香坛
+    en: The altar of incense
+  size:
+    zh: 长宽各 1 肘，高 2 肘，约 0.9 米高
+    en: 1 × 1 × 2 cubits, about 0.9 m high
+  verses:
+  - Exodus 30:1
+  - Exodus 30:6
+  about:
+    zh: 亚伦每天早晨收拾灯的时候，和黄昏点灯的时候，都在这里烧香。香坛就在幔子前面。
+    en: Aaron burned incense here each morning when he tended the lamps, and each evening when he lit them. The altar stands right in front of the veil.
+  stated:
+    zh: 尺寸、位置，和一天烧香两次
+    en: The size, the place, and incense twice a day
+  guess:
+    zh: 盛炭火的器具，和四角的形状
+    en: The dish that holds the coals, and the shape of the horns
+  history: []
+  go:
+    zh: 走到幔子前
+    en: Go to the veil
+- id: veil
+  name:
+    zh: 幔子
+    en: The veil
+  size:
+    zh: 挂在四根包金的柱子上
+    en: Hung on four pillars covered with gold
+  verses:
+  - Exodus 26:33
+  - Hebrews 9:7
+  about:
+    zh: 幔子后面是至圣所。祭司每天在圣所里做事，平时走到这里就停下来。这个场景里，四根柱子立在幔子的后面。
+    en: Behind the veil is the most holy place. The priests worked in the holy place every day, and on ordinary days they went no further than this. In this scene the four pillars stand behind the veil.
+  stated:
+    zh: 颜色、绣着基路伯，和四根柱子
+    en: The colours, the cherubim, and the four pillars
+  guess:
+    zh: 基路伯的样子，和柱子在幔子的哪一边
+    en: What the cherubim looked like, and on which side of the veil the pillars stood
+  history: []
+  check:
+    q:
+      zh: 希伯来书 9:7 说，谁可以进到幔子后面？
+      en: According to Hebrews 9:7, who could go behind the veil?
+    options:
+    - zh: 每一个祭司，每天都可以进去
+      en: Every priest, on any day
+    - zh: 只有大祭司，一年进去一次
+      en: Only the high priest, once a year
+    - zh: 谁都没有进去过
+      en: Nobody had ever gone in
+    answer: 1
+    explain:
+      zh: 希伯来书 9:7 说，惟有大祭司一年一次独自进去，并且要带着血。
+      en: Hebrews 9:7 says the high priest alone went in, once in the year, and with blood.
+  go:
+    zh: 读希伯来书，再往前走
+    en: Read Hebrews and go on
+- id: ark
+  name:
+    zh: 约柜
+    en: The ark
+  size:
+    zh: 长 2.5 肘，宽和高各 1.5 肘，约 1.1 × 0.7 × 0.7 米
+    en: 2.5 × 1.5 × 1.5 cubits, about 1.1 × 0.7 × 0.7 m
+  verses:
+  - Exodus 25:21
+  - Exodus 25:22
+  - Hebrews 10:19
+  - Hebrews 10:20
+  about:
+    zh: 马太福音 27:51 记载，耶稣死的时候，圣殿里的幔子从上到下裂为两半。希伯来书说，信徒因耶稣的血，可以坦然进入至圣所。
+    en: Matthew 27:51 records that the veil of the temple was torn from top to bottom when Jesus died. Hebrews says that believers may enter the holy place with boldness by the blood of Jesus.
+  stated:
+    zh: 尺寸、包金，和两个脸对脸的基路伯
+    en: The size, the gold covering, and two cherubim facing each other
+  guess:
+    zh: 基路伯的样子，和抬约柜的杠在长边还是短边
+    en: What the cherubim looked like, and whether the poles ran along the long or the short sides
+  history:
+  - text:
+      zh: 艾希勒（Eichler）说，今天多数学者认为基路伯是有翅膀的狮身人面兽，也就是人头的狮子。
+      en: Eichler reports that most scholars today take the cherub to be a winged sphinx, a lion with a human head.
+    source:
+      label:
+        zh: 艾希勒，TheTorah.com
+        en: Eichler, TheTorah.com
+      url: https://www.thetorah.com/article/what-kind-of-creatures-are-the-cherubim
+  - text:
+      zh: 艾希勒自己认为，约柜上的基路伯是直立的，样子是有翅膀的人。
+      en: Eichler himself argues that the cherubim over the ark stood upright and were winged humans.
+    source:
+      label:
+        zh: 艾希勒，TheTorah.com
+        en: Eichler, TheTorah.com
+      url: https://www.thetorah.com/article/what-kind-of-creatures-are-the-cherubim
+  - text:
+      zh: 《出埃及记》写了基路伯的材料和位置，也提到他们有翅膀，但没有说明他们的样子像哪一种活物。
+      en: Exodus gives the material and position of the cherubim and mentions their wings, but it does not say what kind of creature they looked like.
+    source:
+      label:
+        zh: 艾希勒，TheTorah.com
+        en: Eichler, TheTorah.com
+      url: https://www.thetorah.com/article/what-kind-of-creatures-are-the-cherubim
+  check:
+    q:
+      zh: 神吩咐摩西把什么放在柜里？
+      en: What did God tell Moses to put in the ark?
+    options:
+    - zh: 十二个陈设饼
+      en: The twelve loaves of bread
+    - zh: 祭司洗手用的盆
+      en: The basin for washing
+    - zh: 神所赐的法版
+      en: The covenant that God would give him
+    answer: 2
+    explain:
+      zh: 出埃及记 25:21 说，要把神所赐的法版放在柜里。
+      en: Exodus 25:21 says to put in the ark the covenant that God would give him.
+  go:
+    zh: 回到营地
+    en: Back to the camp
+lessons:
+  deeper/385-the-ark-thread: ark
+  deeper/469-hebrews-10: veil
+  deeper/06-god-dwelling-with-people: camp

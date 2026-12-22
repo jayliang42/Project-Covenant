@@ -34,7 +34,9 @@ export default function pwa() {
           rel.startsWith('icons/');
         const files = walk(out)
           .filter((f) => !f.endsWith('sw.js') && !f.endsWith('.map'))
-          .filter((f) => isShell(relative(out, f).split(sep).join('/')));
+          .filter((f) => isShell(relative(out, f).split(sep).join('/')))
+          // The 3D engine is large and few pages need it: it is cached when a scene is opened.
+          .filter((f) => !(f.endsWith('.js') && readFileSync(f, 'utf8').includes('THREE.WebGLRenderer')));
         const hash = createHash('sha256');
         const urls = files.map((f) => {
           hash.update(f).update(readFileSync(f));

@@ -22,6 +22,7 @@ Agents working in this repository add one line here when something slowed them d
 | Date / 日期 | What happened / 发生了什么 | Now handled by / 现在由什么处理 |
 | --- | --- | --- |
 | 2026-12 | Quotations cited by verse number only were not checked against the verse. / 只写节数的引文没有对照经文检查。 | `app/tools/check_lessons.py` |
+| 2026-12 | The dust in the tabernacle scene was drawn as large triangles. A software renderer showed nothing; a phone showed bright polygons. / 会幕场景里的浮尘被画成了大三角形。电脑的软件渲染什么也看不出来，手机上是大块的亮片。 | `app/tests/scenes.test.ts`, and the check in `build-scene` / `app/tests/scenes.test.ts`，以及 `build-scene` 里的检查 |
 | 2026-12 | Reviewers of topical lessons could not open the listed sources, so their `fact` findings rested on recall. / 审专题课的 agent 打不开课里列的来源，`fact` 类记录靠的是回忆。 | The packet now says the listed sources may be opened; `review-lesson` step 3. / 材料里现在注明可以打开列出的来源；见 `review-lesson` 第 3 步。 |
 
 [Back to the review plan | 返回审阅计划](../../app/REVIEW_PLAN.md)

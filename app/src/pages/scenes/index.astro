@@ -1,0 +1,34 @@
+---
+import AppLayout from '../../layouts/AppLayout.astro';
+import T from '../../components/T.astro';
+import ScenePoster from '../../components/ScenePoster.astro';
+import { url } from '../../lib/content';
+import { loadScenes } from '../../lib/scenes.mjs';
+const scenes = loadScenes();
+---
+<AppLayout title="走进圣经" description="可以走进去看的圣经场景">
+  <header class="page-head">
+    <h1><T zh="走进圣经" en="Walk into the Bible" /></h1>
+    <p class="muted"><T zh="照着经文搭起来的立体场景，可以一站一站走进去看。每一站都写明哪些出自经文，哪些是推测。手机和电脑都能用，也有文字版。" en="3D scenes built from the Bible text, to walk through stop by stop. Each stop says what comes from the text and what is a guess. They work on phones and computers, and there is a text version." /></p>
+  </header>
+  <ul class="scene-list">
+    {scenes.map((s) => (
+      <li>
+        <a href={url(`scenes/${s.slug}/`)}>
+          <span class="cover"><ScenePoster /></span>
+          <h2><T zh={s.title.zh} en={s.title.en} /></h2>
+          <p><T zh={s.summary.zh} en={s.summary.en} /></p>
+          <small class="muted"><T zh={`${s.stations.length} 站 · 约 ${s.minutes} 分钟`} en={`${s.stations.length} stops · ${s.minutes} min`} /></small>
+        </a>
+      </li>
+    ))}
+  </ul>
+</AppLayout>
+<style>
+  .scene-list { list-style: none; margin: 24px 0; padding: 0; display: grid; gap: 24px; }
+  .scene-list a { display: block; color: inherit; text-decoration: none; }
+  .cover { display: block; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+  .scene-list h2 { margin: 16px 0 4px; font-family: var(--font-serif); }
+  .scene-list p { margin: 0 0 4px; }
+  .scene-list a:hover h2 { text-decoration: underline; }
+</style>
