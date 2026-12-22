@@ -67,11 +67,16 @@ check:
       - { zh: "被蛇吞灭", en: "Be swallowed by the serpent" }
     answer: 0
     explain: { zh: "女人的后裔要伤你的头，你要伤他的脚跟。教会历来在这句话里看见头一个应许。", en: "He will bruise your head, and you will bruise his heel. The church has long seen a first promise in this sentence." }
+sources:
+  - label: { zh: "爱任纽《驳异端》第五卷第 21 章（New Advent）", en: "Irenaeus, Against Heresies, book 5, chapter 21 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103521.htm"
+    kind: primary
+    supports: { zh: "早期教父把 3:15 的女人后裔理解为基督", en: "An early church father takes the woman's offspring in 3:15 to be Christ" }
 ---
 
 ## 引诱（1–7 节） | The temptation (verses 1–7)
 
-蛇比田野一切的活物更狡猾（1 节）。它的头一句话是一个问题：神岂是真说不许你们吃园中所有树上的果子吗？神说的是各样的树都可以吃，只有一棵不可。蛇把宽大的许可说成了全面的禁止，叫神显得吝啬。女人更正了它，可是她加了一句“也不可摸”（3 节），2:17 的吩咐里没有这话。蛇接着直接否认神的话：你们不一定死（4 节）。又给出一个理由，暗示神有所保留：你们吃的日子眼睛就明亮了，便如神能知道善恶（5 节）。引诱分三步，先叫人疑惑神的话，再否认神的话，最后叫人疑心神的好意。女人见那果子好作食物，悦人的眼目，且是可喜爱的，能使人有智慧，就摘下来吃了，又给她丈夫，他也吃了（6 节）。经文说她丈夫是“与她同在”的。他们的眼睛果然明亮了，看见的是自己赤身露体，便编无花果树的叶子作裙子（7 节）。2 章末了的不羞耻没有了。<br>
+蛇比田野一切的活物更狡猾（1 节）。它的头一句话是一个问题：神岂是真说不许你们吃园中所有树上的果子吗？神说的是各样的树都可以吃，只有一棵不可。蛇把宽大的许可说成了全面的禁止，叫神显得吝啬。女人更正了它，可是她加了一句“也不可摸”（3 节），2:17 的吩咐里没有这话。蛇接着直接否认神的话：你们不一定死（4 节）。又给出一个理由，暗示神有所保留：你们吃的日子眼睛就明亮了，便如神能知道善恶（5 节）。引诱分三步，先叫人疑惑神的话，再否认神的话，最后叫人疑心神的好意。女人见那果子好作食物，悦人的眼目，且是可喜爱的，能使人有智慧，就摘下来吃了，又给她丈夫，他也吃了（6 节）。有的译本在这里写明，她丈夫当时与她同在。他们的眼睛果然明亮了，看见的是自己赤身露体，便编无花果树的叶子作裙子（7 节）。2 章末了的不羞耻没有了。<br>
 The serpent was more subtle than any animal of the field (verse 1). Its first words are a question: has God really said, you shall not eat of any tree of the garden? God had said that every tree might be eaten except one. The serpent turns a wide permission into a blanket ban and makes God look grudging. The woman corrects it, and yet she adds “You shall not touch it” (verse 3), words not found in the command of 2:17. The serpent then flatly denies God's word: you will not surely die (verse 4). It gives a reason that hints God is holding something back: in the day you eat it your eyes will be opened, and you will be like God, knowing good and evil (verse 5). The temptation moves in three steps: doubt about God's word, denial of God's word, and suspicion of God's goodwill. The woman saw that the tree was good for food, a delight to the eyes, and to be desired to make one wise; she took some of its fruit and ate, and gave some to her husband, and he ate (verse 6). The text says her husband was “with her.” Their eyes were indeed opened, and what they saw was that they were naked, and they sewed fig leaves together for coverings (verse 7). The unashamed state at the end of chapter 2 is gone.
 
 ## 你在哪里（8–13 节） | Where are you (verses 8–13)

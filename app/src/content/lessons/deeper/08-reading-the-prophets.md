@@ -57,8 +57,6 @@ sources:
     url: "https://www.logos.com/grow/how-to-compare-prophetic-practices-in-the-bible-and-ane/"
   - label: { zh: "耶利米书真有两个版本吗？（Logos）", en: "Are there really two versions of Jeremiah? (Logos)" }
     url: "https://www.logos.com/grow/two-versions-of-jeremiah/"
-  - label: { zh: "以赛亚书（大英百科）", en: "Book of Isaiah (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Book-of-Isaiah"
   - label: { zh: "以赛亚书的结构、作者和年代（Asbury 圣经注释）", en: "Structure, authorship and date of Isaiah (Asbury Bible Commentary)" }
     url: "https://classic.biblegateway.com/resources/asbury-bible-commentary/iii-structure-authorship-and-date-of-isaiah"
   - label: { zh: "先知书的文体（Harry Hagan，《圣经诗歌要素》第 15 章）", en: "Prophetic genres (Harry Hagan, Elements of Biblical Poetry, ch. 15)" }
@@ -125,8 +123,8 @@ The prophets were mainly speakers, and their words were written down later. Jere
 耶利米书从古代传下来两个版本。希腊文七十士译本比希伯来文马所拉文本短了大约八分之一，25 章以后章节的次序也很不一样。死海古卷的残片大多和马所拉文本一致，也有一些和七十士译本背后的希伯来文一致。学者至今不能断定哪个版本更早。<br>
 Two versions of Jeremiah have come down from antiquity. The Greek Septuagint is roughly one-eighth shorter than the Hebrew Masoretic Text, and after chapter 25 the order of the chapters differs a great deal. Most Dead Sea Scroll fragments agree with the Masoretic Text, but some agree with the Hebrew text behind the Septuagint. Scholars still cannot say which version is older.
 
-以赛亚书的作者问题讨论得更多。大英百科说，书的标题把它归于亚摩斯的儿子以赛亚，他的工作在主前 742 年到 701 年左右，但只有 1–39 章能放在这个时期。40–55 章的背景是被掳巴比伦，许多学者认为出自一位不具名的先知，常称“第二以赛亚”。也有学者再把 56–66 章分出来，认为属于归回以后。<br>
-The authorship of Isaiah has been discussed even more. Britannica notes that the book's heading attributes it to Isaiah son of Amoz, active from about 742 to 701 BC, but that only chapters 1–39 fit that period. Chapters 40–55 are set in the Babylonian exile, and many scholars assign them to an anonymous prophet, often called “Second Isaiah.” Some separate chapters 56–66 as well, placing them after the return.
+以赛亚书的作者问题讨论得更多。书的开头说，这是亚摩斯的儿子以赛亚所见的默示（赛 1:1）。《Asbury 圣经注释》说，传统上认为以赛亚生活在主前 760 年到 700 年左右，1–39 章写他对犹大和周围列国说话。40–55 章的背景换到巴比伦，时间在主前 587 年耶路撒冷被毁以后，离以赛亚去世大约一百五十年。许多学者认为这几章出自后来的一位先知，常称“第二以赛亚”。也有学者再把 56–66 章分出来，认为属于归回以后。<br>
+The authorship of Isaiah has been discussed even more. The book opens by calling itself the vision of Isaiah son of Amoz (Isaiah 1:1). The Asbury Bible Commentary says that Isaiah is traditionally thought to have lived from about 760 to 700 BC, and that chapters 1–39 show him speaking to Judah and the nations around it. In chapters 40–55 the setting moves to Babylon, after the destruction of Jerusalem in 587 BC and some 150 years after Isaiah's death. Many scholars assign these chapters to a later prophet, often called “Second Isaiah.” Some separate chapters 56–66 as well, placing them after the return.
 
 传统的看法认为全书出自以赛亚一人，神能让他预先看见一百多年以后的事。以赛亚书 44:28 直接提到波斯王塞鲁士的名字。新约引用这两部分时都称“先知以赛亚”（约 12:38-41）。两种看法都承认，这卷书现在是一个整体，从审判一直讲到安慰和新天新地。<br>
 The traditional view holds that the whole book comes from Isaiah, and that God could let him foresee events more than a century later. Isaiah 44:28 names the Persian king Cyrus. The New Testament quotes both parts as words of “Isaiah the prophet” (John 12:38-41). Both views agree that the book as it stands is one whole, moving from judgment to comfort and on to new heavens and a new earth.

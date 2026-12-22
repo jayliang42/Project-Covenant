@@ -91,8 +91,8 @@ When Jesus died, the veil in the temple was torn (Mark 15:38). From then on, peo
 耶稣时代的圣殿，是希律王大约从主前 20 年开始重修扩建的，工程持续了几十年。犹太人对耶稣说：“这殿是四十六年才造成的”（约 2:20）。门徒赞叹它的石头和殿宇，耶稣却说：“将来在这里没有一块石头留在石头上，不被拆毁了”（可 13:2）。主后 70 年，罗马军队平定犹太人的叛乱，攻进耶路撒冷，毁了圣殿。<br>
 The temple of Jesus' day was the one Herod began rebuilding and enlarging around 20 BC, a project that continued for decades. The Jews told Jesus, “It took forty-six years to build this temple!” (John 2:20). When the disciples admired its stones and buildings, Jesus said, “There will not be left here one stone on another, which will not be thrown down” (Mark 13:2). In AD 70 a Roman army marching into Jerusalem to put down a rebellion destroyed the temple.
 
-圣殿被毁以后，献祭停止了。希伯来书在这以前已经说明：基督“不用山羊和牛犊的血，乃用自己的血，只一次进入圣所”（来 9:11-12），他“并不是进了人手所造的圣所……乃是进了天堂，如今为我们显在神面前”（来 9:24）。<br>
-After the temple was destroyed, the sacrifices ceased. Hebrews had already explained that Christ came “nor yet through the blood of goats and calves, but through his own blood, entered in once for all into the Holy Place” (Hebrews 9:11-12), and that he “hasn't entered into holy places made with hands... but into heaven itself, now to appear in the presence of God for us” (Hebrews 9:24).
+圣殿被毁以后，献祭停止了。希伯来书说明：基督“不用山羊和牛犊的血，乃用自己的血，只一次进入圣所”（来 9:11-12），他“并不是进了人手所造的圣所……乃是进了天堂，如今为我们显在神面前”（来 9:24）。<br>
+After the temple was destroyed, the sacrifices ceased. Hebrews explains that Christ came “nor yet through the blood of goats and calves, but through his own blood, entered in once for all into the Holy Place” (Hebrews 9:11-12), and that he “hasn't entered into holy places made with hands... but into heaven itself, now to appear in the presence of God for us” (Hebrews 9:24).
 
 ## 伊甸园是第一座圣殿吗 | Was Eden the first temple?
 

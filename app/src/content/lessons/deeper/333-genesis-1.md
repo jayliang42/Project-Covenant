@@ -28,7 +28,7 @@ study:
     - { zh: "把六天列成两排：第一、二、三天造了什么，第四、五、六天造了什么？两排怎样对应？", en: "Set the six days in two rows: what is made on days one, two and three, and on days four, five and six? How do the rows match?" }
     - { zh: "造人的那一段（26–28 节）和前面造别的活物相比，哪些说法是新出现的？", en: "Compared with the making of other creatures, what is new in the account of humankind (verses 26–28)?" }
   interpret:
-    - { zh: "古代近东的人常把日月星辰当作神明。这一章把它们叫作“光体”，说它们是为了分昼夜、作记号。这种写法在对读者说什么？", en: "People of the ancient Near East often treated sun, moon and stars as gods. This chapter calls them lights, made to divide day from night and to mark seasons. What is that wording telling its readers?" }
+    - { zh: "古代美索不达米亚人把太阳和月亮当作神明。这一章把它们叫作“光体”，说它们是为了分昼夜、作记号。这种写法在对读者说什么？", en: "People in ancient Mesopotamia worshiped the sun and the moon as gods. This chapter calls them lights, made to divide day from night and to mark seasons. What is that wording telling its readers?" }
     - { zh: "“照着神的形像”被造，紧接着说“管理”。这两件事有什么关系？", en: "Being made in God's image is followed at once by ruling over the creatures. How are the two related?" }
   apply:
     - { zh: "如果每一个人都有神的形像，这会怎样改变你看待一个你不喜欢的人？", en: "If every person bears God's image, how does that change the way you see someone you dislike?" }
@@ -66,7 +66,16 @@ check:
       - { zh: "还需要人去完成", en: "It still needed people to finish it" }
       - { zh: "有好有坏", en: "Some was good, some bad" }
     answer: 0
-    explain: { zh: "前几日神看着都说“好”。到第六日造完一切，第 31 节说“神看着一切所造的都甚好”。", en: "On the earlier days God saw that each work was good. After the sixth day, verse 31 says that everything he had made was very good." }
+    explain: { zh: "前几日里，经文多次说“神看着是好的”。到第六日造完一切，第 31 节说“神看着一切所造的都甚好”。", en: "In the earlier days the chapter says several times that God saw that it was good. After the sixth day, verse 31 says that everything he had made was very good." }
+sources:
+  - label: { zh: "乌图／沙玛什：太阳神（《古代美索不达米亚男女众神》，宾夕法尼亚大学博物馆 Oracc）", en: "Utu/Šamaš, the sun god (Ancient Mesopotamian Gods and Goddesses, Oracc, Penn Museum)" }
+    url: "https://oracc.museum.upenn.edu/amgg/listofdeities/utu/"
+    kind: reference
+    supports: { zh: "美索不达米亚人有太阳神", en: "Mesopotamians had a sun god" }
+  - label: { zh: "南纳／苏恩／辛：月神（《古代美索不达米亚男女众神》，宾夕法尼亚大学博物馆 Oracc）", en: "Nanna/Suen/Sin, the moon god (Ancient Mesopotamian Gods and Goddesses, Oracc, Penn Museum)" }
+    url: "https://oracc.museum.upenn.edu/amgg/listofdeities/nannasuen/"
+    kind: reference
+    supports: { zh: "美索不达米亚人有月神，他是吾珥城的守护神", en: "Mesopotamians had a moon god, the patron god of the city of Ur" }
 ---
 
 ## 起初（1–2 节） | In the beginning (verses 1–2)
@@ -76,8 +85,8 @@ The subject of the Bible's first sentence is God. The chapter does not argue tha
 
 ## 前三日：分开（3–13 节） | The first three days: dividing (verses 3–13)
 
-每一日的写法几乎一样：神说，事就这样成了，神看着是好的，有晚上，有早晨。神只用说话就造成了，诗篇 33:6 和希伯来书 11:3 都这样讲。前三日里，神做的主要是“分开”：头一日分开光和暗，第二日把水分为上下，第三日叫水聚在一处，露出旱地。神还给分出来的东西起名：昼、夜、天、地、海。第三日有两件事，旱地露出来以后，地又长出菜蔬和树木，所以这一日两次说“神看着是好的”（10、12 节）。<br>
-Each day is told in almost the same way: God said, it was so, God saw that it was good, there was evening and there was morning. God makes things simply by speaking, as Psalm 33:6 and Hebrews 11:3 also say. In the first three days God's main work is dividing: on the first day light from darkness, on the second the waters above from the waters below, and on the third the waters are gathered so that dry land appears. God also names what he has divided: day, night, sky, earth and seas. The third day has two works, for after the dry land appears the earth brings out plants and trees, and so the day says twice that God saw that it was good (verses 10 and 12).
+每一日的写法几乎一样：神说，事就这样成了，神看着是好的，有晚上，有早晨。神只用说话就造成了，诗篇 33:6 和希伯来书 11:3 都这样讲。前三日里，神做的主要是“分开”：头一日分开光和暗，第二日把水分为上下，第三日叫水聚在一处，露出旱地。神还给分出来的东西起名：昼、夜、天、地、海。第三日有两件事，旱地露出来以后，地又长出菜蔬和树木，所以这一日两次说“神看着是好的”（10、12 节）。第二日没有这句话。<br>
+Each day is told in almost the same way: God said, it was so, God saw that it was good, there was evening and there was morning. God makes things simply by speaking, as Psalm 33:6 and Hebrews 11:3 also say. In the first three days God's main work is dividing: on the first day light from darkness, on the second the waters above from the waters below, and on the third the waters are gathered so that dry land appears. God also names what he has divided: day, night, sky, earth and seas. The third day has two works, for after the dry land appears the earth brings out plants and trees, and so the day says twice that God saw that it was good (verses 10 and 12). The second day does not have this line.
 
 ## 后三日：装满（14–25 节） | The next three days: filling (verses 14–25)
 
