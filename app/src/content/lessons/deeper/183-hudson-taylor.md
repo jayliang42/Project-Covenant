@@ -49,6 +49,15 @@ sources:
     url: "https://en.wikipedia.org/wiki/Hudson_Taylor"
   - label: { zh: "戴德生（波士顿大学宣教士传记）", en: "Taylor, James Hudson (Boston University, missionary biography)" }
     url: "https://www.bu.edu/missiology/missionary-biography/t-u-v/taylor-j-hudson-1832-1905"
+  - label: { zh: "中国内地会档案说明（伦敦大学亚非学院图书馆）", en: "China Inland Mission archive, administrative history (SOAS Library)" }
+    url: "https://library.soas.ac.uk/Record/CIM.03"
+    supports: { zh: "1901 年退出管理工作，1903 年正式辞职，由何斯德接任", en: "Retired from administration in 1901; formally resigned in favour of D. E. Hoste in 1903" }
+  - label: { zh: "何斯德（Christianity Today，2023 年）", en: "Dixon Hoste (Christianity Today, 2023)" }
+    url: "https://christianitytoday.com/2023/03/dixon-hoste-china-inland-mission-prayer"
+    supports: { zh: "1901 年 1 月，戴德生确认何斯德代理总主任", en: "Taylor confirmed Hoste as acting general director in January 1901" }
+  - label: { zh: "戴德生和中英习俗的冲突（Global China Center）", en: "Hudson Taylor and the clash of British and Chinese customs (Global China Center)" }
+    url: "https://globalchinacenter.org/analysis/2009/07/20/between-two-worlds-j-hudson-taylor-and-the-clash-between-british-and-chinese-customs-cultures-and-laws"
+    supports: { zh: "一位老宣教士 1890 年回忆，上海的报纸早年嘲笑过“辫子差会”", en: "A veteran missionary recalled in 1890 that Shanghai papers had mocked the “pigtail mission” in its early years" }
 ---
 
 ## 早年 | Early years
@@ -58,14 +67,14 @@ Hudson Taylor was born on 21 May 1832 in Barnsley, Yorkshire, England. He came t
 
 ## 穿上中国衣服 | Wearing Chinese clothes
 
-1854 年 3 月 1 日，戴德生到了上海。后来他改穿中国衣服，剃头，留辫子。上海的外国人社群对此很不以为然。有人笑他和同工是“辫子帮”，也有人看不起他，说他没有学历，没有地位。<br>
-Taylor reached Shanghai on 1 March 1854. Later he began to dress as a Chinese man, shaved his head, and grew a queue. This scandalized the foreign community in Shanghai. Some mocked him and his co-workers as the “Pigtail Tribe,” and others looked down on him as a man without education or position.
+1854 年 3 月 1 日，戴德生到了上海。后来他改穿中国衣服，剃头，留辫子。上海的外国人社群对此很不以为然。<br>
+Taylor reached Shanghai on 1 March 1854. Later he began to dress as a Chinese man, shaved his head, and grew a queue. This scandalized the foreign community in Shanghai.
 
 保罗说：“向什么样的人，我就作什么样的人。无论如何，总要救些人”（林前 9:22）。戴德生的做法，是想让中国人看见福音的时候，不先看见一个外国人的样子。<br>
 Paul wrote, “I have become all things to all men, that I may by all means save some” (1 Corinthians 9:22). Taylor's aim was that when Chinese people encountered the gospel, they would not first see a foreigner's appearance.
 
-1858 年，他在宁波和玛利亚·戴尔结婚。他还把新约译成宁波话。1860 年，夫妇两人因为身体不好回到英国。在英国的几年里，他修订宁波话新约，也在 1862 年取得了外科医生的资格。<br>
-In 1858 he married Maria Dyer in Ningbo. He also translated the New Testament into the Ningbo dialect. In 1860 both of them returned to England because of poor health. During those years in England he revised the Ningbo New Testament, and in 1862 he qualified as a surgeon.
+1858 年，他在宁波和玛利亚·戴尔结婚。玛利亚任教的学校的校长曾经反对，理由包括他没有学位，又穿中国衣服。他还把新约译成宁波话。1860 年，夫妇两人因为身体不好回到英国。在英国的几年里，他修订宁波话新约，也在 1862 年取得了外科医生的资格。<br>
+In 1858 he married Maria Dyer in Ningbo. The head of the school where Maria taught had opposed the match, partly because he had no degree and wore Chinese dress. He also translated the New Testament into the Ningbo dialect. In 1860 both of them returned to England because of poor health. During those years in England he revised the Ningbo New Testament, and in 1862 he qualified as a surgeon.
 
 ## 中国内地会 | The China Inland Mission
 
@@ -75,8 +84,8 @@ At that time most missionaries worked in the coastal treaty ports. On 25 June 18
 内地会有几个特别的做法：<br>
 The mission had several distinctive practices:
 
-- **不保证薪金**：宣教士只倚靠神供应，差会不保证薪金。<br>
-  **No guaranteed salary**: missionaries depended on God alone, and the mission guaranteed no salary.
+- **不保证薪金**：宣教士只倚靠神供应，差会不保证薪金。保罗写过：“我的神必照他荣耀的丰富，在基督耶稣里，使你们一切所需用的都充足”（腓 4:19）。<br>
+  **No guaranteed salary**: missionaries depended on God alone, and the mission guaranteed no salary. Paul wrote, “My God will supply every need of yours according to his riches in glory in Christ Jesus” (Philippians 4:19).
 - **和中国人一起生活**：宣教士要尽量贴近中国人的生活方式。<br>
   **Living with the Chinese**: missionaries were to identify closely with the Chinese way of life.
 - **领导在中国**：差会的管理设在中国，不设在英国。<br>
@@ -86,8 +95,8 @@ The mission had several distinctive practices:
 - **差派单身女宣教士**：内地会让单身女宣教士住在内地，这在当时受到其他差会的广泛批评。<br>
   **Sending single women**: it let single women live in the interior, which other societies widely criticized at the time.
 
-1866 年 5 月 26 日，戴德生一家和十六位宣教士坐“兰茂尔号”船从英国出发，其中有九位单身女子。他们 9 月底到了上海。<br>
-On 26 May 1866 the Taylors and sixteen missionaries, nine of them single women, sailed from England on the *Lammermuir*. They reached Shanghai at the end of September.
+1866 年 5 月 26 日，戴德生一家和十六位宣教士坐“兰茂尔号”船从英国出发，其中有九位单身女子。他们 9 月底到了上海。他们也穿中国衣服，上海的报纸嘲笑他们是“辫子差会”。<br>
+On 26 May 1866 the Taylors and sixteen missionaries, nine of them single women, sailed from England on the *Lammermuir*. They reached Shanghai at the end of September. They too wore Chinese dress, and Shanghai newspapers mocked them as the “pigtail mission.”
 
 ## 失去和坚持 | Loss and perseverance
 
@@ -97,13 +106,13 @@ Taylor suffered many losses in China. His daughter Grace died in 1867. In Februa
 他的工作也受到很多批评。1868 年扬州发生骚乱，有人指责他和内地会引起了事端。也有流言说单身女宣教士和他住在同一所房子里。1900 年义和团事件中，内地会失去了财产和人命，他拒绝要求赔偿。维基百科说，他这样做是要显出基督的温柔。<br>
 His work also drew much criticism. When a riot broke out in Yangzhou in 1868, he and the mission were accused of causing it. Rumours also spread about single women sharing a home with him. When the mission lost property and lives in the Boxer uprising of 1900, he refused compensation; according to Wikipedia, he did this to show the meekness and gentleness of Christ.
 
-“我们有这宝贝放在瓦器里，要显明这莫大的能力是出于神，不是出于我们”（林后 4:7）。<br>
-“But we have this treasure in clay vessels, that the exceeding greatness of the power may be of God, and not from ourselves” (2 Corinthians 4:7).
+保罗讲到自己传福音所受的苦时说：“我们有这宝贝放在瓦器里，要显明这莫大的能力是出于神，不是出于我们”（林后 4:7）。<br>
+Writing about what he suffered for the gospel, Paul said, “But we have this treasure in clay vessels, that the exceeding greatness of the power may be of God, and not from ourselves” (2 Corinthians 4:7).
 
 ## 晚年和影响 | Later years and influence
 
-戴德生在英国的布道工作，使施达德家的三兄弟归信基督。其中查理·施达德后来和其他几位剑桥大学的信徒一起去了中国，被称为“剑桥七杰”。他 1901 年退出差会的管理工作，1905 年 6 月 3 日在湖南长沙去世，享年七十三岁，葬在镇江，在玛利亚的旁边。<br>
-Taylor's evangelistic work in England led three of the Studd brothers to faith in Christ. One of them, Charles Studd, later went to China with other Cambridge converts, a group known as the Cambridge Seven. He retired from leading the mission in 1901, died in Changsha, Hunan, on 3 June 1905, aged seventy-three, and was buried in Zhenjiang beside Maria.
+戴德生在英国的布道工作，使施达德家的三兄弟归信基督。其中查理·施达德后来和其他几位剑桥大学的信徒一起去了中国，被称为“剑桥七杰”。何斯德在 1900 到 1901 年间开始代理总主任。戴德生 1901 年退出差会的管理工作，后来正式辞职（资料说是 1902 年或 1903 年）。戴德生 1905 年 6 月 3 日在湖南长沙去世，享年七十三岁，葬在镇江，在玛利亚的旁边。<br>
+Taylor's evangelistic work in England led three of the Studd brothers to faith in Christ. One of them, Charles Studd, later went to China with other Cambridge converts, a group known as the Cambridge Seven. D. E. Hoste became acting general director in 1900 or 1901. Taylor gave up the administration of the mission in 1901 and formally resigned later; sources give 1902 or 1903. Taylor died in Changsha, Hunan, on 3 June 1905, aged seventy-three, and was buried in Zhenjiang beside Maria.
 
 据波士顿大学的传记资料，到 1905 年，内地会在中国十八个省有 825 位宣教士、三百多个宣教站、五百多位中国同工和两万五千名信徒。福音在中国传开，靠的也是这些中国同工和信徒。<br>
 According to a Boston University biography, by 1905 the mission had 825 missionaries in all eighteen provinces, more than 300 stations, more than 500 Chinese helpers, and 25,000 Christian converts. The spread of the gospel in China also depended on these Chinese co-workers and believers.

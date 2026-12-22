@@ -42,6 +42,10 @@ sources:
     supports: { zh: "利玛窦 1582 年到澳门，1601 年到北京，1610 年在北京去世", en: "Ricci reached Macau in 1582 and Beijing in 1601, and died in Beijing in 1610" }
   - label: { zh: "中国基督教（维基百科）", en: "Christianity in China (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Christianity_in_China"
+  - label: { zh: "孟高维诺（华人基督教史人物辞典）", en: "John of Montecorvino (Biographical Dictionary of Chinese Christianity)" }
+    url: "https://bdcconline.net/en/stories/john-of-montecorvino"
+    kind: reference
+    supports: { zh: "1294 年到北京；译经用的是蒙古语；1368 年元朝灭亡以后传教工作中断", en: "Reached Beijing in 1294; translated into Mongolian; the mission did not outlast the fall of the Yuan in 1368" }
   - label: { zh: "孟高维诺（维基百科）", en: "John of Montecorvino (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/John_of_Montecorvino"
   - label: { zh: "利玛窦（维基百科）", en: "Matteo Ricci (Wikipedia)" }
@@ -60,11 +64,11 @@ In 845 Emperor Wuzong launched a great persecution of Buddhism and at the same t
 
 ## 元朝：东方教会和方济各会 | Yuan dynasty: the Church of the East and the Franciscans
 
-蒙古人建立元朝的时候，东方教会在一些蒙古部族中已经有很多信徒。1294 年，欧洲的方济各会修士孟高维诺（John of Montecorvino）来到元朝的京城汗八里，就是今天的北京。他把新约和诗篇译成当时蒙古统治阶层常用的回鹘文，据说有大约六千人受洗。1308 年他被立为汗八里的总主教，约 1328 年在北京去世。<br>
-By the time the Mongols founded the Yuan dynasty, the Church of the East had many followers among some Mongol tribes. In 1294 the European Franciscan friar John of Montecorvino arrived in Khanbaliq, today's Beijing. He translated the New Testament and the Psalms into Uyghur, widely used by the Mongol ruling class, and reportedly baptized about six thousand people. In 1308 he was consecrated archbishop of Khanbaliq, and he died in Beijing around 1328.
+蒙古人建立元朝的时候，东方教会在一些蒙古部族中已经有很多信徒。1294 年，欧洲的方济各会修士孟高维诺（John of Montecorvino）来到元朝的京城汗八里，就是今天的北京。他把新约和诗篇译成当时蒙古统治阶层常用的语言（有的资料说是回鹘语，有的说是蒙古语），据说有大约六千人受洗。1308 年他被立为汗八里的总主教，约 1328 年在北京去世。<br>
+By the time the Mongols founded the Yuan dynasty, the Church of the East had many followers among some Mongol tribes. In 1294 the European Franciscan friar John of Montecorvino arrived in Khanbaliq, today's Beijing. He translated the New Testament and the Psalms into the language of the Mongol ruling class (some sources say Uyghur, others Mongolian), and reportedly baptized about six thousand people. In 1308 he was consecrated archbishop of Khanbaliq, and he died in Beijing around 1328.
 
-1368 年明朝建立以后，排斥外来的影响，方济各会的传教工作也就消失了。<br>
-After the Ming dynasty was founded in 1368 and moved to expel foreign influences, the Franciscan mission disappeared.
+1368 年元朝灭亡、明朝建立以后，方济各会的传教工作就中断了。<br>
+After the Yuan dynasty fell and the Ming dynasty was founded in 1368, the Franciscan mission came to an end.
 
 ## 明末清初：利玛窦和耶稣会士 | Late Ming and early Qing: Matteo Ricci and the Jesuits
 

@@ -60,8 +60,8 @@ In 1873 she joined the Baptists' North China Mission and came to Dengzhou in Sha
 
 ## 平度的乡间 | Rural Pingdu
 
-1885 年，她离开登州，独自搬到平度的乡间。传记辞典说她是第一位尝试在地道的中国乡村条件下长期独立生活的美国女性。她学着当地人的样子穿衣、生活。<br>
-In 1885 she left Dengzhou and moved alone to the countryside of Pingdu. The Biographical Dictionary of Chinese Christianity calls her the first American woman to attempt sustained independent life under genuinely Chinese rural conditions. She dressed and lived as local people did.
+1885 年，她离开登州，独自搬到平度的乡间。传记辞典说她是第一位尝试在地道的中国生活条件下长期独立生活的美国女性。她学着当地人的样子穿衣、生活。<br>
+In 1885 she left Dengzhou and moved alone to the countryside of Pingdu. The Biographical Dictionary of Chinese Christianity calls her the first American woman to attempt sustained independent life under genuinely Chinese conditions. She dressed and lived as local people did.
 
 她在门口放一盘饼干，吸引孩子们来，再通过孩子认识他们的母亲。她写信说，她要挨家挨户，向那些从来没有听过救主名字的人讲说他。以赛亚说：“那报佳音，传平安，报好信，传救恩的……这人的脚登山何等佳美！”（赛 52:7）。<br>
 She set a plate of cookies at her door to draw the children, and through the children she met their mothers. She wrote that she went from house to house to tell of a Saviour to those who had never heard his name. Isaiah says, “How beautiful on the mountains are the feet of him who brings good news, who publishes peace, who brings good news, who proclaims salvation” (Isaiah 52:7).

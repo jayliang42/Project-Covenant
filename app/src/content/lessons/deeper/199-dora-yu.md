@@ -32,7 +32,7 @@ check:
       - { zh: "朝鲜（汉城）", en: "Korea (Seoul)" }
       - { zh: "日本（东京）", en: "Japan (Tokyo)" }
     answer: 1
-    explain: { zh: "她和美国监理会的女宣教士一同去了汉城，开办了一所女子学校。", en: "She went to Seoul with a woman missionary of the Southern Methodist Episcopal Church and founded a girls' school." }
+    explain: { zh: "她和美国监理会的女宣教士一同去了汉城，帮助开办了一所女子学校。", en: "She went to Seoul with a woman missionary of the Southern Methodist Episcopal Church and helped found a girls' school." }
   - q: { zh: "余慈度在上海创办的查经祷告处，后来发展成什么？", en: "What did the Bible study and prayer house she founded in Shanghai become?" }
     options:
       - { zh: "江湾圣经学校", en: "The Jiangwan Bible School" }
@@ -43,17 +43,21 @@ check:
 sources:
   - label: { zh: "余慈度（波士顿大学宣教史资料）", en: "Yu, Dora (Yu Cidu) (Boston University, History of Missiology)" }
     url: "https://www.bu.edu/missiology/2020/03/02/yu-dora-yu-cidu-1873-1931/"
+  - label: { zh: "余慈度（华人基督教史人物辞典）", en: "Yu Dora (Biographical Dictionary of Chinese Christianity)" }
+    url: "https://www.bdcconline.net/en/stories/yu-dora"
+    kind: reference
+    supports: { zh: "她和 Josephine Campbell 在汉城的工作；1927 年在开西大会的呼吁", en: "Her work with Josephine Campbell in Seoul; her appeal at Keswick in 1927" }
 ---
 
 ## 牧师的女儿，学医的女子 | A pastor's daughter who studied medicine
 
-余慈度 1873 年生在美国长老会差会的宣教区里。她的父亲原本是医生，后来进神学院，成了长老会的牧师。她大约五岁就进了长老会办的学校。1888 年，十五岁的她进苏州的医学校，1896 年毕业，是中国最早的女医学毕业生之一，毕业后在苏州的女子医学校工作。<br>
-Dora Yu was born in 1873 on an American Presbyterian mission compound. Her father had been a surgeon, later studied at a seminary, and became a Presbyterian pastor. She started at a Presbyterian day school at about five. In 1888, at fifteen, she entered medical school in Suzhou, graduating in 1896 as one of the first women medical graduates in China, and then worked at the Suzhou Women's Medical School.
+余慈度 1873 年生在美国长老会差会的宣教区里。她的父亲原本是医生，后来进神学院，成了长老会的牧师。她大约五岁就进了长老会办的学校。1888 年，十五岁的她进苏州的医学校，1896 年毕业，是这所学校最早的两位女毕业生之一，毕业后在苏州的女子医学校工作。<br>
+Dora Yu was born in 1873 on an American Presbyterian mission compound. Her father had been a surgeon, later studied at a seminary, and became a Presbyterian pastor. She started at a Presbyterian day school at about five. In 1888, at fifteen, she entered medical school in Suzhou, graduating in 1896 as one of the school's first two women graduates, and then worked at the Suzhou Women's Medical School.
 
 ## 去朝鲜宣教 | Mission to Korea
 
-1897 年 10 月，余慈度和美国监理会的女宣教士一同去了汉城。她在那里帮助开办了一所女子学校，又建了一座礼拜堂。中间她因为身体原因回国休养，后来又回去，直到 1903 年 10 月才离开朝鲜。<br>
-In October 1897 Dora Yu went to Seoul with a woman missionary of the Southern Methodist Episcopal Church. There she helped found a girls' school and built a chapel. She returned to China for a time because of her health, went back again, and finally left Korea in October 1903.
+1897 年 10 月，余慈度和美国监理会的女宣教士一同去了汉城。她在那里帮助开办了一所女子学校，又和这位同工一起建立了一座礼拜堂。中间她因为身体原因回国休养，后来又回去，直到 1903 年 10 月才离开朝鲜。<br>
+In October 1897 Dora Yu went to Seoul with a woman missionary of the Southern Methodist Episcopal Church. There she helped found a girls' school and, with this co-worker, established a chapel. She returned to China for a time because of her health, went back again, and finally left Korea in October 1903.
 
 “我又听见主的声音说”：“我可以差遣谁呢？谁肯为我们去呢？”“我说”：“我在这里，请差遣我！”（赛 6:8）。<br>
 “I heard the Lord's voice, saying,” “Whom shall I send, and who will go for us?” “Then I said,” “Here I am. Send me!” (Isaiah 6:8).
@@ -68,8 +72,8 @@ After returning to China, Dora Yu spent about four years preaching revival meeti
 
 ## 她的影响 | Her influence
 
-波士顿大学的资料说，余慈度的讲道影响了许多后来的传道人，其中包括计志文、石美玉和胡遵理。1925 年在上海的一次聚会中，据说有五十多位年轻信徒立志出去传福音。1927 年，她应邀到英国，在开西大会上作主要讲员，提醒教会要持守圣经的教导。她在 1929 年离开英国，1931 年春天在上海病逝。<br>
-The Boston University biography says her preaching influenced many later Christian workers, among them Andrew Gih, Mary Stone, and Jennie V. Hughes. At a gathering in Shanghai in 1925, more than fifty young believers reportedly committed themselves to mission work. In 1927 she was invited to England as a main speaker at the Keswick Convention, where she urged the church to hold fast to the teaching of Scripture. She left England in 1929 and died in Shanghai in the spring of 1931 after years of illness.
+波士顿大学的资料说，余慈度的讲道影响了许多后来的传道人，其中包括计志文、石美玉和胡遵理。1925 年在上海的一次聚会中，据说有五十多位年轻信徒立志出去传福音。1927 年，她应邀到英国，在开西大会上作主要讲员，呼吁西方教会不要再差派传讲自由派神学的宣教士到中国。她在 1929 年离开英国，多年患病以后，1931 年春天在上海去世。<br>
+The Boston University biography says her preaching influenced many later Christian workers, among them Andrew Gih, Mary Stone, and Jennie V. Hughes. At a gathering in Shanghai in 1925, more than fifty young believers reportedly committed themselves to mission work. In 1927 she was invited to England as a main speaker at the Keswick Convention, where she urged the Western church to stop sending missionaries who taught liberal theology to China. She left England in 1929 and died in Shanghai in the spring of 1931 after years of illness.
 
 约珥说：“我要将我的灵浇灌凡有血气的。你们的儿女要说预言”（珥 2:28）。在中国教会的早期，像余慈度这样的女性，也在传福音的工作上担任了重要的角色。<br>
 Joel says, “I will pour out my Spirit on all flesh; and your sons and your daughters will prophesy” (Joel 2:28). In the early Chinese church, women like Dora Yu also played an important part in spreading the gospel.

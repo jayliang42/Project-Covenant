@@ -82,8 +82,8 @@ It was a slow beginning. Jesus said, “unless a grain of wheat falls into the e
 
 ## 晚年 | Later years
 
-1826 年，马礼逊回到广州，此后又工作了八年，1834 年在广州去世。他留下的译本、字典和学校，被后来的宣教士和中国信徒继续使用和发展。<br>
-In 1826 Morrison returned to Guangzhou, where he worked for eight more years until his death there in 1834. The translation, dictionary, and college he left behind were taken up and developed by later missionaries and Chinese believers.
+1823 年，马礼逊回英国；1826 年，他回到广州，此后又工作了八年，1834 年在广州去世。他留下的译本、字典和学校，被后来的宣教士和中国信徒继续使用和发展。<br>
+In 1823 Morrison went back to Britain, and in 1826 he returned to Guangzhou, where he worked for eight more years until his death there in 1834. The translation, dictionary, and college he left behind were taken up and developed by later missionaries and Chinese believers.
 
 “中国教会的一段历史：1807–1949”一课介绍这段时期的全貌，“圣经怎样来到中文世界”一课讲中文圣经的历史，“梁发：刻字工人和第一位华人新教传道人”一课讲马礼逊身边的一位中国同工。<br>
 The lesson on the church in China from 1807 to 1949 gives the wider picture, the lesson on the Bible in Chinese tells the history of Chinese translations, and the lesson on Liang Fa introduces one of Morrison's Chinese co-workers.
