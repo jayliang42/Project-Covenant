@@ -8,6 +8,17 @@ summary:
   en: The tabernacle, built to the measurements in Exodus. Walk from the camp into the court, past the altar and through the veil to the ark.
 minutes: 8
 engine: tabernacle
+start:
+  zh: 走进去
+  en: Walk in
+above:
+  button:
+    zh: 俯瞰
+    en: From above
+  note:
+    zh: 院子长 100 肘、宽 50 肘，约 45 × 22.5 米。这里把顶盖拿掉了，点名字可以走过去。
+    en: The court is 100 × 50 cubits, about 45 × 22.5 m. The roof is lifted off here. Tap a name to go there.
+night: true
 stations:
 - id: camp
   name:

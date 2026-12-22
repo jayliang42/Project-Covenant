@@ -38,8 +38,8 @@ const { scene } = Astro.props;
     <header class="bar">
       <a class="pill" href={url('scenes/')} data-exit><Icon name="left" size={18} /><T zh="离开" en="Leave" /></a>
       <span class="grow"></span>
-      <button class="pill only-3d" type="button" id="night" aria-pressed="false"><span class="off"><T zh="入夜" en="Night" /></span><span class="on"><T zh="黄昏" en="Dusk" /></span></button>
-      <button class="pill only-3d" type="button" id="above" aria-pressed="false"><span class="off"><T zh="俯瞰" en="From above" /></span><span class="on"><T zh="返回" en="Back" /></span></button>
+      <button class="pill only-3d" type="button" hidden={!scene.night} id="night" aria-pressed="false"><span class="off"><T zh="入夜" en="Night" /></span><span class="on"><T zh="黄昏" en="Dusk" /></span></button>
+      <button class="pill only-3d" type="button" id="above" aria-pressed="false"><span class="off"><T zh={scene.above.button.zh} en={scene.above.button.en} /></span><span class="on"><T zh="返回" en="Back" /></span></button>
       <button class="pill has-3d" type="button" id="mode"><span class="to-text"><T zh="文字版" en="Text" /></span><span class="to-3d"><T zh="立体版" en="3D" /></span></button>
       <button class="pill" type="button" data-cycle-lang title="切换语言 / Switch language"><Icon name="lang" size={18} /><span data-lang-label>中文</span></button>
     </header>
@@ -48,7 +48,7 @@ const { scene } = Astro.props;
       <div class="intro">
         <h1><T zh={scene.title.zh} en={scene.title.en} /></h1>
         <p><T zh={scene.summary.zh} en={scene.summary.en} /></p>
-        <button class="go only-3d" type="button" id="start" disabled><span class="wait"><T zh="正在搭建……" en="Building…" /></span><span class="ready"><T zh="走进去" en="Walk in" /></span></button>
+        <button class="go only-3d" type="button" id="start" disabled><span class="wait"><T zh="正在搭建……" en="Building…" /></span><span class="ready"><T zh={scene.start.zh} en={scene.start.en} /></span></button>
         <p class="no3d" hidden><T zh="这台设备打不开立体场景，下面是文字版。" en="This device cannot show the 3D scene. The text version is below." /></p>
       </div>
       <section class="scene-card" aria-live="polite">
@@ -100,9 +100,9 @@ const { scene } = Astro.props;
     </div>
     <div class="labels">
       <svg aria-hidden="true"></svg>
-      {scene.stations.map((s, i) => <button type="button" data-label={s.id} data-goto={i} hidden><T zh={s.name.zh} en={s.name.en} /></button>)}
+      {scene.stations.map((s, i) => <button type="button" data-label={s.id} data-goto={i} hidden><T zh={s.place ? `${s.place.zh}：${s.name.zh}` : s.name.zh} en={s.place ? `${s.place.en}: ${s.name.en}` : s.name.en} /></button>)}
     </div>
-    <p class="above-note"><T zh="院子长 100 肘、宽 50 肘，约 45 × 22.5 米。这里把顶盖拿掉了，点名字可以走过去。" en="The court is 100 × 50 cubits, about 45 × 22.5 m. The roof is lifted off here. Tap a name to go there." /></p>
+    <p class="above-note"><T zh={scene.above.note.zh} en={scene.above.note.en} /></p>
     <div class="toast" role="status" aria-live="polite" data-toast></div>
     <script>
       import '../../scripts/app';

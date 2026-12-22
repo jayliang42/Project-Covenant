@@ -8,7 +8,7 @@ interface Props { link: { scene: any; index: number; station: any } }
 const { link } = Astro.props;
 ---
 <a class="scene-link" href={`${url(`scenes/${link.scene.slug}/`)}#${link.station.id}`}>
-  <span class="scene-thumb"><ScenePoster /></span>
+  <span class="scene-thumb"><ScenePoster slug={link.scene.slug} /></span>
   <span class="scene-copy">
     <strong><T zh={link.scene.title.zh} en={link.scene.title.en} /></strong>
     <small class="muted"><T zh={`立体场景，从“${link.station.name.zh}”开始看`} en={`3D scene, starting at: ${link.station.name.en}`} /></small>
