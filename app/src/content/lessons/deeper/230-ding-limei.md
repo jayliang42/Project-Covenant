@@ -15,6 +15,11 @@ sources:
   - label: { zh: "中国基督教人物传记辞典：丁立美（李亚丁著，英文）", en: "Biographical Dictionary of Chinese Christianity: Ding Limei (Yading Li)" }
     url: "https://www.bdcconline.net/en/stories/ding-limei-1/"
     kind: reference
+    supports: { zh: "丁立美的生平；传道团成立的年份这一页印作 1920 年，本课按其他资料写 1910 年", en: "Ding’s life; this page prints 1920 for the student band, and the lesson follows other sources in giving 1910" }
+  - label: { zh: "丁立美与中华基督教学生立志传道团（赵晓阳，《举目》）", en: "Zhao Xiaoyang, “Ding Limei and the Chinese Student Volunteer Movement for the Ministry” (Behold magazine, in Chinese)" }
+    url: "https://behold.oc.org/?p=2786"
+    kind: reference
+    supports: { zh: "传道团 1910 年 6 月 23 日在通州成立，丁立美任第一任干事", en: "The band was founded at Tongzhou on 23 June 1910, with Ding as its first travelling secretary" }
 scripture:
   - ref: 以赛亚书 6:8
     refEn: Isaiah 6:8
@@ -32,14 +37,14 @@ reflect:
 check:
   - q: { zh: "1900 年，丁立美经历了什么？", en: "What did Ding Limei go through in 1900?" }
     options:
-      - { zh: "被关押四十天，受了重刑", en: "Imprisoned forty days and beaten" }
+      - { zh: "被关押四十天，挨了棍打", en: "Imprisoned forty days and beaten with a rod" }
       - { zh: "被差到美国学习神学", en: "Sent to study theology in America" }
       - { zh: "被选为山东省议员", en: "Elected to the provincial assembly" }
     answer: 0
     explain: { zh: "据《中国基督教人物传记辞典》记载，他被关押四十天，挨了将近两百下棍打。", en: "According to the Biographical Dictionary of Chinese Christianity, he was imprisoned for forty days and beaten nearly two hundred blows with a rod." }
   - q: { zh: "丁立美晚年主要做什么？", en: "What was Ding Limei's main work in his later years?" }
     options:
-      - { zh: "在神学院和圣经学院培养传道人", en: "Training preachers in seminaries" }
+      - { zh: "在神学院和圣经学院培养传道人", en: "Training preachers in a seminary and a Bible college" }
       - { zh: "在全国各地的大学巡回布道", en: "Itinerant preaching at universities across the country" }
       - { zh: "在各地乡村开办学校和医院", en: "Running schools and clinics in villages across the country" }
     answer: 0
@@ -64,8 +69,8 @@ In 1898 Ding was ordained and preached across Shandong. During the Boxer events 
 1909 年，丁立美在山东的一所联合学院带领奋兴聚会，有一百多位青年决定献身传道。后来他在天津、通州、北京等地的学校讲道，又有两百多人作了同样的决定。以赛亚说：“我在这里，请差遣我！”（赛 6:8）。<br>
 In 1909 Ding led revival meetings at a union college in Shandong, and more than a hundred young men decided to enter the ministry. Later he preached at schools in Tianjin, Tongzhou, Beijing, and elsewhere, and more than two hundred others made the same decision. Isaiah said, “Here I am. Send me!” (Isaiah 6:8).
 
-他是青年会的第一位巡回干事。1918 年，他创办了一个在中国内地传福音的团体，并担任总干事。1920 年 6 月，华北学生大会成立了学生立志传道团，口号是“在这一代把福音传遍祖国和世界”。<br>
-He was the YMCA's first travelling secretary. In 1918 he founded an evangelistic society for inland China and served as its general secretary. In June 1920 the North China Student Conference formed a student volunteer evangelistic band, with the motto “The evangelization of our mother country and the world in this generation.”
+1910 年 6 月，华北学生大会成立了学生立志传道团，口号是“在这一代把福音传遍祖国和世界”。丁立美担任第一任巡回干事。这个团体后来附属于青年会。1918 年，他和别人一起创办了一个在中国内地传福音的团体，并担任总干事。<br>
+In June 1910 the North China Student Conference formed a student volunteer evangelistic band, with the motto “The evangelization of our mother country and the world in this generation.” Ding became its first travelling secretary. The band was later attached to the YMCA. In 1918 he and others founded an evangelistic society for inland China, and he served as its general secretary.
 
 ## 晚年：培养传道人 | Later years: training preachers
 
