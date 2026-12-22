@@ -102,6 +102,9 @@ Christians understand this in several ways, which can all be true at once. God's
 不信的人会说：祷告成了就归功于神，不成就说是神的旨意，这样的说法没法检验。这个批评有它的道理。基督徒相信祷告，根据的主要是耶稣的教导和他的复活。祷告的“成功率”没法统计，也不是他们相信的理由。<br>
 A sceptic will say that when prayer succeeds God gets the credit, and when it fails it is called God's will, so the claim cannot be tested. The criticism has some force. Christians trust prayer mainly on the ground of Jesus' teaching and his resurrection. The success rate of prayer cannot be counted, and it is not their reason for believing.
 
+耶稣和保罗所求的，也有没照着成就的。所以病没有好，不能说明祷告的人信心不够。生病的时候，祷告，也要照样看医生。<br>
+Jesus and Paul also asked for things that were not given. So an illness that does not heal is no proof that someone lacked faith. When you are ill, pray, and keep seeing your doctor.
+
 基督徒当中，对神今天多常用神迹回应祷告，也有不同的看法。五旬节派和灵恩派的教会期待神常常行神迹医治。另一些教会认为，神今天多半借着平常的途径回应，例如医生、药物和别人的帮助。两方都祷告，也都承认神可以照他的意思行事。<br>
 Among Christians there are also different views on how often God now answers prayer by miracle. Pentecostal and charismatic churches expect God to heal miraculously often. Other churches think God now answers mostly through ordinary means, such as doctors, medicine, and the help of other people. Both pray, and both grant that God may act as he wills.
 

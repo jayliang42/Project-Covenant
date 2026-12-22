@@ -39,14 +39,14 @@ check:
       - { zh: "我们若认罪，神必赦免，洗净一切不义", en: "If we confess, God forgives and cleanses us" }
       - { zh: "只有比较小的罪才可以被赦免", en: "Only the smaller sins can be forgiven" }
     answer: 1
-    explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。许多牧者指出，担心自己犯了不得赦免之罪的人，正因为还在乎，通常就不是那种情况。", en: "1 John 1:9: if we confess our sins, he is faithful and just to forgive us and cleanse us from all unrighteousness. Many pastors note that those who fear they have committed the unforgivable sin, because they still care, usually have not." }
+    explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。", en: "1 John 1:9: if we confess our sins, he is faithful and just to forgive us and cleanse us from all unrighteousness." }
   - q: { zh: "很多神学家怎样看一个担心自己犯了这罪的人？", en: "How do many theologians view someone who fears having committed this sin?" }
     options:
       - { zh: "他其实并没有犯这罪", en: "He has not in fact committed it" }
       - { zh: "他一定已经犯了这罪", en: "He must already have committed it" }
       - { zh: "他要先受洗才能知道", en: "He must be baptized first to find out" }
     answer: 0
-    explain: { zh: "这一课说，各种理解都认为这罪和持续、刚硬地拒绝神有关，以致人不再悔改。很多神学家因此认为，一个担心自己犯了这罪的人，其实并没有犯。", en: "The lesson says the various readings agree that this sin involves a lasting, hardened refusal of God, so that a person no longer repents. Many theologians therefore hold that someone worried about having committed it has not." }
+    explain: { zh: "这一课说，各种理解一般都认为，犯了这罪的人不再悔改。很多神学家因此认为，一个担心自己犯了这罪的人，其实并没有犯。", en: "The lesson says the various readings generally agree that a person who has committed this sin no longer repents. Many theologians therefore hold that someone worried about having committed it has not." }
 sources:
   - label: { zh: "加尔文《基督教要义》卷 3 第 3 章（英译，sacred-texts）", en: "Calvin, Institutes of the Christian Religion 3.3 (English translation, sacred-texts)" }
     url: "https://sacred-texts.com/chr/calvin/inst/inst056.htm"
@@ -75,8 +75,8 @@ These scribes knew that Jesus was driving out demons, and they called it the wor
 - **东正教**：有东正教作者把它描述为有意识地、刚硬地抵挡真理，以致拦阻了得赦免所需要的悔改。<br>
   **Eastern Orthodox**: an Orthodox writer describes it as conscious and hardened opposition to the truth, which blocks the repentance needed for forgiveness.
 
-这些理解有共同点：这罪和持续、刚硬地拒绝神有关，所以人不再悔改。很多神学家因此认为，一个担心自己犯了这罪的人，其实并没有犯。<br>
-These understandings share something: the sin involves persistent, hardened rejection of God, so that a person no longer repents. For this reason many theologians hold that someone who fears they have committed it has not.
+这些理解细节不同，但一般都认为，犯了这罪的人不再悔改。很多神学家因此认为，一个担心自己犯了这罪的人，其实并没有犯。<br>
+These understandings differ in detail, but generally agree that a person who has committed this sin no longer repents. For this reason many theologians hold that someone who fears they have committed it has not.
 
 ## 神一再应许赦免 | God's repeated promise of forgiveness
 
@@ -93,5 +93,5 @@ Hebrews 6:4-6 says that those “who were once enlightened ... and were made par
 
 ## 如果这个担心一直缠着你 | If this fear keeps haunting you
 
-有些人会反复出现难以摆脱的念头，例如突然冒出一句亵渎的话，然后非常害怕。这样的念头常常让人很痛苦。可以把它告诉神，也告诉一位可信任的牧者或成熟的信徒。如果这些念头和恐惧一直不停、影响你的生活，请寻求专业的帮助。<br>
-Some people experience recurring, hard-to-shake thoughts, such as a blasphemous phrase suddenly popping into their mind, followed by great fear. Such thoughts can be very distressing. Tell God about them, and tell a trusted pastor or mature believer. If the thoughts and fear keep returning and affect your daily life, please seek professional help.
+有些人会反复出现难以摆脱的念头，例如突然冒出一句亵渎的话，然后非常害怕。这样的念头常常让人很痛苦。自己不想要、却冒出来的念头，和文士故意的指控不同，有这样的念头不等于犯了这罪。可以把它告诉神，也告诉一位可信任的牧者或成熟的信徒。如果这些念头和恐惧一直不停、影响你的生活，请寻求专业的帮助。<br>
+Some people experience recurring, hard-to-shake thoughts, such as a blasphemous phrase suddenly popping into their mind, followed by great fear. Such thoughts can be very distressing. An unwanted thought that comes by itself is different from the scribes' deliberate accusation, and having one does not mean you have committed this sin. Tell God about them, and tell a trusted pastor or mature believer. If the thoughts and fear keep returning and affect your daily life, please seek professional help.

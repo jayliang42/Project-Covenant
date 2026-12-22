@@ -66,8 +66,8 @@ sources:
 
 ## 先承认这个问题很难 | First, the problem is real
 
-《申命记》和《约书亚记》记载，神吩咐以色列人进入迦南地，把一些城里的居民全部除灭。很多人读到这里很难受，信徒也一样。这个问题不该被轻轻带过。<br>
-Deuteronomy and Joshua record that God commanded Israel to enter Canaan and to destroy all the inhabitants of certain cities. Many people find this hard to read, believers included. The question should not be brushed aside.
+《申命记》和《约书亚记》记载，神吩咐以色列人进入迦南地，把一些城里的居民全部除灭，男女老少都在其中（书 6:21）。很多人读到这里很难受，信徒也一样。这个问题不该被轻轻带过。<br>
+Deuteronomy and Joshua record that God commanded Israel to enter Canaan and to destroy all the inhabitants of certain cities, men and women, young and old (Joshua 6:21). Many people find this hard to read, believers included. The question should not be brushed aside.
 
 下面先看经文自己提供了哪些说明，再看基督徒的几种理解。<br>
 Below we look first at what the text itself supplies, and then at the ways Christians understand it.
@@ -107,8 +107,8 @@ There are also people who reject the God of the Bible because of these texts. It
 各种理解在几点上是一致的。第一，这些命令只属于那个时间和地点，今天不适用。历史上有人引用这些经文为征服和屠杀辩护，这是对圣经的滥用。第二，新约没有给教会任何用武力传教的吩咐。第三，圣经从头到尾都说神会审判恶。如果世上的恶永远没有人追究，那并不是一个更好的世界。<br>
 The different understandings agree on several points. First, the commands belonged to that time and place and do not apply today. People in history have quoted these texts to defend conquest and massacre, and that was an abuse of the Bible. Second, the New Testament gives the church no instruction to spread the faith by force. Third, the Bible says from beginning to end that God will judge evil. A world in which evil is never called to account would not be a better world.
 
-基督徒还会指出一件事：圣经里审判落得最重的地方是十字架。按基督信仰，神的儿子在那里亲自为人的罪死了。这没有回答关于迦南的全部问题，但它说明了施行审判的是怎样的一位神。<br>
-Christians point to one more thing. The place in the Bible where judgment falls most heavily is the cross. According to the Christian faith, God's own Son died there for human sin. This does not answer every question about Canaan. It does show what kind of God it is who judges.
+基督徒还会指出一件事：圣经里审判落得最重的地方是十字架。按基督信仰，神的儿子在那里亲自为人的罪死了。这没有回答关于迦南的全部问题，经文也没有解释孩子为什么在其中，但它说明了施行审判的是怎样的一位神。<br>
+Christians point to one more thing. The place in the Bible where judgment falls most heavily is the cross. According to the Christian faith, God's own Son died there for human sin. This does not answer every question about Canaan, and the text does not explain why children were included. It does show what kind of God it is who judges.
 
 你不需要现在就接受其中任何一种理解。可以带着这个问题继续读，也可以找人一起讨论。<br>
 You do not need to accept any of these understandings now. You can keep reading with the question open, and you can talk it through with others.

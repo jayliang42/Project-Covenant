@@ -118,5 +118,5 @@ There are several responses to the evidential problem:
 - **“怀疑式有神论”**：我们看不出神的理由，不等于神没有理由。人的理解有限，神的理由可能超出我们的认识。普兰丁格说：“为什么认为，如果神有理由容许恶，有神论者会是第一个知道的人？”批评者回应说，一位完全慈爱的神，应当让他的理由更清楚一些。<br>
   **“Skeptical theism”**: Our not seeing God's reasons does not mean he has none. Human understanding is limited, and God's reasons may lie beyond it. Plantinga asks, “Why suppose that if God does have a reason for permitting evil, the theist would be the first to know?” Critics reply that a perfectly loving God would be expected to make his reasons clearer.
 
-这些讨论帮助人想清楚问题。但对正在受苦的人来说，最先需要的常常是有人陪伴，论证可以以后再说。约伯的朋友在开口讲道理以前，陪他坐了七天，那是他们做得最好的时候。<br>
-These discussions help people think the question through. But for someone in the middle of suffering, what is needed first is often company; argument can come later. Before Job's friends began to argue, they sat with him for seven days, and that was their best moment.
+这些讨论帮助人想清楚问题。但对正在受苦的人来说，最先需要的常常是有人陪伴，论证可以以后再说。约伯的朋友在开口讲道理以前，陪他坐了七天，那是他们做得最好的时候。如果你现在正在受苦，请找一位信任的人陪你。如果你有伤害自己的念头，请马上联系当地的紧急服务或危机热线。<br>
+These discussions help people think the question through. But for someone in the middle of suffering, what is needed first is often company; argument can come later. Before Job's friends began to argue, they sat with him for seven days, and that was their best moment. If you are suffering now, ask someone you trust to be with you. If you have thoughts of harming yourself, contact your local emergency services or a crisis line right away.

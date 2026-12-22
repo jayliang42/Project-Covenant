@@ -125,5 +125,8 @@ This is another common question, and Christians answer it differently.
 两种看法都同意一点，就是亚伯拉罕说的那句话：审判全地的主必行公义。没有人会受到不公平的对待。<br>
 Both views agree on the point Abraham made: the Judge of all the earth will do right. No one will be treated unfairly.
 
+如果你想到的是一位已经离世的亲人，没有人能替神宣判他的结局。你可以把他交托给公义又有怜悯的神，也可以找人说说你的难过。<br>
+If you are thinking of someone you have lost, no one can pronounce God's verdict on that person. You can entrust them to the God who is just and merciful, and you can talk with someone about your grief.
+
 对正在读这一课的人来说，更切身的问题是另一个：你已经听见了，你打算怎样回应？<br>
 For the person reading this lesson, a nearer question is this one: you have heard, and how will you respond?

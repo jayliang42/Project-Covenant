@@ -46,7 +46,7 @@ check:
       - { zh: "擦干以后就忘记，不必再提", en: "Wipes them away and forgets them" }
       - { zh: "等他不哭了才来听他祷告", en: "Waits until he stops crying before hearing him" }
     answer: 0
-    explain: { zh: "大卫在流亡中祷告：“求你把我眼泪装在你的皮袋里。这不都记在你册子上吗？”（诗 56:8）。这一课说，神也在乎人的眼泪这样的小事。", en: "David prayed in his wanderings that God puts his tears into his container, and asked whether they were not in God's book (Psalm 56:8). The lesson says God cares even about our tears." }
+    explain: { zh: "大卫在流亡中祷告：“求你把我眼泪装在你的皮袋里。这不都记在你册子上吗？”（诗 56:8）。这一课说，神也在乎人的眼泪。", en: "David prayed in his wanderings that God puts his tears into his container, and asked whether they were not in God's book (Psalm 56:8). The lesson says God cares even about our tears." }
 ---
 
 ## 人算什么？ | What is man?

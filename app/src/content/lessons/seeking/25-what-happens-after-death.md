@@ -31,13 +31,13 @@ reflect:
   - { zh: "想到死亡，你最担心的是什么？", en: "When you think about death, what worries you most?" }
   - { zh: "诗篇说“求你指教我们怎样数算自己的日子”。如果知道日子有限，你今天想怎样生活？", en: "The psalm prays, “teach us to count our days.” If you knew your days were limited, how would you want to live today?" }
 check:
-  - q: { zh: "保罗说“离世与基督同在”是怎样的？", en: "How does Paul describe departing to be with Christ?" }
+  - q: { zh: "保罗盼望与基督同在，他为什么说自己仍要活下去？", en: "Paul hopes to be with Christ. Why does he say he will go on living?" }
     options:
-      - { zh: "“好得无比的”", en: "“Far better”" }
-      - { zh: "可怕的", en: "Terrifying" }
-      - { zh: "没有意义的", en: "Meaningless" }
+      - { zh: "因为他活着，对腓立比的信徒有帮助", en: "Because his staying helps the believers in Philippi" }
+      - { zh: "因为他不相信死后能与基督同在", en: "Because he doubts he will be with Christ after death" }
+      - { zh: "因为他想先回大数老家去安度晚年", en: "Because he wants to retire to his home town, Tarsus" }
     answer: 0
-    explain: { zh: "保罗说：“我活着就是基督，我死了就有益处……情愿离世与基督同在，因为这是好得无比的”（腓 1:21-23）。", en: "Paul says, “to me to live is Christ, and to die is gain... having the desire to depart and be with Christ, which is far better” (Philippians 1:21-23)." }
+    explain: { zh: "保罗说，他活在世上对腓立比的信徒更要紧，所以他知道自己仍要留下，帮助他们在信心上长进、喜乐（腓 1:24-25）。他的盼望安慰面对死亡的人，也没有让他轻看活着的日子。", en: "Paul says that staying alive is more needful for the Philippians, so he knows he will remain, for their progress and joy in the faith (Philippians 1:24-25). His hope comforts people facing death, and it did not make him think little of his life here." }
   - q: { zh: "关于人死后到复活之前的状态，下面哪一项准确？", en: "Which statement about the state between death and resurrection is accurate?" }
     options:
       - { zh: "圣经教导人死后会立刻转世，在世上再活一次", en: "The Bible teaches people are reborn at once to live on earth again" }
@@ -75,8 +75,8 @@ Hebrews says Jesus shared our flesh and blood “that through death he might bri
 
 ## 死后到复活之前 | Between death and resurrection
 
-新约讲到信徒死后的几句话：耶稣对十字架上的强盗说：“今日你要同我在乐园里了”（路 23:43）。保罗说：“情愿离世与基督同在，因为这是好得无比的”（腓 1:23），又说“更愿意离开身体与主同住”（林后 5:8）。新约也常把信徒的死称为“睡了”（帖前 4:13）。<br>
-The New Testament says a few things about believers after death. Jesus told the thief on the cross, “today you will be with me in Paradise” (Luke 23:43). Paul says he desires “to depart and be with Christ, which is far better” (Philippians 1:23), and is “willing rather to be absent from the body and to be at home with the Lord” (2 Corinthians 5:8). The New Testament also often speaks of believers who have died as those who “have fallen asleep” (1 Thessalonians 4:13).
+新约讲到信徒死后的几句话：耶稣对十字架上的强盗说：“今日你要同我在乐园里了”（路 23:43）。保罗说：“情愿离世与基督同在，因为这是好得无比的”（腓 1:23），又说“更愿意离开身体与主同住”（林后 5:8）。他接着告诉腓立比人，他活着对他们更要紧，所以他要继续活下去（腓 1:24-25）。这些话安慰面对死亡的人，没有叫任何人去寻死。新约也常把信徒的死称为“睡了”（帖前 4:13）。<br>
+The New Testament says a few things about believers after death. Jesus told the thief on the cross, “today you will be with me in Paradise” (Luke 23:43). Paul says he desires “to depart and be with Christ, which is far better” (Philippians 1:23), and is “willing rather to be absent from the body and to be at home with the Lord” (2 Corinthians 5:8). He goes on to tell the Philippians that staying alive is more needful for them, and that he will remain (Philippians 1:24-25). These words comfort people facing death; they never tell anyone to seek it. The New Testament also often speaks of believers who have died as those who “have fallen asleep” (1 Thessalonians 4:13).
 
 这段时间的细节，圣经说得不多，各传统的理解不同：<br>
 Scripture says little about the details of this period, and the traditions understand it differently:
@@ -100,5 +100,5 @@ The Bible also says that judgment follows death (Hebrews 9:27). The lesson on he
 
 ## 怎样面对死亡 | Facing death
 
-基督徒也会为亲人的离世难过。耶稣在拉撒路的坟前也哭了。保罗说，信徒为睡了的人忧伤，但不“像那些没有指望的人一样”（帖前 4:13）。有盼望的哀伤，和没有盼望的哀伤，是不一样的。<br>
-Christians also grieve when loved ones die. Jesus wept at Lazarus' tomb. Paul says believers grieve for those who have fallen asleep, but not “like the rest, who have no hope” (1 Thessalonians 4:13). Grief with hope is different from grief without it.
+基督徒也会为亲人的离世难过。耶稣在拉撒路的坟前也哭了。保罗说，信徒为睡了的人忧伤，但不“像那些没有指望的人一样”（帖前 4:13）。有盼望的哀伤，和没有盼望的哀伤，是不一样的。如果你失去的亲人没有信，或者你不知道他信不信，你可以把他交托给神，不用替神下判断。请找信任的人陪你。如果你有伤害自己的念头，请马上联系当地的紧急服务或危机热线。<br>
+Christians also grieve when loved ones die. Jesus wept at Lazarus' tomb. Paul says believers grieve for those who have fallen asleep, but not “like the rest, who have no hope” (1 Thessalonians 4:13). Grief with hope is different from grief without it. If the person you lost did not believe, or you do not know, you can entrust them to God, and you do not have to judge in his place. Let someone you trust be with you. If you have thoughts of harming yourself, contact your local emergency services or a crisis line right away.

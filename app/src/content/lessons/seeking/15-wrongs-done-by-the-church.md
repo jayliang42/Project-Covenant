@@ -101,8 +101,8 @@ The standard by which these things are judged is Jesus' own teaching. He said to
 2000 年 3 月 12 日，教宗约翰·保禄二世在罗马主持了一次弥撒，为教会成员在历史上犯的罪公开求神赦免。祷文提到的过错有七类，包括为维护真理而使用不当的手段，破坏基督徒的合一，得罪以色列民，侵犯各民族的权利和文化，损害妇女的尊严。<br>
 On 12 March 2000 Pope John Paul II presided at a Mass in Rome at which he publicly asked God's pardon for sins committed in history by members of the church. The prayers covered seven categories of wrong, including the use of wrongful methods in the service of truth, damage to Christian unity, sins against the people of Israel, violations of the rights and cultures of peoples, and offences against the dignity of women.
 
-新教方面也有类似的例子。美南浸信会在 1995 年通过决议，谴责过去为奴隶制辩护的事，并为纵容种族主义道歉。<br>
-There are similar examples among Protestants. In 1995 the Southern Baptist Convention adopted a resolution that repudiated its past defence of slavery and apologised for condoning racism.
+新教方面也有类似的例子。美南浸信会在 1995 年通过决议，谴责历史上的奴隶制，并为纵容种族主义道歉。<br>
+There are similar examples among Protestants. In 1995 the Southern Baptist Convention adopted a resolution that repudiated the historic evil of slavery and apologised for condoning racism.
 
 ## 同一段历史的另一面 | The other side of the same history
 
@@ -120,5 +120,5 @@ The Bible never claims that believers are sinless. John says, “If we say that 
 所以，评价基督教是否可信，最后要看耶稣本人：他是谁，他说了什么，做了什么。信徒的失败是一个严肃的问题，但它是信徒的问题。<br>
 So the final test of whether Christianity can be believed is Jesus himself: who he is, what he said, and what he did. The failure of believers is a serious matter, and it is a matter about believers.
 
-如果你曾经被教会里的人伤害，你的愤怒是有道理的。耶稣对这样的事也发过怒。受到伤害不是你的错。侵害是罪，也是犯法的事，应当报告警方或儿童保护机构，不能只在教会内部处理。<br>
-If you have been hurt by people in the church, your anger is justified. Jesus was angry at such things too. What was done to you was not your fault. Abuse is a sin and a crime. It should be reported to the police or child-protection authorities, and never handled only inside the church.
+如果你曾经被教会里的人伤害，你的愤怒是有道理的。耶稣对这样的事也发过怒。受到伤害不是你的错。如果你现在有危险，请马上联系当地的紧急服务。你可以先找信任的人或专业的援助机构陪你，什么时候说、对谁说，由你决定。侵害是罪，也是犯法的事，教会不能只在内部处理；如果有孩子仍在危险中，请尽快报告警方或儿童保护机构。<br>
+If you have been hurt by people in the church, your anger is justified. Jesus was angry at such things too. What was done to you was not your fault. If you are in danger now, contact your local emergency services. You can first go to someone you trust or to a support service, and when and to whom you speak is yours to decide. Abuse is a sin and a crime, and a church must not handle it only on the inside. If a child is still at risk, please report it soon to the police or child-protection authorities.

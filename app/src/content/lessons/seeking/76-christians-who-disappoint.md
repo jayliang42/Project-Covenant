@@ -71,8 +71,8 @@ Some criticized Jesus for eating with tax collectors and sinners. Jesus said, �
 
 ## 如果你被伤害过 | If you have been hurt
 
-如果你曾在教会里被欺负、被控制，或受到身体上、性方面的伤害，那是错的，不是你的错，也不是神的心意。你可以离开不安全的环境，向信得过的人、专业的辅导，或在需要时向执法机构求助。神不会因为你保护自己而怪罪你。“在教会里受了伤怎么办？”和“保护孩子和弱势的人：让教会成为安全的地方”两课谈了这些事。<br>
-If you have been bullied, controlled, or physically or sexually harmed in a church, that was wrong; it was not your fault, and it is not God's will. You may leave an unsafe environment and seek help from people you trust, from professional counselors, or, when needed, from law enforcement. God does not blame you for protecting yourself. The lessons on being hurt in church and on keeping children and vulnerable people safe discuss these matters.
+如果你曾在教会里被欺负、被控制，或受到身体上、性方面的伤害，那是错的，不是你的错，也不是神的心意。如果你现在有危险，请马上联系当地的紧急服务。你可以离开不安全的环境，向信得过的人、专业的辅导，或在需要时向执法机构求助。神不会因为你保护自己而怪罪你。“在教会里受了伤怎么办？”和“保护孩子和弱势的人：让教会成为安全的地方”两课谈了这些事。<br>
+If you have been bullied, controlled, or physically or sexually harmed in a church, that was wrong; it was not your fault, and it is not God's will. If you are in danger now, contact your local emergency services right away. You may leave an unsafe environment and seek help from people you trust, from professional counselors, or, when needed, from law enforcement. God does not blame you for protecting yourself. The lessons on being hurt in church and on keeping children and vulnerable people safe discuss these matters.
 
 ## 你来看耶稣 | Come and see Jesus
 

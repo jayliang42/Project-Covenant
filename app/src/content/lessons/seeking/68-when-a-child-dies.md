@@ -61,8 +61,8 @@ No passage in Scripture answers in detail where children who die go, yet it show
 
 - 耶稣说：“让小孩子到我这里来，不要禁止他们；因为在神国的，正是这样的人。”然后他抱着小孩子，为他们祝福（可 10:14-16）。<br>
   Jesus said, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these,” and then took them in his arms and blessed them (Mark 10:14-16).
-- “你们在天上的父也是这样，不愿意这小子里失丧一个。”（太 18:14）。<br>
-  “Even so it is not the will of your Father who is in heaven that one of these little ones should perish” (Matthew 18:14).
+- “你们在天上的父也是这样，不愿意这小子里失丧一个。”（太 18:14）。这里讲的是像迷路的羊那样走失，没有说孩子不会死。许多基督徒从中看见，神看重每一个小的。<br>
+  “Even so it is not the will of your Father who is in heaven that one of these little ones should perish” (Matthew 18:14). This speaks of being lost like the straying sheep. It does not say that no child will die. Many Christians see in it how God values each little one.
 - 神像牧人，“用膀臂聚集羊羔抱在怀中”（赛 40:11）。<br>
   God is like a shepherd who “will gather the lambs in his arm, and carry them in his bosom” (Isaiah 40:11).
 - 亚伯拉罕说：“审判全地的主岂不行公义吗？”（创 18:25）。<br>
@@ -70,8 +70,8 @@ No passage in Scripture answers in detail where children who die go, yet it show
 
 ## 大卫的话 | David's words
 
-大卫的孩子病死以后，他说：“孩子死了，我何必禁食，我岂能使他返回呢？我必往他那里去，他却不能回我这里来。”（撒下 12:23）。许多基督徒从这句话得到安慰，认为大卫相信将来会与孩子再见；也有解经家认为这句话可能只是说他自己将来也会死。<br>
-After his child died, David said, “But now he is dead, why should I fast? Can I bring him back again? I will go to him, but he will not return to me” (2 Samuel 12:23). Many Christians find comfort here, reading it as David's hope of seeing his child again; some interpreters think it may simply mean that he too would one day die.
+大卫的孩子病死以后，他说：“孩子死了，我何必禁食，我岂能使他返回呢？我必往他那里去，他却不能回我这里来。”（撒下 12:23）。许多基督徒从这句话得到安慰，认为大卫相信将来会与孩子再见；也有解经家认为这句话可能只是说他自己将来也会死。这一章把那个孩子的死和大卫的罪连在一起，那是一件特定的事。请不要由此推论，你的孩子是因为你做错了什么才离世的。<br>
+After his child died, David said, “But now he is dead, why should I fast? Can I bring him back again? I will go to him, but he will not return to me” (2 Samuel 12:23). Many Christians find comfort here, reading it as David's hope of seeing his child again; some interpreters think it may simply mean that he too would one day die. That chapter ties this child's death to David's sin in one particular case. Please do not conclude from it that your child died because of something you did.
 
 ## 几种看法 | Several views
 
@@ -85,8 +85,8 @@ Christians express their understanding in different ways:
 - 也有传统说，可以把这些孩子交托给神的慈爱，怀着盼望。<br>
   Some traditions speak of entrusting these children to God's mercy with hope.
 
-这些看法的理由不同，但许多人都对神的怜悯怀着盼望。“地狱和审判：慈爱的神怎么会定人的罪？”一课和“从来没有听过福音的人会怎样？”一课讨论了相关的问题。<br>
-These views rest on different reasons, yet many share a hope in God's mercy. The lessons on hell and judgment and on those who never heard the gospel discuss related questions.
+这些看法的理由不同，但许多人都对神的怜悯怀着盼望。“从来没有听过福音的人会怎样？”一课讨论了相关的问题。<br>
+These views rest on different reasons, yet many share a hope in God's mercy. The lesson on those who never heard the gospel discusses a related question.
 
 ## 将来的盼望 | The hope to come
 

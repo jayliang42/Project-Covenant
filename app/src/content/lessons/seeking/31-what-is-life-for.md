@@ -110,8 +110,8 @@ Ecclesiastes does not tell people to abandon ordinary life. It says, “Eat your
 耶稣问：“人若赚得全世界，赔上自己的生命，有什么益处呢？”（太 16:26）。他也说：“我来了，是要叫羊得生命，并且得的更丰盛”（约 10:10）。基督信仰认为，人在认识造他的神以后，才找到活着的方向。<br>
 Jesus asked, “What will it profit a man, if he gains the whole world, and forfeits his life?” (Matthew 16:26). He also said, “I came that they may have life, and may have it abundantly” (John 10:10). The Christian faith holds that people find life's direction in knowing the God who made them.
 
-如果这些问题让你长期感到空虚、没有盼望，甚至不想活下去，请马上和信任的人谈，并寻求专业的帮助。<br>
-If these questions leave you feeling empty and hopeless for a long time, or even not wanting to live, please talk with someone you trust right away and seek professional help.
+如果这些问题让你长期感到空虚、没有盼望，甚至不想活下去，请马上和信任的人谈，并寻求专业的帮助。如果你有伤害自己的念头，请马上联系当地的紧急服务或危机热线。<br>
+If these questions leave you feeling empty and hopeless for a long time, or even not wanting to live, please talk with someone you trust right away and seek professional help. If you have thoughts of harming yourself, contact your local emergency services or a crisis line right away.
 
 “扎根成长”路径里的“形像主线”一课更详细地讲到神的形像。“工作和学业也是事奉”一课讲到日常工作的意义。<br>
 The lesson on the image thread in the Going deeper path looks at the image of God in more detail. The lesson on work and study discusses the meaning of everyday work.
