@@ -55,8 +55,14 @@ further:
 sources:
   - label: { zh: "书评：Burridge《福音书是什么？与希腊罗马传记的比较》（Bryn Mawr Classical Review）", en: "Review of Burridge, What Are the Gospels? A Comparison with Graeco-Roman Biography (Bryn Mawr Classical Review)" }
     url: "https://bmcr.brynmawr.edu/?p=24363"
-  - label: { zh: "符类福音问题（大英百科）", en: "The Synoptic problem (Encyclopaedia Britannica)" }
-    url: "https://britannica.com/topic/biblical-literature/The-Synoptic-problem"
+  - label: { zh: "Mark Goodacre《符类福音问题》（互联网档案馆全文）", en: "Mark Goodacre, The Synoptic Problem: A Way Through the Maze (full text, Internet Archive)" }
+    url: "https://archive.org/stream/synopticproblemw00good/synopticproblemw00good_djvu.txt"
+    kind: reference
+    supports: { zh: "第 1 章：两源说、Q、格利斯巴赫的看法，以及不需要 Q 的看法", en: "Chapter 1: the two-source theory, Q, the Griesbach theory, and the view that dispenses with Q" }
+  - label: { zh: "格利斯巴赫对符类福音问题的回答（剑桥大学出版社，章节摘要）", en: "Griesbach's answer to the Synoptic Question (Cambridge University Press, chapter summary)" }
+    url: "https://www.cambridge.org/core/books/j-j-griesbach-synoptic-and-text-critical-studies-17761976/griesbachs-answer-to-the-synoptic-question/E7E76CBA76236B1D1C785BBC5E9FFC23"
+    kind: reference
+    supports: { zh: "奥古斯丁的看法流行到格利斯巴赫的时候；1789–1790 年的论文", en: "Augustine's view prevailed down to Griesbach's time; the study of 1789–90" }
 ---
 
 ## 福音书是什么文体 | What kind of writing the Gospels are
@@ -64,8 +70,8 @@ sources:
 “福音”的意思是“好消息”。四卷福音书讲的是耶稣的言行、受死和复活。它们属于什么文体？学者 Richard Burridge 在 1992 年出版的研究里，把福音书和古代希腊罗马的传记（希腊文 bios，“生平”）比较，认为福音书就属于这种文体。<br>
 “Gospel” means “good news.” The four Gospels tell of Jesus' words and deeds, his death, and his resurrection. What kind of writing are they? In a study published in 1992, the scholar Richard Burridge compared the Gospels with ancient Graeco-Roman biographies (Greek bios, “life”) and concluded that the Gospels belong to that genre.
 
-古代传记和现代传记不同。它常常不交代人物的童年，也不一定按时间次序写；它把篇幅集中在人物的言行和死亡上，目的是让读者认识这个人，学他的样式。福音书用将近三分之一甚至更多的篇幅写耶稣最后一周，这和古代传记的写法相合。<br>
-Ancient biography differs from modern biography. It often says little about childhood and does not always follow chronological order. It gives its space to the person's words, deeds, and death, so that readers may know the person and follow his example. The Gospels devote a large share of their length, a third or more, to Jesus' last week, which fits the way ancient biographies were written.
+古代传记和现代传记不同。它常常不交代人物的童年，也不一定按时间次序写；它把篇幅集中在人物的言行和死亡上，目的是让读者认识这个人，学他的样式。福音书也用很多篇幅写耶稣最后的日子。我们按节数算了从耶稣进耶路撒冷到书末的部分，包括复活后的显现：太 21–28 章、可 11–16 章、约 12:12–21:25，各占全书三分之一以上；路 19:28–24:53 约占四分之一。Burridge 只算最后的晚餐、受审、受死和复活，前三卷各占 15% 到 19%，约翰福音占 20%。他指出，几部古代传记写主角最后的日子和死亡，所占的比例也相近。<br>
+Ancient biography differs from modern biography. It often says little about childhood and does not always follow chronological order. It gives its space to the person's words, deeds, and death, so that readers may know the person and follow his example. The Gospels also give much space to Jesus' last days. We counted the verses from his entry into Jerusalem to the end of each book, including the resurrection appearances. Matthew 21–28, Mark 11–16, and John 12:12–21:25 each take up more than a third of their book, and Luke 19:28–24:53 takes up about a quarter. Burridge counts only the Last Supper, trial, death, and resurrection: 15 to 19 percent of each of the first three Gospels and 20 percent of John. He notes that several ancient biographies give a similar share to their subject's last days and death.
 
 作者自己也说明了写作的目的。路加说他“从起头都详细考察了，就定意要按着次序写给你，使你知道所学之道都是确实的”（路 1:3-4）。约翰说：“记这些事要叫你们信耶稣是基督，是神的儿子”（约 20:31）。<br>
 The writers state their own purposes. Luke says that, “having traced the course of all things accurately from the first,” he wrote “in order... that you might know the certainty concerning the things in which you were instructed” (Luke 1:3-4). John says, “these are written, that you may believe that Jesus is the Christ, the Son of God” (John 20:31).
@@ -88,8 +94,8 @@ Matthew, Mark, and Luke can be set side by side and compared passage by passage,
 
 - **两源说**：现在多数学者认为马可福音最早，马太和路加都以马可福音为基础，另外还用了一份共同的耶稣语录来源，学者称为 Q（德文 Quelle，“来源”）。这份 Q 没有留下抄本，是从马太和路加的共同内容推出来的。<br>
   **The two-source hypothesis**: Most scholars today hold that Mark came first, that Matthew and Luke both built on Mark, and that they also used a shared source of Jesus' sayings, which scholars call Q (German Quelle, “source”). No manuscript of Q survives; it is inferred from what Matthew and Luke share.
-- **其他看法**：奥古斯丁认为马太最早，马可是马太的缩写；这个看法在 19 世纪以前占主流。1789 年格利斯巴赫（Griesbach）主张马可用了马太和路加。现代也有学者接受马可最早，但认为不需要 Q，路加直接用了马太。<br>
-  **Other views**: Augustine held that Matthew came first and that Mark abridged it; this view prevailed until the nineteenth century. In 1789 Griesbach argued that Mark used both Matthew and Luke. Some modern scholars accept that Mark came first but think Q is unnecessary, holding that Luke used Matthew directly.
+- **其他看法**：奥古斯丁认为马太最早，马可是马太的缩写；这个看法一直流行到 18 世纪后期格利斯巴赫（Griesbach）的时候。格利斯巴赫在 1789–1790 年发表论文，主张马可用了马太和路加。现代也有学者接受马可最早，但认为不需要 Q，路加直接用了马太。<br>
+  **Other views**: Augustine held that Matthew came first and that Mark abridged it; this view prevailed down to the time of Griesbach in the late eighteenth century. In a study published in 1789–90 Griesbach argued that Mark used both Matthew and Luke. Some modern scholars accept that Mark came first but think Q is unnecessary, holding that Luke used Matthew directly.
 
 不管哪一种看法，对一般读者的用处是一样的：同一件事在几卷书里写法不同，可以对照着读，看每位作者怎样安排材料，强调什么。<br>
 Whichever view is taken, the use for ordinary readers is the same: where an event is told differently in several Gospels, read the accounts side by side and notice how each writer arranges the material and what he stresses.

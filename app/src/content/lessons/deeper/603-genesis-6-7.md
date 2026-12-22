@@ -30,7 +30,7 @@ study:
     - { zh: "挪亚在别人看不懂的时候照神的话去做。你现在有没有一件神要你做、别人却不理解的事？", en: "Noah obeyed when others would not have understood. Is there something God is asking of you that others may not understand?" }
 hard:
   q: { zh: "6:1-4 说的“神的儿子们”和“伟人”是谁？", en: "Who are the “sons of God” and the Nephilim in 6:1-4?" }
-  a: { zh: "这是创世记里很难解的一段，主要有三种看法。第一种认为“神的儿子们”是天使或灵界的存在，和人的女子结合；一些古代犹太文献和早期教父这样理解，有人也把犹大书 6 节和彼得后书 2:4 联系起来。第二种认为他们是塞特的后代，和该隐一脉的女子通婚，信神的一脉被同化；奥古斯丁等许多人持这种看法。第三种认为他们是古代的君王或有权势的人，随意强取女子；古代近东的君王常被称为神的儿子。“伟人”（希伯来文 Nephilim）的意思也不确定，可能指巨人，也可能指有名的勇士。几种看法都同意这段的作用：说明在洪水以前，人越过神所定的界线，败坏不断扩大。", en: "This is one of the hardest passages in Genesis, with three main views. The first takes the “sons of God” to be angels or spiritual beings who united with human women; some ancient Jewish writings and early church fathers read it this way, and some link it with Jude 6 and 2 Peter 2:4. The second takes them to be descendants of Seth who married women from Cain's line, so that the God-fearing line was absorbed; Augustine and many others held this. The third takes them to be ancient kings or rulers who took women by force; ancient Near Eastern kings were often called sons of a god. The meaning of “Nephilim” is also uncertain: giants, or famous warriors. All the views agree on the passage's role: before the flood, people crossed the limits God set, and corruption kept spreading." }
+  a: { zh: "这是创世记里很难解的一段，主要有三种看法。第一种认为“神的儿子们”是天使或灵界的存在，和人的女子结合；一些古代犹太文献和早期教父这样理解，有人也把犹大书 6 节和彼得后书 2:4 联系起来。第二种认为他们是塞特的后代，和该隐一脉的女子通婚，信神的一脉被同化；奥古斯丁持这种看法。第三种认为他们是古代的君王或有权势的人，随意强取女子；古代近东有些君王被称为神的儿子。“伟人”（希伯来文 Nephilim）的意思也不确定，可能指巨人，也可能指有名的勇士。几种看法都同意这段的作用：说明在洪水以前，神所定的界线被越过，败坏不断扩大。", en: "This is one of the hardest passages in Genesis, with three main views. The first takes the “sons of God” to be angels or spiritual beings who united with human women; some ancient Jewish writings and early church fathers read it this way, and some link it with Jude 6 and 2 Peter 2:4. The second takes them to be descendants of Seth who married women from Cain's line, so that the God-fearing line was absorbed; Augustine held this. The third takes them to be ancient kings or rulers who took women by force; some ancient Near Eastern kings were called sons of a god. The meaning of “Nephilim” is also uncertain: giants, or famous warriors. All the views agree on the passage's role: before the flood, the limits God set were crossed, and corruption kept spreading." }
 check:
   - q: { zh: "耶和华看见人的心怎样（6:5）？", en: "What did Yahweh see about the human heart (6:5)?" }
     options:
@@ -62,6 +62,22 @@ check:
       - { zh: "水往上长，方舟漂起", en: "The waters rise and lift the ship" }
       - { zh: "天下的高山都淹没了", en: "All the high mountains are covered" }
     explain: { zh: "造方舟的吩咐在 6:14，进入方舟在 7:13–15，关门在 7:16，方舟漂起在 7:17，高山淹没在 7:19。", en: "The command to build is in 6:14, the entering in 7:13–15, the shutting in 7:16, the lifting in 7:17, and the mountains covered in 7:19." }
+sources:
+  - label: { zh: "《以诺一书》第 6–7 章，查尔斯英译（CCEL）", en: "1 Enoch 6–7, translated by R. H. Charles (CCEL)" }
+    url: "https://ccel.org/c/charles/otpseudepig/enoch/ENOCH_1.HTM"
+    kind: primary
+    supports: { zh: "一部古代犹太文献说，天使娶了人的女子", en: "An ancient Jewish writing says that angels took human wives" }
+  - label: { zh: "殉道者游斯丁《第二护教辞》第 5 章（New Advent）", en: "Justin Martyr, Second Apology, chapter 5 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/0127.htm"
+    kind: primary
+    supports: { zh: "一位早期教父说，天使和女子结合，生了儿女", en: "An early church father says that angels united with women and had children" }
+  - label: { zh: "奥古斯丁《上帝之城》第十五卷第 22–23 章（New Advent）", en: "Augustine, City of God, book 15, chapters 22–23 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/120115.htm"
+    kind: primary
+    supports: { zh: "奥古斯丁认为“神的儿子们”是塞特的后代，“人的女子”出自该隐一脉", en: "Augustine takes the sons of God to be Seth's descendants and the daughters of men to be from Cain's line" }
+  - label: { zh: "克莱恩〈神圣王权与创世记 6:1-4〉，《威斯敏斯特神学期刊》24:2（1962）", en: "Meredith G. Kline, “Divine Kingship and Genesis 6:1-4,” Westminster Theological Journal 24:2 (1962)" }
+    url: "https://meredithkline.com/files/articles/Divine-Kingship-and-Genesis-6_1-4.pdf"
+    supports: { zh: "第三种看法：“神的儿子们”是君王；古代近东有君王被称为神的儿子（第 191–192 页）", en: "The third view: the sons of God are kings; kings in the ancient Near East were called sons of gods (pp. 191–192)" }
 ---
 
 ## 神心中忧伤（6:1–8） | God grieved in his heart (6:1–8)

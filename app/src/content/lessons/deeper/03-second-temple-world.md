@@ -34,7 +34,7 @@ check:
       - { zh: "埃及、亚述、希腊化王朝、罗马", en: "Egypt, Assyria, the Hellenistic kingdoms, Rome" }
       - { zh: "波斯、希腊化王朝、哈斯摩尼、罗马", en: "Persia, the Hellenistic kingdoms, the Hasmoneans, Rome" }
     answer: 2
-    explain: { zh: "因为这几次政权更替，新约时代通行希腊文，犹太地既有犹太公会，又有罗马巡抚，百姓也迫切盼望弥赛亚来拯救。", en: "Because of these changes of rule, first-century Judea used Greek alongside Aramaic, had both a Jewish Sanhedrin and a Roman prefect, and longed for the Messiah to deliver it." }
+    explain: { zh: "波斯统治到主前 332 年，接着是希腊化王朝，然后是哈斯摩尼王朝，主前 63 年起是罗马。因为这几次政权更替，新约时代的犹太地除了亚兰文也用希腊文，既有犹太公会，又有罗马巡抚，许多百姓也盼望弥赛亚来拯救。", en: "Persia ruled until 332 BC, then the Hellenistic kingdoms, then the Hasmoneans, and Rome from 63 BC. Because of these changes of rule, first-century Judea used Greek alongside Aramaic and had both a Jewish Sanhedrin and a Roman prefect, and many people hoped for a Messiah to deliver them." }
   - q: { zh: "福音书里经常出现的“法利赛人”和“撒都该人”有什么主要差别？", en: "What was a key difference between the Pharisees and the Sadducees in the Gospels and Acts?" }
     options:
       - { zh: "撒都该人重视口传传统，法利赛人不重视", en: "Sadducees valued oral tradition; Pharisees did not" }

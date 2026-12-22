@@ -44,19 +44,19 @@ check:
 
 ## 里衣和外衣 | Tunic and cloak
 
-圣经里常说到两层衣服：贴身的“里衣”，和外面披的“外衣”。耶稣说：“有人想要告你，要拿你的里衣，连外衣也由他拿去”（太 5:40）。英文 WEB 译本在这里用 coat 和 cloak 来分别这两层。<br>
-The Bible often mentions two layers of clothing: an inner tunic and an outer cloak. Jesus said, “If anyone sues you to take away your coat, let him have your cloak also” (Matthew 5:40). The Chinese Union Version distinguishes the two as the inner garment and the outer garment.
+圣经里常说到两层衣服：贴身的“里衣”，和外面披的“外衣”。耶稣说：“有人想要告你，要拿你的里衣，连外衣也由他拿去”（太 5:40）。和合本把这两层译作“里衣”和“外衣”，英文 WEB 译本译作 coat 和 cloak。<br>
+The Bible often mentions two layers of clothing: an inner tunic and an outer cloak. Jesus said, “If anyone sues you to take away your coat, let him have your cloak also” (Matthew 5:40). The Chinese Union Version calls the two layers the inner garment and the outer garment; the WEB calls them coat and cloak.
 
 外衣白天穿，晚上也可以当被子盖。所以律法说：“你即或拿邻舍的衣服作当头，必在日落以先归还他；因他只有这一件当盖头，是他盖身的衣服，若是没有，他拿什么睡觉呢？”（出 22:26-27）。申命记也说，日落的时候要把当头还给穷人，“使他用那件衣服盖着睡觉”（申 24:13）。“借钱、欠债和利息：圣经怎样说”一课讲到这条律法。<br>
 The cloak was worn by day and could serve as a blanket at night. So the law says, “If you take your neighbor’s garment as collateral, you shall restore it to him before the sun goes down, for that is his only covering, it is his garment for his skin. What would he sleep in?” (Exodus 22:26-27). Deuteronomy also says to return the pledge to a poor man at sunset, “that he may sleep in his garment” (Deuteronomy 24:13). The lesson on borrowing, debt, and interest discusses this law.
 
 瞎子巴底买听见耶稣叫他，“就丢下衣服，跳起来，走到耶稣那里”（可 10:50）。对一个讨饭的人来说，外衣可能是他少有的家当之一。<br>
-When blind Bartimaeus heard Jesus calling him, “casting away his cloak, sprang up, and came to Jesus” (Mark 10:50). For a beggar, a cloak may have been one of his few possessions.
+When blind Bartimaeus heard Jesus calling him, he, “casting away his cloak, sprang up, and came to Jesus” (Mark 10:50). For a beggar, a cloak may have been one of his few possessions.
 
 ## 没有缝儿的里衣 | The seamless tunic
 
-耶稣被钉十字架以后，兵丁把他的衣服分成四份；“又拿他的里衣，这件里衣原来没有缝儿，是上下一片织成的”。他们不撕开，就拈阄决定归谁，应验了经上的话：“他们分了我的外衣，为我的里衣拈阄”（约 19:24）。这句话出自诗篇 22:18。<br>
-After Jesus was crucified, the soldiers divided his garments into four parts; “and also the coat. Now the coat was without seam, woven from the top throughout.” Rather than tear it, they cast lots for it, fulfilling the Scripture, “They parted my garments among them. For my cloak they cast lots” (John 19:24). The words come from Psalm 22:18.
+耶稣被钉十字架以后，兵丁把他的衣服分成四份；“又拿他的里衣，这件里衣原来没有缝儿，是上下一片织成的”。他们不撕开，就拈阄决定归谁，应验了经上的话：“他们分了我的外衣，为我的里衣拈阄”（约 19:23-24）。这句话出自诗篇 22:18。<br>
+After Jesus was crucified, the soldiers divided his garments into four parts; “and also the coat. Now the coat was without seam, woven from the top throughout.” Rather than tear it, they cast lots for it, fulfilling the Scripture, “They parted my garments among them. For my cloak they cast lots” (John 19:23-24). The words come from Psalm 22:18.
 
 ## 束上腰带 | Dressed for action
 
@@ -81,8 +81,8 @@ God told the Israelites “that they should make themselves fringes on the borde
 
 ## 鞋 | Sandals
 
-神在燃烧的荆棘中对摩西说：“当把你脚上的鞋脱下来，因为你所站之地是圣地”（出 3:5）。在路得记里，“这人就脱鞋给那人”，是确定交易的凭据（得 4:7）。施洗约翰说，他连弯腰给那位要来的解鞋带也不配（可 1:7）。解鞋带、洗脚，通常是仆人做的事（参撒上 25:41）；耶稣却亲自为门徒洗脚（约 13:4-5）。<br>
-At the burning bush God told Moses, “Take off your sandals, for the place you are standing on is holy ground” (Exodus 3:5). In Ruth, “a man took off his sandal, and gave it to his neighbor” to confirm a transaction (Ruth 4:7). John the Baptist said he was not worthy to stoop down and loosen the sandal strap of the one coming after him (Mark 1:7). Untying sandals and washing feet were usually servants' work (compare 1 Samuel 25:41); yet Jesus himself washed his disciples' feet (John 13:4-5).
+神在燃烧的荆棘中对摩西说：“当把你脚上的鞋脱下来，因为你所站之地是圣地”（出 3:5）。在路得记里，“这人就脱鞋给那人”，是确定交易的凭据（得 4:7）。施洗约翰说，他连弯腰给那位要来的解鞋带也不配（可 1:7）。他说这话，是把解鞋带看作低微的服事。洗脚也是仆人做的事（参撒上 25:41），耶稣却亲自为门徒洗脚（约 13:4-5）。<br>
+At the burning bush God told Moses, “Take off your sandals, for the place you are standing on is holy ground” (Exodus 3:5). In Ruth, “a man took off his sandal, and gave it to his neighbor” to confirm a transaction (Ruth 4:7). John the Baptist said he was not worthy to stoop down and loosen the sandal strap of the one coming after him (Mark 1:7). He spoke of untying sandals as a lowly service. Washing feet was also a servant's work (compare 1 Samuel 25:41), yet Jesus himself washed his disciples' feet (John 13:4-5).
 
 “衣服的主线：从无花果树叶到洁白的细麻衣”一课从整本圣经看衣服的象征意义。<br>
 The garment thread lesson traces the symbolic meaning of clothing through the whole Bible.

@@ -52,11 +52,15 @@ further:
 sources:
   - label: { zh: "Mikeal Parsons：比喻解释的历史和好撒马利亚人（贝勒大学）", en: "Mikeal Parsons on the history of parable interpretation and the Good Samaritan (Baylor University)" }
     url: "https://ifl.web.baylor.edu/sites/g/files/ecbvkj771/files/2023-02/parablesarticleparsons.pdf"
+  - label: { zh: "Chris Bruno：奥古斯丁怎样读好撒马利亚人的比喻（Bulletin of Ecclesial Theology 7.2，2020）", en: "Chris Bruno, St. Augustine's Good Neighbor (Bulletin of Ecclesial Theology 7.2, 2020)" }
+    url: "https://www.pastortheologians.com/s/Bruno72.pdf"
+    kind: reference
+    supports: { zh: "第 2–3 页引用奥古斯丁：落难的人是亚当，耶路撒冷是天上的城，客店是教会", en: "Pages 2–3 quote Augustine: the man is Adam, Jerusalem the heavenly city, the inn the church" }
 ---
 
 ## 耶稣为什么用比喻 | Why Jesus used parables
 
-马可说：“耶稣用许多这样的比喻，照他们所能听的，对他们讲道……没有人的时候，就把一切的道讲给门徒听”（可 4:33-34）。比喻用日常生活里的事：撒种、找羊、婚宴、雇工、借钱，让人一听就记住，又要人想一想才明白。耶稣也说，比喻会让一些人“看是看见，却不晓得”（可 4:12）。比喻既打开，也考验听的人的心。<br>
+马可说：“耶稣用许多这样的比喻，照他们所能听的，对他们讲道……没有人的时候，就把一切的道讲给门徒听”（可 4:33-34）。比喻用日常生活里的事：撒种、找羊、婚宴、雇工、借钱，让人一听就记住，又要人想一想才明白。耶稣也说，比喻会让一些人“看是看见，却不晓得”（可 4:12）。比喻让人明白真理，也考验听的人的心。<br>
 Mark says, “With many such parables he spoke the word to them, as they were able to hear it... but privately to his own disciples he explained everything” (Mark 4:33-34). Parables draw on everyday life: sowing, searching for sheep, wedding feasts, hiring workers, lending money. They are easy to remember and require thought to understand. Jesus also said parables would leave some “seeing they may see, and not perceive” (Mark 4:12). Parables both open up truth and test the hearer's heart.
 
 ## 读法的历史 | A history of reading

@@ -48,17 +48,23 @@ check:
 sources:
   - label: { zh: "稻草的书信？路德和雅各书（Themelios，The Gospel Coalition）", en: "The Epistle of Straw: Reflections on Luther and the Epistle of James (Themelios, The Gospel Coalition)" }
     url: "https://thegospelcoalition.org/themelios/article/the-epistle-of-straw-reflections-on-luther-and-the-epistle-of-james"
-  - label: { zh: "雅各书（大英百科）", en: "Letter of James (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Letter-of-James"
+  - label: { zh: "雅各书引言（新美国圣经，梵蒂冈网站）", en: "Introduction to James (New American Bible, Vatican website)" }
+    url: "https://www.vatican.va/archive/ENG0839/_P11U.HTM"
+    kind: reference
+    supports: { zh: "雅各死于 62 年；很多近期的解经者把这封信定在 90 至 100 年，以及他们的理由", en: "James's death in 62; many recent interpreters date the letter to 90 to 100, with their reasons" }
+  - label: { zh: "雅各书（Bible Gateway《圣经百科》）", en: "Epistle of James (Encyclopedia of the Bible, Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Epistle-James"
+    kind: reference
+    supports: { zh: "认为作者是主的兄弟雅各的人把它定在 62 年以前；有人认为它可能是新约最早的一卷", en: "Those who accept James the Lord's brother as author date it before 62; some hold it may be the earliest New Testament book" }
 ---
 
 ## 谁写的 | Who wrote it
 
-信的开头说是“神和主耶稣基督的仆人雅各”写给“散住十二个支派之人”的（雅 1:1）。新约里有好几个雅各。教会传统认为作者是“主的兄弟雅各”（加 1:19），他后来是耶路撒冷教会的领袖，在耶路撒冷会议上发言（徒 15:13）。持这个看法的学者常把它定在 40 年代到 60 年代初，是新约最早的书信之一。<br>
-The letter opens as from “James, a servant of God and of the Lord Jesus Christ,” to “the twelve tribes which are in the Dispersion” (James 1:1). There are several men named James in the New Testament. Church tradition identifies the author as “James, the Lord's brother” (Galatians 1:19), who later led the church in Jerusalem and spoke at the Jerusalem council (Acts 15:13). Scholars who hold this view often date it from the 40s to the early 60s, making it one of the earliest New Testament letters.
+信的开头说是“神和主耶稣基督的仆人雅各”写给“散住十二个支派之人”的（雅 1:1）。新约里有好几个雅各。教会传统认为作者是“主的兄弟雅各”（加 1:19），他后来是耶路撒冷教会的领袖，在耶路撒冷会议上发言（徒 15:13）。持这个看法的学者把它定在 62 年雅各去世以前。有些学者认为它早在 40 年代就写成了，如果是这样，它就是新约最早的书信之一。<br>
+The letter opens as from “James, a servant of God and of the Lord Jesus Christ,” to “the twelve tribes which are in the Dispersion” (James 1:1). There are several men named James in the New Testament. Church tradition identifies the author as “James, the Lord's brother” (Galatians 1:19), who later led the church in Jerusalem and spoke at the Jerusalem council (Acts 15:13). Scholars who hold this view date it before James's death in 62. Some think it was written as early as the 40s, and if so it is one of the earliest New Testament letters.
 
-大英百科介绍的另一种看法认为，它可能写于 1 世纪末，是后人借雅各的名字写的。学者对年代的看法差别很大。<br>
-Another view, summarised by Britannica, holds that it may have been written near the end of the first century under James's name. Scholars differ widely on its date.
+另一种看法认为，它写于 1 世纪末，大约 90 到 100 年之间，是后人借雅各的名字写的。理由之一是它的希腊文很好，另一个理由是它讨论行为的方式像是在回应保罗以后的争论。学者对年代的看法差别很大。<br>
+Another view holds that it was written near the end of the first century, about 90 to 100, by someone using James's name. One reason given is its excellent Greek. Another is that its discussion of works seems to respond to a debate later than Paul's own day. Scholars differ widely on its date.
 
 ## 内容 | Content
 
@@ -82,15 +88,15 @@ James resembles the Old Testament wisdom books and has much in common with the S
 
 ## 路德和“稻草的书信” | Luther and the “epistle of straw”
 
-1522 年，路德在德文新约的总序言里说，和约翰福音、保罗书信（特别是罗马书、加拉太书、以弗所书）、彼得前书相比，雅各书是“稻草的书信”。按 Themelios 一篇文章的分析，“稻草”借用的是林前 3 章的比喻，意思是它比较少直接讲福音，并不是说它没有价值。1537 年以后的德文圣经删去了这句话，但路德一直认为雅各书在称义的问题上和保罗不一致，把它排在新约的最后。他仍然在讲道中使用雅各书。<br>
-In 1522, in the general preface to his German New Testament, Luther said that compared with John's Gospel, Paul's letters (especially Romans, Galatians, and Ephesians), and 1 Peter, James was “an epistle of straw.” According to an article in Themelios, “straw” borrows the image of 1 Corinthians 3 and means that James says less directly about the gospel, not that it is worthless. The phrase was dropped from German Bibles after 1537, but Luther continued to think James at odds with Paul on justification and placed it at the end of the New Testament. He still preached from James.
+1522 年，路德在德文新约的总序言里说，和约翰福音、保罗书信（特别是罗马书、加拉太书、以弗所书）、彼得前书相比，雅各书是“稻草的书信”。按 Themelios 一篇文章的分析，“稻草”借用的是林前 3 章的比喻，意思是它比较少直接讲福音，并不是说它没有价值。1537 年以后的德文圣经删去了这句话，但路德一直认为雅各书在称义的问题上和保罗不一致，把它和希伯来书、犹大书、启示录一起排在新约的最后。他仍然在讲道中使用雅各书。<br>
+In 1522, in the general preface to his German New Testament, Luther said that compared with John's Gospel, Paul's letters (especially Romans, Galatians, and Ephesians), and 1 Peter, James was “an epistle of straw.” According to an article in Themelios, “straw” borrows the image of 1 Corinthians 3 and means that James says less directly about the gospel, not that it is worthless. The phrase was dropped from German Bibles after 1537, but Luther continued to think James at odds with Paul on justification and placed it with Hebrews, Jude, and Revelation at the end of the New Testament. He still preached from James.
 
 ## 雅各和保罗冲突吗 | Do James and Paul conflict?
 
 保罗说：“人称义是因着信，不在乎遵行律法”（罗 3:28）。雅各说：“人称义是因着行为，不是单因着信”（雅 2:24）。常见的解释有几层：<br>
 Paul says, “a man is justified by faith apart from the works of the law” (Romans 3:28). James says, “by works, a man is justified, and not only by faith” (James 2:24). Common explanations work on several levels:
 
-- **用词的意思不同**：改革宗常解释说，保罗讲的“称义”是神宣告人为义；雅各讲的是行为证明一个人的信心是真的。英国改教家丁道尔说：“信心使人在神面前称义，行为使人在世人面前称义。”<br>
+- **用词的意思不同**：改革宗常解释说，保罗讲的“称义”是神宣告人为义；雅各讲的是行为证明一个人的信心是真的。英国改教家丁道尔说：“唯独信心使人在神面前称义，照样，唯独行为使人在世人面前称义。”<br>
   **Different senses of the word**: Reformed interpreters often explain that Paul uses “justify” for God declaring a person righteous, while James uses it for works showing that a person's faith is real. The English Reformer William Tyndale put it this way: “as faith only justifieth before God, so do deeds only justify before the world.”
 - **反对的对象不同**：保罗反对的是靠守律法得救；雅各反对的是只在口头上说信、却没有行动的“信心”，连鬼魔也“信”（雅 2:19）。<br>
   **Different targets**: Paul opposes salvation by keeping the law; James opposes a “faith” that is only words without action, since even the demons “believe” (James 2:19).

@@ -53,24 +53,30 @@ further:
     path: Bible_Timeline/Key_Passages_Bilingual.md
     why: { zh: "登山宝训和大使命都在其中。", en: "Includes the Sermon on the Mount and the Great Commission." }
 sources:
-  - label: { zh: "马太福音的文学特点（Felix Just）", en: "The Gospel according to Matthew: literary features (Felix Just)" }
-    url: "https://catholic-resources.org/Bible/Matthew-LiteraryFeatures.htm"
+  - label: { zh: "马太福音（Robert J. Myles，《末世与千禧年运动批判词典》，2021）", en: "Gospel of Matthew (Robert J. Myles, Critical Dictionary of Apocalyptic and Millenarian Movements, 2021)" }
+    url: "https://www.cdamm.org/articles/matthews-gospel"
+    kind: reference
+    supports: { zh: "多数学者认为马太用了马可福音，写于 80 年代；安提阿是常见的看法；伊格那丢约在 110 年似乎提到它", en: "Most scholars think Matthew used Mark and date it to the 80s; Antioch is the favoured place; Ignatius appears to refer to it around 110" }
+  - label: { zh: "Muir Campbell Young，《马太的分裂》（格拉斯哥大学硕士论文，2018）", en: "Muir Campbell Young, The Matthean Split (MRes thesis, University of Glasgow, 2018)" }
+    url: "https://theses.gla.ac.uk/82354/1/2018YoungMC.Mres.pdf"
+    kind: reference
+    supports: { zh: "少数学者把马太福音定在 70 年以前；写作地点无法确定", en: "A minority of scholars date Matthew before 70; the place of writing cannot be known for certain" }
   - label: { zh: "关于福音书作者马太的教父传统（Michael Kok，The Bible and Interpretation）", en: "The patristic traditions about the evangelist Matthew (Michael Kok, The Bible and Interpretation)" }
     url: "https://bibleinterp.arizona.edu/articles/patristic-traditions-about-evangelist-matthew"
 ---
 
 ## 从家谱开始 | It begins with a genealogy
 
-新约第一句话是：“亚伯拉罕的后裔，大卫的子孙，耶稣基督的家谱”（太 1:1）。第一次读圣经的人常觉得家谱枯燥，但马太用它说明一件事：耶稣是神给亚伯拉罕和大卫的应许的继承人，旧约的故事在他身上接续下去。家谱里还提到四位女子：她玛、喇合、路得和“乌利亚的妻子”，其中几位是外邦人。<br>
-The first sentence of the New Testament reads, “The book of the genealogy of Jesus Christ, the son of David, the son of Abraham” (Matthew 1:1). First-time readers often find genealogies dull, but Matthew uses this one to make a point: Jesus is the heir of God's promises to Abraham and David, and the Old Testament story continues in him. The genealogy also names four women, Tamar, Rahab, Ruth, and “her who had been Uriah's wife,” several of them foreigners.
+新约第一句话是：“亚伯拉罕的后裔，大卫的子孙，耶稣基督的家谱”（太 1:1）。第一次读圣经的人常觉得家谱枯燥，但马太用它说明一件事：耶稣是神给亚伯拉罕和大卫的应许的继承人，旧约的故事在他身上接续下去。除了耶稣的母亲马利亚，家谱里还提到四位女子：她玛、喇合、路得和“乌利亚的妻子”，其中几位是外邦人。<br>
+The first sentence of the New Testament reads, “The book of the genealogy of Jesus Christ, the son of David, the son of Abraham” (Matthew 1:1). First-time readers often find genealogies dull, but Matthew uses this one to make a point: Jesus is the heir of God's promises to Abraham and David, and the Old Testament story continues in him. Besides Mary, Jesus' mother, the genealogy mentions four women: Tamar, Rahab, Ruth, and “her who had been Uriah's wife.” Several of them were foreigners.
 
 ## 作者和年代 | Author and date
 
 这卷书本身没有写作者的名字。教会传统认为作者是使徒马太，就是那位被耶稣呼召的税吏（太 9:9；马可福音 2:14 称他为利未）。2 世纪初的帕皮亚说：“马太用希伯来语编写了那些神谕，各人尽力去解释。”这句话由优西比乌的《教会史》保存下来。学者对这句话的意思争论很多：“希伯来语”是指语言，还是指犹太人的写法？“神谕”是指耶稣的话，还是指一部福音书？现存的希腊文马太福音看起来不像是从亚兰文翻译过来的。<br>
 The book does not name its author. Church tradition identifies him as the apostle Matthew, the tax collector whom Jesus called (Matthew 9:9; Mark 2:14 calls him Levi). Early in the second century Papias said, “Matthew composed the oracles in the Hebrew language and each person interpreted them as best he could.” The statement survives in Eusebius's Church History. Scholars debate what it means: does “Hebrew” refer to a language or to a Jewish style? Do the “oracles” mean Jesus' sayings or a Gospel? The Greek Matthew we have does not look like a translation from Aramaic.
 
-许多学者认为，马太福音在主后 70 年圣殿被毁以后写成，大约在 70 年代末或 80 年代，可能在叙利亚的安提阿。安提阿的伊格那丢（约卒于 110 年）很早就引用过它。也有学者把它定在 70 年以前。<br>
-Many scholars think Matthew was completed after the temple was destroyed in AD 70, probably in the late 70s or 80s, perhaps in Antioch in Syria. Ignatius of Antioch (died about 110) quotes it early. Other scholars date it before 70.
+多数学者认为马可福音先写成，马太用它作主要的材料之一。多数学者也认为，马太福音写于主后 70 年圣殿被毁以后，大约在 80 年代，可能在叙利亚的安提阿。安提阿主教伊格那丢约在 110 年写的信里，似乎已经提到这卷书。少数学者把它定在 70 年以前。<br>
+Most scholars think Mark was written first and that Matthew used it as one of his main sources. Most also think Matthew was written after the temple was destroyed in AD 70, probably in the 80s, perhaps in Antioch in Syria. Ignatius, bishop of Antioch, appears to refer to the book in his letters around 110. A minority of scholars date it before 70.
 
 ## 五大段讲论 | Five great discourses
 
@@ -90,8 +96,8 @@ Matthew gathers Jesus' teaching into five great discourses, each ending with a s
 
 ## “是要应验” | “That it might be fulfilled”
 
-马太十几次说某件事发生，“是要应验主借先知所说的话”（太 1:22 等），接着引用旧约。例如童女怀孕生子，“人要称他的名为以马内利”（太 1:23）。耶稣自己说：“莫想我来要废掉律法和先知。我来不是要废掉，乃是要成全”（太 5:17）。<br>
-More than a dozen times Matthew says something happened “that it might be fulfilled which was spoken by the Lord through the prophet” (Matthew 1:22 and elsewhere), followed by an Old Testament quotation. One example is the virgin's child: “They shall call his name Immanuel” (Matthew 1:23). Jesus himself says, “Don't think that I came to destroy the law or the prophets. I didn't come to destroy, but to fulfill” (Matthew 5:17).
+马太大约十次说某件事发生，“是要应验主借先知所说的话”（太 1:22 等），接着引用旧约。例如童女怀孕生子，“人要称他的名为以马内利”（太 1:23）。耶稣自己说：“莫想我来要废掉律法和先知。我来不是要废掉，乃是要成全”（太 5:17）。<br>
+About ten times Matthew says something happened “that it might be fulfilled which was spoken by the Lord through the prophet” (Matthew 1:22 and elsewhere), followed by an Old Testament quotation. One example is the virgin's child: “They shall call his name Immanuel” (Matthew 1:23). Jesus himself says, “Don't think that I came to destroy the law or the prophets. I didn't come to destroy, but to fulfill” (Matthew 5:17).
 
 马太说的“应验”不都是一句预言对一件事。有时是耶稣重演了以色列的经历，例如“我从埃及召出我的儿子来”（太 2:15）。“怎样读先知书”一课讲到了几种不同的“应验”。<br>
 Matthew's “fulfilment” is not always one prediction matched with one event. Sometimes Jesus relives Israel's experience, as in “Out of Egypt I called my son” (Matthew 2:15). The lesson on reading the prophets describes several kinds of fulfilment.

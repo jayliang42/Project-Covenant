@@ -33,7 +33,7 @@ check:
       - { zh: "手肘到中指尖的长度", en: "Elbow to fingertip" }
     answer: 2
     explain: { zh: "古代的肘长短不一，大约在 44 到 53 厘米之间。和合本在约翰福音 21:8 加了小字：“一肘约有今时尺半”。", en: "Ancient cubits varied, roughly 44 to 53 cm. The Chinese Union Version adds a note at John 21:8: one cubit is about a foot and a half in the Chinese measure of the time." }
-  - q: { zh: "以马忤斯离耶路撒冷“约有二十五里”，原文是多少？", en: "Emmaus was “sixty stadia” from Jerusalem. How does the Chinese Union Version express this?" }
+  - q: { zh: "以马忤斯离耶路撒冷“约有二十五里”，原文是多少？", en: "The Chinese Union Version says Emmaus was “about twenty-five li” from Jerusalem. What is the distance in the original?" }
     options:
       - { zh: "六十斯塔迪，约十一公里", en: "Sixty stadia, about eleven kilometers" }
       - { zh: "二十五罗马里，约三十七公里", en: "Twenty-five Roman miles, about 37 km" }
@@ -59,7 +59,7 @@ The most common Old Testament unit of length is the cubit, the distance from the
 知道这一点，几处经文就具体了：<br>
 Knowing this makes several passages concrete:
 
-- 方舟“长三百肘，宽五十肘，高三十肘”（创 6:15），大约长一百三四十米。<br>
+- 方舟“长三百肘，宽五十肘，高三十肘”（创 6:15），大约长 130 到 160 米。<br>
   The ark was “three hundred cubits, its width fifty cubits, and its height thirty cubits” (Genesis 6:15), roughly 130 to 160 metres long.
 - 歌利亚“身高六肘零一虎口”（撒上 17:4），按一肘约 45 厘米算，接近三米。“虎口”是张开手掌时拇指尖到小指尖的距离，大约半肘。<br>
   Goliath was “six cubits and a span” tall (1 Samuel 17:4), close to three metres if a cubit is about 45 cm. A span, the distance across an outstretched hand from thumb to little finger, was about half a cubit.
@@ -75,8 +75,8 @@ The New Testament often uses the Greek stadion, usually estimated at about 185 m
   Emmaus was “sixty stadia” from Jerusalem (Luke 24:13), about eleven kilometres. The two disciples walked there and hurried back to Jerusalem that same evening.
 - 门徒在加利利海上“约行了十里多路”（约 6:19），原文是二十五到三十斯塔迪，大约五公里。<br>
   The disciples had “rowed about twenty-five or thirty stadia” on the Sea of Galilee (John 6:19), about five kilometres.
-- 启示录里新耶路撒冷“共有四千里”（启 21:16），原文是一万二千斯塔迪。十二和一千都是启示录里常见的象征数字。<br>
-  The new Jerusalem measured “twelve thousand twelve stadia” (Revelation 21:16). Twelve and a thousand are both common symbolic numbers in Revelation.
+- 启示录里新耶路撒冷“共有四千里”（启 21:16），原文是一万二千斯塔迪（英文引用的 WEB 译本作一万二千零一十二）。十二和一千都是启示录里常见的象征数字。<br>
+  The new Jerusalem measured twelve thousand stadia, which the Chinese Union Version renders as four thousand li (Revelation 21:16; the World English Bible used here reads “twelve thousand twelve stadia”). Twelve and a thousand are both common symbolic numbers in Revelation.
 
 使徒行传说橄榄山离耶路撒冷“约有安息日可走的路程”（徒 1:12），这是犹太传统里安息日可以走的距离。耶稣说：“有人强逼你走一里路，你就同他走二里”（太 5:41），原文的“里”是罗马里。<br>
 Acts says the Mount of Olives was “a Sabbath day's journey” from Jerusalem (Acts 1:12), the distance Jewish tradition permitted on the Sabbath. Jesus said, “Whoever compels you to go one mile, go with him two” (Matthew 5:41), using the Roman mile.

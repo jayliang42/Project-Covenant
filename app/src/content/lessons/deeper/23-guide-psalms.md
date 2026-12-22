@@ -37,7 +37,7 @@ check:
       - { zh: "三卷，按作者分为大卫、亚萨、可拉", en: "Three books, by David, Asaph and Korah" }
       - { zh: "七卷，按节期在圣殿里使用", en: "Seven books, used for temple feasts" }
     answer: 0
-    explain: { zh: "五卷的分界在第 41、72、89、106 篇末尾。很多人认为，这是有意和摩西五经对应。", en: "The divisions fall at the end of Psalms 41, 72, 89, and 106. Many think this is meant to echo the five books of Moses." }
+    explain: { zh: "五卷的分界在第 41、72、89、106 篇末尾。有人认为这是有意和摩西五经对应，也有学者认为证据不足。", en: "The divisions fall at the end of Psalms 41, 72, 89, and 106. Some think this is meant to echo the five books of Moses, and other scholars find the evidence too thin." }
   - q: { zh: "新约引用最多的诗篇之一是 110 篇。它被用来说明什么？", en: "Psalm 110 is among the psalms most quoted in the New Testament. What is it used to show?" }
     options:
       - { zh: "耶稣是大卫的主，坐在神的右边", en: "Jesus is David's Lord, seated at God's right hand" }
@@ -53,8 +53,22 @@ further:
     path: Bible_Timeline/Prayers_in_the_Bible_Bilingual.md
     why: { zh: "很多圣经里的祷告就出自诗篇。", en: "Many of the Bible's prayers come from the Psalms." }
 sources:
-  - label: { zh: "《诗篇》导论（美国天主教主教团）", en: "Introduction to the Psalms (United States Conference of Catholic Bishops)" }
-    url: "https://bible.usccb.org/bible/psalms/0"
+  - label: { zh: "把诗篇当作一卷书来读（Themelios，The Gospel Coalition）", en: "Reading the Psalter as a Book (Themelios, The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/themelios/article/reading-the-psalter-as-a-book"
+    kind: reference
+    supports: { zh: "五卷和各卷末尾的颂赞，开头两篇的作用，以及五卷次序讲出的故事", en: "The five books and their doxologies, the role of Psalms 1–2, and the story told by the order of the books" }
+  - label: { zh: "诗篇作为合集：形成与编排（《阿斯伯里圣经注释》，Bible Gateway）", en: "The Psalter as a Collection: Development and Design (Asbury Bible Commentary, Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/asbury-bible-commentary/v-the-psalter-as-a-collection-development-and-design"
+    kind: reference
+    supports: { zh: "89 篇和第四卷的关系；认为五卷对应摩西五经的证据不足", en: "How Psalm 89 relates to Book IV; the view that evidence for an echo of the five books of Moses is lacking" }
+  - label: { zh: "东正教信仰：诗篇（美国东正教会）", en: "The Orthodox Faith: Psalms (Orthodox Church in America)" }
+    url: "https://oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/old-testament/psalms"
+    kind: reference
+    supports: { zh: "全部诗篇分成二十段，每周诵读一遍", en: "The whole Psalter in twenty sections, chanted each week" }
+  - label: { zh: "《公祷书》（1662）：诗篇诵读的次序（英国圣公会网站）", en: "The Book of Common Prayer (1662): The Order how the Psalter is appointed to be read (Church of England website)" }
+    url: "https://www.churchofengland.org/liturgy/book-of-common-prayer/order-how-psalter-appointed-be-read"
+    kind: primary
+    supports: { zh: "每月读完一遍诗篇", en: "The Psalter read through once every month" }
   - label: { zh: "重新认识咒诅诗（New Liturgical Movement）", en: "Rediscovering the Imprecatory Psalms (New Liturgical Movement)" }
     url: "https://www.newliturgicalmovement.org/2016/06/rediscovering-imprecatory-psalms.html"
 ---
@@ -99,8 +113,8 @@ The New Testament quotes the Psalms more than any other Old Testament book. Some
 
 ## 求神报应仇敌的诗 | Psalms that ask God to repay enemies
 
-有些诗篇求神惩罚仇敌，话说得很重。最常被提到的是 137 篇的结尾：“拿你的婴孩摔在磐石上的，那人便为有福”（诗 137:9）。这篇诗是被掳到巴比伦的人写的，他们亲眼见过耶路撒冷被毁。<br>
-Some psalms ask God to punish enemies in very strong words. The one most often mentioned is the end of Psalm 137: “Happy shall he be, who takes and dashes your little ones against the rock” (Psalm 137:9). It was written by exiles in Babylon who had seen Jerusalem destroyed.
+有些诗篇求神惩罚仇敌，话说得很重。最常被提到的是 137 篇的结尾：“拿你的婴孩摔在磐石上的，那人便为有福”（诗 137:9）。这篇诗说的是被掳到巴比伦的人的经历，也求神记念耶路撒冷遭难的日子（诗 137:1、7）。<br>
+Some psalms ask God to punish enemies in very strong words. The one most often mentioned is the end of Psalm 137: “Happy shall he be, who takes and dashes your little ones against the rock” (Psalm 137:9). It speaks for people exiled to Babylon, and it asks God to remember the day Jerusalem fell (Psalm 137:1, 7).
 
 信徒对这类诗有几种理解，它们常常同时被采用：<br>
 Believers understand such psalms in several ways, often holding more than one at once:
@@ -112,5 +126,5 @@ Believers understand such psalms in several ways, often holding more than one at
 - **要用耶稣的教导来读**：耶稣教导门徒爱仇敌、为逼迫他们的人祷告。很多信徒认为，基督徒可以借这些诗学会诚实地祷告，却不能把其中的咒诅当作自己对人的愿望。<br>
   **To be read in the light of Jesus' teaching**: Jesus taught his disciples to love their enemies and pray for their persecutors. Many believers hold that Christians can learn from these psalms to pray with candour without taking their curses as their own wishes toward others.
 
-礼仪传统的教会在公祷中如何使用这些经文，做法也不同。梵二会议以后修订的天主教《时辰祈祷》，按教宗保禄六世的决定，略去了三篇诗和另外十九篇诗里的部分经节，约 120 节。东正教和很多新教教会在诵读时保留全部诗篇。<br>
-Liturgical churches differ in how they use these texts in public prayer. In the Catholic Liturgy of the Hours revised after the Second Vatican Council, by decision of Pope Paul VI, three whole psalms and parts of nineteen others, about 120 verses in all, are left out. The Orthodox and many Protestant churches keep the whole Psalter in their reading.
+礼仪传统的教会在公祷中如何使用这些经文，做法也不同。梵二会议以后修订的天主教《时辰祈祷》，按教宗保禄六世的决定，略去了三篇诗和另外十九篇诗里的部分经节，约 120 节。东正教把全部诗篇分成二十段，在举行全部日课的修道院和教堂里每周诵读一遍。英国圣公会 1662 年的《公祷书》规定每月读完一遍诗篇。<br>
+Liturgical churches differ in how they use these texts in public prayer. In the Catholic Liturgy of the Hours revised after the Second Vatican Council, by decision of Pope Paul VI, three whole psalms and parts of nineteen others, about 120 verses in all, are left out. The Orthodox Church divides the whole Psalter into twenty sections, which are chanted each week in monasteries and churches that hold the full round of services. The Church of England's 1662 Book of Common Prayer orders the Psalter to be read through once every month.

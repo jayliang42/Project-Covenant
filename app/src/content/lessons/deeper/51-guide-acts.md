@@ -37,7 +37,7 @@ check:
       - { zh: "作者可能亲身参与了部分旅程", en: "The author may have taken part in the journeys" }
       - { zh: "作者是彼得，记的是自己的旅程", en: "The author was Peter recording his own travels" }
     answer: 1
-    explain: { zh: "2 世纪中期起，教会一致认为作者是医生路加。大英百科介绍的批判学者认为“我们”段落不一定表示作者是保罗的同伴。", en: "From the mid-second century the church held unanimously that the author was Luke the physician. Critical scholars summarised by Britannica argue that the “we” passages do not necessarily mean the author travelled with Paul." }
+    explain: { zh: "2 世纪中期起，教会一致认为作者是医生路加。也有学者认为“我们”可能是一种文学手法，不一定表示作者是保罗的同伴。", en: "From the mid-second century the church held unanimously that the author was Luke the physician. Some scholars think “we” may be a literary device and does not necessarily mean the author travelled with Paul." }
   - q: { zh: "读使徒行传时，为什么要分辨“描述”和“规定”？", en: "Why distinguish between describing and prescribing when reading Acts?" }
     options:
       - { zh: "书中记载的事件大多没有历史根据", en: "Most events it records lack historical basis" }
@@ -52,8 +52,18 @@ further:
 sources:
   - label: { zh: "使徒行传（Bible Gateway《圣经百科》）", en: "Acts of the Apostles (Encyclopedia of the Bible, Bible Gateway)" }
     url: "https://classic.biblegateway.com/resources/encyclopedia-of-the-bible/Acts-Apostles"
-  - label: { zh: "圣经文学：使徒行传（大英百科）", en: "Biblical literature: The Acts of the Apostles (Encyclopaedia Britannica)" }
-    url: "https://Www.Britannica.Com/topic/biblical-literature/The-Acts-of-the-Apostles"
+  - label: { zh: "使徒行传写于何时，为什么写（Joseph B. Tyson，亚利桑那大学 The Bible and Interpretation）", en: "When and Why Was the Acts of the Apostles Written? (Joseph B. Tyson, The Bible and Interpretation, University of Arizona)" }
+    url: "https://bibleinterp.arizona.edu/opeds/actapo358006"
+    kind: reference
+    supports: { zh: "早期、中期（约 80 至 90 年，多数学者）和晚期（约 110 至 120 年）三种年代，以及作者是不是保罗的同伴", en: "The early, intermediate (about 80 to 90, most scholars) and late (about 110 to 120) dates, and whether the author was Paul's companion" }
+  - label: { zh: "使徒行传 16 章及注释（新美国圣经，梵蒂冈网站）", en: "Acts 16 with notes (New American Bible, Vatican website)" }
+    url: "https://www.vatican.va/archive/ENG0839/__PYA.HTM"
+    kind: reference
+    supports: { zh: "学者争论“我们”是不是一种文学手法", en: "Scholars debate whether “we” is a literary device" }
+  - label: { zh: "使徒行传 15 章及注释（新美国圣经，梵蒂冈网站）", en: "Acts 15 with notes (New American Bible, Vatican website)" }
+    url: "https://www.vatican.va/archive/ENG0839/__PY9.HTM"
+    kind: reference
+    supports: { zh: "这些规定写给外邦信徒和犹太信徒同在的教会，所列的事犹太人特别厌恶", en: "The rules were for Gentile Christians in mixed communities and name practices especially abhorrent to Jews" }
 ---
 
 ## 下卷 | The second volume
@@ -65,8 +75,8 @@ Acts and Luke are both addressed to a man named Theophilus (Luke 1:3; Acts 1:1),
 
 - **传统看法**：从 2 世纪中期起，教会一致认为作者是“亲爱的医生路加”（西 4:14），保罗的同伴。书中有几段从“他们”改为“我们”（16:10-17；20:5-15；21:1-18；27:1–28:16），常被看作作者亲身同行的记录。有学者认为它写于 60 年代早期，因为全书结束时保罗还在罗马被软禁，没有提到他的死，也没有提到 64 年尼禄对基督徒的逼迫。<br>
   **Traditional view**: From the mid-second century the church held unanimously that the author was “Luke, the beloved physician” (Colossians 4:14), Paul's companion. Several passages shift from “they” to “we” (16:10-17; 20:5-15; 21:1-18; 27:1–28:16), often read as the author's own travel record. Some scholars date it to the early 60s, since the book ends with Paul under house arrest in Rome and mentions neither his death nor Nero's persecution of 64.
-- **另一种看法**：大英百科介绍的批判学者认为，使徒行传大约在路加福音（约 85 年）以后不久写成；“我们”段落可能只是古代游记常用的写法，不一定表示作者是保罗的同伴。<br>
-  **Another view**: Critical scholars summarised by Britannica date Acts shortly after Luke's Gospel (about 85), and suggest the “we” passages may be a style common in ancient travel accounts rather than proof that the author was Paul's companion.
+- **另一种看法**：今天研究使徒行传的学者大多把它定在 80 到 90 年之间，也有一些学者主张 2 世纪初。按这样的年代，作者比保罗晚一代，不大可能是他旅程的见证人。“我们”段落可能只是一种文学手法，学者对此仍有争论。<br>
+  **Another view**: Most scholars who write on Acts today date it between 80 and 90, and some argue for the early 2nd century. On such a date the author lived a generation after Paul and is unlikely to have witnessed his journeys. The “we” passages may be only a literary device, and scholars still debate this.
 
 ## 结构：从耶路撒冷到罗马 | Structure: from Jerusalem to Rome
 
@@ -80,13 +90,13 @@ Before ascending, Jesus said, “You will be witnesses to me in Jerusalem, in al
 - **直到地极（13–28 章）**：保罗的几次旅行，耶路撒冷会议，保罗被捕，最后到达罗马。<br>
   **To the ends of the earth (chapters 13–28)**: Paul's journeys, the Jerusalem council, Paul's arrest, and his arrival in Rome.
 
-书中常有总结的话，例如“神的道兴旺起来”（徒 6:7），标出一个阶段的结束。<br>
-Summary statements such as “The word of God increased” (Acts 6:7) mark the end of each stage.
+书中常有总结的话，例如“神的道兴旺起来”（徒 6:7），标出书中较小段落的结束。<br>
+Summary statements such as “The word of God increased” (Acts 6:7) mark the end of smaller sections within the book.
 
 ## 关键的转折：耶路撒冷会议 | A turning point: the Jerusalem council
 
-外邦人信了耶稣，要不要先受割礼、守摩西的律法？使徒和长老在耶路撒冷开会讨论。彼得说：“我们得救乃是因主耶稣的恩，和他们一样”（徒 15:11）。会议决定不把割礼加在外邦信徒身上，只请他们禁戒几样会妨碍和犹太信徒相交的事。<br>
-When Gentiles believed in Jesus, must they first be circumcised and keep the law of Moses? The apostles and elders met in Jerusalem to discuss it. Peter said, “we believe that we are saved through the grace of the Lord Jesus, just as they are” (Acts 15:11). The council decided not to impose circumcision on Gentile believers, asking them only to abstain from a few things that would hinder fellowship with Jewish believers.
+外邦人信了耶稣，要不要先受割礼、守摩西的律法？使徒和长老在耶路撒冷开会讨论。彼得说：“我们得救乃是因主耶稣的恩，和他们一样”（徒 15:11）。会议决定不把割礼加在外邦信徒身上，只请他们禁戒祭偶像的物、血、勒死的牲畜和奸淫（徒 15:29）。有些解经者认为，这封信是写给外邦信徒和犹太信徒同在的教会，信里提到的都是犹太人特别厌恶的事。新约别处也教导所有信徒远避淫行（林前 6:18）。<br>
+When Gentiles believed in Jesus, must they first be circumcised and keep the law of Moses? The apostles and elders met in Jerusalem to discuss it. Peter said, “we believe that we are saved through the grace of the Lord Jesus, just as they are” (Acts 15:11). The council decided not to impose circumcision on Gentile believers, asking them only to abstain from things sacrificed to idols, blood, things strangled, and sexual immorality (Acts 15:29). Some interpreters think the letter addressed churches where Gentile and Jewish believers lived together, and that it names things Jews found especially abhorrent. Elsewhere the New Testament teaches all believers to flee sexual immorality (1 Corinthians 6:18).
 
 ## 描述和规定 | Describing and prescribing
 

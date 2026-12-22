@@ -45,6 +45,10 @@ sources:
     url: "https://cojs.org/?p=25529"
     kind: reference
     supports: { zh: "1985 至 1986 年大旱，湖水退下，1986 年 1 月在泥里发现这条船", en: "A severe drought in 1985–86 lowered the lake, and the boat was found in the mud in January 1986" }
+  - label: { zh: "Israel Carmi，“加利利船有多老？”（圣经考古学会图书馆）", en: "Israel Carmi, “How Old Is the Galilee Boat?” (Biblical Archaeology Society Library)" }
+    url: "https://library.biblicalarchaeology.org/?p=9760"
+    kind: reference
+    supports: { zh: "从船身不同部位取了十份木头样品做碳十四测年，得出主前 40 年，前后误差 80 年", en: "Radiocarbon tests on ten wood samples from different parts of the boat gave 40 BC, plus or minus 80 years" }
   - label: { zh: "加利利海古船（维基百科）", en: "Sea of Galilee Boat (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat"
 ---
@@ -73,8 +77,8 @@ James and John were mending nets when they were called, a reminder that fisherme
 
 ## 整夜劳力 | Working all night
 
-福音书两次讲到门徒整夜打鱼，什么也没有打着。西门说：“夫子，我们整夜劳力，并没有打着什么”（路 5:5）。耶稣复活以后，彼得又说：“我打鱼去”，可是“那一夜并没有打着什么”（约 21:3）。<br>
-Twice the Gospels tell of the disciples fishing through the night and catching nothing. Simon said, “Master, we worked all night, and took nothing” (Luke 5:5). After the resurrection Peter said again, “I'm going fishing,” yet “That night, they caught nothing” (John 21:3).
+福音书两次讲到门徒整夜打鱼，什么也没有打着。西门说：“夫子，我们整夜劳力，并没有打着什么”（路 5:5）。耶稣复活以后，彼得说：“我打鱼去”，可是“那一夜并没有打着什么”（约 21:3）。<br>
+Twice the Gospels tell of the disciples fishing through the night and catching nothing. Simon said, “Master, we worked all night, and took nothing” (Luke 5:5). After the resurrection Peter said, “I'm going fishing,” yet “That night, they caught nothing” (John 21:3).
 
 两次都是耶稣一句话，鱼就多得拉不上来。第一次，“他们下了网，就圈住许多鱼，网险些裂开”，他们招呼另一只船上的同伴，“把鱼装满了两只船，甚至船要沉下去”（路 5:6-7）。第二次，网里“满了大鱼，共一百五十三条；鱼虽这样多，网却没有破”（约 21:11）。他们上岸的时候，耶稣已经预备好“炭火，上面有鱼，又有饼”（约 21:9）。<br>
 Both times a word from Jesus brought more fish than they could haul. The first time, “they caught a great multitude of fish, and their net was breaking”; they called their partners in the other boat, and “filled both boats, so that they began to sink” (Luke 5:6-7). The second time, the net was “full of one hundred fifty-three great fish. Even though there were so many, the net wasn't torn” (John 21:11). When they came ashore, Jesus had prepared “a fire of coals there, with fish and bread laid on it” (John 21:9).
@@ -89,8 +93,8 @@ Both times a word from Jesus brought more fish than they could haul. The first t
 1986 年，加利利海因干旱水位下降，基诺萨尔基布兹的两兄弟、渔夫摩西和尤瓦尔·卢凡，在西北岸的泥里发现了一只古代木船。船长大约 8.2 米，宽大约 2.3 米，保存下来的高度最多 1.3 米。船底平、吃水浅，可以由四个人划桨，也有桅杆可以挂帆。<br>
 In 1986, when drought lowered the Sea of Galilee, two fishermen brothers from Kibbutz Ginosar, Moshe and Yuval Lufan, found an ancient wooden boat in the mud on the north-west shore. It is about 8.2 metres long and 2.3 metres wide, with up to 1.3 metres of its height preserved. It had a flat, shallow hull, could be rowed by four oarsmen, and had a mast for a sail.
 
-船身主要用香柏木板，却混用了十种不同的木头，可能是木料短缺，或者修补过很多次。碳十四测年和船上的陶器、钉子显示，它大约是主前 50 年到主后 50 年的船。它经过多年的保护处理，现在在基诺萨尔的博物馆展出。<br>
-Its hull is built mainly of cedar planks, yet it contains ten different kinds of wood, which suggests a shortage of timber or many repairs. Radiocarbon dating, pottery, and nails point to a date between about 50 BC and AD 50. After years of conservation it is now displayed in a museum at Ginosar.
+船身主要用香柏木板，却混用了十种不同的木头，可能是木料短缺，或者修补过很多次。研究者用碳十四给船上的木头测年，推算这只船大约造于主前 40 年，前后误差 80 年。它经过多年的保护处理，现在在基诺萨尔的博物馆展出。<br>
+Its hull is built mainly of cedar planks, yet it contains ten different kinds of wood, which suggests a shortage of timber or many repairs. From radiocarbon tests on its wood, researchers estimated that it was built around 40 BC, plus or minus 80 years. After years of conservation it is now displayed in a museum at Ginosar.
 
 有人把它叫作“耶稣船”。除了年代相近，没有证据把这只船和耶稣或门徒连在一起。它让我们看到那个时代、那个地区的船大概是什么样子，福音书里的船也是这一类。<br>
 Some call it the “Jesus boat.” Apart from its date, no evidence links this boat to Jesus or his disciples. It shows the kind of boat used in that region and period, the same kind of boat that appears in the Gospels.

@@ -57,8 +57,8 @@ David also set apart the sons of Asaph, Heman, and Jeduthun “who were to proph
 
 ## 号角 | Trumpets
 
-号角在以色列的生活里有很多用处。耶利哥城下，“祭司也吹角。百姓听见角声，便大声呼喊，城墙就塌陷”（书 6:20）。神也吩咐：“在你们快乐的日子和节期，并月朔，献燔祭和平安祭，也要吹号，这都要在你们的神面前作为纪念”（民 10:10）。<br>
-Trumpets had many uses in Israel's life. At Jericho, “the priests blew the trumpets. When the people heard the sound of the trumpet, the people shouted with a great shout, and the wall fell down flat” (Joshua 6:20). God also commanded, “in the day of your gladness, and in your set feasts, and in the beginnings of your months, you shall blow the trumpets over your burnt offerings” (Numbers 10:10).
+号角在以色列的生活里有很多用处。耶利哥城下，“祭司也吹角。百姓听见角声，便大声呼喊，城墙就塌陷”（书 6:20）。神也吩咐：“在你们快乐的日子和节期，并月朔，献燔祭和平安祭，也要吹号，这都要在你们的神面前作为纪念”（民 10:10）。这是两种不同的号：耶利哥城下吹的是羊角（书 6:4），民数记 10 章讲的是银子做的号（民 10:2）。<br>
+Trumpets had many uses in Israel's life. At Jericho, “the priests blew the trumpets. When the people heard the sound of the trumpet, the people shouted with a great shout, and the wall fell down flat” (Joshua 6:20). God also commanded, “in the day of your gladness, and in your set feasts, and in the beginnings of your months, you shall blow the trumpets over your burnt offerings” (Numbers 10:10). These were two different instruments: the trumpets at Jericho were rams' horns (Joshua 6:4), and those in Numbers 10 were made of silver (Numbers 10:2).
 
 ## 声合为一 | As one sound
 
@@ -68,7 +68,7 @@ When Solomon brought the ark into the temple, “the trumpeters and singers were
 ## 新约里的歌唱 | Singing in the New Testament
 
 最后的晚餐以后，耶稣和门徒“唱了诗，就出来，往橄榄山去”（可 14:26）。保罗和西拉在腓立比的监里，“约在半夜，保罗和西拉祷告，唱诗赞美神，众囚犯也侧耳而听”（徒 16:25）。保罗劝信徒：“当用诗章、颂词、灵歌彼此对说，口唱心和地赞美主”（弗 5:19）。<br>
-After the Last Supper, Jesus and the disciples “had sung a hymn, they went out to the Mount of Olives” (Mark 14:26). In the Philippian jail, “about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them” (Acts 16:25). Paul urged believers to be “speaking to one another in psalms, hymns, and spiritual songs; singing and making melody in your heart to the Lord” (Ephesians 5:19).
+After the Last Supper, when Jesus and the disciples “had sung a hymn, they went out to the Mount of Olives” (Mark 14:26). In the Philippian jail, “about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them” (Acts 16:25). Paul urged believers to be “speaking to one another in psalms, hymns, and spiritual songs; singing and making melody in your heart to the Lord” (Ephesians 5:19).
 
 启示录里，天上的长老“各拿着琴”，在羔羊面前“唱新歌”（启 5:8-9）。圣经从开始到末了，都有歌唱。<br>
 In Revelation, the elders in heaven each have “a harp” and sing “a new song” before the Lamb (Revelation 5:8-9). From beginning to end, Scripture is full of song.

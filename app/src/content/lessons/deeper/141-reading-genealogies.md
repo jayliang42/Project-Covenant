@@ -47,6 +47,10 @@ sources:
     supports: { zh: "引用阿非利加努致亚里斯泰德的信：雅各娶了无子而死的兄弟希里的妻子，约瑟按血统是雅各的儿子，按律法是希里的儿子", en: "Quotes Africanus's letter to Aristides: Jacob married the widow of his childless brother Eli, so Joseph was Jacob's son by nature and Eli's by law" }
   - label: { zh: "耶稣的家谱（维基百科）", en: "Genealogy of Jesus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Genealogy_of_Jesus"
+  - label: { zh: "基督的家谱（《天主教百科全书》，New Advent）", en: "Genealogy of Christ (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/06410a.htm"
+    kind: reference
+    supports: { zh: "介绍路加记马利亚家谱的看法和不利于它的理由，提到 15 世纪末的安尼乌斯；也介绍阿非利加努的叔娶寡嫂解释", en: "Sets out the view that Luke gives Mary's genealogy and the considerations against it, mentions Annius of Viterbo in the late fifteenth century, and reports Africanus's levirate explanation" }
 ---
 
 ## 家谱有什么用处 | What genealogies were for
@@ -80,8 +84,8 @@ Luke places his genealogy after Jesus' baptism and before his ministry begins. �
 两份家谱在大卫以后很不一样：马太经过所罗门，路加经过大卫的另一个儿子拿单；约瑟的父亲，马太说是雅各（太 1:16），路加说是希里（路 3:23）。历史上有几种解释：<br>
 After David the two genealogies differ considerably: Matthew goes through Solomon, while Luke goes through another son of David, Nathan; Matthew names Joseph's father as Jacob (Matthew 1:16), and Luke names Heli (Luke 3:23). Several explanations have been offered:
 
-- **马利亚的家谱**：神学家中一种常见的解释是，路加记的是马利亚的家谱，希里是她的父亲；马太记的是约瑟的家谱。15 世纪末的安尼乌斯重新提出了这个看法。<br>
-  **Mary's line**: a common explanation among theologians is that Luke gives Mary's genealogy, with Heli as her father, while Matthew gives Joseph's. Annius of Viterbo revived this view in the late fifteenth century.
+- **马利亚的家谱**：神学家中一种常见的解释是，路加记的是马利亚的家谱，希里是她的父亲；马太记的是约瑟的家谱。15 世纪末的安尼乌斯重新提出了这个看法。不过路加福音 3:23 写的是约瑟的名字，没有提到马利亚，也有现代学者不接受这个解释。<br>
+  **Mary's line**: a common explanation among theologians is that Luke gives Mary's genealogy, with Heli as her father, while Matthew gives Joseph's. Annius of Viterbo revived this view in the late fifteenth century. Luke 3:23, however, names Joseph and does not mention Mary, and some modern scholars do not accept this explanation.
 - **叔娶寡嫂**：早期教会作者阿非利加努记载一个传统：约瑟是叔娶寡嫂所生的，所以他有一个亲生父亲和一个法律上的父亲。<br>
   **Levirate marriage**: the early Christian writer Julius Africanus reported a tradition that Joseph was born of a levirate marriage, so he had both a natural father and a legal father.
 

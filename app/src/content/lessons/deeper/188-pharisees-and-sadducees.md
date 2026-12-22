@@ -3,8 +3,8 @@ title:
   zh: "法利赛人和撒都该人：福音书里的几群人"
   en: "Pharisees and Sadducees: groups we meet in the Gospels"
 summary:
-  zh: "法利赛人、撒都该人、文士和奋锐党各是谁，相信什么。也提醒法利赛人在新约里并不都是反面人物。"
-  en: "Who the Pharisees, Sadducees, scribes and Zealots were, and what they believed. Also a reminder that not every Pharisee in the New Testament is a villain."
+  zh: "法利赛人、撒都该人和文士各是谁，相信什么。也提醒法利赛人在新约里并不都是反面人物。"
+  en: "Who the Pharisees, Sadducees and scribes were, and what they believed. Also a reminder that not every Pharisee in the New Testament is a villain."
 unit: background-people
 order: 3
 minutes: 7
@@ -33,13 +33,13 @@ check:
       - { zh: "复活，也没有天使和鬼魂", en: "The resurrection, angels and spirits" }
     answer: 2
     explain: { zh: "使徒行传 23:8 说：“撒都该人说没有复活，也没有天使和鬼魂；法利赛人却说两样都有。”保罗在公会前说自己因盼望死人复活受审，两派就争吵起来。撒都该人很看重摩西五经和圣殿。", en: "Acts 23:8: “For the Sadducees say that there is no resurrection, nor angel, nor spirit; but the Pharisees confess all of these.” When Paul said he was on trial for the hope of resurrection, the two parties quarreled. Sadducees valued the Torah and the temple." }
-  - q: { zh: "下面哪一位不是法利赛人？", en: "Which of these was not a Pharisee?" }
+  - q: { zh: "新约没有说下面哪一位是法利赛人？", en: "Which of these does the New Testament not call a Pharisee?" }
     options:
       - { zh: "尼哥底母", en: "Nicodemus" }
       - { zh: "迦玛列", en: "Gamaliel" }
       - { zh: "奋锐党的西门", en: "Simon the Zealot" }
     answer: 2
-    explain: { zh: "保罗（腓 3:5）和迦玛列（徒 5:34）都是法利赛人；西门被称为“奋锐党的”（路 6:15）。", en: "Paul (Philippians 3:5) and Gamaliel (Acts 5:34) were Pharisees; Simon was called “the Zealot” (Luke 6:15)." }
+    explain: { zh: "尼哥底母（约 3:1）和迦玛列（徒 5:34）都是法利赛人；西门被称为“奋锐党的”（路 6:15），新约没有说他是法利赛人。", en: "Nicodemus (John 3:1) and Gamaliel (Acts 5:34) were Pharisees; Simon was called “the Zealot” (Luke 6:15), and the New Testament does not say that he was a Pharisee." }
 sources:
   - label: { zh: "犹太教的派别（My Jewish Learning）", en: "Let's Talk About Sects (My Jewish Learning)" }
     url: "https://www.myjewishlearning.com/article/lets-talk-about-sects/"
@@ -52,8 +52,8 @@ The first-century Jewish historian Josephus described three “schools of though
 
 - **法利赛人**：认为口传的律法和成文的摩西律法一样有约束力。约瑟夫说，他们得到大众的支持。后来的拉比认为自己是法利赛人的继承者。<br>
   **Pharisees**: they held that the oral law was as binding as the written Torah. Josephus says they had the support of the masses. The later rabbis regarded themselves as the Pharisees' successors.
-- **撒都该人**：不接受法利赛人的口传律法，只以摩西五经为权威。约瑟夫说，他们得到富人的信任，却没有民众的追随。<br>
-  **Sadducees**: they did not accept the Pharisees' oral law and held only the Torah as authoritative. Josephus says they had the confidence of the wealthy but no popular following.
+- **撒都该人**：不接受法利赛人的口传律法，只以摩西五经为权威。他们也有自己的规条，但可能认为这些规条都要从五经推导出来。约瑟夫说，他们得到富人的信任，却没有民众的追随。<br>
+  **Sadducees**: they did not accept the Pharisees' oral law and held only the Torah as authoritative. They also had rules of their own, but may have held that these must all be derived from the Torah. Josephus says they had the confidence of the wealthy but no popular following.
 - **艾赛尼人**：总部似乎在昆兰，过类似修道的群体生活，财产公有。死海古卷让人对他们有更多了解。<br>
   **Essenes**: their headquarters seems to have been at Qumran, and they lived a monastic-type community life with property held in common. The Dead Sea Scrolls have shed more light on them.
 
@@ -68,7 +68,7 @@ The clearest difference in the New Testament concerns the resurrection. The Sadd
 法利赛人看重“古人的遗传”。马可解释说，他们“若不仔细洗手就不吃饭……还有好些别的规矩，他们历代拘守”。他们问耶稣：“你的门徒为什么不照古人的遗传，用俗手吃饭呢？”（可 7:3-5）。<br>
 The Pharisees valued “the tradition of the elders.” Mark explains that they “don't eat unless they wash their hands and forearms ... and there are many other things, which they have received to hold to.” They asked Jesus, “Why don't your disciples walk according to the tradition of the elders” (Mark 7:3-5).
 
-## 文士和奋锐党 | Scribes and Zealots
+## 文士和奋锐党的西门 | Scribes, and Simon the Zealot
 
 福音书常把“文士和法利赛人”放在一起。文士是研究和讲解律法的人。耶稣说：“文士和法利赛人坐在摩西的位上，凡他们所吩咐你们的，你们都要谨守遵行。但不要效法他们的行为；因为他们能说，不能行”（太 23:2-3）。<br>
 The Gospels often mention “scribes and Pharisees” together. Scribes were those who studied and taught the law. Jesus said, “The scribes and the Pharisees sat on Moses' seat. All things therefore whatever they tell you to observe, observe and do” (Matthew 23:2-3), and he warned against following their example, “for they say, and don't do.”

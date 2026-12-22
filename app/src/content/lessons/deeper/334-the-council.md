@@ -3,8 +3,8 @@ title:
   zh: "公会：审问耶稣和使徒的议会"
   en: "The council: the assembly that questioned Jesus and the apostles"
 summary:
-  zh: "大祭司、长老和文士组成的公会审问耶稣，又审问彼得、约翰、司提反和保罗。公会里有该亚法，也有尼哥底母和迦玛列。"
-  en: "The council of high priests, elders and scribes tried Jesus, then Peter, John, Stephen and Paul. It included Caiaphas, and also Nicodemus and Gamaliel."
+  zh: "祭司长、长老和文士组成的公会审问耶稣，又审问彼得、约翰、司提反和保罗。公会里有该亚法，也有尼哥底母和迦玛列。"
+  en: "The council of chief priests, elders and scribes tried Jesus, then Peter, John, Stephen and Paul. It included Caiaphas, and also Nicodemus and Gamaliel."
 unit: background-people
 order: 4
 minutes: 6
@@ -44,8 +44,8 @@ check:
 
 ## 公会是什么 | What the council was
 
-福音书里，公会由祭司长、长老和文士组成，由大祭司主持（可 14:53-55；路 22:66）。他们聚集商议，审问被控告的人。“法利赛人和撒都该人：福音书里的几群人”一课介绍了这些群体，保罗在公会里也指出，里面有撒都该人，也有法利赛人（徒 23:6）。<br>
-In the Gospels the council was made up of chief priests, elders, and scribes, with the high priest presiding (Mark 14:53-55; Luke 22:66). They gathered to deliberate and to question those accused. The lesson on Pharisees and Sadducees introduces these groups; Paul himself pointed out in the council that some members were Sadducees and others Pharisees (Acts 23:6).
+福音书里，公会由祭司长、长老和文士组成，由大祭司主持（可 14:53-55；路 22:66）。他们聚集商议，审问被控告的人。“法利赛人和撒都该人：福音书里的几群人”一课介绍了撒都该人和法利赛人。保罗在公会受审时，看出里面两派的人都有（徒 23:6）。<br>
+In the Gospels the council was made up of chief priests, elders, and scribes, with the high priest presiding (Mark 14:53-55; Luke 22:66). They gathered to deliberate and to question those accused. The lesson on Pharisees and Sadducees introduces the Pharisees and the Sadducees. When Paul stood before the council, he saw that it included members of both groups (Acts 23:6).
 
 ## 该亚法的主张 | Caiaphas's proposal
 
@@ -64,8 +64,8 @@ Not every member was the same. Nicodemus was “a ruler of the Jews” (John 3:1
 
 ## 使徒在公会面前 | The apostles before the council
 
-后来，彼得和约翰被带到公会，大祭司亚那和该亚法都在场（徒 4:5-6）。公会禁止他们奉耶稣的名讲论，他们回答：“顺从神，不顺从人，是应当的。”（徒 5:29）。教法师迦玛列劝公会：“他们所谋的、所行的，若是出于人，必要败坏；若是出于神，你们就不能败坏他们，恐怕你们倒是攻击神了。”（徒 5:38-39）。“美门口的瘸腿人：“只把我所有的给你””一课讲了使徒第一次被带到公会的事。<br>
-Later Peter and John were brought before the council, with Annas the high priest and Caiaphas present (Acts 4:5-6). Forbidden to teach in Jesus' name, the apostles answered, “We must obey God rather than men” (Acts 5:29). The teacher of the law Gamaliel advised the council, “For if this counsel or this work is of men, it will be overthrown. But if it is of God, you will not be able to overthrow it, and you would be found even to be fighting against God!” (Acts 5:38-39). The lesson on the lame man at the Beautiful Gate tells of the apostles' first appearance before the council.
+后来，彼得和约翰被带到公会，大祭司亚那和该亚法都在场（徒 4:5-6）。公会禁止他们奉耶稣的名讲论（徒 4:18）。后来使徒再次被带到公会，他们回答：“顺从神，不顺从人，是应当的。”（徒 5:29）。教法师迦玛列劝公会：“他们所谋的、所行的，若是出于人，必要败坏；若是出于神，你们就不能败坏他们，恐怕你们倒是攻击神了。”（徒 5:38-39）。“美门口的瘸腿人：“只把我所有的给你””一课讲了使徒第一次被带到公会的事。<br>
+Later Peter and John were brought before the council, with Annas the high priest and Caiaphas present (Acts 4:5-6). The council forbade them to teach in Jesus' name (Acts 4:18). When the apostles were brought before the council again, they answered, “We must obey God rather than men” (Acts 5:29). The teacher of the law Gamaliel advised the council, “For if this counsel or this work is of men, it will be overthrown. But if it is of God, you will not be able to overthrow it, and you would be found even to be fighting against God!” (Acts 5:38-39). The lesson on the lame man at the Beautiful Gate tells of the apostles' first appearance before the council.
 
 司提反也在公会面前讲道，最后被人用石头打死（徒 6:12–7:60）；保罗被捕以后，也在公会面前为自己辩护（徒 23:1-10）。“司提反和腓利：福音走出耶路撒冷”一课讲了司提反。<br>
 Stephen also spoke before the council and was then stoned (Acts 6:12–7:60); after his arrest Paul too defended himself before the council (Acts 23:1-10). The lesson on Stephen and Philip tells Stephen's story.
