@@ -39,7 +39,7 @@ check:
       - { zh: "看园的", en: "The gardener" }
       - { zh: "约瑟的仆人", en: "Joseph's servant" }
     answer: 1
-    explain: { zh: "马利亚转身看见耶稣，却不知道是耶稣，“以为是看园的”（约 20:15）。直到耶稣叫她的名字“马利亚”，她才认出来。从伊甸园到复活的园子，新的创造开始了。", en: "Mary turned and saw Jesus but did not know him, “supposing him to be the gardener” (John 20:15), until he called her name. From Eden's garden to the resurrection garden, new creation begins." }
+    explain: { zh: "马利亚转身看见耶稣，却不知道是耶稣，“以为是看园的”（约 20:15）。直到耶稣叫她的名字“马利亚”，她才认出来。", en: "Mary turned and saw Jesus but did not know him, “supposing him to be the gardener” (John 20:15), until he called her name." }
 ---
 
 ## 伊甸园 | The garden of Eden
@@ -64,8 +64,8 @@ After the Last Supper, “he went out with his disciples over the brook Kidron, 
 
 ## 坟墓所在的园子 | The garden of the tomb
 
-“在耶稣钉十字架的地方有一个园子，园子里有一座新坟墓，是从来没有葬过人的。”（约 19:41）。复活的早晨，马利亚在坟墓外面哭，看见耶稣，却“以为是看园的”（约 20:15）。有些读者注意到，约翰在这里让人想起伊甸园；复活的耶稣在园子里开始了新的创造。“约翰福音（四）：成了！我的主，我的神！你跟从我吧！（18–21 章）”一课读了这一段。<br>
-“Now in the place where he was crucified there was a garden. In the garden was a new tomb in which no man had ever yet been laid” (John 19:41). On resurrection morning Mary wept outside the tomb, saw Jesus, and was “supposing him to be the gardener” (John 20:15). Some readers notice that John here recalls Eden: in a garden, the risen Jesus begins the new creation. The lesson on John, part 4, reads this passage.
+“在耶稣钉十字架的地方有一个园子，园子里有一座新坟墓，是从来没有葬过人的。”（约 19:41）。复活的早晨，马利亚在坟墓外面哭，看见耶稣，却“以为是看园的”（约 20:15）。有些读者认为，约翰在这里让人想起伊甸园，复活的耶稣在园子里开始了新的创造；约翰没有明说。“约翰福音（四）：成了！我的主，我的神！你跟从我吧！（18–21 章）”一课读了这一段。<br>
+“Now in the place where he was crucified there was a garden. In the garden was a new tomb in which no man had ever yet been laid” (John 19:41). On resurrection morning Mary wept outside the tomb, saw Jesus, and was “supposing him to be the gardener” (John 20:15). Some readers think that John recalls Eden here, and that the risen Jesus begins the new creation in a garden; John does not say so. The lesson on John, part 4, reads this passage.
 
 ## 城里的河和生命树 | The river and the tree in the city
 

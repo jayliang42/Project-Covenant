@@ -39,7 +39,7 @@ check:
       - { zh: "只给能干的门徒负", en: "Only for capable disciples" }
       - { zh: "是容易的，担子是轻省的", en: "Easy, and his burden light" }
     answer: 2
-    explain: { zh: "耶稣说：“凡劳苦担重担的人可以到我这里来……你们当负我的轭，学我的样式……因为我的轭是容易的，我的担子是轻省的”（太 11:28-30）。跟随他仍要负轭，却是和他一同负。", en: "Jesus said, “Come to me, all you who labor and are heavily burdened... Take my yoke upon you and learn from me... For my yoke is easy, and my burden is light” (Matthew 11:28-30). Following him still means a yoke, but one shared with him." }
+    explain: { zh: "耶稣说：“凡劳苦担重担的人可以到我这里来……你们当负我的轭，学我的样式……因为我的轭是容易的，我的担子是轻省的”（太 11:28-30）。跟随他仍要负轭，他说他的轭是容易的。", en: "Jesus said, “Come to me, all you who labor and are heavily burdened... Take my yoke upon you and learn from me... For my yoke is easy, and my burden is light” (Matthew 11:28-30). Following him still means a yoke, and he says his yoke is easy." }
 ---
 
 ## 埃及的轭 | The yoke of Egypt
@@ -47,8 +47,8 @@ check:
 神领以色列人出埃及以后说：“我是耶和华─你们的神，曾将你们从埃及地领出来，使你们不作埃及人的奴仆；我也折断你们所负的轭，叫你们挺身而走”（利 26:13）。被轭压着的人只能弯着腰，神叫他们直起身来走路。<br>
 After bringing Israel out of Egypt, God said, “I am Yahweh your God, who brought you out of the land of Egypt, that you should not be their slaves. I have broken the bars of your yoke, and made you walk upright” (Leviticus 26:13). Those under a yoke can only stoop, and God made them stand up straight.
 
-律法也警告，如果百姓离弃神，仇敌“必把铁轭加在你的颈项上”（申 28:48）。<br>
-The law also warned that if the people forsook God, the enemy “will put an iron yoke on your neck” (Deuteronomy 28:48).
+律法也警告，如果百姓离弃神，就要事奉仇敌，颈项上要负“铁轭”（申 28:48）。<br>
+The law also warned that if the people forsook God, they would serve their enemies with “an iron yoke” on their necks (Deuteronomy 28:48).
 
 ## 王的重轭 | The king's heavy yoke
 
@@ -68,18 +68,21 @@ Yet the prophets also promised freedom: “For the yoke of his burden, and the s
 耶稣说：“凡劳苦担重担的人可以到我这里来，我就使你们得安息。我心里柔和谦卑，你们当负我的轭，学我的样式；这样，你们心里就必得享安息。因为我的轭是容易的，我的担子是轻省的”（太 11:28-30）。<br>
 Jesus said, “Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you, and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light” (Matthew 11:28-30).
 
-耶稣没有说跟随他就什么担子都没有。他请人负他的轭、学他的样式。从前的轭来自压迫的人，这个轭来自“心里柔和谦卑”的主。<br>
-Jesus did not say that following him means carrying nothing. He invites people to take his yoke and learn from him. The old yokes came from oppressors; this yoke comes from a Lord who is “gentle and humble in heart.”
+耶稣没有说跟随他就什么担子都没有。他请人负他的轭、学他的样式。法老和罗波安的轭来自严苛的主人，这个轭来自“心里柔和谦卑”的主。<br>
+Jesus did not say that following him means carrying nothing. He invites people to take his yoke and learn from him. The yokes of Pharaoh and Rehoboam came from hard masters. This yoke comes from a Lord who is “gentle and humble in heart.”
 
 ## 不要再被奴仆的轭挟制 | Not entangled again
 
-在耶路撒冷会议上，彼得说，不要“把我们祖宗和我们所不能负的轭放在门徒的颈项上”（徒 15:10）。保罗说：“基督释放了我们，叫我们得以自由。所以要站立得稳，不要再被奴仆的轭挟制”（加 5:1）。<br>
-At the Jerusalem council Peter warned against putting “a yoke on the neck of the disciples which neither our fathers nor we were able to bear” (Acts 15:10). Paul says, “Stand firm therefore in the liberty by which Christ has made us free, and don't be entangled again with a yoke of bondage” (Galatians 5:1).
+在耶路撒冷会议上，彼得说，不要“把我们祖宗和我们所不能负的轭放在门徒的颈项上”（徒 15:10）。当时有人说，外邦信徒必须受割礼、遵守摩西的律法（徒 15:5）。彼得反对把这当作得救的条件，因为犹太人和外邦人得救都是“因主耶稣的恩”（徒 15:11）。他没有说律法不好，保罗也说“律法是圣洁的”（罗 7:12）。<br>
+At the Jerusalem council Peter warned against putting “a yoke on the neck of the disciples which neither our fathers nor we were able to bear” (Acts 15:10). Some were saying that Gentile believers had to be circumcised and keep the law of Moses (Acts 15:5). Peter opposed making this a condition of being saved, because Jews and Gentiles alike are saved “through the grace of the Lord Jesus” (Acts 15:11). He did not say that the law was bad, and Paul also says that “the law indeed is holy” (Romans 7:12).
+
+加拉太的信徒正被人勉强受割礼（加 6:12）。保罗对他们说：“基督释放了我们，叫我们得以自由。所以要站立得稳，不要再被奴仆的轭挟制”（加 5:1）。<br>
+The believers in Galatia were being pressed to receive circumcision (Galatians 6:12). Paul told them, “Stand firm therefore in the liberty by which Christ has made us free, and don't be entangled again with a yoke of bondage” (Galatians 5:1).
 
 ## 同负一轭的同工 | Yokefellows
 
-轭常常是两头牛一起负的。保罗称一位同工为“真实同负一轭的”（腓 4:3）。在基督的轭下，信徒也彼此同工，一起分担。<br>
-A yoke was often shared by two oxen. Paul called a co-worker his “true partner” (Philippians 4:3); the Chinese Bible renders it as one who bears the yoke together with him. Under Christ's yoke, believers also work side by side and share the load.
+一辆车可以由两头牛一起拉（撒上 6:7）。保罗称一位同工为“真实同负一轭的”（腓 4:3）。在基督的轭下，信徒也彼此同工，一起分担。<br>
+Two cows could pull a cart together (1 Samuel 6:7). Paul called a co-worker his “true partner” (Philippians 4:3); the Chinese Bible renders it as one who bears the yoke together with him. Under Christ's yoke, believers also work side by side and share the load.
 
 “安息的主线：从第七日到神的子民的安息”一课讲耶稣所赐的安息，“出埃及：贯穿全本圣经的救赎图画”一课讲从奴役中得释放，“耶路撒冷会议：外邦人要先守律法吗？”一课讲彼得说的那一个轭。<br>
 The lesson on the rest thread discusses the rest Jesus gives, the lesson on the exodus covers deliverance from slavery, and the lesson on the Jerusalem council explains the yoke Peter spoke of.

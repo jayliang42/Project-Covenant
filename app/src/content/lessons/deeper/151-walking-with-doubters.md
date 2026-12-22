@@ -70,8 +70,8 @@ Peter says, “Always be ready to give an answer to everyone who asks you a reas
   **Read Scripture together**: for example, Psalm 73, where the psalmist says, “When I tried to understand this, it was too painful for me, until I entered God's sanctuary” (Psalm 73:16-17).
 - **推荐合适的资料**：“认真思考信仰”路径里的课讨论很多常见的问题。<br>
   **Suggest suitable resources**: the Seeking path discusses many common questions.
-- **继续陪伴**：疑问不一定很快解决。保罗说：“信心软弱的，你们要接纳”（罗 14:1）。<br>
-  **Keep walking with them**: doubts are not always resolved quickly. Paul says, “accept one who is weak in faith” (Romans 14:1).
+- **继续陪伴**：疑问不一定很快解决。保罗在谈饮食和日子的分歧时说：“信心软弱的，你们要接纳”（罗 14:1）。对有疑问的人，也可以这样接纳。<br>
+  **Keep walking with them**: doubts are not always resolved quickly. Writing about disagreements over food and days, Paul says, “accept one who is weak in faith” (Romans 14:1). We can welcome people with doubts in the same way.
 
-如果疑问背后是很深的伤害、失去或心理上的困扰，可以鼓励对方同时寻求专业的帮助。“圣经欢迎人提问”和“有疑惑、受试探的时候”两课可以和对方一起读。<br>
-If deep hurt, loss, or psychological distress lies behind the doubts, encourage the person to seek professional help as well. The lessons on questions being welcome and on doubts and temptations are good to read together.
+如果疑问背后是很深的伤害、失去或心理上的困扰，可以鼓励对方同时寻求专业的帮助。如果对方说出虐待，或者说想伤害自己，请照“小组里遇到难处时怎么办”一课的步骤去做。“圣经欢迎人提问”和“有疑惑、受试探的时候”两课可以和对方一起读。<br>
+If deep hurt, loss, or psychological distress lies behind the doubts, encourage the person to seek professional help as well. If the person speaks of abuse or of harming themselves, follow the steps in the lesson on handling hard moments in a small group. The lessons on questions being welcome and on doubts and temptations are good to read together.

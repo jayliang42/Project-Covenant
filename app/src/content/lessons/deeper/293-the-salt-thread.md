@@ -29,8 +29,8 @@ check:
   - q: { zh: "利未记说，素祭上不可缺了什么？", en: "According to Leviticus, what must not be lacking from the grain offering?" }
     options:
       - { zh: "神立约的盐", en: "The salt of God's covenant" }
-      - { zh: "新榨的橄榄油", en: "Fresh olive oil" }
-      - { zh: "初熟的乳香", en: "Firstfruits of frankincense" }
+      - { zh: "发面用的酵", en: "Yeast to raise the dough" }
+      - { zh: "调味用的蜜", en: "Honey to sweeten it" }
     answer: 0
     explain: { zh: "见利未记 2:13。同一章说素祭不可有酵，也不可有蜜（利 2:11）。", en: "See Leviticus 2:13. The same chapter says grain offerings were to contain no yeast or honey (Leviticus 2:11)." }
   - q: { zh: "以利沙怎样治好耶利哥的水？", en: "How did Elisha heal the water of Jericho?" }

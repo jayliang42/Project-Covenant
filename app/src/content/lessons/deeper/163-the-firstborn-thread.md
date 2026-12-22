@@ -64,8 +64,8 @@ On the night of the Passover God said, “I will go through the land of Egypt in
 
 ## 王作长子 | The king as firstborn
 
-神论到大卫的后裔说：“我也要立他为长子，为世上最高的君王”（诗 89:27）。长子的名分和神所立的王连在一起。<br>
-Of David's line God says, “I will also appoint him my firstborn, the highest of the kings of the earth” (Psalm 89:27). The firstborn's place is linked to the king God appoints.
+神论到大卫说：“我也要立他为长子，为世上最高的君王”（诗 89:27）。长子的名分和神所立的王连在一起。<br>
+Of David God says, “I will also appoint him my firstborn, the highest of the kings of the earth” (Psalm 89:27). The firstborn's place is linked to the king God appoints.
 
 ## 耶稣是首生的 | Jesus the firstborn
 

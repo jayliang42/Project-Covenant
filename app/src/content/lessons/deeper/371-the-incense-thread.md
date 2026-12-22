@@ -11,6 +11,11 @@ minutes: 8
 status: published
 review: checked
 art: incense-rising
+sources:
+  - label: { zh: "崇拜中使用香（威斯康星福音路德会，WELS）", en: "Use of incense in worship services (Wisconsin Evangelical Lutheran Synod)" }
+    url: "https://wels.net/faq/use-of-incense-in-worship-services/"
+    kind: reference
+    supports: { zh: "天主教会和东正教会在崇拜中用香，路德会很少用", en: "Incense is associated with Roman Catholic and Orthodox worship, and Lutheran churches rarely use it" }
 scripture:
   - ref: 诗篇 141:2
     refEn: Psalm 141:2
@@ -64,5 +69,5 @@ The Magi from the east came to worship the child Jesus and offered him “gifts:
 
 ## 众圣徒的祈祷 | The prayers of the saints
 
-启示录让我们看见天上的敬拜。羔羊拿了书卷，四活物和二十四位长老俯伏在他面前，“各拿着琴和盛满了香的金炉；这香就是众圣徒的祈祷。”（启 5:8）。后来，一位天使拿着金香炉，“那香的烟和众圣徒的祈祷从天使的手中一同升到神面前。”（启 8:4）。会幕里每天早晚烧的香，指向一件事：神子民的祷告被带到神面前，蒙他悦纳。今天信徒不需要香坛，可以借着基督直接到神面前祷告；我们简短、软弱的祷告，在神面前也是宝贵的。“宝座和羔羊：启示录 4–5 章”和“为别人祷告”两课讲了这些。<br>
-Revelation shows us worship in heaven. When the Lamb took the scroll, the four living creatures and the twenty-four elders fell down before him, “each one having a harp, and golden bowls full of incense, which are the prayers of the saints” (Revelation 5:8). Later an angel with a golden censer stood at the altar, and “The smoke of the incense, with the prayers of the saints, went up before God out of the angel’s hand” (Revelation 8:4). The incense burned morning and evening in the tabernacle points to this: the prayers of God's people are brought before him and accepted. Believers today need no altar of incense; through Christ we can come to God in prayer directly, and our short, weak prayers are precious before him. The lessons on the throne and the Lamb and on praying for others discuss these passages.
+启示录让我们看见天上的敬拜。羔羊拿了书卷，四活物和二十四位长老俯伏在他面前，“各拿着琴和盛满了香的金炉；这香就是众圣徒的祈祷。”（启 5:8）。后来，一位天使拿着金香炉，“那香的烟和众圣徒的祈祷从天使的手中一同升到神面前。”（启 8:4）。出埃及记没有解释会幕里这香的含义；诗篇 141 篇和启示录把香和祷告连在一起。今天天主教会和东正教会在崇拜中仍然用香，路德会等一些教会很少用。信徒都可以借着基督直接到神面前祷告；我们简短、软弱的祷告，在神面前也是宝贵的。“宝座和羔羊：启示录 4–5 章”和“为别人祷告”两课讲了这些。<br>
+Revelation shows us worship in heaven. When the Lamb took the scroll, the four living creatures and the twenty-four elders fell down before him, “each one having a harp, and golden bowls full of incense, which are the prayers of the saints” (Revelation 5:8). Later an angel with a golden censer stood at the altar, and “The smoke of the incense, with the prayers of the saints, went up before God out of the angel’s hand” (Revelation 8:4). Exodus does not explain what the incense of the tabernacle means; Psalm 141 and Revelation link incense with prayer. Today Roman Catholic and Orthodox churches still use incense in worship, and some churches, such as the Lutherans, rarely do. Through Christ all believers can come to God in prayer directly, and our short, weak prayers are precious before him. The lessons on the throne and the Lamb and on praying for others discuss these passages.

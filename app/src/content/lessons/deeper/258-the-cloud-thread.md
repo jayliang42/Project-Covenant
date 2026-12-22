@@ -4,7 +4,7 @@ title:
   en: "The cloud thread: from the pillar of cloud to coming with the clouds"
 summary:
   zh: "云柱引路，云彩充满会幕和圣殿，登山变像和升天时都有云，人子要驾云降临。云的主线讲神的同在和荣耀。"
-  en: "The pillar of cloud led Israel, clouds filled the tabernacle and temple, clouds came at the transfiguration and ascension, and the Son of Man will come on the clouds. The cloud thread of God's presence."
+  en: "The pillar of cloud led Israel, clouds filled the tabernacle and temple, clouds came at the transfiguration and ascension, and the Son of Man will come on the clouds. The cloud thread of God's presence and glory."
 unit: images-3
 order: 3
 minutes: 6

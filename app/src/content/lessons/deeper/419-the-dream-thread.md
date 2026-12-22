@@ -44,8 +44,8 @@ check:
 
 ## 雅各的梯子 | Jacob's stairway
 
-雅各逃离家乡，夜里在旷野枕着石头睡觉。他“梦见一个梯子立在地上，梯子的头顶着天，有神的使者在梯子上，上去下来。”（创 28:12）。神在梦中向他重申给亚伯拉罕的应许。雅各醒了以后说，这里是神的殿、天的门。后来耶稣对拿但业说，他要看见“神的使者上去下来在人子身上”（约 1:51），许多解经者认为耶稣是在说，他自己就是连接天地的那一位。“雅各：抓住脚跟的人，后来叫以色列”一课讲了雅各的故事。<br>
-Fleeing his home, Jacob slept in the wilderness with a stone for a pillow. “He dreamed and saw a stairway set upon the earth, and its top reached to heaven. Behold, the angels of God were ascending and descending on it” (Genesis 28:12). In the dream God renewed the promises he had made to Abraham. When Jacob woke, he said this place was the house of God and the gate of heaven. Later Jesus told Nathanael that he would see “the angels of God ascending and descending on the Son of Man” (John 1:51), and many interpreters think Jesus meant that he himself is the one who joins heaven and earth. The lesson on Jacob tells his story.
+雅各逃离家乡，夜里在路上的一个地方枕着石头睡觉（创 28:11）。他“梦见一个梯子立在地上，梯子的头顶着天，有神的使者在梯子上，上去下来。”（创 28:12）。神在梦中向他重申给亚伯拉罕的应许。雅各醒了以后说，这里是神的殿、天的门。后来耶稣对拿但业说，他要看见“神的使者上去下来在人子身上”（约 1:51），许多解经者认为耶稣是在说，他自己就是连接天地的那一位。“雅各：抓住脚跟的人，后来叫以色列”一课讲了雅各的故事。<br>
+Fleeing his home, Jacob stopped for the night at a place on the way and slept with a stone for a pillow (Genesis 28:11). “He dreamed and saw a stairway set upon the earth, and its top reached to heaven. Behold, the angels of God were ascending and descending on it” (Genesis 28:12). In the dream God renewed the promises he had made to Abraham. When Jacob woke, he said this place was the house of God and the gate of heaven. Later Jesus told Nathanael that he would see “the angels of God ascending and descending on the Son of Man” (John 1:51), and many interpreters think Jesus meant that he himself is the one who joins heaven and earth. The lesson on Jacob tells his story.
 
 ## 约瑟：做梦和解梦 | Joseph: dreaming and interpreting
 
@@ -69,5 +69,5 @@ Scripture also urges caution. “For in the multitude of dreams there are vaniti
 
 ## 今天的看法 | Views today
 
-基督徒对神今天是否还借梦说话有不同的看法。有人相信神仍会借梦安慰、引导人；也有人更强调圣经已经足够，对梦保持谨慎。各种看法都同意：梦不能代替圣经，也不能和圣经冲突；如果一个梦让你不安，可以和成熟的信徒或牧者谈谈。<br>
-Christians hold different views on whether God still speaks through dreams today. Some believe God may still comfort and guide people through dreams; others put more emphasis on the sufficiency of Scripture and are cautious about dreams. All agree that dreams cannot replace Scripture or contradict it, and if a dream troubles you, you can talk it over with a mature believer or a pastor.
+基督徒对神今天是否还借梦说话有不同的看法。有人相信神仍会借梦安慰、引导人；也有人更强调圣经已经足够，对梦保持谨慎。上一节读到的提醒，对持这两种看法的人都有用：梦不能代替圣经，叫人离开神的梦不可听从（申 13:1-3）。如果一个梦让你不安，可以和成熟的信徒或牧者谈谈。如果噩梦常常出现，或者和你受过的伤害有关，也请找医生或辅导者帮助你。<br>
+Christians hold different views on whether God still speaks through dreams today. Some believe God may still comfort and guide people through dreams; others put more emphasis on the sufficiency of Scripture and are cautious about dreams. The cautions in the section above help people on both sides: a dream cannot replace Scripture, and a dream that draws people away from God must not be followed (Deuteronomy 13:1-3). If a dream troubles you, you can talk it over with a mature believer or a pastor. If nightmares keep coming, or are linked with harm you have suffered, please also ask a doctor or counsellor for help.

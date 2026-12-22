@@ -3,8 +3,8 @@ title:
   zh: "受膏者的主线：祭司、君王、先知和“基督”"
   en: "The anointed thread: priest, king, prophet, and “Christ”"
 summary:
-  zh: "“基督”的意思是受膏者。旧约的祭司、君王和先知被膏抹，先知应许一位被圣灵膏抹的人。沿着膏抹的主线读整本圣经。"
-  en: "“Christ” means anointed one. Priests, kings and prophets were anointed in the Old Testament, and the prophets promised one anointed by the Spirit. Tracing anointing through Scripture."
+  zh: "“基督”的意思是受膏者。旧约的祭司、君王和先知被膏抹，以赛亚书里也有一位说耶和华的灵膏了他。沿着膏抹的主线读整本圣经。"
+  en: "“Christ” means anointed one. Priests, kings and prophets were anointed in the Old Testament, and in Isaiah a speaker says that God has anointed him and that the Spirit is on him. Tracing anointing through Scripture."
 unit: images-1
 order: 9
 minutes: 7
@@ -63,8 +63,8 @@ In the Old Testament, pouring oil on a person's head showed that God had chosen 
 
 ## 盼望一位受膏者 | Hoping for an Anointed One
 
-诗篇第二篇说，列国的君王“要敌挡耶和华并他的受膏者”（诗 2:2）。王国分裂、被掳以后，以色列人越来越盼望神应许给大卫的那位王。以赛亚书里有一位说：“主耶和华的灵在我身上；因为耶和华用膏膏我，叫我传好信息给谦卑的人，差遣我医好伤心的人，报告被掳的得释放”（赛 61:1）。<br>
-Psalm 2 says the kings of the nations take their stand “against Yahweh, and against his Anointed” (Psalm 2:2). After the kingdom divided and the people went into exile, Israel longed more and more for the king God had promised David. In Isaiah one speaks: “The Lord Yahweh's Spirit is on me, because Yahweh has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives” (Isaiah 61:1).
+诗篇第二篇说，列国的君王“要敌挡耶和华并他的受膏者”（诗 2:2）。百姓被掳到巴比伦的年代，先知耶利米传神的话：“我要给大卫兴起一个公义的苗裔；他必掌王权”（耶 23:5）。以赛亚书里有一位说：“主耶和华的灵在我身上；因为耶和华用膏膏我，叫我传好信息给谦卑的人，差遣我医好伤心的人，报告被掳的得释放”（赛 61:1）。这段经文没有说出这位是谁；后来耶稣把这话用在自己身上（路 4:21）。<br>
+Psalm 2 says the kings of the nations take their stand “against Yahweh, and against his Anointed” (Psalm 2:2). In the years when the people were being taken to Babylon, the prophet Jeremiah passed on God's word: “I will raise to David a righteous Branch, and he will reign as king” (Jeremiah 23:5). In Isaiah one speaks: “The Lord Yahweh's Spirit is on me, because Yahweh has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives” (Isaiah 61:1). The passage does not name the speaker; Jesus later applies the words to himself (Luke 4:21).
 
 “受膏者”的希伯来文音译就是“弥赛亚”，希腊文就是“基督”。安得烈对他哥哥说：“我们遇见弥赛亚了”，约翰解释：“弥赛亚翻出来就是基督”（约 1:41）。<br>
 “Anointed one” in Hebrew gives us “Messiah,” and in Greek “Christ.” Andrew told his brother, “We have found the Messiah!”, and John explains, “which is, being interpreted, Christ” (John 1:41).

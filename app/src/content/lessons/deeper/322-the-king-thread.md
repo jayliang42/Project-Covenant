@@ -11,6 +11,15 @@ minutes: 7
 status: published
 review: checked
 art: royal-scepter
+sources:
+  - label: { zh: "拉希论以赛亚书 9:5（即和合本 9:6；Rosenberg 英译，Sefaria）", en: "Rashi on Isaiah 9:5 (9:6 in English Bibles; Rosenberg translation, Sefaria)" }
+    url: "https://www.sefaria.org/Rashi_on_Isaiah.9.5"
+    kind: primary
+    supports: { zh: "这孩子是亚哈斯的儿子，要接续他作王；神称希西家为“和平的君”", en: "The child is the son of Ahaz, who will be king after him; God calls Hezekiah “the prince of peace”" }
+  - label: { zh: "伊本·以斯拉论以赛亚书 9:5（Friedlander 英译，1873，Sefaria）", en: "Ibn Ezra on Isaiah 9:5 (Friedlander translation, 1873, Sefaria)" }
+    url: "https://www.sefaria.org/Ibn_Ezra_on_Isaiah.9.5"
+    kind: primary
+    supports: { zh: "这孩子指希西家", en: "The child is Hezekiah" }
 scripture:
   - ref: 出埃及记 15:18
     refEn: Exodus 15:18
@@ -57,8 +66,8 @@ Later Israel asked Samuel to give them a king like the other nations. Yahweh tol
 神应许大卫：“我必使你的后裔接续你的位……我必坚定他的国位，直到永远”（撒下 7:12-13）。可是以色列的王多数失败了，国家分裂，最后被掳。“国分为二：罗波安的严厉回答和耶罗波安的金牛犊”一课讲了国家分裂。<br>
 God promised David, “I will set up your offspring after you ... and I will establish the throne of his kingdom forever” (2 Samuel 7:12-13). Yet most of Israel's kings failed; the kingdom split and finally went into exile. The lesson on the divided kingdom tells of the split.
 
-先知仍然盼望一位王。以赛亚说：“因有一婴孩为我们而生；有一子赐给我们。政权必担在他的肩头上；他名称为”：“奇妙策士、全能的神、永在的父、和平的君”（赛 9:6）。撒迦利亚说：“看哪，你的王来到你这里！他是公义的，并且施行拯救，谦谦和和地骑着驴”（亚 9:9）。<br>
-The prophets still hoped for a king. Isaiah said, “For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace” (Isaiah 9:6). Zechariah said, “Behold, your King comes to you! He is righteous, and having salvation; lowly, and riding on a donkey” (Zechariah 9:9).
+先知也讲到一位王。早在犹大被掳以前，以赛亚就说：“因有一婴孩为我们而生；有一子赐给我们。政权必担在他的肩头上；他名称为”：“奇妙策士、全能的神、永在的父、和平的君”（赛 9:6）。犹太解经家拉希和伊本·以斯拉认为，这孩子是以赛亚当时亚哈斯王的儿子希西家；基督徒在这里看见耶稣。撒迦利亚说：“看哪，你的王来到你这里！他是公义的，并且施行拯救，谦谦和和地骑着驴”（亚 9:9）。<br>
+The prophets also spoke of a king. Long before Judah went into exile, Isaiah said, “For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace” (Isaiah 9:6). The Jewish commentators Rashi and Ibn Ezra take the child to be Hezekiah, the son of Ahaz, who was king in Isaiah's day; Christians see Jesus here. Zechariah said, “Behold, your King comes to you! He is righteous, and having salvation; lowly, and riding on a donkey” (Zechariah 9:9).
 
 ## 生下来作犹太人之王的 | Born King of the Jews
 

@@ -11,6 +11,11 @@ minutes: 8
 status: published
 review: checked
 art: wilderness-camp
+sources:
+  - label: { zh: "辛努塞尔特二世的金眼镜蛇（Global Egyptian Museum）", en: "The golden uraeus of Senusert II (Global Egyptian Museum)" }
+    url: "https://www.globalegyptianmuseum.org/record.aspx?id=15281"
+    kind: reference
+    supports: { zh: "这条金的王室眼镜蛇曾固定在王的头饰或冠冕前面", en: "The golden royal cobra was once fixed to the front of the king's headdress or crown" }
 scripture:
   - ref: 创世记 3:15
     refEn: Genesis 3:15
@@ -49,8 +54,8 @@ check:
 
 ## 摩西的杖和法老的术士 | Moses' staff and Pharaoh's magicians
 
-神在旷野呼召摩西的时候，叫他把杖丢在地上，杖就变作蛇（出 4:3）。后来在法老面前，亚伦的杖也变作蛇；埃及的术士照样行，“但亚伦的杖吞了他们的杖。”（出 7:12）。有学者指出，埃及王的冠冕上常有眼镜蛇的图案。不管这个背景怎样理解，经文清楚表明：耶和华比埃及的权势更大。“读出埃及记 3 章：烧着的荆棘和“我是自有永有的””一课讲了摩西蒙召。<br>
-When God called Moses in the wilderness, he told him to throw his staff on the ground, and it became a serpent (Exodus 4:3). Later, before Pharaoh, Aaron's staff also became a serpent; the Egyptian magicians did the same, “but Aaron’s rod swallowed up their rods” (Exodus 7:12). Some scholars note that the crown of Egypt's kings often bore a cobra emblem. However that background is understood, the text makes clear that Yahweh is greater than the powers of Egypt. The lesson on Exodus 3 tells of Moses' call.
+神在旷野呼召摩西的时候，叫他把杖丢在地上，杖就变作蛇（出 4:3）。后来在法老面前，亚伦的杖也变作蛇；埃及的术士照样行，“但亚伦的杖吞了他们的杖。”（出 7:12）。眼镜蛇在埃及也是王室的标志，例如辛努塞尔特二世的头饰或冠冕前面曾装着一条金的眼镜蛇。出埃及记没有提到这个标志；经文让我们看见，耶和华比埃及的权势更大。“读出埃及记 3 章：烧着的荆棘和“我是自有永有的””一课讲了摩西蒙召。<br>
+When God called Moses in the wilderness, he told him to throw his staff on the ground, and it became a serpent (Exodus 4:3). Later, before Pharaoh, Aaron's staff also became a serpent; the Egyptian magicians did the same, “but Aaron’s rod swallowed up their rods” (Exodus 7:12). In Egypt the cobra was also a royal emblem: a golden cobra, for example, was once fixed to the front of King Senusret II's headdress or crown. Exodus does not mention this emblem; the text shows that Yahweh is greater than the powers of Egypt. The lesson on Exodus 3 tells of Moses' call.
 
 ## 旷野的铜蛇 | The bronze serpent in the wilderness
 
@@ -69,5 +74,5 @@ Jesus told Nicodemus, “As Moses lifted up the serpent in the wilderness, even 
 
 ## 古蛇的结局 | The end of the ancient serpent
 
-耶稣差门徒出去时说：“你们要灵巧像蛇，驯良像鸽子。”（太 10:16）。保罗在马耳他被毒蛇咬了，“保罗竟把那毒蛇甩在火里，并没有受伤。”（徒 28:5）。他也写信说：“赐平安的神快要将撒但践踏在你们脚下。”（罗 16:20）。启示录揭开蛇的真面目：“大龙就是那古蛇，名叫魔鬼，又叫撒但，是迷惑普天下的。”（启 12:9）。最后，那古蛇要被捆绑（启 20:2），新造的世界里，“尘土必作蛇的食物。在我圣山的遍处，这一切都不伤人，不害物。”（赛 65:25）。中文读者要留意：启示录里的“龙”指撒但，和中国文化里龙的形象意思不同。“天使、魔鬼和属灵的争战：圣经说了什么”一课讲了撒但和属灵的争战，“怎样在旧约里读出基督”一课讲了怎样把这些主线连起来。<br>
-When Jesus sent out his disciples, he said, “Therefore be wise as serpents, and harmless as doves” (Matthew 10:16). On Malta a viper bit Paul, “However he shook off the creature into the fire, and wasn’t harmed” (Acts 28:5). He also wrote, “And the God of peace will quickly crush Satan under your feet” (Romans 16:20). Revelation unmasks the serpent: “The great dragon was thrown down, the old serpent, he who is called the devil and Satan, the deceiver of the whole world” (Revelation 12:9). In the end the ancient serpent will be bound (Revelation 20:2), and in the new creation, “Dust will be the serpent’s food. They will not hurt nor destroy in all my holy mountain” (Isaiah 65:25). Chinese readers should note that the “dragon” of Revelation refers to Satan and carries a different meaning from the dragon in Chinese culture. The lesson on angels, demons, and spiritual warfare discusses Satan and spiritual conflict, and the lesson on reading Christ in the Old Testament shows how these threads connect.
+耶稣差门徒出去时说：“你们要灵巧像蛇，驯良像鸽子。”（太 10:16）。保罗在马耳他被毒蛇咬了，“保罗竟把那毒蛇甩在火里，并没有受伤。”（徒 28:5）。他也写信说：“赐平安的神快要将撒但践踏在你们脚下。”（罗 16:20）。启示录揭开蛇的真面目：“大龙就是那古蛇，名叫魔鬼，又叫撒但，是迷惑普天下的。”（启 12:9）。最后，那古蛇要被扔在火湖里（启 20:10）。新造的世界里，“尘土必作蛇的食物。在我圣山的遍处，这一切都不伤人，不害物。”（赛 65:25）。中文读者要留意：启示录里的“龙”指撒但，和中国文化里龙的形象意思不同。“天使、魔鬼和属灵的争战：圣经说了什么”一课讲了撒但和属灵的争战，“怎样在旧约里读出基督”一课讲了怎样把这些主线连起来。<br>
+When Jesus sent out his disciples, he said, “Therefore be wise as serpents, and harmless as doves” (Matthew 10:16). On Malta a viper bit Paul, “However he shook off the creature into the fire, and wasn’t harmed” (Acts 28:5). He also wrote, “And the God of peace will quickly crush Satan under your feet” (Romans 16:20). Revelation unmasks the serpent: “The great dragon was thrown down, the old serpent, he who is called the devil and Satan, the deceiver of the whole world” (Revelation 12:9). In the end the ancient serpent will be thrown into the lake of fire (Revelation 20:10), and in the new creation, “Dust will be the serpent’s food. They will not hurt nor destroy in all my holy mountain” (Isaiah 65:25). Chinese readers should note that the “dragon” of Revelation refers to Satan and carries a different meaning from the dragon in Chinese culture. The lesson on angels, demons, and spiritual warfare discusses Satan and spiritual conflict, and the lesson on reading Christ in the Old Testament shows how these threads connect.

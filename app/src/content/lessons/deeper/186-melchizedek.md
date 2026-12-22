@@ -3,8 +3,8 @@ title:
   zh: "麦基洗德：从创世记到希伯来书的王和祭司"
   en: "Melchizedek: the king and priest from Genesis to Hebrews"
 summary:
-  zh: "麦基洗德在创世记只出现三节，诗篇 110 篇和希伯来书却用他讲耶稣作大祭司。一个很少被提到的人怎样帮助我们认识基督。"
-  en: "Melchizedek appears in just three verses of Genesis, yet Psalm 110 and Hebrews use him to present Jesus as high priest. How a little-known figure helps us know Christ."
+  zh: "麦基洗德在创世记只出现三节，诗篇 110 篇讲到一位像他一样作祭司的王，希伯来书把这话用在耶稣身上。一个很少被提到的人怎样帮助我们认识基督。"
+  en: "Melchizedek appears in just three verses of Genesis, yet Psalm 110 speaks of a king who is a priest like him, and Hebrews applies this to Jesus. How a little-known figure helps us know Christ."
 unit: images-2
 order: 11
 minutes: 7
@@ -58,8 +58,8 @@ Genesis records nothing of Melchizedek's parents or family line, nor where he ca
 很久以后，诗篇 110 篇讲到一位坐在神右边的王：“耶和华对我主说：你坐在我的右边，等我使你仇敌作你的脚凳”（诗 110:1）。这位王又是祭司：“耶和华起了誓，决不后悔，说：你是照着麦基洗德的等次永远为祭司”（诗 110:4）。<br>
 Much later, Psalm 110 speaks of a king seated at God's right hand: Yahweh says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet” (Psalm 110:1). This king is also a priest: “Yahweh has sworn, and will not change his mind:” “You are a priest forever in the order of Melchizedek” (Psalm 110:4).
 
-在以色列，祭司出自利未支派亚伦的家，君王出自犹大支派大卫的家，两种职分是分开的。诗篇 110 篇却说，有一位同时是王，也是祭司，像麦基洗德一样。耶稣也引用过这篇诗，问法利赛人：“大卫既称他为主，他怎么又是大卫的子孙呢？”（太 22:45）。<br>
-In Israel, priests came from Aaron's house in the tribe of Levi, and kings from David's house in the tribe of Judah; the two offices were separate. Yet Psalm 110 speaks of one who is both king and priest, like Melchizedek. Jesus himself quoted this psalm and asked the Pharisees, “If then David calls him Lord, how is he his son?” (Matthew 22:45).
+在以色列，祭司出自利未支派亚伦的家，神又应许把王位赐给犹大支派大卫的家（撒下 7:16），两种职分是分开的。诗篇 110 篇却说，有一位同时是王，也是祭司，像麦基洗德一样。耶稣也引用过这篇诗，问法利赛人：“大卫既称他为主，他怎么又是大卫的子孙呢？”（太 22:45）。<br>
+In Israel, priests came from Aaron's house in the tribe of Levi, and God promised the throne to David's house in the tribe of Judah (2 Samuel 7:16); the two offices were separate. Yet Psalm 110 speaks of one who is both king and priest, like Melchizedek. Jesus himself quoted this psalm and asked the Pharisees, “If then David calls him Lord, how is he his son?” (Matthew 22:45).
 
 ## 希伯来书的解释 | How Hebrews reads it
 
@@ -69,7 +69,7 @@ Hebrews quotes Psalm 110:4 several times, saying Jesus has “become a high prie
 - **名字的意思**：麦基洗德“头一个名翻出来就是仁义王，他又名撒冷王，就是平安王的意思”（来 7:2）。<br>
   **The meaning of the name**: Melchizedek means “king of righteousness,” and “king of Salem” means “king of peace” (Hebrews 7:2).
 - **经文没有记他的家谱**：希伯来书说他“无父，无母，无族谱，无生之始，无命之终，乃是与神的儿子相似”（来 7:3）。作者从创世记对他的出身和结局保持沉默，看见一个指向永远的祭司的影子。<br>
-  **No recorded genealogy**: Hebrews says he was “without father, without mother, without genealogy, having neither beginning of days nor end of life” (Hebrews 7:3). From the silence of Genesis about his origin and end, the writer sees a pointer to an eternal priest.
+  **No recorded genealogy**: Hebrews says he was “without father, without mother, without genealogy, having neither beginning of days nor end of life, but made like the Son of God” (Hebrews 7:3). From the silence of Genesis about his origin and end, the writer sees a pointer to an eternal priest.
 - **比亚伯拉罕更大**：“先祖亚伯拉罕将自己所掳来上等之物取十分之一给他，这人是何等尊贵呢！”（来 7:4）。<br>
   **Greater than Abraham**: “Now consider how great this man was, to whom even Abraham, the patriarch, gave a tenth out of the best plunder” (Hebrews 7:4).
 - **另一种祭司**：倘若利未人的祭司职任能使人完全，“又何用另外兴起一位祭司，照麦基洗德的等次，不照亚伦的等次呢？”（来 7:11）。<br>
@@ -85,8 +85,8 @@ The high priests of the old covenant offered sacrifices daily, but Jesus “did 
 
 ## 读这条线的提醒 | A note on reading this thread
 
-关于麦基洗德是谁，历史上有过不少猜测。圣经本身告诉我们的很少：他是撒冷王，是至高神的祭司，为亚伯兰祝福。希伯来书的重点放在耶稣身上，麦基洗德是帮助读者明白耶稣的一个影子。<br>
-Over the centuries there has been much speculation about who Melchizedek was. Scripture itself tells us little: he was king of Salem, priest of God Most High, and he blessed Abram. Hebrews keeps its focus on Jesus, with Melchizedek as a shadow that helps readers understand him.
+关于麦基洗德，圣经本身告诉我们的很少：他是撒冷王，是至高神的祭司，为亚伯兰祝福。希伯来书的重点放在耶稣身上，麦基洗德是帮助读者明白耶稣的一个影子。<br>
+Scripture itself tells us little about Melchizedek: he was king of Salem, priest of God Most High, and he blessed Abram. Hebrews keeps its focus on Jesus, with Melchizedek as a shadow that helps readers understand him.
 
 “受膏者的主线：祭司、君王、先知和“基督””一课讲祭司和君王的职分，“逐卷导读：希伯来书”一课介绍希伯来书。<br>
 The lesson on the anointed one covers the offices of priest and king, and the guide to Hebrews introduces the whole letter.

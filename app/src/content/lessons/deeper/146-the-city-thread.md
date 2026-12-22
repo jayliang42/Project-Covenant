@@ -32,7 +32,7 @@ check:
       - { zh: "为要更接近神，向他献祭", en: "To draw near to God and sacrifice" }
       - { zh: "为要躲避将来的洪水", en: "To escape a future flood" }
     answer: 0
-    explain: { zh: "他们说：“来吧！我们要建造一座城和一座塔，塔顶通天，为要传扬我们的名，免得我们分散在全地上”（创 11:4）。躲避洪水是后来的传说，经文没有这样说。", en: "They said, “Come, let’s build ourselves a city, and a tower whose top reaches to the sky, and let’s make a name for ourselves, lest we be scattered” (Genesis 11:4). Escaping a flood is a later legend, not in the text." }
+    explain: { zh: "他们说：“来吧！我们要建造一座城和一座塔，塔顶通天，为要传扬我们的名，免得我们分散在全地上”（创 11:4）。经文没有提到躲避洪水。", en: "They said, “Come, let’s build ourselves a city, and a tower whose top reaches to the sky, and let’s make a name for ourselves, lest we be scattered” (Genesis 11:4). The text does not mention escaping a flood." }
   - q: { zh: "耶利米吩咐被掳到巴比伦的人怎样对待那城？", en: "What did Jeremiah tell the exiles in Babylon to do for that city?" }
     options:
       - { zh: "忍耐等候，不要在那里置产", en: "Wait patiently and buy nothing there" }
@@ -57,8 +57,8 @@ Later Jerusalem became the city God chose. “Great is Yahweh, and greatly to be
 
 ## 在别人的城里 | In someone else's city
 
-耶路撒冷后来被毁，百姓被掳到巴比伦。耶利米写信给他们：“我所使你们被掳到的那城，你们要为那城求平安，为那城祷告耶和华；因为那城得平安，你们也随着得平安”（耶 29:7）。信徒住在一座不属于自己的城里，仍然要为它的平安祷告。<br>
-Jerusalem was later destroyed and the people carried off to Babylon. Jeremiah wrote to them, “Seek the peace of the city where I have caused you to be carried away captive, and pray to Yahweh for it; for in its peace you will have peace” (Jeremiah 29:7). Living in a city not their own, believers were still to pray for its peace.
+耶路撒冷后来被毁，百姓被掳到巴比伦。耶利米写信给他们：“我所使你们被掳到的那城，你们要为那城求平安，为那城祷告耶和华；因为那城得平安，你们也随着得平安”（耶 29:7）。被掳的人住在一座不属于自己的城里，仍然要为它的平安祷告。<br>
+Jerusalem was later destroyed and the people carried off to Babylon. Jeremiah wrote to them, “Seek the peace of the city where I have caused you to be carried away captive, and pray to Yahweh for it; for in its peace you will have peace” (Jeremiah 29:7). The exiles lived in a city not their own, and they were still to pray for its peace.
 
 ## 耶稣为城哀哭 | Jesus weeps over the city
 
