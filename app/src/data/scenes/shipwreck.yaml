@@ -68,7 +68,7 @@ stations:
     zh: 船在浪里走得很艰难。他们先把一些东西抛进海里，到第三天又亲手把船上的器具抛了。麦子这时候还留在船上。
     en: The ship labours in the waves. First they throw some things into the sea, and on the third day they throw out the ship's tackle with their own hands. The wheat is still aboard.
   stated: { zh: "抛了两次，第二次抛的是船上的器具", en: "They threw things out twice, and the second time it was the ship's tackle" }
-  guess: { zh: "抛出去的东西是什么样子。两天的事画在了一起", en: "What the things looked like. The two days are shown as one moment" }
+  guess: { zh: "箱子、货包和坛子是什么货物，抛出去的那根木杆。两天的事画在了一起", en: "What was in the chests, bales and jars, and the spar that goes over. The two days are shown as one moment" }
   history: []
   go: { zh: "许多天以后", en: "Many days later" }
 - id: dark
@@ -79,7 +79,7 @@ stations:
     zh: 天上没有可以辨认方向的光，船上的人多日没有吃什么。保罗站在他们中间，说神的使者夜里告诉他，同船的人神都赐给他了，一个也不会丧命，只是船要失去。
     en: There is no light in the sky to steer by, and the people have long gone without food. Paul stands among them. He says an angel of God stood by him in the night and told him that God has given him everyone who sails with him. No life will be lost, only the ship.
   stated: { zh: "多日不见太阳和星辰；保罗站在众人中间说话", en: "No sun or stars for many days, and Paul standing among them to speak" }
-  guess: { zh: "这一幕画成夜里，还有那盏灯。经文没有写保罗说话的时辰", en: "The night, and the lamp. Acts does not say at what hour Paul spoke" }
+  guess: { zh: "这一幕画成夜里，还有那盏灯的样子。经文没有写保罗说话的时辰", en: "The night, and the kind of lamp. Acts does not say at what hour Paul spoke" }
   history: []
   check:
     q: { zh: "保罗说，这一次会失去什么？", en: "What did Paul say would be lost?" }
