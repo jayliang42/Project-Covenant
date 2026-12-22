@@ -19,9 +19,7 @@ Each row says what to do, where, and how to tell it is done. “Done when” mus
 
 | No. / 编号 | Work / 工作 | Done when / 做完的标准 | Progress / 进度 |
 | --- | --- | --- | --- |
-| B2 | Add harder kinds to `app/tools/review_bench.py`: an explanation that contradicts its key, two options that are both right, a view of one tradition written as the view of all, and a wrong date in a history lesson. Then run the benchmark again. / 给 `app/tools/review_bench.py` 加更难的错误类型：解释和答案矛盾、两个选项都对、把一种传统的看法写成共识、历史课里的年代写错。然后重跑考题。 | Tests cover each new kind, and `agent-reviews.md` has a new benchmark row. / 每种新类型都有测试，`agent-reviews.md` 里有一行新的考题成绩。 | None yet. / 还没开始。 |
 | B3 | Write the six recommended reading lists from the December design. Every book goes through `.claude/skills/verify-source/SKILL.md`. / 写十二月设计里的六份推荐书单。每本书都照 `.claude/skills/verify-source/SKILL.md` 核对。 | Six pages are merged, and each book has a claim record marked `confirmed`. / 六个页面已合并，每本书都有一条标为 `confirmed` 的记录。 | None yet. / 还没开始。 |
-| B4 | Add a screenshot check for the learning app: phone-width pictures of the lesson page, the review page and the “Me” page, compared with the previous build. / 给学习应用加截图检查：按手机宽度截课程页、复习页和“我的”页，和上一次构建对比。 | A script produces the pictures and a list of pages that changed, and CI uploads them. / 有脚本生成截图和有变化的页面列表，CI 会上传它们。 | None yet. / 还没开始。 |
 | B5 | Review the second tier of `app/REVIEW_PLAN.md` (guides, church history, background), one unit per batch. Check facts against the sources each lesson lists. / 审 `app/REVIEW_PLAN.md` 第二档（导读、教会历史、背景），一个单元一批。对照每课列出的来源核对事实。 | Same as B1. / 同 B1。 | `church-history` and `history-mission` under way. / `church-history` 和 `history-mission` 进行中。 |
 | B6 | Review the third tier: every chapter-reading, story and daily-life unit, one unit per batch. / 审第三档：逐章读经、故事、初信生活的每个单元，一个单元一批。 | Same as B1. / 同 B1。 | 16 lessons read in the first benchmark run. / 第一次跑考题时读过 16 课。 |
 | B7 | Let the reviewer read glossary definitions and word cards as well as lessons. / 让审的 agent 除了课程，也能审词汇表释义和词语卡。 | `review_packet.py` can build a packet for a glossary group, with tests. / `review_packet.py` 能给词汇表的一组词生成材料，并有测试。 | None yet. / 还没开始。 |
@@ -46,6 +44,8 @@ An agent does not start these. It may add the options and what each would cost, 
 | Month / 年月 | Work / 工作 |
 | --- | --- |
 | 2026-12 | Independent lesson review, the reviewer benchmark, and a skill for each role. / 独立审课、审课考题，以及每个角色的 skill。 |
+| 2026-12 | B2: four harder kinds of planted errors in the reviewer benchmark, and a new run. / B2：审课考题加了四种更难的错误，并重跑一次。 |
+| 2026-12 | B4: phone pictures of the learning app, compared with the last build of `main`. / B4：学习应用的手机截图，和 `main` 上一次构建对比。 |
 | 2026-12 | B1: every lesson in the first tier of the review plan has been read by an independent agent, and the errors are fixed. / B1：审阅计划第一档的每一课都由独立的 agent 读过，错误已改。 |
 
 [Back to the review plan | 返回审阅计划](../../app/REVIEW_PLAN.md)

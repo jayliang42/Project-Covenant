@@ -1,13 +1,19 @@
 """Review packets and the reviewer benchmark (app/tools/review_packet.py, review_bench.py)."""
 from __future__ import annotations
 
+import contextlib
+import io
+import json
 import random
+import re
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "app" / "tools"))
+import bench_templates  # noqa: E402
 import review_bench as bench  # noqa: E402
 import review_packet as rp  # noqa: E402
 
@@ -117,6 +123,7 @@ class Bench(unittest.TestCase):
         self.assertEqual(len(kinds), 12)
         self.assertEqual(kinds.count("control"), 3)
         self.assertEqual({k for k in kinds}, set(bench.KINDS))
+        self.assertEqual([bench.plan(16).count(k) for k in bench.TEMPLATE_KINDS], [2, 2, 2, 2])
 
     def test_key_error_changes_only_the_answer(self):
         fm, body, detail = bench.plant_key(self.fm, self.body, random.Random(1))
@@ -154,6 +161,178 @@ class Bench(unittest.TestCase):
         self.assertEqual((t["found"], t["planted"]), (2, 3))
         self.assertEqual(t["missed"], ["b"])
         self.assertEqual(t["control_flags"], [])
+
+    def test_tally_of_the_harder_kinds(self):
+        def result(lid, **kw):
+            return {"lesson": lid, "invalid": [], "key_disagreements": [], "findings": [], **kw}
+
+        def error(kind):
+            return [{"kind": kind, "severity": "error"}]
+
+        planted = {"a": {"kind": "both", "question": 1}, "b": {"kind": "both", "question": 1}, "c": {"kind": "explain", "question": 1},
+                   "d": {"kind": "explain", "question": 1}, "e": {"kind": "view"}, "f": {"kind": "date"}, "g": {"kind": "date"}}
+        t = bench.tally(planted, [
+            result("a", key_disagreements=[{"question": 1}]), result("b", key_disagreements=[{"question": 2}]),
+            result("c", findings=error("quiz")), result("d", key_disagreements=[{"question": 1}]),
+            result("e", findings=error("tone")), result("f", findings=error("fact")),
+            result("g", findings=[{"kind": "fact", "severity": "warn"}])])
+        self.assertEqual(t["missed"], ["b", "d", "g"])
+        self.assertEqual((t["found"], t["planted"]), (4, 7))
+
+
+def template(kind, n, where, old, new, proof):
+    return {"kind": kind, "lesson": f"deeper/{kind}-{n}", "where": where, "old": old, "new": new, "proof": proof, "note": "n"}
+
+
+def fixture_templates(kind):
+    """Three templates of a kind, all written for LESSON."""
+    return [template(kind, n, *{
+        "explain": (("explain", 0), ("一节到二节写的是法利赛人来试探耶稣。", "Verses 1-2 say the Pharisees came to test him."),
+                    ("一节到二节写的是撒都该人来试探耶稣。", "Verses 1-2 say the Sadducees came to test him."), ("法利赛人", "The Pharisees")),
+        "both": (("option", 0, 2), ("希律党人", "The Herodians"), ("来试探耶稣的人", "Those who came to test Jesus"), ("法利赛人来试探耶稣", "the Pharisees came to test him")),
+        "view": ("body", ("耶稣就恼怒", "Jesus was indignant"), ("所有人就恼怒", "everyone was indignant"), ("三天", "three days")),
+        "date": ("body", ("等了三天", "waited three days"), ("等了四天", "waited four days"), ("恼怒", "indignant")),
+    }[kind]) for n in range(3)]
+
+
+class Templates(unittest.TestCase):
+    """The template logic, on small lessons written here. Live lessons change, so no test depends on them."""
+
+    def setUp(self):
+        self.root = Path(tempfile.mkdtemp())
+        self.templates = [t for kind in bench.TEMPLATE_KINDS for t in fixture_templates(kind)]
+        for t in self.templates:
+            self.save(t["lesson"], LESSON)
+        for n in range(8):
+            self.save(f"deeper/chapter-{n}", LESSON.replace("unit: read-mark", "unit: read-mark\nstudy: { observe: [] }"))
+        for target, name, value in ((rp, "ROOT", self.root), (bench_templates, "TEMPLATES", self.templates),
+                                    (bench.bible, "enable_sources", lambda: True), (rp, "passage", lambda fm: ([], "none"))):
+            patch = mock.patch.object(target, name, value)
+            patch.start()
+            self.addCleanup(patch.stop)
+
+    def save(self, lid, text):
+        path = self.root / f"{lid}.md"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+
+    def first(self, kind):
+        return next(t for t in self.templates if t["kind"] == kind)
+
+    def run_tool(self, *argv):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            code = bench.main([str(a) for a in argv])
+        return code, out.getvalue()
+
+    def make(self, seed=5, cases=11):
+        tmp = Path(tempfile.mkdtemp())
+        code, out = self.run_tool("make", "--out", tmp / "out", "--planted", tmp / "p.json", "--cases", cases, "--seed", seed)
+        if code:
+            return code, out, None, None
+        packets = {p.name: p.read_text(encoding="utf-8") for p in (tmp / "out").iterdir() if p.is_file()}
+        return code, out, json.loads((tmp / "p.json").read_text(encoding="utf-8")), packets
+
+    def test_explanation_changes_and_the_quiz_does_not(self):
+        fm, body = rp.split(self.root / "deeper/explain-0.md")
+        _, fm2, body2, detail = bench.fit(self.first("explain"))
+        self.assertEqual((body2, detail["question"]), (body, 1))
+        self.assertIn("撒都该人", fm2["check"][0]["explain"]["zh"])
+        self.assertIn("Sadducees", fm2["check"][0]["explain"]["en"])
+        fm2["check"][0]["explain"] = fm["check"][0]["explain"]
+        self.assertEqual(fm2, fm)
+
+    def test_second_right_option_replaces_a_wrong_one(self):
+        fm, body = rp.split(self.root / "deeper/both-0.md")
+        _, fm2, body2, detail = bench.fit(self.first("both"))
+        self.assertEqual((body2, detail["question"], fm2["check"][0]["answer"]), (body, 1, 0))
+        self.assertEqual(fm2["check"][0]["options"][2], {"zh": "来试探耶稣的人", "en": "Those who came to test Jesus"})
+        fm2["check"][0]["options"][2] = fm["check"][0]["options"][2]
+        self.assertEqual(fm2, fm)
+
+    def test_view_and_date_change_both_languages(self):
+        for kind in ("view", "date"):
+            t = self.first(kind)
+            fm, body = rp.split(self.root / f"{t['lesson']}.md")
+            _, fm2, body2, _ = bench.fit(t)
+            self.assertEqual(fm2, fm)
+            self.assertIn(t["new"][0], body2)
+            self.assertIn(t["new"][1], body2)
+            self.assertEqual(body2.replace(t["new"][0], t["old"][0]).replace(t["new"][1], t["old"][1]), body)
+
+    def test_stale_templates_are_recognized(self):
+        cases = {
+            "explain": ("Verses 1-2 say", "Verse 2 says", "has changed"),
+            "both": ("answer: 0", "answer: 2", "now keyed"),
+            "view": ("Jesus was indignant", "Jesus was angry", "found 0 times"),
+            "date": ("indignant", "angry", "words that show the error are gone"),
+        }
+        for kind, (old, new, why) in cases.items():
+            t = self.first(kind)
+            self.save(t["lesson"], LESSON.replace(old, new))
+            with self.subTest(kind), self.assertRaisesRegex(bench.TemplateError, f"{t['lesson']}.*{why}"):
+                bench.fit(t)
+        (self.root / "deeper/date-1.md").unlink()
+        with self.assertRaisesRegex(bench.TemplateError, "file is gone"):
+            bench.fit(self.templates[-2])
+
+    def test_same_seed_same_packets_and_lessons_untouched(self):
+        def lessons():
+            return {p: p.read_bytes() for p in rp.all_lessons()}
+
+        before, first = lessons(), self.make()
+        self.assertEqual(first[0], 0)
+        self.assertEqual(sorted(p["kind"] for p in first[2].values()), sorted(bench.plan(11)))
+        self.assertEqual(self.make()[2:], first[2:])
+        self.assertGreater(len({frozenset(self.make(seed)[2]) for seed in range(6)}), 1)
+        self.assertEqual(lessons(), before)
+
+    def test_make_skips_a_stale_template_and_uses_another(self):
+        for n in (0, 1):
+            self.save(f"deeper/view-{n}", LESSON.replace("Jesus was indignant", "Jesus was angry"))
+        skipped = set()
+        for seed in range(8):
+            code, out, planted, _ = self.make(seed)
+            self.assertEqual(code, 0)
+            self.assertEqual([lid for lid, p in planted.items() if p["kind"] == "view"], ["deeper/view-2"])
+            skipped |= {n for n in (0, 1) if f"skipped: view template for deeper/view-{n}" in out}
+        self.assertEqual(skipped, {0, 1})
+
+    def test_make_stops_when_a_kind_has_none_left(self):
+        for n in range(3):
+            self.save(f"deeper/view-{n}", LESSON.replace("Jesus was indignant", "Jesus was angry"))
+        code, out, _, _ = self.make()
+        self.assertEqual(code, 2)
+        self.assertIn("no usable view template is left", out)
+
+    def test_templates_command_lists_stale_ones_without_failing(self):
+        self.assertEqual(self.run_tool("templates"), (0, "templates: 12, stale: 0\n"))
+        self.save("deeper/view-1", LESSON.replace("Jesus was indignant", "Jesus was angry"))
+        code, out = self.run_tool("templates")
+        self.assertEqual(code, 0)
+        self.assertIn("stale: view template for deeper/view-1", out)
+        self.assertIn("templates: 12, stale: 1", out)
+
+
+class WrittenTemplates(unittest.TestCase):
+    """The shape of bench_templates.py itself, without opening the lessons."""
+
+    def test_templates_are_bilingual_and_no_lesson_is_shared(self):
+        lessons = [t["lesson"] for t in bench_templates.TEMPLATES]
+        self.assertEqual(len(lessons), len(set(lessons)))
+        self.assertEqual({t["kind"] for t in bench_templates.TEMPLATES}, set(bench.TEMPLATE_KINDS))
+        for t in bench_templates.TEMPLATES:
+            with self.subTest(t["lesson"]):
+                self.assertTrue(t["note"] and all(t["proof"]))
+                self.assertTrue(all(a != b for a, b in zip(t["old"], t["new"])))
+
+    def test_date_changes_one_year_the_same_way_in_both_languages(self):
+        for t in bench_templates.TEMPLATES:
+            if t["kind"] == "date":
+                old, new = ([re.search(r"1\d{3}", x).group() for x in t[k]] for k in ("old", "new"))
+                self.assertEqual(old[0], old[1])
+                self.assertEqual(new[0], new[1])
+                self.assertNotEqual(old, new)
 
 
 if __name__ == "__main__":
