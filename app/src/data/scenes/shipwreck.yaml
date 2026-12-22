@@ -29,7 +29,15 @@ stations:
     en: Paul is a prisoner on the way to Rome, in the charge of a centurion named Julius. At Myra in Lycia they change to a ship from Alexandria that is bound for Italy. Verse 38 shows that it carries wheat.
   stated: { zh: "船从亚历山大来，要往意大利去；保罗和别的囚犯在船上", en: "The ship is from Alexandria and bound for Italy, with Paul and other prisoners aboard" }
   guess: { zh: "船的大小、颜色和帆，还有码头和城。红色的顶帆和船尾的鹅颈，借自别的古船", en: "The size, colours and sails of the ship, the quay and the town. The red topsail and the goose neck at the stern are borrowed from other ancient ships" }
-  history: []
+  history:
+  - text: { zh: "公元前1世纪在拉马德拉格德吉安沉没的罗马运酒船，长约40米、宽9米，估计深约4.5米。", en: "The Roman wine ship wrecked at La Madrague de Giens in the 1st century BC was about 40 m long and 9 m wide, with an estimated depth of about 4.5 m." }
+    source: { label: { zh: "波梅，1982 年", en: "Pomey, 1982" }, url: "https://ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Navires/MadragueGiens/Pomey1982-MadragueGiens.pdf" }
+  - text: { zh: "公元2世纪的琉善记下一艘叫“伊西斯”号的运粮船：长约180英尺，宽略多于45英尺，从甲板到船底44英尺。在他写的对话里，这些数字是船上一个人说的，看来就是带他们参观的造船匠。", en: "Lucian, writing in the 2nd century AD, reports a grain ship called the Isis as 180 feet long, a little more than 45 feet wide and 44 feet from deck to keel. In his dialogue the figures come from a man on the ship, apparently the shipwright who showed the visitors round." }
+    source: { label: { zh: "琉善《船》", en: "Lucian, The Ship" }, url: "https://cts.perseids.org/read/greekLit/tlg0062/tlg065/perseus-eng4/5-6" }
+  - text: { zh: "琉善笔下的“伊西斯”号，弯起的船尾有镀金的装饰，船头两侧有女神像，船上有彩画，上帆是朱红色的。", en: "Lucian's Isis had a gilded ornament at the curved stern, a figure of the goddess on each side of the bow, paintings and a scarlet topsail." }
+    source: { label: { zh: "琉善《船》", en: "Lucian, The Ship" }, url: "https://cts.perseids.org/read/greekLit/tlg0062/tlg065/perseus-eng4/5-6" }
+  - text: { zh: "托洛尼亚浮雕一般定在公元2世纪末或3世纪初。上面的船，船尾刻着一只鹅或天鹅，有舱房、大舵桨，船身旁边还有一只小船。", en: "The ship on the Torlonia relief, usually dated to the late 2nd or early 3rd century AD, has a carved goose or swan at the stern, a cabin, a large steering oar and a small boat beside the hull." }
+    source: { label: { zh: "奥斯提亚考古网站", en: "Ostia Antica website" }, url: "https://ostia-antica.org/portus/forum-vinarium-torlonia.htm" }
   go: { zh: "开往克里特", en: "Sail for Crete" }
 - id: havens
   name: { zh: "佳澳", en: "Fair Havens" }
@@ -41,7 +49,13 @@ stations:
     en: The ship has made slow progress and it is late in the season. Paul advises them to stay, but the centurion trusts the master and the owner. When a soft south wind begins to blow, they weigh anchor.
   stated: { zh: "保罗的警告，和百夫长听了谁的话", en: "Paul's warning, and whose advice the centurion took" }
   guess: { zh: "海湾的样子，他们在哪里商量", en: "The shape of the bay, and where they talked" }
-  history: []
+  history:
+  - text: { zh: "27:9的禁食节期就是赎罪日。如果这次航行在公元59年，那天大约是10月5日。", en: "The Fast in Acts 27:9 is the Day of Atonement; if the voyage was in AD 59, it fell on about 5 October." }
+    source: { label: { zh: "贝雷斯福德，2013 年", en: "Beresford, 2013" }, url: "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Beresford2013-AncientSailingSeason.pdf" }
+  - text: { zh: "晚期罗马作家韦格蒂乌斯说，大约5月27日到9月14日航海安全，此后到11月11日没有把握，再到次年3月10日海路关闭。", en: "Vegetius, a late Roman writer, calls the sea safe from about 27 May to 14 September, doubtful until 11 November, and closed until 10 March." }
+    source: { label: { zh: "贝雷斯福德，2013 年", en: "Beresford, 2013" }, url: "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Beresford2013-AncientSailingSeason.pdf" }
+  - text: { zh: "贝雷斯福德认为，这些日期主要是针对划桨战船说的，商船能航行的时间更长。", en: "Beresford argues that these dates were meant mainly for oared warships and that merchant ships could sail for longer." }
+    source: { label: { zh: "贝雷斯福德，2013 年", en: "Beresford, 2013" }, url: "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Beresford2013-AncientSailingSeason.pdf" }
   check:
     q: { zh: "百夫长听了谁的话？", en: "Whose advice did the centurion follow?" }
     options:
@@ -60,7 +74,15 @@ stations:
     en: The wind soon changes. The ship cannot face it and is driven along. Under the shelter of a small island they manage, with difficulty, to bring the boat aboard, and then use cables to strengthen the ship.
   stated: { zh: "小船拉上来了，缆索捆住了船，他们怕撞在赛耳底的沙滩上", en: "The boat is brought aboard, cables hold the ship, and they fear the sandbars of Syrtis" }
   guess: { zh: "缆索怎样捆，小船怎样吊上来，这两件事画在了一起。这里把“落下篷”画成放下帆和帆桁；英文 WEB 译本写的是放下海锚", en: "How the cables ran and how the boat was hoisted; the two are shown together. The scene shows the sail and its yard lowered, as the Chinese text has it. The WEB says they lowered the sea anchor" }
-  history: []
+  history:
+  - text: { zh: "最古老的几份抄本把这风叫作 Euraquilo，由“东风”和“东北风”两个词合成；较晚的抄本写作 Euroclydon。", en: "The oldest manuscripts call the wind Euraquilo, a word joined from the names for the east wind and the north-east wind, while later copies read Euroclydon." }
+    source: { label: { zh: "黑斯廷斯《新约词典》", en: "Hastings, Dictionary of the New Testament" }, url: "https://studylight.org/dictionaries/eng/hdn/e/euraquilo.html" }
+  - text: { zh: "27:16的小岛就是今天的加夫多斯岛，在克里特以南，最高处345米。", en: "The small island of Acts 27:16 is identified with Gavdos, south of Crete, whose highest point is 345 m." }
+    source: { label: { zh: "维基百科“加夫多斯”", en: "Wikipedia, Gavdos" }, url: "https://en.wikipedia.org/wiki/Gavdos" }
+  - text: { zh: "27:17的缆索怎样捆，19世纪的学者看法不同：有人认为从船底横着绕过去，有人认为从船头到船尾纵着拉。", en: "Scholars of the 19th century disagreed about the cables of Acts 27:17: some thought they went under the hull from side to side, others that they ran the length of the ship from bow to stern." }
+    source: { label: { zh: "较早的注释书，BibleHub", en: "Older commentaries, BibleHub" }, url: "https://biblehub.com/commentaries/acts/27-17.htm" }
+  - text: { zh: "27:17说放下来的东西，有人解释为主帆和帆桁，有人解释为高处的帆和索具，也有人解释为用绳子放下重物来减慢船速。", en: "The gear of Acts 27:17 is variously explained as the main yard and its sail, sails and rigging taken down from aloft, or weights let down on ropes to slow the ship." }
+    source: { label: { zh: "较早的注释书，BibleHub", en: "Older commentaries, BibleHub" }, url: "https://biblehub.com/commentaries/acts/27-17.htm" }
   go: { zh: "第二天", en: "The next day" }
 - id: cargo
   name: { zh: "抛货物", en: "Throwing the cargo over" }
@@ -71,7 +93,9 @@ stations:
     en: The ship labours in the waves. First they throw some things into the sea, and on the third day they throw out the ship's tackle with their own hands. The wheat is still aboard.
   stated: { zh: "抛了两次，第二次抛的是船上的器具", en: "They threw things out twice, and the second time it was the ship's tackle" }
   guess: { zh: "箱子、货包和坛子是什么货物，抛出去的那根木杆。两天的事画在了一起", en: "What was in the chests, bales and jars, and the spar that goes over. The two days are shown as one moment" }
-  history: []
+  history:
+  - text: { zh: "第三天扔掉的是什么，较早的注释者说法不一：有的说是船上的家具用品，有的说是船帆和绳索，也有的说是主帆桁或行李。", en: "Older commentators differ on what was thrown out on the third day: ship's furniture, sails and ropes, the great yard, or baggage." }
+    source: { label: { zh: "较早的注释书，BibleHub", en: "Older commentaries, BibleHub" }, url: "https://biblehub.com/commentaries/acts/27-19.htm" }
   go: { zh: "许多天以后", en: "Many days later" }
 - id: dark
   name: { zh: "没有太阳和星辰", en: "No sun or stars" }
@@ -82,7 +106,13 @@ stations:
     en: There is no light in the sky to steer by, and the people have long gone without food. Paul stands among them. He says an angel of God stood by him in the night and told him that God has given him everyone who sails with him. No life will be lost, only the ship.
   stated: { zh: "多日不见太阳和星辰；保罗站在众人中间说话", en: "No sun or stars for many days, and Paul standing among them to speak" }
   guess: { zh: "这一幕画成夜里，还有那盏灯的样子。经文没有写保罗说话的时辰", en: "The night, and the kind of lamp. Acts does not say at what hour Paul spoke" }
-  history: []
+  history:
+  - text: { zh: "较早的注释者说，27:27的亚得里亚海范围比今天大，希腊、意大利和西西里之间的海面也算在内。", en: "Older commentators say the Adriatic of Acts 27:27 was wider than today's and took in the sea between Greece, Italy and Sicily." }
+    source: { label: { zh: "较早的注释书，BibleHub", en: "Older commentaries, BibleHub" }, url: "https://biblehub.com/commentaries/acts/27-27.htm" }
+  - text: { zh: "詹姆斯·史密斯推算：船在大风里顶风漂流，每天约36英里，从那个小岛到马耳他约477英里，要漂十三天多一点。", en: "James Smith reckoned that a ship lying to in a gale would drift about 36 miles a day and cover the roughly 477 miles from the small island to Malta in a little over 13 days." }
+    source: { label: { zh: "《麦克林托克与斯特朗百科》", en: "McClintock and Strong Cyclopedia" }, url: "https://biblicalcyclopedia.com/S/shipwreck.html" }
+  - text: { zh: "贝雷斯福德提出异议：那一带的东北大风通常只刮一两天，最多五天，而且天空晴朗，和《使徒行传》写的两周昏暗不同；他主张谨慎使用这段记载。", en: "Beresford objects that north-easterly gales there usually last a day or two, five at most, and bring clear skies, unlike the two dark weeks in Acts, and he urges caution in using the account." }
+    source: { label: { zh: "贝雷斯福德，2013 年", en: "Beresford, 2013" }, url: "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Beresford2013-AncientSailingSeason.pdf" }
   check:
     q: { zh: "保罗说，这一次会失去什么？", en: "What did Paul say would be lost?" }
     options:
@@ -101,7 +131,13 @@ stations:
     en: About midnight the sailors sense that land is near, and they measure the depth. A fathom is about the span of outstretched arms. The sailors try to leave in the boat. After Paul speaks, the soldiers cut its ropes and let it fall away.
   stated: { zh: "两次探到的深度，从船尾抛下四个锚，大家盼着天亮", en: "The two depths, four anchors let go from the stern, and the wish for daylight" }
   guess: { zh: "锚的样子，远处的浪花。探水、抛锚和放走小船本来有先后，这里画在了一起。经文没有写水手凭什么觉得靠近了陆地", en: "The look of the anchors, and the breakers ahead. The soundings, the anchors and the loss of the boat came one after another; here they are shown together. Acts does not say what made the sailors think land was near" }
-  history: []
+  history:
+  - text: { zh: "典型的罗马测深锤是钟形的铅块，重约5公斤，底部有凹槽，抹上油脂，可以粘起海底的泥沙。", en: "A typical Roman sounding-weight was a bell-shaped piece of lead of about 5 kg, with a hollow in the base for tallow that brought up a sample of the sea bed." }
+    source: { label: { zh: "奥尔森论测深锤", en: "Oleson on sounding weights" }, url: "https://web.uvic.ca/~jpoleson/Sounding%20weights/Oleson%20Sounding%20Leads.pdf" }
+  - text: { zh: "内米湖出土的一支锚，约公元35年，锚杆和锚臂是木头的，臂尖包铁，横杆是铅的。", en: "An anchor of about AD 35 from Lake Nemi had a wooden shank and arms with iron tips and a lead stock." }
+    source: { label: { zh: "格林威治皇家博物馆", en: "Royal Museums Greenwich" }, url: "https://www.rmg.co.uk/collections/objects/rmgc-object-539690" }
+  - text: { zh: "到现在，没有哪支锚或哪处沉船能证明属于保罗坐的船。1988年对圣保罗湾和萨利纳的调查确认那里古时用作港口，但没有找到和保罗直接有关的确凿证据。", en: "No anchor or wreck has been shown to come from Paul's ship; a survey in the bays of St Paul and Salina, made in 1988, found ancient harbour use but no hard evidence directly linked to him." }
+    source: { label: { zh: "马耳他大学资料库", en: "University of Malta repository" }, url: "https://www.um.edu.mt/library/oar/bitstream/123456789/11732/1/the%20mystery%20of%20St%20Paul%27s%20Shipwreck.pdf" }
   check:
     q: { zh: "四个锚是从哪里抛下去的？", en: "From where were the four anchors let go?" }
     options:
@@ -120,7 +156,11 @@ stations:
     en: As day is coming, Paul urges everyone to eat. He gives thanks to God in front of them all, breaks the bread and begins to eat. They all cheer up and eat too. When they have had enough, they throw the wheat into the sea to lighten the ship.
   stated: { zh: "保罗拿起饼，祝谢，擘开，吃了；船上 276 个人", en: "Paul took bread, gave thanks, broke it and ate; there were 276 people aboard" }
   guess: { zh: "饼的样子，大家聚在甲板的哪个地方，保罗脚下的木台。画面里只有一部分人", en: "The look of the bread, where on deck they met, and the step Paul stands on. Only some of the people are shown" }
-  history: []
+  history:
+  - text: { zh: "多数希腊文抄本写276人，梵蒂冈抄本写“约76人”。科尔认为，这是抄写的人看错了数字符号。", en: "Most Greek manuscripts read 276 people, while Codex Vaticanus reads about 76, which Cole explains as a misreading of number signs." }
+    source: { label: { zh: "Text & Canon Institute", en: "Text & Canon Institute" }, url: "https://textandcanon.org/?p=4983" }
+  - text: { zh: "约瑟夫说，他去罗马坐的船在亚得里亚海沉没，船上约有600人；众人游了一夜，约80人被一艘古利奈的船救起。", en: "Josephus says that the ship he took to Rome sank in the Adriatic with about 600 people aboard, and that about 80 were picked up by a ship of Cyrene after swimming all night." }
+    source: { label: { zh: "约瑟夫《自传》", en: "Josephus, Life" }, url: "https://gutenberg.org/files/2846/2846-h/2846-h.htm" }
   go: { zh: "天亮了", en: "Daylight" }
 - id: bay
   name: { zh: "搁浅", en: "Aground" }
@@ -131,7 +171,11 @@ stations:
     en: The land is strange to them. They see a bay with a beach. They leave the anchors in the sea, untie the rudder ropes, raise the foresail and make for the shore. The bow sticks fast, and the stern begins to break up in the waves.
   stated: { zh: "船头陷住不动，船尾被浪冲坏", en: "The bow stuck and would not move, and the waves broke up the stern" }
   guess: { zh: "海湾的样子，离岸有多远", en: "The shape of the bay, and how far the beach was" }
-  history: []
+  history:
+  - text: { zh: "较早的注释者解释27:40的舵绳，说抛锚时船的两支舵桨被提出水面、用绳子绑住，这时水手才把绳子松开。", en: "Older commentators explain the rudder bands of Acts 27:40 as ropes that held the two steering oars up out of the water while the ship lay at anchor. The sailors now untied them." }
+    source: { label: { zh: "较早的注释书，BibleHub", en: "Older commentaries, BibleHub" }, url: "https://biblehub.com/commentaries/acts/27-40.htm" }
+  - text: { zh: "传统的地点是圣保罗湾，也有人主张萨利纳或圣托马斯湾，哪一处都没有得到证实。", en: "St Paul's Bay is the traditional place, but Salina and St Thomas Bay have also been proposed, and no site is proven." }
+    source: { label: { zh: "马耳他大学资料库", en: "University of Malta repository" }, url: "https://www.um.edu.mt/library/oar/bitstream/123456789/11732/1/the%20mystery%20of%20St%20Paul%27s%20Shipwreck.pdf" }
   go: { zh: "上岸", en: "To the shore" }
 - id: malta
   name: { zh: "上岸", en: "Ashore" }
@@ -143,7 +187,9 @@ stations:
     en: The soldiers mean to kill the prisoners so that none can swim away. The centurion wants to save Paul and stops them. Those who can swim go first, and the rest follow on planks and other things from the ship. Only then do they learn that the island is called Malta.
   stated: { zh: "众人都上了岸，一个也没有少", en: "All of them came safely to land" }
   guess: { zh: "海岸的样子，谁帮了谁。那堆火取自 28:2，当地人因为下雨和天冷生了火。这里把火和上岸画在了一起", en: "The look of the shore, and who helped whom. The fire comes from 28:2, where the islanders light one because of the rain and cold. Here it is shown together with the landing" }
-  history: []
+  history:
+  - text: { zh: "也有人主张船是在希腊的凯法洛尼亚岛失事的，学者对这个说法有批评。", en: "Some place the shipwreck at Cephalonia in Greece instead of Malta, a view that other scholars have criticised." }
+    source: { label: { zh: "马耳他大学资料库", en: "University of Malta repository" }, url: "https://www.um.edu.mt/library/oar/bitstream/123456789/36750/1/MT%2c_43%282%29_-_BR.pdf" }
   check:
     q: { zh: "百夫长为什么拦住士兵？", en: "Why did the centurion stop the soldiers?" }
     options:
