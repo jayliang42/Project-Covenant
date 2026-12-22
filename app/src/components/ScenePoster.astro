@@ -1,6 +1,27 @@
 ---
-/** Drawn cover for a walk-through scene: the tent at dusk. Decorative; the link beside it carries the words. */
+/** Drawn cover for a walk-through scene. Decorative; the link beside it carries the words. */
+interface Props { slug: string }
+const { slug } = Astro.props;
 ---
+{slug === 'shipwreck' ? (
+<svg class="scene-poster" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="sw-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1428" /><stop offset=".6" stop-color="#23465c" /><stop offset="1" stop-color="#6d9a95" /></linearGradient>
+    <radialGradient id="sw-lamp"><stop offset="0" stop-color="#ffd27a" /><stop offset="1" stop-color="#ffd27a" stop-opacity="0" /></radialGradient>
+  </defs>
+  <path fill="url(#sw-sky)" d="M0 0h320v180H0z" />
+  <path fill="#0a1020" opacity=".7" d="M0 0h320v30c-40 22-70 4-110 16S130 66 88 50 30 60 0 46z" />
+  <path fill="#1d4a5c" d="M0 118c40-26 74-20 104 2s70 24 112-8 78-22 104-6v74H0z" />
+  <g transform="rotate(-9 170 104)">
+    <path stroke="#2a1c17" stroke-width="4" d="M170 106V34M212 104l16-30" /><path stroke="#5b4636" stroke-width="3" d="M134 78h72" />
+    <path fill="#d8ccb2" d="M136 79h68l-4 9-14-3-16 5-16-5-14 4z" /><path fill="#a8322a" d="M216 76l22-4 2 17-18 5z" />
+    <path fill="#3a261d" d="M108 92c-7-9-5-20 4-23-3 8 2 13 10 19 34 13 70 13 112 2-4 20-16 34-32 38h-62c-18-4-28-18-32-36z" /><path fill="none" stroke="#a8502f" stroke-width="3" d="M112 100c36 12 74 12 118 0" />
+    <circle cx="140" cy="88" r="16" fill="url(#sw-lamp)" /><circle cx="140" cy="88" r="2.5" fill="#fff0c4" />
+  </g>
+  <path fill="#2f6b74" d="M0 142c34-24 66-26 100-6s58 16 92-4 86-22 128 2v46H0z" /><path fill="none" stroke="#dcefe6" stroke-width="3" stroke-linecap="round" d="M52 126c20-3 34 4 50 12M196 132c22-12 44-16 68-12" />
+  <path fill="#123643" d="M0 164c50-18 90-10 140 0s110 6 180-10v26H0z" />
+</svg>
+) : (
 <svg class="scene-poster" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
   <defs>
     <linearGradient id="sp-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#231550" /><stop offset=".55" stop-color="#8a3a6c" /><stop offset="1" stop-color="#f08a52" /></linearGradient>
@@ -19,4 +40,5 @@
   <path fill="#efe2cd" d="M28 150h96v18H28zM196 150h96v18h-96z" />
   <path fill="#a6532f" d="M151 142h18v9h-18z" /><path fill="#ffb347" d="M155 142c-2-7 3-8 4-14 4 5 8 8 6 14z" />
 </svg>
+)}
 <style>.scene-poster { display: block; width: 100%; height: 100%; }</style>

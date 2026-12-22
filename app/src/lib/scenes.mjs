@@ -9,11 +9,12 @@ const DIR = ['src/data/scenes', 'app/src/data/scenes'].map((p) => resolve(proces
 
 /**
  * @typedef {{ zh: string, en: string }} Text
- * @typedef {{ id: string, name: Text, size: Text, about: Text, stated: Text, guess: Text, go: Text,
+ * @typedef {{ id: string, name: Text, place?: Text, size: Text, about: Text, stated: Text, guess: Text, go: Text,
  *   verses: { ref: string, refEn: string, zh: string, en: string }[],
  *   history: { text: Text, source: { label: Text, url: string } }[],
  *   check?: { q: Text, options: Text[], answer: number, explain: Text } }} Station
  * @typedef {{ slug: string, title: Text, summary: Text, minutes: number, engine: string,
+ *   start: Text, above: { button: Text, note: Text }, night?: boolean,
  *   stations: Station[], lessons?: Record<string, string> }} Scene
  */
 

@@ -1,8 +1,13 @@
 // The page around a walk-through scene: stops, quiz, text version. The 3D itself is in ./scenes/.
-import type { SceneController, SceneName, SceneOptions } from './scenes/tabernacle.js';
+import type { SceneOptions } from './scenes/tabernacle.js';
 
-const engines: Record<string, () => Promise<(canvas: HTMLCanvasElement, o: SceneOptions) => SceneController>> = {
-  tabernacle: () => import('./scenes/tabernacle.js').then((m) => m.mountTabernacle),
+/** What every engine gives the page; each engine has its own stop names. */
+type SceneController = Omit<import('./scenes/tabernacle.js').SceneController, 'project'> & { project(name: string): { x: number; y: number; visible: boolean } };
+
+type Engine = (canvas: HTMLCanvasElement, o: SceneOptions) => SceneController;
+const engines: Record<string, () => Promise<Engine>> = {
+  tabernacle: () => import('./scenes/tabernacle.js').then((m) => m.mountTabernacle as Engine),
+  shipwreck: () => import('./scenes/shipwreck.js').then((m) => m.mountShipwreck as unknown as Engine),
 };
 
 const body = document.body;
@@ -86,7 +91,7 @@ function place() {
   if (!above || !scene) return;
   const wide = innerWidth > innerHeight;
   const names = all<HTMLButtonElement>('.labels button').flatMap((b) => {
-    const p = scene!.project(b.dataset.label as SceneName);
+    const p = scene!.project(b.dataset.label!);
     b.hidden = !p?.visible;
     return p?.visible ? [{ b, x: p.x, y: p.y, along: wide ? p.x : p.y, across: wide ? p.y : p.x, size: wide ? b.offsetWidth : 36, at: 0, side: 0 }] : [];
   });
@@ -113,7 +118,9 @@ function place() {
     const back = Math.max(edge - limit, Math.min(moved / (row.length || 1), (row[0]?.at ?? 0) - (wide ? 8 : 64)));
     for (const n of row) {
       const at = n.at - back;
-      const near = middle + side * gap;
+      // Beside the row, and clear of every object at the same height.
+      const local = names.filter((o) => Math.abs(o.along - at - n.size / 2) < n.size / 2 + 12).map((o) => side * (o.across - middle));
+      const near = middle + side * Math.max(gap, ...local.map((d) => d + 28));
       const w = n.b.offsetWidth;
       const x = wide ? at : Math.max(4, Math.min(innerWidth - w - 4, side < 0 ? near - w : near));
       const y = wide ? (side < 0 ? near - 36 : near) : at;

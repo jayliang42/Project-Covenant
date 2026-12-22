@@ -58,6 +58,9 @@ def check_text(where: str, t) -> list[str]:
 
 def check_scene(slug: str, d: dict) -> list[str]:
     out = check_text(f"{slug}.title", d.get("title")) + check_text(f"{slug}.summary", d.get("summary"))
+    above = d.get("above") or {}
+    out += check_text(f"{slug}.start", d.get("start"))
+    out += check_text(f"{slug}.above.button", above.get("button")) + check_text(f"{slug}.above.note", above.get("note"))
     stations = d.get("stations") or []
     ids = [s.get("id") for s in stations]
     if len(set(ids)) != len(ids) or not ids:
@@ -66,6 +69,8 @@ def check_scene(slug: str, d: dict) -> list[str]:
         at = f"{slug}.{s.get('id')}"
         for k in TEXTS:
             out += check_text(f"{at}.{k}", s.get(k))
+        if "place" in s:
+            out += check_text(f"{at}.place", s["place"])
         if not s.get("verses"):
             out.append(f"{at}: needs a verse")
         for ref in s.get("verses") or []:
