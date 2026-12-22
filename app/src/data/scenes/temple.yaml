@@ -14,9 +14,9 @@ stations:
   name: { zh: "殿的院子", en: "The court" }
   size: { zh: "殿长 60 肘，约 27 米；高 30 肘，约 13.5 米", en: "The house: 60 cubits long, about 27 m, and 30 high, about 13.5 m" }
   verses: [1 Kings 6:2, 1 Kings 6:7, 1 Kings 6:36]
-  about: { zh: "所罗门在作王的第四年动工，用了七年建成。石头在山里就凿好了，建殿的地方听不见铁器的响声。殿的周围靠墙造了三层旁屋（王上 6:5-6）。这里的米数按 1 肘约 45 厘米换算。", en: "Solomon began to build in the fourth year of his reign, and the work took seven years. The stone was cut at the quarry, so no iron tool was heard where the house stood. Side rooms in three storeys were built against the walls (1 Kings 6:5-6). The metres here take a cubit as about 45 cm." }
+  about: { zh: "所罗门在作王的第四年动工，用了七年建成。石头在山里就凿好了，建殿的地方听不见铁器的响声。殿的周围靠墙造了三层旁屋（王上 6:5-6）。这里的米数按 1 肘约 45 厘米换算。", en: "Solomon began to build in the fourth year of his reign, and the work took seven years. The stone was cut at the quarry, so no iron tool was heard where the house stood. Side rooms in three storeys were built against the walls (1 Kings 6:5-6). Here a cubit is counted as about 45 cm." }
   stated: { zh: "殿的长宽高，石头先凿好，内院的墙用三层石头、一层香柏木", en: "The length, width and height, the stone cut beforehand, and an inner court wall of three courses of stone and one of cedar" }
-  guess: { zh: "院子有多大，门在哪里，铺地、山坡和城，平的屋顶，窗户有几扇。历代志下 3:4 说廊子高 120 肘，列王纪上没有写高度，这里画得和殿一样高", en: "The size of the courts, the gate, the paving, the hill and the town, the flat roof, and the number of windows. 2 Chronicles 3:4 makes the porch 120 cubits high, and 1 Kings gives no height. Here it is as high as the house" }
+  guess: { zh: "院子有多大，门在哪里，铺地、山坡和城，平的屋顶，窗户有几扇，旁屋的小窗。历代志下 3:4 说廊子高 120 肘，列王纪上没有写高度，这里画得和殿一样高", en: "The size of the courts, the gate, the paving, the hill and the town, the flat roof, the number of windows, and the small openings of the side rooms. 2 Chronicles 3:4 makes the porch 120 cubits high, and 1 Kings gives no height. Here it is as high as the house" }
   history:
   - text: { zh: "圣殿原址从来没有发掘过，所以考古没有关于这座建筑的直接资料。研究靠的是圣经经文，以及和别处出土的东西作比较。", en: "The site of the temple has never been excavated, so archaeology has no direct data on the building. Research depends on the biblical text and on comparison with other finds." }
     source: { label: { zh: "加芬克尔、穆姆丘奥卢，2019 年", en: "Garfinkel and Mumcuoglu, 2019" }, url: "https://www.mdpi.com/2077-1444/10/3/198" }
@@ -150,7 +150,7 @@ stations:
   verses: [1 Kings 6:20, 1 Kings 6:27, 1 Kings 8:6, 1 Kings 8:9]
   about: { zh: "约柜安放在两个大基路伯的翅膀底下。基路伯用橄榄木做成，贴上金子，高 10 肘，约 4.5 米。平时进这里的只有大祭司，一年一次（利 16 章）。", en: "The ark rests beneath the wings of two great cherubim. They were made of olive wood covered with gold and stood 10 cubits high, about 4.5 m. In ordinary times only the high priest entered here, once a year (Leviticus 16)." }
   stated: { zh: "翅膀张开，外边的碰到两面墙，里边的彼此相接；约柜里只有两块石版", en: "The outer wings touched the two walls and the inner wings met; in the ark were only the two stone tablets" }
-  guess: { zh: "基路伯的身体是什么样子，约柜朝哪个方向。约柜盖上的小基路伯取自出埃及记 25 章。这里的光只是为了让人看得见", en: "What the bodies of the cherubim looked like, and which way the ark lay. The small cherubim on the lid come from Exodus 25. The light is only there so that the room can be seen" }
+  guess: { zh: "基路伯的身体、衣服和头发是什么样子，约柜朝哪个方向。约柜盖上的小基路伯取自出埃及记 25 章。这里的光只是为了让人看得见", en: "What the bodies, robes and hair of the cherubim looked like, and which way the ark lay. The small cherubim on the lid come from Exodus 25. The light is only there so that the room can be seen" }
   history:
   - text: { zh: "公元1世纪的约瑟夫谈到所罗门的基路伯时说，没有人说得出它们是什么样子，连猜也猜不出。", en: "Josephus, in the 1st century AD, says of Solomon's cherubim that nobody can say or even guess what they looked like." }
     source: { label: { zh: "约瑟夫《犹太古史》", en: "Josephus, Antiquities" }, url: "https://lexundria.com/j_aj/8.73/wst" }

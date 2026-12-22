@@ -94,7 +94,7 @@ vec3 wallGlow(vec3 q, float blur){ // light that comes from the point q of the r
     return c * uLamp;
   }
   float d = distance(q, vec3(-24.6, 2.2, 0.)); vec3 c = vec3(.60, .33, .115) * (1.2 / (d * d * .3 + 1.6) * uOpenIn + .075 * uSeen);
-  if (q.x > -24.7) { float so = .2 + 3.6 * blur; c += vec3(1.1, .60, .25) * uOpenIn * (1. - .85 * blur) * smoothstep(-.9 - so, -.9 + so * .3, -abs(q.z)) * smoothstep(-4.4 - so, -4.4 + so * .3, -q.y); } // the lit doorway, softer in rougher gold
+  { float so = .2 + 3.6 * blur; c += vec3(1.1, .60, .25) * uOpenIn * smoothstep(-26.6, -24.6, q.x) * (1. - .85 * blur) * smoothstep(-.9 - so, -.9 + so * .3, -abs(q.z)) * smoothstep(-4.4 - so, -4.4 + so * .3, -q.y); } // the lit doorway, softer in rougher gold
   return c * uLamp * .72;
 }
 float into(float p, float r, float a, float b){ return abs(r) < 1e-4 ? 1e4 : ((r > 0. ? b : a) - p) / r; }
@@ -107,7 +107,7 @@ const LAMPS_ON = /* glsl */ `@
   bool inn = vRoom.x < -24.3; float lit = step(vRoom.x, -5.);
   float floorUp = smoothstep(.7, .95, lN.y) * step(vRoom.y, .2), streak = 0.;
   if (inn) { // light from the doorway; a little more of it on the ark, so that a phone shows it
-    vec3 L = vec3(-24.4, 2.1, 0.) - vRoom; float d2 = dot(L, L); L *= inversesqrt(max(d2, 1e-4)); vec3 qa = vRoom - vec3(ARKX + .3, .7, 0.); float near = exp(-dot(qa, qa) * .75), nl = max(dot(lN, L), 0.), nh = max(dot(lN, normalize(L + lV + vec3(1e-4))), 0.), dn = nh * nh * (a2 - 1.) + 1., at = 3.6 / (d2 + 3.) * uOpenIn * (1. + 2.6 * near) * mix(.4, 1., smoothstep(-33.55, -33.3, vRoom.x));
+    vec3 L = vec3(-24.4, 2.1, 0.) - vRoom; float d2 = dot(L, L); L *= inversesqrt(max(d2, 1e-4)); vec3 qa = vRoom - vec3(ARKX + .3, .7, 0.); float near = exp(-dot(qa, qa) * .9), nl = max(dot(lN, L), 0.), nh = max(dot(lN, normalize(L + lV + vec3(1e-4))), 0.), dn = nh * nh * (a2 - 1.) + 1., at = 3.6 / (d2 + 3.) * uOpenIn * (1. + 4.2 * near) * mix(.24, 1., smoothstep(-33.55, -33.3, vRoom.x));
     sum = vec3(nl * at); gl = vec3(min(a2 / (3.1416 * dn * dn), 8.) * nl * at);
   } else if (lit > .5) {
     // all ten lamps, or on a slow device the six nearest, which fade out before another one takes their place
@@ -124,7 +124,7 @@ const LAMPS_ON = /* glsl */ `@
   vec3 r = reflect(-lV, lN); r = normalize(mix(r, lN, ro * ro * .6) + vec3(1e-5));
   reflectedLight.directDiffuse += material.diffuseColor * FLAME * sum * uLamp * lit * 1.25;
   reflectedLight.directSpecular += (f0 + (1. - f0) * rim * .3) * spec * uLamp * lit * 3.;
-  reflectedLight.indirectSpecular += (f0 + (1. - f0) * rim * .3) * (roomAt(vRoom, r, ro) * (1.9 + floorUp * 1.6) + FLAME * streak * floorUp * uLamp * 1.5) * lit;
+  reflectedLight.indirectSpecular += (f0 + (1. - f0) * rim * .3) * (roomAt(vRoom, r, ro) * (inn ? mix(.5, 1., smoothstep(-33.55, -33.3, vRoom.x)) : 1.) * (1.9 + floorUp * 1.6) + FLAME * streak * floorUp * uLamp * 1.5) * lit;
   reflectedLight.indirectDiffuse += material.diffuseColor * (roomAt(vRoom, lN, 1.) * .8 + vec3(.02, .010, .005) * uLamp) * lit; }`;
 const lamplit = (mat, U) => patch(mat, 'lamplit', {
   uniforms: U, vertexHead: 'varying vec3 vRoom;', fragmentHead: LAMPLIGHT,
@@ -287,8 +287,8 @@ function makeMaterials(baker, tier, rnd, own, sky, room, noise) {
   patch(M.leafage, 'tufts', { uniforms: { uNoise: { value: noise } }, vertexHead: 'varying vec3 vTuft;', vertex: { project_vertex: '@\n { vec4 tw = vec4(transformed, 1.);\n #ifdef USE_INSTANCING\n tw = instanceMatrix * tw;\n #endif\n vTuft = tw.xyz; }' }, fragmentHead: 'uniform sampler2D uNoise; varying vec3 vTuft;', fragment: { map_fragment: '@ { float far = clamp(distance(vTuft, cameraPosition) / 160., 0., 1.), a = texture2D(uNoise, vTuft.xy * .23 + vTuft.z * .17).r, b = texture2D(uNoise, vTuft.zy * .61 + vTuft.x * .37).g, c = texture2D(uNoise, vTuft.xz * .9 + vTuft.y * .7).g, tf = a * .45 + b * .35 + c * .3; diffuseColor.rgb *= mix(.25 + 1.55 * tf, 1., far * .5); vec3 vn = normalize(vNormal), vv = normalize(vViewPosition); if (abs(dot(vn, vv)) < .5 * smoothstep(.42, .62, b * .5 + c * .5) + .06 && vTuft.y > -90.) discard; }' } });
   for (const k of ['hill', 'leafage', 'town', 'rock']) haze(M[k], sky, 1000);
   for (const k of ['bronze', 'petal', 'panel', 'cast', 'soot', 'goldPorch', 'goldDoor']) mellow(M[k], 0.75);
-  M.goldRough = M.gold.clone(); M.goldRough.roughness = 1.7; M.goldWing = M.goldFigure.clone(); M.goldWing.roughness = 1.0;
-  for (const k of ['wall', 'leaf', 'gold', 'floor', 'cedarIn', 'goldFigure', 'goldRough', 'goldWing', 'bread', 'white']) { lamplit(M[k], room); mellow(M[k], 1.0); M[k].userData.indoor = true; }
+  M.goldRough = M.gold.clone(); M.goldRough.roughness = 1.7; M.goldWing = M.goldFigure.clone(); M.goldWing.roughness = 1.0; M.strip = new T.MeshStandardMaterial({ color: 0x6e3c1c, roughness: 1 }); M.pole = M.goldFigure.clone(); Object.assign(M.pole, { color: new T.Color(0xf6c878), emissive: new T.Color(0x5a3410), emissiveIntensity: 0.55 });
+  for (const k of ['wall', 'leaf', 'gold', 'floor', 'cedarIn', 'goldFigure', 'goldRough', 'goldWing', 'pole', 'strip', 'bread', 'white']) { lamplit(M[k], room); mellow(M[k], 1.0); M[k].userData.indoor = true; }
   Object.values(M).forEach((m) => own.add(m));
   return M;
 }
@@ -332,7 +332,7 @@ function countryside(parent, M, rnd, fine) {
   for (let i = 0; i < 900 && trees.length < n; i++) { const a = rnd.range(0, 2 * PI), r = rnd.range(0, 1) ** 2.3, x = 3 + Math.cos(a) * (64 + r * 330), z = Math.sin(a) * (40 + r * 330); if (z > 66 && Math.abs(x) < 85 && z < 300) continue; if (Math.hypot(x - 116, z - 66) < 21 || Math.abs((x - 116) * 0.5 - (z - 66) * 0.866) < 9 && x > 40 && z > 25 || (x > 53 && x < 74 && Math.abs(z) < 7)) continue; trees.push({ p: [x, ground(x, z) - 0.15, z], r: [0, rnd.range(0, 6), 0], s: rnd.range(0.75, 1.35), c: rnd.pick(['#ffffff', '#e6ead0', '#cdd6b4', '#f2ecd2']) }); }
   // the town lies on the ridge to the south: plain flat-roofed houses
   for (let i = 0; i < 1500 && houses.length < (fine ? 190 : 130); i++) { const z = rnd.range(74, 300), x = rnd.range(-1, 1) * (30 + (z - 74) * 0.18) - 8 - (z - 74) * 0.1; if (houses.some((q) => Math.hypot(q.p[0] - x, q.p[2] - z) < 8.2)) continue; const w = rnd.range(5, 9), d = rnd.range(5, 8), h = rnd.range(2.8, 5.6); houses.push({ p: [x, ground(x, z) + h / 2 - 0.6, z], r: [0, rnd.range(-0.25, 0.25), 0], s: [w, h, d], c: rnd.pick(['#ffffff', '#f3e2ca', '#e4cdb0', '#fff4e2']) }); if (rnd.next() < 0.3) lit.push({ p: [x + w * 0.52, ground(x, z) + 1.4, z], size: 5, color: '#ff9a48', seed: rnd.next() }); }
-  const seen = (q) => Math.hypot(q.p[0] - 116, q.p[2] - 66) < 82, clear = (q) => { if (Math.hypot(q.p[0] - 67.5, q.p[2] - 18.2) < 4) return false; /* a terrace hides its trunk */ for (let k = 0.3; k < 0.97; k += 0.01) { const x = mix(116, q.p[0], k), z = mix(66, q.p[2], k); if (ground(x, z) + 0.3 > mix(8.5, q.p[1] + 0.35, k)) return false; } return true; }, nearby = trees.filter((q) => seen(q) && clear(q)), others = trees.filter((q) => !seen(q));
+  const seen = (q) => Math.hypot(q.p[0] - 116, q.p[2] - 66) < 82, clear = (q) => { if (Math.hypot(q.p[0] - 67.5, q.p[2] - 18.2) < 4) return false; /* a terrace hides its trunk */ for (let k = 0.3; k < 0.97; k += 0.01) { const x = mix(116, q.p[0], k), z = mix(66, q.p[2], k); if (ground(x, z) + 0.3 > mix(8.5, q.p[1] + 0.35, k)) return false; } return true; }, nearby = trees.filter((q) => seen(q) && clear(q)), others = trees.filter((q) => !seen(q) && Math.hypot(q.p[0] + 226, q.p[2] + 295) > 6);
   const box = worldUV(new T.BoxGeometry(1, 1, 1), 0.9); const grove = instances(olive(rnd, true), M.leafage, nearby, { cast: false }); grove.name = 'small'; parent.add(grove, instances(olive(rnd, false), M.leafage, others, { cast: false }), instances(box, M.town, houses, { cast: false })); return lit;
 }
 
@@ -366,8 +366,10 @@ function houseOutside(root, roof, M, U) {
     for (const c of WINDOWS) { const f = (a0, a1, y0, y1, q0, q1) => beam(w, M.cedarIn, c + a0, c + a1, y0, y1, Math.min(s * q0, s * q1), Math.max(s * q0, s * q1), 0.012); f(-W, -W + 0.04, WIN.y0, WIN.y1, 4.5, 5.86); f(W - 0.04, W, WIN.y0, WIN.y1, 4.5, 5.86); f(-W, W, WIN.y0, WIN.y0 + 0.04, 4.5, 5.86); f(-W, W, WIN.y1 - 0.04, WIN.y1, 4.5, 5.86); for (const q of [-0.17, 0.17]) f(q - 0.022, q + 0.022, WIN.y0, WIN.y1, 5.5, 5.55); for (let i = 1; i < 5; i++) { const y = mix(WIN.y0, WIN.y1, i / 5); f(-W, W, y - 0.022, y + 0.022, 5.49, 5.56); } }
     // side rooms, three storeys behind one plain wall with small openings
     const a0 = s > 0 ? ZO : -WING, a1 = s > 0 ? WING : -ZO; block(b, S, WEST - 4.1, -4.9, 0, WINGTOP - 0.35, a0, a1); block(r, S, WEST - 4.25, -4.75, WINGTOP - 0.35, WINGTOP, s > 0 ? ZO : -WING - 0.15, s > 0 ? WING + 0.15 : -ZO, 3.6, 0.05);
-    for (let i = 0; i < 8; i++) for (const y of [3.35, 5.7]) { const c = -7.5 - i * 3.9; beam(b, M.dark, c - 0.2, c + 0.2, y, y + 0.7, s > 0 ? WING - 0.05 : -WING - 0.012, s > 0 ? WING + 0.012 : -WING + 0.05, 0); }
+    for (let i = 0; i < 8; i++) for (const y of [1.15, 3.4, 5.65]) { const c = -7.5 - i * 3.9; if (s > 0 && i === 3 && y < 2) continue; /* the door is there */ beam(b, M.dark, c - 0.2, c + 0.2, y, y + 0.7, s > 0 ? WING - 0.05 : -WING - 0.012, s > 0 ? WING + 0.012 : -WING + 0.05, 0); }
   }
+  // a plain course of stone marks each floor of the side rooms
+  for (const y of [2.4, 4.68]) { for (const s of [1, -1]) block(b, S, WEST - 4.17, -4.83, y, y + 0.16, s > 0 ? WING : -WING - 0.07, s > 0 ? WING + 0.07 : -WING, 3.6); block(b, S, WEST - 4.17, WEST - 4.1, y, y + 0.16, -WING, WING, 3.6); for (const s of [1, -1]) block(b, S, -4.9, -4.83, y, y + 0.16, s > 0 ? ZO : -WING, s > 0 ? WING : -ZO, 3.6); }
   // door of the side rooms on the south, the right side of the house (6:8)
   beam(b, M.beam, -18.75, -17.15, 0, 2.5, WING - 0.06, WING + 0.07, 0.02); for (const q of [-18.98, -16.92]) block(b, S, q - 0.2, q + 0.2, 0, 2.55, WING, WING + 0.13, 3.6, 0.02); block(b, S, -19.25, -16.65, 2.55, 3.02, WING, WING + 0.16, 3.6, 0.02);
   block(b, S, WEST, WEST + 1.37, 0, TOP, -ZI, ZI); block(b, S, WEST - 4.1, WEST, 0, WINGTOP - 0.35, -ZO, ZO); block(r, S, WEST - 4.25, WEST, WINGTOP - 0.35, WINGTOP, -ZO, ZO, 3.6);
@@ -487,8 +489,10 @@ function stands(root, M, fine, waterMat) {
 }
 
 /** Dark soft patches where things stand on the ground. list: [x, z, half x, half z, strength]. */
-function contact(root, list, y = 0.02) {
+function contact(root, list, y = 0.02, soft = false) {
   const g = new T.PlaneGeometry(2, 2).rotateX(-PI / 2), m = new T.ShaderMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, vertexShader: 'varying vec2 vUv; varying float vK; void main(){ vUv = uv * 2. - 1.; vK = instanceMatrix[1][1]; gl_Position = projectionMatrix * modelViewMatrix * instanceMatrix * vec4(position, 1.); }', fragmentShader: 'varying vec2 vUv; varying float vK; void main(){ vec2 q = max(abs(vUv) - .5, 0.) * 2.; float d = clamp(1. - length(q), 0., 1.); gl_FragColor = vec4(.02, .012, .01, d * d * vK); }' });
+  // indoors: round and brown; the long strips along the walls (strength up to .3) fade across only
+  if (soft) m.fragmentShader = 'varying vec2 vUv; varying float vK; void main(){ float r = clamp(1. - length(vUv), 0., 1.), w = clamp(1. - abs(vUv.y), 0., 1.) * smoothstep(-1., -.96, -abs(vUv.x)), d = vK < .305 ? w : smoothstep(0., .85, r); gl_FragColor = vec4(.045, .020, .008, d * vK); }';
   const o = instances(g, m, list.map(([x, z, a, c, k = 0.6]) => ({ p: [x, y, z], s: [a, k, c] })), { cast: false, receive: false }); o.renderOrder = 1; root.add(o); return o;
 }
 
@@ -520,7 +524,7 @@ function rooms(house, roof, M) {
   // frames: posts and lintel stand out from the wall
   const frame = (x, k, w, h) => { for (const [o, t] of [[0, 0.16], [0.16, 0.10]]) { for (const s of [1, -1]) beam(b, M.gold, Math.min(x, x + k * t), Math.max(x, x + k * t), 0, h + o + 0.16, s > 0 ? w + o : -w - o - 0.17, s > 0 ? w + o + 0.17 : -w - o, 0.02); beam(b, M.gold, Math.min(x, x + k * t), Math.max(x, x + k * t), h + o, h + o + 0.17, -w - o, w + o, 0.02); } };
   frame(-24, 1, q, INDOOR.h); frame(-24.6, -1, q, INDOOR.h); frame(-6, -1, d, DOOR.h);
-  for (const [x, u] of [[NAVE[0], 1], [NAVE[1], -1], [INNER[0], 1], [INNER[1], -1]]) for (const s of [1, -1]) block(b, M.cedarIn, Math.min(x - u * 0.02, x + u * 0.05), Math.max(x - u * 0.02, x + u * 0.05), 0, x < -24.1 ? ROOM : TOP, s > 0 ? ZI - 0.05 : -ZI - 0.02, s > 0 ? ZI + 0.02 : -ZI + 0.05, 3); // corner strips close the joints
+  for (const [x, u] of [[NAVE[0], 1], [NAVE[1], -1], [INNER[0], 1], [INNER[1], -1]]) for (const s of [1, -1]) block(b, M.strip, Math.min(x - u * 0.02, x + u * 0.05), Math.max(x - u * 0.02, x + u * 0.05), 0, x < -24.1 ? ROOM : TOP, s > 0 ? ZI - 0.05 : -ZI - 0.02, s > 0 ? ZI + 0.02 : -ZI + 0.05, 3); // corner strips close the joints
   b.build(house);
   // ceilings: cedar beams and boards over the main room, gold over the inner room
   for (let i = 0; i < 12; i++) beam(r, M.cedarIn, -6.2 - i * 1.5 - 0.42, -6.2 - i * 1.5, 13.0, 13.42, -ZI, ZI, 0.03); for (const z of [-2.25, 0, 2.25]) beam(r, M.cedarIn, NAVE[0], NAVE[1], 13.12, 13.42, z - 0.16, z + 0.16, 0.02);
@@ -588,12 +592,18 @@ function chains(house, M) {
 /** One of the two great cherubim (6:23-28): ten cubits high, each wing five cubits, standing, turned to the main room. A statue; the face is a smooth surface. */
 function greatCherub(b, M, z0, cell) {
   const { limb, egg, join } = sdf;
-  const robe = join(0.2, limb([0, 0.42, 0], [0, 1.7, 0], 0.43, 0.32), limb([0, 1.7, 0], [0.02, 3.1, 0], 0.31, 0.3), limb([0, 3.28, -0.27], [0, 3.28, 0.27], 0.215)), sleeves = [1, -1].map((s) => join(0.1, limb([0, 3.24, s * 0.36], [0.1, 2.62, s * 0.5], 0.165, 0.16), limb([0.1, 2.62, s * 0.5], [0.4, 2.52, s * 0.42], 0.145, 0.115), limb([0.42, 2.52, s * 0.42], [0.62, 2.6, s * 0.38], 0.075, 0.07), egg(0.7, 2.64, s * 0.36, 0.12, 0.05, 0.08)));
-  const head = join(0.08, egg(0.09, 4.0, 0, 0.185, 0.25, 0.175), limb([0.0, 3.4, 0], [0.05, 3.85, 0], 0.13, 0.12)), cover = join(0.12, egg(-0.02, 4.1, 0, 0.245, 0.27, 0.24), limb([-0.05, 4.05, 0], [-0.15, 3.35, 0], 0.23, 0.26), ...[1, -1].map((s) => limb([0.02, 3.95, s * 0.17], [0.1, 3.3, s * 0.2], 0.085, 0.1)));
-  const feet = [1, -1].map((s) => egg(0.34, 0.07, s * 0.17, 0.2, 0.085, 0.1)), body = join(0.05, join(0.07, robe, ...sleeves), join(0.03, head, cover)), all = (p) => {
-    const low = 1 - smooth(1.5, 2.9, p[1]), a = Math.atan2(p[2], p[0]); let d = body(p) + (0.006 + 0.022 * low) * Math.sin(a * 16 + Math.sin(p[1] * 1.1) * 0.6); d += 0.008 * (1 - low) * (p[1] < 3.3 ? 1 : 0) * Math.sin(p[1] * 21 + Math.abs(p[2]) * 14);
-    if (Math.abs(p[1] - 1.98) < 0.075) d -= 0.03; if (Math.abs(p[1] - 0.2) < 0.06) d -= 0.03; if (Math.abs(p[1] - 4.2 + p[0] * 0.1) < 0.045) d -= 0.018; return Math.max(Math.min(d, feet[0](p), feet[1](p)), -p[1] + 0.0); };
-  b.add(sculpt(all, [-0.66, -0.06, -0.72], [0.9, 4.56, 0.72], cell), M.goldRough, { p: [CHERUB, 0.012, z0] }, 0.35);
+  // an under-robe to the feet, a shorter wide-skirted coat over it, a sash with a hanging end, hair to the shoulders in locks
+  const under = limb([0, 0.3, 0], [0, 1.5, 0], 0.42, 0.33), coat = join(0.12, limb([0, 0.8, 0], [0, 1.98, 0], 0.6, 0.29), limb([0, 1.98, 0], [0.02, 3.08, 0], 0.285, 0.3), limb([0, 3.26, -0.3], [0, 3.26, 0.3], 0.2)), sash = join(0.03, limb([0.29, 1.96, 0.05], [0.45, 1.55, 0.09], 0.07, 0.065), limb([0.45, 1.55, 0.09], [0.5, 1.16, 0.1], 0.065, 0.085));
+  const sleeves = [1, -1].map((s) => join(0.08, limb([0, 3.24, s * 0.38], [0.1, 2.64, s * 0.52], 0.16, 0.15), limb([0.1, 2.64, s * 0.52], [0.38, 2.5, s * 0.44], 0.14, 0.15))), hands = [1, -1].map((s) => join(0.03, limb([0.4, 2.52, s * 0.43], [0.62, 2.6, s * 0.38], 0.066, 0.055), egg(0.7, 2.64, s * 0.36, 0.12, 0.045, 0.075)));
+  const face = join(0.05, egg(0.1, 4.03, 0, 0.17, 0.235, 0.155), limb([0.02, 3.4, 0], [0.04, 3.85, 0], 0.125, 0.11)), hair = join(0.06, egg(-0.04, 4.13, 0, 0.225, 0.25, 0.225), limb([-0.1, 4.05, 0], [-0.17, 3.42, 0], 0.18, 0.2), ...[1, -1].map((s) => limb([-0.02, 4.0, s * 0.17], [0.0, 3.46, s * 0.23], 0.075, 0.1)));
+  const feet = [1, -1].map((s) => egg(0.4, 0.07, s * 0.17, 0.2, 0.085, 0.1)), all = (p) => {
+    const a = Math.atan2(p[2], p[0]), y = p[1], fold = (n, w) => 1 - Math.abs(Math.sin(a * n * 0.5 + w)) * 2; // sharp valleys between round folds
+    const u = Math.max(under(p) + 0.034 * fold(18, 0.3), 0.06 - y) - (Math.abs(y - 0.16) < 0.05 ? 0.018 : 0), skirt = 1 - smooth(1.9, 2.05, y);
+    let c = coat(p) + 0.042 * skirt * fold(13, 0.2 * Math.sin(y * 2)) + 0.016 * (1 - skirt) * (y < 3.2 ? 1 : 0) * Math.sin((y - Math.abs(p[2]) * 1.5) * 20); c = Math.max(c, 1.12 + 0.03 * Math.sin(a * 13) - y); // the hem of the coat stands clear of the robe
+    if (Math.abs(y - 1.98) < 0.07) c -= 0.045;
+    const sl = Math.min(sleeves[0](p), sleeves[1](p)) + 0.014 * Math.sin(y * 24 + p[0] * 18), h = hair(p) + 0.017 * Math.sin(Math.atan2(p[2], p[0] + 0.1) * 17 + 0.5 * Math.sin(y * 9)) - (Math.abs(y - 4.17 + p[0] * 0.1) < 0.035 ? 0.022 : 0);
+    return Math.max(Math.min(u, c, sl, h, face(p), sash(p), hands[0](p), hands[1](p), feet[0](p), feet[1](p)), -y); };
+  b.add(sculpt(all, [-0.66, -0.06, -0.78], [0.9, 4.56, 0.78], cell), M.goldRough, { p: [CHERUB, 0.012, z0] }, 0.35);
   // wings: straight out to both sides; the feathers hang from the arm and turn outward toward the tip, which ends at 2.25
   const feather = (len, wid) => { const g = new T.PlaneGeometry(1, 1, 4, 6), p = g.attributes.position, V0 = [0, 0.2, 0.42, 0.62, 0.8, 0.93, 1], K = [0.7, 0.92, 1, 1, 0.9, 0.62, 0.14]; for (let i = 0; i < p.count; i++) { const u = p.getX(i) * 2, r = 6 - Math.floor(i / 5), v = V0[r]; p.setXYZ(i, u * wid * K[r] * 0.5, -v * len, (1 - Math.abs(u)) * 0.028 + 0.05 * v * v * len); } g.computeVertexNormals(); return g; };
   const arm = new T.CatmullRomCurve3([[0.2, 3.36], [0.62, 3.74], [1.18, 3.86], [1.7, 3.72], [2.0, 3.6]].map(([z, y]) => V(0, y, z)));
@@ -609,8 +619,8 @@ function ark(house, M) {
   const g = new T.Group(); g.position.set(ARK[0], 0.012, ARK[1]); house.add(g); const b = new Batch(), m = M.gold, box = (w, h, d, y, r = 0.015) => b.add(softBox(w, h, d, r), m, { p: [0, y, 0] }, 0.5);
   box(0.66, 0.6, 1.11, 0.42); box(0.72, 0.06, 1.17, 0.15); box(0.73, 0.06, 1.18, 0.7); box(0.7, 0.07, 1.15, 0.765, 0.02);
   for (const s of [1, -1]) { for (const y of [0.25, 0.6]) { b.add(softBox(0.02, 0.03, 0.98, 0.006), m, { p: [s * 0.335, y, 0] }); b.add(softBox(0.52, 0.03, 0.02, 0.006), m, { p: [0, y, s * 0.56] }); } for (const z of [-0.47, 0, 0.47]) b.add(softBox(0.02, 0.35, 0.03, 0.006), m, { p: [s * 0.335, 0.42, z] });
-    b.add(new T.CylinderGeometry(0.034, 0.034, 5.8, 12), m, { p: [1.35, 0.24, s * 0.64], r: [0, 0, PI / 2] }, 0.5); for (const e of [-1, 1]) b.add(new T.SphereGeometry(0.05, 12, 8), m, { p: [1.35 + e * 2.9, 0.24, s * 0.64] });
-    for (const x of [1, -1]) { b.add(softBox(0.12, 0.13, 0.12, 0.02), m, { p: [x * 0.29, 0.065, s * 0.51] }); b.add(new T.TorusGeometry(0.052, 0.015, 6, 14), m, { p: [x * 0.26, 0.24, s * 0.64], r: [0, PI / 2, 0] }); b.add(softBox(0.05, 0.05, 0.06, 0.01), m, { p: [x * 0.26, 0.29, s * 0.585] }); }
+    b.add(new T.CylinderGeometry(0.038, 0.038, 5.8, 12), M.pole, { p: [1.35, 0.32, s * 0.64], r: [0, 0, PI / 2] }, 0.5); for (const e of [-1, 1]) b.add(new T.SphereGeometry(0.06, 12, 8), M.pole, { p: [1.35 + e * 2.9, 0.32, s * 0.64] });
+    for (const x of [1, -1]) { b.add(softBox(0.12, 0.13, 0.12, 0.02), m, { p: [x * 0.29, 0.065, s * 0.51] }); b.add(new T.TorusGeometry(0.052, 0.015, 6, 14), m, { p: [x * 0.26, 0.32, s * 0.64], r: [0, PI / 2, 0] }); b.add(softBox(0.05, 0.05, 0.06, 0.01), m, { p: [x * 0.26, 0.37, s * 0.585] }); }
     // two small winged figures on the lid (Exodus 25:18-20), kept plain: they kneel toward each other and their wings arch over it
     const { limb, egg, join } = sdf, f = join(0.03, join(0.05, egg(-0.03, 0.07, 0, 0.14, 0.085, 0.12), limb([-0.05, 0.12, 0], [-0.01, 0.27, 0], 0.085, 0.075), limb([-0.01, 0.28, -0.055], [-0.01, 0.28, 0.055], 0.045)), ...[1, -1].map((q) => join(0.02, limb([0, 0.27, q * 0.075], [0.07, 0.19, q * 0.08], 0.034, 0.03), limb([0.07, 0.19, q * 0.08], [0.15, 0.24, q * 0.03], 0.03, 0.022))), join(0.015, egg(0.03, 0.4, 0, 0.052, 0.064, 0.05), limb([0.0, 0.4, 0], [-0.04, 0.3, 0], 0.05, 0.055)));
     b.add(sculpt(f, [-0.22, -0.01, -0.18], [0.22, 0.5, 0.18], 0.024), m, { p: [0.05, 0.8, s * 0.42], r: [0, (s * PI) / 2, 0], s: 1.15 });
@@ -710,13 +720,13 @@ export function mountTemple(canvas, options = {}) {
   const dish = own.add(new T.MeshStandardMaterial({ color: 0x3c5a52, roughness: 0.06, metalness: 0.0, envMapIntensity: 1.3 })), row = stands(court, M, fine, dish);
   const within = new T.Group(); house.add(within); rooms(within, roof, M); const doors = makeDoors(house, M); chains(within, M); ark(within, M); tableOfBread(within, M, rnd); incenseAltar(within, M, ember, rnd); const lamps = lampstands(within, M, fine);
   const veilMat = own.add(new T.MeshStandardMaterial({ map: veilDrawing(own, rnd, fine ? 512 : 384), roughness: 0.92, side: T.DoubleSide, envMap: dim })); veilMat.color.setScalar(1.75); lamplit(veilMat, room); const veil = veilCloth(within, veilMat, clock);
-  { const b = new Batch(); for (const z of [2.27, -2.27]) greatCherub(b, M, z, fine ? 0.055 : 0.075); b.add(new T.CylinderGeometry(0.035, 0.035, 3.1, 10), M.gold, { p: [-24.92, 4.72, 0], r: [PI / 2, 0, 0] }); for (const s of [1, -1]) { b.add(new T.SphereGeometry(0.07, 12, 8), M.gold, { p: [-24.92, 4.72, s * 1.57] }); b.add(new T.CylinderGeometry(0.025, 0.025, 0.36, 8), M.gold, { p: [-24.75, 4.72, s * 1.5], r: [0, 0, PI / 2] }); } b.build(within); }
+  { const b = new Batch(); for (const z of [2.27, -2.27]) greatCherub(b, M, z, fine ? 0.054 : 0.064); b.add(new T.CylinderGeometry(0.035, 0.035, 3.1, 10), M.gold, { p: [-24.92, 4.72, 0], r: [PI / 2, 0, 0] }); for (const s of [1, -1]) { b.add(new T.SphereGeometry(0.07, 12, 8), M.gold, { p: [-24.92, 4.72, s * 1.57] }); b.add(new T.CylinderGeometry(0.025, 0.025, 0.36, 8), M.gold, { p: [-24.75, 4.72, s * 1.5], r: [0, 0, PI / 2] }); } b.build(within); }
   within.traverse((o) => { o.castShadow = false; });
   const platform = new T.Group(); court.add(platform);
   people(day, M, dayPeople(), fine ? 0.056 : 0.07); const crowd = feast(rnd); people(feastG, M, crowd, fine ? 0.078 : 0.09, true); contact(feastG, crowd.map((p) => [p.x, p.z, 0.5, 0.5, 0.85]));
   { const b = new Batch(); b.add(softBox(2.25, 1.35, 2.25, 0.05), M.bronze, { p: [17.4, 0.675, 0] }, 0.35); for (const y of [0.1, 1.25]) b.add(softBox(2.37, 0.16, 2.37, 0.04), M.bronze, { p: [17.4, y, 0] }, 0.35); b.build(platform); } // the platform of 2 Chronicles 6:13, still empty
   contact(court, [[ALTAR[0], 0, 5.6, 5.6, 0.7], [SEA[0], SEA[1], 3.9, 3.9, 0.55], ...STANDS.flatMap((x) => [[x, STANDZ, 1.5, 1.5, 0.75], [x, -STANDZ, 1.5, 1.5, 0.75]]), [1, 3, 1.7, 1.7, 0.7], [1, -3, 1.7, 1.7, 0.7], [-21, WING + 0.2, 19, 1.0, 0.5], [-21, -WING - 0.2, 19, 1.0, 0.5]]);
-  contact(within, [...lamps.at.map((p) => [p[0], p[2], 0.62, 0.62, 0.75]), [TABLE[0], TABLE[1], 1.0, 0.65, 0.8], [INCENSE[0], 0, 0.65, 0.65, 0.8], [ARK[0], 0, 0.75, 1.0, 0.85], [CHERUB, 2.27, 0.95, 0.95, 0.8], [CHERUB, -2.27, 0.95, 0.95, 0.8], [-15, 4.4, 9.4, 0.5, 0.8], [-15, -4.4, 9.4, 0.5, 0.8]], 0.03);
+  contact(within, [...lamps.at.map((p) => [p[0], p[2], 0.62, 0.62, 0.42]), [TABLE[0], TABLE[1], 1.1, 0.75, 0.42], [INCENSE[0], 0, 0.72, 0.72, 0.45], [ARK[0], 0, 0.85, 1.1, 0.45], [CHERUB, 2.27, 1.0, 1.0, 0.45], [CHERUB, -2.27, 1.0, 1.0, 0.45], [-15, 4.42, 9.1, 0.5, 0.3], [-15, -4.42, 9.1, 0.5, 0.3], ...[1, -1].map((s) => [ARK[0] + 1.75, s * 0.7, 2.6, 0.2, 0.4])], 0.03, true);
 
   const small = []; root.traverse((o) => { if (o.name === 'small') small.push(o); });
 
@@ -824,7 +834,7 @@ export function mountTemple(canvas, options = {}) {
     // only what can be seen is drawn
     const hideOut = inside && shut; afar.visible = !hideOut && !aerial || aerial; court.visible = !hideOut; day.visible = !feastNow; feastG.visible = feastNow; platform.visible = feastNow || aerial; row[2].visible = aerial; small.forEach((o) => { o.visible = !aerial && !(feastNow && o.parent === afar); }); const showIn = aerial || inside || !shut; within.visible = showIn; if (t < 1 && s > 4 && s < 5 && !aerial) { row[1].visible = row[-1].visible = seaG.visible = afar.visible = false; } else { row[1].visible = !feastNow && !aerial; row[-1].visible = seaG.visible = true; }
     lampFire.visible = lampGlow.visible = showIn; dust.visible = beams.visible = inside; dust.material.uniforms.uGain.value = 1.2; beams.material.uniforms.uGain.value = 2.6 * (1 - n); incense.visible = coalGlow.visible = showIn && !aerial;
-    fire.visible = fireGlow.visible = !hideOut; smoke.visible = back.visible = !hideOut && !aerial; M.folk.envMapIntensity = feastNow ? 1.7 : 0.85; fireGlow.material.uniforms.uGain.value = mix(0.035, 0.2, n); cityGlow.visible = n > 0 && !inside && !aerial; cityGlow.material.uniforms.uGain.value = 0.55 * n; cloud.visible = pour.visible = cloudGlow.visible = feastNow; cloudGlow.material.uniforms.uGain.value = mix(0.10, 0.2, n) * (bloom ? 1 : 0.3); coalGlow.material.uniforms.uGain.value = bloom ? 0.5 : 0.2;
+    fire.visible = fireGlow.visible = !hideOut; smoke.visible = back.visible = !hideOut && !aerial; M.goldPorch.envMapIntensity = feastNow ? 0.45 : 1.7; M.goldPorch.color.set(feastNow ? 0x6e5a40 : 0xffe0b8); M.folk.envMapIntensity = feastNow ? 1.7 : 0.85; fireGlow.material.uniforms.uGain.value = mix(0.035, 0.2, n); cityGlow.visible = n > 0 && !inside && !aerial; cityGlow.material.uniforms.uGain.value = 0.55 * n; cloud.visible = pour.visible = cloudGlow.visible = feastNow; cloudGlow.material.uniforms.uGain.value = mix(0.10, 0.2, n) * (bloom ? 1 : 0.3); coalGlow.material.uniforms.uGain.value = bloom ? 0.5 : 0.2;
     dome.material.uniforms.uStar.value = now.star;
   }
 
