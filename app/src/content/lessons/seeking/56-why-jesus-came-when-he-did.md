@@ -46,7 +46,7 @@ check:
       - { zh: "神的时间表已经全部告诉人了", en: "God has told people his whole timetable" }
       - { zh: "神早已忘记了自己的应许", en: "God has long forgotten his promise" }
     answer: 0
-    explain: { zh: "彼得说：“主看一日如千年，千年如一日”（彼后 3:8）。他又说，主并没有耽延他的应许，他是“宽容你们”（彼后 3:9）。这一课说，我们觉得漫长的时间，在神看来不一样。", en: "Peter says that with the Lord one day is as a thousand years and a thousand years as one day (2 Peter 3:8), and that the Lord is not slow about his promise; he is patient with us (2 Peter 3:9). The lesson says time that feels long to us looks different to God." }
+    explain: { zh: "彼得说：“主看一日如千年，千年如一日”（彼后 3:8）。他又说，主并没有耽延他的应许，他是“宽容你们”（彼后 3:9）。彼得讲的是等候主再来；这一课说，我们觉得漫长的时间，在神看来不一样。", en: "Peter says that with the Lord one day is as a thousand years and a thousand years as one day (2 Peter 3:8), and that the Lord is not slow about his promise; he is patient with us (2 Peter 3:9). Peter is speaking about waiting for the Lord's return; the lesson says time that feels long to us looks different to God." }
 ---
 
 ## 时候满足 | The fullness of the time
@@ -69,13 +69,13 @@ At Lystra Paul told the Gentiles that God “in the generations gone by allowed 
 
 ## 耶稣以前的人 | Those who lived before Jesus
 
-保罗说，神“用忍耐的心宽容人先时所犯的罪，好在今时显明他的义”（罗 3:25-26）。亚伯拉罕和旧约的信徒，是因信被神算为义的（罗 4:3）。至于从来没有听过福音的人，圣经没有给我们完整的答案，基督徒之间也有不同的看法；“从来没有听过福音的人会怎样？”一课介绍了这几种看法。<br>
-Paul says that God, “in God's forbearance,” passed over former sins “to demonstrate his righteousness at this present time” (Romans 3:25-26). Abraham and the believers of the Old Testament were counted righteous by faith (Romans 4:3). As for those who never heard the gospel, Scripture does not give us a complete answer, and Christians hold different views; the lesson on those who never heard introduces them.
+保罗说，神“用忍耐的心宽容人先时所犯的罪，好在今时显明他的义”（罗 3:25-26）。亚伯拉罕因信被神算为义（罗 4:3），大卫也说到不靠行为、蒙神算为义的人（罗 4:6-8）。希伯来书 11 章列出许多旧约的信徒，说他们“都是因信得了美好的证据”（来 11:39）。至于从来没有听过福音的人，圣经没有给我们完整的答案，基督徒之间也有不同的看法；“从来没有听过福音的人会怎样？”一课介绍了这几种看法。<br>
+Paul says that God, “in God's forbearance,” passed over former sins “to demonstrate his righteousness at this present time” (Romans 3:25-26). Abraham was counted righteous by faith (Romans 4:3), and David spoke of people whom God counts righteous apart from works (Romans 4:6-8). Hebrews 11 lists many Old Testament believers, all “having had testimony given to them through their faith” (Hebrews 11:39). As for those who never heard the gospel, Scripture does not give us a complete answer, and Christians hold different views; the lesson on those who never heard introduces them.
 
 ## 神的时间不同于我们的时间 | God's time is not our time
 
-彼得提醒我们：“主看一日如千年，千年如一日”（彼后 3:8）。我们觉得漫长的时间，在神看来不一样。他又说，主并没有耽延他的应许，他是“宽容你们”（彼后 3:9）。神的时间常常超过我们的理解，可是十字架和复活告诉我们，他的心意是拯救。<br>
-Peter reminds us that “one day is with the Lord as a thousand years, and a thousand years as one day” (2 Peter 3:8). What seems long to us looks different to God. He adds that the Lord is not slow about his promise; “he is patient with us” (2 Peter 3:9). God's timing often goes beyond our understanding, yet the cross and resurrection show that his purpose is to save.
+彼得提醒我们：“主看一日如千年，千年如一日”（彼后 3:8）。我们觉得漫长的时间，在神看来不一样。他又说，主并没有耽延他的应许，他是“宽容你们”（彼后 3:9）。彼得在这里讲的是等候主再来，同样的道理也帮助我们思想他第一次来。神的时间常常超过我们的理解，可是十字架和复活告诉我们，他的心意是拯救。<br>
+Peter reminds us that “one day is with the Lord as a thousand years, and a thousand years as one day” (2 Peter 3:8). What seems long to us looks different to God. He adds that the Lord is not slow about his promise; “he is patient with us” (2 Peter 3:9). Peter is speaking here about waiting for the Lord's return, and the same truth helps us think about his first coming. God's timing often goes beyond our understanding, yet the cross and resurrection show that his purpose is to save.
 
 “从来没有听过福音的人会怎样？”一课讨论没有听过福音的人，“怎样在旧约里读出基督”一课讲旧约怎样预备基督的来临。<br>
 The lesson on those who never heard discusses that question, and the lesson on reading the Old Testament through Christ shows how the Old Testament prepares for his coming.

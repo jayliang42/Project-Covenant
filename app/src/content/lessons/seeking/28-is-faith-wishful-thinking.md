@@ -64,8 +64,8 @@ The question deserves to be taken seriously. People do believe things because th
 
 ## 弗洛伊德的说法 | Freud's argument
 
-心理学家弗洛伊德在 1927 年出版《一个幻觉的未来》。他认为宗教是一种“幻觉”：人对神的信仰来自人的愿望，特别是像孩子一样渴望一位父亲来保护自己。<br>
-In 1927 the psychologist Sigmund Freud published *The Future of an Illusion*. He argued that religion is an “illusion”: belief in God comes from human wishes, above all a childlike longing for a father to protect us.
+精神分析学的创始人弗洛伊德在 1927 年出版《一个幻觉的未来》。他认为宗教是一种“幻觉”：人对神的信仰来自人的愿望，特别是像孩子一样渴望一位父亲来保护自己。<br>
+In 1927 Sigmund Freud, the founder of psychoanalysis, published *The Future of an Illusion*. He argued that religion is an “illusion”: belief in God comes from human wishes, above all a childlike longing for a father to protect us.
 
 值得注意的是，弗洛伊德自己说，“幻觉”不一定是假的。他用的这个词，是指一个信念由愿望推动，并没有判断它真不真。<br>
 Notably, Freud himself said that illusions need not be false. By “illusion” he meant a belief driven by a wish, without deciding whether it is true.

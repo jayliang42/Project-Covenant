@@ -90,6 +90,9 @@ The Bible mostly speaks of God in masculine terms, yet it also uses maternal ima
 耶稣教门徒祷告：“我们在天上的父”（太 6:9）。圣灵使信徒呼叫“阿爸，父”（加 4:6）。基督教传统一直用“父”来称呼神，同时说神超越人的性别。天主教教理问答说，神的爱也可以用母亲的爱来描述；神超越人的性别，“既不是男人，也不是女人：他是神”。传统的西方哲学认为，性别属于有身体的存在，神没有身体，所以没有字面意义上的性别；“他”这个称呼是一种类比。<br>
 Jesus taught his disciples to pray, “Our Father in heaven” (Matthew 6:9). The Spirit leads believers to cry, “Abba, Father” (Galatians 4:6). Christian tradition has consistently addressed God as “Father” while holding that God is beyond human sex. The Catechism of the Catholic Church says God's love may also be described as a mother's love, and that God transcends human sex: “He is neither man nor woman: he is God.” Classical Western philosophy holds that sex belongs to embodied beings and God has no body, so God has no literal sex; “he” is used by analogy.
 
+神的儿子“成了肉身”（约 1:14），生下来是一个男孩（路 2:7）。耶稣是男人，这说的是他所取的人性，神的本性并不因此是男性。<br>
+The Son of God “became flesh” (John 1:14) and was born a boy (Luke 2:7). Jesus is a man in the human nature he took; this does not make God's own nature male.
+
 “父”这个称呼讲的是关系：神是生命的源头，爱护、管教、供应他的儿女。“我的意念非同你们的意念”（赛 55:8），人间最好的父亲和母亲，也只是神的爱的一点影子。<br>
 The name “Father” speaks of relationship: God is the source of life who loves, disciplines, and provides for his children. “My thoughts are not your thoughts” (Isaiah 55:8); the best human fathers and mothers are only a faint reflection of God's love.
 

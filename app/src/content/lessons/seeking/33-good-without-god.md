@@ -35,7 +35,7 @@ check:
     explain: { zh: "见罗马书 2:14-15。保罗接着在 3:23 说“世人都犯了罪”。", en: "See Romans 2:14-15. Paul goes on to say in 3:23 that “all have sinned.”" }
   - q: { zh: "游叙弗伦难题问的是什么？", en: "What does the Euthyphro dilemma ask?" }
     options:
-      - { zh: "虔诚是因本身虔诚被神喜爱，还是因被神喜爱才虔诚", en: "Is the pious loved by the gods because it is pious, or pious because loved?" }
+      - { zh: "虔诚是因本身虔诚被众神喜爱，还是因被众神喜爱才虔诚", en: "Is the pious loved by the gods because it is pious, or pious because loved?" }
       - { zh: "人死了以后灵魂到底会去哪里，将来有没有审判", en: "Where people go after death and whether a judgment is coming" }
       - { zh: "神是否存在，人能不能单单用理性一步步来证明", en: "Whether God exists and whether reason alone can prove it" }
     answer: 0
@@ -51,7 +51,7 @@ sources:
   - label: { zh: "柏拉图《游叙弗伦》（Jowett 英译，古腾堡计划）", en: "Plato, Euthyphro (Jowett translation, Project Gutenberg)" }
     url: "https://www.gutenberg.org/ebooks/1642"
     kind: primary
-    supports: { zh: "苏格拉底问：虔诚的事是因为虔诚才被神喜爱，还是因为被神喜爱才算虔诚", en: "Socrates' question whether the pious is loved by the gods because it is pious, or pious because it is loved" }
+    supports: { zh: "苏格拉底问：虔诚的事是因为虔诚才被众神喜爱，还是因为被众神喜爱才算虔诚", en: "Socrates' question whether the pious is loved by the gods because it is pious, or pious because it is loved" }
   - label: { zh: "游叙弗伦难题（维基百科）", en: "Euthyphro dilemma (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Euthyphro_dilemma"
   - label: { zh: "普遍恩典（维基百科）", en: "Common grace (Wikipedia)" }
@@ -71,7 +71,7 @@ So Christians should not look down on unbelievers, and should frankly admit that
 
 ## 问题二：“善”的标准从哪里来？ | Question 2: Where does the standard of “good” come from?
 
-这是一个哲学问题。古希腊哲学家柏拉图在《游叙弗伦》里记载苏格拉底问：“虔诚的事是因为它虔诚而被神喜爱，还是因为被神喜爱才算虔诚？”这被称为“游叙弗伦难题”。如果善是神随意规定的，善好像就很任意；如果神也要服从一个在他以外的善，神好像就不是最高的。<br>
+这是一个哲学问题。古希腊哲学家柏拉图在《游叙弗伦》里记载苏格拉底问：“虔诚的事是因为它虔诚而被众神喜爱，还是因为被众神喜爱才算虔诚？”这被称为“游叙弗伦难题”。如果善是神随意规定的，善好像就很任意；如果神也要服从一个在他以外的善，神好像就不是最高的。<br>
 This is a philosophical question. In Plato's dialogue Euthyphro, Socrates asked, “Is the pious loved by the gods because it is pious, or is it pious because it is loved by the gods?” This is called the Euthyphro dilemma. If goodness is whatever God arbitrarily commands, it seems arbitrary; if God must conform to a goodness outside himself, God seems not to be ultimate.
 
 不同的人有不同的回答：<br>
@@ -94,6 +94,9 @@ Jesus told a parable: a Pharisee prayed in the temple, “God, I thank you that 
 
 圣经说，和别人比，我们可能算是好人；可是在神面前，“世人都犯了罪，亏缺了神的荣耀”（罗 3:23）。耶稣也说：“你们若善待那善待你们的人，有什么可酬谢的呢？就是罪人也是这样行”（路 6:33）。<br>
 The Bible says that compared with others we may seem good, but before God, “all have sinned, and fall short of the glory of God” (Romans 3:23). Jesus also said, “If you do good to those who do good to you, what credit is that to you? For even sinners do the same” (Luke 6:33).
+
+保罗说得更重：“没有行善的，连一个也没有”（罗 3:12）。前面说过，保罗也承认外邦人会行律法上的事。罗马书 3 章讲的是人在神面前的光景：犹太人和希腊人“都在罪恶之下”（罗 3:9），没有人能靠行为在神面前称义（罗 3:20）。人能做善事，可是没有人的善事足以使他在神面前成为义人。<br>
+Paul puts it more strongly: “There is no one who does good, no, not so much as one” (Romans 3:12). As we saw, Paul also grants that Gentiles do things the law requires. Romans 3 is about where people stand before God: Jews and Greeks “are all under sin” (Romans 3:9), and no one can be justified before God by works (Romans 3:20). People can do good things, but no one's good deeds are enough to make that person righteous before God.
 
 所以，在神面前，比较谁更好并没有用。保罗说：“你们得救是本乎恩，也因着信；这并不是出于自己，乃是神所赐的；也不是出于行为，免得有人自夸”（弗 2:8-9）。行善是得救的结果：“我们原是他的工作，在基督耶稣里造成的，为要叫我们行善”（弗 2:10）。“恩典：为什么得救不能靠自己挣？”一课讲到恩典。<br>
 So before God, comparing who is better gets us nowhere. Paul writes, “By grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast” (Ephesians 2:8-9). Good works are the fruit of salvation: “We are his workmanship, created in Christ Jesus for good works” (Ephesians 2:10). The lesson on grace discusses this further.

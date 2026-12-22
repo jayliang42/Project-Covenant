@@ -33,11 +33,11 @@ reflect:
 check:
   - q: { zh: "2006 年发表的 STEP 研究发现了什么？", en: "What did the STEP study published in 2006 find?" }
     options:
-      - { zh: "陌生人按固定祷文代祷，并发症没有减少", en: "Prayer by strangers with set words did not reduce complications" }
+      - { zh: "陌生人按规定代祷，并发症没有减少", en: "Prayer by strangers under set rules did not reduce complications" }
       - { zh: "代祷使接受手术的病人并发症减少了一半", en: "Prayer halved complications among surgery patients" }
       - { zh: "被代祷的病人都比别人活得更久", en: "Prayed-for patients all lived longer than the others" }
     answer: 0
-    explain: { zh: "不确定有没有人代祷的两组病人，并发症比例差不多。研究者自己说明，这项研究只测试了一种标准化的代祷，没有回答神是否垂听祷告的问题。", en: "The two groups of patients who were unsure whether anyone was praying for them had about the same rate of complications. The researchers themselves stated that the study tested one standardised kind of intercession and did not address whether God answers prayer." }
+    explain: { zh: "不确定有没有人代祷的两组病人，总的并发症比例差不多。研究者自己说明，这项研究只测试了一种标准化的代祷，没有回答神是否垂听祷告的问题。", en: "The two groups of patients who were unsure whether anyone was praying for them had about the same rate of complications overall. The researchers themselves stated that the study tested one standardised kind of intercession and did not address whether God answers prayer." }
   - q: { zh: "耶稣在马太福音 6:7-8 怎样讲祷告？", en: "What does Jesus say about prayer in Matthew 6:7-8?" }
     options:
       - { zh: "不可用许多重复话，父早已知道你们所需", en: "Do not babble; the Father knows your needs" }
@@ -69,14 +69,14 @@ sources:
 
 ## 一项研究 | One study
 
-2006 年，《美国心脏杂志》发表了一项研究，简称 STEP，由哈佛医学院的赫伯特·本森主持。研究在六家医院进行，对象是 1802 位做冠状动脉搭桥手术的病人。病人分成三组：第一组有人代祷，但病人不确定；第二组没有人代祷，病人也不确定；第三组有人代祷，病人自己也知道。代祷的人是陌生人，按规定的内容祷告十四天。<br>
-In 2006 the American Heart Journal published a study known as STEP, led by Herbert Benson of Harvard Medical School. It was carried out in six hospitals with 1,802 patients undergoing coronary bypass surgery. The patients were divided into three groups. The first was prayed for without being sure of it. The second was not prayed for and was likewise unsure. The third was prayed for and knew it. Those who prayed were strangers, who prayed in set words for fourteen days.
+2006 年，《美国心脏杂志》发表了一项研究，简称 STEP，由哈佛医学院的赫伯特·本森主持。研究在六家医院进行，对象是 1802 位做冠状动脉搭桥手术的病人。病人分成三组：第一组有人代祷，但病人不确定；第二组没有人代祷，病人也不确定；第三组有人代祷，病人自己也知道。代祷的人是陌生人，祷告十四天，祷告里要包含一句规定的话。<br>
+In 2006 the American Heart Journal published a study known as STEP, led by Herbert Benson of Harvard Medical School. It was carried out in six hospitals with 1,802 patients undergoing coronary bypass surgery. The patients were divided into three groups. The first was prayed for without being sure of it. The second was not prayed for and was likewise unsure. The third was prayed for and knew it. Those who prayed were strangers. They prayed for fourteen days, and their prayers had to include one set phrase.
 
-结果是：前两组的并发症比例没有明显差别（有人代祷的 52%，没有人代祷的 51%）。知道有人为自己代祷的那一组，并发症反而略多一些（59%）。研究者说，他们对此没有明确的解释，也说明这项研究没有回答神是否垂听祷告。<br>
-The result: the first two groups showed no significant difference in complications (52 percent with prayer, 51 percent without). The group that knew it was being prayed for had somewhat more complications (59 percent). The researchers said they had no clear explanation for this, and they stated that the study did not address whether God answers prayer.
+结果是：前两组总的并发症比例没有明显差别（有人代祷的 52%，没有人代祷的 51%）。但严重的并发症，有人代祷的那一组反而多一些（18% 比 13%）。知道有人为自己代祷的那一组，并发症反而更多（59%），这个差别在统计上是显著的。研究者说，他们对此没有明确的解释，也说明这项研究没有回答神是否垂听祷告。<br>
+The result: the first two groups showed no significant difference in complications overall (52 percent with prayer, 51 percent without). But major complications were somewhat more frequent in the prayed-for group (18 percent against 13). The group that knew it was being prayed for had more complications (59 percent), a statistically significant difference. The researchers said they had no clear explanation for this, and they stated that the study did not address whether God answers prayer.
 
-这项研究值得诚实地面对。它说明，祷告并不像一种药，按剂量服用就产生可以统计的效果。<br>
-The study deserves to be faced squarely. It shows that prayer does not behave like a drug that yields a measurable effect when taken in a set dose.
+这项研究值得诚实地面对。它测试的这种代祷，由陌生人按规定来做，没有像药那样产生可以统计的效果。它没有测试家人和朋友的祷告。<br>
+The study deserves to be faced squarely. The kind of prayer it tested, offered by strangers under set rules, did not act like a drug with a measurable effect. It did not test prayer by family or friends.
 
 ## 圣经讲的祷告是什么 | What the Bible means by prayer
 
@@ -91,8 +91,8 @@ Jesus also urges people to ask boldly: “Ask, and it will be given you. Seek, a
 
 ## 没有蒙应允的祷告 | Prayers that are not granted
 
-圣经自己记下了没有照所求成就的祷告。耶稣在客西马尼园求父把苦杯撤去，然后说“不要照我的意思，只要照你的意思”，他还是上了十字架。保罗三次求主挪去他身上的“刺”，主没有挪去，只说“我的恩典够你用的”（林后 12:8-9）。<br>
-The Bible itself records prayers that were not granted as asked. In Gethsemane Jesus asked the Father to take the cup away and then said, “not what I desire, but what you desire,” and he still went to the cross. Paul asked the Lord three times to remove the “thorn” in his flesh. The Lord did not remove it and said only, “My grace is sufficient for you” (2 Corinthians 12:8-9).
+圣经自己记下了没有照所求成就的祷告。耶稣在客西马尼园求父把苦杯撤去，然后说“不要照我的意思，只要照你的意思”，他还是上了十字架。保罗三次求主挪去他身上的“刺”，主没有挪去，却对他说：“我的恩典够你用的，因为我的能力是在人的软弱上显得完全”（林后 12:8-9）。<br>
+The Bible itself records prayers that were not granted as asked. In Gethsemane Jesus asked the Father to take the cup away and then said, “not what I desire, but what you desire,” and he still went to the cross. Paul asked the Lord three times to remove the “thorn” in his flesh. The Lord did not remove it, and said to him, “My grace is sufficient for you, for my power is made perfect in weakness” (2 Corinthians 12:8-9).
 
 基督徒对此有几种理解，它们可以同时成立：神的回答有时是“可以”，有时是“不”，有时是“等一等”。神看到的比人多。祷告也会改变祷告的人。保罗说，把所要的告诉神，“神所赐、出人意外的平安必在基督耶稣里保守你们的心怀意念”（腓 4:6-7）。他应许的是平安，没有应许每件事都照人的意思成就。<br>
 Christians understand this in several ways, which can all be true at once. God's answer is sometimes yes, sometimes no, and sometimes wait. God sees more than people do. Prayer also changes the person who prays. Paul says that when you make your requests known to God, “the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus” (Philippians 4:6-7). What he promises is peace. He does not promise that everything will turn out as we wish.

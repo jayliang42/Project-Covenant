@@ -47,7 +47,7 @@ check:
     explain: { zh: "这一课介绍了几种不同的理解，也说这没有回答全部的问题。各种理解都同意一点：这些命令只属于那个特定的时间和地点，没有任何人可以拿来为今天的暴力辩护。", en: "The lesson sets out several understandings and says that not every question is answered. All of them agree on one point: the commands belonged to that one time and place, and no one may use them to justify violence today." }
   - q: { zh: "这一课举喇合的例子，说明什么？", en: "What does this lesson use the example of Rahab to show?" }
     options:
-      - { zh: "愿意归向神的人得了保全", en: "Those who turned to God were spared" }
+      - { zh: "有人归向神，就得了保全", en: "Some who turned to God were spared" }
       - { zh: "迦南人都没有受到审判", en: "None of the Canaanites were judged" }
       - { zh: "以色列人只攻打了耶利哥", en: "Israel attacked only Jericho" }
     answer: 0
@@ -62,6 +62,12 @@ further:
 sources:
   - label: { zh: "《耶和华与灭族》（Charlie Trimm，Biola 大学 Talbot 神学院）", en: "YHWH and Genocide (Charlie Trimm, Talbot School of Theology, Biola University)" }
     url: "https://www.biola.edu/blogs/talbot-magazine/2017/yhwh-and-genocide"
+  - label: { zh: "以色列奉命灭族了吗？（Copan 与 Flannagan，Christian Research Institute）", en: "Was Israel Commanded to Commit Genocide? (Paul Copan and Matthew Flannagan, Christian Research Institute)" }
+    url: "https://www.equip.org/articles/israel-commanded-commit-genocide/"
+    supports: { zh: "古代战争记录里“全部除灭”的说法，以及《约书亚记》和《士师记》的对照", en: "The phrase “utterly destroyed” in ancient war records, and Joshua compared with Judges" }
+  - label: { zh: "赫斯评 Trimm《迦南人的毁灭》（丹佛神学院《Denver Journal》，2022）", en: "Richard Hess on Trimm, The Destruction of the Canaanites (Denver Journal, Denver Seminary, 2022)" }
+    url: "https://denverjournal.denverseminary.edu/the-denver-journal-article/the-destruction-of-the-canaanites-god-genocide-and-biblical-interpretation/"
+    supports: { zh: "耶利哥和艾城是不是军事据点，赫斯和 Trimm 的不同看法", en: "Whether Jericho and Ai were forts: Hess and Trimm disagree" }
 ---
 
 ## 先承认这个问题很难 | First, the problem is real
@@ -80,10 +86,10 @@ Below we look first at what the text itself supplies, and then at the ways Chris
   **God waited for centuries.** God told Abraham that his descendants would return to the land only after four generations, “for the iniquity of the Amorite is not yet full” (Genesis 15:16).
 - **原因不在以色列人比别人好**。“你进去得他们的地，并不是因你的义，也不是因你心里正直，乃是因这些国民的恶”（申 9:5）。后来以色列人犯了同样的罪，神也让他们亡国被掳。<br>
   **The reason was not that Israel was better.** “Not for your righteousness or for the uprightness of your heart do you go in to possess their land; but for the wickedness of these nations” (Deuteronomy 9:5). Later Israel committed the same sins, and God let their kingdom fall and sent them into exile.
-- **愿意归向神的人得了保全**。耶利哥城的喇合承认以色列的神是“上天下地的神”，她和全家都活了下来（书 2:11；6:25）。她的名字后来出现在耶稣的家谱里（太 1:5）。<br>
-  **Those who turned to God were spared.** Rahab of Jericho confessed that Israel's God is “God in heaven above, and on earth beneath,” and she and her whole family lived (Joshua 2:11; 6:25). Her name later appears in the genealogy of Jesus (Matthew 1:5).
-- **这个命令只限于那个时间和地点**。律法对迦南地以外的城另有规定，要先向对方宣告和平（申 20:10）。<br>
-  **The command was limited to that time and place.** For cities outside Canaan the law set a different rule, requiring that peace first be offered (Deuteronomy 20:10).
+- **有人归向神，就得了保全**。耶利哥城的喇合承认以色列的神是“上天下地的神”，她和全家都活了下来（书 2:11；6:25）。她的名字后来出现在耶稣的家谱里（太 1:5）。这样的例子很少。基遍人用计求和，活了下来，成了服劳役的人（书 9 章）。除了他们，没有一城讲和。经文说，这是耶和华使他们心里刚硬，不蒙怜悯（书 11:19-20）。<br>
+  **Some who turned to God were spared.** Rahab of Jericho confessed that Israel's God is “God in heaven above, and on earth beneath,” and she and her whole family lived (Joshua 2:11; 6:25). Her name later appears in the genealogy of Jesus (Matthew 1:5). Such cases are few. The people of Gibeon won peace by a trick and lived, as forced labourers (Joshua 9). Apart from them, no city made peace. The text says that the LORD hardened their hearts so that they would receive no mercy (Joshua 11:19-20).
+- **这个命令只限于那个时间和地点**。律法对迦南地以外的城另有规定，要先向对方宣告和平（申 20:10）。这条规定读来也很沉重：接受和平的城，居民要服劳役；拒绝的城被攻下以后，男丁要杀尽，妇女和孩子被掳走（申 20:11-14）。<br>
+  **The command was limited to that time and place.** For cities outside Canaan the law set a different rule, requiring that peace first be offered (Deuteronomy 20:10). That rule is also hard to read. If a city accepted, its people became forced labourers. If it refused and was taken, all the men were to be killed and the women and children carried off (Deuteronomy 20:11-14).
 - **神不喜悦恶人死亡**。“我断不喜悦恶人死亡，惟喜悦恶人转离所行的道而活”（结 33:11）。<br>
   **God takes no pleasure in the death of the wicked.** “I have no pleasure in the death of the wicked; but that the wicked turn from his way and live” (Ezekiel 33:11).
 
@@ -92,23 +98,26 @@ Below we look first at what the text itself supplies, and then at the ways Chris
 对这些经文，认真的基督徒学者有不同的看法。下面几类回应，大致参考了 Biola 大学旧约学者 Charlie Trimm 的归纳：<br>
 Serious Christian scholars read these passages differently. The common responses below broadly follow a grouping by Charlie Trimm, an Old Testament scholar at Biola University:
 
-- **接受经文的记载，把它看作神在特定时刻的审判**。这种看法认为，神是生命的主，也是审判者。他在那个时候借以色列人审判迦南人，这是独特的事件，预示着末后的审判。很多福音派和改革宗的学者持这种看法。<br>
-  **Accept the account as God's judgment at a particular moment.** On this view God is the Lord of life and the judge. At that time he judged the Canaanites through Israel, in a unique event that points ahead to the final judgment. Many evangelical and Reformed scholars hold this view.
-- **认为经文用的是当时战争记录惯用的夸张说法**。这种看法指出，古代近东的战争记录常说“全部除灭”，实际指的是决定性的胜利。《约书亚记》说某些地方的人被除尽了，《士师记》里这些人却仍然住在那里。持这种看法的学者认为，战事的规模比字面上小，主要针对军事据点。<br>
-  **Read the language as the conventional exaggeration of ancient war records.** This view notes that ancient Near Eastern war accounts often say “utterly destroyed” when they mean a decisive victory. Joshua says the people of certain places were wiped out, and in Judges the same peoples are still living there. Scholars who hold this view think the campaigns were smaller than the wording suggests and were aimed mainly at military strongholds.
+- **接受经文的记载，把它看作神在特定时刻的审判**。这种看法认为，神是生命的主，也是审判者。他在那个时候借以色列人审判迦南人，这是独特的事件，预示着末后的审判。<br>
+  **Accept the account as God's judgment at a particular moment.** On this view God is the Lord of life and the judge. At that time he judged the Canaanites through Israel, in a unique event that points ahead to the final judgment.
+- **认为经文用的是当时战争记录惯用的夸张说法**。这种看法指出，古代近东的战争记录常说“全部除灭”，实际指的是决定性的胜利。《约书亚记》说某些地方的人被除尽了，《士师记》里这些人却仍然住在那里。持这种看法的多是福音派学者，他们认为战事的规模比字面上小。例如旧约学者赫斯（Richard Hess）认为，耶利哥和艾城是军事据点。Trimm 不太同意，他指出军营里通常也住着平民。<br>
+  **Read the language as the conventional exaggeration of ancient war records.** This view notes that ancient Near Eastern war accounts often say “utterly destroyed” when they mean a decisive victory. Joshua says the people of certain places were wiped out, and in Judges the same peoples are still living there. Those who hold it are mostly evangelicals, and they think the campaigns were smaller than the wording suggests. The Old Testament scholar Richard Hess, for example, argues that Jericho and Ai were military forts. Trimm is doubtful, and points out that civilians usually lived in military camps too.
 - **认为这些经文反映了古人对神有限的认识，要用耶稣来衡量**。这种看法认为，以色列人按当时的观念理解并记录了神的旨意，而神完全的启示在耶稣身上，耶稣教导人“要爱你们的仇敌”（太 5:44）。持这种看法的人多数不接受“圣经无误”的说法。批评者认为，这样会让读者自己决定哪些经文算数。<br>
   **Hold that these texts reflect a limited ancient understanding of God, to be measured by Jesus.** On this view Israel understood and recorded God's will in the terms of its day, while God's full revelation is in Jesus, who taught, “love your enemies” (Matthew 5:44). Most who hold this view do not accept the inerrancy of Scripture. Critics say it leaves readers to decide for themselves which texts count.
 
-也有人因为这些经文而拒绝圣经的神。这是不信的人常提的理由之一。<br>
-There are also people who reject the God of the Bible because of these texts. It is one of the reasons unbelievers most often give.
+也有人因为这些经文而拒绝圣经的神。被称为“新无神论者”的作者就是例子。<br>
+There are also people who reject the God of the Bible because of these texts. The writers called the New Atheists are an example.
 
 ## 几点可以确定的事 | A few things that are clear
 
-各种理解在几点上是一致的。第一，这些命令只属于那个时间和地点，今天不适用。历史上有人引用这些经文为征服和屠杀辩护，这是对圣经的滥用。第二，新约没有给教会任何用武力传教的吩咐。第三，圣经从头到尾都说神会审判恶。如果世上的恶永远没有人追究，那并不是一个更好的世界。<br>
-The different understandings agree on several points. First, the commands belonged to that time and place and do not apply today. People in history have quoted these texts to defend conquest and massacre, and that was an abuse of the Bible. Second, the New Testament gives the church no instruction to spread the faith by force. Third, the Bible says from beginning to end that God will judge evil. A world in which evil is never called to account would not be a better world.
+各种理解在两点上是一致的。第一，这些命令只属于那个时间和地点，今天不适用。历史上有人引用这些经文为征服和屠杀辩护，这是对圣经的滥用。第二，新约没有给教会任何用武力传教的吩咐。<br>
+The different understandings agree on two points. First, the commands belonged to that time and place and do not apply today. People in history have quoted these texts to defend conquest and massacre, and that was an abuse of the Bible. Second, the New Testament gives the church no instruction to spread the faith by force.
 
-基督徒还会指出一件事：圣经里审判落得最重的地方是十字架。按基督信仰，神的儿子在那里亲自为人的罪死了。这没有回答关于迦南的全部问题，经文也没有解释孩子为什么在其中，但它说明了施行审判的是怎样的一位神。<br>
-Christians point to one more thing. The place in the Bible where judgment falls most heavily is the cross. According to the Christian faith, God's own Son died there for human sin. This does not answer every question about Canaan, and the text does not explain why children were included. It does show what kind of God it is who judges.
+圣经也一再说，神会审判恶。按 Trimm 的归纳，第三种理解的学者大多会淡化审判，或者不再讲审判。可是如果世上的恶永远没有人追究，那并不是一个更好的世界。<br>
+The Bible also says again and again that God will judge evil. By Trimm's account, most scholars of the third group play judgment down or leave it out. Yet a world in which evil is never called to account would not be a better world.
+
+很多基督徒，特别是新教徒，还会指出一件事：他们认为，圣经里审判落得最重的地方是十字架，神的儿子在那里亲自担当了人的罪。照这样理解，施行审判的神自己也承受了审判。这没有回答关于迦南的全部问题，经文也没有解释孩子为什么在其中。<br>
+Many Christians, Protestants especially, point to one more thing. They hold that the place in the Bible where judgment falls most heavily is the cross, where God's own Son bore human sin. On this understanding the God who judges has himself undergone judgment. This does not answer every question about Canaan, and the text does not explain why children were included.
 
 你不需要现在就接受其中任何一种理解。可以带着这个问题继续读，也可以找人一起讨论。<br>
 You do not need to accept any of these understandings now. You can keep reading with the question open, and you can talk it through with others.

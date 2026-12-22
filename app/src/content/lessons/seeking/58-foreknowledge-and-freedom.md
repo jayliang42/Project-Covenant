@@ -14,6 +14,10 @@ art: four-clocks
 sources:
   - label: { zh: "斯坦福哲学百科：Foreknowledge and Free Will（Linda Zagzebski 著，英文）", en: "Stanford Encyclopedia of Philosophy: Foreknowledge and Free Will (Linda Zagzebski)" }
     url: "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+  - label: { zh: "开放神论（网络哲学百科，英文）", en: "Open Theism (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/o-theism/"
+    kind: reference
+    supports: { zh: "开放神论者认为，神知道一切可以知道的真理，但未定的将来还没有这样的真理", en: "Open theists hold that God knows all truths that can be known, but that there are not yet such truths about the undetermined future" }
 scripture:
   - ref: 以赛亚书 46:9-10
     refEn: Isaiah 46:9-10
@@ -81,8 +85,8 @@ The Stanford Encyclopedia of Philosophy entry “Foreknowledge and Free Will” 
   **Ockham**: God's past beliefs about the future are partly facts about the future, so they are not fixed in the way the rest of the past is. Critics find this distinction lacking in independent support.
 - **莫利纳（Molina）**：神知道每一个人在任何处境下会怎样自由地选择，并按着这种知识决定创造怎样的世界。批评者认为这本身并没有解决宿命论的论证。<br>
   **Molina**: God knows what each person would freely do in any circumstance, and uses that knowledge in deciding what world to create. Critics argue that this does not by itself answer the fatalist argument.
-- **开放神论**：神知道一切可以知道的事，但人将来的自由选择还没有定下来，所以神不能无误地预先知道它们。这个看法放弃了神对人将来自由选择的无误预知，和上面几种看法有明显的分别。<br>
-  **Open theism**: God knows everything that can be known, but future free choices are not yet settled, so God cannot infallibly foreknow them. This view gives up God's infallible foreknowledge of future free choices, which sets it clearly apart from the views above.
+- **开放神论**：持这种看法的人说，神知道一切可以知道的事，但人将来的自由选择还没有定下来，所以神不能无误地预先知道它们。这个看法放弃了神对人将来自由选择的无误预知，和上面几种看法有明显的分别。<br>
+  **Open theism**: Those who hold this view say that God knows everything that can be known, but future free choices are not yet settled, so God cannot infallibly foreknow them. This view gives up God's infallible foreknowledge of future free choices, which sets it clearly apart from the views above.
 
 ## 怎样带着这个问题生活 | Living with the question
 
