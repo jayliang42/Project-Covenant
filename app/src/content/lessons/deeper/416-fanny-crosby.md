@@ -13,11 +13,28 @@ review: checked
 art: voices-together
 sources:
   - label: { zh: "《芬妮·克罗斯比生平自述》（1903，互联网档案馆）", en: "Fanny Crosby's Life-Story (1903, Internet Archive)" }
-    url: "https://archive.org/details/fannycrosbyslife00cros"
+    url: "https://archive.org/stream/fannycrosbyslife00cros/fannycrosbyslife00cros_djvu.txt"
     kind: primary
     supports: { zh: "根据她的自传，她出生大约六个星期时失明", en: "Her own account that she lost her sight at about six weeks old" }
-  - label: { zh: "芬妮·克罗斯比（大英百科全书）", en: "Fanny Crosby (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/print/article/144009"
+  - label: { zh: "芬妮·克罗斯比（坎特伯雷圣诗学辞典）", en: "Fanny Crosby (The Canterbury Dictionary of Hymnology)" }
+    url: "https://hymnology.hymnsam.co.uk/f/fanny-crosby"
+    kind: reference
+    supports: { zh: "八千多首诗歌，以及桑基和多恩为她的歌词谱曲", en: "More than 8,000 hymns, and Sankey and Doane setting her texts" }
+  - label: { zh: "多恩（坎特伯雷圣诗学辞典）", en: "William Howard Doane (The Canterbury Dictionary of Hymnology)" }
+    url: "https://hymnology.hymnsam.co.uk/w/william-howard-doane"
+    kind: reference
+    supports: { zh: "多恩为她的歌词写了一千多首曲子", en: "Doane wrote more than 1,000 tunes for her texts" }
+  - label: { zh: "芬妮·克罗斯比（波士顿大学宣教史资料）", en: "Crosby, Fanny (Boston University, History of Missiology)" }
+    url: "https://www.bu.edu/missiology/2020/03/22/crosby-fanny-1820-1915"
+    kind: reference
+    supports: { zh: "八千多首诗歌、教书、婚姻和孩子", en: "More than 8,000 hymns, her teaching, marriage and child" }
+  - label: { zh: "芬妮·克罗斯比（Encyclopedia.com）", en: "Crosby, Fanny (Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/crosby-fanny-1820-1915"
+    kind: reference
+    supports: { zh: "1835–1843 年读书、所教的科目、多达两百个笔名", en: "Study from 1835 to 1843, the subjects she taught, and up to 200 pen names" }
+  - label: { zh: "芬妮·克罗斯比（维基百科）", en: "Fanny Crosby (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Fanny_Crosby"
+    supports: { zh: "现代医生认为她可能生来失明", en: "Modern physicians think she may have been born blind" }
 scripture:
   - ref: 诗篇 40:3
     refEn: Psalm 40:3
@@ -35,11 +52,11 @@ reflect:
 check:
   - q: { zh: "克罗斯比一生大约写了多少首诗歌？", en: "About how many hymns did Crosby write in her lifetime?" }
     options:
-      - { zh: "大约五万到九万首", en: "About 50,000 to 90,000" }
-      - { zh: "大约五千五百到九千首", en: "About 5,500 to 9,000" }
-      - { zh: "大约五百到九百首", en: "About 500 to 900" }
+      - { zh: "八万多首", en: "More than 80,000" }
+      - { zh: "八千多首", en: "More than 8,000" }
+      - { zh: "八百多首", en: "More than 800" }
     answer: 1
-    explain: { zh: "本课的资料估计，克罗斯比一生写了大约五千五百到九千首诗歌，据说用过多达两百个笔名。各处的数字不完全一样，所以只能说大约。", en: "The lesson's sources estimate Crosby wrote some 5,500 to 9,000 hymns and may have used up to two hundred pen names. Figures vary, so the number is approximate." }
+    explain: { zh: "几份资料都说克罗斯比一生写了八千多首诗歌，也有的说九千首。她据说用过多达两百个笔名，所以准确的数字很难算出来。", en: "Several sources say Crosby wrote more than 8,000 hymns, and some say 9,000. She may have used up to two hundred pen names, so an exact count is hard to make." }
   - q: { zh: "下面哪一首是克罗斯比写的诗歌？", en: "Which of these hymns did Crosby write?" }
     options:
       - { zh: "《有福的确据》（Blessed Assurance）", en: "“Blessed Assurance”" }
@@ -51,8 +68,8 @@ check:
 
 ## 几个星期大就失明 | Blind from infancy
 
-芬妮·克罗斯比 1820 年 3 月 24 日生在美国纽约州。根据她的自传，她出生大约六个星期时，因为眼睛感染和当时医疗上的无知而失明；也有现代学者认为她可能生来就看不见。“约翰·牛顿：贩奴船长、牧师和《奇异恩典》”一课讲了另一位诗歌作者。<br>
-Fanny Crosby was born on 24 March 1820 in the state of New York. According to her autobiography, she lost her sight at about six weeks old through an eye infection and the medical ignorance of the time; some modern scholars think she may have been born blind. The lesson on John Newton tells of another hymn writer.
+芬妮·克罗斯比 1820 年 3 月 24 日生在美国纽约州。根据她的自传，她出生大约六个星期时，因为眼睛感染和当时医疗上的无知而失明；也有现代医生认为她可能生来就看不见。“约翰·牛顿：贩奴船长、牧师和《奇异恩典》”一课讲了另一位诗歌作者。<br>
+Fanny Crosby was born on 24 March 1820 in the state of New York. According to her autobiography, she lost her sight at about six weeks old through an eye infection and the medical ignorance of the time; some modern physicians think she may have been born blind. The lesson on John Newton tells of another hymn writer.
 
 ## 盲人学院的学生和老师 | Student and teacher at the school for the blind
 
@@ -61,13 +78,13 @@ From 1835 to 1843 she studied at the New York Institution for the Blind, and the
 
 ## 几千首诗歌 | Thousands of hymns
 
-克罗斯比一生写了大约五千五百到九千首诗歌，据说用过多达两百个笔名。她的诗歌包括《有福的确据》（Blessed Assurance）、《安稳在耶稣怀中》（Safe in the Arms of Jesus）、《拯救灭亡者》（Rescue the Perishing）、《求主莫越过我》（Pass Me Not, O Gentle Savior）等。诗篇说：“他使我口唱新歌，就是赞美我们神的话。许多人必看见而惧怕，并要倚靠耶和华。”（诗 40:3）。“为什么唱诗：一起歌唱的信仰”一课谈了唱诗。<br>
-Over her life Crosby wrote an estimated 5,500 to 9,000 hymns and is said to have used as many as two hundred pen names. Her hymns include “Blessed Assurance,” “Safe in the Arms of Jesus,” “Rescue the Perishing,” and “Pass Me Not, O Gentle Savior.” A psalm says, “He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in Yahweh” (Psalm 40:3). The lesson on why we sing discusses singing.
+克罗斯比一生写了八千多首诗歌，据说用过多达两百个笔名。她的诗歌包括《有福的确据》（Blessed Assurance）、《安稳在耶稣怀中》（Safe in the Arms of Jesus）、《拯救灭亡者》（Rescue the Perishing）、《求主莫越过我》（Pass Me Not, O Gentle Savior）等。诗篇说：“他使我口唱新歌，就是赞美我们神的话。许多人必看见而惧怕，并要倚靠耶和华。”（诗 40:3）。“为什么唱诗：一起歌唱的信仰”一课谈了唱诗。<br>
+Over her life Crosby wrote more than 8,000 hymns and is said to have used as many as two hundred pen names. Her hymns include “Blessed Assurance,” “Safe in the Arms of Jesus,” “Rescue the Perishing,” and “Pass Me Not, O Gentle Savior.” A psalm says, “He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in Yahweh” (Psalm 40:3). The lesson on why we sing discusses singing.
 
 ## 和桑基一起 | Working with Sankey
 
-和她合作最多的作曲家之一是桑基（Ira D. Sankey），他是布道家慕迪的同工，在布道会上带领唱诗。桑基为许多诗歌谱曲，也在布道会上带领会众歌唱。保罗劝信徒“当用诗章、颂词、灵歌彼此对说，口唱心和地赞美主”（弗 5:19）。“慕迪：卖鞋的青年和城市布道”一课讲了慕迪和桑基。<br>
-One of her most prominent collaborators was the composer Ira D. Sankey, D. L. Moody's co-worker who led the singing at evangelistic meetings. Sankey set many hymns to music and led congregations in singing them at evangelistic meetings. Paul urged believers to be “speaking to one another in psalms, hymns, and spiritual songs; singing and making melody in your heart to the Lord” (Ephesians 5:19). The lesson on D. L. Moody tells about Moody and Sankey.
+多恩（William Howard Doane）为她的歌词写了一千多首曲子。和她合作的作曲家当中，桑基（Ira D. Sankey）也很有名，他是布道家慕迪的同工，在布道会上带领唱诗。桑基为许多诗歌谱曲，也在布道会上带领会众歌唱。保罗劝信徒“当用诗章、颂词、灵歌彼此对说，口唱心和地赞美主”（弗 5:19）。“慕迪：卖鞋的青年和城市布道”一课讲了慕迪和桑基。<br>
+William Howard Doane wrote more than 1,000 tunes for her texts. Another well-known composer who worked with her was Ira D. Sankey, D. L. Moody's co-worker who led the singing at evangelistic meetings. Sankey set many hymns to music and led congregations in singing them at evangelistic meetings. Paul urged believers to be “speaking to one another in psalms, hymns, and spiritual songs; singing and making melody in your heart to the Lord” (Ephesians 5:19). The lesson on D. L. Moody tells about Moody and Sankey.
 
 ## 九十四岁 | Ninety-four years
 

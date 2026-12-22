@@ -17,6 +17,14 @@ sources:
   - label: { zh: "蔡高小传（华人基督教史人物辞典）", en: "Cai Gao (Biographical Dictionary of Chinese Christianity)" }
     url: "https://www.bdcconline.net/en/stories/cai-gao-cai-age-tsae-a-ko"
     kind: reference
+  - label: { zh: "梁发（华人基督教史人物辞典）", en: "Liang Fa (Biographical Dictionary of Chinese Christianity)" }
+    url: "https://bdcconline.net/en/stories/liang-fa"
+    kind: reference
+    supports: { zh: "米怜为梁发施洗；他是第一位被按立的华人新教传道人", en: "Milne baptised Liang Fa; he was the first ordained Chinese Protestant minister" }
+  - label: { zh: "早期来华宣教中的个人布道（Baiyu Andrew Song，Training Leaders International，英文）", en: "“To the Joy of the Church, and the Honour of Christ” (Baiyu Andrew Song, Training Leaders International)" }
+    url: "https://trainingleadersinternational.org/jgc/28/to-the-joy-of-the-church-and-the-honour-of-christ-a-case-study-of-personal-evangelism-in-early-chinese-mission1"
+    kind: reference
+    supports: { zh: "1810 年马礼逊雇梁发为使徒行传刻版，1811 到 1812 年他又参与新约的工作", en: "Morrison hired Liang in 1810 to carve blocks for Acts; he went on with the New Testament in 1811–1812" }
 scripture:
   - ref: 约翰福音 12:24
     refEn: John 12:24
@@ -45,7 +53,7 @@ check:
       - { zh: "梁发，1807 年受洗", en: "Liang Fa, baptised in 1807" }
       - { zh: "席胜魔，1814 年受洗", en: "Xi Shengmo, baptised in 1814" }
     answer: 0
-    explain: { zh: "蔡高在马礼逊身边做印刷工作，1814 年 7 月 16 日受洗。", en: "Cai Gao worked on printing alongside Morrison and was baptised on 16 July 1814." }
+    explain: { zh: "蔡高曾受雇于马礼逊，1814 年 7 月 16 日受洗。梁发到 1816 年才受洗，是在他以后。", en: "Cai Gao had been employed by Morrison and was baptised on 16 July 1814. Liang Fa was baptised later, in 1816." }
 ---
 
 ## 从英格兰到广州 | From England to Guangzhou
@@ -66,8 +74,8 @@ He also compiled a three-volume Chinese-English dictionary, published between 18
 
 ## 七年以后的第一位信徒 | The first believer after seven years
 
-马礼逊来华七年以后，在他身边做印刷工作的蔡高，于 1814 年 7 月 16 日受洗，成为第一位中国新教信徒。1816 年，为马礼逊新约刻版的梁发由米怜施洗，后来成为第一位中国籍的新教传道人。<br>
-Seven years after Morrison arrived, Cai Gao, who worked on printing alongside him, was baptised on 16 July 1814, becoming the first Chinese Protestant. In 1816 Liang Fa, who had cut the printing blocks for Morrison's New Testament, was baptised by Milne; he later became the first Chinese Protestant preacher.
+马礼逊来华七年以后，曾受雇于他、可能也为他做过印刷工作的蔡高，于 1814 年 7 月 16 日受洗，成为第一位中国新教信徒。1816 年，帮忙为马礼逊的新约刻版的梁发由米怜施洗，后来成为第一位被按立的中国籍新教传道人。<br>
+Seven years after Morrison arrived, Cai Gao, who had been employed by him and may have worked as his printer, was baptised on 16 July 1814, becoming the first Chinese Protestant. In 1816 Liang Fa, who had helped cut the printing blocks for Morrison's New Testament, was baptised by Milne; he later became the first Chinese to be ordained as a Protestant minister.
 
 这样的开始很慢。耶稣说：“一粒麦子不落在地里死了，仍旧是一粒，若是死了，就结出许多子粒来”（约 12:24）。保罗也说：“我们行善，不可丧志；若不灰心，到了时候就要收成”（加 6:9）。<br>
 It was a slow beginning. Jesus said, “unless a grain of wheat falls into the earth and dies, it remains by itself alone. But if it dies, it bears much fruit” (John 12:24). Paul also says, “Let’s not be weary in doing good, for we will reap in due season, if we don’t give up” (Galatians 6:9).

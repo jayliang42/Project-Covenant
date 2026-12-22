@@ -24,7 +24,7 @@ scripture:
       en: "The eunuch answered Philip, “Who is the prophet talking about? About himself, or about someone else?” Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus."
 reflect:
   - { zh: "读以赛亚书 53 章，哪一句最让你想到耶稣？为什么？", en: "Reading Isaiah 53, which line most reminds you of Jesus, and why?" }
-  - { zh: "埃提阿伯的太监问：“先知说这话是指着谁？”你会怎样回答一位有同样疑问的朋友？", en: "The Ethiopian official asked, “Who is the prophet talking about?” How would you answer a friend with the same question?" }
+  - { zh: "衣索匹亚的太监问：“先知说这话是指着谁？”你会怎样回答一位有同样疑问的朋友？", en: "The Ethiopian official asked, “Who is the prophet talking about?” How would you answer a friend with the same question?" }
 check:
   - q: { zh: "在路加福音 22 章，耶稣说以赛亚书 53 章的哪一句必应验在他身上？", en: "In Luke 22, which line from Isaiah 53 did Jesus say must be fulfilled in him?" }
     options:
@@ -40,7 +40,7 @@ check:
       - { zh: "巴比伦王", en: "The king of Babylon" }
     answer: 0
     explain: { zh: "这是中世纪以后犹太解经的主流看法，拉什的注释就是一个例子。", en: "This became the majority Jewish view from the medieval period on; Rashi's commentary is one example." }
-  - q: { zh: "埃提阿伯的太监读以赛亚书这一段，问腓利什么？", en: "When the Ethiopian official read this passage, what did he ask Philip?" }
+  - q: { zh: "衣索匹亚的太监读以赛亚书这一段，问腓利什么？", en: "When the Ethiopian official read this passage, what did he ask Philip?" }
     options:
       - { zh: "先知说的是自己，还是别人", en: "Whether the prophet meant himself or someone else" }
       - { zh: "这卷书是什么时候写成的", en: "When the book was written" }
@@ -69,7 +69,7 @@ Isaiah 52:13 to 53:12 speaks of “my servant.” He “will be exalted and lift
 新约一致把这位仆人看作耶稣。耶稣在被捉拿以前引用经上的话“他被列在罪犯之中”，又说：“这话必应验在我身上”（路 22:37）。马太说耶稣医病，“这是要应验先知以赛亚的话，说：他代替我们的软弱，担当我们的疾病”（太 8:17）。彼得写道，基督“并没有犯罪，口里也没有诡诈”，“因他受的鞭伤，你们便得了医治”（彼前 2:22、24）。<br>
 The New Testament consistently identifies this servant as Jesus. Before his arrest Jesus said, “this which is written must still be fulfilled in me,” quoting “He was counted with transgressors” (Luke 22:37). Matthew says Jesus' healing took place “that it might be fulfilled which was spoken through Isaiah the prophet”: “He took our infirmities, and bore our diseases” (Matthew 8:17). Peter writes that Christ “didn't sin,” that “neither was deceit found in his mouth,” and “You were healed by his wounds” (1 Peter 2:22, 24).
 
-埃提阿伯的太监读这段经文，问腓利：“先知说这话是指着谁？是指着自己呢？是指着别人呢？”腓利“就开口从这经上起，对他传讲耶稣”（徒 8:34-35）。2 世纪中叶，游斯丁在和犹太人特来弗的对话里，也大量引用这一章。<br>
+衣索匹亚的太监读这段经文，问腓利：“先知说这话是指着谁？是指着自己呢？是指着别人呢？”腓利“就开口从这经上起，对他传讲耶稣”（徒 8:34-35）。2 世纪中叶，游斯丁在和犹太人特来弗的对话里，也大量引用这一章。<br>
 The Ethiopian official read this passage and asked Philip, “Who is the prophet talking about? About himself, or about someone else?” Philip, “beginning from this Scripture, preached to him about Jesus” (Acts 8:34-35). Around AD 155 Justin Martyr also made extensive use of the chapter in his Dialogue with Trypho, a Jew.
 
 ## 犹太解经的看法 | Jewish interpretations

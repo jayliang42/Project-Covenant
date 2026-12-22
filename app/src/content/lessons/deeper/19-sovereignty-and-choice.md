@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "亚米念的追随者（抗辩派）", en: "The followers of Arminius (the Remonstrants)" }
       - { zh: "天主教的特兰托会议", en: "The Catholic Council of Trent" }
-      - { zh: "早期教会的亚流", en: "Arius in the early church" }
+      - { zh: "早期教会的阿里乌", en: "Arius in the early church" }
     answer: 0
     explain: { zh: "1610 年，亚米念的追随者提出五条抗辩。多特会议否定了这些主张，写成《多特信经》。后人常把它的要点概括成五点，这就是“加尔文主义五要点”的来源。", en: "In 1610 the followers of Arminius issued a five-point Remonstrance. The Synod of Dort rejected it and produced the Canons of Dort. Later writers often summed up its main points in five headings, which is the origin of the “five points of Calvinism.”" }
   - q: { zh: "下面哪一项是加尔文派和亚米念派都承认的？", en: "Which of these do both Calvinists and Arminians affirm?" }

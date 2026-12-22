@@ -16,6 +16,10 @@ sources:
     url: "https://ccel.org/ccel/newton/olneyhymns.html"
     kind: primary
     supports: { zh: "1779 年牛顿和柯珀一同出版《奥尔尼诗集》，其中有《奇异恩典》", en: "Newton and Cowper published Olney Hymns in 1779, including “Amazing Grace”" }
+  - label: { zh: "牛顿自撰的墓志铭（格林威治皇家博物馆海事纪念碑资料库，M6593，英文）", en: "Newton's epitaph, written by himself (Royal Museums Greenwich, Maritime Memorials M6593)" }
+    url: "https://memorials.rmg.co.uk/?p=10666"
+    kind: primary
+    supports: { zh: "牛顿称自己从前是“在非洲作奴隶的仆人”", en: "Newton's words about himself, “a servant of slaves in Africa”" }
   - label: { zh: "维基百科：John Newton（英文）", en: "Wikipedia: John Newton" }
     url: "https://en.wikipedia.org/wiki/John_Newton"
 scripture:
@@ -51,8 +55,8 @@ check:
 
 ## 水手和奴隶贸易 | A sailor in the slave trade
 
-据维基百科介绍，约翰·牛顿 1725 年生在伦敦。他十一岁就跟着父亲出海，后来被强征进入英国海军，又因为企图逃跑受了鞭打。1745 年，他被带到西非的塞拉利昂沿岸，在那里过了一段艰苦的日子，他后来形容自己当时是“奴隶的仆人”。<br>
-According to Wikipedia, John Newton was born in London in 1725. He went to sea with his father at eleven, was later pressed into the Royal Navy, and was flogged for trying to desert. In 1745 he was taken to the coast of Sierra Leone in West Africa and spent a hard period there; he later described himself as having been “a servant of slaves in West Africa.”
+据维基百科介绍，约翰·牛顿 1725 年生在伦敦。他十一岁就跟着父亲出海，后来被强征进入英国海军，又因为企图逃跑受了鞭打。1745 年，他被带到西非的塞拉利昂沿岸，在那里过了一段艰苦的日子，他后来在为自己写的墓志铭里说，他曾经在非洲作“奴隶的仆人”。<br>
+According to Wikipedia, John Newton was born in London in 1725. He went to sea with his father at eleven, was later pressed into the Royal Navy, and was flogged for trying to desert. In 1745 he was taken to the coast of Sierra Leone in West Africa and spent a hard period there; in the epitaph he later wrote for himself, he said he had been “a servant of slaves in Africa.”
 
 后来他自己做了贩奴船的船长。他前后在奴隶贸易中做了九年。<br>
 Later he himself captained slave ships. In all he spent nine years in the slave trade.

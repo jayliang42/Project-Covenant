@@ -36,8 +36,14 @@ check:
     answer: 1
     explain: { zh: "奥古斯丁写这本书，是要重建信徒的信心。他区分了“地上之城”和“上帝之城”。", en: "Augustine wrote it to restore the confidence of his fellow Christians. He distinguished the earthly city from the City of God." }
 sources:
-  - label: { zh: "奥古斯丁（大英百科）", en: "Saint Augustine (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/biography/Saint-Augustine"
+  - label: { zh: "圣奥古斯丁（《斯坦福哲学百科全书》）", en: "Saint Augustine (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/archives/sum2019/entries/augustine/"
+    kind: reference
+    supports: { zh: "他的生平：354 年出生，387 年受洗，391 年作长老，395 或 396 年作主教，430 年去世", en: "His life: born 354, baptized 387, ordained 391, bishop 395 or 396, died 430" }
+  - label: { zh: "奥古斯丁的著作（《天主教百科全书》）", en: "Works of St. Augustine (Catholic Encyclopedia)" }
+    url: "https://www.newadvent.org/cathen/02089a.htm"
+    kind: reference
+    supports: { zh: "《忏悔录》约写于 400 年；《上帝之城》413 年动笔，最后几卷写于 426 年", en: "The Confessions around 400; the City of God begun in 413, its last books in 426" }
   - label: { zh: "希波的奥古斯丁（维基百科）", en: "Augustine of Hippo (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Augustine_of_Hippo"
   - label: { zh: "《忏悔录》（Pusey 英译，古腾堡计划）", en: "The Confessions (Pusey translation, Project Gutenberg)" }

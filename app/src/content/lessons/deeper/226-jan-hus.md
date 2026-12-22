@@ -16,8 +16,14 @@ sources:
     url: "https://www.ewtn.com/catholicism/library/council-of-constance-1459"
     kind: primary
     supports: { zh: "1415 年 7 月 6 日的判决把胡斯交给世俗当局；第 19 次会议称有安全通行证也可以审查异端", en: "The sentence of 6 July 1415 handed Hus to the secular authority; session 19 held that safe-conducts did not prevent a heresy trial" }
-  - label: { zh: "大英百科：Jan Hus 概要（英文）", en: "Encyclopaedia Britannica: Jan Hus summary" }
-    url: "https://www.britannica.com/summary/Jan-Hus"
+  - label: { zh: "约翰·保禄二世论胡斯的讲话（1999 年 12 月 17 日，梵蒂冈）", en: "John Paul II, address on Jan Hus, 17 December 1999 (Vatican)" }
+    url: "https://www.vatican.va/content/john-paul-ii/en/speeches/1999/december/documents/hf_jp-ii_spe_17121999_jan-hus.html"
+    kind: primary
+    supports: { zh: "教宗对胡斯所受的残酷死刑表示深切的遗憾", en: "The pope's deep regret for the cruel death inflicted on Hus" }
+  - label: { zh: "沙夫《基督教会史》第六卷：胡斯在康斯坦茨（CCEL）", en: "Schaff, History of the Christian Church, vol. 6: Huss at Constance (CCEL)" }
+    url: "https://ccel.org/ccel/schaff/hcc6.iii.vi.viii.html"
+    kind: reference
+    supports: { zh: "安全通行保证、到达和关押的日期、三十九条罪状、定罪和火刑", en: "The safe-conduct, the dates of arrival and imprisonment, the thirty-nine charges, the sentence and the burning" }
   - label: { zh: "维基百科：Jan Hus（英文）", en: "Wikipedia: Jan Hus" }
     url: "https://en.wikipedia.org/wiki/Jan_Hus"
 scripture:

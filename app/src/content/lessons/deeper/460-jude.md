@@ -35,7 +35,7 @@ study:
     - { zh: "第 20–21 节的四件事里，哪一件你最需要做？", en: "Of the four things in verses 20–21, which do you most need to do?" }
 hard:
   q: { zh: "犹大引用了《以诺书》（14–15 节）和天使长米迦勒与魔鬼争辩的事（9 节），这些不在旧约里。犹大书引用了不在圣经里的书吗？", en: "Jude quotes 1 Enoch (verses 14–15) and mentions Michael disputing with the devil (verse 9), neither of which is in the Old Testament. Does Jude quote books outside the Bible?" }
-  a: { zh: "是的。《以诺书》是一部当时在犹太人中流传很广的书，米迦勒的故事可能出自《摩西升天记》。犹大引用它们，就像保罗引用希腊诗人的话（徒 17:28；多 1:12），不等于把整本书当作圣经。只有埃塞俄比亚正教会把《以诺书》列入正典，其他传统都没有。早期有人因为这些引用怀疑犹大书，但它最后被各教会接受。", en: "Yes. 1 Enoch was widely read among Jews at the time, and the story of Michael may come from the Assumption of Moses. Jude cites them as Paul cites Greek poets (Acts 17:28; Titus 1:12), without treating the whole work as Scripture. Only the Ethiopian Orthodox Church includes 1 Enoch in its canon; other traditions do not. Some in the early church doubted Jude because of these citations, and it was eventually accepted by the churches." }
+  a: { zh: "是的。《以诺书》是一部当时在犹太人中流传很广的书，米迦勒的故事可能出自《摩西升天记》。犹大引用它们，就像保罗引用希腊诗人的话（徒 17:28；多 1:12），不等于把整本书当作圣经。只有埃塞俄比亚正教会和厄立特里亚正教会把《以诺书》列入正典，其他传统都没有。早期有人因为这些引用怀疑犹大书，但它最后被各教会接受。", en: "Yes. 1 Enoch was widely read among Jews at the time, and the story of Michael may come from the Assumption of Moses. Jude cites them as Paul cites Greek poets (Acts 17:28; Titus 1:12), without treating the whole work as Scripture. Only the Ethiopian and Eritrean Orthodox churches include 1 Enoch in their canon; other traditions do not. Some in the early church doubted Jude because of these citations, and it was eventually accepted by the churches." }
 check:
   - q: { zh: "犹大劝读者为什么竭力争辩（3 节）？", en: "For what does Jude urge the readers to contend (verse 3)?" }
     options:

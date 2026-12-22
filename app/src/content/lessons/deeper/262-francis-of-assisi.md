@@ -16,8 +16,11 @@ sources:
     url: "https://sourcebooks.web.fordham.edu/source/stfran-lives.asp"
     kind: primary
     supports: { zh: "方济各在弥撒中听到耶稣差遣门徒的经文，就照着去做", en: "Francis heard the Gospel of Jesus sending out his disciples at Mass and set out to live it" }
-  - label: { zh: "大英百科全书：Saint Francis of Assisi（英文）", en: "Encyclopaedia Britannica: Saint Francis of Assisi" }
-    url: "https://www.britannica.com/biography/Saint-Francis-of-Assisi"
+  - label: { zh: "《天主教百科全书》：St. Francis of Assisi（1909，New Advent，英文）", en: "Catholic Encyclopedia: St. Francis of Assisi (1909, New Advent)" }
+    url: "https://www.newadvent.org/cathen/06221a.htm"
+  - label: { zh: "《新天主教百科全书》：Francis of Assisi, St.（Encyclopedia.com，英文）", en: "New Catholic Encyclopedia: Francis of Assisi, St. (Encyclopedia.com)" }
+    url: "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/francis-assisi-st"
+    supports: { zh: "被俘大约一年；1209 年 2 月 24 日听到马太福音 10 章", en: "Captivity of about a year; hearing Matthew 10 on 24 February 1209" }
 scripture:
   - ref: 马太福音 10:7-8
     refEn: Matthew 10:7-8
@@ -40,7 +43,7 @@ check:
       - { zh: "主教", en: "A bishop" }
     answer: 0
     explain: { zh: "他的父亲名叫彼得罗·伯纳多内，是一位布商。", en: "His father, Pietro di Bernardone, was a cloth merchant." }
-  - q: { zh: "据大英百科全书，1208 年方济各听到了哪一段经文，开始传讲悔改？", en: "According to Britannica, which Gospel passage did Francis hear in 1208 before he began preaching repentance?" }
+  - q: { zh: "大约 1208 年，方济各听到了哪一段经文，开始传讲悔改？", en: "Which Gospel passage did Francis hear, around 1208, before he began preaching repentance?" }
     options:
       - { zh: "马太福音 10 章耶稣差遣门徒的话", en: "Jesus sending out the disciples in Matthew 10" }
       - { zh: "马太福音 19 章富有的少年人", en: "The rich young man in Matthew 19" }
@@ -51,24 +54,24 @@ check:
 
 ## 布商的儿子 | A cloth merchant's son
 
-据大英百科全书，方济各在 1181 或 1182 年生在意大利的亚西西，父亲彼得罗·伯纳多内是一位布商。他受洗时取名乔万尼，后来父亲给他改名为方济各（Francesco）。他学过拉丁文，也会一些法文。<br>
-According to the Encyclopaedia Britannica, Francis was born in Assisi, Italy, in 1181 or 1182; his father, Pietro di Bernardone, was a cloth merchant. Baptised Giovanni, he was later renamed Francesco by his father. He learned Latin and some French.
+据《天主教百科全书》，方济各在 1181 或 1182 年生在意大利的亚西西，父亲彼得罗·伯纳多内是一位布商。他受洗时取名乔万尼，后来父亲给他改名为方济各（Francesco）。据《新天主教百科全书》，他懂拉丁文，也会一些法文。<br>
+According to the Catholic Encyclopedia, Francis was born in Assisi, Italy, in 1181 or 1182; his father, Pietro di Bernardone, was a cloth merchant. Baptised Giovanni, he was later renamed Francesco by his father. The New Catholic Encyclopedia says he knew Latin and some French.
 
-1202 年，亚西西和佩鲁贾之间打仗，方济各上了战场，被俘了将近一年。<br>
-In 1202, during a war between Assisi and Perugia, Francis fought and was held prisoner for almost a year.
+1202 年，亚西西和佩鲁贾之间打仗，方济各上了战场，被俘了大约一年。<br>
+In 1202, during a war between Assisi and Perugia, Francis fought and was held prisoner for about a year.
 
 ## 转变 | A turning
 
-大英百科全书记载，方济各在亚西西城外的圣达米安小教堂祷告时，听见十字架上传来声音，叫他去修复那快要倒塌的“我的家”。<br>
-Britannica records that while praying in the little church of San Damiano outside Assisi, Francis heard a voice from the crucifix telling him to repair “my house,” which was nearly in ruins.
+据他早期的传记，方济各在亚西西城外的圣达米安小教堂祷告时，听见十字架上传来声音，叫他去修复那已经毁坏的“我的家”。<br>
+His early biography says that while praying in the little church of San Damiano outside Assisi, Francis heard a voice from the crucifix telling him to repair “my house,” which was in ruins.
 
 后来在主教面前，方济各把身上的衣服都还给了父亲，从此放下了家业。<br>
 Later, before the bishop, Francis returned even the clothes he wore to his father, and from then on gave up his inheritance.
 
 ## 照着福音去做 | Doing what the Gospel says
 
-1208 年 2 月 24 日，方济各听到马太福音 10 章耶稣差遣门徒的话：“随走随传，说‘天国近了！’……你们白白地得来，也要白白地舍去。腰袋里不要带金银铜钱；行路不要带口袋；不要带两件褂子”（太 10:7-10）。他就开始到处传讲悔改。<br>
-On 24 February 1208 Francis heard Jesus' charge to the disciples in Matthew 10: “As you go, preach, saying, ‘The Kingdom of Heaven is at hand!’ ... Freely you received, so freely give. Don’t take any gold, silver, or brass in your money belts. Take no bag for your journey, neither two coats” (Matthew 10:7-10). He began to go about preaching repentance.
+1208 年（有的资料说是 1209 年），大概是 2 月 24 日，方济各听到马太福音 10 章耶稣差遣门徒的话：“随走随传，说‘天国近了！’……你们白白地得来，也要白白地舍去。腰袋里不要带金银铜钱；行路不要带口袋；不要带两件褂子”（太 10:7-10）。他就开始到处传讲悔改。<br>
+In 1208 (some reference works say 1209), probably on 24 February, Francis heard Jesus' charge to the disciples in Matthew 10: “As you go, preach, saying, ‘The Kingdom of Heaven is at hand!’ ... Freely you received, so freely give. Don’t take any gold, silver, or brass in your money belts. Take no bag for your journey, neither two coats” (Matthew 10:7-10). He began to go about preaching repentance.
 
 他选择贫穷，是要效法那位“本来富足，却为你们成了贫穷”的主（林后 8:9）。耶稣也说过：“狐狸有洞，天空的飞鸟有窝，只是人子没有枕头的地方”（路 9:58）。<br>
 He chose poverty in order to follow the Lord who, “though he was rich, yet for your sakes he became poor” (2 Corinthians 8:9). Jesus also said, “The foxes have holes, and the birds of the sky have nests, but the Son of Man has no place to lay his head” (Luke 9:58).

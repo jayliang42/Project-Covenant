@@ -33,7 +33,7 @@ reflect:
 check:
   - q: { zh: "本笃会规大约写于什么时候？它有什么特点？", en: "When was the Rule of Benedict written, and what marks it?" }
     options:
-      - { zh: "约 535–540 年，把祷告和劳动结合", en: "About 535–540, joining prayer and work" }
+      - { zh: "约 530 年，把祷告和劳动结合", en: "About 530, joining prayer and work" }
       - { zh: "约 1209 年，强调守贫和讲道", en: "About 1209, stressing poverty and preaching" }
       - { zh: "约 380 年，强调独居苦修", en: "About 380, stressing solitary asceticism" }
     answer: 0
@@ -50,31 +50,62 @@ further:
     path: Bible_Timeline/How_the_Bible_Came_to_Us_Bilingual.md
     why: { zh: "了解中世纪修道院抄写圣经的工作。", en: "Learn about the copying of Scripture in medieval monasteries." }
 sources:
-  - label: { zh: "本笃会规（大英百科）", en: "Benedictine Rule (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Benedictine-Rule"
-  - label: { zh: "方济各的会规（大英百科）", en: "St. Francis of Assisi: The Franciscan rule (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/biography/Saint-Francis-of-Assisi/The-Franciscan-rule"
-  - label: { zh: "托马斯·阿奎那（大英百科摘要）", en: "Saint Thomas Aquinas (Encyclopaedia Britannica summary)" }
-    url: "https://WWW.Britannica.com/summary/Saint-Thomas-Aquinas"
-  - label: { zh: "扬·胡斯（大英百科）", en: "Jan Hus (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/biography/Jan-Hus"
+  - label: { zh: "本笃会规（《天主教百科全书》，New Advent）", en: "Rule of St. Benedict (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/02436a.htm"
+    kind: reference
+    supports: { zh: "确切时间不能确定，530 年左右较有可能", en: "The exact time is unknown; about 530 is a likely date" }
+  - label: { zh: "《本笃会规》（英译，古腾堡计划）", en: "St. Benedict's Rule for Monasteries (English translation, Project Gutenberg)" }
+    url: "https://gutenberg.org/cache/epub/50040/pg50040-images.html"
+    kind: primary
+    supports: { zh: "第 48 章：一天里的劳动和阅读；第 36、53 章：照顾病人、接待客人", en: "Chapter 48 on daily work and reading; chapters 36 and 53 on the sick and guests" }
+  - label: { zh: "本笃会（Encyclopedia.com）", en: "Benedictines (Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benedictines"
+    kind: reference
+    supports: { zh: "到 9 世纪初，会规取代了西方大多数别的会规；克吕尼和熙笃会", en: "The Rule had replaced most others in the West by 800; Cluny and the Cistercians" }
+  - label: { zh: "克吕尼修道院（Encyclopedia.com）", en: "Cluny, Abbey of (Encyclopedia.com)" }
+    url: "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cluny-abbey"
+    kind: reference
+    supports: { zh: "克吕尼建立时遵行经阿尼亚纳的本笃调整的本笃会规", en: "At its foundation Cluny followed the Rule of St Benedict as adapted by Benedict of Aniane" }
+  - label: { zh: "阿尼亚纳的本笃（Encyclopedia.com）", en: "Benedict of Aniane, St. (Encyclopedia.com)" }
+    url: "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benedict-aniane-st"
+    kind: reference
+    supports: { zh: "817 年亚琛会议为法兰克王国的修道院制定统一的规章", en: "In 817 the Aachen meeting drew up one code for the monasteries of the Frankish realm" }
+  - label: { zh: "亚西西的方济各（《新沙夫-赫尔佐格宗教百科全书》，CCEL）", en: "Francis of Assisi (New Schaff-Herzog Encyclopedia, CCEL)" }
+    url: "https://www.ccel.org/ccel/schaff/encyc04/htm/iii.xv.vi.htm"
+    kind: reference
+    supports: { zh: "最初的会规大概主要由福音书的经文组成，并得到英诺森三世认可", en: "The first rule was probably made up mainly of Gospel passages; Innocent III approved it" }
+  - label: { zh: "圣方济各的会规（《天主教百科全书》，New Advent）", en: "Rule of Saint Francis (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/06208a.htm"
+    kind: reference
+    supports: { zh: "最初的会规已失传；1209 年英诺森三世口头批准", en: "The first rule is lost; Innocent III approved it orally in 1209" }
+  - label: { zh: "托马斯·阿奎那（Internet Encyclopedia of Philosophy）", en: "Thomas Aquinas (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/thomas-aquinas/"
+    kind: reference
+    supports: { zh: "在巴黎任教、写《神学大全》的年代，以及信仰和理性的关系", en: "His teaching in Paris, the dates of the Summa, and how he related faith and reason" }
+  - label: { zh: "胡斯的影响（Christian History Institute）", en: "The Long Legacy of a Roasted Goose (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/blog/post/the-long-legacy-of-a-roasted-goose/"
+    supports: { zh: "胡斯在康斯坦茨被处死；路德 1520 年读他的著作以后的话", en: "Hus's death at Constance and Luther's words in 1520 after reading him" }
+  - label: { zh: "胡斯（《新沙夫-赫尔佐格宗教百科全书》，CCEL）", en: "Huss, John, Hussites (New Schaff-Herzog Encyclopedia, CCEL)" }
+    url: "https://www.ccel.org/ccel/schaff/encyc05/htm/iii.xv.xvi.htm"
+    kind: reference
+    supports: { zh: "1402 年起在伯利恒堂用捷克语讲道", en: "His preaching in Czech at the Bethlehem Chapel from 1402" }
 ---
 
 ## 修道院 | Monasteries
 
-早在 3、4 世纪，就有基督徒到埃及的旷野独居或群居，专心祷告。在西方，影响最大的是意大利的本笃（Benedict）。他大约在 535–540 年为自己在卡西诺山（Montecassino）的修道院写了一部会规。<br>
-As early as the third and fourth centuries, some Christians went into the Egyptian desert to live alone or in community and devote themselves to prayer. In the West the most influential figure was Benedict of Italy, who around 535–540 wrote a rule for his own monastery at Montecassino.
+早在 3、4 世纪，就有基督徒到埃及的旷野独居或群居，专心祷告。在西方，影响最大的是意大利的本笃（Benedict）。他大约在 530 年或稍后为自己在卡西诺山（Montecassino）的修道院写了一部会规。<br>
+As early as the third and fourth centuries, some Christians went into the Egyptian desert to live alone or in community and devote themselves to prayer. In the West the most influential figure was Benedict of Italy, who around 530 or somewhat later wrote a rule for his own monastery at Montecassino.
 
-本笃会规把一天分为工作、祷告和默想，把祷告和体力劳动结合在一起。在当时，有地位的人看不起体力劳动，本笃会规却把为神做的劳动看为有尊严的事。和同时代很多会规相比，它比较温和，强调在爱和和睦中共同生活、共同工作。到 9 世纪，它已成为西方教会修道院的标准会规，后来的克吕尼改革和熙笃会改革也以它为基础。<br>
-The Rule of Benedict divides the day among work, prayer, and contemplation, joining prayer with manual labour. At a time when the elite looked down on manual work, the Rule treated labour done for God as dignified. Compared with many rules of its time it was moderate, stressing life and work in common, in charity and harmony. By the ninth century it had become the standard monastic rule in the Western church, and it later formed the basis of the Cluniac and Cistercian reforms.
+本笃会规把一天分为祷告、劳动和阅读，把祷告和体力劳动结合在一起。会规第 48 章说，修士靠自己双手的劳动生活，像使徒那样，才算是修士。会规以温和、有分寸著称，也吩咐修士照顾软弱和生病的弟兄。到 9 世纪，它已成为西方教会修道院的标准会规，后来的克吕尼改革和熙笃会改革也以它为基础。<br>
+The Rule of Benedict divides the day among prayer, work, and reading, joining prayer with manual labour. Chapter 48 says that monks are true monks when they live by the work of their own hands, as the apostles did. The Rule is known for its moderation, and it tells the monks to care for weak and sick brothers. By the ninth century it had become the standard monastic rule in the Western church, and it later formed the basis of the Cluniac and Cistercian reforms.
 
 修道院抄写和保存了大量圣经和古代著作的抄本，也开办学校、照顾穷人和病人、接待旅客。<br>
 Monasteries copied and preserved many manuscripts of Scripture and ancient works. They also ran schools, cared for the poor and sick, and welcomed travellers.
 
 ## 方济各和托钵修会 | Francis and the friars
 
-1209 年，意大利亚西西的方济各（Francis of Assisi）为跟随他的人写了一份简单的会规，目的是“遵行我们主耶稣基督的教导，跟随他的脚踪”。按传统的说法，教宗英诺森三世在 1210 年口头批准了这个修会。方济各和他的弟兄们不拥有财产，在街头讲道。他特别看重甘心贫穷，常被联系到耶稣对少年官说的话：“去变卖你所有的，分给穷人……你还要来跟从我”（太 19:21）。<br>
-In 1209 Francis of Assisi wrote a simple rule for his followers, aiming “to follow the teachings of our Lord Jesus Christ and to walk in his footsteps.” According to tradition, Pope Innocent III gave oral approval to the order in 1210. Francis and his brothers owned nothing and preached in the streets. He placed great weight on voluntary poverty, often linked with Jesus' words to the rich young man: “go, sell what you have, and give to the poor... and come, follow me” (Matthew 19:21).
+1209 年，意大利亚西西的方济各（Francis of Assisi）为跟随他的人写了一份简单的会规。原文已经失传，内容大概主要是福音书的经文。教宗英诺森三世在那前后口头批准了这份会规。方济各和他的弟兄们不拥有财产，在街头讲道。他特别看重甘心贫穷，常被联系到耶稣对少年官说的话：“去变卖你所有的，分给穷人……你还要来跟从我”（太 19:21）。<br>
+In 1209 Francis of Assisi wrote a simple rule for his followers. The original is lost, but it probably consisted mainly of Gospel passages. Pope Innocent III gave the rule oral approval at about that time. Francis and his brothers owned nothing and preached in the streets. He placed great weight on voluntary poverty, often linked with Jesus' words to the rich young man: “go, sell what you have, and give to the poor... and come, follow me” (Matthew 19:21).
 
 同一时期还有道明会等其他托钵修会。传统的修士住在乡间的修道院里，托钵修士则走进城市讲道和教学。<br>
 In the same period other mendicant orders arose, such as the Dominicans. Unlike traditional monks in rural monasteries, they went into the cities to preach and teach.

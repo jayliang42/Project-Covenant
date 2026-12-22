@@ -44,15 +44,23 @@ sources:
   - label: { zh: "慕勒《主待慕勒的一些作为》第一部（古腾堡计划）", en: "Müller, A Narrative of Some of the Lord's Dealings with George Müller, Part 1 (Project Gutenberg)" }
     url: "https://gutenberg.org/ebooks/20379"
     kind: primary
-    supports: { zh: "慕勒自己记述的早年经历，包括在哈勒参加家庭祷告会", en: "Müller's own account of his early years, including the prayer meeting in a home at Halle" }
+    supports: { zh: "慕勒自己记述的早年经历，包括母亲去世那一夜和在哈勒参加家庭祷告会", en: "Müller's own account of his early years, including the night his mother died and the prayer meeting in a home at Halle" }
   - label: { zh: "慕勒（维基百科）", en: "George Müller (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/George_M%C3%BCller"
+  - label: { zh: "慕勒和弟兄会的朋友（Christian History Institute）", en: "Müller and friends (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/muller-and-brethren-friends"
+    kind: reference
+    supports: { zh: "慕勒和达秘的分歧，以及弟兄会的分裂", en: "The disagreement between Müller and Darby and the division of the Brethren" }
+  - label: { zh: "毕士大问题和第一次大分裂（H. A. Ironside）", en: "The Bethesda Question and the First Great Division (H. A. Ironside)" }
+    url: "https://plymouthbrethren.org/node/5136"
+    kind: reference
+    supports: { zh: "争论的是接纳谁，1848 年分裂", en: "The dispute was about whom to receive; the division of 1848" }
 ---
 
 ## 浪子的少年 | A prodigal youth
 
-慕勒 1805 年 9 月 27 日生在普鲁士的克罗彭施泰特。他年少时偷窃、说谎、赌博。十岁的时候，他已经在偷父亲经手的公款；十四岁时，母亲病危，他还在外面打牌喝酒。<br>
-George Müller was born on 27 September 1805 in Kroppenstedt, Prussia. As a youth he was a thief, a liar, and a gambler. By the age of ten he was stealing government money from his father, and at fourteen he was playing cards and drinking while his mother was dying.
+慕勒 1805 年 9 月 27 日生在普鲁士的克罗彭施泰特。他年少时偷窃、说谎、赌博。十岁的时候，他已经在偷父亲经手的公款；十四岁时，母亲去世的那一夜，他不知道母亲病了，打牌打到凌晨两点。<br>
+George Müller was born on 27 September 1805 in Kroppenstedt, Prussia. As a youth he was a thief, a liar, and a gambler. By the age of ten he was stealing government money from his father, and at fourteen, on the night his mother was dying, he played cards until two in the morning, not knowing that she was ill.
 
 1825 年，他在哈勒大学读神学的时候，去参加了一个在私人家里的祷告会。他后来说，这是他人生的转折点。<br>
 In 1825, while studying divinity at the University of Halle, he attended a prayer meeting in a private home. He later described it as the turning point of his life.
@@ -83,8 +91,8 @@ Müller took no salary and made no requests for money. He told his needs to God,
 1875 年起，慕勒和第二任妻子苏珊娜出外讲道，到过英国、加拿大、美国、埃及、印度、澳大利亚、中国、日本和欧洲许多地方，行程二十万英里以上。他 1898 年 3 月 10 日在布里斯托的孤儿院里去世，享年九十二岁，大约一万人参加了他的葬礼。<br>
 From 1875 Müller and his second wife, Susannah, travelled on preaching tours to Britain, Canada, the United States, Egypt, India, Australia, China, Japan, and much of Europe, covering more than 200,000 miles. He died on 10 March 1898 in one of the orphan houses in Bristol, aged ninety-two, and about ten thousand people attended his funeral.
 
-他也有争议。当时有人批评他让穷孩子“超出了他们本来的地位”。在弟兄会内部，他和达秘在教会生活的问题上意见不合，后来弟兄会因此分裂。<br>
-He was not without controversy. Some in his day accused him of raising poor children above their station. Within the Brethren movement, he and John Nelson Darby disagreed over matters of church life, and the movement later divided.
+他也有争议。当时有人批评他让穷孩子“超出了他们本来的地位”。在弟兄会内部，他和达秘对于可以接纳哪些人一同团契意见不合，1848 年前后弟兄会因此分裂。<br>
+He was not without controversy. Some in his day accused him of raising poor children above their station. Within the Brethren movement, he and John Nelson Darby disagreed about whom to receive into fellowship, and around 1848 the movement divided over it.
 
 ## 向神求，也向人说明需要 | Asking God, and making needs known
 

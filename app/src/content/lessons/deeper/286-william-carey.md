@@ -14,8 +14,17 @@ art: refining-fire
 sources:
   - label: { zh: "克理生平年表（Christianity Today《基督教历史》第 36 期，英文）", en: "William Carey timeline (Christianity Today, Christian History issue 36)" }
     url: "https://www.christianitytoday.com/history/issues/issue-36/william-carey-christian-history-timeline.html"
+  - label: { zh: "多萝西·克理的病（基督教历史研究所，英文）", en: "Dorothy's Devastating Delusions (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/dorothys-devastating-delusions"
+    supports: { zh: "儿子彼得 1794 年去世，多萝西患精神疾病直到 1807 年去世", en: "Peter's death in 1794 and Dorothy's mental illness until her death in 1807" }
+  - label: { zh: "克里希纳·帕尔（William Carey University，英文）", en: "Krishna Pal (William Carey University)" }
+    url: "https://www.wmcarey.edu/carey/krishna_pal/krishna-pal.htm"
+    supports: { zh: "他是浸信会在印度的第一位归信者，1800 年 12 月 28 日受浸", en: "He was the first Baptist convert in India, baptised on 28 December 1800" }
   - label: { zh: "波士顿大学宣教学人物传记：Carey, William（英文）", en: "Boston University missionary biography: Carey, William (1761–1834)" }
     url: "https://www.bu.edu/missiology/missionary-biography/c-d/carey-william-1761-1834"
+  - label: { zh: "印度宣教的开路人（基督教历史研究所，英文）", en: "India: The Trailblazer (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/india-trailblazer"
+    supports: { zh: "1715 年已有泰米尔文新约，1733 年已有泰米尔人牧师", en: "A Tamil New Testament by 1715 and a Tamil pastor ordained in 1733" }
   - label: { zh: "“期待大事，尝试大事”（William Carey University，英文）", en: "“Expect Great Things; Attempt Great Things” (William Carey University)" }
     url: "https://www.wmcarey.edu/carey/expect/"
   - label: { zh: "维基百科：Deathless Sermon（英文）", en: "Wikipedia: Deathless Sermon" }
@@ -48,7 +57,7 @@ check:
       - { zh: "东印度公司下令关闭整个差会", en: "The East India Company shut down the whole mission" }
       - { zh: "克理的妻子多萝西在那年去世", en: "Carey's wife Dorothy died that year" }
     answer: 0
-    explain: { zh: "浸信会差会是 1792 年成立的；克理到印度以后没有回过英国。", en: "The Baptist Missionary Society was founded in 1792; Carey never returned to England after reaching India." }
+    explain: { zh: "1812 年的大火烧毁了多年的翻译工作，克理和同工又从头做起。差会没有关闭，1818 年他们还创办了塞兰坡学院。多萝西是 1807 年去世的。", en: "The fire of 1812 destroyed years of translation work, and Carey and his colleagues began again. The mission was not shut down, and in 1818 they founded Serampore College. Dorothy had died in 1807." }
 ---
 
 ## 鞋匠学徒 | The shoemaker's apprentice
@@ -75,16 +84,16 @@ Paul asks, “How will they hear without a preacher? And how will they preach un
 1793 年 11 月，克理一家到了加尔各答，他没有取得在那里居住的许可。为了养家，他在孟加拉内地管理一个靛蓝种植园，一边学当地的语言，一边开始翻译。<br>
 In November 1793 Carey and his family arrived in Calcutta without any permit to stay there. To support his family he managed an indigo plantation in the interior of Bengal, learning the local language and beginning to translate.
 
-那几年家里很艰难。他的妻子多萝西（Dorothy）后来在 1807 年去世。<br>
-Those years were hard for the family. His wife Dorothy died later, in 1807.
+那几年家里很艰难。1794 年，他们五岁的儿子彼得去世。到 1795 年春天，妻子多萝西（Dorothy）已经患了严重的精神疾病，一直到 1807 年去世都没有好转。<br>
+Those years were hard for the family. In 1794 their five-year-old son Peter died. By the spring of 1795 his wife Dorothy had become seriously mentally ill, and she did not recover before her death in 1807.
 
 ## 塞兰坡 | Serampore
 
 1799 年，新的同工从英国来了。1800 年 1 月，克理搬到加尔各答上游、当时由丹麦管辖的塞兰坡。他和马士曼（Joshua Marshman）、沃德（William Ward）一起工作，三人被称为“塞兰坡三杰”。他们一起生活，一起翻译、印刷和办学。<br>
 In 1799 new colleagues arrived from England. In January 1800 Carey moved to Serampore, upriver from Calcutta and then under Danish rule. He worked alongside Joshua Marshman and William Ward, who came to be called “the Serampore Trio.” They lived together, translated, printed, and ran schools together.
 
-1800 年 12 月，克理为第一位印度信徒克里希纳·帕尔（Krishna Pal）施洗。这时他到印度已经七年了。1801 年 2 月，塞兰坡印刷所印出了第一本孟加拉文新约。同一年，他开始在加尔各答的威廉堡学院教孟加拉文，后来也教梵文。<br>
-In December 1800 Carey baptised the first Indian believer, Krishna Pal. He had been in India seven years. In February 1801 the Serampore press printed the first Bengali New Testament. That same year he began teaching Bengali at Fort William College in Calcutta, and later Sanskrit as well.
+1800 年 12 月，克理为他们差会的第一位印度归信者克里希纳·帕尔（Krishna Pal）施洗。印度在这以前早已有基督徒。这时克理到印度已经七年了。1801 年 2 月，塞兰坡印刷所印出了第一本孟加拉文新约。同一年，他开始在加尔各答的威廉堡学院教孟加拉文，后来也教梵文。<br>
+In December 1800 Carey baptised his mission's first Indian convert, Krishna Pal. There had been Christians in India long before this. Carey had been in the country seven years. In February 1801 the Serampore press printed the first Bengali New Testament. That same year he began teaching Bengali at Fort William College in Calcutta, and later Sanskrit as well.
 
 ## 1812 年的大火 | The fire of 1812
 

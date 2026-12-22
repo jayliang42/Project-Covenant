@@ -32,7 +32,7 @@ check:
       - { zh: "蔡高，1814 年在澳门受洗", en: "Cai Gao, baptized in Macau in 1814" }
       - { zh: "梁发，1816 年在马六甲受洗", en: "Liang Fa, baptized in Malacca in 1816" }
     answer: 1
-    explain: { zh: "蔡高在马礼逊身边做印刷工作，1814 年 7 月 16 日受洗。梁发 1816 年由米怜施洗，后来成为第一位中国籍的新教传道人。", en: "Cai Gao worked on printing alongside Morrison and was baptized on 16 July 1814. Liang Fa was baptized by William Milne in 1816 and later became the first Chinese Protestant evangelist." }
+    explain: { zh: "蔡高曾受雇于马礼逊，可能也做过印刷工作，1814 年 7 月 16 日受洗。梁发 1816 年由米怜施洗，后来成为第一位中国籍的新教传道人。", en: "Cai Gao had been employed by Morrison and may have worked as his printer; he was baptized on 16 July 1814. Liang Fa was baptized by William Milne in 1816 and later became the first Chinese Protestant evangelist." }
   - q: { zh: "20 世纪初中国信徒建立的本色教会有哪些？", en: "Which indigenous churches did Chinese believers found in the early 20th century?" }
     options:
       - { zh: "中华圣公会、中华基督教会、循道会", en: "The Anglican Church in China, Church of Christ in China, Methodists" }
@@ -71,8 +71,8 @@ sources:
 1807 年，伦敦会的马礼逊来到广州，是第一位来华的新教宣教士。当时清政府禁止外国人传教，他只能以东印度公司翻译的身份留下，私下翻译圣经、编写字典。<br>
 In 1807 Robert Morrison of the London Missionary Society arrived in Guangzhou, the first Protestant missionary to China. The Qing government then forbade foreigners to preach, so he stayed on as a translator for the East India Company and worked quietly on the Bible and a dictionary.
 
-七年以后，1814 年 7 月 16 日，帮他做印刷工作的蔡高在澳门受洗，成为第一位中国新教信徒。1816 年，另一位印刷工人梁发由米怜施洗。梁发后来成为第一位中国籍的新教传道人，写了一本介绍基督教的书《劝世良言》。1830 年代，一位落第的广东书生洪秀全读到了这本书，后来他发动太平天国运动，宣扬一套混杂的宗教主张，宣教士和中国信徒大多不承认那是基督教的信仰。<br>
-Seven years later, on 16 July 1814, Cai Gao, who helped with the printing, was baptized in Macao, the first Chinese Protestant. In 1816 another printer, Liang Fa, was baptized by William Milne. Liang later became the first Chinese Protestant evangelist and wrote a book introducing Christianity, Good Words to Admonish the Age. In the 1830s Hong Xiuquan, a Guangdong scholar who had failed the civil examinations, read this book. He later led the Taiping movement and preached a mixed set of religious ideas that most missionaries and Chinese Christians did not recognise as the Christian faith.
+七年以后，1814 年 7 月 16 日，曾受雇于他、可能也做过印刷工作的蔡高在澳门受洗，成为第一位中国新教信徒。1816 年，刻版工人梁发由米怜施洗。梁发后来成为第一位中国籍的新教传道人，写了一本介绍基督教的书《劝世良言》。1830 年代，一位落第的广东书生洪秀全读到了这本书，后来他发动太平天国运动，宣扬一套混杂的宗教主张，宣教士和中国信徒大多不承认那是基督教的信仰。<br>
+Seven years later, on 16 July 1814, Cai Gao, who had been employed by Morrison and may have worked as his printer, was baptized in Macao, the first Chinese Protestant. In 1816 Liang Fa, who cut printing blocks, was baptized by William Milne. Liang later became the first Chinese Protestant evangelist and wrote a book introducing Christianity, Good Words to Admonish the Age. In the 1830s Hong Xiuquan, a Guangdong scholar who had failed the civil examinations, read this book. He later led the Taiping movement and preached a mixed set of religious ideas that most missionaries and Chinese Christians did not recognise as the Christian faith.
 
 ## 条约以后 | After the treaties
 

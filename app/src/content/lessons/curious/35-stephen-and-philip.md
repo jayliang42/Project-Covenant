@@ -3,7 +3,7 @@ title:
   zh: "司提反和腓利：福音走出耶路撒冷"
   en: "Stephen and Philip: the gospel moves beyond Jerusalem"
 summary:
-  zh: "第一位殉道者司提反和把福音带到撒马利亚、又为埃提阿伯太监施洗的腓利。福音怎样走出耶路撒冷。"
+  zh: "第一位殉道者司提反和把福音带到撒马利亚、又为衣索匹亚太监施洗的腓利。福音怎样走出耶路撒冷。"
   en: "Stephen, the first martyr, and Philip, who brought the gospel to Samaria and baptized an Ethiopian official. How the gospel moved beyond Jerusalem."
 unit: church-begins
 order: 4
@@ -51,8 +51,8 @@ sources:
   - label: { zh: "爱任纽《驳异端》卷 4 第 23 章（英译，New Advent）", en: "Irenaeus, Against Heresies 4.23 (English translation, New Advent)" }
     url: "https://www.newadvent.org/fathers/0103423.htm"
     kind: primary
-    supports: { zh: "太监欢喜地上路，要在埃塞俄比亚传扬基督的来临", en: "The eunuch went on his way rejoicing, to be the herald of Christ's coming in Ethiopia" }
-  - label: { zh: "埃提阿伯的太监（维基百科）", en: "Ethiopian eunuch (Wikipedia)" }
+    supports: { zh: "太监欢喜地上路，要在衣索匹亚传扬基督的来临", en: "The eunuch went on his way rejoicing, to be the herald of Christ's coming in Ethiopia" }
+  - label: { zh: "衣索匹亚的太监（维基百科）", en: "Ethiopian eunuch (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Ethiopian_eunuch"
 ---
 
@@ -90,7 +90,7 @@ Then an angel sent Philip to a desert road. There was “a man of Ethiopia, a eu
 腓利听见他在念以赛亚书，就问：“你所念的，你明白吗？”他说：“没有人指教我，怎能明白呢？”（徒 8:30-31）。他念的正是以赛亚书 53 章：“他像羊被牵到宰杀之地”。“腓利就开口从这经上起，对他传讲耶稣”（徒 8:35）。路上遇到有水的地方，他问腓利，还有什么能拦阻他受洗。受洗以后，他“就欢欢喜喜地走路”（徒 8:39）。<br>
 Philip heard him reading Isaiah and asked, “Do you understand what you are reading?” He said, “How can I, unless someone explains it to me?” (Acts 8:30-31). He was reading Isaiah 53: “He was led as a sheep to the slaughter.” “Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus” (Acts 8:35). When they came to water, he asked Philip what could keep him from being baptized. After his baptism “he went on his way rejoicing” (Acts 8:39).
 
-2 世纪的爱任纽说，这位官员回去以后在埃塞俄比亚传讲基督的来临。埃塞俄比亚的东正教会也把他看作他们教会的一位先驱。<br>
+2 世纪的爱任纽说，这位官员回去以后在衣索匹亚传讲基督的来临。埃塞俄比亚的东正教会也把他看作他们教会的一位先驱。<br>
 In the second century Irenaeus wrote that this official went home to proclaim Christ's coming in Ethiopia. The Ethiopian Orthodox Church also regards him as a founding figure of its church.
 
 ## 直到地极 | To the ends of the earth

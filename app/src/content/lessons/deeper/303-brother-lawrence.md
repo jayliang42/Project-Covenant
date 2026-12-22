@@ -77,5 +77,5 @@ After his death, Abbé Joseph de Beaufort compiled records of conversations with
 
 ## 今天可以怎样学习 | Learning from him today
 
-劳伦斯弟兄是天主教的修士；新教、东正教的信徒也从他身上学到许多。他提醒我们，属灵的生活可以在最平凡的地方展开。可以从小事开始：做家务、通勤、排队的时候，简短地向神说一句话，感谢他，或求他帮助。“简短的祷告：“主啊，救我！””一课和“安静和独处：在神面前静下来”一课提供了一些具体的做法。<br>
-Brother Lawrence was a Catholic friar; Protestant and Orthodox believers have learned much from him too. He reminds us that the spiritual life can unfold in the most ordinary places. You can start small: while doing chores, commuting, or waiting in line, say a brief word to God, thanking him or asking for help. The lessons on short prayers and on silence and solitude offer practical ways to begin.
+劳伦斯弟兄是天主教的修士；许多新教信徒也从他身上学到许多，卫斯理就推荐过他的书。他提醒我们，属灵的生活可以在最平凡的地方展开。可以从小事开始：做家务、通勤、排队的时候，简短地向神说一句话，感谢他，或求他帮助。“简短的祷告：“主啊，救我！””一课和“安静和独处：在神面前静下来”一课提供了一些具体的做法。<br>
+Brother Lawrence was a Catholic friar; many Protestant believers have learned from him too, and John Wesley recommended his book. He reminds us that the spiritual life can unfold in the most ordinary places. You can start small: while doing chores, commuting, or waiting in line, say a brief word to God, thanking him or asking for help. The lessons on short prayers and on silence and solitude offer practical ways to begin.

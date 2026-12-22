@@ -26,7 +26,7 @@ reflect:
   - { zh: "如果你还没有受洗，是什么让你犹豫？可以和谁谈一谈？", en: "If you have not been baptised, what makes you hesitate? Who could you talk with?" }
   - { zh: "如果你已经受洗，你还记得那一天吗？洗礼的意义今天怎样提醒你？", en: "If you have been baptised, do you remember that day? How does its meaning remind you today?" }
 check:
-  - q: { zh: "埃提阿伯的太监听了腓利讲耶稣以后，做了什么？", en: "After Philip told the Ethiopian official about Jesus, what happened?" }
+  - q: { zh: "衣索匹亚的太监听了腓利讲耶稣以后，做了什么？", en: "After Philip told the Ethiopian official about Jesus, what happened?" }
     options:
       - { zh: "到了有水的地方，腓利就给他施洗", en: "At water, Philip baptized him" }
       - { zh: "回国以后再慢慢考虑受洗这件事", en: "Thought about baptism after returning home" }
@@ -51,7 +51,7 @@ check:
 
 ## 使徒行传里的洗礼 | Baptism in Acts
 
-五旬节那天，彼得说：“你们各人要悔改，奉耶稣基督的名受洗，叫你们的罪得赦，就必领受所赐的圣灵”（徒 2:38）。“于是领受他话的人就受了洗。那一天，门徒约添了三千人”（徒 2:41）。埃提阿伯的太监听腓利讲耶稣，路上到了有水的地方，就停下车来，腓利给他施洗（徒 8:35-38）。腓立比的禁卒“和属乎他的人立时都受了洗”（徒 16:33）。<br>
+五旬节那天，彼得说：“你们各人要悔改，奉耶稣基督的名受洗，叫你们的罪得赦，就必领受所赐的圣灵”（徒 2:38）。“于是领受他话的人就受了洗。那一天，门徒约添了三千人”（徒 2:41）。衣索匹亚的太监听腓利讲耶稣，路上到了有水的地方，就停下车来，腓利给他施洗（徒 8:35-38）。腓立比的禁卒“和属乎他的人立时都受了洗”（徒 16:33）。<br>
 On the day of Pentecost Peter said, “Repent, and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit” (Acts 2:38). “Then those who gladly received his word were baptized. There were added that day about three thousand souls” (Acts 2:41). When Philip told the Ethiopian official about Jesus, they came to some water on the way, stopped the chariot, and Philip baptised him (Acts 8:35-38). The jailer in Philippi “was immediately baptized, he and all his household” (Acts 16:33).
 
 ## 洗礼的意义 | What baptism means

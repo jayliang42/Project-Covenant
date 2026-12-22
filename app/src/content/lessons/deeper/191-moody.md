@@ -32,7 +32,7 @@ check:
       - { zh: "卫斯理", en: "Charles Wesley" }
       - { zh: "华滋", en: "Isaac Watts" }
     answer: 0
-    explain: { zh: "1870 年他认识了桑基，两人一起推动了“福音诗歌”的发展。", en: "In 1870 he met Ira Sankey, and together they helped the growth of the gospel hymn." }
+    explain: { zh: "1870 年他认识了桑基，两人的诗歌集卖出了几百万册。", en: "In 1870 he met Ira Sankey, and their hymnbook sold millions of copies." }
   - q: { zh: "1886 年北田的一次大学生聚会，促成了什么运动？", en: "What movement grew out of an 1886 student conference at Northfield?" }
     options:
       - { zh: "基督徒青年会的成立", en: "The founding of the YMCA" }
@@ -41,8 +41,33 @@ check:
     answer: 1
     explain: { zh: "这个运动的口号是“在这一代把福音传遍世界”。", en: "Its watchword was “the evangelization of the world in this generation.”" }
 sources:
-  - label: { zh: "慕迪（大英百科全书）", en: "Dwight L. Moody (Britannica)" }
-    url: "https://www.britannica.com/biography/Dwight-L-Moody"
+  - label: { zh: "慕迪年表（Christian History Institute）", en: "Dwight L. Moody and His World: timeline (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/moody-timeline"
+    kind: reference
+    supports: { zh: "生平日期，包括 1861 年放下生意、1870 年认识桑基", en: "Dates of his life, including leaving business in 1861 and meeting Sankey in 1870" }
+  - label: { zh: "慕迪怎样改变了奋兴布道（David Bebbington）", en: "How Moody Changed Revivalism (David Bebbington)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/how-moody-changed-revivalism"
+    kind: reference
+    supports: { zh: "商人的资助、社会关怀，以及 1893 年的德拉蒙德", en: "Support from businessmen, social concern, and Drummond in 1893" }
+  - label: { zh: "慕迪的生平和时代（David Maas）", en: "The Life and Times of D. L. Moody (David Maas)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/life-and-times-of-moody"
+    kind: reference
+    supports: { zh: "1871 年芝加哥大火以后以讲道为重心，以及商人的资助", en: "Preaching first after the Chicago fire of 1871, and support from businessmen" }
+  - label: { zh: "慕迪神学的三个 R（Stanley Gundry）", en: "The Three Rs of Moody's Theology (Stanley Gundry)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/moodys-theology"
+    kind: reference
+    supports: { zh: "他对圣经和圣经批判的看法", en: "His view of the Bible and of its critics" }
+  - label: { zh: "关于慕迪神学的问题（Stanley Gundry）", en: "Questions about Moody's Theology (Stanley Gundry)" }
+    url: "https://www.christianitytoday.com/1990/01/questions-about-moodys-theology"
+    kind: reference
+    supports: { zh: "他对基督再来和自由派神学的看法", en: "His view of Christ's return and of liberal theology" }
+  - label: { zh: "慕迪（Encyclopedia.com）", en: "Dwight L. Moody (Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dwight-l-moody"
+    kind: reference
+    supports: { zh: "他为大城市的布道会立下了做法", en: "He set up the working methods of big-city revivals" }
+  - label: { zh: "慕迪（New World Encyclopedia）", en: "Dwight Moody (New World Encyclopedia)" }
+    url: "https://www.newworldencyclopedia.org/entry/Dwight_Moody"
+    supports: { zh: "他和桑基的诗歌集", en: "The hymnbook he produced with Sankey" }
   - label: { zh: "慕迪（波士顿大学宣教史资料）", en: "Moody, D[wight] L[yman] (Boston University, History of Missiology)" }
     url: "https://www.bu.edu/missiology/missionary-biography/l-m/moody-dwight-lyman-1837-1899/"
 ---
@@ -54,16 +79,16 @@ Dwight L. Moody was born on 5 February 1837 in Northfield, Massachusetts. At sev
 
 ## 芝加哥：从卖鞋到传福音 | Chicago: from shoes to the gospel
 
-1856 年，慕迪搬到芝加哥，做鞋子生意，很成功。1858 年，他开办了一个主日学。1860 年，他放下生意，专心做传福音的工作。美国内战期间，他作布道人和救助人员服事。1866 年，他担任芝加哥基督教青年会的会长。<br>
-In 1856 Moody moved to Chicago and prospered as a shoe salesman. In 1858 he started a Sunday school. In 1860 he gave up business for missionary work. During the American Civil War he served as an evangelist and relief worker. In 1866 he became president of the Chicago YMCA.
+1856 年，慕迪搬到芝加哥，做鞋子生意，很成功。1858 年，他开办了一个主日学。1861 年，他放下生意，专心做传福音的工作。美国内战期间，他作布道人和救助人员服事。1866 年，他担任芝加哥基督教青年会的会长。<br>
+In 1856 Moody moved to Chicago and prospered as a shoe salesman. In 1858 he started a Sunday school. In 1861 he gave up business for missionary work. During the American Civil War he served as an evangelist and relief worker. In 1866 he became president of the Chicago YMCA.
 
 彼得和约翰被人看为“没有学问的小民”，人们却“认明他们是跟过耶稣的”（徒 4:13）。慕迪没有受过多少正规的神学教育，神仍然大大地使用他。<br>
 Peter and John were seen as “unlearned and ignorant men,” yet people “recognized that they had been with Jesus” (Acts 4:13). Moody had little formal theological education, and God still used him.
 
 ## 慕迪和桑基 | Moody and Sankey
 
-1870 年，慕迪认识了诗歌作者桑基。两人一起布道，慕迪讲道，桑基唱诗。大英百科全书说，他们推动了“福音诗歌”的发展。1873 到 1875 年，他们在英国各大城市巡回布道，吸引了大批的人；1881 到 1884 年，他们又去了英国。回到美国以后，慕迪继续在各大城市举行布道会，到 1891 年。<br>
-In 1870 Moody met the hymn writer Ira Sankey. They worked together, Moody preaching and Sankey singing. Britannica says they contributed to the growth of the “gospel hymn.” From 1873 to 1875 they toured the major cities of Britain and drew huge crowds, and they returned to Britain from 1881 to 1884. Back in America, Moody continued city campaigns until 1891.
+1870 年，慕迪认识了诗歌作者桑基。两人一起布道，慕迪讲道，桑基唱诗。布道会上唱的诗歌后来编成诗歌集，卖出了几百万册。1873 到 1875 年，他们在英国各大城市巡回布道，吸引了大批的人；1881 到 1884 年，他们又去了英国。回到美国以后，慕迪继续在各大城市举行布道会，到 1891 年。<br>
+In 1870 Moody met the hymn writer Ira Sankey. They worked together, Moody preaching and Sankey singing. The songs from their meetings were published in a hymnbook that sold millions of copies. From 1873 to 1875 they toured the major cities of Britain and drew huge crowds, and they returned to Britain from 1881 to 1884. Back in America, Moody continued city campaigns until 1891.
 
 “用诗章、颂词、灵歌，彼此教导，互相劝戒，心被恩感，歌颂神”（西 3:16）。<br>
 “teaching and admonishing one another with psalms, hymns, and spiritual songs, singing with grace in your heart to the Lord” (Colossians 3:16).
@@ -78,8 +103,8 @@ Moody founded schools in his hometown of Northfield and from 1880 held the North
 
 ## 怎样评价他 | How he has been assessed
 
-大英百科全书说，慕迪为后来大城市的布道工作立下了模式。他讲“老式的福音”，按字面理解圣经，盼望基督再来。他反对当时的圣经“高等批判”、社会福音运动和进化论。他相信社会问题要靠个人的重生才能解决，同时也支持慈善工作。百科全书也提到，他的大型布道会由商人资助。对这些立场，不同传统的基督徒有不同的评价。<br>
-Britannica says Moody set the pattern for later evangelism in large cities. He preached “the old-fashioned gospel,” read the Bible literally, and looked for Christ's return. He opposed the “higher criticism” of the Bible, the Social Gospel movement, and evolution. He believed social problems could be solved only by the regeneration of individuals, while also supporting charities. Britannica also notes that his mass revivals were financed by businessmen. Christians from different traditions assess these positions differently.
+慕迪为后来大城市的布道工作立下了做法，他的布道会有商人资助。他以圣经为唯一的准则，盼望基督再来，不接受对圣经的“高等批判”，也不赞成自由派神学。不过，他有时仍然邀请持自由派观点的学者来讲道。1893 年有人反对德拉蒙德（Henry Drummond）在北田讲道，原因很可能是他赞同进化论，慕迪坚持让他讲。1871 年芝加哥大火以后，他把重心放在讲道上，因为他相信基督再来才会改变世界，社会工作做不到这一点。历史学家贝宾顿（David Bebbington）说，慕迪也支持社会改革；他到格拉斯哥布道以后，当地开始为露宿的人提供免费早餐，也为贫困儿童开设日间收容所。对他的立场，不同传统的基督徒有不同的评价。<br>
+Moody set the working methods for later evangelism in large cities, and businessmen helped to pay for his meetings. He took the Bible as his only rule, looked for Christ's return, rejected the “higher criticism” of the Bible, and did not agree with liberal theology. Yet he sometimes invited scholars of liberal views to speak. In 1893, when some objected to Henry Drummond speaking at Northfield, probably because he favoured evolution, Moody insisted that he be heard. After the Chicago fire of 1871 he put preaching first, because he believed that Christ's return would change the world and that social work could not. The historian David Bebbington says that Moody also supported social reform; after his visit to Glasgow, free breakfasts for people sleeping rough and day refuges for destitute children were begun there. Christians from different traditions assess his positions differently.
 
 慕迪 1899 年 12 月 22 日在北田去世，享年六十二岁。<br>
 Moody died in Northfield on 22 December 1899, aged sixty-two.

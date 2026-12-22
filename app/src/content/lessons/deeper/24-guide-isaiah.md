@@ -82,7 +82,7 @@ The book's 66 chapters are usually divided into three parts:
   **Chapter 6, Isaiah's call.** He sees the Lord on a high throne, and seraphim call to one another, “Holy, holy, holy, is Yahweh of Armies!” (Isaiah 6:3). The title “the Holy One of Israel” appears more than twenty times across the book.
 - **7:14 和 9:6，一个孩子**。“必有童女怀孕生子，给他起名叫以马内利”，以及“因有一婴孩为我们而生……他名称为奇妙策士、全能的神”。马太福音用 7:14 讲耶稣的降生。<br>
   **7:14 and 9:6, a child.** “The virgin will conceive, and bear a son, and shall call his name Immanuel,” and “a child is born to us... His name will be called Wonderful Counselor, Mighty God.” Matthew applies 7:14 to the birth of Jesus.
-- **第 53 章，受苦的仆人**。“他为我们的过犯受害，为我们的罪孽压伤……耶和华使我们众人的罪孽都归在他身上”（赛 53:5-6）。使徒行传 8 章里，腓利向埃提阿伯太监讲的就是这一段，他“从这经上起，对他传讲耶稣”。<br>
+- **第 53 章，受苦的仆人**。“他为我们的过犯受害，为我们的罪孽压伤……耶和华使我们众人的罪孽都归在他身上”（赛 53:5-6）。使徒行传 8 章里，腓利向衣索匹亚太监讲的就是这一段，他“从这经上起，对他传讲耶稣”。<br>
   **Chapter 53, the suffering Servant.** “He was pierced for our transgressions. He was crushed for our iniquities... Yahweh has laid on him the iniquity of us all” (Isaiah 53:5-6). In Acts 8 this is the passage Philip explains to the Ethiopian official, and “beginning from this Scripture, preached to him about Jesus.”
 
 ## “受苦的仆人”是谁 | Who is the suffering Servant?

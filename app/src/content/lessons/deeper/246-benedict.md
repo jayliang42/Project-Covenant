@@ -15,7 +15,15 @@ sources:
   - label: { zh: "《本笃会规》全文（Doyle 英译，古腾堡计划）", en: "The Rule of St Benedict, full text (Doyle translation, Project Gutenberg)" }
     url: "https://gutenberg.org/cache/epub/50040/pg50040-images.html"
     kind: primary
-    supports: { zh: "会规安排每日的祷告、体力劳动和读书（第 48 章）", en: "The Rule's daily order of prayer, manual labour and reading (chapter 48)" }
+    supports: { zh: "会规安排每日的祷告、体力劳动和读书（第 48 章）；谦卑的十二级（第 7 章）", en: "The Rule's daily order of prayer, manual labour and reading (chapter 48); the twelve steps of humility (chapter 7)" }
+  - label: { zh: "本笃会规（《天主教百科全书》，New Advent）", en: "Rule of St. Benedict (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/02436a.htm"
+    kind: reference
+    supports: { zh: "确切时间不能确定，530 年左右较有可能", en: "The exact time is unknown; about 530 is a likely date" }
+  - label: { zh: "本笃会规（本笃会网站 OSB）", en: "The Rule of Saint Benedict (Order of Saint Benedict)" }
+    url: "https://archive.osb.org/gen/rule.html"
+    kind: reference
+    supports: { zh: "写作年代在 530 到 560 年之间", en: "Written somewhere between 530 and 560" }
   - label: { zh: "维基百科：Rule of Saint Benedict（英文）", en: "Wikipedia: Rule of Saint Benedict" }
     url: "https://en.wikipedia.org/wiki/Rule_of_Saint_Benedict"
 scripture:
@@ -39,7 +47,7 @@ check:
       - { zh: "公元 1517 年", en: "AD 1517" }
       - { zh: "公元 100 年", en: "AD 100" }
     answer: 0
-    explain: { zh: "一般认为本笃在 530 年左右写成这份会规。", en: "Benedict is generally thought to have written the Rule around 530." }
+    explain: { zh: "确切年份不能确定，一般认为在 530 年左右或稍后。", en: "The exact year is unknown; the Rule is generally dated to around 530 or somewhat later." }
   - q: { zh: "常被用来概括本笃会规精神的“祷告和工作”一语，是会规里的原话吗？", en: "Is the motto “pray and work,” often used to sum up the Rule, found in the Rule itself?" }
     options:
       - { zh: "是会规第一章的标题", en: "The title of chapter one" }
@@ -51,8 +59,8 @@ check:
 
 ## 一份修道院的规章 | A rule for a monastery
 
-本笃生于意大利的努西亚，常被称为西方修道生活的奠基人之一。他大约在 530 年用拉丁文写成一份修道院的规章，共 73 章，最后一章是结语。这份规章后来被称为《本笃会规》。查理曼大帝曾下令把它抄写并分发到西欧各地。<br>
-Benedict was born at Nursia in Italy and is sometimes regarded as a founder of Western monasticism. Around 530 he wrote a rule for a monastery in Latin, in 73 chapters, the last being an epilogue. It came to be known as the Rule of Saint Benedict. Charlemagne later had it copied and distributed across western Europe.
+本笃生于意大利的努西亚，常被称为西方修道生活的奠基人之一。他大约在 530 年或稍后用拉丁文写成一份修道院的规章，共 73 章，最后一章是结语。这份规章后来被称为《本笃会规》。查理曼大帝曾下令把它抄写并分发到西欧各地。<br>
+Benedict was born at Nursia in Italy and is sometimes regarded as a founder of Western monasticism. Around 530 or somewhat later he wrote a rule for a monastery in Latin, in 73 chapters, the last being an epilogue. It came to be known as the Rule of Saint Benedict. Charlemagne later had it copied and distributed across western Europe.
 
 本笃的会规走的是一条中道：在个人的热心和死板的制度之间取得平衡。这也是它流传很广的原因之一。<br>
 Benedict's Rule takes a moderate path between individual zeal and rigid institution, which is one reason it spread so widely.
@@ -67,8 +75,8 @@ People often sum up this life with the Latin motto ora et labora, “pray and wo
 
 ## 稳定、顺服和谦卑 | Stability, obedience, and humility
 
-新入会的人要许下三件事：稳定（留在同一个群体里）、生活的悔改更新，以及顺服。会规把谦卑描写成一架有十二级的梯子，顺服是第一步。<br>
-Novices promised three things: stability (remaining in one community), conversion of life, and obedience. The Rule describes humility as a ladder of twelve steps, with obedience as the first.
+新入会的人要许下三件事：稳定（留在同一个群体里）、生活的悔改更新，以及顺服。会规第 7 章把谦卑描写成一架有十二级的梯子，第一级是敬畏神，第三级是顺服院长。<br>
+Novices promised three things: stability (remaining in one community), conversion of life, and obedience. Chapter 7 of the Rule describes humility as a ladder of twelve steps: the first is the fear of God, and the third is obedience to one's superior.
 
 ## 接待客人如同接待基督 | Receiving guests as Christ
 

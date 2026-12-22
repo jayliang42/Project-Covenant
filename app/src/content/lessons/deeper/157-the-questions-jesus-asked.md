@@ -33,7 +33,7 @@ check:
       - { zh: "让对方回到经文，说出自己的理解", en: "To send him back to Scripture to state his own understanding" }
     answer: 2
     explain: { zh: "见路加福音 10:25-28。律法师自己回答了，耶稣说：“你回答的是。”", en: "See Luke 10:25-28. The lawyer answered himself, and Jesus said, “You have answered correctly.”" }
-  - q: { zh: "腓利遇见埃提阿伯的太监时先问了什么？", en: "What did Philip ask first when he met the Ethiopian official?" }
+  - q: { zh: "腓利遇见衣索匹亚的太监时先问了什么？", en: "What did Philip ask first when he met the Ethiopian official?" }
     options:
       - { zh: "你相信这经上说的是谁吗？", en: "Do you believe whom this speaks of?" }
       - { zh: "你愿意受洗吗？", en: "Do you want to be baptized?" }

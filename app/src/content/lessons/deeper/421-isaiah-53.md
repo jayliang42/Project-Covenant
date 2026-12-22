@@ -35,7 +35,7 @@ study:
     - { zh: "如果第 5 节说的是为你，你今天想怎样回应？", en: "If verse 5 was for you, how do you want to respond today?" }
 hard:
   q: { zh: "这位“仆人”是谁？", en: "Who is the servant?" }
-  a: { zh: "以赛亚书别处曾把以色列称为神的仆人，所以犹太传统里常见的一种读法认为，这里的仆人是以色列民，或者其中忠心的人；也有犹太注释把他读作一位先知，或将来的弥赛亚。基督教传统从新约开始，认为这一章指向耶稣：使徒行传 8 章里，腓利从这段经文起，对埃塞俄比亚的太监传讲耶稣；彼得前书 2 章也引用它。“以赛亚书 53 章说的是谁？”一课比较了这几种读法。", en: "Elsewhere Isaiah calls Israel God's servant, so a reading common in Jewish tradition takes the servant here to be the people of Israel or the faithful among them; other Jewish commentators have read him as a prophet or as the Messiah to come. Christian tradition, beginning in the New Testament, reads the chapter of Jesus: in Acts 8 Philip starts from this passage to tell the Ethiopian official about Jesus, and 1 Peter 2 quotes it. The lesson on who Isaiah 53 is about compares these readings." }
+  a: { zh: "以赛亚书别处曾把以色列称为神的仆人，所以犹太传统里常见的一种读法认为，这里的仆人是以色列民，或者其中忠心的人；也有犹太注释把他读作一位先知，或将来的弥赛亚。基督教传统从新约开始，认为这一章指向耶稣：使徒行传 8 章里，腓利从这段经文起，对衣索匹亚的太监传讲耶稣；彼得前书 2 章也引用它。“以赛亚书 53 章说的是谁？”一课比较了这几种读法。", en: "Elsewhere Isaiah calls Israel God's servant, so a reading common in Jewish tradition takes the servant here to be the people of Israel or the faithful among them; other Jewish commentators have read him as a prophet or as the Messiah to come. Christian tradition, beginning in the New Testament, reads the chapter of Jesus: in Acts 8 Philip starts from this passage to tell the Ethiopian official about Jesus, and 1 Peter 2 quotes it. The lesson on who Isaiah 53 is about compares these readings." }
 check:
   - q: { zh: "4–6 节反复做的对比是什么？", en: "What contrast do verses 4–6 make again and again?" }
     options:
@@ -64,7 +64,7 @@ check:
       - { zh: "他大声喊冤，求人为他伸冤", en: "He cried out loudly for someone to defend him" }
       - { zh: "他起来反抗，与欺压他的人争战", en: "He rose up and fought those who oppressed him" }
     answer: 0
-    explain: { zh: "第 7 节两次说他“不开口”，又说他“像羊羔被牵到宰杀之地”。腓利向埃提阿伯的太监讲的正是这一段（徒 8:32-35）。", en: "Verse 7 twice says he did not open his mouth, and compares him to a lamb led to the slaughter. In Acts 8:32–35 Philip explains this passage to the Ethiopian official." }
+    explain: { zh: "第 7 节两次说他“不开口”，又说他“像羊羔被牵到宰杀之地”。腓利向衣索匹亚的太监讲的正是这一段（徒 8:32-35）。", en: "Verse 7 twice says he did not open his mouth, and compares him to a lamb led to the slaughter. In Acts 8:32–35 Philip explains this passage to the Ethiopian official." }
 ---
 
 ## 被高举的仆人（52:13–15） | The servant lifted up (52:13–15)
@@ -94,5 +94,5 @@ Verse 10 says that the servant's suffering was the LORD's will, and his death is
 
 ## 新约怎样读这一章 | How the New Testament reads this chapter
 
-新约多次引用这一章来讲耶稣。马太引第 4 节讲耶稣医病（太 8:17）。耶稣在被捕以前引第 12 节，说这话要应验在他身上（路 22:37）。彼得用第 5、6、9 节讲基督的受苦（彼前 2:22-25）。埃塞俄比亚的太监读到第 7、8 节，问腓利先知说的是谁，腓利就从这段经文起，对他传讲耶稣（徒 8:32-35）。犹太传统对这位仆人有别的读法，本课的“难点”作了介绍。<br>
+新约多次引用这一章来讲耶稣。马太引第 4 节讲耶稣医病（太 8:17）。耶稣在被捕以前引第 12 节，说这话要应验在他身上（路 22:37）。彼得用第 5、6、9 节讲基督的受苦（彼前 2:22-25）。衣索匹亚的太监读到第 7、8 节，问腓利先知说的是谁，腓利就从这段经文起，对他传讲耶稣（徒 8:32-35）。犹太传统对这位仆人有别的读法，本课的“难点”作了介绍。<br>
 The New Testament quotes this chapter many times when it speaks of Jesus. Matthew cites verse 4 of Jesus healing the sick (Matthew 8:17). Before his arrest Jesus cites verse 12 and says it must be fulfilled in him (Luke 22:37). Peter uses verses 5, 6 and 9 to speak of Christ's suffering (1 Peter 2:22-25). The Ethiopian eunuch was reading verses 7 and 8 and asked Philip whom the prophet meant, and Philip began from this passage and told him about Jesus (Acts 8:32-35). Jewish tradition reads this servant in other ways, and the hard spot in this lesson introduces them.

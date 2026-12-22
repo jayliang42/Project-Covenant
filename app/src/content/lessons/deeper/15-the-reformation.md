@@ -31,13 +31,13 @@ reflect:
   - { zh: "路德说他读到“义人必因信得生”时，好像进了天堂的门。你有没有过读一节经文、心里一下子明白过来的经历？", en: "Luther said that when he grasped “the righteous shall live by faith,” it was as if the gates of paradise opened. Have you ever had a verse suddenly come clear to you?" }
   - { zh: "改教家希望每个人都能用自己的语言读圣经。今天你读圣经的机会很多，你怎样用好它？", en: "The Reformers wanted everyone to read the Bible in their own language. You have far more access to the Bible today. How are you using it?" }
 check:
-  - q: { zh: "1517 年路德张贴《九十五条论纲》，主要是针对什么？", en: "In 1517, what were Luther's Ninety-five Theses mainly about?" }
+  - q: { zh: "1517 年路德发表《九十五条论纲》，主要是针对什么？", en: "In 1517, what were Luther's Ninety-five Theses mainly about?" }
     options:
       - { zh: "出售赎罪券", en: "The sale of indulgences" }
       - { zh: "圣经该不该翻译成德文", en: "Whether the Bible should be translated into German" }
       - { zh: "教会是否应该建大教堂", en: "Whether churches should build cathedrals" }
     answer: 0
-    explain: { zh: "赎罪券号称可以减免炼狱中的刑罚，当时为了筹款修建罗马的圣彼得大教堂而大力推销。路德质疑这种做法，后来争论扩大到人怎样在神面前称义。", en: "Indulgences claimed to reduce punishment in purgatory, and they were being heavily promoted to raise money for St Peter's Basilica in Rome. Luther challenged the practice, and the debate grew into a dispute about how a person is justified before God." }
+    explain: { zh: "按天主教的教导，赎罪券（大赦）免除的是罪过已蒙赦免以后仍要受的暂罚，也可以为炼狱中的亡者求得。当时为了筹款修建罗马的圣彼得大教堂，有人大力推销赎罪券。路德质疑这种做法，后来争论扩大到人怎样在神面前称义。", en: "In Catholic teaching an indulgence remits the temporal punishment that remains for sins already forgiven, and it can also be obtained for the dead in purgatory. At the time indulgences were being heavily promoted to raise money for St Peter's Basilica in Rome. Luther challenged the practice, and the debate grew into a dispute about how a person is justified before God." }
   - q: { zh: "罗马书 3:28 说人称义“是因着信”，雅各书 2:24 说“是因着行为，不是单因着信”。新教传统通常怎样理解这两处？", en: "Romans 3:28 says a person is justified “by faith,” and James 2:24 says “by works, and not only by faith.” How do Protestant traditions usually read these together?" }
     options:
       - { zh: "雅各书只是写给犹太人的，不适用于外邦信徒", en: "James was written for Jews only and does not apply to Gentile believers" }
@@ -53,6 +53,24 @@ further:
     path: Bible_Translations/README.md
     why: { zh: "了解宗教改革以后，圣经怎样被翻译成各国语言。", en: "See how the Bible was translated into many languages after the Reformation." }
 sources:
+  - label: { zh: "路德和查理五世在沃尔姆斯帝国议会（1521，German History in Documents and Images）", en: "Luther and Emperor Charles V at the Diet of Worms, 1521 (German History in Documents and Images)" }
+    url: "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/luther-and-emperor-charles-v-at-the-diet-of-worms-1521"
+    kind: primary
+    supports: { zh: "路德说，除非用圣经和明白的道理说服他，他不收回", en: "Luther said he would not recant unless convinced by Scripture and plain reason" }
+  - label: { zh: "特兰托会议第六次会议：称义和改革法令（1547，EWTN）", en: "Council of Trent, Session VI: decrees on justification and reform, 1547 (EWTN)" }
+    url: "https://www.ewtn.com/catholicism/library/decree-concerning-justification--decree-concerning-reform-1496"
+    kind: primary
+    supports: { zh: "会议拒绝的称义说法，以及要求主教驻守教区等整顿", en: "The teaching on justification it rejected, and reforms such as requiring bishops to live in their dioceses" }
+  - label: { zh: "宗教改革展览（苏格兰国家图书馆）", en: "The Reformation exhibition (National Library of Scotland)" }
+    url: "https://www.nls.uk/exhibitions/the-reformation/"
+    supports: { zh: "1517 年的论纲、1521 年沃尔姆斯、1522 年德文新约", en: "The theses of 1517, Worms in 1521, and the German New Testament of 1522" }
+  - label: { zh: "《天主教教理》论大赦，1471–1479 条（梵蒂冈）", en: "Catechism of the Catholic Church on indulgences, 1471–1479 (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/x_indulgences.html"
+    kind: primary
+    supports: { zh: "天主教对赎罪券（大赦）的教导", en: "Catholic teaching on indulgences" }
+  - label: { zh: "第一部印刷的德文圣经（Bridwell Library）", en: "The First Bible Printed in German (Bridwell Library)" }
+    url: "https://bridwell.omeka.net/exhibits/show/luther/antecedents/firstgerman"
+    supports: { zh: "1466 年的德文圣经，以及路德以前的十七个德文版本", en: "The German Bible of 1466 and the seventeen German editions before Luther's" }
   - label: { zh: "《关于称义教义的联合声明》介绍（法国新教博物馆）", en: "Joint Declaration (1999) (Musée protestant)" }
     url: "https://museeprotestant.org/en/notice/joint-declaration/"
   - label: { zh: "丁道尔 1526 年新约（COJS）", en: "Tyndale New Testament, 1526 (COJS)" }
@@ -63,8 +81,8 @@ sources:
 
 ## 改革以前 | Before the Reformation
 
-中世纪后期，西方教会出现了许多问题：一些神职人员腐败，平信徒大多读不到圣经，弥撒和圣经都用拉丁文，很多人听不懂。14 世纪英国的威克里夫推动把圣经译成英文，15 世纪初波希米亚的胡斯批评教会的腐败，1415 年被判为异端烧死。<br>
-In the late Middle Ages the Western church had many problems: some clergy were corrupt, most lay people had no access to the Bible, and Mass and Scripture were in Latin, which many could not understand. In 14th-century England, John Wycliffe promoted translating the Bible into English. In early 15th-century Bohemia, Jan Hus criticized the church's corruption and was burned as a heretic in 1415.
+中世纪后期，西方教会出现了许多问题：一些神职人员腐败，弥撒和教会通用的圣经都用拉丁文，很多平信徒听不懂。当时也有一些本国语言的圣经，例如 1466 年起印刷的德文圣经。14 世纪英国的威克里夫推动把圣经译成英文，15 世纪初波希米亚的胡斯批评教会的腐败，1415 年被判为异端烧死。<br>
+In the late Middle Ages the Western church had many problems: some clergy were corrupt, and the Mass and the church's standard Bible were in Latin, which many lay people could not understand. Some Bibles in local languages did exist, such as the German Bibles printed from 1466. In 14th-century England, John Wycliffe promoted translating the Bible into English. In early 15th-century Bohemia, Jan Hus criticized the church's corruption and was burned as a heretic in 1415.
 
 15 世纪中期，古腾堡在德国用活字印刷术印出了圣经。印刷让书籍和小册子能很快传开，这对后来的改革影响很大。<br>
 In the mid-15th century, Gutenberg printed the Bible in Germany using movable type. Printing let books and pamphlets spread quickly, which mattered greatly for the Reformation.
@@ -74,13 +92,13 @@ In the mid-15th century, Gutenberg printed the Bible in Germany using movable ty
 马丁·路德是德国的修士和大学教授。他很长时间里为自己的罪感到痛苦，后来在研读《罗马书》时明白了“义人必因信得生”（罗 1:17）的意思：人在神面前被称为义，是神白白赐下的，人用信心领受。<br>
 Martin Luther was a German monk and university professor. For a long time he was tormented by his sins. While studying Romans, he came to understand “the righteous shall live by faith” (Romans 1:17): being counted righteous before God is God's free gift, received by faith.
 
-1517 年，他发表《九十五条论纲》，反对出售赎罪券。争论很快扩大。1521 年，他在沃木斯帝国议会上拒绝收回自己的著作，说除非用圣经和明白的道理说服他。他把新约译成德文，1522 年出版。<br>
+1517 年，他发表《九十五条论纲》，反对出售赎罪券。争论很快扩大。1521 年，他在沃尔姆斯帝国议会上拒绝收回自己的著作，说除非用圣经和明白的道理说服他。他把新约译成德文，1522 年出版。<br>
 In 1517 he published his Ninety-five Theses against the sale of indulgences. The debate spread quickly. In 1521, at the Diet of Worms, he refused to take back his writings unless he was convinced by Scripture and plain reason. He translated the New Testament into German and published it in 1522.
 
 ## 几个改教家关心的问题 | What the Reformers cared about
 
-改教运动很快分成几支：瑞士苏黎世的慈运理、日内瓦的加尔文、主张信徒受洗的重洗派，还有英国的改革。他们彼此之间也有分歧，例如对圣餐的理解。后人常用几个“唯独”来概括他们共同的重点：<br>
-The movement soon branched out: Zwingli in Zurich, Calvin in Geneva, the Anabaptists who practised believer's baptism, and the Reformation in England. They also disagreed among themselves, for example about the Lord's Supper. Later writers often sum up their shared emphases with several “alone” phrases:
+改教运动很快分成几支：瑞士苏黎世的慈运理、日内瓦的加尔文、主张信徒受洗的重洗派，还有英国的改革。他们彼此之间也有分歧，例如对圣餐的理解。后人常用几个“唯独”，再加上“信徒皆祭司”，来概括他们共同的重点：<br>
+The movement soon branched out: Zwingli in Zurich, Calvin in Geneva, the Anabaptists who practised believer's baptism, and the Reformation in England. They also disagreed among themselves, for example about the Lord's Supper. Later writers often sum up their shared emphases with several “alone” phrases, together with the priesthood of all believers:
 
 - **唯独圣经**：圣经是信仰和生活最高的权威，教会的传统要放在圣经之下检验。<br>
   **Scripture alone**: The Bible is the highest authority for faith and life, and church tradition must be tested by it.

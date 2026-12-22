@@ -3,8 +3,8 @@ title:
   zh: "东方和西方：1054 年的大分裂"
   en: "East and West: the great schism of 1054"
 summary:
-  zh: "1054 年罗马和君士坦丁堡的教会互相开除教籍，东正教和天主教分成两支。分裂的原因、过程，以及二十世纪以来的变化。"
-  en: "In 1054 the churches of Rome and Constantinople excommunicated each other, and Orthodoxy and Catholicism separated. Causes, course and changes since the twentieth century."
+  zh: "1054 年教宗使节和君士坦丁堡牧首互相开除教籍，东正教和天主教逐渐分成两支。分裂的原因、过程，以及二十世纪以来的变化。"
+  en: "In 1054 papal legates and the patriarch of Constantinople excommunicated each other, and Orthodoxy and Catholicism gradually separated. Causes, course and changes since the twentieth century."
 unit: history-reformation
 order: 1
 minutes: 9
@@ -48,8 +48,18 @@ further:
     path: Bible_Timeline/Apostles_Creed_Bilingual.md
     why: { zh: "了解信经的来历，以及东西方教会使用信经的不同。", en: "Learn where the creeds came from and how East and West use them." }
 sources:
-  - label: { zh: "1054 年分裂（大英百科）", en: "Schism of 1054 (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/event/Schism-of-1054"
+  - label: { zh: "天主教和东正教联合声明（1965 年 12 月 7 日，梵蒂冈）", en: "Joint Catholic-Orthodox Declaration, 7 December 1965 (Vatican)" }
+    url: "https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html"
+    kind: primary
+    supports: { zh: "1054 年的绝罚针对的是当事人，1965 年双方把它撤销", en: "The 1054 censures were aimed at the persons concerned, and both sides removed them in 1965" }
+  - label: { zh: "保禄六世和雅典纳哥拉的联合公报（1964 年 1 月 6 日）", en: "Common Communiqué of Paul VI and Athenagoras, 6 January 1964" }
+    url: "https://apostolicpilgrimage.org/-/common-communique-of-the-pope-paul-vi-and-ecumenical-patriarch-athenagoras-6-january-1964-.html"
+    kind: primary
+    supports: { zh: "1964 年两人在耶路撒冷会面", en: "The meeting in Jerusalem in 1964" }
+  - label: { zh: "佛罗伦萨会议（Encyclopedia.com）", en: "Florence, Council of (Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/florence-council"
+    kind: reference
+    supports: { zh: "1439 年的合一法令，以及东方修士、信众和多数主教的反对", en: "The union decree of 1439 and its rejection by Eastern monks, people and most bishops" }
   - label: { zh: "大分裂（美国东正教会）", en: "The Great Schism (Orthodox Church in America)" }
     url: "https://oca.org/orthodoxy/the-orthodox-faith/church-history/eleventh-century/the-great-schism"
 ---
@@ -73,8 +83,8 @@ Over several centuries the two halves came to differ in language, theological st
 
 ## 1054 年 | The year 1054
 
-1054 年，教宗利奥九世派枢机主教宏伯特到君士坦丁堡，和牧首米海尔·色路拉利乌斯谈判。谈判破裂。7 月 16 日，宏伯特把开除牧首教籍的诏书放在圣索菲亚大教堂的祭坛上；不久，牧首也开除了教宗使节的教籍。<br>
-In 1054 Pope Leo IX sent Cardinal Humbert to Constantinople to negotiate with Patriarch Michael Cerularius. The talks broke down. On 16 July Humbert laid a bull excommunicating the patriarch on the altar of Hagia Sophia, and soon afterwards the patriarch excommunicated the papal legates.
+1054 年，教宗利奥九世派枢机主教宏伯特到君士坦丁堡，和牧首米海尔·色路拉利乌斯谈判。谈判破裂。7 月 16 日，宏伯特把开除牧首教籍的诏书放在圣索菲亚大教堂的祭坛上。那时教宗利奥已经去世。不久，牧首也开除了教宗使节的教籍。<br>
+In 1054 Pope Leo IX sent Cardinal Humbert to Constantinople to negotiate with Patriarch Michael Cerularius. The talks broke down. On 16 July Humbert laid a bull excommunicating the patriarch on the altar of Hagia Sophia. Pope Leo had already died by then. Soon afterwards the patriarch excommunicated the papal legates.
 
 当时很多人并不认为这就是永久的分裂。让双方关系难以挽回的是 1204 年：第四次十字军东征的军队攻破君士坦丁堡，大肆抢掠，并在那里设立了拉丁人的政权。东方信徒对这件事的记忆延续了好几百年。<br>
 At the time many did not see this as a permanent split. What made the breach very hard to heal was 1204: the army of the Fourth Crusade took Constantinople, plundered it, and set up a Latin regime there. Eastern Christians remembered this for centuries.

@@ -4,7 +4,7 @@ title:
   en: "Martin Luther: a vow in a thunderstorm, “the righteous shall live by faith,” and the German Bible"
 summary:
   zh: "路德长年为神的义挣扎，从罗马书明白了因信称义，1517 年发表《九十五条论纲》，在沃尔姆斯拒绝收回，又把圣经译成德文。"
-  en: "Luther wrestled for years over God's righteousness, found justification by faith in Romans, posted the Ninety-five Theses in 1517, refused to recant at Worms, and translated the Bible into German."
+  en: "Luther wrestled for years over God's righteousness, found justification by faith in Romans, issued the Ninety-five Theses in 1517, refused to recant at Worms, and translated the Bible into German."
 unit: history-reformation
 order: 7
 minutes: 8
@@ -12,10 +12,18 @@ status: published
 review: checked
 art: lamp-light
 sources:
-  - label: { zh: "马丁·路德（大英百科全书）", en: "Martin Luther (Encyclopaedia Britannica)" }
-    url: "https://britannica.com:443/biography/Martin-Luther"
-  - label: { zh: "马丁·路德年表（大英百科全书）", en: "Martin Luther timeline (Encyclopaedia Britannica)" }
-    url: "https://britannica.com/summary/Martin-Luther-Timeline"
+  - label: { zh: "马丁·路德（World History Encyclopedia，英文）", en: "Martin Luther (World History Encyclopedia)" }
+    url: "https://www.worldhistory.org/Martin_Luther/"
+    supports: { zh: "生平的主要年代：1483、1505、1512、1517、1521、1525、1546 年", en: "The main dates of his life: 1483, 1505, 1512, 1517, 1521, 1525, 1546" }
+  - label: { zh: "路德怎样开始一场宗教革命（国家地理，英文）", en: "How Martin Luther Started a Religious Revolution (National Geographic)" }
+    url: "https://www.nationalgeographic.com/history/history-magazine/article/history-martin-luther-religious-revolution"
+    supports: { zh: "路德回忆雷雨时说的“突然死亡的恐惧和痛苦”", en: "Luther's words about the storm, “the terror and agony of sudden death”" }
+  - label: { zh: "路德的家庭（基督教历史研究所，英文）", en: "Martin Luther's Later Years: Family Album (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/martin-luthers-gallery-family-album"
+    supports: { zh: "六个孩子，两个早逝", en: "Six children, two of whom died young" }
+  - label: { zh: "路德的晚年（基督教历史研究所，英文）", en: "After the Revolution (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/after-the-revolution"
+    supports: { zh: "晚年多病，仍然继续写作", en: "His poor health and continued writing in later years" }
   - label: { zh: "路德的“塔楼经历”（1545 年自述，German History in Documents）", en: "Martin Luther's tower experience, 1545 (German History in Documents)" }
     url: "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/martin-luthers-tower-experience-1545"
   - label: { zh: "路德在沃尔姆斯说了什么（Christianity Today）", en: "What Luther said (Christianity Today)" }

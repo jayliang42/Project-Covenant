@@ -33,13 +33,13 @@ check:
       - { zh: "三天的路程", en: "Three days' journey" }
     answer: 1
     explain: { zh: "约瑟和马利亚以为耶稣在同行的人中间，“走了一天的路程”才发现他不在，就回耶路撒冷去找，过了三天才在殿里找到他（路 2:44-46）。节期的朝圣者成群结队同行，这种情况并不奇怪。", en: "Thinking Jesus was in the traveling group, Joseph and Mary went a day's journey before missing him, returned to Jerusalem, and after three days found him in the temple (Luke 2:44-46). Pilgrims traveled in large groups, so this is understandable." }
-  - q: { zh: "埃提阿伯的太监在车上做什么？", en: "What was the Ethiopian official doing in his chariot?" }
+  - q: { zh: "衣索匹亚的太监在车上做什么？", en: "What was the Ethiopian official doing in his chariot?" }
     options:
       - { zh: "和车夫谈论耶路撒冷的见闻", en: "Talking with the driver about Jerusalem" }
       - { zh: "念先知以赛亚的书", en: "Reading the prophet Isaiah" }
       - { zh: "向神祷告求指引", en: "Praying for guidance" }
     answer: 1
-    explain: { zh: "这位埃提阿伯女王的银库总管上耶路撒冷礼拜，回来的路上坐在车上“念先知以赛亚的书”（徒 8:27-28）。他念的是以赛亚书 53 章，腓利就从这经上给他讲耶稣。", en: "This treasurer of the Ethiopian queen had worshiped in Jerusalem and, on the way home, sat in his chariot reading the prophet Isaiah (Acts 8:27-28). He was reading Isaiah 53, and Philip began from that passage to tell him about Jesus." }
+    explain: { zh: "这位衣索匹亚女王的银库总管上耶路撒冷礼拜，回来的路上坐在车上“念先知以赛亚的书”（徒 8:27-28）。他念的是以赛亚书 53 章，腓利就从这经上给他讲耶稣。", en: "This treasurer of the Ethiopian queen had worshiped in Jerusalem and, on the way home, sat in his chariot reading the prophet Isaiah (Acts 8:27-28). He was reading Isaiah 53, and Philip began from that passage to tell him about Jesus." }
 ---
 
 ## 结伴同行 | Travelling together
@@ -62,7 +62,7 @@ In Jesus' parable, “A certain man was going down from Jerusalem to Jericho, an
 
 ## 驴、车和船 | Donkeys, chariots, and ships
 
-很多人步行出门。耶稣进耶路撒冷时，打发门徒去牵“一匹驴拴在那里，还有驴驹同在一处”（太 21:2）。有地位的人可能坐车：埃提阿伯女王的总管银库的太监，“现在回来，在车上坐着，念先知以赛亚的书”（徒 8:28）。远行到别的地方，就要坐船：保罗去罗马时，“有一只亚大米田的船，要沿着亚细亚一带地方的海边走，我们就上了那船开行”（徒 27:2）。<br>
+很多人步行出门。耶稣进耶路撒冷时，打发门徒去牵“一匹驴拴在那里，还有驴驹同在一处”（太 21:2）。有地位的人可能坐车：衣索匹亚女王的总管银库的太监，“现在回来，在车上坐着，念先知以赛亚的书”（徒 8:28）。远行到别的地方，就要坐船：保罗去罗马时，“有一只亚大米田的船，要沿着亚细亚一带地方的海边走，我们就上了那船开行”（徒 27:2）。<br>
 Many travelled on foot. As Jesus approached Jerusalem, he sent disciples to fetch “a donkey tied, and a colt with her” (Matthew 21:2). People of rank might ride in a chariot: the Ethiopian official over the queen's treasury “was returning and sitting in his chariot, and was reading the prophet Isaiah” (Acts 8:28). Longer journeys meant ships. When Paul was taken to Rome, they boarded “a ship of Adramyttium, which was about to sail to places on the coast of Asia” (Acts 27:2).
 
 ## 送行和交托 | Sending on the way and entrusting

@@ -41,10 +41,14 @@ check:
     answer: 0
     explain: { zh: "巴西尔在凯撒利亚城外建了收容穷人、旅客和病人的地方，后人称之为“巴西尔城”（Basiliad）。", en: "Outside Caesarea Basil built a place that took in the poor, travelers and the sick; it came to be called the Basiliad." }
 sources:
-  - label: { zh: "巴西尔《论圣灵》（《尼西亚及后尼西亚教父》第二辑第 8 卷，CCEL）", en: "Basil, On the Holy Spirit (Nicene and Post-Nicene Fathers, series 2, vol. 8, CCEL)" }
-    url: "https://ccel.org/ccel/schaff/npnf208.vii.i.html"
+  - label: { zh: "巴西尔《论圣灵》全文（New Advent）", en: "Basil, On the Holy Spirit, full text (New Advent)" }
+    url: "https://www.newadvent.org/fathers/3203.htm"
     kind: primary
-    supports: { zh: "巴西尔写了《论圣灵》，说明圣灵是神", en: "Basil's treatise On the Holy Spirit, arguing that the Spirit is God" }
+    supports: { zh: "第 23 章说圣灵本性是神圣的；第 10 和 27 章说圣灵与父、子同列，同得荣耀", en: "Chapter 23: the Spirit is divine by nature; chapters 10 and 27: the Spirit is ranked and glorified with the Father and the Son" }
+  - label: { zh: "Haykin 论巴西尔的圣灵教义（《福音派神学会期刊》62.1）", en: "Haykin on Basil and the Holy Spirit (Journal of the Evangelical Theological Society 62.1)" }
+    url: "https://etsjets.org/wp-content/uploads/2019/03/files_JETS-PDFs_62_62-1_JETS_62.1_65-80_Haykin.pdf"
+    kind: reference
+    supports: { zh: "巴西尔相信圣灵完全的神性，但没有直接称圣灵为神，也没有说圣灵“同质”", en: "Basil believed in the full deity of the Spirit but did not directly call the Spirit God or “homoousios”" }
   - label: { zh: "卡帕多西亚教父（维基百科）", en: "Cappadocian Fathers (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Cappadocian_Fathers"
   - label: { zh: "凯撒利亚的巴西尔（维基百科）", en: "Basil of Caesarea (Wikipedia)" }
@@ -61,8 +65,8 @@ Macrina, the sister of Basil and Gregory of Nyssa, turned the family estate into
 
 ## 说明三位一体 | Articulating the Trinity
 
-那时教会里有关于圣子和圣灵是否完全是神的争论。卡帕多西亚教父用“一个本质，三个位格”来表达三位一体的信仰。巴西尔还写了《论圣灵》，从圣经和教会的传统说明圣灵是神，和圣父、圣子同质。他们的工作帮助了 381 年君士坦丁堡会议对三位一体的表述，也影响了今天所用的尼西亚信经。<br>
-The church was then debating whether the Son and the Spirit are fully God. The Cappadocian Fathers used the formula “one substance (ousia) in three persons (hypostaseis)” to express faith in the Trinity. Basil also wrote *On the Holy Spirit*, appealing to Scripture and church tradition to show that the Spirit is God, of one substance with the Father and the Son. Their work contributed to the Trinitarian definition at the Council of Constantinople in 381 and to the final form of the Nicene Creed.
+那时教会里有关于圣子和圣灵是否完全是神的争论。卡帕多西亚教父用“一个本质，三个位格”来表达三位一体的信仰。巴西尔还写了《论圣灵》，从圣经和教会的传统说明圣灵有神性，应当与圣父、圣子同得荣耀，不过他在书里没有直接用“同质”这个词来说圣灵。他们的工作帮助了 381 年君士坦丁堡会议对三位一体的表述，也影响了今天所用的尼西亚信经。<br>
+The church was then debating whether the Son and the Spirit are fully God. The Cappadocian Fathers used the formula “one substance (ousia) in three persons (hypostaseis)” to express faith in the Trinity. Basil also wrote *On the Holy Spirit*, appealing to Scripture and church tradition to show that the Spirit is divine and is to be glorified together with the Father and the Son, though in the book he did not directly call the Spirit “of one substance” with them. Their work contributed to the Trinitarian definition at the Council of Constantinople in 381 and to the final form of the Nicene Creed.
 
 保罗说：“恩赐原有分别，圣灵却是一位。职事也有分别，主却是一位。功用也有分别，神却是一位”（林前 12:4-6）。“一位神，三个位格：怎样理解三位一体”一课介绍这个教义。<br>
 Paul says, “Now there are various kinds of gifts, but the same Spirit. There are various kinds of service, and the same Lord. There are various kinds of workings, but the same God” (1 Corinthians 12:4-6). The lesson on one God in three persons introduces this doctrine.

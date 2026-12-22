@@ -280,7 +280,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'new/09-one-god-three-persons', reason: { zh: '相关一课 · 三位一体', en: 'Related lesson · The Trinity' } },
     { id: 'deeper/15-the-reformation', reason: { zh: '接着读 · 宗教改革', en: 'Next · The Reformation' } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Truly God and truly human" } },
-    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '接着读 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Next · The generation after the apostles" } },
+    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '接着读 · 使徒之后的早期教父：革利免、伊格纳修、坡旅甲和游斯丁', en: "Next · Early Christian writers after the apostles" } },
   ],
   'deeper/15-the-reformation': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: 'Going deeper · Justification and sanctification' } },
@@ -1365,7 +1365,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'seeking/35-other-gospels': [
     { id: 'seeking/10-four-gospels', reason: { zh: '背景 · 为什么有四本福音书？它们说法不一样怎么办？', en: "Background · Why four Gospels, and what about the differences?" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
-    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '相关一课 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Related lesson · The generation after the apostles" } },
+    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '相关一课 · 使徒之后的早期教父：革利免、伊格纳修、坡旅甲和游斯丁', en: "Related lesson · Early Christian writers after the apostles" } },
     { id: 'seeking/40-did-constantine-choose-the-bible', reason: { zh: '接着想 · 新约的书卷是君士坦丁定的吗？', en: "Thinking further · Did Constantine decide which books are in the New Testament?" } },
   ],
   'deeper/129-the-bride-thread': [
@@ -2169,7 +2169,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/167-irenaeus': [
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '接着读 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Next · Early Christians in the Roman Empire: persecution, martyrdom, and love of neighbour" } },
-    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · The generation after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
+    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的早期教父：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · Early Christian writers after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
     { id: 'seeking/10-four-gospels', reason: { zh: '相关问题 · 为什么有四本福音书？它们说法不一样怎么办？', en: "Related question · Why are there four Gospels? Why four Gospels, and what about the differences?" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
   ],
@@ -3019,7 +3019,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/252-perpetua-and-felicity': [
     { id: 'deeper/145-athanasius', reason: { zh: '接着读 · 亚他那修：五次被流放的主教', en: "Next · Athanasius: the bishop exiled five times" } },
-    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · The generation after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
+    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的早期教父：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · Early Christian writers after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
     { id: 'deeper/104-augustine', reason: { zh: '相关一课 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Related lesson · Augustine: the Confessions and the City of God" } },
   ],
   'seeking/60-why-did-god-choose-israel': [

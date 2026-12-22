@@ -51,6 +51,20 @@ sources:
     url: "https://en.wikipedia.org/wiki/Felix_Manz"
   - label: { zh: "门诺·西门斯（维基百科）", en: "Menno Simons (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Menno_Simons"
+  - label: { zh: "重洗派年表（Christian History Institute）", en: "Christian History Timeline: Anabaptists (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/anabaptists-timeline"
+    supports: { zh: "1525 年 5 月埃伯利在施维茨被处死；明斯特的市议会选举和武力统治", en: "Eberli's execution in Schwyz in May 1525; the election and use of force in Münster" }
+  - label: { zh: "圣加仑的洗礼之争（Sattler College）", en: "Zwingli's Treatise on Baptism and St. Gall (Sattler College)" }
+    url: "https://sattler.edu/blog/zwinglis-treatise-on-baptism-provokes-popular-opposition-in-st-gall/"
+    supports: { zh: "埃伯利在 1525 年 5 月 29 日被处死，是最早的重洗派殉道者之一", en: "Eberli's execution on 29 May 1525, among the first Anabaptist martyrs" }
+  - label: { zh: "雅各·胡特尔（Encyclopedia.com）", en: "Hutter, Jakob (Encyclopedia.com)" }
+    url: "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hutter-jakob"
+    kind: reference
+    supports: { zh: "他重整摩拉维亚的群体，1536 年被烧死；胡特尔派因他得名", en: "He reorganised communities in Moravia and was burned in 1536; the Hutterites are named after him" }
+  - label: { zh: "明斯特的重洗派（全球重洗派门诺会在线百科）", en: "Münster Anabaptists (Global Anabaptist Mennonite Encyclopedia Online)" }
+    url: "https://www.gameo.org/encyclopedia/contents/M850.html"
+    kind: reference
+    supports: { zh: "1534 年 2 月控制明斯特，驱逐拒绝受洗的人；门诺反对这种做法", en: "Control of Münster in February 1534, the expulsion of those who refused baptism, and Menno's opposition" }
 ---
 
 ## 苏黎世的一个晚上 | An evening in Zurich
@@ -75,11 +89,11 @@ The Schleitheim Confession of 1527, drafted under Michael Sattler's leadership, 
 
 ## 两边的逼迫 | Persecution from both sides
 
-重洗派受到天主教和新教两边的逼迫。1526 年，苏黎世政府规定，给成年人重洗要处以溺刑。1527 年 1 月 5 日，菲利克斯·曼茨在苏黎世被溺死，成为第一位重洗派殉道者。萨特勒同年被处死。胡特尔派的创始人雅各·胡特尔在 1536 年被烧死。<br>
-Anabaptists were persecuted by both Catholics and Protestants. In 1526 the Zurich government made adult rebaptism punishable by drowning. On 5 January 1527 Felix Manz was drowned in Zurich, the first Anabaptist martyr. Sattler was executed the same year. Jacob Hutter, founder of the Hutterites, was burned at the stake in 1536.
+重洗派受到天主教和新教两边的逼迫。1525 年 5 月，博尔特·埃伯利（Bolt Eberli，也写作 Eberle）在天主教的施维茨被处死，被看作第一位重洗派殉道者。1526 年，苏黎世政府规定，给成年人重洗要处以溺刑。1527 年 1 月 5 日，菲利克斯·曼茨在苏黎世被溺死，成为第一位被新教当局处死的瑞士重洗派信徒。萨特勒同年被处死。雅各·胡特尔在 1536 年被烧死，胡特尔派因他得名。<br>
+Anabaptists were persecuted by both Catholics and Protestants. In May 1525 Bolt Eberli (also spelled Eberle) was executed in Catholic Schwyz; he is regarded as the first Anabaptist martyr. In 1526 the Zurich government made adult rebaptism punishable by drowning. On 5 January 1527 Felix Manz was drowned in Zurich, the first Swiss Anabaptist put to death by Protestant authorities. Sattler was executed the same year. Jacob Hutter, the leader from whom the Hutterites take their name, was burned at the stake in 1536.
 
-1534–35 年，德国明斯特城有一群激进分子用武力夺城，这件事让重洗派的名声更坏。很多历史学家把这次事件和重洗派和平的主流分开来看，当时一些重洗派领袖也反对这种暴力。<br>
-In 1534–35 a group of radicals seized the German city of Münster by force, further damaging the Anabaptists' reputation. Many historians distinguish this episode from the peaceful mainstream of the movement, and some Anabaptist leaders of the time opposed its violence.
+1534–35 年，一群激进分子控制了德国的明斯特城，用武力统治，把不肯受洗的人赶出城，这件事让重洗派的名声更坏。很多历史学家把这次事件和重洗派和平的主流分开来看，当时一些重洗派领袖也反对这种暴力。<br>
+In 1534–35 a group of radicals took control of the German city of Münster, ruled it by force, and expelled those who refused baptism, further damaging the Anabaptists' reputation. Many historians distinguish this episode from the peaceful mainstream of the movement, and some Anabaptist leaders of the time opposed its violence.
 
 ## 门诺·西门斯和后来的传统 | Menno Simons and later traditions
 

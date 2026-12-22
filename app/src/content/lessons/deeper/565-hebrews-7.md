@@ -35,7 +35,12 @@ study:
     - { zh: "知道有一位一直替你祈求的大祭司，会怎样改变你今天的祷告？", en: "How might knowing there is a high priest always interceding for you change how you pray today?" }
 hard:
   q: { zh: "麦基洗德究竟是谁？有人说他就是基督在旧约里的显现。", en: "Who exactly was Melchizedek? Some say he was Christ appearing in the Old Testament." }
-  a: { zh: "历来有几种看法。多数解经者认为，麦基洗德是一个真实的人，是撒冷城的王和祭司；作者的论证建立在创世记没有记载他的家谱和生死，所以他在经文里“与神的儿子相似”（3 节），成了基督的预表。也有少数人认为他是基督在成为人以前的显现。第 3 节说他“与神的儿子相似”，而不是说他就是神的儿子，所以多数人取前一种读法。古代犹太文献里对麦基洗德也有各种猜测，作者没有采用那些说法，他只用了圣经里的两处经文。", en: "There have been several views. Most interpreters hold that Melchizedek was a real man, king and priest of Salem; the writer's argument rests on Genesis recording no genealogy, birth, or death for him, so that in the text he is “made like the Son of God” (verse 3) and becomes a type of Christ. A minority hold that he was an appearance of Christ before the incarnation. Since verse 3 says he was “made like” the Son of God and not that he was the Son, most take the first view. Ancient Jewish writings also speculated about Melchizedek in various ways; the writer of Hebrews uses none of that, only the two passages of Scripture." }
+  a: { zh: "历来有几种看法。多数解经者认为，麦基洗德是一个真实的人，是撒冷城的王和祭司；作者的论证建立在创世记没有记载他的家谱和生死，所以他在经文里“与神的儿子相似”（3 节），成了基督的预表。也有少数人认为他是基督在成为人以前的显现。第 3 节说他“与神的儿子相似”，而不是说他就是神的儿子，所以多数人取前一种读法。死海古卷里有一篇（11QMelchizedek）把麦基洗德写成天上的拯救者。希伯来书的作者没有提到这种说法，他引用的是创世记 14 章和诗篇 110 篇。", en: "There have been several views. Most interpreters hold that Melchizedek was a real man, king and priest of Salem; the writer's argument rests on Genesis recording no genealogy, birth, or death for him, so that in the text he is “made like the Son of God” (verse 3) and becomes a type of Christ. A minority hold that he was an appearance of Christ before the incarnation. Since verse 3 says he was “made like” the Son of God and not that he was the Son, most take the first view. One of the Dead Sea Scrolls (11QMelchizedek) portrays Melchizedek as a heavenly deliverer. The writer of Hebrews does not mention that idea; he cites Genesis 14 and Psalm 110." }
+sources:
+  - label: { zh: "麦基洗德是什么？（Posen Library，英文）", en: "What Is Melchizedek? (Posen Library)" }
+    url: "https://www.posenlibrary.com/node/13927"
+    kind: reference
+    supports: { zh: "死海古卷 11QMelchizedek 里的麦基洗德", en: "Melchizedek in the Dead Sea Scroll 11QMelchizedek" }
 check:
   - q: { zh: "亚伯拉罕把所得的十分之一给了谁（1–2 节）？", en: "To whom did Abraham give a tenth of what he had taken (verses 1–2)?" }
     options:

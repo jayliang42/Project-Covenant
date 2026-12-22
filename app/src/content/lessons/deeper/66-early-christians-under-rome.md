@@ -54,16 +54,34 @@ sources:
     url: "https://www.yorku.ca/pswarney/Texts/pliny-10-96-97.htm"
   - label: { zh: "《致丢格那妥书》（EWTN）", en: "Epistle to Diognetus (EWTN)" }
     url: "https://www.ewtn.com/catholicism/library/epistle-to-diognetus-11340"
-  - label: { zh: "柏培都亚（大英百科）", en: "Perpetua (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/biography/Perpetua-Christian-martyr"
+  - label: { zh: "《佩蓓图阿和菲丽西塔斯殉道记》全文（Wallis 英译，New Advent）", en: "The Passion of Perpetua and Felicity, full text (Wallis translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0324.htm"
+    kind: primary
+    supports: { zh: "佩蓓图阿亲手写下狱中的经过，由别人续完；菲丽西塔斯在竞技前几天生下女儿", en: "Perpetua wrote her own account and another completed it; Felicity gave birth to a daughter a few days before the games" }
+  - label: { zh: "菲丽西塔斯和佩蓓图阿（《天主教百科全书》）", en: "Sts. Felicitas and Perpetua (Catholic Encyclopedia)" }
+    url: "https://www.newadvent.org/cathen/06029a.htm"
+    kind: reference
+    supports: { zh: "203 年 3 月 7 日在迦太基殉道", en: "Martyred at Carthage on 7 March 203" }
+  - label: { zh: "优西比乌《教会史》第 7 卷（New Advent）", en: "Eusebius, Church History, Book 7 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250107.htm"
+    kind: primary
+    supports: { zh: "第 13 章：加里恩努斯停止逼迫，让主教收回敬拜的地方", en: "Chapter 13: Gallienus stopped the persecution and let bishops recover places of worship" }
+  - label: { zh: "德修时期逼迫的开始（EBSCO）", en: "Outbreak of the Decian Persecution (EBSCO Research Starters)" }
+    url: "https://www.ebsco.com/research-starters/religion-and-philosophy/outbreak-decian-persecution"
+    kind: reference
+    supports: { zh: "加里恩努斯的宽容令发布于 260 年", en: "Gallienus issued his declaration of toleration in 260" }
+  - label: { zh: "戴克里先的逼迫（EBSCO）", en: "Diocletianic Persecution (EBSCO Research Starters)" }
+    url: "https://www.ebsco.com/research-starters/religion-and-philosophy/diocletianic-persecution"
+    kind: reference
+    supports: { zh: "303 年重新开始的逼迫，以及 313 年的宗教自由", en: "The persecution that began in 303, and religious freedom in 313" }
   - label: { zh: "尤利安致阿萨修斯的信（约 362 年，Roman Letters）", en: "Julian to Arsacius, c. 362 (Roman Letters)" }
     url: "https://romanletters.org/letters/julian_emperor/22"
 ---
 
 ## 少数人的信仰 | A minority faith
 
-使徒以后的三百年里，基督徒在罗马帝国是少数。他们不拜罗马的神明，也不向皇帝的像献祭，常被人怀疑不忠于国家，甚至被说成“无神论者”。逼迫并不是一直都有，也不是到处都有；有时平静，有时在某些地方非常严酷。“早期教会和信经”一课讲到，主后 64 年尼禄把罗马大火归罪于基督徒；313 年的《米兰敕令》以后，基督徒才可以公开敬拜。<br>
-For three centuries after the apostles, Christians were a minority in the Roman Empire. They did not worship Rome's gods or sacrifice before the emperor's image, so they were often suspected of disloyalty and even called “atheists.” Persecution was neither constant nor everywhere; at times things were quiet, and at times in some places it was very severe. As the lesson on the early church and the creeds notes, Nero blamed the Christians for the great fire of Rome in AD 64, and only after the Edict of Milan in 313 could Christians worship openly.
+使徒以后的三百年里，基督徒在罗马帝国是少数。他们不拜罗马的神明，也不向皇帝的像献祭，常被人怀疑不忠于国家，甚至被说成“无神论者”。逼迫并不是一直都有，也不是到处都有；有时平静，有时在某些地方非常严酷。“早期教会和信经”一课讲到，主后 64 年尼禄把罗马大火归罪于基督徒。大约 260 年，皇帝加里恩努斯停止逼迫，把敬拜的地方还给教会；303 年，大规模的逼迫又开始了。313 年的《米兰敕令》准许基督徒公开敬拜。<br>
+For three centuries after the apostles, Christians were a minority in the Roman Empire. They did not worship Rome's gods or sacrifice before the emperor's image, so they were often suspected of disloyalty and even called “atheists.” Persecution was neither constant nor everywhere; at times things were quiet, and at times in some places it was very severe. As the lesson on the early church and the creeds notes, Nero blamed the Christians for the great fire of Rome in AD 64. Around 260 the emperor Gallienus stopped a persecution and gave places of worship back to the church, but large-scale persecution began again in 303. In 313 the Edict of Milan allowed Christians to worship openly.
 
 彼得写信给散居各地的信徒说：“你们是客旅，是寄居的……你们在外邦人中，应当品行端正，叫那些毁谤你们是作恶的，因看见你们的好行为，便……归荣耀给神”（彼前 2:11-12）。<br>
 Peter wrote to scattered believers, “I beg you as foreigners and pilgrims... having good behavior among the nations, so in that of which they speak against you as evildoers, they may by your good works, which they see, glorify God” (1 Peter 2:11-12).
@@ -78,8 +96,8 @@ Trajan replied that Christians “are not to be sought out” and that anonymous
 
 ## 殉道者 | Martyrs
 
-主后 203 年 3 月 7 日，年轻的母亲柏培都亚（Perpetua）和怀孕的女奴斐丽西达（Felicity）在北非的迦太基殉道。柏培都亚在狱中写了日记，记下她受审和坐监的经过；殉道以前，她把日记交给另一位信徒，那人把后来的事接着写完。这份记录后来称为《柏培都亚和斐丽西达殉道记》。<br>
-On 7 March 203 Perpetua, a young mother, and Felicity, a pregnant slave, were martyred at Carthage in North Africa. Perpetua kept a diary in prison recording her trial and imprisonment; before her death she gave it to another believer, who completed the account. The record became The Passion of Saints Perpetua and Felicity.
+主后 203 年 3 月 7 日，年轻的母亲佩蓓图阿（Perpetua）和几天前刚在狱中生下女儿的女奴菲丽西塔斯（Felicity），在北非的迦太基殉道。佩蓓图阿在狱中写了日记，记下她受审和坐监的经过；她写到竞技前几天为止，后来的事由另一位信徒接着写完。这份记录后来称为《佩蓓图阿和菲丽西塔斯殉道记》。<br>
+On 7 March 203 Perpetua, a young mother, and Felicity, a slave who had given birth to a daughter in prison a few days earlier, were martyred at Carthage in North Africa. Perpetua kept a diary in prison recording her trial and imprisonment. She wrote until a few days before the games, and another believer completed the account. The record became The Passion of Saints Perpetua and Felicity.
 
 彼得说：“有火炼的试验临到你们，不要以为奇怪……你们若为基督的名受辱骂，便是有福的”（彼前 4:12-14）。<br>
 Peter wrote, “don't be astonished at the fiery trial which has come upon you... If you are insulted for the name of Christ, you are blessed” (1 Peter 4:12-14).
