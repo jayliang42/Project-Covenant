@@ -60,6 +60,13 @@ sources:
     url: "https://bibleinterp.arizona.edu/node/3164"
     kind: reference
     supports: { zh: "四福音作为一组到 2 世纪末已被接受；保罗书信到 3 世纪中叶有相当一致的看法", en: "The four Gospels were accepted as a set by the end of the second century; views on Paul's letters were fairly uniform by the middle of the third" }
+  - label: { zh: "圣经文学：新约（Dale C. Allison Jr.，《宗教百科全书》，2005 年）", en: "Biblical Literature: New Testament (Dale C. Allison Jr., Encyclopedia of Religion, 2005)" }
+    url: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/biblical-literature-new-testament"
+    kind: reference
+    supports: { zh: "四福音和保罗书信在 2 世纪末得到许多教会承认；穆拉多利残篇的年代", en: "Recognition of the four Gospels and Paul's letters in many churches in the late second century; the date of the Muratorian Fragment" }
+  - label: { zh: "为什么是四卷福音书？（Charles E. Hill，牛津大学出版社博客）", en: "Why four Gospels? (Charles E. Hill, Oxford University Press blog)" }
+    url: "https://blog.oup.com/?p=12819"
+    supports: { zh: "介绍一种常见看法：四福音到 4 世纪才最后确定；作者自己不同意", en: "Reports a common view that the four were settled only in the fourth century; the author disagrees" }
   - label: { zh: "新约的正典化（Daniel Becerra，杨百翰大学宗教研究中心）", en: "The Canonization of the New Testament (Daniel Becerra, BYU Religious Studies Center)" }
     url: "https://rsc.byu.edu/new-testament-history-culture-society/canonization-new-testament"
     kind: reference
@@ -98,8 +105,8 @@ Luke opens his Gospel saying he writes what “those who from the beginning were
 新约书卷不是某一次会议突然决定的。早期教会主要看几件事：这卷书是不是使徒或者他们身边的人写的；内容是不是和使徒传下来的信仰一致；是不是各地的教会普遍接受、在聚会中诵读。<br>
 The New Testament books were not decided suddenly at a single council. The early church mainly asked several questions: Was the book written by an apostle or a close associate? Did its content agree with the faith handed down by the apostles? Was it widely received and read in churches everywhere?
 
-到 2 世纪末，四福音和保罗书信已经在许多教会里使用。什么时候算是普遍接受，学者的判断不同，大约在 2 世纪末到 3 世纪中叶之间。约在 180 年，爱任纽就主张福音书只有四卷。通常认为写于 2 世纪末的穆拉多利残篇，已经列出了大部分新约书卷。367 年，亚历山大的主教亚他那修在复活节书信里列出了新约二十七卷书，这是现存最早完整列出这些书卷的文献。<br>
-By the end of the second century the four Gospels and Paul's letters were in use in many churches. Scholars differ on when they were generally accepted, with dates from the end of the second century to the middle of the third. Around 180 Irenaeus argued that there are four Gospels, no more and no fewer. The Muratorian Fragment, usually dated to the late second century, already lists most New Testament books. In 367 Athanasius, bishop of Alexandria, listed the twenty-seven books of the New Testament in an Easter letter, the earliest known list naming exactly these books.
+到 2 世纪末，四福音和保罗书信已经在许多教会里使用。什么时候算是普遍接受，学者的判断不同。对四福音，有人认为在 2 世纪末，有人认为在 3 世纪中叶，也有人认为到 4 世纪才最后确定。约在 180 年，爱任纽就主张福音书只有四卷。通常认为写于 2 世纪末的穆拉多利残篇（也有学者定在 4 世纪），已经列出了大部分新约书卷。367 年，亚历山大的主教亚他那修在复活节书信里列出了新约二十七卷书，这是现存最早完整列出这些书卷的文献。<br>
+By the end of the second century the four Gospels and Paul's letters were in use in many churches. Scholars differ on when they were generally accepted. For the four Gospels, some say by the end of the second century, some by the middle of the third, and some not finally until the fourth. Around 180 Irenaeus argued that there are four Gospels, no more and no fewer. The Muratorian Fragment, usually dated to the late second century (some scholars place it in the fourth), already lists most New Testament books. In 367 Athanasius, bishop of Alexandria, listed the twenty-seven books of the New Testament in an Easter letter, the earliest known list naming exactly these books.
 
 保罗曾提醒：“无论是我们，是天上来的使者，若传福音给你们，与我们所传给你们的不同，他就应当被咒诅”（加 1:8）。“扎根成长”路径里的“圣经的默示、权威和正典：各传统怎样看”一课更详细地讲到正典的形成。<br>
 Paul warned, “Even though we, or an angel from heaven, should preach to you any ‘good news’ other than that which we preached to you, let him be cursed” (Galatians 1:8). The lesson on inspiration, authority, and canon in the Going deeper path covers the formation of the canon in more detail.
