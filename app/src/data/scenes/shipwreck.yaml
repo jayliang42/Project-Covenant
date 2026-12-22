@@ -1,0 +1,155 @@
+# A walk-through scene. Text for each stop, in order. Format and rules: app/tools/check_scenes.py.
+# `stated` is what the Bible text gives; `guess` is what the scene adds; `history` needs a source for every line.
+title:
+  zh: 保罗的海难
+  en: Paul's shipwreck
+summary:
+  zh: 跟着《使徒行传》27 章的一条运粮船，从每拉到马耳他。经过狂风、十四天的漂流和半夜的抛锚，最后全船的人上岸。
+  en: Follow the grain ship of Acts 27 from Myra to Malta, through the storm, fourteen days adrift and the anchors at midnight, until everyone aboard reaches land.
+minutes: 9
+engine: shipwreck
+start:
+  zh: 上船
+  en: Go aboard
+above:
+  button:
+    zh: 海图
+    en: Chart
+  note:
+    zh: 从每拉到马耳他的路线。暴风里的几站，经文没有写位置，图上只是大概。点名字可以过去。
+    en: The route from Myra to Malta. Acts does not say where the ship was during the storm, so those stops are only roughly placed. Tap a name to go there.
+stations:
+- id: myra
+  name: { zh: "运粮船", en: "The grain ship" }
+  size: { zh: "经文没有写船的尺寸", en: "Acts gives no size for the ship" }
+  verses: [Acts 27:1, Acts 27:6]
+  about:
+    zh: 保罗是囚犯，由百夫长犹流押往罗马。到了吕家的每拉，他们换上一条从亚历山大来、要去意大利的船。到 38 节才知道船上装着麦子。
+    en: Paul is a prisoner on the way to Rome, in the charge of a centurion named Julius. At Myra in Lycia they change to a ship from Alexandria that is bound for Italy. Verse 38 shows that it carries wheat.
+  stated: { zh: "船从亚历山大来，要往意大利去；保罗和别的囚犯在船上", en: "The ship is from Alexandria and bound for Italy, with Paul and other prisoners aboard" }
+  guess: { zh: "船的大小、颜色和帆，还有码头和城。红色的顶帆和船尾的鹅颈，借自别的古船", en: "The size, colours and sails of the ship, the quay and the town. The red topsail and the goose neck at the stern are borrowed from other ancient ships" }
+  history: []
+  go: { zh: "开往克里特", en: "Sail for Crete" }
+- id: havens
+  name: { zh: "佳澳", en: "Fair Havens" }
+  size: { zh: "禁食的节期已经过了", en: "The Fast was already over" }
+  verses: [Acts 27:9, Acts 27:10, Acts 27:11]
+  about:
+    zh: 船走得很慢，季节已经晚了。保罗劝他们留下，百夫长却信从掌船的和船主。后来微微起了南风，他们就起锚了。
+    en: The ship has made slow progress and it is late in the season. Paul advises them to stay, but the centurion trusts the master and the owner. When a soft south wind begins to blow, they weigh anchor.
+  stated: { zh: "保罗的警告，和百夫长听了谁的话", en: "Paul's warning, and whose advice the centurion took" }
+  guess: { zh: "海湾的样子，他们在哪里商量", en: "The shape of the bay, and where they talked" }
+  history: []
+  check:
+    q: { zh: "百夫长听了谁的话？", en: "Whose advice did the centurion follow?" }
+    options:
+    - { zh: "保罗的", en: "Paul's" }
+    - { zh: "掌船的和船主的", en: "The master's and the owner's" }
+    - { zh: "船上士兵的", en: "The soldiers'" }
+    answer: 1
+    explain: { zh: "27:11 说，百夫长信从掌船的和船主，没有听保罗的话。", en: "Verse 11 says the centurion gave more heed to the master and the owner than to what Paul said." }
+  go: { zh: "趁着南风起锚", en: "Sail on the south wind" }
+- id: storm
+  name: { zh: "狂风", en: "The storm" }
+  size: { zh: "风从岛上扑下来", en: "The wind beat down from the island" }
+  verses: [Acts 27:14, Acts 27:15, Acts 27:17]
+  about:
+    zh: 风很快变了。船敌不住风，只好任它漂。他们在一个小岛的背风处，好不容易把小船拉上来，又用缆索捆绑船底。
+    en: The wind soon changes. The ship cannot face it and is driven along. Under the shelter of a small island they manage, with difficulty, to bring the boat aboard, and then use cables to strengthen the ship.
+  stated: { zh: "小船拉上来了，缆索捆住了船，他们怕撞在赛耳底的沙滩上", en: "The boat is brought aboard, cables hold the ship, and they fear the sandbars of Syrtis" }
+  guess: { zh: "缆索怎样捆，小船怎样吊上来。这里把“落下篷”画成放下帆和帆桁；英文 WEB 译本写的是放下海锚", en: "How the cables ran, and how the boat was hoisted. The scene shows the sail and its yard lowered, as the Chinese text has it. The WEB says they lowered the sea anchor" }
+  history: []
+  go: { zh: "第二天", en: "The next day" }
+- id: cargo
+  name: { zh: "抛货物", en: "Throwing the cargo over" }
+  size: { zh: "第二天和第三天", en: "The second and third day" }
+  verses: [Acts 27:18, Acts 27:19]
+  about:
+    zh: 船在浪里走得很艰难。他们先把一些东西抛进海里，到第三天又亲手把船上的器具抛了。麦子这时候还留在船上。
+    en: The ship labours in the waves. First they throw some things into the sea, and on the third day they throw out the ship's tackle with their own hands. The wheat is still aboard.
+  stated: { zh: "抛了两次，第二次抛的是船上的器具", en: "They threw things out twice, and the second time it was the ship's tackle" }
+  guess: { zh: "抛出去的东西是什么样子。两天的事画在了一起", en: "What the things looked like. The two days are shown as one moment" }
+  history: []
+  go: { zh: "许多天以后", en: "Many days later" }
+- id: dark
+  name: { zh: "没有太阳和星辰", en: "No sun or stars" }
+  size: { zh: "得救的指望都绝了", en: "All hope was gone" }
+  verses: [Acts 27:20, Acts 27:22, Acts 27:25]
+  about:
+    zh: 天上没有可以辨认方向的光，船上的人多日没有吃什么。保罗站在他们中间，说神的使者昨夜告诉他，同船的人神都赐给他了，一个也不会丧命，只是船要失去。
+    en: There is no light in the sky to steer by, and the people have long gone without food. Paul stands among them. He says an angel of God told him that night that God has given him everyone who sails with him. No life will be lost, only the ship.
+  stated: { zh: "多日不见太阳和星辰；保罗站在众人中间说话", en: "No sun or stars for many days, and Paul standing among them to speak" }
+  guess: { zh: "这一幕画成夜里，还有那盏灯。经文没有写保罗说话的时辰", en: "The night, and the lamp. Acts does not say at what hour Paul spoke" }
+  history: []
+  check:
+    q: { zh: "保罗说，这一次会失去什么？", en: "What did Paul say would be lost?" }
+    options:
+    - { zh: "船", en: "The ship" }
+    - { zh: "几个水手的性命", en: "The lives of a few sailors" }
+    - { zh: "什么也不会失去", en: "Nothing at all" }
+    answer: 0
+    explain: { zh: "27:22 说，没有一个人会丧命，只是要失去这船。", en: "Verse 22 says no life would be lost, only the ship." }
+  go: { zh: "第十四天夜里", en: "The fourteenth night" }
+- id: anchors
+  name: { zh: "四个锚", en: "Four anchors" }
+  size: { zh: "两次探水：约 37 米，再约 27 米", en: "20 fathoms, then 15: about 37 m and 27 m" }
+  verses: [Acts 27:27, Acts 27:28, Acts 27:29]
+  about:
+    zh: 半夜，水手觉得靠近陆地了，就探水的深浅。和合本把深度换算成了“丈”，希腊文用的单位约等于两臂伸开的长度。水手想放下小船逃走，士兵听了保罗的话，砍断绳子，让小船掉下去了。
+    en: About midnight the sailors sense that land is near, and they measure the depth. A fathom is about the span of outstretched arms. The sailors try to leave in the boat. After Paul speaks, the soldiers cut its ropes and let it fall away.
+  stated: { zh: "两次探到的深度，从船尾抛下四个锚，大家盼着天亮", en: "The two depths, four anchors let go from the stern, and the wish for daylight" }
+  guess: { zh: "锚的样子，远处的浪花。探水、抛锚和放走小船本来有先后，这里画在了一起。经文没有写水手凭什么觉得靠近了陆地", en: "The look of the anchors, and the breakers ahead. The soundings, the anchors and the loss of the boat came one after another; here they are shown together. Acts does not say what made the sailors think land was near" }
+  history: []
+  check:
+    q: { zh: "四个锚是从哪里抛下去的？", en: "From where were the four anchors let go?" }
+    options:
+    - { zh: "船头", en: "The bow" }
+    - { zh: "船的两边", en: "Both sides of the ship" }
+    - { zh: "船尾", en: "The stern" }
+    answer: 2
+    explain: { zh: "27:29 写的是船尾。水手后来假装要从船头抛锚，其实想坐小船逃走（27:30）。", en: "Verse 29 says the stern. Later the sailors pretend to lay out anchors from the bow, while they mean to leave in the boat (verse 30)." }
+  go: { zh: "等到天快亮", en: "Wait for first light" }
+- id: bread
+  name: { zh: "擘饼", en: "Breaking bread" }
+  size: { zh: "船上一共 276 个人", en: "276 people aboard" }
+  verses: [Acts 27:34, Acts 27:35, Acts 27:36, Acts 27:37]
+  about:
+    zh: 天快亮的时候，保罗劝大家吃饭。他在众人面前祝谢了神，擘开饼吃，大家就放下心来，也吃了。吃饱以后，他们把麦子抛进海里，让船轻一些。
+    en: As day is coming, Paul urges everyone to eat. He gives thanks to God in front of them all, breaks the bread and begins to eat. They all cheer up and eat too. When they have had enough, they throw the wheat into the sea to lighten the ship.
+  stated: { zh: "保罗拿起饼，祝谢，擘开，吃了；船上 276 个人", en: "Paul took bread, gave thanks, broke it and ate; there were 276 people aboard" }
+  guess: { zh: "饼的样子，大家聚在甲板的哪个地方，保罗脚下的木台。画面里只有一部分人", en: "The look of the bread, where on deck they met, and the step Paul stands on. Only some of the people are shown" }
+  history: []
+  go: { zh: "天亮了", en: "Daylight" }
+- id: bay
+  name: { zh: "搁浅", en: "Aground" }
+  size: { zh: "两水夹流的地方", en: "A place where two seas met" }
+  verses: [Acts 27:39, Acts 27:40, Acts 27:41]
+  about:
+    zh: 他们不认识那地方，只看见一个有岸可登的海湾。他们丢下锚，松开舵绳，拉起头篷，朝岸驶去。船头胶住了，动不了，船尾被浪冲坏。
+    en: The land is strange to them. They see a bay with a beach. They leave the anchors in the sea, untie the rudder ropes, raise the foresail and make for the shore. The bow sticks fast, and the stern begins to break up in the waves.
+  stated: { zh: "船头胶住不动，船尾被浪冲坏", en: "The bow stuck and would not move, and the waves broke up the stern" }
+  guess: { zh: "海湾的样子，离岸有多远", en: "The shape of the bay, and how far the beach was" }
+  history: []
+  go: { zh: "上岸", en: "To the shore" }
+- id: malta
+  name: { zh: "上岸", en: "Ashore" }
+  size: { zh: "众人都得了救", en: "Everyone reached land" }
+  verses: [Acts 27:43, Acts 27:44, Acts 28:1]
+  about:
+    zh: 士兵想杀掉囚犯，免得有人洑水逃走。百夫长要救保罗，不准他们动手。会洑水的先跳下去，其余的人用板子和船上的零碎东西上了岸。后来他们才知道那岛叫马耳他，和合本写作米利大。
+    en: The soldiers mean to kill the prisoners so that none can swim away. The centurion wants to save Paul and stops them. Those who can swim go first, and the rest follow on planks and other things from the ship. Only then do they learn that the island is called Malta.
+  stated: { zh: "众人都上了岸，一个也没有少", en: "All of them came safely to land" }
+  guess: { zh: "海岸的样子，谁帮了谁。那堆火取自 28:2，当地人因为下雨和天冷生了火。这里把火和上岸画在了一起", en: "The look of the shore, and who helped whom. The fire comes from 28:2, where the islanders light one because of the rain and cold. Here it is shown together with the landing" }
+  history: []
+  check:
+    q: { zh: "百夫长为什么拦住士兵？", en: "Why did the centurion stop the soldiers?" }
+    options:
+    - { zh: "他要救保罗", en: "He wanted to save Paul" }
+    - { zh: "他怕船主告他", en: "He was afraid of the ship's owner" }
+    - { zh: "士兵自己不会游水", en: "The soldiers could not swim" }
+    answer: 0
+    explain: { zh: "27:43 说，百夫长要救保罗，所以不准他们这样做。", en: "Verse 43 says the centurion wanted to save Paul and stopped them from doing it." }
+  go: { zh: "从头再走一遍", en: "Start again" }
+lessons:
+  deeper/539-acts-27: anchors
+  curious/58-paul-to-rome: myra

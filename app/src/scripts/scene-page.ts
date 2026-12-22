@@ -1,8 +1,13 @@
 // The page around a walk-through scene: stops, quiz, text version. The 3D itself is in ./scenes/.
-import type { SceneController, SceneName, SceneOptions } from './scenes/tabernacle.js';
+import type { SceneOptions } from './scenes/tabernacle.js';
 
-const engines: Record<string, () => Promise<(canvas: HTMLCanvasElement, o: SceneOptions) => SceneController>> = {
-  tabernacle: () => import('./scenes/tabernacle.js').then((m) => m.mountTabernacle),
+/** What every engine gives the page; each engine has its own stop names. */
+type SceneController = Omit<import('./scenes/tabernacle.js').SceneController, 'project'> & { project(name: string): { x: number; y: number; visible: boolean } };
+
+type Engine = (canvas: HTMLCanvasElement, o: SceneOptions) => SceneController;
+const engines: Record<string, () => Promise<Engine>> = {
+  tabernacle: () => import('./scenes/tabernacle.js').then((m) => m.mountTabernacle as Engine),
+  shipwreck: () => import('./scenes/shipwreck.js').then((m) => m.mountShipwreck as unknown as Engine),
 };
 
 const body = document.body;
@@ -86,7 +91,7 @@ function place() {
   if (!above || !scene) return;
   const wide = innerWidth > innerHeight;
   const names = all<HTMLButtonElement>('.labels button').flatMap((b) => {
-    const p = scene!.project(b.dataset.label as SceneName);
+    const p = scene!.project(b.dataset.label!);
     b.hidden = !p?.visible;
     return p?.visible ? [{ b, x: p.x, y: p.y, along: wide ? p.x : p.y, across: wide ? p.y : p.x, size: wide ? b.offsetWidth : 36, at: 0, side: 0 }] : [];
   });

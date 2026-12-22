@@ -15,7 +15,7 @@ const scenes = loadScenes();
     {scenes.map((s) => (
       <li>
         <a href={url(`scenes/${s.slug}/`)}>
-          <span class="cover"><ScenePoster /></span>
+          <span class="cover"><ScenePoster slug={s.slug} /></span>
           <h2><T zh={s.title.zh} en={s.title.en} /></h2>
           <p><T zh={s.summary.zh} en={s.summary.en} /></p>
           <small class="muted"><T zh={`${s.stations.length} 站 · 约 ${s.minutes} 分钟`} en={`${s.stations.length} stops · ${s.minutes} min`} /></small>

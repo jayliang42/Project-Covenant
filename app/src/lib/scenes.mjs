@@ -14,6 +14,7 @@ const DIR = ['src/data/scenes', 'app/src/data/scenes'].map((p) => resolve(proces
  *   history: { text: Text, source: { label: Text, url: string } }[],
  *   check?: { q: Text, options: Text[], answer: number, explain: Text } }} Station
  * @typedef {{ slug: string, title: Text, summary: Text, minutes: number, engine: string,
+ *   start: Text, above: { button: Text, note: Text }, night?: boolean,
  *   stations: Station[], lessons?: Record<string, string> }} Scene
  */
 
