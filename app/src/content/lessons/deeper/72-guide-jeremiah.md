@@ -53,22 +53,28 @@ further:
     path: Bible_Timeline/Bible_Covenants_Bilingual.md
     why: { zh: "比较西奈之约和耶利米说的新约。", en: "Compare the Sinai covenant with the new covenant Jeremiah speaks of." }
 sources:
-  - label: { zh: "耶利米（大英百科）", en: "Jeremiah, Hebrew prophet (Encyclopaedia Britannica)" }
-    url: "https://britannica.com/biography/Jeremiah-Hebrew-prophet"
+  - label: { zh: "先知耶利米（Bible Gateway《圣经百科》）", en: "Jeremiah (the prophet) (Encyclopedia of the Bible, Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Jeremiah-prophet"
+    kind: reference
+    supports: { zh: "蒙召（主前 627 年）、找到律法书（621 年）、约雅敬在位（609–598 年）、书卷（605 年）、耶路撒冷陷落（586 年）；大概死在埃及", en: "The call (627 BC), the book of the law (621), Jehoiakim's reign (609–598), the scroll (605), the fall of Jerusalem (586); probable death in Egypt" }
+  - label: { zh: "耶利米（Encyclopedia.com，Encyclopaedia Judaica）", en: "Jeremiah (Encyclopedia.com, Encyclopaedia Judaica)" }
+    url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jeremiah-0"
+    kind: reference
+    supports: { zh: "亚拿突的位置；约西亚改革（主前 622 年）；主前 597 年约雅斤王和首领被掳", en: "The location of Anathoth; Josiah's reform (622 BC); the exile of Jehoiachin and the leading citizens in 597 BC" }
   - label: { zh: "耶利米书真有两个版本吗？（Michael Heiser，Logos）", en: "Are there really two versions of Jeremiah? (Michael Heiser, Logos)" }
     url: "https://www.logos.com/grow/two-versions-of-jeremiah/"
 ---
 
 ## 耶利米的时代 | Jeremiah's times
 
-耶利米出身于耶路撒冷东北几公里外亚拿突村的祭司家庭。书上说，耶和华的话临到他是在“约西亚在位十三年”（耶 1:2），大约是主前 627/626 年。也有学者认为他开始说预言的时间晚一些，在约西亚末年或约雅敬初年。神呼召他时，他说：“主耶和华啊，我不知怎样说，因为我是年幼的”（耶 1:6）。<br>
-Jeremiah came from a priestly family in Anathoth, a village a few miles northeast of Jerusalem. The book dates the word of Yahweh coming to him to “the thirteenth year” of Josiah's reign (Jeremiah 1:2), about 627/626 BC. Some scholars place the start of his ministry later, near the end of Josiah's reign or early in Jehoiakim's. When God called him, he said, “Ah, Lord Yahweh! Behold, I don't know how to speak; for I am a child” (Jeremiah 1:6).
+耶利米出身于耶路撒冷东北几公里外亚拿突村的祭司家庭。书上说，耶和华的话临到他是在“约西亚在位十三年”（耶 1:2），大约是主前 627 年。神呼召他时，他说：“主耶和华啊，我不知怎样说，因为我是年幼的”（耶 1:6）。<br>
+Jeremiah came from a priestly family in Anathoth, a village a few miles northeast of Jerusalem. The book dates the word of Yahweh coming to him to “the thirteenth year” of Josiah's reign (Jeremiah 1:2), about 627 BC. When God called him, he said, “Ah, Lord Yahweh! Behold, I don't know how to speak; for I am a child” (Jeremiah 1:6).
 
 他经历了犹大最后几位王：<br>
 He lived through Judah's last kings:
 
-- **约西亚**（至主前 609 年）：主前 621 年在圣殿里找到律法书，推行宗教改革。<br>
-  **Josiah** (to 609 BC): a book of the law was found in the temple in 621 BC, and he carried out religious reforms.
+- **约西亚**（至主前 609 年）：主前 622 或 621 年，有人在圣殿里找到律法书，他就推行宗教改革。<br>
+  **Josiah** (to 609 BC): a book of the law was found in the temple in 622 or 621 BC, and he carried out religious reforms.
 - **约雅敬**（主前 609–598 年）：耶利米在圣殿门口讲道，警告圣殿可能被毁，差一点被处死（耶 7 章、26 章）。主前 605 年左右，他口述书卷，约雅敬把它烧了。<br>
   **Jehoiakim** (609–598 BC): Jeremiah preached at the temple gate, warning that the temple could be destroyed, and was nearly put to death (Jeremiah 7; 26). Around 605 BC he dictated a scroll, and Jehoiakim burned it.
 - **西底家**（主前 597–586 年）：耶利米劝王降服巴比伦，被当作动摇军心的人下在监里和泥坑里。主前 586 年，尼布甲尼撒攻陷耶路撒冷。<br>
@@ -95,8 +101,8 @@ He also wept for his people: “Oh that my head were waters, and my eyes a sprin
 
 ## 写给被掳之人的信 | A letter to the exiles
 
-主前 597 年，第一批犹太人被掳到巴比伦。耶利米写信给他们，叫他们在那里盖房、栽种、娶妻生子，因为不会很快回来。他说：“我所使你们被掳到的那城，你们要为那城求平安，为那城祷告耶和华；因为那城得平安，你们也随着得平安”（耶 29:7）。<br>
-In 597 BC the first group of Jews was taken to Babylon. Jeremiah wrote to them to build houses, plant gardens, and raise families there, because they would not return soon. He said, “Seek the peace of the city where I have caused you to be carried away captive, and pray to Yahweh for it; for in its peace you will have peace” (Jeremiah 29:7).
+主前 597 年，约雅斤王和犹大的许多首领被掳到巴比伦（王下 24:14-15）。耶利米写信给他们，叫他们在那里盖房、栽种、娶妻生子，因为不会很快回来。他说：“我所使你们被掳到的那城，你们要为那城求平安，为那城祷告耶和华；因为那城得平安，你们也随着得平安”（耶 29:7）。<br>
+In 597 BC King Jehoiachin and many of Judah's leaders were taken to Babylon (2 Kings 24:14-15). Jeremiah wrote to them to build houses, plant gardens, and raise families there, because they would not return soon. He said, “Seek the peace of the city where I have caused you to be carried away captive, and pray to Yahweh for it; for in its peace you will have peace” (Jeremiah 29:7).
 
 常被引用的耶利米书 29:11 就在这封信里：“我知道我向你们所怀的意念是赐平安的意念，不是降灾祸的意念，要叫你们末后有指望。”前一节说，这是在“七十年满了以后”（耶 29:10）。这个应许是对要在外邦长久等候的人说的。<br>
 The often-quoted Jeremiah 29:11 comes from this letter: “I know the thoughts that I think toward you ... thoughts of peace, and not of evil, to give you hope and a future.” The verse before says this would come “after seventy years are accomplished” (Jeremiah 29:10). The promise was spoken to people who would wait a long time in a foreign land.

@@ -39,7 +39,7 @@ check:
       - { zh: "秋雨和春雨", en: "The early and latter rains" }
       - { zh: "夏雨和冬雪", en: "Summer rain and winter snow" }
     answer: 1
-    explain: { zh: "申命记 11:14 说，神必按时降秋雨春雨在你们的地上，使你们可以收藏五谷、新酒和油。秋雨在秋天开始耕种时下，春雨在收成前下。这片土地没有大河灌溉，完全靠按时的雨水。", en: "Deuteronomy 11:14 says God will give the rain of your land in its season, the early rain and the latter rain, so you may gather grain, new wine and oil. The early rain comes at autumn sowing, the latter before harvest. With no great river, the land depends on timely rain." }
+    explain: { zh: "申命记 11:14 说，神必按时降秋雨春雨在你们的地上，使你们可以收藏五谷、新酒和油。秋雨在秋天开始耕种时下，春雨在收成前下。这片土地没有大河灌溉，要靠按时的雨水。", en: "Deuteronomy 11:14 says God will give the rain of your land in its season, the early rain and the latter rain, so you may gather grain, new wine and oil. The early rain comes at autumn sowing, the latter before harvest. With no great river, the land depends on timely rain." }
 sources:
   - label: { zh: "基色历（维基百科）", en: "Gezer calendar (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Gezer_calendar"
@@ -85,15 +85,15 @@ In spring barley was harvested first, then wheat. Naomi and Ruth came to Bethleh
 ## 禾场：打谷和扬场 | The threshing floor
 
 收割以后，禾捆被运到禾场。律法说：“牛在场上踹谷的时候，不可笼住牠的嘴”（申 25:4）。谷粒打下来以后，还要扬场，让风把糠吹走。拿俄米说波阿斯“今夜在场上簸大麦”（得 3:2）。施洗约翰说弥赛亚“手里拿着簸箕，要扬净他的场，把麦子收在仓里，把糠用不灭的火烧尽了”（太 3:12）。<br>
-After harvest the sheaves were carried to the threshing floor. The law said, “You shall not muzzle the ox when he treads out the grain” (Deuteronomy 25:4). Once threshed, the grain was winnowed so the wind carried the chaff away. Naomi said Boaz was “winnowing barley tonight on the threshing floor” (Ruth 3:2). John the Baptist said of the Messiah, “His winnowing fork is in his hand, and he will thoroughly cleanse his threshing floor. He will gather his wheat into the barn, but the chaff he will burn up” (Matthew 3:12).
+After harvest the sheaves were carried to the threshing floor. The law said, “You shall not muzzle the ox when he treads out the grain” (Deuteronomy 25:4). Once threshed, the grain was winnowed so the wind carried the chaff away. Naomi said Boaz was “winnowing barley tonight on the threshing floor” (Ruth 3:2). John the Baptist said of the Messiah, “His winnowing fork is in his hand, and he will thoroughly cleanse his threshing floor. He will gather his wheat into the barn, but the chaff he will burn up with unquenchable fire” (Matthew 3:12).
 
-禾场在圣经里有时很重要。路得在波阿斯的禾场上请他作至近的亲属（得 3）。所罗门建圣殿的地方，就是“耶布斯人阿珥楠的禾场”（代下 3:1）。<br>
+禾场在圣经里有时很重要。路得在波阿斯的禾场上请他尽至近亲属的本分（得 3）。所罗门建圣殿的地方，就是“耶布斯人阿珥楠的禾场”（代下 3:1）。<br>
 Threshing floors sometimes matter a great deal in Scripture. Ruth asked Boaz to act as her near kinsman at his threshing floor (Ruth 3). Solomon built the temple “on the threshing floor of Ornan the Jebusite” (2 Chronicles 3:1).
 
 ## 葡萄、无花果和橄榄 | Grapes, figs, and olives
 
-神形容应许之地是“有小麦、大麦、葡萄树、无花果树、石榴树、橄榄树，和蜜”的地方（申 8:8）。按照基色历，一年最后几个月是收葡萄和夏果的时候。以赛亚的葡萄园之歌说，园主“刨挖园子，捡去石头，栽种上等的葡萄树，在园中盖了一座楼，又凿出压酒池”（赛 5:2）。耶稣说：“我是真葡萄树”（约 15:1）。<br>
-God described the promised land as “a land of wheat, barley, vines, fig trees, and pomegranates; a land of olive trees and honey” (Deuteronomy 8:8). In the Gezer Calendar, the last months of the year are for the vine harvest and summer fruit. Isaiah's song of the vineyard says the owner “dug it up, gathered out its stones, planted it with the choicest vine, built a tower in the middle of it, and also cut out a wine press in it” (Isaiah 5:2). Jesus said, “I am the true vine” (John 15:1).
+摩西形容应许之地是“有小麦、大麦、葡萄树、无花果树、石榴树、橄榄树，和蜜”的地方（申 8:8）。按照基色历，一年最后几个月是收葡萄和夏果的时候。以赛亚的葡萄园之歌说，园主“刨挖园子，捡去石头，栽种上等的葡萄树，在园中盖了一座楼，又凿出压酒池”（赛 5:2）。耶稣说：“我是真葡萄树”（约 15:1）。<br>
+Moses described the promised land as “a land of wheat, barley, vines, fig trees, and pomegranates; a land of olive trees and honey” (Deuteronomy 8:8). In the Gezer Calendar, the last months of the year are for the vine harvest and summer fruit. Isaiah's song of the vineyard says the owner “dug it up, gathered out its stones, planted it with the choicest vine, built a tower in the middle of it, and also cut out a wine press in it” (Isaiah 5:2). Jesus said, “I am the true vine” (John 15:1).
 
 ## 流泪撒种，欢呼收割 | Sowing in tears, reaping with joy
 

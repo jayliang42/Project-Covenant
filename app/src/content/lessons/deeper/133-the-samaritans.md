@@ -32,7 +32,7 @@ check:
       - { zh: "耶路撒冷的圣殿", en: "The temple in Jerusalem" }
       - { zh: "西奈山", en: "Mount Sinai" }
     answer: 0
-    explain: { zh: "井边的妇人说：“我们的祖宗在这山上礼拜，你们倒说，应当礼拜的地方是在耶路撒冷”（约 4:20）。", en: "The woman at the well said, “Our fathers worshiped in this mountain, and you Jews say that in Jerusalem is the place where people ought to worship” (John 4:20)." }
+    explain: { zh: "井边的妇人说：“我们的祖宗在这山上礼拜，你们倒说，应当礼拜的地方是在耶路撒冷”（约 4:20）。“这山”就是基利心山。", en: "The woman at the well said, “Our fathers worshiped in this mountain, and you Jews say that in Jerusalem is the place where people ought to worship” (John 4:20). “This mountain” is Mount Gerizim." }
   - q: { zh: "十个长大麻风的人得了洁净，回来感谢耶稣的是谁？", en: "When ten lepers were cleansed, who came back to thank Jesus?" }
     options:
       - { zh: "一个撒马利亚人", en: "A Samaritan" }

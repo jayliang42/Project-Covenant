@@ -44,7 +44,7 @@ sources:
   - label: { zh: "约瑟夫《犹太古史》19.343–351（Whiston 英译）", en: "Josephus, Antiquities 19.343–351 (Whiston translation)" }
     url: "https://lexundria.com/j_aj/19.343-19.351/wst"
     kind: primary
-    supports: { zh: "亚基帕一世在凯撒利亚为凯撒举行赛会时发病而死", en: "Agrippa I was struck down during the shows he held at Caesarea in honour of Caesar" }
+    supports: { zh: "亚基帕一世在凯撒利亚为凯撒举行赛会时发病，五天以后去世", en: "Agrippa I fell ill during the shows he held at Caesarea in honour of Caesar and died five days later" }
   - label: { zh: "希律王朝（维基百科）", en: "Herodian dynasty (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Herodian_dynasty"
   - label: { zh: "希律亚基帕一世（维基百科）", en: "Herod Agrippa (Wikipedia)" }
@@ -64,7 +64,7 @@ The Herodian family was of Idumean, that is Edomite, descent. The Roman Senate d
 “Jesus was born in Bethlehem of Judea in the days of King Herod” (Matthew 2:1). Luke also places Zechariah, the father of John the Baptist, “in the days of Herod, the king of Judea” (Luke 1:5). When the wise men did not return, “Herod ... was exceedingly angry, and sent out, and killed all the male children who were in Bethlehem and in all the surrounding countryside, from two years old and under” (Matthew 2:16).
 
 大希律修建了很多大工程，包括凯撒利亚的港口、圣殿山周围有挡土墙的平台、马萨达和希律堡。约翰福音里，犹太人对耶稣说：“这殿是四十六年才造成的”（约 2:20）。<br>
-Herod the Great carried out many great building projects, including the harbour at Caesarea, the walled platform around the Temple Mount, Masada, and the Herodium. In John's Gospel people said to Jesus, “It took forty-six years to build this temple!” (John 2:20).
+Herod the Great carried out many great building projects, including the harbour at Caesarea, the walled platform around the Temple Mount, Masada, and the Herodium. In John's Gospel the Jews said to Jesus, “It took forty-six years to build this temple!” (John 2:20).
 
 ## 王国分给几个儿子 | The kingdom divided among his sons
 
@@ -88,8 +88,8 @@ Some Pharisees told Jesus, “Herod wants to kill you.” He replied, “Go and 
 
 ## 希律亚基帕一世 | Herod Agrippa I
 
-亚基帕一世是大希律的孙子。主后 41 年起，他作整个犹太的王，主后 44 年去世。使徒行传 12 章里的“希律王”，传统上认为就是他，也有学者认为可能是他的儿子。“那时，希律王下手苦害教会中几个人，用刀杀了约翰的哥哥雅各”（徒 12:1-2）。后来他在凯撒利亚穿着朝服讲话，百姓喊着说：“这是神的声音，不是人的声音。”“希律不归荣耀给神，所以主的使者立刻罚他，他被虫所咬，气就绝了”（徒 12:22-23）。犹太史学家约瑟夫也记载他死在凯撒利亚的赛会期间。<br>
-Agrippa I was a grandson of Herod the Great. From AD 41 he was king over all Judea, and he died in AD 44. The “King Herod” of Acts 12 is traditionally identified with him, though some scholars think it may refer to his son. “Now about that time, King Herod stretched out his hands to oppress some of the assembly. He killed James, the brother of John, with the sword” (Acts 12:1-2). Later, speaking in royal robes at Caesarea, the people shouted, “The voice of a god, and not of a man!” “Immediately an angel of the Lord struck him, because he didn't give God the glory. Then he was eaten by worms and died” (Acts 12:22-23). The Jewish historian Josephus also records that he died at Caesarea during the games held there.
+亚基帕一世是大希律的孙子。主后 41 年起，他作整个犹太的王，主后 44 年去世。使徒行传 12 章里的“希律王”，传统上认为就是他，也有学者认为可能是他的儿子。“那时，希律王下手苦害教会中几个人，用刀杀了约翰的哥哥雅各”（徒 12:1-2）。后来他在凯撒利亚穿着朝服讲话，百姓喊着说：“这是神的声音，不是人的声音。”“希律不归荣耀给神，所以主的使者立刻罚他，他被虫所咬，气就绝了”（徒 12:22-23）。犹太史学家约瑟夫也记载，他在凯撒利亚举行赛会时突然发病，五天以后去世。<br>
+Agrippa I was a grandson of Herod the Great. From AD 41 he was king over all Judea, and he died in AD 44. The “King Herod” of Acts 12 is traditionally identified with him, though some scholars think it may refer to his son. “Now about that time, King Herod stretched out his hands to oppress some of the assembly. He killed James, the brother of John, with the sword” (Acts 12:1-2). Later he gave a speech in royal robes at Caesarea, and the people shouted, “The voice of a god, and not of a man!” “Immediately an angel of the Lord struck him, because he didn't give God the glory. Then he was eaten by worms and died” (Acts 12:22-23). The Jewish historian Josephus also records that he fell ill during the games he held at Caesarea and died five days later.
 
 ## 亚基帕二世 | Agrippa II
 

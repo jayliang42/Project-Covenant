@@ -60,8 +60,8 @@ sources:
 
 ## 被掳的祭司 | A priest in exile
 
-以西结是祭司，主前 597 年和第一批犹大人一起被掳到巴比伦，住在一个叫提勒亚毕的犹太人社区。书的开头说，他“在迦巴鲁河边被掳的人中，天就开了，得见神的异象”（结 1:1）。书中有日期的预言，从主前 593 年一直到 571 年。耶路撒冷在主前 586 年陷落，正在这段时间的中间。<br>
-Ezekiel was a priest taken to Babylon with the first group of Judeans in 597 BC, and he lived in a Jewish community called Tel Abib. The book opens, “As I was among the captives by the river Chebar, the heavens were opened, and I saw visions of God” (Ezekiel 1:1). The dated oracles in the book run from 593 to 571 BC. Jerusalem fell in 586 BC, in the middle of that span.
+以西结是祭司，主前 597 年和约雅斤王以及一大批犹大人一起被掳到巴比伦，住在一个叫提勒亚毕的犹太人社区。书的开头说，他“在迦巴鲁河边被掳的人中，天就开了，得见神的异象”（结 1:1）。书中有日期的预言，从主前 593 年一直到 571 年。耶路撒冷在主前 586 年陷落，正在这段时间的中间。<br>
+Ezekiel was a priest taken to Babylon in 597 BC with King Jehoiachin and a large group of Judeans, and he lived in a Jewish community called Tel Abib. The book opens, “As I was among the captives by the river Chebar, the heavens were opened, and I saw visions of God” (Ezekiel 1:1). The dated oracles in the book run from 593 to 571 BC. Jerusalem fell in 586 BC, in the middle of that span.
 
 神立他作“以色列家守望的人”（结 3:17）。和耶利米一样，他也用很多象征行动传信息，例如在众人面前演出耶路撒冷被围困的样子。<br>
 God appointed him “a watchman to the house of Israel” (Ezekiel 3:17). Like Jeremiah, he used many sign-acts to convey his message, such as acting out the siege of Jerusalem in public.
@@ -70,8 +70,8 @@ God appointed him “a watchman to the house of Israel” (Ezekiel 3:17). Like J
 
 - **1–24 章：审判耶路撒冷。** 开头的异象里，以西结看见神荣耀的形像，“我一看见就俯伏在地”（结 1:28）。8–11 章说明审判的原因：圣殿里拜偶像，城里满了不义。“耶和华的荣耀从殿的门槛那里出去”（结 10:18）。<br>
   **Chapters 1–24: judgment on Jerusalem.** In the opening vision Ezekiel sees the likeness of God's glory: “When I saw it, I fell on my face” (Ezekiel 1:28). Chapters 8–11 give the reasons for judgment: idolatry in the temple and injustice in the city. “Yahweh's glory went out from over the threshold of the house” (Ezekiel 10:18).
-- **25–32 章：审判列国。** 亚扪、摩押、以东、非利士、推罗、埃及。<br>
-  **Chapters 25–32: judgment on the nations.** Ammon, Moab, Edom, Philistia, Tyre, and Egypt.
+- **25–32 章：审判列国。** 亚扪、摩押、以东、非利士、推罗、西顿、埃及。<br>
+  **Chapters 25–32: judgment on the nations.** Ammon, Moab, Edom, Philistia, Tyre, Sidon, and Egypt.
 - **33–48 章：恢复的盼望。** 耶路撒冷陷落的消息传来以后，信息转向盼望：神要亲自作牧人，要赐新心，要使枯骨复活，最后描写一座新的圣殿，神的荣耀回到那里。<br>
   **Chapters 33–48: hope of restoration.** After news of Jerusalem's fall arrives, the message turns to hope: God himself will shepherd his people, give them a new heart, raise the dry bones, and finally the book describes a new temple to which God's glory returns.
 

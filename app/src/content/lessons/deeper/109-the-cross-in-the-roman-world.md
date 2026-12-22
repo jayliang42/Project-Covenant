@@ -45,8 +45,8 @@ sources:
     url: "https://colosseo.it/en/opere/scratched-graffito-with-blasphemous-crucifix/"
     kind: primary
     supports: { zh: "涂鸦画着向驴头钉十字架像敬拜的人，旁边写着“亚历山梅诺斯敬拜他的神”", en: "The graffito shows a man before a donkey-headed crucified figure, captioned “Alexamenos worships his god”" }
-  - label: { zh: "西塞罗《控威勒斯》2.5.163–171（Yonge 英译，Perseids）", en: "Cicero, Against Verres 2.5.163–171 (Yonge translation, Perseids)" }
-    url: "https://cts.perseids.org/read/latinLit/phi0474/phi005/perseus-eng2/2.5.163-2.5.171"
+  - label: { zh: "西塞罗《控威勒斯》2.5.165（Yonge 英译，Perseus 数字图书馆）", en: "Cicero, Against Verres 2.5.165 (Yonge translation, Perseus Digital Library)" }
+    url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0018%3Atext%3DVer.%3Aactio%3D2%3Abook%3D5%3Asection%3D165"
     kind: primary
     supports: { zh: "西塞罗对钉十字架这种刑罚的评语（Yonge 译作 a most cruel and ignominious punishment）", en: "Cicero's verdict on crucifixion, which Yonge renders “a most cruel and ignominious punishment”" }
   - label: { zh: "钉十字架（维基百科）", en: "Crucifixion (Wikipedia)" }

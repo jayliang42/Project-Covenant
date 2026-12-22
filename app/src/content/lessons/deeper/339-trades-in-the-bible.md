@@ -39,13 +39,13 @@ check:
       - { zh: "法老的智慧", en: "Pharaoh's wisdom" }
       - { zh: "神的灵", en: "The Spirit of God" }
     answer: 2
-    explain: { zh: "神说：“我也以我的灵充满了他，使他有智慧，有聪明，有知识，能做各样的工”（出 31:3），去做金、银、铜、宝石和木头的工艺。圣经里头一个被说成被神的灵充满的人，是一位工匠。", en: "God said, “I have filled him with the Spirit of God, in wisdom, and in understanding, and in knowledge, and in all kinds of workmanship” (Exodus 31:3), for work in gold, silver, bronze, stone and wood. Among the first people Scripture says were filled with God's Spirit is a craftsman." }
+    explain: { zh: "神说：“我也以我的灵充满了他，使他有智慧，有聪明，有知识，能做各样的工”（出 31:3），去做金、银、铜、宝石和木头的工艺。圣经里较早被说成被神的灵充满的人当中，有一位是工匠。", en: "God said, “I have filled him with the Spirit of God, in wisdom, and in understanding, and in knowledge, and in all kinds of workmanship” (Exodus 31:3), for work in gold, silver, bronze, stone and wood. Among the first people Scripture says were filled with God's Spirit is a craftsman." }
 ---
 
 ## 木匠的儿子 | The carpenter's son
 
-耶稣回到家乡，众人说：“这不是那木匠吗？”（可 6:3）。马太记下的是：“这不是木匠的儿子吗？”（太 13:55）。可见耶稣在开始传道以前，在家乡是一个做手艺的人，很可能是跟着约瑟学的。这里译作“木匠”的希腊文词，有人认为也可以包括盖房子、做石工的匠人。神的儿子在世上的大部分年日，是在一个普通手艺人的家里度过的。“拿撒勒的约瑟：一个安静顺服的义人”一课讲了这个家。<br>
-When Jesus returned to his hometown, the people said, “Isn’t this the carpenter” (Mark 6:3). Matthew records, “Isn’t this the carpenter’s son?” (Matthew 13:55). So before his public ministry Jesus was known in his hometown as a craftsman, probably having learned the trade from Joseph. Some think the Greek word translated “carpenter” could also cover builders and stoneworkers. The Son of God spent most of his years on earth in the home of an ordinary craftsman. The lesson on Joseph of Nazareth describes this home.
+耶稣回到家乡，众人说：“这不是那木匠吗？”（可 6:3）。马太记下的是：“这不是木匠的儿子吗？”（太 13:55）。可见耶稣在开始传道以前，在家乡是一个做手艺的人，很可能是跟着约瑟学的。神的儿子在世上的大部分年日，是在一个普通手艺人的家里度过的。“拿撒勒的约瑟：一个安静顺服的义人”一课讲了这个家。<br>
+When Jesus returned to his hometown, the people said, “Isn’t this the carpenter” (Mark 6:3). Matthew records, “Isn’t this the carpenter’s son?” (Matthew 13:55). So before his public ministry Jesus was known in his hometown as a craftsman, probably having learned the trade from Joseph. The Son of God spent most of his years on earth in the home of an ordinary craftsman. The lesson on Joseph of Nazareth describes this home.
 
 ## 制造帐棚的 | Tentmakers
 
@@ -61,8 +61,8 @@ God sent Jeremiah down to the potter's house, where “he was making something o
 
 - 吕底亚是“卖紫色布疋的妇人”，来自推雅推喇城（徒 16:14）。“腓立比：一个城里的三个人”一课讲了她。<br>
   Lydia was “a seller of purple, of the city of Thyatira” (Acts 16:14). The lesson on Philippi tells her story.
-- 彼得在约帕“一个硝皮匠西门的家里住了多日”（徒 9:43）。硝皮要处理动物的皮，按摩西律法，这类工作容易沾染不洁，有人认为彼得住在那里很值得注意。<br>
-  Peter “stayed many days in Joppa with a tanner named Simon” (Acts 9:43). Tanning meant handling animal hides, work that easily brought ritual uncleanness under the law of Moses, so some think it notable that Peter stayed there.
+- 彼得在约帕“一个硝皮匠西门的家里住了多日”（徒 9:43）。硝皮要处理动物的皮，按摩西律法，这类工作容易沾染不洁（参利 11:39）。<br>
+  Peter “stayed many days in Joppa with a tanner named Simon” (Acts 9:43). Tanning meant handling animal hides, work that easily brought ritual uncleanness under the law of Moses (compare Leviticus 11:39).
 - 路加是“所亲爱的医生”（西 4:14）。<br>
   Luke was “the beloved physician” (Colossians 4:14).
 - 阿摩司说：“我是牧人，又是修理桑树的。”（摩 7:14）。<br>

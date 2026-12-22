@@ -53,8 +53,8 @@ further:
     path: Maps/Bible_Places_Bilingual.md
     why: { zh: "查这些城市的位置和相关经文。", en: "Find the location of these cities and the passages that mention them." }
 sources:
-  - label: { zh: "苏埃托尼乌斯《克劳狄传》25（Thomson 英译，Perseids）", en: "Suetonius, Life of Claudius 25 (Thomson translation, Perseids)" }
-    url: "https://cts.perseids.org/read/latinLit/phi1348/abo015/perseus-eng2/25"
+  - label: { zh: "苏埃托尼乌斯《克劳狄传》25.4（Rolfe 英译，芝加哥大学 LacusCurtius）", en: "Suetonius, Life of Claudius 25.4 (Rolfe translation, LacusCurtius, University of Chicago)" }
+    url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html"
     kind: primary
     supports: { zh: "革老丢因犹太人在 Chrestus 煽动下不断滋事，把他们赶出罗马", en: "Claudius expelled the Jews from Rome for disturbances “at the instigation of Chrestus”" }
   - label: { zh: "迦流铭文（Holy Land Photos）", en: "Gallio Inscription (Holy Land Photos)" }
@@ -100,8 +100,8 @@ At Corinth Paul lived and worked with Aquila and Priscilla, “for by trade they
   **Class tensions**: When the Corinthian church ate the Lord's Supper, the wealthy ate first and the poor went hungry. Paul rebuked them: “Or do you despise God’s assembly and put them to shame who don’t have enough?” (1 Corinthians 11:22).
 - **新的身份**：在一个重视身份、等级的社会里，保罗说：“并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了”（加 3:28）。他请腓利门接纳奴隶阿尼西母（一般认为他是从腓利门家逃走的），“不再是奴仆，乃是高过奴仆，是亲爱的兄弟”（门 1:16）。<br>
   **A new identity**: In a society that cared a great deal about status and rank, Paul wrote, “There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus” (Galatians 3:28). He asked Philemon to receive the slave Onesimus (usually thought to have run away from Philemon's household) “no longer as a slave, but more than a slave, a beloved brother” (Philemon 1:16).
-- **偶像和市场**：城市里卖的肉很多先献过偶像。哥林多信徒问能不能吃，保罗在《哥林多前书》8–10 章回答这个问题。<br>
-  **Idols and the market**: Much of the meat sold in these cities had first been offered to idols. The Corinthians asked whether they could eat it, and Paul answers in 1 Corinthians 8–10.
+- **偶像和市场**：市场上卖的肉，有些可能先献过偶像（林前 10:25-28）。哥林多信徒问能不能吃，保罗在《哥林多前书》8–10 章回答这个问题。<br>
+  **Idols and the market**: Some of the meat sold in the market may first have been offered to idols (1 Corinthians 10:25-28). The Corinthians asked whether they could eat it, and Paul answers in 1 Corinthians 8–10.
 
 了解这些背景，读书信时就更容易看出，保罗在对真实的人、真实的问题说话。<br>
 With this background in mind, it is easier to see that Paul was speaking to real people about real problems.

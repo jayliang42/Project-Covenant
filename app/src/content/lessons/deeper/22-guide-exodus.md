@@ -55,6 +55,12 @@ further:
 sources:
   - label: { zh: "出埃及的年代（Biblical Archaeology Society）", en: "Dating the Exodus (Biblical Archaeology Society)" }
     url: "https://library.biblicalarchaeology.org/sidebar/dating-the-exodus/"
+    kind: reference
+    supports: { zh: "早期说、晚期说和不定年代说，以及麦伦普塔石碑", en: "The early, late and no-date views, and the Merneptah Stele" }
+  - label: { zh: "评霍金斯为出埃及晚期说提出的证据（Rodger Young、Bryant Wood，Associates for Biblical Research，持早期说）", en: "A Critical Analysis of the Evidence from Ralph Hawkins for a Late-Date Exodus-Conquest (Rodger Young and Bryant Wood, Associates for Biblical Research, arguing for the early date)" }
+    url: "https://biblearchaeology.org/research-articles/a-critical-analysis-of-the-evidence-from-ralph-hawkins-for-a-latedate-exodusconquest/"
+    kind: reference
+    supports: { zh: "晚期说把 480 年读作 12 代乘 40 年；福音派学者中两种看法都有人主张", en: "The late-date reading of 480 years as twelve generations of forty; evangelical scholars on both sides" }
 ---
 
 ## 三个部分 | Three parts
@@ -92,10 +98,10 @@ Scholars hold several views on the date of the exodus:
 
 - **早期说**：列王纪上 6:1 说，所罗门建殿是在以色列人出埃及后第 480 年。按常用的年表推算，出埃及大约在主前 1446 年。批评者说，那个时期的考古资料和这个年代不大吻合。<br>
   **Early date**: 1 Kings 6:1 says Solomon began the temple in the 480th year after Israel left Egypt. By the usual chronology this puts the exodus at about 1446 BC. Critics say the archaeology of that period does not fit this date well.
-- **晚期说**：出埃及记 1:11 说以色列人为法老建造兰塞城，这个名字和主前 13 世纪的法老拉美西斯二世相合。主前 1208 年前后的麦伦普塔石碑提到迦南已经有“以色列”。持这种看法的人认为“480 年”可能是象征的数字，例如 12 代乘 40 年。<br>
-  **Late date**: Exodus 1:11 says the Israelites built the city of Rameses for Pharaoh, a name that fits Ramesses II of the 13th century BC. The Merneptah Stele of about 1208 BC mentions “Israel” already in Canaan. Those who hold this view suggest that “480 years” may be symbolic, for example twelve generations of forty years.
-- **不定年代说**：有些学者认为，出埃及无法定在某一个年代。他们认为这段叙事是以色列人对埃及的历史记忆经过长期流传形成的。<br>
-  **No fixed date**: Some scholars hold that the exodus is not a single datable event and that the account grew from Israel's long-handed-down memories of Egypt.
+- **晚期说**：出埃及记 1:11 说以色列人为法老建造兰塞城，这个名字和主前 13 世纪的法老拉美西斯二世相合。主前 1208 年前后的麦伦普塔石碑提到迦南已经有“以色列”。持这种看法的人中，有人认为“480 年”是象征的数字，代表 12 代，每代算 40 年。<br>
+  **Late date**: Exodus 1:11 says the Israelites built the city of Rameses for Pharaoh, a name that fits Ramesses II of the 13th century BC. The Merneptah Stele of about 1208 BC mentions “Israel” already in Canaan. Some who hold this view read “480 years” as a symbolic number for twelve generations of forty years each.
+- **不定年代说**：有些学者认为，出埃及无法定在某一个年代。他们认为这段叙事是民间传说，由人们对埃及人和亚洲人冲突的记忆经过长期流传和改变形成。<br>
+  **No fixed date**: Some scholars hold that the exodus is not a single datable event and that the account is folklore, which grew from memories of conflict between Egyptians and Asiatics that changed over a long time.
 
-持守圣经权威的学者多数采用前两种看法之一。各方都承认，出埃及是以色列信仰的根基，旧约一再回到这件事上来。<br>
-Scholars who hold to the authority of Scripture mostly take one of the first two views. All agree that the exodus is the foundation of Israel's faith, and the Old Testament returns to it again and again.
+福音派学者的看法也不一致：罗杰·扬（Rodger Young）和布赖恩特·伍德（Bryant Wood）主张早期说，拉尔夫·霍金斯（Ralph Hawkins）和詹姆斯·霍夫迈尔（James Hoffmeier）主张晚期说。各方都承认，出埃及是以色列信仰的根基，旧约一再回到这件事上来。<br>
+Evangelical scholars also differ. Rodger Young and Bryant Wood argue for the early date, and Ralph Hawkins and James Hoffmeier for the late date. All agree that the exodus is the foundation of Israel's faith, and the Old Testament returns to it again and again.

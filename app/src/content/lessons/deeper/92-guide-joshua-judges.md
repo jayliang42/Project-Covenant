@@ -58,8 +58,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Book_of_Joshua"
   - label: { zh: "士师记（维基百科）", en: "Book of Judges (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Judges"
-  - label: { zh: "耶利哥（大英百科）", en: "Jericho (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/place/Jericho-West-Bank"
+  - label: { zh: "Lorenzo Nigro，“Tell es-Sultan 2015”，《近东考古》79:1（2016），第 16 页（罗马大学机构库）", en: "Lorenzo Nigro, “Tell es-Sultan 2015,” Near Eastern Archaeology 79:1 (2016), p. 16 (Sapienza University of Rome repository)" }
+    url: "https://iris.uniroma1.it/bitstream/11573/896220/1/Nigro_Tell-es-Sultan_2016.pdf"
+    kind: reference
+    supports: { zh: "耶利哥在青铜时代晚期有人居住，但很少的遗存几乎都被后来的定居和发掘清除了", en: "Jericho was occupied in the Late Bronze Age, but its scanty remains were almost fully removed by later settlement and excavation" }
 ---
 
 ## 约书亚记：进入应许之地 | Joshua: entering the promised land
@@ -69,8 +71,8 @@ After Moses' death God said to Joshua, “Be strong and courageous. Don't be afr
 
 - **1–12 章：进入迦南。** 过约旦河，耶利哥城墙倒塌，攻打艾城，以及南方和北方的战役。迦南女子喇合藏了探子，后来被列入信心的见证人（来 11:31）。<br>
   **Chapters 1–12: entering Canaan.** Crossing the Jordan, the fall of Jericho's walls, the attack on Ai, and the southern and northern campaigns. Rahab, a Canaanite woman, hid the spies and was later counted among the witnesses of faith (Hebrews 11:31).
-- **13–21 章：分配土地。** 用抽签把地分给各支派，设立逃城和利未人的城。“耶和华应许赐福给以色列家的话一句也没有落空，都应验了”（书 21:45）。<br>
-  **Chapters 13–21: dividing the land.** The land is allotted to the tribes by lot, with cities of refuge and Levitical cities. “Nothing failed of any good thing which Yahweh had spoken to the house of Israel. All came to pass” (Joshua 21:45).
+- **13–22 章：分配土地。** 用抽签把地分给各支派，设立逃城和利未人的城，约旦河东的支派回家。“耶和华应许赐福给以色列家的话一句也没有落空，都应验了”（书 21:45）。<br>
+  **Chapters 13–22: dividing the land.** The land is allotted to the tribes by lot, cities of refuge and Levitical cities are set apart, and the tribes from east of the Jordan return home. “Nothing failed of any good thing which Yahweh had spoken to the house of Israel. All came to pass” (Joshua 21:45).
 - **23–24 章：重新立约。** 约书亚在示剑召集百姓：“今日就可以选择所要事奉的……至于我和我家，我们必定事奉耶和华”（书 24:15）。<br>
   **Chapters 23–24: covenant renewal.** At Shechem Joshua gathers the people: “Choose today whom you will serve ... but as for me and my house, we will serve Yahweh” (Joshua 24:15).
 
@@ -97,10 +99,10 @@ The judges grow more flawed as the book goes on. Its last five chapters tell of 
 
 ## 历史和考古的讨论 | Historical and archaeological discussion
 
-学者常把约书亚记、士师记、撒母耳记和列王纪合称“申命记派史书”。关于约书亚记的历史性，许多学者认为书中的征服记载在历史上有问题，需要谨慎看待，例如有学者把耶利哥和艾城的毁灭定在比约书亚的时代早得多的时期。大英百科则说，耶利哥那一时期的城大部分被侵蚀掉了，毁坏可能在主前 14 世纪后半叶，但证据太少，说不准确。夏琐是少数在青铜时代晚期遭毁坏、和圣经年代相合的城市之一。士师记的历史性也有争议，有学者认为其中一些部分保留了早期的记忆。<br>
-Scholars often group Joshua, Judges, Samuel, and Kings as the Deuteronomistic History. On Joshua's historicity, many scholars consider the conquest account historically problematic and to be treated with caution; some date the destruction of Jericho and Ai to periods much earlier than Joshua's. Britannica, for its part, notes that most of Jericho from that period has eroded away, and its destruction may date to the second half of the fourteenth century BC, though the evidence is too thin to be precise. Hazor is one of the few cities with a Late Bronze Age destruction that fits the biblical timeframe. The historicity of Judges is also debated; some scholars think parts of it preserve early memories.
+学者常把约书亚记、士师记、撒母耳记和列王纪合称“申命记派史书”。关于约书亚记的历史性，多数学者认为书中的征服记载在历史上有问题，需要谨慎看待，例如有学者把耶利哥和艾城的毁灭定在比约书亚的时代早得多的时期。主持耶利哥发掘的考古学家 Lorenzo Nigro 则说，青铜时代晚期那里有人居住，但那一时期留下的遗存很少，几乎都被后来的定居和考古发掘清除了。夏琐是少数在青铜时代晚期遭毁坏、和圣经年代相合的城市之一。士师记的历史性也有争议，有学者认为其中一些部分保留了早期的记忆。<br>
+Scholars often group Joshua, Judges, Samuel, and Kings as the Deuteronomistic History. On Joshua's historicity, most scholars consider the conquest account historically problematic and to be treated with caution; some date the destruction of Jericho and Ai to periods much earlier than Joshua's. Lorenzo Nigro, an archaeologist who directed excavations at Jericho, says that people did live there in the Late Bronze Age, but that the scanty remains of that period were almost all removed by later settlement and by excavation. Hazor is one of the few cities with a Late Bronze Age destruction that fits the biblical timeframe. The historicity of Judges is also debated; some scholars think parts of it preserve early memories.
 
 ## 读这些战争故事 | Reading the war stories
 
 约书亚记里有很多战争和毁灭的记载，今天的读者常常读得很难受。“认真思考信仰”路径里“旧约里的战争和审判”一课，专门介绍了基督徒的几种理解。读的时候，可以留意书中也有喇合这样的外邦人被接纳，以及神在士师记里对以色列人自己同样施行审判。<br>
-Joshua contains many accounts of war and destruction, which readers today often find painful. The lesson on war and judgment in the Old Testament, in the Seeking path, introduces several Christian understandings. As you read, notice that foreigners such as Rahab are welcomed, and that in Judges God brings the same judgment on Israel itself.
+Joshua contains many accounts of war and destruction, which readers today often find painful. The lesson on war and judgment in the Old Testament, in the Seeking path, introduces several Christian understandings. As you read, notice that foreigners such as Rahab are welcomed, and that in Judges God judges Israel itself as well.

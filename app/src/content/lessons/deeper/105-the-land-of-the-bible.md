@@ -57,6 +57,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Mount_Hermon"
   - label: { zh: "沿海大道（维基百科）", en: "Via Maris (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Via_Maris"
+  - label: { zh: "麦克拉伦论诗篇 120–134 篇（《释经者圣经》，Blue Letter Bible）", en: "Alexander Maclaren on Psalms 120–134 (The Expositor's Bible, Blue Letter Bible)" }
+    url: "https://www.blueletterbible.org/comm/maclaren_alexander/the-expositors-bible/psalms-volume-three/psalm-one-hundred-twenty-thru-one-hundred-thirty-four.cfm?a=610018"
+    kind: reference
+    supports: { zh: "“上行之诗”的标题有几种解释；他认为最可能指上耶路撒冷守节的人", en: "The title “Songs of Ascents” has several explanations; he judges the most probable to be worshippers travelling to Jerusalem for the feasts" }
 ---
 
 ## 一座陆桥 | A land bridge
@@ -86,8 +90,8 @@ Travelling east from the Mediterranean, the land falls roughly into four strips:
 耶利哥在约旦河谷，在海平面以下二百多米（各处给的数字从约 230 米到约 260 米不等），被认为是世界上海拔最低的城市之一；它也是世界上最古老的城市之一。耶路撒冷在山上，两地高度相差一千米左右。所以好撒马利亚人比喻里的人是“从耶路撒冷下耶利哥去”（路 10:30），这条下坡路又荒凉又危险。<br>
 Jericho lies in the Jordan valley more than two hundred metres below sea level (sources give figures from about 230 to about 260 metres) and is described as one of the lowest cities in the world; it is also one of the oldest. Jerusalem stands in the hills, so the two differ in height by about a thousand metres. That is why the man in the parable of the good Samaritan was “going down from Jerusalem to Jericho” (Luke 10:30), a desolate and dangerous descent.
 
-不论从哪个方向来，到耶路撒冷都是“上去”。上耶路撒冷守节的人唱的诗，就叫“上行之诗”（诗 120–134 篇）。“耶路撒冷被建造，如同连络整齐的一座城。众支派……上那里去”（诗 122:3-4）。<br>
-From any direction, travelling to Jerusalem meant going “up.” The psalms sung by pilgrims going up to the feasts are called the “Songs of Ascents” (Psalms 120–134). “Jerusalem, that is built as a city that is compact together, where the tribes go up” (Psalm 122:3-4).
+不论从哪个方向来，到耶路撒冷都是“上去”。诗篇 120–134 篇叫“上行之诗”。一种常见的看法是，上耶路撒冷守节的人在路上唱这些诗。“耶路撒冷被建造，如同连络整齐的一座城。众支派……上那里去”（诗 122:3-4）。<br>
+From any direction, travelling to Jerusalem meant going “up.” Psalms 120–134 are called the “Songs of Ascents.” A common view is that pilgrims sang them on the way up to the feasts. “Jerusalem, that is built as a city that is compact together, where the tribes go up” (Psalm 122:3-4).
 
 ## 加利利海和死海 | The Sea of Galilee and the Dead Sea
 

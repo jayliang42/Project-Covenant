@@ -32,7 +32,7 @@ check:
       - { zh: "神不干预人间，人死了就什么都没有", en: "The gods stay aloof; death ends everything" }
       - { zh: "灵魂会轮回，在别的身体里再生", en: "Souls are reborn in other bodies" }
     answer: 1
-    explain: { zh: "伊壁鸠鲁说：“死亡对我们来说什么也不是。”所以保罗讲复活的时候，有人讥诮。", en: "Epicurus said, “Death is nothing to us.” So when Paul spoke of resurrection, some mocked." }
+    explain: { zh: "伊壁鸠鲁说：“死亡对我们来说什么也不是。”保罗却传讲复活，众人听见就有讥诮他的（徒 17:32）。", en: "Epicurus said, “Death is nothing to us.” Paul, however, preached the resurrection, and when people heard of it some mocked (Acts 17:32)." }
   - q: { zh: "保罗在亚略巴古引用的“我们也是他所生的”，出自哪里？", en: "Where does the line “we are also his offspring,” quoted by Paul on the Areopagus, come from?" }
     options:
       - { zh: "希腊诗人亚拉图的诗", en: "The poem of the Greek poet Aratus" }

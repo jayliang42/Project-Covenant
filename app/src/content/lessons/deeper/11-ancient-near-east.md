@@ -53,10 +53,34 @@ further:
     path: Bible_Timeline/史料与考古旁证索引.md
     why: { zh: "按事件查找相关的碑文、文献和考古发现。", en: "Look up inscriptions, documents, and archaeological finds by event." }
 sources:
-  - label: { zh: "埃努玛·埃利什（大英百科）", en: "Enuma elish (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Enuma-Elish"
-  - label: { zh: "汉谟拉比的“法典”（Caleb Howard，Tyndale House）", en: "The 'Law Code' of Hammurabi (Caleb Howard, Tyndale House)" }
-    url: "https://tyndale.cam.ac.uk/explore/articles/hammurabi/"
+  - label: { zh: "“提亚玛特”（Sophus Helle，Oracc 古代两河流域诸神，2019）", en: "“Tiamat” (Sophus Helle, Oracc, Ancient Mesopotamian Gods and Goddesses, 2019)" }
+    url: "https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/"
+    kind: reference
+    supports: { zh: "在《埃努玛·埃利什》里，马尔杜克杀了提亚玛特，把她劈成两半，用她的身体造了天和地", en: "In Enuma Elish Marduk kills Tiamat, splits her in two, and makes heaven and earth from her body" }
+  - label: { zh: "《吉尔伽美什史诗》第十一块泥版（Kovacs 英译，AncientTexts.org）", en: "Epic of Gilgamesh, Tablet XI (Kovacs translation, AncientTexts.org)" }
+    url: "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm"
+    kind: primary
+    supports: { zh: "诸神决定发洪水；有一个人造船活了下来，放出鸟，又献祭", en: "The gods decide on a flood; one man survives in a boat, releases birds, and sacrifices" }
+  - label: { zh: "“大洪水”（Jona Lendering，Livius）", en: "“The Great Flood” (Jona Lendering, Livius)" }
+    url: "https://www.livius.org/articles/misc/great-flood/"
+    kind: reference
+    supports: { zh: "比较《吉尔伽美什史诗》等文献和《创世记》的洪水故事", en: "Compares the flood stories in Gilgamesh and other texts with Genesis" }
+  - label: { zh: "汉谟拉比法典石碑（卢浮宫藏品页，法文）", en: "Stele of the Code of Hammurabi (Louvre collection, in French)" }
+    url: "https://collections.louvre.fr/en/ark:/53355/cl010174436"
+    kind: reference
+    supports: { zh: "汉谟拉比的年代主前 1792–1750 年；石碑现存卢浮宫", en: "Hammurabi’s dates, 1792–1750 BC; the stele is in the Louvre" }
+  - label: { zh: "《汉谟拉比法典》（L. W. King 英译，耶鲁大学 Avalon Project）", en: "The Code of Hammurabi (L. W. King translation, Avalon Project, Yale Law School)" }
+    url: "https://avalon.law.yale.edu/ancient/hamcode.asp"
+    kind: primary
+    supports: { zh: "第 251 条：已知会触人的牛触死人，主人赔半弥那；结语说立碑是为了宣告公正", en: "Law 251: the owner of a known goring ox that kills a man pays half a mina; the epilogue says the stone was set up to declare justice" }
+  - label: { zh: "“约”（Moshe Weinfeld，《犹太百科全书》，Encyclopedia.com）", en: "“Covenant” (Moshe Weinfeld, Encyclopaedia Judaica, on Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/covenant"
+    kind: reference
+    supports: { zh: "赫人条约的组成部分和圣经之约的比较；作者认为《申命记》有些地方更接近主前第一千年的条约", en: "The parts of Hittite treaties compared with biblical covenants; the author finds some features of Deuteronomy closer to first-millennium BC treaties" }
+  - label: { zh: "贝克：《摩西之约和它的环境》（Ashland Theological Journal 20，PDF）", en: "David W. Baker, “The Mosaic Covenant Against Its Environment” (Ashland Theological Journal 20, PDF)" }
+    url: "https://gospelstudies.org.uk/biblicalstudies/pdf/ashland_theological_journal/20-1_09.pdf"
+    kind: reference
+    supports: { zh: "第 10–13 页：赫人宗主条约的各部分，以及和西奈之约、《申命记》的比较", en: "pp. 10–13: the parts of Hittite suzerain treaties, compared with the Sinai covenant and Deuteronomy" }
   - label: { zh: "米沙石碑（卢浮宫藏品页）", en: "Mesha Stele (Louvre collection)" }
     url: "https://collections.louvre.fr/en/ark:/53355/cl010120339"
   - label: { zh: "米沙石碑译文（Livius）", en: "The Stela of Mesha, translation (Livius)" }
@@ -77,12 +101,12 @@ Archaeologists have found a great many texts from these lands: cuneiform on clay
 
 ## 相似和不同 | Similarities and differences
 
-- **创造**：巴比伦的创世史诗《埃努玛·埃利什》讲诸神争战，世界是从被杀的女神身体造出来的。《创世记》1 章里只有一位神，用话语造了万物。它把太阳和月亮称为“大光”“小光”（创 1:16），没有叫出它们的名字。许多学者认为，这是在提醒读者：周围民族拜的日月只是神造的东西。大英百科介绍，在《埃努玛·埃利什》里，马尔杜克杀了女神提亚玛特，把她的身体劈成两半，一半造地，一半造天。<br>
-  **Creation**: The Babylonian creation epic Enuma Elish tells of war among the gods, with the world made from the body of a slain goddess. In Genesis 1 there is one God who makes everything by his word. It calls the sun and moon “the greater light” and “the lesser light” (Genesis 1:16) without naming them. Many scholars think this tells readers that the sun and moon their neighbours worshipped are only things God made. As Britannica summarises it, in Enuma Elish Marduk kills the goddess Tiamat and splits her body in two, using one half to make the earth and the other the heavens.
+- **创造**：巴比伦的创世史诗《埃努玛·埃利什》讲诸神争战，世界是从被杀的女神身体造出来的。《创世记》1 章里只有一位神，用话语造了万物。它把太阳和月亮称为“大光”“小光”（创 1:16），没有叫出它们的名字。许多学者认为，这是在提醒读者：周围民族拜的日月只是神造的东西。在《埃努玛·埃利什》里，马尔杜克杀了女神提亚玛特，把她劈成两半，用她的身体造了天和地。<br>
+  **Creation**: The Babylonian creation epic Enuma Elish tells of war among the gods, with the world made from the body of a slain goddess. In Genesis 1 there is one God who makes everything by his word. It calls the sun and moon “the greater light” and “the lesser light” (Genesis 1:16) without naming them. Many scholars think this tells readers that the sun and moon their neighbours worshipped are only things God made. In Enuma Elish, Marduk kills the goddess Tiamat, splits her in two, and makes heaven and earth from her body.
 - **洪水**：《吉尔伽美什史诗》等文献也有大洪水和方舟的故事，细节和《创世记》有相似之处。两者的差别在于诸神发洪水的原因，以及神和人的关系。<br>
   **The flood**: The Epic of Gilgamesh and other texts also tell of a great flood and a boat, with some details similar to Genesis. They differ in why the flood came and in how God or the gods relate to people.
-- **法律**：汉谟拉比在主前 1792–1750 年统治巴比伦，刻着他法典的石碑现存卢浮宫。法典第 250–251 条和《出埃及记》21:28-29 都规定：牛触死人，要看牛主人是否早知道这牛有触人的毛病。处罚却不一样：汉谟拉比规定赔银子，出埃及记规定用石头打死牛，主人也可能被治死。旧约的律法放在神与百姓立约的框架里，开头是神的拯救；汉谟拉比的石碑则是要显明王的公正。<br>
-  **Law**: Hammurabi ruled Babylon from 1792 to 1750 BC, and the stele bearing his laws is now in the Louvre. Laws 250–251 and Exodus 21:28-29 both make the owner's liability for a goring ox depend on whether he knew it was dangerous. The penalties differ: Hammurabi requires a payment of silver, while Exodus requires the ox to be stoned, and the owner may be put to death. Old Testament law is set within God's covenant with his people and begins with God's rescue; Hammurabi's stele sets out to display the king's justice.
+- **法律**：汉谟拉比在主前 1792–1750 年统治巴比伦，刻着他法典的石碑现存卢浮宫。法典第 251 条和《出埃及记》21:28-29 都讲到一种情况：牛早就有触人的毛病，主人知道却没有防备，结果牛触死了人，主人就要负责。处罚却不一样：汉谟拉比规定主人赔半弥那的钱，《出埃及记》规定用石头打死牛，主人也可能被治死。旧约的律法放在神与百姓立约的框架里，开头是神的拯救；汉谟拉比的石碑则是要显明王的公正。<br>
+  **Law**: Hammurabi ruled Babylon from 1792 to 1750 BC, and the stele bearing his laws is now in the Louvre. Law 251 and Exodus 21:28-29 both deal with an ox already known to gore: if the owner knew and did not restrain it, and it killed someone, he was liable. The penalties differ: Hammurabi requires the owner to pay half a mina in money, while Exodus requires the ox to be stoned, and the owner may be put to death. Old Testament law is set within God's covenant with his people and begins with God's rescue; Hammurabi's stele sets out to display the king's justice.
 - **条约**：古代赫人的宗主条约常有序言、历史回顾、条款、见证和祝福咒诅。不少学者认为，西奈之约和《申命记》的结构和这类条约相似，学者对细节仍有讨论。<br>
   **Treaties**: Ancient Hittite suzerain treaties often have a preamble, a historical prologue, stipulations, witnesses, and blessings and curses. Many scholars see a similar structure in the Sinai covenant and Deuteronomy, though the details are still debated.
 
@@ -94,8 +118,8 @@ Some outside records mention people and events from the Bible. 2 Kings 18:13 say
 摩押王米沙的石碑（又称“摩押石”）在约旦的底本出土，现存卢浮宫，年代约在主前 9 世纪后期。碑文说：“暗利是以色列的王，他欺压摩押许多日子”，他的儿子继位；米沙又记载他从以色列夺回了许多土地，还提到他取了“耶和华的器皿”。列王纪下说：“摩押王米沙……每年……给以色列王进贡”，“亚哈死后，摩押王背叛以色列王”（王下 3:4-5）。<br>
 The stele of Mesha, king of Moab (also called the Moabite Stone), was found at Dhiban in Jordan and is now in the Louvre; it dates to the later ninth century BC. It says, “Omri was the king of Israel, and he oppressed Moab for many days,” and that his son succeeded him. Mesha records retaking many lands from Israel and mentions taking “the vessels of YHWH.” Second Kings says that “Mesha king of Moab ... supplied the king of Israel” with tribute, and “when Ahab was dead, the king of Moab rebelled against the king of Israel” (2 Kings 3:4-5).
 
-波斯的《居鲁士圆柱》1879 年在巴比伦出土，现存大英博物馆。它说巴比伦的神马尔杜克呼召塞鲁士（居鲁士），塞鲁士把神像和被掳的人送回原来的地方。圆柱讲的是巴比伦一带的神庙和人民，没有提到耶路撒冷和犹太人。《以斯拉记》1 章说，是“耶和华……激动波斯王塞鲁士的心”（拉 1:1），让犹太人回去建殿。许多学者认为两份文献没有直接关系，但都可能反映了波斯类似的政策。<br>
-The Persian Cyrus Cylinder was found at Babylon in 1879 and is now in the British Museum. It says that Marduk, the god of Babylon, summoned Cyrus, and that Cyrus returned divine images and deported people to their homes. It concerns Babylonian shrines and peoples and does not mention Jerusalem or the Jews. Ezra 1 says that “Yahweh stirred up the spirit of Cyrus king of Persia” (Ezra 1:1) to let the Jews go back and build the temple. Many scholars see no direct link between the two texts, though both may reflect a similar Persian policy.
+波斯的《居鲁士圆柱》1879 年在巴比伦出土，现存大英博物馆。它说巴比伦的神马尔杜克呼召塞鲁士（居鲁士），塞鲁士把神像和被掳的人送回原来的地方。圆柱讲的是巴比伦一带的神庙和人民，没有提到耶路撒冷和犹太人。《以斯拉记》1 章说，是“耶和华……激动波斯王塞鲁士的心”（拉 1:1），让犹太人回去建殿。许多学者认为两份文献没有直接关系。两者是否反映了波斯类似的政策，学者看法不一。<br>
+The Persian Cyrus Cylinder was found at Babylon in 1879 and is now in the British Museum. It says that Marduk, the god of Babylon, summoned Cyrus, and that Cyrus returned divine images and deported people to their homes. It concerns Babylonian shrines and peoples and does not mention Jerusalem or the Jews. Ezra 1 says that “Yahweh stirred up the spirit of Cyrus king of Persia” (Ezra 1:1) to let the Jews go back and build the temple. Many scholars see no direct link between the two texts. Scholars disagree about whether both reflect a similar Persian policy.
 
 ## 比较时要注意什么 | What to keep in mind when comparing
 

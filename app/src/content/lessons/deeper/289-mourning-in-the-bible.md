@@ -39,7 +39,7 @@ check:
       - { zh: "睚鲁一个人安静地坐着", en: "Jairus sitting quietly alone" }
       - { zh: "祭司在为孩子献祭", en: "Priests offering sacrifice for the child" }
     answer: 0
-    explain: { zh: "耶稣到了管会堂的家里，看见有吹手，又有许多人乱嚷（太 9:23；可 5:38）。当时的丧事常雇吹手和哭丧的人。耶稣说孩子不是死了，是睡着了，众人就嗤笑他。", en: "At the synagogue ruler's house Jesus saw flute players and a crowd making a commotion (Matthew 9:23; Mark 5:38). Funerals then often hired musicians and mourners. When Jesus said the girl was asleep, they laughed at him." }
+    explain: { zh: "耶稣到了管会堂的家里，看见有吹手，又有许多人乱嚷（太 9:23；可 5:38）。从耶利米书 9:17-18 可见，办丧事时会请善哭的妇女来领着众人哀哭。耶稣说孩子不是死了，是睡着了，众人就嗤笑他。", en: "At the synagogue ruler's house Jesus saw flute players and a crowd making a commotion (Matthew 9:23; Mark 5:38). Jeremiah 9:17-18 shows that skilled women were called in to lead the mourning. When Jesus said the girl was asleep, they laughed at him." }
 ---
 
 ## 撕裂衣服 | Tearing clothes
