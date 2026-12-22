@@ -22,13 +22,13 @@ scripture:
     text:
       zh: "因为耶和华知道义人的道路；恶人的道路却必灭亡。"
       en: "For Yahweh knows the way of the righteous, but the way of the wicked shall perish."
-before: { zh: "诗篇共 150 篇，分为五卷，是以色列人的祷告和诗歌集。第 1 篇像整本诗篇的门口，用两条路开始。全篇三段：1–3 节有福的人，4–5 节恶人，6 节总结。读的时候留意“行”“站”“坐”三个动作的变化。", en: "The Psalms, 150 in all and divided into five books, are Israel's collection of prayers and songs. Psalm 1 stands like a doorway to the whole book, opening with two ways. There are three parts: the blessed person in verses 1–3, the wicked in verses 4–5, and a summary in verse 6. Notice the progression of walking, standing and sitting in verse 1." }
+before: { zh: "诗篇共 150 篇，分为五卷，是以色列人的祷告和诗歌集。第 1 篇像整本诗篇的门口，用两条路开始。全篇三段：1–3 节有福的人，4–5 节恶人，6 节总结。读的时候留意“从”“站”“坐”三个动作的变化。", en: "The Psalms, 150 in all and divided into five books, are Israel's collection of prayers and songs. Psalm 1 stands like a doorway to the whole book, opening with two ways. There are three parts: the blessed person in verses 1–3, the wicked in verses 4–5, and a summary in verse 6. Notice the progression of walking, standing and sitting in verse 1." }
 study:
   observe:
     - { zh: "有福的人不做哪三件事（1 节）？他喜爱什么（2 节）？", en: "What three things does the blessed person avoid (verse 1)? What does he delight in (verse 2)?" }
     - { zh: "义人和恶人各像什么（3–4 节）？", en: "What are the righteous and the wicked each like (verses 3–4)?" }
   interpret:
-    - { zh: "“行”“站”“坐”的次序说明罪怎样渐渐影响人？", en: "What does the sequence walk, stand, sit suggest about how sin gradually takes hold?" }
+    - { zh: "“从”“站”“坐”的次序说明罪怎样渐渐影响人？", en: "What does the sequence walk, stand, sit suggest about how sin gradually takes hold?" }
     - { zh: "树“按时候结果子”（3 节），这说明属灵成长需要什么？", en: "The tree bears fruit “in its season” (verse 3). What does this say spiritual growth needs?" }
   apply:
     - { zh: "你“昼夜思想”神的话吗？可以从哪里开始？", en: "Do you meditate on God's word day and night? Where could you begin?" }

@@ -11,6 +11,11 @@ minutes: 7
 status: published
 review: checked
 art: river-of-life
+sources:
+  - label: { zh: "“冈比西斯二世”（Livius）", en: "“Cambyses II” (Livius)" }
+    url: "https://www.livius.org/articles/person/cambyses-ii/"
+    kind: reference
+    supports: { zh: "冈比西斯是塞鲁士的长子，在主前 525 年征服埃及", en: "Cambyses, the oldest son of Cyrus, conquered Egypt in 525 BC" }
 scripture:
   - ref: 以赛亚书 43:1-2
     refEn: Isaiah 43:1-2
@@ -37,7 +42,7 @@ study:
     - { zh: "你现在正经过什么“水”或“火”？", en: "What waters or fires are you passing through now?" }
 hard:
   q: { zh: "3–4 节说神“使埃及作你的赎价，使古实和西巴代替你”。神为了以色列牺牲别的民族，这公平吗？", en: "Verses 3–4 say God gives Egypt as Israel's ransom and Ethiopia and Seba in its place. Is it fair for God to sacrifice other nations for Israel?" }
-  a: { zh: "解经者一般认为，这是用诗意的说法表达神对以色列的珍爱，背景可能是波斯王古列后来征服埃及等地，同时释放了被掳的犹大人。这句话的重点是“因我看你为宝为尊”（4 节）。同一卷书也说神要救万民（45:22；49:6），埃及和亚述将来也要敬拜神（19:23-25）。所以这节不宜读成神轻看其他民族。读者若觉得这段难以接受，可以把它和整卷书对万民的关怀一起读。", en: "Interpreters generally see a poetic way of expressing how precious Israel is to God, perhaps against the background of Cyrus later conquering Egypt and other lands while releasing the exiles of Judah. The emphasis falls on “you have been precious and honored in my sight” (verse 4). The same book says God will save all nations (45:22; 49:6), and that Egypt and Assyria will one day worship God (19:23-25). So the verse should not be read as God despising other peoples. Readers who find it hard can read it together with the book's concern for all nations." }
+  a: { zh: "解经者一般认为，这是用诗意的说法表达神对以色列的珍爱，背景可能是波斯帝国的扩张：塞鲁士王释放了被掳的犹大人（拉 1:1-3），他的儿子冈比西斯后来征服了埃及。这句话的重点是“因我看你为宝为尊”（4 节）。同一卷书也说神要救万民（45:22；49:6），埃及和亚述将来也要敬拜神（19:23-25）。所以这节不宜读成神轻看其他民族。读者若觉得这段难以接受，可以把它和整卷书对万民的关怀一起读。", en: "Interpreters generally see a poetic way of expressing how precious Israel is to God, perhaps against the background of Persia's expansion: King Cyrus released the exiles of Judah (Ezra 1:1-3), and his son Cambyses later conquered Egypt. The emphasis falls on “you have been precious and honored in my sight” (verse 4). The same book says God will save all nations (45:22; 49:6), and that Egypt and Assyria will one day worship God (19:23-25). So the verse should not be read as God despising other peoples. Readers who find it hard can read it together with the book's concern for all nations." }
 check:
   - q: { zh: "神叫雅各不要害怕，头一个理由是什么（1 节）？", en: "What is the first reason God gives Jacob not to be afraid (verse 1)?" }
     options:
@@ -76,8 +81,8 @@ At the end of the previous chapter fire burned Israel and he did not take it to 
 
 ## 你们是我的见证（8–13 节） | You are my witnesses (verses 8–13)
 
-法庭的场面又来了。你要将有眼而瞎、有耳而聋的民都带出来（8 节）。任凭万国聚集，其中谁能将此声明，并将先前的事说给我们听呢（9 节）？列国和它们的神拿不出见证。神的见证人是谁？耶和华说，你们是我的见证，我所拣选的仆人（10 节）。出来作证的，就是上一节那群有眼而瞎、有耳而聋的民。他们算不上好的见证人，神仍旧用他们。他们要见证的是什么？神说，在他以前没有真神，在他以后也必没有，除他以外没有救主（10–11 节）。我曾指示，我曾拯救，我曾说明，并且在你们中间没有别神，所以你们是我的见证（12 节）。他们是见证，因为神在他们身上做了事，他预先说了，又救了他们。他们作见证靠的是亲身的经历，凭的并不是口才。神使他们作见证有一个目的，叫他们自己可以知道，且信服他，又明白他就是那一位（10 节）。作见证的人自己先要认识所见证的。我要行事，谁能阻止呢（13 节）？耶稣升天以前对门徒说，你们要作我的见证，直到地极（徒 1:8）。<br>
-The courtroom returns. Bring out the blind people who have eyes, and the deaf who have ears (verse 8). Let all the nations be gathered together; who among them can declare this and show us former things (verse 9)? The nations and their gods can produce no witnesses. Who are God's witnesses? “You are my witnesses,” says Yahweh, “with my servant whom I have chosen” (verse 10). Those who come forward to testify are the people of the verse before, blind though they have eyes and deaf though they have ears. They are hardly ideal witnesses, and God uses them all the same. What are they to testify? God says that before him no God was formed, neither will there be after him, and that besides him there is no savior (verses 10–11). I have declared, I have saved, and I have shown, and there was no strange god among you; therefore you are my witnesses (verse 12). They are witnesses because God has acted on them: he foretold, and he saved them. Their testimony rests on what they have lived through, with no call for eloquence. God makes them witnesses with a purpose: that they themselves may know and believe him and understand that he is the one (verse 10). A witness must first know the one he testifies to. I will work, and who can hinder it (verse 13)? Before his ascension Jesus told his disciples: you will be my witnesses, to the uttermost parts of the earth (Acts 1:8).
+法庭的场面又来了。你要将有眼而瞎、有耳而聋的民都带出来（8 节）。任凭万国聚集，其中谁能将此声明，并将先前的事说给我们听呢（9 节）？列国和它们的神拿不出见证。神的见证人是谁？耶和华说，你们是我的见证，我所拣选的仆人（10 节）。出来作证的，就是第 8 节那群有眼而瞎、有耳而聋的民。他们算不上好的见证人，神仍旧用他们。他们要见证的是什么？神说，在他以前没有真神，在他以后也必没有，除他以外没有救主（10–11 节）。我曾指示，我曾拯救，我曾说明，并且在你们中间没有别神，所以你们是我的见证（12 节）。他们是见证，因为神在他们身上做了事，他预先说了，又救了他们。他们作见证靠的是亲身的经历，凭的并不是口才。神使他们作见证有一个目的，叫他们自己可以知道，且信服他，又明白他就是那一位（10 节）。作见证的人自己先要认识所见证的。我要行事，谁能阻止呢（13 节）？耶稣升天以前对门徒说，你们要作我的见证，直到地极（徒 1:8）。<br>
+The courtroom returns. Bring out the blind people who have eyes, and the deaf who have ears (verse 8). Let all the nations be gathered together; who among them can declare this and show us former things (verse 9)? The nations and their gods can produce no witnesses. Who are God's witnesses? “You are my witnesses,” says Yahweh, “with my servant whom I have chosen” (verse 10). Those who come forward to testify are the people of verse 8, blind though they have eyes and deaf though they have ears. They are hardly ideal witnesses, and God uses them all the same. What are they to testify? God says that before him no God was formed, neither will there be after him, and that besides him there is no savior (verses 10–11). I have declared, I have saved, and I have shown, and there was no strange god among you; therefore you are my witnesses (verse 12). They are witnesses because God has acted on them: he foretold, and he saved them. Their testimony rests on what they have lived through, with no call for eloquence. God makes them witnesses with a purpose: that they themselves may know and believe him and understand that he is the one (verse 10). A witness must first know the one he testifies to. I will work, and who can hinder it (verse 13)? Before his ascension Jesus told his disciples: you will be my witnesses, to the uttermost parts of the earth (Acts 1:8).
 
 ## 我要做一件新事（14–21 节） | I will do a new thing (verses 14–21)
 
