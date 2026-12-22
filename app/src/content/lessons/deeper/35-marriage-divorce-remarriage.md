@@ -44,7 +44,7 @@ check:
       - { zh: "夫妻性格不合和经济困难", en: "Incompatibility between spouses and financial hardship" }
       - { zh: "在任何情况下都不可以解除", en: "It can be dissolved under no circumstances at all" }
     answer: 0
-    explain: { zh: "根据是马太福音 19:9 的“若不是为淫乱的缘故”和哥林多前书 7:15 的“不信的人要离去，就由他离去吧”。神召会也承认这两种理由。", en: "The grounds are “except for sexual immorality” in Matthew 19:9 and “if the unbeliever departs, let there be separation” in 1 Corinthians 7:15. The Assemblies of God also accepts these two grounds." }
+    explain: { zh: "根据是马太福音 19:9 的“若不是为淫乱的缘故”和哥林多前书 7:15 的“不信的人要离去，就由他离去吧”。神召会承认这两种理由，也加上家庭暴力。", en: "The grounds are “except for sexual immorality” in Matthew 19:9 and “if the unbeliever departs, let there be separation” in 1 Corinthians 7:15. The Assemblies of God accepts these two and adds domestic violence." }
 further:
   - label: { zh: "十诫", en: "The Ten Commandments" }
     path: Bible_Timeline/Ten_Commandments_Bilingual.md
@@ -68,7 +68,11 @@ sources:
   - label: { zh: "《当我呼求帮助》：对家庭暴力的牧养回应（美国天主教主教团）", en: "When I Call for Help: a pastoral response to domestic violence (USCCB)" }
     url: "https://www.usccb.org/topics/marriage-and-family-life-ministries/when-i-call-help-pastoral-response-domestic-violence"
     kind: primary
-    supports: { zh: "没有人必须留在虐待的婚姻里；夫妻共同辅导不合适", en: "No one is expected to stay in an abusive marriage; couple counselling is not appropriate" }
+    supports: { zh: "没有人必须留在虐待的婚姻里；夫妻共同辅导不合适；离开时的危险和安全计划", en: "No one is expected to stay in an abusive marriage; couple counselling is not appropriate; the danger of leaving and the safety plan" }
+  - label: { zh: "离开施虐的伴侣（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, U.S.)" }
+    url: "https://womenshealth.gov/relationships-and-safety/partner-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "离开以后暴力可能加重；让对方知道你的打算可能不安全", en: "Violence may get worse after leaving; it may be unsafe if the partner learns of the plan" }
   - label: { zh: "离婚与再婚（神召会，2024 年）", en: "Divorce and Remarriage (Assemblies of God, 2024)" }
     url: "https://ag.org/Beliefs/Position-Papers/Divorce-and-Remarriage"
     kind: primary
@@ -102,8 +106,8 @@ The traditions described here agree that marriage is meant to be a lifelong cove
   **Catholic**: Marriage is a sacrament, and a valid, consummated marriage cannot be dissolved by any human power. When spouses are in fact unable to live together they may separate, yet before God they remain husband and wife and may not enter a new union (Catechism 1649). Those who divorce and remarry civilly, if the first marriage was valid, are in a union the church does not recognise, and while it continues they ordinarily may not receive communion (1650). Church tribunals can examine whether a first marriage was null from the start because something required was lacking. If it is declared null, the parties may marry in the church. In 2016 Pope Francis issued Amoris laetitia, asking pastors to accompany and discern in individual cases. In May Cardinal Gerhard Müller, then prefect of the Congregation for the Doctrine of the Faith, said that the existing discipline had not been abolished. In September the bishops of Buenos Aires proposed that in limited cases such persons may receive the sacraments. Francis wrote to them approving this reading and said that there was no other interpretation.
 - **东正教**：同样认为婚姻应当终身，反对离婚。但教会出于对人灵魂的关怀，按“通融”（希腊文 oikonomia）的原则，准许离婚的人第二次、甚至第三次结婚。第二次和第三次的婚礼带有悔罪的性质，和第一次婚礼的仪式不同。<br>
   **Orthodox**: The Orthodox likewise hold that marriage should be lifelong and oppose divorce. Out of pastoral concern for souls, however, and by the principle of “economy” (Greek oikonomia), the church permits a divorced person to marry a second and even a third time. The rite for a second or third marriage has a penitential character and differs from the first.
-- **改革宗和许多新教教会**：《威斯敏斯特信条》第 24 章说，只有两种情况能解除婚姻：配偶犯奸淫，以及教会或官府都无法挽回的故意遗弃；无辜的一方可以离婚，并且可以再婚。信条也要求按公开、有秩序的程序处理，不能由当事人自己决定。其他新教教会也有承认这两种理由的，例如神召会。<br>
-  **Reformed and many Protestant churches**: Chapter 24 of the Westminster Confession says that only two things can dissolve a marriage: adultery, and wilful desertion that neither church nor civil authority can remedy. The innocent party may divorce and may remarry. The Confession also requires a public and orderly process, and the couple may not decide the matter by themselves. Other Protestant churches, such as the Assemblies of God, also accept these two grounds.
+- **改革宗和许多新教教会**：《威斯敏斯特信条》第 24 章说，只有两种情况能解除婚姻：配偶犯奸淫，以及教会或官府都无法挽回的故意遗弃；无辜的一方可以离婚，并且可以再婚。信条也要求按公开、有秩序的程序处理，不能由当事人自己决定。<br>
+  **Reformed and many Protestant churches**: Chapter 24 of the Westminster Confession says that only two things can dissolve a marriage: adultery, and wilful desertion that neither church nor civil authority can remedy. The innocent party may divorce and may remarry. The Confession also requires a public and orderly process, and the couple may not decide the matter by themselves.
 - **更严格的新教看法**：有些福音派牧者，例如约翰·派博，认为马可福音和路加福音没有例外条款，所以离婚的人在前配偶还活着的时候不应当再婚。派博注明这是他个人的看法。<br>
   **A stricter Protestant view**: Some evangelical pastors, such as John Piper, hold that since Mark and Luke contain no exception, divorced people should not remarry while a former spouse is living. Piper notes that this is his personal view.
 - **较宽的新教看法**：有些教会认为，除了奸淫和遗弃，虐待也会毁坏婚姻的盟约。神召会 2024 年的文件把家庭暴力列为可以离婚和再婚的理由。联合卫理公会说，忠于婚姻不要求人留在虐待的关系里，离婚的人也可以再婚。<br>
@@ -111,8 +115,8 @@ The traditions described here agree that marriage is meant to be a lifelong cove
 
 ## 关于家庭暴力 | On domestic violence
 
-虐待和一般的婚姻问题不同，要先顾安全。如果配偶对你或孩子有暴力、威胁或控制，你可以离开，可以寻求帮助，也可以报警。有紧急危险时，立刻联系当地的紧急服务；也可以联系当地的家庭暴力求助机构和你信任的人。不要从夫妻共同辅导开始，因为这可能让受害的人更危险。<br>
-Abuse is different from ordinary marriage problems, and safety comes first. If your spouse uses violence, threats, or control against you or your children, you may leave, seek help, and call the police. In immediate danger, contact your local emergency services at once. You can also contact a local domestic violence service and someone you trust. Do not begin with couples counselling, because it may put the victim in more danger.
+虐待和一般的婚姻问题不同，要先顾安全。如果配偶对你或孩子有暴力、威胁或控制，你可以离开，可以寻求帮助，也可以报警。有紧急危险时，立刻联系当地的紧急服务；也可以联系当地的家庭暴力求助机构和你信任的人。离开的时候可能特别危险。如果眼下没有紧急危险，先请求助机构帮你定一个安全计划，不要让对方知道你打算离开。不要从夫妻共同辅导开始，因为这可能让受害的人更危险。<br>
+Abuse is different from ordinary marriage problems, and safety comes first. If your spouse uses violence, threats, or control against you or your children, you may leave, seek help, and call the police. In immediate danger, contact your local emergency services at once. You can also contact a local domestic violence service and someone you trust. Leaving can be an especially dangerous time. If you are not in immediate danger, first ask the service to help you make a safety plan, and do not let your spouse know that you plan to leave. Do not begin with couples counselling, because it may put the victim in more danger.
 
 为了安全而分居，不是你的失败。《天主教法典》第 1153 条说，一方使配偶或儿女陷入严重的身心危险，另一方就有正当的理由离开；如果等待会有危险，可以自己先离开。美国天主教主教团也说，没有人必须留在虐待的婚姻里。<br>
 Separating for safety is not a failure on your part. Canon 1153 of the Catholic Code of Canon Law says that if one spouse puts the other or the children in grave mental or physical danger, the other has a legitimate reason to leave, and may do so on his or her own authority when waiting would be dangerous. The U.S. Catholic bishops also say that no one is expected to stay in an abusive marriage.

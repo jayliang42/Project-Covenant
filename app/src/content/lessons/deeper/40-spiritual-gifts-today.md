@@ -60,6 +60,14 @@ sources:
     url: "https://www.usccb.org/sites/default/files/flipbooks/catechism/214/index.html"
     kind: primary
     supports: { zh: "平常的和特别的神恩都为造就教会，由牧者分辨", en: "Charisms, simple or extraordinary, build up the Church and are discerned by its shepherds" }
+  - label: { zh: "圣灵（一）：Michael Harper 神父的讲座（剑桥东正教研究所，2010）", en: "The Holy Spirit 1: talk by Fr Michael Harper (Institute for Orthodox Christian Studies, Cambridge, 2010)" }
+    url: "https://www.iocs.cam.ac.uk/wp-content/uploads/Talk-6_The-Holy-Spirit.pdf"
+    kind: reference
+    supports: { zh: "圣灵的恩赐在东正教会里一直都有；圣徒生平记载医病和神迹；说方言很少见", en: "The gifts have always had a place in the Orthodox Church; saints' lives record healing and miracles; tongues seem to have been rare" }
+  - label: { zh: "灵恩恩赐（《圣安德鲁斯神学百科全书》）", en: "Charismatic Gifts (St Andrews Encyclopaedia of Theology)" }
+    url: "https://www.saet.ac.uk/Christianity/CharismaticGifts"
+    kind: reference
+    supports: { zh: "第 7.2 节：东正教历来接受灵恩恩赐，说方言是例外", en: "Section 7.2: Orthodoxy has historically accepted the charismatic gifts, with tongues as the exception" }
   - label: { zh: "东正教会和说方言的恩赐（圣安得烈希腊正教堂，印第安纳州）", en: "The Orthodox Church and the Gift of Tongues (St. Andrew Greek Orthodox Church, Indiana)" }
     url: "https://saintandrewgoc.org/blog/2014/6/20/the-orthodox-church-and-the-gift-of-tongues.html"
     kind: reference
@@ -79,8 +87,8 @@ sources:
 保罗在林前 12–14 章、罗马书 12 章和以弗所书 4 章列了许多恩赐，有教导、劝勉、帮助、治理、施舍，也有说方言、翻方言、预言、医病和行异能。他说：“圣灵显在各人身上，是叫人得益处”（林前 12:7），又说：“你们要追求爱，也要切慕属灵的恩赐”（林前 14:1）。<br>
 In 1 Corinthians 12–14, Romans 12, and Ephesians 4, Paul lists many gifts: teaching, encouraging, helping, leading, and giving, as well as tongues, interpretation, prophecy, healing, and miracles. He says, “to each one is given the manifestation of the Spirit for the profit of all” (1 Corinthians 12:7), and “Follow after love and earnestly desire spiritual gifts” (1 Corinthians 14:1).
 
-教导、帮助这类恩赐今天继续，这一点没有争议。争议在于方言、预言、医病这些带神迹性质的恩赐。本课介绍的是新教内部的讨论。天主教教导，圣灵今天仍赐下平常的和特别的神恩，由教会的牧者分辨；一位东正教作者说，医病和预言的恩赐在每一代的圣徒中都有。<br>
-No one disputes that gifts such as teaching and helping continue today. The debate concerns the gifts of a miraculous kind: tongues, prophecy, and healing. This lesson describes a discussion among Protestants. Catholics teach that the Spirit still gives both simple and extraordinary charisms, which the Church's pastors discern, and an Orthodox writer says that gifts such as healing and prophecy are found among the saints in every generation.
+教导、帮助这类恩赐今天继续，这一点没有争议。争议在于方言、预言、医病这些带神迹性质的恩赐。本课介绍的是新教内部的讨论。天主教教导，圣灵今天仍赐下平常的和特别的神恩，由教会的牧者分辨；东正教作者说，医病和神迹等恩赐在教会里一直都有，圣徒的生平里有这样的记载，说方言则很少见。<br>
+No one disputes that gifts such as teaching and helping continue today. The debate concerns the gifts of a miraculous kind: tongues, prophecy, and healing. This lesson describes a discussion among Protestants. Catholics teach that the Spirit still gives both simple and extraordinary charisms, which the Church's pastors discern, and Orthodox writers say that gifts such as healing and miracles have always had a place in the Church, as the lives of the saints record, while speaking in tongues has been rare.
 
 ## 停止论 | Cessationism
 

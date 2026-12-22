@@ -75,8 +75,8 @@ As the Lausanne Theology Working Group describes it, the prosperity gospel teach
 
 ## 来历 | Origins
 
-成功神学起源于美国。《当代美国宗教》百科的“信心话语运动”条目说，布道人肯扬（E. W. Kenyon，1867–1948）最早写出这一运动的教导，哈金（Kenneth Hagin）后来通过书、录音和广播把它传开。运动的一个中心做法是“积极宣告”，就是只想、只说肯定的话，来得到想要的结果。有些学者认为肯扬受了“新思想运动”的影响，这一点还有争论。布道家奥若·罗伯茨（Oral Roberts）提倡“种子信心”，教导人说，捐钱给他的事工是撒下种子，今生就会得到属灵和物质上的丰富回报。成功神学后来传到非洲、亚洲和拉丁美洲。<br>
-The prosperity gospel began in the United States. The entry on the Word of Faith movement in the encyclopedia Contemporary American Religion says that the evangelist E. W. Kenyon (1867–1948) first wrote down the movement's teachings, and that Kenneth Hagin later spread them through books, tapes, and broadcasts. A central practice is “positive confession”: thinking and speaking only in positive terms to obtain a desired result. Some scholars think New Thought influenced Kenyon, but this is debated. The evangelist Oral Roberts promoted “seed faith,” teaching that money given to his ministry was a seed that would bring a rich spiritual and material return in this life. The prosperity gospel later spread to Africa, Asia, and Latin America.
+成功神学起源于美国。《当代美国宗教》百科的“信心话语运动”条目说，布道人肯扬（E. W. Kenyon，1867–1948）最早写出这一运动的教导，哈金（Kenneth Hagin）后来通过书、录音和广播把它传开。运动的一个中心做法是“积极宣告”，就是只想、只说肯定的话，来得到想要的结果。肯扬受了“新思想运动”多大的影响，基督徒中间有争论。布道家奥若·罗伯茨（Oral Roberts）提倡“种子信心”，教导人说，捐钱给他的事工是撒下种子，今生就会得到属灵和物质上的丰富回报。成功神学后来传到非洲、亚洲和拉丁美洲。<br>
+The prosperity gospel began in the United States. The entry on the Word of Faith movement in the encyclopedia Contemporary American Religion says that the evangelist E. W. Kenyon (1867–1948) first wrote down the movement's teachings, and that Kenneth Hagin later spread them through books, tapes, and broadcasts. A central practice is “positive confession”: thinking and speaking only in positive terms to obtain a desired result. Christians disagree about how much New Thought influenced Kenyon. The evangelist Oral Roberts promoted “seed faith,” teaching that money given to his ministry was a seed that would bring a rich spiritual and material return in this life. The prosperity gospel later spread to Africa, Asia, and Latin America.
 
 皮尤研究中心 2006 年对 10 个国家的调查发现，其中 9 个国家的多数五旬节派信徒同意“神会赐物质上的富足给所有信心够大的信徒”。<br>
 A 2006 Pew Research Center survey of ten countries found that in nine of them most Pentecostals agreed that God will grant material prosperity to all believers who have enough faith.
@@ -107,6 +107,9 @@ In 2008 and 2009 the Africa chapter of the Lausanne Theology Working Group met i
   Paul learned to be content in both want and plenty (Philippians 4:11-12). Hebrews 11 lists many people of faith who were “destitute, afflicted, ill-treated” (Hebrews 11:37).
 - 福音的中心是基督“本来富足，却为你们成了贫穷，叫你们因他的贫穷，可以成为富足”（林后 8:9）。<br>
   At the centre of the gospel is Christ, who “though he was rich, yet for your sakes he became poor, that you through his poverty might become rich” (2 Corinthians 8:9).
+
+生病时看医生、按医嘱吃药，不表示信心不足。如果有人催你把生活需要的钱奉献出去，你可以拒绝。<br>
+Seeing a doctor and taking prescribed medicine do not show a lack of faith. If someone presses you to give money you need to live on, you may refuse.
 
 “刚开始信”路径里“金钱和奉献”一课，讲了各传统对十一奉献的不同看法。<br>
 The lesson on money and giving in the New Believer path introduces the traditions' different views on the tithe.

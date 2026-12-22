@@ -45,6 +45,10 @@ sources:
     url: "https://www.vatican.va/archive/ENG0015/__P8B.HTM"
     kind: primary
     supports: { zh: "赌博和打赌本身并不违反公义，但不可让人失去养活自己和别人所需的", en: "Games of chance and wagers are not in themselves contrary to justice, but become wrong when they deprive someone of what is needed" }
+  - label: { zh: "联合卫理公会怎样看赌博", en: "What does the UMC say about gambling?" }
+    url: "https://www.umc.org/content/ask-the-umc-what-is-the-united-methodist-position-on-gambling"
+    kind: primary
+    supports: { zh: "联合卫理公会反对各种赌博", en: "The United Methodist Church opposes all forms of gambling" }
   - label: { zh: "基督教对赌博的看法（维基百科）", en: "Christian views on gambling (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Christian_views_on_gambling"
 ---
@@ -72,18 +76,18 @@ Although Scripture does not name it, it gives several relevant principles:
 
 ## 各教会的看法 | How churches view it
 
-- **完全反对**：卫理宗传统的许多教会、救世军、拿撒勒人会、美南浸信会、神召会等，都反对赌博。卫理宗认为它是“以贪心为食的罪”。<br>
-  **Opposed altogether**: many churches in the Methodist tradition, the Salvation Army, the Church of the Nazarene, the Southern Baptist Convention, the Assemblies of God, and others oppose gambling. Methodists see it as “a sin that feeds on greed.”
-- **有条件地容许**：天主教认为，只要公平，赌博本身在道德上不一定有问题；条件是赌的人输得起、有节制、只是为了娱乐而不是为了赚钱。同时，天主教的主教们一般反对开设赌场，因为它容易使人上瘾，也伤害穷人。<br>
-  **Permitted under conditions**: the Catholic Church sees no moral impediment to gambling as long as it is fair, provided the gambler can afford to lose, stops at a limit, and plays for entertainment rather than gain. At the same time, Catholic bishops have generally opposed casino gambling because it tempts people into addiction and harms the poor.
+- **完全反对**：卫理宗传统的许多教会、救世军、拿撒勒人会、美南浸信会、神召会等，都反对赌博。联合卫理公会说，赌博危害社会，基督徒应当远离，并且帮助受害的人。<br>
+  **Opposed altogether**: many churches in the Methodist tradition, the Salvation Army, the Church of the Nazarene, the Southern Baptist Convention, the Assemblies of God, and others oppose gambling. The United Methodist Church says that gambling harms society, and that Christians should abstain from it and help those it hurts.
+- **有条件地容许**：《天主教教理》第 2413 条说，赌博本身并不违反公义。如果使人失去养活自己和别人所需的，就不可接受。它也警告，嗜赌会使人受奴役，不公平的赌注和作弊是严重的事，除非造成的损害很轻微。<br>
+  **Permitted under conditions**: paragraph 2413 of the Catholic Catechism says that games of chance are not in themselves against justice. They become unacceptable when they deprive someone of what they need for themselves and others. It also warns that a passion for gambling can enslave, and that unfair wagers and cheating are grave matters unless the harm done is very slight.
 
 两种看法都同意：贪心、上瘾、拿家人生活需要的钱去赌，都是错的。<br>
 Both views agree that greed, addiction, and gambling away what one's family needs to live are wrong.
 
 ## 如果已经陷进去了 | If you are already caught
 
-赌博很容易让人上瘾，也会带来债务、谎言和家庭破裂。如果你或身边的人已经控制不住，要尽早告诉一个信任的人，也可以寻求专业的戒赌辅导或相关的帮助机构。神说：“我总不撇下你，也不丢弃你”（来 13:5）。<br>
-Gambling easily becomes addictive and can bring debt, lies, and broken families. If you or someone near you can no longer control it, tell someone you trust as soon as possible, and seek professional gambling counselling or a support service. God says, “I will in no way leave you, neither will I in any way forsake you” (Hebrews 13:5).
+赌博很容易让人上瘾，也会带来债务、谎言和家庭破裂。如果你或身边的人已经控制不住，要尽早告诉一个信任的人，也可以寻求专业的戒赌辅导或相关的帮助机构。如果你有伤害自己的念头，请立刻联系当地的紧急服务。神说：“我总不撇下你，也不丢弃你”（来 13:5）。<br>
+Gambling easily becomes addictive and can bring debt, lies, and broken families. If you or someone near you can no longer control it, tell someone you trust as soon as possible, and seek professional gambling counselling or a support service. If you are thinking of harming yourself, contact your local emergency services at once. God says, “I will in no way leave you, neither will I in any way forsake you” (Hebrews 13:5).
 
 “借钱、欠债和利息：圣经怎样说”一课讲借贷，“知足：不再和别人比”一课讲知足，“算命、风水和运气：信徒怎样看”一课讲运气。<br>
 The lesson on borrowing and debt covers lending, the lesson on contentment discusses being content, and the lesson on fortune-telling and luck discusses luck.

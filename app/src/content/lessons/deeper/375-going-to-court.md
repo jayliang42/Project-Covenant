@@ -45,6 +45,10 @@ sources:
     url: "https://www.churchofengland.org/node/42392/printable/print"
     kind: primary
     supports: { zh: "第 3.4 节：有立刻的危险要打紧急电话；不要劝人和好，也不要提供调解", en: "Section 3.4: call the emergency number in immediate danger; do not encourage reconciliation or offer mediation" }
+  - label: { zh: "我认识的人正受虐待，该不该报警？（美国全国家庭暴力热线）", en: "Someone I Know Is Being Abused. Should I Call the Police? (National Domestic Violence Hotline, US)" }
+    url: "https://www.thehotline.org/resources/someone-i-know-is-being-abused-should-i-call-the-police/"
+    kind: reference
+    supports: { zh: "旁人要尊重受害人的意愿；有立刻的危险时例外", en: "Others should respect the survivor's wishes, except in immediate danger" }
 ---
 
 ## 神看重公正的审判 | God values just judgment
@@ -79,8 +83,8 @@ When Paul had been tied up to be flogged, he asked the centurion, “Is it lawfu
 
 ## 犯罪和伤害要报告 | Crime and abuse must be reported
 
-哥林多前书 6 章讲的是信徒之间的民事纠纷，不是犯罪。遇到暴力、性侵、虐待儿童或其他犯罪，不应当只在教会内部处理，应当报告警方或有关机构，保护受害的人。罗马书说，掌权的是“伸冤的，刑罚那作恶的”（罗 13:4）。如果有立刻的危险，请先打当地的紧急电话。如果你或你认识的人正受到伤害，请告诉信任的人，并寻求有关机构的帮助。“保护孩子和弱势的人：让教会成为安全的地方”一课讲了这件事。<br>
-1 Corinthians 6 deals with civil disputes between believers, not crimes. Violence, sexual assault, child abuse, and other crimes should not be handled only inside the church; they should be reported to the police or the proper authorities, to protect those who are harmed. Romans says the authority is “an avenger for wrath to him who does evil” (Romans 13:4). If there is immediate danger, call your local emergency number first. If you or someone you know is being harmed, please tell someone you trust and seek help from the proper authorities. The lesson on keeping children and vulnerable people safe discusses this.
+哥林多前书 6 章讲的是信徒之间的民事纠纷，不是犯罪。遇到暴力、性侵、虐待儿童或其他犯罪，不应当只在教会内部处理，应当报告警方或有关机构，保护受害的人。如果受害的是能自己作决定的成年人，旁人要先问他的意思，陪他寻求专业帮助；有立刻的危险时例外。如果受害的是孩子，或者是不能保护自己的成年人，就要报告有关机构。罗马书说，掌权的是“伸冤的，刑罚那作恶的”（罗 13:4）。如果有立刻的危险，请先打当地的紧急电话。如果你或你认识的人正受到伤害，请告诉信任的人，并寻求有关机构的帮助。“保护孩子和弱势的人：让教会成为安全的地方”一课讲了这件事。<br>
+1 Corinthians 6 deals with civil disputes between believers, not crimes. Violence, sexual assault, child abuse, and other crimes should not be handled only inside the church; they should be reported to the police or the proper authorities, to protect those who are harmed. If the person harmed is an adult who can make their own decisions, others should first ask what they want and help them reach specialist support, except in immediate danger. If the person is a child, or an adult who cannot protect themselves, report it to the proper authorities. Romans says the authority is “an avenger for wrath to him who does evil” (Romans 13:4). If there is immediate danger, call your local emergency number first. If you or someone you know is being harmed, please tell someone you trust and seek help from the proper authorities. The lesson on keeping children and vulnerable people safe discusses this.
 
 ## 先求和好 | Seek reconciliation first
 

@@ -55,7 +55,7 @@ The prophet Jeremiah says, “Woe to him who builds his house by unrighteousness
 ## 作主人的也有一位主 | Masters have a Master too
 
 保罗写信给有奴仆的信徒：“你们作主人的，要公公平平地待仆人，因为知道你们也有一位主在天上。”（西 4:1）。他也说：“不要威吓他们。因为知道，他们和你们同有一位主在天上；他并不偏待人。”（弗 6:9）。古代罗马的奴隶制度和今天的雇佣关系很不一样；圣经怎样看奴隶制，是另一个需要仔细讨论的问题。但保罗这里的原则今天仍然适用：有权管理别人的人，要记得自己也要向神交账。“圣经支持奴隶制吗？”一课谈了奴隶制的问题。<br>
-Paul wrote to believers who had servants: “Masters, give to your servants that which is just and equal, knowing that you also have a Master in heaven” (Colossians 4:1). He also said, “give up threatening, knowing that he who is both their Master and yours is in heaven, and there is no partiality with him” (Ephesians 6:9). Slavery in the Roman world was quite different from employment today, and how the Bible views slavery is a separate question that needs careful discussion. Yet the principle Paul gives here still applies: those who have authority over others must remember that they too will give account to God. The lesson on the Bible and slavery discusses that question.
+Paul wrote to believers who had slaves (the WEB says “servants”): “Masters, give to your servants that which is just and equal, knowing that you also have a Master in heaven” (Colossians 4:1). He also said, “give up threatening, knowing that he who is both their Master and yours is in heaven, and there is no partiality with him” (Ephesians 6:9). Slavery in the Roman world was quite different from employment today, and how the Bible views slavery is a separate question that needs careful discussion. Yet the principle Paul gives here still applies: those who have authority over others must remember that they too will give account to God. The lesson on the Bible and slavery discusses that question.
 
 ## 从心里做工 | Working from the heart
 

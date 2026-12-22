@@ -56,6 +56,10 @@ sources:
     supports: { zh: "第 2181 条：参与弥撒的义务和例外；第 2185 条：主日的休息", en: "Paragraph 2181: the Mass obligation and its exceptions; paragraph 2185: Sunday rest" }
   - label: { zh: "基督复临安息日会基本信仰第 20 条：安息日", en: "Seventh-day Adventist Fundamental Belief 20: The Sabbath" }
     url: "https://www.adventist.org/the-sabbath/"
+  - label: { zh: "安息日对基督徒还有约束力吗？访问 Thomas Schreiner（福音联盟）", en: "Is the Sabbath Still Required for Christians? Thomas Schreiner (The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/blogs/justin-taylor/schreiner-qa-is-the-sabbath-still-required-for-christians/"
+    kind: reference
+    supports: { zh: "安息日在基督里成全，不再约束信徒；定期休息仍是明智的", en: "The Sabbath is fulfilled in Christ and no longer binding; regular rest is still wise" }
 ---
 
 ## 旧约的安息日 | The Sabbath in the Old Testament

@@ -53,6 +53,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Christian_views_on_lying"
     kind: reference
     supports: { zh: "朋霍费尔认为两种选择都有罪责", en: "Bonhoeffer's view that either choice brings guilt" }
+  - label: { zh: "朋霍费尔论说谎、罪责和责任（《哈佛神学评论》2019 年，摘要）", en: "Interpreting Bonhoeffer's Ethics of Lying, Guilt, and Responsibility (Harvard Theological Review, 2019, abstract)" }
+    url: "https://www.cambridge.org/core/journals/harvard-theological-review/article/three-rival-versions-of-moral-reasoning-interpreting-bonhoeffers-ethics-of-lying-guilt-and-responsibility/F6700E04C1D59C4E0114E6FA4C766814"
+    kind: reference
+    supports: { zh: "他后来修改了主动承担罪责的想法", en: "He later revised the idea of taking on guilt" }
 ---
 
 ## 圣经看重诚实 | Scripture values truthfulness
@@ -75,10 +79,10 @@ Christians read these cases in different ways:
 
 - 有人认为说谎在任何情况下都是错的，例如奥古斯丁和阿奎那。阿奎那说，收生婆得赏赐是因为她们敬畏神，她们说的谎没有功劳。他也说，可以谨慎地不把真相说出来。<br>
   Some, such as Augustine and Thomas Aquinas, hold that lying is wrong in every case. Aquinas says that the midwives were rewarded because they feared God, and that their lie earned no merit. He also says that a person may prudently keep the truth back.
-- 有人认为，为了保护生命，有时可以说不实的话，古代教会的卡西安就容许这样做。近代的格劳秀斯认为，对没有权利知道真相的人说不实的话，不算说谎。<br>
-  Others hold that an untruth may sometimes be told to protect life. John Cassian in the early church allowed this. Later, Hugo Grotius argued that a false statement to someone who has no right to the truth does not count as a lie.
-- 也有人认为，这样的处境里怎样选都有亏欠。朋霍费尔认为，为了救朋友可以对凶手说谎，但说谎的人仍然担了罪责，需要倚靠神的恩典。<br>
-  Still others see guilt in either choice. Dietrich Bonhoeffer held that it was right to lie to a murderer to save a friend, yet that the one who lied still bore guilt and needs God's grace.
+- 有人认为，为了正当的缘故，例如保护生命，有时可以说不实的话。古代教会的卡西安容许为正当的缘故说谎。近代的格劳秀斯认为，对没有权利知道真相的人说不实的话，不算说谎。<br>
+  Others hold that an untruth may sometimes be told for a good cause, such as protecting life. John Cassian in the early church allowed lying for a good cause. Later, Hugo Grotius argued that a false statement to someone who has no right to the truth does not count as a lie.
+- 也有人认为，这样的处境里怎样选都有亏欠。朋霍费尔在一部著作里认为，为了救朋友可以对凶手说谎，但说谎的人仍然担了罪责。他后来的文字对这个想法有所修改。<br>
+  Still others see guilt in either choice. In one of his works Dietrich Bonhoeffer held that it was right to lie to a murderer to save a friend, yet that the one who lied still bore guilt. He revised this idea in later writing.
 
 这些讨论涉及的多是极端的处境，例如要保护人的性命。它们并没有给日常的方便、面子或利益开绿灯。<br>
 These discussions mostly concern extreme situations, such as protecting human life. They give no permission for everyday lies told for convenience, face, or gain.

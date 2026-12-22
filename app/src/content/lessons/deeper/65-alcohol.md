@@ -65,7 +65,7 @@ sources:
 圣经对酒有正面的说法：神赐“酒能悦人心，得油能润人面，得粮能养人心”（诗 104:15）。耶稣在迦拿的婚宴上把水变成酒，管筵席的说“你倒把好酒留到如今”（约 2:10）。保罗劝提摩太“可以稍微用点酒”，因为他胃口不好（提前 5:23）。耶稣设立圣餐时说到“这葡萄汁”（太 26:29）。<br>
 The Bible speaks of wine positively: God gives “wine that makes the heart of man glad, oil to make his face to shine, and bread that strengthens man's heart” (Psalm 104:15). At the wedding in Cana Jesus turned water into wine, and the master of the feast said, “You have kept the good wine until now” (John 2:10). Paul advises Timothy to “use a little wine” for his stomach (1 Timothy 5:23). When Jesus instituted the Lord's Supper he spoke of “this fruit of the vine” (Matthew 26:29).
 
-圣经也严厉警告：“酒能使人亵慢，浓酒使人喧嚷；凡因酒错误的，就无智慧”（箴 20:1）。箴言 23 章描写醉酒的人“谁有祸患？谁有忧愁？……就是那流连饮酒、常去寻找调和酒的人”（箴 23:29-30）。保罗说：“不要醉酒，酒能使人放荡；乃要被圣灵充满”（弗 5:18）。作监督的要“不因酒滋事”（提前 3:3）。这里两种译本的译法不同：和合本说的是因酒惹事，英文 WEB 译本的意思是不好喝酒。<br>
+圣经也严厉警告：“酒能使人亵慢，浓酒使人喧嚷；凡因酒错误的，就无智慧”（箴 20:1）。箴言 23 章描写醉酒的人“谁有祸患？谁有忧愁？……就是那流连饮酒、常去寻找调和酒的人”（箴 23:29-30）。保罗说：“不要醉酒，酒能使人放荡；乃要被圣灵充满”（弗 5:18）。作监督的要“不因酒滋事”（提前 3:3）。这里两种译本的译法不同：和合本说的是因酒惹事，英文 WEB 译本说的是不作喝酒的人。<br>
 The Bible also warns sternly: “Wine is a mocker and beer is a brawler. Whoever is led astray by them is not wise” (Proverbs 20:1). Proverbs 23 asks, “Who has woe? Who has sorrow?... Those who stay long at the wine” (Proverbs 23:29-30). Paul says, “Don't be drunken with wine, in which is dissipation, but be filled with the Spirit” (Ephesians 5:18). An overseer must be “not a drinker” (1 Timothy 3:3). The two translations used here differ: the Chinese Union Version speaks of causing trouble through wine, and the English WEB of not being a drinker.
 
 ## 两种立场 | Two positions
@@ -80,8 +80,8 @@ The Bible also warns sternly: “Wine is a mocker and beer is a brawler. Whoever
 
 - **不可醉酒。**<br>
   **Do not get drunk.**
-- **不受辖制**：“凡事我都可行，但不都有益处……无论哪一件，我总不受它的辖制”（林前 6:12）。有酗酒问题或家族里有这方面问题的人，完全不喝是明智的，也应当寻求专业的帮助。**长期大量喝酒的人，停酒之前要先看医生，因为突然停酒可能有危险**。停酒后如果发抖得厉害、神志不清或抽搐，请马上打当地的急救电话。<br>
-  **Do not be mastered**: “All things are lawful for me, but not all things are expedient... I will not be brought under the power of anything” (1 Corinthians 6:12). For anyone with a drinking problem, or with such problems in the family, abstaining completely is wise, and so is seeking professional help. **Anyone who has drunk heavily for a long time should see a doctor before stopping, because sudden withdrawal can be dangerous.** If severe shaking, confusion, or a seizure follows, call your local emergency number at once.
+- **不受辖制**：“凡事我都可行，但不都有益处……无论哪一件，我总不受它的辖制”（林前 6:12）。有酗酒问题或家族里有这方面问题的人，完全不喝是明智的。自己有酗酒问题的人，也应当寻求专业的帮助。**长期大量喝酒的人，停酒之前要先看医生，因为突然停酒可能有危险**。停酒后如果发抖得厉害、神志不清、看见或听见不存在的东西，或者抽搐，请马上打当地的急救电话。<br>
+  **Do not be mastered**: “All things are lawful for me, but not all things are expedient... I will not be brought under the power of anything” (1 Corinthians 6:12). For anyone with a drinking problem, or with such problems in the family, abstaining completely is wise. Anyone with a drinking problem should also seek professional help. **Anyone who has drunk heavily for a long time should see a doctor before stopping, because sudden withdrawal can be dangerous.** If severe shaking, confusion, seeing or hearing things that are not there, or a seizure follows, call your local emergency number at once.
 - **为别人着想**：在可能叫别人跌倒的场合，宁可不喝（罗 14:21）。<br>
   **Consider others**: Where drinking might cause someone else to stumble, it is better not to (Romans 14:21).
 - **遵守法律**：例如饮酒的法定年龄、不酒后驾车。<br>
