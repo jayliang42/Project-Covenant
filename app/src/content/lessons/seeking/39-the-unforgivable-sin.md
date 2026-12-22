@@ -61,8 +61,8 @@ sources:
 耶稣赶鬼、治病，“从耶路撒冷下来的文士说：他是被别西卜附着；又说：他是靠着鬼王赶鬼”（可 3:22）。耶稣回答：“世人一切的罪和一切亵渎的话都可得赦免；凡亵渎圣灵的，却永不得赦免。”马可特别说明：“这话是因为他们说：他是被污鬼附着的”（可 3:28-30）。<br>
 Jesus was casting out demons and healing, and “the scribes who came down from Jerusalem said, ‘He has Beelzebul,’ and, ‘By the prince of the demons he casts out the demons’” (Mark 3:22). Jesus answered, “all sins of the descendants of man will be forgiven, including their blasphemies ... but whoever may blaspheme against the Holy Spirit never has forgiveness.” Mark explains: “because they said, ‘He has an unclean spirit’” (Mark 3:28-30).
 
-这些文士亲眼看见圣灵借着耶稣做的事，却说这是魔鬼的工作。马太福音还记载，耶稣说：“凡说话干犯人子的，还可得赦免；惟独说话干犯圣灵的，今世来世总不得赦免”（太 12:32）。<br>
-These scribes saw with their own eyes what the Spirit was doing through Jesus and called it the work of the devil. Matthew also records Jesus saying, “Whoever speaks a word against the Son of Man, it will be forgiven him; but whoever speaks against the Holy Spirit, it will not be forgiven him, neither in this age, nor in that which is to come” (Matthew 12:32).
+这些文士知道耶稣赶鬼的事，却说这是魔鬼的工作。马太福音还记载，耶稣说：“凡说话干犯人子的，还可得赦免；惟独说话干犯圣灵的，今世来世总不得赦免”（太 12:32）。<br>
+These scribes knew that Jesus was driving out demons, and they called it the work of the devil. Matthew also records Jesus saying, “Whoever speaks a word against the Son of Man, it will be forgiven him; but whoever speaks against the Holy Spirit, it will not be forgiven him, neither in this age, nor in that which is to come” (Matthew 12:32).
 
 ## 教会历史上的几种理解 | Understandings in church history
 

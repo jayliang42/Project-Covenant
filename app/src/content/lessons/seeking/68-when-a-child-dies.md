@@ -51,8 +51,8 @@ check:
 
 ## 先说给正在哀伤的人 | First, to those who are grieving
 
-如果你正在为失去的孩子哭泣，你的痛是真实的。马太福音引用耶利米的话：“是拉结哭她儿女，不肯受安慰，因为他们都不在了。”（太 2:18）。圣经没有要人马上止住眼泪。请让信任的人陪伴你，不要一个人承受；如果哀伤让你长时间无法生活，也请寻求专业的帮助。“失去亲人的时候”一课可以陪你走一段路。<br>
-If you are weeping for a child you have lost, your pain is real. Matthew quotes Jeremiah: “Rachel weeping for her children; she wouldn’t be comforted, because they are no more” (Matthew 2:18). Scripture does not ask people to stop their tears at once. Please let people you trust walk with you, and do not carry this alone; if grief keeps you from functioning for a long time, please seek professional help as well. The lesson on grief can walk with you for a while.
+如果你正在为失去的孩子哭泣，你的痛是真实的。马太福音引用耶利米的话：“是拉结哭她儿女，不肯受安慰，因为他们都不在了。”（太 2:18）。圣经没有要人马上止住眼泪。请让信任的人陪伴你，不要一个人承受；如果哀伤让你长时间无法生活，也请寻求专业的帮助。如果你有伤害自己的念头，请马上联系当地的紧急服务或危机热线。“失去亲人的时候”一课可以陪你走一段路。<br>
+If you are weeping for a child you have lost, your pain is real. Matthew quotes Jeremiah: “Rachel weeping for her children; she wouldn’t be comforted, because they are no more” (Matthew 2:18). Scripture does not ask people to stop their tears at once. Please let people you trust walk with you, and do not carry this alone; if grief keeps you from functioning for a long time, please seek professional help as well. If you have thoughts of harming yourself, contact your local emergency services or a crisis line right away. The lesson on grief can walk with you for a while.
 
 ## 圣经告诉我们神是怎样的神 | What Scripture tells us about God
 

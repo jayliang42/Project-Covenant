@@ -42,7 +42,7 @@ check:
       - { zh: "人其实没有任何选择的自由", en: "People have no choice" }
       - { zh: "神预先知道，不等于神使人去做", en: "God foreknowing does not mean God causing" }
     answer: 2
-    explain: { zh: "斯坦福哲学百科介绍奥古斯丁的看法：神的预知不是所预知之事的原因。", en: "The Stanford Encyclopedia of Philosophy presents Augustine's view that God's foreknowledge does not cause the foreknown act." }
+    explain: { zh: "斯坦福哲学百科引奥古斯丁的话说，人犯罪并不是因为神预先知道他会犯罪，神的预知没有强迫将来的事发生。", en: "The Stanford Encyclopedia of Philosophy cites Augustine as saying that a person does not sin because God foreknew it, and that God's foreknowledge does not force the future to happen." }
   - q: { zh: "波爱修怎样回答这个问题？", en: "How did Boethius answer this question?" }
     options:
       - { zh: "神不在时间之中，在永恒里一同看见一切", en: "God is outside time and sees past, present and future together in eternity" }
@@ -73,8 +73,8 @@ Scripture affirms both sides without offering a philosophical explanation. The a
 斯坦福哲学百科的“预知与自由意志”条目介绍了以下几种回答：<br>
 The Stanford Encyclopedia of Philosophy entry “Foreknowledge and Free Will” introduces these answers:
 
-- **奥古斯丁**：神的预知不是所预知之事的原因。神知道你会做什么，并不等于神使你去做。<br>
-  **Augustine**: God's foreknowledge does not cause what is foreknown. That God knows what you will do does not mean that God makes you do it.
+- **奥古斯丁**：人犯罪，并不是因为神预先知道他会犯罪；神的预知没有强迫将来的事发生。神知道你会做什么，并不等于神使你去做。<br>
+  **Augustine**: A person does not sin because God foreknew it, and God's foreknowledge does not force the future to happen. That God knows what you will do does not mean that God makes you do it.
 - **波爱修（Boethius）**：神不在时间之中。对神来说，没有“昨天已经知道”这回事，他在永恒里一同看见过去、现在和将来。批评者认为，这样的说法仍然可以构造出类似的难题。<br>
   **Boethius**: God is not in time. There is no “God already knew yesterday”; in eternity God sees past, present, and future together. Critics argue that a parallel version of the problem can still be built.
 - **奥卡姆（Ockham）**：神过去对将来的认识，部分是关于将来的事实，所以它不像一般的过去那样已经“定死”。批评者认为这个区分缺少独立的理由。<br>

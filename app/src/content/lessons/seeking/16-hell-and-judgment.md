@@ -31,7 +31,7 @@ reflect:
   - { zh: "想一件你认为绝对不该被放过的恶事。你希望有一位公义的审判者吗？", en: "Think of one evil you believe must never be let off. Do you want there to be a just judge?" }
   - { zh: "彼得后书 3:9 说神“不愿有一人沉沦”。这句话怎样影响你对审判的理解？", en: "2 Peter 3:9 says God is “not wishing that anyone should perish.” How does that shape your understanding of judgment?" }
 check:
-  - q: { zh: "新约里谈地狱谈得最多的是谁？", en: "Who in the New Testament speaks most about hell?" }
+  - q: { zh: "福音书里关于地狱的话，大部分是谁说的？", en: "Who says most of what the Gospels say about hell?" }
     options:
       - { zh: "保罗", en: "Paul" }
       - { zh: "耶稣", en: "Jesus" }
@@ -68,6 +68,9 @@ sources:
     url: "https://www.christianitytoday.com/2000/04/unless-jesus-says-otherwise-hell-exists-asserts-evangelical"
   - label: { zh: "基督复临安息日会基本信仰第 26 条：死亡与复活", en: "Seventh-day Adventist Fundamental Belief 26: Death and Resurrection" }
     url: "https://ssnet.org/about-us/fundamental-beliefs-seventh-day-adventists/death-and-resurrection/"
+  - label: { zh: "基督复临安息日会基本信仰第 27 条：千禧年与罪的终结", en: "Seventh-day Adventist Fundamental Belief 27: The Millennium and the End of Sin" }
+    url: "https://www.nadadventist.org/beliefs/the-millennium-and-the-end-of-sin/"
+    kind: primary
   - label: { zh: "“教会之外无救恩”是什么意思（Catholic Answers）", en: "What “No Salvation Outside the Church” Means (Catholic Answers)" }
     url: "https://www.catholic.com/magazine/print-edition/what-no-salvation-outside-the-church-means"
 ---
@@ -88,8 +91,8 @@ The Bible states two things with equal clarity.
 第一，神是公义的。亚伯拉罕问：“审判全地的主岂不行公义吗？”（创 18:25）很多人其实盼望有审判。遇到屠杀、虐待儿童这样的事，人会说“不能就这么算了”。如果神对恶无动于衷，他就不是良善的。<br>
 First, God is just. Abraham asks, “Shouldn’t the Judge of all the earth do right?” (Genesis 18:25). Many people in fact long for judgment. Faced with massacre or the abuse of children, people say, “this cannot simply be let go.” A God who was indifferent to evil would not be good.
 
-第二，神不愿意人灭亡。“主……宽容你们，不愿有一人沉沦，乃愿人人都悔改”（彼后 3:9）。“他愿意万人得救，明白真道”（提前 2:4）。按基督信仰，神为了让人不必受审判，自己在十字架上担当了刑罚。<br>
-Second, God does not want people to perish. “The Lord... is patient with us, not wishing that anyone should perish, but that all should come to repentance” (2 Peter 3:9). He “desires all people to be saved and come to full knowledge of the truth” (1 Timothy 2:4). According to the Christian faith, God bore the penalty himself on the cross so that people need not face judgment.
+第二，神不愿意人灭亡。“主……宽容你们，不愿有一人沉沦，乃愿人人都悔改”（彼后 3:9）。“他愿意万人得救，明白真道”（提前 2:4）。按基督信仰，神为了让人不被定罪，亲自在十字架上为人的罪死了。<br>
+Second, God does not want people to perish. “The Lord... is patient with us, not wishing that anyone should perish, but that all should come to repentance” (2 Peter 3:9). He “desires all people to be saved and come to full knowledge of the truth” (1 Timothy 2:4). According to the Christian faith, God himself died for human sin on the cross so that people need not be condemned.
 
 很多基督徒这样理解地狱：它是人坚持不要神的最终结果。《天主教教理》把地狱定义为人自己选择、最终与神隔绝的状态，并且说神没有预定任何人下地狱。<br>
 Many Christians understand hell as the final outcome of a person's settled refusal of God. The Catechism of the Catholic Church defines hell as a state of definitive self-exclusion from communion with God, and says that God predestines no one to go to hell.
@@ -116,8 +119,8 @@ This is another common question, and Christians answer it differently.
 
 - **有人认为**，新约说得救要靠信耶稣，所以教会要把福音传给万民。没有听过的人怎样受审判，要交托给公义的神。<br>
   **Some hold** that the New Testament ties salvation to faith in Jesus, which is why the church must take the gospel to all peoples, and that how those who never heard will be judged must be left to the just God.
-- **也有人认为**，人只能靠基督得救，但神可以把基督的救恩施给那些没有机会听见、却按所得的光寻求他的人。《天主教教理》第 847 条说，那些并非出于自己的过错而不认识基督福音的人，如果诚心寻求神，按良心行事，也可能得到永远的救恩。不少新教徒也持类似的看法。<br>
-  **Others hold** that people are saved only through Christ, and that God can apply Christ's salvation to those who had no chance to hear and yet sought him by the light they had. Paragraph 847 of the Catechism of the Catholic Church says that those who through no fault of their own do not know the gospel of Christ, and who sincerely seek God and follow their conscience, may also achieve eternal salvation. A good number of Protestants hold a similar view.
+- **也有人认为**，人只能靠基督得救，但神可以把基督的救恩施给那些没有机会听见、却按所得的光寻求他的人。《天主教教理》第 847 条说，那些并非出于自己的过错而不认识基督福音的人，如果诚心寻求神，在恩典的推动下努力按良心所认识的去行神的旨意，也可能得到永远的救恩。不少新教徒也持类似的看法。<br>
+  **Others hold** that people are saved only through Christ, and that God can apply Christ's salvation to those who had no chance to hear and yet sought him by the light they had. Paragraph 847 of the Catechism of the Catholic Church says that those who through no fault of their own do not know the gospel of Christ, and who sincerely seek God and, moved by grace, try to do his will as their conscience shows it, may also achieve eternal salvation. A good number of Protestants hold a similar view.
 
 两种看法都同意一点，就是亚伯拉罕说的那句话：审判全地的主必行公义。没有人会受到不公平的对待。<br>
 Both views agree on the point Abraham made: the Judge of all the earth will do right. No one will be treated unfairly.

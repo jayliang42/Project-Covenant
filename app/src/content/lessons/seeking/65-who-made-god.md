@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "神自己也是被更高的神造的", en: "God himself, made by a higher god" }
       - { zh: "什么都不是被造的，都是永恒的", en: "Nothing; everything is eternal" }
-      - { zh: "天上地上能看见和不能看见的万物", en: "All things in heaven and earth, visible and invisible" }
+      - { zh: "天地和其中的万物", en: "Heaven, earth, and everything in them" }
     answer: 2
     explain: { zh: "约翰福音 1:3 说，万物是借着他造的；凡被造的，没有一样不是借着他造的。被造的是万物，造物主自己不在被造之列。", en: "John 1:3 says all things were made through him, and without him nothing was made that has been made. All things are created; the Creator himself is not among them." }
   - q: { zh: "神向摩西介绍自己时说了什么？", en: "How did God introduce himself to Moses?" }

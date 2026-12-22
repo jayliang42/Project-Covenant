@@ -80,8 +80,8 @@ When you set the major religions side by side, you find that they answer some ba
   **Who is God?** Some religions believe in one Creator, some in many gods, and some do not centre on a god at all.
 - **人出了什么问题？** 有的说是无知，有的说是欲望，基督教说是人和神的关系破裂了，就是圣经所说的“罪”。<br>
   **What is wrong with people?** Some say ignorance, some say desire. Christianity says the relationship between people and God is broken, which the Bible calls sin.
-- **出路在哪里？** 许多宗教要人靠修行、行善或遵守规条，一步步往上走。基督教说，神亲自来到人中间，人得救靠的是神的恩典。<br>
-  **What is the way out?** Many religions ask people to climb step by step through spiritual discipline, good deeds, or keeping rules. Christianity says God himself came down to us, and people are saved by his grace.
+- **出路在哪里？** 许多宗教要人靠修行、行善或遵守规条，一步步往上走。基督教说，神亲自来到人中间，耶稣为人的罪死了，又复活了，人得救靠的是神的恩典。保罗说，基督如果没有复活，信徒所信的就落空了（林前 15:17）。<br>
+  **What is the way out?** Many religions ask people to climb step by step through spiritual discipline, good deeds, or keeping rules. Christianity says God himself came down to us, Jesus died for people's sins and rose again, and people are saved by God's grace. Paul says that if Christ has not been raised, the faith of believers is empty (1 Corinthians 15:17).
 
 这些回答不能同时都对。说“所有宗教都一样”听起来很宽容。可是这样说，就没有认真听每个宗教自己说了什么。<br>
 These answers cannot all be right at the same time. Saying “all religions are the same” sounds generous. Yet it ignores what each religion says about itself.
@@ -91,7 +91,7 @@ These answers cannot all be right at the same time. Saying “all religions are 
 常有人用“盲人摸象”来说明宗教：几个盲人各摸到大象的一部分，有人说像柱子，有人说像绳子，其实摸的是同一头象。各宗教也是这样，各自只看到真理的一部分。<br>
 People often use the story of the blind men and the elephant to describe religions: each blind man touches one part of an elephant and says it is like a pillar or a rope, yet they are all touching the same animal. Religions, the story suggests, each see only part of the truth.
 
-宣教士和神学家纽毕真（Lesslie Newbigin）指出，这个故事有一个问题：讲故事的人（在原来的版本里是一位国王）能看见整头大象，所以才知道每个盲人只摸到一部分。他说，这个故事表达的，其实是“一个人自称看见了全部真理”的说法；“如果国王也是瞎的，就没有这个故事了。”换句话说，说“所有宗教都只看到一部分”的人，其实也在提出一个关于全部真理的主张。<br>
+宣教士和神学家纽毕真（Lesslie Newbigin）指出，这个故事有一个问题：讲故事的人（在原来的版本里是一位国王）能看见整头大象，所以才知道每个盲人只摸到一部分。他说，这样讲的人自称看见了全部真理，这是很傲慢的说法；“如果国王也是瞎的，就没有这个故事了。”换句话说，说“所有宗教都只看到一部分”的人，其实也在提出一个关于全部真理的主张。<br>
 The missionary and theologian Lesslie Newbigin pointed out a problem with the story: the one telling it (in the original version, a king) can see the whole elephant, and that is how he knows each blind man has only one part. He said the story actually expresses “the immensely arrogant claim of one who sees the full truth”; “If the king were also blind there would be no story.” In other words, someone who says “every religion sees only part” is also making a claim about the whole truth.
 
 ## 基督徒的几种看法 | How Christians have thought about other religions

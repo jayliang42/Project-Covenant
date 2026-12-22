@@ -57,7 +57,7 @@ Most of the Old Testament is about one people: Israel, the descendants of Abraha
 ## 拣选并非因为他们好 | Not chosen for being better
 
 摩西对以色列人说：“耶和华专爱你们，拣选你们，并非因你们的人数多于别民，原来你们的人数在万民中是最少的。只因耶和华爱你们，又因要守他向你们列祖所起的誓”（申 7:7-8）。他又说，神将这地赐给他们，“并不是因你的义；你本是硬着颈项的百姓”（申 9:6）。<br>
-Moses told Israel, “Yahweh didn’t set his love on you nor choose you, because you were more in number than any people; for you were the fewest of all peoples; but because Yahweh loves you, and because he desires to keep the oath which he swore to your fathers” (Deuteronomy 7:7-8). He also said God was giving them the land, “for you are a stiff-necked people,” and not for their righteousness (Deuteronomy 9:6).
+Moses told Israel, “Yahweh didn’t set his love on you nor choose you, because you were more in number than any people; for you were the fewest of all peoples; but because Yahweh loves you, and because he desires to keep the oath which he swore to your fathers” (Deuteronomy 7:7-8). He also said God was not giving them the land because of their righteousness, “for you are a stiff-necked people” (Deuteronomy 9:6).
 
 旧约的大部分记载，也毫不掩饰以色列的失败。被拣选也意味着更重的责任：“在地上万族中，我只认识你们；因此，我必追讨你们的一切罪孽”（摩 3:2）。<br>
 Much of the Old Testament openly records Israel's failures. Being chosen also meant heavier accountability: “I have only chosen you of all the families of the earth. Therefore I will punish you for all of your sins” (Amos 3:2).
@@ -67,7 +67,7 @@ Much of the Old Testament openly records Israel's failures. Being chosen also me
 神第一次呼召亚伯拉罕时就说明了目的：“你也要叫别人得福……地上的万族都要因你得福”（创 12:2-3）。在西奈山，神说：“全地都是我的。你们要归我作祭司的国度”（出 19:5-6）。祭司站在神和人中间，所以有读者认为，这里说的是以色列在万民中间的角色。<br>
 When God first called Abraham, he stated the purpose: “You will be a blessing ... All the families of the earth will be blessed through you” (Genesis 12:2-3). At Sinai God said, “for all the earth is mine; and you shall be to me a kingdom of priests” (Exodus 19:5-6). Priests stand between God and people, so some readers take this to describe Israel's role among the nations.
 
-先知以赛亚也说，除了复兴雅各众支派，神“还要使你作外邦人的光，叫你施行我的救恩，直到地极”（赛 49:6）。<br>
+先知以赛亚也记载，神对他的仆人说，除了复兴雅各众支派，“还要使你作外邦人的光，叫你施行我的救恩，直到地极”（赛 49:6）。<br>
 The prophet Isaiah likewise says that God's servant would do more than restore the tribes of Jacob: “I will also give you as a light to the nations, that you may be my salvation to the end of the earth” (Isaiah 49:6).
 
 ## 旧约里神对外族人的关心 | God's care for other peoples in the Old Testament

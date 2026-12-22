@@ -76,7 +76,7 @@ Scripture says, “it is appointed for men to die once, and after this, judgment
 有人引用耶稣说施洗约翰“就是那应当来的以利亚”（太 11:14），认为这是轮回。可是路加说约翰是带着“以利亚的心志能力”（路 1:17）；约翰自己被问“是以利亚吗？”时回答：“我不是。”（约 1:21）。耶稣的意思是约翰来完成先知说以利亚要做的事。<br>
 Some cite Jesus' words that John the Baptist “is Elijah, who is to come” (Matthew 11:14) as a reference to rebirth. But Luke says John came “in the spirit and power of Elijah” (Luke 1:17), and when John was asked, “Are you Elijah?” he said, “I am not” (John 1:21). Jesus meant that John came to do the work the prophets said Elijah would do.
 
-## 不同之二：苦难不一定是前世的报应 | Second difference: suffering is not always payback
+## 不同之二：苦难不一定是报应 | Second difference: suffering is not always payback
 
 有一次门徒看见一个生来瞎眼的人，就问：“拉比，这人生来是瞎眼的，是谁犯了罪？是这人呢？是他父母呢？”耶稣回答说：“也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来。”（约 9:2-3）。耶稣没有把这个人的残疾看作惩罚。如果你或你爱的人正在受苦，请不要以为这一定是前世或今生某件事的报应。“如果神是良善的，为什么有苦难？”一课讨论了苦难的问题。<br>
 Once the disciples saw a man blind from birth and asked, “Rabbi, who sinned, this man or his parents, that he was born blind?” Jesus answered, “This man didn’t sin, nor did his parents; but, that the works of God might be revealed in him” (John 9:2-3). Jesus did not treat the man's disability as a punishment. If you or someone you love is suffering, please do not assume it must be payback for something in this life or a former one. The lesson on why there is suffering discusses this question.

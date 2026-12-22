@@ -47,6 +47,16 @@ check:
       - { zh: "神的本性和旨意随时在变", en: "God's nature and purpose keep changing" }
     answer: 0
     explain: { zh: "这一课说，许多神学家认为，“后悔”是用人的语言描写神，就像圣经说神的“手”“眼睛”一样；神的本性和永恒的旨意不改变，他在历史中也真实地回应人。", en: "The lesson says many theologians read God's relenting as describing God in human language, as Scripture speaks of his hand or his eyes; his nature and eternal purpose do not change, and he does respond to people in history." }
+sources:
+  - label: { zh: "加尔文《基督教要义》1.17.12–14（CCEL）", en: "Calvin, Institutes 1.17.12–14 (CCEL)" }
+    url: "https://www.ccel.org/ccel/calvin/institutes.iii.xviii.html"
+    kind: primary
+  - label: { zh: "圣经主题词典 1120：神的后悔（Bible Gateway）", en: "Dictionary of Bible Themes 1120: God, repentance of (Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/1120-God-repentance/dictionary-of-bible-themes"
+    kind: reference
+  - label: { zh: "开放神论（网络哲学百科）", en: "Open Theism (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/o-theism/"
+    kind: reference
 ---
 
 ## 圣经里的两种说法 | Two kinds of statements
@@ -61,8 +71,8 @@ Jeremiah 18 gives a clue: “At the instant I speak concerning a nation, and con
 
 ## 几种看法 | Several views
 
-基督徒对这些经文有几种理解。许多神学家认为，“后悔”是用人的语言描写神，就像圣经说神的“手”“眼睛”一样；神的本性和永恒的旨意不改变，但他在历史中真实地回应人。也有人更强调神和人之间真实的关系，认为神在不改变的品格中，会因人的祷告和悔改而采取不同的作为。还有少数人认为神对将来的认识也会随人的选择而改变，这个看法受到许多教会传统的批评。各种看法都同意：神信实可靠，他的应许必定成就。“神如果预先知道一切，人还有自由吗？”一课谈了相关的问题。<br>
-Christians understand these passages in several ways. Many theologians hold that “relenting” describes God in human language, just as the Bible speaks of God's “hand” or “eyes”; God's nature and eternal purpose do not change, yet he responds to people in history in a real way. Others put more emphasis on the real relationship between God and people, holding that within his unchanging character God takes different actions in response to prayer and repentance. A small minority think that God's knowledge of the future also changes with human choices; many church traditions have criticized this view. All these views agree that God is faithful and reliable, and that his promises will be fulfilled. The lesson on foreknowledge and freedom discusses related questions.
+基督徒对这些经文有几种理解。许多神学家认为，“后悔”是用人的语言描写神，就像圣经说神的“手”“眼睛”一样；神的本性和永恒的旨意不改变，但他在历史中真实地回应人。也有人更强调神和人之间真实的关系，认为神在不改变的品格中，会因人的祷告和悔改而采取不同的作为。还有少数人（这种看法叫“开放神论”）认为，人将来会怎样自由选择，神现在并不知道。这个看法和基督教传统的多数看法不同，受到不少神学家的批评。各种看法都同意：神信实可靠，他的应许必定成就。“神如果预先知道一切，人还有自由吗？”一课谈了相关的问题。<br>
+Christians understand these passages in several ways. Many theologians hold that “relenting” describes God in human language, just as the Bible speaks of God's “hand” or “eyes”; God's nature and eternal purpose do not change, yet he responds to people in history in a real way. Others put more emphasis on the real relationship between God and people, holding that within his unchanging character God takes different actions in response to prayer and repentance. A small minority, known as open theists, think God does not now know what people will freely choose. This view differs from most of the Christian tradition, and a number of theologians have criticized it. All these views agree that God is faithful and reliable, and that his promises will be fulfilled. The lesson on foreknowledge and freedom discusses related questions.
 
 ## 这对祷告的意义 | What this means for prayer
 

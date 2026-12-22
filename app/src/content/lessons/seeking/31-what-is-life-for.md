@@ -89,7 +89,7 @@ The Bible includes such frank questions. If you feel this way too, you are not a
 Ecclesiastes also says, “He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can't find out the work that God has done from the beginning even to the end” (Ecclesiastes 3:11). People live in limited time, yet carry a longing for eternity in their hearts.
 
 大约 400 年，奥古斯丁在《忏悔录》的开头写道：“你造我们是为了你，我们的心若不在你里面安息，就不得安宁。”很多人在追求了一样又一样东西以后，发现心里仍然有一块空着。<br>
-Around AD 400, Augustine wrote near the beginning of his Confessions: “Thou hast made us for Thyself and our hearts are restless till they rest in Thee.” Many people, after chasing one thing after another, find that part of their heart is still empty.
+Around AD 400, Augustine wrote near the beginning of his Confessions: “Thou madest us for Thyself, and our heart is restless, until it repose in Thee.” Many people, after chasing one thing after another, find that part of their heart is still empty.
 
 ## 圣经的回答 | The Bible's answer
 

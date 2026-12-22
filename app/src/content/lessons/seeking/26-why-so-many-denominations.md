@@ -59,8 +59,8 @@ sources:
 
 ## 从一开始就有分歧 | Disagreement from the start
 
-新约里的教会已经有分歧。哥林多的信徒分成几派，说“我是属保罗的”“我是属亚波罗的”，保罗劝他们“不可分党，只要一心一意，彼此相合”（林前 1:10-12）。保罗和巴拿巴因为要不要带马可同行，“起了争论，甚至彼此分开”（徒 15:39）。耶稣在被捕前为门徒祷告：“使他们都合而为一……叫世人可以信你差了我来”（约 17:21）。<br>
-The church in the New Testament already had disagreements. The Corinthians split into factions saying, “I follow Paul,” “I follow Apollos,” and Paul urged them that “there be no divisions among you, but that you be perfected together in the same mind” (1 Corinthians 1:10-12). Paul and Barnabas disagreed about taking Mark along, and “the contention grew so sharp that they separated from each other” (Acts 15:39). Before his arrest Jesus prayed for his disciples, “that they may all be one... that the world may believe that you sent me” (John 17:21).
+新约里的教会已经有分歧。哥林多的信徒分成几派，说“我是属保罗的”“我是属亚波罗的”，保罗劝他们“不可分党，只要一心一意，彼此相合”（林前 1:10-12）。保罗和巴拿巴因为要不要带马可同行，“起了争论，甚至彼此分开”（徒 15:39）。耶稣在被捕前，为门徒和后来因他们的话信他的人祷告：“使他们都合而为一……叫世人可以信你差了我来”（约 17:21）。<br>
+The church in the New Testament already had disagreements. The Corinthians split into factions saying, “I follow Paul,” “I follow Apollos,” and Paul urged them that “there be no divisions among you, but that you be perfected together in the same mind” (1 Corinthians 1:10-12). Paul and Barnabas disagreed about taking Mark along, and “the contention grew so sharp that they separated from each other” (Acts 15:39). Before his arrest Jesus prayed for his disciples and for those who would believe through their word, “that they may all be one... that the world may believe that you sent me” (John 17:21).
 
 ## 宗派是怎样形成的 | How denominations formed
 
@@ -76,8 +76,8 @@ A 2011 Pew Research Center report says that about half of the world's Christians
 
 ## 共同相信的 | What they share
 
-宗派虽然多，大多数宗派都承认早期信经所表达的基本信仰：一位神，圣父、圣子、圣灵；耶稣基督是神也是人，为人的罪死，第三天复活，将来要再来；圣经是神的话；人因神的恩典得救。宗派之间的分别，多数在这些基本信仰以外的地方。<br>
-Though there are many denominations, most affirm the core faith expressed in the early creeds: one God, Father, Son, and Holy Spirit; Jesus Christ, God and man, who died for sins, rose on the third day, and will come again; Scripture as God's word; and salvation by God's grace. Most differences between denominations lie outside this core.
+宗派虽然多，大多数宗派都承认早期信经所表达的基本信仰：一位神，圣父、圣子、圣灵；耶稣基督是神也是人，为人的罪死，第三天复活，将来要再来。它们大多也承认圣经是神的话，人得救靠神的恩典。宗派之间的分别，多数在这些基本信仰以外的地方。<br>
+Though there are many denominations, most affirm the core faith expressed in the early creeds: one God, Father, Son, and Holy Spirit; Jesus Christ, God and man, who died for sins, rose on the third day, and will come again. Most also hold that Scripture is God's word and that salvation is by God's grace. Most differences between denominations lie outside this core.
 
 也要分清：有些团体虽然自称是基督教，却否认这些基本信仰，例如否认耶稣是神。各大传统一般不把这样的团体看作正统的基督教会。<br>
 It also helps to distinguish: some groups call themselves Christian but deny this core, for example denying that Jesus is God. The major traditions generally do not regard such groups as orthodox Christian churches.

@@ -39,7 +39,7 @@ check:
       - { zh: "彼得和约翰", en: "Peter and John" }
       - { zh: "耶稣的母亲", en: "Jesus' mother" }
     answer: 0
-    explain: { zh: "复活的耶稣先向抹大拉的马利亚显现，差她去告诉门徒；她就去告诉门徒说：我已经看见了主（约 20:17-18）。当时女人的见证常不被看重，福音书却记下她是第一位见证人。", en: "The risen Jesus appeared first to Mary Magdalene and sent her to tell the disciples; she went and said, I have seen the Lord (John 20:17-18). Women's testimony was often discounted then, yet the Gospels record her as the first witness." }
+    explain: { zh: "复活的耶稣先向抹大拉的马利亚显现，差她去告诉门徒；她就去告诉门徒说：我已经看见了主（约 20:17-18）。约翰福音记下她是第一个被差去报信的人。", en: "The risen Jesus appeared first to Mary Magdalene and sent her to tell the disciples; she went and said, I have seen the Lord (John 20:17-18). John's Gospel records her as the first person sent with the news." }
   - q: { zh: "士师记 4:4 说底波拉是什么人？", en: "According to Judges 4:4, who was Deborah?" }
     options:
       - { zh: "女先知，当时作以色列的士师", en: "A prophetess who was judging Israel at the time" }
@@ -77,8 +77,8 @@ Jesus called a woman bound by illness for eighteen years “a daughter of Abraha
 
 ## 早期教会里的女性 | Women in the early church
 
-五旬节那天，彼得引约珥书说：“你们的儿女要说预言……在那些日子，我要将我的灵浇灌我的仆人和使女”（徒 2:17-18）。百基拉和丈夫一起把神的道给亚波罗“讲解更加详细”（徒 18:26）。保罗举荐“我们的姊妹非比”，和合本称她为“女执事”（罗 16:1）。保罗也写道：“或男或女，因为你们在基督耶稣里都成为一了”（加 3:28）。<br>
-At Pentecost Peter quoted Joel: “Your sons and your daughters will prophesy ... on my servants and on my handmaidens in those days, I will pour out my Spirit” (Acts 2:17-18). Priscilla, together with her husband, “explained to him the way of God more accurately” to Apollos (Acts 18:26). Paul commended “Phoebe, our sister,” whom the WEB calls “a servant of the assembly” (Romans 16:1). Paul also wrote, “there is neither male nor female; for you are all one in Christ Jesus” (Galatians 3:28).
+五旬节那天，彼得引约珥书说：“你们的儿女要说预言……在那些日子，我要将我的灵浇灌我的仆人和使女”（徒 2:17-18）。百基拉和丈夫一起把神的道给亚波罗“讲解更加详细”（徒 18:26）。保罗举荐“我们的姊妹非比”，和合本称她为“女执事”（罗 16:1），有的译本译作“仆人”。保罗也写道：“或男或女，因为你们在基督耶稣里都成为一了”（加 3:28）。<br>
+At Pentecost Peter quoted Joel: “Your sons and your daughters will prophesy ... on my servants and on my handmaidens in those days, I will pour out my Spirit” (Acts 2:17-18). Priscilla, together with her husband, “explained to him the way of God more accurately” to Apollos (Acts 18:26). Paul commended “Phoebe, our sister,” whom the WEB calls “a servant of the assembly” (Romans 16:1); some versions translate the word as “deacon.” Paul also wrote, “there is neither male nor female; for you are all one in Christ Jesus” (Galatians 3:28).
 
 ## 基督徒有不同理解的地方 | Where Christians differ
 

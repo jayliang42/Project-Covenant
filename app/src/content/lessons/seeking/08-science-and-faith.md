@@ -56,7 +56,7 @@ further:
     why: { zh: "介绍《创世记》写作的古代背景，以及读这些章节时要注意的地方。", en: "Describes the ancient setting of Genesis and what to keep in mind when reading these chapters." }
 sources:
   - label: { zh: "科学家与信仰（皮尤研究中心，2009）", en: "Scientists and Belief (Pew Research Center, 2009)" }
-    url: "https://pewresearch.org/religion/2009/11/05/scientists-and-belief/"
+    url: "https://www.pewresearch.org/religion/2009/11/05/scientists-and-belief/"
   - label: { zh: "冲突论（维基百科）", en: "Conflict thesis (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Conflict_thesis"
   - label: { zh: "勒梅特（大英百科）", en: "Georges Lemaître (Encyclopaedia Britannica)" }
@@ -76,8 +76,8 @@ Many founders of modern science were people of faith, such as Kepler, Boyle, and
 伽利略和教会的冲突确实发生过，可是那件事牵涉到当时的学术权威、政治和个人关系，用“科学对宗教”一句话来概括并不准确。当时伽利略还拿不出地球在运动的直接证据，反对他的理由有神学上的，也有科学上的。他最后被判软禁在家。<br>
 The conflict between Galileo and the church did happen. But it involved the academic authorities of the day, politics, and personal relationships, and “science versus religion” is not an accurate summary of it. At the time Galileo had no direct proof that the earth moves, and the objections to him were both theological and scientific. In the end he was sentenced to house arrest.
 
-至于今天的科学家信不信神，皮尤研究中心 2009 年调查了美国科学促进会的会员：33% 相信神，18% 相信某种宇宙之灵或更高的力量，41% 两者都不信。同期美国一般民众相信神的是 83%。所以，科学家信神的比例确实比一般人低，大约只有一半；但相信神的科学家也不是少数。调查者也提醒，这些会员不一定能代表所有科学家。<br>
-As for whether scientists today believe in God, a 2009 Pew Research Center survey of members of the American Association for the Advancement of Science found that 33% believed in God, 18% in a universal spirit or higher power, and 41% in neither. Among the general US public, 83% believed in God. So scientists are less likely than the general public to believe, roughly half as likely, but believing scientists are not a small minority either. The researchers also note that these members may not represent all scientists.
+至于今天的科学家信不信神，皮尤研究中心 2009 年调查了美国科学促进会的会员：33% 相信神，18% 相信某种宇宙之灵或更高的力量，41% 两者都不信。皮尤 2006 年调查美国一般民众，83% 相信神，12% 相信某种更高的力量。两项合起来，科学家是 51%，一般民众是 95%。所以，科学家相信神或更高力量的比例确实比一般人低，大约只有一半；但相信神的科学家也不是少数。调查者也提醒，这些会员不一定能代表所有科学家。<br>
+As for whether scientists today believe in God, a 2009 Pew Research Center survey of members of the American Association for the Advancement of Science found that 33% believed in God, 18% in a universal spirit or higher power, and 41% in neither. In a 2006 Pew survey of the general US public, 83% believed in God and 12% in a higher power. Taking the two answers together, the figure is 51% for scientists and 95% for the public. So scientists are less likely than the general public to believe in God or a higher power, roughly half as likely, but believing scientists are not a small minority either. The researchers also note that these members may not represent all scientists.
 
 ## 怎样读《创世记》1 章 | How to read Genesis 1
 

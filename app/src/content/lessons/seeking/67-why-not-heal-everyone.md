@@ -32,7 +32,7 @@ check:
       - { zh: "你的信心还不够", en: "Your faith is too small" }
       - { zh: "这是你犯罪的结果", en: "This is your sin's result" }
     answer: 0
-    explain: { zh: "保罗三次求主挪去那根刺，主说：我的恩典够你用的，因为我的能力是在人的软弱上显得完全（林后 12:8-9）。连保罗这样的使徒，也没有得到他求的医治。", en: "Paul asked three times for the thorn to go. The Lord said his grace was sufficient, his power made perfect in weakness (2 Corinthians 12:8-9). Even an apostle did not receive the healing he asked for." }
+    explain: { zh: "保罗三次求主挪去那根刺，主说：我的恩典够你用的，因为我的能力是在人的软弱上显得完全（林后 12:8-9）。连保罗这样的使徒，也没有得到他所求的。", en: "Paul asked three times for the thorn to go. The Lord said his grace was sufficient, his power made perfect in weakness (2 Corinthians 12:8-9). Even an apostle did not receive what he asked for." }
   - q: { zh: "门徒问生来瞎眼的人是谁犯了罪，耶稣怎样回答？", en: "When the disciples asked who sinned that a man was born blind, how did Jesus answer?" }
     options:
       - { zh: "要在他身上显出神的作为", en: "So God's works might be shown in him" }
@@ -40,13 +40,13 @@ check:
       - { zh: "是他自己在母腹中犯了罪", en: "He sinned in the womb" }
     answer: 0
     explain: { zh: "门徒问这人生来瞎眼是谁犯了罪。耶稣说，也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来（约 9:2-3）。疾病不一定是某个人犯罪的结果。", en: "The disciples asked whose sin caused the man's blindness. Jesus said neither his nor his parents', but that God's works might be revealed in him (John 9:2-3). Illness is not necessarily the result of someone's sin." }
-  - q: { zh: "保罗的同工里，有谁生了病没有被医好？", en: "Which of Paul's co-workers fell ill and was not healed?" }
+  - q: { zh: "保罗离开米利都的时候，哪一位同工还病着？", en: "Which co-worker was still ill when Paul left Miletus?" }
     options:
       - { zh: "特罗非摩，留在米利都", en: "Trophimus, left sick at Miletus" }
       - { zh: "路加，留在罗马城里", en: "Luke, left sick at Rome" }
       - { zh: "西拉，留在腓立比城", en: "Silas, left sick at Philippi" }
     answer: 0
-    explain: { zh: "保罗说：“特罗非摩病了，我就留他在米利都”（提后 4:20）。他也劝提摩太因为“胃口不清，屡次患病”，可以稍微用点酒（提前 5:23）。这一课用这些例子说明，圣经里也有没有被医好的人。", en: "Paul writes that he left Trophimus sick at Miletus (2 Timothy 4:20), and he advised Timothy to take a little wine for his stomach and frequent illnesses (1 Timothy 5:23). The lesson uses these to show that the Bible also records people who were not healed." }
+    explain: { zh: "保罗说：“特罗非摩病了，我就留他在米利都”（提后 4:20）。他也劝提摩太因为“胃口不清，屡次患病”，可以稍微用点酒（提前 5:23）。这一课用这些例子说明，圣经里也有没有马上得医治的人。", en: "Paul writes that he left Trophimus sick at Miletus (2 Timothy 4:20), and he advised Timothy to take a little wine for his stomach and frequent illnesses (1 Timothy 5:23). The lesson uses these to show that the Bible also records people who were not healed at once." }
 ---
 
 ## 耶稣医好了许多人 | Jesus healed many
@@ -54,7 +54,7 @@ check:
 耶稣“走遍加利利，在各会堂里教训人，传天国的福音，医治百姓各样的病症”（太 4:23）。诗篇说神“医治你的一切疾病”（诗 103:3）。教会也一直为病人祷告；雅各说，病了的人可以请教会的长老来为他祷告（雅 5:14-15）。神今天仍然可以医治人，许多人也有过这样的经历。“生病的时候：祷告，也看医生”一课讲了生病时可以怎样做。<br>
 Jesus “went about in all Galilee, teaching in their synagogues, preaching the Good News of the Kingdom, and healing every disease and every sickness among the people” (Matthew 4:23). The psalm says God “heals all your diseases” (Psalm 103:3). The church has always prayed for the sick; James says that those who are ill may call the elders of the church to pray over them (James 5:14-15). God can still heal today, and many people have experienced this. The lesson on being ill discusses what you can do when you are sick.
 
-## 圣经里也有没有被医好的人 | Scripture also records people who were not healed
+## 圣经里也有没有马上得医治的人 | Scripture also records people who were not healed at once
 
 保罗身上有“一根刺”，他说：“为这事，我三次求过主，叫这刺离开我。”主的回答是：“我的恩典够你用的，因为我的能力是在人的软弱上显得完全。”（林后 12:8-9）。这根刺是什么，经文没有说，解经家有不同的猜测。“读哥林多后书 12 章：我的恩典够你用的”一课细读这段经文。<br>
 Paul had “a thorn in the flesh,” and he says, “Concerning this thing, I begged the Lord three times that it might depart from me.” The Lord's answer was, “My grace is sufficient for you, for my power is made perfect in weakness” (2 Corinthians 12:8-9). The text does not say what the thorn was, and interpreters have made different guesses. The lesson on 2 Corinthians 12 reads this passage closely.

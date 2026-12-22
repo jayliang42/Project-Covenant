@@ -51,10 +51,13 @@ check:
       - { zh: "马太记错了人数，读的时候应当以马可为准", en: "Matthew miscounted, so readers should follow Mark" }
       - { zh: "这是两次不同的旅程，地点也不同", en: "These were two different journeys to different places" }
     answer: 0
-    explain: { zh: "马可说耶稣出耶利哥时医好一个瞎子巴底买（可 10:46），马太说有两个瞎子（太 20:30）。这一课说，马可只提了其中有名字的一位，并没有说只有一位。两段话说法不一样，不一定就是矛盾。", en: "Mark says Jesus healed a blind man named Bartimaeus as he left Jericho (Mark 10:46), and Matthew mentions two blind men (Matthew 20:30). The lesson says Mark names only the one with a name and does not say there was only one. Different wording is not always a contradiction." }
+    explain: { zh: "马可说耶稣出耶利哥时医好一个瞎子巴底买（可 10:46），马太说有两个瞎子（太 20:30）。这一课介绍的解释是，马可只提了其中一位的名字，并没有说只有一位。两段话说法不一样，不一定就是矛盾。", en: "Mark says Jesus healed a blind man named Bartimaeus as he left Jericho (Mark 10:46), and Matthew mentions two blind men (Matthew 20:30). The explanation the lesson gives is that Mark names one of them and does not say there was only one. Different wording is not always a contradiction." }
 sources:
   - label: { zh: "《芝加哥圣经无误声明》（Carolina University）", en: "The Chicago Statement on Biblical Inerrancy (Carolina University)" }
     url: "https://divinity.carolinau.edu/chicago-statement-biblical-inerrancy"
+  - label: { zh: "《启示宪章》第 11 节（梵二会议，梵蒂冈）", en: "Dei Verbum, section 11 (Second Vatican Council, Vatican)" }
+    url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
+    kind: primary
 ---
 
 ## 先把问题说清楚 | First, be clear about the question
@@ -67,8 +70,8 @@ Two passages that say things differently do not necessarily contradict each othe
 **1. 文体的问题**。箴言 26:4 说：“不要照愚昧人的愚妄话回答他，恐怕你与他一样。”下一节却说：“要照愚昧人的愚妄话回答他，免得他自以为有智慧。”编者显然是故意把这两句放在一起的：智慧在于分辨什么时候该回应，什么时候不该。<br>
 **1. A matter of genre.** Proverbs 26:4 says, “Don't answer a fool according to his folly, lest you also be like him.” The next verse says, “Answer a fool according to his folly, lest he be wise in his own eyes.” The editor clearly placed these side by side on purpose: wisdom lies in knowing when to respond and when not to.
 
-**2. 不同的角度和详略**。马可说耶稣出耶利哥时医好一个瞎子巴底买（可 10:46），马太说有两个瞎子（太 20:30）。马可只提了其中有名字的一位，并没有说只有一位。路加说是“将近耶利哥的时候”（路 18:35），有人认为当时有新旧两个耶利哥城，也有人认为路加按主题安排材料。几个证人讲同一件事，详略和角度不同，是常见的情况。<br>
-**2. Different angles and detail.** Mark says Jesus healed a blind man, Bartimaeus, as he left Jericho (Mark 10:46); Matthew says there were two blind men (Matthew 20:30). Mark names one of them and does not say there was only one. Luke says it happened “as he came near Jericho” (Luke 18:35). Some suggest there were then an old and a new Jericho; others think Luke arranged the material by theme. Several witnesses telling the same event with different detail and angles is common.
+**2. 不同的角度和详略**。马可说耶稣出耶利哥时医好一个瞎子巴底买（可 10:46），马太说有两个瞎子（太 20:30）。一种常见的解释是，马可只提了其中一位的名字，并没有说只有一位。路加说是“将近耶利哥的时候”（路 18:35），有人认为当时有新旧两个耶利哥城，也有人认为路加按主题安排材料。几个证人讲同一件事，详略和角度不同，是常见的情况。<br>
+**2. Different angles and detail.** Mark says Jesus healed a blind man, Bartimaeus, as he left Jericho (Mark 10:46); Matthew says there were two blind men (Matthew 20:30). A common explanation is that Mark names one of them and does not say there was only one. Luke says it happened “as he came near Jericho” (Luke 18:35). Some suggest there were then an old and a new Jericho; others think Luke arranged the material by theme. Several witnesses telling the same event with different detail and angles is common.
 
 **3. 两个说法可以并存，也可能需要解释**。马太说犹大“出去吊死了”（太 27:5），使徒行传说他“身子仆倒，肚腹崩裂”（徒 1:18）。从很早开始就有人认为两件事都发生了：他上吊以后尸体坠落。也有学者认为这是两个独立的传统，不必硬要合在一起。<br>
 **3. Two accounts that may both stand, or may need explanation.** Matthew says Judas “went away and hanged himself” (Matthew 27:5); Acts says “falling headlong, his body burst open” (Acts 1:18). From early on some have held that both happened: after he hanged himself, his body fell. Other scholars regard them as two independent traditions that need not be forced together.
@@ -80,8 +83,8 @@ Two passages that say things differently do not necessarily contradict each othe
 
 - **持守“圣经无误”的福音派**：1978 年的《芝加哥圣经无误声明》说，严格来说，默示只适用于原稿；抄本和译本在忠实于原稿的范围内是神的话。它也说，缺少现代的技术精确度、使用约数和夸张的说法、按主题编排材料、平行记载选取不同的材料、比较自由的引用，都不和无误冲突。<br>
   **Evangelicals who hold to inerrancy**: The Chicago Statement on Biblical Inerrancy (1978) says that, strictly speaking, inspiration applies only to the original text; copies and translations are God's word to the extent that they faithfully represent the original. It also says that a lack of modern technical precision, round numbers and hyperbole, topical arrangement, different selections of material in parallel accounts, and free citations do not count against inerrancy.
-- **其他传统**：天主教和不少新教学者强调，圣经在为我们得救而记载的真理上没有错误，但对“无误”的范围有不同的理解。也有学者认为，圣经里有一些无法协调的地方，这并不影响它作为神的话的权威。“扎根成长”路径里“圣经的默示、权威和正典”一课把这些看法并排介绍。<br>
-  **Other traditions**: Catholic and many Protestant scholars stress that Scripture teaches without error the truth recorded for our salvation, while understanding the scope of inerrancy differently. Some scholars hold that the Bible contains places that cannot be harmonised, and that this does not undermine its authority as God's word. The lesson on inspiration, authority, and canon in the Going Deeper path sets these views side by side.
+- **其他传统**：天主教会教导，圣经在神为我们得救而要记载的真理上没有错误。新教内部对“无误”的范围也有不同的理解。也有学者认为，圣经里有一些无法协调的地方，这并不影响它作为神的话的权威。“扎根成长”路径里“圣经的默示、权威和正典”一课把这些看法并排介绍。<br>
+  **Other traditions**: The Catholic Church teaches that Scripture teaches without error the truth God wanted recorded for our salvation. Protestants also differ among themselves on the scope of inerrancy. Some scholars hold that the Bible contains places that cannot be harmonised, and that this does not undermine its authority as God's word. The lesson on inspiration, authority, and canon in the Going Deeper path sets these views side by side.
 
 ## 读的时候可以怎样做 | What you can do as you read
 

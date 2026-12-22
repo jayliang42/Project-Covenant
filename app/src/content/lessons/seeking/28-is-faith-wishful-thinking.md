@@ -3,8 +3,8 @@ title:
   zh: "信仰是不是一种心理安慰？"
   en: "Is faith just wishful thinking?"
 summary:
-  zh: "弗洛伊德说人信神是因为害怕和孤单。认真看这个说法有理的地方，也介绍几种回应：信念的来源和它是否为真是两个问题。"
-  en: "Freud said people believe out of fear and loneliness. Taking the point seriously, and several responses, including that where a belief comes from and whether it is true are separate questions."
+  zh: "弗洛伊德说人信神是出于愿望，像孩子渴望父亲的保护。认真看这个说法有理的地方，也介绍几种回应：信念的来源和它是否为真是两个问题。"
+  en: "Freud said belief in God springs from wishes, like a child's longing for a father's protection. Taking the point seriously, and several responses, including that where a belief comes from and whether it is true are separate questions."
 unit: hard-questions
 order: 19
 minutes: 8
@@ -32,7 +32,7 @@ check:
       - { zh: "诉诸权威：因名人说过就相信", en: "Appeal to authority" }
       - { zh: "起源谬误：因来源而断定信念为假", en: "Genetic fallacy: judging a belief false by its origin" }
     answer: 2
-    explain: { zh: "现代学者常指出，弗洛伊德的论证有起源谬误的问题。弗洛伊德自己也说，幻觉不一定是假的。", en: "Modern scholars often point out that Freud's argument commits the genetic fallacy. Freud himself said that illusions need not be false." }
+    explain: { zh: "有学者指出，用弗洛伊德的说法来证明没有神，就犯了起源谬误。弗洛伊德自己也说，幻觉不一定是假的。", en: "Some scholars point out that using Freud's account to prove there is no God commits the genetic fallacy. Freud himself said that illusions need not be false." }
   - q: { zh: "下面哪一句最符合圣经对跟随耶稣的描写？", en: "Which statement best fits the Bible's description of following Jesus?" }
     options:
       - { zh: "要舍己背十字架，也有安息和盼望", en: "Deny yourself and take up the cross, with rest and hope" }
@@ -72,8 +72,8 @@ Notably, Freud himself said that illusions need not be false. By “illusion” 
 
 ## 来源和真假是两个问题 | Origin and truth are separate questions
 
-现代学者常指出，如果有人用弗洛伊德的说法来证明“所以没有神”，就犯了“起源谬误”：因为一个信念的来源，就断定它是假的。<br>
-Modern scholars often point out that using Freud's account to conclude “so there is no God” commits the genetic fallacy: judging a belief false because of where it came from.
+有学者指出，如果有人用弗洛伊德的说法来证明“所以没有神”，就犯了“起源谬误”：因为一个信念的来源，就断定它是假的。<br>
+Some scholars point out that using Freud's account to conclude “so there is no God” commits the genetic fallacy: judging a belief false because of where it came from.
 
 举个例子：一个口渴的人很想找到水。他的愿望并不能证明附近有水，也不能证明附近没有水。要知道有没有水，就得去看。同样，人渴望有神，并不说明神存在，也不说明神不存在。问题还是要回到证据和理由上。“有神吗？可以从哪里开始想这个问题”和“耶稣真的复活了吗？历史学家怎样看证据”两课就是在看这些理由。<br>
 Consider an example. A thirsty man longs to find water. His longing does not prove there is water nearby, nor that there is none. To find out, he has to go and look. In the same way, the longing for God neither shows that God exists nor shows that he does not. The question still comes back to evidence and reasons. The lessons “Does God exist? Where to start thinking about it” and “Did Jesus really rise? How historians look at the evidence” look at those reasons.

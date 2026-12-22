@@ -63,8 +63,8 @@ sources:
 能。圣经并不说只有基督徒才会做好事。保罗说：“没有律法的外邦人若顺着本性行律法上的事……这是显出律法的功用刻在他们心里，他们是非之心同作见证”（罗 2:14-15）。每个人都是照着神的形像造的，都有良心。<br>
 Yes. The Bible does not say that only Christians can do good. Paul writes that “when Gentiles who don't have the law do by nature the things of the law ... they show the work of the law written in their hearts, their conscience testifying with them” (Romans 2:14-15). Every person is made in God's image and has a conscience.
 
-神也善待所有的人：“耶和华善待万民；他的慈悲覆庇他一切所造的”（诗 145:9）。很多神学家把这称为神的“普遍恩典”：神让所有人，无论信不信，都能享受很多美好的事，也能行出很多善事。<br>
-God is also good to all people: “Yahweh is good to all. His tender mercies are over all his works” (Psalm 145:9). Many theologians call this God's “common grace”: God lets all people, believers or not, enjoy many good things and do much good.
+神也善待所有的人：“耶和华善待万民；他的慈悲覆庇他一切所造的”（诗 145:9）。新教神学家，特别是改革宗的神学家，把这称为神的“普遍恩典”：神让所有人，无论信不信，都能享受很多美好的事，也能行出很多善事。<br>
+God is also good to all people: “Yahweh is good to all. His tender mercies are over all his works” (Psalm 145:9). Protestant theologians, especially in the Reformed tradition, call this God's “common grace”: God lets all people, believers or not, enjoy many good things and do much good.
 
 所以，基督徒不应该看不起不信的人，也应该坦然承认，有些不信的人比一些基督徒更诚实、更善良。<br>
 So Christians should not look down on unbelievers, and should frankly admit that some unbelievers are more truthful and kind than some Christians.

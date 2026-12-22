@@ -38,7 +38,7 @@ check:
       - { zh: "1949 年以后，改革开放之前", en: "After 1949, before the reform era" }
     answer: 0
     explain: { zh: "碑立于主后 781 年，记载阿罗本在 635 年来到长安。这比基督教传到北欧的一些地方还早。", en: "The stele, erected in AD 781, records that Alopen reached Chang'an in 635. This is earlier than Christianity reached some parts of northern Europe." }
-  - q: { zh: "按皮尤研究中心 2011 年的报告，大约多少比例的基督徒住在南半球的发展中地区？", en: "According to the Pew Research Center's 2011 report, about what share of Christians live in the Global South?" }
+  - q: { zh: "按皮尤研究中心 2011 年的报告，大约多少比例的基督徒住在“全球南方”（非洲、拉丁美洲和亚洲大部分地区）？", en: "According to the Pew Research Center's 2011 report, about what share of Christians live in the Global South?" }
     options:
       - { zh: "约 61%", en: "About 61%" }
       - { zh: "约 10%", en: "About 10%" }
@@ -84,8 +84,8 @@ On the day of Pentecost, those who heard the disciples came from Parthia, Media,
 
 - **非洲**：埃及的亚历山大城很早就是基督教的中心。在今天埃塞俄比亚一带的阿克苏姆王国，埃扎纳王大约在主后 333 年归信基督；EBSCO 的资料称阿克苏姆是“非洲最古老的基督教国家”。<br>
   **Africa**: Alexandria in Egypt was a centre of Christianity very early. In the kingdom of Aksum, in today's Ethiopia, King Ezana became a Christian around AD 333; an EBSCO reference calls Aksum “the oldest Christian state in Africa.”
-- **印度**：印度西南部喀拉拉一带的“多马派基督徒”，按他们自己的传统，信仰来自使徒多马。大英百科称他们是“世界上最古老的基督教传统之一”。<br>
-  **India**: The Thomas Christians of Kerala in southwestern India trace their faith, by their own tradition, to the apostle Thomas. Britannica describes them as “one of the oldest Christian traditions in the world.”
+- **印度**：印度西南部喀拉拉一带的“多马派基督徒”，按他们自己的传统，信仰来自使徒多马。他们是世界上很古老的一支基督教传统。<br>
+  **India**: The Thomas Christians of Kerala in southwestern India trace their faith, by their own tradition, to the apostle Thomas. Theirs is a very old Christian tradition.
 - **中国**：西安的“大秦景教流行中国碑”立于主后 781 年，记载东方教会的阿罗本在 635 年来到长安，受到唐太宗的接待。“扎根成长”路径里“圣经怎样来到中文世界”一课讲得更详细。<br>
   **China**: The Nestorian Stele in Xi'an, erected in AD 781, records that Alopen of the Church of the East reached Chang'an in 635 and was received by Emperor Taizong. The lesson on the Bible in the Chinese world, in the Going Deeper path, says more.
 
@@ -94,8 +94,8 @@ All of this came earlier than Christianity reached some parts of northern Europe
 
 ## 今天的基督徒住在哪里 | Where Christians live today
 
-皮尤研究中心 2011 年的报告说，1910 年约三分之二的基督徒住在欧洲；到 2010 年，住在欧洲的只占约四分之一，约 61% 住在南半球的发展中地区，比如非洲、拉丁美洲和亚洲。<br>
-A 2011 Pew Research Center report says that in 1910 about two-thirds of the world's Christians lived in Europe; by 2010 only about a quarter did, and about 61% lived in the Global South, in places such as Africa, Latin America, and Asia.
+皮尤研究中心 2011 年的报告说，1910 年约三分之二的基督徒住在欧洲；到 2010 年，住在欧洲的只占约四分之一，约 61% 住在“全球南方”，包括非洲、拉丁美洲和亚洲大部分地区。<br>
+A 2011 Pew Research Center report says that in 1910 about two-thirds of the world's Christians lived in Europe; by 2010 only about a quarter did, and about 61% lived in the Global South, which takes in Africa, Latin America, and most of Asia.
 
 ## 福音和文化 | The gospel and culture
 

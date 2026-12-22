@@ -40,13 +40,13 @@ check:
       - { zh: "历史上所有基督徒都一致反对奴隶制", en: "All Christians in history opposed it" }
     answer: 1
     explain: { zh: "例如贵格会、卫斯理、威伯福斯根据圣经反对奴隶制；美国南方也有人引用以弗所书 6:5 等经文为奴隶制辩护。", en: "For example, the Quakers, Wesley, and Wilberforce opposed slavery from Scripture, while some in the American South cited passages such as Ephesians 6:5 to defend it." }
-  - q: { zh: "摩西律法对因欠债卖身为奴的希伯来人怎样规定？", en: "What did the law of Moses say about a Hebrew who became a servant through debt?" }
+  - q: { zh: "摩西律法对作奴仆的希伯来人怎样规定？", en: "What did the law of Moses say about a Hebrew who became a servant?" }
     options:
       - { zh: "服事六年，第七年白白地出去", en: "He served six years and went free in the seventh" }
       - { zh: "一辈子作奴仆，子孙也一样", en: "He was a slave for life, and so were his children" }
       - { zh: "主人可以随意把他卖到外邦", en: "The master could sell him abroad at will" }
     answer: 0
-    explain: { zh: "出埃及记 21:2 说，希伯来人卖身为奴，“必服事你六年；第七年他可以自由，白白地出去”。放他走的时候也不可使他空手而去。这一课介绍的一种理解是，律法在限制当时已有的制度。", en: "Exodus 21:2 says a Hebrew servant was to serve six years and go free in the seventh without paying, and he was not to be sent away empty-handed. One reading the lesson presents is that the law was limiting an institution that already existed." }
+    explain: { zh: "出埃及记 21:2 说，希伯来人作奴仆，“必服事你六年；第七年他可以自由，白白地出去”。放他走的时候也不可使他空手而去。这一课介绍的一种理解是，律法在限制当时已有的制度。", en: "Exodus 21:2 says a Hebrew servant was to serve six years and go free in the seventh without paying, and he was not to be sent away empty-handed. One reading the lesson presents is that the law was limiting an institution that already existed." }
 sources:
   - label: { zh: "约翰·卫斯理《关于奴隶制的思考》（古登堡计划）", en: "John Wesley, Thoughts upon Slavery (Project Gutenberg)" }
     url: "https://gutenberg.org/ebooks/68144"
@@ -58,8 +58,8 @@ sources:
 
 ## 先承认经文里有什么 | First, what the texts say
 
-旧约律法里确实有关于奴仆的规定。希伯来人因为欠债卖身为奴，“必服事你六年；第七年他可以自由，白白地出去”（出 21:2）；放他走的时候，“不可使他空手而去”，因为“要记念你在埃及地作过奴仆”（申 15:13-15）。可是对外族的奴仆，律法允许“要作你们的产业……要永远从他们中间拣出奴仆”（利 25:45-46）。<br>
-Old Testament law does contain regulations about servants. A Hebrew who sold himself into servitude through debt “shall serve six years, and in the seventh he shall go out free without paying anything” (Exodus 21:2); when released, “you shall not let him go empty,” because “you shall remember that you were a slave in the land of Egypt” (Deuteronomy 15:13-15). But for foreign servants, the law allowed that “they will be your property ... Of them you may take your slaves forever” (Leviticus 25:45-46).
+旧约律法里确实有关于奴仆的规定。希伯来人作奴仆，“必服事你六年；第七年他可以自由，白白地出去”（出 21:2）；放他走的时候，“不可使他空手而去”，因为“要记念你在埃及地作过奴仆”（申 15:13-15）。可是对外族的奴仆，律法允许“要作你们的产业……要永远从他们中间拣出奴仆”（利 25:45-46）。<br>
+Old Testament law does contain regulations about servants. A Hebrew servant “shall serve six years, and in the seventh he shall go out free without paying anything” (Exodus 21:2); when released, “you shall not let him go empty,” because “you shall remember that you were a slave in the land of Egypt” (Deuteronomy 15:13-15). But for foreign servants, the law allowed that “they will be your property ... Of them you may take your slaves forever” (Leviticus 25:45-46).
 
 律法也有保护的规定。“拐带人口，或是把人卖了，或是留在他手下，必要把他治死”（出 21:16）。逃跑的奴仆，“你不可将他交付他的主人。他必在你那里与你同住……你不可欺负他”（申 23:15-16）。<br>
 The law also had protections. “Anyone who kidnaps someone and sells him, or if he is found in his hand, he shall surely be put to death” (Exodus 21:16). An escaped servant was not to be handed back: “He shall dwell with you ... You shall not oppress him” (Deuteronomy 23:15-16).

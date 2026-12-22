@@ -46,7 +46,7 @@ check:
       - { zh: "献祭的人在祝福牲畜", en: "The worshiper is blessing the animal" }
       - { zh: "牲畜是献祭的人的财产", en: "The animal is the worshiper's property" }
     answer: 0
-    explain: { zh: "利未记 1:4 说，献祭的人“要按手在燔祭牲的头上，燔祭便蒙悦纳，为他赎罪”。这一课说，这表示动物代替人死，也让人看见罪带来的是死亡。", en: "Leviticus 1:4 says the worshiper lays his hand on the head of the burnt offering, and it is accepted to make atonement for him. The lesson says this shows the animal dying in the person's place, so that people see that sin brings death." }
+    explain: { zh: "利未记 1:4 说，献祭的人“要按手在燔祭牲的头上，燔祭便蒙悦纳，为他赎罪”。这一课说，很多基督徒把这理解为动物代替人死，也让人看见罪带来的是死亡。", en: "Leviticus 1:4 says the worshiper lays his hand on the head of the burnt offering, and it is accepted to make atonement for him. The lesson says many Christians understand this as the animal dying in the person's place, so that people see that sin brings death." }
 sources:
   - label: { zh: "迈蒙尼德《迷途指津》第三部第 32 章（Friedländer 英译，sacred-texts）", en: "Maimonides, Guide for the Perplexed III.32 (Friedländer translation, sacred-texts)" }
     url: "https://sacred-texts.com/jud/gfp/gfp168.htm"
@@ -73,9 +73,9 @@ The law also cared for the poor: “If he can't afford a lamb, then he shall bri
 
 - **罪是严重的**：利未记说：“活物的生命是在血中。我把这血赐给你们，可以在坛上为你们的生命赎罪”（利 17:11）。献祭让人看见，罪带来的是死亡。<br>
   **Sin is serious**: Leviticus says, “the life of the flesh is in the blood. I have given it to you on the altar to make atonement for your souls” (Leviticus 17:11). Sacrifice showed that sin leads to death.
-- **代替**：献祭的人“要按手在燔祭牲的头上，燔祭便蒙悦纳，为他赎罪”（利 1:4）。动物代替人死。<br>
-  **Substitution**: the worshipper “shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement for him” (Leviticus 1:4). The animal died in the person's place.
-- **神自己预备**：亚伯拉罕对以撒说：“神必自己预备作燔祭的羊羔”（创 22:8）。逾越节的晚上，神说：“我一见这血，就越过你们去”（出 12:13）。“这血是我赐给你们的”，说明赎罪的方法是神给的。<br>
+- **代替**：献祭的人“要按手在燔祭牲的头上，燔祭便蒙悦纳，为他赎罪”（利 1:4）。很多基督徒把这理解为动物代替人死。<br>
+  **Substitution**: the worshipper “shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement for him” (Leviticus 1:4). Many Christians understand this as the animal dying in the person's place.
+- **神自己预备**：亚伯拉罕对以撒说：“神必自己预备作燔祭的羊羔”（创 22:8）。逾越节的晚上，神说：“我一见这血，就越过你们去”（出 12:13）。神又说，他把这血赐给人（利 17:11），说明赎罪的方法是神给的。<br>
   **God provides**: Abraham told Isaac, “God will provide himself the lamb for a burnt offering” (Genesis 22:8). On the night of Passover God said, “When I see the blood, I will pass over you” (Exodus 12:13). “I have given it to you” shows that the means of atonement was God's gift.
 
 ## 先知的批评 | The prophets' criticism

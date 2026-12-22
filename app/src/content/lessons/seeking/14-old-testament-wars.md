@@ -44,7 +44,7 @@ check:
       - { zh: "所有基督徒都认为这些经文不成问题，不需要解释", en: "All Christians think these passages pose no problem and need no explanation" }
       - { zh: "基督徒普遍认为这些命令今天仍然照样适用", en: "Christians generally think these commands still apply today as they stand" }
     answer: 0
-    explain: { zh: "各种理解都同意一点：这些命令只属于那个特定的时间和地点，没有任何人可以拿来为今天的暴力辩护。", en: "All the understandings agree on one point: the commands belonged to that one time and place, and no one may use them to justify violence today." }
+    explain: { zh: "这一课介绍了几种不同的理解，也说这没有回答全部的问题。各种理解都同意一点：这些命令只属于那个特定的时间和地点，没有任何人可以拿来为今天的暴力辩护。", en: "The lesson sets out several understandings and says that not every question is answered. All of them agree on one point: the commands belonged to that one time and place, and no one may use them to justify violence today." }
   - q: { zh: "这一课举喇合的例子，说明什么？", en: "What does this lesson use the example of Rahab to show?" }
     options:
       - { zh: "愿意归向神的人得了保全", en: "Those who turned to God were spared" }
@@ -89,8 +89,8 @@ Below we look first at what the text itself supplies, and then at the ways Chris
 
 ## 基督徒的几种理解 | How Christians understand it
 
-对这些经文，认真的基督徒学者有不同的看法。Biola 大学的旧约学者 Charlie Trimm 把常见的回应归纳成几类：<br>
-Serious Christian scholars read these passages differently. Charlie Trimm, an Old Testament scholar at Biola University, groups the common responses as follows:
+对这些经文，认真的基督徒学者有不同的看法。下面几类回应，大致参考了 Biola 大学旧约学者 Charlie Trimm 的归纳：<br>
+Serious Christian scholars read these passages differently. The common responses below broadly follow a grouping by Charlie Trimm, an Old Testament scholar at Biola University:
 
 - **接受经文的记载，把它看作神在特定时刻的审判**。这种看法认为，神是生命的主，也是审判者。他在那个时候借以色列人审判迦南人，这是独特的事件，预示着末后的审判。很多福音派和改革宗的学者持这种看法。<br>
   **Accept the account as God's judgment at a particular moment.** On this view God is the Lord of life and the judge. At that time he judged the Canaanites through Israel, in a unique event that points ahead to the final judgment. Many evangelical and Reformed scholars hold this view.
@@ -104,11 +104,11 @@ There are also people who reject the God of the Bible because of these texts. It
 
 ## 几点可以确定的事 | A few things that are clear
 
-各种理解在几点上是一致的。第一，教会历来都不认为这些命令今天还适用。历史上有人引用这些经文为征服和屠杀辩护，这是对圣经的滥用。第二，新约没有给教会任何用武力传教的吩咐。第三，圣经从头到尾都说神会审判恶。如果世上的恶永远没有人追究，那并不是一个更好的世界。<br>
-The different understandings agree on several points. First, the church has never held that these commands apply today. People in history have quoted these texts to defend conquest and massacre, and that was an abuse of the Bible. Second, the New Testament gives the church no instruction to spread the faith by force. Third, the Bible says from beginning to end that God will judge evil. A world in which evil is never called to account would not be a better world.
+各种理解在几点上是一致的。第一，这些命令只属于那个时间和地点，今天不适用。历史上有人引用这些经文为征服和屠杀辩护，这是对圣经的滥用。第二，新约没有给教会任何用武力传教的吩咐。第三，圣经从头到尾都说神会审判恶。如果世上的恶永远没有人追究，那并不是一个更好的世界。<br>
+The different understandings agree on several points. First, the commands belonged to that time and place and do not apply today. People in history have quoted these texts to defend conquest and massacre, and that was an abuse of the Bible. Second, the New Testament gives the church no instruction to spread the faith by force. Third, the Bible says from beginning to end that God will judge evil. A world in which evil is never called to account would not be a better world.
 
-基督徒还会指出一件事：圣经里审判落得最重的地方是十字架。按基督信仰，神的儿子在那里亲自担当了罪的刑罚。这没有回答关于迦南的全部问题，但它说明了施行审判的是怎样的一位神。<br>
-Christians point to one more thing. The place in the Bible where judgment falls most heavily is the cross. According to the Christian faith, God's own Son bore the penalty of sin there. This does not answer every question about Canaan. It does show what kind of God it is who judges.
+基督徒还会指出一件事：圣经里审判落得最重的地方是十字架。按基督信仰，神的儿子在那里亲自为人的罪死了。这没有回答关于迦南的全部问题，但它说明了施行审判的是怎样的一位神。<br>
+Christians point to one more thing. The place in the Bible where judgment falls most heavily is the cross. According to the Christian faith, God's own Son died there for human sin. This does not answer every question about Canaan. It does show what kind of God it is who judges.
 
 你不需要现在就接受其中任何一种理解。可以带着这个问题继续读，也可以找人一起讨论。<br>
 You do not need to accept any of these understandings now. You can keep reading with the question open, and you can talk it through with others.

@@ -37,7 +37,7 @@ check:
       - { zh: "代祷使接受手术的病人并发症减少了一半", en: "Prayer halved complications among surgery patients" }
       - { zh: "被代祷的病人都比别人活得更久", en: "Prayed-for patients all lived longer than the others" }
     answer: 0
-    explain: { zh: "研究者自己说明，这项研究只测试了一种标准化的代祷，没有回答神是否垂听祷告的问题。", en: "The researchers themselves stated that the study tested one standardised kind of intercession and did not address whether God answers prayer." }
+    explain: { zh: "不确定有没有人代祷的两组病人，并发症比例差不多。研究者自己说明，这项研究只测试了一种标准化的代祷，没有回答神是否垂听祷告的问题。", en: "The two groups of patients who were unsure whether anyone was praying for them had about the same rate of complications. The researchers themselves stated that the study tested one standardised kind of intercession and did not address whether God answers prayer." }
   - q: { zh: "耶稣在马太福音 6:7-8 怎样讲祷告？", en: "What does Jesus say about prayer in Matthew 6:7-8?" }
     options:
       - { zh: "不可用许多重复话，父早已知道你们所需", en: "Do not babble; the Father knows your needs" }
@@ -62,6 +62,9 @@ further:
 sources:
   - label: { zh: "代祷对心脏手术病人没有帮助（Harvard Gazette，2006 年）", en: "Prayers don't help heart surgery patients (Harvard Gazette, 2006)" }
     url: "https://news.harvard.edu/gazette/story/2006/04/prayers-dont-help-heart-surgery-patients/"
+  - label: { zh: "STEP 研究摘要（美国心脏病学会）", en: "STEP trial summary (American College of Cardiology)" }
+    url: "https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2010/02/23/19/21/STEP"
+    kind: reference
 ---
 
 ## 一项研究 | One study
@@ -69,8 +72,8 @@ sources:
 2006 年，《美国心脏杂志》发表了一项研究，简称 STEP，由哈佛医学院的赫伯特·本森主持。研究在六家医院进行，对象是 1802 位做冠状动脉搭桥手术的病人。病人分成三组：第一组有人代祷，但病人不确定；第二组没有人代祷，病人也不确定；第三组有人代祷，病人自己也知道。代祷的人是陌生人，按规定的内容祷告十四天。<br>
 In 2006 the American Heart Journal published a study known as STEP, led by Herbert Benson of Harvard Medical School. It was carried out in six hospitals with 1,802 patients undergoing coronary bypass surgery. The patients were divided into three groups. The first was prayed for without being sure of it. The second was not prayed for and was likewise unsure. The third was prayed for and knew it. Those who prayed were strangers, who prayed in set words for fourteen days.
 
-结果是：前两组的并发症比例没有明显差别。知道有人为自己代祷的那一组，并发症反而略多一些（59% 对 51%）。研究者说，他们对此没有明确的解释，也说明这项研究没有回答神是否垂听祷告。<br>
-The result: the first two groups showed no significant difference in complications. The group that knew it was being prayed for had somewhat more complications (59 percent against 51 percent). The researchers said they had no clear explanation for this, and they stated that the study did not address whether God answers prayer.
+结果是：前两组的并发症比例没有明显差别（有人代祷的 52%，没有人代祷的 51%）。知道有人为自己代祷的那一组，并发症反而略多一些（59%）。研究者说，他们对此没有明确的解释，也说明这项研究没有回答神是否垂听祷告。<br>
+The result: the first two groups showed no significant difference in complications (52 percent with prayer, 51 percent without). The group that knew it was being prayed for had somewhat more complications (59 percent). The researchers said they had no clear explanation for this, and they stated that the study did not address whether God answers prayer.
 
 这项研究值得诚实地面对。它说明，祷告并不像一种药，按剂量服用就产生可以统计的效果。<br>
 The study deserves to be faced squarely. It shows that prayer does not behave like a drug that yields a measurable effect when taken in a set dose.

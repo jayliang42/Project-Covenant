@@ -44,7 +44,7 @@ check:
       - { zh: "看法不同：多数说灵魂与主同在，也有炼狱和无知觉的看法", en: "Views differ: most say with the Lord; others hold purgatory or soul sleep" }
       - { zh: "所有基督徒对此的看法完全一样，历来没有分歧", en: "All Christians agree and always have" }
     answer: 1
-    explain: { zh: "这一课说，这段时间的细节圣经说得不多，各传统的理解不同：多数新教和东正教说灵魂立刻与基督同在，天主教讲炼净，安息日会说死是没有知觉的状态。圣经没有教导转世（来 9:27）。", en: "The lesson says Scripture gives few details about this period and the traditions differ: most Protestants and Orthodox say the soul is at once with Christ, Catholics teach a purification, and Adventists say death is an unconscious state. The Bible does not teach rebirth (Hebrews 9:27)." }
+    explain: { zh: "这一课说，这段时间的细节圣经说得不多，各传统的理解不同：多数新教说灵魂立刻与基督同在，东正教说义人的灵魂在安息里预先尝到将来的福乐，天主教讲炼净，安息日会说死是没有知觉的状态。圣经没有教导转世（来 9:27）。", en: "The lesson says Scripture gives few details about this period and the traditions differ: most Protestants say the soul is at once with Christ, the Orthodox say the righteous rest with a foretaste of what is to come, Catholics teach a purification, and Adventists say death is an unconscious state. The Bible does not teach rebirth (Hebrews 9:27)." }
   - q: { zh: "按这一课，各传统都同意基督徒最终的盼望是什么？", en: "According to this lesson, what final Christian hope do all traditions agree on?" }
     options:
       - { zh: "身体复活，和新天新地", en: "The resurrection of the body and a new heaven and earth" }
@@ -57,6 +57,12 @@ sources:
     url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.html"
   - label: { zh: "基督复临安息日会基本信仰第 26 条：死亡和复活", en: "Seventh-day Adventist Fundamental Belief 26: Death and Resurrection" }
     url: "https://www.adventist.org/death-and-resurrection/"
+  - label: { zh: "问答：祷告与死亡（美洲正教会）", en: "Questions and answers: Mary, prayer, death (Orthodox Church in America)" }
+    url: "https://oca.org/questions/teaching/mary-prayer-death"
+    kind: primary
+  - label: { zh: "莫斯科的菲拉列特《东正教详细教理问答》第 372–377 问", en: "Longer Catechism of St Philaret of Moscow, questions 372–377" }
+    url: "https://www.pravoslavieto.com/docs/eng/Orthodox_Catechism_of_Philaret.htm"
+    kind: primary
 ---
 
 ## 圣经怎样讲死亡 | What the Bible says about death
@@ -75,8 +81,10 @@ The New Testament says a few things about believers after death. Jesus told the 
 这段时间的细节，圣经说得不多，各传统的理解不同：<br>
 Scripture says little about the details of this period, and the traditions understand it differently:
 
-- **多数新教和东正教**：信徒死后，灵魂立刻与基督同在，等候身体复活。东正教会为离世的人祷告，但没有天主教那样的炼狱教义。<br>
-  **Most Protestants and Orthodox**: At death believers' souls are immediately with Christ, awaiting the resurrection of the body. The Orthodox Church prays for the departed but has no doctrine of purgatory like the Catholic one.
+- **多数新教**：信徒死后，灵魂立刻与基督同在，等候身体复活。<br>
+  **Most Protestants**: At death believers' souls are immediately with Christ, awaiting the resurrection of the body.
+- **东正教**：义人的灵魂在光明和安息里，预先尝到将来的福乐；完全的福乐要等到身体复活和最后的审判。东正教会为离世的人祷告，但没有天主教那样的炼狱教义。<br>
+  **Orthodox**: The souls of the righteous are in light and rest, with a foretaste of the happiness to come; the fullness waits for the resurrection of the body and the last judgment. The Orthodox Church prays for the departed but has no doctrine of purgatory like the Catholic one.
 - **天主教**：《天主教教理》第 1030 条说，在神的恩宠中死去、但还没有完全洁净的人，虽然已确定得救，死后还要经过炼净，才能进入天上的喜乐。天主教也为离世的人祈祷。新教不接受炼狱的教义。<br>
   **Catholic**: Paragraph 1030 of the Catechism says that those who die in God's grace but are not yet fully purified, though assured of eternal salvation, undergo purification after death in order to enter the joy of heaven. Catholics also pray for the dead. Protestants do not accept the doctrine of purgatory.
 - **基督复临安息日会**：基本信仰第 26 条说，死亡对所有人都是“没有知觉的状态”，直到基督再来时义人复活。<br>

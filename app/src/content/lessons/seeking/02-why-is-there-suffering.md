@@ -61,6 +61,9 @@ sources:
     url: "https://iep.utm.edu/evil-log/"
   - label: { zh: "证据的苦难问题（网络哲学百科）", en: "The Evidential Problem of Evil (Internet Encyclopedia of Philosophy)" }
     url: "https://iep.utm.edu/evil-evi/"
+  - label: { zh: "《圣经诗歌基础》第 13 章：哀歌（PALNI 开放教材）", en: "Elements of Biblical Poetry, chapter 13: Laments (PALNI open textbook)" }
+    url: "https://pressbooks.palni.org/elementsofbiblicalpoetry/chapter/13-laments/"
+    kind: reference
 ---
 
 ## 一个沉重的问题 | A heavy question
@@ -80,8 +83,8 @@ In Job, the Psalms, and the four Gospels, Scripture first rules out three answer
    **"Pain is only an illusion"**: Scripture treats pain as real. It calls death an "enemy" (1 Corinthians 15:26), and Jesus wept at the grave of his friend Lazarus (John 11:35).
 2. **“受苦一定是因为犯了罪”**：约伯无故失去一切，三个朋友却认定他暗中犯了罪。全书结尾，神责备这三个朋友说得不对（伯 42:7）。耶稣也否定了一种说法：这人生来瞎眼，是因为他自己或父母犯了罪（约 9:1-3）。<br>
    **"Suffering always means you sinned"**: When Job lost everything without cause, his three friends insisted he had sinned in secret. At the end of the book God rebukes the three friends for not speaking rightly (Job 42:7). Jesus also rejected the idea that a man was born blind because he or his parents had sinned (John 9:1–3).
-3. **“信徒应该强颜欢笑”**：《诗篇》里超过三分之一是“哀歌”（lament）。圣经教人把“我的神，你为什么远离我”这样的话直接带到神面前。<br>
-   **"Believers should put on a smile"**: Over a third of the Psalms are laments. Scripture teaches people to bring words like "My God, why are you so far from me?" straight to God.
+3. **“信徒应该强颜欢笑”**：《诗篇》里大约三分之一是“哀歌”（lament）。圣经教人把“我的神，你为什么远离我”这样的话直接带到神面前。<br>
+   **"Believers should put on a smile"**: About a third of the Psalms are laments. Scripture teaches people to bring words like "My God, why are you so far from me?" straight to God.
 
 ## 圣经的三方面回应 | Three parts of the Bible's response
 

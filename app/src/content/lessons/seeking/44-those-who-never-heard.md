@@ -33,7 +33,7 @@ check:
       - { zh: "借着神所造之物", en: "Through what God made" }
     answer: 2
     explain: { zh: "罗马书 1:20 说，自从造天地以来，神的永能和神性是明明可知的，虽是眼不能见，但借着所造之物就可以晓得。各传统对没有听过福音的人会怎样，看法不同，本课有介绍。", en: "Romans 1:20: since creation God's eternal power and divine nature have been clearly seen, understood through what has been made. Traditions differ on what happens to those who never heard, as the lesson explains." }
-  - q: { zh: "保罗说“没有传道的，怎能听见呢？”他接着讲的是什么？", en: "Paul asks, “How will they hear without a preacher?” What is he talking about?" }
+  - q: { zh: "保罗说“没有传道的，怎能听见呢？”他讲的是什么？", en: "Paul asks, “How will they hear without a preacher?” What is he talking about?" }
     options:
       - { zh: "人不需要听福音", en: "People need not hear" }
       - { zh: "只有犹太人可以听", en: "Only Jews may hear" }
@@ -77,10 +77,10 @@ Christians agree that salvation is through Jesus, but they differ about those wh
 
 - **需要在今生听见并相信**：奥古斯丁认为，没有听过福音的人不能得救。<br>
   **One must hear and believe in this life**: Augustine held that those who never heard the gospel cannot be saved.
-- **借着基督得救，却不一定明确知道他**：有些神学家认为，一些没有听过的人可能凭着对神有限的认识回应神，仍然是因基督的工作得救。天主教梵二会议说，那些“非因自己的过错”而不认识福音、却真诚寻求神的人，也能得救。<br>
-  **Saved through Christ without explicitly knowing him**: some theologians hold that some who never heard may respond to God with the knowledge they have and still be saved because of Christ's work. The Second Vatican Council said that those who “through no fault of their own do not know the Gospel” but “sincerely seek God” can attain salvation.
-- **死后还有机会听**：早期教会的一些作者认为，基督曾向死人传福音，他们引用彼得前书 3:19 和 4:6。这两处经文怎样解释，学者们意见不同。<br>
-  **A chance to hear after death**: some early church writers held that Christ preached to the dead, citing 1 Peter 3:19 and 4:6. Scholars disagree on how to read these passages.
+- **借着基督得救，却不一定明确知道他**：有些神学家认为，一些没有听过的人可能凭着对神有限的认识回应神，仍然是因基督的工作得救。天主教梵二会议说，那些“非因自己的过错”而不认识福音、却真诚寻求神、在恩典推动下按良心去行神旨意的人，也能得救。<br>
+  **Saved through Christ without explicitly knowing him**: some theologians hold that some who never heard may respond to God with the knowledge they have and still be saved because of Christ's work. The Second Vatican Council said that those who “through no fault of their own do not know the Gospel” but “sincerely seek God” and, moved by grace, try to do his will as their conscience shows it, can attain salvation.
+- **死后还有机会听**：早期教会的一些作者认为，基督曾向死人传福音。这种看法常和彼得前书 3:19、4:6 连在一起。这两处经文怎样解释，学者们意见不同。<br>
+  **A chance to hear after death**: some early church writers held that Christ preached to the dead. This view is often linked with 1 Peter 3:19 and 4:6. Scholars disagree on how to read these passages.
 - **把不知道的交给神**：有的基督徒在这个问题上不下结论，把它交给神的公义和怜悯。例如有的教会在葬礼祷文中，把不知道结局的人交托给神，相信神会行公义。“隐秘的事是属耶和华我们神的；惟有明显的事是永远属我们和我们子孙的”（申 29:29）。<br>
   **Leaving the unknown with God**: some Christians draw no firm conclusion on this question and leave it with God's justice and mercy. Some churches, for example, commend the dead whose end they do not know to God in funeral prayers, trusting that God will do right. “The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever” (Deuteronomy 29:29).
 

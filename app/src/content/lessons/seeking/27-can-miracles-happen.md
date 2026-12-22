@@ -48,7 +48,7 @@ check:
     answer: 0
     explain: { zh: "这一课引斯坦福哲学百科说，一件神迹可信不可信，很大程度上取决于你原来是否认为有神。如果有神，问题就变成某一个具体的神迹有没有足够的证据。", en: "The lesson cites the Stanford Encyclopedia of Philosophy: whether a miracle report is credible depends largely on whether one already thinks there is a God. If there is, the question becomes whether a particular miracle has enough evidence." }
 sources:
-  - label: { zh: "神迹（斯坦福哲学百科，Larmer）", en: "Miracles (Stanford Encyclopedia of Philosophy, Larmer)" }
+  - label: { zh: "神迹（斯坦福哲学百科，McGrew、Larmer）", en: "Miracles (Stanford Encyclopedia of Philosophy, McGrew and Larmer)" }
     url: "https://plato.stanford.edu/entries/miracles/"
 ---
 
@@ -77,8 +77,8 @@ The Stanford Encyclopedia of Philosophy entry on miracles surveys several ways p
 
 - **怎样定义神迹。** 如果有一位神，神在自然中做一件平常不会发生的事，这算不算“违反”自然律？自然律描述的是没有外力介入时事情通常怎样发生。批评者说，把神迹定义为“违反”，可能已经预设了答案。<br>
   **How to define a miracle.** If God exists and does something in nature that would not ordinarily happen, does that “violate” the laws of nature? Laws describe how things usually go when nothing outside intervenes. Critics say that defining a miracle as a “violation” may already assume the answer.
-- **怎样衡量见证。** 哲学家用概率的方法重新检验休谟的说法。有人认为，若有足够多彼此独立的见证人，就可以胜过事件本身的不太可能；也有人指出，现实中的见证常常不是彼此独立的。2000 年，科学哲学家厄曼（John Earman）出版了一本书，标题就说休谟论证的第一部分是“彻底的失败”。这些讨论还在继续。<br>
-  **How to weigh testimony.** Philosophers have re-examined Hume's claim using probability. Some argue that enough independent witnesses could outweigh an event's improbability; others point out that real testimony is often not independent. In 2000 the philosopher of science John Earman published a book whose title calls the first part of Hume's argument an “abject failure.” The discussion continues.
+- **怎样衡量见证。** 哲学家用概率的方法重新检验休谟的说法。有人认为，若有足够多彼此独立的见证人，就可以胜过事件本身的不太可能；也有人指出，现实中的见证常常不是彼此独立的。2000 年，科学哲学家厄曼（John Earman）出版了《休谟的彻底失败》（Hume's Abject Failure）一书，认为休谟文章的第一部分是失败的。这些讨论还在继续。<br>
+  **How to weigh testimony.** Philosophers have re-examined Hume's claim using probability. Some argue that enough independent witnesses could outweigh an event's improbability; others point out that real testimony is often not independent. In 2000 the philosopher of science John Earman published Hume's Abject Failure, which judges the first part of Hume's essay a failure. The discussion continues.
 - **背景信念的作用。** 这个条目指出，一件神迹可信不可信，很大程度上取决于你原来是否认为有神。如果有神，神迹就不是不可能的事，问题变成某一个具体的神迹有没有足够的证据。如果没有神，再多的见证也很难让人接受。<br>
   **The role of background beliefs.** The entry points out that whether a miracle is credible depends heavily on whether one already thinks God exists. If God exists, miracles are not impossible, and the question becomes whether a particular miracle has enough evidence. If there is no God, even a great deal of testimony will be hard to accept.
 

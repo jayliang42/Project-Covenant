@@ -46,7 +46,7 @@ check:
       - { zh: "神的时间表已经全部告诉人了", en: "God has told people his whole timetable" }
       - { zh: "神早已忘记了自己的应许", en: "God has long forgotten his promise" }
     answer: 0
-    explain: { zh: "彼得说：“主看一日如千年，千年如一日”（彼后 3:8）。他又说，神迟延审判，是因为他“宽容你们”（彼后 3:9）。这一课说，我们觉得漫长的时间，在神看来不一样。", en: "Peter says that with the Lord one day is as a thousand years and a thousand years as one day (2 Peter 3:8), and that God delays because he is patient with us (2 Peter 3:9). The lesson says time that feels long to us looks different to God." }
+    explain: { zh: "彼得说：“主看一日如千年，千年如一日”（彼后 3:8）。他又说，主并没有耽延他的应许，他是“宽容你们”（彼后 3:9）。这一课说，我们觉得漫长的时间，在神看来不一样。", en: "Peter says that with the Lord one day is as a thousand years and a thousand years as one day (2 Peter 3:8), and that the Lord is not slow about his promise; he is patient with us (2 Peter 3:9). The lesson says time that feels long to us looks different to God." }
 ---
 
 ## 时候满足 | The fullness of the time
@@ -74,8 +74,8 @@ Paul says that God, “in God's forbearance,” passed over former sins “to de
 
 ## 神的时间不同于我们的时间 | God's time is not our time
 
-彼得提醒我们：“主看一日如千年，千年如一日”（彼后 3:8）。我们觉得漫长的时间，在神看来不一样。他又说，神迟延审判，是因为他“宽容你们”（彼后 3:9）。神的时间常常超过我们的理解，可是十字架和复活告诉我们，他的心意是拯救。<br>
-Peter reminds us that “one day is with the Lord as a thousand years, and a thousand years as one day” (2 Peter 3:8). What seems long to us looks different to God. He adds that God delays judgment because “he is patient with us” (2 Peter 3:9). God's timing often goes beyond our understanding, yet the cross and resurrection show that his purpose is to save.
+彼得提醒我们：“主看一日如千年，千年如一日”（彼后 3:8）。我们觉得漫长的时间，在神看来不一样。他又说，主并没有耽延他的应许，他是“宽容你们”（彼后 3:9）。神的时间常常超过我们的理解，可是十字架和复活告诉我们，他的心意是拯救。<br>
+Peter reminds us that “one day is with the Lord as a thousand years, and a thousand years as one day” (2 Peter 3:8). What seems long to us looks different to God. He adds that the Lord is not slow about his promise; “he is patient with us” (2 Peter 3:9). God's timing often goes beyond our understanding, yet the cross and resurrection show that his purpose is to save.
 
 “从来没有听过福音的人会怎样？”一课讨论没有听过福音的人，“怎样在旧约里读出基督”一课讲旧约怎样预备基督的来临。<br>
 The lesson on those who never heard discusses that question, and the lesson on reading the Old Testament through Christ shows how the Old Testament prepares for his coming.
