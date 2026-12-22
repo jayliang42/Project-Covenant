@@ -97,6 +97,23 @@ The check reports a word that is not in the glossary, an easy-to-mix-up pair lis
 `check_lessons.py --update-lock` keeps the example verses in the lock, so a card verse stays there even if no lesson cites it.<br>
 `check_lessons.py --update-lock` 会把例句一起留在锁文件里，所以即使没有课引用某节例句，它也不会被删掉。
 
+<a id="page-shots"></a>
+## Picture the Pages of a Build | 给构建好的页面截图
+
+```bash
+python3 app/tools/page_shots.py --dist app/dist --out DIR
+python3 app/tools/page_shots.py --dist app/dist --out DIR --previous OLD
+```
+
+The script takes 16 pictures at phone width (390 pixels): the home page, one lesson, the review page and the “Me” page, each in Chinese and English, light and dark. The learner's record, the clock and the order of quiz options are fixed, so two runs on one build give the same pictures. It needs a finished build and Playwright for Python with Chromium.<br>
+这个脚本按手机宽度（390 像素）截 16 张图：首页、一课、复习页和“我的”页，各有中文和英文、浅色和深色。学习记录、时钟和测验选项的顺序都是固定的，所以同一份构建截两次，图是一样的。运行需要先构建好应用，还要有 Python 版的 Playwright 和 Chromium。
+
+`OLD` is an earlier build, or the `current` folder of an earlier run. `DIR/report.md` lists the pages that changed and the share of changed pixels. For each changed page, `previous/` holds the earlier picture and `diff/` shows the changed pixels in red. When something is added near the top of a page, everything below it moves, so the share can be large for a small edit.<br>
+`OLD` 是上一次的构建，或者上一次运行得到的 `current` 文件夹。`DIR/report.md` 列出有变化的页面和变化像素的比例。每个有变化的页面，`previous/` 里有上一次的图，`diff/` 里用红色标出变化的像素。页面上方加了东西，下面的内容会整体移动，所以小改动也可能得出很大的比例。
+
+A changed page does not fail the check. The script exits with 1 only when a page does not render, throws a script error, or scrolls sideways. CI runs it on every pull request, compares with the pictures that `main` kept last, and uploads the folder as `covenant-app-page-shots`. When `main` has kept no pictures yet, or this script has changed since then, CI uploads the new pictures alone.<br>
+页面有变化不算失败。只有页面显示不出来、脚本报错，或者页面能左右滚动，退出码才是 1。CI 在每个 PR 上运行它，和 `main` 最近留下的截图对比，再把文件夹作为 `covenant-app-page-shots` 上传。`main` 还没有留下截图，或者这个脚本后来改过，CI 就只上传新的截图。
+
 <a id="new-verses"></a>
 ## Cite a New Verse | 引用新的经文
 
