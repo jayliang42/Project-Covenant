@@ -70,6 +70,25 @@ python3 app/tools/review_packet.py grade --packets DIR
 A lesson that lists sources gets a note that the reviewer may open those sources, and only those. A chapter-reading lesson gets its whole chapter when `.sources/` is present. Without it the packet holds only the cited verses.<br>
 列了来源的课，材料里会注明审的 agent 可以打开这些来源，而且只能打开这些。有 `.sources/` 时，逐章读经的课会带上整章经文。没有的话，材料里只有课文引用的经节。
 
+The same script makes packets for the glossary, one packet per group:<br>
+同一个脚本也能给词汇表生成材料，每组词一份：
+
+```bash
+python3 app/tools/review_packet.py groups
+python3 app/tools/review_packet.py make --out DIR --glossary terms-0
+python3 app/tools/review_packet.py make --out DIR --glossary all --changed origin/main
+python3 app/tools/review_packet.py grade --packets DIR
+```
+
+`groups` lists the id of each group, its number of entries, and how many of them have an entry in `words.yaml`. Repeat `--glossary` to take several groups, or write `all`. With `--changed`, the packets hold only the entries whose glossary text or word card has changed since the branch left that ref. Changes that are not committed yet are included.<br>
+`groups` 列出每组的 id、条目数，以及其中有多少条在 `words.yaml` 里有内容。要取几组，就重复写 `--glossary`，也可以写 `all`。加上 `--changed`，材料里只有从分支离开那个 ref 以后，词汇表文字或词语卡改过的条目。还没有提交的改动也算在内。
+
+A packet shows each entry in both languages, the verses it names with their text, the pages it links to, and its word card. It has no quiz, so there is no second file. The reviewer lists the entries it has read under `reviewed`, and `grade` reports a missing entry as `INVALID`. In the last line of `grade`, one group counts as one lesson.<br>
+材料里有每个条目的中英文、它列出的经节和经文、它链接到的页面，以及它的词语卡。材料没有测验，所以没有第二个文件。审的 agent 把读过的条目列在 `reviewed` 里，缺了条目，`grade` 会报告 `INVALID`。`grade` 的最后一行里，一组词算作一课。
+
+The lock does not hold every verse the glossary names. Run `fetch_sources.py` first to get them all. Without it, `make` prints the number of verses without text, and the packet names them.<br>
+锁文件没有收录词汇表列出的每一节经文。先运行 `fetch_sources.py`，就能得到全部经文。没有运行的话，`make` 会印出有多少节没有文字，材料里也会写明是哪几节。
+
 ```bash
 python3 app/tools/review_bench.py make --out DIR --planted FILE
 python3 app/tools/review_bench.py score --packets DIR --planted FILE

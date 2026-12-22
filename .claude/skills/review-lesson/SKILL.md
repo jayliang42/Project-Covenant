@@ -18,6 +18,18 @@ You check what the scripts cannot check: whether the lesson says what the passag
 6. Go through the checks below and add findings to the same file.<br>照下面的清单检查，把发现的问题写进同一个文件。
 7. Tell the agent that asked that you are done. It runs `python3 app/tools/review_packet.py grade --packets DIR`.<br>告诉请你审阅的 agent 你做完了。由它运行 `python3 app/tools/review_packet.py grade --packets DIR`。
 
+## A glossary group | 词汇表的一组词
+
+A packet named `glossary__<group>.md` holds glossary entries and their word cards. The checks, severities and rules below apply to an entry as they do to a lesson. These points differ:<br>
+名为 `glossary__<group>.md` 的材料里是词汇表条目和它们的词语卡。下面的清单、轻重和规矩，用在课上怎样，用在条目上也怎样。不同的地方有这些：
+
+- There is no quiz and no `.after.md` file. Skip steps 4 and 5.<br>没有测验，也没有 `.after.md` 文件。跳过第 4 步和第 5 步。
+- Read the definition in both languages, then the verses. Check that each sentence of the definition agrees with the verses the entry names, and that the two languages name the same verses.<br>先读两种语言的释义，再读经文。核对释义的每一句和条目列出的经文是否相符，两种语言列出的经节是否相同。
+- Check the word card. The example verse should use the word in the sense the definition gives. The definitions of two words that are easy to mix up should show how they differ. The question should say the same thing in both languages.<br>核对词语卡。例句里这个词的意思，要和释义相符。两个容易混淆的词，释义要能看出它们的区别。提问的中英文要说同一件事。
+- You may open the pages an entry links to, and only these. For a statement from outside the Bible, look for support there. When a page does not support it, say so in a `fact` finding.<br>可以打开条目链接到的页面，而且只能打开这些。圣经以外的说法，到那里找依据。页面不支持那句话，就写一条 `fact` 类的记录说明。
+- If the packet says that the text of a verse is not in the lock, do not judge that verse from memory. Tell the agent that asked, so that it can make the packet again with the full texts.<br>材料里写着某一节的文字不在锁文件里（not in the lock）时，不要凭记忆判断那一节。告诉请你审阅的 agent，让它用完整的原文重新生成材料。
+- Write one file for the group, `findings/glossary__<group>.json`. Add the id of an entry to `reviewed` after you have checked that entry. Start `where` with the entry id. `grade` reports every entry that is missing from `reviewed`.<br>一组词写一个文件：`findings/glossary__<group>.json`。查完一个条目，再把它的 id 加进 `reviewed`。`where` 以条目的 id 开头。`reviewed` 里缺了哪个条目，`grade` 会报告出来。
+
 ## What to check | 查什么
 
 | Kind / 类别 | Question / 要问的问题 |

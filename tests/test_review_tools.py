@@ -14,6 +14,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "app" / "tools"))
 import bench_templates  # noqa: E402
+import check_cards  # noqa: E402
 import review_bench as bench  # noqa: E402
 import review_packet as rp  # noqa: E402
 
@@ -112,6 +113,153 @@ class Packet(unittest.TestCase):
         loose = {"1": " " + self.key["quiz"]["1"]["answer"].lower(), "2": [x.lower() for x in self.key["quiz"]["2"]["answer"]],
                  "3": {k: v.upper() for k, v in self.key["quiz"]["3"]["answer"].items()}}
         self.assertFalse(rp.failed(rp.grade_one("x", self.key, {"answers": loose})))
+
+
+GLOSSARY = """# Glossary | 词汇表
+
+<a id="glossary-index"></a>
+## Find a Word | 查找词语
+
+- [Grace / 恩典](#grace)
+
+<a id="terms-0"></a>
+## First Words | 第一组词
+
+An introduction.<br>
+一段说明。
+
+<a id="grace"></a>
+### Grace | 恩典
+
+Help given freely (John 3:16). See [mercy](#mercy).
+白白的帮助（约翰福音 3:16）。见[怜悯](#mercy)。
+
+[Read more | 延伸阅读](../Bible_Timeline/Guide.md#part)
+
+<a id="mercy"></a>
+### Mercy | 怜悯
+
+Pity for a person in need.<br>
+对有需要的人的同情。
+
+**Read | 阅读：** Genesis 1:1–2; Genesis 1:99 / 创世记 1:1–2；创世记 1:99
+
+<a id="further-study-terms"></a>
+## Further Study | 继续研读
+
+<a id="canon"></a>
+### Canon | 正典
+
+A list of books.<br>
+一份书目。
+
+[Back to First Steps | 返回第一步](../x.md)
+"""
+WORDS = {"grace": {"verse": "John 3:16", "confuse": ["mercy"], "situation": {"zh": "恩典是什么？", "en": "What is grace?"}},
+         "mercy": {"confuse": ["grace"]}}
+LOCK = {"John 3:16": ["For God so loved the world", "神爱世人"], "Genesis 1:1": ["In the beginning", "起初"]}
+
+
+class Glossary(unittest.TestCase):
+    def setUp(self):
+        for p in (mock.patch.dict(rp.bible._state, {"sources": False, "lock": LOCK}), mock.patch.dict(rp.bible.USED, clear=True)):
+            p.start()
+            self.addCleanup(p.stop)
+        self.groups = rp.glossary_groups(GLOSSARY)
+        every = {e["id"]: e for g in self.groups for e in g["entries"]}
+        self.front, self.key, self.missing = rp.build_glossary(self.groups[0], WORDS, every)
+
+    def make(self, *argv, groups=None, words=None):
+        """Run `make` on the fixture; returns the folder and the printed text."""
+        out, text = Path(tempfile.mkdtemp()), io.StringIO()
+        with mock.patch.object(rp, "load_glossary", return_value=(groups or self.groups, words or WORDS)), \
+                mock.patch.object(rp.bible, "enable_sources", return_value=False), contextlib.redirect_stdout(text):
+            self.assertEqual(rp.main(["make", "--out", str(out), *argv]), 0)
+        return out, text.getvalue()
+
+    def test_groups_and_entries(self):
+        self.assertEqual([(g["id"], [e["id"] for e in g["entries"]]) for g in self.groups],
+                         [("terms-0", ["grace", "mercy"]), ("further-study-terms", ["canon"])])
+        self.assertEqual(self.groups[1]["entries"][0]["lines"], ["A list of books.", "一份书目。"])
+
+    def test_reads_the_same_words_as_the_card_check(self):
+        groups, words = rp.load_glossary()
+        ids = [e["id"] for g in groups for e in g["entries"]]
+        self.assertEqual(ids, list(check_cards.glossary_terms()))
+        self.assertLessEqual(set(words), set(ids))
+        self.assertTrue(all(len(e["lines"]) >= 2 for g in groups for e in g["entries"]))
+
+    def test_packet_shows_both_languages_verses_links_and_card(self):
+        for text in ("### Grace | 恩典", "- Help given freely (John 3:16). See [mercy](Glossary/README.md#mercy).", "- 白白的帮助",
+                     "- John 3:16 神爱世人 / For God so loved the world", "(Bible_Timeline/Guide.md#part)",
+                     "- Example verse: John 3:16", "- Easy to mix up with Mercy | 怜悯: Pity for a person in need. / 对有需要的人的同情。",
+                     "恩典是什么？ / What is grace?", "An introduction."):
+            self.assertIn(text, self.front)
+        self.assertNotIn("## Quiz", self.front)
+
+    def test_packet_names_verses_it_cannot_show(self):
+        self.assertIn("- Text not in the lock: Genesis 1:2", self.front)
+        self.assertIn("- Genesis 1:99 (no such verse)", self.front)
+        self.assertEqual(self.missing, 1)
+
+    def test_references_in_running_text(self):
+        def refs(text):
+            return [f"{n} {c}:{v}" for n, c, v in rp.cited(text)]
+
+        self.assertEqual(refs("1 John 1:9, 1 Peter 3:9; Psalm 2:2, 4"), ["I John 1:9", "I Peter 3:9", "Psalms 2:2", "Psalms 2:4"])
+        self.assertEqual(refs("(1 Corinthians 11:23–24)"), ["I Corinthians 11:23", "I Corinthians 11:24"])
+        self.assertEqual(refs("[Revelation](John_3:16) and [John 3](a/John 4:1)")[0], "John 3:1")
+        chapters = rp.cited("in Matthew 5 to 7, and")
+        self.assertEqual((chapters[0], chapters[-1]), (("Matthew", 5, 1), ("Matthew", 7, 29)))
+        self.assertEqual(len(rp.cited("Genesis 3 and the broken life")), 24)
+
+    def test_make_and_grade(self):
+        out, text = self.make("--glossary", "terms-0")
+        self.assertIn("packets: 1 in", text)
+        self.assertIn("entries: 2", text)
+        self.assertIn("verses without text: 1", text)
+        self.assertEqual({p.name for p in out.iterdir()}, {"glossary__terms-0.md", "key.json", "SCHEMA.txt", "findings"})
+        findings = out / "findings" / "glossary__terms-0.json"
+
+        def grade(hand_in):
+            findings.write_text(json.dumps(hand_in), encoding="utf-8")
+            printed = io.StringIO()
+            with contextlib.redirect_stdout(printed):
+                return rp.main(["grade", "--packets", str(out)]), printed.getvalue()
+
+        self.assertEqual(grade({"reviewed": ["grace", "mercy"], "findings": []})[0], 0)
+        status, printed = grade({"reviewed": ["grace"], "findings": []})
+        self.assertEqual(status, 1)
+        self.assertIn("INVALID entries not listed under reviewed: mercy", printed)
+        status, printed = grade({"reviewed": ["grace", "mercy"], "findings": [
+            {"kind": "zh-en", "severity": "error", "where": "grace, definition", "problem": "p"}]})
+        self.assertEqual(status, 1)
+        self.assertIn("glossary/terms-0: ERROR [zh-en] grace, definition: p", printed)
+
+    def test_changed_takes_new_text_and_new_cards(self):
+        def ids(groups):
+            return [(g["id"], [e["id"] for e in g["entries"]]) for g in groups]
+
+        same = rp.glossary_groups(GLOSSARY)
+        self.assertEqual(rp.only_changed(self.groups, WORDS, same, WORDS), [])
+        old = rp.glossary_groups(GLOSSARY.replace("Pity for", "Kindness to"))
+        self.assertEqual(ids(rp.only_changed(self.groups, WORDS, old, WORDS)), [("terms-0", ["mercy"])])
+        self.assertEqual(ids(rp.only_changed(self.groups, WORDS, same, {"mercy": WORDS["mercy"]})), [("terms-0", ["grace"])])
+        old = rp.glossary_groups(GLOSSARY.replace("An introduction", "Another"))
+        self.assertEqual(ids(rp.only_changed(self.groups, WORDS, old, WORDS)), [("terms-0", [])])
+
+    def test_changed_against_head_when_nothing_changed(self):
+        text = rp._at("HEAD", rp.GLOSSARY)
+        words = rp.yaml.safe_load(rp._at("HEAD", rp.WORDS))
+        out, printed = self.make("--glossary", "all", "--changed", "HEAD", groups=rp.glossary_groups(text), words=words)
+        self.assertIn("packets: 0 in", printed)
+        self.assertEqual(json.loads((out / "key.json").read_text(encoding="utf-8")), {})
+
+    def test_wrong_group_or_mixed_options_stop(self):
+        for argv in (["--glossary", "nonsense"], ["--glossary", "terms-0", "--unit", "x"], ["--glossary", "terms-0", "a.md"]):
+            with self.subTest(argv), self.assertRaises(SystemExit) as stop:
+                self.make(*argv)
+            self.assertIsInstance(stop.exception.code, str)
 
 
 class Bench(unittest.TestCase):
