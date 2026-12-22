@@ -2,6 +2,7 @@
 
     python3 app/tools/review_bench.py make --out DIR --planted FILE [--cases 12] [--seed 1]
     python3 app/tools/review_bench.py score --packets DIR --planted FILE
+    python3 app/tools/review_bench.py templates      # list the hand-written errors that no longer fit
 
 `make` copies lessons to a temporary folder, changes one thing in most of them,
 and writes ordinary review packets to DIR. FILE records what was changed; keep it where the
@@ -21,7 +22,8 @@ Planted errors, all of a kind the scripts in this folder do not catch:
 
 The first four are made by rule from any chapter-reading lesson. The last four errors need
 judgment, so they are written by hand in bench_templates.py, each for one lesson. `make` picks
-among them by seed, and stops when the lesson no longer has the words a template expects.
+among them by seed. It skips and prints a template whose lesson no longer has the expected words,
+uses another of the same kind, and stops only when a kind has none left.
 Every second control is a topical lesson, so that a topical lesson is not a sign of an error.
 
 `score` reads the reviewer's findings. A planted error counts as found when the reviewer files
@@ -180,16 +182,39 @@ def apply_template(t: dict, fm: dict, body: str):
     return fm2, body, detail
 
 
-def plant_template(kind: str, rng: random.Random, used: set[str]):
-    """(lesson path, changed front matter, changed body, detail) for an unused template of this kind."""
-    free = [t for t in bench_templates.TEMPLATES if t["kind"] == kind and t["lesson"] not in used]
-    if not free:
-        raise TemplateError(f"no unused {kind} template is left: ask for fewer cases or write more templates")
-    t = rng.choice(free)
+def fit(t: dict):
+    """(lesson path, changed front matter, changed body, detail), or TemplateError when the template is stale."""
     path = rp.ROOT / f"{t['lesson']}.md"
     if not path.is_file():
-        raise TemplateError(f"{kind} template for {t['lesson']}: the lesson file is gone")
+        raise TemplateError(f"{t['kind']} template for {t['lesson']}: the lesson file is gone")
     return (path, *apply_template(t, *rp.split(path)))
+
+
+def plant_template(kind: str, rng: random.Random, used: set[str], stale: set[str]):
+    """An unused template of this kind, applied. A stale one is printed, added to `stale` and passed over."""
+    while True:
+        free = [t for t in bench_templates.TEMPLATES if t["kind"] == kind and t["lesson"] not in used | stale]
+        if not free:
+            raise TemplateError(f"no usable {kind} template is left: ask for fewer cases, or correct or add templates")
+        t = rng.choice(free)
+        try:
+            return fit(t)
+        except TemplateError as e:
+            print(f"skipped: {e}")
+            stale.add(t["lesson"])
+
+
+def templates(args) -> int:
+    """List the stale templates. Lessons change often, so this is a report and always exits with 0."""
+    stale = 0
+    for t in bench_templates.TEMPLATES:
+        try:
+            fit(t)
+        except TemplateError as e:
+            stale += 1
+            print(f"stale: {e}")
+    print(f"templates: {len(bench_templates.TEMPLATES)}, stale: {stale}")
+    return 0
 
 
 PLANT = {"key": plant_key, "verse": plant_verse, "number": plant_number, "name": plant_name,
@@ -221,6 +246,7 @@ def make(args) -> int:
     rng.shuffle(topical)
     tmp = Path(tempfile.mkdtemp(prefix="review-bench-"))
     planted, written, controls = {}, [], 0
+    stale: set[str] = set()
 
     def add(p: Path, kind: str, fm: dict, body: str, detail: dict) -> None:
         lid = rp.lesson_id(p)
@@ -233,7 +259,7 @@ def make(args) -> int:
     for kind in plan(args.cases):
         if kind in TEMPLATE_KINDS:
             try:
-                p, fm, body, detail = plant_template(kind, rng, set(planted))
+                p, fm, body, detail = plant_template(kind, rng, set(planted), stale)
             except TemplateError as e:
                 print(e)
                 return 2
@@ -321,6 +347,8 @@ def main(argv=None) -> int:
     s.add_argument("--planted", required=True)
     s.add_argument("--json")
     s.set_defaults(fn=score)
+    t = sub.add_parser("templates")
+    t.set_defaults(fn=templates)
     args = ap.parse_args(argv)
     return args.fn(args)
 

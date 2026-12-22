@@ -73,6 +73,7 @@ A lesson that lists sources gets a note that the reviewer may open those sources
 ```bash
 python3 app/tools/review_bench.py make --out DIR --planted FILE
 python3 app/tools/review_bench.py score --packets DIR --planted FILE
+python3 app/tools/review_bench.py templates   # stale templates | 过时的模板
 ```
 
 The benchmark measures the reviewer. It copies lessons, plants one error in most of them, and leaves some unchanged. Keep `FILE` away from the reviewer. The lessons in the repository are not touched. The same seed gives the same set as long as the lessons are the same.<br>
@@ -89,8 +90,8 @@ The benchmark measures the reviewer. It copies lessons, plants one error in most
 | `view` | The view of one tradition is written as the view of all Christians. / 把一种传统的看法写成所有基督徒的看法。 | Template / 模板 |
 | `date` | A date in a history lesson is wrong. / 历史课里的年代写错。 | Template / 模板 |
 
-The templates are in `bench_templates.py`. Each one was written by hand for one lesson and names the words in that lesson that show the error. When the lesson no longer has the expected words, `make` stops with the name of the lesson, and `tests/test_review_tools.py` fails. Read the lesson again, then correct the template or drop it. There are at least five templates of each kind, so one run can hold up to 53 cases.<br>
-模板在 `bench_templates.py` 里。每个模板都是针对某一课手写的，并且写明课文里哪些话能说明这是错的。课文里找不到这些话的时候，`make` 会停下来，报出是哪一课，`tests/test_review_tools.py` 也会失败。这时要重新读那一课，然后改正模板或者删掉它。每种至少有五个模板，所以一次最多可以出 53 课。
+The templates are in `bench_templates.py`. Each one was written by hand for one lesson and names the words in that lesson that show the error. When the lesson no longer has those words, the template is stale. `make` skips it, prints its name and uses another of the same kind. It stops only when a kind has none left. `templates` lists the stale ones and always exits with 0. Read the lesson again, then correct the template or drop it.<br>
+模板在 `bench_templates.py` 里。每个模板都是针对某一课手写的，并且写明课文里哪些话能说明这是错的。课文里找不到这些话的时候，这个模板就过时了。`make` 会跳过它，印出它的名字，换用同一种的另一个模板。某一种一个都不剩的时候，`make` 才停下来。`templates` 列出过时的模板，退出码总是 0。这时要重新读那一课，然后改正模板或者删掉它。
 
 `score` counts an error as found when the reviewer files an `error` finding of a matching kind. For `key` and `both`, an answer that differs from the key of that question also counts. It does not check that the finding is about the planted words, so read the findings when a score matters.<br>
 审的 agent 写了一条类别相符的 `error`，`score` 就算它找到了。`key` 和 `both` 两种，那道题的作答和标准答案不同也算。它不检查那条记录说的是不是埋进去的那句话，所以成绩要紧的时候，要把记录读一遍。

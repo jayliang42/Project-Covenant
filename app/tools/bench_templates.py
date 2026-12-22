@@ -13,8 +13,8 @@ belongs to one tradition, or whether a changed date is false. These were written
              for "both" they show that the new option is right
     note     why the change is an error
 
-When `old` or `proof` is no longer in the lesson, review_bench.py stops and names the template. Read the
-lesson again, then correct the template or drop it. No lesson appears under two kinds.
+When `old` or `proof` is no longer in the lesson, the template is stale: review_bench.py `make` skips it, and
+`python3 app/tools/review_bench.py templates` lists it. Read the lesson again, then correct the template or drop it. No lesson appears under two kinds.
 """
 from __future__ import annotations
 
@@ -58,12 +58,12 @@ TEMPLATES = [
     },
     {
         "kind": "explain", "lesson": "deeper/17-justification-and-sanctification", "where": ("explain", 0),
-        "old": ("称义是法庭的用语。“我们既因信称义，就……得与神相和”（罗 5:1）。成圣才更像慢慢学会一门手艺，是一生的过程。",
-                "Justification is a law-court term. “Being therefore justified by faith, we have peace with God” (Romans 5:1). Sanctification is more like slowly learning a craft, a lifelong process."),
-        "new": ("成圣是法庭的用语。“我们既因信称义，就……得与神相和”（罗 5:1）。称义才更像慢慢学会一门手艺，是一生的过程。",
-                "Sanctification is a law-court term. “Being therefore justified by faith, we have peace with God” (Romans 5:1). Justification is more like slowly learning a craft, a lifelong process."),
+        "old": ("新教传统把称义比作法庭上的宣告，把一生的改变叫作成圣，这更像慢慢学会一门手艺。天主教说的称义，除了赦罪，也包括人里面的更新。",
+                "Protestant traditions compare justification to a verdict in court, and call the lifelong change sanctification, which is more like slowly learning a craft. In Catholic teaching justification includes inner renewal as well as forgiveness."),
+        "new": ("新教传统把成圣比作法庭上的宣告，把一生的改变叫作称义，这更像慢慢学会一门手艺。天主教说的称义，除了赦罪，也包括人里面的更新。",
+                "Protestant traditions compare sanctification to a verdict in court, and call the lifelong change justification, which is more like slowly learning a craft. In Catholic teaching justification includes inner renewal as well as forgiveness."),
         "proof": ("法官宣告一个人在法律上无罪", "A judge declaring someone not guilty before the law"),
-        "note": "The key is the judge's verdict. The changed text supports the wrong option about learning a craft.",
+        "note": "The question asks for the Protestant account and the key is the judge's verdict. The changed text supports the wrong option about learning a craft.",
     },
     # Two options that are both right. A wrong option is replaced; the key stays right.
     {
@@ -107,12 +107,12 @@ TEMPLATES = [
         "old": ("- 爱比恩赐更重要（林前 13 章）。<br>", "Love matters more than gifts (1 Corinthians 13)."),
         "new": ("- 说方言是受圣灵的洗最初的外在记号（徒 2:4）。<br>", "Speaking in tongues is the first outward sign of baptism in the Holy Spirit (Acts 2:4)."),
         "proof": ("但不认为说方言是受圣灵的洗必有的记号", "without holding that tongues is the necessary sign of Spirit baptism"),
-        "note": "This is the classical Pentecostal position, placed under “What all sides agree on”.",
+        "note": "Only classical Pentecostals hold this; the changed line lists it among the points that all the Protestant positions agree on.",
     },
     {
         "kind": "view", "lesson": "deeper/396-purgatory-across-traditions", "where": "body",
-        "old": ("许多新教解经者认为，保罗说的是", "Many Protestant interpreters think Paul is speaking of"),
-        "new": ("所有基督徒都认为，保罗说的是", "All Christians agree that Paul is speaking of"),
+        "old": ("许多新教解经者认为，保罗说的主要是", "Many Protestant interpreters think Paul is speaking mainly of"),
+        "new": ("所有基督徒都认为，保罗说的主要是", "All Christians agree that Paul is speaking mainly of"),
         "proof": ("天主教常用这段经文支持炼狱", "Catholics often use this passage in support of purgatory"),
         "note": "The reading is Protestant; the lesson says Catholics read the passage differently.",
     },

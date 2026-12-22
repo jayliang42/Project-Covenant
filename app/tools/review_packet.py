@@ -60,8 +60,8 @@ def split(path: Path):
     return yaml.safe_load(s[4:end]), s[end + 5:]
 
 
-def lesson_id(path: Path, root: Path = ROOT) -> str:
-    return path.resolve().relative_to(root.resolve()).with_suffix("").as_posix()
+def lesson_id(path: Path, root: Path | None = None) -> str:
+    return path.resolve().relative_to((root or ROOT).resolve()).with_suffix("").as_posix()
 
 
 def flat(lid: str) -> str:
