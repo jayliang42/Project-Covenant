@@ -86,8 +86,8 @@ Around AD 110 the Roman official Pliny the Younger was governor of Bithynia and 
 学者赫塔多（Larry Hurtado）认为，把耶稣当作神来敬拜，在最早的犹太基督徒中间就出现了，更像一次“爆发”，没有经过漫长的演变。他指出，保罗无争议的书信已经把这种敬拜当作理所当然。他列出几种做法：奉耶稣的名或直接向耶稣祷告、在聚会中呼求和承认他、奉他的名施洗、守“主的晚餐”、为他唱诗。包衡（Richard Bauckham）等学者也得出相近的结论。<br>
 The scholar Larry Hurtado argued that devotion to Jesus as divine appeared among the earliest Jewish Christians and “appeared more as an explosion than as an evolutionary development.” He noted that Paul's undisputed letters already take it for granted. He listed practices such as praying in Jesus' name or to him directly, invoking and confessing him in worship, baptising in his name, the “Lord's supper,” and hymns to him. Richard Bauckham and others reached broadly similar conclusions.
 
-也有学者提出质疑。邓雅各（James Dunn）认为，把耶稣明确称为神，要到约翰福音或伊格那丢的时候才看得到。弗雷德里克森（Paula Fredriksen）等学者认为，用后来的“一神论”概念去理解古代的犹太人和基督徒，是不合时代的。柯克（Michael Kok）提醒，早期基督徒的表达并不都一样。学者们对“敬拜耶稣”和“认为耶稣与神同等”之间有什么关系，看法也不一致。<br>
-Other scholars raise questions. James Dunn held that the divinization of Jesus is not attested until the Gospel of John or Ignatius. Paula Fredriksen and others think that applying later concepts of monotheism to ancient Jews and Christians is anachronistic. Michael Kok cautions that early Christians did not all express their views in the same way. Scholars also differ on how worshipping Jesus relates to regarding him as equal with God.
+也有学者提出质疑。邓雅各（James Dunn）等学者认为，把耶稣神化的说法，要到约翰福音或伊格那丢的书信里才有证据。弗雷德里克森（Paula Fredriksen）等学者认为，用后来的“一神论”概念去理解古代的犹太人和基督徒，是不合时代的。柯克（Michael Kok）提醒，早期基督徒的表达并不都一样。学者们对“敬拜耶稣”和“认为耶稣与神同等”之间有什么关系，看法也不一致。<br>
+Other scholars raise questions. James Dunn and others held that we have no evidence of Jesus being divinized before the Gospel of John or the letters of Ignatius. Paula Fredriksen and others think that applying later concepts of monotheism to ancient Jews and Christians is anachronistic. Michael Kok cautions that early Christians did not all express their views in the same way. Scholars also differ on how worshipping Jesus relates to regarding him as equal with God.
 
 ## 历史和信心 | History and faith
 

@@ -39,7 +39,7 @@ check:
       - { zh: "长胡子的老人", en: "An old man with a long beard" }
       - { zh: "戴王冠的君王", en: "A king wearing a crown" }
     answer: 0
-    explain: { zh: "罗马地下墓穴里早期的画像，大多把耶稣画成没有胡子的年轻人；到了 6 世纪，有胡子的样子才成为通常的画法。", en: "Early images in the Roman catacombs mostly show Jesus as a young man without a beard; the bearded image became standard by the sixth century." }
+    explain: { zh: "罗马地下墓穴里早期的画像，大多把耶稣画成没有胡子的年轻人；到了 6 世纪，有胡子的样子在东方成为通常的画法，西方则两种画法都有。", en: "Early images in the Roman catacombs mostly show Jesus as a young man without a beard; by the sixth century the bearded image was usual in the East, while the West used both types." }
   - q: { zh: "以赛亚书 53:2 怎样描写受苦的仆人的外貌？", en: "How does Isaiah 53:2 describe the suffering servant's appearance?" }
     options:
       - { zh: "无佳形美容，也无美貌使人羡慕", en: "No form or majesty, no beauty that we should desire him" }
@@ -56,6 +56,7 @@ sources:
     url: "https://en.wikipedia.org/wiki/Race_and_appearance_of_Jesus"
   - label: { zh: "耶稣的形象（维基百科）", en: "Depiction of Jesus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Depiction_of_Jesus"
+    supports: { zh: "有胡子的画法 6 世纪在东方成为通常的画法，西方有几百年两种画法并存", en: "The bearded type was usual in the East by the sixth century; the West used both types for several centuries" }
 ---
 
 ## 福音书没有写 | The Gospels do not say
@@ -81,16 +82,16 @@ In 2001 a documentary had the forensic specialist Richard Neave reconstruct a fa
 
 ## 画里的耶稣 | Jesus in art
 
-现存最早的基督教艺术，出现在 2 世纪末到 4 世纪初罗马的地下墓穴里。早期最常见的画面是好牧人，一个没有胡子的年轻人在聚集羊群，当时大概不被看作耶稣本人的肖像。早期的耶稣像大多没有胡子；到了 6 世纪，东方和西方的教会才普遍把他画成有胡子的样子。<br>
-The earliest surviving Christian art comes from Roman catacombs of the late second to early fourth centuries. The most common early image was the Good Shepherd, a beardless youth gathering sheep, which was probably not understood as a portrait of the historical Jesus at the time. Early images of Jesus mostly show him without a beard; by the sixth century the bearded image had become standard in both East and West.
+现存最早的基督教艺术，出现在 2 世纪末到 4 世纪初罗马的地下墓穴里。早期最常见的画面是好牧人，一个没有胡子的年轻人在聚集羊群，当时大概不被看作耶稣本人的肖像。早期的耶稣像大多没有胡子；到了 6 世纪，东方教会通常把他画成有胡子的样子；西方教会在此后几百年里，两种画法都用。<br>
+The earliest surviving Christian art comes from Roman catacombs of the late second to early fourth centuries. The most common early image was the Good Shepherd, a beardless youth gathering sheep, which was probably not understood as a portrait of the historical Jesus at the time. Early images of Jesus mostly show him without a beard; by the sixth century painters in the East usually gave him a beard, while painters in the West went on using both types for several hundred years.
 
 后来，中国、中亚和其他地方的传统，常常把耶稣画成当地人的样子。敦煌莫高窟有一幅 9 世纪东方教会的画。埃塞俄比亚教会也把耶稣和圣经人物画成埃塞俄比亚人的样子。<br>
 Later, traditions in China, Central Asia, and elsewhere often painted Jesus with the appearance of the local people. A ninth-century Church of the East painting survives from the Mogao caves at Dunhuang. The Ethiopian church likewise depicts Jesus and other biblical figures with the Ethiopian appearance of its members.
 
 ## 认识他，不靠外貌 | Knowing him apart from his looks
 
-神对撒母耳说：“人是看外貌；耶和华是看内心”（撒上 16:7）。保罗说：“虽然凭着外貌认过基督，如今却不再这样认他了”（林后 5:16）。彼得写信给从来没有见过耶稣的人：“你们虽然没有见过他，却是爱他”（彼前 1:8）。耶稣对多马说：“那没有看见就信的有福了”（约 20:29）。<br>
-God told Samuel, “man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:7). Paul says, “Even though we have known Christ after the flesh, yet now we know him so no more” (2 Corinthians 5:16). Peter wrote to people who had never seen Jesus, “whom, not having known, you love” (1 Peter 1:8). Jesus told Thomas, “Blessed are those who have not seen, and have believed” (John 20:29).
+神对撒母耳说：“人是看外貌；耶和华是看内心”（撒上 16:7）。彼得写信给从来没有见过耶稣的人：“你们虽然没有见过他，却是爱他”（彼前 1:8）。耶稣对多马说：“那没有看见就信的有福了”（约 20:29）。<br>
+God told Samuel, “man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:7). Peter wrote to people who had never seen Jesus, “whom, not having known, you love” (1 Peter 1:8). Jesus told Thomas, “Blessed are those who have not seen, and have believed” (John 20:29).
 
 启示录看见将来有“从各国、各族、各民、各方来的”人站在羔羊面前（启 7:9）。各地的人照自己的样子画耶稣，也表达了一个盼望：他是为所有的人来的。<br>
 Revelation sees a multitude “out of every nation and of all tribes, peoples, and languages” standing before the Lamb (Revelation 7:9). When people everywhere paint Jesus in their own likeness, they also express a hope that he came for everyone.

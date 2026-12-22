@@ -65,6 +65,20 @@ sources:
   - label: { zh: "STEP 研究摘要（美国心脏病学会）", en: "STEP trial summary (American College of Cardiology)" }
     url: "https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2010/02/23/19/21/STEP"
     kind: reference
+  - label: { zh: "我们对神医治的信仰（神召会《Influence》杂志，2025）", en: "What We Believe About Divine Healing (Influence, Assemblies of God, 2025)" }
+    url: "https://influencemagazine.com/en/Practice/What-We-Believe-About-Divine-Healing"
+    kind: primary
+    supports: { zh: "神召会对求医治和看医生的教导", en: "Assemblies of God teaching on prayer for healing and on medical help" }
+  - label: { zh: "神迹的恩赐与停止论（Thomas Schreiner，福音联盟）", en: "The Miraculous Gifts and the Question of Cessationism (Thomas Schreiner, The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/essay/miraculous-gifts-question-cessationism/"
+    supports: { zh: "五旬节派和灵恩派的看法，以及认为恩赐已经停止的人怎样看今天的神迹", en: "The Pentecostal and charismatic view, and how someone who thinks the gifts have ceased sees miracles today" }
+  - label: { zh: "停止论还是延续论：有些恩赐停止了吗？（Logos）", en: "Cessationist or Continuationist: Have Some Gifts Ceased? (Logos)" }
+    url: "https://www.logos.com/grow/hall-cessationist-or-continuationist/"
+    supports: { zh: "认为医治的恩赐已经停止的人，仍然相信神会医治", en: "Those who think the gift of healing has ceased still believe that God heals" }
+  - label: { zh: "《威斯敏斯特信条》第 5 章：护理（Bible Presbyterian Church）", en: "Westminster Confession of Faith, chapter 5: Providence (Bible Presbyterian Church)" }
+    url: "https://bpc.org/wcf-ch-5"
+    kind: primary
+    supports: { zh: "第 3 条：神平常使用各种途径，也可以不用", en: "Section 3: God ordinarily uses means and is free to work without them" }
 ---
 
 ## 一项研究 | One study
@@ -105,8 +119,8 @@ A sceptic will say that when prayer succeeds God gets the credit, and when it fa
 耶稣和保罗所求的，也有没照着成就的。所以病没有好，不能说明祷告的人信心不够。生病的时候，祷告，也要照样看医生。<br>
 Jesus and Paul also asked for things that were not given. So an illness that does not heal is no proof that someone lacked faith. When you are ill, pray, and keep seeing your doctor.
 
-基督徒当中，对神今天多常用神迹回应祷告，也有不同的看法。五旬节派和灵恩派的教会期待神常常行神迹医治。另一些教会认为，神今天多半借着平常的途径回应，例如医生、药物和别人的帮助。两方都祷告，也都承认神可以照他的意思行事。<br>
-Among Christians there are also different views on how often God now answers prayer by miracle. Pentecostal and charismatic churches expect God to heal miraculously often. Other churches think God now answers mostly through ordinary means, such as doctors, medicine, and the help of other people. Both pray, and both grant that God may act as he wills.
+基督徒当中，对神今天多常用神迹回应祷告，也有不同的看法。五旬节派和灵恩派相信，医治这类神迹的恩赐今天仍然有。五旬节派的神召会教导，基督的救赎里也包含了医治，每个信徒都可以求神医治，并且相信神会医治；神要医治谁，由神决定；人也可以看医生。另一些基督徒认为，行神迹的恩赐已经停止了，但他们通常仍然相信，神今天也会行神迹医治人。《威斯敏斯特信条》说，神平常借着各种途径作工，也可以照他的意思不用这些途径。<br>
+Among Christians there are also different views on how often God now answers prayer by miracle. Pentecostals and charismatics believe that miraculous gifts such as healing continue today. The Assemblies of God, a Pentecostal church, teaches that healing is provided for in Christ's atonement, that every believer may pray for healing and trust God to heal, that God decides whom he heals, and that people may also use medical help. Other Christians think the miraculous gifts have ceased, but they commonly still believe that God heals by miracle today. The Westminster Confession says that God ordinarily works through means, and that he is free to work without them as he pleases.
 
 如果你还不确定有没有神，也可以试着祷告。可以这样说：“神啊，如果你在，请让我认识你。”圣经记着神的应许：专心寻求他的人必寻见（耶 29:13）。<br>
 If you are not yet sure there is a God, you can still try praying. You might say, “God, if you are there, let me come to know you.” The Bible records God's promise that those who seek him with all their heart will find him (Jeremiah 29:13).

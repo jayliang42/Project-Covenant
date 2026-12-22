@@ -80,7 +80,7 @@ Paul also passed on to the Corinthians what he had “received”: “that Chris
 
 - **约瑟夫**：犹太史家，约主后 93–94 年写成《犹太古史》。书中有两处提到耶稣。第 18 卷那一段讲耶稣被定罪、钉十字架，学者一般认为这段话至少部分是原文。第 20 卷提到“称为基督的耶稣的兄弟，名叫雅各”，维基百科说，现代学者几乎都承认这一句是原文。这正好和保罗说的“主的兄弟雅各”对得上。<br>
   **Josephus**: a Jewish historian who wrote the *Antiquities* around AD 93-94. He mentions Jesus twice. The passage in Book 18 describes Jesus' condemnation and crucifixion, and scholars generally hold it to be at least partly authentic. Book 20 refers to “the brother of Jesus, who was called Christ, whose name was James,” and Wikipedia says modern scholarship almost universally accepts this reference. It matches Paul's mention of “James, the Lord's brother.”
-- **塔西佗**：罗马史家，约主后 116 年写《编年史》。他说基督徒这个名称来自“基督”，这人在提比留统治的时候受了极刑。学者一般认为这段记载是原文，不是后人加进去的。也有学者指出，塔西佗没有说明他的资料从哪里来。<br>
+- **塔西佗**：罗马史家，约主后 116 年写《编年史》。他说基督徒这个名称来自“基督”，这人在提比略统治的时候受了极刑。学者一般认为这段记载是原文，不是后人加进去的。也有学者指出，塔西佗没有说明他的资料从哪里来。<br>
   **Tacitus**: a Roman historian who wrote the *Annals* around AD 116. He says the name “Christians” came from “Christus,” who suffered the extreme penalty during the reign of Tiberius. Scholars generally consider the passage authentic and no later insertion. Some note that Tacitus does not name his source.
 - **小普林尼和苏维托尼乌斯**：小普林尼约主后 112 年写信，讲到怎样对待敬拜“基督”的基督徒。苏维托尼乌斯提到犹太人因“克雷斯图斯”起纷争而被逐出罗马。学者对这两份资料能证明多少，看法不一。<br>
   **Pliny the Younger and Suetonius**: around AD 112 Pliny wrote a letter about how to deal with Christians who worshipped “Christus.” Suetonius mentions Jews expelled from Rome over disturbances at the instigation of “Chrestus.” Scholars disagree about how much these two sources can show.

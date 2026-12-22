@@ -59,6 +59,21 @@ further:
   - label: { zh: "在基督自由中生活（双语讲道研读笔记）", en: "Christian Living in Christ's Freedom (Bilingual Study)" }
     path: Bilingual_Notes/2026-01-11_Sunday_Christian_Living_in_Christs_Freedom.md
     why: { zh: "讲蒙了恩典的人怎样生活，以及恩典和守规矩的关系。", en: "Explains how people who have received grace live, and how grace relates to keeping rules." }
+sources:
+  - label: { zh: "路加福音注释：饶恕的父亲（IVP 新约注释丛书，Bible Gateway）", en: "Parable of the Forgiving Father (IVP New Testament Commentary, Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/ivp-nt/Parable-Forgiving-Father"
+    kind: reference
+    supports: { zh: "父亲跑去迎接儿子不合当时的常规", en: "The father’s running to meet his son went against custom" }
+  - label: { zh: "浪子的父亲本不该跑（Matt Williams，Biola 大学）", en: "The Prodigal Son’s Father Shouldn’t Have Run (Matt Williams, Biola University)" }
+    url: "https://biola.edu/blogs/biola-magazine/2010/the-prodigal-sons-father-shouldnt-have-run"
+    supports: { zh: "一位新约教授讲当时的人怎样看成年男子跑步", en: "A New Testament professor on how people then saw a grown man running" }
+  - label: { zh: "浪子的故事没有说什么（Amy-Jill Levine，《基督教世纪》，2014 年）", en: "What the Prodigal Son story doesn’t mean (Amy-Jill Levine, The Christian Century, 2014)" }
+    url: "https://christiancentury.org/print/pdf/node/19935"
+    supports: { zh: "一位研究新约的犹太学者认为，说父亲跑步有失身份是夸大了", en: "A Jewish scholar of the New Testament thinks claims that the father’s running was undignified are overstated" }
+  - label: { zh: "《关于称义教义的联合声明》（世界信义宗联会与天主教会，1999 年）", en: "Joint Declaration on the Doctrine of Justification (Lutheran World Federation and the Catholic Church, 1999)" }
+    url: "https://lutheranworld.org/sites/default/files/2022-02/original_jddj_english.pdf"
+    kind: primary
+    supports: { zh: "两个教会都说：人蒙神接纳是靠恩典，不靠自己的功劳；好行为是随后结出的果子", en: "Both churches say that God accepts people by grace and not for their merit, and that good works follow as fruit" }
 ---
 
 ## 一架天平 | A set of scales
@@ -74,8 +89,8 @@ Why can't it be earned? As the last lesson said, sin is a problem in our relatio
 
 ## 耶稣讲的两个故事 | Two stories Jesus told
 
-**浪子回头**（路 15:11-32）：小儿子要了家产，到远方挥霍光了。他想回家作个雇工。“相离还远，他父亲看见，就动了慈心，跑去抱着他的颈项，连连与他亲嘴”（路 15:20）。父亲给他穿上袍子、戴上戒指，摆宴席庆祝。学者常指出，在那个文化里，一个有身份的长者跑着去迎接儿子，是很少见的事。<br>
-**The prodigal son** (Luke 15:11–32): A younger son took his share of the family's wealth and wasted it far away. He decided to go home and ask to be a hired hand. “While he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him” (Luke 15:20). The father put a robe and a ring on him and threw a feast. Scholars often point out that in that culture it was unusual for a respected older man to run out to meet his son.
+**浪子回头**（路 15:11-32）：小儿子要了家产，到远方挥霍光了。他想回家作个雇工。“相离还远，他父亲看见，就动了慈心，跑去抱着他的颈项，连连与他亲嘴”（路 15:20）。父亲给他穿上袍子、戴上戒指，摆宴席庆祝。有些学者认为，在当时的中东文化里，父亲这样跑去迎接一个离家胡为的儿子，是不合常规的。也有学者认为这种说法夸大了。经文自己强调的是，父亲动了慈心。<br>
+**The prodigal son** (Luke 15:11–32): A younger son took his share of the family's wealth and wasted it far away. He decided to go home and ask to be a hired hand. “While he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him” (Luke 15:20). The father put a robe and a ring on him and threw a feast. Some scholars think that in the Middle Eastern culture of the time it went against custom for a father to run out like this to meet a son who had behaved so badly. Others think this is overstated. What the text itself stresses is the father's compassion.
 
 故事里还有一个大儿子。他一直留在家里做工，看到父亲这样待弟弟，生气不肯进去。父亲出来劝他。耶稣讲这个比喻时，听的人里有自认为守规矩的法利赛人（路 15:1-2）。<br>
 The story also has an older son. He had stayed home and worked all along, and when he saw how his father treated his brother, he was angry and would not go in. The father came out to plead with him. Among those listening to this parable were Pharisees who thought of themselves as keeping the rules (Luke 15:1–2).

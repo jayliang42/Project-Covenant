@@ -86,21 +86,21 @@ Many people say that Jesus was a great moral teacher, like Confucius or Socrates
 
 - “我与父原为一。”听的人拿起石头要打他，说：“你是个人，反将自己当作神”（约 10:30-33）。<br>
   “I and the Father are one.” His hearers took up stones and said, “you, being a man, make yourself God” (John 10:30-33).
-- “还没有亚伯拉罕就有了我”（约 8:58）。“我是”是神在燃烧的荆棘中自称的名字。<br>
-  “Before Abraham came into existence, I AM” (John 8:58). “I AM” is the name God gave himself at the burning bush.
+- “还没有亚伯拉罕就有了我”（约 8:58）。这句话在希腊原文里以“我是”结尾，神在燃烧的荆棘中也这样称呼自己，和合本译作“我是自有永有的”（出 3:14）。<br>
+  “Before Abraham came into existence, I AM” (John 8:58). In the Greek the sentence ends with “I AM,” and at the burning bush God also called himself this: “I AM WHO I AM” (Exodus 3:14).
 - “人看见了我，就是看见了父”（约 14:9）。<br>
   “He who has seen me has seen the Father” (John 14:9).
 
-有人说这些都出自约翰福音，是最晚写成的。不过最早的马可福音也有同样的内容：除了赦罪的事，还有耶稣受审的时候。大祭司问他：“你是那当称颂者的儿子基督不是？”耶稣说：“我是。你们必看见人子坐在那权能者的右边，驾着天上的云降临。”大祭司就撕开衣服，说他说了僭妄的话，公会定他该死（可 14:61-64）。<br>
-Some say these sayings all come from John, the latest Gospel. But Mark, the earliest, has the same content: besides the forgiving of sins, there is Jesus' trial. The high priest asked him, “Are you the Christ, the Son of the Blessed?” Jesus said, “I am. You will see the Son of Man sitting at the right hand of Power, and coming with the clouds of the sky.” The high priest tore his clothes, called it blasphemy, and the council condemned him to death (Mark 14:61-64).
+有人说这些都出自约翰福音，是最晚写成的。不过最早的马可福音也有同一方向的内容：除了赦罪的事，还有耶稣受审的时候。大祭司问他：“你是那当称颂者的儿子基督不是？”耶稣说：“我是。你们必看见人子坐在那权能者的右边，驾着天上的云降临。”大祭司就撕开衣服，说他说了僭妄的话，公会定他该死（可 14:61-64）。<br>
+Some say these sayings all come from John, the latest Gospel. But Mark, the earliest, points the same way: besides the forgiving of sins, there is Jesus' trial. The high priest asked him, “Are you the Christ, the Son of the Blessed?” Jesus said, “I am. You will see the Son of Man sitting at the right hand of Power, and coming with the clouds of the sky.” The high priest tore his clothes, called it blasphemy, and the council condemned him to death (Mark 14:61-64).
 
 ## 几种可能 | The possibilities
 
 英国作家 C. S. 路易斯在《返璞归真》里提出一个有名的推理：一个说了这些话的人，不可能只是一位好老师。他要么是故意骗人，要么是精神不正常，要么他说的是真的。<br>
 The British writer C. S. Lewis, in Mere Christianity, made a well-known argument: a man who said these things could not be merely a good teacher. Either he was deliberately deceiving people, or he was not in his right mind, or what he said was true.
 
-这个推理也受到批评。最主要的批评是：还有第四种可能，就是福音书的记载不准确，这些话是后来的人加给耶稣的。如果要回应这个批评，就要回到前面几课讲的问题：福音书写得多早，作者是不是可靠的见证人，耶稣有没有复活。<br>
-The argument has also been criticised. The main criticism is that there is a fourth possibility: the Gospel accounts are inaccurate, and these words were put in Jesus' mouth later. Answering this criticism means going back to the questions in earlier lessons of this unit: how early the Gospels were written, whether their writers were reliable witnesses, and whether Jesus rose.
+这个推理也受到批评。最主要的批评是：还有第四种可能，就是福音书的记载不准确，这些话是后来的人加给耶稣的。如果要回应这个批评，就要看几个问题：福音书写得多早，作者是不是可靠的见证人，耶稣有没有复活。前两个问题在这一单元前面的课里讲过，复活的问题后面有一课专门讲。<br>
+The argument has also been criticised. The main criticism is that there is a fourth possibility: the Gospel accounts are inaccurate, and these words were put in Jesus' mouth later. Answering this criticism means looking at several questions: how early the Gospels were written, whether their writers were reliable witnesses, and whether Jesus rose. Earlier lessons in this unit took up the first two, and a later lesson is about the resurrection.
 
 持守传统信仰的学者有几点回应。第一，保罗的书信比福音书更早，信里已经把耶稣称为“主”，说信徒是“求告我主耶稣基督之名的人”（林前 1:2）。第二，学者赫塔多（Larry Hurtado）指出，敬拜耶稣的做法出现在最早的、只敬拜一位神的犹太信徒中间，出现得很快，他形容这“更像一次爆发，不像逐步演变”。第三，最早的马可福音也有这些说法。<br>
 Scholars who hold the traditional faith make several replies. First, Paul's letters are earlier than the Gospels, and they already call Jesus “Lord” and describe believers as those “who call on the name of our Lord Jesus Christ” (1 Corinthians 1:2). Second, the scholar Larry Hurtado argues that devotion to Jesus appeared among the earliest Jewish believers, who worshipped one God, and that it appeared quickly, “more as an explosion than as an evolutionary development.” Third, Mark, the earliest Gospel, already contains these claims.
@@ -110,5 +110,5 @@ Another view is represented by the early twentieth-century German scholar Wilhel
 
 ## 接下来 | Next
 
-下一课讨论这一切的关键：耶稣有没有从死里复活。如果他复活了，他说自己是谁就有了根据。<br>
-The next lesson takes up the key to all this: whether Jesus rose from the dead. If he did, what he said about himself has its ground.
+这一切的关键是，耶稣有没有从死里复活。这一单元后面的“耶稣真的复活了吗？历史学家怎样看证据”一课讨论这个问题。如果他复活了，他说自己是谁就有了根据。<br>
+The key to all this is whether Jesus rose from the dead. A later lesson in this unit, “Did Jesus really rise? How historians look at the evidence,” takes up that question. If he did, what he said about himself has its ground.
