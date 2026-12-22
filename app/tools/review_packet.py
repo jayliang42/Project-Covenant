@@ -219,8 +219,15 @@ def build(path: Path, root: Path = ROOT) -> tuple[str, str, dict]:
     return "\n".join(front) + "\n", "\n".join(after) + "\n", {"quiz": key}
 
 
-def write_packets(paths: list[Path], out: Path, root: Path = ROOT) -> None:
+def start_folder(out: Path) -> None:
+    """One folder holds one set: a second key.json would drop the first set from grading."""
+    if (out / "key.json").exists():
+        raise SystemExit(f"{out} already holds a set of packets (key.json). Give --out a new folder.")
     (out / "findings").mkdir(parents=True, exist_ok=True)
+
+
+def write_packets(paths: list[Path], out: Path, root: Path = ROOT) -> None:
+    start_folder(out)
     keys = {}
     for p in paths:
         front, after, key = build(p, root)
@@ -405,10 +412,15 @@ def make_glossary(args) -> int:
     if args.changed:
         base = subprocess.run(["git", "merge-base", args.changed, "HEAD"], cwd=APP.parent, check=True,
                               capture_output=True, text=True).stdout.strip()
-        groups = only_changed(groups, words, glossary_groups(_at(base, GLOSSARY)), yaml.safe_load(_at(base, WORDS)) or {})
+        old_groups = glossary_groups(_at(base, GLOSSARY))
+        deleted = [e["id"] for g in old_groups if "all" in args.glossary or g["id"] in args.glossary
+                   for e in g["entries"] if e["id"] not in every]
+        groups = only_changed(groups, words, old_groups, yaml.safe_load(_at(base, WORDS)) or {})
+    else:
+        deleted = []
     bible.enable_sources()
     out = Path(args.out)
-    (out / "findings").mkdir(parents=True, exist_ok=True)
+    start_folder(out)
     keys, missing = {}, 0
     for g in groups:
         front, key, n = build_glossary(g, words, every)
@@ -419,6 +431,8 @@ def make_glossary(args) -> int:
     (out / "key.json").write_text(json.dumps(keys, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (out / "SCHEMA.txt").write_text(GLOSSARY_SCHEMA + "\n", encoding="utf-8")
     print(f"packets: {len(groups)} in {out}, entries: {sum(len(g['entries']) for g in groups)}")
+    if deleted:
+        print(f"deleted entries: {', '.join(deleted)}")
     if missing:
         print(f"verses without text: {missing}; run fetch_sources.py and make the packets again")
     return 0
@@ -460,17 +474,35 @@ def grade_one(lid: str, key: dict, found: dict | None) -> dict:
     if found is None:
         out["invalid"].append("no findings file")
         return out
+    if not isinstance(found, dict):
+        out["invalid"].append("the findings file is not a JSON object")
+        return out
+    glossary = "entries" in key
+    lists = {}
+    for field in ("findings", "reviewed") if glossary else ("findings",):
+        value = found.get(field, None if glossary else [])
+        if not isinstance(value, list):
+            out["invalid"].append(f"{field} must be a list")
+            value = []
+        lists[field] = value
     answers = found.get("answers") or {}
+    if not isinstance(answers, dict):
+        out["invalid"].append("answers must be an object")
+        answers = {}
     for n, entry in key["quiz"].items():
         if n not in answers:
             out["invalid"].append(f"question {n} not answered")
         elif norm(answers[n]) != norm(entry["answer"]):
             out["key_disagreements"].append({"question": int(n), "reviewer": answers[n], "key": entry["answer"]})
-    unread = [e for e in key.get("entries") or [] if e not in (found.get("reviewed") or [])]
+    unread = [e for e in key.get("entries") or [] if e not in lists["reviewed"]]
     if unread:
         out["invalid"].append(f"entries not listed under reviewed: {', '.join(unread)}")
-    for f in found.get("findings") or []:
-        if f.get("kind") not in KINDS or f.get("severity") not in SEVERITIES or not f.get("problem"):
+    for f in lists["findings"]:
+        if not isinstance(f, dict):
+            out["invalid"].append(f"finding is not an object: {json.dumps(f, ensure_ascii=False)[:80]}")
+        elif glossary and f.get("kind") == "quiz":
+            out["invalid"].append(f"a glossary group has no quiz: {json.dumps(f, ensure_ascii=False)[:80]}")
+        elif f.get("kind") not in KINDS or f.get("severity") not in SEVERITIES or not f.get("problem"):
             out["invalid"].append(f"finding needs kind, severity and problem: {json.dumps(f, ensure_ascii=False)[:80]}")
         else:
             out["findings"].append(f)
@@ -488,6 +520,9 @@ def grade_dir(packets: Path) -> list[dict]:
                 found = json.loads(f.read_text(encoding="utf-8"))
             except json.JSONDecodeError:
                 found = None
+            except UnicodeDecodeError:
+                results.append({"lesson": lid, "invalid": ["the findings file is not UTF-8"], "key_disagreements": [], "findings": []})
+                continue
         results.append(grade_one(lid, key, found))
     return results
 

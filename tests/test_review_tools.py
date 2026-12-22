@@ -6,6 +6,7 @@ import io
 import json
 import random
 import re
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -247,6 +248,109 @@ class Glossary(unittest.TestCase):
         self.assertEqual(ids(rp.only_changed(self.groups, WORDS, same, {"mercy": WORDS["mercy"]})), [("terms-0", ["grace"])])
         old = rp.glossary_groups(GLOSSARY.replace("An introduction", "Another"))
         self.assertEqual(ids(rp.only_changed(self.groups, WORDS, old, WORDS)), [("terms-0", [])])
+
+    def repository(self):
+        """A repository whose branch left main before main changed `canon`; the working tree has edits not committed."""
+        root = Path(tempfile.mkdtemp())
+        glossary, words = root / rp.GLOSSARY, root / rp.WORDS
+        for p in (glossary, words):
+            p.parent.mkdir(parents=True)
+
+        def git(*argv):
+            subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t", "-c", "commit.gpgsign=false", *argv],
+                           cwd=root, check=True, capture_output=True)
+
+        def commit(text, cards):
+            glossary.write_text(text, encoding="utf-8")
+            words.write_text(rp.yaml.safe_dump(cards, allow_unicode=True), encoding="utf-8")
+            git("add", ".")
+            git("commit", "-m", "x")
+
+        old = """
+<a id="old-word"></a>
+### Old word | 旧词
+
+An old word.<br>
+一个旧词。
+"""
+        start = GLOSSARY.replace('\n<a id="further-study-terms">', old + '\n<a id="further-study-terms">')
+        git("init", "-b", "main")
+        commit(start, WORDS)
+        git("checkout", "-b", "work")
+        git("checkout", "main")
+        commit(start.replace("A list of books.", "Main says this."), WORDS)
+        git("checkout", "work")
+        commit(start.replace(old, ""), WORDS)
+        glossary.write_text(GLOSSARY.replace("Pity for a person", "Kindness to a person"), encoding="utf-8")
+        words.write_text(rp.yaml.safe_dump({**WORDS, "grace": {**WORDS["grace"], "verse": "Genesis 1:1"}}, allow_unicode=True), encoding="utf-8")
+        return root
+
+    def make_in(self, root, *argv):
+        out, text = root / "out", io.StringIO()
+        with mock.patch.object(rp, "APP", root / "app"), mock.patch.object(rp.bible, "enable_sources", return_value=False), \
+                contextlib.redirect_stdout(text):
+            self.assertEqual(rp.main(["make", "--out", str(out), "--glossary", *argv]), 0)
+        return out, text.getvalue()
+
+    def test_make_changed_reads_the_working_tree_and_the_merge_base(self):
+        out, printed = self.make_in(self.repository(), "all", "--changed", "main")
+        key = json.loads((out / "key.json").read_text(encoding="utf-8"))
+        self.assertEqual({k: v["entries"] for k, v in key.items()}, {"glossary/terms-0": ["grace", "mercy"]})
+        front = (out / "glossary__terms-0.md").read_text(encoding="utf-8")
+        self.assertIn("- Kindness to a person in need.", front)
+        self.assertIn("- Example verse: Genesis 1:1", front)
+        self.assertIn("deleted entries: old-word\n", printed)
+
+    def test_make_changed_follows_the_ref_and_the_chosen_group(self):
+        out, printed = self.make_in(self.repository(), "all", "--changed", "HEAD")
+        self.assertNotIn("deleted entries", printed)
+        self.assertIn("entries: 2", printed)
+        out, printed = self.make_in(self.repository(), "further-study-terms", "--changed", "main")
+        self.assertNotIn("deleted entries", printed)
+        self.assertIn("packets: 0 in", printed)
+
+    def test_schema_and_missing_card_verse(self):
+        out, printed = self.make("--glossary", "terms-0", words={"mercy": {"verse": "Genesis 1:3"}})
+        self.assertEqual((out / "SCHEMA.txt").read_text(encoding="utf-8"), rp.GLOSSARY_SCHEMA + "\n")
+        self.assertIn("verses without text: 2", printed)
+
+    def test_malformed_hand_ins_are_invalid(self):
+        good = {"reviewed": ["grace", "mercy"], "findings": []}
+        self.assertFalse(rp.failed(rp.grade_one("g", self.key, good)))
+        bad = [{**good, "reviewed": "grace mercy"}, {**good, "reviewed": None}, {"findings": []}, {"reviewed": good["reviewed"]},
+               {**good, "findings": None}, {**good, "findings": {}}, {**good, "findings": ["x"]},
+               {**good, "findings": [{"kind": "quiz", "severity": "warn", "problem": "p"}]}, [], "x", 3]
+        for hand_in in bad:
+            with self.subTest(hand_in):
+                self.assertTrue(rp.grade_one("g", self.key, hand_in)["invalid"])
+        lesson = {"quiz": {}}
+        self.assertFalse(rp.failed(rp.grade_one("l", lesson, {"answers": {}})))
+        for hand_in in ([], {"findings": {}}, {"findings": "x"}, {"answers": "1B"}, {"findings": [1]}):
+            with self.subTest(hand_in):
+                self.assertTrue(rp.grade_one("l", lesson, hand_in)["invalid"])
+
+    def test_unreadable_files_do_not_hide_the_other_results(self):
+        out = Path(tempfile.mkdtemp())
+        (out / "findings").mkdir()
+        (out / "key.json").write_text(json.dumps({x: {"quiz": {}} for x in "abcde"}), encoding="utf-8")
+        for name, data in {"a": b"", "b": b"not json", "c": b"\xff\xfe{}", "d": b"[]", "e": b'{"findings": []}'}.items():
+            (out / "findings" / f"{name}.json").write_bytes(data)
+        text = io.StringIO()
+        with contextlib.redirect_stdout(text):
+            self.assertEqual(rp.main(["grade", "--packets", str(out)]), 1)
+        for name in "abcd":
+            self.assertIn(f"{name}: INVALID", text.getvalue())
+        self.assertIn("lessons: 5, clean: 1,", text.getvalue())
+
+    def test_a_used_folder_is_refused_and_kept(self):
+        out, _ = self.make("--glossary", "terms-0")
+        before = (out / "key.json").read_bytes()
+        lesson = write(Path(tempfile.mkdtemp()))
+        for again in (lambda: self.make("--glossary", "all", "--out", str(out)), lambda: rp.write_packets([lesson], out, lesson.parents[1])):
+            with self.assertRaises(SystemExit) as stop:
+                again()
+            self.assertIn("already holds a set of packets", stop.exception.code)
+        self.assertEqual((out / "key.json").read_bytes(), before)
 
     def test_changed_against_head_when_nothing_changed(self):
         text = rp._at("HEAD", rp.GLOSSARY)
