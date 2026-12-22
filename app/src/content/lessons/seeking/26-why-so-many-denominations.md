@@ -41,7 +41,7 @@ check:
   - q: { zh: "大多数宗派共同相信的是什么？", en: "What core do most denominations share?" }
     options:
       - { zh: "各宗派完全相同的崇拜形式和礼仪", en: "Identical worship forms" }
-      - { zh: "三一神，基督是神也是人并且复活，圣经的权威", en: "The Trinity, Christ divine and human and risen, Scripture's authority" }
+      - { zh: "三一神，基督是神也是人，圣经的权威", en: "The Trinity, Christ divine and human, Scripture's authority" }
       - { zh: "各宗派完全相同的教会治理和组织", en: "Identical church government" }
     answer: 1
     explain: { zh: "这些是早期信经表达的信仰。宗派之间的分别，多数在这些基本信仰以外的地方。", en: "This is the faith expressed in the early creeds. Most differences between denominations lie outside this core." }
