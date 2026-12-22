@@ -118,7 +118,9 @@ function place() {
     const back = Math.max(edge - limit, Math.min(moved / (row.length || 1), (row[0]?.at ?? 0) - (wide ? 8 : 64)));
     for (const n of row) {
       const at = n.at - back;
-      const near = middle + side * gap;
+      // Beside the row, and clear of every object at the same height.
+      const local = names.filter((o) => Math.abs(o.along - at - n.size / 2) < n.size / 2 + 12).map((o) => side * (o.across - middle));
+      const near = middle + side * Math.max(gap, ...local.map((d) => d + 28));
       const w = n.b.offsetWidth;
       const x = wide ? at : Math.max(4, Math.min(innerWidth - w - 4, side < 0 ? near - w : near));
       const y = wide ? (side < 0 ? near - 36 : near) : at;

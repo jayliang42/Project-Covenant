@@ -16,13 +16,13 @@ above:
     zh: 海图
     en: Chart
   note:
-    zh: 从每拉到马耳他的路线。暴风里的几站，经文没有写位置，图上只是大概。点名字可以过去。
-    en: The route from Myra to Malta. Acts does not say where the ship was during the storm, so those stops are only roughly placed. Tap a name to go there.
+    zh: 从每拉到马耳他的路线。暴风里，经文只提到一个小岛和亚得里亚海，其余的位置只是大概。点名字可以过去。
+    en: The route from Myra to Malta. During the storm Acts names only a small island and the Adriatic Sea, so the other positions are rough. Tap a name to go there.
 stations:
 - id: myra
   name: { zh: "运粮船", en: "The grain ship" }
   size: { zh: "经文没有写船的尺寸", en: "Acts gives no size for the ship" }
-  verses: [Acts 27:1, Acts 27:6]
+  verses: [Acts 27:1, Acts 27:5, Acts 27:6]
   about:
     zh: 保罗是囚犯，由百夫长犹流押往罗马。到了吕家的每拉，他们换上一条从亚历山大来、要去意大利的船。到 38 节才知道船上装着麦子。
     en: Paul is a prisoner on the way to Rome, in the charge of a centurion named Julius. At Myra in Lycia they change to a ship from Alexandria that is bound for Italy. Verse 38 shows that it carries wheat.
@@ -54,10 +54,10 @@ stations:
   size: { zh: "风从岛上扑下来", en: "The wind beat down from the island" }
   verses: [Acts 27:14, Acts 27:15, Acts 27:17]
   about:
-    zh: 风很快变了。船敌不住风，只好任它漂。他们在一个小岛的背风处，好不容易把小船拉上来，又用缆索捆绑船底。
+    zh: 风很快变了。船顶不住风，只好任它漂。他们在一个小岛的背风处，好不容易把小船拉上来，又用缆索捆绑船底。
     en: The wind soon changes. The ship cannot face it and is driven along. Under the shelter of a small island they manage, with difficulty, to bring the boat aboard, and then use cables to strengthen the ship.
   stated: { zh: "小船拉上来了，缆索捆住了船，他们怕撞在赛耳底的沙滩上", en: "The boat is brought aboard, cables hold the ship, and they fear the sandbars of Syrtis" }
-  guess: { zh: "缆索怎样捆，小船怎样吊上来。这里把“落下篷”画成放下帆和帆桁；英文 WEB 译本写的是放下海锚", en: "How the cables ran, and how the boat was hoisted. The scene shows the sail and its yard lowered, as the Chinese text has it. The WEB says they lowered the sea anchor" }
+  guess: { zh: "缆索怎样捆，小船怎样吊上来，这两件事画在了一起。这里把“落下篷”画成放下帆和帆桁；英文 WEB 译本写的是放下海锚", en: "How the cables ran and how the boat was hoisted; the two are shown together. The scene shows the sail and its yard lowered, as the Chinese text has it. The WEB says they lowered the sea anchor" }
   history: []
   go: { zh: "第二天", en: "The next day" }
 - id: cargo
@@ -76,8 +76,8 @@ stations:
   size: { zh: "得救的指望都绝了", en: "All hope was gone" }
   verses: [Acts 27:20, Acts 27:22, Acts 27:25]
   about:
-    zh: 天上没有可以辨认方向的光，船上的人多日没有吃什么。保罗站在他们中间，说神的使者昨夜告诉他，同船的人神都赐给他了，一个也不会丧命，只是船要失去。
-    en: There is no light in the sky to steer by, and the people have long gone without food. Paul stands among them. He says an angel of God told him that night that God has given him everyone who sails with him. No life will be lost, only the ship.
+    zh: 天上没有可以辨认方向的光，船上的人多日没有吃什么。保罗站在他们中间，说神的使者夜里告诉他，同船的人神都赐给他了，一个也不会丧命，只是船要失去。
+    en: There is no light in the sky to steer by, and the people have long gone without food. Paul stands among them. He says an angel of God stood by him in the night and told him that God has given him everyone who sails with him. No life will be lost, only the ship.
   stated: { zh: "多日不见太阳和星辰；保罗站在众人中间说话", en: "No sun or stars for many days, and Paul standing among them to speak" }
   guess: { zh: "这一幕画成夜里，还有那盏灯。经文没有写保罗说话的时辰", en: "The night, and the lamp. Acts does not say at what hour Paul spoke" }
   history: []
@@ -125,9 +125,9 @@ stations:
   size: { zh: "两水夹流的地方", en: "A place where two seas met" }
   verses: [Acts 27:39, Acts 27:40, Acts 27:41]
   about:
-    zh: 他们不认识那地方，只看见一个有岸可登的海湾。他们丢下锚，松开舵绳，拉起头篷，朝岸驶去。船头胶住了，动不了，船尾被浪冲坏。
+    zh: 他们不认识那地方，只看见一个有岸可登的海湾。他们丢下锚，松开舵绳，拉起头篷，朝岸驶去。船头陷住了，动不了，船尾被浪冲坏。
     en: The land is strange to them. They see a bay with a beach. They leave the anchors in the sea, untie the rudder ropes, raise the foresail and make for the shore. The bow sticks fast, and the stern begins to break up in the waves.
-  stated: { zh: "船头胶住不动，船尾被浪冲坏", en: "The bow stuck and would not move, and the waves broke up the stern" }
+  stated: { zh: "船头陷住不动，船尾被浪冲坏", en: "The bow stuck and would not move, and the waves broke up the stern" }
   guess: { zh: "海湾的样子，离岸有多远", en: "The shape of the bay, and how far the beach was" }
   history: []
   go: { zh: "上岸", en: "To the shore" }
@@ -136,7 +136,7 @@ stations:
   size: { zh: "众人都得了救", en: "Everyone reached land" }
   verses: [Acts 27:43, Acts 27:44, Acts 28:1]
   about:
-    zh: 士兵想杀掉囚犯，免得有人洑水逃走。百夫长要救保罗，不准他们动手。会洑水的先跳下去，其余的人用板子和船上的零碎东西上了岸。后来他们才知道那岛叫马耳他，和合本写作米利大。
+    zh: 士兵想杀掉囚犯，免得有人游水逃走。百夫长要救保罗，不准他们动手。会游水的先跳下去，其余的人用板子和船上的零碎东西上了岸。后来他们才知道那岛叫马耳他。
     en: The soldiers mean to kill the prisoners so that none can swim away. The centurion wants to save Paul and stops them. Those who can swim go first, and the rest follow on planks and other things from the ship. Only then do they learn that the island is called Malta.
   stated: { zh: "众人都上了岸，一个也没有少", en: "All of them came safely to land" }
   guess: { zh: "海岸的样子，谁帮了谁。那堆火取自 28:2，当地人因为下雨和天冷生了火。这里把火和上岸画在了一起", en: "The look of the shore, and who helped whom. The fire comes from 28:2, where the islanders light one because of the rain and cold. Here it is shown together with the landing" }
