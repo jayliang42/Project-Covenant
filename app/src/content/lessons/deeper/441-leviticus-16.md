@@ -35,7 +35,7 @@ study:
     - { zh: "赎罪日要“刻苦己心”。你上一次认真地省察自己是什么时候？", en: "The Day of Atonement called for self-humbling. When did you last examine yourself seriously?" }
 hard:
   q: { zh: "“归与阿撒泻勒”（8、10 节）是什么意思？", en: "What does “for Azazel” (verses 8, 10) mean?" }
-  a: { zh: "“阿撒泻勒”的意思不确定，主要有几种解释：一是“替罪的羊”（离开的山羊），英文 scapegoat 就由此而来；二是旷野里一个地名，指“完全隔绝之地”；三是犹太传统中一个旷野的恶灵的名字，表示罪被送回到它的来处，并不是向它献祭。无论哪种理解，这个仪式的意思都清楚：百姓的罪被完全带走，不再回来。基督徒从中看见基督担当人的罪（赛 53:6；来 13:12）。", en: "The meaning of Azazel is uncertain, with several main explanations: “the goat that departs” (the source of the English “scapegoat”); a place name in the wilderness meaning “utterly cut off”; or, in Jewish tradition, the name of a wilderness demon, signifying sin sent back to its source, without any offering made to it. On any reading the ritual's meaning is clear: the people's sins were carried away completely, never to return. Christians see in it Christ bearing sin (Isaiah 53:6; Hebrews 13:12)." }
+  a: { zh: "“阿撒泻勒”的意思不确定，主要有几种解释：一是指那只要远远离开的羊，英文 scapegoat 就出于这种读法；二是指地方，《巴比伦塔木德》（《赎罪日》67b）说是旷野里粗硬陡峭的山崖；三是旷野里一个恶灵的名字，有些犹太解经者和许多现代学者这样看。照中世纪犹太解经者纳赫马尼德的说法，这表示把罪送回到污秽的来处，并没有把恶灵当作神来敬拜。无论哪种理解，这个仪式的意思都清楚：百姓的罪被带走，离开了他们。基督徒从中看见基督担当人的罪（赛 53:6；来 13:12）。", en: "The meaning of Azazel is uncertain, with several main explanations: the goat that is to go far away, the reading behind the English “scapegoat”; a place, which the Babylonian Talmud (Yoma 67b) takes to be a rough, hard cliff in the wilderness; or the name of a wilderness demon, as some Jewish interpreters and many modern scholars hold. The medieval Jewish interpreter Nahmanides said this meant sending sin back to the source of impurity, without honoring the demon as a god. On any reading the ritual's meaning is clear: the people's sins were carried away from them. Christians see in it Christ bearing sin (Isaiah 53:6; Hebrews 13:12)." }
 check:
   - q: { zh: "亚伦为什么不可随时进幔子内（2 节）？", en: "Why could Aaron not go within the veil at just any time (verse 2)?" }
     options:
@@ -67,6 +67,23 @@ check:
       - { zh: "亚伦脱下来的细麻布衣服", en: "The linen garments Aaron took off" }
     answer: 0
     explain: { zh: "要把这羊放在旷野，这羊要担当他们一切的罪孽，带到无人之地。", en: "The goat shall carry all their iniquities on itself to a solitary land, and he shall release the goat in the wilderness." }
+sources:
+  - label: { zh: "《巴比伦塔木德·赎罪日》67b（Sefaria）", en: "Babylonian Talmud, Yoma 67b (Sefaria)" }
+    url: "https://www.sefaria.org/Yoma.67b"
+    kind: primary
+    supports: { zh: "把“阿撒泻勒”解释为旷野里粗硬的山崖", en: "Explains Azazel as a rough, hard cliff in the wilderness" }
+  - label: { zh: "“Azazel”，《犹太百科全书》（1906）", en: "“Azazel,” Jewish Encyclopedia (1906)" }
+    url: "https://www.jewishencyclopedia.com/articles/2203-azazel"
+    kind: reference
+    supports: { zh: "旷野恶灵的解释，以及纳赫马尼德的说法", en: "The explanation as a wilderness demon, and the view of Nahmanides" }
+  - label: { zh: "“Azazel”，《国际标准圣经百科全书》（Bible Study Tools）", en: "“Azazel,” International Standard Bible Encyclopedia (Bible Study Tools)" }
+    url: "https://www.biblestudytools.com/encyclopedias/isbe/azazel.html"
+    kind: reference
+    supports: { zh: "几种解释的比较，包括“要远远离开的羊”", en: "A comparison of the explanations, including “the goat that is destined to go far away”" }
+  - label: { zh: "scapegoat 的词源（Wordorigins.org）", en: "“Scapegoat” (Wordorigins.org)" }
+    url: "https://wordorigins.org/big-list-entries/scapegoat"
+    kind: reference
+    supports: { zh: "英文 scapegoat 一词出于早期译本对“阿撒泻勒”的翻译", en: "The English word “scapegoat” comes from early translations of Azazel" }
 ---
 
 ## 不可随时进去（1–5 节） | Not at any time (verses 1–5)

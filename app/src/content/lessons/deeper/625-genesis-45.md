@@ -20,7 +20,7 @@ scripture:
 before: { zh: "这是约瑟故事的高潮，也是圣经里最动人的和好场面之一。读的时候留意约瑟怎样同时说出两件事：“你们所卖到埃及的”和“神差我在你们以先来”。他没有否认哥哥们的罪，也没有停在罪上。", en: "This is the climax of the Joseph story and one of the most moving reconciliations in Scripture. Notice how Joseph says two things at once: “whom you sold into Egypt” and “God sent me before you.” He neither denies his brothers' wrong nor stops there." }
 study:
   observe:
-    - { zh: "约瑟相认时说的第一句话和第二个问题是什么（3 节）？哥哥们有什么反应？", en: "What were Joseph's first words and first question when he revealed himself (verse 3)? How did his brothers react?" }
+    - { zh: "约瑟相认时说的第一句话是什么？他接着问了什么（3 节）？哥哥们有什么反应？", en: "What were Joseph's first words and first question when he revealed himself (verse 3)? How did his brothers react?" }
     - { zh: "约瑟在 5–8 节里提了几次“神差我”？", en: "How many times in verses 5–8 does Joseph say “God sent me”?" }
   interpret:
     - { zh: "约瑟说“差我到这里来的不是你们，乃是神”（8 节），可是 4 节又说“就是你们所卖到埃及的”。这两句话怎样能同时成立？", en: "Joseph says, “It wasn't you who sent me here, but God” (verse 8), yet in verse 4, “whom you sold into Egypt.” How can both be true?" }

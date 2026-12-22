@@ -3,7 +3,7 @@ title:
   zh: "读创世记 34 章：底拿和示剑城"
   en: "Reading Genesis 34: Dinah and the city of Shechem"
 summary:
-  zh: "雅各的女儿底拿被示剑玷污。示剑父子来求亲，雅各的儿子们用诡诈的话叫全城男丁受割礼，西缅和利未趁他们疼痛时把他们都杀了。"
+  zh: "雅各的女儿底拿被示剑侵害。示剑父子来求亲，雅各的儿子们用诡诈的话叫全城男丁受割礼，西缅和利未趁他们疼痛时把他们都杀了。"
   en: "Jacob's daughter Dinah was violated by Shechem. Shechem and his father came to ask for her, and Jacob's sons deceitfully had every male in the city circumcised; Simeon and Levi killed all the males while they were in pain."
 unit: read-genesis-jacob
 order: 34
@@ -20,7 +20,7 @@ scripture:
 before: { zh: "这是创世记里最黑暗的章节之一，涉及性侵害和报复性的屠杀。圣经把它记下来，没有美化任何人。读的时候可以问：谁说了话，谁没有说话？每个人对这件事的反应是什么？如果这些内容让你难受，可以先停下来。", en: "This is one of the darkest chapters in Genesis, involving sexual violation and a revenge massacre. Scripture records it without flattering anyone. As you read, ask: who speaks, and who is silent? How does each person respond? If this material is hard for you, feel free to pause." }
 study:
   observe:
-    - { zh: "雅各听见女儿受辱以后做了什么（5 节）？他的儿子们有什么反应（7 节）？", en: "What did Jacob do on hearing his daughter had been violated (verse 5)? How did his sons react (verse 7)?" }
+    - { zh: "雅各听见女儿被侵害以后做了什么（5 节）？他的儿子们有什么反应（7 节）？", en: "What did Jacob do on hearing his daughter had been violated (verse 5)? How did his sons react (verse 7)?" }
     - { zh: "雅各最后责备西缅和利未的理由是什么（30 节）？他们怎样回答（31 节）？", en: "What reason did Jacob give when he finally rebuked Simeon and Levi (verse 30)? How did they answer (verse 31)?" }
   interpret:
     - { zh: "雅各的儿子们用“割礼”这个立约的记号来设下圈套。这说明他们怎样看待神的约？", en: "Jacob's sons used circumcision, the covenant sign, as a trap. What does that show about how they regarded God's covenant?" }
@@ -30,7 +30,7 @@ study:
     - { zh: "底拿在整章没有说话。你的家庭、教会或社群里，有没有受伤的人的声音没有被听见？", en: "Dinah never speaks. In your family, church or community, are there wounded people whose voices go unheard?" }
 hard:
   q: { zh: "为什么圣经要记下这么黑暗的故事？神在这一章里在哪里？", en: "Why does Scripture record such a dark story? Where is God in this chapter?" }
-  a: { zh: "这一章几乎没有提到神，这本身就值得注意。解经家有几种看法。有人认为经文是在如实记录以色列祖先的罪：示剑的暴行，雅各的软弱沉默，儿子们的诡诈和屠杀，都是经文定罪的对象，后来雅各临终时咒诅西缅和利未的“怒气暴烈”“忿恨残忍”（49:5-7），可以看作对这件事的判断。也有人强调，这章显示与迦南人通婚和同化的危险，为后来的律法作背景。还有学者注意到，经文从不同角度描写示剑（他“喜爱”底拿，又用尊重的话求亲），却从没有让底拿自己说话，读者因此被迫面对受害者被忽视的事实。许多读者认为，圣经不回避这样的事，说明它面对人的罪是诚实的，也让受过伤的人知道，他们的痛苦在神的话语里有位置。如果你或你认识的人经历过性侵害，那不是你的错。你可以联系信得过的人、心理辅导员或当地的性侵害援助机构；有危险时，请拨打当地的紧急求助电话。", en: "This chapter barely mentions God, which is itself worth noticing. Interpreters take several views. Some see the text as plainly recording the sins of Israel's ancestors: Shechem's violence, Jacob's weak silence, the brothers' deceit and slaughter all stand under the text's judgment, and Jacob's deathbed curse on Simeon and Levi's “cruel” anger (49:5-7) can be read as a verdict on this event. Others stress that the chapter shows the dangers of intermarriage and assimilation with the Canaanites, as background to later laws. Some scholars note that the text describes Shechem from several angles (he “loved” Dinah and sought marriage in courteous words) yet never lets Dinah speak, forcing readers to face how victims are overlooked. Many readers find that Scripture's refusal to avoid such events shows it faces human sin truthfully, and tells those who have been hurt that their pain has a place in God's word. If you or someone you know has experienced sexual violence, it is not your fault. You can reach out to someone you trust, a counselor, or a local sexual-assault support service; if you are in danger, call your local emergency number." }
+  a: { zh: "这一章没有提到神，这本身就值得注意。解经家有几种看法。有人认为经文是在如实记录以色列祖先的罪：示剑的暴行，雅各的软弱沉默，儿子们的诡诈和屠杀，都是经文定罪的对象，后来雅各临终时咒诅西缅和利未的“怒气暴烈”“忿恨残忍”（49:5-7），可以看作对这件事的判断。也有人强调，这章显示与迦南人通婚和同化的危险，为后来的律法作背景。还有学者注意到，经文从不同角度描写示剑（他“喜爱”底拿，又用尊重的话求亲），却从没有让底拿自己说话，读者因此被迫面对受害者被忽视的事实。许多读者认为，圣经不回避这样的事，说明它面对人的罪是诚实的，也让受过伤的人知道，他们的痛苦在神的话语里有位置。如果你或你认识的人经历过性侵害，那不是你的错。你可以联系信得过的人、心理辅导员或当地的性侵害援助机构；有危险时，请拨打当地的紧急求助电话。", en: "This chapter does not mention God, which is itself worth noticing. Interpreters take several views. Some see the text as plainly recording the sins of Israel's ancestors: Shechem's violence, Jacob's weak silence, the brothers' deceit and slaughter all stand under the text's judgment, and Jacob's deathbed curse on Simeon and Levi's “cruel” anger (49:5-7) can be read as a verdict on this event. Others stress that the chapter shows the dangers of intermarriage and assimilation with the Canaanites, as background to later laws. Some scholars note that the text describes Shechem from several angles (he “loved” Dinah and sought marriage in courteous words) yet never lets Dinah speak, forcing readers to face how victims are overlooked. Many readers find that Scripture's refusal to avoid such events shows it faces human sin truthfully, and tells those who have been hurt that their pain has a place in God's word. If you or someone you know has experienced sexual violence, it is not your fault. You can reach out to someone you trust, a counselor, or a local sexual-assault support service; if you are in danger, call your local emergency number." }
 check:
   - q: { zh: "雅各听见底拿的事，起初怎样做（5 节）？", en: "What did Jacob do at first on hearing about Dinah (verse 5)?" }
     options:
@@ -38,7 +38,7 @@ check:
       - { zh: "立刻带人去攻打示剑城", en: "He at once led men against the city" }
       - { zh: "到伯特利去筑坛求告神", en: "He went to Bethel to build an altar" }
     answer: 0
-    explain: { zh: "雅各听见示剑玷污了他的女儿底拿，那时他的儿子们正在田野，雅各就闭口不言，等他们回来。", en: "Jacob heard that Shechem had defiled Dinah; his sons were in the field, and Jacob held his peace until they came." }
+    explain: { zh: "雅各听见示剑侵害了他的女儿底拿，那时他的儿子们正在田野，雅各就闭口不言，等他们回来。", en: "Jacob heard that Shechem had violated Dinah; his sons were in the field, and Jacob held his peace until they came." }
   - q: { zh: "雅各的儿子们提出什么条件（15 节）？", en: "What condition did Jacob's sons set (verse 15)?" }
     options:
       - { zh: "城里所有的男丁都受割礼", en: "Every male in the city must be circumcised" }
@@ -49,12 +49,12 @@ check:
   - type: order
     q: { zh: "把这一章的事按先后排好。", en: "Put the events of this chapter in order." }
     items:
-      - { zh: "示剑玷辱底拿", en: "Shechem violates Dinah" }
+      - { zh: "示剑侵害底拿", en: "Shechem violates Dinah" }
       - { zh: "哈抹来同雅各家商议结亲", en: "Hamor comes to propose intermarriage" }
       - { zh: "全城的男丁受了割礼", en: "Every male of the city is circumcised" }
       - { zh: "西缅和利未杀了一切男丁", en: "Simeon and Levi kill all the males" }
       - { zh: "雅各责备西缅和利未", en: "Jacob rebukes Simeon and Levi" }
-    explain: { zh: "玷辱在第 2 节，商议在 8–10 节，受割礼在第 24 节，杀戮在第 25 节，雅各的话在第 30 节。", en: "The violation is in verse 2, the proposal in 8–10, the circumcision in 24, the killing in 25, and Jacob's words in 30." }
+    explain: { zh: "侵害在第 2 节，商议在 8–10 节，受割礼在第 24 节，杀戮在第 25 节，雅各的话在第 30 节。", en: "The violation is in verse 2, the proposal in 8–10, the circumcision in 24, the killing in 25, and Jacob's words in 30." }
   - q: { zh: "雅各责备西缅和利未的时候，所说的是什么（30 节）？", en: "What did Jacob speak of when he rebuked Simeon and Levi (verse 30)?" }
     options:
       - { zh: "自己在那地有了臭名，全家有危险", en: "His own bad name in the land and danger to his house" }
@@ -76,8 +76,8 @@ Hamor came to negotiate, and his speech is careful and contains no admission of 
 
 ## 杀戮和掳掠（25–29 节） | Slaughter and plunder (verses 25–29)
 
-到第三天，众人正在疼痛的时候，底拿的两个哥哥西缅和利未各拿刀剑，趁着众人想不到的时候来到城中，把一切男丁都杀了，又杀了哈抹和示剑，把底拿从示剑家里带出来（25–26 节）。雅各的其余儿子来到被杀的人那里，掳掠那城，夺了牛羊和驴，又把货财、孩子、妇女都掳掠去了（27–29 节）。犯罪的是示剑一个人，被杀的是全城的男丁，受害的还有那些妇女和孩子。他们为妹子受辱发怒是有理由的，所做的却远远超过了公义，成了另一桩大恶。<br>
-On the third day, when they were sore, two of Dinah's brothers, Simeon and Levi, each took his sword, came upon the unsuspecting city and killed all the males, and they killed Hamor and Shechem and took Dinah out of Shechem's house (verses 25–26). Jacob's other sons came on the dead and plundered the city, taking flocks, herds and donkeys, and carrying off all their wealth, their little ones and their wives (verses 27–29). One man, Shechem, committed the crime; every male of the city was killed, and the women and children suffered as well. The brothers had cause for anger at their sister's disgrace, and what they did went far beyond justice and became another great evil.
+到第三天，众人正在疼痛的时候，底拿的两个哥哥西缅和利未各拿刀剑，趁着众人想不到的时候来到城中，把一切男丁都杀了，又杀了哈抹和示剑，把底拿从示剑家里带出来（25–26 节）。雅各的儿子们来到被杀的人那里，掳掠那城，夺了牛羊和驴，又把货财、孩子、妇女都掳掠去了（27–29 节）。犯罪的是示剑一个人，被杀的是全城的男丁，受害的还有那些妇女和孩子。他们为妹子被人侵害发怒是有理由的，所做的却远远超过了公义，成了另一桩大恶。<br>
+On the third day, when they were sore, two of Dinah's brothers, Simeon and Levi, each took his sword, came upon the unsuspecting city and killed all the males, and they killed Hamor and Shechem and took Dinah out of Shechem's house (verses 25–26). Jacob's sons came on the dead and plundered the city, taking flocks, herds and donkeys, and carrying off all their wealth, their little ones and their wives (verses 27–29). One man, Shechem, committed the crime; every male of the city was killed, and the women and children suffered as well. The brothers had cause for anger at the wrong done to their sister, and what they did went far beyond justice and became another great evil.
 
 ## 雅各的话（30–31 节） | Jacob's words (verses 30–31)
 

@@ -11,6 +11,11 @@ minutes: 6
 status: published
 review: checked
 art: river-of-life
+sources:
+  - label: { zh: "拉希论以西结书 43:11（Sefaria，Judaica Press 英译）", en: "Rashi on Ezekiel 43:11 (Sefaria, Judaica Press translation)" }
+    url: "https://www.sefaria.org/Rashi_on_Ezekiel.43.11"
+    kind: primary
+    supports: { zh: "拉希说百姓要学会殿的尺寸，到末后的时候照着建造", en: "Rashi says the people are to learn the temple's measurements so that they can build it at the time of the end" }
 scripture:
   - ref: 以西结书 47:1
     refEn: Ezekiel 47:1
@@ -37,7 +42,7 @@ study:
     - { zh: "你现在和神的关系是“到踝子骨”，还是更深？", en: "Is your relationship with God ankle-deep now, or deeper?" }
 hard:
   q: { zh: "以西结的新圣殿是将来会建造的字面圣殿，还是一个象征？", en: "Is Ezekiel's new temple a literal temple to be built in the future, or a symbol?" }
-  a: { zh: "基督徒对此看法不同。有人认为将来会有一座字面的圣殿；有人认为这是象征神和他的百姓同在的异象，在基督和教会里开始实现（约 2:19-21；7:37-39），在新天新地完全实现。启示录 22:1-2 用了类似的图画：生命水的河，河两边有生命树，“树上的叶子乃为医治万民”。读者可以比较这两段经文。", en: "Christians differ. Some expect a literal future temple; others see a symbolic vision of God dwelling with his people, begun in Christ and the church (John 2:19-21; 7:37-39) and completed in the new creation. Revelation 22:1-2 uses similar imagery: a river of the water of life, with the tree of life on either side, whose leaves are for the healing of the nations. Readers can compare the two passages." }
+  a: { zh: "基督徒对此看法不同。有人认为将来会有一座字面的圣殿；有人认为这是象征神和他的百姓同在的异象，在基督和教会里开始实现（约 2:19-21；7:37-39），在新天新地完全实现。犹太解经传统里，中世纪的拉希解释 43:11 说，百姓要从以西结学会殿的尺寸，到末后的时候就知道怎样建造。启示录 22:1-2 用了类似的图画：生命水的河，河两边有生命树，“树上的叶子乃为医治万民”。读者可以比较这两段经文。", en: "Christians differ. Some expect a literal future temple; others see a symbolic vision of God dwelling with his people, begun in Christ and the church (John 2:19-21; 7:37-39) and completed in the new creation. In Jewish tradition, the medieval commentator Rashi says on 43:11 that the people are to learn the measurements from Ezekiel, so that they will know how to build the temple at the time of the end. Revelation 22:1-2 uses similar imagery: a river of the water of life, with the tree of life on either side, whose leaves are for the healing of the nations. Readers can compare the two passages." }
 check:
   - q: { zh: "以西结看见水从哪里流出来（1 节）？", en: "Where does Ezekiel see the water flowing from (verse 1)?" }
     options:

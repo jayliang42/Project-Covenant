@@ -11,6 +11,15 @@ minutes: 8
 status: published
 review: checked
 art: shepherd
+sources:
+  - label: { zh: "以西结书 34 章，七十士译本的 Brenton 英译（eBible.org）", en: "Ezekiel 34 in Brenton's English translation of the Septuagint (eBible.org)" }
+    url: "https://ebible.org/eng-Brenton/EZK34.htm"
+    kind: primary
+    supports: { zh: "七十士译本 34:16 说神必看守强壮的", en: "The Septuagint of 34:16 says God will guard the strong" }
+  - label: { zh: "以西结书 34 章，拉丁文武加大译本（drbo.org）", en: "Ezekiel 34 in the Latin Vulgate (drbo.org)" }
+    url: "https://www.drbo.org/lvb/chapter/31034.htm"
+    kind: primary
+    supports: { zh: "武加大译本 34:16 用 custodiam（我必看守）说肥的壮的", en: "The Vulgate of 34:16 uses custodiam (“I will keep”) of the fat and the strong" }
 scripture:
   - ref: 以西结书 34:11-12
     refEn: Ezekiel 34:11-12
@@ -37,7 +46,7 @@ study:
     - { zh: "你觉得自己像失丧、受伤或有病的羊吗？神说他要寻找、缠裹、医治。", en: "Do you feel like a lost, injured or sick sheep? God says he will seek, bind up and heal." }
 hard:
   q: { zh: "神说“肥的壮的，我必除灭”（16 节）。为什么好牧人要除灭羊？", en: "God says, “I will destroy the fat and the strong” (verse 16). Why would a good shepherd destroy sheep?" }
-  a: { zh: "从上下文看，“肥的壮的”指 18–21 节那些用肩用角抵弱羊、践踏草场、搅浑水的羊，也就是群体里欺压别人的人。好牧人保护弱小，所以要审判欺压者。有些古译本把这里读作“看守”，解经者对原文有讨论。无论哪种读法，这一章都显出神关心群体中受欺压的人。", en: "From the context, the “fat and the strong” are the sheep of verses 18–21 who push the weak with shoulder and horn, trample the pasture and muddy the water: oppressors within the flock. A good shepherd protects the weak and so judges the oppressors. Some ancient versions read “watch over” here, and interpreters discuss the original text. Either way, the chapter shows God's care for the oppressed within the community." }
+  a: { zh: "从上下文看，“肥的壮的”指 18–21 节那些用肩用角抵弱羊、践踏草场、搅浑水的羊，也就是群体里欺压别人的人。好牧人保护弱小，所以要审判欺压者。有些古译本的读法不同：希腊文七十士译本说神必看守强壮的，拉丁文武加大译本说神必看守肥的壮的。无论哪种读法，这一章都显出神关心群体中受欺压的人。", en: "From the context, the “fat and the strong” are the sheep of verses 18–21 who push the weak with shoulder and horn, trample the pasture and muddy the water: oppressors within the flock. A good shepherd protects the weak and so judges the oppressors. Some ancient versions read differently: the Greek Septuagint says God will guard the strong, and the Latin Vulgate says he will keep the fat and the strong. Either way, the chapter shows God's care for the oppressed within the community." }
 check:
   - q: { zh: "神为什么责备以色列的牧人（2 节）？", en: "Why does God rebuke the shepherds of Israel (verse 2)?" }
     options:

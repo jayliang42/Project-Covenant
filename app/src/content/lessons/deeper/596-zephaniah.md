@@ -11,6 +11,11 @@ minutes: 6
 status: published
 review: checked
 art: lyre-dawn
+sources:
+  - label: { zh: "西番雅书 1:1 注释汇编（剑桥圣经注释、JFB 等，Bible Hub）", en: "Commentaries on Zephaniah 1:1 (Cambridge Bible, Jamieson-Fausset-Brown and others, Bible Hub)" }
+    url: "https://biblehub.com/commentaries/zephaniah/1-1.htm"
+    kind: reference
+    supports: { zh: "1:1 的希西家可能是希西家王，也有解经者不同意", en: "The Hezekiah of 1:1 may be King Hezekiah; some interpreters disagree" }
 scripture:
   - ref: 西番雅书 3:17
     refEn: Zephaniah 3:17
@@ -18,8 +23,8 @@ scripture:
       zh: "耶和华─你的神是施行拯救、大有能力的主。他在你中间必因你欢欣喜乐，默然爱你，且因你喜乐而欢呼。"
       en: "Yahweh, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing."
 before:
-  zh: "西番雅在约西亚王在位时作先知（1:1），大约在约西亚改革之前或改革期间，那时犹大流行拜巴力和天上的万象。他是希西家王的玄孙。全书三章：第 1 章审判犹大和耶和华的大日，第 2 章审判周围列国、呼召谦卑人寻求神，第 3 章耶路撒冷的罪和最后的复兴。读的时候留意书的语气怎样从黑暗转到歌唱。"
-  en: "Zephaniah prophesied in the reign of King Josiah (1:1), probably before or during Josiah's reforms, when Baal worship and worship of the heavenly host were common in Judah. He was a great-great-grandson of King Hezekiah. The book has three chapters: judgment on Judah and the great day of the Lord in chapter 1, judgment on surrounding nations and a call for the humble to seek God in chapter 2, and Jerusalem's sin and final restoration in chapter 3. Notice how the tone moves from darkness to song."
+  zh: "西番雅在约西亚王在位时作先知（1:1），大约在约西亚改革之前或改革期间，那时犹大流行拜巴力和天上的万象。他是希西家的玄孙（1:1）。经文没有说这位希西家是不是希西家王，解经者看法不同。全书三章：第 1 章审判犹大和耶和华的大日，第 2 章审判周围列国、呼召谦卑人寻求神，第 3 章耶路撒冷的罪和最后的复兴。读的时候留意书的语气怎样从黑暗转到歌唱。"
+  en: "Zephaniah prophesied in the reign of King Josiah (1:1), probably before or during Josiah's reforms, when Baal worship and worship of the heavenly host were common in Judah. He was a great-great-grandson of Hezekiah (1:1). The text does not say whether this is King Hezekiah, and interpreters differ. The book has three chapters: judgment on Judah and the great day of the Lord in chapter 1, judgment on surrounding nations and a call for the humble to seek God in chapter 2, and Jerusalem's sin and final restoration in chapter 3. Notice how the tone moves from darkness to song."
 study:
   observe:
     - { zh: "1:12 描写了一种什么样的人？他们心里怎样想神？", en: "What kind of people does 1:12 describe? What do they think about God?" }
@@ -71,8 +76,8 @@ In the days of Josiah, king of Judah, Yahweh's word came to Zephaniah (1:1). The
 
 ## 你们都当寻求耶和华（2:1–15） | Seek Yahweh (2:1–15)
 
-第 2 章开头是一个呼召。趁耶和华发怒的日子未到以先，你们应当聚集前来（2:1–2）。世上遵守耶和华典章的谦卑人哪，你们都当寻求耶和华。当寻求公义谦卑，或者在耶和华发怒的日子可以隐藏起来（2:3）。“寻求”说了三遍。第 1 章责备人不寻求耶和华（1:6），这里叫人寻求。被呼召的是“谦卑人”，这个词到第 3 章还要出现。先知说的是“或者”，他没有替神打包票，只把人指向神。接下来是四围的列国。沿海的非利士人之地要变为草场（2:4–7）。摩押和亚扪因为毁谤神的百姓，自夸自大，必像所多玛和蛾摩拉（2:8–10）。古实人必被刀所杀（2:12）。耶和华必伸手攻击北方，毁灭亚述，使尼尼微荒凉（2:13）。尼尼微心里说，惟有我，除我以外再没有别的（2:15）。这句话只有神可以说，以赛亚书里神说，在我以外并没有别神（赛 45:5）。一座城把它拿来说自己，末了成为野兽躺卧之处。审判列国的话中间夹着两处盼望。这地必为犹大家剩下的人所得（2:7）。列国海岛的居民各在自己的地方敬拜他（2:11）。<br>
-Chapter 2 opens with a call. Gather yourselves together before the day of Yahweh's anger comes on you (2:1–2). Seek Yahweh, all you humble of the land, who have kept his ordinances. Seek righteousness. Seek humility. It may be that you will be hidden in the day of Yahweh's anger (2:3). “Seek” is said three times. Chapter 1 rebuked those who had not sought Yahweh (1:6), and here people are told to seek him. Those called are “the humble,” a word that returns in chapter 3. The prophet says “it may be”; he gives no guarantee on God's behalf and only points people to God. The surrounding nations come next. The sea coast, the land of the Philistines, will be pastures (2:4–7). Moab and Ammon, because they reproached God's people and magnified themselves, will be as Sodom and Gomorrah (2:8–10). The Cushites will be killed by the sword (2:12). He will stretch out his hand against the north, destroy Assyria, and make Nineveh a desolation (2:13). Nineveh said in her heart: I am, and there is no one besides me (2:15). Only God may say this; in Isaiah God says: besides me, there is no God (Isaiah 45:5). A city took the sentence for itself and ended as a place for animals to lie down in. Among the words of judgment on the nations two notes of hope are set. The coast will be for the remnant of the house of Judah (2:7). Men will worship him, everyone from his place, even all the shores of the nations (2:11).
+第 2 章开头是一个呼召。趁耶和华发怒的日子未到以先，你们应当聚集前来（2:1–2）。世上遵守耶和华典章的谦卑人哪，你们都当寻求耶和华。当寻求公义谦卑，或者在耶和华发怒的日子可以隐藏起来（2:3）。这一节叫人寻求三样：耶和华、公义、谦卑。第 1 章责备人不寻求耶和华（1:6），这里叫人寻求。被呼召的是“谦卑人”，第 3 章还要说到这样的人（3:12）。先知说的是“或者”，他没有替神打包票，只把人指向神。接下来是四围的列国。沿海的非利士人之地要变为草场（2:4–7）。摩押和亚扪因为毁谤神的百姓，自夸自大，必像所多玛和蛾摩拉（2:8–10）。古实人必被刀所杀（2:12）。耶和华必伸手攻击北方，毁灭亚述，使尼尼微荒凉（2:13）。尼尼微心里说，惟有我，除我以外再没有别的（2:15）。这句话只有神可以说，以赛亚书里神说，在我以外并没有别神（赛 45:5）。一座城把它拿来说自己，末了成为野兽躺卧之处。审判列国的话中间夹着两处盼望。这地必为犹大家剩下的人所得（2:7）。列国海岛的居民各在自己的地方敬拜他（2:11）。<br>
+Chapter 2 opens with a call. Gather yourselves together before the day of Yahweh's anger comes on you (2:1–2). Seek Yahweh, all you humble of the land, who have kept his ordinances. Seek righteousness. Seek humility. It may be that you will be hidden in the day of Yahweh's anger (2:3). The verse names three things to seek: Yahweh, righteousness and humility. Chapter 1 rebuked those who had not sought Yahweh (1:6), and here people are told to seek him. Those called are “the humble,” and chapter 3 speaks of such people again (3:12). The prophet says “it may be”; he gives no guarantee on God's behalf and only points people to God. The surrounding nations come next. The sea coast, the land of the Philistines, will be pastures (2:4–7). Moab and Ammon, because they reproached God's people and magnified themselves, will be as Sodom and Gomorrah (2:8–10). The Cushites will be killed by the sword (2:12). He will stretch out his hand against the north, destroy Assyria, and make Nineveh a desolation (2:13). Nineveh said in her heart: I am, and there is no one besides me (2:15). Only God may say this; in Isaiah God says: besides me, there is no God (Isaiah 45:5). A city took the sentence for itself and ended as a place for animals to lie down in. Among the words of judgment on the nations two notes of hope are set. The coast will be for the remnant of the house of Judah (2:7). Men will worship him, everyone from his place, even all the shores of the nations (2:11).
 
 ## 悖逆的城（3:1–8） | The rebellious city (3:1–8)
 

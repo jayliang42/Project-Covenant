@@ -22,7 +22,7 @@ scripture:
     text:
       zh: "他们要如此奉我的名为以色列人祝福；我也要赐福给他们。”"
       en: "“So they shall put my name on the children of Israel; and I will bless them.”"
-before: { zh: "民数记记录以色列在旷野的四十年。第 6 章有两段：1–21 节拿细耳人的愿，22–27 节祭司的祝福。拿细耳人的愿，普通的男人和女人都可以许。祭司的祝福是旧约里最有名的祝福之一，1979 年考古学家在耶路撒冷发现了刻着这段祝福的银卷轴，约是公元前七世纪的东西。读 24–26 节时留意，“耶和华”出现了三次，每一句有两个动作。", en: "Numbers records Israel's forty years in the wilderness. Chapter 6 has two parts: the Nazirite vow in verses 1–21 and the priestly blessing in verses 22–27. The Nazirite vow was open to ordinary men and women as well as priests. The priestly blessing is among the best-known in the Old Testament; in 1979 archaeologists in Jerusalem found silver scrolls inscribed with it, dated around the seventh century BC. In verses 24–26, notice that “Yahweh” appears three times, each line with two actions." }
+before: { zh: "民数记记录以色列在旷野的四十年。第 6 章有两段：1–21 节拿细耳人的愿，22–27 节祭司的祝福。拿细耳人的愿，普通的男人和女人都可以许。祭司的祝福是旧约里最有名的祝福之一，1979 年考古学家在耶路撒冷的一座古墓里发现了两个小银卷，上面刻着这段祝福的一种早期写法。以色列博物馆把它们定在主前 6 世纪，也有学者定得更早。读 24–26 节时留意，“耶和华”出现了三次，每一句有两个动作。", en: "Numbers records Israel's forty years in the wilderness. Chapter 6 has two parts: the Nazirite vow in verses 1–21 and the priestly blessing in verses 22–27. The Nazirite vow was open to ordinary men and women. The priestly blessing is among the best-known in the Old Testament; in 1979 archaeologists found two small silver scrolls in an ancient tomb in Jerusalem, inscribed with an early form of it. The Israel Museum dates them to the sixth century BC, and some scholars date them earlier. In verses 24–26, notice that “Yahweh” appears three times, each line with two actions." }
 study:
   observe:
     - { zh: "拿细耳人在许愿期间不可做哪三件事？", en: "What three things did a Nazirite avoid during the vow?" }
@@ -35,7 +35,7 @@ study:
     - { zh: "你可以用这段祝福为谁祷告？", en: "For whom could you pray this blessing?" }
 hard:
   q: { zh: "参孙、撒母耳、施洗约翰都被认为是拿细耳人。他们和这里的规定有什么不同？", en: "Samson, Samuel, and John the Baptist are thought of as Nazirites. How do they differ from the rules here?" }
-  a: { zh: "民数记 6 章讲的是自愿、有期限的愿。参孙（士 13:5）和撒母耳（撒上 1:11）是从出生就被分别出来的终身拿细耳人，是父母或神的安排。施洗约翰“淡酒浓酒都不喝”（路 1:15），常被认为属于同类。参孙的故事尤其显出反差：他是拿细耳人，却挨近死狮、参加酒宴，最后被剃了头。保罗在新约里也许过类似的愿（徒 18:18；21:23-26）。", en: "Numbers 6 describes a voluntary vow for a set time. Samson (Judges 13:5) and Samuel (1 Samuel 1:11) were lifelong Nazirites set apart from birth by God or their parents. John the Baptist, who drank no wine or strong drink (Luke 1:15), is often seen as similar. Samson's story shows a sharp contrast: a Nazirite who touched a dead lion, held a drinking feast, and finally had his hair cut. Paul too made a similar vow in the New Testament (Acts 18:18; 21:23-26)." }
+  a: { zh: "民数记 6 章讲的是自愿、有期限的愿。参孙从出胎就归神作拿细耳人，这是神的安排（士 13:5）。撒母耳的母亲许愿使他终身归与耶和华，不剃他的头（撒上 1:11），他也常被看作拿细耳人。施洗约翰“淡酒浓酒都不喝”（路 1:15），常被认为属于同类。参孙的故事尤其显出反差：他是拿细耳人，却从死狮里取蜜吃（士 14:8–9），又设摆筵席（士 14:10），最后被剃了头。新约里，保罗也曾许过类似的愿（徒 18:18；21:23-26）。", en: "Numbers 6 describes a voluntary vow for a set time. Samson was a Nazirite from the womb by God's appointment (Judges 13:5). Samuel's mother vowed to give him to Yahweh for life with no razor on his head (1 Samuel 1:11), and he is often regarded as a Nazirite too. John the Baptist, who drank no wine or strong drink (Luke 1:15), is often seen as similar. Samson's story shows a sharp contrast: a Nazirite who took honey from a dead lion (Judges 14:8–9), held a feast (Judges 14:10), and finally had his hair cut. Paul too made a similar vow in the New Testament (Acts 18:18; 21:23-26)." }
 check:
   - q: { zh: "谁可以许拿细耳人的愿（2 节）？", en: "Who could make the vow of a Nazirite (verse 2)?" }
     options:
@@ -65,6 +65,15 @@ check:
       - { zh: "拿细耳人", en: "The Nazirites" }
     answer: 0
     explain: { zh: "他们要如此奉我的名为以色列人祝福，我也要赐福给他们。祭司开口，赐福的是耶和华。", en: "So they shall put my name on the children of Israel, and I will bless them. The priests speak, and Yahweh is the one who blesses." }
+sources:
+  - label: { zh: "刻有祭司祝福的银卷护身符（以色列博物馆，Google Arts & Culture）", en: "Priestly Benediction on amulets (Israel Museum, Google Arts & Culture)" }
+    url: "https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"
+    kind: primary
+    supports: { zh: "耶路撒冷一处墓穴出土的小银卷刻着民数记 6:24–26 的一种写法，定在主前 6 世纪", en: "The small silver scrolls from a burial cave in Jerusalem bear a version of Numbers 6:24–26, dated to the sixth century BC" }
+  - label: { zh: "古代护身符上的微小文字（圣经考古学会）", en: "Miniature Writing on Ancient Amulets (Biblical Archaeology Society)" }
+    url: "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/miniature-writing-ancient-amulets-ketef-hinnom/"
+    kind: reference
+    supports: { zh: "1979 年在一座铁器时代晚期的墓里发现，铭文定在主前 8 至 6 世纪", en: "Found in 1979 in a late Iron Age tomb; the inscriptions are dated to the eighth to sixth centuries BC" }
 ---
 
 ## 许愿离俗（1–8 节） | The vow of separation (verses 1–8)
@@ -74,8 +83,8 @@ In Israel the priesthood was hereditary and open only to the sons of Aaron. This
 
 ## 意外沾染了（9–12 节） | Accidental defilement (verses 9–12)
 
-律法想到了意外。若在他旁边忽然有人死了，以致沾染了他离俗的头，他要在第七日剃头，第八日带两只斑鸠或两只雏鸽到祭司那里，献为赎罪祭和燔祭，又要牵一只一岁的公羊羔来作赎愆祭，然后另选离俗的日子，先前的日子要归徒然（9–12 节）。这不是他的过错，可是沾染了就是沾染了，要重新开始。圣洁的事不看人的用意怎样好，这一条叫人知道归神是郑重的。同时律法也给了重新开始的路。<br>
-The law anticipates accidents. If anyone dies very suddenly beside him and he defiles the head of his separation, he is to shave his head on the seventh day, on the eighth day bring two turtledoves or two young pigeons to the priest as a sin offering and a burnt offering, bring a male lamb a year old for a trespass offering, and then separate to Yahweh the days of his separation anew; the former days are void (verses 9–12). It was no fault of his, and yet defilement is defilement, and he must begin again. Holiness does not turn on how good a person's intentions were, and this rule teaches that belonging to God is a serious matter. At the same time the law provides a way to start over.
+律法想到了意外。若在他旁边忽然有人死了，以致沾染了他离俗的头，他要在第七日剃头，第八日带两只斑鸠或两只雏鸽到祭司那里，献为赎罪祭和燔祭，又要牵一只一岁的公羊羔来作赎愆祭，然后另选离俗的日子，先前的日子要归徒然（9–12 节）。这不是他有意做的，经文仍说要为他赎因死尸而有的罪（11 节），他要重新开始。圣洁的事不看人的用意怎样好，这一条叫人知道归神是郑重的。同时律法也给了重新开始的路。<br>
+The law anticipates accidents. If anyone dies very suddenly beside him and he defiles the head of his separation, he is to shave his head on the seventh day, on the eighth day bring two turtledoves or two young pigeons to the priest as a sin offering and a burnt offering, bring a male lamb a year old for a trespass offering, and then separate to Yahweh the days of his separation anew; the former days are void (verses 9–12). He did not intend it, and yet the text says atonement is made for him because he sinned by reason of the dead (verse 11), and he must begin again. Holiness does not turn on how good a person's intentions were, and this rule teaches that belonging to God is a serious matter. At the same time the law provides a way to start over.
 
 ## 满了日子（13–21 节） | When the days are fulfilled (verses 13–21)
 

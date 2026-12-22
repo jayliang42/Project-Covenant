@@ -37,7 +37,7 @@ check:
       - { zh: "从左往右写，后来加上元音", en: "Left to right, with vowels added later" }
       - { zh: "从右往左写，原来只写辅音", en: "Written right to left, originally consonants only" }
     answer: 2
-    explain: { zh: "希伯来文有 22 个辅音字母。为了保存读法，马所拉学者大约在主后 7–10 世纪给经文加上了元音和诵读符号。", en: "Hebrew has 22 consonant letters. To preserve the traditional reading, the Masoretes added vowel and reading marks to the text roughly between the 7th and 10th centuries AD." }
+    explain: { zh: "希伯来文有 22 个辅音字母。为了保存读法，马所拉学者给经文加上了元音和诵读符号，他们的工作大约从主后 5 世纪末延续到 10 世纪。", en: "Hebrew has 22 consonant letters. To preserve the traditional reading, the Masoretes added vowel and reading marks to the text. Their work ran from about the late 5th to the 10th century AD." }
   - q: { zh: "有人说希腊文的“能力”（dunamis）就是“炸药”（dynamite）的意思。这种说法有什么问题？", en: "Someone says the Greek word for power, dunamis, means “dynamite.” What is wrong with that?" }
     options:
       - { zh: "dunamis 在新约里只用来指神迹", en: "In the New Testament dunamis refers only to miracles" }
@@ -59,6 +59,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Strong%27s_Concordance"
   - label: { zh: "书评：卡森《解经谬误》（9Marks）", en: "Book review: Exegetical Fallacies by D. A. Carson (9Marks)" }
     url: "https://www.9marks.org/review/book-review-exegetical-fallacies-by-d-a-carson/"
+  - label: { zh: "书评：卡森《解经谬误》（威斯康星信义会神学院）", en: "Review: Exegetical Fallacies by D. A. Carson (Wisconsin Lutheran Seminary)" }
+    url: "https://www.wisluthsem.org/review-exegetical-fallacies/"
+    kind: reference
+    supports: { zh: "卡森讨论词根谬误、时代错置，以及 dunamis 和“炸药”的例子", en: "Carson on the root fallacy, anachronism, and the example of dunamis and “dynamite”" }
 ---
 
 ## 三种原文 | Three original languages
@@ -97,8 +101,8 @@ sources:
 - **把所有意思都塞进去**：一个词在字典里有好几个意思，在一处经文里通常只用其中一个，要看上下文。<br>
   **Loading in every meaning**: A word may have several meanings in the dictionary, but in a given passage it usually carries one. The context decides.
 
-这些错误在讲道和网上文章里都常见。学者卡森（D. A. Carson）在 *Exegetical Fallacies*（《解经谬误》，1984 年初版）一书里专门讨论过这些问题。第三种错误，他称为“不当的整体转移”（illegitimate totality transfer）。<br>
-These mistakes are common in sermons and online articles. The scholar D. A. Carson discusses them in his book *Exegetical Fallacies* (first published 1984). He calls the third mistake “illegitimate totality transfer.”
+这些错误在讲道和网上文章里都常见。学者卡森（D. A. Carson）在 *Exegetical Fallacies*（《解经谬误》，1984 年初版）一书里专门讨论过这些问题。第三种错误常称为“不当的整体转移”（illegitimate totality transfer）。<br>
+These mistakes are common in sermons and online articles. The scholar D. A. Carson discusses them in his book *Exegetical Fallacies* (first published 1984). The third mistake is known as “illegitimate totality transfer.”
 
 以斯拉时代的利未人“清清楚楚地念神的律法书，讲明意思，使百姓明白所念的”（尼 8:8）。查原文和用工具书，目的也是这样：明白经文本来的意思。<br>
 In Ezra's time, the Levites “read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading” (Nehemiah 8:8). Looking at the original languages and using study tools serves the same purpose: understanding what the text means.
