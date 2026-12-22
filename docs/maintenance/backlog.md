@@ -20,7 +20,7 @@ Each row says what to do, where, and how to tell it is done. “Done when” mus
 | No. / 编号 | Work / 工作 | Done when / 做完的标准 | Progress / 进度 |
 | --- | --- | --- | --- |
 | B3 | Write the six recommended reading lists from the December design. Every book goes through `.claude/skills/verify-source/SKILL.md`. / 写十二月设计里的六份推荐书单。每本书都照 `.claude/skills/verify-source/SKILL.md` 核对。 | Six pages are merged, and each book has a claim record marked `confirmed`. / 六个页面已合并，每本书都有一条标为 `confirmed` 的记录。 | None yet. / 还没开始。 |
-| B5 | Review the second tier of `app/REVIEW_PLAN.md` (guides, church history, background), one unit per batch. Check facts against the sources each lesson lists. / 审 `app/REVIEW_PLAN.md` 第二档（导读、教会历史、背景），一个单元一批。对照每课列出的来源核对事实。 | Same as B1. / 同 B1。 | `church-history` and `history-mission` under way. / `church-history` 和 `history-mission` 进行中。 |
+| B5 | Review the second tier of `app/REVIEW_PLAN.md` (guides, church history, background), one unit per batch. Check facts against the sources each lesson lists. / 审 `app/REVIEW_PLAN.md` 第二档（导读、教会历史、背景），一个单元一批。对照每课列出的来源核对事实。 | Same as B1. / 同 B1。 | `church-history`, `history-mission` and `history-reformation` done, 45 lessons. `history-china` under way. / `church-history`、`history-mission`、`history-reformation` 已完成，45 课。`history-china` 进行中。 |
 | B6 | Review the third tier: every chapter-reading, story and daily-life unit, one unit per batch. / 审第三档：逐章读经、故事、初信生活的每个单元，一个单元一批。 | Same as B1. / 同 B1。 | 16 lessons read in the first benchmark run. / 第一次跑考题时读过 16 课。 |
 | B7 | Let the reviewer read glossary definitions and word cards as well as lessons. / 让审的 agent 除了课程，也能审词汇表释义和词语卡。 | `review_packet.py` can build a packet for a glossary group, with tests. / `review_packet.py` 能给词汇表的一组词生成材料，并有测试。 | None yet. / 还没开始。 |
 
