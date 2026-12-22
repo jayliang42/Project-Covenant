@@ -75,8 +75,25 @@ python3 app/tools/review_bench.py make --out DIR --planted FILE
 python3 app/tools/review_bench.py score --packets DIR --planted FILE
 ```
 
-The benchmark measures the reviewer. It copies chapter-reading lessons, plants one error in most of them (a wrong key, a wrong verse number, an English number that differs from the Chinese, a swapped name), and leaves some unchanged. Keep `FILE` away from the reviewer. The lessons in the repository are not touched.<br>
-这套考题用来量审的 agent。它复制逐章读经的课，在大部分副本里各埋一个错（答案标错、节数写错、英文数字和中文不一致、人名或地名换掉），另留几课不动。`FILE` 不要让审的 agent 看到。仓库里的课不会被改动。
+The benchmark measures the reviewer. It copies lessons, plants one error in most of them, and leaves some unchanged. Keep `FILE` away from the reviewer. The lessons in the repository are not touched. The same seed gives the same set as long as the lessons are the same.<br>
+这套考题用来量审的 agent。它复制一些课，在大部分副本里各埋一个错，另留几课不动。`FILE` 不要让审的 agent 看到。仓库里的课不会被改动。课文没有变的时候，同一个种子得到同一套考题。
+
+| Kind / 类型 | What is planted / 埋的错 | How it is made / 怎样生成 |
+| --- | --- | --- |
+| `key` | A question is keyed to a wrong option. / 答案标错。 | By rule, chapter-reading lessons / 按规则生成，用逐章读经的课 |
+| `verse` | A statement is given a wrong verse number. / 节数写错。 | By rule / 按规则生成 |
+| `number` | An English number differs from the Chinese. / 英文数字和中文不一致。 | By rule / 按规则生成 |
+| `name` | A person or place is swapped for another. / 人名或地名换掉。 | By rule / 按规则生成 |
+| `explain` | An explanation argues against its key. / 解释和答案矛盾。 | Template / 模板 |
+| `both` | Two options are both right. / 两个选项都对。 | Template / 模板 |
+| `view` | The view of one tradition is written as the view of all Christians. / 把一种传统的看法写成所有基督徒的看法。 | Template / 模板 |
+| `date` | A date in a history lesson is wrong. / 历史课里的年代写错。 | Template / 模板 |
+
+The templates are in `bench_templates.py`. Each one was written by hand for one lesson and names the words in that lesson that show the error. When the lesson no longer has the expected words, `make` stops with the name of the lesson, and `tests/test_review_tools.py` fails. Read the lesson again, then correct the template or drop it. There are at least five templates of each kind, so one run can hold up to 53 cases.<br>
+模板在 `bench_templates.py` 里。每个模板都是针对某一课手写的，并且写明课文里哪些话能说明这是错的。课文里找不到这些话的时候，`make` 会停下来，报出是哪一课，`tests/test_review_tools.py` 也会失败。这时要重新读那一课，然后改正模板或者删掉它。每种至少有五个模板，所以一次最多可以出 53 课。
+
+`score` counts an error as found when the reviewer files an `error` finding of a matching kind. For `key` and `both`, an answer that differs from the key of that question also counts. It does not check that the finding is about the planted words, so read the findings when a score matters.<br>
+审的 agent 写了一条类别相符的 `error`，`score` 就算它找到了。`key` 和 `both` 两种，那道题的作答和标准答案不同也算。它不检查那条记录说的是不是埋进去的那句话，所以成绩要紧的时候，要把记录读一遍。
 
 <a id="cards"></a>
 ## Check the Review Cards | 检查复习卡

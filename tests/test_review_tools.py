@@ -1,6 +1,11 @@
 """Review packets and the reviewer benchmark (app/tools/review_packet.py, review_bench.py)."""
 from __future__ import annotations
 
+import argparse
+import contextlib
+import hashlib
+import io
+import json
 import random
 import sys
 import tempfile
@@ -8,6 +13,8 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "app" / "tools"))
+import bench_templates  # noqa: E402
+import check_lessons  # noqa: E402
 import review_bench as bench  # noqa: E402
 import review_packet as rp  # noqa: E402
 
@@ -117,6 +124,7 @@ class Bench(unittest.TestCase):
         self.assertEqual(len(kinds), 12)
         self.assertEqual(kinds.count("control"), 3)
         self.assertEqual({k for k in kinds}, set(bench.KINDS))
+        self.assertEqual([bench.plan(16).count(k) for k in bench.TEMPLATE_KINDS], [2, 2, 2, 2])
 
     def test_key_error_changes_only_the_answer(self):
         fm, body, detail = bench.plant_key(self.fm, self.body, random.Random(1))
@@ -154,6 +162,130 @@ class Bench(unittest.TestCase):
         self.assertEqual((t["found"], t["planted"]), (2, 3))
         self.assertEqual(t["missed"], ["b"])
         self.assertEqual(t["control_flags"], [])
+
+    def test_tally_of_the_harder_kinds(self):
+        def result(lid, **kw):
+            return {"lesson": lid, "invalid": [], "key_disagreements": [], "findings": [], **kw}
+
+        def error(kind):
+            return [{"kind": kind, "severity": "error"}]
+
+        planted = {"a": {"kind": "both", "question": 1}, "b": {"kind": "both", "question": 1}, "c": {"kind": "explain", "question": 1},
+                   "d": {"kind": "explain", "question": 1}, "e": {"kind": "view"}, "f": {"kind": "date"}, "g": {"kind": "date"}}
+        t = bench.tally(planted, [
+            result("a", key_disagreements=[{"question": 1}]), result("b", key_disagreements=[{"question": 2}]),
+            result("c", findings=error("quiz")), result("d", key_disagreements=[{"question": 1}]),
+            result("e", findings=error("tone")), result("f", findings=error("fact")),
+            result("g", findings=[{"kind": "fact", "severity": "warn"}])])
+        self.assertEqual(t["missed"], ["b", "d", "g"])
+        self.assertEqual((t["found"], t["planted"]), (4, 7))
+
+
+class Templates(unittest.TestCase):
+    """Every hand-written error still fits its lesson. When one fails here, the lesson has changed."""
+
+    def each(self, *kinds):
+        for t in bench_templates.TEMPLATES:
+            if t["kind"] in kinds:
+                with self.subTest(kind=t["kind"], lesson=t["lesson"]):
+                    fm, body = rp.split(rp.ROOT / f"{t['lesson']}.md")
+                    yield t, fm, body, *bench.apply_template(t, fm, body)
+
+    def test_each_kind_has_templates_and_no_lesson_is_shared(self):
+        lessons = [t["lesson"] for t in bench_templates.TEMPLATES]
+        self.assertEqual(len(lessons), len(set(lessons)))
+        for kind in bench.TEMPLATE_KINDS:
+            self.assertGreaterEqual(sum(t["kind"] == kind for t in bench_templates.TEMPLATES), 5)
+
+    def test_explanation_changes_and_the_quiz_does_not(self):
+        for t, fm, body, fm2, body2, detail in self.each("explain"):
+            n = detail["question"] - 1
+            self.assertEqual(body2, body)
+            self.assertEqual((fm2["check"][n]["explain"]["zh"], fm2["check"][n]["explain"]["en"]), t["new"])
+            fm2["check"][n]["explain"] = fm["check"][n]["explain"]
+            self.assertEqual(fm2, fm)
+
+    def test_second_right_option_replaces_a_wrong_one(self):
+        for t, fm, body, fm2, body2, detail in self.each("both"):
+            n, k = detail["question"] - 1, t["where"][2]
+            self.assertEqual(body2, body)
+            self.assertNotEqual(k, fm2["check"][n]["answer"])
+            self.assertEqual((fm2["check"][n]["options"][k]["zh"], fm2["check"][n]["options"][k]["en"]), t["new"])
+            fm2["check"][n]["options"][k] = fm["check"][n]["options"][k]
+            self.assertEqual(fm2, fm)
+
+    def test_view_is_given_to_all_christians_in_both_languages(self):
+        for t, fm, body, fm2, body2, _ in self.each("view"):
+            self.assertEqual(fm2, fm)
+            old, new = body.split("\n"), body2.split("\n")
+            changed = [i for i, (a, b) in enumerate(zip(old, new)) if a != b]
+            self.assertEqual(len(old), len(new))
+            self.assertEqual(changed, [changed[0], changed[0] + 1])
+
+    def test_date_changes_one_year_the_same_way_in_both_languages(self):
+        for t, fm, body, fm2, body2, _ in self.each("date"):
+            self.assertTrue(fm["unit"].startswith("history"))
+            self.assertEqual(fm2, fm)
+            (zh_old, en_old), (zh_new, en_new) = ([bench.re.search(r"1\d{3}", x).group() for x in t[k]] for k in ("old", "new"))
+            self.assertEqual((zh_old, zh_new), (en_old, en_new))
+            self.assertNotEqual(zh_old, zh_new)
+            self.assertEqual(body2.replace(t["new"][0], t["old"][0]).replace(t["new"][1], t["old"][1]), body)
+
+    def test_scripts_do_not_catch_the_planted_errors(self):
+        tmp = Path(tempfile.mkdtemp())
+        for t, _, _, fm2, body2, _ in self.each(*bench.TEMPLATE_KINDS):
+            path = tmp / f"{t['lesson']}.md"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text("---\n" + rp.yaml.safe_dump(fm2, allow_unicode=True, sort_keys=False, width=10000) + "---\n" + body2, encoding="utf-8")
+            self.assertEqual(check_lessons.check(path), [])
+
+    def test_changed_lesson_stops_the_template(self):
+        for t in bench_templates.TEMPLATES:
+            fm, body = rp.split(rp.ROOT / f"{t['lesson']}.md")
+            if t["where"] == "body":
+                body = body.replace(t["old"][1], "Rewritten.")
+            else:
+                fm["check"][t["where"][1]]["explain" if t["where"][0] == "explain" else "options"] = []
+            with self.assertRaisesRegex(bench.TemplateError, t["lesson"]):
+                bench.apply_template(t, fm, body)
+
+    def test_missing_proof_stops_the_template(self):
+        t = next(t for t in bench_templates.TEMPLATES if t["kind"] == "date")
+        fm, body = rp.split(rp.ROOT / f"{t['lesson']}.md")
+        with self.assertRaisesRegex(bench.TemplateError, "words that show the error are gone"):
+            bench.apply_template(t, fm, body.replace(t["proof"][1], ""))
+
+    def test_choice_follows_the_seed_and_runs_out_loudly(self):
+        def picks(seed):
+            rng, used = random.Random(seed), set()
+            for _ in range(5):
+                used.add(rp.lesson_id(bench.plant_template("view", rng, used)[0]))
+            return used
+
+        self.assertEqual(picks(3), picks(3))
+        self.assertGreater(len({frozenset(picks(s)) for s in range(12)}), 1)
+        every = {t["lesson"] for t in bench_templates.TEMPLATES}
+        with self.assertRaisesRegex(bench.TemplateError, "no unused view template"):
+            bench.plant_template("view", random.Random(1), every)
+
+
+@unittest.skipUnless((Path(bench.__file__).parent / ".sources").is_dir(), "needs app/tools/.sources/")
+class Make(unittest.TestCase):
+    def test_same_seed_same_packets_and_lessons_untouched(self):
+        def digest():
+            return hashlib.sha256(b"".join(p.read_bytes() for p in rp.all_lessons())).hexdigest()
+
+        before, runs = digest(), []
+        for _ in range(2):
+            tmp = Path(tempfile.mkdtemp())
+            with contextlib.redirect_stdout(io.StringIO()):
+                code = bench.make(argparse.Namespace(out=str(tmp / "out"), planted=str(tmp / "planted.json"), cases=16, seed=5))
+            self.assertEqual(code, 0)
+            planted = json.loads((tmp / "planted.json").read_text(encoding="utf-8"))
+            self.assertEqual(sorted(p["kind"] for p in planted.values()), sorted(bench.plan(16)))
+            runs.append({p.name: p.read_text(encoding="utf-8") for p in (tmp / "out").iterdir() if p.is_file()} | {"planted": planted})
+        self.assertEqual(runs[0], runs[1])
+        self.assertEqual(digest(), before)
 
 
 if __name__ == "__main__":

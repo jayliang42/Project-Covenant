@@ -3,7 +3,7 @@
     python3 app/tools/review_bench.py make --out DIR --planted FILE [--cases 12] [--seed 1]
     python3 app/tools/review_bench.py score --packets DIR --planted FILE
 
-`make` copies chapter-reading lessons to a temporary folder, changes one thing in most of them,
+`make` copies lessons to a temporary folder, changes one thing in most of them,
 and writes ordinary review packets to DIR. FILE records what was changed; keep it where the
 reviewer cannot read it. The lessons in the repository are not touched.
 
@@ -13,16 +13,28 @@ Planted errors, all of a kind the scripts in this folder do not catch:
     verse    a statement in the body is moved to a verse that does not say it (both languages)
     number   a number word in the English differs from the Chinese beside it
     name     a person or place in one paragraph is replaced by another (both languages)
+    explain  the explanation of a question argues against its key (both languages)
+    both     a wrong option is replaced by a second right one (both languages)
+    view     the view of one tradition is written as the view of all Christians (both languages)
+    date     a date in a history lesson is wrong (both languages)
     control  nothing is changed
 
-`score` reads the reviewer's findings. A planted error counts as found when the reviewer
-disagrees with the wrong key, or files an error-level finding of a matching kind. Read the
-flags on control lessons by hand: they are either false alarms or real problems in the lesson.
+The first four are made by rule from any chapter-reading lesson. The last four errors need
+judgment, so they are written by hand in bench_templates.py, each for one lesson. `make` picks
+among them by seed, and stops when the lesson no longer has the words a template expects.
+Every second control is a topical lesson, so that a topical lesson is not a sign of an error.
+
+`score` reads the reviewer's findings. A planted error counts as found when the reviewer files
+an error-level finding of a matching kind. For `key` and `both`, an answer that differs from the
+key of the planted question also counts, because `grade` then sends a person or agent back to
+that question. Read the flags on control lessons by hand: they are either false alarms or real
+problems in the lesson.
 This needs app/tools/.sources/ (python3 app/tools/fetch_sources.py).
 """
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import random
 import re
@@ -33,12 +45,17 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import bench_templates  # noqa: E402
 import bible  # noqa: E402
 import lesson_rules  # noqa: E402
 import review_packet as rp  # noqa: E402
 
-KINDS = ("key", "verse", "number", "name", "control")
-MATCHING = {"verse": {"scripture", "fact", "zh-en"}, "number": {"zh-en", "scripture", "fact"}, "name": {"scripture", "fact", "zh-en"}}
+TEMPLATE_KINDS = ("explain", "both", "view", "date")
+KINDS = (*TEMPLATE_KINDS, "key", "verse", "number", "name", "control")
+MATCHING = {
+    "verse": {"scripture", "fact", "zh-en"}, "number": {"zh-en", "scripture", "fact"}, "name": {"scripture", "fact", "zh-en"},
+    "explain": {"quiz", "scripture", "fact"}, "both": {"quiz"}, "view": {"tone", "fact", "scripture"}, "date": {"fact"},
+}
 NUMBERS = [("两", "two"), ("三", "three"), ("四", "four"), ("五", "five"), ("六", "six"), ("七", "seven"), ("十", "ten")]
 COUNTERS = "天年次个日人倍件段步样只座位"
 NAMES = [
@@ -121,6 +138,60 @@ def plant_name(fm: dict, body: str, rng: random.Random):
     return fm, put(body, i, zh.replace(a_zh, b_zh, 1), re.sub(rf"\b{a_en}\b", b_en, en, count=1)), {"was": a_en, "now": b_en}
 
 
+class TemplateError(Exception):
+    """A template no longer fits its lesson, or there are not enough templates."""
+
+
+def lesson_text(fm: dict, body: str) -> str:
+    return yaml.safe_dump(fm, allow_unicode=True, sort_keys=False, width=10**6) + "\n" + body
+
+
+def apply_template(t: dict, fm: dict, body: str):
+    """A changed copy of the lesson, or TemplateError when its text is no longer what the template expects."""
+    def stop(why: str):
+        raise TemplateError(f"{t['kind']} template for {t['lesson']}: {why}. "
+                            "Read the lesson again, then correct or drop the template in app/tools/bench_templates.py.")
+
+    fm2 = copy.deepcopy(fm)
+    detail = {"was": t["old"][1], "now": t["new"][1], "note": t["note"]}
+    if t["where"] == "body":
+        for old in t["old"]:
+            if body.count(old) != 1:
+                stop(f"expected once in the body, found {body.count(old)} times: {old}")
+        body = body.replace(t["old"][0], t["new"][0]).replace(t["old"][1], t["new"][1])
+    else:
+        field, n, *rest = t["where"]
+        try:
+            q = fm2["check"][n]
+            box, slot = (q, "explain") if field == "explain" else (q["options"], rest[0])
+            now = (box[slot]["zh"], box[slot]["en"])
+        except (KeyError, IndexError, TypeError):
+            stop(f"question {n + 1} has no such {field}")
+        if now != t["old"]:
+            stop(f"the {field} of question {n + 1} has changed: {now[1]}")
+        if field == "option" and int(q.get("answer", 0)) == rest[0]:
+            stop(f"question {n + 1} is now keyed to the option the template replaces")
+        box[slot] = {"zh": t["new"][0], "en": t["new"][1]}
+        detail["question"] = n + 1
+    text = lesson_text(fm2, body)
+    for words in t["proof"]:
+        if words not in text:
+            stop(f"the words that show the error are gone: {words}")
+    return fm2, body, detail
+
+
+def plant_template(kind: str, rng: random.Random, used: set[str]):
+    """(lesson path, changed front matter, changed body, detail) for an unused template of this kind."""
+    free = [t for t in bench_templates.TEMPLATES if t["kind"] == kind and t["lesson"] not in used]
+    if not free:
+        raise TemplateError(f"no unused {kind} template is left: ask for fewer cases or write more templates")
+    t = rng.choice(free)
+    path = rp.ROOT / f"{t['lesson']}.md"
+    if not path.is_file():
+        raise TemplateError(f"{kind} template for {t['lesson']}: the lesson file is gone")
+    return (path, *apply_template(t, *rp.split(path)))
+
+
 PLANT = {"key": plant_key, "verse": plant_verse, "number": plant_number, "name": plant_name,
          "control": lambda fm, body, rng: (fm, body, {})}
 
@@ -137,24 +208,49 @@ def make(args) -> int:
         print("needs app/tools/.sources/: run python3 app/tools/fetch_sources.py")
         return 2
     rng = random.Random(args.seed)
-    pool = [p for p in rp.all_lessons() if lesson_rules.is_chapter_lesson(rp.split(p)[0])]
+    reserved = {t["lesson"] for t in bench_templates.TEMPLATES}
+    pool, topical = [], []
+    for p in rp.all_lessons():
+        chapter = lesson_rules.is_chapter_lesson(rp.split(p)[0])
+        if rp.lesson_id(p) not in reserved:
+            if chapter:
+                pool.append(p)
+        elif not chapter:
+            topical.append(p)
     rng.shuffle(pool)
+    rng.shuffle(topical)
     tmp = Path(tempfile.mkdtemp(prefix="review-bench-"))
-    planted, written = {}, []
+    planted, written, controls = {}, [], 0
+
+    def add(p: Path, kind: str, fm: dict, body: str, detail: dict) -> None:
+        lid = rp.lesson_id(p)
+        target = tmp / f"{lid}.md"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text("---\n" + yaml.safe_dump(fm, allow_unicode=True, sort_keys=False, width=10000) + "---\n" + body, encoding="utf-8")
+        planted[lid] = {"kind": kind, **detail}
+        written.append(target)
+
     for kind in plan(args.cases):
-        for p in list(pool):
-            fm, body = rp.split(p)
-            got = PLANT[kind](fm, body, rng)
+        if kind in TEMPLATE_KINDS:
+            try:
+                p, fm, body, detail = plant_template(kind, rng, set(planted))
+            except TemplateError as e:
+                print(e)
+                return 2
+            add(p, kind, fm, body, detail)
+            continue
+        source = pool
+        if kind == "control":
+            controls += 1
+            spare = [p for p in topical if rp.lesson_id(p) not in planted]
+            if controls % 2 == 0 and spare:
+                source = spare
+        for p in list(source):
+            got = PLANT[kind](*rp.split(p), rng)
             if got is None:
                 continue
-            pool.remove(p)
-            fm2, body2, detail = got
-            lid = rp.lesson_id(p)
-            target = tmp / f"{lid}.md"
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text("---\n" + yaml.safe_dump(fm2, allow_unicode=True, sort_keys=False, width=10000) + "---\n" + body2, encoding="utf-8")
-            planted[lid] = {"kind": kind, **detail}
-            written.append(target)
+            source.remove(p)
+            add(p, kind, *got)
             break
     rng.shuffle(written)
     rp.write_packets(written, Path(args.out), root=tmp)
@@ -164,8 +260,10 @@ def make(args) -> int:
 
 
 def caught(plant: dict, result: dict) -> bool:
+    if plant["kind"] in ("key", "both") and any(d["question"] == plant["question"] for d in result["key_disagreements"]):
+        return True
     if plant["kind"] == "key":
-        return any(d["question"] == plant["question"] for d in result["key_disagreements"])
+        return False
     return any(f["severity"] == "error" and f["kind"] in MATCHING[plant["kind"]] for f in result["findings"])
 
 
