@@ -39,7 +39,7 @@ check:
       - { zh: "诵读律法、教导诫命，并接待客人", en: "Reading the law, teaching, and hosting guests" }
       - { zh: "按罗马法审判地方上的民事案件", en: "Judging local civil cases under Roman law" }
     answer: 1
-    explain: { zh: "这块希腊文铭文大约属于主后 70 年以前，现藏耶路撒冷的洛克菲勒博物馆。", en: "This Greek inscription dates to before AD 70 and is kept at the Rockefeller Museum in Jerusalem." }
+    explain: { zh: "这块希腊文铭文大约属于主后 70 年以前，现藏耶路撒冷的一间博物馆。", en: "This Greek inscription dates to before AD 70 and is kept in a museum in Jerusalem." }
 sources:
   - label: { zh: "提奥多图会堂的希腊文奉献铭文（以色列博物馆，Google Arts & Culture）", en: "Greek dedicatory inscription from the synagogue of Theodotus (Israel Museum, Google Arts & Culture)" }
     url: "https://artsandculture.google.com/asset/greek-dedicatory-inscription-from-the-synagogue-of-theodotus/pQFOJqa5mPHa_w"
@@ -60,7 +60,7 @@ The Greek word synagogē means “gathering” or “assembly”; the Hebrew ter
 
 ## 从哪里来 | Where it came from
 
-会堂最早是怎么出现的，学者没有定论。常见的看法是，它可能起源于被掳以后散居各地的犹太人中间，那时他们离圣殿很远。现存最早的考古证据，是主前 3 世纪埃及的石刻铭文，记载献给“祷告之所”的奉献。<br>
+会堂最早是怎么出现的，学者没有定论。常见的看法是，它可能起源于被掳以后散居各地的犹太人中间，那时他们离圣殿很远。现存最早的考古证据，是主前 3 世纪埃及的石刻铭文，记载人们把“祷告之所”奉献出来。<br>
 Scholars have not settled how the synagogue first arose. A common view is that it may have begun among Jews scattered abroad after the exile, far from the temple. The earliest archaeological evidence is stone inscriptions from third-century BC Egypt, recording dedications of “places of prayer.”
 
 ## 考古发现的第一世纪会堂 | First-century synagogues found by archaeologists
@@ -68,8 +68,8 @@ Scholars have not settled how the synagogue first arose. A common view is that i
 考古学家在加姆拉、马撒大、抹大拉等地找到了第一世纪的会堂。2009 年在加利利海边的抹大拉（米戈达）发掘会堂时，出土了一块石头，上面刻着七枝灯台，是在会堂里发现的最早的圣殿灯台图像，学者认为它是在主后 70 年圣殿被毁以前刻的。<br>
 Archaeologists have identified first-century synagogues at Gamla, Masada, Magdala, and elsewhere. In 2009, while excavating the synagogue at Magdala (Migdal) by the Sea of Galilee, they uncovered a stone carved with a seven-branched menorah. It is the earliest known image of the temple menorah found in a synagogue, and scholars believe it was carved before the temple was destroyed in AD 70.
 
-1913 年，考古学家在耶路撒冷圣殿山南边发现一块希腊文的铭文，叫提奥多图铭文。铭文说，祭司兼会堂主管提奥多图建造了这座会堂，“为了诵读律法、教导诫命”，还附设客房和用水的设施，接待从外地来的人。它大约属于主后 70 年以前，现藏耶路撒冷的洛克菲勒博物馆。<br>
-In 1913 archaeologists found a Greek inscription just south of the Temple Mount in Jerusalem, known as the Theodotos inscription. It records that Theodotos, a priest and synagogue leader, built the synagogue “for the reading of the Law” and the teaching of the commandments, along with a guesthouse and water installations for visitors from abroad. It dates to before AD 70 and is kept at the Rockefeller Museum in Jerusalem.
+1913 年，考古学家在耶路撒冷圣殿山南边发现一块希腊文的铭文，叫提奥多图铭文。铭文说，祭司兼会堂主管提奥多图建造了这座会堂，“为了诵读律法、教导诫命”，还附设客房和用水的设施，接待从外地来的人。它大约属于主后 70 年以前，现藏耶路撒冷的一间博物馆。<br>
+In 1913 archaeologists found a Greek inscription just south of the Temple Mount in Jerusalem, known as the Theodotos inscription. It records that Theodotos, a priest and synagogue leader, built the synagogue “for the reading of the Law” and the teaching of the commandments, along with a guesthouse and water installations for visitors from abroad. It dates to before AD 70 and is kept in a museum in Jerusalem.
 
 ## 会堂里做什么 | What happened in the synagogue
 
@@ -81,8 +81,8 @@ In the synagogue at Nazareth, Jesus “stood up to read. The book of the prophet
 
 ## 耶稣和保罗都去会堂 | Jesus and Paul in the synagogue
 
-福音书常说耶稣在安息日进会堂教训人，例如在迦百农（可 1:21）。学者普遍认为耶稣在加利利的会堂里讲道。保罗到了一个新城，也常先去会堂。在帖撒罗尼迦，“保罗照他素常的规矩进去，一连三个安息日，本着圣经与他们辩论”（徒 17:2）。会堂里有熟悉旧约的犹太人，也有敬畏神的外邦人，福音常从这里开始传开。<br>
-The Gospels often say Jesus taught in synagogues on the Sabbath, as in Capernaum (Mark 1:21), and scholars widely agree that he preached in the synagogues of Galilee. When Paul reached a new city, he often went first to the synagogue. In Thessalonica, “Paul, as was his custom, went in to them, and for three Sabbath days reasoned with them from the Scriptures” (Acts 17:2). Synagogues held Jews who knew the Old Testament and also God-fearing Gentiles, and the gospel often began to spread from there.
+福音书常说耶稣在安息日进会堂教训人，例如在迦百农（可 1:21）。有学者认为，耶稣在加利利的会堂里讲过道，这几乎是可以肯定的。保罗到了一个新城，也常先去会堂。在帖撒罗尼迦，“保罗照他素常的规矩进去，一连三个安息日，本着圣经与他们辩论”（徒 17:2）。会堂里有熟悉旧约的犹太人，也有敬畏神的外邦人，福音常从这里开始传开。<br>
+The Gospels often say Jesus taught in synagogues on the Sabbath, as in Capernaum (Mark 1:21). Some scholars find it almost certain that he preached in the synagogues of Galilee. When Paul reached a new city, he often went first to the synagogue. In Thessalonica, “Paul, as was his custom, went in to them, and for three Sabbath days reasoned with them from the Scriptures” (Acts 17:2). Synagogues held Jews who knew the Old Testament and also God-fearing Gentiles, and the gospel often began to spread from there.
 
 ## 对教会聚会的影响 | Influence on Christian gatherings
 

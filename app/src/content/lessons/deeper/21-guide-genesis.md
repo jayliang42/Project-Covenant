@@ -44,7 +44,7 @@ check:
       - { zh: "教会历史上从没有人讨论过", en: "No one in church history discussed it" }
       - { zh: "信徒有几种理解，都承认神是创造主", en: "Believers hold several views, all affirming God as Creator" }
     answer: 2
-    explain: { zh: "这些看法在福音派和其他传统里都有人持守。分歧在于经文想回答的是“什么时候、怎样”，还是“谁、为什么”。", en: "These views are each held within evangelical and other traditions. The disagreement is over whether the text means to answer “when and how,” or “who and why.”" }
+    explain: { zh: "这些看法在福音派和其他传统里都有人持守。分歧包括“日”有多长，以及经文是否要交代创造的时间和次序。", en: "These views are each held within evangelical and other traditions. They differ over how long the “days” are, and over whether the text means to give the time and sequence of creation." }
 further:
   - label: { zh: "逐卷概览", en: "The Bible Book by Book" }
     path: Bible_Timeline/Bible_By_Book_Bilingual.md
@@ -76,8 +76,8 @@ A phrase recurs through the book: “This is the history of the generations of..
 
 ## 主线 | The main thread
 
-**创造是好的**。神造了世界，每一天结束时都说“是好的”。人是神“照着自己的形像”造的（创 1:27），男人和女人都是。这是圣经讲人的尊严的根据。<br>
-**Creation is good.** God makes the world and at the end of each day declares it good. Human beings are made “in God’s image” (Genesis 1:27), male and female alike. This is the Bible's ground for human dignity.
+**创造是好的**。神造了世界，一再看所造的“是好的”，最后看一切都“甚好”（创 1:31）。人是神“照着自己的形像”造的（创 1:27），男人和女人都是。这是圣经讲人的尊严的根据。<br>
+**Creation is good.** God makes the world and repeatedly sees that what he has made is good. At the end he sees that all of it is “very good” (Genesis 1:31). Human beings are made “in God’s image” (Genesis 1:27), male and female alike. This is the Bible's ground for human dignity.
 
 **罪进入世界，越来越重**。人不听神的话（3 章），接着是兄弟相杀（4 章），然后是“地上满了强暴”（6 章），最后人联合起来要“传扬我们的名”（11 章）。每一次神都审判，也每一次留下恩典：给亚当夏娃皮衣，给该隐记号，保全挪亚一家。<br>
 **Sin enters the world and grows worse.** Humans disobey God (chapter 3), brother kills brother (chapter 4), the earth is “filled with violence” (chapter 6), and at last people unite to “make a name for ourselves” (chapter 11). Each time God judges, and each time he leaves grace: garments of skin for Adam and Eve, a mark for Cain, rescue for Noah's family.

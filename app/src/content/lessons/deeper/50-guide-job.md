@@ -53,9 +53,19 @@ sources:
   - label: { zh: "巴比伦塔木德《末门》15a（Soncino 英译）", en: "Babylonian Talmud, Baba Bathra 15a (Soncino translation)" }
     url: "https://halakhah.com/bababathra/bababathra_15.html"
     kind: primary
-    supports: { zh: "“摩西写了他的书，以及巴兰的段落和约伯记”", en: "“Moses wrote his book and the section of Balaam and Job”" }
-  - label: { zh: "圣经文学：约伯记（大英百科）", en: "Biblical literature: Job (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/biblical-literature/Job"
+    supports: { zh: "“摩西写了他的书，以及巴兰的段落和约伯记”；拉比对约伯是不是以色列人的争论（15b）", en: "“Moses wrote his book and the section of Balaam and Job”; the rabbis' debate on whether Job was an Israelite (15b)" }
+  - label: { zh: "约伯记（Encyclopedia.com，《新天主教百科全书》）", en: "Job, Book of (Encyclopedia.com, New Catholic Encyclopedia)" }
+    url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/job-book-0"
+    kind: reference
+    supports: { zh: "大概写于主前 6 或 5 世纪；以利户的话出于后来的作者", en: "Probably written in the 6th or 5th century BC; the Elihu speeches as the work of a later poet" }
+  - label: { zh: "约伯记的导论问题（Enter the Bible，路德神学院）", en: "Introductory Issues in Job (Enter the Bible, Luther Seminary)" }
+    url: "https://enterthebible.org/courses/job/lessons/introductory-issues-in-job/"
+    kind: reference
+    supports: { zh: "散文框架可能是古老的故事；对以利户的话的两种看法", en: "The prose framework as a possible old story; two views of the Elihu speeches" }
+  - label: { zh: "约伯记导论（ESV Global Study Bible）", en: "Introduction to Job (ESV Global Study Bible)" }
+    url: "https://www.esv.org/resources/esv-global-study-bible/introduction-to-job/"
+    kind: reference
+    supports: { zh: "故事的背景像族长时代", en: "The setting in the time of the patriarchs" }
 ---
 
 ## 故事和结构 | The story and its structure
@@ -76,8 +86,8 @@ Job is made up of prose and poetry:
 
 ## 谁写的，什么时候 | Who wrote it, and when
 
-作者不知道是谁。有的犹太传统认为是摩西写的。大英百科介绍的学术看法是：散文的框架可能是一个古老的故事，诗歌的对话部分，多数学者过去认为写于主前 4 世纪，也有越来越多人认为写于主前 6 世纪的被掳时期。不少学者认为以利户的话是后来加进去的；持守传统的学者则认为全书是一个整体。故事的背景像族长时代，约伯不是以色列人。<br>
-The author is unknown. Some Jewish tradition attributes the book to Moses. Scholarly views summarised by Britannica are that the prose framework may be an old tale, and that most scholars once dated the poetic dialogue to the fourth century BC, though a growing number place it in the exile of the sixth century BC. Many scholars think the Elihu speeches were added later; scholars holding traditional views see the book as a unity. The setting resembles the patriarchal era, and Job is not an Israelite.
+作者不知道是谁。有的犹太传统认为是摩西写的。《新天主教百科全书》认为，这卷书大概写于主前 6 或 5 世纪。有学者认为，散文的框架可能是一个古老的故事，诗歌的作者用它作全书的框架。多数学者认为以利户的话是后来加进去的；也有人认为它本来就在书中，为神的回答作准备。故事的背景像族长时代。约伯住在乌斯地（伯 1:1）。他是不是以色列人，《塔木德》里的拉比看法不一。<br>
+The author is unknown. Some Jewish tradition attributes the book to Moses. The New Catholic Encyclopedia holds that the book was probably written in the sixth or fifth century BC. Some scholars think that the prose framework may be an old story, which the author of the poetry used as a frame. Most scholars think the Elihu speeches were added later; others see them as an original part of the book that prepares for God's answer. The setting resembles the patriarchal era. Job lives in the land of Uz (Job 1:1). The rabbis in the Talmud disagree on whether he was an Israelite.
 
 ## 朋友们错在哪里 | Where the friends went wrong
 

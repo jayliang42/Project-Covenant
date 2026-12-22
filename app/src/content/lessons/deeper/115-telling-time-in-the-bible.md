@@ -45,14 +45,14 @@ sources:
     url: "https://www.thegospelcoalition.org/blogs/justin-taylor/hour-jesus-crucified-resolving-apparent-bible-contradiction/"
 ---
 
-## 白天的十二个时辰 | Twelve hours of daylight
+## 白天的十二小时 | Twelve hours of daylight
 
 耶稣说：“白日不是有十二小时吗？”（约 11:9）。圣经时代的人把白天分成十二个“时”，从日出算起，到日落为止。所以“第三时”大约是上午九点，“第六时”大约是中午，“第九时”大约是下午三点，“第十一时”大约是下午五点。因为冬夏的白天长短不同，这些时间都是大约的。<br>
 Jesus said, “Aren't there twelve hours of daylight?” (John 11:9). In biblical times the daylight was divided into twelve “hours,” counted from sunrise to sunset. So “the third hour” was about 9 a.m., “the sixth hour” about noon, “the ninth hour” about 3 p.m., and “the eleventh hour” about 5 p.m. Because daylight was longer in summer than in winter, these times were approximate.
 
 ## 和合本的换算 | How the Chinese Union Version converts them
 
-和合本的译者把这些时辰换成了中国传统的十二时辰：<br>
+和合本的译者把这些时间换成了中国传统的十二时辰：<br>
 The Chinese Union Version's translators converted these hours into the twelve traditional Chinese double-hours:
 
 - 第三时（约上午九点）→ **巳初**：例如“钉他在十字架上是巳初的时候”（可 15:25），五旬节时彼得说“时候刚到巳初”（徒 2:15）。<br>
@@ -64,8 +64,8 @@ The Chinese Union Version's translators converted these hours into the twelve tr
 - 第十一时（约下午五点）→ **酉初**：葡萄园的主人“约在酉初出去”（太 20:6）。<br>
   The eleventh hour (about 5 p.m.) → you chu: the vineyard owner went out “about the eleventh hour” (Matthew 20:6).
 
-这样译，中国读者一看就知道是什么时候。读英文译本时，会看到“the third hour”等原来的说法，两种对照着读很有帮助。<br>
-Rendered this way, Chinese readers know at once what time of day is meant. English translations keep the original “the third hour” and so on, and reading the two side by side helps.
+这样译，中国读者一看就知道是什么时候。有些英文译本（例如这里用的 WEB 译本）保留“the third hour”等原来的说法，两种对照着读很有帮助。<br>
+Rendered this way, Chinese readers know at once what time of day is meant. Some English translations, such as the World English Bible used here, keep the original “the third hour” and so on, and reading the two side by side helps.
 
 ## 夜里的更次 | Watches of the night
 
@@ -84,5 +84,5 @@ Mark says Jesus was crucified at the third hour (Mark 15:25); John says that whe
 
 ## 葡萄园的工人 | The workers in the vineyard
 
-知道这些时辰，耶稣的比喻会读得更清楚。葡萄园的主人清早出去雇人，又在巳初、午正、申初出去，最后“约在酉初出去”，也就是离收工只剩一个时辰（太 20:1-6）。到了晚上，最后来的人和清早来的人一样，都拿到“一钱银子”。“新约里的钱：一钱银子、他连得和寡妇的两个小钱”一课讲到一钱银子就是一天的工钱。主人说：“我给那后来的和给你一样，这是我愿意的”（太 20:14）。<br>
-Knowing these hours makes Jesus' parable clearer. The vineyard owner went out early to hire workers, then again at the third, sixth, and ninth hours, and finally “about the eleventh hour,” with only an hour of work left (Matthew 20:1-6). In the evening those hired last received the same denarius as those hired at dawn. The lesson on money in the New Testament explains that a denarius was a day's wage. The owner said, “It is my desire to give to this last just as much as to you” (Matthew 20:14).
+知道这些时间，耶稣的比喻会读得更清楚。葡萄园的主人清早出去雇人，又在巳初、午正、申初出去，最后“约在酉初出去”，也就是离收工只剩大约一小时（太 20:1-6）。到了晚上，最后来的人和清早来的人一样，都拿到“一钱银子”。“新约里的钱：一钱银子、他连得和寡妇的两个小钱”一课讲到一钱银子就是一天的工钱。主人说：“我给那后来的和给你一样，这是我愿意的”（太 20:14）。<br>
+Knowing these hours makes Jesus' parable clearer. The vineyard owner went out early to hire workers, then again at the third, sixth, and ninth hours, and finally “about the eleventh hour,” with only about an hour of work left (Matthew 20:1-6). In the evening those hired last received the same denarius as those hired at dawn. The lesson on money in the New Testament explains that a denarius was a day's wage. The owner said, “It is my desire to give to this last just as much as to you” (Matthew 20:14).

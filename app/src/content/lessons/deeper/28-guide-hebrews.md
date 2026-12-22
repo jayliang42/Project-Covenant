@@ -55,6 +55,26 @@ further:
 sources:
   - label: { zh: "谁写了希伯来书？（Thomas Schreiner，Logos）", en: "Who Wrote Hebrews? (Thomas Schreiner, Logos)" }
     url: "https://www.logos.com/grow/who-wrote-hebrews/"
+  - label: { zh: "优西比乌《教会史》卷三第 3 章（New Advent）", en: "Eusebius, Church History, Book III, chapter 3 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250103.htm"
+    kind: primary
+    supports: { zh: "有人因罗马教会的争议不接受希伯来书；优西比乌自己算保罗书信为十四封", en: "Some rejected Hebrews because the church of Rome disputed it; Eusebius himself counts fourteen letters of Paul" }
+  - label: { zh: "亚他那修第 39 封节期书信，367 年（New Advent）", en: "Athanasius, Festal Letter 39, for 367 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/2806039.htm"
+    kind: primary
+    supports: { zh: "新约书目里有希伯来书", en: "Hebrews is in his list of New Testament books" }
+  - label: { zh: "特兰托会议第四次会议，1546 年（Papal Encyclicals Online）", en: "Council of Trent, Fourth Session, 1546 (Papal Encyclicals Online)" }
+    url: "https://www.papalencyclicals.net/councils/trent/fourth-session.htm"
+    kind: primary
+    supports: { zh: "天主教的正典书目里有希伯来书", en: "Hebrews is in the Catholic list of canonical books" }
+  - label: { zh: "《威斯敏斯特信条》第 1 章（CCEL）", en: "Westminster Confession of Faith, chapter 1 (CCEL)" }
+    url: "https://www.ccel.org/ccel/anonymous/westminster3.i.i.html"
+    kind: primary
+    supports: { zh: "新约书目里有希伯来书", en: "Hebrews is in its list of New Testament books" }
+  - label: { zh: "稻草的书信？路德和雅各书（Themelios，The Gospel Coalition）", en: "The Epistle of Straw: Reflections on Luther and the Epistle of James (Themelios, The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/themelios/article/the-epistle-of-straw-reflections-on-luther-and-the-epistle-of-james/"
+    kind: reference
+    supports: { zh: "路德把希伯来书、雅各书、犹大书、启示录排在新约的最后", en: "Luther placed Hebrews, James, Jude, and Revelation at the end of the New Testament" }
   - label: { zh: "希伯来书 6 章是否教导人会失去救恩？（The Gospel Coalition）", en: "Does Hebrews 6 Teach You Can Lose Your Salvation? (The Gospel Coalition)" }
     url: "https://www.thegospelcoalition.org/article/does-hebrews-6-teach-you-can-lose-your-salvation/"
 ---
@@ -89,8 +109,11 @@ The book does not name its author. The author says this salvation “was confirm
 早期教会对此就有不同的看法。东方教会较早认为它出于保罗；2 世纪末的亚历山大的革利免认为是保罗用希伯来文写成、路加译成希腊文的。西方的特土良认为是巴拿巴写的。3 世纪的俄利根认为书中的思想是保罗的，但执笔的另有其人，他说：“究竟是谁写的，只有神知道。”西方教会到 4、5 世纪的耶柔米和奥古斯丁以后，才普遍接受它出于保罗。<br>
 The early church already held different views. The Eastern church accepted Pauline authorship relatively early; Clement of Alexandria in the late 2nd century thought Paul wrote it in Hebrew and Luke translated it into Greek. In the West, Tertullian ascribed it to Barnabas. In the 3rd century Origen held that the thoughts were Paul's but that someone else wrote them down, and he said, “who wrote the epistle, truly only God knows.” In the West Pauline authorship became general only after Jerome and Augustine in the 4th and 5th centuries.
 
-宗教改革时，路德提出作者可能是亚波罗。今天大多数学者，包括很多福音派学者，认为作者不是保罗，因为希腊文的文风和保罗书信很不一样。人选有巴拿巴、亚波罗、路加、百基拉等，没有定论。教会一直接受这卷书为正典，作者是谁并不影响这一点。<br>
-At the Reformation Luther suggested Apollos as the author. Most scholars today, including many evangelicals, think the author was not Paul, because the Greek style differs greatly from Paul's letters. Candidates include Barnabas, Apollos, Luke, and Priscilla, and none is settled. The church has always received the book as Scripture, and the question of authorship does not affect that.
+宗教改革时，路德提出作者可能是亚波罗。今天大多数学者，包括很多福音派学者，认为作者不是保罗，因为希腊文的文风和保罗书信很不一样。人选有巴拿巴、亚波罗、路加、百基拉等，没有定论。<br>
+At the Reformation Luther suggested Apollos as the author. Most scholars today, including many evangelicals, think the author was not Paul, because the Greek style differs greatly from Paul's letters. Candidates include Barnabas, Apollos, Luke, and Priscilla, and none is settled.
+
+作者的问题也影响过人怎样看待这卷书。4 世纪的优西比乌记载，有人不接受它，理由是罗马教会认为它不是保罗写的，对它有争议。优西比乌自己把它算在保罗的书信里。367 年，亚历山大的主教亚他那修把它列入新约书目。宗教改革时，路德保留了这卷书，但把它和雅各书、犹大书、启示录一起排在新约的最后。天主教的特兰托会议（1546 年）和新教的《威斯敏斯特信条》都把它列在新约里。<br>
+The question of authorship has also affected how people viewed the book. In the 4th century Eusebius reported that some rejected it, saying that the church of Rome disputed it as not written by Paul. Eusebius himself counted it among Paul's letters. In 367 Athanasius, bishop of Alexandria, included it in his list of New Testament books. At the Reformation Luther kept the book but placed it with James, Jude, and Revelation at the end of the New Testament. The Catholic Council of Trent (1546) and the Protestant Westminster Confession both list it in the New Testament.
 
 ## 几段严厉的警告 | The severe warnings
 

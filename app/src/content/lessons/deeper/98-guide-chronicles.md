@@ -41,7 +41,7 @@ check:
   - q: { zh: "历代志下 33 章记载了玛拿西王的什么事，是列王纪没有记的？", en: "What does 2 Chronicles 33 record about King Manasseh that Kings does not?" }
     options:
       - { zh: "他在急难中悔改，神使他归回", en: "He repented in distress and God restored him" }
-      - { zh: "他重修了圣殿和城墙的根基", en: "He rebuilt the foundations of the temple and walls" }
+      - { zh: "他把约柜运到了撒马利亚", en: "He moved the ark of the covenant to Samaria" }
       - { zh: "他亲自带兵打败了亚述军队", en: "He led his troops and defeated the Assyrian army" }
     answer: 0
     explain: { zh: "列王纪下 21 章只记玛拿西的恶行。历代志多记了他的悔改，这符合全书强调悔改和祷告的重点。", en: "2 Kings 21 records only Manasseh's evil. Chronicles adds his repentance, in keeping with its emphasis on repentance and prayer." }
@@ -82,8 +82,8 @@ Such comparisons show that biblical writers wrote history with a purpose. Chroni
 所罗门献殿以后，神对他说：“这称为我名下的子民，若是自卑、祷告，寻求我的面，转离他们的恶行，我必从天上垂听，赦免他们的罪，医治他们的地”（代下 7:14）。这节经文原来是对以色列和圣殿说的，表达了全书的一个重点。<br>
 After Solomon dedicated the temple, God said to him, “If my people, who are called by my name, will humble themselves, pray, seek my face, and turn from their wicked ways; then I will hear from heaven, will forgive their sin, and will heal their land” (2 Chronicles 7:14). Spoken originally to Israel concerning the temple, this verse expresses one of the book's main emphases.
 
-当大军来攻打犹大的时候，约沙法王祷告说：“我们无力抵挡这来攻击我们的大军，我们也不知道怎样行，我们的眼目单仰望你”（代下 20:12）。先知也提醒亚撒王：“耶和华的眼目遍察全地，要显大能帮助向他心存诚实的人”（代下 16:9）。<br>
-When a great army came against Judah, King Jehoshaphat prayed, “We have no might against this great company that comes against us. We don't know what to do, but our eyes are on you” (2 Chronicles 20:12). A prophet also reminded King Asa, “Yahweh's eyes run back and forth throughout the whole earth, to show himself strong in the behalf of them whose heart is perfect toward him” (2 Chronicles 16:9).
+当大军来攻打犹大的时候，约沙法王祷告说：“我们无力抵挡这来攻击我们的大军，我们也不知道怎样行，我们的眼目单仰望你”（代下 20:12）。亚撒王倚靠亚兰王，先见哈拿尼责备他说：“耶和华的眼目遍察全地，要显大能帮助向他心存诚实的人”（代下 16:9）。<br>
+When a great army came against Judah, King Jehoshaphat prayed, “We have no might against this great company that comes against us. We don't know what to do, but our eyes are on you” (2 Chronicles 20:12). When King Asa relied on the king of Syria, the seer Hanani rebuked him and said, “Yahweh's eyes run back and forth throughout the whole earth, to show himself strong in the behalf of them whose heart is perfect toward him” (2 Chronicles 16:9).
 
 ## 读历代志的建议 | Suggestions for reading
 

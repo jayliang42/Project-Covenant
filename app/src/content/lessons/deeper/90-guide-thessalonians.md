@@ -46,23 +46,26 @@ check:
     answer: 1
     explain: { zh: "经文说的是“不肯”做工的人，不是不能做工的人。保罗自己也“昼夜做工”，免得叫人受累（帖前 2:9）。", en: "The verse speaks of those “not willing” to work, not those unable to. Paul himself worked “night and day” so as not to burden anyone (1 Thessalonians 2:9)." }
 sources:
-  - label: { zh: "Paul Foster，《谁写了帖撒罗尼迦后书？》，《新约研究期刊》2012", en: "Paul Foster, “Who Wrote 2 Thessalonians? A Fresh Look at an Old Problem,” Journal for the Study of the New Testament, 2012" }
-    url: "https://core.ac.uk/download/28969348.pdf"
+  - label: { zh: "Peter Gurry，《英国学者怎样看保罗书信的作者》（Evangelical Textual Criticism，2019），图表取自 Paul Foster 2012 年的论文", en: "Peter Gurry, “Pauline Authorship According to British New Testament Scholars” (Evangelical Textual Criticism, 2019), with a chart from Paul Foster’s 2012 article" }
+    url: "https://evangelicaltextualcriticism.blogspot.com/2019/04/pauline-authorship-according-to-british.html"
     kind: reference
-    supports: { zh: "附录：2011 年英国新约学会调查，111 人中 63 人认为是保罗写的，13 人反对，35 人不确定", en: "Appendix: the 2011 British New Testament Conference survey, 63 of 111 for Pauline authorship, 13 against, 35 uncertain" }
+    supports: { zh: "页面上的图表：2011 年英国新约学会调查，111 人中 63 人认为是保罗写的，13 人反对，35 人不确定", en: "Chart on the page: the 2011 British New Testament Conference survey, 63 of 111 for Pauline authorship, 13 against, 35 uncertain" }
+  - label: { zh: "福音书（维基百科）", en: "Gospel (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Gospel"
+    supports: { zh: "马可福音约主后 70 年，马太和路加约 80–90 年，约翰约 90–100 年", en: "Mark around AD 70, Matthew and Luke around AD 80–90, John AD 90–100" }
   - label: { zh: "帖撒罗尼迦前书（维基百科）", en: "First Epistle to the Thessalonians (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians"
   - label: { zh: "帖撒罗尼迦后书（维基百科）", en: "Second Epistle to the Thessalonians (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Second_Epistle_to_the_Thessalonians"
 ---
 
-## 新约里最早的一卷书 | The earliest book of the New Testament
+## 可能是新约最早的一卷书 | Perhaps the earliest book of the New Testament
 
 保罗第二次宣教旅程到了帖撒罗尼迦，“一连三个安息日，本着圣经与他们辩论”（徒 17:2）。不久就有人反对，他被迫连夜离开（徒 17:5-10）。他放心不下这些刚信主的人，打发提摩太回去看他们。提摩太带回好消息以后，保罗写了这封信。<br>
 On his second missionary journey Paul came to Thessalonica, and “for three Sabbath days reasoned with them from the Scriptures” (Acts 17:2). Opposition soon arose, and he had to leave by night (Acts 17:5-10). Worried about these new believers, he sent Timothy back to see them. When Timothy returned with good news, Paul wrote this letter.
 
-学者普遍认为，帖撒罗尼迦前书是新约最早写成的书卷之一，大约在主后 49–51 年，多数学者认为写于哥林多。也就是说，它比四福音都早。<br>
-Scholars widely agree that 1 Thessalonians is one of the first New Testament books to be written, around AD 49–51, most likely from Corinth. That is, it is earlier than all four Gospels.
+学者普遍认为，帖撒罗尼迦前书是新约最早写成的书卷之一，大约在主后 49–51 年，多数学者认为写于哥林多。照多数学者的年代，它比四福音都早。<br>
+Scholars widely agree that 1 Thessalonians is one of the first New Testament books to be written, around AD 49–51, most likely from Corinth. On the dates most scholars give, it is earlier than all four Gospels.
 
 ## 帖撒罗尼迦前书 | 1 Thessalonians
 

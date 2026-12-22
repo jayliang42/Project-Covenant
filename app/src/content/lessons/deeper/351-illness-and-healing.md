@@ -3,8 +3,8 @@ title:
   zh: "圣经时代的疾病和医治：医生、膏油和“大麻风”"
   en: "Illness and healing in Bible times: physicians, oil, and “leprosy”"
 summary:
-  zh: "圣经时代的人也看医生，用无花果饼贴疮、用油和酒处理伤口；“大麻风”也不完全等于今天的麻风病。疾病和医治的背景。"
-  en: "People in Bible times saw physicians, used fig poultices and treated wounds with oil and wine, and biblical “leprosy” is not identical to the modern disease. Background on illness and healing."
+  zh: "圣经时代的人也看医生，用无花果饼贴疮、用油和酒处理伤口；“大麻风”和今天的麻风病不是同一种病。疾病和医治的背景。"
+  en: "People in Bible times saw physicians, used fig poultices and treated wounds with oil and wine, and biblical “leprosy” is not the same disease as leprosy today. Background on illness and healing."
 unit: background-daily
 order: 10
 minutes: 6
@@ -53,7 +53,7 @@ There were physicians in Bible times. Paul calls Luke “the beloved physician�
 ## 医生的限度 | The limits of physicians
 
 医术有它的限度。患血漏十二年的女人，“在好些医生手里受了许多的苦，又花尽了她所有的，一点也不见好，病势反倒更重了。”（可 5:26）。历代志记载，亚撒王脚上有病，“病的时候没有求耶和华，只求医生。”（代下 16:12）。这一节批评的是亚撒不求神，并没有禁止看医生。“睚鲁的女儿和患血漏的女人：路上被打断的神迹”一课讲了那个女人的故事。<br>
-Medicine had its limits. The woman with a discharge of blood for twelve years “had suffered many things by many physicians, and had spent all that she had, and was no better” (Mark 5:26). Chronicles records that King Asa had a disease in his feet, and in his illness he sought the physicians rather than Yahweh (2 Chronicles 16:12). The criticism is that Asa did not seek God; the verse does not forbid seeing physicians. The lesson on Jairus' daughter and the woman tells her story.
+Medicine had its limits. The woman with a discharge of blood for twelve years “had suffered many things by many physicians, and had spent all that she had, and was no better, but rather grew worse” (Mark 5:26). Chronicles records that King Asa had a disease in his feet, and in his illness he sought the physicians rather than Yahweh (2 Chronicles 16:12). The criticism is that Asa did not seek God; the verse does not forbid seeing physicians. The lesson on Jairus' daughter and the woman tells her story.
 
 ## 圣经里的“大麻风” | “Leprosy” in the Bible
 

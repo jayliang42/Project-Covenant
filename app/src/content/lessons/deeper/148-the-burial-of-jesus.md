@@ -44,7 +44,7 @@ sources:
   - label: { zh: "《学说汇纂》卷 48（S. P. Scott 英译，格勒诺布尔大学）", en: "Digest, Book 48 (S. P. Scott translation, Université Grenoble Alpes)" }
     url: "https://droitromain.univ-grenoble-alpes.fr/Anglica/D48_Scott.htm"
     kind: primary
-    supports: { zh: "48.24.1：受刑者的尸体只在有人请求并获准时才埋葬，有时不准", en: "48.24.1: the bodies of the punished are buried only when requested and permission is granted, and sometimes it is refused" }
+    supports: { zh: "48.24.1 和 48.24.3：受刑者的尸体应当交给请求埋葬的人；埋葬要获准，有时不准，尤其是叛国罪", en: "48.24.1 and 48.24.3: the bodies of the punished should be given to those who ask to bury them; permission is needed and is sometimes refused, especially for high treason" }
   - label: { zh: "耶稣的埋葬（维基百科）", en: "Burial of Jesus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Burial_of_Jesus"
 ---
@@ -56,8 +56,8 @@ Deuteronomy says, “If a man has committed a sin worthy of death, and he is put
 
 ## 罗马人的做法 | Roman practice
 
-罗马人通常把被钉十字架的人留在十字架上，不让他们得到体面的埋葬或由家人埋葬。罗马的法律文献也说，受刑者的尸体只有在有人申请并得到准许以后才能埋葬。“十字架在罗马世界里意味着什么”一课讲到更多背景。<br>
-Roman custom was usually to leave the crucified on the cross, denying them an honourable or family burial. Roman legal texts also say that the bodies of those punished were buried only when someone requested it and permission was granted. The lesson on the cross in the Roman world gives more background.
+罗马人通常把被钉十字架的人留在十字架上，不让他们得到体面的埋葬或由家人埋葬。罗马的法律文献则说，受刑者的尸体应当交给请求埋葬的人。不过埋葬要先得到准许，有时也会不准，尤其是叛国罪。“十字架在罗马世界里意味着什么”一课讲到更多背景。<br>
+Roman custom was usually to leave the crucified on the cross, denying them an honourable or family burial. Roman legal texts, however, say that the bodies of those punished should be given to whoever asks to bury them. Permission was needed, and it was sometimes refused, especially for treason. The lesson on the cross in the Roman world gives more background.
 
 ## 亚利马太的约瑟和尼哥底母 | Joseph of Arimathea and Nicodemus
 

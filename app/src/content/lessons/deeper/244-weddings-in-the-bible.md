@@ -70,13 +70,13 @@ In the parable of the ten virgins, they “took their lamps, and went out to mee
 
 ## 礼服 | Wedding clothes
 
-在另一个比喻里，王为儿子摆设娶亲的筵席。“王进来观看宾客，见那里有一个没有穿礼服的，就对他说：‘朋友，你到这里来怎么不穿礼服呢？’那人无言可答”（太 22:11-12）。赴婚宴要穿合适的衣服，这是对主人的尊重。<br>
-In another parable a king gives a wedding feast for his son. “But when the king came in to see the guests, he saw there a man who didn’t have on wedding clothing, and he said to him, ‘Friend, how did you come in here not wearing wedding clothing?’ He was speechless” (Matthew 22:11-12). Guests were expected to dress fittingly, as a mark of respect for the host.
+在另一个比喻里，王为儿子摆设娶亲的筵席。“王进来观看宾客，见那里有一个没有穿礼服的，就对他说：‘朋友，你到这里来怎么不穿礼服呢？’那人无言可答”（太 22:11-12）。从王的问话可以看出，赴婚宴的人应当穿礼服。经文没有解释原因。<br>
+In another parable a king gives a wedding feast for his son. “But when the king came in to see the guests, he saw there a man who didn’t have on wedding clothing, and he said to him, ‘Friend, how did you come in here not wearing wedding clothing?’ He was speechless” (Matthew 22:11-12). The king's question shows that guests were expected to wear wedding clothing. The passage does not explain why.
 
 ## 羔羊的婚筵 | The wedding supper of the Lamb
 
-圣经常用婚礼来讲神和他百姓的关系。以赛亚说：“新郎怎样喜悦新妇，你的神也要照样喜悦你”（赛 62:5）。启示录说：“凡被请赴羔羊之婚筵的有福了！”（启 19:9）。迦拿的婚宴、比喻里的筵席，都指向那最后的婚筵。<br>
-Scripture often uses a wedding to describe the bond between God and his people. Isaiah says, “As a bridegroom rejoices over his bride, so your God will rejoice over you” (Isaiah 62:5). Revelation says, “Blessed are those who are invited to the wedding supper of the Lamb” (Revelation 19:9). The wedding at Cana and the feasts in the parables all point to that final wedding feast.
+圣经常用婚礼来讲神和他百姓的关系。以赛亚说：“新郎怎样喜悦新妇，你的神也要照样喜悦你”（赛 62:5）。启示录说：“凡被请赴羔羊之婚筵的有福了！”（启 19:9）。读到迦拿的婚宴和比喻里的筵席，我们也可以想到那最后的婚筵。<br>
+Scripture often uses a wedding to describe the bond between God and his people. Isaiah says, “As a bridegroom rejoices over his bride, so your God will rejoice over you” (Isaiah 62:5). Revelation says, “Blessed are those who are invited to the wedding supper of the Lamb” (Revelation 19:9). When we read about the wedding at Cana and the feasts in the parables, we can also think of that final wedding feast.
 
-“新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵”一课顺着圣经看这个主题，“等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊”一课读十个童女的比喻，“圣经里的饮食：饼、鱼、油和酒”一课讲筵席上的饮食。<br>
-The lesson on the bridegroom and bride thread follows this theme through Scripture, the lesson on the parables of waiting reads the parable of the ten virgins, and the lesson on food in the Bible discusses what was served at such feasts.
+“新郎和新妇的主线：从伊甸的婚姻到羔羊的婚筵”一课顺着圣经看这个主题，“等候主再来的三个比喻：十个童女、按才受托、绵羊和山羊”一课读十个童女的比喻，“圣经里的饮食：饼、鱼、油和酒”一课讲圣经时代的人吃什么。<br>
+The lesson on the bridegroom and bride thread follows this theme through Scripture, the lesson on the parables of waiting reads the parable of the ten virgins, and the lesson on food in the Bible describes what people ate in Bible times.

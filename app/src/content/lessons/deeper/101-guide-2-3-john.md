@@ -53,7 +53,15 @@ sources:
   - label: { zh: "优西比乌《教会史》3.25：公认的和有争议的书卷（CCEL）", en: "Eusebius, Church History 3.25: accepted and disputed books (CCEL)" }
     url: "https://ccel.org/ccel/schaff/npnf201.iii.viii.xxv.html"
     kind: primary
-    supports: { zh: "优西比乌把二书和三书列在有争议、但许多人接受的书卷里", en: "Eusebius lists 2 and 3 John among the disputed books recognized by many" }
+    supports: { zh: "优西比乌把二书和三书列在有争议、但许多人承认的书卷里", en: "Eusebius lists 2 and 3 John among the disputed books recognized by many" }
+  - label: { zh: "《十二使徒遗训》第 11–12 章（英译，New Advent）", en: "The Didache, chapters 11–12 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0714.htm"
+    kind: primary
+    supports: { zh: "教会接待出外的教师和使徒，但不听传别样教训的人", en: "Churches received travelling teachers and apostles, but were not to listen to one who taught another doctrine" }
+  - label: { zh: "Ron Rhodes，《约翰二书 10 节：该让异端的人进家门吗？》（Christian Research Journal，2004）", en: "Ron Rhodes, “2 John 10: Should We Let Cultists into Our Houses?” (Christian Research Journal, 2004)" }
+    url: "https://www.equip.org/articles/2-john-10/"
+    kind: reference
+    supports: { zh: "早期信徒在家里聚会，来访的教师常住在信徒家里，也常在家庭教会里讲道；作者也提到“家”可能只指住处", en: "Early believers met in homes; visiting teachers often stayed with a family and spoke in house churches; the author also notes that “house” may mean only the home" }
   - label: { zh: "约翰二书（维基百科）", en: "Second Epistle of John (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Second_Epistle_of_John"
   - label: { zh: "约翰三书（维基百科）", en: "Third Epistle of John (Wikipedia)" }
@@ -73,8 +81,8 @@ sources:
 信的内容有两部分。第一是彼此相爱：“这并不是我写一条新命令给你，乃是我们从起初所受的命令”（约贰 5）；“我们若照他的命令行，这就是爱”（约贰 6）。第二是防备迷惑人的：“世上有许多迷惑人的出来，他们不认耶稣基督是成了肉身来的”（约贰 7）。这和约翰一书 4:2-3 的说法几乎一样。<br>
 The letter has two parts. The first is love for one another: “not as though I wrote to you a new commandment, but that which we had from the beginning” (2 John 5); “This is love, that we should walk according to his commandments” (2 John 6). The second is a warning: “Many deceivers have gone out into the world, those who don't confess that Jesus Christ came in the flesh” (2 John 7). This is almost the same wording as 1 John 4:2-3.
 
-长老又说，若有人来不传这教训，“不要接他到家里，也不要问他的安”（约贰 10）。当时的教会多在信徒家里聚会，出外传道的人也住在信徒家里，所以“接到家里”就等于让他在教会里教导。这句话针对的是到处传错误道理的教师，读的时候要放在这个处境里。<br>
-The elder adds that if anyone comes without this teaching, “don't receive him into your house, and don't welcome him” (2 John 10). The churches of that time mostly met in believers' homes, and travelling teachers stayed in those homes, so to receive someone into the house was to let him teach the church. The instruction concerns teachers going around spreading false teaching, and it should be read in that setting.
+长老又说，若有人来不传这教训，“不要接他到家里，也不要问他的安”（约贰 10）。当时的教会多在信徒家里聚会，出外传道的人也常住在信徒家里，所以“接到家里”很可能也意味着给他机会在教会里教导。这句话针对的是到处传错误道理的教师，读的时候要放在这个处境里。<br>
+The elder adds that if anyone comes without this teaching, “don't receive him into your house, and don't welcome him” (2 John 10). The churches of that time mostly met in believers' homes, and travelling teachers often stayed in believers' homes, so receiving someone into the house probably also meant giving him the chance to teach the church. The instruction concerns teachers going around spreading false teaching, and it should be read in that setting.
 
 ## 约翰三书：接待和领导 | 3 John: hospitality and leadership
 
@@ -84,16 +92,16 @@ The elder adds that if anyone comes without this teaching, “don't receive him 
 接着他提到丢特腓：“那在教会中好为首的丢特腓不接待我们”，他“自己不接待弟兄，有人愿意接待，他也禁止，并且将接待弟兄的人赶出教会”（约叁 9-10）。信里没有说丢特腓教导了错误的道理，争执看来是关于领导权和接待的事。最后长老推荐低米丢，说他“有众人给他作见证”（约叁 12）。<br>
 Then he mentions Diotrephes, “who loves to be first among them,” who “doesn't accept what we say,” and who “neither does he himself receive the brothers, and those who would, he forbids and throws out of the assembly” (3 John 9-10). The letter does not say Diotrephes taught false doctrine; the dispute seems to be about leadership and hospitality. Finally the elder recommends Demetrius, who “has the testimony of all” (3 John 12).
 
-约翰三书 2 节说：“我愿你凡事兴盛，身体健壮，正如你的灵魂兴盛一样。”这是当时书信开头常见的问候和祝愿。有人用这一节来说信徒一定会富足健康，从上下文看，这是长老对朋友的祝福。把它读成给所有信徒的应许，就离开了原来的上下文。<br>
-3 John 2 says, “I pray that you may prosper in all things and be healthy, even as your soul prospers.” This was a common greeting and wish at the start of letters in that period. Some use the verse to claim that believers are sure to be wealthy and healthy, but in context it is the elder's blessing for a friend. Reading it as a promise to every believer takes it out of its setting.
+约翰三书 2 节说：“我愿你凡事兴盛，身体健壮，正如你的灵魂兴盛一样。”有人用这一节来说信徒一定会富足健康，从上下文看，这是长老对朋友的祝福。把它读成给所有信徒的应许，就离开了原来的上下文。<br>
+3 John 2 says, “I pray that you may prosper in all things and be healthy, even as your soul prospers.” Some use the verse to claim that believers are sure to be wealthy and healthy, but in context it is the elder's blessing for a friend. Reading it as a promise to every believer takes it out of its setting.
 
 ## 作者和正典的讨论 | Authorship and canon
 
 两封信的作者只自称“长老”。传统认为三封约翰书信都是使徒约翰写的；多数现代学者不接受这个看法，但对作者是谁也没有一致意见。帕皮亚的一段残篇（优西比乌引用）提到一位“长老约翰”，有人认为他就是写信的人，但关于这个人，我们知道得很少。学者普遍认为二书和三书出自同一个人，很可能和约翰一书也是同一位作者。<br>
 The writer of both letters calls himself only “the elder.” Tradition holds that the apostle John wrote all three letters of John; most modern scholars do not accept this, though they have no agreed view of who the author was. A fragment of Papias quoted by Eusebius mentions a “John the Elder,” and some think he was the writer, though very little is known about him. Scholars widely agree that 2 John and 3 John come from the same person, very likely the author of 1 John as well.
 
-4 世纪初，优西比乌把二书和三书列在“有争议的书卷”里，同时说它们为人熟知，大多数人都接受。到 4 世纪末，阿他那修的书信和北非的几次会议都把三封约翰书信列入正典。<br>
-In the early fourth century Eusebius listed 2 and 3 John among the “disputed books,” while also saying that they were well known and accepted by most. By the late fourth century, Athanasius's festal letter and several North African councils included all three letters of John in the canon.
+4 世纪初，优西比乌把二书和三书列在“有争议的书卷”里，不过他也说，许多人承认它们。到 4 世纪末，阿他那修的书信和北非的几次会议都把三封约翰书信列入正典。<br>
+In the early fourth century Eusebius listed 2 and 3 John among the “disputed books,” though he noted that many recognized them. By the late fourth century, Athanasius's festal letter and several North African councils included all three letters of John in the canon.
 
 ## 读这两封信 | Reading these letters
 

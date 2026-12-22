@@ -47,13 +47,13 @@ check:
 摩西对百姓说：“你要进去得为业的那地，本不像你出来的埃及地。你在那里撒种，用脚浇灌，像浇灌菜园一样。你们要过去得为业的那地乃是有山有谷、雨水滋润之地”（申 11:10-11）。在埃及可以从尼罗河引水；在应许之地，人要靠天上的雨。<br>
 Moses told the people, “For the land, where you go in to possess isn’t like the land of Egypt that you came out of, where you sowed your seed and watered it with your foot, as a garden of herbs; but the land that you go over to possess is a land of hills and valleys which drinks water from the rain of the sky” (Deuteronomy 11:10-11). In Egypt water could be drawn from the Nile; in the promised land people depended on rain from heaven.
 
-神应许：“必按时降秋雨春雨在你们的地上，使你们可以收藏五谷、新酒，和油”（申 11:14）。和合本的“秋雨春雨”，英文 WEB 译本作“早雨和晚雨”。雨按时降下，是神的祝福；干旱常和百姓离弃神连在一起（申 11:16-17），像以利亚时代的三年半旱灾（王上 17–18 章）。“农夫的一年：圣经里的耕种和收割”一课讲到雨和农事。<br>
+神应许：“必按时降秋雨春雨在你们的地上，使你们可以收藏五谷、新酒，和油”（申 11:14）。和合本的“秋雨春雨”，英文 WEB 译本作“早雨和晚雨”。雨按时降下，是神的祝福；干旱常和百姓离弃神连在一起（申 11:16-17），像以利亚时代的旱灾（王上 17–18 章）。“农夫的一年：圣经里的耕种和收割”一课讲到雨和农事。<br>
 God promised to “give the rain for your land in its season, the early rain and the latter rain, that you may gather in your grain, your new wine, and your oil” (Deuteronomy 11:14). Rain in its season was God's blessing; drought was often linked to the people turning from God (Deuteronomy 11:16-17), as in the drought of Elijah's day (1 Kings 17–18). The lesson on the farmer's year discusses rain and farming.
 
 ## 井 | Wells
 
-井是珍贵的财产。以撒重新挖出父亲亚伯拉罕挖过、后来被非利士人塞住的井；基拉耳的牧人和他争执，说：“这水是我们的。”（创 26:18-20）。<br>
-Wells were precious property. Isaac reopened the wells his father Abraham had dug, which the Philistines had stopped up; the herdsmen of Gerar quarrelled with him, saying, “The water is ours” (Genesis 26:18-20).
+井是珍贵的财产。以撒重新挖出父亲亚伯拉罕挖过、后来被非利士人塞住的井。他的仆人又在谷中挖到一口活水井，基拉耳的牧人就来争执，说：“这水是我们的。”（创 26:18-20）。<br>
+Wells were precious property. Isaac reopened the wells his father Abraham had dug, which the Philistines had stopped up. His servants also dug in the valley and found a well of springing water, and the herdsmen of Gerar quarrelled over it, saying, “The water is ours” (Genesis 26:18-20).
 
 井边也常是相遇的地方。雅各在井边遇见拉结，井口上有一块大石头，“牧人把石头转离井口饮羊，随后又把石头放在井口的原处”（创 29:3）。耶稣“因走路困乏，就坐在井旁”，和撒马利亚妇人谈话；妇人说：“没有打水的器具，井又深，你从哪里得活水呢？”（约 4:6、11）。<br>
 Wells were often meeting places. Jacob met Rachel at a well whose mouth was covered by a large stone; they “rolled the stone from the well’s mouth, and watered the sheep, and put the stone again on the well’s mouth in its place” (Genesis 29:3). Jesus, “being tired from his journey, sat down by the well” and spoke with a Samaritan woman, who said, “Sir, you have nothing to draw with, and the well is deep. So where do you get that living water?” (John 4:6, 11).
