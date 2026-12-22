@@ -59,8 +59,8 @@ The Gospels record Jesus healing the sick, casting out demons, calming storms, a
 
 ## 古人也不容易相信 | Ancient people did not find it easy either
 
-有人以为古人什么都信。圣经里的人却常常怀疑。约瑟听说马利亚怀孕，第一个反应是“想要暗暗地把她休了”（太 1:19）。马利亚自己问天使：“我没有出嫁，怎么有这事呢？”（路 1:34）。多马说：“我非看见他手上的钉痕……我总不信”（约 20:25）。保罗在雅典讲复活，“就有讥诮他的”（徒 17:32）。古人和今天的人一样知道，童女不会怀孕，死人不会复活。正因为这样，这些事才被看作神迹。<br>
-Some assume that ancient people believed anything. Yet people in the Bible often doubted. When Joseph learned Mary was pregnant, his first response was to plan “to put her away secretly” (Matthew 1:19). Mary herself asked the angel, “How can this be, seeing I am a virgin?” (Luke 1:34). Thomas said, “Unless I see in his hands the print of the nails ... I will not believe” (John 20:25). When Paul spoke of the resurrection in Athens, “some mocked” (Acts 17:32). Ancient people knew as well as we do that virgins do not conceive and the dead do not rise. That is exactly why these events were regarded as miracles.
+有人以为古人什么都信。圣经里的人却常常怀疑。约瑟听说马利亚怀孕，第一个反应是“想要暗暗地把她休了”（太 1:19）。马利亚相信了天使的话（路 1:38, 45），可是她也先问：“我没有出嫁，怎么有这事呢？”（路 1:34）。多马说：“我非看见他手上的钉痕……我总不信”（约 20:25）。保罗在雅典讲复活，“就有讥诮他的”（徒 17:32）。古人和今天的人一样知道，童女不会怀孕，死人不会复活。正因为这样，这些事才被看作神迹。<br>
+Some assume that ancient people believed anything. Yet people in the Bible often doubted. When Joseph learned Mary was pregnant, his first response was to plan “to put her away secretly” (Matthew 1:19). Mary believed the angel (Luke 1:38, 45), yet she too first asked, “How can this be, seeing I am a virgin?” (Luke 1:34). Thomas said, “Unless I see in his hands the print of the nails ... I will not believe” (John 20:25). When Paul spoke of the resurrection in Athens, “some mocked” (Acts 17:32). Ancient people knew as well as we do that virgins do not conceive and the dead do not rise. That is exactly why these events were regarded as miracles.
 
 ## 休谟的论证 | Hume's argument
 
@@ -75,8 +75,8 @@ The argument has real force. In everyday life we should indeed be wary of extrao
 斯坦福哲学百科的“神迹”条目整理了哲学家对休谟的几种回应：<br>
 The Stanford Encyclopedia of Philosophy entry on miracles surveys several ways philosophers have responded to Hume:
 
-- **怎样定义神迹。** 如果有一位神，神在自然中做一件平常不会发生的事，这算不算“违反”自然律？自然律描述的是没有外力介入时事情通常怎样发生。批评者说，把神迹定义为“违反”，可能已经预设了答案。<br>
-  **How to define a miracle.** If God exists and does something in nature that would not ordinarily happen, does that “violate” the laws of nature? Laws describe how things usually go when nothing outside intervenes. Critics say that defining a miracle as a “violation” may already assume the answer.
+- **怎样定义神迹。** 如果有一位神，神在自然中做一件平常不会发生的事，这算不算“违反”自然律？自然律描述的是没有外力介入时事情通常怎样发生。批评者说，把神迹定义为“违反自然律”并不合适，例如常常说不清违反的是哪一条自然律。<br>
+  **How to define a miracle.** If God exists and does something in nature that would not ordinarily happen, does that “violate” the laws of nature? Laws describe how things usually go when nothing outside intervenes. Critics say that “violation” is a poor definition, for example because it is often unclear which law is violated.
 - **怎样衡量见证。** 哲学家用概率的方法重新检验休谟的说法。有人认为，若有足够多彼此独立的见证人，就可以胜过事件本身的不太可能；也有人指出，现实中的见证常常不是彼此独立的。2000 年，科学哲学家厄曼（John Earman）出版了《休谟的彻底失败》（Hume's Abject Failure）一书，认为休谟文章的第一部分是失败的。这些讨论还在继续。<br>
   **How to weigh testimony.** Philosophers have re-examined Hume's claim using probability. Some argue that enough independent witnesses could outweigh an event's improbability; others point out that real testimony is often not independent. In 2000 the philosopher of science John Earman published Hume's Abject Failure, which judges the first part of Hume's essay a failure. The discussion continues.
 - **背景信念的作用。** 这个条目指出，一件神迹可信不可信，很大程度上取决于你原来是否认为有神。如果有神，神迹就不是不可能的事，问题变成某一个具体的神迹有没有足够的证据。如果没有神，再多的见证也很难让人接受。<br>

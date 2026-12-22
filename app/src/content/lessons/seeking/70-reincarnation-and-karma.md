@@ -16,10 +16,13 @@ sources:
     url: "https://www.newadvent.org/cathen/10234d.htm"
     kind: reference
     supports: { zh: "婆罗门教认为每个行为都在来世得报应；佛教认为传到来世的是业，不是个人的灵魂；这种思想和基督教的救赎教义相冲突", en: "Brahmanism holds every act is repaid in a future life; Buddhism holds that karma, not a personal soul, passes on; the idea conflicts with the Christian doctrine of redemption" }
-  - label: { zh: "轮回（samsara）（大英百科全书）", en: "Samsara (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/samsara"
-  - label: { zh: "业（karma）简介（大英百科全书）", en: "Karma summary (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/summary/karma"
+  - label: { zh: "佛陀（斯坦福哲学百科，英文）", en: "Buddha (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/buddha/"
+    kind: reference
+    supports: { zh: "佛陀接受轮回和业的观念，寻求从中解脱，并否认有永恒不变的自我", en: "The Buddha accepted rebirth and karma, taught release from them, and denied a permanent self" }
+  - label: { zh: "轮回（Saṃsāra）（维基百科）", en: "Saṃsāra (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Sa%E1%B9%83s%C4%81ra"
+    supports: { zh: "轮回是梵文词，指生死循环，和业的观念相连；印度教、佛教等传统寻求解脱，理解各不相同", en: "A Sanskrit word for the cycle of death and rebirth, tied to karma; Hinduism, Buddhism and others seek liberation and explain it differently" }
 scripture:
   - ref: 希伯来书 9:27
     refEn: Hebrews 9:27
@@ -41,7 +44,7 @@ check:
       - { zh: "投胎", en: "Rebirth" }
       - { zh: "虚无", en: "Nothing" }
     answer: 0
-    explain: { zh: "希伯来书 9:27 说，按着定命，人人都有一死，死后且有审判。接着 9:28 说基督一次被献，担当了多人的罪。圣经讲一次的人生和一次的审判，没有轮回。", en: "Hebrews 9:27: it is appointed for people to die once, and after this, judgment. 9:28 adds that Christ was offered once to bear many sins. Scripture speaks of one life and one judgment, not cycles of rebirth." }
+    explain: { zh: "希伯来书 9:27 说，按着定命，人人都有一死，死后且有审判。接着 9:28 说基督一次被献，担当了多人的罪。圣经讲人只活一次，死后有审判，没有轮回。", en: "Hebrews 9:27: it is appointed for people to die once, and after this, judgment. 9:28 adds that Christ was offered once to bear many sins. Scripture speaks of one life and then judgment, not cycles of rebirth." }
   - q: { zh: "门徒问那个生来瞎眼的人是谁犯了罪，耶稣怎样回答？", en: "When the disciples asked who had sinned so that a man was born blind, how did Jesus answer?" }
     options:
       - { zh: "是他的父母犯了罪，报在他身上", en: "His parents' sin" }

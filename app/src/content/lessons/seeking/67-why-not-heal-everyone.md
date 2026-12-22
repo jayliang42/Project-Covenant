@@ -51,8 +51,8 @@ check:
 
 ## 耶稣医好了许多人 | Jesus healed many
 
-耶稣“走遍加利利，在各会堂里教训人，传天国的福音，医治百姓各样的病症”（太 4:23）。诗篇说神“医治你的一切疾病”（诗 103:3）。教会也一直为病人祷告；雅各说，病了的人可以请教会的长老来为他祷告（雅 5:14-15）。神今天仍然可以医治人，许多人也有过这样的经历。“生病的时候：祷告，也看医生”一课讲了生病时可以怎样做。<br>
-Jesus “went about in all Galilee, teaching in their synagogues, preaching the Good News of the Kingdom, and healing every disease and every sickness among the people” (Matthew 4:23). The psalm says God “heals all your diseases” (Psalm 103:3). The church has always prayed for the sick; James says that those who are ill may call the elders of the church to pray over them (James 5:14-15). God can still heal today, and many people have experienced this. The lesson on being ill discusses what you can do when you are sick.
+耶稣“走遍加利利，在各会堂里教训人，传天国的福音，医治百姓各样的病症”（太 4:23）。诗篇说神“医治你的一切疾病”（诗 103:3）。教会也一直为病人祷告；雅各说，病了的人可以请教会的长老来为他祷告（雅 5:14-15）。基督徒相信神今天仍然可以医治人，也有人作见证说自己得了医治。“生病的时候：祷告，也看医生”一课讲了生病时可以怎样做。<br>
+Jesus “went about in all Galilee, teaching in their synagogues, preaching the Good News of the Kingdom, and healing every disease and every sickness among the people” (Matthew 4:23). The psalm says God “heals all your diseases” (Psalm 103:3). The church has always prayed for the sick; James says that those who are ill may call the elders of the church to pray over them (James 5:14-15). Christians believe that God can still heal today, and some people testify that they have been healed. The lesson on being ill discusses what you can do when you are sick.
 
 ## 圣经里也有没有马上得医治的人 | Scripture also records people who were not healed at once
 
@@ -66,6 +66,9 @@ Paul's co-workers were sick too: “I left Trophimus at Miletus sick” (2 Timot
 
 有时人会说：没有得医治，是因为你信心不够，或是你犯了什么罪。门徒也这样问过：“拉比，这人生来是瞎眼的，是谁犯了罪？”耶稣说：“也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来。”（约 9:2-3）。圣经没有说每一次疾病都是因为罪或信心小。对生病的人说这样的话，常常会加重他们的痛苦。“陪伴受苦的人：探访、倾听和关怀”一课讲了怎样陪伴病人。<br>
 People sometimes say: you were not healed because your faith was too small, or because of some sin. The disciples asked something like this: “Rabbi, who sinned, this man or his parents, that he was born blind?” Jesus answered, “This man didn’t sin, nor did his parents” (John 9:2-3), and said this had happened so that the works of God might be revealed in him. Scripture does not say every illness is caused by sin or weak faith. Saying such things to the sick often deepens their pain. The lesson on caring for those who suffer discusses how to be with people who are ill.
+
+雅各书有一句话说得很肯定：“出于信心的祈祷要救那病人，主必叫他起来”（雅 5:15）。有的信徒照着去祷告，病却没有好，所以这句话读起来很难。雅各没有说，病没有好就证明病人信心不够。这个应许怎样应验，基督徒有不同的理解。<br>
+James makes a strong statement: “the prayer of faith will heal him who is sick, and the Lord will raise him up” (James 5:15). Some believers have prayed as James says and the illness has remained, so this verse is hard to read. James does not say that remaining ill proves the sick person lacked faith. Christians understand in different ways how this promise is fulfilled.
 
 基督徒对“医治的恩赐今天怎样运行”有不同的看法。“属灵恩赐今天还有吗？方言、预言和医病”一课介绍了几种看法。<br>
 Christians hold different views on how gifts of healing operate today. The lesson on whether spiritual gifts continue introduces several of them.

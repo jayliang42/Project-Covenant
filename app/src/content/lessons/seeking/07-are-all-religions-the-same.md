@@ -99,20 +99,20 @@ The missionary and theologian Lesslie Newbigin pointed out a problem with the st
 按《网络哲学百科》的整理，关于其他宗教，大致有三种看法：<br>
 According to the Internet Encyclopedia of Philosophy, there are roughly three views about other religions:
 
-- **排他论**：只有一个宗教的基本主张是真的，其他宗教和它冲突的地方就是错的。许多福音派基督徒持这个看法，同时承认其他宗教里也有好的道德教导。<br>
-  **Exclusivism**: Only one religion's central claims are true; where other religions conflict with it, they are mistaken. Many evangelical Christians hold this view while recognising good moral teaching in other religions.
+- **排他论**：只有一个宗教的基本主张是真的，其他宗教和它冲突的地方就是错的。持这种看法的人几乎都承认，其他宗教也有一些重要的价值。<br>
+  **Exclusivism**: Only one religion's central claims are true; where other religions conflict with it, they are mistaken. Those who hold this view almost always grant that other religions have some real value.
 - **包容论**：一个宗教最完整，但其他宗教也有真实的价值。天主教神学家拉纳（Karl Rahner）认为，其他宗教里真诚追求善的人，可能在不知道的情况下借着基督得救，他称他们为“匿名的基督徒”。1965 年第二次梵蒂冈大公会议的《教会对非基督宗教态度宣言》说天主教会不摒弃这些宗教里真实和神圣的东西，它们常常反映照亮所有人的真理之光；同时说，教会必须不断宣扬基督是道路、真理和生命。<br>
   **Inclusivism**: One religion is fullest, but others have real value. The Catholic theologian Karl Rahner argued that people in other religions who sincerely pursue the good may be saved through Christ without knowing it, and called them “anonymous Christians.” The Second Vatican Council's declaration Nostra Aetate (1965) says that “The Catholic Church rejects nothing that is true and holy in these religions,” which “often reflect a ray of that Truth which enlightens all men”; it also says the Church “proclaims, and ever must proclaim Christ ‘the way, the truth, and the life.’”
 - **多元论**：哲学家希克（John Hick）认为，各大宗教都是对同一个终极实在的不同回应，在使人从以自我为中心转向他人和实在这方面，大致同样有效。批评者认为，多元论要求重新解释各宗教对自己的说法，而大多数信徒不会接受；它本身也是一种和其他宗教竞争的主张。<br>
   **Pluralism**: The philosopher John Hick held that the major religions are different responses to one ultimate reality, roughly equally effective in turning people from self-centredness toward others and that reality. Critics argue that pluralism requires reinterpreting what religions say about themselves, which most believers would reject, and that it is itself a competing claim.
 
-关于从来没有听过福音的人会怎样，各传统的看法也不同，“地狱和审判”一课有介绍。<br>
-On what becomes of those who never hear the gospel, the traditions also differ; the lesson on hell and judgment introduces their views.
+许多福音派基督徒的看法接近第一种。关于从来没有听过福音的人会怎样，各传统的看法也不同，“地狱和审判”一课有介绍。<br>
+Many evangelical Christians are close to the first view. On what becomes of those who never hear the gospel, the traditions also differ; the lesson on hell and judgment introduces their views.
 
 ## 耶稣的说法 | What Jesus claimed
 
-耶稣说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去”（约 14:6）。这句话让人很难对他保持中立。如果他说的是错的，他就是一个自视过高的老师。如果他说的是真的，人就需要认真面对他。<br>
-Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6). This makes it hard to stay neutral about him. If he was wrong, he was a teacher who thought far too much of himself. If he was right, people need to deal with him seriously.
+耶稣说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去”（约 14:6）。如果约翰记下的是耶稣的原意，人就很难对他保持中立。如果他说错了，他就是一个自视过高的老师。如果他说的是真的，人就需要认真面对他。也有人怀疑耶稣是否这样说过，或者认为这句话应当另作解释。这是另一个问题，值得单独查考，“耶稣说自己是谁？”一课会谈到。<br>
+Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6). If John has recorded what Jesus meant, it is hard to stay neutral about him. If he was wrong, he was a teacher who thought far too much of himself. If he was right, people need to deal with him seriously. Some doubt that Jesus said this, or think it should be read another way. That is a separate question worth looking into, and the lesson “Who did Jesus say he was?” takes it up.
 
 基督徒相信这句话，也要尊重别人。保罗在雅典先认真看了他们的宗教，从他们一座写着“未识之神”的坛说起，再清楚说出自己相信什么（徒 17:22-31）。今天的基督徒也可以这样做：尊重信其他宗教的朋友，听他们怎么说，也坦白说出自己为什么相信耶稣。<br>
 Christians who believe this are still called to respect others. In Athens Paul first paid close attention to their religion, began from an altar of theirs inscribed “To an unknown god”, and then said clearly what he believed (Acts 17:22–31). Christians today can do the same: respect friends of other faiths, listen to them, and say plainly why they trust Jesus.
