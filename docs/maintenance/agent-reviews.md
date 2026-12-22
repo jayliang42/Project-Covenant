@@ -15,6 +15,7 @@ A run plants known errors in copies of real lessons and counts how many the revi
 | Month / 年月 | Command / 命令 | Planted errors found / 找出的埋错 | Control lessons flagged / 被标记的对照课 |
 | --- | --- | --- | --- |
 | 2026-12 | `make --cases 16 --seed 1` | found 12 of 12 planted errors | 0 of 4 |
+| 2026-12 | `make --cases 16 --seed 2`, with four harder kinds; two reviewers, eight lessons each / 加了四种更难的错误；两个审的 agent，各八课 | found 12 of 12 planted errors | 1 of 4: a real misquotation in `deeper/415-matthew-13`, sent for correction / 4 课里 1 课：`deeper/415-matthew-13` 原本就引错了经文，已转去修改 |
 
 <a id="reviews"></a>
 ## Review Runs | 审阅记录
