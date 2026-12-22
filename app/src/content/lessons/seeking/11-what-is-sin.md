@@ -37,7 +37,7 @@ check:
       - { zh: "亏缺了神的荣耀", en: "And fall short of the glory of God" }
       - { zh: "只有少数人例外", en: "With a few exceptions" }
     answer: 1
-    explain: { zh: "“亏缺”的意思是达不到。人被造是要反映神的荣耀，罪使人达不到这个目的。下一节接着说，人可以“蒙神的恩典……白白地称义”（罗 3:24）。", en: "To fall short is to miss the mark. People were made to reflect God's glory, and sin keeps them from it. The next verse goes on to say people are “justified freely by his grace” (Romans 3:24)." }
+    explain: { zh: "“亏缺”的意思是达不到。人被造是要反映神的荣耀，罪使人达不到这个目的。下一节接着说，人可以“蒙神的恩典……白白地称义”（罗 3:24）。", en: "To fall short is to fail to reach something. People were made to reflect God's glory, and sin keeps them from it. The next verse goes on to say people are “justified freely by his grace” (Romans 3:24)." }
   - q: { zh: "耶稣说，恶念、凶杀、偷盗、妄证这些事是从哪里出来的？", en: "Where did Jesus say evil thoughts, murders, thefts, and false testimony come from?" }
     options:
       - { zh: "从坏的环境", en: "From a bad environment" }
@@ -60,8 +60,29 @@ further:
     path: Glossary/README.md
     why: { zh: "可以查“罪”“悔改”“称义”等词在圣经里的意思。", en: "Look up what words like sin, repentance, and justification mean in the Bible." }
 sources:
-  - label: { zh: "原罪（大英百科）", en: "Original sin (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/original-sin"
+  - label: { zh: "hamartia 词条（Thayer 希腊文词典等，Bible Hub）", en: "Entry for hamartia (Thayer’s Greek Lexicon and others, Bible Hub)" }
+    url: "https://biblehub.com/greek/266.htm"
+    kind: reference
+    supports: { zh: "希腊文“罪”字带有没射中目标的意思", en: "The Greek word for sin carries the sense of missing the mark" }
+  - label: { zh: "chata 词条（BDB 希伯来文词典等，Bible Hub）", en: "Entry for chata (Brown-Driver-Briggs and others, Bible Hub)" }
+    url: "https://biblehub.com/hebrew/2398.htm"
+    kind: reference
+    supports: { zh: "希伯来文“犯罪”一词也有没打中、错过的意思", en: "The Hebrew verb for sinning also means to miss" }
+  - label: { zh: "《奥格斯堡信条》第二条：论原罪", en: "Augsburg Confession, Article II: Of Original Sin" }
+    url: "https://bookofconcord.org/augsburg-confession/article-ii/"
+    kind: primary
+    supports: { zh: "信义宗的看法", en: "The Lutheran view" }
+  - label: { zh: "《天主教教理》385-406 条：堕落", en: "Catechism of the Catholic Church 385-406: the Fall" }
+    url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_7_the_fall.html"
+    kind: primary
+    supports: { zh: "天主教的看法，以及罪的普遍性", en: "The Catholic view, and the universality of sin" }
+  - label: { zh: "圣奥古斯丁与原罪（美国东正教会）", en: "St. Augustine and Original Sin (Orthodox Church in America)" }
+    url: "https://oca.org/questions/teaching/st.-augustine-original-sin"
+    supports: { zh: "东正教的看法，以及和西方教会的不同", en: "The Orthodox view and how it differs from the West" }
+  - label: { zh: "罪（《圣安德鲁斯神学百科全书》）", en: "Sin (St Andrews Encyclopaedia of Theology)" }
+    url: "https://www.saet.ac.uk/Christianity/Sin"
+    kind: reference
+    supports: { zh: "奥古斯丁怎样阐发原罪的教义，以及各传统的不同讲法", en: "Augustine’s account of original sin and how traditions differ" }
   - label: { zh: "荀子（斯坦福哲学百科）", en: "Xunzi (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/xunzi/"
   - label: { zh: "孟子（斯坦福哲学百科）", en: "Mencius (Stanford Encyclopedia of Philosophy)" }
@@ -73,8 +94,8 @@ sources:
 听到“罪”，很多人会想到犯法、坐牢。“我没杀人放火，怎么是罪人？”这是很自然的反应。<br>
 When people hear the word “sin,” many think of crime and prison. “I haven't killed anyone or burned anything down. How am I a sinner?” That is a natural reaction.
 
-圣经里最常译作“罪”的希伯来文和希腊文词，原意是“射不中目标”。人被造是要爱神、爱人，反映神的样子。罪就是没有达到这个目标。保罗说：“世人都犯了罪，亏缺了神的荣耀”（罗 3:23）。<br>
-The Hebrew and Greek words most often translated “sin” in the Bible carry the sense of “missing the mark.” People were made to love God, love others, and reflect what God is like. Sin is falling short of that. Paul says, “All have sinned, and fall short of the glory of God” (Romans 3:23).
+圣经里常译作“罪”的希伯来文和希腊文词，带有“没有射中目标”的意思。人被造是要爱神、爱人，反映神的样子。罪就是没有达到这个目标。保罗说：“世人都犯了罪，亏缺了神的荣耀”（罗 3:23）。<br>
+The Hebrew and Greek words often translated “sin” in the Bible carry the sense of “missing the mark.” People were made to love God, love others, and reflect what God is like. Sin is falling short of that. Paul says, “All have sinned, and fall short of the glory of God” (Romans 3:23).
 
 ## 罪的几种样子 | What sin looks like
 
@@ -92,11 +113,11 @@ The Hebrew and Greek words most often translated “sin” in the Bible carry th
 创世记说，神“照着自己的形像造人”，又看着一切所造的“都甚好”（创 1:27，31）。罪是后来进入的。创世记 3 章讲人违背神的命令以后，就躲起来。亚当说：“我就害怕；因为我赤身露体，我便藏了”（创 3:10）。保罗说：“罪是从一人入了世界，死又是从罪来的；于是死就临到众人，因为众人都犯了罪”（罗 5:12）。<br>
 Genesis says God “created man in his own image” and saw that everything he had made “was very good” (Genesis 1:27, 31). Sin came in afterwards. Genesis 3 tells how, after disobeying God's command, the man hid. Adam said, “I was afraid, because I was naked; so I hid myself” (Genesis 3:10). Paul writes, “Sin entered into the world through one man, and death through sin; so death passed to all men, because all sinned” (Romans 5:12).
 
-基督教常把这叫作“原罪”：人一生下来就处在罪的影响之下。这个教义在西方主要由奥古斯丁阐发。至于亚当的罪怎样影响后人，不同的教会传统讲法不完全一样；也有基督徒把亚当夏娃的故事读成比喻。各传统都同意的是：罪是普遍的，每个人都需要神的拯救。<br>
-Christians often call this “original sin”: every person is born under sin's influence. In the West the doctrine was developed above all by Augustine. Church traditions explain differently how Adam's sin affects his descendants, and some Christians read the story of Adam and Eve as a figurative account. What the traditions agree on is that sin is universal and everyone needs God's rescue.
+基督教常把这叫作“原罪”：人一生下来就处在罪的影响之下。这个教义在西方主要由奥古斯丁阐发。至于亚当的罪怎样影响后人，各教会传统的讲法不完全一样。例如，信义宗的《奥格斯堡信条》说人生来就有罪，这本身就是罪，没有借着洗礼和圣灵重生的人会因此被定罪。天主教说，人生来失去了起初的圣洁，这不算各人自己犯的过错。东正教说，人承受亚当犯罪的后果，主要是死亡，并不承受他个人的罪责。也有基督徒把亚当夏娃的故事读成比喻。这些传统都同意：罪是普遍的，每个人都需要神的拯救。<br>
+Christians often call this “original sin”: every person is born under sin's influence. In the West the doctrine was developed above all by Augustine. Church traditions explain differently how Adam's sin affects his descendants. For example, the Lutheran Augsburg Confession says that people are born with sin, that this counts as sin in the full sense, and that it condemns those who are not born again through baptism and the Holy Spirit. The Catholic Church says that people are born without the holiness humanity had at first, and that this is not a fault each person has committed. The Orthodox Church says that people inherit the consequences of Adam's sin, chiefly death, and do not inherit his personal guilt. Some Christians read the story of Adam and Eve as a figurative account. These traditions agree that sin is universal and everyone needs God's rescue.
 
-亚当的反应也显出罪带来的两种感受：一种是做错事的愧疚，一种是想躲起来的羞耻。新约说耶稣“轻看羞辱，忍受了十字架的苦难”（来 12:2）。福音既处理人的罪责，也处理人的羞耻。<br>
-Adam's response also shows two feelings that sin brings: the guilt of having done wrong, and the shame that makes people want to hide. The New Testament says Jesus “endured the cross, despising its shame” (Hebrews 12:2). The gospel deals with both guilt and shame.
+亚当的反应也显出罪带来的两种感受：一种是做错事的愧疚，一种是想躲起来的羞耻。也有人感到羞耻，是因为别人伤害了他。那不是他的罪。新约说耶稣“轻看羞辱，忍受了十字架的苦难”（来 12:2）。福音既处理人的罪责，也处理人的羞耻。<br>
+Adam's response also shows two feelings that sin brings: the guilt of having done wrong, and the shame that makes people want to hide. Some people also feel shame because someone else has hurt them. That is not their sin. The New Testament says Jesus “endured the cross, despising its shame” (Hebrews 12:2). The gospel deals with both guilt and shame.
 
 ## 人性本善还是本恶？ | Is human nature good or bad?
 

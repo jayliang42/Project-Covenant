@@ -39,7 +39,7 @@ check:
       - { zh: "它是说耶稣在地狱里受永远的刑罚", en: "It means Jesus suffered eternal punishment in hell" }
       - { zh: "各传统理解不同，有的版本改写或略去", en: "Traditions differ; some versions reword or omit it" }
     answer: 2
-    explain: { zh: "天主教和东正教认为基督释放了在他以前的义人；加尔文把它理解为基督在十字架上所受的痛苦；美国圣公会 1979 年的公祷书改作“降到死人那里”。", en: "Catholics and Orthodox hold that Christ freed the righteous who had died before him; Calvin understood it as Christ's suffering on the cross; the Episcopal Church's 1979 Book of Common Prayer says “descended to the dead.”" }
+    explain: { zh: "天主教认为基督释放了在他以前去世的义人；东正教歌颂基督打败阴间、叫死人复活；加尔文认为它讲的是基督在灵魂里承受的痛苦。美国圣公会 1979 年公祷书的现代语文礼文作“降到死人那里”。", en: "Catholics hold that Christ freed the righteous who had died before him; the Orthodox praise Christ for defeating Hades and raising the dead; Calvin took the line to mean the suffering Christ bore in his soul. The contemporary-language rite in the Episcopal Church's 1979 Book of Common Prayer says “descended to the dead.”" }
   - q: { zh: "耶稣升天的时候，天使说他将来会怎样？", en: "When Jesus ascended, what did the angels say he would do?" }
     options:
       - { zh: "怎样往天上去，还要怎样来", en: "Come back the same way he went" }
@@ -52,8 +52,34 @@ sources:
     url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_5/paragraph_1_christ_descended_into_hell.html"
     kind: primary
     supports: { zh: "第 633 条：基督下到死人那里，是要释放在他以前去世的义人", en: "Paragraph 633: Christ descended to free the just who had gone before him" }
+  - label: { zh: "圣周六（美国东正教会）", en: "Holy Saturday (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/holy-saturday"
+    kind: reference
+    supports: { zh: "圣周六的礼拜歌颂基督打败阴间、叫死人复活", en: "The services of Holy Saturday praise Christ for defeating Hades and raising the dead" }
+  - label: { zh: "加尔文《基督教要义》第二卷第 16 章第 8–12 节（CCEL）", en: "Calvin, Institutes, Book 2, chapter 16, sections 8–12 (CCEL)" }
+    url: "https://ccel.org/ccel/calvin/institutes/institutes.iv.xvii.html"
+    kind: primary
+    supports: { zh: "这一句讲基督在灵魂里承受神的审判", en: "The line is about the judgment of God that Christ bore in his soul" }
+  - label: { zh: "《海德堡教理问答》第 44 问（北美归正教会）", en: "Heidelberg Catechism, question 44 (Christian Reformed Church)" }
+    url: "https://www.crcna.org/welcome/beliefs/confessions/heidelberg-catechism"
+    kind: primary
+    supports: { zh: "基督在十字架上和更早的时候所受的痛苦", en: "The anguish Christ suffered on the cross and earlier" }
+  - label: { zh: "《威斯敏斯特大要理问答》第 50 问（CCEL）", en: "Westminster Larger Catechism, question 50 (CCEL)" }
+    url: "https://ccel.org/ccel/anonymous/westminster2/westminster2.i.ii.html"
+    kind: primary
+    supports: { zh: "这一句指基督被埋葬，留在死人的状态里直到第三天", en: "The line means Christ was buried and remained in the state of the dead until the third day" }
+  - label: { zh: "1979 年公祷书晨祷第一式（传统语文）", en: "1979 Book of Common Prayer, Morning Prayer Rite One (traditional language)" }
+    url: "https://bcponline.org/DailyOffice/mp1.html"
+    kind: primary
+    supports: { zh: "信经作“降在阴间”", en: "The creed reads “descended into hell”" }
+  - label: { zh: "1979 年公祷书晨祷第二式（现代语文）", en: "1979 Book of Common Prayer, Morning Prayer Rite Two (contemporary language)" }
+    url: "https://www.bcponline.org/DailyOffice/mp2.html"
+    kind: primary
+    supports: { zh: "信经作“降到死人那里”", en: "The creed reads “descended to the dead”" }
   - label: { zh: "基督下到阴间（维基百科）", en: "Harrowing of Hell (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Harrowing_of_Hell"
+    kind: reference
+    supports: { zh: "东正教圣像的画面，以及有人背诵信经时略去这一句", en: "The picture in Orthodox icons, and that some omit the line when reciting the creed" }
 ---
 
 ## 降在阴间 | He descended into hell
@@ -61,12 +87,12 @@ sources:
 有些版本的使徒信经在“受死，埋葬”以后有一句“降在阴间”，拉丁文的意思是“下到死人那里”。新约常被拿来解释这句话的经文，有彼得前书 3:18-19，说基督“借这灵曾去传道给那些在监狱里的灵听”。这几处经文不容易解释，各传统的理解也不同：<br>
 Some versions of the Apostles' Creed, after “died and was buried,” say “he descended into hell”; the Latin means “went down to the dead.” A passage often cited to explain it is 1 Peter 3:18-19, which says Christ “went and preached to the spirits in prison.” These texts are not easy to interpret, and traditions understand them differently:
 
-- 天主教和东正教认为，基督在死后下到死人那里，释放了在他以前去世的义人。东正教的圣像常画基督把亚当和夏娃从阴间拉上来。<br>
-  Catholics and Orthodox hold that after his death Christ went down to the dead and freed the righteous who had died before him. Orthodox icons often show Christ pulling Adam and Eve up from Hades.
-- 加尔文把这一句理解为基督在十字架上所受的痛苦和羞辱，改革宗多半也这样理解。<br>
-  Calvin understood the line as referring to the suffering and humiliation Christ endured on the cross, and the Reformed tradition generally follows him.
-- 也有一些基督徒认为这句话缺少圣经根据，背诵信经时略去；美国圣公会 1979 年的公祷书改作“降到死人那里”。<br>
-  Some Christians think the line lacks scriptural support and omit it when reciting the Creed; the Episcopal Church's 1979 Book of Common Prayer says “descended to the dead.”
+- 天主教和东正教认为，基督在死后下到死人那里。《天主教教理》说，他释放了在他以前去世的义人。东正教在圣周六的礼拜里歌颂基督打败阴间、叫死人复活，圣像也常画他把亚当和夏娃从阴间拉上来。<br>
+  Catholics and Orthodox hold that after his death Christ went down to the dead. The Catechism of the Catholic Church says he freed the righteous who had died before him. In the services of Holy Saturday the Orthodox praise Christ for defeating Hades and raising the dead, and their icons often show him pulling Adam and Eve up from Hades.
+- 加尔文在《基督教要义》里说，这一句讲的是基督在灵魂里承受神的审判。他举出客西马尼园的祷告和十字架上的呼喊。《海德堡教理问答》第 44 问也说，基督在十字架上和更早的时候受了这样的痛苦。改革宗的另一份文件《威斯敏斯特大要理问答》第 50 问则说，这一句指基督被埋葬，留在死人的状态里，直到第三天。<br>
+  In his Institutes, Calvin says the line is about the judgment of God that Christ bore in his soul. He points to the prayer in Gethsemane and the cry on the cross. Question 44 of the Heidelberg Catechism also says that Christ suffered this anguish on the cross and earlier. Another Reformed document, the Westminster Larger Catechism, says in question 50 that the line means Christ was buried and remained in the state of the dead until the third day.
+- 也有一些基督徒认为这句话缺少圣经根据，背诵信经时略去。美国圣公会 1979 年的公祷书两种说法都有：传统语文的礼文保留“降在阴间”，现代语文的礼文作“降到死人那里”。<br>
+  Some Christians think the line lacks scriptural support and omit it when reciting the Creed. The Episcopal Church's 1979 Book of Common Prayer has both wordings: the traditional-language rite keeps “descended into hell,” and the contemporary-language rite says “descended to the dead.”
 
 各种理解都同意一点：耶稣确实死了，他经历了死亡的全部，然后才复活。<br>
 All these readings agree on one point: Jesus really died and went through the full reality of death before he rose.

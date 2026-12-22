@@ -3,8 +3,8 @@ title:
   zh: "还没信，可以祷告吗？"
   en: "Can I pray before I believe?"
 summary:
-  zh: "还不确定有没有神，祷告算不算假？哥尼流还没听过福音就常常祷告，神说专心寻求就必寻见。慕道的人可以怎样开始祷告。"
-  en: "Unsure God exists; would praying be fake? Cornelius prayed before hearing the gospel, and God says those who seek wholeheartedly will find. How a seeker can begin to pray."
+  zh: "还不确定有没有神，祷告算不算假？哥尼流还没听彼得讲福音，就常常祷告，神说专心寻求就必寻见。慕道的人可以怎样开始祷告。"
+  en: "Unsure God exists; would praying be fake? Cornelius prayed before he heard Peter preach the gospel, and God says those who seek wholeheartedly will find. How a seeker can begin to pray."
 unit: invitation
 order: 12
 minutes: 6
@@ -32,7 +32,7 @@ check:
       - { zh: "从来不去想神的事情", en: "Never thought about God" }
       - { zh: "公开反对所有的宗教", en: "Opposed all religion" }
     answer: 0
-    explain: { zh: "使徒行传 10:2 说，哥尼流是个虔诚人，他和全家都敬畏神，多多赒济百姓，常常祷告神。他还没听到福音，就已经在祷告，神也回应了他（10:4）。", en: "Acts 10:2: Cornelius was devout, feared God with his household, gave generously and prayed continually. Before hearing the gospel he was already praying, and God answered (10:4)." }
+    explain: { zh: "使徒行传 10:2 说，哥尼流是个虔诚人，他和全家都敬畏神，多多赒济百姓，常常祷告神。他还没听彼得讲福音，就已经在祷告，神也回应了他（10:4）。", en: "Acts 10:2: Cornelius was devout, feared God with his household, gave generously and prayed continually. Before he heard Peter preach the gospel he was already praying, and God answered (10:4)." }
   - q: { zh: "耶稣说，到他那里去的人，他会怎样？", en: "What did Jesus say he would do with those who come to him?" }
     options:
       - { zh: "总不丢弃他", en: "Will never cast him out" }
@@ -46,13 +46,13 @@ check:
       - { zh: "信自己已经没有任何罪", en: "That they no longer have any sin" }
       - { zh: "信所有的问题都已经想通", en: "That every question has been worked out" }
     answer: 0
-    explain: { zh: "希伯来书说：“到神面前来的人必须信有神，且信他赏赐那寻求他的人”（来 11:6）。这一课说，祷告不需要先把所有问题想通；一点点愿意相信“也许有神”、愿意寻求的心，就可以开始祷告。", en: "Hebrews says that whoever comes to God must believe that he exists and that he rewards those who seek him (Hebrews 11:6). The lesson says prayer does not wait until every question is settled; a little willingness to believe that God may be there, and to seek him, is enough to begin." }
+    explain: { zh: "希伯来书说：“到神面前来的人必须信有神，且信他赏赐那寻求他的人”（来 11:6）。这节经文讲的是信心。这一课说，还不确定的人也可以先从寻求神开始，因为神离我们各人不远（徒 17:27）。", en: "Hebrews says that whoever comes to God must believe that he exists and that he rewards those who seek him (Hebrews 11:6). This verse is about faith. The lesson says that a person who is not yet sure can still begin by seeking God, because he is not far from each of us (Acts 17:27)." }
 ---
 
-## 哥尼流：还没听过福音的祷告 | Cornelius: praying before he heard the gospel
+## 哥尼流：听彼得讲福音以前的祷告 | Cornelius: praying before he heard Peter preach
 
-哥尼流是凯撒利亚的一个百夫长。“他是个虔诚人，他和全家都敬畏神，多多赒济百姓，常常祷告神”（徒 10:2）。那时他还没有听过耶稣的福音。有一天，天使对他说：“你的祷告和你的赒济达到神面前，已蒙记念了”（徒 10:4）。<br>
-Cornelius was a centurion in Caesarea, “a devout man, and one who feared God with all his house, who gave gifts for the needy generously to the people, and always prayed to God” (Acts 10:2). At that time he had not yet heard the gospel of Jesus. One day an angel told him, “Your prayers and your gifts to the needy have gone up for a memorial before God” (Acts 10:4).
+哥尼流是凯撒利亚的一个百夫长。“他是个虔诚人，他和全家都敬畏神，多多赒济百姓，常常祷告神”（徒 10:2）。那时他还没有听彼得讲耶稣的福音。有一天，天使对他说：“你的祷告和你的赒济达到神面前，已蒙记念了”（徒 10:4）。<br>
+Cornelius was a centurion in Caesarea, “a devout man, and one who feared God with all his house, who gave gifts for the needy generously to the people, and always prayed to God” (Acts 10:2). At that time he had not yet heard Peter preach the gospel of Jesus. One day an angel told him, “Your prayers and your gifts to the needy have gone up for a memorial before God” (Acts 10:4).
 
 天使吩咐他去请彼得来。彼得到了他家，讲耶稣的死和复活，哥尼流和他的亲友就信了（徒 10:34-48）。神听了一个还在寻求的人的祷告，带领他听见福音。<br>
 The angel told him to send for Peter. Peter came to his house and spoke of Jesus' death and resurrection, and Cornelius and his relatives and friends believed (Acts 10:34-48). God heard the prayers of a man who was still seeking and led him to hear the gospel.
@@ -70,8 +70,8 @@ God said through Jeremiah, “You shall seek me, and find me, when you search fo
 祷告不需要先把所有问题想通。一个父亲带着生病的孩子来找耶稣，他喊着说：“我信！但我信不足，求主帮助”（可 9:24）。耶稣没有赶他走，反倒医好了他的孩子。<br>
 Prayer does not require having every question settled first. A father brought his sick son to Jesus and cried out, “I believe. Help my unbelief!” (Mark 9:24). Jesus did not send him away; he healed the boy.
 
-希伯来书说：“到神面前来的人必须信有神，且信他赏赐那寻求他的人”（来 11:6）。一点点愿意相信“也许有神”、愿意寻求的心，就可以开始祷告。诚实的祷告，比说一些自己并不明白的话更好。<br>
-Hebrews says, “he who comes to God must believe that he exists, and that he is a rewarder of those who seek him” (Hebrews 11:6). A small willingness to believe that God may be there, and a heart willing to seek, is enough to begin praying. A sincere prayer is better than words you do not understand.
+希伯来书说：“到神面前来的人必须信有神，且信他赏赐那寻求他的人”（来 11:6）。这节经文讲的是信心。如果你还不确定有没有神，也可以先从寻求开始，就像保罗说的，“或者可以揣摩而得，其实他离我们各人不远”（徒 17:27）。诚实的祷告，比说一些自己并不明白的话更好。<br>
+Hebrews says, “he who comes to God must believe that he exists, and that he is a rewarder of those who seek him” (Hebrews 11:6). This verse is about faith. If you are not yet sure that God exists, you can still begin by seeking, as Paul says, “if perhaps they might reach out for him and find him, though he is not far from each one of us” (Acts 17:27). A sincere prayer is better than words you do not understand.
 
 ## 可以怎样祷告 | How you might pray
 

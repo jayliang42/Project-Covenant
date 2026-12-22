@@ -37,7 +37,7 @@ check:
       - { zh: "专指罗马天主教会这一个宗派", en: "Only the Roman Catholic Church" }
       - { zh: "由政府出钱公办的教会", en: "A church funded by the state" }
     answer: 0
-    explain: { zh: "“公”译自希腊文 katholikos，意思是“普世的”“遍及各处的”。信经成形的时候，后来的宗派名称还没有出现。", en: "“Catholic” comes from the Greek katholikos, meaning “universal” or “throughout the whole.” When the creed took shape, the later denominational names did not yet exist." }
+    explain: { zh: "“公”译自希腊文 katholikos，意思是“普世的”“遍及各处的”。它在这里是形容词，说的是教会的范围，不专指某一个宗派。", en: "“Catholic” comes from the Greek katholikos, meaning “universal” or “throughout the whole.” Here it is an adjective that describes how wide the church is. It does not point only to one denomination." }
   - q: { zh: "关于“圣徒相通”，下面哪一项说得准确？", en: "Which statement about “the communion of saints” is accurate?" }
     options:
       - { zh: "都同意信徒在基督里相连，对请圣徒代祷看法不同", en: "All agree believers are joined in Christ but differ on asking saints' prayers" }
@@ -66,6 +66,22 @@ sources:
     url: "https://bookofconcord.org/augsburg-confession/article-xxi/"
   - label: { zh: "《向圣徒祷告》（美国东正教会）", en: "Praying to the Saints (Orthodox Church in America)" }
     url: "https://www.oca.org/reflections/fr.-lawrence-farley/praying-to-the-saints"
+  - label: { zh: "《为离世的人祷告》（美国东正教会）", en: "Prayers for the Departed (Orthodox Church in America)" }
+    url: "https://www.oca.org/questions/deathfunerals/prayers-for-the-departed"
+    kind: reference
+    supports: { zh: "东正教从人离世的时候起就为他祷告，以后每年也有纪念", en: "The Orthodox pray for the departed from the time of death and hold memorials each year" }
+  - label: { zh: "《天主教教理》811–822：教会是唯一的（梵蒂冈）", en: "Catechism of the Catholic Church 811–822: The Church is one (Vatican)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P29.HTM"
+    kind: primary
+    supports: { zh: "第 816 条：唯一的教会存在于天主教会之内；第 818 条：接纳其他基督徒为弟兄", en: "Paragraph 816: the one church subsists in the Catholic Church; paragraph 818: other Christians are accepted as brothers" }
+  - label: { zh: "《信德的象征：教会》（美国东正教会）", en: "The Symbol of Faith: Church (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/church"
+    kind: reference
+    supports: { zh: "东正教怎样理解唯一、圣、大公的教会", en: "How the Orthodox understand the one, holy, catholic church" }
+  - label: { zh: "《奥斯堡信条》第 7 条：论教会（Book of Concord）", en: "Augsburg Confession, Article VII: Of the Church (Book of Concord)" }
+    url: "https://bookofconcord.org/augsburg-confession/article-vii/"
+    kind: primary
+    supports: { zh: "教会是圣徒的会众，福音和圣礼在其中得到正确的教导和施行", en: "The church is the congregation of saints in which the gospel is rightly taught and the sacraments rightly administered" }
 ---
 
 ## “圣”和“公”是什么意思 | What “holy” and “catholic” mean
@@ -97,8 +113,11 @@ This communion also reaches across time. Hebrews lists people of faith from past
 
 ## 各传统怎样理解 | How the traditions understand it
 
-各传统都同意上面这些内容。不同的地方，在于活着的信徒和已经离世的信徒之间有怎样的联系。<br>
-All the traditions agree on what is said above. They differ on how living believers are connected with believers who have died.
+上面这些内容，各传统大多同意，但是对“一个教会”的说法不一样。《天主教教理》说，基督的唯一教会存在于天主教会之内，同时也把其他基督徒看作弟兄。东正教认为，完整参与神的教会，这种可能在历史上的东正教会里；其他基督徒群体里有一些教导，妨碍完全的合一。《奥斯堡信条》第 7 条说，教会是圣徒的会众，在那里福音得到正确的教导，圣礼得到正确的施行。<br>
+The traditions agree on most of what is said above, but they describe the “one church” differently. The Catechism of the Catholic Church says that the one church of Christ subsists in the Catholic Church, and it also regards other Christians as brothers. The Orthodox hold that the full possibility of taking part in the Church of God is found in the historic Orthodox Church, and that some teachings in other Christian groups stand in the way of complete unity. Article VII of the Augsburg Confession says the church is the congregation of saints, where the gospel is rightly taught and the sacraments are rightly administered.
+
+关于“圣徒相通”，主要的不同在于活着的信徒和已经离世的信徒之间有怎样的联系。<br>
+On the communion of saints, the main difference is how living believers are connected with believers who have died.
 
 - **天主教**：《天主教教理》说，教会有三种状态：在世上的信徒，死后正在被炼净的人，和已经在荣耀里的人。在天上的圣徒不断为我们向父代求，所以信徒可以请他们代祷。教会也为离世的人祷告。<br>
   **Catholic**: The Catechism of the Catholic Church says the church exists in three states: believers on earth, those who have died and are being purified, and those already in glory. The saints in heaven do not stop interceding with the Father for us, so believers may ask for their prayers. The church also prays for the dead.

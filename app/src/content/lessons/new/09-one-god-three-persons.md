@@ -44,7 +44,7 @@ check:
       - { zh: "只有一位神，父、子、圣灵又彼此有别", en: "One God; Father, Son and Spirit distinct" }
       - { zh: "有三位神，他们一直合作得很好", en: "Three gods who cooperate well" }
     answer: 1
-    explain: { zh: "第一种是三神论，第三种是主后 4 世纪被尼西亚会议否定的亚流派观点。正统信仰坚持神只有一位，又承认父、子、圣灵三个位格。", en: "The first is tritheism, and the third is the Arian view rejected at the Council of Nicaea in the 4th century. Historic Christian faith holds that God is one and confesses three persons: Father, Son, and Spirit." }
+    explain: { zh: "说有三位神，这是三神论。说子是父所造的，这是亚流的看法，4 世纪的尼西亚会议否定了它。正统信仰坚持神只有一位，又承认父、子、圣灵三个位格。", en: "To say there are three gods is tritheism. To say the Son was created by the Father is the view of Arius, which the Council of Nicaea rejected in the 4th century. Historic Christian faith holds that God is one and confesses three persons: Father, Son, and Spirit." }
   - q: { zh: "用“水、冰和水蒸气”比喻三位一体，这一课提醒有什么问题？", en: "What problem does this lesson point out with comparing the Trinity to water, ice and steam?" }
     options:
       - { zh: "容易把人带到形态论那里去", en: "It can lead people toward modalism" }
@@ -64,6 +64,14 @@ sources:
     url: "https://ccel.org/ccel/schaff/creeds2.iv.i.ii.iii.html"
     kind: primary
     supports: { zh: "主后 325 年的信经说子和父“同质”（homoousios）", en: "The creed of 325 says the Son is of one substance (homoousios) with the Father" }
+  - label: { zh: "从属论（《新天主教百科全书》，Encyclopedia.com）", en: "Subordinationism (New Catholic Encyclopedia, Encyclopedia.com)" }
+    url: "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/subordinationism"
+    kind: reference
+    supports: { zh: "从属论泛指认为子和圣灵低于父的看法，亚流派是其中典型的一种", en: "Subordinationism is the general name for the view that the Son and the Spirit are lower than the Father; Arianism is one of its classic forms" }
+  - label: { zh: "三位一体教义的历史（《斯坦福哲学百科》）", en: "History of Trinitarian Doctrines (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/trinity/trinity-history.html"
+    kind: reference
+    supports: { zh: "早期作者里从属论的不同说法，以及 325 年的尼西亚会议", en: "Different forms of subordinationism among early writers, and the Council of Nicaea in 325" }
   - label: { zh: "三位一体（维基百科）", en: "Trinity (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Trinity"
   - label: { zh: "尼西亚信经（维基百科）", en: "Nicene Creed (Wikipedia)" }
@@ -95,8 +103,8 @@ The Council of Nicaea in AD 325 said in its creed that the Son is “of one subs
   **Tritheism**: The idea that there are three gods. This contradicts the truth that God is one.
 - **形态论**：以为只有一位神，有时以父的身份出现，有时以子或圣灵的身份出现，就像一个人换三副面具。这和耶稣受洗时三位同时出现、耶稣向父祷告的记载对不上。<br>
   **Modalism**: The idea that there is one God who sometimes appears as the Father and sometimes as the Son or the Spirit, like one person wearing three masks. This does not fit the baptism of Jesus, where all three appear together, or Jesus praying to the Father.
-- **从属论**：以为只有父是神，子和圣灵是父造的，地位比父低。4 世纪的亚流（Arius）主张子是被造的，尼西亚会议否定了这个看法；后来也有人否认圣灵是神，381 年的君士坦丁堡会议回应了这个问题。<br>
-  **Subordinationism**: The idea that only the Father is God, and the Son and the Spirit were made by him and are lesser. In the 4th century Arius taught that the Son was created, and the Council of Nicaea rejected this; later some denied that the Spirit is God, and the Council of Constantinople in 381 answered that question.
+- **从属论**：以为子和圣灵比父低，不和父同等。这一类看法有好几种，4 世纪亚流（Arius）的主张是其中典型的一种：子是父所造的，不和父同样永恒。尼西亚会议否定了这个看法；后来也有人否认圣灵是神，381 年的君士坦丁堡会议回应了这个问题。<br>
+  **Subordinationism**: The idea that the Son and the Spirit are lower than the Father and not equal to him. It has taken several forms. One classic form is the teaching of Arius in the 4th century: the Son was made by the Father and is not eternal as the Father is. The Council of Nicaea rejected this; later some denied that the Spirit is God, and the Council of Constantinople in 381 answered that question.
 
 人常用比喻来讲三位一体，例如水、冰和水蒸气。这些比喻都有局限，有的还会把人带到形态论那里去。三位一体是神启示给人的，人可以认识，却没有办法完全想透。<br>
 People often use analogies for the Trinity, such as water, ice, and steam. All of them fall short, and some lead toward modalism. The Trinity is something God has revealed. We can know it, but we cannot fully comprehend it.
