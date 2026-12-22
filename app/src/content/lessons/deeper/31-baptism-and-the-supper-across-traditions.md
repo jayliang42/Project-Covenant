@@ -57,6 +57,14 @@ sources:
     url: "https://thegospelcoalition.org/article/story-views-communion"
   - label: { zh: "圣体圣事（美国东正教会）", en: "Holy Eucharist (Orthodox Church in America)" }
     url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-eucharist"
+  - label: { zh: "圣事（美国东正教会，信经讲解）", en: "Sacraments (Orthodox Church in America, on the Creed)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/sacraments"
+    kind: primary
+    supports: { zh: "洗礼：与基督同死同复活，罪得赦免，进入教会", en: "Baptism: dying and rising with Christ, remission of sins, entry into the church" }
+  - label: { zh: "马尔堡条款，1529 年（German History in Documents）", en: "The Marburg Articles, 1529 (German History in Documents)" }
+    url: "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-marburg-colloquy-the-marburg-articles-1529"
+    kind: primary
+    supports: { zh: "前十四条一致，第十五条记下圣餐上的分歧", en: "Agreement on the first fourteen articles; article 15 records the difference on the Supper" }
   - label: { zh: "《天主教教理》1406–1419：圣体圣事摘要（梵蒂冈）", en: "Catechism of the Catholic Church 1406–1419: the Eucharist in brief (Vatican)" }
     url: "https://www.vatican.va/archive/ENG0015/__P44.HTM"
   - label: { zh: "关于洗礼你想知道的几乎一切（GetReligion）", en: "Almost everything you wanted to know about baptism (GetReligion)" }
@@ -70,8 +78,8 @@ sources:
 
 - **婴孩和信的成人都可以**：天主教、东正教、信义宗、圣公会、改革宗和长老会、卫理公会等。理由包括：彼得说“这应许是给你们和你们的儿女”（徒 2:39）；新约几次记载“全家”受洗（徒 16:33）；旧约里婴孩出生第八天就受割礼，进入神的约。<br>
   **Infants as well as believing adults**: Catholic, Orthodox, Lutheran, Anglican, Reformed and Presbyterian, Methodist, and others. Their reasons include Peter's words, “the promise is to you, and to your children” (Acts 2:39), the New Testament accounts of whole households being baptized (Acts 16:33), and the Old Testament practice of circumcising infants on the eighth day as a sign of the covenant.
-- **只给自己认信的人施洗**：浸信会、五旬节派、许多独立教会和华人福音派教会。理由是：新约里受洗的人都是先听道、悔改、相信，然后受洗；洗礼是信的人公开承认基督的行动。这些教会常常为婴孩举行“奉献礼”，为孩子祝福、为父母祷告。<br>
-  **Only those who confess faith themselves**: Baptist, Pentecostal, many independent churches, and Chinese evangelical churches. Their reason is that in the New Testament people heard the word, repented, believed, and then were baptized, so baptism is a believer's public confession of Christ. These churches often hold a dedication service for infants, blessing the child and praying for the parents.
+- **只给自己认信的人施洗**：浸信会、五旬节派、许多独立教会和许多华人福音派教会。理由是：新约里受洗的人都是先听道、悔改、相信，然后受洗；洗礼是信的人公开承认基督的行动。这些教会常常为婴孩举行“奉献礼”，为孩子祝福、为父母祷告。<br>
+  **Only those who confess faith themselves**: Baptist, Pentecostal, many independent churches, and many Chinese evangelical churches. Their reason is that in the New Testament people heard the word, repented, believed, and then were baptized, so baptism is a believer's public confession of Christ. These churches often hold a dedication service for infants, blessing the child and praying for the parents.
 
 **怎样施洗**？<br>
 **How to baptize?**
@@ -88,8 +96,10 @@ sources:
 **洗礼成就了什么**？<br>
 **What does baptism accomplish?**
 
-- **天主教和东正教**：洗礼是圣事，神借着它洗净原罪和本罪，赐下新生命，使人成为教会的一员。<br>
-  **Catholic and Orthodox**: Baptism is a sacrament through which God washes away original and actual sin, gives new life, and makes a person a member of the church.
+- **天主教**：洗礼是圣事，神借着它洗净原罪和本罪，赐下新生命，使人成为教会的一员。<br>
+  **Catholic**: Baptism is a sacrament through which God washes away original and actual sin, gives new life, and makes a person a member of the church.
+- **东正教**：人在洗礼中与基督同死同复活，罪得赦免，从水和圣灵重生，进入教会。<br>
+  **Orthodox**: In baptism a person dies and rises with Christ, is forgiven, is born again of water and the Spirit, and enters the church.
 - **信义宗**：神借着洗礼真实地赐下赦罪和信心的应许，所以路德在受试探时常说：“我已经受了洗。”<br>
   **Lutheran**: Through baptism God really gives the promise of forgiveness and faith, which is why Luther, when tempted, would say, “I am baptized.”
 - **改革宗和长老会**：洗礼是恩典之约的记号和印证，神借着它坚固信心，但恩典不是自动随着水而来的。<br>

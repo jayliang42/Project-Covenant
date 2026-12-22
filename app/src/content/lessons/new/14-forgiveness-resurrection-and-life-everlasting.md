@@ -64,6 +64,10 @@ sources:
     url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/vii_the_acts_of_the_penitent.html"
   - label: { zh: "《奥斯堡信条》第 11 条：论认罪（Book of Concord）", en: "Augsburg Confession, Article XI: Of Confession (Book of Concord)" }
     url: "https://bookofconcord.org/augsburg-confession/article-xi/"
+  - label: { zh: "《告解圣事》（美国东正教会）", en: "Penance (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/penance"
+    kind: reference
+    supports: { zh: "在神父面前认罪、赦罪的祷文，以及只有神能赦罪", en: "Confession in the presence of a priest, the prayer of absolution, and that only God can forgive sins" }
 ---
 
 ## 我信罪得赦免 | The forgiveness of sins
@@ -81,12 +85,12 @@ Every tradition believes that forgiveness comes from God and that people need to
 
 - **天主教**：有“和好圣事”，也叫告解。《天主教教理》说，信徒在认真省察以后，要把所意识到的大罪向神父告明。经文根据之一是耶稣对门徒说的话：“你们赦免谁的罪，谁的罪就赦免了”（约 20:23）。<br>
   **Catholic**: There is a sacrament of reconciliation, also called confession. The Catechism of the Catholic Church says that after careful self-examination the faithful must confess to a priest the mortal sins they are aware of. One text behind this is Jesus' word to the disciples: “If you forgive anyone’s sins, they have been forgiven them” (John 20:23).
-- **东正教**：同样有向神父认罪的圣事，神父为认罪的人祷告，宣告神的赦免。<br>
-  **Orthodox**: The Orthodox also have a sacrament of confession in the presence of a priest, who prays for the penitent and declares God's forgiveness.
+- **东正教**：同样有认罪的圣事。信徒在神父面前认罪，神父念赦罪的祷文。东正教教导说，只有神能赦罪，他在教会里借着基督赦免悔改的人。<br>
+  **Orthodox**: The Orthodox also have a sacrament of confession. A person confesses in the presence of a priest, and the priest says the prayer of absolution. The Orthodox teach that only God can forgive sins, and that in the Church he forgives through Christ those who repent.
 - **信义宗**：《奥斯堡信条》第 11 条说，教会应当保留个人的赦罪宣告，但认罪的时候不必把每一样罪都列出来。<br>
   **Lutheran**: Article XI of the Augsburg Confession says that private absolution ought to be retained in the churches, although listing every sin in confession is not necessary.
 - **其他新教教会**：大多教导信徒直接向神认罪。很多教会在主日崇拜里有一段全会众一起认罪的祷告。得罪了人，要向那个人认错。圣经也说：“你们要彼此认罪，互相代求”（雅 5:16）。<br>
-  **Other Protestant churches**: Most teach believers to confess directly to God. Many churches include a prayer of confession said by the whole congregation in Sunday worship. When you have wronged someone, you go to that person. Scripture also says, “Confess your offenses to one another, and pray for one another” (James 5:16).
+  **Other Protestant churches**: Most teach believers to confess directly to God. Many churches include a prayer of confession said by the whole congregation in Sunday worship. When you have wronged someone, you admit it to that person. Scripture also says, “Confess your offenses to one another, and pray for one another” (James 5:16).
 
 ## 我信身体复活 | The resurrection of the body
 

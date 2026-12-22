@@ -62,10 +62,64 @@ further:
 sources:
   - label: { zh: "“请耶稣进入你心里”：决志祷告的历史（The Gospel Coalition）", en: "Ask Jesus into Your Heart: A History of the Sinner's Prayer (The Gospel Coalition)" }
     url: "https://www.thegospelcoalition.org/blogs/evangelical-history/ask-jesus-into-your-heart-a-history-of-the-sinners-prayer/"
-  - label: { zh: "成人入门圣事礼（美国天主教主教团）", en: "Order of Christian Initiation of Adults (United States Conference of Catholic Bishops)" }
-    url: "https://www.usccb.org/committees/evangelization-catechesis/ocia"
+  - label: { zh: "决志祷告和台前呼召的起源（9Marks 书评）", en: "The Origins of the Altar Call and the Sinner’s Prayer (9Marks review)" }
+    url: "https://www.9marks.org/review/the-origins-of-the-altar-call-and-the-sinners-prayer/"
+    supports: { zh: "葛培理的布道会和《属灵四律》使决志祷告广为流传", en: "Billy Graham’s campaigns and The Four Spiritual Laws spread the prayer widely" }
+  - label: { zh: "决志祷告：历史与神学分析（Paul H. Chitwood，美南浸信会神学院博士论文，2001 年，摘要）", en: "The Sinner’s Prayer: An Historical and Theological Analysis (Paul H. Chitwood, PhD dissertation, Southern Baptist Theological Seminary, 2001, abstract)" }
+    url: "https://repository.sbts.edu/handle/10392/4153"
+    kind: reference
+    supports: { zh: "决志祷告起于 20 世纪初，主要因葛培理而普及", en: "The prayer began in the early 20th century and Billy Graham did most to popularize it" }
+  - label: { zh: "2012 年关于决志祷告的决议（美南浸信会）", en: "2012 resolution on the sinner’s prayer (Southern Baptist Convention)" }
+    url: "https://www.sbc.net/resource-library/resolutions/an-affirmation-of-a-sinners-prayer-as-a-biblical-expression-of-repentance-and-faith/"
+    kind: primary
+    supports: { zh: "决议肯定什么，提醒什么", en: "What the resolution affirms and warns against" }
+  - label: { zh: "《浸信会信仰与信息》（2000 年）", en: "The Baptist Faith and Message (2000)" }
+    url: "https://bfm.sbc.net/bfm2000/"
+    kind: primary
+    supports: { zh: "浸信会看洗礼是信徒受浸，是顺服的行动", en: "Baptists see baptism as the immersion of a believer and an act of obedience" }
+  - label: { zh: "《天主教教理》1229-1245 条：圣洗圣事怎样举行", en: "Catechism of the Catholic Church 1229-1245: how baptism is celebrated" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/iii_how_is_the_sacrament_of_baptism_celebrated.html"
+    kind: primary
+    supports: { zh: "成人先慕道，再在一次礼仪里领受洗礼、坚振和圣体", en: "Adults are first catechumens, then receive baptism, confirmation, and the Eucharist in one celebration" }
+  - label: { zh: "《天主教教理》1262-1266 条：洗礼的恩典", en: "Catechism of the Catholic Church 1262-1266: the grace of baptism" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/vii_the_grace_of_baptism.html"
+    kind: primary
+    supports: { zh: "天主教教导神借洗礼赦罪、赐新生命", en: "The Catholic Church teaches that sin is forgiven and new life given in baptism" }
+  - label: { zh: "成为天主教徒（纽约总教区）", en: "Becoming Catholic (Archdiocese of New York)" }
+    url: "https://www.archny.org/becoming-catholic"
+    supports: { zh: "成人在复活节前夕领受三件圣事", en: "Adults receive the three sacraments at the Easter Vigil" }
+  - label: { zh: "《奥格斯堡信条》第九条：论洗礼", en: "Augsburg Confession, Article IX: Of Baptism" }
+    url: "https://bookofconcord.org/augsburg-confession/article-ix/"
+    kind: primary
+    supports: { zh: "信义宗认为神借洗礼赐下恩典，也给儿童施洗", en: "Lutherans hold that God’s grace is offered through baptism, and they baptize children" }
   - label: { zh: "洗礼（美国东正教会）", en: "Baptism (Orthodox Church in America)" }
     url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/baptism"
+  - label: { zh: "信经：圣事（美国东正教会）", en: "The Symbol of Faith: Sacraments (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/sacraments"
+    supports: { zh: "东正教相信人在洗礼里罪得赦免，与基督同死，得新生命", en: "The Orthodox believe that in baptism sins are forgiven and a person dies with Christ and receives new life" }
+  - label: { zh: "接纳归信者的指引（美国东正教会《圣职人员指引》，1998 年，圣斯皮里东主教座堂网站）", en: "Guidelines for Reception of Converts (Orthodox Church in America, Guidelines for Clergy, 1998, St. Spiridon Cathedral)" }
+    url: "https://saintspiridon.org/?p=283"
+    kind: primary
+    supports: { zh: "成人受洗以前要先慕道学习", en: "Adults receive instruction before baptism" }
+  - label: { zh: "圣事（圣索菲亚希腊东正教主教座堂，华盛顿）", en: "The Sacraments (Saint Sophia Greek Orthodox Cathedral, Washington, DC)" }
+    url: "https://www.saintsophiadc.org/our-faith/the-sacraments"
+    supports: { zh: "婴孩和成人都可以受洗，受洗后随即傅圣油、领圣餐", en: "Infants and adults are baptized, and chrismation and Communion follow" }
+  - label: { zh: "傅圣油（美国东正教会）", en: "Chrismation (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/chrismation"
+    supports: { zh: "受洗后随即领受傅圣油和圣餐", en: "Chrismation and Communion follow at once after baptism" }
+  - label: { zh: "敬拜、信念与做法（救世军澳大利亚）", en: "Worship, beliefs and practices (The Salvation Army, Australia)" }
+    url: "https://www.salvationarmy.org.au/archive/our-story/salvos-101/worship-beliefs-and-practices"
+    supports: { zh: "救世军不举行洗礼和圣餐，并说明怎样成为成员", en: "The Salvation Army does not observe baptism or Communion, and how a person becomes a member" }
+  - label: { zh: "我们的信仰（救世军印度）", en: "Our Beliefs (The Salvation Army, India)" }
+    url: "https://www.salvationarmy.org/india/ourbeliefs"
+    supports: { zh: "救世军认为领受恩典不一定要有外在的礼仪", en: "The Salvation Army holds that grace does not depend on an outward ceremony" }
+  - label: { zh: "基督的教会是谁？他们信什么？（Batsell Barrett Baxter）", en: "Who are the churches of Christ and what do they believe in? (Batsell Barrett Baxter)" }
+    url: "https://sermonindex.net/books/baxter-batsell-barrett-collected-works/5"
+    supports: { zh: "这个教会自己的作者说明：信的人受浸，使罪得赦", en: "An author from these churches explains that believers are immersed for the remission of sins" }
+  - label: { zh: "基督教会（EBSCO Research Starters）", en: "Churches of Christ (EBSCO Research Starters)" }
+    url: "https://www.ebsco.com/research-starters/religion-and-philosophy/churches-christ"
+    kind: reference
+    supports: { zh: "源于恢复运动，相信洗礼带来赦罪", en: "Their origin in the Restoration Movement, and their belief that baptism brings forgiveness" }
   - label: { zh: "基督教会（Churches of Christ）十件事（Christianity.com）", en: "Churches of Christ: 10 things to know (Christianity.com)" }
     url: "https://www.christianity.com/church/denominations/churches-of-christ-10-things-to-know-about-their-history-and-beliefs.html"
 ---
@@ -90,21 +144,21 @@ These accounts share a common core. A person sees the need for God, turns to Jes
 人怎样“正式”成为基督徒，各教会的做法和理解不一样。<br>
 Churches differ in practice and understanding on how a person “formally” becomes a Christian.
 
-- **福音派和很多华人教会**：常常邀请人做“决志祷告”，用自己的话向神认罪，接受耶稣作救主和生命的主，然后在教会里学习，再受洗。这种祷告的固定说法圣经里没有，它是 19 世纪宣教运动中逐渐形成的，20 世纪的布道会使它广为流传。一些福音派牧者批评说，有人以为念过一次祷告就“保险”了，却并没有悔改。2012 年美南浸信会通过决议，肯定这种祷告可以是悔改和信心在圣经上的表达。<br>
-  **Evangelical and many Chinese churches**: They often invite a person to pray a “prayer of commitment,” confessing sin to God in their own words and receiving Jesus as Saviour and Lord, then to learn in the church and be baptized. No fixed form of this prayer appears in the Bible. It took shape in the 19th-century missionary movement and spread widely through 20th-century evangelistic campaigns. Some evangelical pastors criticise it, saying that some people think one recited prayer has made them safe without real repentance. In 2012 the Southern Baptist Convention adopted a resolution affirming such a prayer as a biblical expression of repentance and faith.
+- **福音派和很多华人教会**：常常邀请人做“决志祷告”，用自己的话向神认罪，接受耶稣作救主和生命的主，然后在教会里学习，再受洗。这种祷告的固定说法圣经里没有，研究者认为它形成于 19 世纪到 20 世纪初。20 世纪中期以后，葛培理的布道会和小册子《属灵四律》使它广为流传。一些福音派牧者批评说，有人以为念过一次祷告就“保险”了，却并没有悔改。2012 年美南浸信会通过决议，肯定这种祷告合乎圣经，可以表达悔改和信心，也提醒说，光念祷告文不能使人得救。<br>
+  **Evangelical and many Chinese churches**: They often invite a person to pray a “prayer of commitment,” confessing sin to God in their own words and receiving Jesus as Saviour and Lord, then to learn in the church and be baptized. No fixed form of this prayer appears in the Bible. Researchers place its origin between the 19th and the early 20th century. From the middle of the 20th century, Billy Graham's evangelistic campaigns and the booklet The Four Spiritual Laws spread it widely. Some evangelical pastors criticise it, saying that some people think one recited prayer has made them safe without real repentance. In 2012 the Southern Baptist Convention adopted a resolution affirming such a prayer as a biblical expression of repentance and faith, and warning that merely reciting it does not save.
 - **浸信会和多数独立教会**：信的人受浸，作为公开见证。洗礼是顺服的行动，人在受洗以前已经因信得救。<br>
   **Baptist and most independent churches**: Believers are baptized by immersion as a public testimony. Baptism is an act of obedience, and a person is already saved by faith before being baptized.
-- **天主教**：成人通过“成人入门圣事礼”加入教会，先慕道学习，一般在复活节前夕同时领受洗礼、坚振和圣体。天主教教导神借着洗礼赦免罪、赐下新生命。<br>
-  **Catholic**: Adults enter the church through the Order of Christian Initiation of Adults. They first study as catechumens and usually receive baptism, confirmation, and the Eucharist together at the Easter Vigil. The Catholic Church teaches that God forgives sin and gives new life through baptism.
-- **东正教**：慕道学习以后，三次浸入水中受洗，随即领受傅圣油（坚振）和圣餐。同样相信洗礼是神施恩的圣事。<br>
-  **Orthodox**: After a period of instruction, a person is baptized by threefold immersion and then receives chrismation and Holy Communion. The Orthodox likewise hold that baptism is a sacrament through which God gives grace.
+- **天主教**：没有受过洗的成人通过“成人入门圣事礼”加入教会，先慕道学习，一般在复活节前夕同时领受洗礼、坚振和圣体。天主教教导神借着洗礼赦免罪、赐下新生命。<br>
+  **Catholic**: Adults who have not been baptized enter the church through the Order of Christian Initiation of Adults. They first study as catechumens and usually receive baptism, confirmation, and the Eucharist together at the Easter Vigil. The Catholic Church teaches that God forgives sin and gives new life through baptism.
+- **东正教**：给婴孩和成人施洗。成人先慕道学习。受洗的人三次浸入水中，随即领受傅圣油（坚振）和圣餐。东正教相信，人在洗礼里罪得赦免，与基督同死，重生得新生命。<br>
+  **Orthodox**: Infants and adults are baptized. Adults first receive instruction. Baptism is by threefold immersion, followed at once by chrismation and Holy Communion. The Orthodox believe that in baptism sins are forgiven, and a person dies with Christ and is born to new life.
 - **信义宗、圣公会和改革宗**：给成人和婴孩施洗，认为洗礼是神的应许的记号和印证。信义宗特别强调神在洗礼里实际赐下赦罪的恩典。<br>
   **Lutheran, Anglican, and Reformed**: These churches baptize adults and infants and regard baptism as a sign and seal of God's promise. Lutherans stress that in baptism God really gives the grace of forgiveness.
 - **基督教会（Churches of Christ）**：源于 19 世纪美国的“恢复运动”，认为信的人必须受浸，罪才得赦（徒 2:38；22:16）。<br>
   **Churches of Christ**: Arising from the 19th-century American Restoration Movement, these churches hold that believers must be immersed for their sins to be forgiven (Acts 2:38; 22:16).
 
-各传统都同意：人得救是因为神的恩典，借着信基督，信的人要受洗，并且在教会里继续跟随基督。<br>
-All traditions agree that a person is saved by God's grace through faith in Christ, that believers are to be baptized, and that they go on following Christ in the church.
+上面这些传统都同意：人得救是因为神的恩典，借着信基督，信的人要受洗，并且在教会里继续跟随基督。也有基督徒团体不用水礼接纳成员，例如救世军。他们认为，人不经过外在的礼仪也能领受神的恩典。<br>
+The traditions described above agree that a person is saved by God's grace through faith in Christ, that believers are to be baptized, and that they go on following Christ in the church. Some Christian groups, such as the Salvation Army, do not use water baptism to receive members. They hold that a person can receive God's grace without an outward ceremony.
 
 ## 说不清是哪一天 | When you cannot name the day
 

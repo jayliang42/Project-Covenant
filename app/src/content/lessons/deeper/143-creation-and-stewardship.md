@@ -32,7 +32,7 @@ check:
       - { zh: "采集果子，享受安息", en: "To gather fruit and rest" }
       - { zh: "修理，看守", en: "To cultivate and keep it" }
     answer: 2
-    explain: { zh: "“耶和华神将那人安置在伊甸园，使他修理，看守”（创 2:15）。治理全地（创 1:28）的意思，从这里可以看出：像园丁一样耕种和保护。", en: "“Yahweh God took the man, and put him into the garden of Eden to cultivate and keep it” (Genesis 2:15). Dominion (Genesis 1:28) means tending and guarding like a gardener." }
+    explain: { zh: "“耶和华神将那人安置在伊甸园，使他修理，看守”（创 2:15）。很多基督徒由此理解治理全地（创 1:28）的意思：像园丁一样耕种和保护。", en: "“Yahweh God took the man, and put him into the garden of Eden to cultivate and keep it” (Genesis 2:15). Many Christians read dominion (Genesis 1:28) in this light, as tending and guarding like a gardener." }
   - q: { zh: "出埃及记 23:12 说第七日安息，是为了谁？", en: "According to Exodus 23:12, who was the seventh-day rest for?" }
     options:
       - { zh: "也为了牛驴、婢女的儿子和寄居的", en: "Also for animals, servants and foreigners" }
@@ -67,8 +67,8 @@ What “dominion” means has been understood in different ways. In a 1966 lectu
 
 ## 律法里的顾惜 | Care within the law
 
-律法里有不少照顾动物和土地的规定。“六日你要做工，第七日要安息，使牛、驴可以歇息”（出 23:12）。“牛在场上踹谷的时候，不可笼住牠的嘴”（申 25:4）。遇见鸟窝，“总要放母，只可取雏”（申 22:7）。第七年，“地要守圣安息……不可耕种田地”（利 25:4）。箴言说：“义人顾惜他牲畜的命”（箴 12:10）。<br>
-The law contains many provisions for animals and land. “Six days you shall do your work, and on the seventh day you shall rest, that your ox and your donkey may have rest” (Exodus 23:12). “You shall not muzzle the ox when he treads out the grain” (Deuteronomy 25:4). On finding a bird's nest, “You shall surely let the hen go, but the young you may take for yourself” (Deuteronomy 22:7). In the seventh year “there shall be a Sabbath of solemn rest for the land ... You shall not sow your field” (Leviticus 25:4). Proverbs says, “A righteous man respects the life of his animal” (Proverbs 12:10).
+律法里有不少照顾动物和土地的规定。“六日你要做工，第七日要安息，使牛、驴可以歇息，并使你婢女的儿子和寄居的都可以舒畅”（出 23:12）。“牛在场上踹谷的时候，不可笼住牠的嘴”（申 25:4）。遇见鸟窝，“总要放母，只可取雏”（申 22:7）。第七年，“地要守圣安息……不可耕种田地”（利 25:4）。箴言说：“义人顾惜他牲畜的命”（箴 12:10）。<br>
+The law contains many provisions for animals and land. “Six days you shall do your work, and on the seventh day you shall rest, that your ox and your donkey may have rest, and the son of your servant, and the alien may be refreshed” (Exodus 23:12). “You shall not muzzle the ox when he treads out the grain” (Deuteronomy 25:4). On finding a bird's nest, “You shall surely let the hen go, but the young you may take for yourself” (Deuteronomy 22:7). In the seventh year “there shall be a Sabbath of solemn rest for the land ... You shall not sow your field” (Leviticus 25:4). Proverbs says, “A righteous man respects the life of his animal” (Proverbs 12:10).
 
 ## 神顾念他所造的 | God cares for what he made
 

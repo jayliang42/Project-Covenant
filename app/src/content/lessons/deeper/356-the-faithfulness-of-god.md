@@ -24,7 +24,7 @@ scripture:
       en: "If we are faithless, he remains faithful; for he can’t deny himself.”"
 reflect:
   - { zh: "回头看你的生命，神在哪些地方向你显出了他的信实？", en: "Looking back on your life, where has God shown you his faithfulness?" }
-  - { zh: "“我们纵然失信，他仍是可信的。”当你觉得自己失败的时候，这句话怎样安慰你？", en: "“If we are faithless, he remains faithful.” When you feel you have failed, how does this comfort you?" }
+  - { zh: "“我们纵然失信，他仍是可信的。”你读到这句话，感到的是安慰、提醒，还是两样都有？为什么？", en: "“If we are faithless, he remains faithful.” Do you hear comfort in this, a warning, or both? Why?" }
 check:
   - q: { zh: "约书亚记 21:45 怎样总结耶和华的应许？", en: "How does Joshua 21:45 sum up Yahweh's promises?" }
     options:
@@ -40,6 +40,15 @@ check:
       - { zh: "要我们先补偿够了才赦免", en: "He forgives once we have made amends" }
     answer: 1
     explain: { zh: "约翰一书 1:9 说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。”赦免的根据是神的信实和公义。", en: "1 John 1:9: “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness.” Forgiveness rests on God's faithfulness and righteousness." }
+sources:
+  - label: { zh: "《改革宗研读本圣经》提摩太后书 2:13 注释", en: "Reformation Study Bible, note on 2 Timothy 2:13" }
+    url: "https://biblegateway.com/resources/reformation-study-bible/2Tim.2.13"
+    kind: reference
+    supports: { zh: "读作安慰：得救最终靠基督的信实", en: "Read as assurance: salvation rests in the end on Christ's faithfulness" }
+  - label: { zh: "提摩太后书 2:13 的多家注释（Bible Hub）", en: "Commentaries on 2 Timothy 2:13 (Bible Hub)" }
+    url: "https://biblehub.com/commentaries/2_timothy/2-13.htm"
+    kind: reference
+    supports: { zh: "有的读作应许，有的（如 Barnes、Ellicott 编的注释）读作警告", en: "Some read a promise; others, such as Barnes and the commentary edited by Ellicott, read a warning" }
 ---
 
 ## 信实的神 | The faithful God
@@ -54,13 +63,13 @@ Balaam said, “God is not a man, that he should lie, nor a son of man, that he 
 
 ## 我们失信，他仍可信 | When we are faithless, he remains faithful
 
-神的信实不靠我们的表现。保罗说：“我们纵然失信，他仍是可信的，因为他不能背乎自己。”（提后 2:13）。约翰说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。”（约壹 1:9）。神赦免认罪的人，因为他向他的应许是信实的。“已经认罪了，心里还是不安的时候”一课讲到这一点。<br>
-God's faithfulness does not depend on our performance. Paul says, “If we are faithless, he remains faithful; for he can’t deny himself” (2 Timothy 2:13). John says, “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:9). God forgives those who confess because he is faithful to his promise. The lesson on still feeling uneasy after confessing discusses this.
+神的信实不靠我们的表现。保罗说：“我们纵然失信，他仍是可信的，因为他不能背乎自己。”（提后 2:13）。前一节也有警告：“我们若不认他，他也必不认我们”（提后 2:12）。对这两节怎样连在一起，基督徒有不同的理解。有人把第 13 节读作安慰：我们得救最终靠基督的信实，改革宗的研读本圣经就这样解释。也有人把它读作警告：神说过的话都算数，第 12 节的警告也一样。两种读法都认为，神不会违背自己说过的话。约翰说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。”（约壹 1:9）。神赦免认罪的人，因为他向他的应许是信实的。“已经认罪了，心里还是不安的时候”一课讲到这一点。<br>
+God's faithfulness does not depend on our performance. Paul says, “If we are faithless, he remains faithful; for he can’t deny himself” (2 Timothy 2:13). The verse before it gives a warning: “If we deny him, he also will deny us” (2 Timothy 2:12). Christians understand differently how the two verses fit together. Some read verse 13 as comfort: our salvation rests in the end on Christ's faithfulness, as the Reformation Study Bible explains it. Others read it as a warning: God stands by everything he has said, including the warning in verse 12. Both readings agree that God does not go back on his word. John says, “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:9). God forgives those who confess because he is faithful to his promise. The lesson on still feeling uneasy after confessing discusses this.
 
 ## 在试探中 | In temptation
 
 保罗说：“你们所遇见的试探，无非是人所能受的。神是信实的，必不叫你们受试探过于所能受的；在受试探的时候，总要给你们开一条出路，叫你们能忍受得住。”（林前 10:13）。试探来的时候，我们可以倚靠神的信实，寻找他开的出路。“有疑惑、受试探的时候”一课讲了怎样面对试探。<br>
-Paul says that no temptation has seized us except what is common to humanity, and “God is faithful”: he will provide a way of escape so that we can endure it (1 Corinthians 10:13). When temptation comes, we can rely on God's faithfulness and look for the way out he provides. The lesson on doubt and temptation discusses how to face temptation.
+Paul says, “No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it” (1 Corinthians 10:13). When temptation comes, we can rely on God's faithfulness and look for the way out he provides. The lesson on doubt and temptation discusses how to face temptation.
 
 ## 他必成就 | He will do it
 

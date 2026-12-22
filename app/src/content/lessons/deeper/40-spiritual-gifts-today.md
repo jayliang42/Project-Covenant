@@ -56,6 +56,30 @@ sources:
     url: "https://www.creeds.net/Misc/AOGtruths.pdf"
   - label: { zh: "延续论和停止论：访问 Wayne Grudem（Challies）", en: "Continuationism and Cessationism: An Interview with Dr. Wayne Grudem (Challies)" }
     url: "https://www.challies.com/interviews/continuationism-and-cessationism-an-interview-with-dr-wayne-grudem/"
+  - label: { zh: "《天主教教理》799–801：神恩（美国天主教主教团）", en: "Catechism of the Catholic Church 799–801: Charisms (United States Conference of Catholic Bishops)" }
+    url: "https://www.usccb.org/sites/default/files/flipbooks/catechism/214/index.html"
+    kind: primary
+    supports: { zh: "平常的和特别的神恩都为造就教会，由牧者分辨", en: "Charisms, simple or extraordinary, build up the Church and are discerned by its shepherds" }
+  - label: { zh: "圣灵（一）：Michael Harper 神父的讲座（剑桥东正教研究所，2010）", en: "The Holy Spirit 1: talk by Fr Michael Harper (Institute for Orthodox Christian Studies, Cambridge, 2010)" }
+    url: "https://www.iocs.cam.ac.uk/wp-content/uploads/Talk-6_The-Holy-Spirit.pdf"
+    kind: reference
+    supports: { zh: "圣灵的恩赐在东正教会里一直都有；圣徒生平记载医病和神迹；说方言很少见", en: "The gifts have always had a place in the Orthodox Church; saints' lives record healing and miracles; tongues seem to have been rare" }
+  - label: { zh: "灵恩恩赐（《圣安德鲁斯神学百科全书》）", en: "Charismatic Gifts (St Andrews Encyclopaedia of Theology)" }
+    url: "https://www.saet.ac.uk/Christianity/CharismaticGifts"
+    kind: reference
+    supports: { zh: "第 7.2 节：东正教历来接受灵恩恩赐，说方言是例外", en: "Section 7.2: Orthodoxy has historically accepted the charismatic gifts, with tongues as the exception" }
+  - label: { zh: "东正教会和说方言的恩赐（圣安得烈希腊正教堂，印第安纳州）", en: "The Orthodox Church and the Gift of Tongues (St. Andrew Greek Orthodox Church, Indiana)" }
+    url: "https://saintandrewgoc.org/blog/2014/6/20/the-orthodox-church-and-the-gift-of-tongues.html"
+    kind: reference
+    supports: { zh: "医病、预言等恩赐在每一代的圣徒中都有", en: "Gifts such as healing and prophecy are present among the saints in every generation" }
+  - label: { zh: "康普顿：《哥林多前书 13:8-13 与神迹性恩赐的停止》（底特律浸信会神学院）", en: "R. Bruce Compton, 1 Corinthians 13:8-13 and the Cessation of Miraculous Gifts (Detroit Baptist Theological Seminary)" }
+    url: "https://dbts.edu/wp-content/uploads/2025/10/1-Corinthians-13-8-13-and-the-Cessation-of-Miraculous-Gifts-Compton.pdf"
+    kind: reference
+    supports: { zh: "停止论和延续论的学者怎样解释林前 13:10“那完全的”", en: "How cessationist and continuationist scholars read “that which is complete” in 1 Corinthians 13:10" }
+  - label: { zh: "“那完全的来到”是什么意思？（Blue Letter Bible）", en: "What Does Paul Mean by “When the Perfect Has Come”? (Blue Letter Bible)" }
+    url: "https://www.blueletterbible.org/Comm/stewart_don/faq/speaking-in-tongues/05-what-does-paul-mean-by-when-the-perfect-has-come-the-imperfect-will-be-done-away.cfm"
+    kind: reference
+    supports: { zh: "对林前 13:10 的几种解释，包括正典完成和基督再来", en: "The main readings of 1 Corinthians 13:10, including the completed canon and Christ's return" }
 ---
 
 ## 新约里的恩赐 | The gifts in the New Testament
@@ -63,8 +87,8 @@ sources:
 保罗在林前 12–14 章、罗马书 12 章和以弗所书 4 章列了许多恩赐，有教导、劝勉、帮助、治理、施舍，也有说方言、翻方言、预言、医病和行异能。他说：“圣灵显在各人身上，是叫人得益处”（林前 12:7），又说：“你们要追求爱，也要切慕属灵的恩赐”（林前 14:1）。<br>
 In 1 Corinthians 12–14, Romans 12, and Ephesians 4, Paul lists many gifts: teaching, encouraging, helping, leading, and giving, as well as tongues, interpretation, prophecy, healing, and miracles. He says, “to each one is given the manifestation of the Spirit for the profit of all” (1 Corinthians 12:7), and “Follow after love and earnestly desire spiritual gifts” (1 Corinthians 14:1).
 
-教导、帮助这类恩赐今天继续，这一点没有争议。争议在于方言、预言、医病这些带神迹性质的恩赐。<br>
-No one disputes that gifts such as teaching and helping continue today. The debate concerns the gifts of a miraculous kind: tongues, prophecy, and healing.
+教导、帮助这类恩赐今天继续，这一点没有争议。争议在于方言、预言、医病这些带神迹性质的恩赐。本课介绍的是新教内部的讨论。天主教教导，圣灵今天仍赐下平常的和特别的神恩，由教会的牧者分辨；东正教作者说，医病和神迹等恩赐在教会里一直都有，圣徒的生平里有这样的记载，说方言则很少见。<br>
+No one disputes that gifts such as teaching and helping continue today. The debate concerns the gifts of a miraculous kind: tongues, prophecy, and healing. This lesson describes a discussion among Protestants. Catholics teach that the Spirit still gives both simple and extraordinary charisms, which the Church's pastors discern, and Orthodox writers say that gifts such as healing and miracles have always had a place in the Church, as the lives of the saints record, while speaking in tongues has been rare.
 
 ## 停止论 | Cessationism
 
@@ -106,13 +130,13 @@ The Assemblies of God Statement of Fundamental Truths says that all believers ar
 还有很多福音派信徒处在中间，叫作“开放但谨慎”：不排除这些恩赐今天存在，同时对很多自称的神迹和预言保持警惕。有作者认为美国多数福音派信徒其实是这个立场。<br>
 Many evangelicals sit in between, in a position called “open but cautious”: they do not rule out these gifts today, and they are wary of many claimed miracles and prophecies. One writer suggests that most American evangelicals in fact hold this position.
 
-## 各方都同意的地方 | What all sides agree on
+## 这几种新教立场都同意的地方 | What these Protestant positions agree on
 
 - 恩赐是圣灵白白给的，不能证明一个人比别人属灵（林前 12:11）。<br>
   Gifts are given freely by the Spirit and do not prove that one person is more spiritual than another (1 Corinthians 12:11).
 - 爱比恩赐更重要（林前 13 章）。<br>
   Love matters more than gifts (1 Corinthians 13).
-- 任何“启示”都要用圣经来察验：“不要消灭圣灵的感动；不要藐视先知的讲论。但要凡事察验；善美的要持守”（帖前 5:19-21）。<br>
-  Any “revelation” must be tested by Scripture: “Don't quench the Spirit. Don't despise prophecies. Test all things, and hold firmly that which is good” (1 Thessalonians 5:19-21).
+- 任何“启示”都要察验。保罗说：“不要藐视先知的讲论。但要凡事察验；善美的要持守”（帖前 5:20-21）。这几种立场都以圣经为标准。<br>
+  Any “revelation” must be tested. Paul says, “Don't despise prophecies. Test all things, and hold firmly that which is good” (1 Thessalonians 5:20-21). All these positions take Scripture as the standard.
 - 聚会要“规规矩矩地按着次序行”（林前 14:40）。<br>
   Worship is to be done “decently and in order” (1 Corinthians 14:40).

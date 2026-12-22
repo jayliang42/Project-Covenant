@@ -46,14 +46,30 @@ check:
     answer: 1
     explain: { zh: "这是信义宗的立场，大多数新教教会也持类似的看法。", en: "This is the Lutheran position, and most Protestant churches hold a similar view." }
 sources:
-  - label: { zh: "第二次尼西亚会议（大英百科）", en: "Second Council of Nicaea (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/event/Second-Council-of-Nicaea-787"
+  - label: { zh: "第二次尼西亚会议文献（787 年，英译，New Advent）", en: "Second Council of Nicaea, 787: documents (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/3819.htm"
+    kind: primary
+    supports: { zh: "会议的决定：圣像应受尊敬，朝拜只归给神；对圣像的尊敬归给所代表的那一位", en: "The decree: images receive reverence, adoration belongs to God alone, and honour passes to the one represented" }
+  - label: { zh: "大马士革的约翰：为圣像辩护（英译）", en: "John of Damascus, defence of holy images (English translation)" }
+    url: "https://pages.uoregon.edu/sshoemak/324/texts/icons/icons1.htm"
+    kind: primary
+    supports: { zh: "他画的是神看得见的肉身；朝拜和尊敬的分别", en: "He paints God's visible flesh; adoration and honour are different" }
+  - label: { zh: "圣像破坏运动（《天主教百科全书》，New Advent）", en: "Iconoclasm (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/07620a.htm"
+    kind: reference
+    supports: { zh: "利奥三世 726 年的命令；787 年的会议；大斋期第一个主日的庆祝", en: "Leo III's edict of 726; the council of 787; the feast on the first Sunday of Lent" }
   - label: { zh: "《天主教教理》第 956 条：诸圣相通（梵蒂冈）", en: "Catechism of the Catholic Church 956: The Communion of Saints (Vatican)" }
     url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_5_the_communion_of_saints.html"
   - label: { zh: "《奥格斯堡信条》第 21 条：论敬拜圣徒", en: "Augsburg Confession, Article XXI: Of the Worship of Saints" }
     url: "https://bookofconcord.org/augsburg-confession/article-xxi/"
-  - label: { zh: "圣像（OrthodoxWiki）", en: "Icon (OrthodoxWiki)" }
-    url: "https://orthodoxwiki.org/Icon"
+  - label: { zh: "正统信仰主日（美国东正教会）", en: "Sunday of Orthodoxy (Orthodox Church in America)" }
+    url: "https://oca.org/saints/lives/2018/02/25/10-1st-sunday-of-great-lent-sunday-of-orthodoxy"
+    kind: primary
+    supports: { zh: "纪念恢复圣像；尊敬圣像，只敬拜三一神", en: "Commemorates the restoration of icons; icons are honoured and only the Triune God is worshipped" }
+  - label: { zh: "圣像（美国东正教会）", en: "Icons (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/icons"
+    kind: primary
+    supports: { zh: "圣像和道成肉身的关系", en: "Icons and the incarnation" }
 ---
 
 ## 大家都同意的地方 | What all agree on
@@ -81,16 +97,16 @@ Catholics and Orthodox respond that asking the saints to intercede is like askin
 
 ## 圣像 | Icons and images
 
-8 世纪，拜占庭皇帝利奥三世在 726 年下令反对圣像，引起了长时间的“圣像破坏之争”。787 年的第二次尼西亚会议认为，圣像应当受到“尊敬和敬礼”，但“朝拜”只归给神。东正教每年在大斋期的第一个主日庆祝“正统信仰主日”，纪念恢复对圣像的敬礼。<br>
-In 726 the Byzantine emperor Leo III issued a decree against icons, setting off the long Iconoclastic Controversy. The Second Council of Nicaea in 787 held that icons merit “reverence and veneration but not adoration, which is reserved for God.” Each year, on the first Sunday of Great Lent, the Orthodox Church celebrates the Sunday of Orthodoxy, commemorating the restoration of the veneration of icons.
+726 年，拜占庭皇帝利奥三世下令反对圣像，引起了长时间的“圣像破坏之争”。787 年的第二次尼西亚会议说，圣像应当受到尊敬，“朝拜”只归给神。东正教每年在大斋期的第一个主日庆祝“正统信仰主日”，纪念恢复对圣像的敬礼。<br>
+In 726 the Byzantine emperor Leo III issued a decree against icons, setting off the long Iconoclastic Controversy. The Second Council of Nicaea in 787 said that images should receive “honourable reverence,” and that adoration belongs to God alone. Each year, on the first Sunday of Great Lent, the Orthodox Church celebrates the Sunday of Orthodoxy, commemorating the restoration of the veneration of icons.
 
-支持圣像的一方常说：神的儿子成了肉身，是“那不能看见之神的像”（西 1:15），所以可以画出基督；对圣像的尊敬归给它所代表的那一位。<br>
-Supporters of icons often argue that since the Son of God became flesh and is “the image of the invisible God” (Colossians 1:15), Christ can be depicted, and the honour given to an icon passes to the one it represents.
+支持圣像的一方说：神的儿子成了肉身，是“那不能看见之神的像”（西 1:15），所以可以画出基督。大马士革的约翰在 8 世纪写道，他画的是神看得见的肉身，没有画看不见的神性。第二次尼西亚会议也说，对圣像的尊敬归给它所代表的那一位。<br>
+Supporters of icons say that Christ can be depicted, since the Son of God became flesh and is “the image of the invisible God” (Colossians 1:15). John of Damascus wrote in the eighth century that he painted God's visible flesh and made no image of the invisible Godhead. The Second Council of Nicaea also said that the honour given to an image passes to the one it represents.
 
 新教内部看法也不一样。信义宗和圣公会通常保留十字架、彩色玻璃和图画，但不向它们祈求。改革宗传统按十诫的第二条“不可为自己雕刻偶像……不可跪拜那些像”（出 20:4-5），很多教会在敬拜的地方不放画像，有的连十字架也不放。<br>
 Protestants differ among themselves. Lutherans and Anglicans usually keep crosses, stained glass, and pictures, but do not pray to them. The Reformed tradition, following the second commandment, “You shall not make for yourselves an idol, nor any image... you shall not bow yourself down to them” (Exodus 20:4-5), often keeps images out of places of worship, and some churches have no cross either.
 
 ## 彼此尊重 | Mutual respect
 
-在这些事上各传统的立场差别很大，也都有自己的经文和历史理由。了解别人的理由，同时可以保留自己的立场。这样做能避免误会，例如以为天主教徒“拜马利亚像”就是把她当神，或者以为新教徒不尊重历代的圣徒。<br>
+在这些事上各传统的立场差别很大，也都有自己的经文和历史理由。了解别人的理由，同时可以保留自己的立场。这样做能避免误会，例如以为天主教徒在马利亚像前跪下，就是把她当神，或者以为新教徒不尊重历代的圣徒。<br>
 The traditions differ widely on these matters, and each has its own biblical and historical reasons. One can understand others' reasons and keep one's own position. Understanding them can prevent misunderstandings, such as assuming that Catholics who kneel before an image of Mary treat her as God, or that Protestants have no respect for the saints of past ages.

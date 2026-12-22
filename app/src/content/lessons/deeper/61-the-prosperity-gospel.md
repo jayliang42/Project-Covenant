@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "财富总是赐福，贫穷总是咒诅", en: "Wealth is always blessing, poverty always curse" }
       - { zh: "神的赐福也包括物质的福祉", en: "God's blessing includes material well-being" }
-      - { zh: "人应当勤劳工作养活自己", en: "People should work diligently" }
+      - { zh: "人应当勤劳工作", en: "People should work diligently" }
     answer: 0
     explain: { zh: "声明肯定神的赐福可以包括健康和物质的福祉，也肯定勤劳；但拒绝把神的能力当成可以用话语、行为或仪式操纵的东西，也拒绝用“奉献金钱”取代悔改和信靠的呼召。", en: "The statement affirms that God's blessing can include health and material welfare, and affirms hard work; but it rejects treating God's power as something to be manipulated by words, actions, or rituals, and rejects replacing the call to repentance and faith with a call to give money." }
   - q: { zh: "希伯来书 11 章怎样描写一些有信心的人？", en: "How does Hebrews 11 describe some people of faith?" }
@@ -46,8 +46,22 @@ check:
     answer: 1
     explain: { zh: "信心和贫穷、受苦可以同时存在。这和“信心够大就一定富足健康”的说法不合。", en: "Faith can coexist with poverty and suffering. This does not fit the claim that enough faith always brings wealth and health." }
 sources:
-  - label: { zh: "成功神学（大英百科）", en: "Prosperity gospel (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/prosperity-gospel"
+  - label: { zh: "信心话语运动（《当代美国宗教》，Encyclopedia.com）", en: "Word of Faith Movement (Contemporary American Religion, Encyclopedia.com)" }
+    url: "https://encyclopedia.com/religion/legal-and-political-magazines/word-faith-movement"
+    kind: reference
+    supports: { zh: "肯扬、哈金、积极宣告，以及关于新思想运动影响的争论", en: "Kenyon, Hagin, positive confession, and the debate about New Thought" }
+  - label: { zh: "奥若·罗伯茨（Encyclopedia.com）", en: "Roberts, Oral (Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/roberts-oral"
+    kind: reference
+    supports: { zh: "“种子信心”的教导", en: "The teaching of “seed faith”" }
+  - label: { zh: "成功神学（芝加哥大学神学院 Sightings，2018）", en: "The Prosperity (Anti-)Gospel (Sightings, University of Chicago Divinity School, 2018)" }
+    url: "https://divinity.uchicago.edu/sightings/articles/prosperity-anti-gospel"
+    kind: reference
+    supports: { zh: "《公教文明》文章的内容，以及传到非洲、亚洲和拉丁美洲", en: "The La Civiltà Cattolica article, and the spread to Africa, Asia, and Latin America" }
+  - label: { zh: "梵蒂冈审阅的期刊批评成功神学（Religion News Service，2018）", en: "Vatican-reviewed journal on the prosperity gospel (Religion News Service, 2018)" }
+    url: "https://religionnews.com/2018/07/18/vatican-okd-journal-strikes-out-again-at-us-evangelicals/"
+    kind: reference
+    supports: { zh: "两位作者的身份、起源于美国、对穷人的伤害", en: "The two authors, the American origin, and the harm to the poor" }
   - label: { zh: "洛桑神学工作组关于成功神学的声明（Christianity Today，2009）", en: "Lausanne Theology Working Group statement on the prosperity gospel (Christianity Today, 2009)" }
     url: "https://www.christianitytoday.com/ct/2009/decemberweb-only/gc-prosperitystatement.html"
   - label: { zh: "灵与能：十国五旬节派调查（皮尤研究中心，2006）", en: "Spirit and Power: A 10-Country Survey of Pentecostals (Pew Research Center, 2006)" }
@@ -56,13 +70,13 @@ sources:
 
 ## 什么是成功神学 | What the prosperity gospel is
 
-按大英百科的介绍，成功神学是一种新教的教导，认为信心通过积极的思想、积极的言语和向教会奉献表现出来，就会给信徒带来健康、财富和快乐；疾病和贫穷被看作咒诅，可以靠着信靠耶稣打破。它也被称为“健康财富福音”。<br>
-According to Britannica, the prosperity gospel is a Protestant teaching that faith, expressed through positive thinking, positive speech, and donations to the church, brings believers health, wealth, and happiness; illness and poverty are seen as curses that faith in Jesus can break. It is also called the “health and wealth gospel.”
+按洛桑神学工作组的说明，成功神学教导信徒有权得到健康和财富，并且可以用两种方法得到：积极地宣告信心，以及用十一奉献和其他奉献“撒种”。<br>
+As the Lausanne Theology Working Group describes it, the prosperity gospel teaches that believers have a right to health and wealth and can obtain them in two ways: by positive confession of faith, and by “sowing seeds” through tithes and offerings.
 
 ## 来历 | Origins
 
-大英百科说，这种教导吸收了 20 世纪初“新思想运动”关于积极思考的观念，后来在美国五旬节派中发展起来。肯扬（E. W. Kenyon）和哈金（Kenneth Hagin）推广“积极宣告”，就是用口说出想要的祝福；电视布道家奥若·罗伯茨（Oral Roberts）提倡“种子信心”，教导人把钱奉献给他的事工，会以七倍回到奉献者身上。这种教导后来通过电视布道和大型教会传到非洲、亚洲和拉丁美洲。<br>
-Britannica says this teaching drew on early-twentieth-century New Thought ideas about positive thinking and developed among American Pentecostals. E. W. Kenyon and Kenneth Hagin promoted “positive confession,” speaking aloud the blessings one wants; the televangelist Oral Roberts preached “seed faith,” teaching that money given to his ministry would return to the donor sevenfold. Through televangelism and megachurches the teaching spread to Africa, Asia, and Latin America.
+成功神学起源于美国。《当代美国宗教》百科的“信心话语运动”条目说，布道人肯扬（E. W. Kenyon，1867–1948）最早写出这一运动的教导，哈金（Kenneth Hagin）后来通过书、录音和广播把它传开。运动的一个中心做法是“积极宣告”，就是只想、只说肯定的话，来得到想要的结果。肯扬受了“新思想运动”多大的影响，基督徒中间有争论。布道家奥若·罗伯茨（Oral Roberts）提倡“种子信心”，教导人说，捐钱给他的事工是撒下种子，今生就会得到属灵和物质上的丰富回报。成功神学后来传到非洲、亚洲和拉丁美洲。<br>
+The prosperity gospel began in the United States. The entry on the Word of Faith movement in the encyclopedia Contemporary American Religion says that the evangelist E. W. Kenyon (1867–1948) first wrote down the movement's teachings, and that Kenneth Hagin later spread them through books, tapes, and broadcasts. A central practice is “positive confession”: thinking and speaking only in positive terms to obtain a desired result. Christians disagree about how much New Thought influenced Kenyon. The evangelist Oral Roberts promoted “seed faith,” teaching that money given to his ministry was a seed that would bring a rich spiritual and material return in this life. The prosperity gospel later spread to Africa, Asia, and Latin America.
 
 皮尤研究中心 2006 年对 10 个国家的调查发现，其中 9 个国家的多数五旬节派信徒同意“神会赐物质上的富足给所有信心够大的信徒”。<br>
 A 2006 Pew Research Center survey of ten countries found that in nine of them most Pentecostals agreed that God will grant material prosperity to all believers who have enough faith.
@@ -77,8 +91,8 @@ Critics point out that 3 John 2 is a customary greeting at the start of a letter
 
 ## 各方的批评 | Criticisms
 
-大英百科说，一些新教徒和天主教徒批评成功神学扭曲了信仰：把神的恩宠和财富绑在一起，把人的不幸归咎于信心不足，还可能剥削贫穷和脆弱的人。<br>
-Britannica says some Protestants and Catholics criticise the prosperity gospel for distorting the faith: tying God's favour to wealth, blaming people's misfortunes on a lack of faith, and potentially exploiting the poor and vulnerable.
+新教徒和天主教徒都有人批评成功神学。2018 年，一位耶稣会神父和一位新教牧师在天主教期刊《公教文明》上合写文章，说它把信徒自己的福祉放在祷告的中心，让不富足的人显得是自己做得不对，也伤害穷人。<br>
+Both Protestants and Catholics have criticised the prosperity gospel. In 2018 a Jesuit priest and a Protestant pastor wrote together in the Catholic journal La Civiltà Cattolica that it puts the believer's own well-being at the centre of prayer, implies that people who do not prosper are at fault, and harms the poor.
 
 2008 年和 2009 年，洛桑神学工作组的非洲分组在加纳的阿克罗蓬开会，发表关于成功神学的声明。声明肯定圣经所说的神的赐福包括物质上的福祉，也肯定勤劳和善用神所给的才能；但拒绝以下的说法：神的能力可以被人的话语、行为或仪式自动地启动；财富总是神赐福的记号；贫穷或疾病总是神的咒诅或信心不足的记号；用“奉献金钱”取代传统的悔改和信靠的呼召。<br>
 In 2008 and 2009 the Africa chapter of the Lausanne Theology Working Group met in Akropong, Ghana, and issued a statement on prosperity teaching. It affirms that God's blessing in the Bible includes material welfare, and affirms hard work and the good use of God-given abilities. It rejects the ideas that God's power can be triggered automatically by human words, actions, or rituals; that wealth is always a sign of God's blessing; that poverty or illness is always a sign of God's curse or lack of faith; and that a call to give money can replace the call to repentance and faith.
@@ -93,6 +107,9 @@ In 2008 and 2009 the Africa chapter of the Lausanne Theology Working Group met i
   Paul learned to be content in both want and plenty (Philippians 4:11-12). Hebrews 11 lists many people of faith who were “destitute, afflicted, ill-treated” (Hebrews 11:37).
 - 福音的中心是基督“本来富足，却为你们成了贫穷，叫你们因他的贫穷，可以成为富足”（林后 8:9）。<br>
   At the centre of the gospel is Christ, who “though he was rich, yet for your sakes he became poor, that you through his poverty might become rich” (2 Corinthians 8:9).
+
+生病时看医生、按医嘱吃药，不表示信心不足。如果有人催你把生活需要的钱奉献出去，你可以拒绝。<br>
+Seeing a doctor and taking prescribed medicine do not show a lack of faith. If someone presses you to give money you need to live on, you may refuse.
 
 “刚开始信”路径里“金钱和奉献”一课，讲了各传统对十一奉献的不同看法。<br>
 The lesson on money and giving in the New Believer path introduces the traditions' different views on the tithe.

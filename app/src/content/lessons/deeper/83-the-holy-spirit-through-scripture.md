@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "圣灵是不是神，是不是有位格的", en: "Whether the Spirit is God and whether he is a person" }
       - { zh: "圣灵是否到了五旬节才第一次出现在世上", en: "Whether the Spirit first appeared in the world only at Pentecost" }
-      - { zh: "圣灵是从父和子而出，还是从父藉着子而出", en: "Whether the Spirit proceeds from Father and Son, or from Father through Son" }
+      - { zh: "圣灵是从父和子而出，还是只从父而出", en: "Whether the Spirit proceeds from the Father and the Son, or from the Father alone" }
     answer: 2
     explain: { zh: "双方都认信圣灵是神，与父、子同质。“东方和西方”一课介绍了这个分歧在 1054 年分裂中的位置。", en: "Both confess that the Spirit is God, of one substance with the Father and the Son. The lesson on East and West explains this dispute's place in the schism of 1054." }
 sources:
@@ -50,8 +50,18 @@ sources:
     url: "https://ccel.org/ccel/schaff/creeds1.iv.iii.html"
     kind: primary
     supports: { zh: "381 年信经关于圣灵的条文", en: "The article on the Holy Spirit in the creed of 381" }
-  - label: { zh: "圣灵（大英百科）", en: "Holy Spirit (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Holy-Spirit"
+  - label: { zh: "拿先斯的格列高利《讲章》第 31 篇第 26 节（New Advent）", en: "Gregory of Nazianzus, Oration 31, section 26 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/310231.htm"
+    kind: primary
+    supports: { zh: "旧约明说父，隐约说到子；新约显明子，也让人看见圣灵的神性", en: "The Old Testament speaks openly of the Father and dimly of the Son; the New shows the Son and hints at the Spirit's deity" }
+  - label: { zh: "“和子”是使教会分裂的问题吗？北美东正教与天主教神学对话会共同声明，2003 年", en: "The Filioque: A Church-Dividing Issue? North American Orthodox-Catholic Theological Consultation, 2003" }
+    url: "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf"
+    kind: primary
+    supports: { zh: "381 年信经怎样承认圣灵的神性；东西方对圣灵“从父而出”的不同说法；“藉着子”的含义", en: "How the creed of 381 affirms the Spirit's divinity; how East and West speak of the procession; the sense of “through the Son”" }
+  - label: { zh: "圣灵（美国东正教会《东正教信仰》）", en: "Holy Spirit (Orthodox Church in America, The Orthodox Faith)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/holy-spirit"
+    kind: reference
+    supports: { zh: "东正教论圣灵从父而出，不接受加上“和子”", en: "The Orthodox teaching that the Spirit proceeds from the Father, and the refusal to add “and the Son”" }
 ---
 
 ## 旧约：神的灵 | The Old Testament: the Spirit of God
@@ -59,8 +69,8 @@ sources:
 希伯来文的“灵”（*ruach*）在旧约里常常出现。圣经一开头就说：“神的灵运行在水面上”（创 1:2）。旧约里，神的灵常常临到特定的人，让他们完成特定的任务：“耶和华的灵大大感动参孙”（士 14:6）；撒母耳膏大卫以后，“耶和华的灵就大大感动大卫”（撒上 16:13）。大卫犯罪以后求神：“不要从我收回你的圣灵”（诗 51:11）。<br>
 The Hebrew word for “spirit” (*ruach*) appears often in the Old Testament. The Bible opens with “God's Spirit was hovering over the surface of the waters” (Genesis 1:2). In the Old Testament, God's Spirit often came upon particular people for particular tasks: “Yahweh's Spirit came mightily on” Samson (Judges 14:6); after Samuel anointed David, “Yahweh's Spirit came mightily on David from that day forward” (1 Samuel 16:13). After his sin David prayed, “Don't take your Holy Spirit from me” (Psalm 51:11).
 
-大英百科指出，圣经时代的犹太教并没有明确相信圣灵是一个独立的神圣位格。基督徒后来回头读这些讲神创造、更新生命的经文，看到了三位一体教义的预备。<br>
-Britannica notes that biblical Judaism had no explicit belief in the Spirit as a separate divine person. Christians later read these passages about God creating and renewing life as anticipating the doctrine of the Trinity.
+旧约没有明说圣灵是一个独立的位格。4 世纪的主教拿先斯的格列高利说，神是一步一步显明的：旧约明白地讲父，隐约地讲子；新约显明了子，也让人看见圣灵的神性。基督徒后来回头读这些讲神创造、更新生命的经文，看到了三位一体教义的预备。<br>
+The Old Testament does not say plainly that the Spirit is a distinct person. Gregory of Nazianzus, a bishop in the fourth century, said that God made himself known step by step: the Old Testament speaks openly of the Father and dimly of the Son, and the New Testament shows the Son and gives a glimpse of the Spirit's deity. Christians later read these passages about God creating and renewing life as anticipating the doctrine of the Trinity.
 
 ## 先知的盼望 | The prophets' hope
 
@@ -77,16 +87,16 @@ At the Last Supper Jesus promised his disciples, “I will pray to the Father, a
 
 ## 五旬节以后 | After Pentecost
 
-五旬节那天，门徒“都被圣灵充满，按着圣灵所赐的口才说起别国的话来”（徒 2:4）。彼得说，这就是约珥所说的（徒 2:16）。大英百科说，教会把五旬节看作耶稣应许“保惠师”的应验。从此，圣灵住在每一个信徒里面，包括那些不是领袖的人。保罗说：“岂不知你们是神的殿，神的灵住在你们里头吗？”（林前 3:16）<br>
-At Pentecost the disciples “were all filled with the Holy Spirit, and began to speak with other languages, as the Spirit gave them the ability to speak” (Acts 2:4). Peter said this was what Joel had spoken of (Acts 2:16). Britannica notes that the church sees Pentecost as the fulfilment of Jesus' promise of the Counselor. From then on, the Spirit lives in every believer, including those who are not leaders. Paul writes, “Don't you know that you are a temple of God, and that God's Spirit lives in you?” (1 Corinthians 3:16).
+五旬节那天，门徒“都被圣灵充满，按着圣灵所赐的口才说起别国的话来”（徒 2:4）。彼得说，这就是约珥所说的（徒 2:16）。他又说，耶稣从父受了所应许的圣灵，把圣灵浇灌下来（徒 2:33）。从此，圣灵住在每一个信徒里面，包括那些不是领袖的人。保罗对信徒说：“岂不知你们的身子就是圣灵的殿吗？”（林前 6:19）他也对整个教会说：“岂不知你们是神的殿，神的灵住在你们里头吗？”（林前 3:16）<br>
+At Pentecost the disciples “were all filled with the Holy Spirit, and began to speak with other languages, as the Spirit gave them the ability to speak” (Acts 2:4). Peter said this was what Joel had spoken of (Acts 2:16). He also said that Jesus had received the promised Holy Spirit from the Father and had poured him out (Acts 2:33). From then on, the Spirit lives in every believer, including those who are not leaders. Paul tells believers, “Don't you know that your body is a temple of the Holy Spirit who is in you” (1 Corinthians 6:19). He also says to the church as a whole, “Don't you know that you are a temple of God, and that God's Spirit lives in you?” (1 Corinthians 3:16).
 
 保罗书信讲到圣灵在信徒身上的工作：“圣灵与我们的心同证我们是神的儿女”（罗 8:16）；“我们本不晓得当怎样祷告，只是圣灵亲自用说不出来的叹息替我们祷告”（罗 8:26）。他也讲圣灵所结的果子（加 5:22-23）和圣灵所赐的恩赐（林前 12 章）。<br>
 Paul's letters describe the Spirit's work in believers: “The Spirit himself testifies with our spirit that we are children of God” (Romans 8:16); “we don't know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can't be uttered” (Romans 8:26). He also writes of the fruit of the Spirit (Galatians 5:22-23) and the gifts the Spirit gives (1 Corinthians 12).
 
 ## 教会的认信 | The church's confession
 
-主后 381 年的君士坦丁堡会议，在尼西亚信经里加上了关于圣灵的条文，确认圣灵是一个独立的神圣位格，与父、子同质。后来东西方教会在一个词上有分歧：西方教会在信经里说圣灵“从父和子”（拉丁文 *filioque*）而出，东方教会认为圣灵从父、藉着子而出。这是 1054 年东西方分裂的原因之一。<br>
-The Council of Constantinople in 381 expanded the Nicene Creed's article on the Holy Spirit, affirming the Spirit as a distinct divine person, equal in substance to the Father and the Son. Later East and West disagreed over one word: the Western church's creed says the Spirit proceeds “from the Father and the Son” (Latin *filioque*), while the Eastern churches hold that the Spirit proceeds from the Father through the Son. This was one of the causes of the schism of 1054.
+主后 381 年的君士坦丁堡会议，扩充了尼西亚信经里关于圣灵的条文，称圣灵为主，是赐生命的，与父、子同受敬拜，同得荣耀。会议这样说，是要承认圣灵完全是神。后来东西方教会在一个词上有分歧：西方教会在信经里说圣灵“从父和子”（拉丁文 *filioque*）而出，东正教认为圣灵只从父而出，因为父是唯一的源头。东正教也说“藉着子”，意思是圣灵藉着子被差来、显明出来，圣灵的本源仍然只在父。这个分歧是 1054 年东西方分裂的原因之一。<br>
+The Council of Constantinople in 381 expanded the Nicene Creed's article on the Holy Spirit, calling him the Lord and Giver of life, who is worshiped and glorified together with the Father and the Son. In this way the council meant to affirm that the Spirit is fully God. Later East and West disagreed over one word: the Western church's creed says the Spirit proceeds “from the Father and the Son” (Latin *filioque*), while the Eastern Orthodox hold that the Spirit proceeds from the Father alone, because the Father is the only source. The Orthodox also say “through the Son.” By this they mean that the Spirit is sent and made known through the Son, while his origin is in the Father only. This disagreement was one of the causes of the schism of 1054.
 
 关于圣灵的恩赐今天怎样运行，各教会的看法也不同，“属灵恩赐今天还有吗”一课介绍了这些看法。<br>
 Churches also differ on how the gifts of the Spirit operate today; the lesson on spiritual gifts today introduces these views.

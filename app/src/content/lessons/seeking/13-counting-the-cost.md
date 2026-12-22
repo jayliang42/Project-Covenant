@@ -71,8 +71,8 @@ Following Jesus brings some changes:
 
 - **谁作主**：以前是自己决定一切，现在要把耶稣当作主，在钱、时间、关系、工作上听他的话。<br>
   **Who is in charge**: Before, you decided everything yourself. Now you treat Jesus as Lord and listen to him about money, time, relationships, and work.
-- **和别人的关系**：耶稣要人饶恕得罪自己的人，爱仇敌，和弟兄和好。<br>
-  **How you treat others**: Jesus asks people to forgive those who wrong them, love their enemies, and make peace with their brothers and sisters.
+- **和别人的关系**：耶稣要人饶恕得罪自己的人，爱仇敌，和弟兄和好。饶恕不要求你留在受伤害的地方。如果有人伤害你，你可以先到安全的地方，并向可信任的人和有关部门求助。<br>
+  **How you treat others**: Jesus asks people to forgive those who wrong them, love their enemies, and make peace with their brothers and sisters. Forgiving does not require you to stay where you are being hurt. If someone is hurting you, you may get to safety first and seek help from people you trust and from the authorities.
 - **可能的误解**：家人朋友有时不理解，也可能有人看不起你。<br>
   **Possible misunderstanding**: Family and friends sometimes do not understand, and some people may look down on you.
 

@@ -44,7 +44,7 @@ check:
       - { zh: "神创造世界以后就不再介入世上的事", en: "God does not intervene in the world after creation" }
       - { zh: "神不完全预先知道人的每一个自由选择", en: "God does not exhaustively foreknow every free choice" }
     answer: 2
-    explain: { zh: "2003 年，福音派神学会投票时，没有达到开除两位开放神论学者所需的三分之二多数，但很多福音派神学家批评这个看法。", en: "In 2003 the Evangelical Theological Society's vote fell short of the two-thirds majority needed to expel two open theist scholars, though many evangelical theologians criticise the view." }
+    explain: { zh: "开放神论认为，神知道将来一切可能的情况，但不完全预先知道受造物会作出哪些自由的选择。天主教、东正教和新教的传统看法是，神也预先知道这些选择。", en: "Open theism holds that God knows every possible future but does not exhaustively foreknow which free choices his creatures will make. The traditional view among Catholics, Orthodox, and Protestants is that God foreknows these choices too." }
 sources:
   - label: { zh: "《威斯敏斯德信条》第 2 章", en: "Westminster Confession of Faith, Chapter 2" }
     url: "https://bpc.org/wcf-ch-2"
@@ -52,6 +52,26 @@ sources:
     url: "https://www.thegospelcoalition.org/themelios/article/only-the-suffering-god-can-help-divine-passibility-in-modern-theology/"
   - label: { zh: "福音派神学会保留开放神论者平诺克和桑德斯（美南浸信会神学院新闻，2003）", en: "Theological society retains open theists Pinnock, Sanders (SBTS News, 2003)" }
     url: "https://www.sbts.edu/news/theological-society-retains-open-theists-pinnock-sanders/"
+  - label: { zh: "《三十九条信纲》（加拿大圣公会）", en: "The Articles of Religion (Anglican Church of Canada)" }
+    url: "https://www.anglican.ca/resources/articles-of-religion/"
+    kind: primary
+    supports: { zh: "第 1 条：神无身体、无肢体、无情欲", en: "Article I: God is without body, parts, or passions" }
+  - label: { zh: "第一次梵蒂冈大公会议《天主之子》宪章（EWTN）", en: "Vatican I, Dogmatic Constitution Dei Filius (EWTN)" }
+    url: "https://www.ewtn.com/catholicism/teachings/vatican-i-dogmatic-constitution-dei-filius-on-the-catholic-faith-241"
+    kind: primary
+    supports: { zh: "天主教：受造物将来的自由行动，神也看得见", en: "Catholic: even the future free actions of creatures lie open to God" }
+  - label: { zh: "《天主教教理》600 条（美国天主教主教团）", en: "Catechism of the Catholic Church 600 (USCCB)" }
+    url: "https://www.usccb.org/sites/default/files/flipbooks/catechism/157/index.html"
+    kind: primary
+    supports: { zh: "神的计划包括每个人对恩典的自由回应", en: "God's plan includes each person's free response to grace" }
+  - label: { zh: "大马士革的约翰《正统信仰阐详》第二卷第 30 章", en: "John of Damascus, Exposition of the Orthodox Faith, Book II, chapter 30" }
+    url: "https://st-takla.org/books/en/ecf/209/2090081.html"
+    kind: primary
+    supports: { zh: "东正教：神预先知道人的选择，但不预先决定它们", en: "Orthodox: God foreknows human choices and does not predetermine them" }
+  - label: { zh: "开放神论（网络哲学百科）", en: "Open Theism (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/o-theism/"
+    kind: reference
+    supports: { zh: "开放神论者怎样说明神的全知，怎样读神“后悔”的经文", en: "How open theists explain omniscience and read the passages on God relenting" }
 ---
 
 ## 圣经怎样描述神 | How the Bible describes God
@@ -67,8 +87,8 @@ sources:
 - **爱**：“神就是爱”（约壹 4:8）。<br>
   **Love**: “God is love” (1 John 4:8).
 
-《威斯敏斯德信条》第 2 章把这些总结为：神是“最纯全的灵，看不见，无身体、无肢体、无情欲，不改变”，又是无限的、永恒的、不可测度的、全能的、全智的、至圣的。<br>
-Chapter 2 of the Westminster Confession summarises these: God is “a most pure spirit, invisible, without body, parts, or passions, immutable,” and also “immense, eternal, incomprehensible, almighty, most wise, most holy.”
+改革宗的《威斯敏斯德信条》第 2 章这样描述神：他是“最纯全的灵，看不见，无身体、无肢体、无情欲，不改变”，又是无限的、永恒的、不可测度的、全能的、全智的、至圣的。圣公会的《三十九条信纲》第 1 条也说神无身体、无肢体、无情欲。“无情欲”这个说法和下面的争论一有关。<br>
+The Westminster Confession, a Reformed confession, describes God this way in chapter 2: he is “a most pure spirit, invisible, without body, parts, or passions, immutable,” and also “immense, eternal, incomprehensible, almighty, most wise, most holy.” Article I of the Anglican Thirty-Nine Articles also says that God is without body, parts, or passions. The phrase “without passions” bears on Debate 1 below.
 
 ## 两类属性 | Two kinds of attributes
 
@@ -80,8 +100,8 @@ Theology often divides God's attributes into two kinds. Some belong to God alone
 圣经也说神“后悔造人在地上，心中忧伤”（创 6:6），又说神对以法莲“回心转意，我的怜爱大大发动”（何 11:8）。可是撒母耳记上 15:29 说：“以色列的大能者……决不后悔。”这些说法怎样放在一起？<br>
 The Bible also says God “was sorry that he had made man on the earth, and it grieved him in his heart” (Genesis 6:6), and says of Ephraim, “My heart is turned within me, my compassion is aroused” (Hosea 11:8). Yet 1 Samuel 15:29 says, “the Strength of Israel will not lie nor repent; for he is not a man, that he should repent.” How do these fit together?
 
-传统的解释是：这些是神俯就人的语言，用人能明白的方式描述神对人的回应；神的本性和旨意并不改变。耶利米书 18:7-8 说，神宣告要毁灭一国，那国若转离恶行，神就“后悔”不降灾。这正是神不改变的性情在不同处境中的表现。<br>
-The traditional explanation is that this is language by which God accommodates himself to human understanding, describing his response to people in terms we can grasp, while his nature and purpose do not change. Jeremiah 18:7-8 says that if God announces judgment on a nation and that nation turns from evil, God “relents.” This is his unchanging character expressed in different circumstances.
+传统的解释是：这些是神俯就人的语言，用人能明白的方式描述神对人的回应；神的本性和旨意并不改变。耶利米书 18:7-8 说，神宣告要毁灭一国，那国若转离恶行，神就“后悔”不降灾。按这种解释，神的性情没有改变，处境改变了，他的回应就不同。开放神论者有另一种解释，见下面的争论二。<br>
+The traditional explanation is that this is language by which God accommodates himself to human understanding, describing his response to people in terms we can grasp, while his nature and purpose do not change. Jeremiah 18:7-8 says that if God announces judgment on a nation and that nation turns from evil, God “relents.” On this explanation God's character has not changed; the circumstances have, and so his response differs. Open theists explain these passages differently; see Debate 2 below.
 
 ## 争论一：神会受苦吗？ | Debate 1: Can God suffer?
 
@@ -99,8 +119,8 @@ Those holding the classical view worry that if God could be changed by suffering
 传统上，天主教、东正教和新教各派都认为，神完全知道将来，包括人将来的每一个选择：“我从起初指明末后的事，从古时言明未成的事”（赛 46:10）。各派的分歧在于神的预知和预定、人的自由之间是什么关系，“神的主权和人的选择”一课介绍了这一点。<br>
 Traditionally Catholic, Orthodox, and Protestant theologians alike have held that God knows the future completely, including every future human choice: “I declare the end from the beginning, and from ancient times things that are not yet done” (Isaiah 46:10). They differ on how God's foreknowledge and predestination relate to human freedom, as the lesson on God's sovereignty and human choice explains.
 
-20 世纪后期，平诺克（Clark Pinnock）、桑德斯（John Sanders）等福音派学者提出“开放神论”：神知道将来一切可能的情况，但不是完全预先知道受造物会作出哪些自由的选择。他们认为这样才能说明圣经里神的“后悔”和祷告的意义。批评者认为，这个看法削弱了神的全知，也和预言的应验不合。2003 年，福音派神学会投票是否开除两人，平诺克获得的开除票只有约三分之一，桑德斯约 63%，都没有达到所需的三分之二。<br>
-In the late twentieth century evangelical scholars such as Clark Pinnock and John Sanders proposed “open theism”: God knows every possible future but does not exhaustively foreknow which free choices his creatures will make. They argue this best explains God's “relenting” and the meaning of prayer in the Bible. Critics argue that it weakens God's omniscience and does not fit fulfilled prophecy. In 2003 the Evangelical Theological Society voted on expelling the two men; about a third voted to expel Pinnock and about 63% to expel Sanders, both short of the two-thirds required.
+20 世纪后期，平诺克（Clark Pinnock）、桑德斯（John Sanders）等福音派学者提出“开放神论”：神知道将来一切可能的情况，但不完全预先知道受造物会作出哪些自由的选择。他们说自己也相信神是全知的：凡可以知道的，神都知道，只是人将来的自由选择现在还没有定下来。他们认为，圣经说神“后悔”，是指神真的会因为人的回应改变原来的打算，祷告也因此有意义。批评者认为，这个看法削弱了神的全知，也和预言的应验不合。2003 年，福音派神学会投票是否开除两人，平诺克获得的开除票只有约三分之一，桑德斯约 63%，都没有达到所需的三分之二。<br>
+In the late twentieth century evangelical scholars such as Clark Pinnock and John Sanders proposed “open theism”: God knows every possible future but does not exhaustively foreknow which free choices his creatures will make. They say that they too believe God is all-knowing: God knows everything that can be known, and the free choices people will make are not yet settled. They hold that when the Bible says God “relents,” he really does change his plans in response to people, and that this gives prayer its meaning. Critics argue that it weakens God's omniscience and does not fit fulfilled prophecy. In 2003 the Evangelical Theological Society voted on expelling the two men; about a third voted to expel Pinnock and about 63% to expel Sanders, both short of the two-thirds required.
 
 ## 为什么重要 | Why it matters
 

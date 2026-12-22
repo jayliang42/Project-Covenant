@@ -19,9 +19,8 @@ Each row says what to do, where, and how to tell it is done. “Done when” mus
 
 | No. / 编号 | Work / 工作 | Done when / 做完的标准 | Progress / 进度 |
 | --- | --- | --- | --- |
-| B1 | Review every lesson in the first tier of `app/REVIEW_PLAN.md`: all `seeking` units, `new/core`, and `deeper/doctrine`, `doctrine-salvation`, `church-teaching`, `ethics`. One unit per batch, eight lessons per reviewer. / 审 `app/REVIEW_PLAN.md` 第一档的每一课：`seeking` 的全部单元、`new/core`，以及 `deeper/doctrine`、`doctrine-salvation`、`church-teaching`、`ethics`。一个单元一批，每个审的 agent 八课。 | Each unit has a row in `agent-reviews.md`, and `grade` reports no error left unfixed. / 每个单元在 `agent-reviews.md` 里有一行，`grade` 没有留下未改的 error。 | `seeking/big-questions` done, 22 lessons; `seeking/hard-questions` done, 25 lessons. Next: `seeking/history`. / `seeking/big-questions` 已完成，22 课；`seeking/hard-questions` 已完成，25 课。下一个：`seeking/history`。 |
 | B3 | Write the six recommended reading lists from the December design. Every book goes through `.claude/skills/verify-source/SKILL.md`. / 写十二月设计里的六份推荐书单。每本书都照 `.claude/skills/verify-source/SKILL.md` 核对。 | Six pages are merged, and each book has a claim record marked `confirmed`. / 六个页面已合并，每本书都有一条标为 `confirmed` 的记录。 | None yet. / 还没开始。 |
-| B5 | Review the second tier of `app/REVIEW_PLAN.md` (guides, church history, background), one unit per batch. Check facts against the sources each lesson lists. / 审 `app/REVIEW_PLAN.md` 第二档（导读、教会历史、背景），一个单元一批。对照每课列出的来源核对事实。 | Same as B1. / 同 B1。 | None yet. / 还没开始。 |
+| B5 | Review the second tier of `app/REVIEW_PLAN.md` (guides, church history, background), one unit per batch. Check facts against the sources each lesson lists. / 审 `app/REVIEW_PLAN.md` 第二档（导读、教会历史、背景），一个单元一批。对照每课列出的来源核对事实。 | Same as B1. / 同 B1。 | `church-history` and `history-mission` under way. / `church-history` 和 `history-mission` 进行中。 |
 | B6 | Review the third tier: every chapter-reading, story and daily-life unit, one unit per batch. / 审第三档：逐章读经、故事、初信生活的每个单元，一个单元一批。 | Same as B1. / 同 B1。 | 16 lessons read in the first benchmark run. / 第一次跑考题时读过 16 课。 |
 | B7 | Let the reviewer read glossary definitions and word cards as well as lessons. / 让审的 agent 除了课程，也能审词汇表释义和词语卡。 | `review_packet.py` can build a packet for a glossary group, with tests. / `review_packet.py` 能给词汇表的一组词生成材料，并有测试。 | None yet. / 还没开始。 |
 
@@ -47,5 +46,6 @@ An agent does not start these. It may add the options and what each would cost, 
 | 2026-12 | Independent lesson review, the reviewer benchmark, and a skill for each role. / 独立审课、审课考题，以及每个角色的 skill。 |
 | 2026-12 | B2: four harder kinds of planted errors in the reviewer benchmark, and a new run. / B2：审课考题加了四种更难的错误，并重跑一次。 |
 | 2026-12 | B4: phone pictures of the learning app, compared with the last build of `main`. / B4：学习应用的手机截图，和 `main` 上一次构建对比。 |
+| 2026-12 | B1: every lesson in the first tier of the review plan has been read by an independent agent, and the errors are fixed. / B1：审阅计划第一档的每一课都由独立的 agent 读过，错误已改。 |
 
 [Back to the review plan | 返回审阅计划](../../app/REVIEW_PLAN.md)

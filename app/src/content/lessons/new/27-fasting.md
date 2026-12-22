@@ -55,7 +55,7 @@ check:
 sources:
   - label: { zh: "四旬期的禁食和守斋（美国天主教主教团）", en: "Catholic Information on Lenten Fast and Abstinence (USCCB)" }
     url: "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/lent/catholic-information-on-lenten-fast-and-abstinence"
-  - label: { zh: "东正教的禁食节期（美国正教会）", en: "Fasting and Fast-Free Seasons of the Church (Orthodox Church in America)" }
+  - label: { zh: "东正教的禁食节期（美国东正教会）", en: "Fasting and Fast-Free Seasons of the Church (Orthodox Church in America)" }
     url: "https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church"
   - label: { zh: "《十二使徒遗训》第 8 章", en: "The Didache, chapter 8" }
     url: "https://bc.edu/content/dam/files/research_sites/cjl/sites/partners/cbaa_seminar/didache.htm"

@@ -34,7 +34,7 @@ check:
       - { zh: "有三个彼此独立、各管一方的神", en: "Three separate gods, each ruling a domain" }
       - { zh: "一位神在不同时代换上三种不同的面貌", en: "One God wearing three masks in different eras" }
     answer: 0
-    explain: { zh: "圣经坚持只有一位真神（申 6:4），也见证父差遣子、子顺服父、圣灵把神的爱浇灌在我们心里（太 28:19；林后 13:14）。", en: "Scripture insists there is one God (Deuteronomy 6:4), and also bears witness that the Father sends the Son, the Son obeys the Father, and the Spirit pours God's love into our hearts (Matthew 28:19; 2 Corinthians 13:14)." }
+    explain: { zh: "圣经坚持只有一位真神（申 6:4），也见证父差遣子、子顺服父、圣灵把神的爱浇灌在我们心里（约壹 4:10；腓 2:8；罗 5:5）。", en: "Scripture insists there is one God (Deuteronomy 6:4), and also bears witness that the Father sends the Son, the Son obeys the Father, and the Spirit pours God's love into our hearts (1 John 4:10; Philippians 2:8; Romans 5:5)." }
   - q: { zh: "早期教会为什么编写《使徒信经》（Apostles' Creed）这样的信仰告白？", en: "Why did the early church summarize the faith in creeds like the Apostles' Creed?" }
     options:
       - { zh: "为了代替圣经，让信徒不必读经", en: "To replace Scripture so believers need not read it" }
@@ -61,8 +61,26 @@ sources:
     url: "https://ccel.org/ccel/schaff/creeds2.iv.i.i.v.html"
     kind: primary
     supports: { zh: "使徒信经按父、子、圣灵分成三段，以及它在各个时期的不同文本", en: "The creed's threefold shape, Father, Son and Spirit, and its wording in different periods" }
-  - label: { zh: "使徒信经（大英百科）", en: "Apostles' Creed (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Apostles-Creed"
+  - label: { zh: "沙夫《基督教会史》第二卷：使徒信经（CCEL）", en: "Schaff, History of the Christian Church, vol. 2: the Apostles' Creed (CCEL)" }
+    url: "https://ccel.org/ccel/schaff/hcc2.v.xiv.iv.html"
+    kind: reference
+    supports: { zh: "信经从洗礼的认信逐渐形成，不是使徒亲手写的；希腊教会从来没有采用它", en: "The creed grew out of confession at baptism and was not written by the apostles; the Greek Church never adopted it" }
+  - label: { zh: "《使徒传统》英译本（伊斯顿译，古腾堡计划）", en: "The Apostolic Tradition of Hippolytus, tr. Easton (Project Gutenberg)" }
+    url: "https://gutenberg.org/cache/epub/61614/pg61614-images.html"
+    kind: primary
+    supports: { zh: "受洗时的三个问题，第一个问是否信全能的父神", en: "The three questions at baptism, the first about belief in God the Father Almighty" }
+  - label: { zh: "三世纪的礼仪发展（美国东正教会）", en: "Third century: liturgical development (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/third-century/liturgical-development"
+    kind: reference
+    supports: { zh: "《使徒传统》是 3 世纪的著作，记述罗马教会的礼仪", en: "The Apostolic Tradition is a third-century work describing the church in Rome" }
+  - label: { zh: "使徒信经（《天主教百科全书》，New Advent）", en: "Apostles' Creed (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/01629a.htm"
+    kind: reference
+    supports: { zh: "古罗马信经比今天的文字短；今天的文字大约在 700 年以前定型", en: "The Old Roman Creed was shorter than today's text, which took its final shape some time before 700" }
+  - label: { zh: "使徒信经（维基百科）", en: "Apostles' Creed (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Apostles%27_Creed"
+    kind: reference
+    supports: { zh: "今天有哪些教会使用它", en: "Which churches use it today" }
 ---
 
 ## 初信者需要一份信仰纲要 | New believers need a summary of the faith
@@ -73,8 +91,8 @@ When you first believe, reading the Bible and hearing sermons bring many new wor
 《使徒信经》分三段：**一、我信上帝，全能的父；二、我信我主耶稣基督；三、我信圣灵。**<br>
 The Apostles' Creed has three parts: **1. I believe in God, the Father Almighty; 2. I believe in Jesus Christ our Lord; 3. I believe in the Holy Spirit.**
 
-这份信经不是十二使徒亲手写的，名字表示它概括了使徒的教导。它源于主教在洗礼前向学道者提出的问题。大约主后 200 年，罗马教会的洗礼问答里已经问：“你信神，全能的父吗？”现在的文字和 3–4 世纪罗马的洗礼信经很接近，大约在 6 世纪末或 7 世纪初定型。天主教、圣公会和许多新教教会使用它；东正教没有正式采用它。<br>
-The creed was not written by the twelve apostles; its name means that it sums up their teaching. It grew out of the questions a bishop asked people preparing for baptism. Around AD 200, the baptismal questions in Rome already asked, “Do you believe in God the Father almighty?” The present wording is close to the Roman baptismal creed of the third and fourth centuries and reached its final form around the late sixth or early seventh century. Catholic, Anglican, and many Protestant churches use it; the Eastern Orthodox churches do not officially recognize it.
+这份信经不是十二使徒亲手写的，名字表示它概括了使徒的教导。它是从洗礼时的问答和认信慢慢发展出来的。3 世纪的《使徒传统》记述罗马教会的礼仪，里面写到人受洗时要回答三个问题，第一个是：“你信神，全能的父吗？”今天的文字比早期罗马教会的信经长一些。学者对它定型的时间估计不同，大约在 6 世纪到 8 世纪之间。天主教、圣公会和许多新教教会使用它；东正教没有采用它，他们使用《尼西亚信经》。<br>
+The creed was not written by the twelve apostles; its name means that it sums up their teaching. It grew step by step out of the questions and confessions used at baptism. The Apostolic Tradition, a third-century work, describes worship in the church at Rome. It says that people being baptized answered three questions, and the first was, “Do you believe in God, the Father Almighty?” Today's wording is somewhat longer than the early Roman creed. Scholars give different dates for its final form, from about the sixth to the eighth century. Catholic, Anglican, and many Protestant churches use it. The Eastern Orthodox churches have not adopted it; they use the Nicene Creed.
 
 ## “我信上帝，全能的父，创造天地的主” | "I believe in God, the Father Almighty, Creator of heaven and earth"
 
