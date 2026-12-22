@@ -3495,7 +3495,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/37-john-the-baptist', reason: { zh: '背景 · 施洗约翰：为耶稣预备道路的人', en: "Background · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'deeper/178-the-yoke-thread', reason: { zh: '读深一点 · 轭的主线：从“折断你们所负的轭”到“我的轭是容易的”', en: "Going deeper · The yoke thread: from “I have broken the bars of your yoke” to “my yoke is easy”" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
-    { id: 'deeper/415-matthew-13', reason: { zh: '接着读 · 读马太福音 13 章：撒种的比喻和天国的七个比喻', en: "Next · Reading Matthew 13: the parable of the sower and seven parables of the kingdom" } },
+    { id: 'deeper/415-matthew-13', reason: { zh: '接着读 · 读马太福音 13 章：撒种的比喻和天国的另外六个比喻', en: "Next · Reading Matthew 13: the parable of the sower and six more parables of the kingdom" } },
   ],
   'curious/138-sayings-from-the-cross': [
     { id: 'curious/12-why-the-cross', reason: { zh: '接着读 · 耶稣为什么死在十字架上？', en: "Next · Why did Jesus die on a cross?" } },
