@@ -72,6 +72,24 @@ sources:
   - label: { zh: "柯林斯简介（邓普顿奖）", en: "Francis S. Collins fact sheet (Templeton Prize)" }
     url: "https://www.templetonprize.org/laureate-sub/fact-sheet-francis-s-collins/"
     supports: { zh: "柯林斯领导人类基因组计划，也是基督徒", en: "Collins led the Human Genome Project and is a Christian" }
+  - label: { zh: "基督徒对创造的几种看法（Logos）", en: "Christian views of creation (Logos)" }
+    url: "https://www.logos.com/grow/hall-christian-views-creation/"
+    supports: { zh: "三种看法的内容，以及它们都相信神创造天地", en: "What the three views hold, and that all of them affirm God created the heavens and the earth" }
+  - label: { zh: "福音派对《创世记》1–2 章的解释（福音联盟）", en: "Evangelical Interpretations of Genesis 1–2 (The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/essay/evangelical-interpretations-genesis-1-2/"
+    supports: { zh: "把六日看作文学结构的读法", en: "The reading that takes the six days as a literary structure" }
+  - label: { zh: "信仰声明（Answers in Genesis）", en: "Statement of Faith (Answers in Genesis)" }
+    url: "https://answersingenesis.org/about/faith/"
+    kind: primary
+    supports: { zh: "年轻地球创造论者自己的说法：六个普通的日子，人有神的形像", en: "Young-earth creationists in their own words: six ordinary days, and people in God's image" }
+  - label: { zh: "古老地球创造论（Reasons to Believe）", en: "Old-Earth Creationism (Reasons to Believe)" }
+    url: "https://reasons.org/creation/earth/old-earth-creationism"
+    kind: primary
+    supports: { zh: "古老地球创造论者自己的说法：“日”是较长的时期，人有神的形像", en: "Old-earth creationists in their own words: the days as long periods, and people in God's image" }
+  - label: { zh: "什么是进化创造论（BioLogos）", en: "What is Evolutionary Creation? (BioLogos)" }
+    url: "https://biologos.org/common-questions/what-is-evolutionary-creation"
+    kind: primary
+    supports: { zh: "进化创造论者自己的说法：接受进化，人有神的形像", en: "Evolutionary creationists in their own words: evolution accepted, and people in God's image" }
 ---
 
 ## 一个常见的印象 | A common impression
@@ -93,15 +111,18 @@ As for whether scientists today believe in God, a 2009 Pew Research Center surve
 基督徒对《创世记》1 章的读法不完全一样。常见的有三种：<br>
 Christians do not all read Genesis 1 the same way. Three views are common:
 
-- **年轻地球创造论**：把六日理解为六个普通的日子，认为地球的年龄大约几千年到一万年左右。<br>
-  **Young-earth creation**: Takes the six days as ordinary days and holds that the earth is roughly several thousand to ten thousand years old.
-- **古老地球创造论**：接受地球和宇宙有几十亿年的历史，认为“日”可以指较长的时期，或者认为第 1 章是一种有文学结构的叙述。<br>
-  **Old-earth creation**: Accepts that the earth and universe are billions of years old, and takes the “days” as longer periods or reads chapter 1 as a carefully structured literary account.
+- **年轻地球创造论**：把六日理解为六个普通的日子，大多认为地球的年龄不到一万年。<br>
+  **Young-earth creation**: Takes the six days as ordinary days, and most who hold it think the earth is less than ten thousand years old.
+- **古老地球创造论**：接受地球和宇宙有几十亿年的历史，常把“日”理解为较长的时期。持这种看法的人一般不接受所有生物出自共同的祖先。<br>
+  **Old-earth creation**: Accepts that the earth and universe are billions of years old, and often takes the “days” as long periods. Those who hold it generally do not accept that all living things share a common ancestor.
 - **进化创造论**：接受生物进化的科学结论，认为进化是神创造生命的方式。<br>
   **Evolutionary creation**: Accepts the scientific account of biological evolution and sees evolution as the way God created life.
 
-这三种看法都承认同一件事：神是创造主，人按神的形像被造，有特别的尊严和责任。<br>
-All three views agree on the same points: God is the Creator, and people are made in God's image, with a special dignity and responsibility.
+还有人把六日看作一种文学结构，认为第 1 章没有说明创造的时间顺序。<br>
+Others take the six days as a literary structure and think that chapter 1 does not set out the order of events in time.
+
+上面列出的三种看法都相信神是创造主，也都相信人是按神的形像造的。<br>
+People who hold any of the three views in the list believe that God is the Creator and that people are made in God's image.
 
 ## 科学能回答什么，不能回答什么 | What science can and cannot answer
 

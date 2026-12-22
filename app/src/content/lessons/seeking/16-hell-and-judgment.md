@@ -81,6 +81,34 @@ sources:
     url: "https://iep.utm.edu/reli-div/"
     kind: reference
     supports: { zh: "基督徒对没有听过福音之人的不同看法", en: "Differing Christian views on those who never heard the gospel" }
+  - label: { zh: "《威斯敏斯特信条》第 33 章：最后的审判（Bible Presbyterian Church）", en: "Westminster Confession of Faith, chapter 33: The Last Judgment (Bible Presbyterian Church)" }
+    url: "https://bpc.org/wcf-ch-33"
+    kind: primary
+    supports: { zh: "第 2 条：恶人受永远的痛苦", en: "Section 2: eternal torment for the wicked" }
+  - label: { zh: "《奥格斯堡信条》第 17 条：基督再来审判", en: "Augsburg Confession, Article XVII: Christ's Return to Judgment" }
+    url: "https://bookofconcord.org/augsburg-confession/article-xvii/"
+    kind: primary
+    supports: { zh: "信义宗对永远刑罚的教导", en: "Lutheran teaching on everlasting punishment" }
+  - label: { zh: "《天主教教理》1030–1032 条：最后的炼净或炼狱（梵蒂冈）", en: "Catechism of the Catholic Church 1030–1032: The Final Purification, or Purgatory (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.html"
+    kind: primary
+    supports: { zh: "天主教对炼狱的教导", en: "Catholic teaching on purgatory" }
+  - label: { zh: "问答：马利亚、祷告、死亡（美国东正教会）", en: "Questions and answers: Mary, Prayer, Death (Orthodox Church in America)" }
+    url: "https://oca.org/questions/teaching/mary-prayer-death"
+    kind: primary
+    supports: { zh: "东正教为离世的人祷告，不接受炼狱", en: "The Orthodox pray for the departed and do not accept purgatory" }
+  - label: { zh: "《施马加登信条》第二部分第 2 条：论弥撒", en: "Smalcald Articles, Part II, Article II: Of the Mass" }
+    url: "https://bookofconcord.org/smalcald-articles/ii/of-the-mass/"
+    kind: primary
+    supports: { zh: "第 12 段：信义宗不接受炼狱", en: "Paragraph 12: Lutheran rejection of purgatory" }
+  - label: { zh: "《三十九条信纲》（加拿大圣公会）", en: "The Articles of Religion (Anglican Church of Canada)" }
+    url: "https://www.anglican.ca/resources/articles-of-religion/"
+    kind: primary
+    supports: { zh: "第 22 条：圣公会不接受炼狱", en: "Article XXII: Anglican rejection of purgatory" }
+  - label: { zh: "《威斯敏斯特信条》第 32 章：人死后的状态（Bible Presbyterian Church）", en: "Westminster Confession of Faith, chapter 32: The State of Men after Death (Bible Presbyterian Church)" }
+    url: "https://bpc.org/wcf-ch-32"
+    kind: primary
+    supports: { zh: "第 1 条：灵魂离开身体以后只有两个去处", en: "Section 1: only two places for souls apart from the body" }
 ---
 
 ## 耶稣自己讲过审判 | Jesus himself spoke of judgment
@@ -110,15 +138,15 @@ Many Christians understand hell as the final outcome of a person's settled refus
 教会里对最后审判的结果有三种理解。<br>
 Three understandings of the outcome of the final judgment are found in the church.
 
-- **永远的刑罚**：这是历史上多数教会的看法。天主教教导地狱是永远的，主要的痛苦是与神永远隔绝。改革宗、信义宗的信条和多数福音派教会也教导永远的、有知觉的刑罚。经文根据包括马太福音 25:46 和帖撒罗尼迦后书 1:9。东正教同样相信审判的结果是永远的，但常常这样解释：天堂和地狱是人对同一位神的同一种爱的不同经历，爱神的人以此为乐，拒绝神的人以此为苦。<br>
-  **Everlasting punishment**: This has been the view of most churches through history. The Catholic Church teaches that hell is eternal and that its chief punishment is eternal separation from God. The Reformed and Lutheran confessions and most evangelical churches also teach everlasting, conscious punishment. Texts cited include Matthew 25:46 and 2 Thessalonians 1:9. The Orthodox likewise believe the outcome of judgment is eternal, and often explain it this way: heaven and hell are different experiences of the same love of the same God, a joy to those who love him and a torment to those who reject him.
-- **最终消灭**（又叫“有条件的不朽”）：这种看法认为，只有神本来不死，永生是神赐给信的人的礼物，不信的人在审判后最终被消灭，不再存在。经文根据包括耶稣的话：“惟有能把身体和灵魂都灭在地狱里的，正要怕他”（太 10:28）。基督复临安息日会持这种看法。英国福音联盟 2000 年的报告《地狱的性质》指出，永远的刑罚仍是福音派里的主流看法，同时承认这种看法也是福音派可以持有的立场。<br>
-  **Final destruction** (also called conditional immortality): On this view only God is immortal by nature, eternal life is his gift to those who believe, and unbelievers are finally destroyed after judgment and cease to exist. Texts cited include Jesus' words, “fear him who is able to destroy both soul and body in Gehenna” (Matthew 10:28). Seventh-day Adventists hold this view. The Evangelical Alliance UK report The Nature of Hell (2000) noted that everlasting punishment remains the dominant understanding among evangelicals and accepted that this view too is a position evangelicals may hold.
+- **永远的刑罚**：这是历史上多数教会的看法。天主教教导地狱是永远的，主要的痛苦是与神永远隔绝。改革宗的《威斯敏斯特信条》和信义宗的《奥格斯堡信条》也教导，恶人要受永远的痛苦。这也是福音派里的主流看法。经文根据包括马太福音 25:46 和帖撒罗尼迦后书 1:9。东正教同样相信审判的结果是永远的，但常常这样解释：天堂和地狱是人对同一位神的同一种爱的不同经历，爱神的人以此为乐，拒绝神的人以此为苦。<br>
+  **Everlasting punishment**: This has been the view of most churches through history. The Catholic Church teaches that hell is eternal and that its chief punishment is eternal separation from God. The Westminster Confession (Reformed) and the Augsburg Confession (Lutheran) also teach that the wicked will suffer torment without end. This is the dominant view among evangelicals too. Texts cited include Matthew 25:46 and 2 Thessalonians 1:9. The Orthodox likewise believe the outcome of judgment is eternal, and often explain it this way: heaven and hell are different experiences of the same love of the same God, a joy to those who love him and a torment to those who reject him.
+- **最终消灭**（又叫“有条件的不朽”）：这种看法认为，只有神本来不死，永生是神赐给信的人的礼物，不信的人在审判后最终被消灭，不再存在。经文根据包括耶稣的话：“惟有能把身体和灵魂都灭在地狱里的，正要怕他”（太 10:28）。基督复临安息日会持这种看法。英国福音联盟 2000 年的报告《地狱的性质》承认，这种看法也是福音派可以持有的立场。<br>
+  **Final destruction** (also called conditional immortality): On this view only God is immortal by nature, eternal life is his gift to those who believe, and unbelievers are finally destroyed after judgment and cease to exist. Texts cited include Jesus' words, “fear him who is able to destroy both soul and body in Gehenna” (Matthew 10:28). Seventh-day Adventists hold this view. The Evangelical Alliance UK report The Nature of Hell (2000) accepted that this view too is a position evangelicals may hold.
 - **盼望人人最终得救**：少数神学家认为，神的爱最后会赢得所有的人。大多数教会不接受这种看法，认为它和耶稣讲的审判不符。英国福音联盟的那份报告也拒绝了它。也有一些人不敢断言，只说可以这样盼望和祷告。<br>
   **The hope that all will finally be saved**: A minority of theologians hold that God's love will in the end win every person. Most churches do not accept this, judging that it does not fit what Jesus said about judgment, and the Evangelical Alliance report also rejected it. Some others do not assert it and say only that one may hope and pray for it.
 
-另外，天主教还教导“炼狱”：在神的恩典里死去、但还没有完全洁净的人，死后要经过炼净，然后进入天堂。东正教为离世的人祷告，但没有同样的炼狱教义。新教不接受炼狱。<br>
-In addition, the Catholic Church teaches purgatory: those who die in God's grace but are not yet fully purified undergo purification after death and then enter heaven. The Orthodox pray for the departed but have no equivalent doctrine of purgatory. Protestants do not accept purgatory.
+另外，天主教还教导“炼狱”：在神的恩典里死去、但还没有完全洁净的人，死后要经过炼净，然后进入天堂。东正教为离世的人祷告，求神怜悯他们，但不接受炼狱的教义。新教的几份信条也不接受炼狱，例如信义宗的《施马加登信条》、圣公会的《三十九条信纲》。《威斯敏斯特信条》说，圣经只讲到灵魂离开身体以后的两个去处，就是天堂和地狱。<br>
+In addition, the Catholic Church teaches purgatory: those who die in God's grace but are not yet fully purified undergo purification after death and then enter heaven. The Orthodox pray for the departed and ask God to have mercy on them, but they do not accept the doctrine of purgatory. Several Protestant confessions also reject purgatory, such as the Lutheran Smalcald Articles and the Anglican Thirty-Nine Articles. The Westminster Confession says that Scripture speaks of only two places for souls after they leave the body, heaven and hell.
 
 ## 没有听过福音的人怎么办 | What about those who never heard?
 

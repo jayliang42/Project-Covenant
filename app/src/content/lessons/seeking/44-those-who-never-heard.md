@@ -52,6 +52,22 @@ sources:
     url: "https://en.wikipedia.org/wiki/Fate_of_the_unlearned"
   - label: { zh: "梵二《教会宪章》第 16 节", en: "Second Vatican Council, Lumen Gentium 16" }
     url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html"
+  - label: { zh: "爱任纽《驳异端》第四卷第 27 章", en: "Irenaeus, Against Heresies, Book IV, chapter 27" }
+    url: "https://www.newadvent.org/fathers/0103427.htm"
+    kind: primary
+    supports: { zh: "第 2 段：主下到地底下传讲", en: "Section 2: the Lord preaching beneath the earth" }
+  - label: { zh: "亚历山大的革利免《杂记》第六卷", en: "Clement of Alexandria, The Stromata, Book VI" }
+    url: "https://www.newadvent.org/fathers/02106.htm"
+    kind: primary
+    supports: { zh: "第 6 章：福音传给阴间的犹太人和外邦人", en: "Chapter 6: the gospel preached to Jews and Gentiles in Hades" }
+  - label: { zh: "彼得前书 3 章和注释（美国天主教主教团）", en: "1 Peter 3 with notes (United States Conference of Catholic Bishops)" }
+    url: "https://bible.usccb.org/bible/1peter/3"
+    kind: reference
+    supports: { zh: "3:19 的注释：“监狱里的灵”的两种解释", en: "Note on 3:19: two explanations of the “spirits in prison”" }
+  - label: { zh: "彼得前书 4 章和注释（美国天主教主教团）", en: "1 Peter 4 with notes (United States Conference of Catholic Bishops)" }
+    url: "https://bible.usccb.org/bible/1peter/4"
+    kind: reference
+    supports: { zh: "4:6 的注释：“死人”指谁", en: "Note on 4:6: who “the dead” are" }
 ---
 
 ## 一个很自然的问题 | A natural question
@@ -79,8 +95,8 @@ Christians agree that salvation is through Jesus, but they differ about those wh
   **One must hear and believe in this life**: Augustine held that those who never heard the gospel cannot be saved. Paul's question, “How will they believe in him whom they have not heard?” (Romans 10:14), fits this view.
 - **借着基督得救，却不一定明确知道他**：有些神学家认为，一些没有听过的人可能凭着对神有限的认识回应神，仍然是因基督的工作得救。天主教梵二会议说，那些“非因自己的过错”而不认识福音、却真诚寻求神、在恩典推动下按良心去行神旨意的人，也能得救。<br>
   **Saved through Christ without explicitly knowing him**: some theologians hold that some who never heard may respond to God with the knowledge they have and still be saved because of Christ's work. The Second Vatican Council said that those who “through no fault of their own do not know the Gospel” but “sincerely seek God” and, moved by grace, try to do his will as their conscience shows it, can attain salvation.
-- **死后还有机会听**：早期教会的一些作者认为，基督曾向死人传福音。这种看法常和彼得前书 3:19、4:6 连在一起。这两处经文本身并不容易解释。<br>
-  **A chance to hear after death**: some early church writers held that Christ preached to the dead. This view is often linked with 1 Peter 3:19 and 4:6. These two passages are not easy to interpret.
+- **死后还有机会听**：早期教会的一些作者认为，基督曾向死人传福音。2 世纪的爱任纽转述一位长老的教导，说主下到地底下，向从前盼望他的义人、先知和列祖传讲。亚历山大的革利免认为，阴间的外邦人也有机会听见并相信。革利免在这里用了彼得前书 3:19-20 的说法。这处经文并不容易解释：“监狱里的灵”可能指洪水时代的罪人，也可能指敌对神的天使。彼得前书 4:6 说福音也曾传给死人。这里的“死人”可能指 3:19 里洪水时代的罪人，但许多学者认为，他们是生前听过福音、后来去世的基督徒。<br>
+  **A chance to hear after death**: some early church writers held that Christ preached to the dead. In the second century Irenaeus passed on the teaching of an elder, that the Lord went down beneath the earth and preached to the righteous, the prophets and the patriarchs, who had hoped in him. Clement of Alexandria thought that Gentiles among the dead also had a chance to hear and believe. Clement here echoes 1 Peter 3:19-20. That passage is not easy to interpret: the “spirits in prison” may be sinners from the time of the flood, or angels hostile to God. 1 Peter 4:6 says the gospel was preached even to the dead. These “dead” may be the sinners of the flood in 3:19, but many scholars take them to be Christians who heard the gospel while alive and have since died.
 - **把不知道的交给神**：有的基督徒在这个问题上不下结论，把它交给神的公义和怜悯。例如有的教会在葬礼祷文中，把不确定是不是基督徒的逝者交托给神，相信神会行公义。“隐秘的事是属耶和华我们神的；惟有明显的事是永远属我们和我们子孙的”（申 29:29）。<br>
   **Leaving the unknown with God**: some Christians draw no firm conclusion on this question and leave it with God's justice and mercy. Some churches, for example, use a funeral prayer that commends to God those who were not known to be Christian, trusting that God will do right. “The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever” (Deuteronomy 29:29).
 
