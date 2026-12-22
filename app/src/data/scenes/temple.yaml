@@ -16,7 +16,7 @@ stations:
   verses: [1 Kings 6:2, 1 Kings 6:7, 1 Kings 6:36]
   about: { zh: "所罗门在作王的第四年动工，用了七年建成。石头在山里就凿好了，建殿的地方听不见铁器的响声。这里的米数按 1 肘约 45 厘米换算。", en: "Solomon began to build in the fourth year of his reign, and the work took seven years. The stone was cut at the quarry, so no iron tool was heard where the house stood. The metres here take a cubit as about 45 cm." }
   stated: { zh: "殿的长宽高，石头先凿好，内院的墙用三层石头、一层香柏木", en: "The length, width and height, the stone cut beforehand, and an inner court wall of three courses of stone and one of cedar" }
-  guess: { zh: "院子有多大，门在哪里，屋顶、台阶和周围的房子", en: "The size of the courts, the place of the gates, the roof, the steps and the buildings around" }
+  guess: { zh: "院子有多大，门在哪里，铺地、山坡和城，平的屋顶，廊子有多高，窗户有几扇", en: "The size of the courts, the gate, the paving, the hill and the town, the flat roof, the height of the porch, and the number of windows" }
   history:
   - text: { zh: "圣殿原址从来没有发掘过，所以考古没有关于这座建筑的直接资料。研究靠的是圣经经文，以及和别处出土的东西作比较。", en: "The site of the temple has never been excavated, so archaeology has no direct data on the building. Research depends on the biblical text and on comparison with other finds." }
     source: { label: { zh: "加芬克尔、穆姆丘奥卢，2019 年", en: "Garfinkel and Mumcuoglu, 2019" }, url: "https://www.mdpi.com/2077-1444/10/3/198" }
@@ -33,7 +33,7 @@ stations:
   verses: [2 Chronicles 4:1, 1 Kings 8:64]
   about: { zh: "这个尺寸只记在历代志下。奉献圣殿那天，祭物太多，连这么大的坛也容不下。", en: "Only 2 Chronicles gives this size. On the day of dedication there were so many offerings that even this altar could not hold them." }
   stated: { zh: "坛的尺寸，坛在殿的前面", en: "The size, and that the altar stood in front of the house" }
-  guess: { zh: "四角、上坛的斜坡，坛里面用什么填实", en: "The horns, the ramp, and what filled the inside" }
+  guess: { zh: "四角、坛上的横边、南边的斜坡、木柴，离廊子有多远", en: "The horns, the ledge, the ramp on the south side, the wood, and the distance from the porch" }
   history:
   - text: { zh: "别是巴出土了一座大型有角祭坛的石头，它们后来被砌进了一道墙里。第一次复原以后，又发现了一些石头，说明原来的坛比复原的更宽：宽将近9英尺，高约5英尺（约2.7米和1.5米）。历代志下4:1的铜坛大得多，长宽各20肘、高10肘，约9×9×4.5米。", en: "Stones from a large horned altar were found at Beersheba, reused in a wall. After a first model was built, more stones showed that the altar had been wider: nearly nine feet wide and about five feet high (about 2.7 by 1.5 m). The bronze altar in 2 Chronicles 4:1 is much larger, 20 by 20 by 10 cubits, about 9 by 9 by 4.5 m." }
     source: { label: { zh: "COJS", en: "COJS" }, url: "https://cojs.org/large_horned_altar-_10th-8th_century_bce/" }
@@ -44,7 +44,7 @@ stations:
   verses: [1 Kings 7:23, 1 Kings 7:25, 1 Kings 7:26]
   about: { zh: "这是一个装水的大铜盆，由十二只铜牛驮着，每一面三只。历代志下 4:6 说，祭司在这里洗濯。它能装多少水，两卷书记的数字不同：列王纪上是二千罢特，历代志下 4:5 是三千罢特。", en: "This is a great bronze basin of water carried by twelve bronze oxen, three on each side. 2 Chronicles 4:6 says the priests washed in it. The two books give different figures for how much it held: 2,000 baths in 1 Kings, and 3,000 in 2 Chronicles 4:5." }
   stated: { zh: "十二只牛，朝四个方向，每一面三只；边像百合花", en: "Twelve oxen, three facing each way, and a rim like a lily flower" }
-  guess: { zh: "盆身的弧度，牛的高矮，祭司怎样取到水", en: "The curve of the bowl, the height of the oxen, and how the priests reached the water" }
+  guess: { zh: "盆身的弧度和花瓣的数目，牛的高矮，5 肘是不是连牛一起算。这里让人站得高一些，好看见水面", en: "The curve of the bowl, the number of petals, the height of the oxen, and whether the 5 cubits include them. The view here is raised so that the water can be seen" }
   history:
   - text: { zh: "公元1世纪的约瑟夫把铜海写成半球形，容量是3,000罢特，和历代志下的数字相同。", en: "Josephus, writing in the 1st century AD, pictures the Sea as a hemisphere and gives it 3,000 baths, the figure in 2 Chronicles." }
     source: { label: { zh: "约瑟夫《犹太古史》", en: "Josephus, Antiquities" }, url: "https://lexundria.com/j_aj/8.61-8.98/wst" }
@@ -65,7 +65,7 @@ stations:
   verses: [1 Kings 7:27, 1 Kings 7:29, 1 Kings 7:38, 1 Kings 7:39]
   about: { zh: "每个铜座有四个铜轮，上面放一个铜盆。殿的右边五座，左边五座。历代志下 4:6 说，燔祭要用的东西在盆里洗。", en: "Each stand has four bronze wheels and carries a bronze basin. Five stood on the right side of the house and five on the left. 2 Chronicles 4:6 says that what belonged to the burnt offering was washed in the basins." }
   stated: { zh: "一共十座，样式一样；嵌板上有狮子、牛和基路伯", en: "Ten of them, all alike, with lions, oxen and cherubim on the panels" }
-  guess: { zh: "嵌板怎样排，轮子有几根辐条，盆有多深", en: "The layout of the panels, the number of spokes, and the depth of the basins" }
+  guess: { zh: "铜座摆在哪里，嵌板怎样排，轮子有八根辐条，一共有多高", en: "Where the stands stood, the layout of the panels, the eight spokes, and the total height" }
   history:
   - text: { zh: "大英博物馆藏有一个铜座，可能来自塞浦路斯，年代约为公元前1250至前1100年，有四个六辐轮子。镂空的侧板上有人面狮身兽、狮子和战车。不算轮子，它高29厘米。", en: "The British Museum has a bronze stand, probably from Cyprus, dated about 1250 to 1100 BC, that runs on four six-spoked wheels. Its open panels include a sphinx, a lion and a chariot. Without the wheels it is 29 cm high." }
     source: { label: { zh: "大英博物馆", en: "British Museum" }, url: "https://www.britishmuseum.org/collection/object/G_1946-1017-1" }
@@ -80,7 +80,7 @@ stations:
   verses: [1 Kings 7:15, 1 Kings 7:16, 1 Kings 7:21]
   about: { zh: "廊子前面立着两根铜柱，右边的叫雅斤，左边的叫波阿斯。殿面向东，所以走进去的人会看见雅斤在自己的左手边。历代志下 3:15 说柱子高 35 肘，这个场景用的是列王纪上的数字。", en: "Two bronze pillars stood at the porch. The right one was called Jachin and the left one Boaz. The house faced east, so a person walking in would see Jachin on the left hand. 2 Chronicles 3:15 gives a height of 35 cubits. The scene uses the figure in 1 Kings." }
   stated: { zh: "两根柱子的名字和尺寸，柱顶有网子、链子、石榴和百合花", en: "The names and sizes, and capitals with nets, chains, pomegranates and lilies" }
-  guess: { zh: "柱子有没有撑着屋顶，廊子有多高，各样装饰怎样拼在一起", en: "Whether the pillars held up a roof, the height of the porch, and how the ornaments fitted together" }
+  guess: { zh: "柱子单独立着，没有撑屋顶；柱脚的样子，网子、链子和百合花怎样拼在一起", en: "That the pillars stood free and held up no roof, the bases, and how the nets, chains and lilies fitted together" }
   history:
   - text: { zh: "有些学者认为雅斤和波阿斯是独立的柱子，上面什么也不承托。加芬克尔和穆姆丘奥卢认为，它们更可能撑着廊子的顶。", en: "Some scholars think Jachin and Boaz stood free and carried nothing. Garfinkel and Mumcuoglu think it more likely that they held up a roof over the porch." }
     source: { label: { zh: "加芬克尔、穆姆丘奥卢，2019 年", en: "Garfinkel and Mumcuoglu, 2019" }, url: "https://www.mdpi.com/2077-1444/10/3/198" }
@@ -103,7 +103,7 @@ stations:
   verses: [1 Kings 6:17, 1 Kings 7:48, 1 Kings 7:49]
   about: { zh: "屋里点着十个金灯台，左右各五个，还有金坛和摆陈设饼的桌子。列王纪上写一张桌子，历代志下 4:8 写十张。", en: "Ten gold lampstands stood here, five on each side, with the gold altar and the table for the bread. 1 Kings names one table, and 2 Chronicles 4:8 has ten." }
   stated: { zh: "十个灯台，金坛，摆陈设饼的桌子", en: "Ten lampstands, the gold altar, and the table for the bread" }
-  guess: { zh: "灯台的样子，经文没有提到枝子；还有窗户的大小和屋里的明暗", en: "The form of the lampstands, since the text mentions no branches, and the size of the windows and the light inside" }
+  guess: { zh: "灯台的样子，经文没有提到枝子，这里只画一根直杆和一盏灯。桌子照列王纪画了一张。还有窗户的大小、屋顶的梁和屋里的明暗", en: "The form of the lampstands: the text mentions no branches, so each has one plain shaft and one lamp. One table is shown, as in Kings. Also the size of the windows, the ceiling beams and the light" }
   history:
   - text: { zh: "土耳其南部的塔伊纳特丘有两座铁器时代的神庙，廊子、大殿和内殿排成一线。它们没有旁屋，而圣经写的所罗门圣殿有。", en: "At Tell Tayinat in southern Turkey, two temples of the Iron Age had a porch, a main room and an inner room in a line. They had no side rooms, which the Bible gives to Solomon's temple." }
     source: { label: { zh: "加芬克尔、穆姆丘奥卢，2019 年", en: "Garfinkel and Mumcuoglu, 2019" }, url: "https://www.mdpi.com/2077-1444/10/3/198" }
@@ -118,7 +118,7 @@ stations:
   verses: [1 Kings 6:18, 1 Kings 6:22, 1 Kings 6:29]
   about: { zh: "墙从里面贴上香柏木板，刻着基路伯、棕树和开放的花，再贴上金子。", en: "The walls were lined with cedar boards, carved with cherubim, palm trees and open flowers, and covered with gold." }
   stated: { zh: "雕刻的三样东西，和墙上的金子", en: "The three kinds of carving, and the gold" }
-  guess: { zh: "图案的大小和排法，基路伯的样子", en: "The size and order of the figures, and the look of the cherubim" }
+  guess: { zh: "图案的大小和排法，基路伯的样子。经文说全都贴了金子，这里让图案之间透出一点香柏木的颜色", en: "The size and order of the figures, and the look of the cherubim. The text says all was covered with gold. Here some cedar shows through between the figures" }
   history:
   - text: { zh: "公元前7世纪的亚述王以撒哈顿说，他用金子贴亚述城一座神庙的墙，好像抹灰泥一样。可见君王会这样记述自己的工程，但这不能证明耶路撒冷用了多少金子。", en: "The Assyrian king Esarhaddon, in the 7th century BC, says that he covered the walls of a temple at Ashur with gold like plaster. Kings did make this kind of claim. It does not prove how much gold was in Jerusalem." }
     source: { label: { zh: "诺沃特尼论亚述建庙", en: "Novotny on Assyrian temple building" }, url: "https://epub.ub.uni-muenchen.de/31839/1/Novotny_Jamie_Temple_Building_in_Assyria.pdf" }
@@ -139,7 +139,7 @@ stations:
   verses: [1 Kings 6:31, 1 Kings 6:32, 2 Chronicles 3:14]
   about: { zh: "列王纪上写的是两扇贴金的橄榄木门，历代志下写的是一幅幔子，用蓝色、紫色、朱红色线和细麻织成，上面绣着基路伯。这个场景两样都放上了。", en: "1 Kings describes two doors of olive wood covered with gold. 2 Chronicles describes a veil of blue, purple, crimson and fine linen, with cherubim on it. The scene shows both." }
   stated: { zh: "门的木料和雕刻，幔子的颜色", en: "The wood and the carving of the doors, and the colours of the veil" }
-  guess: { zh: "门和幔子怎样装在一起，门平时开着还是关着", en: "How the doors and the veil fitted together, and whether the doors stood open" }
+  guess: { zh: "门有多高，平时开着还是关着，链子怎样挂，幔子挂在哪里、是什么花样", en: "The height of the doors, whether they stood open, how the chains hung, and the place and pattern of the veil" }
   history:
   - text: { zh: "列王纪说内殿有橄榄木的门扇，历代志下3:14说有幔子。一部较早的注释认为，幔子似乎是从会幕的记载借来的。", en: "Kings gives the inner room olive-wood doors, and 2 Chronicles 3:14 gives it a veil. An older commentary says that the veil seems to have been taken over from the tabernacle account." }
     source: { label: { zh: "《剑桥圣经》旧注释", en: "Cambridge Bible (older commentary)" }, url: "https://biblehub.com/commentaries/cambridge/2_chronicles/3.htm" }
@@ -150,7 +150,7 @@ stations:
   verses: [1 Kings 6:20, 1 Kings 6:27, 1 Kings 8:6, 1 Kings 8:9]
   about: { zh: "约柜安放在两个大基路伯的翅膀底下。基路伯用橄榄木做成，贴上金子，高 10 肘，约 4.5 米。平时进这里的只有大祭司，一年一次（利 16 章）。", en: "The ark rests beneath the wings of two great cherubim. They were made of olive wood covered with gold and stood 10 cubits high, about 4.5 m. In ordinary times only the high priest entered here, once a year (Leviticus 16)." }
   stated: { zh: "翅膀张开，外边的碰到两面墙，里边的彼此相接；约柜里只有两块石版", en: "The outer wings touched the two walls and the inner wings met; in the ark were only the two stone tablets" }
-  guess: { zh: "基路伯的身体是什么样子，约柜朝哪个方向", en: "What the bodies of the cherubim looked like, and which way the ark lay" }
+  guess: { zh: "基路伯的身体是什么样子，约柜朝哪个方向。约柜盖上的小基路伯取自出埃及记 25 章。这里的光只是为了让人看得见", en: "What the bodies of the cherubim looked like, and which way the ark lay. The small cherubim on the lid come from Exodus 25. The light is only there so that the room can be seen" }
   history:
   - text: { zh: "公元1世纪的约瑟夫谈到所罗门的基路伯时说，没有人说得出它们是什么样子，连猜也猜不出。", en: "Josephus, in the 1st century AD, says of Solomon's cherubim that nobody can say or even guess what they looked like." }
     source: { label: { zh: "约瑟夫《犹太古史》", en: "Josephus, Antiquities" }, url: "https://lexundria.com/j_aj/8.73/wst" }
@@ -171,7 +171,7 @@ stations:
   verses: [1 Kings 8:10, 1 Kings 8:11, 1 Kings 8:27]
   about: { zh: "祭司把约柜抬进内殿，退出来的时候，云充满了殿，他们站不住，不能供职。所罗门随后祷告说，天和天上的天尚且不足神居住，何况他所建的这殿。", en: "When the priests had brought in the ark and come out again, the cloud filled the house, and they could not stand to serve. Solomon then prayed that even heaven and the heaven of heavens cannot contain God, how much less this house that he had built." }
   stated: { zh: "祭司出来以后云充满了殿，他们不能站立供职", en: "The cloud filled the house when the priests came out, and they could not stand to serve" }
-  guess: { zh: "云的颜色和形状，那时是什么时辰，众人站在哪里", en: "The colour and shape of the cloud, the hour, and where the people stood" }
+  guess: { zh: "云的颜色和形状，画成傍晚，众人站在哪里。云充满殿和后来的祷告不是同一刻，天上降下的火（代下 7:1）没有画", en: "The colour and shape of the cloud, the evening hour, and where the people stood. The prayer came after the cloud. The fire from heaven in 2 Chronicles 7:1 is not shown" }
   history:
   - text: { zh: "有一个拇指大小的象牙石榴，上面刻着古希伯来文，曾有人把它和所罗门圣殿联系起来。2005年，一个学者委员会认定铭文是伪造的。2015年，三位专家重新检查，其中一位改变了看法，涉及一个原先对真实性不利的字母。因为真伪有争议，我们不拿它当证据。", en: "A thumb-sized ivory pomegranate with an old Hebrew inscription was once linked to Solomon's temple. In 2005 a committee of scholars concluded that the inscription is a forgery. In 2015 three specialists examined it again, and one of them changed her mind about a letter that had counted against it. Because its authenticity is disputed, we do not use it as evidence." }
     source: { label: { zh: "《圣经考古评论》网站", en: "Biblical Archaeology Society" }, url: "https://www.biblicalarchaeology.org/daily/biblical-artifacts/artifacts-and-the-bible/ivory-pomegranate-relic-from-solomons-temple/" }
