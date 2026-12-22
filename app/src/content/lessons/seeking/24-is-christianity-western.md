@@ -37,7 +37,7 @@ check:
       - { zh: "1807 年，马礼逊来华的时候", en: "1807, when Robert Morrison arrived" }
       - { zh: "1949 年以后，改革开放之前", en: "After 1949, before the reform era" }
     answer: 0
-    explain: { zh: "碑立于主后 781 年，记载阿罗本在 635 年来到长安。这比基督教传到北欧的一些地方还早。", en: "The stele, erected in AD 781, records that Alopen reached Chang'an in 635. This is earlier than Christianity reached some parts of northern Europe." }
+    explain: { zh: "碑立于主后 781 年，记载阿罗本在 635 年来到长安。有记载的第一次向丹麦传教，大约在 710 年，比这晚。", en: "The stele, erected in AD 781, records that Alopen reached Chang'an in 635. The first recorded mission to Denmark came later, around 710." }
   - q: { zh: "按皮尤研究中心 2011 年的报告，大约多少比例的基督徒住在“全球南方”（非洲、拉丁美洲和亚洲大部分地区）？", en: "According to the Pew Research Center's 2011 report, about what share of Christians live in the Global South?" }
     options:
       - { zh: "约 61%", en: "About 61%" }
@@ -67,6 +67,14 @@ sources:
     supports: { zh: "使徒多马的传统，以及 6 世纪初马拉巴尔的教会", en: "The tradition of the apostle Thomas, and the church in Malabar in the early sixth century" }
   - label: { zh: "全球基督教（皮尤研究中心，2011）", en: "Global Christianity (Pew Research Center, 2011)" }
     url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/"
+  - label: { zh: "亚历山大学派（《新天主教百科全书》，Encyclopedia.com）", en: "Alexandria, School of (New Catholic Encyclopedia, Encyclopedia.com)" }
+    url: "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alexandria-school"
+    kind: reference
+    supports: { zh: "亚历山大很早就是基督教学术的中心，以及奥利金大约在 203 年的工作", en: "Alexandria as an early centre of Christian learning, and Origen's work there around 203" }
+  - label: { zh: "基督教传到丹麦（丹麦国家博物馆）", en: "Christianity comes to Denmark (National Museum of Denmark)" }
+    url: "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/"
+    kind: reference
+    supports: { zh: "大约 710 年的传教，以及哈拉尔王接受基督教的年代", en: "The mission around 710, and the date of King Harald's adoption of Christianity" }
 ---
 
 ## 为什么会有这个印象 | Where the impression comes from
@@ -84,15 +92,15 @@ On the day of Pentecost, those who heard the disciples were Jews and converts to
 
 ## 早期向东、向南传 | Spreading east and south early on
 
-- **非洲**：埃及的亚历山大城很早就是基督教的中心。在今天埃塞俄比亚一带的阿克苏姆王国，埃扎纳王大约在主后 333 年归信基督；EBSCO 的资料称埃塞俄比亚是“非洲最古老的基督教国家”。<br>
-  **Africa**: Alexandria in Egypt was a centre of Christianity very early. In the kingdom of Aksum, in today's Ethiopia, King Ezana became a Christian around AD 333; an EBSCO reference calls Ethiopia “the oldest Christian state in Africa.”
+- **非洲**：埃及的亚历山大城很早就是基督教学术的中心，大约 203 年，奥利金在那里负责教导准备受洗的人。在今天埃塞俄比亚一带的阿克苏姆王国，埃扎纳王大约在主后 333 年归信基督；EBSCO 的资料称埃塞俄比亚是“非洲最古老的基督教国家”。<br>
+  **Africa**: Alexandria in Egypt became a centre of Christian learning early on. Around AD 203 Origen was put in charge of teaching those preparing for baptism there. In the kingdom of Aksum, in today's Ethiopia, King Ezana became a Christian around AD 333; an EBSCO reference calls Ethiopia “the oldest Christian state in Africa.”
 - **印度**：印度西南部喀拉拉一带的“多马派基督徒”，按他们自己的传统，信仰来自使徒多马。6 世纪初，旅行者科斯马斯（Cosmas Indicopleustes）已经提到马拉巴尔有一间教会。<br>
   **India**: The Thomas Christians of Kerala in southwestern India trace their faith, by their own tradition, to the apostle Thomas. In the early sixth century the traveller Cosmas Indicopleustes already mentioned a church in Malabar.
 - **中国**：西安的“大秦景教流行中国碑”立于主后 781 年，记载东方教会的阿罗本在 635 年来到长安，受到唐太宗的接待。“扎根成长”路径里“圣经怎样来到中文世界”一课讲得更详细。<br>
   **China**: The Nestorian Stele in Xi'an, erected in AD 781, records that Alopen of the Church of the East reached Chang'an in 635 and was received by Emperor Taizong. The lesson on the Bible in the Chinese world, in the Going Deeper path, says more.
 
-这些都比基督教传到北欧的一些地方还早。<br>
-All of this came earlier than Christianity reached some parts of northern Europe.
+按丹麦国家博物馆的介绍，有记载的第一次向丹麦传教大约在 710 年，比阿罗本到长安还晚。丹麦王哈拉尔（Harald Bluetooth）到 10 世纪后半叶才宣布接受基督教。<br>
+According to the National Museum of Denmark, the first recorded mission to Denmark was around 710, later even than Alopen's arrival in Chang'an. King Harald Bluetooth announced the adoption of Christianity only in the second half of the tenth century.
 
 ## 今天的基督徒住在哪里 | Where Christians live today
 

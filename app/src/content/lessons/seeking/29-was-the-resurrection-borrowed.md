@@ -63,8 +63,8 @@ In 1890 the British anthropologist James Frazer published *The Golden Bough*. He
 
 ## 后来的学者怎样看 | What later scholars said
 
-20 世纪后期，很多学者开始批评这个类别。宗教学者乔纳森·史密斯（Jonathan Z. Smith）1987 年在《宗教百科全书》里写道，“死而复活之神”这个说法基本上是一个误称，是根据想象的重建和年代很晚、意思很含糊的文本得出来的。到 20 世纪末，多数学者认为，弗雷泽列出的那些神是死了，但并没有复活。<br>
-In the late twentieth century many scholars began to criticize the category. In 1987 the scholar of religion Jonathan Z. Smith wrote in the *Encyclopedia of Religion* that “dying and rising gods” was largely a misnomer, based on imaginative reconstructions and on very late or highly ambiguous texts. By the end of the century most scholars held that the gods on Frazer's list died but did not rise.
+20 世纪后期，很多学者开始批评这个类别。宗教学者乔纳森·史密斯（Jonathan Z. Smith）1987 年在《宗教百科全书》里写道，“死而复活之神”这个说法基本上是一个误称，是根据想象的重建和年代很晚、意思很含糊的文本得出来的。到 20 世纪末，学界的共识是，弗雷泽列出的那些神，大多数只是死了，并没有复活。<br>
+In the late twentieth century many scholars began to criticize the category. In 1987 the scholar of religion Jonathan Z. Smith wrote in the *Encyclopedia of Religion* that “dying and rising gods” was largely a misnomer, based on imaginative reconstructions and on very late or highly ambiguous texts. By the end of the century the scholarly consensus was that most of the gods on Frazer's list only died and did not rise.
 
 也有不同的声音。瑞典学者梅廷格（Tryggve Mettinger）2001 年出书，认为古代近东确实有一些神死了又复活。2009 年的一部百科全书说，学界对这个问题的共识并不清楚，有些学者仍认为这个类别可以用。所以这个题目还在讨论中。<br>
 There are other voices. In 2001 the Swedish scholar Tryggve Mettinger argued that some ancient Near Eastern gods really did die and rise. A 2009 encyclopedia describes the scholarly consensus as ambiguous, with some still finding the category useful. So the subject is still under discussion.

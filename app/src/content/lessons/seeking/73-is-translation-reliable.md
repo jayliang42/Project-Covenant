@@ -18,8 +18,10 @@ sources:
     supports: { zh: "摩西五经在主前 3 世纪前半译成希腊文，先知书和其他经卷在主前 2 世纪由不同的人翻译", en: "The Law was translated in the first half of the third century BC, the Prophets and Writings by various people in the second century" }
   - label: { zh: "和合本（维基百科）", en: "Chinese Union Version (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Chinese_Union_Version"
-  - label: { zh: "七十士译本（大英百科全书）", en: "Septuagint (Britannica)" }
-    url: "https://www.britannica.com/topic/Septuagint"
+  - label: { zh: "奥古斯丁《上帝之城》卷 18（英译，New Advent）", en: "Augustine, City of God, Book 18 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/120118.htm"
+    kind: primary
+    supports: { zh: "第 43 章说教会接受七十士译本，说希腊语的基督徒使用它", en: "Chapter 43 says the church accepted the Septuagint and Greek-speaking Christians used it" }
 scripture:
   - ref: 尼希米记 8:8
     refEn: Nehemiah 8:8
@@ -60,8 +62,8 @@ check:
 
 ## 不是传话游戏 | Not a game of telephone
 
-传话游戏的问题，在于每个人只听见上一个人的话，听不到最初的那句。圣经翻译通常不是这样做的：近几十年出版的主要中英文译本，多数是学者根据希伯来文、亚兰文和希腊文的校勘本直接翻译的。译者手里有最早的文字，也有大量古代抄本可以比对。中文《和合本》（1919）情况有些不同：它以英文《修订本》为基础，再用原文核对。“新旧约抄本是怎么保存下来的”一课讲了抄本，“圣经是怎样传到我们手中的”一课介绍了中英文译本。<br>
-The trouble with the telephone game is that each person hears only the previous person, never the original sentence. Bible translation is usually not done this way: most major Chinese and English translations of recent decades were made by scholars directly from critical editions of the Hebrew, Aramaic, and Greek texts. The translators have the earliest wording in front of them, along with many ancient manuscripts to compare. The Chinese Union Version (1919) is somewhat different: it took the English Revised Version as its base and checked it against the original languages. The lesson on manuscripts discusses the manuscripts, and the lesson on how the Bible came to us introduces Chinese and English translations.
+传话游戏的问题，在于每个人只听见上一个人的话，听不到最初的那句。圣经翻译通常不是这样做的：近几十年出版的主要中英文译本，多数是学者根据希伯来文、亚兰文和希腊文的校勘本直接翻译的。译者手里有原文的校勘本，也有大量古代抄本可以比对。中文《和合本》（1919）情况有些不同：它以英文《修订本》为基础，再用原文核对。“新旧约抄本是怎么保存下来的”一课讲了抄本，“圣经是怎样传到我们手中的”一课介绍了中英文译本。<br>
+The trouble with the telephone game is that each person hears only the previous person, never the original sentence. Bible translation is usually not done this way: most major Chinese and English translations of recent decades were made by scholars directly from critical editions of the Hebrew, Aramaic, and Greek texts. The translators have the text in its original languages in front of them, along with many ancient manuscripts to compare. The Chinese Union Version (1919) is somewhat different: it took the English Revised Version as its base and checked it against the original languages. The lesson on manuscripts discusses the manuscripts, and the lesson on how the Bible came to us introduces Chinese and English translations.
 
 ## 译本之间的差别通常是什么 | What the differences between translations usually are
 
@@ -78,10 +80,10 @@ Reading several translations together, you will see differences, such as:
 这些差别，好的译本通常会在小字注明。和合本里常见的“或译”“原文是”就是这样的注。比如约翰福音 3:17：“因为神差他的儿子降世，不是要定世人的罪（或译：审判世人；下同），乃是要叫世人因他得救。”（约 3:17）。译者把另一种可能的翻译告诉读者，让读者自己看见。<br>
 Good translations usually mark such differences in a note. The Chinese Union Version's frequent notes, “or translated” and “the original is,” are notes of this kind. For example, in John 3:17 the Chinese Union Version translates one phrase “condemn the world” and adds a note that it can also be translated “judge the world.” The translators show the reader the other possible rendering.
 
-## 圣经从一开始就在翻译 | Translation from early on
+## 圣经很早就有翻译 | Translation from early on
 
-翻译并不是现代才有的事。根据《大英百科全书》，旧约在主前 3 到 2 世纪被译成希腊文，称为七十士译本，早期许多基督徒都使用这个译本。尼希米记里，以斯拉等人向百姓念律法书的时候，“清清楚楚地念神的律法书，讲明意思，使百姓明白所念的。”（尼 8:8）。神的话要让人听得明白。“读尼希米记 8 章：清清楚楚地念，讲明意思”一课读了这一段。<br>
-Translation is nothing new. According to Britannica, the Old Testament was translated into Greek in the 3rd and 2nd centuries BC, in what is called the Septuagint, and many early Christians relied on it. In Nehemiah, when Ezra and others read the law to the people, “They read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading” (Nehemiah 8:8). God's word is meant to be understood. The lesson on Nehemiah 8 reads this passage.
+翻译并不是现代才有的事。旧约在主前 3 到 2 世纪被译成希腊文，称为七十士译本。教父奥古斯丁说，教会接受了这个译本，说希腊语的基督徒也使用它。尼希米记里，以斯拉等人向百姓念律法书的时候，“清清楚楚地念神的律法书，讲明意思，使百姓明白所念的。”（尼 8:8）。神的话要让人听得明白。“读尼希米记 8 章：清清楚楚地念，讲明意思”一课读了这一段。<br>
+Translation is nothing new. The Old Testament was translated into Greek in the 3rd and 2nd centuries BC, in what is called the Septuagint. The church father Augustine says that the church accepted this translation and that Greek-speaking Christians used it. In Nehemiah, when Ezra and others read the law to the people, “They read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading” (Nehemiah 8:8). God's word is meant to be understood. The lesson on Nehemiah 8 reads this passage.
 
 ## 用自己的乡谈听见 | Hearing in our own language
 

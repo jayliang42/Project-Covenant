@@ -39,14 +39,14 @@ check:
       - { zh: "作者没有逐字照抄，但在“犹太人的王”上一致", en: "The writers differ in wording and agree on “King of the Jews”" }
       - { zh: "这件事一定是后来的人自己编出来的", en: "The event must have been invented later" }
     answer: 1
-    explain: { zh: "《马可福音》写“犹太人的王”，《约翰福音》写“犹太人的王，拿撒勒人耶稣”。牌子可能用三种文字写成（约 19:20），作者也可能各自概括。主要内容是一致的。", en: "Mark has “THE KING OF THE JEWS,” and John has “JESUS OF NAZARETH, THE KING OF THE JEWS.” The sign may have been written in three languages (John 19:20), and each author may have summarized it in his own way. The main content agrees." }
-  - q: { zh: "几个证人讲同一件事，细节有出入，主要内容一致。这一课说法庭通常怎样看？", en: "When several witnesses agree on the main events and differ in details, how does this lesson say courts usually view it?" }
+    explain: { zh: "《马可福音》写“犹太人的王”，《约翰福音》写“犹太人的王，拿撒勒人耶稣”。牌子用三种文字写成（约 19:20），作者也可能各自概括。主要内容是一致的。", en: "Mark has “THE KING OF THE JEWS,” and John has “JESUS OF NAZARETH, THE KING OF THE JEWS.” The sign was written in three languages (John 19:20), and each author may have summarized it in his own way. The main content agrees." }
+  - q: { zh: "几个证人讲同一件事，细节有出入，主要内容一致。这一课说人们通常怎样看？", en: "When several witnesses agree on the main events and differ in details, how does this lesson say people usually view it?" }
     options:
-      - { zh: "认为这样的证词比较可信", en: "As more credible testimony" }
+      - { zh: "认为这样的证词比较可信", en: "As more believable testimony" }
       - { zh: "认为证人中间一定有人说谎", en: "As proof that one of them is lying" }
       - { zh: "认为整件事不可能发生过", en: "As proof that the event never happened" }
     answer: 0
-    explain: { zh: "这一课说，几个证人讲同一件事，细节上有出入，主要内容却一致，法庭通常认为这样的证词比较可信。几份证词一字不差，反而会让人怀疑是事先串通好的。", en: "The lesson says that when several witnesses agree on the main events and differ in details, courts usually find their testimony more credible. Statements that match word for word raise suspicion of collusion." }
+    explain: { zh: "这一课说，几个证人讲同一件事，细节上有出入，主要内容却一致，人们通常会觉得这样的证词比较可信。几份证词一字不差，反而会让人怀疑是事先串通好的。", en: "The lesson says that when several witnesses agree on the main events and differ in details, people usually find their testimony more believable. Statements that match word for word raise suspicion of collusion." }
 further:
   - label: { zh: "新约时间线", en: "New Testament Timeline" }
     path: Bible_Timeline/New_Testament_Timeline_Bilingual.md
@@ -65,8 +65,8 @@ sources:
 
 ## 四个人写同一个人 | Four writers, one person
 
-新约开头有四本书讲耶稣的一生：马太、马可、路加、约翰。教会从很早就同时使用这四本，没有把它们合并成一本。<br>
-The New Testament opens with four books about Jesus' life: Matthew, Mark, Luke, and John. From very early on the church used all four side by side and did not merge them into one.
+新约开头有四本书讲耶稣的一生：马太、马可、路加、约翰。教会从很早就同时使用这四本，没有把它们合并成一本。前三本内容相近，可以对照着看，常被称为“对观福音”。<br>
+The New Testament opens with four books about Jesus' life: Matthew, Mark, Luke, and John. From very early on the church used all four side by side and did not merge them into one. The first three are similar enough to be read side by side and are often called the Synoptic Gospels.
 
 关于写作年代，学者的看法不完全一样。多数学者的看法是：《马可福音》大约写于主后 70 年前后，《马太福音》和《路加福音》在 80 年代前后，《约翰福音》在 90 年代。也有学者认为它们写得更早。即使按较晚的说法，离耶稣受难也只有几十年，至少前几本写成时，还有亲眼见过耶稣的人在世。<br>
 Scholars do not all agree on the dates. The majority view is that Mark was written around AD 70, Matthew and Luke around the 80s, and John in the 90s. Some scholars date them earlier. Even on the later dates, they were written within a few decades of Jesus' death, and at least the earlier ones while people who had seen him were still alive.
@@ -89,8 +89,8 @@ Someone did this in the second century. Around AD 160–175, Tatian, a student o
 
 ## 为什么有差别 | Why they differ
 
-读的时候会发现，四本书的细节有时不一样。例如去坟墓的妇女，《马太福音》提到一位天使（太 28:2），《路加福音》说有两个人（路 24:4）。十字架上牌子的字，四本书的写法也不完全相同。<br>
-As you read, you notice that the details sometimes differ. At the tomb, for example, Matthew mentions one angel (Matthew 28:2), while Luke says there were two men (Luke 24:4). The wording of the sign on the cross is not quite the same in any two of the Gospels.
+读的时候会发现，四本书的细节有时不一样。例如去坟墓的妇女，《马太福音》提到一位天使（太 28:2），《路加福音》说有两个人（路 24:4）。十字架上牌子的字，四本书的写法也不完全相同，但都有“犹太人的王”。<br>
+As you read, you notice that the details sometimes differ. At the tomb, for example, Matthew mentions one angel (Matthew 28:2), while Luke says there were two men (Luke 24:4). The wording of the sign on the cross varies among the four Gospels, though all four include “King of the Jews.”
 
 有几个原因：<br>
 There are several reasons:
@@ -104,11 +104,11 @@ There are several reasons:
 
 ## 这些差别说明什么 | What the differences show
 
-几个证人讲同一件事，细节上有出入，主要内容却一致，法庭通常认为这样的证词比较可信。如果几份证词一字不差，反而会让人怀疑是事先串通好的。<br>
-When several witnesses describe the same event and differ on details but agree on the main points, courts usually find that testimony more believable. If several statements matched word for word, people would suspect they had been coordinated.
+几个证人讲同一件事，细节上有出入，主要内容却一致，人们通常会觉得这样的证词比较可信。如果几份证词一字不差，反而会让人怀疑是事先串通好的。<br>
+When several witnesses describe the same event and differ on details but agree on the main points, people usually find that testimony more believable. If several statements matched word for word, people would suspect they had been coordinated.
 
-在主要的事情上，四本书是一致的：耶稣在加利利传道、行神迹，挑选了十二个门徒，在耶路撒冷被钉十字架，第三天坟墓空了，他向门徒显现。<br>
-On the main events the four agree: Jesus preached and did miracles in Galilee, chose twelve disciples, was crucified in Jerusalem, and on the third day the tomb was empty and he appeared to his disciples.
+在主要的事情上，四本书是一致的：耶稣在加利利传道、行神迹，挑选了十二个门徒，在耶路撒冷被钉十字架，第三天坟墓空了。马太、路加和约翰还写到他向门徒显现。最早的《马可福音》抄本停在 16:8，只预告门徒会在加利利见到他（可 16:7）。<br>
+On the main events the four agree: Jesus preached and did miracles in Galilee, chose twelve disciples, was crucified in Jerusalem, and on the third day the tomb was empty. Matthew, Luke, and John also describe him appearing to his disciples. The earliest manuscripts of Mark end at 16:8, with only the promise that the disciples will see him in Galilee (Mark 16:7).
 
 作者们也没有隐瞒自己的目的。约翰说：“但记这些事要叫你们信耶稣是基督，是神的儿子”（约 20:31）。读者可以知道作者想说服人，同时自己去查看他们写的内容是否站得住。<br>
 The authors do not hide their purpose. John says, “These are written, that you may believe that Jesus is the Christ, the Son of God” (John 20:31). A reader can know that the author wants to persuade and still check for himself whether what is written holds up.
