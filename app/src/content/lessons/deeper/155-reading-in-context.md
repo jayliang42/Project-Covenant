@@ -71,8 +71,8 @@ Context: the two verses before say, “I have learned in whatever state I am, to
 “因为无论在哪里，有两三个人奉我的名聚会，那里就有我在他们中间”（太 18:20）。<br>
 “For where two or three are gathered together in my name, there I am in the middle of them” (Matthew 18:20).
 
-上下文：前面几节讲的是弟兄得罪你的时候怎样处理：先单独去指出，不听就“另外带一两个人同去，要凭两三个人的口作见证”，再不听就告诉教会（太 18:15-17）。“两三个人”和前面的“两三个人的口作见证”连在一起。这段经文首先应许，耶稣与处理教会中这类难事的人同在。<br>
-Context: the verses before describe what to do when a brother sins against you: first go to him alone, and if he does not listen, “take one or two more with you, that at the mouth of two or three witnesses every word may be established,” and then tell the church (Matthew 18:15-17). The “two or three” connects with the “two or three witnesses” earlier. This passage first promises that Jesus is present with those who deal with such hard matters in the church.
+上下文：前面几节讲的是弟兄得罪你的时候怎样处理：先单独去指出，不听就“另外带一两个人同去，要凭两三个人的口作见证”，再不听就告诉教会（太 18:15-17）。“两三个人”和前面的“两三个人的口作见证”连在一起。紧接在前面的一节又讲到两个人在地上“同心合意地求什么事”，天父必为他们成全（太 18:19）。这段经文首先应许，耶稣与处理教会中这类难事的人同在。<br>
+Context: the verses before describe what to do when a brother sins against you: first go to him alone, and if he does not listen, “take one or two more with you, that at the mouth of two or three witnesses every word may be established,” and then tell the church (Matthew 18:15-17). The “two or three” connects with the “two or three witnesses” earlier. The verse just before also speaks of two people who “agree on earth concerning anything that they will ask,” and says the Father will do it for them (Matthew 18:19). This passage first promises that Jesus is present with those who deal with such hard matters in the church.
 
 ## 练习四：马太福音 7:1 | Practice four: Matthew 7:1
 
