@@ -67,8 +67,8 @@ It took thirteen years for the school to produce its first graduates: three youn
 
 ## 走路讲道 | Preaching on foot
 
-从 1864 年到 1878 年，狄考文常常到山东乡间巡回讲道，前后走了几千里路。后来他也在登州的教会作牧师。“丁立美：山东的牧师和学生中的奋兴布道”一课讲了文会馆的一位学生，他后来成了牧师和布道家。<br>
-From 1864 to 1878 Mateer often traveled the Shandong countryside to preach, covering thousands of miles on foot. Later he also served as pastor of the church in Dengzhou. The lesson on Ding Limei tells of one of the college's students who became a pastor and evangelist.
+从 1864 年到 1878 年，狄考文常常到山东乡间巡回讲道，多半步行，前后走了几千英里。后来他也在登州的教会作牧师。“丁立美：山东的牧师和学生中的奋兴布道”一课讲了文会馆的一位学生，他后来成了牧师和布道家。<br>
+From 1864 to 1878 Mateer often traveled the Shandong countryside to preach, covering thousands of miles, mostly on foot. Later he also served as pastor of the church in Dengzhou. The lesson on Ding Limei tells of one of the college's students who became a pastor and evangelist.
 
 ## 修订官话圣经 | Revising the Mandarin Bible
 
@@ -77,5 +77,5 @@ In 1890 a missionary conference in Shanghai decided to produce a union translati
 
 ## 没有做完的工作 | Unfinished work
 
-1898 年，狄邦就烈去世。1904 年，文会馆迁到潍县，后来成为齐鲁大学的前身之一。1907 年，狄考文又被选为旧约修订的主席，但他没能做完：1908 年 9 月 28 日，他在青岛因病去世。官话《和合本》圣经全书在 1919 年出版。狄考文开头的工作，由别人接着做完。“你在许多见证人面前听见我所教训的，也要交托那忠心能教导别人的人。”（提后 2:2）。“苏慧廉：在温州学方言、译圣经的宣教士”一课讲了另一位翻译圣经的宣教士，“石美玉和康成：九江的两位女医生”一课接着讲中国教会的历史。<br>
+1898 年，狄邦就烈去世。1904 年，文会馆迁到潍县，后来成为齐鲁大学的前身之一。1907 年，狄考文又被选为旧约修订的主席，但他没能做完：1908 年 9 月 28 日，他在青岛因病去世。官话《和合本》圣经全书在 1919 年出版。狄考文开头的工作，由别人接着做完。“你在许多见证人面前听见我所教训的，也要交托那忠心能教导别人的人。”（提后 2:2）。“苏慧廉：在温州学方言、译新约的宣教士”一课讲了另一位翻译圣经的宣教士，“石美玉和康成：九江的两位女医生”一课接着讲中国教会的历史。<br>
 Julia died in 1898. In 1904 the college moved to Weixian and later became one of the predecessors of Cheeloo University. In 1907 Mateer was chosen to chair the Old Testament revision as well, but he did not finish it: he died of illness in Qingdao on 28 September 1908. The complete Mandarin Union Version was published in 1919. The work Mateer began was finished by others. “The things which you have heard from me among many witnesses, commit the same things to faithful men, who will be able to teach others also” (2 Timothy 2:2). The lesson on William Soothill tells of another missionary who translated the Bible, and the lesson on Mary Stone and Ida Kahn continues the history of the church in China.
