@@ -39,12 +39,35 @@ check:
       - { zh: "人靠自己多年的修行成神", en: "Becoming divine by years of one's own discipline" }
       - { zh: "借着恩典与神联合，越来越像神", en: "Union with God by grace, becoming more like him" }
     answer: 2
-    explain: { zh: "东正教神学区分神的本质和神的作为（能量）；人分享神的生命，却不会变成神的本质。", en: "Orthodox theology distinguishes God's essence from his energies; people share in God's life without becoming God in essence." }
+    explain: { zh: "东正教神学区分神的本质和神的作为（能量）；人分享神的生命，却不会变成神的本质。人要配合神的恩典，但不能只靠自己做到。", en: "Orthodox theology distinguishes God's essence from his energies; people share in God's life without becoming God in essence. They cooperate with grace, but cannot do it by themselves." }
 sources:
   - label: { zh: "Lee Gatiss：《一切美善的不竭源泉：加尔文论与基督联合》（Themelios）", en: "Lee Gatiss, “The Inexhaustible Fountain of All Good Things: Union with Christ in Calvin” (Themelios)" }
     url: "https://www.thegospelcoalition.org/themelios/article/the-inexhaustible-fountain-of-all-good-things-union-with-christ-in-calvin-o/"
   - label: { zh: "成神论（维基百科）", en: "Theosis (Eastern Christian theology) (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Theosis_(Eastern_Christian_theology)"
+  - label: { zh: "在基督里的救恩：东正教的看法（Harry Pappas 神父）", en: "Salvation in Christ: Perspectives of the Orthodox Church (Fr. Harry Pappas)" }
+    url: "https://rsc.byu.edu/salvation-christ-comparative-christian-views/salvation-christ-perspectives-orthodox-church"
+    supports: { zh: "洗礼是与基督同死同复活；人与恩典配合，神先主动", en: "Baptism as dying and rising with Christ; people cooperate with grace, and God acts first" }
+  - label: { zh: "洗礼礼文（美洲正教会）", en: "Baptism service (Orthodox Church in America)" }
+    url: "https://oca.org/PDF/Music/Baptism/baptism-service.pdf"
+    kind: primary
+    supports: { zh: "洗礼中读罗马书 6:3-11", en: "Romans 6:3-11 is read at baptism" }
+  - label: { zh: "《天主教教理》1227 条（美国天主教主教团）", en: "Catechism of the Catholic Church, 1227 (USCCB)" }
+    url: "https://www.usccb.org/sites/default/files/flipbooks/catechism/317/"
+    kind: primary
+    supports: { zh: "引用罗马书 6 章讲洗礼", en: "Explains baptism from Romans 6" }
+  - label: { zh: "《天主教教理》1988 条（Catholic Culture）", en: "Catechism of the Catholic Church, 1988 (Catholic Culture)" }
+    url: "https://www.catholicculture.org/culture/library/catechism/index.cfm?recnum=5534"
+    kind: primary
+    supports: { zh: "引用阿他那修讲人的神化", en: "Quotes Athanasius on divinization" }
+  - label: { zh: "《浸信会信仰与信息》第 7 条（美南浸信会）", en: "Baptist Faith and Message, article VII (Southern Baptist Convention)" }
+    url: "https://bfm.sbc.net/bfm2000/"
+    kind: primary
+    supports: { zh: "洗礼象征信徒向罪死了、有新生命", en: "Baptism symbolizes death to sin and new life" }
+  - label: { zh: "信义宗和东正教联合委员会 1998 年声明（信义宗世界联会）", en: "Lutheran-Orthodox Joint Commission, 1998 statement (Lutheran World Federation)" }
+    url: "https://lutheranworld.org/sites/default/files/2022-02/1998-Lutheran_Orthodox_Dialogue-EN%20%281%29.pdf"
+    kind: primary
+    supports: { zh: "双方都承认人有分于神的性情，用词不同", en: "Both affirm sharing in the divine nature, in different terms" }
 ---
 
 ## 葡萄树和枝子 | The vine and the branches
@@ -70,8 +93,8 @@ Phrases such as “in Christ” and “with Christ” recur throughout Paul's le
 
 ## 洗礼：与基督同死同复活 | Baptism: dying and rising with Christ
 
-罗马书 6 章把洗礼和这种联合连在一起：“我们借着洗礼归入死，和他一同埋葬，原是叫我们一举一动有新生的样式……我们若在他死的形状上与他联合，也要在他复活的形状上与他联合”（罗 6:4-5）。各传统对洗礼怎样带来这种联合有不同的理解，“洗礼和圣餐：各传统的理解”一课有介绍；但大家都从这段经文看到，洗礼表明信徒和基督同死、同复活。<br>
-Romans 6 connects baptism with this union: “We were buried therefore with him through baptism into death, that ... we also might walk in newness of life. For if we have become united with him in the likeness of his death, we will also be part of his resurrection” (Romans 6:4-5). Traditions differ on how baptism relates to this union, as the lesson on baptism and the Lord's Supper across the traditions explains; but all see in this passage that baptism marks the believer's dying and rising with Christ.
+罗马书 6 章把洗礼和这种联合连在一起：“我们借着洗礼归入死，和他一同埋葬，原是叫我们一举一动有新生的样式……我们若在他死的形状上与他联合，也要在他复活的形状上与他联合”（罗 6:4-5）。各传统对洗礼和这种联合的关系有不同的理解。《天主教教理》说，信徒借着洗礼进入基督的死，和他一同埋葬、一同复活；东正教也教导，人在洗礼中与基督同死同复活，得着重生。美南浸信会的信仰宣言说，洗礼象征信徒向罪死了、在基督里有新生命。这些传统都用罗马书 6 章，把洗礼和信徒与基督同死、同复活连在一起。“洗礼和圣餐：各传统的理解”一课有更多介绍。<br>
+Romans 6 connects baptism with this union: “We were buried therefore with him through baptism into death, that ... we also might walk in newness of life. For if we have become united with him in the likeness of his death, we will also be part of his resurrection” (Romans 6:4-5). Traditions differ on how baptism relates to this union. The Catechism of the Catholic Church says that through baptism believers enter into Christ's death, are buried with him, and rise with him; the Orthodox also teach that in baptism people die and rise with Christ and are born anew. The Southern Baptist statement of faith says that baptism symbolizes the believer's death to sin and new life in Christ. These traditions all use Romans 6 to connect baptism with the believer's dying and rising with Christ. The lesson on baptism and the Lord's Supper across the traditions says more.
 
 ## 加尔文：一切都在与基督的联合里 | Calvin: everything in union with Christ
 
@@ -80,11 +103,11 @@ At the start of Book 3 of his *Institutes*, the Reformer John Calvin wrote that 
 
 ## 东正教：“成神” | Orthodox teaching: theosis
 
-东正教用“成神”（theosis）来讲人和神的联合：人借着恩典越来越像神，与神联合。4 世纪的阿他那修说，圣子成为人，“是为了使我们成神”。东正教神学区分神的“本质”和神的“作为”（能量）：人分享神的生命和作为，却永远不会变成神的本质。常被引用的经文是彼得后书 1:4：信徒“得与神的性情有分”。<br>
-Orthodox theology speaks of human union with God as theosis: by grace people become more and more like God and are united with him. In the fourth century Athanasius wrote that the Son “was incarnate that we might be made god.” Orthodox theology distinguishes God's essence from his energies: people share in God's life and activity, yet never become God in essence. A frequently cited text is 2 Peter 1:4, which says believers “become partakers of the divine nature.”
+东正教用“成神”（theosis）来讲人和神的联合：人借着恩典越来越像神，与神联合。东正教也强调，神的恩典在先，人也要配合这恩典，祷告、圣礼和操练都是配合的方式。4 世纪的阿他那修说，圣子成为人，“是为了使我们成神”。东正教神学区分神的“本质”和神的“作为”（能量）：人分享神的生命和作为，却永远不会变成神的本质。常被引用的经文是彼得后书 1:4：信徒“得与神的性情有分”。<br>
+Orthodox theology speaks of human union with God as theosis: by grace people become more and more like God and are united with him. The Orthodox also stress that God's grace comes first and that people cooperate with it, through prayer, the sacraments, and ascetic practice. In the fourth century Athanasius wrote that the Son “was incarnate that we might be made god.” Orthodox theology distinguishes God's essence from his energies: people share in God's life and activity, yet never become God in essence. A frequently cited text is 2 Peter 1:4, which says believers “become partakers of the divine nature.”
 
-天主教也有“神化”的说法。近年也有一些路德宗学者认为，路德的神学和“成神”的观念可以相通。不同传统用的词不一样，却都在讲同一件事：救恩包括人在神面前地位的改变，也包括信徒和基督生命的连结。<br>
-The Catholic tradition also speaks of divinization. In recent years some Lutheran scholars have argued that Luther's theology is compatible with the idea of theosis. The traditions use different words, but they are speaking of the same reality: salvation includes a change in our standing before God and also a living bond between the believer and Christ.
+天主教也有“神化”的说法，《天主教教理》第 1988 条就引用了阿他那修的话。近年也有一些路德宗学者认为，路德的神学和“成神”的观念可以相通。信义宗（就是路德宗）和东正教的联合委员会在 1998 年的声明里说，双方都相信人能有分于神的性情，用的词却不同。这些传统的用词和侧重不一样，但都讲到信徒和基督之间有生命的连结。<br>
+The Catholic tradition also speaks of divinization; paragraph 1988 of the Catechism quotes Athanasius on it. In recent years some Lutheran scholars have argued that Luther's theology is compatible with the idea of theosis. A 1998 statement by a Lutheran-Orthodox joint commission says that both believe people can share in the divine nature, though they use different terms. These traditions differ in wording and emphasis, but all speak of a living bond between the believer and Christ.
 
 ## 这对信徒的意义 | What this means for believers
 

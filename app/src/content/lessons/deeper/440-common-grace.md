@@ -32,7 +32,7 @@ check:
       - { zh: "只照以色列地", en: "Only the land of Israel" }
       - { zh: "好人，也照歹人", en: "The evil and the good" }
     answer: 2
-    explain: { zh: "耶稣说，天父“叫日头照好人，也照歹人；降雨给义人，也给不义的人”（太 5:45），所以我们也要爱仇敌。神的恩惠临到所有人，神学上称为普遍恩典。", en: "Jesus said the Father makes his sun rise on the evil and the good and sends rain on the just and unjust (Matthew 5:45), so we too should love enemies. God's kindness to all is called common grace." }
+    explain: { zh: "耶稣说，天父“叫日头照好人，也照歹人；降雨给义人，也给不义的人”（太 5:45），所以我们也要爱仇敌。改革宗神学把神给所有人的恩惠称为普遍恩典。", en: "Jesus said the Father makes his sun rise on the evil and the good and sends rain on the just and unjust (Matthew 5:45), so we too should love enemies. Reformed theology calls God's kindness to all common grace." }
   - q: { zh: "保罗在路司得说，神怎样为自己“显出证据”？", en: "At Lystra, how did Paul say God had not left himself without witness?" }
     options:
       - { zh: "借着先知写下的律法", en: "The law written by prophets" }
@@ -40,6 +40,19 @@ check:
       - { zh: "在天上显出大光和异象", en: "Great lights and visions in the sky" }
     answer: 1
     explain: { zh: "保罗在路司得说，神为自己未尝不显出证据来，“就如常施恩惠，从天降雨，赏赐丰年，叫你们饮食饱足，满心喜乐”（徒 14:17）。他对没有圣经的外邦人，从日常的恩惠讲起。", en: "At Lystra Paul said God did not leave himself without witness: he did good, gave rain and fruitful seasons, “filling our hearts with food and gladness” (Acts 14:17). To Gentiles without Scripture he began with everyday kindness." }
+sources:
+  - label: { zh: "普遍恩典（北美基督教改革宗教会立场声明）", en: "Common Grace (Christian Reformed Church in North America, position statement)" }
+    url: "https://www.crcna.org/welcome/beliefs/position-statements/common-grace"
+    kind: primary
+    supports: { zh: "改革宗怎样区分普遍恩典和得救的恩典", en: "How a Reformed church distinguishes common grace from saving grace" }
+  - label: { zh: "卫斯理宗的重点（联合卫理公会）", en: "Distinctive Wesleyan Emphases (United Methodist Church)" }
+    url: "https://www.umc.org/content/distinctive-wesleyan-emphases"
+    kind: reference
+    supports: { zh: "先行恩典临到所有人", en: "Prevenient grace comes to all people" }
+  - label: { zh: "梵二《教会宪章》第 14、16 条", en: "Second Vatican Council, Lumen Gentium, paragraphs 14 and 16" }
+    url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html"
+    kind: primary
+    supports: { zh: "天主教论基督是唯一的中保，也论良知", en: "The Catholic teaching on Christ as the one Mediator, and on conscience" }
 ---
 
 ## 日头照好人，也照歹人 | Sun on the evil and the good
@@ -59,8 +72,8 @@ James says, “Every good gift and every perfect gift is from above, coming down
 
 ## 普遍恩典和得救的恩典 | Common grace and saving grace
 
-改革宗传统把神给所有人的恩待称为“普遍恩典”，把神借着基督赦罪、使人得救的恩典称为“特殊恩典”或“得救的恩典”。其他传统用不同的词语谈相近的事，例如天主教常讲神赐给人的本性和良知，卫斯理宗讲“先行恩典”（prevenient grace），意思和改革宗的说法不完全相同。各传统都同意：神对所有人都有恩慈，可是阳光和雨水本身还不能使人与神和好；人需要认识基督。“所有宗教不都差不多吗？”一课谈了相关的问题。<br>
-The Reformed tradition calls God's kindness to all people “common grace,” and calls the grace by which God forgives and saves through Christ “special” or “saving” grace. Other traditions speak of related things in other terms: Catholic teaching often speaks of the nature and conscience God gives to humanity, and Wesleyans speak of “prevenient grace,” though these ideas do not match the Reformed terms exactly. All agree that God is kind to everyone, yet sunshine and rain do not by themselves reconcile people to God; people need to know Christ. The lesson on whether all religions are the same discusses a related question.
+改革宗传统把神给所有人的恩待称为“普遍恩典”，把神借着基督赦罪、使人得救的恩典称为“特殊恩典”或“得救的恩典”。其他传统用不同的词语谈相近的事，例如天主教常讲神赐给人的本性和良知，卫斯理宗讲“先行恩典”（prevenient grace），意思和改革宗的说法不完全相同。各传统都同意：神对所有人都有恩慈，可是阳光和雨水本身还不能使人与神和好。保罗说，“神在基督里，叫世人与自己和好”（林后 5:19）。“所有宗教不都差不多吗？”一课谈了相关的问题。<br>
+The Reformed tradition calls God's kindness to all people “common grace,” and calls the grace by which God forgives and saves through Christ “special” or “saving” grace. Other traditions speak of related things in other terms: Catholic teaching often speaks of the nature and conscience God gives to humanity, and Wesleyans speak of “prevenient grace,” though these ideas do not match the Reformed terms exactly. All agree that God is kind to everyone, yet sunshine and rain do not by themselves reconcile people to God. Paul says that “God was in Christ reconciling the world to himself” (2 Corinthians 5:19). The lesson on whether all religions are the same discusses a related question.
 
 ## 这对我们有什么意义 | What this means for us
 

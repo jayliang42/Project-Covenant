@@ -57,6 +57,22 @@ sources:
     url: "https://ccel.org/ccel/schaff/creeds3.iv.xvi.html"
     kind: primary
     supports: { zh: "多特会议（1618–1619）论拣选：拣选是出于神的恩典，不是因为预见人的信心或功德", en: "The Synod of Dort (1618–1619) on election: God chose out of grace, not because of foreseen faith or merit" }
+  - label: { zh: "《抗辩文》五条，1610 年（沙夫《基督教信经》，CCEL）", en: "The Five Articles of the Remonstrance, 1610 (Schaff, Creeds of Christendom, CCEL)" }
+    url: "https://www.ccel.org/ccel/schaff/creeds3.iv.xv.html"
+    kind: primary
+    supports: { zh: "抗辩派的主张：神定意拯救信基督的人；行善都要靠恩典；恩典可以抗拒", en: "The Remonstrants' views: God determined to save those who believe in Christ; every good work needs grace; grace can be resisted" }
+  - label: { zh: "沙夫论抗辩派的主张（《基督教信经》第一卷，CCEL）", en: "Schaff on the Remonstrant position (Creeds of Christendom, vol. 1, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/creeds1.ix.iii.v.html"
+    kind: reference
+    supports: { zh: "抗辩派认为拣选以神的预知为条件", en: "The Remonstrants held that election is conditioned by God's foreknowledge" }
+  - label: { zh: "卫斯理讲道《论预定》（CCEL）", en: "John Wesley, sermon “On Predestination” (CCEL)" }
+    url: "https://ccel.org/ccel/wesley/sermons.vi.v.html"
+    kind: primary
+    supports: { zh: "卫斯理认为神预定的是他预知会相信的人", en: "Wesley held that God predestines those he foreknows as believers" }
+  - label: { zh: "卫斯理宗的重点（联合卫理公会）", en: "Distinctive Wesleyan Emphases (United Methodist Church)" }
+    url: "https://www.umc.org/content/distinctive-wesleyan-emphases"
+    kind: reference
+    supports: { zh: "先来的恩典临到所有人", en: "Prevenient grace comes to all people" }
   - label: { zh: "多特会议（维基百科）", en: "Synod of Dort (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Synod_of_Dort"
   - label: { zh: "亚米念（维基百科）", en: "Jacobus Arminius (Wikipedia)" }
@@ -82,8 +98,8 @@ Many other passages speak of human choice and responsibility:
   Joshua told the people, “Choose today whom you will serve ... but as for me and my house, we will serve Yahweh” (Joshua 24:15).
 - 神“不愿有一人沉沦，乃愿人人都悔改”（彼后 3:9）。<br>
   God is “not wishing that anyone should perish, but that all should come to repentance” (2 Peter 3:9).
-- 耶稣为耶路撒冷哀哭：“我多次愿意聚集你的儿女……只是你们不愿意”（太 23:37）。<br>
-  Jesus wept over Jerusalem: “How often I would have gathered your children together ... and you would not!” (Matthew 23:37).
+- 耶稣为耶路撒冷哀叹：“我多次愿意聚集你的儿女……只是你们不愿意”（太 23:37）。<br>
+  Jesus lamented over Jerusalem: “How often I would have gathered your children together ... and you would not!” (Matthew 23:37).
 
 有时这两方面出现在同一段经文里。保罗说“当恐惧战兢做成你们得救的工夫”，又说“立志行事都是神在你们心里运行”（腓 2:12-13）。<br>
 Sometimes both appear in the same passage. Paul says, “Work out your own salvation with fear and trembling,” and also, “it is God who works in you both to will and to work” (Philippians 2:12–13).
@@ -92,17 +108,17 @@ Sometimes both appear in the same passage. Paul says, “Work out your own salva
 
 - **奥古斯丁和伯拉纠（5 世纪初）**：伯拉纠认为人有能力靠自己行善、遵守神的命令。奥古斯丁认为人因罪而无力，得救全是神的恩典。教会否定了伯拉纠的主张。<br>
   **Augustine and Pelagius (early 5th century)**: Pelagius held that people are able to do good and keep God's commands by their own strength. Augustine held that sin leaves people powerless and that salvation is wholly God's grace. The church rejected Pelagius's view.
-- **加尔文派（改革宗）**：强调神无条件的拣选。人得救的原因在于神的拣选，神的恩典会有效地把蒙拣选的人带到信心里。1618–1619 年的多特会议是这一立场的重要文件来源。<br>
-  **Calvinist (Reformed)**: Stresses God's unconditional election. The reason a person is saved lies in God's choosing, and God's grace effectively brings the chosen to faith. The Synod of Dort (1618–1619) is a key source for this position.
-- **亚米念派（卫理宗等）**：亚米念（1609 年去世）的追随者认为，神的恩典先临到所有人，使人能够回应，人也可以抗拒这份恩典；神的拣选和他预知谁会相信有关。18 世纪的卫斯理持这一类看法。<br>
-  **Arminian (Methodist and others)**: The followers of Arminius (died 1609) held that God's grace goes ahead to all people, enabling them to respond, and that people can resist this grace; God's election is connected with his foreknowledge of who will believe. John Wesley in the 18th century held this kind of view.
+- **加尔文派（改革宗）**：强调神无条件的拣选。人得救的原因在于神的拣选，神的恩典会有效地把蒙拣选的人带到信心里。1618–1619 年的多特会议否定了亚米念追随者（抗辩派）的主张，会议写成的《多特信经》是这一立场的重要文件。<br>
+  **Calvinist (Reformed)**: Stresses God's unconditional election. The reason a person is saved lies in God's choosing, and God's grace effectively brings the chosen to faith. The Synod of Dort (1618–1619) rejected the views of the followers of Arminius (the Remonstrants), and its Canons are a key document for this position.
+- **亚米念派（卫理宗等）**：亚米念（1609 年去世）的追随者认为，神的恩典先临到人，使人能够回应，人也可以抗拒这份恩典；神的拣选和他预知谁会相信有关。18 世纪的卫斯理持这一类看法，卫理宗也强调这先来的恩典临到所有人。<br>
+  **Arminian (Methodist and others)**: The followers of Arminius (died 1609) held that God's grace comes first and enables people to respond, and that people can resist this grace; God's election is connected with his foreknowledge of who will believe. John Wesley in the 18th century held this kind of view, and Methodists also stress that this grace comes to all people.
 - **其他看法**：路德宗、天主教和东正教都有各自的说法，这里不一一展开。<br>
   **Other views**: Lutheran, Catholic, and Orthodox traditions each have their own ways of putting it, which are not covered in detail here.
 
 ## 双方都同意的事 | What both sides agree on
 
-在正统的范围里，各方都承认：神是主宰，他的旨意必定成就；人得救完全是靠神的恩典；人要为自己的选择负责；福音要传给所有的人。<br>
-Within historic Christianity, all sides affirm that God is sovereign and his purposes will stand; that salvation is wholly by God's grace; that people are responsible for their choices; and that the gospel is to be preached to everyone.
+加尔文派和亚米念派都承认：神是主宰，他的旨意必定成就；人得救完全是靠神的恩典；人要为自己的选择负责；福音要传给所有的人。<br>
+Calvinists and Arminians both affirm that God is sovereign and his purposes will stand; that salvation is wholly by God's grace; that people are responsible for their choices; and that the gospel is to be preached to everyone.
 
 分歧主要在于：神的拣选和人的回应，哪一个在先？神的恩典能不能被人抗拒？<br>
 The disagreement is mainly about which comes first, God's choosing or the human response, and whether God's grace can be resisted.

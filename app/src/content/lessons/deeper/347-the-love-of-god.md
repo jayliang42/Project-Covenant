@@ -39,18 +39,26 @@ check:
       - { zh: "给他们想要的一切", en: "He gives them all they want" }
       - { zh: "管教他们", en: "He disciplines them" }
     answer: 2
-    explain: { zh: "希伯来书 12:6 说：“因为主所爱的，他必管教。”作者引用箴言 3:11-12，说管教表明我们是他的儿女，为要我们在他的圣洁上有分（来 12:10）。", en: "Hebrews 12:6: “for whom the Lord loves, he disciplines.” Quoting Proverbs 3:11-12, the writer says discipline shows we are his children and is for our good, that we may share his holiness (Hebrews 12:10)." }
+    explain: { zh: "希伯来书 12:6 说：“因为主所爱的，他必管教。”作者引用箴言 3:11-12，说管教表明我们是他的儿女，为要我们得益处，在他的圣洁上有分（来 12:10）。这节经文不能用来为虐待辩护。", en: "Hebrews 12:6: “for whom the Lord loves, he disciplines.” Quoting Proverbs 3:11-12, the writer says discipline shows we are his children and is for our good, that we may share his holiness (Hebrews 12:10). This verse does not excuse abuse." }
+sources:
+  - label: { zh: "《当我呼求帮助》：对家庭暴力的牧养回应（美国天主教主教团）", en: "When I Call for Help: A Pastoral Response to Domestic Violence (USCCB)" }
+    url: "https://www.usccb.org/topics/marriage-and-family-life-ministries/when-i-call-help-pastoral-response-domestic-violence"
+    kind: primary
+    supports: { zh: "不可用圣经支持虐待；受害的人可以向谁求助", en: "The Bible may not be used to support abuse; where those harmed can turn for help" }
+  - label: { zh: "管教不是伤害（thirtyone:eight，有信仰背景的英国保护机构）", en: "Discipline, not harm (thirtyone:eight, a UK faith-based safeguarding organisation)" }
+    url: "https://thirtyoneeight.org/blogs/discipline-not-harm"
+    supports: { zh: "希伯来书 12:6 和以弗所书 6:4 与保护儿童", en: "Hebrews 12:6, Ephesians 6:4, and protecting children" }
 ---
 
 ## 神就是爱 | God is love
 
-约翰说：“没有爱心的，就不认识神，因为神就是爱。”（约壹 4:8）。爱是神本性的一部分，并不是神偶尔才有的心情。在神里面，父、子、圣灵之间本来就有爱：耶稣祷告说：“创立世界以前，你已经爱我了。”（约 17:24）。“神是怎样的神：神的属性和几场争论”一课介绍了神的其他属性。<br>
-John says, “He who doesn’t love doesn’t know God, for God is love” (1 John 4:8). Love belongs to God's own nature; it is no passing mood. Within God, love has always existed among Father, Son, and Spirit: Jesus prayed, “for you loved me before the foundation of the world” (John 17:24). The lesson on the attributes of God introduces his other attributes.
+约翰说：“没有爱心的，就不认识神，因为神就是爱。”（约壹 4:8）。爱是神本性的一部分，并不是神偶尔才有的心情。基督徒相信，父、子、圣灵之间本来就有爱。耶稣祷告时讲到父对他的爱：“创立世界以前，你已经爱我了。”（约 17:24）。“神是怎样的神：神的属性和几场争论”一课介绍了神的其他属性。<br>
+John says, “He who doesn’t love doesn’t know God, for God is love” (1 John 4:8). Love belongs to God's own nature; it is no passing mood. Christians believe that love has always existed among Father, Son, and Spirit. In prayer Jesus spoke of the Father's love for him: “for you loved me before the foundation of the world” (John 17:24). The lesson on the attributes of God introduces his other attributes.
 
 ## 先主动的爱 | Love that takes the initiative
 
-神拣选以色列，“并非因你们的人数多于别民，原来你们的人数在万民中是最少的。只因耶和华爱你们”（申 7:7-8）。约翰说，神爱我们的心，显明在他差独生子到世上来；“不是我们爱神，乃是神爱我们，差他的儿子为我们的罪作了挽回祭，这就是爱了。”（约壹 4:9-10）。所以“我们爱，因为神先爱我们。”（约壹 4:19）。<br>
-Moses told Israel that God chose them though they were few: “for you were the fewest of all peoples; but because Yahweh loves you” (Deuteronomy 7:7-8). John says God's love was shown in his sending his only Son into the world; love is God loving us first and sending his Son as the atoning sacrifice for our sins (1 John 4:9-10). So “We love him, because he first loved us” (1 John 4:19).
+神拣选以色列，“并非因你们的人数多于别民，原来你们的人数在万民中是最少的。只因耶和华爱你们，又因要守他向你们列祖所起的誓”（申 7:7-8）。约翰说，神爱我们的心，显明在他差独生子到世上来；“不是我们爱神，乃是神爱我们，差他的儿子为我们的罪作了挽回祭，这就是爱了。”（约壹 4:9-10）。所以“我们爱，因为神先爱我们。”（约壹 4:19）。<br>
+Moses told Israel that God chose them though they were few: “for you were the fewest of all peoples; but because Yahweh loves you, and because he desires to keep the oath which he swore to your fathers” (Deuteronomy 7:7-8). John says God's love was shown in his sending his only Son into the world; love is God loving us first and sending his Son as the atoning sacrifice for our sins (1 John 4:9-10). So “We love him, because he first loved us” (1 John 4:19).
 
 ## 不放手的爱 | Love that will not let go
 
@@ -64,8 +72,11 @@ Israel kept turning away, and God said through Hosea, “When Israel was a child
 
 ## 爱和圣洁连在一起 | Love bound up with holiness
 
-神的爱不是对罪睁一只眼闭一只眼。“因为主所爱的，他必管教，又鞭打凡所收纳的儿子。”（来 12:6）。像好父母一样，神的爱会拦阻我们走向毁灭。十字架同时显明了神的爱和神的公义：罪被认真对待，罪人却被接纳。“神的圣洁：“圣哉！圣哉！圣哉！”和“你们要圣洁””一课和“神的忿怒：慈爱的神为什么会发怒？”一课从另外两面讲神。<br>
-God's love does not wink at sin. Hebrews says, “for whom the Lord loves, he disciplines, and chastises every son whom he receives” (Hebrews 12:6). Like a good parent, God's love keeps us from heading toward ruin. The cross reveals both God's love and his justice: sin is taken seriously, and sinners are welcomed. The lessons on God's holiness and on God's wrath look at God from two other angles.
+神的爱不是对罪睁一只眼闭一只眼。“因为主所爱的，他必管教，又鞭打凡所收纳的儿子。”（来 12:6）。我们走向毁灭的时候，神因为爱我们，就警戒、管教我们。这一章说，神管教我们“是要我们得益处”（来 12:10）。十字架同时显明了神的爱和神的公义：罪被认真对待，罪人却被接纳。“神的圣洁：“圣哉！圣哉！圣哉！”和“你们要圣洁””一课和“神的忿怒：慈爱的神为什么会发怒？”一课从另外两面讲神。<br>
+God's love does not wink at sin. Hebrews says, “for whom the Lord loves, he disciplines, and chastises every son whom he receives” (Hebrews 12:6). When we head toward ruin, God in his love warns and corrects us. The chapter says that God disciplines us “for our profit” (Hebrews 12:10). The cross reveals both God's love and his justice: sin is taken seriously, and sinners are welcomed. The lessons on God's holiness and on God's wrath look at God from two other angles.
+
+如果你被打过、被虐待过，读到“鞭打”这个词可能很难受。这节经文讲的是神怎样待他的儿女，没有给任何人打你、伤害你的理由。圣经也吩咐作父亲的不要惹儿女的气（弗 6:4）。别人对你施暴，不是你的错，也不要把它当作神爱你的方式。如果现在有人正在伤害你，请先顾到自己的安全，告诉一个信得过的人，并向当地有关机构求助。<br>
+If you have been beaten or abused, the word “chastises” may be painful to read; the Chinese version says “whips.” This verse is about how God treats his children. It gives no one a reason to hit you or harm you. The Bible also tells fathers not to provoke their children (Ephesians 6:4). Violence done to you is not your fault, and you should not take it as the way God loves you. If someone is hurting you now, put your safety first, tell a person you trust, and seek help from the relevant local services.
 
 ## 因你欢欣 | Rejoicing over you
 

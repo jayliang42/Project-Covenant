@@ -36,7 +36,7 @@ check:
   - q: { zh: "早期信徒恒心遵守的四件事是什么？", en: "What four things did the early believers continue in steadfastly?" }
     options:
       - { zh: "禁食、施舍、守节期、去朝圣", en: "Fasting, almsgiving, keeping feasts, going on pilgrimage" }
-      - { zh: "唱诗、讲道、奉献、探访病人和穷人", en: "Singing, preaching, giving, visiting the sick" }
+      - { zh: "唱诗、讲道、奉献、去探访病人", en: "Singing, preaching, giving, visiting the sick" }
       - { zh: "使徒的教训、彼此交接、擘饼、祈祷", en: "The apostles' teaching, fellowship, breaking bread, prayer" }
     answer: 2
     explain: { zh: "使徒行传 2:42 说五旬节受洗的人“都恒心遵守使徒的教训，彼此交接，擘饼，祈祷”。这四件事常被看作教会生活的基本样式。", en: "Acts 2:42 says those baptized at Pentecost continued steadfastly in the apostles' teaching and fellowship, in the breaking of bread, and prayer. These four are often seen as the basic shape of church life." }
@@ -44,7 +44,22 @@ sources:
   - label: { zh: "尼西亚信经与 381 年的增订本对照（沙夫《基督教信经》，CCEL）", en: "The Nicene Creed and its enlarged form of 381 compared (Schaff, Creeds of Christendom, CCEL)" }
     url: "https://ccel.org/ccel/schaff/creeds1.iv.iii.html"
     kind: primary
-    supports: { zh: "381 年的信经说：“我信独一、神圣、大公、使徒的教会”", en: "The creed of 381: “one holy catholic and apostolic Church”" }
+    supports: { zh: "较长的信经通常归于 381 年的会议，原文用“我们信”；其中说到“独一、神圣、大公、使徒的教会”", en: "The longer creed is usually traced to the council of 381 and reads “We believe”; it names “one holy catholic and apostolic Church”" }
+  - label: { zh: "尼西亚信经（美洲正教会，Hopko《东正教信仰》）", en: "Nicene Creed (Orthodox Church in America, Hopko, The Orthodox Faith)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/nicene-creed"
+    supports: { zh: "325 年和 381 年；原文“我们信”，在洗礼和礼仪里改用“我信”", en: "325 and 381; “We believe” in the original, “I believe” in baptism and liturgy" }
+  - label: { zh: "《天主教教理》870 条（美国天主教主教团）", en: "Catechism of the Catholic Church, 870 (USCCB)" }
+    url: "https://www.usccb.org/sites/default/files/flipbooks/catechism/232"
+    kind: primary
+    supports: { zh: "基督唯一的教会存在于天主教会里；在它可见的范围以外也有圣化和真理的要素", en: "The one Church of Christ subsists in the Catholic Church; elements of sanctification and truth exist outside its visible bounds" }
+  - label: { zh: "《奥格斯堡信条》教义条文的总结（Concordia）", en: "Augsburg Confession, summary of the chief articles (Concordia)" }
+    url: "https://bookofconcord.cph.org/en/augsburg-confession/chief_articles/summary_statement"
+    kind: primary
+    supports: { zh: "教导没有偏离圣经和大公教会", en: "The teaching does not vary from Scripture or the church catholic" }
+  - label: { zh: "《波尔沃共同声明》（Porvoo Communion）", en: "Porvoo Common Statement (Porvoo Communion)" }
+    url: "https://porvoocommunion.org/what-is-the-porvoo-communion/statement/"
+    kind: primary
+    supports: { zh: "圣公宗和瑞典、芬兰等路德宗教会的主教传承", en: "Episcopal succession in Anglican churches and in Lutheran churches such as Sweden and Finland" }
   - label: { zh: "教会的四个特征（维基百科）", en: "Four Marks of the Church (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Four_Marks_of_the_Church"
 ---
@@ -56,8 +71,8 @@ The New Testament uses many pictures for the church. It is a body: “as the bod
 
 ## 信经里的四个词 | Four words in the creed
 
-381 年的君士坦丁堡会议在 325 年的尼西亚信经上加了一段，其中说：“我信独一、神圣、大公、使徒的教会。”<br>
-The Council of Constantinople in 381 added a section to the Nicene Creed of 325, which includes: “I believe in one, holy, catholic, and apostolic Church.”
+今天很多教会用的尼西亚信经，比 325 年尼西亚会议的原文长。这份较长的信经通常归于 381 年的君士坦丁堡会议。它说信徒相信“独一、神圣、大公、使徒的教会”。信经的原文用“我们信”开头，后来在洗礼和礼拜里也常说“我信”。<br>
+The Nicene Creed that many churches use today is longer than the text of the Council of Nicaea in 325. This longer creed is usually traced to the Council of Constantinople in 381. In it believers confess “one, holy, catholic, and apostolic Church.” The original text begins with “We believe”; in baptism and worship people later came to say “I believe” as well.
 
 - **独一**：“身体只有一个，圣灵只有一个……一主，一信，一洗，一神”（弗 4:4-6）。耶稣为门徒祷告：“使他们都合而为一……叫世人可以信你差了我来”（约 17:21）。<br>
   **One**: “There is one body and one Spirit ... one Lord, one faith, one baptism, one God” (Ephesians 4:4-6). Jesus prayed for his disciples, “that they may all be one ... that the world may believe that you sent me” (John 17:21).
@@ -73,12 +88,12 @@ The Council of Constantinople in 381 added a section to the Nicene Creed of 325,
 几个大的传统都认信这四个特征，可是理解不同：<br>
 The major traditions all confess these four marks, but understand them differently:
 
-- **天主教**认为这四个特征完全属于天主教会，强调基督的教会和天主教会的完全一致，也强调主教职分的使徒传承。<br>
-  **Catholics** hold that the four marks belong fully to the Catholic Church, stressing the full identity of the Church of Christ with the Catholic Church, as well as apostolic succession in the office of bishop.
-- **东正教**认为自己是基督和使徒所建立的原初教会在历史中有机的延续。<br>
-  **Eastern Orthodox** regard themselves as the historical and organic continuation of the original Church founded by Christ and his apostles.
-- **路德宗**的奥格斯堡信条说，他们的信仰是“真实的大公信仰”。很多新教徒用“普世的”代替“大公的”，并认为使徒性主要在于遵守使徒写下的圣经。<br>
-  The Lutheran **Augsburg Confession** holds that its faith is “the true catholic faith.” Many Protestants use “universal” in place of “catholic” and hold that apostolicity lies mainly in following the Scriptures the apostles wrote.
+- **天主教**教导说，基督唯一的教会存在于天主教会里，由彼得的继承人和与他共融的主教治理，也认为这四个特征属于天主教会。天主教重视主教职分的使徒传承，也承认在天主教会可见的范围以外，有许多圣化和真理的要素。<br>
+  **Catholics** teach that the one Church of Christ subsists in the Catholic Church, governed by the successor of Peter and the bishops in communion with him, and they hold that the four marks belong to the Catholic Church. Catholics value apostolic succession in the office of bishop, and also recognise many elements of sanctification and truth outside the visible bounds of the Catholic Church.
+- **东正教**认为自己是基督和使徒所建立的原初教会在历史中有机的延续，也重视主教的使徒传承。<br>
+  **Eastern Orthodox** regard themselves as the historical and organic continuation of the original Church founded by Christ and his apostles. They too value the apostolic succession of bishops.
+- **新教**各宗派的说法不完全一样。路德宗的《奥格斯堡信条》说，他们的教导没有偏离圣经，也没有偏离大公教会。有些新教徒念信经时用“普世的”代替“大公的”。大多数新教宗派认为，使徒性主要在于遵守使徒写下的圣经。圣公宗和一些路德宗教会（例如瑞典教会）也保留主教的使徒传承。<br>
+  **Protestants** do not all speak alike. The Lutheran Augsburg Confession says that its teaching does not depart from Scripture or from the catholic church. Some Protestants say “universal” in place of “catholic” in the creed. Most Protestant denominations hold that apostolicity lies mainly in following the Scriptures the apostles wrote. Anglicans and some Lutheran churches, such as the Church of Sweden, also keep the apostolic succession of bishops.
 
 “基督教为什么有那么多宗派？”一课讨论教会分成不同宗派的问题，“天主教、东正教和新教：三大传统概览”一课介绍天主教、东正教和新教。<br>
 The lesson on why there are so many denominations discusses the church's divisions, and the overview of the three great traditions introduces Catholic, Orthodox, and Protestant Christianity.

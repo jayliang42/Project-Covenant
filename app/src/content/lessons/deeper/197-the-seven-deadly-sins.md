@@ -32,30 +32,38 @@ check:
       - { zh: "从圣经教导中整理出来，不是圣经原有的清单", en: "Compiled from biblical teaching, not a list in Scripture" }
       - { zh: "箴言 6 章里列出的七样神所恨恶的事", en: "The seven things God hates in Proverbs 6" }
     answer: 1
-    explain: { zh: "维基百科说，这些罪“没有在圣经中明确列出”，是从多处经文发展出来的。", en: "Wikipedia says the sins are not explicitly listed in the Bible. They developed from various passages." }
+    explain: { zh: "圣经没有把这七样列成一份清单。四世纪的修士埃瓦格里乌斯先列出八种恶念，后来格列高利一世把它整理成七样。", en: "The Bible does not give these seven as one list. The fourth-century monk Evagrius first named eight evil thoughts, and Gregory I later arranged them as seven." }
   - q: { zh: "阿奎那为什么称它们为“首罪”？", en: "Why did Aquinas call them capital sins?" }
     options:
       - { zh: "因为别的罪常常从它们生出来", en: "Because other sins spring from them" }
       - { zh: "因为它们是最轻的罪", en: "Because they are the least serious sins" }
       - { zh: "因为只有君王才会犯这些罪", en: "Because only kings commit these sins" }
     answer: 0
-    explain: { zh: "维基百科引阿奎那说，它们是其他罪的“头和形式”。", en: "Wikipedia cites Aquinas calling them “the head and form of all the other sins.”" }
+    explain: { zh: "“首罪”的“首”来自拉丁文 caput，意思是“头”。阿奎那说，别的罪从这些罪生出来。", en: "“Capital” comes from the Latin caput, “head.” Aquinas says that other sins arise from these." }
 sources:
   - label: { zh: "阿奎那《神学大全》第二集上部第 84 题（New Advent）", en: "Aquinas, Summa Theologiae I-II, question 84 (New Advent)" }
     url: "https://www.newadvent.org/summa/2084.htm"
     kind: primary
-    supports: { zh: "阿奎那采用格列高利的清单，说首罪是生出其他罪的头", en: "Aquinas follows Gregory's list and calls the capital vices the sources and leaders of other sins" }
+    supports: { zh: "第 3、4 节：首罪是生出其他罪的头；七样里有虚荣，骄傲在七样之上", en: "Articles 3 and 4: other sins arise from the capital vices; vainglory is one of the seven, and pride stands above them" }
+  - label: { zh: "格列高利一世《约伯记道德论》第 31 卷选段（英译，Lectionary Central）", en: "Gregory the Great, Moralia in Job, from Book 31 (English translation, Lectionary Central)" }
+    url: "https://lectionarycentral.com/trinity05/Gregorymoralia2.html"
+    kind: primary
+    supports: { zh: "骄傲是众罪的根源，从它生出七样主要的罪，第一样是虚荣", en: "Pride is the root of sins, and seven principal vices come from it, the first being vainglory" }
+  - label: { zh: "《天主教教理》：罪的蔓延（梵蒂冈）", en: "Catechism of the Catholic Church: The Proliferation of Sin (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_8/v_the_proliferation_of_sin.html"
+    kind: primary
+    supports: { zh: "第 1866 条：今天的七样，包括骄傲和懒惰", en: "Paragraph 1866: the seven as listed today, including pride and sloth" }
   - label: { zh: "七罪宗（维基百科）", en: "Seven deadly sins (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Seven_deadly_sins"
 ---
 
 ## 清单的来历 | Where the list came from
 
-根据维基百科，这份清单最早可以追溯到四世纪的修士埃瓦格里乌斯。他列出八种“恶念”：贪食、淫乱、贪婪、忧闷、愤怒、懈怠、自夸和骄傲。他的学生约翰·卡西安把这份清单带到西方拉丁语教会。590 年，教宗格列高利一世修订了这份清单，加入了嫉妒，又把忧闷归到懒惰里。后来阿奎那采用并辩护格列高利的清单，称它们为“首罪”，因为它们是其他罪的“头和形式”。<br>
-According to Wikipedia, the list goes back to the fourth-century monk Evagrius Ponticus, who named eight evil thoughts: gluttony, fornication, greed, sadness, wrath, acedia (listlessness), boasting, and pride. His student John Cassian carried the list into the Latin West. In AD 590 Pope Gregory I revised it, adding envy and folding sadness into sloth. Later Thomas Aquinas used and defended Gregory's list, calling these the capital sins because they are “the head and form of all the other sins.”
+根据维基百科，这份清单最早可以追溯到四世纪的修士埃瓦格里乌斯。他列出八种“恶念”：贪食、淫乱、贪婪、忧闷、愤怒、懈怠、虚荣和骄傲。他的学生约翰·卡西安把这份清单带到西方拉丁语教会。六世纪末，教宗格列高利一世把它整理成七样。他加入了嫉妒，把忧闷和懈怠合成一样，又把骄傲单独放在七样之上，作众罪的根源。七样里的第一样是虚荣。后来阿奎那采用这份清单，称它们为“首罪”，因为别的罪从它们生出来。今天常见的清单，例如《天主教教理》第 1866 条，把骄傲列为七样之一，不再单列虚荣；忧闷和懈怠那一样则称为懒惰。<br>
+According to Wikipedia, the list goes back to the fourth-century monk Evagrius Ponticus, who named eight evil thoughts: gluttony, fornication, greed, sadness, wrath, acedia (listlessness), vainglory, and pride. His student John Cassian carried the list into the Latin West. At the end of the sixth century Pope Gregory I arranged it as seven. He added envy, joined sadness and listlessness into one, and set pride apart above the seven as the root of all sins. The first of his seven is vainglory. Later Thomas Aquinas used this list and called these the capital sins, because other sins arise from them. The list common today, for example in paragraph 1866 of the Catechism of the Catholic Church, counts pride as one of the seven and no longer names vainglory separately. The one that joined sadness and listlessness is now called sloth.
 
-维基百科也说，这七样罪“没有在圣经中明确列出”，是从多处经文发展出来的。通过卡西安，这份清单进入了西方天主教的灵修传统；今天圣公会、路德会和循道会也仍然保留它。<br>
-Wikipedia also notes that the seven are “not explicitly listed in the Bible.” They developed from various passages. Through Cassian the list entered Western Catholic devotion, and today the Anglican Communion, the Lutheran Church, and the Methodist Church still retain it.
+圣经没有把这七样列成一份清单，教会的教师是从多处经文整理出来的。通过卡西安，这份清单进入了西方天主教的灵修传统；今天圣公会、路德会和循道会也仍然保留它。<br>
+The Bible does not give these seven as one list. Teachers in the church drew them from various passages. Through Cassian the list entered Western Catholic devotion, and today the Anglican Communion, the Lutheran Church, and the Methodist Church still retain it.
 
 ## 圣经里相近的清单 | Similar lists in Scripture
 

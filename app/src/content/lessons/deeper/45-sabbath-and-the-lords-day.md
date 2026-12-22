@@ -50,10 +50,16 @@ sources:
     url: "https://bpc.org/wcf-ch-21"
   - label: { zh: "路德《大教理问答》：第三条诫命（CCEL）", en: "Luther, Large Catechism: The Third Commandment (CCEL)" }
     url: "https://ccel.org/ccel/luther/large_cat/files/large_catechism05.htm"
-  - label: { zh: "《天主教教理》第 2180–2181 条", en: "Catechism of the Catholic Church, paragraphs 2180–2181" }
-    url: "https://www.catholicculture.org/culture/library/catechism/index.cfm?recnum=5838"
+  - label: { zh: "《天主教教理》第 2180–2188 条：主日（梵蒂冈网站）", en: "Catechism of the Catholic Church, paragraphs 2180–2188: the Lord's Day (Vatican website)" }
+    url: "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/ii_the_lords_day.index.html"
+    kind: primary
+    supports: { zh: "第 2181 条：参与弥撒的义务和例外；第 2185 条：主日的休息", en: "Paragraph 2181: the Mass obligation and its exceptions; paragraph 2185: Sunday rest" }
   - label: { zh: "基督复临安息日会基本信仰第 20 条：安息日", en: "Seventh-day Adventist Fundamental Belief 20: The Sabbath" }
     url: "https://www.adventist.org/the-sabbath/"
+  - label: { zh: "安息日对基督徒还有约束力吗？访问 Thomas Schreiner（福音联盟）", en: "Is the Sabbath Still Required for Christians? Thomas Schreiner (The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/blogs/justin-taylor/schreiner-qa-is-the-sabbath-still-required-for-christians/"
+    kind: reference
+    supports: { zh: "安息日在基督里成全，不再约束信徒；定期休息仍是明智的", en: "The Sabbath is fulfilled in Christ and no longer binding; regular rest is still wise" }
 ---
 
 ## 旧约的安息日 | The Sabbath in the Old Testament
@@ -66,8 +72,8 @@ The fourth commandment (the third in Lutheran and Catholic numbering) says, “R
 耶稣常在安息日医病，和法利赛人发生争论。他说：“安息日是为人设立的，人不是为安息日设立的。所以，人子也是安息日的主”（可 2:27-28）。<br>
 Jesus often healed on the Sabbath and clashed with the Pharisees over it. He said, “The Sabbath was made for man, not man for the Sabbath. Therefore the Son of Man is lord even of the Sabbath” (Mark 2:27-28).
 
-早期信徒在“七日的第一日”，就是耶稣复活的日子聚会（徒 20:7；林前 16:2），启示录称之为“主日”（启 1:10）。保罗说，在“节期、月朔、安息日”上不可让人论断你们，“这些原是后事的影儿；那形体却是基督”（西 2:16-17）。希伯来书说：“必另有一安息日的安息为神的子民存留”（来 4:9）。<br>
-The early believers gathered on “the first day of the week,” the day Jesus rose (Acts 20:7; 1 Corinthians 16:2), which Revelation calls “the Lord's day” (Revelation 1:10). Paul says not to let anyone judge you “with respect to a feast day or a new moon or a Sabbath day, which are a shadow of the things to come; but the body is Christ's” (Colossians 2:16-17). Hebrews says, “There remains therefore a Sabbath rest for the people of God” (Hebrews 4:9).
+使徒行传 20:7 记载信徒在“七日的第一日”聚会，这也是耶稣复活的日子（约 20:1）。哥林多前书 16:2 说到在这一天留出捐款。启示录 1:10 提到“主日”，没有说明是哪一天；多数基督徒认为就是七日的第一日。基督复临安息日会则说，圣经没有吩咐把安息日改到这一天。保罗说，在“节期、月朔、安息日”上不可让人论断你们，“这些原是后事的影儿；那形体却是基督”（西 2:16-17）。希伯来书说：“必另有一安息日的安息为神的子民存留”（来 4:9）。<br>
+Acts 20:7 records believers gathering on “the first day of the week,” which is also the day Jesus rose (John 20:1). 1 Corinthians 16:2 speaks of setting money aside on that day. Revelation 1:10 mentions “the Lord's day” without saying which day it is; most Christians take it to be the first day of the week. Seventh-day Adventists say that the Bible gives no command to move the Sabbath to that day. Paul says not to let anyone judge you “with respect to a feast day or a new moon or a Sabbath day, which are a shadow of the things to come; but the body is Christ's” (Colossians 2:16-17). Hebrews says, “There remains therefore a Sabbath rest for the people of God” (Hebrews 4:9).
 
 这些经文怎样放在一起理解，各传统的看法不同。<br>
 The traditions put these passages together in different ways.
@@ -78,8 +84,8 @@ The traditions put these passages together in different ways.
   **Reformed and Puritan (the “Christian Sabbath”)**: Chapter 21 of the Westminster Confession says that from Christ's resurrection the Sabbath was changed from the last day of the week to the first, called “the Lord's Day,” to continue to the end of the world. It is kept by arranging ordinary affairs beforehand, resting from one's own work, words, and thoughts about employment and recreation, and giving the whole day to public and private worship and to duties of necessity and mercy.
 - **信义宗**：路德在《大教理问答》里说，守某一天、停止劳动的外在规定是“只给犹太人的”，基督徒在基督里得了自由。但这条诫命的目的仍然适用：劳动的人需要休息，人更需要聚集听神的话。路德说，使一天成为圣日的是神的话；基督徒其实每天都应当守这样的“圣日”，只是多数人做不到，所以需要定一天。<br>
   **Lutheran**: In the Large Catechism Luther says that the outward rule of keeping a particular day and resting from labour was “given to the Jews alone,” and Christians have been made free in Christ. Yet the purpose of the commandment still applies: workers need rest, and above all people need to gather to hear God's word. Luther says it is God's word that makes a day holy. Christians ought to keep such a holy day every day, but since most cannot, a set day is needed.
-- **天主教**：主日是“主的日子”，信徒在主日和其他当守的庆节“有义务参与弥撒”；《天主教教理》第 2181 条说，故意不尽这个义务的人犯了重罪。教会也鼓励在主日休息，不做妨碍敬拜和休息的工作。<br>
-  **Catholic**: Sunday is the Lord's Day. On Sundays and other holy days of obligation “the faithful are bound to participate in the Mass.” Paragraph 2181 of the Catechism says that “those who deliberately fail in this obligation commit a grave sin.” The Church also encourages rest on Sunday, avoiding work that hinders worship and rest.
+- **天主教**：主日是“主的日子”，信徒在主日和其他当守的庆节“有义务参与弥撒”；《天主教教理》第 2181 条说，故意不尽这个义务的人犯了重罪；有重大理由（例如生病、照顾婴儿）或者得到本堂神父豁免的人除外。第 2185 条说，主日不要做妨碍敬拜、喜乐、行善和休息的工作；家庭的需要或重要的社会服务可以是正当的例外。<br>
+  **Catholic**: Sunday is the Lord's Day. On Sundays and other holy days of obligation “the faithful are bound to participate in the Mass.” Paragraph 2181 of the Catechism says that “those who deliberately fail in this obligation commit a grave sin,” except those excused for a serious reason, such as illness or the care of infants, or dispensed by their own pastor. Paragraph 2185 says to avoid work on Sunday that hinders worship, joy, works of mercy, and rest; family needs or important social service can be a legitimate excuse.
 - **基督复临安息日会和其他守第七日的教会**：认为第四条诫命仍然有效，安息日仍是一周的第七日，从星期五日落到星期六日落，是“创造的记念”和神与他子民之约的“永久记号”。<br>
   **Seventh-day Adventists and other seventh-day churches**: They hold that the fourth commandment remains in force and that the Sabbath is still the seventh day, from sunset Friday to sunset Saturday, a “memorial of Creation” and a “perpetual sign” of God's covenant with his people.
 - **许多福音派和新约神学的学者**：认为安息日在基督里成全，信徒在基督里得到真安息（来 4 章）；主日是聚会敬拜的日子，但不必按旧约的方式停工。休息的原则仍然值得遵守。<br>

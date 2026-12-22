@@ -44,18 +44,34 @@ check:
       - { zh: "终身童贞（1854）和神之母（1950）", en: "Perpetual virginity (1854) and Mother of God (1950)" }
       - { zh: "两次都是关于马利亚的诞生", en: "Both concerned Mary's birth" }
     answer: 0
-    explain: { zh: "东正教不接受无原罪始胎的信理；东正教纪念圣母安息，但不把天主教 1950 年的定义当作信理。新教一般不接受这两条。", en: "The Orthodox Church does not accept the dogma of the Immaculate Conception. It celebrates the Dormition but does not treat the 1950 Catholic definition as dogma. Protestants generally accept neither." }
+    explain: { zh: "东正教不接受无原罪始胎的信理；东正教纪念圣母安息，但没有接受天主教 1950 年所定的信理。新教一般不接受这两条。", en: "The Orthodox Church does not accept the dogma of the Immaculate Conception. It celebrates the Dormition but has not accepted the dogma defined in 1950. Protestants generally accept neither." }
 sources:
-  - label: { zh: "聂斯脱利（大英百科）", en: "Nestorius (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/summary/Nestorius"
+  - label: { zh: "以弗所会议文献（431 年，英译）", en: "Council of Ephesus, 431: documents (English translation)" }
+    url: "https://www.papalencyclicals.net/councils/ecum03.htm"
+    kind: primary
+    supports: { zh: "聂斯脱利致区利罗的第二封信；区利罗的回答；会议对聂斯脱利的判决", en: "Nestorius's second letter to Cyril; Cyril's letters; the judgment against Nestorius" }
   - label: { zh: "迦克墩信经（英译）", en: "The Chalcedonian Definition (English translation)" }
     url: "https://pages.uoregon.edu/sshoemak/321/texts/chalcedonian_definition.htm"
   - label: { zh: "庇护九世和无原罪始胎信理（EBSCO Research Starters）", en: "Pius IX and the Immaculate Conception Dogma (EBSCO Research Starters)" }
     url: "https://www.ebsco.com/research-starters/history/pius-ix-and-immaculate-conception-dogma"
-  - label: { zh: "《荣福童贞玛利亚升天》宗座宪令（大英百科）", en: "Munificentissimus Deus (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Munificentissimus-Deus"
+  - label: { zh: "庇护九世：《莫可名言的天主》（Ineffabilis Deus，1854，英译）", en: "Pius IX, Ineffabilis Deus (1854, English translation)" }
+    url: "https://www.papalencyclicals.net/pius09/p9ineff.htm"
+    kind: primary
+    supports: { zh: "无原罪始胎信理的定义和日期", en: "The definition of the Immaculate Conception and its date" }
+  - label: { zh: "庇护十二世：《荣福童贞玛利亚升天》宗座宪令（1950，梵蒂冈）", en: "Pius XII, Munificentissimus Deus (1950, Vatican)" }
+    url: "https://www.vatican.va/content/pius-xii/en/apost_constitutions/documents/hf_p-xii_apc_19501101_munificentissimus-deus.html"
+    kind: primary
+    supports: { zh: "第 44 段：圣母升天信理的定义", en: "Paragraph 44: the definition of the Assumption" }
   - label: { zh: "圣母安息（OrthodoxWiki）", en: "Dormition of the Theotokos (OrthodoxWiki)" }
     url: "https://orthodoxwiki.org/Dormition_of_the_Theotokos"
+  - label: { zh: "圣母安息（美国东正教会）", en: "Dormition of the Theotokos (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/feasts/dormition-of-the-theotokos"
+    kind: primary
+    supports: { zh: "马利亚像所有人一样死了，然后被她的儿子复活", en: "Mary died as all people die and was raised up by her Son" }
+  - label: { zh: "德拉加斯神父论圣母安息（Orthodox Outlet for Dogmatic Enquiries）", en: "Fr. George Dion. Dragas on the Dormition (Orthodox Outlet for Dogmatic Enquiries)" }
+    url: "https://www.oodegr.com/english/ekklisia/genika/dormition.htm"
+    kind: reference
+    supports: { zh: "东正教没有接受天主教的圣母升天信理", en: "The Orthodox Church has not accepted the Catholic dogma of the Assumption" }
   - label: { zh: "无原罪始胎与东正教（OrthodoxWiki）", en: "Immaculate Conception (OrthodoxWiki)" }
     url: "https://orthodoxwiki.org/Immaculate_Conception"
   - label: { zh: "重新认识新教传统中的马利亚（Christian History）", en: "Recovering a Protestant Mary (Christian History)" }
@@ -75,34 +91,34 @@ All traditions agree that Mary conceived Jesus as a virgin, that she is an examp
 
 ## “神之母” | “Mother of God”
 
-5 世纪初，君士坦丁堡主教聂斯脱利反对称马利亚为 Theotokos（希腊文，“生神者”，中文常译为“天主之母”或“神之母”），认为这个称号损害了基督完全的人性。主后 431 年的以弗所会议定他的看法为异端。<br>
-In the early fifth century Nestorius, bishop of Constantinople, objected to calling Mary Theotokos (Greek, “God-bearer,” often rendered “Mother of God”), believing the title undermined Christ's full humanity. The Council of Ephesus in 431 condemned his view as heresy.
+5 世纪初，君士坦丁堡主教聂斯脱利反对称马利亚为 Theotokos（希腊文，“生神者”，中文常译为“天主之母”或“神之母”），认为称她为“基督之母”更准确，因为基督的神性不可能由人而生。主后 431 年，以弗所会议谴责他的教导，免去了他的主教职分。<br>
+In the early fifth century Nestorius, bishop of Constantinople, objected to calling Mary Theotokos (Greek, “God-bearer,” often rendered “Mother of God”), saying that “mother of Christ” was more accurate because Christ's divine nature could not be born of a human being. In 431 the Council of Ephesus condemned his teaching and removed him as bishop.
 
 这个称号首先是关于耶稣的：马利亚所生的那一位，就是神的儿子。451 年迦克墩会议的定义也用了这个称号，说基督按人性是由童贞女马利亚所生。天主教、东正教都用这个称号。很多新教神学家也接受它的原意，因为它是关于基督的说法；也有很多福音派信徒不常用这个说法，担心被误解为马利亚在神以上。<br>
 The title is first of all about Jesus: the one Mary bore is the Son of God. The Definition of the Council of Chalcedon in 451 also uses the title, saying that according to his humanity Christ was born of the Virgin Mary. Catholics and Orthodox use the title. Many Protestant theologians also accept its original meaning, since it is a statement about Christ. Many evangelicals seldom use the phrase, concerned that it may be misunderstood as placing Mary above God.
 
 ## 天主教的两条信理 | Two Catholic dogmas
 
-- **无原罪始胎**：1854 年 12 月 8 日，教宗庇护九世宣布，马利亚从受孕的那一刻起就免于原罪。这里说的是马利亚自己的受孕，不是耶稣的童女怀孕。<br>
-  **The Immaculate Conception**: On 8 December 1854 Pope Pius IX defined that Mary was conceived free from original sin. This concerns Mary's own conception, not the virginal conception of Jesus.
+- **无原罪始胎**：1854 年 12 月 8 日，教宗庇护九世宣布，神因着基督的功劳赐下特别的恩典，使马利亚从受孕的那一刻起就不沾染原罪。这里说的是马利亚自己的受孕，不是耶稣的童女怀孕。<br>
+  **The Immaculate Conception**: On 8 December 1854 Pope Pius IX defined that, by a special grace of God and because of Christ's merits, Mary was kept free from original sin from the moment of her conception. This concerns Mary's own conception, not the virginal conception of Jesus.
 - **圣母升天**：1950 年 11 月 1 日，教宗庇护十二世发表宗座宪令《荣福童贞玛利亚升天》（Munificentissimus Deus），宣布马利亚在尘世生命结束时，灵魂和肉身一同被提升到天上的荣耀里。<br>
   **The Assumption**: On 1 November 1950 Pope Pius XII issued the apostolic constitution Munificentissimus Deus, defining that at the end of her earthly life Mary was taken up body and soul into heavenly glory.
 
 ## 东正教 | Orthodox
 
-东正教称马利亚为 Theotokos，十分尊崇她，在礼仪中常常向她祈求。东正教在 8 月 15 日庆祝“圣母安息”，相信马利亚像所有人一样死了，然后被她的儿子复活，灵魂和身体进入天上。但东正教不把天主教 1950 年的定义当作信理。<br>
-The Orthodox Church calls Mary Theotokos, honours her highly, and often asks her intercession in its liturgy. On 15 August it celebrates the Dormition (“falling asleep”) of the Theotokos, holding that Mary died as all people do and was then raised by her Son and taken into heaven in body and soul. But the Orthodox Church does not treat the 1950 Catholic definition as dogma.
+东正教称马利亚为 Theotokos，十分尊崇她，在礼仪中常常请她代求。东正教在 8 月 15 日庆祝“圣母安息”，相信马利亚像所有人一样死了，然后被她的儿子复活，灵魂和身体进入天上。但东正教没有接受天主教 1950 年所定的信理。<br>
+The Orthodox Church calls Mary Theotokos, honours her highly, and often asks her intercession in its liturgy. On 15 August it celebrates the Dormition (“falling asleep”) of the Theotokos, holding that Mary died as all people do and was then raised by her Son and taken into heaven in body and soul. But the Orthodox Church has not accepted the dogma that the Catholic Church defined in 1950.
 
-东正教多数人不接受无原罪始胎的信理。原因和它对原罪的理解有关：东正教不认为人继承了亚当的罪责（参“人是什么”一课），所以不需要在马利亚受孕时特别除去罪责。东正教传统认为马利亚一生没有犯过个人的罪。<br>
-Most Orthodox reject the dogma of the Immaculate Conception. The reason lies in their understanding of original sin: Orthodoxy does not hold that people inherit Adam's guilt (see the lesson on what a human being is), so there is no guilt to be removed at Mary's conception. Orthodox tradition holds that Mary remained free of personal sin.
+东正教多数人不接受无原罪始胎的信理。原因和它对原罪的理解有关：东正教一般不接受人继承亚当罪责的说法（参“人是什么”一课），所以许多东正教徒认为不需要这条信理。东正教传统认为马利亚一生没有犯过个人的罪。<br>
+Most Orthodox reject the dogma of the Immaculate Conception. The reason lies in their understanding of original sin: Orthodox teaching generally does not accept the idea that people inherit Adam's guilt (see the lesson on what a human being is), so many Orthodox see no need for this dogma. Orthodox tradition holds that Mary remained free of personal sin.
 
 ## 新教 | Protestant
 
 宗教改革家尊敬马利亚。按浸信会学者乔治（Timothy George）的介绍，路德、慈运理和加尔文都看重马利亚，把她看作神恩典的器皿和“因信称义”的榜样；路德保留了几个和马利亚有关的节日。但改教家明确反对向马利亚祈求，也反对把她放在基督的位置上的民间敬拜。<br>
 The Reformers honoured Mary. According to the Baptist scholar Timothy George, Luther, Zwingli, and Calvin each valued Mary as a vessel of God's grace and an example of justification by faith, and Luther kept several Marian feast days. But the Reformers clearly rejected prayer to Mary and popular devotion that put her in Christ's place.
 
-今天的新教徒一般不接受无原罪始胎和圣母升天这两条信理，因为圣经没有这样说；也不向马利亚祈求，认为“在神和人中间，只有一位中保，乃是降世为人的基督耶稣”（提前 2:5）。乔治也指出，很多新教徒后来几乎不再谈马利亚，忽略了改教家对她的尊敬。<br>
-Protestants today generally do not accept the dogmas of the Immaculate Conception and the Assumption, since Scripture does not teach them, and they do not pray to Mary, holding that “there is one God, and one mediator between God and men, the man Christ Jesus” (1 Timothy 2:5). George also notes that many Protestants later almost stopped speaking of Mary, neglecting the honour the Reformers gave her.
+今天的新教徒一般不接受无原罪始胎和圣母升天这两条信理，因为圣经没有这样说；也不向马利亚祈求，认为“在神和人中间，只有一位中保，乃是降世为人的基督耶稣”（提前 2:5）。乔治也说，新教徒需要重新找回改教家对马利亚较为正面的看法。<br>
+Protestants today generally do not accept the dogmas of the Immaculate Conception and the Assumption, since Scripture does not teach them, and they do not pray to Mary, holding that “there is one God, and one mediator between God and men, the man Christ Jesus” (1 Timothy 2:5). George also says that Protestants need to recover something of the Reformers' more positive view of Mary.
 
 关于马利亚是否终身为童贞女，“对圣经好奇”路径里“耶稣的降生”一课介绍过各传统的看法。<br>
 On whether Mary remained a virgin all her life, the lesson on the birth of Jesus in the Curious path introduces the traditions' views.

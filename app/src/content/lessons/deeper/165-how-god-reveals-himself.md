@@ -40,12 +40,21 @@ check:
       - { zh: "众先知", en: "The prophets" }
     answer: 1
     explain: { zh: "希伯来书 1:1-2 说：“神既在古时借着众先知多次多方地晓谕列祖，就在这末世借着他儿子晓谕我们。”接着说儿子是神荣耀所发的光辉，比天使更尊贵。", en: "Hebrews 1:1-2: God, having spoken in the past to the fathers through the prophets at many times and in various ways, has at the end of these days spoken to us by his Son. The Son is the radiance of God's glory, greater than the angels." }
+sources:
+  - label: { zh: "《天主教教理》35 至 38 条（美国天主教主教团）", en: "Catechism of the Catholic Church, 35–38 (USCCB)" }
+    url: "https://www.usccb.org/sites/default/files/flipbooks/catechism/18/index.html"
+    kind: primary
+    supports: { zh: "理性可以知道有神，人仍然需要启示", en: "Reason can know that God exists, and people still need revelation" }
+  - label: { zh: "《威斯敏斯特信条》第 1 章第 1 条（CCEL）", en: "Westminster Confession, chapter 1, section 1 (CCEL)" }
+    url: "https://www.ccel.org/ccel/anonymous/westminster3.i.i.html"
+    kind: primary
+    supports: { zh: "受造之物显明神，但不足以使人得着得救的知识", en: "Creation shows God, but is not enough for saving knowledge" }
 ---
 
 ## 看不见的神 | The unseen God
 
-约翰说：“从来没有人看见神，只有在父怀里的独生子将他表明出来”（约 1:18）。人凭自己找不到神，要靠神主动向人显明自己。神学上把神向人显明自己称为“启示”，常常分成两类：神借着受造之物和人的良心向所有人显明的，叫“普遍启示”；神借着先知、圣经，最终借着基督所说的话，叫“特殊启示”。<br>
-John says, “No one has seen God at any time. The one and only Son, who is in the bosom of the Father, has declared him” (John 1:18). People cannot find God on their own; God must take the initiative to make himself known. Theology calls this “revelation” and often divides it into two kinds: what God shows to everyone through creation and conscience, called “general revelation,” and what God has spoken through the prophets, Scripture, and finally Christ, called “special revelation.”
+约翰说：“从来没有人看见神，只有在父怀里的独生子将他表明出来”（约 1:18）。人能认识神，是因为神主动向人显明自己。神学上把神向人显明自己称为“启示”，常常分成两类：神借着受造之物和人的良心向所有人显明的，叫“普遍启示”；神借着先知、圣经，最终借着基督所说的话，叫“特殊启示”。<br>
+John says, “No one has seen God at any time. The one and only Son, who is in the bosom of the Father, has declared him” (John 1:18). People can know God because he takes the initiative to make himself known. Theology calls this “revelation” and often divides it into two kinds: what God shows to everyone through creation and conscience, called “general revelation,” and what God has spoken through the prophets, Scripture, and finally Christ, called “special revelation.”
 
 ## 受造之物 | Creation
 
@@ -57,8 +66,8 @@ John says, “No one has seen God at any time. The one and only Son, who is in t
 保罗说，没有律法的人“显出律法的功用刻在他们心里，他们是非之心同作见证，并且他们的思念互相较量，或以为是，或以为非”（罗 2:15）。人心里对是非的感觉，也指向一位公义的神。<br>
 Paul says that those without the law “show the work of the law written in their hearts, their conscience testifying with them, and their thoughts among themselves accusing or else excusing them” (Romans 2:15). The human sense of right and wrong also points to a righteous God.
 
-受造之物和良心让人知道有一位神，可是不足以让人知道神的名字、他的救恩计划和耶稣基督。<br>
-Creation and conscience tell people there is a God, but they are not enough to make known God's name, his plan of salvation, or Jesus Christ.
+受造之物和良心让人知道有一位神，可是不足以让人知道神的名字、他的救恩计划和耶稣基督。《天主教教理》说，人的理性可以从受造之物确实知道有神，但人仍然需要神的启示。改革宗的《威斯敏斯特信条》说，受造之物显明神的良善、智慧和能力，但人要得救，还需要神另外的启示。<br>
+Creation and conscience tell people there is a God, but they are not enough to make known God's name, his plan of salvation, or Jesus Christ. The Catechism of the Catholic Church says that human reason can know with certainty from created things that God exists, and that people still need God's revelation. The Reformed Westminster Confession says that creation shows God's goodness, wisdom, and power, but that people need further revelation from God to be saved.
 
 ## 圣经 | Scripture
 

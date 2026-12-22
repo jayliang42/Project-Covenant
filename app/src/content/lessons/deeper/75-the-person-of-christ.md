@@ -50,8 +50,30 @@ sources:
     url: "https://www.ccel.org/ccel/schaff/creeds2.iv.i.iii.html"
     kind: primary
     supports: { zh: "基督两性“不相混合、不相改变、不能分开、不能离散”", en: "Christ's two natures united “inconfusedly, unchangeably, indivisibly, inseparably”" }
-  - label: { zh: "迦克墩会议（大英百科）", en: "Council of Chalcedon (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/event/Council-of-Chalcedon"
+  - label: { zh: "沙夫《基督教会史》第三卷：迦克墩会议（CCEL）", en: "Schaff, History of the Christian Church, vol. 3: The Council of Chalcedon (CCEL)" }
+    url: "https://ccel.org/ccel/schaff/hcc3.iii.xii.xxv.html"
+    kind: reference
+    supports: { zh: "马尔西安召开会议；与会主教五六百位", en: "Marcian convened the council; five or six hundred bishops attended" }
+  - label: { zh: "迦克墩会议（《天主教百科全书》）", en: "Council of Chalcedon (Catholic Encyclopedia)" }
+    url: "https://www.catholic.com/encyclopedia/council-of-chalcedon"
+    kind: reference
+    supports: { zh: "会议认可两份信经和利奥的书信；对主教人数的几种记载", en: "The council approved the two creeds and Leo's letter; the different figures for the number of bishops" }
+  - label: { zh: "东正教与东方正统教会第二次共同声明，1990 年（叙利亚正教会叙利亚研究部）", en: "Second Agreed Statement of the Orthodox and Oriental Orthodox Churches, 1990 (Department of Syriac Studies, Syriac Orthodox Patriarchate)" }
+    url: "https://dss-syriacpatriarchate.org/second-agreed-statement-1990/?lang=en"
+    kind: primary
+    supports: { zh: "两个教会家族都定罪欧迪奇的主张；东方正统教会沿用区利罗的“一个本性”说法", en: "Both families condemn the Eutychian heresy; the Oriental Orthodox keep Cyril's “one nature” wording" }
+  - label: { zh: "圣公会与东方正统教会关于基督论的共同声明，2014 年", en: "Anglican–Oriental Orthodox Agreed Statement on Christology, 2014" }
+    url: "https://www.anglicancommunion.org/media/103502/Anglican-Oriental-Orthodox-Agreed-Statement-on-Christology-Cairo-2014.pdf"
+    kind: primary
+    supports: { zh: "“一性论”这个称呼有误导，也冒犯人", en: "The label “monophysite” is misleading and offensive" }
+  - label: { zh: "教宗保禄六世和科普特教宗谢努达三世共同宣言，1973 年", en: "Common Declaration of Pope Paul VI and Pope Shenouda III, 1973" }
+    url: "https://www.vatican.va/content/paul-vi/en/speeches/1973/may/documents/hf_p-vi_spe_19730510_dichiarazione-comune.html"
+    kind: primary
+    supports: { zh: "科普特教会承认基督有完全的神性和完全的人性", en: "The Coptic Church confesses Christ's full divinity and full humanity" }
+  - label: { zh: "迦克墩会议（维基百科）", en: "Council of Chalcedon (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Council_of_Chalcedon"
+    kind: reference
+    supports: { zh: "迦克墩在今天伊斯坦布尔的卡德柯伊", en: "Chalcedon is today's Kadıköy in Istanbul" }
   - label: { zh: "迦克墩定义（维基百科）", en: "Chalcedonian Definition (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Chalcedonian_Definition"
   - label: { zh: "迦克墩定义英译全文（俄勒冈大学课程资料）", en: "The Chalcedonian Definition, English text (University of Oregon)" }
@@ -82,14 +104,14 @@ The early church had to explain how both could be true at once. In the course of
 
 ## 迦克墩定义 | The Chalcedonian Definition
 
-主后 451 年，罗马皇帝马尔西安在迦克墩（今天土耳其伊斯坦布尔的卡德柯伊）召开第四次大公会议，约有五百二十位主教或他们的代表参加。会议认可了尼西亚信经和君士坦丁堡信经，接受了罗马主教利奥的《大卷》，并写下了自己的信仰告白。告白的要点是：基督是“真神，也是真人”，在神性上与父同质，在人性上与我们同质；他有两个本性，这两性的联合是“不相混合、不相改变、不能分开、不能离散”的，两性的区别不因联合而消失。<br>
-In AD 451 the emperor Marcian convened the fourth ecumenical council at Chalcedon (Kadıköy in today's Istanbul), attended by about 520 bishops or their representatives. It approved the Nicene and Constantinopolitan creeds, accepted the Tome of Pope Leo, and issued its own confession of faith. Its core is that Christ is “very God and very man,” consubstantial with the Father in his Godhead and with us in his manhood; he is acknowledged “in two natures, unconfusedly, immutably, indivisibly, inseparably,” and the distinction of the natures is not taken away by the union.
+主后 451 年，罗马皇帝马尔西安在迦克墩（今天土耳其伊斯坦布尔的卡德柯伊）召开第四次大公会议，有五六百位主教参加。会议认可了尼西亚信经和君士坦丁堡信经，接受了罗马主教利奥的《大卷》，并写下了自己的信仰告白。告白的要点是：基督是“真神，也是真人”，在神性上与父同质，在人性上与我们同质；他有两个本性，这两性的联合是“不相混合、不相改变、不能分开、不能离散”的，两性的区别不因联合而消失。<br>
+In AD 451 the emperor Marcian convened the fourth ecumenical council at Chalcedon (Kadıköy in today's Istanbul), attended by five or six hundred bishops. It approved the Nicene and Constantinopolitan creeds, accepted the Tome of Pope Leo, and issued its own confession of faith. Its core is that Christ is “very God and very man,” consubstantial with the Father in his Godhead and with us in his manhood; he is acknowledged “in two natures, unconfusedly, immutably, indivisibly, inseparably,” and the distinction of the natures is not taken away by the union.
 
 这四个词像四道护栏：前两个防止把两性混成一种，后两个防止把基督分成两个人。定义没有解释这个联合“怎样”发生，它划出的是边界：说话不要越过这些边界。<br>
 These four words work like four guardrails: the first two keep the natures from being mixed into one, and the last two keep Christ from being split into two. The Definition does not explain how the union works; it marks boundaries that our speech should not cross.
 
-迦克墩会议以后，埃及的科普特教会以及叙利亚、亚美尼亚等地的一些教会没有接受这个定义，它们今天称为“东方正统教会”或“非迦克墩教会”。天主教、东正教和大多数新教教会都接受迦克墩定义。<br>
-After Chalcedon, the Coptic Church of Egypt and some churches in Syria, Armenia, and elsewhere did not accept the Definition; today they are called the Oriental Orthodox or non-Chalcedonian churches. The Catholic, Eastern Orthodox, and most Protestant churches accept the Chalcedonian Definition.
+迦克墩会议以后，埃及的科普特教会以及叙利亚、亚美尼亚等地的一些教会没有接受这个定义，它们今天称为“东方正统教会”或“非迦克墩教会”。这些教会同样否定欧迪奇的说法，承认基督有完全的神性和完全的人性，联合时不混合，也不改变。它们沿用亚历山大的区利罗的话，说道成肉身的圣道有“一个本性”，不接受别人称它们为“一性论派”。天主教、东正教和大多数新教教会都接受迦克墩定义。<br>
+After Chalcedon, the Coptic Church of Egypt and some churches in Syria, Armenia, and elsewhere did not accept the Definition; today they are called the Oriental Orthodox or non-Chalcedonian churches. These churches also reject the view of Eutyches. They confess that Christ is fully divine and fully human, united without mixture or change. They keep the wording of Cyril of Alexandria, who spoke of “one nature” of the incarnate Word, and they do not accept the label “monophysite.” The Catholic, Eastern Orthodox, and most Protestant churches accept the Chalcedonian Definition.
 
 ## 这对信徒有什么意义 | Why it matters to believers
 

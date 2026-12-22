@@ -15,9 +15,19 @@ sources:
   - label: { zh: "阿奎那《神学大全》第二集第一部第 61 题（英译，New Advent）", en: "Aquinas, Summa Theologiae I-II, Question 61 (English translation, New Advent)" }
     url: "https://www.newadvent.org/summa/2061.htm"
     kind: primary
-    supports: { zh: "第 2 节：枢德有四个：智慧、公义、节制、勇敢；本题多处引用安波罗修和奥古斯丁", en: "Article 2: there are four cardinal virtues, prudence, justice, temperance and fortitude; the question cites Ambrose and Augustine" }
-  - label: { zh: "大英百科全书：seven virtues（英文）", en: "Britannica: seven virtues" }
-    url: "https://www.britannica.com/topic/seven-virtues"
+    supports: { zh: "第 2 节：枢德有四个：明智、公义、节制、勇敢；本题多处引用安波罗修和奥古斯丁", en: "Article 2: there are four cardinal virtues, prudence, justice, temperance and fortitude; the question cites Ambrose and Augustine" }
+  - label: { zh: "《天主教教理》：人的德行（梵蒂冈）", en: "Catechism of the Catholic Church: The Human Virtues (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html"
+    kind: primary
+    supports: { zh: "第 1805 条：别的德行都归在四枢德周围", en: "Paragraph 1805: the other virtues are grouped around the four cardinal virtues" }
+  - label: { zh: "《天主教教理》：神学美德（梵蒂冈）", en: "Catechism of the Catholic Church: The Theological Virtues (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html"
+    kind: primary
+    supports: { zh: "第 1812–1813 条：信、望、爱是神赐给信徒的", en: "Paragraphs 1812–1813: faith, hope and charity are given to believers by God" }
+  - label: { zh: "枢德（《天主教百科全书》，New Advent）", en: "Cardinal Virtues (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/03343a.htm"
+    kind: reference
+    supports: { zh: "cardo 的意思；从苏格拉底、柏拉图、亚里士多德到安波罗修、奥古斯丁和阿奎那的历史", en: "The meaning of cardo, and the history from Socrates, Plato and Aristotle to Ambrose, Augustine and Aquinas" }
 scripture:
   - ref: 弥迦书 6:8
     refEn: Micah 6:8
@@ -39,23 +49,23 @@ check:
       - { zh: "门轴，别的品格靠它们转动", en: "A hinge on which other virtues turn" }
       - { zh: "基石，整个教会建造在其上", en: "A cornerstone on which the whole church is built" }
     answer: 1
-    explain: { zh: "“枢德”的“枢”是门轴的意思，拉丁文 cardo 也是“门轴”。智慧、公义、勇敢、节制被称为四枢德，意思是其他品格都靠它们转动。这个说法来自希腊哲学，后来被安波罗修、奥古斯丁等教父吸收。", en: "“Cardinal” comes from the Latin cardo, “hinge.” Prudence, justice, courage and temperance are called cardinal virtues because others turn on them. The idea came from Greek philosophy and was taken up by Ambrose, Augustine and others." }
+    explain: { zh: "“枢德”的“枢”是门轴的意思，拉丁文 cardo 也是“门轴”。明智、公义、勇敢、节制被称为四枢德，意思是其他品格都靠它们转动。这个说法来自希腊哲学，后来被安波罗修、奥古斯丁等教父吸收。", en: "“Cardinal” comes from the Latin cardo, “hinge.” Prudence, justice, courage and temperance are called cardinal virtues because others turn on them. The idea came from Greek philosophy and was taken up by Ambrose, Augustine and others." }
   - q: { zh: "信、望、爱三样里，保罗说哪一样最大？", en: "Of faith, hope, and love, which did Paul call the greatest?" }
     options:
       - { zh: "信", en: "Faith" }
       - { zh: "望", en: "Hope" }
       - { zh: "爱", en: "Love" }
     answer: 2
-    explain: { zh: "保罗说：“如今常存的有信，有望，有爱这三样，其中最大的是爱”（林前 13:13）。信和望将来会被看见所取代，爱却永远长存。", en: "Paul wrote that faith, hope and love remain, and “The greatest of these is love” (1 Corinthians 13:13). Faith and hope will one day give way to sight; love lasts forever." }
+    explain: { zh: "保罗说：“如今常存的有信，有望，有爱这三样，其中最大的是爱”（林前 13:13）。", en: "Paul wrote that faith, hope and love remain, and “The greatest of these is love” (1 Corinthians 13:13)." }
 ---
 
 ## 清单的来历 | Where the list came from
 
-根据大英百科全书，“七德”分成两组。第一组是明智、节制、勇敢和公义，称为“枢德”（cardinal virtues）；cardinal 来自拉丁文 cardo，意思是“门轴”，因为其他较小的品格都依靠这几样转动。这份清单可以追溯到苏格拉底，出现在柏拉图和亚里士多德的著作里；后来安波罗修、奥古斯丁、阿奎那等基督教教师采用了它，作为古代哲学的概括。<br>
-According to Britannica, the seven virtues fall into two groups. The first is prudence, temperance, fortitude, and justice, called the cardinal virtues; “cardinal” comes from the Latin cardo, “hinge,” because lesser qualities hinge on them. The list goes back to Socrates and appears in Plato and Aristotle; later Christian teachers such as Ambrose, Augustine, and Aquinas adopted it as a summary of ancient philosophy.
+“七德”分成两组。第一组是明智、节制、勇敢和公义，称为“枢德”（cardinal virtues）；cardinal 来自拉丁文 cardo，意思是“门轴”，因为其他的品格都依靠这几样转动。这四样来自希腊哲学，可以追溯到苏格拉底，柏拉图和亚里士多德的著作里也讲到。后来，安波罗修、奥古斯丁、阿奎那等基督教教师采用了这个说法。<br>
+The seven virtues fall into two groups. The first is prudence, temperance, fortitude, and justice, called the cardinal virtues; “cardinal” comes from the Latin cardo, “hinge,” because other virtues hinge on them. The four come from Greek philosophy: they go back to Socrates, and Plato and Aristotle also write about them. Later, Christian teachers such as Ambrose, Augustine, and Aquinas took up the idea.
 
-第二组是信、望、爱，称为“神学美德”。大英百科全书说，这三样是保罗所强调的基督徒特有的品格；基督教的教导认为，它们是神借着基督赐给人的，不是人自己生出来的。“七罪宗：教会传统里的一份品格清单”一课介绍了另一份相对的清单。<br>
-The second group is faith, hope, and love, called the theological virtues. Britannica says Paul singled these out as distinctively Christian, and Christian teaching holds that God imparts them through Christ, rather than people producing them on their own. The lesson on the seven deadly sins introduces a contrasting list.
+第二组是信、望、爱，称为“神学美德”。保罗把这三样放在一起讲（林前 13:13）。《天主教教理》说，它们是神放在信徒心里的，也直接关系到神。“七罪宗：教会传统里的一份品格清单”一课介绍了另一份相对的清单。<br>
+The second group is faith, hope, and love, called the theological virtues. Paul names the three together (1 Corinthians 13:13). The Catechism of the Catholic Church says that God puts them in the hearts of believers and that they relate directly to God. The lesson on the seven deadly sins introduces a contrasting list.
 
 ## 明智 | Prudence
 

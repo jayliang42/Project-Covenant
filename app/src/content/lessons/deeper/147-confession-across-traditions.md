@@ -32,7 +32,7 @@ check:
       - { zh: "只有神职人员可以，平信徒不行", en: "Only clergy may, not lay people" }
       - { zh: "人人可以，无人必须，有人应当", en: "All may, none must, some should" }
     answer: 2
-    explain: { zh: "这句话常用来概括圣公会的态度：私人向神职人员认罪是可以的，不是必须的，但对某些良心不安的人有帮助。天主教把告解作为圣事，要求至少每年一次；多数新教教会不设私人认罪的制度。", en: "This saying sums up the Anglican approach: private confession to a priest is available, not required, and helpful for some troubled consciences. Catholics treat confession as a sacrament required at least yearly; most Protestant churches have no formal private confession." }
+    explain: { zh: "这句话常用来概括圣公会的态度：私人向神职人员认罪是可以的，不是必须的，但对某些良心不安的人有帮助。天主教把告解作为圣事，要求有重罪的信徒每年至少告解一次；多数新教教会不设私人认罪的制度。", en: "This saying sums up the Anglican approach: private confession to a priest is available, not required, and helpful for some troubled consciences. Catholics treat confession as a sacrament, required at least once a year for serious sins; most Protestant churches have no formal private confession." }
   - q: { zh: "改革宗教会认罪的常规方式是什么？", en: "What is the normal form of confession in Reformed churches?" }
     options:
       - { zh: "在崇拜中一起认罪", en: "Corporate confession in worship" }
@@ -49,6 +49,14 @@ sources:
     url: "https://bookofconcord.org/small-catechism/part-v/"
     kind: primary
     supports: { zh: "向牧师认罪，牧师奉父、子、圣灵的名宣告赦罪", en: "Confession to the pastor, who pronounces forgiveness in the name of the Father, Son and Holy Spirit" }
+  - label: { zh: "《天主教教理》：忏悔者的行动（梵蒂冈）", en: "Catechism of the Catholic Church: The Acts of the Penitent (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/vii_the_acts_of_the_penitent.html"
+    kind: primary
+    supports: { zh: "第 1457 条：信徒每年至少一次告明重罪", en: "Paragraph 1457: the faithful are to confess serious sins at least once a year" }
+  - label: { zh: "忏悔圣事（美国东正教会）", en: "Penance (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/penance"
+    kind: primary
+    supports: { zh: "赦罪的是神；神父代表教会听人认罪，并作赦罪的祷告", en: "God alone forgives; the priest hears confession on behalf of the church and prays the absolution" }
   - label: { zh: "认罪（宗教）（维基百科）", en: "Confession (religion) (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Confession_(religion)"
 ---
@@ -63,12 +71,12 @@ The New Testament says, “If we confess our sins, he is faithful and righteous 
 
 ## 各传统的做法 | The traditions' practices
 
-- **天主教**：告解圣事（也叫和好圣事）是信徒承认受洗以后所犯的罪的方式。罪借着神父的职分由神赦免。神父有责任对告解的内容保密。<br>
-  **Catholic**: the sacrament of penance (or reconciliation) is how believers confess sins committed after baptism. These sins are absolved by God through the ministry of a priest. Priests have a duty never to reveal what they learn in confession.
-- **东正教**：神父只是见证人，是神所使用的器皿。认罪常常在耶稣基督的圣像前进行。<br>
-  **Eastern Orthodox**: the priest stands only as a witness and vessel used by God. Confession often takes place before an icon of Jesus Christ.
-- **路德宗**：信徒可以私下向牧师认罪，牧师宣告赦罪：“我奉父、子、圣灵的名赦免你一切的罪。”路德宗密苏里会使用的《小要理问答》解释本说，牧师承诺不把私人认罪的内容告诉别人。<br>
-  **Lutheran**: believers may confess privately to a pastor, who pronounces absolution: “I forgive you all your sins in the name of the Father and of the Son and of the Holy Spirit.” An explanation of Luther's Small Catechism used in the Lutheran Church–Missouri Synod says the pastor is pledged not to tell anyone what is confessed privately.
+- **天主教**：告解圣事（也叫和好圣事）是信徒承认受洗以后所犯的罪的方式。罪借着神父的职分由神赦免。有重罪的信徒每年至少要告解一次。神父有责任对告解的内容保密。<br>
+  **Catholic**: the sacrament of penance (or reconciliation) is how believers confess sins committed after baptism. These sins are absolved by God through the ministry of a priest. Those who have committed serious sins must confess at least once a year. Priests have a duty never to reveal what they learn in confession.
+- **东正教**：赦罪的是神。神父代表教会听人认罪，作见证人和神所使用的器皿，并为悔改的人作赦罪的祷告。认罪常常在耶稣基督的圣像前进行。<br>
+  **Eastern Orthodox**: it is God who forgives. The priest hears the confession on behalf of the church, as a witness and a vessel used by God, and prays the prayer of absolution over the person who repents. Confession often takes place before an icon of Jesus Christ.
+- **路德宗**：信徒可以私下向牧师认罪，牧师宣告赦罪：“我奉父、子、圣灵的名赦免你的罪。”路德宗密苏里会使用的《小要理问答》解释本说，牧师承诺不把私人认罪的内容告诉别人。<br>
+  **Lutheran**: believers may confess privately to a pastor, who pronounces absolution: “I forgive you your sins in the name of the Father and of the Son and of the Holy Spirit.” An explanation of Luther's Small Catechism used in the Lutheran Church–Missouri Synod says the pastor is pledged not to tell anyone what is confessed privately.
 - **圣公会**：私人认罪是可选的，常被概括为“人人可以，无人必须，有人应当”。<br>
   **Anglican**: private confession is optional, often summed up as “All may; none must; some should.”
 - **改革宗和其他新教**：改革宗教会以崇拜中的集体认罪为常规；第二瑞士信条也引用雅各书 5:16，鼓励彼此认罪。重洗派的群体鼓励信徒向彼此或向长老认罪。<br>
@@ -76,8 +84,8 @@ The New Testament says, “If we confess our sins, he is faithful and righteous 
 
 ## 共同的地方 | What they share
 
-各传统都相信，赦罪的源头是神。法利赛人说：“除了神以外，谁能赦罪呢？”（可 2:7）。税吏“远远地站着……只捶着胸说：神啊，开恩可怜我这个罪人！”（路 18:13）。雅各书也把彼此认罪和得医治连在一起（雅 5:16）。<br>
-All the traditions hold that forgiveness comes from God. The Pharisees asked, “Who can forgive sins but God alone?” (Mark 2:7). The tax collector, “standing far away ... beat his breast, saying, ‘God, be merciful to me, a sinner!’” (Luke 18:13). James also links confessing to one another with healing (James 5:16).
+各传统都相信，赦罪的源头是神。有几个文士心里议论说：“除了神以外，谁能赦罪呢？”（可 2:6-7）。税吏“远远地站着……只捶着胸说：神啊，开恩可怜我这个罪人！”（路 18:13）。雅各书也把彼此认罪和得医治连在一起（雅 5:16）。<br>
+All the traditions hold that forgiveness comes from God. Some of the scribes reasoned in their hearts, “Who can forgive sins but God alone?” (Mark 2:6-7). The tax collector, “standing far away ... beat his breast, saying, ‘God, be merciful to me, a sinner!’” (Luke 18:13). James also links confessing to one another with healing (James 5:16).
 
 ## 实际的建议 | A practical suggestion
 

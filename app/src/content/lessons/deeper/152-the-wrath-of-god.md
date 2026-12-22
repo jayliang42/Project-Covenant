@@ -40,6 +40,23 @@ check:
       - { zh: "恶人转离所行的道而活", en: "That the wicked turn and live" }
     answer: 2
     explain: { zh: "神说：“我断不喜悦恶人死亡，惟喜悦恶人转离所行的道而活”（结 33:11）。神审判罪，但他心里盼望的是人回转。", en: "God said, “I have no pleasure in the death of the wicked, but that the wicked turn from his way and live” (Ezekiel 33:11). God judges sin, yet his heart's desire is that people turn back." }
+sources:
+  - label: { zh: "《天主教教理》1033–1037：地狱（梵蒂冈）", en: "Catechism of the Catholic Church 1033–1037: Hell (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iv_hell.html"
+    kind: primary
+    supports: { zh: "天主教对永远刑罚的教导", en: "Catholic teaching on eternal punishment" }
+  - label: { zh: "天堂与地狱（美国东正教会）", en: "Heaven and Hell (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/spirituality/the-kingdom-of-heaven/heaven-and-hell"
+    kind: primary
+    supports: { zh: "东正教：人对神的爱的回应有永远的结果", en: "Orthodox: a person's response to God's love has an eternal outcome" }
+  - label: { zh: "《奥格斯堡信条》第 17 条：基督再来审判", en: "Augsburg Confession, Article XVII: Christ's Return to Judgment" }
+    url: "https://bookofconcord.org/augsburg-confession/article-xvii/"
+    kind: primary
+    supports: { zh: "信义宗对永远刑罚的教导", en: "Lutheran teaching on everlasting punishment" }
+  - label: { zh: "《威斯敏斯特信条》第 33 章：最后的审判", en: "Westminster Confession of Faith, chapter 33: The Last Judgment" }
+    url: "https://bpc.org/wcf-ch-33"
+    kind: primary
+    supports: { zh: "改革宗对永远刑罚的教导", en: "Reformed teaching on everlasting punishment" }
 ---
 
 ## 圣经两样都说 | Scripture says both
@@ -55,13 +72,16 @@ Paul says, “the wrath of God is revealed from heaven against all ungodliness a
 人的怒气常常来自自私、骄傲和失控。雅各说：“人的怒气并不成就神的义”（雅 1:20）。圣经讲神的忿怒，是针对罪和不义的公义反应。耶稣在会堂里“怒目周围看他们，忧愁他们的心刚硬”（可 3:5）。他的怒里也有忧愁。<br>
 Human anger often comes from selfishness, pride, and loss of control. James says, “the anger of man doesn't produce the righteousness of God” (James 1:20). Scripture speaks of God's wrath as a just response to sin and injustice. In the synagogue Jesus “looked around at them with anger, being grieved at the hardening of their hearts” (Mark 3:5). There was grief in his anger.
 
-神的怒是慢的，也不是永远的。“耶和华有怜悯，有恩典，不轻易发怒，且有丰盛的慈爱。他不长久责备，也不永远怀怒”（诗 103:8-9）。“他的怒气不过是转眼之间；他的恩典乃是一生之久”（诗 30:5）。“他并不甘心使人受苦，使人忧愁”（哀 3:33）。<br>
-God's anger is slow, and it does not last forever. “Yahweh is merciful and gracious, slow to anger, and abundant in loving kindness. He will not always accuse; neither will he stay angry forever” (Psalm 103:8-9). “His anger is but for a moment. His favor is for a lifetime” (Psalm 30:5). “He does not afflict willingly, nor grieve the children of men” (Lamentations 3:33).
+神不轻易发怒。对敬畏他的人，他不永远怀怒。“耶和华有怜悯，有恩典，不轻易发怒，且有丰盛的慈爱。他不长久责备，也不永远怀怒”（诗 103:8-9）。“他的怒气不过是转眼之间；他的恩典乃是一生之久”（诗 30:5）。“他并不甘心使人受苦，使人忧愁”（哀 3:33）。这些话是神的百姓在认罪、受苦和感谢的时候说的，诗篇 103 篇接着说，神怜恤“敬畏他的人”（诗 103:11, 13）。<br>
+God is slow to anger. With those who fear him, he does not stay angry forever. “Yahweh is merciful and gracious, slow to anger, and abundant in loving kindness. He will not always accuse; neither will he stay angry forever” (Psalm 103:8-9). “His anger is but for a moment. His favor is for a lifetime” (Psalm 30:5). “He does not afflict willingly, nor grieve the children of men” (Lamentations 3:33). God's people said these things as they confessed sin, suffered, and gave thanks, and Psalm 103 goes on to say that God has compassion on “those who fear him” (Psalm 103:11, 13).
+
+这些经文没有取消最后的审判。上面引的约翰福音 3:36 说，神的震怒常在不信子的人身上。耶稣也说，有人“要往永刑里去”（太 25:46）。天主教、东正教、信义宗和改革宗都教导，最后的审判有永远的结果。基督徒对这刑罚是怎样的、是不是永远受苦，有不同的理解，“地狱和审判：慈爱的神怎么会定人的罪？”一课介绍了几种看法。<br>
+These verses do not cancel the last judgment. John 3:36, quoted above, says that the wrath of God remains on one who disobeys the Son. Jesus also said that some “will go away into eternal punishment” (Matthew 25:46). The Catholic, Orthodox, Lutheran, and Reformed churches all teach that the last judgment has an everlasting outcome. Christians differ over what this punishment is and whether the suffering lasts forever; the lesson on hell and judgment introduces several views.
 
 ## 忿怒和爱 | Wrath and love
 
-一个看见孩子被欺负却毫不在乎的父母，算不得有爱。神恨恶罪，因为罪伤害他所爱的人。神借以西结说：“我断不喜悦恶人死亡，惟喜悦恶人转离所行的道而活。以色列家啊，你们转回，转回吧！”（结 33:11）。<br>
-A parent who saw a child being harmed and did not care at all could hardly be called loving. God hates sin because sin harms those he loves. Through Ezekiel God says, “I have no pleasure in the death of the wicked; but that the wicked turn from his way and live. Turn, turn from your evil ways!” (Ezekiel 33:11).
+一个看见孩子被欺负却毫不在乎的父母，算不得有爱。神恨恶罪，因为他是圣洁的，先知说他“眼目清洁，不看邪僻”（哈 1:13）；也因为罪伤害他所爱的人。神借以西结说：“我断不喜悦恶人死亡，惟喜悦恶人转离所行的道而活。以色列家啊，你们转回，转回吧！”（结 33:11）。<br>
+A parent who saw a child being harmed and did not care at all could hardly be called loving. God hates sin because he is holy: the prophet calls him “You who have purer eyes than to see evil” (Habakkuk 1:13). He also hates it because sin harms those he loves. Through Ezekiel God says, “I have no pleasure in the death of the wicked; but that the wicked turn from his way and live. Turn, turn from your evil ways!” (Ezekiel 33:11).
 
 ## 脱离将来的忿怒 | Delivered from the wrath to come
 
