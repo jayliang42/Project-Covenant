@@ -77,8 +77,8 @@ The question is very old. One book of the Bible asks it from beginning to end: E
 传道书一开头就说：“虚空的虚空，虚空的虚空，凡事都是虚空。人一切的劳碌，就是他在日光之下的劳碌，有什么益处呢？”（传 1:2-3）。“虚空”的希伯来文是 hevel，字面意思是“气”“雾气”。人生像呼出的一口气，很快就散了，抓也抓不住。<br>
 Ecclesiastes opens, “‘Vanity of vanities,’ says the Preacher; ‘Vanity of vanities, all is vanity.’ What does man gain from all his labor in which he labors under the sun?” (Ecclesiastes 1:2-3). The Hebrew word for “vanity” is hevel, literally “vapour” or “breath.” Life is like a breath you exhale: it quickly disappears, and you cannot hold on to it.
 
-传道者试过各种答案：学问、享乐、事业、财富。他建造房屋、栽种园子、积蓄金银。最后他说：“谁知都是虚空，都是捕风；在日光之下毫无益处”（传 2:11）。“日光之下”这个说法在书中出现了二十多次，指的是只从地上看人生。<br>
-The Preacher tried many answers: learning, pleasure, achievement, wealth. He built houses, planted gardens, and gathered silver and gold. In the end he said, “Behold, all was vanity and a chasing after wind, and there was no profit under the sun” (Ecclesiastes 2:11). The phrase “under the sun” appears more than twenty times in the book, and describes looking at life only from an earthly point of view.
+传道者试过各种答案：学问、享乐、事业、财富。他建造房屋、栽种园子、积蓄金银。最后他说：“谁知都是虚空，都是捕风；在日光之下毫无益处”（传 2:11）。“日光之下”这个说法在书中出现了二十多次，可以理解为只从地上看人生。<br>
+The Preacher tried many answers: learning, pleasure, achievement, wealth. He built houses, planted gardens, and gathered silver and gold. In the end he said, “Behold, all was vanity and a chasing after wind, and there was no profit under the sun” (Ecclesiastes 2:11). The phrase “under the sun” appears more than twenty times in the book, and can be read as looking at life only from an earthly point of view.
 
 圣经把这样坦白的追问收在里面。如果你也有这样的感受，你并不孤单。<br>
 The Bible includes such frank questions. If you feel this way too, you are not alone.

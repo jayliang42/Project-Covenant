@@ -59,10 +59,19 @@ sources:
     url: "https://www.pewresearch.org/religion/2009/11/05/scientists-and-belief/"
   - label: { zh: "冲突论（维基百科）", en: "Conflict thesis (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Conflict_thesis"
-  - label: { zh: "勒梅特（大英百科）", en: "Georges Lemaître (Encyclopaedia Britannica)" }
-    url: "https://britannica.com/biography/Georges-Lemaitre"
   - label: { zh: "勒梅特小传（美国自然历史博物馆）", en: "Georges Lemaître, Father of the Big Bang (American Museum of Natural History)" }
     url: "https://www.amnh.org/learn-teach/curriculum-collections/cosmic-horizons-book/georges-lemaitre-big-bang"
+  - label: { zh: "罗伯特·波义耳（斯坦福哲学百科）", en: "Robert Boyle (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/archives/sum2025/entries/boyle/"
+    kind: reference
+    supports: { zh: "波义耳把神学和研究自然看作一个整体", en: "Boyle saw his theology and his study of nature as one whole" }
+  - label: { zh: "牛顿论科学与宗教（牛津大学牛顿项目）", en: "Newton on Science and Religion (The Newton Project, Oxford)" }
+    url: "https://newtonproject.ox.ac.uk/tour/newton-on-science-and-religion"
+    kind: reference
+    supports: { zh: "牛顿怎样看研究自然的目的", en: "How Newton saw the purpose of studying nature" }
+  - label: { zh: "柯林斯简介（邓普顿奖）", en: "Francis S. Collins fact sheet (Templeton Prize)" }
+    url: "https://www.templetonprize.org/laureate-sub/fact-sheet-francis-s-collins/"
+    supports: { zh: "柯林斯领导人类基因组计划，也是基督徒", en: "Collins led the Human Genome Project and is a Christian" }
 ---
 
 ## 一个常见的印象 | A common impression
@@ -70,11 +79,11 @@ sources:
 很多人有这样的印象：科学越发达，信仰就越站不住；科学家大多不信神。这个说法在 19 世纪后期流行起来，代表作是德雷珀的《宗教与科学冲突史》（1874）和怀特的《基督教世界中科学与神学的战争史》（1896）。今天研究科学史的学者大多认为，这种“冲突论”把历史讲得太简单了。科学史家布鲁克（John Brooke）提出的“复杂论”现在更被接受：在历史上的各种争论里，两边常常都有信徒。<br>
 Many people have the impression that the more science advances, the less faith can stand, and that scientists mostly do not believe in God. This view became popular in the late 19th century, through books such as Draper's History of the Conflict between Religion and Science (1874) and White's A History of the Warfare of Science with Theology in Christendom (1896). Most historians of science today think this “conflict thesis” makes the history far too simple. The “complexity” view of historian John Brooke is now more widely accepted: in the historical disputes, religious people were often found on both sides.
 
-近代科学的许多开创者是有信仰的人，例如开普勒、波义耳、牛顿。他们相信世界出于一位有秩序的创造主，所以值得用理性去研究。到了现代也有这样的例子：比利时的勒梅特 1923 年成为天主教神父，1927 年提出了后来被称为“大爆炸”的宇宙理论；领导人类基因组计划的柯林斯（Francis Collins）是公开的基督徒。<br>
-Many founders of modern science were people of faith, such as Kepler, Boyle, and Newton. They believed the world came from an orderly Creator and was therefore worth studying with reason. There are modern examples too. The Belgian Georges Lemaître was ordained a Catholic priest in 1923 and in 1927 proposed what became known as the big-bang theory, and Francis Collins, who led the Human Genome Project, is an open Christian.
+近代科学的许多开创者是有信仰的人，例如开普勒、波义耳、牛顿。他们把研究自然和认识神连在一起。有些历史学家认为，开普勒发现行星运动的定律，背后有信仰的动力。波义耳把神学和研究自然看作一个整体。牛顿认为，研究自然的主要目的是帮助人认识神。到了现代也有这样的例子：比利时的勒梅特 1923 年成为天主教神父，1927 年提出宇宙在膨胀，1931 年又发表论文，提出宇宙有一个开端，这些想法后来发展成“大爆炸”理论；领导人类基因组计划的柯林斯（Francis Collins）是公开的基督徒。<br>
+Many founders of modern science were people of faith, such as Kepler, Boyle, and Newton. They linked the study of nature with knowing God. Some historians think faith helped drive Kepler to his laws of planetary motion. Boyle saw his theology and his study of nature as one whole. Newton held that the main purpose of studying nature was to help people know God. There are modern examples too. The Belgian Georges Lemaître was ordained a Catholic priest in 1923 and in 1927 proposed that the universe is expanding. In 1931 he published the idea that it had a beginning, and these ideas grew into the big-bang theory. Francis Collins, who led the Human Genome Project, is an open Christian.
 
-伽利略和教会的冲突确实发生过，可是那件事牵涉到当时的学术权威、政治和个人关系，用“科学对宗教”一句话来概括并不准确。当时伽利略还拿不出地球在运动的直接证据，反对他的理由有神学上的，也有科学上的。他最后被判软禁在家。<br>
-The conflict between Galileo and the church did happen. But it involved the academic authorities of the day, politics, and personal relationships, and “science versus religion” is not an accurate summary of it. At the time Galileo had no direct proof that the earth moves, and the objections to him were both theological and scientific. In the end he was sentenced to house arrest.
+伽利略和教会的冲突确实发生过，可是那件事牵涉到政治和个人关系，用“科学对宗教”一句话来概括并不准确。当时伽利略还拿不出地球在运动的直接证据，反对他的理由有神学上的，也有科学上的。他最后被判软禁在家。<br>
+The conflict between Galileo and the church did happen. But it also involved politics and personal relationships, and “science versus religion” is not an accurate summary of it. At the time Galileo had no direct proof that the earth moves, and the objections to him were both theological and scientific. In the end he was sentenced to house arrest.
 
 至于今天的科学家信不信神，皮尤研究中心 2009 年调查了美国科学促进会的会员：33% 相信神，18% 相信某种宇宙之灵或更高的力量，41% 两者都不信。皮尤 2006 年调查美国一般民众，83% 相信神，12% 相信某种更高的力量。两项合起来，科学家是 51%，一般民众是 95%。所以，科学家相信神或更高力量的比例确实比一般人低，大约只有一半；但相信神的科学家也不是少数。调查者也提醒，这些会员不一定能代表所有科学家。<br>
 As for whether scientists today believe in God, a 2009 Pew Research Center survey of members of the American Association for the Advancement of Science found that 33% believed in God, 18% in a universal spirit or higher power, and 41% in neither. In a 2006 Pew survey of the general US public, 83% believed in God and 12% in a higher power. Taking the two answers together, the figure is 51% for scientists and 95% for the public. So scientists are less likely than the general public to believe in God or a higher power, roughly half as likely, but believing scientists are not a small minority either. The researchers also note that these members may not represent all scientists.

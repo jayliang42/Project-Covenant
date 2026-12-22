@@ -37,7 +37,7 @@ check:
       - { zh: "严厉责备，说他们像粉饰的坟墓", en: "Rebuked them as whitewashed tombs" }
       - { zh: "替他们在百姓面前辩护", en: "Defended them before the people" }
     answer: 1
-    explain: { zh: "马太福音 23 章整章都是这样的责备。圣经对宗教上的虚伪批评得很重。", en: "The whole of Matthew 23 is such a rebuke. The Bible is severe about religious hypocrisy." }
+    explain: { zh: "马太福音 23 章大部分是这样的责备。圣经对宗教上的虚伪批评得很重。", en: "Most of Matthew 23 is such a rebuke. The Bible is severe about religious hypocrisy." }
   - q: { zh: "2000 年 3 月 12 日，教宗约翰·保禄二世做了什么？", en: "What did Pope John Paul II do on 12 March 2000?" }
     options:
       - { zh: "号召发起一次新的十字军东征", en: "Called for a new crusade to the East" }
@@ -66,6 +66,36 @@ sources:
     url: "https://www.christianitytoday.com/2000/03/pope-asks-forgiveness-for-past-betrayal-of-gospel"
   - label: { zh: "美南浸信会 1995 年《种族和好决议》", en: "Resolution on Racial Reconciliation, 1995 (Southern Baptist Convention)" }
     url: "https://www.sbc.net/resource-library/resolutions/resolution-on-racial-reconciliation-on-the-150th-anniversary-of-the-southern-baptist-convention/"
+  - label: { zh: "十字军（History.com）", en: "Crusades (History.com)" }
+    url: "https://www.history.com/topics/middle-ages/crusades"
+    supports: { zh: "十字军的年代，以及对犹太人、穆斯林和东方基督徒的屠杀", en: "The dates of the Crusades and the massacres of Jews, Muslims, and Eastern Christians" }
+  - label: { zh: "宗教裁判所（History.com）", en: "Inquisition (History.com)" }
+    url: "https://www.history.com/articles/inquisition"
+    supports: { zh: "监禁、酷刑和火刑", en: "Imprisonment, torture, and burning" }
+  - label: { zh: "宗教裁判所简史（圣母大学图书馆）", en: "The Inquisition: a brief history (University of Notre Dame library)" }
+    url: "https://inquisition.library.nd.edu/history-brief"
+    kind: reference
+    supports: { zh: "教会定罪以后，交给政府处死", en: "Those condemned were handed to the civil authorities for execution" }
+  - label: { zh: "新教改革（OpenStax《世界史》第 2 册 5.1 节）", en: "The Protestant Reformation (OpenStax, World History Volume 2, section 5.1)" }
+    url: "https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation"
+    kind: reference
+    supports: { zh: "天主教徒和新教徒互相迫害，以及宗教战争", en: "Catholics and Protestants persecuting one another, and the wars of religion" }
+  - label: { zh: "基督徒对奴隶制的看法（维基百科）", en: "Christian views on slavery (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Christian_views_on_slavery"
+    supports: { zh: "有人引用圣经为奴隶制辩护", en: "Some quoted the Bible in defence of slavery" }
+  - label: { zh: "宗教机构（澳大利亚儿童性侵害皇家调查委员会最终报告）", en: "Religious institutions (Final Report, Australian Royal Commission into Institutional Responses to Child Sexual Abuse)" }
+    url: "https://www.childabuseroyalcommission.gov.au/religious-institutions"
+    kind: primary
+    supports: { zh: "不同宗派里都有侵害和掩盖", en: "Abuse and concealment in more than one denomination" }
+  - label: { zh: "威伯福斯（Christianity Today）", en: "William Wilberforce (Christianity Today)" }
+    url: "https://www.christianitytoday.com/2008/08/william-wilberforce/"
+    supports: { zh: "威伯福斯的信仰和废除奴隶贸易的经过", en: "Wilberforce’s faith and the abolition of the slave trade" }
+  - label: { zh: "医疗与医院年表（Christian History Institute）", en: "Timeline: healthcare and hospitals (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/timeline-healthcare-and-hospitals"
+    supports: { zh: "基督徒创办的早期医院", en: "Early hospitals founded by Christians" }
+  - label: { zh: "中世纪的大学（Christian History Institute）", en: "Medieval U. (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/medieval-u"
+    supports: { zh: "大学从主教座堂的学校发展出来", en: "Universities growing out of cathedral schools" }
 ---
 
 ## 这些事是真的 | These things happened
@@ -101,13 +131,13 @@ The standard by which these things are judged is Jesus' own teaching. He said to
 2000 年 3 月 12 日，教宗约翰·保禄二世在罗马主持了一次弥撒，为教会成员在历史上犯的罪公开求神赦免。祷文提到的过错有七类，包括为维护真理而使用不当的手段，破坏基督徒的合一，得罪以色列民，侵犯各民族的权利和文化，损害妇女的尊严。<br>
 On 12 March 2000 Pope John Paul II presided at a Mass in Rome at which he publicly asked God's pardon for sins committed in history by members of the church. The prayers covered seven categories of wrong, including the use of wrongful methods in the service of truth, damage to Christian unity, sins against the people of Israel, violations of the rights and cultures of peoples, and offences against the dignity of women.
 
-新教方面也有类似的例子。美南浸信会在 1995 年通过决议，谴责历史上的奴隶制，并为纵容种族主义道歉。<br>
-There are similar examples among Protestants. In 1995 the Southern Baptist Convention adopted a resolution that repudiated the historic evil of slavery and apologised for condoning racism.
+新教方面也有类似的例子。美南浸信会在 1995 年通过决议，承认许多先辈曾为蓄奴辩护，谴责历史上的奴隶制，并为纵容种族主义道歉。<br>
+There are similar examples among Protestants. In 1995 the Southern Baptist Convention adopted a resolution that acknowledged that many of its forebears had defended slaveholding, repudiated the historic evil of slavery, and apologised for condoning racism.
 
 ## 同一段历史的另一面 | The other side of the same history
 
-也应当看到另一面。推动废除奴隶贸易的人里，很多是基督徒。英国议员威伯福斯因为信仰投入这件事二十年，英国在 1807 年废除了奴隶贸易。许多早期的医院、孤儿院和大学，也是基督徒创办的。<br>
-The other side should be seen as well. Many of those who pressed for the abolition of the slave trade were Christians. The British member of Parliament William Wilberforce gave twenty years to the cause because of his faith, and Britain abolished the slave trade in 1807. Many early hospitals, orphanages, and universities were also founded by Christians.
+也应当看到另一面。推动废除奴隶贸易的人里，很多是基督徒。英国议员威伯福斯因为信仰投入这件事约二十年，英国在 1807 年废除了奴隶贸易。许多早期的医院是基督徒创办的，欧洲中世纪的一些大学也是从主教座堂的学校发展出来的。<br>
+The other side should be seen as well. Many of those who pressed for the abolition of the slave trade were Christians. The British member of Parliament William Wilberforce gave about twenty years to the cause because of his faith, and Britain abolished the slave trade in 1807. Christians founded many early hospitals, and some of the medieval universities of Europe grew out of cathedral schools.
 
 这些好事不能抵消前面的恶。把两方面放在一起，可以看到一个事实：自称基督徒的人，有的照耶稣的话做了，有的没有。<br>
 These good things do not cancel the evils above. Set side by side, the two show one fact: of those who called themselves Christians, some did what Jesus said and some did not.
@@ -117,8 +147,8 @@ These good things do not cancel the evils above. Set side by side, the two show 
 圣经从来没有说信徒是无罪的人。约翰说：“我们若说自己无罪，便是自欺”（约壹 1:8）。基督信仰的出发点是人有罪、需要拯救，教会里的人也包括在内。<br>
 The Bible never claims that believers are sinless. John says, “If we say that we have no sin, we deceive ourselves” (1 John 1:8). The Christian faith starts from the fact that people are sinful and need rescue, and people in the church are included.
 
-所以，评价基督教是否可信，最后要看耶稣本人：他是谁，他说了什么，做了什么。信徒的失败是一个严肃的问题，但它是信徒的问题。<br>
-So the final test of whether Christianity can be believed is Jesus himself: who he is, what he said, and what he did. The failure of believers is a serious matter, and it is a matter about believers.
+所以，评价基督教是否可信，最后要看耶稣本人：他是谁，他说了什么，做了什么。可是信徒和教会机构的失败，也确实使人更难相信。耶稣自己说，众人会因为门徒彼此相爱而认出他们（约 13:35）。他也求父使信徒合而为一，叫世人可以信（约 17:21）。所以因为这些事而难以相信的人，提出的是一个严肃的问题。<br>
+So the final test of whether Christianity can be believed is Jesus himself: who he is, what he said, and what he did. Yet the failures of believers and of church institutions do make it harder to believe. Jesus himself said that everyone would know his disciples by their love for one another (John 13:35), and he prayed that believers would be one so that the world may believe (John 17:21). So a person who finds it hard to believe because of these things is raising a serious question.
 
 如果你曾经被教会里的人伤害，你的愤怒是有道理的。耶稣对这样的事也发过怒。受到伤害不是你的错。如果你现在有危险，请马上联系当地的紧急服务。你可以先找信任的人或专业的援助机构陪你，什么时候说、对谁说，由你决定。侵害是罪，也是犯法的事，教会不能只在内部处理；如果有孩子仍在危险中，请尽快报告警方或儿童保护机构。<br>
 If you have been hurt by people in the church, your anger is justified. Jesus was angry at such things too. What was done to you was not your fault. If you are in danger now, contact your local emergency services. You can first go to someone you trust or to a support service, and when and to whom you speak is yours to decide. Abuse is a sin and a crime, and a church must not handle it only on the inside. If a child is still at risk, please report it soon to the police or child-protection authorities.

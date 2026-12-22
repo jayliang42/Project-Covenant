@@ -32,7 +32,7 @@ check:
       - { zh: "人完全无法知道", en: "People cannot know at all" }
       - { zh: "借着神所造之物", en: "Through what God made" }
     answer: 2
-    explain: { zh: "罗马书 1:20 说，自从造天地以来，神的永能和神性是明明可知的，虽是眼不能见，但借着所造之物就可以晓得。各传统对没有听过福音的人会怎样，看法不同，本课有介绍。", en: "Romans 1:20: since creation God's eternal power and divine nature have been clearly seen, understood through what has been made. Traditions differ on what happens to those who never heard, as the lesson explains." }
+    explain: { zh: "罗马书 1:20 说，自从造天地以来，神的永能和神性是明明可知的，虽是眼不能见，但借着所造之物就可以晓得，叫人无可推诿。各传统对没有听过福音的人会怎样，看法不同，本课有介绍。", en: "Romans 1:20: since creation God's eternal power and divine nature have been clearly seen, understood through what has been made, so that people are without excuse. Traditions differ on what happens to those who never heard, as the lesson explains." }
   - q: { zh: "保罗说“没有传道的，怎能听见呢？”他讲的是什么？", en: "Paul asks, “How will they hear without a preacher?” What is he talking about?" }
     options:
       - { zh: "人不需要听福音", en: "People need not hear" }
@@ -46,7 +46,7 @@ check:
       - { zh: "出生在犹太家庭的人", en: "Those born into Jewish families" }
       - { zh: "住在耶路撒冷的人", en: "Those who live in Jerusalem" }
     answer: 0
-    explain: { zh: "彼得说：“神是不偏待人。原来，各国中那敬畏主、行义的人都为主所悦纳”（徒 10:34-35）。这一课用它说明神公义，也不偏待人。", en: "Peter says that God shows no partiality, and in every nation whoever fears him and does what is right is acceptable to him (Acts 10:34-35). The lesson uses this to show that God is just and impartial." }
+    explain: { zh: "彼得说：“神是不偏待人。原来，各国中那敬畏主、行义的人都为主所悦纳”（徒 10:34-35）。这一课用它说明神公义，也不偏待人；课文也说，哥尼流仍然需要听彼得传的话（徒 11:14）。", en: "Peter says that God shows no partiality, and in every nation whoever fears him and does what is right is acceptable to him (Acts 10:34-35). The lesson uses this to show that God is just and impartial, and adds that Cornelius still needed to hear Peter's message (Acts 11:14)." }
 sources:
   - label: { zh: "没有听过福音之人的命运（维基百科）", en: "Fate of the unlearned (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Fate_of_the_unlearned"
@@ -64,25 +64,25 @@ Many Chinese people who first hear the gospel think of their grandparents and ea
 圣经说，得救只有借着耶稣。“除他以外，别无拯救；因为在天下人间，没有赐下别的名，我们可以靠着得救”（徒 4:12）。耶稣说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去”（约 14:6）。<br>
 Scripture says salvation comes only through Jesus. “There is salvation in no one else, for there is no other name under heaven that is given among men, by which we must be saved!” (Acts 4:12). Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6).
 
-圣经也说，神向所有人显明了自己。“自从造天地以来，神的永能和神性是明明可知的，虽是眼不能见，但借着所造之物就可以晓得”（罗 1:20）。神“为自己未尝不显出证据来，就如常施恩惠，从天降雨，赏赐丰年”（徒 14:17）。没有律法的人也有“是非之心”（罗 2:14-15）。<br>
-Scripture also says God has made himself known to all. “For the invisible things of him since the creation of the world are clearly seen, being perceived through the things that are made, even his everlasting power and divinity” (Romans 1:20). God “didn't leave himself without witness, in that he did good and gave you rains from the sky and fruitful seasons” (Acts 14:17). Those without the law still have a conscience (Romans 2:14-15).
+圣经也说，神向所有人显明了自己。“自从造天地以来，神的永能和神性是明明可知的，虽是眼不能见，但借着所造之物就可以晓得，叫人无可推诿”（罗 1:20）。神“为自己未尝不显出证据来，就如常施恩惠，从天降雨，赏赐丰年”（徒 14:17）。没有律法的人也有“是非之心”（罗 2:14-15）。<br>
+Scripture also says God has made himself known to all. “For the invisible things of him since the creation of the world are clearly seen, being perceived through the things that are made, even his everlasting power and divinity, that they may be without excuse” (Romans 1:20). God “didn't leave himself without witness, in that he did good and gave you rains from the sky and fruitful seasons” (Acts 14:17). Those without the law still have a conscience (Romans 2:14-15).
 
-圣经还说，神公义，也不偏待人。亚伯拉罕问：“审判全地的主岂不行公义吗？”（创 18:25）。彼得说：“神是不偏待人。原来，各国中那敬畏主、行义的人都为主所悦纳”（徒 10:34-35）。耶稣说，知道主人意思的和不知道的，受的责罚不同（路 12:47-48）。<br>
-Scripture says too that God is just and shows no favouritism. Abraham asked, “Shouldn't the Judge of all the earth do right?” (Genesis 18:25). Peter said, “God doesn't show favoritism; but in every nation he who fears him and works righteousness is acceptable to him” (Acts 10:34-35). Jesus said that the servant who knew his master's will and the one who did not are judged differently (Luke 12:47-48).
+圣经还说，神公义，也不偏待人。亚伯拉罕问：“审判全地的主岂不行公义吗？”（创 18:25）。彼得说：“神是不偏待人。原来，各国中那敬畏主、行义的人都为主所悦纳”（徒 10:34-35）。哥尼流就是这样的人，天使仍然叫他请彼得来，听那可以使他得救的话（徒 11:14）。耶稣说，知道主人意思的和不知道的，受的责罚不同（路 12:47-48）。<br>
+Scripture says too that God is just and shows no favouritism. Abraham asked, “Shouldn't the Judge of all the earth do right?” (Genesis 18:25). Peter said, “God doesn't show favoritism; but in every nation he who fears him and works righteousness is acceptable to him” (Acts 10:34-35). Cornelius was such a man, and the angel still told him to send for Peter and hear words by which he would be saved (Acts 11:14). Jesus said that the servant who knew his master's will and the one who did not are judged differently (Luke 12:47-48).
 
 ## 几种看法 | Several views
 
 基督徒都相信得救是借着耶稣，可是对于没有听过的人，看法不一样。<br>
 Christians agree that salvation is through Jesus, but they differ about those who never heard.
 
-- **需要在今生听见并相信**：奥古斯丁认为，没有听过福音的人不能得救。<br>
-  **One must hear and believe in this life**: Augustine held that those who never heard the gospel cannot be saved.
+- **需要在今生听见并相信**：奥古斯丁认为，没有听过福音的人不能得救。保罗问：“未曾听见他，怎能信他呢？”（罗 10:14），这句话和这种看法相合。<br>
+  **One must hear and believe in this life**: Augustine held that those who never heard the gospel cannot be saved. Paul's question, “How will they believe in him whom they have not heard?” (Romans 10:14), fits this view.
 - **借着基督得救，却不一定明确知道他**：有些神学家认为，一些没有听过的人可能凭着对神有限的认识回应神，仍然是因基督的工作得救。天主教梵二会议说，那些“非因自己的过错”而不认识福音、却真诚寻求神、在恩典推动下按良心去行神旨意的人，也能得救。<br>
   **Saved through Christ without explicitly knowing him**: some theologians hold that some who never heard may respond to God with the knowledge they have and still be saved because of Christ's work. The Second Vatican Council said that those who “through no fault of their own do not know the Gospel” but “sincerely seek God” and, moved by grace, try to do his will as their conscience shows it, can attain salvation.
-- **死后还有机会听**：早期教会的一些作者认为，基督曾向死人传福音。这种看法常和彼得前书 3:19、4:6 连在一起。这两处经文怎样解释，学者们意见不同。<br>
-  **A chance to hear after death**: some early church writers held that Christ preached to the dead. This view is often linked with 1 Peter 3:19 and 4:6. Scholars disagree on how to read these passages.
-- **把不知道的交给神**：有的基督徒在这个问题上不下结论，把它交给神的公义和怜悯。例如有的教会在葬礼祷文中，把不知道结局的人交托给神，相信神会行公义。“隐秘的事是属耶和华我们神的；惟有明显的事是永远属我们和我们子孙的”（申 29:29）。<br>
-  **Leaving the unknown with God**: some Christians draw no firm conclusion on this question and leave it with God's justice and mercy. Some churches, for example, commend the dead whose end they do not know to God in funeral prayers, trusting that God will do right. “The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever” (Deuteronomy 29:29).
+- **死后还有机会听**：早期教会的一些作者认为，基督曾向死人传福音。这种看法常和彼得前书 3:19、4:6 连在一起。这两处经文本身并不容易解释。<br>
+  **A chance to hear after death**: some early church writers held that Christ preached to the dead. This view is often linked with 1 Peter 3:19 and 4:6. These two passages are not easy to interpret.
+- **把不知道的交给神**：有的基督徒在这个问题上不下结论，把它交给神的公义和怜悯。例如有的教会在葬礼祷文中，把不确定是不是基督徒的逝者交托给神，相信神会行公义。“隐秘的事是属耶和华我们神的；惟有明显的事是永远属我们和我们子孙的”（申 29:29）。<br>
+  **Leaving the unknown with God**: some Christians draw no firm conclusion on this question and leave it with God's justice and mercy. Some churches, for example, use a funeral prayer that commends to God those who were not known to be Christian, trusting that God will do right. “The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever” (Deuteronomy 29:29).
 
 ## 我们清楚知道的 | What we do know
 

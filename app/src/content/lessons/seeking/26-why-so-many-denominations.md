@@ -41,7 +41,7 @@ check:
   - q: { zh: "大多数宗派共同相信的是什么？", en: "What core do most denominations share?" }
     options:
       - { zh: "各宗派完全相同的崇拜形式和礼仪", en: "Identical worship forms" }
-      - { zh: "三一神，基督的神人二性和复活，圣经的权威", en: "The Trinity, Christ divine and human and risen, Scripture's authority" }
+      - { zh: "三一神，基督是神也是人，圣经的权威", en: "The Trinity, Christ divine and human, Scripture's authority" }
       - { zh: "各宗派完全相同的教会治理和组织", en: "Identical church government" }
     answer: 1
     explain: { zh: "这些是早期信经表达的信仰。宗派之间的分别，多数在这些基本信仰以外的地方。", en: "This is the faith expressed in the early creeds. Most differences between denominations lie outside this core." }
@@ -55,6 +55,19 @@ check:
 sources:
   - label: { zh: "全球基督教（皮尤研究中心，2011）", en: "Global Christianity (Pew Research Center, 2011)" }
     url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/"
+  - label: { zh: "基督教的运动和宗派（皮尤研究中心，2011）", en: "Christian Movements and Denominations (Pew Research Center, 2011)" }
+    url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/"
+    supports: { zh: "新教里较大的宗派，以及五旬节派的来历", en: "The larger Protestant families, and the origin of Pentecostalism" }
+  - label: { zh: "东方正统教会（OrthodoxWiki）", en: "Oriental Orthodox (OrthodoxWiki)" }
+    url: "https://orthodoxwiki.org/Oriental_Orthodox"
+    supports: { zh: "5 世纪的分裂", en: "The separations of the fifth century" }
+  - label: { zh: "大分裂（美国东正教会）", en: "The Great Schism (Orthodox Church in America)" }
+    url: "https://oca.org/orthodoxy/the-orthodox-faith/church-history/eleventh-century/the-great-schism"
+    supports: { zh: "1054 年东西方教会的分裂", en: "The division of East and West in 1054" }
+  - label: { zh: "新教改革（OpenStax《世界史》第 2 册 5.1 节）", en: "The Protestant Reformation (OpenStax, World History Volume 2, section 5.1)" }
+    url: "https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation"
+    kind: reference
+    supports: { zh: "16 世纪形成的新教各传统", en: "The Protestant traditions formed in the sixteenth century" }
 ---
 
 ## 从一开始就有分歧 | Disagreement from the start
@@ -64,15 +77,15 @@ The church in the New Testament already had disagreements. The Corinthians split
 
 ## 宗派是怎样形成的 | How denominations formed
 
-- **大的分裂**：1054 年东西方教会分裂，形成天主教和东正教；16 世纪宗教改革以后，形成新教的信义宗、改革宗（长老会）、圣公会和重洗派等传统。<br>
-  **Major divisions**: The East-West schism of 1054 produced the Catholic and Orthodox churches; after the sixteenth-century Reformation came the Protestant traditions, such as Lutheran, Reformed (Presbyterian), Anglican, and Anabaptist.
-- **复兴和宣教**：后来又有浸信会、循道宗（卫理公会）、五旬节派等，很多是从复兴运动中产生的。<br>
-  **Revivals and mission**: Later came Baptists, Methodists, Pentecostals, and others, many arising from revival movements.
+- **大的分裂**：5 世纪时，东方教会和东方正统教会（在埃及、埃塞俄比亚、叙利亚、亚美尼亚等地）已经和其他教会分开。后来东西方教会也分裂了，形成天主教和东正教，通常以 1054 年为标志。16 世纪宗教改革以后，形成新教的信义宗、改革宗（长老会）、圣公会和重洗派等传统。<br>
+  **Major divisions**: In the fifth century the Church of the East and the Oriental Orthodox churches (in Egypt, Ethiopia, Syria, Armenia, and elsewhere) had already separated from the other churches. Later East and West divided as well, into the Catholic and Orthodox churches, a split usually dated to 1054. After the sixteenth-century Reformation came the Protestant traditions, such as Lutheran, Reformed (Presbyterian), Anglican, and Anabaptist.
+- **复兴和宣教**：后来又有浸信会、循道宗（卫理公会）、五旬节派等，其中有些出自复兴运动。例如五旬节派源于 19 世纪的圣洁运动，20 世纪初在美国形成。<br>
+  **Revivals and mission**: Later came Baptists, Methodists, Pentecostals, and others, some of them out of revival movements. Pentecostalism, for example, has its roots in the nineteenth-century Holiness movement and took shape in the United States in the early twentieth century.
 - **原因有好几种**：有的是因为对洗礼、圣餐、教会治理等问题理解不同；有的和语言、民族、地域有关；有的是因为人的骄傲和争竞。<br>
   **More than one cause**: Some divisions come from different understandings of baptism, the Lord's Supper, or church government; some relate to language, ethnicity, or region; some come from human pride and rivalry.
 
-皮尤研究中心 2011 年的报告说，全世界基督徒中，天主教约占一半，新教约占 37%，东正教约占 12%。新教内部的宗派最多。<br>
-A 2011 Pew Research Center report says that about half of the world's Christians are Catholic, about 37% Protestant, and about 12% Orthodox. Protestantism contains the most denominations.
+皮尤研究中心 2011 年的报告说，全世界基督徒中，天主教约占一半，新教约占 37%，东正教约占 12%。新教内部又分成许多宗派，其中较大的有圣公会、信义宗、浸信会和改革宗（长老会）。<br>
+A 2011 Pew Research Center report says that about half of the world's Christians are Catholic, about 37% Protestant, and about 12% Orthodox. Protestants are divided in turn into many denominations, and the larger families are Anglican, Lutheran, Baptist, and Reformed (Presbyterian).
 
 ## 共同相信的 | What they share
 

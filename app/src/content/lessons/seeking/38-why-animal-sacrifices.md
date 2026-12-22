@@ -40,7 +40,7 @@ check:
       - { zh: "动物的血不能除罪，基督献了一次永远的祭", en: "Animal blood cannot remove sin; Christ offered one sacrifice forever" }
     answer: 2
     explain: { zh: "希伯来书 10:4 说，公牛和山羊的血断不能除罪；10:12 说基督献了一次永远的赎罪祭，就在神的右边坐下了。旧约献祭指向基督，也在基督里完成。", en: "Hebrews 10:4: the blood of bulls and goats cannot take away sins; 10:12: Christ offered one sacrifice for sins forever and sat down at God's right hand. The old sacrifices pointed to Christ and are fulfilled in him." }
-  - q: { zh: "献祭的人要按手在燔祭牲的头上，这一课说这表示什么？", en: "The worshiper laid a hand on the head of the burnt offering. What does this lesson say that showed?" }
+  - q: { zh: "献祭的人要按手在燔祭牲的头上，这一课说，很多基督徒怎样理解这个动作？", en: "The worshiper laid a hand on the head of the burnt offering. How does this lesson say many Christians understand this?" }
     options:
       - { zh: "动物代替人死", en: "The animal dies in the person's place" }
       - { zh: "献祭的人在祝福牲畜", en: "The worshiper is blessing the animal" }
@@ -71,12 +71,12 @@ The law also cared for the poor: “If he can't afford a lamb, then he shall bri
 
 ## 旧约自己的解释 | The Old Testament's own explanation
 
-- **罪是严重的**：利未记说：“活物的生命是在血中。我把这血赐给你们，可以在坛上为你们的生命赎罪”（利 17:11）。献祭让人看见，罪带来的是死亡。<br>
-  **Sin is serious**: Leviticus says, “the life of the flesh is in the blood. I have given it to you on the altar to make atonement for your souls” (Leviticus 17:11). Sacrifice showed that sin leads to death.
+- **罪是严重的**：利未记说：“活物的生命是在血中。我把这血赐给你们，可以在坛上为你们的生命赎罪；因血里有生命，所以能赎罪”（利 17:11）。很多基督徒由此看见，罪带来的是死亡。<br>
+  **Sin is serious**: Leviticus says, “the life of the flesh is in the blood. I have given it to you on the altar to make atonement for your souls; for it is the blood that makes atonement by reason of the life” (Leviticus 17:11). Many Christians see here that sin leads to death.
 - **代替**：献祭的人“要按手在燔祭牲的头上，燔祭便蒙悦纳，为他赎罪”（利 1:4）。很多基督徒把这理解为动物代替人死。<br>
   **Substitution**: the worshipper “shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement for him” (Leviticus 1:4). Many Christians understand this as the animal dying in the person's place.
-- **神自己预备**：亚伯拉罕对以撒说：“神必自己预备作燔祭的羊羔”（创 22:8）。逾越节的晚上，神说：“我一见这血，就越过你们去”（出 12:13）。神又说，他把这血赐给人（利 17:11），说明赎罪的方法是神给的。<br>
-  **God provides**: Abraham told Isaac, “God will provide himself the lamb for a burnt offering” (Genesis 22:8). On the night of Passover God said, “When I see the blood, I will pass over you” (Exodus 12:13). “I have given it to you” shows that the means of atonement was God's gift.
+- **神自己预备**：亚伯拉罕对以撒说：“神必自己预备作燔祭的羊羔”（创 22:8）。讲到逾越节的晚上，神预先说：“我一见这血，就越过你们去”（出 12:13）。神又说，他把这血赐给人（利 17:11），说明赎罪的方法是神给的。<br>
+  **God provides**: Abraham told Isaac, “God will provide himself the lamb for a burnt offering” (Genesis 22:8). Speaking beforehand of the night of Passover, God said, “When I see the blood, I will pass over you” (Exodus 12:13). “I have given it to you” shows that the means of atonement was God's gift.
 
 ## 先知的批评 | The prophets' criticism
 
