@@ -52,15 +52,15 @@ check:
 ## 信不足的父亲 | A father with little faith
 
 一位父亲带着被邪灵折磨的儿子来见耶稣，他说：“你若能做什么，求你怜悯我们，帮助我们。”耶稣对他说：“你若能信，在信的人，凡事都能。”这位父亲喊着说：“我信！但我信不足，求主帮助”（可 9:22-24）。<br>
-A father brought his tormented son to Jesus and said, “if you can do anything, have compassion on us, and help us.” Jesus said to him, “If you can believe, all things are possible to him who believes.” The father cried out, “I believe. Help my unbelief!” (Mark 9:22-24).
+A father brought his son, who was tormented by an evil spirit, to Jesus and said, “if you can do anything, have compassion on us, and help us.” Jesus said to him, “If you can believe, all things are possible to him who believes.” The father cried out, “I believe. Help my unbelief!” (Mark 9:22-24).
 
 耶稣没有叫他先把信心补足再来。他医好了孩子。这位父亲带着不完全的信，来到耶稣面前，就够了。<br>
 Jesus did not tell him to come back once his faith was complete. He healed the boy. This father came to Jesus with imperfect faith, and that was enough.
 
 ## 门徒也有疑惑 | The disciples doubted too
 
-多马说，除非亲眼看见、亲手摸到，他总不信。耶稣没有丢下他，反而来到他面前，请他伸过指头来摸自己的手（约 20:25-27）。复活以后，门徒在山上“见了耶稣就拜他，然而还有人疑惑”（太 28:17）。耶稣接着把大使命交给了他们所有的人。<br>
-Thomas said that unless he saw and touched, he would not believe. Jesus did not scold him and leave; he came to Thomas and invited him to touch his hands (John 20:25-27). After the resurrection, on the mountain, “they bowed down to him, but some doubted” (Matthew 28:17). Jesus then gave the great commission to all of them.
+多马说，除非亲眼看见、亲手摸到，他总不信。耶稣没有丢下他，来到他面前，请他伸过指头来摸自己的手（约 20:25-27）。复活以后，门徒在山上“见了耶稣就拜他，然而还有人疑惑”（太 28:17）。耶稣接着把大使命交给了他们所有的人。<br>
+Thomas said that unless he saw and touched, he would not believe. Jesus did not leave him behind; he came to Thomas and invited him to touch his hands (John 20:25-27). After the resurrection, on the mountain, “they bowed down to him, but some doubted” (Matthew 28:17). Jesus then gave the great commission to all of them.
 
 ## 不是每个问题都要先有答案 | Not every question must be answered first
 

@@ -59,6 +59,14 @@ further:
 sources:
   - label: { zh: "什么是得救的信心？（R. C. Sproul，Ligonier）", en: "What is saving faith? (R. C. Sproul, Ligonier)" }
     url: "https://learn.ligonier.org/articles/what-saving-faith"
+  - label: { zh: "metanoia 词条（Thayer 希腊文词典等，Bible Hub）", en: "Entry for metanoia (Thayer’s Greek Lexicon and others, Bible Hub)" }
+    url: "https://biblehub.com/greek/3341.htm"
+    kind: reference
+    supports: { zh: "“悔改”的希腊文 metanoia 指改变心意", en: "The Greek word metanoia means a change of mind" }
+  - label: { zh: "《天主教教理》1430-1433 条：内心的悔改", en: "Catechism of the Catholic Church 1430-1433: interior penance" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/iv_interior_penance.html"
+    kind: primary
+    supports: { zh: "悔改是全心转回神那里，生活方向也改变", en: "Repentance is turning back to God with the whole heart, and it changes the direction of life" }
 ---
 
 ## “信”不等于闭着眼睛相信 | Faith does not mean believing with your eyes shut
@@ -116,8 +124,8 @@ James says, “Faith, if it has no works, is dead in itself” (James 2:17). Thi
 如果你在探索中渐渐看清了耶稣是谁，想回应他的邀请，不需要等什么特别的感觉，也不需要背一套固定的话。你可以安静下来，用自己的话向神祷告：<br>
 If, as you explore, you have come to see who Jesus is and want to respond to his invitation, you do not need to wait for a special feeling or recite a set form of words. You can become quiet and pray to God in your own words:
 
-- **承认（悔改）**：承认自己过去习惯自己作主，有许多亏欠、骄傲和破碎，愿意从今天起转向他。<br>
-  **Admit (repent)**: Admit that you have been used to ruling your own life, with much that is wrong, proud, and broken, and that from today you want to turn to him.
+- **承认（悔改）**：承认自己过去习惯自己作主，有许多亏欠、骄傲和破碎，愿意从今天起转向他。新约里“悔改”的希腊文是 *metanoia*，字面意思是改变心意。人从背向神转回来，面向神。<br>
+  **Admit (repent)**: Admit that you have been used to ruling your own life, with much that is wrong, proud, and broken, and that from today you want to turn to him. The New Testament Greek word for repentance is *metanoia*, literally a change of mind. A person who had turned away from God turns back to him.
 - **领受（信靠）**：感谢耶稣在十字架上担当你的罪，又从死里复活。求他赦免你，进入你的生命，作你的救主和主。<br>
   **Receive (trust)**: Thank Jesus for bearing your sins on the cross and rising from the dead. Ask him to forgive you, to come into your life, and to be your Savior and Lord.
 - **同行（扎根）**：继续读神的话，并加入一间忠实传讲圣经的地方教会，和其他基督徒一同成长。下一条路径“刚开始信”讲的就是这些。<br>

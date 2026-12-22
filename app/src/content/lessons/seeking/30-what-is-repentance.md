@@ -52,8 +52,14 @@ sources:
     url: "https://www.gutenberg.org/ebooks/274"
     kind: primary
     supports: { zh: "第一条：主说“你们要悔改”，是要信徒一生都悔改", en: "Thesis 1: when the Lord said “Repent,” he willed the whole life of believers to be repentance" }
-  - label: { zh: "悔改（神学）（维基百科）", en: "Metanoia (theology) (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Metanoia_(theology)"
+  - label: { zh: "metanoia 词条（Thayer 希腊文词典等，Bible Hub）", en: "Entry for metanoia (Thayer’s Greek Lexicon and others, Bible Hub)" }
+    url: "https://biblehub.com/greek/3341.htm"
+    kind: reference
+    supports: { zh: "“悔改”的希腊文 metanoia 指改变心意", en: "The Greek word metanoia means a change of mind" }
+  - label: { zh: "《天主教教理》1430-1433 条：内心的悔改", en: "Catechism of the Catholic Church 1430-1433: interior penance" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/iv_interior_penance.html"
+    kind: primary
+    supports: { zh: "悔改是全心转回神那里，生活方向也改变", en: "Repentance is turning back to God with the whole heart, and it changes the direction of life" }
   - label: { zh: "九十五条论纲（维基百科）", en: "Ninety-five Theses (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Ninety-five_Theses"
 ---
@@ -68,8 +74,8 @@ So repentance involves more than feeling sorry. It is a change of mind that lead
 
 ## 浪子“醒悟过来” | The lost son “came to himself”
 
-耶稣讲浪子的比喻：小儿子把家产花光了，在远方喂猪，饿得要死。“他醒悟过来，就说：……我要起来，到我父亲那里去，向他说：父亲！我得罪了天，又得罪了你”（路 15:17-18）。他先在心里醒悟，然后起身回家，向父亲承认自己的错。父亲远远看见他，就跑去抱住他。耶稣说：“一个罪人悔改，在天上也要这样为他欢喜”（路 15:7）。“浪子的比喻：一位父亲和两个儿子”一课详细读了这个故事。<br>
-Jesus told the parable of the lost son: the younger son squandered his inheritance and ended up feeding pigs in a far country, starving. “When he came to himself he said, ‘... I will get up and go to my father, and will tell him, “Father, I have sinned against heaven, and in your sight”’” (Luke 15:17-18). First he came to his senses, then he got up, went home, and confessed. His father saw him from far off and ran to embrace him. Jesus said, “There will be more joy in heaven over one sinner who repents” (Luke 15:7). The lesson on the parable of the lost son reads this story in detail.
+耶稣讲浪子的比喻：小儿子把家产花光了，在远方喂猪，饿得要死。“他醒悟过来，就说：……我要起来，到我父亲那里去，向他说：父亲！我得罪了天，又得罪了你”（路 15:17-18）。他先在心里醒悟，然后起身回家，向父亲承认自己的错。父亲远远看见他，就跑去抱住他。在这个比喻前面，耶稣还讲了迷羊的比喻，并且说：“一个罪人悔改，在天上也要这样为他欢喜”（路 15:7）。“浪子的比喻：一位父亲和两个儿子”一课详细读了这个故事。<br>
+Jesus told the parable of the lost son: the younger son squandered his inheritance and ended up feeding pigs in a far country, starving. “When he came to himself he said, ‘... I will get up and go to my father, and will tell him, “Father, I have sinned against heaven, and in your sight”’” (Luke 15:17-18). First he came to his senses, then he got up, went home, and confessed. His father saw him from far off and ran to embrace him. Just before this parable Jesus told the one about the lost sheep, and there he said, “There will be more joy in heaven over one sinner who repents” (Luke 15:7). The lesson on the parable of the lost son reads this story in detail.
 
 ## 撒该的具体回应 | Zacchaeus's concrete response
 
@@ -78,14 +84,14 @@ When the tax collector Zacchaeus met Jesus, he “stood and said to the Lord, �
 
 ## 两种忧愁 | Two kinds of sorrow
 
-保罗说：“依着神的意思忧愁，就生出没有后悔的懊悔来，以致得救；但世俗的忧愁是叫人死”（林后 7:10）。有一种难过只停在后悔和自责里，越想越绝望；另一种难过把人带回神那里，得到赦免和新的开始。<br>
-Paul writes, “Godly sorrow produces repentance to salvation, which brings no regret. But the sorrow of the world produces death” (2 Corinthians 7:10). One kind of sorrow stays stuck in regret and self-blame, growing more hopeless; the other brings a person back to God, to forgiveness and a new start.
+保罗说：“依着神的意思忧愁，就生出没有后悔的懊悔来，以致得救；但世俗的忧愁是叫人死”（林后 7:10）。有一种难过只停在后悔和自责里，越想越绝望；另一种难过把人带回神那里，得到赦免和新的开始。保罗在这里讲的是为自己做错的事忧愁。失去亲人的哀伤和抑郁是另外的事，他没有说那是“叫人死”的忧愁。<br>
+Paul writes, “Godly sorrow produces repentance to salvation, which brings no regret. But the sorrow of the world produces death” (2 Corinthians 7:10). One kind of sorrow stays stuck in regret and self-blame, growing more hopeless; the other brings a person back to God, to forgiveness and a new start. Paul is speaking here about sorrow over wrong we have done. Grief after a loss and depression are a different matter, and he does not say that they are the sorrow that “produces death.”
 
 先知约珥说：“你们要撕裂心肠，不撕裂衣服。归向耶和华你们的神；因为他有恩典，有怜悯，不轻易发怒”（珥 2:13）。神看重内心的回转，外表的表演他并不看重。诗篇也说：“神啊，忧伤痛悔的心，你必不轻看”（诗 51:17）。<br>
 The prophet Joel said, “Tear your heart, and not your garments, and turn to Yahweh, your God; for he is gracious and merciful, slow to anger” (Joel 2:13). God values an inward turning over outward display. The psalm says, “O God, you will not despise a broken and contrite heart” (Psalm 51:17).
 
-如果你发现自己一直陷在自责里，觉得怎样都不能被原谅，可以找信任的牧者或朋友谈一谈。如果这种感受很重，影响到吃饭、睡觉，也请寻求专业的帮助。<br>
-If you find yourself stuck in self-blame, feeling you can never be forgiven, talk with a pastor or friend you trust. If the feeling is heavy and affects your eating or sleeping, please also seek professional help.
+如果你发现自己一直陷在自责里，觉得怎样都不能被原谅，可以找信任的牧者或朋友谈一谈。如果这种感受很重，影响到吃饭、睡觉，也请寻求专业的帮助。如果你想伤害自己，或者觉得活不下去，请现在就告诉身边的人，或者马上联系当地的紧急服务。不要一个人扛着。<br>
+If you find yourself stuck in self-blame, feeling you can never be forgiven, talk with a pastor or friend you trust. If the feeling is heavy and affects your eating or sleeping, please also seek professional help. If you want to hurt yourself, or feel you cannot go on living, tell someone near you now or contact your local emergency services at once. Do not carry this alone.
 
 ## 悔改和信心 | Repentance and faith
 

@@ -23,7 +23,7 @@ scripture:
       zh: "世人蒙昧无知的时候，神并不监察，如今却吩咐各处的人都要悔改。因为他已经定了日子，要借着他所设立的人按公义审判天下，并且叫他从死里复活，给万人作可信的凭据。"
       en: "The times of ignorance therefore God overlooked. But now he commands that all people everywhere should repent, because he has appointed a day in which he will judge the world in righteousness by the man whom he has ordained; of which he has given assurance to all men, in that he has raised him from the dead."
 reflect:
-  - { zh: "耶稣的弟弟雅各原来不信他，后来却成了耶路撒冷教会的领袖。你怎样解释这样的转变？", en: "Jesus' brother James did not believe in him at first. Later he led the church in Jerusalem. How would you explain a change like that?" }
+  - { zh: "耶稣的兄弟雅各原来不信他，后来却成了耶路撒冷教会的领袖。你怎样解释这样的转变？", en: "Jesus' brother James did not believe in him at first. Later he led the church in Jerusalem. How would you explain a change like that?" }
   - { zh: "如果证据只能把你带到“很可能”，你愿意继续往前想，还是要等到百分之百确定？在人生其他重大决定上，你是怎样做的？", en: "If the evidence can only take you as far as “very likely,” will you keep thinking it through, or wait until you are certain? How do you make other big decisions in life?" }
 check:
   - q: { zh: "《哥林多前书》15:3-7 为什么受到历史学家重视？", en: "Why do historians pay close attention to 1 Corinthians 15:3–7?" }
@@ -81,7 +81,7 @@ When these methods are applied to the resurrection accounts, many scholars, incl
    **His resurrection was proclaimed very early**: In 1 Corinthians 15:3–7 Paul quotes a tradition he “received,” listing those to whom the risen Jesus appeared. The letter was written in the mid-50s AD, and many scholars think the tradition took shape within a few years of Jesus' death.
 3. **门徒真诚地相信自己见到了复活的耶稣**：他们原来四散逃走，后来却公开宣讲，有些人为此受苦甚至被杀。人会为自己相信的谎言而死，却很少会为自己明知是编出来的事去死。<br>
    **The disciples sincerely believed they had seen the risen Jesus**: They had scattered in fear, yet later preached openly, and some suffered and died for it. People die for lies they believe, but few die for something they know they made up.
-4. **原来不信的人也改变了**：耶稣的弟弟雅各起初不信他（约 7:5），后来成了耶路撒冷教会的领袖。逼迫教会的扫罗成了使徒保罗。保罗说，复活的耶稣向雅各显现过，也向他自己显现过（林前 15:7-8）。<br>
+4. **原来不信的人也改变了**：耶稣的兄弟雅各起初不信他（约 7:5），后来成了耶路撒冷教会的领袖。逼迫教会的扫罗成了使徒保罗。保罗说，复活的耶稣向雅各显现过，也向他自己显现过（林前 15:7-8）。<br>
    **Former sceptics changed**: Jesus' brother James did not believe in him at first (John 7:5). Later he led the church in Jerusalem. Saul, who persecuted the church, became the apostle Paul. Paul says the risen Jesus appeared to James and also to Paul himself (1 Corinthians 15:7–8).
 
 另外，四福音书都说最先发现空坟墓的是妇女。在当时，妇女的证词常常不被看重。如果故事是编的，作者大概不会这样安排。坟墓是空的这一点，学者之间的争议比上面几点多一些，但也有不少学者接受。<br>

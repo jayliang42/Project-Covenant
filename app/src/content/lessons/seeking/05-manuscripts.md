@@ -32,16 +32,16 @@ check:
     options:
       - { zh: "证明旧约是在中世纪才由几位拉比合写成的书", en: "Proved that a few rabbis wrote the Old Testament in the Middle Ages" }
       - { zh: "里面主要是新约各卷书信的希腊文抄本和后人的注释", en: "They are mostly Greek copies of New Testament letters with commentary" }
-      - { zh: "提供比马所拉抄本早约一千年的抄本，显示文本相当稳定", en: "Texts a thousand years older than the Masoretic, showing stability" }
+      - { zh: "提供比马所拉抄本早约一千年的抄本，显示不少经文相当稳定", en: "Texts a thousand years older than the Masoretic, many very close to it" }
     answer: 2
-    explain: { zh: "死海古卷让学者可以直接比对相隔一千年的希伯来文抄本。结果显示文本的主体传承可靠，也有助于校勘细节。", en: "The Qumran scrolls let scholars compare Hebrew manuscripts a thousand years apart. The results show that the main body of the text was passed on reliably, and they help with points of detail." }
+    explain: { zh: "死海古卷让学者可以直接比对相隔一千年的希伯来文抄本。例如《大以赛亚书卷》和中世纪的文本很接近。也有些抄本差别比较大，这些差别有助于校勘细节。", en: "The Qumran scrolls let scholars compare Hebrew manuscripts a thousand years apart. The Great Isaiah Scroll, for example, is very close to the medieval text. Some other copies differ more, and those differences help scholars with points of detail." }
   - q: { zh: "关于新约抄本中的“异文”（variants），下面哪项描述符合文本校勘学的事实？", en: "Which statement accurately describes textual variants among New Testament manuscripts?" }
     options:
       - { zh: "多是拼写词序等细节，可比对恢复，主要教义不受影响", en: "Mostly spelling and word order; recoverable; no major doctrine affected" }
       - { zh: "每一份抄本讲的都是完全不同的故事和不同的教导", en: "Every manuscript tells a different story with different teaching" }
       - { zh: "所有的古抄本之间连一个字的差别都没有", en: "No two manuscripts differ by even a single word" }
     answer: 0
-    explain: { zh: "文本校勘学不隐瞒异文，例如《马可福音》结尾的长短两种版本，现代圣经都有注明。学者的结论是，经文要传达的信息是可靠的。", en: "Textual criticism does not hide variants. Modern Bibles note, for example, the longer and shorter endings of Mark. Scholars conclude that the message of the text is reliable." }
+    explain: { zh: "文本校勘学不隐瞒异文，例如《马可福音》结尾的长短两种版本，现代圣经都有注明。很多学者的结论是，基督教的主要信仰不受这些异文影响。", en: "Textual criticism does not hide variants. Modern Bibles note, for example, the longer and shorter endings of Mark. Many scholars conclude that the main Christian beliefs are not affected by these variants." }
   - q: { zh: "这一课说圣经的流传和传话游戏不同，主要不同在哪里？", en: "This lesson says the Bible's transmission differs from a game of telephone. What is the main difference?" }
     options:
       - { zh: "抄本很多，分散各地，可以互相比对", en: "There are many copies in many places, which can be compared" }
@@ -71,6 +71,28 @@ sources:
     url: "https://en.wikipedia.org/wiki/Codex_Sinaiticus"
   - label: { zh: "异文的数量和性质（Mark D. Roberts）", en: "The quantity and quality of textual variants (Mark D. Roberts)" }
     url: "https://www.beliefnet.com/columnists/markdroberts/2007/06/the-quantity-and-quality-of-textual-variants.html"
+  - label: { zh: "大以赛亚书卷（Google 艺术与文化）", en: "The Great Isaiah Scroll (Google Arts & Culture)" }
+    url: "https://artsandculture.google.com/asset/the-great-isaiah-scroll-ms-a-1qisa-1st-century-bce-unknown/egE3f_wDueWd4A"
+    kind: reference
+    supports: { zh: "1947 年在昆兰发现，包含全部 66 章，比此前所知最早的抄本早约一千年，用字与中世纪抄本很接近", en: "Found at Qumran in 1947, it contains all 66 chapters, is about a thousand years older than the oldest manuscripts known before, and is close in wording to medieval copies" }
+  - label: { zh: "死海古卷（维基百科）", en: "Dead Sea Scrolls (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+    supports: { zh: "古卷的年代；希伯来圣经只缺《以斯帖记》；有些抄本和马所拉文本几乎相同，有些差别较大", en: "The dates of the scrolls; only Esther is missing from the Hebrew Bible; some copies are nearly identical to the Masoretic text and some differ more" }
+  - label: { zh: "新约希腊文抄本到底有多少？（明斯特新约文本研究所，2023）", en: "How many Greek New Testament manuscripts are there really? (INTF Münster, 2023)" }
+    url: "https://ntvmr.uni-muenster.de/de/intfblog/-/blogs/how-many-greek-new-testament-manuscripts-are-there-really-the-latest-numbers"
+    kind: reference
+    supports: { zh: "名录约有 5,700 个编号，其中有些已毁或下落不明", en: "The list has about 5,700 entries, some of them destroyed or of unknown location" }
+  - label: { zh: "新约的早期译本（维基百科）", en: "Early translations of the New Testament (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Early_translations_of_the_New_Testament"
+    supports: { zh: "拉丁文武加大译本的抄本超过一万份，另有叙利亚文、科普特文等抄本", en: "More than 10,000 manuscripts of the Latin Vulgate, besides copies in Syriac, Coptic, and other languages" }
+  - label: { zh: "华莱士访谈，第 4 部分（福音联盟）", en: "Interview with Daniel B. Wallace, part 4 (The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/blogs/justin-taylor/interview-with-daniel-b-wallace-part-4/"
+    kind: reference
+    supports: { zh: "华莱士认为基督教的主要信仰不受异文影响", en: "Wallace holds that no cardinal belief is affected by the variants" }
+  - label: { zh: "叶尔曼：异文真的重要吗？", en: "Bart Ehrman, Do Textual Variants Really Matter for Anything?" }
+    url: "https://ehrmanblog.org/do-textual-variants-really-matter-for-anything/"
+    kind: reference
+    supports: { zh: "叶尔曼说教义不建立在单独一处经文上，但有些异文会影响对一些经文和书卷的理解", en: "Ehrman says doctrines do not rest on single verses, but some variants affect the meaning of passages and whole books" }
 ---
 
 ## 一个常见的疑问 | A common question
@@ -86,10 +108,10 @@ The field that studies this is **textual criticism**. Here is what manuscripts o
 传话游戏会走样，是因为只有一条线，前面的人说了什么也没有留下记录。圣经的流传情况不同：<br>
 A game of telephone distorts the message because there is only one chain and no record of what earlier people said. The Bible was passed on differently:
 
-- **旧约（希伯来圣经）**：有中世纪抄写严谨的**马所拉抄本**，如阿勒颇抄本和列宁格勒抄本。1947 年起，死海边的昆兰洞穴又出土了**死海古卷**，年代约在主前 250 年至主后 68 年之间。除《以斯帖记》外，旧约各卷都有抄本或残片，其中最著名的《大以赛亚书卷》几乎完整保存了全书 66 章。两批抄本相隔约一千年，比对下来，主体文本相当一致。<br>
-  **The Old Testament (Hebrew Bible)**: There are the carefully copied medieval **Masoretic manuscripts**, such as the Aleppo and Leningrad Codices. From 1947 the **Dead Sea Scrolls** were found in the Qumran caves by the Dead Sea, dating from about 250 BC to AD 68. Every Old Testament book except Esther is represented by a copy or fragment, and the best known, the Great Isaiah Scroll, preserves almost all 66 chapters of the book. The two groups of manuscripts are about a thousand years apart, and when compared, the main text is largely the same.
-- **新约（希腊文）**：德国明斯特新约文本研究所登记的**希腊文抄本约有 5,700 个编号**（其中少数已毁或下落不明），在古代文献里很少见。其中有一般定在第二世纪的莎草纸残片 P52（也有学者认为更晚），有约主后 200 年前后的 P46、P66、P75，也有第四世纪的大型抄本《西奈抄本》（新约完整）和《梵蒂冈抄本》。此外还有上万份拉丁文、叙利亚文、科普特文的古译本，以及早期教父的大量引文。<br>
-  **The New Testament (Greek)**: The Institute for New Testament Textual Research in Münster lists **about 5,700 Greek manuscript entries** (a few destroyed or now lost), which is rare for an ancient text. They include the papyrus fragment P52, usually dated to the second century (some scholars date it later), the papyri P46, P66, and P75 from around AD 200, and the great fourth-century codices Sinaiticus (with the complete New Testament) and Vaticanus. There are also more than ten thousand manuscripts of ancient translations in Latin, Syriac, and Coptic, and many quotations in the early church fathers.
+- **旧约（希伯来圣经）**：有中世纪抄写严谨的**马所拉抄本**，如阿勒颇抄本和列宁格勒抄本。1947 年起，死海边的昆兰洞穴又出土了**死海古卷**，年代约在主前 3 世纪至主后 1 世纪之间。希伯来圣经里，除《以斯帖记》外，各卷都有抄本或残片，其中最著名的《大以赛亚书卷》保存了全书 66 章。两批抄本相隔约一千年。比对下来，《大以赛亚书卷》和另一些抄本与中世纪的文本很接近；也有一些抄本，例如《出埃及记》和《撒母耳记》的几份，差别比较大。<br>
+  **The Old Testament (Hebrew Bible)**: There are the carefully copied medieval **Masoretic manuscripts**, such as the Aleppo and Leningrad Codices. From 1947 the **Dead Sea Scrolls** were found in the Qumran caves by the Dead Sea, dating from about the 3rd century BC to the 1st century AD. Every book of the Hebrew Bible except Esther is represented by a copy or fragment, and the best known, the Great Isaiah Scroll, preserves all 66 chapters of the book. The two groups of manuscripts are about a thousand years apart. When they are compared, the Great Isaiah Scroll and some other copies are very close to the medieval text, while others, such as several copies of Exodus and Samuel, differ more.
+- **新约（希腊文）**：德国明斯特新约文本研究所登记的**希腊文抄本约有 5,700 个编号**（其中有些已毁或下落不明），在古代文献里很少见。其中有一般定在第二世纪的莎草纸残片 P52（也有学者认为更晚），有约主后 200 年前后的 P46、P66、P75，也有第四世纪的大型抄本《西奈抄本》（新约完整）和《梵蒂冈抄本》。此外还有上万份拉丁文、叙利亚文、科普特文的古译本，以及早期教父的大量引文。<br>
+  **The New Testament (Greek)**: The Institute for New Testament Textual Research in Münster lists **about 5,700 Greek manuscript entries** (some destroyed or now lost), which is rare for an ancient text. They include the papyrus fragment P52, usually dated to the second century (some scholars date it later), the papyri P46, P66, and P75 from around AD 200, and the great fourth-century codices Sinaiticus (with the complete New Testament) and Vaticanus. There are also more than ten thousand manuscripts of ancient translations in Latin, Syriac, and Coptic, and many quotations in the early church fathers.
 
 现存最早的新约残片之一是曼彻斯特约翰·赖兰兹图书馆收藏的 P52，大小像一张信用卡，正反面抄着约翰福音 18 章的几节。它 1920 年在埃及买到，1935 年发表。最初的研究者把它定在主后 100–150 年，后来有学者定在 125–175 年，也有学者认为可能晚到 3 世纪初。最早的完整新约抄本是 4 世纪中叶的西奈抄本，大部分现存大英图书馆，网上可以看到全部照片。<br>
 One of the earliest surviving New Testament fragments is P52, held at the John Rylands Library in Manchester. About the size of a credit card, it carries a few verses of John 18 on its two sides. It was bought in Egypt in 1920 and published in 1935. Its first editor dated it to AD 100–150; later scholars have proposed 125–175, and some think it could be as late as the early third century. The oldest complete copy of the New Testament is Codex Sinaiticus from the mid-fourth century, most of which is in the British Library and can be viewed in full online.
@@ -110,5 +132,5 @@ Hand copying always produces variants, that is, differences of wording between m
 异文的数量很多。新约学者叶尔曼（Bart Ehrman）在《错引耶稣》里估计有二十万到四十万处，并说“我们抄本之间的差异，比新约的字数还多”。另一些学者指出，要看异文的性质，不能只看数字；文本学者华莱士（Daniel Wallace）估计，对意思有实质影响的异文大约只占 1%。<br>
 The number of variants is large. In Misquoting Jesus, New Testament scholar Bart Ehrman estimates 200,000 to 400,000 and says, “There are more variations among our manuscripts than there are words in the New Testament.” Other scholars point out that the nature of the variants matters more than their number; textual scholar Daniel Wallace estimates that only about 1% make a substantive difference to the meaning.
 
-结论是：**基督教的主要信仰没有哪一条建立在某一处有争议的异文上**。我们今天读到的新旧约，忠实地保存了先知和使徒要传达的信息。<br>
-The conclusion: **no major Christian belief rests on a disputed variant.** The Old and New Testaments we read today faithfully preserve the message the prophets and apostles meant to pass on.
+很多学者的结论是：**基督教的主要信仰没有哪一条建立在某一处有争议的异文上**。华莱士这样看。叶尔曼也说，教义不建立在单独一处经文上，所以异文本身不会推翻主要的教义；不过他强调，有些异文会影响人对某段经文，甚至整卷书的理解。华莱士这样的学者因此认为，我们今天读到的新约仍然保存着原来要传达的主要信息。<br>
+Many scholars conclude that **no major Christian belief rests on a disputed variant.** Wallace holds this view. Ehrman also says that doctrines do not rest on a single verse, so a variant in itself does not overturn the main ones; but he stresses that some variants affect how a passage, or even a whole book, is understood. Scholars such as Wallace therefore think the New Testament we read today still preserves the main message it was written to convey.

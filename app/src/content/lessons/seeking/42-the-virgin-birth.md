@@ -84,7 +84,7 @@ Some therefore argue that the virgin birth arose from a translation. Other schol
 早期就有不接受童女怀孕的人，例如犹太基督徒中的伊便尼派，以及马吉安。教会的主流接受了它：东正教因为尼西亚信经接受这个教义，天主教以使徒信经和尼西亚信经为依据。<br>
 From early on some rejected the virgin birth, such as the Ebionites, a Jewish Christian group, and Marcion. The mainstream church accepted it: the Eastern Orthodox accept the doctrine because it is in the Nicene Creed, and the Catholic Church grounds it in the Apostles' and Nicene Creeds.
 
-今天的学者有不同看法。现代学术界的主流认为，这个教义的历史根据很薄弱；例如桑德斯（E. P. Sanders）认为马太和路加的出生故事是虚构的最明显的例子。保守派学者则坚持它的历史性，认为福音书的出生记载可以追溯到更早、福音书成书以前的传统。<br>
+今天的学者有不同看法。现代学术界的主流认为，这个教义的历史根据很薄弱；例如桑德斯（E. P. Sanders）认为马太和路加的出生故事是虚构的最明显的例子。保守派学者则坚持它的历史性，认为福音书的出生记载可以追溯到史实，或者至少追溯到福音书成书以前更早的传统。<br>
 Scholars today disagree. The modern scholarly consensus is that the doctrine rests on slender historical foundations; E. P. Sanders, for example, called the birth narratives of Matthew and Luke the clearest cases of invention. Conservative scholars maintain its historicity, arguing that the Gospel birth narratives go back to historical, or at least much earlier pre-Gospel, traditions.
 
 ## 怎样思考这个问题 | How to think about it

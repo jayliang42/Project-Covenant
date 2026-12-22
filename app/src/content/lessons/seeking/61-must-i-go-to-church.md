@@ -47,6 +47,11 @@ check:
       - { zh: "只在节期的时候才聚会", en: "To meet only at the festivals" }
     answer: 0
     explain: { zh: "希伯来书劝信徒“不可停止聚会”，要“彼此相顾，激发爱心，勉励行善”（来 10:24-25）。这一课说，信耶稣的人被放在一个群体里。", en: "Hebrews urges believers not to give up meeting together, and to consider how to stir one another to love and good works (Hebrews 10:24-25). The lesson says that those who believe in Jesus are placed in a community." }
+sources:
+  - label: { zh: "举报虐待（英格兰教会）", en: "Reporting abuse (Church of England)" }
+    url: "https://www.churchofengland.org/safeguarding/reporting-abuse"
+    kind: reference
+    supports: { zh: "有危险时先联系紧急服务；教会里的虐待可以向教会的保护人员、警方和政府部门报告（页面上的电话适用于英国）", en: "Contact emergency services first when in danger; abuse in a church can be reported to church safeguarding staff, the police and government services (the phone numbers on the page are for the UK)" }
 ---
 
 ## 一个常见的想法 | A common thought
@@ -75,8 +80,11 @@ Hebrews also urges believers to keep meeting together, and to “consider how to
 
 ## 教会不完美 | The church is not perfect
 
-教会是由罪人组成的，会有矛盾，也会伤人。“教会做过很多错事，基督教还可信吗？”一课坦诚地讨论了这个问题。新约的书信里，也常常看到教会的问题：纷争、骄傲、偏心。可是使徒没有叫信徒离开教会。他们教信徒怎样彼此饶恕、彼此相爱。耶稣说：“你们若有彼此相爱的心，众人因此就认出你们是我的门徒了”（约 13:35）。<br>
-The church is made up of sinners; there will be conflict, and people can be hurt. The lesson on the church's wrongs discusses this candidly. The New Testament letters often show churches with problems: quarrels, pride, favouritism. Yet the apostles did not tell believers to leave the church; they taught them how to forgive and love one another. Jesus said, “By this everyone will know that you are my disciples, if you have love for one another” (John 13:35).
+教会是由罪人组成的，会有矛盾，也会伤人。“教会做过很多错事，基督教还可信吗？”一课坦诚地讨论了这个问题。新约的书信里，也常常看到教会的问题：纷争、骄傲、偏心。遇到这一类的问题，使徒没有叫信徒离开教会。他们教信徒怎样彼此饶恕、彼此相爱。耶稣说：“你们若有彼此相爱的心，众人因此就认出你们是我的门徒了”（约 13:35）。<br>
+The church is made up of sinners; there will be conflict, and people can be hurt. The lesson on the church's wrongs discusses this candidly. The New Testament letters often show churches with problems: quarrels, pride, favouritism. For problems of this kind, the apostles did not tell believers to leave the church; they taught them how to forgive and love one another. Jesus said, “By this everyone will know that you are my disciples, if you have love for one another” (John 13:35).
+
+虐待和这些问题不同。如果有人在教会里虐待你，包括身体、性或精神上的虐待，那是错的，不是你的错。你可以离开那间教会，先到安全的地方，并向可信任的人和有关部门求助。如果你现在有危险，请马上联系当地的紧急服务。饶恕不要求你留在危险的地方，也不要求你隐瞒发生过的事。为了安全离开那里，没有违背希伯来书关于聚会的劝勉。<br>
+Abuse is different from these problems. If someone in a church is abusing you, whether physically, sexually, or emotionally, that is wrong, and it is not your fault. You may leave that church, get to safety first, and seek help from people you trust and from the authorities. If you are in danger now, contact your local emergency services right away. Forgiveness does not require you to stay in a dangerous place or to hide what happened. Leaving to be safe does not go against what Hebrews says about meeting together.
 
 如果你曾在教会里受过伤，可以先慢慢来：找一两个可信任的信徒一起读经祷告，或者找一个小一点的聚会。“在教会里受了伤怎么办？”一课有更多建议。<br>
 If you have been hurt in church, you can take it slowly: start by reading and praying with one or two believers you trust, or find a smaller gathering. The lesson on being hurt in church offers more suggestions.

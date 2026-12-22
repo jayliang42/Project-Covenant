@@ -3,8 +3,8 @@ title:
   zh: "保罗书信都是保罗写的吗？学者怎样讨论作者问题"
   en: "Did Paul write all the letters under his name? How scholars discuss authorship"
 summary:
-  zh: "新约有十三封署名保罗的书信。七封几乎无人怀疑，以弗所书、歌罗西书、帖撒罗尼迦后书有争议，教牧书信争议最大，也有许多学者支持传统说法。"
-  en: "Thirteen letters bear Paul's name. Seven are hardly doubted; Ephesians, Colossians and 2 Thessalonians are disputed; the Pastorals most of all; many scholars still defend the traditional view."
+  zh: "新约有十三封署名保罗的书信。七封几乎无人怀疑，以弗所书、歌罗西书、帖撒罗尼迦后书有争议，教牧书信争议最大，也有一些学者支持传统说法。"
+  en: "Thirteen letters bear Paul's name. Seven are hardly doubted; Ephesians, Colossians and 2 Thessalonians are disputed; the Pastorals most of all; some scholars still defend the traditional view."
 unit: history
 order: 12
 minutes: 8
@@ -46,7 +46,7 @@ check:
       - { zh: "替保罗代笔写信的人", en: "Paul's scribe for the letter" }
       - { zh: "罗马教会的一位长老", en: "An elder in Rome" }
     answer: 1
-    explain: { zh: "罗马书 16:22 说，我这代笔写信的德丢，在主里面问你们安。保罗常请人代笔，自己在信尾亲笔问安（林前 16:21；加 6:11）。", en: "Romans 16:22: I Tertius, who wrote this letter, greet you in the Lord. Paul often used a scribe and added a greeting in his own hand at the end (1 Corinthians 16:21; Galatians 6:11)." }
+    explain: { zh: "罗马书 16:22 说，我这代笔写信的德提，在主里面问你们安。保罗常请人代笔，自己在信尾亲笔问安（林前 16:21；加 6:11）。", en: "Romans 16:22: I Tertius, who wrote this letter, greet you in the Lord. Paul often used a scribe and added a greeting in his own hand at the end (1 Corinthians 16:21; Galatians 6:11)." }
   - q: { zh: "关于希伯来书的作者，今天多数学者怎样看？", en: "What do most scholars today think about the author of Hebrews?" }
     options:
       - { zh: "多数认为不是保罗写的", en: "Most think Paul did not write it" }

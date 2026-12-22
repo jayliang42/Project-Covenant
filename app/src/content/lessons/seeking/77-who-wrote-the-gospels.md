@@ -12,12 +12,28 @@ status: published
 review: checked
 art: weighing-evidence
 sources:
-  - label: { zh: "符类福音（大英百科全书）", en: "The Synoptic Gospels (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/biblical-literature/The-Synoptic-Gospels"
-  - label: { zh: "马可福音（大英百科全书）", en: "Gospel According to Mark (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Gospel-According-to-Mark"
-  - label: { zh: "使徒行传（大英百科全书）", en: "Acts of the Apostles (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/The-Acts-of-the-Apostles-New-Testament"
+  - label: { zh: "优西比乌《教会史》卷 3（英译，New Advent）", en: "Eusebius, Church History, Book 3 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/250103.htm"
+    kind: primary
+    supports: { zh: "第 39 章记载帕皮亚讲马可和彼得的话；第 4 章和第 24 章讲路加、马太和约翰", en: "Chapter 39 records what Papias said of Mark and Peter; chapters 4 and 24 speak of Luke, Matthew, and John" }
+  - label: { zh: "马可福音导论（美国天主教主教团）", en: "Introduction to Mark (United States Conference of Catholic Bishops)" }
+    url: "https://bible.usccb.org/bible/mark/0"
+    kind: reference
+    supports: { zh: "传统认为马可福音在主后 70 年以前不久写成，现代研究也有人认为在 70 年以后不久；帕皮亚约在主后 135 年", en: "Tradition places Mark shortly before AD 70; some modern research places it shortly after; dates Papias to about AD 135" }
+  - label: { zh: "路加福音导论（美国天主教主教团）", en: "Introduction to Luke (United States Conference of Catholic Bishops)" }
+    url: "https://bible.usccb.org/bible/luke/0"
+    kind: reference
+    supports: { zh: "许多学者认为路加福音写于主后 80 到 90 年", en: "Many propose AD 80 to 90 for Luke" }
+  - label: { zh: "使徒行传导论（美国天主教主教团）", en: "Introduction to Acts (United States Conference of Catholic Bishops)" }
+    url: "https://bible.usccb.org/bible/acts/0"
+    kind: reference
+    supports: { zh: "使徒行传是路加著作的第二卷，年代参看路加福音导论", en: "Acts is the second volume of Luke's work; for the date it refers to the introduction to Luke" }
+  - label: { zh: "使徒行传写于何时？（Zondervan Academic）", en: "When Was Acts Written? (Zondervan Academic)" }
+    url: "https://zondervanacademic.com/blog/when-was-acts-written"
+    supports: { zh: "主张 60 年代后期", en: "Argues for the late 60s" }
+  - label: { zh: "特伦特·霍恩：福音书真是马太、马可、路加和约翰写的吗？（Catholic Answers）", en: "Trent Horn, Did Matthew, Mark, Luke, and John Really Write the Gospels? (Catholic Answers)" }
+    url: "https://www.catholic.com/magazine/online-edition/did-matthew-mark-luke-and-john-really-write-the-gospels"
+    supports: { zh: "为传统说法辩护：编造作者的人不大会选马可或路加", en: "Defends the traditional view: people inventing an author would hardly have picked Mark or Luke" }
   - label: { zh: "福音书（维基百科）", en: "Gospel (Wikipedia)" }
     url: "https://www.wikiwand.com/en/articles/gospel"
 scripture:
@@ -35,7 +51,7 @@ reflect:
   - { zh: "路加说他“从起头都详细考察了”。你读福音书的时候，会怎样考察和思想其中的内容？", en: "Luke says he had “traced the course of all things accurately from the first.” How will you examine and think about what you read in the Gospels?" }
   - { zh: "约翰说他写书是“要叫你们信”。读完这一课，你对福音书有什么新的问题？", en: "John says he wrote “that you may believe.” After this lesson, what new questions do you have about the Gospels?" }
 check:
-  - q: { zh: "根据大英百科全书，早期的帕皮亚说马可福音和哪一位使徒有关？", en: "According to Britannica, which apostle did the early writer Papias connect with Mark's Gospel?" }
+  - q: { zh: "根据优西比乌的记载，早期的帕皮亚说马可福音和哪一位使徒有关？", en: "According to Eusebius, which apostle did the early writer Papias connect with Mark's Gospel?" }
     options:
       - { zh: "彼得", en: "Peter" }
       - { zh: "多马", en: "Thomas" }
@@ -65,13 +81,13 @@ Paul's letters all begin with “Paul,” but the four Gospels do not name their
 
 ## 早期教会的传统 | Early church tradition
 
-教会很早就把这四本书归给马太、马可、路加和约翰。根据大英百科全书的介绍，主后 2 世纪初的帕皮亚说，马可曾作彼得的传译，把他记得的写下来，只是没有按着次序。彼得前书末尾也提到“我儿子马可”（彼前 5:13）。传统还认为路加是保罗的同工，马太和约翰是十二使徒中的两位。持传统看法的人指出，如果要编造作者，人们大概会选更有名的使徒，而不会选马可和路加这样不太显眼的人。<br>
-From early on, the church attributed these four books to Matthew, Mark, Luke, and John. According to Britannica, Papias, writing in the early second century, said that Mark had been Peter's interpreter and wrote down what he remembered, though not in order. 1 Peter also ends with greetings from “Mark, my son” (1 Peter 5:13). Tradition also holds that Luke was Paul's co-worker and that Matthew and John were two of the twelve apostles. Those who hold the traditional view point out that if people were inventing authors, they would probably have chosen better-known apostles than less prominent figures such as Mark and Luke.
+教会很早就把这四本书归给马太、马可、路加和约翰。根据教会史家优西比乌的记载，帕皮亚（一般认为是主后 2 世纪上半叶的人）说，马可曾作彼得的传译，把他记得的写下来，只是没有按着次序。彼得前书末尾也提到“我儿子马可”（彼前 5:13）。传统还认为路加是保罗的同工，马太和约翰是十二使徒中的两位。持传统看法的人指出，如果要编造作者，人们大概会选更有名的人，而不会选马可和路加这样不太显眼的人。<br>
+From early on, the church attributed these four books to Matthew, Mark, Luke, and John. The church historian Eusebius records that Papias, who is usually dated to the first half of the second century, said that Mark had been Peter's interpreter and wrote down what he remembered, though not in order. 1 Peter also ends with greetings from “Mark, my son” (1 Peter 5:13). Tradition also holds that Luke was Paul's co-worker and that Matthew and John were two of the twelve apostles. Those who hold the traditional view point out that if people were inventing authors, they would probably have chosen better-known people than Mark and Luke.
 
 ## 学者的讨论 | The scholarly discussion
 
-今天许多学者认为，马可福音大约写于主后 70 年前后，大英百科全书说它大概写于耶路撒冷被毁（主后 70 年）以前的十年间；马太和路加大约写于主后 80–90 年，约翰福音大约写于 90–100 年。多数学者认为马可福音最早，马太和路加都用了马可的材料。许多学者认为福音书的作者名字是后来才加上的；也有一些学者为传统的作者说法辩护，并认为有些书写得更早。例如，大英百科全书说使徒行传大概写于 70–90 年，也有人认为可能稍早一些。这些问题在学者中仍有讨论，没有定论。<br>
-Many scholars today think that Mark was written around AD 70; Britannica says it was presumably written in the decade before the destruction of Jerusalem in AD 70. Matthew and Luke are dated to around AD 80–90, and John to around 90–100. Most scholars think Mark came first and that Matthew and Luke used Mark's material. Many scholars think the authors' names were added later; some scholars defend the traditional attributions and argue that some books were written earlier. For example, Britannica dates Acts perhaps between 70 and 90, though it notes that “some think a slightly earlier date is also possible.” These questions are still discussed among scholars and remain unsettled.
+今天许多学者认为，马可福音大约写于主后 70 年前后，传统的说法是在 70 年以前不久，也有现代学者认为在 70 年以后不久；马太和路加大约写于主后 80–90 年，约翰福音大约写于 90–100 年。多数学者认为马可福音最早，马太和路加都用了马可的材料。许多学者认为福音书的作者名字是后来才加上的；多数学者已经放弃传统的作者说法，或者只是很有保留地接受，也有少数学者为它辩护。写作年代也有不同看法。例如使徒行传，有些学者认为写于主后 80 到 90 年代，也有人主张写于 60 年代后期。这些问题在学者中仍有讨论，没有定论。<br>
+Many scholars today think that Mark was written around AD 70; tradition places it shortly before that year, while some modern scholars place it shortly after. Matthew and Luke are dated to around AD 80–90, and John to around 90–100. Most scholars think Mark came first and that Matthew and Luke used Mark's material. Many scholars think the authors' names were added later; most have given up the traditional attributions or accept them only with reservations, though a few defend them. Views on dates differ too. For example, some scholars place Acts in the 80s or 90s AD, while others argue for the late 60s. These questions are still discussed among scholars and remain unsettled.
 
 ## 福音书怎样说明自己的来源 | What the Gospels say about their sources
 
@@ -80,5 +96,5 @@ At the start Luke says that many had written about these things, “even as thos
 
 ## 这对读者有什么意义 | What this means for readers
 
-即使按照较晚的年代，福音书也写于耶稣受死以后几十年内，那时还有不少见过耶稣的人在世。保罗大约在主后 50 年代写信说，复活的耶稣曾“一时显给五百多弟兄看，其中一大半到如今还在”（林前 15:6）。年代和作者的问题，读者可以继续查考；历史研究能帮助我们了解这些书怎样写成，但不能代替每个人自己读福音书、认识耶稣。“历史与考古能说明什么、不能说明什么”一课谈了历史证据的用处和限度，“童女怀孕：圣经怎样说，学者怎样争论？”一课接着讨论另一个历史问题。<br>
-Even on the later dates, the Gospels were written within a few decades of Jesus' death, when many people who had seen Jesus were still alive. Writing around the AD 50s, Paul said that the risen Jesus had “appeared to over five hundred brothers at once, most of whom remain until now” (1 Corinthians 15:6). Readers can keep studying the questions of date and authorship; historical research can help us understand how these books came to be written, yet it cannot replace each person's own reading of the Gospels and meeting Jesus there. The lesson on what history and archaeology can and cannot show discusses the uses and limits of historical evidence, and the lesson on the virgin birth takes up another historical question.
+即使按照较晚的年代，福音书也写于耶稣受死以后几十年内，那时很可能还有一些见过耶稣的人在世。保罗大约在主后 50 年代写信说，复活的耶稣曾“一时显给五百多弟兄看，其中一大半到如今还在”（林前 15:6）。年代和作者的问题，读者可以继续查考；历史研究能帮助我们了解这些书怎样写成，但不能代替每个人自己读福音书、认识耶稣。“历史与考古能说明什么、不能说明什么”一课谈了历史证据的用处和限度，“童女怀孕：圣经怎样说，学者怎样争论？”一课接着讨论另一个历史问题。<br>
+Even on the later dates, the Gospels were written within a few decades of Jesus' death, when some people who had seen Jesus were probably still alive. Writing around the AD 50s, Paul said that the risen Jesus had “appeared to over five hundred brothers at once, most of whom remain until now” (1 Corinthians 15:6). Readers can keep studying the questions of date and authorship; historical research can help us understand how these books came to be written, yet it cannot replace each person's own reading of the Gospels and meeting Jesus there. The lesson on what history and archaeology can and cannot show discusses the uses and limits of historical evidence, and the lesson on the virgin birth takes up another historical question.

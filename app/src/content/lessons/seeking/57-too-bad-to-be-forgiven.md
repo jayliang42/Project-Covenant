@@ -3,8 +3,8 @@ title:
   zh: "我做过很坏的事，神还会接纳我吗？"
   en: "I have done terrible things. Will God still accept me?"
 summary:
-  zh: "你做过那些事，神不会要你的。圣经里的扫罗、玛拿西和同钉的强盗都做过很坏的事。神的赦免有多大，蒙赦免的人怎样面对伤害过的人。"
-  en: "After what you did, God won't want you. Saul, Manasseh and the criminal on the cross did terrible things. How great God's forgiveness is, and how the forgiven face those they hurt."
+  zh: "有人担心：我做过那些事，神还会要我吗？圣经里的扫罗、玛拿西和同钉的强盗都做过很坏的事。神的赦免有多大，蒙赦免的人怎样面对伤害过的人。"
+  en: "Some people worry: after what I did, would God still want me? Saul, Manasseh and the criminal on the cross did terrible things. How great God's forgiveness is, and how the forgiven face those they hurt."
 unit: invitation
 order: 6
 minutes: 6
@@ -24,7 +24,7 @@ scripture:
       en: "All those whom the Father gives me will come to me. He who comes to me I will in no way throw out."
 reflect:
   - { zh: "有没有一件事，让你觉得自己“不配”？约翰一书 1:9 对这样的人说了什么？", en: "Is there something that makes you feel unworthy? What does 1 John 1:9 say to a person who feels that?" }
-  - { zh: "如果你伤害过某个人，今天可以为修补这段关系做哪一小步？", en: "If you have hurt someone, what small step could you take today toward repairing that relationship?" }
+  - { zh: "如果你伤害过某个人，你可以先和哪一位成熟可信的人谈谈，看看怎样负起责任、又不再伤害对方？", en: "If you have hurt someone, which mature, trustworthy person could you talk with first about taking responsibility without hurting them again?" }
 check:
   - q: { zh: "保罗说自己在罪人中是什么？", en: "What does Paul call himself among sinners?" }
     options:
@@ -33,13 +33,13 @@ check:
       - { zh: "已经不是罪人", en: "No longer a sinner" }
     answer: 0
     explain: { zh: "保罗说：“基督耶稣降世，为要拯救罪人。”这话是可信的，十分可佩服的，在罪人中我是个罪魁（提前 1:15）。他曾经逼迫教会（1:13），却蒙了怜悯，作为后来信主之人的榜样（1:16）。", en: "Paul wrote that Christ Jesus came into the world to save sinners, of whom he was the chief (1 Timothy 1:15). He had persecuted the church (1:13), yet received mercy as an example to later believers (1:16)." }
-  - q: { zh: "撒该得救以后，对他讹诈过的人怎样做？", en: "After salvation came to Zacchaeus, what did he do for those he had cheated?" }
+  - q: { zh: "撒该遇见耶稣以后，说要怎样对待他讹诈过的人？", en: "After meeting Jesus, what did Zacchaeus say he would do for those he had cheated?" }
     options:
-      - { zh: "还他们四倍", en: "Repaid them fourfold" }
-      - { zh: "什么都不做，因为已经蒙赦免", en: "Did nothing, being forgiven" }
-      - { zh: "请他们原谅他就好", en: "Asked them to forgive him" }
+      - { zh: "还他们四倍", en: "Repay them fourfold" }
+      - { zh: "什么都不做，因为已经蒙赦免", en: "Do nothing, being forgiven" }
+      - { zh: "请他们原谅他就好", en: "Ask them to forgive him" }
     answer: 0
-    explain: { zh: "撒该对耶稣说，他要把所有的一半给穷人，若讹诈了谁，就还他四倍（路 19:8）。蒙赦免以后，他主动去弥补过去的伤害。", en: "Zacchaeus told Jesus he would give half his goods to the poor and repay fourfold anyone he had defrauded (Luke 19:8). Forgiven, he set out to repair past harm." }
+    explain: { zh: "撒该对耶稣说，他要把所有的一半给穷人，若讹诈了谁，就还他四倍（路 19:8）。他遇见耶稣以后，主动提出要弥补过去的伤害。", en: "Zacchaeus told Jesus he would give half his goods to the poor and repay fourfold anyone he had defrauded (Luke 19:8). After meeting Jesus, he offered to repair past harm." }
   - q: { zh: "玛拿西王拜偶像、流无辜人的血，后来在急难中恳求神，结果怎样？", en: "King Manasseh worshiped idols and shed innocent blood. When he later pleaded with God in distress, what happened?" }
     options:
       - { zh: "神允准他的祈求，垂听他的祷告", en: "God accepted his plea and heard his prayer" }
@@ -84,8 +84,8 @@ Paul says that God forgave him as an example for others: if he could receive mer
 神的赦免不等于假装事情没有发生。撒该遇见耶稣以后说：“我若讹诈了谁，就还他四倍。”耶稣说：“今天救恩到了这家”（路 19:8-9）。耶稣也教导：“先去同弟兄和好，然后来献礼物”（太 5:24）。<br>
 God's forgiveness is no pretence that nothing happened. After meeting Jesus, Zacchaeus said, “If I have wrongfully exacted anything of anyone, I restore four times as much.” Jesus said, “Today, salvation has come to this house” (Luke 19:8-9). Jesus also taught, “First be reconciled to your brother, and then come and offer your gift” (Matthew 5:24).
 
-如果你伤害过别人，蒙神赦免以后，可以在合适的时候承认、道歉、尽力弥补。有些事还牵涉法律责任，也要诚实面对。最好找一位成熟可信的基督徒或牧者一起商量怎样做。被你伤害的人是否原谅你，是他们的决定，不能勉强。<br>
-If you have hurt others, after receiving God's forgiveness you can, when appropriate, admit it, apologise, and do what you can to make amends. Some matters also involve legal responsibility, which must be faced with integrity. It is best to talk with a mature, trustworthy Christian or pastor about how to proceed. Whether those you hurt forgive you is their decision, and cannot be forced.
+如果你伤害过别人，蒙神赦免以后，可以在合适的时候承认、道歉、尽力弥补。有些事还牵涉法律责任，也要诚实面对。最好找一位成熟可信的基督徒或牧者一起商量怎样做。被你伤害的人是否原谅你，是他们的决定，不能勉强。如果对方不想和你联系，就要尊重。<br>
+If you have hurt others, after receiving God's forgiveness you can, when appropriate, admit it, apologise, and do what you can to make amends. Some matters also involve legal responsibility, which must be faced with integrity. It is best to talk with a mature, trustworthy Christian or pastor about how to proceed. Whether those you hurt forgive you is their decision, and cannot be forced. If they do not want contact with you, respect that.
 
 ## 如果罪疚感一直压着你 | If guilt keeps weighing on you
 
