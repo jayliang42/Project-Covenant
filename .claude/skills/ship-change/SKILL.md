@@ -38,6 +38,9 @@ python3 app/tools/review_packet.py grade --packets DIR
 Between the two commands the reviewer works through `DIR`, following `.claude/skills/review-lesson/SKILL.md`.<br>
 两条命令之间，审的 agent 照 `.claude/skills/review-lesson/SKILL.md` 把 `DIR` 里的材料做完。
 
+For glossary definitions and word cards, use `make --out DIR --glossary all --changed origin/main`. Use a new, empty `DIR` for every `make`.<br>
+词汇表释义和词语卡，用 `make --out DIR --glossary all --changed origin/main`。每次 `make` 都用一个新的空文件夹。
+
 - Confirm each error against the passage or the source yourself, then fix it in both languages and run the checks again.<br>每个错误先自己对照经文或来源确认，再把中英文都改掉，重新跑检查。
 - Fix a warning when you can confirm it and the fix is small. Otherwise leave the text and say so in the log row.<br>warn 级的问题，能确认而且改动小的就改。否则不动课文，在记录那一行里说明。
 - After you fix what a review found, the changed lessons are reviewed once more by a new reviewer. That second review stops the merge only for an error or a disputed key. Record its warnings as follow-up work in `docs/maintenance/backlog.md`; do not start a third round in the same pull request.<br>改完一次审阅查出的问题以后，改过的课由一个新的审的 agent 再审一次。第二次审阅只有查出 error 或者答案对不上，才挡住合并。它提出的 warn 记进 `docs/maintenance/backlog.md` 作为后续工作；同一个 PR 里不做第三轮。
