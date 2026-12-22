@@ -18,19 +18,19 @@ const TIERS = {
 const NAVE = [-24, -6], INNER = [-33.6, -24.6], ZI = 4.5, ZO = 5.85, TOP = 13.5, ROOM = 9; // main room 18 x 9 x 13.5, inner room 9 x 9 x 9
 const WEST = -35, WING = 9.95, WINGTOP = 7.2; // back wall; outer face and height of the side rooms
 const DOOR = { w: 2.25, h: 5.7, x: -5 }, INDOOR = { w: 1.8, h: 4.5, x: -23.98 }; // openings of 5 and 4 cubits, the Chinese reading of 6:31-33
-const LAMP = { x0: -8.2, dx: 3.1, y: 2.32, z: 3.3 }; // five lampstands on the right, five on the left (7:49)
+const LAMP = { x0: -13.2, dx: 1.75, y: 2.32, z: 2.75 }; // five lampstands on the right, five on the left (7:49)
 const WINDOWS = [-9, -12, -15, -18, -21], WIN = { w: 0.95, y0: 8.4, y1: 11.2 };
 const COURT = { x0: -46, x1: 52, z: 25 }, GATE = 4;
-const ALTAR = [28, 0], SEA = [12, 11], STANDS = [-3, -8.8, -14.6, -21.2, -27], STANDZ = 12.4, INCENSE = [-21.6, 0], TABLE = [-19.05, -2.9], ARK = [-30.1, 0], CHERUB = -31.5;
+const ALTAR = [28, 0], SEA = [12, 11], STANDS = [-3, -8.8, -14.6, -21.2, -27], STANDZ = 12.4, INCENSE = [-21.6, 0], TABLE = [-19.3, -1.75], ARK = [-31.4, 0], CHERUB = -31.5;
 
 // ---------------------------------------------------------------- the hour. Each stop has its own light.
 const lin = (h, k = 1) => new T.Color(h).toArray().map((v) => v * k);
 const HOURS = {
-  dawn: { sun: [0.9, 0.17, 0.37], col: lin('#ffb27c'), I: 3.6, zen: [0.022, 0.05, 0.15], mid: [0.10, 0.17, 0.34], low: [0.30, 0.33, 0.46], glow: [1.0, 0.5, 0.24], env: 0.78, exp: 1.12, star: 0.3 },
+  dawn: { sun: [0.9, 0.17, 0.37], col: lin('#ffb27c'), I: 3.6, zen: [0.022, 0.05, 0.15], mid: [0.10, 0.17, 0.34], low: [0.30, 0.33, 0.46], glow: [1.0, 0.5, 0.24], env: 0.78, exp: 1.12, star: 0 },
   morning: { sun: [0.68, 0.45, 0.56], col: lin('#ffdcb0'), I: 4.3, zen: [0.045, 0.115, 0.31], mid: [0.15, 0.27, 0.47], low: [0.55, 0.55, 0.54], glow: [0.9, 0.62, 0.34], env: 0.85, exp: 0.86, star: 0 },
   noon: { sun: [0.5, 0.72, 0.5], col: lin('#fff0da'), I: 4.8, zen: [0.055, 0.135, 0.36], mid: [0.18, 0.33, 0.58], low: [0.62, 0.70, 0.76], glow: [0.6, 0.55, 0.45], env: 0.9, exp: 0.8, star: 0 },
   inside: { sun: [0.05, 0.6, 0.8], col: lin('#ffe6c0'), I: 5.5, zen: [0.055, 0.135, 0.36], mid: [0.18, 0.33, 0.58], low: [0.62, 0.70, 0.76], glow: [0.6, 0.55, 0.45], env: 0.9, exp: 1.12, star: 0 },
-  evening: { sun: [-0.8, 0.2, 0.52], col: lin('#ff9c58'), I: 3.4, zen: [0.055, 0.06, 0.19], mid: [0.29, 0.17, 0.29], low: [0.85, 0.40, 0.25], glow: [1.0, 0.42, 0.14], env: 0.85, exp: 1.0, star: 0.15 },
+  evening: { sun: [-0.8, 0.2, 0.52], col: lin('#ff9c58'), I: 3.4, zen: [0.055, 0.06, 0.19], mid: [0.29, 0.17, 0.29], low: [0.85, 0.40, 0.25], glow: [1.0, 0.42, 0.14], env: 0.85, exp: 1.0, star: 0 },
 };
 for (const h of Object.values(HOURS)) { const l = Math.hypot(...h.sun); h.sun = h.sun.map((v) => v / l); }
 
@@ -41,15 +41,15 @@ const STATIONS = [
   { hour: 'noon', pos: [18.4, 4.9, 14.6], look: [11.9, 1.8, 10.9], fit: [3.6, 2.95], via: [[14.6, 3.4, 17.4], [8.5, 2.5, 17.6]] },
   { hour: 'noon', pos: [2.4, 2.45, 16.4], look: [-3.4, 1.35, 12.5], fit: [2.5, 2.05], via: [[5.4, 1.9, 15.4], [7.6, 1.6, 9], [9, 1.4, 5]] },
   { hour: 'noon', pos: [8.9, 1.25, 2.1], look: [0.2, 5.6, -0.1], fit: [4.9, 5.7], via: [[4.4, 1.6, 0.8], [0.6, 1.75, 0], [-5.2, 1.8, 0]] },
-  { hour: 'inside', pos: [-6.4, 2.0, 0.4], look: [-20, 3.55, -0.1], fit: [5.0, 5.1] },
-  { hour: 'inside', pos: [-13.4, 1.95, -0.5], look: [-16.0, 2.35, -4.5], fit: [1.75, 1.75], via: [[-15.4, 1.8, 0.6], [-17.8, 1.75, 1.5]] },
+  { hour: 'inside', pos: [-6.4, 2.0, 0.4], look: [-20, 3.55, -0.1], fit: [5.7, 5.4] },
+  { hour: 'inside', pos: [-14.9, 1.95, -1.0], look: [-16.15, 2.35, -4.5], fit: [1.75, 1.75], via: [[-15.8, 1.8, 0.4], [-17.8, 1.75, 1.4]] },
   { hour: 'inside', pos: [-19.3, 1.8, 1.6], look: [-24.1, 2.3, -0.05], fit: [2.1, 2.45], via: [[-21.8, 1.75, 1.25], [-23.2, 1.75, 0.15], [-24.3, 1.75, 0]] },
-  { hour: 'inside', pos: [-25.0, 1.75, 0.45], look: [-31.4, 2.6, 0], fit: [4.75, 2.75] },
+  { hour: 'inside', pos: [-25.3, 1.95, 0.5], look: [-31.4, 2.35, 0], fit: [4.5, 2.75] },
   { hour: 'evening', pos: [27, 3.1, -14.6], look: [1.2, 5.5, -0.6], fit: [8.6, 7.8], cut: true },
 ];
 const OPENING = { pos: [116, 8.5, 66], look: [2, 5, 0], fit: [46, 40], hour: 'dawn' };
 // where the page puts the names
-const NAMES = { court: [46, 3, 12], altar: [28, 5.4, 0], sea: [12, 3.6, 11], stands: [-14.6, 2.6, 12.4], pillars: [1, 10.4, 0], nave: [-15, 1, 0], walls: [-16, 5, -4.5], doors: [-24, 4.6, 0], inner: [-30, 3, 0], dedication: [17, 1.4, 0] };
+const NAMES = { court: [46, 3, 12], altar: [28, 5.4, 0], sea: [12, 3.6, 11], stands: [-3, 2.6, 12.4], pillars: [1, 10.4, 3], nave: [-15, 1, 0], walls: [-16, 5, -4.5], doors: [-24, 4.6, 0], inner: [-30.6, 3, 0], dedication: [-2.6, 11.4, -2.4] };
 
 // ---------------------------------------------------------------- sky, shared by the dome, the haze and the reflections
 const SKY = /* glsl */ `
@@ -79,9 +79,9 @@ const haze = (mat, sky, far) => patch(mat, 'haze' + far, {
  * So the gold is never black, and no light needs its own shadow map.
  */
 const LAMPLIGHT = /* glsl */ `
-uniform float uLamp, uOpenIn, uSeen, uDay; varying vec3 vRoom;
+uniform float uLamp, uOpenIn, uSeen, uDay, uFew; varying vec3 vRoom;
 const float LX = ${LAMP.x0.toFixed(2)}, LD = ${LAMP.dx.toFixed(2)}, LY = ${LAMP.y.toFixed(2)}, LZ = ${LAMP.z.toFixed(2)};
-const vec3 FLAME = vec3(1., .62, .29);
+const float ARKX = ${ARK[0].toFixed(2)}; const vec3 FLAME = vec3(1., .62, .29);
 float pool(vec3 q){ float k = clamp(floor((LX - q.x) / LD + .5), 0., 4.), x = q.x - LX + k * LD, y = q.y - LY, a = abs(q.z) - LZ, b = abs(q.z) + LZ;
   return 1. / (x * x + y * y + a * a + .55) + .6 / (x * x + y * y + b * b + 1.2) + .35 / (y * y * .7 + a * a + 5.); }
 vec3 wallGlow(vec3 q, float blur){ // light that comes from the point q of the room's own surface
@@ -105,12 +105,20 @@ vec3 roomAt(vec3 p, vec3 r, float blur){
 const LAMPS_ON = /* glsl */ `@
 { vec3 lN = inverseTransformDirection(normal, viewMatrix), lV = normalize(cameraPosition - vRoom), sum = vec3(0.), gl = vec3(0.); float ro = clamp(material.roughness, .16, 1.), a2 = ro * ro * ro * ro;
   bool inn = vRoom.x < -24.3; float lit = step(vRoom.x, -5.);
-  for (int i = 0; i < 10; i++) { float k = float(i / 2); vec3 L = vec3(LX - LD * k, LY + .12, i % 2 == 0 ? LZ : -LZ) - vRoom; float d2 = dot(L, L); L *= inversesqrt(max(d2, 1e-4)); float nl = max(dot(lN, L), 0.), at = 1. / (d2 + .16), nh = max(dot(lN, normalize(L + lV + vec3(1e-4))), 0.), dn = nh * nh * (a2 - 1.) + 1.;
-    sum += nl * at; gl += min(a2 / (3.1416 * dn * dn), 24.) * nl * at; }
-  float floorUp = smoothstep(.7, .95, lN.y) * step(vRoom.y, .2), streak = 0.; vec3 r0 = reflect(-lV, lN);
-  if (!inn) for (int i = 0; i < 10; i++) { float k = float(i / 2); vec3 L = vec3(LX - LD * k, LY + .1, i % 2 == 0 ? LZ : -LZ) - vRoom; float d2 = dot(L, L); L *= inversesqrt(max(d2, 1e-4)); vec2 ra = r0.xz / max(length(r0.xz), 1e-3), la = L.xz / max(length(L.xz), 1e-3); float e = r0.y - L.y; streak += exp(-(1. - dot(ra, la)) * 90. - e * e * 7.) / (1. + d2 * .04); } // a lamp in worn gold is drawn out into a streak
-  if (inn) { vec3 L = vec3(-24.4, 2.1, 0.) - vRoom; float d2 = dot(L, L); L *= inversesqrt(max(d2, 1e-4)); float nl = max(dot(lN, L), 0.), nh = max(dot(lN, normalize(L + lV + vec3(1e-4))), 0.), dn = nh * nh * (a2 - 1.) + 1., at = 3.4 / (d2 + 3.) * uOpenIn;
-    sum = vec3(nl * at); gl = vec3(min(a2 / (3.1416 * dn * dn), 8.) * nl * at); }
+  float floorUp = smoothstep(.7, .95, lN.y) * step(vRoom.y, .2), streak = 0.;
+  if (inn) { // light from the doorway; a little more of it on the ark, so that a phone shows it
+    vec3 L = vec3(-24.4, 2.1, 0.) - vRoom; float d2 = dot(L, L); L *= inversesqrt(max(d2, 1e-4)); vec3 qa = vRoom - vec3(ARKX + .3, .7, 0.); float near = exp(-dot(qa, qa) * .75), nl = max(dot(lN, L), 0.), nh = max(dot(lN, normalize(L + lV + vec3(1e-4))), 0.), dn = nh * nh * (a2 - 1.) + 1., at = 3.6 / (d2 + 3.) * uOpenIn * (1. + 2.6 * near) * mix(.4, 1., smoothstep(-33.55, -33.3, vRoom.x));
+    sum = vec3(nl * at); gl = vec3(min(a2 / (3.1416 * dn * dn), 8.) * nl * at);
+  } else if (lit > .5) {
+    // all ten lamps, or on a slow device the six nearest, which fade out before another one takes their place
+    float mid = clamp(floor((LX - vRoom.x) / LD + .5), -1., 5.), few = step(.5, uFew);
+    for (int i = 0; i < 10; i++) { if (few > .5 && i > 5) break; float k = float(i / 2) + few * (mid - 1.); if (k < -.5 || k > 4.5) continue;
+      vec3 L = vec3(LX - LD * k, LY + .12, i % 2 == 0 ? LZ : -LZ) - vRoom; float d2 = dot(L, L), keep = 1. - few * smoothstep(LD, LD * 1.5, abs(L.x)) * step(vRoom.x, LX + LD) * step(LX - LD * 5., vRoom.x); L *= inversesqrt(max(d2, 1e-4)); float nl = max(dot(lN, L), 0.), at = keep / (d2 + .16), nh = max(dot(lN, normalize(L + lV + vec3(1e-4))), 0.), dn = nh * nh * (a2 - 1.) + 1.;
+      sum += nl * at; gl += min(a2 / (3.1416 * dn * dn), 24.) * nl * at; }
+    sum *= 1. + .22 * few;
+    if (floorUp > .01) { vec3 r0 = reflect(-lV, lN); vec2 ra = r0.xz / max(length(r0.xz), 1e-3); // a lamp in worn gold is drawn out into a streak
+      for (int i = 0; i < 10; i++) { vec3 L = vec3(LX - LD * float(i / 2), LY + .1, i % 2 == 0 ? LZ : -LZ) - vRoom; float d2 = dot(L, L); L *= inversesqrt(max(d2, 1e-4)); float e = r0.y - L.y; streak += exp(-(1. - dot(ra, L.xz / max(length(L.xz), 1e-3))) * 90. - e * e * 7.) / (1. + d2 * .04); } }
+  }
   vec3 f0 = material.specularColor, spec = FLAME * gl * .30; spec /= 1. + .8 * max(spec.r, spec.g);
   float rim = pow(clamp(1. - dot(lN, lV), 0., 1.), 5.);
   vec3 r = reflect(-lV, lN); r = normalize(mix(r, lN, ro * ro * .6) + vec3(1e-5));
@@ -324,7 +332,8 @@ function countryside(parent, M, rnd, fine) {
   for (let i = 0; i < 900 && trees.length < n; i++) { const a = rnd.range(0, 2 * PI), r = rnd.range(0, 1) ** 2.3, x = 3 + Math.cos(a) * (64 + r * 330), z = Math.sin(a) * (40 + r * 330); if (z > 66 && Math.abs(x) < 85 && z < 300) continue; if (Math.hypot(x - 116, z - 66) < 21 || Math.abs((x - 116) * 0.5 - (z - 66) * 0.866) < 9 && x > 40 && z > 25 || (x > 53 && x < 74 && Math.abs(z) < 7)) continue; trees.push({ p: [x, ground(x, z) - 0.15, z], r: [0, rnd.range(0, 6), 0], s: rnd.range(0.75, 1.35), c: rnd.pick(['#ffffff', '#e6ead0', '#cdd6b4', '#f2ecd2']) }); }
   // the town lies on the ridge to the south: plain flat-roofed houses
   for (let i = 0; i < 1500 && houses.length < (fine ? 190 : 130); i++) { const z = rnd.range(74, 300), x = rnd.range(-1, 1) * (30 + (z - 74) * 0.18) - 8 - (z - 74) * 0.1; if (houses.some((q) => Math.hypot(q.p[0] - x, q.p[2] - z) < 8.2)) continue; const w = rnd.range(5, 9), d = rnd.range(5, 8), h = rnd.range(2.8, 5.6); houses.push({ p: [x, ground(x, z) + h / 2 - 0.6, z], r: [0, rnd.range(-0.25, 0.25), 0], s: [w, h, d], c: rnd.pick(['#ffffff', '#f3e2ca', '#e4cdb0', '#fff4e2']) }); if (rnd.next() < 0.3) lit.push({ p: [x + w * 0.52, ground(x, z) + 1.4, z], size: 5, color: '#ff9a48', seed: rnd.next() }); }
-  const box = worldUV(new T.BoxGeometry(1, 1, 1), 0.9); const grove = instances(olive(rnd, true), M.leafage, trees.slice(0, close), { cast: false }); grove.name = 'small'; parent.add(grove, instances(olive(rnd, false), M.leafage, trees.slice(close), { cast: false }), instances(box, M.town, houses, { cast: false })); return lit;
+  const seen = (q) => Math.hypot(q.p[0] - 116, q.p[2] - 66) < 82, clear = (q) => { if (Math.hypot(q.p[0] - 67.5, q.p[2] - 18.2) < 4) return false; /* a terrace hides its trunk */ for (let k = 0.3; k < 0.97; k += 0.01) { const x = mix(116, q.p[0], k), z = mix(66, q.p[2], k); if (ground(x, z) + 0.3 > mix(8.5, q.p[1] + 0.35, k)) return false; } return true; }, nearby = trees.filter((q) => seen(q) && clear(q)), others = trees.filter((q) => !seen(q));
+  const box = worldUV(new T.BoxGeometry(1, 1, 1), 0.9); const grove = instances(olive(rnd, true), M.leafage, nearby, { cast: false }); grove.name = 'small'; parent.add(grove, instances(olive(rnd, false), M.leafage, others, { cast: false }), instances(box, M.town, houses, { cast: false })); return lit;
 }
 
 // ---------------------------------------------------------------- stone and wood parts
@@ -511,6 +520,7 @@ function rooms(house, roof, M) {
   // frames: posts and lintel stand out from the wall
   const frame = (x, k, w, h) => { for (const [o, t] of [[0, 0.16], [0.16, 0.10]]) { for (const s of [1, -1]) beam(b, M.gold, Math.min(x, x + k * t), Math.max(x, x + k * t), 0, h + o + 0.16, s > 0 ? w + o : -w - o - 0.17, s > 0 ? w + o + 0.17 : -w - o, 0.02); beam(b, M.gold, Math.min(x, x + k * t), Math.max(x, x + k * t), h + o, h + o + 0.17, -w - o, w + o, 0.02); } };
   frame(-24, 1, q, INDOOR.h); frame(-24.6, -1, q, INDOOR.h); frame(-6, -1, d, DOOR.h);
+  for (const [x, u] of [[NAVE[0], 1], [NAVE[1], -1], [INNER[0], 1], [INNER[1], -1]]) for (const s of [1, -1]) block(b, M.cedarIn, Math.min(x - u * 0.02, x + u * 0.05), Math.max(x - u * 0.02, x + u * 0.05), 0, x < -24.1 ? ROOM : TOP, s > 0 ? ZI - 0.05 : -ZI - 0.02, s > 0 ? ZI + 0.02 : -ZI + 0.05, 3); // corner strips close the joints
   b.build(house);
   // ceilings: cedar beams and boards over the main room, gold over the inner room
   for (let i = 0; i < 12; i++) beam(r, M.cedarIn, -6.2 - i * 1.5 - 0.42, -6.2 - i * 1.5, 13.0, 13.42, -ZI, ZI, 0.03); for (const z of [-2.25, 0, 2.25]) beam(r, M.cedarIn, NAVE[0], NAVE[1], 13.12, 13.42, z - 0.16, z + 0.16, 0.02);
@@ -578,12 +588,12 @@ function chains(house, M) {
 /** One of the two great cherubim (6:23-28): ten cubits high, each wing five cubits, standing, turned to the main room. A statue; the face is a smooth surface. */
 function greatCherub(b, M, z0, cell) {
   const { limb, egg, join } = sdf;
-  const robe = join(0.2, limb([0, 0.42, 0], [0, 1.7, 0], 0.43, 0.32), limb([0, 1.7, 0], [0.02, 3.1, 0], 0.31, 0.3), limb([0, 3.28, -0.27], [0, 3.28, 0.27], 0.215)), sleeves = [1, -1].map((s) => join(0.1, limb([0, 3.22, s * 0.36], [0.16, 2.62, s * 0.42], 0.17, 0.17), limb([0.16, 2.62, s * 0.42], [0.42, 2.72, s * 0.08], 0.165, 0.12)));
+  const robe = join(0.2, limb([0, 0.42, 0], [0, 1.7, 0], 0.43, 0.32), limb([0, 1.7, 0], [0.02, 3.1, 0], 0.31, 0.3), limb([0, 3.28, -0.27], [0, 3.28, 0.27], 0.215)), sleeves = [1, -1].map((s) => join(0.1, limb([0, 3.24, s * 0.36], [0.1, 2.62, s * 0.5], 0.165, 0.16), limb([0.1, 2.62, s * 0.5], [0.4, 2.52, s * 0.42], 0.145, 0.115), limb([0.42, 2.52, s * 0.42], [0.62, 2.6, s * 0.38], 0.075, 0.07), egg(0.7, 2.64, s * 0.36, 0.12, 0.05, 0.08)));
   const head = join(0.08, egg(0.09, 4.0, 0, 0.185, 0.25, 0.175), limb([0.0, 3.4, 0], [0.05, 3.85, 0], 0.13, 0.12)), cover = join(0.12, egg(-0.02, 4.1, 0, 0.245, 0.27, 0.24), limb([-0.05, 4.05, 0], [-0.15, 3.35, 0], 0.23, 0.26), ...[1, -1].map((s) => limb([0.02, 3.95, s * 0.17], [0.1, 3.3, s * 0.2], 0.085, 0.1)));
   const feet = [1, -1].map((s) => egg(0.34, 0.07, s * 0.17, 0.2, 0.085, 0.1)), body = join(0.05, join(0.07, robe, ...sleeves), join(0.03, head, cover)), all = (p) => {
     const low = 1 - smooth(1.5, 2.9, p[1]), a = Math.atan2(p[2], p[0]); let d = body(p) + (0.006 + 0.022 * low) * Math.sin(a * 16 + Math.sin(p[1] * 1.1) * 0.6); d += 0.008 * (1 - low) * (p[1] < 3.3 ? 1 : 0) * Math.sin(p[1] * 21 + Math.abs(p[2]) * 14);
     if (Math.abs(p[1] - 1.98) < 0.075) d -= 0.03; if (Math.abs(p[1] - 0.2) < 0.06) d -= 0.03; if (Math.abs(p[1] - 4.2 + p[0] * 0.1) < 0.045) d -= 0.018; return Math.max(Math.min(d, feet[0](p), feet[1](p)), -p[1] + 0.0); };
-  b.add(sculpt(all, [-0.66, -0.06, -0.72], [0.72, 4.56, 0.72], cell), M.goldRough, { p: [CHERUB, 0.012, z0] }, 0.35);
+  b.add(sculpt(all, [-0.66, -0.06, -0.72], [0.9, 4.56, 0.72], cell), M.goldRough, { p: [CHERUB, 0.012, z0] }, 0.35);
   // wings: straight out to both sides; the feathers hang from the arm and turn outward toward the tip, which ends at 2.25
   const feather = (len, wid) => { const g = new T.PlaneGeometry(1, 1, 4, 6), p = g.attributes.position, V0 = [0, 0.2, 0.42, 0.62, 0.8, 0.93, 1], K = [0.7, 0.92, 1, 1, 0.9, 0.62, 0.14]; for (let i = 0; i < p.count; i++) { const u = p.getX(i) * 2, r = 6 - Math.floor(i / 5), v = V0[r]; p.setXYZ(i, u * wid * K[r] * 0.5, -v * len, (1 - Math.abs(u)) * 0.028 + 0.05 * v * v * len); } g.computeVertexNormals(); return g; };
   const arm = new T.CatmullRomCurve3([[0.2, 3.36], [0.62, 3.74], [1.18, 3.86], [1.7, 3.72], [2.0, 3.6]].map(([z, y]) => V(0, y, z)));
@@ -599,11 +609,16 @@ function ark(house, M) {
   const g = new T.Group(); g.position.set(ARK[0], 0.012, ARK[1]); house.add(g); const b = new Batch(), m = M.gold, box = (w, h, d, y, r = 0.015) => b.add(softBox(w, h, d, r), m, { p: [0, y, 0] }, 0.5);
   box(0.66, 0.6, 1.11, 0.42); box(0.72, 0.06, 1.17, 0.15); box(0.73, 0.06, 1.18, 0.7); box(0.7, 0.07, 1.15, 0.765, 0.02);
   for (const s of [1, -1]) { for (const y of [0.25, 0.6]) { b.add(softBox(0.02, 0.03, 0.98, 0.006), m, { p: [s * 0.335, y, 0] }); b.add(softBox(0.52, 0.03, 0.02, 0.006), m, { p: [0, y, s * 0.56] }); } for (const z of [-0.47, 0, 0.47]) b.add(softBox(0.02, 0.35, 0.03, 0.006), m, { p: [s * 0.335, 0.42, z] });
-    b.add(new T.CylinderGeometry(0.034, 0.034, 5.4, 12), m, { p: [1.15, 0.24, s * 0.64], r: [0, 0, PI / 2] }, 0.5); for (const e of [-1, 1]) b.add(new T.SphereGeometry(0.05, 12, 8), m, { p: [1.15 + e * 2.7, 0.24, s * 0.64] });
+    b.add(new T.CylinderGeometry(0.034, 0.034, 5.8, 12), m, { p: [1.35, 0.24, s * 0.64], r: [0, 0, PI / 2] }, 0.5); for (const e of [-1, 1]) b.add(new T.SphereGeometry(0.05, 12, 8), m, { p: [1.35 + e * 2.9, 0.24, s * 0.64] });
     for (const x of [1, -1]) { b.add(softBox(0.12, 0.13, 0.12, 0.02), m, { p: [x * 0.29, 0.065, s * 0.51] }); b.add(new T.TorusGeometry(0.052, 0.015, 6, 14), m, { p: [x * 0.26, 0.24, s * 0.64], r: [0, PI / 2, 0] }); b.add(softBox(0.05, 0.05, 0.06, 0.01), m, { p: [x * 0.26, 0.29, s * 0.585] }); }
-    // two small winged figures on the lid (Exodus 25:18-20), kept plain
-    const { limb, egg, join } = sdf, f = join(0.05, egg(0, 0.07, 0, 0.115, 0.08, 0.1), limb([0, 0.1, 0], [0.02, 0.24, 0], 0.075, 0.062), egg(0.065, 0.32, 0, 0.04, 0.048, 0.038)); b.add(sculpt(f, [-0.18, -0.01, -0.16], [0.2, 0.42, 0.16], 0.03), m, { p: [0, 0.8, s * 0.43], r: [0, (s * PI) / 2, 0] });
-    for (const k of [1, -1]) for (let i = 0; i < 6; i++) { const q = new T.PlaneGeometry(0.06, 0.3 - i * 0.02, 1, 2); q.translate(0, 0.13, 0); b.add(q, M.goldWing, matrix({ p: [k * 0.075, 0.99 + i * 0.012, s * (0.45 - i * 0.012)] }).multiply(matrix({ r: [-s * (0.25 + i * 0.2), 0, k * 0.16] }))); } }
+    // two small winged figures on the lid (Exodus 25:18-20), kept plain: they kneel toward each other and their wings arch over it
+    const { limb, egg, join } = sdf, f = join(0.03, join(0.05, egg(-0.03, 0.07, 0, 0.14, 0.085, 0.12), limb([-0.05, 0.12, 0], [-0.01, 0.27, 0], 0.085, 0.075), limb([-0.01, 0.28, -0.055], [-0.01, 0.28, 0.055], 0.045)), ...[1, -1].map((q) => join(0.02, limb([0, 0.27, q * 0.075], [0.07, 0.19, q * 0.08], 0.034, 0.03), limb([0.07, 0.19, q * 0.08], [0.15, 0.24, q * 0.03], 0.03, 0.022))), join(0.015, egg(0.03, 0.4, 0, 0.052, 0.064, 0.05), limb([0.0, 0.4, 0], [-0.04, 0.3, 0], 0.05, 0.055)));
+    b.add(sculpt(f, [-0.22, -0.01, -0.18], [0.22, 0.5, 0.18], 0.024), m, { p: [0.05, 0.8, s * 0.42], r: [0, (s * PI) / 2, 0], s: 1.15 });
+    // the wings stand behind the bodies as seen from the door, rise from the shoulders and reach each other over the lid
+    const arm = new T.CatmullRomCurve3([[0.45, 1.1], [0.5, 1.32], [0.42, 1.5], [0.24, 1.58], [0.05, 1.54]].map(([z, y]) => V(0, y, s * z)));
+    for (const x of [-0.1, -0.2]) { b.add(new T.TubeGeometry(arm, 14, 0.022, 6), m, { p: [x, 0, 0] });
+      for (const [n, L, lift] of [[11, 0.42, 0], [10, 0.22, 0.012]]) for (let i = 0; i < n; i++) { const u = mix(0.12, 0.97, i / (n - 1)), q = arm.getPointAt(u), a = mix(-0.55, 0.75, u), len = Math.min(L * mix(1, 0.6, u), (Math.abs(q.z) - 0.012) / Math.max(Math.sin(a), 0.02)), w = new T.PlaneGeometry(0.085, 1, 2, 3), p = w.attributes.position; // broad feathers, turned to the one who comes in
+        for (let j = 0; j < p.count; j++) { const v = 0.5 - p.getY(j), e = v > 0.99 ? 0.25 : v > 0.6 ? 0.85 : 1; p.setXYZ(j, p.getX(j) * e, -v * len, 0.008 * (1 - Math.abs(p.getX(j)) / 0.045)); } w.computeVertexNormals(); b.add(w, M.goldWing, new T.Matrix4().makeTranslation(x + lift + i * 0.0015, q.y, q.z).multiply(new T.Matrix4().makeRotationX(s * a)).multiply(new T.Matrix4().makeRotationY(PI / 2))); } } }
   b.build(g); return g;
 }
 
@@ -617,9 +632,9 @@ const POSE = {
 };
 const WEAR = ['#b59a74', '#8f6a4e', '#77795f', '#9a5a44', '#5f6f86', '#c9b48c', '#7d5a52', '#94795a', '#5c6a70', '#ad8a5a', '#8b5a6a', '#6a5140'], WHITE = '#f4efe2';
 /** list: {pose, x, z, to: [x, z], c, y, s}. White clothes get a white cap. */
-function people(parent, M, list, cell) {
+function people(parent, M, list, cell, long = false) {
   const groups = {}; for (const p of list) (groups[`${p.pose}|${p.c === WHITE}`] ??= []).push(p);
-  for (const [k, l] of Object.entries(groups)) { const [pose, white] = k.split('|'); parent.add(instances(person(POSE[pose], cell, { mantle: white === 'true' ? 0 : 0.66, hair: white === 'true' ? '#ddd3bd' : '#2b1f18', hood: false }), M.folk, l.map((p) => ({ p: [p.x, p.y ?? 0, p.z], r: [0, -Math.atan2(p.to[1] - p.z, p.to[0] - p.x), 0], s: p.s ?? 1, c: p.c })), { cast: false })); }
+  for (const [k, l] of Object.entries(groups)) { const [pose, white] = k.split('|'); parent.add(instances(person(POSE[pose], cell, { mantle: white === 'true' ? 0 : 0.66, hair: white === 'true' ? '#ddd3bd' : '#2b1f18', long }), M.folk, l.map((p) => ({ p: [p.x, p.y ?? 0, p.z], r: [0, -Math.atan2(p.to[1] - p.z, p.to[0] - p.x), 0], s: p.s ?? 1, c: p.c })), { cast: false })); }
   parent.add(shade(new T.CylinderGeometry(0.13, 0.25, 1.7, 7).translate(0, 0.85, 0), list.map((p) => ({ p: [p.x, p.y ?? 0, p.z] }))));
   const brass = list.filter((p) => p.pose === 'trumpet'); if (brass.length) { const g = lathe([[0.012, 0], [0.014, 0.62], [0.03, 0.72], [0.07, 0.8], [0.06, 0.8], [0.012, 0.7]], 10); g.rotateZ(-PI / 2 + 0.12); g.translate(0.13, 1.61, 0); parent.add(instances(g, M.silver, brass.map((p) => ({ p: [p.x, p.y ?? 0, p.z], r: [0, -Math.atan2(p.to[1] - p.z, p.to[0] - p.x), 0] })), { cast: false })); }
 }
@@ -661,7 +676,7 @@ export function mountTemple(canvas, options = {}) {
 
   const fine = tier === 'high', rnd = random(23), scene = new T.Scene(), cam = new T.PerspectiveCamera(50, 1, 0.12, 3600), clock = { value: 0 };
   const sky = { uNight: { value: 0 }, uTime: clock, uSunDir: { value: V(0, 1, 0) }, uZen: { value: V(0, 0, 0) }, uMid: { value: V(0, 0, 0) }, uLow: { value: V(0, 0, 0) }, uGlow: { value: V(0, 0, 0) }, uSunCol: { value: V(1, 1, 1) } };
-  const room = { uLamp: { value: 1 }, uOpenIn: { value: 0 }, uSeen: { value: 1 }, uDay: { value: 1 } };
+  const room = { uLamp: { value: 1 }, uOpenIn: { value: 0 }, uSeen: { value: 1 }, uDay: { value: 1 }, uFew: { value: 0 } };
   const baker = new Baker(renderer, own);
   const noise = baker.texture(256, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 5), fbm(vUv + .3, 9., 4), cells(vUv, 9.).x, vnoise(vUv, vec2(40.))); }'), atlas = puffAtlas(baker, fine ? 512 : 256);
   const M = makeMaterials(baker, tier, rnd, own, sky, room, noise);
@@ -698,7 +713,7 @@ export function mountTemple(canvas, options = {}) {
   { const b = new Batch(); for (const z of [2.27, -2.27]) greatCherub(b, M, z, fine ? 0.055 : 0.075); b.add(new T.CylinderGeometry(0.035, 0.035, 3.1, 10), M.gold, { p: [-24.92, 4.72, 0], r: [PI / 2, 0, 0] }); for (const s of [1, -1]) { b.add(new T.SphereGeometry(0.07, 12, 8), M.gold, { p: [-24.92, 4.72, s * 1.57] }); b.add(new T.CylinderGeometry(0.025, 0.025, 0.36, 8), M.gold, { p: [-24.75, 4.72, s * 1.5], r: [0, 0, PI / 2] }); } b.build(within); }
   within.traverse((o) => { o.castShadow = false; });
   const platform = new T.Group(); court.add(platform);
-  people(day, M, dayPeople(), fine ? 0.056 : 0.07); people(feastG, M, feast(rnd), fine ? 0.078 : 0.092);
+  people(day, M, dayPeople(), fine ? 0.056 : 0.07); const crowd = feast(rnd); people(feastG, M, crowd, fine ? 0.078 : 0.09, true); contact(feastG, crowd.map((p) => [p.x, p.z, 0.5, 0.5, 0.85]));
   { const b = new Batch(); b.add(softBox(2.25, 1.35, 2.25, 0.05), M.bronze, { p: [17.4, 0.675, 0] }, 0.35); for (const y of [0.1, 1.25]) b.add(softBox(2.37, 0.16, 2.37, 0.04), M.bronze, { p: [17.4, y, 0] }, 0.35); b.build(platform); } // the platform of 2 Chronicles 6:13, still empty
   contact(court, [[ALTAR[0], 0, 5.6, 5.6, 0.7], [SEA[0], SEA[1], 3.9, 3.9, 0.55], ...STANDS.flatMap((x) => [[x, STANDZ, 1.5, 1.5, 0.75], [x, -STANDZ, 1.5, 1.5, 0.75]]), [1, 3, 1.7, 1.7, 0.7], [1, -3, 1.7, 1.7, 0.7], [-21, WING + 0.2, 19, 1.0, 0.5], [-21, -WING - 0.2, 19, 1.0, 0.5]]);
   contact(within, [...lamps.at.map((p) => [p[0], p[2], 0.62, 0.62, 0.75]), [TABLE[0], TABLE[1], 1.0, 0.65, 0.8], [INCENSE[0], 0, 0.65, 0.65, 0.8], [ARK[0], 0, 0.75, 1.0, 0.85], [CHERUB, 2.27, 0.95, 0.95, 0.8], [CHERUB, -2.27, 0.95, 0.95, 0.8], [-15, 4.4, 9.4, 0.5, 0.8], [-15, -4.4, 9.4, 0.5, 0.8]], 0.03);
@@ -746,7 +761,7 @@ export function mountTemple(canvas, options = {}) {
     if (sun.shadow.mapSize.x !== c.shadow) { sun.shadow.mapSize.set(c.shadow, c.shadow); sun.shadow.map?.dispose(); sun.shadow.map = null; } shadowDirty = 4;
     const canBloom = c.bloom && renderer.extensions.has('EXT_color_buffer_float');
     if (canBloom && !bloom) bloom = new Bloom(renderer, { strength: 0.17, threshold: 1.1 }); if (!canBloom && bloom) { bloom.dispose(); bloom = null; }
-    lampGlow.material.uniforms.uGain.value = bloom ? 0.26 : 0.34; size();
+    room.uFew.value = tier === 'low' ? 1 : 0; lampGlow.material.uniforms.uGain.value = bloom ? 0.22 : 0.23; size();
   }
   function size() {
     W = canvas.clientWidth || innerWidth; H = canvas.clientHeight || innerHeight; renderer.setSize(W, H, false);
@@ -807,7 +822,7 @@ export function mountTemple(canvas, options = {}) {
     room.uLamp.value = fl * (aerial ? 2.6 : 1); room.uOpenIn.value = aerial ? 0.6 : doors.inner.open * (0.35 + 0.65 * veil.open); room.uSeen.value = aerial ? 3.5 : 1; room.uDay.value = 1 - n;
     renderer.toneMappingExposure = mix(now.exp, mix(1.45, 1.12, indoors), n) * (1 - fade);
     // only what can be seen is drawn
-    const hideOut = inside && shut; afar.visible = !hideOut && !aerial || aerial; court.visible = !hideOut; day.visible = !feastNow; feastG.visible = feastNow; platform.visible = feastNow || aerial; row[2].visible = aerial; small.forEach((o) => { o.visible = !aerial; }); const showIn = aerial || inside || !shut; within.visible = showIn; if (t < 1 && s > 4 && s < 5 && !aerial) { row[1].visible = row[-1].visible = seaG.visible = afar.visible = false; } else { row[1].visible = !feastNow && !aerial; row[-1].visible = seaG.visible = true; }
+    const hideOut = inside && shut; afar.visible = !hideOut && !aerial || aerial; court.visible = !hideOut; day.visible = !feastNow; feastG.visible = feastNow; platform.visible = feastNow || aerial; row[2].visible = aerial; small.forEach((o) => { o.visible = !aerial && !(feastNow && o.parent === afar); }); const showIn = aerial || inside || !shut; within.visible = showIn; if (t < 1 && s > 4 && s < 5 && !aerial) { row[1].visible = row[-1].visible = seaG.visible = afar.visible = false; } else { row[1].visible = !feastNow && !aerial; row[-1].visible = seaG.visible = true; }
     lampFire.visible = lampGlow.visible = showIn; dust.visible = beams.visible = inside; dust.material.uniforms.uGain.value = 1.2; beams.material.uniforms.uGain.value = 2.6 * (1 - n); incense.visible = coalGlow.visible = showIn && !aerial;
     fire.visible = fireGlow.visible = !hideOut; smoke.visible = back.visible = !hideOut && !aerial; M.folk.envMapIntensity = feastNow ? 1.7 : 0.85; fireGlow.material.uniforms.uGain.value = mix(0.035, 0.2, n); cityGlow.visible = n > 0 && !inside && !aerial; cityGlow.material.uniforms.uGain.value = 0.55 * n; cloud.visible = pour.visible = cloudGlow.visible = feastNow; cloudGlow.material.uniforms.uGain.value = mix(0.10, 0.2, n) * (bloom ? 1 : 0.3); coalGlow.material.uniforms.uGain.value = bloom ? 0.5 : 0.2;
     dome.material.uniforms.uStar.value = now.star;
