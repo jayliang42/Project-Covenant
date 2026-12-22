@@ -55,10 +55,18 @@ further:
     path: Bible_Timeline/52卷十一条主题线_逐卷追踪矩阵.md
     why: { zh: "按圣约、国度、圣殿、弥赛亚等十一条主题线，逐卷追踪旧约和新约之间的呼应。", en: "Follows eleven themes, including covenant, kingdom, temple, and Messiah, book by book through Scripture." }
 sources:
-  - label: { zh: "盟约（宗教）（大英百科）", en: "Covenant (religion) (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/covenant-religion"
+  - label: { zh: "Ernest Lucas：圣约、条约和先知预言（Themelios，1982）", en: "Ernest Lucas, Covenant, Treaty, and Prophecy (Themelios, 1982)" }
+    url: "https://www.thegospelcoalition.org/themelios/article/covenant-treaty-and-prophecy/"
+    kind: reference
+    supports: { zh: "赫梯附庸条约的六个部分和年代，门登霍尔的看法，以及对它的批评", en: "The six parts and the date of the Hittite vassal treaties, Mendenhall's view, and the criticism of it" }
+  - label: { zh: "亚述尼拉利和玛提伊鲁的条约（SAA 2 2，Oracc，宾夕法尼亚大学博物馆，英译）", en: "Treaty of Aššur-nerari with Mati'-ilu (SAA 2 2, Oracc, Penn Museum, English translation)" }
+    url: "https://oracc.museum.upenn.edu/saao/saa02/P336039"
+    kind: primary
+    supports: { zh: "立约时用一只春羔表示违约的人会有的下场", en: "A spring lamb is used to show what will happen to the one who breaks the treaty" }
   - label: { zh: "书评：《借着圣约的国度》（Themelios）", en: "Review of Kingdom through Covenant (Themelios)" }
     url: "https://www.thegospelcoalition.org/themelios/review/kingdom-through-covenant-a-biblical-theological-understanding-of-the-covena/"
+    kind: reference
+    supports: { zh: "渐进圣约主义的主张；圣约神学里有人为婴儿施洗，也有浸信会传统，书评举的例子是 1689 年的《伦敦浸信会信条》", en: "What progressive covenantalism holds; covenant theology includes those who baptise infants and a Baptist tradition, for which the review names the 1689 London Baptist Confession" }
 ---
 
 ## 圣经里的“约”是什么 | What a covenant is in the Bible
@@ -81,11 +89,11 @@ This project's name, Project Covenant, is taken from this thread that runs throu
 
 ## 古代近东的盟约 | Covenants in the ancient Near East
 
-圣经里的盟约不是凭空出现的形式。大英百科说，古代的盟约是“以誓言担保的承诺”，常请神明作见证；立约时常把牲畜劈开，表示违约的人会落到同样的下场。约公元前 1500 年起的赫梯宗主条约，有固定的结构：序言、历史回顾、条款、存放和公开宣读、见证人、祝福和咒诅。<br>
-Biblical covenants did not appear out of nowhere. Britannica describes ancient covenants as “a promise that is sanctioned by an oath,” often with gods called as witnesses; the ritual of cutting an animal could dramatise what would happen to the one who broke the oath. Hittite suzerainty treaties from about 1500 BC followed a set structure: preamble, historical prologue, stipulations, deposit and public reading, witnesses, and curses and blessings.
+圣经里的盟约不是凭空出现的形式。公元前 14 至 13 世纪，赫梯王和附庸立的条约通常有六个部分：序言、历史回顾、条款、存放和定期宣读、作见证的众神、咒诅和祝福。立约时宰杀牲畜，可以表示违约的人会落到同样的下场。亚述王亚述尼拉利和玛提伊鲁立约时用了一只春羔，条约说，玛提伊鲁若违约，他的头就要像这只羊羔的头一样被砍下。<br>
+Biblical covenants did not appear out of nowhere. In the fourteenth and thirteenth centuries BC, the treaties that Hittite kings made with their vassals usually had six parts: preamble, historical prologue, stipulations, deposit and periodic reading, gods as witnesses, and curses and blessings. Killing an animal when a treaty was made could show what would happen to the one who broke it. When the Assyrian king Aššur-nerari made a treaty with Mati'-ilu, a spring lamb was used, and the treaty says that if Mati'-ilu breaks it, his head will be cut off like the head of the lamb.
 
-20 世纪以来，学者注意到西奈之约和这种条约形式很相似：十诫以“我是耶和华你的神，曾将你从埃及地为奴之家领出来”开头（出 20:2），先回顾神做过的事，再列出条款；申命记 28 章列出祝福和咒诅。大英百科说，形式上的相似无法否认，但由此得出的历史结论仍有争论，学界没有共识。<br>
-Since the twentieth century scholars have noticed how closely the Sinai covenant resembles this treaty form: the Ten Commandments open with “I am Yahweh your God, who brought you out of the land of Egypt” (Exodus 20:2), recalling what God has done before setting out the terms; Deuteronomy 28 lists blessings and curses. Britannica says the formal similarity cannot be denied, but the historical conclusions drawn from it remain disputed, with no scholarly consensus.
+1955 年，学者门登霍尔（G. E. Mendenhall）提出，西奈之约的形式和赫梯条约相似。他的看法说服了很多学者。相似的地方有两处：十诫以“我是耶和华你的神，曾将你从埃及地为奴之家领出来”开头（出 20:2），先回顾神做过的事，再列出条款；申命记 28 章列出祝福和咒诅。也有学者不同意。他们说，亚述在公元前 9 至 7 世纪的条约同样可以拿来比较，出埃及记 20 章只有条约形式的一部分，西奈之约可能到公元前 7 世纪才写成条约的形式。卢卡斯（Ernest Lucas）在 1982 年的文章中支持较早的年代，理由是历史回顾常见于较早的条约，在亚述条约里却很少见。<br>
+In 1955 the scholar G. E. Mendenhall argued that the Sinai covenant is similar in form to the Hittite treaties, and he persuaded many scholars. The similarities can be seen in two places: the Ten Commandments open with “I am Yahweh your God, who brought you out of the land of Egypt” (Exodus 20:2), recalling what God has done before setting out the terms; Deuteronomy 28 lists blessings and curses. Other scholars disagree. They say that Assyrian treaties of the ninth to seventh centuries BC make an equally good comparison, that Exodus 20 has only part of the treaty form, and that the Sinai covenant may not have been put in treaty form until the seventh century BC. In a 1982 article Ernest Lucas supports the earlier date, because a historical prologue is typical of the earlier treaties and very rare in the Assyrian ones.
 
 ## 单方的应许，还是双方的义务 | One-sided promise or mutual obligation?
 
@@ -105,8 +113,8 @@ All orthodox Christian traditions agree that every covenant is finally fulfilled
 
 - **圣约神学（Covenant Theology，常见于改革宗、长老会等传统）**：强调人堕落之后，神只有一个恩典之约（Covenant of Grace）。旧约各约和新约是这同一个恩典之约在不同历史阶段的施行。<br>
   **Covenant Theology (common in Reformed and Presbyterian traditions)**: Stresses that after the fall God has one Covenant of Grace. The Old Testament covenants and the New Covenant are the same Covenant of Grace administered in different periods of history.
-  圣约神学内部对洗礼也有分歧：长老会认为神的约包括信徒的儿女，因此为婴儿施洗；1689 年的《伦敦浸信会信条》也采用圣约神学的框架，但只为信主的人施洗。<br>
-  Covenant theologians also differ on baptism: Presbyterians baptise infants on the ground that God's covenant includes believers' children, while the 1689 London Baptist Confession uses a covenant-theology framework but baptises believers only.
+  圣约神学内部对洗礼也有分歧：长老会认为神的约包括信徒的儿女，因此为婴儿施洗；浸信会传统里也有圣约神学家，例如 1689 年《伦敦浸信会信条》所代表的传统，他们只为信主的人施洗。<br>
+  Covenant theologians also differ on baptism: Presbyterians baptise infants on the ground that God's covenant includes believers' children, while there are also covenant theologians in the Baptist tradition, such as that of the 1689 London Baptist Confession, who baptise believers only.
 - **时代论（Dispensationalism）**：强调以色列和教会的分别，认为神给亚伯拉罕的后裔关于土地和国家的应许，将来还要按字面在以色列民族身上应验。<br>
   **Dispensationalism**: Stresses the distinction between Israel and the church, holding that God's promises of land and nationhood to Abraham's descendants will yet be fulfilled literally for the nation of Israel.
 - **渐进圣约主义（Progressive Covenantalism）**：真特立（Peter Gentry）和威伦（Stephen Wellum）在 2012 年出版的《借着圣约的国度》中提出这个名称，作为前两者之间的“中间道路”。他们认为每个圣约都推进神的救赎应许，最后在新约里成全；所有圣约都含有双方的条件，人一再失败，所以神必须亲自成全，最终在基督里成全。他们也认为，旧约的土地应许预表基督对全地的掌权。<br>

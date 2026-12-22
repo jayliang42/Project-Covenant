@@ -39,7 +39,7 @@ check:
       - { zh: "惟独父知道", en: "Only the Father" }
       - { zh: "子和天使都知道", en: "The Son and the angels" }
     answer: 1
-    explain: { zh: "耶稣说：“但那日子，那时辰，没有人知道，连天上的使者也不知道，子也不知道，惟独父知道”（太 24:36；可 13:32）。所以用数字推算末日日期的做法，在教会历史中一再落空。", en: "Jesus said only the Father knows that day and hour; neither the angels of heaven nor the Son know it (Matthew 24:36; Mark 13:32). Attempts to calculate the end from numbers have repeatedly failed in church history." }
+    explain: { zh: "耶稣说：“但那日子，那时辰，没有人知道，连天上的使者也不知道，子也不知道，惟独父知道”（太 24:36；可 13:32）。所以我们不必用数字推算末日的日期。", en: "Jesus said only the Father knows that day and hour; neither the angels of heaven nor the Son know it (Matthew 24:36; Mark 13:32). So we need not use numbers to calculate the date of the end." }
 sources:
   - label: { zh: "爱任纽《驳异端》卷 5 第 30 章（英译，New Advent）", en: "Irenaeus, Against Heresies 5.30 (English translation, New Advent)" }
     url: "https://www.newadvent.org/fathers/0103530.htm"
@@ -57,7 +57,7 @@ sources:
 ## 十二：神的子民 | Twelve: God's people
 
 以色列有“十二支派”（创 49:28），耶稣拣选了十二个使徒。新耶路撒冷“有十二个门……门上又写着以色列十二个支派的名字”，“城墙有十二根基，根基上有羔羊十二使徒的名字”（启 21:12、14）。启示录里受印的有“十四万四千”（启 7:4），常被看作十二乘十二再乘一千。<br>
-Israel had “twelve tribes” (Genesis 49:28), and Jesus chose twelve apostles. The New Jerusalem has “twelve gates ... which are the names of the twelve tribes of the children of Israel,” and “The wall of the city had twelve foundations, and on them twelve names of the twelve Apostles of the Lamb” (Revelation 21:12, 14). In Revelation those sealed number “one hundred forty-four thousand” (Revelation 7:4), often understood as twelve times twelve times a thousand.
+Israel had “twelve tribes” (Genesis 49:28), and Jesus chose twelve apostles. The New Jerusalem has “twelve gates,” with “names written on them, which are the names of the twelve tribes of the children of Israel,” and “The wall of the city had twelve foundations, and on them twelve names of the twelve Apostles of the Lamb” (Revelation 21:12, 14). In Revelation those sealed number “one hundred forty-four thousand” (Revelation 7:4), often understood as twelve times twelve times a thousand.
 
 ## 四十：一段完整的时期 | Forty: a full period
 
@@ -92,8 +92,8 @@ Revelation 20 says the saints “lived and reigned with Christ for a thousand ye
   **See how Scripture itself uses them**: symbolic meaning should come from the context and from how the Bible uses a number elsewhere, not from our own additions.
 - **学者也常说“可能”**：有些数字的意思，学者自己也只说“可能”或“或许”。<br>
   **Scholars often say “perhaps”**: for some numbers, scholars themselves speak only of what may be meant.
-- **不要推算末日的日期**：耶稣说：“那日子，那时辰，没有人知道，连天上的使者也不知道，子也不知道，惟独父知道”（太 24:36）。<br>
-  **Do not calculate the date of the end**: Jesus said, “no one knows of that day and hour” except the Father (Matthew 24:36).
+- **不要推算末日的日期**：耶稣说：“那日子，那时辰，没有人知道，连天上的使者也不知道，子也不知道，惟独父知道”（太 24:36；可 13:32）。<br>
+  **Do not calculate the date of the end**: Jesus said, “no one knows of that day and hour, not even the angels of heaven, but my Father only” (Matthew 24:36). Mark 13:32 also says that the Son does not know it.
 
 诗篇说：“求你指教我们怎样数算自己的日子，好叫我们得着智慧的心”（诗 90:12）。读数字最重要的用处，也许就是学会珍惜神给我们的日子。<br>
 A psalm says, “So teach us to count our days, that we may gain a heart of wisdom” (Psalm 90:12). Perhaps the best use of numbers is learning to treasure the days God gives us.

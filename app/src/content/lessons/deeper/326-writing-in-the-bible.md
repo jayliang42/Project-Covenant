@@ -39,7 +39,7 @@ check:
       - { zh: "写字的笔和墨", en: "Pens and ink" }
       - { zh: "他在哥林多的工具", en: "His tools from Corinth" }
     answer: 0
-    explain: { zh: "保罗在监里写信给提摩太说：“我在特罗亚留于加布的那件外衣，你来的时候可以带来；那些书也要带来，更要紧的是那些皮卷”（提后 4:13）。在生命最后的日子，他仍然想要读书。", en: "From prison Paul wrote, “Bring the cloak that I left at Troas with Carpus when you come, and the books, especially the parchments” (2 Timothy 4:13). In his last days he still wanted to read." }
+    explain: { zh: "保罗在监里写信给提摩太说：“我在特罗亚留于加布的那件外衣，你来的时候可以带来；那些书也要带来，更要紧的是那些皮卷”（提后 4:13）。经文没有说他要用这些书卷做什么。", en: "From prison Paul wrote, “Bring the cloak that I left at Troas with Carpus when you come, and the books, especially the parchments” (2 Timothy 4:13). The text does not say what he wanted them for." }
 ---
 
 ## 刻在石版上 | Engraved on stone

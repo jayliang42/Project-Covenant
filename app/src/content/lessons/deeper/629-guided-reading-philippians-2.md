@@ -62,17 +62,17 @@ A letter differs from a story: it argues step by step. In a letter, watch the li
 
 ## 第一步：观察 | Step 1: Observe
 
-请写下：第 1 节以什么词开头？第 1 节里有几个“若有”？第 2–4 节保罗吩咐了哪几件事？第 5 节以后讲的是谁？第 6–8 节和第 9–11 节各往哪个方向走？<br>
-Write down: what word begins verse 1? How many times does “if any” occur in verse 1? What does Paul ask for in verses 2–4? From verse 5 on, whom is he talking about? Which direction do verses 6–8 move, and which direction verses 9–11?
+请写下：第 1 节开头哪个连接词承接上文？第 1 节里有几个“有什么”？第 2–4 节保罗吩咐了哪几件事？第 5 节以后讲的是谁？第 6–8 节和第 9–11 节各往哪个方向走？<br>
+Write down: which linking word near the start of verse 1 points back? How many things does verse 1 introduce with “if”? What does Paul ask for in verses 2–4? From verse 5 on, whom is he talking about? Which direction do verses 6–8 move, and which direction verses 9–11?
 
 <details class="guided-answer">
 <summary><span data-lang="zh" class="bi-zh">参考答案</span><span data-lang="en" lang="en" class="bi-en">Suggested answer</span></summary>
 
 第 1 节以“所以”开头，接的是上一章的末了。1:27 说，你们行事为人要与基督的福音相称，同有一个心志，站立得稳。第 2 章接着讲这个“同有一个心志”。<br>
-Verse 1 begins with “therefore,” which picks up the end of the previous chapter. 1:27 says to live in a way worthy of the Good News of Christ, standing firm in one spirit. Chapter 2 goes on with this “one spirit.”
+Verse 1 opens with “If therefore,” and “therefore” picks up the end of the previous chapter. 1:27 says to live in a way worthy of the Good News of Christ, standing firm in one spirit. Chapter 2 goes on with this “one spirit.”
 
-第 1 节有四个“若有”：在基督里的劝勉，爱心的安慰，圣灵的交通，慈悲怜悯。第 2–4 节的吩咐是：意念相同，爱心相同；不结党，不贪图虚浮的荣耀；存心谦卑，看别人比自己强；不单顾自己的事。<br>
-Verse 1 has four “if any”: exhortation in Christ, consolation of love, fellowship of the Spirit, tender mercies and compassion. Verses 2–4 ask for the same mind and the same love; no rivalry and no conceit; humility, counting others better than oneself; not looking only to one’s own things.
+第 1 节有四个“有什么”，都接着开头的“若”：在基督里的劝勉，爱心的安慰，圣灵的交通，慈悲怜悯。第 2–4 节的吩咐是：意念相同，爱心相同；不结党，不贪图虚浮的荣耀；存心谦卑，看别人比自己强；不单顾自己的事。<br>
+Verse 1 introduces four things with “if”: exhortation in Christ, consolation of love, fellowship of the Spirit, tender mercies and compassion. Verses 2–4 ask for the same mind and the same love; no rivalry and no conceit; humility, counting others better than oneself; not looking only to one’s own things.
 
 第 5 节以后讲的是基督耶稣。第 6–8 节一路往下：本有神的形像，虚己，取了奴仆的形像，成为人的样式，卑微，顺服以至于死，死在十字架上。第 9 节的“所以”以后一路往上：神将他升为至高，赐他超乎万名之上的名，万膝跪拜，万口称他为主。<br>
 From verse 5 the subject is Christ Jesus. Verses 6–8 go steadily down: in the form of God, emptied himself, took the form of a servant, made in human likeness, humbled himself, obedient to death, the death of the cross. After “therefore” in verse 9 everything goes up: God exalted him, gave him the name above every name, every knee bows, every tongue confesses him as Lord.

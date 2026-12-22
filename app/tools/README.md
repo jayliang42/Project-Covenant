@@ -67,8 +67,30 @@ python3 app/tools/review_packet.py grade --packets DIR
 `make` writes one packet per lesson: the passage, the lesson, and the quiz with its options shuffled and no key. The key and the explanations go in a second file that the reviewer opens after answering. `grade` compares the reviewer's answers with the key and lists its findings. It exits with 1 when a key is disputed, an error is filed, or a lesson has no findings file.<br>
 `make` 给每一课写一份材料：经文、课文，以及选项打乱、不带答案的测验。答案和解释放在另一个文件里，审的 agent 做完题再打开。`grade` 把它的答案和标准答案对照，并列出它记录的问题。有答案对不上、有 error 级的问题，或者某一课没有交记录文件时，退出码是 1。
 
+Give each `make` a new folder. It stops when the folder already holds a `key.json`, because a second set would drop the first one from grading. `review_bench.py make` stops in the same way.<br>
+每次 `make` 都用一个新文件夹。文件夹里已经有 `key.json` 时它会停下来，因为第二批材料会让第一批不再被批改。`review_bench.py make` 也会这样停下来。
+
 A lesson that lists sources gets a note that the reviewer may open those sources, and only those. A chapter-reading lesson gets its whole chapter when `.sources/` is present. Without it the packet holds only the cited verses.<br>
 列了来源的课，材料里会注明审的 agent 可以打开这些来源，而且只能打开这些。有 `.sources/` 时，逐章读经的课会带上整章经文。没有的话，材料里只有课文引用的经节。
+
+The same script makes packets for the glossary, one packet per group:<br>
+同一个脚本也能给词汇表生成材料，每组词一份：
+
+```bash
+python3 app/tools/review_packet.py groups
+python3 app/tools/review_packet.py make --out DIR --glossary terms-0
+python3 app/tools/review_packet.py make --out DIR --glossary all --changed origin/main
+python3 app/tools/review_packet.py grade --packets DIR
+```
+
+`groups` lists the id of each group, its number of entries, and how many of them have an entry in `words.yaml`. Repeat `--glossary` to take several groups, or write `all`. With `--changed`, the packets hold only the entries whose glossary text or word card has changed since the branch left that ref. Changes that are not committed yet are included. A group whose only change is its heading or introduction still gets a packet, with 0 entries. One line names the entries that were deleted.<br>
+`groups` 列出每组的 id、条目数，以及其中有多少条在 `words.yaml` 里有内容。要取几组，就重复写 `--glossary`，也可以写 `all`。加上 `--changed`，材料里只有从分支离开那个 ref 以后，词汇表文字或词语卡改过的条目。还没有提交的改动也算在内。只改了标题或说明的一组词，也会有一份材料，里面有 0 个条目。被删掉的条目会用一行印出来。
+
+A packet shows each entry in both languages, the verses it names with their text, the pages it links to, and its word card. It has no quiz, so there is no second file. The reviewer lists the entries it has read under `reviewed`, and `grade` reports a missing entry as `INVALID`. In the last line of `grade`, one group counts as one lesson.<br>
+材料里有每个条目的中英文、它列出的经节和经文、它链接到的页面，以及它的词语卡。材料没有测验，所以没有第二个文件。审的 agent 把读过的条目列在 `reviewed` 里，缺了条目，`grade` 会报告 `INVALID`。`grade` 的最后一行里，一组词算作一课。
+
+The lock does not hold every verse the glossary names. Run `fetch_sources.py` first to get them all. Without it, `make` prints the number of verses without text, and the packet names them.<br>
+锁文件没有收录词汇表列出的每一节经文。先运行 `fetch_sources.py`，就能得到全部经文。没有运行的话，`make` 会印出有多少节没有文字，材料里也会写明是哪几节。
 
 ```bash
 python3 app/tools/review_bench.py make --out DIR --planted FILE

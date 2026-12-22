@@ -1,7 +1,7 @@
 ---
 title:
-  zh: "读马太福音 13 章：撒种的比喻和天国的七个比喻"
-  en: "Reading Matthew 13: the parable of the sower and seven parables of the kingdom"
+  zh: "读马太福音 13 章：撒种的比喻和天国的另外六个比喻"
+  en: "Reading Matthew 13: the parable of the sower and six more parables of the kingdom"
 summary:
   zh: "耶稣用七个比喻讲天国：道撒在不同的心里，结果不同；好的和坏的一同长到收割；天国起初很小，却值得人舍弃一切去得。他的家乡人厌弃他。"
   en: "Jesus tells seven parables of the kingdom: the word falls on different hearts with different results; good and bad grow together until the harvest; the kingdom begins small and is worth giving up everything to gain. His own town rejects him."
@@ -35,7 +35,7 @@ study:
     - { zh: "天国对你来说值得“变卖一切”吗？你最难放下的是什么？", en: "Is the Kingdom worth selling everything for you? What is hardest to let go?" }
 hard:
   q: { zh: "13 节说耶稣用比喻，“是因他们看也看不见，听也听不见，也不明白”；11 节又说天国的奥秘“不叫他们知道”。耶稣是故意让人不明白吗？", en: "Verse 13 says Jesus speaks in parables “because seeing they don’t see, and hearing, they don’t hear,” and verse 11 says it is not given to them to know the mysteries of the Kingdom. Did Jesus deliberately obscure his meaning?" }
-  a: { zh: "耶稣引以赛亚书 6:9-10，说明这些人“油蒙了心……眼睛闭着”（15 节）：问题先在他们不愿意听。比喻对愿意的人是打开的门，门徒来问，耶稣就解释给他们（18 节）；对拒绝的人，比喻成了审判，他们听了也不明白。所以比喻既是邀请，也是筛选。第 9 节“有耳可听的，就应当听”是对每个人的邀请。", en: "Jesus quotes Isaiah 6:9-10, saying their hearts have grown dull and they have closed their eyes (verse 15): the problem starts with unwillingness to hear. To the willing, parables are an open door; when the disciples ask, Jesus explains (verse 18). To those who refuse, parables become judgment: they hear without understanding. So parables both invite and sift. Verse 9, “He who has ears to hear, let him hear,” is an invitation to everyone." }
+  a: { zh: "耶稣引以赛亚书 6:9-10，说明这些人“油蒙了心……眼睛闭着”（15 节）：问题先在他们不愿意听。比喻对愿意的人是打开的门，门徒来问，耶稣就解释给他们（18 节）；对拒绝的人，比喻成了审判，他们听了也不明白。第 11 节也说，明白天国的奥秘是神所赐的。神的赐予和人的拒绝怎样相关，基督教各传统的看法不同。所以比喻既是邀请，也是筛选。第 9 节“有耳可听的，就应当听”是对每个人的邀请。", en: "Jesus quotes Isaiah 6:9-10, saying their hearts have grown dull and they have closed their eyes (verse 15): the problem starts with unwillingness to hear. To the willing, parables are an open door; when the disciples ask, Jesus explains (verse 18). To those who refuse, parables become judgment: they hear without understanding. Verse 11 also says that knowing the mysteries of the Kingdom is given by God. Christian traditions differ on how God's giving and people's refusal relate. So parables both invite and sift. Verse 9, “He who has ears to hear, let him hear,” is an invitation to everyone." }
 check:
   - type: match
     q: { zh: "把撒种比喻里的四种地和耶稣的解释配起来。", en: "Match the four soils of the parable with Jesus' explanation." }

@@ -50,14 +50,18 @@ sources:
     url: "https://cojs.org/Mishnah_Yadayim_3-5-_The_Debate_Over_the_Biblical_Canon/"
     kind: primary
     supports: { zh: "拉比阿基巴说所有圣卷都是圣的，雅歌是至圣的", en: "Rabbi Akiva: all the Writings are holy, but the Song of Songs is the holy of holies" }
+  - label: { zh: "“五小卷”（Encyclopaedia Judaica，Jewish Virtual Library）", en: "“The Five Scrolls” (Encyclopaedia Judaica, Jewish Virtual Library)" }
+    url: "https://www.jewishvirtuallibrary.org/scrolls-the-five"
+    kind: reference
+    supports: { zh: "雅歌在逾越节期间诵读", en: "The Song of Songs is read during Passover" }
   - label: { zh: "雅歌（维基百科）", en: "Song of Songs (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Song_of_Songs"
 ---
 
 ## 一组爱情诗 | A collection of love poems
 
-雅歌的第一句是：“所罗门的歌，是歌中的雅歌”（歌 1:1）。“歌中的雅歌”是希伯来文表示“最好的歌”的说法。传统上认为作者是所罗门，学者提醒，这个标题不能像现代的作者署名那样严格理解；书的成书年代，学者的估计从主前 10 世纪到 2 世纪都有，语言看起来比较晚。<br>
-The Song opens, “The Song of songs, which is Solomon's” (Song of Songs 1:1). “Song of songs” is a Hebrew way of saying “the finest song.” Tradition credits Solomon as author, though scholars caution that the heading cannot be read as strictly as a modern author's byline; estimates of its date range from the tenth to the second century BC, and its language suggests a late date.
+雅歌的第一句是：“所罗门的歌，是歌中的雅歌”（歌 1:1）。“歌中的雅歌”是希伯来文表示“最好的歌”的说法。传统上认为作者是所罗门，学者提醒，这个标题不能像现代的作者署名那样严格理解；书的成书年代，学者的估计从主前 10 世纪到 2 世纪都有，语言看起来比较晚。许多犹太人在逾越节期间诵读雅歌。<br>
+The Song opens, “The Song of songs, which is Solomon's” (Song of Songs 1:1). “Song of songs” is a Hebrew way of saying “the finest song.” Tradition credits Solomon as author, though scholars caution that the heading cannot be read as strictly as a modern author's byline; estimates of its date range from the tenth to the second century BC, and its language suggests a late date. Many Jews read the Song during Passover.
 
 全书是一男一女互相倾诉爱慕的诗：“他带我入筵宴所，以爱为旗在我以上”（歌 2:4）；“良人属我，我也属他”（歌 2:16）。诗里有很多花园、葡萄园、羚羊、百合花这样的图像。它没有讲律法，也没有讲先知的信息，对神和人之间的关系几乎没有直接的话。<br>
 The book is made up of poems in which a man and a woman express their love for each other: “He brought me to the banquet hall. His banner over me is love” (Song of Songs 2:4); “My beloved is mine, and I am his” (Song of Songs 2:16). The poems are full of images of gardens, vineyards, gazelles, and lilies. They contain no law or prophetic message and say almost nothing directly about the relationship between God and humanity.
@@ -75,8 +79,8 @@ Many Christians keep both readings: first reading it as poetry about human love,
 
 ## 雅歌对今天的提醒 | What the Song says to us today
 
-**爱有它的时候。** 诗中三次嘱咐：“不要惊动、不要叫醒我所亲爱的，等他自己情愿”（歌 2:7，另见 3:5；8:4）。很多读者把它理解为：不要过早、勉强地挑起爱情。<br>
-**Love has its time.** Three times the poems say, “that you not stir up, nor awaken love, until it so desires” (Song of Songs 2:7; also 3:5; 8:4). Many readers take this to mean that love should not be stirred up too early or by force.
+**爱有它的时候。** 诗中三次嘱咐：“不要惊动、不要叫醒我所亲爱的，等他自己情愿”（歌 2:7，另见 3:5；8:4）。和合本的注说，这句也可以译作“不要激动爱情，等它自发”。很多读者把它理解为：不要过早、勉强地挑起爱情。<br>
+**Love has its time.** Three times the poems say, “that you not stir up, nor awaken love, until it so desires” (Song of Songs 2:7; also 3:5; 8:4). The Chinese Union Version speaks of not waking “my beloved,” and its note gives “love” as another reading. Many readers take this to mean that love should not be stirred up too early or by force.
 
 **爱是坚定的。** 全书接近结尾的地方说：“求你将我放在你心上如印记……因为爱情如死之坚强……爱情，众水不能息灭，大水也不能淹没”（歌 8:6-7）。8:6 最后一句有一个词，和合本译作“耶和华的烈焰”；有些译本把它译成“极猛烈的火焰”。<br>
 **Love is steadfast.** Near the end the Song says, “Set me as a seal on your heart ... for love is strong as death ... Many waters can't quench love, neither can floods drown it” (Song of Songs 8:6-7). The last phrase of 8:6 contains a word that the Chinese Union Version and the WEB render as “the flame of Yahweh”; some translations render it as “a mighty flame.”

@@ -28,23 +28,23 @@ scripture:
       zh: "迦勒底人自高自大，心不正直；惟义人因信得生。"
       en: "Behold, his soul is puffed up. It is not upright in him, but the righteous will live by his faith."
 reflect:
-  - { zh: "昆兰群体离开耶路撒冷，在旷野等候神。耶稣却进入城市和人群。这两种做法给你什么思考？", en: "The Qumran community left Jerusalem to wait for God in the wilderness, while Jesus went into towns and crowds. What does that contrast make you think about?" }
+  - { zh: "昆兰群体和其他以色列人分开，在旷野等候神。耶稣却进入城市和人群。这两种做法给你什么思考？", en: "The Qumran community separated from other Israelites to wait for God in the wilderness, while Jesus went into towns and crowds. What does that contrast make you think about?" }
   - { zh: "一千多年前的抄本和今天的圣经基本一致。这对你读圣经有什么帮助？", en: "Manuscripts more than a thousand years older agree in substance with our Bible today. How does that help you as you read?" }
 check:
-  - q: { zh: "昆兰附近 11 个山洞出土的古卷，大部分是什么时候抄写的？", en: "When were most of the scrolls from the eleven caves near Qumran copied?" }
+  - q: { zh: "昆兰附近 11 个山洞出土的古卷，是什么时候抄写的？", en: "When were the scrolls from the eleven caves near Qumran copied?" }
     options:
-      - { zh: "主前 3 世纪到主前 1 世纪", en: "3rd to 1st century BC" }
+      - { zh: "主前 3 世纪到主后 1 世纪", en: "3rd century BC to 1st century AD" }
       - { zh: "主后 2 世纪到主后 4 世纪", en: "2nd to 4th century AD" }
       - { zh: "主前 6 世纪到主前 4 世纪", en: "6th to 4th century BC" }
     answer: 0
-    explain: { zh: "大英百科说，昆兰的古卷几乎都抄写于主前 3 世纪到主前 1 世纪；整个犹大旷野出土的古卷，时间跨度大约从主前 3 世纪到主后 2 世纪。", en: "Britannica says the Qumran scrolls date almost entirely from the third to the first century BC; scrolls from all sites in the Judaean wilderness span roughly the third century BC to the second century AD." }
+    explain: { zh: "以色列文物局的死海古卷数字图书馆说，昆兰古卷的年代从主前 3 世纪到主后 1 世纪，都在主后 70 年圣殿被毁以前。", en: "The Israel Antiquities Authority's digital library dates the Qumran scrolls from the third century BC to the first century AD, before the temple was destroyed in AD 70." }
   - q: { zh: "关于昆兰群体是谁，下面哪一项比较准确？", en: "Which statement about the identity of the Qumran community is more accurate?" }
     options:
-      - { zh: "多数学者认为属于耶路撒冷早期的基督徒", en: "Most link them to early Jerusalem Christians" }
-      - { zh: "多数学者认为属于昆兰的群体，可能是艾赛尼派", en: "Most link them to a Qumran group, possibly Essenes" }
-      - { zh: "多数学者认为属于圣殿里的撒都该祭司", en: "Most link them to Sadducean temple priests" }
+      - { zh: "许多学者认为他们是耶路撒冷早期的基督徒", en: "Many scholars link them to early Jerusalem Christians" }
+      - { zh: "许多学者认为和艾赛尼派有关，但仍有争论", en: "Many scholars link them to the Essenes, though this is debated" }
+      - { zh: "许多学者认为他们是在圣殿里供职的祭司", en: "Many scholars link them to priests then serving in the temple" }
     answer: 1
-    explain: { zh: "古卷里没有提到耶稣或基督徒。它们帮助我们了解耶稣时代以前和同时代的犹太人在想什么。", en: "The scrolls do not mention Jesus or Christians. They help us understand what Jews before and during Jesus' time were thinking." }
+    explain: { zh: "许多学者认为这个群体和艾赛尼派有关，也有学者不同意。群体的著作批评当时的圣殿，又说他们因为圣殿礼仪上的分歧和别人分开，这和在圣殿里供职的祭司不合。古卷里也没有提到耶稣或基督徒。它们帮助我们了解耶稣时代以前和同时代的犹太人在想什么。", en: "Many scholars link the community with the Essenes, and others disagree. Its writings criticize the temple of the time and speak of separating over its ritual, which does not fit priests then serving there. The scrolls also do not mention Jesus or Christians. They help us understand what Jews before and during Jesus' time were thinking." }
 further:
   - label: { zh: "两约之间至四福音：第二圣殿与罗马背景", en: "Between the Testaments and the Gospels: Second Temple and Roman background" }
     path: Bible_Timeline/两约之间至四福音_第二圣殿与罗马背景.md
@@ -54,14 +54,24 @@ sources:
     url: "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication"
     kind: reference
     supports: { zh: "1947 年一个年轻的贝都因牧人发现古卷，此后九年在附近另外十个山洞也有发现", en: "A young Bedouin shepherd found the scrolls in 1947, and ten other nearby caves yielded finds over the next nine years" }
-  - label: { zh: "死海古卷（大英百科）", en: "Dead Sea Scrolls (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Dead-Sea-Scrolls"
+  - label: { zh: "“简介”（以色列文物局 Leon Levy 死海古卷数字图书馆）", en: "“Introduction” (Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library)" }
+    url: "https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction"
+    kind: reference
+    supports: { zh: "昆兰古卷的年代从主前 3 世纪到主后 1 世纪；除以斯帖记外，每卷书都有抄本；许多学者仍认为古卷和艾赛尼派有关", en: "The Qumran scrolls date from the third century BC to the first century AD; every book except Esther is represented; many scholars still link the scrolls with the Essenes" }
+  - label: { zh: "“昆兰群体”（美国国会图书馆死海古卷展览）", en: "“The Qumran Community” (Library of Congress, Scrolls from the Dead Sea exhibition)" }
+    url: "https://www.loc.gov/exhibits/scrolls/late.html"
+    kind: reference
+    supports: { zh: "许多学者认为艾赛尼群体在昆兰抄写或收藏古卷，也有人不同意；群体过严格的集体生活，因圣殿礼仪等律法问题上的分歧和其他以色列人分开", en: "Many scholars believe an Essene community copied or collected the scrolls at Qumran, and others dispute this; the community had strict communal rules and separated over laws about the temple and its ritual" }
+  - label: { zh: "“注释”（Pesher，《犹太百科全书》，Encyclopedia.com）", en: "“Pesher” (Encyclopaedia Judaica, on Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pesher"
+    kind: reference
+    supports: { zh: "群体批评当时的圣殿；《哈巴谷书》的注释提到“公义的教师”，他的身份仍不清楚", en: "The community criticized the temple of its time; the commentary on Habakkuk mentions the “Teacher of Righteousness,” whose identity remains unknown" }
 ---
 
 ## 山洞里的古卷 | Scrolls in the caves
 
-1947 年，一个牧童在死海西北岸昆兰（Qumran）附近的山洞里发现了几卷古代的经卷。此后十几年里，考古学家和当地人在昆兰附近一共 11 个山洞里找到了数百份抄本的残片。大英百科说，昆兰的古卷几乎都是主前 3 世纪到主前 1 世纪抄写的。<br>
-In 1947 a shepherd boy found several ancient scrolls in a cave near Qumran, on the northwestern shore of the Dead Sea. Over the following years archaeologists and local people found fragments of hundreds of manuscripts in eleven caves near Qumran. According to Britannica, the Qumran scrolls were copied almost entirely between the third and first centuries BC.
+1947 年，一个牧童在死海西北岸昆兰（Qumran）附近的山洞里发现了几卷古代的经卷。此后九年里，考古学家和当地人在附近另外十个山洞里也找到了古卷。这 11 个山洞一共出土了数百份抄本，大多是残片。以色列文物局的死海古卷数字图书馆说，昆兰古卷的年代从主前 3 世纪到主后 1 世纪。<br>
+In 1947 a shepherd boy found several ancient scrolls in a cave near Qumran, on the northwestern shore of the Dead Sea. Over the next nine years archaeologists and local people found scrolls in ten other caves nearby. The eleven caves yielded hundreds of manuscripts, most of them in fragments. The Israel Antiquities Authority's digital library dates the Qumran scrolls from the third century BC to the first century AD.
 
 ## 古卷里有什么 | What the scrolls contain
 
@@ -74,8 +84,8 @@ In 1947 a shepherd boy found several ancient scrolls in a cave near Qumran, on t
 
 ## 他们是谁 | Who they were
 
-大英百科说，多数学者认为昆兰是拥有这些古卷的群体居住的地方；有人认为这是艾赛尼派的图书馆，但这一点并没有定论。从他们的著作看，这个群体认为耶路撒冷圣殿的祭司已经败坏，于是离开城市，在旷野过严格的群体生活，等候神在末日施行审判和拯救。他们称自己的领袖为“公义的教师”。<br>
-According to Britannica, most scholars think Qumran was home to the community that owned the scrolls; some believe it was an Essene library, though this is not settled. Their writings show a community that believed the Jerusalem temple priesthood had become corrupt, and so withdrew from the city to live a strict communal life in the wilderness, awaiting God's final judgment and salvation. They called their leader the “Teacher of Righteousness.”
+许多学者认为，一个艾赛尼派的群体在昆兰抄写或收藏了这些古卷。也有学者不同意，有人认为昆兰遗址和古卷没有多少关系。古卷里有一部分是某个群体自己的著作。从这些著作看，他们过严格的集体生活，相信末日快要到了。他们批评当时的圣殿，又因为在圣殿礼仪等律法问题上有分歧，和其他以色列人分开。《哈巴谷书》的注释提到一位“公义的教师”，他是谁还没有定论。<br>
+Many scholars think an Essene community copied or collected the scrolls at Qumran. Others disagree, and some think the Qumran site had little to do with the scrolls. Some of the scrolls are the writings of a particular community. These writings show people who lived a strict communal life and believed the last days were near. They criticized the temple of their time, and they separated from other Israelites over laws about the temple and its ritual. The commentary on Habakkuk mentions a “Teacher of Righteousness,” and who he was has not been settled.
 
 ## 和新约有什么关系 | How they relate to the New Testament
 
@@ -89,8 +99,8 @@ The scrolls mention neither Jesus nor Christians. But they help us understand th
 - **“光明之子”和“黑暗之子”**：古卷常用光明和黑暗的对比，这和约翰福音、约翰书信的用语有相似的地方。<br>
   **“Sons of light” and “sons of darkness”**: The scrolls often contrast light and darkness, language with similarities to John's Gospel and letters.
 
-也有人说施洗约翰或耶稣曾经是昆兰群体的成员。这种说法没有直接的证据，大多数学者也不接受。<br>
-Some have claimed that John the Baptist or Jesus belonged to the Qumran community. There is no direct evidence for this, and most scholars do not accept it.
+也有人说施洗约翰或耶稣曾经是昆兰群体的成员。这种说法没有直接的证据。<br>
+Some have claimed that John the Baptist or Jesus belonged to the Qumran community. There is no direct evidence for this.
 
 ## 为什么重要 | Why it matters
 

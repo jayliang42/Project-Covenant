@@ -15,7 +15,7 @@ sources:
   - label: { zh: "“税”条目（《国际标准圣经百科》1915，Bible Study Tools）", en: "“Tax; Taxing” (International Standard Bible Encyclopedia, 1915, Bible Study Tools)" }
     url: "https://www.biblestudytools.com/dictionary/tax-taxing/"
     kind: reference
-    supports: { zh: "关税和通行税承包给出价最高的人；新约里的税吏多在上司之下，被同胞看不起", en: "Customs and tolls were farmed out to the highest bidders; New Testament tax collectors were mostly subordinates, despised by their countrymen" }
+    supports: { zh: "皇帝时代直接税由官员征收，关税和通行税承包给出价最高的人；新约里的税吏多在上司之下，被同胞看不起", en: "Under the emperors officials collected direct taxes, while customs and tolls were farmed out to the highest bidders; New Testament tax collectors were mostly subordinates, despised by their countrymen" }
   - label: { zh: "维基百科：Publican（英文）", en: "Wikipedia: Publican" }
     url: "https://en.wikipedia.org/wiki/Publican"
 scripture:
@@ -46,16 +46,16 @@ check:
       - { zh: "说他自己也私下收税", en: "They said he collected taxes himself" }
       - { zh: "说他是罗马派来的人", en: "They said Rome had sent him" }
     answer: 0
-    explain: { zh: "耶稣说，人子来了也吃也喝，人又说他是贪食好酒的人，是税吏和罪人的朋友（太 11:19）。批评者用这句话嘲笑他，福音书却把它当作对耶稣的真实描写。", en: "Jesus said the Son of Man came eating and drinking, and they called him a glutton and a drunkard, a friend of tax collectors and sinners (Matthew 11:19). Critics meant it as mockery; the Gospels present it as a true portrait." }
+    explain: { zh: "耶稣说，人子来了也吃也喝，人又说他是贪食好酒的人，是税吏和罪人的朋友（太 11:19）。批评者说这些话是要嘲笑他。不过福音书确实记载，他和税吏、罪人来往，与他们同桌吃饭。", en: "Jesus said the Son of Man came eating and drinking, and they called him a glutton and a drunkard, a friend of tax collectors and sinners (Matthew 11:19). Critics meant this as mockery. The Gospels do show him befriending tax collectors and sinners and eating with them." }
 ---
 
 ## 罗马时代的包税 | Tax farming in Roman times
 
-在罗马，行省收税的权利每隔几年就公开拍卖，出价高的人取得收税权。承包的人要先保证上缴的数目，收得比出价多的部分就归自己；他们的风险是收到的税不够出价。这种做法常被批评为过度贪婪。<br>
-In Rome the right to collect taxes in a province was auctioned every few years, and the highest bidder won it. The contractor guaranteed the amount to be paid, and kept whatever he collected beyond it; his risk was collecting less than he had bid. The practice was widely criticised for excessive greed.
+在罗马，行省收税的权利每隔几年就公开拍卖，出价高的人取得收税权。承包的人要先保证上缴的数目，收得比出价多的部分就归自己；他们的风险是收到的税不够出价。这种做法常被批评为过度贪婪。到了皇帝时代，直接税由官员征收，承包出去的是关税和通行税。<br>
+In Rome the right to collect taxes in a province was auctioned every few years, and the highest bidder won it. The contractor guaranteed the amount to be paid, and kept whatever he collected beyond it; his risk was collecting less than he had bid. The practice was widely criticised for excessive greed. Under the emperors, officials collected the direct taxes, and it was customs and tolls that were farmed out.
 
-福音书里的税吏，像撒该，都是犹太人，耶稣称撒该“也是亚伯拉罕的子孙”（路 19:9）。他们在当地收税，有机会多收，所以常被同胞看不起。施洗约翰对来受洗的税吏说：“除了例定的数目，不要多取”（路 3:13），可见多收是常见的问题。<br>
-The tax collectors in the Gospels, like Zacchaeus, were Jews; Jesus called Zacchaeus “a son of Abraham” (Luke 19:9). They collected taxes locally and had room to take more than was due, so their own people often despised them. John the Baptist told tax collectors who came to be baptized, “Collect no more than that which is appointed to you” (Luke 3:13), which suggests overcharging was a common problem.
+撒该是犹太人，耶稣称他“也是亚伯拉罕的子孙”（路 19:9）。像他这样的税吏在当地收税，有机会多收，所以常被同胞看不起。施洗约翰对来受洗的税吏说：“除了例定的数目，不要多取”（路 3:13），可见多收是常见的问题。<br>
+Zacchaeus was a Jew; Jesus called him “a son of Abraham” (Luke 19:9). Tax collectors like him collected taxes locally and had room to take more than was due, so their own people often despised them. John the Baptist told tax collectors who came to be baptized, “Collect no more than that which is appointed to you” (Luke 3:13), which suggests overcharging was a common problem.
 
 福音书常把“税吏和罪人”并列（太 9:10-11；路 15:1），有时也说“税吏和娼妓”（太 21:31）。耶稣讲教会管教时，也用“外邦人和税吏”来比喻被排在群体外的人（太 18:17）。<br>
 The Gospels often pair “tax collectors and sinners” (Matthew 9:10-11; Luke 15:1), and sometimes “the tax collectors and the prostitutes” (Matthew 21:31). Speaking of church discipline, Jesus also used “a Gentile or a tax collector” for someone treated as outside the community (Matthew 18:17).

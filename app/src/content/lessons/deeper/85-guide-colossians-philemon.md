@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：歌罗西书和腓利门书"
   en: "Book guide: Colossians and Philemon"
 summary:
-  zh: "歌罗西书高举基督是不能看见之神的像，提醒不要被别的理学掳去；腓利门书为逃走的奴仆求情。两封信的背景和主题。"
-  en: "Colossians exalts Christ as the image of the invisible God and warns against captivating philosophies; Philemon appeals for a runaway slave. Their setting and themes."
+  zh: "歌罗西书高举基督是不能看见之神的像，提醒不要被别的理学掳去；腓利门书为离开主人的奴仆阿尼西谋求情。两封信的背景和主题。"
+  en: "Colossians exalts Christ as the image of the invisible God and warns against captivating philosophies; Philemon appeals for Onesimus, a slave who had left his master. Their setting and themes."
 unit: guides-nt
 order: 12
 minutes: 9
@@ -33,7 +33,7 @@ reflect:
 check:
   - q: { zh: "腓利门书里，保罗为谁求情？", en: "In Philemon, for whom does Paul plead?" }
     options:
-      - { zh: "逃离腓利门、后来信主的奴隶阿尼西谋", en: "Onesimus, a slave who left Philemon and came to faith" }
+      - { zh: "离开腓利门、后来信主的奴隶阿尼西谋", en: "Onesimus, a slave who left Philemon and came to faith" }
       - { zh: "当时被关在歌罗西监里的同工以巴弗", en: "Epaphras, the co-worker then imprisoned in Colossae" }
       - { zh: "在腓利门家里聚会的亚基布", en: "Archippus, who met with the church in Philemon’s house" }
     answer: 0
@@ -47,7 +47,7 @@ check:
     explain: { zh: "在 109 位学者中，56 位认为是保罗所写，17 位认为不是，36 位不确定。", en: "Of 109 scholars, 56 favoured Pauline authorship, 17 rejected it, and 36 were uncertain." }
 sources:
   - label: { zh: "Philip La G. Du Toit，“比较有争议和无争议书信中的保罗基督论”，《Verbum et Ecclesia》2026", en: "Philip La G. Du Toit, “Comparing Pauline Christology in the Disputed and Undisputed Letters,” Verbum et Ecclesia, 2026" }
-    url: "https://www.scielo.org.za/pdf/vee/v47n1/31.pdf"
+    url: "https://verbumetecclesia.org.za/index.php/ve/article/view/3871/9619"
     kind: reference
     supports: { zh: "多数学者认为歌罗西书 1:15–20 引用了一首赞美诗或认信，可能经过改写", en: "Most scholars see Colossians 1:15–20 as quoting a hymn or confession, probably adapted" }
   - label: { zh: "歌罗西书（维基百科）", en: "Epistle to the Colossians (Wikipedia)" }
@@ -83,8 +83,8 @@ Paul asks Philemon to receive Onesimus “no longer as a slave, but more than a 
 
 ## 作者和年代 | Author and date
 
-腓利门书一般公认是保罗写的。歌罗西书的作者有争议：有人认为是保罗的跟随者后来写的，理由之一是信中有四十八个词在保罗其他书信里没有出现；支持保罗所写的人指出，篇幅差不多的加拉太书也有三十五个这样的词。2011 年英国新约学会的一次调查中，109 位学者里，56 位认为是保罗所写，17 位认为不是，36 位不确定。如果是保罗写的，大约在 60 年代他坐监的时候，和腓利门书、以弗所书差不多同时。<br>
-Philemon is generally accepted as Paul's. The authorship of Colossians is debated: some think a follower of Paul wrote it later, noting for example that 48 of its words appear nowhere else in Paul's letters; defenders point out that Galatians, of similar length, has 35 such words. In a 2011 survey at the British New Testament Conference, of 109 scholars, 56 favoured Pauline authorship, 17 rejected it, and 36 were uncertain. If Paul wrote it, it dates from his imprisonment in the 60s, around the same time as Philemon and Ephesians.
+腓利门书一般公认是保罗写的。歌罗西书的作者有争议：有人认为是保罗的跟随者后来写的，理由之一是信中有四十八个词在保罗其他书信里没有出现；支持保罗所写的人指出，篇幅差不多的加拉太书也有三十五个这样的词。2011 年英国新约学会的一次调查中，109 位学者里，56 位认为是保罗所写，17 位认为不是，36 位不确定。如果是保罗写的，常见的看法是写于 60 年代他在罗马坐监的时候，也有学者认为写于凯撒利亚或以弗所；写作时间和腓利门书、以弗所书差不多同时。<br>
+Philemon is generally accepted as Paul's. The authorship of Colossians is debated: some think a follower of Paul wrote it later, noting for example that 48 of its words appear nowhere else in Paul's letters; defenders point out that Galatians, of similar length, has 35 such words. In a 2011 survey at the British New Testament Conference, of 109 scholars, 56 favoured Pauline authorship, 17 rejected it, and 36 were uncertain. If Paul wrote it, a common view dates it to his imprisonment in Rome in the 60s, though other scholars suggest it was written from Caesarea or Ephesus; it would come from around the same time as Philemon and Ephesians.
 
 读的时候，可以先读腓利门书，再读歌罗西书 3:11 和 4:9，想一想阿尼西谋带着这两封信回到歌罗西时的心情。<br>
 As you read, try reading Philemon first, then Colossians 3:11 and 4:9, and imagine how Onesimus felt carrying these two letters back to Colossae.

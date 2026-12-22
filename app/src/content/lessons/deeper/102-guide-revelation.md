@@ -44,14 +44,28 @@ check:
       - { zh: "考古已经证明它只能指老底嘉的水管", en: "Archaeology has proven it can only refer to Laodicea's water pipes" }
       - { zh: "它的意思是神喜欢冷淡的信徒", en: "It means God likes indifferent believers" }
     answer: 0
-    explain: { zh: "传统的读法看重热心；后来流行的读法联系到当地的供水；2025 年也有学者根据新的考古调查提出浴场文化的解释。", en: "The traditional reading focuses on zeal; a later, popular reading links it to the local water supply; and in 2025 a scholar drew on new archaeological surveys to propose a reading based on bathhouse culture." }
+    explain: { zh: "传统的读法看重热心；后来流行的读法联系到当地的供水；2025 年有学者认为新的考古发现不支持供水的读法，改从罗马浴场来解释。", en: "The traditional reading focuses on zeal; a later, popular reading links it to the local water supply; and in 2025 a scholar argued that new archaeological findings do not support the water-supply reading and proposed one based on the Roman bathhouse." }
 sources:
   - label: { zh: "亚细亚七教会（维基百科）", en: "Seven churches of Asia (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Seven_churches_of_Asia"
   - label: { zh: "老底嘉教会（维基百科）", en: "Laodicean Church (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Laodicean_Church"
-  - label: { zh: "威尔逊：《不冷也不热，却是温的：重新思考启示录 3:15-16 的温度比喻》（Tyndale Bulletin，2025）", en: "Mark Wilson, “Neither Cold nor Hot but Lukewarm: Rethinking the Temperature Metaphor in Revelation 3:15-16” (Tyndale Bulletin, 2025)" }
-    url: "https://www.tyndalebulletin.org/article/132253-neither-cold-nor-hot-but-lukewarm-rethinking-the-temperature-metaphor-in-revelation-3-15-16.pdf"
+  - label: { zh: "Sarah Yeomans，“古代别迦摩”（圣经考古学会，Bible History Daily）", en: "Sarah Yeomans, “Ancient Pergamon” (Biblical Archaeology Society, Bible History Daily)" }
+    url: "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/ancient-pergamon-2/"
+    kind: reference
+    supports: { zh: "有学者认为“撒但座位”指别迦摩的大祭坛", en: "Some scholars take “Satan's throne” to be the Great Altar of Pergamon" }
+  - label: { zh: "W. M. Ramsay，《致亚细亚七教会的书信》（1904），第 22 章（CCEL）", en: "W. M. Ramsay, The Letters to the Seven Churches of Asia (1904), chapter 22 (CCEL)" }
+    url: "https://www.ccel.org/ccel/ramsay/letters.xxiv.html"
+    kind: reference
+    supports: { zh: "Ramsay 把“撒但座位”联系到别迦摩的皇帝崇拜和奥古斯都庙", en: "Ramsay links “Satan's throne” to emperor worship and the temple of Augustus at Pergamum" }
+  - label: { zh: "威尔逊：《老底嘉人喝的是温水吗？》（Lycus，2023）", en: "Mark Wilson, “Did the Laodiceans Drink Lukewarm Water? A Hydrological Inquiry into the Temperature Metaphor of Revelation 3:15–16” (Lycus, 2023)" }
+    url: "https://dergipark.org.tr/en/pub/lycus/article/1381310"
+    kind: reference
+    supports: { zh: "希拉波立和歌罗西的供水系统与老底嘉相似；温度的比喻和老底嘉的供水无关（全文 PDF 第 81–84 页）", en: "Hierapolis and Colossae had water systems similar to Laodicea’s; the metaphor cannot be tied to Laodicea’s water (full PDF, pp. 81–84)" }
+  - label: { zh: "威尔逊：《不冷也不热，却是温的：重新思考启示录 3:15-16 的温度比喻》（Tyndale Bulletin，2025），图书馆目录页和摘要", en: "Mark Wilson, “Neither Cold nor Hot but Lukewarm: Rethinking the Temperature Metaphor in Revelation 3:15–16” (Tyndale Bulletin, 2025), library record with abstract" }
+    url: "https://library.kab.ac.ug/Record/doaj-art-6e21b619c88a4e9ea9aa8026c8758944/Description"
+    kind: reference
+    supports: { zh: "摘要：供水的读法已经站不住；这个比喻反映在罗马浴场洗浴的经验", en: "Abstract: the water-supply reading is no longer tenable; the metaphor reflects bathing in a Roman bathhouse" }
 ---
 
 ## 先读“怎样读启示录” | Start with “How to read Revelation”
@@ -105,11 +119,11 @@ Christ says to Laodicea, “I wish you were cold or hot. So, because you are luk
 **传统的读法**把“热”看作热心，把“冷”看作不好的状态，意思是基督责备他们不冷不热、没有热心。<br>
 **The traditional reading** takes “hot” as zeal and treats “cold” as a negative state, so Christ is rebuking their half-heartedness and lack of zeal.
 
-**后来流行的一种读法**联系到当地的水：附近的希拉波立有温泉，歌罗西有清凉的泉水，热水和冷水都有用处；老底嘉的水从几公里外用水道引来，到城里已经是温的，还含有很多石灰质。照这个读法，“冷”和“热”都是好的，问题在于老底嘉的信徒像温水一样没有用处。<br>
-**A more recent and popular reading** links the image to the local water: nearby Hierapolis had hot springs and Colossae had cool, pure water, and both hot and cold water are useful; Laodicea's water came by aqueduct from several kilometres away, arriving lukewarm and full of calcium deposits. On this reading, both “cold” and “hot” are good, and the problem is that the Laodicean believers were as useless as lukewarm water.
+**后来流行的一种读法**联系到当地的水：附近的希拉波立有温泉，歌罗西有清凉的泉水，热水和冷水都有用处；持这种读法的人说，老底嘉的水从几公里外用水道引来，到城里已经是温的，还含有很多石灰质。照这个读法，“冷”和“热”都是好的，问题在于老底嘉的信徒像温水一样没有用处。<br>
+**A more recent and popular reading** links the image to the local water: nearby Hierapolis had hot springs and Colossae had cool, pure water, and both hot and cold water are useful; those who hold this reading say that Laodicea's water, brought by aqueduct from several kilometres away, arrived lukewarm and full of calcium deposits. On this reading, both “cold” and “hot” are good, and the problem is that the Laodicean believers were as useless as lukewarm water.
 
-**近年也有学者提出质疑。** 2025 年，威尔逊（Mark Wilson）在 *Tyndale Bulletin* 发表文章，指出新的考古调查显示，希拉波立和歌罗西的供水系统其实和老底嘉差不多，所以他认为应当放弃从供水来解释这个比喻；他主张从罗马浴场的文化来理解，浴场和奢侈、放纵的生活连在一起。<br>
-**Some scholars have recently raised doubts.** In 2025 Mark Wilson argued in *Tyndale Bulletin* that recent archaeological surveys show Hierapolis and Colossae had water systems much like Laodicea's, so he concludes that the water-supply reading should be abandoned; he proposes reading the image against Roman bathhouse culture, which was associated with luxury and indulgence.
+**近年也有学者提出质疑。** 2023 年，威尔逊（Mark Wilson）发表文章，指出近年的考古发掘和调查显示，希拉波立和歌罗西的供水系统和老底嘉差不多，老底嘉的水温全年也有变化，所以他认为这个比喻和老底嘉的供水无关。2025 年，他在 *Tyndale Bulletin* 又提出，这个比喻反映的是人在罗马浴场洗浴的经验。<br>
+**Some scholars have recently raised doubts.** In 2023 Mark Wilson argued that recent excavations and surveys show Hierapolis and Colossae had water systems much like Laodicea's, and that the temperature of Laodicea's water varied through the year, so he concludes that the image has nothing to do with Laodicea's water supply. In 2025 he proposed in *Tyndale Bulletin* that it reflects the experience of bathing in a Roman bathhouse.
 
 城市的背景也帮助我们读这封信的其他部分。老底嘉是金融中心，以黑羊毛出名，城里有一所医学校，古代地理学家斯特拉波提到过它，当地也出产一种眼药。主后 60 年老底嘉遭遇大地震，城里的人没有接受罗马的帮助，自己出钱重建。对照起来，基督劝他们向他买“火炼的金子”“白衣”和“眼药”（启 3:18），这些话就更有分量了。<br>
 The city's background helps with other parts of the letter too. Laodicea was a financial centre, known for its black wool, and had a medical school mentioned by the ancient geographer Strabo; the area was also known for an eye salve. When a major earthquake struck in AD 60, the citizens declined Roman help and rebuilt at their own expense. Against this background, Christ's counsel to buy from him “gold refined by fire,” “white garments,” and “eye salve” (Revelation 3:18) carries more weight.
@@ -119,8 +133,8 @@ The letter ends with an often-quoted line: “Behold, I stand at the door and kn
 
 ## 全书的结尾 | How the book ends
 
-启示录以一个祷告结束：“证明这事的说：是了，我必快来！阿们！主耶稣啊，我愿你来！”（启 22:20）。书里有很多难解的象征，但读完全书，读者会记得两件事：坐在宝座上的是神，被杀的羔羊已经得胜。<br>
-Revelation ends with a prayer: “He who testifies these things says, ‘Yes, I come quickly.’ Amen! Yes, come, Lord Jesus” (Revelation 22:20). The book has many symbols that are hard to interpret, yet by the end readers will remember two things: God is the one seated on the throne, and the Lamb who was slain has already won.
+启示录快结束的时候有一个祷告：“证明这事的说：是了，我必快来！阿们！主耶稣啊，我愿你来！”（启 22:20）。书里有很多难解的象征，但读完全书，读者会记得两件事：坐在宝座上的是神，被杀的羔羊已经得胜。<br>
+Near its end, Revelation has a prayer: “He who testifies these things says, ‘Yes, I come quickly.’ Amen! Yes, come, Lord Jesus” (Revelation 22:20). The book has many symbols that are hard to interpret, yet by the end readers will remember two things: God is the one seated on the throne, and the Lamb who was slain has already won.
 
 ## 读启示录的建议 | Suggestions for reading
 

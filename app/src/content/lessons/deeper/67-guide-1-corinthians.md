@@ -37,31 +37,33 @@ check:
       - { zh: "它按高低说明了各样属灵恩赐的次序", en: "It ranks the spiritual gifts from highest to lowest" }
       - { zh: "它记下了保罗领受又传下的福音要点", en: "It records the gospel Paul received and passed on" }
     answer: 2
-    explain: { zh: "这封信约写于主后 53 或 54 年，所以这段话说明，复活的见证在耶稣死后二十多年以内已经被当作早已传下来的内容。", en: "The letter was written around AD 53 or 54, so this passage shows that the resurrection testimony was already being handed on as received tradition within about twenty-odd years of Jesus' death." }
+    explain: { zh: "这封信约写于主后 53–55 年，所以这段话说明，复活的见证在耶稣死后二十多年以内已经被当作早已传下来的内容。", en: "The letter was written around AD 53–55, so this passage shows that the resurrection testimony was already being handed on as received tradition within about twenty-odd years of Jesus' death." }
   - q: { zh: "关于祭偶像之物，保罗的原则是什么？", en: "What is Paul's principle on food offered to idols?" }
     options:
       - { zh: "基督徒一律不可吃任何市场的肉", en: "Christians must never eat market meat" }
       - { zh: "偶像算不得什么，但不要绊倒软弱的人", en: "Idols are nothing, but don't trip up the weak" }
       - { zh: "什么都可以吃，不必考虑别人", en: "Eat anything without regard for others" }
     answer: 1
-    explain: { zh: "这个原则后来常被用在其他“可行可不行”的事上，例如喝酒、过节的习俗。", en: "This principle has often been applied to other matters of conscience, such as drinking or festival customs." }
+    explain: { zh: "保罗说“偶像在世上算不得什么”（林前 8:4），但信徒的自由不可成为软弱人的绊脚石（林前 8:9）。这个原则后来常被用在其他“可行可不行”的事上，例如喝酒、过节的习俗。", en: "Paul says that “no idol is anything in the world” (1 Corinthians 8:4), but believers' liberty must not become a stumbling block to the weak (1 Corinthians 8:9). This principle has often been applied to other matters of conscience, such as drinking or festival customs." }
 further:
   - label: { zh: "使徒行传与保罗书信：旅程年代与城市史料对照", en: "Acts and Paul: Journeys, Chronology, and Urban Evidence" }
     path: Bible_Timeline/使徒行传与保罗书信_旅程年代与城市史料对照.md
     why: { zh: "了解保罗在哥林多和以弗所的时间。", en: "See when Paul was in Corinth and Ephesus." }
 sources:
-  - label: { zh: "“哥林多前书：导论与大纲”（Bible.org）", en: "“I Corinthians: Introduction and Outline” (Bible.org)" }
-    url: "https://bible.org/article/i-corinthians-introduction-and-outline"
+  - label: { zh: "Richard Heard《新约导论》（1950）第 18 章：保罗和他的书信", en: "Richard Heard, An Introduction to the New Testament (1950), chapter 18: Paul and His Epistles" }
+    url: "https://www.religion-online.org/book-chapter/chapter-18-paul-and-his-epistles/"
     kind: reference
-    supports: { zh: "保罗约在主后 53 年从以弗所写这封信", en: "Paul wrote the letter from Ephesus in about AD 53" }
-  - label: { zh: "圣经文学：哥林多前书（大英百科）", en: "Biblical literature: The First Letter of Paul to the Corinthians (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/biblical-literature/The-First-Letter-of-Paul-to-the-Corinthians"
+    supports: { zh: "保罗是作者，这一点没有受到严重质疑；一般认为信写于以弗所一带，约在主后 53–55 年", en: "Paul's authorship has not been seriously challenged; the letter is generally held to come from the neighbourhood of Ephesus, about AD 53–55" }
+  - label: { zh: "Robert M. Grant《新约历史导论》（1963）第 13 章：保罗书信", en: "Robert M. Grant, A Historical Introduction to the New Testament (1963), chapter 13: The Pauline Epistles" }
+    url: "https://www.religion-online.org/book-chapter/chapter-13-the-pauline-epistles/"
+    kind: reference
+    supports: { zh: "哥林多前书在主后 52–55 年之间从以弗所写成", en: "1 Corinthians was written from Ephesus between AD 52 and 55" }
 ---
 
 ## 背景 | Background
 
-哥林多是罗马帝国希腊地区的大商业城市。保罗在第二次旅行时建立了这间教会，信徒多数是外邦人。大英百科说，这封信大约在主后 53 或 54 年从以弗所写成。保罗从“革来氏家里的人”那里听说教会分党纷争（林前 1:11），哥林多人也写信问他一些问题（林前 7:1）。这是新约里少数几封作者没有争议的书信之一。<br>
-Corinth was a major commercial city in Roman Greece. Paul founded the church there on his second journey, and most believers were Gentiles. Britannica says the letter was written from Ephesus around AD 53 or 54. Paul had heard from “those who are from Chloe's household” that the church was divided (1 Corinthians 1:11), and the Corinthians had written to ask him questions (1 Corinthians 7:1). Its authorship by Paul is not disputed.
+哥林多是罗马帝国希腊地区的大商业城市。保罗在第二次旅行时建立了这间教会，信徒多数是外邦人。保罗写信时在以弗所（林前 16:8），学者一般把时间定在主后 53–55 年左右。保罗从“革来氏家里的人”那里听说教会分党纷争（林前 1:11），哥林多人也写信问他一些问题（林前 7:1）。学者普遍接受这封信是保罗写的。<br>
+Corinth was a major commercial city in Roman Greece. Paul founded the church there on his second journey, and most believers were Gentiles. Paul was in Ephesus when he wrote (1 Corinthians 16:8), and scholars generally date the letter to about AD 53–55. Paul had heard from “those who are from Chloe's household” that the church was divided (1 Corinthians 1:11), and the Corinthians had written to ask him questions (1 Corinthians 7:1). Scholars generally accept that Paul wrote it.
 
 ## 结构：一个一个问题 | Structure: one problem at a time
 
@@ -82,8 +84,8 @@ Corinth was a major commercial city in Roman Greece. Paul founded the church the
 
 ## 最早的福音摘要之一 | One of the earliest summaries of the gospel
 
-保罗说：“我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了，并且显给矶法看，然后显给十二使徒看”（林前 15:3-5）。“领受”和“传给”是当时传递教导的用语。这封信写于主后 50 年代中期，可见这段内容在更早的时候已经在教会里传开。“耶稣真的复活了吗”一课讨论过这段经文。<br>
-Paul writes, “I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve” (1 Corinthians 15:3-5). “Received” and “delivered” were terms for passing on teaching. Since the letter dates from the mid-50s, this content was already circulating in the church earlier still. The lesson on whether Jesus really rose discusses this passage.
+保罗说：“我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了，并且显给矶法看，然后显给十二使徒看”（林前 15:3-5）。保罗讲圣餐的时候也说到自己“领受”又“传给”他们（林前 11:23），可见他是在传递自己领受的教导。这封信写于主后 50 年代中期，可见这段内容在更早的时候已经在教会里传开。“耶稣真的复活了吗”一课讨论过这段经文。<br>
+Paul writes, “I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve” (1 Corinthians 15:3-5). Paul also says that he “received” and “delivered” when he writes about the Lord's Supper (1 Corinthians 11:23), so he is passing on teaching he had received. Since the letter dates from the mid-50s, this content was already circulating in the church earlier still. The lesson on whether Jesus really rose discusses this passage.
 
 ## 几处各方理解不同的经文 | Passages read differently
 

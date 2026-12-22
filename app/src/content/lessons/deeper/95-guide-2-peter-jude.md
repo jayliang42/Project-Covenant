@@ -28,7 +28,7 @@ scripture:
       zh: "那能保守你们不失脚、叫你们无瑕无疵、欢欢喜喜站在他荣耀之前的我们的救主─独一的神，"
       en: "Now to him who is able to keep them from stumbling, and to present you faultless before the presence of his glory in great joy,"
 reflect:
-  - { zh: "彼得说，主还没有来，是因为他“宽容你们，不愿有一人沉沦”。你怎样看待神的“等候”？", en: "Peter says the Lord has not yet come because he is “patient with us, not wishing that anyone should perish.” How do you see God's waiting?" }
+  - { zh: "彼得后书说，主还没有来，是因为他“宽容你们，不愿有一人沉沦”。你怎样看待神的“等候”？", en: "2 Peter says the Lord has not yet come because he is “patient with us, not wishing that anyone should perish.” How do you see God's waiting?" }
   - { zh: "犹大书结尾说神“能保守你们不失脚”。在什么事上你最需要这样的保守？", en: "Jude ends by saying God “is able to keep them from stumbling.” Where do you most need that keeping?" }
 check:
   - q: { zh: "犹大书 14-15 节引用了哪一卷书？", en: "Which book does Jude 14-15 quote?" }
@@ -44,12 +44,12 @@ check:
       - { zh: "说它们比旧约的经书更重要", en: "As more important than the Old Testament Scriptures" }
       - { zh: "和别的经书放在一起，算作经书", en: "Alongside “the other Scriptures”" }
     answer: 2
-    explain: { zh: "这是新约里少有的、一卷书把另一部新约著作称为经书的地方。彼得也说，保罗信中“有些难明白的”。", en: "This is one of the rare places where one New Testament book calls another New Testament writing Scripture. Peter also admits that Paul's letters contain “some things that are hard to understand.”" }
+    explain: { zh: "这是新约里少有的、一卷书把另一部新约著作称为经书的地方。彼得后书也说，保罗信中“有些难明白的”。", en: "This is one of the rare places where one New Testament book calls another New Testament writing Scripture. The letter also says that Paul's letters contain “some things that are hard to understand.”" }
 sources:
   - label: { zh: "优西比乌《教会史》3.25：公认的和有争议的书卷（CCEL）", en: "Eusebius, Church History 3.25: accepted and disputed books (CCEL)" }
     url: "https://ccel.org/ccel/schaff/npnf201.iii.viii.xxv.html"
     kind: primary
-    supports: { zh: "优西比乌把彼得后书和犹大书列在有争议、但许多人接受的书卷里", en: "Eusebius lists 2 Peter and Jude among the disputed books recognized by many" }
+    supports: { zh: "优西比乌把彼得后书和犹大书列在有争议、但许多人承认的书卷里", en: "Eusebius lists 2 Peter and Jude among the disputed books recognized by many" }
   - label: { zh: "彼得后书（维基百科）", en: "Second Epistle of Peter (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter"
   - label: { zh: "犹大书（维基百科）", en: "Epistle of Jude (Wikipedia)" }
@@ -71,13 +71,13 @@ Jude 4-18 and 2 Peter 2 share much nearly identical wording. Because Jude is muc
 
 ## 犹大书引用《以诺书》 | Jude quotes the Book of Enoch
 
-犹大书说：“亚当的七世孙以诺，曾预言这些人说：看哪，主带着他的千万圣者降临”（犹 14）。这句话出自《以诺一书》1:9，那是一部旧约以外的犹太著作。第 9 节天使长米迦勒“为摩西的尸首与魔鬼争辩”，早期的俄利根等人认为出自《摩西升天记》，可是现存的抄本里找不到这一段。耶柔米说，当时有许多人因为这个引用而不接受犹大书。引用一本书里的一句话，不等于认为那整本书都是圣经；保罗在雅典也引用过希腊诗人的话（徒 17:28）。<br>
-Jude says, “Enoch, the seventh from Adam, prophesied, saying, ‘Behold, the Lord came with ten thousands of his holy ones’” (Jude 14). This comes from 1 Enoch 1:9, a Jewish work outside the Old Testament. Verse 9, where the archangel Michael disputes with the devil “about the body of Moses,” was traced by Origen and others to the Assumption of Moses, though no surviving copy contains the story. Jerome said many in his day rejected Jude because of this quotation. Quoting a sentence from a book does not mean treating the whole book as Scripture; Paul also quoted Greek poets in Athens (Acts 17:28).
+犹大书说：“亚当的七世孙以诺，曾预言这些人说：看哪，主带着他的千万圣者降临”（犹 14）。这句话出自《以诺一书》1:9，那是一部犹太著作，多数教会不把它列入旧约，埃塞俄比亚正教会则列入。第 9 节天使长米迦勒“为摩西的尸首与魔鬼争辩”，早期的俄利根等人认为出自《摩西升天记》，可是现存的抄本里找不到这一段。耶柔米说，当时有许多人因为犹大书引用《以诺书》而不接受它。引用一本书里的一句话，不等于认为那整本书都是圣经；保罗在雅典也引用过希腊诗人的话（徒 17:28）。不过犹大说以诺“预言”，所以许多解经家认为犹大把这段话看作预言。<br>
+Jude says, “Enoch, the seventh from Adam, prophesied, saying, ‘Behold, the Lord came with ten thousands of his holy ones’” (Jude 14). This comes from 1 Enoch 1:9, a Jewish work that most churches do not include in the Old Testament, though the Ethiopian Orthodox Church does. Verse 9, where the archangel Michael disputes with the devil “about the body of Moses,” was traced by Origen and others to the Assumption of Moses, though no surviving copy contains the story. Jerome said many in his day rejected Jude because it quotes the Book of Enoch. Quoting a sentence from a book does not mean treating the whole book as Scripture; Paul also quoted Greek poets in Athens (Acts 17:28). Jude does say that Enoch “prophesied,” so many commentators think he regarded these words as prophecy.
 
 ## 作者和正典的讨论 | Authorship and canon
 
-两卷书在早期教会里都属于“有争议的书卷”。3 世纪初俄利根提到对犹大书的疑问；4 世纪初优西比乌把彼得后书和犹大书都列在有争议的书里，不过他也说，大多数人仍然接受它们。到 4 世纪末，两卷书都被正式列入正典。<br>
-Both books were among the “disputed books” in the early church. In the early third century Origen noted doubts about Jude; in the early fourth century Eusebius listed both 2 Peter and Jude among the disputed books, though he noted that most people still accepted them. By the late fourth century both were formally included in the canon.
+两卷书在早期教会里都属于“有争议的书卷”。3 世纪初俄利根提到对犹大书的疑问；4 世纪初优西比乌把彼得后书和犹大书都列在有争议的书里，不过他也说，许多人承认它们。到 4 世纪末，两卷书都被正式列入正典。<br>
+Both books were among the “disputed books” in the early church. In the early third century Origen noted doubts about Jude; in the early fourth century Eusebius listed both 2 Peter and Jude among the disputed books, though he noted that many recognized them. By the late fourth century both were formally included in the canon.
 
 今天，多数批判学者认为彼得后书是后人借彼得的名写的，年代从主后 1 世纪末到 2 世纪不等；也有少数学者认为是彼得所写。犹大书的作者，有人认为是耶稣的兄弟犹大，有人认为是别人借他的名写的。<br>
 Today most critical scholars think 2 Peter was written by a later follower in Peter's name, dated from the late first to the second century; a minority hold that Peter wrote it. As for Jude, some think the author was Jude the brother of Jesus, others that someone wrote in his name.

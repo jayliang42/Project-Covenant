@@ -46,17 +46,23 @@ check:
     answer: 1
     explain: { zh: "见约翰福音 10:11-13。耶稣又说：“我认识我的羊，我的羊也认识我”（约 10:14）。", en: "See John 10:11-13. Jesus also says, “I know my own, and I'm known by my own” (John 10:14)." }
 sources:
-  - label: { zh: "汉谟拉比法典（约翰斯英译，Online Library of Liberty）", en: "The Code of Hammurabi (Johns translation, Online Library of Liberty)" }
-    url: "https://oll.libertyfund.org/pages/1750-the-code-of-hammurabi-johns-translation"
+  - label: { zh: "汉谟拉比法典（King 英译，耶鲁大学 Avalon Project）", en: "The Code of Hammurabi (L. W. King translation, Avalon Project, Yale)" }
+    url: "https://avalon.law.yale.edu/ancient/hamcode.asp"
+    kind: primary
+    supports: { zh: "结语里“众大神呼召了我，我是带来拯救的牧人”", en: "The epilogue: “The great gods have called me, I am the salvation-bearing shepherd”" }
+  - label: { zh: "Ahmet Selim Baysal：古代近东作为神、君王和先知称号的“牧人”（2022，土耳其文，有英文摘要）", en: "Ahmet Selim Baysal, “Shepherd” as the Title of God, King, and Prophet in Ancient Near Asia (2022, in Turkish with an English abstract)" }
+    url: "https://dergipark.org.tr/tr/download/article-file/2561863"
+    kind: reference
+    supports: { zh: "古代近东常用“牧人”称呼神和君王；汉谟拉比在法典前言里自称牧人", en: "“Shepherd” was often used of gods and kings in the ancient Near East; Hammurabi calls himself a shepherd in the prologue" }
 ---
 
 ## 古代的牧人和君王 | Shepherds and kings in the ancient world
 
-在古代近东，“牧人”常用来称呼君王。巴比伦王汉谟拉比在他的法典前言和结语里称自己是神所拣选的“牧人”，又说自己是“带来平安的牧人”。以色列的读者熟悉这个说法，但圣经首先把“牧人”这个称呼用在神身上。<br>
-In the ancient Near East, “shepherd” was a common title for a king. In the prologue and epilogue of his law code, the Babylonian king Hammurabi calls himself a shepherd chosen by the gods, and “the shepherd that gives peace.” Israel's readers knew this usage, yet the Bible applies the title “shepherd” first of all to God.
+在古代近东，“牧人”常用来称呼神明和君王。巴比伦王汉谟拉比在他的法典前言里称自己是众神所呼召的“牧人”，结语里说自己是“带来拯救的牧人”。旧约也用这个图画讲君王，又用它来讲耶和华。<br>
+In the ancient Near East, “shepherd” was a common title for gods and kings. In the prologue of his law code, the Babylonian king Hammurabi calls himself a shepherd called by the gods, and in the epilogue “the salvation-bearing shepherd.” The Old Testament also uses this picture for kings, and it uses it for Yahweh.
 
-以色列的先祖都是牧羊的人。雅各临终为约瑟祝福时，说神是“一生牧养我直到今日的神”（创 48:15）。<br>
-Israel's ancestors were herdsmen. When the dying Jacob blessed Joseph, he spoke of “the God who has fed me all my life long to this day” (Genesis 48:15).
+以色列的先祖都是牧羊的人。雅各临终为约瑟祝福时，说神是“一生牧养我直到今日的神”（创 48:15）。这里译作“牧养”的希伯来文动词，也有“牧放羊群”的意思。<br>
+Israel's ancestors were herdsmen. When the dying Jacob blessed Joseph, he spoke of “the God who has fed me all my life long to this day” (Genesis 48:15). The Hebrew verb translated “fed” also means “to shepherd.”
 
 ## 从放羊的少年到王 | From shepherd boy to king
 
@@ -84,13 +90,13 @@ God's answer has two parts. First, “I myself, even I, will search for my sheep
 福音书说，耶稣“看见许多的人，就怜悯他们；因为他们困苦流离，如同羊没有牧人一般”（太 9:36）。他讲失羊的比喻：牧人撇下九十九只，去找那失去的一只（路 15:4）。<br>
 The Gospels say that when Jesus “saw the multitudes, he was moved with compassion for them, because they were harassed and scattered, like sheep without a shepherd” (Matthew 9:36). He told the parable of the lost sheep: the shepherd leaves the ninety-nine and goes after the one that is lost (Luke 15:4).
 
-在约翰福音 10 章，耶稣说：“我是好牧人；好牧人为羊舍命”（约 10:11），又说：“我认识我的羊，我的羊也认识我”（约 10:14）。读过以西结书 34 章的人会听出，耶稣在说神应许要亲自做的事。被捕的那一夜，耶稣引用撒迦利亚书：“我要击打牧人，羊就分散了”（可 14:27；亚 13:7）。<br>
-In John 10 Jesus says, “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11), and “I know my own, and I'm known by my own” (John 10:14). Readers of Ezekiel 34 will hear Jesus claiming to do what God had promised to do himself. On the night of his arrest Jesus quoted Zechariah: “I will strike the shepherd, and the sheep will be scattered” (Mark 14:27; Zechariah 13:7).
+在约翰福音 10 章，耶稣说：“我是好牧人；好牧人为羊舍命”（约 10:11）。雇工看见狼来，就撇下羊逃走（约 10:12-13）。耶稣又说：“我认识我的羊，我的羊也认识我”（约 10:14）。读过以西结书 34 章的人会听出，耶稣在说神应许要亲自做的事。被捕的那一夜，耶稣引用撒迦利亚书：“我要击打牧人，羊就分散了”（可 14:27；亚 13:7）。<br>
+In John 10 Jesus says, “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11). A hired hand sees the wolf coming, leaves the sheep, and flees (John 10:12-13). Jesus also says, “I know my own, and I'm known by my own” (John 10:14). Readers of Ezekiel 34 will hear Jesus claiming to do what God had promised to do himself. On the night of his arrest Jesus quoted Zechariah: “I will strike the shepherd, and the sheep will be scattered” (Mark 14:27; Zechariah 13:7).
 
 ## 牧养神的群羊 | Shepherding God's flock
 
-复活的耶稣三次问彼得“你爱我吗”，然后对他说：“你牧养我的羊”（约 21:16）。保罗对以弗所的长老说，要“牧养神的教会，就是他用自己血所买来的”（徒 20:28）。彼得后来也劝长老：“务要牧养在你们中间神的群羊……不是出于勉强，乃是出于甘心”（彼前 5:2），因为“到了牧长显现的时候，你们必得那永不衰残的荣耀冠冕”（彼前 5:4）。<br>
-The risen Jesus asked Peter three times, “Do you love me?” and then told him, “Tend my sheep” (John 21:16). Paul told the Ephesian elders “to shepherd the assembly of the Lord and God which he purchased with his own blood” (Acts 20:28). Peter later urged elders, “Shepherd the flock of God which is among you ... not under compulsion, but voluntarily” (1 Peter 5:2), for “when the chief Shepherd is revealed, you will receive the crown of glory that doesn't fade away” (1 Peter 5:4).
+复活的耶稣三次问彼得“你爱我吗”，每次都把羊托付给他，其中一次说：“你牧养我的羊”（约 21:15-17）。保罗对以弗所的长老说，要“牧养神的教会，就是他用自己血所买来的”（徒 20:28）。彼得后来也劝长老：“务要牧养在你们中间神的群羊……不是出于勉强，乃是出于甘心”（彼前 5:2），因为“到了牧长显现的时候，你们必得那永不衰残的荣耀冠冕”（彼前 5:4）。<br>
+The risen Jesus asked Peter three times, “Do you love me?” and each time gave him charge of his sheep, once with the words “Tend my sheep” (John 21:15-17). Paul told the Ephesian elders “to shepherd the assembly of the Lord and God which he purchased with his own blood” (Acts 20:28). Peter later urged elders, “Shepherd the flock of God which is among you ... not under compulsion, but voluntarily” (1 Peter 5:2), for “when the chief Shepherd is revealed, you will receive the crown of glory that doesn't fade away” (1 Peter 5:4).
 
 中文的“牧师”和英文的 pastor 都来自这个图画。以弗所书 4:11 和合本译作“牧师和教师”，原文的“牧师”就是“牧人”。教会里的牧养，是在“大牧人”耶稣（来 13:20）底下照顾他的羊。<br>
 The Chinese word 牧师 and the English word “pastor” both come from this picture. In Ephesians 4:11, where the Union Version has “牧师和教师,” the original word for “pastors” is “shepherds.” Pastoral care in the church means looking after the sheep under Jesus, “the great shepherd of the sheep” (Hebrews 13:20).

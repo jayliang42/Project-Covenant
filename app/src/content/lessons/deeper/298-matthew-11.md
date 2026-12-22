@@ -28,10 +28,10 @@ study:
     - { zh: "耶稣怎样回答约翰的问题？他为什么没有直接说“是”？", en: "How does Jesus answer John's question? Why does he not answer yes directly?" }
     - { zh: "28–30 节耶稣邀请什么样的人？应许什么？", en: "Whom does Jesus invite in verses 28–30, and what does he promise?" }
   interpret:
-    - { zh: "约翰为什么会有这样的疑问？这对我们理解信心中的怀疑有什么帮助？", en: "Why might John have had this doubt? How does it help us understand doubt within faith?" }
+    - { zh: "约翰为什么会这样问？这对我们理解信心中的怀疑有什么帮助？", en: "Why might John have asked this? How does it help us understand doubt within faith?" }
     - { zh: "耶稣说他的轭是“容易的”，担子是“轻省的”（30 节）。负轭怎么会让人得安息？", en: "Jesus says his yoke is easy and his burden light (verse 30). How can taking a yoke bring rest?" }
   apply:
-    - { zh: "你有没有像约翰一样，因为处境和期待不同而怀疑？你可以把疑问带到耶稣面前吗？", en: "Have you, like John, doubted because circumstances differed from expectations? Could you bring your question to Jesus?" }
+    - { zh: "你有没有因为处境和期待不同而怀疑？你可以把疑问带到耶稣面前吗？", en: "Have you ever doubted because circumstances differed from expectations? Could you bring your question to Jesus?" }
     - { zh: "你现在背着什么重担？", en: "What heavy burden are you carrying now?" }
 hard:
   q: { zh: "约翰是先知中最大的，为什么在天国里最小的比他还大（11 节）？", en: "John is the greatest of the prophets, yet the least in the Kingdom is greater than he (verse 11). Why?" }
@@ -40,10 +40,10 @@ check:
   - q: { zh: "约翰问“那将要来的是你吗”，耶稣怎样回答？", en: "John asks, “Are you he who comes?” How does Jesus answer?" }
     options:
       - { zh: "叫人把他所做的事告诉约翰", en: "He has John told what he is doing" }
-      - { zh: "责备约翰竟然起了疑惑", en: "He rebukes John for doubting" }
+      - { zh: "责备约翰不该这样问", en: "He rebukes John for asking" }
       - { zh: "应许把约翰从监里救出来", en: "He promises to free John from prison" }
     answer: 0
-    explain: { zh: "耶稣列出的事正是以赛亚书说过的。他让约翰拿经上的话对照他所做的，自己下结论。", en: "The things Jesus lists are what Isaiah spoke of. He lets John set Scripture beside his works and draw the conclusion himself." }
+    explain: { zh: "耶稣列出的事大多是以赛亚书说过的。他让约翰拿经上的话对照他所做的，自己下结论。", en: "Most of the things Jesus lists are what Isaiah spoke of. He lets John set Scripture beside his works and draw the conclusion himself." }
   - q: { zh: "约翰和耶稣作风相反，这世代的人对他们的态度怎样？", en: "John and Jesus behaved in opposite ways. How did this generation treat them?" }
     options:
       - { zh: "两个都拒绝", en: "It refused both" }
@@ -69,18 +69,18 @@ check:
 
 ## 约翰的问题（1–6 节） | John's question (verses 1–6)
 
-约翰在 3 章里宣告过，在他以后来的那一位要用圣灵和火施洗，要扬净他的场。现在约翰在监里，听见的是耶稣医病、传道。他打发人来问：那将要来的是你吗？耶稣没有直接说“是”。他叫来的人把听见看见的告诉约翰：瞎子看见，瘸子行走，聋子听见，死人复活，穷人有福音传给他们。这些话出自以赛亚书（赛 35:5–6；61:1），熟悉先知书的约翰听得出来。耶稣是让约翰拿经上的话对照他所做的事，自己下结论。第 6 节是给约翰的一句话，也是给所有人的：不因他跌倒的有福了。耶稣做事的方式和人的期待不一样，人可能因此绊倒。<br>
-In chapter 3 John announced that the one coming after him would baptize with the Holy Spirit and fire and would clear his threshing floor. Now John is in prison, and what he hears of is Jesus healing and preaching. He sends to ask: are you the one who is to come? Jesus does not answer with a plain yes. He tells the messengers to report to John what they hear and see: the blind see, the lame walk, the deaf hear, the dead are raised, and the poor have good news preached to them. These words come from Isaiah (Isaiah 35:5–6; 61:1), and John, who knows the prophets, can recognize them. Jesus lets John set the words of Scripture beside what he is doing and draw the conclusion himself. Verse 6 is a word for John and for everyone: blessed is the one who does not stumble because of him. The way Jesus works differs from what people expect, and a person may trip over that.
+约翰在 3 章里宣告过，在他以后来的那一位要用圣灵和火施洗，要扬净他的场。现在约翰在监里，听见的是耶稣医病、传道。他打发人来问：那将要来的是你吗？耶稣没有直接说“是”。他叫来的人把听见看见的告诉约翰：瞎子看见，瘸子行走，聋子听见，死人复活，穷人有福音传给他们。这些话大多和以赛亚书相呼应（赛 26:19；35:5–6；61:1），熟悉先知书的约翰听得出来。耶稣是让约翰拿经上的话对照他所做的事，自己下结论。第 6 节是给约翰的一句话，也是给所有人的：不因他跌倒的有福了。耶稣做事的方式和人的期待不一样，人可能因此绊倒。<br>
+In chapter 3 John announced that the one coming after him would baptize with the Holy Spirit and fire and would clear his threshing floor. Now John is in prison, and what he hears of is Jesus healing and preaching. He sends to ask: are you the one who is to come? Jesus does not answer with a plain yes. He tells the messengers to report to John what they hear and see: the blind see, the lame walk, the deaf hear, the dead are raised, and the poor have good news preached to them. Most of these words echo Isaiah (Isaiah 26:19; 35:5–6; 61:1), and John, who knows the prophets, can recognize them. Jesus lets John set the words of Scripture beside what he is doing and draw the conclusion himself. Verse 6 is a word for John and for everyone: blessed is the one who does not stumble because of him. The way Jesus works differs from what people expect, and a person may trip over that.
 
 ## 耶稣讲论约翰（7–15 节） | Jesus speaks about John (verses 7–15)
 
-约翰的人一走，耶稣就对众人称赞约翰。他不是随风摆动的芦苇，也不是穿细软衣服的人。他是先知，比先知还大，因为他就是玛拉基书 3:1 说的那位预备道路的使者，也是那应当来的以利亚（14 节；参玛 4:5）。约翰刚刚问了一个带着疑惑的问题，耶稣并没有因此看低他。第 11 节的后半句说天国里最小的比约翰还大，本课的“难点”作了解释。第 12 节的意思不容易确定，这里不展开。第 13 节把约翰放在一条线的尽头：律法和先知说预言，到约翰为止。他们所指向的，现在来了。<br>
-As soon as John's messengers leave, Jesus praises John to the crowds. He is no reed shaken by the wind and no man in soft clothing. He is a prophet and more than a prophet, because he is the messenger of Malachi 3:1 who prepares the way, and he is the Elijah who was to come (verse 14; compare Malachi 4:5). John has just asked a question with doubt in it, and Jesus does not think less of him for it. The second half of verse 11 says that the least in the Kingdom of Heaven is greater than John, and the hard spot in this lesson explains it. The meaning of verse 12 is hard to settle and is left aside here. Verse 13 places John at the end of a line: the prophets and the law prophesied until John. What they pointed to has now come.
+约翰的人一走，耶稣就对众人称赞约翰。他不是随风摆动的芦苇，也不是穿细软衣服的人。他是先知，比先知还大，因为他就是玛拉基书 3:1 说的那位预备道路的使者，也是那应当来的以利亚（14 节；参玛 4:5）。约翰刚刚问的问题听起来带着疑惑，耶稣并没有因此看低他。第 11 节的后半句说天国里最小的比约翰还大，本课的“难点”作了解释。第 12 节的意思不容易确定，这里不展开。第 13 节把约翰放在一条线的尽头：律法和先知说预言，到约翰为止。他们所指向的，现在来了。<br>
+As soon as John's messengers leave, Jesus praises John to the crowds. He is no reed shaken by the wind and no man in soft clothing. He is a prophet and more than a prophet, because he is the messenger of Malachi 3:1 who prepares the way, and he is the Elijah who was to come (verse 14; compare Malachi 4:5). The question John has just asked sounds like doubt, and Jesus does not think less of him for it. The second half of verse 11 says that the least in the Kingdom of Heaven is greater than John, and the hard spot in this lesson explains it. The meaning of verse 12 is hard to settle and is left aside here. Verse 13 places John at the end of a line: the prophets and the law prophesied until John. What they pointed to has now come.
 
 ## 这世代和不悔改的城（16–24 节） | This generation and the unrepentant cities (verses 16–24)
 
-耶稣用街市上的孩童比这世代：吹笛他们不跳舞，举哀他们不捶胸，怎样都不合他们的意。约翰不吃不喝，人说他被鬼附着。耶稣也吃也喝，人说他贪食好酒，是税吏和罪人的朋友。两位使者作风相反，都被拒绝，可见问题在听的人身上。接着耶稣责备哥拉汛、伯赛大、迦百农。他在这些城里行了许多异能，他们却不悔改。他说，泰尔、西顿、所多玛若见过这样的事，早已悔改了。这里有一个原则：看见的越多，要交的账越重。<br>
-Jesus compares this generation to children in the marketplaces: when the flute is played they will not dance, and when there is mourning they will not lament, and nothing suits them. John came neither eating nor drinking, and people said he had a demon. Jesus came eating and drinking, and people called him a glutton and a drunkard, a friend of tax collectors and sinners. The two messengers behaved in opposite ways and both were refused, which shows that the trouble lies with the hearers. Jesus then rebukes Chorazin, Bethsaida and Capernaum. He did many mighty works in these towns, and they did not repent. He says that Tyre, Sidon and Sodom would have repented long ago had they seen such things. A principle is at work here: the more a person has seen, the heavier the account to be given.
+耶稣用街市上的孩童比这世代：吹笛他们不跳舞，举哀他们不捶胸，怎样都不合他们的意。约翰不吃不喝，人说他被鬼附着。耶稣也吃也喝，人说他贪食好酒，是税吏和罪人的朋友。两位使者作风相反，都被拒绝，可见问题在听的人身上。接着耶稣责备哥拉汛、伯赛大、迦百农。他在这些城里行了许多异能，他们却不悔改。他说，泰尔、西顿若见过这样的事，早已悔改了；所多玛若见过，还可以存到今日。这里有一个原则：看见的越多，要交的账越重。<br>
+Jesus compares this generation to children in the marketplaces: when the flute is played they will not dance, and when there is mourning they will not lament, and nothing suits them. John came neither eating nor drinking, and people said he had a demon. Jesus came eating and drinking, and people called him a glutton and a drunkard, a friend of tax collectors and sinners. The two messengers behaved in opposite ways and both were refused, which shows that the trouble lies with the hearers. Jesus then rebukes Chorazin, Bethsaida and Capernaum. He did many mighty works in these towns, and they did not repent. He says that Tyre and Sidon would have repented long ago had they seen such things, and that Sodom would have remained until today. A principle is at work here: the more a person has seen, the heavier the account to be given.
 
 ## 父与子，得安息的呼召（25–30 节） | Father and Son, and the call to rest (verses 25–30)
 

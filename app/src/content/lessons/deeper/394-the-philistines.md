@@ -3,8 +3,8 @@ title:
   zh: "非利士人：海边的五座城、铁匠和大衮"
   en: "The Philistines: five cities on the coast, blacksmiths, and Dagon"
 summary:
-  zh: "参孙、约柜被掳、大卫和歌利亚的故事里都有非利士人。他们从哪里来，海边的五座城、铁器和大衮神，以及考古发现。"
-  en: "The Philistines appear in the stories of Samson, the captured ark and Goliath. Where they came from, their five coastal cities, iron and the god Dagon, and archaeological finds."
+  zh: "参孙、约柜被掳、大卫和歌利亚的故事里都有非利士人。他们从哪里来，海边的五座城、铁匠和大衮神，以及考古发现。"
+  en: "The Philistines appear in the stories of Samson, the captured ark and Goliath. Where they came from, their five coastal cities, blacksmiths and the god Dagon, and archaeological finds."
 unit: background
 order: 2
 minutes: 7
@@ -16,8 +16,18 @@ sources:
     url: "https://www.bibletools.org/index.cfm/fuseaction/Def.show/RTD/ISBE/ID/1846"
     kind: reference
     supports: { zh: "迦斐托可能是克里特岛，但无法确定", en: "Caphtor may be Crete, though this cannot be settled" }
-  - label: { zh: "非利士人（大英百科全书）", en: "Philistine people (Encyclopaedia Britannica)" }
-    url: "https://britannica.com/topic/Philistine-people"
+  - label: { zh: "“非利士人”（《犹太百科全书》，Encyclopedia.com）", en: "“Philistines” (Encyclopaedia Judaica, on Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/history/asia-and-africa/ancient-history-middle-east/philistines"
+    kind: reference
+    supports: { zh: "来自爱琴海一带；“prst”约主前 1190 年攻打埃及；圣经里非利士诸神的名字都是闪族语；后来受亚述、埃及和巴比伦控制", en: "Aegean origin; “prst” invaded Egypt c. 1190 BC; the Philistine gods in the Bible all have Semitic names; later control by Assyria, Egypt and Babylon" }
+  - label: { zh: "非利士人的考古资料（密歇根大学课程阅读材料，PDF）", en: "Reading on the archaeology of the Philistines (University of Michigan course material, PDF)" }
+    url: "https://courses.lsa.umich.edu/israel-palestine/wp-content/uploads/sites/142/2013/12/020a.pdf"
+    kind: reference
+    supports: { zh: "拉美西斯三世打败他们以后准许他们定居沿海平原；陶器和庙宇有爱琴海特征；金属加工的知识可能带来军事优势；后来接受了迦南的神", en: "Ramses III defeated them and then let them settle on the coastal plain; pottery and temples show Aegean features; skill in metalworking may have given a military advantage; they later took up Canaanite gods" }
+  - label: { zh: "Ilan Ben Zion，《非利士时代》（Archaeology Magazine，2022 年 7/8 月）", en: "Ilan Ben Zion, “The Philistine Age” (Archaeology Magazine, July/August 2022)" }
+    url: "https://archaeology.org/issues/online/collection/levant-philistine-origins/"
+    kind: reference
+    supports: { zh: "有考古学家认为非利士人来自地中海东部多个地方；巴比伦在主前 604 年毁了余下的城", en: "Some archaeologists think the Philistines came from various places around the eastern Mediterranean; Babylon destroyed the remaining cities in 604 BC" }
 scripture:
   - ref: 撒母耳记上 13:19-20
     refEn: 1 Samuel 13:19-20
@@ -46,13 +56,13 @@ check:
       - { zh: "到推罗的铁匠铺", en: "To the smiths of Tyre" }
       - { zh: "到埃及的市场", en: "To the markets of Egypt" }
     answer: 0
-    explain: { zh: "撒母耳记上 13:19-20 说，那时以色列全地没有一个铁匠，因为非利士人怕希伯来人制造刀枪；以色列人要磨锄、犁、斧、铲，就下到非利士人那里去磨。非利士人用控制铁器来压制以色列。", en: "1 Samuel 13:19-20: there was no smith in all Israel, for the Philistines feared the Hebrews would make swords or spears, so the Israelites went down to the Philistines to sharpen their tools. Control of iron kept Israel weak." }
+    explain: { zh: "撒母耳记上 13:19-20 说，那时以色列全地没有一个铁匠，因为非利士人怕希伯来人制造刀枪；以色列人要磨锄、犁、斧、铲，就下到非利士人那里去磨。非利士人控制金属加工，以色列人就很难得到兵器。", en: "1 Samuel 13:19-20: there was no smith in all Israel, for the Philistines feared the Hebrews would make swords or spears, so the Israelites went down to the Philistines to sharpen their tools. Because the Philistines controlled metalworking, Israel had difficulty getting weapons." }
 ---
 
 ## 从迦斐托来的人 | People from Caphtor
 
-先知阿摩司说，神“领非利士人出迦斐托”（摩 9:7）。迦斐托可能是克里特岛，但考古学上还没有发现非利士人住在那里的证据。历史学者认为，非利士人来自爱琴海一带。埃及的记录里有一个叫“prst”的民族，属于“海上民族”，大约在主前 1190 年攻打埃及，被法老拉美西斯三世打退以后，就定居在迦南南部的沿海平原。考古学家在那里发现了带有爱琴海风格的陶器和庙宇。“旧约的世界：古代近东背景”一课介绍了以色列周围的民族。<br>
-The prophet Amos says that God brought “the Philistines from Caphtor” (Amos 9:7). Caphtor may be Crete, although archaeology has not yet found evidence of Philistines living there. Historians think the Philistines came from the Aegean region. Egyptian records mention a people called “prst,” one of the “Sea Peoples,” who attacked Egypt around 1190 BC; after Pharaoh Ramses III drove them back, they settled on the southern coastal plain of Canaan. Archaeologists have found pottery and temples there with Aegean features. The lesson on the world of the Old Testament introduces the peoples around Israel.
+先知阿摩司说，神“领非利士人出迦斐托”（摩 9:7）。迦斐托可能是克里特岛，但考古学上还没有直接的证据。许多学者认为，非利士人来自爱琴海一带；近年也有考古学家认为，他们来自地中海东部的多个地方。埃及的记录里有一个叫“prst”的民族，属于“海上民族”，大约在主前 1190 年攻打埃及，被法老拉美西斯三世打退以后，就定居在迦南南部的沿海平原。考古学家在那里发现了带有爱琴海风格的陶器和庙宇。“旧约的世界：古代近东背景”一课介绍了以色列周围的民族。<br>
+The prophet Amos says that God brought “the Philistines from Caphtor” (Amos 9:7). Caphtor may be Crete, although there is no direct archaeological proof. Many scholars think the Philistines came from the Aegean region, and some archaeologists now think they came from various places around the eastern Mediterranean. Egyptian records mention a people called “prst,” one of the “Sea Peoples,” who attacked Egypt around 1190 BC; after Pharaoh Ramses III drove them back, they settled on the southern coastal plain of Canaan. Archaeologists have found pottery and temples there with Aegean features. The lesson on the world of the Old Testament introduces the peoples around Israel.
 
 ## 五座城 | Five cities
 
@@ -61,8 +71,8 @@ The Philistines lived in five cities: Gaza, Ashkelon, Ashdod, Gath, and Ekron. J
 
 ## 没有一个铁匠 | No blacksmith in Israel
 
-扫罗作王的时候，“以色列全地没有一个铁匠”（撒上 13:19），因为非利士人怕希伯来人制造刀枪。“以色列人要磨锄、犁、斧、铲，就下到非利士人那里去磨。”（撒上 13:20）。非利士人控制了打铁的技术，以色列人连磨农具都得求他们。历史学者认为，这样的技术可能帮助了非利士人在军事上占上风。所以，约拿单在密抹靠着神得胜，大卫空手拿着甩石的机弦去迎战歌利亚，在当时看来都很不寻常。<br>
-In Saul's time, “there was no blacksmith found throughout all the land of Israel” (1 Samuel 13:19), because the Philistines feared the Hebrews would make swords or spears. So “all the Israelites went down to the Philistines, each man to sharpen his own plowshare, mattock, ax, and sickle” (1 Samuel 13:20). The Philistines controlled the craft of ironworking, and the Israelites even had to depend on them to sharpen farm tools. Historians think this skill may have helped give the Philistines a military advantage. This made Jonathan's God-given victory at Michmash, and David going out against Goliath with a sling, all the more remarkable in their time.
+扫罗作王的时候，“以色列全地没有一个铁匠”（撒上 13:19），因为非利士人怕希伯来人制造刀枪。“以色列人要磨锄、犁、斧、铲，就下到非利士人那里去磨。”（撒上 13:20）。非利士人控制了金属加工，以色列人连磨农具都得求他们。历史学者认为，这样的技术可能帮助了非利士人在军事上占上风。所以，约拿单在密抹靠着神得胜，大卫没有刀，只拿着杖、石子和甩石的机弦去迎战歌利亚（撒上 17:40, 50），在当时看来都很不寻常。<br>
+In Saul's time, “there was no blacksmith found throughout all the land of Israel” (1 Samuel 13:19), because the Philistines feared the Hebrews would make swords or spears. So “all the Israelites went down to the Philistines, each man to sharpen his own plowshare, mattock, ax, and sickle” (1 Samuel 13:20). The Philistines controlled metalworking, and the Israelites even had to depend on them to sharpen farm tools. Historians think this skill may have helped give the Philistines a military advantage. This made Jonathan's God-given victory at Michmash, and David going out against Goliath with a staff, stones, and a sling and no sword (1 Samuel 17:40, 50), all the more remarkable in their time.
 
 ## 大衮 | Dagon
 
