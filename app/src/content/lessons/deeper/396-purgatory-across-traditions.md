@@ -14,8 +14,38 @@ art: refining-fire
 sources:
   - label: { zh: "《天主教教理》1030–1032 条：最后的炼净或炼狱（梵蒂冈）", en: "Catechism of the Catholic Church 1030–1032: The Final Purification, or Purgatory (Vatican)" }
     url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.html"
-  - label: { zh: "炼狱（大英百科全书）", en: "Purgatory (Encyclopaedia Britannica)" }
-    url: "https://britannica.com/topic/purgatory-Roman-Catholicism"
+  - label: { zh: "佛罗伦萨会议文献（英译）", en: "Council of Florence: documents (English translation)" }
+    url: "https://www.papalencyclicals.net/councils/ecum17.htm"
+    kind: primary
+    supports: { zh: "1439 年与希腊教会合一的诏书：死后的炼净和活人的代祷", en: "The 1439 decree of union with the Greeks: cleansing after death and the prayers of the living" }
+  - label: { zh: "特兰托会议第 25 次会议：论炼狱（英译）", en: "Council of Trent, Session 25: Decree concerning Purgatory (English translation)" }
+    url: "https://www.papalencyclicals.net/councils/trent/twenty-fifth-session.htm"
+    kind: primary
+    supports: { zh: "1563 年 12 月论炼狱的法令", en: "The decree on purgatory of December 1563" }
+  - label: { zh: "莫雷拉：炼狱的历史（《圣安德鲁斯神学百科全书》）", en: "Isabel Moreira, Purgatory in Historical Perspective (St Andrews Encyclopaedia of Theology)" }
+    url: "https://www.saet.ac.uk/Christianity/PurgatoryinHistoricalPerspective"
+    kind: reference
+    supports: { zh: "里昂、佛罗伦萨和特兰托会议；希腊教会的反对", en: "The councils of Lyon, Florence and Trent; Greek objections" }
+  - label: { zh: "炼狱（OrthodoxWiki）", en: "Purgatory (OrthodoxWiki)" }
+    url: "https://orthodoxwiki.org/Purgatory"
+    kind: reference
+    supports: { zh: "东正教的看法，以及以弗所的马可在佛罗伦萨的反对", en: "Orthodox views, and Mark of Ephesus's objections at Florence" }
+  - label: { zh: "马利亚、祷告和死亡（美国东正教会）", en: "Mary / Prayer / Death (Orthodox Church in America)" }
+    url: "https://oca.org/questions/teaching/mary-prayer-death"
+    kind: primary
+    supports: { zh: "东正教不接受炼狱，为去世的人祷告", en: "The Orthodox reject purgatory and pray for the departed" }
+  - label: { zh: "加尔文：《哥林多前书注释》3:10-15（英译）", en: "John Calvin, Commentary on 1 Corinthians 3:10-15 (English translation)" }
+    url: "https://ccel.org/ccel/calvin/calcom39/calcom39.x.iii.html"
+    kind: primary
+    supports: { zh: "保罗说的是传道人的教导；他反对用这段经文支持炼狱", en: "Paul speaks of ministers and their teaching; Calvin rejects its use for purgatory" }
+  - label: { zh: "贾米森、福塞特和布朗：《哥林多前书》第 3 章注释", en: "Jamieson, Fausset and Brown, commentary on 1 Corinthians 3" }
+    url: "https://www.biblestudytools.com/commentaries/jamieson-fausset-brown/1-corinthians/1-corinthians-3.html"
+    kind: reference
+    supports: { zh: "火在主的日子试验教导者的工程", en: "The fire tests each teacher's work on the Lord's day" }
+  - label: { zh: "像从火里经过（Ligonier）", en: "Saved Through Fire (Ligonier Ministries)" }
+    url: "https://learn.ligonier.org/devotionals/saved-through-fire"
+    kind: reference
+    supports: { zh: "这段话特别适用于长老和教师，工程在末日受试验", en: "The words apply especially to elders and teachers, whose work is tested on the last day" }
   - label: { zh: "炼狱（维基百科）", en: "Purgatory (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Purgatory"
   - label: { zh: "《三十九条信纲》（加拿大圣公会）", en: "The Articles of Religion (Anglican Church of Canada)" }
@@ -58,8 +88,8 @@ The Bible says that believers' bodies will be raised. So between death and resur
 
 ## 天主教的教导 | Catholic teaching
 
-《天主教教理》说，在神的恩宠和友谊中去世、却还没有完全炼净的人，虽然已经确定得救，死后还要经过炼净，才能有进入天国所需的圣洁；教会把这种最后的炼净称为“炼狱”，并说它和被定罪之人的刑罚完全不同。这个教导在里昂（1274 年）、佛罗伦萨（1438–1445 年）和特兰托（1545–1563 年）几次大公会议上被确定下来。支持的人引用的经文包括：马加比书下 12 章犹大·马加比为阵亡的人献祭求赦（天主教和东正教把这卷书列入正典，新教不列入）；耶稣说干犯圣灵的“今世来世总不得赦免”（太 12:32），他们认为这暗示有些罪在来世可以得赦免；以及保罗说有人“虽然得救，乃像从火里经过的一样”（林前 3:15）。<br>
-The Catechism of the Catholic Church says that those who die in God's grace and friendship but are still imperfectly purified, though assured of salvation, undergo purification after death to reach the holiness needed to enter heaven; the Church calls this final purification “purgatory” and says it is entirely different from the punishment of the damned. The teaching was defined at the councils of Lyon (1274), Florence (1438–1445), and Trent (1545–1563). The scriptures its supporters cite include 2 Maccabees 12, where Judas Maccabeus offers a sacrifice for fallen soldiers (Catholics and Orthodox count this book as Scripture; Protestants do not); Jesus' words that blasphemy against the Spirit will not be forgiven “neither in this age, nor in that which is to come” (Matthew 12:32), which they take to imply that some sins can be forgiven in the age to come; and Paul's words that a person “will be saved, but as through fire” (1 Corinthians 3:15).
+《天主教教理》说，在神的恩宠和友谊中去世、却还没有完全炼净的人，虽然已经确定得救，死后还要经过炼净，才能有进入天国所需的圣洁；教会把这种最后的炼净称为“炼狱”，并说它和被定罪之人的刑罚完全不同。天主教会在里昂（1274 年）、佛罗伦萨（1439 年）和特兰托（1563 年）的会议上确定了这个教导。支持的人引用的经文包括：马加比书下 12 章犹大·马加比为阵亡的人献祭求赦（天主教和东正教把这卷书列入正典，新教不列入）；耶稣说干犯圣灵的“今世来世总不得赦免”（太 12:32），他们认为这暗示有些罪在来世可以得赦免；以及保罗说有人“虽然得救，乃像从火里经过的一样”（林前 3:15）。<br>
+The Catechism of the Catholic Church says that those who die in God's grace and friendship but are still imperfectly purified, though assured of salvation, undergo purification after death to reach the holiness needed to enter heaven; the Church calls this final purification “purgatory” and says it is entirely different from the punishment of the damned. The Catholic Church defined this teaching at its councils of Lyon (1274), Florence (1439), and Trent (1563). The scriptures its supporters cite include 2 Maccabees 12, where Judas Maccabeus offers a sacrifice for the forgiveness of fallen soldiers (Catholics and Orthodox count this book as Scripture; Protestants do not); Jesus' words that blasphemy against the Spirit will not be forgiven “neither in this age, nor in that which is to come” (Matthew 12:32), which they take to imply that some sins can be forgiven in the age to come; and Paul's words that a person “will be saved, but as through fire” (1 Corinthians 3:15).
 
 ## 东正教的看法 | The Orthodox view
 
@@ -73,8 +103,8 @@ One starting point of the Reformation was the dispute over indulgences, which at
 
 ## 怎样理解林前 3 章的火 | How to read the fire in 1 Corinthians 3
 
-哥林多前书 3 章说：“各人的工程必然显露，因为那日子要将它表明出来，有火发现；这火要试验各人的工程怎样。”（林前 3:13）。天主教常用这段经文支持炼狱。许多新教解经者认为，保罗说的是传道人和教会领袖所建造的“工程”，在审判的日子被神检验；按这种理解，被试验的是工作，这段经文没有讲人死后受苦洗罪。双方对这段经文的理解不同，读者可以对照上下文自己查考。<br>
-1 Corinthians 3 says, “each man’s work will be revealed. For the Day will declare it, because it is revealed in fire; and the fire itself will test what sort of work each man’s work is” (1 Corinthians 3:13). Catholics often use this passage in support of purgatory. Many Protestant interpreters think Paul is speaking of the “work” built by preachers and church leaders, which God will test on the day of judgment; on this view, what is tested is the work, and the passage does not describe people suffering after death to be cleansed of sin. The two sides read this passage differently, and readers can study it against its context for themselves.
+哥林多前书 3 章说：“各人的工程必然显露，因为那日子要将它表明出来，有火发现；这火要试验各人的工程怎样。”（林前 3:13）。天主教常用这段经文支持炼狱。许多新教解经者认为，保罗说的主要是传道人和教会领袖所建造的“工程”，由神来检验。许多人认为是在审判的日子，加尔文则认为火指圣灵的检验。按这种理解，被试验的是工作，这段经文没有讲人死后受苦洗罪。双方对这段经文的理解不同，读者可以对照上下文自己查考。<br>
+1 Corinthians 3 says, “each man’s work will be revealed. For the Day will declare it, because it is revealed in fire; and the fire itself will test what sort of work each man’s work is” (1 Corinthians 3:13). Catholics often use this passage in support of purgatory. Many Protestant interpreters think Paul is speaking mainly of the “work” built by preachers and church leaders, which God tests. Many place this on the day of judgment, while Calvin takes the fire to be the Spirit's testing. On this view, what is tested is the work, and the passage does not describe people suffering after death to be cleansed of sin. The two sides read this passage differently, and readers can study it against its context for themselves.
 
 ## 共同相信的事 | What they hold in common
 

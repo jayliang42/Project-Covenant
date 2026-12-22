@@ -30,9 +30,9 @@ check:
     options:
       - { zh: "你们要把我的骸骨从这里搬上去", en: "Carry my bones up from here" }
       - { zh: "你们的意思是要害我，但神的意思原是好的", en: "You meant evil; God meant it for good" }
-      - { zh: "你们不要因为把我卖到这里自忧自恨", en: "Don't be grieved that you sold me here" }
+      - { zh: "你们回去的时候，千万不要在路上相争", en: "Don't quarrel on the way home" }
     answer: 1
-    explain: { zh: "见创世记 50:20。哥哥们的恶意是真实的，神却借着这件事保全了许多人的性命。", en: "See Genesis 50:20. The brothers' evil intent was real, yet God used it to save many lives." }
+    explain: { zh: "见创世记 50:20。哥哥们的恶意是真实的，神却借着这件事保全了许多人的性命。约瑟在创世记 45:5-8 也说，是神差他先到埃及。", en: "See Genesis 50:20. The brothers' evil intent was real, yet God used it to save many lives. In Genesis 45:5-8 Joseph also says that God sent him ahead to Egypt." }
   - q: { zh: "关于神的护理和人的自由，下面哪一种说法比较准确？", en: "Which statement about providence and human freedom is most accurate?" }
     options:
       - { zh: "护理表示人的选择完全没有意义", en: "Providence makes human choice meaningless" }

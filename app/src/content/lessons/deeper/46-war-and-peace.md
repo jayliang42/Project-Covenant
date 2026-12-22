@@ -37,17 +37,23 @@ check:
       - { zh: "敌国百姓所信的宗教与自己的不同", en: "The enemy nation's people hold a different religion" }
       - { zh: "其他制止侵害的方法都已无效（最后手段）", en: "Other means to stop aggression have failed (last resort)" }
     answer: 2
-    explain: { zh: "《天主教教理》第 2309 条列出的条件还包括：侵害是持久、严重和确定的；有成功的合理希望；使用武力不会带来比要消除的恶更大的恶。作战中也要区分军人和平民。", en: "The conditions in paragraph 2309 of the Catholic Catechism also include: the damage is lasting, grave, and certain; there are serious prospects of success; and the use of arms must not produce evils graver than the evil to be eliminated. In the conduct of war, combatants must be distinguished from civilians." }
+    explain: { zh: "《天主教教理》第 2309 条列出的条件还包括：侵害是持久、严重和确定的；有成功的合理希望；使用武力不会带来比要消除的恶更大的恶。正义战争论还要求在作战中区分军人和平民。", en: "The conditions in paragraph 2309 of the Catholic Catechism also include: the damage is lasting, grave, and certain; there are serious prospects of success; and the use of arms must not produce evils graver than the evil to be eliminated. Just war theory also requires that combatants be distinguished from civilians in the conduct of war." }
   - q: { zh: "1527 年的《施莱泰姆信条》怎样看“刀剑”？", en: "How did the Schleitheim Confession of 1527 regard “the sword”?" }
     options:
       - { zh: "信徒可以参加正义的战争，也可以作官", en: "Believers may fight in just wars and may hold office" }
       - { zh: "信徒应当起来推翻用刀剑的执政者", en: "Believers should rise up and overthrow rulers who use the sword" }
       - { zh: "执政者可以用刀剑，但信徒不用，也不宜作官", en: "Rulers may use the sword, but believers should not, nor hold office" }
     answer: 2
-    explain: { zh: "这是重洗派的立场，后来的门诺会、弟兄会继承了它。1530 年的《奥格斯堡信条》第 16 条则明确说基督徒可以“参与正义的战争”“当兵”，并批评禁止这些的重洗派。", en: "This is the Anabaptist position, later carried on by Mennonites and Brethren. Article 16 of the Augsburg Confession (1530), by contrast, says Christians may “engage in just wars” and “serve as soldiers,” and rejects the Anabaptists who forbid these." }
+    explain: { zh: "这是重洗派的立场，后来的门诺会继承了它，弟兄会（Church of the Brethren）也反对参战。1530 年的《奥格斯堡信条》第 16 条则明确说基督徒可以“参与正义的战争”“当兵”，并批评禁止这些的重洗派。", en: "This is the Anabaptist position, later carried on by Mennonites; the Church of the Brethren also opposes taking part in war. Article 16 of the Augsburg Confession (1530), by contrast, says Christians may “engage in just wars” and “serve as soldiers,” and rejects the Anabaptists who forbid these." }
 sources:
-  - label: { zh: "正义战争论（大英百科摘要）", en: "Just war (Encyclopaedia Britannica summary)" }
-    url: "https://www.britannica.com/summary/just-war"
+  - label: { zh: "正义战争论（互联网哲学百科全书）", en: "Just War Theory (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/page/justwar"
+    kind: reference
+    supports: { zh: "奥古斯丁和阿奎那；开战的条件和作战的条件", en: "Augustine and Aquinas; the conditions for going to war and for its conduct" }
+  - label: { zh: "阿奎那《神学大全》第二集第二部第 40 题（英译，New Advent）", en: "Aquinas, Summa Theologiae II-II, Question 40 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/summa/3040.htm"
+    kind: primary
+    supports: { zh: "第 1 节：三个条件，并引用奥古斯丁", en: "Article 1: three conditions, citing Augustine" }
   - label: { zh: "正义战争的教导（美国天主教主教团，引《天主教教理》第 2309 条）", en: "Just War Doctrine (USCCB, citing Catechism 2309)" }
     url: "https://www.usccb.org/just-war-doctrine"
   - label: { zh: "《奥格斯堡信条》第 16 条", en: "Augsburg Confession, Article XVI" }
@@ -56,6 +62,14 @@ sources:
     url: "https://anabaptists.org/history/schleith.html"
   - label: { zh: "贵格会致查理二世的声明（1660），《信仰与实践》24.04", en: "Quaker Declaration to Charles II (1660), Quaker Faith & Practice 24.04" }
     url: "https://qfp.quaker.org.uk/passage/24-04/"
+  - label: { zh: "和平的传统（Church of the Brethren 官方网站）", en: "Peace heritage (Church of the Brethren)" }
+    url: "https://www.brethren.org/peacebuilding/heritage/"
+    kind: primary
+    supports: { zh: "弟兄会、门诺会和贵格会被称为“历史和平教会”", en: "Brethren, Mennonites, and Friends became known as the “Historic Peace Churches”" }
+  - label: { zh: "名为“弟兄会”的各教会（维基百科）", en: "Brethren (religious group) (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Brethren_(religious_group)"
+    kind: reference
+    supports: { zh: "Church of the Brethren 1708 年始于德国，普利茅斯弟兄会始于 19 世纪 20 年代", en: "The Church of the Brethren goes back to Germany in 1708, the Plymouth Brethren to the 1820s" }
 ---
 
 ## 两组经文 | Two sets of passages
@@ -71,24 +85,24 @@ All traditions agree that Jesus' teaching calls his disciples not to take reveng
 
 ## 正义战争论 | Just war
 
-正义战争论在早期教会就有讨论，4、5 世纪的奥古斯丁是重要的代表，后来阿奎那等人进一步发展。它的出发点是：战争总是恶的，但在某些严格的条件下，用武力抵抗不义的侵害可以是正当的。常列的条件有：<br>
-Just war thinking was discussed in the early church. Augustine, in the fourth and fifth centuries, is a key figure, and later writers such as Aquinas developed it further. Its starting point is that war is always an evil, but under certain strict conditions using force to resist unjust aggression can be justified. Commonly listed conditions include:
+4、5 世纪的奥古斯丁从基督教的角度讨论过战争的道德问题。13 世纪的阿奎那引用他的话，列出三个条件：合法的权威、正当的理由、正当的意图。后来的学者又加以发展。它的出发点是：战争总是恶的，但在某些严格的条件下，用武力抵抗不义的侵害可以是正当的。常列的条件有：<br>
+Augustine, in the fourth and fifth centuries, discussed the morality of war from a Christian point of view. Aquinas, in the thirteenth, quoted him and listed three conditions: proper authority, a just cause, and a right intention. Later writers developed the theory further. Its starting point is that war is always an evil, but under certain strict conditions using force to resist unjust aggression can be justified. Commonly listed conditions include:
 
-- **开战的条件**：有正当的理由（例如抵抗攻击）；由合法的权威决定；是最后的手段；有成功的合理希望；带来的恶不超过要消除的恶。<br>
-  **For going to war**: a just cause (such as resisting attack); a decision by legitimate authority; last resort; a reasonable hope of success; and the evil caused must not outweigh the evil to be removed.
+- **开战的条件**：有正当的理由（例如抵抗攻击）；由合法的权威决定；有正当的意图；是最后的手段；有成功的合理希望；带来的恶不超过要消除的恶。<br>
+  **For going to war**: a just cause (such as resisting attack); a decision by legitimate authority; a right intention; last resort; a reasonable hope of success; and the evil caused must not outweigh the evil to be removed.
 - **作战的条件**：区分军人和平民，不可以平民为攻击目标；使用的武力要相称。<br>
   **In the conduct of war**: distinguishing combatants from civilians, who may not be targeted; and using proportionate force.
 
-《天主教教理》第 2309 条用这些条件来衡量用武力进行正当防卫。1530 年的《奥格斯堡信条》第 16 条说，基督徒可以担任公职，“参与正义的战争”“当兵”。改革宗、圣公会和大多数福音派教会也持类似的立场。<br>
-Paragraph 2309 of the Catholic Catechism uses these conditions to judge legitimate defence by military force. Article 16 of the Augsburg Confession (1530) says Christians may hold public office, “engage in just wars,” and “serve as soldiers.” Reformed, Anglican, and most evangelical churches hold similar positions.
+《天主教教理》第 2309 条为用武力进行正当防卫列出四个条件：侵略者造成的损害持久、严重而确定；制止侵害的其他办法都已证明行不通或无效；有成功的切实希望；使用武力带来的恶和混乱不比要消除的恶更大。合法权威、正当意图和作战的条件，不在这四条里，来自阿奎那和后来的正义战争论。1530 年的《奥格斯堡信条》第 16 条说，基督徒可以担任公职，“参与正义的战争”“当兵”。改革宗、圣公会和大多数福音派教会也持类似的立场。<br>
+Paragraph 2309 of the Catholic Catechism lists four conditions for legitimate defence by military force: the damage done by the aggressor is lasting, grave, and certain; all other means of ending it have been shown to be impractical or ineffective; there are serious prospects of success; and the use of arms does not produce evils and disorders graver than the evil to be eliminated. Legitimate authority, right intention, and the conditions for the conduct of war are not among these four; they come from Aquinas and later just war theory. Article 16 of the Augsburg Confession (1530) says Christians may hold public office, “engage in just wars,” and “serve as soldiers.” Reformed, Anglican, and most evangelical churches hold similar positions.
 
 ## 和平主义 | Pacifism
 
-宗教改革时期的重洗派认为，信徒应当完全照耶稣的登山宝训生活。1527 年的《施莱泰姆信条》第 6 条说，刀剑是神在“基督的完全之外”设立的，执政的可以用来惩恶保善；但信徒不用刀剑，也不宜作官。门诺会、弟兄会继承了这个传统。<br>
-The Anabaptists of the Reformation era held that believers should live wholly by the Sermon on the Mount. Article 6 of the Schleitheim Confession (1527) says the sword is “ordained of God outside the perfection of Christ,” for rulers to punish evil and protect the good; but believers do not use the sword and should not serve as magistrates. Mennonites and Brethren carry on this tradition.
+宗教改革时期的重洗派认为，信徒应当完全照耶稣的登山宝训生活。1527 年的《施莱泰姆信条》第 6 条说，刀剑是神在“基督的完全之外”设立的，执政的可以用来惩恶保善；但信徒不用刀剑，也不宜作官。门诺会继承了这个传统。弟兄会（Church of the Brethren）1708 年始于德国，受重洗派影响，也反对参战。它和 19 世纪 20 年代始于爱尔兰和英国的普利茅斯弟兄会是两个不同的教会。<br>
+The Anabaptists of the Reformation era held that believers should live wholly by the Sermon on the Mount. Article 6 of the Schleitheim Confession (1527) says the sword is “ordained of God outside the perfection of Christ,” for rulers to punish evil and protect the good; but believers do not use the sword and should not serve as magistrates. Mennonites carry on this tradition. The Church of the Brethren, which began in Germany in 1708 and was influenced by Anabaptists, also opposes taking part in war. It is a different body from the Plymouth Brethren, who began in Ireland and Britain in the 1820s.
 
-17 世纪的贵格会（公谊会）在 1660 年给英王查理二世的声明里说：“一切流血的原则和做法，我们都完全否认”，包括一切外在的战争和争斗。门诺会、弟兄会和贵格会常被称为“历史和平教会”。很多和平主义者也积极从事调解、救援和社会服务。<br>
-In a declaration to King Charles II in 1660, the Quakers (Society of Friends) said, “All bloody principles and practices we do utterly deny, with all outward wars.” Mennonites, Brethren, and Quakers are often called the “historic peace churches.” Many pacifists are also active in mediation, relief, and social service.
+17 世纪的贵格会（公谊会）在 1660 年给英王查理二世的声明里说：“一切流血的原则和做法，我们都完全否认”，包括一切外在的战争和争斗。门诺会、弟兄会（Church of the Brethren）和贵格会常被称为“历史和平教会”。很多和平主义者也积极从事调解、救援和社会服务。<br>
+In a declaration to King Charles II in 1660, the Quakers (Society of Friends) said, “All bloody principles and practices we do utterly deny, with all outward wars.” Mennonites, the Church of the Brethren, and Quakers are often called the “historic peace churches.” Many pacifists are also active in mediation, relief, and social service.
 
 ## 彼此的批评 | Criticisms each side makes
 

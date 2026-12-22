@@ -32,7 +32,7 @@ check:
       - { zh: "必定会失去朋友", en: "Will lose friends in the end" }
       - { zh: "最后会变得贫穷", en: "Will end in poverty" }
     answer: 0
-    explain: { zh: "箴言 28:20 说：“诚实人必多得福；想要急速发财的，不免受罚。”箴言 13:11 也说，不劳而得之财必然消耗，勤劳积蓄的必见加增。", en: "Proverbs 28:20: “A faithful man is rich with blessings; but one who is eager to be rich will not go unpunished.” Proverbs 13:11 adds that wealth gained hastily dwindles, but one who gathers by hand increases it." }
+    explain: { zh: "箴言 28:20 说：“诚实人必多得福；想要急速发财的，不免受罚。”箴言 13:11 也说，不劳而得之财（英文译本作“用不诚实的方法得来的财富”）必然消耗，勤劳积蓄的必见加增。", en: "Proverbs 28:20: “A faithful man is rich with blessings; but one who is eager to be rich will not go unpunished.” Proverbs 13:11 adds that wealth gained dishonestly (in the Chinese version, without work) dwindles away, but he who gathers by hand makes it grow." }
   - q: { zh: "圣经里的“拈阄”或“摇签”通常是用来做什么的？", en: "What was casting lots usually used for in Scripture?" }
     options:
       - { zh: "在节期中娱乐", en: "Entertainment during feasts" }
@@ -61,8 +61,8 @@ Although Scripture does not name it, it gives several relevant principles:
 
 - **不要贪财**：“贪财是万恶之根。”“那些想要发财的人，就陷在迷惑、落在网罗”（提前 6:9-10）。耶稣说：“你们要谨慎自守，免去一切的贪心，因为人的生命不在乎家道丰富”（路 12:15）。<br>
   **Do not love money**: “the love of money is a root of all kinds of evil.” “those who are determined to be rich fall into a temptation, a snare” (1 Timothy 6:9-10). Jesus said, “Beware! Keep yourselves from covetousness, for a man's life doesn't consist of the abundance of the things which he possesses” (Luke 12:15).
-- **不要想急速发财**：“诚实人必多得福；想要急速发财的，不免受罚”（箴 28:20）。“不劳而得之财必然消耗；勤劳积蓄的，必见加增”（箴 13:11）。<br>
-  **Do not hurry after riches**: “A faithful man is rich with blessings; but one who is eager to be rich will not go unpunished” (Proverbs 28:20). “He who gathers by hand makes it grow” (Proverbs 13:11).
+- **不要想急速发财**：“诚实人必多得福；想要急速发财的，不免受罚”（箴 28:20）。“不劳而得之财必然消耗；勤劳积蓄的，必见加增”（箴 13:11）。前半句，这里用的英文译本译作“用不诚实的方法得来的财富”。<br>
+  **Do not hurry after riches**: “A faithful man is rich with blessings; but one who is eager to be rich will not go unpunished” (Proverbs 28:20). “Wealth gained dishonestly dwindles away, but he who gathers by hand makes it grow” (Proverbs 13:11). The Chinese version used here reads the first half as wealth gained without work.
 - **靠劳力生活**：“总要劳力，亲手做正经事，就可有余分给那缺少的人”（弗 4:28）。<br>
   **Live by work**: “let him labor, producing with his hands something that is good, that he may have something to give to him who has need” (Ephesians 4:28).
 - **知足**：“你们存心不可贪爱钱财，要以自己所有的为足”（来 13:5）。<br>

@@ -49,6 +49,13 @@ sources:
     url: "https://en.wikipedia.org/wiki/Guardian_angel"
   - label: { zh: "天使（维基百科）", en: "Angel (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Angel"
+  - label: { zh: "《多俾亚传》12 章（美国天主教主教团）", en: "Tobit 12 (USCCB)" }
+    url: "https://bible.usccb.org/bible/Tobit/12"
+    kind: primary
+    supports: { zh: "15 节：天使说自己名叫拉斐尔", en: "Verse 15: the angel gives his name as Raphael" }
+  - label: { zh: "圣经正典（美洲正教会）", en: "Canon of Scripture (Orthodox Church in America)" }
+    url: "https://www.oca.org/questions/scripture/canon-of-scripture"
+    supports: { zh: "东正教的旧约包括《多俾亚传》", en: "The Orthodox Old Testament includes Tobit" }
 ---
 
 ## 天使：神差遣的仆人 | Angels: servants sent by God
@@ -59,8 +66,8 @@ The Hebrew and Greek words for “angel” both mean “messenger.” In Scriptu
 天使敬拜神。以赛亚看见撒拉弗“彼此呼喊说：圣哉！圣哉！圣哉！万军之耶和华；他的荣光充满全地！”（赛 6:3）。天使也为人悔改欢喜：“一个罪人悔改，在神的使者面前也是这样为他欢喜”（路 15:10）。<br>
 Angels worship God. Isaiah saw the seraphim calling to one another, “Holy, holy, holy, is Yahweh of Armies! The whole earth is full of his glory!” (Isaiah 6:3). Angels also rejoice over repentance: “There is joy in the presence of the angels of God over one sinner repenting” (Luke 15:10).
 
-圣经只提到少数天使的名字：加百列说“我是站在神面前的加百列”（路 1:19）；但以理书提到“大君中的一位米迦勒”（但 10:13）。<br>
-Scripture names only a few angels: Gabriel says, “I am Gabriel, who stands in the presence of God” (Luke 1:19); Daniel mentions “Michael, one of the chief princes” (Daniel 10:13).
+圣经只提到少数天使的名字：加百列说“我是站在神面前的加百列”（路 1:19）；但以理书提到“大君中的一位米迦勒”（但 10:13）。天主教和东正教的旧约还收有《多俾亚传》，这卷书的 12 章里，一位天使说自己名叫拉斐尔（天主教译作“辣法耳”）。<br>
+Scripture names only a few angels: Gabriel says, “I am Gabriel, who stands in the presence of God” (Luke 1:19); Daniel mentions “Michael, one of the chief princes” (Daniel 10:13). The Old Testament of Catholics and Orthodox also includes Tobit, and in chapter 12 of that book an angel says that his name is Raphael.
 
 ## 天使不可以被敬拜 | Angels must not be worshipped
 

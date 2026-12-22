@@ -3,8 +3,8 @@ title:
   zh: "得儿子的名分：成为神的儿女"
   en: "Adoption: becoming children of God"
 summary:
-  zh: "信徒得着儿子的名分，可以呼叫神“阿爸，父”。罗马收养制度的背景，以及这对信徒的身份、祷告、苦难和盼望的意义。"
-  en: "Believers receive adoption and may call God “Abba, Father.” The Roman background of adoption, and what it means for identity, prayer, suffering and hope."
+  zh: "信徒得着儿子的名分，可以呼叫神“阿爸，父”。本课看旧约和罗马收养制度的背景，以及这对信徒的身份、祷告、苦难和盼望的意义。"
+  en: "Believers receive adoption and may call God “Abba, Father.” The Old Testament and Roman background, and what adoption means for identity, prayer, suffering and hope."
 unit: doctrine-salvation
 order: 9
 minutes: 8
@@ -47,6 +47,12 @@ sources:
     supports: { zh: "第 7 章：他按照舅公凯撒的遗嘱取了“盖乌斯·凯撒”的名字", en: "Chapter 7: he took the name Gaius Caesar by the will of his great-uncle" }
   - label: { zh: "古罗马的收养（维基百科）", en: "Adoption in ancient Rome (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Adoption_in_ancient_Rome"
+  - label: { zh: "Trevor Burke：《保罗讲的收养：社会学的角度》（《福音派季刊》2001 年）", en: "Trevor Burke, “Pauline Adoption: A Sociological Approach” (Evangelical Quarterly, 2001)" }
+    url: "https://gospelstudies.org.uk/biblicalstudies/pdf/eq/2001-2_119.pdf"
+    supports: { zh: "主张罗马法律的背景，也讲到罗 9:4", en: "Argues for a Roman legal background, and discusses Romans 9:4" }
+  - label: { zh: "C. W. Chang：加拉太书里收养画面的社会历史研究（HTS，2021 年）", en: "C. W. Chang, “A socio-historical study of the adoption imagery in Galatians” (HTS, 2021)" }
+    url: "https://www.scielo.org.za/j/hts/a/T6Xjq88GSGN57xp8QvMrVZQ/?lang=en"
+    supports: { zh: "介绍犹太背景和希腊罗马背景两种看法，作者主张后者", en: "Surveys the Jewish and the Graeco-Roman views, and argues for the second" }
   - label: { zh: "阿爸（维基百科）", en: "Abba (Christianity) (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Abba_(Christianity)"
 ---
@@ -61,8 +67,8 @@ God told Moses, “You shall tell Pharaoh, ‘Yahweh says, Israel is my son, my 
 在罗马社会，收养是家族法律的一部分，常常是为了延续家族的名字、产业和祭祀。被收养的常常是成年人，也常常是近亲。被收养的人进入新的家，在继承上被当作这家的儿子。奥古斯都就是在舅公凯撒的遗嘱里被收养进尤利乌斯家族的。罗马帝国时期，很多皇帝是借着收养继位的。<br>
 In Roman society adoption was part of family law, often used to carry on a family's name, estate, and ancestral rites. Those adopted were often adults and often close relatives. The adoptee entered the new household and was treated as a son of that house for inheritance. Augustus was adopted into the Julian family through the will of his great-uncle Julius Caesar. In the imperial period many emperors came to power through adoption.
 
-保罗写信给罗马、加拉太和以弗所的信徒，用的就是读者熟悉的这个画面。<br>
-Writing to believers in Rome, Galatia, and Ephesus, Paul used this picture familiar to his readers.
+保罗写信给罗马、加拉太和以弗所的信徒，都用了“儿子的名分”这个说法。有些学者认为，保罗是借用罗马的收养来说明，读者会联想到这种制度。也有学者把这个说法连到旧约：神是以色列的父，带他们出埃及。保罗自己讲以色列时也用了同一个说法（罗 9:4）。<br>
+Paul speaks of adoption in his letters to believers in Rome, Galatia, and Ephesus. Some scholars think that he drew on Roman adoption, and that his readers would have thought of that custom. Others connect the term with the Old Testament, where God is Israel's father and brings them out of Egypt. Paul himself uses the same term for Israel (Romans 9:4).
 
 ## 保罗怎样讲得儿子的名分 | How Paul speaks of adoption
 

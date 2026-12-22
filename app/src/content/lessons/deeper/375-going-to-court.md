@@ -23,7 +23,7 @@ scripture:
       zh: "不可屈枉正直；不可看人的外貌。也不可受贿赂；因为贿赂能叫智慧人的眼变瞎了，又能颠倒义人的话。你要追求至公至义，好叫你存活，承受耶和华─你神所赐你的地。"
       en: "You shall not pervert justice. You shall not show partiality. You shall not take a bribe, for a bribe blinds the eyes of the wise and perverts the words of the righteous. You shall follow that which is altogether just, that you may live and inherit the land which Yahweh your God gives you."
 reflect:
-  - { zh: "你和别人有没有一件还没解决的争执？按照马太福音 18 章，第一步可以怎样做？", en: "Is there an unresolved dispute between you and someone else? Following Matthew 18, what could be your first step?" }
+  - { zh: "你和别人有没有一件还没解决的争执？如果和对方见面是安全的，按照马太福音 18 章，第一步可以怎样做？", en: "Is there an unresolved dispute between you and someone else? If it is safe to meet the other person, what could be your first step, following Matthew 18?" }
   - { zh: "保罗问：“为什么不情愿吃亏呢？”在你的处境里，什么时候放下自己的权利是对的？什么时候应当寻求公道？", en: "Paul asks, “Why not rather be defrauded?” In your situation, when is it right to give up your rights, and when should you seek justice?" }
 check:
   - q: { zh: "保罗在哥林多前书 6 章责备哥林多信徒什么？", en: "What did Paul rebuke the Corinthians for in 1 Corinthians 6?" }
@@ -40,6 +40,11 @@ check:
       - { zh: "上告于凯撒", en: "Appealed to Caesar" }
     answer: 2
     explain: { zh: "保罗在非斯都面前说：“我要上告于凯撒”（徒 25:11）。他用了罗马公民的合法权利，后来被送到罗马受审。", en: "Before Festus, Paul said, “I appeal to Caesar!” (Acts 25:11). He used his lawful rights as a Roman citizen and was later sent to Rome for trial." }
+sources:
+  - label: { zh: "家庭暴力：教会的应对指引（英国圣公会）", en: "Domestic abuse: guidance for churches (Church of England)" }
+    url: "https://www.churchofengland.org/node/42392/printable/print"
+    kind: primary
+    supports: { zh: "第 3.4 节：有立刻的危险要打紧急电话；不要劝人和好，也不要提供调解", en: "Section 3.4: call the emergency number in immediate danger; do not encourage reconciliation or offer mediation" }
 ---
 
 ## 神看重公正的审判 | God values just judgment
@@ -74,10 +79,13 @@ When Paul had been tied up to be flogged, he asked the centurion, “Is it lawfu
 
 ## 犯罪和伤害要报告 | Crime and abuse must be reported
 
-哥林多前书 6 章讲的是信徒之间的民事纠纷，不是犯罪。遇到暴力、性侵、虐待儿童或其他犯罪，不应当只在教会内部处理，应当报告警方或有关机构，保护受害的人。罗马书说，掌权的是“伸冤的，刑罚那作恶的”（罗 13:4）。如果你或你认识的人正受到伤害，请告诉信任的人，并寻求有关机构的帮助。“保护孩子和弱势的人：让教会成为安全的地方”一课讲了这件事。<br>
-1 Corinthians 6 deals with civil disputes between believers, not crimes. Violence, sexual assault, child abuse, and other crimes should not be handled only inside the church; they should be reported to the police or the proper authorities, to protect those who are harmed. Romans says the authority is “an avenger for wrath to him who does evil” (Romans 13:4). If you or someone you know is being harmed, please tell someone you trust and seek help from the proper authorities. The lesson on keeping children and vulnerable people safe discusses this.
+哥林多前书 6 章讲的是信徒之间的民事纠纷，不是犯罪。遇到暴力、性侵、虐待儿童或其他犯罪，不应当只在教会内部处理，应当报告警方或有关机构，保护受害的人。罗马书说，掌权的是“伸冤的，刑罚那作恶的”（罗 13:4）。如果有立刻的危险，请先打当地的紧急电话。如果你或你认识的人正受到伤害，请告诉信任的人，并寻求有关机构的帮助。“保护孩子和弱势的人：让教会成为安全的地方”一课讲了这件事。<br>
+1 Corinthians 6 deals with civil disputes between believers, not crimes. Violence, sexual assault, child abuse, and other crimes should not be handled only inside the church; they should be reported to the police or the proper authorities, to protect those who are harmed. Romans says the authority is “an avenger for wrath to him who does evil” (Romans 13:4). If there is immediate danger, call your local emergency number first. If you or someone you know is being harmed, please tell someone you trust and seek help from the proper authorities. The lesson on keeping children and vulnerable people safe discusses this.
 
 ## 先求和好 | Seek reconciliation first
 
-耶稣说：“你同告你的对头还在路上，就赶紧与他和息”（太 5:25）。他也教导，弟兄得罪你，先私下去指出他的错；他若不听，再带一两个人去；若再不听，就告诉教会（太 18:15-17）。保罗说：“若是能行，总要尽力与众人和睦。”（罗 12:18）。无论最后是否走法律途径，基督徒的心都应当先求和好。“教会里有矛盾的时候”一课讲了怎样处理矛盾。<br>
-Jesus says, “Agree with your adversary quickly, while you are with him on the way” (Matthew 5:25). He also teaches that if a brother sins against you, you should first point out his fault privately; if he does not listen, take one or two others; if he still does not listen, tell the church (Matthew 18:15-17). Paul says, “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18). Whether or not a matter ends in court, a Christian's heart should first seek reconciliation. The lesson on conflict in church discusses handling conflict.
+耶稣说：“你同告你的对头还在路上，就赶紧与他和息”（太 5:25）。他也教导，弟兄得罪你，先私下去指出他的错；他若不听，再带一两个人去；若再不听，就告诉教会（太 18:15-17）。保罗说：“若是能行，总要尽力与众人和睦。”（罗 12:18）。在一般的纠纷里，无论最后是否走法律途径，基督徒都应当先求和好。“教会里有矛盾的时候”一课讲了怎样处理矛盾。<br>
+Jesus says, “Agree with your adversary quickly, while you are with him on the way” (Matthew 5:25). He also teaches that if a brother sins against you, you should first point out his fault privately; if he does not listen, take one or two others; if he still does not listen, tell the church (Matthew 18:15-17). Paul says, “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18). In ordinary disputes, whether or not a matter ends in court, a Christian should first seek reconciliation. The lesson on conflict in church discusses handling conflict.
+
+这些步骤讲的是一般的纠纷。受到暴力、虐待或威胁的人，或者和对方在一起不安全的人，不需要私下去见对方，也不要因为别人催促和好就去见。安全和报警在先。英国圣公会给教会的指引也说，遇到家庭暴力，不要劝人和好，也不要居中调解。<br>
+These steps are for ordinary disputes. A person who has suffered violence, abuse, or threats, or who is not safe with the other person, need not meet them privately, and should not be pressed to do so for the sake of reconciliation. Safety and reporting come first. The Church of England's guidance for churches also says not to encourage reconciliation or offer mediation in cases of domestic abuse.

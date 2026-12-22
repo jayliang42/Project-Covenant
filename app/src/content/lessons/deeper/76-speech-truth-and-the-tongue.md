@@ -37,7 +37,7 @@ check:
       - { zh: "只有对敌人说谎才可以", en: "Lying is permitted only to enemies" }
       - { zh: "说谎总是错的，即使为了救人", en: "Lying is always wrong, even to save someone" }
     answer: 2
-    explain: { zh: "奥古斯丁认为每一个谎言都是罪，只是罪责轻重不同。阿奎那也认为基督徒不可说谎。朋霍费尔则认为，为了从凶手手中救朋友，可以说谎，但无论怎样选择都带着罪疚。", en: "Augustine held that every lie is a sin, though some are more blameworthy than others. Aquinas also held that Christians may never lie. Bonhoeffer held that one should lie to save a friend from a murderer, though either choice carried guilt." }
+    explain: { zh: "奥古斯丁认为每一个谎言都是罪，只是罪责轻重不同。阿奎那也认为基督徒不可说谎。朋霍费尔则认为，为了从凶手手中救朋友，应当说谎，但无论怎样选择都带着罪疚。", en: "Augustine held that every lie is a sin, though some are more blameworthy than others. Aquinas also held that Christians may never lie. Bonhoeffer held that one should lie to save a friend from a murderer, though either choice carried guilt." }
   - q: { zh: "箴言 26:20 怎样描写传闲话？", en: "How does Proverbs 26:20 describe gossip?" }
     options:
       - { zh: "传闲话的人要被长老逐出城门", en: "The gossip shall be driven from the gate by the elders" }
@@ -91,6 +91,9 @@ The law says, “You shall not go around as a slanderer among your people” (Le
 
 在教会里，传闲话有时以“代祷事项”的样子出现。分享别人的难处之前，可以先问：这件事当事人愿意让人知道吗？我说出来，是为了帮助他，还是为了让自己显得知道得多？<br>
 In churches, gossip sometimes comes dressed as a prayer request. Before sharing someone else's troubles, ask: would this person want it known? Am I saying this to help them, or to look well informed?
+
+为了保护人而说出来，不算传闲话。如果有人受到虐待或伤害，或者可能伤害自己，就要告诉能帮助的人和有关机构，即使有人不愿意让人知道。有立刻的危险，先打当地的紧急电话。如果和对方见面不安全，就不要私下去找他对质。<br>
+Speaking up to protect someone is not gossip. If a person is being abused or harmed, or may harm themselves, tell people who can help and the proper authorities, even if someone does not want it known. In immediate danger, call your local emergency number first. If it is not safe to be with the other person, do not confront them privately.
 
 ## 舌头 | The tongue
 
