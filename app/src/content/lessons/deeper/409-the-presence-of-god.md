@@ -40,6 +40,13 @@ check:
       - { zh: "那就让你的使者带领我们", en: "Then let your angel lead us" }
     answer: 0
     explain: { zh: "神说要差使者领路，自己却不同去（出 33:2-3）。摩西说：“你若不亲自和我同去，就不要把我们从这里领上去”（33:15）。他宁可留在旷野，也不愿没有神同在的应许之地。", en: "God offered to send an angel but not go himself (Exodus 33:2-3). Moses said, “If your presence doesn’t go with me, don’t carry us up from here” (33:15). He would rather stay than enter the land without God." }
+sources:
+  - label: { zh: "诗篇 88 篇和信心的生活（Leonard Maré，Old Testament Essays，2014）", en: "Facing the deepest darkness of despair and abandonment: Psalm 88 and the life of faith (Leonard Maré, Old Testament Essays, 2014)" }
+    url: "https://www.scielo.org.za/j/ote/a/p94xCTb6mzZBbb5c89P4tjn/?lang=en"
+    supports: { zh: "诗篇 88 篇没有转到赞美，诗人却一直向神说话", en: "Psalm 88 does not turn to praise, yet the psalmist keeps speaking to God" }
+  - label: { zh: "对诗篇 88 篇的思考（Ernst Wendland，Verbum et Ecclesia，2016）", en: "“Darkness is my closest friend”: Reflections on the saddest psalm in the Psalter (Ernst Wendland, Verbum et Ecclesia, 2016)" }
+    url: "https://verbumetecclesia.org.za/index.php/ve/article/view/1543/2802"
+    supports: { zh: "全诗在黑暗里结束，没有明说的盼望", en: "The psalm ends in darkness with no explicit hope of resolution" }
 ---
 
 ## 神充满天地 | God fills heaven and earth
@@ -64,8 +71,14 @@ Before he left, Jesus promised, “I will pray to the Father, and he will give y
 
 ## 感觉不到的时候 | When we cannot feel it
 
-神的同在不取决于我们的感觉。诗篇里有许多人感到神远离、掩面（诗 13:1），后来又经历神的同在。当你感觉不到神的时候，你可以照着神的应许祷告，继续读经、聚会，也可以和信得过的人谈谈。“在你面前有满足的喜乐”（诗 16:11），这是神给的应许。“如果有神，为什么他好像藏起来了？”一课谈了这个问题，“劳伦斯弟兄：在厨房里操练与神同在”一课讲了一个人怎样在日常生活中操练与神同在。<br>
-God's presence does not depend on our feelings. Many people in the Psalms felt that God was far away or had hidden his face (Psalm 13:1), and later experienced his presence again. When you cannot feel God, you can pray according to his promises, keep reading Scripture and gathering with the church, and talk with someone you trust. “In your presence is fullness of joy” (Psalm 16:11); this is God's promise. The lesson on why God seems hidden discusses this question, and the lesson on Brother Lawrence tells how one man practiced God's presence in daily life.
+神的同在不取决于我们的感觉。诗篇里有许多人感到神远离、掩面。诗篇 13 篇的作者问神：“你掩面不顾我要到几时呢？”（诗 13:1）。到了结尾，他说他倚靠神的慈爱，要向神歌唱（诗 13:5-6）。诗篇 88 篇没有这样的转变。诗人也问神为什么掩面（诗 88:14），全诗最后一句仍在“黑暗里”（诗 88:18），诗里没有说他后来好起来了。可是他每天仍向神呼求（诗 88:9）。<br>
+God's presence does not depend on our feelings. Many people in the Psalms felt that God was far away or had hidden his face. The writer of Psalm 13 asks God, “How long will you hide your face from me?” (Psalm 13:1). By the end he says that he trusts in God's loving kindness and will sing to him (Psalm 13:5-6). Psalm 88 has no such turn. Its writer also asks why God hides his face (Psalm 88:14), and the last line is still in “darkness” (Psalm 88:18). The psalm does not say that things got better for him. Yet he called on God every day (Psalm 88:9).
+
+所以，如果你正在哀伤，或者很久都感觉不到神，这不表示你没有信心。我们不能告诉你这种感觉什么时候会过去。你可以像这两位诗人一样，把难过照实告诉神。没有力气祷告的时候，可以请别人为你祷告。诗篇 16 篇的作者对神说：“在你面前有满足的喜乐”（诗 16:11），这是他的信靠和盼望，他没有说你现在应当有什么感觉。如果低落一直不退，请告诉信得过的人，也请找医生或心理辅导；如果有伤害自己的念头，请马上联系当地的紧急服务或危机热线。<br>
+So if you are grieving, or have felt nothing of God for a long time, this does not mean that you have no faith. We cannot tell you when the feeling will pass. Like these two psalmists, you can tell God plainly how much it hurts. When you have no strength to pray, you can ask others to pray for you. The writer of Psalm 16 says to God, “In your presence is fullness of joy” (Psalm 16:11). This is his trust and hope; he does not say what you should feel now. If the low mood does not lift, please tell someone you trust and see a doctor or counselor. If you have thoughts of harming yourself, contact local emergency services or a crisis line right away.
+
+“如果有神，为什么他好像藏起来了？”一课谈了这个问题，“劳伦斯弟兄：在厨房里操练与神同在”一课讲了一个人怎样在日常生活中操练与神同在。<br>
+The lesson on why God seems hidden discusses this question, and the lesson on Brother Lawrence tells how one man practiced God's presence in daily life.
 
 ## 神要亲自与他们同在 | God himself will be with them
 

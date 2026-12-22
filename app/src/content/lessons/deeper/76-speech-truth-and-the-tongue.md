@@ -37,7 +37,7 @@ check:
       - { zh: "只有对敌人说谎才可以", en: "Lying is permitted only to enemies" }
       - { zh: "说谎总是错的，即使为了救人", en: "Lying is always wrong, even to save someone" }
     answer: 2
-    explain: { zh: "奥古斯丁认为每一个谎言都是罪，只是罪责轻重不同。阿奎那也认为基督徒不可说谎。朋霍费尔则认为，为了从凶手手中救朋友，可以说谎，但无论怎样选择都带着罪疚。", en: "Augustine held that every lie is a sin, though some are more blameworthy than others. Aquinas also held that Christians may never lie. Bonhoeffer held that one should lie to save a friend from a murderer, though either choice carried guilt." }
+    explain: { zh: "奥古斯丁认为每一个谎言都是罪，只是罪责轻重不同。阿奎那也认为基督徒不可说谎。朋霍费尔则认为，为了从凶手手中救朋友，应当说谎，但无论怎样选择都带着罪疚。", en: "Augustine held that every lie is a sin, though some are more blameworthy than others. Aquinas also held that Christians may never lie. Bonhoeffer held that one should lie to save a friend from a murderer, though either choice carried guilt." }
   - q: { zh: "箴言 26:20 怎样描写传闲话？", en: "How does Proverbs 26:20 describe gossip?" }
     options:
       - { zh: "传闲话的人要被长老逐出城门", en: "The gossip shall be driven from the gate by the elders" }
@@ -56,6 +56,14 @@ sources:
     supports: { zh: "第 18、22 章：每一个谎言都是罪，但出于什么动机、在什么事上说谎，罪的轻重不同", en: "Chapters 18 and 22: every lie is a sin, though intention and subject make a great difference" }
   - label: { zh: "基督教对说谎的看法（维基百科）", en: "Christian views on lying (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Christian_views_on_lying"
+  - label: { zh: "《天主教教理》第 2485 条（美国天主教主教团）", en: "Catechism of the Catholic Church 2485 (United States Conference of Catholic Bishops)" }
+    url: "https://www.usccb.org/sites/default/files/flipbooks/catechism/597"
+    kind: primary
+    supports: { zh: "说谎按本性就是错的", en: "Lying is wrong by its very nature" }
+  - label: { zh: "我认识的人正受虐待，该不该报警？（美国全国家庭暴力热线）", en: "Someone I Know Is Being Abused. Should I Call the Police? (National Domestic Violence Hotline, US)" }
+    url: "https://www.thehotline.org/resources/someone-i-know-is-being-abused-should-i-call-the-police/"
+    kind: reference
+    supports: { zh: "没有得到受害人同意，一般不要替他报警；有立刻的危险时例外", en: "Do not normally call the police without the survivor's consent, except in immediate danger" }
 ---
 
 ## 诚实 | Truthfulness
@@ -91,6 +99,9 @@ The law says, “You shall not go around as a slanderer among your people” (Le
 
 在教会里，传闲话有时以“代祷事项”的样子出现。分享别人的难处之前，可以先问：这件事当事人愿意让人知道吗？我说出来，是为了帮助他，还是为了让自己显得知道得多？<br>
 In churches, gossip sometimes comes dressed as a prayer request. Before sharing someone else's troubles, ask: would this person want it known? Am I saying this to help them, or to look well informed?
+
+为了保护人而说出来，不算传闲话。如果受到虐待或伤害的是孩子，或者是不能保护自己的人，就要告诉有关机构，即使有人想隐瞒。如果受害的是成年人，先听他说，问他需要什么，帮助他联系专业机构；是否报警，一般由他自己决定。如果有人可能伤害自己，要告诉能帮助的人。有立刻的危险，先打当地的紧急电话。如果和对方见面不安全，就不要私下去找他对质。<br>
+Speaking up to protect someone is not gossip. If a child, or a person who cannot protect themselves, is being abused or harmed, tell the proper authorities, even if others want it hidden. If the person is an adult, listen first, ask what they need, and help them reach a specialist service; whether to go to the police is normally their decision. If someone may harm themselves, tell people who can help. In immediate danger, call your local emergency number first. If it is not safe to be with the other person, do not confront them privately.
 
 ## 舌头 | The tongue
 

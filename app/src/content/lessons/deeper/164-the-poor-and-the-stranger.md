@@ -32,7 +32,7 @@ check:
       - { zh: "因为他们在埃及也作过寄居的", en: "Because they too were foreigners in Egypt" }
       - { zh: "因为寄居的人会带来财富", en: "Because foreigners bring wealth" }
     answer: 1
-    explain: { zh: "申命记 10:19 说：“所以你们要怜爱寄居的，因为你们在埃及地也作过寄居的。”以色列人自己的经历，成了他们善待外人的理由。神自己也是“爱护寄居的”（10:18）。", en: "Deuteronomy 10:19: “Therefore love the foreigner, for you were foreigners in the land of Egypt.” Israel's own history became their reason to treat outsiders well. God himself loves the foreigner (10:18)." }
+    explain: { zh: "申命记 10:19 说：“所以你们要怜爱寄居的，因为你们在埃及地也作过寄居的。”以色列人自己的经历，成了他们善待外人的理由。神自己也“怜爱寄居的”（10:18）。", en: "Deuteronomy 10:19: “Therefore love the foreigner, for you were foreigners in the land of Egypt.” Israel's own history became their reason to treat outsiders well. God himself loves the foreigner (10:18)." }
   - q: { zh: "路得在谁的田里拾取麦穗？", en: "In whose field did Ruth glean?" }
     options:
       - { zh: "波阿斯的田", en: "Boaz's field" }
@@ -44,7 +44,7 @@ check:
 
 ## 神的心 | God's heart
 
-摩西说，神“为孤儿寡妇伸冤，又怜爱寄居的，赐给他衣食。所以你们要怜爱寄居的，因为你们在埃及地也作过寄居的”（申 10:18-19）。以色列人记得自己作过奴仆和寄居的，就要善待今天的弱者。“欺压贫寒的，是辱没造他的主；怜悯穷乏的，乃是尊敬主”（箴 14:31）。“怜悯贫穷的，就是借给耶和华”（箴 19:17）。<br>
+摩西说，神“为孤儿寡妇伸冤，又怜爱寄居的，赐给他衣食。所以你们要怜爱寄居的，因为你们在埃及地也作过寄居的”（申 10:18-19）。以色列人记得自己作过奴仆和寄居的，就要善待他们中间的弱者。“欺压贫寒的，是辱没造他的主；怜悯穷乏的，乃是尊敬主”（箴 14:31）。“怜悯贫穷的，就是借给耶和华”（箴 19:17）。<br>
 Moses says God “executes justice for the fatherless and widow and loves the foreigner in giving him food and clothing. Therefore love the foreigner, for you were foreigners in the land of Egypt” (Deuteronomy 10:18-19). Remembering that they had been slaves and foreigners, Israel was to treat the vulnerable well. “He who oppresses the poor shows contempt for his Maker, but he who is kind to the needy honors him” (Proverbs 14:31). “He who has pity on the poor lends to Yahweh” (Proverbs 19:17).
 
 ## 律法里的具体做法 | Concrete provisions in the law

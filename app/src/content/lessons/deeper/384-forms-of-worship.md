@@ -15,11 +15,35 @@ sources:
   - label: { zh: "《威斯敏斯特信条》第 21 章", en: "Westminster Confession of Faith, chapter 21" }
     url: "https://bpc.org/wcf-ch-21"
     kind: primary
-    supports: { zh: "21.1：敬拜真神可蒙悦纳的方式由神自己设立，不可用圣经没有规定的方式", en: "21.1: the acceptable way of worshipping God is instituted by himself, and not in any way not prescribed in Scripture" }
-  - label: { zh: "礼仪（大英百科全书）", en: "Liturgy (Britannica)" }
-    url: "https://britannica.com/topic/liturgy"
-  - label: { zh: "公祷书（大英百科全书）", en: "Book of Common Prayer (Britannica)" }
-    url: "https://britannica.com/topic/Book-of-Common-Prayer"
+    supports: { zh: "21.1：敬拜真神可蒙悦纳的方式由神自己设立，不可用圣经没有规定的方式；21.5：读经、讲道和听道是日常敬拜的部分", en: "21.1: the acceptable way of worshipping God is instituted by himself, and not in any way not prescribed in Scripture; 21.5: reading, preaching and hearing the word are parts of ordinary worship" }
+  - label: { zh: "殉道者游斯丁：《第一护教书》65–67 章（英译，New Advent）", en: "Justin Martyr, First Apology, chapters 65–67 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0126.htm"
+    kind: primary
+    supports: { zh: "2 世纪的主日聚会：读经、讲解、祷告、圣餐", en: "Sunday worship in the second century: readings, instruction, prayer, Eucharist" }
+  - label: { zh: "迈延多夫：东正教的崇拜（Christian History）", en: "Paul Meyendorff on Orthodox worship: Taste of Glory (Christian History)" }
+    url: "https://www.christianitytoday.com/history/issues/issue-54/taste-of-glory.html"
+    kind: reference
+    supports: { zh: "圣像、香、祭衣和歌唱；崇拜是预尝神的国", en: "Icons, incense, vestments and singing; worship as a foretaste of the kingdom" }
+  - label: { zh: "圣礼仪（OrthodoxWiki）", en: "Divine Liturgy (OrthodoxWiki)" }
+    url: "https://orthodoxwiki.org/Divine_Liturgy"
+    kind: reference
+    supports: { zh: "圣礼仪是圣餐崇拜", en: "The Divine Liturgy is a eucharistic service" }
+  - label: { zh: "弥撒的结构和意义（美国天主教主教团）", en: "The Structure and Meaning of the Mass (United States Conference of Catholic Bishops)" }
+    url: "https://www.usccb.org/offices/public-affairs/structure-and-meaning-mass"
+    kind: primary
+    supports: { zh: "主日的圣言礼仪有三段读经", en: "Three readings in the Sunday liturgy of the Word" }
+  - label: { zh: "新的英语礼仪（剑桥大学图书馆）", en: "The new English liturgy (Cambridge University Library)" }
+    url: "https://exhibitions.lib.cam.ac.uk/reformation/?p=362"
+    kind: reference
+    supports: { zh: "1549 年 1 月 21 日的《划一法案》和第一版《公祷书》", en: "The Act of Uniformity of 21 January 1549 and the first Book of Common Prayer" }
+  - label: { zh: "公祷书（《天主教百科全书》，New Advent）", en: "Book of Common Prayer (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/02678c.htm"
+    kind: reference
+    supports: { zh: "第一版用英语，主要由克兰麦编写", en: "The first version was in English and mostly written by Cranmer" }
+  - label: { zh: "为什么用礼仪？（加拿大信义会）", en: "Why Liturgy? (The Canadian Lutheran)" }
+    url: "https://www.canadianlutheran.ca/why-liturgy/"
+    kind: primary
+    supports: { zh: "礼文大多出自圣经，也和历代教会相连", en: "The words come mostly from the Bible and connect us to the church through the ages" }
   - label: { zh: "规范性原则（维基百科）", en: "Regulative principle of worship (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Regulative_principle_of_worship"
 scripture:
@@ -50,7 +74,7 @@ check:
       - { zh: "1054 年", en: "1054" }
       - { zh: "1807 年", en: "1807" }
     answer: 0
-    explain: { zh: "根据大英百科全书，第一版在 1549 年获准使用，主要由克兰麦预备。", en: "According to Britannica, the first version was authorized in 1549 and mainly prepared by Thomas Cranmer." }
+    explain: { zh: "1549 年的《划一法案》规定在英格兰使用第一版《公祷书》。这一版主要由克兰麦编写。", en: "The Act of Uniformity of 1549 required the first version to be used in England. Thomas Cranmer wrote most of it." }
 ---
 
 ## 新约里的聚会 | Gatherings in the New Testament
@@ -60,13 +84,13 @@ The New Testament gives no complete order of service, but it records what the ea
 
 ## 礼仪传统 | Liturgical traditions
 
-许多教会使用固定的礼文和礼仪。大英百科全书说，早期教会礼仪的中心是圣餐；东正教的“圣礼仪”用香、祭衣、圣像和音乐，戏剧性地表现神拯救的作为。天主教的弥撒里，圣言礼仪通常有三段读经。英国圣公会使用《公祷书》：第一版在 1549 年为英格兰教会批准使用，主要由克兰麦预备，用的是英语。礼仪传统的理由是：固定的礼文把整本圣经的故事带进每一次崇拜，让会众一同用历代信徒用过的话祷告。“天主教、东正教和新教：三大传统概览”一课介绍了这些传统。<br>
-Many churches use set texts and rites. Britannica says the central focus of the early church's liturgy was the Eucharist, and that the divine liturgy of the Eastern Orthodox churches gives a dramatic portrayal of God's work of salvation, uniting incense, vestments, icons, and music. In the Catholic Mass the liturgy of the Word typically has three readings. The Anglican churches use the Book of Common Prayer; its first version was authorized for the Church of England in 1549, was prepared mainly by Thomas Cranmer, and was in English. The reasoning of liturgical traditions is that set texts bring the whole biblical story into every service and let the congregation pray together in words believers have used through the centuries. The lesson on the three great traditions introduces these traditions.
+许多教会使用固定的礼文和礼仪。2 世纪的殉道者游斯丁记载，信徒在星期日聚会，读使徒和先知的书，听讲解，祷告，然后领圣餐。他也说，主领的人尽自己的能力祷告，所以这段记载说明了聚会的次序，没有说祷文是固定的。东正教的“圣礼仪”也以圣餐为中心，用香、祭衣、圣像和歌唱，让会众预先尝到神国的滋味。天主教主日弥撒的圣言礼仪有三段读经。圣公会有《公祷书》：第一版在 1549 年由国会法案规定在英格兰使用，主要由克兰麦编写，用的是英语。关于使用固定礼文的理由，一位信义宗牧师说，礼文的话大多取自圣经，也让会众和历代的教会连在一起。“天主教、东正教和新教：三大传统概览”一课介绍了这些传统。<br>
+Many churches use set texts and rites. In the second century Justin Martyr recorded that believers met on Sunday, read the writings of the apostles and prophets, heard them explained, prayed, and then shared the Eucharist. He also says that the leader prayed “according to his ability,” so he shows an order of service and does not say that the prayers were fixed. The Orthodox Divine Liturgy also centers on the Eucharist, and uses incense, vestments, icons, and singing to give worshippers a foretaste of God's kingdom. In the Catholic Sunday Mass the liturgy of the Word has three readings. The Anglican churches have the Book of Common Prayer; an act of Parliament required the first version to be used in England in 1549, and it was written mainly by Thomas Cranmer, in English. As a reason for using set texts, one Lutheran pastor says that most of the words come from the Bible, and that they join the congregation with the church through the ages. The lesson on the three great traditions introduces these traditions.
 
 ## 以讲道为中心 | Centered on preaching
 
-宗教改革以后，许多改革宗教会的崇拜特别强调讲解神的话。大英百科全书说，改革宗的礼仪“强调讲道”。保守的改革宗教会持守所谓的“规范性原则”：公共崇拜只使用圣经所吩咐的要素；另一种看法常被称为“标准性原则”：凡是圣经没有禁止、又合乎教会一般做法的，都可以在崇拜中使用。这两种看法都想忠于圣经，只是对“圣经没有说的”怎样处理有不同的判断。“怎样听讲道”一课讲了怎样在讲道中领受。<br>
-After the Reformation, the worship of many Reformed churches placed special emphasis on expounding God's word; Britannica says Reformed liturgy involved “emphasizing the preaching of the word.” Conservative Reformed churches hold what is called the regulative principle: public worship uses only the elements Scripture commands. Another view, often called the normative principle, holds that whatever Scripture does not prohibit is permitted in worship, provided it agrees with the church's general practice. Both views seek to be faithful to Scripture; they judge differently how to treat what Scripture does not address. The lesson on listening to a sermon discusses receiving the preached word.
+宗教改革以后，许多改革宗教会的崇拜特别强调讲解神的话。《威斯敏斯特信条》把读经、讲道和专心听道列在日常的敬拜里。保守的改革宗教会持守所谓的“规范性原则”：公共崇拜只使用圣经所吩咐的要素；另一种看法常被称为“标准性原则”：凡是圣经没有禁止、又合乎教会一般做法的，都可以在崇拜中使用。这两种看法都想忠于圣经，只是对“圣经没有说的”怎样处理有不同的判断。“怎样听讲道”一课讲了怎样在讲道中领受。<br>
+After the Reformation, the worship of many Reformed churches placed special emphasis on expounding God's word. The Westminster Confession lists Bible reading, preaching, and careful hearing of the word among the parts of ordinary worship. Conservative Reformed churches hold what is called the regulative principle: public worship uses only the elements Scripture commands. Another view, often called the normative principle, holds that whatever Scripture does not prohibit is permitted in worship, provided it agrees with the church's general practice. Both views seek to be faithful to Scripture; they judge differently how to treat what Scripture does not address. The lesson on listening to a sermon discusses receiving the preached word.
 
 ## 比较自由的敬拜 | Freer forms of worship
 

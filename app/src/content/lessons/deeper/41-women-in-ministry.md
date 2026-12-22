@@ -3,8 +3,8 @@ title:
   zh: "女性在教会中的服事：几种看法"
   en: "Women in church ministry: several views"
 summary:
-  zh: "女性可以作牧师、长老或神父吗？天主教和东正教只按立男性，新教内部有互补派和平等派。双方引用的经文和理由。"
-  en: "May women serve as pastors, elders or priests? Catholic and Orthodox churches ordain only men, and Protestants divide into complementarian and egalitarian views. The texts and reasons on each side."
+  zh: "女性可以作牧师、长老或神父吗？天主教和东正教只按立男性作神父和主教，新教内部有互补派和平等派。双方引用的经文和理由。"
+  en: "May women serve as pastors, elders or priests? Catholic and Orthodox churches ordain only men as priests and bishops, and Protestants divide into complementarian and egalitarian views. The texts and reasons on each side."
 unit: church-teaching
 order: 7
 minutes: 10
@@ -48,10 +48,18 @@ check:
 sources:
   - label: { zh: "《但弗斯宣言》（Carolina University 转载）", en: "The Danvers Statement (reproduced by Carolina University)" }
     url: "https://divinity.carolinau.edu/danvers-statement"
+  - label: { zh: "《浸信会信仰与信息》（2000 年版，2023 年修订，美南浸信会）", en: "The Baptist Faith and Message (2000, amended 2023; Southern Baptist Convention)" }
+    url: "https://bfm.sbc.net/bfm2000/"
+    kind: primary
+    supports: { zh: "第 6 条：牧师／长老／监督的职分只限于男性；2023 年 6 月 14 日修订", en: "Article VI: the office of pastor/elder/overseer is limited to men; amended 14 June 2023" }
   - label: { zh: "CBE 的历史", en: "History of CBE (CBE International)" }
     url: "https://www.cbeinternational.org/primary_page/history-of-cbe/"
   - label: { zh: "若望保禄二世：《司铎圣秩》（1994）", en: "John Paul II, Ordinatio sacerdotalis (1994)" }
     url: "https://www.newadvent.org/library/docs_jp02os.htm"
+  - label: { zh: "按立女性的问题（美国东正教会）", en: "Ordination of Women (Orthodox Church in America)" }
+    url: "https://www.oca.org/questions/priesthoodmonasticism/ordination-of-women"
+    kind: primary
+    supports: { zh: "东正教不按立女性作神父和主教的理由：圣传；没有人有权利要求圣职", en: "Orthodox reasons for not ordaining women as priests or bishops: Holy Tradition, and no one has a right to ordination" }
   - label: { zh: "美南浸信会不接受女牧师，维持开除马鞍峰教会的决定（NPR，2023）", en: "Southern Baptists say no to women pastors, uphold expulsion of Saddleback megachurch (NPR, 2023)" }
     url: "https://www.npr.org/2023/06/14/1182141691/southern-baptist-convention-sbc-women-pastors-saddleback-megachurch"
   - label: { zh: "穆拉利就任坎特伯雷大主教（NPR，2026）", en: "Sarah Mullally installed as Archbishop of Canterbury (NPR, 2026)" }
@@ -65,13 +73,13 @@ All traditions agree that men and women alike are made in God's image, saved in 
 
 ## 天主教和东正教 | Catholic and Orthodox
 
-天主教和东正教都只按立男性为神父和主教。1994 年 5 月 22 日，教宗若望保禄二世发表《司铎圣秩》（Ordinatio sacerdotalis），宣告“教会完全没有权柄授予女性司铎圣职”，并说这个判断要由全体信徒“确定地持守”。主要的理由是，基督自由地只拣选了男性作使徒。信函也说，马利亚没有领受使徒的职分，可见这并不表示女性的尊严比较低。<br>
-The Catholic and Orthodox churches ordain only men as priests and bishops. On 22 May 1994 Pope John Paul II issued Ordinatio sacerdotalis, declaring that “the Church has no authority whatsoever to confer priestly ordination on women” and that “this judgment is to be definitively held by all the Church's faithful.” The main reason given is that Christ freely chose only men as his apostles. The letter adds that Mary did not receive the apostolic mission, which shows that this does not mean women have lesser dignity.
+天主教和东正教都只按立男性为神父和主教。1994 年 5 月 22 日，教宗若望保禄二世发表《司铎圣秩》（Ordinatio sacerdotalis），宣告“教会完全没有权柄授予女性司铎圣职”，并说这个判断要由全体信徒“确定地持守”。信函提出的主要理由是，基督自由地只拣选了男性作使徒。信函也说，马利亚没有领受使徒的职分，可见这并不表示女性的尊严比较低。东正教有自己的说明。美国东正教会说，不按立女性作神父和主教是出于教会的圣传，并说无论男女，没有人有权利要求领受圣职。<br>
+The Catholic and Orthodox churches ordain only men as priests and bishops. On 22 May 1994 Pope John Paul II issued Ordinatio sacerdotalis, declaring that “the Church has no authority whatsoever to confer priestly ordination on women” and that “this judgment is to be definitively held by all the Church's faithful.” The main reason the letter gives is that Christ freely chose only men as his apostles. The letter adds that Mary did not receive the apostolic mission, which shows that this does not mean women have lesser dignity. The Orthodox explain the practice in their own way. The Orthodox Church in America says that not ordaining women as priests or bishops is a matter of Holy Tradition, and that no one, man or woman, has a right to ordination.
 
 ## 新教里的两种主要看法 | Two main Protestant views
 
-**互补派**（complementarian）：男女同样尊贵，在家庭和教会里有不同而互补的角色。1987 年 12 月，一批福音派领袖在美国但弗斯（Danvers）起草宣言，1988 年 11 月由“圣经男女议会”（CBMW）发表。宣言说，“教会里有些治理和教导的职分只属于男性”。美南浸信会的《浸信会信仰与信息》（2000 年版）说：“牧师的职分按圣经的资格只限于男性。”<br>
-**Complementarian**: Men and women are equal in dignity and have different, complementary roles in the home and the church. In December 1987 a group of evangelical leaders drafted a statement at Danvers, Massachusetts, published in November 1988 by the Council on Biblical Manhood and Womanhood (CBMW). It says that “some governing and teaching roles within the church are restricted to men.” The Southern Baptist Convention's Baptist Faith and Message (2000) says, “The office of pastor is limited to men as qualified by Scripture.”
+**互补派**（complementarian）：男女同样尊贵，在家庭和教会里有不同而互补的角色。1987 年 12 月，一批福音派领袖在美国但弗斯（Danvers）起草宣言，1988 年 11 月由“圣经男女议会”（CBMW）发表。宣言说，“教会里有些治理和教导的职分只属于男性”。美南浸信会的《浸信会信仰与信息》（2000 年版，2023 年修订）说：“牧师／长老／监督的职分按圣经的资格只限于男性。”<br>
+**Complementarian**: Men and women are equal in dignity and have different, complementary roles in the home and the church. In December 1987 a group of evangelical leaders drafted a statement at Danvers, Massachusetts, published in November 1988 by the Council on Biblical Manhood and Womanhood (CBMW). It says that “some governing and teaching roles within the church are restricted to men.” The Southern Baptist Convention's Baptist Faith and Message (2000, amended in 2023) says that “the office of pastor/elder/overseer is limited to men as qualified by Scripture.”
 
 **平等派**（egalitarian）：所有职分都向男女开放，按恩赐和呼召来分配。1988 年 1 月 2 日，“基督徒圣经平等协会”（CBE）成立，第一项主要工作是发表《男人、女人与圣经平等》，提出女性在教会和家庭中一同领导的圣经理由。<br>
 **Egalitarian**: All offices are open to men and women and are assigned by gifting and calling. Christians for Biblical Equality (CBE) was founded on 2 January 1988. Its first major project was the statement “Men, Women, and Biblical Equality,” which set out the biblical case for women's shared leadership in church and family.
@@ -95,8 +103,8 @@ Egalitarians often cite:
   “There is neither... male nor female; for you are all one in Christ Jesus” (Galatians 3:28).
 - 女先知底波拉作以色列的士师（士 4:4）；五旬节时彼得引用约珥书，说“你们的儿女要说预言”（徒 2:17）；哥林多教会有女性在聚会中祷告和说预言（林前 11:5）。<br>
   The prophetess Deborah judged Israel (Judges 4:4); at Pentecost Peter quoted Joel, “Your sons and your daughters will prophesy” (Acts 2:17); women prayed and prophesied in the Corinthian church's meetings (1 Corinthians 11:5).
-- 保罗举荐的非比是坚革哩教会的执事（罗 16:1，原文 diakonos）；亚波罗讲道以后，百基拉和丈夫亚居拉“就接他来，将神的道给他讲解更加详细”（徒 18:26）；犹尼亚“在使徒中是有名望的”（罗 16:7）。<br>
-  Phoebe, whom Paul commends, was a servant (Greek diakonos) of the church at Cenchreae (Romans 16:1); after Apollos preached, Priscilla and her husband Aquila “took him aside, and explained to him the way of God more accurately” (Acts 18:26); Junia was “notable among the apostles” (Romans 16:7).
+- 保罗举荐的非比是坚革哩教会的 diakonos（可译“执事”或“仆人”，罗 16:1）；亚波罗讲道以后，百基拉和丈夫亚居拉“就接他来，将神的道给他讲解更加详细”（徒 18:26）；犹尼亚“在使徒中是有名望的”（罗 16:7）。<br>
+  Phoebe, whom Paul commends, was a diakonos (Greek, “deacon” or “servant”) of the church at Cenchreae (Romans 16:1); after Apollos preached, Priscilla and her husband Aquila “took him aside, and explained to him the way of God more accurately” (Acts 18:26); Junia was “notable among the apostles” (Romans 16:7).
 - 平等派认为，提前 2:12 和林前 14:34-35 针对的是当时具体教会的问题，例如没有受过教导的人传讲错误的教训。<br>
   Egalitarians argue that 1 Timothy 2:12 and 1 Corinthians 14:34-35 address specific problems in those churches, such as untaught people spreading false teaching.
 

@@ -40,12 +40,24 @@ check:
       - { zh: "求那厚赐与众人、也不斥责人的神", en: "Ask God, who gives generously without reproach" }
     answer: 2
     explain: { zh: "雅各书 1:5 说：“你们中间若有缺少智慧的，应当求那厚赐与众人、也不斥责人的神，主就必赐给他。”神不会因为人来求智慧就责备他。", en: "James 1:5: if any of you lacks wisdom, ask God, who gives to all generously and without reproach, and it will be given. God does not scold those who ask." }
+sources:
+  - label: { zh: "神的智慧（波普《基督教神学纲要》第一卷选段）", en: "Divine Wisdom (from William Burt Pope, A Compendium of Christian Theology, vol. 1)" }
+    url: "https://evangelicalarminians.org/william-burt-pope-divine-attributes-related-to-the-creature-part-4-wisdom/"
+    kind: primary
+    supports: { zh: "神以最好的方法达到最高的目的", en: "God reaches the highest ends by the best means" }
+  - label: { zh: "神的可传递属性（Christianity Today，1961，加尔文神学院系统神学教授）", en: "The Communicable Attributes of God (Christianity Today, 1961, by a professor at Calvin Theological Seminary)" }
+    url: "https://christianitytoday.com/ct/1961/march-13/basic-christian-doctrines-5-communicable-attributes-of-god.html"
+    supports: { zh: "智慧就是运用知识去达到目标", en: "Wisdom means using knowledge to reach a goal" }
+  - label: { zh: "阿奎那《驳异大全》第二卷第 24 章：神凭智慧行事", en: "Thomas Aquinas, Summa Contra Gentiles, Book II, chapter 24: That God acts by His Wisdom" }
+    url: "https://www3.nd.edu/~maritain/jmc/etext/gc2_24.htm"
+    kind: primary
+    supports: { zh: "万物有次序、有目的，显出神的智慧", en: "The order and purpose of things show God's wisdom" }
 ---
 
 ## 深哉，神的智慧 | The depth of God's wisdom
 
-保罗在罗马书 9–11 章讨论了一个难题：神怎样对待以色列人和外邦人。讲到最后，他停下解释，发出赞叹：“深哉，神丰富的智慧和知识！他的判断何其难测！他的踪迹何其难寻！”（罗 11:33）。他又问：“谁知道主的心？谁作过他的谋士呢？”（罗 11:34）。神学家常说，神的智慧指他总知道什么是最好的目的，也知道用什么方法达到这个目的。神的知识是知道一切，神的智慧是把一切安排得恰当。“神是怎样的神：神的属性和几场争论”一课介绍了神的属性。<br>
-In Romans 9–11 Paul wrestles with a hard question: how God deals with Israel and the Gentiles. At the end he stops explaining and breaks into praise: “Oh the depth of the riches both of the wisdom and the knowledge of God! How unsearchable are his judgments, and his ways past tracing out!” (Romans 11:33). He also asks, “For who has known the mind of the Lord? Or who has been his counselor?” (Romans 11:34). Theologians often say that God's wisdom means he always knows the best ends and the best means to reach them. God's knowledge is knowing all things; God's wisdom is ordering all things well. The lesson on the attributes of God introduces God's attributes.
+保罗在罗马书 9–11 章讨论了一个难题：神怎样对待以色列人和外邦人。讲到最后，他停下解释，发出赞叹：“深哉，神丰富的智慧和知识！他的判断何其难测！他的踪迹何其难寻！”（罗 11:33）。他又问：“谁知道主的心？谁作过他的谋士呢？”（罗 11:34）。阿民念派的神学家波普（William Burt Pope）这样说明神的智慧：神运用他的知识，以最好的方法达到最高的目的。一位改革宗的神学教授也说，智慧就是运用知识去达到目标。天主教神学家阿奎那说，神造万物，使它们有次序、各有目的，这显出他的智慧。神的知识是知道一切，神的智慧是把一切安排得恰当。“神是怎样的神：神的属性和几场争论”一课介绍了神的属性。<br>
+In Romans 9–11 Paul wrestles with a hard question: how God deals with Israel and the Gentiles. At the end he stops explaining and breaks into praise: “Oh the depth of the riches both of the wisdom and the knowledge of God! How unsearchable are his judgments, and his ways past tracing out!” (Romans 11:33). He also asks, “For who has known the mind of the Lord? Or who has been his counselor?” (Romans 11:34). The Arminian theologian William Burt Pope explains God's wisdom this way: God uses his knowledge to reach the highest ends by the best means. A Reformed professor of theology likewise says that wisdom means using knowledge to reach a goal. The Catholic theologian Thomas Aquinas says that God made all things in order and for an end, and that this shows his wisdom. God's knowledge is knowing all things; God's wisdom is ordering all things well. The lesson on the attributes of God introduces God's attributes.
 
 ## 用智慧创造 | Creation by wisdom
 

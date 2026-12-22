@@ -40,6 +40,19 @@ check:
       - { zh: "从亲眼看见神迹奇事来", en: "From seeing signs and miracles with one’s own eyes" }
     answer: 0
     explain: { zh: "罗马书 10:17 说：“可见，信道是从听道来的，听道是从基督的话来的。”前面几节说，没有传道的，人怎能听见（10:14）。", en: "Romans 10:17: “So faith comes by hearing, and hearing by the word of God.” Just before, Paul asks how they will hear without someone preaching (10:14)." }
+sources:
+  - label: { zh: "屈梭多模《以弗所书讲道》第 4 篇（New Advent）", en: "John Chrysostom, Homily 4 on Ephesians (New Advent)" }
+    url: "https://www.newadvent.org/fathers/230104.htm"
+    kind: primary
+    supports: { zh: "信心也不是出于我们自己", en: "Faith too is not from ourselves" }
+  - label: { zh: "加尔文《以弗所书注释》2:8（CCEL）", en: "John Calvin, Commentary on Ephesians 2:8 (CCEL)" }
+    url: "https://www.ccel.org/ccel/calvin/calcom41.iv.iii.iii.html"
+    kind: primary
+    supports: { zh: "“神所赐的”指得救", en: "“The gift of God” is salvation" }
+  - label: { zh: "古人怎样读以弗所书 2:8-10（Matthew Olliffe，福音联盟澳大利亚）", en: "Is Faith the Gift of God? Reading Ephesians 2:8-10 with the Ancients (Matthew Olliffe, The Gospel Coalition Australia)" }
+    url: "https://au.thegospelcoalition.org/article/is-faith-the-gift-of-god-reading-ephesians-28-10-with-the-ancients/"
+    kind: reference
+    supports: { zh: "两种读法各有哪些人主张", en: "Who has held each of the two readings" }
 ---
 
 ## 所望之事的实底 | Assurance of things hoped for
@@ -50,12 +63,12 @@ Hebrews says, “Now faith is assurance of things hoped for, proof of things not
 ## 鬼魔也信 | The demons also believe
 
 雅各说：“你信神只有一位，你信的不错；鬼魔也信，却是战惊。”（雅 2:19）。知道神存在、同意关于神的事实，还不是圣经所说的得救的信心。许多神学家，特别是宗教改革以后的新教神学家，把信心分成三个方面：知道（知道福音说了什么）、认同（承认这是真的）、信靠（把自己交托给基督）。保罗说，他“知道我所信的是谁，也深信他能保全我所交付他的……直到那日”（提后 1:12）。信心最终信靠的，是一位活的神。“读雅各书 2 章：不可按外貌待人，信心没有行为是死的”一课谈了这一点。<br>
-James says, “You believe that God is one. You do well. The demons also believe, and shudder” (James 2:19). Knowing that God exists and agreeing with facts about him is not yet the saving faith Scripture describes. Many theologians, especially Protestant theologians since the Reformation, describe faith as having three aspects: knowing (what the gospel says), agreeing (that it is true), and trusting (entrusting oneself to Christ). Paul says, “I know him whom I have believed, and I am persuaded that he is able to guard that which I have committed to him against that day” (2 Timothy 1:12). In the end faith trusts a person and more than a set of claims. The lesson on James 2 discusses this.
+James says, “You believe that God is one. You do well. The demons also believe, and shudder” (James 2:19). Knowing that God exists and agreeing with facts about him is not yet the saving faith Scripture describes. Many theologians, especially Protestant theologians since the Reformation, describe faith as having three aspects: knowing (what the gospel says), agreeing (that it is true), and trusting (entrusting oneself to Christ). Paul says, “I know him whom I have believed, and I am persuaded that he is able to guard that which I have committed to him against that day” (2 Timothy 1:12). In the end, the one whom faith trusts is the living God. The lesson on James 2 discusses this.
 
-## 信心是神所赐的 | Faith is God's gift
+## 信心和神的恩赐 | Faith and God's gift
 
-“你们得救是本乎恩，也因着信；这并不是出于自己，乃是神所赐的”（弗 2:8）。信心不是我们挣来的功劳，好像拿来和神交换救恩；信心是空着手接受神所给的。约翰写福音书，是“要叫你们信耶稣是基督，是神的儿子，并且叫你们信了他，就可以因他的名得生命”（约 20:31）。“称义和成圣：神的宣告和一生的改变”一课谈了因信称义。<br>
-“For by grace you have been saved through faith, and that not of yourselves; it is the gift of God” (Ephesians 2:8). Faith is no merit we earn and trade to God for salvation; it is an empty hand receiving what God gives. John wrote his Gospel so “that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name” (John 20:31). The lesson on justification and sanctification discusses justification by faith.
+“你们得救是本乎恩，也因着信；这并不是出于自己，乃是神所赐的”（弗 2:8）。这里“神所赐的”指什么，解释不同：有人认为指信心，例如屈梭多模说信心也不是出于我们自己；有人认为指整个得救的事，例如加尔文。两种读法都同意，没有人可以自夸（弗 2:9）。信心不是我们挣来的功劳，好像拿来和神交换救恩；信心是空着手接受神所给的。约翰写福音书，是“要叫你们信耶稣是基督，是神的儿子，并且叫你们信了他，就可以因他的名得生命”（约 20:31）。“称义和成圣：神的宣告和一生的改变”一课谈了因信称义。<br>
+“For by grace you have been saved through faith, and that not of yourselves; it is the gift of God” (Ephesians 2:8). Readers explain “the gift” in different ways. Some take it to be faith; Chrysostom, for example, said that faith too is not from ourselves. Others, such as Calvin, take it to be salvation as a whole. Both readings agree that no one can boast (Ephesians 2:9). Faith is no merit we earn and trade to God for salvation; it is an empty hand receiving what God gives. John wrote his Gospel so “that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name” (John 20:31). The lesson on justification and sanctification discusses justification by faith.
 
 ## 信心和爱心、行为 | Faith, love, and works
 
