@@ -3,14 +3,15 @@ title:
   zh: "学习忍耐：对人、对事，也对自己"
   en: "Learning patience: with people, with circumstances, and with ourselves"
 summary:
-  zh: "忍耐是圣灵的果子，神自己不轻易发怒。对人、对事、也对自己学习忍耐，像农夫等候秋雨春雨。"
-  en: "Patience is a fruit of the Spirit, and God himself is slow to anger. Learning patience with people, circumstances and yourself, like a farmer waiting for rain."
+  zh: "神不轻易发怒。这一课看保罗怎样讲对人忍耐，雅各怎样讲等雨的农夫，也讲有危险可以离开，有病要看医生。"
+  en: "God is slow to anger. This lesson looks at what Paul says about patience with people and at James's farmer who waits for rain. It also says that you may leave danger, and that illness needs a doctor."
 unit: living-heart
 order: 12
 minutes: 6
 status: published
 review: checked
 art: four-clocks
+steps: true
 scripture:
   - ref: 以弗所书 4:2
     refEn: Ephesians 4:2
@@ -24,80 +25,79 @@ scripture:
       en: "Be patient therefore, brothers, until the coming of the Lord. Behold, the farmer waits for the precious fruit of the earth, being patient over it, until it receives the early and late rain. You also be patient. Establish your hearts, for the coming of the Lord is at hand."
 reflect:
   - { zh: "你最容易对谁、对什么事失去耐性？那时你心里在想什么？", en: "With whom, or with what, do you most easily lose patience? What is going on inside you at those times?" }
-  - { zh: "保罗说，耶稣基督在他这“罪魁”身上显明了一切的忍耐。想到神怎样忍耐你，会怎样改变你对别人的态度？", en: "Paul says Jesus Christ displayed all his patience in him, the foremost of sinners. How might remembering God's patience with you change your attitude toward others?" }
+  - { zh: "谁曾经很有耐心地待你？他做了什么？", en: "Who has been very patient with you? What did that person do?" }
 check:
-  - q: { zh: "雅各用什么比喻来讲忍耐？", en: "What picture does James use to describe patience?" }
+  - q: { zh: "小组里的阿文失业以后很灰心，三次没有来。组长想：“他不守规矩。”从帖撒罗尼迦前书 5:14 看，组长怎样做比较好？", en: "Since he lost his job, Wen has been discouraged and has missed his small group three times. The leader thinks, “He is disorderly.” Going by 1 Thessalonians 5:14, what would be better for the leader to do?" }
+    section: 2
     options:
-      - { zh: "商人等候船到", en: "A merchant awaiting ships" }
-      - { zh: "农夫等候秋雨春雨", en: "A farmer waiting for the rains" }
-      - { zh: "士兵等候出征", en: "A soldier awaiting battle" }
+      - { zh: "写信警戒他，叫他下星期要来", en: "Write to admonish him, and tell him to come next week" }
+      - { zh: "去看看他，听他说，也鼓励他", en: "Go to see him, listen to him, and encourage him" }
+      - { zh: "先不找他，等他自己想明白", en: "Leave him alone until he has worked it out himself" }
     answer: 1
-    explain: { zh: "雅各书 5:7 说，看哪，农夫忍耐等候地里宝贵的出产，直到得了秋雨春雨。庄稼要按季节生长，不能催。", en: "James 5:7: the farmer waits patiently for the precious fruit of the earth until it receives the early and late rains. Crops grow by seasons and cannot be hurried." }
-  - q: { zh: "箴言说，不轻易发怒的人胜过什么？", en: "According to Proverbs, one who is slow to anger is better than whom?" }
+    explain: { zh: "保罗先分清楚一个人是哪一种情形，再说怎样待他。阿文是灰心，警戒帮不了他。组长也可以问他缺不缺饭钱。", en: "Paul first looks at what is the matter with a person, and then says how to treat him. Wen is discouraged, and admonishing does not help him. The leader can also ask whether he has enough money for food." }
+  - q: { zh: "小罗胸口痛了几个星期。他说：“我要像雅各书 5:7 的农夫一样忍耐，不去看医生。”可以怎样回答？", en: "For some weeks Luo has had pain in his chest. He says, “I want to be patient like the farmer in James 5:7, so I am not going to a doctor.” What could one answer?" }
+    section: 3
     options:
-      - { zh: "勇士", en: "The mighty" }
-      - { zh: "富人", en: "The rich" }
-      - { zh: "智者", en: "The wise" }
-    answer: 0
-    explain: { zh: "箴言 16:32 说，不轻易发怒的，胜过勇士；治服己心的，强如取城。箴言看重能管住自己脾气的人，胜过攻下一座城的人。", en: "Proverbs 16:32: one slow to anger is better than the mighty, and one who rules his spirit than one who takes a city. Proverbs values a person who rules their temper above one who takes a city." }
-  - q: { zh: "这一课说，忍耐不等于什么？", en: "According to this lesson, what does patience not mean?" }
+      - { zh: "农夫什么都不做，小罗也可以再等几个星期", en: "The farmer does nothing, and Luo can wait some more weeks too" }
+      - { zh: "农夫信心大才有收成，小罗要先加强信心", en: "The farmer has a harvest because of his great faith, so Luo needs more faith first" }
+      - { zh: "农夫等雨，也照样种地，小罗也可以去求医", en: "The farmer waits for rain and still works his field, and Luo can see a doctor too" }
+    answer: 2
+    explain: { zh: "求医和忍耐可以一起做。胸口痛可能很急，小罗不要等，现在就去看医生。生病也不说明他信心小。", en: "Seeing a doctor and being patient can go together. Chest pain can be urgent, so Luo needs to see a doctor now, without waiting. Being ill does not show that his faith is small." }
+  - q: { zh: "小高的室友几次拿他的钱不还。室友说：“你是信徒，要忍耐。”小高怎样做，和帖撒罗尼迦前书 5:14-15 比较相合？", en: "Gao's roommate has taken his money several times and has not returned it. The roommate says, “You are a believer, so be patient.” What could Gao do that would fit 1 Thessalonians 5:14-15?" }
+    section: 4
     options:
-      - { zh: "对错事一声不吭，或留在危险里", en: "Keeping silent about wrong, or staying in danger" }
-      - { zh: "在排队堵车时把等候变成祷告", en: "Turning waiting in line or traffic into prayer" }
-      - { zh: "常常记得神怎样忍耐了我们", en: "Remembering how patient God has been with us" }
+      - { zh: "清楚告诉他这样不对，请他还钱", en: "Tell him clearly that this is wrong, and ask him to return the money" }
+      - { zh: "不再提这件事，自己把钱藏好", en: "Say no more about it, and hide his money well" }
+      - { zh: "也去拿室友的东西，这样就扯平", en: "Take something of the roommate's as well, to make it even" }
     answer: 0
-    explain: { zh: "这一课说，忍耐不等于对错事一声不吭，也不等于留在危险里。保罗在同一节经文里也说要“警戒不守规矩的人”（帖前 5:14）。", en: "The lesson says patience does not mean staying silent about wrong or remaining in danger. In the same verse Paul also says to warn those who are unruly (1 Thessalonians 5:14)." }
+    explain: { zh: "保罗在 15 节说，不可以恶报恶。所以小高不去报复，也可以把话说清楚。室友还是拿，他可以找房东，也可以报警。", en: "In verse 15 Paul says not to return evil for evil. So Gao takes no revenge, and he can still speak clearly. If the roommate goes on, he can turn to the landlord or to the police." }
+sources:
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
 ---
 
-## 神的忍耐 | God's patience
+## 神不轻易发怒 | God is slow to anger
 
-圣经讲忍耐，先从神开始。“耶和华有怜悯，有恩典，不轻易发怒，且有丰盛的慈爱”（诗 103:8）。保罗回想自己从前逼迫教会，说：“我蒙了怜悯，是因耶稣基督要在我这罪魁身上显明他一切的忍耐，给后来信他得永生的人作榜样”（提前 1:16）。<br>
-Scripture's teaching on patience begins with God. “Yahweh is merciful and gracious, slow to anger, and abundant in loving kindness” (Psalm 103:8). Remembering how he once persecuted the church, Paul says, “for this cause I obtained mercy, that in me first, Jesus Christ might display all his patience for an example of those who were going to believe in him for eternal life” (1 Timothy 1:16).
+诗人说，耶和华“不轻易发怒，且有丰盛的慈爱”（诗 103:8）。他知道人不过是尘土（诗 103:14）。<br>
+A psalmist says that Yahweh is “slow to anger, and abundant in loving kindness” (Psalm 103:8). He remembers that people are dust (Psalm 103:14).
 
-保罗也提醒人不要“藐视他丰富的恩慈、宽容、忍耐，不晓得他的恩慈是领你悔改”（罗 2:4）。神的忍耐给人留下回转的时间。<br>
-Paul also warns against despising “the riches of his goodness, forbearance, and patience, not knowing that the goodness of God leads you to repentance” (Romans 2:4). God's patience gives people time to turn back.
+保罗从前逼迫信徒。后来他说，耶稣在他身上显明了“一切的忍耐”，给以后信的人看（提前 1:13-16）。神给人时间回转（罗 2:4）。<br>
+Paul used to persecute believers. Later he said that Jesus had shown “all his patience” in him, as an example for those who would believe (1 Timothy 1:13-16). God gives people time to turn back (Romans 2:4).
 
-## 圣灵的果子 | Fruit of the Spirit
+## 对人忍耐 | Patience with people
 
-“圣灵所结的果子，就是仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制”（加 5:22-23）。忍耐像果子一样，是慢慢长出来的，不能靠一时咬紧牙关。“品格的成长：圣灵所结的果子”一课讲了这个题目。<br>
-“But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control” (Galatians 5:22-23). Like fruit, patience grows slowly; it cannot be produced by gritting our teeth for a moment. The lesson on growing in character discusses this.
+保罗叫信徒“用爱心互相宽容”（弗 4:2）。他又说：“要警戒不守规矩的人，勉励灰心的人，扶助软弱的人，也要向众人忍耐”（帖前 5:14）。同样是忍耐，对不同的人，做法也不同。<br>
+Paul tells believers to be patient, “bearing with one another in love” (Ephesians 4:2). He also says, “Admonish the disorderly; encourage the faint-hearted; support the weak; be patient toward all” (1 Thessalonians 5:14). To be patient with different people, we do different things.
 
-## 对人的忍耐 | Patience with people
+箴言说，能治服自己的心，比攻下一座城还强（箴 16:32）。别人又忘了事，你可以先问他遇到了什么。<br>
+Proverbs says that to rule one's own spirit is better than to take a city (Proverbs 16:32). When someone has forgotten something again, you can first ask what happened.
 
-保罗说：“凡事谦虚、温柔、忍耐，用爱心互相宽容”（弗 4:2）。他也说：“要警戒不守规矩的人，勉励灰心的人，扶助软弱的人，也要向众人忍耐”（帖前 5:14）。人和人相处，总有让我们不耐烦的地方；宽容，是带着爱去承担别人的软弱。<br>
-Paul says, “with all lowliness and humility, with patience, bearing with one another in love” (Ephesians 4:2). He also says, “Admonish the disorderly; encourage the faint-hearted; support the weak; be patient toward all” (1 Thessalonians 5:14). Living with others always brings things that try our patience; bearing with one another means carrying others' weaknesses in love.
+## 等雨的农夫 | The farmer who waits for rain
 
-箴言说：“不轻易发怒的，大有聪明”（箴 14:29）；“不轻易发怒的，胜过勇士；治服己心的，强如取城”（箴 16:32）。箴言看重能管住自己脾气的人，胜过攻下一座城的人。“生气的时候”一课讲怎样面对怒气。<br>
-Proverbs says, “He who is slow to anger has great understanding” (Proverbs 14:29), and “One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city” (Proverbs 16:32). Proverbs values a person who rules their temper above one who takes a city. The lesson “When you are angry” discusses how to handle anger.
+雅各说，农夫等候地里的出产，直到得了秋雨春雨（雅 5:7）。他叫受苦的信徒也忍耐，坚固自己的心（雅 5:8）。<br>
+James says that the farmer waits for the fruit of the earth until the early and the late rain have come (James 5:7). He tells believers who suffer to be patient too, and to make their hearts firm (James 5:8).
 
-## 对事的忍耐 | Patience with circumstances
+农夫不能叫天下雨，也不能叫麦子明天就熟。他把该种的种下去，然后等。你等考试结果或者签证的时候，也可以先做今天的事。<br>
+A farmer cannot make it rain, and he cannot make the wheat ripen by tomorrow. He sows what he has to sow, and then he waits. When you wait for exam results or a visa, you too can do what belongs to today.
 
-雅各说：“农夫忍耐等候地里宝贵的出产，直到得了秋雨春雨。你们也当忍耐，坚固你们的心”（雅 5:7-8）。农夫不能叫种子明天就结果，他只能照着季节做该做的事，然后等候。“农夫的一年：圣经里的耕种和收割”一课介绍了以色列的农事。<br>
-James says, “the farmer waits for the precious fruit of the earth, being patient over it, until it receives the early and late rain. You also be patient. Establish your hearts” (James 5:7-8). A farmer cannot make seed bear fruit tomorrow; he can only do the work of each season and then wait. The lesson on the farmer's year describes farming in Israel.
+## 忍耐不要求你做的事 | What patience does not ask of you
 
-希伯来书也劝人“效法那些凭信心和忍耐承受应许的人”（来 6:12）。<br>
-Hebrews also urges us to be “imitators of those who through faith and perseverance inherited the promises” (Hebrews 6:12).
+忍耐没有叫你不看病，也没有叫你对错事不出声。<br>
+Patience does not ask you to go without a doctor, or to say nothing about a wrong.
 
-## 对自己的忍耐 | Patience with ourselves
+有人打你、威胁你，不用等他改变。你可以离开。离开的时候可能更危险，所以不要先让他知道。和信得过的人，或者帮助受害者的机构，悄悄计划。情况紧急，先到安全的地方，马上报警。<br>
+If someone beats or threatens you, you do not have to wait for him to change. You may leave. Leaving can raise the danger, so do not let that person know beforehand. Plan quietly with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once.
 
-成长需要时间。有些人对别人很有耐心，对自己却很苛刻：一跌倒就觉得自己没救了。神对我们有忍耐，我们也可以在认罪悔改的同时，接受自己是一个还在被改变的人。<br>
-Growth takes time. Some people are patient with others but harsh with themselves, feeling hopeless after every stumble. God is patient with us; while confessing and turning from sin, we can also accept that we are people still being changed.
+## 对自己忍耐 | Patience with yourself
 
-## 怎样操练 | How to practise
+有人对别人很有耐心，对自己却很严厉。忍耐是圣灵所结的果子（加 5:22），要慢慢长。<br>
+Some people are patient with others and hard on themselves. Patience is fruit of the Spirit (Galatians 5:22), and it takes time to grow.
 
-- 发脾气以前先停一下，做几次深呼吸，在心里简短地祷告。<br>
-  Pause before reacting, take a few deep breaths, and pray briefly in your heart.
-- 想一想对方可能正在经历什么。<br>
-  Consider what the other person may be going through.
-- 记得神怎样忍耐了你。<br>
-  Remember how God has been patient with you.
-- 在排队、堵车、等消息的时候，把等候变成祷告的时间。<br>
-  When waiting in a queue, in traffic, or for news, turn the waiting into time for prayer.
-
-## 忍耐不等于什么 | What patience does not mean
-
-忍耐不等于对错事一声不吭，也不等于留在危险里。保罗在同一节经文里也说要“警戒不守规矩的人”（帖前 5:14）。如果你正在经历暴力、虐待或任何让你感到不安全的处境，忍耐不是要你继续承受；请离开危险，联系可信任的人、当地的求助机构或紧急服务。<br>
-Patience does not mean staying silent about wrong, or remaining in danger. In the same verse Paul also says to “Admonish the disorderly” (1 Thessalonians 5:14). If you are experiencing violence, abuse, or any situation where you feel unsafe, patience does not ask you to keep enduring it; please get away from danger and contact someone you trust, a local support service, or emergency services.
-
-“等候神：还没有答案的时候”一课讲等候神，“爱是恒久忍耐：读哥林多前书 13 章”一课讲爱里的忍耐。<br>
-The lesson on waiting on God discusses waiting, and the lesson on 1 Corinthians 13 discusses the patience of love.
+今天排队或者等车的时候，可以对神说：“神啊，你一直忍耐我。求你帮助我忍耐______。”<br>
+Today, in a line or at a bus stop, you can say to God, “God, you have been patient with me. Please help me to be patient with ______.”
