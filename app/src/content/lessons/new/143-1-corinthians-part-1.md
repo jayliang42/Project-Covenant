@@ -114,8 +114,8 @@ As you read 7:10-16, notice to whom he is speaking. Churches differ on divorce a
 
 ## 如果你在家里被打 | If you are beaten at home
 
-你可以离开。第 7 章没有讲到挨打的事。7:11 也对已经离开的妻子说话；那里讲到和好，没有叫人回到危险里去。<br>
-You may leave. Chapter 7 does not speak of beating. 7:11 also speaks to a wife who has already left. It mentions being reconciled, and it does not tell anyone to go back into danger.
+你可以离开。有人可能拿 7:10“妻子不可离开丈夫”叫你留下。可是第 7 章没有讲到挨打的事。7:11 也对已经离开的妻子说话；那里讲到和好，没有叫人回到危险里去。<br>
+You may leave. Someone may quote 7:10 to make you stay: “the wife not leave her husband”. But chapter 7 does not speak of beating. 7:11 also speaks to a wife who has already left. It mentions being reconciled, and it does not tell anyone to go back into danger.
 
 先悄悄告诉信得过、不会说出去的人，或者援助受害者的机构，和他们一起计划。离开的时候，暴力可能加重，所以不要让打你的人知道你的打算。<br>
 First quietly tell someone you trust who will not pass it on, or an organization that helps victims, and plan with them. The violence can grow worse when someone leaves, so do not let the person who beats you know your plan.

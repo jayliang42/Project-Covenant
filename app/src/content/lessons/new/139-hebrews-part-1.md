@@ -124,8 +124,8 @@ In 4:15 see how he is like us, and how he is different. Then see in 5:7 how he p
 
 ## 6:9-20：灵魂的锚 | 6:9-20: An anchor for the soul
 
-警告以后，作者的语气变了。请看 6:9-10，他怎样对读者说话。<br>
-After the warning the writer's tone changes. In 6:9-10 see how he speaks to his readers.
+如果你读了害怕，可以告诉神，也可以找一个可靠的信徒谈。警告以后，作者的语气变了。请看 6:9-10，他怎样对读者说话。<br>
+If the warning frightens you, you can tell God, and also talk with a sound believer. After the warning the writer's tone changes. In 6:9-10 see how he speaks to his readers.
 
 他又用神给亚伯拉罕的应许来鼓励他们。请看 6:17-18，这个指望凭什么牢靠。<br>
 He also encourages them with the promise God gave to Abraham. In 6:17-18 see why this hope is sure.

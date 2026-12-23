@@ -91,8 +91,8 @@ They asked whether they might eat food that had been offered to idols. Paul says
 哥林多人一同吃主的晚餐，有人饥饿，有人喝醉，没有的人觉得羞愧（林前 11:21-22）。读 11:27-32 的警告，要连着这件事读。<br>
 When the Corinthians came together for the Lord's Supper, one was hungry and another drunk, and those who had nothing were put to shame (1 Corinthians 11:21-22). Read the warning in 11:27-32 together with this.
 
-11:29 说到“不分辨是主的身体”的人。11:30 说，那个教会当时有人因为这件事患病，也有人死了。<br>
-11:29 speaks of the person who “doesn’t discern the Lord’s body”. 11:30 says that because of this some in that church at that time were sick, and some had died.
+11:29 说到“不分辨是主的身体”的人。11:30 说，那个教会当时有好些人因为这件事软弱、患病，死的也不少。<br>
+11:29 speaks of the person who “doesn’t discern the Lord’s body”. 11:30 says that because of this many in that church at that time were weak and ill, and not a few had died.
 
 保罗没有说，每一种病都是神的审判。如果你病了，不用从这一节断定神在罚你。你可以祷告，也可以看医生。<br>
 Paul does not say that every illness is a judgment of God. If you are ill, you need not conclude from this verse that God is punishing you. You can pray, and you can see a doctor.
