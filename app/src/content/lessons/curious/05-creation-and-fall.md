@@ -53,7 +53,7 @@ check:
     options:
       - { zh: "他听见神的声音就害怕", en: "He was afraid when he heard God" }
       - { zh: "他吃了那树上的果子", en: "He had eaten from the tree" }
-      - { zh: "他赤身露体，没有衣服", en: "He was naked" }
+      - { zh: "他赤身露体", en: "He was naked" }
     answer: 1
     explain: { zh: "亚当只说自己害怕，因为赤身露体。神接着问他，是不是吃了那棵树上的果子（创 3:11），他才承认。", en: "Adam spoke only of his fear and his nakedness. God then asked whether he had eaten from the tree (Genesis 3:11), and only then did he admit it." }
 further:
