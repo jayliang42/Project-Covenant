@@ -1,16 +1,17 @@
 ---
 title:
-  zh: "希伯来书（三）：信心的云彩，奔那摆在前头的路程（11–13 章）"
+  zh: "希伯来书（三）：见证人如同云彩，奔那摆在前头的路程（11–13 章）"
   en: "Hebrews (3): A cloud of witnesses; running the race set before us (chapters 11–13)"
 summary:
-  zh: "希伯来书 11–13 章：信就是所望之事的实底，一长串信心的见证人，劝读者存心忍耐，仰望耶稣，奔前面的路程。"
-  en: "Hebrews 11–13: faith as the assurance of things hoped for, a long roll of witnesses, and the call to run with endurance, looking to Jesus."
+  zh: "希伯来书 11–13 章讲许多凭信心生活的人，又叫读者仰望耶稣。这一课分段陪你读，也讲“管教”这个难处。"
+  en: "Hebrews 11–13 tells of many who lived by faith, and calls readers to look to Jesus. This lesson goes with you through it, and through the hard word “discipline”."
 unit: letter
 order: 25
-minutes: 9
+minutes: 8
 status: published
 review: checked
 art: anchor-hope
+steps: true
 scripture:
   - ref: 希伯来书 12:1-2
     refEn: Hebrews 12:1-2
@@ -23,56 +24,94 @@ scripture:
       zh: "耶稣基督昨日、今日、一直到永远，是一样的。"
       en: "Jesus Christ is the same yesterday, today, and forever."
 reflect:
-  - { zh: "希伯来书 11 章里，哪一位信心的见证人最让你得着鼓励？为什么？", en: "Which witness of faith in Hebrews 11 encourages you most? Why?" }
-  - { zh: "有什么“重担”或“容易缠累的罪”，你需要放下，好继续往前跑？", en: "What “weight” or “sin which so easily entangles” do you need to lay aside so you can keep running?" }
+  - { zh: "希伯来书 11 章里，你最想认识哪一个人？为什么？", en: "Whom in Hebrews 11 would you most like to get to know? Why?" }
+  - { zh: "作者叫读者想到耶稣，免得“疲倦灰心”（来 12:3）。你现在为什么事疲倦？可以怎样告诉他？", en: "The writer tells his readers to think of Jesus, so that they do not “grow weary” (Hebrews 12:3). What makes you weary now? How could you tell him about it?" }
 check:
-  - q: { zh: "希伯来书 11:1 怎样形容信心？", en: "How does Hebrews 11:1 describe faith?" }
+  - type: match
+    q: { zh: "希伯来书 11 章里，这几个人因着信做了什么？请连起来。", en: "What did these people do by faith in Hebrews 11? Match them." }
+    section: 1
+    pairs:
+      - left: { zh: "挪亚（11:7）", en: "Noah (11:7)" }
+        right: { zh: "造了一只方舟", en: "Built an ark" }
+      - left: { zh: "亚伯拉罕（11:8）", en: "Abraham (11:8)" }
+        right: { zh: "出发，还不知道去哪里", en: "Set out without knowing where he was going" }
+      - left: { zh: "摩西（11:24-25）", en: "Moses (11:24-25)" }
+        right: { zh: "和神的百姓一同受苦", en: "Suffered with God's people" }
+      - left: { zh: "喇合（11:31）", en: "Rahab (11:31)" }
+        right: { zh: "平安地接待探子", en: "Received the spies in peace" }
+    explain: { zh: "旧约也记下这些人的过错，例如挪亚喝醉过（创 9:21），亚伯拉罕因为害怕没有说全真话（创 20:2、11-12）。", en: "The Old Testament also records their faults. Noah was once drunk (Genesis 9:21), and Abraham, out of fear, did not tell the whole truth (Genesis 20:2, 11-12)." }
+  - q: { zh: "孩子说了谎，爸爸拿皮带打他，说希伯来书 12:6 准许他这样做。照以弗所书 6:4 和希伯来书 12:5-11，可以怎样回答？", en: "A child told a lie. The father beats him with a belt and says that Hebrews 12:6 allows it. Going by Ephesians 6:4 and Hebrews 12:5-11, what could one answer?" }
+    section: 3
     options:
-      - { zh: "要等亲眼看见了以后才相信", en: "Believing only after seeing with your own eyes" }
-      - { zh: "一种乐观积极、凡事往好处想的心情", en: "An optimistic mood that looks on the bright side" }
-      - { zh: "所望之事的实底，未见之事的确据", en: "Assurance of things hoped for" }
-    answer: 2
-    explain: { zh: "希伯来书 11:1 说，信就是所望之事的实底，是未见之事的确据。接着整章列出亚伯拉罕、摩西等人凭信心行事的例子。", en: "Hebrews 11:1: faith is the assurance of things hoped for, the conviction of things not seen. The chapter then lists Abraham, Moses and others who acted by faith." }
-  - q: { zh: "希伯来书 13:5 引用神的应许说什么？", en: "What promise of God does Hebrews 13:5 quote?" }
-    options:
-      - { zh: "我总不撇下你，也不丢弃你", en: "I will never leave you" }
-      - { zh: "你必在地上大大地富足", en: "You will be rich on earth" }
-      - { zh: "你必永远不受苦", en: "You will never suffer" }
+      - { zh: "这一段讲神怎样待儿女，没有准许他打孩子", en: "The passage is about God and his children; it gives him no permission to beat a child" }
+      - { zh: "这一段准许父亲打孩子，只要他心里不生气", en: "The passage allows a father to beat a child, as long as he is not angry" }
+      - { zh: "这一段说，孩子越痛，将来就越懂得敬重人", en: "The passage says that the more it hurts, the more respect a child learns" }
     answer: 0
-    explain: { zh: "希伯来书 13:5 说，你们存心不可贪爱钱财，要以自己所有的为足，因为主曾说：我总不撇下你，也不丢弃你。知足的根据是神的同在。", en: "Hebrews 13:5: keep free from the love of money and be content with what you have, for he has said, I will never leave you nor forsake you. Contentment rests on God's presence." }
-  - q: { zh: "希伯来书 12 章说，主对他所爱的人怎样？", en: "According to Hebrews 12, what does the Lord do with those he loves?" }
+    explain: { zh: "以弗所书 6:4 叫父亲不要惹儿女的气。孩子挨打，不是孩子的错。看见的人可以先顾孩子的安全，再找保护儿童的机构；情况紧急就报警。", en: "Ephesians 6:4 tells fathers not to provoke their children to wrath. A child who is beaten is not to blame. Anyone who sees it can look to the child's safety first, and then turn to a child protection service; in an emergency, call the police." }
+  - q: { zh: "一位带领人伤害了她，还说：“希伯来书 13:17 叫你顺服，所以你不可以说出去。”她可以怎样做？", en: "A leader has harmed her and says, “Hebrews 13:17 tells you to submit, so you may not tell anyone.” What can she do?" }
+    section: 5
     options:
-      - { zh: "必管教他", en: "He disciplines them" }
-      - { zh: "必任凭他", en: "He leaves them to themselves" }
-      - { zh: "必离弃他", en: "He abandons them" }
-    answer: 0
-    explain: { zh: "作者对因信仰受过逼迫的读者说：“因为主所爱的，他必管教”（来 12:6）。管教当时不觉得快乐，后来却为经练过的人结出平安的果子，就是义（来 12:11）。这不表示每一种苦难都是管教；别人的虐待是他的错。", en: "The writer tells readers who had been mistreated for their faith that the Lord disciplines those he loves (Hebrews 12:6). Discipline is painful at the time, and later it yields the peaceful fruit of righteousness for those trained by it (Hebrews 12:11). This does not mean that every suffering is discipline; abuse is the wrong of the person who does it." }
+      - { zh: "不说出去，只在祷告里告诉神", en: "Keep silent, and tell only God in prayer" }
+      - { zh: "告诉信得过的人，也可以报警", en: "Tell someone she trusts; she may also go to the police" }
+      - { zh: "先当面问他，等他答应再说", en: "Ask him face to face first, and wait until he agrees" }
+    answer: 1
+    explain: { zh: "13:17 说，带领的人要向神交账。同一章也叫信徒记念遭苦害的人（来 13:3）。帮助受害者的机构也可以陪她一起想下一步。", en: "13:17 says that leaders will give account to God. The same chapter tells believers to remember those who are ill-treated (Hebrews 13:3). An organization that helps victims can also think through the next step with her." }
+sources:
+  - label: { zh: "谁写了希伯来书（Logos）", en: "Who Wrote Hebrews? (Logos)" }
+    url: "https://www.logos.com/grow/who-wrote-hebrews/"
+    kind: reference
+    supports: { zh: "信里没有写作者的名字；东方教会接受是保罗写的，德尔图良认为是巴拿巴，奥利金说只有神知道；今天多数学者认为不是保罗", en: "The letter does not name its author; the East accepted Paul, Tertullian named Barnabas, and Origen said that only God knows; most scholars today think it was not Paul" }
+  - label: { zh: "离开施虐的伴侣（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, U.S.)" }
+    url: "https://womenshealth.gov/relationships-and-safety/partner-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "离开以后暴力可能加重；让对方知道你的打算可能不安全", en: "Violence may get worse after leaving; it may be unsafe if the partner learns of the plan" }
 ---
 
-## 信就是所望之事的实底 | Faith is assurance
+## 11 章：凭信心生活的人 | 11: People who lived by faith
 
-“信就是所望之事的实底，是未见之事的确据。”（来 11:1）。“人非有信，就不能得神的喜悦；因为到神面前来的人必须信有神，且信他赏赐那寻求他的人。”（来 11:6）。接着是一长串名字：亚伯、以诺、挪亚、亚伯拉罕、撒拉、以撒、雅各、约瑟、摩西、喇合，还有许多没有留下名字的人。讲到亚伯拉罕一家时，这一章说，他们“都是存着信心死的，并没有得着所应许的”，却从远处望见，承认自己在世上是客旅（来 11:13）。“读希伯来书 11 章：信就是所望之事的实底”一课细读了这一章。<br>
-“Now faith is assurance of things hoped for, proof of things not seen” (Hebrews 11:1). “Without faith it is impossible to be well pleasing to him, for he who comes to God must believe that he exists, and that he is a rewarder of those who seek him” (Hebrews 11:6). Then comes a long list of names: Abel, Enoch, Noah, Abraham, Sarah, Isaac, Jacob, Joseph, Moses, Rahab, and many who remain unnamed. Of Abraham and his family the chapter says that they all died in faith without receiving what was promised, yet they saw it from afar and confessed that they were strangers and pilgrims on the earth (Hebrews 11:13). The lesson on Hebrews 11 reads this chapter closely.
+请读希伯来书 11–13 章，大约十五分钟。信里没有写作者的名字，今天多数学者认为不是保罗。读者受过逼迫，家产也被人抢过（来 10:32-34）。<br>
+Please read Hebrews 11–13. It takes about fifteen minutes. The letter does not name its writer, and most scholars today think that it was not Paul. Its readers had been persecuted, and their property had been taken (Hebrews 10:32-34).
 
-## 仰望耶稣 | Looking to Jesus
+11 章讲了许多人。请比较 11:33-34 和 11:35-38：有人蒙拯救，有人受苦、被杀。11:39 说，他们都有信心。所以受苦不表示信心小。<br>
+Chapter 11 tells of many people. Compare 11:33-34 with 11:35-38: some were rescued, and others suffered and were killed. 11:39 says that they all had faith. So suffering does not mean that someone has little faith.
 
-“我们既有这许多的见证人，如同云彩围着我们，就当放下各样的重担，脱去容易缠累我们的罪，存心忍耐，奔那摆在我们前头的路程”，并且仰望耶稣，“他因那摆在前面的喜乐，就轻看羞辱，忍受了十字架的苦难”（来 12:1-2）。信心的旅程像一场长跑，要靠忍耐，也要定睛在耶稣身上。“读希伯来书 12 章：存心忍耐，仰望耶稣”一课细读了这一章。<br>
-“Therefore let’s also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let’s run with perseverance the race that is set before us, looking to Jesus,” who “for the joy that was set before him endured the cross, despising its shame” (Hebrews 12:1-2). The journey of faith is like a long-distance race; it takes perseverance and eyes fixed on Jesus. The lesson on Hebrews 12 reads this chapter closely.
+## 12:1-3：仰望耶稣 | 12:1-3: Looking to Jesus
 
-## 主所爱的，他必管教 | The Lord disciplines those he loves
+作者用赛跑作比方。12:1 的“见证人”，就是第 11 章讲到的那些人。跑的人放下重担，看着前面。请看 12:2，前面是谁，他忍受了什么。<br>
+The writer uses a race as a picture. The “witnesses” in 12:1 are the people of chapter 11. The runner puts down what is heavy and looks ahead. In 12:2 see who is ahead, and what he endured.
 
-这些读者曾经因为信仰受过逼迫（来 10:32-34），也正在与罪恶相争（来 12:4）。作者对他们说，神在他们所忍受的事上管教他们：“因为主所爱的，他必管教”（来 12:6）。“凡管教的事，当时不觉得快乐，反觉得愁苦；后来却为那经练过的人结出平安的果子，就是义。”（来 12:11）。所以要“把下垂的手、发酸的腿挺起来”（来 12:12）。神管教他们，像父亲爱自己的儿女一样，和报复不同。<br>
-These readers had been mistreated for their faith (Hebrews 10:32-34) and were struggling against sin (Hebrews 12:4). The author tells them that God is disciplining them in what they endure: “for whom the Lord loves, he disciplines” (Hebrews 12:6). All discipline seems painful at the time, “yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it” (Hebrews 12:11). So, “lift up the hands that hang down and the feeble knees” (Hebrews 12:12). God disciplines them as a father who loves his children, which is different from revenge.
+12:3 说到疲倦灰心的人。你累了，可以慢一点，也可以请别人陪你走一段。<br>
+12:3 speaks of people who grow weary and lose heart. When you are tired, you can slow down, and you can ask others to go part of the way with you.
 
-这段经文没有说每一种病痛或损失都是因为你犯了罪。如果有人虐待你，那是他的错，不是你的错，也不是神在管教你。你可以先到安全的地方，并向可信任的人和有关部门求助；如果你现在有危险，请马上联系当地的紧急服务。“遇到不好的事，是不是神在惩罚我？”一课讲了苦难和罪的关系。<br>
-The passage does not say that every illness or loss comes because you sinned. If someone abuses you, that is their wrong. It is not your fault, and it is not God disciplining you. You may get to safety first and seek help from people you trust and from the authorities; if you are in danger now, contact your local emergency services right away. The lesson on whether hardship is God's punishment discusses how suffering and sin are related.
+## 12:4-13：“管教”这个词 | 12:4-13: The word “discipline”
 
-## 日常的生活 | Daily life
+读者因为信耶稣受过苦。作者引箴言 3:11-12，说神待他们像待儿女。请看 12:10，神是为了什么。<br>
+The readers had suffered because they believed in Jesus. The writer quotes Proverbs 3:11-12 and says that God treats them as his children. In 12:10 see what God's purpose is.
 
-第 13 章给了许多具体的劝勉：“不可忘记用爱心接待客旅；因为曾有接待客旅的，不知不觉就接待了天使。”（来 13:2）。“你们存心不可贪爱钱财，要以自己所有的为足”，因为主曾说：“我总不撇下你，也不丢弃你。”（来 13:5）。作者又劝他们想念从前引导他们的人，效法他们的信心（来 13:7），接着说：“耶稣基督昨日、今日、一直到永远，是一样的。”（来 13:8）。“我们在这里本没有常存的城，乃是寻求那将来的城。”（来 13:14）。“接待：打开家门和饭桌”和“知足：不再和别人比”两课讲了这些。<br>
-Chapter 13 gives many concrete exhortations: “Don’t forget to show hospitality to strangers, for in doing so, some have entertained angels without knowing it” (Hebrews 13:2). “Be free from the love of money, content with such things as you have,” for God has said he will never leave or forsake us (Hebrews 13:5). The author also urges them to remember their leaders and imitate their faith (Hebrews 13:7), and then says, “Jesus Christ is the same yesterday, today, and forever” (Hebrews 13:8). “For we don’t have here an enduring city, but we seek that which is to come” (Hebrews 13:14). The lessons on hospitality and on contentment discuss these things.
+12:6 的“鞭打”是引箴言的话，讲神和他的儿女。这一段没有准许人打孩子，也没有解释你或者家人为什么生病。门徒问一个人为什么生来瞎眼，耶稣说，不是他犯了罪，也不是他父母犯了罪（约 9:3）。<br>
+“Chastises” in 12:6 is quoted from Proverbs and speaks of God and his children. This passage gives no one permission to beat a child, and it does not explain why you or your family are ill. When the disciples asked why a man was born blind, Jesus said that neither he nor his parents had sinned (John 9:3).
 
-## 群羊的大牧人 | The great shepherd of the sheep
+## 如果有人打你 | If someone beats you
 
-信的结尾是一段祝福：“但愿赐平安的神，就是那凭永约之血、使群羊的大牧人─我主耶稣从死里复活的神，在各样善事上成全你们，叫你们遵行他的旨意”（来 13:20-21）。读完希伯来书以后，“约翰福音（一）：道成了肉身，你们来看（1–4 章）”一课带你接着读福音书。<br>
-The letter closes with a blessing: “Now may the God of peace, who brought again from the dead the great shepherd of the sheep with the blood of an eternal covenant, our Lord Jesus, make you complete in every good work to do his will” (Hebrews 13:20-21). After finishing Hebrews, the lesson John (1) guides you on into the Gospels.
+那不是你的错，也不要把它当作神的管教。你可以离开。<br>
+It is not your fault, and you need not take it as God's discipline. You may leave.
+
+先悄悄告诉信得过、不会说出去的人，或者援助受害者的机构，和他们一起计划。离开的时候，暴力可能加重，所以不要让打你的人知道你的打算。<br>
+First quietly tell someone you trust who will not pass it on, or an organization that helps victims, and plan with them. The violence can grow worse when someone leaves, so do not let the person who beats you know your plan.
+
+能先到安全的地方，就先去。报警以前和以后，都想一想怎样保护自己。情况紧急，就马上报警。<br>
+Go to a safe place first if you can. Before and after a report to the police, think about how to keep yourself safe. In an emergency, call the police at once.
+
+## 12:14–13:25：怎样一起生活 | 12:14–13:25: How to live together
+
+12:17 说，以扫后来哭着求祝福，却没有得着。读了害怕的人，可以记住耶稣的话：到他那里来的，他总不丢弃（约 6:37）。<br>
+12:17 says that Esau later begged for the blessing with tears and did not receive it. If this frightens you, remember what Jesus said: whoever comes to him, he will in no way throw out (John 6:37).
+
+读 13:1-6，找一找作者要读者记念哪些人，神又答应了什么。<br>
+In 13:1-6 look for the people the writer wants his readers to remember, and for what God has promised.
+
+13:7 和 13:17 都讲到带领教会的人。请把两节放在一起读，看看他们要向神负什么责任。<br>
+13:7 and 13:17 both speak of those who lead the church. Read the two verses together, and see what they are responsible for before God.
+
+13:20-21 是一段祝福。你可以把它读出来，当作今天的祷告。<br>
+13:20-21 is a blessing. You could read it aloud as your prayer for today.
