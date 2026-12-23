@@ -3,14 +3,15 @@ title:
   zh: "“重生”是什么意思？"
   en: "What does “born again” mean?"
 summary:
-  zh: "重生一词来自耶稣和尼哥底母的夜谈。是一种感受、一次洗礼，还是新的开始？圣经怎样讲重生，各传统的理解，以及重生以后的生活。"
-  en: "Born again comes from Jesus' night talk with Nicodemus. A feeling, a baptism, or a new start? What Scripture says, how traditions understand it, and life after new birth."
+  zh: "“重生”这个说法，来自耶稣和一位老师在夜里的谈话。这一课读这次谈话，也看各教会怎样理解这个词。"
+  en: "The words “born again” come from a talk at night between Jesus and a teacher. This lesson reads that talk and looks at how churches understand the words."
 unit: invitation
 order: 8
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: sunrise-field
+steps: true
 scripture:
   - ref: 约翰福音 3:3
     refEn: John 3:3
@@ -23,81 +24,89 @@ scripture:
       zh: "若有人在基督里，他就是新造的人，旧事已过，都变成新的了。"
       en: "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new."
 reflect:
-  - { zh: "尼哥底母是一位受尊敬的老师，耶稣却说他需要重生。这对你有什么提醒？", en: "Nicodemus was a respected teacher, yet Jesus said he needed to be born anew. What does this say to you?" }
-  - { zh: "“风随着意思吹”。你在自己或别人身上，有没有看见神工作的痕迹？", en: "“The wind blows where it wants to.” Have you seen signs of God at work in yourself or others?" }
+  - { zh: "尼哥底母是老师，却带着不明白的事来问。你有什么想问耶稣的？", en: "Nicodemus was a teacher, and he came with things he did not understand. What would you like to ask Jesus?" }
+  - { zh: "听到“新的生命”，你会想到什么？", en: "What comes to your mind when you hear “new life”?" }
 check:
-  - q: { zh: "尼哥底母听到“重生”，最初怎样理解？", en: "How did Nicodemus first understand “born anew”?" }
+  - q: { zh: "耶稣对尼哥底母说，人要重生，才能见神的国。尼哥底母听了，以为是什么意思（约 3:4）？", en: "Jesus told Nicodemus that a person must be born anew to see God's Kingdom. What did Nicodemus think this meant (John 3:4)?" }
+    section: 1
     options:
-      - { zh: "以为是再进母腹生出来", en: "Entering the womb a second time" }
-      - { zh: "以为是搬到另一个城市", en: "Moving to another city" }
-      - { zh: "以为是改一个新名字", en: "Taking a new name" }
+      - { zh: "再进母腹，生出来一次", en: "Entering the womb and being born again" }
+      - { zh: "搬到别的国家重新开始", en: "Moving to another country to start over" }
+      - { zh: "死了以后在天上再出生", en: "Being born in heaven after death" }
     answer: 0
-    explain: { zh: "尼哥底母说：人已经老了，如何能重生呢？岂能再进母腹生出来吗？（约 3:4）耶稣解释说，人若不是从水和圣灵生的，就不能进神的国（3:5）。", en: "Nicodemus asked how someone old can be born again: can he enter his mother's womb a second time? (John 3:4). Jesus explained that one must be born of water and the Spirit to enter God's kingdom (3:5)." }
-  - q: { zh: "耶稣用什么来比喻从圣灵生的人？", en: "What image did Jesus use for those born of the Spirit?" }
+    explain: { zh: "他问：“人已经老了，如何能重生呢？岂能再进母腹生出来吗？”（约 3:4）。耶稣接着讲到从圣灵生（约 3:5-8）。", en: "He asked, “How can a man be born when he is old? Can he enter a second time into his mother’s womb, and be born?” (John 3:4). Jesus then spoke of being born of the Spirit (John 3:5-8)." }
+  - type: match
+    q: { zh: "圣经用几种画面来讲神所赐的新生命。这些画面各说明什么？", en: "The Bible uses several pictures for the new life that God gives. What does each picture show?" }
+    section: 3
+    pairs:
+      - { left: { zh: "风吹过，人听见响声（约 3:8）", en: "The wind blows, and people hear it (John 3:8)" }, right: { zh: "圣灵作工，人看不见", en: "The Spirit works unseen" } }
+      - { left: { zh: "清水洒在人身上（结 36:25）", en: "Clean water is sprinkled on people (Ezekiel 36:25)" }, right: { zh: "神使人洁净", en: "God makes people clean" } }
+      - { left: { zh: "铜蛇在旷野举起来（约 3:14）", en: "The serpent is lifted up in the wilderness (John 3:14)" }, right: { zh: "信耶稣的人得永生", en: "Those who believe in Jesus live" } }
+    explain: { zh: "耶稣说，摩西怎样举蛇，他也必照样被举起来，叫一切信他的都得永生（约 3:14-15）。基督徒认为，这说的是他被钉在十字架上。", en: "Jesus said that he must be lifted up as Moses lifted up the serpent, so that whoever believes in him has eternal life (John 3:14-15). Christians understand this to mean his death on the cross." }
+  - q: { zh: "尼哥底母夜里来见过耶稣。约翰福音后来又两次写到他（约 7:50-51；19:39）。他做了什么？", en: "Nicodemus once came to Jesus by night. John's Gospel mentions him twice more (John 7:50-51; 19:39). What did he do?" }
+    section: 5
     options:
-      - { zh: "风", en: "The wind" }
-      - { zh: "水", en: "Water" }
-      - { zh: "火", en: "Fire" }
-    answer: 0
-    explain: { zh: "耶稣说：风随着意思吹，你听见风的响声，却不晓得从哪里来，往哪里去；凡从圣灵生的，也是如此（约 3:8）。圣灵的工作看不见，却能看见果效。", en: "Jesus said the wind blows where it wishes; you hear it but do not know where it comes from or goes; so is everyone born of the Spirit (John 3:8). The Spirit's work is unseen, but its effects are visible." }
-  - q: { zh: "尼哥底母后来怎样？", en: "What became of Nicodemus later?" }
-    options:
-      - { zh: "为耶稣说话，又带香料来安葬他", en: "He spoke up for Jesus and later brought spices for his burial" }
-      - { zh: "一直反对耶稣，主张处死他", en: "He opposed Jesus throughout and urged his death" }
-      - { zh: "离开耶路撒冷，再也没有出现", en: "He left Jerusalem and never appeared again" }
-    answer: 0
-    explain: { zh: "这一课说，尼哥底母后来为耶稣说话（约 7:50-51），耶稣死后又带着香料来安葬他（约 19:39）。他的改变似乎是慢慢发生的。", en: "The lesson says Nicodemus later spoke up for Jesus (John 7:50-51), and after Jesus died he brought spices for his burial (John 19:39). His change seems to have come slowly." }
+      - { zh: "写信给耶稣，继续问问题", en: "He wrote to Jesus with more questions" }
+      - { zh: "劝众官长快些捉拿耶稣", en: "He urged the rulers to arrest Jesus quickly" }
+      - { zh: "替耶稣说话，后来安葬他", en: "He spoke up for him and helped bury him" }
+    answer: 2
+    explain: { zh: "他对同僚说，没有先听本人的口供，律法不会定人的罪（约 7:50-51）。耶稣死后，他带着香料来，和约瑟一同安葬耶稣（约 19:38-42）。", en: "He told the other rulers that their law does not judge a man without first hearing him (John 7:50-51). After Jesus died, he came with spices and buried Jesus together with Joseph (John 19:38-42)." }
 sources:
+  - label: { zh: "anōthen 词条（Strong 编号 509，Bible Hub）", en: "Entry for anōthen (Strong’s 509, Bible Hub)" }
+    url: "https://biblehub.com/greek/509.htm"
+    kind: reference
+    supports: { zh: "希腊文 anōthen 可以指“从上头”，也可以指“重新”", en: "The Greek anōthen can mean “from above” and also “again, anew”" }
+  - label: { zh: "《天主教教理》1213 条：洗礼圣事", en: "Catechism of the Catholic Church 1213: the sacrament of Baptism" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1.html"
+    kind: primary
+    supports: { zh: "天主教：人借着洗礼脱离罪，重生作神的儿女", en: "Catholic: through Baptism people are freed from sin and reborn as children of God" }
+  - label: { zh: "圣事（美国东正教会，信经讲解）", en: "Sacraments (Orthodox Church in America, on the Creed)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/sacraments"
+    kind: primary
+    supports: { zh: "东正教：洗礼是在基督里死而重生", en: "Orthodox: baptism is death and rebirth in Christ" }
+  - label: { zh: "《威斯敏斯特信条》第 28 章第 1 条（正统长老会）", en: "Westminster Confession of Faith, chapter 28, section 1 (Orthodox Presbyterian Church)" }
+    url: "https://opc.org/wcf.html"
+    kind: primary
+    supports: { zh: "长老会：洗礼是重生的记号和印证", en: "Presbyterian: baptism is a sign and seal of regeneration" }
   - label: { zh: "约翰·卫斯理第 45 篇讲道“新生”（CCEL）", en: "John Wesley, Sermon 45, “The New Birth” (CCEL)" }
     url: "https://ccel.org/ccel/wesley/sermons.v.xlv.html"
     kind: primary
     supports: { zh: "洗礼和新生不是同一件事；新生是成圣的门，人重生时成圣就开始", en: "Baptism is not the new birth; the new birth is the gate of sanctification, which begins when we are born again" }
-  - label: { zh: "重生（维基百科）", en: "Born again (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Born_again"
 ---
 
-## 夜里的谈话 | A conversation at night
+## 夜里的客人 | A visitor at night
 
-尼哥底母是法利赛人，“是犹太人的官”。他夜里来见耶稣，说：“拉比，我们知道你是由神那里来作师傅的”（约 3:1-2）。耶稣说：“我实实在在地告诉你，人若不重生，就不能见神的国”（约 3:3）。<br>
-Nicodemus was a Pharisee, “a ruler of the Jews.” He came to Jesus by night and said, “Rabbi, we know that you are a teacher come from God” (John 3:1-2). Jesus said, “Most certainly, I tell you, unless one is born anew, he can't see God's Kingdom” (John 3:3).
+尼哥底母是法利赛人，也是犹太人的官（约 3:1）。法利赛人很看重遵守神的律法。他夜里来见耶稣，说知道他是从神那里来的老师（约 3:2）。<br>
+Nicodemus was a Pharisee and a ruler of the Jews (John 3:1). The Pharisees took great care to keep God's law. He came to Jesus by night and said that he knew Jesus was a teacher come from God (John 3:2).
 
-“重生”的希腊文 anōthen 既可以译作“再一次”，也可以译作“从上头”。所以有的英文译本译作“重生”（born again），有的译作“从上头生”（born from above）。两种意思都指向同一件事：这个新生命是从神来的。<br>
-The Greek word anōthen in this phrase can mean “again” or “from above.” So some English versions say “born again” and others “born from above.” Both point to the same thing: this new life comes from God.
+耶稣回答：“人若不重生，就不能见神的国”（约 3:3）。神的国，是说神作王。<br>
+Jesus answered, “unless one is born anew, he can’t see God’s Kingdom” (John 3:3). God's Kingdom means that God rules as king.
 
-尼哥底母不明白：“人已经老了，如何能重生呢？岂能再进母腹生出来吗？”耶稣说：“人若不是从水和圣灵生的，就不能进神的国……风随着意思吹，你听见风的响声，却不晓得从哪里来，往哪里去；凡从圣灵生的，也是如此”（约 3:4-8）。重生是圣灵的工作。人看不见风，却能看见风吹过的痕迹。<br>
-Nicodemus did not understand: “How can a man be born when he is old? Can he enter a second time into his mother's womb, and be born?” Jesus said, “unless one is born of water and spirit, he can't enter into God's Kingdom ... The wind blows where it wants to, and you hear its sound, but don't know where it comes from and where it is going. So is everyone who is born of the Spirit” (John 3:4-8). New birth is the Spirit's work. We cannot see the wind, yet we can see where it has passed.
+## 从上头来 | From above
 
-## 旧约的应许 | The Old Testament promise
+耶稣说的不是再进母腹。他说，人要“从水和圣灵生”（约 3:5）。圣灵是神的灵。他又说，风吹过，人听见响声，却不晓得风从哪里来（约 3:8）。<br>
+Jesus did not mean entering the womb again. He said that a person must be “born of water and spirit” (John 3:5). The Holy Spirit is the Spirit of God. He also said that when the wind blows, people hear its sound and do not know where it comes from (John 3:8).
 
-耶稣问尼哥底母：“你是以色列人的先生，还不明白这事吗？”（约 3:10）。旧约已经有这样的应许：“我必用清水洒在你们身上，你们就洁净了……我也要赐给你们一个新心，将新灵放在你们里面”（结 36:25-26）。<br>
-Jesus asked Nicodemus, “Are you the teacher of Israel, and don't understand these things?” (John 3:10). The Old Testament already held this promise: “I will sprinkle clean water on you, and you will be clean ... I will also give you a new heart, and I will put a new spirit within you” (Ezekiel 36:25-26).
+这里的希腊文 *anōthen* 可以指“重新”，也可以指“从上头”。所以有的译本作“重生”，有的作“从上头生”。基督徒相信，这新生命是神给的，人不能自己造出来。<br>
+The Greek word here, *anōthen*, can mean “again” and also “from above.” So some versions say “born again” and others “born from above.” Christians believe that God gives this new life and that people cannot make it themselves.
 
-## 新生命从哪里来 | Where the new life comes from
+## 清水和铜蛇 | Water and a bronze serpent
 
-在同一次谈话里，耶稣说：“摩西在旷野怎样举蛇，人子也必照样被举起来，叫一切信他的都得永生”（约 3:14-15）。在旷野，被蛇咬的人“一望这铜蛇就活了”（民 21:9）。接着就是：“神爱世人，甚至将他的独生子赐给他们，叫一切信他的，不致灭亡，反得永生”（约 3:16）。彼得说，神“照自己的大怜悯，借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望”（彼前 1:3）。<br>
-In the same conversation Jesus said, “As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up, that whoever believes in him should not perish, but have eternal life” (John 3:14-15). In the wilderness, anyone bitten “when he looked at the serpent of bronze, he lived” (Numbers 21:9). Then comes: “For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life” (John 3:16). Peter says God, “according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead” (1 Peter 1:3).
+耶稣问他，作以色列人的先生，怎么不明白这事（约 3:10）。先知以西结早就传过神的应许：神要用清水洒在百姓身上，赐给他们一个新心（结 36:25-26）。<br>
+Jesus asked how he, the teacher of Israel, did not understand this (John 3:10). Long before, the prophet Ezekiel had passed on God's promise to sprinkle clean water on his people and give them a new heart (Ezekiel 36:25-26).
 
-## 不同传统的理解 | How traditions understand it
+耶稣又提到一个古老的故事。以色列人在旷野被蛇咬，摩西把一条铜蛇挂在杆子上，被咬的人一望它就活了（民 21:9）。耶稣说，他也必照样被举起来（约 3:14）。<br>
+Jesus also spoke of an old story. Snakes bit the Israelites in the wilderness, Moses set a bronze serpent on a pole, and anyone who had been bitten looked at it and lived (Numbers 21:9). Jesus said that he too must be lifted up like this (John 3:14).
 
-各教会传统都相信重生是神的工作，对它和洗礼、信心的关系，说法却不一样。<br>
-All church traditions hold that new birth is God's work, but they describe its relation to baptism and faith differently.
+## 各教会怎样理解 | How churches understand it
 
-- **天主教、东正教、信义宗和圣公会**：传统上把重生和洗礼紧密连在一起，认为神借着洗礼赐下新生命。信义宗也强调受洗的人每天要悔改。<br>
-  **Catholic, Orthodox, Lutheran, and Anglican**: traditionally link new birth closely with baptism, holding that God gives new life through baptism. Lutherans also stress daily repentance for the baptised.
-- **改革宗**：认为重生是神主权的作为，在信心之先，洗礼是重生的记号和印记。<br>
-  **Reformed**: holds that regeneration is God's sovereign act and comes before faith, with baptism as its sign and seal.
-- **循道宗（卫斯理传统）**：认为新生和信心同时发生，是走向圣洁生活的开始。<br>
-  **Methodist (Wesleyan)**: holds that the new birth comes with faith and marks the start of the move toward holiness.
-- **很多福音派教会**：常用“重生得救”来说一个人悔改、信靠耶稣为救主和主的经历。<br>
-  **Many evangelical churches**: often use “born again” for the experience of turning to trust Jesus as Saviour and Lord.
+基督徒都说重生是神的工作，对重生和洗礼的关系，讲法不同。天主教和东正教说，人在洗礼里重生。长老会的信条说，洗礼是重生的记号和印证。循道宗的约翰·卫斯理说，洗礼和重生是两件事。<br>
+Christians agree that new birth is God's work, but they explain its relation to baptism differently. The Catholic and Orthodox churches say that people are born anew in baptism. The Presbyterian confession says that baptism is a sign and seal of new birth. John Wesley, of the Methodist tradition, said that baptism and new birth are two different things.
 
-“洗礼和圣餐：各传统的理解”一课有更多介绍。<br>
-The lesson on baptism and the Lord's Supper across the traditions gives more detail.
+## 慢慢长大 | Growing slowly
 
-## 重生以后 | After new birth
+出生只是开始。保罗说，在基督里的人是“新造的人”（林后 5:17）。他又说，圣灵会在人身上结出果子，例如仁爱、忍耐和温柔（加 5:22-23）。<br>
+Birth is only a beginning. Paul says that a person in Christ is “a new creation” (2 Corinthians 5:17). He also says that the Spirit bears fruit in people, such as love, patience and gentleness (Galatians 5:22-23).
 
-重生是一个开始。保罗说：“若有人在基督里，他就是新造的人，旧事已过，都变成新的了”（林后 5:17）。新生命会慢慢长大，结出“仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制”的果子（加 5:22-23）。重生的人仍然会跌倒，也需要每天回到神面前。<br>
-New birth is a beginning. Paul says, “if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new” (2 Corinthians 5:17). The new life grows slowly and bears the fruit of “love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control” (Galatians 5:22-23). Those born anew still stumble and need to come back to God each day.
-
-尼哥底母后来为耶稣说话（约 7:50-51），耶稣死后又带着香料来安葬他（约 19:39）。他的改变似乎是慢慢发生的。“怎样才算信了？”一课谈到怎样回应耶稣。<br>
-Nicodemus later spoke up for Jesus (John 7:50-51), and after Jesus died he came with spices for his burial (John 19:39). His change seems to have come gradually. The lesson on how someone becomes a Christian discusses how to respond to Jesus.
+尼哥底母那天夜里怎样回去，约翰没有写。约翰也没有写他在哪一天信了耶稣，只是后来又两次写到他。<br>
+John does not say how Nicodemus went home that night. Nor does he say on which day Nicodemus came to believe, but he mentions him twice more.
