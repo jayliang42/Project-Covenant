@@ -3,14 +3,15 @@ title:
   zh: "天堂是什么样子？永远在那里会不会很无聊？"
   en: "What will heaven be like? Won't forever be boring?"
 summary:
-  zh: "很多人以为天堂是坐在云上弹琴，很无聊。圣经讲死后与基督同在，将来有新天新地，神与人同住，擦去眼泪。圣经怎样描写永远的家。"
-  en: "Many picture heaven as harps on clouds, and boring. Scripture speaks of being with Christ after death, then a new heaven and earth where God dwells with people and wipes away tears. The Bible's picture of our eternal home."
+  zh: "有人想到天堂，就想到坐在云上弹琴，觉得很无聊。这一课读启示录和以赛亚书里的图画，再问永远活下去会不会无聊，也说明圣经没有讲明什么。"
+  en: "Some people think of heaven as playing harps on clouds, and find it boring. This lesson reads the pictures in Revelation and Isaiah, asks whether living forever would be boring, and says what the Bible leaves open."
 unit: big-questions
 order: 19
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: river-of-life
+steps: true
 scripture:
   - ref: 启示录 21:1
     refEn: Revelation 21:1
@@ -23,56 +24,84 @@ scripture:
       zh: "你必将生命的道路指示我。在你面前有满足的喜乐；在你右手中有永远的福乐。"
       en: "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more."
 reflect:
-  - { zh: "你以前想象中的天堂是什么样子？读了这些经文以后，有什么不一样？", en: "How did you imagine heaven before? What is different after reading these passages?" }
-  - { zh: "“在你面前有满足的喜乐。”你现在在什么时候，最能尝到一点这样的喜乐？", en: "“In your presence is fullness of joy.” When do you taste a little of that joy now?" }
+  - { zh: "你以前想象中的天堂是什么样子？这个想象是从哪里来的？", en: "How did you picture heaven before? Where did that picture come from?" }
+  - { zh: "有没有一件事，你做了很多次也不觉得厌倦？说不出来也可以。", en: "Is there something you have done many times without growing tired of it? It is fine if nothing comes to mind." }
 check:
-  - q: { zh: "启示录 21 章说，神要与谁同住？", en: "According to Revelation 21, with whom will God dwell?" }
+  - q: { zh: "有人说：“好人死后离开地上，永远住在天上，这就是圣经讲的结局。”启示录 21:1-4 里的哪一点，和这句话最不合？", en: "Someone says, “Good people leave the earth when they die and live in the sky forever; that is how the Bible ends.” Which point in Revelation 21:1-4 fits this least?" }
+    section: 2
     options:
-      - { zh: "与人同住", en: "With people" }
-      - { zh: "只与天使同住", en: "Only with angels" }
-      - { zh: "神会离开", en: "God will leave" }
-    answer: 0
-    explain: { zh: "启示录 21:3 说，看哪，神的帐幕在人间，他要与人同住，他们要作他的子民，神要亲自与他们同在。将来的盼望是神和人同住在更新的世界里。", en: "Revelation 21:3: behold, God's dwelling is with people; he will live with them, they will be his people, and God himself will be with them. The hope is God and people together in a renewed world." }
-  - q: { zh: "以赛亚书 65 章描写新天新地里的人做什么？", en: "In Isaiah 65, what do people do in the new heavens and new earth?" }
+      - { zh: "神擦去人的眼泪，死亡不再有", en: "God wipes away tears, and death is no more" }
+      - { zh: "先前的天地过去，海也没有了", en: "The first earth passes away, and so does the sea" }
+      - { zh: "圣城从天上下来，神与人同住", en: "The city comes down, and God lives with people" }
+    answer: 2
+    explain: { zh: "约翰看见圣城由神那里从天而降，又听见“神的帐幕在人间”（启 21:2-3）。在这幅图画里，神来与人同住，地也是新的。", en: "John sees the holy city coming down out of heaven from God, and hears that “God's dwelling is with people” (Revelation 21:2-3). In this picture God comes to live with people, and the earth too is new." }
+  - q: { zh: "尼撒的贵格利认为，人认识神没有到头的时候，死后也是这样。下面哪个比方最接近他的意思？", en: "Gregory of Nyssa held that people never come to the end of knowing God, not even after death. Which comparison is closest to what he meant?" }
+    section: 4
     options:
-      - { zh: "建造房屋，栽种葡萄园，享用所得", en: "Building houses, planting vineyards, enjoying the fruit" }
-      - { zh: "什么事都不用做，整天只是休息", en: "Doing nothing at all, only resting all day" }
-      - { zh: "永远一直坐在云上弹琴唱歌", en: "Sitting on clouds playing harps forever" }
-    answer: 0
-    explain: { zh: "以赛亚书 65:21-22 说，他们要建造房屋，自己居住；栽种葡萄园，吃其中的果子；我选民亲手劳碌得来的必长久享用。新天新地里有工作，也有享受。", en: "Isaiah 65:21-22: they will build houses and live in them, plant vineyards and eat their fruit; my chosen will long enjoy the work of their hands. The new creation includes work and enjoyment." }
-  - q: { zh: "启示录 22 章说神的仆人在那里要做什么？", en: "According to Revelation 22, what will God's servants do there?" }
+      - { zh: "一首曲子弹熟了，就换一首来弹", en: "You master one tune and move on to another" }
+      - { zh: "一片海越走越深，总也走不到底", en: "You go deeper into a sea that has no floor" }
+      - { zh: "一本书读完了，又从第一页读起", en: "You finish a book and start again at page one" }
+    answer: 1
+    explain: { zh: "贵格利说神是无限的，所以人可以一直更亲近神。换曲子和重读一本书，都是说一件事已经做完了。", en: "Gregory said that God is infinite, so people can always come closer to him. In the other two comparisons, something has already been finished." }
+  - q: { zh: "以赛亚书 65:20-21 和启示录 21:4 都讲到将来的新天新地。这两处经文有哪一点不同？", en: "Isaiah 65:20-21 and Revelation 21:4 both speak of the new heaven and earth to come. How do the two passages differ?" }
+    section: 5
     options:
-      - { zh: "事奉他，也要见他的面", en: "Serve him and see his face" }
-      - { zh: "整天睡觉，不用再做什么", en: "Sleep all day with nothing to do" }
-      - { zh: "各自回到自己的家乡", en: "Each return to his own homeland" }
+      - { zh: "以赛亚书那里还有人死去", en: "In Isaiah people still die" }
+      - { zh: "以赛亚书那里没有人做工", en: "In Isaiah nobody works" }
+      - { zh: "以赛亚书那里还有人哭泣", en: "In Isaiah people still weep" }
     answer: 0
-    explain: { zh: "启示录说：“他的仆人都要事奉他，也要见他的面”（启 22:3-4）。这一课说，那里也不是什么都不做。", en: "Revelation says his servants will serve him and see his face (Revelation 22:3-4). The lesson says that life there is not one of doing nothing." }
+    explain: { zh: "以赛亚书 65:20 说到有人在一百岁死去，启示录 21:4 说不再有死亡。以赛亚书那里的人盖房子、种葡萄园（赛 65:21），也不再有哭泣的声音（赛 65:19）。", en: "Isaiah 65:20 speaks of someone dying at a hundred, and Revelation 21:4 says that death will be no more. In Isaiah people build houses and plant vineyards (Isaiah 65:21), and weeping is heard no more (Isaiah 65:19)." }
+sources:
+  - label: { zh: "不朽（互联网哲学百科）", en: "Immortality (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/immortal/"
+    kind: reference
+    supports: { zh: "伯纳德·威廉斯认为永远活下去会非常无聊，因此没有意义；另一些哲学家认为有的事一直做也不会无聊", en: "Bernard Williams's view that life without end would be terribly boring, and therefore pointless; the reply of other philosophers that some activities can be repeated endlessly without becoming boring" }
+  - label: { zh: "尼撒的贵格利（互联网哲学百科）", en: "Gregory of Nyssa (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/gregoryn/"
+    kind: reference
+    supports: { zh: "他生活在四世纪；他认为神是无限的，所以人越来越亲近神的过程在死后也继续下去", en: "He lived in the fourth century; he held that God is infinite, so coming ever closer to God continues after death" }
+  - label: { zh: "《威斯敏斯特信条》32.1-2（正统长老会）", en: "Westminster Confession of Faith 32.1-2 (Orthodox Presbyterian Church)" }
+    url: "https://opc.org/wcf.html"
+    kind: primary
+    supports: { zh: "信徒死后灵魂先到神那里，等候身体在末日复活", en: "At death the souls of believers go to God and wait for the resurrection of the body on the last day" }
 ---
 
-## 死后与基督同在 | Being with Christ after death
+## 琴和云 | Harps and clouds
 
-耶稣对十字架上的强盗说：“我实在告诉你，今日你要同我在乐园里了。”（路 23:43）。保罗说他“情愿离世与基督同在，因为这是好得无比的”（腓 1:23），又说“是更愿意离开身体与主同住”（林后 5:8）。死后，信徒与基督同在。“人死了以后会怎样？”一课讲了死后的事。<br>
-Jesus told the thief on the cross, “Assuredly I tell you, today you will be with me in Paradise” (Luke 23:43). Paul spoke of “having the desire to depart and be with Christ, which is far better” (Philippians 1:23), and said we “are willing rather to be absent from the body and to be at home with the Lord” (2 Corinthians 5:8). After death, believers are with Christ. The lesson on what happens after death discusses this.
+很多人想象的天堂，是人坐在云上弹琴。琴在启示录里真有（启 5:8，14:2，15:2）。启示录是圣经的最后一卷书，里面写了许多异象。这一课读它结尾的一幅图画。<br>
+Many people picture heaven as a place where people sit on clouds and play harps. There are indeed harps in Revelation (Revelation 5:8, 14:2, 15:2). Revelation is the last book of the Bible, and it tells of many visions. This lesson reads a picture from its ending.
 
-## 新天新地 | A new heaven and a new earth
+如果你正在想念一个去世的人，可以慢慢读，也可以以后再读。这一课不会说他现在在哪里。<br>
+If you are missing someone who has died, you can read slowly, or leave this for later. This lesson will not say where that person is now.
 
-圣经的盼望不止于此。将来有身体的复活，还有新天新地：“我又看见一个新天新地；因为先前的天地已经过去了，海也不再有了。我又看见圣城新耶路撒冷由神那里从天而降”（启 21:1-2）。新耶路撒冷是从天降到地上来的，“神的帐幕在人间。他要与人同住”（启 21:3）。“故事的结局：新天新地”一课讲了这段经文，“身体的复活：读哥林多前书 15 章”一课讲了复活的身体。<br>
-The hope of Scripture goes further. There will be the resurrection of the body and a new heaven and new earth: “I saw a new heaven and a new earth: for the first heaven and the first earth have passed away, and the sea is no more. I saw the holy city, New Jerusalem, coming down out of heaven from God” (Revelation 21:1-2). The new Jerusalem comes down to earth: “Behold, God’s dwelling is with people, and he will dwell with them” (Revelation 21:3). The lesson on the new heaven and new earth reads this passage, and the lesson on the resurrection of the body discusses the resurrection body.
+## 一座从天上下来的城 | A city that comes down
 
-## 没有眼泪，也有工作 | No tears, and meaningful work
+写启示录的约翰看见新天新地，又看见圣城“由神那里从天而降”（启 21:1-2）。他听见有声音说：“神的帐幕在人间”（启 21:3）。神要擦去人的眼泪，不再有死亡和疼痛（启 21:4）。<br>
+John, who wrote Revelation, sees a new heaven and a new earth, and the holy city “coming down out of heaven from God” (Revelation 21:1-2). He hears a voice say, “God’s dwelling is with people” (Revelation 21:3). God will wipe away people's tears, and there will be no more death or pain (Revelation 21:4).
 
-“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛”（启 21:4）。那里也不是什么都不做。以赛亚描写新天新地：“他们要建造房屋，自己居住；栽种葡萄园，吃其中的果子……我选民亲手劳碌得来的必长久享用。”（赛 65:21-22）。列国不再学习战事，要“将刀打成犁头，把枪打成镰刀”（赛 2:4）。<br>
-“He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more” (Revelation 21:4). Nor is it a place of doing nothing. Isaiah describes the new heavens and earth: “They will build houses and inhabit them. They will plant vineyards and eat their fruit ... and my chosen will long enjoy the work of their hands” (Isaiah 65:21-22). The nations will learn war no more, and “shall beat their swords into plowshares, and their spears into pruning hooks” (Isaiah 2:4).
+这一章也说，有人不能进那座城（启 21:27）。基督徒对这样的话有不同的理解，“地狱和审判”一课会讲到。<br>
+The chapter also says that some may not enter the city (Revelation 21:27). Christians understand such words in different ways, and the lesson on hell and judgment speaks of this.
 
-“列国要在城的光里行走；地上的君王必将自己的荣耀归与那城”（启 21:24）。各民族的美好，也会被带进那城里。<br>
-“The nations will walk in its light. The kings of the earth bring the glory and honor of the nations into it” (Revelation 21:24). The good things of every people will be brought into the city.
+## 死后和将来 | After death, and later
 
-## 见他的面 | Seeing his face
+耶稣对一个和他同钉十字架、求他记念的犯人说：“今日你要同我在乐园里了”（路 23:42-43）。所以许多基督徒相信有两步：信徒死后先与神同在，将来身体复活，住在新的世界里。<br>
+A criminal who was crucified with Jesus asked to be remembered, and Jesus told him, “today you will be with me in Paradise” (Luke 23:42-43). So many Christians believe that there are two stages: believers are first with God after death, and later their bodies are raised and they live in the new world.
 
-“他的仆人都要事奉他，也要见他的面。”（启 22:3-4）。约翰说：“我们知道，主若显现，我们必要像他，因为必得见他的真体。”（约壹 3:2）。诗人说：“在你面前有满足的喜乐；在你右手中有永远的福乐。”（诗 16:11）。永远和那位满有喜乐的神在一起，正好是无聊的反面。“读诗篇 16 篇：你必将生命的道路指示我”一课细读这篇诗。<br>
-“his servants will serve him. They will see his face” (Revelation 22:3-4). John says, “we know that when he is revealed, we will be like him; for we will see him just as he is” (1 John 3:2). The psalmist says, “In your presence is fullness of joy. In your right hand there are pleasures forever more” (Psalm 16:11). Being forever with the God of all joy is the opposite of boredom. The lesson on Psalm 16 reads this psalm closely.
+这些话没有叫人去寻死。如果你想结束自己的生命，或者想用这个办法去见一个去世的人，请现在就联系当地的紧急服务或危机热线，也告诉一个你信任的人。<br>
+These words tell no one to seek death. If you are thinking of ending your life, or of doing so to be with someone who has died, contact your local emergency services or a crisis line now, and tell someone you trust.
 
-## 还有许多是看不清的 | Much is still unclear
+## 永远会不会无聊？ | Would forever be boring?
 
-约翰也说：“将来如何，还未显明”（约壹 3:2）。保罗引用经文说，神为爱他的人所预备的，是“眼睛未曾看见，耳朵未曾听见，人心也未曾想到的”（林前 2:9）。关于死后到复活之间的状态、新天新地的许多细节，基督徒有不同的理解。我们知道的足够让人盼望，也足够让人谦卑。“盼望：灵魂的锚”一课讲了盼望怎样影响今天的生活。<br>
-John also says, “It is not yet revealed what we will be” (1 John 3:2). Paul quotes Scripture to say that what God has prepared for those who love him is what “an eye didn’t see, and an ear didn’t hear, which didn’t enter into the heart of man” (1 Corinthians 2:9). Christians understand the state between death and resurrection, and many details of the new creation, in different ways. What we know is enough to give hope, and enough to keep us humble. The lesson on hope discusses how hope shapes life today.
+哲学家伯纳德·威廉斯认为，人如果一直活下去，会非常无聊，这样的生命也就没有意义。圣经没有专门回答这个问题。有一位诗人对神说：“在你面前有满足的喜乐”（诗 16:11）。<br>
+The philosopher Bernard Williams held that a life that went on without end would be terribly boring, and so would have no point. The Bible does not take up this question directly. One poet says to God, “In your presence is fullness of joy” (Psalm 16:11).
+
+四世纪的神学家尼撒的贵格利说，神是无限的，所以人认识神没有到头的时候，死后也继续下去。不信的人仍然可以问：谁也没有经历过永远，怎么知道不会厌倦？基督徒在这里有盼望，却拿不出证明。<br>
+The fourth-century theologian Gregory of Nyssa said that God is infinite, so people never come to the end of knowing him, and this goes on after death. Someone who does not believe can still ask: nobody has lived through “forever”, so how do we know that we would not tire of it? Here Christians have a hope, and they cannot offer proof.
+
+## 还没有显明的事 | What has not been shown
+
+先知以赛亚也写过新天新地。那里的人盖房子，自己住；栽种葡萄园，吃其中的果子（赛 65:17-21）。这幅图画和启示录的图画有些地方不同。<br>
+The prophet Isaiah also wrote of a new heaven and a new earth. The people there build houses and live in them; they plant vineyards and eat the fruit (Isaiah 65:17-21). This picture differs in some ways from the one in Revelation.
+
+约翰一书说：“将来如何，还未显明”（约壹 3:2）。所以许多细节，基督徒也不知道。在那以前，人仍然会哭。耶稣在朋友拉撒路死后也哭了（约 11:35）。<br>
+The first letter of John says, “It is not yet revealed what we will be” (1 John 3:2). So there are many details that Christians do not know either. Until then people still weep. Jesus wept too, after his friend Lazarus had died (John 11:35).
