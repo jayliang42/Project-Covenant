@@ -57,7 +57,7 @@ const apollosWatered = (): Opening => {
 // ---------- 1 Corinthians 11: at one long table the bowls at one end are heaped and the bowls at the other end are empty; the thread is the border of the one cloth that runs from end to end ----------
 const oneIsHungry = (): Opening => {
   const draw = (X: Pair, floor: number, bottom: number, win: Rect, [L, R, t0, t1, t2, feet]: [number, number, number, number, number, number], [a, b, c, d]: [At, At, At, At], full: Spot[], pitcher: Spot, bare: Spot[], k: number, w: number) => { const m = 14 * k; const y3 = t1 + (t2 - t1) * 0.62; const heap = ([x, y, s]: Spot) => bowl(x, y, s, 'shade', bread(x - 9 * s, y - 17 * s, 0.62 * s) + bread(x + 9 * s, y - 17 * s, 0.62 * s) + bread(x, y - 23 * s, 0.68 * s));
-    return [flat('water', ...X, -140, floor + 4), view(...win, k), level('shade', X, floor, bottom), 
+    return [flat('water', ...X, -140, floor + 4), view(...win, k), level('shade', X, floor, bottom),
       stands(a, 'glow', 0.2), wound(a, 'deeper', 0.2), stands(b, 'ochre', -0.4), wound(b, 'shade', -0.4), stands(c, 'glow', -0.5), veil(c, 'ochre', 1, -0.6), stands(d, 'shade', -0.5), wound(d, 'ochre', -0.6),
       // The two who have nothing keep their hands in their laps.
       rest(a, 1), rest(b, -1), ...[c, d].flatMap((o) => [rest(o, 1), rest(o, -1)]),
