@@ -59,8 +59,8 @@ check:
 尼尼微是亚述的大城（鸿 3:18）。约拿书说，这城的人离开恶道，神就没有降灾（拿 3:10）。<br>
 Nineveh was the great city of Assyria (Nahum 3:18). The book of Jonah says that its people turned from their evil way, and God did not send the disaster (Jonah 3:10).
 
-那鸿书是另一篇“论尼尼微的默示”（鸿 1:1），书里没有写明年代。它说，城里“充满谎诈和强暴”，抢夺的事总不止息（鸿 3:1）。那鸿宣告，这城要倾覆。他的话也是说给犹大人听的（鸿 1:15）。<br>
-Nahum is another message, “A revelation about Nineveh” (Nahum 1:1). The book does not give its date. It says that the city “is all full of lies and robbery” (Nahum 3:1). Nahum announces that it will fall. His words are also meant for the people of Judah (Nahum 1:15).
+那鸿书是另一篇“论尼尼微的默示”（鸿 1:1），书里没有写明年代。它把尼尼微叫作“流人血的城”，说城里“充满谎诈和强暴”，抢夺的事总不止息（鸿 3:1）。那鸿宣告，这城要倾覆。他的话也是说给犹大人听的（鸿 1:15）。<br>
+Nahum is another message, “A revelation about Nineveh” (Nahum 1:1). The book does not give its date. It calls Nineveh “the bloody city.” It says that the city “is all full of lies and robbery” and that the plundering does not stop (Nahum 3:1). Nahum announces that it will fall. His words are also meant for the people of Judah (Nahum 1:15).
 
 ## 不轻易发怒的神 | A God slow to anger
 
@@ -80,8 +80,8 @@ So for people who were oppressed, Nahum is a comfort. “Yahweh is good, a stron
 
 ## 不拿它来恨人 | Not a reason to hate
 
-那鸿书把城破的惨状写得很重（鸿 2:10，3:3）。死的也是人。圣经别处说：“你仇敌跌倒，你不要欢喜”（箴 24:17）。神也为这城里的十二万多人说过：“我岂能不爱惜呢？”（拿 4:11）。<br>
-Nahum describes the fall of the city in heavy words (Nahum 2:10; 3:3). The dead were people too. Elsewhere the Bible says, “Don't rejoice when your enemy falls” (Proverbs 24:17). God had also said of the more than one hundred twenty thousand people in this city, “Shouldn't I be concerned for Nineveh?” (Jonah 4:11).
+那鸿书把城破的惨状写得很重（鸿 2:10，3:3）。死的也是人。圣经别处说：“你仇敌跌倒，你不要欢喜”（箴 24:17）。这城里有十二万多人，神曾说到他们：“我岂能不爱惜呢？”（拿 4:11）。<br>
+Nahum describes the fall of the city in heavy words (Nahum 2:10; 3:3). The dead were people too. Elsewhere the Bible says, “Don't rejoice when your enemy falls” (Proverbs 24:17). The city had more than one hundred twenty thousand people. God had said of them, “Shouldn't I be concerned for Nineveh?” (Jonah 4:11).
 
 那鸿说的是当时的尼尼微。我们不能拿他的话去咒诅今天的任何民族。<br>
 Nahum was speaking of the Nineveh of that time. We may not use his words to curse any people today.

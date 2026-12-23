@@ -4,7 +4,7 @@ title:
   en: "Zephaniah: the great day of Yahweh and the God who sings over you"
 summary:
   zh: "西番雅警告以为神不会做什么的人，宣告耶和华的大日临近，书的最后却是神因他的百姓欢呼的喜乐之歌。"
-  en: "Zephaniah warns those who think God will do nothing and announces the great day of the Lord, yet ends with a song of God rejoicing over his people."
+  en: "Zephaniah warns those who think God will do nothing and announces the great day of Yahweh, yet ends with a song of God rejoicing over his people."
 unit: story-exile
 order: 1
 minutes: 5
@@ -56,8 +56,8 @@ check:
 
 ## 约西亚作王的时候 | When Josiah was king
 
-约西亚作犹大王的时候，神的话临到西番雅（番 1:1）。他的信息先对犹大和耶路撒冷说。那里有人拜巴力，也有人在房顶上敬拜天上万象（番 1:4-5）。约西亚王也动手除去这些事（王下 23:4-5）。<br>
-God's word came to Zephaniah when Josiah was king of Judah (Zephaniah 1:1). His message was first of all for Judah and Jerusalem. Some people there worshipped Baal, and some worshipped the army of the sky on their housetops (Zephaniah 1:4-5). King Josiah also worked to remove these things (2 Kings 23:4-5).
+约西亚作犹大王的时候，神的话临到西番雅（番 1:1）。他的信息先对犹大和耶路撒冷说。那里有人拜巴力，就是周围民族的神，也有人在房顶上敬拜天上万象（番 1:4-5）。约西亚王也动手除去这些事（王下 23:4-5）。<br>
+God's word came to Zephaniah when Josiah was king of Judah (Zephaniah 1:1). His message was first of all for Judah and Jerusalem. Some people there worshipped Baal, a god of the nations around them, and some worshipped the army of the sky on their housetops (Zephaniah 1:4-5). King Josiah also worked to remove these things (2 Kings 23:4-5).
 
 ## 神用灯巡查 | God searches with lamps
 
@@ -73,7 +73,7 @@ He announced, “The great day of Yahweh is near” (Zephaniah 1:14). On that da
 ## 还有时间寻求神 | There is still time to seek God
 
 那日子还没有到，先知叫人先来寻求神。他对谦卑的人说：“你们都当寻求耶和华！当寻求公义谦卑”，他们或者可以在那日子隐藏起来（番 2:3）。<br>
-That day had not yet come, and the prophet called people to seek God first. He said to the humble, “Seek righteousness. Seek humility.” It might be that they would be hidden on that day (Zephaniah 2:3).
+That day had not yet come, and the prophet called people to seek God first. He said, “Seek Yahweh, all you humble of the land.” He also said, “Seek righteousness. Seek humility.” It might be that they would be hidden on that day (Zephaniah 2:3).
 
 神说，他要除掉骄傲的人，留下困苦贫寒的民，他们必投靠他的名（番 3:11-12）。他还要使万民都来求告他（番 3:9）。<br>
 God said that he would take away the proud and leave an afflicted and poor people, who would take refuge in his name (Zephaniah 3:11-12). He would also bring all peoples to call on him (Zephaniah 3:9).

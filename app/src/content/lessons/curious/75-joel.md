@@ -35,7 +35,7 @@ check:
       - { zh: "有，只要先献牛羊", en: "Yes, if they first offered animals" }
     answer: 0
     explain: { zh: "约珥说，或者神转意，留下余福，“也未可知”。他叫人归向神，理由是神有恩典、有怜悯，他没有替神定下结果。", en: "Joel said, “Who knows? He may turn and relent.” His reason for calling people back was that God is gracious and merciful. He did not decide for God what would happen." }
-  - q: { zh: "五旬节那天，耶稣的门徒说起别国的话，有人讥笑他们喝醉了。彼得怎样解释这件事（徒 2:16-17）？", en: "On the day of Pentecost the disciples of Jesus began to speak in other languages, and some people mocked them as drunk. How did Peter explain it (Acts 2:16-17)?" }
+  - q: { zh: "五旬节是犹太人的一个节期。那天，耶稣的门徒说起别国的话，有人讥笑他们喝醉了。彼得怎样解释这件事（徒 2:16-17）？", en: "Pentecost is a Jewish feast. On that day the disciples of Jesus began to speak in other languages, and some people mocked them as drunk. How did Peter explain it (Acts 2:16-17)?" }
     section: 3
     options:
       - { zh: "他们从小就学过这些话", en: "They had learned the languages as children" }
@@ -67,8 +67,8 @@ The wheat, barley, vines and fig trees are gone, and the animals have no pasture
 神叫百姓禁食、哭泣，一心归向他。约珥说：“你们要撕裂心肠，不撕裂衣服”，因为神“有恩典，有怜悯，不轻易发怒”（珥 2:12-13）。撕裂衣服是当时表示悲伤的动作（创 37:34）。神要人的心也回转。<br>
 God calls the people to fast, weep and turn to him with all their heart. Joel says, “Tear your heart, and not your garments,” because God is “gracious and merciful, slow to anger” (Joel 2:12-13). People tore their clothes to show grief (Genesis 37:34). God wants their hearts to turn as well.
 
-老人、孩子，连吃奶的，都要聚集来（珥 2:16）。约珥没有说明百姓犯了什么罪。我们不能照着这卷书，断定今天哪一场灾害是神的惩罚。<br>
-Old people, children and even nursing babies are to be gathered (Joel 2:16). Joel does not say which sin the people had committed. We cannot use this book to declare that a disaster today is God's punishment.
+老人、孩子，连吃奶的，都要聚集来（珥 2:16）。在这卷书里，神说这些蝗虫是他打发来的（珥 2:25）。约珥没有说明百姓犯了什么罪，也没有说到今天的灾害。所以我们不能照着这卷书，断定今天哪一场灾害是神的惩罚。<br>
+Old people, children and even nursing babies are to be gathered (Joel 2:16). In this book God says that he sent these locusts (Joel 2:25). Joel does not say which sin the people had committed, and he does not speak about disasters today. So we cannot use this book to declare that a disaster today is God's punishment.
 
 ## 神的回答 | God's answer
 
@@ -83,5 +83,5 @@ Then they will eat and be satisfied. They will praise God's name and know that h
 神又应许：“以后，我要将我的灵浇灌凡有血气的”（珥 2:28）。儿子和女儿，老年人和少年人，仆人和使女，都在里面（珥 2:28-29）。“凡求告耶和华名的就必得救”（珥 2:32）。<br>
 God also promises, “It will happen afterward, that I will pour out my Spirit on all flesh” (Joel 2:28). Sons and daughters, old and young, servants and handmaids are all included (Joel 2:28-29). “Whoever will call on Yahweh's name shall be saved” (Joel 2:32).
 
-后来在五旬节，圣灵降在耶稣的门徒身上。彼得站起来说，这正是约珥所说的（徒 2:16-17）。<br>
-Later, at Pentecost, the Holy Spirit came on the disciples of Jesus. Peter stood up and said that this was what Joel had spoken of (Acts 2:16-17).
+五旬节是逾越节后第五十天的犹太节期。后来在这一天，圣灵降在耶稣的门徒身上。彼得站起来说，这正是约珥所说的（徒 2:16-17）。<br>
+Pentecost is a Jewish feast held fifty days after Passover. Later, on that day, the Holy Spirit came on the disciples of Jesus. Peter stood up and said that this was what Joel had spoken of (Acts 2:16-17).

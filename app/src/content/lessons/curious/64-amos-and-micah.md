@@ -27,14 +27,14 @@ reflect:
   - { zh: "阿摩司说神不喜悦只有热闹、没有公平的敬拜。你的敬拜和你一周的生活有什么关系？", en: "Amos says God takes no pleasure in worship that is busy but lacks justice. How does your worship relate to the rest of your week?" }
   - { zh: "行公义、好怜悯、存谦卑的心与神同行。这三样里，哪一样是你这个星期可以操练的？", en: "Act justly, love mercy, walk humbly with God. Which of these three could you practise this week?" }
 check:
-  - q: { zh: "阿摩司说，有些卖粮的以色列人盼望安息日快点过去（摩 8:5）。他们为什么这样盼望？", en: "Amos said that some Israelite grain sellers longed for the Sabbath to be over (Amos 8:5). Why?" }
+  - q: { zh: "先知阿摩司说，他的同胞中有些卖粮的人盼望安息日快点过去（摩 8:5）。他们为什么这样盼望？", en: "The prophet Amos said that some grain sellers among his own people longed for the Sabbath to be over (Amos 8:5). Why?" }
     section: 1
     options:
       - { zh: "好赶快回到田里去收割", en: "So that they could go back to the harvest" }
       - { zh: "好开市，用假秤欺哄人", en: "So that they could trade with false scales" }
       - { zh: "好出门去别的国家做买卖", en: "So that they could trade in other lands" }
     answer: 1
-    explain: { zh: "他们守安息日，心里却想着卖粮：升斗用小的，收银用大的砝码，天平也是诡诈的。吃亏的是穷人（摩 8:4-6）。", en: "They kept the Sabbath while thinking about selling grain with a small measure, a heavy weight and dishonest scales. The poor were the ones who paid for it (Amos 8:4-6)." }
+    explain: { zh: "阿摩司是犹大人，他为自己同胞中的穷人说话。那些商人守安息日，心里却想着卖粮：升斗用小的，收银用大的砝码，天平也是诡诈的。吃亏的是穷人（摩 8:4-6）。", en: "Amos came from Judah and spoke up for the poor among his own people. These merchants kept the Sabbath while thinking about selling grain with a small measure, a heavy weight and dishonest scales. The poor were the ones who paid for it (Amos 8:4-6)." }
   - q: { zh: "弥迦预言耶路撒冷必变为乱堆。多年以后，犹大的长老还记得希西家王听了以后怎样做（耶 26:18-19）。他怎样做？", en: "Micah prophesied that Jerusalem would become heaps of rubble. Years later the elders of Judah still remembered what King Hezekiah did when he heard it (Jeremiah 26:18-19). What did he do?" }
     section: 3
     options:
@@ -56,15 +56,15 @@ check:
 
 ## 两位先知 | Two prophets
 
-阿摩司是提哥亚的牧人，提哥亚在南国犹大（代下 11:6）。神叫他离开羊群，去对北国以色列说预言（摩 7:14-15）。那时乌西雅作犹大王，耶罗波安作以色列王（摩 1:1）。<br>
-Amos was a herdsman from Tekoa, a town in the southern kingdom of Judah (2 Chronicles 11:6). God took him from his flock and sent him to prophesy to the northern kingdom of Israel (Amos 7:14-15). Uzziah was king of Judah then, and Jeroboam was king of Israel (Amos 1:1).
+阿摩司是提哥亚的牧人，提哥亚在南国犹大（代下 11:6）。神叫他离开羊群，去对北国以色列说预言（摩 7:14-15）。北国和南国同属神的百姓，阿摩司责备的是同胞中欺压穷人的事。那时乌西雅作犹大王，耶罗波安作以色列王（摩 1:1）。<br>
+Amos was a herdsman from Tekoa, a town in the southern kingdom of Judah (2 Chronicles 11:6). God took him from his flock and sent him to prophesy to the northern kingdom of Israel (Amos 7:14-15). The north and the south were both God's people, and Amos rebuked wrongs done to the poor among his own people. Uzziah was king of Judah then, and Jeroboam was king of Israel (Amos 1:1).
 
 弥迦是犹大的摩利沙人。他在约坦、亚哈斯、希西家作犹大王的时候说预言，论到撒马利亚和耶路撒冷，就是北国和南国的首都（弥 1:1）。<br>
 Micah came from Moresheth in Judah. He prophesied when Jotham, Ahaz and Hezekiah were kings of Judah. His words were about Samaria and Jerusalem, the capitals of the north and the south (Micah 1:1).
 
 ## 穷人被卖 | The poor were sold
 
-阿摩司说，以色列人“为银子卖了义人，为一双鞋卖了穷人”（摩 2:6）。商人用假秤，审案的人收贿赂，穷乏人在城门口得不到公道（摩 5:12，8:5）。<br>
+阿摩司说，以色列人“为银子卖了义人，为一双鞋卖了穷人”（摩 2:6）。商人用假秤，有人收贿赂，穷乏人在城门口审案的地方得不到公道（摩 5:12，8:5）。<br>
 Amos said that the people of Israel “have sold the righteous for silver, and the needy for a pair of sandals” (Amos 2:6). Merchants used false scales, people took bribes, and the needy got no justice in the courts (Amos 5:12; 8:5).
 
 节期和献祭却照样举行。神说，他厌恶这样的节期，不听他们的歌。他要的是：“惟愿公平如大水滚滚，使公义如江河滔滔”（摩 5:21-24）。<br>

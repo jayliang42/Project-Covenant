@@ -1,7 +1,7 @@
 ---
 title:
-  zh: "何西阿：不肯放手的爱"
-  en: "Hosea: a love that will not let go"
+  zh: "何西阿：神仍然爱他的百姓"
+  en: "Hosea: God still loved his people"
 summary:
   zh: "神用先知何西阿的婚姻作画面，说明以色列怎样离弃他，他又怎样仍然爱他们。这幅画面没有要求人忍受伤害。"
   en: "God uses the marriage of the prophet Hosea as a picture of how Israel left him and how he still loved them. The picture does not ask anyone to put up with harm."
@@ -71,8 +71,8 @@ sources:
 
 ## 北国衰落的时候 | When the northern kingdom was failing
 
-何西阿在主前 8 世纪作先知，对北国以色列说话。那时北国正在衰落，主前 722 年，首都撒马利亚就陷落了。百姓拜巴力，忘了五谷、新酒和油是神给的（何 2:8）。<br>
-Hosea was a prophet in the eighth century BC, and he spoke to the northern kingdom of Israel. The kingdom was failing, and its capital, Samaria, fell in 722 BC. The people worshipped Baal and forgot that God had given them their grain, new wine and oil (Hosea 2:8).
+以色列早已分成两个国，北国叫以色列，南国叫犹大。何西阿在主前 8 世纪作先知，对北国说话。那时北国正在衰落，主前 722 年，首都撒马利亚就陷落了。百姓拜周围民族的神巴力，忘了五谷、新酒和油是神给的（何 2:8）。<br>
+Israel had long been split into two kingdoms, Israel in the north and Judah in the south. Hosea was a prophet in the eighth century BC, and he spoke to the northern kingdom. It was failing, and its capital, Samaria, fell in 722 BC. The people worshipped Baal, a god of the nations around them, and forgot that God had given them their grain, new wine and oil (Hosea 2:8).
 
 ## 用婚姻作画面 | A marriage as a picture
 
@@ -87,19 +87,19 @@ Many interpreters hold that this was Hosea's real experience. Others, such as th
 
 ## 三个孩子的名字 | The names of three children
 
-神给三个孩子起名，作为对全国的信息。耶斯列这个名字，说到王室流人血的罪；罗路哈玛的意思是“不蒙怜悯”；罗阿米的意思是“非我民”（何 1:4-9）。<br>
-God named the three children as messages to the nation. Jezreel spoke of the bloodshed of the royal house. Lo-Ruhamah means “not shown mercy,” and Lo-Ammi means “not my people” (Hosea 1:4-9).
+歌篾生了三个孩子。神给他们起名，作为对全国的信息。耶斯列这个名字，说到王室流人血的罪；罗路哈玛的意思是“不蒙怜悯”；罗阿米的意思是“非我民”（何 1:4-9）。<br>
+Gomer had three children. God named them as messages to the nation. Jezreel spoke of the bloodshed of the royal house. Lo-Ruhamah means “not shown mercy,” and Lo-Ammi means “not my people” (Hosea 1:4-9).
 
-可是神接着就应许，将来他们要称为“永生神的儿子”（何 1:10）。彼得后来也用这些话，对信耶稣的人说，他们现在是神的子民，蒙了怜恤（彼前 2:10）。<br>
-Yet God went on at once to promise that they would be called “sons of the living God” (Hosea 1:10). Peter later used these words for those who believe in Jesus: now they are God's people and have received mercy (1 Peter 2:10).
+可是神接着就应许，将来以色列人要称为“永生神的儿子”（何 1:10）。彼得后来也用这些话，对信耶稣的人说，他们现在是神的子民，蒙了怜恤（彼前 2:10）。<br>
+Yet God went on at once to promise that the people of Israel would be called “sons of the living God” (Hosea 1:10). Peter later used these words for those who believe in Jesus: now they are God's people and have received mercy (1 Peter 2:10).
 
-## 再去爱 | Love again
+## 又一个吩咐 | Another command
 
-神又叫何西阿去爱一个不忠的女人，“好像以色列人，虽然偏向别神”，耶和华还是爱他们（何 3:1）。经文没有说她是不是歌篾。<br>
-God told Hosea to love an unfaithful woman again, “even as Yahweh loves the children of Israel, though they turn to other gods” (Hosea 3:1). The text does not say whether she was Gomer.
+神又叫何西阿去爱一个不忠的女人。以色列人偏向别神，耶和华还是爱他们，何西阿也要这样爱她（何 3:1）。经文没有说她是不是歌篾。<br>
+Again God spoke to Hosea and told him to go and love an unfaithful woman. The people of Israel turned to other gods, and Yahweh still loved them. Hosea was to love her in the same way (Hosea 3:1). The text does not say whether she was Gomer.
 
-这是给何西阿一个人的吩咐，用来说明神的爱。它没有要求任何人留在伤害自己的人身边，或者回到那人身边。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
-This was a command to Hosea alone, to show God's love. It does not ask anyone to stay with a person who hurts them, or to go back to that person. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
+这是给何西阿一个人的吩咐，用来说明神的爱。它没有要求任何人留在伤害自己的人身边，或者回到那人身边。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。如果你现在还走不了，可以联系当地的家庭暴力求助热线，请他们帮你想安全的办法。<br>
+This was a command to Hosea alone, to show God's love. It does not ask anyone to stay with a person who hurts them, or to go back to that person. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help. If you cannot leave now, a local domestic violence helpline can help you plan a safe way.
 
 ## 我怎能舍弃你 | How can I give you up?
 

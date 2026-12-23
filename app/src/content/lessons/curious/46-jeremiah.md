@@ -77,16 +77,16 @@ He spoke to the people of Judah until the people of Jerusalem were carried away 
 
 ## 不受欢迎的话 | Words nobody wanted
 
-许多人倚靠圣殿，以为有殿就平安。耶利米站在殿门口说，他们要改正行为，施行公平，不欺压寄居的、孤儿和寡妇，也不随从别神（耶 7:2-6）。<br>
-Many people trusted in the temple and thought that it kept them safe. Jeremiah stood at its gate and told them to change their ways, act justly, stop oppressing foreigners, orphans and widows, and stop following other gods (Jeremiah 7:2-6).
+许多人倚靠圣殿，以为有殿就平安。耶利米站在殿门口说，他们要改正行为，施行公平。他们不可欺压寄居的、孤儿和寡妇，也不可随从别神（耶 7:2-6）。<br>
+Many people trusted in the temple and thought that it kept them safe. Jeremiah stood at its gate and told them to change their ways and act justly. They were to stop oppressing foreigners, orphans and widows, and to stop following other gods (Jeremiah 7:2-6).
 
 他的话写在书卷上，念给约雅敬王听。王每听三四段，就用刀割下来，扔进火盆，直到全卷烧尽（耶 36:21-23）。<br>
 His words were written on a scroll and read to King Jehoiakim. After every three or four columns the king cut them off with a knife and threw them into the fire, until the whole scroll was burned (Jeremiah 36:21-23).
 
 ## 流泪的先知 | The weeping prophet
 
-耶利米为百姓昼夜哭泣（耶 9:1）。祭司巴施户珥打他，用枷枷住他（耶 20:2）。他天天被人讥笑，也想过不再传讲，可是神的话好像火烧在他骨中（耶 20:7-9）。<br>
-Jeremiah wept day and night for his people (Jeremiah 9:1). The priest Pashhur struck him and put him in the stocks (Jeremiah 20:2). People laughed at him all day. He wanted to stop speaking, but God's word was like a fire in his bones (Jeremiah 20:7-9).
+耶利米巴不得能为百姓昼夜哭泣（耶 9:1）。祭司巴施户珥打他，用枷枷住他（耶 20:2）。他天天被人讥笑，也想过不再传讲，可是神的话好像火烧在他骨中（耶 20:7-9）。<br>
+Jeremiah wished that he could weep day and night for his people (Jeremiah 9:1). The priest Pashhur struck him and put him in the stocks (Jeremiah 20:2). People laughed at him all day. He wanted to stop speaking, but God's word was like a fire in his bones (Jeremiah 20:7-9).
 
 他甚至说，巴不得自己没有出生（耶 20:14-18）。圣经把这些话留了下来，那一章没有记神责备他。如果你或你身边的人也有过不想活下去的念头，请不要一个人承担。可以告诉信任的人，联系当地的心理援助热线或紧急服务。<br>
 He even said that he wished he had not been born (Jeremiah 20:14-18). The Bible keeps these words, and that chapter records no rebuke from God. If you or someone near you has had thoughts of not wanting to live, please do not carry it alone. Tell someone you trust, and contact a local crisis line or emergency services.
@@ -101,8 +101,8 @@ Jeremiah paid the silver and signed the deed. God said, “Houses and fields and
 
 ## 神应许新约 | God promises a new covenant
 
-主前 586 年，巴比伦人攻破耶路撒冷，烧了圣殿（耶 52:12-13）。可是神已经借耶利米应许，要和他的百姓另立新约：“我要将我的律法放在他们里面，写在他们心上”（耶 31:31-33）。<br>
-In 586 BC the Babylonians captured Jerusalem and burned the temple (Jeremiah 52:12-13). But through Jeremiah God had already promised a new covenant with his people: “I will put my law in their inward parts, and I will write it in their heart” (Jeremiah 31:31-33).
+主前 586 年，巴比伦人攻破耶路撒冷，烧了圣殿（耶 52:12-13）。可是神已经借耶利米应许，要与以色列家和犹大家另立新约。神说：“我要将我的律法放在他们里面，写在他们心上”（耶 31:31-33）。<br>
+In 586 BC the Babylonians captured Jerusalem and burned the temple (Jeremiah 52:12-13). But through Jeremiah God had already promised a new covenant with the house of Israel and the house of Judah. God said, “I will put my law in their inward parts, and I will write it in their heart” (Jeremiah 31:31-33).
 
 耶稣在最后的晚餐上拿起杯来，说：“这杯是用我血所立的新约”（路 22:20）。希伯来书引用耶利米的这段话，说耶稣是这更美之约的中保（来 8:6-12）。<br>
 At the Last Supper Jesus took the cup and said, “This cup is the new covenant in my blood” (Luke 22:20). Hebrews quotes these words of Jeremiah and calls Jesus the mediator of this better covenant (Hebrews 8:6-12).

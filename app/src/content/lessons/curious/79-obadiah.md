@@ -34,7 +34,7 @@ check:
       - { zh: "站在一旁，像外人一样", en: "Stood aside, like one of the strangers" }
       - { zh: "把逃出来的人接回家去", en: "Took in the people who escaped" }
     answer: 1
-    explain: { zh: "以东站在一旁，像与外人同伙。先知还说，以东不当把逃出来的人交给仇敌（俄 1:14）。", en: "Edom stood aside and was like one of the strangers. The prophet also says that Edom should not hand over to the enemy those who escaped (Obadiah 1:14)." }
+    explain: { zh: "以东站在一旁，像与外人同伙。先知还说，以东不当把剩下的人交给仇敌（俄 1:14）。", en: "Edom stood aside and was like one of the strangers. The prophet also says that Edom should not hand over those who remained (Obadiah 1:14)." }
   - q: { zh: "俄巴底亚宣告以东要受审判。箴言 24:17 说，仇敌跌倒的时候，人当怎样？", en: "Obadiah announced judgment on Edom. According to Proverbs 24:17, what should a person do when an enemy falls?" }
     section: 3
     options:
@@ -79,8 +79,8 @@ Strangers entered Jerusalem and carried off its goods, and Edom stood aside (Oba
   look on as a brother suffers, rejoice over it and speak proudly (Obadiah 1:12).
 - 进城去抢财物（俄 1:13）；<br>
   go into the city and seize goods (Obadiah 1:13).
-- 在路口拦住逃难的人，把他们交给仇敌（俄 1:14）。<br>
-  stop fleeing people at the crossroads and hand them over to the enemy (Obadiah 1:14).
+- 在路口剪除逃脱的人，把剩下的人交给仇敌（俄 1:14）。<br>
+  cut off at the crossroads those who escape, and hand over those who remain (Obadiah 1:14).
 
 神把这叫作“向兄弟雅各行强暴”（俄 1:10）。<br>
 God called this “violence done to your brother Jacob” (Obadiah 1:10).
