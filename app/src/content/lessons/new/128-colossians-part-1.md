@@ -3,14 +3,15 @@ title:
   zh: "歌罗西书（一）：基督在万有之先，在他里面生根建造（1–2 章）"
   en: "Colossians (1): Christ before all things; rooted and built up in him (chapters 1–2)"
 summary:
-  zh: "歌罗西书 1–2 章：保罗为信徒祷告，高举基督是不能看见之神的像、万有都靠他而立，劝他们在基督里生根建造。"
-  en: "Colossians 1–2: Paul prays for the believers and exalts Christ as the image of the invisible God in whom all things hold together, urging them to be rooted and built up in him."
+  zh: "歌罗西书前两章讲基督是谁，又讲信徒在他里面已经得了什么。这一课分段陪你读，也讲 1:15 和 1:24 两处难懂的话。"
+  en: "Colossians 1–2 tells who Christ is and what believers already have in him. This lesson goes with you through it and explains two hard places, 1:15 and 1:24."
 unit: letter
 order: 11
-minutes: 8
+minutes: 7
 status: published
 review: checked
 art: branching-tree
+steps: true
 scripture:
   - ref: 歌罗西书 1:15-17
     refEn: Colossians 1:15-17
@@ -23,53 +24,86 @@ scripture:
       zh: "你们既然接受了主基督耶稣，就当遵他而行，在他里面生根建造，信心坚固，正如你们所领的教训，感谢的心也更增长了。"
       en: "As therefore you received Christ Jesus, the Lord, walk in him, rooted and built up in him, and established in the faith, even as you were taught, abounding in it in thanksgiving."
 reflect:
-  - { zh: "“万有也靠他而立。”想到基督托住你生活里的一切，会怎样影响你今天的担心？", en: "“In him all things are held together.” How might knowing that Christ holds together everything in your life affect your worries today?" }
-  - { zh: "保罗提醒信徒不要被“人间的遗传”掳去。你身边有哪些说法或规条，可能把你的注意力从基督身上引开？", en: "Paul warns believers not to be carried off by “the tradition of men.” What sayings or rules around you might draw your attention away from Christ?" }
+  - { zh: "“万有也靠他而立”（西 1:17）。今天你担心什么？你可以用一句话告诉基督。", en: "“In him all things are held together” (Colossians 1:17). What worries you today? You could tell Christ in one sentence." }
+  - { zh: "2:7 讲到感谢的心。读完这两章，你想为哪一件事感谢神？", en: "2:7 speaks of thanksgiving. After reading these two chapters, for what would you like to thank God?" }
 check:
-  - q: { zh: "歌罗西书 1 章怎样描写基督？", en: "How does Colossians 1 describe Christ?" }
+  - q: { zh: "有人上门对她说：“歌罗西书 1:15 称耶稣为首生的，所以他是神最先造出来的。”接着读 1:16-17，会看到什么？", en: "Someone at her door says, “Colossians 1:15 calls Jesus the firstborn, so he was the first one God made.” What does she find when she reads on to 1:16-17?" }
+    section: 2
     options:
-      - { zh: "那不能看见之神的像，万有靠他造", en: "The image of the invisible God, creator of all" }
-      - { zh: "一位很有智慧、但只是普通人的老师", en: "A very wise teacher who was only an ordinary man" }
-      - { zh: "众天使中地位最高、最有能力的一位", en: "The highest and mightiest of the angels" }
+      - { zh: "万有是靠基督造的，他在万有之先", en: "All things were created by Christ, and he is before all things" }
+      - { zh: "基督是先被造的，后来才造了万有", en: "Christ was created first and afterwards created all things" }
+      - { zh: "基督是被造的，不过地位比天使高", en: "Christ was created, though he ranks higher than the angels" }
     answer: 0
-    explain: { zh: "歌罗西书 1:15-16 说，爱子是那不能看见之神的像，是首生的，在一切被造的以先；因为万有都是靠他造的。保罗特别强调基督高过天使和一切权柄。", en: "Colossians 1:15-16: the Son is the image of the invisible God, the firstborn over all creation, for by him all things were created. Paul stresses that Christ is above angels and every power." }
-  - q: { zh: "歌罗西人是从谁那里学到福音的？", en: "From whom had the Colossians learned the gospel?" }
+    explain: { zh: "诗篇 89:27 里，神立大卫为“长子”，又称他“为世上最高的君王”。可见这个词也可以讲地位。她可以有礼貌地说谢谢，不必当场辩论。", en: "In Psalm 89:27 God appoints David his “firstborn, the highest of the kings of the earth”. So the word can also speak of rank. She can politely say thank you, and need not argue at the door." }
+  - q: { zh: "一位老师说：“你们信了基督，只是入门。更深的秘密，要付钱上我的课才知道。”歌罗西书 2 章可以怎样帮助你分辨？", en: "A teacher says, “Believing in Christ was only the beginning. You learn the deeper secrets if you pay for my course.” How can Colossians 2 help you to judge this?" }
+    section: 4
     options:
-      - { zh: "彼得", en: "Peter" }
-      - { zh: "亚波罗", en: "Apollos" }
-      - { zh: "以巴弗", en: "Epaphras" }
+      - { zh: "保罗说，智慧要跟一位特别的老师才学得到", en: "Paul says that wisdom is learned from one special teacher" }
+      - { zh: "保罗说，信徒在基督里已经得了丰盛", en: "Paul says that believers already have fullness in Christ" }
+      - { zh: "保罗说，信徒不该再跟任何人学习", en: "Paul says that believers should no longer learn from anyone" }
+    answer: 1
+    explain: { zh: "2:3 说，一切智慧知识都藏在基督里面。信徒仍然可以跟老师学习。歌罗西人自己就是从以巴弗学了福音（西 1:7）。", en: "2:3 says that all wisdom and knowledge are hidden in Christ. Believers can still learn from teachers. The Colossians themselves had learned the Good News from Epaphras (Colossians 1:7)." }
+  - q: { zh: "他想除掉心里的恶念，就打自己，几天不睡觉。歌罗西书 2:23 对他说什么？", en: "He wants to get rid of evil thoughts, so he beats himself and goes without sleep for days. What does Colossians 2:23 say to him?" }
+    section: 5
+    options:
+      - { zh: "苦待身体的时候，要先向神求允许", en: "Before he is harsh with his body, he should ask God for permission" }
+      - { zh: "苦待身体要有节制，才能胜过私欲", en: "He should be harsh with his body in moderation, and so overcome desire" }
+      - { zh: "苦待身体，在克制私欲上没有功效", en: "Being harsh with his body has no value against such desires" }
     answer: 2
-    explain: { zh: "歌罗西书 1:7 说，他们是从以巴弗学的福音，他是保罗所亲爱、一同作仆人的，为他们作了基督忠心的执事。保罗本人似乎没有去过歌罗西（2:1）。", en: "Colossians 1:7: they learned the gospel from Epaphras, Paul's beloved fellow servant and a faithful minister of Christ for them. Paul himself had apparently not visited Colossae (2:1)." }
-  - q: { zh: "歌罗西书 2 章说，信徒既然接受了主基督耶稣，就当怎样？", en: "According to Colossians 2, since believers have received Christ Jesus the Lord, what should they do?" }
-    options:
-      - { zh: "在他里面生根建造，信心坚固", en: "Be rooted and built up in him, firm in the faith" }
-      - { zh: "另外寻找更高深的学问", en: "Look for some higher knowledge elsewhere" }
-      - { zh: "先守好饮食和节期的规条", en: "First keep the rules about food and festivals" }
-    answer: 0
-    explain: { zh: "第 2 章劝告：“你们既然接受了主基督耶稣，就当遵他而行，在他里面生根建造，信心坚固”（西 2:6-7）。", en: "Chapter 2 urges that as they received Christ Jesus the Lord, they should walk in him, rooted and built up in him and established in the faith (Colossians 2:6-7)." }
+    explain: { zh: "他可以停下来，好好吃饭睡觉，也可以把心里的事告诉神。如果恶念或者伤害自己的念头停不下来，请告诉信得过的人，也去看医生。", en: "He can stop, eat and sleep, and tell God what is on his mind. If the thoughts, or the wish to hurt himself, do not stop, it is right to tell someone he trusts and to see a doctor." }
+sources:
+  - label: { zh: "新约导论第 17 讲（Dale Martin，耶鲁公开课，英文）", en: "Introduction to the New Testament, lecture 17 (Dale Martin, Open Yale Courses)" }
+    url: "https://oyc.yale.edu/religious-studies/rlst-152/lecture-17"
+    kind: reference
+    supports: { zh: "歌罗西书和以弗所书文笔不同，句子很长；他认为是保罗的门徒写的，也承认有些学者不同意", en: "Colossians and Ephesians differ in style, with very long sentences; he thinks that disciples of Paul wrote them, and grants that some scholars disagree" }
+  - label: { zh: "Philip La G. Du Toit，“比较有争议和无争议书信中的保罗基督论”，《Verbum et Ecclesia》2026（英文）", en: "Philip La G. Du Toit, “Comparing Pauline Christology in the Disputed and Undisputed Letters,” Verbum et Ecclesia, 2026" }
+    url: "https://verbumetecclesia.org.za/index.php/ve/article/view/3871/9619"
+    kind: reference
+    supports: { zh: "多数学者认为歌罗西书 1:15–20 引用了一首赞美诗或认信，可能经过改写", en: "Most scholars see Colossians 1:15–20 as quoting a hymn or confession, probably adapted" }
 ---
 
-## 这封信是怎样来的 | How the letter came about
+## 这封信 | This letter
 
-信的开头说，这是“奉神旨意，作基督耶稣使徒的保罗和兄弟提摩太”写的（西 1:1）。歌罗西是小亚细亚的一座城，信里提到附近的老底嘉（西 4:16）。从信里的话看，保罗大概没有亲自到过那里（西 2:1）；歌罗西人是从以巴弗那里学到福音的（西 1:7）。写信的时候，保罗正被捆锁（西 4:3, 18）。全书 4 章，大致可以这样读：1–2 章讲基督是谁、我们在他里面得了什么；3–4 章讲在基督里的新生活。“逐卷导读：歌罗西书和腓利门书”一课介绍了整卷书。<br>
-The letter opens as from “Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother” (Colossians 1:1). Colossae was a city in Asia Minor, and the letter mentions nearby Laodicea (Colossians 4:16). Judging from the letter, Paul had probably not visited it himself (Colossians 2:1); the Colossians had learned the gospel from Epaphras (Colossians 1:7). Paul was in chains as he wrote (Colossians 4:3, 18). The four chapters can be read roughly this way: chapters 1–2 tell who Christ is and what we have in him; chapters 3–4 describe the new life in Christ. The book guide to Colossians and Philemon introduces the whole letter.
+请读歌罗西书 1–2 章，大约八分钟，也可以分几次读。<br>
+Please read Colossians 1–2. It takes about eight minutes, or you can read it in several parts.
 
-## 感恩和祷告 | Thanksgiving and prayer
+歌罗西人从以巴弗听见福音（西 1:7）。看来保罗没有和他们见过面（西 2:1），写信的时候他被捆锁（西 4:3）。<br>
+The Colossians had heard the Good News from Epaphras (Colossians 1:7). It seems that Paul had not met them (Colossians 2:1), and when he writes he is in chains (Colossians 4:3).
 
-保罗为他们感谢神，因为听见他们在基督里的信心和对众圣徒的爱心（西 1:3-4）。他为他们祷告：“愿你们在一切属灵的智慧悟性上，满心知道神的旨意；好叫你们行事为人对得起主，凡事蒙他喜悦，在一切善事上结果子，渐渐地多知道神”（西 1:9-10）。保罗求的是让他们认识神、活出蒙神喜悦的生活。“跟着保罗为人祷告：书信里的几段祷告”一课讲了保罗的祷告。<br>
-Paul thanks God for them, having heard of their faith in Christ and their love for all the saints (Colossians 1:3-4). He prays “that you may be filled with the knowledge of his will in all spiritual wisdom and understanding, that you may walk worthily of the Lord, to please him in all respects, bearing fruit in every good work and increasing in the knowledge of God” (Colossians 1:9-10). Paul asks that they would know God and live lives that please him. The lesson on praying with Paul discusses his prayers.
+信里写着保罗和提摩太的名字。有的学者认为是保罗写的。有的因为文笔不同，认为是保罗的门徒写的。“保罗书信都是保罗写的吗？学者怎样讨论作者问题”一课讲得更细。<br>
+The letter bears the names of Paul and Timothy. Some scholars think that Paul wrote it. Others see a different style and think that disciples of Paul did. The lesson on who wrote Paul's letters says more.
 
-## 基督在万有之先 | Christ before all things
+## 1:1-23：基督是谁 | 1:1-23: Who Christ is
 
-接着是一段高举基督的话：“爱子是那不能看见之神的像，是首生的，在一切被造的以先。因为万有都是靠他造的……一概都是借着他造的，又是为他造的。他在万有之先；万有也靠他而立。”（西 1:15-17）。许多解经者认为，“首生的”在这里表示他的地位最高，在一切被造的以先。他也“是教会全体之首”，借着他在十字架上所流的血成就了和平（西 1:18-20）。这奥秘就是“基督在你们心里成了有荣耀的盼望”（西 1:27）。“读歌罗西书 1 章：爱子是那不能看见之神的像”一课细读了这一章。<br>
-Next comes a passage exalting Christ: “He is the image of the invisible God, the firstborn of all creation. For by him all things were created ... All things have been created through him and for him. He is before all things, and in him all things are held together” (Colossians 1:15-17). Many interpreters take “firstborn” here to speak of his supreme rank, before all creation. He is also “the head of the body, the assembly,” and he made peace through the blood of his cross (Colossians 1:18-20). The mystery is “Christ in you, the hope of glory” (Colossians 1:27). The lesson on Colossians 1 reads this chapter closely.
+保罗先感谢神，也为他们祷告。然后请慢慢读 1:15-20，最好读出声来。多数学者认为，这里用了一首早期的赞美诗。<br>
+Paul first thanks God and prays for them. Then please read 1:15-20 slowly, aloud if you can. Most scholars think that an early hymn is used here.
 
-## 在他里面生根建造 | Rooted and built up in him
+1:15 称爱子为“首生的”。请连着读 1:16-17，看看万有和他有什么关系。1:18 又一次用了“首先”这个意思，说他从死里首先复生。<br>
+1:15 calls the Son “the firstborn”. Read straight on to 1:16-17 and see how all things are related to him. 1:18 uses the word once more and calls him “the firstborn from the dead”.
 
-第 2 章劝告：“你们既然接受了主基督耶稣，就当遵他而行，在他里面生根建造，信心坚固”（西 2:6-7）。保罗提醒他们：“你们要谨慎，恐怕有人用他的理学和虚空的妄言，不照着基督，乃照人间的遗传和世上的小学就把你们掳去。”（西 2:8）。理由是：“神本性一切的丰盛都有形有体地居住在基督里面，你们在他里面也得了丰盛。”（西 2:9-10）。信徒在基督里已经得了丰盛，不需要再从别处寻找。“怎样分辨异端和有害的团体”一课讲了怎样分辨不照着基督的教导。<br>
-Chapter 2 urges, “As therefore you received Christ Jesus, the Lord, walk in him, rooted and built up in him, and established in the faith” (Colossians 2:6-7). Paul warns them, “Be careful that you don’t let anyone rob you through his philosophy and vain deceit, after the tradition of men, after the elements of the world, and not after Christ” (Colossians 2:8). The reason: “For in him all the fullness of the Deity dwells bodily, and in him you are made full” (Colossians 2:9-10). Believers already have fullness in Christ and need not look for it elsewhere. The lesson on discerning heresy and harmful groups discusses how to recognize teaching that is not according to Christ.
+1:21-22 讲读信的人。他们从前怎样，如今怎样？<br>
+1:21-22 speaks of the readers. What were they once, and what are they now?
 
-## 钉在十字架上的字据 | The record nailed to the cross
+## 1:24–2:5：保罗的劳苦 | 1:24–2:5: Paul's labor
 
-保罗说，神赦免了一切过犯，“又涂抹了在律例上所写、攻击我们、有碍于我们的字据，把它撤去，钉在十字架上。”（西 2:14）。所以不要让人在饮食、节期、月朔、安息日上论断你们；“这些原是后事的影儿；那形体却是基督。”（西 2:16-17）。保罗也说，“不可拿、不可尝、不可摸”这类人的规条，看起来像有智慧，却不能真的使人胜过肉体的情欲（西 2:20-23）。改变人的是基督。“歌罗西书（二）：思念上面的事，无论做什么都为主做（3–4 章）”一课接着读这封信。<br>
-Paul says God forgave all our trespasses, “wiping out the handwriting in ordinances which was against us. He has taken it out of the way, nailing it to the cross” (Colossians 2:14). So no one should judge them about food, festivals, new moons, or Sabbaths; these “are a shadow of the things to come; but the body is Christ’s” (Colossians 2:16-17). Paul also says that human rules such as “Don’t handle, nor taste, nor touch” may look like wisdom, yet they have no power against the indulgence of the flesh (Colossians 2:20-23). It is Christ who changes people. The lesson Colossians (2) reads on in the letter.
+保罗说，他要“补满基督患难的缺欠”（西 1:24）。这句话很难懂。他没有说基督的死还不够。他在 1:20 和 1:22 刚刚说过，基督的死已经叫人与神和好。他在这里讲的，是自己为教会受的苦。<br>
+Paul speaks of filling up “that which is lacking of the afflictions of Christ” (Colossians 1:24). This is hard to understand. He does not say that the death of Christ was not enough. In 1:20 and 1:22 he has just said that this death reconciled people to God. Here he speaks of his own suffering for the church.
+
+他也没有叫别人去找苦来受。请看 2:2，他盼望读信的人得着什么。<br>
+Nor does he tell others to look for suffering. In 2:2 see what he hopes his readers will receive.
+
+## 2:6-15：在他里面生根 | 2:6-15: Rooted in him
+
+“你们既然接受了主基督耶稣，就当遵他而行，在他里面生根建造”（西 2:6-7）。保罗用了两幅图画，一幅是树，一幅是房子。<br>
+“As therefore you received Christ Jesus, the Lord, walk in him, rooted and built up in him” (Colossians 2:6-7). Paul uses two pictures, a tree and a house.
+
+2:8 提醒他们，有人会用听起来高明的话把他们掳去。请看 2:9-10，保罗给了什么理由。再看 2:13-14，神怎样对待人的过犯，又把那攻击我们的字据钉在哪里。<br>
+2:8 warns them that some people could carry them off with clever talk. In 2:9-10 see what reason Paul gives. Then see in 2:13-14 what God did with people's trespasses, and where he nailed the record that was against us.
+
+## 2:16-23：人定的规条 | 2:16-23: Rules made by people
+
+有人拿饮食和节期论断歌罗西人（西 2:16）。也有人立下规条：“不可拿、不可尝、不可摸”（西 2:20-21）。<br>
+Some judged the Colossians over food and feast days (Colossians 2:16). Some also made rules: “Don’t handle, nor taste, nor touch” (Colossians 2:21).
+
+2:23 说到这些规条看起来怎样，实际上怎样。有的教会守节期，也禁食。保罗在这里说的是，不可让人因此论断你。“在次要的事上意见不同：罗马书 14 章”一课讲到这个题目。<br>
+2:23 tells how these rules look and what they can in fact do. Some churches keep feasts and fast. What Paul says here is that nobody should judge you over such things. The lesson on disagreeing on secondary matters speaks of this.

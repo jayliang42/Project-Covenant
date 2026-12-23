@@ -3,14 +3,15 @@ title:
   zh: "歌罗西书（二）：思念上面的事，无论做什么都为主做（3–4 章）"
   en: "Colossians (2): Set your mind on things above; whatever you do, do it for the Lord (chapters 3–4)"
 summary:
-  zh: "歌罗西书 3–4 章：与基督一同复活的人要思念上面的事，脱去旧人、穿上新人，家里各人彼此相待，无论做什么都为主做。"
-  en: "Colossians 3–4: those raised with Christ set their minds on things above, put off the old self and put on the new, treat one another well at home, and do everything for the Lord."
+  zh: "歌罗西书后两章把上面的事和每天的生活连在一起。这一课分段陪你读：怎样待人，家里和工作中的公平，怎样祷告和说话。"
+  en: "Colossians 3–4 joins the things above with daily life. This lesson goes with you through it: how to treat people, fairness at home and at work, and how to pray and speak."
 unit: letter
 order: 12
-minutes: 8
+minutes: 7
 status: published
 review: checked
 art: open-hands
+steps: true
 scripture:
   - ref: 歌罗西书 3:1-3
     refEn: Colossians 3:1-3
@@ -23,53 +24,74 @@ scripture:
       zh: "无论做什么，都要从心里做，像是给主做的，不是给人做的，因你们知道从主那里必得着基业为赏赐；你们所事奉的乃是主基督。"
       en: "And whatever you do, work heartily, as for the Lord, and not for men, knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ."
 reflect:
-  - { zh: "保罗列出要“穿上”的品格：怜悯、恩慈、谦虚、温柔、忍耐。这个星期你最想在哪一样上成长？", en: "Paul lists qualities to “put on”: compassion, kindness, humility, gentleness, patience. Which one do you most want to grow in this week?" }
-  - { zh: "“像是给主做的。”你明天要做的一件普通工作，可以怎样当作给主做的？", en: "“As for the Lord.” How could one ordinary task you will do tomorrow be done for the Lord?" }
+  - { zh: "3:12 列出怜悯、恩慈、谦虚、温柔、忍耐。最近谁这样待过你？", en: "3:12 lists compassion, kindness, lowliness, humility and perseverance. Who has treated you like this lately?" }
+  - { zh: "4:2 讲到祷告和感恩。今天你可以为哪一件小事感谢神？", en: "4:2 speaks of prayer and thanksgiving. For which small thing could you thank God today?" }
 check:
-  - q: { zh: "歌罗西书 3 章说，信徒要思念什么？", en: "According to Colossians 3, what should believers set their minds on?" }
+  - q: { zh: "他读了“思念上面的事”，就想不再理会家里的人，整天一个人读经。照歌罗西书 3:12-17，这样的人每天会怎样生活？", en: "He reads “set your mind on the things that are above” and wants to pay no more attention to his family and to read the Bible alone all day. Going by Colossians 3:12-17, how does someone with this mind live each day?" }
+    section: 2
     options:
-      - { zh: "上面的事", en: "Things above" }
-      - { zh: "地上的财物", en: "Earthly goods" }
-      - { zh: "别人的过错", en: "Others' faults" }
+      - { zh: "他用恩慈和忍耐待人，做事说话都奉主的名", en: "He treats people with kindness and patience, and does and says all in the Lord's name" }
+      - { zh: "他先把圣经读完，然后才去管家里和别人的事", en: "He first finishes the Bible and then sees to his family and to other people" }
+      - { zh: "他少和人说话，免得被地上的事打扰了心思", en: "He talks with people less, so that earthly things do not disturb his mind" }
     answer: 0
-    explain: { zh: "歌罗西书 3:1-2 说，你们既然与基督一同复活，就当求在上面的事，要思念上面的事，不要思念地上的事。", en: "Colossians 3:1-2: since you have been raised with Christ, seek the things above and set your minds on things above, not on earthly things." }
-  - q: { zh: "保罗说，我们的言语应当怎样？", en: "According to Paul, what should our speech be like?" }
+    explain: { zh: "3:16 也说，要把基督的道理存在心里，又“彼此教导”。他可以留出时间读经，然后和家人一起吃饭。", en: "3:16 also says to let the word of Christ dwell in you, and speaks of “teaching and admonishing one another”. He can keep some time for reading and then have dinner with his family." }
+  - q: { zh: "老板是信徒，常常叫员工加班，却不给钱。他说：“歌罗西书 3:23 叫你们像给主做的一样。”3:25 和 4:1 怎样回答他？", en: "An employer who is a believer often makes his workers stay late without pay. He says, “Colossians 3:23 tells you to work as for the Lord.” How do 3:25 and 4:1 answer him?" }
+    section: 4
     options:
-      - { zh: "尽量少和教会外的人说话", en: "Talk with outsiders as little as possible" }
-      - { zh: "常常带着和气，好像用盐调和", en: "Gracious, seasoned with salt" }
-      - { zh: "说话越尖锐，越能说服外人", en: "The sharper the words, the more they persuade" }
+      - { zh: "他应当先看员工做得好不好，再决定给不给钱", en: "He should first see how well they work and then decide whether to pay" }
+      - { zh: "他应当公平地待员工，因为他也有一位主", en: "He should treat his workers fairly, because he too has a Master" }
+      - { zh: "他应当请员工自愿加班，不给钱也可以说明", en: "He should ask them to stay of their own will, and may explain the missing pay" }
     answer: 1
-    explain: { zh: "歌罗西书 4:6 说，你们的言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人。和气又有味道的话，对外人也有吸引力。", en: "Colossians 4:6: let your speech always be gracious, seasoned with salt, so you know how to answer each person. Kind and thoughtful words draw outsiders in." }
-  - q: { zh: "保罗说，无论做什么，都要怎样？", en: "What does Paul say to do in whatever we do?" }
+    explain: { zh: "雅各书 5:4 也讲到主人扣住工人的工钱，说这工钱有声音呼叫，主已经听见了。员工可以把工时记下来，请懂得劳动法的人帮忙。", en: "James 5:4 also speaks of masters who hold back wages. It says that the wages cry out and that the Lord has heard. The workers can write down their hours and ask for help from someone who knows the labor law." }
+  - q: { zh: "母亲问她：“你信了耶稣，是不是就不要这个家了？”照歌罗西书 4:5-6，她可以怎样回答？", en: "Her mother asks, “Now that you believe in Jesus, do you no longer want this family?” Going by Colossians 4:5-6, how could she answer?" }
+    section: 5
     options:
-      - { zh: "奉主耶稣的名，借着他感谢父神", en: "Do it in the name of the Lord Jesus, giving thanks" }
-      - { zh: "先想想这件事对自己有没有好处", en: "First think about whether it benefits ourselves" }
-      - { zh: "要做给别人看，好得着人的称赞", en: "Do it to be seen and praised by others" }
-    answer: 0
-    explain: { zh: "保罗说：“无论做什么，或说话或行事，都要奉主耶稣的名，借着他感谢父神。”（西 3:17）", en: "Paul says that whatever they do, in word or deed, they should do it all in the name of the Lord Jesus, giving thanks to God the Father through him (Colossians 3:17)." }
+      - { zh: "说信仰是她自己的事，请母亲以后不要再问", en: "Say that faith is her own affair and ask her mother not to raise it again" }
+      - { zh: "趁机把母亲做错的事一件一件地讲给她听", en: "Use the chance to go through all the things her mother does wrong" }
+      - { zh: "和气地说她爱这个家，也说明她信的是什么", en: "Say kindly that she loves the family, and explain what she believes" }
+    answer: 2
+    explain: { zh: "4:6 说，这样就知道“该怎样回答各人”。母亲心里也许是害怕失去她。如果她还想不出怎样说，可以先说：“让我想一想再告诉你。”", en: "4:6 speaks of knowing “how you ought to answer each one”. Her mother may be afraid of losing her. If she does not yet know what to say, she can answer, “Let me think about it, and I will tell you.”" }
 ---
 
-## 思念上面的事 | Set your mind on things above
+## 3:1-4：上面的事 | 3:1-4: The things above
 
-第 3 章从基督的复活开始：“你们若真与基督一同复活，就当求在上面的事；那里有基督坐在神的右边。你们要思念上面的事，不要思念地上的事。因为你们已经死了，你们的生命与基督一同藏在神里面。”（西 3:1-3）。思念上面的事，并不是不管地上的生活；接下来保罗讲的都是日常生活：怎样说话、怎样对待家人、怎样工作。“读歌罗西书 3 章：思念上面的事，脱去旧人，穿上新人”一课细读了这一章。<br>
-Chapter 3 begins with Christ's resurrection: “If then you were raised together with Christ, seek the things that are above, where Christ is, seated on the right hand of God. Set your mind on the things that are above, not on the things that are on the earth. For you died, and your life is hidden with Christ in God” (Colossians 3:1-3). Setting your mind on things above does not mean ignoring life on earth; everything Paul goes on to discuss is everyday life: how to speak, how to treat family, how to work. The lesson on Colossians 3 reads this chapter closely.
+请读歌罗西书 3–4 章，大约七分钟，也可以分几次读。<br>
+Please read Colossians 3–4. It takes about seven minutes, or you can read it in several parts.
 
-## 脱去旧人，穿上新人 | Put off the old, put on the new
+“你们要思念上面的事，不要思念地上的事”（西 3:2）。信徒与基督一同复活，保罗在 2:12 也这样说过。请看 3:1 和 3:3，基督在哪里，信徒的生命又在哪里。读下去的时候，留意保罗接着讲到哪些日常的事。<br>
+“Set your mind on the things that are above, not on the things that are on the earth” (Colossians 3:2). Believers were raised together with Christ, as Paul also said in 2:12. In 3:1 and 3:3 see where Christ is and where the life of believers is. As you read on, notice which everyday things Paul speaks of next.
 
-保罗说要治死“淫乱、污秽、邪情、恶欲，和贪婪”（西 3:5），也要除掉恼恨、忿怒、毁谤和污秽的言语；“不要彼此说谎；因你们已经脱去旧人和旧人的行为，穿上了新人。”（西 3:8-10）。然后他说要穿上的：“怜悯、恩慈、谦虚、温柔、忍耐的心。倘若这人与那人有嫌隙，总要彼此包容，彼此饶恕；主怎样饶恕了你们，你们也要怎样饶恕人。”（西 3:12-13）。“在这一切之外，要存着爱心，爱心就是联络全德的。”（西 3:14）。“饶恕得罪我的人”一课讲了饶恕。<br>
-Paul says to put to death “sexual immorality, uncleanness, depraved passion, evil desire, and covetousness” (Colossians 3:5), and to put away anger, wrath, slander, and filthy talk; “Don’t lie to one another, seeing that you have put off the old man with his doings, and have put on the new man” (Colossians 3:8-10). Then he names what to put on: “a heart of compassion, kindness, lowliness, humility, and perseverance; bearing with one another, and forgiving each other, if any man has a complaint against any; even as Christ forgave you, so you also do” (Colossians 3:12-13). “Above all these things, walk in love, which is the bond of perfection” (Colossians 3:14). The lesson on forgiving others discusses forgiveness.
+## 3:5-17：新的生活 | 3:5-17: A new life
 
-## 无论做什么 | Whatever you do
+保罗列了两张单子。3:5-9 是要除掉的事，3:12-14 是要穿上的事。你可以把它们写在一张纸的两边。<br>
+Paul makes two lists. 3:5-9 names what to put away, and 3:12-14 names what to put on. You could write them on two sides of a sheet of paper.
 
-“无论做什么，或说话或行事，都要奉主耶稣的名，借着他感谢父神。”（西 3:17）。接着保罗对妻子、丈夫、儿女、父亲、仆人和主人分别说话（西 3:18–4:1）。他要妻子顺服丈夫，说“这在主里面是相宜的”（西 3:18）；要丈夫“要爱你们的妻子，不可苦待她们”，要父亲“不要惹儿女的气，恐怕他们失了志气”（西 3:19, 21）；对主人说，要“公公平平地待仆人，因为知道你们也有一位主在天上”（西 4:1）。这些经文怎样应用在今天的家庭，不同的教会有不同的理解。这些经文不要求任何人忍受虐待。如果你在家里受到伤害，那不是你的错；请先到安全的地方，告诉可信任的人，并向有关部门求助。如果你现在有危险，请马上联系当地的紧急服务。对在别人手下做事的人，保罗说：“无论做什么，都要从心里做，像是给主做的，不是给人做的”（西 3:23）。“婚姻、家庭和单身”、“工作和学业也是事奉”和“圣经支持奴隶制吗？”几课讲了这些题目。<br>
-“Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father, through him” (Colossians 3:17). Paul then speaks in turn to wives, husbands, children, fathers, servants, and masters (Colossians 3:18–4:1). He tells wives to be in subjection to their husbands, “as is fitting in the Lord” (Colossians 3:18); he tells husbands to “love your wives, and don’t be bitter against them,” and fathers, “don’t provoke your children, so that they won’t be discouraged” (Colossians 3:19, 21); he tells masters to treat servants justly and fairly, knowing that they too have a Master in heaven (Colossians 4:1). Churches differ in how they apply these passages to families today. These verses do not ask anyone to endure abuse. If you are being harmed at home, it is not your fault; get to safety first, tell someone you trust, and seek help from the authorities. If you are in danger now, contact your local emergency services right away. To those working under others, Paul says, “whatever you do, work heartily, as for the Lord, and not for men” (Colossians 3:23). The lessons on marriage, family, and singleness, on work and study, and on the Bible and slavery discuss these topics.
+请看 3:11 说到的几种人。在基督里，为奴的和自主的也没有分别。<br>
+See the kinds of people named in 3:11. In Christ there is also no difference between slave and free.
 
-## 祷告和说话 | Prayer and speech
+3:13 讲到彼此饶恕。饶恕一个人，仍可以和他保持距离，也可以说出他做了什么。<br>
+3:13 speaks of forgiving each other. You can forgive people and still keep your distance from them, and you may say what they did.
 
-“你们要恒切祷告，在此警醒感恩。”（西 4:2）。保罗请他们为他祷告，求神给他“开传道的门”（西 4:3）。他又说：“你们要爱惜光阴，用智慧与外人交往。你们的言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人。”（西 4:5-6）。对还没有信主的人，信徒说话要有恩慈，也有分量。“怎样和别人谈自己的信仰”一课讲了这件事。<br>
-“Continue steadfastly in prayer, watching in it with thanksgiving” (Colossians 4:2). Paul asks them to pray that God would “open to us a door for the word” (Colossians 4:3). He adds, “Walk in wisdom toward those who are outside, redeeming the time. Let your speech always be with grace, seasoned with salt, that you may know how you ought to answer each one” (Colossians 4:5-6). Toward those who do not yet believe, believers are to speak with grace and with substance. The lesson on talking with others about your faith discusses this.
+## 3:18-21：在家里 | 3:18-21: At home
 
-## 一群同工 | A group of co-workers
+保罗叫妻子顺服丈夫，也对丈夫说：“要爱你们的妻子，不可苦待她们”（西 3:19）。他叫儿女听从父母。请看 3:21，父亲为什么不要惹儿女的气。夫妻今天怎样活出这几节，教会的看法不同。<br>
+Paul tells wives to be subject to their husbands, and he tells husbands, “love your wives, and don’t be bitter against them” (Colossians 3:19). He tells children to obey their parents. In 3:21 see why fathers are not to provoke their children. Churches differ on how couples are to live by these verses today.
 
-信的最后，保罗提到好几个同工：送信的推基古和阿尼西谋（西 4:7-9）、与他一同坐监的亚里达古（西 4:10）、常为他们竭力祈求的以巴弗（西 4:12）、“所亲爱的医生路加”（西 4:14）。亚里达古、以巴弗和路加都托保罗问歌罗西人安。他吩咐这封信念完以后，也要交给老底嘉的教会念（西 4:16）。最后他亲笔写：“你们要记念我的捆锁。愿恩惠常与你们同在！”（西 4:18）。福音是靠着一群彼此代祷、互相配搭的人传开的。<br>
-At the end of the letter Paul mentions several co-workers: Tychicus and Onesimus, who carried the letter (Colossians 4:7-9); Aristarchus, his fellow prisoner (Colossians 4:10); Epaphras, who was always striving for them in prayer (Colossians 4:12); and “Luke the beloved physician” (Colossians 4:14). Aristarchus, Epaphras, and Luke send their greetings to the Colossians through Paul. He asks that once the letter has been read, it be read in the church of the Laodiceans too (Colossians 4:16). Finally he writes in his own hand, “remember my bonds. Grace be with you” (Colossians 4:18). The gospel spread through a group of people who prayed for one another and worked together.
+这几节没有叫人忍受打骂。如果家里有人伤害你，请悄悄告诉一个信得过的人，和他一起计划。情况紧急，就报警。<br>
+These verses do not tell anyone to put up with beating and abuse. If someone at home is harming you, please quietly tell a person you trust, and plan together. In an emergency, call the police.
+
+## 3:22–4:1：仆人和主人 | 3:22–4:1: Servants and masters
+
+这里的仆人是奴隶。保罗叫他们听从主人，从心里做事，因为他们所事奉的是主基督（西 3:22-24）。他对主人也有吩咐。请看 3:25 和 4:1，不公平的人会怎样，主人该怎样待仆人。<br>
+The servants here are slaves. Paul tells them to obey their masters and to work from the heart, because the one they serve is the Lord Christ (Colossians 3:22-24). He also has something to say to masters. In 3:25 and 4:1 see what comes to people who do wrong, and how masters are to treat their servants.
+
+“圣经支持奴隶制吗？”一课讲到奴隶制，“工作和学业也是事奉”一课讲到今天的工作。<br>
+The lesson on the Bible and slavery speaks of slavery, and the lesson on work and study speaks of work today.
+
+## 4:2-18：祷告，说话，问安 | 4:2-18: Prayer, speech, greetings
+
+保罗在捆锁中请他们为他祷告，看看他求的是什么（西 4:3）。然后请读 4:5-6，他讲到怎样和教会外面的人说话。<br>
+Paul, in chains, asks them to pray for him. See what he asks for (Colossians 4:3). Then read 4:5-6, where he speaks of how to talk with people outside the church.
+
+信末有许多名字。4:10 有马可。保罗从前因为马可中途离开，不肯带他同去（徒 15:38）。现在看看保罗叫歌罗西人怎样待他。<br>
+At the end there are many names. Mark is in 4:10. Paul once refused to take Mark along, because he had left them on the way (Acts 15:38). See how Paul now asks the Colossians to treat him.

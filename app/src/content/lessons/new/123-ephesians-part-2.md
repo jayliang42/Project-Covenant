@@ -3,14 +3,15 @@ title:
   zh: "以弗所书（二）：行事为人与蒙召的恩相称（4–6 章）"
   en: "Ephesians (2): Walk worthily of your calling (chapters 4–6)"
 summary:
-  zh: "以弗所书 4–6 章：保守合一，各尽其职，脱去旧人、穿上新人，说造就人的话，彼此饶恕，穿戴神所赐的全副军装。"
-  en: "Ephesians 4–6: keeping unity, each part doing its work, putting off the old self and putting on the new, building others up, forgiving, and the armor of God."
+  zh: "以弗所书后三章讲信徒怎样生活。这一课分段陪你读：合一、换上新的生活、家里的人怎样彼此相待，还有神所赐的军装。"
+  en: "Ephesians 4–6 speaks of how believers live. This lesson goes with you through it: unity, a new way of life, how people at home treat one another, and the armor of God."
 unit: letter
 order: 10
-minutes: 8
+minutes: 7
 status: published
 review: checked
 art: voices-together
+steps: true
 scripture:
   - ref: 以弗所书 4:1-3
     refEn: Ephesians 4:1-3
@@ -23,53 +24,84 @@ scripture:
       zh: "并要以恩慈相待，存怜悯的心，彼此饶恕，正如神在基督里饶恕了你们一样。"
       en: "And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you."
 reflect:
-  - { zh: "“污秽的言语一句不可出口，只要随事说造就人的好话。”这一周，你可以对谁说一句造就人的话？", en: "“Let no corrupt speech proceed out of your mouth, but only what is good for building others up.” To whom could you speak a word of encouragement this week?" }
-  - { zh: "“正如神在基督里饶恕了你们一样。”想起神怎样饶恕你，会怎样帮助你饶恕别人？", en: "“Just as God also in Christ forgave you.” How might remembering God's forgiveness help you forgive others?" }
+  - { zh: "4:29 讲到造就人的好话。这一周，你可以对谁说一句这样的话？", en: "4:29 speaks of words that build others up. To whom could you say such a word this week?" }
+  - { zh: "神在基督里饶恕了你（弗 4:32）。你想为哪一件事感谢他？", en: "God forgave you in Christ (Ephesians 4:32). For which thing would you like to thank him?" }
 check:
-  - q: { zh: "以弗所书 4 章说，基督赐下使徒、先知、传福音的、牧师和教师，是为了什么？", en: "According to Ephesians 4, why did Christ give apostles, prophets, evangelists, shepherds, and teachers?" }
+  - q: { zh: "她的前夫打过她。他写信说：“以弗所书叫你们彼此饶恕，所以你要让我回来住。”她可以怎样看？", en: "Her former husband used to beat her. He writes, “Ephesians tells you to forgive each other, so you have to let me move back in.” How can she see this?" }
+    section: 2
     options:
-      - { zh: "让少数几个带领人做所有的事", en: "So that a few leaders do all the work" }
-      - { zh: "管理好教会的钱财、房屋和产业", en: "To manage the church's money, buildings and property" }
-      - { zh: "成全圣徒，各尽其职，建立基督的身体", en: "Equip the saints to build up the body" }
+      - { zh: "她可以先让他回来，再慢慢学习饶恕他", en: "She can let him come back first and learn to forgive him slowly" }
+      - { zh: "她可以放下报复，也可以不让他回来", en: "She can give up revenge, and she can also refuse to let him come back" }
+      - { zh: "她要等到心里不再害怕，才可以拒绝他", en: "She has to wait until she is no longer afraid before she refuses him" }
+    answer: 1
+    explain: { zh: "4:31 就在同一段，叫人除掉忿怒和恶毒。写信的人没有提自己该改的事。她可以把信拿给信得过的人或帮助受害者的机构看；如果他威胁她，可以报警。", en: "4:31, in the same passage, tells people to put away wrath and malice. The man does not mention what he himself has to change. She can show the letter to someone she trusts or to an organization that helps victims. If he threatens her, she can call the police." }
+  - type: match
+    q: { zh: "以弗所书 5:21–6:9 里，保罗对谁说了什么？", en: "In Ephesians 5:21–6:9, what does Paul say, and to whom?" }
+    section: 3
+    pairs:
+      - left: { zh: "所有信徒（5:21）", en: "All believers (5:21)" }
+        right: { zh: "存敬畏基督的心，彼此顺服", en: "Subject yourselves to one another in the fear of Christ" }
+      - left: { zh: "丈夫（5:25）", en: "Husbands (5:25)" }
+        right: { zh: "要爱，像基督为教会舍己", en: "Love, as Christ gave himself up for the church" }
+      - left: { zh: "父亲（6:4）", en: "Fathers (6:4)" }
+        right: { zh: "不要惹儿女的气", en: "Do not provoke your children" }
+      - left: { zh: "主人（6:9）", en: "Masters (6:9)" }
+        right: { zh: "不要威吓仆人", en: "Do not threaten your servants" }
+    explain: { zh: "丈夫、父亲和主人在家里权力比较大。保罗没有叫他们去逼别人顺服，他讲的是他们自己该怎样待人。", en: "Husbands, fathers and masters had more power in the house. Paul does not tell them to force others to submit. He speaks of how they themselves are to treat people." }
+  - q: { zh: "一个信徒在网上辱骂不信的人，说：“我在打属灵的仗。”以弗所书 6:12-15 可以怎样提醒他？", en: "A believer insults people online who do not believe, and says, “I am fighting a spiritual battle.” Of what could Ephesians 6:12-15 remind him?" }
+    section: 5
+    options:
+      - { zh: "不信的人就是仇敌，不过说话可以温和一点", en: "Unbelievers are the enemy, but he could speak a little more gently" }
+      - { zh: "这仗要等他学会更多道理以后，才可以去打", en: "He should learn more teaching first and then fight this battle" }
+      - { zh: "不信的人不是仇敌，他带去的该是平安的福音", en: "Unbelievers are not the enemy, and he should bring them the Good News of peace" }
     answer: 2
-    explain: { zh: "以弗所书 4:11-12 说，基督所赐的有使徒、先知、传福音的、牧师和教师，为要成全圣徒，各尽其职，建立基督的身体。带领的人要装备所有人一同服事。", en: "Ephesians 4:11-12: Christ gave apostles, prophets, evangelists, pastors and teachers to equip the saints for the work of ministry, building up the body of Christ. Leaders equip everyone to serve." }
-  - q: { zh: "保罗说要穿戴神所赐的全副军装，为的是什么？", en: "Why does Paul say to put on the whole armor of God?" }
-    options:
-      - { zh: "打败罗马的军队", en: "To defeat Rome's army" }
-      - { zh: "在人面前显得强大", en: "To look strong before people" }
-      - { zh: "抵挡魔鬼的诡计", en: "To stand against the devil's schemes" }
-    answer: 2
-    explain: { zh: "以弗所书 6:11-12 说，要穿戴神所赐的全副军装，就能抵挡魔鬼的诡计，因为我们并不是与属血气的争战。这场争战不是对人。", en: "Ephesians 6:11-12: put on the full armor of God to stand against the devil's schemes, for our struggle is not against flesh and blood. The fight is not against people." }
-  - q: { zh: "以弗所书 4 章说，生气的时候要怎样？", en: "What does Ephesians 4 say about anger?" }
-    options:
-      - { zh: "生气却不要犯罪，不可含怒到日落", en: "Be angry without sinning; don't let the sun set on it" }
-      - { zh: "生气就当场发出来，免得憋在心里", en: "Let it all out at once so it doesn't build up" }
-      - { zh: "信徒在任何时候都不可以生气", en: "Believers may never be angry at any time" }
-    answer: 0
-    explain: { zh: "保罗说要脱去旧人、穿上新人，这在日常生活里很具体：“生气却不要犯罪；不可含怒到日落”（弗 4:26）。", en: "Paul says to put off the old self and put on the new, and this is concrete in daily life: be angry and do not sin, and do not let the sun go down on your anger (Ephesians 4:26)." }
+    explain: { zh: "6:12 讲的是属灵的恶者。4:29 也叫信徒说造就人的话。他可以删掉那些话，向对方道歉。", en: "6:12 speaks of spiritual powers of evil. 4:29 also tells believers to speak words that build others up. He can delete what he wrote and apologize." }
+sources:
+  - label: { zh: "离开施暴的人（美国妇女健康办公室，英文）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/partner-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；对方知道你想离开，可能不安全；安全计划可以帮助人", en: "Many abusers get more violent after the victim leaves; it may be unsafe if the abuser learns of the plan; a safety plan can help" }
 ---
 
-## 合一和长大 | Unity and growth
+## 4:1-16：合一 | 4:1-16: Unity
 
-第 4 章一开头，保罗说：“既然蒙召，行事为人就当与蒙召的恩相称。凡事谦虚、温柔、忍耐，用爱心互相宽容，用和平彼此联络，竭力保守圣灵所赐合而为一的心。”（弗 4:1-3）。基督赐下各样的人，“为要成全圣徒，各尽其职，建立基督的身体”（弗 4:12）；我们要“用爱心说诚实话，凡事长进，连于元首基督”（弗 4:15）。“读以弗所书 4 章：竭力保守合一，脱去旧人，穿上新人”一课细读了这一章。<br>
-Chapter 4 opens, “I therefore, the prisoner in the Lord, beg you to walk worthily of the calling with which you were called, with all lowliness and humility, with patience, bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace” (Ephesians 4:1-3). Christ gave various people “for the perfecting of the saints, to the work of serving, to the building up of the body of Christ” (Ephesians 4:12); we are to grow by “speaking truth in love” (Ephesians 4:15). The lesson on Ephesians 4 reads this chapter closely.
+请读以弗所书 4–6 章，大约十分钟，也可以分几次读。前三章讲神做了什么，这三章讲信徒怎样生活。<br>
+Please read Ephesians 4–6. It takes about ten minutes, or you can read it in several parts. The first three chapters tell what God has done. These three tell how believers live.
 
-## 脱去旧人，穿上新人 | Off with the old, on with the new
+保罗请他们“用爱心互相宽容”（弗 4:2），保守合一。请看 4:11-12，基督赐下带领的人，是为了什么。4:15 说“用爱心说诚实话”，所以保守合一的人也可以指出错的事。<br>
+Paul asks them to keep unity, “bearing with one another in love” (Ephesians 4:2). In 4:11-12 see for what purpose Christ gave leaders. 4:15 speaks of “speaking truth in love”, so people who keep unity may also say when something is wrong.
 
-保罗说要“脱去你们从前行为上的旧人……又要将你们的心志改换一新，并且穿上新人”（弗 4:22-24）。这在日常生活里很具体：“生气却不要犯罪；不可含怒到日落”（弗 4:26）；“污秽的言语一句不可出口，只要随事说造就人的好话，叫听见的人得益处。”（弗 4:29）；“并要以恩慈相待，存怜悯的心，彼此饶恕，正如神在基督里饶恕了你们一样。”（弗 4:32）。“生气的时候”一课和“饶恕得罪我的人”一课讲了这些。<br>
-Paul says to “put away, as concerning your former way of life, the old man ... and put on the new man” (Ephesians 4:22-24). This is concrete in daily life: “Be angry, and don’t sin.” Don't let the sun go down on your anger (Ephesians 4:26); “Let no corrupt speech proceed out of your mouth, but only what is good for building others up as the need may be, that it may give grace to those who hear” (Ephesians 4:29); “And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you” (Ephesians 4:32). The lessons on anger and on forgiving others discuss these.
+## 4:17–5:20：脱去和穿上 | 4:17–5:20: Putting off and putting on
 
-## 光明的子女 | Children of light
+保罗说，信徒脱去“旧人”，穿上“新人”，好像换衣服。旧人是从前的生活方式（弗 4:22-24）。请在 4:25-32 里找一找：什么要停下来，换成什么？<br>
+Paul says that believers put off the “old man” and put on the “new man”, as one changes clothes. The old man is their former way of life (Ephesians 4:22-24). Look in 4:25-32: what is to stop, and what takes its place?
 
-“所以，你们该效法神，好像蒙慈爱的儿女一样。也要凭爱心行事，正如基督爱我们，为我们舍了自己”（弗 5:1-2）。“从前你们是暗昧的，但如今在主里面是光明的，行事为人就当像光明的子女。”（弗 5:8）。保罗又说：“不要醉酒，酒能使人放荡；乃要被圣灵充满。”被圣灵充满的人，会用诗章、颂词、灵歌彼此对说，凡事感谢父神（弗 5:18-20）。<br>
-“Be therefore imitators of God, as beloved children. Walk in love, even as Christ also loved us and gave himself up for us” (Ephesians 5:1-2). “For you were once darkness, but are now light in the Lord. Walk as children of light” (Ephesians 5:8). Paul adds, “Don’t be drunken with wine, in which is dissipation, but be filled with the Spirit.” Those filled with the Spirit speak to one another in psalms, hymns, and spiritual songs, and give thanks to God the Father for everything (Ephesians 5:18-20).
+4:26 叫人不可含怒到日落，就是不要让怒气一直留着。有些事一个晚上谈不完，可以第二天再谈。5:1-20 接着讲到性、言语和酒，也讲到歌唱和感谢。<br>
+4:26 says not to let the sun go down on your anger, that is, not to keep hold of it. Some things cannot be settled in one evening, and you can talk again the next day. 5:1-20 goes on to speak of sex, speech and wine, and also of singing and thanks.
 
-## 在家里 | At home
+4:32 叫人彼此饶恕。饶恕是放下报复。要不要再信任一个人，是另一个问题。<br>
+4:32 tells people to forgive each other. To forgive is to give up revenge. Whether to trust someone again is a separate question.
 
-保罗先说：“又当存敬畏基督的心，彼此顺服。”（弗 5:21），接着讲到夫妻、父母和儿女、主人和仆人。他对丈夫说：“要爱你们的妻子，正如基督爱教会，为教会舍己。”（弗 5:25）；对父亲说：“不要惹儿女的气，只要照着主的教训和警戒养育他们。”（弗 6:4）；对主人说，他们和仆人“同有一位主在天上；他并不偏待人。”（弗 6:9）。基督徒对妻子顺服丈夫等经文有不同的理解；无论哪一种理解，这些话都不能被用来为任何形式的虐待或控制辩护。如果你在家里受到伤害，请寻求可信的人和专业的帮助。“婚姻、家庭和单身”一课和“圣经支持奴隶制吗？”一课讨论了相关的问题。<br>
-Paul first says, “subjecting yourselves to one another in the fear of Christ” (Ephesians 5:21), then addresses husbands and wives, parents and children, masters and servants. To husbands he says, “love your wives, even as Christ also loved the assembly, and gave himself up for it” (Ephesians 5:25); to fathers, “don’t provoke your children to wrath, but nurture them in the discipline and instruction of the Lord” (Ephesians 6:4); to masters, that both they and their servants have one Master in heaven, “and there is no partiality with him” (Ephesians 6:9). Christians understand the passages about wives submitting to husbands in different ways; whichever reading one takes, these words can never justify any form of abuse or control. If you are being harmed at home, please seek help from people you trust and from professionals. The lessons on marriage, family, and singleness and on whether the Bible supports slavery discuss related questions.
+## 5:21–6:9：在家里 | 5:21–6:9: At home
 
-## 神所赐的全副军装 | The whole armor of God
+保罗先对所有信徒说话（弗 5:21），再分别对妻子、丈夫、儿女、父亲、仆人和主人说话。他叫妻子凡事顺服丈夫，叫仆人听从主人。读的时候，请看看他对丈夫、父亲和主人说了什么。<br>
+Paul first speaks to all believers (Ephesians 5:21), and then in turn to wives, husbands, children, fathers, servants and masters. He tells wives to be subject to their husbands in everything, and servants to obey their masters. As you read, see what he says to husbands, fathers and masters.
 
-保罗最后说：“你们要靠着主，倚赖他的大能大力作刚强的人。要穿戴神所赐的全副军装，就能抵挡魔鬼的诡计。”（弗 6:10-11）。这军装包括真理、公义、平安的福音、信德、救恩和神的道；还要“靠着圣灵，随时多方祷告祈求”（弗 6:18）。“读以弗所书 6 章：穿戴神所赐的全副军装”一课细读了这一段。<br>
-Paul concludes, “Finally, be strong in the Lord, and in the strength of his might. Put on the whole armor of God, that you may be able to stand against the wiles of the devil” (Ephesians 6:10-11). This armor includes truth, righteousness, the gospel of peace, faith, salvation, and the word of God; and believers are to keep “praying at all times in the Spirit” (Ephesians 6:18). The lesson on Ephesians 6 reads this passage closely.
+夫妻今天怎样活出这几节，教会的看法不同，“圣经轻看女性吗？”一课讲到。这里的仆人是奴隶，请看“圣经支持奴隶制吗？”一课。<br>
+Churches differ on how couples are to live by these verses today. The lesson on whether the Bible looks down on women speaks of this. The servants here are slaves; see the lesson on the Bible and slavery.
+
+## 如果有人伤害你 | If someone is harming you
+
+这些话没有给任何人打骂或控制别人的权利，也没有叫你留在伤害你的人身边，或者不说出来。你受到伤害，不是你的错。<br>
+These words give nobody the right to beat, insult or control another person. They do not tell you to stay with someone who harms you, or to keep silent. It is not your fault that you are being harmed.
+
+请悄悄告诉一个信得过的人，或者帮助受害者的机构，和他们一起计划，先不要让对方知道。情况紧急，就报警。“彼得前书（二）：在苦难中行善（2:11–5:14）”一课也讲到这件事。<br>
+Please quietly tell someone you trust, or an organization that helps victims, and plan together with them. Do not let the other person know yet. In an emergency, call the police. The lesson 1 Peter (2) also speaks of this.
+
+## 6:10-24：神的军装 | 6:10-24: The armor of God
+
+保罗请他们穿戴神所赐的全副军装，抵挡魔鬼的诡计（弗 6:11）。请看 6:12，这场争战不是对谁。然后看 6:14-17，军装一共有哪几件。你可以把它们画出来，在每一件旁边写上它的意思。<br>
+Paul asks them to put on the whole armor of God and to stand against the devil (Ephesians 6:11). In 6:12 see against whom this struggle is not. Then find all the pieces of armor in 6:14-17. You could draw them and write beside each one what it stands for.
+
+最后保罗请他们为他祷告。他带着锁链，看看他求的是什么（弗 6:19-20）。<br>
+At the end Paul asks them to pray for him. He is in chains. See what he asks for (Ephesians 6:19-20).
