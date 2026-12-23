@@ -29,7 +29,7 @@ reflect:
   - { zh: "最早的信徒“恒心遵守使徒的教训，彼此交接，擘饼，祈祷”。这四件事里，哪一件是你最想在一个群体里看到的？", en: "The first believers “continued steadfastly in the apostles’ teaching and fellowship, in the breaking of bread, and prayer.” Which of these four would you most want to find in a community?" }
   - { zh: "五旬节那天，各地来的人听见有人用自己的家乡话讲神的作为。如果有人用你的家乡话对你讲神，你会有什么感觉？", en: "At Pentecost people from many lands heard about God's works in the language of their home. How would it feel to hear about God in the language you grew up with?" }
 check:
-  - q: { zh: "五旬节那天，有人讥诮说，说各地方言的门徒是喝醉了。彼得怎样解释这件事（徒 2:15-16）？", en: "At Pentecost the disciples spoke in many languages, and some people mocked and said that they were drunk. How did Peter explain it (Acts 2:15-16)?" }
+  - q: { zh: "五旬节那天，有人讥诮说，说别国的话的门徒是喝醉了。彼得怎样解释这件事（徒 2:15-16）？", en: "At Pentecost the disciples spoke in many languages, and some people mocked and said that they were drunk. How did Peter explain it (Acts 2:15-16)?" }
     section: 2
     options:
       - { zh: "门徒早就学过这些语言", en: "The disciples had studied these languages" }
@@ -97,8 +97,8 @@ Pentecost is a Jewish feast, the fiftieth day counted from the offering of the f
 从各国来的犹太人听见他们用自己的乡谈讲神的大作为，都很惊讶（徒 2:5-11）。也有人讥诮说，他们喝醉了（徒 2:13）。<br>
 Jews from many nations were amazed to hear God's mighty works in their own languages (Acts 2:5-11). Others mocked and said that they were drunk (Acts 2:13).
 
-今天的基督徒对“说方言”看法不同：神召会说这是受圣灵的洗最初的凭据，也有学者认为这种恩赐已经停止。<br>
-Christians today differ about speaking in tongues: the Assemblies of God call it the first sign of baptism in the Holy Spirit, and some scholars hold that this gift has ceased.
+今天的基督徒对“说方言”（靠圣灵说自己没有学过的话）看法不同：神召会说这是受圣灵的洗最初的凭据，也有学者认为这种恩赐已经停止。<br>
+Christians today differ about “speaking in tongues” (speaking, by the Holy Spirit, words one has not learned): the Assemblies of God call it the first sign of baptism in the Holy Spirit, and some scholars hold that this gift has ceased.
 
 ## 我们当怎样行？ | What shall we do?
 

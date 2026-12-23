@@ -91,8 +91,8 @@ Because of the persecution the believers left Jerusalem and preached as they wen
 
 ## 路上的官员 | The official on the road
 
-主的使者叫腓利往旷野的路上去（徒 8:26）。那里有一位衣索匹亚人坐在车上。他替女王甘大基管理银库，上耶路撒冷去敬拜神，正在回家（徒 8:27-28）。圣经里的衣索匹亚在今天的苏丹北部。经文叫他“太监”，指在王宫里做事的男官员，他们常常受过阉割。<br>
-An angel of the Lord sent Philip to a desert road (Acts 8:26). An Ethiopian was there in his chariot. He was in charge of the treasury of Queen Candace, had been to Jerusalem to worship God, and was on his way home (Acts 8:27-28). The Ethiopia of the Bible lay in what is now northern Sudan. The text calls him a “eunuch,” which means a man who served at a royal court and had often been castrated.
+主的使者叫腓利往旷野的路上去（徒 8:26）。那里有一位衣索匹亚人坐在车上。他替衣索匹亚的女王管理银库，“甘大基”是女王的称号。他上耶路撒冷去敬拜神，正在回家（徒 8:27-28）。圣经里的衣索匹亚在今天的苏丹北部。经文叫他“太监”，指在王宫里做事的男官员，他们常常受过阉割。<br>
+An angel of the Lord sent Philip to a desert road (Acts 8:26). An Ethiopian was there in his chariot. He was in charge of the treasury of the queen of Ethiopia, whose title was Candace. He had been to Jerusalem to worship God, and was on his way home (Acts 8:27-28). The Ethiopia of the Bible lay in what is now northern Sudan. The text calls him a “eunuch,” which means a man who served at a royal court. Many of these men had been castrated.
 
 他正在念先知以赛亚的书，腓利就跑过去，问他明白不明白。他说：“没有人指教我，怎能明白呢？”就请腓利上车同坐（徒 8:28-31）。<br>
 He was reading the prophet Isaiah. Philip ran up and asked whether he understood it. He said, “How can I, unless someone explains it to me?” and asked Philip to come up and sit with him (Acts 8:28-31).

@@ -78,8 +78,8 @@ God had given Israel laws about which animals were clean and could be eaten (Lev
 彼得和约帕的几个信徒同去。哥尼流请了亲属和密友，在家等候（徒 10:23-24）。彼得一到，哥尼流就俯伏拜他。彼得拉他起来，说：“你起来，我也是人”（徒 10:25-26）。<br>
 Peter went, together with some believers from Joppa. Cornelius had called his relatives and close friends together and was waiting (Acts 10:23-24). When Peter arrived, Cornelius fell down and worshiped him. Peter raised him up and said, “Stand up! I myself am also a man” (Acts 10:25-26).
 
-屋里聚了好些人。彼得说，犹太人和别国的人亲近来往，本是不合例的，但神已经指示他，“无论什么人都不可看作俗而不洁净的”（徒 10:27-28）。他现在明白，那异象也是在说人。<br>
-Many people had gathered inside. Peter said that it was not lawful for a Jew to associate with people of another nation, but that God had shown him not to “call any man unholy or unclean” (Acts 10:27-28). He now understood that the vision was about people too.
+屋里聚了好些人。彼得说，犹太人和别国的人亲近来往，本是不合例的，但神已经指示他，“无论什么人都不可看作俗而不洁净的”（徒 10:27-28）。他现在明白，神是用那异象教他怎样看待人。<br>
+Many people had gathered inside. Peter said that it was not lawful for a Jew to associate with people of another nation, but that God had shown him not to “call any man unholy or unclean” (Acts 10:27-28). He now understood that God was using the vision to teach him how to see people.
 
 ## 彼得讲耶稣 | Peter tells of Jesus
 

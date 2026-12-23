@@ -81,7 +81,7 @@ sources:
   - label: { zh: "彼得的结局（Christian History Institute）", en: "Peter’s Fate (Christian History Institute)" }
     url: "https://christianhistoryinstitute.org/magazine/article/ch156-peters-fate"
     kind: reference
-    supports: { zh: "早期的证据都指向彼得在罗马殉道；头朝下被钉的说法不太可能", en: "The early evidence points to Peter's martyrdom in Rome; the claim that he was crucified upside down is less likely" }
+    supports: { zh: "早期的证据都指向彼得在罗马殉道；头朝下被钉的说法可能性较小", en: "The early evidence points to Peter's martyrdom in Rome; the claim that he was crucified upside down is less likely" }
 ---
 
 ## 打鱼的人 | A fisherman
@@ -123,5 +123,5 @@ Jesus was crucified, and he rose. One morning he had a charcoal fire by the sea 
 五旬节那天，彼得站起来，在耶路撒冷对众人讲耶稣（徒 2:14，2:22）。彼得前书是以他的名写的信（彼前 1:1）。信里劝教会的长老牧养神的群羊，不要贪财，也不要辖制人，要作榜样（彼前 5:1-3）。<br>
 On the day of Pentecost Peter stood up in Jerusalem and spoke to the crowd about Jesus (Acts 2:14, 2:22). The letter 1 Peter is written in his name (1 Peter 1:1). It urges the elders of the church to shepherd God's flock as examples, without greed and without lording it over people (1 Peter 5:1-3).
 
-圣经没有记下彼得的死。4 世纪的优西比乌写道，彼得在尼禄皇帝的时候在罗马被钉十字架，而且头朝下。有历史作者认为，头朝下的说法不太可能。<br>
-The Bible does not record Peter's death. In the fourth century Eusebius wrote that Peter was crucified in Rome in the time of the emperor Nero, with his head downward. One history writer thinks that the part about his head is less likely.
+圣经没有记下彼得的死。4 世纪的优西比乌写道，彼得在尼禄皇帝的时候在罗马被钉十字架，而且头朝下。一位历史作者认为，彼得被钉十字架是可信的，头朝下这一点的证据不足以下定论。<br>
+The Bible does not record Peter's death. In the fourth century Eusebius wrote that Peter was crucified in Rome in the time of the emperor Nero, with his head downward. One history writer finds it plausible that Peter was crucified, and says that the evidence for the head-downward part is inconclusive.

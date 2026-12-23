@@ -46,11 +46,11 @@ check:
   - q: { zh: "关于亚拿尼亚和撒非喇，下面哪一件事是使徒行传 5:1-11 没有说明的？", en: "Which of these does Acts 5:1-11 leave unexplained about Ananias and Sapphira?" }
     section: 4
     options:
-      - { zh: "他们为什么要留下一部分钱", en: "Why they kept back part of the money" }
+      - { zh: "他们打算怎样用留下的钱", en: "What they meant to do with the money they kept" }
       - { zh: "妻子知不知道钱留下了一部分", en: "Whether the wife knew that some was kept" }
       - { zh: "别人听见这事以后有什么反应", en: "How others reacted when they heard of it" }
     answer: 0
-    explain: { zh: "经文说，妻子知道这事（徒 5:2），听见的人都甚惧怕（徒 5:11）。经文没有说他们为什么留下钱，又为什么说谎。", en: "The text says that the wife knew (Acts 5:2) and that all who heard were very much afraid (Acts 5:11). It does not say why they kept the money, or why they lied." }
+    explain: { zh: "经文说，妻子知道这事（徒 5:2），听见的人都甚惧怕（徒 5:11）。经文没有说他们打算怎样用留下的钱。", en: "The text says that the wife knew (Acts 5:2) and that all who heard were very much afraid (Acts 5:11). It does not say what they meant to do with the money they kept." }
 ---
 
 ## 没有一个缺乏的 | No one in need
@@ -66,13 +66,13 @@ One of them was a Levite named Joseph, whom the apostles called Barnabas, meanin
 亚拿尼亚和妻子撒非喇也卖了田产。他把钱留下一部分，撒非喇也知道。他把其余的拿来，放在使徒脚前（徒 5:1-2）。<br>
 Ananias and his wife Sapphira also sold some land. He kept back part of the money, and Sapphira knew about it. He brought the rest and laid it at the apostles' feet (Acts 5:1-2).
 
-彼得问他，为什么欺哄圣灵，把田地的钱私自留下几分（徒 5:3）。圣灵就是神的灵。<br>
-Peter asked him why he had lied to the Holy Spirit and kept back part of the price of the land (Acts 5:3). The Holy Spirit is the Spirit of God.
+彼得问他，为什么撒但充满了他的心，叫他欺哄圣灵，把田地的钱私自留下几分（徒 5:3）。撒但是与神为敌的灵。圣灵是神的灵。<br>
+Peter asked him why Satan had filled his heart, so that he lied to the Holy Spirit and kept back part of the price of the land (Acts 5:3). Satan is a spirit who opposes God. The Holy Spirit is the Spirit of God.
 
 ## 错在说谎 | The wrong was the lie
 
-下面讲到两个人突然死去。如果你现在不想读，可以先停在这里。<br>
-What follows tells how two people died suddenly. If you do not want to read it now, you can stop here.
+下面讲到两个人突然死去。如果你现在不想读，可以先停在这里。停下来以前请记住：身边有人突然去世，不要以为是神在惩罚他。也没有人可以用这个故事逼你捐钱。<br>
+What follows tells how two people died suddenly. If you do not want to read it now, you can stop here. Before you stop, please remember: when someone near you dies suddenly, do not take it as God's punishment on them. And no one may use this story to press you for money.
 
 彼得说，田地没有卖的时候是亚拿尼亚自己的，卖了以后，钱也由他作主（徒 5:4）。照这话看，他可以不卖田，也可以不全部拿来。彼得指出的错是说谎：“你不是欺哄人，是欺哄神了”（徒 5:4）。<br>
 Peter said that the land was Ananias's own before he sold it, and that the money was his to decide about afterwards (Acts 5:4). By these words he was free not to sell, and free not to bring it all. The wrong that Peter named was the lie: “You haven’t lied to men, but to God” (Acts 5:4).
@@ -87,8 +87,8 @@ About three hours later Sapphira came in and did not yet know about her husband 
 
 ## 我们可以怎样读 | How we can read it
 
-经文只记下这件事，没有解释更多。它没有说，说谎的人都会这样死。身边有人突然去世，也不要以为是神在惩罚他。耶稣说过，被楼倒下压死的十八个人，并不比别人更有罪（路 13:4-5）。<br>
-The text records what happened and explains no more. It does not say that everyone who lies will die like this. When someone near you dies suddenly, do not take it as God's punishment on them. Jesus said that eighteen people killed by a falling tower were no worse sinners than others (Luke 13:4-5).
+经文没有解释他们为什么当场死去。它也没有说，说谎的人都会这样死。身边有人突然去世，也不要以为是神在惩罚他。耶稣说过，被楼倒下压死的十八个人，并不比别人更有罪（路 13:4-5）。<br>
+The text does not explain why they died on the spot. Nor does it say that everyone who lies will die like this. When someone near you dies suddenly, do not take it as God's punishment on them. Jesus said that eighteen people killed by a falling tower were no worse sinners than others (Luke 13:4-5).
 
 没有人可以用这个故事逼你捐钱，或者吓唬你。保罗说，捐多少由各人自己决定，“不要作难，不要勉强”（林后 9:7）。如果有人这样逼你，你可以拒绝，也可以告诉你信任的人。<br>
 No one may use this story to press you for money or to frighten you. Paul says that each person decides how much to give, “not grudgingly or under compulsion” (2 Corinthians 9:7). If someone presses you like this, you can say no, and you can tell someone you trust.
