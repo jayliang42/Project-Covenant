@@ -21,6 +21,8 @@ export const sits = (a: At, dir: Side, cls: string) => { const put = on(a, dir);
 export const rests = (a: At, dir: Side, cls: string) => { const put = on(a, dir); return soft(put([[-5, 0], [-5.2, -5], [-4, -10.4], [-1, -12.4], [2, -11.2], [3.4, -7.6], [6.8, -8.6], [8.6, -6.4], [9.4, 0], [2, 0.6]]), cls, 2) + folds([put([[3.2, -7], [0.6, -2.4]]), put([[7, -5.6], [7, -1]])], 1.3) + face(a, 0.6 * dir, -15.6); };
 export const wound = (a: At, cls: string, u = 0.2, v = 0) => soft(on(a)(([[u - 3.4, -20.8], [u - 3.8, -22.8], [u - 2, -24.8], [u + 0.6, -25.2], [u + 3, -24.2], [u + 3.8, -22.4], [u + 3.4, -20.8], [u, -21.8]] as P[]).map(([p, q]): P => [p, q + v])), cls, 1.6);
 export const veil = (a: At, cls: string, side: Side, u = 0, v = -20.8) => scarf(a[0] + (u * a[2]) / 24, a[1] + (v * a[2]) / 24, a[2], cls, side);
+/** A travelling hat with a wide brim. */
+export const hat = (a: At, dir: Side) => { const put = on(a); const u = 0.4 * dir; return soft(put([[u - 5.6, -21.6], [u - 3, -22.6], [u - 2.4, -25], [u, -25.8], [u + 2.4, -25], [u + 3, -22.6], [u + 5.6, -21.6], [u, -20.9]]), 'ochre', 1.8, 6); };
 /** Lights that stay light at night. */
 const stars = (all: [number, number, number][]) => `<g class="salt">${all.map(([x, y, r]) => shape('wash paper', ring(x, y, r, r, 6))).join('')}</g>`;
 export const sky = (L: number, R: number, low: number, n: number, k: number, skip: (x: number, y: number) => boolean) => stars(Array.from({ length: n }, (_, i): [number, number, number] => [L + rnd(i + 11) * (R - L), -130 + rnd(i + 70) * (low + 130), (1.1 + rnd(i + 31) * 1.5) * k]).filter(([x, y]) => !skip(x, y)));
@@ -100,7 +102,6 @@ const theFruit = (): Opening => {
 
 // ---------- Core 5. Romans 15: two travellers from Greece have reached Jerusalem and hand over, in a covered basket, what the churches there collected for the poor; the thread is the border of the cloth over the basket ----------
 const theCollection = (): Opening => {
-  const hat = (a: At, dir: Side) => { const put = on(a); const u = 0.4 * dir; return soft(put([[u - 5.6, -21.6], [u - 3, -22.6], [u - 2.4, -25], [u, -25.8], [u + 2.4, -25], [u + 3, -22.6], [u + 5.6, -21.6], [u, -20.9]]), 'ochre', 1.8, 6); };
   const draw = ([L, R]: [number, number], hills: P[], ground: P[], bottom: number, homes: string, road: [P[], P[]], gives: At, second: At, takes: At, old: At, more: string, w: number) => { const g = on(gives, -1); const [x, y] = [(gives[0] + takes[0]) / 2, gives[1] - gives[2] * 0.42]; const s = gives[2] / 150; const put = (o: P[]) => move(o, x, y, s);
     const hold = (a: At, dir: Side, dx: number, dy: number) => { const p = on(a, dir)([[2.8, -14.4], [4.6, -10.4]]); const end: P = put([[dx, dy]])[0]; return sleeve(a, dir, [[2.8, -14.4], [4.6, -10.4]], 2.2) + ink([p[1], [(p[1][0] + end[0]) / 2, Math.max(p[1][1], end[1]) + 1], end], { w: (2.2 * a[2]) / 24, taper: 0.05 }) + blot(ring(...end, 0.056 * a[2], 0.05 * a[2], 9)); };
     return [flat('day', L, R, -140, ground[0][1] + 6), far('water', hills, bottom), far('ochre', ground, bottom), homes, path('paper', ...road), more,
