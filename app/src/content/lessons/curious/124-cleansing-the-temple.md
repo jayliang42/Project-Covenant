@@ -1,6 +1,6 @@
 ---
 title:
-  zh: "耶稣洁净圣殿：不要将我父的殿当作买卖的地方"
+  zh: "耶稣清理圣殿：不要将我父的殿当作买卖的地方"
   en: "Jesus clears the temple: don't make my Father's house a marketplace"
 summary:
   zh: "逾越节前，耶稣把牛羊赶出圣殿，叫卖鸽子的拿走东西。在场的人要他显神迹，他的回答当时没有人听懂。"
@@ -29,7 +29,7 @@ check:
       - { zh: "起初，神创造天地", en: "In the beginning, God created the heavens and the earth" }
       - { zh: "我为你的殿心里焦急，如同火烧", en: "Zeal for your house will eat me up" }
     answer: 2
-    explain: { zh: "这句话出自诗篇 69:9。门徒由此明白，耶稣这样做，是因为他看重神的殿。", en: "The words come from Psalm 69:9. They showed the disciples that Jesus acted as he did because he cared about God's house." }
+    explain: { zh: "这句话出自诗篇 69:9。它说的是一个很看重神的殿的人。门徒看见耶稣所做的，就想起了它。", en: "The words come from Psalm 69:9. They speak of someone who cares greatly about God's house. The disciples remembered them when they saw what Jesus did." }
   - q: { zh: "耶稣在圣殿里说：“你们拆毁这殿，我三日内要再建立起来。”约翰福音说，他指的是什么（约 2:21）？", en: "In the temple Jesus said, “Destroy this temple, and in three days I will raise it up.” What does the Gospel of John say he meant (John 2:21)?" }
     section: 3
     options:
@@ -47,7 +47,7 @@ check:
       - { zh: "有人问他显什么神迹", en: "People ask him for a sign" }
       - { zh: "他说三日内要再建立这殿", en: "He says he will raise the temple in three days" }
       - { zh: "他复活以后，门徒想起这话", en: "After he rises, the disciples remember his words" }
-    explain: { zh: "见约翰福音 2:13、2:15、2:18、2:19 和 2:22。门徒从听见这句话到明白它，隔了很久。", en: "See John 2:13, 2:15, 2:18, 2:19 and 2:22. A long time passed between the day the disciples heard these words and the day they understood them." }
+    explain: { zh: "见约翰福音 2:13、2:15、2:18、2:19 和 2:22。门徒到耶稣复活以后，才明白这句话。", en: "See John 2:13, 2:15, 2:18, 2:19 and 2:22. The disciples understood these words only after Jesus had risen." }
 sources:
   - label: { zh: "查普尔《耶稣在圣殿里的举动：一次还是两次？》（《福音派神学学会期刊》58/3，2015，PDF）", en: "Allan Chapple, Jesus' Intervention in the Temple: Once or Twice? (Journal of the Evangelical Theological Society 58/3, 2015, PDF)" }
     url: "https://etsjets.org/wp-content/uploads/2015/09/files_JETS-PDFs_58_58-3_JETS_58-3_545-69_Chapple.pdf"
@@ -57,8 +57,11 @@ sources:
 
 ## 过节时的圣殿 | The temple at the feast
 
-圣经里有四卷福音书讲耶稣的一生，这一课照约翰福音讲。耶稣和他的门徒都是犹太人。逾越节是犹太人记念神救他们离开埃及的节期（出 12:26-27）。节期近了，耶稣就到耶路撒冷去（约 2:13）。那里的圣殿是他们敬拜神、献祭的地方。<br>
-Four Gospels in the Bible tell of the life of Jesus, and this lesson follows the Gospel of John. Jesus and his disciples were Jews. Passover is the feast at which Jews remember how God rescued them from Egypt (Exodus 12:26-27). When it was near, Jesus went up to Jerusalem (John 2:13). The temple there was where they worshipped God and offered sacrifices.
+圣经里有四卷福音书讲耶稣的一生，这一课照约翰福音讲。耶稣和他的门徒都是犹太人。<br>
+Four Gospels in the Bible tell of the life of Jesus, and this lesson follows the Gospel of John. Jesus and his disciples were Jews.
+
+逾越节是犹太人记念神救他们离开埃及的节期（出 12:26-27）。节期近了，耶稣就到耶路撒冷去（约 2:13）。那里的圣殿是他们敬拜神、献祭的地方。<br>
+Passover is the feast at which Jews remember how God rescued them from Egypt (Exodus 12:26-27). When it was near, Jesus went up to Jerusalem (John 2:13). The temple there was where they worshipped God and offered sacrifices.
 
 殿里有人卖牛、羊、鸽子，也有人兑换银钱（约 2:14）。牛、羊、鸽子都可以作祭牲，买不起羊羔的人可以献鸽子（利 5:7）。律法也准许远道来的人把十分之一的出产换成银子带来，到了再买牛羊，在神面前吃喝快乐（申 14:22-26）。<br>
 In the temple people were selling oxen, sheep and doves, and others were changing money (John 2:14). All these animals could be offered as sacrifices, and someone who could not afford a lamb could offer doves or pigeons (Leviticus 5:7). The law also let people from far away turn their tithe, a tenth of their harvest, into money. When they arrived they could buy cattle or sheep and eat and rejoice before God (Deuteronomy 14:22-26).
@@ -84,8 +87,8 @@ Jesus answered, “Destroy this temple, and in three days I will raise it up” 
 
 ## 门徒后来才明白 | The disciples understood later
 
-约翰告诉读者，耶稣说的殿是他的身体（约 2:21）。后来耶稣被钉死在十字架上，又从死里复活。门徒这才想起他说过这话，就信了（约 2:22）。<br>
-John tells his readers that the temple Jesus meant was his body (John 2:21). Later Jesus was put to death on a cross and rose from the dead. Then the disciples remembered that he had said this, and they believed (John 2:22).
+约翰告诉读者，耶稣说的殿是他的身体（约 2:21）。后来耶稣被钉死在十字架上，又从死里复活。门徒这才想起他说过这话，就信了圣经和耶稣所说的（约 2:22）。<br>
+John tells his readers that the temple Jesus meant was his body (John 2:21). Later Jesus was put to death on a cross and rose from the dead. Then the disciples remembered that he had said this, and they believed the Scripture and what Jesus had said (John 2:22).
 
 耶稣复活以后，信他的人仍然天天到圣殿里去（徒 2:46）。<br>
 After Jesus rose, those who believed in him still went to the temple every day (Acts 2:46).

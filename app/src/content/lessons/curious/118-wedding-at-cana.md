@@ -19,7 +19,7 @@ scripture:
       zh: "第三日，在加利利的迦拿有娶亲的筵席，耶稣的母亲在那里。耶稣和他的门徒也被请去赴席。"
       en: "The third day, there was a wedding in Cana of Galilee. Jesus’ mother was there. Jesus also was invited, with his disciples, to the wedding."
 reflect:
-  - { zh: "马利亚对用人说：“他告诉你们什么，你们就做什么。”最近耶稣的话在哪件事上要你去照着做？", en: "Mary told the servants, “Whatever he says to you, do it.” Where is Jesus' word calling you to act lately?" }
+  - { zh: "耶稣的母亲对用人说：“他告诉你们什么，你们就做什么。”最近耶稣的话在哪件事上要你去照着做？", en: "Jesus' mother told the servants, “Whatever he says to you, do it.” Where is Jesus' word calling you to act lately?" }
   - { zh: "耶稣的第一个神迹发生在一场平常的婚宴上。这对你理解神怎样关心日常生活有什么帮助？", en: "Jesus' first sign took place at an ordinary wedding. How does that help you see God's care for everyday life?" }
 check:
   - q: { zh: "在迦拿的婚宴上，耶稣对母亲说：“我的时候还没有到。”他母亲接着做了什么（约 2:5）？", en: "At the wedding in Cana, Jesus told his mother, “My hour has not yet come.” What did she do next (John 2:5)?" }

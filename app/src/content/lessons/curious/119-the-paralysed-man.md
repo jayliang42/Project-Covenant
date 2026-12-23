@@ -1,7 +1,7 @@
 ---
 title:
-  zh: "从房顶缒下来的瘫痪的人：四个人的信心和赦罪的权柄"
-  en: "The paralysed man let down through the roof: the faith of four people and the authority to forgive"
+  zh: "从房顶缒下来的瘫痪的人：“他们的信心”和赦罪的权柄"
+  en: "Let down through the roof: “their faith” and the authority to forgive"
 summary:
   zh: "四个人抬着一个瘫痪的人来见耶稣，屋里挤满了人，他们就从房顶把他缒下来。耶稣对他说的头一句话，让几个文士很不满。"
   en: "Four people carry a paralysed man to Jesus. The house is full, so they lower him through the roof. The first thing Jesus says to him troubles some of the scribes."

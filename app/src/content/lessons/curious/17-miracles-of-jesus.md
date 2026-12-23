@@ -64,7 +64,7 @@ sources:
   - label: { zh: "神迹（斯坦福哲学百科，McGrew、Larmer）", en: "Miracles (Stanford Encyclopedia of Philosophy, McGrew and Larmer)" }
     url: "https://plato.stanford.edu/entries/miracles/"
     kind: reference
-    supports: { zh: "休谟认为，不变的经验支持自然规律，所以见证几乎不足以证实神迹（3.1.2 节）", en: "Hume's argument that unalterable experience supports the laws of nature, so testimony is hardly ever enough to establish a miracle (section 3.1.2)" }
+    supports: { zh: "休谟认为，不变的经验支持自然规律，所以除非见证出错比神迹更不可思议，见证就不足以证实神迹（3.1.2 节）", en: "Hume's argument that unalterable experience supports the laws of nature, so testimony cannot establish a miracle unless its falsehood would be more miraculous (section 3.1.2)" }
   - label: { zh: "神迹性的恩赐和“恩赐终止”的问题（福音联盟）", en: "The Miraculous Gifts and the Question of Cessationism (The Gospel Coalition)" }
     url: "https://www.thegospelcoalition.org/essay/miraculous-gifts-question-cessationism/"
     kind: reference
@@ -80,15 +80,15 @@ sources:
 圣经里有四卷书讲耶稣的一生，叫作福音书。它们记载耶稣行了许多神迹：<br>
 Four books of the Bible, called the Gospels, tell of the life of Jesus. They record many miracles:
 
-- 他医治病人，也把污鬼从人身上赶出去。马可在这里把这两件事分开说（可 1:34）。<br>
-  He healed the sick, and he drove unclean spirits out of people. Mark names these as two different things here (Mark 1:34).
+- 他医治病人，也把污鬼从人身上赶出去。马可福音把生病和被鬼附着分开说（可 1:34）。<br>
+  He healed the sick, and he drove unclean spirits out of people. The Gospel of Mark speaks of illness and of possession by demons as two different things (Mark 1:34).
 - 他平静了风浪（可 4:39），又使一大群人吃饱（可 6:41-44）。<br>
   He calmed a storm (Mark 4:39) and fed a great crowd (Mark 6:41-44).
 - 他使死人复活（路 7:14-15；约 11:43-44）。<br>
   He raised the dead (Luke 7:14-15; John 11:43-44).
 
-这些事有许多发生在加利利海边的城镇和对岸。<br>
-Many of these things happened in towns by the Sea of Galilee and on its far shore.
+耶稣的神迹有许多发生在加利利海一带（可 1:32-34，5:1-20）。<br>
+Many of Jesus' miracles took place around the Sea of Galilee (Mark 1:32-34; 5:1-20).
 
 ## 约翰的问题 | John's question
 
@@ -111,20 +111,20 @@ The Gospel of John is named after another John. It says that these signs were wr
 有一个长大痲疯的人跪下求耶稣：“你若肯，必能叫我洁净了”（可 1:40）。按律法，患这种皮肤病的人要独自住在营外（利 13:45-46）。耶稣动了慈心，伸手摸他，说：“我肯，你洁净了吧！”（可 1:41）。<br>
 A man with leprosy knelt and begged Jesus, “If you want to, you can make me clean” (Mark 1:40). Under the law, a person with this skin disease had to live alone outside the camp (Leviticus 13:45-46). Jesus was moved with compassion, touched him and said, “I want to. Be made clean” (Mark 1:41).
 
-圣经里也有人没有得医治。保罗是早期教会的一位使徒。他三次求主除去他身上的一根“刺”，主没有除去（林后 12:7-9）。经文没有说这根刺是什么。他的同工特罗非摩病了，保罗只好把他留在米利都（提后 4:20）。<br>
-Some people in the Bible were not healed. Paul was an apostle in the early church. Three times he asked the Lord to take away a “thorn” in his body, and the Lord did not take it away (2 Corinthians 12:7-9). The text does not say what the thorn was. His coworker Trophimus fell ill, and Paul had to leave him at Miletus (2 Timothy 4:20).
+圣经里也有人没有得医治。保罗是早期教会的一位使徒。他三次求主除去他身上的一根“刺”，主没有除去（林后 12:7-9）。经文没有说这根刺是什么，所以不能确定那是不是病。他的同工特罗非摩病了，保罗只好把他留在米利都（提后 4:20）。<br>
+Some people in the Bible were not healed. Paul was an apostle in the early church. Three times he asked the Lord to take away a “thorn” in his body, and the Lord did not take it away (2 Corinthians 12:7-9). The text does not say what the thorn was, so we cannot be sure that it was an illness. His coworker Trophimus fell ill, and Paul had to leave him at Miletus (2 Timothy 4:20).
 
 所以，没有得医治，不表示信心太小。耶稣也说过，有一个人生来失明，不是因为他或他父母犯了罪（约 9:3）。生病的人请继续看医生，也可以祷告。<br>
 So when someone is not healed, it does not mean that their faith is too small. Jesus also said that a man born blind was not blind because he or his parents had sinned (John 9:3). If you are ill, please keep seeing your doctor. You can pray as well.
 
 ## 人们怎样看 | How people see them
 
-- 当时有人看见了神迹，仍然反对耶稣（太 12:22-24）。<br>
-  Some people at the time saw the miracles and still opposed Jesus (Matthew 12:22-24).
-- 哲学家休谟（David Hume）认为，人的经验一直支持自然规律，所以见证几乎不足以证实神迹。<br>
-  The philosopher David Hume argued that human experience always supports the laws of nature, so testimony is hardly ever enough to prove a miracle.
+- 当时有人听说了神迹，仍然反对耶稣（太 12:22-24）。<br>
+  Some people at the time heard of the miracles and still opposed Jesus (Matthew 12:22-24).
+- 哲学家休谟（David Hume）认为，人的经验一直支持自然规律，所以，除非见证出错比神迹更不可思议，见证就不足以证实神迹。<br>
+  The philosopher David Hume argued that human experience always supports the laws of nature, so testimony cannot prove a miracle unless it would be even more miraculous for the testimony to be false.
 - 基督徒相信，创造世界的神能在世界里行事。<br>
   Christians believe that the God who made the world can act in it.
 
-医病的恩赐，就是神给人医治别人的能力。五旬节派和灵恩派的教会认为，这种恩赐今天仍然有。另一些教会认为，它是为了证实使徒所传的信息，现在已经停止了。这些教会也相信神能行神迹，也为病人祷告。<br>
-A gift of healing is a power to heal that God gives to a person. Pentecostal and charismatic churches hold that such gifts continue today. Other churches hold that they were given to confirm the message of the apostles and have now ceased. These churches also believe that God can work miracles, and they pray for the sick.
+保罗说，圣灵赐给有些人医病的恩赐（林前 12:9）。五旬节派和灵恩派的教会认为，这种恩赐今天仍然有。另一些教会认为，它是为了证实使徒所传的信息，现在已经停止了。这些教会也相信神能行神迹，也为病人祷告。<br>
+Paul says that the Spirit gives some people gifts of healing (1 Corinthians 12:9). Pentecostal and charismatic churches hold that such gifts continue today. Other churches hold that they were given to confirm the message of the apostles and have now ceased. These churches also believe that God can work miracles, and they pray for the sick.

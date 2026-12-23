@@ -69,7 +69,7 @@ sources:
 马太福音是圣经里讲耶稣一生的四卷书之一。它的第 5 到 7 章是耶稣的一大段教导。耶稣看见许多人，就上了山，坐下来教导门徒（太 5:1-2）。所以这段教导叫“登山宝训”。<br>
 The Gospel of Matthew is one of the four books of the Bible that tell of the life of Jesus. Its chapters 5 to 7 are one long teaching. Jesus saw the crowds, went up a mountain, sat down and taught his disciples (Matthew 5:1-2). That is why it is called the Sermon on the Mount.
 
-他先说什么人有福：虚心的、哀恸的、温柔的、饥渴慕义的、怜恤人的、清心的、使人和睦的、为义受逼迫的（太 5:3-10）。<br>
+他先说什么人有福：虚心的、哀恸的、温柔的、饥渴慕义的。他接着说到怜恤人的、清心的、使人和睦的、为义受逼迫的（太 5:3-10）。<br>
 He first said who is blessed: the poor in spirit, those who mourn, the gentle, and those who hunger and thirst for righteousness. He went on to name the merciful, the pure in heart, the peacemakers, and those persecuted for doing right (Matthew 5:3-10).
 
 这里的“虚心”是灵里贫穷，知道自己需要神。<br>
@@ -80,16 +80,16 @@ The poor in spirit are people who know that they need God.
 律法是神借着摩西给以色列人的教导。耶稣说，他来不是要废掉律法（太 5:17）。他接着讲到人的心。<br>
 The law is the teaching that God gave to Israel through Moses. Jesus said that he had not come to destroy the law (Matthew 5:17). He went on to speak about the heart.
 
-律法说：“不可杀人。”耶稣也讲到向弟兄动怒、骂弟兄的人（太 5:21-22）。他又教导人怎样对待向自己怀怨的弟兄（太 5:23-24）。律法说：“不可奸淫。”耶稣也讲到人心里的淫念（太 5:27-28）。<br>
-The law says, “You shall not murder.” Jesus spoke also of being angry with a brother and insulting him (Matthew 5:21-22). He also taught what to do about a brother who has something against you (Matthew 5:23-24). The law says, “You shall not commit adultery.” Jesus spoke also of lust in the heart (Matthew 5:27-28).
+律法说：“不可杀人。”耶稣说，向弟兄动怒、骂弟兄的人，也难免受审判（太 5:21-22）。他又教导人怎样对待向自己怀怨的弟兄（太 5:23-24）。律法说：“不可奸淫。”耶稣说，人看见妇女就动淫念，心里就已经犯了奸淫（太 5:27-28）。<br>
+The law says, “You shall not murder.” Jesus said that a person who is angry with a brother or insults him also faces judgment (Matthew 5:21-22). He also taught what to do about a brother who has something against you (Matthew 5:23-24). The law says, “You shall not commit adultery.” Jesus said that a man who looks at a woman with lust has already committed adultery in his heart (Matthew 5:27-28).
 
-他接着讲到休妻（太 5:31-32）。这是一段很难的话，各教会照它去行的方式不一样。它没有说，受伤害的人必须留在伤害自己的人身边。离过婚的人可以和信任的人谈一谈。<br>
-Next he spoke about a man who divorces his wife (Matthew 5:31-32). This is a hard saying, and churches apply it in different ways. It does not say that a person who is being harmed must stay with the one who harms them. If you are divorced, you can talk with someone you trust.
+他接着说，“若不是为淫乱的缘故”，丈夫不可休妻（太 5:31-32）。这是一段很难的话，各教会照它去行的方式不一样。它没有说，受伤害的人必须留在伤害自己的人身边。离过婚的人可以和信任的人谈一谈。<br>
+Next he said that a husband must not divorce his wife, “except for the cause of sexual immorality” (Matthew 5:31-32). This is a hard saying, and churches apply it in different ways. It does not say that a person who is being harmed must stay with the one who harms them. If you are divorced, you can talk with someone you trust.
 
 ## 另一边脸和仇敌 | The other cheek and the enemy
 
-这一课的话没有叫任何人留在危险里。如果家里或别处有人伤害你、控制你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
-The words in this lesson do not tell anyone to stay in danger. If someone at home or elsewhere is hurting, controlling or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
+这一课的话没有叫任何人留在危险里。如果家里或别处有人伤害你、控制你或威胁你，这不是你的错。可以告诉信任的人，或打求助热线，一起想一个安全的办法。现在就有危险的话，请马上打报警电话。<br>
+The words in this lesson do not tell anyone to stay in danger. If someone at home or elsewhere is hurting, controlling or threatening you, it is not your fault. Talk with someone you trust, or call a helpline, about a safe way forward. If you are in danger now, call the emergency number at once.
 
 耶稣说：“有人打你的右脸，连左脸也转过来由他打”（太 5:39）。他在讲不以牙还牙（太 5:38）。律法也说，不可报仇（利 19:18）。<br>
 Jesus said, “Whoever strikes you on your right cheek, turn to him the other also” (Matthew 5:39). He was speaking about not taking an eye for an eye (Matthew 5:38). The law, too, says not to take vengeance (Leviticus 19:18).

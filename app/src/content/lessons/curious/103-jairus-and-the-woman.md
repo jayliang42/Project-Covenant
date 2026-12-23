@@ -30,7 +30,7 @@ check:
       - { zh: "俯伏在他跟前，说出实情", en: "She fell down before him and told him all" }
     answer: 2
     explain: { zh: "她恐惧战兢，来俯伏在耶稣跟前，“将实情全告诉他”（可 5:33）。耶稣没有责备她，他称她为“女儿”（可 5:34）。", en: "She came fearing and trembling, fell down before him, “and told him all the truth” (Mark 5:33). Jesus did not rebuke her; he called her “Daughter” (Mark 5:34)." }
-  - q: { zh: "耶稣拉着睚鲁女儿的手，叫她起来，她立刻起来走了。耶稣接着吩咐家里的人做什么（可 5:43）？", en: "Jesus took Jairus's daughter by the hand and told her to get up, and she rose and walked. What did he then tell her family to do (Mark 5:43)?" }
+  - q: { zh: "耶稣拉着睚鲁女儿的手，叫她起来，她立刻起来行走。耶稣接着吩咐家里的人做什么（可 5:43）？", en: "Jesus took Jairus's daughter by the hand and told her to get up, and she rose and walked. What did he then tell her family to do (Mark 5:43)?" }
     section: 4
     options:
       - { zh: "带她到会堂去献礼物", en: "Take her to the synagogue with a gift" }
@@ -60,8 +60,8 @@ Jesus went with him, and a large crowd followed and pressed around him (Mark 5:2
 
 ## 人群里的女人 | The woman in the crowd
 
-人群里有一个女人，患血漏十二年了，就是一直流血的病。她看过好些医生，受了许多苦，钱都花尽了，病反倒更重（可 5:25-26）。按律法，这种病使人在礼仪上不洁净（利 15:25）。律法没有说她做错了什么。<br>
-In the crowd was a woman who had suffered from bleeding for twelve years. She had seen many doctors, suffered much, and spent all she had, and she was only getting worse (Mark 5:25-26). Under the law, this illness made a person ceremonially unclean (Leviticus 15:25). The law does not say that she had done anything wrong.
+人群里有一个女人，患血漏十二年了，就是一直流血的病。她看过好些医生，受了许多苦，钱都花尽了，病反倒更重（可 5:25-26）。按律法，这种病使人在礼仪上不洁净（利 15:25）。这是说，她暂时不能到圣殿敬拜（利 15:31）。律法没有说她做错了什么。<br>
+In the crowd was a woman who had suffered from bleeding for twelve years. She had seen many doctors, suffered much, and spent all she had, and she was only getting worse (Mark 5:25-26). Under the law, this illness made a person ceremonially unclean (Leviticus 15:25). This meant that for the time being she could not worship at the temple (Leviticus 15:31). The law does not say that she had done anything wrong.
 
 她从后头来，摸了耶稣的衣裳，病立刻好了（可 5:27-29）。耶稣在众人中间转过来，说：“谁摸我的衣裳？”（可 5:30）。<br>
 She came up behind Jesus and touched his clothes, and at once she was healed (Mark 5:27-29). Jesus turned around in the crowd and asked, “Who touched my clothes?” (Mark 5:30).
@@ -76,16 +76,16 @@ While he was still speaking, people came from Jairus's house and said, “Your d
 
 ## 拉着女孩的手 | He took the girl's hand
 
-睚鲁家里的人正在大声哭。耶稣说，孩子是睡着了，他们就嗤笑他（可 5:38-40）。耶稣带着孩子的父母和三个门徒进去，拉着孩子的手，说：“大利大，古米！”马可接着写出这句话的意思：“闺女，我吩咐你起来！”（可 5:41）。<br>
-At Jairus's house people were weeping loudly. Jesus said that the child was asleep, and they ridiculed him (Mark 5:38-40). He took the child's parents and three disciples inside. He held the girl's hand and said, “Talitha cumi!” Mark gives the meaning: “Girl, I tell you, get up!” (Mark 5:41).
+睚鲁家里的人正在大声哭。耶稣说，孩子是睡着了，他们就嗤笑他（可 5:38-40）。耶稣带着孩子的父母和三个门徒进去（可 5:37，40），拉着孩子的手，说：“大利大，古米！”马可接着写出这句话的意思：“闺女，我吩咐你起来！”（可 5:41）。<br>
+At Jairus's house people were weeping loudly. Jesus said that the child was asleep, and they ridiculed him (Mark 5:38-40). He took the child's parents and three disciples inside (Mark 5:37, 40). He held the girl's hand and said, “Talitha cumi!” Mark gives the meaning: “Girl, I tell you, get up!” (Mark 5:41).
 
-女孩立刻起来走了。她十二岁（可 5:42）。<br>
+女孩立刻起来行走。她十二岁（可 5:42）。<br>
 At once the girl rose and walked. She was twelve years old (Mark 5:42).
 
 ## 没有好起来的时候 | When healing does not come
 
-今天，有的人病了许多年也没有好，有的父母失去了孩子。这不表示他们的信心太小，也不表示神在罚他们。“你的信救了你”是耶稣对这一个女人说的。他没有说，没有好的人都是不信。“只要信”是他那天对睚鲁说的。他没有说，孩子没有活过来的父母是不信。<br>
-Today some people are ill for many years and do not get better, and some parents lose a child. This does not mean that their faith is too small, or that God is punishing them. Jesus said “your faith has made you well” to this one woman. He did not say that everyone who stays ill lacks faith. He said “only believe” to Jairus that day. He did not say that parents whose child has died did not believe.
+今天，有的人病了许多年也没有好，有的父母失去了孩子。这不表示他们的信心太小，也不表示神在罚他们。“你的信救了你”是耶稣对这一个女人说的。他没有说，没有好的人都是不信。“只要信”是他那天对睚鲁说的。他没有说，孩子去世是因为父母不信。<br>
+Today some people are ill for many years and do not get better, and some parents lose a child. This does not mean that their faith is too small, or that God is punishing them. Jesus said “your faith has made you well” to this one woman. He did not say that everyone who stays ill lacks faith. He said “only believe” to Jairus that day. He did not say that a child dies because the parents do not believe.
 
 生病的人可以祷告，也请继续看医生。失去亲人的人可以哀哭，耶稣也为死去的朋友哭过（约 11:35）。请让信任的人陪伴你。<br>
 If you are ill, you can pray, and please keep seeing your doctor. If you have lost someone, you may weep; Jesus wept for a friend who had died (John 11:35). Let people you trust be with you.

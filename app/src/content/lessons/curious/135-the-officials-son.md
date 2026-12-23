@@ -69,7 +69,7 @@ The official begged Jesus again to come down before his child died (John 4:49). 
 那人信耶稣所说的话，就回去了（约 4:50）。那时他还没有看见儿子。<br>
 The man believed what Jesus said and went on his way (John 4:50). He had not yet seen his son.
 
-他还在路上，仆人就迎着他来，说他的儿子活了（约 4:51）。<br>
+他还在路上，仆人就迎着他来，说他的儿子活着（约 4:51）。<br>
 While he was still on the way, his servants met him and told him that his son was alive (John 4:51).
 
 ## 就在那个时候 | At that very hour

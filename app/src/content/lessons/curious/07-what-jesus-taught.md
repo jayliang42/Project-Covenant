@@ -19,7 +19,7 @@ scripture:
       zh: "虚心的人有福了！因为天国是他们的。"
       en: "Blessed are the poor in spirit, for theirs is the Kingdom of Heaven."
 reflect:
-  - zh: 耶稣为什么说“虚心的人有福了”（虚心指灵里贫穷，知道自己需要神）？这和今天社会看重强者的想法有什么不同？
+  - zh: 耶稣为什么说“虚心的人有福了”（虚心指灵里贫穷，知道自己需要神）？这和今天社会看重“靠自己”的想法有什么不同？
     en: Why did Jesus begin with "Blessed are the poor in spirit" (those who know their need of God)? How does that differ from our culture's admiration for the self-sufficient?
   - zh: 在父亲和两个儿子的故事里，你觉得自己更像离家的小儿子，还是生气的大儿子？
     en: In the story of the father and his two sons, are you more like the younger son who left home, or the older son who was angry?
