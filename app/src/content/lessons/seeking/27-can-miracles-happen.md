@@ -37,7 +37,7 @@ check:
       - { zh: "请他再显一个更大的神迹来证明", en: "Ask him for a greater sign as proof" }
       - { zh: "不听他的话，虽然神迹已经应验了", en: "Not listen to him, although the sign came true" }
     answer: 2
-    explain: { zh: "这里说，就算神迹应验了，也不可听那个人的话。所以在圣经里，一件奇事本身还不能证明行奇事的人说得对。", en: "The passage says not to listen to that person even if the sign comes true. So in the Bible a wonder by itself does not prove that the one who does it is telling the truth." }
+    explain: { zh: "这里说，就算神迹应验了，也不可听那个人的话。所以一件奇事本身，还不能证明行奇事的人说得对。第 5 节还说要把这人处死，那是古代以色列的律法。", en: "The passage says not to listen to that person even if the sign comes true. So a wonder by itself does not prove that the one who does it is telling the truth. Verse 5 adds that he was to be put to death; that was a law of ancient Israel." }
   - q: { zh: "关于保罗的同伴特罗非摩，提摩太后书 4:20 没有告诉我们什么？", en: "What does 2 Timothy 4:20 not tell us about Trophimus, Paul's companion?" }
     section: 5
     options:
@@ -59,11 +59,8 @@ sources:
 
 ## 从前的人也怀疑 | People long ago doubted too
 
-马利亚还没有结婚就怀了孕，约瑟知道以后，打算暗暗地和她分开（太 1:18-19）。多马听说耶稣复活了，说他要看见、摸到，才肯信（约 20:25）。保罗在雅典讲到死人复活，有人就笑他（徒 17:32）。他们和我们一样知道，这些事平常不会发生。<br>
-Mary was pregnant before she was married, and when Joseph found out, he planned to part from her quietly (Matthew 1:18-19). Thomas heard that Jesus had risen, and said that he would have to see and touch before he believed (John 20:25). When Paul spoke in Athens of the dead rising, some laughed at him (Acts 17:32). They knew as well as we do that such things do not normally happen.
-
-圣经说，约瑟后来在梦里听见天使说话，多马后来看见了耶稣（太 1:20，约 20:26-28）。我们今天能看到的，是写下来的见证。<br>
-The Bible says that Joseph later heard an angel in a dream, and that Thomas later saw Jesus (Matthew 1:20, John 20:26-28). What we have today is written testimony.
+马利亚还没有结婚就怀了孕，约瑟知道以后，打算暗暗地和她分开（太 1:18-19）。多马听说耶稣复活了，说他要看见、摸到，才肯信（约 20:25）。保罗在雅典讲到死人复活，有人就笑他（徒 17:32）。他们和我们一样知道，这些事平常不会发生。我们今天能看到的，是写下来的见证。<br>
+Mary was pregnant before she was married, and when Joseph found out, he planned to part from her quietly (Matthew 1:18-19). Thomas heard that Jesus had risen, and said that he would have to see and touch before he believed (John 20:25). When Paul spoke in Athens of the dead rising, some laughed at him (Acts 17:32). They knew as well as we do that such things do not normally happen. What we have today is written testimony.
 
 ## 休谟的理由 | Hume's argument
 

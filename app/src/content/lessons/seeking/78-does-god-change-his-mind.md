@@ -101,13 +101,13 @@ Others say that God's intentions may change when people repent, while his charac
 以色列人离开埃及以后，造了一只金牛犊来拜。神对摩西说，要灭绝他们。摩西求神转意，神就没有照所说的去做（出 32:7-14）。<br>
 After the people of Israel left Egypt, they made a golden calf and worshiped it. God told Moses that he would destroy them. Moses begged God to turn from this, and God did not do what he had said (Exodus 32:7-14).
 
-故事没有在这里结束。那一天约有三千人被杀，后来还有人受罚（出 32:28，32:35）。有的读者问，难道摩西比神更有怜悯吗？有的读者认为，是神自己愿意有人来求情。经文没有直接回答。<br>
-The story does not end there. About three thousand people were killed that day, and later others were punished (Exodus 32:28, 32:35). Some readers ask: was Moses more merciful than God? Some think that God himself wanted someone to plead for the people. The text gives no direct answer.
+故事没有在这里结束。那一天，摩西说这是神的吩咐，叫利未人拿刀去杀人，约有三千人死了。后来神又惩罚了百姓（出 32:27-28，32:35）。有的读者觉得这一段很难接受。<br>
+The story does not end there. That day Moses told the Levites, as a command from God, to take their swords and kill, and about three thousand people died. Later God punished the people as well (Exodus 32:27-28, 32:35). Some readers find this passage hard to accept.
 
 ## 那么，祷告有用吗？ | So does prayer do anything?
 
-圣经里的人向神求，因为他们相信神会听。圣经也说，在神那里“并没有改变，也没有转动的影儿”（雅 1:17）。那里讲的是，神给人的都是好的。基督徒把这两样都当作祷告的理由：神会听人说话，神不会反复无常。<br>
-People in the Bible ask God for things because they believe that he listens. The Bible also says that with God there “can be no variation, nor turning shadow” (James 1:17). That verse is about God giving what is good. Christians take both as reasons to pray: God listens to people, and he is not fickle.
+圣经里的人向神求，因为他们相信神会听。圣经也说，在神那里“并没有改变，也没有转动的影儿”（雅 1:17）。那里讲的是，各样美好的恩赐都从神来。基督徒把这两样都当作祷告的理由：神会听人说话，神不会反复无常。<br>
+People in the Bible ask God for things because they believe that he listens. The Bible also says that with God there “can be no variation, nor turning shadow” (James 1:17). That verse says that every good gift comes from God. Christians take both as reasons to pray: God listens to people, and he is not fickle.
 
 也有人求了很久，事情没有改变。这不能说明他们求得不够，或者说得不对。为什么会这样，基督徒常常不知道。<br>
 Some people have asked for a long time, and nothing has changed. This does not show that they asked too little or in the wrong words. Why it is so, Christians often do not know.

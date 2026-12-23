@@ -100,13 +100,13 @@ The philosopher Bertrand Russell disagreed. He said that even if each thing has 
 引力和电磁力的强弱如果换一个比例，恒星就会很不一样，生命可能不会出现。有些人说，条件这样刚好，不太像碰巧，更像有一位设计者想要有生命。<br>
 If gravity were stronger or weaker compared with electromagnetism, the stars would be very different, and there might be no life. Some people say that conditions this well suited look less like chance and more like a designer who wanted there to be life.
 
-反对的人说，也许宇宙不止一个，条件各不相同，其中总有一个适合生命。生命也只会出现在这样的宇宙里。这个争论还没有结束。<br>
-Those who object say that there may be more than one universe, each with its own conditions, and that one of them is bound to suit life. Living things would only ever find themselves in that one. The debate is not over.
+反对的人说，也许有许许多多的宇宙，条件各不相同，其中总有一个适合生命。生命也只会出现在这样的宇宙里。这个争论还没有结束。<br>
+Those who object say that there may be a great many universes, each with its own conditions, so that one of them is bound to suit life. Living things would only ever find themselves in a universe like that. The debate is not over.
 
 ## 对和错 | Right and wrong
 
-就算有权力的人都说可以，欺负弱小还是不对。许多人都这样觉得。有些人由此推论，这样的对错不由人决定，所以它有一个比人更高的来源，就是神。保罗也写道，有些人没有摩西的律法，可是律法的要求刻在他们心里（罗 2:14-15）。<br>
-Bullying the weak is wrong, even if everyone in power says it is allowed. Many people feel this. Some reason from it that people do not decide this kind of right and wrong, so it has a source higher than people, and that source is God. Paul too writes that some people do not have the law of Moses, yet what the law requires is written in their hearts (Romans 2:14-15).
+就算有权力的人都说可以，欺负弱小还是不对。许多人都这样觉得。有些人由此推论，这样的对错不由人决定，所以它有一个比人更高的来源，就是神。<br>
+Bullying the weak is wrong, even if everyone in power says it is allowed. Many people feel this. Some reason from it that people do not decide this kind of right and wrong, so it has a source higher than people, and that source is God.
 
 反对的人说，这种感觉可能是在进化中形成的。也有哲学家认为，对和错本来就有，不需要从神来。不信神的人也能分辨对错，善待别人。<br>
 Those who object say that this feeling may have formed through evolution. Some philosophers also hold that right and wrong are simply there and need not come from God. People who do not believe in God can tell right from wrong too, and can treat others well.

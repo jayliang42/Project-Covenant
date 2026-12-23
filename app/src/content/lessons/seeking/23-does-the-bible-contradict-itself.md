@@ -43,7 +43,7 @@ check:
     section: 5
     pairs:
       - left: { zh: "《芝加哥声明》", en: "The Chicago Statement" }
-        right: { zh: "神的默示只指最初的原稿", en: "Inspiration is of the original text" }
+        right: { zh: "原稿全部没有错误", en: "The whole original text is without error" }
       - left: { zh: "天主教会", en: "The Catholic Church" }
         right: { zh: "为救恩写下的真理没有错", en: "The truth given for salvation is without error" }
       - left: { zh: "富勒神学院", en: "Fuller Seminary" }
@@ -67,7 +67,7 @@ sources:
   - label: { zh: "《芝加哥圣经无误声明》（Carolina University）", en: "The Chicago Statement on Biblical Inerrancy (Carolina University)" }
     url: "https://divinity.carolinau.edu/chicago-statement-biblical-inerrancy"
     kind: primary
-    supports: { zh: "第 10 条：默示严格来说只指原稿；第 13 条：约数、按主题编排等不算错误", en: "Article 10: inspiration, strictly speaking, applies only to the original text; article 13: round numbers, arrangement by topic and the like do not count as errors" }
+    supports: { zh: "第 10 条：默示严格来说只指原稿；第 12 条：圣经全部无误，讲到历史和科学也是这样；第 13 条：约数、按主题编排等不算错误", en: "Article 10: inspiration, strictly speaking, applies only to the original text; article 12: Scripture is inerrant in its entirety, on history and science too; article 13: round numbers, arrangement by topic and the like do not count as errors" }
   - label: { zh: "《启示宪章》第 11 节（梵二会议，梵蒂冈）", en: "Dei Verbum, section 11 (Second Vatican Council, Vatican)" }
     url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
     kind: primary
@@ -83,8 +83,8 @@ sources:
 两句话说法不同，不一定是矛盾。两件事不可能同时是真的，才叫矛盾。<br>
 Two statements that differ are not always a contradiction. A contradiction is when two things cannot both be true.
 
-圣经里有一处，两节连在一起，说法刚好相反。一节说：“不要照愚昧人的愚妄话回答他，恐怕你与他一样”（箴 26:4）。下一节说：“要照愚昧人的愚妄话回答他，免得他自以为有智慧”（箴 26:5）。编书的人把它们排在一起，读的人一眼就能看见。<br>
-In one place in the Bible two verses stand side by side and say opposite things. One says, “Don’t answer a fool according to his folly, lest you also be like him” (Proverbs 26:4). The next says, “Answer a fool according to his folly, lest he be wise in his own eyes” (Proverbs 26:5). Whoever compiled the book put them together, where any reader can see them.
+圣经里有一处，两节连在一起，说法刚好相反。一节说：“不要照愚昧人的愚妄话回答他，恐怕你与他一样”（箴 26:4）。下一节说：“要照愚昧人的愚妄话回答他，免得他自以为有智慧”（箴 26:5）。<br>
+In one place in the Bible two verses stand side by side and say opposite things. One says, “Don’t answer a fool according to his folly, lest you also be like him” (Proverbs 26:4). The next says, “Answer a fool according to his folly, lest he be wise in his own eyes” (Proverbs 26:5).
 
 ## 一个人，还是两个人 | One man or two
 
@@ -99,24 +99,24 @@ The number is easy to explain: Mark tells of one man, and does not say that ther
 列王纪下说，亚哈谢登基作犹大王的时候二十二岁（王下 8:26）。历代志下说他四十二岁（代下 22:2）。两个数字不可能都对。<br>
 2 Kings says that Ahaziah was twenty-two when he became king of Judah (2 Kings 8:26). 2 Chronicles says that he was forty-two (2 Chronicles 22:2). The two numbers cannot both be right.
 
-古时候没有印刷，书都靠人手抄写。有些学者认为，历代志这里的数字是抄错了。一种古代的叙利亚文译本，在这一处写的是二十二岁。<br>
-In ancient times there was no printing, and books were copied by hand. Some scholars think that the number in Chronicles was miscopied. An ancient Syriac translation has twenty-two at this place.
+有些学者认为，历代志这里的数字是从前的人抄写时抄错了。一种古代的叙利亚文译本，在这一处写的是二十二岁。<br>
+Some scholars think that someone who copied Chronicles by hand long ago wrote the wrong number here. An ancient Syriac translation has twenty-two at this place.
 
 ## 谁买了那块田 | Who bought the field?
 
 犹大是耶稣的门徒，他为了钱出卖了耶稣。马太福音说，他把钱退给祭司长，祭司长用这钱买了一块田（太 27:3-7）。使徒行传说，买田的是犹大（徒 1:18）。两处讲他怎样死，也讲得不一样。<br>
 Judas was a disciple of Jesus who betrayed him for money. The Gospel of Matthew says that he gave the money back, and that the chief priests bought a field with it (Matthew 27:3-7). The book of Acts says that Judas got the field himself (Acts 1:18). The two also tell his death differently.
 
-有人解释说，用的是犹大的钱，所以可以说田是他得来的。经文自己没有这样说。有的读者接受这个解释，有的读者认为两处就是对不上。<br>
-Some explain that the money was his, so the field can be called his. The text itself does not say so. Some readers accept this explanation, and others think that the two accounts simply do not fit.
+两处都说，买田用的是犹大出卖耶稣得来的钱。有人解释说，所以可以说田是他得来的。经文自己没有这样解释。有的读者接受这个解释，有的读者认为两处就是对不上。<br>
+Both say that the field was bought with the money Judas got for betraying Jesus. Some explain that this is why the field can be called his. The text itself does not give this explanation. Some readers accept this explanation, and others think that the two accounts simply do not fit.
 
 ## 基督徒怎样看 | How Christians see it
 
-许多福音派基督徒接受 1978 年的《芝加哥声明》。它说，严格来讲，神的默示只指最初的原稿，后来的抄本可以有错。可是原稿今天已经没有了，这个说法没有办法直接检验。<br>
-Many evangelical Christians accept the Chicago Statement of 1978. It says that, strictly speaking, God's inspiration applies to the original text, so later copies may contain mistakes. But the originals no longer exist, so this claim cannot be tested directly.
+许多福音派基督徒接受 1978 年的《芝加哥声明》。它说，圣经全部没有错误，讲到历史和科学也是这样；严格来讲，这指的是最初的原稿，后来的抄本可以有错。可是原稿今天已经没有了，没有办法直接检验。<br>
+Many evangelical Christians accept the Chicago Statement of 1978. It says that the whole Bible is without error, in what it says about history and science too; strictly speaking this is true of the original text, and later copies may contain mistakes. But the originals no longer exist, so this cannot be tested directly.
 
-天主教会说，神为了人的救恩要写下来的真理，圣经教导得没有错误。富勒神学院是一所福音派的学校，它说，把重点放在年代和数字上，会误导人。<br>
-The Catholic Church says that the Bible teaches without error the truth that God wanted written down for our salvation. Fuller Seminary, an evangelical school, says that it is misleading to put the weight on dates and numbers.
+天主教会说，神为了人的救恩要写下来的真理，圣经教导得没有错误。福音派的富勒神学院说，如果把重点放在年代和数字上，“无误”这个词就会误导人。<br>
+The Catholic Church says that the Bible teaches without error the truth that God wanted written down for our salvation. The evangelical Fuller Seminary says that the word “inerrancy”, being without error, is misleading when the weight is put on dates and numbers.
 
-你可以自己打开这几处，比较一下。圣经讲的神是不是真的，是另外要问的问题。<br>
-You can open these passages and compare them yourself. Whether what the Bible says about God is true is a further question to ask.
+圣经讲的神是不是真的，是另外要问的问题。<br>
+Whether what the Bible says about God is true is a further question to ask.

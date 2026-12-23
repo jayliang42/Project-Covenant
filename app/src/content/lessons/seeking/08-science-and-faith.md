@@ -57,11 +57,11 @@ sources:
   - label: { zh: "宗教与科学（斯坦福哲学百科）", en: "Religion and Science (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/religion-science/"
     kind: reference
-    supports: { zh: "德雷珀和怀特的书；这个领域的大多数作者批评“冲突”的说法，少数人为它辩护；勒梅特是神父，提出了大爆炸理论；宇宙约有 138 亿年，地质学发现地球很古老；有神论的进化论者认为神通过自然律创造；有人用自然解释的成功来支持“只有自然”的看法", en: "The books of Draper and White; that most authors in the field criticize the idea of conflict while a minority defends it; Lemaître, a priest, and the big bang theory; a universe of about 13.8 billion years, and the findings of geology that the earth is old; theistic evolutionists, who hold that God creates through the laws of nature; the argument from the success of natural explanations to the view that there is only nature" }
+    supports: { zh: "德雷珀和怀特的书，以及后来的人怎样用这两本书；这个领域的大多数作者批评“冲突”的说法，少数人为它辩护；勒梅特是神父，提出了大爆炸理论；宇宙约有 138 亿年，地质学发现地球很古老；有神论的进化论者认为神通过自然律创造；有人用自然解释的成功来支持“只有自然”的看法", en: "The books of Draper and White, and how others later used them; that most authors in the field criticize the idea of conflict while a minority defends it; Lemaître, a priest, and the big bang theory; a universe of about 13.8 billion years, and the findings of geology that the earth is old; theistic evolutionists, who hold that God creates through the laws of nature; the argument from the success of natural explanations to the view that there is only nature" }
   - label: { zh: "伽利略（斯坦福哲学百科）", en: "Galileo Galilei (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/galileo/"
     kind: reference
-    supports: { zh: "1632 年的书、1633 年的判决和软禁；他用潮汐作的证明并不成立", en: "The book of 1632, the sentence of 1633 and the house arrest; that his proof from the tides does not hold" }
+    supports: { zh: "1632 年的书、1633 年的判决和软禁；他当时提出的证明（潮汐）并不成立", en: "The book of 1632, the sentence of 1633 and the house arrest; that the proof he offered then, from the tides, does not hold" }
   - label: { zh: "科学家与信仰（皮尤研究中心，2009）", en: "Scientists and Belief (Pew Research Center, 2009)" }
     url: "https://www.pewresearch.org/religion/2009/11/05/scientists-and-belief/"
     supports: { zh: "美国科学促进会会员的调查：33%、18%、41%；2006 年美国民众的调查：83%、12%；这些会员不一定代表所有科学家", en: "The survey of members of the American Association for the Advancement of Science: 33%, 18%, 41%; the 2006 survey of the American public: 83%, 12%; that these members may not represent all scientists" }
@@ -80,24 +80,24 @@ sources:
 
 ## 一个常见的印象 | A common impression
 
-有人从小听说，科学和宗教一直在打仗。十九世纪，德雷珀和怀特各写了一本书，就这样讲历史。今天研究科学和宗教的学者，大多认为这种讲法太简单；也有少数人为它辩护。<br>
-Some people have heard since childhood that science and religion have always been at war. In the nineteenth century Draper and White each wrote a book that tells the history in this way. Today most scholars who study science and religion think that this is too simple, though a minority defends it.
+有人从小听说，科学和宗教一直在打仗。十九世纪，德雷珀和怀特各写了一本书，后来常有人用这两本书这样讲历史。今天研究科学和宗教的学者，大多认为这种讲法太简单；也有少数人为它辩护。<br>
+Some people have heard since childhood that science and religion have always been at war. In the nineteenth century Draper and White each wrote a book that people have since used to tell the history in this way. Today most scholars who study science and religion think that this is too simple, though a minority defends it.
 
 ## 伽利略的事 | What happened to Galileo
 
 这种印象有它的来历。1632 年，伽利略出版了一本书，里面有许多理由支持地球绕着太阳转。第二年，教会的法庭判他有重大的异端嫌疑，叫他正式放弃自己的看法。此后他一直被软禁，到死为止。<br>
 The impression rests on something that happened. In 1632 Galileo published a book with many reasons for thinking that the earth goes round the sun. The next year a church court found him under strong suspicion of heresy and made him formally give up his view. He was kept under house arrest from then until he died.
 
-有人指出，他当时还没有可靠的证明，他用潮汐作的证明后来发现是错的。可是在地球绕着太阳转这件事上，他是对的。证据不足，也不能说明这样判他是应该的。<br>
-Some point out that he had no sure proof at the time, and that his proof from the tides was later found to be wrong. Yet he was right that the earth goes round the sun. And a lack of proof does not make the sentence just.
+他当时还没有可靠的证明，可是地球确实绕着太阳转。证据不足，也不能说明这样判他是应该的。<br>
+He had no sure proof at the time, yet the earth does go round the sun. And a lack of proof does not make the sentence just.
 
 ## 今天的科学家 | Scientists today
 
-提出“大爆炸”理论的勒梅特，是一位天文学家，也是天主教神父。这样的例子说明，一个人可以又作研究，又信神。它不能说明神存在。<br>
-Georges Lemaître, who first proposed the big bang theory, was an astronomer and also a Catholic priest. An example like this shows that a person can do research and believe in God. It does not show that God exists.
+提出“大爆炸”理论的勒梅特，是一位天文学家，也是天主教神父。这说明一个人可以又作研究，又信神。它不能说明神存在。<br>
+Georges Lemaître, who first proposed the big bang theory, was an astronomer and also a Catholic priest. This shows that a person can do research and believe in God. It does not show that God exists.
 
-2009 年，皮尤研究中心调查了美国科学促进会的会员。33% 的人相信神，18% 相信某种更高的力量，41% 两样都不信。美国一般民众相信神的有 83%，比科学家高得多。<br>
-In 2009 the Pew Research Center surveyed members of the American Association for the Advancement of Science. 33% believed in God, 18% in some higher power, and 41% in neither. Among the American public 83% believed in God, far more than among the scientists.
+2009 年，皮尤研究中心调查了美国科学促进会的会员。33% 的人相信神，18% 相信某种更高的力量，41% 两样都不信。在 2006 年的一次调查里，美国一般民众相信神的有 83%，高得多。<br>
+In 2009 the Pew Research Center surveyed members of the American Association for the Advancement of Science. 33% believed in God, 18% in some higher power, and 41% in neither. In a 2006 survey, 83% of the American public believed in God, which is far more.
 
 ## 创世记第 1 章 | Genesis 1
 
@@ -119,5 +119,5 @@ Others say that the six days are a way of arranging the text, and are not meant 
 水壶里的水为什么开了？可以说，是火把水加热了；也可以说，是有人想喝茶。两个回答都对，它们回答的问题不同。许多基督徒这样看科学和信仰：科学研究世界怎样运作，信仰讲世界为什么存在，人应该怎样生活。<br>
 Why is the kettle boiling? You can say that the fire heated the water; you can also say that someone wanted tea. Both answers are right, and they answer different questions. Many Christians see science and faith in this way: science studies how the world works, and faith speaks of why there is a world and how people should live.
 
-反对的人说，烧水的人我们看得见，世界的背后有没有谁，正是要问的问题。有人还说，自然的解释一次又一次成功，所以很可能除了自然没有别的。水壶的比方回答不了这一点。它只说明，知道水怎样烧开，并不排除有人想喝茶。<br>
-Those who object say that we can see the person who boils the water, but whether anyone stands behind the world is just what is being asked. Some add that natural explanations have worked again and again, so there is probably nothing besides nature. The kettle does not answer that. It shows only that knowing how the water boils does not rule out that someone wanted tea.
+反对的人说，烧水的人我们看得见，世界的背后有没有谁，正是要问的问题。有人还说，自然的解释一次又一次成功，所以很可能除了自然没有别的。水壶的比方只说明，知道水怎样烧开，并不排除有人想喝茶。<br>
+Those who object say that we can see the person who boils the water, but whether anyone stands behind the world is just what is being asked. Some add that natural explanations have worked again and again, so there is probably nothing besides nature. The kettle shows only that knowing how the water boils does not rule out that someone wanted tea.

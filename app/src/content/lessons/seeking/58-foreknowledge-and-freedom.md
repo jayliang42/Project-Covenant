@@ -48,11 +48,11 @@ check:
     q: { zh: "耶稣被捕的那一夜，彼得经历了这几件事。请按先后排好。", en: "These things happened with Peter on the night of Jesus' arrest. Put them in order." }
     section: 2
     items:
-      - { zh: "彼得说自己永远不会跌倒", en: "Peter says that he will never stumble" }
       - { zh: "耶稣说彼得会三次不认他", en: "Jesus says that Peter will deny him three times" }
+      - { zh: "彼得说就是死也不会不认耶稣", en: "Peter says that he would die rather than deny Jesus" }
       - { zh: "彼得发誓说不认得耶稣", en: "Peter swears that he does not know Jesus" }
       - { zh: "彼得想起耶稣的话，就哭了", en: "Peter remembers what Jesus said and weeps" }
-    explain: { zh: "彼得先夸口（太 26:33），耶稣才说他会三次不认自己（太 26:34）。后来彼得发誓说不认得，鸡叫了，他就出去痛哭（太 26:74-75）。", en: "Peter first makes his boast (Matthew 26:33), and then Jesus says that he will deny him three times (Matthew 26:34). Later Peter swears that he does not know him, the rooster crows, and he goes out and weeps (Matthew 26:74-75)." }
+    explain: { zh: "耶稣说了以后（太 26:34），彼得回答，就是必须同死，他也不会不认耶稣（太 26:35）。后来彼得发誓说不认得他，鸡叫了，彼得就出去痛哭（太 26:74-75）。", en: "After Jesus says this (Matthew 26:34), Peter answers that he will not deny him even if he must die with him (Matthew 26:35). Later Peter swears that he does not know him, the rooster crows, and he goes out and weeps (Matthew 26:74-75)." }
   - q: { zh: "奥古斯丁说，神预先知道一个人会犯罪，这个人并不因此才犯罪。下面哪个比方最接近他的意思？", en: "Augustine said that a person does not sin because God foreknew it. Which comparison is closest to what he meant?" }
     section: 3
     options:
@@ -81,11 +81,11 @@ Suppose that God already knew yesterday that you will drink tea tomorrow morning
 
 ## 圣经里的两种话 | Two kinds of statement in the Bible
 
-在以赛亚书里，神说自己从起初就讲明末后的事（赛 46:10）。摩西又对以色列人说：“所以你要拣选生命”（申 30:19）。一处说神知道将来，一处说人要选择。<br>
-In the book of Isaiah God says that he declares the end from the beginning (Isaiah 46:10). And Moses says to the people of Israel, “Therefore choose life” (Deuteronomy 30:19). The one says that God knows the future, and the other that people are to choose.
+在以赛亚书里，神说自己从起初就讲明末后的事（赛 46:10）。摩西又对以色列人说：“所以你要拣选生命”（申 30:19）。<br>
+In the book of Isaiah God says that he declares the end from the beginning (Isaiah 46:10). And Moses says to the people of Israel, “Therefore choose life” (Deuteronomy 30:19).
 
-彼得的故事里两样都有。耶稣被捕以前，彼得说自己永远不会跌倒。耶稣说，彼得在鸡叫以先会三次不认他。事情后来照着耶稣的话发生了，彼得就出去痛哭（太 26:33-35，26:69-75）。耶稣早就知道，彼得还是为自己做的事难过。圣经没有解释这两样怎样合在一起。<br>
-Both are found in the story of Peter. Before Jesus was arrested, Peter said that he would never stumble. Jesus said that Peter would deny him three times before the rooster crowed. It then happened as Jesus had said, and Peter went out and wept (Matthew 26:33-35, 26:69-75). Jesus had known it beforehand, and Peter still grieved over what he himself had done. The Bible does not explain how the two fit together.
+彼得的故事里，预知和选择都有。耶稣被捕以前，耶稣说，彼得在鸡叫以先会三次不认他。事情后来照着耶稣的话发生了，彼得就出去痛哭（太 26:34，26:69-75）。耶稣早就知道，彼得还是为自己做的事难过。<br>
+The story of Peter has both, foreknowledge and choice. Before Jesus was arrested, Jesus said that Peter would deny him three times before the rooster crowed. It then happened as Jesus had said, and Peter went out and wept (Matthew 26:34, 26:69-75). Jesus had known it beforehand, and Peter still grieved over what he himself had done.
 
 ## 知道，不等于叫人去做 | To know is not to cause
 
@@ -97,11 +97,11 @@ The sixth-century philosopher Boethius said that God is not in time. For God the
 
 ## 另外两种回答 | Two other answers
 
-有些基督徒，例如许多改革宗的信徒，认为神定了一切要发生的事，人仍然照自己的意思行事，所以要负责任。他们的《威斯敏斯特信条》也说，罪是从人来的，神不是罪的作者。反对的人问，如果一切都定了，怎么能说神和恶没有关系？<br>
-Some Christians, for example many in the Reformed churches, hold that God has ordained all that happens, and that people still act by their own will and so are responsible. Their Westminster Confession also says that sin comes from people, and that God is not its author. Those who object ask: if everything is ordained, how can God have no part in evil?
+有些基督徒，例如许多改革宗的信徒，认为神定了一切要发生的事，人仍然照自己的意思行事，所以要负责任。他们的《威斯敏斯特信条》也说，罪是从人来的，神不是罪的作者。反对的人问，如果一切都是神定的，怎么能说他不是罪的作者？<br>
+Some Christians, for example many in the Reformed churches, hold that God has ordained all that happens, and that people still act by their own will and so are responsible. Their Westminster Confession also says that sin comes from people, and that God is not its author. Those who object ask: if God ordained everything, how can he not be the author of sin?
 
-另一些基督徒称为“开放神论者”。他们说，神知道一切可以知道的事，可是人还没有作的选择没有定下来，现在还不能知道。反对的人说，这和以赛亚书里的话不合，也不能保证神的应许都会成就。<br>
-Other Christians are called “open theists”. They say that God knows everything that can be known, but that choices people have not yet made are not settled and cannot be known now. Those who object say that this does not fit the words in Isaiah, and that it cannot guarantee that God's promises will all come about.
+另一些基督徒称为“开放神论者”。他们说，神知道一切可以知道的事，可是人还没有作的选择没有定下来，现在还不能知道。反对的人说，这和以赛亚书里的话不合，也不能保证最后会像神所愿的那样。<br>
+Other Christians are called “open theists”. They say that God knows everything that can be known, but that choices people have not yet made are not settled and cannot be known now. Those who object say that this does not fit the words in Isaiah, and that on this view nothing guarantees that things will end as God wants.
 
 这些只是几个例子。大家都同意的回答，现在还没有。<br>
 These are only some examples. There is still no answer on which everyone agrees.
@@ -111,5 +111,5 @@ These are only some examples. There is still no answer on which everyone agrees.
 如果有人伤害了你，他不能说“神早就知道，所以这不怪我”。圣经说，人受引诱作恶，不可说是神引诱他（雅 1:13-14）。作恶的人要为自己做的事负责。<br>
 If someone has hurt you, that person cannot say, “God knew it all along, so I am not to blame.” The Bible says that when people are tempted to do evil, they must not say that God is tempting them (James 1:13-14). Those who do evil are responsible for what they do.
 
-如果你失去了什么，也不需要接受别人说的“神早就定好了”。基督徒自己对这件事也有不同的看法。<br>
+如果你失去了亲人，或者失去了别的什么，也不需要接受别人说的“神早就定好了”。基督徒自己对这件事也有不同的看法。<br>
 And if you have lost someone or something, you do not have to accept it when others say, “God had it all planned.” Christians themselves do not agree about this.

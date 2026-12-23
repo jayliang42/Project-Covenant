@@ -29,7 +29,7 @@ check:
       - { zh: "神也是借着别的造出来的", en: "God too was made through another" }
       - { zh: "凡被造的，都是借着他造的", en: "Whatever was made was made through him" }
     answer: 2
-    explain: { zh: "约翰福音 1:3 讲的是“凡被造的”，说这一切都是借着道造的；第 1 节说，道就是神。它没有说凡存在的都是造出来的。", en: "John 1:3 speaks of whatever “has been made”, and says that all of it was made through the Word; verse 1 says that the Word was God. It does not say that whatever exists was made." }
+    explain: { zh: "约翰福音 1:3 先说“万物是借着他造的”，接着说明这是指“凡被造的”。第 1 节说，道就是神。这里没有说神也是造出来的。", en: "John 1:3 first says, “All things were made through him,” and then speaks of what “has been made”. Verse 1 says that the Word was God. Nothing here says that God was made." }
   - q: { zh: "有神论者说，需要解释的，是那些本来可以不存在的东西。按这个说法，下面哪一样不需要别的来源？", en: "Believers in God say that what needs explaining is whatever might not have existed. By this view, which of these needs no other source?" }
     section: 3
     options:
@@ -76,8 +76,8 @@ In the book of Isaiah God says, “Before me there was no God formed” (Isaiah 
 
 ## 有神论者怎样想 | How believers in God reason
 
-许多相信有神的哲学家说，他们没有说过“每一样东西都要有来源”。他们说的是，本来可以不存在的东西，才需要一个来源。树是这样，地球也是这样。这样的东西再多，也要有一个必然存在的来源。如果神就是这个来源，那么问他是谁造的，就不合适了。<br>
-Many philosophers who believe in God say that they never claimed that everything needs a source. Their claim is that a thing needs a source if it might not have existed. A tree is like this, and so is the earth. However many such things there are, there must be a source that exists necessarily. If God is this source, then it does not fit to ask who made him.
+许多相信有神的哲学家说，他们没有说过“每一样东西都要有来源”。他们说的是，本来可以不存在的东西，才需要一个来源。树是这样，地球也是这样。他们认为，这样的东西再多，也要有一个必然存在的来源。如果神就是这个来源，那么问他是谁造的，就不合适了。<br>
+Many philosophers who believe in God say that they never claimed that everything needs a source. Their claim is that a thing needs a source if it might not have existed. A tree is like this, and so is the earth. However many such things there are, they say, there must be a source that exists necessarily. If God is this source, then it does not fit to ask who made him.
 
 ## 反对的人怎样说 | What critics reply
 
