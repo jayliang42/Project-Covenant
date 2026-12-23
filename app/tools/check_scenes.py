@@ -6,6 +6,9 @@
 - station ids are unique; each stop has at least one verse, and every verse is in scripture-lock.json;
 - `check` has three or more options, a valid `answer` and an `explain`;
 - every `history` line has a claim in both languages and a source with a label and an https URL;
+- `dial`, the label of a slider, and `care`, a note before a hard stop, are optional and have `zh` and `en`;
+- `care` begins with 这一站 / This stop (the page turns this into 下一站 / The next stop on the card before),
+  its stop has a stop before and after it, and it asks no question;
 - every lesson under `lessons` exists and names a real stop.
 
 Exit status is 1 when a problem is found.
@@ -56,6 +59,17 @@ def check_text(where: str, t) -> list[str]:
     return out
 
 
+def check_care(at: str, s: dict, first: bool, last: bool) -> list[str]:
+    care = s["care"] if isinstance(s["care"], dict) else {}
+    out = [f"{at}.care.{lang}: must begin with “{word}”" for lang, word in (("zh", "这一站"), ("en", "This stop"))
+           if not str(care.get(lang, "")).startswith(word)]
+    if first or last:
+        out.append(f"{at}.care: the note needs a stop before it, and a stop after it to go on to")
+    if s.get("check"):
+        out.append(f"{at}: a stop with a `care` note asks no question")
+    return out
+
+
 def check_scene(slug: str, d: dict) -> list[str]:
     out = check_text(f"{slug}.title", d.get("title")) + check_text(f"{slug}.summary", d.get("summary"))
     above = d.get("above") or {}
@@ -71,6 +85,11 @@ def check_scene(slug: str, d: dict) -> list[str]:
             out += check_text(f"{at}.{k}", s.get(k))
         if "place" in s:
             out += check_text(f"{at}.place", s["place"])
+        for k in ("dial", "care"):
+            if k in s:
+                out += check_text(f"{at}.{k}", s[k])
+        if "care" in s:
+            out += check_care(at, s, first=s is stations[0], last=s is stations[-1])
         if not s.get("verses"):
             out.append(f"{at}: needs a verse")
         for ref in s.get("verses") or []:

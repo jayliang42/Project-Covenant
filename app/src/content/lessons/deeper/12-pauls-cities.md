@@ -57,6 +57,9 @@ sources:
     url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0132%3Alife%3Dcl.%3Achapter%3D25"
     kind: primary
     supports: { zh: "革老丢因犹太人在 Chrestus 煽动下不断滋事，把他们赶出罗马", en: "Claudius expelled the Jews from Rome for disturbances “at the instigation of one Chrestus”" }
+  - label: { zh: "腓立比（希腊文化部，埃格纳提亚大道）", en: "Philippi (Greek Ministry of Culture, Via Egnatia)" }
+    url: "https://culturalegnatia.culture.gov.gr/en/route-stops/philippoi/"
+    supports: { zh: "主前 42 年的大战以后，安东尼把腓立比改成罗马殖民城，让许多罗马移民和退伍军人住进来", en: "After the battle of 42 BC Mark Antony made Philippi a Roman colony and settled many Roman colonists and veterans there" }
   - label: { zh: "迦流铭文（Holy Land Photos）", en: "Gallio Inscription (Holy Land Photos)" }
     url: "https://holylandphotos.org/photos/GCTCDLAR14"
   - label: { zh: "地方官（politarch，维基百科）", en: "Politarch (Wikipedia)" }
@@ -72,8 +75,8 @@ Paul's journeys mostly followed Roman roads and sea routes from one city to the 
 
 ## 几座城市 | Some of the cities
 
-**腓立比**：路加说它是“马其顿这一方的头一个城，也是罗马的驻防城”（徒 16:12）。“驻防城”是罗马的殖民地，住着很多退伍军人，居民以拥有罗马公民身份为荣。保罗在这里说出自己是罗马人（徒 16:37）。后来他写信给腓立比教会说：“我们却是天上的国民”（腓 3:20）。<br>
-**Philippi**: Luke calls it “a city of Macedonia, the foremost of the district, a Roman colony” (Acts 16:12). As a Roman colony it had many retired soldiers, and its people were proud of their Roman citizenship. Paul revealed here that he was a Roman citizen (Acts 16:37). Later he wrote to the church at Philippi, “Our citizenship is in heaven” (Philippians 3:20).
+**腓立比**：路加说它是“马其顿这一方的头一个城，也是罗马的驻防城”（徒 16:12）。“驻防城”是罗马的殖民地。保罗来以前大约九十年，许多退伍军人迁到这里。控告保罗的人说，他传的规矩是他们罗马人不可接受的（徒 16:21）。保罗在这里说出自己是罗马人（徒 16:37）。后来他写信给腓立比教会说：“我们却是天上的国民”（腓 3:20）。<br>
+**Philippi**: Luke calls it “a city of Macedonia, the foremost of the district, a Roman colony” (Acts 16:12). Many retired soldiers had been settled there about ninety years before Paul came. The men who accused Paul said that he taught customs which they, being Romans, could not accept (Acts 16:21). Paul revealed here that he was a Roman citizen (Acts 16:37). Later he wrote to the church at Philippi, “Our citizenship is in heaven” (Philippians 3:20).
 
 **帖撒罗尼迦**：马其顿的大城。保罗在这里传道以后，反对的人把耶孙和几个弟兄“拉到地方官那里”（徒 17:6）。“地方官”的希腊文是 *politarchēs*，指马其顿城市里的一种官员。帖撒罗尼迦原来的瓦尔达尔城门上有一块 2 世纪的铭文用了这个称呼；城门在 1876 年被拆，铭文现存大英博物馆。按当地铭文，帖撒罗尼迦在奥古斯都时期有五位这样的官员。<br>
 **Thessalonica**: a major city of Macedonia. After Paul preached there, opponents “dragged Jason and certain brothers before the rulers of the city” (Acts 17:6). The Greek word for these rulers is *politarchēs*, a kind of official in Macedonian cities. A second-century inscription on the city's old Vardar Gate uses this title; the gate was demolished in 1876, and the inscription is now in the British Museum. According to local inscriptions, Thessalonica had five such officials in the time of Augustus.
