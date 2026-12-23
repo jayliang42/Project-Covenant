@@ -7,7 +7,7 @@ summary:
   en: "Rahab, a prostitute in Jericho, hides Israel's spies and her household is spared; later her name appears in Jesus' genealogy. How God welcomes an unexpected person."
 unit: story-land
 order: 2
-minutes: 6
+minutes: 5
 status: published
 review: checked
 art: jericho-walls
@@ -62,58 +62,46 @@ check:
 
 ## 耶利哥城里的一个女人 | A woman in Jericho
 
-以色列人要进迦南以前，约书亚暗暗打发两个人去窥探那地和耶利哥。他们来到妓女喇合的家里，在那里住宿（书 2:1）。<br>
-Before Israel entered Canaan, Joshua secretly sent two men to look over the land and Jericho. They came to the house of a prostitute named Rahab and stayed there (Joshua 2:1).
+以色列人要进迦南以前，约书亚暗暗打发两个人去窥探那地和耶利哥。他们住在妓女喇合的家里（书 2:1）。<br>
+Before Israel entered Canaan, Joshua secretly sent two men to look over the land and Jericho. They stayed in the house of a prostitute named Rahab (Joshua 2:1).
 
-耶利哥王听说了，就打发人去叫喇合把那两个人交出来（书 2:2-3）。喇合已经把他们藏在房顶上的麻秸里（书 2:6）。<br>
-The king of Jericho heard of it and sent men to tell Rahab to hand the two over (Joshua 2:2-3). Rahab had already hidden them on her roof, under stalks of flax (Joshua 2:6).
-
-她对来的人说了假话。她说那两个人天黑时出了城，叫他们快去追（书 2:4-5）。来的人就往约旦河的渡口追去了（书 2:7）。<br>
-She lied to the king's men. She said that the two had left the city at dark, and told them to hurry after them (Joshua 2:4-5). So the men went off toward the fords of the Jordan (Joshua 2:7).
+耶利哥王打发人来，叫喇合把他们交出来（书 2:3）。喇合已经把他们藏在房顶上的麻秸里（书 2:6）。她说了假话，说那两个人天黑时出了城，叫来的人快去追（书 2:4-5）。<br>
+The king of Jericho sent men to tell Rahab to hand them over (Joshua 2:3). She had already hidden them on her roof, under stalks of flax (Joshua 2:6). She lied, saying that the two had left the city at dark, and told the men to hurry after them (Joshua 2:4-5).
 
 ## 她听见的消息 | What she had heard
 
-喇合上了房顶，对探子说，城里的人听见耶和华怎样使红海的水干了，也听见以色列人怎样毁灭了两个亚摩利王。大家都没有胆气了（书 2:10-11）。<br>
-Rahab went up to the roof and told the spies that her people had heard how Yahweh dried up the Red Sea, and how Israel had destroyed two Amorite kings. No one had any courage left (Joshua 2:10-11).
+喇合对探子说，城里的人听见耶和华怎样使红海的水干了，也听见以色列人怎样毁灭了两个亚摩利王，大家都没有胆气了（书 2:10-11）。她又说：“耶和华─你们的神本是上天下地的神”（书 2:11）。<br>
+Rahab told the spies that her people had heard how Yahweh dried up the Red Sea, and how Israel had destroyed two Amorite kings. No one had any courage left (Joshua 2:10-11). She also said, “Yahweh your God, he is God in heaven above, and on earth beneath” (Joshua 2:11).
 
-她又说：“耶和华─你们的神本是上天下地的神”（书 2:11）。以色列人还没有进城，一个迦南女人就承认了耶和华。<br>
-She also said, “Yahweh your God, he is God in heaven above, and on earth beneath” (Joshua 2:11). Israel had not yet entered the city, and a Canaanite woman already confessed Yahweh.
-
-她恩待了探子，所以求他们指着耶和华起誓，救活她的父母、兄弟和姐妹（书 2:12-13）。探子答应了，条件是她不把这件事说出去（书 2:14）。<br>
-She had been kind to the spies, so she asked them to swear by Yahweh that they would spare her parents, her brothers and her sisters (Joshua 2:12-13). The spies agreed, on the condition that she told no one about their business (Joshua 2:14).
+她求探子指着耶和华起誓，救活她的父母、兄弟和姐妹（书 2:12-13）。探子答应了，条件是她不把这件事说出去（书 2:14）。<br>
+She asked the spies to swear by Yahweh that they would spare her parents, her brothers and her sisters (Joshua 2:12-13). The spies agreed, on the condition that she told no one about their business (Joshua 2:14).
 
 ## 窗户上的记号 | The sign in the window
 
-喇合的房子在城墙边上。她用绳子把探子从窗户缒下去，叫他们先到山上躲三天（书 2:15-16）。<br>
-Rahab's house was on the city wall. She let the spies down through the window with a cord, and told them to hide on the mountain for three days (Joshua 2:15-16).
+喇合的房子在城墙边上。她用绳子把探子从窗户缒下去（书 2:15）。<br>
+Rahab's house was on the city wall. She let the spies down through the window with a cord (Joshua 2:15).
 
-探子叫她在这扇窗户上系一条朱红线绳，又叫她把父母、弟兄和父家的人都聚集在她家里（书 2:18）。<br>
-The spies told her to tie a scarlet cord in that window, and to gather her parents, her brothers and all her father's household into her house (Joshua 2:18).
-
-喇合说：“照你们的话行吧！”探子走了，她就把朱红线绳系在窗户上（书 2:21）。<br>
-Rahab said, “Let it be as you have said.” When the spies had gone, she tied the scarlet cord in the window (Joshua 2:21).
+探子叫她在这扇窗户上系一条朱红线绳，又叫她把父母、弟兄和父家的人都聚集在她家里（书 2:18）。探子走了，她就把线绳系上（书 2:21）。<br>
+The spies told her to tie a scarlet cord in that window, and to gather her parents, her brothers and all her father's household into her house (Joshua 2:18). When they had gone, she tied the cord there (Joshua 2:21).
 
 ## 绕城七天 | Seven days around the city
 
-耶和华吩咐约书亚，叫兵丁每天绕城一次，一连六天。第七天要绕七次，祭司吹角，百姓大声呼喊（书 6:3-5）。他们照着做了，城墙就塌陷了（书 6:20）。<br>
-Yahweh told Joshua to have the soldiers march around the city once a day for six days. On the seventh day they were to go around seven times, the priests were to blow the trumpets, and the people were to shout (Joshua 6:3-5). They did so, and the wall fell down (Joshua 6:20).
+耶和华吩咐以色列的兵丁每天绕城一次，一连六天。第七天绕七次，祭司吹角，百姓大声呼喊（书 6:3-5）。他们照着做了，城墙就塌陷了（书 6:20）。<br>
+Yahweh told Israel's soldiers to march around the city once a day for six days. On the seventh day they were to go around seven times, the priests were to blow the trumpets, and the people were to shout (Joshua 6:3-5). They did so, and the wall fell down (Joshua 6:20).
 
-以色列人杀了城里的人，男女老少都有（书 6:21）。许多读者觉得这段记载很难接受。“旧约里的战争和审判：神为什么下这样的命令？”一课介绍了基督徒的几种理解。<br>
-Israel killed the people of the city, men and women, young and old (Joshua 6:21). Many readers find this account hard. The lesson on the wars in the Old Testament introduces several Christian understandings.
+以色列人杀了城里的人，男女老少都有（书 6:21）。许多读者觉得这段记载很难接受。“旧约里的战争和审判：神为什么下这样的命令？”一课介绍了几种理解。<br>
+Israel killed the people of the city, men and women, young and old (Joshua 6:21). Many readers find this account hard. The lesson on the wars in the Old Testament introduces several ways to understand it.
 
-约书亚早已吩咐，喇合和她家里的人可以存活，因为她藏了使者（书 6:17）。那两个探子照着誓言，把喇合一家带了出来（书 6:22-23）。<br>
-Joshua had already said that Rahab and those in her house were to live, because she had hidden the messengers (Joshua 6:17). The two spies kept their oath and brought out Rahab and her family (Joshua 6:22-23).
+那两个探子照着誓言，把喇合一家带了出来（书 6:22-23）。<br>
+The two spies kept their oath and brought out Rahab and her family (Joshua 6:22-23).
 
 ## 住在以色列中 | Living in Israel
 
-喇合一家起初被安置在营外（书 6:23）。后来“她就住在以色列中”（书 6:25）。<br>
-At first Rahab's family was placed outside the camp (Joshua 6:23). Later the text says, “She lives in the middle of Israel” (Joshua 6:25).
+喇合一家先被安置在营外，后来“她就住在以色列中”（书 6:23-25）。马太福音把她写进耶稣的家谱，她也是大卫的祖先（太 1:5-6）。<br>
+Rahab's family was first placed outside the camp. Later the text says, “She lives in the middle of Israel” (Joshua 6:23-25). Matthew puts her in the genealogy of Jesus, and she was an ancestor of David (Matthew 1:5-6).
 
-马太福音把喇合写进耶稣的家谱。她是波阿斯的母亲，也是大卫的祖先（太 1:5-6）。希伯来书称赞她的信心（来 11:31）。雅各书用她接待使者的事说明，信心要有行动（雅 2:25-26）。<br>
-Matthew puts Rahab in the genealogy of Jesus. She was the mother of Boaz and an ancestor of David (Matthew 1:5-6). Hebrews commends her faith (Hebrews 11:31). James uses the way she received the messengers to show that faith must act (James 2:25-26).
+希伯来书称赞她的信心（来 11:31）。雅各书用她接待使者的事说明，信心要有行动（雅 2:25-26）。神接纳愿意归向他的人，不看他们的出身和过去。<br>
+Hebrews commends her faith (Hebrews 11:31). James uses the way she received the messengers to show that faith must act (James 2:25-26). God welcomes those who turn to him, whatever their background or past.
 
-喇合的故事说明，神接纳愿意归向他的人，不看他们的出身和过去。<br>
-Rahab's story shows that God welcomes those who turn to him, whatever their background or past.
-
-她对搜查的人说了假话，“说话的伦理：诚实、传闲话和舌头”一课讨论这个问题。<br>
-She lied to the men who were searching, and the lesson on the ethics of speech discusses that question.
+“说话的伦理：诚实、传闲话和舌头”一课讨论她说假话的问题。<br>
+The lesson on the ethics of speech discusses her lie.

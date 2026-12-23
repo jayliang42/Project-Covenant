@@ -1334,7 +1334,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/43-gideon-and-samson': [
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/92-guide-joshua-judges', reason: { zh: '读深一点 · 逐卷导读：约书亚记和士师记', en: "Going deeper · Book guide: Joshua and Judges" } },
-    { id: 'curious/156-jephthah', reason: { zh: '接着读 · 耶弗他：被赶出家门的勇士和一个轻率的誓言', en: "Next · Jephthah: the warrior driven from home and a rash vow" } },
+    { id: 'curious/156-jephthah', reason: { zh: '接着读 · 耶弗他：被赶出家门的勇士和他许的愿', en: "Next · Jephthah: the warrior driven from home and the vow he made" } },
   ],
   'deeper/128-angels-and-spiritual-powers': [
     { id: 'new/07-doubt-and-temptation', reason: { zh: '入门 · 有疑惑、受试探的时候', en: "First look · When doubts and temptations come" } },

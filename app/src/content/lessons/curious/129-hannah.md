@@ -7,7 +7,7 @@ summary:
   en: "Childless for years, Hannah pours out her soul to God at Shiloh, later bears Samuel and gives him to the Lord. A story about praying in anguish."
 unit: story-land
 order: 9
-minutes: 6
+minutes: 5
 status: published
 review: checked
 art: incense-rising
@@ -60,53 +60,41 @@ check:
 
 ## 年年的愁苦 | Sorrow year after year
 
-以利加拿有两个妻子，哈拿和毘尼拿。毘尼拿有儿女，哈拿没有（撒上 1:2）。旧约记载了这样的一夫多妻，也写出它带来的痛苦。“旧约里的一夫多妻：圣经赞成吗？”一课讨论了这个问题。<br>
-Elkanah had two wives, Hannah and Peninnah. Peninnah had children, but Hannah had none (1 Samuel 1:2). The Old Testament records polygamy like this and shows the pain it brought. The lesson on polygamy in the Old Testament discusses this question.
+以利加拿有两个妻子。毘尼拿有儿女，哈拿没有（撒上 1:2）。“旧约里的一夫多妻：圣经赞成吗？”一课讨论一夫多妻的问题。<br>
+Elkanah had two wives. Peninnah had children, but Hannah had none (1 Samuel 1:2). The lesson on polygamy in the Old Testament discusses such marriages.
 
-他们每年上示罗献祭。以利加拿给哈拿双分，因为他爱她（撒上 1:3-5）。<br>
-Every year they went up to Shiloh to sacrifice. Elkanah gave Hannah a double portion, because he loved her (1 Samuel 1:3-5).
+他们每年上示罗献祭，以利加拿给哈拿双分，因为他爱她（撒上 1:3-5）。毘尼拿见哈拿没有孩子，就故意激动她，年年都这样。哈拿就哭，不吃饭（撒上 1:6-7）。<br>
+Every year they went up to Shiloh to sacrifice, and Elkanah gave Hannah a double portion, because he loved her (1 Samuel 1:3-5). Because Hannah had no children, Peninnah provoked her on purpose, year after year. Hannah wept and did not eat (1 Samuel 1:6-7).
 
-毘尼拿见哈拿没有孩子，就故意激动她，年年都这样。哈拿就哭，吃不下饭（撒上 1:6-7）。<br>
-Because Hannah had no children, Peninnah provoked her on purpose, year after year. Hannah wept and did not eat (1 Samuel 1:6-7).
-
-丈夫问她：“有我不比十个儿子还好吗？”（撒上 1:8）。他爱她，却不太明白她的痛。<br>
-Her husband asked, “Am I not better to you than ten sons?” (1 Samuel 1:8). He loved her, but did not fully understand her pain.
+丈夫问她：“有我不比十个儿子还好吗？”（撒上 1:8）。<br>
+Her husband asked, “Am I not better to you than ten sons?” (1 Samuel 1:8).
 
 ## 倾心吐意 | Pouring out her soul
 
-有一次在示罗，他们吃喝完了，哈拿站起来。她“心里愁苦，就痛痛哭泣，祈祷耶和华”（撒上 1:9-10）。<br>
-Once at Shiloh, when the meal was over, Hannah rose. She “was in bitterness of soul, and prayed to Yahweh, weeping bitterly” (1 Samuel 1:9-10).
+有一次在示罗，哈拿“心里愁苦，就痛痛哭泣，祈祷耶和华”（撒上 1:10）。她许愿说，神若赐她一个儿子，她就把他终身归给耶和华（撒上 1:11）。<br>
+Once at Shiloh, Hannah “was in bitterness of soul, and prayed to Yahweh, weeping bitterly” (1 Samuel 1:10). She vowed that if God gave her a son, she would give him to Yahweh all the days of his life (1 Samuel 1:11).
 
-她许愿说，神若赐她一个儿子，她就把他终身归给耶和华，不用剃头刀剃他的头（撒上 1:11）。<br>
-She vowed that if God gave her a son, she would give him to Yahweh all the days of his life, and no razor would touch his head (1 Samuel 1:11).
-
-她在心里祷告，只动嘴唇，不出声音。祭司以利坐在殿的门旁，看着她的嘴（撒上 1:9、12-13）。<br>
-She prayed in her heart. Her lips moved, but there was no sound. The priest Eli sat by the doorpost of the temple and watched her mouth (1 Samuel 1:9, 12-13).
+她在心里祷告，只动嘴唇，不出声音。祭司以利看着她的嘴（撒上 1:12-13）。<br>
+She prayed in her heart. Her lips moved, but there was no sound. The priest Eli watched her mouth (1 Samuel 1:12-13).
 
 ## 求来的孩子 | The child she asked for
 
-以利以为她喝醉了，就责备她。哈拿平静地说明：“我是心里愁苦的妇人，清酒浓酒都没有喝，但在耶和华面前倾心吐意”（撒上 1:15）。<br>
-Eli thought she was drunk and rebuked her. Hannah calmly explained, “I am a woman of a sorrowful spirit. I have not been drinking wine or strong drink, but I poured out my soul before Yahweh” (1 Samuel 1:15).
+以利以为她喝醉了，就责备她。哈拿说：“我是心里愁苦的妇人，清酒浓酒都没有喝，但在耶和华面前倾心吐意”（撒上 1:15）。<br>
+Eli thought she was drunk and rebuked her. Hannah said, “I am a woman of a sorrowful spirit. I have not been drinking wine or strong drink, but I poured out my soul before Yahweh” (1 Samuel 1:15).
 
-以利就说：“愿以色列的神允准你向他所求的！”（撒上 1:17）。哈拿走去吃饭，面上再不带愁容了（撒上 1:18）。<br>
-Eli said, “may the God of Israel grant your petition that you have asked of him” (1 Samuel 1:17). Hannah went and ate, and her face was no longer sad (1 Samuel 1:18).
+以利就说：“愿以色列的神允准你向他所求的！”哈拿走去吃饭，脸上再没有愁容了（撒上 1:17-18）。<br>
+Eli said, “may the God of Israel grant your petition that you have asked of him.” Hannah went and ate, and her face was no longer sad (1 Samuel 1:17-18).
 
-他们回家以后，耶和华顾念哈拿，她就怀孕，生了一个儿子。她给他起名叫撒母耳，说：“这是我从耶和华那里求来的”（撒上 1:19-20）。<br>
-After they went home, Yahweh remembered Hannah. She conceived and bore a son, and named him Samuel, saying, “Because I have asked him of Yahweh” (1 Samuel 1:19-20).
-
-孩子断了奶，哈拿把他带到示罗，对以利说：“我将这孩子归与耶和华，使他终身归与耶和华”（撒上 1:24-28）。<br>
-When the child was weaned, Hannah brought him to Shiloh. She told Eli, “I have also given him to Yahweh. As long as he lives he is given to Yahweh” (1 Samuel 1:24-28).
+后来耶和华顾念她，她怀孕生了一个儿子，起名叫撒母耳（撒上 1:19-20）。孩子断了奶，她把他带到示罗，将他终身归给耶和华（撒上 1:24-28）。<br>
+Later Yahweh remembered her. She conceived and bore a son, and named him Samuel (1 Samuel 1:19-20). When he was weaned, she brought him to Shiloh and gave him to Yahweh for life (1 Samuel 1:24-28).
 
 ## 哈拿的歌 | Hannah's song
 
-哈拿祷告说：“我的心因耶和华快乐”（撒上 2:1）。她说到神怎样翻转人的处境：“他从灰尘里抬举贫寒人”（撒上 2:8）。<br>
-Hannah prayed, “My heart exults in Yahweh!” (1 Samuel 2:1). She spoke of how God reverses people's circumstances: “He raises up the poor out of the dust” (1 Samuel 2:8).
+哈拿祷告说：“我的心因耶和华快乐”（撒上 2:1）。她说到神怎样翻转人的处境：“他从灰尘里抬举贫寒人”（撒上 2:8）。最后她说，神要“将力量赐与所立的王”（撒上 2:10）。<br>
+Hannah prayed, “My heart exults in Yahweh!” (1 Samuel 2:1). She spoke of how God reverses people's circumstances: “He raises up the poor out of the dust” (1 Samuel 2:8). At the end she says that God “will give strength to his king” (1 Samuel 2:10).
 
-许多世纪以后，马利亚怀着耶稣的时候，说了相似的话：“我心尊主为大”，神“叫卑贱的升高”（路 1:46-52）。<br>
-Many centuries later, when Mary was carrying Jesus, she said something similar: “My soul magnifies the Lord,” and God “has exalted the lowly” (Luke 1:46-52).
-
-哈拿最后说，神要“将力量赐与所立的王，高举受膏者的角”（撒上 2:10）。<br>
-At the end Hannah says that God “will give strength to his king, and exalt the horn of his anointed” (1 Samuel 2:10).
+许多世纪以后，马利亚怀着耶稣的时候，也说神“叫卑贱的升高”（路 1:52）。<br>
+Many centuries later, when Mary was carrying Jesus, she too said that God “has exalted the lowly” (Luke 1:52).
 
 ## 一个提醒 | A gentle note
 
@@ -116,5 +104,5 @@ Hannah's story has comforted many who long for a child. Yet Scripture does not p
 如果你正为不孕、流产或失去孩子而难过，这份痛苦是真实的。你可以像哈拿一样，在神面前倾心吐意，也可以向信任的人、医生或辅导者寻求帮助。不能生育，不表示神不爱你，也不表示你的信心不够。<br>
 If you are grieving infertility, miscarriage, or the loss of a child, the pain is real. You can pour out your soul before God as Hannah did, and you can also seek help from people you trust, from doctors, or from counsellors. Being unable to have children does not mean that God does not love you or that your faith is lacking.
 
-“以利：教导撒母耳听神声音的老祭司”一课接着讲撒母耳在殿里长大，“祷告好像没有回应的时候”一课讲还没有得到答案的祷告。<br>
-The lesson on Eli tells how Samuel grew up in the house of the Lord, and the lesson on prayer that seems unanswered discusses prayers that have not yet been answered.
+“祷告好像没有回应的时候”一课讲还没有得到答案的祷告。<br>
+The lesson on prayer that seems unanswered discusses prayers that have not yet been answered.

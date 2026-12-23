@@ -7,7 +7,7 @@ summary:
   en: "Achan secretly takes forbidden plunder, and Israel is defeated at Ai. How hidden sin harms a community, and how God later promised hope in the Valley of Achor."
 unit: story-land
 order: 3
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: jericho-walls
@@ -57,68 +57,49 @@ sources:
 
 ## 当灭的物 | The devoted things
 
-耶利哥城倒塌以前，约书亚说，城和城里所有的都要在耶和华面前毁灭（书 6:17）。百姓不可拿这些“当灭的物”，免得连累全营（书 6:18）。金银和铜铁的器皿要归给耶和华（书 6:19）。<br>
-Before Jericho fell, Joshua said that the city and all in it were devoted to Yahweh, to be destroyed (Joshua 6:17). The people were not to take any of these “devoted things,” or they would bring trouble on the whole camp (Joshua 6:18). The silver and gold, and the vessels of bronze and iron, were to go to Yahweh (Joshua 6:19).
+耶利哥城倒塌以前，约书亚说，城里所有的都要在耶和华面前毁灭，金银和铜铁的器皿要归给耶和华（书 6:17-19）。百姓不可拿这些“当灭的物”，免得连累全营（书 6:18）。<br>
+Before Jericho fell, Joshua said that all in the city was devoted to Yahweh, to be destroyed, and that the silver and gold and the vessels of bronze and iron were to go to Yahweh (Joshua 6:17-19). The people were not to take any of these “devoted things,” or they would bring trouble on the whole camp (Joshua 6:18).
 
-犹大支派的亚干却拿了当灭的物，耶和华就向以色列人发怒（书 7:1）。拿东西的是一个人，经文却说“以色列人”犯了罪。<br>
+犹大支派的亚干却拿了，耶和华就向以色列人发怒（书 7:1）。拿东西的是一个人，经文却说“以色列人”犯了罪。<br>
 Yet Achan, of the tribe of Judah, took some of them, and Yahweh's anger burned against Israel (Joshua 7:1). One man took the things, but the text says that “the children of Israel” had sinned.
-
-“喇合：窗户上的朱红线绳”一课讲了耶利哥城的故事。<br>
-The lesson on Rahab tells the story of Jericho.
 
 ## 在艾城败退 | Defeat at Ai
 
-艾城的人少，探子说，去两三千人就够了（书 7:3）。约有三千人上去，却在艾城人面前逃跑，约三十六人被杀（书 7:4-5）。<br>
-Few people lived in Ai, and the spies said that two or three thousand men would be enough (Joshua 7:3). About three thousand went up, but they fled before the men of Ai, and about thirty-six were killed (Joshua 7:4-5).
+探子说艾城的人少，去两三千人就够了（书 7:3）。约三千人上去，却从艾城人面前逃跑，约三十六人被杀（书 7:4-5）。约书亚俯伏在约柜前，问神为什么使他们灭亡（书 7:6-7）。<br>
+The spies said that few people lived in Ai, and that two or three thousand men would be enough (Joshua 7:3). About three thousand went up, but they fled before the men of Ai, and about thirty-six were killed (Joshua 7:4-5). Joshua lay face down before the ark and asked God why he was letting them perish (Joshua 7:6-7).
 
-约书亚撕裂衣服，在约柜前俯伏到晚上（书 7:6）。他问神，为什么领百姓过了约旦河，又使他们灭亡（书 7:7）。<br>
-Joshua tore his clothes and lay face down before the ark until evening (Joshua 7:6). He asked God why he had brought the people over the Jordan only to let them perish (Joshua 7:7).
-
-神说，以色列人犯了罪，有人拿了当灭的物，又藏在自己的家具里，所以他们在仇敌面前站立不住（书 7:11-12）。第二天早晨，百姓要按支派、宗族、家室和人丁近前来（书 7:14）。<br>
-God said that Israel had sinned. Devoted things had been taken and hidden among their own belongings, and that was why they could not stand before their enemies (Joshua 7:11-12). The next morning the people were to come near by tribe, by family, by household, and then man by man (Joshua 7:14).
+神说，当灭的物被人拿去藏了起来，所以以色列人在仇敌面前站立不住（书 7:11-12）。第二天早晨，百姓要按支派、宗族、家室和人丁近前来（书 7:14）。<br>
+God said that devoted things had been taken and hidden, and that was why Israel could not stand before its enemies (Joshua 7:11-12). The next morning the people were to come near by tribe, by family, by household, and then man by man (Joshua 7:14).
 
 ## 亚干说出来 | Achan tells what he did
 
-第二天早晨，犹大支派先被取出来，最后取出了亚干（书 7:16-18）。约书亚对他说：“我儿，我劝你将荣耀归给耶和华─以色列的神，在他面前认罪”（书 7:19）。<br>
-The next morning the tribe of Judah was picked out first, and in the end Achan (Joshua 7:16-18). Joshua said to him, “My son, please give glory to Yahweh, the God of Israel, and make confession to him” (Joshua 7:19).
+第二天，犹大支派先被取出来，最后取出了亚干（书 7:16-18）。约书亚劝他在神面前认罪（书 7:19）。<br>
+The next day the tribe of Judah was picked out first, and in the end Achan (Joshua 7:16-18). Joshua urged him to confess before God (Joshua 7:19).
 
-亚干说，他在夺来的财物里看见一件美好的衣服、二百舍客勒银子和一条金子，就贪爱这些东西，拿去藏在帐棚内的地里（书 7:21）。约书亚打发人去看，东西果然在那里（书 7:22）。<br>
-Achan said that among the plunder he saw a beautiful robe, two hundred shekels of silver and a wedge of gold. He coveted them, took them, and hid them in the ground inside his tent (Joshua 7:21). Joshua sent men to look, and there they were (Joshua 7:22).
+亚干说，他在夺来的财物里看见一件美好的衣服和一些金银，就贪爱这些东西，拿去藏在帐棚内的地里（书 7:21）。东西果然在那里（书 7:22）。<br>
+Achan said that among the plunder he saw a beautiful robe and some silver and gold. He coveted them, took them, and hid them in the ground inside his tent (Joshua 7:21). There they were (Joshua 7:22).
 
-亚干看见，贪爱，拿去，又藏起来。创世记里的夏娃也是先看见果子，觉得可喜爱，就摘下来吃了（创 3:6）。<br>
-Achan saw, coveted, took, and then hid. In Genesis, Eve too saw the fruit, desired it, and took it (Genesis 3:6).
+创世记里的夏娃也是先看见果子，觉得可喜爱，就摘下来吃了（创 3:6）。<br>
+In Genesis, Eve too saw the fruit, desired it, and took it (Genesis 3:6).
 
 ## 沉重的结局 | A grim ending
 
-以色列人把亚干、他拿的东西、他的儿女和牲畜都带到亚割谷（书 7:24）。他们用石头打死他，“又用火焚烧他所有的”（书 7:25）。和合本在这里加了小注，说“他所有的”原文是“他们”。<br>
-Israel brought Achan, the things he had taken, his sons and daughters, and his animals to the valley of Achor (Joshua 7:24). They stoned him, “and they burned them with fire and stoned them with stones” (Joshua 7:25). The Chinese Union Version has “all that he had” here, with a note that the Hebrew says “them.”
+以色列人把亚干、他的儿女、牲畜和他所有的都带到亚割谷，用石头打死他，又用火焚烧（书 7:24-25）。绝大多数解经者认为，他的儿女也一同被处死。少数人认为，经文没有说清楚。<br>
+Israel brought Achan, his sons and daughters, his animals and all that he had to the valley of Achor, stoned him, and burned them with fire (Joshua 7:24-25). Almost all interpreters think that his children were put to death with him. A few say that the text does not make this clear.
 
-绝大多数解经者认为，他的儿女也一同被处死。少数人认为，经文没有说清楚。这个结局令许多读者不安。申命记说：“不可因子杀父，也不可因父杀子”（申 24:16）。<br>
-Almost all interpreters think that his children were put to death with him. A few say that the text does not make this clear. Many readers find this ending troubling. Deuteronomy says, “The fathers shall not be put to death for the children, neither shall the children be put to death for the fathers” (Deuteronomy 24:16).
+这个结局令许多读者不安。申命记说：“不可因子杀父，也不可因父杀子”（申 24:16）。认为儿女被处死的解经者有几种解释：家人应该知情；当时这样的刑罚包括整个家族；神吩咐焚烧犯罪的人和他所有的（书 7:15），家人也算在内。<br>
+Many readers find this ending troubling. Deuteronomy says, “The fathers shall not be put to death for the children, neither shall the children be put to death for the fathers” (Deuteronomy 24:16). Interpreters who think the children were killed explain it in several ways: the family must have known; such a penalty then took in the whole clan; or God had ordered the guilty man and all that he had to be burned (Joshua 7:15), and his family was counted in this.
 
-认为儿女被处死的解经者，也有不同的解释：<br>
-Interpreters who think the children were killed explain it in different ways:
-
-- 有人说，东西埋在帐棚里，家人不可能不知情。<br>
-  One says that the family must have known, because the goods were buried under the tent.
-- 有人说，当时这样的刑罚包括整个家族，没有直接责任的人也在内。<br>
-  Another says that this kind of penalty took in the whole clan, even those not directly responsible.
-- 有人说，神吩咐把犯罪的人和他所有的都焚烧（书 7:15），这里把家人也算在内。<br>
-  A third says that God had ordered the guilty man and all that he had to be burned (Joshua 7:15), and that his family was counted in this.
-
-“旧约里的战争和审判：神为什么下这样的命令？”一课介绍了几种看法。<br>
-The lesson on war and judgment in the Old Testament introduces several views.
+“旧约里的战争和审判：神为什么下这样的命令？”一课谈到这类问题。<br>
+The lesson on war and judgment in the Old Testament takes up questions like this.
 
 ## 连累谷变成指望的门 | From the valley of trouble to a door of hope
 
-约书亚曾对亚干说：“你为什么连累我们呢？”（书 7:25）。那地方从此名叫亚割谷，“就是连累的意思”（书 7:26）。<br>
-Joshua had said to Achan, “Why have you troubled us?” (Joshua 7:25). From then on the place was called the valley of Achor, a name that means trouble (Joshua 7:26).
+那地方从此名叫亚割谷，“就是连累的意思”（书 7:26）。<br>
+From then on the place was called the valley of Achor, a name that means trouble (Joshua 7:26).
 
-几百年后，以色列人去拜巴力，忘记了神（何 2:13）。神借先知何西阿说，他要“赐她亚割谷作为指望的门”（何 2:15）。这里的“她”指以色列。<br>
-Centuries later, Israel worshiped the Baals and forgot God (Hosea 2:13). Through the prophet Hosea God promised to give her “the valley of Achor for a door of hope” (Hosea 2:15). “Her” here means Israel.
+几百年后，以色列人忘记了神（何 2:13）。神借先知何西阿说，他要“赐她亚割谷作为指望的门”（何 2:15）。这里的“她”指以色列。<br>
+Centuries later, Israel forgot God (Hosea 2:13). Through the prophet Hosea God promised to give her “the valley of Achor for a door of hope” (Hosea 2:15). “Her” here means Israel.
 
 曾经因罪受连累的地方，神要使它成为盼望的开始。箴言说：“承认离弃罪过的，必蒙怜恤”（箴 28:13）。<br>
 The place where sin had brought trouble, God would make into a beginning of hope. Proverbs says, “whoever confesses and renounces them finds mercy” (Proverbs 28:13).
-
-“迦勒：八十五岁还说“求你将这山地给我””一课接着讲进入应许之地的故事。<br>
-The lesson on Caleb continues the story of entering the promised land.

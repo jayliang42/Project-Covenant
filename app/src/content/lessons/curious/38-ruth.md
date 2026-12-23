@@ -7,7 +7,7 @@ summary:
   en: "Ruth, a Moabite widow, follows her mother-in-law Naomi to Bethlehem, meets Boaz in his fields and becomes David's great-grandmother. A short story of loyalty and redemption."
 unit: story-land
 order: 8
-minutes: 7
+minutes: 5
 status: published
 review: checked
 art: barley-harvest
@@ -64,69 +64,54 @@ sources:
     supports: { zh: "摩押女子路得在波阿斯的田里拾麦穗，后来嫁给他，生了大卫的祖父俄备得", en: "Ruth the Moabitess gleaned in Boaz's field, married him, and bore Obed, David's grandfather" }
   - label: { zh: "路得记（维基百科）", en: "Book of Ruth (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Ruth"
-    supports: { zh: "拿俄米这个名字的意思是“令人喜悦”，玛拉的意思是“苦”", en: "The name Naomi means “pleasing” and Mara means “bitter”" }
+    supports: { zh: "玛拉这个名字的意思是“苦”", en: "The name Mara means “bitter”" }
 ---
 
 ## 饥荒和死亡 | Famine and death
 
-士师秉政的时候，国中有饥荒。伯利恒人以利米勒带着妻子拿俄米和两个儿子，到摩押地去寄居（得 1:1-2）。士师记这样形容那个年代：“以色列中没有王，各人任意而行”（士 21:25）。<br>
-In the days of the judges there was a famine in the land. Elimelech of Bethlehem went to live in Moab with his wife Naomi and their two sons (Ruth 1:1-2). The book of Judges describes that time: “there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25).
+士师的年代，国中有饥荒。伯利恒人以利米勒带着妻子拿俄米和两个儿子，到摩押地去寄居（得 1:1-2）。<br>
+In the days of the judges there was a famine in the land. Elimelech of Bethlehem went to live in Moab with his wife Naomi and their two sons (Ruth 1:1-2).
 
-以利米勒死在摩押。两个儿子娶了摩押女子俄珥巴和路得。他们在那里住了大约十年，两个儿子也死了，剩下三个寡妇（得 1:3-5）。<br>
-Elimelech died in Moab. The two sons married Moabite women, Orpah and Ruth. They lived there about ten years, and then both sons died too, leaving three widows (Ruth 1:3-5).
+以利米勒死在那里。两个儿子娶了摩押女子俄珥巴和路得。大约十年以后，两个儿子也死了（得 1:3-5）。<br>
+Elimelech died there. The two sons married Moabite women, Orpah and Ruth. After about ten years both sons died too (Ruth 1:3-5).
 
-拿俄米听说耶和华赐粮食给家乡的人，就带着两个儿媳动身回去（得 1:6-7）。路上，她劝她们各自回娘家（得 1:8）。<br>
-Naomi heard that Yahweh had given her people food, so she set out for home with her two daughters-in-law (Ruth 1:6-7). On the way she urged each of them to go back to her mother's house (Ruth 1:8).
+拿俄米听说耶和华赐粮食给家乡的人，就带着两个儿媳动身回去。路上，她劝她们各自回娘家（得 1:6-8）。<br>
+Naomi heard that Yahweh had given her people food, so she set out for home with her two daughters-in-law. On the way she urged each of them to go back to her mother's house (Ruth 1:6-8).
 
 ## “你的神就是我的神” | “Your God my God”
 
-两个儿媳都放声大哭。俄珥巴和婆婆亲嘴告别，路得却舍不得离开（得 1:14）。<br>
-Both women wept aloud. Orpah kissed her mother-in-law goodbye, but Ruth stayed with her (Ruth 1:14).
+两个儿媳都哭了。俄珥巴和婆婆亲嘴告别，路得却不肯离开（得 1:14）。她说：“你往哪里去，我也往那里去……你的国就是我的国，你的神就是我的神”（得 1:16）。<br>
+Both women wept. Orpah kissed her mother-in-law goodbye, but Ruth would not leave (Ruth 1:14). She said, “where you go, I will go ... Your people will be my people, and your God my God” (Ruth 1:16).
 
-路得说：“你往哪里去，我也往那里去；你在哪里住宿，我也在那里住宿；你的国就是我的国，你的神就是我的神”（得 1:16）。<br>
-Ruth said, “where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God” (Ruth 1:16).
-
-回到伯利恒，拿俄米对城里的妇人说，不要再叫她拿俄米，要叫她玛拉，因为全能者使她受了大苦（得 1:20）。拿俄米是“甜”的意思，玛拉是“苦”的意思。她说：“我满满地出去，耶和华使我空空地回来”（得 1:21）。圣经没有删掉她的苦话。<br>
-Back in Bethlehem, Naomi told the women to call her Mara and no longer Naomi, because the Almighty had dealt very bitterly with her (Ruth 1:20). The name Naomi means pleasing, and Mara means bitter. She said, “I went out full, and Yahweh has brought me home again empty” (Ruth 1:21). The Bible keeps her bitter words in the story.
+回到伯利恒，拿俄米要人叫她玛拉，就是“苦”的意思（得 1:20）。她说：“我满满地出去，耶和华使我空空地回来”（得 1:21）。<br>
+Back in Bethlehem, Naomi asked people to call her Mara, which means bitter (Ruth 1:20). She said, “I went out full, and Yahweh has brought me home again empty” (Ruth 1:21).
 
 ## 在田里拾麦穗 | Gleaning in the fields
 
-那时刚开始割大麦（得 1:22）。摩西的律法说，忘在田里的禾捆，“要留给寄居的与孤儿寡妇”（申 24:19）。路得是外族人，也是寡妇，就到田里去拾麦穗。<br>
-The barley harvest was just beginning (Ruth 1:22). The law of Moses said that a sheaf forgotten in the field was “for the foreigner, for the fatherless, and for the widow” (Deuteronomy 24:19). Ruth was a foreigner and a widow, so she went out to glean.
+那时刚开始割大麦（得 1:22）。摩西的律法说，忘在田里的禾捆，“要留给寄居的与孤儿寡妇”（申 24:19）。路得是外族人，也是寡妇，就去拾麦穗。她“恰巧到了”波阿斯的田里（得 2:3）。<br>
+The barley harvest was just beginning (Ruth 1:22). The law of Moses said that a sheaf forgotten in the field was “for the foreigner, for the fatherless, and for the widow” (Deuteronomy 24:19). Ruth was a foreigner and a widow, so she went out to glean. She “happened to come” to a field that belonged to Boaz (Ruth 2:3).
 
-她“恰巧到了”波阿斯的田里，波阿斯是以利米勒本族的人（得 2:3）。<br>
-She “happened to come” to a field that belonged to Boaz, who was of Elimelech's family (Ruth 2:3).
-
-波阿斯叫她留在他的田里，又吩咐仆人不可欺负她。她渴了，可以喝仆人打来的水（得 2:8-9）。<br>
-Boaz told her to stay in his field and ordered his men not to touch her. When she was thirsty, she could drink the water they had drawn (Ruth 2:8-9).
-
-路得俯伏在地，问他：“我既是外邦人，怎么蒙你的恩，这样顾恤我呢？”（得 2:10）。<br>
-Ruth bowed to the ground and asked him, “Why have I found favor in your sight, that you should take knowledge of me, since I am a foreigner?” (Ruth 2:10).
+波阿斯叫她留在他的田里，又吩咐仆人不可欺负她（得 2:8-9）。路得问他：“我既是外邦人，怎么蒙你的恩，这样顾恤我呢？”（得 2:10）。<br>
+Boaz told her to stay in his field and ordered his men not to touch her (Ruth 2:8-9). Ruth asked him, “Why have I found favor in your sight, that you should take knowledge of me, since I am a foreigner?” (Ruth 2:10).
 
 ## 至近的亲属 | The near kinsman
 
-波阿斯吩咐仆人故意多留些麦穗给路得（得 2:15-16）。拿俄米听说了，就告诉她，波阿斯“是一个至近的亲属”（得 2:20）。<br>
-Boaz told his workers to leave extra grain for Ruth on purpose (Ruth 2:15-16). When Naomi heard, she told Ruth that Boaz was “one of our near kinsmen” (Ruth 2:20).
+波阿斯吩咐仆人多留些麦穗给路得（得 2:15-16）。拿俄米说，他“是一个至近的亲属”（得 2:20）。以色列人若穷了，卖了地，至近的亲属就要把地赎回来（利 25:25）。<br>
+Boaz told his workers to leave extra grain for Ruth (Ruth 2:15-16). Naomi said that he was “one of our near kinsmen” (Ruth 2:20). If an Israelite became poor and sold land, the nearest kinsman was to buy it back (Leviticus 25:25).
 
-“至近的亲属”在希伯来文里是 go'el，也常译作“赎回人”。以色列人若穷了，卖了地，至近的亲属就要把地赎回来（利 25:25）。<br>
-“Near kinsman” translates the Hebrew go'el, often rendered “redeemer.” If an Israelite became poor and sold land, the nearest kinsman was to buy it back (Leviticus 25:25).
+路得照拿俄米的话，夜里到禾场上请波阿斯尽亲属的本分（得 3:9）。他愿意，可是还有一位更近的亲属（得 3:12-13）。<br>
+As Naomi told her, Ruth went to the threshing floor at night and asked Boaz to do a kinsman's part (Ruth 3:9). He was willing, but there was a closer relative (Ruth 3:12-13).
 
-拿俄米想给路得找一个安身的家（得 3:1）。路得照她的话，夜里到禾场上见波阿斯，说：“求你用你的衣襟遮盖我，因为你是我一个至近的亲属”（得 3:9）。<br>
-Naomi wanted to find Ruth a home where she would be secure (Ruth 3:1). As Naomi told her, Ruth went to Boaz at the threshing floor at night and said, “spread the corner of your garment over your servant; for you are a near kinsman” (Ruth 3:9).
-
-波阿斯愿意尽亲属的本分，可是还有一位更近的亲属（得 3:12-13）。波阿斯在城门口问他。他先说肯赎那块地。波阿斯说，买地也要娶路得，好叫死去的人在产业上留名。那人就说不能赎了（得 4:1-6）。<br>
-Boaz was willing to do a kinsman's part, but there was a closer relative (Ruth 3:12-13). Boaz asked him at the town gate, and at first he said that he would redeem the land. Boaz said that he must then marry Ruth too, so that the dead man's name would live on with his land. The man then said that he could not redeem it (Ruth 4:1-6).
+波阿斯在城门口问那人，他先说肯赎。波阿斯说，买地也要娶路得，好叫死去的人在产业上留名。那人就说不能赎了（得 4:1-6）。<br>
+Boaz asked that man at the town gate, and at first he said that he would redeem the land. Boaz said that he must then marry Ruth too, so that the dead man's name would live on with his land. The man then said that he could not redeem it (Ruth 4:1-6).
 
 ## 从空空到满满 | From empty to full
 
-波阿斯当着长老赎回了地，也娶了路得（得 4:9-10）。耶和华使路得怀孕，她生了一个儿子（得 4:13）。<br>
-Before the elders, Boaz redeemed the land and married Ruth (Ruth 4:9-10). Yahweh enabled her to conceive, and she bore a son (Ruth 4:13).
+波阿斯当着长老赎回了地，也娶了路得（得 4:9-10）。耶和华使她怀孕，生了一个儿子，名叫俄备得，就是大卫的祖父（得 4:13-17）。<br>
+Before the elders, Boaz redeemed the land and married Ruth (Ruth 4:9-10). Yahweh enabled her to conceive, and she bore a son. He was named Obed, and he was the grandfather of David (Ruth 4:13-17).
 
-城里的妇人对拿俄米说，这孩子必奉养她的老，“有这儿妇比有七个儿子还好！”（得 4:15）。空空回来的拿俄米，把孩子抱在怀里（得 4:16）。<br>
-The women told Naomi that the child would sustain her in old age, and that her daughter-in-law “is better to you than seven sons” (Ruth 4:15). Naomi, who came home empty, now held the child in her arms (Ruth 4:16).
+妇人们对拿俄米说：“有这儿妇比有七个儿子还好！”（得 4:15）。空空回来的拿俄米，把孩子抱在怀里（得 4:16）。<br>
+The women told Naomi that her daughter-in-law “is better to you than seven sons” (Ruth 4:15). Naomi, who came home empty, now held the child in her arms (Ruth 4:16).
 
-孩子名叫俄备得，他是大卫的祖父（得 4:17）。在这个故事里，神很少直接出场。可是一件又一件“恰巧”的事，把一个外族寡妇带进了以色列王的家谱。马太福音记耶稣的家谱，也写着路得的名字（太 1:5）。<br>
-The child was named Obed, and he was the grandfather of David (Ruth 4:17). God seldom acts openly in this story. Yet one “chance” event after another brought a foreign widow into the line of Israel's king. Matthew's genealogy of Jesus also names Ruth (Matthew 1:5).
-
-“大卫和诗篇：一个牧童、一位君王和他的诗”一课接着讲路得的曾孙大卫。“扎根成长”路径里的“逐卷导读：路得记和以斯帖记”一课更详细地介绍路得记。<br>
-The lesson on David and the Psalms continues with Ruth's great-grandson David. The book guide to Ruth and Esther in the Going deeper path looks at the book in more detail.
+在这个故事里，神很少直接出场。可是一件又一件“恰巧”的事，把一个外族寡妇带进了大卫的家谱，也带进了耶稣的家谱（太 1:5）。<br>
+God seldom acts openly in this story. Yet one “chance” event after another brought a foreign widow into the family line of David, and of Jesus (Matthew 1:5).
