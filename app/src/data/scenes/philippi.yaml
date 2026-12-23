@@ -3,7 +3,7 @@
 # The slave girl, the beating, wounds and baptism are not shown. Acts 16:27 is given by its number only, because its text names a method.
 # `here` begins after Paul has called. It has a `care` note, no question and no history line. Do not add a legal reason for the jailer's thought there.
 title: { zh: "腓立比的一夜", en: "A night in Philippi" }
-summary: { zh: "跟着《使徒行传》16:11-40 走一遍。保罗和西拉来到腓立比，在广场上被抓，当夜关在监里。从城外的大路走到河边、广场和监狱，再走到天亮以后的街上。", en: "Follow Acts 16:11-40. Paul and Silas come to Philippi, are seized and brought to the forum, and spend the night in prison. Walk from the road outside the city to the river, the forum and the prison, and then to the street in the morning." }
+summary: { zh: "跟着《使徒行传》16:11-40 走一遍。保罗和西拉来到腓立比，被人抓住，拉到广场上，当夜关在监里。从城外的大路走到河边、广场和监狱，再走到天亮以后的街上。", en: "Follow Acts 16:11-40. Paul and Silas come to Philippi, are seized and brought to the forum, and spend the night in prison. Walk from the road outside the city to the river, the forum and the prison, and then to the street in the morning." }
 minutes: 9
 engine: philippi
 start: { zh: "从大路出发", en: "Start on the road" }
@@ -34,7 +34,7 @@ stations:
   name: { zh: "河边", en: "By the river" }
   size: { zh: "在城门外。经文没有写是哪一条河", en: "Outside the city gate. Acts does not say which river it was" }
   verses: [Acts 16:13, Acts 16:14, Acts 16:15]
-  about: { zh: "安息日，保罗和同伴出了城门，来到河边。有些妇女聚在那里，他们就对她们讲道。看看保罗和同伴：他们是站着讲，还是坐着讲？", en: "On the Sabbath Paul and his companions went out of the city gate to a riverside. Some women had come together there, and they spoke to them. Look at Paul and his companions: do they stand or sit as they speak?" }
+  about: { zh: "安息日，保罗和同伴出了城门，来到河边。有些妇女聚在那里，他们就对她们讲道。看看保罗和同伴：他们是站着讲，还是坐着讲？", en: "On the Sabbath Paul and his companions went out of the city gate to a riverside, and spoke to the women who had come together there. Look at Paul and his companions: do they stand or sit as they speak?" }
   stated: { zh: "吕底亚是推雅推喇城的人，卖紫色布，素来敬拜神。主开导她的心，叫她留心听保罗的话。她和她一家领了洗，她又请他们到她家里住", en: "Lydia came from the city of Thyatira, sold purple, and worshiped God. The Lord opened her heart to listen to Paul. She and her household were baptized, and she asked them to come and stay in her house" }
   guess: { zh: "是哪一条河，离城多远，河岸和树的样子，有多少妇女，她们穿什么，吕底亚坐在哪里", en: "Which river it was and how far from the city, the look of the bank and the trees, how many women there are, what they wear, and where Lydia sits" }
   history:
@@ -63,14 +63,16 @@ stations:
   name: { zh: "城里的广场", en: "The forum" }
   size: { zh: "铺了石地的广场，比今天看到的小", en: "A paved square, smaller than the one seen today" }
   verses: [Acts 16:16, Acts 16:19, Acts 16:20, Acts 16:21, Acts 16:22]
-  about: { zh: "有一个使女被巫鬼所附，主人们用她占卜，赚了许多钱。保罗奉耶稣基督的名吩咐那鬼出来，鬼就出来了。经文没有说她后来怎样，这里也没有画她。她的主人们把保罗和西拉拉到广场上去见官长。看看地上那一行铜字：它有多长？", en: "A slave girl had a spirit of divination, and her masters made much money from her fortune telling. Paul commanded the spirit in the name of Jesus Christ to come out of her, and it did. Acts does not say what became of her, and she is not shown here. Her masters dragged Paul and Silas to the forum, before the magistrates. Look at the line of bronze letters in the floor: how long is it?" }
-  stated: { zh: "主人们见得利的指望没有了，就揪住保罗和西拉。他们告状的话里没有提到钱。众人也起来攻击这两个人，官长吩咐用棍打他们。他们挨了许多棍（徒 16:23），事先没有经过审判（徒 16:37）", en: "The masters seized Paul and Silas when they saw that their hope of gain was gone. The charge they brought does not mention money. The crowd turned on the two men too, and the magistrates ordered them to be beaten with rods. They were given many stripes (Acts 16:23), without a trial (Acts 16:37)" }
+  about: { zh: "有一个使女被巫鬼所附，主人们用她占卜，赚了许多钱。保罗奉耶稣基督的名吩咐那鬼出来，鬼就出来了（徒 16:18）。经文没有说她后来怎样，这里也没有画她。她的主人们把保罗和西拉拉到广场上去见官长。看看地上那一行铜字：它有多长？", en: "A slave girl had a spirit of divination, and her masters made much money from her fortune telling. Paul commanded the spirit in the name of Jesus Christ to come out of her, and it did (Acts 16:18). Acts does not say what became of her, and she is not shown here. Her masters dragged Paul and Silas to the forum, before the magistrates. Look at the line of bronze letters in the floor: how long is it?" }
+  stated: { zh: "主人们见得利的指望没有了，就揪住保罗和西拉。他们告状的话里没有提到钱。他们先说这两个人是犹太人，又说他们骚扰这城。众人也起来攻击这两个人，官长吩咐用棍打他们。他们挨了许多棍（徒 16:23），事先没有经过审判（徒 16:37）", en: "The masters seized Paul and Silas when they saw that their hope of gain was gone. The charge they brought does not mention money. They began by saying that the two men were Jews, and said that they were disturbing the city. The crowd turned on the two men too, and the magistrates ordered them to be beaten with rods. They were given many stripes (Acts 16:23), without a trial (Acts 16:37)" }
   guess: { zh: "广场的大小，四周的房子，官长站在哪里，围着多少人，有几个拿棍的人。那一行铜字在哪一处，朝哪一边，写的是什么，也不知道，所以画成读不出来的笔画。像有几座，是什么样子，也是推测。打人的场面没有画", en: "The size of the square, the buildings around it, where the magistrates stand, how many people there are, and how many men carry rods. The exact spot, the direction and the words of the bronze line are not known to us, so the scene draws strokes that cannot be read. The number and look of the statues are guesses too. The beating is not shown" }
   history:
   - text: { zh: "2世纪的罗马法学家盖尤斯写道，奴隶得到的一切财物都归主人。", en: "The Roman jurist Gaius, writing in the second century, said that whatever a slave acquired belonged to the master." }
     source: { label: { zh: "盖尤斯《法学阶梯》，第 52 节", en: "Gaius, Institutes, section 52" }, url: "https://constitution.org/2-Authors/sps/sps01_2-1.htm" }
   - text: { zh: "腓立比第一座成规模的广场，建于1世纪的第二个二十五年，可能是在克劳狄皇帝的时候（41至54年）。有一位历史学家说，保罗来的时候，广场才新建成不久。", en: "The first monumental forum of Philippi was built in the second quarter of the first century, perhaps under the emperor Claudius (AD 41-54). One historian says that it was brand-new when Paul came." }
     source: { label: { zh: "布雷拉兹，2018 年，第 156 页", en: "Brélaz, 2018, p. 156" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
+  - text: { zh: "2世纪的广场，中间的空地比第一座广场的大。", en: "The open square of the second-century forum was larger than that of the first one." }
+    source: { label: { zh: "哈里森，2018 年，第 6 页", en: "Harrison, 2018, p. 6" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
   - text: { zh: "保罗来以前不久，广场铺了石地，地面上嵌了一行铜字，长近20米，每个字母高62厘米，记念主持铺地的人。今天只剩下固定铜字的小孔。", en: "Shortly before Paul's visit the forum was paved. A line of bronze letters, nearly 20 m long and each 62 cm high, was set in the floor to record the man who had it paved. Only the holes that held the letters are left." }
     source: { label: { zh: "布雷拉兹，2018 年，第 157 页", en: "Brélaz, 2018, p. 157" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
   - text: { zh: "广场的东北角立着克劳狄皇帝和他亲属的像。", en: "In the north-east corner of the forum stood statues of the emperor Claudius and members of his family." }
@@ -119,7 +121,7 @@ stations:
     - { zh: "别的囚犯", en: "The other prisoners" }
     answer: 2
     explain: { zh: "使徒行传 16:25 说，约在半夜，众囚犯侧耳而听。", en: "Acts 16:25 says that about midnight the prisoners were listening to them." }
-  go: { zh: "地震动了", en: "The ground shakes" }
+  go: { zh: "地震动了（画面会晃）", en: "The ground shakes (the picture moves)" }
 - id: quake
   name: { zh: "地震", en: "The earthquake" }
   size: { zh: "经文没有写监狱的样子和大小", en: "Acts does not say what the prison looked like" }
@@ -168,7 +170,7 @@ stations:
   verses: [Acts 16:35, Acts 16:37, Acts 16:38, Acts 16:39, Acts 16:40]
   about: { zh: "天亮了，官长打发差役来说，可以释放那两个人。保罗不肯这样走。他要官长自己来领他们出去。看看监狱门口：是谁来了？", en: "When it was day, the magistrates sent word that the two men could go. Paul would not leave in that way. He wanted the magistrates to come themselves and bring them out. Look at the door of the prison: who has come?" }
   stated: { zh: "官长听见他们是罗马人，就害怕了。他们来劝保罗和西拉，领他们出监，请他们离开那城。两个人先到吕底亚家里，见了弟兄们，劝慰他们，然后才走", en: "The magistrates were afraid when they heard that the two were Romans. They came and begged them, brought them out, and asked them to leave the city. The two men first went to Lydia's house, saw the brothers and encouraged them, and then left" }
-  guess: { zh: "街道，监狱的门，吕底亚家的门，街上有哪些人，灰色的晨光。这里把两座房子画在一条街上，好让你走过去", en: "The street, the door of the prison, the door of Lydia's house, who is in the street, and the grey morning light. The scene puts both buildings on one street so that you can walk from one to the other" }
+  guess: { zh: "街道，监狱的门，吕底亚家的门，街上有哪些人，街上掉下来的碎瓦，灰色的晨光。这里把两座房子画在一条街上，好让你走过去", en: "The street, the door of the prison, the door of Lydia's house, who is in the street, the broken roof tiles in the street, and the grey morning light. The scene puts both buildings on one street so that you can walk from one to the other" }
   history:
   - text: { zh: "有一位历史学家认为，保罗说得合乎罗马法：没有审判，不可以打罗马公民，也不可以把他下监。", en: "One historian judges that Paul was right in Roman law. A Roman citizen could not be beaten or put in prison without a trial." }
     source: { label: { zh: "布雷拉兹，2018 年，第 172 页", en: "Brélaz, 2018, p. 172" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
