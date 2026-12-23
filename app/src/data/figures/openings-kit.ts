@@ -56,3 +56,13 @@ export const beast = (x: number, y: number, s: number) => {
     + dot(...put([[47, -84]])[0], 1.9 * s) + strokes([[[21, -72], [15, -77]], [[24, -79], [18, -85]], [[17, -66], [10, -70]], [[-43, -56], [-53, -46], [-52, -30]], [[-53, -31], [-56, -24]], [[-52, -31], [-50, -23]]].map((l) => put(l as P[])), 1.7 * Math.sqrt(s))
     + ink(put([[-22, -65], [-16, -52], [0, -50], [8, -61]]), 1.5);
 };
+/** Someone who runs to the right (dir 1) or to the left. */
+export const runner = (x: number, y: number, h: number, dir: 1 | -1) => blot(move([[-3.6, -7], [-1.6, -15], [1.6, -17.4], [4, -14.6], [3.6, -8], [7.4, -5], [6.4, 0.4], [4.6, 0], [4.6, -3.6], [0.4, -5.4], [-3.4, -2], [-8.6, -1.6], [-8.8, -3.4], [-5, -4.2]], x, y, (dir * h) / 24, h / 24)) + head(x + (dir * 3.4 * h) / 24, y - (20.4 * h) / 24, (3 * h) / 24) + arm(x, y, h, [[dir * 2.4, -14], [dir * 6.4, -11.4], [dir * 9, -14]], 1.7) + arm(x, y, h, [[dir * 0.6, -14], [dir * -4, -12], [dir * -5.4, -8.6]], 1.7);
+/** Someone who bows with the face to the ground, and faces right (dir 1) or left. */
+export const bows = (x: number, y: number, h: number, dir: 1 | -1) => { const s = h / 24; const put = (pts: P[]) => move(pts, x, y, dir * s, s); return blot(put([[-13, 0], [-13.4, -5], [-10.4, -11], [-5, -12.8], [1, -10], [5.4, -5.6], [5, -3], [0, -3.6], [-3, -2.4], [-2, 0]])) + head(x + dir * 8.6 * s, y - 4.4 * s, 3 * s) + ink(put([[3, -5.4], [7, -0.8], [14.4, -0.4]]), { w: 2.1 * Math.sqrt(s) }); };
+/** Someone who sits on a block (dir 1: faces right). */
+export const waits = (x: number, y: number, h: number, dir: 1 | -1 = 1) => { const s = h / 24; const seat = move([[-9, 0], [-9, -6], [7, -6], [7, 0]], x, y, dir * s, s); return shape('wash ochre', seat, false) + edges(seat, 1.5) + blot(move([[-6, -5], [-6, -13], [-3, -18.6], [1, -18.6], [3.6, -13], [4.6, -9.4], [9.6, -8.6], [10.6, 0], [6.4, 0], [5.6, -4.6]], x, y, dir * s, s)) + head(x - 0.6 * s * dir, y - 22 * s, 3 * s); };
+/** A walled town far away, in full ink, about 60 wide. */
+export const town = (x: number, y: number, s: number) => blot(move([[-30, 0], [-30, -11], [-22, -11], [-22, -19], [-12, -19], [-12, -12], [0, -12], [0, -24], [9, -24], [9, -13], [20, -13], [20, -9], [30, -9], [30, 0]], x, y, s), false);
+/** Tufts of grass. */
+export const tufts = (all: [number, number][], s: number) => strokes(all.flatMap(([x, y]): P[][] => [[[x, y], [x - 3 * s, y - 8 * s]], [[x + 2 * s, y], [x + 2.4 * s, y - 11 * s]], [[x + 4 * s, y], [x + 8 * s, y - 7 * s]]]), 1.4);
