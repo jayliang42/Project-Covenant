@@ -3,14 +3,15 @@ title:
   zh: "罗马书（二）：在基督里的新生命，没有定罪，也没有隔绝（6–8 章）"
   en: "Romans (2): New life in Christ; no condemnation, no separation (chapters 6–8)"
 summary:
-  zh: "罗马书 6–8 章：信徒与基督同死同复活，不再作罪的奴仆；在基督里的没有定罪，什么也不能叫我们与神的爱隔绝。"
-  en: "Romans 6–8: believers have died and risen with Christ and are no longer slaves to sin; there is no condemnation in Christ, and nothing can separate us from God's love."
+  zh: "罗马书 6–8 章讲在基督里的新生命，也讲人想行善却做不到的苦。这一课分段陪你读，从洗礼读到神的爱。"
+  en: "Romans 6–8 speaks of new life in Christ, and of the misery of wanting to do good and failing. This lesson goes with you through it, from baptism to the love of God."
 unit: letter
 order: 14
-minutes: 9
+minutes: 7
 status: published
 review: checked
 art: open-cage
+steps: true
 scripture:
   - ref: 罗马书 8:1-2
     refEn: Romans 8:1-2
@@ -23,48 +24,95 @@ scripture:
       zh: "因为我深信无论是死，是生，是天使，是掌权的，是有能的，是现在的事，是将来的事，是高处的，是低处的，是别的受造之物，都不能叫我们与神的爱隔绝；这爱是在我们的主基督耶稣里的。"
       en: "For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing will be able to separate us from God’s love which is in Christ Jesus our Lord."
 reflect:
-  - { zh: "保罗在第 7 章坦白自己的挣扎。你现在和哪一种罪或软弱挣扎？可以怎样把它带到神面前？", en: "In chapter 7 Paul speaks frankly about his struggle. What sin or weakness are you struggling with now? How could you bring it to God?" }
-  - { zh: "罗马书 8:38-39 列出许多东西都不能叫我们与神的爱隔绝。你最担心会把你和神隔开的是什么？", en: "Romans 8:38-39 lists many things that cannot separate us from God's love. What do you most fear might separate you from God?" }
+  - { zh: "8:26 说，圣灵帮助我们的软弱。现在有什么事，你不知道该怎样祷告？", en: "8:26 says that the Spirit helps our weaknesses. Is there something now for which you do not know how to pray?" }
+  - { zh: "请再读 8:38-39 的那一串。你最怕哪一样会把你和神的爱分开？", en: "Read the list in 8:38-39 again. Which of these do you most fear could separate you from God's love?" }
 check:
-  - q: { zh: "保罗说，信徒可以仍在罪中、叫恩典显多吗？", en: "Does Paul say believers may continue in sin so that grace may increase?" }
+  - q: { zh: "他想在账上做假，心里说：“反正神会赦免，先做这一次。”照罗马书 6:1-4，保罗会怎样回答？", en: "He wants to falsify the accounts and thinks, “God will forgive me anyway. Just this once.” Going by Romans 6:1-4, how would Paul answer?" }
+    section: 1
     options:
-      - { zh: "断乎不可", en: "By no means" }
-      - { zh: "可以，恩典会更多", en: "Yes, for more grace" }
-      - { zh: "小事上可以", en: "In small things" }
+      - { zh: "神赦免人是有次数的，他不可以把它用完", en: "God forgives a limited number of times, and he should not use them up" }
+      - { zh: "受洗以后犯的罪，神就不会再赦免他了", en: "God will no longer forgive him for sins committed after baptism" }
+      - { zh: "他已经与基督同死，好过一种新的生活", en: "He has died with Christ in order to live a new kind of life" }
+    answer: 2
+    explain: { zh: "6:14 说，信徒在恩典之下，罪必不能作他们的主。如果他已经做了假账，他可以向神承认，也把账改正过来。", en: "6:14 says that believers are under grace and that sin will not have dominion over them. If he has already falsified the accounts, he can confess it to God and correct them." }
+  - q: { zh: "她小时候常挨父亲的打。她听见人称神为父，心里就害怕。罗马书 8:15 对她说什么？", en: "As a child she was often beaten by her father. When she hears people call God Father, she is afraid. What does Romans 8:15 say to her?" }
+    section: 4
+    options:
+      - { zh: "神给她儿女的心，她可以不害怕地呼求他", en: "God gives her the Spirit of adoption, and she can cry to him without fear" }
+      - { zh: "神要她先忘记小时候的事，再来呼求他", en: "God wants her to forget her childhood first, and then to cry to him" }
+      - { zh: "神也用害怕来管教儿女，她要慢慢习惯", en: "God too trains his children by fear, and she has to get used to it" }
     answer: 0
-    explain: { zh: "罗马书 6:1-2 说，这样，怎么说呢？我们可以仍在罪中，叫恩典显多吗？断乎不可！我们在罪上死了的人岂可仍在罪中活着呢？", en: "Romans 6:1-2: shall we continue in sin that grace may abound? May it never be! How can we who died to sin still live in it?" }
-  - q: { zh: "罗马书 8:1 说，在基督耶稣里的人怎样？", en: "According to Romans 8:1, what is true of those in Christ Jesus?" }
-    options:
-      - { zh: "不需要圣灵帮助", en: "They need no Spirit" }
-      - { zh: "就不定罪了", en: "There is no condemnation" }
-      - { zh: "永远不会再受苦", en: "They never suffer" }
-    answer: 1
-    explain: { zh: "罗马书 8:1 说，如今那些在基督耶稣里的就不定罪了。同一章也说我们与基督一同受苦（8:17），又说圣灵帮助我们的软弱（8:26）。", en: "Romans 8:1: there is now no condemnation for those in Christ Jesus. The same chapter speaks of suffering with Christ (8:17) and the Spirit helping our weakness (8:26)." }
-  - q: { zh: "罗马书 8:26 说，我们不知道怎样祷告的时候，谁替我们祷告？", en: "According to Romans 8:26, who prays for us when we do not know how to pray?" }
-    options:
-      - { zh: "圣灵亲自替我们祷告", en: "The Spirit himself" }
-      - { zh: "天使替我们向神祷告", en: "Angels pray to God for us" }
-      - { zh: "就不用再祷告了", en: "We no longer need to pray" }
-    answer: 0
-    explain: { zh: "这一课读到，我们不知道怎样祷告的时候，“圣灵亲自用说不出来的叹息替我们祷告”（罗 8:26）。", en: "The lesson reads that when we do not know how to pray, the Spirit himself intercedes for us with groanings that cannot be uttered (Romans 8:26)." }
+    explain: { zh: "如果“父”这个称呼叫她难受，她可以先称神为“主”，诗篇里常有这样的祷告。她也可以把小时候的事告诉一个信得过的人。", en: "If it hurts her to say “Father”, she can call God “Lord” for now, as many prayers in the Psalms do. She can also tell someone she trusts what happened when she was a child." }
+  - type: match
+    q: { zh: "罗马书 8 章里，谁在叹息？请和他们所等候的或所做的连起来。", en: "In Romans 8, who groans? Match each with what they wait for or do." }
+    section: 5
+    pairs:
+      - left: { zh: "一切受造之物（8:21-22）", en: "The whole creation (8:21-22)" }
+        right: { zh: "指望脱离败坏的辖制", en: "Hopes to be set free from decay" }
+      - left: { zh: "有圣灵的信徒（8:23）", en: "Believers who have the Spirit (8:23)" }
+        right: { zh: "等候身体得赎", en: "Wait for the redemption of the body" }
+      - left: { zh: "圣灵自己（8:26）", en: "The Spirit himself (8:26)" }
+        right: { zh: "替信徒祷告", en: "Prays for believers" }
+    explain: { zh: "所以在神面前叹息，不是信心小的记号。有时候你一句话也说不出来，这也可以带到神面前。", en: "So groaning before God is no sign of small faith. Sometimes you cannot find a single word, and you can bring that to God too." }
+sources:
+  - label: { zh: "奥古斯丁《驳伯拉纠派两封书信》第 1 卷（英译文，New Advent）", en: "Augustine, Against Two Letters of the Pelagians, Book 1 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/15091.htm"
+    kind: primary
+    supports: { zh: "奥古斯丁先前认为这段话讲律法之下的人，后来认为保罗讲的是他自己和别的在恩典之下的人", en: "Augustine once took the passage to describe a man under the law, and later took it to speak of Paul himself and others under grace" }
+  - label: { zh: "路德《罗马书序言》（英译文，CCEL）", en: "Martin Luther, Preface to Romans (English translation, CCEL)" }
+    url: "https://www.ccel.org/l/luther/romans/pref_romans.html"
+    kind: primary
+    supports: { zh: "路德说，保罗用自己作例子，讲灵和肉体在一个人里面争战，这争战一生都在", en: "Luther says that Paul gives himself as an example of spirit and flesh struggling in one person, a struggle that lasts as long as we live" }
+  - label: { zh: "加尔文《罗马书注释》7:14–17（英译文，CCEL）", en: "John Calvin, Commentary on Romans 7:14–17 (English translation, CCEL)" }
+    url: "https://ccel.org/ccel/calvin/calcom38/calcom38.xi.vi.html"
+    kind: primary
+    supports: { zh: "加尔文认为保罗在这里讲的是信徒", en: "Calvin holds that Paul speaks here of believers" }
 ---
 
-## 向罪死，向神活 | Dead to sin, alive to God
+## 6 章：旧的和新的 | 6: The old and the new
 
-第 5 章说“罪在哪里显多，恩典就更显多了”，于是第 6 章问：“我们可以仍在罪中、叫恩典显多吗？断乎不可！我们在罪上死了的人岂可仍在罪中活着呢？”（罗 6:1-2）。保罗用洗礼说明：信徒受洗归入基督的死，和他一同埋葬，“原是叫我们一举一动有新生的样式”（罗 6:4）。这一章最后说：“因为罪的工价乃是死；惟有神的恩赐，在我们的主基督耶稣里，乃是永生。”（罗 6:23）。“读罗马书 6 章：向罪死，向神活”一课细读了这一章，“恩典既然白白赐下，那我可以继续犯罪吗？”一课也讨论了这个问题。<br>
-Chapter 5 says that “where sin abounded, grace abounded more,” so chapter 6 asks, “Shall we continue in sin, that grace may abound? May it never be! We who died to sin, how could we live in it any longer?” (Romans 6:1-2). Paul explains through baptism: believers were baptized into Christ's death and buried with him, “so we also might walk in newness of life” (Romans 6:4). The chapter ends, “For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord” (Romans 6:23). The lesson on Romans 6 reads this chapter closely, and the lesson on whether grace means we can keep sinning also discusses this question.
+请读罗马书 6–8 章，大约十五分钟，也可以分几次读。<br>
+Please read Romans 6–8. It takes about fifteen minutes, or you can read it in several parts.
 
-## 我真是苦啊 | What a wretched man I am
+保罗刚刚说过，罪在哪里显多，恩典就更显多了（罗 5:20）。那么，可以仍在罪中吗？他回答：“断乎不可！”（罗 6:2）。他用洗礼来说明理由。请看 6:3-4，信徒和基督一同经历了什么。<br>
+Paul has just said that where sin abounded, grace abounded more (Romans 5:20). So may we continue in sin? He answers, “May it never be!” (Romans 6:2). He gives his reason by speaking of baptism. In 6:3-4 see what believers have gone through with Christ.
 
-第 7 章写出与罪挣扎的经历：“因为我所做的，我自己不明白；我所愿意的，我并不做；我所恨恶的，我倒去做。”（罗 7:15）。保罗喊着说：“我真是苦啊！谁能救我脱离这取死的身体呢？感谢神，靠着我们的主耶稣基督就能脱离了。”（罗 7:24-25）。这里的“我”指的是什么，解经者看法不同：有人认为是保罗信主以前在律法下的经历，有人认为是信徒仍然会有的挣扎。无论哪种理解，答案都在基督里。“信主以后又犯错了，怎么办？”一课讲了跌倒以后怎样回转。<br>
-Chapter 7 describes the experience of struggling with sin: “For I don’t know what I am doing. For I don’t practice what I desire to do; but what I hate, that I do” (Romans 7:15). Paul cries out, “What a wretched man I am! Who will deliver me out of the body of this death? I thank God through Jesus Christ, our Lord!” (Romans 7:24-25). Interpreters differ on whom the “I” refers to: some think it is Paul's experience under the law before he believed, others the struggle that believers still face. On either reading, the answer is in Christ. The lesson on stumbling after coming to faith discusses how to return after failure.
+6:16-22 用奴仆打比方。6:19 说，这是照人的常话说的。<br>
+6:16-22 uses servants as a comparison. In 6:19 Paul says that he is speaking in human terms.
 
-## 没有定罪 | No condemnation
+## 7 章：想做，却做不到 | 7: Wanting to, and failing
 
-第 8 章开头说：“如今，那些在基督耶稣里的就不定罪了。因为赐生命圣灵的律，在基督耶稣里释放了我，使我脱离罪和死的律了。”（罗 8:1-2）。这一章多次讲到圣灵：“凡被神的灵引导的，都是神的儿子”；我们受了“儿子的心”，所以呼叫：“阿爸！父！”（罗 8:14-15）。我们不知道怎样祷告的时候，“圣灵亲自用说不出来的叹息替我们祷告”（罗 8:26）。“读罗马书 8 章：没有定罪，也没有隔绝”一课细读了这一章。<br>
-Chapter 8 begins, “There is therefore now no condemnation to those who are in Christ Jesus ... For the law of the Spirit of life in Christ Jesus made me free from the law of sin and of death” (Romans 8:1-2). The chapter speaks of the Spirit again and again: “For as many as are led by the Spirit of God, these are children of God”; we have received “the Spirit of adoption,” by whom we cry, “Abba! Father!” (Romans 8:14-15). When we do not know how to pray, “the Spirit himself makes intercession for us with groanings which can’t be uttered” (Romans 8:26). The lesson on Romans 8 reads this chapter closely.
+保罗问：律法是罪吗？请看 7:12，他怎样评价律法。<br>
+Paul asks whether the law is sin. In 7:12 see what he says of the law.
 
-## 没有隔绝 | No separation
+然后他写道：“我所愿意的，我并不做；我所恨恶的，我倒去做”（罗 7:15）。你大概也有过这样的日子。请一直读到 7:24-25。他在那里问谁能救他，也说出了回答。<br>
+Then he writes, “For I don’t practice what I desire to do; but what I hate, that I do” (Romans 7:15). You have probably known such days too. Please read all the way to 7:24-25. There he asks who will deliver him, and he gives the answer.
 
-保罗也不隐瞒苦难：“我想，现在的苦楚若比起将来要显于我们的荣耀就不足介意了。”（罗 8:18）。“我们晓得万事都互相效力，叫爱神的人得益处”（罗 8:28）。这一部分以一段宣告结束：“因为我深信无论是死，是生，是天使，是掌权的……是别的受造之物，都不能叫我们与神的爱隔绝；这爱是在我们的主基督耶稣里的。”（罗 8:38-39）。“罗马书（三）：以色列和外邦人，献上活祭（9–16 章）”一课接着读这封信。<br>
-Paul does not hide suffering: “For I consider that the sufferings of this present time are not worthy to be compared with the glory which will be revealed toward us” (Romans 8:18). “We know that all things work together for good for those who love God” (Romans 8:28). This section ends with a declaration: “For I am persuaded that neither death, nor life, nor angels, nor principalities ... nor any other created thing will be able to separate us from God’s love which is in Christ Jesus our Lord” (Romans 8:38-39). The lesson Romans (3) reads on in the letter.
+## 第 7 章的“我”是谁 | Who is the “I” of chapter 7?
+
+解释的人看法不同：<br>
+Interpreters differ:
+
+- 有人认为，这是信主以前、在律法之下的人。奥古斯丁起先也这样看。<br>
+  Some think that this is a person under the law, before faith. Augustine also held this view at first.
+- 奥古斯丁后来认为，保罗讲的是自己和别的在恩典之下的人。路德和加尔文也认为，这里讲的是信徒的争战。<br>
+  Augustine later thought that Paul speaks of himself and of others under grace. Luther and Calvin too thought that this is the struggle of believers.
+
+照哪一种看法，出路都在基督（罗 7:25）。如果你心里不停地控告自己，认了罪还是不安，可以告诉一个信得过的人，也可以去看医生。<br>
+On either view the way out is in Christ (Romans 7:25). If you keep accusing yourself and find no rest even after confessing, you can tell someone you trust, and you can also see a doctor.
+
+## 8:1-17：不定罪 | 8:1-17: No condemnation
+
+“如今，那些在基督耶稣里的就不定罪了”（罗 8:1）。请看 8:3，神为此做了什么。<br>
+“There is therefore now no condemnation to those who are in Christ Jesus” (Romans 8:1). In 8:3 see what God did for this.
+
+这一段常常讲到圣灵。你可以每次看到“圣灵”，就画一条线。请看 8:15，信徒受的是什么心，他们怎样呼叫神。“阿爸”就是父。<br>
+This part often speaks of the Spirit. You could underline the word each time you see it. In 8:15 see which spirit believers have received, and how they cry to God. “Abba” means father.
+
+## 8:18-39：叹息和盼望 | 8:18-39: Groaning and hope
+
+保罗没有隐瞒痛苦。请读 8:22-26，找一找有谁在叹息。然后是 8:28：“我们晓得万事都互相效力，叫爱神的人得益处”。保罗没有说每件事本身都是好的。所以，不要拿这一节叫伤心的人别再哭。8:23 说，有圣灵的信徒也在叹息。<br>
+Paul does not hide the pain. Read 8:22-26 and find out who groans. Then comes 8:28: “We know that all things work together for good for those who love God”. Paul does not say that each thing is good in itself. So do not use this verse to tell someone in grief to stop weeping. 8:23 says that believers who have the Spirit groan too.
+
+请把 8:35-39 念出声来。保罗数了许多可怕的事，再看看他深信什么。<br>
+Please read 8:35-39 aloud. Paul counts many things that people fear. See of what he is persuaded.
