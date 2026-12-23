@@ -10,7 +10,7 @@ const both = arts.flatMap((a) => [{ id: `${a.id} wide`, art: a.wide, box: WIDE }
 const count = (art: string, what: RegExp) => [...art.matchAll(what)].length;
 
 test('the opening pictures belong to lessons that exist', () => {
-  assert.equal(OPENING_IDS.length, 133);
+  assert.equal(OPENING_IDS.length, 171);
   for (const id of OPENING_IDS) assert.ok(existsSync(new URL(`../src/content/lessons/${id}.md`, import.meta.url)), id);
   assert.ok(hasOpening('curious/52-hagar'));
   for (const id of ['curious/no-such-lesson', '52-hagar', 'toString', '']) assert.equal(hasOpening(id), false, id);
@@ -47,7 +47,7 @@ test('the counts agree with Genesis 18:24-32 and 24:10', () => {
 
 test('the pictures from Joseph on are smaller, and their counts agree with the text', () => {
   const later = arts.slice(arts.findIndex((a) => a.id === 'curious/29-joseph'));
-  assert.equal(later.length, 123);
+  assert.equal(later.length, 161);
   for (const a of later) assert.ok(a.wide.length + a.tall.length < 100_000, `${a.id}: ${a.wide.length + a.tall.length}`);
   // Joshua 4:3: twelve stones.
   for (const { id, art } of both) if (id.includes('159-joshua')) assert.equal(count(art, /data-c="stone"/g), 12, id);
@@ -60,8 +60,14 @@ test('the pictures from Joseph on are smaller, and their counts agree with the t
     if (id.includes('150-micaiah')) assert.equal(count(art.match(/data-c="prophets" d="([^"]*)"/)![1], /M/g), 400, id);
     // 2 Chronicles 26:17: Azariah and eighty priests.
     if (id.includes('101-uzziah')) assert.equal(count(art, /data-c="priest"/g), 81, id);
+    // Matthew 25:1: ten women wait.
+    if (id.includes('83-matthew-25')) assert.equal(count(art, /data-c="waiting"/g), 10, id);
     // Acts 27:29: four anchors from the stern.
     if (id.includes('58-paul-to-rome')) assert.equal(count(art, /data-c="anchor"/g), 4, id);
+    // Acts 11:12: six brothers go with Peter to the house of Cornelius.
+    if (id.includes('95-peter-and-cornelius')) assert.equal(count(art, /data-c="brother"/g), 6, id);
+    // The lesson explains ten words: one stone for each.
+    if (id.includes('23-common-words')) assert.equal(count(art, /data-c="stone"/g), 10, id);
   }
 });
 
@@ -76,6 +82,10 @@ test('the counts in the pictures on the life of Jesus agree with the text', () =
     ['122-ten-lepers', /data-c="man"/g, 10], // Luke 17:12
     ['36-the-twelve', /data-c="apostle"/g, 12], // Luke 6:13
     ['53-i-am-sayings', /data-c="saying"/g, 7], // John 6:35; 8:12; 10:9, 11; 11:25; 14:6; 15:5
+    ['113-jesus-washes-feet', /data-c="guest"/g, 12], // Mark 14:17
+    ['153-judas-iscariot', /data-c="guest"/g, 12],
+    ['13-the-empty-tomb', /data-c="woman"/g, 5], // Luke 24:10: three names and "the other women"
+    ['169-the-widows-offering', /data-c="coin"/g, 2], // Mark 12:42
   ];
   for (const [name, what, n] of counts) {
     const drawn = both.filter(({ id }) => id.includes(name));

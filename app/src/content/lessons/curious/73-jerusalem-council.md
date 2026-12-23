@@ -3,82 +3,116 @@ title:
   zh: "耶路撒冷会议：外邦人要先守律法吗？"
   en: "The Jerusalem council: must Gentiles keep the law first?"
 summary:
-  zh: "外邦信徒要先守摩西的律法吗？早期教会在耶路撒冷开会，经过讨论作出决定。教会怎样一起处理一个大分歧。"
-  en: "Must Gentile believers keep the law of Moses? The early church met in Jerusalem, debated and decided. How the church handled a major disagreement together."
+  zh: "犹太人以外的人信了耶稣，要不要受割礼、守摩西的律法？信徒看法不同，就到耶路撒冷一同商议。"
+  en: "When people who were not Jews believed in Jesus, did they have to be circumcised and keep the law of Moses? Believers disagreed, so they met in Jerusalem to talk it over."
 unit: church-begins
 order: 12
 minutes: 7
 status: published
 review: checked
 art: voices-together
+steps: true
 scripture:
-  - ref: 使徒行传 15:11
-    refEn: Acts 15:11
+  - ref: 使徒行传 15:6
+    refEn: Acts 15:6
     text:
-      zh: "我们得救乃是因主耶稣的恩，和他们一样，这是我们所信的。”"
-      en: "But we believe that we are saved through the grace of the Lord Jesus, just as they are.”"
+      zh: "使徒和长老聚会商议这事；"
+      en: "The apostles and the elders were gathered together to see about this matter."
   - ref: 加拉太书 3:28
     refEn: Galatians 3:28
     text:
       zh: "并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了。"
       en: "There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus."
 reflect:
-  - { zh: "你有没有在信仰上给别人或自己加上额外的“规条”，好像要先做到才能被神接纳？", en: "Have you added extra “rules” for yourself or others, as if they had to be met before God would accept anyone?" }
-  - { zh: "早期教会在大分歧中怎样一起作决定？这对今天的教会有什么提醒？", en: "How did the early church make a decision together amid a major disagreement? What does this say to churches today?" }
+  - { zh: "在这次会议上，大家先辩论，又安静地听。你和别人看法不同的时候，哪一样比较难？", en: "At this meeting people argued, and then they listened in silence. When you disagree with others, which of the two is harder for you?" }
+  - { zh: "有没有人对你说过，要先做到某件事，神才会接纳你？", en: "Has anyone ever told you that you must do something first before God will accept you?" }
 check:
-  - q: { zh: "彼得在会议上说，我们得救是因为什么？", en: "At the council, what did Peter say we are saved through?" }
+  - q: { zh: "耶路撒冷的使徒和长老商议，外邦信徒要不要受割礼。彼得站起来，说神为外邦人做了什么（徒 15:7-8）？", en: "The apostles and elders in Jerusalem discussed whether Gentile believers had to be circumcised. Peter stood up. What did he say that God had done for Gentiles (Acts 15:7-8)?" }
+    section: 1
     options:
-      - { zh: "圣灵赐下的恩赐", en: "The gifts of the Holy Spirit" }
-      - { zh: "主耶稣的恩", en: "The grace of the Lord Jesus" }
-      - { zh: "受割礼守摩西律法", en: "Circumcision and keeping Moses' law" }
-    answer: 1
-    explain: { zh: "彼得说，神赐圣灵给外邦人，和给我们一样，借着信洁净了他们的心；“我们得救乃是因主耶稣的恩，和他们一样”（徒 15:8-11）。有人主张外邦信徒必须受割礼，会议没有采纳。", en: "Peter said God gave the Holy Spirit to Gentiles as to us, cleansing their hearts by faith, and “we believe that we are saved through the grace of the Lord Jesus, just as they are” (Acts 15:8-11). Some had insisted Gentile believers be circumcised; the council did not adopt that." }
-  - q: { zh: "安提阿的外邦信徒读了会议的信以后有什么反应？", en: "How did the Gentile believers in Antioch respond when they read the council's letter?" }
+      - { zh: "叫他们搬到犹太地来住", en: "He had brought them to live in Judea" }
+      - { zh: "赐给他们一部新的律法", en: "He had given them a new law of their own" }
+      - { zh: "把圣灵也赐给了他们", en: "He had given them the Holy Spirit too" }
+    answer: 2
+    explain: { zh: "彼得说，神赐圣灵给外邦人，“正如给我们一样”（徒 15:8）。他说的是在哥尼流家里看见的事（徒 10:44-47）。", en: "Peter said that God gave Gentiles the Holy Spirit, “just like he did to us” (Acts 15:8). He had seen this in the house of Cornelius (Acts 10:44-47)." }
+  - q: { zh: "有人从犹太去安提阿，说外邦信徒必须受割礼。耶路撒冷会议写信给安提阿，信里怎样说那几个人（徒 15:24）？", en: "Some men had gone from Judea to Antioch and said that Gentile believers must be circumcised. What did the letter from the Jerusalem council say about these men (Acts 15:24)?" }
+    section: 3
     options:
-      - { zh: "因为信上安慰的话就欢喜了", en: "They rejoiced over its encouragement" }
-      - { zh: "要求再开一次会议", en: "They asked for another council" }
-      - { zh: "决定按犹太人的方式受割礼", en: "They decided to be circumcised" }
+      - { zh: "使徒没有吩咐他们这样说", en: "The apostles had not told them to say this" }
+      - { zh: "他们说得对，大家要照做", en: "They were right, and all should obey them" }
+      - { zh: "他们要再到安提阿去一次", en: "They would come to Antioch once more" }
     answer: 0
-    explain: { zh: "信由犹大和西拉带到安提阿，众人念了，“因为信上安慰的话就欢喜了”（徒 15:31）。会议只要求外邦信徒禁戒几件事，没有加给他们割礼的重担（徒 15:28-29）。", en: "Judas and Silas brought the letter to Antioch; when it was read, the people rejoiced over its encouragement (Acts 15:31). The council asked Gentile believers to abstain from a few things, without laying circumcision on them (Acts 15:28-29)." }
-  - q: { zh: "这一课说，耶路撒冷会议给了一个怎样处理分歧的例子？", en: "According to this lesson, what example does the Jerusalem council give for handling disagreement?" }
-    options:
-      - { zh: "一起听经历、查圣经、寻求圣灵", en: "Hearing experiences, searching Scripture, seeking the Spirit together" }
-      - { zh: "按人数多少投票，少数服从", en: "Voting by numbers, with the minority giving way" }
-      - { zh: "请罗马的官府出面来裁决", en: "Asking the Roman authorities to decide" }
-    answer: 0
-    explain: { zh: "这一课说，这次会议给了一个处理分歧的例子：大家聚在一起，听经历、查考圣经、寻求圣灵的带领（徒 15:28），然后写下决定，用安慰的话传出去。", en: "The lesson says the council gives an example for handling disagreement: gathering together, hearing experiences, searching Scripture and seeking the Spirit's guidance (Acts 15:28), then writing down the decision and sending it with words of encouragement." }
+    explain: { zh: "信上说，那几个人用言语搅扰了安提阿的信徒，“其实我们并没有吩咐他们”（徒 15:24）。", en: "The letter said that these men had troubled the believers in Antioch with their words, and that the writers “gave no commandment” to them (Acts 15:24)." }
+  - type: order
+    q: { zh: "外邦信徒要不要受割礼？这件事怎样一步一步有了答案？请按先后排好。", en: "Did Gentile believers have to be circumcised? How was the question settled, step by step? Put the steps in order." }
+    section: 5
+    items:
+      - { zh: "有人在安提阿说，必须受割礼", en: "Men in Antioch say that circumcision is needed" }
+      - { zh: "保罗和巴拿巴上耶路撒冷去", en: "Paul and Barnabas go up to Jerusalem" }
+      - { zh: "彼得讲神赐圣灵给外邦人", en: "Peter says that God gave Gentiles the Holy Spirit" }
+      - { zh: "雅各引用先知的话", en: "James quotes the prophets" }
+      - { zh: "安提阿的信徒念了信，很欢喜", en: "The believers in Antioch read the letter and rejoice" }
+    explain: { zh: "见使徒行传 15:1、15:2-4、15:7-8、15:13-17 和 15:30-31。全教会都同意写这封信（徒 15:22-23）。", en: "See Acts 15:1, 15:2-4, 15:7-8, 15:13-17 and 15:30-31. The whole church agreed to send this letter (Acts 15:22-23)." }
+sources:
+  - label: { zh: "使徒保罗和他的时代年表（Christian History Institute）", en: "Christian History Timeline: The Apostle Paul and His Times (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/apostle-paul-timeline"
+    kind: reference
+    supports: { zh: "主后 49 年：耶路撒冷会议", en: "AD 49: the Council of Jerusalem" }
+  - label: { zh: "特鲁洛会议（692 年）第 67 条（New Advent）", en: "Council in Trullo (AD 692), canon 67 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/3814.htm"
+    kind: primary
+    supports: { zh: "第 67 条：圣经吩咐人禁戒血和勒死的牲畜，所以不可吃动物的血", en: "Canon 67: Scripture commands us to abstain from blood and things strangled, so no one may eat the blood of an animal" }
+  - label: { zh: "佛罗伦萨会议文件（EWTN）", en: "Ecumenical Council of Florence, documents (EWTN)" }
+    url: "https://www.ewtn.com/catholicism/library/ecumenical-council-of-florence-1438-1445-1461"
+    kind: primary
+    supports: { zh: "第 11 次会议，1442 年 2 月 4 日：使徒禁止吃血和勒死的牲畜，适合教会由犹太人和外邦人合成的那个时候；原因已经没有了，禁令也就停止了", en: "Session 11, 4 February 1442: the apostles' ban on blood and strangled things suited the time when one church was rising from Jews and Gentiles; its cause has ceased, and so has its effect" }
 ---
 
-## 一个大问题 | A big question
+## 两种看法 | Two views
 
-外邦人开始信耶稣以后，教会面对一个新问题。“有几个人从犹太下来，教训弟兄们说：你们若不按摩西的规条受割礼，不能得救。”保罗和巴拿巴“与他们大大地纷争辩论”，教会就派他们“上耶路撒冷去见使徒和长老”（徒 15:1-2）。在耶路撒冷，“有几个信徒，是法利赛教门的人，起来说：必须给外邦人行割礼，吩咐他们遵守摩西的律法”（徒 15:5）。<br>
-After Gentiles began believing in Jesus, the church faced a new question. “Some men came down from Judea and taught the brothers, ‘Unless you are circumcised after the custom of Moses, you can't be saved.’” Paul and Barnabas “had no small discord and discussion with them,” so the church sent them “to go up to Jerusalem to the apostles and elders about this question” (Acts 15:1-2). In Jerusalem “some of the sect of the Pharisees who believed rose up, saying, ‘It is necessary to circumcise them, and to command them to keep the law of Moses’” (Acts 15:5).
+许多外邦人信了耶稣。外邦人就是犹太人以外的人。有几个人从犹太来到安提阿，教训信徒说，若不照摩西的规矩受割礼，就不能得救（徒 14:27，15:1）。<br>
+Many Gentiles had come to believe in Jesus. Gentiles are people who are not Jews. Some men came from Judea to Antioch and taught the believers that without circumcision, as Moses commanded, they could not be saved (Acts 14:27, 15:1).
 
-问题是：外邦人要先成为犹太人，才能做基督徒吗？得救是靠恩典，还是靠恩典加上守律法？<br>
-The question was: must Gentiles first become Jews in order to be Christians? Are people saved by grace, or by grace plus keeping the law?
+割礼是犹太男子身上的记号，表示神和亚伯拉罕的后代立了约（创 17:10-11）。所以，这对许多犹太信徒是很要紧的事。<br>
+Circumcision is a mark on the bodies of Jewish men, a sign of God's covenant with the descendants of Abraham (Genesis 17:10-11). So this mattered greatly to many Jewish believers.
 
-## 彼得的见证 | Peter's testimony
+保罗和巴拿巴也是犹太人，他们不同意，和那几个人激烈地辩论。教会就叫他们上耶路撒冷，去见使徒和长老（徒 15:2）。有人推算，这是在主后 49 年。<br>
+Paul and Barnabas were Jews too. They disagreed and argued sharply with these men. So the church sent them up to Jerusalem, to the apostles and elders (Acts 15:2). By one reckoning this was in AD 49.
 
-“辩论已经多了，彼得就起来”，讲到神怎样借他把福音传给外邦人（徒 10 章），“知道人心的神也为他们作了见证，赐圣灵给他们，正如给我们一样；又借着信洁净了他们的心，并不分他们我们”。他问：“现在为什么试探神，要把我们祖宗和我们所不能负的轭放在门徒的颈项上呢？我们得救乃是因主耶稣的恩，和他们一样”（徒 15:7-11）。<br>
-“When there had been much discussion, Peter rose up,” and told how God had used him to bring the gospel to the Gentiles (Acts 10): “God, who knows the heart, testified about them, giving them the Holy Spirit, just like he did to us. He made no distinction between us and them, cleansing their hearts by faith.” He asked, “Now therefore why do you tempt God, that you should put a yoke on the neck of the disciples which neither our fathers nor we were able to bear? But we believe that we are saved through the grace of the Lord Jesus, just as they are” (Acts 15:7-11).
+## 先辩论，后安静 | First debate, then silence
 
-接着，“众人都默默无声，听巴拿巴和保罗述说神借他们在外邦人中所行的神迹奇事”（徒 15:12）。<br>
-Then “All the multitude kept silence, and they listened to Barnabas and Paul reporting what signs and wonders God had done among the nations through them” (Acts 15:12).
+在耶路撒冷，有几个信徒是法利赛人，就是严格守律法的一派犹太人。他们说，外邦人必须受割礼，守律法（徒 15:5）。大家辩论了很多（徒 15:7）。<br>
+In Jerusalem some of the believers were Pharisees, a group of Jews who kept the law strictly. They said that Gentiles must be circumcised and keep the law (Acts 15:5). There was much debate (Acts 15:7).
 
-## 雅各的建议 | James's proposal
+彼得讲完外邦人受圣灵的事，又问，为什么要把“我们祖宗和我们所不能负的轭”放在外邦门徒身上（徒 15:10）。轭是架在牛颈上的横木，这里比喻沉重的要求。他说，犹太人和外邦人一样，都是因主耶稣的恩得救（徒 15:11）。<br>
+Peter told how Gentiles had received the Holy Spirit. Then he asked why they should lay on Gentile disciples a yoke “which neither our fathers nor we were able to bear” (Acts 15:10). A yoke is the wooden bar on the neck of an ox. Here it is a picture of a heavy demand. He said that Jews and Gentiles alike are saved through the grace of the Lord Jesus (Acts 15:11).
 
-雅各引用先知阿摩司的话：“此后，我要回来，重新修造大卫倒塌的帐幕……叫余剩的人，就是凡称为我名下的外邦人，都寻求主”（徒 15:16-17；摩 9:11-12）。他说：“所以据我的意见，不可难为那归服神的外邦人；只要写信，吩咐他们禁戒偶像的污秽和奸淫，并勒死的牲畜和血”（徒 15:19-20）。<br>
-James quoted the prophet Amos: “After these things I will return. I will again build the tabernacle of David, which has fallen ... that the rest of men may seek after the Lord; all the Gentiles who are called by my name” (Acts 15:16-17; Amos 9:11-12). He said, “Therefore my judgment is that we don't trouble those from among the Gentiles who turn to God,” and that they should write asking them to “abstain from the pollution of idols, from sexual immorality, from what is strangled, and from blood” (Acts 15:19-20).
+众人都安静下来，听巴拿巴和保罗讲神在外邦人中所做的事（徒 15:12）。<br>
+Everyone became silent and listened to Barnabas and Paul tell what God had done among the Gentiles (Acts 15:12).
 
-## 一封让人欢喜的信 | A letter that brought joy
+## 雅各的意见 | What James said
 
-会议写信说：“因为圣灵和我们定意不将别的重担放在你们身上，惟有几件事是不可少的”（徒 15:28）。信送到安提阿，“众人念了，因为信上安慰的话就欢喜了”（徒 15:30-31）。<br>
-The council wrote, “For it seemed good to the Holy Spirit, and to us, to lay no greater burden on you than these necessary things” (Acts 15:28). When the letter reached Antioch, “When they had read it, they rejoiced over the encouragement” (Acts 15:30-31).
+教会领袖雅各接着说话。他引用先知阿摩司的话：外邦人也要寻求主（徒 15:13-17）。阿摩司书 9:12 的文字和这里有些不同。他认为，不可难为归服神的外邦人（徒 15:19）。<br>
+James, a leader of the church, spoke next. He quoted the prophet Amos: Gentiles too will seek the Lord (Acts 15:13-17). The wording in Amos 9:12 differs somewhat from this. In his view they should not trouble the Gentiles who were turning to God (Acts 15:19).
 
-## 留给今天的教会 | For the church today
+他提议写信，请外邦信徒禁戒四件事：偶像的污秽、奸淫、勒死的牲畜和血（徒 15:20）。他又说，各城的会堂每逢安息日都念摩西的书（徒 15:21）。<br>
+He proposed a letter asking Gentile believers to keep away from four things: what idols had made unclean, sexual immorality, strangled animals, and blood (Acts 15:20). He added that the books of Moses are read in the synagogues of every city each Sabbath (Acts 15:21).
 
-这次会议确认了：得救是靠主耶稣的恩典，外邦人不必先成为犹太人。保罗在加拉太书里写道：“并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了”（加 3:28）。基督“将两下合而为一，拆毁了中间隔断的墙”（弗 2:14）。<br>
-This council confirmed that salvation is by the grace of the Lord Jesus, and that Gentiles need not first become Jews. In Galatians Paul wrote, “There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus” (Galatians 3:28). Christ “made both one, and broke down the middle wall of separation” (Ephesians 2:14).
+使徒、长老和全教会都同意，选了犹大和西拉去送信（徒 15:22）。<br>
+The apostles, the elders and the whole church agreed. They chose Judas and Silas to carry the letter (Acts 15:22).
 
-这次会议也给了一个处理分歧的例子：大家聚在一起，听经历、查考圣经、寻求圣灵的带领（徒 15:28），然后写下决定，用安慰的话传出去。“逐卷导读：加拉太书”一课讲同一个问题，“在次要的事上意见不同：罗马书 14 章”一课谈怎样在次要的事上彼此接纳。<br>
-The council also offers an example of handling disagreement: gathering together, listening to experience, searching Scripture, seeking the Holy Spirit's guidance (Acts 15:28), and then writing down the decision and sending it with words of encouragement. The book guide to Galatians addresses the same question, and the lesson on disagreeing on secondary matters discusses accepting one another on lesser issues.
+## 一封信 | A letter
+
+信上说，那几个人的话搅扰了安提阿的信徒，使徒和长老并没有吩咐他们这样说（徒 15:24）。信上又说：“圣灵和我们定意不将别的重担放在你们身上”。惟有那四件事“是不可少的”，要他们禁戒（徒 15:28-29）。<br>
+The letter said that the men who had troubled the believers in Antioch had not been told by the apostles and elders to say this (Acts 15:24). It also said that “it seemed good to the Holy Spirit, and to us, to lay no greater burden on you.” It called only those four things “necessary” and told them to keep away from them (Acts 15:28-29).
+
+后来的教会对吃血有不同的决定。692 年的特鲁洛会议仍然禁止吃血。1442 年的佛罗伦萨会议说，这条禁令是为使徒那个时候定的。<br>
+Later churches decided differently about eating blood. In 692 the Council in Trullo still forbade it. In 1442 the Council of Florence said that this ban was meant for the time of the apostles.
+
+## 信徒的欢喜 | The believers rejoice
+
+犹大和西拉把信带到安提阿。众人念了，“因为信上安慰的话就欢喜了”（徒 15:30-31）。外邦人不用先成为犹太人，就可以跟从耶稣。<br>
+Judas and Silas brought the letter to Antioch. When the people had read it, “they rejoiced over the encouragement” (Acts 15:30-31). Gentiles could follow Jesus without first becoming Jews.
+
+许多犹太信徒仍然热心遵守律法（徒 21:20）。保罗写信给加拉太的教会说，犹太人和希腊人“在基督耶稣里都成为一了”（加 3:28）。<br>
+Many Jewish believers were still zealous for the law (Acts 21:20). Paul wrote to the churches of Galatia that Jews and Greeks “are all one in Christ Jesus” (Galatians 3:28).

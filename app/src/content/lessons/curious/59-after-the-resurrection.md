@@ -3,77 +3,101 @@ title:
   zh: "复活以后的相遇：以马忤斯、多马和加利利海边"
   en: "Meetings after the resurrection: Emmaus, Thomas, and the Sea of Galilee"
 summary:
-  zh: "复活的耶稣在以马忤斯路上、在多马面前、在加利利海边与门徒相遇。他怎样对待灰心、疑惑和失败的人。"
-  en: "The risen Jesus meets his followers on the Emmaus road, before Thomas, and by the Sea of Galilee. How he treats the discouraged, the doubting and those who failed."
+  zh: "复活的耶稣在路上、在屋里、在海边遇见他的门徒。有人发愁，有人不信，有人曾经说不认识他。"
+  en: "The risen Jesus meets his disciples on a road, in a house and by a lake. Some are sad, one does not believe, and one had said that he did not know him."
 unit: jesus-cross
 order: 13
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: galilee-boat
+steps: true
+figures:
+  - { id: risen-meetings, section: 5 }
 scripture:
-  - ref: 路加福音 24:32
-    refEn: Luke 24:32
+  - ref: 路加福音 24:15-16
+    refEn: Luke 24:15-16
     text:
-      zh: "他们彼此说：“在路上，他和我们说话，给我们讲解圣经的时候，我们的心岂不是火热的吗？”"
-      en: "They said to one another, “Weren’t our hearts burning within us, while he spoke to us along the way, and while he opened the Scriptures to us?”"
-  - ref: 约翰福音 20:29
-    refEn: John 20:29
-    text:
-      zh: "耶稣对他说：“你因看见了我才信；那没有看见就信的有福了。”"
-      en: "Jesus said to him, “Because you have seen me, you have believed. Blessed are those who have not seen, and have believed.”"
+      zh: "正谈论相问的时候，耶稣亲自就近他们，和他们同行；只是他们的眼睛迷糊了，不认识他。"
+      en: "While they talked and questioned together, Jesus himself came near, and went with them. But their eyes were kept from recognizing him."
 reflect:
-  - { zh: "以马忤斯路上的门徒说：“我们素来所盼望的……”你有没有过盼望落空的时候？", en: "The disciples on the Emmaus road said, “we were hoping ...” Have you known hopes that seemed to come to nothing?" }
-  - { zh: "耶稣来到疑惑的多马面前。你可以怎样把自己的疑问带到耶稣面前？", en: "Jesus came to Thomas in his doubt. How might you bring your questions to Jesus?" }
+  - { zh: "去以马忤斯的两个人说：“我们素来所盼望……”（路 24:21）。你有没有过盼望落空的时候？", en: "The two on the way to Emmaus said, “we were hoping” (Luke 24:21). Have you known a time when your hopes came to nothing?" }
+  - { zh: "多马说出了他不信。你有什么疑问，想对谁说？", en: "Thomas said openly that he did not believe. What questions do you have, and to whom would you like to tell them?" }
 check:
-  - q: { zh: "以马忤斯路上的两个门徒是在什么时候认出耶稣的？", en: "When did the two disciples on the Emmaus road recognise Jesus?" }
+  - q: { zh: "去以马忤斯的路上，两个门徒没有认出同行的人是耶稣。他们后来在什么时候认出了他（路 24:30-31）？", en: "On the way to Emmaus two disciples did not know that the man walking with them was Jesus. When did they recognize him (Luke 24:30-31)?" }
+    section: 1
     options:
-      - { zh: "耶稣讲解摩西和先知书的时候", en: "When Jesus explained Moses and the prophets" }
-      - { zh: "耶稣在路上叫他们名字的时候", en: "When Jesus called their names on the road" }
-      - { zh: "耶稣擘饼递给他们的时候", en: "When Jesus broke the bread and gave it to them" }
+      - { zh: "他给他们讲解圣经的时候", en: "When he explained the Scriptures to them" }
+      - { zh: "他在路上叫他们名字的时候", en: "When he called them by name on the road" }
+      - { zh: "他擘开饼递给他们的时候", en: "When he broke bread and gave it to them" }
     answer: 2
-    explain: { zh: "耶稣一路给他们讲解经上指着自己的话，他们心里火热，却还没认出他。到了吃饭的时候，“耶稣拿起饼来，祝谢了，擘开，递给他们。他们的眼睛明亮了，这才认出他来”（路 24:30-31）。", en: "Jesus explained the Scriptures about himself on the road, and their hearts burned, yet they still did not recognize him. At the meal, “he took the bread and gave thanks. Breaking it, he gave it to them. Their eyes were opened and they recognized him” (Luke 24:30-31)." }
-  - q: { zh: "多马见到复活的耶稣时说了什么？", en: "What did Thomas say when he saw the risen Jesus?" }
+    explain: { zh: "坐席的时候，耶稣拿起饼来，祝谢了，擘开，递给他们，他们就认出他来（路 24:30-31）。他在路上讲解圣经的时候，他们的心是火热的，却还没有认出他（路 24:32）。", en: "At the table Jesus took bread, gave thanks, broke it and gave it to them, and they recognized him (Luke 24:30-31). When he explained the Scriptures on the road, their hearts burned within them, but they did not know him yet (Luke 24:32)." }
+  - q: { zh: "多马说，非摸到耶稣的钉痕，他总不信。过了八日，耶稣来了。他对多马说了什么（约 20:27）？", en: "Thomas said that he would not believe unless he could touch the marks of the nails. Eight days later Jesus came. What did he say to Thomas (John 20:27)?" }
+    section: 3
     options:
-      - { zh: "你是基督，永生神的儿子", en: "You are the Christ, the Son of the living God" }
-      - { zh: "我的主！我的神！", en: "My Lord and my God!" }
-      - { zh: "夫子，你真的复活了", en: "Teacher, you have really risen" }
-    answer: 1
-    explain: { zh: "多马说过不摸到钉痕就不信。八天以后耶稣请他来摸，多马说：“我的主！我的神！”（约 20:28）。“你是基督，永生神的儿子”是彼得在凯撒利亚·腓立比说的（太 16:16）。", en: "Thomas had said he would not believe without touching the nail marks. Eight days later Jesus invited him to touch, and Thomas said, “My Lord and my God!” (John 20:28). “You are the Christ, the Son of the living God” was Peter's confession at Caesarea Philippi (Matthew 16:16)." }
-  - q: { zh: "复活的耶稣在加利利海边为门徒预备了什么？", en: "What did the risen Jesus have ready for his disciples by the Sea of Galilee?" }
-    options:
-      - { zh: "炭火和早饭", en: "A charcoal fire and breakfast" }
-      - { zh: "一条新船", en: "A new boat" }
-      - { zh: "一封书信", en: "A letter" }
+      - { zh: "叫他伸手来摸，不要疑惑", en: "To reach out his hand and believe" }
+      - { zh: "叫他离开，不再作门徒", en: "To leave and be a disciple no longer" }
+      - { zh: "叫他去问别的门徒", en: "To go and ask the other disciples" }
     answer: 0
-    explain: { zh: "这一课说，岸上已经生了炭火，耶稣说：“你们来吃早饭”（约 21:12）。吃完以后，耶稣三次问曾经三次不认他的彼得：“你爱我吗？”", en: "The lesson says a charcoal fire was already burning on the shore, and Jesus said, Come and have breakfast (John 21:12). After they ate, Jesus asked Peter, who had denied him three times, three times whether he loved him." }
+    explain: { zh: "耶稣叫多马伸出指头和手来，又说：“不要疑惑，总要信！”（约 20:27）。", en: "Jesus told Thomas to reach out his finger and his hand, and said, “Don’t be unbelieving, but believing” (John 20:27)." }
+  - q: { zh: "复活的耶稣站在加利利海边，门徒从船上来到岸上。他们看见岸上有什么（约 21:9）？", en: "The risen Jesus stood by the Sea of Galilee, and the disciples came to land from their boat. What did they see there (John 21:9)?" }
+    section: 4
+    options:
+      - { zh: "一条新船和渔网", en: "A new boat and nets" }
+      - { zh: "炭火、鱼和饼", en: "A fire of coals, fish and bread" }
+      - { zh: "许多来听道的人", en: "Many people who had come to listen" }
+    answer: 1
+    explain: { zh: "岸上有炭火，上面有鱼，又有饼（约 21:9）。耶稣说：“你们来吃早饭”（约 21:12）。", en: "There was a fire of coals, with fish and bread laid on it (John 21:9). Jesus said, “Come and eat breakfast!” (John 21:12)." }
+  - type: match
+    q: { zh: "耶稣复活以后，这些话是谁说的？", en: "Who said these words after Jesus rose?" }
+    section: 5
+    pairs:
+      - { left: { zh: "去以马忤斯的门徒", en: "The disciples from the Emmaus road" }, right: { zh: "我们的心岂不是火热的吗", en: "Weren’t our hearts burning within us?" } }
+      - { left: { zh: "多马", en: "Thomas" }, right: { zh: "我的主！我的神！", en: "My Lord and my God!" } }
+      - { left: { zh: "耶稣所爱的那门徒", en: "The disciple whom Jesus loved" }, right: { zh: "是主！", en: "It’s the Lord!" } }
+      - { left: { zh: "彼得", en: "Peter" }, right: { zh: "你是无所不知的", en: "You know everything" } }
+    explain: { zh: "见路加福音 24:32、约翰福音 20:28、21:7 和 21:17。彼得这句话的下面是：“你知道我爱你。”", en: "See Luke 24:32, John 20:28, 21:7 and 21:17. Peter went on to say that Jesus knew his love for him." }
 ---
 
-## 以马忤斯路上 | On the road to Emmaus
+## 去以马忤斯的路上 | On the way to Emmaus
 
-复活的那一天，两个门徒走往以马忤斯，“正谈论相问的时候，耶稣亲自就近他们，和他们同行；只是他们的眼睛迷糊了，不认识他”（路 24:15-16）。他们“脸上带着愁容”，说：“我们素来所盼望、要赎以色列民的就是他！”（路 24:17-21）。<br>
-On the day of the resurrection two disciples were walking to Emmaus. “While they talked and questioned together, Jesus himself came near, and went with them. But their eyes were kept from recognizing him” (Luke 24:15-16). They looked sad and said, “we were hoping that it was he who would redeem Israel” (Luke 24:17-21).
+耶稣复活的那一天，两个门徒从耶路撒冷往以马忤斯村去（路 24:13）。其中一个名叫革流巴（路 24:18）。耶稣和他们同行，他们却不认识他（路 24:15-16）。<br>
+On the day Jesus rose, two disciples were walking from Jerusalem to a village called Emmaus (Luke 24:13). One of them was named Cleopas (Luke 24:18). Jesus walked with them, and they did not recognize him (Luke 24:15-16).
 
-耶稣“从摩西和众先知起，凡经上所指着自己的话都给他们讲解明白了”（路 24:27）。到了吃饭的时候，“耶稣拿起饼来，祝谢了，擘开，递给他们。他们的眼睛明亮了，这才认出他来”（路 24:30-31）。他们说：“在路上，他和我们说话，给我们讲解圣经的时候，我们的心岂不是火热的吗？”（路 24:32）。他们立刻回耶路撒冷，听见其他门徒说：“主果然复活，已经现给西门看了”（路 24:33-34）。<br>
-Jesus, “Beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself” (Luke 24:27). At the meal, “he took the bread and gave thanks. Breaking it, he gave it to them. Their eyes were opened and they recognized him” (Luke 24:30-31). They said, “Weren't our hearts burning within us, while he spoke to us along the way, and while he opened the Scriptures to us?” (Luke 24:32). They returned to Jerusalem at once and heard the others say, “The Lord is risen indeed, and has appeared to Simon!” (Luke 24:33-34).
+他们脸上带着愁容（路 24:17）。他们盼望耶稣来救赎以色列，他却被钉死了（路 24:20-21）。耶稣给他们讲解圣经里指着自己的话（路 24:27）。到了村子，他们请他住下（路 24:28-29）。<br>
+They looked sad (Luke 24:17). They had hoped that Jesus would redeem Israel, and he had been crucified (Luke 24:20-21). Jesus explained to them what the Scriptures say about him (Luke 24:27). When they reached the village, they asked him to stay (Luke 24:28-29).
 
-## 多马 | Thomas
+## 擘饼的时候 | When he broke the bread
 
-耶稣第一次向门徒显现的时候，多马不在。别人告诉他，他说：“我非看见他手上的钉痕，用指头探入那钉痕，又用手探入他的肋旁，我总不信”（约 20:25）。<br>
-When Jesus first appeared to the disciples, Thomas was absent. When they told him, he said, “Unless I see in his hands the print of the nails, put my finger into the print of the nails, and put my hand into his side, I will not believe” (John 20:25).
+耶稣拿起饼来，祝谢了，擘开，递给他们。他们这才认出他来，他就不见了（路 24:30-31）。他们说，耶稣在路上讲解圣经的时候，他们的心是火热的（路 24:32）。<br>
+Jesus took bread, gave thanks, broke it and gave it to them. Then they recognized him, and he vanished (Luke 24:30-31). They said that their hearts had burned within them while he explained the Scriptures on the way (Luke 24:32).
 
-“过了八日，门徒又在屋里，多马也和他们同在，门都关了。耶稣来，站在当中说：愿你们平安！”耶稣请多马伸出手来摸他的伤痕，劝他相信。多马说：“我的主！我的神！”（约 20:26-28）。耶稣说：“你因看见了我才信；那没有看见就信的有福了”（约 20:29）。<br>
-“After eight days again his disciples were inside and Thomas was with them. Jesus came, the doors being locked, and stood in the middle, and said, ‘Peace be to you.’” Jesus invited Thomas to reach out and touch his wounds, and urged him to believe. Thomas answered, “My Lord and my God!” (John 20:26-28). Jesus said, “Because you have seen me, you have believed. Blessed are those who have not seen, and have believed” (John 20:29).
+两个人立时起身回耶路撒冷。门徒告诉他们，主已经向彼得显现了（路 24:33-34）。彼得又叫西门。<br>
+The two got up at once and went back to Jerusalem. The disciples told them that the Lord had appeared to Peter, who is also called Simon (Luke 24:33-34).
 
-## 加利利海边的早饭 | Breakfast by the Sea of Galilee
+## 不在场的多马 | Thomas was not there
 
-几个门徒回到加利利打鱼，一夜没有打着什么。“天将亮的时候，耶稣站在岸上，门徒却不知道是耶稣。”他叫他们把网撒在船的右边，结果网里的鱼多得拉不上来。“耶稣所爱的那门徒对彼得说：是主！”彼得一听，就跳进海里（约 21:4-7）。<br>
-Several disciples went back to fishing in Galilee and caught nothing all night. “When day had already come, Jesus stood on the beach, yet the disciples didn't know that it was Jesus.” He told them to cast the net on the right side of the boat, and they could not haul it in for the number of fish. “That disciple therefore whom Jesus loved said to Peter, ‘It's the Lord!’” Peter threw himself into the sea (John 21:4-7).
+那天晚上，耶稣来到门徒当中，多马不在（约 20:19、24）。别的门徒对他说，他们看见了主。多马说，他要看见耶稣手上的钉痕，又要亲手摸到，不然他总不信（约 20:25）。<br>
+That evening Jesus came to the disciples, and Thomas was not with them (John 20:19, 24). The others told him that they had seen the Lord. Thomas said that he had to see the marks of the nails in Jesus' hands and touch them himself, or he would not believe (John 20:25).
 
-岸上已经生了炭火，耶稣说：“你们来吃早饭”（约 21:12）。吃完以后，耶稣三次问曾经三次不认他的彼得：“你爱我吗？”又把喂养羊群的事交给他（约 21:15-17）。“彼得：跌倒又被挽回的门徒”一课讲到这件事。<br>
-A charcoal fire was already burning on the shore, and Jesus said, “Come and eat breakfast!” (John 21:12). Afterwards Jesus asked Peter, who had denied him three times, three times, “Do you love me?” and entrusted him with feeding his sheep (John 21:15-17). The lesson on Peter discusses this.
+过了八日，门徒又在屋里，门都关了，多马也在。耶稣来，站在当中（约 20:26）。<br>
+Eight days later the disciples were in the house again with the doors locked, and Thomas was there. Jesus came and stood among them (John 20:26).
 
-## 许多的凭据 | Many proofs
+## 多马的回答，海边的早晨 | Thomas answers, and a morning by the lake
 
-路加说，耶稣受害之后，“用许多的凭据将自己活活地显给使徒看，四十天之久向他们显现，讲说神国的事”（徒 1:3）。保罗说，他“后来一时显给五百多弟兄看”（林前 15:6）。“第三天的早晨：耶稣复活了”和“耶稣真的复活了吗？”两课讲到更多。<br>
-Luke says that after his suffering Jesus “showed himself alive ... by many proofs, appearing to them over a period of forty days, and speaking about God's Kingdom” (Acts 1:3). Paul says he “appeared to over five hundred brothers at once” (1 Corinthians 15:6). The lessons on the third morning and on whether Jesus really rose say more.
+耶稣请多马伸手来摸他。多马说：“我的主！我的神！”（约 20:27-28）。经文没有说他摸了没有。耶稣说：“那没有看见就信的有福了”（约 20:29）。<br>
+Jesus told Thomas to reach out and touch him. Thomas answered, “My Lord and my God!” (John 20:27-28). The text does not say whether he touched him. Jesus said, “Blessed are those who have not seen, and have believed” (John 20:29).
+
+后来，彼得和另外六个门徒在加利利海打鱼。约翰叫它提比哩亚海（约 21:1-2）。他们一夜没有打着什么。天将亮的时候，岸上有一个人叫他们把网撒在船的右边。他们撒下网去，鱼多得拉不上来（约 21:3-6）。耶稣所爱的那门徒说：“是主！”彼得就跳进海里（约 21:7）。<br>
+Later Peter and six other disciples were fishing on the Sea of Galilee, which John calls the sea of Tiberias (John 21:1-2). They caught nothing all night. At daybreak a man on the shore told them to cast the net on the right side of the boat. They did, and there were too many fish to pull it in (John 21:3-6). The disciple whom Jesus loved said, “It’s the Lord!” and Peter jumped into the sea (John 21:7).
+
+## 你爱我吗？ | Do you love me?
+
+耶稣已经在岸上生了炭火，预备了鱼和饼。他请他们吃早饭（约 21:9、12）。<br>
+Jesus had a fire of coals ready on the shore, with fish and bread. He asked them to come and eat breakfast (John 21:9, 12).
+
+耶稣被捕的那天夜里，彼得三次说不认识他。现在耶稣三次问彼得：“你爱我吗？”第三次，彼得忧愁了，还是说耶稣知道他爱他（约 21:15-17）。耶稣说：“你喂养我的羊”（约 21:17）。<br>
+On the night of Jesus' arrest Peter had said three times that he did not know him. Now Jesus asked Peter three times about his love. The third time Peter was grieved, and he said again that Jesus knew his love (John 21:15-17). Jesus told him, “Feed my sheep” (John 21:17).
+
+使徒行传说，耶稣在四十天里向使徒显现，对他们讲神国的事（徒 1:3）。<br>
+Acts says that Jesus appeared to the apostles over forty days and spoke to them about God's Kingdom (Acts 1:3).

@@ -16,6 +16,10 @@ import { JESUS } from './openings7.ts';
 import { EXILE } from './openings5.ts';
 import { END } from './openings6.ts';
 import { MET } from './openings8.ts';
+import { PARABLES } from './openings10.ts';
+import { WEEK } from './openings9.ts';
+import { FIRST } from './openings11.ts';
+import { SENT } from './openings12.ts';
 
 export { TALL, WIDE, type Opening } from './openings-kit.ts';
 
@@ -345,6 +349,10 @@ const DRAWINGS: Record<string, () => Opening> = {
   ...EXILE,
   ...END,
   ...MET,
+  ...PARABLES,
+  ...WEEK,
+  ...FIRST,
+  ...SENT,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);
 

@@ -4785,10 +4785,6 @@
    "Princes shall come out of Egypt. Ethiopia shall hurry to stretch out her hands to God.",
    "埃及的公侯要出来朝见神；古实人要急忙举手祷告。"
   ],
-  "Psalms 69:21": [
-   "They also gave me poison for my food. In my thirst, they gave me vinegar to drink.",
-   "他们拿苦胆给我当食物；我渴了，他们拿醋给我喝。"
-  ],
   "Psalms 69:24": [
    "Pour out your indignation on them. Let the fierceness of your anger overtake them.",
    "求你将你的恼恨倒在他们身上，叫你的烈怒追上他们。"
@@ -5073,10 +5069,6 @@
    "Sing to Yahweh! Bless his name! Proclaim his salvation from day to day!",
    "要向耶和华歌唱，称颂他的名！天天传扬他的救恩！"
   ],
-  "Psalms 98:8": [
-   "Let the rivers clap their hands. Let the mountains sing for joy together.",
-   "愿大水拍手；愿诸山在耶和华面前一同欢呼；"
-  ],
   "Psalms 99:9": [
    "Exalt Yahweh, our God. Worship at his holy hill, for Yahweh, our God, is holy!",
    "你们要尊崇耶和华─我们的神，在他的圣山下拜，因为耶和华─我们的神本为圣！"
@@ -5276,6 +5268,10 @@
   "Psalms 118:24": [
    "This is the day that Yahweh has made. We will rejoice and be glad in it!",
    "这是耶和华所定的日子，我们在其中要高兴欢喜！"
+  ],
+  "Psalms 118:25": [
+   "Save us now, we beg you, Yahweh! Yahweh, we beg you, send prosperity now.",
+   "耶和华啊，求你拯救！耶和华啊，求你使我们亨通！"
   ],
   "Psalms 119:11": [
    "I have hidden your word in my heart, that I might not sin against you.",
@@ -6608,6 +6604,14 @@
   "Isaiah 55:11": [
    "so is my word that goes out of my mouth: it will not return to me void, but it will accomplish that which I please, and it will prosper in the thing I sent it to do.",
    "我口所出的话也必如此，决不徒然返回，却要成就我所喜悦的，在我发他去成就（发他去成就：或译所命定）的事上必然亨通。"
+  ],
+  "Isaiah 56:4": [
+   "For Yahweh says, “To the eunuchs who keep my Sabbaths, choose the things that please me, and hold fast to my covenant,",
+   "因为耶和华如此说：那些谨守我的安息日，拣选我所喜悦的事，持守我约的太监，"
+  ],
+  "Isaiah 56:5": [
+   "I will give them in my house and within my walls a memorial and a name better than of sons and of daughters. I will give them an everlasting name that will not be cut off.",
+   "我必使他们在我殿中，在我墙内，有记念，有名号，比有儿女的更美。我必赐他们永远的名，不能剪除。"
   ],
   "Isaiah 58:6": [
    "“Isn’t this the fast that I have chosen: to release the bonds of wickedness, to undo the straps of the yoke, to let the oppressed go free, and that you break every yoke?",
@@ -8597,49 +8601,9 @@
    "The Queen of the South will rise up in the judgment with this generation, and will condemn it, for she came from the ends of the earth to hear the wisdom of Solomon; and behold, someone greater than Solomon is here.",
    "当审判的时候，南方的女王要起来定这世代的罪，因为她从地极而来，要听所罗门的智慧话。看哪，在这里有一人比所罗门更大。」"
   ],
-  "Matthew 13:3": [
-   "He spoke to them many things in parables, saying, “Behold, a farmer went out to sow.",
-   "他用比喻对他们讲许多道理，说：「有一个撒种的出去撒种；"
-  ],
-  "Matthew 13:4": [
-   "As he sowed, some seeds fell by the roadside, and the birds came and devoured them.",
-   "撒的时候，有落在路旁的，飞鸟来吃尽了；"
-  ],
-  "Matthew 13:5": [
-   "Others fell on rocky ground, where they didn’t have much soil, and immediately they sprang up, because they had no depth of earth.",
-   "有落在土浅石头地上的，土既不深，发苗最快，"
-  ],
-  "Matthew 13:6": [
-   "When the sun had risen, they were scorched. Because they had no root, they withered away.",
-   "日头出来一晒，因为没有根，就枯干了；"
-  ],
-  "Matthew 13:7": [
-   "Others fell among thorns. The thorns grew up and choked them.",
-   "有落在荆棘里的，荆棘长起来，把它挤住了；"
-  ],
-  "Matthew 13:8": [
-   "Others fell on good soil, and yielded fruit: some one hundred times as much, some sixty, and some thirty.",
-   "又有落在好土里的，就结实，有一百倍的，有六十倍的，有三十倍的。"
-  ],
   "Matthew 13:15": [
    "for this people’s heart has grown callous, their ears are dull of hearing, they have closed their eyes; or else perhaps they might perceive with their eyes, hear with their ears, understand with their heart, and would turn again; and I would heal them.’",
    "因为这百姓油蒙了心，耳朵发沉，眼睛闭着，恐怕眼睛看见，耳朵听见，心里明白，回转过来，我就医治他们。"
-  ],
-  "Matthew 13:19": [
-   "When anyone hears the word of the Kingdom, and doesn’t understand it, the evil one comes, and snatches away that which has been sown in his heart. This is what was sown by the roadside.",
-   "凡听见天国道理不明白的，那恶者就来，把所撒在他心里的夺了去；这就是撒在路旁的了。"
-  ],
-  "Matthew 13:20": [
-   "What was sown on the rocky places, this is he who hears the word, and immediately with joy receives it;",
-   "撒在石头地上的，就是人听了道，当下欢喜领受，"
-  ],
-  "Matthew 13:21": [
-   "yet he has no root in himself, but endures for a while. When oppression or persecution arises because of the word, immediately he stumbles.",
-   "只因心里没有根，不过是暂时的，及至为道遭了患难，或是受了逼迫，立刻就跌倒了。"
-  ],
-  "Matthew 13:22": [
-   "What was sown among the thorns, this is he who hears the word, but the cares of this age and the deceitfulness of riches choke the word, and he becomes unfruitful.",
-   "撒在荆棘里的，就是人听了道，后来有世上的思虑、钱财的迷惑把道挤住了，不能结实。"
   ],
   "Matthew 13:23": [
    "What was sown on the good ground, this is he who hears the word, and understands it, who most certainly bears fruit, and produces, some one hundred times as much, some sixty, and some thirty.”",
@@ -8657,25 +8621,9 @@
    "which indeed is smaller than all seeds. But when it is grown, it is greater than the herbs, and becomes a tree, so that the birds of the air come and lodge in its branches.”",
    "这原是百种里最小的，等到长起来，却比各样的菜都大，且成了树，天上的飞鸟来宿在它的枝上。」"
   ],
-  "Matthew 13:33": [
-   "He spoke another parable to them. “The Kingdom of Heaven is like yeast, which a woman took, and hid in three measures of meal, until it was all leavened.”",
-   "他又对他们讲个比喻说：「天国好像面酵，有妇人拿来，藏在三斗面里，直等全团都发起来。」"
-  ],
-  "Matthew 13:34": [
-   "Jesus spoke all these things in parables to the multitudes; and without a parable, he didn’t speak to them,",
-   "这都是耶稣用比喻对众人说的话；若不用比喻，就不对他们说什么。"
-  ],
   "Matthew 13:44": [
    "“Again, the Kingdom of Heaven is like treasure hidden in the field, which a man found, and hid. In his joy, he goes and sells all that he has, and buys that field.",
    "「天国好像宝贝藏在地里，人遇见了就把它藏起来，欢欢喜喜地去变卖一切所有的，买这块地。"
-  ],
-  "Matthew 13:45": [
-   "“Again, the Kingdom of Heaven is like a man who is a merchant seeking fine pearls,",
-   "天国又好像买卖人寻找好珠子，"
-  ],
-  "Matthew 13:46": [
-   "who having found one pearl of great price, he went and sold all that he had, and bought it.",
-   "遇见一颗重价的珠子，就去变卖他一切所有的，买了这颗珠子。"
   ],
   "Matthew 13:47": [
    "“Again, the Kingdom of Heaven is like a dragnet, that was cast into the sea, and gathered some fish of every kind,",
@@ -8869,14 +8817,6 @@
    "When he had begun to reconcile, one was brought to him who owed him ten thousand talents.",
    "才算的时候，有人带了一个欠一千万银子的来。"
   ],
-  "Matthew 18:25": [
-   "But because he couldn’t pay, his lord commanded him to be sold, with his wife, his children, and all that he had, and payment to be made.",
-   "因为他没有什么偿还之物，主人吩咐把他和他妻子儿女，并一切所有的都卖了偿还。"
-  ],
-  "Matthew 18:26": [
-   "The servant therefore fell down and knelt before him, saying, ‘Lord, have patience with me, and I will repay you all!’",
-   "那仆人就俯伏拜他，说：『主啊，宽容我，将来我都要还清。』"
-  ],
   "Matthew 18:27": [
    "The lord of that servant, being moved with compassion, released him, and forgave him the debt.",
    "那仆人的主人就动了慈心，把他释放了，并且免了他的债。"
@@ -8885,14 +8825,6 @@
    "“But that servant went out, and found one of his fellow servants, who owed him one hundred denarii, and he grabbed him, and took him by the throat, saying, ‘Pay me what you owe!’",
    "「那仆人出来，遇见他的一个同伴欠他十两银子，便揪着他，掐住他的喉咙，说：『你把所欠的还我！』"
   ],
-  "Matthew 18:29": [
-   "“So his fellow servant fell down at his feet and begged him, saying, ‘Have patience with me, and I will repay you!’",
-   "他的同伴就俯伏央求他，说：『宽容我吧，将来我必还清。』"
-  ],
-  "Matthew 18:30": [
-   "He would not, but went and cast him into prison, until he should pay back that which was due.",
-   "他不肯，竟去把他下在监里，等他还了所欠的债。"
-  ],
   "Matthew 18:32": [
    "Then his lord called him in, and said to him, ‘You wicked servant! I forgave you all that debt, because you begged me.",
    "于是主人叫了他来，对他说：『你这恶奴才！你央求我，我就把你所欠的都免了，"
@@ -8900,10 +8832,6 @@
   "Matthew 18:33": [
    "Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?’",
    "你不应当怜恤你的同伴，像我怜恤你吗？』"
-  ],
-  "Matthew 18:35": [
-   "So my heavenly Father will also do to you, if you don’t each forgive your brother from your hearts for his misdeeds.”",
-   "你们各人若不从心里饶恕你的弟兄，我天父也要这样待你们了。」"
   ],
   "Matthew 19:4": [
    "He answered, “Haven’t you read that he who made them from the beginning made them male and female,",
@@ -8945,30 +8873,6 @@
    "About the eleventh hour he went out, and found others standing idle. He said to them, ‘Why do you stand here all day idle?’",
    "约在酉初出去，看见还有人站在那里，就问他们说：『你们为什么整天在这里闲站呢？』"
   ],
-  "Matthew 20:7": [
-   "“They said to him, ‘Because no one has hired us.’ “He said to them, ‘You also go into the vineyard, and you will receive whatever is right.’",
-   "他们说：『因为没有人雇我们。』他说：『你们也进葡萄园去。』"
-  ],
-  "Matthew 20:9": [
-   "“When those who were hired at about the eleventh hour came, they each received a denarius.",
-   "约在酉初雇的人来了，各人得了一钱银子。"
-  ],
-  "Matthew 20:10": [
-   "When the first came, they supposed that they would receive more; and they likewise each received a denarius.",
-   "及至那先雇的来了，他们以为必要多得；谁知也是各得一钱。"
-  ],
-  "Matthew 20:11": [
-   "When they received it, they murmured against the master of the household,",
-   "他们得了，就埋怨家主说："
-  ],
-  "Matthew 20:12": [
-   "saying, ‘These last have spent one hour, and you have made them equal to us, who have borne the burden of the day and the scorching heat!’",
-   "『我们整天劳苦受热，那后来的只做了一小时，你竟叫他们和我们一样吗？』"
-  ],
-  "Matthew 20:13": [
-   "“But he answered one of them, ‘Friend, I am doing you no wrong. Didn’t you agree with me for a denarius?",
-   "家主回答其中的一人说：『朋友，我不亏负你，你与我讲定的不是一钱银子吗？"
-  ],
   "Matthew 20:14": [
    "Take that which is yours, and go your way. It is my desire to give to this last just as much as to you.",
    "拿你的走吧！我给那后来的和给你一样，这是我愿意的。"
@@ -8981,9 +8885,13 @@
    "saying to them, “Go into the village that is opposite you, and immediately you will find a donkey tied, and a colt with her. Untie them, and bring them to me.",
    "耶稣就打发两个门徒，对他们说：「你们往对面村子里去，必看见一匹驴拴在那里，还有驴驹同在一处；你们解开，牵到我这里来。"
   ],
-  "Matthew 21:9": [
-   "The multitudes who went in front of him, and those who followed, kept shouting, “Hosanna to the son of David! Blessed is he who comes in the name of the Lord! Hosanna in the highest!”",
-   "前行后随的众人喊着说：和散那（原有求救的意思，在此是称颂的话）归于大卫的子孙！奉主名来的是应当称颂的！高高在上和散那！"
+  "Matthew 21:10": [
+   "When he had come into Jerusalem, all the city was stirred up, saying, “Who is this?”",
+   "耶稣既进了耶路撒冷，合城都惊动了，说：「这是谁？」"
+  ],
+  "Matthew 21:11": [
+   "The multitudes said, “This is the prophet, Jesus, from Nazareth of Galilee.”",
+   "众人说：「这是加利利拿撒勒的先知耶稣。」"
   ],
   "Matthew 21:31": [
    "Which of the two did the will of his father?” They said to him, “The first.” Jesus said to them, “Most certainly I tell you that the tax collectors and the prostitutes are entering into God’s Kingdom before you.",
@@ -8993,10 +8901,6 @@
    "Jesus said to them, “Did you never read in the Scriptures, ‘The stone which the builders rejected was made the head of the corner. This was from the Lord. It is marvelous in our eyes?’",
    "耶稣说：「经上写着：匠人所弃的石头已作了房角的头块石头。这是主所做的，在我们眼中看为希奇。这经你们没有念过吗？"
   ],
-  "Matthew 22:10": [
-   "Those servants went out into the highways, and gathered together as many as they found, both bad and good. The wedding was filled with guests.",
-   "那些仆人就出去，到大路上，凡遇见的，不论善恶都召聚了来，筵席上就坐满了客。"
-  ],
   "Matthew 22:11": [
    "But when the king came in to see the guests, he saw there a man who didn’t have on wedding clothing,",
    "王进来观看宾客，见那里有一个没有穿礼服的，"
@@ -9004,10 +8908,6 @@
   "Matthew 22:12": [
    "and he said to him, ‘Friend, how did you come in here not wearing wedding clothing?’ He was speechless.",
    "就对他说：『朋友，你到这里来怎么不穿礼服呢？』那人无言可答。"
-  ],
-  "Matthew 22:14": [
-   "For many are called, but few chosen.”",
-   "因为被召的人多，选上的人少。」"
   ],
   "Matthew 22:23": [
    "On that day Sadducees (those who say that there is no resurrection) came to him. They asked him,",
@@ -9077,10 +8977,6 @@
    "But he answered them, “You see all of these things, don’t you? Most certainly I tell you, there will not be left here one stone on another, that will not be thrown down.”",
    "耶稣对他们说：「你们不是看见这殿宇吗？我实在告诉你们，将来在这里没有一块石头留在石头上，不被拆毁了。」"
   ],
-  "Matthew 24:3": [
-   "As he sat on the Mount of Olives, the disciples came to him privately, saying, “Tell us, when will these things be? What is the sign of your coming, and of the end of the age?”",
-   "耶稣在橄榄山上坐着，门徒暗暗地来说：「请告诉我们，什么时候有这些事？你降临和世界的末了有什么预兆呢？」"
-  ],
   "Matthew 24:13": [
    "But he who endures to the end will be saved.",
    "惟有忍耐到底的，必然得救。"
@@ -9109,17 +9005,9 @@
    "“As the days of Noah were, so will the coming of the Son of Man be.",
    "挪亚的日子怎样，人子降临也要怎样。"
   ],
-  "Matthew 24:42": [
-   "Watch therefore, for you don’t know in what hour your Lord comes.",
-   "所以，你们要警醒，因为不知道你们的主是哪一天来到。"
-  ],
   "Matthew 25:1": [
    "“Then the Kingdom of Heaven will be like ten virgins, who took their lamps, and went out to meet the bridegroom.",
    "「那时，天国好比十个童女拿着灯出去迎接新郎。"
-  ],
-  "Matthew 25:2": [
-   "Five of them were foolish, and five were wise.",
-   "其中有五个是愚拙的，五个是聪明的。"
   ],
   "Matthew 25:3": [
    "Those who were foolish, when they took their lamps, took no oil with them,",
@@ -9149,25 +9037,9 @@
    "Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming.",
    "所以，你们要警醒；因为那日子，那时辰，你们不知道。」"
   ],
-  "Matthew 25:14": [
-   "“For it is like a man, going into another country, who called his own servants, and entrusted his goods to them.",
-   "「天国又好比一个人要往外国去，就叫了仆人来，把他的家业交给他们，"
-  ],
-  "Matthew 25:15": [
-   "To one he gave five talents, to another two, to another one; to each according to his own ability. Then he went on his journey.",
-   "按着各人的才干给他们银子：一个给了五千，一个给了二千，一个给了一千，就往外国去了。"
-  ],
   "Matthew 25:21": [
    "“His lord said to him, ‘Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things. Enter into the joy of your lord.’",
    "主人说：『好，你这又良善又忠心的仆人，你在不多的事上有忠心，我要把许多事派你管理；可以进来享受你主人的快乐。』"
-  ],
-  "Matthew 25:24": [
-   "“He also who had received the one talent came and said, ‘Lord, I knew you that you are a hard man, reaping where you didn’t sow, and gathering where you didn’t scatter.",
-   "那领一千的也来，说：『主啊，我知道你是忍心的人，没有种的地方要收割，没有散的地方要聚敛，"
-  ],
-  "Matthew 25:25": [
-   "I was afraid, and went away and hid your talent in the earth. Behold, you have what is yours.’",
-   "我就害怕，去把你的一千银子埋藏在地里。请看，你的原银子在这里。』"
   ],
   "Matthew 25:27": [
    "You ought therefore to have deposited my money with the bankers, and at my coming I should have received back my own with interest.",
@@ -9189,18 +9061,6 @@
    "I was naked, and you clothed me. I was sick, and you visited me. I was in prison, and you came to me.’",
    "我赤身露体，你们给我穿；我病了，你们看顾我；我在监里，你们来看我。』"
   ],
-  "Matthew 25:37": [
-   "“Then the righteous will answer him, saying, ‘Lord, when did we see you hungry, and feed you; or thirsty, and give you a drink?",
-   "义人就回答说：『主啊，我们什么时候见你饿了，给你吃，渴了，给你喝？"
-  ],
-  "Matthew 25:38": [
-   "When did we see you as a stranger, and take you in; or naked, and clothe you?",
-   "什么时候见你作客旅，留你住，或是赤身露体，给你穿？"
-  ],
-  "Matthew 25:39": [
-   "When did we see you sick, or in prison, and come to you?’",
-   "又什么时候见你病了，或是在监里，来看你呢？』"
-  ],
   "Matthew 25:40": [
    "“The King will answer them, ‘Most certainly I tell you, because you did it to one of the least of these my brothers, you did it to me.’",
    "王要回答说：『我实在告诉你们，这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了。』"
@@ -9212,6 +9072,10 @@
   "Matthew 26:15": [
    "and said, “What are you willing to give me, that I should deliver him to you?” They weighed out for him thirty pieces of silver.",
    "「我把他交给你们，你们愿意给我多少钱？」他们就给了他三十块钱。"
+  ],
+  "Matthew 26:22": [
+   "They were exceedingly sorrowful, and each began to ask him, “It isn’t me, is it, Lord?”",
+   "他们就甚忧愁，一个一个地问他说：「主，是我吗？」"
   ],
   "Matthew 26:28": [
    "for this is my blood of the new covenant, which is poured out for many for the remission of sins.",
@@ -9228,6 +9092,10 @@
   "Matthew 26:36": [
    "Then Jesus came with them to a place called Gethsemane, and said to his disciples, “Sit here, while I go there and pray.”",
    "耶稣同门徒来到一个地方，名叫客西马尼，就对他们说：「你们坐在这里，等我到那边去祷告。」"
+  ],
+  "Matthew 26:37": [
+   "He took with him Peter and the two sons of Zebedee, and began to be sorrowful and severely troubled.",
+   "于是带着彼得和西庇太的两个儿子同去，就忧愁起来，极其难过，"
   ],
   "Matthew 26:38": [
    "Then he said to them, “My soul is exceedingly sorrowful, even to death. Stay here, and watch with me.”",
@@ -9249,21 +9117,9 @@
    "Again, a second time he went away, and prayed, saying, “My Father, if this cup can’t pass away from me unless I drink it, your desire be done.”",
    "第二次又去祷告说：「我父啊，这杯若不能离开我，必要我喝，就愿你的意旨成全。」"
   ],
-  "Matthew 26:48": [
-   "Now he who betrayed him gave them a sign, saying, “Whoever I kiss, he is the one. Seize him.”",
-   "那卖耶稣的给了他们一个暗号，说：「我与谁亲嘴，谁就是他。你们可以拿住他。」"
-  ],
-  "Matthew 26:49": [
-   "Immediately he came to Jesus, and said, “Hail, Rabbi!” and kissed him.",
-   "犹大随即到耶稣跟前，说：「请拉比安」，就与他亲嘴。"
-  ],
   "Matthew 26:52": [
    "Then Jesus said to him, “Put your sword back into its place, for all those who take the sword will die by the sword.",
    "耶稣对他说：「收刀入鞘吧！凡动刀的，必死在刀下。"
-  ],
-  "Matthew 26:56": [
-   "But all this has happened that the Scriptures of the prophets might be fulfilled.” Then all the disciples left him and fled.",
-   "但这一切的事成就了，为要应验先知书上的话。」当下，门徒都离开他逃走了。"
   ],
   "Matthew 27:3": [
    "Then Judas, who betrayed him, when he saw that Jesus was condemned, felt remorse, and brought back the thirty pieces of silver to the chief priests and elders,",
@@ -9304,6 +9160,10 @@
   "Matthew 27:66": [
    "So they went with the guard and made the tomb secure, sealing the stone.",
    "他们就带着看守的兵同去，封了石头，将坟墓把守妥当。"
+  ],
+  "Matthew 28:1": [
+   "Now after the Sabbath, as it began to dawn on the first day of the week, Mary Magdalene and the other Mary came to see the tomb.",
+   "安息日将尽，七日的头一日，天快亮的时候，抹大拉的马利亚和那个马利亚来看坟墓。"
   ],
   "Matthew 28:8": [
    "They departed quickly from the tomb with fear and great joy, and ran to bring his disciples word.",
@@ -9489,10 +9349,6 @@
    "He appointed twelve, that they might be with him, and that he might send them out to preach,",
    "他就设立十二个人，要他们常和自己同在，也要差他们去传道，"
   ],
-  "Mark 3:19": [
-   "and Judas Iscariot, who also betrayed him. Then he came into a house.",
-   "还有卖耶稣的加略人犹大。"
-  ],
   "Mark 3:22": [
    "The scribes who came down from Jerusalem said, “He has Beelzebul,” and, “By the prince of the demons he casts out the demons.”",
    "从耶路撒冷下来的文士说：「他是被别西卜附着」；又说：「他是靠着鬼王赶鬼。」"
@@ -9536,14 +9392,6 @@
   "Mark 4:27": [
    "and should sleep and rise night and day, and the seed should spring up and grow, though he doesn’t know how.",
    "黑夜睡觉，白日起来，这种就发芽渐长，那人却不晓得如何这样。"
-  ],
-  "Mark 4:28": [
-   "For the earth bears fruit: first the blade, then the ear, then the full grain in the ear.",
-   "地生五谷是出于自然的：先发苗，后长穗，再后穗上结成饱满的子粒；"
-  ],
-  "Mark 4:29": [
-   "But when the fruit is ripe, immediately he puts in the sickle, because the harvest has come.”",
-   "谷既熟了，就用镰刀去割，因为收成的时候到了。」"
   ],
   "Mark 4:33": [
    "With many such parables he spoke the word to them, as they were able to hear it.",
@@ -9901,6 +9749,14 @@
    "Jesus said to him, “Go your way. Your faith has made you well.” Immediately he received his sight, and followed Jesus on the way.",
    "耶稣说：「你去吧！你的信救了你了。」瞎子立刻看见了，就在路上跟随耶稣。"
   ],
+  "Mark 11:7": [
+   "They brought the young donkey to Jesus, and threw their garments on it, and Jesus sat on it.",
+   "他们把驴驹牵到耶稣那里，把自己的衣服搭在上面，耶稣就骑上。"
+  ],
+  "Mark 11:8": [
+   "Many spread their garments on the way, and others were cutting down branches from the trees, and spreading them on the road.",
+   "有许多人把衣服铺在路上，也有人把田间的树枝砍下来，铺在路上。"
+  ],
   "Mark 11:9": [
    "Those who went in front, and those who followed, cried out, “Hosanna! Blessed is he who comes in the name of the Lord!",
    "前行后随的人都喊着说：和散那（和散那：原有求救的意思，在此乃是称颂的话）！奉主名来的是应当称颂的！"
@@ -9925,10 +9781,6 @@
    "They sent some of the Pharisees and the Herodians to him, that they might trap him with words.",
    "后来，他们打发几个法利赛人和几个希律党的人到耶稣那里，要就着他的话陷害他。"
   ],
-  "Mark 12:14": [
-   "When they had come, they asked him, “Teacher, we know that you are honest, and don’t defer to anyone; for you aren’t partial to anyone, but truly teach the way of God. Is it lawful to pay taxes to Caesar, or not?",
-   "他们来了，就对他说：「夫子，我们知道你是诚实的，什么人你都不徇情面；因为你不看人的外貌，乃是诚诚实实传神的道。纳税给凯撒可以不可以？"
-  ],
   "Mark 12:15": [
    "Shall we give, or shall we not give?” But he, knowing their hypocrisy, said to them, “Why do you test me? Bring me a denarius, that I may see it.”",
    "我们该纳不该纳？」耶稣知道他们的假意，就对他们说：「你们为什么试探我？拿一个银钱来给我看！」"
@@ -9941,14 +9793,6 @@
    "Jesus answered them, “Render to Caesar the things that are Caesar’s, and to God the things that are God’s.” They marveled greatly at him.",
    "耶稣说：「凯撒的物当归给凯撒，神的物当归给神。」他们就很希奇他。"
   ],
-  "Mark 12:18": [
-   "Some Sadducees, who say that there is no resurrection, came to him. They asked him, saying,",
-   "撒都该人常说没有复活的事。他们来问耶稣说："
-  ],
-  "Mark 12:24": [
-   "Jesus answered them, “Isn’t this because you are mistaken, not knowing the Scriptures, nor the power of God?",
-   "耶稣说：「你们所以错了，岂不是因为不明白圣经，不晓得神的大能吗？"
-  ],
   "Mark 12:25": [
    "For when they will rise from the dead, they neither marry, nor are given in marriage, but are like angels in heaven.",
    "人从死里复活，也不娶也不嫁，乃像天上的使者一样。"
@@ -9960,10 +9804,6 @@
   "Mark 12:27": [
    "He is not the God of the dead, but of the living. You are therefore badly mistaken.”",
    "神不是死人的神，乃是活人的神。你们是大错了。」"
-  ],
-  "Mark 12:28": [
-   "One of the scribes came, and heard them questioning together, and knowing that he had answered them well, asked him, “Which commandment is the greatest of all?”",
-   "有一个文士来，听见他们辩论，晓得耶稣回答的好，就问他说：「诫命中哪是第一要紧的呢？」"
   ],
   "Mark 12:29": [
    "Jesus answered, “The greatest is, ‘Hear, Israel, the Lord our God, the Lord is one:",
@@ -9988,14 +9828,6 @@
   "Mark 12:34": [
    "When Jesus saw that he answered wisely, he said to him, “You are not far from God’s Kingdom.” No one dared ask him any question after that.",
    "耶稣见他回答的有智慧，就对他说：「你离神的国不远了。」从此以后，没有人敢再问他什么。"
-  ],
-  "Mark 12:38": [
-   "In his teaching he said to them, “Beware of the scribes, who like to walk in long robes, and to get greetings in the marketplaces,",
-   "耶稣在教训之间，说：「你们要防备文士；他们好穿长衣游行，喜爱人在街市上问他们的安，"
-  ],
-  "Mark 12:39": [
-   "and the best seats in the synagogues, and the best places at feasts:",
-   "又喜爱会堂里的高位，筵席上的首座。"
   ],
   "Mark 12:40": [
    "those who devour widows’ houses, and for a pretense make long prayers. These will receive greater condemnation.”",
@@ -10041,25 +9873,13 @@
    "Watch, keep alert, and pray; for you don’t know when the time is.",
    "你们要谨慎，警醒祈祷，因为你们不晓得那日期几时来到。"
   ],
-  "Mark 14:1": [
-   "It was now two days before the feast of the Passover and the unleavened bread, and the chief priests and the scribes sought how they might seize him by deception, and kill him.",
-   "过两天是逾越节，又是除酵节，祭司长和文士想法子怎么用诡计捉拿耶稣，杀他。"
-  ],
-  "Mark 14:3": [
-   "While he was at Bethany, in the house of Simon the leper, as he sat at the table, a woman came having an alabaster jar of ointment of pure nard—very costly. She broke the jar, and poured it over his head.",
-   "耶稣在伯大尼长大痲疯的西门家里坐席的时候，有一个女人拿着一玉瓶至贵的真哪哒香膏来，打破玉瓶，把膏浇在耶稣的头上。"
-  ],
-  "Mark 14:4": [
-   "But there were some who were indignant among themselves, saying, “Why has this ointment been wasted?",
-   "有几个人心中很不喜悦，说：「何用这样枉费香膏呢？"
-  ],
-  "Mark 14:5": [
-   "For this might have been sold for more than three hundred denarii, and given to the poor.” So they grumbled against her.",
-   "这香膏可以卖三十多两银子赒济穷人。」他们就向那女人生气。"
-  ],
   "Mark 14:6": [
    "But Jesus said, “Leave her alone. Why do you trouble her? She has done a good work for me.",
    "耶稣说：「由她吧！为什么难为她呢？她在我身上做的是一件美事。"
+  ],
+  "Mark 14:7": [
+   "For you always have the poor with you, and whenever you want to, you can do them good; but you will not always have me.",
+   "因为常有穷人和你们同在，要向他们行善随时都可以；只是你们不常有我。"
   ],
   "Mark 14:8": [
    "She has done what she could. She has anointed my body beforehand for the burying.",
@@ -10113,10 +9933,6 @@
    "Now the chief priests and the whole council sought witnesses against Jesus to put him to death, and found none.",
    "祭司长和全公会寻找见证控告耶稣，要治死他，却寻不着。"
   ],
-  "Mark 14:56": [
-   "For many gave false testimony against him, and their testimony didn’t agree with each other.",
-   "因为有好些人作假见证告他，只是他们的见证各不相合。"
-  ],
   "Mark 14:61": [
    "But he stayed quiet, and answered nothing. Again the high priest asked him, “Are you the Christ, the Son of the Blessed?”",
    "耶稣却不言语，一句也不回答。大祭司又问他说：「你是那当称颂者的儿子基督不是？」"
@@ -10132,18 +9948,6 @@
   "Mark 14:64": [
    "You have heard the blasphemy! What do you think?” They all condemned him to be worthy of death.",
    "你们已经听见他这僭妄的话了。你们的意见如何？」他们都定他该死的罪。"
-  ],
-  "Mark 15:7": [
-   "There was one called Barabbas, bound with his fellow insurgents, men who in the insurrection had committed murder.",
-   "有一个人名叫巴拉巴，和作乱的人一同捆绑。他们做乱的时候，曾杀过人。"
-  ],
-  "Mark 15:10": [
-   "For he perceived that for envy the chief priests had delivered him up.",
-   "他原晓得，祭司长是因为嫉妒才把耶稣解了来。"
-  ],
-  "Mark 15:14": [
-   "Pilate said to them, “Why, what evil has he done?” But they cried out exceedingly, “Crucify him!”",
-   "彼拉多说：「为什么呢？他做了什么恶事呢？」他们便极力地喊着说：「把他钉十字架！」"
   ],
   "Mark 15:15": [
    "Pilate, wishing to please the multitude, released Barabbas to them, and handed over Jesus, when he had flogged him, to be crucified.",
@@ -10729,10 +10533,6 @@
    "But Jesus said to him, “No one, having put his hand to the plow, and looking back, is fit for God’s Kingdom.”",
    "耶稣说：「手扶着犁向后看的，不配进神的国。」"
   ],
-  "Luke 10:25": [
-   "Behold, a certain lawyer stood up and tested him, saying, “Teacher, what shall I do to inherit eternal life?”",
-   "有一个律法师起来试探耶稣，说：「夫子！我该做什么才可以承受永生？」"
-  ],
   "Luke 10:26": [
    "He said to him, “What is written in the law? How do you read it?”",
    "耶稣对他说：「律法上写的是什么？你念的是怎样呢？」"
@@ -10801,29 +10601,13 @@
    "When he finished praying in a certain place, one of his disciples said to him, “Lord, teach us to pray, just as John also taught his disciples.”",
    "耶稣在一个地方祷告；祷告完了，有个门徒对他说：「求主教导我们祷告，像约翰教导他的门徒。」"
   ],
-  "Luke 11:5": [
-   "He said to them, “Which of you, if you go to a friend at midnight, and tell him, ‘Friend, lend me three loaves of bread,",
-   "耶稣又说：「你们中间谁有一个朋友半夜到他那里去，说：『朋友！请借给我三个饼；"
-  ],
-  "Luke 11:6": [
-   "for a friend of mine has come to me from a journey, and I have nothing to set before him,’",
-   "因为我有一个朋友行路，来到我这里，我没有什么给他摆上。』"
-  ],
   "Luke 11:7": [
    "and he from within will answer and say, ‘Don’t bother me. The door is now shut, and my children are with me in bed. I can’t get up and give it to you’?",
    "那人在里面回答说：『不要搅扰我，门已经关闭，孩子们也同我在床上了，我不能起来给你。』"
   ],
-  "Luke 11:8": [
-   "I tell you, although he will not rise and give it to him because he is his friend, yet because of his persistence, he will get up and give him as many as he needs.",
-   "我告诉你们，虽不因他是朋友起来给他，但因他情词迫切地直求，就必起来照他所需用的给他。"
-  ],
   "Luke 11:9": [
    "“I tell you, keep asking, and it will be given you. Keep seeking, and you will find. Keep knocking, and it will be opened to you.",
    "我又告诉你们，你们祈求，就给你们；寻找，就寻见；叩门，就给你们开门。"
-  ],
-  "Luke 11:13": [
-   "If you then, being evil, know how to give good gifts to your children, how much more will your heavenly Father give the Holy Spirit to those who ask him?”",
-   "你们虽然不好，尚且知道拿好东西给儿女；何况天父，岂不更将圣灵给求他的人吗？」"
   ],
   "Luke 12:3": [
    "Therefore whatever you have said in the darkness will be heard in the light. What you have spoken in the ear in the inner rooms will be proclaimed on the housetops.",
@@ -10849,18 +10633,6 @@
    "He said to them, “Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses.”",
    "于是对众人说：「你们要谨慎自守，免去一切的贪心，因为人的生命不在乎家道丰富。」"
   ],
-  "Luke 12:16": [
-   "He spoke a parable to them, saying, “The ground of a certain rich man produced abundantly.",
-   "就用比喻对他们说：「有一个财主田产丰盛；"
-  ],
-  "Luke 12:17": [
-   "He reasoned within himself, saying, ‘What will I do, because I don’t have room to store my crops?’",
-   "自己心里思想说：『我的出产没有地方收藏，怎么办呢？』"
-  ],
-  "Luke 12:18": [
-   "He said, ‘This is what I will do. I will pull down my barns, build bigger ones, and there I will store all my grain and my goods.",
-   "又说：『我要这么办：要把我的仓房拆了，另盖更大的，在那里好收藏我一切的粮食和财物，"
-  ],
   "Luke 12:19": [
    "I will tell my soul, “Soul, you have many goods laid up for many years. Take your ease, eat, drink, and be merry.” ’",
    "然后要对我的灵魂说：灵魂哪，你有许多财物积存，可作多年的费用，只管安安逸逸地吃喝快乐吧！』"
@@ -10872,14 +10644,6 @@
   "Luke 12:21": [
    "So is he who lays up treasure for himself, and is not rich toward God.”",
    "凡为自己积财，在神面前却不富足的，也是这样。」"
-  ],
-  "Luke 12:33": [
-   "Sell that which you have, and give gifts to the needy. Make for yourselves purses which don’t grow old, a treasure in the heavens that doesn’t fail, where no thief approaches, neither moth destroys.",
-   "你们要变卖所有的赒济人，为自己预备永不坏的钱囊，用不尽的财宝在天上，就是贼不能近、虫不能蛀的地方。"
-  ],
-  "Luke 12:34": [
-   "For where your treasure is, there will your heart be also.",
-   "因为，你们的财宝在哪里，你们的心也在那里。」"
   ],
   "Luke 12:35": [
    "“Let your waist be dressed and your lamps burning.",
@@ -10925,10 +10689,6 @@
    "He said to them, “Go and tell that fox, ‘Behold, I cast out demons and perform cures today and tomorrow, and the third day I complete my mission.",
    "耶稣说：「你们去告诉那个狐狸说：『今天、明天我赶鬼治病，第三天我的事就成全了。』"
   ],
-  "Luke 14:1": [
-   "When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him.",
-   "安息日，耶稣到一个法利赛人的首领家里去吃饭，他们就窥探他。"
-  ],
   "Luke 14:10": [
    "But when you are invited, go and sit in the lowest place, so that when he who invited you comes, he may tell you, ‘Friend, move up higher.’ Then you will be honored in the presence of all who sit at the table with you.",
    "你被请的时候，就去坐在末位上，好叫那请你的人来对你说：『朋友，请上座。』那时，你在同席的人面前就有光彩了。"
@@ -10972,10 +10732,6 @@
   "Luke 14:21": [
    "“That servant came, and told his lord these things. Then the master of the house, being angry, said to his servant, ‘Go out quickly into the streets and lanes of the city, and bring in the poor, maimed, blind, and lame.’",
    "那仆人回来，把这事都告诉了主人。家主就动怒，对仆人说：『快出去，到城里大街小巷，领那贫穷的、残废的、瞎眼的、瘸腿的来。』"
-  ],
-  "Luke 14:22": [
-   "“The servant said, ‘Lord, it is done as you commanded, and there is still room.’",
-   "仆人说：『主啊，你所吩咐的已经办了，还有空座。』"
   ],
   "Luke 14:23": [
    "“The lord said to the servant, ‘Go out into the highways and hedges, and compel them to come in, that my house may be filled.",
@@ -11049,10 +10805,6 @@
    "for this, my son, was dead, and is alive again. He was lost, and is found.’ Then they began to celebrate.",
    "因为我这个儿子是死而复活，失而又得的。』他们就快乐起来。"
   ],
-  "Luke 15:28": [
-   "But he was angry, and would not go in. Therefore his father came out, and begged him.",
-   "大儿子却生气，不肯进去；他父亲就出来劝他。"
-  ],
   "Luke 15:29": [
    "But he answered his father, ‘Behold, these many years I have served you, and I never disobeyed a commandment of yours, but you never gave me a goat, that I might celebrate with my friends.",
    "他对父亲说：『我服事你这多年，从来没有违背过你的命，你并没有给我一只山羊羔，叫我和朋友一同快乐。"
@@ -11072,22 +10824,6 @@
   "Luke 16:10": [
    "He who is faithful in a very little is faithful also in much. He who is dishonest in a very little is also dishonest in much.",
    "人在最小的事上忠心，在大事上也忠心；在最小的事上不义，在大事上也不义。"
-  ],
-  "Luke 16:19": [
-   "“Now there was a certain rich man, and he was clothed in purple and fine linen, living in luxury every day.",
-   "「有一个财主穿着紫色袍和细麻布衣服，天天奢华宴乐。"
-  ],
-  "Luke 16:20": [
-   "A certain beggar, named Lazarus, was taken to his gate, full of sores,",
-   "又有一个讨饭的，名叫拉撒路，浑身生疮，被人放在财主门口，"
-  ],
-  "Luke 16:21": [
-   "and desiring to be fed with the crumbs that fell from the rich man’s table. Yes, even the dogs came and licked his sores.",
-   "要得财主桌子上掉下来的零碎充饥；并且狗来舔他的疮。"
-  ],
-  "Luke 16:25": [
-   "“But Abraham said, ‘Son, remember that you, in your lifetime, received your good things, and Lazarus, in the same way, bad things. But here he is now comforted, and you are in anguish.",
-   "亚伯拉罕说：『儿啊，你该回想你生前享过福，拉撒路也受过苦；如今他在这里得安慰，你倒受痛苦。"
   ],
   "Luke 16:31": [
    "“He said to him, ‘If they don’t listen to Moses and the prophets, neither will they be persuaded if one rises from the dead.’ ”",
@@ -11137,33 +10873,13 @@
    "He also spoke a parable to them that they must always pray, and not give up,",
    "耶稣设一个比喻，是要人常常祷告，不可灰心。"
   ],
-  "Luke 18:2": [
-   "saying, “There was a judge in a certain city who didn’t fear God, and didn’t respect man.",
-   "说：「某城里有一个官，不惧怕神，也不尊重世人。"
-  ],
   "Luke 18:3": [
    "A widow was in that city, and she often came to him, saying, ‘Defend me from my adversary!’",
    "那城里有个寡妇，常到他那里，说：『我有一个对头，求你给我伸冤。』"
   ],
-  "Luke 18:4": [
-   "He wouldn’t for a while, but afterward he said to himself, ‘Though I neither fear God, nor respect man,",
-   "他多日不准，后来心里说：『我虽不惧怕神，也不尊重世人，"
-  ],
-  "Luke 18:5": [
-   "yet because this widow bothers me, I will defend her, or else she will wear me out by her continual coming.’ ”",
-   "只因这寡妇烦扰我，我就给她伸冤吧，免得她常来缠磨我！』」"
-  ],
   "Luke 18:7": [
    "Won’t God avenge his chosen ones who are crying out to him day and night, and yet he exercises patience with them?",
    "神的选民昼夜呼吁他，他纵然为他们忍了多时，岂不终久给他们伸冤吗？"
-  ],
-  "Luke 18:8": [
-   "I tell you that he will avenge them quickly. Nevertheless, when the Son of Man comes, will he find faith on the earth?”",
-   "我告诉你们，要快快地给他们伸冤了。然而，人子来的时候，遇得见世上有信德吗？」"
-  ],
-  "Luke 18:9": [
-   "He spoke also this parable to certain people who were convinced of their own righteousness, and who despised all others.",
-   "耶稣向那些仗着自己是义人，藐视别人的，设一个比喻，"
   ],
   "Luke 18:10": [
    "“Two men went up into the temple to pray; one was a Pharisee, and the other was a tax collector.",
@@ -11233,10 +10949,6 @@
    "Now he is not the God of the dead, but of the living, for all are alive to him.”",
    "神原不是死人的神，乃是活人的神；因为在他那里（那里：或译看来），人都是活的。」"
   ],
-  "Luke 22:3": [
-   "Satan entered into Judas, who was also called Iscariot, who was counted with the twelve.",
-   "这时，撒但入了那称为加略人犹大的心；他本是十二门徒里的一个。"
-  ],
   "Luke 22:19": [
    "He took bread, and when he had given thanks, he broke, and gave it to them, saying, “This is my body which is given for you. Do this in memory of me.”",
    "又拿起饼来，祝谢了，就擘开，递给他们，说：「这是我的身体，为你们舍的，你们也应当如此行，为的是记念我。」"
@@ -11245,9 +10957,9 @@
    "Likewise, he took the cup after supper, saying, “This cup is the new covenant in my blood, which is poured out for you.",
    "饭后也照样拿起杯来，说：「这杯是用我血所立的新约，是为你们流出来的。"
   ],
-  "Luke 22:26": [
-   "But not so with you. But one who is the greater among you, let him become as the younger, and one who is governing, as one who serves.",
-   "但你们不可这样；你们里头为大的，倒要像年幼的，为首领的，倒要像服事人的。"
+  "Luke 22:24": [
+   "A dispute also arose among them, which of them was considered to be greatest.",
+   "门徒起了争论，他们中间哪一个可算为大。"
   ],
   "Luke 22:27": [
    "For who is greater, one who sits at the table, or one who serves? Isn’t it he who sits at the table? But I am among you as one who serves.",
@@ -11265,33 +10977,13 @@
    "For I tell you that this which is written must still be fulfilled in me: ‘He was counted with transgressors.’ For that which concerns me has an end.”",
    "我告诉你们，经上写着说：『他被列在罪犯之中。』这话必应验在我身上；因为那关系我的事必然成就。」"
   ],
-  "Luke 22:39": [
-   "He came out and went, as his custom was, to the Mount of Olives. His disciples also followed him.",
-   "耶稣出来，照常往橄榄山去，门徒也跟随他。"
-  ],
   "Luke 22:42": [
    "saying, “Father, if you are willing, remove this cup from me. Nevertheless, not my will, but yours, be done.”",
    "说：「父啊！你若愿意，就把这杯撤去；然而，不要成就我的意思，只要成就你的意思。」"
   ],
-  "Luke 22:43": [
-   "An angel from heaven appeared to him, strengthening him.",
-   "有一位天使从天上显现，加添他的力量。"
-  ],
-  "Luke 22:44": [
-   "Being in agony he prayed more earnestly. His sweat became like great drops of blood falling down on the ground.",
-   "耶稣极其伤痛，祷告更加恳切，汗珠如大血点滴在地上。"
-  ],
-  "Luke 22:45": [
-   "When he rose up from his prayer, he came to the disciples, and found them sleeping because of grief,",
-   "祷告完了，就起来，到门徒那里，见他们因为忧愁都睡着了，"
-  ],
   "Luke 22:48": [
    "But Jesus said to him, “Judas, do you betray the Son of Man with a kiss?”",
    "耶稣对他说：「犹大！你用亲嘴的暗号卖人子吗？」"
-  ],
-  "Luke 22:51": [
-   "But Jesus answered, “Let me at least do this”—and he touched his ear, and healed him.",
-   "耶稣说：「到了这个地步，由他们吧！」就摸那人的耳朵，把他治好了。"
   ],
   "Luke 22:61": [
    "The Lord turned and looked at Peter. Then Peter remembered the Lord’s word, how he said to him, “Before the rooster crows you will deny me three times.”",
@@ -11301,10 +10993,6 @@
    "He went out, and wept bitterly.",
    "他就出去痛哭。"
   ],
-  "Luke 23:2": [
-   "They began to accuse him, saying, “We found this man perverting the nation, forbidding paying taxes to Caesar, and saying that he himself is Christ, a king.”",
-   "就告他说：「我们见这人诱惑国民，禁止纳税给凯撒，并说自己是基督，是王。」"
-  ],
   "Luke 23:4": [
    "Pilate said to the chief priests and the multitudes, “I find no basis for a charge against this man.”",
    "彼拉多对祭司长和众人说：「我查不出这人有什么罪来。」"
@@ -11312,10 +11000,6 @@
   "Luke 23:8": [
    "Now when Herod saw Jesus, he was exceedingly glad, for he had wanted to see him for a long time, because he had heard many things about him. He hoped to see some miracle done by him.",
    "希律看见耶稣，就很欢喜；因为听见过他的事，久已想要见他，并且指望看他行一件神迹，"
-  ],
-  "Luke 23:9": [
-   "He questioned him with many words, but he gave no answers.",
-   "于是问他许多的话，耶稣却一言不答。"
   ],
   "Luke 23:12": [
    "Herod and Pilate became friends with each other that very day, for before that they were enemies with each other.",
@@ -11357,18 +11041,6 @@
    "They returned and prepared spices and ointments. On the Sabbath they rested according to the commandment.",
    "她们就回去，预备了香料香膏。她们在安息日，便遵着诫命安息了。"
   ],
-  "Luke 24:1": [
-   "But on the first day of the week, at early dawn, they and some others came to the tomb, bringing the spices which they had prepared.",
-   "七日的头一日，黎明的时候，那些妇女带着所预备的香料来到坟墓前，"
-  ],
-  "Luke 24:2": [
-   "They found the stone rolled away from the tomb.",
-   "看见石头已经从坟墓滚开了，"
-  ],
-  "Luke 24:3": [
-   "They entered in, and didn’t find the Lord Jesus’ body.",
-   "她们就进去，只是不见主耶稣的身体。"
-  ],
   "Luke 24:4": [
    "While they were greatly perplexed about this, behold, two men stood by them in dazzling clothing.",
    "正在猜疑之间，忽然有两个人站在旁边，衣服放光。"
@@ -11401,18 +11073,6 @@
    "He said to them, “What are you talking about as you walk, and are sad?”",
    "耶稣对他们说：「你们走路彼此谈论的是什么事呢？」他们就站住，脸上带着愁容。"
   ],
-  "Luke 24:18": [
-   "One of them, named Cleopas, answered him, “Are you the only stranger in Jerusalem who doesn’t know the things which have happened there in these days?”",
-   "二人中有一个名叫革流巴的回答说：「你在耶路撒冷作客，还不知道这几天在那里所出的事吗？」"
-  ],
-  "Luke 24:19": [
-   "He said to them, “What things?” They said to him, “The things concerning Jesus, the Nazarene, who was a prophet mighty in deed and word before God and all the people;",
-   "耶稣说：「什么事呢？」他们说：「就是拿撒勒人耶稣的事。他是个先知，在神和众百姓面前，说话行事都有大能。"
-  ],
-  "Luke 24:20": [
-   "and how the chief priests and our rulers delivered him up to be condemned to death, and crucified him.",
-   "祭司长和我们的官府竟把他解去，定了死罪，钉在十字架上。"
-  ],
   "Luke 24:21": [
    "But we were hoping that it was he who would redeem Israel. Yes, and besides all this, it is now the third day since these things happened.",
    "但我们素来所盼望、要赎以色列民的就是他！不但如此，而且这事成就，现在已经三天了。"
@@ -11432,14 +11092,6 @@
   "Luke 24:32": [
    "They said to one another, “Weren’t our hearts burning within us, while he spoke to us along the way, and while he opened the Scriptures to us?”",
    "他们彼此说：「在路上，他和我们说话，给我们讲解圣经的时候，我们的心岂不是火热的吗？」"
-  ],
-  "Luke 24:33": [
-   "They rose up that very hour, returned to Jerusalem, and found the eleven gathered together, and those who were with them,",
-   "他们就立时起身，回耶路撒冷去，正遇见十一个使徒和他们的同人聚集在一处，"
-  ],
-  "Luke 24:34": [
-   "saying, “The Lord is risen indeed, and has appeared to Simon!”",
-   "说：「主果然复活，已经现给西门看了。」"
   ],
   "Luke 24:35": [
    "They related the things that happened along the way, and how he was recognized by them in the breaking of the bread.",
@@ -11853,10 +11505,6 @@
    "We have come to believe and know that you are the Christ, the Son of the living God.”",
    "我们已经信了，又知道你是神的圣者。」"
   ],
-  "John 6:70": [
-   "Jesus answered them, “Didn’t I choose you, the twelve, and one of you is a devil?”",
-   "耶稣说：「我不是拣选了你们十二个门徒吗？但你们中间有一个是魔鬼。」"
-  ],
   "John 7:5": [
    "For even his brothers didn’t believe in him.",
    "因为连他的弟兄说这话，是因为不信他。"
@@ -12141,10 +11789,6 @@
    "nor do you consider that it is advantageous for us that one man should die for the people, and that the whole nation not perish.”",
    "独不想一个人替百姓死，免得通国灭亡，就是你们的益处。」"
   ],
-  "John 12:1": [
-   "Then six days before the Passover, Jesus came to Bethany, where Lazarus was, who had been dead, whom he raised from the dead.",
-   "逾越节前六日，耶稣来到伯大尼，就是他叫拉撒路从死里复活之处。"
-  ],
   "John 12:3": [
    "Therefore Mary took a pound of ointment of pure nard, very precious, and anointed Jesus’s feet and wiped his feet with her hair. The house was filled with the fragrance of the ointment.",
    "马利亚就拿着一斤极贵的真哪哒香膏，抹耶稣的脚，又用自己头发去擦，屋里就满了膏的香气。"
@@ -12153,17 +11797,9 @@
    "“Why wasn’t this ointment sold for three hundred denarii, and given to the poor?”",
    "说：「这香膏为什么不卖三十两银子赒济穷人呢？」"
   ],
-  "John 12:6": [
-   "Now he said this, not because he cared for the poor, but because he was a thief, and having the money box, used to steal what was put into it.",
-   "他说这话，并不是挂念穷人，乃因他是个贼，又带着钱囊，常取其中所存的。"
-  ],
   "John 12:7": [
    "But Jesus said, “Leave her alone. She has kept this for the day of my burial.",
    "耶稣说：「由她吧！她是为我安葬之日存留的。"
-  ],
-  "John 12:8": [
-   "For you always have the poor with you, but you don’t always have me.”",
-   "因为常有穷人和你们同在，只是你们不常有我。」"
   ],
   "John 12:13": [
    "they took the branches of the palm trees and went out to meet him, and cried out, “Hosanna! Blessed is he who comes in the name of the Lord, the King of Israel!”",
@@ -12193,29 +11829,9 @@
    "Isaiah said these things when he saw his glory, and spoke of him.",
    "以赛亚因为看见他的荣耀，就指着他说这话。"
   ],
-  "John 12:43": [
-   "for they loved men’s praise more than God’s praise.",
-   "这是因他们爱人的荣耀过于爱神的荣耀。"
-  ],
   "John 13:1": [
    "Now before the feast of the Passover, Jesus, knowing that his time had come that he would depart from this world to the Father, having loved his own who were in the world, he loved them to the end.",
    "逾越节以前，耶稣知道自己离世归父的时候到了。他既然爱世间属自己的人，就爱他们到底。"
-  ],
-  "John 13:3": [
-   "Jesus, knowing that the Father had given all things into his hands, and that he came from God, and was going to God,",
-   "耶稣知道父已将万有交在他手里，且知道自己是从神出来的，又要归到神那里去，"
-  ],
-  "John 13:4": [
-   "arose from supper, and laid aside his outer garments. He took a towel and wrapped a towel around his waist.",
-   "就离席站起来，脱了衣服，拿一条手巾束腰，"
-  ],
-  "John 13:5": [
-   "Then he poured water into the basin, and began to wash the disciples’ feet and to wipe them with the towel that was wrapped around him.",
-   "随后把水倒在盆里，就洗门徒的脚，并用自己所束的手巾擦干。"
-  ],
-  "John 13:6": [
-   "Then he came to Simon Peter. He said to him, “Lord, do you wash my feet?”",
-   "挨到西门•彼得，彼得对他说：「主啊，你洗我的脚吗？」"
   ],
   "John 13:7": [
    "Jesus answered him, “You don’t know what I am doing now, but you will understand later.”",
@@ -12224,14 +11840,6 @@
   "John 13:8": [
    "Peter said to him, “You will never wash my feet!” Jesus answered him, “If I don’t wash you, you have no part with me.”",
    "彼得说：「你永不可洗我的脚！」耶稣说：「我若不洗你，你就与我无分了。」"
-  ],
-  "John 13:12": [
-   "So when he had washed their feet, put his outer garment back on, and sat down again, he said to them, “Do you know what I have done to you?",
-   "耶稣洗完了他们的脚，就穿上衣服，又坐下，对他们说：「我向你们所做的，你们明白吗？"
-  ],
-  "John 13:13": [
-   "You call me, ‘Teacher’ and ‘Lord.’ You say so correctly, for so I am.",
-   "你们称呼我夫子，称呼我主，你们说的不错，我本来是。"
   ],
   "John 13:14": [
    "If I then, the Lord and the Teacher, have washed your feet, you also ought to wash one another’s feet.",
@@ -12248,6 +11856,18 @@
   "John 13:21": [
    "When Jesus had said this, he was troubled in spirit, and testified, “Most certainly I tell you that one of you will betray me.”",
    "耶稣说了这话，心里忧愁，就明说：「我实实在在地告诉你们，你们中间有一个人要卖我了。」"
+  ],
+  "John 13:22": [
+   "The disciples looked at one another, perplexed about whom he spoke.",
+   "门徒彼此对看，猜不透所说的是谁。"
+  ],
+  "John 13:26": [
+   "Jesus therefore answered, “It is he to whom I will give this piece of bread when I have dipped it.” So when he had dipped the piece of bread, he gave it to Judas, the son of Simon Iscariot.",
+   "耶稣回答说：「我蘸一点饼给谁，就是谁。」耶稣就蘸了一点饼，递给加略人西门的儿子犹大。"
+  ],
+  "John 13:27": [
+   "After the piece of bread, then Satan entered into him. Then Jesus said to him, “What you do, do quickly.”",
+   "他吃了以后，撒但就入了他的心。耶稣便对他说：「你所做的，快做吧！」"
   ],
   "John 13:30": [
    "Therefore having received that morsel, he went out immediately. It was night.",
@@ -12405,6 +12025,26 @@
    "When Jesus had spoken these words, he went out with his disciples over the brook Kidron, where there was a garden, into which he and his disciples entered.",
    "耶稣说了这话，就同门徒出去，过了汲沦溪。在那里有一个园子，他和门徒进去了。"
   ],
+  "John 18:4": [
+   "Jesus therefore, knowing all the things that were happening to him, went out, and said to them, “Who are you looking for?”",
+   "耶稣知道将要临到自己的一切事，就出来对他们说：「你们找谁？」"
+  ],
+  "John 18:5": [
+   "They answered him, “Jesus of Nazareth.” Jesus said to them, “I am he.” Judas also, who betrayed him, was standing with them.",
+   "他们回答说：「找拿撒勒人耶稣。」耶稣说：「我就是！」卖他的犹大也同他们站在那里。"
+  ],
+  "John 18:6": [
+   "When therefore he said to them, “I am he,” they went backward, and fell to the ground.",
+   "耶稣一说「我就是」，他们就退后倒在地上。"
+  ],
+  "John 18:7": [
+   "Again therefore he asked them, “Who are you looking for?” They said, “Jesus of Nazareth.”",
+   "他又问他们说：「你们找谁？」他们说：「找拿撒勒人耶稣。」"
+  ],
+  "John 18:8": [
+   "Jesus answered, “I told you that I am he. If therefore you seek me, let these go their way,”",
+   "耶稣说：「我已经告诉你们，我就是。你们若找我，就让这些人去吧。」"
+  ],
   "John 18:11": [
    "Jesus therefore said to Peter, “Put the sword into its sheath. The cup which the Father has given me, shall I not surely drink it?”",
    "耶稣就对彼得说：「收刀入鞘吧，我父所给我的那杯，我岂可不喝呢？」"
@@ -12480,6 +12120,10 @@
   "John 19:28": [
    "After this, Jesus, seeing that all things were now finished, that the Scripture might be fulfilled, said, “I am thirsty.”",
    "这事以后，耶稣知道各样的事已经成了，为要使经上的话应验，就说：「我渴了。」"
+  ],
+  "John 19:29": [
+   "Now a vessel full of vinegar was set there; so they put a sponge full of the vinegar on hyssop, and held it at his mouth.",
+   "有一个器皿盛满了醋，放在那里；他们就拿海绒蘸满了醋，绑在牛膝草上，送到他口。"
   ],
   "John 19:30": [
    "When Jesus therefore had received the vinegar, he said, “It is finished.” He bowed his head, and gave up his spirit.",
@@ -12625,10 +12269,6 @@
    "The first book I wrote, Theophilus, concerned all that Jesus began both to do and to teach,",
    "提阿非罗啊，我已经作了前书，论到耶稣开头一切所行所教训的，"
   ],
-  "Acts 1:3": [
-   "To these he also showed himself alive after he suffered, by many proofs, appearing to them over a period of forty days, and speaking about God’s Kingdom.",
-   "他受害之后，用许多的凭据将自己活活地显给使徒看，四十天之久向他们显现，讲说神国的事。"
-  ],
   "Acts 1:4": [
    "Being assembled together with them, he commanded them, “Don’t depart from Jerusalem, but wait for the promise of the Father, which you heard from me.",
    "耶稣和他们聚集的时候，嘱咐他们说：「不要离开耶路撒冷，要等候父所应许的，就是你们听见我说过的。"
@@ -12721,10 +12361,6 @@
    "he foreseeing this spoke about the resurrection of the Christ, that his soul wasn’t left in Hades, and his flesh didn’t see decay.",
    "就预先看明这事，讲论基督复活说：他的灵魂不撇在阴间；他的肉身也不见朽坏。"
   ],
-  "Acts 2:32": [
-   "This Jesus God raised up, to which we all are witnesses.",
-   "这耶稣，神已经叫他复活了，我们都为这事作见证。"
-  ],
   "Acts 2:37": [
    "Now when they heard this, they were cut to the heart, and said to Peter and the rest of the apostles, “Brothers, what shall we do?”",
    "众人听见这话，觉得扎心，就对彼得和其余的使徒说：「弟兄们，我们当怎样行？」"
@@ -12753,10 +12389,6 @@
    "All who believed were together, and had all things in common.",
    "信的人都在一处，凡物公用，"
   ],
-  "Acts 2:45": [
-   "They sold their possessions and goods, and distributed them to all, according as anyone had need.",
-   "并且卖了田产、家业，照各人所需用的分给各人。"
-  ],
   "Acts 2:46": [
    "Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart,",
    "他们天天同心合意恒切地在殿里，且在家中擘饼，存着欢喜、诚实的心用饭，"
@@ -12772,14 +12404,6 @@
   "Acts 3:6": [
    "But Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!”",
    "彼得说：「金银我都没有，只把我所有的给你：我奉拿撒勒人耶稣基督的名，叫你起来行走！」"
-  ],
-  "Acts 3:8": [
-   "Leaping up, he stood and began to walk. He entered with them into the temple, walking, leaping, and praising God.",
-   "就跳起来，站着，又行走，同他们进了殿，走着，跳着，赞美神。"
-  ],
-  "Acts 3:12": [
-   "When Peter saw it, he responded to the people, “You men of Israel, why do you marvel at this man? Why do you fasten your eyes on us, as though by our own power or godliness we had made him walk?",
-   "彼得看见，就对百姓说：「以色列人哪，为什么把这事当作希奇呢？为什么定睛看我们，以为我们凭自己的能力和虔诚使这人行走呢？"
   ],
   "Acts 3:19": [
    "“Repent therefore, and turn again, that your sins may be blotted out, so that there may come times of refreshing from the presence of the Lord,",
@@ -12801,10 +12425,6 @@
    "But Peter and John answered them, “Whether it is right in the sight of God to listen to you rather than to God, judge for yourselves,",
    "彼得、约翰说：「听从你们，不听从神，这在神面前合理不合理，你们自己酌量吧！"
   ],
-  "Acts 4:20": [
-   "for we can’t help telling the things which we saw and heard.”",
-   "我们所看见所听见的，不能不说。」"
-  ],
   "Acts 4:24": [
    "When they heard it, they lifted up their voice to God with one accord, and said, “O Lord, you are God, who made the heaven, the earth, the sea, and all that is in them;",
    "他们听见了，就同心合意地高声向神说：「主啊！你是造天、地、海，和其中万物的，"
@@ -12821,45 +12441,13 @@
    "Now, Lord, look at their threats, and grant to your servants to speak your word with all boldness,",
    "他们恐吓我们，现在求主鉴察，一面叫你仆人大放胆量讲你的道，一面伸出你的手来医治疾病，并且使神迹奇事因着你圣仆（仆：或译子）耶稣的名行出来。」"
   ],
-  "Acts 4:30": [
-   "while you stretch out your hand to heal; and that signs and wonders may be done through the name of your holy Servant Jesus.”",
-   ""
-  ],
-  "Acts 4:31": [
-   "When they had prayed, the place was shaken where they were gathered together. They were all filled with the Holy Spirit, and they spoke the word of God with boldness.",
-   "祷告完了，聚会的地方震动，他们就都被圣灵充满，放胆讲论神的道。"
-  ],
   "Acts 4:32": [
    "The multitude of those who believed were of one heart and soul. Not one of them claimed that anything of the things which he possessed was his own, but they had all things in common.",
    "那许多信的人都是一心一意的，没有一人说他的东西有一样是自己的，都是大家公用。"
   ],
-  "Acts 4:33": [
-   "With great power, the apostles gave their testimony of the resurrection of the Lord Jesus. Great grace was on them all.",
-   "使徒大有能力，见证主耶稣复活；众人也都蒙大恩。"
-  ],
-  "Acts 4:34": [
-   "For neither was there among them any who lacked, for as many as were owners of lands or houses sold them, and brought the proceeds of the things that were sold,",
-   "内中也没有一个缺乏的；因为人人将田产房屋都卖了，"
-  ],
-  "Acts 4:35": [
-   "and laid them at the apostles’ feet, and distribution was made to each, according as anyone had need.",
-   "把所卖的价银拿来，放在使徒脚前，照各人所需用的，分给各人。"
-  ],
   "Acts 4:36": [
    "Joses, who by the apostles was also called Barnabas (which is, being interpreted, Son of Encouragement), a Levite, a man of Cyprus by race,",
    "有一个利未人，生在塞浦路斯，名叫约瑟，使徒称他为巴拿巴（巴拿巴翻出来就是劝慰子）。"
-  ],
-  "Acts 4:37": [
-   "having a field, sold it and brought the money and laid it at the apostles’ feet.",
-   "他有田地，也卖了，把价银拿来，放在使徒脚前。"
-  ],
-  "Acts 5:1": [
-   "But a certain man named Ananias, with Sapphira, his wife, sold a possession,",
-   "有一个人，名叫亚拿尼亚，同他的妻子撒非喇卖了田产，"
-  ],
-  "Acts 5:2": [
-   "and kept back part of the price, his wife also being aware of it, then brought a certain part and laid it at the apostles’ feet.",
-   "把价银私自留下几分，他的妻子也知道，其余的几分拿来放在使徒脚前。"
   ],
   "Acts 5:3": [
    "But Peter said, “Ananias, why has Satan filled your heart to lie to the Holy Spirit and to keep back part of the price of the land?",
@@ -12869,13 +12457,9 @@
    "While you kept it, didn’t it remain your own? After it was sold, wasn’t it in your power? How is it that you have conceived this thing in your heart? You haven’t lied to men, but to God.”",
    "田地还没有卖，不是你自己的吗？既卖了，价银不是你作主吗？你怎么心里起这意念呢？你不是欺哄人，是欺哄神了。」"
   ],
-  "Acts 5:5": [
-   "Ananias, hearing these words, fell down and died. Great fear came on all who heard these things.",
-   "亚拿尼亚听见这话，就仆倒，断了气；听见的人都甚惧怕。"
-  ],
-  "Acts 5:11": [
-   "Great fear came on the whole assembly, and on all who heard these things.",
-   "全教会和听见这事的人都甚惧怕。"
+  "Acts 5:8": [
+   "Peter answered her, “Tell me whether you sold the land for so much.” She said, “Yes, for so much.”",
+   "彼得对她说：「你告诉我，你们卖田地的价银就是这些吗？」她说：「就是这些。」"
   ],
   "Acts 5:29": [
    "But Peter and the apostles answered, “We must obey God rather than men.",
@@ -12929,10 +12513,6 @@
    "He kneeled down, and cried with a loud voice, “Lord, don’t hold this sin against them!” When he had said this, he fell asleep.",
    "又跪下大声喊着说：「主啊，不要将这罪归于他们！」说了这话，就睡了。扫罗也喜悦他被害。"
   ],
-  "Acts 8:1": [
-   "Saul was consenting to his death. A great persecution arose against the assembly which was in Jerusalem in that day. They were all scattered abroad throughout the regions of Judea and Samaria, except for the apostles.",
-   "从这日起，耶路撒冷的教会大遭逼迫，除了使徒以外，门徒都分散在犹太和撒马利亚各处。"
-  ],
   "Acts 8:2": [
    "Devout men buried Stephen and lamented greatly over him.",
    "有虔诚的人把司提反埋葬了，为他捶胸大哭。"
@@ -12985,10 +12565,6 @@
    "Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus.",
    "腓利就开口从这经上起，对他传讲耶稣。"
   ],
-  "Acts 8:39": [
-   "When they came up out of the water, the Spirit of the Lord caught Philip away, and the eunuch didn’t see him any more, for he went on his way rejoicing.",
-   "从水里上来，主的灵把腓利提了去，太监也不再见他了，就欢欢喜喜地走路。"
-  ],
   "Acts 9:1": [
    "But Saul, still breathing threats and slaughter against the disciples of the Lord, went to the high priest",
    "扫罗仍然向主的门徒口吐威吓凶煞的话，去见大祭司，"
@@ -13008,10 +12584,6 @@
   "Acts 9:5": [
    "He said, “Who are you, Lord?” The Lord said, “I am Jesus, whom you are persecuting.",
    "他说：「主啊！你是谁？」主说：「我就是你所逼迫的耶稣。"
-  ],
-  "Acts 9:6": [
-   "But rise up and enter into the city, then you will be told what you must do.”",
-   "起来！进城去，你所当做的事，必有人告诉你。」"
   ],
   "Acts 9:15": [
    "But the Lord said to him, “Go your way, for he is my chosen vessel to bear my name before the nations and kings, and the children of Israel.",
@@ -13049,33 +12621,9 @@
    "He, fastening his eyes on him, and being frightened, said, “What is it, Lord?” He said to him, “Your prayers and your gifts to the needy have gone up for a memorial before God.",
    "哥尼流定睛看他，惊怕说：「主啊，什么事呢？」天使说：「你的祷告和你的赒济达到神面前，已蒙记念了。"
   ],
-  "Acts 10:5": [
-   "Now send men to Joppa, and get Simon, who is also called Peter.",
-   "现在你当打发人往约帕去，请那称呼彼得的西门来。"
-  ],
   "Acts 10:9": [
    "Now on the next day as they were on their journey, and got close to the city, Peter went up on the housetop to pray at about noon.",
    "第二天，他们行路将近那城。彼得约在午正，上房顶去祷告，"
-  ],
-  "Acts 10:10": [
-   "He became hungry and desired to eat, but while they were preparing, he fell into a trance.",
-   "觉得饿了，想要吃。那家的人正预备饭的时候，彼得魂游象外，"
-  ],
-  "Acts 10:11": [
-   "He saw heaven opened and a certain container descending to him, like a great sheet let down by four corners on the earth,",
-   "看见天开了，有一物降下，好像一块大布，系着四角，缒在地上，"
-  ],
-  "Acts 10:12": [
-   "in which were all kinds of four-footed animals of the earth, wild animals, reptiles, and birds of the sky.",
-   "里面有地上各样四足的走兽和昆虫，并天上的飞鸟；"
-  ],
-  "Acts 10:13": [
-   "A voice came to him, “Rise, Peter, kill and eat!”",
-   "又有声音向他说：「彼得，起来，宰了吃！」"
-  ],
-  "Acts 10:14": [
-   "But Peter said, “Not so, Lord; for I have never eaten anything that is common or unclean.”",
-   "彼得却说：「主啊，这是不可的！凡俗物和不洁净的物，我从来没有吃过。」"
   ],
   "Acts 10:15": [
    "A voice came to him again the second time, “What God has cleansed, you must not call unclean.”",
@@ -13084,6 +12632,18 @@
   "Acts 10:22": [
    "They said, “Cornelius, a centurion, a righteous man and one who fears God, and well spoken of by all the nation of the Jews, was directed by a holy angel to invite you to his house, and to listen to what you say.”",
    "他们说：「百夫长哥尼流是个义人，敬畏神，为犹太通国所称赞。他蒙一位圣天使指示，叫他请你到他家里去，听你的话。」"
+  ],
+  "Acts 10:25": [
+   "When Peter entered, Cornelius met him, fell down at his feet, and worshiped him.",
+   "彼得一进去，哥尼流就迎接他，俯伏在他脚前拜他。"
+  ],
+  "Acts 10:26": [
+   "But Peter raised him up, saying, “Stand up! I myself am also a man.”",
+   "彼得却拉他，说：「你起来，我也是人。」"
+  ],
+  "Acts 10:27": [
+   "As he talked with him, he went in and found many gathered together.",
+   "彼得和他说着话进去，见有好些人在那里聚集，"
   ],
   "Acts 10:28": [
    "He said to them, “You yourselves know how it is an unlawful thing for a man who is a Jew to join himself or come to one of another nation, but God has shown me that I shouldn’t call any man unholy or unclean.",
@@ -13105,89 +12665,9 @@
    "While Peter was still speaking these words, the Holy Spirit fell on all those who heard the word.",
    "彼得还说这话的时候，圣灵降在一切听道的人身上。"
   ],
-  "Acts 10:45": [
-   "They of the circumcision who believed were amazed, as many as came with Peter, because the gift of the Holy Spirit was also poured out on the Gentiles.",
-   "那些奉割礼、和彼得同来的信徒，见圣灵的恩赐也浇在外邦人身上，就都希奇；"
-  ],
-  "Acts 11:2": [
-   "When Peter had come up to Jerusalem, those who were of the circumcision contended with him,",
-   "及至彼得上了耶路撒冷，那些奉割礼的门徒和他争辩说："
-  ],
-  "Acts 11:3": [
-   "saying, “You went in to uncircumcised men, and ate with them!”",
-   "「你进入未受割礼之人的家和他们一同吃饭了。」"
-  ],
-  "Acts 11:4": [
-   "But Peter began, and explained to them in order, saying,",
-   "彼得就开口把这事挨次给他们讲解说："
-  ],
-  "Acts 11:5": [
-   "“I was in the city of Joppa praying, and in a trance I saw a vision: a certain container descending, like it was a great sheet let down from heaven by four corners. It came as far as me.",
-   "「我在约帕城里祷告的时候，魂游象外，看见异象，有一物降下，好像一块大布，系着四角，从天缒下，直来到我跟前。"
-  ],
-  "Acts 11:6": [
-   "When I had looked intently at it, I considered, and saw the four-footed animals of the earth, wild animals, creeping things, and birds of the sky.",
-   "我定睛观看，见内中有地上四足的牲畜和野兽、昆虫，并天上的飞鸟。"
-  ],
-  "Acts 11:7": [
-   "I also heard a voice saying to me, ‘Rise, Peter, kill and eat!’",
-   "我且听见有声音向我说：『彼得，起来，宰了吃！』"
-  ],
-  "Acts 11:8": [
-   "But I said, ‘Not so, Lord, for nothing unholy or unclean has ever entered into my mouth.’",
-   "我说：『主啊，这是不可的！凡俗而不洁净的物从来没有入过我的口。』"
-  ],
-  "Acts 11:9": [
-   "But a voice answered me the second time out of heaven, ‘What God has cleansed, don’t you call unclean.’",
-   "第二次，有声音从天上说：『神所洁净的，你不可当作俗物。』"
-  ],
-  "Acts 11:10": [
-   "This was done three times, and all were drawn up again into heaven.",
-   "这样一连三次，就都收回天上去了。"
-  ],
-  "Acts 11:11": [
-   "Behold, immediately three men stood before the house where I was, having been sent from Caesarea to me.",
-   "正当那时，有三个人站在我们所住的房门前，是从凯撒利亚差来见我的。"
-  ],
-  "Acts 11:12": [
-   "The Spirit told me to go with them, without discriminating. These six brothers also accompanied me, and we entered into the man’s house.",
-   "圣灵吩咐我和他们同去，不要疑惑（或译：不要分别等类）。同着我去的，还有这六位弟兄，我们都进了那人的家。"
-  ],
-  "Acts 11:13": [
-   "He told us how he had seen the angel standing in his house, and saying to him, ‘Send to Joppa, and get Simon, who is called Peter,",
-   "那人就告诉我们，他如何看见一位天使站在他屋里，说：『你打发人往约帕去，请那称呼彼得的西门来，"
-  ],
-  "Acts 11:14": [
-   "who will speak to you words by which you will be saved, you and all your house.’",
-   "他有话告诉你，可以叫你和你的全家得救。』"
-  ],
-  "Acts 11:15": [
-   "As I began to speak, the Holy Spirit fell on them, even as on us at the beginning.",
-   "我一开讲，圣灵便降在他们身上，正像当初降在我们身上一样。"
-  ],
-  "Acts 11:16": [
-   "I remembered the word of the Lord, how he said, ‘John indeed baptized in water, but you will be baptized in the Holy Spirit.’",
-   "我就想起主的话说：『约翰是用水施洗，但你们要受圣灵的洗。』"
-  ],
-  "Acts 11:17": [
-   "If then God gave to them the same gift as us, when we believed in the Lord Jesus Christ, who was I, that I could withstand God?”",
-   "神既然给他们恩赐，像在我们信主耶稣基督的时候给了我们一样；我是谁，能拦阻神呢？」"
-  ],
-  "Acts 11:18": [
-   "When they heard these things, they held their peace, and glorified God, saying, “Then God has also granted to the Gentiles repentance to life!”",
-   "众人听见这话，就不言语了，只归荣耀与神，说：「这样看来，神也赐恩给外邦人，叫他们悔改得生命了。」"
-  ],
-  "Acts 11:23": [
-   "who, when he had come, and had seen the grace of God, was glad. He exhorted them all, that with purpose of heart they should remain near to the Lord.",
-   "他到了那里，看见神所赐的恩就欢喜，劝勉众人，立定心志，恒久靠主。"
-  ],
   "Acts 11:24": [
    "For he was a good man, and full of the Holy Spirit and of faith, and many people were added to the Lord.",
    "这巴拿巴原是个好人，被圣灵充满，大有信心。于是有许多人归服了主。"
-  ],
-  "Acts 11:25": [
-   "Barnabas went out to Tarsus to look for Saul.",
-   "他又往大数去找扫罗，"
   ],
   "Acts 11:26": [
    "When he had found him, he brought him to Antioch. For a whole year they were gathered together with the assembly, and taught many people. The disciples were first called Christians in Antioch.",
@@ -13205,37 +12685,13 @@
    "Peter therefore was kept in the prison, but constant prayer was made by the assembly to God for him.",
    "于是彼得被囚在监里；教会却为他切切地祷告神。"
   ],
-  "Acts 12:7": [
-   "And behold, an angel of the Lord stood by him, and a light shone in the cell. He struck Peter on the side, and woke him up, saying, “Stand up quickly!” His chains fell off his hands.",
-   "忽然，有主的一个使者站在旁边，屋里有光照耀，天使拍彼得的肋旁，拍醒了他，说：「快快起来！」那铁链就从他手上脱落下来。"
-  ],
   "Acts 12:8": [
    "The angel said to him, “Get dressed and put on your sandals.” He did so. He said to him, “Put on your cloak and follow me.”",
    "天使对他说：「束上带子，穿上鞋。」他就那样做。天使又说：「披上外衣，跟着我来。」"
   ],
-  "Acts 12:10": [
-   "When they were past the first and the second guard, they came to the iron gate that leads into the city, which opened to them by itself. They went out, and went down one street, and immediately the angel departed from him.",
-   "过了第一层第二层监牢，就来到临街的铁门，那门自己开了。他们出来，走过一条街，天使便离开他去了。"
-  ],
-  "Acts 12:11": [
-   "When Peter had come to himself, he said, “Now I truly know that the Lord has sent out his angel and delivered me out of the hand of Herod, and from everything the Jewish people were expecting.”",
-   "彼得醒悟过来，说：「我现在真知道主差遣他的使者，救我脱离希律的手和犹太百姓一切所盼望的。」"
-  ],
   "Acts 12:12": [
    "Thinking about that, he came to the house of Mary, the mother of John who was called Mark, where many were gathered together and were praying.",
    "想了一想，就往那称呼马可的约翰、他母亲马利亚家去，在那里有好些人聚集祷告。"
-  ],
-  "Acts 12:14": [
-   "When she recognized Peter’s voice, she didn’t open the gate for joy, but ran in, and reported that Peter was standing in front of the gate.",
-   "听得是彼得的声音，就欢喜的顾不得开门，跑进去告诉众人说：「彼得站在门外。」"
-  ],
-  "Acts 12:15": [
-   "They said to her, “You are crazy!” But she insisted that it was so. They said, “It is his angel.”",
-   "他们说：「你是疯了！」使女极力地说：「真是他！」他们说：「必是他的天使！」"
-  ],
-  "Acts 12:16": [
-   "But Peter continued knocking. When they had opened, they saw him, and were amazed.",
-   "彼得不住地敲门。他们开了门，看见他，就甚惊奇。"
   ],
   "Acts 12:22": [
    "The people shouted, “The voice of a god, and not of a man!”",
@@ -13257,29 +12713,9 @@
    "Then, when they had fasted and prayed and laid their hands on them, they sent them away.",
    "于是禁食祷告，按手在他们头上，就打发他们去了。"
   ],
-  "Acts 13:4": [
-   "So, being sent out by the Holy Spirit, they went down to Seleucia. From there they sailed to Cyprus.",
-   "他们既被圣灵差遣，就下到西流基，从那里坐船往塞浦路斯去。"
-  ],
-  "Acts 13:7": [
-   "who was with the proconsul, Sergius Paulus, a man of understanding. This man summoned Barnabas and Saul, and sought to hear the word of God.",
-   "这人常和方伯士求•保罗同在。士求•保罗是个通达人，他请了巴拿巴和扫罗来，要听神的道。"
-  ],
-  "Acts 13:8": [
-   "But Elymas the sorcerer (for so is his name by interpretation) withstood them, seeking to turn the proconsul away from the faith.",
-   "只是那行法术的以吕马（这名翻出来就是行法术的意思）敌挡使徒，要叫方伯不信真道。"
-  ],
   "Acts 13:9": [
    "But Saul, who is also called Paul, filled with the Holy Spirit, fastened his eyes on him,",
    "扫罗又名保罗，被圣灵充满，定睛看他，"
-  ],
-  "Acts 13:12": [
-   "Then the proconsul, when he saw what was done, believed, being astonished at the teaching of the Lord.",
-   "方伯看见所做的事，很希奇主的道，就信了。"
-  ],
-  "Acts 13:13": [
-   "Now Paul and his company set sail from Paphos, and came to Perga in Pamphylia. John departed from them and returned to Jerusalem.",
-   "保罗和他的同人从帕弗开船，来到旁非利亚的别加，约翰就离开他们，回耶路撒冷去。"
   ],
   "Acts 13:15": [
    "After the reading of the law and the prophets, the rulers of the synagogue sent to them, saying, “Brothers, if you have any word of exhortation for the people, speak.”",
@@ -13293,18 +12729,6 @@
    "Brothers, children of the stock of Abraham, and those among you who fear God, the word of this salvation is sent out to you.",
    "「弟兄们，亚伯拉罕的子孙和你们中间敬畏神的人哪，这救世的道是传给我们的。"
   ],
-  "Acts 13:38": [
-   "Be it known to you therefore, brothers, that through this man is proclaimed to you remission of sins,",
-   "所以，弟兄们，你们当晓得：赦罪的道是由这人传给你们的。"
-  ],
-  "Acts 13:39": [
-   "and by him everyone who believes is justified from all things, from which you could not be justified by the law of Moses.",
-   "你们靠摩西的律法，在一切不得称义的事上信靠这人，就都得称义了。"
-  ],
-  "Acts 13:43": [
-   "Now when the synagogue broke up, many of the Jews and of the devout proselytes followed Paul and Barnabas; who, speaking to them, urged them to continue in the grace of God.",
-   "散会以后，犹太人和敬虔进犹太教的人多有跟从保罗、巴拿巴的。二人对他们讲道，劝他们务要恒久在神的恩中。"
-  ],
   "Acts 13:48": [
    "As the Gentiles heard this, they were glad, and glorified the word of God. As many as were appointed to eternal life believed.",
    "外邦人听见这话，就欢喜了，赞美神的道；凡预定得永生的人都信了。"
@@ -13313,21 +12737,9 @@
    "The disciples were filled with joy and with the Holy Spirit.",
    "门徒满心喜乐，又被圣灵充满。"
   ],
-  "Acts 14:1": [
-   "In Iconium, they entered together into the synagogue of the Jews, and so spoke that a great multitude both of Jews and of Greeks believed.",
-   "二人在以哥念同进犹太人的会堂，在那里讲的，叫犹太人和希腊人信的很多。"
-  ],
-  "Acts 14:8": [
-   "At Lystra a certain man sat, impotent in his feet, a cripple from his mother’s womb, who never had walked.",
-   "路司得城里坐着一个两脚无力的人，生来是瘸腿的，从来没有走过。"
-  ],
-  "Acts 14:9": [
-   "He was listening to Paul speaking, who, fastening eyes on him, and seeing that he had faith to be made whole,",
-   "他听保罗讲道，保罗定睛看他，见他有信心，可得痊愈，"
-  ],
-  "Acts 14:10": [
-   "said with a loud voice, “Stand upright on your feet!” He leaped up and walked.",
-   "就大声说：「你起来，两脚站直！」那人就跳起来，而且行走。"
+  "Acts 14:11": [
+   "When the multitude saw what Paul had done, they lifted up their voice, saying in the language of Lycaonia, “The gods have come down to us in the likeness of men!”",
+   "众人看见保罗所做的事，就用吕高尼的话大声说：「有神借着人形降临在我们中间了。」"
   ],
   "Acts 14:14": [
    "But when the apostles, Barnabas and Paul, heard of it, they tore their clothes, and sprang into the multitude, crying out,",
@@ -13345,14 +12757,6 @@
    "Yet he didn’t leave himself without witness, in that he did good and gave you rains from the sky and fruitful seasons, filling our hearts with food and gladness.”",
    "然而为自己未尝不显出证据来，就如常施恩惠，从天降雨，赏赐丰年，叫你们饮食饱足，满心喜乐。」"
   ],
-  "Acts 14:19": [
-   "But some Jews from Antioch and Iconium came there, and having persuaded the multitudes, they stoned Paul, and dragged him out of the city, supposing that he was dead.",
-   "但有些犹太人从安提阿和以哥念来，挑唆众人，就用石头打保罗，以为他是死了，便拖到城外。"
-  ],
-  "Acts 14:20": [
-   "But as the disciples stood around him, he rose up, and entered into the city. On the next day he went out with Barnabas to Derbe.",
-   "门徒正围着他，他就起来，走进城去。第二天，同巴拿巴往特庇去，"
-  ],
   "Acts 14:22": [
    "strengthening the souls of the disciples, exhorting them to continue in the faith, and that through many afflictions we must enter into God’s Kingdom.",
    "坚固门徒的心，劝他们恒守所信的道；又说：「我们进入神的国，必须经历许多艰难。」"
@@ -13365,29 +12769,17 @@
    "When they had arrived, and had gathered the assembly together, they reported all the things that God had done with them, and that he had opened a door of faith to the nations.",
    "到了那里，聚集了会众，就述说神借他们所行的一切事，并神怎样为外邦人开了信道的门。"
   ],
-  "Acts 15:1": [
-   "Some men came down from Judea and taught the brothers, “Unless you are circumcised after the custom of Moses, you can’t be saved.”",
-   "有几个人从犹太下来，教训弟兄们说：「你们若不按摩西的规条受割礼，不能得救。」"
-  ],
-  "Acts 15:2": [
-   "Therefore when Paul and Barnabas had no small discord and discussion with them, they appointed Paul and Barnabas, and some others of them, to go up to Jerusalem to the apostles and elders about this question.",
-   "保罗、巴拿巴与他们大大地纷争辩论；众门徒就定规，叫保罗、巴拿巴和本会中几个人，为所辩论的，上耶路撒冷去见使徒和长老。"
-  ],
   "Acts 15:5": [
    "But some of the sect of the Pharisees who believed rose up, saying, “It is necessary to circumcise them, and to command them to keep the law of Moses.”",
    "惟有几个信徒，是法利赛教门的人，起来说：「必须给外邦人行割礼，吩咐他们遵守摩西的律法。」"
   ],
-  "Acts 15:7": [
-   "When there had been much discussion, Peter rose up and said to them, “Brothers, you know that a good while ago God made a choice among you that by my mouth the nations should hear the word of the Good News and believe.",
-   "辩论已经多了，彼得就起来，说：「诸位弟兄，你们知道神早已在你们中间拣选了我，叫外邦人从我口中得听福音之道，而且相信。"
+  "Acts 15:6": [
+   "The apostles and the elders were gathered together to see about this matter.",
+   "使徒和长老聚会商议这事；"
   ],
   "Acts 15:8": [
    "God, who knows the heart, testified about them, giving them the Holy Spirit, just like he did to us.",
    "知道人心的神也为他们作了见证，赐圣灵给他们，正如给我们一样；"
-  ],
-  "Acts 15:9": [
-   "He made no distinction between us and them, cleansing their hearts by faith.",
-   "又借着信洁净了他们的心，并不分他们我们。"
   ],
   "Acts 15:10": [
    "Now therefore why do you tempt God, that you should put a yoke on the neck of the disciples which neither our fathers nor we were able to bear?",
@@ -13396,10 +12788,6 @@
   "Acts 15:11": [
    "But we believe that we are saved through the grace of the Lord Jesus, just as they are.”",
    "我们得救乃是因主耶稣的恩，和他们一样，这是我们所信的。」"
-  ],
-  "Acts 15:12": [
-   "All the multitude kept silence, and they listened to Barnabas and Paul reporting what signs and wonders God had done among the nations through them.",
-   "众人都默默无声，听巴拿巴和保罗述说神借他们在外邦人中所行的神迹奇事。"
   ],
   "Acts 15:16": [
    "‘After these things I will return. I will again build the tabernacle of David, which has fallen. I will again build its ruins. I will set it up",
@@ -13413,17 +12801,21 @@
    "Therefore my judgment is that we don’t trouble those from among the Gentiles who turn to God,",
    "「所以据我的意见，不可难为那归服神的外邦人；"
   ],
-  "Acts 15:20": [
-   "but that we write to them that they abstain from the pollution of idols, from sexual immorality, from what is strangled, and from blood.",
-   "只要写信，吩咐他们禁戒偶像的污秽和奸淫，并勒死的牲畜和血。"
-  ],
   "Acts 15:21": [
    "For Moses from generations of old has in every city those who preach him, being read in the synagogues every Sabbath.”",
    "因为从古以来，摩西的书在各城有人传讲，每逢安息日，在会堂里诵读。」"
   ],
+  "Acts 15:24": [
+   "Because we have heard that some who went out from us have troubled you with words, unsettling your souls, saying, ‘You must be circumcised and keep the law,’ to whom we gave no commandment;",
+   "我们听说，有几个人从我们这里出去，用言语搅扰你们，惑乱你们的心。（有古卷加：你们必须受割礼，守摩西的律法。）其实我们并没有吩咐他们。"
+  ],
   "Acts 15:28": [
    "For it seemed good to the Holy Spirit, and to us, to lay no greater burden on you than these necessary things:",
    "因为圣灵和我们定意不将别的重担放在你们身上，惟有几件事是不可少的，"
+  ],
+  "Acts 15:29": [
+   "that you abstain from things sacrificed to idols, from blood, from things strangled, and from sexual immorality, from which if you keep yourselves, it will be well with you. Farewell.”",
+   "就是禁戒祭偶像的物和血，并勒死的牲畜和奸淫。这几件你们若能自己禁戒不犯就好了。愿你们平安！」"
   ],
   "Acts 15:30": [
    "So, when they were sent off, they came to Antioch. Having gathered the multitude together, they delivered the letter.",
@@ -13432,14 +12824,6 @@
   "Acts 15:31": [
    "When they had read it, they rejoiced over the encouragement.",
    "众人念了，因为信上安慰的话就欢喜了。"
-  ],
-  "Acts 15:37": [
-   "Barnabas planned to take John, who was called Mark, with them also.",
-   "巴拿巴有意要带称呼马可的约翰同去；"
-  ],
-  "Acts 15:38": [
-   "But Paul didn’t think that it was a good idea to take with them someone who had withdrawn from them in Pamphylia, and didn’t go with them to do the work.",
-   "但保罗因为马可从前在旁非利亚离开他们，不和他们同去做工，就以为不可带他去。"
   ],
   "Acts 15:39": [
    "Then the contention grew so sharp that they separated from each other. Barnabas took Mark with him and sailed away to Cyprus,",
@@ -13977,10 +13361,6 @@
    "Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God,",
    "耶稣基督的仆人保罗，奉召为使徒，特派传神的福音。"
   ],
-  "Romans 1:4": [
-   "who was declared to be the Son of God with power, according to the Spirit of holiness, by the resurrection from the dead, Jesus Christ our Lord,",
-   "按圣善的灵说，因从死里复活，以大能显明是神的儿子。"
-  ],
   "Romans 1:11": [
    "For I long to see you, that I may impart to you some spiritual gift, to the end that you may be established;",
    "因为我切切地想见你们，要把些属灵的恩赐分给你们，使你们可以坚固；"
@@ -14028,10 +13408,6 @@
   "Romans 2:10": [
    "But glory, honor, and peace go to every man who does good, to the Jew first, and also to the Greek.",
    "却将荣耀、尊贵、平安加给一切行善的人，先是犹太人，后是希腊人。"
-  ],
-  "Romans 2:11": [
-   "For there is no partiality with God.",
-   "因为神不偏待人。"
   ],
   "Romans 2:14": [
    "(for when Gentiles who don’t have the law do by nature the things of the law, these, not having the law, are a law to themselves,",
@@ -15453,10 +14829,6 @@
    "For you know the grace of our Lord Jesus Christ, that though he was rich, yet for your sakes he became poor, that you through his poverty might become rich.",
    "你们知道我们主耶稣基督的恩典：他本来富足，却为你们成了贫穷，叫你们因他的贫穷，可以成为富足。"
   ],
-  "II Corinthians 8:12": [
-   "For if the readiness is there, it is acceptable according to what you have, not according to what you don’t have.",
-   "因为人若有愿做的心，必蒙悦纳，乃是照他所有的，并不是照他所无的。"
-  ],
   "II Corinthians 8:20": [
    "We are avoiding this, that any man should blame us concerning this abundance which is administered by us.",
    "这就免得有人因我们收的捐银很多，就挑我们的不是。"
@@ -15601,10 +14973,6 @@
    "For you have heard of my way of living in time past in the Jews’ religion, how that beyond measure I persecuted the assembly of God and ravaged it.",
    "你们听见我从前在犹太教中所行的事，怎样极力逼迫残害神的教会。"
   ],
-  "Galatians 1:14": [
-   "I advanced in the Jews’ religion beyond many of my own age among my countrymen, being more exceedingly zealous for the traditions of my fathers.",
-   "我又在犹太教中，比我本国许多同岁的人更有长进，为我祖宗的遗传更加热心。"
-  ],
   "Galatians 1:15": [
    "But when it was the good pleasure of God, who separated me from my mother’s womb and called me through his grace",
    "然而，那把我从母腹里分别出来、又施恩召我的神，"
@@ -15644,10 +15012,6 @@
   "Galatians 2:12": [
    "For before some people came from James, he ate with the Gentiles. But when they came, he drew back and separated himself, fearing those who were of the circumcision.",
    "从雅各那里来的人未到以先，他和外邦人一同吃饭，及至他们来到，他因怕奉割礼的人，就退去与外邦人隔开了。"
-  ],
-  "Galatians 2:13": [
-   "And the rest of the Jews joined him in his hypocrisy, so that even Barnabas was carried away with their hypocrisy.",
-   "其余的犹太人也都随着他装假，甚至连巴拿巴也随伙装假。"
   ],
   "Galatians 2:14": [
    "But when I saw that they didn’t walk uprightly according to the truth of the Good News, I said to Peter before them all, “If you, being a Jew, live as the Gentiles do, and not as the Jews do, why do you compel the Gentiles to live as the Jews do?",
@@ -16605,10 +15969,6 @@
    "together with Onesimus, the faithful and beloved brother, who is one of you. They will make known to you everything that is going on here.",
    "我又打发一位亲爱忠心的兄弟阿尼西谋同去；他也是你们那里的人。他们要把这里一切的事都告诉你们。"
   ],
-  "Colossians 4:10": [
-   "Aristarchus, my fellow prisoner, greets you, and Mark, the cousin of Barnabas (concerning whom you received commandments, “if he comes to you, receive him”),",
-   "与我一同坐监的亚里达古问你们安。巴拿巴的表弟马可也问你们安。（说到这马可，你们已经受了吩咐；他若到了你们那里，你们就接待他。）"
-  ],
   "Colossians 4:12": [
    "Epaphras, who is one of you, a servant of Christ, salutes you, always striving for you in his prayers, that you may stand perfect and complete in all the will of God.",
    "有你们那里的人，作基督耶稣仆人的以巴弗问你们安。他在祷告之间，常为你们竭力地祈求，愿你们在神一切的旨意上得以完全，信心充足，能站立得稳。"
@@ -17088,10 +16448,6 @@
   "II Timothy 3:5": [
    "holding a form of godliness, but having denied its power. Turn away from these, also.",
    "有敬虔的外貌，却背了敬虔的实意；这等人你要躲开。"
-  ],
-  "II Timothy 3:11": [
-   "persecutions, and sufferings: those things that happened to me at Antioch, Iconium, and Lystra. I endured those persecutions. The Lord delivered me out of them all.",
-   "以及我在安提阿、以哥念、路司得所遭遇的逼迫、苦难。我所忍受是何等的逼迫；但从这一切苦难中，主都把我救出来了。"
   ],
   "II Timothy 3:14": [
    "But you remain in the things which you have learned and have been assured of, knowing from whom you have learned them.",
