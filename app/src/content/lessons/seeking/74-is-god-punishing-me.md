@@ -3,73 +3,117 @@ title:
   zh: "遇到不好的事，是不是神在惩罚我？"
   en: "When bad things happen, is God punishing me?"
 summary:
-  zh: "生病、失业、出意外时，很多人问是不是神在惩罚我。耶稣说生来瞎眼的人不是因为谁犯了罪。罪确实有后果，可是不能把每件苦难都看成惩罚。"
-  en: "When illness, job loss or accidents come, many ask whether God is punishing them. Jesus said the man born blind was not suffering for anyone's sin. Sin has consequences, yet not every hardship is punishment."
+  zh: "生病、出事或者失去亲人的时候，有人会想：是不是神在罚我？这一课看耶稣怎样回答这个问题，也看圣经里几处难读的话。"
+  en: "After an illness, an accident or a loss, some people wonder: is God punishing me? This lesson looks at how Jesus answered that question, and at some hard passages in the Bible."
 unit: big-questions
 order: 18
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: anchor-hope
+steps: true
 scripture:
-  - ref: 约翰福音 9:2-3
-    refEn: John 9:2-3
+  - ref: 约翰福音 9:1-2
+    refEn: John 9:1-2
     text:
-      zh: "门徒问耶稣说：“拉比，这人生来是瞎眼的，是谁犯了罪？是这人呢？是他父母呢？”耶稣回答说：“也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来。"
-      en: "His disciples asked him, “Rabbi, who sinned, this man or his parents, that he was born blind?” Jesus answered, “This man didn’t sin, nor did his parents; but, that the works of God might be revealed in him."
-  - ref: 以赛亚书 53:5
-    refEn: Isaiah 53:5
+      zh: "耶稣过去的时候，看见一个人生来是瞎眼的。门徒问耶稣说：“拉比，这人生来是瞎眼的，是谁犯了罪？是这人呢？是他父母呢？”"
+      en: "As he passed by, he saw a man blind from birth. His disciples asked him, “Rabbi, who sinned, this man or his parents, that he was born blind?”"
+  - ref: 诗篇 103:8-10
+    refEn: Psalms 103:8-10
     text:
-      zh: "哪知他为我们的过犯受害，为我们的罪孽压伤。因他受的刑罚，我们得平安；因他受的鞭伤，我们得医治。"
-      en: "But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed."
+      zh: "耶和华有怜悯，有恩典，不轻易发怒，且有丰盛的慈爱。他不长久责备，也不永远怀怒。他没有按我们的罪过待我们，也没有照我们的罪孽报应我们。"
+      en: "Yahweh is merciful and gracious, slow to anger, and abundant in loving kindness. He will not always accuse; neither will he stay angry forever. He has not dealt with us according to our sins, nor repaid us for our iniquities."
 reflect:
-  - { zh: "当不好的事发生时，你第一个想法通常是什么？这个想法从哪里来？", en: "When something bad happens, what is usually your first thought? Where does that thought come from?" }
-  - { zh: "“因他受的刑罚，我们得平安。”这句话可以怎样改变你面对难处时对神的看法？", en: "“The punishment that brought our peace was on him.” How could this change the way you see God when you face hardship?" }
+  - { zh: "你或者你认识的人，有没有在难处里想过“这是在罚我”？不想回答也可以。", en: "Have you, or someone you know, ever thought in a hard time, “This is a punishment”? You do not have to answer." }
+  - { zh: "如果朋友这样问你，你想先对他说什么，或者先为他做什么？", en: "If a friend asked you this, what would you want to say or do first?" }
 check:
-  - q: { zh: "门徒问生来瞎眼的人是谁犯了罪，耶稣怎样回答？", en: "When the disciples asked who sinned so that a man was born blind, how did Jesus answer?" }
+  - q: { zh: "门徒看见一个生来就看不见的人，问耶稣“是谁犯了罪”（约 9:2）。他们心里先认定了什么？", en: "The disciples see a man blind from birth and ask Jesus, “who sinned” (John 9:2). What are they taking for granted?" }
+    section: 1
     options:
-      - { zh: "是他父母犯了罪的报应", en: "Punishment for his parents' sin" }
-      - { zh: "是他前世犯了罪的报应", en: "Punishment for a past life" }
-      - { zh: "要在他身上显出神的作为", en: "So God's works might be shown in him" }
-    answer: 2
-    explain: { zh: "耶稣说，也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来（约 9:3）。苦难不一定是神在惩罚你。若你常被“神在惩罚我”的想法压着，可以找牧者或辅导人员谈谈。", en: "Jesus said neither this man nor his parents sinned, but that God's works might be shown in him (John 9:3). Suffering is not necessarily God punishing you. If the thought that God is punishing you weighs on you, consider talking with a pastor or counselor." }
-  - q: { zh: "罗马书 8:1 说，在基督耶稣里的人怎样？", en: "According to Romans 8:1, what is true of those who are in Christ Jesus?" }
-    options:
-      - { zh: "永远不会遇到难处", en: "Never face trouble" }
-      - { zh: "就不定罪了", en: "No condemnation" }
-      - { zh: "要先受够了苦", en: "Must suffer enough first" }
-    answer: 1
-    explain: { zh: "罗马书 8:1 说，如今那些在基督耶稣里的就不定罪了。同一章也说我们与基督一同受苦（8:17），所以受苦不等于被定罪。", en: "Romans 8:1: there is now no condemnation for those in Christ Jesus. The same chapter speaks of suffering with Christ (8:17), so suffering does not mean condemnation." }
-  - q: { zh: "这一课说，难处和罪的后果有没有关系？", en: "According to this lesson, are hardships connected with the consequences of sin?" }
-    options:
-      - { zh: "有些有关，不能一概而论", en: "Some are, and no single rule covers them all" }
-      - { zh: "所有难处都是犯罪的直接报应", en: "Every hardship is direct punishment for sin" }
-      - { zh: "罪从来不会带来任何后果", en: "Sin never has any consequences" }
+      - { zh: "他这样，一定是因为有人犯罪", en: "Someone's sin must be the reason for it" }
+      - { zh: "他的眼睛以后还能看见", en: "One day his eyes will be able to see" }
+      - { zh: "他的父母没有好好照顾他", en: "His parents did not look after him well" }
     answer: 0
-    explain: { zh: "这一课说，罪确实有后果：“人种的是什么，收的也是什么”（加 6:7），例如说谎失去了信任、乱花钱欠了债。耶稣也说，那个人生来瞎眼，并不是因为他或他父母犯了罪（约 9:1-3）。", en: "The lesson says sin does have consequences: whatever a person sows, that he will also reap (Galatians 6:7); lying loses trust, and reckless spending leads to debt. Jesus also said the man born blind was not blind because of his own sin or his parents' (John 9:1-3)." }
+    explain: { zh: "门徒只问是他犯了罪，还是他父母犯了罪。耶稣说两样都不是（约 9:3）。", en: "The disciples ask only whether he sinned or his parents did. Jesus says that it was neither (John 9:3)." }
+  - q: { zh: "西罗亚楼倒塌，压死了十八个人。耶稣讲到这件事（路 13:4-5），说哪一种想法不对？", en: "The tower in Siloam fell and killed eighteen people. When Jesus speaks about it (Luke 13:4-5), which idea does he say is wrong?" }
+    section: 2
+    options:
+      - { zh: "活着的人也需要悔改", en: "The living need to repent too" }
+      - { zh: "那座楼本来不会倒塌", en: "The tower should never have fallen" }
+      - { zh: "死去的人比别人更坏", en: "Those who died were worse than others" }
+    answer: 2
+    explain: { zh: "耶稣问，那十八个人比一切住在耶路撒冷的人更有罪吗？他自己回答“不是的”（路 13:4-5）。他叫在场的每个人都悔改。", en: "Jesus asks whether those eighteen were worse than everyone else in Jerusalem, and he himself answers “no” (Luke 13:4-5). He calls everyone who is listening to repent." }
+  - q: { zh: "小林病了，有人对他说：“你一定做错了什么。”照约翰福音 9:3 和路加福音 13:4-5，可以怎样回答？", en: "Lin is ill, and someone tells him, “You must have done something wrong.” Going by John 9:3 and Luke 13:4-5, what could you answer?" }
+    section: 3
+    options:
+      - { zh: "可能是他父母做错了什么", en: "Perhaps his parents did something wrong" }
+      - { zh: "看见人生病，不能断定他有罪", en: "His illness does not show that he sinned" }
+      - { zh: "病好了，就说明神不再生气", en: "Once he is well, God is no longer angry" }
+    answer: 1
+    explain: { zh: "在这两处，耶稣都不让人从一个人受的苦断定他有罪（约 9:3；路 13:4-5）。", en: "In both places Jesus does not let people conclude from someone's suffering that the person is guilty (John 9:3; Luke 13:4-5)." }
+  - q: { zh: "罗马书 8:1 说，在基督耶稣里的人不定罪了。基督徒怎样理解这句话？", en: "Romans 8:1 says that there is no condemnation for those who are in Christ Jesus. How do Christians understand this?" }
+    section: 6
+    options:
+      - { zh: "他们以后不会再生病", en: "They will never be ill again" }
+      - { zh: "神已经赦免了他们", en: "God has forgiven them" }
+      - { zh: "他们犯了法也不用负责", en: "They need not answer to the law" }
+    answer: 1
+    explain: { zh: "这一节讲的是神不定他们的罪（罗 8:1）。同一章后面也说到他们会遇见患难和困苦（罗 8:35）。", en: "The verse says that God does not condemn them (Romans 8:1). Later the same chapter also speaks of the trouble and distress that they may meet (Romans 8:35)." }
+sources:
+  - label: { zh: "若望保禄二世《论得救恩的痛苦》（梵蒂冈，英文）", en: "John Paul II, Salvifici Doloris (Vatican)" }
+    url: "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html"
+    kind: primary
+    supports: { zh: "第 11 段：并非所有痛苦都是过犯的后果，也并非所有痛苦都有惩罚的性质；约伯没有受罚", en: "Section 11: not all suffering is a consequence of a fault or has the nature of a punishment; Job was not punished" }
+  - label: { zh: "Greg Boyd：苦难是神隐秘计划的一部分吗？（ReKnew）", en: "Greg Boyd, Is Suffering Part of God's Secret Plan? (ReKnew)" }
+    url: "https://reknew.org/2014/10/is-suffering-part-of-gods-secret-plan/"
+    kind: reference
+    supports: { zh: "常见的看法是神用苦难惩罚或管教人（参来 12 章）；作者认为多数时候这样解释一个人的苦难是武断的，因为没有神的启示，人无从知道", en: "The common view that God uses misfortune to punish or discipline (compare Hebrews 12); the author's own view that in most circumstances it is presumptuous to explain a person's suffering in this way, since without revelation we cannot know" }
 ---
 
-## 一个很常见的问题 | A common question
+## 门徒的问题 | The disciples' question
 
-遇到难处的时候，许多人会想：“我是不是做错了什么？”这个想法很自然，也和许多文化里“善有善报、恶有恶报”的说法相近。约伯的朋友就是这样想的：他们认为约伯受苦，一定是因为犯了罪。可是在书的最后，神对他们说：“你们议论我不如我的仆人约伯说的是。”（伯 42:7）。苦难和罪的关系，比约伯的朋友所想的复杂。“轮回和因果报应：圣经怎样看？”一课也谈到这个问题。<br>
-When hardship comes, many people think, “Did I do something wrong?” The thought is natural and resembles the saying, found in many cultures, that good is repaid with good and evil with evil. Job's friends thought this way: they assumed Job suffered because he must have sinned. Yet at the end of the book God told them, “you have not spoken of me the thing that is right, as my servant Job has” (Job 42:7). The relationship between suffering and sin is more complex than Job's friends supposed. The lesson on reincarnation and karma also discusses this question.
+有人生了病，或者失去了亲人，心里会问：是不是神在罚我？耶稣的门徒也有过类似的想法。<br>
+When people fall ill or lose someone they love, they may ask: is God punishing me? The disciples of Jesus once thought in a similar way.
 
-## 耶稣怎样回答 | How Jesus answered
+他们看见一个生来就看不见的人，就问耶稣，是他犯了罪，还是他父母犯了罪。耶稣说，都不是（约 9:1-3）。耶稣又说，神的作为要在他身上显出来，然后使他看见了（约 9:3-7）。这话讲的是这一个人，耶稣没有说每一种病都是这样。<br>
+They saw a man who had been blind from birth, and they asked Jesus whether he had sinned or his parents had. Jesus said that it was neither (John 9:1-3). He added that the works of God would be shown in this man, and then he gave him his sight (John 9:3-7). He was speaking about this one man, and he did not say that every illness is like this.
 
-门徒看见一个生来瞎眼的人，问耶稣：“拉比，这人生来是瞎眼的，是谁犯了罪？是这人呢？是他父母呢？”耶稣回答说：“也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来。”（约 9:2-3）。又有一次，有人告诉耶稣一些加利利人被杀的事。耶稣问：“你们以为这些加利利人比众加利利人更有罪，所以受这害吗？我告诉你们，不是的！”他也提到西罗亚楼倒塌压死的十八个人，同样说他们并不比别人更有罪（路 13:2-5）。耶稣没有把这些苦难解释成对个人的报应，却提醒每个听的人都要悔改。“生来瞎眼的人：从看不见到看见”一课讲了这个故事。<br>
-The disciples saw a man blind from birth and asked Jesus, “Rabbi, who sinned, this man or his parents, that he was born blind?” Jesus answered, “This man didn’t sin, nor did his parents; but, that the works of God might be revealed in him” (John 9:2-3). Another time, people told Jesus about some Galileans who had been killed. Jesus asked, “Do you think that these Galileans were worse sinners than all the other Galileans, because they suffered such things? I tell you, no” (Luke 13:2-3). He also mentioned the eighteen killed when the tower in Siloam fell, and said in the same way that they were no worse than others (Luke 13:4-5). Jesus did not explain these sufferings as personal payback; instead he reminded every listener of the need to repent. The lesson on the man born blind tells this story.
+## 倒塌的楼 | The tower that fell
 
-## 罪的后果和神的管教 | Consequences of sin and God's discipline
+有一座楼倒塌，压死了十八个人。耶稣问大家，那些人比耶路撒冷别的人更有罪吗？他说：“不是的！”（路 13:4-5）。<br>
+A tower fell and killed eighteen people. Jesus asked his listeners whether those people were worse than everyone else in Jerusalem. He said, “I tell you, no” (Luke 13:4-5).
 
-这并不是说罪没有后果。保罗说：“人种的是什么，收的也是什么。”（加 6:7）。有些难处确实和自己的选择有关，比如说谎失去了信任、乱花钱欠了债。圣经也说，神会管教他的儿女：“主所爱的，他必管教”，“惟有万灵的父管教我们，是要我们得益处，使我们在他的圣洁上有分。”（来 12:6, 10）。管教是父亲为了孩子好的训练，目的是让人成长，和报复不同。如果你知道某件难处和自己的罪有关，可以向神认罪，也尽力弥补；如果你不知道原因，不必自己硬找一个罪来责备自己。“我得罪了别人：认错、道歉和弥补”一课讲了怎样弥补。<br>
-This does not mean sin has no consequences. Paul says, “whatever a man sows, that he will also reap” (Galatians 6:7). Some hardships are tied to our own choices, such as losing trust by lying or falling into debt through careless spending. Scripture also says God disciplines his children: “whom the Lord loves, he disciplines,” and he disciplines us “for our profit, that we may be partakers of his holiness” (Hebrews 12:6, 10). Discipline is a father's training for his child's good; its aim is growth, which is different from revenge. If you know a hardship is connected with your sin, you can confess it to God and do what you can to make amends; if you do not know the reason, you need not invent a sin to blame yourself for. The lesson on making amends discusses this.
+他接着说：“你们若不悔改，都要如此灭亡！”悔改就是转向神。这句话很重。耶稣是对所有在场的人说的。<br>
+He went on, “unless you repent, you will all perish in the same way.” To repent is to turn to God. These are hard words. Jesus said them to everyone who was there.
 
-## 刑罚已经落在耶稣身上 | The punishment fell on Jesus
+## 后果和伤害 | Consequences and harm
 
-以赛亚书说：“哪知他为我们的过犯受害，为我们的罪孽压伤。因他受的刑罚，我们得平安；因他受的鞭伤，我们得医治。”（赛 53:5）。耶稣已经替我们受了罪的刑罚，所以保罗说：“如今，那些在基督耶稣里的就不定罪了。”（罗 8:1）。诗篇也说：“他没有按我们的罪过待我们，也没有照我们的罪孽报应我们。”（诗 103:10）。耶利米哀歌说：“因他并不甘心使人受苦，使人忧愁。”（哀 3:33）。信靠基督的人遇到难处，可以确信这不是神在向他讨罪债。“耶稣为什么死在十字架上？”一课讲了这件事。<br>
-Isaiah says, “But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed” (Isaiah 53:5). Jesus has already borne the punishment for our sin, so Paul says, “There is therefore now no condemnation to those who are in Christ Jesus” (Romans 8:1). The psalm also says, “He has not dealt with us according to our sins, nor repaid us for our iniquities” (Psalm 103:10). Lamentations says, “For he does not afflict willingly, nor grieve the children of men” (Lamentations 3:33). Those who trust Christ can be sure, when hardship comes, that God is not collecting a debt of sin from them. The lesson on why Jesus died on the cross discusses this.
+有些难处是自己做的事带来的后果。例如一个人常常说谎，朋友就不再相信他。可是许多疾病和意外没有这样的原因。<br>
+Some troubles follow from what we ourselves have done. If a man keeps lying, for example, his friends stop believing him. But many illnesses and accidents have no such cause.
 
-## 在难处中 | In the midst of hardship
+也有些痛苦是别人造成的。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
+Some pain is caused by other people. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
 
-许多苦难的原因，我们在今生不会完全明白。可是神应许，“万事都互相效力，叫爱神的人得益处”（罗 8:28），他也与受苦的人同在。“爱里没有惧怕；爱既完全，就把惧怕除去。”（约壹 4:18）。如果你因为遭遇难处，心里常常被罪疚和恐惧压着，觉得透不过气，请告诉信任的人、牧者，或者寻求专业的帮助。“如果神是良善的，为什么有苦难？”和“受苦的时候”两课讲了这些。<br>
-Much of the reason for suffering we will not fully understand in this life. But God promises that “all things work together for good for those who love God” (Romans 8:28), and he is with those who suffer. “There is no fear in love; but perfect love casts out fear” (1 John 4:18). If hardship has left you weighed down by guilt and fear so that you can hardly breathe, please tell someone you trust or a pastor, or seek professional help. The lessons on why there is suffering and on times of suffering discuss these things.
+## 难读的地方 | Hard passages
+
+圣经有些地方说，某一场灾祸是神的审判，例如以色列国被亚述灭掉（王下 17:6-7）。在那里，是圣经自己这样说明的。你的难处没有这样的说明，所以旁人不能断定那是神在罚你，你自己也不能。<br>
+In some places the Bible says that a disaster was God's judgment, for example when Assyria conquered the kingdom of Israel (2 Kings 17:6-7). There the Bible itself gives that explanation. No such explanation has been given for your trouble, so other people cannot declare that God is punishing you, and neither can you.
+
+耶稣对一个已经痊愈的人说：“不要再犯罪，恐怕你遭遇的更加利害”（约 5:14）。这句话也不容易读。经文没有说他从前的病是惩罚。<br>
+To a man who had been made well Jesus said, “Sin no more, so that nothing worse happens to you” (John 5:14). These words are not easy to read either. The text does not say that his illness had been a punishment.
+
+## 难处是管教吗 | Is hardship discipline?
+
+有的基督徒认为，神有时也用难处管教人。他们引用希伯来书 12:5-6，那里用父亲管教儿子作比方，话说得很重。这不能拿来替伤害孩子的人辩护。<br>
+Some Christians think that God sometimes also uses hardship to discipline people. They quote Hebrews 12:5-6, which uses the picture of a father disciplining a son, and its words are severe. It does not excuse anyone who hurts a child.
+
+有的基督徒说，多数时候不该这样解释一个人的难处，因为人没有办法知道。<br>
+Others say that in most cases we should not explain a person's trouble in this way, because we have no means of knowing.
+
+## 基督徒相信什么 | What Christians believe
+
+圣经说：“如今，那些在基督耶稣里的就不定罪了”（罗 8:1）。基督徒相信，耶稣已经为他们的罪死了，所以神不再定他们的罪。这一节没有说，还不信的人遇到难处就是在受罚。至于一个人为什么受苦，他们常常不知道。<br>
+The Bible says, “There is therefore now no condemnation to those who are in Christ Jesus” (Romans 8:1). Christians believe that Jesus has died for their sins, so God no longer condemns them. This verse does not say that trouble is a punishment for those who do not believe. As for why a particular person suffers, they often do not know.
+
+如果内疚和害怕一直压着你，可以告诉信任的人或牧师，也可以寻求专业的帮助。生了病，请照医生的话治疗。<br>
+If guilt and fear keep weighing on you, you can tell someone you trust or a pastor, or seek professional help. If you are ill, please follow your doctor's treatment.

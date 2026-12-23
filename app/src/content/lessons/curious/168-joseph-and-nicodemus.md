@@ -3,94 +3,94 @@ title:
   zh: "亚利马太的约瑟和尼哥底母：安葬耶稣的两个人"
   en: "Joseph of Arimathea and Nicodemus: the two men who buried Jesus"
 summary:
-  zh: "约瑟原本暗暗作耶稣的门徒，尼哥底母曾在夜里来见耶稣。耶稣死后，约瑟向彼拉多求耶稣的身体，两人一同安葬他。"
-  en: "Joseph had been a secret disciple, and Nicodemus had once come to Jesus by night. After Jesus died, Joseph asked Pilate for the body, and the two men buried him."
+  zh: "约瑟暗暗地作耶稣的门徒，尼哥底母曾经在夜里来见耶稣。耶稣死了，这两个人来安葬他。"
+  en: "Joseph was a disciple of Jesus in secret, and Nicodemus had once come to Jesus by night. When Jesus had died, these two men came to bury him."
 unit: jesus-cross
 order: 11
 minutes: 6
 status: published
 review: checked
 art: empty-tomb
+steps: true
 scripture:
-  - ref: 约翰福音 19:38
-    refEn: John 19:38
+  - ref: 约翰福音 19:41
+    refEn: John 19:41
     text:
-      zh: "这些事以后，有亚利马太人约瑟，是耶稣的门徒，只因怕犹太人，就暗暗地作门徒。他来求彼拉多，要把耶稣的身体领去。彼拉多允准，他就把耶稣的身体领去了。"
-      en: "After these things, Joseph of Arimathaea, being a disciple of Jesus, but secretly for fear of the Jews, asked of Pilate that he might take away Jesus’ body. Pilate gave him permission. He came therefore and took away his body."
-  - ref: 约翰福音 19:39-40
-    refEn: John 19:39-40
-    text:
-      zh: "又有尼哥底母，就是先前夜里去见耶稣的，带着没药和沉香约有一百斤前来。他们就照犹太人殡葬的规矩，把耶稣的身体用细麻布加上香料裹好了。"
-      en: "Nicodemus, who at first came to Jesus by night, also came bringing a mixture of myrrh and aloes, about a hundred Roman pounds. So they took Jesus’ body, and bound it in linen cloths with the spices, as the custom of the Jews is to bury."
+      zh: "在耶稣钉十字架的地方有一个园子，园子里有一座新坟墓，是从来没有葬过人的。"
+      en: "Now in the place where he was crucified there was a garden. In the garden was a new tomb in which no man had ever yet been laid."
 reflect:
-  - { zh: "约瑟起初因为害怕，不敢公开作耶稣的门徒。你在哪些场合，会不太敢让人知道你信耶稣？", en: "Joseph was at first afraid to be known as a disciple of Jesus. In what settings are you hesitant to let people know you believe in Jesus?" }
-  - { zh: "尼哥底母从“夜里来见”到公开站出来，用了很长时间。这对你看待信仰慢慢成长的人有什么帮助？", en: "Nicodemus took a long time to go from coming “by night” to stepping forward openly. How does this help you view people whose faith grows slowly?" }
+  - { zh: "约瑟因为害怕，没有让人知道他是耶稣的门徒。有什么事是你相信、却不敢说出来的？", en: "Joseph was afraid, and did not let people know that he was a disciple of Jesus. Is there something that you believe and are afraid to say?" }
+  - { zh: "耶稣死后，约瑟和尼哥底母为他做了一件实在的事。有人去世的时候，别人为你或你的家人做过什么？", en: "After Jesus died, Joseph and Nicodemus did something practical for him. When someone died, what did others do for you or your family?" }
 check:
-  - q: { zh: "谁去见彼拉多，求耶稣的身体？", en: "Who went to Pilate and asked for Jesus' body?" }
+  - q: { zh: "祭司长和一些法利赛人想捉拿耶稣。尼哥底母也在他们中间。他对他们说了什么（约 7:51）？", en: "The chief priests and some Pharisees wanted Jesus arrested. Nicodemus was there with them. What did he say to them (John 7:51)?" }
+    section: 1
     options:
-      - { zh: "法利赛人尼哥底母", en: "Nicodemus the Pharisee" }
-      - { zh: "亚利马太的约瑟", en: "Joseph of Arimathea" }
-      - { zh: "负责行刑的百夫长", en: "The centurion in charge" }
+      - { zh: "应当把耶稣赶回加利利", en: "That Jesus should be sent back to Galilee" }
+      - { zh: "律法不先听人的口供，就不定罪", en: "That their law judges no one without first hearing him" }
+      - { zh: "他自己已经作了耶稣的门徒", en: "That he himself had become a disciple" }
     answer: 1
-    explain: { zh: "亚利马太的约瑟是尊贵的议士，也是暗暗作耶稣门徒的人，他放胆进去见彼拉多，求耶稣的身体（可 15:43；约 19:38）。尼哥底母随后带香料来一同安葬，百夫长则是向彼拉多证实耶稣已死的人（可 15:44-45）。", en: "Joseph of Arimathea, a respected council member and secret disciple, boldly went to Pilate and asked for Jesus' body (Mark 15:43; John 19:38). Nicodemus then brought spices to help bury him; the centurion confirmed to Pilate that Jesus was dead (Mark 15:44-45)." }
-  - q: { zh: "尼哥底母为安葬耶稣带来了什么？", en: "What did Nicodemus bring for Jesus' burial?" }
+    explain: { zh: "尼哥底母问，不先听本人的口供，律法难道还定他的罪吗（约 7:51）。他们反问他，是不是也出于加利利（约 7:52）。", en: "Nicodemus asked whether their law judges a man before hearing from him (John 7:51). They asked him in return whether he too was from Galilee (John 7:52)." }
+  - q: { zh: "亚利马太的约瑟暗暗地作耶稣的门徒。耶稣死在十字架上的那天晚上，他做了什么（可 15:43）？", en: "Joseph of Arimathea was a disciple of Jesus in secret. What did he do on the evening when Jesus had died on the cross (Mark 15:43)?" }
+    section: 2
     options:
-      - { zh: "乳香和一瓶真哪哒香膏", en: "Frankincense and a jar of nard" }
-      - { zh: "没药和沉香约一百斤", en: "About a hundred pounds of myrrh and aloes" }
-      - { zh: "细麻布和一口新的石棺", en: "Linen cloth and a new stone coffin" }
-    answer: 1
-    explain: { zh: "尼哥底母就是从前夜里去见耶稣的人，这时“带着没药和沉香约有一百斤前来”（约 19:39），和约瑟一起用细麻布加上香料把耶稣的身体裹好。有些学者认为，这样多的香料表示安葬君王的尊荣。", en: "Nicodemus, who had first come to Jesus by night, brought about a hundred pounds of myrrh and aloes (John 19:39), and with Joseph wrapped Jesus' body in linen with the spices. Some scholars think that so much spice points to the honor of a king's burial." }
-  - q: { zh: "尼哥底母第一次来见耶稣是在什么时候？", en: "When did Nicodemus first come to see Jesus?" }
-    options:
-      - { zh: "夜里", en: "At night" }
-      - { zh: "正午", en: "At noon" }
-      - { zh: "安息日的早晨", en: "On a Sabbath morning" }
+      - { zh: "去见彼拉多，求耶稣的身体", en: "He went to Pilate and asked for Jesus' body" }
+      - { zh: "离开耶路撒冷，回亚利马太", en: "He left Jerusalem and went home to Arimathea" }
+      - { zh: "去见大祭司，责备整个公会", en: "He went to the high priest and rebuked the council" }
     answer: 0
-    explain: { zh: "“有一个法利赛人，名叫尼哥底母，是犹太人的官。这人夜里来见耶稣”（约 3:1-2）。这一课说，许多基督徒从约瑟和尼哥底母身上看到，信心可以慢慢长大。", en: "There was a Pharisee named Nicodemus, a ruler of the Jews, who came to Jesus by night (John 3:1-2). The lesson says that many Christians see in Joseph and Nicodemus that faith can grow slowly." }
+    explain: { zh: "马可说，约瑟放胆进去见彼拉多，求耶稣的身体（可 15:43）。彼拉多是下令处死耶稣的罗马巡抚。", en: "Mark says that Joseph boldly went in to Pilate and asked for Jesus' body (Mark 15:43). Pilate was the Roman governor who had ordered Jesus' death." }
+  - type: order
+    q: { zh: "按马可福音，耶稣死后发生了这些事。请按先后排好。", en: "In Mark's Gospel these things happened after Jesus died. Put them in order." }
+    section: 4
+    items:
+      - { zh: "约瑟求彼拉多把耶稣的身体给他", en: "Joseph asks Pilate for Jesus' body" }
+      - { zh: "彼拉多向百夫长查问耶稣的死", en: "Pilate asks the centurion about Jesus' death" }
+      - { zh: "约瑟用细麻布把耶稣裹好", en: "Joseph wraps Jesus in linen" }
+      - { zh: "约瑟把耶稣安放在坟墓里", en: "Joseph lays Jesus in the tomb" }
+      - { zh: "约瑟滚过石头挡住墓门", en: "Joseph rolls a stone against the door" }
+    explain: { zh: "见马可福音 15:43、15:44 和 15:46。只有约翰福音说，尼哥底母也来了（约 19:39）。", en: "See Mark 15:43, 15:44 and 15:46. Only John's Gospel says that Nicodemus came too (John 19:39)." }
 sources:
-  - label: { zh: "Dennis D. Sylva，“尼哥底母和他的香料”（《新约研究》，剑桥大学出版社）", en: "Dennis D. Sylva, “Nicodemus and His Spices” (New Testament Studies, Cambridge University Press)" }
-    url: "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/nicodemus-and-his-spices-john-1939/8085D6EF65617E51A9FBF48DF0A957CA"
+  - label: { zh: "约翰福音 1 章注释（美国天主教主教团）", en: "Notes on John 1 (United States Conference of Catholic Bishops)" }
+    url: "https://bible.usccb.org/bible/john/1"
     kind: reference
-    supports: { zh: "公开页面的注释：Raymond Brown 等学者认为，香料可能表示安葬君王", en: "Notes on the open page: scholars such as Raymond Brown think the spices may signify a royal burial" }
-  - label: { zh: "约瑟夫《犹太古史》17.199（Lexundria）", en: "Josephus, Antiquities of the Jews 17.199 (Lexundria)" }
-    url: "https://lexundria.com/j_aj/17.199/wst"
-    kind: primary
-    supports: { zh: "大希律出殡时，五百个仆人拿着香料", en: "Five hundred servants carried spices at the funeral of Herod the Great" }
-  - label: { zh: "约翰福音 3:2 注释汇编（Bible Hub）", en: "Commentaries on John 3:2 (Bible Hub)" }
-    url: "https://biblehub.com/commentaries/john/3-2.htm"
-    kind: reference
-    supports: { zh: "许多解经者认为，尼哥底母夜里来可能是因为害怕", en: "Many interpreters think Nicodemus may have come by night out of fear" }
-  - label: { zh: "马可福音 15:43 注释汇编（Bible Hub）", en: "Commentaries on Mark 15:43 (Bible Hub)" }
-    url: "https://biblehub.com/commentaries/mark/15-43.htm"
-    kind: reference
-    supports: { zh: "Barnes 和 Gill 认为，约瑟求身体就是公开表明自己和耶稣的关系", en: "Barnes and Gill see Joseph's request as openly showing his tie to Jesus" }
-  - label: { zh: "以赛亚书 53:9 注释汇编（Bible Hub）", en: "Commentaries on Isaiah 53:9 (Bible Hub)" }
-    url: "https://biblehub.com/commentaries/isaiah/53-9.htm"
-    kind: reference
-    supports: { zh: "许多解经者把这一节和约瑟的坟墓连起来，Ellicott 的注释提出疑问", en: "Many interpreters link the verse with Joseph's tomb, and Ellicott's commentary raises doubts" }
+    supports: { zh: "约 1:19 的注释：在约翰福音的大部分地方，“犹太人”不指整个犹太民族，指的是与耶稣为敌的当权者", en: "Note on John 1:19: throughout most of this Gospel “the Jews” does not mean the Jewish people as such; it means the hostile authorities" }
 ---
 
-## 夜里来的人 | The man who came by night
+## 夜里来的尼哥底母 | Nicodemus, who came by night
 
-尼哥底母第一次出现在约翰福音 3 章：“有一个法利赛人，名叫尼哥底母，是犹太人的官。这人夜里来见耶稣”（约 3:1-2）。许多解经者认为，他夜里来，可能是怕被人看见。耶稣对他讲了重生，讲了“神爱世人”。后来公会的人要捉拿耶稣，尼哥底母说：“不先听本人的口供，不知道他所做的事，难道我们的律法还定他的罪吗？”（约 7:51）。他开始小心地为耶稣说话。“读约翰福音 3 章：重生、神爱世人、他必兴旺”一课读了他和耶稣的谈话。<br>
-Nicodemus first appears in John 3: “Now there was a man of the Pharisees named Nicodemus, a ruler of the Jews. The same came to him by night” (John 3:1-2). Many interpreters think he may have come at night for fear of being seen. Jesus spoke to him of being born anew and of God's love for the world. Later, when the council wanted to arrest Jesus, Nicodemus said, “Does our law judge a man, unless it first hears from him personally and knows what he does?” (John 7:51). He was beginning, cautiously, to speak up for Jesus. The lesson on John 3 reads his conversation with Jesus.
+尼哥底母是法利赛人，也是犹太人的官（约 3:1）。法利赛人是严格守律法的一派犹太人（徒 26:5）。有一天夜里，他来见耶稣，说耶稣是从神那里来的老师（约 3:2）。约翰福音没有说他为什么夜里来。<br>
+Nicodemus was a Pharisee and a ruler of the Jews (John 3:1). The Pharisees were a group of Jews who kept the law strictly (Acts 26:5). One night he came to Jesus and said that Jesus was a teacher sent by God (John 3:2). John's Gospel does not say why he came by night.
 
-## 暗暗作门徒的议士 | A secret disciple on the council
+后来，祭司长和法利赛人派差役去捉拿耶稣，差役没有把他带来（约 7:32、45）。尼哥底母也在那里。他开口说话了（约 7:50）。<br>
+Later the chief priests and Pharisees sent officers to arrest Jesus, and the officers came back without him (John 7:32, 45). Nicodemus was there, and he spoke up (John 7:50).
 
-亚利马太的约瑟是“尊贵的议士，也是等候神国的”（可 15:43）。路加说他“为人善良公义；众人所谋所为，他并没有附从”（路 23:50-51）。马太说他是个财主（太 27:57）。约翰却说他“只因怕犹太人，就暗暗地作门徒”（约 19:38）。这里的“犹太人”指当时掌权的一些宗教领袖。约瑟、尼哥底母和耶稣自己也都是犹太人。约翰也提到，当时官长中有好些人信耶稣，却因为法利赛人的缘故而不承认，怕被赶出会堂，“这是因他们爱人的荣耀过于爱神的荣耀。”（约 12:43）。<br>
-Joseph of Arimathea was “a prominent council member who also himself was looking for God’s Kingdom” (Mark 15:43). Luke says he was “a good and righteous man (he had not consented to their counsel and deed)” (Luke 23:50-51). Matthew calls him a rich man (Matthew 27:57). John, however, says he was a disciple “but secretly for fear of the Jews” (John 19:38). Here “the Jews” means some of the religious leaders who held power. Joseph, Nicodemus and Jesus were Jews themselves. John also mentions that many of the rulers believed in Jesus but did not confess it because of the Pharisees, afraid of being put out of the synagogue, “for they loved men’s praise more than God’s praise” (John 12:43).
+## 有权的人里的两个 | Two men among the leaders
 
-## 放胆去见彼拉多 | Going boldly to Pilate
+尼哥底母说，律法要先听人的口供，才能定罪（约 7:51）。公会里还有一个人，名叫约瑟，是亚利马太人。公会是犹太人的议会。约瑟为人善良公义，没有同意公会对耶稣所做的事（路 23:50-51）。<br>
+Nicodemus said that their law had to hear a man before it judged him (John 7:51). Another member of the Jewish council was Joseph, from the town of Arimathea. He was a good and righteous man, and he had not agreed to what the council did to Jesus (Luke 23:50-51).
 
-耶稣死了，门徒大多四散。这时约瑟“放胆进去见彼拉多，求耶稣的身体”（可 15:43）。有些解经者认为，向罗马巡抚要一个被钉死的犯人的身体，等于公开表明自己和耶稣的关系。尼哥底母也来了，“带着没药和沉香约有一百斤前来”（约 19:39）。有些学者认为，这样多的香料表示安葬君王的尊荣。约瑟夫也记载，大希律出殡的时候，有五百个仆人拿着香料。约瑟从前暗暗作门徒，尼哥底母从前夜里来见耶稣。在耶稣看起来已经失败的时候，他们站了出来。<br>
-Jesus was dead, and most of the disciples had scattered. Then Joseph “boldly went in to Pilate, and asked for Jesus’ body” (Mark 15:43). Some interpreters think that asking the Roman governor for the body of an executed man meant openly identifying with Jesus. Nicodemus came too, “bringing a mixture of myrrh and aloes, about a hundred Roman pounds” (John 19:39). Some scholars think that so much spice points to the honor of a king's burial. The historian Josephus also records that five hundred servants carried spices at the funeral of Herod the Great. Joseph had been a secret disciple, and Nicodemus had once come by night. They stepped forward at the moment when Jesus seemed to have failed.
+约翰说，约瑟是耶稣的门徒，只是因为怕“犹太人”，没有公开（约 19:38）。约翰福音用这个词的时候，多半指反对耶稣的当权者。约瑟、尼哥底母和耶稣自己也都是犹太人。<br>
+John says that Joseph was a disciple of Jesus, but kept it secret for fear of “the Jews” (John 19:38). When John's Gospel uses this word, it mostly means those in power who opposed Jesus. Joseph, Nicodemus and Jesus himself were Jews too.
+
+## 去见彼拉多 | Going to Pilate
+
+耶稣死的那天，是安息日的前一天，天色已经晚了（可 15:42）。安息日是休息的日子。律法说，被处死的人要在当日埋葬（申 21:22-23）。<br>
+Jesus died on the day before the Sabbath, the day of rest, and evening had come (Mark 15:42). The law says that a person who was put to death must be buried on the same day (Deuteronomy 21:22-23).
+
+约瑟放胆进去见彼拉多，求耶稣的身体（可 15:43）。彼拉多没有想到耶稣已经死了，就问了百夫长，然后把身体交给约瑟（可 15:44-45）。百夫长是罗马的军官。<br>
+Joseph boldly went in to Pilate and asked for Jesus' body (Mark 15:43). Pilate was surprised that Jesus was already dead. He asked the centurion, a Roman officer, and then gave the body to Joseph (Mark 15:44-45).
 
 ## 园子里的新坟墓 | A new tomb in a garden
 
-“在耶稣钉十字架的地方有一个园子，园子里有一座新坟墓，是从来没有葬过人的。”（约 19:41）。他们用细麻布加上香料裹好耶稣的身体，把他安放在那里。以赛亚书说，那受苦的仆人“死的时候与财主同葬”（赛 53:9）。许多解经者认为，财主约瑟的坟墓应验了这句话，也有解经者不这样读。“读以赛亚书 53 章：他为我们的过犯受害”一课读了这段经文。<br>
-“Now in the place where he was crucified there was a garden. In the garden was a new tomb in which no man had ever yet been laid” (John 19:41). They wrapped Jesus' body in linen with the spices and laid him there. Isaiah says that the suffering servant was buried “with a rich man in his death” (Isaiah 53:9). Many interpreters see this fulfilled in the tomb of Joseph, a rich man, and some do not read it this way. The lesson on Isaiah 53 reads that passage.
+尼哥底母也来了，带着大约一百罗马磅没药和沉香。这些都是香料。两个人照犹太人安葬的规矩，用细麻布和香料把耶稣的身体裹好（约 19:39-40）。<br>
+Nicodemus came too. He brought myrrh and aloes, which are spices, about a hundred Roman pounds of them. The two men wrapped Jesus' body in linen with the spices, as Jews do when they bury someone (John 19:39-40).
 
-## 慢慢长大的信心 | Faith that grows slowly
+附近的园子里有约瑟自己的新坟墓，是在磐石里凿出来的（约 19:41，太 27:60）。他们把耶稣安放在那里。约瑟滚过一块石头，挡住墓门（可 15:46）。几个跟随耶稣的妇女看见了安放他的地方（路 23:55）。<br>
+In a garden nearby was Joseph's own new tomb, cut in the rock (John 19:41, Matthew 27:60). They laid Jesus there. Joseph rolled a stone against the door (Mark 15:46). Some women who had followed Jesus saw where he was laid (Luke 23:55).
 
-约瑟起初因为害怕而隐藏，尼哥底母可能也是这样。可是到了最需要的时候，他们站了出来。许多基督徒从他们身上看到，信心可以慢慢长大。到了第三天早晨，妇女们来到这座坟墓，发现坟墓空了。“第三天的早晨：耶稣复活了”一课接着讲这个故事。<br>
-Joseph at first hid out of fear, and Nicodemus may have done the same. Yet when it mattered most, they stepped forward. Many Christians see in them that faith can grow slowly. On the morning of the third day, the women came to this tomb and found it empty. The lesson on the morning of the third day continues the story.
+## 他们为耶稣做的事 | What they did for Jesus
+
+福音书没有写约瑟和尼哥底母安葬耶稣的时候说了什么，也没有写他们后来怎样。它们写下了他们做的事。<br>
+The Gospels do not tell what Joseph and Nicodemus said while they buried Jesus, or what became of them. They tell what the two men did.
+
+约瑟害怕的时候，约翰福音也叫他门徒（约 19:38）。今天也有人因为危险，不能公开说自己信耶稣。<br>
+John's Gospel calls Joseph a disciple even in the time when he was afraid (John 19:38). Today, too, there are people who cannot say openly that they believe in Jesus, because it would put them in danger.

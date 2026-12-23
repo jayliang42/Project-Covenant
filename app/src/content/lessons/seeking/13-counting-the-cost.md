@@ -3,55 +3,49 @@ title:
   zh: "跟随耶稣意味着什么？还没准备好怎么办？"
   en: "What does following Jesus involve, and what if I'm not ready?"
 summary:
-  zh: "耶稣请人先计算代价再跟从他。本课看跟随耶稣会带来哪些改变，也给还在考虑的人一些可以做的事。"
-  en: "Jesus asked people to count the cost before following him. This lesson looks at what following Jesus changes, and suggests some steps for those still thinking it over."
+  zh: "跟随耶稣会改变一些什么？这一课看耶稣讲的两个比喻，也看一个听完就走开的人。还在考虑的人，可以慢慢想。"
+  en: "What does following Jesus change? This lesson looks at two parables of Jesus and at a man who listened and then walked away. If you are still thinking it over, take your time."
 unit: invitation
 order: 9
-minutes: 6
+minutes: 5
 status: published
 review: checked
 art: winding-path
+steps: true
 scripture:
-  - ref: 路加福音 14:28
-    refEn: Luke 14:28
+  - ref: 路加福音 9:23
+    refEn: Luke 9:23
     text:
-      zh: "你们哪一个要盖一座楼，不先坐下算计花费，能盖成不能呢？"
-      en: "For which of you, desiring to build a tower, doesn’t first sit down and count the cost, to see if he has enough to complete it?"
-  - ref: 马太福音 13:44
-    refEn: Matthew 13:44
-    text:
-      zh: "天国好像宝贝藏在地里，人遇见了就把它藏起来，欢欢喜喜地去变卖一切所有的，买这块地。"
-      en: "Again, the Kingdom of Heaven is like treasure hidden in the field, which a man found, and hid. In his joy, he goes and sells all that he has, and buys that field."
-  - ref: 耶利米书 29:13
-    refEn: Jeremiah 29:13
-    text:
-      zh: "你们寻求我，若专心寻求我，就必寻见。"
-      en: "You shall seek me, and find me, when you search for me with all your heart."
+      zh: "耶稣又对众人说：“若有人要跟从我，就当舍己，天天背起他的十字架来跟从我。”"
+      en: "He said to all, “If anyone desires to come after me, let him deny himself, take up his cross, and follow me.”"
 reflect:
-  - { zh: "那个富有的年轻人“忧忧愁愁地走了”。如果耶稣今天对你说“你还缺少一件”，你觉得会是什么？", en: "The rich young man “went away sorrowful.” If Jesus said to you today, “One thing you lack,” what do you think it would be?" }
-  - { zh: "在比喻里，那人“欢欢喜喜地”变卖一切去买那块地。放弃一些东西，什么时候会让人觉得欢喜？", en: "In the parable, the man sells everything “in his joy” to buy the field. When does giving something up feel like joy?" }
+  - { zh: "如果跟随耶稣，你觉得最难放下的会是什么？说“我不知道”也可以。", en: "If you followed Jesus, what do you think would be hardest to let go? “I do not know” is a fine answer." }
+  - { zh: "你有没有为了更想要的东西，高兴地放下过别的东西？", en: "Have you ever gladly given something up for something you wanted more?" }
 check:
-  - q: { zh: "耶稣用盖楼的比喻，是想让听的人做什么？", en: "What did Jesus want his listeners to do with the parable of building a tower?" }
+  - q: { zh: "有极多的人和耶稣同行的时候，耶稣讲了一个人盖楼以前先算花费的比喻（路 14:25-30）。他想让这些人做什么？", en: "When great crowds were going along with Jesus, he told of a man who works out the cost before he builds a tower (Luke 14:25-30). What did he want these people to do?" }
+    section: 1
     options:
-      - { zh: "赶快决定跟从，什么都不用多想", en: "Decide quickly and think about nothing" }
-      - { zh: "先多赚些钱，好盖自己的楼", en: "First earn money to build your own tower" }
-      - { zh: "先坐下来计算代价，想清楚再跟从", en: "Sit down and count the cost first" }
-    answer: 2
-    explain: { zh: "耶稣没有用好听的话把人拉进来。他请人先想清楚：跟随他会改变生活的方向（路 14:28-33）。", en: "Jesus did not draw people in with easy promises. He asked them to think it through first, because following him changes the direction of a life (Luke 14:28–33)." }
-  - q: { zh: "那个富有的年轻人决定不跟从耶稣时，耶稣怎样对待他？", en: "How did Jesus treat the rich young man when he decided not to follow?" }
+      - { zh: "趁着人多，马上决定跟从", en: "Decide at once, while the crowd was there" }
+      - { zh: "想清楚代价，再决定跟从", en: "Think about the cost before following" }
+      - { zh: "先拿出钱来，替他盖一座楼", en: "First give money to build him a tower" }
+    answer: 1
+    explain: { zh: "没有算过花费的人，可能安了地基却不能完工（路 14:29-30）。耶稣用这个比喻请跟着他的人先想一想。所以，你也可以花时间考虑。", en: "A man who has not worked out the cost may lay a foundation and be unable to finish (Luke 14:29-30). With this parable Jesus asked those who followed him to think first. So you may take time to consider it too." }
+  - q: { zh: "在耶稣的比喻里，一个人发现地里藏着宝贝，就变卖一切所有的，买下那块地。照马太福音 13:44，他是带着什么心情去变卖的？", en: "In a parable of Jesus, a man finds treasure hidden in a field, sells everything he has and buys the field. According to Matthew 13:44, in what mood does he go and sell?" }
+    section: 3
     options:
-      - { zh: "派门徒去追他，劝他回来", en: "Sent disciples to bring him back" }
-      - { zh: "责骂他，以后不再理他", en: "Scolded him and ignored him" }
-      - { zh: "看着他，就爱他，让他自己决定", en: "Looked at him, loved him, let him choose" }
-    answer: 2
-    explain: { zh: "《马可福音》10:21 说，耶稣“看着他，就爱他”。耶稣说得很清楚，也尊重这个人的选择。", en: "Mark 10:21 says Jesus “looking at him loved him.” Jesus spoke plainly and respected the man's choice." }
-  - q: { zh: "宝贝藏在地里的比喻，说明跟随耶稣的什么？", en: "What does the parable of the treasure hidden in a field show about following Jesus?" }
-    options:
-      - { zh: "放下一切，因为得到的更好，心里欢喜", en: "He gives up everything gladly, because what he gains is better" }
-      - { zh: "要先把宝贝藏好，不让别人知道", en: "He must hide the treasure so no one else knows" }
-      - { zh: "变卖一切以后，心里只剩下忧愁", en: "After selling everything he is left only with sorrow" }
+      - { zh: "欢欢喜喜，因为得到的更好", en: "With joy, because what he gains is better" }
+      - { zh: "忧忧愁愁，因为他失去太多", en: "With sorrow, because he is losing so much" }
+      - { zh: "怒气冲冲，因为是别人逼他", en: "With anger, because others force him to" }
     answer: 0
-    explain: { zh: "耶稣说，人遇见藏在地里的宝贝，“欢欢喜喜地去变卖一切所有的，买这块地”（太 13:44）。这一课说，放下的东西是真的，得到的也是真的。", en: "Jesus says the man who finds treasure hidden in a field goes in his joy, sells all he has and buys the field (Matthew 13:44). The lesson says that what is given up is real, and what is gained is real too." }
+    explain: { zh: "耶稣说，他“欢欢喜喜地去变卖一切所有的”（太 13:44）。他放下的东西是真的，他得到的宝贝更贵重。", en: "Jesus said, “In his joy, he goes and sells all that he has” (Matthew 13:44). He gives up something real, and the treasure he gains is worth more." }
+  - q: { zh: "一个很有钱的人来问耶稣怎样得永生，后来忧愁地走了。马可福音 10:21 说，耶稣对他讲那句很难的话以前，是怎样待他的？", en: "A very rich man asked Jesus how to inherit eternal life, and later went away sorrowful. According to Mark 10:21, how did Jesus regard him just before saying the hard words?" }
+    section: 4
+    options:
+      - { zh: "看着他，生他的气", en: "He looked at him and was angry with him" }
+      - { zh: "没有看他，只对门徒说话", en: "He did not look at him and spoke only to the disciples" }
+      - { zh: "看着他，就爱他", en: "He looked at him and loved him" }
+    answer: 2
+    explain: { zh: "马可说：“耶稣看着他，就爱他”（可 10:21）。那人走的时候，马可没有说耶稣追上去改变要求，也没有说耶稣责骂他。", en: "Mark says, “Jesus looking at him loved him” (Mark 10:21). When the man left, Mark does not say that Jesus ran after him to change the terms, or that he scolded him." }
 further:
   - label: { zh: "圣经故事线第一步", en: "First Steps in the Bible Story" }
     path: Bible_Timeline/First_Steps_Bilingual.md
@@ -61,45 +55,50 @@ further:
     why: { zh: "讲福音怎样邀请人回应。", en: "Explains how the gospel invites people to respond." }
 ---
 
-## 耶稣请人先算代价 | Jesus asked people to count the cost
+## 先坐下来算一算 | Sit down and count first
 
-跟随耶稣的人越来越多的时候，耶稣对他们说：“你们哪一个要盖一座楼，不先坐下算计花费，能盖成不能呢？”（路 14:28）。他还说：“若有人要跟从我，就当舍己，天天背起他的十字架来跟从我”（路 9:23）。<br>
-When large crowds were following him, Jesus said to them, “Which of you, desiring to build a tower, doesn’t first sit down and count the cost, to see if he has enough to complete it?” (Luke 14:28). He also said, “If anyone desires to come after me, let him deny himself, take up his cross, and follow me” (Luke 9:23).
+有一次，极多的人和耶稣同行。他转过来问他们，有谁要盖一座楼，“不先坐下算计花费，能盖成不能呢？”（路 14:25-28）。<br>
+Once great crowds were going along with Jesus. He turned and asked them who would want to build a tower and not “first sit down and count the cost, to see if he has enough to complete it” (Luke 14:25-28).
 
-跟随耶稣会带来一些改变：<br>
-Following Jesus brings some changes:
+他也说过，跟从他的人要舍己，天天背起自己的十字架（路 9:23）。舍己，是不再把自己放在第一位。背十字架，是愿意为了跟从他而受苦。<br>
+He also said that whoever follows him must deny himself and take up his cross (Luke 9:23). To deny yourself is to stop putting yourself first. To take up your cross is to be willing to suffer for following him.
 
-- **谁作主**：以前是自己决定一切，现在要把耶稣当作主，在钱、时间、关系、工作上听他的话。<br>
-  **Who is in charge**: Before, you decided everything yourself. Now you treat Jesus as Lord and listen to him about money, time, relationships, and work.
-- **和别人的关系**：耶稣要人饶恕得罪自己的人，爱仇敌，和弟兄和好。饶恕不要求你留在受伤害的地方。如果有人伤害你，你可以先到安全的地方，并向可信任的人和有关部门求助。<br>
-  **How you treat others**: Jesus asks people to forgive those who wrong them, love their enemies, and make peace with their brothers and sisters. Forgiving does not require you to stay where you are being hurt. If someone is hurting you, you may get to safety first and seek help from people you trust and from the authorities.
-- **可能的误解**：家人朋友有时不理解，也可能有人看不起你。<br>
-  **Possible misunderstanding**: Family and friends sometimes do not understand, and some people may look down on you.
+## 会有什么改变 | What changes
 
-## 代价和喜乐 | Cost and joy
+基督徒说，跟随耶稣会带来这些改变：<br>
+Christians say that following Jesus brings these changes:
 
-耶稣也讲了另一个比喻：“天国好像宝贝藏在地里，人遇见了就把它藏起来，欢欢喜喜地去变卖一切所有的，买这块地”（太 13:44）。这个人卖掉一切，心里是欢喜的，因为他知道自己得到的更好。<br>
-Jesus told another parable too: “The Kingdom of Heaven is like treasure hidden in the field, which a man found, and hid. In his joy, he goes and sells all that he has, and buys that field” (Matthew 13:44). The man sells everything, and he is glad to do it, because he knows what he is gaining is better.
+- **谁作主**：在钱、时间和工作上，人愿意听耶稣的话。<br>
+  **Who is in charge**: A person is willing to listen to Jesus about money, time and work.
+- **怎样待人**：耶稣叫人饶恕，也叫人爱仇敌（太 6:14；5:44）。<br>
+  **How to treat others**: Jesus tells people to forgive, and to love their enemies (Matthew 6:14; 5:44).
+- **别人的眼光**：家人或朋友可能不理解。<br>
+  **What others think**: Family or friends may not understand.
 
-很多基督徒的经验是这样的：放下的东西是真的，得到的也是真的。彼得在许多人离开耶稣的时候说：“主啊，你有永生之道，我们还归从谁呢？”（约 6:68）。<br>
-Many Christians describe it this way: what they gave up was real, and what they gained was real too. When many people were leaving Jesus, Peter said, “Lord, to whom would we go? You have the words of eternal life” (John 6:68).
+这些话没有要你留在受伤害的地方。如果有人伤害你，请先到安全的地方，告诉信任的人，并向有关部门求助。饶恕人，不等于要回到他身边，也不等于不报警。<br>
+None of this asks you to stay where you are being hurt. If someone is hurting you, get to safety first, tell someone you trust, and seek help from the authorities. You can forgive a person without going back to that person, and you can still report a crime.
 
-## 还没准备好怎么办 | If you are not ready yet
+## 地里的宝贝 | Treasure in a field
 
-有一个富有的年轻人来问耶稣怎样得永生。耶稣“看着他，就爱他”，请他变卖产业、来跟从他。那人“忧忧愁愁地走了，因为他的产业很多”（可 10:21-22）。耶稣没有追上去降低条件，也没有责骂他。<br>
-A rich young man came to ask Jesus how to inherit eternal life. Jesus, “looking at him loved him,” and asked him to sell what he had and follow him. The man “went away sorrowful, for he was one who had great possessions” (Mark 10:21–22). Jesus did not run after him to lower the terms, and he did not scold him either.
+耶稣又讲了一个比喻，说到“天国”，就是神作王。有一个人发现地里藏着宝贝。他把宝贝藏好，变卖一切所有的，买了那块地（太 13:44）。<br>
+Jesus told another parable, about “the Kingdom of Heaven,” which means God reigning as king. A man found treasure hidden in a field. He hid it again, sold all that he had and bought the field (Matthew 13:44).
 
-如果你现在还没准备好，这没有关系。下面几件事，你可以继续做：<br>
-If you are not ready now, that is all right. Here are some things you can keep doing:
+## 一个走开的人 | A man who walked away
 
-1. **读一本福音书**：从《马可福音》或《约翰福音》开始，自己看耶稣说了什么、做了什么。<br>
-   **Read a Gospel**: Start with Mark or John and see for yourself what Jesus said and did.
-2. **照实祷告**：即使不确定有没有神，也可以说：“神啊，如果你在，请让我认识你。”神借先知说：“你们寻求我，若专心寻求我，就必寻见”（耶 29:13）。<br>
-   **Pray as you are**: Even if you are not sure God is there, you can say, “God, if you are there, help me know you.” Through the prophet God said, “You shall seek me, and find me, when you search for me with all your heart” (Jeremiah 29:13).
-3. **找人聊**：和一位你信任的基督徒朋友谈谈你的问题，或者去一次查经小组，听听别人怎么想。<br>
-   **Talk with someone**: Share your questions with a Christian friend you trust, or visit a Bible study group to hear what others think.
-4. **把问题写下来**：哪些地方你还不明白，哪些地方让你犹豫，都可以写下来，一个一个去查。<br>
-   **Write your questions down**: Note what you still do not understand and what makes you hesitate, and look into them one at a time.
+有一个人跑来，问耶稣怎样才可以承受永生（可 10:17）。耶稣说他还缺少一件：变卖所有的，分给穷人，再来跟从他（可 10:21）。那人忧忧愁愁地走了，因为他的产业很多（可 10:22）。<br>
+A man ran up to Jesus and asked how to inherit eternal life (Mark 10:17). Jesus said that he lacked one thing. He was to sell what he had, give to the poor, and come and follow him (Mark 10:21). The man went away sorrowful, because he had great possessions (Mark 10:22).
 
-如果你已经决定跟随耶稣，可以接着读“刚开始信”这条路径，它讲的是怎样开始读经、祷告，以及基督信仰的基本内容。<br>
-If you have decided to follow Jesus, you can go on to the New believer path. It covers how to begin reading the Bible and praying, and the basics of the Christian faith.
+没有人可以用这个故事逼你捐钱。<br>
+No one may use this story to press you for money.
+
+## 如果你还没准备好 | If you are not ready
+
+你可以不急着决定。耶稣让那个人自己选择，你也可以自己选择。如果你想继续了解，有几件事可以做：<br>
+You do not need to rush a decision. Jesus let that man choose, and you may choose too. If you want to go on exploring, here are some things you can do:
+
+- 读一卷福音书，例如《马可福音》，看耶稣说了什么，做了什么。<br>
+  Read a Gospel, such as Mark, and see what Jesus said and did.
+- 写下让你犹豫的地方。<br>
+  Write down what makes you hesitate.
+- 问一位你信任的基督徒，跟随耶稣让他放下了什么，又得到了什么。<br>
+  Ask a Christian you trust what he or she gave up to follow Jesus, and what he or she gained.

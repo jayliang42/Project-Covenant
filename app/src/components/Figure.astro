@@ -27,13 +27,13 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   {fig.kind === 'sheet' && (
     <div class="fig-tool">
       <div class="fig-window">
-        <div class="fig-stage" data-whole-view={fig.whole} style={`aspect-ratio:${fig.w}/${fig.h}`}>
+        <div class="fig-stage" data-whole-view={fig.whole} style={`aspect-ratio:${fig.w}/${fig.h};--ratio:${Math.round((fig.h / fig.w) * 1000) / 1000}`}>
           <svg viewBox={`0 0 ${fig.w} ${fig.h}`} aria-hidden="true" focusable="false" set:html={fig.art} />
           {fig.labels.map((l) => {
             const at = `left:${pct(l.x, fig.w)};top:${pct(l.y, fig.h)}${l.dx ? `;--dx:${l.dx}cqw` : ''}`;
             const cls = ['fig-label', `side-${l.side || 'r'}`, `is-${l.kind || 'place'}`, l.knot && 'has-knot', l.knot === true && l.facts && l.facts.length > 1 && 'is-twice', l.unsure && 'is-unsure', l.narrow && 'is-narrow', l.bare && 'is-bare'];
             return l.facts
-              ? <a class:list={cls} style={at} href={`#fig-${id}-${l.facts[0]}`} data-facts={l.facts.join(' ')} data-word={l.text.en}>{l.knot && <span class="fig-knot">{l.knot === true ? l.facts.join('·') : l.knot}</span>}<span class="fig-word"><Bi text={l.text} /></span></a>
+              ? <a class:list={cls} style={at} href={`#fig-${id}-${l.facts[0]}`} data-facts={l.facts.join(' ')} data-word={l.text.en} data-also={l.also}>{l.knot && <span class="fig-knot">{l.knot === true ? l.facts.join('·') : l.knot}</span>}<span class="fig-word"><Bi text={l.text} /></span></a>
               : <span class:list={cls} style={at} aria-hidden="true"><span class="fig-word"><Bi text={l.text} /></span></span>;
           })}
         </div>
@@ -68,7 +68,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
               <span class="fig-yes"><Bi text={k.yes} /></span>
             </div>
             <span class="fig-refs fig-yes">{k.refs.map((r) => <a href={href(r)}><Bi text={{ zh: refZh(r), en: r.replace('-', '–') }} /></a>)}</span>
-            {i + 1 < fig.tasks!.length && <span class="fig-do fig-yes"><button type="button" class="fig-pill" data-fig-try><Bi text={{ zh: '再找一个', en: 'Find one more' }} /></button></span>}
+            {i + 1 < fig.tasks!.length && <span class="fig-do fig-yes"><button type="button" class="fig-pill" data-fig-try><Bi text={k.go || { zh: '再找一个', en: 'Find one more' }} /></button></span>}
           </div>
         ))}
         {!fig.asks && <FigArrows />}
@@ -203,6 +203,9 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     display: grid; place-items: center; font: 700 12.5px/1 var(--font); white-space: nowrap;
   }
   .lesson-figure .is-unsure .fig-knot { border-style: dashed; }
+  /* Numbers as they stand on a page of a Bible: the chapter large, the verse small. */
+  .lesson-figure :is(.is-chapter, .is-verse) .fig-knot { border-color: transparent; background: none; font-family: var(--font-serif); }
+  .lesson-figure .is-chapter .fig-knot { min-width: 36px; height: 36px; border-radius: 18px 20px 17px 19px; font-size: 30px; }
   /* A word that opens nothing never takes a tap meant for a place beside it. */
   .lesson-figure span.fig-label { pointer-events: none; }
   /* Names in two languages need the ground that these small pictures stand on. */
@@ -210,7 +213,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   /* A finger needs more room than the knot itself. */
   .lesson-figure a.fig-label .fig-knot::after { content: ""; position: absolute; inset: -11px; }
   /* The same for a name. Names that stand close together share the room between them. */
-  .lesson-figure a.is-person .fig-word::after { content: ""; position: absolute; left: 50%; top: 50%; width: 100%; min-width: 44px; height: min(44px, 13cqw); transform: translate(-50%, -50%); }
+  .lesson-figure a:is(.is-person, .is-land:not(.has-knot)) .fig-word::after { content: ""; position: absolute; left: 50%; top: 50%; width: 100%; min-width: 44px; height: min(44px, 13cqw); transform: translate(-50%, -50%); }
   .lesson-figure a.fig-label:is(:hover, :focus-visible) .fig-word { text-decoration: underline; text-underline-offset: 3px; }
   .lesson-figure a.fig-label:focus-visible { outline: none; }
   .lesson-figure a.fig-label:focus-visible .fig-word { outline: 3px solid color-mix(in srgb, var(--fig-thread) 60%, transparent); outline-offset: 1px; }
@@ -286,7 +289,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     /* What is left between the sticky bars of the step view, less the title. */
     .lesson-figure.is-live { --fig-head: 34px; --fig-room: calc(100vh - 250px - var(--fig-head)); --fig-room: calc(100svh - 250px - var(--fig-head)); font-size: 0.92rem; line-height: 1.5; }
     html[data-lang-mode="both"] .lesson-figure.is-live { --fig-head: 56px; }
-    @media (max-height: 739px) { html[data-lang-mode="both"] .lesson-figure.is-live { --fig-room: calc(100svh - 212px - var(--fig-head)); } }
+    @media (max-height: 739px) { html[data-lang-mode="both"] .lesson-figure.is-live { --fig-room: calc(100svh - 203px - var(--fig-head)); } }
     /* On a taller window there is room for the line under the tool as well. */
     @media (min-height: 740px) { .lesson-figure.fig-sheet.is-live { --fig-room: calc(100svh - 304px - var(--fig-head)); } }
     .lesson-figure.is-live figcaption { margin-bottom: 6px; }
@@ -302,6 +305,8 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     .is-live .fig-window { flex: 0 1 auto; min-height: 160px; overflow: hidden auto; position: relative; scrollbar-width: none; }
     .is-live .fig-window::-webkit-scrollbar { display: none; }
     .is-live .fig-window { --up: 0px; --down: 0px; mask-image: linear-gradient(transparent, #000 var(--up), #000 calc(100% - var(--down)), transparent); }
+    /* A stop with more words than the strip can hold takes room from the drawing. */
+    .is-live.is-long .fig-window { min-height: 84px; }
     .is-live .fig-window.more-up { --up: 12px; }
     .is-live .fig-window.more-down { --down: 12px; }
     /* Every panel lies in the same cell, so the strip keeps the height of the longest one. */
@@ -311,17 +316,19 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     .is-live .fig-strip .fig-panel.is-now { visibility: visible; }
     .is-live .fig-strip .fig-panel > * { grid-column: 1 / -1; }
     .is-live .fig-strip .fig-panel > .fig-num { grid-column: 1; align-self: center; }
-    .is-live .fig-strip .fig-panel > strong { grid-column: 2; align-self: center; min-height: 44px; margin-right: 102px; display: flex; flex-direction: column; justify-content: center; font-size: 1rem; line-height: 1.25; }
+    .is-live .fig-strip .fig-panel > strong { grid-column: 2 / -1; align-self: center; min-height: 44px; margin-right: 102px; display: flex; flex-direction: column; justify-content: center; font-size: 1rem; line-height: 1.25; }
     .is-live .fig-strip .fig-panel:is(.fig-open, .fig-task) > strong { grid-column: 1 / -1; }
     .is-live .fig-strip .fig-open > strong[hidden] { display: none; }
     .is-live .fig-strip .fig-task > strong { margin-right: 52px; }
     .is-live.fig-asks .fig-strip .fig-panel > strong { margin-right: 0; }
     .is-live .fig-strip .fig-close:not([hidden]) { grid-area: 1 / 1; align-self: start; justify-self: end; }
-    /* The links and the button share one line. */
+    /* The links and the button share one line. The links wrap in what the button leaves free. */
+    .is-live .fig-strip .fig-panel:has(> .fig-refs + .fig-do):not([hidden]) { grid-template-columns: auto 1fr auto; }
     .is-live .fig-panel > .fig-do { grid-column: 1 / -1; justify-content: flex-end; }
     .is-live .fig-open > .fig-do { justify-content: flex-start; margin-top: 4px; }
-    .is-live .fig-panel > .fig-refs:has(+ .fig-do) { margin: 0; }
-    .is-live .fig-panel > .fig-refs + .fig-do { margin-top: -44px; justify-self: end; }
+    .is-live .fig-strip .fig-panel > .fig-refs:has(+ .fig-do) { grid-column: 1 / 3; column-gap: 8px; margin: 0; }
+    .is-live .fig-strip .fig-panel > .fig-refs + .fig-do { grid-column: 3; align-self: start; }
+    .is-live .fig-refs + .fig-do .fig-pill { padding-inline: 11px; }
     .is-live .fig-strip .fig-arrows { grid-area: 1 / 1; align-self: start; justify-self: end; }
     .is-live.is-asking .fig-arrows { display: none; }
     html[data-lang-mode="both"] .is-live .fig-refs:has(+ .fig-do) a .bi-en { display: none; }
@@ -329,7 +336,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     html[data-lang-mode="both"] .is-live .fig-pill { padding-block: 3px; }
     /* A task needs less room under the drawing, so the drawing takes it. */
     .is-live.is-asking .fig-strip .fig-panel:not(.is-now) { display: none; }
-    .is-live.is-asking .clue { display: none; }
+    .is-live.is-asking .clue, .is-live:not(.is-walking) .trail { display: none; }
     .is-live.is-walking [data-step].is-ahead { opacity: 0.22; }
     .is-live.fig-asks [data-step].is-ahead { opacity: 0; }
     .is-live.fig-asks .fig-label.is-ahead { visibility: hidden; }
@@ -343,6 +350,20 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     .is-live .fig-reply > * { grid-area: 1 / 1; }
     .is-live .fig-reply .bi-en { font-size: 0.92em; }
     .is-live .fig-task:not([data-reply="no"]) .fig-no, .is-live .fig-task:not([data-reply="yes"]) .fig-yes { visibility: hidden; }
+
+    /* Two languages on a short phone: the words take fewer lines, so that the drawing gets the room. */
+    @media (max-height: 739px) and (max-width: 719px) {
+      html[data-lang-mode="both"] .is-live .fig-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
+      html[data-lang-mode="both"] .is-live .fig-tool .fig-text { line-height: 1.4; }
+      html[data-lang-mode="both"] .is-live .fig-tool .fig-text .bi-en { line-height: 1.32; }
+      /* No arrows beside the name here, so the two names can share one line. */
+      html[data-lang-mode="both"] .is-live.fig-asks .fig-strip .fig-panel > strong { min-height: 0; flex-flow: wrap; justify-content: flex-start; align-items: baseline; gap: 0 8px; }
+      html[data-lang-mode="both"] .is-live.fig-asks .fig-strip .fig-panel > .fig-num { align-self: baseline; }
+      /* The opening words can be the longest. They give their room back when the reader goes on. */
+      html[data-lang-mode="both"] .is-live.fig-asks.is-walking .fig-strip .fig-open { display: none; }
+    }
+    /* On the narrowest phones the drawing goes on into the margins of the step view. */
+    @media (max-width: 360px) { html[data-lesson-view="steps"] .is-live .fig-window { margin-inline: -14px; } }
 
     /* The scroll of scenes: one scene wide, and the red line runs on from one to the next. */
     .is-live .fig-scroll { display: grid; }
@@ -373,6 +394,9 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     html[data-lang-mode="both"] .is-live .fig-lives { --row: clamp(32px, (100svh - 254px - 300px) / 9, 44px); }
     .fig-lives.is-live { position: relative; }
     .fig-lives.is-live figcaption { margin-right: 104px; }
+    /* In two languages the line under the title is long, so it runs on under the arrows. */
+    html[data-lang-mode="both"] .fig-lives.is-live figcaption { margin-right: 0; }
+    html[data-lang-mode="both"] .fig-lives.is-live .fig-title { min-height: 46px; margin-right: 104px; }
     .fig-lives.is-live > .fig-arrows { position: absolute; right: 0; top: 0; }
     .is-live .fig-lives li strong { grid-area: 1 / 1; min-height: var(--row); display: flex; flex-direction: column; justify-content: center; font-size: 0.96rem; line-height: 1.1; cursor: pointer; }
     html[data-lang-mode="both"] .is-live .fig-lives li strong .bi-en { margin: 0; font-size: 12px; }
@@ -432,7 +456,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     const fit = (part: () => [number, number], least = 0.58) => {
       if (!view.clientHeight) return;
       let [top, bottom, room] = [0, 0, 0];
-      for (let size = 1; size >= least; size -= 0.04) {
+      for (let size = 1; size >= least; size -= 0.02) {
         stage.style.width = `${size * 100}%`;
         [top, bottom] = part();
         room = view.clientHeight;
@@ -452,17 +476,24 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
         return [Math.min(...boxes.map((b) => b.top)) - base - 7, Math.max(...boxes.map((b) => b.bottom)) - base + 7];
       });
     };
-    const of = (n: number) => labels.filter((a) => factsOf(a).includes(n));
+    const of = (n: number) => labels.filter((a) => factsOf(a).includes(n) && a.dataset.also === undefined);
     const mark = (on: HTMLAnchorElement[]) => labels.forEach((a) => a.classList.toggle('is-now', on.includes(a)));
     const panel = (on: HTMLElement) => [...panels, ...tasks].forEach((p) => {
       p.classList.toggle('is-now', p === on);
     });
+    /** Whether the words of this stop go on below the tool. The last row has some air of its own under the words. */
+    const measure = () => {
+      fig.classList.remove('is-long');
+      const last = panels[now].lastElementChild!.getBoundingClientRect().bottom;
+      fig.classList.toggle('is-long', !task && last > tool.getBoundingClientRect().bottom + 8);
+    };
     const show = (n: number, from?: 'reader') => {
       now = n;
       task = undefined;
       fig.classList.remove('is-asking');
       fig.classList.toggle('is-walking', n > 0);
       panel(panels[n]);
+      measure();
       if (close) close.hidden = true;
       mark(of(n));
       labels.forEach((a) => a.classList.toggle('is-ahead', factsOf(a)[0] > n));
@@ -510,12 +541,19 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     }));
     all<SVGElement>(fig, '[data-tap]').forEach((g) => g.addEventListener('click', () => show(Number(g.dataset.tap), 'reader')));
     view.addEventListener('scroll', edges, { passive: true });
-    // The window gets its size when the reader opens this screen, and again when the phone is turned.
-    let width = 0;
-    new ResizeObserver(() => {
-      if (stage.dataset.wholeView !== undefined && view.clientWidth !== width) { width = view.clientWidth; if (width) whole(); }
+    // The window gets its size when the reader opens this screen, and again when the phone is turned
+    // or the title takes another number of lines.
+    const caption = fig.querySelector<HTMLElement>('figcaption')!;
+    let size = '';
+    const resized = new ResizeObserver(() => {
+      if (caption.offsetHeight) fig.style.setProperty('--fig-head', `${caption.offsetHeight + 9}px`);
+      const seen = `${view.clientWidth} ${caption.offsetHeight}`;
+      if (stage.dataset.wholeView !== undefined && seen !== size) { size = seen; if (view.clientWidth) whole(); }
+      if (view.clientWidth) measure();
       edges();
-    }).observe(view);
+    });
+    resized.observe(view);
+    resized.observe(caption);
     const ask = (i: number) => {
       const back = now;
       show(0);

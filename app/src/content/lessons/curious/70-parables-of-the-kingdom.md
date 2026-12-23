@@ -3,20 +3,21 @@ title:
   zh: "天国的比喻：种子、面酵、宝贝和珠子"
   en: "Parables of the kingdom: seeds, yeast, treasure, and a pearl"
 summary:
-  zh: "芥菜种、面酵、藏在地里的宝贝和珠子：耶稣用日常生活讲神的国。几个短短的天国比喻。"
-  en: "Mustard seed, yeast, hidden treasure and a pearl: Jesus describes God's kingdom through everyday life. Several short parables."
+  zh: "撒在田里的种子、藏在面里的酵、地里的宝贝和一颗珠子：耶稣用平常的事讲神的国是怎样的。"
+  en: "Seed in a field, yeast in flour, treasure in the ground and a pearl: Jesus uses everyday things to tell what God's kingdom is like."
 unit: jesus-parables
 order: 2
 minutes: 6
 status: published
 review: checked
 art: hidden-treasure
+steps: true
 scripture:
-  - ref: 马太福音 13:44
-    refEn: Matthew 13:44
+  - ref: 马太福音 6:10
+    refEn: Matthew 6:10
     text:
-      zh: "“天国好像宝贝藏在地里，人遇见了就把它藏起来，欢欢喜喜地去变卖一切所有的，买这块地。"
-      en: "“Again, the Kingdom of Heaven is like treasure hidden in the field, which a man found, and hid. In his joy, he goes and sells all that he has, and buys that field."
+      zh: "愿你的国降临；愿你的旨意行在地上，如同行在天上。"
+      en: "Let your Kingdom come. Let your will be done on earth as it is in heaven."
   - ref: 马太福音 13:31-32
     refEn: Matthew 13:31-32
     text:
@@ -24,61 +25,71 @@ scripture:
       en: "He set another parable before them, saying, “The Kingdom of Heaven is like a grain of mustard seed, which a man took, and sowed in his field; which indeed is smaller than all seeds. But when it is grown, it is greater than the herbs, and becomes a tree, so that the birds of the air come and lodge in its branches.”"
 reflect:
   - { zh: "撒种的比喻里有四种土。你觉得自己现在像哪一种？", en: "The parable of the sower has four kinds of soil. Which do you feel like right now?" }
-  - { zh: "那人发现宝贝，“欢欢喜喜地”变卖一切。跟随耶稣对你来说是重担，还是喜乐，还是两样都有？", en: "The man who found the treasure sold everything “In his joy.” Is following Jesus a burden for you, a joy, or both?" }
+  - { zh: "有什么东西，你会愿意用很多别的东西去换？", en: "What would you gladly give up many other things for?" }
 check:
-  - q: { zh: "芥菜种的比喻说明天国有什么特点？", en: "What does the parable of the mustard seed show about the kingdom?" }
+  - type: match
+    q: { zh: "耶稣讲了撒种的比喻，后来向门徒解释四种土（太 13:19-23）。猜一猜，每种土说的是怎样的人？", en: "Jesus told the parable of the sower and later explained the four soils to his disciples (Matthew 13:19-23). What kind of hearer do you think each soil stands for?" }
+    section: 2
+    pairs:
+      - { left: { zh: "路旁", en: "The roadside" }, right: { zh: "听见了，却不明白", en: "Hears but does not understand" } }
+      - { left: { zh: "石头地", en: "Rocky ground" }, right: { zh: "为道受逼迫就跌倒", en: "Stumbles when persecuted for the word" } }
+      - { left: { zh: "荆棘", en: "Thorns" }, right: { zh: "被思虑和钱财缠住", en: "Is choked by cares and riches" } }
+      - { left: { zh: "好土", en: "Good soil" }, right: { zh: "听明白了，后来结实", en: "Understands and bears fruit" } }
+    explain: { zh: "耶稣说，种子是天国的道理。四块地里撒的是同样的种子，结果却不一样（太 13:19-23）。", en: "Jesus said that the seed is the word of the Kingdom. The same seed fell on all four, and the results were different (Matthew 13:19-23)." }
+  - q: { zh: "马可福音还有一个种子的比喻。一个人把种子撒在地上，夜里睡觉，白天起来。种子怎样了（可 4:27）？", en: "Mark's Gospel has one more seed parable. A man scatters seed on the ground, sleeps at night and gets up by day. What happens to the seed (Mark 4:27)?" }
+    section: 4
     options:
-      - { zh: "要撒在好土里才会结实", en: "It bears fruit only in good soil" }
-      - { zh: "开始很小，后来长得很大", en: "It starts small and grows large" }
-      - { zh: "要先除去稗子，才能生长", en: "Weeds must be removed before it can grow" }
+      - { zh: "他天天浇水，种子才发芽", en: "It sprouts only because he waters it each day" }
+      - { zh: "种子长起来，他不知道怎样长", en: "It grows, and he does not know how" }
+      - { zh: "飞鸟来了，把种子吃光了", en: "Birds come and eat it all" }
     answer: 1
-    explain: { zh: "芥菜种是百种里最小的，长起来却比各样的菜都大，成了树，飞鸟来宿在枝上（太 13:31-32）。耶稣用它说明天国开始时不起眼，后来却扩展得很广。好土和稗子是另外两个比喻。", en: "The mustard seed is the smallest of seeds, yet grows larger than the garden plants and becomes a tree where birds nest (Matthew 13:31-32). Jesus used it to show the Kingdom starts unnoticed but spreads widely. Good soil and the weeds belong to other parables." }
-  - q: { zh: "在马可福音 4 章，撒种的人睡觉起来，种子怎样了？", en: "In Mark 4, what happened to the seed while the sower slept and rose?" }
+    explain: { zh: "种子发芽渐长，“那人却不晓得如何这样”（可 4:27）。耶稣用它来说神的国。被飞鸟吃掉的种子在另一个比喻里（可 4:4）。", en: "The seed springs up and grows, “though he doesn’t know how” (Mark 4:27). Jesus uses it to speak of God's Kingdom. The seed that birds eat is in another parable (Mark 4:4)." }
+  - q: { zh: "耶稣讲了藏在地里的宝贝和重价的珠子两个比喻。两个人遇见宝物以前，经文说他们有什么不同（太 13:44-46）？", en: "Jesus told of a treasure hidden in a field and of a pearl of great price. What was different about the two men before they found them (Matthew 13:44-46)?" }
+    section: 5
     options:
-      - { zh: "发芽渐长，那人却不晓得如何这样", en: "It sprouted and grew, though he did not know how" }
-      - { zh: "种子被天上的飞鸟吃掉了一半", en: "Half of it was eaten by the birds of the sky" }
-      - { zh: "要等他每天浇水施肥才发芽", en: "It sprouted only after he watered and fed it daily" }
+      - { zh: "只有买卖人是在寻找", en: "Only the merchant is said to be searching" }
+      - { zh: "只有买卖人是个穷人", en: "Only the merchant is said to be poor" }
+      - { zh: "只有买卖人认识耶稣", en: "Only the merchant is said to know Jesus" }
     answer: 0
-    explain: { zh: "这个比喻只记在马可福音：人把种撒在地上，黑夜睡觉，白日起来，种子就发芽渐长，“那人却不晓得如何这样”（可 4:26-29）。神国的生长靠神的能力，人看不见过程。", en: "This parable appears only in Mark: a man scatters seed, sleeps and rises night and day, and the seed sprouts and grows, though he does not know how (Mark 4:26-29). The Kingdom grows by God's power, in ways people cannot see." }
-  - q: { zh: "藏宝的人和寻珠的商人遇见宝贝以后怎样做？", en: "In the parables of the hidden treasure and the pearl, what did the finders do?" }
-    options:
-      - { zh: "变卖一切所有的去买", en: "Sold all they had to buy it" }
-      - { zh: "告诉全城的人来看", en: "Told the whole town to come and see" }
-      - { zh: "小心地把它留在原处", en: "Carefully left it where it was" }
-    answer: 0
-    explain: { zh: "“天国好像宝贝藏在地里，人遇见了就把它藏起来，欢欢喜喜地去变卖一切所有的，买这块地。”寻找好珠子的买卖人遇见一颗重价的珠子，也去变卖他一切所有的，买了这颗珠子（太 13:44-46）。", en: "The kingdom of heaven is like treasure hidden in a field, which a man found and hid; then in his joy he sold all he had and bought that field. A merchant looking for fine pearls found one of great value, sold all he had and bought it (Matthew 13:44-46)." }
+    explain: { zh: "买卖人本来就在寻找好珠子（太 13:45）。另一个人在地里遇见宝贝，经文没有说他在找（太 13:44）。两个人都变卖一切，去买所遇见的。", en: "The merchant was already looking for fine pearls (Matthew 13:45). The other man came upon a treasure in a field, and the text does not say that he was looking (Matthew 13:44). Both sold everything to buy what they had found." }
 ---
 
-## 神的国近了 | God's kingdom is at hand
+## 在船上讲的故事 | Stories told from a boat
 
-耶稣开始传道的时候说：“日期满了，神的国近了。你们当悔改，信福音！”（可 1:15）。马太说：“这都是耶稣用比喻对众人说的话；若不用比喻，就不对他们说什么”（太 13:34）。他用日常生活里的种子、面酵、宝贝和珠子，来讲神的国。<br>
-When Jesus began preaching, he said, “The time is fulfilled, and God's Kingdom is at hand! Repent, and believe in the Good News” (Mark 1:15). Matthew says, “Jesus spoke all these things in parables to the multitudes; and without a parable, he didn't speak to them” (Matthew 13:34). He spoke of God's kingdom through seeds, yeast, treasure, and pearls from everyday life.
+有许多人到海边来听耶稣讲道。他上船坐下，用比喻对他们说话（太 13:1-3）。比喻是用平常的事来说明道理的故事。<br>
+Many people came to the shore to hear Jesus. He sat in a boat and spoke to them in parables (Matthew 13:1-3). A parable is a story that uses everyday things to explain something.
+
+这些比喻讲的是“天国”。同样的话，马可福音写作“神的国”（太 13:11，可 4:11），意思是神作王掌权。耶稣教人祷告说：“愿你的国降临；愿你的旨意行在地上，如同行在天上”（太 6:10）。<br>
+These parables are about “the Kingdom of Heaven.” In the same saying Mark's Gospel has “God’s Kingdom” (Matthew 13:11, Mark 4:11). It means God ruling as king. Jesus taught people to pray, “Let your Kingdom come. Let your will be done on earth as it is in heaven” (Matthew 6:10).
 
 ## 四种土 | Four kinds of soil
 
-“有一个撒种的出去撒种。”有的落在路旁，被鸟吃了；有的落在石头地上，很快发苗，却因为没有根枯干了；有的落在荆棘里，被挤住了；“又有落在好土里的，就结实，有一百倍的，有六十倍的，有三十倍的”（太 13:3-8）。<br>
-“Behold, a farmer went out to sow.” Some seed fell by the road and birds ate it. Some fell on rocky ground, sprang up quickly, and withered for lack of root. Some fell among thorns and was choked. “Others fell on good soil, and yielded fruit: some one hundred times as much, some sixty, and some thirty” (Matthew 13:3-8).
+有一个人出去撒种。有些种子落在路旁，飞鸟来吃尽了。有些落在石头地上，很快发苗，因为没有根，就枯干了（太 13:3-6）。<br>
+A farmer went out to sow. Some seeds fell by the roadside, and birds ate them. Some fell on rocky ground and sprang up quickly, but they withered because they had no root (Matthew 13:3-6).
 
-耶稣自己解释：种子是“天国道理”。石头地是“人听了道，当下欢喜领受，只因心里没有根”；荆棘是“世上的思虑、钱财的迷惑把道挤住了”；好地是“人听道明白了，后来结实”（太 13:19-23）。同样的种子，结果不一样，在于怎样领受。<br>
-Jesus explained it himself: the seed is “the word of the Kingdom.” The rocky ground is one “who hears the word, and immediately with joy receives it; yet he has no root in himself.” The thorns are “the cares of this age and the deceitfulness of riches” that “choke the word.” The good ground is one “who hears the word, and understands it, who most certainly bears fruit” (Matthew 13:19-23). The same seed brings different results, depending on how it is received.
+有些落在荆棘里，被荆棘挤住了。又有些落在好土里，就结实，有三十倍的，有六十倍的，有一百倍的（太 13:7-8）。<br>
+Some fell among thorns, and the thorns choked them. Others fell on good soil and yielded fruit, thirty, sixty or a hundred times as much (Matthew 13:7-8).
 
-## 小小的开始 | Small beginnings
+## 耶稣的解释 | What Jesus said it means
 
-“天国好像一粒芥菜种……这原是百种里最小的，等到长起来，却比各样的菜都大，且成了树，天上的飞鸟来宿在它的枝上。”“天国好像面酵，有妇人拿来，藏在三斗面里，直等全团都发起来”（太 13:31-33）。<br>
-“The Kingdom of Heaven is like a grain of mustard seed ... which indeed is smaller than all seeds. But when it is grown, it is greater than the herbs, and becomes a tree, so that the birds of the air come and lodge in its branches.” “The Kingdom of Heaven is like yeast, which a woman took, and hid in three measures of meal, until it was all leavened” (Matthew 13:31-33).
+耶稣对门徒说，种子是天国的道理。有人听了不明白，那恶者就把种子夺去。有人欢喜领受，心里却没有根，为道受了逼迫就跌倒（太 13:19-21）。<br>
+Jesus told his disciples that the seed is the word of the Kingdom. Some hear it and do not understand, and the evil one snatches it away. Some receive it with joy but have no root, and they stumble when they are persecuted for it (Matthew 13:19-21).
 
-耶稣的门徒起初只有一小群人。神的国开始得很小，看起来不起眼，却会慢慢长大，影响到四周。<br>
-Jesus' followers began as a small group. God's kingdom starts small and looks insignificant, yet it grows and affects everything around it.
+有人听了，后来世上的思虑和钱财把道挤住了。也有人听明白了，后来结实（太 13:22-23）。<br>
+Some hear it, and then the cares of this age and riches choke it. Others hear it, understand it and bear fruit (Matthew 13:22-23).
 
-## 自己长大的种子 | The seed that grows by itself
+## 很小的开始 | A small beginning
 
-马可记载了另一个比喻：“神的国如同人把种撒在地上。黑夜睡觉，白日起来，这种就发芽渐长，那人却不晓得如何这样”（可 4:26-27）。撒种的人做自己的部分，生长却是神的工作。这对传福音和陪伴人的人是一种安慰。<br>
-Mark records another parable: “God's Kingdom is as if a man should cast seed on the earth, and should sleep and rise night and day, and the seed should spring up and grow, though he doesn't know how” (Mark 4:26-27). The sower does his part, while the growth is God's work. This is a comfort to those who share the gospel and walk with others.
+耶稣说，天国好像一粒芥菜种。它是百种里最小的，长起来却比各样的菜都大，飞鸟来宿在它的枝上（太 13:31-32）。<br>
+Jesus said that the Kingdom of Heaven is like a grain of mustard seed. It is smaller than all seeds, yet it grows larger than the herbs, and birds come and lodge in its branches (Matthew 13:31-32).
 
-## 宝贝和珠子 | Treasure and a pearl
+天国又好像面酵。一个妇人把它藏在三斗面里，全团就都发起来了（太 13:33）。两个比喻都从很小的东西讲起，结局都很大。<br>
+The Kingdom is also like yeast. A woman hid it in three measures of meal, and all of it was leavened (Matthew 13:33). Both parables start with something small and end with something large.
 
-“天国好像宝贝藏在地里，人遇见了就把它藏起来，欢欢喜喜地去变卖一切所有的，买这块地。天国又好像买卖人寻找好珠子，遇见一颗重价的珠子，就去变卖他一切所有的，买了这颗珠子”（太 13:44-46）。一个是偶然遇见，一个是认真寻找，两个人都看出这东西的价值，愿意付上一切。第一个人做这件事，是“欢欢喜喜地”。<br>
-“The Kingdom of Heaven is like treasure hidden in the field, which a man found, and hid. In his joy, he goes and sells all that he has, and buys that field. Again, the Kingdom of Heaven is like a man who is a merchant seeking fine pearls, who having found one pearl of great price, he went and sold all that he had, and bought it” (Matthew 13:44-46). One stumbled upon it and the other searched carefully. Both saw its worth and were willing to give everything. The first did so “In his joy.”
+## 宝贝和珠子 | The treasure and the pearl
 
-耶稣也说：“你们要先求他的国和他的义，这些东西都要加给你们了”（太 6:33）。“怎样读耶稣的比喻”一课介绍读比喻的方法，“神的国：从旧约的盼望到‘已经’和‘还没有’”一课讲神的国这个主题。<br>
-Jesus also said, “But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well” (Matthew 6:33). The lesson on how to read Jesus' parables introduces ways of reading them, and the lesson on the kingdom of God explores this theme.
+有人在地里遇见宝贝，就把它藏起来，“欢欢喜喜地去变卖一切所有的，买这块地”（太 13:44）。一个买卖人寻找好珠子。他遇见一颗重价的，也变卖一切买了它（太 13:45-46）。<br>
+A man found treasure in a field and hid it. “In his joy, he goes and sells all that he has, and buys that field” (Matthew 13:44). A merchant was seeking fine pearls. He found one of great price, and he too sold everything and bought it (Matthew 13:45-46).
+
+在这两个比喻里，天国比人所有的一切更宝贵。没有人可以用这些话来逼你交出钱财。<br>
+In these two parables the Kingdom of Heaven is worth more than everything a person owns. No one may use these words to press you to hand over your money.
