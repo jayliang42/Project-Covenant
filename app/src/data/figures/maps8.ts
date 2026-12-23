@@ -26,9 +26,8 @@ function jerichoRoad(): SheetFigure {
   const priest: P[] = [[196, 200], [200, 228], [240, 262], [236, 292], [208, 336], [212, 390], [214, 446]];
   const levite: P[] = [[176, 200], [178, 272], [222, 312], [238, 336], [242, 376], [248, 446]];
   const helper: P[] = [[168, 200], [164, 262], [146, 312], [114, 346]];
-  const lifted: P[] = [[112, 290], [104, 318], [114, 346]];
   const inn: P = [142, 446];
-  const ride: P[] = [[114, 346], [126, 376], [146, 408], inn];
+  const ride: P[] = [[114, 346], [126, 376], [146, 408], inn, [122, 460], [98, 461]];
   const beside = ride.map(([x, y]): P => [x + 7, y - 2]);
   const coin = (x: number, y: number) => at(x, y, wash('ochre', disc(0, 0, 7)) + ink(disc(0, 0, 7), { w: 1.4, closed: true }) + ink([[-2.6, 2.6], [0, -3], [2.6, 2.6]], 0.9));
   const art = page('jericho-page', w, h, [
@@ -42,15 +41,15 @@ function jerichoRoad(): SheetFigure {
     at(34, 246, hill()), at(52, 262, hill(), 1.2), at(296, 214, hill()), at(306, 232, hill(), 0.9), at(36, 398, hill()), at(24, 420, hill()), at(34, 500, hill()),
     step(2, thread(man, { w: 3 }) + arrow(man, 0.5, 7)),
     step(3, steps(priest) + head(priest, 0.97)), step(4, steps(levite) + head(levite, 0.97)),
-    step(5, thread(helper, { w: 3 }) + arrow(helper, 0.4, 7) + thread(lifted, { w: 3 }) + at(150, 350, jar(), 0.6) + at(163, 351, jar(), 0.6)),
-    step(6, thread(ride, { w: 3 }) + thread(beside, { w: 3 }) + arrow(ride, 0.8, 7) + at(182, 408, ass(), 0.62) + at(78, 466, house(), 1.9)),
+    step(5, thread(helper, { w: 3 }) + arrow(helper, 0.4, 7) + at(150, 350, jar(), 0.6) + at(163, 351, jar(), 0.6)),
+    step(6, thread(ride, { w: 3 }) + thread(beside, { w: 3 }) + arrow(ride, 0.5, 7) + at(182, 408, ass(), 0.62) + at(78, 466, house(), 1.9)),
     step(7, coin(116, 494) + coin(133, 497)),
   ]);
   return {
     id: 'jericho-road', kind: 'sheet', w, h, art, walk: WALK,
     title: t('下耶利哥的路', 'The road down to Jericho'),
     lead: t('谁从这里经过？每个人做了什么？', 'Who comes by, and what does each one do?'),
-    note: t('上面是从侧面看的路，画得比实际陡得多。耶路撒冷高约 750 米，耶利哥低于海面约 250 米。事情发生在路上哪一处，耶稣没有说，小圆圈的位置是猜的。下面把这一处放大。红线是受伤的人和撒马利亚人，黑针脚是祭司和利未人。经文只说祭司从这条路下来，没有说另外两个人往哪边走，图上都画成往下。', 'Above is the road seen from the side, drawn much steeper than it is. Jerusalem stands about 750 m above the sea (2,500 feet), Jericho about 250 m below it (800 feet). Jesus did not say where on the road this happened, so the small circle is a guess. Below, that place is drawn large. The red lines are the wounded man and the Samaritan. The dark stitches are the priest and the Levite. The text says only that the priest was going down. It does not say which way the other two were going, and here all of them go down.'),
+    note: t('上面是从侧面看的路，画得比实际陡得多。耶路撒冷高约 750 米，耶利哥低于海面约 250 米。事情发生在路上哪一处，耶稣没有说，小圆圈的位置是猜的。下面把这一处放大。红线是受伤的人和撒马利亚人，黑针脚是祭司和利未人。经文只说祭司从这条路下来，没有说另外两个人往哪边走，图上都画成往下。第 2 站和第 5 站是同一个地方，图上分开画，是为了看得清楚。客店在哪里，耶稣也没有说。', 'Above is the road seen from the side, drawn much steeper than it is. Jerusalem stands about 750 m above the sea (2,500 feet), Jericho about 250 m below it (800 feet). Jesus did not say where on the road this happened, so the small circle is a guess. Below, that place is drawn large. The red lines are the wounded man and the Samaritan. The dark stitches are the priest and the Levite. The text says only that the priest was going down. It does not say which way the other two were going, and here all of them go down. Stops 2 and 5 are the same place. They are drawn apart only so that both can be seen. Nor did Jesus say where the inn was.'),
     tasks: [
       { ask: t('撒马利亚人把受伤的人带到哪里去照应？点一点。', 'Where did the Samaritan take the wounded man to care for him? Tap it.'), tap: 'The inn', refs: ['Luke 10:34'], view: [330, 510],
         yes: t('对，是客店。', 'Yes, the inn.'),
@@ -111,7 +110,7 @@ function trial(): SheetFigure {
     id: 'trial-stations', kind: 'sheet', w, h, art, walk: WALK,
     title: t('从夜里到早晨', 'From the night to the morning'),
     lead: t('耶稣被带到谁面前？谁问了什么？右边写着哪卷福音书讲到这一站。', 'Before whom is Jesus brought, and who asks what? On the right stand the Gospels that tell of each stop.'),
-    note: t('这不是地图。经文没有写这些房子在城里什么地方。左边是天色：上面是夜里，下面是天亮以后，公鸡是鸡叫的时候。太、可、路、约是四卷福音书：马太、马可、路加、约翰。只有约翰写了亚那那一站。第 3 站的问话是马太和马可写的，路加和约翰也说耶稣被带到那里，但没有写这些问话。早晨公会的问话是路加写的，马太和马可只说他们在早晨商议。', 'This is not a map. The text does not say where in the city these houses stood. At the left is the sky, with night above and day below. The rooster stands for the time when it crowed. Mt, Mk, Lk and Jn are the four Gospels: Matthew, Mark, Luke and John. Only John tells of the stop with Annas. The questions at stop 3 are in Matthew and Mark. Luke and John also say that Jesus was brought there, but they do not give these questions. The council’s questions in the morning are in Luke. Matthew and Mark say only that the council met then to decide.'),
+    note: t('这不是地图。经文没有写这些房子在城里什么地方。左边是天色：上面是夜里，下面是天亮以后，公鸡是鸡叫的时候。太、可、路、约是四卷福音书：马太、马可、路加、约翰。只有约翰写了亚那那一站。第 3 站的问话是马太和马可写的，路加和约翰也说耶稣被带到那里，但没有写这些问话。早晨公会的问话是路加写的，马太和马可只说他们在早晨商议。', 'This is not a map. The text does not say where in the city these houses stood. At the left is the sky, with night above and day below. The rooster stands for the time when it crowed. Mt, Mk, Lk and Jn are the four Gospels: Matthew, Mark, Luke and John. Only John tells of the stop with Annas. The questions at stop 3 are in Matthew and Mark. Luke and John also say that Jesus was brought there, but they do not give these questions. The council’s questions in the morning are in Luke. Matthew and Mark say only that they took counsel in the morning.'),
     tasks: [
       { ask: t('最后下令的是谁？点一点。', 'Who gave the order in the end? Tap it.'), tap: 'Pilate’s order', refs: ['Mark 15:15'], view: [250, h],
         yes: t('对，是罗马巡抚彼拉多。', 'Yes, Pilate, the Roman governor.'),
@@ -177,7 +176,7 @@ function risen(): SheetFigure {
     id: 'risen-meetings', kind: 'sheet', w, h, art, walk: t('点一个地方，或按箭头', 'Tap a place or an arrow'),
     title: t('他们在哪里遇见他', 'Where they met him'),
     lead: t('有几次在耶路撒冷和附近，有几次在加利利。', 'Some meetings are in and near Jerusalem, others in Galilee.'),
-    note: t('这不是地图，只把地方分成两组。数目是看图的次序。没有一卷书把这些相遇全部写出来，所以图上没有用线把它们连起来。以马忤斯在哪里没有定论，有好几种看法，所以用虚线圈。那间屋子和加利利的那座山，经文都没有写在哪里。红线是两个门徒去以马忤斯的路，针脚是回耶路撒冷的路。图上没有画马太福音 28:9-10 妇女遇见耶稣的事，也没有画路加福音 24:34 提到的他向西门显现。', 'This is not a map. It only puts the places in two groups. The numbers show the order for reading the drawing. No one book tells of all these meetings, so no line joins them here. Where Emmaus lay is not settled. Several sites have been proposed, so it has a dashed ring. The text does not say where the house stood, or which mountain in Galilee it was. The red line is the way of the two disciples to Emmaus, and the stitches are their way back to Jerusalem. The drawing leaves out the women who met Jesus in Matthew 28:9-10, and his appearing to Simon, which Luke 24:34 mentions.'),
+    note: t('这不是地图，只把地方分成两组。数目是看图的次序。没有一卷书把这些相遇全部写出来，所以图上没有用线把它们连起来。以马忤斯在哪里没有定论，有好几种看法，所以用虚线圈。那间屋子和加利利的那座山，经文都没有写在哪里。红线是两个门徒去以马忤斯的路，针脚是回耶路撒冷的路。图上没有画马太福音 28:9-10 妇女遇见耶稣的事，也没有画路加福音 24:34 提到的他向西门显现。路加福音 24:36-51 和马可福音 16:9-20 也写到耶稣向门徒显现，图上没有另外标出。', 'This is not a map. It only puts the places in two groups. The numbers show the order for reading the drawing. No one book tells of all these meetings, so no line joins them here. Where Emmaus lay is not settled. Several sites have been proposed, so it has a dashed ring. The text does not say where the house stood, or which mountain in Galilee it was. The red line is the way of the two disciples to Emmaus, and the stitches are their way back to Jerusalem. The drawing leaves out the women who met Jesus in Matthew 28:9-10, and his appearing to Simon, which Luke 24:34 mentions. Luke 24:36-51 and Mark 16:9-20 also tell of Jesus appearing to his disciples. The drawing does not mark these separately.'),
     tasks: [
       { ask: t('在哪里，耶稣请门徒吃早饭？点一点。', 'Where did Jesus ask the disciples to come and eat breakfast? Tap it.'), tap: 'The lake', refs: ['John 21:12'], view: [0, 180],
         yes: t('对，是在加利利海边。', 'Yes, by the Sea of Galilee.'),
@@ -191,7 +190,7 @@ function risen(): SheetFigure {
       spot([46, 282], '园子', 'The garden', { side: 'b', facts: [1] }),
       spot(emmaus, '以马忤斯？', 'Emmaus?', { side: 'b', facts: [2], unsure: true }),
       spot([142, 282], '关着门的屋子', 'Locked house', { side: 'b', facts: [3, 4] }),
-      spot([234, 142], '湖边', 'The lake', { side: 'r', facts: [5] }),
+      spot([234, 142], '海边', 'The lake', { side: 'r', facts: [5] }),
       spot([66, 128], '山上', 'The mountain', { side: 'b', facts: [6] }),
       spot([258, 282], '橄榄山', 'Mount of Olives', { side: 'b', facts: [7] }),
       spot([96, 502], '保罗的名单', 'Paul’s list', { side: 'r', kind: 'note', facts: [8] }),
@@ -199,8 +198,8 @@ function risen(): SheetFigure {
     facts: [
       { name: t('约翰：园子', 'John: the garden'), text: t('抹大拉的马利亚站在坟墓外面哭。耶稣叫她的名字，她就认出他来，去告诉门徒。', 'Mary Magdalene stands weeping outside the tomb. Jesus says her name, and she knows him. She goes and tells the disciples.'), refs: ['John 20:11-18'] },
       { name: t('路加：去以马忤斯', 'Luke: to Emmaus'), text: t('两个门徒在路上走，耶稣和他们同行，他们没有认出他。耶稣在桌旁擘饼，他们才认出来。', 'Two disciples are on the road. Jesus walks with them, and they do not recognize him. They do when he breaks bread at the table.'), refs: ['Luke 24:13-16', 'Luke 24:30-31'] },
-      { name: t('那天晚上', 'That evening'), text: t('门徒在屋里，门都关了。耶稣来，站在他们当中，说：“愿你们平安！”多马不在。', 'The disciples are in the house, and the doors are locked. Jesus comes and stands among them and says, “Peace be to you.” Thomas is not there.'), refs: ['John 20:19-24'] },
-      { name: t('八天以后', 'Eight days later'), text: t('门徒又在屋里，这一次多马也在。耶稣来，请他伸手来摸，又叫他要信。', 'They are in the house again, and this time Thomas is there. Jesus comes, tells him to reach out his hand, and tells him to believe.'), refs: ['John 20:26-27'] },
+      { name: t('约翰：那天晚上', 'John: that evening'), text: t('门徒在屋里，门都关了。耶稣来，站在他们当中，说：“愿你们平安！”多马不在。', 'The disciples are in the house, and the doors are locked. Jesus comes and stands among them and says, “Peace be to you.” Thomas is not there.'), refs: ['John 20:19-24'] },
+      { name: t('约翰：八天以后', 'John: eight days later'), text: t('门徒又在屋里，这一次多马也在。耶稣来，请他伸手来摸，又叫他要信。', 'They are in the house again, and this time Thomas is there. Jesus comes, tells him to reach out his hand, and tells him to believe.'), refs: ['John 20:26-27'] },
       { name: t('约翰：加利利海边', 'John: by the lake'), text: t('几个门徒打了一夜鱼，什么也没有打着。天亮了，耶稣站在岸上，后来请他们吃早饭。', 'Some disciples have fished all night and caught nothing. At daybreak Jesus stands on the shore, and later he asks them to come and eat breakfast.'), refs: ['John 21:1-14'] },
       { name: t('马太：加利利的山', 'Matthew: a mountain'), text: t('十一个门徒到了耶稣约定的山上。他叫他们去，使万民作他的门徒，又说他常与他们同在。', 'The eleven go to the mountain where Jesus has sent them. He tells them to make disciples of all nations, and says that he is with them always.'), refs: ['Matthew 28:16-20'] },
       { name: t('使徒行传：橄榄山', 'Acts: Mount of Olives'), text: t('耶稣在四十天里向使徒显现。后来他们看着他被接上升，有一朵云彩把他接去。', 'Over forty days Jesus appears to the apostles. Then, as they look on, he is taken up, and a cloud receives him.'), refs: ['Acts 1:3', 'Acts 1:9-12'] },

@@ -55,7 +55,7 @@ export function sons(): Sheet {
     walk: t('父亲在哪里？', 'Where is the father?'),
     title: t('一张图，整个故事', 'The whole story in one picture'),
     lead: t('故事里的人在图上不止出现一次。父亲身上斜着一条带子。', 'People in the story appear more than once. The father wears a sash.'),
-    note: t('这是耶稣讲的比喻。房子、田地、道路和人的样子都是猜的，父亲的带子是为了容易认出他。经文没有写家里有几个房间，也没有写大儿子站在哪一边。图上把不同时候的事画在一起，数字是先后。', 'This is a parable that Jesus told. The look of the house, the field, the road and the people is a guess, and the father has a sash only so that you can find him. The text does not say how many rooms the house had, or on which side of it the older son stood. The picture shows different moments together; the numbers give the order.'),
+    note: t('这是耶稣讲的比喻。房子、田地、道路和人的样子都是猜的，父亲的带子是为了容易认出他。经文没有写家里有几个房间，也没有写大儿子站在哪一边。图上把不同时候的事画在一起。按箭头一步一步看，就是故事的先后。', 'This is a parable that Jesus told. The look of the house, the field, the road and the people is a guess, and the father has a sash only so that you can find him. The text does not say how many rooms the house had, or on which side of it the older son stood. The picture shows different moments together. Use the arrows to follow them in order.'),
     tasks: [
       { ask: t('小儿子走回来，离家还远。父亲在哪里抱住他？', 'The younger son is coming, still far off. Where does his father embrace him?'), tap: 'on the road', refs: ['Luke 15:20'], view,
         no: t('不是父亲抱住小儿子的地方。', 'is not where he embraces his younger son.'), yes: t('对。父亲看见他，就跑出去了。', 'Yes. The father saw him and ran out to him.') },
@@ -74,7 +74,7 @@ export function sons(): Sheet {
 }
 
 // ==================== a week in and out of the city ====================
-/** The three marks: the day is named, it is not named, the books seem to differ. */
+/** The three marks: the day of the week is named, it is not named, the books seem to differ. */
 export const MARKS = ['?', '≠', '?', '?', '≠', '✓', '✓', '✓'];
 export function week(): Sheet {
   // The feet of the people in each row, from the first day down to the last.
@@ -134,10 +134,10 @@ export function week(): Sheet {
     ],
     walk: t('往下走，过完这一周', 'Go down through the week'),
     title: t('进城，出城', 'Into the city and out again'),
-    lead: t('红线是耶稣走的路。✓ 写明是哪一天；? 没有写明；≠ 几卷书看起来不同。', 'The red line is the way of Jesus. ✓ the day is named; ? it is not named; ≠ the books seem to differ.'),
-    note: t('红线到坟墓就停了，安息日那一行没有线；第九步从打开的坟墓再画起，往哪里去图上没有说。虚线的那一段，经文没有说有几天，也没有写他每一天走的路。城墙、房子、圣殿、坟墓的样子，路的样子、人数和妇女休息的地方都是猜的。马可只说耶稣每天晚上出城（可 11:19），路加说他在橄榄山过夜（路 21:37）；伯大尼是第一个晚上去的（可 11:11）。约翰说钉十字架的地方与城相近（约 19:20）。十字架上没有画人。', 'The red line stops at the tomb, and the row of the Sabbath has none. At step 9 it starts again at the open tomb; the drawing does not say where it goes. Where the line is broken, the text does not say how many days there were, or where he went on each of them. The look of the wall, the houses, the temple and the tomb, the way itself, the number of people and the place where the women rest are guesses. Mark says only that Jesus left the city each evening (Mark 11:19), and Luke that he spent the nights on the Mount of Olives (Luke 21:37); Bethany is where he went on the first evening (Mark 11:11). John says that the place of the cross was near the city (John 19:20). No one is drawn on the crosses.'),
+    lead: t('红线是耶稣走的路。✓ 写明是星期几；? 没有写明是星期几；≠ 几卷书看起来不同。', 'The red line is the way of Jesus. ✓ the day of the week is named; ? it is not named; ≠ the books seem to differ.'),
+    note: t('红线到坟墓就停了，安息日那一行没有线；第九步从打开的坟墓再画起，往哪里去图上没有说。虚线的那一段，经文没有说有几天，也没有写他每一天走的路。城墙、房子、圣殿、坟墓的样子，路的样子、人数和妇女休息的地方都是猜的。马可只说耶稣每天晚上出城（可 11:19），路加说他在橄榄山过夜（路 21:37）；伯大尼是第一个晚上去的（可 11:11）。约翰说钉十字架的地方与城相近（约 19:20）。十字架上没有画人。图的左边只表示城外，不表示方向。', 'The red line stops at the tomb, and the row of the Sabbath has none. At step 9 it starts again at the open tomb; the drawing does not say where it goes. Where the line is broken, the text does not say how many days there were, or where he went on each of them. The look of the wall, the houses, the temple and the tomb, the way itself, the number of people and the place where the women rest are guesses. Mark says only that Jesus left the city each evening (Mark 11:19), and Luke that he spent the nights on the Mount of Olives (Luke 21:37); Bethany is where he went on the first evening (Mark 11:11). John says that the place of the cross was near the city (John 19:20). No one is drawn on the crosses.'),
     facts: [
-      fact(t('进城', 'Into the city'), t('耶稣骑着驴驹进城，有人把衣服和树枝铺在路上。晚上，他往伯大尼去。', 'Jesus rides in on a colt, and people spread clothes and branches on the road. In the evening he goes out to Bethany.'), 'Mark 11:7-11'),
+      fact(t('进城', 'Into the city'), t('耶稣骑着驴驹进城，晚上往伯大尼去。约翰说，他在逾越节前六日来到伯大尼，第二天进城。', 'Jesus rides in on a colt, and in the evening he goes out to Bethany. John says that he had come to Bethany six days before the Passover and entered the city the next day.'), 'Mark 11:7-11', 'John 12:1', 'John 12:12'),
       fact(t('在圣殿里', 'In the temple'), t('他赶出做买卖的人。马可说，这是第二天。马太接着进城写这件事，没有说换了一天。', 'He drives out the traders. Mark says that this was the next day. Matthew tells it right after the entry and names no other day.'), 'Mark 11:12-15', 'Matthew 21:10-12'),
       fact(t('天天教训人', 'Teaching every day'), t('他白天在殿里教训人，夜里在橄榄山过夜。路加没有说一共有几天。', 'By day he teaches in the temple. He spends the nights on the Mount of Olives. Luke does not say how many days.'), 'Luke 21:37-38'),
       fact(t('犹大', 'Judas'), t('犹大去见祭司长，要把耶稣交给他们。马可没有说是哪一天。', 'Judas goes to the chief priests to hand Jesus over to them. Mark does not say on which day.'), 'Mark 14:10-11'),
