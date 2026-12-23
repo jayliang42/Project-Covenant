@@ -3,7 +3,7 @@
 // God is never drawn, and of the angel in Numbers 22 only the sword. People are small and have no faces.
 import type { Fact, Figure, Label, Sheet, Text } from './types.ts';
 import { at, curve, dot, ink, stitches, step, thread, wash, type P } from './pen.ts';
-import { altar, lamb, oak, sheaf, star, tent } from './motifs.ts';
+import { lamb, sheaf } from './motifs.ts';
 
 const t = (zh: string, en: string): Text => ({ zh, en });
 const n1 = (v: number) => String(Math.round(v * 10) / 10);
@@ -55,7 +55,7 @@ const bowed = () => solid([[-15, 0], [-14.4, -7], [-8, -11.6], [1, -8.6], [9, -3
 const horn = () => person() + ink([[2, -14], [7, -17], [8.4, -19.6]], 1.7) + solid([[2.6, -20.4], [8, -21], [13, -24.6], [16.4, -30], [18.4, -26], [14.6, -20.6], [8.6, -18.8]], 'wash ochre') + ink([[2.8, -20.6], [9, -21], [13.4, -24.6], [16, -30], [18.6, -26.6], [14.8, -20.6], [8.6, -18.6], [2.8, -20]], { w: 1.1, taper: 0.2 });
 
 // ==================== ten plagues ====================
-const BAND = 128;
+const BAND = 138;
 const GROUND = 100;
 /** Where a band begins; there is a little air above the first. */
 const bandTop = (k: number) => k * BAND + 10;
@@ -131,8 +131,8 @@ function plagueScenes(): string[] {
     // The rod strikes the dust, and the dust is on people and on animals.
     [wash('shade', [[54, G - 2], [90, G - 26], [140, G - 46], [196, G - 62], [216, G - 34], [210, G - 4], [130, G]]), at(38, G, armedRod()), again('a2-one', 106, G, 1.5), again('a2-one', 126, G, 1.1), at(176, G, ass(), 1),
       ...spread(150, 62, G - 78, 156, 76).filter(([x, y]) => y > G - 16 - (x - 56) * 0.5).map(([x, y], i) => again('a2-speck', x, y, 0.7 + (i % 4) * 0.28))].join(''),
-    // Flies go into the houses. One tent stands apart, and there are none on it (8:22).
-    [at(56, G, tent(), 0.95), at(150, G, hut(), 1.35), ink([[190, G], [190, G - 28], [214, G - 28.6], [214, G]], 1.5), ink([[187, G - 28], [217, G - 29]], 1.7),
+    // Flies go into the houses. A house in Goshen stands apart, and there are none on it (8:22).
+    [at(54, G, hut(), 0.95), at(150, G, hut(), 1.35), ink([[190, G], [190, G - 28], [214, G - 28.6], [214, G]], 1.5), ink([[187, G - 28], [217, G - 29]], 1.7),
       ...spread(78, 94, G - 90, 126, 86).filter(([x, y]) => Math.hypot((x - 154) / 1.25, y - (G - 46)) < 47).map(([x, y], i) => again('a2-fly', x, y, 0.75 + (i % 3) * 0.3, i % 2 === 0))].join(''),
     // Cattle on the ground, and Israel’s sheep on their feet.
     [...([[128, G - 40, 0.75, false], [190, G - 46, 0.66, true], [128, G - 4, 1.05, false], [193, G - 12, 0.9, true]] as [number, number, number, boolean][]).map(([x, y, k, m]) => again('a2-ox', x, y, k, m)),
@@ -177,7 +177,7 @@ export function plagues(): Sheet {
     const G = y + GROUND;
     // The road comes down on the left, runs to the steps of the throne, and turns back.
     const down: P[] = [[14, k ? y - 7 : y + 34], [13, y + 40], [14.6, G - 14], [25, G]];
-    const there: P[] = k < last ? [...down, [90, G + 1], [170, G - 0.6], [232, G], [244, G + 5], [234, G + 13], [150, G + 13.6], [70, G + 12], [27, G + 13], [15.6, G + 16], [14, G + 23]] : [...down, [90, G + 1], [170, G + 2], [214, G + 12], [262, G + 26], [324, G + 30]];
+    const there: P[] = k < last ? [...down, [90, G + 1], [170, G - 0.6], [232, G], [244, G + 5], [234, G + 13], [150, G + 13.6], [70, G + 12], [27, G + 13], [15.6, G + 16], [14, G + BAND - GROUND - 5]] : [...down, [90, G + 1], [170, G + 2], [214, G + 12], [262, G + 26], [324, G + 30]];
     return step(k + 1, at(0, y, scene) + ink([[246, G], [280, G + 1], [318, G]], 1.5) + (k < last ? again('a2-king', 284, G) : at(284, G, pharaohUp())) + thread(there, { w: 3.6, taper: 0.12 })
       + (k < last ? '' : crowdOut(G)));
   });
@@ -188,7 +188,7 @@ export function plagues(): Sheet {
     t('耶和华使他的心刚硬', 'Yahweh hardened it'), t('硬着心', 'hardened his heart'), t('耶和华使他的心刚硬', 'Yahweh hardened it'), t('耶和华使他的心刚硬', 'Yahweh hardened it'), t('夜间起来了', 'rose up in the night')];
   const labels: Label[] = says.flatMap((text, k): Label[] => [
     { x: 15, y: bandTop(k) + 58, text, side: 'c', knot: true, bare: true, facts: [k + 1] },
-    { x: 278, y: bandTop(k) + (text.en.startsWith('Yahweh') ? 2 : 12), text, side: 'c', kind: 'note', facts: [k + 1], narrow: true },
+    { x: 278, y: bandTop(k) + (/^Yahweh|again$/.test(text.en) ? 3 : 12), text, side: 'c', kind: 'note', facts: [k + 1], narrow: true },
   ]);
   const plague = (zh: string, en: string, zhText: string, enText: string, ...refs: string[]): Fact => ({ name: t(zh, en), text: t(zhText, enText), refs });
   return {
@@ -196,18 +196,18 @@ export function plagues(): Sheet {
     walk: t('按箭头往下走', 'Tap the arrow'),
     title: t('十样灾和法老的心', 'Ten plagues and Pharaoh’s heart'),
     lead: t('红线是以色列人出去的路。它一次次在法老面前折回来。看经文怎样说他的心。', 'The red line is the way out for Israel. Again and again it turns back at Pharaoh’s feet. What does the text say about his heart?'),
-    note: t('经文有时说法老硬着心，有时说他的心刚硬，有时说耶和华使他的心刚硬。图上每一次都照那一节的说法写。', 'Sometimes the text says that Pharaoh hardened his heart, sometimes that his heart was hardened, and sometimes that Yahweh hardened it. The drawing follows the words of each verse.'),
+    note: t('经文有时说法老硬着心，有时说他的心刚硬或固执，有时说耶和华使他的心刚硬。图上每一次都照那一节的说法写。第十幅图门框和门楣上的红色是羊羔的血（出 12:7）。', 'Sometimes the text says that Pharaoh hardened his heart, sometimes that his heart was hardened or stubborn, and sometimes that Yahweh hardened it. The drawing follows the words of each verse. In the tenth scene the red on the doorframes is the lamb’s blood (Exodus 12:7).'),
     facts: [
       plague('水变作血', 'Water becomes blood', '杖击打河里的水，水都变作血，鱼死了。法老心里刚硬，不肯听。', 'The rod strikes the river. Its water turns to blood, and the fish die. Pharaoh’s heart is hardened, and he doesn’t listen.', 'Exodus 7:20-22'),
       plague('青蛙', 'Frogs', '青蛙上来，遮满了埃及地。法老见灾祸松缓，就硬着心，不肯听。', 'Frogs come up and cover the land of Egypt. When Pharaoh sees a respite, he hardens his heart and doesn’t listen.', 'Exodus 8:6', 'Exodus 8:15'),
       plague('虱子', 'Lice', '地上的尘土变成虱子。行法术的说：“这是神的手段。”法老心里刚硬，不肯听。', 'The dust of the earth becomes lice. The magicians say, “This is God’s finger.” Pharaoh’s heart is hardened, and he doesn’t listen.', 'Exodus 8:17-19'),
-      plague('苍蝇', 'Flies', '成群的苍蝇进了法老的宫殿。苍蝇离开了，这一次法老又硬着心，不容百姓去。', 'Swarms of flies come into Pharaoh’s house. The flies leave, and he hardens his heart this time also. He doesn’t let the people go.', 'Exodus 8:24', 'Exodus 8:31-32'),
+      plague('苍蝇', 'Flies', '成群的苍蝇进了法老的宫殿。歌珊地没有苍蝇。苍蝇离开了，这一次法老又硬着心，不容百姓去。', 'Swarms of flies come into Pharaoh’s house. There are no flies in Goshen. The flies leave, and he hardens his heart this time also. He doesn’t let the people go.', 'Exodus 8:22-24', 'Exodus 8:31-32'),
       plague('牲畜的瘟疫', 'Disease on the livestock', '埃及的牲畜死了，以色列人的牲畜一个都没有死。法老的心却是固执，不容百姓去。', 'Egypt’s livestock die. Of Israel’s livestock, not one dies. Pharaoh’s heart is stubborn, and he doesn’t let the people go.', 'Exodus 9:6-7'),
       plague('起泡的疮', 'Boils', '摩西把炉灰向天扬起来，人和牲畜身上就起了疮。耶和华使法老的心刚硬，他不听。', 'Moses throws ashes toward the sky, and boils break out on people and animals. Yahweh hardens Pharaoh’s heart, and he doesn’t listen.', 'Exodus 9:10-12'),
-      plague('冰雹', 'Hail', '雹与火搀杂，打坏田间一切的树木。法老见雹止住，就越发犯罪。他和他的臣仆都硬着心。', 'Hail comes with lightning and breaks every tree of the field. Pharaoh sees that it has stopped, and he sins yet more. He and his servants harden their hearts.', 'Exodus 9:24-25', 'Exodus 9:34-35'),
+      plague('冰雹', 'Hail', '雹打坏田间一切的树木。雹止住了，法老越发犯罪。他和臣仆都硬着心。法老的心刚硬，不容以色列人去。', 'Hail breaks every tree of the field. It stops, and Pharaoh sins yet more. He and his servants harden their hearts. His heart is hardened, and he doesn’t let Israel go.', 'Exodus 9:25', 'Exodus 9:34-35'),
       plague('蝗虫', 'Locusts', '蝗虫遮满地面，一点青的也没有留下。耶和华使法老的心刚硬，他不容以色列人去。', 'Locusts cover the ground, and nothing green is left. Yahweh hardens Pharaoh’s heart, and he doesn’t let Israel go.', 'Exodus 10:15', 'Exodus 10:20'),
       plague('黑暗', 'Darkness', '埃及遍地乌黑了三天，以色列人家中都有亮光。耶和华使法老的心刚硬，他不肯容他们去。', 'It is dark in all Egypt for three days. Israel has light at home. Yahweh hardens Pharaoh’s heart, and he won’t let them go.', 'Exodus 10:22-23', 'Exodus 10:27'),
-      plague('埃及的长子死了', 'Egypt’s firstborn die', '半夜，埃及地所有的长子都死了。法老和埃及众人夜间都起来，在埃及有大哀号。以色列人离开了埃及。', 'At midnight all the firstborn in the land of Egypt die. Pharaoh and all the Egyptians rise up in the night, and there is a great cry. Israel leaves Egypt.', 'Exodus 12:29-30', 'Exodus 12:41'),
+      plague('埃及的长子死了', 'Egypt’s firstborn die', '半夜，耶和华把埃及地所有的长子都杀了。法老和埃及众人夜间都起来，在埃及有大哀号。以色列人离开了埃及。', 'At midnight Yahweh strikes all the firstborn in the land of Egypt. Pharaoh and all the Egyptians rise up in the night, and there is a great cry. Israel leaves Egypt.', 'Exodus 12:29-30', 'Exodus 12:41'),
     ],
   };
 }
@@ -263,7 +263,7 @@ export function feasts(): Sheet {
       : thread(arc(road[k][0], Math.max(road[k][1], road[k][0] + 3)), { w: 3.8, taper: 0.1 })))),
     ...days.map((d, k) => step(k + 2, (d.to ? '' : solid(oval(...on(d.from), 4.4, 4.2, 0, 324, 10))))),
   ].join('');
-  const names: Text[] = [t('安息日', 'Sabbath'), t('逾越节', 'Passover'), t('无酵节', 'Unleavened Bread'), t('献禾捆', 'The sheaf'), t('七七节', 'Feast of Weeks'), t('吹角', 'Trumpets'), t('赎罪日', 'Day of Atonement'), t('住棚节', 'Booths')];
+  const names: Text[] = [t('安息日', 'Sabbath'), t('逾越节', 'Passover'), t('除酵节', 'Unleavened Bread'), t('献禾捆', 'The sheaf'), t('七七节', 'Feast of Weeks'), t('吹角', 'Trumpets'), t('赎罪日', 'Day of Atonement'), t('住棚节', 'Booths')];
   const pins: P[] = [[cx, cy], ...days.map((d) => d.pin)];
   return {
     id: 'feast-year', kind: 'sheet', w: 320, h: 270, whole: true, art: `<defs>${store('a2-bow', bowed())}</defs>` + art,
@@ -273,15 +273,15 @@ export function feasts(): Sheet {
     ],
     walk: t('按箭头走一圈', 'Go round the year'),
     title: t('一年像一个圈', 'The year is a ring'),
-    lead: t('一格是一个月，正月在最上面。今天犹太人仍然守利未记 23 章的节期。', 'Each space is a month. The first is at the top. Jewish people keep the feasts of Leviticus 23 today.'),
-    note: t('月份照圣经的数法，和今天的一月、七月不同。献禾捆在“安息日的次日”，经文没有写日期；图上画在无酵节期间。后面的五十天从那日数起。', 'The months are counted as the Bible counts them; they are not January and July. The sheaf is waved “on the next day after the Sabbath,” and the text gives no date. The drawing puts it in the days of Unleavened Bread and counts the fifty days from there.'),
+    lead: t('一格是一个月，正月在最上面。今天犹太人仍然守利未记 23 章的节期。每一步写的是经文的吩咐。', 'Each space is a month. The first is at the top. Jewish people still keep the feasts of Leviticus 23 today. Each step tells what the text commands.'),
+    note: t('月份照圣经的数法，和今天的一月、七月不同。献禾捆在“安息日的次日”，经文没有写日期；图上画在除酵节期间。后面的五十天从那日数起。', 'The months are counted as the Bible counts them; they are not January and July. The sheaf is waved “on the next day after the Sabbath,” and the text gives no date. The drawing puts it in the days of Unleavened Bread and counts the fifty days from there.'),
     facts: [
       { name: names[0], text: t('六日要做工，第七日是圣安息日，什么工都不可做。每一周都是这样。', 'Six days are for work. The seventh day is a Sabbath of rest, with no work at all. It comes every week.'), refs: ['Leviticus 23:3'] },
       { name: names[1], text: t('正月十四日，黄昏的时候。各家宰一只羊羔。', 'It is on the fourteenth day of the first month, in the evening. Each household kills a lamb.'), refs: ['Leviticus 23:5', 'Exodus 12:3-6'] },
       { name: names[2], text: t('从正月十五日起，要吃无酵饼七日。', 'From the fifteenth day of the first month they eat unleavened bread for seven days.'), refs: ['Leviticus 23:6-8'] },
       { name: t('献上初熟的一捆', 'The first sheaf'), text: t('收割时，把初熟的一捆带给祭司。他在安息日的次日摇一摇。', 'At harvest they bring the first sheaf to the priest. He waves it on the day after the Sabbath.'), refs: ['Leviticus 23:10-11'] },
-      { name: names[4], text: t('从献禾捆那日算起，共计五十天，又献两个加酵烤成的饼。', 'They count fifty days from the day of the sheaf. Then they bring two loaves baked with yeast.'), refs: ['Leviticus 23:15-17', 'Deuteronomy 16:9-10'] },
-      { name: t('吹角的日子', 'The day of trumpets'), text: t('七月初一是安息的日子，要吹角作纪念。', 'The first day of the seventh month is a day of rest, with the blowing of trumpets.'), refs: ['Leviticus 23:24-25'] },
+      { name: names[4], text: t('从献禾捆那日算起，共计五十天。第五十天又献两个加酵烤成的饼。', 'They count fifty days from the day of the sheaf. On the fiftieth day they bring two loaves baked with yeast.'), refs: ['Leviticus 23:15-17', 'Deuteronomy 16:9-10'] },
+      { name: t('吹角的日子', 'The day of trumpets'), text: t('七月初一是安息的日子，要吹角作纪念。', 'The first day of the seventh month is a day of rest, with the blowing of trumpets as a memorial.'), refs: ['Leviticus 23:24-25'] },
       { name: names[6], text: t('七月初十，什么工都不可做，要刻苦己心。', 'It is on the tenth day of the seventh month. They do no work and deny themselves.'), refs: ['Leviticus 23:27-32'] },
       { name: names[7], text: t('从七月十五日起，百姓拿着树枝欢乐，住在棚里七日。', 'From the fifteenth day of the seventh month they rejoice with branches and live in shelters for seven days.'), refs: ['Leviticus 23:34', 'Leviticus 23:40-42'] },
     ],
@@ -348,7 +348,7 @@ export function donkey(): Sheet {
     tap(1, at(166, 98, sword()), hit([[40, 70], [106, 64], [166, 72]])),
     tap(2, at(132, 206, sword(), 0.95), hit([[132, 176], [214, 172]])),
     tap(3, at(204, 316, sword(), 0.86), hit([[116, 282], [206, 282]])),
-    tap(4, ink([[180, 270], [187, 264]], 1.9) + ink([[177, 264], [181, 255]], 1.9) + ink([[181, 277], [190, 275]], 1.9)),
+    tap(4, ink([[180, 270], [187, 264]], 1.9) + ink([[177, 264], [181, 255]], 1.9) + ink([[181, 277], [190, 275]], 1.9), hit([[178, 266], [192, 256]])),
     tap(5, at(150, 342, bowed(), 1.5)),
   ].join('');
   const pin = (x: number, y: number, n: number, zh: string, en: string): Label => ({ x, y, text: t(zh, en), side: 'c', knot: true, bare: true, facts: [n] });
@@ -358,7 +358,7 @@ export function donkey(): Sheet {
     walk: t('点一点驴', 'Tap the donkey'),
     title: t('驴看见了什么？', 'What does the donkey see?'),
     lead: t('巴兰骑驴往前去，路一次比一次窄。他打了驴三次。', 'Balaam rides on, and the road gets narrower each time. Three times he strikes his donkey.'),
-    note: t('耶和华的使者没有画出来，图上只画了他手里拔出来的刀。', 'Yahweh’s angel is not drawn. Only the drawn sword in his hand is shown.'),
+    note: t('图上没有画耶和华的使者，只画了他手里的刀。刀周围的光是画图的人加的。', 'There is no picture of Yahweh’s angel, only of the sword in his hand. The light round the sword was added by the artist.'),
     facts: [
       { name: t('田间', 'Into the field'), text: t('驴看见耶和华的使者站在路上，手里有拔出来的刀，就跨进田间。巴兰打驴，要叫它回到路上。', 'The donkey sees Yahweh’s angel in the way with his sword drawn. She turns off into the field. Balaam strikes her to turn her back.'), refs: ['Numbers 22:22-23'] },
       { name: t('两道墙中间', 'Between two walls'), text: t('使者站在葡萄园的窄路上，两边都有墙。驴贴靠墙，挤伤了巴兰的脚。巴兰又打驴。', 'The angel stands in a narrow path between the vineyards, with a wall on each side. She presses against the wall and crushes Balaam’s foot. He strikes her again.'), refs: ['Numbers 22:24-25'] },
@@ -429,13 +429,13 @@ export function jericho(): Sheet {
     walk: t('跟着他们绕城', 'Walk round the city with them'),
     title: t('绕城七天', 'Seven days round the city'),
     lead: t('耶利哥的城门关得严紧。先看一个窗户，再一天一天绕城。', 'The gates of Jericho are shut. Look at one window first. Then go round, day by day.'),
-    note: t('经文没有写城有多大，也没有写喇合的家在城墙的哪一边。图上的位置是示意。第三天到第五天下面写的，是那几天都有的情形。', 'The text does not say how big the city was or on which side of the wall Rahab lived. The drawing only gives an idea. What is written under days 3 to 5 was so on all of those days.'),
+    note: t('经文没有写城有多大，也没有写喇合的家在城墙的哪一边。图上的位置是示意。经文也没有说她房子那一段城墙后来怎样。第三天到第五天下面写的，别的日子也是这样，直到第七天呼喊的时候。', 'The text does not say how big the city was or on which side of the wall Rahab lived. The drawing only gives an idea. Nor does the text say what happened to the part of the wall by her house. What is written under days 3 to 5 was so on the other days too, until the shout on day 7.'),
     facts: [
       { name: t('喇合的窗户', 'Rahab’s window'), text: t('喇合的家在城墙上。窗户上有一条朱红线绳。', 'Rahab lives on the wall of the city. A scarlet cord is in her window.'), refs: ['Joshua 2:15', 'Joshua 2:21'], ask: t('看窗户', 'Look at the window'), mark: '□' },
       day(1, '带兵器的在前，然后是七个吹角的祭司和约柜。他们绕城一次，回到营里。', 'Armed men go first, then seven priests with horns, then the ark. They go round once and return to the camp.', 'Joshua 6:8-11', '第一天', 'Day 1'),
       day(2, '他们又绕城一次，又回营里去。', 'They go round once more and return to the camp.', 'Joshua 6:14', '第二天', 'Day 2'),
       day(3, '再绕一次。祭司一面走一面吹角。', 'Once more. The horns sound as they go.', 'Joshua 6:13', '第三天', 'Day 3'),
-      day(4, '再绕一次。约书亚吩咐百姓不可呼喊，连一句话也不可说。', 'Once more. Joshua has told the people not to shout or say a word.', 'Joshua 6:10', '第四天', 'Day 4'),
+      day(4, '再绕一次。约书亚早已吩咐百姓不可呼喊，连一句话也不可说。', 'Once more. Joshua has told the people not to shout or say a word.', 'Joshua 6:10', '第四天', 'Day 4'),
       day(5, '再绕一次。城里无人出入。', 'Once more. No one goes out of the city, and no one comes in.', 'Joshua 6:1', '第五天', 'Day 5'),
       day(6, '再绕一次。六日都是这样行。', 'Once more. They do this for six days.', 'Joshua 6:14', '第六天', 'Day 6'),
       day(7, '黎明的时候他们就起来。惟独这日把城绕了七次。', 'They rise at dawn. On this day only they go round seven times.', 'Joshua 6:15', '第七天', 'Day 7'),
@@ -478,14 +478,14 @@ export function judges(): Sheet {
     ],
     walk: t('转动这个圈', 'Turn the circle'),
     title: t('转了一圈又一圈', 'Round and round'),
-    lead: t('士师记 2:11–19 说的事像一个圈。这里是 3 章里的两圈。', 'Judges 2:11–19 tells of a circle. Here are two rounds of it from chapter 3.'),
+    lead: t('士师记 2:11–19 说的事像一个圈。这里是第 3 章里的两圈。', 'What Judges 2:11–19 tells is like a circle. Here are two rounds of it from chapter 3.'),
     facts: [
-      { name: t('离开神', 'They leave God'), text: t('以色列人忘记耶和华他们的神，去事奉诸巴力和亚舍拉。', 'Israel forgets Yahweh their God and serves the Baals and the Asheroth.'), refs: ['Judges 2:11', 'Judges 3:7'], ask: t('开始', 'Begin'), mark: '×' },
+      { name: t('离开神', 'They leave God'), text: t('以色列人忘记耶和华他们的神，去事奉诸巴力和亚舍拉。', 'Israel forgets Yahweh their God and serves the Baals and the Asheroth.'), refs: ['Judges 2:11-12', 'Judges 3:7'], ask: t('开始', 'Begin'), mark: '×' },
       { name: t('服事仇敌八年', 'Eight years under an enemy'), text: t('耶和华把他们交在美索不达米亚王手中。他们服事他八年。', 'Yahweh gives them into the hand of the king of Mesopotamia. They serve him for eight years.'), refs: ['Judges 2:14', 'Judges 3:8'], ask: t('后来呢？', 'And then?'), mark: '8' },
       { name: t('呼求', 'They cry out'), text: t('以色列人呼求耶和华。耶和华兴起俄陀聂来救他们。', 'Israel cries to Yahweh. He raises up Othniel to save them.'), refs: ['Judges 2:16', 'Judges 3:9'], ask: t('后来呢？', 'And then?'), mark: '!' },
-      { name: t('太平四十年', 'Forty years of rest'), text: t('俄陀聂胜了那王。国中太平四十年。后来俄陀聂死了。', 'Othniel defeats the king. The land has rest for forty years. Then Othniel dies.'), refs: ['Judges 3:10-11'], ask: t('后来呢？', 'And then?'), mark: '40' },
+      { name: t('太平四十年', 'Forty years of rest'), text: t('耶和华把那王交在俄陀聂手中。国中太平四十年。后来俄陀聂死了。', 'Yahweh delivers the king into Othniel’s hand. The land has rest for forty years. Then Othniel dies.'), refs: ['Judges 3:10-11'], ask: t('后来呢？', 'And then?'), mark: '40' },
       { name: t('又离开神', 'They leave God again'), text: t('以色列人又行耶和华眼中看为恶的事。', 'Israel again does what is evil in Yahweh’s sight.'), refs: ['Judges 3:12'], ask: t('再转一圈', 'Again'), mark: '×' },
-      { name: t('服事仇敌十八年', 'Eighteen years under an enemy'), text: t('摩押王伊矶伦攻打以色列人。他们服事他十八年。', 'Eglon king of Moab strikes Israel. They serve him for eighteen years.'), refs: ['Judges 3:12-14'], ask: t('后来呢？', 'And then?'), mark: '18' },
+      { name: t('服事仇敌十八年', 'Eighteen years under an enemy'), text: t('耶和华使摩押王伊矶伦强盛，他攻打以色列人。他们服事他十八年。', 'Yahweh strengthens Eglon king of Moab, and he strikes Israel. They serve him for eighteen years.'), refs: ['Judges 3:12-14'], ask: t('后来呢？', 'And then?'), mark: '18' },
       { name: t('又呼求', 'They cry out again'), text: t('以色列人呼求耶和华。耶和华兴起以笏来救他们，他是左手便利的。', 'Israel cries to Yahweh. He raises up Ehud to save them, a left-handed man.'), refs: ['Judges 3:15'], ask: t('后来呢？', 'And then?'), mark: '!' },
       { name: t('太平八十年', 'Eighty years of rest'), text: t('摩押被以色列人制伏了。国中太平八十年。', 'Moab is brought under the hand of Israel. The land has rest for eighty years.'), refs: ['Judges 3:30'], ask: t('后来呢？', 'And then?'), mark: '80' },
       { name: t('士师死后', 'When the judge is dead'), text: t('以笏死后，以色列人又行恶。每逢士师死后，他们比列祖更坏。', 'Ehud dies, and Israel does evil again. When a judge is dead, they do worse than their fathers.'), refs: ['Judges 4:1', 'Judges 2:19'], ask: t('后来呢？', 'And then?'), mark: '…' },
