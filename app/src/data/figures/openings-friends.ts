@@ -5,7 +5,7 @@ import { curve, type P } from './pen.ts';
 import { beast, blot, box, corner, field, ink, line, move, ring, rnd, shape, slab, strokes, thread, tufts, turn, type Opening } from './openings-kit.ts';
 import { flat, slimmed } from './openings7.ts';
 import { path, sun, tree } from './openings13.ts';
-import { far, folds, on, reach, rock, soft, solid, stands, strides, type At, type Side } from './openings19.ts';
+import { far, folds, on, reach, rock, soft, stands, strides, type At, type Side } from './openings19.ts';
 import { TALL_X, WIDE_X, flame, house, lamp, rests, sky, veil, wound } from './openings22.ts';
 import { jar } from './openings24.ts';
 
