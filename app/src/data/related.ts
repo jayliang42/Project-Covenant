@@ -4699,7 +4699,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/421-isaiah-53', reason: { zh: '读深一点 · 读以赛亚书 53 章：他为我们的过犯受害', en: "Going deeper · Reading Isaiah 53: he was pierced for our transgressions" } },
   ],
   'curious/169-the-widows-offering': [
-    { id: 'curious/153-judas-iscariot', reason: { zh: '接着读 · 加略人犹大：跟随耶稣三年，却出卖了他', en: "Next · Judas Iscariot: three years with Jesus, then betrayal" } },
+    { id: 'curious/153-judas-iscariot', reason: { zh: '接着读 · 加略人犹大：十二门徒里的一个，出卖了耶稣', en: "Next · Judas Iscariot: one of the Twelve, who betrayed Jesus" } },
     { id: 'deeper/114-coins-in-the-new-testament', reason: { zh: '背景 · 新约里的钱：一钱银子、他连得和寡妇的两个小钱', en: "Background · Money in the New Testament: the denarius, the talent, and the widow's two coins" } },
     { id: 'deeper/164-the-poor-and-the-stranger', reason: { zh: '读深一点 · 孤儿、寡妇和寄居的：圣经怎样关心穷人', en: "Going deeper · The fatherless, the widow, and the foreigner: how Scripture cares for the poor" } },
     { id: 'deeper/429-2-corinthians-8-9', reason: { zh: '相关一课 · 读哥林多后书 8–9 章：捐得乐意的人是神所喜爱的', en: "Related lesson · Reading 2 Corinthians 8–9: God loves a cheerful giver" } },
@@ -5226,7 +5226,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'deeper/510-john-13': [
     { id: 'deeper/288-john-14', reason: { zh: '接着读 · 读约翰福音 14 章：你们心里不要忧愁', en: "Next · Reading John 14: don't let your heart be troubled" } },
     { id: 'curious/113-jesus-washes-feet', reason: { zh: '相关一课 · 耶稣为门徒洗脚：“我给你们作了榜样”', en: "Related lesson · Jesus washes his disciples' feet: “I have given you an example”" } },
-    { id: 'curious/153-judas-iscariot', reason: { zh: '相关一课 · 加略人犹大：跟随耶稣三年，却出卖了他', en: "Related lesson · Judas Iscariot: three years with Jesus, then betrayal" } },
+    { id: 'curious/153-judas-iscariot', reason: { zh: '相关一课 · 加略人犹大：十二门徒里的一个，出卖了耶稣', en: "Related lesson · Judas Iscariot: one of the Twelve, who betrayed Jesus" } },
     { id: 'new/113-john-part-3', reason: { zh: '背景 · 约翰福音（三）：复活在我，彼此相爱，我留下平安（11–17 章）', en: "Background · John (3): I am the resurrection; love one another; my peace I give you (chapters 11–17)" } },
     { id: 'new/11-gifts-and-serving', reason: { zh: '动手做 · 恩赐和服事：每个人都有用处', en: "Try it · Gifts and serving: everyone has a part" } },
   ],
