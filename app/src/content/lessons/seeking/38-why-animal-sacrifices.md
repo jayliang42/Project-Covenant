@@ -38,7 +38,7 @@ check:
       - left: { zh: "最穷的人的赎罪祭（利 5:11）", en: "Sin offering of the poorest (Leviticus 5:11)" }
         right: { zh: "只带一份细面", en: "Only some fine flour" }
     explain: { zh: "献祭的理由不只一种，有的为了认罪，有的为了感谢。最穷的人可以带细面来，祭司照样为他赎罪，他也蒙赦免（利 5:13）。", en: "There was more than one reason to bring an offering: some were for confessing sin, and some were for giving thanks. The poorest could bring flour, and the priest made atonement for them all the same, and they were forgiven (Leviticus 5:13)." }
-  - q: { zh: "罗马人毁了耶路撒冷的圣殿以后，拉比约哈南·本·撒该安慰同伴，引用了何西阿书 6:6。他说，现在靠什么赎罪？", en: "After the Romans destroyed the temple in Jerusalem, Rabbi Yohanan ben Zakkai comforted a friend with Hosea 6:6. What did he say makes atonement now?" }
+  - q: { zh: "罗马人毁了耶路撒冷的圣殿以后，拉比约哈南·本·撒该安慰另一位拉比，引用了何西阿书 6:6。他说，现在靠什么赎罪？", en: "After the Romans destroyed the temple in Jerusalem, Rabbi Yohanan ben Zakkai comforted another rabbi with Hosea 6:6. What did he say makes atonement now?" }
     section: 3
     options:
       - { zh: "在别处另筑祭坛", en: "Building an altar elsewhere" }

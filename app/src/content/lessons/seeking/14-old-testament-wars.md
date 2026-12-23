@@ -81,13 +81,13 @@ If you have lived through a war, you can leave this lesson for later.
 以色列人离开埃及，将要进入迦南地。摩西对他们说，在神要给他们的那些城里，“凡有气息的，一个不可存留”（申 20:16）。他说，这是神的吩咐（申 20:17）。后来约书亚带人攻下耶利哥城，他们把城里的男女老少都杀了（书 6:21）。<br>
 The people of Israel had left Egypt and were about to enter the land of Canaan. Moses told them that in the cities God was giving them, “you shall save alive nothing that breathes” (Deuteronomy 20:16). He said that God had commanded this (Deuteronomy 20:17). Later Joshua led them against the city of Jericho, and they killed everyone in it, men and women, young and old (Joshua 6:21).
 
-信神的人读到这里，也会难受。旧约学者特林（Charlie Trimm）研究过很多这方面的资料。他在 2017 年写道，自己仍然觉得不安。<br>
+信神的人读到这里，也会难受。旧约学者特林（Charlie Trimm）研究了很久。他在 2017 年写道，自己仍然觉得不安。<br>
 Believers too find this hard to read. Charlie Trimm, an Old Testament scholar, has studied the subject at length. He wrote in 2017 that he still felt ill at ease with it.
 
 ## 经文给了什么理由 | What reasons the text gives
 
-摩西说，神赶出那些民族，是因为他们的恶，也因为神对以色列祖先的应许（申 9:5）。他又说，他们若留下来，会教以色列人做同样的恶事（申 20:18）。《利未记》提到的恶事里，有一样是把儿女献给假神（利 18:21-24）。<br>
-Moses said that God was driving those nations out because of their wickedness, and because of his promise to Israel's ancestors (Deuteronomy 9:5). He also said that if they stayed, they would teach Israel to do the same evil (Deuteronomy 20:18). One of the evils that Leviticus names is giving children as a sacrifice to a false god (Leviticus 18:21-24).
+摩西说，神赶出那些民族，是因为他们的恶，也因为神对以色列祖先的应许（申 9:5）。他又说，他们若留下来，会教以色列人做同样的恶事（申 20:18）。《利未记》第 18 章也说到这些民族的行为，多半是性方面的，也有把儿女献给假神（利 18:21-24）。<br>
+Moses said that God was driving those nations out because of their wickedness, and because of his promise to Israel's ancestors (Deuteronomy 9:5). He also said that if they stayed, they would teach Israel to do the same evil (Deuteronomy 20:18). Leviticus 18 also speaks of what these nations did: most of the acts it lists are sexual, and giving children as a sacrifice to a false god is among them (Leviticus 18:21-24).
 
 耶利哥的喇合藏过以色列的探子，她和全家活了下来（书 6:25）。这样的人很少。《约书亚记》还说，神使各城的人心里刚硬，好叫他们被杀灭（书 11:20）。小孩子没有做过那些恶事。他们为什么也要死，经文没有另外说明。<br>
 Rahab of Jericho had hidden Israel's spies, and she and her whole family lived (Joshua 6:25). Such people were few. Joshua also says that God hardened the hearts of the cities, so that they would be destroyed (Joshua 11:20). Small children had not done those evils. Why they had to die too, the text does not explain further.

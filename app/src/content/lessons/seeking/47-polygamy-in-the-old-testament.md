@@ -68,30 +68,30 @@ sources:
 
 ## 圣经记下了什么 | What the Bible records
 
-圣经里第一个有两个妻子的人是拉麦（创 4:19）。后来雅各、大卫王和别的一些人，也同时有几个妻子。旧约律法没有禁止这件事。它只说，丈夫若另娶一个，不可减少先前那个女子的吃食和衣服（出 21:10）。<br>
-The first man in the Bible with two wives is Lamech (Genesis 4:19). Later Jacob, King David and some others also had several wives at once. Old Testament law did not forbid it. It only says that if a man takes another wife, he must not give the first woman less food or clothing (Exodus 21:10).
+圣经里第一个有两个妻子的人是拉麦（创 4:19）。后来雅各、大卫王和别的一些人，也同时有几个妻子。旧约律法没有禁止这件事。它定了一些规矩。例如，有人买了别人的女儿作婢女，又娶了她；他若再娶一个，不可减少她的吃食和衣服（出 21:7-10）。<br>
+The first man in the Bible with two wives is Lamech (Genesis 4:19). Later Jacob, King David and some others also had several wives at once. Old Testament law did not forbid it. It made some rules about it. For example, a man might buy another man's daughter as a servant and marry her; if he then took another wife, he must not give her less food or clothing (Exodus 21:7-10).
 
-周围也有类似的做法。古代巴比伦的《汉谟拉比法典》说，妻子没有生育，丈夫就可以娶妾。妾也是这个家里的妻子，地位却比较低。<br>
-There were similar customs nearby. The Code of Hammurabi in ancient Babylon says that if a wife has no children, her husband may take a concubine. A concubine was also a wife in the household, but with a lower standing.
+古代巴比伦的《汉谟拉比法典》说，妻子没有生育，丈夫就可以娶妾。妾也是这个家里的妻子，地位却比较低。<br>
+The Code of Hammurabi in ancient Babylon says that if a wife has no children, her husband may take a concubine. A concubine was also a wife in the household, but with a lower standing.
 
 ## 这些家里的女子 | The women in these homes
 
-撒莱没有孩子，就把自己的使女夏甲给丈夫为妾。夏甲怀孕以后，小看撒莱。撒莱苦待她，她就逃走了（创 16:1-6）。<br>
-Sarai had no children, so she gave her servant Hagar to her husband as a wife. When Hagar was pregnant, she looked down on Sarai. Sarai treated her harshly, and she ran away (Genesis 16:1-6).
+撒莱没有孩子，就把自己的使女夏甲给丈夫为妾。经文没有说夏甲愿不愿意。夏甲怀孕以后，小看撒莱。撒莱苦待她，她就逃走了（创 16:1-6）。<br>
+Sarai had no children, so she gave her servant Hagar to her husband as a wife. The text does not say whether Hagar was willing. When Hagar was pregnant, she looked down on Sarai. Sarai treated her harshly, and she ran away (Genesis 16:1-6).
 
 哈拿没有孩子，丈夫的另一个妻子年年激动她，她就哭泣不吃饭（撒上 1:6-7）。<br>
 Hannah had no children. Her husband's other wife provoked her year after year, and she wept and did not eat (1 Samuel 1:6-7).
 
-雅各想娶拉结，岳父却在夜里先把姐姐利亚送来（创 29:21-25）。雅各后来也娶了拉结，并且更爱她（创 29:28-30）。<br>
-Jacob wanted to marry Rachel, but her father brought him her elder sister Leah at night (Genesis 29:21-25). Later Jacob married Rachel too, and he loved her more (Genesis 29:28-30).
+雅各想娶拉结，岳父却在夜里先把姐姐利亚送来（创 29:21-25）。雅各后来也娶了拉结（创 29:28-30）。<br>
+Jacob wanted to marry Rachel, but her father brought him her elder sister Leah at night (Genesis 29:21-25). Later Jacob married Rachel too (Genesis 29:28-30).
 
 ## 记下来，就是赞成吗 | Does recording it mean approving it?
 
 许多基督徒说，圣经把这些事记下来，没有说它们是好的。他们指出，创造的故事讲的是“二人成为一体”（创 2:24），那几个家里又有许多痛苦。<br>
 Many Christians say that the Bible records these things and does not call them good. They point out that the story of creation speaks of a man and his wife as “one flesh” (Genesis 2:24), and that there was much pain in those homes.
 
-批评的人说，律法给多妻的家庭定了规矩，却没有说这样做不对。先知拿单还对大卫说，神把扫罗王的妻子们交在他怀里（撒下 12:7-8）。有些解释者说，这是指新王接收前一个王的家业，没有证据说大卫娶了她们。批评的人仍然会问：女子怎么可以像家业一样交给别人？<br>
-Critics say that the law makes rules for homes with several wives and does not say that this is wrong. The prophet Nathan even told David that God had given the wives of King Saul into his arms (2 Samuel 12:7-8). Some commentators say that a new king took over the household of the king before him, and that there is no proof that David married them. Critics will still ask how women could be handed over like property.
+批评的人说，律法给多妻的家庭定了规矩，却没有说这样做不对。先知拿单还对大卫说，神把扫罗王的妻子们交在他怀里（撒下 12:7-8）。有些解释者说，这是指新王接收前一个王的家业，没有证据说大卫娶了她们。批评的人指出，神接着说，要把大卫的妃嫔也赐给别人（撒下 12:11）。他们问，女子怎么可以像家业一样交给别人？<br>
+Critics say that the law makes rules for homes with several wives and does not say that this is wrong. The prophet Nathan even told David that God had given the wives of King Saul into his arms (2 Samuel 12:7-8). Some commentators say that a new king took over the household of the king before him, and that there is no proof that David married them. Critics point out that God goes on to say that he will give David's wives to another man too (2 Samuel 12:11). They ask how women could be handed over like property.
 
 ## 耶稣怎样说 | What Jesus said
 
@@ -100,8 +100,8 @@ Some people asked Jesus whether a man may divorce his wife. Jesus quoted the sto
 
 ## 今天这样的家庭 | Such families today
 
-今天世界上仍有多妻的家庭。1988 年，圣公会各地的主教说，一夫一妻是神的计划。他们又说，已有几个妻子的人信了主，答应不再娶，当地的教会也同意，就可以受洗。<br>
-There are still families with several wives in the world today. In 1988 Anglican bishops from many countries said that monogamy is God's plan. They also said that a man who has several wives and comes to believe may be baptized, if he promises not to marry again and the local church agrees.
+1988 年，圣公会各地的主教说，一夫一妻是神的计划。他们又说，已有几个妻子的人信了主，答应不再娶，当地的教会也同意，就可以受洗。<br>
+In 1988 Anglican bishops from many countries said that monogamy is God's plan. They also said that a man who has several wives and comes to believe may be baptized, if he promises not to marry again and the local church agrees.
 
 如果你在这样的家里长大，你和你的母亲并不比别人低。谁也不可以用这些故事，逼你接受一段婚姻。<br>
 If you grew up in such a home, you and your mother are worth no less than anyone else. Nobody may use these stories to force you into a marriage.

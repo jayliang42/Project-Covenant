@@ -56,14 +56,14 @@ sources:
   - label: { zh: "巴比伦《塔木德》Taanit 4a（Sefaria）", en: "Babylonian Talmud, Taanit 4a (Sefaria)" }
     url: "https://www.sefaria.org/Taanit.4a"
     kind: primary
-    supports: { zh: "解释耶利米书 19:5：“也不是我心所起的意”指以撒", en: "On Jeremiah 19:5: “nor did it come into my heart” refers to Isaac" }
+    supports: { zh: "塔木德说，耶利米书 19:5 的“也不是我心所起的意”指以撒；英文版的注释说，神没有打算让他真的死", en: "The Talmud says that “nor did it come into My heart” in Jeremiah 19:5 refers to Isaac; the note in the English edition says that God did not intend it actually to happen" }
   - label: { zh: "亚伯拉罕究竟知道什么？（美国犹太神学院）", en: "What Did Abraham Actually Know? (Jewish Theological Seminary)" }
     url: "https://www.jtsa.edu/torah/what-did-abraham-actually-know/"
     supports: { zh: "康德认为亚伯拉罕听从是错的：人知道杀人不对，却不能确定自己听懂了神的话", en: "Kant held that Abraham was wrong to obey: we know that murder is wrong, but cannot be sure that we have understood God's words" }
   - label: { zh: "捆绑以撒（维基百科）", en: "Binding of Isaac (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Binding_of_Isaac"
     kind: reference
-    supports: { zh: "犹太人在新年第二天读这个故事；早期基督徒把以撒看作基督的预表", en: "Jews read the story on the second day of the New Year; early Christians saw Isaac as prefiguring Christ" }
+    supports: { zh: "犹太人在犹太新年第二天读这个故事；早期基督徒把以撒看作基督的预表", en: "Jews read the story on the second day of the Jewish New Year; early Christians saw Isaac as prefiguring Christ" }
 ---
 
 ## 读之前 | Before you read
@@ -71,16 +71,16 @@ sources:
 这个故事里，一位父亲几乎杀了自己的孩子。如果你小时候受过伤害，你可以跳过这一课，也可以和信任的人一起读。<br>
 In this story a father nearly kills his own child. If you were hurt as a child, you can skip this lesson, or read it with someone you trust.
 
-谁也不可以伤害孩子，就算他认为是神叫他这样做。如果有人这样说，或者你自己有这样的念头，请马上让孩子到安全的地方，并且打急救电话或报警。如果家里有人伤害你，这不是你的错，请告诉信任的人，并且报警。<br>
-Nobody may harm a child, even if he thinks that God told him to. If someone talks like this, or if you have such thoughts yourself, get the child to a safe place at once and call emergency services or the police. If someone at home hurts you, it is not your fault. Tell someone you trust, and call the police.
+谁也不可以伤害孩子，就算他认为是神叫他这样做。如果有人这样说，请马上让孩子到安全的地方，并且报警。如果你自己有这样的念头，说出来求助是对的，医生可以帮助你；危急的时候，请打急救电话，并请别人照看孩子。如果家里有人伤害你，这不是你的错，请告诉信任的人，并且报警。<br>
+Nobody may harm a child, even if he thinks that God told him to. If someone talks like this, get the child to a safe place at once and call the police. If you have such thoughts yourself, it is right to say so and ask for help, and a doctor can help you; in an emergency, call emergency services and have someone else look after the child. If someone at home hurts you, it is not your fault. Tell someone you trust, and call the police.
 
 ## 故事怎样说 | What the story says
 
-亚伯拉罕和撒拉老年才得了以撒。《创世记》说，神要试验亚伯拉罕，叫他把以撒带到一座山上，“献为燔祭”（创 22:1-2）。燔祭就是在坛上全部烧掉的祭。<br>
+亚伯拉罕和撒拉老年才得了以撒。《创世记》说，神要试验亚伯拉罕，叫他把以撒带到一座山上，“献为燔祭”（创 22:1-2）。燔祭要在坛上全部烧掉。<br>
 Abraham and Sarah were old when Isaac was born. Genesis says that God tested Abraham and told him to take Isaac to a mountain and offer him there “as a burnt offering” (Genesis 22:1-2). A burnt offering is one that is burned whole on the altar.
 
-亚伯拉罕照着去做。他捆绑以撒，放在坛上，伸手拿刀。这时天使从天上呼叫，叫他一点不可害这孩子（创 22:9-12）。<br>
-Abraham did as he was told. He bound Isaac, laid him on the altar, and took the knife. Then an angel called from the sky and told him not to do anything to the boy (Genesis 22:9-12).
+亚伯拉罕捆绑以撒，放在坛上，伸手拿刀。这时天使从天上呼叫，叫他一点不可害这孩子（创 22:9-12）。后来神说，因为他听从了，就要赐福给他（创 22:16-18）。<br>
+Abraham bound Isaac, laid him on the altar, and took the knife. Then an angel called from the sky and told him not to do anything to the boy (Genesis 22:9-12). Afterward God said that he would bless him because he had obeyed (Genesis 22:16-18).
 
 经文没有说，以撒被捆绑的时候有什么感受。<br>
 The text does not say what Isaac felt when he was bound.
@@ -90,16 +90,16 @@ The text does not say what Isaac felt when he was bound.
 古时有些民族把儿女烧了献给他们的神。摩西说，这是神所恨恶的（申 12:31）。后来有些以色列人也这样做。神借着先知耶利米说，这“不是我所吩咐的”（耶 19:5）。<br>
 Some ancient peoples burned their children as offerings to their gods. Moses said that God hates this (Deuteronomy 12:31). Later some people in Israel did it too. Through the prophet Jeremiah God said of it, “which I didn’t command” (Jeremiah 19:5).
 
-可是在亚伯拉罕的故事里，吩咐他的正是神。读的人不能绕过这一点。<br>
-Yet in the story of Abraham it is God who gives the command. Readers cannot get around this.
+可是在亚伯拉罕的故事里，吩咐他的正是神。<br>
+Yet in the story of Abraham it is God who gives the command.
 
 ## 信的人怎样读 | How believers read it
 
-犹太人每年在新年的时候读这个故事。古代的拉比在《塔木德》里说，神从来没有打算让以撒死，这只是一次试验。<br>
-Jews read this story every year at the New Year. In the Talmud, the ancient rabbis say that God never meant Isaac to die, and that it was only a test.
+犹太人每年在犹太新年读这个故事。古代的拉比在《塔木德》里说，耶利米的话“也不是我心所起的意”（耶 19:5）讲的是以撒。有一种注释说，这表示神没有打算让他真的死。<br>
+Jews read this story every year at the Jewish New Year. In the Talmud, the ancient rabbis say that Jeremiah's words “which didn’t even enter into my mind” (Jeremiah 19:5) speak of Isaac. One explanation says that this means God did not intend him really to die.
 
-许多基督徒读到这里，会想到耶稣。保罗写道，神“不爱惜自己的儿子，为我们众人舍了”（罗 8:32）。他们说，神留下了亚伯拉罕的儿子，后来舍了自己的儿子。<br>
-Many Christians think of Jesus when they read it. Paul wrote that God “didn’t spare his own Son, but delivered him up for us all” (Romans 8:32). They say that God spared Abraham's son, and later gave his own.
+许多基督徒读到这里，会想到耶稣。保罗写道，神“不爱惜自己的儿子，为我们众人舍了”（罗 8:32）。<br>
+Many Christians think of Jesus when they read it. Paul wrote that God “didn’t spare his own Son, but delivered him up for us all” (Romans 8:32).
 
 反对的人说，就算是试验，父亲和孩子也受了惊吓。神若知道一切，为什么还要这样试验人？<br>
 Those who object say that even a test put the father and the child through terror. If God knows everything, why would he test anyone in this way?

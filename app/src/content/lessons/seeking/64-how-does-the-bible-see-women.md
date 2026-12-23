@@ -62,7 +62,7 @@ sources:
   - label: { zh: "斯坦顿《妇女的圣经》（1895，古登堡计划）", en: "Elizabeth Cady Stanton, The Woman's Bible (1895, Project Gutenberg)" }
     url: "https://www.gutenberg.org/ebooks/9880"
     kind: primary
-    supports: { zh: "圣经一直被用来把女性留在所谓神定的位置上；她认为经文自己就是这样说的", en: "The Bible has been used to hold woman in her “divinely ordained sphere”; in her view the texts speak for themselves" }
+    supports: { zh: "圣经被用来把女性留在所谓神定的位置上；她认为经文自己就是这样说的", en: "The Bible has been used to hold woman in her “divinely ordained sphere”; in her view the texts speak for themselves" }
   - label: { zh: "《丹弗斯声明》（CBMW）", en: "The Danvers Statement (CBMW)" }
     url: "https://cbmw.org/about/the-danvers-statement/"
     kind: primary
@@ -79,22 +79,22 @@ sources:
 
 ## 几处难读的经文 | Some hard passages
 
-这一节提到性侵犯，你可以跳过。<br>
-This section mentions sexual assault, and you may skip it.
+下面这一段提到性侵犯，你可以跳过。<br>
+The next paragraph mentions sexual assault, and you may skip it.
 
 旧约有一条律法说，男子抓住一个没有许配人的女子，与她同寝，就要付银子给她父亲，娶她为妻，终身不可休她（申 22:28-29）。有的解释者说这是引诱，有的说这是强迫。经文没有提到女子自己愿不愿意。<br>
 One Old Testament law speaks of a man who seizes a woman not promised to anyone and lies with her. He must pay her father silver and marry her, and may never divorce her (Deuteronomy 22:28-29). Some commentators say that this is seduction, and others say that it is force. The text does not mention what the woman herself wants.
 
-新约有一封信说：“我不许女人讲道，也不许她辖管男人”（提前 2:12）。美国作家斯坦顿在 1895 年说，人一直用圣经把女性留在低一等的位置。她认为，圣经自己就是这样教的。<br>
-One New Testament letter says, “I don’t permit a woman to teach, nor to exercise authority over a man” (1 Timothy 2:12). In 1895 the American writer Elizabeth Cady Stanton said that people had always used the Bible to keep women in a lower place. She thought that the Bible itself teaches this.
+新约有一封信说：“我不许女人讲道，也不许她辖管男人”（提前 2:12）。美国作家斯坦顿在 1895 年说，人用圣经把女性留在低一等的位置。她认为，圣经自己就是这样教的。<br>
+One New Testament letter says, “I don’t permit a woman to teach, nor to exercise authority over a man” (1 Timothy 2:12). In 1895 the American writer Elizabeth Cady Stanton said that people had used the Bible to keep women in a lower place. She thought that the Bible itself teaches this.
 
 ## 旧约里别的声音 | Other voices in the Old Testament
 
 《创世记》第一章说，神照着自己的形像“造男造女”（创 1:27）。底波拉是先知，又治理以色列，百姓都到她那里去听判断（士 4:4-5）。<br>
 The first chapter of Genesis says that God made people in his own image, “male and female” (Genesis 1:27). Deborah was a prophet and led Israel, and the people came to her for judgment (Judges 4:4-5).
 
-有五个姐妹，父亲西罗非哈死了，他没有儿子。她们站在摩西和众首领面前说，父亲的产业也应当有她们的一份（民 27:1-4）。<br>
-There were five sisters whose father, Zelophehad, had died, and he had no son. They stood before Moses and all the leaders and said that they too should have a share of their father's land (Numbers 27:1-4).
+西罗非哈死了，没有儿子。他的五个女儿站在摩西和众首领面前，要求分得父亲的产业（民 27:1-4）。<br>
+Zelophehad died, and he had no son. His five daughters stood before Moses and all the leaders and asked for a share of their father's land (Numbers 27:1-4).
 
 ## 耶稣和女性 | Jesus and women
 
@@ -114,8 +114,8 @@ Another group is called CBE International. It says that the Bible calls men and 
 
 ## 圣经不能用来困住人 | The Bible must not be used to trap anyone
 
-有一句经文说，妻子当顺服丈夫（弗 5:22）。美国的天主教主教们说，打妻子的人常常歪曲这句话。他们写道，对妇女的暴力永远没有理由，谁也不必留在受虐待的婚姻里。<br>
-One verse tells wives to be subject to their husbands (Ephesians 5:22). The Catholic bishops of the United States say that men who beat their wives often twist this verse. They wrote that violence against women is never justified, and that nobody is expected to stay in an abusive marriage.
+有一句经文说，妻子当顺服丈夫（弗 5:22）。美国的天主教主教们说，虐待妻子的人常常歪曲这句话。他们写道，对妇女的暴力永远没有理由，谁也不必留在受虐待的婚姻里。<br>
+One verse tells wives to be subject to their husbands (Ephesians 5:22). The Catholic bishops of the United States say that men who abuse their wives often twist this verse. They wrote that violence against women is never justified, and that nobody is expected to stay in an abusive marriage.
 
 如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
 If someone at home or anywhere else hurts you or threatens you, it is not your fault. Go to a safe place first, tell someone you trust, and call the police or ask the authorities for help.
