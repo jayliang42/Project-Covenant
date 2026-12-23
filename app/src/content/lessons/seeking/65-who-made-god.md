@@ -29,7 +29,7 @@ check:
       - { zh: "神也是借着别的造出来的", en: "God too was made through another" }
       - { zh: "凡被造的，都是借着他造的", en: "Whatever was made was made through him" }
     answer: 2
-    explain: { zh: "约翰福音 1:3 先说“万物是借着他造的”，接着说明这是指“凡被造的”。第 1 节说，道就是神。这里没有说神也是造出来的。", en: "John 1:3 first says, “All things were made through him,” and then speaks of what “has been made”. Verse 1 says that the Word was God. Nothing here says that God was made." }
+    explain: { zh: "约翰福音 1:3 先说“万物是借着他造的”，接着说明这是指“凡被造的”。这里的“他”指道，第 1 节说，道就是神。这里没有说神也是造出来的。", en: "John 1:3 first says, “All things were made through him,” and then speaks of what “has been made”. Here “him” is the Word, and verse 1 says that the Word was God. Nothing here says that God was made." }
   - q: { zh: "有神论者说，需要解释的，是那些本来可以不存在的东西。按这个说法，下面哪一样不需要别的来源？", en: "Believers in God say that what needs explaining is whatever might not have existed. By this view, which of these needs no other source?" }
     section: 3
     options:
