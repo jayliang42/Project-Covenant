@@ -110,7 +110,7 @@ At once Saul said in the synagogues that Jesus is the Son of God (Acts 9:20). A 
 
 ## 走过许多城 | Through many cities
 
-大约从主后 47 年到 57 年，保罗几次出远门，在许多城里传讲耶稣。他有时制造帐棚，做工养活自己（徒 18:3）。他挨过打，坐过监，船也坏过三次（林后 11:23-25）。他一直说自己是以色列人（罗 11:1）。<br>
+大约从主后 47 年到 57 年，保罗几次出远门，在许多城里传讲耶稣。他有时制造帐棚，做工养活自己（徒 18:3）。他挨过打，坐过监，船也坏过三次（林后 11:23-25）。他仍然说自己是以色列人（罗 11:1）。<br>
 From about AD 47 to 57 Paul made several long journeys and told people about Jesus in many cities. At times he worked for his living by making tents (Acts 18:3). He was beaten and imprisoned, and he was shipwrecked three times (2 Corinthians 11:23-25). He still called himself an Israelite (Romans 11:1).
 
 后来他在耶路撒冷被捕（徒 21:33），被押到罗马。他在那里租房子住了两年，教导来见他的人（徒 28:16，28:30-31）。圣经没有记下他的死。4 世纪的优西比乌写道，保罗在尼禄皇帝的时候在罗马被斩首。<br>
