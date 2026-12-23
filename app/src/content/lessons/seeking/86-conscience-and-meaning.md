@@ -98,8 +98,8 @@ Mencius does not speak of the God of the Bible. When Christians read this, they 
 达尔文认为很可能是这样：动物有明显的社会本能，智力又和人差不多，就一定会有良心。<br>
 Darwin thought it very probable that an animal with strong social instincts would gain a conscience once its intellect was nearly as developed as ours.
 
-哲学家斯特里特由此提醒：如果只有进化在塑造良心，我们就有理由怀疑，它能不能看见不由人定的对错。她认为，对错取决于人的态度。<br>
-The philosopher Sharon Street draws a warning from this. If evolution alone shaped our conscience, we have reason to doubt that it can see a right and wrong that does not depend on us. She holds that right and wrong depend on human attitudes.
+哲学家斯特里特由此提醒：进化大大影响了我们的良心。如果对错不由人定，我们就有理由怀疑，良心能不能看得准。她认为，对错取决于人的态度。<br>
+The philosopher Sharon Street draws a warning from this. Evolution, she says, has strongly shaped our conscience. If right and wrong do not depend on us, we have reason to doubt that conscience can see them rightly. She holds that right and wrong depend on human attitudes.
 
 基督徒可以接受良心是进化来的，再往前问一步。就算全村的人都说，井边的孩子不用管，不管他还是不对。很多基督徒由此想到，对和错不由我们定，它的根在一位良善的神那里。这是一个理由，还算不上证明。<br>
 Christians can accept that conscience evolved, and ask one thing more. If the whole village said that nobody need care about the child at the well, it would still be wrong to leave him. This leads many Christians to think that right and wrong are not for us to decide, and that they are rooted in a God who is good. This is a reason, and it falls short of a proof.
@@ -120,8 +120,8 @@ Some Christian philosophers answer that God himself is good, and that his comman
 萨特是无神论者。他说，神不存在，是一件很为难的事，因为再没有现成的价值写在天上。他没有绝望：价值要由人自己来定。<br>
 Jean-Paul Sartre was an atheist. He said that it is very embarrassing that God does not exist, because then no values stand ready in heaven. He did not despair over this. People, he said, must make their own values.
 
-很多哲学家认为，爱人、求真、创造，本身就有意义。今天许多信神的哲学家也同意，又说，如果有神，人生还有更大的意义。先知弥迦讲“何为善”，讲到公义、怜悯，还有“与你的神同行”（弥迦书 6:8）。<br>
-Many philosophers hold that to love, to seek truth and to create have meaning in themselves. Many philosophers today who believe in God agree, and add that if there is a God, life also has a greater meaning. When the prophet Micah in the Bible speaks of “what is good”, he names justice and mercy, and to “walk humbly with your God” (Micah 6:8).
+很多哲学家认为，行善、求真、创造，本身就有价值，也使人生有意义。今天许多信神的哲学家也同意，又说，如果有神，人生还有更大的意义。先知弥迦讲“何为善”，讲到公义、怜悯，还有“与你的神同行”（弥迦书 6:8）。<br>
+Many philosophers hold that doing good, seeking truth and creating are worthwhile in themselves and give life meaning. Many philosophers today who believe in God agree, and add that if there is a God, life also has a greater meaning. When the prophet Micah in the Bible speaks of “what is good”, he names justice and mercy, and to “walk humbly with your God” (Micah 6:8).
 
 能和人同行的，是一位“谁”。光看一个人留下的东西，能认识他吗？<br>
 To walk with someone, there must be a someone. Can we get to know a person by looking only at the things he has left behind?

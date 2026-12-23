@@ -46,7 +46,7 @@ sources:
   - label: { zh: "宇宙学与神学（斯坦福哲学百科）", en: "Cosmology and Theology (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/cosmology-theology/"
     kind: reference
-    supports: { zh: "星系远离和 1965 年发现的背景辐射（第 1、2 节）；大爆炸对有神论中立或有些支持（第 2.5 节），也有很多困难使人不能说它证实了神（第 8 节）", en: "Receding galaxies and the background radiation found in 1965 (sections 1 and 2); the big bang is neutral towards theism or supports it (section 2.5), with numerous obstacles to saying that it confirms God (section 8)" }
+    supports: { zh: "远处的天体远离我们，以及 1965 年发现的背景辐射（第 1、2 节）；大爆炸对有神论中立或有些支持（第 2.5 节），也有很多困难使人不能说它证实了神（第 8 节）", en: "Receding distant stars and the background radiation found in 1965 (sections 1 and 2); the big bang is neutral towards theism or supports it (section 2.5), with numerous obstacles to saying that it confirms God (section 8)" }
   - label: { zh: "《普通高中生物学课程标准（2017年版）》", en: "National standard for senior-high biology in China (2017 edition, in Chinese)" }
     url: "https://bksy.ecnu.edu.cn/_upload/article/files/51/eb/3c1adf774e569c6143b4e852b26a/80b73839-04a1-4548-8149-487ecec5ab26.pdf"
     kind: primary

@@ -109,8 +109,8 @@ The physicist Sean Carroll disagrees. He thinks that the universe can exist all 
 不信的人会问：“你可以停在神那里，我为什么不能停在宇宙那里？”<br>
 The unbeliever will ask, “If you may stop at God, why may I not stop at the universe?”
 
-基督徒回答：宇宙看起来也可以不存在，或者是另一个样子。神照他们的理解，是不可能不存在的。所以他们觉得，停在一位有智慧的神那里更说得通。<br>
-Christians answer that the universe looks as if it might not have existed, or might have been different. God, as they understand him, cannot fail to exist. So it makes more sense to them to stop at a wise God.
+许多基督徒这样回答：宇宙看起来也可以不存在，或者是另一个样子。神照他们的理解，是不可能不存在的。所以他们觉得，停在一位有智慧的神那里更说得通。<br>
+Many Christians answer that the universe looks as if it might not have existed, or might have been different. God, as they understand him, cannot fail to exist. So it makes more sense to them to stop at a wise God.
 
 反对的人说，宇宙里的东西可以不存在，不等于整个宇宙也是这样。<br>
 Those who object say that the things in the universe might not have existed, and that this need not hold for the universe as a whole.

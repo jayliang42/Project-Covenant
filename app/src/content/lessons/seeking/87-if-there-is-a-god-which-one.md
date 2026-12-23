@@ -62,7 +62,7 @@ sources:
   - label: { zh: "孔子（斯坦福哲学百科）", en: "Confucius (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/confucius/"
     kind: reference
-    supports: { zh: "《论语》里的“天”有多像一位有位格的神，学者看法不同", en: "Scholars differ on how far Heaven in the Analects is like a personal god" }
+    supports: { zh: "周代经书里的“天”像一位有位格的力量；Robert Eno 认为，《论语》17:19 这样的话里，“天”更接近自然（第 5 节）", en: "In the Zhou classics Heaven is like a power with a person’s traits; Robert Eno sees it as closer to nature in sayings such as Analects 17:19 (section 5)" }
   - label: { zh: "佛教与神的观念（向智尊者，Access to Insight）", en: "Buddhism and the God-idea (Nyanaponika Thera, Access to Insight)" }
     url: "https://accesstoinsight.org/lib/authors/nyanaponika/godidea.html"
     kind: primary
@@ -99,8 +99,8 @@ A scarf always has a maker. Whether there is anyone behind the world is just wha
 
 ## 几家怎样说 | What several traditions say
 
-- **孔子**敬重天。有一次他说自己不想多说话，就拿天作例子：“天何言哉？”天不用说话，四季照样运行，百物照样生长。他心里的天有多像一位有心意的神，学者看法不同。<br>
-  **Confucius** honored Heaven. Once he said that he would rather not speak, and he took Heaven as his example: “Does Heaven speak?” Heaven needs no words, and still the seasons go round and all things grow. Scholars differ on how far he thought of Heaven as a God with a mind and a will.
+- **孔子**敬重天。有一次他说自己不想多说话，就拿天作例子：“天何言哉？”天不用说话，四季照样运行，百物照样生长。在更早的经书里，天像一位会行动的主宰。学者 Robert Eno 认为，在这样的话里，天渐渐更像自然。<br>
+  **Confucius** honored Heaven. Once he said that he would rather not speak, and he took Heaven as his example: “Does Heaven speak?” Heaven needs no words, and still the seasons go round and all things grow. In the older classics Heaven is pictured rather like a person who acts. The scholar Robert Eno holds that in sayings like this one Heaven comes to be seen more as part of nature.
 - **佛教**僧人向智尊者说，佛陀的教导里没有永恒、全能的创造主；佛陀教人怎样止息苦。<br>
   The **Buddhist** monk Nyanaponika says that the Buddha's teaching has no eternal, all-powerful creator. The Buddha taught how suffering comes to an end.
 - **犹太教**相信，独一的神对以色列人说过话。弥赛亚，就是神应许的王，要带来普世的和平；犹太教不认为耶稣是这位王。<br>
