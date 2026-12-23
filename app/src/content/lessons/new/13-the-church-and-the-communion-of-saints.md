@@ -124,7 +124,7 @@ sources:
 The creed says, “I believe in the holy catholic Church.” “Holy” means set apart for God. The church belongs to God, and so it is called holy.
 
 教会里的人仍然会犯错。保罗写信给哥林多的信徒，称他们为“圣徒”（林前 1:2）。过了几句，他就提到他们中间有纷争（林前 1:11）。新约里的“圣徒”，指属于基督的人。有些教会后来也用这个词专称他们特别敬重的信徒。<br>
-People in the church still do wrong. Paul writes to the believers in Corinth and calls them “saints” (1 Corinthians 1:2). A few sentences later he mentions the quarrels among them (1 Corinthians 1:11). In the New Testament “saints” means people who belong to Christ. Some churches later also use the word for believers whom they specially honour.
+People in the church still do wrong. Paul writes to the believers in Corinth and calls them “saints” (1 Corinthians 1:2). A few sentences later he mentions the quarrels among them (1 Corinthians 1:11). In the New Testament “saints” means people who belong to Christ. Some churches later came to use the word also for believers whom they specially honour.
 
 ## “公”是什么意思 | What “catholic” means
 
@@ -158,10 +158,10 @@ Paul uses the picture of a body. The eye cannot tell the hand, “I have no need
 
 ## 活着的和离世的信徒 | The living and those who have died
 
-希伯来书讲了历代信徒的故事，然后说，有许多见证人像云彩围着我们（来 12:1）。保罗说，信徒活着或死了，都是主的人（罗 14:8）。我们和离世的信徒怎样相通，教会的说法不同：<br>
-Hebrews tells of believers of past ages, and then says that a great cloud of witnesses surrounds us (Hebrews 12:1). Paul says that believers belong to the Lord whether they live or die (Romans 14:8). Churches differ on how we share with believers who have died:
+希伯来书讲到历代信徒，说有许多见证人像云彩围着我们（来 12:1）。保罗说，信徒活着或死了，都是主的人（罗 14:8）。怎样和离世的信徒相通，教会的说法不同：<br>
+Hebrews tells of believers of past ages and says that a great cloud of witnesses surrounds us (Hebrews 12:1). Paul says that believers belong to the Lord whether they live or die (Romans 14:8). Churches differ on how we share with believers who have died:
 
-- **天主教和东正教**：信徒请天上的圣徒代祷，也为离世的人祷告。天主教说，这样的祷告能帮助死后还在受炼净的人。<br>
+- **天主教和东正教**：信徒请天上的圣徒代祷，也为离世的人祷告。天主教说，这能帮助死后还在受炼净的人。<br>
   **Catholic and Orthodox**: Believers ask the saints in heaven to pray for them, and they pray for those who have died. The Catholic Church says that this helps those who are being purified after death.
 - **信义宗和改革宗**：《奥斯堡信条》说，要记念圣徒，学他们的信心，但圣经没有教导人呼求他们。《威斯敏斯特信条》说，不为死人祷告。<br>
   **Lutheran and Reformed**: The Lutheran Augsburg Confession says that we remember the saints and learn from their faith, and that Scripture does not teach us to call on them. The Reformed Westminster Confession says that prayer is not to be made for the dead.

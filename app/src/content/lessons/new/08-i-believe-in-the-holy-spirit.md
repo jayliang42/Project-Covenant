@@ -119,8 +119,11 @@ Jesus also says, “I will not leave you orphans” (John 14:18). Paul says that
 保罗说，圣灵所结的果子是“仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制”（加 5:22-23）。<br>
 Paul says that the fruit of the Spirit is “love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control” (Galatians 5:22-23).
 
-圣灵也给信徒不同的恩赐，用来帮助别人（林前 12:7）。对说方言这类恩赐，各教会看法不同。有的五旬节派教会教导，人信主以后还可以受圣灵的洗，说方言是它的第一个凭据。有些改革宗信徒认为，这类恩赐在使徒时代以后就停止了。保罗说，圣灵照自己的意思把恩赐分给各人（林前 12:11）。别人有的恩赐你没有，不说明圣灵不在你里面。<br>
-The Spirit also gives believers different gifts, to help others (1 Corinthians 12:7). Churches differ on gifts such as speaking in tongues. Some Pentecostal churches teach that believers can be baptized in the Holy Spirit after they have come to faith, and that speaking in tongues is the first evidence of it. Some Reformed Christians hold that such gifts ended after the time of the apostles. Paul says that the Spirit gives gifts to each person as he himself wishes (1 Corinthians 12:11). If you do not have a gift that others have, it does not show that the Spirit is not in you.
+圣灵也给信徒恩赐，用来帮助别人（林前 12:7）。对说方言这类恩赐，各教会看法不同。有的五旬节派教会教导，人信主以后还可以受圣灵的洗，说方言是第一个凭据。有些改革宗信徒认为，这类恩赐在使徒时代以后就停止了。<br>
+The Spirit also gives believers gifts to help others (1 Corinthians 12:7). Churches differ on gifts such as speaking in tongues. Some Pentecostal churches teach that believers can be baptized in the Holy Spirit after they have come to faith, and that speaking in tongues is the first evidence. Some Reformed Christians hold that such gifts ended after the time of the apostles.
+
+圣灵照自己的意思把恩赐分给各人（林前 12:11）。别人有的恩赐你没有，不说明圣灵不在你里面。<br>
+The Spirit gives gifts to each person as he himself wishes (1 Corinthians 12:11). If you do not have a gift that others have, it does not show that the Spirit is not in you.
 
 ## “从父”和“从父和子” | “From the Father” and “from the Father and the Son”
 

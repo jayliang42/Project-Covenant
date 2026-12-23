@@ -34,7 +34,7 @@ check:
       - { zh: "你没有祷告的这些日子，基督也在替你祈求", en: "In the days when you did not pray, Christ was praying for you too" }
       - { zh: "你可以放心不祷告，因为基督已经替你做了", en: "You can stop praying altogether, because Christ now does it for you" }
     answer: 1
-    explain: { zh: "保罗在那里讲的是基督做的事，没有说要看我们祷告了多少。希伯来书接着请人坦然来到神面前（来 4:16），所以今天就可以重新开始祷告，一句话也可以。", en: "Paul is speaking there of what Christ does, and he does not make it depend on how much we have prayed. Hebrews invites people to come to God with boldness (Hebrews 4:16), so you can begin to pray again today, even with one sentence." }
+    explain: { zh: "保罗在那里讲的是基督做的事，没有说要看我们祷告了多少。希伯来书也请人坦然来到神面前（来 4:16），所以今天就可以重新开始祷告，一句话也可以。", en: "Paul is speaking there of what Christ does, and he does not make it depend on how much we have prayed. Hebrews also invites people to come to God with boldness (Hebrews 4:16), so you can begin to pray again today, even with one sentence." }
   - q: { zh: "你收到一条信息：“有人算出耶稣下个月十号回来，快转发给十个人！”照耶稣在马可福音 13:32 说的话，怎样做比较合适？", en: "You receive a message: “Someone has worked out that Jesus returns on the tenth of next month. Send this to ten people!” Going by what Jesus says in Mark 13:32, what is a fitting thing to do?" }
     section: 3
     options:
@@ -88,10 +88,14 @@ sources:
     url: "https://ccel.org/ccel/anonymous/westminster2/westminster2.i.ii.html"
     kind: primary
     supports: { zh: "改革宗的另一种讲法：基督被埋葬，留在死的状态里，直到第三天", en: "Another Reformed reading: Christ was buried and continued in the state of the dead until the third day" }
-  - label: { zh: "《天主教教理》668–682：他将再来审判活人死人（梵蒂冈）", en: "Catechism of the Catholic Church 668–682: He will come again to judge (Vatican)" }
+  - label: { zh: "《天主教教理》668–677：他将再来审判活人死人（梵蒂冈）", en: "Catechism of the Catholic Church 668–677: He will come again to judge (Vatican)" }
     url: "https://www.vatican.va/archive/ENG0015/__P1V.HTM"
     kind: primary
     supports: { zh: "第 673 条：基督可能在任何时候再来，日子不是人可以知道的；第 676 条：不接受末日以前在历史里实现的千年国度", en: "Paragraph 673: Christ could come at any moment, and the time is not ours to know; paragraph 676: the Church rejects a millennial kingdom within history" }
+  - label: { zh: "《天主教教理》1016–1017：身体复活（梵蒂冈）", en: "Catechism of the Catholic Church 1016–1017: the resurrection of the body (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_11/in_brief.html"
+    kind: primary
+    supports: { zh: "末日众人都要复活", en: "All will rise at the last day" }
   - label: { zh: "《信德的象征：审判》（美国东正教会）", en: "The Symbol of Faith: Judgment (Orthodox Church in America)" }
     url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/judgment"
     kind: reference
@@ -116,8 +120,8 @@ sources:
 
 ## 降到死人那里 | He descended to the dead
 
-信经说，耶稣受死、埋葬以后，“降在阴间”。英文有的版本作 hell（地狱）。圣经里的“阴间”可以指死人所在的地方，和民间故事里的阴曹地府不同。对耶稣下到死人那里，教会有不同的讲法：<br>
-After Jesus died and was buried, the creed says, “He descended to the dead.” Some English versions say “hell.” In the Bible this can mean the place where the dead are, and it is different from the underworld of folk stories. Churches speak in different ways of his going to the dead:
+信经说，耶稣受死、埋葬以后，“降在阴间”。英文有的版本作 hell（地狱）。圣经里的“阴间”可以指死人所在的地方，和民间故事里的阴曹地府不同。教会有不同的讲法：<br>
+After Jesus died and was buried, the creed says, “He descended to the dead.” Some English versions say “hell.” The Bible's words Sheol and Hades can mean the place where the dead are, which is different from the underworld of folk stories. Churches explain this in different ways:
 
 - **天主教**：他下到死人那里，释放了在他以前去世的义人。<br>
   **Catholic**: He went to the dead and freed the righteous who had died before him.

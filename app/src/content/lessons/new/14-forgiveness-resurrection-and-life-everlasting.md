@@ -39,7 +39,7 @@ check:
       - { zh: "神守信，也按公义待人", en: "That God keeps his word and is righteous" }
       - { zh: "认罪以后心里平不平安", en: "Whether one feels at peace afterwards" }
     answer: 1
-    explain: { zh: "难受的感觉可能还会留一段时间，它不能说明神没有赦免。如果同样的罪疚感天天回来，停不下来，可以告诉牧者，也可以去看医生或心理咨询师。需要这样的帮助，不说明信心小。", en: "The bad feeling may stay for a while, and it does not show that God has not forgiven. If the same guilt comes back day after day and will not stop, you can tell a pastor, and you can also see a doctor or a counsellor. Needing such help does not mean that your faith is small." }
+    explain: { zh: "约翰说，神是信实的，所以他赦免认罪的人；约翰没有说要认多少次。难受的感觉可能还会留一段时间，它不能说明神没有赦免。如果同样的罪疚感天天回来，停不下来，可以告诉牧者，也可以去看医生或心理咨询师。需要这样的帮助，不说明信心小。", en: "John says that God forgives those who confess because he is faithful, and John does not say how many times to confess. The bad feeling may stay for a while, and it does not show that God has not forgiven. If the same guilt comes back day after day and will not stop, you can tell a pastor, and you can also see a doctor or a counsellor. Needing such help does not mean that your faith is small." }
   - q: { zh: "耶稣复活以后站在门徒中间，他们以为看见的是魂。耶稣请他们摸他，又在他们面前吃了一片烧鱼（路 24:37-43）。从这里可以看出什么？", en: "After he rose, Jesus stood among the disciples, and they thought they were seeing a spirit. He asked them to touch him, and he ate a piece of fish in front of them (Luke 24:37-43). What can we see from this?" }
     section: 3
     options:
