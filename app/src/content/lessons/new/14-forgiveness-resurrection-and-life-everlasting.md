@@ -3,14 +3,15 @@ title:
   zh: "我信罪得赦免，我信身体复活，我信永生"
   en: "I believe in the forgiveness of sins, the resurrection of the body, and the life everlasting"
 summary:
-  zh: "《使徒信经》的最后三句讲三样盼望：罪被赦免，身体复活，永远的生命。本课逐句解释，并说明各传统在“怎样认罪”上的不同做法。"
-  en: "The last three lines of the Apostles' Creed name three hopes: sins forgiven, the body raised, and life everlasting. This lesson explains each line and describes how the traditions differ on the practice of confession."
+  zh: "《使徒信经》的最后三句讲罪得赦免、身体复活和永生。这一课逐句解释，也看各教会怎样认罪，以及亲人去世时这些话有什么帮助。"
+  en: "The Apostles' Creed ends with the forgiveness of sins, the resurrection of the body and the life everlasting. This lesson explains each line, how churches confess sins, and how these words help when someone dies."
 unit: core
 order: 6
-minutes: 8
+minutes: 7
 status: published
 review: checked
 art: empty-tomb
+steps: true
 scripture:
   - ref: 约翰一书 1:9
     refEn: 1 John 1:9
@@ -28,30 +29,33 @@ scripture:
       zh: "认识你─独一的真神，并且认识你所差来的耶稣基督，这就是永生。"
       en: "This is eternal life, that they should know you, the only true God, and him whom you sent, Jesus Christ."
 reflect:
-  - { zh: "有没有一件事，你已经向神认过罪，心里却还放不下？约翰一书 1:9 对这件事说了什么？", en: "Is there something you have confessed to God but still cannot put down? What does 1 John 1:9 say about it?" }
-  - { zh: "“身体复活”和“灵魂上天堂”听起来有什么不同？这对你怎样看待自己的身体有什么影响？", en: "How does “the resurrection of the body” sound different from “the soul going to heaven”? How does it affect the way you see your own body?" }
+  - { zh: "有没有一件事，你已经向神认过罪，心里却还放不下？你可以把约翰一书 1:9 慢慢读一遍。", en: "Is there something you have confessed to God but still cannot put down? You can read 1 John 1:9 slowly." }
+  - { zh: "你有没有想念一位去世的人？你想对神说什么？", en: "Is there someone who has died and whom you miss? What would you like to say to God?" }
 check:
-  - q: { zh: "哥林多前书 15 章怎样描述复活的身体？", en: "How does 1 Corinthians 15 describe the resurrection body?" }
+  - q: { zh: "有人每天晚上都为几年前的同一件事认罪，因为心里还是难受，怕上一次不算数。照约翰一书 1:9，赦免靠的是什么？", en: "Every night someone confesses the same thing from years ago, because the bad feeling is still there and the last time may not have counted. Going by 1 John 1:9, what does forgiveness rest on?" }
+    section: 1
     options:
-      - { zh: "人死后只剩下灵魂，不再有身体", en: "After death only the soul remains, with no body" }
-      - { zh: "所种的是必朽坏的，复活的是不朽坏的", en: "It is sown perishable and raised imperishable" }
-      - { zh: "和现在的身体完全一样，还会再死", en: "It is exactly like the present body and will die again" }
+      - { zh: "认罪的次数够不够多", en: "Whether one has confessed often enough" }
+      - { zh: "神守信，也按公义待人", en: "That God keeps his word and is righteous" }
+      - { zh: "认罪以后心里平不平安", en: "Whether one feels at peace afterwards" }
     answer: 1
-    explain: { zh: "保罗用种子作比方：种下去的和长出来的有连续，也有改变。基督的复活是“初熟的果子”（林前 15:20），信他的人将来也要这样复活。", en: "Paul uses the picture of a seed: what is sown and what grows are connected, and yet changed. Christ's resurrection is “the first fruits” (1 Corinthians 15:20), and those who believe in him will be raised in the same way." }
-  - q: { zh: "约翰福音 17:3 怎样说明“永生”？", en: "How does John 17:3 explain “eternal life”?" }
+    explain: { zh: "难受的感觉可能还会留一段时间，它不能说明神没有赦免。如果同样的罪疚感天天回来，停不下来，可以告诉牧者，也可以去看医生或心理咨询师。需要这样的帮助，不说明信心小。", en: "The bad feeling may stay for a while, and it does not show that God has not forgiven. If the same guilt comes back day after day and will not stop, you can tell a pastor, and you can also see a doctor or a counsellor. Needing such help does not mean that your faith is small." }
+  - q: { zh: "耶稣复活以后站在门徒中间，他们以为看见的是魂。耶稣请他们摸他，又在他们面前吃了一片烧鱼（路 24:37-43）。从这里可以看出什么？", en: "After he rose, Jesus stood among the disciples, and they thought they were seeing a spirit. He asked them to touch him, and he ate a piece of fish in front of them (Luke 24:37-43). What can we see from this?" }
+    section: 3
     options:
-      - { zh: "永生就是认识独一的真神和他所差来的耶稣基督", en: "Eternal life is knowing the only true God and Jesus Christ whom he sent" }
-      - { zh: "永生只是现在这样的日子无限地延长下去", en: "Eternal life is only the present life stretched out without end" }
-      - { zh: "永生要等死后才开始，和现在的生活无关", en: "Eternal life begins only after death and has nothing to do with life now" }
+      - { zh: "复活的耶稣有身体", en: "The risen Jesus has a body" }
+      - { zh: "门徒那天做了一个梦", en: "The disciples had a dream that day" }
+      - { zh: "耶稣那时并没有死去", en: "Jesus had not really died" }
     answer: 0
-    explain: { zh: "永生讲的是和神的关系，这关系从信的时候就开始，死也不能把它中断。", en: "Eternal life is about a relationship with God. It begins when a person believes, and death cannot break it." }
-  - q: { zh: "这一课说，罪得赦免的根据是什么？", en: "According to this lesson, what is forgiveness based on?" }
+    explain: { zh: "保罗说，主要改变我们的身体，和他自己荣耀的身体相似（腓 3:21）。所以基督徒从耶稣身上去想自己将来的复活。那身体究竟是什么样子，圣经说得不多。", en: "Paul says that the Lord will change our body to be like his own glorious body (Philippians 3:21). So Christians look at Jesus when they think of their own resurrection. The Bible says little about what exactly that body will be like." }
+  - q: { zh: "丧礼上有人对家属说：“你们信耶稣，就不应该哭。”拉撒路去世的时候，耶稣知道他会复活，自己也哭了（约 11:23，35）。从这件事看，怎样对家属说比较合适？", en: "At a funeral someone tells the family, “You believe in Jesus, so you should not cry.” When Lazarus died, Jesus knew that he would rise, and he himself wept (John 11:23, 35). Going by this, what is a fitting thing to say to the family?" }
+    section: 4
     options:
-      - { zh: "基督在十字架上所做的事", en: "What Christ did on the cross" }
-      - { zh: "我们当天心里的感觉", en: "How we feel on a given day" }
-      - { zh: "我们行善积下的功劳", en: "The merit of our good works" }
-    answer: 0
-    explain: { zh: "这一课说，赦免的根据是基督在十字架上所做的事，所以它不取决于我们当天的感觉。诗篇说：“东离西有多远，他叫我们的过犯离我们也有多远”（诗 103:12）。", en: "The lesson says forgiveness rests on what Christ did on the cross, so it does not depend on how we feel on a given day. The psalm says that as far as the east is from the west, so far has he removed our transgressions from us (Psalm 103:12)." }
+      - { zh: "哭过今天就好了，明天要快乐起来", en: "Cry today, and then be glad again tomorrow" }
+      - { zh: "他去了更好的地方，没有什么可难过", en: "They are in a better place, so there is no reason to be sad" }
+      - { zh: "你们想哭就哭，我在这里陪着你们", en: "Cry if you need to. I am here with you" }
+    answer: 2
+    explain: { zh: "旁边的人看见耶稣哭，就说：“你看他爱这人是何等恳切”（约 11:36）。哀伤的时间有长有短。如果很久都吃不下、睡不着，或者不想活下去，请马上告诉身边的人，也找医生或当地的危机热线。", en: "When people saw Jesus weep, they said, “See how much affection he had for him!” (John 11:36). Grief can be short or long. If for a long time you cannot eat or sleep, or you do not want to go on living, please tell someone near you right away, and contact a doctor or a local crisis line." }
 further:
   - label: { zh: "使徒信经逐句读", en: "The Apostles’ Creed, Phrase by Phrase" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md
@@ -60,50 +64,74 @@ further:
     path: Bible_Timeline/Key_Passages_Bilingual.md
     why: { zh: "收录讲赦免、复活和永生的重要经文，方便查阅和背诵。", en: "Collects major passages on forgiveness, resurrection, and eternal life for reference and memorizing." }
 sources:
+  - label: { zh: "使徒信经中文（《普天颂赞》，1936 年，维基文库）", en: "The Apostles' Creed in Chinese (Hymns of Universal Praise, 1936, Chinese Wikisource)" }
+    url: "https://zh.wikisource.org/wiki/%E4%BD%BF%E5%BE%92%E4%BF%A1%E7%BB%8F"
+    kind: primary
+    supports: { zh: "课文引用的信经中文，属公有领域", en: "The Chinese words of the creed quoted in the lesson, in the public domain" }
+  - label: { zh: "1979 年公祷书晨祷第二式（现代语文）", en: "1979 Book of Common Prayer, Morning Prayer Rite Two (contemporary language)" }
+    url: "https://www.bcponline.org/DailyOffice/mp2.html"
+    kind: primary
+    supports: { zh: "课文引用的信经英文", en: "The English words of the creed quoted in the lesson" }
   - label: { zh: "《天主教教理》1455–1458：告明（梵蒂冈）", en: "Catechism of the Catholic Church 1455–1458: The confession of sins (Vatican)" }
     url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/vii_the_acts_of_the_penitent.html"
-  - label: { zh: "《奥斯堡信条》第 11 条：论认罪（Book of Concord）", en: "Augsburg Confession, Article XI: Of Confession (Book of Concord)" }
-    url: "https://bookofconcord.org/augsburg-confession/article-xi/"
+    kind: primary
+    supports: { zh: "信徒在省察以后，要把意识到的大罪向神父告明", en: "After examining themselves, the faithful confess to a priest the mortal sins they are conscious of" }
   - label: { zh: "《告解圣事》（美国东正教会）", en: "Penance (Orthodox Church in America)" }
     url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/penance"
     kind: reference
     supports: { zh: "在神父面前认罪、赦罪的祷文，以及只有神能赦罪", en: "Confession in the presence of a priest, the prayer of absolution, and that only God can forgive sins" }
+  - label: { zh: "《奥斯堡信条》第 11 条：论认罪（Book of Concord）", en: "Augsburg Confession, Article XI: Of Confession (Book of Concord)" }
+    url: "https://bookofconcord.org/augsburg-confession/article-xi/"
+    kind: primary
+    supports: { zh: "信义宗：保留个人的赦罪宣告；不必把每一样罪都列出来", en: "Lutheran: private absolution is retained; listing every sin is not necessary" }
+  - label: { zh: "《威斯敏斯特信条》：论悔改得生命，第 6 条（CCEL）", en: "Westminster Confession, Of Repentance Unto Life, section 6 (CCEL)" }
+    url: "https://ccel.org/ccel/anonymous/westminster3/westminster3.i.xvii.html"
+    kind: primary
+    supports: { zh: "改革宗：各人私下向神认罪；得罪了弟兄或教会，也要向对方认错", en: "Reformed: everyone confesses privately to God; whoever has wronged a brother or the church also admits it to them" }
 ---
 
-## 我信罪得赦免 | The forgiveness of sins
+## 罪得赦免 | The forgiveness of sins
 
-信经说：“我信罪得赦免。”这句话先承认人有罪，然后说罪可以被赦免。圣经的应许很清楚：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义”（约壹 1:9）。<br>
-The creed says, “I believe in the forgiveness of sins.” The line first admits that people sin, and then says that sin can be forgiven. The promise of Scripture is plain: “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:9).
+信经说：“我信罪得赦免。”约翰写道：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪”（约壹 1:9）。认罪，就是向神承认自己做错了什么。<br>
+The creed says, “I believe in the forgiveness of sins.” John writes, “If we confess our sins, he is faithful and righteous to forgive us the sins” (1 John 1:9). To confess is to admit to God what we did wrong.
 
-赦免的根据是基督在十字架上所做的事，所以它不取决于我们当天的感觉。《诗篇》这样形容神的赦免：“东离西有多远，他叫我们的过犯离我们也有多远”（诗 103:12）。<br>
-Forgiveness rests on what Christ did on the cross, so it does not depend on how we feel that day. The Psalms describe God's forgiveness like this: “As far as the east is from the west, so far has he removed our transgressions from us” (Psalm 103:12).
+约翰接着说，若有人犯罪，耶稣在父那里替我们说话，他为我们的罪献上了自己（约壹 2:1-2）。所以信主以后又犯了罪，仍然可以回到神面前。<br>
+John goes on to say that if anyone sins, Jesus speaks for us with the Father, and that he gave himself for our sins (1 John 2:1-2). So if you sin again after you have believed, you can still come back to God.
 
-## 怎样认罪：各传统的做法 | How to confess: what the traditions do
+## 各教会怎样认罪 | How churches confess sins
 
-各传统都相信赦免来自神，也都相信人需要认罪。具体怎样认罪，做法不同。<br>
-Every tradition believes that forgiveness comes from God and that people need to confess their sins. They differ in how confession is practised.
+各教会都相信赦免来自神。认罪的做法不同：<br>
+These churches all believe that forgiveness comes from God. They confess in different ways:
 
-- **天主教**：有“和好圣事”，也叫告解。《天主教教理》说，信徒在认真省察以后，要把所意识到的大罪向神父告明。经文根据之一是耶稣对门徒说的话：“你们赦免谁的罪，谁的罪就赦免了”（约 20:23）。<br>
-  **Catholic**: There is a sacrament of reconciliation, also called confession. The Catechism of the Catholic Church says that after careful self-examination the faithful must confess to a priest the mortal sins they are aware of. One text behind this is Jesus' word to the disciples: “If you forgive anyone’s sins, they have been forgiven them” (John 20:23).
-- **东正教**：同样有认罪的圣事。信徒在神父面前认罪，神父念赦罪的祷文。东正教教导说，只有神能赦罪，他在教会里借着基督赦免悔改的人。<br>
-  **Orthodox**: The Orthodox also have a sacrament of confession. A person confesses in the presence of a priest, and the priest says the prayer of absolution. The Orthodox teach that only God can forgive sins, and that in the Church he forgives through Christ those who repent.
-- **信义宗**：《奥斯堡信条》第 11 条说，教会应当保留个人的赦罪宣告，但认罪的时候不必把每一样罪都列出来。<br>
-  **Lutheran**: Article XI of the Augsburg Confession says that private absolution ought to be retained in the churches, although listing every sin in confession is not necessary.
-- **其他新教教会**：大多教导信徒直接向神认罪。很多教会在主日崇拜里有一段全会众一起认罪的祷告。得罪了人，要向那个人认错。圣经也说：“你们要彼此认罪，互相代求”（雅 5:16）。<br>
-  **Other Protestant churches**: Most teach believers to confess directly to God. Many churches include a prayer of confession said by the whole congregation in Sunday worship. When you have wronged someone, you admit it to that person. Scripture also says, “Confess your offenses to one another, and pray for one another” (James 5:16).
+- **天主教**：信徒先省察自己，再把意识到的大罪向神父告明，这叫和好圣事。<br>
+  **Catholic**: Believers examine themselves and then confess to a priest the grave sins they are aware of. This is called the sacrament of reconciliation.
+- **东正教**：信徒在神父面前向神认罪，神父念赦罪的祷文。<br>
+  **Orthodox**: Believers confess to God in the presence of a priest, who says a prayer of forgiveness.
+- **信义宗**：保留个人认罪和赦罪的宣告，不要求把每一样罪都说出来。<br>
+  **Lutheran**: Private confession with the word of forgiveness is kept, and nobody is required to list every sin.
+- **改革宗**：信徒私下向神认罪。得罪了人，也向那个人认错。<br>
+  **Reformed**: Believers confess to God in private. If they have wronged someone, they also admit it to that person.
 
-## 我信身体复活 | The resurrection of the body
+## 身体复活 | The resurrection of the body
 
-很多人以为基督徒的盼望是“灵魂离开身体，去天堂”。信经说的比这更具体：“我信身体复活。”神造了身体，也要救赎身体。<br>
-Many people assume the Christian hope is that the soul leaves the body and goes to heaven. The creed says something more concrete: “I believe in the resurrection of the body.” God made the body, and he will redeem the body.
+有人以为，基督徒盼望的是灵魂离开身体，去天堂。信经说的是：“我信身体复活。”身体是神造的，神也要使它复活。<br>
+Some think that Christians hope for the soul to leave the body and go to heaven. The creed says, “I believe in the resurrection of the body.” God made the body, and he will raise it.
 
-保罗说，基督已经从死里复活，“成为睡了之人初熟的果子”（林前 15:20）。初熟的果子表明后面还有收成。他又用种子作比方：“所种的是必朽坏的，复活的是不朽坏的”（林前 15:42）。复活的身体和现在的身体有连续，也有改变，就像麦粒和麦穗。<br>
-Paul says that Christ has been raised from the dead and “became the first fruits of those who are asleep” (1 Corinthians 15:20). First fruits mean that a harvest follows. He also uses the picture of a seed: “The body is sown perishable; it is raised imperishable” (1 Corinthians 15:42). The resurrection body is connected with the present body and also changed, like a grain of wheat and the ear that grows from it.
+保罗用种子来打比方。种下去的是一粒麦子，长出来的样子大不相同（林前 15:37）。他说：“所种的是软弱的，复活的是强壮的”（林前 15:43）。对生病、残疾或年老的人，这是一个实在的盼望。<br>
+Paul uses the picture of a seed. What is sown is a grain of wheat, and what comes up looks very different (1 Corinthians 15:37). He says, “It is sown in weakness; it is raised in power” (1 Corinthians 15:43). This is a solid hope for people who are ill, disabled or old.
 
-## 我信永生 | The life everlasting
+## 有人去世的时候 | When someone dies
 
-耶稣在祷告中说：“认识你独一的真神，并且认识你所差来的耶稣基督，这就是永生”（约 17:3）。按这句话，永生首先讲的是和神的关系，这关系从信的时候就开始了。<br>
-Jesus says in prayer, “This is eternal life, that they should know you, the only true God, and him whom you sent, Jesus Christ” (John 17:3). By this definition eternal life is first of all a relationship with God, and it begins when a person believes.
+保罗没有叫信徒不要哀伤。他希望他们哀伤的时候有指望，因为神必将在耶稣里睡了的人与耶稣一同带来（帖前 4:13-14）。他也说，离开身体，就是与主同住（林后 5:8）。<br>
+Paul does not tell believers not to grieve. He wants them to have hope in their grief, because God will bring with Jesus those who have fallen asleep in him (1 Thessalonians 4:13-14). He also speaks of being absent from the body and at home with the Lord (2 Corinthians 5:8).
 
-它也指向将来。圣经最后描写新天新地：“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛”（启 21:4）。信经用“阿们”结束，意思是“确实如此”。<br>
-It also points to the future. The Bible ends with a picture of the new heaven and new earth: “He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more” (Revelation 21:4). The creed ends with “Amen,” which means “so it is.”
+如果去世的亲人没有信主，你心里也许特别痛。我们不知道他最后的时刻和神之间发生了什么，也不必替神下判断。亚伯拉罕曾问：“审判全地的主岂不行公义吗？”（创 18:25）你可以把所爱的人交给这位审判者，也把自己的痛告诉他。<br>
+If the one who died did not believe, your pain may be especially great. We do not know what passed between that person and God at the end, and we need not judge in God's place. Abraham once asked, “Shouldn’t the Judge of all the earth do right?” (Genesis 18:25). You can entrust the one you love to this Judge, and also tell him about your pain.
+
+## 永生 | The life everlasting
+
+耶稣祷告说：“认识你─独一的真神，并且认识你所差来的耶稣基督，这就是永生”（约 17:3）。他也说，信的人“就有永生”（约 5:24）。永生现在就开始了，死也不能使它停止。<br>
+Jesus says in prayer, “This is eternal life, that they should know you, the only true God, and him whom you sent, Jesus Christ” (John 17:3). He also says that whoever believes “has eternal life” (John 5:24). Eternal life begins now, and death does not end it.
+
+圣经最后几章写到将来：神与人同住，“神要擦去他们一切的眼泪；不再有死亡”（启 21:4）。信经用“阿们”结束，意思是“确实是这样”。念的时候声音小，也可以说阿们。<br>
+The last chapters of the Bible speak of what is to come. God lives with his people, and “He will wipe away every tear from their eyes. Death will be no more” (Revelation 21:4). The creed ends with “Amen,” which means “it is so.” You can say Amen even with a quiet voice.

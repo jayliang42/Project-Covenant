@@ -6225,6 +6225,10 @@
    "He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.",
    "他必像牧人牧养自己的羊群，用膀臂聚集羊羔抱在怀中，慢慢引导那乳养小羊的。"
   ],
+  "Isaiah 40:18": [
+   "To whom then will you liken God? Or what likeness will you compare to him?",
+   "你们究竟将谁比神，用什么形像与神比较呢？"
+  ],
   "Isaiah 40:26": [
    "Lift up your eyes on high, and see who has created these, who brings out their army by number. He calls them all by name. by the greatness of his might, and because he is strong in power, not one is lacking.",
    "你们向上举目，看谁创造这万象，按数目领出，他一一称其名；因他的权能，又因他的大能大力，连一个都不缺。"
@@ -9845,6 +9849,10 @@
    "When they had sung a hymn, they went out to the Mount of Olives.",
    "他们唱了诗，就出来，往橄榄山去。"
   ],
+  "Mark 14:33": [
+   "He took with him Peter, James, and John, and began to be greatly troubled and distressed.",
+   "于是带着彼得、雅各、约翰同去，就惊恐起来，极其难过，"
+  ],
   "Mark 14:36": [
    "He said, “Abba, Father, all things are possible to you. Please remove this cup from me. However, not what I desire, but what you desire.”",
    "他说：「阿爸！父啊！在你凡事都能；求你将这杯撤去。然而，不要从我的意思，只要从你的意思。」"
@@ -11357,10 +11365,6 @@
    "But Jesus answered them, “My Father is still working, so I am working, too.”",
    "耶稣就对他们说：「我父做事直到如今，我也做事。」"
   ],
-  "John 5:22": [
-   "For the Father judges no one, but he has given all judgment to the Son,",
-   "父不审判什么人，乃将审判的事全交与子，"
-  ],
   "John 5:24": [
    "“Most certainly I tell you, he who hears my word and believes him who sent me has eternal life, and doesn’t come into judgment, but has passed out of death into life.",
    "我实实在在地告诉你们，那听我话、又信差我来者的，就有永生；不至于定罪，是已经出死入生了。"
@@ -11809,10 +11813,6 @@
    "In my Father’s house are many homes. If it weren’t so, I would have told you. I am going to prepare a place for you.",
    "在我父的家里有许多住处；若是没有，我就早已告诉你们了。我去原是为你们预备地方去。"
   ],
-  "John 14:3": [
-   "If I go and prepare a place for you, I will come again, and will receive you to myself; that where I am, you may be there also.",
-   "我若去为你们预备了地方，就必再来接你们到我那里去，我在哪里，叫你们也在那里。"
-  ],
   "John 14:6": [
    "Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.",
    "耶稣说：「我就是道路、真理、生命；若不借着我，没有人能到父那里去。"
@@ -11832,6 +11832,10 @@
   "John 14:17": [
    "the Spirit of truth, whom the world can’t receive; for it doesn’t see him and doesn’t know him. You know him, for he lives with you, and will be in you.",
    "就是真理的圣灵，乃世人不能接受的；因为不见他，也不认识他。你们却认识他，因他常与你们同在，也要在你们里面。"
+  ],
+  "John 14:18": [
+   "I will not leave you orphans. I will come to you.",
+   "我不撇下你们为孤儿，我必到你们这里来。"
   ],
   "John 14:26": [
    "But the Counselor, the Holy Spirit, whom the Father will send in my name, will teach you all things, and will remind you of all that I said to you.",
@@ -12192,6 +12196,10 @@
   "Acts 1:4": [
    "Being assembled together with them, he commanded them, “Don’t depart from Jerusalem, but wait for the promise of the Father, which you heard from me.",
    "耶稣和他们聚集的时候，嘱咐他们说：「不要离开耶路撒冷，要等候父所应许的，就是你们听见我说过的。"
+  ],
+  "Acts 1:7": [
+   "He said to them, “It isn’t for you to know times or seasons which the Father has set within his own authority.",
+   "耶稣对他们说：「父凭着自己的权柄所定的时候、日期，不是你们可以知道的。"
   ],
   "Acts 1:8": [
    "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”",
@@ -14369,6 +14377,10 @@
    "Then he appeared to James, then to all the apostles,",
    "以后显给雅各看，再显给众使徒看，"
   ],
+  "I Corinthians 15:8": [
+   "and last of all, as to the child born at the wrong time, he appeared to me also.",
+   "末了也显给我看；我如同未到产期而生的人一般。"
+  ],
   "I Corinthians 15:9": [
    "For I am the least of the apostles, who is not worthy to be called an apostle, because I persecuted the assembly of God.",
    "我原是使徒中最小的，不配称为使徒，因为我从前逼迫神的教会。"
@@ -14644,6 +14656,10 @@
   "II Corinthians 5:17": [
    "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
    "若有人在基督里，他就是新造的人，旧事已过，都变成新的了。"
+  ],
+  "II Corinthians 5:18": [
+   "But all things are of God, who reconciled us to himself through Jesus Christ, and gave to us the ministry of reconciliation;",
+   "一切都是出于神；他借着基督使我们与他和好，又将劝人与他和好的职分赐给我们。"
   ],
   "II Corinthians 5:19": [
    "namely, that God was in Christ reconciling the world to himself, not reckoning to them their trespasses, and having committed to us the word of reconciliation.",
@@ -16324,10 +16340,6 @@
   "II Timothy 3:17": [
    "that each person who belongs to God may be complete, thoroughly equipped for every good work.",
    "叫属神的人得以完全，预备行各样的善事。"
-  ],
-  "II Timothy 4:1": [
-   "I command you therefore before God and the Lord Jesus Christ, who will judge the living and the dead at his appearing and his Kingdom:",
-   "我在神面前，并在将来审判活人死人的基督耶稣面前，凭着他的显现和他的国度嘱咐你："
   ],
   "II Timothy 4:2": [
    "preach the word; be urgent in season and out of season; reprove, rebuke, and exhort with all patience and teaching.",

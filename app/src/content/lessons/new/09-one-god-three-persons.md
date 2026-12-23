@@ -3,14 +3,15 @@ title:
   zh: "一位神，三个位格：怎样理解三位一体"
   en: "One God in three persons: understanding the Trinity"
 summary:
-  zh: "“三位一体”这个词不在圣经里，它总结的是圣经对神的描述。本课看这个教义说了什么，常见的几种误解，以及它和信徒生活的关系。"
-  en: "The word “Trinity” is not in the Bible. It sums up how the Bible describes God. This lesson looks at what the doctrine says, some common misunderstandings, and how it bears on a believer's life."
+  zh: "圣经说神只有一位，也这样讲父、子、圣灵。这一课看圣经怎样说，教会的会议用什么话来说，以及为什么打比方总是不够。"
+  en: "The Bible says that God is one, and it speaks of the Father, the Son and the Holy Spirit. This lesson looks at what it says, what words the church councils used, and why comparisons always fall short."
 unit: core
 order: 7
 minutes: 7
 status: published
 review: checked
 art: triune-light
+steps: true
 scripture:
   - ref: 申命记 6:4
     refEn: Deuteronomy 6:4
@@ -28,30 +29,33 @@ scripture:
       zh: "愿主耶稣基督的恩惠、神的慈爱、圣灵的感动常与你们众人同在！"
       en: "The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all. Amen."
 reflect:
-  - { zh: "耶稣说父在创立世界以前就爱他（约 17:24）。神在创造任何东西以前就有爱，这对你认识“神就是爱”有什么帮助？", en: "Jesus said the Father loved him before the foundation of the world (John 17:24). God had love before he made anything. How does that help you understand “God is love”?" }
-  - { zh: "你祷告时通常向谁说话？父、子、圣灵在你的祷告里各有什么位置？", en: "When you pray, whom do you usually address? What place do the Father, the Son, and the Spirit have in your prayers?" }
+  - { zh: "你祷告时通常向谁说话？今天可以把哥林多后书 13:14 当作祷告，慢慢念一遍。", en: "When you pray, whom do you usually speak to? Today you could say 2 Corinthians 13:14 slowly as a prayer." }
+  - { zh: "关于父、子、圣灵，你现在最想问的是什么？可以把问题写下来，问一位信得过的基督徒。", en: "What would you most like to ask about the Father, the Son and the Spirit? You can write the question down and ask a Christian you trust." }
 check:
-  - q: { zh: "耶稣受洗的时候，圣经怎样描写父、子、圣灵？", en: "At Jesus' baptism, how does the Bible describe the Father, the Son, and the Spirit?" }
+  - q: { zh: "亚拿尼亚说谎以后，彼得先说他欺哄了圣灵，接着又说：“你不是欺哄人，是欺哄神了”（徒 5:3-4）。两句话合起来看，彼得怎样看圣灵？", en: "After Ananias lied, Peter first says that he lied to the Holy Spirit, and then, “You haven’t lied to men, but to God” (Acts 5:3-4). Taking both sentences together, how does Peter see the Holy Spirit?" }
+    section: 2
     options:
-      - { zh: "只有耶稣一个人在场，父和圣灵都没有出现", en: "Only Jesus is present; neither the Father nor the Spirit appears" }
-      - { zh: "子在水中受洗，圣灵像鸽子降下，父从天上说话", en: "The Son is baptized, the Spirit descends like a dove, and the Father speaks from heaven" }
-      - { zh: "三者轮流出现，先是父，再是子，最后是圣灵", en: "They appear one after another: first the Father, then the Son, then the Spirit" }
+      - { zh: "圣灵是神差来的一位天使", en: "The Spirit is an angel sent by God" }
+      - { zh: "向圣灵说谎，就是向神说谎", en: "To lie to the Spirit is to lie to God" }
+      - { zh: "圣灵是彼得自己的一种感觉", en: "The Spirit is a feeling that Peter has" }
     answer: 1
-    explain: { zh: "《马太福音》3:16-17 里三位同时出现。这一点和“一位神轮流换三个身份”的说法对不上。", en: "In Matthew 3:16–17 all three appear at the same time. This does not fit the idea of one God switching between three roles." }
-  - q: { zh: "下面哪一种说法符合三位一体的教义？", en: "Which statement fits the doctrine of the Trinity?" }
+    explain: { zh: "圣经没有用一句话解释三位一体。教会把许多这样的经文放在一起读，然后说，圣灵是神，和父、子有分别。", en: "The Bible does not explain the Trinity in one sentence. The church read many passages like this one side by side, and then said that the Spirit is God, and is distinct from the Father and the Son." }
+  - q: { zh: "朋友读到耶稣的话“父是比我大的”（约 14:28），就问：“那么子就不是神了？”相信尼西亚会议所说的基督徒，常常怎样解释这句话？", en: "A friend reads the words of Jesus, “the Father is greater than I” (John 14:28), and asks, “Then the Son is not God?” How do Christians who hold to what Nicaea said often explain this verse?" }
+    section: 3
     options:
-      - { zh: "父是神，子和圣灵是父所造的", en: "The Father is God; Son and Spirit are created" }
-      - { zh: "只有一位神，父、子、圣灵又彼此有别", en: "One God; Father, Son and Spirit distinct" }
-      - { zh: "有三位神，他们一直合作得很好", en: "Three gods who cooperate well" }
-    answer: 1
-    explain: { zh: "说有三位神，这是三神论。说子是父所造的，这是阿里乌（又译亚流）的看法，4 世纪的尼西亚会议否定了它。正统信仰坚持神只有一位，又承认父、子、圣灵三个位格。", en: "To say there are three gods is tritheism. To say the Son was created by the Father is the view of Arius, which the Council of Nicaea rejected in the 4th century. Historic Christian faith holds that God is one and confesses three persons: Father, Son, and Spirit." }
-  - q: { zh: "用“水、冰和水蒸气”比喻三位一体，这一课提醒有什么问题？", en: "What problem does this lesson point out with comparing the Trinity to water, ice and steam?" }
+      - { zh: "这句话是后人加进去的，不必理会", en: "Someone added this sentence later, so leave it aside" }
+      - { zh: "子是父最先造出来的，所以比父小", en: "The Father made the Son first of all, so the Son is less" }
+      - { zh: "子成了人，照他的人性说，父比他大", en: "The Son became man, and as man he is less than the Father" }
+    answer: 2
+    explain: { zh: "《亚他那修信经》说，子照神性和父同等，照人性低于父。“父最先造了子”是阿里乌的主张，尼西亚会议没有接受。今天仍有人这样看，也有人不同意会议的结论。", en: "The Athanasian Creed says that the Son is equal to the Father in his divine nature and less than the Father in his human nature. That the Father made the Son first was the view of Arius, and the council did not accept it. Some people today still hold it, and some disagree with what the council decided." }
+  - q: { zh: "有人说：“神像水，有时是冰，有时是水，有时是汽。”拿耶稣受洗的经过（太 3:16-17）来比，这个比方在哪里说不通？", en: "Someone says, “God is like water: sometimes ice, sometimes liquid, sometimes steam.” Compare this with the baptism of Jesus (Matthew 3:16-17). Where does the picture break down?" }
+    section: 4
     options:
-      - { zh: "容易把人带到形态论那里去", en: "It can lead people toward modalism" }
-      - { zh: "比喻很准确，没有任何局限", en: "It is exact and has no limits" }
-      - { zh: "会叫人以为有三位神", en: "It makes people think there are three gods" }
+      - { zh: "父、子、圣灵在那里同时出现，父还论到子说话", en: "Father, Son and Spirit are there at once, and the Father speaks of the Son" }
+      - { zh: "约旦河的水不会结冰，所以那里只有一种样子", en: "The Jordan does not freeze, so there it has only one form" }
+      - { zh: "耶稣受洗的时候，父和圣灵都还没有出现", en: "When Jesus was baptized, the Father and the Spirit had not yet appeared" }
     answer: 0
-    explain: { zh: "这一课说，人常用比喻来讲三位一体，例如水、冰和水蒸气。这些比喻都有局限，有的还会把人带到形态论那里去：以为一位神有时以父的身份出现，有时以子或圣灵的身份出现。", en: "The lesson says people often use analogies such as water, ice and steam for the Trinity. All analogies have limits, and some lead toward modalism: the idea that one God appears sometimes as Father and sometimes as Son or Spirit." }
+    explain: { zh: "同一杯水先后变成三种样子，冰不会对汽说：“我喜悦你。”古时也有人教导，父、子、圣灵只是一位神的三个样子，教会没有接受。你如果用过这个比方，不用自责，很多人都用过。", en: "The same water takes three forms one after another, and ice does not say to steam, “I am pleased with you.” In ancient times some also taught that Father, Son and Spirit are three forms of one God, and the church did not accept it. If you have used this picture, do not blame yourself. Many people have." }
 further:
   - label: { zh: "父、子与圣灵（双语讲道研读笔记）", en: "The Father, Son, and Spirit (Bilingual Study)" }
     path: Bilingual_Notes/2026-01-21_Wednesday_The_Father_Son_and_Spirit.md
@@ -60,60 +64,64 @@ further:
     path: Bilingual_Notes/2026-01-21_to_02-25_Delighting_in_the_Trinity_Discipleship_Guide.md
     why: { zh: "一套分几周读完的三一神学习材料，适合小组使用。", en: "A study guide on the Trinity spread over several weeks, suitable for small groups." }
 sources:
-  - label: { zh: "尼西亚信经原文（希腊文、拉丁文，沙夫《基督教信经》，CCEL）", en: "Nicene Creed of 325 in Greek and Latin (Schaff, Creeds of Christendom, CCEL)" }
-    url: "https://ccel.org/ccel/schaff/creeds2.iv.i.ii.iii.html"
+  - label: { zh: "尼西亚会议的信经，325 年（New Advent 英译）", en: "The creed of the Council of Nicaea, 325 (New Advent translation)" }
+    url: "https://www.newadvent.org/fathers/3801.htm"
     kind: primary
-    supports: { zh: "主后 325 年的信经说子和父“同质”（homoousios）", en: "The creed of 325 says the Son is of one substance (homoousios) with the Father" }
-  - label: { zh: "从属论（《新天主教百科全书》，Encyclopedia.com）", en: "Subordinationism (New Catholic Encyclopedia, Encyclopedia.com)" }
-    url: "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/subordinationism"
-    kind: reference
-    supports: { zh: "从属论泛指认为子和圣灵低于父的看法，阿里乌派是其中典型的一种", en: "Subordinationism is the general name for the view that the Son and the Spirit are lower than the Father; Arianism is one of its classic forms" }
+    supports: { zh: "子是“出于真神的真神”，受生而不是被造，与父同质；会议不接受“曾有一个时候没有子”的说法", en: "The Son is “very God of very God, begotten, not made,” of one substance with the Father; the council rejected the saying that there was a time when he was not" }
+  - label: { zh: "381 年君士坦丁堡会议的信经（New Advent 英译）", en: "Creed of the Council of Constantinople, 381 (New Advent translation)" }
+    url: "https://www.newadvent.org/fathers/3808.htm"
+    kind: primary
+    supports: { zh: "圣灵与父、子同受敬拜，同得荣耀", en: "The Spirit is worshipped and glorified together with the Father and the Son" }
+  - label: { zh: "亚他那修信经（沙夫《基督教信经》，CCEL）", en: "The Athanasian Creed (Schaff, Creeds of Christendom, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/creeds2.iv.i.iv.html"
+    kind: primary
+    supports: { zh: "父是神，子是神，圣灵是神，却只有一位神；子照神性与父同等，照人性低于父", en: "The Father is God, the Son is God, the Holy Spirit is God, and yet there is one God; the Son is equal to the Father as to his Godhead and inferior as to his manhood" }
+  - label: { zh: "拿先斯的贵格利：第 31 篇讲道，第 31 至 33 节（New Advent 英译）", en: "Gregory of Nazianzus, Oration 31, sections 31–33 (New Advent translation)" }
+    url: "https://www.newadvent.org/fathers/310231.htm"
+    kind: primary
+    supports: { zh: "他试过泉源和河流、太阳和光线的比方，找不到合适的，最后放下这些图画", en: "He tried the pictures of spring and river, sun and ray, found none that fits, and in the end let the images go" }
   - label: { zh: "三位一体教义的历史（《斯坦福哲学百科》）", en: "History of Trinitarian Doctrines (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/trinity/trinity-history.html"
     kind: reference
-    supports: { zh: "早期作者里从属论的不同说法，以及 325 年的尼西亚会议", en: "Different forms of subordinationism among early writers, and the Council of Nicaea in 325" }
-  - label: { zh: "三位一体（维基百科）", en: "Trinity (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Trinity"
-  - label: { zh: "尼西亚信经（维基百科）", en: "Nicene Creed (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Nicene_Creed"
+    supports: { zh: "阿里乌的争论、325 年和 381 年的会议，以及只讲三个样子的看法", en: "The controversy over Arius, the councils of 325 and 381, and the view that speaks of three modes only" }
 ---
 
-## 圣经说了两件事 | Two things the Bible says
+## 神只有一位 | There is one God
 
-圣经清楚地说，神只有一位。以色列人每天背诵：“以色列啊，你要听！耶和华我们神是独一的主”（申 6:4）。<br>
-The Bible says clearly that there is only one God. Israel recited every day, “Hear, Israel: Yahweh is our God. Yahweh is one” (Deuteronomy 6:4).
+摩西对以色列人说：“以色列啊，你要听！耶和华─我们神是独一的主”（申 6:4）。有人问耶稣，哪一条诫命是第一要紧的，他就先引用这句话（可 12:29）。<br>
+Moses says to Israel, “Hear, Israel: Yahweh is our God. Yahweh is one” (Deuteronomy 6:4). When Jesus is asked which commandment comes first, he begins with these words (Mark 12:29).
 
-圣经也说，父是神，子是神，圣灵也是神。约翰说：“太初有道，道与神同在，道就是神”（约 1:1）。彼得对欺哄圣灵的亚拿尼亚说，他“不是欺哄人，是欺哄神了”（徒 5:3-4）。<br>
-The Bible also says the Father is God, the Son is God, and the Spirit is God. John writes, “In the beginning was the Word, and the Word was with God, and the Word was God” (John 1:1). Peter told Ananias, who had lied to the Holy Spirit, “You haven’t lied to men, but to God” (Acts 5:3–4).
+基督徒也这样相信。如果家人问你：“你们是不是拜三个神？”你可以回答：“我们敬拜一位神。”<br>
+Christians believe this too. If your family asks, “Do you worship three gods?” you can answer, “We worship one God.”
 
-而且父、子、圣灵彼此有别。耶稣受洗的时候，子在水里，圣灵像鸽子降下，父从天上说：“这是我的爱子，我所喜悦的”（太 3:17）。耶稣向父祷告，也应许父要差圣灵来。<br>
-And the Father, the Son, and the Spirit are distinct from one another. At Jesus' baptism, the Son is in the water, the Spirit descends like a dove, and the Father says from heaven, “This is my beloved Son, with whom I am well pleased” (Matthew 3:17). Jesus prays to the Father and promises that the Father will send the Spirit.
+## 圣经怎样讲父、子、圣灵 | How the Bible speaks of Father, Son and Spirit
 
-## “三位一体”这个说法 | The word “Trinity”
+约翰这样讲神的儿子：“道与神同在，道就是神”（约 1:1）。道和父有分别，道也是神。耶稣叫门徒施洗，奉的是父、子、圣灵的名（太 28:19），把圣灵和父、子放在一起。<br>
+John says of the Son of God, “the Word was with God, and the Word was God” (John 1:1). The Word is distinct from the Father, and the Word is God. Jesus tells his disciples to baptize in the name of the Father and of the Son and of the Holy Spirit (Matthew 28:19), and so names the Spirit together with the Father and the Son.
 
-“三位一体”这个词在圣经里找不到。早期教会为了把圣经的这些话放在一起说清楚，才用了这个词。现存记录里最早用这个词的，是 2 世纪末安提阿的提阿非罗；稍后北非的德尔图良明确地用它来讲父、子、圣灵。<br>
-The word “Trinity” does not appear in the Bible. The early church used it to put these biblical statements together clearly. The earliest recorded use of the word is by Theophilus of Antioch in the late 2nd century; a little later Tertullian in North Africa explicitly used it of the Father, the Son, and the Spirit.
+父、子、圣灵彼此有分别，也彼此相爱。耶稣受洗上来的时候，圣灵降在他身上，天上有声音说：“这是我的爱子，我所喜悦的”（太 3:17）。耶稣也说过“我与父原为一”（约 10:30）和“父是比我大的”（约 14:28）。教会要把这些话都听进去。<br>
+Father, Son and Spirit are distinct, and there is love between them. When Jesus came up from his baptism, the Spirit came down on him, and a voice from heaven said, “This is my beloved Son, with whom I am well pleased” (Matthew 3:17). Jesus also said both “I and the Father are one” (John 10:30) and “the Father is greater than I” (John 14:28). The church wanted to listen to all these words.
 
-主后 325 年的尼西亚会议在信经里说，子和父“同质”（homoousios）。381 年的君士坦丁堡会议又加上，圣灵“与父、子同受敬拜，同享尊荣”。到 4 世纪末，“一位神，三个位格”的说法大体定了下来：父、子、圣灵同等，同是永恒的。<br>
-The Council of Nicaea in AD 325 said in its creed that the Son is “of one substance” (homoousios) with the Father. The Council of Constantinople in AD 381 added that the Holy Spirit “is worshipped and glorified together with the Father and the Son.” By the end of the 4th century the formula “one God in three persons” had largely taken shape: Father, Son, and Spirit are equal and equally eternal.
+## 教会的会议怎样说 | What the church councils said
 
-## 三种常见的误解 | Three common misunderstandings
+圣经里没有“三位一体”这个词。四世纪时，阿里乌教导说，曾有一个时候没有子。325 年，主教们在尼西亚开会，不接受这个说法。他们写道，子是“出于真神的真神”，与父“同质”，意思是父是怎样的神，子也是怎样的神。<br>
+The word “Trinity” is not in the Bible. In the fourth century Arius taught that there was a time when the Son did not exist. In 325 bishops met at Nicaea and did not accept this. They wrote that the Son is “very God of very God” and “of one substance” with the Father. This means that the Son is God just as the Father is God.
 
-- **三神论**：以为有三位神。这违背了“神只有一位”。<br>
-  **Tritheism**: The idea that there are three gods. This contradicts the truth that God is one.
-- **形态论**：以为只有一位神，有时以父的身份出现，有时以子或圣灵的身份出现，就像一个人换三副面具。这和耶稣受洗时三位同时出现、耶稣向父祷告的记载对不上。<br>
-  **Modalism**: The idea that there is one God who sometimes appears as the Father and sometimes as the Son or the Spirit, like one person wearing three masks. This does not fit the baptism of Jesus, where all three appear together, or Jesus praying to the Father.
-- **从属论**：以为子和圣灵比父低，不和父同等。这一类看法有好几种，4 世纪阿里乌（Arius，又译亚流）的主张是其中典型的一种：子是父所造的，不和父同样永恒。尼西亚会议否定了这个看法；后来也有人否认圣灵是神，381 年的君士坦丁堡会议回应了这个问题。<br>
-  **Subordinationism**: The idea that the Son and the Spirit are lower than the Father and not equal to him. It has taken several forms. One classic form is the teaching of Arius in the 4th century: the Son was made by the Father and is not eternal as the Father is. The Council of Nicaea rejected this; later some denied that the Spirit is God, and the Council of Constantinople in 381 answered that question.
+381 年的会议又说，圣灵与父、子同受敬拜，同得荣耀。后来教会用“一位神，三个位格”来概括。“位格”是说父、子、圣灵彼此有别，不是三位分开的神。<br>
+The council of 381 added that the Spirit is worshipped and glorified together with the Father and the Son. The church sums this up as “one God in three persons.” “Person” here says that Father, Son and Spirit are distinct. It does not mean three separate gods.
 
-人常用比喻来讲三位一体，例如水、冰和水蒸气。这些比喻都有局限，有的还会把人带到形态论那里去。三位一体是神启示给人的，人可以认识，却没有办法完全想透。<br>
-People often use analogies for the Trinity, such as water, ice, and steam. All of them fall short, and some lead toward modalism. The Trinity is something God has revealed. We can know it, but we cannot fully comprehend it.
+## 为什么打比方总是不够 | Why comparisons fall short
 
-## 这和信徒有什么关系 | Why it matters to believers
+四世纪的贵格利一直在找合适的比方。他想到泉源和河流，可是泉和河是同一股水，只是样子不同。他又想到太阳和光线，可是光线只是太阳发出来的，它自己不是太阳。<br>
+Gregory, in the fourth century, kept looking for a good comparison. He thought of a spring and a river. But spring and river are the same water in different forms. He thought of the sun and its rays. But a ray only comes from the sun, and is not itself a sun.
 
-- **神本来就是爱**：耶稣说，父在“创立世界以前”就爱他（约 17:24）。在创造任何东西以前，父、子、圣灵之间已经有爱。所以约翰可以说“神就是爱”（约壹 4:8）。<br>
-  **God is love in himself**: Jesus said the Father loved him “before the foundation of the world” (John 17:24). Before anything was made, there was love among the Father, the Son, and the Spirit. That is why John can say “God is love” (1 John 4:8).
-- **救恩是三位一起做的**：父差子来，子为我们死而复活，圣灵把这一切带进我们心里。保罗说：“神就差他儿子的灵进入你们的心，呼叫：‘阿爸！父！’”（加 4:6）。<br>
-  **Salvation is the work of all three**: The Father sends the Son, the Son dies and rises for us, and the Spirit brings it all into our hearts. Paul writes, “God sent out the Spirit of his Son into your hearts, crying, ‘Abba, Father!’” (Galatians 4:6).
-- **祷告**：基督徒通常靠着圣灵，奉子的名，向父祷告。教会的祝福也常用这句话：“愿主耶稣基督的恩惠、神的慈爱、圣灵的感动常与你们众人同在！”（林后 13:14）。<br>
-  **Prayer**: Christians usually pray to the Father, in the name of the Son, by the help of the Spirit. Churches often close with this blessing: “The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all” (2 Corinthians 13:14).
+他说，世上找不到什么可以和神相比，最后就把这些图画放下了。比方拿的是受造的东西，神是造它们的那一位。先知以赛亚也问：“你们究竟将谁比神？”（赛 40:18）<br>
+He said that he could find nothing on earth to compare with God, and in the end he let the pictures go. A comparison takes something that was made, and God is the one who made it. The prophet Isaiah also asks, “To whom then will you liken God?” (Isaiah 40:18).
+
+## 这和你的祷告有什么关系 | What this has to do with your prayers
+
+耶稣对父说，创立世界以前，父已经爱他（约 17:24）。所以基督徒说，神从来就有爱，他造人以前就是这样。<br>
+Jesus says to the Father that the Father loved him before the foundation of the world (John 17:24). So Christians say that there has always been love in God, even before he made people.
+
+保罗说，我们借着基督，在一个圣灵里，来到父面前（弗 2:18）。你祷告说“我们在天上的父”，又奉耶稣的名求，就是这样来到神面前。你不用先弄懂三位一体，才可以祷告。<br>
+Paul says that through Christ, in one Spirit, we have access to the Father (Ephesians 2:18). When you pray “Our Father in heaven” and ask in Jesus' name, you come to God in this way. You do not have to understand the Trinity before you can pray.
