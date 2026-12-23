@@ -35,7 +35,7 @@ study:
     - { zh: "第 14–15 节说人未曾听见，怎能信。你身边有谁还没有听过福音？", en: "Verses 14–15 ask how people can believe without hearing. Who near you has not yet heard the gospel?" }
 hard:
   q: { zh: "第 9 节说口里认、心里信就必得救。这是不是说只要说一句话就够了？", en: "Verse 9 says confessing and believing bring salvation. Does saying the right words suffice?" }
-  a: { zh: "保罗把“口”和“心”放在一起：心里的信和口里的承认是同一件事的两面。在当时，公开说“耶稣是主”是有代价的，因为罗马人要人说“凯撒是主”。这节经文说的是一个人整个地把信靠放在复活的耶稣身上，并且愿意公开承认；念一句话本身并不能使人得救。耶稣也说过，不是凡称呼他“主啊，主啊”的人都能进天国（太 7:21）。", en: "Paul puts mouth and heart together: inward faith and outward confession are two sides of one thing. In that world, saying publicly “Jesus is Lord” was costly, since Rome required people to say “Caesar is Lord.” The verse describes a person placing their whole trust in the risen Jesus and being willing to confess him openly; reciting words does not in itself save. Jesus also said that not everyone who says “Lord, Lord” will enter the kingdom (Matthew 7:21)." }
+  a: { zh: "保罗把“口”和“心”放在一起：心里的信和口里的承认是同一件事的两面。在当时，公开承认耶稣可能要付代价：在帖撒罗尼迦，有人控告信徒违背凯撒的命令，说另有一个王耶稣（徒 17:7）。这节经文说的是一个人整个地把信靠放在复活的耶稣身上，并且愿意公开承认；念一句话本身并不能使人得救。耶稣也说过，不是凡称呼他“主啊，主啊”的人都能进天国（太 7:21）。", en: "Paul puts mouth and heart together: inward faith and outward confession are two sides of one thing. In that world, confessing Jesus publicly could be costly: in Thessalonica believers were accused of acting against the decrees of Caesar by saying that there is another king, Jesus (Acts 17:7). The verse describes a person placing their whole trust in the risen Jesus and being willing to confess him openly; reciting words does not in itself save. Jesus also said that not everyone who says “Lord, Lord” will enter the kingdom (Matthew 7:21)." }
 check:
   - q: { zh: "保罗说以色列人的热心有什么问题（2–3 节）？", en: "What does Paul say is wrong with Israel's zeal (verses 2–3)?" }
     options:
@@ -66,7 +66,7 @@ check:
       - { zh: "转过脸去不再看", en: "Turning his face away" }
       - { zh: "从来没有向他们说话", en: "Never having spoken to them" }
     answer: 0
-    explain: { zh: "神说他整天伸手招呼那悖逆顶嘴的百姓。以色列不信，不是因为没有听见。", en: "God says he stretched out his hands all day to a disobedient and contrary people. Israel's unbelief is not for want of hearing." }
+    explain: { zh: "神说他整天伸手招呼那悖逆顶嘴的百姓。保罗说，他们中间不信的人不能说自己没有听见。", en: "God says he stretched out his hands all day to a disobedient and contrary people. Paul says those among them who did not believe cannot say they had not heard." }
 ---
 
 ## 有热心，却不按着真知识（1–4 节） | Zeal without knowledge (verses 1–4)
@@ -81,10 +81,10 @@ Paul contrasts two kinds of righteousness. Of the righteousness of the law Moses
 
 ## 没有传道的，怎能听见（14–17 节） | How will they hear without a preacher (verses 14–17)
 
-既然凡求告主名的就必得救，保罗倒着往回推了四步。人未曾信他，怎能求他呢？未曾听见他，怎能信他呢？没有传道的，怎能听见呢？若没有奉差遣，怎能传道呢（14–15 节）？顺过来就是：差遣，传道，听见，相信，求告。所以他引以赛亚书 52:7 说，报福音传喜信的人，他们的脚踪何等佳美。第 17 节是小结：信道是从听道来的，听道是从基督的话来的。9 章讲神的拣选，这里讲必须有人去传，保罗看不出这两件事有什么冲突。神用的办法就是差人去讲。<br>
-Since whoever calls on the name of the Lord will be saved, Paul works backward through four steps. How will they call on him in whom they have not believed? How will they believe in him of whom they have not heard? How will they hear without a preacher? And how will they preach unless they are sent (verses 14–15)? Put forward, the order is: sending, preaching, hearing, believing, calling. So he cites Isaiah 52:7, how beautiful are the feet of those who bring glad tidings of good things. Verse 17 sums up: faith comes by hearing, and hearing by the word of God. Chapter 9 spoke of God's election, and here Paul says someone must go and preach; he sees no conflict between the two. Sending people to speak is the means God uses.
+既然凡求告主名的就必得救，保罗倒着往回推了四步。人未曾信他，怎能求他呢？未曾听见他，怎能信他呢？没有传道的，怎能听见呢？若没有奉差遣，怎能传道呢（14–15 节）？顺过来就是：差遣，传道，听见，相信，求告。所以他引以赛亚书 52:7 说，报福音传喜信的人，他们的脚踪何等佳美。第 17 节是小结：信道是从听道来的，听道是从基督的话来的（有的英文译本作“神的话”）。9 章讲神的拣选，这里讲必须有人去传，保罗看不出这两件事有什么冲突。神用的办法就是差人去讲。<br>
+Since whoever calls on the name of the Lord will be saved, Paul works backward through four steps. How will they call on him in whom they have not believed? How will they believe in him of whom they have not heard? How will they hear without a preacher? And how will they preach unless they are sent (verses 14–15)? Put forward, the order is: sending, preaching, hearing, believing, calling. So he cites Isaiah 52:7, how beautiful are the feet of those who bring glad tidings of good things. Verse 17 sums up: faith comes by hearing, and hearing by the word of God (the Chinese Union Version has “the word of Christ”). Chapter 9 spoke of God's election, and here Paul says someone must go and preach; he sees no conflict between the two. Sending people to speak is the means God uses.
 
 ## 他们没有听见吗（18–21 节） | Have they not heard (verses 18–21)
 
-有人会替以色列辩解：也许他们没有听见，或者没有明白。保罗说他们听见了，又引摩西和以赛亚的话说，神早就讲过他要用外邦人激动他们，要被没有寻找他的人遇见（19–20 节；申 32:21；赛 65:1）。最后一节是神自己的话：我整天伸手招呼那悖逆顶嘴的百姓（21 节；赛 65:2）。以色列的不信，责任在他们自己。神的姿态是整天伸着手。下一章要问：那么神弃绝了他们吗？<br>
-Someone might excuse Israel: perhaps they did not hear, or did not understand. Paul says they did hear, and he cites Moses and Isaiah to show that God said long ago that he would provoke them by means of the Gentiles and be found by those who did not seek him (verses 19–20; Deuteronomy 32:21; Isaiah 65:1). The last verse gives God's own words: all day long I stretched out my hands to a disobedient and contrary people (verse 21; Isaiah 65:2). The responsibility for Israel's unbelief is their own. God's posture is that of hands held out all day. The next chapter asks whether God has then rejected them.
+有人会替以色列辩解：也许他们没有听见，或者没有明白。保罗说他们听见了，又引摩西和以赛亚的话说，神早就讲过他要用外邦人激动他们，要被没有寻找他的人遇见（19–20 节；申 32:21；赛 65:1）。最后一节是神自己的话：我整天伸手招呼那悖逆顶嘴的百姓（21 节；赛 65:2）。保罗说，那些没有信的以色列人不能说自己没有听见。这话说的是他们中间不信的人，并没有说到每一个以色列人，保罗自己就是信主的以色列人。神的姿态是整天伸着手。下一章要问：那么神弃绝了他的百姓吗？保罗的回答是：断乎没有（11:1）。<br>
+Someone might excuse Israel: perhaps they did not hear, or did not understand. Paul says they did hear, and he cites Moses and Isaiah to show that God said long ago that he would provoke them by means of the Gentiles and be found by those who did not seek him (verses 19–20; Deuteronomy 32:21; Isaiah 65:1). The last verse gives God's own words: all day long I stretched out my hands to a disobedient and contrary people (verse 21; Isaiah 65:2). Paul says that those in Israel who did not believe cannot say they had not heard. He is speaking of those who did not believe and does not mean every Israelite, for Paul himself is an Israelite who believes. God's posture is that of hands held out all day. The next chapter asks whether God has then rejected his people, and Paul answers, “May it never be!” (11:1).

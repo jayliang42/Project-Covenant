@@ -11,6 +11,11 @@ minutes: 7
 status: published
 review: checked
 art: anchor-hope
+sources:
+  - label: { zh: "革利免《致哥林多人书》第 5 章（英译文，New Advent）", en: "Clement, Letter to the Corinthians, chapter 5 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/1010.htm"
+    kind: primary
+    supports: { zh: "这封信说保罗到了西方的尽头", en: "The letter says that Paul came to the far limit of the west" }
 scripture:
   - ref: 罗马书 15:7
     refEn: Romans 15:7
@@ -35,7 +40,7 @@ study:
     - { zh: "第 13 节的祝福：“愿使人有盼望的神……”你现在最需要哪一样：喜乐、平安，还是盼望？", en: "The blessing of verse 13: “May the God of hope …” Which do you most need now: joy, peace, or hope?" }
 hard:
   q: { zh: "保罗说要往西班牙去。他后来去了吗？", en: "Paul planned to go to Spain. Did he go?" }
-  a: { zh: "新约没有记载。使徒行传结束时，保罗在罗马被软禁两年（徒 28:30）。公元一世纪末罗马的革利免写到保罗曾“到西方的尽头”，有人认为指西班牙；也有学者认为这只是泛泛的说法。所以保罗是否到过西班牙，没有定论。他到耶路撒冷的行程，倒是照他担心的那样遇到了危险（15:31；徒 21）。", en: "The New Testament does not say. Acts ends with Paul under house arrest in Rome for two years (Acts 28:30). Clement of Rome, late in the first century, wrote that Paul reached “the limits of the West,” which some take to mean Spain; other scholars think the phrase is general. Whether Paul reached Spain remains uncertain. His journey to Jerusalem did meet the dangers he feared (15:31; Acts 21)." }
+  a: { zh: "新约没有记载。使徒行传结束时，保罗在罗马被软禁两年（徒 28:30）。圣经以外有一封早期的信，是罗马教会写给哥林多教会的，一般归在革利免名下。信里说保罗到了“西方的尽头”（第 5 章），没有写明是哪里。这可能指西班牙，也可能只是泛泛的说法。所以保罗是否到过西班牙，没有定论。他到耶路撒冷的行程，倒是照他担心的那样遇到了危险（15:31；徒 21）。", en: "The New Testament does not say. Acts ends with Paul under house arrest in Rome for two years (Acts 28:30). Outside the Bible there is an early letter from the church in Rome to the church in Corinth, which goes under the name of Clement. It says that Paul came to “the extreme limit of the west” (chapter 5) and does not name the place. This could mean Spain, or it could be a general phrase. Whether Paul reached Spain remains uncertain. His journey to Jerusalem did meet the dangers he feared (15:31; Acts 21)." }
 check:
   - q: { zh: "坚固的人担代软弱的人，效法的是谁（3 节）？", en: "In bearing with the weak, whose example do the strong follow (verse 3)?" }
     options:
@@ -74,8 +79,8 @@ Paul counts himself among the strong and says that “we who are strong” ought
 
 ## 彼此接纳，如同基督接纳你们（7–13 节） | Accept one another as Christ accepted you (verses 7–13)
 
-14:1 以“接纳”开头，这里以“接纳”收尾：你们要彼此接纳，如同基督接纳你们一样，使荣耀归与神（7 节）。标准是基督怎样接纳了我。保罗接着说明基督为两种人做了什么。他为神的真理作了受割礼之人的执事，证实神向列祖的应许。他又叫外邦人因神的怜悯荣耀神（8–9 节）。然后一连引了四处经文，出自诗篇、申命记和以赛亚书，都讲到外邦人同神的百姓一起赞美（9–12 节）。犹太信徒和外邦信徒一同敬拜，原是圣经早就说过的。第 13 节是又一个祷告：愿使人有盼望的神，因信将诸般的喜乐平安充满你们的心，使你们借着圣灵的能力大有盼望。<br>
-Chapter 14:1 began with “accept,” and here the section closes with it: accept one another, even as Christ also accepted you, to the glory of God (verse 7). The measure is how Christ accepted me. Paul then says what Christ did for two groups. He became a servant of the circumcision for the truth of God, to confirm the promises given to the fathers. And he did so that the Gentiles might glorify God for his mercy (verses 8–9). Four citations follow, from the Psalms, Deuteronomy and Isaiah, all speaking of Gentiles praising together with God's people (verses 9–12). Jewish and Gentile believers worshiping together is what Scripture spoke of long ago. Verse 13 is another prayer: may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.
+14:1 以“接纳”开头，这里以“接纳”收尾：你们要彼此接纳，如同基督接纳你们一样，使荣耀归与神（7 节）。标准是基督怎样接纳了我。保罗接着说明基督为两种人做了什么。他为神的真理作了受割礼之人的执事，证实神向列祖的应许。他又叫外邦人因神的怜悯荣耀神（8–9 节）。然后一连引了四处经文，出自诗篇、申命记和以赛亚书，都讲到外邦人：在他们中间有称赞神的声音，他们与神的百姓一同欢乐，赞美主，仰望耶西的根（9–12 节）。犹太信徒和外邦信徒一同敬拜，原是圣经早就说过的。第 13 节是又一个祷告：愿使人有盼望的神，因信将诸般的喜乐平安充满你们的心，使你们借着圣灵的能力大有盼望。<br>
+Chapter 14:1 began with “accept,” and here the section closes with it: accept one another, even as Christ also accepted you, to the glory of God (verse 7). The measure is how Christ accepted me. Paul then says what Christ did for two groups. He became a servant of the circumcision for the truth of God, to confirm the promises given to the fathers. And he did so that the Gentiles might glorify God for his mercy (verses 8–9). Four citations follow, from the Psalms, Deuteronomy and Isaiah, all speaking of the Gentiles: praise is given among them, they rejoice with God's people, they praise the Lord, and they hope in the root of Jesse (verses 9–12). Jewish and Gentile believers worshiping together is what Scripture spoke of long ago. Verse 13 is another prayer: may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.
 
 ## 保罗的事奉（14–21 节） | Paul's ministry (verses 14–21)
 
