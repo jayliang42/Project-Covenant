@@ -4293,7 +4293,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/300-hebrews-4', reason: { zh: '读深一点 · 读希伯来书 4 章：进入安息，坦然来到施恩的宝座前', en: "Going deeper · Reading Hebrews 4: entering God's rest, and coming boldly to the throne of grace" } },
   ],
   'new/140-hebrews-part-2': [
-    { id: 'new/141-hebrews-part-3', reason: { zh: '接着读 · 希伯来书（三）：信心的云彩，奔那摆在前头的路程（11–13 章）', en: "Next · Hebrews (3): A cloud of witnesses; running the race set before us (chapters 11–13)" } },
+    { id: 'new/141-hebrews-part-3', reason: { zh: '接着读 · 希伯来书（三）：见证人如同云彩，奔那摆在前头的路程（11–13 章）', en: "Next · Hebrews (3): A cloud of witnesses; running the race set before us (chapters 11–13)" } },
     { id: 'deeper/186-melchizedek', reason: { zh: '读深一点 · 麦基洗德：从创世记到希伯来书的王和祭司', en: "Going deeper · Melchizedek: the king and priest from Genesis to Hebrews" } },
   ],
   'new/141-hebrews-part-3': [
