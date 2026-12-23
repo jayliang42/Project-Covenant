@@ -33,7 +33,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
             const at = `left:${pct(l.x, fig.w)};top:${pct(l.y, fig.h)}${l.dx ? `;--dx:${l.dx}cqw` : ''}`;
             const cls = ['fig-label', `side-${l.side || 'r'}`, `is-${l.kind || 'place'}`, l.knot && 'has-knot', l.knot === true && l.facts && l.facts.length > 1 && 'is-twice', l.unsure && 'is-unsure', l.narrow && 'is-narrow', l.bare && 'is-bare'];
             return l.facts
-              ? <a class:list={cls} style={at} href={`#fig-${id}-${l.facts[0]}`} data-facts={l.facts.join(' ')} data-word={l.text.en}>{l.knot && <span class="fig-knot">{l.knot === true ? l.facts.join('·') : l.knot}</span>}<span class="fig-word"><Bi text={l.text} /></span></a>
+              ? <a class:list={cls} style={at} href={`#fig-${id}-${l.facts[0]}`} data-facts={l.facts.join(' ')} data-word={l.text.en} data-also={l.also}>{l.knot && <span class="fig-knot">{l.knot === true ? l.facts.join('·') : l.knot}</span>}<span class="fig-word"><Bi text={l.text} /></span></a>
               : <span class:list={cls} style={at} aria-hidden="true"><span class="fig-word"><Bi text={l.text} /></span></span>;
           })}
         </div>
@@ -68,7 +68,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
               <span class="fig-yes"><Bi text={k.yes} /></span>
             </div>
             <span class="fig-refs fig-yes">{k.refs.map((r) => <a href={href(r)}><Bi text={{ zh: refZh(r), en: r.replace('-', '–') }} /></a>)}</span>
-            {i + 1 < fig.tasks!.length && <span class="fig-do fig-yes"><button type="button" class="fig-pill" data-fig-try><Bi text={{ zh: '再找一个', en: 'Find one more' }} /></button></span>}
+            {i + 1 < fig.tasks!.length && <span class="fig-do fig-yes"><button type="button" class="fig-pill" data-fig-try><Bi text={k.go || { zh: '再找一个', en: 'Find one more' }} /></button></span>}
           </div>
         ))}
         {!fig.asks && <FigArrows />}
@@ -203,12 +203,15 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     display: grid; place-items: center; font: 700 12.5px/1 var(--font); white-space: nowrap;
   }
   .lesson-figure .is-unsure .fig-knot { border-style: dashed; }
+  /* Numbers as they stand on a page of a Bible: the chapter large, the verse small. */
+  .lesson-figure :is(.is-chapter, .is-verse) .fig-knot { border-color: transparent; background: none; font-family: var(--font-serif); }
+  .lesson-figure .is-chapter .fig-knot { min-width: 36px; height: 36px; border-radius: 18px 20px 17px 19px; font-size: 30px; }
   /* A word that opens nothing never takes a tap meant for a place beside it. */
   .lesson-figure span.fig-label { pointer-events: none; }
   /* A finger needs more room than the knot itself. */
   .lesson-figure a.fig-label .fig-knot::after { content: ""; position: absolute; inset: -11px; }
   /* The same for a name. Names that stand close together share the room between them. */
-  .lesson-figure a.is-person .fig-word::after { content: ""; position: absolute; left: 50%; top: 50%; width: 100%; min-width: 44px; height: min(44px, 13cqw); transform: translate(-50%, -50%); }
+  .lesson-figure a:is(.is-person, .is-land:not(.has-knot)) .fig-word::after { content: ""; position: absolute; left: 50%; top: 50%; width: 100%; min-width: 44px; height: min(44px, 13cqw); transform: translate(-50%, -50%); }
   .lesson-figure a.fig-label:is(:hover, :focus-visible) .fig-word { text-decoration: underline; text-underline-offset: 3px; }
   .lesson-figure a.fig-label:focus-visible { outline: none; }
   .lesson-figure a.fig-label:focus-visible .fig-word { outline: 3px solid color-mix(in srgb, var(--fig-thread) 60%, transparent); outline-offset: 1px; }
@@ -327,7 +330,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     html[data-lang-mode="both"] .is-live .fig-pill { padding-block: 3px; }
     /* A task needs less room under the drawing, so the drawing takes it. */
     .is-live.is-asking .fig-strip .fig-panel:not(.is-now) { display: none; }
-    .is-live.is-asking .clue { display: none; }
+    .is-live.is-asking .clue, .is-live:not(.is-walking) .trail { display: none; }
     .is-live.is-walking [data-step].is-ahead { opacity: 0.22; }
     .is-live.fig-asks [data-step].is-ahead { opacity: 0; }
     .is-live.fig-asks .fig-label.is-ahead { visibility: hidden; }
@@ -450,7 +453,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
         return [Math.min(...boxes.map((b) => b.top)) - base - 7, Math.max(...boxes.map((b) => b.bottom)) - base + 7];
       });
     };
-    const of = (n: number) => labels.filter((a) => factsOf(a).includes(n));
+    const of = (n: number) => labels.filter((a) => factsOf(a).includes(n) && a.dataset.also === undefined);
     const mark = (on: HTMLAnchorElement[]) => labels.forEach((a) => a.classList.toggle('is-now', on.includes(a)));
     const panel = (on: HTMLElement) => [...panels, ...tasks].forEach((p) => {
       p.classList.toggle('is-now', p === on);
