@@ -3,14 +3,15 @@ title:
   zh: "西面和亚拿：等候的两个人"
   en: "Simeon and Anna: two people who waited"
 summary:
-  zh: "婴孩耶稣被带到圣殿，一直在等候的西面和亚拿认出了他，称谢神。等候怎样得着回应。"
-  en: "When the infant Jesus is brought to the temple, Simeon and Anna, who have both been waiting, recognize him and give thanks. How their waiting finds its answer."
+  zh: "约瑟和马利亚带着婴孩耶稣进圣殿。西面和亚拿一直在等候神的救恩，他们在那里见到了这个孩子。"
+  en: "Joseph and Mary bring the baby Jesus to the temple. Simeon and Anna have been waiting for God's salvation, and there they meet the child."
 unit: jesus-beginning
 order: 5
 minutes: 5
 status: published
 review: checked
 art: temple-courts
+steps: true
 scripture:
   - ref: 路加福音 2:29-32
     refEn: Luke 2:29-32
@@ -26,55 +27,76 @@ reflect:
   - { zh: "西面和亚拿都在等候。你在等候神做什么？", en: "Simeon and Anna were both waiting. What are you waiting for God to do?" }
   - { zh: "亚拿看见耶稣以后，就去告诉别人。你可以把神的作为告诉谁？", en: "After seeing Jesus, Anna went and told others. Whom could you tell about what God has done?" }
 check:
-  - q: { zh: "圣灵启示西面什么？", en: "What had the Holy Spirit revealed to Simeon?" }
+  - q: { zh: "西面在圣殿里抱着婴孩耶稣，称颂神。他接着告诉马利亚，她会遇见什么事（路 2:35）？", en: "In the temple Simeon held the baby Jesus and praised God. What did he then tell Mary would happen to her (Luke 2:35)?" }
+    section: 2
     options:
-      - { zh: "他未死以前必看见主所立的基督", en: "He would not die before seeing the Lord's Christ" }
-      - { zh: "他要在圣殿亲手为弥赛亚行割礼", en: "He would circumcise the Messiah himself in the temple" }
-      - { zh: "他要活着看见圣殿重新建好", en: "He would live to see the temple rebuilt" }
-    answer: 0
-    explain: { zh: "西面又公义又虔诚，素常盼望以色列的安慰者来到。圣灵启示他，他未死以前必看见主所立的基督（路 2:25-26）。他抱着婴孩耶稣说：“如今可以照你的话，释放仆人安然去世”（2:29）。", en: "Simeon was righteous and devout, waiting for the consolation of Israel. The Holy Spirit revealed that he would not die before seeing the Lord's Christ (Luke 2:25-26). Holding the infant Jesus he said, “now you are releasing your servant, Master, according to your word, in peace” (2:29)." }
-  - q: { zh: "西面说这孩子是什么？", en: "What did Simeon say this child would be?" }
+      - { zh: "她要长久住在圣殿里", en: "She would live in the temple for years" }
+      - { zh: "她的心要被刀刺透", en: "A sword would pierce her soul" }
+      - { zh: "她要看见儿子作祭司", en: "She would see her son become a priest" }
+    answer: 1
+    explain: { zh: "西面说，这孩子会叫许多人跌倒，许多人兴起，也会受人反对。马利亚自己的心也要被刀刺透（路 2:34-35）。", en: "Simeon said that because of this child many would fall and many would rise, and that he would be opposed. A sword would pierce Mary's own soul too (Luke 2:34-35)." }
+  - q: { zh: "年老的女先知亚拿在圣殿里看见婴孩耶稣，就称谢神。她接着做了什么（路 2:38）？", en: "The elderly prophetess Anna saw the baby Jesus in the temple and thanked God. What did she do next (Luke 2:38)?" }
+    section: 4
     options:
-      - { zh: "将要复兴以色列国的君王", en: "A king who would restore Israel's kingdom" }
-      - { zh: "将要洁净圣殿的大祭司", en: "A high priest who would cleanse the temple" }
-      - { zh: "照亮外邦人的光，以色列的荣耀", en: "A light for the Gentiles and the glory of Israel" }
+      - { zh: "把孩子抱去见大祭司", en: "She took the child to the high priest" }
+      - { zh: "跟着他们回拿撒勒", en: "She went with the family to Nazareth" }
+      - { zh: "向等候的人讲这孩子", en: "She told those who were waiting about him" }
     answer: 2
-    explain: { zh: "西面说这孩子是“照亮外邦人的光，又是你民以色列的荣耀”（路 2:32），又对马利亚说他要叫以色列中许多人跌倒、许多人兴起，她的心也要被刀刺透（2:34-35）。", en: "Simeon called the child “a light for revelation to the nations, and the glory of your people Israel” (Luke 2:32), and told Mary he would cause the fall and rising of many in Israel, and a sword would pierce her own soul (2:34-35)." }
-  - q: { zh: "亚拿看见孩子耶稣以后做了什么？", en: "What did Anna do after she saw the child Jesus?" }
-    options:
-      - { zh: "称谢神，把孩子的事告诉人", en: "Thanked God and told others about the child" }
-      - { zh: "安静地回家，没有对人说", en: "Went home quietly and told no one" }
-      - { zh: "请祭司为孩子祝福", en: "Asked a priest to bless the child" }
-    answer: 0
-    explain: { zh: "“正当那时，她进前来称谢神，将孩子的事对一切盼望耶路撒冷得救赎的人讲说”（路 2:38）。这一课说，长久的祷告得着回应以后，她就去告诉别人。", en: "At that very hour she came up, gave thanks to God and spoke of the child to all who were waiting for the redemption of Jerusalem (Luke 2:38). The lesson says that once her long prayers were answered, she went and told others." }
+    explain: { zh: "亚拿对一切盼望耶路撒冷得救赎的人讲说这孩子的事。所以，等候的人不只有西面和亚拿。", en: "Anna spoke of the child to all who were looking for redemption in Jerusalem. So Simeon and Anna were not the only ones waiting." }
+  - type: order
+    q: { zh: "婴孩耶稣被带进圣殿那天的事，请按先后排好。", en: "Put the events of the day the baby Jesus was brought to the temple in order." }
+    section: 5
+    items:
+      - { zh: "父母抱着孩子进圣殿", en: "The parents bring the child into the temple" }
+      - { zh: "西面接过孩子，称颂神", en: "Simeon takes the child and praises God" }
+      - { zh: "西面对马利亚说话", en: "Simeon speaks to Mary" }
+      - { zh: "亚拿进前来称谢神", en: "Anna comes up and thanks God" }
+      - { zh: "一家人回加利利去", en: "The family goes back to Galilee" }
+    explain: { zh: "见路加福音 2:27、2:28、2:34、2:38 和 2:39。路加说，亚拿是在那个时候进前来的。", en: "See Luke 2:27, 2:28, 2:34, 2:38 and 2:39. Luke says that Anna came up at that very hour." }
 ---
 
-## 盼望安慰者的西面 | Simeon, waiting for consolation
+## 抱着孩子进圣殿 | Bringing the child to the temple
 
-“在耶路撒冷有一个人，名叫西面；这人又公义又虔诚，素常盼望以色列的安慰者来到，又有圣灵在他身上。他得了圣灵的启示，知道自己未死以前，必看见主所立的基督”（路 2:25-26）。几百年前，以赛亚就传了神的话：“你们要安慰，安慰我的百姓”（赛 40:1）。<br>
-“Behold, there was a man in Jerusalem whose name was Simeon. This man was righteous and devout, looking for the consolation of Israel, and the Holy Spirit was on him. It had been revealed to him by the Holy Spirit that he should not see death before he had seen the Lord's Christ” (Luke 2:25-26). Centuries earlier Isaiah had brought God's word: “Comfort, comfort my people” (Isaiah 40:1).
+耶稣生下来不久，约瑟和马利亚带他到耶路撒冷的圣殿去。圣殿是犹太人敬拜神的地方。神的律法说，头生的男孩要归给主，所以他们把耶稣献给主。他们也照律法献祭（路 2:22-24）。<br>
+Not long after Jesus was born, Joseph and Mary took him to the temple in Jerusalem, where Jews worshiped God. God's law said that every firstborn boy belonged to the Lord, so they presented Jesus to him. They also offered the sacrifice the law asked for (Luke 2:22-24).
 
-那一天，西面受了圣灵的感动进入圣殿，正遇见约瑟和马利亚抱着孩子进来。“西面就用手接过他来，称颂神”（路 2:27-28），说：“主啊！如今可以照你的话，释放仆人安然去世；因为我的眼睛已经看见你的救恩……是照亮外邦人的光，又是你民以色列的荣耀”（路 2:29-32）。<br>
-That day, moved by the Spirit, Simeon entered the temple just as Joseph and Mary brought the child in. “he received him into his arms, and blessed God” (Luke 2:27-28), saying, “Now you are releasing your servant, Master, according to your word, in peace; for my eyes have seen your salvation ... a light for revelation to the nations, and the glory of your people Israel” (Luke 2:29-32).
+耶路撒冷有一个人名叫西面，他公义又虔诚。他盼望神来安慰以色列（路 2:25）。圣灵，就是神的灵，告诉过他，他死以前必看见主所立的基督，就是神应许的君王（路 2:26）。<br>
+In Jerusalem lived a man named Simeon, who was righteous and devout. He was looking for God to comfort Israel (Luke 2:25). The Holy Spirit, God's own Spirit, had told him that he would not die before he had seen the Lord's Christ, the king God had promised (Luke 2:26).
 
-西面也对马利亚说：“这孩子被立，是要叫以色列中许多人跌倒，许多人兴起……你自己的心也要被刀刺透”（路 2:34-35）。救恩来了，也要经过苦难。<br>
-Simeon also told Mary, “this child is set for the falling and the rising of many in Israel ... Yes, a sword will pierce through your own soul” (Luke 2:34-35). Salvation had come, yet it would pass through suffering.
+## 西面抱着孩子 | Simeon holds the child
 
-## 昼夜事奉的亚拿 | Anna, serving night and day
+那天，圣灵感动西面进了圣殿，约瑟和马利亚正抱着孩子进来（路 2:27）。西面接过孩子，称颂神。他说，他现在可以平安地去世，因为他亲眼看见了神的救恩（路 2:28-30）。<br>
+That day the Spirit moved Simeon to go into the temple, just as Joseph and Mary were bringing the child in (Luke 2:27). Simeon took the child in his arms and praised God. He said that he could now die in peace, because his own eyes had seen God's salvation (Luke 2:28-30).
 
-“又有女先知，名叫亚拿……年纪已经老迈……并不离开圣殿，禁食祈求，昼夜事奉神”（路 2:36-37）。她年轻时只和丈夫生活了七年，就守寡多年。<br>
-“There was one Anna, a prophetess ... she was of a great age ... who didn't depart from the temple, worshiping with fastings and petitions night and day” (Luke 2:36-37). She had lived with her husband only seven years before being widowed for many years.
+他说，这孩子“是照亮外邦人的光，又是你民以色列的荣耀”（路 2:32）。外邦人就是以色列以外的人。约瑟和马利亚听了，都很惊奇（路 2:33）。<br>
+He called the child “a light for revelation to the nations, and the glory of your people Israel” (Luke 2:32). The nations are the peoples outside Israel. Joseph and Mary marveled at his words (Luke 2:33).
 
-“正当那时，她进前来称谢神，将孩子的事对一切盼望耶路撒冷得救赎的人讲说”（路 2:38）。长久的祷告得着回应以后，她就去告诉别人。<br>
-“Coming up at that very hour, she gave thanks to the Lord, and spoke of him to all those who were looking for redemption in Jerusalem” (Luke 2:38). Once her long prayers were answered, she went and told others.
+## 一句沉重的话 | A hard word
+
+西面给他们祝福，又对马利亚说，这孩子要叫以色列中许多人跌倒，许多人兴起。他还说：“你自己的心也要被刀刺透”（路 2:34-35）。<br>
+Simeon blessed them. He told Mary that because of this child many in Israel would fall and many would rise. He also said, “Yes, a sword will pierce through your own soul” (Luke 2:34-35).
+
+路加没有解释这把刀是什么。许多读者想到多年以后的事：耶稣被钉十字架，他母亲站在旁边（约 19:25）。<br>
+Luke does not explain the sword. Many readers think of what happened years later, when Jesus was crucified and his mother stood by the cross (John 19:25).
+
+西面、马利亚和约瑟都是犹太人。西面的话不能用来责怪犹太人。<br>
+Simeon, Mary and Joseph were all Jews. His words may not be used to blame the Jewish people.
+
+## 昼夜祷告的亚拿 | Anna, who prayed night and day
+
+圣殿里还有一位女先知，名叫亚拿。先知是替神说话的人。她结婚七年，丈夫就去世了（路 2:36）。现在她年纪很大。和合本说她八十四岁，另一种译法说她守寡八十四年（路 2:37）。<br>
+There was also a prophetess in the temple, named Anna. A prophet is someone who speaks for God. Her husband had died after seven years of marriage (Luke 2:36). Now she was very old. The English version used here says that she had been a widow for about eighty-four years, and the Chinese Union Version says that she was eighty-four (Luke 2:37).
+
+她不离开圣殿，常常禁食祷告，昼夜事奉神（路 2:37）。禁食就是为了祷告而不吃东西。就在那时，她也走过来，称谢神（路 2:38）。<br>
+She did not leave the temple. She fasted and prayed, and served God night and day (Luke 2:37). To fast is to go without food in order to pray. At that very hour she too came up and thanked God (Luke 2:38).
 
 ## 等候的人 | People who wait
 
-西面盼望“以色列的安慰者”，亚拿和别人一同盼望“耶路撒冷得救赎”。亚拿年纪很大，多年不离开圣殿。人们常把西面也看作老人，不过路加没有说他的年龄，也没有说他等了多久。路加记载，两个人都在那一天见到了孩子耶稣。<br>
-Simeon looked for “the consolation of Israel,” and Anna joined those waiting for “redemption in Jerusalem.” Anna was very old and had stayed in the temple for many years. Simeon is often thought of as old too, though Luke does not give his age or say how long he had waited. Luke tells us that both of them saw the child Jesus that day.
+亚拿对一切盼望耶路撒冷得救赎的人讲说这孩子。约瑟和马利亚办完了事，就回加利利的拿撒勒去了（路 2:38-39）。<br>
+Anna spoke of the child to all who were looking for redemption in Jerusalem. When Joseph and Mary had done everything, they went back to Nazareth in Galilee (Luke 2:38-39).
 
-“凡等候耶和华，心里寻求他的，耶和华必施恩给他。人仰望耶和华，静默等候他的救恩，这原是好的”（哀 3:25-26）。“要等候耶和华！当壮胆，坚固你的心！”（诗 27:14）。<br>
-“Yahweh is good to those who wait for him, to the soul who seeks him. It is good that a man should hope and quietly wait for the salvation of Yahweh” (Lamentations 3:25-26). “Wait for Yahweh. Be strong, and let your heart take courage” (Psalm 27:14).
+人们常把西面看作老人，路加没有说他的年龄。他也没有说，等候对这两个人容易不容易。<br>
+People often think of Simeon as old, but Luke does not give his age. Nor does Luke say whether waiting was easy or hard for the two of them.
 
-“等候神：还没有答案的时候”一课讲等候，“拿撒勒的约瑟：一个安静顺服的义人”一课讲约瑟和这个家庭。<br>
-The lesson on waiting on God discusses waiting, and the lesson on Joseph of Nazareth tells more about Joseph and this family.
+耶路撒冷被毁以后，有人写下这样的话：“人仰望耶和华，静默等候他的救恩，这原是好的”（哀 3:26）。如果你也在等候，或者失去了亲人，可以请一个信任的人陪着你。<br>
+After Jerusalem had been destroyed, someone wrote, “It is good that a man should hope and quietly wait for the salvation of Yahweh” (Lamentations 3:26). If you too are waiting, or have lost someone you love, you can ask a person you trust to be with you.

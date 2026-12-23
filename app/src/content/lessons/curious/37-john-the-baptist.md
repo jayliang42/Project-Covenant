@@ -3,105 +3,123 @@ title:
   zh: "施洗约翰：为耶稣预备道路的人"
   en: "John the Baptist: the one who prepared the way for Jesus"
 summary:
-  zh: "施洗约翰在旷野呼召人悔改，为耶稣施洗，说耶稣必兴旺，自己必衰微，后来在监里也有疑问。他怎样指向耶稣。"
-  en: "John the Baptist called people to repent, baptized Jesus, said he must decrease, and later had doubts in prison. How he pointed to Jesus."
+  zh: "施洗约翰在旷野叫人悔改，也给耶稣施洗。他说自己只是预备道路的人。后来他在监里，向耶稣提出一个问题。"
+  en: "John the Baptist calls people in the wilderness to repent, and he baptizes Jesus. He says that he only prepares the way. Later, from prison, he puts a question to Jesus."
 unit: jesus-beginning
 order: 6
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: jordan-dove
+steps: true
 scripture:
   - ref: 约翰福音 1:29
     refEn: John 1:29
     text:
-      zh: "次日，约翰看见耶稣来到他那里，就说：“看哪，神的羔羊，除去（或译：背负）世人罪孽的！"
-      en: "The next day, he saw Jesus coming to him, and said, “Behold, the Lamb of God, who takes away the sin of the world!"
+      zh: "次日，约翰看见耶稣来到他那里，就说：“看哪，神的羔羊，除去世人罪孽的！”"
+      en: "The next day, he saw Jesus coming to him, and said, “Behold, the Lamb of God, who takes away the sin of the world!”"
   - ref: 约翰福音 3:30
     refEn: John 3:30
     text:
-      zh: "他必兴旺，我必衰微。”"
+      zh: "他必兴旺，我必衰微。"
       en: "He must increase, but I must decrease."
 reflect:
   - { zh: "约翰说：“他必兴旺，我必衰微。”在你的生活里，这句话可以怎样实践？", en: "John said, “He must increase, but I must decrease.” How might you live this out?" }
   - { zh: "约翰在监里也有疑问，就打发人直接去问耶稣。你有疑问的时候，会怎样做？", en: "Even John had doubts in prison, and he sent to ask Jesus directly. What do you do when you have doubts?" }
 check:
-  - q: { zh: "众人问约翰“我们当做什么呢”，约翰怎样回答？", en: "When the crowds asked John, “What then must we do?” how did he answer?" }
+  - q: { zh: "税吏来受洗，问施洗约翰，他们当做什么。约翰怎样回答（路 3:12-13）？", en: "Tax collectors came to be baptized and asked John the Baptist what they should do. What did he say (Luke 3:12-13)?" }
+    section: 1
     options:
-      - { zh: "有两件衣裳的，分给没有的", en: "Whoever has two coats should share with whoever has none" }
-      - { zh: "离开城市，到旷野和我同住", en: "Leave the city and live with me in the wilderness" }
-      - { zh: "每天到圣殿献上赎罪祭", en: "Offer a sin offering at the temple every day" }
-    answer: 0
-    explain: { zh: "见路加福音 3:10-14。约翰也对税吏和兵丁说了具体的话。", en: "See Luke 3:10-14. John also gave specific words to tax collectors and soldiers." }
-  - q: { zh: "约翰看见耶稣来，称他为什么？", en: "What did John call Jesus when he saw him coming?" }
+      - { zh: "不要再作税吏", en: "Stop collecting taxes" }
+      - { zh: "只收规定的数目", en: "Collect only the amount that is set" }
+      - { zh: "把钱都送给圣殿", en: "Give all your money to the temple" }
+    answer: 1
+    explain: { zh: "约翰没有叫他们离开这个工作。他说，除了例定的数目，不要多取。悔改要在每天做的事上看得出来。", en: "John did not tell them to leave their work. He told them to take no more than the amount that was set. Repentance was to show in what they did each day." }
+  - q: { zh: "门徒对施洗约翰说，众人都往耶稣那里去了。约翰把自己比作什么人（约 3:29）？", en: "John the Baptist's disciples told him that everyone was going to Jesus. To whom did John compare himself (John 3:29)?" }
+    section: 3
     options:
-      - { zh: "神的羔羊，除去世人罪孽的", en: "The Lamb of God, who takes away the world's sin" }
-      - { zh: "那位要来的先知以利亚", en: "Elijah, the prophet who was to come" }
-      - { zh: "从天上来的大祭司", en: "The high priest from heaven" }
+      - { zh: "新郎的朋友", en: "The friend of a bridegroom" }
+      - { zh: "等天亮的守夜人", en: "A watchman waiting for dawn" }
+      - { zh: "没有羊的牧羊人", en: "A shepherd without sheep" }
     answer: 0
-    explain: { zh: "约翰说：“看哪，神的羔羊，除去世人罪孽的！”（约 1:29）。羔羊让人想起逾越节和献祭。约翰自己被问是不是以利亚时，说“我不是”（约 1:21）。", en: "John said, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29). The lamb recalls Passover and the sacrifices. When asked whether he himself was Elijah, John said, “I am not” (John 1:21)." }
-  - q: { zh: "大家都去耶稣那里了，施洗约翰怎样说？", en: "When everyone was going to Jesus, what did John the Baptist say?" }
+    explain: { zh: "新郎的朋友站在旁边，听见新郎的声音就喜乐。约翰用这个比方说，众人去找耶稣，他很高兴。", en: "The friend stands by and is glad when he hears the bridegroom's voice. With this picture John said that he was glad when people went to Jesus." }
+  - q: { zh: "施洗约翰在监里打发门徒去问耶稣，他是不是那将要来的。耶稣叫他们怎样做（太 11:4）？", en: "From prison John the Baptist sent disciples to ask Jesus whether he was the one who was to come. What did Jesus tell them to do (Matthew 11:4)?" }
+    section: 4
     options:
-      - { zh: "他必兴旺，我必衰微", en: "He must increase; I must decrease" }
-      - { zh: "我们两人一样大", en: "We are equals" }
-      - { zh: "我比他先来，所以更大", en: "I came first, so I am greater" }
-    answer: 0
-    explain: { zh: "这一课说，后来有人告诉约翰，大家都去耶稣那里了。约翰没有嫉妒，他说：“他必兴旺，我必衰微”（约 3:30）。", en: "The lesson says that when John was told everyone was going to Jesus, he was not jealous. He said, He must increase, but I must decrease (John 3:30)." }
+      - { zh: "叫约翰不要再问", en: "Tell John to stop asking" }
+      - { zh: "在他那里等约翰出监", en: "Wait with him until John was free" }
+      - { zh: "把所见所闻告诉约翰", en: "Tell John what they saw and heard" }
+    answer: 2
+    explain: { zh: "耶稣没有责怪约翰。他叫他们把看见的事告诉约翰，例如失明的人能看见，穷人听见好消息（太 11:4-5）。", en: "Jesus did not blame John. He told them to report what they saw: blind people could see, and the poor were hearing good news (Matthew 11:4-5)." }
+  - type: order
+    q: { zh: "把施洗约翰的几件事按先后排好。", en: "Put these events from the life of John the Baptist in order." }
+    section: 5
+    items:
+      - { zh: "在旷野叫人悔改、受洗", en: "He calls people in the wilderness to repent and be baptized" }
+      - { zh: "耶稣来受他的洗", en: "Jesus comes to be baptized by him" }
+      - { zh: "被希律关在监里", en: "Herod puts him in prison" }
+      - { zh: "打发门徒去问耶稣", en: "He sends disciples to question Jesus" }
+      - { zh: "被希律处死", en: "Herod has him put to death" }
+    explain: { zh: "见马太福音 3:1-6、3:13、11:2-3 和马可福音 6:17、6:27。约翰是在监里打发门徒去的。", en: "See Matthew 3:1-6, 3:13 and 11:2-3, and Mark 6:17 and 6:27. John was already in prison when he sent his disciples." }
 sources:
   - label: { zh: "约瑟夫论施洗约翰（《犹太古史》18.116–119，Livius.org）", en: "Josephus on John the Baptist (Antiquities 18.116–119, Livius.org)" }
     url: "https://livius.org/sources/content/josephus/jewish-antiquities/josephus-on-john-the-baptist"
     kind: primary
-    supports: { zh: "约瑟夫说约翰是好人，劝犹太人行义、受洗，后来被押到 Machaerus 处死", en: "Josephus calls John a good man who urged the Jews to virtue and baptism, and says he was taken to Machaerus and put to death" }
+    supports: { zh: "约瑟夫说约翰是好人，劝犹太人行义、受洗，后来被希律处死", en: "Josephus calls John a good man who urged the Jews to virtue and baptism, and says that Herod had him put to death" }
   - label: { zh: "“尽诸般的义”：耶稣是什么意思？（Duane Litfin，《福音派神学协会期刊》65.4，PDF）", en: "“To Fulfill All Righteousness”: What Did Jesus Mean? (Duane Litfin, Journal of the Evangelical Theological Society 65.4, PDF)" }
     url: "https://etsjets.org/wp-content/uploads/JETS_65.4_667-88_Litfin.pdf"
     kind: reference
     supports: { zh: "“和罪人站在一起”是今天最常见的两种解释之一；作者本人不同意这种解释", en: "Standing with sinners is one of the two explanations most commonly offered today; the author himself does not accept it" }
-  - label: { zh: "施洗约翰（维基百科）", en: "John the Baptist (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/John_the_Baptist"
 ---
 
 ## 旷野里的声音 | A voice in the wilderness
 
-约翰是祭司撒迦利亚和伊利莎白的儿子。天使对撒迦利亚说，这孩子“必有以利亚的心志能力，行在主的前面”（路 1:17）。旧约最后一卷先知书玛拉基书说：“耶和华大而可畏之日未到以前，我必差遣先知以利亚到你们那里去”（玛 4:5）。马太福音里，耶稣说约翰就是那要来的以利亚（太 11:14）。约翰福音里，约翰说自己不是以利亚（约 1:21）。<br>
-John was the son of the priest Zacharias and his wife Elizabeth. An angel told Zacharias the child “will go before him in the spirit and power of Elijah” (Luke 1:17). Malachi, the last of the Old Testament prophets, had said, “Behold, I will send you Elijah the prophet before the great and terrible day of Yahweh comes” (Malachi 4:5). In Matthew, Jesus says that John is the Elijah who was to come (Matthew 11:14). In John's Gospel, John says that he is not Elijah (John 1:21).
+约翰是祭司撒迦利亚的儿子（路 3:2）。他在旷野生活，穿骆驼毛的衣服，吃蝗虫和野蜜（可 1:6）。他叫人悔改，就是离开罪，转向神。来的人承认自己的罪，他就在约旦河里给他们施洗，所以人叫他施洗约翰（可 1:4-5）。<br>
+John was the son of the priest Zechariah (Luke 3:2). He lived in the wilderness, wore clothes of camel's hair, and ate locusts and wild honey (Mark 1:6). He called people to repent, that is, to leave their sins and turn to God. They confessed their sins, and he baptized them in the water of the Jordan River, so people called him John the Baptist (Mark 1:4-5).
 
-约翰住在旷野，“穿骆驼毛的衣服，腰束皮带，吃的是蝗虫、野蜜”（可 1:6）。马太福音说，他就是以赛亚所说的那一位：“在旷野有人声喊着说：预备主的道，修直他的路！”（太 3:3）。<br>
-John lived in the wilderness. He “was clothed with camel's hair and a leather belt around his waist. He ate locusts and wild honey” (Mark 1:6). Matthew says he was the one Isaiah spoke of: “The voice of one crying in the wilderness, make the way of the Lord ready! Make his paths straight!” (Matthew 3:3).
+众人问他，他们当做什么。他说，有两件衣裳的人，要分给没有的人（路 3:10-11）。税吏就是收税的人，他们也来问他（路 3:12）。<br>
+The people asked him what they should do. He said that anyone with two coats should share with someone who had none (Luke 3:10-11). Tax collectors came and asked him too (Luke 3:12).
 
-## 悔改的洗礼 | A baptism of repentance
+## 耶稣来受洗 | Jesus comes to be baptized
 
-约翰“在旷野施洗，传悔改的洗礼，使罪得赦”（可 1:4）。很多人从耶路撒冷和犹太各处出来，在约旦河里承认自己的罪，受他的洗。<br>
-John came “baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins” (Mark 1:4). Many came out from Jerusalem and all Judea, confessed their sins, and were baptized by him in the Jordan.
+耶稣从加利利来，要受约翰的洗。约翰想拦住他，说自己应当受耶稣的洗。耶稣说：“我们理当这样尽诸般的义”（太 3:13-15）。<br>
+Jesus came from Galilee to be baptized by John. John tried to stop him and said that he needed to be baptized by Jesus. Jesus said, “this is the fitting way for us to fulfill all righteousness” (Matthew 3:13-15).
 
-众人问他：“我们当做什么呢？”他的回答很具体：“有两件衣裳的，就分给那没有的；有食物的，也当这样行。”他对税吏说：“除了例定的数目，不要多取。”他对兵丁说：“不要以强暴待人，也不要讹诈人，自己有钱粮就当知足”（路 3:10-14）。悔改会在每天的生活里显出来。另有一课详细讲到“悔改”是什么意思。<br>
-The crowds asked him, “What then must we do?” His answers were concrete: “He who has two coats, let him give to him who has none. He who has food, let him do likewise.” To tax collectors he said, “Collect no more than that which is appointed to you.” To soldiers he said, “Extort from no one by violence, neither accuse anyone wrongfully. Be content with your wages” (Luke 3:10-14). Repentance shows itself in daily life. The lesson on what “repent” means discusses repentance in more detail.
+耶稣从水里上来，看见神的灵仿佛鸽子落在他身上。从天上有声音说：“这是我的爱子，我所喜悦的”（太 3:16-17）。<br>
+When Jesus came up from the water, he saw the Spirit of God coming down on him like a dove. A voice from heaven said, “This is my beloved Son, with whom I am well pleased” (Matthew 3:16-17).
 
-约翰也一再说明，自己只是预备道路的人：“有一位在我以后来的，能力比我更大，我就是弯腰给他解鞋带也是不配的。我是用水给你们施洗，他却要用圣灵给你们施洗”（可 1:7-8）。<br>
-John also made clear again and again that he was only preparing the way: “After me comes he who is mightier than I, the thong of whose sandals I am not worthy to stoop down and loosen. I baptized you in water, but he will baptize you in the Holy Spirit” (Mark 1:7-8).
+新约说耶稣没有犯罪（来 4:15）。他为什么要受悔改的洗？福音书没有详细解释。一种常见的看法是，他这样做，是和罪人站在一起。<br>
+The New Testament says that Jesus did not sin (Hebrews 4:15). Why then did he receive a baptism of repentance? The Gospels do not explain it at length. One common view is that he did this to stand with sinners.
 
-## 约翰为耶稣施洗 | John baptizes Jesus
+## 众人都往他那里去 | Everyone is going to him
 
-耶稣来到约旦河，要受约翰的洗。约翰想拦住他，说：“我当受你的洗，你反倒上我这里来吗？”耶稣说：“你暂且许我，因为我们理当这样尽诸般的义”（太 3:14-15）。耶稣受了洗，从水里上来，“他就看见神的灵仿佛鸽子降下，落在他身上。从天上有声音说：这是我的爱子，我所喜悦的”（太 3:16-17）。基督徒在这里看到父、子、圣灵一同出现。<br>
-Jesus came to the Jordan to be baptized by John. John tried to stop him: “I need to be baptized by you, and you come to me?” Jesus answered, “Allow it now, for this is the fitting way for us to fulfill all righteousness” (Matthew 3:14-15). When Jesus came up out of the water, “he saw the Spirit of God descending as a dove, and coming on him. Behold, a voice out of the heavens said, ‘This is my beloved Son, with whom I am well pleased’” (Matthew 3:16-17). Christians see Father, Son, and Holy Spirit together here.
+有人猜想，约翰会不会是基督，就是神应许的君王（路 3:15）。约翰说他不是（约 1:20）。<br>
+Some people wondered whether John might be the Christ, the king God had promised (Luke 3:15). John said that he was not (John 1:20).
 
-耶稣没有罪，为什么还要受悔改的洗？福音书没有详细解释。一种常见的解释是，耶稣这样做，是和他要拯救的罪人站在一起。<br>
-Jesus had no sin, so why did he receive a baptism of repentance? The Gospels do not explain at length. One common explanation is that in doing this Jesus stood alongside the sinners he came to save.
+约翰福音说，施洗约翰看见耶稣，就说：“看哪，神的羔羊，除去世人罪孽的！”（约 1:29）。以色列人献羊羔为祭（出 29:38-39），所以这个说法让人想到献祭。第二天，约翰的两个门徒就去跟从耶稣（约 1:35-37）。<br>
+In John's Gospel, when John the Baptist saw Jesus, he said, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29). Israel offered lambs as sacrifices (Exodus 29:38-39), so these words bring a sacrifice to mind. The next day two of John's disciples went and followed Jesus (John 1:35-37).
 
-## “他必兴旺，我必衰微” | “He must increase, but I must decrease”
+后来门徒对约翰说，众人都往耶稣那里去了（约 3:26）。<br>
+Later his disciples told John that everyone was going to Jesus (John 3:26).
 
-约翰看见耶稣，就对身边的人说：“看哪，神的羔羊，除去世人罪孽的！”（约 1:29）。第二天，约翰又称耶稣为神的羔羊。他的两个门徒听见了，就去跟从耶稣，其中一个是安得烈（约 1:35-40）。后来有人告诉约翰，大家都去耶稣那里了。约翰没有嫉妒，他说：“他必兴旺，我必衰微”（约 3:30）。<br>
-When John saw Jesus, he told those around him, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29). The next day John again called Jesus the Lamb of God. Two of his disciples heard and followed Jesus; one of them was Andrew (John 1:35-40). Later John was told that everyone was going to Jesus. John was not jealous. He said, “He must increase, but I must decrease” (John 3:30).
+## 监里的问题 | A question from prison
 
-## 监里的疑问 | A question from prison
+约翰听了，满心喜乐。他说：“他必兴旺，我必衰微”（约 3:29-30）。<br>
+John was full of joy at this. He said, “He must increase, but I must decrease” (John 3:29-30).
 
-约翰责备分封的王希律安提帕：“你娶你兄弟的妻子是不合理的”（可 6:18），因此被关进监里。在监里，他打发门徒去问耶稣：“那将要来的是你吗？还是我们等候别人呢？”<br>
-John rebuked the ruler Herod Antipas: “It is not lawful for you to have your brother's wife” (Mark 6:18), and was put in prison for it. From prison he sent his disciples to ask Jesus, “Are you he who comes, or should we look for another?”
+那时管理加利利的王也叫希律。耶稣降生时的那位希律王早已死了（太 2:19）。这位希律娶了自己兄弟的妻子。约翰说这不合理，希律就把他锁在监里（可 6:17-18）。<br>
+The ruler of Galilee at that time was also called Herod. The King Herod of the time when Jesus was born had died long before (Matthew 2:19). This Herod had married his brother's wife. John told him that this was not lawful, and Herod had him bound in prison (Mark 6:17-18).
 
-耶稣没有责怪他。他叫他们回去，把看见的告诉约翰：“瞎子看见，瘸子行走，长大痲疯的洁净，聋子听见，死人复活，穷人有福音传给他们”（太 11:2-5）。这些话让人想起以赛亚书讲到神来拯救时的记号（赛 35:5-6；61:1）。耶稣还称赞约翰：“凡妇人所生的，没有一个兴起来大过施洗约翰的”（太 11:11）。<br>
-Jesus did not rebuke him. He told them to go back and tell John what they saw: “the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised up, and the poor have good news preached to them” (Matthew 11:2-5). These echo signs in Isaiah of God coming to save (Isaiah 35:5-6; 61:1). Jesus also praised John: “Among those who are born of women there has not arisen anyone greater than John the Baptizer” (Matthew 11:11).
+约翰在监里打发门徒去问耶稣：“那将要来的是你吗？还是我们等候别人呢？”（太 11:2-3）。<br>
+From prison John sent disciples to ask Jesus, “Are you he who comes, or should we look for another?” (Matthew 11:2-3).
 
-后来希律把约翰斩首了（可 6:14-29）。1 世纪的犹太历史学家约瑟夫也在《犹太古史》里写到约翰，说他是一个好人，劝犹太人行义、受洗，后来被希律安提帕关在一座名叫 Machaerus 的要塞里处死。<br>
-Later Herod had John beheaded (Mark 6:14-29). The first-century Jewish historian Josephus also writes about John in his Antiquities of the Jews, calling him a good man who urged the Jews to practise righteousness and be baptized, and saying Herod Antipas had him put to death at the fortress of Machaerus.
+## 耶稣的回答 | Jesus answers
 
-“以利亚：迦密山上的火和微小的声音”一课讲到约翰所像的那位先知。<br>
-The lesson on Elijah tells the story of the prophet John resembled.
+耶稣叫他们告诉约翰，失明的人能看见，不能走路的人能行走，穷人听见好消息（太 11:4-5）。从前先知以赛亚也写过，神来拯救的时候会有这样的事（赛 35:4-6；61:1）。<br>
+Jesus told them to tell John that blind people could see, people who could not walk were walking, and the poor were hearing good news (Matthew 11:4-5). The prophet Isaiah had written long before that such things would happen when God came to save (Isaiah 35:4-6; 61:1).
+
+耶稣又对众人说，妇人所生的，没有一个大过约翰（太 11:11）。约翰提出这样的问题，耶稣仍然称赞他。<br>
+Then Jesus told the crowd that no one born of a woman was greater than John (Matthew 11:11). John had asked such a question, and Jesus still praised him.
+
+约翰没有活着离开监牢，希律叫人把他杀了（可 6:27）。福音书没有说，耶稣为什么没有救他出来。犹太历史学家约瑟夫也写到，约翰是好人，被希律处死。<br>
+John did not leave prison alive. Herod had him killed (Mark 6:27). The Gospels do not say why Jesus did not free him. The Jewish historian Josephus also wrote that John was a good man and that Herod had him put to death.

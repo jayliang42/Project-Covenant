@@ -3,76 +3,95 @@ title:
   zh: "拿撒勒的会堂：“主的灵在我身上”"
   en: "The synagogue at Nazareth: “The Spirit of the Lord is on me”"
 summary:
-  zh: "耶稣在家乡的会堂里读以赛亚书，宣告这经今天应验了，家乡的人却要把他推下山崖。他怎样说明自己的使命。"
-  en: "In his hometown synagogue Jesus reads Isaiah and declares it fulfilled; his neighbors try to throw him off a cliff. How he described his mission."
+  zh: "耶稣回到他长大的拿撒勒，在会堂里念先知以赛亚的书，又讲到自己来做什么。家乡的人听了，态度变了。"
+  en: "Jesus goes back to Nazareth, where he grew up. In the synagogue he reads from the prophet Isaiah and says what he has come to do. As they listen, the people of his hometown change their minds."
 unit: jesus-beginning
 order: 8
 minutes: 6
 status: published
 review: checked
 art: lamp-light
+steps: true
 scripture:
   - ref: 路加福音 4:18-19
     refEn: Luke 4:18-19
     text:
       zh: "主的灵在我身上，因为他用膏膏我，叫我传福音给贫穷的人；差遣我报告：被掳的得释放，瞎眼的得看见，叫那受压制的得自由，报告神悦纳人的禧年。"
       en: "“The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed, and to proclaim the acceptable year of the Lord.”"
-  - ref: 路加福音 4:21
-    refEn: Luke 4:21
-    text:
-      zh: "耶稣对他们说：“今天这经应验在你们耳中了。”"
-      en: "He began to tell them, “Today, this Scripture has been fulfilled in your hearing.”"
 reflect:
   - { zh: "耶稣说他来是要传福音给贫穷的人，叫被掳的得释放。你觉得自己在哪方面“贫穷”或“被掳”，需要耶稣的好消息？", en: "Jesus said he came to bring good news to the poor and release to captives. In what way do you feel “poor” or “captive” and in need of his good news?" }
   - { zh: "拿撒勒人说：“这不是约瑟的儿子吗？”太熟悉耶稣，会不会也让我们看不清他是谁？", en: "The people of Nazareth said, “Isn't this Joseph's son?” Could being too familiar with Jesus keep us from seeing who he is?" }
 check:
-  - q: { zh: "耶稣在拿撒勒的会堂里念了哪一卷先知书？", en: "Which prophet's book did Jesus read in the synagogue at Nazareth?" }
+  - q: { zh: "耶稣在拿撒勒的会堂里念完以赛亚书。他怎样讲自己刚念的这段话（路 4:21）？", en: "In the synagogue at Nazareth Jesus finished reading from Isaiah. What did he say about the words he had just read (Luke 4:21)?" }
+    section: 2
     options:
-      - { zh: "耶利米书", en: "Jeremiah" }
-      - { zh: "撒迦利亚书", en: "Zechariah" }
-      - { zh: "以赛亚书", en: "Isaiah" }
+      - { zh: "从前早已应验了", en: "They came true long ago" }
+      - { zh: "到末日才会应验", en: "They will come true at the end of time" }
+      - { zh: "今天已经应验了", en: "They have come true today" }
     answer: 2
-    explain: { zh: "有人把以赛亚书交给耶稣，他打开找到一处写着：“主的灵在我身上，因为他用膏膏我，叫我传福音给贫穷的人”（路 4:17-18），出自以赛亚书 61 章。", en: "The scroll of Isaiah was handed to Jesus, and he found the place where it was written, “The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor” (Luke 4:17-18), from Isaiah 61." }
-  - q: { zh: "耶稣念完以后说了什么？", en: "What did Jesus say after reading?" }
+    explain: { zh: "以赛亚写到一个有神的灵、受神差遣的人。耶稣说，这话今天应验了。他的意思是，他就是那个人。", en: "Isaiah wrote of someone who has God's Spirit and is sent by God. Jesus said that these words had come true that day. He meant that he was that person." }
+  - q: { zh: "耶稣在拿撒勒的会堂里提到两个人：撒勒法的寡妇和叙利亚人乃缦。他们有什么相同（路 4:26-27）？", en: "In the synagogue at Nazareth Jesus spoke of two people, the widow of Zarephath and Naaman the Syrian. What did they have in common (Luke 4:26-27)?" }
+    section: 3
     options:
-      - { zh: "这经要在末日才应验", en: "This will be fulfilled at the end of days" }
-      - { zh: "这是先知对被掳的人说的", en: "This was said to the exiles" }
-      - { zh: "今天这经应验在你们耳中了", en: "Today this Scripture is fulfilled in your hearing" }
-    answer: 2
-    explain: { zh: "耶稣把书卷起来坐下，众人都定睛看他，他说：“今天这经应验在你们耳中了”（路 4:21）。他宣告以赛亚所说受膏者的工作，就从他开始。", en: "Jesus rolled up the scroll and sat down, with all eyes on him, and said, “Today, this Scripture has been fulfilled in your hearing” (Luke 4:21). He announced that the anointed one's work in Isaiah begins with him." }
-  - q: { zh: "耶稣提到撒勒法的寡妇和乃缦以后，会堂里的人怎样？", en: "After Jesus mentioned the widow of Zarephath and Naaman, how did the synagogue react?" }
-    options:
-      - { zh: "怒气满胸，要推他下山崖", en: "Filled with rage, they tried to throw him off a cliff" }
-      - { zh: "都悔改了，请他一直留下来", en: "They repented and asked him to stay" }
-      - { zh: "都称赞他讲得实在很好", en: "They praised how well he spoke" }
+      - { zh: "都不是以色列人", en: "Neither was an Israelite" }
+      - { zh: "都在拿撒勒住过", en: "Both had lived in Nazareth" }
+      - { zh: "都作过先知", en: "Both had been prophets" }
     answer: 0
-    explain: { zh: "“会堂里的人听见这话，都怒气满胸”，他们把耶稣带到山崖，要把他推下去。“他却从他们中间直行，过去了。”（路 4:28-30）", en: "When they heard this, everyone in the synagogue was filled with rage. They led Jesus to the brow of the hill to throw him down, but he passed through their midst and went away (Luke 4:28-30)." }
+    explain: { zh: "撒勒法在西顿，乃缦是叙利亚人。耶稣说，神也借以色列的先知帮助以色列以外的人。", en: "Zarephath was in Sidon, and Naaman was a Syrian. Jesus was saying that through Israel's prophets God also helped people outside Israel." }
+  - type: order
+    q: { zh: "耶稣在拿撒勒会堂里的事，请按先后排好。", en: "Put what happened at the synagogue in Nazareth in order." }
+    section: 5
+    items:
+      - { zh: "耶稣念以赛亚的书", en: "Jesus reads from Isaiah" }
+      - { zh: "耶稣说这话今天应验了", en: "Jesus says that the words have come true today" }
+      - { zh: "众人希奇他的话", en: "The people wonder at his words" }
+      - { zh: "耶稣提到寡妇和乃缦", en: "Jesus speaks of the widow and Naaman" }
+      - { zh: "众人要推他下山崖", en: "The people try to throw him off a cliff" }
+    explain: { zh: "见路加福音 4:17、4:21、4:22、4:26-27 和 4:28-29。众人先是希奇，后来才发怒。", en: "See Luke 4:17, 4:21, 4:22, 4:26-27 and 4:28-29. The people wondered at him first, and their anger came later." }
 ---
 
-## 回到长大的地方 | Back to the town where he grew up
+## 回到长大的地方 | Back where he grew up
 
-耶稣在旷野受试探以后，“满有圣灵的能力，回到加利利”（路 4:14）。“耶稣来到拿撒勒，就是他长大的地方。在安息日，照他平常的规矩进了会堂，站起来要念圣经。”（路 4:16）。“照他平常的规矩”说明耶稣习惯在安息日去会堂。“会堂：耶稣和保罗讲道的地方”一课介绍了会堂里的聚会。<br>
-After his temptation in the wilderness, “Jesus returned in the power of the Spirit into Galilee” (Luke 4:14). “He came to Nazareth, where he had been brought up. He entered, as was his custom, into the synagogue on the Sabbath day, and stood up to read” (Luke 4:16). “As was his custom” shows that Jesus regularly went to the synagogue on the Sabbath. The lesson on the synagogue describes synagogue gatherings.
+耶稣在加利利的会堂里教训人，大家都称赞他（路 4:14-15）。会堂是犹太人聚集听圣经的地方。后来他来到拿撒勒，就是他长大的地方。<br>
+Jesus was teaching in the synagogues of Galilee, and everyone praised him (Luke 4:14-15). A synagogue is a place where Jews gather to hear the Scriptures. Then he came to Nazareth, the town where he had grown up.
 
-## 主的灵在我身上 | The Spirit of the Lord is on me
+安息日是一周的第七天，人在这一天休息、敬拜神（出 20:8-10）。耶稣照平常的习惯进了会堂，站起来要念圣经（路 4:16）。有人把先知以赛亚的书交给他（路 4:17）。先知是替神说话的人，以赛亚比耶稣早好几百年。<br>
+The Sabbath is the seventh day of the week, a day to rest and worship God (Exodus 20:8-10). As he usually did, Jesus went into the synagogue, and he stood up to read (Luke 4:16). He was handed the book of the prophet Isaiah (Luke 4:17). A prophet is someone who speaks for God, and Isaiah lived hundreds of years before Jesus.
 
-有人把以赛亚的书交给他，他找到一处念道：“主的灵在我身上，因为他用膏膏我，叫我传福音给贫穷的人；差遣我报告：被掳的得释放，瞎眼的得看见，叫那受压制的得自由，报告神悦纳人的禧年。”（路 4:18-19）。这段话出自以赛亚书 61 章（赛 61:1-2）。“受膏者的主线：祭司、君王、先知和“基督””一课讲了“受膏”的意思。<br>
-He was handed the book of Isaiah and found the place, reading: “The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed, and to proclaim the acceptable year of the Lord” (Luke 4:18-19). The words come from Isaiah 61 (Isaiah 61:1-2). The lesson on the anointed thread explains what “anointed” means.
+## 他念的那段话 | The words he read
 
-“于是把书卷起来，交还执事，就坐下。会堂里的人都定睛看他。耶稣对他们说”：“今天这经应验在你们耳中了。”（路 4:20-21）。耶稣是说，以赛亚所说的那一位就是他自己。<br>
-“He closed the book, gave it back to the attendant, and sat down. The eyes of all in the synagogue were fastened on him. He began to tell them,” “Today, this Scripture has been fulfilled in your hearing” (Luke 4:20-21). Jesus was saying that he was the one Isaiah spoke of.
+耶稣念道：“主的灵在我身上，因为他用膏膏我，叫我传福音给贫穷的人”（路 4:18）。膏就是把油倒在人头上，表示神拣选了他，像大卫作王以前那样（撒上 16:12-13）。福音就是好消息。<br>
+Jesus read, “The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor” (Luke 4:18). To anoint is to pour oil on someone's head as a sign that God has chosen him, as was done to David before he was king (1 Samuel 16:12-13).
 
-## 这不是约瑟的儿子吗？ | Isn't this Joseph's son?
+这个人又要叫被掳的得释放，失明的得看见，受压制的得自由，还要报告神悦纳人的禧年（路 4:18-19）。在以色列，每五十年有一个禧年，那一年要向遍地的人宣告自由（利 25:10）。<br>
+This person would also bring release to captives, sight to the blind and freedom to the crushed, and would announce “the acceptable year of the Lord” (Luke 4:18-19). The Chinese Union Version calls it a year of jubilee. In Israel every fiftieth year was a jubilee, when liberty was proclaimed to all the people of the land (Leviticus 25:10).
 
-“众人都称赞他，并希奇他口中所出的恩言；又说”：“这不是约瑟的儿子吗？”（路 4:22）。这句话可能是惊讶，也可能是怀疑，路加没有说明。耶稣说：“我实在告诉你们，没有先知在自己家乡被人悦纳的。”（路 4:24）。“拿撒勒的约瑟：一个安静顺服的义人”一课讲了耶稣长大的家。<br>
-“All testified about him, and wondered at the gracious words which proceeded out of his mouth, and they said,” “Isn’t this Joseph’s son?” (Luke 4:22). The question may show surprise or doubt; Luke does not say which. Jesus said, “Most certainly I tell you, no prophet is acceptable in his hometown” (Luke 4:24). The lesson on Joseph of Nazareth tells of the home where Jesus grew up.
+耶稣把书卷起来，坐下。会堂里的人都看着他（路 4:20）。<br>
+Jesus closed the book and sat down. Everyone in the synagogue was looking at him (Luke 4:20).
 
-## 撒勒法的寡妇和乃缦 | The widow of Zarephath and Naaman
+## 这不是约瑟的儿子吗 | Isn't this Joseph's son?
 
-耶稣提醒他们，以利亚的时候以色列有许多寡妇，以利亚却奉差往西顿的撒勒法一个寡妇那里去；以利沙的时候以色列有许多长大麻风的，却只有叙利亚人乃缦得了洁净（路 4:25-27）。神的恩典临到了外邦人。“撒勒法的寡妇：一把面和一点油”一课和“以利沙和乃缦：在约旦河里沐浴七回”一课讲了这两件事。<br>
-Jesus reminded them that in Elijah's time there were many widows in Israel, yet Elijah was sent to a widow in Zarephath of Sidon; in Elisha's time there were many lepers in Israel, yet only Naaman the Syrian was cleansed (Luke 4:25-27). God's grace reached outsiders. The lessons on the widow of Zarephath and on Elisha and Naaman tell these stories.
+耶稣说：“今天这经应验在你们耳中了”（路 4:21）。众人希奇他的话，说：“这不是约瑟的儿子吗？”（路 4:22）。他们是惊讶，还是不信？路加没有说明。<br>
+Jesus said, “Today, this Scripture has been fulfilled in your hearing” (Luke 4:21). The people wondered at his words and said, “Isn’t this Joseph’s son?” (Luke 4:22). Were they amazed, or did they doubt him? Luke does not say.
 
-## 怒气满胸 | Filled with wrath
+耶稣说，没有先知在自己家乡被人悦纳（路 4:24）。他讲到以利亚，那是古时以色列的先知。饥荒的时候，神差他到撒勒法，去一个寡妇那里（路 4:25-26）。后来又有先知以利沙。那时有一个人的大痲疯得了洁净，他是叙利亚人乃缦（路 4:27）。<br>
+Jesus said that no prophet is accepted in his hometown (Luke 4:24). He spoke of Elijah, a prophet of Israel long before. In a famine God sent him to a widow in Zarephath (Luke 4:25-26). Later came the prophet Elisha. In his time one man was cleansed of leprosy, Naaman the Syrian (Luke 4:27).
 
-“会堂里的人听见这话，都怒气满胸”，他们把耶稣带到山崖，要把他推下去。“他却从他们中间直行，过去了。”（路 4:28-30）。耶稣的使命刚开始，就遇到了家乡人的拒绝；可是他继续往前走，去传神国的福音（路 4:43）。“旷野四十天：耶稣受试探”一课讲了这件事以前的经过。<br>
-“They were all filled with wrath in the synagogue, as they heard these things,” and they took Jesus to the brow of the hill to throw him off. “But he, passing through the middle of them, went his way” (Luke 4:28-30). At the start of his mission Jesus met rejection in his hometown, yet he went on to preach the good news of God's kingdom (Luke 4:43). The lesson on the temptation in the wilderness tells what came just before.
+## 会堂里的人发怒 | The people grow angry
+
+耶稣说，那时以色列也有许多寡妇和许多长大痲疯的人（路 4:25-27）。神却借先知帮助了两个外邦人，就是以色列以外的人。这两个故事都写在犹太人自己的圣经里（王上 17:8-16；王下 5:1-14）。<br>
+Jesus pointed out that Israel had many widows and many people with leprosy at that time (Luke 4:25-27). Yet through his prophets God helped two foreigners. Both stories stand in the Jewish people's own Scriptures (1 Kings 17:8-16; 2 Kings 5:1-14).
+
+会堂里的人听了，都怒气满胸。他们把耶稣赶出城，带到山崖，要把他推下去。耶稣从他们中间走过去，离开了（路 4:28-30）。<br>
+When they heard this, everyone in the synagogue was filled with anger. They drove Jesus out of the town and led him to a cliff to throw him off. Jesus passed through the middle of them and went away (Luke 4:28-30).
+
+这是一个会堂里、一天发生的事。不可以用它责怪犹太人。耶稣和他的门徒也是犹太人。<br>
+This happened in one synagogue on one day. It may not be used to blame the Jewish people. Jesus and his disciples were Jews too.
+
+## 他继续往前走 | He goes on
+
+耶稣离开拿撒勒，下到迦百农，在那里的会堂教训人（路 4:31-33）。他说，他也必须在别的城传神国的福音（路 4:43）。神国就是神作王。<br>
+Jesus left Nazareth and went down to Capernaum, where he taught in the synagogue (Luke 4:31-33). He said that he must preach the good news of God's Kingdom in other cities too (Luke 4:43). God's Kingdom means that God rules as king.
+
+后来有人问耶稣，他是不是那将要来的。他叫他们看他所做的事：失明的人能看见，穷人听见好消息（路 7:20-22）。这些事，他在拿撒勒已经念到了。<br>
+Later some men asked Jesus whether he was the one who was to come. He told them to look at what he was doing: blind people could see, and the poor were hearing good news (Luke 7:20-22). These were things he had read about in Nazareth.

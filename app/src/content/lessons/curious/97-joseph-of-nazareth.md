@@ -3,80 +3,100 @@ title:
   zh: "拿撒勒的约瑟：一个安静顺服的义人"
   en: "Joseph of Nazareth: a quiet, obedient, righteous man"
 summary:
-  zh: "马利亚的丈夫约瑟没有留下一句话，却在困难中一次次照着神的指示去做，保护耶稣。一个安静顺服的义人。"
-  en: "Mary's husband Joseph left no recorded words, yet again and again obeyed God's guidance in hardship to protect Jesus. A quiet, obedient righteous man."
+  zh: "马利亚的丈夫约瑟一次次照着神的指示去做，保护了她和耶稣。福音书没有记下他说的一句话，只记下他做的事。"
+  en: "Mary's husband Joseph does what God tells him again and again, and protects her and Jesus. The Gospels quote no word of his. They tell what he did."
 unit: jesus-beginning
 order: 4
-minutes: 6
+minutes: 5
 status: published
 review: checked
 art: bethlehem-star
+steps: true
 scripture:
-  - ref: 马太福音 1:19
-    refEn: Matthew 1:19
+  - ref: 马太福音 1:18
+    refEn: Matthew 1:18
     text:
-      zh: "她丈夫约瑟是个义人，不愿意明明地羞辱她，想要暗暗地把她休了。"
-      en: "Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly."
-  - ref: 马太福音 2:14
-    refEn: Matthew 2:14
-    text:
-      zh: "约瑟就起来，夜间带着小孩子和他母亲往埃及去，"
-      en: "He arose and took the young child and his mother by night, and departed into Egypt,"
+      zh: "耶稣基督降生的事记在下面：他母亲马利亚已经许配了约瑟，还没有迎娶，马利亚就从圣灵怀了孕。"
+      en: "Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit."
 reflect:
   - { zh: "约瑟在还不明白的时候，先想到不要羞辱马利亚。你在困难中怎样顾及别人的尊严？", en: "Before he understood what was happening, Joseph's first thought was not to shame Mary. How do you protect others' dignity in hard situations?" }
   - { zh: "约瑟在福音书里没有留下一句话，只留下了行动。你认识这样安静做事的人吗？", en: "Joseph speaks no word in the Gospels; only his actions remain. Do you know someone who acts quietly like that?" }
 check:
-  - q: { zh: "约瑟听说马利亚怀孕，起初打算怎样做？", en: "When Joseph learned Mary was pregnant, what did he first intend to do?" }
+  - q: { zh: "约瑟知道和他订婚的马利亚怀了孕，孩子不是他的。他起初打算怎样做（太 1:19）？", en: "Joseph learned that Mary, who was engaged to him, was pregnant, and the child was not his. What did he first intend to do (Matthew 1:19)?" }
+    section: 1
     options:
-      - { zh: "照常娶她，不问原因", en: "Marry her anyway without asking" }
-      - { zh: "暗暗地把她休了", en: "Divorce her quietly" }
-      - { zh: "在会堂里公开指控她", en: "Accuse her publicly in the synagogue" }
-    answer: 1
-    explain: { zh: "约瑟是个义人，“不愿意明明地羞辱她，想要暗暗地把她休了”（太 1:19）。他正思念这事，天使在梦中叫他不要怕，把马利亚娶过来。", en: "Joseph, a righteous man, did not want to shame her publicly and intended to divorce her quietly (Matthew 1:19). As he considered this, an angel in a dream told him not to fear taking Mary as his wife." }
-  - q: { zh: "天使在梦中警告约瑟以后，约瑟怎样做？", en: "After the angel warned Joseph in a dream, what did he do?" }
+      - { zh: "把这件事告诉大家", en: "Tell everyone about it" }
+      - { zh: "马上把她娶过来", en: "Marry her at once" }
+      - { zh: "悄悄地和她分开", en: "Part from her quietly" }
+    answer: 2
+    explain: { zh: "马太说约瑟是个义人，不愿意当众羞辱她，所以想暗暗地把她休了，就是悄悄地和她分开。", en: "Matthew says that Joseph was a righteous man and did not want to shame her in public. So he intended to end the engagement quietly." }
+  - q: { zh: "希律王死后，约瑟带着马利亚和耶稣从埃及回来。他为什么不敢住在犹太（太 2:22）？", en: "After King Herod died, Joseph came back from Egypt with Mary and Jesus. Why was he afraid to live in Judea (Matthew 2:22)?" }
+    section: 3
     options:
-      - { zh: "带着全家回到拿撒勒躲起来", en: "Took the family back to Nazareth to hide" }
-      - { zh: "夜间带着孩子和母亲往埃及去", en: "Took the child and his mother to Egypt by night" }
-      - { zh: "先去耶路撒冷圣殿向祭司求助", en: "Went first to the priests at the Jerusalem temple" }
-    answer: 1
-    explain: { zh: "天使说希律要寻找孩子除灭他，约瑟“就起来，夜间带着小孩子和他母亲往埃及去”（太 2:14），直到希律死了。马太说这应验了“我从埃及召出我的儿子”。", en: "The angel warned that Herod would seek to kill the child, and Joseph rose and took the child and his mother by night into Egypt (Matthew 2:14), staying until Herod died. Matthew says this fulfilled “Out of Egypt I called my son.”" }
-  - q: { zh: "这一课说，约瑟每次在梦中得到指示以后怎样做？", en: "According to this lesson, what did Joseph do each time he was instructed in a dream?" }
-    options:
-      - { zh: "照着去做", en: "Did as he was told" }
-      - { zh: "先找人商量再说", en: "Talked it over with others first" }
-      - { zh: "等第二个梦再决定", en: "Waited for a second dream" }
+      - { zh: "在那里作王的是希律的儿子", en: "Herod's son was king there" }
+      - { zh: "那里正有一场大饥荒", en: "There was a great famine there" }
+      - { zh: "那里的亲族不肯收留他们", en: "His relatives there would not take them in" }
     answer: 0
-    explain: { zh: "这一课说，马太福音的这几章里，约瑟四次在梦中得到指示，每一次都照着去做。“约瑟醒了，起来，就遵着主使者的吩咐把妻子娶过来”（太 1:24）。", en: "The lesson says that in these chapters of Matthew, Joseph is instructed in dreams four times, and each time he does as he is told. When Joseph woke, he did as the angel of the Lord commanded and took Mary as his wife (Matthew 1:24)." }
+    explain: { zh: "亚基老接着父亲希律作王，约瑟就怕往那里去。他在梦中又得到指示，便往加利利去了。", en: "Archelaus had become king after his father Herod, and Joseph was afraid to go there. He was warned in another dream and went to Galilee." }
+  - q: { zh: "耶稣出生以后，约瑟和马利亚在圣殿里献上两只鸟。律法原来要一只羊羔和一只鸟。从利未记 12:8 看，他们的献祭说明什么（路 2:24）？", en: "After Jesus was born, Joseph and Mary offered two birds in the temple. The law asked for a lamb and a bird. What does their offering show, going by Leviticus 12:8 (Luke 2:24)?" }
+    section: 4
+    options:
+      - { zh: "他们的家离圣殿很远", en: "Their home was far from the temple" }
+      - { zh: "他们没有钱献一只羊羔", en: "They could not afford a lamb" }
+      - { zh: "他们生的是头一个孩子", en: "The child was their first" }
+    answer: 1
+    explain: { zh: "利未记 12:8 说，献不起羊羔的母亲，可以献两只斑鸠或两只雏鸽。这说明他们家里不富裕。", en: "Leviticus 12:8 says that a mother who cannot afford a lamb may bring two turtledoves or two young pigeons. So the family was not well off." }
+  - type: order
+    q: { zh: "把约瑟做的事，按马太福音 1 至 2 章的先后排好。", en: "Put what Joseph did in the order of Matthew 1 to 2." }
+    section: 5
+    items:
+      - { zh: "把马利亚娶过来", en: "He takes Mary as his wife" }
+      - { zh: "给孩子起名叫耶稣", en: "He names the child Jesus" }
+      - { zh: "夜里带他们往埃及去", en: "He takes them to Egypt by night" }
+      - { zh: "带他们回以色列地", en: "He brings them back to the land of Israel" }
+      - { zh: "住在拿撒勒", en: "He settles in Nazareth" }
+    explain: { zh: "见马太福音 1:24、1:25、2:14、2:21 和 2:23。约瑟四次在梦中得到指示，每次都照着做了。", en: "See Matthew 1:24, 1:25, 2:14, 2:21 and 2:23. Joseph was guided in four dreams, and each time he did as he was told." }
 ---
 
-## 一个义人的难题 | A righteous man's dilemma
+## 一个很难的决定 | A hard decision
 
-“耶稣基督降生的事记在下面：他母亲马利亚已经许配了约瑟，还没有迎娶，马利亚就从圣灵怀了孕。她丈夫约瑟是个义人，不愿意明明地羞辱她，想要暗暗地把她休了”（太 1:18-19）。<br>
-“Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit. Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly” (Matthew 1:18-19).
+马利亚和约瑟订了婚，还没有一同住。这时马利亚怀了孕。马太福音告诉读者，这是从圣灵，就是神的灵来的（太 1:18）。约瑟还不知道这一点。<br>
+Mary and Joseph were engaged and not yet living together. Then Mary was found to be pregnant. Matthew's Gospel tells the reader that this was by the Holy Spirit, God's own Spirit (Matthew 1:18). Joseph did not know this yet.
 
-约瑟面对一件他无法理解、也让他很为难的事。他的“义”，表现在他不愿意让马利亚受公开的羞辱。<br>
-Joseph faced something he could not understand and that put him in a painful position. His righteousness showed in his unwillingness to see Mary publicly shamed.
+他们的订婚很郑重，马太已经称约瑟为“她丈夫”（太 1:19）。马太又说约瑟是个义人，就是愿意照神的心意生活的人。现在他要决定怎么办。<br>
+Their engagement was a serious bond, and Matthew already calls Joseph “her husband” (Matthew 1:19). Matthew also says that Joseph was a righteous man, one who wanted to live as God wishes. Now he had to decide what to do.
 
-## 醒了就照着做 | He woke and obeyed
+## 第一个梦 | The first dream
 
-“正思念这事的时候，有主的使者向他梦中显现”，说：“大卫的子孙约瑟，不要怕！只管娶过你的妻子马利亚来，因她所怀的孕是从圣灵来的。”天使又说：“你要给他起名叫耶稣，因他要将自己的百姓从罪恶里救出来”（太 1:20-21）。<br>
-“But when he thought about these things, behold, an angel of the Lord appeared to him in a dream,” saying, “Joseph, son of David, don't be afraid to take to yourself Mary, your wife, for that which is conceived in her is of the Holy Spirit.” The angel added, “You shall name him Jesus, for it is he who shall save his people from their sins” (Matthew 1:20-21).
+约瑟不愿意当众羞辱马利亚，想悄悄地和她分开（太 1:19）。他正在想这事，天使在梦中对他说，不要怕，把马利亚娶过来，因为她所怀的孕是从圣灵来的。她要生一个儿子，约瑟要给他起名叫耶稣，“因他要将自己的百姓从罪恶里救出来”（太 1:20-21）。<br>
+Joseph did not want to shame Mary in public, and he meant to part from her quietly (Matthew 1:19). While he was thinking about it, an angel spoke to him in a dream. The angel told him not to be afraid to take Mary as his wife, because the child in her was from the Holy Spirit. She would have a son, and Joseph was to name him Jesus, “for it is he who shall save his people from their sins” (Matthew 1:20-21).
 
-“约瑟醒了，起来，就遵着主使者的吩咐把妻子娶过来”（太 1:24）。马太福音的这几章里，约瑟四次在梦中得到指示（太 1:20；2:13；2:19；2:22），每一次都照着去做。前三次，经文都说他“起来”（太 1:24；2:14；2:21）。<br>
-“Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself” (Matthew 1:24). In these chapters of Matthew, Joseph receives guidance in dreams four times (Matthew 1:20; 2:13; 2:19; 2:22), and each time he does what he is told. The first three times, the text says he “arose” (Matthew 1:24; 2:14; 2:21).
+约瑟醒了，就照天使的话把马利亚娶过来。孩子生下来，他给他起名叫耶稣（太 1:24-25）。<br>
+When Joseph woke up, he took Mary as his wife, as the angel had said. When the child was born, he named him Jesus (Matthew 1:24-25).
 
-## 夜里逃往埃及 | Fleeing to Egypt by night
+## 夜里往埃及去 | To Egypt by night
 
-天使说：“起来！带着小孩子同他母亲逃往埃及，住在那里，等我吩咐你；因为希律必寻找小孩子，要除灭他。”“约瑟就起来，夜间带着小孩子和他母亲往埃及去”（太 2:13-14）。希律死了以后，他又照着指示带他们回到以色列地（太 2:19-21）。他在梦中又得到指示，就往加利利去，住在拿撒勒（太 2:22-23）。<br>
-The angel said, “Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.” “He arose and took the young child and his mother by night, and departed into Egypt” (Matthew 2:13-14). After Herod died, he again followed instructions and brought them back to the land of Israel (Matthew 2:19-21). Warned in another dream, he went to Galilee and settled in Nazareth (Matthew 2:22-23).
+希律王听说有一个孩子生下来要作犹太人的王，就想杀他。天使又在梦中对约瑟说，要带孩子和他母亲逃往埃及。约瑟当夜就起来，带他们走了（太 2:2-3、13-14）。这一家人成了逃难的人。<br>
+King Herod heard that a child had been born to be King of the Jews, and he wanted to kill him. In another dream the angel told Joseph to flee to Egypt with the child and his mother. Joseph got up that same night and took them away (Matthew 2:2-3, 13-14). The family were now refugees.
 
-## 普通的家，敬虔的生活 | An ordinary home, a godly life
+希律死了以后，天使在梦中叫约瑟回以色列地去，他就带他们回去（太 2:19-21）。可是他不敢住在犹太。<br>
+After Herod died, the angel told Joseph in a dream to go back to the land of Israel, and he brought them back (Matthew 2:19-21). But he was afraid to live in Judea.
 
-约瑟和马利亚按着律法把孩子献给主，献上“一对斑鸠，或用两只雏鸽”（路 2:24）。律法说，这是献不起羊羔的人可以献的（利 12:8）。他们“每年到逾越节”就上耶路撒冷去（路 2:41）。耶稣在拿撒勒长大，“并且顺从他们”（路 2:51）。人们后来说耶稣是“木匠的儿子”（太 13:55）。<br>
-Joseph and Mary presented the child to the Lord according to the law, offering “A pair of turtledoves, or two young pigeons” (Luke 2:24), the offering the law allowed for those who could not afford a lamb (Leviticus 12:8). They went to Jerusalem “every year ... at the feast of the Passover” (Luke 2:41). Jesus grew up in Nazareth and “was subject to them” (Luke 2:51). People later called him “the carpenter's son” (Matthew 13:55).
+## 拿撒勒的一家人 | A family in Nazareth
 
-福音书以后很少再提到约瑟。他没有留下一句话，却留下了一个义人安静顺服的样子。“他向你所要的是什么呢？只要你行公义，好怜悯，存谦卑的心，与你的神同行”（弥 6:8）。<br>
-After this the Gospels say little more about Joseph. He left no recorded words, yet he left the example of a righteous man's quiet obedience. “What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?” (Micah 6:8).
+约瑟在梦中又得到指示，就往加利利去，住在拿撒勒（太 2:22-23）。<br>
+Joseph was guided by another dream. He went to Galilee, and they lived in Nazareth (Matthew 2:22-23).
 
-“耶稣的降生：圣诞节在纪念什么？”一课讲耶稣降生的故事，“童女怀孕：圣经怎样说，学者怎样争论？”一课讨论童女怀孕。<br>
-The lesson on the birth of Jesus tells the Christmas story, and the lesson on the virgin birth discusses that question.
+路加福音也讲到这个家。耶稣还是婴孩的时候，约瑟和马利亚带他到耶路撒冷的圣殿去，献上两只鸟（路 2:22-24）。他们每年上耶路撒冷去过逾越节，就是记念以色列人出埃及的节期（路 2:41；出 12:14、17）。<br>
+Luke's Gospel also tells of this family. When Jesus was a baby, Joseph and Mary took him to the temple in Jerusalem and offered two birds (Luke 2:22-24). Every year they went to Jerusalem for the Passover, the feast that remembers how Israel left Egypt (Luke 2:41; Exodus 12:14, 17).
+
+耶稣十二岁那年留在圣殿里，约瑟和马利亚伤心地找他（路 2:42-48）。后来有人称耶稣为“木匠的儿子”（太 13:55）。<br>
+The year Jesus was twelve, he stayed behind in the temple, and Joseph and Mary searched for him anxiously (Luke 2:42-48). Later people called Jesus “the carpenter’s son” (Matthew 13:55).
+
+## 没有留下话的人 | A man whose words are not recorded
+
+福音书没有记下约瑟说的一句话，也没有说他后来怎样了。我们知道的是他做的事。他不愿意羞辱马利亚。危险来的时候，他带着家人离开。<br>
+The Gospels quote no word that Joseph spoke, and they do not say what became of him. What we know is what he did. He did not want to shame Mary. When danger came, he took his family away from it.
+
+马太讲约瑟的梦，是讲神怎样保护这个孩子。这不是叫人今天照着自己的梦作决定。<br>
+Matthew tells of Joseph's dreams to show how God protected this child. The story does not tell people today to make decisions by their dreams.
