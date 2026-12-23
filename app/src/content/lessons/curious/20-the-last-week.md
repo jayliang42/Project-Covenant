@@ -105,8 +105,8 @@ On the Sabbath the women who had followed him rested (Luke 23:56). After the Sab
 福音书没有给每件事写明日子。它们说，耶稣死在安息日的前一天，就是星期五（可 15:42）；安息日过后的清早，坟墓已经空了（可 16:1-2、6）。<br>
 The Gospels do not give a day for every event. They say that Jesus died on the day before the Sabbath, which is Friday (Mark 15:42). Early on the day after the Sabbath the tomb was already empty (Mark 16:1-2, 6).
 
-有一处，几卷书的日子看起来不同。马太、马可和路加说，最后的晚餐是逾越节的筵席（可 14:12-16）。约翰说，第二天早晨，逾越节的筵席还没有吃（约 18:28）。<br>
-At one point the books seem to differ. Matthew, Mark and Luke say that the Last Supper was the Passover meal (Mark 14:12-16). John says that on the next morning the Passover had not yet been eaten (John 18:28).
+有一处，几卷书的日子看起来不同。马太、马可和路加说，最后的晚餐是逾越节的筵席（可 14:12-16）。约翰写到第二天早晨，带耶稣去见彼拉多的人还等着吃逾越节的筵席（约 18:28）。<br>
+At one point the books seem to differ. Matthew, Mark and Luke say that the Last Supper was the Passover meal (Mark 14:12-16). John writes that on the next morning the men who took Jesus to Pilate were still waiting to eat the Passover meal (John 18:28).
 
 许多教会每年记念这一周：棕枝主日记念耶稣进城，受难日记念他的死，复活节记念他复活。<br>
 Many churches remember this week every year. Palm Sunday recalls the entry into the city, Good Friday his death, and Easter his resurrection.

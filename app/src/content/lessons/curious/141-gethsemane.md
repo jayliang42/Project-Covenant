@@ -85,7 +85,7 @@ Jesus came back and found the three disciples sleeping. He said, “The spirit i
 耶稣第二次去祷告：“我父啊，这杯若不能离开我，必要我喝，就愿你的意旨成全”（太 26:42）。他一共祷告了三次，门徒还是睡着（太 26:43-45）。<br>
 Jesus went to pray a second time: “My Father, if this cup can’t pass away from me unless I drink it, your desire be done” (Matthew 26:42). He prayed three times in all, and the disciples went on sleeping (Matthew 26:43-45).
 
-## 灯笼和刀棒 | Lanterns and clubs
+## 刀和棒 | Swords and clubs
 
 犹大来了，带着许多拿刀棒的人。他们是祭司长和长老派来的（太 26:47）。犹大和耶稣亲嘴，让他们知道要捉拿谁（太 26:48-49）。<br>
 Judas came with many men who carried swords and clubs. The chief priests and elders had sent them (Matthew 26:47). Judas kissed Jesus to show them whom to seize (Matthew 26:48-49).

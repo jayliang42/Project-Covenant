@@ -19,7 +19,7 @@ scripture:
       zh: "耶稣说了这话，心里忧愁，就明说：“我实实在在地告诉你们，你们中间有一个人要卖我了。”门徒彼此对看，猜不透所说的是谁。"
       en: "When Jesus had said this, he was troubled in spirit, and testified, “Most certainly I tell you that one of you will betray me.” The disciples looked at one another, perplexed about whom he spoke."
 reflect:
-  - { zh: "晚饭的席上，没有人看出是犹大。这件事让你想到什么？", en: "At the supper no one saw that it was Judas. What does that make you think about?" }
+  - { zh: "耶稣说有一个人要卖他，门徒猜不透说的是谁。这件事让你想到什么？", en: "When Jesus said that one of them would betray him, the disciples could not tell whom he meant. What does that make you think about?" }
   - { zh: "你做错了事以后，会去找谁？", en: "When you have done something wrong, to whom do you go?" }
 check:
   - q: { zh: "耶稣的门徒犹大去见祭司长，要把耶稣交给他们。按马太福音，他问了他们什么（太 26:15）？", en: "Judas, a disciple of Jesus, went to the chief priests to hand Jesus over. In Matthew's Gospel, what did he ask them (Matthew 26:15)?" }

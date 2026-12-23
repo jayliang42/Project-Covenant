@@ -39,13 +39,13 @@ check:
     answer: 0
     explain: { zh: "耶稣说：“要向他们行善随时都可以”（可 14:7）。这句话没有免去人帮助穷人的责任。", en: "Jesus said, “whenever you want to, you can do them good” (Mark 14:7). These words do not free anyone from helping the poor." }
   - type: match
-    q: { zh: "福音书讲到几次有人用香膏抹耶稣。每一章怎样写？", en: "The Gospels tell of women who anointed Jesus with ointment. What does each chapter say?" }
+    q: { zh: "福音书讲到有女人用香膏抹耶稣。每一章怎样写？", en: "The Gospels tell of women who anointed Jesus with ointment. What does each chapter say?" }
     section: 5
     pairs:
       - { left: { zh: "马可福音 14 章", en: "Mark 14" }, right: { zh: "一个没有写名字的女人，浇在他头上", en: "A woman without a name, on his head" } }
       - { left: { zh: "约翰福音 12 章", en: "John 12" }, right: { zh: "拉撒路的姊妹马利亚，抹他的脚", en: "Mary, the sister of Lazarus, on his feet" } }
       - { left: { zh: "路加福音 7 章", en: "Luke 7" }, right: { zh: "一个流泪的女人，在法利赛人家里", en: "A weeping woman, in a Pharisee's house" } }
-    explain: { zh: "见马可福音 14:3、约翰福音 12:3 和路加福音 7:37-38。路加福音 7 章的事发生得早得多，那个女人也没有写名字。", en: "See Mark 14:3, John 12:3 and Luke 7:37-38. The event in Luke 7 comes much earlier, and that woman is not named either." }
+    explain: { zh: "见马可福音 14:3、约翰福音 12:3 和路加福音 7:37-38。路加把这件事写在他书里早得多的地方，那个女人也没有写名字。", en: "See Mark 14:3, John 12:3 and Luke 7:37-38. Luke tells of this event much earlier in his book, and that woman is not named either." }
 sources:
   - label: { zh: "马可福音 14:3 注释汇编（Bible Hub）", en: "Commentaries on Mark 14:3 (Bible Hub)" }
     url: "https://biblehub.com/commentaries/mark/14-3.htm"

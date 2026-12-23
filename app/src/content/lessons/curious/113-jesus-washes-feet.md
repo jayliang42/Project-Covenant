@@ -90,7 +90,7 @@ Jesus also knew who would betray him (John 13:11). It was the disciple Judas, an
 ## 彼此洗脚 | One another's feet
 
 耶稣穿上外衣，又坐下。他说，他是他们的主，他们的夫子，尚且洗他们的脚，他们也当彼此洗脚。他给他们作了榜样（约 13:12-15）。照这话，每个门徒都要服事人，也让人服事。<br>
-Jesus put his outer garment back on and sat down. He said that he was their Lord and Teacher and had washed their feet, so they also ought to wash one another's feet. He had given them an example (John 13:12-15). By these words every disciple serves others, and lets others serve him.
+Jesus put his outer garment back on and sat down. He said that he was their Lord and Teacher and had washed their feet, so they also ought to wash one another's feet. He had given them an example (John 13:12-15). By these words every disciple is to serve others, and to let others serve him.
 
 路加福音说，在这顿晚饭上，门徒还争论谁为大。耶稣说：“我在你们中间如同服事人的”（路 22:24、27）。今天，许多传统的基督徒在复活节前的星期四举行洗脚礼。<br>
 Luke's Gospel says that at this supper the disciples also argued about who was the greatest. Jesus said, “I am among you as one who serves” (Luke 22:24, 27). Today Christians of many traditions hold a foot-washing on the Thursday before Easter.

@@ -52,11 +52,11 @@ sources:
   - label: { zh: "寡妇的小钱（桑佛德大学图书馆特藏）", en: "The Widow's Mite (Samford University Library, Special Collection)" }
     url: "https://library.samford.edu/special/treasures/2005/mite.html"
     kind: reference
-    supports: { zh: "这种小钱叫勒普顿，是新约时代用的最小的钱币，值一个银钱的六十四分之一；一个银钱是工人一天的工钱", en: "The coin, called a lepton, was the smallest used in New Testament times and worth 1/64 of a denarius; a denarius was a worker's daily wage" }
+    supports: { zh: "这种小钱叫勒普顿，是新约时代用的最小的钱币；一个银钱是工人一天的工钱。那一页说一个勒普顿值六十四分之一个银钱，课文用的是 Kubiś 的算法", en: "The coin, called a lepton, was the smallest used in New Testament times; a denarius was a worker's daily wage. The page gives a lepton as 1/64 of a denarius; the lesson follows Kubiś" }
   - label: { zh: "Adam Kubiś，“穷寡妇的小钱：马可福音 12:41-44”（The Biblical Annals，2013 年）", en: "Adam Kubiś, “The Poor Widow's Mites. A Contextual Reading of Mark 12:41-44” (The Biblical Annals, 2013)" }
     url: "https://bazhum.muzhp.pl/media/texts/the-biblical-annals/2013-tom-3-numer-2/the_biblical_annals-r2013-t3-n2-s339-381.pdf"
     kind: reference
-    supports: { zh: "两种理解：传统的理解认为耶稣称赞寡妇；1982 年 Wright 等人提出，耶稣是在为她叹息，并且用前后的经文作理由", en: "Two readings: the traditional one, that Jesus praises the widow; and the one proposed by Wright in 1982, that he laments what happens to her, argued from the passages before and after" }
+    supports: { zh: "一个勒普顿值一百二十八分之一个银钱，两个就是六十四分之一（注 31）。两种理解：传统的理解认为耶稣称赞寡妇；1982 年 Wright 等人提出，耶稣是在为她叹息，并且用前后的经文作理由", en: "A lepton was 1/128 of a denarius, so two make 1/64 (note 31). Two readings: the traditional one, that Jesus praises the widow; and the one proposed by Wright in 1982, that he laments what happens to her, argued from the passages before and after" }
 ---
 
 ## 要防备的人 | Whom to beware of
@@ -72,8 +72,8 @@ Jesus said that they devoured widows' houses, and made long prayers for show (Ma
 耶稣在圣殿的银库对面坐下，看众人投钱。好些财主投了许多钱（可 12:41）。<br>
 Jesus sat down opposite the temple treasury and watched people put in their money. Many rich people put in a lot (Mark 12:41).
 
-一个穷寡妇也来了，投了两个小钱（可 12:42）。这种小钱叫勒普顿，是当时用的最小的钱币。两个加起来，大约是工人一天工钱的三十二分之一。<br>
-A poor widow came too, and put in two small coins (Mark 12:42). This coin was called a lepton, and it was the smallest coin in use at the time. Two of them made about one thirty-second of a worker's pay for a day.
+一个穷寡妇也来了，投了两个小钱（可 12:42）。这种小钱叫勒普顿，是当时用的最小的钱币。两个加起来，大约是工人一天工钱的六十四分之一。<br>
+A poor widow came too, and put in two small coins (Mark 12:42). This coin was called a lepton, and it was the smallest coin in use at the time. Two of them made about one sixty-fourth of a worker's pay for a day.
 
 ## 耶稣说的话 | What Jesus said
 
@@ -98,5 +98,5 @@ Mark does not say what became of the widow, and he does not explain in what spir
 没有人可以用这个故事逼你给钱。如果有人这样催你，你可以说“不”。先付自己和家里人吃饭、住房、看病的钱，并且告诉一个信任的人。<br>
 No one may use this story to press you for money. If someone does, you can say no. Pay first for food, housing and medical care for yourself and your family, and tell someone you trust.
 
-保罗写信给教会说，各人要随本心所酌定的给，“不要作难，不要勉强”（林后 9:7）。他也说，神悦纳人，是照人所有的，不照人所没有的（林后 8:12）。写给提摩太的信也说，教会要救济没有依靠的寡妇（提前 5:16）。<br>
+保罗写信给教会说，各人要随本心所酌定的给，“不要作难，不要勉强”（林后 9:7）。他也说，人的奉献蒙悦纳，是照他所有的，不照他所没有的（林后 8:12）。写给提摩太的信也说，教会要救济没有依靠的寡妇（提前 5:16）。<br>
 Paul wrote to a church that each person should give as he has decided in his heart, “not grudgingly or under compulsion” (2 Corinthians 9:7). He also said that a gift is acceptable according to what a person has, not according to what a person does not have (2 Corinthians 8:12). The first letter to Timothy says that the church should support widows who have no one else (1 Timothy 5:16).
