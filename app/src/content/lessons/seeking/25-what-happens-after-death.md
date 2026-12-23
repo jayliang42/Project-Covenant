@@ -40,13 +40,13 @@ check:
     section: 4
     pairs:
       - left: { zh: "长老会的信条", en: "The Presbyterian confession" }
-        right: { zh: "灵魂立刻到神那里", en: "The soul goes at once to God" }
+        right: { zh: "灵魂不用等，就在神那里", en: "The soul is with God without delay" }
       - left: { zh: "天主教", en: "The Catholic Church" }
-        right: { zh: "有些人先要经过炼净", en: "Some are first purified" }
+        right: { zh: "得救的人，有的还要洁净", en: "Some of the saved still need cleansing" }
       - left: { zh: "东正教的教理问答", en: "An Orthodox catechism" }
-        right: { zh: "预先尝到将来的福乐", en: "A foretaste of joy to come" }
+        right: { zh: "福乐先尝到一点", en: "A first taste of the joy" }
       - left: { zh: "基督复临安息日会", en: "Seventh-day Adventists" }
-        right: { zh: "没有知觉，直到复活", en: "Unconscious until the resurrection" }
+        right: { zh: "像睡着了，什么都不知道", en: "Like sleep, knowing nothing" }
     explain: { zh: "圣经对这段时间说得不多，所以各教会的理解不同。这四个教会都相信将来身体复活。", en: "The Bible says little about this time, so the churches understand it differently. All four believe that the body will be raised." }
   - q: { zh: "帖撒罗尼迦的一些信徒失去了亲友，保罗写信给他们（帖前 4:13-14）。下面哪一项合乎他的话？", en: "Some believers in Thessalonica had lost people they loved, and Paul wrote to them (1 Thessalonians 4:13-14). Which of these fits what he says?" }
     section: 5
@@ -84,8 +84,8 @@ sources:
 如果你刚刚失去亲人，可以慢慢读，也可以改天再读。<br>
 If you have just lost someone, you can read slowly, or leave this for another day.
 
-圣经说，死是跟着罪来到世界的（罗 5:12）。这讲的是全人类。一座楼倒下来压死了十八个人，耶稣说，他们并不比别人更有罪（路 13:4-5）。<br>
-The Bible says that death came into the world with sin (Romans 5:12). This is about all humanity. When a tower fell and killed eighteen people, Jesus said that they were no worse than others (Luke 13:4-5).
+圣经说，死是跟着罪来到世界的（罗 5:12）。这讲的是全人类。一座楼倒下来压死了十八个人，耶稣说，他们并不比别人更有罪；他接着劝听的人自己悔改（路 13:4-5）。<br>
+The Bible says that death came into the world with sin (Romans 5:12). This is about all humanity. When a tower fell and killed eighteen people, Jesus said that they were no worse than others, and he then called his listeners to repent themselves (Luke 13:4-5).
 
 耶稣的朋友拉撒路死了，耶稣也哭了（约 11:35）。<br>
 When his friend Lazarus died, Jesus wept (John 11:35).
@@ -103,8 +103,8 @@ Many people do not believe that Jesus was raised. That is a question you can loo
 经文对这段时间说得不多。耶稣对同钉的一个犯人说：“今日你要同我在乐园里了”（路 23:43）。圣经也常说，信徒死了是“睡了”（帖前 4:13）。<br>
 The Bible says little about this time. Jesus told a criminal who was crucified beside him, “today you will be with me in Paradise” (Luke 23:43). The New Testament also often says that believers who have died “have fallen asleep” (1 Thessalonians 4:13).
 
-保罗说，他情愿离世，和基督同在。他接着说，他活着对别人更要紧，所以他要留下来（腓 1:23-25）。<br>
-Paul says that he would like to depart and be with Christ. He goes on to say that others need him alive, and so he will stay (Philippians 1:23-25).
+保罗坐牢，可能被处死。他盼望死后和基督同在，也相信自己会活下去，继续帮助人（腓 1:13-25）。<br>
+Paul was in prison and might be put to death. He hoped to be with Christ after death, and he was confident that he would live on and go on helping people (Philippians 1:13-25).
 
 ## 几种看法 | Several views
 
@@ -125,11 +125,14 @@ All these churches believe that the body will be raised.
 
 ## 如果你失去了亲人 | If you have lost someone
 
+你可以哭，可以想念他。<br>
+You may weep, and you may miss them.
+
 圣经也说，人死后有审判（来 9:27）。耶稣应许信他的人必复活（约 11:25）。对没有信的人会怎样，基督徒看法不同。<br>
 The Bible also says that judgment follows death (Hebrews 9:27). Jesus promises that those who believe in him will live again (John 11:25). About those who did not believe, Christians have different views.
 
 没有人能告诉你，你爱的人现在在哪里。你不用替神下判断。亚伯拉罕问过神：“审判全地的主岂不行公义吗？”（创 18:25）。有的基督徒就把这个问题交给神。<br>
 Nobody can tell you where the person you love is now. You do not have to judge in God's place. Abraham once asked God, “Shouldn’t the Judge of all the earth do right?” (Genesis 18:25). Some Christians leave the question with God.
 
-你可以哭，可以想念他。请找信任的人陪你。如果你有伤害自己的念头，请马上联系当地的紧急服务或危机热线。<br>
-You may weep, and you may miss them. Let someone you trust be with you. If you have thoughts of harming yourself, contact your local emergency services or a crisis line right away.
+请找信任的人陪你。如果你有伤害自己的念头，请马上联系当地的紧急服务或危机热线。<br>
+Let someone you trust be with you. If you have thoughts of harming yourself, contact your local emergency services or a crisis line right away.

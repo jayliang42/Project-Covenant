@@ -89,7 +89,7 @@ sources:
   - label: { zh: "宗教多样性的理论（互联网哲学百科）", en: "Theories of Religious Diversity (Internet Encyclopedia of Philosophy)" }
     url: "https://iep.utm.edu/reli-div/"
     kind: reference
-    supports: { zh: "希克的看法、别人的批评和他的回答（第 2 节）；排他论（第 3 节）；拉纳的看法，以及新教徒中间的不同看法（第 4 节）", en: "Hick's view, the criticism of it and his reply (section 2); exclusivism (section 3); Rahner's view, and the different views among Protestants (section 4)" }
+    supports: { zh: "希克的看法、别人的批评和他的回答（第 2 节）；排他论，包括“人必须明确知道福音才能得救”的看法（第 3 节）；拉纳的看法，以及新教徒中间的不同看法（第 4 节）", en: "Hick's view, the criticism of it and his reply (section 2); exclusivism, including the view that one must know the gospel to be saved (section 3); Rahner's view, and the different views among Protestants (section 4)" }
   - label: { zh: "《教会对非基督宗教态度宣言》（1965，梵蒂冈）", en: "Nostra Aetate (1965, Vatican)" }
     url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html"
     kind: primary
@@ -101,8 +101,8 @@ sources:
 耶稣说：“你们愿意人怎样待你们，你们也要怎样待人”（太 7:12）。佛教的《法句经》也劝人设身处地替别人想，不要杀害别人。很多宗教还问同样的问题：什么是善？人为什么受苦？死后会怎样？<br>
 Jesus said, “whatever you desire for men to do to you, you shall also do to them” (Matthew 7:12). The Dhammapada, a Buddhist text, also asks people to put themselves in another's place and not to kill. Many religions ask the same questions too. What is good? Why do people suffer? What happens after death?
 
-圣经说，神愿意各族的人寻求他，“其实他离我们各人不远”（徒 17:27）。<br>
-The Bible says that God wants people of every nation to seek him, “though he is not far from each one of us” (Acts 17:27).
+圣经说，神愿意各族的人寻求他（徒 17:26-27）。<br>
+The Bible says that God wants people of every nation to seek him (Acts 17:26-27).
 
 ## 回答不同的地方 | Where the answers differ
 
@@ -114,22 +114,22 @@ These two accounts cannot both be right.
 
 ## 盲人摸象 | The blind men and the elephant
 
-有人用“盲人摸象”来讲宗教：每个人只摸到一部分，摸的却是同一头象。这个故事记在佛经里。佛陀用它来讲当时各派的修行人只看到一面，就争吵起来。<br>
-Some people use the story of the blind men and the elephant to speak of religions: each man touches only one part, yet it is the same elephant. The story is found in a Buddhist text. The Buddha tells it about religious teachers of his day who saw one side and quarreled.
+有人用“盲人摸象”来讲宗教：每个人只摸到一部分，摸的却是同一头象。佛经里，佛陀用这个故事讲当时各派的修行人只看到一面，就争吵起来。<br>
+Some people use the story of the blind men and the elephant to speak of religions: each man touches only one part, yet it is the same elephant. In a Buddhist text, the Buddha tells this story about religious teachers of his day who saw one side and quarreled.
 
 宣教士纽毕真批评这种用法。他说，故事里的国王看得见整头象，所以才知道别人只摸到一部分。<br>
 The missionary Lesslie Newbigin objected to this use. He said that the king in the story can see the whole elephant, and that is how he knows that the others touch only a part.
 
-哲学家希克有相近的想法。他认为，各大宗教都在回应同一个终极的实在，也差不多同样能帮助人不再只顾自己。有人批评说，他自己也在提出一种和各宗教竞争的主张。希克回答，他讲的是哲学。<br>
-The philosopher John Hick held a similar view. He thought that the great religions all respond to one ultimate reality, and that they help people about equally well to stop living only for themselves. Critics said that he too was making a claim that competes with the religions. Hick replied that his claim was philosophy.
+哲学家希克的想法和这种用法相近。他认为，各大宗教都在回应同一个终极的实在，也差不多同样能帮助人不再只顾自己。有人批评说，这种看法也在和各宗教竞争。希克回答，这是关于宗教的哲学主张，本身不是宗教主张。<br>
+The philosopher John Hick held a view close to this use of the story. He thought that the great religions all respond to one ultimate reality, and that they help people about equally well to stop living only for themselves. Critics said that this view also competes with the religions. Hick replied that this was a philosophical claim about religions and was not itself a religious one.
 
 ## 基督徒的几种看法 | Some Christian views
 
 基督徒对别的宗教看法不同，例如：<br>
 Christians see other religions in different ways. Here are some examples:
 
-- 有的认为，别的宗教和基督教冲突的地方是错的，别的地方也可以是对的。<br>
-  Some hold that other religions are wrong where they conflict with Christianity, and that they can be right about other things.
+- 有的认为，别的宗教和基督教冲突的地方是错的，别的地方也可以是对的。其中有些人认为，人必须听见并相信福音才能得救。<br>
+  Some hold that other religions are wrong where they conflict with Christianity, and that they can be right about other things. Some of them believe that a person must hear and believe the gospel to be saved.
 - 天主教神学家拉纳认为，有些信别的宗教的人会借着基督得救，他们自己却不知道。<br>
   The Catholic theologian Karl Rahner held that some people in other religions are saved through Christ without knowing it.
 - 有的接受和希克相近的看法。<br>
@@ -140,11 +140,11 @@ A Catholic declaration of 1965 says that the Church rejects nothing that is true
 
 ## 耶稣的话，保罗的做法 | What Jesus said and what Paul did
 
-耶稣对门徒说：“若不借着我，没有人能到父那里去”（约 14:6）。“父”指的是神。这句话说得很重，很多基督徒因此不能说各宗教都一样。从来没有听过耶稣的人会怎样，这一节没有说，基督徒的看法也不同。<br>
-Jesus told his disciples, “No one comes to the Father, except through me” (John 14:6). By “the Father” he meant God. This is a strong claim, and because of it many Christians cannot say that all religions are the same. The verse does not say what happens to people who have never heard of Jesus, and Christians differ on it.
+耶稣对门徒说：“若不借着我，没有人能到父那里去”（约 14:6）。“父”指的是神。因为这句话，很多基督徒不能说各宗教都一样。从来没有听过耶稣的人会怎样，这一节没有说，基督徒的看法也不同。<br>
+Jesus told his disciples, “No one comes to the Father, except through me” (John 14:6). By “the Father” he meant God. Because of these words many Christians cannot say that all religions are the same. The verse does not say what happens to people who have never heard of Jesus, and Christians differ on it.
 
-保罗看见雅典满城都是偶像，心里着急（徒 17:16）。他先讲听众熟悉的事，再说自己相信什么。有人讥笑他，有人说还想再听（徒 17:32）。<br>
-Paul was troubled to see Athens full of idols (Acts 17:16). He began with things his listeners knew, and then said what he believed. Some mocked him, and some wanted to hear more (Acts 17:32).
+保罗看见雅典满城都是偶像，心里着急（徒 17:16）。他在那里讲话，有人讥笑他，有人说还想再听（徒 17:32）。<br>
+Paul was troubled to see Athens full of idols (Acts 17:16). When he spoke there, some mocked him, and some wanted to hear more (Acts 17:32).
 
-你可以慢慢比较，也听听信别的宗教的朋友怎样说。<br>
-You can take your time to compare, and listen to what friends of other religions say.
+你可以慢慢比较。<br>
+You can take your time to compare.
