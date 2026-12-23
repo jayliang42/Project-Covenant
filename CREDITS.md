@@ -68,6 +68,15 @@ The drawings in `app/src/data/figures/` are original. Their maps reuse the Natur
 The places on the map of Elijah's road also come from [OpenBible.info](https://www.openbible.info/geo/) under CC BY 4.0, except Zarephath, which uses the coordinates in the Wikipedia article on [Sarepta](https://en.wikipedia.org/wiki/Sarepta). The brook Cherith is Wadi al-Yabis, the first of the sites listed on OpenBible.info's [page on Cherith](https://www.openbible.info/geo/ancient/aa7bee8/cherith), and its mark stands a little way up the brook. Mount Carmel is marked by hand on the known ridge. The stop in the wilderness was set by hand.<br>
 以利亚图上的地点也取自 [OpenBible.info](https://www.openbible.info/geo/)，授权是 CC BY 4.0。撒勒法用的是维基百科[萨雷普塔条目](https://en.wikipedia.org/wiki/Sarepta)给出的坐标。基立溪用的是雅比斯谷（Wadi al-Yabis），也就是 OpenBible.info 的[基立溪页面](https://www.openbible.info/geo/ancient/aa7bee8/cherith)列出的第一个地点，标记放在溪谷稍微往上的地方。迦密山的标记是手工放在那道山岭上的。旷野那一站是手工放的。
 
+On the map of the way home from Babylon, Babylon and Jerusalem are points from [OpenBible.info](https://www.openbible.info/geo/) under CC BY 4.0. The mark for the river Ahava and the roads are placed by hand. The road round the desert and its length of at least about 900 miles follow the usual view given in the Wikipedia article on [Ezra 7](https://en.wikipedia.org/wiki/Ezra_7). That the first month falls in March or April comes from the article on [Nisan](https://en.wikipedia.org/wiki/Nisan). The straight distance was worked out from the two points.<br>
+从巴比伦回家的图上，巴比伦和耶路撒冷取自 [OpenBible.info](https://www.openbible.info/geo/)，授权是 CC BY 4.0。亚哈瓦河的标记和路线是手工放的。绕开沙漠的路和它的长度（至少约 900 英里），照维基百科[以斯拉记第 7 章条目](https://en.wikipedia.org/wiki/Ezra_7)介绍的通常看法。正月大约在公历三、四月，取自[尼散月条目](https://en.wikipedia.org/wiki/Nisan)。直线距离是用这两个点算出来的。
+
+The suggestions for Tarshish in the note on the picture of Jonah come from the Wikipedia article on [Tarshish](https://en.wikipedia.org/wiki/Tarshish).<br>
+约拿图的说明里关于他施的几种看法，取自维基百科[他施条目](https://en.wikipedia.org/wiki/Tarshish)。
+
+The places on the maps of Paul's way to Corinth, of his voyage to Rome and of the seven letters come from the current [OpenBible.info data](https://www.openbible.info/geo/) under CC BY 4.0; none of the points used comes from OpenStreetMap. The roads and the ship's course are drawn by hand, and so is the stop in the storm. That the island in Acts 28 is generally taken to be Malta, and that an island in the Adriatic has also been proposed, comes from the Wikipedia article on [Acts 28](https://en.wikipedia.org/wiki/Acts_28).<br>
+保罗到哥林多、保罗坐船去罗马、七封信这三张图上的地点，取自 [OpenBible.info 现在的数据](https://www.openbible.info/geo/)，授权是 CC BY 4.0，所用的点都不来自 OpenStreetMap。路线和航线是手工画的，风暴那一站也是手工放的。使徒行传 28 章的岛一般认为是马耳他，也有人提出亚得里亚海的一个岛，这一点取自维基百科[使徒行传 28 章条目](https://en.wikipedia.org/wiki/Acts_28)。
+
 <a id="artworks"></a>
 ## Public-Domain Artworks | 公有领域画作
 
