@@ -3354,7 +3354,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/162-the-unknown-god', reason: { zh: '接着读 · 亚略巴古的讲论：保罗向雅典人讲“未识之神”', en: "Next · The speech at the Areopagus: Paul tells the Athenians about the “unknown god”" } },
   ],
   'curious/128-corinth': [
-    { id: 'curious/88-apollos', reason: { zh: '接着读 · 亚波罗：有口才、也肯受教的传道人', en: "Next · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'curious/88-apollos', reason: { zh: '接着读 · 亚波罗：有口才的传道人', en: "Next · Apollos: an eloquent preacher" } },
     { id: 'curious/45-early-believers', reason: { zh: '相关一课 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Related lesson · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '读深一点 · 逐卷导读：哥林多前书', en: "Going deeper · Book guide: 1 Corinthians" } },
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
@@ -3889,7 +3889,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'new/118-receiving-criticism': [
     { id: 'new/77-making-amends', reason: { zh: '相关一课 · 我得罪了别人：认错、道歉和弥补', en: "Related lesson · When I have wronged someone: admitting it, apologising, and making amends" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
-    { id: 'curious/88-apollos', reason: { zh: '背景 · 亚波罗：有口才、也肯受教的传道人', en: "Background · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'curious/88-apollos', reason: { zh: '背景 · 亚波罗：有口才的传道人', en: "Background · Apollos: an eloquent preacher" } },
     { id: 'new/119-judging-others', reason: { zh: '相关一课 · 论断人的时候：先去掉自己眼中的梁木', en: "Related lesson · When we judge others: first remove the beam from your own eye" } },
   ],
   'seeking/70-reincarnation-and-karma': [
@@ -4192,7 +4192,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/373-when-you-dont-know': [
     { id: 'deeper/169-sharing-the-load', reason: { zh: '接着读 · 分担服事：叶忒罗给摩西的建议', en: "Next · Sharing the load: Jethro's advice to Moses" } },
-    { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才、也肯受教的传道人', en: "Related lesson · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才的传道人', en: "Related lesson · Apollos: an eloquent preacher" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Try it · Original languages and study tools: methods you can use without Hebrew or Greek" } },
   ],
   'curious/158-jesus-on-trial': [
@@ -4325,7 +4325,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/386-1-corinthians-1-2': [
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多前书', en: "Background · Book guide: 1 Corinthians" } },
-    { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才、也肯受教的传道人', en: "Related lesson · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才的传道人', en: "Related lesson · Apollos: an eloquent preacher" } },
     { id: 'deeper/428-1-corinthians-10', reason: { zh: '接着读 · 读哥林多前书 10 章：神是信实的，总要给你们开一条出路', en: "Next · Reading 1 Corinthians 10: God is faithful and will make the way of escape" } },
   ],
   'deeper/387-luke-2': [
