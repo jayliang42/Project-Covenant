@@ -27,7 +27,7 @@ reflect:
   - { zh: "最近谁的好消息叫你心里不舒服？你可以把这件事告诉神。", en: "Whose good news has made you feel uneasy lately? You can tell God about it." }
   - { zh: "你心里最盼望、却还没有得到的是什么？", en: "What do you long for most and do not have yet?" }
 check:
-  - q: { zh: "大卫打了胜仗，扫罗王嫉妒他。王的儿子约拿单，本来可以接着作王。撒母耳记上 18:3-4 说，他怎样待大卫？", en: "David won a battle, and King Saul envied him. Saul's son Jonathan could have been the next king. How did he treat David, according to 1 Samuel 18:3-4?" }
+  - q: { zh: "扫罗王嫉妒大卫。王的儿子约拿单，本来可以接着作王。早在妇女们唱那首歌以前，他是怎样待大卫的（撒上 18:3-4）？", en: "King Saul envied David. Saul's son Jonathan could have been the next king. How had he treated David before the women sang that song (1 Samuel 18:3-4)?" }
     section: 1
     options:
       - { zh: "他劝父亲不要让大卫再带兵", en: "He urged his father to take the soldiers from David" }
@@ -55,8 +55,8 @@ check:
 
 ## 同一首歌 | The same song
 
-大卫打了胜仗，妇女们唱：“扫罗杀死千千，大卫杀死万万”（撒上 18:7）。扫罗王听了就发怒，从这日起怒视大卫（撒上 18:8-9）。后来他叫人杀大卫（撒上 19:1）。<br>
-David won a battle, and the women sang, “Saul has slain his thousands, and David his ten thousands” (1 Samuel 18:7). King Saul was angry when he heard it, and from that day he watched David (1 Samuel 18:8-9). Later he told his servants to kill him (1 Samuel 19:1).
+大卫打了胜仗，妇女们唱：“扫罗杀死千千，大卫杀死万万”（撒上 18:7）。扫罗王听了就发怒，从这日起怒视大卫（撒上 18:8-9）。后来他叫人杀大卫（撒上 19:1）。扫罗的儿子约拿单却很爱大卫（撒上 18:3）。<br>
+David won a battle, and the women sang, “Saul has slain his thousands, and David his ten thousands” (1 Samuel 18:7). King Saul was angry when he heard it, and from that day he watched David (1 Samuel 18:8-9). Later he told his servants to kill him (1 Samuel 19:1). But Saul's son Jonathan loved David dearly (1 Samuel 18:3).
 
 嫉妒常常这样开始：别人得了称赞，我们就觉得自己被拿走了什么。<br>
 Envy often begins like this. Someone else is praised, and we feel that something has been taken from us.

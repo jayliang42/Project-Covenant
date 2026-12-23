@@ -99,8 +99,8 @@ Some use the words about sowing and reaping bountifully (2 Corinthians 9:6) to s
 旧约律法叫以色列人把田里出产的十分之一分出来（申 14:22）。今天的基督徒要不要这样做，教会的说法不同：<br>
 The Old Testament law told the Israelites to set aside a tenth of what their fields produced (Deuteronomy 14:22). Churches differ on whether Christians today should do this:
 
-- **浸信会**：美南浸信会长期鼓励信徒，至少把收入的十分之一给自己的教会。美国浸礼会说，十一奉献是感谢神的恩典，它不是律法上的义务。<br>
-  **Baptist**: The Southern Baptist Convention has long encouraged believers to give at least a tenth of their income to their own church. American Baptist Churches USA says that the tithe is thanks for God's grace, and that it is no legal obligation.
+- **浸信会**：美南浸信会长期鼓励信徒，至少奉献收入的十分之一。美国浸礼会说，十一奉献是感谢神的恩典，它不是律法上的义务。<br>
+  **Baptist**: The Southern Baptist Convention has long encouraged believers to give at least a tenth of their income. American Baptist Churches USA says that the tithe is thanks for God's grace, and that it is no legal obligation.
 - **天主教**：不规定比例。信徒有责任按自己的能力，供应教会的需要。<br>
   **Catholic**: No percentage is set. Believers have a duty to provide for the needs of the church, each according to his ability.
 - **东正教**：美国东正教会说，教会从来没有正式要求十一奉献，有些堂区鼓励信徒这样做。<br>

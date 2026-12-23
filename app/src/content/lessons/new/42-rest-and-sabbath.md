@@ -50,7 +50,7 @@ check:
       - { zh: "各人为主守自己的日子，不论断对方", en: "Let each keep his day for the Lord and not judge the other" }
       - { zh: "守得更严的人信心大，别人要学他", en: "The stricter one has more faith, and the other should copy him" }
     answer: 1
-    explain: { zh: "保罗说，守日的人是为主守的，各人自有他的主人。他没有写明是哪些日子，有些教会认为这里没有讲到安息日。不要彼此论断，仍然是他的劝告。两个人仍然可以一起读经，问对方为什么这样守。", en: "Paul says that whoever observes a day observes it to the Lord, and that each has his own Lord to answer to. He does not name the days, and some churches read the passage differently and think that the Sabbath is not meant. His advice not to judge one another still stands. The two can still read the Bible together and ask each other for their reasons." }
+    explain: { zh: "保罗说，守日的人是为主守的，各人自有他的主人。他没有写明是哪些日子，所以各教会对这段话的理解不同。不要彼此论断，仍然是他的劝告。两个人仍然可以一起读经，问对方为什么这样守。", en: "Paul says that whoever observes a day observes it to the Lord, and that each has his own Lord to answer to. He does not name the days, and so churches understand the passage differently. His advice not to judge one another still stands. The two can still read the Bible together and ask each other for their reasons." }
 sources:
   - label: { zh: "《威斯敏斯特信条》第 21 章（Bible Presbyterian Church）", en: "Westminster Confession of Faith, chapter 21 (Bible Presbyterian Church)" }
     url: "https://bpc.org/wcf-ch-21"

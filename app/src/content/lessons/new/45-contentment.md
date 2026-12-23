@@ -89,5 +89,5 @@ Hebrews tells people to be content with what they have, and gives the reason. Go
 - 说出一样你已经有、又喜欢的东西，为它谢谢神。<br>
   Name one thing that you already have and like, and thank God for it.
 
-如果你长期觉得自己没有用，吃不下，睡不好，请告诉信任的人，也去看医生。看见别人好，心里发酸，可以读“嫉妒的时候：看见别人比我好”一课。<br>
-If you have long felt worthless, or cannot eat or sleep well, tell someone you trust, and see a doctor. If it hurts to see others do well, you can read the lesson “When envy rises”.
+如果你长期觉得自己没有用，吃不下，睡不好，请告诉信任的人，也去看医生。如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。看见别人好，心里发酸，可以读“嫉妒的时候：看见别人比我好”一课。<br>
+If you have long felt worthless, or cannot eat or sleep well, tell someone you trust, and see a doctor. If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away. If it hurts to see others do well, you can read the lesson “When envy rises”.

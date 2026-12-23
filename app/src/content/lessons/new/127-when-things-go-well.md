@@ -42,7 +42,7 @@ check:
       - { zh: "他顺利的时候写了，坐监以后就没有了", en: "It says so when he prospered, and no more once he was in prison" }
       - { zh: "他坐监的时候没有写，出监以后才写的", en: "It says nothing in prison, and says so after he was set free" }
     answer: 0
-    explain: { zh: "所以不能从一个人过得好不好，看出神在不在他那里。司狱也看见约瑟办事可靠，把囚犯都交给他管（创 39:22）。", en: "So a person's fortune does not tell us whether God is with him. The keeper of the prison trusted Joseph too, and put him in charge of the prisoners (Genesis 39:22)." }
+    explain: { zh: "所以不能从一个人过得好不好，看出神在不在他那里。神使司狱喜欢约瑟，司狱就把囚犯都交给他管（创 39:21-22）。", en: "So a person's fortune does not tell us whether God is with him. God gave Joseph favour with the keeper of the prison, who put him in charge of the prisoners (Genesis 39:21-22)." }
   - q: { zh: "耶稣讲过一个财主，他田产丰盛，要盖更大的仓房。他在路加福音 12:17-19 自言自语，没有提到谁？", en: "Jesus told of a rich man whose fields produced much and who wanted bigger barns. In Luke 12:17-19 he talks to himself. Whom does he not mention?" }
     section: 4
     options:
