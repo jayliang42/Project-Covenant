@@ -3,14 +3,15 @@ title:
   zh: "彼得出监：教会为他切切地祷告"
   en: "Peter freed from prison: the church prayed earnestly for him"
 summary:
-  zh: "希律把彼得下在监里，教会切切地为他祷告，天使在希律要提他出来的前一夜把他领出来。一个关于祷告和意外答应的故事。"
-  en: "Herod imprisons Peter, the church prays earnestly, and an angel leads him out the night before Herod meant to bring him before the people. A story about prayer and surprising answers."
+  zh: "希律王杀了使徒雅各，又把彼得关进监里。这一课讲那一夜的事，也讲经文没有解释的地方。"
+  en: "King Herod killed the apostle James and put Peter in prison. This lesson tells what happened that night, and also what the text does not explain."
 unit: church-begins
 order: 7
 minutes: 6
 status: published
 review: checked
 art: open-cage
+steps: true
 scripture:
   - ref: 使徒行传 12:5
     refEn: Acts 12:5
@@ -23,68 +24,82 @@ scripture:
       zh: "神的道日见兴旺，越发广传。"
       en: "But the word of God grew and multiplied."
 reflect:
-  - { zh: "教会为彼得“切切地祷告”，彼得真的来了，他们却不敢相信。你觉得路加为什么把这个细节记下来？", en: "The church prayed earnestly for Peter, yet could not believe it when he came. Why do you think Luke recorded that detail?" }
-  - { zh: "同一章里，雅各被杀，彼得被救。这一章有没有解释为什么？这样的写法让你想到什么？", en: "In the same chapter James is killed and Peter is rescued. Does the chapter explain why? What does its way of telling the story suggest to you?" }
+  - { zh: "教会为彼得祷告，彼得来了，他们却不敢相信。你有没有过这样的经历？", en: "The church prayed for Peter, and when he came they could not believe it. Have you ever had an experience like this?" }
+  - { zh: "同一章里，雅各被杀，彼得被救，经文没有说原因。你会怎样为这样的事向神说话？", en: "In the same chapter James is killed and Peter is rescued, and the text gives no reason. How would you speak to God about something like this?" }
 check:
-  - q: { zh: "彼得被关在监里的时候，教会做了什么？", en: "While Peter was in prison, what did the church do?" }
+  - q: { zh: "希律王打算把彼得提出来，当着百姓办他。前一夜，彼得在监里怎样（徒 12:6）？", en: "King Herod meant to bring Peter out before the people. What was Peter doing in prison the night before (Acts 12:6)?" }
+    section: 1
     options:
-      - { zh: "托人去向希律求情", en: "Sent people to plead with Herod" }
-      - { zh: "暂停聚会，各自躲藏", en: "Stopped meeting and went into hiding" }
-      - { zh: "为他切切地祷告神", en: "Prayed earnestly to God for him" }
-    answer: 2
-    explain: { zh: "希律杀了雅各，又把彼得下在监里，“教会却为他切切地祷告神”（徒 12:5）。天使救彼得出来时，他们正聚在马可的母亲马利亚家里祷告（12:12）。", en: "Herod killed James and imprisoned Peter, “but constant prayer was made by the assembly to God for him” (Acts 12:5). When the angel freed Peter, they were gathered praying at the house of Mary, Mark's mother (12:12)." }
-  - q: { zh: "使女罗大听见彼得的声音，做了什么？", en: "What did the servant girl Rhoda do when she heard Peter's voice?" }
+      - { zh: "和别的囚犯一同唱诗", en: "Singing hymns with the other prisoners" }
+      - { zh: "睡在两个兵丁当中", en: "Sleeping between two soldiers" }
+      - { zh: "给众教会写告别的信", en: "Writing a farewell letter to the churches" }
+    answer: 1
+    explain: { zh: "彼得被两条铁链锁着，睡在两个兵丁当中，门外也有人看守（徒 12:6）。", en: "Peter was bound with two chains and was sleeping between two soldiers, and there were guards at the door as well (Acts 12:6)." }
+  - q: { zh: "彼得出监以后，来到马利亚家敲门。使女罗大听出是他的声音，做了什么（徒 12:14）？", en: "After he left the prison, Peter came to Mary's house and knocked. The servant girl Rhoda knew his voice. What did she do (Acts 12:14)?" }
+    section: 2
     options:
-      - { zh: "顾不得开门，跑进去告诉众人", en: "Ran in to tell them without opening the gate" }
-      - { zh: "立刻开门把他迎进屋里", en: "Opened the gate at once and let him in" }
-      - { zh: "以为是兵丁，不敢出声", en: "Thought it was soldiers and kept silent" }
+      - { zh: "没有开门，就跑进去报信", en: "She left the gate shut and ran in with the news" }
+      - { zh: "马上开门，领他进到屋里", en: "She opened at once and led him into the house" }
+      - { zh: "叫他快走，免得兵丁追来", en: "She told him to go before the soldiers came" }
     answer: 0
-    explain: { zh: "罗大听出是彼得的声音，“欢喜得顾不得开门，跑进去告诉众人”，众人却说她是疯了，又说必是他的天使（徒 12:14-15）。他们正为彼得祷告，祷告蒙应允时却不敢相信。", en: "Rhoda recognized Peter's voice and, in her joy, ran in to tell them without opening the gate; they said she was crazy, then that it must be his angel (Acts 12:14-15). They were praying for Peter yet could not believe the answer." }
-  - q: { zh: "希律要提他出来的前一夜，彼得在监里怎样？", en: "On the night before Herod meant to bring him out, what was Peter doing in prison?" }
-    options:
-      - { zh: "睡着了", en: "Sleeping" }
-      - { zh: "整夜哭泣", en: "Weeping all night" }
-      - { zh: "试着逃跑", en: "Trying to escape" }
-    answer: 0
-    explain: { zh: "这一课说，希律要提他出来的前一夜，彼得被两条铁链锁着，睡在两个兵丁当中（徒 12:6）。第二天可能就要被处死，他却睡着了。", en: "The lesson says that on the night before Herod was to bring him out, Peter was bound with two chains and sleeping between two soldiers (Acts 12:6). He might be executed the next day, and he was asleep." }
+    explain: { zh: "罗大欢喜得顾不得开门，跑进去告诉众人，彼得站在门外（徒 12:14）。", en: "Rhoda was so glad that she did not open the gate. She ran in and told them that Peter was standing outside (Acts 12:14)." }
+  - type: order
+    q: { zh: "彼得出监的前后有这些事。请按先后排好。", en: "These events happened around Peter's release from prison. Put them in order." }
+    section: 5
+    items:
+      - { zh: "约翰的哥哥雅各被杀", en: "James, the brother of John, is killed" }
+      - { zh: "教会为被囚的彼得祷告", en: "The church prays for Peter in prison" }
+      - { zh: "监牢临街的铁门自己开了", en: "The iron gate to the street opens by itself" }
+      - { zh: "罗大说彼得在门外", en: "Rhoda says that Peter is at the gate" }
+      - { zh: "希律王死了", en: "King Herod dies" }
+    explain: { zh: "见使徒行传 12:2、12:5、12:10、12:14 和 12:23。门开了以后，屋里的人看见彼得，很惊奇（徒 12:16）。", en: "See Acts 12:2, 12:5, 12:10, 12:14 and 12:23. When the door was opened, the people in the house saw Peter and were amazed (Acts 12:16)." }
 ---
 
-## 雅各被杀，彼得被抓 | James killed, Peter arrested
+## 雅各被杀，彼得被抓 | James is killed, Peter is arrested
 
-“那时，希律王下手苦害教会中几个人，用刀杀了约翰的哥哥雅各”（徒 12:1-2）。雅各是新约记载的第一位殉道的使徒。希律见这事讨好了城里一些反对教会的犹太人，又把彼得抓起来，交给四班兵丁看守，每班四个人，打算过了逾越节就把他提出来，当着百姓办他（徒 12:3-4）。雅各和彼得自己也是犹太人。<br>
-“Now about that time, King Herod stretched out his hands to oppress some of the assembly. He killed James, the brother of John, with the sword” (Acts 12:1-2). James is the first apostle whose martyrdom the New Testament records. Seeing that this pleased some Jews in the city who opposed the church, Herod seized Peter too and handed him over to four squads of four soldiers each, intending to bring him before the people after Passover (Acts 12:3-4). James and Peter were Jews themselves.
+希律王苦害教会中的几个人，用刀杀了约翰的哥哥雅各（徒 12:1-2）。雅各是耶稣的十二个使徒之一（可 3:14-17）。这位希律不是耶稣出生时的王，那位希律早已死了（太 2:1，2:19）。<br>
+King Herod mistreated some people of the church and killed James, the brother of John, with the sword (Acts 12:1-2). James was one of the twelve apostles of Jesus (Mark 3:14-17). This Herod is a different man from the king at the time of Jesus' birth, who had died long before (Matthew 2:1, 2:19).
 
-“于是彼得被囚在监里；教会却为他切切地祷告神”（徒 12:5）。教会没有兵器，也没有权势，他们能做的就是一起祷告。<br>
-“Peter therefore was kept in the prison, but constant prayer was made by the assembly to God for him” (Acts 12:5). The church had no weapons and no power; what they could do was pray together.
+希律看见有些犹太人喜欢这事，又捉拿了彼得（徒 12:3）。雅各和彼得自己也是犹太人。希律派四班兵丁看守彼得，打算过了逾越节，就当着百姓办他（徒 12:4）。在逾越节，犹太人记念神在埃及救了他们的祖宗（出 12:27）。<br>
+Herod saw that this pleased some of the Jewish people, and he seized Peter too (Acts 12:3). James and Peter were Jews themselves. Herod had four squads of soldiers guard Peter, and he meant to bring him before the people after the Passover (Acts 12:4). At Passover Jews remember how God saved their ancestors in Egypt (Exodus 12:27).
 
-## 被提出来的前一夜 | The night before
+教会切切地为彼得祷告神（徒 12:5）。<br>
+The church prayed earnestly to God for Peter (Acts 12:5).
 
-希律要提他出来的前一夜，彼得被两条铁链锁着，睡在两个兵丁当中（徒 12:6）。第二天可能就要被处死，他却睡着了。<br>
-On the night before Herod meant to bring him out, Peter was sleeping between two soldiers, bound with two chains (Acts 12:6). He might be put to death the next day, yet he was asleep.
+## 铁链脱落 | The chains fall off
 
-忽然，主的使者站在旁边，屋里有光照耀。天使拍醒彼得，说：“快快起来！”铁链就从他手上脱落下来。天使又说：“束上带子，穿上鞋。”“披上外衣，跟着我来。”（徒 12:7-8）。彼得跟着出来，还以为自己见了异象。他们过了两层看守，来到临街的铁门，“那门自己开了”（徒 12:10）。<br>
-Suddenly an angel of the Lord stood by him, and light shone in the cell. The angel woke Peter, saying, “Stand up quickly!” His chains fell off his hands. The angel said, “Get dressed and put on your sandals,” and “Put on your cloak and follow me” (Acts 12:7-8). Peter followed, thinking he was seeing a vision. They passed the first and second guard and came to the iron gate leading into the city, “which opened to them by itself” (Acts 12:10).
+那天夜里，彼得睡着了。忽然，主的使者站在旁边，屋里有光。天使拍醒他，叫他快起来，铁链就从他手上脱落（徒 12:6-7）。彼得跟着天使走，还以为自己见了异象（徒 12:9）。<br>
+That night Peter was asleep. Suddenly an angel of the Lord stood there, and light shone in the cell. The angel woke him and told him to get up quickly, and the chains fell off his hands (Acts 12:6-7). Peter followed the angel and thought that he was seeing a vision (Acts 12:9).
 
-彼得醒悟过来，说：“我现在真知道主差遣他的使者，救我脱离希律的手”（徒 12:11）。<br>
-When Peter came to himself, he said, “Now I truly know that the Lord has sent out his angel and delivered me out of the hand of Herod” (Acts 12:11).
+他们来到临街的铁门，门自己开了。走过一条街，天使就离开了（徒 12:10）。彼得这才明白，是主差使者救了他（徒 12:11）。<br>
+They came to the iron gate that led to the street, and it opened by itself. After one street the angel left him (Acts 12:10). Then Peter understood that the Lord had sent his angel to rescue him (Acts 12:11).
 
-## 门口的罗大 | Rhoda at the gate
+他往马可的母亲马利亚家去，那里有好些人聚集祷告（徒 12:12）。彼得敲外门，使女罗大出来探听（徒 12:13）。<br>
+He went to the house of Mary, the mother of Mark, where many people had gathered to pray (Acts 12:12). Peter knocked at the outer door, and a servant girl named Rhoda came to answer (Acts 12:13).
 
-彼得来到马可的母亲马利亚家，“在那里有好些人聚集祷告”（徒 12:12）。他敲外门，一个名叫罗大的使女出来，听出是彼得的声音，“就欢喜的顾不得开门，跑进去告诉众人说”：“彼得站在门外。”（徒 12:14）。<br>
-Peter came to the house of Mary, the mother of Mark, “where many were gathered together and were praying” (Acts 12:12). When he knocked at the gate, a servant girl named Rhoda came; she recognised Peter's voice and “didn’t open the gate for joy, but ran in, and reported that Peter was standing in front of the gate” (Acts 12:14).
+## 门外的彼得 | Peter at the gate
 
-屋里的人说：“你是疯了！”又说：“必是他的天使！”彼得不住地敲门。他们开了门，看见他，“就甚惊奇”（徒 12:15-16）。他们正在为彼得祷告，祷告蒙了应允，却一时不敢相信。<br>
-The people inside said, “You are crazy!” and then, “It is his angel.” Peter kept knocking. When they opened, they saw him “and were amazed” (Acts 12:15-16). They were praying for Peter, and when the prayer was answered they could hardly believe it.
+罗大跑进去报信，屋里的人说她疯了。她坚持说真是彼得，他们就说，那必是他的天使（徒 12:14-15）。彼得不住地敲门。他们开了门，看见他，就很惊奇（徒 12:16）。<br>
+Rhoda ran in with the news, and the people in the house said that she was crazy. She insisted that it was Peter, and they said that it must be his angel (Acts 12:14-15). Peter kept on knocking. They opened the door, saw him, and were amazed (Acts 12:16).
 
-## 雅各和彼得 | James and Peter
+彼得告诉他们，主怎样领他出监。他请他们把这事告诉雅各和众弟兄，就往别处去了（徒 12:17）。这是另一位雅各，不是被杀的那位。<br>
+Peter told them how the Lord had brought him out of the prison. He asked them to tell James and the brothers, and then he went to another place (Acts 12:17). This is another James, not the one who was killed.
 
-同一章里，雅各被杀，彼得被救。经文没有说明原因。如果你为人祷告过，事情却没有照你求的成就，这一章并没有说那是因为你祷告得不好。许多基督徒相信，两位使徒都在神的手中。耶稣曾对雅各和约翰说，他们要喝他所喝的杯（可 10:39）；他也对彼得说过，彼得将来要怎样死，荣耀神（约 21:19）。<br>
-In the same chapter James is killed and Peter is rescued. The text gives no reason. If you have prayed for someone and what you asked did not happen, this chapter does not say that your prayer was at fault. Many Christians trust that both apostles were in God's hands. Jesus had told James and John that they would drink the cup he drank (Mark 10:39); he had also told Peter by what death he would one day glorify God (John 21:19).
+## 经文没有解释的事 | What the text does not explain
 
-## 神的道日见兴旺 | The word of God grew
+天亮以后，希律找不着彼得，就吩咐把看守的兵丁杀了（徒 12:18-19）。<br>
+After daybreak Herod could not find Peter, and he ordered the guards to be put to death (Acts 12:18-19).
 
-这一章的结尾，希律在百姓面前穿上朝服讲话，百姓喊着说：“这是神的声音，不是人的声音。”“希律不归荣耀给神，所以主的使者立刻罚他”（徒 12:22-23）。紧接着路加写道：“神的道日见兴旺，越发广传”（徒 12:24）。逼迫教会的王倒下了，福音继续往前走。<br>
-At the end of the chapter, Herod put on royal robes and spoke to the people, who shouted, “The voice of a god, and not of a man!” “Immediately an angel of the Lord struck him, because he didn’t give God the glory” (Acts 12:22-23). Luke then writes, “But the word of God grew and multiplied” (Acts 12:24). The king who persecuted the church fell, and the gospel went on.
+彼得被救出来了，约翰的哥哥雅各却死了。经文没有说原因，也没有说为雅各祷告的人做错了什么。<br>
+Peter was rescued, but James, the brother of John, had died. The text gives no reason, and it does not say that anyone who prayed for James had done something wrong.
 
-“彼得：跌倒又被挽回的门徒”一课讲彼得的一生，“新约里的几个希律”一课介绍这几位希律王，“为别人祷告”一课讲怎样为别人代求。<br>
-The lesson on Peter tells his life, the lesson on the Herods introduces the various Herods, and the lesson on praying for others explains how to intercede.
+如果你为一个人祷告过，他还是去世了，请不要用这一章来责怪自己。<br>
+If you prayed for someone and that person still died, please do not use this chapter to blame yourself.
+
+## 王和神的道 | The king and the word of God
+
+后来，希律在凯撒利亚穿上朝服讲话。百姓喊着说，这是神的声音（徒 12:19，12:21-22）。希律不把荣耀归给神，主的使者就罚他，他被虫所咬，死了（徒 12:23）。这里只讲这一位王。别人生病，我们不能说是神在罚他。<br>
+Later Herod put on his royal robes in Caesarea and gave a speech. The people shouted that this was the voice of a god (Acts 12:19, 12:21-22). Herod did not give the glory to God, and an angel of the Lord struck him. He was eaten by worms and died (Acts 12:23). This is told of one king. When other people are ill, we cannot say that God is punishing them.
+
+使徒行传接着说：“神的道日见兴旺，越发广传”（徒 12:24）。<br>
+Acts goes on: “But the word of God grew and multiplied” (Acts 12:24).
