@@ -114,6 +114,9 @@ Abram was seventy-five when he set out (Genesis 12:4), and his wife Sarai had no
 可是等待很漫长。亚伯兰两次在外地谎称妻子是妹妹（创 12，20 章），又照撒莱的主意和使女夏甲生了以实玛利（创 16 章）。直到亚伯拉罕一百岁，以撒才出生（创 21:5）。<br>
 But the wait was long. Twice in foreign lands Abram claimed his wife was his sister (Genesis 12 and 20), and on Sarai's suggestion he had a son, Ishmael, with her servant Hagar (Genesis 16). Isaac was not born until Abraham was a hundred (Genesis 21:5).
 
+《创世记》写了亚伯拉罕几岁的时候发生了什么，没有写那是哪一年。<br>
+Genesis tells how old Abraham was when some of these things happened. It does not say which year it was.
+
 ## 应许传了下去 | The promise passes on
 
 应许从亚伯拉罕传给以撒，再传给以撒的儿子雅各。雅各骗过哥哥和父亲，自己也被人骗过。神给他改名叫“以色列”（创 32:28），他的十二个儿子成了以色列十二个支派的祖先。<br>
@@ -126,6 +129,3 @@ Jacob favoured his son Joseph, and Joseph's jealous brothers sold him into Egypt
 
 新约多次回到亚伯拉罕。保罗说，神预先把好消息传给了亚伯拉罕，就是“万国都必因你得福”（加 3:8）。《马太福音》第一句话就说耶稣是“亚伯拉罕的后裔”（太 1:1）。<br>
 The New Testament returns to Abraham again and again. Paul says God announced the good news in advance to Abraham: “In you all the nations will be blessed” (Galatians 3:8). The first sentence of Matthew calls Jesus “the son of Abraham” (Matthew 1:1).
-
-《创世记》写了亚伯拉罕几岁的时候发生了什么，没有写那是哪一年。<br>
-Genesis tells how old Abraham was when some of these things happened. It does not say which year it was.

@@ -92,6 +92,9 @@ sources:
     supports: { zh: "泥版在尼尼微出土；1872 年大英博物馆的乔治·史密斯译出；它是《吉尔伽美什史诗》第十一块，讲众神发洪水，一个人受警告造船得救", en: "The tablet was found at Nineveh; George Smith of the British Museum translated it in 1872; it is tablet 11 of the Epic of Gilgamesh, in which the gods send a flood and one man is warned to build a boat" }
   - label: { zh: "吉尔伽美什洪水神话（维基百科）", en: "Gilgamesh flood myth (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Gilgamesh_flood_myth"
+  - label: { zh: "创世记洪水叙事（维基百科，英文）", en: "Genesis flood narrative (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Genesis_flood_narrative"
+    supports: { zh: "多数圣经学者认为创世记的洪水故事和更早的两河流域洪水故事有关", en: "Most biblical scholars connect the flood story in Genesis with older Mesopotamian flood stories" }
   - label: { zh: "巴别塔（维基百科）", en: "Tower of Babel (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Tower_of_Babel"
 ---

@@ -3,8 +3,8 @@ title:
   zh: "夏甲：看顾人的神"
   en: "Hagar: the God who sees"
 summary:
-  zh: "埃及使女夏甲先是逃到旷野，后来又被打发到旷野。神的使者找到她，神听见孩子的哭声，她称神为“看顾人的神”。神怎样看见被边缘化的人。"
-  en: "The Egyptian slave Hagar first flees into the wilderness and is later sent away there; an angel finds her, God hears her child, and she names him the God who sees. How God sees the marginalized."
+  zh: "埃及使女夏甲先是逃到旷野，后来又被打发到旷野。第一次，神的使者找到她，她称神为“看顾人的神”。第二次，神听见她孩子的声音。神怎样看见被边缘化的人。"
+  en: "The Egyptian slave Hagar first flees into the wilderness and is later sent away there. The first time an angel finds her, and she names God the God who sees. The second time God hears her child. How God sees the marginalized."
 unit: story-beginnings
 order: 6
 minutes: 6

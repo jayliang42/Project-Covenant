@@ -119,8 +119,8 @@ Finally Abraham said, “Oh don't let the Lord be angry, and I will speak just o
 
 ## 罗得被领出来 | Lot is brought out
 
-后来，那城里连十个义人也没有。可是天使拉着亚伯拉罕的侄子罗得和他家人的手，“因为耶和华怜恤罗得”，把他们领出城外（创 19:16）。“当神毁灭平原诸城的时候，他记念亚伯拉罕……就打发罗得从倾覆之中出来”（创 19:29）。<br>
-In the end not even ten righteous people were found. Yet the angels took the hands of Abraham's nephew Lot and his family, “Yahweh being merciful to him,” and brought them out of the city (Genesis 19:16). “When God destroyed the cities of the plain, God remembered Abraham, and sent Lot out of the middle of the overthrow” (Genesis 19:29).
+后来，所多玛城里连十个义人也没有。可是天使拉着亚伯拉罕的侄子罗得和他家人的手，“因为耶和华怜恤罗得”，把他们领出城外（创 19:16）。“当神毁灭平原诸城的时候，他记念亚伯拉罕……就打发罗得从倾覆之中出来”（创 19:29）。<br>
+In the end not even ten righteous people were found in Sodom. Yet the angels took the hands of Abraham's nephew Lot and his family, “Yahweh being merciful to him,” and brought them out of the city (Genesis 19:16). “When God destroyed the cities of the plain, God remembered Abraham, and sent Lot out of the middle of the overthrow” (Genesis 19:29).
 
 罗得的妻子却回头看，耶稣后来提醒人：“你们要回想罗得的妻子”（路 17:32）。<br>
 Lot's wife looked back, and Jesus later warned, “Remember Lot's wife!” (Luke 17:32).

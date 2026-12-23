@@ -138,5 +138,5 @@ The risen Jesus sends his followers to carry the good news to all nations. This 
 
 ## 第六幕：新创造（启示录 21–22） | Act 6: New creation (Revelation 21–22)
 
-圣经的结局是天地被更新，神亲自与人同住，“不再有死亡，也不再有悲哀、哭号、疼痛”。这和“灵魂离开地球、飘到云端”的常见想象不一样。<br>
-The Bible ends with heaven and earth renewed and God living with people, with "no more death or mourning or crying or pain." This differs from the common picture of souls leaving the earth for the clouds.
+圣经的结局是天地被更新，神亲自与人同住，“不再有死亡，也不再有悲哀、哭号、疼痛”（启 21:4）。这和“灵魂离开地球、飘到云端”的常见想象不一样。<br>
+The Bible ends with heaven and earth renewed and God living with people, and “death will be no more; neither will there be mourning, nor crying, nor pain, any more” (Revelation 21:4). This differs from the common picture of souls leaving the earth for the clouds.

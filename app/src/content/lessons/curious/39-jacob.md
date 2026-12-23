@@ -110,7 +110,7 @@ check:
 Isaac's wife Rebekah was carrying twins. Yahweh told her, “Two nations are in your womb. Two peoples will be separated from your body. The one people will be stronger than the other people. The elder will serve the younger” (Genesis 25:23).
 
 哥哥以扫先出生，弟弟随后出来，“手抓住以扫的脚跟，因此给他起名叫雅各（就是抓住的意思）”（创 25:26）。<br>
-Esau was born first; then his brother came out, “and his hand had hold on Esau's heel. He was named Jacob” (Genesis 25:26).
+Esau was born first; then his brother came out, “and his hand had hold on Esau's heel. He was named Jacob” (Genesis 25:26). The name is linked with taking hold of the heel.
 
 ## 红豆汤和祝福 | The stew and the blessing
 
@@ -141,8 +141,8 @@ Later Jesus told Nathanael, “You will see heaven opened, and the angels of God
 
 ## 骗人的人被骗 | The deceiver deceived
 
-雅各爱上了拉班的小女儿拉结，愿意为她服事七年，“他因为深爱拉结，就看这七年如同几天”（创 29:20）。可是婚礼之后，“到了早晨，雅各一看是利亚”。他对拉班说：“你为什么欺哄我呢？”（创 29:25）。<br>
-Jacob fell in love with Laban's younger daughter Rachel and agreed to serve seven years for her; “they seemed to him but a few days, for the love he had for her” (Genesis 29:20). But after the wedding, “in the morning, behold, it was Leah!” He said to Laban, “Why then have you deceived me?” (Genesis 29:25).
+雅各爱上了拉班的小女儿拉结，愿意为她服事七年，“他因为深爱拉结，就看这七年如同几天”（创 29:20）。可是到了婚礼那天晚上，拉班送来的是大女儿利亚（创 29:23）。“到了早晨，雅各一看是利亚”。他对拉班说：“你为什么欺哄我呢？”（创 29:25）。<br>
+Jacob fell in love with Laban's younger daughter Rachel and agreed to serve seven years for her; “they seemed to him but a few days, for the love he had for her” (Genesis 29:20). But on the evening of the wedding Laban brought his elder daughter Leah instead (Genesis 29:23). “In the morning, behold, it was Leah!” He said to Laban, “Why then have you deceived me?” (Genesis 29:25).
 
 曾经骗过父亲的人，现在也被人骗了。他又为拉结服事了七年。<br>
 The man who had deceived his father was now deceived himself. He served another seven years for Rachel.
