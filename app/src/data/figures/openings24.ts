@@ -9,15 +9,15 @@ import { OPEN, TALL_X, WIDE_X, hat, house, veil, wound } from './openings22.ts';
 import { kneels } from './openings23.ts';
 
 /** An open hand that is held out low, on an arm that hangs a little. */
-const gives = (a: At, dir: Side, up = 0) => palm(a, dir, [[2.8, -14.4], [5.2, -11 - up * 0.4], [8.6, -11.6 - up]], OPEN.map(([p, q]): P => [p, q - up]), 2.1);
+export const gives = (a: At, dir: Side, up = 0) => palm(a, dir, [[2.8, -14.4], [5.2, -11 - up * 0.4], [8.6, -11.6 - up]], OPEN.map(([p, q]): P => [p, q - up]), 2.1);
 /** An arm at the side with the hand at the belt. */
-const rest = (a: At, dir: Side) => reach(a, dir, [[2.8, -14.4], [4.2, -10.6], [1.8, -8.8]], 2.1);
+export const rest = (a: At, dir: Side) => reach(a, dir, [[2.8, -14.4], [4.2, -10.6], [1.8, -8.8]], 2.1);
 /** An arm with the hand before the chest, as someone does who listens. */
-const chest = (a: At, dir: Side) => reach(a, dir, [[2.8, -14.4], [4.5, -11.4], [3.4, -9.8], [0.6, -11.2]], 2.1);
+export const chest = (a: At, dir: Side) => reach(a, dir, [[2.8, -14.4], [4.5, -11.4], [3.4, -9.8], [0.6, -11.2]], 2.1);
 /** A staff in the hand on the side dir, with the arm that holds it. */
 const leans = (a: At, dir: Side) => strokes([on(a, dir)([[8, -19], [7.6, 0]])], Math.max(2, a[2] / 34)) + reach(a, dir, [[2.8, -14.4], [5, -10.6], [7.8, -12.6]], 2.1);
 /** An earthen jar with two handles, about 40 units high. */
-const jar = (x: number, y: number, s: number, cls = 'ochre') => strokes([[[-8, -36], [-15, -33], [-13, -24]], [[8, -36], [15, -33], [13, -24]]].map((o) => move(o as P[], x, y, s)), 2.4 * s) + soft(move([[-7, 0], [-14, -11], [-14.6, -22], [-8, -31], [-6, -35], [-8.6, -40], [8.6, -40], [6, -35], [8, -31], [14.6, -22], [14, -11], [7, 0]], x, y, s), cls, 1.9, 5);
+export const jar = (x: number, y: number, s: number, cls = 'ochre') => strokes([[[-8, -36], [-15, -33], [-13, -24]], [[8, -36], [15, -33], [13, -24]]].map((o) => move(o as P[], x, y, s)), 2.4 * s) + soft(move([[-7, 0], [-14, -11], [-14.6, -22], [-8, -31], [-6, -35], [-8.6, -40], [8.6, -40], [6, -35], [8, -31], [14.6, -22], [14, -11], [7, 0]], x, y, s), cls, 1.9, 5);
 
 // ---------- Mark 5: the man who was ill comes home in clean clothes, a woman holds out her arms to him before the house, a friend stands behind her, and far out on the lake a boat sails away; the thread is the line on which the washing hangs ----------
 const homeToHisFriends = (): Opening => {
