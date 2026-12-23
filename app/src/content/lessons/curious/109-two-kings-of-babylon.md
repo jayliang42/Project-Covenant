@@ -70,8 +70,8 @@ check:
 巴比伦王尼布甲尼撒做了一个梦。梦里有一棵树，高得顶天。有一位圣者从天而降，叫人把树砍倒，只留下树墩（但 4:10-15）。<br>
 Nebuchadnezzar, king of Babylon, had a dream. In it a tree reached up to the sky. A holy one came down from heaven and called for the tree to be cut down, with only the stump left (Daniel 4:10-15).
 
-但以理告诉他，这树就是王。王要被赶出离开世人，吃草如牛，经过七期，直到他知道“至高者在人的国中掌权”（但 4:22-25）。<br>
-Daniel told him that he was the tree. He would be driven away from people and eat grass like an ox. Seven times would pass over him, until he knew “that the Most High rules in the kingdom of men” (Daniel 4:22-25).
+但以理告诉他，这树就是王。王要被赶出离开世人，吃草如牛，经过七期（“期”或译“年”），直到他知道“至高者在人的国中掌权”（但 4:22-25）。<br>
+Daniel told him that he was the tree. He would be driven away from people and eat grass like an ox. Seven times (seven periods, perhaps years) would pass over him, until he knew “that the Most High rules in the kingdom of men” (Daniel 4:22-25).
 
 ## 王的夸口 | The king's boast
 

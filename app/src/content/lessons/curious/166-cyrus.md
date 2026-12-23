@@ -61,7 +61,7 @@ sources:
   - label: { zh: "Charles Souvay，“以赛亚”（《天主教百科全书》1910，New Advent）", en: "Charles Souvay, “Isaias” (Catholic Encyclopedia, 1910, New Advent)" }
     url: "https://www.newadvent.org/cathen/08179b.htm"
     kind: reference
-    supports: { zh: "大多数现代非天主教学者认为 40–66 章出自被掳时期将近结束时的一位作者；1908 年宗座圣经委员会认为这不足以证明", en: "Most modern non-Catholic scholars assign chapters 40–66 to a writer near the end of the exile; the 1908 Pontifical Biblical Commission held this unproven" }
+    supports: { zh: "大多数现代非天主教学者认为 40–66 章出自被掳时期将近结束时的一位作者；1908 年宗座圣经委员会裁定，这还没有得到证明，先知也可以预言很久以后的事，全书可以是以赛亚写的", en: "Most modern non-Catholic scholars assign chapters 40–66 to a writer near the end of the exile; the 1908 Pontifical Biblical Commission held this unproven, since prophets could speak of things many ages ahead and Isaiah could be the author of the whole book" }
 ---
 
 ## 七十年满了 | When seventy years are complete
@@ -72,19 +72,19 @@ The army of Nebuchadnezzar, king of Babylon, burned the temple in Jerusalem. Its
 先知耶利米传神的话说，为巴比伦所定的七十年满了以后，神要使他们回到故土（耶 29:10）。<br>
 Through the prophet Jeremiah, God said that when seventy years were complete for Babylon, he would bring them back to their own place (Jeremiah 29:10).
 
-主前 539 年，波斯王古列进入巴比伦，波斯取代了巴比伦。中文圣经也把古列写作“塞鲁士”，说的是同一个人。<br>
-In 539 BC Cyrus, king of Persia, entered Babylon, and Persia took Babylon's place. The Chinese Bible writes his name in two ways, and both mean Cyrus.
+主前 539 年，波斯王古列（又译塞鲁士）进入巴比伦，波斯取代了巴比伦。<br>
+In 539 BC Cyrus, king of Persia, entered Babylon, and Persia took Babylon's place.
 
 ## 我的牧人，我所膏的 | My shepherd, my anointed
 
 以赛亚书里，神提名说到这位波斯王：“他是我的牧人，必成就我所喜悦的，必下令建造耶路撒冷”（赛 44:28）。<br>
 In Isaiah, God speaks of this Persian king by name: “He is my shepherd, and shall perform all my pleasure.” God says that through this king Jerusalem will be built (Isaiah 44:28).
 
-神又称他为受膏的（赛 45:1）。在以色列，祭司和君王是受膏的人（利 4:3；撒上 24:6）。古列却是外邦的王。神两次说，古列不认识他（赛 45:4-5）。<br>
-God also calls him his anointed (Isaiah 45:1). In Israel, priests and kings were anointed (Leviticus 4:3; 1 Samuel 24:6), but Cyrus was a foreign king. Twice God says that Cyrus had not known him (Isaiah 45:4-5).
+神又称他为受膏的（赛 45:1）。在以色列，人把膏油倒在祭司和君王头上，表示他们被立来事奉神（出 29:7；撒上 10:1）。古列却是外邦的王。神两次说，古列不认识他（赛 45:4-5）。<br>
+God also calls him his anointed (Isaiah 45:1). In Israel, oil was poured on the heads of priests and kings to set them apart to serve God (Exodus 29:7; 1 Samuel 10:1). Cyrus was a foreign king. Twice God says that Cyrus had not known him (Isaiah 45:4-5).
 
-以赛亚书这一部分写于什么时候，学者看法不一。许多学者认为，作者是被掳时期将近结束时的一位先知。1908 年，天主教的宗座圣经委员会裁定，现有的理由不足以证明作者不是以赛亚。<br>
-Scholars differ on when this part of Isaiah was written. Many hold that the writer was a prophet who lived near the end of the exile. In 1908 the Catholic Church's Pontifical Biblical Commission ruled that the arguments did not prove that Isaiah was not the author.
+以赛亚书这一部分是谁写的，看法不一。一种看法是，先知以赛亚写了全书，其中有些话说的是很久以后的事。许多现代学者认为，这一部分的作者是被掳时期将近结束时的一位先知。1908 年，天主教的宗座圣经委员会裁定，后一种看法还没有得到证明。<br>
+Views differ on who wrote this part of Isaiah. One view is that the prophet Isaiah wrote the whole book, and that some of it speaks of things long after his time. Many modern scholars hold that the writer of this part was a prophet who lived near the end of the exile. In 1908 the Catholic Church's Pontifical Biblical Commission ruled that this second view had not been proved.
 
 ## 古列的诏书 | The decree of Cyrus
 

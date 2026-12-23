@@ -44,7 +44,7 @@ check:
       - { zh: "先回去的人答应来路上接他", en: "Those who had gone before had promised to meet him" }
       - { zh: "他对王说过，神必帮助寻求他的人", en: "He had told the king that God helps those who seek him" }
     answer: 2
-    explain: { zh: "以斯拉说过这话，再求兵就觉得羞耻。后来尼希米回去，王派军长和马兵护送他（尼 2:9），经文没有责备他。", en: "After saying this, Ezra was ashamed to ask for soldiers. Later the king sent officers and horsemen with Nehemiah (Nehemiah 2:9), and the text does not blame him for it." }
+    explain: { zh: "以斯拉说过这话，再求兵就觉得羞耻。后来有一个犹太人尼希米上耶路撒冷去，王派军长和马兵护送他（尼 2:9），经文没有责备他。", en: "After saying this, Ezra was ashamed to ask for soldiers. Later, when a Jew named Nehemiah went to Jerusalem, the king sent officers and horsemen with him (Nehemiah 2:9), and the text does not blame him for it." }
   - q: { zh: "尼希米和百姓修完了耶路撒冷的城墙，四围的仇敌听见就惧怕。为什么（尼 6:16）？", en: "Nehemiah and the people finished the wall of Jerusalem, and the enemies around them were afraid when they heard. Why (Nehemiah 6:16)?" }
     section: 4
     options:
@@ -52,7 +52,7 @@ check:
       - { zh: "他们听说，波斯的大军要来了", en: "They heard that the Persian army was coming" }
       - { zh: "他们以为，犹太人要攻打他们", en: "They thought that the Jews would attack them" }
     answer: 0
-    explain: { zh: "这些仇敌曾经嗤笑犹太人，说狐狸上去也会踩倒他们的墙（尼 4:3）。墙修完了，他们就愁眉不展（尼 6:16）。", en: "These enemies had mocked the Jews and said that even a fox would break down their wall (Nehemiah 4:3). When the wall was finished, they lost their confidence (Nehemiah 6:16)." }
+    explain: { zh: "这些仇敌曾经嗤笑犹太人，其中一个说，狐狸上去也会踩倒他们的墙（尼 4:1-3）。墙修完了，他们就愁眉不展（尼 6:16）。", en: "These enemies had mocked the Jews, and one of them said that even a fox would break down their wall (Nehemiah 4:1-3). When the wall was finished, they lost their confidence (Nehemiah 6:16)." }
   - type: order
     q: { zh: "犹太人从被掳之地回来，前后有这几件事。请按先后排好。", en: "These events belong to the return of the Jews from exile. Put them in order." }
     section: 5

@@ -3,8 +3,8 @@ title:
   zh: "以斯帖：没有提到神名字的书"
   en: "Esther: the book that never names God"
 summary:
-  zh: "犹太孤女以斯帖成了波斯王后，冒生命危险去救自己的民族。这卷书没有直接提到神，许多读者却在故事里看出神在暗中工作。"
-  en: "Esther, a Jewish orphan who became queen of Persia, risks her life to save her people. The book never names God, yet many readers see him at work behind the scenes."
+  zh: "犹太孤女以斯帖成了波斯王后，冒生命危险去救自己的民族。希伯来文的这卷书没有直接提到神，许多读者却在故事里看出神在暗中工作。"
+  en: "Esther, a Jewish orphan who became queen of Persia, risks her life to save her people. The Hebrew book never names God, yet many readers see him at work behind the scenes."
 unit: story-exile
 order: 14
 minutes: 7
@@ -78,8 +78,8 @@ The king ordered his servants to bow to the official Haman, and Mordecai refused
 
 ## “为现今的机会” | “For such a time as this”
 
-末底改求以斯帖去见王，为本族的人恳求（斯 4:8）。以斯帖说，没有蒙召就去见王的人要被处死，除非王向他伸出金杖。她已经三十天没有蒙召（斯 4:11）。<br>
-Mordecai urged Esther to go to the king and plead for her people (Esther 4:8). Esther said that anyone who went to the king uncalled was put to death, unless the king held out his golden scepter. She had not been called for thirty days (Esther 4:11).
+末底改求以斯帖去见王，为本族的人恳求（斯 4:8）。以斯帖说，没有蒙召就去见王的人要被处死，除非王向他伸出金杖（斯 4:11）。<br>
+Mordecai urged Esther to go to the king and plead for her people (Esther 4:8). Esther said that anyone who went to the king uncalled was put to death, unless the king held out his golden scepter (Esther 4:11).
 
 末底改说，她若不开口，犹太人必“从别处”得拯救。他又说：“焉知你得了王后的位分不是为现今的机会吗？”（斯 4:14）。<br>
 Mordecai said that if she kept silent, deliverance would come to the Jews “from another place.” He added, “Who knows if you haven’t come to the kingdom for such a time as this?” (Esther 4:14).
@@ -95,13 +95,13 @@ Haman had a gallows made and planned to ask the king to hang Mordecai on it (Est
 在筵席上，以斯帖求王救她和本族的命，说仇敌就是哈曼（斯 7:3-6）。人就把哈曼挂在那木架上（斯 7:10）。<br>
 At a banquet Esther asked the king to spare her life and her people, and she named Haman as the enemy (Esther 7:3-6). Haman was hanged on that same gallows (Esther 7:10).
 
-王的旨意不能废除，所以末底改奉王的名另写谕旨。谕旨准许犹太人在那一天聚集，保护性命，杀灭攻击他们的人，连这些人的妻子儿女也在内，又准许夺取财物（斯 8:8-11）。哈曼的旨意对犹太人用过同样的话（斯 3:13）。<br>
-The king's decree could not be cancelled, so Mordecai wrote another in the king's name. It allowed the Jews on that day to gather, defend their lives and destroy those who attacked them, with their women and children, and to take their goods (Esther 8:8-11). Haman's decree had used the same words against the Jews (Esther 3:13).
+王的旨意不能废除，所以末底改奉王的名另写谕旨。谕旨准许犹太人在哈曼所定的那一天聚集，保护性命。他们可以杀灭攻击他们的人，连这些人的妻子儿女也在内，也可以夺取财物（斯 8:8-11）。哈曼的旨意对犹太人用过同样的话（斯 3:13）。<br>
+The king's decree could not be cancelled, so Mordecai wrote another in the king's name. It allowed the Jews to gather and defend their lives on the day that Haman had set. They could destroy those who attacked them, and the attackers' women and children too, and take their goods (Esther 8:8-11). Haman's decree had used the same words against the Jews (Esther 3:13).
 
 ## 定下的那一天 | The day that had been set
 
-到了那一天，各省的犹太人聚集，击杀要害他们的人（斯 9:1-2）。犹太人在书珊城里杀了五百人，又杀了哈曼的十个儿子。以斯帖求王让他们第二天照样行，并把那十个儿子的尸首挂起来。第二天他们又杀了三百人（斯 9:6-15）。别的省里的犹太人杀了七万五千人（斯 9:16）。<br>
-When the day came, the Jews in every province gathered and struck those who wanted to harm them (Esther 9:1-2). In Susa the Jews killed five hundred men and Haman's ten sons. Esther asked the king to let them do the same the next day, and to have the bodies of the ten sons hanged. The next day they killed three hundred more (Esther 9:6-15). In the other provinces the Jews killed seventy-five thousand (Esther 9:16).
+到了那一天，各省的犹太人聚集，击杀要害他们的人（斯 9:1-2）。在书珊城，他们两天里杀了大约八百人，哈曼的十个儿子也在内。第二天是以斯帖求王准许的（斯 9:6-15）。别的省里的犹太人杀了恨他们的人七万五千（斯 9:16）。<br>
+When the day came, the Jews in every province gathered and struck those who wanted to harm them (Esther 9:1-2). In Susa they killed about eight hundred in two days, Haman's ten sons among them. Esther had asked the king for the second day (Esther 9:6-15). In the other provinces the Jews killed seventy-five thousand of those who hated them (Esther 9:16).
 
 经文说，犹太人聚集是要保护性命，又三次说他们没有夺取财物（斯 9:10、15、16）。死的人这样多，许多读者感到不安。这一章记下当时的事，没有叫今天的人报仇。<br>
 The text says that the Jews gathered to defend their lives, and it says three times that they took no plunder (Esther 9:10, 15, 16). Many readers are troubled that so many died. The chapter records what happened then. It does not tell anyone today to take revenge.
@@ -111,5 +111,8 @@ The text says that the Jews gathered to defend their lives, and it says three ti
 犹太人每年记念这事，设筵，互送礼物，周济穷人（斯 9:22）。这节期叫普珥节。“普珥”就是签，因为哈曼曾掣签定日子（斯 9:24-26）。今天的犹太人仍过普珥节，在会堂里诵读以斯帖记。<br>
 Every year the Jews remember this with feasting, gifts of food and gifts to the poor (Esther 9:22). The festival is called Purim, from “pur,” a lot, because Haman had cast lots to set the day (Esther 9:24-26). Jewish people still keep Purim today and read Esther in the synagogue.
 
-希伯来文的以斯帖记没有直接提到神。希腊文译本加了末底改和以斯帖的祷告等段落。犹太人的圣经用希伯来文本，没有这些段落。天主教和东正教的圣经收入它们。新教的圣经把它们另放一处，或者不收。许多读者在这一件件转折里，看见神在保守他的百姓。<br>
-The Hebrew book of Esther never directly mentions God. The Greek version adds passages, among them prayers of Mordecai and Esther. The Jewish Bible has the Hebrew text, without these passages. Catholic and Orthodox Bibles include them. Protestant Bibles print them in a separate section or leave them out. In these turns, many readers see God keeping his people.
+希伯来文的以斯帖记没有直接提到神。许多读者却在故事的一件件转折里，看见神在保守他的百姓。<br>
+The Hebrew book of Esther never directly mentions God. Yet in the turns of the story many readers see God keeping his people.
+
+希腊文译本加了末底改和以斯帖的祷告等段落，犹太人的圣经没有这些。天主教和东正教的圣经收入它们，新教的圣经另放一处，或者不收。<br>
+The Greek version adds passages, among them prayers of Mordecai and Esther. The Jewish Bible does not have them. Catholic and Orthodox Bibles include them, and Protestant Bibles print them in a separate section or leave them out.

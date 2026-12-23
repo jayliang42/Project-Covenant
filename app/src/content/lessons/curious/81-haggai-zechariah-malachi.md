@@ -24,7 +24,7 @@ scripture:
       zh: "万军之耶和华说：“我要差遣我的使者在我前面预备道路。你们所寻求的主必忽然进入他的殿；立约的使者，就是你们所仰慕的，快要来到。”"
       en: "“Behold, I send my messenger, and he will prepare the way before me; and the Lord, whom you seek, will suddenly come to his temple; and the messenger of the covenant, whom you desire, behold, he comes!” says Yahweh of Armies."
 reflect:
-  - { zh: "哈该说：“你们要省察自己的行为。”你是不是也常常先顾自己的事，把神的事放在后面？", en: "Haggai said, “Consider your ways.” Do you also often put your own affairs first and God's work last?" }
+  - { zh: "哈该说：“你们要省察自己的行为。”现在你的时间和力气，多半用在什么事上？", en: "Haggai said, “Consider your ways.” What takes most of your time and strength now?" }
   - { zh: "旧约在等候中结束。你在等候神做什么？", en: "The Old Testament ends in waiting. What are you waiting for God to do?" }
 check:
   - q: { zh: "先知哈该说，神的殿仍然荒凉，百姓却只顾自己的房屋。百姓听了怎样做（该 1:12-14）？", en: "The prophet Haggai said that God's house lay in ruins while the people were busy with their own houses. What did they do when they heard him (Haggai 1:12-14)?" }
@@ -68,7 +68,7 @@ check:
 犹太人被掳回来以后，开始重建圣殿，工程却停了（拉 4:24）。大流士王第二年，神借哈该对省长所罗巴伯、大祭司约书亚（以斯拉记写作耶书亚）和百姓说话（该 1:1-3）。<br>
 After the exile the Jews began to rebuild the temple, but the work stopped (Ezra 4:24). In the second year of King Darius, God spoke through Haggai to the governor Zerubbabel, the high priest Joshua (called Jeshua in Ezra) and the people (Haggai 1:1-3).
 
-百姓说，建殿的时候还没有到。哈该问，神的殿仍然荒凉，他们自己还住天花板的房屋吗（该 1:2-4）？他们撒的种多，收的却少（该 1:6）。神说，这是因为他的殿仍然荒凉（该 1:9-11）。他两次说：“你们要省察自己的行为”（该 1:5、7）。<br>
+百姓说，建殿的时候还没有到。哈该问，神的殿仍然荒凉，他们自己还住天花板的房屋（用木板装修好的房子）吗（该 1:2-4）？他们撒的种多，收的却少（该 1:6）。神说，这是因为他的殿仍然荒凉（该 1:9-11）。他两次说：“你们要省察自己的行为”（该 1:5、7）。<br>
 The people said that the time to build had not come. Haggai asked whether they should live in paneled houses while God's house lay in ruins (Haggai 1:2-4). They sowed much and harvested little (Haggai 1:6). God said that this was because his house lay in ruins (Haggai 1:9-11). Twice he said, “Consider your ways” (Haggai 1:5, 7).
 
 这话是对当时的百姓说的。我们不能用它来说，今天有人贫穷是因为得罪了神。<br>

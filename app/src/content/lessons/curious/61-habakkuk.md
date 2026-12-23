@@ -89,8 +89,8 @@ Habakkuk understood that God had appointed them to punish (Habakkuk 1:12). Yet h
 哈巴谷站在望楼上，要看神对他说什么（哈 2:1）。神叫他把默示写在版上，又说：“虽然迟延，还要等候；因为必然临到”（哈 2:2-3）。<br>
 Habakkuk stood on the watchtower to see what God would say to him (Habakkuk 2:1). God told him to write the vision on tablets, and said, “Though it takes time, wait for it; because it will surely come” (Habakkuk 2:2-3).
 
-神说到自高自大的人，又说：“惟义人因信得生”（哈 2:4）。接着，这一章五次宣告有祸了。抢夺别人的、流人血的、倚靠偶像的，都有祸了（哈 2:6-19）。那抢夺许多国的，自己也要被抢夺（哈 2:8）。<br>
-God spoke of the one whose soul is puffed up, and said, “but the righteous will live by his faith” (Habakkuk 2:4). Then the chapter pronounces woe five times: on those who plunder others, shed blood, and trust in idols (Habakkuk 2:6-19). The one who plundered many nations will be plundered in turn (Habakkuk 2:8).
+神说到自高自大的人，又说：“惟义人因信得生”（哈 2:4）。接着，这一章五次宣告有祸了，其中有抢夺别人的、流人血的、倚靠偶像的（哈 2:6-19）。那抢夺许多国的，自己也要被抢夺（哈 2:8）。<br>
+God spoke of the one whose soul is puffed up, and said, “but the righteous will live by his faith” (Habakkuk 2:4). Then the chapter pronounces woe five times. Among those it names are people who plunder others, shed blood, and trust in idols (Habakkuk 2:6-19). The one who plundered many nations will be plundered in turn (Habakkuk 2:8).
 
 ## 新约引用的一句话 | A line the New Testament quotes
 

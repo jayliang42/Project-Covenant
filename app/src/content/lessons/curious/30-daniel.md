@@ -99,7 +99,7 @@ The king had the three men tied up and thrown into the furnace. Then he rose up 
 后来巴比伦王伯沙撒被杀，玛代人（又译米底亚人）大利乌得了国（但 5:30-31）。但以理办事忠心，大利乌想立他治理通国（但 6:3-4）。<br>
 Later King Belshazzar of Babylon was killed, and Darius the Mede received the kingdom (Daniel 5:30-31). Daniel was faithful in his work, and Darius planned to set him over the whole kingdom (Daniel 6:3-4).
 
-别的官员想告他，却找不到他的错。他们就求王立一道禁令：三十天内，除了王以外，谁也不可向别的神或人求什么。违反的人，要扔在狮子坑中（但 6:4-7）。<br>
+别的官员想告他，却找不到他的错。他们就求王立一道禁令：三十天内，人只可以求王，不可向别的神或人求什么。违反的人，要扔在狮子坑中（但 6:4-7）。<br>
 Other officials wanted to accuse him but could find no fault. So they asked the king for a decree. For thirty days no one could ask anything of any god or man except the king. Anyone who did would be thrown into the lions' den (Daniel 6:4-7).
 
 但以理知道了，仍然一日三次跪下祷告，“与素常一样”（但 6:10）。王想救他，却救不了，只好把他扔进坑里。第二天清早，但以理说，神的使者封住了狮子的口（但 6:14-22）。<br>
@@ -110,5 +110,5 @@ Daniel knew of it and still knelt to pray three times a day, “as he did before
 但以理说，神“废王，立王”（但 2:21）。他在异象里看见一位像人子的，驾着天云而来，得了永远的权柄和国度（但 7:13-14）。耶稣受审时说，人子要驾着天上的云降临（可 14:62）。基督徒相信，这位人子就是耶稣。<br>
 Daniel said that God “removes kings, and sets up kings” (Daniel 2:21). In a vision he saw one like a son of man coming with the clouds, who received everlasting dominion and a kingdom (Daniel 7:13-14). At his trial Jesus said that the Son of Man would come with the clouds of the sky (Mark 14:62). Christians believe that this Son of Man is Jesus.
 
-这些异象是什么时候写的，读者看法不同。传统的看法是，但以理在主前 6 世纪写下了它们。另一些学者认为，7 到 12 章写于主前 2 世纪，就是安提阿古四世作王的时候，前面的故事更早。<br>
-Readers differ on when these visions were written. The traditional view is that Daniel wrote them in the sixth century BC. Other scholars hold that chapters 7 to 12 were written in the second century BC, in the reign of Antiochus IV, and that the stories before them are older.
+这些异象是什么时候写的，读者看法不同。传统的看法是，但以理在主前 6 世纪写下了它们。另一些学者认为，7 到 12 章写于主前 2 世纪，前面的故事更早。<br>
+Readers differ on when these visions were written. The traditional view is that Daniel wrote them in the sixth century BC. Other scholars hold that chapters 7 to 12 were written in the second century BC, and that the stories before them are older.
