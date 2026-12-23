@@ -3,20 +3,16 @@ title:
   zh: "基督教是西方的宗教吗？"
   en: "Is Christianity a Western religion?"
 summary:
-  zh: "耶稣生在亚洲西部，福音很早就传到中东、北非、埃塞俄比亚和印度，唐朝就有基督徒到长安，今天大多数基督徒住在欧美以外。"
-  en: "Jesus was born in western Asia; the gospel early on reached the Middle East, North Africa, Ethiopia and India; Christians reached Chang'an under the Tang; most Christians today live outside Europe and North America."
+  zh: "有人把基督教叫作“洋教”。这一课看这个印象从哪里来，看早期的教会在哪些地方，也看今天的基督徒住在哪里。"
+  en: "Some Chinese people call Christianity a “foreign religion”. This lesson looks at where that impression comes from, where the early churches were, and where Christians live today."
 unit: hard-questions
 order: 16
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: compass-rose
+steps: true
 scripture:
-  - ref: 使徒行传 1:8
-    refEn: Acts 1:8
-    text:
-      zh: "但圣灵降临在你们身上，你们就必得着能力，并要在耶路撒冷、犹太全地，和撒马利亚，直到地极，作我的见证。"
-      en: "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth."
   - ref: 使徒行传 2:9-11
     refEn: Acts 2:9-11
     text:
@@ -28,89 +24,107 @@ scripture:
       zh: "此后，我观看，见有许多的人，没有人能数过来，是从各国、各族、各民、各方来的，站在宝座和羔羊面前，身穿白衣，手拿棕树枝，"
       en: "After these things I looked, and behold, a great multitude, which no man could count, out of every nation and of all tribes, peoples, and languages, standing before the throne and before the Lamb, dressed in white robes, with palm branches in their hands."
 reflect:
-  - { zh: "你以前觉得基督教是哪里的宗教？这个印象是从哪里来的？", en: "Where did you think Christianity came from? Where did that impression come from?" }
-  - { zh: "如果福音是给“各国、各族、各民、各方”的，它在中国文化里可以是什么样子？", en: "If the gospel is for “every nation and of all tribes, peoples, and languages,” what might it look like within Chinese culture?" }
+  - { zh: "你以前觉得基督教是哪里的宗教？这个印象是从哪里来的？", en: "Where did you think Christianity came from? What gave you that impression?" }
+  - { zh: "一种信仰从外面传进来，要怎样才算是本地的？", en: "When a faith comes from outside, what would make it at home in a place?" }
 check:
-  - q: { zh: "西安的“大秦景教流行中国碑”记载什么时候有基督徒来到长安？", en: "According to the Nestorian Stele in Xi'an, when did Christians arrive in Chang'an?" }
+  - q: { zh: "1858 年的《天津条约》，为什么使基督教更像外国的势力？", en: "Why did the Treaty of Tientsin of 1858 make Christianity look more like a foreign power?" }
+    section: 1
     options:
-      - { zh: "主后 635 年，唐太宗的时候", en: "AD 635, under Emperor Taizong of the Tang" }
-      - { zh: "1807 年，马礼逊来华的时候", en: "1807, when Robert Morrison arrived" }
-      - { zh: "1949 年以后，改革开放之前", en: "After 1949, before the reform era" }
+      - { zh: "外国用条约要求清朝保护传教", en: "A foreign treaty made China protect missions" }
+      - { zh: "条约规定中国官员都必须信教", en: "The treaty made Chinese officials convert" }
+      - { zh: "条约不许中国人自己当传道人", en: "The treaty barred Chinese preachers" }
     answer: 0
-    explain: { zh: "碑立于主后 781 年，记载阿罗本在 635 年来到长安。有记载的第一次向丹麦传教，大约在 710 年，比这晚。", en: "The stele, erected in AD 781, records that Alopen reached Chang'an in 635. The first recorded mission to Denmark came later, around 710." }
-  - q: { zh: "按皮尤研究中心 2011 年的报告，大约多少比例的基督徒住在“全球南方”（非洲、拉丁美洲和亚洲大部分地区）？", en: "According to the Pew Research Center's 2011 report, about what share of Christians live in the Global South?" }
+    explain: { zh: "保护传教写进了战争逼出来的条约，所以传教看上去有外国政府在背后支持。条约没有要求人信教。", en: "The protection of missions was written into a treaty forced by war, so missions seemed to have a foreign government behind them. The treaty did not require anyone to believe." }
+  - type: order
+    q: { zh: "这几件事，哪一件在前，哪一件在后？从早到晚排好。", en: "In what order did these things happen? Put the earliest first." }
+    section: 3
+    items:
+      - { zh: "阿克苏姆的国王成为基督徒", en: "The king of Aksum becomes a Christian" }
+      - { zh: "科斯马斯写到印度西南部的教会", en: "Cosmas writes of a church in south-west India" }
+      - { zh: "阿罗本来到唐朝的长安", en: "Alopen reaches Chang'an under the Tang" }
+      - { zh: "丹麦王宣布接受基督教", en: "The king of Denmark announces Christianity" }
+    explain: { zh: "阿克苏姆王信主在四世纪，科斯马斯的记载在六世纪初（印度的教会可能更早），阿罗本到长安在 635 年，丹麦王在十世纪后半。", en: "The king of Aksum believed in the fourth century. Cosmas wrote in the early sixth century, though the church in India may be older. Alopen reached Chang'an in 635, and the king of Denmark came in the later tenth century." }
+  - q: { zh: "别的民族的人信了耶稣，要不要先照犹太人的规矩受割礼？彼得说不必，他的理由是什么？（徒 15:8-9）", en: "Must people of other nations who believe in Jesus first be circumcised, as Jews are? Peter says no. What is his reason? (Acts 15:8-9)" }
+    section: 5
     options:
-      - { zh: "约 61%", en: "About 61%" }
-      - { zh: "约 10%", en: "About 10%" }
-      - { zh: "约 99%", en: "About 99%" }
-    answer: 0
-    explain: { zh: "1910 年，约三分之二的基督徒住在欧洲；到 2010 年，住在欧洲的只占约四分之一。", en: "In 1910 about two-thirds of Christians lived in Europe; by 2010 only about a quarter did." }
-  - q: { zh: "这一课说，耶稣生活和传道的地方在哪里？", en: "According to this lesson, where did Jesus live and teach?" }
-    options:
-      - { zh: "亚洲西部，就是今天的中东", en: "Western Asia, today's Middle East" }
-      - { zh: "欧洲南部，就是今天的意大利", en: "Southern Europe, today's Italy" }
-      - { zh: "北非，就是今天的埃及一带", en: "North Africa, around today's Egypt" }
-    answer: 0
-    explain: { zh: "这一课说，耶稣是犹太人，生在伯利恒，在加利利和耶路撒冷生活和传道。这些地方都在亚洲的西部，就是今天的中东。", en: "The lesson says Jesus was a Jew, born in Bethlehem, who lived and taught in Galilee and Jerusalem. These places are in western Asia, today's Middle East." }
+      - { zh: "割礼是罗马人不许可的事", en: "The Romans did not allow circumcision" }
+      - { zh: "神也赐圣灵给他们，不分彼此", en: "God gave them the Spirit too, with no distinction" }
+      - { zh: "他们以后会自己变成犹太人", en: "They would become Jews later by themselves" }
+    answer: 1
+    explain: { zh: "彼得说，神赐圣灵给他们，正如给犹太信徒一样，并不分他们和我们（徒 15:8-9）。", en: "Peter says that God gave them the Holy Spirit just as he had given him to the Jewish believers, and made no distinction (Acts 15:8-9)." }
 further:
   - label: { zh: "圣经地点", en: "Bible Places" }
     path: Maps/Bible_Places_Bilingual.md
-    why: { zh: "看看圣经故事发生在哪些地方：大部分在今天的中东。", en: "See where the Bible's stories took place: mostly in today's Middle East." }
+    why: { zh: "看看圣经故事发生在哪些地方。", en: "See where the stories of the Bible took place." }
 sources:
-  - label: { zh: "景教碑碑文（英译，Fordham 大学资料库）", en: "Nestorian Tablet, 781 (Fordham University Internet History Sourcebooks)" }
-    url: "https://sourcebooks.web.fordham.edu/halsall/eastasia/781nestorian.asp"
+  - label: { zh: "《中英天津条约》第八款，1858 年（维基文库）", en: "Treaty of Tientsin, article VIII, 1858, Chinese text (Wikisource)" }
+    url: "https://zh.wikisource.org/wiki/中英天津條約"
+    kind: primary
+    supports: { zh: "传教和学教的人一体保护，中国官员不得禁阻", en: "Those who teach or learn the religion are to be protected, and Chinese officials may not hinder them" }
+  - label: { zh: "第二次鸦片战争（英国国家陆军博物馆）", en: "Second China War (National Army Museum, London)" }
+    url: "https://www.nam.ac.uk/explore/second-china-war"
+    kind: reference
+    supports: { zh: "英军攻下大沽炮台以后，1858 年 6 月 26 日签订《天津条约》，中国被迫接受条件", en: "After the Taku forts fell, the Treaty of Tientsin was signed on 26 June 1858 and the Chinese were forced to accept its terms" }
+  - label: { zh: "1860 年代在中国的美国宣教士（康涅狄格学院）", en: "American Missionaries in China in the 1860s (Connecticut College)" }
+    url: "https://omeka.conncoll.edu/exhibits/show/gold-journal/essays/missionaries"
+    kind: reference
+    supports: { zh: "条约使传教合法；有的传教士插手地方事务，替信徒争取保护", en: "The treaty made missions legal; missionaries interfered in local affairs to gain protection for converts" }
   - label: { zh: "阿克苏姆的以扎纳王（EBSCO Research Starters）", en: "Ezana of Aksum (EBSCO Research Starters)" }
     url: "https://www.ebsco.com/research-starters/religion-and-philosophy/ezana-aksum"
-  - label: { zh: "多马派基督徒（Sebastian Brock，《戈尔吉亚叙利亚传统百科词典》）", en: "Thomas Christians (Sebastian P. Brock, Gorgias Encyclopedic Dictionary of the Syriac Heritage)" }
+    kind: reference
+    supports: { zh: "以扎纳王在四世纪归信；王国在今天的埃塞俄比亚和厄立特里亚一带", en: "King Ezana's conversion in the fourth century; a kingdom in today's Ethiopia and Eritrea" }
+  - label: { zh: "多马派基督徒（《戈尔吉亚叙利亚传统百科词典》）", en: "Thomas Christians (Gorgias Encyclopedic Dictionary of the Syriac Heritage)" }
     url: "https://gedsh.bethmardutho.org/Thomas-Christians"
     kind: reference
-    supports: { zh: "使徒多马的传统，以及 6 世纪初马拉巴尔的教会", en: "The tradition of the apostle Thomas, and the church in Malabar in the early sixth century" }
-  - label: { zh: "全球基督教（皮尤研究中心，2011）", en: "Global Christianity (Pew Research Center, 2011)" }
-    url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/"
-  - label: { zh: "亚历山大学派（《新天主教百科全书》，Encyclopedia.com）", en: "Alexandria, School of (New Catholic Encyclopedia, Encyclopedia.com)" }
-    url: "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alexandria-school"
-    kind: reference
-    supports: { zh: "亚历山大很早就是基督教学术的中心，以及奥利金大约在 203 年的工作", en: "Alexandria as an early centre of Christian learning, and Origen's work there around 203" }
+    supports: { zh: "六世纪初，科斯马斯提到马拉巴尔有教会；当地的传统说教会是使徒多马建立的", en: "In the early sixth century Cosmas mentions a church in Malabar; the tradition that the apostle Thomas founded it" }
+  - label: { zh: "景教碑碑文（英译，福特汉姆大学网络史料集）", en: "Nestorian Tablet, 781 (Fordham Internet History Sourcebooks)" }
+    url: "https://sourcebooks.web.fordham.edu/halsall/eastasia/781nestorian.asp"
+    kind: primary
+    supports: { zh: "阿罗本 635 年到长安，唐太宗准许传教", en: "Alopen reached Chang'an in 635, and Emperor Taizong allowed the teaching" }
   - label: { zh: "基督教传到丹麦（丹麦国家博物馆）", en: "Christianity comes to Denmark (National Museum of Denmark)" }
     url: "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/"
     kind: reference
-    supports: { zh: "大约 710 年的传教，以及哈拉尔王接受基督教的年代", en: "The mission around 710, and the date of King Harald's adoption of Christianity" }
+    supports: { zh: "哈拉尔王在十世纪后半宣布接受基督教", en: "King Harald's announcement in the second half of the tenth century" }
+  - label: { zh: "全球基督教（皮尤研究中心，2011）", en: "Global Christianity (Pew Research Center, 2011)" }
+    url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/"
+    kind: reference
+    supports: { zh: "1910 年约三分之二的基督徒住在欧洲", en: "In 1910 about two-thirds of Christians lived in Europe" }
+  - label: { zh: "基督徒人口的变化，2010–2020 年（皮尤研究中心，2025）", en: "Christian population change, 2010-2020 (Pew Research Center, 2025)" }
+    url: "https://www.pewresearch.org/religion/2025/06/09/christian-population-change/"
+    kind: reference
+    supports: { zh: "2020 年各地区基督徒的比例", en: "The regional shares of the world's Christians in 2020" }
 ---
 
-## 为什么会有这个印象 | Where the impression comes from
+## “洋教”这个印象 | The impression of a foreign religion
 
-近代来中国的传教士大多来自欧洲和北美，教堂的样子、诗歌和很多做法也带着西方的色彩。所以很多中国人觉得基督教是“洋教”。这个印象有它的来历，但基督教的起源和早期历史，和这个印象很不一样。<br>
-Most of the missionaries who came to China in modern times were from Europe and North America, and church buildings, hymns, and many practices had a Western flavour. So many Chinese people think of Christianity as a “foreign religion.” The impression has its reasons, but the origins and early history of Christianity look very different.
+有人把基督教叫作“洋教”，这有历史的原因。1858 年，英国和法国出兵打败清朝，英国逼清朝签了《天津条约》。里面说，传教和学教的人，中国官员都要保护，不可阻挡。后来有的传教士还插手地方上的事，替信徒争取保护。<br>
+Some Chinese people call Christianity a “foreign religion”, and history gives them a reason. In 1858 Britain and France defeated the Qing government in war, and Britain made it sign the Treaty of Tientsin. It said that Chinese officials must protect those who taught or learned the religion, and must not hinder them. Later some missionaries interfered in local affairs to gain protection for their converts.
 
 ## 从亚洲西部开始 | It began in western Asia
 
-耶稣是犹太人，生在伯利恒，在加利利和耶路撒冷生活和传道。这些地方都在亚洲的西部，就是今天的中东。圣经的作者几乎都是犹太人，其中大多数生活在这一带。<br>
-Jesus was a Jew, born in Bethlehem, who lived and taught in Galilee and Jerusalem. These places are in western Asia, in today's Middle East. Almost all the Bible's writers were Jews, and most of them lived in this region.
+耶稣是犹太人，住在今天的中东。他死后不久，在五旬节，就是犹太人的一个节期，有许多人在耶路撒冷听门徒讲道。他们来自今天的伊朗、伊拉克、土耳其和埃及一带，也有的来自罗马（徒 2:9-11）。<br>
+Jesus was a Jew and lived in what is now the Middle East. Soon after his death, at the Jewish feast of Pentecost, many people in Jerusalem heard his disciples speak. They came from the area of today's Iran, Iraq, Turkey and Egypt, and some came from Rome (Acts 2:9-11).
 
-五旬节那天，听见门徒讲话的是犹太人和归入犹太教的人。他们来自帕提亚、米底亚、以拦、美索不达米亚、埃及、利比亚和阿拉伯等地，也有从罗马来的客旅（徒 2:9-11）。除了罗马，这些地方大都在今天的伊朗、伊拉克、土耳其、埃及和利比亚。不久，腓利向衣索匹亚女王的一位官员传福音（这里指古代的古实王国，在今天的苏丹一带），那人受洗以后，欢欢喜喜地继续上路（徒 8:27-39）。耶稣对门徒说，他们要“在耶路撒冷、犹太全地，和撒马利亚，直到地极”为他作见证（徒 1:8）。<br>
-On the day of Pentecost, those who heard the disciples were Jews and converts to Judaism. They came from Parthia, Media, Elam, Mesopotamia, Egypt, Libya, Arabia, and elsewhere, and there were visitors from Rome too (Acts 2:9-11). Apart from Rome, these places are mostly in today's Iran, Iraq, Turkey, Egypt, and Libya. Soon after, Philip shared the gospel with an official of the queen of Ethiopia (here the ancient kingdom of Kush, in today's Sudan), who was baptised and went on his way rejoicing (Acts 8:27-39). Jesus told his disciples they would be his witnesses “in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth” (Acts 1:8).
+不过，从亚洲来，不等于从中国来。对中国人来说，基督教和佛教一样，都是从外面传进来的。<br>
+Still, to come from Asia is not to come from China. For Chinese people, Christianity came from outside, as Buddhism did.
 
-## 早期向东、向南传 | Spreading east and south early on
+## 早期的教会在哪里 | Where the early churches were
 
-- **非洲**：埃及的亚历山大城很早就是基督教学术的中心，大约 203 年，奥利金在那里负责教导准备受洗的人。在今天埃塞俄比亚一带的阿克苏姆王国，以扎纳王在四世纪归信基督；EBSCO 的资料称埃塞俄比亚是“非洲最古老的基督教国家”。<br>
-  **Africa**: Alexandria in Egypt became a centre of Christian learning early on. Around AD 203 Origen was put in charge of teaching those preparing for baptism there. In the kingdom of Aksum, in today's Ethiopia, King Ezana became a Christian in the fourth century; an EBSCO reference calls Ethiopia “the oldest Christian state in Africa.”
-- **印度**：印度西南部喀拉拉一带的“多马派基督徒”，按他们自己的传统，信仰来自使徒多马。6 世纪初，旅行者科斯马斯（Cosmas Indicopleustes）已经提到马拉巴尔有一间教会。<br>
-  **India**: The Thomas Christians of Kerala in southwestern India trace their faith, by their own tradition, to the apostle Thomas. In the early sixth century the traveller Cosmas Indicopleustes already mentioned a church in Malabar.
-- **中国**：西安的“大秦景教流行中国碑”立于主后 781 年，记载东方教会的阿罗本在 635 年来到长安，受到唐太宗的接待。“扎根成长”路径里“圣经怎样来到中文世界”一课讲得更详细。<br>
-  **China**: The Nestorian Stele in Xi'an, erected in AD 781, records that Alopen of the Church of the East reached Chang'an in 635 and was received by Emperor Taizong. The lesson on the Bible in the Chinese world, in the Going Deeper path, says more.
+欧洲很早就有教会，例如腓立比（徒 16:12-15）。丹麦却很晚，国王到十世纪后半才宣布接受基督教。<br>
+Europe had churches early, in Philippi for example (Acts 16:12-15). Denmark came late: its king announced Christianity only in the later tenth century.
 
-按丹麦国家博物馆的介绍，有记载的第一次向丹麦传教大约在 710 年，比阿罗本到长安还晚。丹麦王哈拉尔（Harald Bluetooth）到 10 世纪后半叶才宣布接受基督教。<br>
-According to the National Museum of Denmark, the first recorded mission to Denmark was around 710, later even than Alopen's arrival in Chang'an. King Harald Bluetooth announced the adoption of Christianity only in the second half of the tenth century.
+那时，阿罗本到长安已经三百多年了。他属于东方教会，这个教会在中国叫“景教”。西安有一块石碑，记着唐太宗准许他传教。六世纪初，有个叫科斯马斯的人写到印度西南部的教会，那里的信徒说，教会是使徒多马建立的。非洲的阿克苏姆王国在今天的埃塞俄比亚一带，国王在四世纪就成了基督徒。<br>
+By then it was more than three hundred years since Alopen had come to Chang'an. He belonged to the Church of the East, which was known in China as Jingjiao. A stone in Xi'an records that Emperor Taizong of the Tang allowed his teaching. In the early sixth century a man named Cosmas wrote of a church in south-west India, and Christians there trace it back to the apostle Thomas. In the African kingdom of Aksum, in the area of today's Ethiopia, the king became a Christian in the fourth century.
 
-## 今天的基督徒住在哪里 | Where Christians live today
+## 今天的基督徒 | Christians today
 
-皮尤研究中心 2011 年的报告说，1910 年约三分之二的基督徒住在欧洲；到 2010 年，住在欧洲的只占约四分之一，约 61% 住在“全球南方”，包括非洲、拉丁美洲和亚洲大部分地区。<br>
-A 2011 Pew Research Center report says that in 1910 about two-thirds of the world's Christians lived in Europe; by 2010 only about a quarter did, and about 61% lived in the Global South, which takes in Africa, Latin America, and most of Asia.
+1910 年，约三分之二的基督徒住在欧洲。照皮尤研究中心的估计，到 2020 年，住在欧洲的约占 22%，北美约占 10%。撒哈拉以南的非洲最多，约占 31%。<br>
+In 1910 about two-thirds of all Christians lived in Europe. The Pew Research Center estimates that in 2020 about 22% lived in Europe and about 10% in North America. Sub-Saharan Africa had the most, about 31%.
 
-## 福音和文化 | The gospel and culture
+## 信了还是中国人吗 | Still Chinese after believing?
 
-启示录描写的景象是：“从各国、各族、各民、各方来的”人一同站在宝座前（启 7:9）。圣经没有要求人放弃自己的语言和文化去成为另一个民族的人。使徒时代的教会讨论过外邦人要不要先守犹太人的规矩，结论是不必（徒 15 章）。<br>
-Revelation pictures people “out of every nation and of all tribes, peoples, and languages” standing together before the throne (Revelation 7:9). The Bible does not require people to give up their language and culture to become members of another nation. The church in the apostles' time debated whether Gentiles must first keep Jewish customs, and concluded they need not (Acts 15).
+最早的信徒大多是犹太人。后来别的民族也有人信，使徒和长老就开会商议，要不要叫这些人照犹太人的规矩生活。他们决定不加别的重担，只写了几件必须守的事（徒 15:28-29）。<br>
+Most of the first believers were Jews. When people of other nations believed too, the apostles and elders met to discuss whether these people had to live by Jewish customs. They decided to lay no further burden on them, and named only a few things that they must keep (Acts 15:28-29).
 
-当然，福音也会挑战每一种文化里和神的心意不合的地方，西方文化也不例外。基督徒在中国文化里怎样生活，例如怎样对待祭祖，各传统有不同的看法，需要认真思考。<br>
-Of course, the gospel also challenges whatever in every culture is out of step with God's will, Western culture included. How Christians live within Chinese culture, for example regarding ancestral rites, is something the traditions see differently and that needs careful thought.
+所以许多基督徒说，信耶稣的人不必变成别的民族的人。可是遇到具体的事，例如怎样纪念祖先，中国基督徒的看法也不一样。<br>
+So many Christians say that people who believe in Jesus need not become members of another nation. Yet on particular matters, such as how to honor one's ancestors, Chinese Christians themselves differ.

@@ -640,7 +640,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'seeking/23-does-the-bible-contradict-itself': [
     { id: 'seeking/10-four-gospels', reason: { zh: '相关问题 · 四本福音书说法不一样怎么办', en: "Related question · Why the four Gospels differ" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 各传统怎样看圣经的权威', en: "Going deeper · How the traditions see Scripture's authority" } },
-    { id: 'seeking/72-flawed-heroes', reason: { zh: '相关问题 · 圣经里的“英雄”为什么都有那么多毛病？', en: "Related question · Why do the Bible's “heroes” have so many flaws?" } },
+    { id: 'seeking/72-flawed-heroes', reason: { zh: '相关问题 · 圣经里的“英雄”为什么有那么多毛病？', en: "Related question · Why do the Bible's “heroes” have so many flaws?" } },
   ],
   'seeking/24-is-christianity-western': [
     { id: 'deeper/16-the-bible-in-chinese', reason: { zh: '读深一点 · 圣经怎样来到中文世界', en: "Going deeper · How the Bible came to the Chinese world" } },
@@ -3852,7 +3852,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'seeking/68-when-a-child-dies': [
     { id: 'new/50-grief', reason: { zh: '动手做 · 失去亲人的时候', en: "Try it · When someone you love dies" } },
     { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
-    { id: 'seeking/72-flawed-heroes', reason: { zh: '接着读 · 圣经里的“英雄”为什么都有那么多毛病？', en: "Next · Why do the Bible's “heroes” have so many flaws?" } },
+    { id: 'seeking/72-flawed-heroes', reason: { zh: '接着读 · 圣经里的“英雄”为什么有那么多毛病？', en: "Next · Why do the Bible's “heroes” have so many flaws?" } },
   ],
   'curious/147-the-synagogue-at-nazareth': [
     { id: 'deeper/110-the-synagogue', reason: { zh: '背景 · 会堂：耶稣和保罗讲道的地方', en: "Background · The synagogue: where Jesus and Paul taught" } },
@@ -4154,7 +4154,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/156-jephthah': [
     { id: 'curious/38-ruth', reason: { zh: '接着读 · 路得：外族寡妇和大卫的家谱', en: "Next · Ruth: a foreign widow in David's family tree" } },
     { id: 'deeper/158-keeping-your-word', reason: { zh: '相关一课 · 说话算话：誓言、承诺和守信', en: "Related lesson · Keeping your word: oaths, promises, and faithfulness" } },
-    { id: 'seeking/72-flawed-heroes', reason: { zh: '相关问题 · 圣经里的“英雄”为什么都有那么多毛病？', en: "Related question · Why do the Bible's “heroes” have so many flaws?" } },
+    { id: 'seeking/72-flawed-heroes', reason: { zh: '相关问题 · 圣经里的“英雄”为什么有那么多毛病？', en: "Related question · Why do the Bible's “heroes” have so many flaws?" } },
   ],
   'new/128-colossians-part-1': [
     { id: 'new/129-colossians-part-2', reason: { zh: '接着读 · 歌罗西书（二）：思念上面的事，无论做什么都为主做（3–4 章）', en: "Next · Colossians (2): Set your mind on things above; whatever you do, do it for the Lord (chapters 3–4)" } },

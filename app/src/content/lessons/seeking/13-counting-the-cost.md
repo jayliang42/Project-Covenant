@@ -12,6 +12,7 @@ status: published
 review: checked
 art: winding-path
 steps: true
+figures: [{ id: tower-cost, section: 2 }]
 scripture:
   - ref: 路加福音 9:23
     refEn: Luke 9:23

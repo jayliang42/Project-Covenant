@@ -3,95 +3,125 @@ title:
   zh: "什么是“不得赦免的罪”？我会不会犯了？"
   en: "What is the “unforgivable sin”? Could I have committed it?"
 summary:
-  zh: "有人读到亵渎圣灵永不得赦免就很害怕，担心自己已经犯了。耶稣说这话的背景，教会历史上几种主要理解，以及圣经一再应许的赦免。"
-  en: "Some fear they have committed the sin against the Holy Spirit. The setting of Jesus' words, the main historical interpretations, and Scripture's repeated promise of forgiveness."
+  zh: "耶稣说过一种永不得赦免的罪，有人读了非常害怕。这一课看他在什么情形下这样说，教会怎样理解，也写给正在害怕的人。"
+  en: "Jesus spoke of a sin that is never forgiven, and some who read this are very afraid. This lesson looks at when he said it and how churches understand it, and it is written for people who are afraid."
 unit: hard-questions
 order: 12
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: open-hands
+steps: true
 scripture:
-  - ref: 马可福音 3:28-29
-    refEn: Mark 3:28-29
+  - ref: 诗篇 103:12
+    refEn: Psalms 103:12
     text:
-      zh: "我实在告诉你们，世人一切的罪和一切亵渎的话都可得赦免；凡亵渎圣灵的，却永不得赦免，乃要担当永远的罪。”"
-      en: "Most certainly I tell you, all sins of the descendants of man will be forgiven, including their blasphemies with which they may blaspheme; but whoever may blaspheme against the Holy Spirit never has forgiveness, but is subject to eternal condemnation.”"
-  - ref: 约翰福音 6:37
-    refEn: John 6:37
+      zh: "东离西有多远，他叫我们的过犯离我们也有多远！"
+      en: "As far as the east is from the west, so far has he removed our transgressions from us."
+  - ref: 约翰一书 1:9
+    refEn: 1 John 1:9
     text:
-      zh: "凡父所赐给我的人必到我这里来；到我这里来的，我总不丢弃他。"
-      en: "All those whom the Father gives me will come to me. He who comes to me I will in no way throw out."
+      zh: "我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。"
+      en: "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness."
 reflect:
-  - { zh: "你有没有一件担心神不会赦免的事？读完这一课，你会怎样把它带到神面前？", en: "Is there something you fear God will not forgive? After this lesson, how might you bring it to him?" }
-  - { zh: "保罗说自己从前是“亵渎神的”，却蒙了怜悯。这对你有什么安慰？", en: "Paul says he used to be “a blasphemer” yet obtained mercy. What comfort does that give you?" }
+  - { zh: "读这一课以前，你听过“不得赦免的罪”吗？别人是怎样对你说的？", en: "Had you heard of the “unforgivable sin” before this lesson? How did others explain it to you?" }
+  - { zh: "如果有一位朋友害怕自己不能得赦免，你想对他说什么？不知道也可以。", en: "If a friend were afraid of being beyond forgiveness, what would you like to say? It is fine not to know." }
 check:
-  - q: { zh: "耶稣说“亵渎圣灵”这句话，是因为文士说了什么？", en: "What had the scribes said that led Jesus to speak of blasphemy against the Holy Spirit?" }
+  - q: { zh: "耶稣说，亵渎圣灵的人永不得赦免。马可福音 3:30 说明，他为什么讲这句话？", en: "Jesus said that whoever blasphemes against the Holy Spirit is never forgiven. According to Mark 3:30, why did he say this?" }
+    section: 1
     options:
-      - { zh: "说耶稣是从加利利来的先知", en: "That Jesus was a Galilean prophet" }
-      - { zh: "问耶稣门徒为什么不禁食", en: "Why his disciples did not fast" }
-      - { zh: "说耶稣是靠鬼王赶鬼，被污鬼附着", en: "That Jesus cast out demons by Beelzebul and had an unclean spirit" }
-    answer: 2
-    explain: { zh: "文士说耶稣是被别西卜附着，是靠着鬼王赶鬼。耶稣讲了亵渎圣灵的话以后，马可解释说：这话是因为他们说他是被污鬼附着的（可 3:22-30）。他们把圣灵的工作说成是魔鬼的工作。", en: "The scribes said Jesus had Beelzebul and cast out demons by the prince of demons. After Jesus spoke of blasphemy against the Spirit, Mark explains: because they said he had an unclean spirit (Mark 3:22-30). They called the Spirit's work the devil's." }
-  - q: { zh: "约翰一书 1:9 怎样应许？", en: "What does 1 John 1:9 promise?" }
-    options:
-      - { zh: "神只赦免那些从来不犯错的人", en: "God forgives only those who never do wrong" }
-      - { zh: "我们若认罪，神必赦免，洗净一切不义", en: "If we confess, God forgives and cleanses us" }
-      - { zh: "只有比较小的罪才可以被赦免", en: "Only the smaller sins can be forgiven" }
+      - { zh: "有门徒心里冒出骂神的念头", en: "Some disciples had thoughts that cursed God" }
+      - { zh: "有文士说他被污鬼附着", en: "Some scribes said that he had an unclean spirit" }
+      - { zh: "有病人求医治时信心太小", en: "Some of the sick asked with too little faith" }
     answer: 1
-    explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。", en: "1 John 1:9: if we confess our sins, he is faithful and just to forgive us and cleanse us from all unrighteousness." }
-  - q: { zh: "很多神学家怎样看一个担心自己犯了这罪的人？", en: "How do many theologians view someone who fears having committed this sin?" }
+    explain: { zh: "马可写道：“这话是因为他们说：他是被污鬼附着的”（可 3:30）。耶稣靠着神的灵赶鬼（太 12:28），他们却公开说那是鬼的能力。", en: "Mark writes, “because they said, ‘He has an unclean spirit’” (Mark 3:30). Jesus cast out demons by the Spirit of God (Matthew 12:28), and they said openly that it was the power of a demon." }
+  - type: match
+    q: { zh: "对亵渎圣灵的罪，教会里有不同的理解。请把说话的人和说法配对。", en: "Churches understand the sin against the Holy Spirit in different ways. Match each with its view." }
+    section: 2
+    pairs:
+      - left: { zh: "卫斯理", en: "John Wesley" }
+        right: { zh: "说耶稣行神迹是靠邪灵", en: "Saying that Jesus worked by an evil spirit" }
+      - left: { zh: "加尔文", en: "John Calvin" }
+        right: { zh: "认出真理，仍然存心抵挡", en: "Seeing the truth and fighting it on purpose" }
+      - left: { zh: "《天主教教理》", en: "The Catholic catechism" }
+        right: { zh: "故意拒绝神的怜悯", en: "Deliberately refusing God's mercy" }
+    explain: { zh: "三种说法不同，说的都是人存心做的事。一个人不想要、自己冒出来的念头，不在这里面。", en: "The three differ, and all of them speak of something done on purpose. A thought that comes by itself, against a person's will, is not among them." }
+  - q: { zh: "彼得发咒起誓，说自己不认识耶稣。约翰福音 21:15-17 说，后来耶稣怎样对他？", en: "Peter cursed and swore that he did not know Jesus. According to John 21:15-17, what did Jesus do later?" }
+    section: 3
     options:
-      - { zh: "他其实并没有犯这罪", en: "He has not in fact committed it" }
-      - { zh: "他一定已经犯了这罪", en: "He must already have committed it" }
-      - { zh: "他要先受洗才能知道", en: "He must be baptized first to find out" }
+      - { zh: "把照顾羊群的事交给他", en: "He gave him his sheep to care for" }
+      - { zh: "叫另一个门徒来代替他", en: "He chose another disciple in his place" }
+      - { zh: "叫他先受罚，然后再回来", en: "He told him to be punished first" }
     answer: 0
-    explain: { zh: "这一课说，各种理解一般都认为，犯了这罪的人不再悔改。很多神学家因此认为，一个担心自己犯了这罪的人，其实并没有犯。", en: "The lesson says the various readings generally agree that a person who has committed this sin no longer repents. Many theologians therefore hold that someone worried about having committed it has not." }
+    explain: { zh: "耶稣三次问彼得爱不爱他，又对他说：“你喂养我的羊”（约 21:17）。羊指的是跟随耶稣的人。", en: "Three times Jesus asked Peter whether he loved him, and he told him, “Feed my sheep” (John 21:17). The sheep are the people who follow Jesus." }
 sources:
-  - label: { zh: "加尔文《基督教要义》卷 3 第 3 章（英译，sacred-texts）", en: "Calvin, Institutes of the Christian Religion 3.3 (English translation, sacred-texts)" }
-    url: "https://sacred-texts.com/chr/calvin/inst/inst056.htm"
+  - label: { zh: "约翰·卫斯理讲道《呼唤退后的人》（CCEL）", en: "John Wesley, sermon “A Call to Backsliders” (CCEL)" }
+    url: "https://www.ccel.org/ccel/wesley/sermons.vi.xxxiii.html"
     kind: primary
-    supports: { zh: "第 22 节：明知是神的真理，却故意抗拒，只为抗拒而抗拒", en: "Section 22: knowingly and deliberately resisting divine truth, only for the sake of resisting" }
-  - label: { zh: "永远的罪（维基百科）", en: "Eternal sin (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Eternal_sin"
+    supports: { zh: "这罪就是说基督靠邪灵的能力行神迹；劝害怕的人不要再怕；他相信有几千个离开的人后来又回来", en: "This sin is saying that Christ worked miracles by an evil spirit; he tells those who fear it to fear no more; he is persuaded that several thousand who fell away were restored" }
+  - label: { zh: "加尔文《基督教要义》3.3.22（CCEL）", en: "Calvin, Institutes 3.3.22 (CCEL)" }
+    url: "https://www.ccel.org/ccel/calvin/institutes.v.iv.html"
+    kind: primary
+    supports: { zh: "被神真理的能力折服，不能推说不知道，仍然故意抵挡，只为抵挡", en: "Constrained by the power of divine truth so that one cannot plead ignorance, yet deliberately resisting, merely for the sake of resisting" }
+  - label: { zh: "《天主教教理》1864（梵蒂冈）", en: "Catechism of the Catholic Church 1864 (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_8/iv_the_gravity_of_sin_mortal_and_venial_sin.html"
+    kind: primary
+    supports: { zh: "神的怜悯没有界限；故意不肯悔改、不接受怜悯的人，就拒绝了赦免", en: "God's mercy has no limits; anyone who deliberately refuses to accept it by repenting rejects forgiveness" }
+  - label: { zh: "马太·亨利注释：马太福音 12 章（CCEL）", en: "Matthew Henry's Commentary on Matthew 12 (CCEL)" }
+    url: "https://www.ccel.org/ccel/henry/mhc5.Matt.xiii.html"
+    kind: primary
+    supports: { zh: "怕自己犯了这罪，是没有犯的好迹象", en: "Those who fear they have committed this sin give a good sign that they have not" }
+  - label: { zh: "不得赦免的罪（The Gospel Coalition）", en: "The Unpardonable Sin (The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/essay/the-unpardonable-sin/"
+    kind: reference
+    supports: { zh: "这罪不是无意、一时冲动或没有留神说错的话，是存心否认关于耶稣的真理", en: "The sin is not an accidental, impulsive or unguarded slip of the tongue; it is to repudiate the truth about Jesus on purpose" }
+  - label: { zh: "什么是强迫症和宗教顾虑（国际强迫症基金会）", en: "What is OCD & Scrupulosity? (International OCD Foundation)" }
+    url: "https://iocdf.org/faith-ocd/what-is-ocd-scrupulosity/"
+    kind: reference
+    supports: { zh: "怕亵渎神是常见的强迫念头；为减轻焦虑长时间查教义；可以治疗，也可以请宗教领袖配合", en: "Fear of blasphemy is a common obsession; spending hours on doctrine to relieve anxiety; it can be treated, sometimes with the help of religious leaders" }
 ---
 
-## 耶稣在什么情况下说这句话 | The setting of Jesus' words
+## 耶稣在对谁说 | To whom Jesus was speaking
 
-耶稣赶鬼、治病，“从耶路撒冷下来的文士说：他是被别西卜附着；又说：他是靠着鬼王赶鬼”（可 3:22）。耶稣回答：“世人一切的罪和一切亵渎的话都可得赦免；凡亵渎圣灵的，却永不得赦免。”马可特别说明：“这话是因为他们说：他是被污鬼附着的”（可 3:28-30）。<br>
-Jesus was casting out demons and healing, and “the scribes who came down from Jerusalem said, ‘He has Beelzebul,’ and, ‘By the prince of the demons he casts out the demons’” (Mark 3:22). Jesus answered, “all sins of the descendants of man will be forgiven, including their blasphemies ... but whoever may blaspheme against the Holy Spirit never has forgiveness.” Mark explains: “because they said, ‘He has an unclean spirit’” (Mark 3:28-30).
+如果你现在很害怕，可以先读最后一节。<br>
+If you are very afraid right now, you can read the last section first.
 
-这些文士知道耶稣赶鬼的事，却说这是魔鬼的工作。马太福音还记载，耶稣说：“凡说话干犯人子的，还可得赦免；惟独说话干犯圣灵的，今世来世总不得赦免”（太 12:32）。<br>
-These scribes knew that Jesus was driving out demons, and they called it the work of the devil. Matthew also records Jesus saying, “Whoever speaks a word against the Son of Man, it will be forgiven him; but whoever speaks against the Holy Spirit, it will not be forgiven him, neither in this age, nor in that which is to come” (Matthew 12:32).
+耶稣赶鬼，帮助受苦的人。有些从耶路撒冷来的文士，就是教导律法的人，说他是靠着鬼王赶鬼（可 3:22）。<br>
+Jesus was casting out demons and helping people who suffered. Some scribes, teachers of the law, came down from Jerusalem and said that he did it by the prince of the demons (Mark 3:22).
 
-## 教会历史上的几种理解 | Understandings in church history
+耶稣先说，世人一切的罪和一切亵渎的话都可得赦免。亵渎就是侮辱神。然后他说，亵渎圣灵的，“却永不得赦免”（可 3:28-29）。<br>
+Jesus first said that all sins and all blasphemies can be forgiven. To blaspheme is to insult God. Then he said that whoever blasphemes against the Holy Spirit “never has forgiveness” (Mark 3:28-29).
 
-- **天主教**：把这罪和“至死不悔改”连在一起，也就是一直拒绝悔改、拒绝神的怜悯，直到死亡。<br>
-  **Catholic**: links this sin with final impenitence, a deliberate refusal to repent and accept God's mercy until death.
-- **卫斯理和循道宗传统**：认为是把圣灵借耶稣所做的工作说成是魔鬼的工作。<br>
-  **Wesley and the Methodist tradition**: identify it as attributing the works the Spirit did through Jesus to the devil.
-- **加尔文**：认为是明知真理，却故意抵挡，只为了抵挡而抵挡。<br>
-  **Calvin**: describes it as deliberately resisting known truth merely for the sake of resisting.
-- **东正教**：有东正教作者把它描述为有意识地、刚硬地抵挡真理，以致拦阻了得赦免所需要的悔改。<br>
-  **Eastern Orthodox**: an Orthodox writer describes it as conscious and hardened opposition to the truth, which blocks the repentance needed for forgiveness.
+## 教会怎样理解 | How churches understand it
 
-这些理解细节不同，但一般都认为，犯了这罪的人不再悔改。很多神学家因此认为，一个担心自己犯了这罪的人，其实并没有犯。<br>
-These understandings differ in detail, but generally agree that a person who has committed this sin no longer repents. For this reason many theologians hold that someone who fears they have committed it has not.
+- 卫斯理说，经文自己已经讲明了：这罪就是说耶稣靠邪灵的能力行神迹。<br>
+  John Wesley said that the text itself makes it plain: this sin is to say that Jesus did his miracles by the power of an evil spirit.
+- 加尔文说，这是人清楚知道是神的真理，还故意抵挡，只为了抵挡。<br>
+  John Calvin said that it is to know clearly that something is God's truth and still resist it on purpose, only for the sake of resisting.
+- 《天主教教理》说，神的怜悯没有界限，可是有人故意不肯悔改，不要这怜悯。<br>
+  The Catechism of the Catholic Church says that God's mercy has no limits, but that a person may deliberately refuse to repent and to accept it.
 
-## 神一再应许赦免 | God's repeated promise of forgiveness
+## 害怕的人 | People who are afraid
 
-耶稣在同一段话里先说：“世人一切的罪和一切亵渎的话都可得赦免”（可 3:28）。约翰说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义”（约壹 1:9）。耶稣说：“到我这里来的，我总不丢弃他”（约 6:37）。<br>
-In the same passage Jesus first says, “all sins of the descendants of man will be forgiven, including their blasphemies” (Mark 3:28). John says, “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:9). Jesus said, “He who comes to me I will in no way throw out” (John 6:37).
+解经家马太·亨利说，人怕自己犯了这罪，是一个好迹象，表明他没有犯。这是他的看法，圣经没有直接写这句话。卫斯理也劝这样的人不要再怕。<br>
+The commentator Matthew Henry said that when people fear they have committed this sin, it is a good sign that they have not. This is his view, and the Bible does not say so directly. Wesley too told such people to be afraid no longer.
 
-保罗说：“我从前是亵渎神的，逼迫人的，侮慢人的；然而我还蒙了怜悯”（提前 1:13）。彼得三次不认主，后来耶稣三次问他“你爱我吗”，又把喂养羊群的事交给他（约 21:15-17）。“东离西有多远，他叫我们的过犯离我们也有多远”（诗 103:12）。<br>
-Paul says, “I used to be a blasphemer, a persecutor, and insolent. However, I obtained mercy” (1 Timothy 1:13). Peter denied the Lord three times; later Jesus asked him three times, “Do you love me?” and entrusted him with feeding his sheep (John 21:15-17). “As far as the east is from the west, so far has he removed our transgressions from us” (Psalm 103:12).
+也有人真的说过骂耶稣的话。耶稣说，说话干犯他的人，还可得赦免。这一节的后半，又讲了一次第一节里那句关于圣灵的重话，意思一样（太 12:32）。有的牧者说，一时冲动说错的话，不是这罪。<br>
+Some people really have said words against Jesus. He said that whoever speaks a word against him can be forgiven. The second half of that verse says once more the heavy words about the Holy Spirit from the first section, and the meaning is the same (Matthew 12:32). Some pastors say that a wrong word spoken on impulse is not this sin.
 
-## 关于希伯来书 6 章 | On Hebrews 6
+门徒彼得跟随耶稣很久，却发咒起誓，说不认识他（可 14:71）。他的故事没有停在那里。<br>
+Peter, a disciple, had followed Jesus for a long time, and yet he cursed and swore that he did not know him (Mark 14:71). His story did not stop there.
 
-希伯来书 6:4-6 说，那些“已经蒙了光照……又于圣灵有分”的人，“若是离弃道理，就不能叫他们重新懊悔了”。这段经文在教会里有不同的解释。经文描述的是“离弃”的人；一个害怕自己得罪了神、想要回到神面前的人，正在寻求悔改。“我怎么知道自己得救了？”一课讨论得救的确据。<br>
-Hebrews 6:4-6 says that those “who were once enlightened ... and were made partakers of the Holy Spirit ... and then fell away, it is impossible to renew them again to repentance.” This passage is interpreted in different ways in the church. It describes people who have “fallen away”; someone who fears they have offended God and wants to come back to him is seeking repentance. The lesson “How can I know that I am saved?” discusses assurance.
+希伯来书 6:4-6 也常使人害怕。它说，蒙了光照、尝过天恩的滋味又离弃的人，不能叫他们重新懊悔。基督徒对这段话的理解不同。卫斯理说，他相信有几千人离开以后又回来了。<br>
+Hebrews 6:4-6 also frightens many. It says that people who were once enlightened and tasted the heavenly gift, and then fell away, cannot be brought to repentance again. Christians understand this passage in different ways. Wesley said he was persuaded that several thousand had left and come back.
 
-## 如果这个担心一直缠着你 | If this fear keeps haunting you
+## 如果念头停不下来 | If the thoughts do not stop
 
-有些人会反复出现难以摆脱的念头，例如突然冒出一句亵渎的话，然后非常害怕。这样的念头常常让人很痛苦。自己不想要、却冒出来的念头，和文士故意的指控不同，有这样的念头不等于犯了这罪。可以把它告诉神，也告诉一位可信任的牧者或成熟的信徒。如果这些念头和恐惧一直不停、影响你的生活，请寻求专业的帮助。<br>
-Some people experience recurring, hard-to-shake thoughts, such as a blasphemous phrase suddenly popping into their mind, followed by great fear. Such thoughts can be very distressing. An unwanted thought that comes by itself is different from the scribes' deliberate accusation, and having one does not mean you have committed this sin. Tell God about them, and tell a trusted pastor or mature believer. If the thoughts and fear keep returning and affect your daily life, please seek professional help.
+有人脑子里会突然冒出骂神的话，自己不想要，也赶不走。有这样的念头，不等于犯了这罪。<br>
+Some people find that words cursing God suddenly come into their mind. They do not want them and cannot drive them away. Having such thoughts does not mean that you have committed this sin.
+
+如果你一遍又一遍地查考、认罪、问人，只能安心一会儿，这可能是一种强迫症。它可以治疗，说出来求助是对的。请找医生或者懂强迫症的心理咨询师，也可以告诉一位信任的牧者。<br>
+If you search, confess and ask people again and again, and it calms you only for a moment, this may be a form of obsessive-compulsive disorder. It can be treated, and it is right to speak up and ask for help. Please see a doctor or a counselor who knows this illness. You can also tell a pastor you trust.
+
+如果害怕使你想伤害自己，请马上联系当地的紧急服务或危机热线。<br>
+If the fear makes you think of harming yourself, contact your local emergency services or a crisis line right away.
