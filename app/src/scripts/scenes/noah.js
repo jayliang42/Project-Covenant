@@ -726,7 +726,8 @@ export async function mountNoah(canvas, options = {}) {
     g.add(flames(steps(0, 5, 5).map((i) => ({ p: [px + Math.cos(i * 1.1) * 0.2, py + 0.1, pz + Math.sin(i * 1.1) * 0.2], w: 0.4, h: r.range(0.4, 0.65), seed: r.next(), wild: 1 })), clock, noise, 0.4), plumes([{ p: [px, py + 1.1, pz], w: 7, h: 12, seed: 0.6 }], clock, noise, { color: '#8c8c8c', night: { value: 0 }, from: 0.06, to: 0.3, lean: 0.3, alpha: 0.3 }));
   });
   group('builders', (g) => crowd(g, eight([['touch', -61.5, 14.4, [-61, 11], { r: 1.35 }], ['carry', -57, 20, [-52, 24]], ['hammer', -42.5, 12.95, [-42.4, 11]], ['hammer', -9, 13.8, [-9, 11], { y: 4.15 }], ['haul', -32.6, 26, [-38, 25]], ['kneel', -50.9, 26.4, [-52, 26]], ['carry', -34, 19.5, [-28, 17.6]], ['stand', -47.6, 22.6, [-52, 26]]]), plain));
-  group('openPeople', (g) => { crowd(g, eight([['stand', -82, 33.4, [-40, 8]], ['stand', -80.7, 34.2, [-40, 8]], ['sit', -77, 28.6, [-78, 30]], ['carry', -60, 18, [-50, 14]], ['kneel', -79.4, 30.8, [-78, 30]], ['walk', -56, 22, [-70, 24]], ['sit', -76.6, 31, [-78, 30]], ['stand', -44, 17, [-44, 11]]]), plain); const y = plain(-78, 30); g.add(flames(steps(0, 6, 6).map((i) => ({ p: [-78 + Math.cos(i) * 0.24, y + 0.05, 30 + Math.sin(i) * 0.24], w: 0.55, h: 0.75 + hash(i, 3) * 0.5, seed: hash(i, 7), wild: 1 })), clock, noise, 0.42), halos([{ p: [-78, y + 0.7, 30], size: 5, color: '#ff7a24', seed: 0.4 }], clock, 0.2), plumes([{ p: [-78, y + 0.8, 30], w: 9, h: 16, seed: 0.3 }], clock, noise, { color: '#a89a98', night: { value: 0 }, from: 0.05, to: 0.3, lean: 0.4, alpha: 0.35 })); });
+  const early = eight([['stand', -82, 33.4, [-40, 8]], ['stand', -80.7, 34.2, [-40, 8]], ['sit', -77, 28.6, [-78, 30]], ['carry', -60, 18, [-50, 14]], ['kneel', -79.4, 30.8, [-78, 30]], ['walk', -56, 22, [-70, 24]], ['sit', -76.6, 31, [-78, 30]], ['stand', -44, 17, [-44, 11]]]);
+  group('openPeople', (g) => { crowd(g, early, plain); const y = plain(-78, 30); g.add(flames(steps(0, 6, 6).map((i) => ({ p: [-78 + Math.cos(i) * 0.24, y + 0.05, 30 + Math.sin(i) * 0.24], w: 0.55, h: 0.75 + hash(i, 3) * 0.5, seed: hash(i, 7), wild: 1 })), clock, noise, 0.42), halos([{ p: [-78, y + 0.7, 30], size: 5, color: '#ff7a24', seed: 0.4 }], clock, 0.2), plumes([{ p: [-78, y + 0.8, 30], w: 9, h: 16, seed: 0.3 }], clock, noise, { color: '#a89a98', night: { value: 0 }, from: 0.05, to: 0.3, lean: 0.4, alpha: 0.35 })); });
   const wood = (seed, n, ok, f, sizes) => { const r = random(seed), list = []; let guard = 0; while (list.length < n && guard++ < n * 30) { const [x, z] = ok(r), y = f(x, z), h = r.range(...sizes); if (y > 60 || list.some((t) => Math.hypot(t.p[0] - x, t.p[2] - z) < 4)) continue; list.push({ p: [x, y, z], h, w: h * r.range(0.24, 0.4), c: r.pick(['#8fa05c', '#7c8f50', '#a3a868', '#6f8048', '#94985a']) }); } return list; };
   group('grove', (g) => g.add(trees(M, wood(31, fine ? 130 : 80, (r) => { const a = r.range(0, 6.28), d = r.range(1.15, 3.4); return [Math.cos(a) * d * 105 + 10, Math.sin(a) * d * 72]; }, plain, [6, 12]).filter((t) => !(t.p[0] < -60 && t.p[2] > 0 && t.p[2] < 95) && !(t.p[2] > 0 && t.p[2] < 60 && t.p[0] < 40)), random(8))));
   group('drowning', (g) => { const r = random(9), list = [[-60, 27, 17], [-64, 62, 19], [-22, 31, 18], [-10, 42, 17], [-88, 14, 18], [22, 33, 17.5], [40, 46, 19], [-96, -14, 18], [70, 30, 18]]; while (list.length < (fine ? 44 : 30)) { const x = r.range(-120, 260), z = r.range(-190, 190); if (Math.abs(z) > 48 + (x < -30 ? 30 : 0)) list.push([x, z, r.range(15, 20)]); } g.add(trees(M, list.map(([x, z, h], i) => ({ p: [x, plain(x, z), z], h, w: h * r.range(0.22, 0.32), c: ['#6f7d66', '#7c8868', '#5f6e5a'][i % 3], bare: true })), r)); });
@@ -827,6 +828,12 @@ export async function mountNoah(canvas, options = {}) {
   let W = 1, H = 1, station = -1, aerial = false, arrive = null, move = null, bloom = null, frames = 0, last = 0, sharp = 1, dark = 0, holdT = 0;
   const euler = new T.Euler(0, 0, 0, 'YXZ'), q1 = new T.Quaternion(), m1 = new T.Matrix4(), v1 = V(0, 0, 0), v2 = V(0, 0, 0), v3 = V(0, 0, 0), up = V(0, 1, 0);
 
+  let ready = false;
+  /** Another quality needs other shaders. The last picture stays until they are there. */
+  async function change(q) {
+    ready = false; tier = q; await prepare3d(renderer, scene, cam, TIERS[q].bloom ? bloom : null); if (dead) return;
+    applyTier(); ready = true; start();
+  }
   function applyTier() {
     const c = TIERS[tier]; renderer.setPixelRatio(Math.min(globalThis.devicePixelRatio || 1, c.pixels) * sharp);
     if (sun.shadow.mapSize.x !== c.shadow) { sun.shadow.mapSize.set(c.shadow, c.shadow); sun.shadow.map?.dispose(); sun.shadow.map = null; } shadowDirty = 3;
@@ -893,6 +900,7 @@ export async function mountNoah(canvas, options = {}) {
     if (!aerial) { float(); live(); } pose(dt);
     if (aerial) renderer.toneMappingExposure = 1; else { lights(); U.uOrg.value.set(cam.position.x * 0.55, cam.position.z * 0.55); dome.position.copy(cam.position); const moving = !reducedMotion && ['door', 'ground', 'rain', 'dove', 'waters'].includes(name); sun.shadow.needsUpdate = sun.castShadow && (shadowDirty > 0 || moving); if (shadowDirty > 0) shadowDirty--; }
     curtain.visible = dark > 0.003; curtain.material.uniforms.uA.value = dark;
+    if (!ready) return; // before the shaders are there: only light and lens are set
     if (bloom) bloom.render(scene, cam); else { renderer.setRenderTarget(null); renderer.render(scene, cam); }
   }
   const ease = () => { if (!auto) return; if (tier === 'high') api.setQuality('low'); else if (sharp > 0.5) { sharp = Math.max(0.5, sharp - 0.25); applyTier(); } };
@@ -906,7 +914,7 @@ export async function mountNoah(canvas, options = {}) {
     try { draw(dt); if (queue.length) prepare(); } catch (e) { api.pause(); onError?.(e); return; }
     if (++frames === 3) onReady?.(); if (frames > 5) watch(ms);
   }
-  const start = () => { if (!raf && !dead && !paused && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } };
+  const start = () => { if (ready && !raf && !dead && !paused && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } };
   const listen = (o, n, f) => { o.addEventListener(n, f); own.add({ dispose: () => o.removeEventListener(n, f) }); };
   listen(document, 'visibilitychange', start); listen(canvas, 'webglcontextlost', (e) => { e.preventDefault(); api.pause(); onError?.(new Error('WebGL context lost')); });
   const ro = new ResizeObserver(size); ro.observe(canvas); own.add({ dispose: () => ro.disconnect() });
@@ -927,11 +935,13 @@ export async function mountNoah(canvas, options = {}) {
     project(k) { const p = map?.userData.marks[NAMES.indexOf(k)]; if (!p || !aerial) return { x: 0, y: 0, visible: false }; v1.copy(p).project(cam); const x = (v1.x * 0.5 + 0.5) * W, y = (0.5 - v1.y * 0.5) * H; return { x, y, visible: v1.z < 1 && x >= 0 && x <= W && y >= 0 && y <= H }; },
     setInset({ left = 0, bottom = 0 } = {}) { insetTo.left = left; insetTo.bottom = bottom; if (!frames || aerial || reducedMotion) Object.assign(inset, insetTo); },
     setTime() { /* every stop has its own hour */ },
-    setQuality(q) { if (!TIERS[q] || q === tier) return; tier = q; applyTier(); watch = frameWatch(42, ease); onQuality?.(tier); },
+    setQuality(q) { if (!TIERS[q] || q === tier) return; change(q).then(() => { watch = frameWatch(42, ease); onQuality?.(tier); }); },
     pause() { paused = true; cancelAnimationFrame(raf); raf = 0; }, resume() { paused = false; start(); },
     dispose() { if (dead) return; dead = true; cancelAnimationFrame(raf); arrive?.(); own.freeScene(scene); envDome.geometry.dispose(); envRt?.dispose(); bloom?.dispose(); renderer.dispose(); },
     debug: { info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality: tier, sharp, station, name }), scene, cam, now, U, MOODS, STOPS, OPEN, NAMES, renderer, part, T, step: (dt) => { if (!reducedMotion) clock.value += dt; draw(dt); } },
   };
-  applyTier(); place0(-1); queue = [...new Set([...NAMES.slice(0, 5).flatMap((k) => SHOW[k]), 'tops', ...NAMES.slice(5).flatMap((k) => SHOW[k]), 'heights', 'chart'])]; await prepare3d(renderer, scene, cam, bloom); start(); onQuality?.(tier);
+  for (const p of early) { await breathe(); crowd(new T.Group(), [p], plain); } // fills `shapes`, one figure at a time
+  for (const n of SHOW.open) { await breathe(); need(n); }
+  await breathe(); applyTier(); place0(-1); queue = [...new Set([...NAMES.slice(0, 5).flatMap((k) => SHOW[k]), 'tops', ...NAMES.slice(5).flatMap((k) => SHOW[k]), 'heights', 'chart'])]; draw(0); await prepare3d(renderer, scene, cam, bloom); ready = true; start(); onQuality?.(tier);
   return api;
 }

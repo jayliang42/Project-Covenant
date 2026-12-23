@@ -137,7 +137,7 @@ const { scene } = Astro.props;
 </html>
 
 <style is:global>
-  body.scene { --deep: #170f33; --panel: #1d1342; --ink: #f6efe2; --soft: #c9bde0; --red: #c92c3a; --glow: #f3bf5e; --rule: #43357a; margin: 0; padding: 0; background: var(--deep); color: var(--ink); min-height: 100%; }
+  body.scene { display: block; --deep: #170f33; --panel: #1d1342; --ink: #f6efe2; --soft: #c9bde0; --red: #c92c3a; --glow: #f3bf5e; --rule: #43357a; margin: 0; padding: 0; background: var(--deep); color: var(--ink); min-height: 100%; }
   .scene [hidden] { display: none !important; }
   .scene button { font: inherit; color: inherit; cursor: pointer; }
   .scene button:focus-visible, .scene a:focus-visible, .scene summary:focus-visible { outline: 3px solid var(--glow); outline-offset: 2px; }

@@ -5,7 +5,7 @@
 import * as T from 'three';
 import {
   Baker, Batch, Bloom, NOISE, Owner, Walk, breathe, canvasTexture, clamp, cloth, dragLook, flames, frameWatch, guessQuality, halos, instances, lathe,
-  lens, matrix, mix, motes, patch, person, plumes, puffAtlas, puffs, random, reliefSurface, sculpt, sdf, smooth, softBox, tube, prepare3d, weave, worldUV,
+  lens, matrix, mix, motes, patch, person, plumes, puffAtlas, puffs, random, reliefSurface, sculpt, sculptInParts, sdf, smooth, softBox, tube, prepare3d, weave, worldUV,
 } from './kit.js';
 
 const PI = Math.PI, V = (x, y, z) => new T.Vector3(x, y, z);
@@ -590,7 +590,7 @@ function chains(house, M) {
 }
 
 /** One of the two great cherubim (6:23-28): ten cubits high, each wing five cubits, standing, turned to the main room. A statue; the face is a smooth surface. */
-function greatCherub(b, M, z0, cell) {
+async function greatCherub(b, M, z0, cell) {
   const { limb, egg, join } = sdf;
   // an under-robe to the feet, a shorter wide-skirted coat over it, a sash with a hanging end, hair to the shoulders in locks
   const under = limb([0, 0.3, 0], [0, 1.5, 0], 0.42, 0.33), coat = join(0.12, limb([0, 0.8, 0], [0, 1.98, 0], 0.6, 0.29), limb([0, 1.98, 0], [0.02, 3.08, 0], 0.285, 0.3), limb([0, 3.26, -0.3], [0, 3.26, 0.3], 0.2)), sash = join(0.03, limb([0.29, 1.96, 0.05], [0.45, 1.55, 0.09], 0.07, 0.065), limb([0.45, 1.55, 0.09], [0.5, 1.16, 0.1], 0.065, 0.085));
@@ -603,7 +603,7 @@ function greatCherub(b, M, z0, cell) {
     if (Math.abs(y - 1.98) < 0.07) c -= 0.045;
     const sl = Math.min(sleeves[0](p), sleeves[1](p)) + 0.014 * Math.sin(y * 24 + p[0] * 18), h = hair(p) + 0.017 * Math.sin(Math.atan2(p[2], p[0] + 0.1) * 17 + 0.5 * Math.sin(y * 9)) - (Math.abs(y - 4.17 + p[0] * 0.1) < 0.035 ? 0.022 : 0);
     return Math.max(Math.min(u, c, sl, h, face(p), sash(p), hands[0](p), hands[1](p), feet[0](p), feet[1](p)), -y); };
-  b.add(sculpt(all, [-0.66, -0.06, -0.78], [0.9, 4.56, 0.78], cell), M.goldRough, { p: [CHERUB, 0.012, z0] }, 0.35);
+  b.add(await sculptInParts(all, [-0.66, -0.06, -0.78], [0.9, 4.56, 0.78], cell), M.goldRough, { p: [CHERUB, 0.012, z0] }, 0.35);
   // wings: straight out to both sides; the feathers hang from the arm and turn outward toward the tip, which ends at 2.25
   const feather = (len, wid) => { const g = new T.PlaneGeometry(1, 1, 4, 6), p = g.attributes.position, V0 = [0, 0.2, 0.42, 0.62, 0.8, 0.93, 1], K = [0.7, 0.92, 1, 1, 0.9, 0.62, 0.14]; for (let i = 0; i < p.count; i++) { const u = p.getX(i) * 2, r = 6 - Math.floor(i / 5), v = V0[r]; p.setXYZ(i, u * wid * K[r] * 0.5, -v * len, (1 - Math.abs(u)) * 0.028 + 0.05 * v * v * len); } g.computeVertexNormals(); return g; };
   const arm = new T.CatmullRomCurve3([[0.2, 3.36], [0.62, 3.74], [1.18, 3.86], [1.7, 3.72], [2.0, 3.6]].map(([z, y]) => V(0, y, z)));
@@ -720,7 +720,7 @@ export async function mountTemple(canvas, options = {}) {
   await breathe(); const dish = own.add(new T.MeshStandardMaterial({ color: 0x3c5a52, roughness: 0.06, metalness: 0.0, envMapIntensity: 1.3 })), row = stands(court, M, fine, dish);
   await breathe(); const within = new T.Group(); await breathe(); house.add(within); await breathe(); rooms(within, roof, M); await breathe(); const doors = makeDoors(house, M); await breathe(); chains(within, M); await breathe(); ark(within, M); await breathe(); tableOfBread(within, M, rnd); await breathe(); incenseAltar(within, M, ember, rnd); await breathe(); const lamps = lampstands(within, M, fine);
   await breathe(); const veilMat = own.add(new T.MeshStandardMaterial({ map: veilDrawing(own, rnd, fine ? 512 : 384), roughness: 0.92, side: T.DoubleSide, envMap: dim })); await breathe(); veilMat.color.setScalar(1.75); await breathe(); lamplit(veilMat, room); await breathe(); const veil = veilCloth(within, veilMat, clock);
-  { const b = new Batch(); for (const z of [2.27, -2.27]) greatCherub(b, M, z, fine ? 0.054 : 0.064); b.add(new T.CylinderGeometry(0.035, 0.035, 3.1, 10), M.gold, { p: [-24.92, 4.72, 0], r: [PI / 2, 0, 0] }); for (const s of [1, -1]) { b.add(new T.SphereGeometry(0.07, 12, 8), M.gold, { p: [-24.92, 4.72, s * 1.57] }); b.add(new T.CylinderGeometry(0.025, 0.025, 0.36, 8), M.gold, { p: [-24.75, 4.72, s * 1.5], r: [0, 0, PI / 2] }); } b.build(within); }
+  { const b = new Batch(); for (const z of [2.27, -2.27]) await greatCherub(b, M, z, fine ? 0.054 : 0.064); b.add(new T.CylinderGeometry(0.035, 0.035, 3.1, 10), M.gold, { p: [-24.92, 4.72, 0], r: [PI / 2, 0, 0] }); for (const s of [1, -1]) { b.add(new T.SphereGeometry(0.07, 12, 8), M.gold, { p: [-24.92, 4.72, s * 1.57] }); b.add(new T.CylinderGeometry(0.025, 0.025, 0.36, 8), M.gold, { p: [-24.75, 4.72, s * 1.5], r: [0, 0, PI / 2] }); } b.build(within); }
   within.traverse((o) => { o.castShadow = false; });
   const platform = new T.Group(); court.add(platform);
   await people(day, M, dayPeople(), fine ? 0.056 : 0.07); await breathe(); const crowd = feast(rnd); await people(feastG, M, crowd, fine ? 0.078 : 0.09, true); await breathe(); contact(feastG, crowd.map((p) => [p.x, p.z, 0.5, 0.5, 0.85]));
@@ -766,6 +766,12 @@ export async function mountTemple(canvas, options = {}) {
   let W = 1, H = 1, station = -1, s = 0, from = 0, to = 0, t = 1, dur = 1, aerial = false, arrive = null, night = 0, nightTo = 0, bloom = null, shadowDirty = 4, frames = 0, last = 0, sharp = 1, fade = 0, cutTo = null, shadowMode = '', tock = 0;
   const euler = new T.Euler(0, 0, 0, 'YXZ'), q1 = new T.Quaternion(), m1 = new T.Matrix4(), v1 = V(0, 0, 0), v2 = V(0, 0, 0), up = V(0, 1, 0), old = V(0, 0, 0);
 
+  let ready = false;
+  /** Another quality needs other shaders. The last picture stays until they are there. */
+  async function change(q) {
+    ready = false; tier = q; await prepare3d(renderer, scene, cam, TIERS[q].bloom ? bloom : null); if (dead) return;
+    applyTier(); ready = true; start();
+  }
   function applyTier() {
     const c = TIERS[tier]; renderer.setPixelRatio(Math.min(globalThis.devicePixelRatio || 1, c.pixels) * sharp);
     if (sun.shadow.mapSize.x !== c.shadow) { sun.shadow.mapSize.set(c.shadow, c.shadow); sun.shadow.map?.dispose(); sun.shadow.map = null; } shadowDirty = 4;
@@ -845,6 +851,7 @@ export async function mountTemple(canvas, options = {}) {
     if (t < 1) { t = Math.min(1, t + dt / dur); s = from + (to - from) * (t * t * t * (t * (t * 6 - 15) + 10)); if (t === 1) { s = to; const f = arrive; arrive = null; f?.(); } }
     for (const d of all) if (d.open !== d.to) { const k = dt / 2.4; d.set(Math.abs(d.to - d.open) <= k || reducedMotion ? d.to : d.open + Math.sign(d.to - d.open) * k); if (d === doors.front && d.open === d.to) shadowDirty = Math.max(shadowDirty, 1); }
     hour(); pose(dt); light(); shadowBox(); sun.shadow.needsUpdate = shadowDirty > 0; if (shadowDirty > 0) shadowDirty--;
+    if (!ready) return; // before the shaders are there: only light and lens are set
     if (bloom) bloom.render(scene, cam); else { renderer.setRenderTarget(null); renderer.render(scene, cam); }
   }
   /** Stands at stop i at once. */
@@ -859,7 +866,7 @@ export async function mountTemple(canvas, options = {}) {
     try { draw(dt); } catch (e) { api.pause(); onError?.(e); return; }
     if (++frames === 3) onReady?.(); if (frames > 5) watch(ms);
   }
-  const start = () => { if (!raf && !dead && !paused && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } };
+  const start = () => { if (ready && !raf && !dead && !paused && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } };
   const listen = (o, n, f) => { o.addEventListener(n, f); own.add({ dispose: () => o.removeEventListener(n, f) }); };
   listen(document, 'visibilitychange', start); listen(canvas, 'webglcontextlost', (e) => { e.preventDefault(); api.pause(); onError?.(new Error('WebGL context lost')); });
   const ro = new ResizeObserver(size); ro.observe(canvas); own.add({ dispose: () => ro.disconnect() });
@@ -881,11 +888,11 @@ export async function mountTemple(canvas, options = {}) {
     project(name) { const p = NAMES[name]; if (!p) return { x: 0, y: 0, visible: false }; v1.set(...p).project(cam); const x = (v1.x * 0.5 + 0.5) * W, y = (0.5 - v1.y * 0.5) * H; return { x, y, visible: v1.z < 1 && x >= 0 && x <= W && y >= 0 && y <= H }; },
     setInset({ left = 0, bottom = 0 } = {}) { inset.left = left; inset.bottom = bottom; },
     setTime(x) { nightTo = clamp(x); },
-    setQuality(q) { if (!TIERS[q] || q === tier) return; tier = q; applyTier(); watch = frameWatch(42, ease); onQuality?.(tier); },
+    setQuality(q) { if (!TIERS[q] || q === tier) return; change(q).then(() => { watch = frameWatch(42, ease); onQuality?.(tier); }); },
     pause() { paused = true; cancelAnimationFrame(raf); raf = 0; }, resume() { paused = false; start(); },
     dispose() { if (dead) return; dead = true; cancelAnimationFrame(raf); settle(); own.freeScene(scene); bloom?.dispose(); renderer.dispose(); },
     debug: { info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality: tier, sharp, s, station }), scene, view: () => ({ pos: cam.position.toArray(), open: all.map((d) => d.open), night }), step: (dt) => { if (!reducedMotion) clock.value += dt; draw(dt); } },
   };
-  applyTier(); setDoors(-1, -1, true); await prepare3d(renderer, scene, cam, bloom); start(); onQuality?.(tier);
+  applyTier(); setDoors(-1, -1, true); draw(0); await prepare3d(renderer, scene, cam, bloom); ready = true; start(); onQuality?.(tier);
   return api;
 }

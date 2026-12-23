@@ -286,30 +286,30 @@ const hen = () => { const { egg, limb, join } = sdf; return blank(sculpt(join(0.
 
 // ---------------------------------------------------------------- the house
 /** Walls, steps, gate and curtain. Returns the lists of stones for the outside and the inside. */
-function house(root, M, rnd, clock) {
+async function house(root, M, rnd, clock) {
   const b = new Batch(), out = [], inn = [], H = TOP, stair = (x) => clamp((STAIR.foot - x) / STAIR.run, 0, STAIR.n) * STAIR.rise;
   const north = wall(b, M, { a: [-0.6, -0.3], to: [6.4, -0.3], h: H, holes: [[DOOR.x0 + 0.6, DOOR.x1 + 0.6, 0, DOOR.h], [4.8, 5.2, 1.7, 2.1]] }), west = wall(b, M, { a: [-0.3, 7.05], to: [-0.3, -0.6], h: H, holes: [[4.45, 4.85, 1.7, 2.1]] }), south = wall(b, M, { a: [6.4, 6.75], to: [-0.6, 6.75], h: H }), east = wall(b, M, { a: [6.1, -0.6], to: [6.1, 7.05], h: H });
-  face(out, north, 1, rnd); face(out, west, 1, rnd); face(out, south, 1, rnd); face(inn, north, -1, rnd, { from: 0.6, upto: 6.4 }); face(inn, west, -1, rnd, { from: 0.6, upto: 7.05 }); face(inn, south, -1, rnd, { from: 0.6, upto: 6.4 }); face(inn, east, -1, rnd, { from: 0.6, upto: 7.05 });
+  await breathe(); face(out, north, 1, rnd); face(out, west, 1, rnd); face(out, south, 1, rnd); face(inn, north, -1, rnd, { from: 0.6, upto: 6.4 }); face(inn, west, -1, rnd, { from: 0.6, upto: 7.05 }); face(inn, south, -1, rnd, { from: 0.6, upto: 6.4 }); face(inn, east, -1, rnd, { from: 0.6, upto: 7.05 });
   // long stones over the door and the windows, tall ones beside the door, a worn sill
   const slab = (x, y, z, w, h, d, r = 0) => b.add(softBox(w, h, d, 0.04, 2), M.slab, { p: [x, y, z], r: [0, r, rnd.range(-0.012, 0.012)] }, 0.8);
   slab(0.95, 1.81, -0.3, 1.42, 0.24, 0.72); slab(0.41, 0.85, -0.3, 0.22, 1.7, 0.7); slab(1.5, 0.85, -0.3, 0.22, 1.7, 0.7); slab(0.95, 0.03, -0.3, 0.98, 0.1, 0.74); slab(4.4, 2.17, -0.3, 0.72, 0.15, 0.7); slab(4.4, 1.65, -0.3, 0.62, 0.11, 0.7); slab(-0.3, 2.17, 2.4, 0.72, 0.15, 0.7, PI / 2); slab(-0.3, 1.65, 2.4, 0.62, 0.11, 0.7, PI / 2);
   // steps: a solid stair of basalt along the north wall
-  for (let i = 0; i < STAIR.n; i++) { const x = STAIR.foot - STAIR.run * (i + 0.5), y = STAIR.rise * (i + 1); b.add(new T.BoxGeometry(STAIR.run + 0.01, y - 0.1, 0.7), M.rubble, { p: [x, (y - 0.1) / 2, -0.99] }, 1 / 1.1); slab(x - 0.01, y - 0.07, -1.0 + rnd.range(-0.02, 0.02), STAIR.run + 0.05, 0.15, 0.82 + rnd.range(-0.03, 0.03)); }
-  const side = { a: [STAIR.foot, -1.01], to: [STAIR.foot - STAIR.run * STAIR.n, -1.01], d: [-1, 0], L: STAIR.run * STAIR.n, t: 0.78, h: TOP, y0: 0, holes: [] }; face(out, side, -1, rnd, { top: (u) => stair(STAIR.foot - u) - 0.08 }); face(out, { ...side, a: [STAIR.foot - STAIR.run * STAIR.n, -0.6], d: [0, -1], L: 0.8, t: 0 }, 1, rnd, { top: () => TOP - 0.1 });
+  await breathe(); for (let i = 0; i < STAIR.n; i++) { const x = STAIR.foot - STAIR.run * (i + 0.5), y = STAIR.rise * (i + 1); b.add(new T.BoxGeometry(STAIR.run + 0.01, y - 0.1, 0.7), M.rubble, { p: [x, (y - 0.1) / 2, -0.99] }, 1 / 1.1); slab(x - 0.01, y - 0.07, -1.0 + rnd.range(-0.02, 0.02), STAIR.run + 0.05, 0.15, 0.82 + rnd.range(-0.03, 0.03)); }
+  await breathe(); const side = { a: [STAIR.foot, -1.01], to: [STAIR.foot - STAIR.run * STAIR.n, -1.01], d: [-1, 0], L: STAIR.run * STAIR.n, t: 0.78, h: TOP, y0: 0, holes: [] }; face(out, side, -1, rnd, { top: (u) => stair(STAIR.foot - u) - 0.08 }); face(out, { ...side, a: [STAIR.foot - STAIR.run * STAIR.n, -0.6], d: [0, -1], L: 0.8, t: 0 }, 1, rnd, { top: () => TOP - 0.1 });
   // the low edge round the roof, open where the steps arrive
   const edge = (a, to) => { const w = wall(b, M, { a, to, t: 0.3, h: TOP + 0.4, y0: TOP - 0.1 }); face(out, w, 1, rnd, { big: 0.8 }); face(out, w, -1, rnd, { big: 0.8 }); const L = Math.hypot(to[0] - a[0], to[1] - a[1]), n = Math.round(L / 0.6); for (let i = 0; i < n; i++) { const t = (i + 0.5) / n; b.add(softBox(L / n + 0.05, 0.09, 0.38, 0.04), M.mud, { p: [mix(a[0], to[0], t), TOP + 0.41 + rnd.range(-0.02, 0.02), mix(a[1], to[1], t)], r: [rnd.range(-0.03, 0.03), w.turn, rnd.range(-0.03, 0.03)] }, 0.4); } };
-  edge([-0.6, -0.45], [2.1, -0.45]); edge([3.0, -0.45], [6.4, -0.45]); edge([-0.45, 7.05], [-0.45, -0.6]); edge([6.4, 6.9], [-0.6, 6.9]); edge([6.25, -0.6], [6.25, 7.05]);
+  await breathe(); edge([-0.6, -0.45], [2.1, -0.45]); edge([3.0, -0.45], [6.4, -0.45]); edge([-0.45, 7.05], [-0.45, -0.6]); edge([6.4, 6.9], [-0.6, 6.9]); edge([6.25, -0.6], [6.25, 7.05]);
   // the wall of the yard. The gate is at the north-east corner
   const yard = (o, s = -1, more) => { const w = wall(b, M, { h: 2.15, ...o }); face(out, w, s, rnd, more); const n = Math.round(w.L / 0.5); for (let i = 0; i < n; i++) { const u = ((i + 0.5) * w.L) / n; b.add(softBox(w.L / n + 0.06, 0.13, 0.62, 0.05), M.slab, { p: [w.a[0] + w.d[0] * u, w.h + 0.02 + rnd.range(-0.02, 0.03), w.a[1] + w.d[1] * u], r: [0, w.turn + rnd.range(-0.05, 0.05), rnd.range(-0.04, 0.04)] }, 0.9); } return w; };
-  yard({ a: [-5.2, -5.9], to: [0.4, -5.9] }); yard({ a: [5.1, -5.9], to: [7, -5.9] }); const gate = yard({ a: [6.7, -6.2], to: [6.7, -0.6], h: 2.3, holes: [[GATE.z0 + 6.2, GATE.z1 + 6.2, 0, GATE.h]] }); face(out, gate, 1, rnd); yard({ a: [-4.9, 0.4], to: [-4.9, -6.2] }); yard({ a: [-4.9, 7.2], to: [-4.9, 6.1] }); yard({ a: [-0.6, 6.9], to: [-5.2, 6.9] });
+  await breathe(); yard({ a: [-5.2, -5.9], to: [0.4, -5.9] }); yard({ a: [5.1, -5.9], to: [7, -5.9] }); const gate = yard({ a: [6.7, -6.2], to: [6.7, -0.6], h: 2.3, holes: [[GATE.z0 + 6.2, GATE.z1 + 6.2, 0, GATE.h]] }); face(out, gate, 1, rnd); yard({ a: [-4.9, 0.4], to: [-4.9, -6.2] }); yard({ a: [-4.9, 7.2], to: [-4.9, 6.1] }); yard({ a: [-0.6, 6.9], to: [-5.2, 6.9] });
   const gz = (GATE.z0 + GATE.z1) / 2; b.add(spar([[6.7, GATE.h + 0.08, GATE.z0 - 0.3], [6.7, GATE.h + 0.09, GATE.z1 + 0.3]], () => 0.1, 4), M.wood); b.add(spar([[6.5, GATE.h + 0.08, GATE.z0 - 0.25], [6.5, GATE.h + 0.07, GATE.z1 + 0.28]], () => 0.09, 4), M.wood); slab(6.7, 0.03, gz, 0.8, 0.12, 1.24);
   for (let i = 0; i < 6; i++) b.add(softBox(0.05, 1.78, 0.19, 0.015), M.wood, { p: [6.25 - 0.1 - i * 0.187, 0.98, GATE.z0 - 0.02 + i * 0.02], r: [0, PI / 2 - 0.1, 0] }, 1.2); for (const y of [0.45, 1.5]) b.add(softBox(1.16, 0.12, 0.05, 0.015), M.dark, { p: [5.66, y, GATE.z0 + 0.08], r: [0, -0.1, 0] }, 1.2); // the wooden door stands open against the wall
   // fronts of two smaller rooms
-  const nr = wall(b, M, { a: [0.2, -5.95], to: [5.3, -5.95], h: 2.7, holes: [[2.3, 3.15, 0, 1.65]] }), wr = wall(b, M, { a: [-4.9, 6.2], to: [-4.9, 0.3], h: 2.65, holes: [[3.2, 4.05, 0, 1.65]] }); face(out, nr, -1, rnd); face(out, wr, -1, rnd); slab(2.92, 1.75, -5.95, 1.3, 0.22, 0.7); slab(-4.9, 1.75, 2.57, 1.3, 0.22, 0.7, PI / 2); b.add(new T.PlaneGeometry(0.9, 1.7), M.black, { p: [2.92, 0.83, -6.1] }); b.add(new T.PlaneGeometry(0.9, 1.7), M.black, { p: [-5.05, 0.83, 2.57], r: [0, PI / 2, 0] });
+  await breathe(); const nr = wall(b, M, { a: [0.2, -5.95], to: [5.3, -5.95], h: 2.7, holes: [[2.3, 3.15, 0, 1.65]] }), wr = wall(b, M, { a: [-4.9, 6.2], to: [-4.9, 0.3], h: 2.65, holes: [[3.2, 4.05, 0, 1.65]] }); face(out, nr, -1, rnd); face(out, wr, -1, rnd); slab(2.92, 1.75, -5.95, 1.3, 0.22, 0.7); slab(-4.9, 1.75, 2.57, 1.3, 0.22, 0.7, PI / 2); b.add(new T.PlaneGeometry(0.9, 1.7), M.black, { p: [2.92, 0.83, -6.1] }); b.add(new T.PlaneGeometry(0.9, 1.7), M.black, { p: [-5.05, 0.83, 2.57], r: [0, PI / 2, 0] });
   b.add(new T.BoxGeometry(5.2, 0.25, 3.7), M.mud, { p: [2.75, 2.75, -7.9] }, 0.4); b.add(new T.BoxGeometry(5.1, 2.6, 3.3), M.far, { p: [2.75, 1.3, -7.95] }, 1 / 3.2); b.add(new T.BoxGeometry(3.7, 0.25, 6), M.mud, { p: [-6.8, 2.7, 3.25] }, 0.4); b.add(new T.BoxGeometry(3.4, 2.6, 5.8), M.far, { p: [-6.9, 1.3, 3.25] }, 1 / 3.2);
   // posts under two beams: a room as wide as this probably needed them
   for (const [x, z] of POSTS) { b.add(spar([[x, 0.1, z], [x + 0.02, 1.2, z - 0.01], [x, UNDER - 0.12, z]], (t) => 0.095 - 0.012 * t + 0.008 * Math.sin(t * 9 + x), 8, 9), M.wood); slab(x, 0.07, z, 0.42, 0.18, 0.4, 0.3); b.add(spar([[x, UNDER - 0.08, z - 0.34], [x, UNDER - 0.08, z + 0.34]], () => 0.075, 3), M.wood); }
-  b.build(root);
+  await breathe(); b.build(root);
   const curtain = cloth(0.56, 1.72, M.linen, clock, { fold: 9, depth: 0.045, wind: 0.035, repeat: [1.2, 1.2], detail: 5 }); curtain.position.set(DOOR.x0 - 0.02, 0.05, -0.46); curtain.material.color.set('#a8573c'); curtain.userData.cloth.uOpen.value = 0.93; root.add(curtain); b.add(spar([[0.35, 1.77, -0.46], [1.55, 1.76, -0.46]], () => 0.022, 2, 6), M.wood); b.build(root);
   return { out, inn };
 }
@@ -403,7 +403,7 @@ function palms(root, M, list, rnd) {
 }
 
 // ---------------------------------------------------------------- the village: no two houses in line, no paved street
-function village(root, M, rnd) {
+async function village(root, M, rnd) {
   const b = new Batch(), rects = [], jars = [], poles = [], laneStones = [];
   /** One room: walls, flat earth roof with a low edge, door. r: turned by this angle. */
   const hut = (x, z, w, d, h, r = 0, { door = 1, near = false, far = false } = {}) => {
@@ -417,13 +417,13 @@ function village(root, M, rnd) {
   };
   // both sides of the lane, with real stones on the walls that face it
   for (const [x, z, w, d, h, r, side, o] of [[8.45, 3.7, 2.5, 7.6, 2.75, 0.02, 1, 9], [6.15, 12.4, 4.6, 6.2, 2.7, -0.13, 1, 1.2], [4.0, 19.6, 4.8, 5.6, 2.5, -0.24, 1, 9], [8.0, -9.6, 4.2, 5.4, 2.7, 0.06, 1, 9], [14.7, -7.4, 5.0, 6.2, 2.8, 0.05, -1, 0.4], [14.9, 0.1, 5.4, 5.6, 3.0, -0.04, -1, -0.8], [14.3, 8.1, 5.0, 5.6, 2.65, -0.07, -1, 1.1], [12.95, 14.9, 4.8, 6, 2.9, -0.2, -1, 9], [11.6, 21.8, 5.2, 5.4, 2.55, -0.22, -1, 9]]) {
-    const k = hut(x, z, w, d, h, r, { door: 0, near: true }), g0 = ground(x, z), L = d, hole = o < 9 ? [[L / 2 + o - 0.45, L / 2 + o + 0.45, g0 + 0.02, g0 + 1.68]] : [], w1 = wall(b, M, { a: k.at((side * w) / 2, (-side * d) / 2), to: k.at((side * w) / 2, (side * d) / 2), t: 0.2, h: g0 + h + 0.28, y0: g0 - 0.1, holes: hole }); face(laneStones, w1, 1, rnd);
+    await breathe(); const k = hut(x, z, w, d, h, r, { door: 0, near: true }), g0 = ground(x, z), L = d, hole = o < 9 ? [[L / 2 + o - 0.45, L / 2 + o + 0.45, g0 + 0.02, g0 + 1.68]] : [], w1 = wall(b, M, { a: k.at((side * w) / 2, (-side * d) / 2), to: k.at((side * w) / 2, (side * d) / 2), t: 0.2, h: g0 + h + 0.28, y0: g0 - 0.1, holes: hole }); face(laneStones, w1, 1, rnd);
     if (z === 3.7) face(laneStones, wall(b, M, { a: k.at(-w / 2, d / 2), to: k.at(w / 2, d / 2), t: 0.2, h: g0 + h + 0.28, y0: g0 - 0.1 }), -1, rnd);
     if (o < 9) { const p = (u, q) => [w1.a[0] + w1.d[0] * u + w1.d[1] * q, w1.a[1] + w1.d[1] * u - w1.d[0] * q], m = L / 2 + o, [bx, bz] = p(m, 0.02), [lx, lz] = p(m, 0.04), [cx, cz] = p(m, 0.09); b.add(new T.BoxGeometry(0.9, 1.68, 0.1), M.black, { p: [bx, g0 + 0.85, bz], r: [0, w1.turn, 0] }); b.add(softBox(1.4, 0.25, 0.3, 0.05, 2), M.slab, { p: [lx, g0 + 1.8, lz], r: [0, w1.turn, 0.01] }, 0.8); b.add(sheet(24, 8, (u, v) => [(u - 0.5) * 0.8, v * 1.62, 0.03 * Math.sin(u * 30) * (1.2 - v * 0.6), u, v * 2]), M.weave, { p: [cx, g0 + 0.06, cz], r: [0, w1.turn, 0] }); }
   }
   for (const q of [[0.1, 12.2, 6.2, 4.8, 2.7, 0.05], [-6.6, 11.6, 5, 5.6, 2.85, -0.08], [-2.4, 18.4, 5.4, 4.6, 2.5, 0.12], [-9.2, 19.4, 5.2, 5, 2.7, -0.06], [-12.6, 4.6, 5, 6.4, 2.8, 0.05], [-13.4, -3.6, 5.6, 5.4, 2.6, -0.07], [-8.5, -10.6, 5.6, 4.6, 2.75, 0.06], [-1.2, -13.2, 6, 4.4, 2.6, -0.04], [-14.4, 12.8, 4.8, 5.4, 2.6, 0.13], [-17.2, 20.6, 5.6, 4.8, 2.45, 0.05], [20.8, 4.4, 5, 6, 2.7, 0.05], [21.4, -4.6, 5.2, 5.4, 2.9, -0.1], [20.2, 13, 5.2, 5.2, 2.6, 0.1], [18.8, 20.6, 4.8, 5, 2.6, -0.15], [26.6, 17, 5, 5.6, 2.5, 0.08], [-23, 16.2, 5.4, 5, 2.6, -0.1]]) hut(...q, { door: rnd.next() > 0.5 ? 1 : -1 });
-  for (let gx = -6; gx <= 6; gx++) for (let gz = -6; gz <= 2; gz++) { const x = gx * 8.6 + rnd.range(-1.6, 1.6) + (gz % 2) * 2, z = gz * 8 + rnd.range(-1.4, 1.4); if ((x > -18 && x < 25 && z > -14.5) || Math.hypot(x, z * 1.2) > 62 * rnd.range(0.75, 1.05) || rects.some((q) => Math.hypot(q[0] - x, q[1] - z) < 6.8)) continue; hut(x, z, rnd.range(4.4, 6.6), rnd.range(4.4, 6), rnd.range(2.4, 3), rnd.range(-0.2, 0.2), { door: 0, far: true }); }
-  b.build(root); root.add(instances(farJar(), M.clay, jars), rods(poles, M.wood)); return { rects, laneStones };
+  for (let gx = -6; gx <= 6; gx++) for (let gz = -6; gz <= 2; gz++) { await breathe(); const x = gx * 8.6 + rnd.range(-1.6, 1.6) + (gz % 2) * 2, z = gz * 8 + rnd.range(-1.4, 1.4); if ((x > -18 && x < 25 && z > -14.5) || Math.hypot(x, z * 1.2) > 62 * rnd.range(0.75, 1.05) || rects.some((q) => Math.hypot(q[0] - x, q[1] - z) < 6.8)) continue; hut(x, z, rnd.range(4.4, 6.6), rnd.range(4.4, 6), rnd.range(2.4, 3), rnd.range(-0.2, 0.2), { door: 0, far: true }); }
+  await breathe(); b.build(root); root.add(instances(farJar(), M.clay, jars), rods(poles, M.wood)); return { rects, laneStones };
 }
 /** Shade at the foot of walls: 0 beside a wall, 1 in the open. */
 const openSky = (rects) => (x, z) => { let k = 1; for (const [cx, cz, w, d, r] of rects) { const dx = x - cx, dz = z - cz; if (Math.abs(dx) + Math.abs(dz) > 14) continue; const u = Math.abs(dx * Math.cos(r) - dz * Math.sin(r)) - w, v = Math.abs(dx * Math.sin(r) + dz * Math.cos(r)) - d, q = Math.hypot(Math.max(u, 0), Math.max(v, 0)); k = Math.min(k, 0.45 + 0.55 * smooth(0, 1.1, q)); } return k; };
@@ -593,9 +593,9 @@ export async function mountCapernaum(canvas, options = {}) {
   const sun = new T.DirectionalLight(0xffffff, 4); sun.castShadow = true; sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.025; sun.shadow.autoUpdate = false; scene.add(sun, sun.target);
 
   // what is always there
-  await breathe(); const root = new T.Group(), rnd = random(11), afar = new T.Group(), built = new T.Group(); await breathe(); scene.add(root); await breathe(); root.add(afar, built); await breathe(); hills(afar, M); await breathe(); afar.add(lake(U)); await breathe(); const { rects, laneStones } = village(afar, M, rnd); await breathe(); floors(afar, M, rects);
+  await breathe(); const root = new T.Group(), rnd = random(11), afar = new T.Group(), built = new T.Group(); await breathe(); scene.add(root); await breathe(); root.add(afar, built); await breathe(); hills(afar, M); await breathe(); afar.add(lake(U)); await breathe(); const { rects, laneStones } = await village(afar, M, rnd); await breathe(); floors(afar, M, rects);
   await breathe(); palms(afar, M, [[-6.4, 28, 8.5, 0.9], [-8.2, 29.6, 6.8, -0.8], [15.4, 27.6, 7.6, 1.1], [21, 26.6, 9, -0.6], [-19, 27, 8, 0.7], [-12.4, 9.2, 7.2, 0.5], [18.4, -3, 7.5, -0.6], [29, 29.5, 8, 0.8]], rnd); await breathe(); for (const [x, z, h, q] of [[-3.2, -8.8, 4.4, 1], [13.6, 26.4, 4.2, 2], [-13, 25.6, 4.6, 3], [22.6, 9, 4.6, 4], [-18.2, -9, 5, 5], [2.4, 25.4, 3.6, 6], [31, 23, 4.8, 7]]) tree(afar, M, [x, ground(x, z), z], h, q, rnd);
-  await breathe(); const stone = house(built, M, rnd, clock); await breathe(); stones(built, M, stone.out);
+  await breathe(); const stone = await house(built, M, rnd, clock); await breathe(); stones(built, M, stone.out);
 
   const casters = []; afar.traverse((o) => { if (o.castShadow) casters.push(o); });
 
@@ -622,6 +622,12 @@ export async function mountCapernaum(canvas, options = {}) {
   // the visitor's own hand: at the roof the layers, at the opening and in the room the height of the mat
   const DIAL = { roof: [1, 0.56], opening: [0.1, 0.58], room: [0.36, 0.7] }, dial = { now: 1, to: 1, on: null };
 
+  let ready = false;
+  /** Another quality needs other shaders. The last picture stays until they are there. */
+  async function change(q) {
+    ready = false; tier = q; await prepare3d(renderer, scene, cam, TIERS[q].bloom ? bloom : null); if (dead) return;
+    applyTier(); ready = true; start();
+  }
   function applyTier() {
     const c = TIERS[tier]; renderer.setPixelRatio(Math.min(globalThis.devicePixelRatio || 1, c.pixels) * sharp);
     if (sun.shadow.mapSize.x !== c.shadow) { sun.shadow.mapSize.set(c.shadow, c.shadow); sun.shadow.map?.dispose(); sun.shadow.map = null; } shadowDirty = 4;
@@ -681,7 +687,8 @@ export async function mountCapernaum(canvas, options = {}) {
     renderer.info.reset();
     if (cutTo !== null) { fade = Math.min(1, fade + dt / 0.35); if (fade === 1) { const i = cutTo; cutTo = null; place(i); const f = arrive; arrive = null; f?.(); } } else if (fade > 0) fade = Math.max(0, fade - dt / 0.45);
     if (t < 1) { t = Math.min(1, t + dt / dur); s = from + (to - from) * (t * t * t * (t * (t * 6 - 15) + 10)); if (t === 1) { s = to; setParts(to, to); const f = arrive; arrive = null; f?.(); } }
-    turnDial(dt); hour(); lower(); pose(dt); shadowBox(); sun.shadow.needsUpdate = shadowDirty > 0; if (shadowDirty > 0) shadowDirty--; if (bloom) bloom.render(scene, cam); else { renderer.setRenderTarget(null); renderer.render(scene, cam); }
+    turnDial(dt); hour(); lower(); pose(dt); shadowBox(); sun.shadow.needsUpdate = shadowDirty > 0; if (shadowDirty > 0) shadowDirty--; if (!ready) return; // before the shaders are there: only light and lens are set
+    if (bloom) bloom.render(scene, cam); else { renderer.setRenderTarget(null); renderer.render(scene, cam); }
   }
   /** Stands at stop i at once. */
   function place(i) { station = i; look.yaw = look.pitch = 0; look.reset(); s = from = to = Math.max(i, 0); t = 1; setParts(i, i); setDial(i); }
@@ -691,7 +698,7 @@ export async function mountCapernaum(canvas, options = {}) {
     if (dead) return; raf = 0; if (paused || away || document.hidden) return; raf = requestAnimationFrame(tick); const ms = last ? time - last : 16; last = time; const dt = Math.min(ms / 1000, 0.1); if (!reducedMotion) clock.value += dt; else if (frames < 4) clock.value += 0.001;
     try { draw(dt); } catch (e) { api.pause(); onError?.(e); return; } if (++frames === 3) onReady?.(); if (frames > 5) watch(ms);
   }
-  const start = () => { if (!raf && !dead && !paused && !away && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } }, listen = (o, n, f) => { o.addEventListener(n, f); own.add({ dispose: () => o.removeEventListener(n, f) }); };
+  const start = () => { if (ready && !raf && !dead && !paused && !away && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } }, listen = (o, n, f) => { o.addEventListener(n, f); own.add({ dispose: () => o.removeEventListener(n, f) }); };
   listen(document, 'visibilitychange', start); listen(canvas, 'webglcontextlost', (e) => { e.preventDefault(); api.pause(); onError?.(new Error('WebGL context lost')); });
   const ro = new ResizeObserver(size), io = new IntersectionObserver(([e]) => { away = !e.isIntersecting; start(); }); ro.observe(canvas); io.observe(canvas); own.add({ dispose: () => { ro.disconnect(); io.disconnect(); } }); // nothing is drawn while the canvas is off the screen
   /** Ends a walk or a cut that is under way, so its promise is kept. */
@@ -710,9 +717,11 @@ export async function mountCapernaum(canvas, options = {}) {
     /** 0..1. At the stop `roof` the layers are laid one after the other, at `opening` and `room` the mat comes down. */
     setDial(x) { if (!dial.on) return; dial.to = clamp(x); dial.slow = false; if (reducedMotion) dial.now = dial.to; shadowDirty = 2; }, get dial() { return dial.on ? dial.to : null; },
     setInset({ left = 0, bottom = 0 } = {}) { inset.left = left; inset.bottom = bottom; }, setTime() { /* each stop has its own hour */ },
-    setQuality(q) { if (!TIERS[q] || q === tier) return; tier = q; applyTier(); watch = frameWatch(42, ease); onQuality?.(tier); }, pause() { paused = true; cancelAnimationFrame(raf); raf = 0; }, resume() { paused = false; start(); },
+    setQuality(q) { if (!TIERS[q] || q === tier) return; change(q).then(() => { watch = frameWatch(42, ease); onQuality?.(tier); }); }, pause() { paused = true; cancelAnimationFrame(raf); raf = 0; }, resume() { paused = false; start(); },
     dispose() { if (dead) return; dead = true; cancelAnimationFrame(raf); settle(); own.freeScene(scene); bloom?.dispose(); renderer.dispose(); },
     debug: { info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality: tier, sharp, s, station }), scene, cam, part, STATIONS, U, walk, step: (dt) => { if (!reducedMotion) clock.value += dt; draw(dt); } },
   };
-  setParts(-1, -1); applyTier(); await prepare3d(renderer, scene, cam, bloom); start(); onQuality?.(tier); return api;
+  for (const p of fishers()) { await breathe(); folk(new T.Group(), M, [p], fine ? 0.06 : 0.075, shapes); } // fills `shapes`, one figure at a time
+  for (const n of ['shore', 'layers', 'laneWalls']) { await breathe(); need(n); }
+  await breathe(); setParts(-1, -1); applyTier(); draw(0); await prepare3d(renderer, scene, cam, bloom); ready = true; start(); onQuality?.(tier); return api;
 }

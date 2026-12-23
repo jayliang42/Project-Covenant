@@ -737,6 +737,12 @@ export async function mountShipwreck(canvas, options = {}) {
   let W = 1, H = 1, station = -1, aerial = false, arrive = null, move = null, bloom = null, frames = 0, last = 0, sharp = 1, dark = 0, holdT = 0;
   const euler = new T.Euler(0, 0, 0, 'YXZ'), q1 = new T.Quaternion(), q2 = new T.Quaternion(), m1 = new T.Matrix4(), v1 = V(0, 0, 0), v2 = V(0, 0, 0), v3 = V(0, 0, 0), up = V(0, 1, 0), motion = { y: 0 };
 
+  let ready = false;
+  /** Another quality needs other shaders. The last picture stays until they are there. */
+  async function change(q) {
+    ready = false; tier = q; await prepare3d(renderer, scene, cam, TIERS[q].bloom ? bloom : null); if (dead) return;
+    applyTier(); ready = true; start();
+  }
   function applyTier() {
     const c = TIERS[tier]; renderer.setPixelRatio(Math.min(globalThis.devicePixelRatio || 1, c.pixels) * sharp);
     if (sun.shadow.mapSize.x !== c.shadow) { sun.shadow.mapSize.set(c.shadow, c.shadow); sun.shadow.map?.dispose(); sun.shadow.map = null; } shadowDirty = 3;
@@ -811,6 +817,7 @@ export async function mountShipwreck(canvas, options = {}) {
     for (const k in inset) inset[k] = Math.abs(insetTo[k] - inset[k]) < 1 ? insetTo[k] : mix(inset[k], insetTo[k], 1 - Math.exp(-dt * 7)); // the picture slides beside the card
     if (!aerial) float(); pose(dt); if (!aerial) { lights(); U.uOrg.value.set(cam.position.x * 0.55, cam.position.z * 0.55); dome.position.copy(cam.position); } else renderer.toneMappingExposure = 1;
     curtain.visible = dark > 0.003; curtain.material.uniforms.uA.value = dark; if (!aerial) { sun.shadow.needsUpdate = !lampTurn; lampSpot.shadow.needsUpdate = lampTurn || shadowDirty > 0; if (shadowDirty > 0) shadowDirty--; }
+    if (!ready) return; // before the shaders are there: only light and lens are set
     if (bloom) bloom.render(scene, cam); else { renderer.setRenderTarget(null); renderer.render(scene, cam); }
   }
   const ease = () => { if (!auto) return; if (tier === 'high') api.setQuality('low'); else if (sharp > 0.5) { sharp = Math.max(0.5, sharp - 0.25); applyTier(); } };
@@ -822,7 +829,7 @@ export async function mountShipwreck(canvas, options = {}) {
     try { draw(dt); } catch (e) { api.pause(); onError?.(e); return; }
     if (++frames === 3) onReady?.(); if (frames > 5) watch(ms);
   }
-  const start = () => { if (!raf && !dead && !paused && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } };
+  const start = () => { if (ready && !raf && !dead && !paused && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } };
   const listen = (o, n, f) => { o.addEventListener(n, f); own.add({ dispose: () => o.removeEventListener(n, f) }); };
   listen(document, 'visibilitychange', start); listen(canvas, 'webglcontextlost', (e) => { e.preventDefault(); api.pause(); onError?.(new Error('WebGL context lost')); });
   const ro = new ResizeObserver(size); ro.observe(canvas); own.add({ dispose: () => ro.disconnect() });
@@ -843,11 +850,11 @@ export async function mountShipwreck(canvas, options = {}) {
     project(k) { const p = map.userData.marks[NAMES.indexOf(k)]; if (!p || !aerial) return { x: 0, y: 0, visible: false }; v1.copy(p).project(cam); const x = (v1.x * 0.5 + 0.5) * W, y = (0.5 - v1.y * 0.5) * H; return { x, y, visible: v1.z < 1 && x >= 0 && x <= W && y >= 0 && y <= H }; },
     setInset({ left = 0, bottom = 0 } = {}) { insetTo.left = left; insetTo.bottom = bottom; if (!frames || aerial || reducedMotion) Object.assign(inset, insetTo); },
     setTime() { /* every stop has its own hour */ },
-    setQuality(q) { if (!TIERS[q] || q === tier) return; tier = q; applyTier(); watch = frameWatch(42, ease); onQuality?.(tier); },
+    setQuality(q) { if (!TIERS[q] || q === tier) return; change(q).then(() => { watch = frameWatch(42, ease); onQuality?.(tier); }); },
     pause() { paused = true; cancelAnimationFrame(raf); raf = 0; }, resume() { paused = false; start(); },
     dispose() { if (dead) return; dead = true; cancelAnimationFrame(raf); arrive?.(); own.freeScene(scene); envDome.geometry.dispose(); envRt?.dispose(); bloom?.dispose(); renderer.dispose(); },
     debug: { info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality: tier, sharp, station, name }), scene, cam, now, U, MOODS, STOPS, OPEN, place0, step: (dt) => { if (!reducedMotion) clock.value += dt; draw(dt); } },
   };
-  applyTier(); place0(-1); await prepare3d(renderer, scene, cam, bloom); start(); onQuality?.(tier);
+  applyTier(); place0(-1); draw(0); await prepare3d(renderer, scene, cam, bloom); ready = true; start(); onQuality?.(tier);
   return api;
 }

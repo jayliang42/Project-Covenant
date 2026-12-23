@@ -720,6 +720,12 @@ export async function mountTabernacle(canvas, options = {}) {
   let W = 1, H = 1, station = -1, s = 0, from = 0, to = 0, t = 1, dur = 1, aerial = false, arrive = null, night = 0, nightTo = 0, bloom = null, shadowDirty = 4, lampTurn = false, frames = 0, warm = 0, last = 0, sharp = 1;
   const euler = new T.Euler(0, 0, 0, 'YXZ'), q1 = new T.Quaternion(), m1 = new T.Matrix4(), v1 = new T.Vector3(), v2 = new T.Vector3(), up = new T.Vector3();
 
+  let ready = false;
+  /** Another quality needs other shaders. The last picture stays until they are there. */
+  async function change(q) {
+    ready = false; tier = q; await prepare3d(renderer, scene, cam, TIERS[q].bloom ? bloom : null); if (dead) return;
+    applyTier(); ready = true; start();
+  }
   function applyTier() {
     const c = TIERS[tier]; renderer.setPixelRatio(Math.min(globalThis.devicePixelRatio || 1, c.pixels) * sharp);
     if (sun.shadow.mapSize.x !== c.shadow) { sun.shadow.mapSize.set(c.shadow, c.shadow); sun.shadow.map?.dispose(); sun.shadow.map = null; }
@@ -791,6 +797,7 @@ export async function mountTabernacle(canvas, options = {}) {
       sunCasters.forEach((o) => { o.castShadow = !byLamp; }); lampCasters.forEach((o) => { o.castShadow = byLamp; }); both.forEach((o) => { o.castShadow = true; });
       sun.shadow.needsUpdate = !byLamp; lampL.shadow.needsUpdate = byLamp;
     }
+    if (!ready) return; // before the shaders are there: only light and lens are set
     if (bloom) bloom.render(scene, cam); else { renderer.setRenderTarget(null); renderer.render(scene, cam); }
   }
   // A slow device first drops to the low tier, then draws fewer pixels, down to half.
@@ -803,7 +810,7 @@ export async function mountTabernacle(canvas, options = {}) {
     try { draw(dt); } catch (e) { api.pause(); onError?.(e); return; }
     if (++frames === 3) onReady?.(); if (frames > 5) watch(ms);
   }
-  const start = () => { if (!raf && !dead && !paused && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } };
+  const start = () => { if (ready && !raf && !dead && !paused && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } };
   const listen = (o, n, f) => { o.addEventListener(n, f); own.add({ dispose: () => o.removeEventListener(n, f) }); };
   listen(document, 'visibilitychange', start); listen(canvas, 'webglcontextlost', (e) => { e.preventDefault(); api.pause(); onError?.(new Error('WebGL context lost')); });
   const ro = new ResizeObserver(size); ro.observe(canvas); own.add({ dispose: () => ro.disconnect() });
@@ -826,11 +833,11 @@ export async function mountTabernacle(canvas, options = {}) {
     project(name) { const p = NAMES[name]; if (!p) return { x: 0, y: 0, visible: false }; v1.set(...p).project(cam); const x = (v1.x * 0.5 + 0.5) * W, y = (0.5 - v1.y * 0.5) * H; return { x, y, visible: v1.z < 1 && x >= 0 && x <= W && y >= 0 && y <= H }; },
     setInset({ left = 0, bottom = 0 } = {}) { inset.left = left; inset.bottom = bottom; },
     setTime(x) { nightTo = clamp(x); },
-    setQuality(q) { if (!TIERS[q] || q === tier) return; tier = q; applyTier(); watch = frameWatch(42, ease); onQuality?.(tier); },
+    setQuality(q) { if (!TIERS[q] || q === tier) return; change(q).then(() => { watch = frameWatch(42, ease); onQuality?.(tier); }); },
     pause() { paused = true; cancelAnimationFrame(raf); raf = 0; }, resume() { paused = false; start(); },
     dispose() { if (dead) return; dead = true; cancelAnimationFrame(raf); arrive?.(); own.freeScene(scene); bloom?.dispose(); renderer.dispose(); },
     debug: { info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality: tier, sharp, s, station }), scene, view: () => ({ pos: cam.position.toArray(), open: doors.map((d) => d.open), night }), step: (dt) => { if (!reducedMotion) clock.value += dt; draw(dt); } },
   };
-  applyTier(); setDoors(-1, true); await prepare3d(renderer, scene, cam, bloom); start(); onQuality?.(tier);
+  applyTier(); setDoors(-1, true); draw(0); await prepare3d(renderer, scene, cam, bloom); ready = true; start(); onQuality?.(tier);
   return api;
 }

@@ -12,6 +12,6 @@ test('every scene is built with pauses and prepares its shaders before the first
     const code = readFileSync(new URL(f, dir), 'utf8');
     assert.match(code, /^export async function mount/m, f);
     assert.match(code, /await breathe\(\)/, f);
-    assert.match(code, /await prepare3d\(renderer, scene, cam, bloom\); start\(\)/, f);
+    assert.match(code, /await prepare3d\(renderer, scene, cam, bloom\); ready = true; start\(\)/, f);
   }
 });
