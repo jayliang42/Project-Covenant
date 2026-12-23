@@ -5,8 +5,7 @@ import { ground, PLACE, sheet, type Sheet } from './geo.ts';
 import { altar, camel, hill, jar, oak, stairway, tent, well } from './motifs.ts';
 
 const t = (zh: string, en: string): Text => ({ zh, en });
-const NEXT = t('下一站', 'Next stop');
-const TAP = t('点一个地方，或者一站一站往前走。', 'Tap a place, or go one stop at a time.');
+const TAP = t('点地名，或按箭头', 'Tap a place or an arrow');
 const put = (s: Sheet, p: P, text: Text, o: Partial<Label> = {}): Label => { const [x, y] = s.to(p); return { x, y, text, kind: 'place', ...o }; };
 const hills = (s: Sheet, pts: P[]) => pts.map((p) => at(...s.to(p), hill())).join('');
 const RANGE: P[] = [[35.0, 31.78], [35.31, 32.06], [35.05, 32.1], [35.1, 32.43], [34.95, 32.3]];
@@ -47,7 +46,12 @@ function abraham(): SheetFigure {
     '</g>',
   ].join('');
   return {
-    id: 'abraham-journey', kind: 'sheet', w: 320, h, art, mapCredit: true, walk: TAP, next: NEXT,
+    id: 'abraham-journey', kind: 'sheet', w: 320, h, art, mapCredit: true, walk: TAP,
+    tasks: [
+      { ask: t('亚伯兰到了迦南，第一座坛筑在哪里？在图上点一点。', 'Where in Canaan did Abram build his first altar? Tap the place.'), tap: 'Shechem', refs: ['Genesis 12:6-7'],
+        yes: t('对，是示剑。神在那里说，要把这地赐给他的后裔。', 'Yes, Shechem. There God said he would give this land to Abram’s offspring.'),
+        no: t('不对，再找找。那是他在迦南先到的地方。', 'is not the place. Look again: it is the first place he reached in Canaan.') },
+    ],
     title: t('亚伯兰走过的路', 'The road Abram travelled'),
     lead: t('从吾珥到希伯仑，创世记 11:31 到 13:18。下面的图把迦南放大了。', 'From Ur to Hebron, Genesis 11:31 to 13:18. The lower map shows Canaan close up.'),
     note: t('吾珥在哪里有不同看法，图上用的是南部的吾珥。圣经没有写亚伯兰住在埃及的什么地方，也没有写他走哪条路，所以埃及只标出大概，路线是示意。', 'The site of Ur is debated; the map uses the southern one. The Bible does not say where in Egypt Abram stayed or which roads he took, so Egypt is marked roughly and the lines are only a sketch.'),
@@ -76,7 +80,7 @@ function abraham(): SheetFigure {
 }
 
 function jacob(): SheetFigure {
-  const { small, large, h, lens } = twoSheets('jacob', [30.4, 37.8], [31.12, 32.5]);
+  const { small, large, h, lens } = twoSheets('jacob', [30.4, 37.8], [31.0, 32.5]);
   const S = (...p: P[]) => p.map(small.to);
   const L = (...p: P[]) => p.map(large.to);
   const { haran, shechem, bethel, hebron, beersheba, peniel } = PLACE;
@@ -99,19 +103,27 @@ function jacob(): SheetFigure {
     '</g>',
   ].join('');
   return {
-    id: 'jacob-journey', kind: 'sheet', w: 320, h, art, mapCredit: true, walk: TAP, next: NEXT,
-    title: t('雅各逃走，又回来', 'Jacob runs away and comes back'),
+    id: 'jacob-journey', kind: 'sheet', w: 320, h, art, mapCredit: true, walk: TAP,
+    tasks: [
+      { ask: t('雅各在哪里梦见梯子？在图上点一点。', 'Where did Jacob dream of the stairway? Tap the place.'), tap: 'Bethel', refs: ['Genesis 28:12-19'],
+        yes: t('对，是伯特利。这个名字的意思是“神的殿”。', 'Yes, Bethel. The name means “house of God.”'),
+        no: t('不对，再找找。那时他刚离开别是巴，要往哈兰去。', 'is not the place. Look again: he had just left Beersheba, on the way to Haran.') },
+      { ask: t('他在哪里得了“以色列”这个名字？在图上点一点。', 'Where was he given the name Israel? Tap the place.'), tap: 'Peniel', refs: ['Genesis 32:28-30'],
+        yes: t('对，是毘努伊勒。这个名字的意思是“神的面”。', 'Yes, Peniel. The name means “face of God.”'),
+        no: t('不对，再找找。那地方在约旦河东边。', 'is not the place. Look again: it is east of the Jordan.') },
+    ],
+    title: t('雅各逃走，又回来', 'Jacob flees and returns'),
     lead: t('一针一针的线是逃走的路，实线是二十年后回来的路。下面的图把迦南放大了。', 'The stitched line is the road out. The solid line is the road home twenty years later. The lower map shows Canaan close up.'),
     note: t('毘努伊勒的位置是比较多人接受的看法。圣经没有写他走哪条路，路线是示意。', 'Peniel is placed where many scholars put it. The Bible does not describe the roads, so the lines are only a sketch.'),
     labels: [
       put(small, haran, t('哈兰', 'Haran'), { side: 'r', knot: true, facts: [3] }),
       put(small, [31.1, 33.6], t('地中海', 'Mediterranean'), { side: 'c', kind: 'water' }),
       put(small, [42.9, 32.4], t('幼发拉底河', 'Euphrates'), { side: 'c', kind: 'water' }),
-      put(large, beersheba, t('别是巴', 'Beersheba'), { side: 'r', knot: true, facts: [1] }),
+      put(large, beersheba, t('别是巴', 'Beersheba'), { side: 'b', knot: true, facts: [1] }),
       put(large, bethel, t('伯特利', 'Bethel'), { side: 'l', knot: true, facts: [2, 6] }),
       put(large, peniel, t('毘努伊勒', 'Peniel'), { side: 'b', knot: true, facts: [4] }),
       put(large, shechem, t('示剑', 'Shechem'), { side: 't', knot: true, facts: [5] }),
-      put(large, hebron, t('希伯仑', 'Hebron'), { side: 'r', knot: true, facts: [7] }),
+      put(large, hebron, t('希伯仑', 'Hebron'), { side: 'b', knot: true, facts: [7] }),
       put(large, [35.76, 31.52], t('死海', 'Dead Sea'), { side: 'c', kind: 'water' }),
     ],
     facts: [
@@ -127,13 +139,13 @@ function jacob(): SheetFigure {
 }
 
 function rebekah(): SheetFigure {
-  const s = sheet(4, 4, 312, 32.3, 40.6, 29.6, 38.1);
+  const s = sheet(4, 4, 312, 32.3, 40.6, 29.35, 38.1);
   const G = (...p: P[]) => p.map(s.to);
   const home: P = [34.97, 31.4];
-  const field: P = [34.6, 30.68];
+  const field: P = [34.6, 30.5];
   const city = PLACE.haran;
   const out = G(home, [35.4, 32.4], [36.1, 33.7], [36.7, 35.0], [37.6, 36.3], city);
-  const back = G(city, [38.6, 35.5], [37.8, 34.0], [37.0, 32.6], [36.2, 31.3], [35.4, 30.62], field);
+  const back = G(city, [38.6, 35.5], [37.8, 34.0], [37.0, 32.6], [36.2, 31.3], [35.4, 30.46], field);
   const h = s.y + s.h;
   const line = Array.from({ length: 10 }, (_, i) => at(34 + i * 29.6, h + 40 + (i % 3) - 1, camel(i % 2 === 0), 0.6)).join('');
   const art = [
@@ -144,10 +156,10 @@ function rebekah(): SheetFigure {
     line, thread([[4, h + 41], [90, h + 40], [200, h + 42], [316, h + 41]], { w: 3 }),
   ].join('');
   return {
-    id: 'rebekah-journey', kind: 'sheet', w: 320, h: Math.ceil(h + 48), art, mapCredit: true, walk: TAP, next: NEXT,
+    id: 'rebekah-journey', kind: 'sheet', w: 320, h: Math.ceil(h + 48), art, mapCredit: true, walk: TAP,
     title: t('为以撒找妻子的路', 'The road to find Isaac a wife'),
     lead: t('一针一针的线是仆人去的路，实线是利百加来的路。仆人带了十匹骆驼。', 'The stitched line is the servant’s road. The solid line is Rebekah’s road. The servant took ten camels.'),
-    note: t('拿鹤的城在哪里不确定。后来利百加说她哥哥拉班住在哈兰（创 27:43），所以图上画在哈兰一带。圣经没有写他们走哪条路，路线是示意。', 'The site of Nahor’s city is uncertain. Rebekah later says that her brother Laban lives in Haran (Genesis 27:43), so the map puts it near Haran. The Bible does not describe the roads, so the lines are only a sketch.'),
+    note: t('虚线圈的数字表示位置不确定。这一章没有写亚伯拉罕的家在哪里，图上放在迦南南部。拿鹤的城在哪里也不确定。后来利百加说她哥哥拉班住在哈兰（创 27:43），所以图上画在哈兰一带。圣经没有写他们走哪条路，路线是示意。', 'A dashed ring round a number means that the place is uncertain. The chapter does not say where Abraham’s home was; the map puts it in the south of Canaan. The site of Nahor’s city is uncertain too. Rebekah later says that her brother Laban lives in Haran (Genesis 27:43), so the map puts it near Haran. The Bible does not describe the roads, so the lines are only a sketch.'),
     labels: [
       put(s, home, t('亚伯拉罕家', 'Abraham’s home'), { side: 'l', narrow: true, knot: true, facts: [1], unsure: true }),
       put(s, city, t('拿鹤的城', 'City of Nahor'), { side: 't', knot: true, facts: [2, 3], unsure: true }),
@@ -156,7 +168,7 @@ function rebekah(): SheetFigure {
       put(s, [39.5, 34.9], t('幼发拉底河', 'Euphrates'), { side: 'c', kind: 'water' }),
     ],
     facts: [
-      { name: t('亚伯拉罕家', 'Abraham’s home'), text: t('他叫仆人往他的本地本族去，为以撒娶妻。这一章没有写家在哪里，图上放在迦南南部。', 'He sends his servant to his own country and relatives to find Isaac a wife. The chapter does not say where home was; the map puts it in the south of Canaan.'), refs: ['Genesis 24:2-4'] },
+      { name: t('亚伯拉罕家', 'Abraham’s home'), text: t('他叫仆人往他的本地本族去，为以撒娶妻。', 'He sends his servant to his own country and relatives to find Isaac a wife.'), refs: ['Genesis 24:2-4'] },
       { name: t('拿鹤的城', 'The city of Nahor'), text: t('仆人在城外的井旁祷告。利百加出来打水，给他喝，也给骆驼喝。', 'At a well outside the city the servant prays. Rebekah comes for water. She gives him a drink and waters the camels.'), refs: ['Genesis 24:10-20'] },
       { name: t('利百加说：“我去”', 'Rebekah says, “I will go”'), text: t('她和使女们骑上骆驼，跟着仆人走。', 'She and her young women get on the camels and follow the servant.'), refs: ['Genesis 24:58-61'] },
       { name: t('南地', 'The land of the South'), text: t('傍晚以撒在田间，看见骆驼来了。他娶了利百加，并且爱她。', 'In the evening Isaac is in the field and sees camels coming. He marries Rebekah, and he loves her.'), refs: ['Genesis 24:62-67'] },
@@ -185,10 +197,10 @@ function hagar(): SheetFigure {
     step(2, thread(first) + arrow(first, 0.5)), step(3, stitches(lost) + arrow(lost, 0.3)), step(4, stitches(south) + arrow(south, 0.5)), '</g>',
   ].join('');
   return {
-    id: 'hagar-road', kind: 'sheet', w: 320, h: Math.ceil(s.y + s.h + 5), art, mapCredit: true, walk: TAP, next: NEXT,
+    id: 'hagar-road', kind: 'sheet', w: 320, h: Math.ceil(s.y + s.h + 5), art, mapCredit: true, walk: TAP,
     title: t('夏甲两次在旷野', 'Hagar in the wilderness, twice'),
     lead: t('实线是她怀孕时逃走的路，一针一针的线是她带着孩子被打发走的路。', 'The solid line is her flight while she was pregnant. The stitched line is the road after she was sent away with her son.'),
-    note: t('虚线圈里的地方只能标出大概。圣经说那口水泉在加低斯和巴列中间（创 16:14），巴列在哪里也不清楚。路线是示意。', 'The places in dashed rings can only be marked roughly. The Bible says the spring was between Kadesh and Bered (Genesis 16:14), and the site of Bered is not known either. The lines are only a sketch.'),
+    note: t('虚线圈里的地方只能标出大概。图上把亚伯兰的家放在希伯仑，因为他在那里住过（创 13:18）。圣经说那口水泉在加低斯和巴列中间（创 16:14），巴列在哪里也不清楚。路线是示意。', 'The places in dashed rings can only be marked roughly. The map puts Abram’s home at Hebron, because he had been living there (Genesis 13:18). The Bible says the spring was between Kadesh and Bered (Genesis 16:14), and the site of Bered is not known either. The lines are only a sketch.'),
     labels: [
       put(s, hebron, t('亚伯兰家', 'Abram’s home'), { side: 't', knot: true, facts: [1], unsure: true }),
       put(s, spring, t('水泉', 'The spring'), { side: 'l', knot: true, facts: [2], unsure: true }),
@@ -200,7 +212,7 @@ function hagar(): SheetFigure {
       put(s, [33.3, 31.6], t('地中海', 'Mediterranean'), { side: 'c', kind: 'water' }),
     ],
     facts: [
-      { name: t('亚伯兰家', 'Abram’s home'), text: t('撒莱苦待夏甲，夏甲就逃走了。图上把家放在希伯仑，因为亚伯兰在那里住过。', 'Sarai treats Hagar harshly, and Hagar runs away. The map puts the home at Hebron, because Abram had been living there.'), refs: ['Genesis 16:6', 'Genesis 13:18'] },
+      { name: t('亚伯兰家', 'Abram’s home'), text: t('撒莱苦待夏甲，夏甲就逃走了。', 'Sarai treats Hagar harshly, and Hagar runs away.'), refs: ['Genesis 16:6'] },
       { name: t('书珥路上的水泉', 'A spring on the way to Shur'), text: t('神的使者叫她的名字，说她会生一个儿子。她称神为“看顾人的神”。', 'The angel calls her by name and says she will have a son. She calls God “a God who sees.”'), refs: ['Genesis 16:7-14'] },
       { name: t('别是巴的旷野', 'The wilderness of Beersheba'), text: t('多年以后，她和孩子在这里迷了路，水也喝完了。神听见孩子的声音，叫她看见一口水井。', 'Years later she and her son lose their way here, and the water runs out. God hears the boy and shows her a well.'), refs: ['Genesis 21:14-19'] },
       { name: t('巴兰的旷野', 'The wilderness of Paran'), text: t('神与孩子同在。他在旷野长大，成了弓箭手。', 'God is with the boy. He grows up in the wilderness and becomes an archer.'), refs: ['Genesis 21:20-21'] },
@@ -230,7 +242,7 @@ function lot(): SheetFigure {
     step(3, ink(abram, 2.6)), step(2, thread(trunk) + arrow(trunk, 0.6) + stitches(north, 2.6, 4, 5) + stitches(south, 2.6, 4, 5)), step(5, stitches(flight, 2.6, 4, 4)), '</g>',
   ].join('');
   return {
-    id: 'lot-and-sodom', kind: 'sheet', w: 320, h: Math.ceil(s.y + s.h + 5), art, mapCredit: true, walk: TAP, next: NEXT,
+    id: 'lot-and-sodom', kind: 'sheet', w: 320, h: Math.ceil(s.y + s.h + 5), art, mapCredit: true, walk: TAP,
     title: t('罗得的选择', 'What Lot chose'),
     lead: t('红线是罗得，他往东走。另一条线是亚伯兰，他留在迦南。', 'The red line is Lot, who went east. The other line is Abram, who stayed in Canaan.'),
     note: t('没有人能确定所多玛在哪里。较多人认为在死海南部，也有人认为在死海北边，所以图上画了两个圈。琐珥的位置也有争议。圣经没有写他们走哪条路，路线是示意。', 'Nobody is sure where Sodom was. More scholars look near the south of the Dead Sea, and some look north of it, so the map has two rings. The site of Zoar is debated too. The Bible does not describe the roads, so the lines are only a sketch.'),

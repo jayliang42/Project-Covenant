@@ -62,6 +62,17 @@ test('words on a sheet point at facts that exist, and every fact can be opened f
   }
 });
 
+test('a thing to look for has its answer on the drawing, and only once', () => {
+  let n = 0;
+  for (const f of FIGURES) if (f.kind === 'sheet') for (const k of f.tasks || []) {
+    n++;
+    assert.equal(f.labels.filter((l) => l.facts && l.text.en === k.tap).length, 1, `${f.id}: ${k.tap}`);
+    assert.ok(k.refs.length);
+    for (const ref of k.refs) assert.ok(refZh(ref));
+  }
+  assert.ok(n >= 2);
+});
+
 test('the art is complete: no broken numbers in a path', () => {
   for (const f of FIGURES) assert.doesNotMatch(JSON.stringify(f), /NaN|undefined|Infinity/, f.id);
 });

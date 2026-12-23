@@ -23,10 +23,14 @@ export interface Label {
   narrow?: boolean;
 }
 
+/** A small thing to look for on a drawing. It is not graded. `tap` is the English word on the drawing that
+ * answers it; `no` follows the word the reader tapped ("Hebron" + "is not the place…"). */
+export interface Task { ask: Text; tap: string; yes: Text; no: Text; refs: Ref[] }
+
 interface Base { id: string; title: Text; lead: Text; note?: Text; mapCredit?: boolean }
 /** A drawing on one sheet with words placed on it: the maps and the family tree. */
-export interface Sheet extends Base { kind: 'sheet'; w: number; h: number; art: string; labels: Label[]; facts: Fact[]; walk: Text; next: Text }
-/** Small scenes under one another. `beside` puts the words next to the picture, `under` puts them below. */
+export interface Sheet extends Base { kind: 'sheet'; w: number; h: number; art: string; labels: Label[]; facts: Fact[]; walk: Text; tasks?: Task[] }
+/** Small scenes in order. `beside` is a list of rows that fold, `under` is a strip that moves sideways. */
 export interface Scroll extends Base { kind: 'scroll'; layout: 'beside' | 'under'; w: number; h: number; scenes: (Fact & { art: string })[] }
 /** One line for each life, as long as the years the text gives. */
 export interface Lives extends Base { kind: 'lives'; max: number; lives: { name: Text; years: number; sonAt: number; son: Text; end: Text; refs: Ref[]; taken?: boolean }[] }
