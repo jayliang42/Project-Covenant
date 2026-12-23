@@ -5,12 +5,12 @@ import { curve, type P } from './pen.ts';
 import { arm, beast, blot, box, crown, edges, field, floorLine, head, ink, line, moon, move, person, ring, rnd, shape, slab, staff, strokes, thread, tufts, turn, type Opening } from './openings-kit.ts';
 import { back, flat, sits, slimmed, solid, veiled } from './openings7.ts';
 
-const sun = (x: number, y: number, r: number) => shape('wash ochre', ring(x, y, r, r, 18));
+export const sun = (x: number, y: number, r: number) => shape('wash ochre', ring(x, y, r, r, 18));
 /** Hills far away, with their colour down to `bottom`. */
-const far = (cls: string, top: P[], bottom: number) => shape('wash paper', [...top, [top[top.length - 1][0], bottom], [top[0][0], bottom]], false) + field(cls, top, bottom, 5) + ink(top, 1.5);
-const path = (cls: string, a: P[], b: P[]) => { const o = [...curve(a, false, 5), ...curve(b, false, 5).reverse()]; return shape('wash paper', o, false) + shape(`wash ${cls}`, o, false) + ink(a, 1.3) + ink(b, 1.3); };
+export const far = (cls: string, top: P[], bottom: number) => shape('wash paper', [...top, [top[top.length - 1][0], bottom], [top[0][0], bottom]], false) + field(cls, top, bottom, 5) + ink(top, 1.5);
+export const path = (cls: string, a: P[], b: P[]) => { const o = [...curve(a, false, 5), ...curve(b, false, 5).reverse()]; return shape('wash paper', o, false) + shape(`wash ${cls}`, o, false) + ink(a, 1.3) + ink(b, 1.3); };
 /** A tree with a round crown. */
-const tree = (x: number, y: number, s: number, seed = 1, cls = 'deeper') => { const put = (pts: P[]) => move(pts, x, y, s); const o = put(Array.from({ length: 11 }, (_, i): P => { const a = (i / 11) * Math.PI * 2; const r = 1 + (rnd(i + seed) - 0.5) * 0.24 + (i % 2) * 0.1; return [Math.cos(a) * 42 * r, -92 + Math.sin(a) * 32 * r]; })); return solid(put([[-9, 2], [-5, -20], [-6, -44], [-14, -66], [-8, -68], [0, -54], [9, -68], [14, -64], [6, -44], [5, -18], [10, 2]]), 'shade', 1.7, true) + solid(o, cls, 1.8, true) + strokes([put([[-20, -96], [-14, -101]]), put([[6, -108], [12, -112]]), put([[16, -86], [22, -91]]), put([[-6, -82], [0, -87]])], 1.4); };
+export const tree = (x: number, y: number, s: number, seed = 1, cls = 'deeper') => { const put = (pts: P[]) => move(pts, x, y, s); const o = put(Array.from({ length: 11 }, (_, i): P => { const a = (i / 11) * Math.PI * 2; const r = 1 + (rnd(i + seed) - 0.5) * 0.24 + (i % 2) * 0.1; return [Math.cos(a) * 42 * r, -92 + Math.sin(a) * 32 * r]; })); return solid(put([[-9, 2], [-5, -20], [-6, -44], [-14, -66], [-8, -68], [0, -54], [9, -68], [14, -64], [6, -44], [5, -18], [10, 2]]), 'shade', 1.7, true) + solid(o, cls, 1.8, true) + strokes([put([[-20, -96], [-14, -101]]), put([[6, -108], [12, -112]]), put([[16, -86], [22, -91]]), put([[-6, -82], [0, -87]])], 1.4); };
 /** Someone in a coloured robe with a dark head. */
 const robed = (x: number, y: number, h: number, cls: string) => { const s = h / 24; const o = move([[-5.4, 0], [-4.8, -8], [-4, -14], [-2.6, -17], [0, -17.8], [2.6, -17], [4, -14], [4.8, -8], [5.4, 0]], x, y, s); return solid(o, cls, 1.9, true) + strokes([move([[-2, -11], [-2.6, -1]], x, y, s), move([[1.4, -12], [2, -1]], x, y, s)], 1.3) + head(x, y - 20.8 * s, 3 * s); };
 
