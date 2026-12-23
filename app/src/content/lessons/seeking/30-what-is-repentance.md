@@ -12,6 +12,7 @@ status: published
 review: checked
 art: wanderer-home
 steps: true
+figures: [{ id: road-home, section: 4 }]
 scripture:
   - ref: 以西结书 18:32
     refEn: Ezekiel 18:32
