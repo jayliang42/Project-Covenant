@@ -1,8 +1,13 @@
 from __future__ import annotations
 
+import os
+import subprocess
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
+from scripts import audit_publication
 from scripts.audit_publication import (
     RAW_SITE_RESOURCE,
     is_safe_git_email,
@@ -151,6 +156,96 @@ class ManifestPathTests(unittest.TestCase):
         self.assertIsNotNone(RAW_SITE_RESOURCE.search("<source srcset='a.jpg 1x'>"))
         self.assertIsNotNone(RAW_SITE_RESOURCE.search("style='background:url(a.jpg)'"))
         self.assertIsNone(RAW_SITE_RESOURCE.search('<a id="stable-anchor"></a>'))
+
+
+class HistoryTests(unittest.TestCase):
+    """A small repository whose current files are clean but whose history is not."""
+
+    email = "reader" + "@" + "example.org"
+    phone = "312" + "-" + "555" + "-" + "0198"
+
+    def setUp(self) -> None:
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        self.git("init", "-q", "-b", "main")
+        self.commit("first", {"notes/a.md": "clean\n", "b.md": "clean\n"})
+
+    def git(self, *arguments: str) -> str:
+        environment = {
+            **os.environ,
+            "GIT_CONFIG_GLOBAL": os.devnull,
+            "GIT_CONFIG_NOSYSTEM": "1",
+        }
+        for role in ("AUTHOR", "COMMITTER"):
+            environment[f"GIT_{role}_NAME"] = "GitHub"
+            environment[f"GIT_{role}_EMAIL"] = "test.invalid"
+        return subprocess.run(
+            ["git", *arguments],
+            cwd=self.root,
+            env=environment,
+            check=True,
+            capture_output=True,
+            text=True,
+        ).stdout.strip()
+
+    def commit(self, message: str, files: dict[str, str | bytes | None]) -> None:
+        for name, content in files.items():
+            path = self.root / name
+            if content is None:
+                path.unlink()
+                continue
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(content.encode("utf-8") if isinstance(content, str) else content)
+        self.git("add", "-A")
+        self.git("commit", "-q", "--allow-empty", "-m", message)
+
+    def audit(self) -> tuple[int, list[tuple[str, str, int]]]:
+        with mock.patch.object(audit_publication, "ROOT", self.root):
+            scanned, content, _ = audit_publication.history_findings()
+        return scanned, [(item.rule_id, item.location, item.line) for item in content]
+
+    def test_clean_history_scans_each_blob_once(self) -> None:
+        self.commit("second", {"notes/a.md": "clean\nmore\n"})
+        self.assertEqual((2, []), self.audit())
+
+    def test_finds_text_that_a_later_commit_removed(self) -> None:
+        self.commit("add", {"notes/deep/c.md": f"one\nwrite to {self.email}\n"})
+        blob = self.git("rev-parse", "HEAD:notes/deep/c.md")
+        self.commit("remove", {"notes/deep/c.md": None})
+        expected = ("DIRECT_EMAIL_ADDRESS", f"history-blob:{blob[:12]}", 2)
+        self.assertEqual([expected], self.audit()[1])
+
+    def test_reports_a_repeated_line_in_every_blob(self) -> None:
+        line = f"call {self.phone}\n"
+        self.commit("add", {"c.md": line, "d.md": "other\n" + line})
+        found = self.audit()[1]
+        self.assertEqual(["DIRECT_PHONE_NUMBER"] * 2, [item[0] for item in found])
+        self.assertEqual([1, 2], [item[2] for item in found])
+
+    def test_finds_an_old_path_of_a_moved_folder(self) -> None:
+        self.git("mv", "notes", f"call {self.phone}")
+        self.commit("move", {})
+        self.git("mv", f"call {self.phone}", "notes")
+        self.commit("move back", {})
+        self.assertEqual(["DIRECT_PHONE_NUMBER"], [item[0] for item in self.audit()[1]])
+
+    def test_finds_binary_files_messages_tags_and_other_branches(self) -> None:
+        self.commit("add binary", {"c.bin": b"a\0b"})
+        self.commit(f"subject\n\nwrite to {self.email}", {"c.bin": None})
+        self.git("tag", "-a", "noted", "-m", f"call {self.phone}")
+        self.git("checkout", "-q", "-b", "side", "HEAD~2")
+        self.commit("side", {"side.md": f"write to {self.email}\n"})
+        self.git("checkout", "-q", "main")
+        self.assertEqual(
+            [
+                ("HISTORICAL_BINARY_OR_NON_UTF8_UNREVIEWED", "history-blob", 0),
+                ("DIRECT_EMAIL_ADDRESS", "history-blob", 1),
+                ("DIRECT_EMAIL_ADDRESS", "history-commit-message", 3),
+                ("DIRECT_PHONE_NUMBER", "history-tag-message-sha256", 1),
+            ],
+            [(rule, place.split(":")[0], line) for rule, place, line in self.audit()[1]],
+        )
 
 
 class GitIdentityRuleTests(unittest.TestCase):
