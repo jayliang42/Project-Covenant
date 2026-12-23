@@ -11,6 +11,7 @@ minutes: 6
 status: published
 review: checked
 art: sunrise-field
+steps: true
 scripture:
   - ref: 哈巴谷书 3:17-18
     refEn: Habakkuk 3:17-18
@@ -26,27 +27,32 @@ reflect:
   - { zh: "你有没有像哈巴谷一样问过神“要到几时呢？”你可以把这个问题写下来带到神面前。", en: "Have you, like Habakkuk, asked God “How long?” Write the question down and bring it to him." }
   - { zh: "哈巴谷用“虽然……然而……”结束他的诗。试着用这个句式写一句你自己的话。", en: "Habakkuk ends his poem with “though … yet ….” Try writing one sentence of your own in that shape." }
 check:
-  - q: { zh: "哈巴谷一开始向神发出什么样的问题？", en: "What kind of questions does Habakkuk first put to God?" }
+  - q: { zh: "哈巴谷看见身边满是强暴，就问神为什么不拯救。神回答说，他要做什么（哈 1:6）？", en: "Habakkuk saw violence all around him and asked God why he did not save. What did God say he would do (Habakkuk 1:6)?" }
+    section: 1
     options:
-      - { zh: "神为什么看着强暴好像不理", en: "Why God seemed to ignore violence" }
-      - { zh: "神为什么不让他作祭司", en: "Why God would not let him be a priest" }
-      - { zh: "圣殿什么时候可以重建", en: "When the temple could be rebuilt" }
+      - { zh: "兴起迦勒底人", en: "Raise up the Chaldeans" }
+      - { zh: "差天使来保护义人", en: "Send angels to guard the righteous" }
+      - { zh: "另立一位犹大王", en: "Set another king over Judah" }
     answer: 0
-    explain: { zh: "哈巴谷问：“耶和华啊，我呼求你，你不应允……我因强暴哀求你，你还不拯救”（哈 1:2）。神的回答是要兴起迦勒底人，这让他更困惑（哈 1:13）。书的结尾他说：“我要因耶和华欢欣”（哈 3:18）。", en: "Habakkuk asked, “Yahweh, how long will I cry, and you will not hear? I cry out to you ‘Violence!’ and will you not save?” (Habakkuk 1:2). God's answer, raising up the Chaldeans, troubled him more (1:13). He ends, “yet I will rejoice in Yahweh” (3:18)." }
-  - q: { zh: "“义人因信得生”这句话在新约里被谁引用？", en: "Who quotes “the righteous will live by faith” in the New Testament?" }
+    explain: { zh: "神说，这件事就算有人告诉他们，他们也不会信（哈 1:5）。迦勒底人就是巴比伦人，他们自己也行强暴（哈 1:9）。", en: "God said that they would not believe it even if they were told (Habakkuk 1:5). The Chaldeans were the Babylonians, and they too came for violence (Habakkuk 1:9)." }
+  - type: order
+    q: { zh: "先知哈巴谷和神的对话，请按先后排好。", en: "Put the conversation between the prophet Habakkuk and God in order." }
+    section: 3
+    items:
+      - { zh: "哈巴谷问神，要到几时呢", en: "Habakkuk asks God how long" }
+      - { zh: "神说，他要兴起迦勒底人", en: "God says he will raise up the Chaldeans" }
+      - { zh: "哈巴谷问神，为何静默不语", en: "Habakkuk asks God why he keeps silent" }
+      - { zh: "哈巴谷站在望楼上等候", en: "Habakkuk waits on the watchtower" }
+      - { zh: "神叫他把默示写下来", en: "God tells him to write the vision down" }
+    explain: { zh: "见哈巴谷书 1:2、1:6、1:13、2:1 和 2:2。哈巴谷听了神的回答还有疑问，就再问一次，然后等候。", en: "See Habakkuk 1:2, 1:6, 1:13, 2:1 and 2:2. After God's answer Habakkuk still had a question. He asked again, and then he waited." }
+  - q: { zh: "哈巴谷说，就算没有粮食和牛羊，他仍要因神喜乐。他说这话的时候，灾难过去了吗（哈 3:16）？", en: "Habakkuk said that even with no food and no flocks he would rejoice in God. Was the trouble over when he said this (Habakkuk 3:16)?" }
+    section: 5
     options:
-      - { zh: "保罗和希伯来书的作者", en: "Paul and the writer of Hebrews" }
-      - { zh: "彼得和约翰在书信里", en: "Peter and John in their letters" }
-      - { zh: "耶稣在登山宝训中", en: "Jesus in the Sermon on the Mount" }
-    answer: 0
-    explain: { zh: "哈巴谷书 2:4 的这句话在新约被引用三次：罗马书 1:17、加拉太书 3:11 和希伯来书 10:38。宗教改革时期，马丁·路德特别看重罗马书 1:17 这句。", en: "Habakkuk 2:4 is quoted three times in the New Testament: Romans 1:17, Galatians 3:11 and Hebrews 10:38. During the Reformation Martin Luther gave Romans 1:17 special weight." }
-  - q: { zh: "这一课说，哈巴谷书到最后，什么改变了？", en: "According to this lesson, what had changed by the end of Habakkuk?" }
-    options:
-      - { zh: "他的心改变了", en: "His heart" }
-      - { zh: "他的处境全都改变了", en: "All his circumstances" }
-      - { zh: "巴比伦立刻被打败了", en: "Babylon was defeated at once" }
-    answer: 0
-    explain: { zh: "这一课说，哈巴谷的处境没有改变，他的心改变了。他从抱怨开始，以歌唱结束，说即使田地不出粮食，他仍要因耶和华欢欣（哈 3:17-18）。", en: "The lesson says Habakkuk's circumstances did not change; his heart did. He began with complaint and ended in song, saying that even if the fields yield no food he will rejoice in the LORD (Habakkuk 3:17-18)." }
+      - { zh: "过去了，田地又有了收成", en: "Yes, the fields had a harvest again" }
+      - { zh: "过去了，敌人已经退兵了", en: "Yes, the enemy had gone home" }
+      - { zh: "没有，他还在等灾难来到", en: "No, he was still waiting for it to come" }
+    answer: 2
+    explain: { zh: "哈巴谷身体战兢，嘴唇发颤，等候灾难的日子临到（哈 3:16）。他在同一首诗歌里说自己害怕，也说要因神喜乐。", en: "Habakkuk's body trembled and his lips quivered while he waited for the day of trouble (Habakkuk 3:16). In the same song he tells of his fear and says that he will rejoice in God." }
 sources:
   - label: { zh: "F. Gigot，“哈巴谷”（《天主教百科全书》1910，New Advent）", en: "F. Gigot, “Habacuc” (Catholic Encyclopedia, 1910, New Advent)" }
     url: "https://www.newadvent.org/cathen/07097a.htm"
@@ -64,29 +70,40 @@ sources:
 
 ## 先知向神发问 | A prophet questions God
 
-学者对哈巴谷书的写作时间看法不一。一种看法是主前 605 年到 597 年之间，就是巴比伦在主前 597 年攻取耶路撒冷以前不久。全书分三部分：先知和神的对话，一连串的“祸哉”，最后是哈巴谷的诗歌。<br>
-Scholars differ on when Habakkuk was written. One view places it between 605 and 597 BC, shortly before Babylon captured Jerusalem in 597 BC. The book has three parts: a dialogue between the prophet and God, a series of woes, and finally Habakkuk's song.
+哈巴谷是一位先知。他的书写于什么时候，学者看法不一。一种看法是主前 605 年到 597 年之间，就是巴比伦攻取耶路撒冷以前不久。<br>
+Habakkuk was a prophet. Scholars differ on when his book was written. One view places it between 605 and 597 BC, shortly before Babylon captured Jerusalem.
 
-他一开始就问：“耶和华啊！我呼求你，你不应允，要到几时呢？我因强暴哀求你，你还不拯救。你为何使我看见罪孽？你为何看着奸恶而不理呢？”（哈 1:2-3）。<br>
-He begins, “Yahweh, how long will I cry, and you will not hear? I cry out to you ‘Violence!’ and will you not save? Why do you show me iniquity, and look at perversity?” (Habakkuk 1:2-3).
+他看见毁灭和强暴，看见恶人围困义人，公理颠倒（哈 1:3-4）。他问神：“我呼求你，你不应允，要到几时呢？我因强暴哀求你，你还不拯救”（哈 1:2）。<br>
+He saw destruction and violence. The wicked surrounded the righteous, and justice was perverted (Habakkuk 1:3-4). He asked God, “How long will I cry, and you will not hear? I cry out to you ‘Violence!’ and will you not save?” (Habakkuk 1:2).
 
-## 意想不到的回答 | An unexpected answer
+## 他又问了一次 | He asks again
 
-神说：“我必兴起迦勒底人，就是那残忍暴躁之民”（哈 1:6）。神要用巴比伦来管教自己的百姓。哈巴谷更困惑了：“你眼目清洁，不看邪僻……恶人吞灭比自己公义的，你为何静默不语呢？”（哈 1:13）。<br>
-God said, “I raise up the Chaldeans, that bitter and hasty nation” (Habakkuk 1:6). God would use Babylon to discipline his own people. Habakkuk was even more troubled: “You who have purer eyes than to see evil ... why do you ... keep silent when the wicked swallows up the man who is more righteous than he?” (Habakkuk 1:13).
+神说，他要兴起迦勒底人，“就是那残忍暴躁之民”（哈 1:6）。他们为行强暴而来，把自己的势力当作神（哈 1:9、11）。<br>
+God said that he would raise up the Chaldeans, “that bitter and hasty nation” (Habakkuk 1:6). They came for violence, and their own strength was their god (Habakkuk 1:9, 11).
 
-## 站在望楼上等候 | Waiting at the watchpost
+哈巴谷明白，神要用他们来惩治人（哈 1:12）。可是他又问：“恶人吞灭比自己公义的，你为何静默不语呢？”（哈 1:13）。<br>
+Habakkuk understood that God had appointed them to punish (Habakkuk 1:12). Yet he asked again: why does God “keep silent when the wicked swallows up the man who is more righteous than he”? (Habakkuk 1:13).
 
-哈巴谷说：“我要站在守望所，立在望楼上观看，看耶和华对我说什么话”（哈 2:1）。神回答：“这默示有一定的日期……虽然迟延，还要等候；因为必然临到”（哈 2:3）。“惟义人因信得生”（哈 2:4）。将来，“认识耶和华荣耀的知识要充满遍地，好像水充满洋海一般”（哈 2:14）。“惟耶和华在他的圣殿中；全地的人都当在他面前肃敬静默”（哈 2:20）。<br>
-Habakkuk said, “I will stand at my watch, and set myself on the ramparts, and will look out to see what he will say to me” (Habakkuk 2:1). God answered, “the vision is yet for the appointed time ... Though it takes time, wait for it; because it will surely come” (Habakkuk 2:3). “The righteous will live by his faith” (Habakkuk 2:4). One day “the earth will be filled with the knowledge of Yahweh's glory, as the waters cover the sea” (Habakkuk 2:14). “Yahweh is in his holy temple. Let all the earth be silent before him!” (Habakkuk 2:20).
+## 等候神的回答 | Waiting for God's answer
 
-保罗在罗马书和加拉太书里引用“义人必因信得生”（罗 1:17；加 3:11），希伯来书也引用了（来 10:38）。马丁·路德和别的改教家教导说，人唯独因信被神称为义。他们的根据就是罗马书 1:17 引用的哈巴谷书 2:4。<br>
-Paul quotes “the righteous shall live by faith” in Romans and Galatians (Romans 1:17; Galatians 3:11), and Hebrews quotes it too (Hebrews 10:38). Martin Luther and other Reformers taught that God counts people righteous by faith alone. They based this on Habakkuk 2:4 as quoted in Romans 1:17.
+哈巴谷站在望楼上，要看神对他说什么（哈 2:1）。神叫他把默示写在版上，又说：“虽然迟延，还要等候；因为必然临到”（哈 2:2-3）。<br>
+Habakkuk stood on the watchtower to see what God would say to him (Habakkuk 2:1). God told him to write the vision on tablets, and said, “Though it takes time, wait for it; because it will surely come” (Habakkuk 2:2-3).
+
+神说到自高自大的人，又说：“惟义人因信得生”（哈 2:4）。接着，这一章五次宣告有祸了，其中有抢夺别人的、流人血的、倚靠偶像的（哈 2:6-19）。那抢夺许多国的，自己也要被抢夺（哈 2:8）。<br>
+God spoke of the one whose soul is puffed up, and said, “but the righteous will live by his faith” (Habakkuk 2:4). Then the chapter pronounces woe five times. Among those it names are people who plunder others, shed blood, and trust in idols (Habakkuk 2:6-19). The one who plundered many nations will be plundered in turn (Habakkuk 2:8).
+
+## 新约引用的一句话 | A line the New Testament quotes
+
+保罗在两封书信里引用“义人必因信得生”（罗 1:17；加 3:11），希伯来书也引用了（来 10:38）。<br>
+Paul quotes “the righteous shall live by faith” in Romans and again in Galatians (Romans 1:17; Galatians 3:11), and Hebrews quotes it too (Hebrews 10:38).
+
+马丁·路德和别的改教家教导说，人唯独因信被神称为义。他们的根据就是罗马书引用的这句话。<br>
+Martin Luther and other Reformers taught that God counts people righteous by faith alone. They based this on the line as Romans quotes it.
 
 ## 虽然……然而…… | Though ... yet ...
 
-最后，哈巴谷祷告：“在发怒的时候以怜悯为念”（哈 3:2）。他唱出：“虽然无花果树不发旺，葡萄树不结果，橄榄树也不效力，田地不出粮食，圈中绝了羊，棚内也没有牛；然而，我要因耶和华欢欣，因救我的神喜乐。主耶和华是我的力量；他使我的脚快如母鹿的蹄，又使我稳行在高处”（哈 3:17-19）。<br>
-At the end Habakkuk prays, “In wrath, you remember mercy” (Habakkuk 3:2). He sings, “though the fig tree doesn't flourish, nor fruit be in the vines; the labor of the olive fails, the fields yield no food; the flocks are cut off from the fold, and there is no herd in the stalls: yet I will rejoice in Yahweh. I will be joyful in the God of my salvation! Yahweh, the Lord, is my strength. He makes my feet like deer's feet, and enables me to go in high places” (Habakkuk 3:17-19).
+书的最后一章是哈巴谷的祷告，也是一首可以唱的诗歌（哈 3:1、19）。他说，无花果树可能不发旺，田地可能不出粮食，圈里可能没有羊，棚里可能没有牛。他接着说：“然而，我要因耶和华欢欣，因救我的神喜乐”（哈 3:17-18）。<br>
+The last chapter is Habakkuk's prayer, and it is also a song set to music (Habakkuk 3:1, 19). He says that the fig tree may not flourish and the fields may give no food. There may be no sheep in the fold and no cattle in the stalls. He goes on, “yet I will rejoice in Yahweh. I will be joyful in the God of my salvation!” (Habakkuk 3:17-18).
 
-哈巴谷的处境没有改变，他的心改变了。他从抱怨开始，以歌唱结束。“如果有神，为什么他好像藏起来了？”和“用诗篇祷告”两课讲到怎样把疑问带到神面前。<br>
-Habakkuk's circumstances had not changed; his heart had. He began with complaint and ended with song. The lessons on why God seems hidden and on praying the Psalms discuss bringing our questions to God.
+他说，神是他的力量，使他的脚快如母鹿的蹄，稳行在高处（哈 3:19）。<br>
+He says that God is his strength, makes his feet like deer's feet, and enables him to go in high places (Habakkuk 3:19).
