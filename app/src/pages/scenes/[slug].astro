@@ -199,4 +199,9 @@ const dials = ({ capernaum: { roof: { zh: '一层一层铺上房顶', en: 'Lay t
     .scene .bar { gap: 6px; padding-inline: 8px; }
     .scene .pill { padding: 0 11px; font-size: 14px; }
   }
+  @media (max-width: 359px) {
+    .scene .bar { gap: 4px; }
+    .scene .pill { flex: none; min-width: 44px; justify-content: center; padding: 0 8px; }
+    .scene .bar:has(#night:not([hidden])) .pill svg { display: none; }
+  }
 </style>
