@@ -3,14 +3,15 @@ title:
   zh: "马可福音（二）：往耶路撒冷的路（8:27–10:52）"
   en: "Mark (2): The road to Jerusalem (8:27–10:52)"
 summary:
-  zh: "彼得认出耶稣是基督，这是全书的转折点。从这里起，耶稣三次预告自己要受苦、被杀、复活，并教导门徒跟从他意味着什么。"
-  en: "Peter's recognition that Jesus is the Christ is the turning point of the book. From here on Jesus foretells three times that he will suffer, be killed, and rise, and teaches the disciples what it means to follow him."
+  zh: "马可福音的中段写耶稣往耶路撒冷去。一路上他三次说自己要受苦、被杀、复活。这一课分三份陪你读，也讲“背起十字架”是什么意思。"
+  en: "The middle of Mark tells how Jesus goes to Jerusalem. On the way he says three times that he will suffer, be killed and rise. This lesson goes with you through it in three parts and explains what “take up his cross” means."
 unit: gospel
 order: 2
-minutes: 8
+minutes: 6
 status: published
 review: checked
 art: winding-path
+steps: true
 scripture:
   - ref: 马可福音 8:29
     refEn: Mark 8:29
@@ -28,30 +29,44 @@ scripture:
       zh: "因为人子来，并不是要受人的服事，乃是要服事人，并且要舍命作多人的赎价。"
       en: "For the Son of Man also came not to be served, but to serve, and to give his life as a ransom for many."
 reflect:
-  - { zh: "耶稣问“你们说我是谁”。如果他今天这样问你，你会怎样回答？", en: "Jesus asks, “But who do you say that I am?” If he asked you today, how would you answer?" }
+  - { zh: "耶稣问：“你们说我是谁？”如果他今天这样问你，你会怎样回答？", en: "Jesus asks, “But who do you say that I am?” If he asked you today, how would you answer?" }
   - { zh: "门徒在路上争论谁为大。你在哪些事上也想要“为大”？耶稣在 10:43-45 说了什么？", en: "On the road the disciples argue about who is greatest. Where do you also want to be great? What does Jesus say in 10:43-45?" }
 check:
-  - q: { zh: "彼得说“你是基督”以后，耶稣马上教导门徒什么？", en: "After Peter says, “You are the Christ,” what does Jesus at once begin to teach the disciples?" }
+  - q: { zh: "一位父亲求耶稣救他的儿子，喊着说：“我信！但我信不足，求主帮助。”耶稣接着做了什么（可 9:25-27）？", en: "A father asked Jesus to help his son and cried out, “I believe. Help my unbelief!” What did Jesus do next (Mark 9:25-27)?" }
+    section: 2
     options:
-      - { zh: "他很快要在耶路撒冷作王，赶走罗马人", en: "That he will soon reign in Jerusalem and drive out the Romans" }
-      - { zh: "人子必须受许多的苦，被杀，过三天复活", en: "That the Son of Man must suffer many things, be killed, and after three days rise again" }
-      - { zh: "门徒从此不会再遇到难处", en: "That the disciples will have no more hardship" }
-    answer: 1
-    explain: { zh: "这是马可福音 8:31。彼得不能接受，就劝耶稣，耶稣责备了他（8:32-33）。耶稣说的基督要先受苦。", en: "This is Mark 8:31. Peter cannot accept it and rebukes Jesus, and Jesus rebukes him (8:32-33). The Christ Jesus describes must first suffer." }
-  - q: { zh: "马可福音 10:45 说人子来是为了什么？", en: "According to Mark 10:45, why did the Son of Man come?" }
+      - { zh: "叫他先去禁食祷告", en: "He told him to fast and pray first" }
+      - { zh: "叫他等信心够了再来", en: "He told him to return with more faith" }
+      - { zh: "救了那孩子，扶他起来", en: "He freed the boy and helped him up" }
+    answer: 2
+    explain: { zh: "这位父亲说自己信不足，耶稣没有因此打发他走。讲到祷告的那句话，是后来在屋里对门徒说的（可 9:28-29）。马可写的是这个孩子的事，没有说每个祷告的人都会看见同样的结果。", en: "The father says that his faith falls short, and Jesus does not send him away for it. The saying about prayer comes later, to the disciples in the house (Mark 9:28-29). Mark tells what happened to this boy. He does not say that everyone who prays will see the same." }
+  - q: { zh: "丈夫打她，有人对她说：“这是你的十字架，忍耐吧。”读过马可福音 8:34-35，你可以怎样回答？", en: "Her husband beats her, and someone tells her, “This is your cross. Bear it.” After reading Mark 8:34-35, how could you answer?" }
+    section: 3
     options:
-      - { zh: "赶走罗马人，恢复以色列国", en: "To drive out Rome and restore Israel" }
-      - { zh: "服事人，并且舍命作多人的赎价", en: "To serve and give his life as a ransom" }
-      - { zh: "受人服事，在耶路撒冷作王", en: "To be served and reign in Jerusalem" }
-    answer: 1
-    explain: { zh: "这一节常被看作全书的钥节。“赎价”是为了使人得释放而付的代价。", en: "This verse is often called the key verse of the book. A “ransom” is the price paid to set someone free." }
-  - q: { zh: "那位求耶稣医治儿子的父亲怎样祷告？", en: "How did the father who asked Jesus to heal his son pray?" }
-    options:
-      - { zh: "我信！但我信不足，求主帮助", en: "I believe; help my unbelief" }
-      - { zh: "我不信，除非你先行神迹", en: "I won't believe unless you do a sign first" }
-      - { zh: "我的信心已经足够了", en: "My faith is already enough" }
+      - { zh: "耶稣说的是因跟从他而受的苦，不是挨打", en: "Jesus means suffering for following him, not beatings" }
+      - { zh: "耶稣说的是家里的苦，过一阵子就会好", en: "Jesus means trouble at home, which will pass in time" }
+      - { zh: "耶稣说的是命里的苦，谁也没办法躲开", en: "Jesus means the suffering of fate, which nobody escapes" }
     answer: 0
-    explain: { zh: "这一段有一位父亲的祷告，很多信徒都觉得亲切：“我信！但我信不足，求主帮助”（可 9:24）。", en: "In this section a father prays a prayer many believers find close to home: I believe; help my unbelief (Mark 9:24)." }
+    explain: { zh: "耶稣说的是“为我和福音”丧掉生命（可 8:35）。家里的暴力不是这样的事。她离开危险的地方，没有违背耶稣的话。", en: "Jesus speaks of losing one’s life “for my sake and the sake of the Good News” (Mark 8:35). Violence at home is something else. If she leaves a dangerous place, she does not go against his words." }
+  - q: { zh: "门徒看见一个人奉耶稣的名赶鬼，就禁止他，因为他不和他们一起走。耶稣对门徒说了什么（可 9:39）？", en: "The disciples saw a man driving out demons in the name of Jesus. They tried to stop him, because he was not one of their group. What did Jesus tell them (Mark 9:39)?" }
+    section: 4
+    options:
+      - { zh: "先问他信的是什么", en: "First ask him what he believes" }
+      - { zh: "不要禁止这个人", en: "Do not stop this man" }
+      - { zh: "叫他来和我们同行", en: "Tell him to come along with us" }
+    answer: 1
+    explain: { zh: "耶稣又说：“不敌挡我们的，就是帮助我们的”（可 9:40）。路加福音也记了这件事（路 9:49-50）。你以后会遇见别的教会的基督徒，他们有些做法和你的不同，可以记得这句话。", en: "Jesus adds, “For whoever is not against us is on our side” (Mark 9:40). Luke also tells of this (Luke 9:49-50). You will meet Christians of other churches who do some things differently from you, and you can remember these words then." }
+  - type: match
+    q: { zh: "马可福音里，耶稣三次说自己要被杀、要复活。每一次以后，门徒做了什么？", en: "In Mark, Jesus says three times that he will be killed and will rise. What do the disciples do after each time?" }
+    section: 5
+    pairs:
+      - left: { zh: "第一次（可 8:31）", en: "The first time (Mark 8:31)" }
+        right: { zh: "彼得拉着他，劝他", en: "Peter takes him aside and rebukes him" }
+      - left: { zh: "第二次（可 9:31）", en: "The second time (Mark 9:31)" }
+        right: { zh: "门徒争论谁为大", en: "The disciples argue about who is greatest" }
+      - left: { zh: "第三次（可 10:33-34）", en: "The third time (Mark 10:33-34)" }
+        right: { zh: "两个人求坐在他左右", en: "Two of them ask to sit at his right and left" }
+    explain: { zh: "每一次，耶稣都接着教导他们（可 8:34，9:35，10:42-45）。求坐在他左右的，马可写的是雅各和约翰；马太写的是他们的母亲来求（太 20:20-21）。", en: "Each time Jesus goes on to teach them (Mark 8:34, 9:35, 10:42-45). In Mark it is James and John who ask for the seats. In Matthew their mother asks for them (Matthew 20:20-21)." }
 further:
   - label: { zh: "关键经文", en: "Key Passages" }
     path: Bible_Timeline/Key_Passages_Bilingual.md
@@ -61,43 +76,45 @@ further:
     why: { zh: "查看凯撒利亚腓立比、加利利、耶利哥和耶路撒冷的位置。", en: "Find Caesarea Philippi, Galilee, Jericho, and Jerusalem on the map." }
 ---
 
-## 转折点：你们说我是谁？ | The turning point: who do you say that I am?
+## 在路上 | On the road
 
-前八章里，人们一直在问耶稣是谁。到了凯撒利亚腓立比附近，耶稣自己问门徒：“你们说我是谁？”彼得回答说：“你是基督”（可 8:29）。“基督”的意思是“受膏者”，也就是旧约应许的那位王。<br>
-Through the first eight chapters people keep asking who Jesus is. Near Caesarea Philippi Jesus himself asks the disciples, “But who do you say that I am?” Peter answers, “You are the Christ” (Mark 8:29). “Christ” means “anointed one,” the king promised in the Old Testament.
+请读马可福音 8:27 到第 10 章末。一次读完大约十五分钟，也可以分三次读。<br>
+Please read Mark 8:27 to the end of chapter 10. It takes about fifteen minutes in one go, or you can read it in three parts.
 
-这个回答是对的，但彼得对“基督”的理解还不完整。所以耶稣紧接着开始教导他们：“人子必须受许多的苦，被长老、祭司长，和文士弃绝，并且被杀，过三天复活”（可 8:31）。<br>
-The answer is right, but Peter's idea of “the Christ” is still incomplete. So Jesus at once begins to teach them “that the Son of Man must suffer many things, and be rejected by the elders, the chief priests, and the scribes, and be killed, and after three days rise again” (Mark 8:31).
+耶稣问门徒：“你们说我是谁？”彼得回答说：“你是基督”（可 8:29）。“基督”就是受膏者，神所立的王。从这里起，耶稣讲到自己要受苦、被杀、复活，一共三次：8:31，9:31，10:33-34。每读到一次，看看门徒接着说什么，做什么。<br>
+Jesus asks the disciples, “But who do you say that I am?” Peter answers, “You are the Christ” (Mark 8:29). “Christ” means the anointed one, the king whom God appoints. From here on Jesus speaks of his suffering, death and resurrection, three times in all: 8:31, 9:31 and 10:33-34. Each time, look at what the disciples say and do next.
 
-## 三次预告，三次不明白 | Three predictions, three misunderstandings
+## 第一份：8:27–9:29 | Part 1: 8:27–9:29
 
-这一段的结构很清楚。耶稣三次预告自己的受难和复活，每一次门徒的反应都不对，耶稣就借机教导他们。<br>
-The structure of this section is clear. Jesus foretells his suffering and resurrection three times. Each time the disciples respond wrongly, and Jesus uses the moment to teach them.
+过了六天，三个门徒在山上听见声音说：“这是我的爱子，你们要听他”（可 9:7）。耶稣受洗的时候，也有声音称他为爱子（可 1:11）。下山的时候，耶稣又讲到从死里复活，他们听不懂（可 9:9-10）。<br>
+Six days later three disciples hear a voice on a mountain: “This is my beloved Son. Listen to him” (Mark 9:7). At his baptism too a voice called Jesus the beloved Son (Mark 1:11). On the way down Jesus speaks of rising from the dead, and they do not understand (Mark 9:9-10).
 
-| 预告 Prediction | 门徒的反应 The disciples' response | 耶稣的教导 Jesus' teaching |
-|---|---|---|
-| 8:31 | 彼得劝耶稣不要这样说<br>Peter rebukes Jesus | 跟从我的人要舍己，背起十字架（8:34）<br>Whoever follows me must deny himself and take up his cross (8:34) |
-| 9:31 | 门徒争论谁为大<br>The disciples argue about who is greatest | 愿意为首的，要作众人的用人（9:35）<br>Whoever wants to be first must be servant of all (9:35) |
-| 10:33-34 | 雅各和约翰求坐在他左右<br>James and John ask to sit at his right and left | 人子来是要服事人，并且舍命作多人的赎价（10:45）<br>The Son of Man came to serve and to give his life as a ransom for many (10:45) |
+山下有一位父亲，他的儿子从小受苦。许多信徒后来也用他的话祷告：“我信！但我信不足，求主帮助”（可 9:24）。<br>
+Below, a father is waiting whose son has suffered since childhood. Many believers have since made his words their own prayer: “I believe. Help my unbelief!” (Mark 9:24).
 
-## 跟从他意味着什么 | What following him means
+## “背起他的十字架” | “Take up his cross”
 
-耶稣说：“若有人要跟从我，就当舍己，背起他的十字架来跟从我”（可 8:34）。在当时，背十字架的人是走向刑场的人。耶稣的意思是，跟从他的人要把自己的主权交给他。这不是叫人忍受虐待，也不是叫人受别人控制。如果有人伤害你，可以先到安全的地方，并向可信任的人和有关部门求助。<br>
-Jesus says, “Whoever wants to come after me, let him deny himself, and take up his cross, and follow me” (Mark 8:34). In that time a person carrying a cross was walking to execution. Jesus means that those who follow him hand the rule of their lives to him. This does not ask anyone to put up with abuse or to be controlled by another person. If someone is hurting you, you may get to safety first and seek help from people you trust and from the authorities.
+耶稣说，要跟从他的人，就当舍己，背起自己的十字架（可 8:34）。罗马人用十字架处死人。舍己，就是不再由自己作主，听从耶稣。<br>
+Jesus says that whoever wants to follow him must deny himself and take up his cross (Mark 8:34). The Romans put people to death on crosses. To deny oneself means to obey Jesus and to give up being one's own master.
 
-他接着说：“凡要救自己生命的，必丧掉生命；凡为我和福音丧掉生命的，必救了生命”（可 8:35）。这句话听起来很重。它同时是一个应许：把生命交给他的人，会得着生命。<br>
-He goes on, “whoever wants to save his life will lose it; and whoever will lose his life for my sake and the sake of the Good News will save it” (Mark 8:35). The saying is heavy. It is also a promise: those who give their lives to him will find life.
+有人用这一节叫受虐待的人忍耐。耶稣没有这样说。如果有人打你、威胁你，请悄悄告诉信得过的人，和援助机构一起计划怎样离开。情况紧急，就报警。<br>
+Some use this verse to tell abused people to put up with it. Jesus does not say this. If someone beats or threatens you, quietly tell a person you trust, and plan with an aid organization how to leave. In an emergency, call the police.
 
-## 山上的声音和路边的瞎子 | The voice on the mountain and the blind man by the road
+这里也没有叫人结束自己的生命。如果你不想活下去，请马上告诉身边的人，并打当地的危机热线。<br>
+Nor does it tell anyone to end his or her life. If you do not want to go on living, please tell someone near you right away, and call your local crisis line.
 
-第一次预告之后六天，耶稣带三个门徒上了高山，在他们面前变了形像。有声音从云彩里出来说：“这是我的爱子，你们要听他”（可 9:7）。门徒刚听到受苦的预告，神就让他们看见耶稣的荣耀。<br>
-Six days after the first prediction, Jesus takes three disciples up a high mountain and is transfigured before them. A voice comes out of the cloud: “This is my beloved Son. Listen to him” (Mark 9:7). The disciples have just heard that he must suffer, and God lets them see his glory.
+## 第二份：9:30–10:31 | Part 2: 9:30–10:31
 
-这一段还有一位父亲的祷告，很多信徒都觉得亲切：“我信！但我信不足，求主帮助”（可 9:24）。<br>
-This section also contains a father's prayer that many believers recognise as their own: “I believe. Help my unbelief!” (Mark 9:24).
+这一份里，耶稣讲怎样彼此相待。留意他怎样对待小孩子（可 9:36-37，10:13-16），也留意他怎样看那个财主（可 10:21）。<br>
+In this part Jesus speaks about how to treat one another. Notice how he treats children (Mark 9:36-37, 10:13-16), and how he looks at the rich man (Mark 10:21).
 
-这一段的前面和结尾各有一个瞎子得医治的故事（8:22-26；10:46-52）。中间的门徒一直“看不见”耶稣要走的路。最后那位瞎子巴底买得了医治，“就在路上跟随耶稣”（可 10:52）。马可用这样的安排告诉读者：人需要耶稣开眼睛，才能看清他是谁、跟他走。<br>
-A blind man is healed just before this section begins, and another at its end (8:22-26; 10:46-52). In between, the disciples keep failing to “see” the road Jesus must take. At the end the blind man Bartimaeus is healed and “followed Jesus on the way” (Mark 10:52). By this arrangement Mark tells the reader that people need Jesus to open their eyes before they can see who he is and follow him.
+有两处不容易读。9:43-47 说到砍下手来。这是很重的比方，叫人认真离开罪，请不要伤害自己的身体。10:2-12 讲离婚。如果你离过婚，或者婚姻里有危险，可以和信得过的牧者谈，不用一个人想。<br>
+Two places are not easy to read. 9:43-47 speaks of cutting off a hand. This is a strong picture that calls people to turn from sin in earnest. Please do not harm your body. 10:2-12 is about divorce. If you are divorced, or if your marriage is dangerous, you can talk with a pastor you trust. You need not think it through alone.
 
-这一周请读马可福音 8:27–10:52，大约需要 15 分钟。<br>
-This week, read Mark 8:27–10:52. It takes about 15 minutes.
+## 第三份：10:32-52 | Part 3: 10:32-52
+
+耶稣走在前头，跟从的人害怕（可 10:32）。他第三次讲到将要发生的事，这一次讲得最细。接着他说明自己为什么来：“并且要舍命作多人的赎价”（可 10:45）。赎价，是使人得自由所付的代价。<br>
+Jesus walks ahead, and those who follow are afraid (Mark 10:32). For the third time he speaks of what will happen, and this time in most detail. Then he says why he came: “and to give his life as a ransom for many” (Mark 10:45). A ransom is the price paid to set people free.
+
+这一段路开始以前，有一个瞎子得了医治（可 8:22-26）。路的末了又有一个，名叫巴底买。你可以想一想：走在中间的门徒，看清了什么，还没有看清什么？<br>
+Just before this road began, a blind man was healed (Mark 8:22-26). At its end there is another, called Bartimaeus. You can ask yourself what the disciples in between have seen clearly, and what they have not yet seen.
